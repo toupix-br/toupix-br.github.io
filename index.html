@@ -1522,6 +1522,14 @@ function timeout(){
   mode = "card"; show("bar", false); show("cdown", false); SOM.sem(); vib(60);
   pintaSq(qi, null); log.push(null); salvaDia(); mostraCard(null, false);
 }
+// 29/11: resposta recusada vai pro Firebase em recusadas/<pergunta> (só o texto, sem nome nem código) pra ver o que os amigos tentam
+const RECUSAS = new Set();
+function anotaRecusa(Q, v){
+  try { if (!Q || Q.pad || !window.FB || !FB.push) return; const t = String(v).trim().slice(0, 40), k = Q.id + "|" + normKey(t);
+    if (!normKey(t) || RECUSAS.has(k) || RECUSAS.size > 300) return; RECUSAS.add(k);   // mesma resposta na mesma pergunta: anota 1 vez
+    const id = String(Q.id).replace(/[.#$\[\]\/]/g, "_").slice(0, 60);
+    FB.login().then(() => FB.push(FB.ref("recusadas/" + id), { v:t, t:FB.now() })).catch(() => {});
+  } catch (e) {} }
 function erroResp(txt){ $("msg").textContent = txt; SOM.erro(); vib(30); const b = $("bar"); b.classList.remove("shake"); void b.offsetWidth; b.classList.add("shake"); $("ans").select(); }
 async function submit(e){
   e.preventDefault(); if (mode === "vel") return velEnvia(); if (mode !== "ask") return;
@@ -1533,10 +1541,10 @@ async function submit(e){
     $("ans").readOnly = false; $("bar").classList.remove("checando");
     if (mode !== "check" || curQ !== Q) return;
     mode = "ask"; if (!free && !race && DAY) { DAY.prazo = Date.now() + timeLeft*1000; grava(KEY.dia, DAY); }
-    if (!r.ok) return r.motivo === "off" ? erroResp(tr("chkOff")) : errou(tr("chkNo"));
+    if (!r.ok) { anotaRecusa(Q, v); return r.motivo === "off" ? erroResp(tr("chkOff")) : errou(tr("chkNo")); }
     a = r.a;
   }
-  if (!a) return errou(curQ.pad ? tr("wrongWord") : tr("wrong"));
+  if (!a) { anotaRecusa(curQ, v); return errou(curQ.pad ? tr("wrongWord") : tr("wrong")); }
   if ((free || race) && usada(curQ.id, a)) return erroResp(tr("usedAns", { name:aTxt(a) }));
   if (free || race) marcaUsada(curQ.id, a);
   if (race) return corridaAcertou(a);
@@ -1704,6 +1712,7 @@ $("pbar").addEventListener("submit", e => {
     m.className = "ok"; m.textContent = tr("passed", { name:aTxt(r.r) }); burst(T.col, 14);
     PT.vez = (PT.vez + 1) % PT.nomes.length; vez(); $("pIn").value = "";
   } else {
+    if (r.tipo !== "rep") anotaRecusa(PT.q, v);
     m.className = ""; m.textContent = r.tipo === "rep" ? tr("rep2", { name:aTxt(r.r) }) : tr("wrong2", { v }); SOM.erro(); vib(40);
     const b = $("pbar"); b.classList.remove("shake"); void b.offsetWidth; b.classList.add("shake"); $("pIn").select();
   }
@@ -1926,6 +1935,7 @@ async function oJulga(g, v){
     else if (f && f.de === g.turn && pl[f.u] && !(g.out || {})[f.u]) prox = f.u;   // o próximo acertou: a naja volta pra quem está por um fio
     FB.update(oGame(), oPassa(g, prox, { turn:prox, heat:0, used:[...used, { n:r.r.nome, t:r.r.tier }], fb:{ u:g.turn, k:"ok", v:r.r.nome, t:r.r.tier, n }, ...extra })); }
   else { ON.t0 -= ERRO_S*1000;   // errou: perde tempo
+    if (r.tipo === "erro") anotaRecusa(Q, v);
     FB.update(oGame(), { fb:{ u:g.turn, k:r.tipo, v:r.tipo === "rep" ? r.r.nome : v.slice(0, 40), n } }); }
 }
 function oPartida(r){
@@ -4814,14 +4824,14 @@ var V10C = (function () {
 // conexão com o Firebase (conta pessoal, projeto "digathlon"). Essa config é pública por natureza; quem protege são as regras do banco.
 import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
 import { initializeAuth, browserSessionPersistence, signInAnonymously } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
-import { getDatabase, ref, get, set, update, remove, onValue, onDisconnect } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js";
+import { getDatabase, ref, get, set, update, remove, push, onValue, onDisconnect } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js";
 const app = initializeApp({
   apiKey:"AIzaSyDOfqkrP02aFFLE91rGfHSw2zNH417Pe3U", authDomain:"digathlon.firebaseapp.com", databaseURL:"https://digathlon-default-rtdb.firebaseio.com",
   projectId:"digathlon", storageBucket:"digathlon.firebasestorage.app", messagingSenderId:"722791842502", appId:"1:722791842502:web:8d2df35d5d39c6cf218dc7" });
 const auth = initializeAuth(app, { persistence:browserSessionPersistence });   // cada aba = um jogador anônimo
 const db = getDatabase(app);
 let OFF = 0; onValue(ref(db, ".info/serverTimeOffset"), s => { OFF = s.val() || 0; });   // diferença entre o relógio do celular e o do servidor
-window.FB = { ref:p => ref(db, p), get, set, update, remove, onValue, onDisconnect, now:() => Date.now() + OFF,
+window.FB = { ref:p => ref(db, p), get, set, update, remove, push, onValue, onDisconnect, now:() => Date.now() + OFF,
   login: async () => (auth.currentUser || (await signInAnonymously(auth)).user).uid };
 </script>
 </body>
