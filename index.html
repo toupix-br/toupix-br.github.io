@@ -837,6 +837,7 @@
 
 <script src="dados.js"></script>
 <script src="dados-extra.js"></script>   <!-- 24/11: perguntas novas (BANCO3), separadas do dados.js -->
+<script src="dados-ajustes.js"></script>   <!-- 29/11: correções nas perguntas (revisão + wikidata), por cima dos dois de cima -->
 <script>
 /* ================= IDIOMA (EN padrão / PT) ================= */
 const STR = {
@@ -1084,9 +1085,9 @@ const pool = (h = false) => DESC.filter(Q => (CFG.lang === "pt" || Q.en) && !!Q.
 // cavada do dia: 7 perguntas, iguais pra todo mundo no mesmo dia, com mistura: 3 escritas à mão, 1 de geografia, 1 de cidades, 2 de palavras
 const diaLocal = () => Math.floor((Date.now() - new Date().getTimezoneOffset()*60000) / 86400000);
 const hoje = diaLocal(), DIA0 = Date.UTC(2026, 10, 18) / 86400000, DIA_N = hoje - DIA0 + 1, N_DIA = 7;
-const COTA = [["curada", 3], ["geo", 1], ["cidades", 1], ["palavras", 2]];
+const COTA = [["curada", 4], ["geo", 1], ["cidades", 1], ["palavras", 1]];   // 29/11 (pedido dele): menos "palavra que termina com", 2 → 1
 // cavada livre "TUDO" e festa da naja: sorteia a família antes (escritas à mão 45%, geografia 20%, cidades 15%, palavras 20%)
-const PESO = { curada:.45, geo:.2, cidades:.15, palavras:.2 };
+const PESO = { curada:.57, geo:.2, cidades:.15, palavras:.08 };   // 29/11 (pedido dele): palavras de 20% pra 8%
 function misturaFamilias(lista){ const fam = {}; lista.forEach(d => (fam[d.fam] = fam[d.fam] || []).push(d.id)); Object.values(fam).forEach(l => embaralha(l));
   const out = [], n = Math.min(lista.length, 400);
   while (out.length < n) { const vivas = Object.keys(fam).filter(f => fam[f].length); if (!vivas.length) break;
