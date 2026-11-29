@@ -70,6 +70,22 @@
           ".validate": false
         }
       }
+    },
+    "salvos": {
+      "$cod": {
+        ".read": "auth != null",
+        ".write": "auth != null && newData.exists()",
+        ".validate": "$cod.matches(/^[2-9A-HJ-NP-Z]{8}$/) && newData.hasChildren(['d', 't'])",
+        "d": {
+          ".validate": "newData.isString() && newData.val().length <= 400000"
+        },
+        "t": {
+          ".validate": "newData.isNumber()"
+        },
+        "$other": {
+          ".validate": false
+        }
+      }
     }
   }
 }
