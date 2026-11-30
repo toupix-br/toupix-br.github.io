@@ -368,6 +368,10 @@
   @media (max-width:560px) {
     #bar.pula { grid-template-columns:48px 1fr auto auto; } #bSkip { height:48px; padding:0 8px; }
     #oRank { top:auto; bottom:150px; right:10px; width:min(210px, 52vw); font-size:12px; padding:6px 8px; }
+    body.masmorra #oRank { top:calc(var(--masmPortaY, 386px) - 8px); bottom:auto; transform:translateY(-100%); max-height:calc(var(--masmPortaY, 386px) - 230px); overflow:auto; }
+    /* tela baixa: não sobra parede entre a pergunta e as portas; o ranking usa a parede toda na escolha da porta e some enquanto a pergunta está aberta */
+    body.masmorra.masmBaixa #oRank { max-height:calc(var(--masmPortaY, 386px) - 64px); }
+    body.masmorra.masmBaixa:has(#qp:not(.hide)) #oRank { visibility:hidden; }
   }
   /* ================= v6: intro, tutorial, guarda-roupa, recompensas, régua de desempenho, imagem de compartilhar, animações ================= */
   .btn { transition:translate .08s ease, box-shadow .12s ease, background .12s ease, filter .12s ease; }
@@ -525,6 +529,9 @@
   #v8cort { position:fixed; inset:0; z-index:18; background:radial-gradient(circle at 50% 62%, #2a1a12 0, #0c0705 70%); opacity:0; pointer-events:none; transition:opacity .34s ease-in; }
   body.v8indo #v8cort { opacity:1; }
   #cv { transition:transform .42s cubic-bezier(.5, 0, .9, .5), filter .42s; transform-origin:50% 62%; }
+  /* 30/11: Masmorra com cena própria: some o cenário da cavada; a cena (#masmCena) fica por baixo da pergunta, da resposta e do placar */
+  body.masmorra #cv, body.masmorra #hud, body.masmorra #banner { visibility:hidden; }
+  #masmCena { z-index:3 !important; }
   body.v8indo #cv { transform:scale(2.3); filter:brightness(.55); }
   body.v8indo #title, body.v8indo #titleBtns, body.v8indo #tools, body.v8indo #end { opacity:0; transition:opacity .2s; }
   #v6loja { top:0; left:0; right:0; bottom:0; width:auto; max-height:none; transform:none; padding:0; border:0; box-shadow:none; background:#160d09; overflow:hidden; z-index:20;
@@ -790,7 +797,7 @@
 </form>
 <div id="pEnd" class="panel hide" role="dialog" aria-live="assertive">
   <div id="pBoom"></div>
-  <div class="row"><button id="pAgain" class="btn lava" data-t="newRound">↻ NEW ROUND</button><button id="pReset" class="btn ghost" data-t="changePlayers">CHANGE PLAYERS</button><button id="pUp" class="btn ghost" data-t="surface">▲ SURFACE</button></div>
+  <div class="row"><button id="pAgain" class="btn lava" data-t="newRound">▶ KEEP GOING</button><button id="pReset" class="btn ghost" data-t="changePlayers">CHANGE PLAYERS</button><button id="pUp" class="btn ghost" data-t="surface">▲ SURFACE</button></div>
 </div>
 <div id="oRank" class="hide" aria-live="off"></div>
 <div id="vRes" class="panel hide" role="status"><h2 id="vResT"></h2><ol id="vResList"></ol></div>
@@ -839,7 +846,9 @@
 
 <script src="dados.js"></script>
 <script src="dados-extra.js"></script>   <!-- 24/11: perguntas novas (BANCO3), separadas do dados.js -->
-<script src="dados-ajustes.js"></script>   <!-- 29/11: correções nas perguntas (revisão + wikidata), por cima dos dois de cima -->
+<script src="dados-ajustes.js"></script>
+<script src="perguntas-masmorra.js"></script>
+<script src="masmorra-cena.js"></script>   <!-- 30/11: a cena própria da Masmorra (castelo, salas, portas, animações) -->   <!-- 30/11: perguntas SÓ da Masmorra (BANCO_MASMORRA), não entram no sorteio dos outros modos -->   <!-- 29/11: correções nas perguntas (revisão + wikidata), por cima dos dois de cima -->
 <script>
 /* ================= IDIOMA (EN padrão / PT) ================= */
 const STR = {
@@ -858,7 +867,7 @@ const STR = {
     namesPh:"what the burrow calls you · e.g. Ana, Bia, Caio", namesErr:"Enter 2 to 8 names, separated by commas.",
     round:"BURROW CIRCLE · ROUND {n}", turn:"The cobra is with <b>{a}</b>! Answer to pass it to <b>{b}</b> ↻", pass:"PASS ▶", passPh:"answer to pass the cobra…",
     passed:"{name}! cobra passed", rep2:"{name} was already said · another!", wrong2:"\"{v}\" doesn't count · quick, another!",
-    bite:"SSSNAP! THE COBRA BIT {a}!", bite1:"1 BITE", biteN:"{n} BITES", newRound:"↻ NEW ROUND", changePlayers:"CHANGE PLAYERS",
+    bite:"SSSNAP! THE COBRA BIT {a}!", bite1:"1 BITE", biteN:"{n} BITES", newRound:"▶ KEEP GOING", changePlayers:"CHANGE PLAYERS",
     onlineBtn:"≈ NAJA PARTY ≈", onlineT:"NAJA PARTY · ONLINE", onlineDesc:"Each player on their own phone. You're a mole around the cobra: whoever holds it types an answer to pass it, and everyone watches the typing live.",
     oRound:"NAJA PARTY · ROUND {n}", oYou:"THE COBRA IS WITH <b>YOU</b>! Answer to pass it ↻", oTurn:"The cobra is with <b>{a}</b> · watch the typing live", oNext:"new category in a moment…", oQuit:"◀ LEAVE",
     mStats:"📊 STATS", mCol:"💎 COLLECTION", mHow:"❔ HOW TO PLAY", mCfg:"⚙️ SETTINGS",
@@ -875,14 +884,14 @@ const STR = {
     compBtn:"❤ COMPETITIVE", compLbl:"COMPETITIVE · {n}", compEnd:"COMPETITIVE · GAME OVER", compShare:"COMPETITIVE", compBest:"record {m} m", newRec:"NEW RECORD!",
     noLives:"OUT OF LIVES", timeUp:"TIME'S UP", skip:"Skip", usedAns:"you already used “{name}” here · try another",
     oModo:"Mode", oRod:"Questions", oTipo:"Type", oTempoN:"Time per turn", oTempoC:"Race time", oTempoV:"Time per question", nQ:"{n} questions",
-    m_naja:"🐍 Naja Party", m_corrida:"🏁 Race", m_vel1:"⚡ Speed · first one scores", m_vel2:"⚡ Speed · ranking",
+    m_naja:"🐍 Naja Party", m_corrida:"🏰 Dungeon", m_vel1:"⚡ Speed · first one scores", m_vel2:"⚡ Speed · ranking",
     d_naja:"pass the cobra with an answer before it strikes; whoever takes all the bites is out.",
-    d_corrida:"everyone gets the same prompts; the rarer the answer, the deeper you dig. Deepest when time runs out wins.",
+    d_corrida:"each floor has 3 doors: easy x1 (15 s, −1 ❤), medium x3 (20 s, −2 ❤), hard x5 (25 s, −3 ❤). Wrong guesses are free; running out of a door's time costs lives. Most points when the clock ends (or everyone is out of lives) wins.",
     d_vel1:"one-answer questions (math, capitals, symbols): only the first to get it right scores.",
     d_vel2:"one-answer questions: everyone answers and scores by speed order (1st scores the most).",
     t_contas:"🧮 Math", t_mix:"🎲 Mixed (math, capitals, symbols)",
     oAgain:"↻ PLAY AGAIN", oWaitLeader:"waiting for the leader…", oWinner:"🏆 {a} WINS!", oDraw:"🤝 DRAW!", rPts:"{n} pts", najaOut:"OUT", useLife:"❤ USE A LIFE", usedLife:"{a} used a life ❤", fio:"BY A THREAD", catN:"CATEGORY {n}", newCat:"NEW CATEGORY!",
-    cRound:"RACE", cOut:"OUT OF LIVES · watch the race", cEnd:"time's up! waiting for everyone…", rSpect:"you're watching this match",
+    cRound:"DUNGEON", cOut:"OUT OF LIVES · watch the dungeon", cEnd:"time's up! waiting for everyone…", rSpect:"you're watching this match",
     vRound:"SPEED · {a}/{b}", vHint:"▼ only one answer · be fast ▼", vWrong:"not that · try again", vYou:"✓ you got it in {s} s",
     vAns:"answer: {a}", vNoOne:"nobody got it", voltou:"↻ BACK", voltouHint:"▼ this one's back · no repeated answers ▼",
     deeper:"DEEPER DOWN THERE WAS", couldDig:"YOU COULD HAVE DUG WITH", topFound:"Nothing is deeper than that.", newGem:"✦ NEW IN YOUR COLLECTION", validN:"{n} answers counted for this prompt",
@@ -917,7 +926,7 @@ const STR = {
     namesPh:"como a toca te chama · ex.: Ana, Bia, Caio", namesErr:"Coloque de 2 a 8 nomes, separados por vírgula.",
     round:"RODA DA TOCA · RODADA {n}", turn:"A naja está com <b>{a}</b>! Responda pra passar pra <b>{b}</b> ↻", pass:"PASSAR ▶", passPh:"responda pra passar a naja…",
     passed:"{name}! passou a naja", rep2:"{name} já foi dita · outra!", wrong2:"\"{v}\" não vale · rápido, outra!",
-    bite:"TOMOU BOTE! A NAJA PICOU {a}!", bite1:"1 BOTE", biteN:"{n} BOTES", newRound:"↻ NOVA RODADA", changePlayers:"TROCAR JOGADORES",
+    bite:"TOMOU BOTE! A NAJA PICOU {a}!", bite1:"1 BOTE", biteN:"{n} BOTES", newRound:"▶ CONTINUAR", changePlayers:"TROCAR JOGADORES",
     onlineBtn:"≈ NAJA PARTY ≈", onlineT:"NAJA PARTY · ONLINE", onlineDesc:"Cada um no seu celular. Você é uma toupeira em volta da naja: quem está com ela digita uma resposta pra passar, e todo mundo vê a digitação ao vivo.",
     oRound:"NAJA PARTY · RODADA {n}", oYou:"A NAJA ESTÁ COM <b>VOCÊ</b>! Responda pra passar ↻", oTurn:"A naja está com <b>{a}</b> · olha a digitação ao vivo", oNext:"categoria nova já já…", oQuit:"◀ SAIR",
     mStats:"📊 ESTATÍSTICAS", mCol:"💎 COLEÇÃO", mHow:"❔ COMO JOGAR", mCfg:"⚙️ CONFIGURAÇÕES",
@@ -934,14 +943,14 @@ const STR = {
     compBtn:"❤ COMPETITIVO", compLbl:"COMPETITIVO · {n}", compEnd:"COMPETITIVO · FIM DE JOGO", compShare:"COMPETITIVO", compBest:"recorde {m} m", newRec:"RECORDE NOVO!",
     noLives:"ACABARAM AS VIDAS", timeUp:"ACABOU O TEMPO", skip:"Pular", usedAns:"você já usou “{name}” aqui · tenta outra",
     oModo:"Modo", oRod:"Perguntas", oTipo:"Tipo", oTempoN:"Tempo por vez", oTempoC:"Tempo da corrida", oTempoV:"Tempo por pergunta", nQ:"{n} perguntas",
-    m_naja:"🐍 Naja Party", m_corrida:"🏁 Corrida", m_vel1:"⚡ Velocidade · só o primeiro pontua", m_vel2:"⚡ Velocidade · ranking",
+    m_naja:"🐍 Naja Party", m_corrida:"🏰 Masmorra", m_vel1:"⚡ Velocidade · só o primeiro pontua", m_vel2:"⚡ Velocidade · ranking",
     d_naja:"passe a naja com uma resposta antes do bote; quem levar todos os botes sai.",
-    d_corrida:"todo mundo recebe as mesmas perguntas; quanto mais rara a resposta, mais fundo cava. Ganha quem estiver mais fundo quando o tempo acabar.",
+    d_corrida:"cada andar tem 3 portas: fácil x1 (15 s, −1 ❤), média x3 (20 s, −2 ❤), difícil x5 (25 s, −3 ❤). Errar não custa nada; o tempo da porta acabar tira vida. Ganha quem tiver mais pontos quando o relógio da partida acabar (ou todo mundo ficar sem vida).",
     d_vel1:"perguntas de uma resposta só (contas, capitais, símbolos): só o primeiro que acertar pontua.",
     d_vel2:"perguntas de uma resposta só: todo mundo responde e pontua pela ordem de velocidade (o 1º ganha mais).",
     t_contas:"🧮 Contas", t_mix:"🎲 Misturadas (contas, capitais, símbolos)",
     oAgain:"↻ JOGAR DE NOVO", oWaitLeader:"esperando o líder…", oWinner:"🏆 {a} VENCEU!", oDraw:"🤝 EMPATE!", rPts:"{n} pts", najaOut:"FORA", useLife:"❤ USAR VIDA", usedLife:"{a} usou uma vida ❤", fio:"POR UM FIO", catN:"CATEGORIA {n}", newCat:"CATEGORIA NOVA!",
-    cRound:"CORRIDA", cOut:"SEM VIDAS · acompanhe a corrida", cEnd:"acabou! esperando todo mundo…", rSpect:"você está assistindo essa partida",
+    cRound:"MASMORRA", cOut:"SEM VIDAS · acompanhe a masmorra", cEnd:"acabou! esperando todo mundo…", rSpect:"você está assistindo essa partida",
     vRound:"VELOCIDADE · {a}/{b}", vHint:"▼ uma resposta só · seja rápido ▼", vWrong:"não é isso · tenta de novo", vYou:"✓ você acertou em {s} s",
     vAns:"resposta: {a}", vNoOne:"ninguém acertou", voltou:"↻ VOLTOU", voltouHint:"▼ essa voltou · não vale repetir resposta ▼",
     deeper:"MAIS FUNDO TINHA", couldDig:"DAVA PRA CAVAR COM", topFound:"Mais fundo que isso não existe.", newGem:"✦ NOVA NA SUA COLEÇÃO", validN:"{n} respostas valiam nessa pergunta",
@@ -1500,14 +1509,14 @@ function labelQ(){ $("qTag").textContent = etiqueta(curQ);
   const v = free && !race && VOLTOU, qh = $("qp").querySelector(".qh"); if (qh) qh.textContent = tr(v ? "voltouHint" : "hint");
   $("qLabel").textContent = v ? t + " · " + tr("voltou") : t; $("hDig").textContent = t; nota(curQ); }
 // botão pular: livre = à vontade; competitivo e corrida = 3 por partida
-function pulaBotao(){ const pode = free || race, b = $("bSkip"), lim = comp || race; show("bSkip", pode); $("bar").classList.toggle("pula", pode);
+function pulaBotao(){ const pode = free && !race, b = $("bSkip"), lim = comp || race; show("bSkip", pode); $("bar").classList.toggle("pula", pode);
   b.textContent = lim ? `⏭ ${pulos}` + (comp ? " · −1❤" : "") : "⏭"; b.disabled = lim && pulos <= 0; b.title = tr("skip"); b.setAttribute("aria-label", tr("skip")); }
 // respostas já usadas (livre, competitivo e corrida): a pergunta pode voltar, a resposta não
 const usada = (id, a) => { const s = USADAS.get(id); return !!s && a.chaves.some(k => s.has(k)); };
 function marcaUsada(id, a){ if (!USADAS.has(id)) USADAS.set(id, new Set()); a.chaves.forEach(k => USADAS.get(id).add(k)); }
 // errou: no competitivo (e na corrida com vidas) custa uma vida
 function errou(txt){
-  if ((comp || (race && RACE && RACE.vid)) && vidas > 0) { vidas--; labelQ(); txt += " · −1 ❤"; vib([60, 40, 60]);
+  if (comp && vidas > 0) { vidas--; labelQ(); txt += " · −1 ❤"; vib([60, 40, 60]);   // 30/11: na Masmorra (race) errar não tira vida
     if (race) corridaPublica();
     if (vidas <= 0) { erroResp(txt); return comp ? compFim(tr("noLives")) : corridaSemVida(); } }
   erroResp(txt);
@@ -1675,7 +1684,7 @@ $("pSetup").onsubmit = e => {
 };
 function rodada(){
   if (!PT.saco.length) PT.saco = misturaFamilias(pool().filter(d => d.fam !== "palavras" || d.pad.lang === CFG.lang)); PT.q = getQ(PT.saco.pop()); PT.ch = 0; PT.usadas = new Set(); PT.ativo = true; PT.t = 0; PT.dur = 20 + Math.random()*25;   // 20 a 45 s, ninguém vê
-  PT.vez = PT.prox != null ? PT.prox : PT.primeiro; PT.prox = null; PT.rodadas++; mode = "party";   // depois do bote, começa no vizinho de quem foi picado
+  PT.vez = PT.prox != null ? PT.prox : PT.primeiro; PT.prox = null; PT.marca = null; PT.rodadas++; mode = "party";   // depois do bote, começa no vizinho de quem foi picado
   $("qLabel").textContent = tr("round", { n:PT.rodadas }); $("qTag").textContent = etiqueta(PT.q); $("qText").textContent = qTxt(PT.q); nota(PT.q);
   show("qp", true); show("pEnd", false); show("pbar", true); show("den", true);
   $("pChips").innerHTML = ""; $("pMsg").textContent = ""; $("pIn").value = ""; $("pIn").disabled = false;
@@ -1731,7 +1740,9 @@ $("pbar").addEventListener("submit", e => {
     PT.usadas.add(r.r); guardaCol(PT.q.id, r.r); SOM.passou(); vib(15); const T = TIERS[r.r.tier], rb = T.col === "rainbow";
     $("pChips").insertAdjacentHTML("afterbegin", `<span class="pchip" style="${rb ? "border-color:#ffd257" : `color:${T.col};border-color:${T.col}`}"><span class="${rb ? "rainbow" : ""}">${esc(aTxt(r.r))} · ${L10("tiers")[r.r.tier]}</span></span>`);
     m.className = "ok"; m.textContent = tr("passed", { name:aTxt(r.r) }); burst(T.col, 14);
-    PT.vez = (PT.vez + 1) % PT.nomes.length; vez(); $("pIn").value = "";
+    PT.vez = (PT.vez + 1) % PT.nomes.length; $("pIn").value = "";
+    if (PT.marca != null && PT.vez === PT.marca) { PT.prox = PT.vez; PT.ativo = false; setTimeout(rodada, 700); return; }   // 30/11: ia voltar em quem perdeu vida primeiro = categoria nova
+    vez();
   } else {
     if (r.tipo !== "rep") anotaRecusa(PT.q, v);
     m.className = ""; m.textContent = r.tipo === "rep" ? tr("rep2", { name:aTxt(r.r) }) : tr("wrong2", { v }); SOM.erro(); vib(40);
@@ -1748,7 +1759,15 @@ function bite(){
   burst("#ff5a36", 40); SOM.bote(); vib([120, 60, 220]); if (!REDUZ) tremor = PX*4; vez(true); $("pIn").blur(); show("pbar", false);
   $("pBoom").textContent = tr("bite", { a:PT.nomes[PT.vez].toUpperCase() }); show("pEnd", true); $("pAgain").focus();
 }
-$("pAgain").onclick = rodada;
+// 30/11 (pedido dele): depois da picada a MESMA pergunta segue com o próximo; muda a categoria só antes de voltar em quem foi picado primeiro
+function continuaBote(){
+  if (PT.marca == null) PT.marca = PT.vez;
+  if (PT.prox === PT.marca) return rodada();
+  PT.vez = PT.prox; PT.prox = null; PT.ativo = true; PT.t = 0; PT.dur = 20 + Math.random()*25; mode = "party";
+  show("pEnd", false); show("pbar", true); $("pMsg").textContent = ""; $("pIn").value = ""; $("pIn").disabled = false;
+  $("najaC").classList.add("shk"); vez(); layoutDen(); $("pIn").focus();
+}
+$("pAgain").onclick = continuaBote;
 $("pReset").onclick = () => { $("pNames").value = PT.nomes.join(", "); partySetup(); };
 $("pUp").onclick = () => location.reload();
 
@@ -1822,9 +1841,11 @@ function oAssume(pl, velho){
   FB.set(oRef(ON.code + "/meta/host"), ON.uid).then(() => { ON && (ON.tentouT = 0); }).catch(() => {}).finally(() => { if (ON) ON.assumindo = false; });   // recusado = o Firebase ainda vê o líder (tenta de novo em 8 s)
 }
 // o novo líder vira o juiz: liga o relógio do bote; se o líder caiu no meio de um bote, começa a rodada nova
-function oViraJuiz(g){ oMarca(ON.room.live); if (g.phase === "bite") { ON.biting = true; setTimeout(() => oRodada(g.bit), 2500); } else oRelogio(); }
+function oViraJuiz(g){ oMarca(ON.room.live); if (g.phase === "bite") { ON.biting = true; setTimeout(() => oDepoisBote(g.bit), 2500); } else oRelogio(); }
 async function oSai(fechou){
-  if (!ON) return; if (ON.jogo) oLimpaCena(false); show("bVida", false); show("oFim", false); show("vRes", false);   // o ranking final fica na tela depois da partida (ON.jogo já é false): fecha sempre const o = ON; ON = null; if (o.off) o.off(); if (o.tick) clearInterval(o.tick); if (o.vigia) clearInterval(o.vigia);
+  if (!ON) return; if (ON.jogo) oLimpaCena(false); show("bVida", false); show("oFim", false); show("vRes", false);   // o ranking final fica na tela depois da partida (ON.jogo já é false): fecha sempre
+  // started = false: a partida online marcou "começou"; sem desmarcar, a Cavada não começa depois de sair
+  const o = ON; ON = null; started = false; if (o.off) o.off(); if (o.tick) clearInterval(o.tick); if (o.vigia) clearInterval(o.vigia);
   try { await FB.remove(oRef(`${o.code}/players/${o.uid}`)); await FB.remove(oRef(`${o.code}/live/${o.uid}`));
     const sobra = Object.keys(((o.room || {}).players) || {}).filter(u => u !== o.uid).length;
     if (!fechou && o.host === o.uid && !sobra) await FB.update(oRef(o.code), { meta:null, game:null }); } catch (e) {}   // líder sozinho saiu = apaga a sala
@@ -1885,7 +1906,7 @@ function oTick(){
   if (f >= 1) { ON.biting = true; const quem = g.turn, nb = ((g.bites || {})[quem] || 0) + 1, vid = (g.cfg && g.cfg.vidas) || 0;   // BOTE
     const sai = vid > 0 && nb >= vid;   // levou todos os botes que valiam = está fora
     FB.update(oGame(), { phase:"bite", bit:quem, ["bites/" + quem]:nb, ...(sai ? { ["out/" + quem]:true } : {}) });
-    return setTimeout(() => oRodada(quem), 4200); }
+    return setTimeout(() => oDepoisBote(quem), 4200); }
   const heat = Math.max(0, Math.min(3, f*4 | 0)); if (heat !== (g.heat || 0)) FB.update(oGame(), { heat });   // a naja fica mais agitada
 }
 // rodada nova: categoria nova e a naja começa com o VIZINHO de quem tomou o bote (pra não punir a mesma pessoa de cara)
@@ -1909,20 +1930,35 @@ function oRodada(quem){
   if (g.order.length > 1 && vivos.length <= 1) return FB.update(oGame(), { phase:"fim", vence:vivos[0] || null });
   quem = oProx(g, quem);
   oMarca(ON.room.live); oRelogio(); ON.t0 += CENA_MS;   // o relógio só começa depois da cena de categoria nova
-  FB.update(oGame(), { turn:quem, q:oSorteia(), round:g.round + 1, phase:"go", heat:0, used:null, fb:null, bit:null, fio:null, qStart:quem, voltas:0, gastou:null });
+  FB.update(oGame(), { turn:quem, q:oSorteia(), round:g.round + 1, phase:"go", heat:0, used:null, fb:null, bit:null, fio:null, qStart:quem, voltas:0, gastou:null, marca:null });
 }
 // a naja vai pra "prox": vê se é hora de trocar a categoria (sem bote e sem tirar vida)
-// - todo mundo (vivo) já gastou vida nessa categoria e a naja voltou em quem gastou = categoria nova (30/11: antes bastava 1 pessoa)
+// - a naja ia voltar (ou passar) em quem perdeu vida PRIMEIRO nesta categoria (g.marca) = categoria nova (30/11 noite)
 // - ninguém gastou: depois de 2 voltas completas (contadas a partir de quem começou a categoria, g.qStart) = categoria nova
+// 30/11 (noite, pedido dele): o PRIMEIRO que perde vida na categoria (picada ou USAR VIDA) vira a "marca" (g.marca).
+// A pergunta segue pros próximos (acertando ou não) e, quando a naja ia voltar (ou passar) na marca, a categoria muda antes.
+function oPassaMarca(g, de, para, marca){
+  const o = g.order, n = o.length, i = o.indexOf(de), j = o.indexOf(para); if (!marca || i < 0 || j < 0) return false;
+  for (let k = 1; k <= n; k++) { const x = (i + k) % n; if (o[x] === marca) return true; if (x === j) return false; } return false;
+}
 function oPassa(g, prox, upd, gastouAgora){
-  const pl = ON.room.players || {}, gastou = { ...(g.gastou || {}), ...(gastouAgora ? { [gastouAgora]:true } : {}) };
+  const pl = ON.room.players || {}, marca = g.marca || gastouAgora || null;
   let qs = g.qStart, voltas = g.voltas || 0;
   if (!qs || !pl[qs] || (g.out || {})[qs]) { qs = prox; voltas = 0; upd.qStart = prox; }   // quem começou saiu: conta a partir de agora
   else if (prox === qs) voltas++;
-  const todosGastaram = najaVivos(g).every(u => gastou[u]);   // 30/11 (pedido dele): só troca quando TODO MUNDO vivo já usou vida nesta categoria
-  if ((gastou[prox] && todosGastaram) || voltas >= 2) { Object.assign(upd, { q:oSorteia(), used:null, gastou:null, voltas:0, qStart:prox }); ON.t0 = performance.now() + CENA_MS; }   // categoria nova: relógio depois da cena
-  else { upd.voltas = voltas; if (gastouAgora) upd["gastou/" + gastouAgora] = true; }
+  if (oPassaMarca(g, g.turn, prox, marca) || voltas >= 2) { Object.assign(upd, { q:oSorteia(), used:null, marca:null, gastou:null, voltas:0, qStart:prox }); ON.t0 = performance.now() + CENA_MS; }   // categoria nova: relógio depois da cena
+  else { upd.voltas = voltas; if (marca && !g.marca) upd.marca = marca; }
   return upd;
+}
+// depois da picada: a mesma pergunta vai pro próximo, a não ser que ele seja (ou passe) a marca = categoria nova
+function oDepoisBote(quem){
+  if (!ON || ON.host !== ON.uid || !ON.room || !ON.room.game) return;
+  const g = ON.room.game, vivos = najaVivos(g);
+  if (g.order.length > 1 && vivos.length <= 1) return FB.update(oGame(), { phase:"fim", vence:vivos[0] || null });
+  const prox = oProx(g, quem), marca = g.marca || quem;
+  if (oPassaMarca(g, quem, prox, marca)) return oRodada(quem);
+  oMarca(ON.room.live); oRelogio();
+  FB.update(oGame(), { turn:prox, phase:"go", heat:0, fb:null, bit:null, fio:null, marca, voltas:0, qStart:prox });
 }
 // USAR VIDA: quem está com a naja gasta 1 ❤ e ela passa pro próximo, com o relógio cheio.
 // Gastou a última = "por um fio" (g.fio): quando o próximo acertar, a naja VOLTA pra ele, que tem que acertar (senão o bote tira ele).
@@ -2231,7 +2267,8 @@ function oTela(r){
   nj.style.transform = `rotate(${(4 + 9*Math.abs(Math.cos(a)) + heat*2).toFixed(1)}deg)`;   // aponta: inclina pro lado pra onde está olhando (o espelho já vira o lado)
   nj.style.top = `calc(var(--dh, 300px) * .015 - var(--ds, 300px) * ${(30 + heat*5) / 200})`;   // a base da naja fica sempre no meio do buraco (no PC e no celular)
   nj.style.setProperty("--spd", [1.1, .7, .4, .18][heat] + "s"); nj.classList.toggle("shk", g.phase === "go");
-  if (g.phase === "bite" && ON.bitR !== g.round) { ON.bitR = g.round; const s = DEN ? DEN.s : 300;   // o bote
+  const bk = g.round + "|" + g.bit + "|" + ((g.bites || {})[g.bit] || 0);   // 30/11: várias picadas na mesma categoria, cada uma anima
+  if (g.phase === "bite" && ON.bitR !== bk) { ON.bitR = bk; const s = DEN ? DEN.s : 300;   // o bote
     const bw = DEN && DEN.w || s, bh = DEN && DEN.h || s;
     nj.style.translate = `${Math.round(Math.cos(a)*bw*.27)}px ${Math.round(Math.sin(a)*bh*.27)}px`; setTimeout(() => nj.style.translate = "0px 0px", 280);
     const f = $("flash"); f.classList.remove("go"); void f.offsetWidth; f.classList.add("go"); burst("#ff5a36", 40); inp.blur();
@@ -2250,7 +2287,8 @@ $("oCreate").onclick = () => { const n = oNome(); if (n) oEntra(null, n, true); 
 $("oJoinB").onclick = () => { const n = oNome(); if (!n) return; const c = $("oCode").value.trim().toUpperCase();
   if (!/^[A-Z]{4}$/.test(c)) return oSay("oSetupMsg", "oErrCode"); oEntra(c, n, false); };
 ["oName","oCode"].forEach(id => $(id).addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); $("oJoinB").click(); } }));
-$("oLivesSel").onchange = e => FB.update(oRef(ON.code + "/meta"), { lives:+e.target.value });
+$("oLivesSel").onchange = e => { if (ON && oCfg().modo === "corrida") { oCfg().vidasM = +e.target.value; return oCfgMuda(); }   // Masmorra: vidas na config da partida (o meta só aceita 1 a 5)
+  FB.update(oRef(ON.code + "/meta"), { lives:+e.target.value }); };
 $("oTemaSel").onchange = e => { ON.tema = e.target.value; ON.saco = null; };   // tema novo = saco novo
 $("oStartB").onclick = () => { const pl = ON.room.players || {}, ids = Object.keys(pl).sort((a, b) => pl[a].joined - pl[b].joined);
   if (ids.length < 2) return;
@@ -2264,8 +2302,8 @@ $("oCopyB").onclick = async () => { try { await navigator.clipboard.writeText($(
   $("oCopyB").textContent = tr("oCopied"); setTimeout(() => $("oCopyB").textContent = tr("oCopy"), 1500); };
 
 /* ================= v5: escolha do modo online, fim da partida, CORRIDA e VELOCIDADE ================= */
-const MODOS = ["naja","corrida","vel1","vel2"], TEMPOS = { naja:[15,25,40], corrida:[60,120,180,300], vel1:[5,8,10,15,20], vel2:[5,8,10,15,20] },
-  TEMPO_PAD = { naja:25, corrida:120, vel1:10, vel2:10 };
+const MODOS = ["naja","corrida","vel1","vel2"], TEMPOS = { naja:[15,25,40], corrida:[240,300,360,420,480,540], vel1:[5,8,10,15,20], vel2:[5,8,10,15,20] },
+  TEMPO_PAD = { naja:25, corrida:240, vel1:10, vel2:10 };
 const ehVel = m => m === "vel1" || m === "vel2";
 // cada celular grava o seu placar em live/ID/c (corrida) ou live/ID/vl (velocidade), marcado com o id da partida (gid);
 // o que sobrou de uma partida anterior é ignorado, então ninguém precisa apagar nada da pasta dos outros
@@ -2281,13 +2319,17 @@ function oLobbyModo(r, lider){
     if (ts.dataset.k !== c.modo) { ts.dataset.k = c.modo; ts.innerHTML = TEMPOS[c.modo].map(s => `<option value="${s}">${fmtTempo(s)}</option>`).join(""); }
     ms.value = c.modo; ts.value = c.tempo; $("oRodSel").value = c.rod; $("oTipoSel").value = c.tipo;
   }
-  show("oModoL", lider); show("oTempoL", lider); show("oRodL", lider && vel); show("oTipoL", lider && vel); show("oLivesL", !vel); if (vel) show("oTemaL", false);
+  const masm = c.modo === "corrida";   // 30/11: a Corrida virou MASMORRA (tempo por porta e 5 vidas fixas)
+  show("oModoL", lider); show("oTempoL", lider); show("oRodL", lider && vel); show("oTipoL", lider && vel); show("oLivesL", !vel); if (vel || masm) show("oTemaL", false);
   $("oTempoT").textContent = tr(c.modo === "naja" ? "oTempoN" : c.modo === "corrida" ? "oTempoC" : "oTempoV");
-  const vid = +r.meta.lives || 0;
-  $("oModoDesc").textContent = `${tr("m_" + c.modo)} · ${fmtTempo(c.tempo)}${vel ? ` · ${tr("nQ", { n:c.rod })}` : ` · ❤ ${vid || "∞"}`} — ${tr("d_" + c.modo)}`;
+  // 30/11 (pedido dele): na Masmorra as vidas são 5, 6, 7, 8, 9 ou ∞ (na Naja Party continuam 1 a 5 ou ∞)
+  const ls = $("oLivesSel"), lk = masm ? "m" : "n";
+  if (ls.dataset.k !== lk) { ls.dataset.k = lk; ls.innerHTML = (masm ? [5,6,7,8,9] : [1,2,3,4,5]).map(n => `<option value="${n}">${n}</option>`).join("") + `<option value="0">∞</option>`; }
+  const vid = masm ? (c.vidasM ?? MASM_VIDAS) : (+r.meta.lives || 0); ls.value = String(vid);
+  $("oModoDesc").textContent = masm ? `${tr("m_" + c.modo)} · ${fmtTempo(c.tempo)} · ❤ ${vid || "∞"} — ${tr("d_" + c.modo)}` : `${tr("m_" + c.modo)} · ${fmtTempo(c.tempo)}${vel ? ` · ${tr("nQ", { n:c.rod })}` : ` · ❤ ${vid || "∞"}`} — ${tr("d_" + c.modo)}`;
 }
 function oCfgMuda(){ if (!ON || ON.host !== ON.uid) return; FB.update(oRef(ON.code + "/game"), { cfg:oCfg() }); oDesenha(ON.room); }
-$("oModoSel").onchange = e => { const c = oCfg(); c.modo = e.target.value; c.tempo = TEMPO_PAD[c.modo]; oCfgMuda(); };
+$("oModoSel").onchange = e => { const c = oCfg(); c.modo = e.target.value; c.tempo = TEMPO_PAD[c.modo]; if (c.modo === "corrida" && c.vidasM == null) c.vidasM = MASM_VIDAS; oCfgMuda(); };
 $("oTempoSel").onchange = e => { oCfg().tempo = +e.target.value; oCfgMuda(); };
 $("oRodSel").onchange = e => { oCfg().rod = +e.target.value; oCfgMuda(); };
 $("oTipoSel").onchange = e => { oCfg().tipo = e.target.value; oCfgMuda(); };
@@ -2295,7 +2337,8 @@ $("oTipoSel").onchange = e => { oCfg().tipo = e.target.value; oCfgMuda(); };
 function oLimpaCena(lobby = true){
   if (ON) { ON.jogo = false; ON.velR = null; ON.velResR = null; ON.fimR = null; ON.velFim = null; ON.velPrim = null; ON.fimMandado = null; }
   race = false; RACE = null; free = false; comp = false;
-  ["toca","qp","bar","den","pbar","oRank","vRes","cdown","card","hud","oQuit","oBoom","bSurface","oFim","end","bSkip","cena"].forEach(id => show(id, false));
+  try { MASM_CENA.para(); } catch (e) {} document.body.classList.remove("masmorra"); if (ON) ON.masmFimT = 0;
+  ["toca","qp","bar","den","pbar","oRank","vRes","cdown","card","hud","oQuit","oBoom","bSurface","oFim","end","bSkip","cena","masm"].forEach(id => show(id, false));
   document.body.classList.remove("party", "toca", "fim"); $("bar").classList.remove("pula");
   const qh = $("qp").querySelector(".qh"); if (qh) qh.textContent = tr("hint");
   tw = null; lines = null; chip = null; happy = false; score = 0; log = []; moleD = -SURF; mode = "title";
@@ -2309,9 +2352,14 @@ function oEntraCena(){
 // fim da partida (todos os modos): ranking, vencedor e "jogar de novo" pro líder
 function oFimTela(r){
   const g = r.game, pl = r.players || {}, lv = r.live || {}, eu = ON.uid, nm = u => (pl[u] || {}).name || "?";
+  if (g.modo === "corrida" && ON.jogo) {   // 30/11: Masmorra — espera as portas fecharem (só na tela local; o banco não muda)
+    if (!ON.masmFimT) { ON.masmFimT = performance.now(); try { if (RACE && !RACE.acabou && !RACE.fechando) corridaFimTempo(); } catch (e) {} }
+    const resta = 1500 - (performance.now() - ON.masmFimT);
+    if (resta > 0) { clearTimeout(ON.masmFimTO); ON.masmFimTO = setTimeout(() => { if (ON && ON.room && ON.room.game && ON.room.game.phase === "fim") oFimTela(ON.room); }, resta + 30); return; }
+  }
   if (ON.jogo) oLimpaCena(false);
   let lista;
-  if (g.modo === "corrida") lista = g.order.map(u => { const d = (oViva(lv, u, "c", g) || {}).d || 0; return { u, v:d, txt:`${fmtL(d)} m` }; });
+  if (g.modo === "corrida") lista = g.order.map(u => { const x = oViva(lv, u, "c", g) || {}, d = x.d || 0; return { u, v:d, txt:`${tr("rPts", { n:fmtL(d) })} · ${tr("mAndar", { n:x.n || 0 })}` }; });
   else if (ehVel(g.modo)) lista = g.order.map(u => ({ u, v:(g.pts || {})[u] || 0, txt:tr("rPts", { n:(g.pts || {})[u] || 0 }) }));
   else { const vid = (g.cfg && g.cfg.vidas) || 0;
     lista = g.order.map(u => { const b = (g.bites || {})[u] || 0; return { u, v:u === g.vence ? 1e9 : -b, txt:u === g.vence ? "🏆" : (g.out || {})[u] ? tr("najaOut") : vid ? "❤".repeat(Math.max(0, vid - b)) : tr(b === 1 ? "bite1" : "biteN", { n:b }) }; }); }
@@ -2328,55 +2376,152 @@ $("oFimSair").onclick = () => oSai(false);
 function oRankDesenha(titulo, linhas){ $("oRank").innerHTML = `<div class="rt">${titulo}</div>` + linhas.map((x, i) =>
   `<div class="rl${x.me ? " me" : ""}${x.out ? " out" : ""}"><b>${i + 1}</b><span>${esc(x.nome)}</span><em>${x.txt}</em></div>`).join(""); show("oRank", true); }
 
-/* ----- CORRIDA: as mesmas perguntas pra todo mundo; cada um cava no seu ritmo; quem estiver mais fundo no fim ganha ----- */
+/* ----- MASMORRA (30/11, pedido dele: substitui a CORRIDA; o id do modo continua "corrida" pra não mexer nas regras do Firebase) -----
+   Cada um joga no seu ritmo. A cada andar: 3 portas. Fácil x1 (15 s, −1 ❤), média x3 (20 s, −2 ❤), difícil x5 (25 s, −3 ❤).
+   Errar não custa nada; o tempo da porta acabar tira as vidas dela. Começa com 5 ❤; acabou = fora. Ganha quem fizer mais pontos.
+   Perguntas: BANCO_MASMORRA (perguntas-masmorra.js), só daqui. Na versão 1 só vale o que está na lista (não confere na Wikipédia). */
+const MASM_VIDAS = 5;
+const PORTAS = [{ nv:"facil", mult:1, seg:15, vid:1, cor:"#86c24f" }, { nv:"media", mult:3, seg:20, vid:2, cor:"#f2a93b" }, { nv:"dificil", mult:5, seg:25, vid:3, cor:"#ff5a36" }];
+const MASM_Q = {};
+// a cena recebe do jogo: o bicho vestido, os textos, "menos animação", as portas e os desenhos da sala secreta
+if (window.MASM_CENA) {   // se masmorra-cena.js não carregar, os outros modos continuam funcionando
+MASM_CENA.opcoes({ bicho:(pose, esc) => V6.bicho(pose, esc), tr:(k, v) => tr(k, v), reduz:REDUZ,
+  cores:{ facil:PORTAS[0].cor, media:PORTAS[1].cor, dificil:PORTAS[2].cor }, portas:PORTAS.map(({ nv, mult, seg, vid }) => ({ nv, mult, seg, vid })),
+  extras:{ naja:() => { const c = document.createElement("canvas"); sPaint(c, naja(), 4); return c; }, toupeiraAntiga:() => V6.bicho(undefined, 4, { bicho:"toupmarrom" }) } });
+MASM_CENA.monta(document.body);
+}
+const masmLiga = () => { document.body.classList.add("masmorra"); MASM_CENA.mostra(true); MASM_CENA.redimensiona(innerWidth, innerHeight); masmPosRank(); };
+// no celular o ranking fica na parede, logo acima das portas (embaixo fica a toupeira): guarda a altura do topo das portas
+const masmPosRank = () => { try { const y = MASM_CENA.layout(innerWidth, innerHeight).portas[0].y; document.body.style.setProperty("--masmPortaY", y + "px"); document.body.classList.toggle("masmBaixa", y - 230 < 90); } catch (e) {} };
+addEventListener("resize", () => { if (document.body.classList.contains("masmorra")) masmPosRank(); });
+function masmSorteia(nv){   // sem repetir na partida; acabou o saco = embaralha de novo
+  const B = typeof BANCO_MASMORRA === "undefined" ? [] : BANCO_MASMORRA;
+  if (!RACE.sacos[nv] || !RACE.sacos[nv].length) RACE.sacos[nv] = embaralha(B.filter(p => p.nv === nv && (CFG.lang === "pt" || p.en)).map(p => p.id));
+  const id = RACE.sacos[nv].pop(); if (!id) return null;
+  return MASM_Q[id] || (MASM_Q[id] = prepara(B.find(p => p.id === id), { fechada:true }));
+}
 function corridaComeca(ids, c){   // só o líder
-  const t0 = FB.now() + 6000, seq = []; ON.saco = null;
-  for (let i = 0; i < 90; i++) seq.push(oSorteia());
-  FB.update(oRef(ON.code), { "meta/state":"play", game:{ modo:"corrida", cfg:c, order:ids, round:1, phase:"go", seq, t0, gid:t0, fim:t0 + c.tempo*1000 } });
+  const t0 = FB.now() + 6000; c.tempo = Math.max(240, c.tempo || 240); c.vidas = c.vidasM ?? MASM_VIDAS;
+  FB.update(oRef(ON.code), { "meta/state":"play", game:{ modo:"corrida", cfg:c, order:ids, round:1, phase:"go", t0, gid:t0, fim:t0 + c.tempo*1000 } });
   oGarante();
 }
 function corridaTela(r){
   const g = r.game, eu = ON.uid, joga = g.order.includes(eu), pl = r.players || {}, lv = r.live || {}, vid = g.cfg.vidas || 0;
   if (!ON.jogo) { ON.jogo = true; oEntraCena();
-    if (joga) corridaEntra(g); else { $("cdown").innerHTML = tr("rSpect"); show("cdown", true); } }
-  oRankDesenha(`🏁 ${tr("cRound")}`, g.order.filter(u => pl[u]).map(u => { const x = oViva(lv, u, "c", g) || {}, v = x.v ?? vid;
-    return { nome:pl[u].name, me:u === eu, out:!!(vid && x.x && !v), d:x.d || 0, txt:`${fmtL(x.d || 0)} m${vid ? " " + "❤".repeat(Math.max(0, v)) : ""}` }; }).sort((a, b) => b.d - a.d));
+    if (joga) corridaEntra(g); else { masmLiga(); MASM_CENA.assistir(); $("cdown").innerHTML = tr("rSpect"); show("cdown", true); } }
+  oRankDesenha(`🏰 ${tr("cRound")}`, g.order.filter(u => pl[u]).map(u => { const x = oViva(lv, u, "c", g) || {}, v = x.v ?? vid;
+    return { nome:pl[u].name, me:u === eu, out:!!(vid && x.x && !v), d:x.d || 0, txt:`${tr("rPts", { n:fmtL(x.d || 0) })}${vid ? " " + "❤".repeat(Math.max(0, v)) : ""}` }; }).sort((a, b) => b.d - a.d));
   if (ON.host === eu) corridaTick(g);
 }
 function corridaEntra(g){
-  race = true; free = false; comp = false; RACE = { g, i:-1, t0:g.t0, fim:g.fim, tot:(g.fim - g.t0) / 1000, vid:(g.cfg.vidas || 0) > 0, acabou:false };
-  vidas = g.cfg.vidas || 0; pulos = 3; score = 0; log = []; qi = -1; USADAS.clear(); tw = null; lines = null; chip = null; lastCd = 0;
-  $("squares").innerHTML = ""; $("hDig").textContent = tr("cRound"); moleD = -SURF; mode = "dive"; hopV = -320;
-  desce(0, () => { mode = "raceWait"; show("hud", true); corridaPublica(); });
+  race = true; free = false; comp = false; RACE = { g, i:-1, t0:g.t0, fimTotal:g.fim, fim:g.fim, tot:15, vid:(g.cfg.vidas || 0) > 0, acabou:false, andar:0, porta:null, sacos:{} };
+  vidas = g.cfg.vidas || 0; pulos = 0; score = 0; log = []; qi = -1; USADAS.clear(); tw = null; lines = null; chip = null; lastCd = 0;
+  $("squares").innerHTML = ""; $("hDig").textContent = tr("cRound"); moleD = -SURF; hopV = 0;
+  masmLiga(); MASM_CENA.novaPartida(); RACE.vidasMax = vidas;
+  const falta = RACE.t0 - FB.now(); if (falta > 1500) MASM_CENA.entrada(Math.min(5000, falta - 300));   // a toupeira sai da terra e entra no castelo (dentro da contagem)
+  mode = "raceWait"; corridaPublica();
 }
 function corridaEspera(){   // contagem até a largada (o relógio é o do servidor, igual pra todo mundo)
   const s = (RACE.t0 - FB.now()) / 1000;
   if (s > 0) { const n = Math.ceil(s); $("cdown").innerHTML = tr("count", { n }); show("cdown", true); if (n !== lastCd) { lastCd = n; if (n <= 3) SOM.conta(false); } return; }
   show("cdown", false); SOM.conta(true); corridaProx();
 }
+const masmRelogio = () => { const s = Math.max(0, Math.ceil((RACE.fimTotal - FB.now()) / 1000)); return `⏱ ${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
+const masmTopo = () => `${tr("mAndar", { n:RACE.andar })} · ${RACE.vid ? "❤".repeat(Math.max(0, vidas)) : "❤ ∞"} · ${masmRelogio()}`;
+// andar novo: mostra as 3 portas (o relógio só corre depois de escolher)
 function corridaProx(){
   if (!RACE || RACE.acabou) return;
-  RACE.i++; qi = RACE.i; const seq = RACE.g.seq; curQ = getQ(seq[RACE.i % seq.length]);
-  lines = null; chip = null; labelQ(); $("qText").textContent = qTxt(curQ); show("qp", true);
-  ask((RACE.fim - FB.now()) / 1000);
+  if (FB.now() >= RACE.fimTotal) return corridaFimTempo();
+  if (RACE.fechando) return;
+  RACE.andar++; RACE.porta = null; RACE.fim = RACE.fimTotal; mode = "porta";
+  ["qp","bar","bSkip","masm"].forEach(id => show(id, false)); $("hDig").textContent = masmTopo(); masmRodape();
+  MASM_CENA.portas(RACE.andar, vidas, RACE.vidasMax || vidas, !RACE.vid, i => masmEscolhe(i));   // a cena desenha a sala do andar e espera o clique
+  try { document.activeElement.blur(); } catch (e) {} RACE.portaT = performance.now();   // sem foco automático: um Enter atrasado não abre porta sozinho
 }
-function corridaAcertou(a){   // a toupeira cava enquanto a próxima pergunta já aparece (resposta rara não custa tempo de animação)
-  const T = TIERS[a.tier], entrada = { id:curQ.id, k:a.chaves[0], n:a.nome, ne:a.en || null, t:a.tier };
-  score += T.pts; log.push(entrada); placarPop(T); burst(T.col, 18); SOM.pousa(a.tier); vib(25); happy = true;
-  guardaCol(curQ.id, a); EST.tiers[a.tier] = (EST.tiers[a.tier] || 0) + 1; grava(KEY.est, EST);
-  tween((tw ? tw.to : moleD) + T.m, .9 + Math.sqrt(T.m / 100)*.35, null);
-  corridaPublica(); corridaProx();
-  chip = { text:`“${aTxt(a).toUpperCase()}” +${T.pts}`, col:T.col };
+// embaixo, enquanto escolhe a porta: "ESCOLHA UMA PORTA · ⏱ 3:12 · 1.240 pts"
+function masmRodape(){ if (!RACE || mode !== "porta") return; $("cdown").innerHTML = `${tr("mEscolha")} · ${masmRelogio()} · ${tr("rPts", { n:fmtL(score) })}`; show("cdown", true); }
+const masmTem = nv => typeof BANCO_MASMORRA !== "undefined" && BANCO_MASMORRA.some(p => p.nv === nv && (CFG.lang === "pt" || p.en));
+function masmEscolhe(i){
+  if (!RACE || RACE.acabou || mode !== "porta" || performance.now() - (RACE.portaT || 0) < 400) return false;   // false = a cena deixa tocar de novo
+  const P = PORTAS[i], Q = masmSorteia(P.nv); if (!Q) return false;
+  RACE.porta = P; RACE.portaI = i; RACE.i++; qi = RACE.i; curQ = Q; lines = null; chip = null; SOM.clique(); show("masm", false); show("cdown", false);
+  $("qTag").textContent = etiqueta(curQ); $("qLabel").textContent = masmTopo(); $("hDig").textContent = masmTopo();
+  $("qText").textContent = qTxt(curQ); nota(curQ); show("qp", true);
+  RACE.tot = P.seg; RACE.fim = Math.min(FB.now() + P.seg*1000, RACE.fimTotal); ask((RACE.fim - FB.now()) / 1000);
+  show("bSkip", false); $("bar").classList.remove("pula");
 }
-function corridaPublica(){ if (!ON || !RACE) return; FB.update(oRef(`${ON.code}/live/${ON.uid}`), { c:{ g:RACE.g.gid, d:score*10, v:vidas, n:log.length, x:RACE.acabou ? 1 : 0 } }); }
-function corridaParou(txt){ RACE.acabou = true; mode = "raceFim"; ["bar","qp","bSkip"].forEach(id => show(id, false)); $("cdown").innerHTML = txt; show("cdown", true); corridaPublica(); }
-function corridaSemVida(){ if (!RACE || RACE.acabou) return; SOM.sem(); corridaParou(tr("cOut")); }
-function corridaAcabou(){ if (!RACE || RACE.acabou) return; SOM.sem(); vib(60); corridaParou(tr("cEnd")); }
-function corridaTick(g){   // líder: fecha quando o tempo acabou (com folga) ou todo mundo já parou
+function corridaAcertou(a){   // pontos da raridade × multiplicador da porta; desce e abre o próximo andar
+  const T = TIERS[a.tier], P = RACE.porta || PORTAS[0], pts = T.pts*P.mult, entrada = { id:curQ.id, k:a.chaves[0], n:a.nome, ne:a.en || null, t:a.tier };
+  RACE.fim = RACE.fimTotal; mode = "raceMsg"; show("bar", false); $("ans").blur();
+  score += pts; log.push(entrada); SOM.pousa(a.tier); vib(25); happy = true; show("qp", false);
+  EST.tiers[a.tier] = (EST.tiers[a.tier] || 0) + 1; grava(KEY.est, EST);
+  $("cdown").innerHTML = `“${esc(aTxt(a))}” · <b>${L10("tiers")[a.tier]}</b> · ${T.pts} × ${P.mult} = +${pts}`; show("cdown", true);
+  corridaPublica(); MASM_CENA.abre(RACE.portaI ?? 0, T.col).then(masmSegue);
+}
+const masmSegue = () => { if (RACE && !RACE.acabou && !RACE.fechando && mode === "raceMsg") corridaProx(); };
+function corridaPublica(){ if (!ON || !RACE) return; FB.update(oRef(`${ON.code}/live/${ON.uid}`), { c:{ g:RACE.g.gid, d:score, v:vidas, n:RACE.andar || 0, x:RACE.acabou ? 1 : 0 } }); }
+function corridaParou(txt){ RACE.acabou = true; RACE.fim = Infinity; RACE.fimTotal = Infinity; mode = "raceFim"; ["bar","qp","bSkip","masm"].forEach(id => show(id, false)); $("cdown").innerHTML = txt; show("cdown", true); corridaPublica(); }
+function corridaSemVida(){ if (!RACE || RACE.acabou) return; SOM.sem(); corridaParou(`${tr("cOut")} · ${tr("rPts", { n:fmtL(score) })} · ${tr("mAndar", { n:RACE.andar })}`); }
+// o tempo da porta acabou: perde as vidas dela (fácil 1, média 2, difícil 3) e vai pro próximo andar
+function corridaFimTempo(){ if (!RACE || RACE.acabou || RACE.fechando) return; RACE.fechando = true; SOM.sem(); vib(60);
+  mode = "raceMsg"; RACE.fim = Infinity; ["bar","qp","bSkip"].forEach(id => show(id, false)); $("ans").blur();
+  const txt = `${tr("cEnd")} · ${tr("rPts", { n:fmtL(score) })} · ${tr("mAndar", { n:RACE.andar })}`;
+  MASM_CENA.fecha().then(() => { if (RACE && !RACE.acabou) corridaParou(txt); }); }
+function corridaAcabou(){
+  if (!RACE || RACE.acabou) return;
+  if (FB.now() >= RACE.fimTotal) return corridaFimTempo();   // acabou o relógio da partida
+  if (mode !== "ask") return;
+  const P = RACE.porta || PORTAS[0]; RACE.fim = RACE.fimTotal; mode = "raceMsg"; show("bar", false); $("ans").blur();
+  log.push(null); SOM.sem(); vib([60, 40, 60]); show("qp", false);
+  const antes = vidas; if (RACE.vid) vidas = Math.max(0, vidas - P.vid);
+  $("cdown").innerHTML = `${tr("mTempo")}${RACE.vid ? ` · −${P.vid} ❤` : ""}`; show("cdown", true); corridaPublica();
+  if (RACE.vid && vidas <= 0) RACE.fechando = true;   // última vida: depois do golpe as portas fecham
+  MASM_CENA.dano(MASM_CENA.sala(), antes, vidas).then(() => {
+    if (!RACE || RACE.acabou) return;
+    if (RACE.vid && vidas <= 0) return MASM_CENA.fecha().then(() => { if (RACE && !RACE.acabou) { RACE.fechando = false; corridaSemVida(); } });
+    if (RACE.fechando) return;
+    MASM_CENA.abre(RACE.portaI ?? 0, null).then(masmSegue);
+  });
+}
+function corridaTick(g){   // líder: fecha quando todo mundo já parou (sem vidas ou saiu)
   if (g.phase !== "go" || ON.fimMandado === g.t0) return;
   const pl = ON.room.players || {}, lv = ON.room.live || {}, ativos = g.order.filter(u => pl[u]);
   if (FB.now() >= g.fim + 2500 || (ativos.length && ativos.every(u => (oViva(lv, u, "c", g) || {}).x))) { ON.fimMandado = g.t0; FB.update(oGame(), { phase:"fim" }); }
 }
+// as 3 portas (tela simples de pedra; o desenho caprichado vem depois)
+(function(){
+  const d = document.createElement("div"); d.id = "masm"; d.className = "hide"; d.setAttribute("role", "dialog");
+  d.innerHTML = `<div class="mTopo"></div><div class="mTit"></div><div class="mPortas">` + PORTAS.map((P, i) =>
+    `<button type="button" class="mPorta" data-i="${i}" style="--pc:${P.cor}"><span class="mArco"></span><b class="mNome"></b><em>x${P.mult}</em><small>${P.seg} s · −${P.vid} ❤</small><i class="mTecla">${i + 1}</i></button>`).join("") + `</div>`;
+  document.body.appendChild(d);
+  d.addEventListener("click", e => { const b = e.target.closest(".mPorta"); if (b && !b.disabled) masmEscolhe(+b.dataset.i); });
+  document.addEventListener("keydown", e => { if (mode !== "porta" || d.classList.contains("hide")) return; const n = "123".indexOf(e.key); if (n >= 0) { e.preventDefault(); masmEscolhe(n); } });
+  const st = document.createElement("style"); st.textContent = `
+  #masm { position:fixed; top:84px; left:50%; transform:translateX(-50%); width:min(600px, calc(100vw - 32px)); z-index:4; text-align:center;
+    background:#16100bd9; border:2px solid var(--line); box-shadow:4px 4px 0 #0008; padding:14px 16px 18px; backdrop-filter:blur(2px); }
+  #masm .mTopo { font-family:var(--display); font-size:11px; letter-spacing:3px; color:var(--lava); }
+  #masm .mTit { font-family:var(--display); font-size:clamp(15px, 3vw, 20px); letter-spacing:2px; margin:8px 0 14px; }
+  #masm .mPortas { display:grid; grid-template-columns:repeat(3, 1fr); gap:clamp(8px, 2vw, 16px); }
+  #masm .mPorta { position:relative; display:flex; flex-direction:column; align-items:center; gap:4px; padding:0 4px 12px; cursor:pointer; color:var(--cream);
+    background:linear-gradient(#2a1d14, #1a120c); border:3px solid var(--pc); border-radius:60px 60px 4px 4px; box-shadow:0 6px 0 #000a, inset 0 0 0 3px #0006;
+    font-family:var(--display); transition:transform .12s, box-shadow .12s; min-height:150px; }
+  #masm .mArco { display:block; width:62%; height:44px; margin:14px auto 2px; border-radius:40px 40px 0 0; background:#0b0705; border:2px solid #3a2a1e; box-shadow:inset 0 -10px 18px var(--pc); opacity:.9; }
+  #masm .mNome { font-size:clamp(11px, 2.4vw, 15px); letter-spacing:2px; color:var(--pc); }
+  #masm .mPorta em { font-style:normal; font-size:clamp(20px, 4.6vw, 30px); color:var(--gold); }
+  #masm .mPorta small { font-family:var(--ui); font-size:12px; color:var(--muted); }
+  #masm .mTecla { position:absolute; left:8px; bottom:6px; font-style:normal; font-size:10px; color:#ffffff55; }
+  #masm .mPorta:hover:not(:disabled), #masm .mPorta:focus-visible { transform:translateY(-4px); box-shadow:0 10px 0 #000a, 0 0 18px var(--pc); outline:none; }
+  #masm .mPorta:disabled { opacity:.35; cursor:not-allowed; }
+  @media (max-width:520px) { #masm .mPorta { min-height:128px; } #masm .mArco { height:34px; } #masm .mTecla { display:none; } }`;
+  document.head.appendChild(st);
+  const T = { pt:{ mAndar:"ANDAR {n}", mTempo:"O TEMPO ACABOU", mEscolha:"ESCOLHA UMA PORTA", mPorta_facil:"FÁCIL", mPorta_media:"MÉDIA", mPorta_dificil:"DIFÍCIL" },
+              en:{ mAndar:"FLOOR {n}", mTempo:"TIME'S UP", mEscolha:"CHOOSE A DOOR", mPorta_facil:"EASY", mPorta_media:"MEDIUM", mPorta_dificil:"HARD" } };
+  Object.assign(STR.pt, T.pt); Object.assign(STR.en, T.en);
+  setInterval(() => { try { if (!race || !RACE || RACE.acabou || (mode !== "ask" && mode !== "porta")) return; const t = masmTopo(); $("hDig").textContent = t;   // o relógio da partida corre na tela
+    if (mode === "ask") $("qLabel").textContent = t; else masmRodape(); } catch (e) {} }, 500);
+  const rot = () => { d.querySelector(".mTit").textContent = tr("mEscolha"); d.querySelectorAll(".mPorta").forEach((b, i) => b.querySelector(".mNome").textContent = tr("mPorta_" + PORTAS[i].nv)); };
+  rot(); const mo = new MutationObserver(rot); mo.observe(document.documentElement, { attributes:true, attributeFilter:["lang"] });
+})();
 
 /* ----- VELOCIDADE: pergunta de uma resposta só; só o primeiro pontua (vel1) ou ranking por velocidade (vel2) ----- */
 function contaGera(){
