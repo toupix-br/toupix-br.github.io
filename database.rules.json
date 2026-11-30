@@ -104,6 +104,25 @@
           }
         }
       }
+    },
+    "dia": {
+      "$d": {
+        ".read": "auth != null",
+        ".validate": "$d.matches(/^[0-9]{1,5}$/)",
+        "$k": {
+          ".write": "auth != null && !data.exists() && newData.exists()",
+          ".validate": "newData.hasChildren(['p', 't'])",
+          "p": {
+            ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 5000"
+          },
+          "t": {
+            ".validate": "newData.isNumber() && newData.val() <= now + 60000"
+          },
+          "$other": {
+            ".validate": false
+          }
+        }
+      }
     }
   }
 }
