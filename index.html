@@ -804,7 +804,7 @@
 <div id="oFim" class="panel hide" role="dialog" aria-labelledby="oFimT">
   <h2 id="oFimT"></h2>
   <ol id="oFimList"></ol>
-  <div class="row"><button class="btn ghost" id="oFimSair" type="button" data-t="oLeave">◀ LEAVE</button><button class="btn lava" id="oFimDeNovo" type="button" data-t="oAgain">↻ BACK TO LOBBY</button></div>
+  <div class="row"><button class="btn ghost" id="oFimSair" type="button" data-t="oLeave">◀ LEAVE</button><button class="btn lava" id="oFimDeNovo" type="button" data-t="oAgain">↻ PLAY AGAIN</button></div>
   <div id="oFimMsg" class="help"></div>
 </div>
 <div id="oBoom" class="panel hide" role="alert"><div id="oBoomT"></div><small data-t="oNext"></small></div>
@@ -848,6 +848,11 @@
 <script src="dados-extra.js"></script>   <!-- 24/11: perguntas novas (BANCO3), separadas do dados.js -->
 <script src="dados-ajustes.js"></script>
 <script src="perguntas-masmorra.js"></script>
+<script src="dados-novas.js"></script>   <!-- 30/11b: perguntas novas, respostas a mais e perguntas de velocidade (por cima dos de cima) -->
+<script src="bichos-chibi.js"></script>   <!-- 30/11b: os 15 bichos redesenhados (estilo chibi) -->
+<script src="vel-cena.js"></script>   <!-- 30/11b: a cena própria do modo Velocidade (pista de corrida) -->
+<script src="animacoes.js"></script>   <!-- 30/11b: animações das abas e dos painéis -->
+<script src="modos-mais.js"></script>   <!-- 30/11b: Masmorra e Naja mais claras (placas das portas, como funciona, avisos, bicho de cada jogador) -->
 <script src="masmorra-cena.js"></script>   <!-- 30/11: a cena própria da Masmorra (castelo, salas, portas, animações) -->   <!-- 30/11: perguntas SÓ da Masmorra (BANCO_MASMORRA), não entram no sorteio dos outros modos -->   <!-- 29/11: correções nas perguntas (revisão + wikidata), por cima dos dois de cima -->
 <script>
 /* ================= IDIOMA (EN padrão / PT) ================= */
@@ -886,11 +891,11 @@ const STR = {
     oModo:"Mode", oRod:"Questions", oTipo:"Type", oTempoN:"Time per turn", oTempoC:"Race time", oTempoV:"Time per question", nQ:"{n} questions",
     m_naja:"🐍 Naja Party", m_corrida:"🏰 Dungeon", m_vel1:"⚡ Speed · first one scores", m_vel2:"⚡ Speed · ranking",
     d_naja:"pass the cobra with an answer before it strikes; whoever takes all the bites is out.",
-    d_corrida:"each floor has 3 doors: easy x1 (15 s, −3 ❤), medium x3 (20 s, −2 ❤), hard x5 (25 s, −1 ❤). Wrong guesses are free; running out of a door's time costs lives. Most points when the clock ends (or everyone is out of lives) wins.",
+    d_corrida:"each floor has 3 doors: easy x1 (15 s, −1 ❤), medium x3 (20 s, −2 ❤), hard x5 (25 s, −3 ❤). Wrong guesses are free; running out of a door's time costs lives. Most points when the clock ends (or everyone is out of lives) wins.",
     d_vel1:"one-answer questions (math, capitals, symbols): only the first to get it right scores.",
     d_vel2:"one-answer questions: everyone answers and scores by speed order (1st scores the most).",
     t_contas:"🧮 Math", t_mix:"🎲 Mixed (math, capitals, symbols)",
-    oAgain:"↻ BACK TO LOBBY", oWaitLeader:"waiting for the leader…", oWinner:"🏆 {a} WINS!", oDraw:"🤝 DRAW!", rPts:"{n} pts", najaOut:"OUT", useLife:"❤ USE A LIFE", usedLife:"{a} used a life ❤", fio:"BY A THREAD", catN:"CATEGORY {n}", newCat:"NEW CATEGORY!",
+    oAgain:"↻ PLAY AGAIN", oWaitLeader:"waiting for the leader…", oWinner:"🏆 {a} WINS!", oDraw:"🤝 DRAW!", rPts:"{n} pts", najaOut:"OUT", useLife:"❤ USE A LIFE", usedLife:"{a} used a life ❤", fio:"BY A THREAD", catN:"CATEGORY {n}", newCat:"NEW CATEGORY!",
     cRound:"DUNGEON", cOut:"OUT OF LIVES · watch the dungeon", cEnd:"time's up! waiting for everyone…", rSpect:"you're watching this match",
     vRound:"SPEED · {a}/{b}", vHint:"▼ only one answer · be fast ▼", vWrong:"not that · try again", vYou:"✓ you got it in {s} s",
     vAns:"answer: {a}", vNoOne:"nobody got it", voltou:"↻ BACK", voltouHint:"▼ this one's back · no repeated answers ▼",
@@ -945,11 +950,11 @@ const STR = {
     oModo:"Modo", oRod:"Perguntas", oTipo:"Tipo", oTempoN:"Tempo por vez", oTempoC:"Tempo da corrida", oTempoV:"Tempo por pergunta", nQ:"{n} perguntas",
     m_naja:"🐍 Naja Party", m_corrida:"🏰 Masmorra", m_vel1:"⚡ Velocidade · só o primeiro pontua", m_vel2:"⚡ Velocidade · ranking",
     d_naja:"passe a naja com uma resposta antes do bote; quem levar todos os botes sai.",
-    d_corrida:"cada andar tem 3 portas: fácil x1 (15 s, −3 ❤), média x3 (20 s, −2 ❤), difícil x5 (25 s, −1 ❤). Errar não custa nada; o tempo da porta acabar tira vida. Ganha quem tiver mais pontos quando o relógio da partida acabar (ou todo mundo ficar sem vida).",
+    d_corrida:"cada andar tem 3 portas: fácil x1 (15 s, −1 ❤), média x3 (20 s, −2 ❤), difícil x5 (25 s, −3 ❤). Errar não custa nada; o tempo da porta acabar tira vida. Ganha quem tiver mais pontos quando o relógio da partida acabar (ou todo mundo ficar sem vida).",
     d_vel1:"perguntas de uma resposta só (contas, capitais, símbolos): só o primeiro que acertar pontua.",
     d_vel2:"perguntas de uma resposta só: todo mundo responde e pontua pela ordem de velocidade (o 1º ganha mais).",
     t_contas:"🧮 Contas", t_mix:"🎲 Misturadas (contas, capitais, símbolos)",
-    oAgain:"↻ VOLTAR PRO LOBBY", oWaitLeader:"esperando o líder…", oWinner:"🏆 {a} VENCEU!", oDraw:"🤝 EMPATE!", rPts:"{n} pts", najaOut:"FORA", useLife:"❤ USAR VIDA", usedLife:"{a} usou uma vida ❤", fio:"POR UM FIO", catN:"CATEGORIA {n}", newCat:"CATEGORIA NOVA!",
+    oAgain:"↻ JOGAR DE NOVO", oWaitLeader:"esperando o líder…", oWinner:"🏆 {a} VENCEU!", oDraw:"🤝 EMPATE!", rPts:"{n} pts", najaOut:"FORA", useLife:"❤ USAR VIDA", usedLife:"{a} usou uma vida ❤", fio:"POR UM FIO", catN:"CATEGORIA {n}", newCat:"CATEGORIA NOVA!",
     cRound:"MASMORRA", cOut:"SEM VIDAS · acompanhe a masmorra", cEnd:"acabou! esperando todo mundo…", rSpect:"você está assistindo essa partida",
     vRound:"VELOCIDADE · {a}/{b}", vHint:"▼ uma resposta só · seja rápido ▼", vWrong:"não é isso · tenta de novo", vYou:"✓ você acertou em {s} s",
     vAns:"resposta: {a}", vNoOne:"ninguém acertou", voltou:"↻ VOLTOU", voltouHint:"▼ essa voltou · não vale repetir resposta ▼",
@@ -1067,7 +1072,7 @@ let MUNA = null;
 const munis = () => MUNA || (MUNA = (typeof MUNI === "undefined" ? "" : MUNI).split(";").filter(Boolean).map(s => { const [n, uf] = s.split("|"); return { n, uf, k:normKey(n) }; }));
 // o que o jogo aprendeu conferindo online (fica neste navegador; entra na lista da pergunta da próxima vez)
 let APR = null; const aprendidas = () => APR || (APR = ler("digAprend4", {}));
-function aprende(id, a){ const m = aprendidas(), l = Array.isArray(m[id]) ? m[id] : (m[id] = []); if (l.length < 300 && !l.some(x => normKey(x[0]) === normKey(a.nome))) { l.push([a.nome, a.tier, a.via || ""]); grava("digAprend4", m); } }
+function aprende(id, a){ const m = aprendidas(), l = Array.isArray(m[id]) ? m[id] : (m[id] = []); if (l.length < 300 && !l.some(x => normKey(x[0]) === normKey(a.nome))) { l.push([a.nome, a.tier, a.via || "", 2]); grava("digAprend4", m); } }   // 30/11b: o 4º campo (2) marca "raridade medida pela régua nova"
 const QCACHE = new Map();
 function getQ(id){
   if (QCACHE.has(id)) return QCACHE.get(id);
@@ -1087,11 +1092,11 @@ function getQ(id){
   } else {
     const p = d.fonte, kw = p.kw || (KW_V3[id] ? [KW_V3[id]] : null);
     Q = prepara(p, { fechada:!!p.fechada || FECHADAS.has(id), kw });
-    if (/^(cidades|mundo)_/.test(id)) Q.tierOnline = 5;   // cidade fora da lista (que já tem as maiores) é rara mesmo
+    if (/^(cidades|mundo)_/.test(id)) Q.tierOnline = 4;   // cidade fora da lista (que já tem as maiores) é rara mesmo. 30/11b: era 5 (ULTRA) sempre; agora é o teto, e as visitas da página podem baixar
   }
   Q.lista.forEach(a => { const ex = APELIDO_EXTRA[a.chaves[0]] || a.chaves.map(k => APELIDO_EXTRA[k]).find(Boolean); if (ex) ex.forEach(x => { const k = normKey(x); if (!a.chaves.includes(k)) a.chaves.push(k); }); });   // 30/11
-  (aprendidas()[id] || []).forEach(([nome, tier, via]) => { if (!Q.lista.some(a => a.chaves.includes(normKey(nome))))
-    Q.lista.push({ nome, en:null, chaves:[normKey(nome)], tier:Math.max(0, Math.min(5, tier | 0)), dificil:false, i:Q.lista.length, via }); });
+  (aprendidas()[id] || []).forEach(([nome, tier, via, regua]) => { if (!Q.lista.some(a => a.chaves.includes(normKey(nome))))
+    Q.lista.push({ nome, en:null, chaves:[normKey(nome)], tier:Math.max(0, Math.min(regua === 2 || (via !== "wiki" && via !== "ia") ? 5 : ON_SEMDADO, tier | 0)), dificil:false, i:Q.lista.length, via }); });   // 30/11b: aprendida na régua antiga = no máximo ÉPICA
   QCACHE.set(id, Q); return Q;
 }
 const qTxt = Q => (CFG.lang === "en" && Q.en) || Q.q;
@@ -1149,6 +1154,12 @@ function pegaSample(){ if (!sampleProm) sampleProm = (async () => { try { const 
   return sampleProm; }
 let jaPerguntou = false;
 const NIVEL_IA = { common:0, rare:1, epic:2, mythic:3, legendary:4, ultra:5 };
+/* 30/11b (pedido do Mateus: "tem umas comuns que tão ganhando"): resposta que NÃO está na lista e é conferida na Wikipédia valia LENDÁRIA (80 pts) sempre.
+   Agora a raridade sai de quanto a página é visitada: muito visitada = resposta comum que faltava na lista. Nunca passa de MÍTICA (cidade: LENDÁRIA); sem o dado de visitas, vale ÉPICA.
+   ON_VIS = visitas por dia (média de 30 dias): acima do 1º número = COMUM, do 2º = RARA, do 3º = ÉPICA, abaixo = MÍTICA. Dá pra ajustar aqui. */
+const ON_TETO = 3, ON_SEMDADO = 2, ON_TETO_IA = 4, ON_VIS = { pt:[1500, 500, 120], en:[15000, 5000, 1200] };
+function tierVisitas(l, p, teto = ON_TETO){ const v = Object.values((p && p.pageviews) || {}).filter(x => typeof x === "number" && x >= 0); if (v.length < 5) return ON_SEMDADO;
+  const m = v.reduce((a, b) => a + b, 0) / v.length, L = ON_VIS[l] || ON_VIS.en; return m >= L[0] ? 0 : m >= L[1] ? 1 : m >= L[2] ? 2 : teto; }
 const parecido = (a, b) => { const x = normKey(a), y = normKey(b); return x && y && (x === y || x.includes(y) || y.includes(x) || dist(x, y) <= Math.max(2, Math.floor(Math.min(x.length, y.length) / 3))); };
 async function viaClaude(Q, t){
   const s = await Promise.race([pegaSample(), new Promise(r => setTimeout(() => r(null), 4000))]); if (!s) return null;
@@ -1165,7 +1176,7 @@ Reply with JSON only: {"valid": true or false, "name": "the correct name in ${CF
     const r = await Promise.race([s.json(pedido, { modelTier:"quick" }), new Promise((_, no) => setTimeout(() => no({ code:"timeout" }), lim))]);
     if (!r || typeof r.valid !== "boolean") return null;
     if (!r.valid) return { ok:false };
-    const tier = NIVEL_IA[String(r.rarity || "").toLowerCase()] ?? 4, nome = LIMPA(r.name || "");
+    const tier = Math.min(ON_TETO_IA, NIVEL_IA[String(r.rarity || "").toLowerCase()] ?? ON_SEMDADO), nome = LIMPA(r.name || "");   // 30/11b
     return { ok:true, nome:nome && parecido(nome, t) ? nome : t, tier, via:"ia" };
   } catch (e) { if (e && e.code === "not_granted") sampleProm = Promise.resolve(null); return null; }
 }
@@ -1184,15 +1195,16 @@ async function viaWiki(Q, t){
   let falou = false;
   for (const l of CFG.lang === "pt" ? ["pt", "en"] : ["en", "pt"]) {
     try {
-      const u = `https://${l}.wikipedia.org/w/api.php?action=query&format=json&origin=*&redirects=1&generator=search&gsrlimit=4&gsrsearch=${encodeURIComponent(t)}&prop=extracts|langlinks&lllang=en&lllimit=max&exintro=1&explaintext=1&exchars=700`;
-      const ac = new AbortController(), tm = setTimeout(() => ac.abort(), 7000);
-      const j = await (await fetch(u, { signal:ac.signal })).json(); clearTimeout(tm); falou = true;
+      const pede = async vis => { const u = `https://${l}.wikipedia.org/w/api.php?action=query&format=json&origin=*&redirects=1&generator=search&gsrlimit=4&gsrsearch=${encodeURIComponent(t)}&prop=extracts|langlinks${vis ? "|pageviews&pvipdays=30" : ""}&lllang=en&lllimit=max&exintro=1&explaintext=1&exchars=700`;
+        const ac = new AbortController(), tm = setTimeout(() => ac.abort(), 7000); try { return await (await fetch(u, { signal:ac.signal })).json(); } finally { clearTimeout(tm); } };
+      let j = await pede(true); if (j && j.error) j = await pede(false);   // 30/11b: visitas da página (pra raridade)
+      falou = true;
       const pags = Object.values((j && j.query && j.query.pages) || {}).sort((a, b) => (a.index || 0) - (b.index || 0));
       for (const p of pags) {
         const titulo = String(p.title || "").replace(/\s*\(.*\)$/, "");
         if (!tituloBate(titulo, t)) continue;
         const pal = palavrasDe(p.extract || "");
-        if (Q.kw.every(g => g.some(w => w === "*" || pal.has(w) || pal.has(w + "s") || pal.has(w + "es")))) return { ok:true, nome:titulo, en:l === "en" ? titulo : ((p.langlinks || [])[0] || {})["*"] || ((p.langlinks || [])[0] || {}).title || null, tier:Q.tierOnline ?? 4, via:"wiki" };   // 30/11: nome em inglês da página, pra achar "Nova Iorque" = New York City
+        if (Q.kw.every(g => g.some(w => w === "*" || pal.has(w) || pal.has(w + "s") || pal.has(w + "es")))) return { ok:true, nome:titulo, en:l === "en" ? titulo : ((p.langlinks || [])[0] || {})["*"] || ((p.langlinks || [])[0] || {}).title || null, tier:tierVisitas(l, p, Q.tierOnline ?? ON_TETO), via:"wiki" };   // 30/11: nome em inglês da página, pra achar "Nova Iorque" = New York City
       }
     } catch (e) {}
   }
@@ -1818,9 +1830,7 @@ function oDesenha(r){
   ON.room = r; ON.host = r.meta.host; const pl = r.players || {}, lider = ON.host === ON.uid;
   if (ON.host && pl[ON.uid] && (!pl[ON.host] || oLiderParado(r))) oAssume(pl, ON.host);   // o líder saiu ou parou de dar sinal: o mais antigo assume
   else if (lider && antes && antes !== ON.uid && r.meta.state === "play" && r.game) oViraJuiz(r.game);   // acabei de virar líder no meio da partida
-  const fim = r.meta.state === "play" && r.game && r.game.phase === "fim";
-  if (!fim) ON.fimSaiu = false;   // partida nova (ou sala no lobby): a próxima tela final volta a aparecer
-  if (r.meta.state === "play" && r.game && r.game.order && !(fim && ON.fimSaiu)) return oPartida(r);
+  if (r.meta.state === "play" && r.game && r.game.order) return oPartida(r);
   if (ON.jogo) oLimpaCena();
   show("oFim", false); show("oLobby", true);
   const ids = Object.keys(pl).sort((a, b) => pl[a].joined - pl[b].joined);
@@ -1870,7 +1880,7 @@ const VEZ_S = 25, ERRO_S = 3;
 const VISTAS_K = "digNajaVistas", VISTAS_MAX = 900, VISTAS_SOBE = 400;
 function vistasLe(){ try { const v = JSON.parse(localStorage.getItem(VISTAS_K) || localStorage.getItem("digNajaUsou") || "[]"); return Array.isArray(v) ? v.filter(x => typeof x === "string" && /^[\w-]{1,40}$/.test(x)) : []; } catch (e) { return []; } }
 function vistasAnota(id){ if (!id) return; const v = vistasLe().filter(x => x !== id); v.push(id); try { localStorage.setItem(VISTAS_K, JSON.stringify(v.slice(-VISTAS_MAX))); } catch (e) {} }
-const MIN_RESP = 20, O_TEMAS = ["all","geek","cultura","bichos","geo","ciencia","comida","coisas","brasil"];   // 25/11: + coisas. "esporte" volta quando o lote de esporte entrar (hoje só 7 perguntas)
+const MIN_RESP = 20, O_TEMAS = ["all","geek","cultura","bichos","geo","ciencia","comida","coisas","esporte","brasil"];   // 30/11b: esporte voltou (o lote novo tem 12 perguntas de esporte)   // 25/11: + coisas. "esporte" volta quando o lote de esporte entrar (hoje só 7 perguntas)
 function oSorteia(){
   const tema = ON.tema || "all", fonte0 = () => pool().filter(d => (d.fam !== "palavras" || d.pad.lang === CFG.lang) && (tema === "all" || d.tags.includes(tema))),
     fonte = () => { const f = fonte0(), sem = f.filter(d => !/_\dl_/.test(d.id)); return sem.length >= 30 ? sem : f; };
@@ -2340,16 +2350,18 @@ function oLimpaCena(lobby = true){
   if (ON) { ON.jogo = false; ON.velR = null; ON.velResR = null; ON.fimR = null; ON.velFim = null; ON.velPrim = null; ON.fimMandado = null; }
   race = false; RACE = null; free = false; comp = false;
   try { MASM_CENA.para(); } catch (e) {} document.body.classList.remove("masmorra"); if (ON) ON.masmFimT = 0;
+  try { if (window.VEL_CENA) VEL_CENA.sai(); } catch (e) {} document.body.classList.remove("velcena"); if (ON) ON.velCena = false;   // 30/11b
   ["toca","qp","bar","den","pbar","oRank","vRes","cdown","card","hud","oQuit","oBoom","bSurface","oFim","end","bSkip","cena","masm"].forEach(id => show(id, false));
   document.body.classList.remove("party", "toca", "fim"); $("bar").classList.remove("pula");
   const qh = $("qp").querySelector(".qh"); if (qh) qh.textContent = tr("hint");
   tw = null; lines = null; chip = null; happy = false; score = 0; log = []; moleD = -SURF; mode = "title";
+  try { V10B.zera(); } catch (e) {}   // 30/11b: o buraco da partida que acabou não fica pra próxima
   if (lobby) { show("oLobby", true); ["tools","title","titleBtns"].forEach(id => show(id, false)); }
 }
 // cena comum de corrida e velocidade: esconde o menu e o saguão
 function oEntraCena(){
   ["oLobby","oSetup","tools","cfg","menu","title","titleBtns","pEnd","oFim","themes"].forEach(id => show(id, false)); escondePaineis();
-  show("oQuit", true); SOM.init(); started = true;
+  show("oQuit", true); SOM.init(); started = true; try { V10B.zera(); } catch (e) {}   // 30/11b: cena nova começa sem buraco
 }
 // fim da partida (todos os modos): ranking, vencedor e "jogar de novo" pro líder
 function oFimTela(r){
@@ -2369,31 +2381,38 @@ function oFimTela(r){
   const top = lista[0], empate = !top || (lista.length > 1 && lista[1].v === top.v);
   $("oFimT").textContent = empate ? tr("oDraw") : tr("oWinner", { a:nm(top.u) });
   $("oFimList").innerHTML = lista.map((x, i) => `<li class="${x.u === eu ? "me" : ""}"><b>${i + 1}º</b><span>${esc(nm(x.u))}${x.u === eu ? ` · ${tr("you")}` : ""}</span><em>${x.txt}</em></li>`).join("");
-  const lider = ON.host === eu; show("oFimDeNovo", true);   // 30/11 (pedido dele): todo mundo pode voltar pro lobby $("oFimMsg").textContent = lider ? "" : tr("oWaitLeader");
+  const lider = ON.host === eu; show("oFimDeNovo", lider); $("oFimMsg").textContent = lider ? "" : tr("oWaitLeader");
   ["oLobby","tools","title","titleBtns"].forEach(id => show(id, false)); show("oFim", true);
   const chave = g.modo + "|" + (g.t0 || g.round); if (ON.fimR !== chave) { ON.fimR = chave; SOM.pousa(top && top.u === eu ? 5 : 2); if (top && top.u === eu) burst("#ffd257", 40); }
 }
-// líder: leva a sala toda pro lobby. Amigo: só ele vai pro lobby (o banco só deixa o líder mudar a sala) e espera o líder começar outra.
-$("oFimDeNovo").onclick = () => { if (!ON) return;
-  if (ON.host === ON.uid) return FB.update(oRef(ON.code), { "meta/state":"lobby", game:{ cfg:oCfg() } });
-  ON.fimSaiu = true; if (ON.room) oDesenha(ON.room); };
+$("oFimDeNovo").onclick = () => { if (!ON || ON.host !== ON.uid) return; FB.update(oRef(ON.code), { "meta/state":"lobby", game:{ cfg:oCfg() } }); };
 $("oFimSair").onclick = () => oSai(false);
 function oRankDesenha(titulo, linhas){ $("oRank").innerHTML = `<div class="rt">${titulo}</div>` + linhas.map((x, i) =>
   `<div class="rl${x.me ? " me" : ""}${x.out ? " out" : ""}"><b>${i + 1}</b><span>${esc(x.nome)}</span><em>${x.txt}</em></div>`).join(""); show("oRank", true); }
 
 /* ----- MASMORRA (30/11, pedido dele: substitui a CORRIDA; o id do modo continua "corrida" pra não mexer nas regras do Firebase) -----
-   Cada um joga no seu ritmo. A cada andar: 3 portas. Fácil x1 (15 s, −3 ❤), média x3 (20 s, −2 ❤), difícil x5 (25 s, −1 ❤).
+   Cada um joga no seu ritmo. A cada andar: 3 portas. Fácil x1 (15 s, −1 ❤), média x3 (20 s, −2 ❤), difícil x5 (25 s, −3 ❤).
    Errar não custa nada; o tempo da porta acabar tira as vidas dela. Começa com 5 ❤; acabou = fora. Ganha quem fizer mais pontos.
    Perguntas: BANCO_MASMORRA (perguntas-masmorra.js), só daqui. Na versão 1 só vale o que está na lista (não confere na Wikipédia). */
 const MASM_VIDAS = 5;
-const PORTAS = [{ nv:"facil", mult:1, seg:15, vid:3, cor:"#86c24f" }, { nv:"media", mult:3, seg:20, vid:2, cor:"#f2a93b" }, { nv:"dificil", mult:5, seg:25, vid:1, cor:"#ff5a36" }];   // 30/11 (pedido dele): vidas invertidas, quem foge pra fácil arrisca mais
+const PORTAS = [{ nv:"facil", mult:1, seg:15, vid:1, cor:"#86c24f" }, { nv:"media", mult:3, seg:20, vid:2, cor:"#f2a93b" }, { nv:"dificil", mult:5, seg:25, vid:3, cor:"#ff5a36" }];
 const MASM_Q = {};
 // a cena recebe do jogo: o bicho vestido, os textos, "menos animação", as portas e os desenhos da sala secreta
 if (window.MASM_CENA) {   // se masmorra-cena.js não carregar, os outros modos continuam funcionando
 MASM_CENA.opcoes({ bicho:(pose, esc) => V6.bicho(pose, esc), tr:(k, v) => tr(k, v), reduz:REDUZ,
   cores:{ facil:PORTAS[0].cor, media:PORTAS[1].cor, dificil:PORTAS[2].cor }, portas:PORTAS.map(({ nv, mult, seg, vid }) => ({ nv, mult, seg, vid })),
-  extras:{ naja:() => { const c = document.createElement("canvas"); sPaint(c, naja(), 4); return c; }, toupeiraAntiga:() => V6.bicho(undefined, 4, { bicho:"toupmarrom" }) } });
+  extras:{ naja:() => { const c = document.createElement("canvas"); sPaint(c, naja(), 4); return c; }, toupeiraAntiga:() => { window.TOUPIX_ANTIGA = 1; try { return V6.bicho(undefined, 4, { bicho:"toupmarrom" }); } finally { window.TOUPIX_ANTIGA = 0; } } } });   // 30/11b: a sala secreta continua mostrando o desenho de antes
 MASM_CENA.monta(document.body);
+}
+/* 30/11b (pedido do Mateus): cena própria do modo VELOCIDADE (vel-cena.js): a corrida dos bichos. Sem o arquivo, o modo fica como era. */
+if (window.VEL_CENA) { try { VEL_CENA.opcoes({ bicho:(pose, esc, uso) => V6.bicho(pose, esc, uso), reduz:REDUZ, agora:() => FB.now(), lang:() => CFG.lang, fmtSeg:ms => fmtSeg(ms) }); VEL_CENA.monta(document.body); } catch (e) { console.error("[vel-cena]", e); } }
+function velCenaAtualiza(r){   // só LÊ a sala: pontos, quem já respondeu nesta rodada e o resultado
+  if (!window.VEL_CENA) return;
+  try { const g = r.game, pl = r.players || {}, lv = r.live || {};
+    if (!ON.velCena) { ON.velCena = true; document.body.classList.add("velcena"); VEL_CENA.entra(); }
+    VEL_CENA.atualiza({ modo:g.modo, rodada:g.round, total:g.cfg.rod, tempo:g.cfg.tempo, fase:g.phase, t0:g.t0, fim:g.fim, n:g.order.length, res:g.res || null,
+      jog:g.order.filter(u => pl[u]).map(u => { const x = oViva(lv, u, "vl", g); return { u, nome:pl[u].name, eu:u === ON.uid, pts:(g.pts || {})[u] || 0, ok:!!(x && x.r === g.round) }; }) });
+  } catch (e) { console.error("[vel-cena]", e); }
 }
 const masmLiga = () => { document.body.classList.add("masmorra"); MASM_CENA.mostra(true); MASM_CENA.redimensiona(innerWidth, innerHeight); masmPosRank(); };
 // no celular o ranking fica na parede, logo acima das portas (embaixo fica a toupeira): guarda a altura do topo das portas
@@ -2566,6 +2585,7 @@ function velTela(r){
     mode = "velWait";
   }
   if (g.phase === "res") velResultado(r);
+  velCenaAtualiza(r);   // 30/11b
   if (ON.host === eu) velTick(g);
 }
 function velUpdate(){
@@ -3406,6 +3426,9 @@ var V6 = (() => {
     panda:   { p:"pand", f:0, m:1, bw:13, hr:9.5, cauda:"pom", ore:"redonda", est:"heavy" },
     dino:    { p:"dino", f:0, m:3, bw:11, hr:8, cauda:"dino", ore:"", est:"bite", garra:1, pad:"espinhos" }
   };
+  /* 30/11b (pedido do Mateus): bichos no estilo chibi (cabeção, olhão, sorriso, óculos redondos, capacete amarelo).
+     Os desenhos novos vêm de bichos-chibi.js e trocam os do FINO; sem o arquivo (ou se der erro), ficam os de antes. */
+  try { if (window.TOUPIX_CHIBI) TOUPIX_CHIBI({ FINO, PAL8, MERG, ROSTO8, GRUPOS, S, salva:() => salva(), fE, fR, fTri, fCurva, fP, fPoe, sSet, sGet, FW, FH }); } catch (e) { console.error("[chibi]", e); }
   function merg8(b, f, k, uso){
     const R = MERG[b && b.fino] || MERG[emUso("bicho", uso)] || MERG.toupeira, P = PAL8[R.p], F = P[R.f], M = P[R.m], C = 26, s = fNovo();
     const ch = emUso("chapeu", uso), ro = emUso("roupa", uso), ex = emUso("extra", uso);
@@ -4760,7 +4783,7 @@ var V10B = (function () {
     const cort = document.getElementById("v6cort");
     if (window.v10abre && cort && cort.classList.contains("intro")) { const d = cine(cort, window.v10abre); if (d !== 1750) { clearTimeout(window.v10abreT); window.v10abreT = setTimeout(window.v10abre, d); } }
   } catch (e) { /* fica a abertura antiga */ }
-  return { desenha, tunel, tourK, dx, I, cine };
+  return { desenha, tunel, tourK, dx, I, cine, zera: () => { fundo = 0; dAnt = 0; vel = 0; } };   // 30/11b: zera() apaga o buraco da partida anterior
 })();
 /* ================= v10c (22/11): relíquias com recompensa, fósseis/cristais/baús redesenhados e subsolo mais vivo ================= */
 var V10C = (function () {
