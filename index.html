@@ -2760,7 +2760,7 @@ var V6 = (() => {
     v6T2:"OBVIOUS DIGS LITTLE", v6P2:"The answer everybody thinks of is COMMON: it digs only a few metres.",
     v6T3:"WEIRD DIGS DEEP", v6P3:"The answer almost nobody remembers is worth much more. The rarer, the deeper.",
     v6T4:"{n} PROMPTS A DAY", v6P4:"Each day has a new dig. Keep your streak, fill your collection, earn coins and dress your mole.",
-    v6Itens:{ toupeira:"Mole", tatu:"Armadillo", coelho:"Rabbit", raposa:"Fox", texugo:"Badger", pinguim:"Penguin",
+    v6Itens:{ toupeira:"Mole", toupmarrom:"Brown mole", tatu:"Armadillo", coelho:"Rabbit", raposa:"Fox", texugo:"Badger", pinguim:"Penguin",
       capacete:"Mining helmet", capAzul:"Blue helmet", capRosa:"Pink helmet", capVerde:"Green helmet", festa:"Party hat", gorro:"Beanie", cowboy:"Cowboy hat", cartola:"Top hat", coroa:"Crown",
       semRosto:"Nothing", oculos:"Sunglasses", bigode:"Moustache", semExtra:"Nothing", cachecol:"Scarf", gravata:"Bow tie", mochila:"Backpack", capa:"Cape",
       semRoupa:"Nothing", camisa:"Red shirt", listrada:"Striped shirt", macacao:"Overalls", smoking:"Tuxedo",
@@ -2784,7 +2784,7 @@ var V6 = (() => {
     v6T2:"O ÓBVIO CAVA POUCO", v6P2:"A resposta que todo mundo pensa é COMUM: cava só alguns metros.",
     v6T3:"O ESTRANHO CAVA FUNDO", v6P3:"A resposta que quase ninguém lembra vale muito mais. Quanto mais rara, mais fundo.",
     v6T4:"{n} PERGUNTAS POR DIA", v6P4:"Todo dia tem uma cavada nova. Mantenha a sequência, encha a coleção, ganhe moedas e vista a sua toupeira.",
-    v6Itens:{ toupeira:"Toupeira", tatu:"Tatu", coelho:"Coelho", raposa:"Raposa", texugo:"Texugo", pinguim:"Pinguim",
+    v6Itens:{ toupeira:"Toupeira", toupmarrom:"Toupeira marrom", tatu:"Tatu", coelho:"Coelho", raposa:"Raposa", texugo:"Texugo", pinguim:"Pinguim",
       capacete:"Capacete de mina", capAzul:"Capacete azul", capRosa:"Capacete rosa", capVerde:"Capacete verde", festa:"Chapéu de festa", gorro:"Gorro", cowboy:"Chapéu de cowboy", cartola:"Cartola", coroa:"Coroa",
       semRosto:"Nada", oculos:"Óculos escuros", bigode:"Bigode", semExtra:"Nada", cachecol:"Cachecol", gravata:"Gravata borboleta", mochila:"Mochila", capa:"Capa",
       semRoupa:"Nada", camisa:"Camisa vermelha", listrada:"Camisa listrada", macacao:"Macacão", smoking:"Smoking",
@@ -2895,7 +2895,7 @@ var V6 = (() => {
   });
   // grupos do guarda-roupa: [chave em S.uso, [[id, preço], ...]] — o primeiro de cada grupo é de graça e é o padrão
   const GRUPOS = [
-    ["bicho",   [["toupeira",0],["tatu",150],["coelho",200],["raposa",250],["texugo",250],["pinguim",300]]],
+    ["bicho",   [["toupeira",0],["toupmarrom",100],["tatu",150],["coelho",200],["raposa",250],["texugo",250],["pinguim",300]]],
     ["chapeu",  [["capacete",0],["capAzul",40],["capRosa",40],["capVerde",40],["festa",80],["gorro",100],["cowboy",120],["cartola",160],["coroa",400]]],
     ["rosto",   [["semRosto",0],["bigode",60],["oculos",90]]],
     ["extra",   [["semExtra",0],["gravata",60],["cachecol",70],["mochila",110],["capa",150]]],
@@ -3125,7 +3125,8 @@ var V6 = (() => {
   }
   /* ---------- v9: a toupeira e os 5 bichos antigos em resolução dobrada (cada um com a silhueta dele) ---------- */
   Object.assign(PAL8, {
-    toup:[["#4a2d2b","#63423f","#2d1411"], ["#5f3f3d","#7a5552","#452b29"], ["#d59a89","#eebcae","#a0695e"]],
+    toup:[["#45434b","#5f5c67","#2c2a31"], ["#55525c","#6b6874","#403e46"], ["#e8b79e","#f7d3c0","#c48f7a"]],   // 29/11: toupeira nova cinza (inspirada nas aquarelas que ele mandou)
+    toupm:[["#4a2d2b","#63423f","#2d1411"], ["#5f3f3d","#7a5552","#452b29"], ["#d59a89","#eebcae","#a0695e"]],  // a marrom (cores da antiga)
     tatu:[["#9a8468","#b9a487","#6e5c46"], ["#d9c7a6","#efe0c2","#b39c78"], ["#6e5c46","#8a765c","#4a3c2c"], ["#e2b99c","#f3d3bd","#b98a6e"]],
     coel:[["#e9e2d8","#ffffff","#bdb3a6"], ["#ffffff","#ffffff","#ded6ca"], ["#f4a6b5","#ffc8d2","#d9788c"]],
     rapo:[["#d9661c","#f08a3c","#a84812"], ["#f5e9d6","#ffffff","#cdbfa6"], ["#3a1608","#57260f","#1f0b04"]],
@@ -3133,16 +3134,19 @@ var V6 = (() => {
     ping:[["#1d2430","#34405a","#0e121a"], ["#f5f5f5","#ffffff","#cfd4dc"], ["#ff9b3d","#ffc46a","#d9781c"]]
   });
   Object.assign(FINO, {
-    toupeira(s, pose){ const [F, B, N] = PAL8.toup;
-      fE(s, 12, 43, 2.4, 1.6, N);                                                           // rabinho
-      fE(s, 24, 36, 11, 12.5, F, 1); fE(s, 27, 38, 6.5, 9, B, 1);                            // corpo de pera e barriga
-      fP(s, [[22, 37], [23, 37], [24, 37], [23, 36], [23, 38]], N[0]);                       // o remendo em cruz
-      fR(s, 16, 46, 23, 48, 1, N); fR(s, 27, 46, 34, 48, 1, N);                              // pés
-      fE(s, 26, 20, 10.5, 8.5, F); fE(s, 37, 22, 5, 3.4, N); fE(s, 41.5, 21.5, 1.7, 1.7, [N[2], N[0], N[2]]);   // cabeça, focinho rosa comprido e a ponta do nariz
-      fE(s, 31, 18.5, 2.6, 2.6, B); fOlho(s, 30, 17, pose === "blink" ? "blink" : ""); fP(s, [[36, 25], [37, 25], [38, 25]], N[2]);   // olhinho (com um aro mais claro para aparecer)
-      if (pose === "dig") { fE(s, 37, 31, 4.2, 3, N); fP(s, [[40, 29], [41, 30], [41, 32], [40, 33]], "#fff3ea"); fE(s, 15, 30, 3.4, 2.6, N); fP(s, [[12, 29], [11, 30], [12, 32]], "#fff3ea"); }
-      else { fE(s, 35, 33, 3.6, 2.8, N); fP(s, [[38, 32], [38, 34], [37, 35]], "#fff3ea"); fE(s, 14, 34, 3, 2.6, N); }           // mãos de cavar, com garras
-      return { chapeu:[10, 1], olhos:[[30, 17]], nariz:[41, 21], boca:[36, 25], pescoco:[27, 18, 34], peito:[28, 32], costas:[11, 30] }; },
+    // 29/11: toupeira nova (proposta-toupeira-v3, versão B sem bico): redonda, olhinho fechado e feliz, bochecha rosada, cabeça que afina no pelo
+    toupeira(s, pose, pal = PAL8.toup){ const [F, B, N] = pal;
+      fE(s, 11.5, 41, 2.2, 1.5, F);                                                         // rabinho
+      fE(s, 24, 35, 12.5, 12.5, F, 1); fE(s, 28, 37.5, 7.5, 8.5, B, 1);                       // corpo redondo e barriga
+      fR(s, 15, 46, 22, 48, 1, N); fR(s, 27, 46, 34, 48, 1, N);                              // pezinhos
+      fP(s, [[16, 48], [18, 48], [20, 48], [28, 48], [30, 48], [32, 48]], N[2]);             // dedinhos
+      fE(s, 27, 21, 10.5, 8.8, F); fE(s, 35.5, 22.6, 5.2, 3.6, F); fE(s, 40.2, 22.4, 1.5, 1.4, N);   // cabeça, focinho no próprio pelo e a pontinha do nariz
+      fP(s, [[37, 25], [38, 25]], "#1f1c22"); fP(s, [[31, 21], [32, 21], [31, 22], [32, 22]], "#d48a80");   // boquinha e bochecha
+      if (pose === "blink") fOlho(s, 30, 17, "blink"); else fP(s, [[29, 19], [30, 18], [31, 18], [32, 19]], "#16110f");   // olhinho fechado e feliz
+      if (pose === "dig") { fE(s, 37.5, 31, 4.4, 3.2, N); fP(s, [[41, 29], [42, 30], [42, 32], [41, 33]], "#fff6ee"); fE(s, 14, 30, 3.4, 2.6, N); fP(s, [[11, 29], [10, 30], [11, 32]], "#fff6ee"); }
+      else { fE(s, 35.5, 33, 4, 3, N); fP(s, [[39, 32], [39, 34], [38, 35]], "#fff6ee"); fE(s, 13.5, 34, 3, 2.6, N); }   // mãozonas de cavar, com garras
+      return { chapeu:[10, 1], olhos:[[30, 17]], nariz:[40, 22], boca:[37, 25], pescoco:[27, 18, 34], peito:[28, 32], costas:[11, 30] }; },
+    toupmarrom(s, pose){ return this.toupeira(s, pose, PAL8.toupm); },
     tatu(s, pose){ const [C, H, D, N] = PAL8.tatu;
       fCurva(s, [[10, 40], [6, 43], [3, 46], [1, 47]], 2, .8, D);                           // rabo fino
       fR(s, 13, 45, 19, 48, 1, N); fR(s, 26, 45, 32, 48, 1, N);
@@ -3195,6 +3199,7 @@ var V6 = (() => {
       return { chapeu:[10, 2], olhos:[[31, 19]], nariz:[42, 21], boca:[37, 24], pescoco:[28, 18, 35], peito:[29, 32], costas:[13, 30] }; }
   });
   ["toupeira", "tatu", "coelho", "raposa", "texugo", "pinguim"].forEach(n => { if (BICHO[n]) BICHO[n].fino = n; });
+  BICHO.toupmarrom = { fino:"toupmarrom" };   // 29/11: a toupeira marrom vira opção na loja
   /* ---------- desenho da toupeira (ou outro bicho) vestida ---------- */
   function grade(tipo, uso){
     const g = moleVariant(tipo), b = BICHO[emUso("bicho", uso)] || BICHO.toupeira, ch = emUso("chapeu", uso), ro = emUso("roupa", uso), ex = emUso("extra", uso), fa = emUso("rosto", uso);
@@ -3215,6 +3220,7 @@ var V6 = (() => {
      Passa pelo mesmo caminho dos outros desenhos: chapéu/capacete na cabeça, roupa no tronco, mochila/capa/asas/jato nas costas. */
   const MERG = {
     toupeira:{ p:"toup", f:0, m:2, bw:11, hr:8.5, cauda:"toco", ore:"", est:"crawl", garra:1 },
+    toupmarrom:{ p:"toupm", f:0, m:2, bw:11, hr:8.5, cauda:"toco", ore:"", est:"crawl", garra:1 },
     tatu:    { p:"tatu", f:0, m:3, bw:12, hr:7, cauda:"fina", ore:"ponta", est:"crawl", garra:1, pad:"cintas" },
     coelho:  { p:"coel", f:0, m:0, bw:10, hr:8, cauda:"pom", ore:"longa", est:"crawl" },
     raposa:  { p:"rapo", f:0, m:2, bw:10, hr:8, cauda:"peluda", ore:"ponta", est:"crawl", garra:1 },
