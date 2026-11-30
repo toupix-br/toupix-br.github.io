@@ -1674,6 +1674,20 @@ function rodada(){
   show("qp", true); show("pEnd", false); show("pbar", true); show("den", true);
   $("pChips").innerHTML = ""; $("pMsg").textContent = ""; $("pIn").value = ""; $("pIn").disabled = false;
   $("najaC").classList.add("shk"); vez(); layoutDen(); $("pIn").focus();
+  if (PT.rodadas > 1) { PT.ativo = false; cenaLocal(PT.rodadas, PT.q, () => { PT.ativo = true; $("pIn").focus(); }); }   // 30/11: categoria nova = a mesma cena do online (o pavio só corre depois)
+}
+// 30/11 (pedido dele): na Naja Party do mesmo celular, a troca de categoria também ganha a cena "CATEGORIA N" com a pergunta se escrevendo
+function cenaLocal(n, Q, fim){
+  const c = $("cena"), qe = c.querySelector(".cenaQ"), txt = Q ? qTxt(Q) : "", id = (cenaLocal.id || 0) + 1; cenaLocal.id = id;
+  const vivo = () => cenaLocal.id === id && mode === "party";
+  c.querySelector(".cenaN").textContent = tr("catN", { n }); qe.textContent = ""; c.classList.remove("vai", "sai"); show("cena", true); void c.offsetWidth; c.classList.add("vai");
+  try { SOM.conta(false); } catch (e) {}
+  if (REDUZ) qe.textContent = txt;
+  else { const passo = Math.max(16, Math.min(55, 1150 / Math.max(1, txt.length))); let i = 0;
+    const escreve = () => { if (!vivo()) return; i++; qe.textContent = txt.slice(0, i); if (i < txt.length) setTimeout(escreve, passo); };
+    setTimeout(escreve, 480); }
+  setTimeout(() => { if (vivo()) c.classList.add("sai"); }, CENA_MS - 300);
+  setTimeout(() => { show("cena", false); c.classList.remove("vai", "sai"); if (!vivo()) return; try { SOM.conta(true); } catch (e) {} fim(); }, CENA_MS);
 }
 function vez(bit){
   const n = PT.nomes.length, den = $("den");
