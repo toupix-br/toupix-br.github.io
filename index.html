@@ -985,6 +985,9 @@ TIERS.forEach(T => T.m = T.pts * 15);   // 15 m por ponto: dá pra chegar ao Out
 const fmt = n => Math.round(n).toLocaleString("en-US");
 // as perguntas ficam em BANCO/BANCO2 (escritas à mão) e GERADAS/PADROES/MUNI_P (geradas de bases abertas, banco.js).
 // Nenhuma é montada no começo: cada uma vira lista pronta só quando aparece (o celular agradece).
+// 30/11: outras grafias comuns que faltavam nas listas geradas (ex.: "Nova Iorque" valia ULTRA pela Wikipédia em vez de COMUM)
+const APELIDO_EXTRA = { novayork:["Nova Iorque","NY","NYC"], newyork:["Nova Iorque"], newyorkcity:["Nova Iorque"], moscou:["Moscovo"], moscow:["Moscovo"], teera:["Teerão"], toquio:["Tokio"],
+  amsterda:["Amesterdão","Amsterdã"], amsterdam:["Amesterdão","Amsterdã"], hanoi:["Hanói"], cairo:["O Cairo"], kiev:["Kyiv","Quieve"], pequim:["Beijing"], nouakchott:["Nuaquechote"] };
 const NIV = ["c","r","e","m","l","u"];
 // listas completas (o que não está nelas não vale); as outras aceitam conferência online
 const FECHADAS = new Set(["nota","vizinhos","lusofonia","hispano","sedes","zodiaco","brasileirao","presidentes","capitaisbr","capitais","elementos","africa","constelacoes"]);
@@ -1077,6 +1080,7 @@ function getQ(id){
     Q = prepara(p, { fechada:!!p.fechada || FECHADAS.has(id), kw });
     if (/^(cidades|mundo)_/.test(id)) Q.tierOnline = 5;   // cidade fora da lista (que já tem as maiores) é rara mesmo
   }
+  Q.lista.forEach(a => { const ex = APELIDO_EXTRA[a.chaves[0]] || a.chaves.map(k => APELIDO_EXTRA[k]).find(Boolean); if (ex) ex.forEach(x => { const k = normKey(x); if (!a.chaves.includes(k)) a.chaves.push(k); }); });   // 30/11
   (aprendidas()[id] || []).forEach(([nome, tier, via]) => { if (!Q.lista.some(a => a.chaves.includes(normKey(nome))))
     Q.lista.push({ nome, en:null, chaves:[normKey(nome)], tier:Math.max(0, Math.min(5, tier | 0)), dificil:false, i:Q.lista.length, via }); });
   QCACHE.set(id, Q); return Q;
@@ -1171,7 +1175,7 @@ async function viaWiki(Q, t){
   let falou = false;
   for (const l of CFG.lang === "pt" ? ["pt", "en"] : ["en", "pt"]) {
     try {
-      const u = `https://${l}.wikipedia.org/w/api.php?action=query&format=json&origin=*&redirects=1&generator=search&gsrlimit=4&gsrsearch=${encodeURIComponent(t)}&prop=extracts&exintro=1&explaintext=1&exchars=700`;
+      const u = `https://${l}.wikipedia.org/w/api.php?action=query&format=json&origin=*&redirects=1&generator=search&gsrlimit=4&gsrsearch=${encodeURIComponent(t)}&prop=extracts|langlinks&lllang=en&lllimit=max&exintro=1&explaintext=1&exchars=700`;
       const ac = new AbortController(), tm = setTimeout(() => ac.abort(), 7000);
       const j = await (await fetch(u, { signal:ac.signal })).json(); clearTimeout(tm); falou = true;
       const pags = Object.values((j && j.query && j.query.pages) || {}).sort((a, b) => (a.index || 0) - (b.index || 0));
@@ -1179,7 +1183,7 @@ async function viaWiki(Q, t){
         const titulo = String(p.title || "").replace(/\s*\(.*\)$/, "");
         if (!tituloBate(titulo, t)) continue;
         const pal = palavrasDe(p.extract || "");
-        if (Q.kw.every(g => g.some(w => w === "*" || pal.has(w) || pal.has(w + "s") || pal.has(w + "es")))) return { ok:true, nome:titulo, tier:Q.tierOnline ?? 4, via:"wiki" };
+        if (Q.kw.every(g => g.some(w => w === "*" || pal.has(w) || pal.has(w + "s") || pal.has(w + "es")))) return { ok:true, nome:titulo, en:l === "en" ? titulo : ((p.langlinks || [])[0] || {})["*"] || ((p.langlinks || [])[0] || {}).title || null, tier:Q.tierOnline ?? 4, via:"wiki" };   // 30/11: nome em inglês da página, pra achar "Nova Iorque" = New York City
       }
     } catch (e) {}
   }
@@ -1192,7 +1196,7 @@ async function confereOnline(Q, v){
   let r = await viaClaude(Q, t); if (r === null) r = await viaWiki(Q, t);
   if (r === null) return { ok:false, motivo:"off" };
   if (!r.ok) { NEG.add(k); return { ok:false, motivo:"nao" }; }
-  const ja = acha(r.nome, Q) || acha(t, Q); if (ja) return { ok:true, a:ja };
+  const ja = acha(r.nome, Q) || (r.en && acha(String(r.en).replace(/\s*\(.*\)$/, ""), Q)) || acha(t, Q); if (ja) return { ok:true, a:ja };   // 30/11: confere também pelo nome em inglês da página
   const a = { nome:r.nome, en:null, chaves:[...new Set([normKey(r.nome), normKey(t)].filter(Boolean))], tier:r.tier, dificil:false, i:Q.lista.length, via:r.via };
   Q.lista.push(a); aprende(Q.id, a); return { ok:true, a };
 }
@@ -1908,14 +1912,15 @@ function oRodada(quem){
   FB.update(oGame(), { turn:quem, q:oSorteia(), round:g.round + 1, phase:"go", heat:0, used:null, fb:null, bit:null, fio:null, qStart:quem, voltas:0, gastou:null });
 }
 // a naja vai pra "prox": vê se é hora de trocar a categoria (sem bote e sem tirar vida)
-// - alguém gastou vida nessa categoria (g.gastou) e a naja voltou nele = categoria nova antes de ele responder de novo
+// - todo mundo (vivo) já gastou vida nessa categoria e a naja voltou em quem gastou = categoria nova (30/11: antes bastava 1 pessoa)
 // - ninguém gastou: depois de 2 voltas completas (contadas a partir de quem começou a categoria, g.qStart) = categoria nova
 function oPassa(g, prox, upd, gastouAgora){
   const pl = ON.room.players || {}, gastou = { ...(g.gastou || {}), ...(gastouAgora ? { [gastouAgora]:true } : {}) };
   let qs = g.qStart, voltas = g.voltas || 0;
   if (!qs || !pl[qs] || (g.out || {})[qs]) { qs = prox; voltas = 0; upd.qStart = prox; }   // quem começou saiu: conta a partir de agora
   else if (prox === qs) voltas++;
-  if (gastou[prox] || voltas >= 2) { Object.assign(upd, { q:oSorteia(), used:null, gastou:null, voltas:0, qStart:prox }); ON.t0 = performance.now() + CENA_MS; }   // categoria nova: relógio depois da cena
+  const todosGastaram = najaVivos(g).every(u => gastou[u]);   // 30/11 (pedido dele): só troca quando TODO MUNDO vivo já usou vida nesta categoria
+  if ((gastou[prox] && todosGastaram) || voltas >= 2) { Object.assign(upd, { q:oSorteia(), used:null, gastou:null, voltas:0, qStart:prox }); ON.t0 = performance.now() + CENA_MS; }   // categoria nova: relógio depois da cena
   else { upd.voltas = voltas; if (gastouAgora) upd["gastou/" + gastouAgora] = true; }
   return upd;
 }
