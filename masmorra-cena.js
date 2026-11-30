@@ -48,7 +48,7 @@
   let OP = {
     bicho: null, tr: (k) => k, reduz: false,
     cores: { facil: "#86c24f", media: "#f2a93b", dificil: "#ff5a36" },
-    portas: [{ nv: "facil", mult: 1, seg: 15, vid: 1 }, { nv: "media", mult: 3, seg: 20, vid: 2 }, { nv: "dificil", mult: 5, seg: 25, vid: 3 }]
+    portas: [{ nv: "facil", mult: 1, seg: 15, vid: 3 }, { nv: "media", mult: 3, seg: 20, vid: 2 }, { nv: "dificil", mult: 5, seg: 25, vid: 1 }]
   };
   function opcoes(o) { OP = { ...OP, ...o, cores: { ...OP.cores, ...((o && o.cores) || {}) } }; if (o && "bicho" in o) esqueceBichos(); }
 

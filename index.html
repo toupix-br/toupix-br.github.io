@@ -804,7 +804,7 @@
 <div id="oFim" class="panel hide" role="dialog" aria-labelledby="oFimT">
   <h2 id="oFimT"></h2>
   <ol id="oFimList"></ol>
-  <div class="row"><button class="btn ghost" id="oFimSair" type="button" data-t="oLeave">◀ LEAVE</button><button class="btn lava" id="oFimDeNovo" type="button" data-t="oAgain">↻ PLAY AGAIN</button></div>
+  <div class="row"><button class="btn ghost" id="oFimSair" type="button" data-t="oLeave">◀ LEAVE</button><button class="btn lava" id="oFimDeNovo" type="button" data-t="oAgain">↻ BACK TO LOBBY</button></div>
   <div id="oFimMsg" class="help"></div>
 </div>
 <div id="oBoom" class="panel hide" role="alert"><div id="oBoomT"></div><small data-t="oNext"></small></div>
@@ -886,11 +886,11 @@ const STR = {
     oModo:"Mode", oRod:"Questions", oTipo:"Type", oTempoN:"Time per turn", oTempoC:"Race time", oTempoV:"Time per question", nQ:"{n} questions",
     m_naja:"🐍 Naja Party", m_corrida:"🏰 Dungeon", m_vel1:"⚡ Speed · first one scores", m_vel2:"⚡ Speed · ranking",
     d_naja:"pass the cobra with an answer before it strikes; whoever takes all the bites is out.",
-    d_corrida:"each floor has 3 doors: easy x1 (15 s, −1 ❤), medium x3 (20 s, −2 ❤), hard x5 (25 s, −3 ❤). Wrong guesses are free; running out of a door's time costs lives. Most points when the clock ends (or everyone is out of lives) wins.",
+    d_corrida:"each floor has 3 doors: easy x1 (15 s, −3 ❤), medium x3 (20 s, −2 ❤), hard x5 (25 s, −1 ❤). Wrong guesses are free; running out of a door's time costs lives. Most points when the clock ends (or everyone is out of lives) wins.",
     d_vel1:"one-answer questions (math, capitals, symbols): only the first to get it right scores.",
     d_vel2:"one-answer questions: everyone answers and scores by speed order (1st scores the most).",
     t_contas:"🧮 Math", t_mix:"🎲 Mixed (math, capitals, symbols)",
-    oAgain:"↻ PLAY AGAIN", oWaitLeader:"waiting for the leader…", oWinner:"🏆 {a} WINS!", oDraw:"🤝 DRAW!", rPts:"{n} pts", najaOut:"OUT", useLife:"❤ USE A LIFE", usedLife:"{a} used a life ❤", fio:"BY A THREAD", catN:"CATEGORY {n}", newCat:"NEW CATEGORY!",
+    oAgain:"↻ BACK TO LOBBY", oWaitLeader:"waiting for the leader…", oWinner:"🏆 {a} WINS!", oDraw:"🤝 DRAW!", rPts:"{n} pts", najaOut:"OUT", useLife:"❤ USE A LIFE", usedLife:"{a} used a life ❤", fio:"BY A THREAD", catN:"CATEGORY {n}", newCat:"NEW CATEGORY!",
     cRound:"DUNGEON", cOut:"OUT OF LIVES · watch the dungeon", cEnd:"time's up! waiting for everyone…", rSpect:"you're watching this match",
     vRound:"SPEED · {a}/{b}", vHint:"▼ only one answer · be fast ▼", vWrong:"not that · try again", vYou:"✓ you got it in {s} s",
     vAns:"answer: {a}", vNoOne:"nobody got it", voltou:"↻ BACK", voltouHint:"▼ this one's back · no repeated answers ▼",
@@ -945,11 +945,11 @@ const STR = {
     oModo:"Modo", oRod:"Perguntas", oTipo:"Tipo", oTempoN:"Tempo por vez", oTempoC:"Tempo da corrida", oTempoV:"Tempo por pergunta", nQ:"{n} perguntas",
     m_naja:"🐍 Naja Party", m_corrida:"🏰 Masmorra", m_vel1:"⚡ Velocidade · só o primeiro pontua", m_vel2:"⚡ Velocidade · ranking",
     d_naja:"passe a naja com uma resposta antes do bote; quem levar todos os botes sai.",
-    d_corrida:"cada andar tem 3 portas: fácil x1 (15 s, −1 ❤), média x3 (20 s, −2 ❤), difícil x5 (25 s, −3 ❤). Errar não custa nada; o tempo da porta acabar tira vida. Ganha quem tiver mais pontos quando o relógio da partida acabar (ou todo mundo ficar sem vida).",
+    d_corrida:"cada andar tem 3 portas: fácil x1 (15 s, −3 ❤), média x3 (20 s, −2 ❤), difícil x5 (25 s, −1 ❤). Errar não custa nada; o tempo da porta acabar tira vida. Ganha quem tiver mais pontos quando o relógio da partida acabar (ou todo mundo ficar sem vida).",
     d_vel1:"perguntas de uma resposta só (contas, capitais, símbolos): só o primeiro que acertar pontua.",
     d_vel2:"perguntas de uma resposta só: todo mundo responde e pontua pela ordem de velocidade (o 1º ganha mais).",
     t_contas:"🧮 Contas", t_mix:"🎲 Misturadas (contas, capitais, símbolos)",
-    oAgain:"↻ JOGAR DE NOVO", oWaitLeader:"esperando o líder…", oWinner:"🏆 {a} VENCEU!", oDraw:"🤝 EMPATE!", rPts:"{n} pts", najaOut:"FORA", useLife:"❤ USAR VIDA", usedLife:"{a} usou uma vida ❤", fio:"POR UM FIO", catN:"CATEGORIA {n}", newCat:"CATEGORIA NOVA!",
+    oAgain:"↻ VOLTAR PRO LOBBY", oWaitLeader:"esperando o líder…", oWinner:"🏆 {a} VENCEU!", oDraw:"🤝 EMPATE!", rPts:"{n} pts", najaOut:"FORA", useLife:"❤ USAR VIDA", usedLife:"{a} usou uma vida ❤", fio:"POR UM FIO", catN:"CATEGORIA {n}", newCat:"CATEGORIA NOVA!",
     cRound:"MASMORRA", cOut:"SEM VIDAS · acompanhe a masmorra", cEnd:"acabou! esperando todo mundo…", rSpect:"você está assistindo essa partida",
     vRound:"VELOCIDADE · {a}/{b}", vHint:"▼ uma resposta só · seja rápido ▼", vWrong:"não é isso · tenta de novo", vYou:"✓ você acertou em {s} s",
     vAns:"resposta: {a}", vNoOne:"ninguém acertou", voltou:"↻ VOLTOU", voltouHint:"▼ essa voltou · não vale repetir resposta ▼",
@@ -1818,7 +1818,9 @@ function oDesenha(r){
   ON.room = r; ON.host = r.meta.host; const pl = r.players || {}, lider = ON.host === ON.uid;
   if (ON.host && pl[ON.uid] && (!pl[ON.host] || oLiderParado(r))) oAssume(pl, ON.host);   // o líder saiu ou parou de dar sinal: o mais antigo assume
   else if (lider && antes && antes !== ON.uid && r.meta.state === "play" && r.game) oViraJuiz(r.game);   // acabei de virar líder no meio da partida
-  if (r.meta.state === "play" && r.game && r.game.order) return oPartida(r);
+  const fim = r.meta.state === "play" && r.game && r.game.phase === "fim";
+  if (!fim) ON.fimSaiu = false;   // partida nova (ou sala no lobby): a próxima tela final volta a aparecer
+  if (r.meta.state === "play" && r.game && r.game.order && !(fim && ON.fimSaiu)) return oPartida(r);
   if (ON.jogo) oLimpaCena();
   show("oFim", false); show("oLobby", true);
   const ids = Object.keys(pl).sort((a, b) => pl[a].joined - pl[b].joined);
@@ -2367,21 +2369,24 @@ function oFimTela(r){
   const top = lista[0], empate = !top || (lista.length > 1 && lista[1].v === top.v);
   $("oFimT").textContent = empate ? tr("oDraw") : tr("oWinner", { a:nm(top.u) });
   $("oFimList").innerHTML = lista.map((x, i) => `<li class="${x.u === eu ? "me" : ""}"><b>${i + 1}º</b><span>${esc(nm(x.u))}${x.u === eu ? ` · ${tr("you")}` : ""}</span><em>${x.txt}</em></li>`).join("");
-  const lider = ON.host === eu; show("oFimDeNovo", lider); $("oFimMsg").textContent = lider ? "" : tr("oWaitLeader");
+  const lider = ON.host === eu; show("oFimDeNovo", true);   // 30/11 (pedido dele): todo mundo pode voltar pro lobby $("oFimMsg").textContent = lider ? "" : tr("oWaitLeader");
   ["oLobby","tools","title","titleBtns"].forEach(id => show(id, false)); show("oFim", true);
   const chave = g.modo + "|" + (g.t0 || g.round); if (ON.fimR !== chave) { ON.fimR = chave; SOM.pousa(top && top.u === eu ? 5 : 2); if (top && top.u === eu) burst("#ffd257", 40); }
 }
-$("oFimDeNovo").onclick = () => { if (!ON || ON.host !== ON.uid) return; FB.update(oRef(ON.code), { "meta/state":"lobby", game:{ cfg:oCfg() } }); };
+// líder: leva a sala toda pro lobby. Amigo: só ele vai pro lobby (o banco só deixa o líder mudar a sala) e espera o líder começar outra.
+$("oFimDeNovo").onclick = () => { if (!ON) return;
+  if (ON.host === ON.uid) return FB.update(oRef(ON.code), { "meta/state":"lobby", game:{ cfg:oCfg() } });
+  ON.fimSaiu = true; if (ON.room) oDesenha(ON.room); };
 $("oFimSair").onclick = () => oSai(false);
 function oRankDesenha(titulo, linhas){ $("oRank").innerHTML = `<div class="rt">${titulo}</div>` + linhas.map((x, i) =>
   `<div class="rl${x.me ? " me" : ""}${x.out ? " out" : ""}"><b>${i + 1}</b><span>${esc(x.nome)}</span><em>${x.txt}</em></div>`).join(""); show("oRank", true); }
 
 /* ----- MASMORRA (30/11, pedido dele: substitui a CORRIDA; o id do modo continua "corrida" pra não mexer nas regras do Firebase) -----
-   Cada um joga no seu ritmo. A cada andar: 3 portas. Fácil x1 (15 s, −1 ❤), média x3 (20 s, −2 ❤), difícil x5 (25 s, −3 ❤).
+   Cada um joga no seu ritmo. A cada andar: 3 portas. Fácil x1 (15 s, −3 ❤), média x3 (20 s, −2 ❤), difícil x5 (25 s, −1 ❤).
    Errar não custa nada; o tempo da porta acabar tira as vidas dela. Começa com 5 ❤; acabou = fora. Ganha quem fizer mais pontos.
    Perguntas: BANCO_MASMORRA (perguntas-masmorra.js), só daqui. Na versão 1 só vale o que está na lista (não confere na Wikipédia). */
 const MASM_VIDAS = 5;
-const PORTAS = [{ nv:"facil", mult:1, seg:15, vid:1, cor:"#86c24f" }, { nv:"media", mult:3, seg:20, vid:2, cor:"#f2a93b" }, { nv:"dificil", mult:5, seg:25, vid:3, cor:"#ff5a36" }];
+const PORTAS = [{ nv:"facil", mult:1, seg:15, vid:3, cor:"#86c24f" }, { nv:"media", mult:3, seg:20, vid:2, cor:"#f2a93b" }, { nv:"dificil", mult:5, seg:25, vid:1, cor:"#ff5a36" }];   // 30/11 (pedido dele): vidas invertidas, quem foge pra fácil arrisca mais
 const MASM_Q = {};
 // a cena recebe do jogo: o bicho vestido, os textos, "menos animação", as portas e os desenhos da sala secreta
 if (window.MASM_CENA) {   // se masmorra-cena.js não carregar, os outros modos continuam funcionando
