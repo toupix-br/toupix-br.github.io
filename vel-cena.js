@@ -6,6 +6,7 @@
    - quem acerta antes de a rodada fechar dá um pulinho e ganha um ✓;
    - o mais rápido da rodada ganha coroa, a torcida vibra e cai confete;
    - semáforo na largada, refletores, bandeirinhas, torcida, e a pista pisca vermelho nos 3 segundos finais.
+   30/11c: prédios ao longe, flashes na torcida, fogos para o mais rápido, dirigível, número das raias, marcas de 25/50/75% e raia dourada para quem lidera.
    Não muda nada do que vai pro Firebase: a cena só LÊ o que o jogo já tem (pontos, quem respondeu, resultado da rodada).
 
    O jogo usa assim (procure "30/11b" no index.html):
@@ -20,7 +21,7 @@
   let cv = null, g = null, buf = null, b = null, fundo = null, fg = null, raf = 0, vivo = false, E = null;
   let W = 0, H = 0, U = 3, LW = 0, LH = 0, chave = "", GEO = null, relogio = 0, ult = 0, medeT = 0;
   const J = new Map();            // estado de animação de cada jogador (por id)
-  let parts = [], textos = [], vibra = 0, luzVerde = 0, ultRes = "", torcida = [];
+  let parts = [], textos = [], vibra = 0, luzVerde = 0, ultRes = "", torcida = [], fogos = [], dirig = { x: -60, espera: 6 };   // 30/11c: fogos e dirigível
   const BICHOS = ["toupeira", "toupmarrom", "tatu", "coelho", "raposa", "texugo", "pinguim", "capivara", "gato", "caramelo", "sapo", "coruja", "jabuti", "panda", "dino"];
   const CAPAS = ["capacete", "capAzul", "capRosa", "capVerde", "capRoxo", "capPreto"];
   const CORES = ["#ffc533", "#4aa3ff", "#ff5fa2", "#86c24f", "#a35cff", "#ff8a3d", "#57e0e6", "#f5e9d6"];
@@ -75,6 +76,8 @@
     for (let i = 0; i < 70; i++) { const x = rnd(i, 1) * LW | 0, y = rnd(i, 2) * hor * .8 | 0; P(c, x, y, 1, 1, rnd(i, 3) < .2 ? "#fff3c4" : "#9a8fc9"); }        // estrelas
     P(c, LW * .78, Math.max(4, hor * .22), 9, 9, "#f5e9d6"); P(c, LW * .78 + 2, Math.max(4, hor * .22) - 1, 5, 11, "#f5e9d6"); P(c, LW * .78 - 1, Math.max(4, hor * .22) + 2, 11, 5, "#f5e9d6"); P(c, LW * .78 + 5, Math.max(4, hor * .22) + 2, 2, 2, "#d9c9b0");   // lua
     for (let x = 0; x < LW; x++) { const h1 = 10 + Math.sin(x * .045) * 5 + Math.sin(x * .013 + 2) * 8 + (rnd(x >> 4, 9) > .7 ? 5 : 0); P(c, x, hor - 18 - h1, 1, h1 + 18, "#2a1a3d"); }   // morros longe
+    for (let i = 0, x = 3; x < LW; i++) { const w = 6 + (rnd(i, 71) * 9 | 0), h2 = 7 + (rnd(i, 72) * 19 | 0), y = hor - 20 - h2; if (rnd(i, 73) < .6) { P(c, x, y, w, h2 + 20, "#1c1230"); P(c, x, y, w, 1, "#2c1d47");
+        for (let wy = y + 2; wy < hor - 22; wy += 3) for (let wx = x + 1; wx < x + w - 1; wx += 2) if (rnd(wx * 7 + wy, 74) < .32) P(c, wx, wy, 1, 1, rnd(wx + wy, 75) < .6 ? "#ffd98a" : "#7fb6ff"); } x += w + 1 + (rnd(i, 76) * 6 | 0); }   // 30/11c: prédios ao longe, janelas acesas
     // arquibancada (degraus) e mureta
     const arq = Math.min(24, Math.max(10, hor * .34)), ya = hor - arq;
     for (let r = 0; r < arq; r += 4) P(c, 0, ya + r, LW, 4, r % 8 ? "#3a2638" : "#44303f");
@@ -92,6 +95,7 @@
     for (let k = 0; k < LW * 3; k++) { const x = rnd(k, 6) * LW | 0, y = p0 + (rnd(k, 7) * (pF - p0) | 0); P(c, x, y, 1, 1, rnd(k, 8) < .5 ? "#7d5330" : "#b98152"); }                // grãos de terra
     for (let i = 1; i < G.n; i++) { const y = Math.round(G.raia(i) - G.sp / 2); for (let x = G.xL - 14; x < G.xC + 14; x += 8) P(c, x, y, 5, 1, "#e9d9bd"); }                      // divisas das raias
     P(c, 0, p0, LW, 1, "#f5e9d6"); P(c, 0, pF, LW, 1, "#f5e9d6");
+    [.25, .5, .75].forEach(f => { const x = Math.round(G.xL + (G.xC - G.xL) * f); for (let y = p0 + 2; y < pF - 1; y += 4) P(c, x, y, 1, 2, "#e9d9bd"); });   // 30/11c: marcas de 25, 50 e 75% do caminho
     P(c, G.xL - 15, p0, 2, pF - p0, "#f5e9d6");                                                                                                                                  // largada
     for (let y = p0; y < pF; y += 2) for (let cx = 0; cx < 3; cx++) P(c, G.xC + 12 + cx * 2, y, 2, 2, ((y - p0) / 2 + cx) % 2 ? "#1a1412" : "#f5e9d6");                        // chegada quadriculada
     P(c, G.xC + 11, p0 - 30, 2, 30, "#3a2a22"); P(c, G.xC + 19, p0 - 30, 2, 30, "#3a2a22");                                                                                      // mastro da bandeira de chegada
@@ -134,7 +138,8 @@
     const mx = maxPts(e), res = e.res || [];
     res.forEach((r, i) => { const j = J.get(r.u); if (!j) return; j.alvo = j.pts / mx; j.corre = .25 + i * .18;                              // sai um de cada vez, na ordem de chegada
       textos.push({ u: r.u, txt: "+" + r.p + " · " + O.fmtSeg(r.ms) + " s", cor: i === 0 ? "#ffd257" : "#f5e9d6", t: -(.25 + i * .18), dur: 2.6, dy: 0 });
-      if (i === 0) { j.coroa = 3.4; vibra = 2.2; for (let k = 0; k < 26; k++) parts.push(confete()); } });
+      if (i === 0) { j.coroa = 3.4; vibra = 2.2; for (let k = 0; k < 26; k++) parts.push(confete());
+        if (!O.reduz) for (let k = 0; k < 3; k++) fogos.push({ x: LW * (.18 + Math.random() * .64), y: Math.max(6, GEO.hor * (.12 + Math.random() * .3)), r: 9 + Math.random() * 8, t: -.15 - k * .28, cor: CORES[(Math.random() * CORES.length) | 0] }); } });
     if (!res.length) vibra = 0;
   }
   const xDe = j => GEO.xL + (GEO.xC - GEO.xL) * clamp(j.x, 0, 1);
@@ -160,6 +165,21 @@
     // torcida: balança; vibra quando alguém marca
     vibra = Math.max(0, vibra - dt);
     torcida.forEach(t => { const pul = parado ? 0 : (vibra > 0 ? Math.abs(Math.sin(relogio * 11 + t.f)) * 3 : (Math.sin(relogio * 2.2 + t.f) > .6 ? 1 : 0)); P(c, t.x, t.y - pul, 3, 2, t.p); P(c, t.x - (vibra > 0 && !parado ? 1 : 0), t.y + 2 - pul, 3 + (vibra > 0 && !parado ? 2 : 0), 2, t.c); });
+    // 30/11c: flashes das câmeras na torcida (mais quando alguém marca)
+    if (!parado && torcida.length) { const nf = vibra > 0 ? 8 : 2; for (let i = 0; i < nf; i++) { const k = Math.floor(relogio * 8) * 31 + i * 17, tt = torcida[(rnd(k, 81) * torcida.length) | 0]; if (tt && rnd(k, 82) < (vibra > 0 ? .9 : .4)) { P(c, tt.x, tt.y - 1, 3, 3, "#ffffff"); P(c, tt.x - 1, tt.y, 5, 1, "#fff6c4"); P(c, tt.x + 1, tt.y - 2, 1, 5, "#fff6c4"); } } }
+    // 30/11c: dirigível passando devagar (o nome vai escrito por cima, mais abaixo)
+    if (!parado) { if (dirig.espera > 0) { dirig.espera -= dt; if (dirig.espera <= 0) dirig.x = -40; } else { dirig.x += dt * 7; if (dirig.x > LW + 40) dirig.espera = 14 + rnd(Math.floor(relogio), 83) * 12; }
+      if (dirig.espera <= 0) { const x = Math.round(dirig.x), y = Math.round(Math.max(3, G.hor * .12) + Math.sin(relogio * .7) * 1.5); dirig.y = y;
+        P(c, x - 13, y + 2, 26, 6, "#b8b0cc"); P(c, x - 16, y + 3, 32, 4, "#b8b0cc"); P(c, x - 13, y + 1, 26, 1, "#d8d2e6"); P(c, x - 11, y, 22, 1, "#d8d2e6"); P(c, x - 13, y + 8, 26, 1, "#8f86b8"); P(c, x - 10, y + 9, 20, 1, "#8f86b8");
+        P(c, x - 19, y + 1, 4, 3, "#ff5a36"); P(c, x - 19, y + 6, 4, 3, "#ff5a36"); P(c, x - 4, y + 10, 8, 3, "#3a3044"); P(c, x - 3, y + 11, 2, 1, "#fff6c4"); P(c, x + 1, y + 11, 2, 1, "#fff6c4"); } }
+    // 30/11c: fogos quando alguém é o mais rápido da rodada
+    fogos = fogos.filter(f => (f.t += dt) < 1.25);
+    fogos.forEach(f => { if (f.t < 0) return; const p = f.t / 1.25, r = (1 - Math.pow(1 - Math.min(1, p * 1.6), 3)) * f.r; c.globalAlpha = clamp(1.5 - p * 1.5, 0, 1);
+      for (let i = 0; i < 16; i++) { const a = i * .3927 + f.x, cs = Math.cos(a), sn = Math.sin(a); P(c, f.x + cs * r, f.y + sn * r + p * p * 9, 1, 1, i % 2 ? f.cor : "#fff6c4"); if (p > .12) P(c, f.x + cs * r * .6, f.y + sn * r * .6 + p * p * 7, 1, 1, f.cor); }
+      if (p < .12) P(c, f.x - 1, f.y - 1, 3, 3, "#ffffff"); });
+    c.globalAlpha = 1;
+    // 30/11c: a raia de quem está na frente fica dourada
+    { const lid = [...J.values()].filter(j => j.pts > 0).sort((a, z) => z.pts - a.pts || a.raia - z.raia)[0]; if (lid && G.n > 1) { const y = G.raia(lid.raia), a = lid.raia === 0 ? G.pista0 - 3 : y - G.sp / 2, z = lid.raia === G.n - 1 ? G.pistaF + 3 : y + G.sp / 2; c.fillStyle = `rgba(255,197,51,${parado ? .1 : .08 + .04 * Math.sin(relogio * 3)})`; c.fillRect(G.xL - 13, Math.round(a) + 1, G.xC - G.xL + 25, Math.round(z - a) - 1); } }
     // últimos 3 segundos: as bordas da pista piscam
     if (emJogo && falta <= 3 && (parado || Math.floor(relogio * 5) % 2 === 0)) { P(c, 0, G.pista0, LW, 1, "#ff5a36"); P(c, 0, G.pistaF, LW, 1, "#ff5a36"); }
     // semáforo da largada
@@ -189,6 +209,10 @@
     if (luzVerde && relogio - luzVerde < .35 && !parado) { c.fillStyle = `rgba(255,255,255,${(.35 - (relogio - luzVerde)) * .5})`; c.fillRect(0, 0, LW, LH); }
     // passa pra tela e escreve os textos em resolução cheia (letra nítida)
     g.clearRect(0, 0, W, H); g.drawImage(buf, 0, 0, LW * U, LH * U);
+    { const f0 = px => `${px}px Silkscreen, "Courier New", monospace`; g.textBaseline = "middle"; g.textAlign = "center";                                   // 30/11c
+      g.font = f0(Math.max(9, Math.round(U * 3.6))); g.fillStyle = "#f5e9d655"; [...J.values()].forEach(j => g.fillText(String(j.raia + 1), (G.xL - 8) * U, (G.raia(j.raia) - Math.min(G.sp, G.sh) * .32) * U));   // número da raia
+      g.font = f0(Math.max(8, Math.round(U * 3))); g.fillStyle = "#f5e9d680"; [25, 50, 75].forEach(n => g.fillText(n + "%", (G.xL + (G.xC - G.xL) * n / 100) * U, (G.pistaF + 5) * U));
+      if (!O.reduz && dirig.espera <= 0 && dirig.y != null) { g.font = f0(Math.max(7, Math.round(U * 2.6))); g.fillStyle = "#3a2a55"; g.fillText("TOUPIX", Math.round(dirig.x) * U, (dirig.y + 5) * U); } }
     // os bichos, do fundo pra frente (direto na tela), com coroa e "já respondeu"
     const agacha = E.fase === "go" && largada > 0 && largada < 1 && !parado ? U : 0, R = (x, y, w, h, cor) => { g.fillStyle = cor; g.fillRect(Math.round(x), Math.round(y), Math.round(w), Math.round(h)); };
     lista.forEach(j => { const spr = sprites(j), xs = xDe(j) * U, ys = G.raia(j.raia) * U, pul = j.pulo * U, bal = parado || j.indo ? 0 : Math.round(Math.sin(relogio * 2.4 + j.seed) * .6) * U, shS = 50 * G.kS;
@@ -224,9 +248,9 @@
     monta(pai) { if (cv) return; estilo(); cv = document.createElement("canvas"); cv.id = "velCena"; cv.setAttribute("aria-hidden", "true"); pai.appendChild(cv); g = cv.getContext("2d");
       buf = document.createElement("canvas"); b = buf.getContext("2d"); fundo = document.createElement("canvas"); fg = fundo.getContext("2d");
       addEventListener("resize", () => { if (vivo) { chave = ""; mede(); } }); },
-    entra() { if (!cv || vivo) return; vivo = true; J.clear(); parts = []; textos = []; vibra = 0; luzVerde = 0; ultRes = ""; chave = ""; E = null; GEO = null; ult = performance.now(); medeT = 0; cancelAnimationFrame(raf); raf = requestAnimationFrame(quadro); },
+    entra() { if (!cv || vivo) return; vivo = true; J.clear(); parts = []; textos = []; fogos = []; dirig = { x: -60, espera: 5 }; vibra = 0; luzVerde = 0; ultRes = ""; chave = ""; E = null; GEO = null; ult = performance.now(); medeT = 0; cancelAnimationFrame(raf); raf = requestAnimationFrame(quadro); },
     atualiza(e) { if (!cv) return; if (!vivo) VEL.entra(); if (!GEO) { E = e; mede(); E = null; } atualiza(e); },
-    sai() { vivo = false; cancelAnimationFrame(raf); raf = 0; J.clear(); parts = []; textos = []; E = null; if (g) g.clearRect(0, 0, W, H); },
+    sai() { vivo = false; cancelAnimationFrame(raf); raf = 0; J.clear(); parts = []; textos = []; fogos = []; E = null; if (g) g.clearRect(0, 0, W, H); },
     vivo: () => vivo, _estado: () => ({ E, GEO, n: J.size, parts: parts.length })
   };
   window.VEL_CENA = VEL;

@@ -3,7 +3,7 @@
    Nada aqui muda regra, pontuação ou o que vai pro Firebase: é só apresentação, por cima do que o jogo já faz.
 
    MASMORRA
-   - Placa em cada porta: FÁCIL ×1 · 15 s · −1 ❤ / MÉDIA ×3 · 20 s · −2 ❤ / DIFÍCIL ×5 · 25 s · −3 ❤.
+   - Placa em cada porta com o que ela vale: multiplicador, tempo e vidas em jogo (os números vêm do PORTAS do jogo: se mudarem lá, mudam aqui).
      (A cena nova do castelo não mostrava mais esses números; ninguém sabia o que cada porta valia.)
    - Cartão "como funciona" na entrada do castelo (nas 3 primeiras partidas de cada aparelho; depois, só um lembrete curto).
    - Aviso nos 5 segundos finais da porta: a tela pulsa vermelho e aparece quantas vidas estão em jogo.
@@ -15,6 +15,8 @@
    - Quando a naja chega em você: carimbo "SUA VEZ!" e a barra de resposta pulsa dourado.
    - Quem está com a naja fica quicando no lugar.
    - Faixa "como funciona" embaixo da pergunta, no começo (nas 3 primeiras partidas; não cobre a roda).
+   - 30/11c: a toca com mais vida: poeira dourada subindo, olhos piscando no escuro, luz em quem está com a naja e um clarão no bote.
+     E o carimbo "SUA VEZ!" não fica mais por cima da faixa "como funciona" (a faixa some quando a vez é sua).
    GERAL
    - O tutorial de primeira visita não fica mais por cima da partida online (ele se fecha quando a partida começa).
 
@@ -83,6 +85,8 @@
       @keyframes mmCarimbo { 0% { opacity:0; transform:translate(-50%, -50%) scale(2.2) rotate(-6deg); } 14% { opacity:1; transform:translate(-50%, -50%) scale(1) rotate(-3deg); } 80% { opacity:1; transform:translate(-50%, -50%) scale(1) rotate(-3deg); } 100% { opacity:0; transform:translate(-50%, -62%) scale(.96) rotate(-3deg); } }
       #mmResumo { margin:10px 0 0; font-family:var(--ui, sans-serif); font-size:14px; color:#e9d9bd; text-align:center; border-top:2px dashed var(--line, #5a4636); padding-top:10px; }
 
+      #mmToca { position:fixed; inset:0; width:100%; height:100%; z-index:2; pointer-events:none; display:none; image-rendering:pixelated; mix-blend-mode:screen; }
+      body.toca #mmToca { display:block; }
       body.najaMinha #pbar { box-shadow:0 0 0 3px #ffc53399, 0 0 28px #ffc53366; }
       body.najaMinha:not(.mmCalmo) #pbar { animation:mmOuro 1s ease-in-out infinite alternate; }
       @keyframes mmOuro { from { box-shadow:0 0 0 2px #ffc53355, 0 0 10px #ffc53333; } to { box-shadow:0 0 0 4px #ffc533cc, 0 0 34px #ffc53388; } }
@@ -134,14 +138,37 @@
   }
 
   /* ---------- Naja: bicho de cada um, "SUA VEZ!" ---------- */
-  const retratos = new Map(); let eraMinha = false;
+  const retratos = new Map(); let eraMinha = false, eraFase = "", clarao = 0;
+  /* 30/11c: a toca com mais vida. Uma camada de luz por baixo das cadeiras (não cobre nada: só soma claridade).
+     Desenhada em 1/3 do tamanho e esticada, para ficar no mesmo grão do resto. Só roda com a toca aberta. */
+  let tocaCv = null, tocaG = null, tocaRaf = 0, tocaUlt = 0, tocaT = 0;
+  const rnd = (i, k) => { const x = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return x - Math.floor(x); };
+  const OLHOS = [[.05, .34], [.11, .66], [.94, .3], [.9, .7], [.035, .86], [.965, .88], [.2, .12], [.8, .1]];
+  function tocaQuadro(agora) {
+    tocaRaf = 0; const aberta = document.body.classList.contains("toca"); if (!aberta || !tocaG) { if (tocaG) tocaG.clearRect(0, 0, tocaCv.width, tocaCv.height); return; }
+    tocaRaf = requestAnimationFrame(tocaQuadro);
+    const dt = Math.min(.05, Math.max(0, (agora - tocaUlt) / 1000)); tocaUlt = agora; tocaT += dt; const t = tocaT, K = 3, w = Math.ceil(innerWidth / K), h = Math.ceil(innerHeight / K), g = tocaG;
+    if (tocaCv.width !== w || tocaCv.height !== h) { tocaCv.width = w; tocaCv.height = h; }
+    g.clearRect(0, 0, w, h); if (calmo()) { clarao = 0; return; }
+    let hx = w / 2, hy = h * .55, temDono = false; try { const s = document.querySelector("#den .seat.on"); if (s) { const r = s.getBoundingClientRect(); if (r.width) { hx = (r.left + r.width / 2) / K; hy = (r.top + r.height * .45) / K; temDono = true; } } } catch (e) {}
+    if (temDono) { const R = 34 + Math.sin(t * 3) * 3, gr = g.createRadialGradient(hx, hy, 0, hx, hy, R); gr.addColorStop(0, "rgba(255,214,120,.30)"); gr.addColorStop(.6, "rgba(255,170,70,.10)"); gr.addColorStop(1, "rgba(255,170,70,0)"); g.fillStyle = gr; g.fillRect(hx - R, hy - R, R * 2, R * 2); }   // luz em quem está com a naja
+    for (let i = 0; i < 42; i++) { const p = (t * (.03 + rnd(i, 1) * .05) + rnd(i, 2)) % 1, x = (rnd(i, 3) * w + Math.sin(t * .6 + i) * 5) | 0, y = (h * (.96 - p * .92)) | 0, a = Math.sin(p * Math.PI) * (.35 + .4 * Math.abs(Math.sin(t * 2.3 + i)));           // poeira dourada subindo
+      g.fillStyle = i % 5 === 0 ? `rgba(120,230,220,${a})` : `rgba(255,214,130,${a})`; g.fillRect(x, y, 1, 1); }
+    OLHOS.forEach(([fx, fy], i) => { const vida = Math.sin(t * .23 + i * 1.9), pisca = (t * .31 + rnd(i, 4)) % 1 < .05; if (vida < -.15 || pisca) return;                                              // olhos no escuro, olhando para quem está com a naja
+      const x = Math.round(fx * w), y = Math.round(fy * h), dx = hx > x ? 1 : 0, a = Math.min(1, (vida + .15) * 2) * .85; g.fillStyle = `rgba(255,226,122,${a})`; g.fillRect(x, y, 2, 1); g.fillRect(x + 4, y, 2, 1); g.fillStyle = `rgba(20,12,8,${a})`; g.fillRect(x + dx, y, 1, 1); g.fillRect(x + 4 + dx, y, 1, 1); });
+    if (clarao > 0) { clarao = Math.max(0, clarao - dt * 2.4); g.fillStyle = `rgba(255,${180 + (clarao * 60 | 0)},${150 * clarao | 0},${clarao * .55})`; g.fillRect(0, 0, w, h); }                       // clarão do bote
+  }
+  function tocaLiga() { try { if (!tocaCv) { tocaCv = document.createElement("canvas"); tocaCv.id = "mmToca"; tocaCv.setAttribute("aria-hidden", "true"); document.body.appendChild(tocaCv); tocaG = tocaCv.getContext("2d"); }
+      if (!tocaRaf && document.body.classList.contains("toca")) { tocaUlt = performance.now(); tocaRaf = requestAnimationFrame(tocaQuadro); } } catch (e) {} }
   function retrato(u) { const k = u + "|" + (typeof SPX === "number" ? SPX : 6); if (retratos.has(k)) return retratos.get(k);
     let s = null; try { s = V6.bicho(undefined, typeof SPX === "number" ? SPX : 6, visual(u)).toDataURL(); } catch (e) {} retratos.set(k, s); return s; }
   function najaDepois(r) {
     const g = r && r.game; if (!g || !ON || !g.order) return; const pl = r.players || {}, ord = g.order.filter(u => pl[u]), cad = document.querySelectorAll("#den .seat");
     ord.forEach((u, i) => { if (u === ON.uid) return; const img = cad[i] && cad[i].querySelector("img"), s = img && retrato(u); if (s) img.src = s; });
     const minha = g.turn === ON.uid && g.phase === "go"; document.body.classList.toggle("najaMinha", minha);
-    if (minha && !eraMinha && !calmo()) aviso(T().vez); eraMinha = minha;
+    if (minha && !eraMinha) { fechaDica(); if (!calmo()) aviso(T().vez); } eraMinha = minha;
+    if (g.phase === "bite" && eraFase !== "bite") clarao = 1; eraFase = g.phase;                                       // 30/11c: clarão no bote
+    tocaLiga();
   }
 
   function liga() {
@@ -149,7 +176,7 @@
     try { estilo(); } catch (e) { console.error("[modos-mais] estilo", e); return; }
     const fechaTut = () => { try { const t = el("v6tut"), p = el("v6tutPula"); if (t && p && !t.classList.contains("hide")) p.click(); const h = el("howP"); if (h && !h.classList.contains("hide")) h.classList.add("hide"); } catch (e) {} };
     embrulha("oTela", o => function (r) { const x = o.apply(this, arguments); try { najaDepois(r); } catch (e) { console.error("[modos-mais] naja", e); } return x; });
-    embrulha("oEntraNaToca", o => function () { fechaTut(); const x = o.apply(this, arguments); try { eraMinha = false; dica("naja", 14); } catch (e) {} return x; });
+    embrulha("oEntraNaToca", o => function () { fechaTut(); const x = o.apply(this, arguments); try { eraMinha = false; dica("naja", 9); tocaLiga(); } catch (e) {} return x; });
     embrulha("oEntraCena", o => function () { fechaTut(); return o.apply(this, arguments); });
     embrulha("corridaEntra", o => function (g) { const x = o.apply(this, arguments); try { resumo = null; avisou30 = null; const falta = (g.t0 - FB.now()) / 1000; dica("masm", Math.max(3.5, Math.min(10, falta + 2.5))); } catch (e) {} return x; });
     embrulha("masmEscolhe", o => function () { const x = o.apply(this, arguments); if (x !== false) fechaDica(); return x; });
@@ -159,7 +186,7 @@
       try { const velho = el("mmResumo"), g = r.game, vale = resumo && g && g.modo === "corrida" && resumo.gid === g.gid && !el("oFim").classList.contains("hide"), txt = vale ? T().resumo(resumo.a, resumo.n, resumo.m, resumo.t) : "";
         if (!vale) { if (velho) velho.remove(); } else if (!velho) { const p = document.createElement("p"); p.id = "mmResumo"; p.textContent = txt; el("oFimList").insertAdjacentElement("afterend", p); } else if (velho.textContent !== txt) velho.textContent = txt; } catch (e) {}
       return x; });
-    embrulha("oLimpaCena", o => function () { const x = o.apply(this, arguments); try { fechaDica(); document.body.classList.remove("mmPortas", "mmUrg", "najaMinha"); eraMinha = false; const v = el("mmAviso"); if (v) v.remove(); } catch (e) {} return x; });
+    embrulha("oLimpaCena", o => function () { const x = o.apply(this, arguments); try { fechaDica(); document.body.classList.remove("mmPortas", "mmUrg", "najaMinha"); eraMinha = false; eraFase = ""; clarao = 0; const v = el("mmAviso"); if (v) v.remove(); } catch (e) {} return x; });
     setInterval(() => { try { passo(); } catch (e) {} }, 200);
     addEventListener("resize", () => { placasK = ""; });
   }

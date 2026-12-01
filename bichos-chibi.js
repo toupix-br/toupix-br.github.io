@@ -18,20 +18,21 @@ window.TOUPIX_CHIBI = function (K) {
 
   /* ---------- peças do rosto (iguais para todos) ----------
      O olho é grande (5 x 6, com as quinas arredondadas) e tem brilho. O encaixe "olhos" é [x, y]: o olho ocupa as colunas x-1..x+3 e as linhas y-2..y+3. */
-  const FORMA = [[0, -2], [1, -2], [2, -2], [-1, -1], [0, -1], [1, -1], [2, -1], [3, -1], [-1, 0], [0, 0], [1, 0], [2, 0], [3, 0], [-1, 1], [0, 1], [1, 1], [2, 1], [3, 1], [-1, 2], [0, 2], [1, 2], [2, 2], [3, 2], [0, 3], [1, 3], [2, 3]];
-  const ARCO = [[-1, 1], [0, 0], [1, 0], [2, 0], [3, 1]];                                                            // olho fechado e feliz
+  // 30/11c (ele achou fofinho demais): olho menor (3 x 4), um brilho só, sem bochecha rosa, sorriso de canto, corpo mais largo
+  const FORMA = [[0, -1], [1, -1], [2, -1], [0, 0], [1, 0], [2, 0], [0, 1], [1, 1], [2, 1], [0, 2], [1, 2], [2, 2]];
+  const ARCO = [[0, 1], [1, 1], [2, 1]];                                                            // olho fechado e feliz
   const pinta = (s, x, y, pts, cor) => fP(s, pts.map(([a, b]) => [x + a, y + b]), cor);
   function olho(s, x, y, pose, cor = OLHO) {
     if (pose === "blink") return pinta(s, x, y, ARCO, cor);
-    pinta(s, x, y, FORMA, cor); pinta(s, x, y, [[0, -1], [1, -1], [0, 0]], BRILHO); sSet(s, x + 2, y + 2, "#8d7f96");   // brilho grande em cima, reflexo pequeno embaixo
+    pinta(s, x, y, FORMA, cor); sSet(s, x, y - 1, BRILHO);   // brilho grande em cima, reflexo pequeno embaixo
   }
   // olho de quem tem máscara escura em volta (texugo, panda): o que aparece é o brilho; piscando, um arco claro
   function olhoClaro(s, x, y, pose) {
     if (pose === "blink") return pinta(s, x, y, ARCO, "#d8d8e2");
-    pinta(s, x, y, FORMA, "#0c0b10"); pinta(s, x, y, [[0, -1], [1, -1], [0, 0]], BRILHO); sSet(s, x + 2, y + 2, "#9a94b8");
+    pinta(s, x, y, FORMA, "#0c0b10"); sSet(s, x, y - 1, BRILHO); sSet(s, x + 1, y - 1, "#b9b6cc");
   }
   const bochechas = (s, y, cor, dx) => so(s, [[C - dx - 1, y], [C - dx, y], [C - dx - 1, y + 1], [C - dx, y + 1], [C + dx - 1, y], [C + dx, y], [C + dx - 1, y + 1], [C + dx, y + 1]], cor);
-  const sorriso = (s, y = 29, cor = BOCA) => fP(s, [[C - 2, y], [C - 1, y + 1], [C, y + 1], [C + 1, y]], cor);
+  const sorriso = (s, y = 29, cor = BOCA) => fP(s, [[C - 2, y + 1], [C - 1, y + 1], [C, y + 1], [C + 1, y], [C + 2, y - 1]], cor);   // sorriso de canto
 
   /* ---------- o molde: corpo pequeno, cabeção, braços e pés curtos ----------
      o = { F: pelo, B: barriga, N: patas, cab:{rx, ry, cy}, bw: meia-largura do corpo,
@@ -41,10 +42,10 @@ window.TOUPIX_CHIBI = function (K) {
      "dig" é o passo: um braço sobe, o outro desce e um pé levanta (o jogo alterna com o parado pra andar e pra cavar). */
   function chibi(s, pose, o) {
     const F = o.F, N = o.N || F, cab = o.cab || {}, rx = cab.rx || 14, ry = cab.ry || 12, cy = cab.cy || 22.5, bw = o.bw || 9.5, and = pose === "dig";
-    const ey = o.ey || 21, pe = o.pe || N, br = o.braco || F, ax = bw + .6;
+    const ey = o.ey || 21, pe = o.pe || N, br = o.braco || F, ax = bw + 1.8;
     if (o.atras) o.atras(and);
-    fE(s, C - 5, 47, 4, 2, pe); fE(s, C + 5, and ? 46.3 : 47, 4, 2, pe);                                          // pés
-    fE(s, C, 39.6, bw, 8.4, F, 1); if (o.B) fE(s, C, 41, bw - 3.4, 6.2, o.B, 1);                                    // corpo e barriga (a roupa pinta aqui)
+    fE(s, C - 5.5, 47, 4.6, 2.2, pe); fE(s, C + 5.5, and ? 46.2 : 47, 4.6, 2.2, pe);                                          // pés
+    fE(s, C, 39.6, bw + 1.3, 8.6, F, 1); if (o.B) fE(s, C, 41, bw - 2.6, 6.4, o.B, 1);                                    // corpo e barriga (a roupa pinta aqui)
     if (o.corpo) o.corpo(and);
     const yE = and ? 35.4 : 38.4, yD = and ? 40 : 38.4;                                                             // braços
     fE(s, C - ax, yE, 2.8, 3.7, br); fE(s, C + ax, yD, 2.8, 3.7, br);
@@ -53,7 +54,7 @@ window.TOUPIX_CHIBI = function (K) {
     if (o.cara) o.cara(pose);
     const olhos = o.olhos || [[C - 8, ey], [C + 5, ey]];
     if (!o.semOlhos) olhos.forEach(([x, y]) => (o.olho || olho)(s, x, y, pose));
-    if (o.bochecha !== false) bochechas(s, o.by || ey + 5, o.bochecha || ROSA[0], o.bx || 11);
+    if (window.TOUPIX_BOCHECHA && o.bochecha !== false) bochechas(s, o.by || ey + 5, o.bochecha || ROSA[0], o.bx || 11);
     if (o.boca !== false) (typeof o.boca === "function" ? o.boca(pose) : sorriso(s, o.boca || 29, o.corBoca || BOCA));
     return { frente: 1, chapeu: [C - 15, o.hy == null ? 1 : o.hy], olhos, nariz: o.nz || [C - 1, 26], boca: [C - 1, (typeof o.boca === "number" ? o.boca : 29)],
       pescoco: [33, C - 9, C + 9], peito: [C, 37], costas: [C - 16, 31], semMochila: o.semMochila, sobre: o.sobre, depois: o.depois };
