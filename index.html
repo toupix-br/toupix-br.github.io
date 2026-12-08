@@ -853,6 +853,9 @@
 <script src="vel-cena.js"></script>   <!-- 30/11b: a cena própria do modo Velocidade (pista de corrida) -->
 <script src="animacoes.js"></script>   <!-- 30/11b: animações das abas e dos painéis -->
 <script src="modos-mais.js"></script>   <!-- 30/11b: Masmorra e Naja mais claras (placas das portas, como funciona, avisos, bicho de cada jogador) -->
+<script src="masmorra-arte.js"></script>   <!-- 07/12: Masmorra 2 — arte das salas em camadas -->
+<script src="masmorra-vida.js"></script>   <!-- 07/12: Masmorra 2 — luz, névoa e salas vivas -->
+<script src="masmorra-juntos.js"></script>   <!-- 07/12: Masmorra 2 — a regra do andar (todos juntos) -->
 <script src="masmorra-cena.js"></script>   <!-- 30/11: a cena própria da Masmorra (castelo, salas, portas, animações) -->   <!-- 30/11: perguntas SÓ da Masmorra (BANCO_MASMORRA), não entram no sorteio dos outros modos -->   <!-- 29/11: correções nas perguntas (revisão + wikidata), por cima dos dois de cima -->
 <script>
 /* ================= IDIOMA (EN padrão / PT) ================= */
@@ -2407,6 +2410,7 @@ if (window.MASM_CENA) {   // se masmorra-cena.js não carregar, os outros modos 
 MASM_CENA.opcoes({ bicho:(pose, esc) => V6.bicho(pose, esc), tr:(k, v) => tr(k, v), reduz:REDUZ,
   cores:{ facil:PORTAS[0].cor, media:PORTAS[1].cor, dificil:PORTAS[2].cor }, portas:PORTAS.map(({ nv, mult, seg, vid }) => ({ nv, mult, seg, vid })),
   extras:{ naja:() => { const c = document.createElement("canvas"); sPaint(c, naja(), 4); return c; }, toupeiraAntiga:() => { window.TOUPIX_ANTIGA = 1; try { return V6.bicho(undefined, 4, { bicho:"toupmarrom" }); } finally { window.TOUPIX_ANTIGA = 0; } } } });   // 30/11b: a sala secreta continua mostrando o desenho de antes
+window.TOUPIX_BICHO = (pose, esc, uso) => V6.bicho(pose, esc, uso);   // Masmorra 2 (07/12): a cena desenha o bicho de cada jogador (e a prévia usa)
 MASM_CENA.monta(document.body);
 }
 /* 30/11b (pedido do Mateus): cena própria do modo VELOCIDADE (vel-cena.js): a corrida dos bichos. Sem o arquivo, o modo fica como era. */
@@ -2423,99 +2427,182 @@ const masmLiga = () => { document.body.classList.add("masmorra"); MASM_CENA.most
 // no celular o ranking fica na parede, logo acima das portas (embaixo fica a toupeira): guarda a altura do topo das portas
 const masmPosRank = () => { try { const y = MASM_CENA.layout(innerWidth, innerHeight).portas[0].y; document.body.style.setProperty("--masmPortaY", y + "px"); document.body.classList.toggle("masmBaixa", y - 230 < 90); } catch (e) {} };
 addEventListener("resize", () => { if (document.body.classList.contains("masmorra")) masmPosRank(); });
-function masmSorteia(nv){   // sem repetir na partida; acabou o saco = embaralha de novo
-  const B = typeof BANCO_MASMORRA === "undefined" ? [] : BANCO_MASMORRA;
-  if (!RACE.sacos[nv] || !RACE.sacos[nv].length) RACE.sacos[nv] = embaralha(B.filter(p => p.nv === nv && (CFG.lang === "pt" || p.en)).map(p => p.id));
-  const id = RACE.sacos[nv].pop(); if (!id) return null;
-  return MASM_Q[id] || (MASM_Q[id] = prepara(B.find(p => p.id === id), { fechada:true }));
+/* ----- MASMORRA 2 (07/12): todo mundo no MESMO andar. O celular do LÍDER roda a regra (masmorra-juntos.js) e grava em game.m;
+   cada celular só segue game.m e grava o próprio live/ID/c = { g, d, n, x, p:{a,i,t} pedido de porta, r:{a,k,t} resultado, ap aparência }.
+   As vidas oficiais são as do líder (game.m.v). Desenho: docs/superpowers/specs/2026-12-07-masmorra-juntos-design.md ----- */
+// quem não mandou a própria aparência aparece com o bicho sorteado pelo código (mesma conta do modos-mais.js)
+const masmVisual = u => { const B = ["toupeira","toupmarrom","tatu","coelho","raposa","texugo","pinguim","capivara","gato","caramelo","sapo","coruja","jabuti","panda","dino"], C = ["capacete","capAzul","capRosa","capVerde","capRoxo","capPreto"];
+  let h = 2166136261; const s = String(u); for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } h >>>= 0;
+  return { bicho:B[h % B.length], chapeu:C[(h >>> 8) % C.length], rosto:(h >>> 16) % 10 < 7 ? "redondos" : "semRosto" }; };
+// a minha aparência (bicho + roupas da loja), com os padrões preenchidos (o banco apaga objeto vazio)
+const masmAp = () => { try { return Object.fromEntries(V6.GRUPOS.map(([k]) => [k, V6.emUso(k)])); } catch (e) { return null; } };
+if (window.MASM_CENA) MASM_CENA.opcoes({ bichoDe:(ap, u) => V6.bicho(undefined, 4, ap || masmVisual(u)) });
+const masmCor = t => { const c = (TIERS[t] || TIERS[0]).col; return c === "rainbow" ? "#ffd257" : c; };
+// líder: sorteia 1 pergunta do nível, sem repetir na partida (acabou = repete)
+function masmSorteia(nv, usados){
+  const B = typeof BANCO_MASMORRA === "undefined" ? [] : BANCO_MASMORRA, us = new Set(usados || []);
+  const todas = B.filter(p => p.nv === nv && (CFG.lang === "pt" || p.en)), livres = todas.filter(p => !us.has(p.id)), L = livres.length ? livres : todas;
+  return L.length ? L[Math.floor(Math.random() * L.length)].id : null;
 }
-function corridaComeca(ids, c){   // só o líder
-  const t0 = FB.now() + 6000; c.tempo = Math.max(240, c.tempo || 240); c.vidas = c.vidasM ?? MASM_VIDAS;
+const masmPergunta = id => { if (id == null) return null; if (MASM_Q[id]) return MASM_Q[id];
+  const p = (typeof BANCO_MASMORRA === "undefined" ? [] : BANCO_MASMORRA).find(x => x.id === id); return p ? (MASM_Q[id] = prepara(p, { fechada:true })) : null; };
+function corridaComeca(ids, c){   // só o líder. 9 s de contagem: cabe a entrada (floresta → portão → elevador)
+  const t0 = FB.now() + 9000; c.tempo = Math.max(240, c.tempo || 240); c.vidas = c.vidasM ?? MASM_VIDAS;
   FB.update(oRef(ON.code), { "meta/state":"play", game:{ modo:"corrida", cfg:c, order:ids, round:1, phase:"go", t0, gid:t0, fim:t0 + c.tempo*1000 } });
   oGarante();
 }
+const masmVidaDe = (g, u) => { const vid = g.cfg.vidas || 0, m = g.m; return m && !m.inf ? ((m.v || {})[u] ?? vid) : vid; };
 function corridaTela(r){
   const g = r.game, eu = ON.uid, joga = g.order.includes(eu), pl = r.players || {}, lv = r.live || {}, vid = g.cfg.vidas || 0;
   if (!ON.jogo) { ON.jogo = true; oEntraCena();
     if (joga) corridaEntra(g); else { masmLiga(); MASM_CENA.assistir(); $("cdown").innerHTML = tr("rSpect"); show("cdown", true); } }
-  oRankDesenha(`🏰 ${tr("cRound")}`, g.order.filter(u => pl[u]).map(u => { const x = oViva(lv, u, "c", g) || {}, v = x.v ?? vid;
-    return { nome:pl[u].name, me:u === eu, out:!!(vid && x.x && !v), d:x.d || 0, txt:`${tr("rPts", { n:fmtL(x.d || 0) })}${vid ? " " + "❤".repeat(Math.max(0, v)) : ""}` }; }).sort((a, b) => b.d - a.d));
+  oRankDesenha(`🏰 ${tr("cRound")}`, g.order.filter(u => pl[u]).map(u => { const x = oViva(lv, u, "c", g) || {}, v = masmVidaDe(g, u);
+    return { nome:pl[u].name, me:u === eu, out:!!(vid && v <= 0), d:x.d || 0, txt:`${tr("rPts", { n:fmtL(x.d || 0) })}${vid ? " " + "❤".repeat(Math.max(0, v)) : ""}` }; }).sort((a, b) => b.d - a.d));
+  if (joga && RACE && g.m) { try { masmSegue(g, r); } catch (e) { console.error("[masmorra]", e); } }
   if (ON.host === eu) corridaTick(g);
 }
 function corridaEntra(g){
-  race = true; free = false; comp = false; RACE = { g, i:-1, t0:g.t0, fimTotal:g.fim, fim:g.fim, tot:15, vid:(g.cfg.vidas || 0) > 0, acabou:false, andar:0, porta:null, sacos:{} };
+  race = true; free = false; comp = false;
+  RACE = { g, i:-1, t0:g.t0, fimTotal:g.fim, fim:Infinity, tot:15, vid:(g.cfg.vidas || 0) > 0, acabou:false, andar:0, fase:"", porta:null, portaI:null,
+    p:null, r:null, ap:masmAp(), m:null, vAntes:{}, vistos:new Set(), fantasma:false };
   vidas = g.cfg.vidas || 0; pulos = 0; score = 0; log = []; qi = -1; USADAS.clear(); tw = null; lines = null; chip = null; lastCd = 0;
   $("squares").innerHTML = ""; $("hDig").textContent = tr("cRound"); moleD = -SURF; hopV = 0;
   masmLiga(); MASM_CENA.novaPartida(); RACE.vidasMax = vidas;
-  const falta = RACE.t0 - FB.now(); if (falta > 1500) MASM_CENA.entrada(Math.min(5000, falta - 300));   // a toupeira sai da terra e entra no castelo (dentro da contagem)
+  const pl = (ON.room && ON.room.players) || {}, jog = g.order.filter(u => pl[u]).map(u => ({ u, nome:pl[u].name, eu:u === ON.uid, ap:u === ON.uid ? RACE.ap : null }));
+  const falta = RACE.t0 - FB.now(); if (falta > 1500) MASM_CENA.entrada(jog, Math.min(8700, falta - 300));   // todos chegam pela floresta e descem no elevador (dentro da contagem)
   mode = "raceWait"; corridaPublica();
 }
 function corridaEspera(){   // contagem até a largada (o relógio é o do servidor, igual pra todo mundo)
   const s = (RACE.t0 - FB.now()) / 1000;
   if (s > 0) { const n = Math.ceil(s); $("cdown").innerHTML = tr("count", { n }); show("cdown", true); if (n !== lastCd) { lastCd = n; if (n <= 3) SOM.conta(false); } return; }
-  show("cdown", false); SOM.conta(true); corridaProx();
+  show("cdown", false); SOM.conta(true); mode = "masmEspera";   // o líder abre o andar 1 (game.m) logo depois
+  const g = ON && ON.room && ON.room.game; if (g && g.m && g.gid === RACE.g.gid) masmSegue(g, ON.room);
 }
 const masmRelogio = () => { const s = Math.max(0, Math.ceil((RACE.fimTotal - FB.now()) / 1000)); return `⏱ ${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
-const masmTopo = () => `${tr("mAndar", { n:RACE.andar })} · ${RACE.vid ? "❤".repeat(Math.max(0, vidas)) : "❤ ∞"} · ${masmRelogio()}`;
-// andar novo: mostra as 3 portas (o relógio só corre depois de escolher)
-function corridaProx(){
-  if (!RACE || RACE.acabou) return;
-  if (FB.now() >= RACE.fimTotal) return corridaFimTempo();
-  if (RACE.fechando) return;
-  RACE.andar++; RACE.porta = null; RACE.fim = RACE.fimTotal; mode = "porta";
-  ["qp","bar","bSkip","masm"].forEach(id => show(id, false)); $("hDig").textContent = masmTopo(); masmRodape();
-  MASM_CENA.portas(RACE.andar, vidas, RACE.vidasMax || vidas, !RACE.vid, i => masmEscolhe(i));   // a cena desenha a sala do andar e espera o clique
-  try { document.activeElement.blur(); } catch (e) {} RACE.portaT = performance.now();   // sem foco automático: um Enter atrasado não abre porta sozinho
-}
-// embaixo, enquanto escolhe a porta: "ESCOLHA UMA PORTA · ⏱ 3:12 · 1.240 pts"
-function masmRodape(){ if (!RACE || mode !== "porta") return; $("cdown").innerHTML = `${tr("mEscolha")} · ${masmRelogio()} · ${tr("rPts", { n:fmtL(score) })}`; show("cdown", true); }
+const masmTopo = () => `${tr("mAndar", { n:RACE.andar })} · ${RACE.vid ? "❤".repeat(Math.max(0, vidas)) : "❤ ∞"} · ${masmRelogio()}${RACE.penal && (mode === "ask" || mode === "check") ? ` · ${tr("mPenal")}` : ""}`;
+// embaixo, enquanto escolhe: "ESCOLHA UMA PORTA · VAGAS POR PORTA: 2 · ⏱ 3:12 · 1.240 pts" (escolheu = "ESPERANDO OS OUTROS…")
+function masmRodape(){ if (!RACE || mode !== "porta") return; const m = RACE.m, tenho = !!m && ((m.o || {})[ON.uid] != null || !!(RACE.p && RACE.p.a === m.a));
+  $("cdown").innerHTML = `${tenho ? tr("mEsperando") : tr("mEscolha") + (m ? " · " + tr("mVagas", { n:m.vg }) : "")} · ${masmRelogio()} · ${tr("rPts", { n:fmtL(score) })}`; show("cdown", true); }
 const masmTem = nv => typeof BANCO_MASMORRA !== "undefined" && BANCO_MASMORRA.some(p => p.nv === nv && (CFG.lang === "pt" || p.en));
-function masmEscolhe(i){
-  if (!RACE || RACE.acabou || mode !== "porta" || performance.now() - (RACE.portaT || 0) < 400) return false;   // false = a cena deixa tocar de novo
-  const P = PORTAS[i], Q = masmSorteia(P.nv); if (!Q) return false;
-  RACE.porta = P; RACE.portaI = i; RACE.i++; qi = RACE.i; curQ = Q; lines = null; chip = null; SOM.clique(); show("masm", false); show("cdown", false);
-  $("qTag").textContent = etiqueta(curQ); $("qLabel").textContent = masmTopo(); $("hDig").textContent = masmTopo();
-  $("qText").textContent = qTxt(curQ); nota(curQ); show("qp", true);
-  RACE.tot = P.seg; RACE.fim = Math.min(FB.now() + P.seg*1000, RACE.fimTotal); ask((RACE.fim - FB.now()) / 1000);
+// o celular segue o andar que o líder gravou em game.m (cada fase acontece 1 vez por andar, na ordem)
+function masmSegue(g, r){
+  const m = g.m; if (!RACE || RACE.acabou || !m || g.gid !== RACE.g.gid) return;
+  if (mode === "raceWait") { show("cdown", false); mode = "masmEspera"; }
+  RACE.m = m;
+  if (m.a !== RACE.andar) masmAndar(g, r);
+  masmEstado(m);
+  if (m.f === "esc") return;
+  if (RACE.fase === "esc") masmPerg(m);
+  masmAcertos(g, r);
+  if (m.f === "perg") return;
+  if (RACE.fase === "perg") masmRes(g, r);
+  if (m.f === "desce" && RACE.fase === "res") masmDesce();
+}
+function masmAndar(g, r){   // andar novo: a sala do líder, todos lado a lado, 5 s pra escolher a porta
+  const m = g.m, eu = ON.uid, pl = r.players || {}, lv = r.live || {}, vivo = u => MASM_JUNTOS.vivo(m, u);
+  Object.assign(RACE, { andar:m.a, fase:"esc", p:null, r:null, porta:null, portaI:null, penal:false, fim:Infinity, vAntes:{ ...(m.v || {}) }, vistos:new Set(), passando:false, desceu:false });
+  if (!m.inf) vidas = (m.v || {})[eu] ?? 0;
+  if (!vivo(eu) && !RACE.fantasma) masmFantasma();
+  mode = RACE.fantasma ? "raceFantasma" : "porta"; RACE.portaT = performance.now();
+  ["qp","bar","bSkip","masm"].forEach(id => show(id, false)); $("hDig").textContent = masmTopo();
+  const jog = g.order.filter(u => pl[u]).map(u => { const c = oViva(lv, u, "c", g) || {}; return { u, nome:pl[u].name, eu:u === eu, vivo:vivo(u), ap:u === eu ? RACE.ap : (c.ap || null) }; });
+  MASM_CENA.andar({ andar:m.a, sala:m.s, vagas:m.vg, jogadores:jog, fimEscolha:performance.now() + Math.max(0, m.t - FB.now()), vidas, vidasMax:RACE.vidasMax || vidas, inf:!RACE.vid, aoEscolher:i => masmEscolhe(i) });
+  try { document.activeElement.blur(); } catch (e) {}   // sem foco automático: um Enter atrasado não abre porta sozinho
+  if (RACE.fantasma) { $("cdown").innerHTML = `${tr("cOut")} · ${tr("rPts", { n:fmtL(score) })}`; show("cdown", true); } else masmRodape();
+}
+function masmEstado(m){   // quem está em qual porta, vagas que sobram; minha porta lotou = escolho outra
+  const o = m.o || {}, livres = [0, 1, 2].map(i => m.vg - Object.values(o).filter(k => k === i).length);
+  RACE.livres = livres; MASM_CENA.estado({ o, cheias:livres.map(l => l <= 0), livres });
+  if (RACE.p && RACE.p.a === m.a && o[ON.uid] == null && livres[RACE.p.i] <= 0) RACE.p = null;   // LOTOU! (a cena mostra o balão)
+}
+function masmEscolhe(i){   // toquei numa porta: pede a vaga pro líder (a toupeira já corre na hora)
+  const m = RACE && RACE.m;
+  if (!m || RACE.acabou || RACE.fantasma || mode !== "porta" || RACE.fase !== "esc" || m.f !== "esc" || m.a !== RACE.andar || FB.now() > m.t) return false;   // false = a cena deixa tocar de novo
+  if ((m.o || {})[ON.uid] != null || (RACE.p && RACE.p.a === m.a) || !(i >= 0 && i <= 2) || (RACE.livres || [1, 1, 1])[i] <= 0) return false;
+  RACE.p = { a:m.a, i, t:FB.now() }; SOM.clique(); corridaPublica(); masmRodape(); return true;
+}
+function masmPerg(m){   // começou a PERGUNTA: cada um responde a da sua porta, todos ao mesmo tempo
+  const eu = ON.uid, i = (m.o || {})[eu]; RACE.fase = "perg";
+  if (RACE.fantasma || i == null) return;
+  const Q = masmPergunta((m.q || [])[i]); if (!Q) return;
+  const P = PORTAS[i], prazo = MASM_JUNTOS.prazoDoJogador(m, eu, PORTAS);
+  RACE.porta = P; RACE.portaI = i; RACE.penal = !!(m.pz || {})[eu]; RACE.i++; qi = RACE.i; curQ = Q; lines = null; chip = null; show("masm", false); show("cdown", false);
+  if (RACE.penal) MASM_CENA.evento(eu, "penal");
+  $("qTag").textContent = etiqueta(curQ); $("qText").textContent = qTxt(curQ); nota(curQ);
+  RACE.tot = prazo / 1000; RACE.fim = Math.min((m.t0 || FB.now()) + prazo, RACE.fimTotal);
+  ask((RACE.fim - FB.now()) / 1000); $("qLabel").textContent = masmTopo(); $("hDig").textContent = masmTopo(); show("qp", true);
   show("bSkip", false); $("bar").classList.remove("pula");
 }
-function corridaAcertou(a){   // pontos da raridade × multiplicador da porta; desce e abre o próximo andar
+function masmAcertos(g, r){   // balão em cima de quem acertou (só o acerto e a raridade, nunca o que a pessoa digitou)
+  const m = g.m, lv = r.live || {};
+  Object.keys(m.o || {}).forEach(u => { if (RACE.vistos.has(u)) return; const c = oViva(lv, u, "c", g);
+    if (c && c.r && c.r.a === m.a && c.r.k === 1) { RACE.vistos.add(u); MASM_CENA.evento(u, "acerto", { txt:L10("tiers")[c.r.t] || "✓", cor:masmCor(c.r.t) }); } });
+}
+function masmRes(g, r){   // RESULTADO: o líder tirou as vidas de quem não acertou; cada um passa pela sua porta
+  const m = g.m, eu = ON.uid, lv = r.live || {}, andar = m.a; RACE.fase = "res"; RACE.fim = Infinity;
+  if (mode === "ask" || mode === "check") { mode = "raceMsg"; show("bar", false); show("qp", false); $("ans").blur(); }
+  if (!m.inf) {
+    Object.keys(m.o || {}).forEach(u => { const a = RACE.vAntes[u] ?? 0, d = (m.v || {})[u] ?? 0; if (d < a) MASM_CENA.evento(u, "dano", { antes:a, depois:d }); });
+    const antes = vidas; vidas = (m.v || {})[eu] ?? 0; if (vidas < antes) vib([60, 40, 60]);
+  }
+  const mapa = {}; Object.entries(m.o || {}).forEach(([u, i]) => { const c = oViva(lv, u, "c", g), ok = !!(c && c.r && c.r.a === andar && c.r.k === 1); mapa[u] = { k:i, cor:ok ? masmCor(c.r.t) : null }; });
+  RACE.passando = true;
+  MASM_CENA.passa(mapa).then(() => { if (!RACE || RACE.andar !== andar) return; RACE.passando = false; if (RACE.fase === "desce") masmDesce(); });
+  if (!m.inf && vidas <= 0 && !RACE.fantasma) masmFantasma();
+  $("hDig").textContent = masmTopo();
+}
+function masmDesce(){ RACE.fase = "desce"; if (RACE.passando || RACE.desceu || RACE.acabou) return; RACE.desceu = true; MASM_CENA.desce(MASM_JUNTOS.DESCE_MS); }
+function masmFantasma(){   // sem vidas: vira fantasma e continua vendo a masmorra
+  RACE.fantasma = true; RACE.fim = Infinity; SOM.sem(); ["bar","qp","bSkip"].forEach(id => show(id, false));
+  if (mode === "ask" || mode === "check" || mode === "porta") mode = "raceFantasma";
+  $("cdown").innerHTML = `${tr("cOut")} · ${tr("rPts", { n:fmtL(score) })} · ${tr("mAndar", { n:RACE.andar })}`; show("cdown", true); corridaPublica();
+}
+function corridaAcertou(a){   // pontos da raridade × multiplicador da porta; espera os outros (o líder abre as portas)
   const T = TIERS[a.tier], P = RACE.porta || PORTAS[0], pts = T.pts*P.mult, entrada = { id:curQ.id, k:a.chaves[0], n:a.nome, ne:a.en || null, t:a.tier };
-  RACE.fim = RACE.fimTotal; mode = "raceMsg"; show("bar", false); $("ans").blur();
+  RACE.fim = Infinity; mode = "raceMsg"; show("bar", false); $("ans").blur();
   score += pts; log.push(entrada); SOM.pousa(a.tier); vib(25); happy = true; show("qp", false);
   EST.tiers[a.tier] = (EST.tiers[a.tier] || 0) + 1; grava(KEY.est, EST);
-  $("cdown").innerHTML = `“${esc(aTxt(a))}” · <b>${L10("tiers")[a.tier]}</b> · ${T.pts} × ${P.mult} = +${pts}`; show("cdown", true);
-  corridaPublica(); MASM_CENA.abre(RACE.portaI ?? 0, T.col).then(masmSegue);
+  $("cdown").innerHTML = `“${esc(aTxt(a))}” · <b>${L10("tiers")[a.tier]}</b> · ${T.pts} × ${P.mult} = +${pts} · ${tr("mEsperando")}`; show("cdown", true);
+  RACE.r = { a:RACE.andar, k:1, t:a.tier }; RACE.vistos.add(ON.uid); corridaPublica();
+  MASM_CENA.evento(ON.uid, "acerto", { txt:L10("tiers")[a.tier], cor:masmCor(a.tier) });
 }
-const masmSegue = () => { if (RACE && !RACE.acabou && !RACE.fechando && mode === "raceMsg") corridaProx(); };
-function corridaPublica(){ if (!ON || !RACE) return; FB.update(oRef(`${ON.code}/live/${ON.uid}`), { c:{ g:RACE.g.gid, d:score, v:vidas, n:RACE.andar || 0, x:RACE.acabou ? 1 : 0 } }); }
+function corridaPublica(){ if (!ON || !RACE) return; const c = { g:RACE.g.gid, d:score, n:RACE.andar || 0, x:RACE.acabou || RACE.fantasma ? 1 : 0 };
+  if (RACE.p) c.p = RACE.p; if (RACE.r) c.r = RACE.r; if (RACE.ap) c.ap = RACE.ap;
+  FB.update(oRef(`${ON.code}/live/${ON.uid}`), { c }); }
 function corridaParou(txt){ RACE.acabou = true; RACE.fim = Infinity; RACE.fimTotal = Infinity; mode = "raceFim"; ["bar","qp","bSkip","masm"].forEach(id => show(id, false)); $("cdown").innerHTML = txt; show("cdown", true); corridaPublica(); }
-function corridaSemVida(){ if (!RACE || RACE.acabou) return; SOM.sem(); corridaParou(`${tr("cOut")} · ${tr("rPts", { n:fmtL(score) })} · ${tr("mAndar", { n:RACE.andar })}`); }
-// o tempo da porta acabou: perde as vidas dela (fácil 1, média 2, difícil 3) e vai pro próximo andar
+function corridaSemVida(){ if (!RACE || RACE.acabou) return; if (!RACE.fantasma) masmFantasma(); }
+// o relógio da partida acabou: as grades fecham (o líder manda a tela final)
 function corridaFimTempo(){ if (!RACE || RACE.acabou || RACE.fechando) return; RACE.fechando = true; SOM.sem(); vib(60);
   mode = "raceMsg"; RACE.fim = Infinity; ["bar","qp","bSkip"].forEach(id => show(id, false)); $("ans").blur();
   const txt = `${tr("cEnd")} · ${tr("rPts", { n:fmtL(score) })} · ${tr("mAndar", { n:RACE.andar })}`;
   MASM_CENA.fecha().then(() => { if (RACE && !RACE.acabou) corridaParou(txt); }); }
-function corridaAcabou(){
+function corridaAcabou(){   // o MEU tempo da porta acabou: aviso o líder (quem tira a vida é ele, no fim da pergunta)
   if (!RACE || RACE.acabou) return;
-  if (FB.now() >= RACE.fimTotal) return corridaFimTempo();   // acabou o relógio da partida
-  if (mode !== "ask") return;
-  const P = RACE.porta || PORTAS[0]; RACE.fim = RACE.fimTotal; mode = "raceMsg"; show("bar", false); $("ans").blur();
-  log.push(null); SOM.sem(); vib([60, 40, 60]); show("qp", false);
-  const antes = vidas; if (RACE.vid) vidas = Math.max(0, vidas - P.vid);
-  $("cdown").innerHTML = `${tr("mTempo")}${RACE.vid ? ` · −${P.vid} ❤` : ""}`; show("cdown", true); corridaPublica();
-  if (RACE.vid && vidas <= 0) RACE.fechando = true;   // última vida: depois do golpe as portas fecham
-  MASM_CENA.dano(MASM_CENA.sala(), antes, vidas).then(() => {
-    if (!RACE || RACE.acabou) return;
-    if (RACE.vid && vidas <= 0) return MASM_CENA.fecha().then(() => { if (RACE && !RACE.acabou) { RACE.fechando = false; corridaSemVida(); } });
-    if (RACE.fechando) return;
-    MASM_CENA.abre(RACE.portaI ?? 0, null).then(masmSegue);
-  });
+  if (FB.now() >= RACE.fimTotal) return corridaFimTempo();
+  if (mode !== "ask") { RACE.fim = Infinity; return; }
+  RACE.fim = Infinity; mode = "raceMsg"; show("bar", false); $("ans").blur(); log.push(null); SOM.sem(); vib([60, 40, 60]); show("qp", false);
+  $("cdown").innerHTML = `${tr("mTempo")}${RACE.vid ? ` · −${(RACE.porta || PORTAS[0]).vid} ❤` : ""} · ${tr("mEsperando")}`; show("cdown", true);
+  RACE.r = { a:RACE.andar, k:2, t:0 }; corridaPublica();
 }
-function corridaTick(g){   // líder: fecha quando todo mundo já parou (sem vidas ou saiu)
-  if (g.phase !== "go" || ON.fimMandado === g.t0) return;
-  const pl = ON.room.players || {}, lv = ON.room.live || {}, ativos = g.order.filter(u => pl[u]);
-  if (FB.now() >= g.fim + 2500 || (ativos.length && ativos.every(u => (oViva(lv, u, "c", g) || {}).x))) { ON.fimMandado = g.t0; FB.update(oGame(), { phase:"fim" }); }
+// LÍDER: roda a regra do andar e grava em game.m. Um líder novo (oAssume) continua do mesmo ponto: tudo vem de game.m + live + hora do servidor.
+const masmCtx = (g, vivos) => ({ portas:PORTAS, vivos, sorteia:masmSorteia, salaDoAndar:(a, usada) => MASM_CENA.salaDoAndar(a, usada), vidas:g.cfg.vidas || 0, inf:!((g.cfg.vidas || 0) > 0), jogadores:g.order });
+function corridaTick(g){
+  if (g.phase !== "go" || ON.fimMandado === g.t0 || !window.MASM_JUNTOS || !window.MASM_CENA) return;
+  const agora = FB.now(); if (agora < g.t0) return;
+  const base = JSON.stringify(g.m || null);
+  if (ON.masmBase === base && performance.now() - ON.masmBaseT < 2000) return;   // já mandei a mudança deste estado: espera o banco devolver (sem gravar 2×)
+  const pl = ON.room.players || {}, lv = ON.room.live || {}, vivos = g.order.filter(u => pl[u]);
+  let novo;
+  if (!g.m) novo = MASM_JUNTOS.novoAndar(null, agora, masmCtx(g, vivos));
+  else {
+    const pedidos = [], resultados = {};
+    vivos.forEach(u => { const c = oViva(lv, u, "c", g); if (!c) return; if (c.p) pedidos.push({ u, a:c.p.a, i:c.p.i, t:c.p.t }); if (c.r) resultados[u] = c.r; });
+    const p = MASM_JUNTOS.proxFase(g.m, agora, { vivos, pedidos, resultados, portas:PORTAS, fimPartida:g.fim });
+    if (!p) return;
+    if (p.fim) { ON.fimMandado = g.t0; FB.update(oGame(), { phase:"fim" }); return; }
+    novo = p.novo ? MASM_JUNTOS.novoAndar(g.m, agora, masmCtx(g, vivos)) : { ...g.m, ...p };
+  }
+  ON.masmBase = base; ON.masmBaseT = performance.now(); FB.update(oGame(), { m:novo });
 }
 // as 3 portas (tela simples de pedra; o desenho caprichado vem depois)
 (function(){
@@ -2543,8 +2630,8 @@ function corridaTick(g){   // líder: fecha quando todo mundo já parou (sem vid
   #masm .mPorta:disabled { opacity:.35; cursor:not-allowed; }
   @media (max-width:520px) { #masm .mPorta { min-height:128px; } #masm .mArco { height:34px; } #masm .mTecla { display:none; } }`;
   document.head.appendChild(st);
-  const T = { pt:{ mAndar:"ANDAR {n}", mTempo:"O TEMPO ACABOU", mEscolha:"ESCOLHA UMA PORTA", mPorta_facil:"FÁCIL", mPorta_media:"MÉDIA", mPorta_dificil:"DIFÍCIL" },
-              en:{ mAndar:"FLOOR {n}", mTempo:"TIME'S UP", mEscolha:"CHOOSE A DOOR", mPorta_facil:"EASY", mPorta_media:"MEDIUM", mPorta_dificil:"HARD" } };
+  const T = { pt:{ mAndar:"ANDAR {n}", mTempo:"O TEMPO ACABOU", mEscolha:"ESCOLHA UMA PORTA", mPorta_facil:"FÁCIL", mPorta_media:"MÉDIA", mPorta_dificil:"DIFÍCIL", mLotou:"LOTOU!", mPenal:"−2 s (demorou pra escolher)", mEsperando:"ESPERANDO OS OUTROS…", mVagas:"VAGAS POR PORTA: {n}" },
+              en:{ mAndar:"FLOOR {n}", mTempo:"TIME'S UP", mEscolha:"CHOOSE A DOOR", mPorta_facil:"EASY", mPorta_media:"MEDIUM", mPorta_dificil:"HARD", mLotou:"FULL!", mPenal:"−2 s (slow to choose)", mEsperando:"WAITING FOR THE OTHERS…", mVagas:"SPOTS PER DOOR: {n}" } };
   Object.assign(STR.pt, T.pt); Object.assign(STR.en, T.en);
   setInterval(() => { try { if (!race || !RACE || RACE.acabou || (mode !== "ask" && mode !== "porta")) return; const t = masmTopo(); $("hDig").textContent = t;   // o relógio da partida corre na tela
     if (mode === "ask") $("qLabel").textContent = t; else masmRodape(); } catch (e) {} }, 500);
@@ -3107,8 +3194,9 @@ var V6 = (() => {
       najaCor:[["nRosa",140],["nNoite",180],["nLava",220],["nOuro",350]], najaTopo:[["nLaco",80],["nBone",100],["nFesta",120]] };
     GRUPOS.forEach(([k, lista]) => (mais[k] || []).forEach(it => lista.push(it))); }
   const padrao = k => GRUPOS.find(g => g[0] === k)[1][0][0];
-  const emUso = (k, uso = S.uso) => { const id = uso[k], g = GRUPOS.find(x => x[0] === k)[1]; return g.some(x => x[0] === id) && (S.itens[id] || id === padrao(k) || uso !== S.uso) ? id : padrao(k); };
-  const tem = id => !!S.itens[id] || GRUPOS.some(g => g[1][0][0] === id);
+  const emUso = (k, uso = S.uso) => { const id = uso[k], g = GRUPOS.find(x => x[0] === k)[1]; return g.some(x => x[0] === id) && (tem(id) || id === padrao(k) || uso !== S.uso) ? id : padrao(k); };
+  const TUDO_LIBERADO = true;   // 07/12 (pedido dele): todas as skins liberadas pra todo mundo; as moedas continuam sendo ganhas e mostradas
+  const tem = id => TUDO_LIBERADO || !!S.itens[id] || GRUPOS.some(g => g[1][0][0] === id);
   const nomeItem = id => L10("v6Itens")[id] || id;
 
   /* ---------- v8: BICHOS EM RESOLUÇÃO DOBRADA (52 x 50 pixels finos), cada um com silhueta própria ----------
@@ -3568,7 +3656,7 @@ var V6 = (() => {
     S.uso[grupo] = id; salva(); veste(); pintaNaja(); abreLoja();
   }
 
-  return { mergulho, S, salva, calmo, bicho, veste, naja0, najaVestida, pintaNaja, moedasUI, ganha, toast, CONQ, confereConq, abreConq, abreLoja, clicaItem, emUso, nomeItem, gemas, GRUPOS, previa };
+  return { mergulho, S, tem, salva, calmo, bicho, veste, naja0, najaVestida, pintaNaja, moedasUI, ganha, toast, CONQ, confereConq, abreConq, abreLoja, clicaItem, emUso, nomeItem, gemas, GRUPOS, previa };
 })();
 /* ================= v6 (parte 2): régua de desempenho, imagem de compartilhar, volta à superfície, intro, tutorial, cenário e animações ================= */
 (() => {
@@ -5046,7 +5134,7 @@ var V10C = (function () {
   document.body.appendChild(box);
   const pt = () => CFG.lang !== "en";
   const preco = id => { for (const g of V6.GRUPOS) { const it = (g[1] || []).find(x => x[0] === id); if (it) return it[1]; } return null; };
-  const temItem = id => { const p = preco(id); return p === 0 || !!(V6.S.itens && V6.S.itens[id]); };
+  const temItem = id => { const p = preco(id); return p === 0 || V6.tem(id) || !!(V6.S.itens && V6.S.itens[id]); };
   let pendente = null;
   const fecha = () => { box.classList.add("hide"); pendente = null; };
   const clicaAntes = V6.clicaItem;
@@ -5159,4 +5247,4 @@ window.FB = { ref:p => ref(db, p), get, set, update, remove, push, onValue, onDi
   login: async () => (auth.currentUser || (await signInAnonymously(auth)).user).uid };
 </script>
 </body>
-</html>
+</html>

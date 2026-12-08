@@ -39,14 +39,14 @@
 
   const TXT = {
     pt: { como: "COMO FUNCIONA", ok: "ENTENDI",
-      masm: ["Cada andar tem <b>3 portas</b>. Escolha uma e responda a pergunta dela.", "Porta mais difícil vale mais: os pontos da resposta são multiplicados por <b>×1</b>, <b>×3</b> ou <b>×5</b>.", "<b>Errar não custa nada.</b> Se o tempo da porta acabar, você perde as vidas marcadas nela.", "Quem tiver mais pontos quando o relógio da partida zerar, vence."],
-      masmCurto: "3 portas por andar · mais difícil = mais pontos (×1, ×3, ×5) · o tempo da porta acabar tira vida",
+      masm: ["Cada andar tem <b>3 portas</b>, e todo mundo joga no mesmo andar. Escolha uma e responda a pergunta dela.", "Cada porta tem <b>vagas</b> (metade da sala) e lota. Você tem <b>5 s</b> pra escolher; demorou = cai numa porta com <b>−2 s</b>.", "Porta mais difícil vale mais: os pontos da resposta são multiplicados por <b>×1</b>, <b>×3</b> ou <b>×5</b>.", "<b>Errar não custa nada.</b> Se o tempo da porta acabar, você perde as vidas marcadas nela.", "Quem tiver mais pontos quando o relógio da partida zerar, vence."],
+      masmCurto: "3 portas por andar · cada porta tem vagas · 5 s pra escolher (demorou = −2 s) · mais difícil = mais pontos (×1, ×3, ×5) · o tempo da porta acabar tira vida",
       najaCurto: "com a naja em você, responda certo pra passar · no bote, quem estiver com ela perde ❤ · o último vivo vence",
       lb: { gente: "JOGADORES", vaga: "chame alguém", voce: "VOCÊ", modo: "MODO", soLider: "o líder escolhe", ajustes: "AJUSTES DA PARTIDA", partida: "COMO VAI SER", compart: "COMPARTILHAR", toque: "toque no código para copiar", copiado: "código copiado!", convite: c => `Entra na minha sala do Toupix: ${c}`, n: n => n === 1 ? "1 na sala" : `${n} na sala` },
       vez: "SUA VEZ!", risco: n => `tempo acabando · −${n} ❤`, ultimos: "ÚLTIMOS 30 SEGUNDOS!", resumo: (a, n, m, t) => `Você: ${n} ${n === 1 ? "porta aberta" : "portas abertas"}${m ? ` · melhor achado: “${m}” (${t})` : ""}` },
     en: { como: "HOW IT WORKS", ok: "GOT IT",
-      masm: ["Each floor has <b>3 doors</b>. Pick one and answer its question.", "Harder doors pay more: the answer's points are multiplied by <b>×1</b>, <b>×3</b> or <b>×5</b>.", "<b>Wrong guesses are free.</b> If the door's time runs out, you lose the lives shown on it.", "Most points when the match clock hits zero wins."],
-      masmCurto: "3 doors per floor · harder = more points (×1, ×3, ×5) · running out of a door's time costs lives",
+      masm: ["Each floor has <b>3 doors</b>, and everyone plays the same floor. Pick one and answer its question.", "Each door has <b>spots</b> (half the room) and fills up. You have <b>5 s</b> to choose; too slow = you land on a door with <b>−2 s</b>.", "Harder doors pay more: the answer's points are multiplied by <b>×1</b>, <b>×3</b> or <b>×5</b>.", "<b>Wrong guesses are free.</b> If the door's time runs out, you lose the lives shown on it.", "Most points when the match clock hits zero wins."],
+      masmCurto: "3 doors per floor · each door has spots · 5 s to choose (too slow = −2 s) · harder = more points (×1, ×3, ×5) · running out of a door's time costs lives",
       najaCurto: "cobra on you? answer correctly to pass it · when it strikes, whoever holds it loses ❤ · last one alive wins",
       lb: { gente: "PLAYERS", vaga: "invite someone", voce: "YOU", modo: "MODE", soLider: "the leader picks", ajustes: "MATCH SETTINGS", partida: "THIS MATCH", compart: "SHARE", toque: "tap the code to copy", copiado: "code copied!", convite: c => `Join my Toupix room: ${c}`, n: n => n === 1 ? "1 in the room" : `${n} in the room` },
       vez: "YOUR TURN!", risco: n => `time running out · −${n} ❤`, ultimos: "LAST 30 SECONDS!", resumo: (a, n, m, t) => `You: ${n} ${n === 1 ? "door opened" : "doors opened"}${m ? ` · best find: “${m}” (${t})` : ""}` }
@@ -129,12 +129,14 @@
     P.innerHTML = PORTAS.map((p, i) => { const r = L[i], mini = r.w < 96; return `<div class="mmPlaca${mini ? " mini" : ""}" style="--pc:${p.cor};left:${Math.round(r.x + r.w / 2)}px;top:${Math.round(r.y + r.h * .7)}px"><b>${tr("mPorta_" + p.nv)}</b><em>×${p.mult}</em><small>${p.seg} s · −${p.vid} ❤</small></div>`; }).join("");
   }
   // guarda o resumo da minha partida enquanto ela acontece (no fim o jogo zera a lista de respostas)
+  // 07/12: tempo esgotado entra na lista como vazio (null): sem o filtro a conta quebrava e as placas/faixa de pressa paravam de atualizar
   function anota() { if (typeof RACE === "undefined" || !RACE || !RACE.g || !document.body.classList.contains("masmorra")) return;
-    const m = log.slice().sort((a, z) => z.t - a.t)[0]; resumo = { gid: RACE.g.gid, a: Math.max(0, (RACE.andar || 0) - (mode === "porta" ? 1 : 0)), n: log.length, m: m ? (pt() ? m.n : (m.ne || m.n)) : "", t: m ? L10("tiers")[m.t] : "" }; }
+    const ok = log.filter(Boolean), m = ok.slice().sort((a, z) => z.t - a.t)[0]; resumo = { gid: RACE.g.gid, a: Math.max(0, (RACE.andar || 0) - (mode === "porta" ? 1 : 0)), n: ok.length, m: m ? (pt() ? m.n : (m.ne || m.n)) : "", t: m ? L10("tiers")[m.t] : "" }; }
   function passo() {
     const b = document.body.classList; b.toggle("mmCalmo", calmo()); anota();
     const naMasm = b.contains("masmorra") && typeof RACE !== "undefined" && RACE && !RACE.acabou;
     const escolhendo = naMasm && mode === "porta"; if (escolhendo) placas(); b.toggle("mmPortas", !!escolhendo);
+    if (escolhendo) try { [...el("mmPlacas").children].forEach((d, i) => { d.style.opacity = RACE.livres && RACE.livres[i] <= 0 ? ".45" : "1"; }); } catch (e) {}   // 07/12 (Masmorra 2): porta lotada = placa apagada
     let urg = false;
     if (naMasm && mode === "ask" && RACE.porta) { const falta = (RACE.fim - FB.now()) / 1000; urg = falta > 0 && falta <= 5 && RACE.vid; if (urg) el("mmRisco").textContent = T().risco(RACE.porta.vid); }
     b.toggle("mmUrg", !!urg);

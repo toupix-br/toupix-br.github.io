@@ -262,6 +262,135 @@
     window.TP_CEN = S;
   }
 
+  /* ================= 07/12a: abertura com mais impacto + ambiente vivo =================
+     ABERTURA: a cinemática do jogo (o bicho cava, fura a grama e as letras estouram) continua igual. Por cima dela entram
+     brasas e feixes de luz saindo do centro; quando as letras estouram, uma onda de choque e um tremor curto; a abertura
+     passa de 2,1 s para ~2,65 s; aparece um botão discreto de pular; quando a cortina abre, os botões da tela inicial
+     chegam em sequência. Não roda em movimento reduzido, alto contraste, link de sala ou volta de partida (nesses casos o
+     próprio jogo não faz abertura). Qualquer erro: some sem deixar rastro e fica a abertura de sempre. */
+  function aberturaMais() {
+    const cort = el("v6cort"), abre = window.v10abre;
+    if (!cort || typeof abre !== "function" || !cort.classList.contains("intro") || calmo() || document.body.classList.contains("contraste")) return false;
+    const K = 3, cv = document.createElement("canvas"), g = cv.getContext("2d"), bt = document.createElement("button");
+    const W = cv.width = Math.ceil(innerWidth / K), H = cv.height = Math.ceil(innerHeight / K), cx = W / 2, cy = Math.round(H * .5 + 40);
+    cv.id = "tpAbre"; cv.style.cssText = "position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated;z-index:0;pointer-events:none;transition:opacity .25s linear";
+    bt.id = "tpPular"; bt.type = "button"; bt.textContent = ((() => { try { return CFG.lang === "en"; } catch (e) { return false; } })() ? "SKIP" : "PULAR") + " ▸";
+    bt.style.cssText = "position:absolute;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:2;pointer-events:auto;" +
+      "font:inherit;font-size:11px;letter-spacing:.08em;color:#f5e9d6;background:#0006;border:1px solid #f5e9d655;padding:6px 10px;cursor:pointer;opacity:.75";
+    const COR = ["#ffd98a", "#ffb347", "#ff7a2f", "#ff4d2e"], pt = [], t0 = performance.now();
+    let fim = false, bateu = 0, quadros = 0, obs = null, tFalha = 0;
+    const limpa = () => { if (fim) return; fim = true; clearTimeout(tFalha); try { obs && obs.disconnect(); } catch (e) {}
+      cv.style.opacity = "0"; bt.remove(); cort.classList.remove("tpTreme"); setTimeout(() => cv.remove(), 280); };
+    const impacto = () => { if (fim || bateu) return; bateu = performance.now();
+      for (let i = 0; i < 46; i++) { const a = Math.random() * Math.PI * 2, v = 40 + Math.random() * 130; pt.push({ x: cx, y: cy - 30, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 30, l: .5 + Math.random() * .7, c: COR[i & 3] }); }
+      cort.classList.add("tpTreme"); setTimeout(() => cort.classList.remove("tpTreme"), 300);
+      if (bateu - t0 < 1700 && vigiaCine()) { clearTimeout(window.v10abreT); window.v10abreT = setTimeout(abre, 1650); } };   // segura a tela mais um pouco depois do impacto
+    /* O desenho da cinemática do jogo para sozinho 2,5 s depois de começar, e é ele que apaga a própria tela quando a cortina
+       abre. Como aqui a cortina abre mais tarde (~2,65 s), ele já parou e a tela dele ficaria por cima do jogo para sempre.
+       Então, quando a cortina abrir, este vigia apaga a tela da cinemática do mesmo jeito que o jogo apagaria. Ele não depende
+       do resto deste arquivo (continua de pé mesmo se a camada de brasas der erro) e só segura a abertura se conseguiu ligar. */
+    let vigiando = false;
+    const aposentaCine = () => { try { if (cort.classList.contains("intro")) return; const c = cort.querySelector("#v10cine"); if (!c || c.tpIndo) return; c.tpIndo = 1;
+        c.style.transition = "opacity .25s linear"; c.style.opacity = "0"; setTimeout(() => { try { c.remove(); cort.classList.remove("cine"); } catch (e) {} }, 280); } catch (e) {} };
+    const vigiaCine = () => { if (vigiando) return true;
+      try { const o = new MutationObserver(() => { if (!cort.classList.contains("intro")) { try { o.disconnect(); } catch (e) {} aposentaCine(); } });
+        o.observe(cort, { attributes: true, attributeFilter: ["class"] }); vigiando = true; setTimeout(aposentaCine, 2400); setTimeout(aposentaCine, 5000); return true; } catch (e) { return false; } };
+    try {
+      if (!el("tpAbreCss")) { const st = document.createElement("style"); st.id = "tpAbreCss";
+        st.textContent = "@keyframes tpTreme{0%,100%{translate:0 0;scale:1}20%{translate:-3px 2px;scale:1.02}40%{translate:3px -2px;scale:1.02}60%{translate:-2px -1px;scale:1.02}80%{translate:2px 1px;scale:1.02}}" +
+          "#v6cort.tpTreme{animation:tpTreme .3s linear;box-shadow:0 0 0 6px #0b0814}"   /* o tremor aumenta a cortina 2% junto: sem isso, o deslocamento deixava uma tira da tela de trás aparecer nas bordas */; document.head.appendChild(st); }
+      cort.insertBefore(cv, el("v6logo")); cort.appendChild(bt);
+      bt.addEventListener("click", () => { try { abre(); } catch (e) {} });
+      // o impacto acompanha as LETRAS do jogo (elas estouram 1 s depois que a abertura dele começa). Se este arquivo chegou
+      // tarde (internet lenta) e as letras já saíram, não há impacto nem tempo extra: a abertura segue como era.
+      const letra = cort.querySelector("#v6logo b"); let passou = NaN;
+      try { const an = letra && letra.getAnimations ? letra.getAnimations()[0] : null; if (an && an.currentTime != null) passou = +an.currentTime; } catch (e) {}
+      // (só com a cinemática do jogo de pé: sem ela — o jogo cai na abertura antiga, com as letras saindo já no começo — entram só as brasas e a luz)
+      if (letra && passou < 1000 && cort.classList.contains("cine")) { letra.addEventListener("animationstart", impacto, { once: true }); tFalha = setTimeout(impacto, 1000 - passou + 80); }
+      obs = new MutationObserver(() => { if (!cort.classList.contains("intro")) { limpa(); chegada(); } }); obs.observe(cort, { attributes: true, attributeFilter: ["class"] });
+      (function quadro() {
+        if (fim) return;
+        try {
+          const t = performance.now() - t0, sobe = lim(t / 800, 0, 1), dt = 1 / 60; quadros++;
+          g.clearRect(0, 0, W, H);
+          // feixes de luz saindo do centro (giram devagar; ficam mais fortes no impacto)
+          const forca = sobe * .09 + (bateu ? .16 * Math.max(0, 1 - (performance.now() - bateu) / 500) : 0);
+          g.save(); g.globalCompositeOperation = "lighter"; g.translate(cx, cy - 30);
+          for (let i = 0; i < 9; i++) { const a = i * Math.PI * 2 / 9 + t / 5200, la = .1 + .05 * Math.sin(t / 700 + i), R = Math.max(W, H);
+            g.fillStyle = "rgba(255,196,110," + (forca * (i % 2 ? .6 : 1)).toFixed(3) + ")"; g.beginPath(); g.moveTo(0, 0); g.lineTo(Math.cos(a - la) * R, Math.sin(a - la) * R); g.lineTo(Math.cos(a + la) * R, Math.sin(a + la) * R); g.closePath(); g.fill(); }
+          g.restore();
+          // onda de choque: anel de blocos que abre e some
+          if (bateu) { const v = (performance.now() - bateu) / 450; if (v < 1) { const R = 8 + v * Math.max(W, H) * .55, n = Math.round(R * 1.4); g.fillStyle = "rgba(255,236,190," + (.85 * (1 - v)).toFixed(2) + ")";
+            for (let i = 0; i < n; i++) { const a = i * Math.PI * 2 / n; g.fillRect((cx + Math.cos(a) * R) | 0, (cy - 30 + Math.sin(a) * R * .8) | 0, 2, 2); } } }
+          // brasas subindo
+          if (pt.length < 150 && Math.random() < .55 + sobe * .4) pt.push({ x: Math.random() * W, y: H + 2, vx: (Math.random() - .5) * 14, vy: -(18 + Math.random() * 46), l: 1.2 + Math.random() * 1.6, c: COR[(Math.random() * 4) | 0] });
+          for (let i = pt.length - 1; i >= 0; i--) { const p = pt[i]; p.l -= dt; if (p.l <= 0 || p.y < -4) { pt.splice(i, 1); continue; }
+            p.x += (p.vx + Math.sin((t + i * 97) / 380) * 8) * dt; p.y += p.vy * dt; g.globalAlpha = Math.min(1, p.l); g.fillStyle = p.c; g.fillRect(p.x | 0, p.y | 0, 1 + (i & 1), 1 + (i & 1)); }
+          g.globalAlpha = 1;
+        } catch (e) { return limpa(); }
+        requestAnimationFrame(quadro);
+      })();
+      window.TP_ABRE = { quadros: () => quadros, bateu: () => !!bateu, pula: () => abre(), passou: () => passou };
+      return true;
+    } catch (e) { console.error("[animacoes] abertura", e); fim = false; limpa(); return false; }
+  }
+  // a tela inicial chega em sequência quando a cortina abre (só anima; nada fica escondido se algo falhar)
+  function chegada() {
+    try {
+      if (calmo()) return;
+      ["dayline", "legend", "bankline", "bStart", "tools"].map(el).filter(x => x && x.getClientRects().length).forEach((x, i) => {
+        try { x.animate([{ opacity: 0, translate: "0 14px" }, { opacity: 1, translate: "0 0" }], { duration: 420, delay: 160 + i * 70, easing: CURVA, fill: "backwards" }); } catch (e) {} });
+    } catch (e) {}
+  }
+
+  /* AMBIENTE VIVO (em todas as telas, por baixo dos painéis e dos botões): poeira e brasas flutuando, bordas escurecidas e uma
+     cor de luz que muda com o momento (sala online, respondendo, por um fio, fim de partida). No computador, o fundo acompanha
+     o mouse de leve. Desligado em movimento reduzido e em alto contraste. É só uma camada por cima do céu: não mexe no V9.ceu. */
+  function ambiente() {
+    const base = el("cv"); if (!base || el("tpAmb")) return;
+    const K = 4, cv = document.createElement("canvas"), g = cv.getContext("2d");
+    cv.id = "tpAmb"; cv.setAttribute("aria-hidden", "true"); cv.style.cssText = "position:fixed;inset:0;width:100%;height:100%;image-rendering:pixelated;pointer-events:none";
+    base.insertAdjacentElement("afterend", cv);
+    let W = 0, H = 0, ox = 0, oy = 0, ax = 0, ay = 0, n = 0, vez = 0, off = false;
+    const mede = () => { W = cv.width = Math.max(40, Math.ceil(innerWidth / K)); H = cv.height = Math.max(40, Math.ceil(innerHeight / K)); n = innerWidth < 700 ? 16 : 30; };
+    const LUZ = { casa: [255, 190, 110, .05, .34], sala: [150, 130, 255, .07, .38], pergunta: [255, 150, 80, .06, .44], perigo: [255, 60, 40, .12, .52], fim: [255, 220, 120, .1, .3] };
+    const atual = LUZ.casa.slice(), pt = [];
+    const visto = id => { const x = el(id); return !!(x && !x.classList.contains("hide")); };
+    const momento = () => { try {
+        if (visto("oFim")) return "fim";
+        if (visto("oLobby")) return "sala";
+        const m = typeof mode === "string" ? mode : "";
+        if (m === "ask" || m === "porta") { if (typeof vidas === "number" && vidas === 1 && typeof RACE !== "undefined" && RACE && RACE.vid) return "perigo";
+          if (m === "ask" && typeof RACE !== "undefined" && RACE && isFinite(RACE.fim) && typeof FB !== "undefined" && RACE.fim - FB.now() < 5000) return "perigo"; return "pergunta"; }
+      } catch (e) {} return "casa"; };
+    let qual = "casa";
+    addEventListener("resize", mede); mede();
+    addEventListener("pointermove", e => { if (e.pointerType !== "mouse") return; ax = (e.clientX / innerWidth - .5) * -7; ay = (e.clientY / innerHeight - .5) * -4; }, { passive: true });
+    (function quadro() {
+      requestAnimationFrame(quadro);
+      try {
+        if (++vez & 1) return;                                                       // ~30 quadros por segundo bastam
+        const para = calmo() || document.hidden || document.body.classList.contains("contraste");
+        if (para) { if (!off) { off = true; g.clearRect(0, 0, W, H); cv.style.display = "none"; } return; }
+        if (off) { off = false; cv.style.display = ""; }
+        if (!(vez % 20)) qual = momento();
+        const alvo = LUZ[qual] || LUZ.casa; for (let i = 0; i < 5; i++) atual[i] += (alvo[i] - atual[i]) * .06;
+        ox += (ax - ox) * .08; oy += (ay - oy) * .08;
+        g.clearRect(0, 0, W, H);
+        const cor = `${atual[0] | 0},${atual[1] | 0},${atual[2] | 0}`;
+        g.fillStyle = `rgba(${cor},${atual[3].toFixed(3)})`; g.fillRect(0, 0, W, H);            // luz do momento
+        const vg = g.createRadialGradient(W / 2, H / 2, Math.min(W, H) * .35, W / 2, H / 2, Math.hypot(W, H) * .56);
+        vg.addColorStop(0, "rgba(0,0,0,0)"); vg.addColorStop(1, `rgba(8,4,10,${atual[4].toFixed(3)})`); g.fillStyle = vg; g.fillRect(0, 0, W, H);   // bordas escuras
+        while (pt.length < n) pt.push({ x: Math.random() * W, y: Math.random() * H, v: 2 + Math.random() * 7, f: Math.random() * 6, z: .4 + Math.random() * .6 });
+        const t = performance.now() / 1000;
+        for (const p of pt) { p.y -= p.v / 30; if (p.y < -2) { p.y = H + 2; p.x = Math.random() * W; }
+          const x = p.x + Math.sin(t * .6 + p.f) * 3 + ox * p.z, y = p.y + oy * p.z, br = .25 + .45 * Math.abs(Math.sin(t * 1.3 + p.f));
+          g.fillStyle = `rgba(${cor},${(br * p.z).toFixed(2)})`; g.fillRect(x | 0, y | 0, p.z > .8 ? 2 : 1, p.z > .8 ? 2 : 1); }
+      } catch (e) { /* um quadro ruim não derruba nada */ }
+    })();
+    window.TP_AMB = { momento: () => qual, calcula: momento, graos: () => pt.length, parado: () => off, luz: () => atual.slice() };
+  }
+
   function liga() {
     try { estilo(); } catch (e) { console.error("[animacoes] estilo", e); }
     try { SAI.forEach(id => { const p = el(id); if (p) vigia(p); }); } catch (e) { console.error("[animacoes] painéis", e); }
@@ -270,8 +399,12 @@
     try { trocaDeFundo(); } catch (e) { console.error("[animacoes] fundo", e); }
     try { bichoVivo(); } catch (e) { console.error("[animacoes] bicho", e); }
     try { cenarioVivo(); } catch (e) { console.error("[animacoes] cenário", e); }
+    try { ambiente(); } catch (e) { console.error("[animacoes] ambiente", e); }
     const marca = () => { try { document.body.classList.toggle("tpCalmo", calmo()); } catch (e) {} }; marca(); setInterval(marca, 1500);
   }
   // roda depois que o jogo montou tudo (o guarda-roupa e os painéis já existem)
+  // a abertura do jogo começa antes do load: tenta já, quando a página termina de montar e, por último, no load
+  let abriuMais = false; const tentaAbertura = () => { if (abriuMais) return; try { abriuMais = !!aberturaMais(); } catch (e) { console.error("[animacoes] abertura", e); } };
+  tentaAbertura(); if (!abriuMais) { addEventListener("DOMContentLoaded", tentaAbertura); addEventListener("load", tentaAbertura); }
   if (document.readyState === "complete") liga(); else addEventListener("load", liga);
 })();

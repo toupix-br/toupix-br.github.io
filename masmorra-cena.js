@@ -21,7 +21,7 @@
   // onde fica cada coisa na tela (pixels de tela). Embaixo ficam 120 px livres pro campo de resposta.
   // toupeira.escala = altura da toupeira em pixels de tela.
   const FAIXA_RESPOSTA = 120, MARGEM = 12, VAO_MIN = 10;
-  function layout(w, h) {
+  function layout(w, h, n) {
     const util = h - FAIXA_RESPOSTA, topo = Math.max(70, Math.round(h * 0.12)), area = Math.max(120, util - topo);
     const ph = Math.round(Math.min(area * 0.55, w * 0.42));
     const pw = Math.round(Math.min(ph * 0.62, (w - 2 * MARGEM - 2 * VAO_MIN) / 3));
@@ -29,7 +29,9 @@
     const x0 = Math.round((w - (3 * pw + 2 * vao)) / 2), py = Math.round(topo + area * 0.72 - ph);
     const portas = [0, 1, 2].map(i => ({ x: x0 + i * (pw + vao), y: py, w: pw, h: ph }));
     const chao = util - 10, alt = Math.round(Math.max(50, Math.min(170, util * 0.2)));
-    return { portas, toupeira: { x: Math.round(w / 2), y: chao, escala: alt }, coracoes: { x: Math.round(w / 2), y: Math.round(topo * 0.34), tam: 16 }, chao };
+    const L = { portas, toupeira: { x: Math.round(w / 2), y: chao, escala: alt }, coracoes: { x: Math.round(w / 2), y: Math.round(topo * 0.34), tam: 16 }, chao };
+    if (n) L.fila = fila(w, h, L, n);   // Masmorra 2: todo mundo lado a lado
+    return L;
   }
   function portaNoPonto(lay, x, y) {
     return lay.portas.findIndex(p => x >= p.x && x < p.x + p.w && y >= p.y && y < p.y + p.h);
@@ -78,7 +80,7 @@
     P = Math.max(2, Math.round(Math.min(W, H) / 160)); LAY = layout(W, H);
     if (CENA.tipo) redesenha();
   }
-  function redesenha() { if (CENA.tipo === "castelo") desenhaCastelo(); else if (CENA.tipo === "sala") desenhaSala(CENA.sala, CENA.andar); }
+  function redesenha() { if (CENA.tipo === "castelo") desenhaCastelo(); else if (CENA.tipo === "sala") desenhaSala(CENA.sala, CENA.andar); else if (CENA.tipo === "juntos" && J) montaJ(); }
 
   /* ---------- ajudantes de pixel art ---------- */
   const q = v => Math.round(v / P) * P;                                  // encaixa na grade de pixels grandes
@@ -467,12 +469,14 @@
     if (ANIM) terminaAnim(); ESCOLHA = null; VIDAS.cortando = null; FECHADO = false;
     if (LACO) { cancelAnimationFrame(LACO); LACO = 0; }
     if (CA) CA.getContext("2d").clearRect(0, 0, W, H);
-    CENA.tipo = null; mostra(false);
+    CENA.tipo = null; J = null; mostra(false);
   }
   function novaPartida() { SECRETA_USADA = false; esqueceBichos(); }
 
   // a sala parada: fogo das tochas, toupeira (pisca de vez em quando), corações; e um "abrir" do escuro quando a sala é nova
   function quadroParado(g, agora) {
+    if (CENA.tipo === "juntos") { quadroJuntos(g, agora); return; }
+    if (CENA.tipo === "floresta") { floresta(g, agora, null, null); if (FADE_IN) { const f = (agora - FADE_IN) / DUR(300); if (f >= 1) FADE_IN = 0; else { g.fillStyle = `rgba(0,0,0,${1 - f})`; g.fillRect(0, 0, W, H); } } return; }
     g.clearRect(0, 0, W, H);
     if (CENA.tipo === "sala") {
       TOCHAS.forEach(([cx, y], i) => mapa(g, FOGO[Math.floor(agora / 130 + i) % 3], Math.round(cx - 3 * TOCHA_K), Math.round(y - 6 * TOCHA_K), TOCHA_K, PAL_FOGO));
@@ -590,39 +594,276 @@
   function fecha(ms) {
     ESCOLHA = null;
     return anima(ms || 1200, (g, f) => {
-      g.clearRect(0, 0, W, H);
-      const T = LAY.toupeira; toupeira(g, T.x, T.y, T.escala, "blink"); coracoes(g, null);
+      if (CENA.tipo === "juntos" && J) quadroJuntos(g, performance.now());   // Masmorra 2: as grades descem por cima da sala de todos
+      else { g.clearRect(0, 0, W, H); const T = LAY.toupeira; toupeira(g, T.x, T.y, T.escala, "blink"); coracoes(g, null); }
       grades(g, Math.min(1, f / 0.75), f > 0.75 && f < 1 ? Math.round(Math.sin((f - 0.75) / 0.25 * 3.14) * P * 2) : 0);
       if (f >= 1) FECHADO = true;
     }).then(() => { FECHADO = true; quadroParado(CA.getContext("2d"), performance.now()); });
   }
 
   // ENTRADA: a toupeira sobe do monte de terra, olha o castelo e entra pelo portão
-  function entrada(ms) {
-    ESCOLHA = null; FECHADO = false; desenhaCastelo();
-    return anima(ms || 5000, (g, f) => {
-      g.clearRect(0, 0, W, H);
-      const alt = Math.min(H * 0.16, 150), M = MONTE, portaoY = q(H * 0.7);
-      if (f < 0.6) {   // sobe (cortada pela boca do buraco) e fica olhando
-        const sobe = Math.min(1, f / 0.28), y = M.y + alt * (1 - sobe);
-        g.save(); g.beginPath(); g.rect(0, 0, W, M.y + P); g.clip(); toupeira(g, M.x, y + 2 * P, alt, f > 0.4 && f < 0.44 ? "blink" : undefined); g.restore();
-        if (f < 0.3) for (let s = 0; s < 8; s++) R(g, M.x + (sorte(s, 21) - 0.5) * M.w * 0.6 * sobe, M.y - sobe * alt * 0.4 * sorte(s, 22), P, P, "#7a5634");   // terra voando
-      } else {          // anda até o portão, ficando pequena
-        const an = (f - 0.6) / 0.35, e = 1 - Math.min(1, an) * 0.75;
-        toupeira(g, M.x, M.y + 2 * P - (M.y - portaoY) * Math.min(1, an), alt * e, Math.floor(an * 8) % 2 ? "dig" : undefined);
-      }
-      if (f > 0.88) { g.fillStyle = `rgba(0,0,0,${(f - 0.88) / 0.12})`; g.fillRect(0, 0, W, H); }
-    });
+  /* ---------- ENTRADA (07/12): floresta de dia → portão → elevador descendo; e a descida curta entre andares ---------- */
+  let ENT = null;
+  function arteEntrada() { if (!ENT || ENT.W !== W || ENT.H !== H) { const A = window.MASM_ARTE.ctx(W, H); ENT = { A, W, H, ...window.MASM_ARTE.entrada(A) }; } return ENT; }
+  function lugaresElevador(w, h, n) {   // todos lado a lado em cima da plataforma (eu no meio)
+    const pl = window.MASM_ARTE.geoEntrada(window.MASM_ARTE.ctx(w, h)).plataforma;
+    n = Math.max(1, n); const slot = pl.w / n, escala = Math.floor(Math.min(slot * 0.85, h * 0.1, 120));
+    const ordem = Array.from({ length: n }, (_, s) => s).sort((a, b) => Math.abs(a + 0.5 - n / 2) - Math.abs(b + 0.5 - n / 2) || a - b);
+    return ordem.map(s => ({ x: Math.round(pl.x + slot * (s + 0.5)), y: pl.y, escala }));
+  }
+  const suave = t => t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+  function desenhaToupE(g, j, x, pe, alt, alfa, pula) {
+    const s = bichoJ(j); if (!s) return; const k = alt / s.height, w = Math.round(s.width * k);
+    g.globalAlpha = alfa; g.fillStyle = "rgba(0,0,0,.3)"; g.fillRect(Math.round(x - w * 0.35), Math.round(pe - P), Math.round(w * 0.7), 2 * P);
+    g.drawImage(s, Math.round(x - w / 2), Math.round(pe - alt - (pula || 0)), w, Math.round(alt)); g.globalAlpha = 1;
+  }
+  // floresta: f = progresso da entrada (null = parada, pra quem assiste)
+  function floresta(g, agora, f, jog) {
+    const E = arteEntrada(), pt = E.portao, tr = E.trilha, t = OP.reduz ? 0 : agora / 1000, cam = f == null ? 0 : Math.min(1, f / 0.45);
+    g.imageSmoothingEnabled = false; g.drawImage(E.ceu, 0, 0);
+    E.nuvens.forEach((c, i) => { const vel = W * (0.012 + i * 0.006), x = ((t * vel + i * W * 0.45) % (W + c.width)) - c.width; g.drawImage(c, Math.round(x), Math.round(H * (0.06 + i * 0.07))); });
+    g.drawImage(E.longe, -Math.round((E.longe.width - W) * (0.5 + cam * 0.2)), 0);
+    g.drawImage(E.meio, -Math.round((E.meio.width - W) / 2), 0);
+    const sobe = f == null ? 0 : Math.max(0, Math.min(1, (f - 0.3) / 0.15));
+    window.MASM_ARTE.grade(g, E.A, pt, sobe);
+    if (jog && jog.length && f != null) {
+      const n = jog.length, alt = Math.round(Math.min(H * 0.075, pt.h * 0.45, (W * 0.8 / n) / 0.95)), esp = alt * 0.95, gx = pt.x + pt.w / 2;
+      const ordem = Array.from({ length: n }, (_, k) => k).sort((a, b) => Math.abs(a + 0.5 - n / 2) - Math.abs(b + 0.5 - n / 2) || a - b);   // eu no meio
+      jog.forEach((j, i) => { const alvoX = gx + (ordem[i] - (n - 1) / 2) * esp;
+        const ord = n - 1 - ordem[i], chega = Math.max(0, Math.min(1, (f - ord * 0.012) / 0.3)), x0 = -alt - ord * esp * 1.3;
+        let x = x0 + (alvoX - x0) * suave(chega), pe = tr.y, a = alt, alfa = 1, pula = chega < 1 ? Math.abs(Math.sin(t * 9 + i)) * alt * 0.18 : 0;
+        const entra = Math.max(0, Math.min(1, (f - 0.45 - i * 0.008) / 0.1));
+        if (entra > 0) { x = alvoX + (gx - alvoX) * entra; pe = tr.y + (pt.y + pt.h - tr.y) * entra; a = alt * (1 - 0.4 * entra); alfa = entra > 0.7 ? (1 - entra) / 0.3 : 1; pula = Math.abs(Math.sin(t * 9 + i)) * alt * 0.1; }
+        desenhaToupE(g, j, x, pe, a, alfa, pula); });
+    }
+    g.drawImage(E.perto, -Math.round((E.perto.width - W) * (0.5 - cam * 0.3)), 0);
+    // folhas caindo
+    if (!OP.reduz) for (let i = 0; i < 8; i++) { const x = ((sorte(i, 91) * W + t * W * 0.03 * (1 + i % 3)) % W), y = ((sorte(i, 92) * H + t * H * 0.05 * (1 + i % 2)) % (H * 0.8)); R(g, x + Math.sin(t * 2 + i) * 6 * P, y, 2 * P, P, i % 2 ? "#e0a040" : "#8cc060"); }
+  }
+  let ESC_E = null;
+  // elevador: desc = 0..1 (quanto já desceu), esc = escuridão 0..1
+  function elevador(g, agora, desc, esc, jog) {
+    const E = arteEntrada(), pl = E.plataforma, oy = Math.round(desc * (E.poco.height - H)), t = OP.reduz ? 0 : agora / 1000;
+    g.imageSmoothingEnabled = false; g.drawImage(E.poco, 0, -oy);
+    window.MASM_ARTE.plataforma(g, E.A, pl, desc * 40);
+    const L = lugaresElevador(W, H, jog.length);
+    jog.forEach((j, i) => desenhaToupE(g, j, L[i].x, L[i].y + Math.round(Math.sin(t * 20 + i) * P * 0.5), L[i].escala, 1, 0));
+    // escuro com a luz do lampião
+    if (!ESC_E || ESC_E.width !== Math.round(W / 2)) ESC_E = (() => { const c = document.createElement("canvas"); c.width = Math.round(W / 2); c.height = Math.round(H / 2); return c; })();
+    const l = ESC_E.getContext("2d"); l.globalCompositeOperation = "source-over"; l.clearRect(0, 0, ESC_E.width, ESC_E.height); l.fillStyle = `rgba(4,3,8,${Math.min(0.92, esc)})`; l.fillRect(0, 0, ESC_E.width, ESC_E.height);
+    l.globalCompositeOperation = "destination-out"; const lx = (pl.x + pl.w / 2) / 2, ly = (pl.y - 3 * P) / 2, r = Math.max(W, H) * 0.32 / 2 * (OP.reduz ? 1 : 1 + 0.04 * Math.sin(agora / 90));
+    [[1, 0.25], [0.7, 0.3], [0.45, 0.4]].forEach(([k, a]) => { l.fillStyle = `rgba(0,0,0,${a})`; for (let y = -r * k; y <= r * k; y++) { const m = r * k * 1.3 * Math.sqrt(Math.max(0, 1 - (y / (r * k)) ** 2)); l.fillRect(Math.round(lx - m), Math.round(ly + y), Math.round(2 * m), 1); } });
+    g.drawImage(ESC_E, 0, 0, W, H);
+  }
+  const ENTRA_JOG = lista => (lista || []).filter(j => j && j.vivo !== false).map(j => ({ u: j.u, eu: !!j.eu, bicho: j.bicho, ap: j.ap }));
+  function entrada(a, b) {
+    const temLista = Array.isArray(a), ms = temLista ? b : a;
+    const jog = temLista ? ENTRA_JOG(a) : J ? ENTRA_JOG(J.jog) : [{ u: "eu", eu: true }];
+    ESCOLHA = null; FECHADO = false; CENA.tipo = "entrada"; J = null;
+    if (CF) { const g = CF.getContext("2d"); g.fillStyle = "#000"; g.fillRect(0, 0, W, H); }
+    const quadro = (g, f) => {
+      const agora = performance.now();
+      if (f < 0.58) { floresta(g, agora, f, jog); if (f > 0.52) { g.fillStyle = `rgba(0,0,0,${Math.min(1, (f - 0.52) / 0.06)})`; g.fillRect(0, 0, W, H); } return; }
+      const fe = (f - 0.58) / 0.42; elevador(g, agora, suave(fe), 0.2 + 0.6 * fe, jog);
+      const pr = fe < 0.1 ? 1 - fe / 0.1 : fe > 0.86 ? (fe - 0.86) / 0.14 : 0; if (pr > 0) { g.fillStyle = `rgba(0,0,0,${Math.min(1, pr)})`; g.fillRect(0, 0, W, H); }
+    };
+    const prom = anima(ms || 5000, quadro); if (CA) try { quadro(CA.getContext("2d"), 0); } catch (e) { console.error("[masmorra]", e); }   // 1º quadro já, sem piscar
+    return prom;
+  }
+  function desce(ms) {
+    const jog = J ? ENTRA_JOG(J.jog) : [{ u: "eu", eu: true }]; ESCOLHA = null; CENA.tipo = "desce";
+    return anima(ms || 1500, (g, f) => { elevador(g, performance.now(), 0.35 + 0.5 * suave(f), 0.75, jog);
+      const pr = f < 0.15 ? 1 - f / 0.15 : f > 0.85 ? (f - 0.85) / 0.15 : 0; if (pr > 0) { g.fillStyle = `rgba(0,0,0,${Math.min(1, pr)})`; g.fillRect(0, 0, W, H); } });
   }
 
   // QUEM SÓ ASSISTE: o castelo por fora, parado
-  function assistir() { ESCOLHA = null; FECHADO = false; if (ANIM) terminaAnim(); desenhaCastelo(); liga(); }
+  function assistir() { ESCOLHA = null; FECHADO = false; J = null; if (ANIM) terminaAnim(); CENA.tipo = "floresta";   // 07/12: a floresta com o portão, parada
+    if (CF) { const g = CF.getContext("2d"); g.fillStyle = "#000"; g.fillRect(0, 0, W, H); } FADE_IN = performance.now();
+    if (CA) try { floresta(CA.getContext("2d"), performance.now(), null, null); } catch (e) { console.error("[masmorra]", e); } liga(); }
 
   // o monta liga clique/teclas uma vez só
+  /* =============== MASMORRA 2: TODO MUNDO NO MESMO ANDAR (07/12) ===============
+     A sala vem do masmorra-arte.js (fundo, meio, frente) e ganha vida com o masmorra-vida.js (luz, névoa, reações).
+     As toupeiras ficam lado a lado, mesmo tamanho; a minha fica no meio, com nome dourado e setinha em cima.
+     andar() monta a sala; estado() leva cada toupeira pra porta que pegou; evento() mostra balão (acerto, dano, -2 s);
+     passa() abre as portas e cada uma entra na sua. */
+  // fila: posição de cada jogador (0 = eu, no meio). Plaquinha do nome embaixo; com muita gente, as plaquinhas alternam em 2 linhas.
+  function fila(w, h, L, n) {
+    const slot = (w - 2 * MARGEM) / n, base = L.portas[0].y + L.portas[0].h + 6, fundo = h - FAIXA_RESPOSTA - 2;
+    const ph = Math.max(13, Math.round(Math.min(w, h) * 0.022)), umaLinha = slot - 4 >= 56, linhas = umaLinha ? 1 : 2;
+    const pw = Math.floor(Math.min(90, umaLinha ? slot - 4 : 2 * slot - 4, 2 * (MARGEM + slot / 2) - 4));
+    const livre = fundo - (linhas * ph + (linhas - 1) * 2 + 2) - base;
+    const escala = Math.floor(Math.max(16, Math.min(slot * 0.9, livre / 1.25, h * 0.16, 150)));
+    const y = Math.round(base + escala * 1.25 + Math.max(0, livre - escala * 1.25) * 0.5);
+    const ordem = Array.from({ length: n }, (_, s) => s).sort((a, b) => Math.abs(a + 0.5 - n / 2) - Math.abs(b + 0.5 - n / 2) || a - b);
+    return ordem.map(s => { const x = Math.round(MARGEM + slot * (s + 0.5)), lin = umaLinha ? 0 : s % 2;
+      return { x, y, escala, placa: { x: Math.round(Math.max(2, Math.min(w - 2 - pw, x - pw / 2))), y: y + 2 + lin * (ph + 2), w: pw, h: ph } }; });
+  }
+
+  let J = null;   // o andar de agora
+  const BALAO_MS = 1500, LOTA_MS = 600;
+  let RESERVA = {};
+  // bicho de cada jogador: o canvas que veio, ou o do jogo (bichoDe), ou uma toupeira simples colorida (sem o jogo)
+  function bichoJ(j) {
+    if (j.sprite !== undefined) return j.sprite;
+    let s = null;
+    try { s = (j.bicho && j.bicho.width) ? j.bicho : OP.bichoDe ? OP.bichoDe(j.ap || null, j.u) : (j.eu ? desenhoBicho() : null); } catch (e) { s = null; }
+    if (!s || !s.width) { const h = Math.floor(sorte(String(j.u).length * 7 + String(j.u).charCodeAt(0), 3) * 6), cor = ["#7a5634", "#6b4a8a", "#3a6a8a", "#8a3a3a", "#4f7a2f", "#8a7a2a"][h];
+      s = RESERVA[cor] || (RESERVA[cor] = (() => { const c = document.createElement("canvas"); c.width = 48; c.height = 40; mapa(c.getContext("2d"), TOUP_VELHA, 0, 0, 4, { ...PAL_TOUPM, m: cor }); return c; })()); }
+    return (j.sprite = s);
+  }
+  function tingido(s) {   // a mesma toupeira, vermelha (dano)
+    if (s._verm) return s._verm; const c = document.createElement("canvas"); c.width = s.width; c.height = s.height; const g = c.getContext("2d");
+    g.drawImage(s, 0, 0); g.globalCompositeOperation = "source-atop"; g.fillStyle = "rgba(255,40,40,.65)"; g.fillRect(0, 0, c.width, c.height); return (s._verm = c);
+  }
+  function montaJ() {   // (re)desenha a sala na tela de agora e põe cada um no seu lugar
+    const A = window.MASM_ARTE.ctx(W, H), lay = layout(W, H, J.jog.length);
+    J.A = A; J.lay = lay; J.C = window.MASM_ARTE.cenario(A, lay, J.sala, J.andar, { cores: OP.cores, tr: OP.tr, extras: OP.extras });
+    J.V = window.MASM_VIDA ? window.MASM_VIDA.cria(A, J.C, J.sala, OP.reduz) : null;
+    J.jog.forEach((j, i) => { const f = lay.fila[i]; j.casa = f; j.escala = j.vivo ? f.escala : Math.round(f.escala * 0.55); j.y = j.vivo ? f.y : Math.round(f.y - f.escala * 0.35); if (j.x == null) j.x = f.x; });
+    if (CF) { const g = CF.getContext("2d"); g.fillStyle = "#07050a"; g.fillRect(0, 0, W, H); }
+    arruma();
+  }
+  // quem pegou a mesma porta fica agrupado na frente dela; quem não pegou fica no seu lugar
+  function arruma() {
+    J.jog.forEach(j => { j.alvo = j.casa.x; });
+    [0, 1, 2].forEach(i => { const p = J.lay.portas[i], m = J.jog.filter(j => j.vivo && (j.porta === i || (j.porta == null && j.pedido === i)));
+      const esp = Math.min(m.length ? m[0].casa.escala * 0.92 : 0, p.w * 1.3 / Math.max(1, m.length - 1 || 1));
+      m.forEach((j, k) => { j.alvo = Math.round(p.x + p.w / 2 + (k - (m.length - 1) / 2) * esp); }); });
+  }
+  function andar(o) {
+    if (ANIM) terminaAnim();
+    const lista = (o.jogadores || []).slice().sort((a, b) => (b.eu ? 1 : 0) - (a.eu ? 1 : 0));
+    J = { sala: o.sala || "armaduras", andar: o.andar || 1, vagas: o.vagas || 1, fim: o.fimEscolha || 0, ini: performance.now(),
+      jog: lista.map(j => ({ u: j.u, nome: String(j.nome || "").slice(0, 8), eu: !!j.eu, vivo: j.vivo !== false, bicho: j.bicho, ap: j.ap, porta: null, pedido: null, balao: null })),
+      portas: ["fechada", "fechada", "fechada"], portaT: [0, 0, 0], livres: [o.vagas || 1, o.vagas || 1, o.vagas || 1], cam: 0, antes: 0, passa: null };
+    if ("vidas" in o) { VIDAS.n = o.vidas; VIDAS.max = Math.max(o.vidasMax || 0, o.vidas); VIDAS.inf = !!o.inf; } VIDAS.cortando = null;
+    SALA_ATUAL = J.sala; FECHADO = false; CENA.tipo = "juntos"; CENA.sala = J.sala; CENA.andar = J.andar;
+    montaJ();
+    const eu = J.jog.find(j => j.eu);
+    ESCOLHA = { cb: i => { if (!J || performance.now() > J.fim) return false; let r = true; try { r = o.aoEscolher ? o.aoEscolher(i) : true; } catch (e) { console.error("[masmorra]", e); r = false; }
+      if (r !== false && eu) { eu.pedido = i; arruma(); } return r; }, usada: false };
+    FADE_IN = performance.now(); liga(); return J.sala;
+  }
+  function estado(e) {
+    if (!J || !e) return; const o = e.o || {}, cheias = e.cheias || [], agora = performance.now();
+    J.jog.forEach(j => {
+      if (o[j.u] != null) { j.porta = o[j.u]; j.pedido = null; return; }
+      j.porta = null;
+      if (j.eu && j.pedido != null && cheias[j.pedido]) { j.pedido = null; balao(j, textoLotou(), "#ff5a36"); if (ESCOLHA && agora <= J.fim) ESCOLHA.usada = false; }
+    });
+    [0, 1, 2].forEach(i => { if (cheias[i] && J.portas[i] === "fechada") { J.portas[i] = "lotando"; J.portaT[i] = agora; } else if (!cheias[i]) J.portas[i] = "fechada"; });
+    if (e.livres) J.livres = e.livres.slice(0, 3);
+    arruma();
+  }
+  const textoLotou = () => { try { const t = OP.tr && OP.tr("mLotou"); return t && t !== "mLotou" ? t : "LOTOU!"; } catch (e) { return "LOTOU!"; } };   // PT/EN pelo jogo
+  function balao(j, txt, cor) { j.balao = txt; j.balaoCor = cor; j.balaoT = performance.now(); }
+  function evento(u, tipo, d) {
+    if (!J) return; const j = J.jog.find(x => x.u === u); if (!j) return; d = d || {};
+    if (tipo === "acerto") balao(j, String(d.txt || "✓"), d.cor || "#86c24f");
+    else if (tipo === "penal") ;   // -2 s: sem balão na cabeça (pedido dele, 07/12); o tempo menor aparece só na pergunta
+    else if (tipo === "dano") { const n = Math.max(1, (d.antes || 0) - (d.depois || 0)); balao(j, "-" + n, "#ff4d6d"); j.dano = true; j.golpe = performance.now();
+      if (j.eu && !VIDAS.inf && d.depois != null) { VIDAS.cortando = { de: Math.min(d.antes, VIDAS.max), ate: Math.max(0, d.depois), t0: performance.now() }; VIDAS.n = d.depois; } }
+  }
+  // ACERTARAM / passaram: as portas de quem foi abrem (com o brilho da raridade), cada um entra na sua, e escurece
+  function passa(m) {
+    if (!J) return Promise.resolve(); ESCOLHA = null; m = m || {};
+    const abrem = [null, null, null]; J.jog.forEach(j => { const r = m[j.u]; if (!r || r.k == null) return; j.entra = r.k; if (abrem[r.k] == null || (r.cor && !abrem[r.k])) abrem[r.k] = r.cor || ""; });
+    J.passa = { abrem };
+    return anima(1500, (g, f) => quadroJuntos(g, performance.now(), f));
+  }
+
+  function quadroJuntos(g, agora, fp) {
+    if (!J) return; g = g || (CA && CA.getContext("2d")); if (!g) return; agora = agora || performance.now();
+    const dt = Math.min(0.05, J.antes ? (agora - J.antes) / 1000 : 0), A = J.A, C = J.C, Lp = J.lay.portas, reduz = OP.reduz; J.antes = agora;
+    g.imageSmoothingEnabled = false;
+    // movimento: corre pro alvo; depois do passa, entra na porta
+    J.jog.forEach(j => { const d = j.alvo - j.x, v = (j.eu || j.porta != null ? 0.55 : 0.4) * W * dt; j.correndo = Math.abs(d) > 3;
+      j.x = reduz ? j.alvo : j.x + (Math.abs(d) <= v ? d : Math.sign(d) * v); });
+    if (J.V) window.MASM_VIDA.passo(J.V, dt, J.jog.filter(j => j.vivo).map(j => ({ x: j.x, y: j.y, correndo: j.correndo })));
+    const eu = J.jog.find(j => j.eu); J.cam += ((eu ? (eu.x - W / 2) / W : 0) - J.cam) * Math.min(1, dt * 2);
+    g.clearRect(0, 0, W, H);
+    g.drawImage(C.fundo, -Math.round(W * (0.05 + J.cam * 0.08)), 0); g.drawImage(C.meio, 0, 0);
+    // portas: lotando → lotada; no passa, as de quem foi abrem
+    const P2 = J.passa;
+    Lp.forEach((p, i) => {
+      if (P2 && P2.abrem[i] != null && fp != null) { const fa = Math.min(1, fp / 0.35); window.MASM_ARTE.porta(g, A, p, i, "abrindo", fa, OP.cores);
+        return; }
+      if (J.portas[i] === "lotando") { const f = (agora - J.portaT[i]) / LOTA_MS; if (f >= 1) J.portas[i] = "lotada"; else { window.MASM_ARTE.porta(g, A, p, i, "lotando", f, OP.cores); return; } }
+      if (J.portas[i] === "lotada") window.MASM_ARTE.porta(g, A, p, i, "lotada", 1, OP.cores);
+    });
+    if (!P2) Lp.forEach((p, i) => window.MASM_ARTE.vagas(g, A, p, Math.max(0, J.livres[i] || 0), J.vagas));
+    if (J.V) window.MASM_VIDA.desenha(g, J.V, agora);
+    // toupeiras: fantasmas atrás, depois os outros, eu por último
+    const ordem = J.jog.slice().sort((a, b) => (a.vivo - b.vivo) || (a.eu - b.eu));
+    ordem.forEach(j => {
+      const s = bichoJ(j); if (!s) return;
+      let x = j.x, pe = j.y, alt = j.escala, alfa = j.vivo ? 1 : 0.35;
+      if (P2 && j.entra != null && fp != null) { const p = Lp[j.entra], fe = Math.max(0, Math.min(1, (fp - 0.25) / 0.5));
+        x = j.x + (p.x + p.w / 2 - j.x) * fe; pe = j.y + (p.y + p.h - j.y) * fe; alt = j.escala * (1 - 0.35 * fe); alfa *= fe > 0.85 ? (1 - fe) / 0.15 : 1; }
+      const anda = j.correndo && !reduz, pulo = anda ? Math.abs(Math.sin(agora / 70)) * P * 2 : (j.vivo ? Math.round(Math.sin(agora / 380 + x) * P * 0.5) : Math.sin(agora / 500 + x) * P * 2);
+      const gol = j.golpe ? (agora - j.golpe) / 700 : 9, treme = gol < 0.6 ? Math.round(Math.sin(gol * 60) * P * 1.5) : 0, verm = gol < 0.7 && Math.floor(gol * 14) % 2 === 0;
+      const k = alt / s.height, w = Math.round(s.width * k);
+      g.globalAlpha = alfa;
+      if (j.vivo) { g.fillStyle = "rgba(0,0,0,.4)"; g.fillRect(Math.round(x - w * 0.35), Math.round(pe - P), Math.round(w * 0.7), 2 * P); }
+      g.drawImage(verm ? tingido(s) : s, Math.round(x - w / 2 + treme), Math.round(pe - alt - pulo), w, Math.round(alt));
+      g.globalAlpha = 1;
+      if (gol < 0.45 && j.eu) golpeVoando(g, x, pe - alt * 0.55, alt, gol / 0.45);
+    });
+    if (J.V) window.MASM_VIDA.luz(g, J.V, agora, J.jog.filter(j => j.vivo && !(P2 && j.entra != null)).map(j => ({ x: j.x, y: j.y - j.escala * 0.7 })));
+    if (P2 && fp != null) Lp.forEach((p, i) => { const cor = P2.abrem[i]; if (!cor) return; const fa = Math.min(1, fp / 0.35);   // luz da raridade saindo da porta aberta
+      g.save(); g.globalCompositeOperation = "lighter"; g.fillStyle = cor; const fx = arco(p.w, p.h, 3 * P);
+      fx.forEach(([y, x0, x1]) => { const t = y / p.h, cx = (x0 + x1) / 2, mw = (x1 - x0) * (0.45 + 0.55 * t); g.globalAlpha = fa * (0.04 + 0.2 * t * t); g.fillRect(Math.round(p.x + cx - mw / 2), p.y + y, Math.round(mw), P); });
+      for (let k = 0; k < 10; k++) { const sx = p.x + p.w * (0.15 + 0.7 * sorte(k, i + 9)), sy = p.y + p.h * (1 - ((fp * 1.6 + sorte(k, i + 19)) % 1) * 0.85); g.globalAlpha = fa * 0.8; g.fillRect(q(sx), q(sy), P, P); }
+      g.globalAlpha = 0.12 * fa; for (let y = p.y + p.h; y < Math.min(H, p.y + p.h + p.h * 0.5); y += P) { const t = (y - p.y - p.h) / (p.h * 0.5), w = p.w * (1 + t * 0.8); g.globalAlpha = 0.14 * fa * (1 - t); g.fillRect(Math.round(p.x + p.w / 2 - w / 2), y, Math.round(w), P); }
+      g.restore(); });
+    C.luzes.forEach((l, i) => window.MASM_ARTE.fogo(g, A, l, reduz ? 0 : agora, i));
+    g.drawImage(C.frente, Math.round(-J.cam * W * 0.02), 0);
+    // nomes (só de quem está no seu lugar), setinha dourada no eu, balões
+    if (!P2) J.jog.forEach(j => {
+      if (j.vivo && Math.abs(j.x - j.casa.x) < 3 && j.nome) placa(g, j);
+      if (j.eu) { const t = Math.max(3, Math.round(j.escala * 0.07)), yy = Math.round(j.y - j.escala - t * 3 - Math.abs(Math.sin(agora / 300)) * t); g.fillStyle = "#121014"; [[-1, 0], [1, 0], [0, -1], [0, 1]].forEach(([a, b]) => seta(g, j.x + a * 2, yy + b * 2, t)); g.fillStyle = "#ffd257"; seta(g, j.x, yy, t); }
+    });
+    J.jog.forEach(j => { if (j.balao && agora - j.balaoT < BALAO_MS) balaoDe(g, j, (agora - j.balaoT) / BALAO_MS); });
+    // corações (os perdidos são cortados) e o tempo de escolher
+    const ct = VIDAS.cortando; let corte = null; if (ct) { const f = (agora - ct.t0) / 700; if (f >= 1) VIDAS.cortando = null; else corte = { de: ct.de, ate: ct.ate, f }; }
+    coracoes(g, corte);
+    if (!P2 && J.fim > agora && ESCOLHA) { const tot = Math.max(1, J.fim - J.ini), f = (J.fim - agora) / tot; g.fillStyle = "rgba(0,0,0,.5)"; g.fillRect(0, 0, W, 2 * P); g.fillStyle = J.fim - agora < 1500 ? "#ff5a36" : "#ffd257"; g.fillRect(Math.round(W * (1 - f) / 2), 0, Math.round(W * f), 2 * P); }
+    if (P2 && fp != null && fp > 0.7) { g.fillStyle = `rgba(0,0,0,${Math.min(1, (fp - 0.7) / 0.3)})`; g.fillRect(0, 0, W, H); }
+    if (FADE_IN) { const f = (agora - FADE_IN) / DUR(300); if (f >= 1) FADE_IN = 0; else { g.fillStyle = `rgba(0,0,0,${1 - f})`; g.fillRect(0, 0, W, H); } }
+  }
+  function seta(g, cx, y, t) { for (let r = 0; r < 3; r++) g.fillRect(Math.round(cx - (2 - r) * t - t / 2), y + r * t, Math.round((2 * (2 - r) + 1) * t), t); }
+  function placa(g, j) {
+    const b = j.casa.placa; g.fillStyle = "rgba(10,7,12,.82)"; g.fillRect(b.x, b.y, b.w, b.h); g.fillStyle = j.eu ? "#ffd257" : "#4a3f48"; g.fillRect(b.x, b.y, b.w, 1); g.fillRect(b.x, b.y + b.h - 1, b.w, 1);
+    let fs = Math.max(9, b.h - 4), t = j.nome; g.font = FONTE(fs); while (fs > 9 && g.measureText(t).width > b.w - 4) { fs--; g.font = FONTE(fs); }
+    while (t.length > 1 && g.measureText(t).width > b.w - 4) t = t.slice(0, -1);
+    g.textAlign = "center"; g.textBaseline = "middle"; g.fillStyle = j.eu ? "#ffd257" : "#f5e9d6"; g.fillText(t, b.x + b.w / 2, b.y + b.h / 2 + 1);
+  }
+  function balaoDe(g, j, f) {
+    const fs = Math.max(10, Math.round(j.escala * 0.22)), sobe = f * j.escala * 0.25; g.font = FONTE(fs, true);
+    const w = Math.round(g.measureText(j.balao).width + fs * 0.8 + (j.dano ? fs : 0)), h = fs + 8, x = Math.round(Math.max(2, Math.min(W - w - 2, j.x - w / 2))), y = Math.round(j.y - j.escala * 1.25 - h - sobe);
+    g.globalAlpha = f > 0.8 ? (1 - f) / 0.2 : 1; g.fillStyle = "#121014"; g.fillRect(x - 1, y - 1, w + 2, h + 2); g.fillStyle = "#2a2228"; g.fillRect(x, y, w, h); g.fillStyle = j.balaoCor; g.fillRect(x, y + h - 2, w, 2);
+    g.fillRect(Math.round(j.x - 2), y + h + 1, 4, 3);
+    let tx = x + w / 2; if (j.dano && j.balao.startsWith("-")) { const k = Math.max(1, Math.round(fs / 8)); mapa(g, CORACAO, x + 4, y + h / 2 - 3 * k, k, PAL_COR); tx += fs / 2; }
+    g.textAlign = "center"; g.textBaseline = "middle"; g.fillStyle = j.balaoCor; g.fillText(j.balao, tx, y + h / 2 + 1); g.globalAlpha = 1;
+  }
+  function golpeVoando(g, x, y, alt, f) {   // o golpe da sala de hoje voando até a minha toupeira
+    const golpe = danoDaSala(J.sala), kk = passo(alt / 16);
+    if (golpe === "besta" || golpe === "flecha") { const xx = x - alt * 0.3 - (1 - f) * W * 0.5; R(g, xx - 10 * kk, y, 10 * kk, kk, "#8a5a30"); R(g, xx, y - kk, 2 * kk, 3 * kk, "#c9d1d9"); R(g, xx - 12 * kk, y - kk, 2 * kk, kk, "#e8dcc0"); }
+    else mapa(g, golpe === "livro" ? LIVRO : PEDRA, Math.round(x - 4 * kk), Math.round(y - alt * 0.6 - (1 - f) * (1 - f) * H * 0.4), kk, golpe === "livro" ? PAL_LIVRO : PAL_PEDRA);
+  }
+  // pra testes e pro jogo saber o que está na tela
+  function juntos() {
+    if (!J) return null; const agora = performance.now(), toup = {};
+    J.jog.forEach(j => { toup[j.u] = { x: j.x, y: j.y, alvo: j.alvo, porta: j.porta, escala: j.escala, fantasma: !j.vivo, balao: j.balao && agora - j.balaoT < BALAO_MS ? j.balao : null }; });
+    return { sala: J.sala, portas: J.portas.slice(), vidas: VIDAS.n, toup };
+  }
+
   const monta0 = monta;
   function montaComEntrada(pai) { const novo = !RAIZ || !RAIZ.isConnected; monta0(pai); if (novo) ligaEntrada(); }
 
   window.MASM_CENA = { SALAS, salaDoAndar, danoDaSala, layout, portaNoPonto, fileiraCoracoes,
     opcoes, monta: montaComEntrada, mostra: on => { mostra(on); if (on) liga(); }, ativa, redimensiona, desenhaSala, desenhaCastelo,
-    novaPartida, portas, abre, dano, fecha, entrada, assistir, para, sala: () => SALA_ATUAL };
+    novaPartida, portas, abre, dano, fecha, entrada, assistir, para, sala: () => SALA_ATUAL,
+    andar, estado, evento, passa, juntos, quadroJuntos: () => quadroJuntos(), desce, lugaresElevador, tipo: () => CENA.tipo };
 })();
