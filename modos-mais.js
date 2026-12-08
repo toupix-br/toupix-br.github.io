@@ -20,6 +20,9 @@
    RESPOSTAS JÁ USADAS (30/11d): a fileira de baixo da Naja e da Roda da Toca agora rola e tem barra. Ver "RESPOSTAS JÁ USADAS", mais abaixo.
    PÓDIO (30/11e): no fim de qualquer modo online, os três primeiros sobem num pódio. Ver "PÓDIO", mais abaixo.
    LOBBY (30/11d): o mesmo para todos os modos online, refeito. Ver o comentário "LOBBY NOVO", mais abaixo.
+   PROFUNDEZAS (08/12): a masmorra muda de zona a cada 2 andares (gelo, fungos, forja, abismo). Ver "A MASMORRA MUDA CONFORME DESCE", mais abaixo.
+   SALA FIRME (08/12): quem cai da internet volta sozinho para a sala, e os outros esperam 20 s. Ver "NINGUÉM SAI DO NADA", mais abaixo.
+   SOM (08/12): o som não fica mais mudo depois de trocar de aba ou trancar o celular. Ver "SOM QUE NÃO SOME", mais abaixo.
    GERAL
    - O tutorial de primeira visita não fica mais por cima da partida online (ele se fecha quando a partida começa).
 
@@ -448,12 +451,328 @@
     } catch (e) { console.error("[modos-mais] pódio", e); PD.ok = false; try { P.classList.remove("pd"); PD.mo.disconnect(); PD.mo = null; } catch (e2) {} }
   }
 
+  /* ================= 08/12: NINGUÉM "SAI DO NADA" DA SALA =================
+     Pedido do Mateus: "no naja party às vezes fica saindo do nada o pessoal, eles deslogam do nada".
+     CAUSA: ao entrar na sala o jogo pede ao Firebase "se eu cair, apaga o meu nome" (onDisconnect().remove()) e nunca mais
+     grava o nome de novo. Qualquer piscada de internet, celular trancado ou troca de aplicativo apagava o jogador para sempre:
+     a vez dele era pulada, e com 2 jogadores a partida acabava na hora.
+     O QUE ESTE BLOCO FAZ (nada muda nas regras do banco nem no que vai gravado):
+       1. QUEM CAIU VOLTA SOZINHO: quando a conexão volta e o meu nome não está mais na sala, o celular grava de novo o mesmo
+          nome, com a mesma hora de entrada (o lugar na roda e a vez de ser líder não mudam) e os mesmos pontos da partida.
+       2. TOLERÂNCIA DE 20 s: quem some da lista continua contando como "na sala" por 20 segundos em todos os celulares
+          (aparece com "…" no nome). Se voltar nesse tempo, ninguém percebe. Se não voltar, sai como saía antes.
+          Quem aperta SAIR sai na hora, sem esperar (o celular avisa antes de apagar).
+       3. RECARREGOU A PÁGINA: se o navegador recarregar a aba no meio (acontece no celular ao trocar de aplicativo),
+          o jogo entra de novo na mesma sala, com o mesmo nome, sem passar pela tela de entrar.
+     Se qualquer coisa aqui der erro, a sala funciona como antes. */
+  const FIRME = { graca: 20000, sala: null, gente: {}, vivos: {}, sumiu: {}, meu: null, cru: null, to: 0, refazT: 0, saindo: false, voltas: 0, gravouT: 0 };
+  const MARCA_SAIU = "⁣⁣";   // 2 caracteres invisíveis no campo "digitando": "saí porque quis"
+  const JA_VISTA = new WeakSet();
+  const noSala = (tipo, sala, uid) => FB.ref(`rooms/${sala}/${tipo}/${uid}`);
+  const copiaJogador = p => { const o = { name: String(p.name).slice(0, 15), joined: +p.joined }; if (typeof p.vistas === "string") o.vistas = p.vistas; return o; };
+  const copiaVivo = l => { const o = { t: "", s: l && typeof l.s === "number" ? l.s : 0 };
+    if (l && l.c && typeof l.c.g === "number" && typeof l.c.d === "number") o.c = l.c;
+    if (l && l.vl && typeof l.vl.g === "number" && typeof l.vl.r === "number" && typeof l.vl.s === "number") o.vl = l.vl; return o; };
+  // grava de novo o meu nome e os meus pontos na sala (primeiro arma o "se eu cair, apaga"; depois grava)
+  function firmeVolta() {
+    if (typeof ON === "undefined" || !ON || !window.FB || !FIRME.meu || FIRME.saindo || FIRME.sala !== ON.code) return;
+    const agora = Date.now(); if (agora - FIRME.refazT < 2500) return; FIRME.refazT = agora;
+    const sala = ON.code, uid = ON.uid, eu = noSala("players", sala, uid), lv = noSala("live", sala, uid), ainda = () => typeof ON !== "undefined" && ON && ON.code === sala && !FIRME.saindo;
+    Promise.resolve().then(() => FB.onDisconnect(eu).remove()).then(() => ainda() && FB.set(eu, copiaJogador(FIRME.meu.p)))
+      .then(() => ainda() && FB.onDisconnect(lv).remove()).then(() => ainda() && FB.set(lv, copiaVivo(FIRME.meu.l)))
+      .then(() => { if (ainda()) FIRME.voltas++; }).catch(e => { console.warn("[modos-mais] voltar pra sala", e); });
+  }
+  // recebe a sala como veio do banco e devolve a sala que o jogo vai enxergar (com quem sumiu há menos de 20 s ainda dentro)
+  function firmeOlha(r) {
+    if (typeof ON === "undefined" || !ON || !r || !r.meta || JA_VISTA.has(r)) return r;
+    const agora = Date.now(), pl = r.players || {}, lv = r.live || {};
+    if (FIRME.sala !== ON.code) { FIRME.sala = ON.code; FIRME.gente = {}; FIRME.vivos = {}; FIRME.sumiu = {}; FIRME.meu = null; FIRME.refazT = 0; FIRME.gravouT = 0; }
+    FIRME.cru = r;
+    for (const u in lv) if (lv[u] && typeof lv[u] === "object") FIRME.vivos[u] = lv[u];
+    for (const u in pl) { const p = pl[u]; if (!p || typeof p.name !== "string" || typeof p.joined !== "number") continue; FIRME.gente[u] = p; delete FIRME.sumiu[u]; }
+    if (pl[ON.uid] && FIRME.gente[ON.uid]) { FIRME.meu = { p: pl[ON.uid], l: lv[ON.uid] || (FIRME.meu && FIRME.meu.l) || null };
+      if (agora - FIRME.gravouT > 20000) { FIRME.gravouT = agora; try { sessionStorage.setItem("tpSala", JSON.stringify({ c: ON.code, n: pl[ON.uid].name, t: agora })); localStorage.setItem("tpNome", pl[ON.uid].name); } catch (e) {} } }
+    let r2 = r, prox = 0;
+    for (const u in FIRME.gente) { if (pl[u]) continue;
+      if (!(u in FIRME.sumiu)) FIRME.sumiu[u] = (FIRME.vivos[u] && FIRME.vivos[u].t === MARCA_SAIU) ? 0 : agora;   // 0 = saiu porque quis: sem espera
+      const t = FIRME.sumiu[u];
+      if (!t || agora - t >= FIRME.graca) { if (u !== ON.uid) { delete FIRME.gente[u]; delete FIRME.vivos[u]; delete FIRME.sumiu[u]; } continue; }
+      if (r2 === r) r2 = { ...r, players: { ...pl }, live: { ...lv } };
+      r2.players[u] = { ...FIRME.gente[u], name: (FIRME.gente[u].name + " …").slice(0, 17) };
+      if (!lv[u] && FIRME.vivos[u]) r2.live[u] = { ...FIRME.vivos[u], t: "" };
+      prox = prox ? Math.min(prox, t + FIRME.graca) : t + FIRME.graca; }
+    clearTimeout(FIRME.to);
+    if (prox) FIRME.to = setTimeout(() => { try { if (typeof ON !== "undefined" && ON && FIRME.cru && ON.code === FIRME.sala) window.oDesenha(FIRME.cru); } catch (e) {} }, Math.max(60, prox - agora + 60));
+    if (!pl[ON.uid] && FIRME.meu) firmeVolta();   // eu mesmo sumi da lista (caí e o Firebase apagou): volto
+    if (r2 !== r) JA_VISTA.add(r2);
+    return r2;
+  }
+  function firmeLiga() {
+    if (typeof window.oDesenha !== "function" || typeof window.oSai !== "function") return;
+    window.TP_SALA = { graca: ms => (ms == null ? FIRME.graca : (FIRME.graca = +ms)), voltas: () => FIRME.voltas, sumidos: () => Object.keys(FIRME.sumiu).filter(u => FIRME.sumiu[u] > 0), marca: MARCA_SAIU };
+    let ruim = 0;
+    embrulha("oDesenha", o => function (r) { let r2 = r; if (ruim < 3) try { r2 = firmeOlha(r); } catch (e) { ruim++; r2 = r; console.error("[modos-mais] sala firme", e); } return o.call(this, r2); });
+    embrulha("oSai", o => function (fechou) {
+      try { if (typeof ON !== "undefined" && ON && window.FB) { FIRME.saindo = true; clearTimeout(FIRME.to); try { sessionStorage.removeItem("tpSala"); } catch (e) {}
+        if (!fechou) FB.update(noSala("live", ON.code, ON.uid), { t: MARCA_SAIU }).catch(() => {}); } } catch (e) {}   // avisa os outros celulares: saí porque quis (não precisa esperar por mim)
+      try { return o.apply(this, arguments); } finally { FIRME.saindo = false; FIRME.sala = null; FIRME.meu = null; } });
+    // a conexão voltou: arma de novo o "se eu cair, apaga" (o servidor gasta o pedido quando a conexão cai) e confere se ainda estou na lista
+    const escuta = () => { try { FB.onValue(FB.ref(".info/connected"), s => { try { if (!s.val() || typeof ON === "undefined" || !ON || FIRME.saindo) return;
+        const sala = ON.code, uid = ON.uid; FB.onDisconnect(noSala("players", sala, uid)).remove().catch(() => {}); FB.onDisconnect(noSala("live", sala, uid)).remove().catch(() => {});
+        setTimeout(() => { try { if (typeof ON !== "undefined" && ON && ON.code === sala && FIRME.cru && FIRME.meu && !((FIRME.cru.players || {})[uid])) firmeVolta(); } catch (e) {} }, 1500); } catch (e) {} }); } catch (e) { console.warn("[modos-mais] conexão", e); } };
+    let n = 0; const espera = setInterval(() => { if (window.FB && FB.onValue && FB.onDisconnect) { clearInterval(espera); escuta(); firmeRecarregou(); } else if (++n > 150) clearInterval(espera); }, 200);
+    try { const nm = el("oName"), salvo = localStorage.getItem("tpNome"); if (nm && !nm.value && salvo) nm.value = salvo.slice(0, 15); } catch (e) {}   // lembra o último nome usado
+  }
+  // a página recarregou no meio de uma sala (o endereço ainda tem ?sala=XXXX e esta aba estava nela há menos de 15 min): entra de novo sozinho
+  function firmeRecarregou() {
+    try { const c = (new URLSearchParams(location.search).get("sala") || "").toUpperCase(), s = JSON.parse(sessionStorage.getItem("tpSala") || "null");
+      if (!c || !s || s.c !== c || !s.n || Date.now() - s.t > 15 * 60000 || (typeof ON !== "undefined" && ON) || typeof window.oEntra !== "function") return;
+      sessionStorage.removeItem("tpSala");   // uma tentativa só; se entrar, o bloco de cima grava de novo
+      const nm = el("oName"); if (nm) nm.value = String(s.n).slice(0, 15);
+      window.oEntra(c, String(s.n).slice(0, 15), false);
+    } catch (e) { console.warn("[modos-mais] voltar depois de recarregar", e); }
+  }
+  // fechou a aba ou saiu da página: avisa que foi por querer (este arquivo carrega antes do jogo, então este aviso sai antes de o jogo apagar o nome)
+  addEventListener("pagehide", () => { try { if (typeof ON !== "undefined" && ON && window.FB) FB.update(noSala("live", ON.code, ON.uid), { t: MARCA_SAIU }).catch(() => {}); } catch (e) {} });
+
+  /* ================= 08/12: SOM QUE NÃO SOME =================
+     Pedido do Mateus: "tem vezes que o som do jogo fica, tem vezes que o som do jogo some, isso pra tudo".
+     O som do jogo sai de um motor de áudio do navegador que o próprio navegador PAUSA em várias situações (aba em segundo
+     plano, celular trancado, ligação, outro aplicativo usando o áudio). O jogo só tentava religar no "pointerdown" e só quando
+     o motor dizia "suspended". Faltava:
+       - no celular, o toque na tela só vale como gesto ao SOLTAR o dedo (pointerup/touchend/click); o pointerdown não vale;
+       - o motor também pode ficar "interrupted" (iPhone e Chrome novo), e aí o jogo nunca chamava o religar;
+       - ninguém tentava religar ao voltar para a aba;
+       - quando ficava mudo, nada avisava: o som simplesmente não vinha.
+     Este bloco religa nessas horas e, se o som estiver ligado no jogo mas o motor estiver parado, mostra um aviso pequeno
+     ("toque na tela para o som voltar"). Não troca o motor do jogo nem os sons: só cuida de mantê-lo acordado.
+     iPhone: no modo silencioso o navegador não toca o som do jogo (regra do iPhone). O jogo avisa isso uma vez.
+     O aviso só aparece depois do primeiro toque na tela (antes disso, o motor parado é o normal de qualquer página). */
+  const SOMF = { ctxs: [], aviso: null, parado: 0, to: 0, tentou: 0, religou: 0, dica: false, gesto: false };
+  const somLigado = () => { try { return !!CFG.som; } catch (e) { return true; } };
+  const somVivos = () => SOMF.ctxs.filter(c => c && c.state !== "closed");
+  function somReliga(e) { if (e && e.isTrusted !== false && e.type !== "visibilitychange" && e.type !== "pageshow" && e.type !== "focus") SOMF.gesto = true; let n = 0; for (const c of somVivos()) if (c.state !== "running") { n++; try { const p = c.resume(); if (p && p.catch) p.catch(() => {}); } catch (e) {} } if (n) { SOMF.tentou++; somConfere(); } return n; }
+  function somAviso(on) {
+    let a = SOMF.aviso;
+    if (!on) { if (a) a.classList.remove("on"); return; }
+    if (!a) { a = SOMF.aviso = document.createElement("div"); a.id = "tpSomAviso"; a.setAttribute("role", "status"); (document.body || document.documentElement).appendChild(a); somCss(); }
+    a.textContent = pt() ? "🔇 toque na tela para o som voltar" : "🔇 tap the screen to get the sound back"; a.classList.add("on");
+  }
+  function somCss() { if (document.getElementById("tpSomCss")) return;
+      const st = document.createElement("style"); st.id = "tpSomCss"; st.textContent = "#tpSomAviso,#tpSomDica{position:fixed;left:45%;top:calc(3px + env(safe-area-inset-top,0px));translate:-50% -8px;z-index:61;pointer-events:none;opacity:0;transition:opacity .2s,translate .2s;" +
+        "background:#241912f2;border:2px solid #f2a93b;color:#f5e9d6;font:11px/1.25 'Pixelify Sans',system-ui,sans-serif;padding:3px 8px;white-space:nowrap;text-align:center;box-shadow:0 2px 0 #000}" +
+        "#tpSomDica{white-space:normal;width:max-content;max-width:min(86vw,330px);border-color:#7a5a36}#tpSomAviso.on,#tpSomDica.on{opacity:1;translate:-50% 0}"; document.head.appendChild(st); }
+  // o som está ligado no jogo, a página está na frente e o motor está parado há mais de 0,7 s: avisa
+  function somConfere() {
+    clearTimeout(SOMF.to);
+    const mudos = somVivos().filter(c => c.state !== "running");
+    if (!mudos.length || !somLigado() || document.visibilityState === "hidden" || !SOMF.gesto) { SOMF.parado = 0; somAviso(false); return; }   // antes do primeiro toque o motor parado é o normal: sem aviso
+    if (!SOMF.parado) SOMF.parado = Date.now();
+    if (Date.now() - SOMF.parado >= 700) somAviso(true); else SOMF.to = setTimeout(somConfere, 720 - (Date.now() - SOMF.parado));
+  }
+  function somDicaIphone() {
+    try { if (SOMF.dica || !somLigado() || localStorage.getItem("tpDicaSilencio")) return;
+      const ua = navigator.userAgent || ""; if (!(/iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1))) return;
+      SOMF.dica = true; localStorage.setItem("tpDicaSilencio", "1");
+      const d = document.createElement("div"); d.id = "tpSomDica"; d.setAttribute("role", "status"); somCss();
+      d.textContent = pt() ? "🔔 iPhone: no modo silencioso, o som do jogo não toca." : "🔔 iPhone: in silent mode, the game's sound won't play.";
+      document.body.appendChild(d); requestAnimationFrame(() => d.classList.add("on")); setTimeout(() => d.remove(), 7000);
+    } catch (e) {}
+  }
+  function somLiga() {
+    const nome = window.AudioContext ? "AudioContext" : window.webkitAudioContext ? "webkitAudioContext" : null; if (!nome) return;
+    const A0 = window[nome];
+    // o jogo cria o motor com "new AudioContext()": aqui só anotamos qual é, para poder acordá-lo
+    function A() { const c = new A0(...arguments); try { SOMF.ctxs.push(c); c.addEventListener("statechange", () => { try { if (c.state === "running") { SOMF.religou++; somDicaIphone(); } somConfere(); } catch (e) {} }); setTimeout(somConfere, 0); if (c.state === "running") setTimeout(somDicaIphone, 0); } catch (e) {} return c; }
+    try { A.prototype = A0.prototype; Object.setPrototypeOf(A, A0); window[nome] = A; } catch (e) { return; }
+    ["pointerup", "touchend", "click", "keydown", "mousedown"].forEach(ev => addEventListener(ev, somReliga, { capture: true, passive: true }));   // gestos que o navegador aceita para ligar o som
+    const volta = () => { if (document.visibilityState !== "hidden") { somReliga(); somConfere(); } else somAviso(false); };
+    document.addEventListener("visibilitychange", volta); addEventListener("pageshow", volta); addEventListener("focus", volta);
+    setInterval(() => { try { if (somVivos().some(c => c.state !== "running") || (SOMF.aviso && SOMF.aviso.classList.contains("on"))) somConfere(); } catch (e) {} }, 1500);   // o botão de som do jogo pode ter mudado: confere de vez em quando
+    window.TP_SOM = { estado: () => somVivos().map(c => c.state), n: () => SOMF.ctxs.length, aviso: () => !!(SOMF.aviso && SOMF.aviso.classList.contains("on")), tentou: () => SOMF.tentou, religou: () => SOMF.religou, ctx: i => SOMF.ctxs[i || 0] };
+  }
+  try { somLiga(); } catch (e) { console.error("[modos-mais] som", e); }
+
+  /* ================= 08/12: A MASMORRA MUDA CONFORME DESCE =================
+     Pedido do Mateus: "pode melhorar ainda mais o cenário da masmorra, inove, seja criativo".
+     As 5 salas da Masmorra 2 (armaduras, prisão, biblioteca, cripta, secreta) continuam como o Christopher fez. O que entra é a
+     PROFUNDIDADE: a cada 2 andares o grupo chega a uma zona nova, e a zona muda a cor, o ar, o teto e as paredes da sala:
+        andares 1-2   CALABOUÇO            como é hoje, com morcegos passando e duas goteiras
+        andares 3-4   CATACUMBAS GELADAS   tom azul, neve caindo, estalactites de gelo no teto, geada subindo pelas paredes
+        andares 5-6   JARDIM DE FUNGOS     tom verde, esporos e vaga-lumes, cipós com botão que brilha, cogumelos de prateleira acesos
+        andares 7-8   FORJA                tom vermelho, brasas subindo, calor vindo do chão, juntas dos tijolos acesas, teto que pinga metal
+        andares 9+    ABISMO               tom roxo, teto e fundo no escuro, o vazio comendo as paredes, estrelas e olhos que piscam
+     Ao entrar numa zona, aparece o nome dela por 1,9 s. Nada disso muda regra, tempo ou pontos, e nenhum arquivo masmorra-*.js
+     foi alterado: são duas telas transparentes por cima da cena e por baixo da pergunta, do campo de resposta e do placar.
+     Nenhuma das duas desenha em cima das 3 portas (o verde, o cinza e o vermelho delas dizem a dificuldade) e os enfeites ficam
+     no teto e nas paredes, fora do chão, onde estão os bichos e os nomes. Com "menos animação": só a cor e os enfeites, parados.
+     Aparelho engasgando (menos de ~20 quadros por segundo por 3 s): cai sozinho para a cor simples, sem partículas.
+     Para desligar num aparelho: localStorage.tpSemZonas = "1". Se der erro, as telas somem e a masmorra fica como era. */
+  const ZONAS = [
+    { id: "calabouco", nome: ["CALABOUÇO", "DUNGEON"], icone: "🦇", cor: null },
+    { id: "gelo", nome: ["CATACUMBAS GELADAS", "FROZEN CATACOMBS"], icone: "❄", cor: "rgba(110,170,255,.34)" },
+    { id: "fungos", nome: ["JARDIM DE FUNGOS", "FUNGUS GARDEN"], icone: "🍄", cor: "rgba(70,220,140,.30)" },
+    { id: "forja", nome: ["FORJA", "THE FORGE"], icone: "🔥", cor: "rgba(255,72,20,.44)" },
+    { id: "abismo", nome: ["ABISMO", "THE ABYSS"], icone: "✦", cor: "rgba(150,90,255,.36)" } ];
+  const zonaDoAndar = a => ZONAS[Math.max(0, Math.min(ZONAS.length - 1, Math.floor((Math.max(1, a | 0) - 1) / 2)))];
+  const ZN = { ok: true, tmo: 0, vidas: null, nVidas: null, chave: "", chaveCor: "", comPortas: true, z: null, andar: 0, cor: null, fx: null, est: null, gc: null, gf: null, K: 3, w: 0, h: 0, sw: 3, chao: 0, portas: [], parts: [], pingos: [], deco: null, raf: 0, ult: 0, forcada: null, quadros: 0, leve: false, lento: 0, visto: 0 };
+  const zSorte = (a, b) => { let n = (a * 374761393 + b * 668265263) | 0; n = Math.imul(n ^ (n >>> 13), 1274126177); return ((n ^ (n >>> 16)) >>> 0) / 4294967296; };
+  const zSem = hex => { const n = parseInt(hex.slice(1), 16); return `rgba(${n >> 16},${(n >> 8) & 255},${n & 255},0)`; };
+  function zonaTelas() {
+    if (ZN.cor && ZN.cor.isConnected) return true; const raiz = el("masmCena"); if (!raiz) return false;
+    const st = document.createElement("style"); st.id = "tpZonaCss"; st.textContent =
+      "#tpZonaCor,#tpZonaFx{position:fixed;inset:0;width:100%;height:100%;z-index:3;pointer-events:none;image-rendering:pixelated;display:none}#tpZonaCor{mix-blend-mode:color}" +
+      "#tpZonaNome{position:fixed;left:50%;top:19%;translate:-50% 0;z-index:4;pointer-events:none;text-align:center;font-family:var(--display,monospace);color:#f5e9d6;text-shadow:0 3px 0 #000,0 0 18px var(--zc,#fff);white-space:nowrap;opacity:0;padding:14px 34px;background:radial-gradient(closest-side,rgba(8,5,10,.8),rgba(8,5,10,.45) 60%,rgba(8,5,10,0))}" +
+      "#tpZonaNome b{display:block;font-size:clamp(17px,4.6vw,32px);letter-spacing:3px;font-weight:400}#tpZonaNome small{display:block;margin-top:7px;font-size:clamp(10px,1.6vw,13px);letter-spacing:2px;color:#d9c8ae}" +
+      "#tpZonaNome.on{animation:tpZonaNome 1.9s ease-out both}@keyframes tpZonaNome{0%{opacity:0;scale:1.35;filter:blur(4px)}16%{opacity:1;scale:1;filter:none}78%{opacity:1}100%{opacity:0;translate:-50% -10px}}" +
+      "body.mmCalmo #tpZonaNome.on{animation:tpZonaNomeC 1.5s linear both}@keyframes tpZonaNomeC{0%,85%{opacity:1}100%{opacity:0}}";
+    document.head.appendChild(st);
+    const c1 = document.createElement("canvas"), c2 = document.createElement("canvas"), n = document.createElement("div"); c1.id = "tpZonaCor"; c2.id = "tpZonaFx"; n.id = "tpZonaNome"; [c1, c2, n].forEach(x => x.setAttribute("aria-hidden", "true"));
+    raiz.insertAdjacentElement("afterend", c1); c1.insertAdjacentElement("afterend", c2); c2.insertAdjacentElement("afterend", n);
+    ZN.cor = c1; ZN.fx = c2; ZN.nomeEl = n; ZN.gc = c1.getContext("2d"); ZN.gf = c2.getContext("2d"); return true;
+  }
+  function zonaMede() { const K = innerWidth < 700 ? 3 : 4, w = Math.max(40, Math.ceil(innerWidth / K)), h = Math.max(40, Math.ceil(innerHeight / K)); if (w === ZN.w && h === ZN.h && K === ZN.K) return false;
+    ZN.K = K; ZN.w = w; ZN.h = h; [ZN.cor, ZN.fx].forEach(c => { c.width = w; c.height = h; }); ZN.gf.imageSmoothingEnabled = false; return true; }
+  // onde estão as 3 portas, o chão e a largura da faixa das paredes (tudo na medida das telas pequenas)
+  function zonaPortas() { const K = ZN.K; let lay = null; try { lay = MASM_CENA.layout(innerWidth, innerHeight); } catch (e) {}
+    ZN.portas = lay && lay.portas ? lay.portas.map(r => { const x = Math.floor((r.x - 3) / K), y = Math.floor((r.y - 3) / K); return { x, y, w: Math.ceil((r.x + r.w + 3) / K) - x, h: Math.ceil((r.y + r.h + 3) / K) - y }; }) : [];
+    ZN.chao = Math.min(ZN.h - 2, lay && lay.chao ? Math.round(lay.chao / K) : Math.round(ZN.h * .82)); ZN.sw = Math.max(4, Math.round(ZN.w * (ZN.w < 160 ? .046 : .03)));
+    let meia = 60; try { const n = ZN.nVidas == null ? 5 : ZN.nVidas, fil = MASM_CENA.fileiraCoracoes(n, innerWidth * .6), k = Math.max(2, Math.round(Math.min(fil.tam, 16) / 7)); meia = !n || fil.compacto ? 50 : (n * 7 * k + (n - 1) * 2 * k) / 2; } catch (e) {}   // metade da largura da fileira de corações, na conta da própria cena
+    ZN.vidas = lay && lay.coracoes ? { x: lay.coracoes.x / K, y: lay.coracoes.y / K, rx: Math.max(40, (meia + 14) / .82) / K, ry: 30 / K } : null; }
+  // os corações (as vidas do grupo) ficam como são: nem cor, nem sombra, nem enfeite por cima deles
+  function zonaPoupaVidas(g) { const c = ZN.vidas; if (!c) return; g.save(); g.globalCompositeOperation = "destination-out"; g.translate(c.x, c.y); g.scale(c.rx / c.ry, 1);
+    const gr = g.createRadialGradient(0, 0, 0, 0, 0, c.ry); gr.addColorStop(0, "rgba(0,0,0,1)"); gr.addColorStop(.82, "rgba(0,0,0,1)"); gr.addColorStop(1, "rgba(0,0,0,0)"); g.fillStyle = gr; g.fillRect(-c.ry, -c.ry, c.ry * 2, c.ry * 2); g.restore(); }
+  // a tela de cor: um tom por cima de tudo, menos das 3 portas (o verde, o cinza e o vermelho delas dizem a dificuldade)
+  function zonaPinta() { const g = ZN.gc, z = ZN.z; g.clearRect(0, 0, ZN.w, ZN.h); if (!z || !z.cor) return;
+    g.fillStyle = z.cor; g.fillRect(0, 0, ZN.w, ZN.h); if (!ZN.comPortas) return;   // no elevador da descida não tem porta nem coração: a cor vai inteira
+    const pb = ZN.portas.length ? Math.max(...ZN.portas.map(r => r.y + r.h)) : Math.round(ZN.h * .7);   // do pé das portas para baixo o tom vai ficando mais leve: é onde ficam os bichos, que assim continuam com a cor deles
+    if (pb < ZN.h) { const gr = g.createLinearGradient(0, pb, 0, Math.max(pb + 2, Math.min(ZN.h, ZN.chao + 6))); gr.addColorStop(0, "rgba(0,0,0,0)"); gr.addColorStop(1, "rgba(0,0,0,.5)"); g.globalCompositeOperation = "destination-out"; g.fillStyle = gr; g.fillRect(0, pb, ZN.w, ZN.h - pb); g.globalCompositeOperation = "source-over"; }
+    ZN.portas.forEach(r => g.clearRect(r.x, r.y, r.w, r.h)); zonaPoupaVidas(g); }
+  // recorte: nada da tela de enfeites é desenhado em cima das portas
+  function zonaRecorte(g) { const P = ZN.portas, w = ZN.w, h = ZN.h; if (!P.length || !ZN.comPortas) return; const py = Math.max(0, Math.min(...P.map(r => r.y))), pb = Math.min(h, Math.max(...P.map(r => r.y + r.h)));
+    g.beginPath(); g.rect(0, 0, w, py); g.rect(0, pb, w, h - pb); let x = 0; P.slice().sort((a, b) => a.x - b.x).forEach(r => { if (r.x > x) g.rect(x, py, r.x - x, pb - py); x = Math.max(x, r.x + r.w); }); if (x < w) g.rect(x, py, w - x, pb - py);
+    const c = ZN.vidas; if (c && c.y + c.ry < py && typeof g.ellipse === "function") { g.moveTo(c.x + c.rx, c.y); g.ellipse(c.x, c.y, c.rx, c.ry, 0, 0, Math.PI * 2); g.clip("evenodd"); } else g.clip(); }   // e nem em cima dos corações
+  // enfeites parados: desenhados uma vez por zona e por tamanho de tela numa tela guardada. Ficam no teto (fora do meio, que é dos
+  // corações e da placa do andar) e nas duas paredes, nunca no chão: no chão estão os bichos e as placas com os nomes.
+  function zonaDeco() { const w = ZN.w, h = ZN.h, z = ZN.z.id, sw = ZN.sw, portas = ZN.portas, chao = ZN.chao, topoPorta = portas.length ? portas[0].y : Math.round(h * .4);
+    const c = ZN.est || (ZN.est = document.createElement("canvas")); c.width = w; c.height = h; const g = c.getContext("2d"), R = (x, y, a, b, cor) => { g.fillStyle = cor; g.fillRect(x, y, a, b); };
+    const d = ZN.deco = { pontas: [], luz: [], olhos: [], cipo: [], junta: [] };
+    const onda = (i, y, p) => { const k = Math.floor(y / p), f = (y % p) / p, a = zSorte(i, k), b = zSorte(i, k + 1); return a + (b - a) * f * f * (3 - 2 * f); };   // 0..1, mudando devagar ao longo da parede
+    const noTeto = x => x < w * .3 || x > w * .7, canto = y => Math.abs(2 * y / h - 1);
+    if (z === "gelo") {
+      for (let x = 1, i = 0; x < w - 1; i++) { const lg = 2 + Math.floor(zSorte(i, 3) * 3); if (noTeto(x)) { const al = 3 + Math.floor(zSorte(i, 7) * (w < 160 ? 8 : 13)); for (let k = 0; k < al; k++) { const l2 = Math.max(1, Math.round(lg * (1 - k / al))); R(x + Math.floor((lg - l2) / 2), k, l2, 1, k < 2 ? "#eaf6ff" : k % 3 ? "#9fd0ff" : "#c9e6ff"); } R(x + Math.floor(lg / 2), al, 1, 1, "#eaf6ff"); d.pontas.push({ x: x + Math.floor(lg / 2), y: al }); } x += lg + Math.floor(zSorte(i, 11) * 3); }
+      for (let y = 0; y < h; y++) for (let lado = 0; lado < 2; lado++) { const lg = Math.round(sw * (.1 + .9 * onda(lado + 5, y, 7)) * (.3 + .7 * canto(y) * canto(y))); if (lg < 2) continue; for (let k = 0; k < lg; k++) { if (lg > 2 && k === lg - 1 && (k + y) % 2) continue; R(lado ? w - 1 - k : k, y, 1, 1, k === 0 ? "#eaf6ff" : (k + y) % 3 ? "#9fd0ff" : "#c9e6ff"); } }   // geada subindo pelas paredes
+    }
+    if (z === "fungos") {
+      for (let y = 0; y < h; y++) for (let lado = 0; lado < 2; lado++) { const lg = Math.round(sw * .6 * onda(lado + 9, y, 5)); for (let k = 0; k < lg; k++) { if (k === lg - 1 && (k + y) % 2) continue; R(lado ? w - 1 - k : k, y, 1, 1, (k + y) % 3 ? "#2c5a27" : "#3f7a34"); } }   // musgo nas paredes
+      for (let x = 0; x < w; x++) if (noTeto(x)) { const al = Math.round(2.6 * onda(17, x, 4)); for (let k = 0; k < al; k++) R(x, k, 1, 1, (k + x) % 3 ? "#2c5a27" : "#3f7a34"); }   // e no teto
+      const nP = w < 160 ? 4 : 6;   // cogumelos de prateleira saindo das paredes, cada um com a sua luz
+      const cog = (lado, y, r, cor) => { const l1 = Math.max(1, Math.round(r * .45)), l2 = Math.max(2, Math.round(r * .8)), l4 = Math.max(2, Math.round(r * .7)); [[l1, cor], [l2, cor], [r, cor], [l4, "#e8dcc8"]].forEach(([lg, c2], k) => R(lado ? w - lg : 0, y - 2 + k, lg, 1, c2));
+        R(lado ? w - l2 : l2 - 1, y - 1, 1, 1, "#ffffff"); if (r > 3) R(lado ? w - 2 : 1, y, 1, 1, "rgba(20,10,30,.35)"); };
+      for (let i = 0; i < nP * 2; i++) { const lado = i % 2, y = Math.round(h * (.17 + .62 * ((Math.floor(i / 2) + .15 + .7 * zSorte(i, 41)) / nP))), r = 3 + Math.floor(zSorte(i, 43) * (w < 160 ? 3 : 5)), cor = ["#2fd6b0", "#c06bff", "#ffd257"][(i + (i >> 1)) % 3];
+        cog(lado, y, r, cor); if (zSorte(i, 47) < .5 && r > 3) cog(lado, y + 5, r - 2, cor);
+        d.luz.push({ x: lado ? w - 1 : 0, y, r: r + 6, cor, fase: i * 1.7 }); }
+      const nC = w < 160 ? 5 : 8;   // cipós pendurados, com um botão que brilha na ponta
+      for (let i = 0; i < nC; i++) { const lado = i % 2, x = Math.round(lado ? w * (.74 + .23 * zSorte(i, 21)) : w * (.03 + .23 * zSorte(i, 21))); d.cipo.push({ x, al: 7 + Math.floor(zSorte(i, 23) * Math.min(h * .2, topoPorta * .55)), fase: i * 1.3, cor: ["#2fd6b0", "#ffd257", "#c06bff"][i % 3] }); }
+    }
+    if (z === "forja") {   // pedras do teto com a ponta em brasa (algumas pingam) e as juntas dos tijolos das paredes acesas
+      for (let x = 2, i = 0; x < w - 2; i++) { const lg = 3 + Math.floor(zSorte(i, 3) * 4), al = 4 + Math.floor(zSorte(i, 7) * (w < 160 ? 6 : 9)); if (noTeto(x) && noTeto(x + lg) && zSorte(i, 5) < .72) { for (let k = 0; k < al; k++) { const l2 = Math.max(1, Math.round(lg * (1 - k / al))); R(x + Math.floor((lg - l2) / 2), k, l2, 1, k % 2 ? "#241512" : "#38201a"); } d.pontas.push({ x: x + Math.floor(lg / 2), y: al - 1, fase: i * 1.3, pinga: zSorte(i, 9) < .45 }); } x += lg + 1 + Math.floor(zSorte(i, 11) * 4); }
+      for (let y = 4; y < h; y += 5) for (let lado = 0; lado < 2; lado++) { const fi = Math.floor(y / 5), m = onda(lado + 31, y, 13); if (m < .34) continue; const lg = Math.max(2, Math.round(sw * (.3 + .7 * zSorte(lado + 3, fi)) * (.5 + .5 * m))); d.junta.push({ lado, y, lg, m, vx: fi % 2 ? 1 : Math.min(lg - 1, 3) }); }
+    }
+    if (z === "abismo") {   // o teto e o fundo somem no escuro, o vazio come as paredes, e tem olhos olhando
+      const rc = Math.round(Math.min(w * .42, h * .34)); [0, w].forEach(cx => { const gt = g.createRadialGradient(cx, 0, 0, cx, 0, rc); gt.addColorStop(0, "rgba(6,2,14,.8)"); gt.addColorStop(1, "rgba(6,2,14,0)"); g.fillStyle = gt; g.fillRect(cx ? w - rc : 0, 0, rc, rc); });   // escuro nos dois cantos do teto (o meio é dos corações)
+      const gb = g.createLinearGradient(0, chao + 2, 0, h); gb.addColorStop(0, "rgba(6,2,14,0)"); gb.addColorStop(1, "rgba(6,2,14,.6)"); g.fillStyle = gb; g.fillRect(0, chao + 2, w, h - chao - 2);
+      for (let y = 0; y < h; y++) for (let lado = 0; lado < 2; lado++) { const lg = Math.round(sw * 1.2 * (.1 + .9 * onda(lado + 13, y, 7)) * (.45 + .55 * canto(y))); for (let k = 0; k < lg; k++) R(lado ? w - 1 - k : k, y, 1, 1, k === lg - 1 ? (y % 3 ? "#5a2bd0" : "#9a6bff") : "#0b0416"); }
+      const nO = w < 160 ? 3 : 5, bate = (x, y) => portas.some(r => x >= r.x - 1 && x <= r.x + r.w && y >= r.y - 1 && y <= r.y + r.h);
+      for (let i = 0; i < 60 && d.olhos.length < nO; i++) { const lado = i % 2, x = Math.round(lado ? w - sw - 13 - zSorte(i, 61) * w * .16 : sw + 3 + zSorte(i, 61) * w * .16), y = Math.round(h * (.1 + zSorte(i, 63) * .62));
+        if (bate(x, y) || bate(x + 10, y) || bate(x, y + 3) || bate(x + 10, y + 3) || d.olhos.some(o => Math.abs(o.y - y) < 8 && Math.abs(o.x - x) < 16)) continue; d.olhos.push({ x, y, fase: i * 2.3 }); }
+    }
+    zonaPoupaVidas(g);
+  }
+  // o que se mexe: neve, esporos, brasas, estrelas, morcegos, vaga-lumes e goteiras
+  function zonaSolta(n) { const w = ZN.w, h = ZN.h, z = ZN.z.id, P = ZN.parts; P.length = 0; ZN.pingos = []; ZN.nSoltas = (ZN.nSoltas || 0) + 1; if (!n) return;
+    for (let i = 0; i < n; i++) { const r = k => zSorte(i, k + 100);
+      if (z === "gelo") P.push({ x: r(1) * w, y: r(2) * h, vx: (r(3) - .5) * 3, vy: 5 + r(4) * 7, t: r(5) * 9, s: r(6) < .25 ? 2 : 1, c: r(7) < .5 ? "#eaf6ff" : "#b7dcff" });
+      else if (z === "fungos") P.push({ x: r(1) * w, y: r(2) * h, vx: (r(3) - .5) * 2, vy: -(2 + r(4) * 5), t: r(5) * 9, s: 1, c: r(7) < .6 ? "#b8ff9a" : "#7df0d0" });
+      else if (z === "forja") P.push({ x: r(1) * w, y: r(2) * h, vx: (r(3) - .5) * 5, vy: -(9 + r(4) * 16), t: r(5) * 9, s: r(6) < .2 ? 2 : 1, c: r(7) < .5 ? "#ffb347" : "#ff5a36" });
+      else if (z === "abismo") P.push({ x: r(1) * w, y: r(2) * h, vx: (r(3) - .5) * 1.5, vy: -(1 + r(4) * 3), t: r(5) * 9, s: r(6) < .15 ? 2 : 1, c: r(7) < .5 ? "#d9c2ff" : "#9a6bff" });
+      else if (i < 3) P.push({ x: r(1) * w, y: h * (.12 + r(2) * .3), vx: (r(3) < .5 ? -1 : 1) * (18 + r(4) * 14), vy: 0, t: r(5) * 9, s: 0, c: "#1b141c", morcego: true, espera: 2 + i * 5 + r(6) * 6 }); }
+    if (z === "fungos") for (let i = 0; i < 5; i++) P.push({ vaga: true, cx: w * (.12 + .76 * zSorte(i, 201)), cy: h * (.16 + .5 * zSorte(i, 203)), ax: 6 + 10 * zSorte(i, 205), ay: 4 + 8 * zSorte(i, 207), t: i * 2.1, c: "#eaff8a" });
+    if (z === "forja") ZN.deco.pontas.filter(p => p.pinga).forEach((p, i) => ZN.pingos.push({ x: p.x, y0: p.y + 1, y: p.y + 1, vy: 0, espera: 1 + i * 1.7 + zSorte(i, 211) * 3, c: "#ffd257", c2: "#ff5a36", g: 70, pausa: 4 }));
+    if (z === "calabouco") [.21, .79].forEach((f, i) => ZN.pingos.push({ x: Math.round(w * f), y0: 0, y: 0, vy: 0, espera: 2 + i * 3.1, c: "#9cc9e6", c2: "#5e93b5", g: 90, pausa: 5 }));
+  }
+  function zonaQuadro(agora) {
+    ZN.raf = 0; if (!ZN.ok) return;
+    try { const tipo = (window.MASM_CENA && MASM_CENA.tipo && MASM_CENA.tipo()) || null, raiz = el("masmCena"), visivel = !!raiz && raiz.style.display !== "none" && !raiz.classList.contains("hide") && (tipo === "juntos" || tipo === "desce");
+      if (!visivel || !ZN.z) { ZN.cor.style.display = ZN.fx.style.display = "none"; ZN.ativa = false; ZN.nomeEl.classList.remove("on"); ZN.ult = ZN.visto = agora;
+        if (tipo) { ZN.raf = 1; ZN.tmo = setTimeout(() => { ZN.tmo = 0; zonaQuadro(performance.now()); }, 400); }   // outra cena da masmorra (floresta, castelo): espia de novo daqui a pouco. Masmorra parada: o laço para e só volta no próximo andar
+        return; }
+      if (!ZN.ativa) { ZN.ativa = true; ZN.fx.style.display = "block"; ZN.visto = agora; ZN.lento = 0; }
+      // aparelho engasgando (menos de ~20 quadros por segundo durante 3 s seguidos): fica só a cor simples e os enfeites parados
+      const passo = agora - ZN.visto; ZN.visto = agora; if (!ZN.leve && passo < 400) { ZN.lento = passo > 50 ? ZN.lento + passo : 0; if (ZN.lento > 3000) ZN.leve = true; }
+      ZN.cor.style.display = ZN.leve ? "none" : "block";   // no modo leve a tela de cor sai (a mistura de cor é a parte cara); ficam os enfeites, parados
+      zonaMede(); const parado = calmo() || ZN.leve, comPortas = tipo === "juntos", chave = ZN.z.id + "|" + ZN.w + "x" + ZN.h + "|" + (parado ? 1 : 0), chaveCor = chave + "|" + (comPortas ? 1 : 0) + "|" + ZN.nVidas;
+      if (chave !== ZN.chave) { ZN.chave = chave; ZN.chaveCor = ""; zonaPortas(); zonaDeco(); zonaSolta(parado ? 0 : (ZN.w < 160 ? 26 : 44)); ZN.ult = 0; }   // zona, tamanho da tela ou "menos animação" mudou: enfeites e partículas novos
+      if (chaveCor !== ZN.chaveCor) { ZN.chaveCor = chaveCor; ZN.comPortas = comPortas; zonaPortas(); zonaPinta(); }   // sala das portas <-> elevador, ou nº de corações: só a cor é repintada
+      if (agora - ZN.ult < (ZN.leve ? 120 : 30)) { ZN.raf = requestAnimationFrame(zonaQuadro); return; }
+      const dt = Math.min(.1, (agora - ZN.ult) / 1000); ZN.ult = agora; ZN.quadros++;
+      const g = ZN.gf, w = ZN.w, h = ZN.h, z = ZN.z.id, d = ZN.deco, t = agora / 1000, quieto = calmo() || ZN.leve, R = (x, y, a, b, c) => { g.fillStyle = c; g.fillRect(Math.round(x), Math.round(y), a, b); };
+      const halo = (x, y, r, cor, a) => { const gr = g.createRadialGradient(x, y, 0, x, y, r); gr.addColorStop(0, cor); gr.addColorStop(1, zSem(cor)); g.globalAlpha = a; g.fillStyle = gr; g.fillRect(x - r, y - r, r * 2, r * 2); g.globalAlpha = 1; };
+      const naPorta = (x, y) => ZN.portas.some(r => x >= r.x && x < r.x + r.w && y >= r.y && y < r.y + r.h);
+      g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.clearRect(0, 0, w, h); g.save(); zonaRecorte(g); if (ZN.est) g.drawImage(ZN.est, 0, 0);
+      if (z === "gelo" && !quieto) {   // o gelo pisca
+        for (let i = 0; i < 4; i++) { const e = d.pontas[(Math.floor(t * .7) + i * 5) % Math.max(1, d.pontas.length)]; if (e && Math.sin(t * 6 + i * 2) > .6) { R(e.x, e.y, 1, 1, "#ffffff"); g.globalAlpha = .5; R(e.x - 1, e.y - 1, 3, 1, "#ffffff"); g.globalAlpha = 1; } }
+        for (let i = 0; i < 6; i++) { const y = Math.floor(zSorte(i, Math.floor(t * .8 + i * .37)) * h), lado = i % 2; if (Math.sin(t * 7 + i) > .5) R(lado ? w - 1 - (i % 3) : i % 3, y, 1, 1, "#ffffff"); } }
+      if (z === "fungos") {
+        d.luz.forEach(e => halo(e.x, e.y, e.r, e.cor, .3 * (quieto ? .7 : .55 + .45 * Math.sin(t * 1.6 + e.fase))));
+        d.cipo.forEach(e => { const bal = quieto ? 0 : Math.sin(t * .9 + e.fase) * 2; let x = e.x;
+          for (let k = 0; k < e.al; k++) { x = e.x + Math.round(bal * (k / e.al) * (k / e.al)); R(x, k, 1, 1, k % 4 === 3 ? "#4c8f3c" : "#2f6a2a"); if (k % 4 === 1 && k < e.al - 2) { const s = (k >> 2) % 2 ? 1 : -1; R(x + s, k, 1, 1, "#5fa644"); R(x + 2 * s, k + 1, 1, 1, "#3f7a34"); } }
+          halo(x, e.al, 5, e.cor, .35 * (quieto ? .7 : .5 + .5 * Math.sin(t * 2 + e.fase * 2))); R(x - 1, e.al - 1, 2, 2, e.cor); R(x - 1, e.al - 1, 1, 1, "#ffffff"); }); }
+      if (z === "forja") {   // o calor sobe do chão, as juntas dos tijolos pulsam de baixo para cima, as pontas do teto ficam em brasa
+        const pul = quieto ? .8 : .75 + .25 * Math.sin(t * 2.2), topo = Math.max(0, ZN.chao - Math.round(h * .12)), gr = g.createLinearGradient(0, topo, 0, h); gr.addColorStop(0, "rgba(255,90,30,0)"); gr.addColorStop(.45, `rgba(255,100,30,${.16 * pul})`); gr.addColorStop(1, `rgba(255,140,40,${.5 * pul})`); g.fillStyle = gr; g.fillRect(0, topo, w, h - topo);
+        d.junta.forEach(e => { const b = quieto ? .7 : .5 + .5 * Math.sin(t * 1.7 + e.y * .16 + e.lado), x0 = e.lado ? w - e.lg : 0; g.globalAlpha = .25 * b * e.m; R(x0, e.y - 1, e.lg, 3, "#ff5a36"); g.globalAlpha = (.3 + .7 * b) * (.45 + .55 * e.m); R(x0, e.y, e.lg, 1, b > .8 ? "#ffd257" : "#ff7a2a"); R(e.lado ? w - 1 - e.vx : e.vx, e.y - 4, 1, 4, "#e2521c"); g.globalAlpha = 1; });
+        d.pontas.forEach(e => { const b = quieto ? .7 : .5 + .5 * Math.sin(t * 2.6 + e.fase); halo(e.x, e.y, 4, "#ff7a2a", .45 * b); R(e.x, e.y, 1, 1, b > .6 ? "#ffd257" : "#ff7a2a"); R(e.x, e.y - 1, 1, 1, "#e2521c"); }); }
+      if (z === "abismo") {
+        d.olhos.forEach(e => { const f = quieto ? 2 : (t * .4 + e.fase) % 7, fechado = f < 1 || (f > 3.9 && f < 4.05), olha = quieto ? 1 : 1 + (Math.sin(t * .6 + e.fase) > 0 ? 1 : 0); halo(e.x + 5, e.y + 1, 9, "#ffd257", fechado ? .05 : .22);
+          [0, 6].forEach(dx => { if (fechado) { R(e.x + dx, e.y + 1, 4, 1, "#6b4a12"); return; } R(e.x + dx + 1, e.y, 2, 1, "#ffe066"); R(e.x + dx, e.y + 1, 4, 1, "#fff0a0"); R(e.x + dx + 1, e.y + 2, 2, 1, "#ffe066"); R(e.x + dx + olha, e.y, 1, 3, "#1a0626"); }); });
+        if (!quieto) for (let i = 0; i < 5; i++) { const y = Math.floor(zSorte(i, Math.floor(t * 1.3 + i * .41)) * h), lado = i % 2, k = Math.floor(zSorte(i, y) * ZN.sw * .8); if (Math.sin(t * 9 + i * 1.7) > .55) R(lado ? w - 1 - k : k, y, 1, 1, "#c9a6ff"); } }
+      for (const p of ZN.pingos) {   // goteira (calabouço) e pingo de metal derretido (forja): junta, cai e espirra
+        if (p.resp > 0) { p.resp -= dt; const k = 1 - Math.max(0, p.resp) / .3, sobe = Math.round(4 * k * (1 - k) * 3); g.globalAlpha = Math.max(0, 1 - k); R(p.x - 1 - Math.round(k * 2), p.ry - sobe, 1, 1, p.c); R(p.x + 1 + Math.round(k * 2), p.ry - sobe, 1, 1, p.c); R(p.x, p.ry - sobe - 1, 1, 1, p.c2); g.globalAlpha = 1; }
+        if (p.espera > 0) { p.espera -= dt; if (p.espera < .9) R(p.x, p.y0, 1, p.espera < .4 ? 2 : 1, p.c); continue; }
+        p.vy += p.g * dt; p.y += p.vy * dt;
+        if (p.y >= ZN.chao || naPorta(p.x, p.y + 1)) { p.resp = .3; p.ry = Math.min(ZN.chao, Math.round(p.y)) - 1; p.y = p.y0; p.vy = 0; p.espera = p.pausa * (.6 + zSorte(Math.floor(t * 7), p.x) * .9); continue; }
+        R(p.x, p.y - 2, 1, 2, p.c2); R(p.x, p.y, 1, 2, p.c); }
+      for (const p of ZN.parts) { p.t += dt;
+        if (p.vaga) { const x = p.cx + Math.sin(p.t * .5) * p.ax + Math.sin(p.t * 1.3) * 2, y = p.cy + Math.cos(p.t * .37) * p.ay, b = Math.max(0, Math.sin(p.t * 2.4)); if (b > .05) { halo(Math.round(x), Math.round(y), 4, p.c, .4 * b); g.globalAlpha = b; R(x, y, 1, 1, p.c); g.globalAlpha = 1; } continue; }
+        if (p.morcego) { if (p.espera > 0) { p.espera -= dt; continue; } p.x += p.vx * dt; const y = p.y + Math.sin(p.t * 3) * 3, asa = Math.sin(p.t * 16) > 0;
+          if (p.x < -8 || p.x > w + 8) { p.espera = 6 + zSorte(Math.floor(t), 91) * 10; p.vx = -p.vx; p.x = p.vx > 0 ? -6 : w + 6; p.y = h * (.1 + zSorte(Math.floor(t), 93) * .3); continue; }
+          R(p.x, y, 2, 1, p.c); R(p.x - 2, y + (asa ? -1 : 0), 2, 1, p.c); R(p.x + 2, y + (asa ? -1 : 0), 2, 1, p.c); R(p.x - 3, y + (asa ? -2 : 1), 1, 1, p.c); R(p.x + 4, y + (asa ? -2 : 1), 1, 1, p.c); continue; }
+        p.x += (p.vx + Math.sin(p.t * 1.3) * 2) * dt; p.y += p.vy * dt; if (p.y > h + 2) { p.y = -2; p.x = zSorte(Math.floor(t * 10), p.t | 0) * w; } if (p.y < -2) { p.y = h + 2; p.x = zSorte(Math.floor(t * 10), p.t | 0) * w; } if (p.x < -2) p.x = w + 1; if (p.x > w + 2) p.x = -1;
+        g.globalAlpha = z === "forja" ? .55 + .45 * Math.sin(p.t * 9) * Math.sin(p.t * 9) : z === "abismo" ? .35 + .5 * Math.abs(Math.sin(p.t * 1.1)) : .8; R(p.x, p.y, p.s, p.s, p.c); g.globalAlpha = 1; }
+      g.restore();
+    } catch (e) { ZN.ok = false; console.error("[modos-mais] zonas da masmorra", e); try { ZN.cor.remove(); ZN.fx.remove(); ZN.nomeEl.remove(); } catch (e2) {} return; }
+    ZN.raf = requestAnimationFrame(zonaQuadro);
+  }
+  function zonaEntra(andar, o) { if (!ZN.ok || !zonaTelas()) return; if (o && "vidas" in o) ZN.nVidas = o.inf ? 0 : Math.max(o.vidasMax || 0, o.vidas || 0); const z = ZN.forcada || zonaDoAndar(andar), mudou = !ZN.z || ZN.z.id !== z.id; ZN.andar = andar; ZN.z = z;
+    if (mudou && (andar > 1 || ZN.forcada)) { const n = ZN.nomeEl, cor = z.cor ? z.cor.replace(/[\d.]+\)$/, "1)") : "#f2a93b"; n.style.setProperty("--zc", cor); n.innerHTML = `<b>${z.icone} ${z.nome[pt() ? 0 : 1]}</b><small>${pt() ? "andar" : "floor"} ${andar}</small>`; n.classList.remove("on"); void n.offsetWidth; n.classList.add("on"); }
+    if (ZN.tmo) { clearTimeout(ZN.tmo); ZN.tmo = 0; ZN.raf = 0; }
+    if (!ZN.raf) { ZN.ult = ZN.visto = performance.now(); ZN.raf = requestAnimationFrame(zonaQuadro); } }
+  function zonaLiga() { if (!window.MASM_CENA || typeof MASM_CENA.andar !== "function" || typeof MASM_CENA.layout !== "function" || typeof MASM_CENA.tipo !== "function") return;
+    try { if (localStorage.getItem("tpSemZonas") === "1") return; } catch (e) {}   // chave para desligar num aparelho: localStorage.tpSemZonas = "1"
+    const a0 = MASM_CENA.andar; MASM_CENA.andar = function (o) { const x = a0.apply(this, arguments); try { zonaEntra((o && o.andar) || 1, o); } catch (e) { console.error("[modos-mais] zona", e); } return x; };
+    if (typeof MASM_CENA.novaPartida === "function") { const n0 = MASM_CENA.novaPartida; MASM_CENA.novaPartida = function () { ZN.z = null; ZN.andar = 0; return n0.apply(this, arguments); }; }
+    window.TP_ZONA = { zona: () => ZN.z && ZN.z.id, andar: () => ZN.andar, quadros: () => ZN.quadros, ativa: () => !!ZN.ativa, ok: () => ZN.ok, rodando: () => !!ZN.raf, vidas: () => ZN.vidas && { ...ZN.vidas }, partes: () => ZN.parts.length, pingos: () => ZN.pingos.length, deAndar: a => zonaDoAndar(a).id, portas: () => ZN.portas.map(r => ({ ...r })), K: () => ZN.K,
+      leve: v => { if (v != null) { ZN.leve = !!v; ZN.lento = 0; } return ZN.leve; }, comPortas: () => !!ZN.comPortas, soltas: () => ZN.nSoltas || 0, forca: id => { ZN.forcada = ZONAS.find(z => z.id === id) || null; if (ZN.andar) zonaEntra(ZN.andar); }, n: ZONAS.length };
+  }
+
   function liga() {
     if (typeof window.oTela !== "function" || typeof window.oLimpaCena !== "function") return;   // versão do jogo sem os modos online
     try { estilo(); } catch (e) { console.error("[modos-mais] estilo", e); return; }
     try { lobbyLiga(); } catch (e) { console.error("[modos-mais] lobby", e); }
     try { chipsLiga(); } catch (e) { console.error("[modos-mais] respostas usadas", e); }
     try { podioLiga(); } catch (e) { console.error("[modos-mais] pódio", e); }
+    try { firmeLiga(); } catch (e) { console.error("[modos-mais] sala firme", e); }
+    try { zonaLiga(); } catch (e) { console.error("[modos-mais] zonas da masmorra", e); }
     const fechaTut = () => { try { const t = el("v6tut"), p = el("v6tutPula"); if (t && p && !t.classList.contains("hide")) p.click(); const h = el("howP"); if (h && !h.classList.contains("hide")) h.classList.add("hide"); } catch (e) {} };
     embrulha("oTela", o => function (r) { const x = o.apply(this, arguments); try { najaDepois(r); } catch (e) { console.error("[modos-mais] naja", e); } return x; });
     embrulha("oEntraNaToca", o => function () { fechaTut(); const x = o.apply(this, arguments); try { eraMinha = false; dica("naja", 9); tocaLiga(); } catch (e) {} return x; });
