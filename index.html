@@ -3195,9 +3195,24 @@ var V6 = (() => {
     GRUPOS.forEach(([k, lista]) => (mais[k] || []).forEach(it => lista.push(it))); }
   const padrao = k => GRUPOS.find(g => g[0] === k)[1][0][0];
   const emUso = (k, uso = S.uso) => { const id = uso[k], g = GRUPOS.find(x => x[0] === k)[1]; return g.some(x => x[0] === id) && (tem(id) || id === padrao(k) || uso !== S.uso) ? id : padrao(k); };
-  const TUDO_LIBERADO = true;   // 07/12 (pedido dele): todas as skins liberadas pra todo mundo; as moedas continuam sendo ganhas e mostradas
+  const TUDO_LIBERADO = false;  // 09/12 (pedido dele): skins TRANCADAS de novo + presente único de 2.000 moedas (v2000). Quem estava usando uma skin fica com ela de graça. (07/12 era true.)
   const tem = id => TUDO_LIBERADO || !!S.itens[id] || GRUPOS.some(g => g[1][0][0] === id);
   const nomeItem = id => L10("v6Itens")[id] || id;
+
+  /* 09/12: CARTEIRA. moedas = ganhou − preço dos itens comprados (os de graça, em S.gratis, não contam).
+     Por quê: a nuvem junta números pelo MAIOR, então "moedas" sozinho devolvia a moeda gasta ao juntar 2 celulares.
+     Agora ganhou (só cresce) e os itens (soma dos dois celulares) se juntam certo, e o saldo é recalculado. */
+  if (!S.gratis || typeof S.gratis !== "object") S.gratis = {};
+  const precoDe = id => { for (const g of GRUPOS) { const it = g[1].find(x => x[0] === id); if (it) return it[1]; } return 0; };
+  const gasto = () => Object.keys(S.itens).reduce((n, id) => n + (S.itens[id] && !S.gratis[id] ? precoDe(id) : 0), 0);
+  const acerta = () => { S.moedas = Math.max(0, Math.round(S.ganhou - gasto())); };
+  if (typeof S.ganhou !== "number") S.ganhou = (+S.moedas || 0) + gasto();           // quem já tinha: o saldo de hoje continua igual
+  if (!S.v2000) {
+    GRUPOS.forEach(([k, lista]) => { const id = S.uso[k], it = lista.find(x => x[0] === id);
+      if (it && it[1] > 0 && !S.itens[id]) { S.itens[id] = 1; S.gratis[id] = 1; } });   // vestido hoje = fica com ele de graça
+    S.ganhou += 2000; S.v2000 = Date.now();                                          // o presente (1 vez; a nuvem guarda que já ganhou)
+  }
+  acerta(); salva();
 
   /* ---------- v8: BICHOS EM RESOLUÇÃO DOBRADA (52 x 50 pixels finos), cada um com silhueta própria ----------
      Cada bicho é desenhado com formas (elipses, retângulos de canto redondo, curvas) em 3 tons: base, luz (de cima e da esquerda) e sombra.
@@ -3602,7 +3617,7 @@ var V6 = (() => {
     const c = $("v6moedas"); if (c) { c.textContent = "🪙 " + fmtL(S.moedas); if (pulo && !calmo()) { c.classList.remove("bump"); void c.offsetWidth; c.classList.add("bump"); } }
     ["v6lojaM","v6conqM"].forEach(id => { const e = $(id); if (e) e.textContent = "🪙 " + fmtL(S.moedas); });
   }
-  function ganha(n){ n = Math.max(0, Math.round(n)); if (!n) return 0; S.moedas += n; salva(); moedasUI(true); return n; }
+  function ganha(n){ n = Math.max(0, Math.round(n)); if (!n) return 0; S.ganhou += n; acerta(); salva(); moedasUI(true); return n; }
   function toast(txt){ const t = document.createElement("div"); t.className = "v6toast"; t.textContent = txt; $("v6toasts").appendChild(t); setTimeout(() => t.remove(), 3500); }
 
   /* ---------- conquistas ---------- */
@@ -3613,8 +3628,8 @@ var V6 = (() => {
     const vale = { c1:true, m1:fundo >= 1000, m3:fundo >= 3000, m5:fundo >= 5000, m7:fundo >= 7500, t4:tiers.includes(4) || (EST.tiers[4] || 0) > 0, t5:tiers.includes(5) || (EST.tiers[5] || 0) > 0,
       s3:seq >= 3, s7:seq >= 7, g50:g >= 50, g200:g >= 200, b5:S.baus >= 5, l7:S.camadas >= LAYERS.findIndex(L => L.name === "CORE") };
     const novas = [];
-    CONQ.forEach(([id, , premio]) => { if (vale[id] && !S.conq[id]) { S.conq[id] = hoje; S.moedas += premio; novas.push([id, premio]); } });
-    if (novas.length) { salva(); moedasUI(true); }
+    CONQ.forEach(([id, , premio]) => { if (vale[id] && !S.conq[id]) { S.conq[id] = hoje; S.ganhou += premio; novas.push([id, premio]); } });
+    if (novas.length) { acerta(); salva(); moedasUI(true); }
     return novas;
   }
   function abreConq(){
@@ -3651,7 +3666,7 @@ var V6 = (() => {
     const [grupo, lista] = GRUPOS[aba], it = lista.find(x => x[0] === id); if (!it) return;
     if (!tem(id)) {
       if (S.moedas < it[1]) { $("v6lojaMsg").textContent = tr("v6Poor", { n:it[1] - S.moedas }); SOM.erro(); return; }
-      S.moedas -= it[1]; S.itens[id] = 1; $("v6lojaMsg").textContent = tr("v6Bought", { x:nomeItem(id) }); SOM.pousa(3);
+      S.itens[id] = 1; acerta(); $("v6lojaMsg").textContent = tr("v6Bought", { x:nomeItem(id) }); SOM.pousa(3);
     } else { $("v6lojaMsg").textContent = ""; SOM.clique(); }
     S.uso[grupo] = id; salva(); veste(); pintaNaja(); abreLoja();
   }
@@ -5152,6 +5167,48 @@ var V10C = (function () {
   $("v7cNao").onclick = fecha;
   box.addEventListener("click", e => { if (e.target === box) fecha(); });   // clicar fora = não
   addEventListener("keydown", e => { if (e.key === "Escape" && !box.classList.contains("hide")) fecha(); });
+})();
+</script>
+<script>
+/* 09/12 (pedido do Christopher): aviso do PRESENTE de 2.000 moedas, 1 vez por celular, pra quem já jogava.
+   Quem está abrindo o jogo pela primeira vez não vê (já começa com as moedas e vê o "como jogar"). */
+(function(){
+  const K = "digPresente2000";                       // fora da nuvem de propósito: é só "este celular já viu o aviso"
+  let visto = false; try { visto = localStorage.getItem(K) === "1"; } catch (e) {}
+  const marca = () => { try { localStorage.setItem(K, "1"); } catch (e) {} };
+  if (visto) return;
+  if (!ler("digViuComo", 0) && !EST.jogos) { marca(); return; }
+  const pt = () => CFG.lang !== "en";
+  const css = document.createElement("style");
+  css.textContent = `
+  #v9pres { position:fixed; inset:0; z-index:61; display:grid; place-items:center; background:rgba(8,5,4,.72); padding:16px; }
+  #v9pres.hide { display:none; }
+  #v9pres .box { background:#2a1d14; border:3px solid var(--gold, #ffb347); border-radius:10px; padding:18px 20px; max-width:360px; width:100%; text-align:center; box-shadow:0 8px 0 #000; animation:v7pop .18s ease-out; }
+  #v9pres h3 { margin:0 0 6px; font-family:var(--display); color:var(--gold, #ffb347); letter-spacing:2px; font-size:18px; }
+  #v9pres .big { font-family:var(--display); color:#ffd257; font-size:26px; margin:8px 0; }
+  #v9pres p { margin:6px 0 14px; font-family:var(--ui); color:#f3e9dc; font-size:15px; line-height:1.4; }
+  #v9pres .row { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; }`;
+  document.head.appendChild(css);
+  const box = document.createElement("div"); box.id = "v9pres"; box.className = "hide"; box.setAttribute("role", "dialog"); box.setAttribute("aria-modal", "true");
+  box.innerHTML = `<div class="box"><h3 id="v9pT"></h3><div class="big">🪙 +2.000</div><p id="v9pP"></p><div class="row"><button type="button" class="btn lava" id="v9pSim"></button><button type="button" class="btn ghost" id="v9pNao"></button></div></div>`;
+  document.body.appendChild(box);
+  const fecha = () => { box.classList.add("hide"); marca(); };
+  function abre(){
+    $("v9pT").textContent = pt() ? "🎁 PRESENTE!" : "🎁 A GIFT!";
+    $("v9pP").innerHTML = pt() ? "As skins voltaram pra loja: agora cada um escolhe as suas.<br>O que você já estava usando continua seu."
+                               : "Skins are back in the shop: now everyone picks their own.<br>What you were wearing stays yours.";
+    $("v9pSim").textContent = pt() ? "ESCOLHER SKINS" : "PICK SKINS"; $("v9pNao").textContent = pt() ? "DEPOIS" : "LATER";
+    box.classList.remove("hide"); $("v9pSim").focus();
+  }
+  $("v9pSim").onclick = () => { fecha(); try { V6.abreLoja(0); } catch (e) {} };
+  $("v9pNao").onclick = fecha;
+  box.addEventListener("click", e => { if (e.target === box) fecha(); });
+  addEventListener("keydown", e => { if (e.key === "Escape" && !box.classList.contains("hide")) fecha(); });
+  // espera a tela de título calma: sem partida rolando e sem painel aberto
+  const naTitulo = () => { const ti = document.getElementById("title"); return !!ti && !ti.classList.contains("hide"); };
+  const livre = () => naTitulo() && !document.querySelector("#cfg:not(.hide),#stats:not(.hide),#colP:not(.hide),#howP:not(.hide),#nuvemP:not(.hide),#v6loja:not(.hide),#v6tut:not(.hide),#v7conf:not(.hide)");
+  const tenta = () => livre() ? abre() : setTimeout(tenta, 1500);
+  setTimeout(tenta, 2500);
 })();
 </script>
 <script>
