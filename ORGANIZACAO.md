@@ -12,6 +12,14 @@ O `index.html` agora tem só o HTML das telas. O CSS e o código que ficavam den
   dentro do tópico certo (a primeira resposta é a que aparece quando a pessoa erra; número tem que ser exato).
 - `js/`: o código que estava dentro do `index.html`, um arquivo por assunto.
 - Na raiz continuam os arquivos que já eram separados: perguntas (`dados*.js`, `perguntas-masmorra.js`), bichos, cenas e Masmorra.
+- `dados-varredura.js` (14/12): respostas a mais e raridades corrigidas nas perguntas escritas à mão. É só texto fácil de editar
+  (`+c Resposta|outro jeito` acrescenta; `>c Resposta` muda a raridade). Explicação no começo do arquivo.
+
+## Como o jogo confere a resposta (14/12)
+Fica em `js/perguntas.js` (função `acha`). Não liga pra maiúscula, acento, hífen, espaço, artigo e plural ("g shock" = "G-Shock").
+Erro de digitação depende só do tamanho da resposta: até 4 letras tem que estar certo · 5 a 8: 1 erro · 9 a 13: 2 · 14+: 3
+(nome difícil, com `~`, ganha 1 a mais). Trocar duas letras de lugar conta 1; escrever como se fala ("abacachi", "melansia") conta meio.
+Não "corrige" uma palavra que já existe em outra ("cadeia" não vira "cadeira").
 
 ## Os arquivos de `js/` (na ordem em que carregam)
 | Arquivo | O que tem |

@@ -105,9 +105,9 @@ const FAMILIAR = {"faixas":[6000,13000,21000,30000,38000],"masm":["mf_","mm_sava
       const temQ = new Set(PADROES.map(p => p.q)), temId = new Set(PADROES.map(p => p.id)), U = x => x.toUpperCase(), cod = k => [...k].map(c => c.charCodeAt(0) < 128 ? c : "0" + c.charCodeAt(0).toString(16).padStart(2, "0")).join(""), LK = k => { const i = k.indexOf("."); return [+k.slice(0, i), k.slice(i + 1)]; };
       const CLS = { a:"[aáàâã]", e:"[eéê]", i:"[ií]", o:"[oóôõ]", u:"[uú]", c:"[cç]" };   // a 1ª letra pode vir com acento na palavra
       const F = {
-        ini3: k => ["pt_ini3_" + k, "Cite uma palavra que começa com " + U(k), "rn", "^" + k + ".{2,}"],
-        ini4: k => ["pt_ini4_" + k, "Cite uma palavra que começa com " + U(k), "rn", "^" + k + ".{2,}"],
-        fim2: k => ["pt_fim_" + cod(k), "Cite uma palavra que termina em -" + k, "re", ".{2,}" + k + "$"], fim3: k => F.fim2(k), fim4: k => F.fim2(k),
+        ini3: k => ["pt_ini3_" + k, "Cite uma palavra que começa com " + U(k), "rn", "^" + k + ".+"],   // 14/12: era ".{2,}" (2 letras a mais, no mínimo): "mesa" não valia em "começa com MES"
+        ini4: k => ["pt_ini4_" + k, "Cite uma palavra que começa com " + U(k), "rn", "^" + k + ".+"],
+        fim2: k => ["pt_fim_" + cod(k), "Cite uma palavra que termina em -" + k, "re", ".+" + k + "$"], fim3: k => F.fim2(k), fim4: k => F.fim2(k),   // 14/12: era ".{2,}": "vivo" não valia em "termina em -ivo"
         xy: k => ["pt_xy_" + k, "Cite uma palavra que começa com " + U(k[0]) + " e termina com " + U(k[1]), "rn", "^" + k[0] + ".*" + k[1] + "$"],
         nl: k => { const [L, a] = LK(k); return ["pt_" + L + "l_" + a, "Cite uma palavra de " + L + " letras que começa com " + U(a), "rn", "^" + a + ".{" + (L - 1) + "}$"]; },
         nlf: k => { const [L, a] = LK(k); return ["pt_" + L + "l_fim_" + a, "Cite uma palavra de " + L + " letras que termina com " + U(a), "rn", "^.{" + (L - 1) + "}" + a + "$"]; },
