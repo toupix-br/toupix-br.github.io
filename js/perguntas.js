@@ -266,32 +266,64 @@ const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 function layerIdx(gd, wx){ const d = gd + (vnoise(wx / (PX*40)) - .5) * WOB; for (let i = LAYERS.length - 1; i > 0; i--) if (d >= LAYERS[i].from) return i; return 0; }
 const layerAt = gd => layerIdx(gd, W/2);
 const wyOf = gd => (gd + SURF) * MPX;   // profundidade do jogo (m) -> y no mundo (px)
-function normKey(s){ return s.toLowerCase().replace(/\+\+/g, "pp").replace(/#/g, "sharp").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/\(.*?\)/g, "").replace(/[^a-z0-9]/g, ""); }
-function dist(a, b){ const m = [...Array(b.length + 1).keys()]; for (let i = 1; i <= a.length; i++) { let prev = m[0]; m[0] = i;
-  for (let j = 1; j <= b.length; j++) { const t = m[j]; m[j] = Math.min(m[j] + 1, m[j-1] + 1, prev + (a[i-1] === b[j-1] ? 0 : 1)); prev = t; } } return m[b.length]; }
-// erro de digitação aceito (24/11, pedido do Christopher: nome difícil de lembrar ganha colher de chá, nome fácil é rígido)
-// LENDÁRIA/ULTRA ou nome difícil (~): até 1 erro a cada 3 letras (no máximo 3) · ÉPICA/MÍTICA: 1 erro a partir de 5 letras, 2 a partir de 10
-// COMUM/RARA: 1 erro com 7+ letras, 2 com 12+; nome curto tem que estar certo
-const tolera = (n, dificil, tier = 0) => dificil || tier >= 4 ? Math.min(3, Math.max(1, Math.floor(n / 3))) : tier >= 2 ? (n >= 10 ? 2 : n >= 5 ? 1 : 0) : n >= 12 ? 2 : n >= 7 ? 1 : 0;
-const ARTIGO = /^(o|a|os|as|um|uma|the|an)\s+/;
-// formas aceitas do que foi digitado: sem artigo ("o tatu") e no singular ("minhocas", "leões", "animais")
+function normKey(s){ return String(s).toLowerCase().replace(/\+\+/g, "pp").replace(/#/g, "sharp").replace(/ø/g, "o").replace(/æ/g, "ae").replace(/œ/g, "oe").replace(/ß/g, "ss").replace(/ł/g, "l").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\(.*?\)/g, "").replace(/[^a-z0-9]/g, ""); }
+// distância entre duas palavras (letra errada, a mais ou a menos = 1; 14/12: trocar duas letras vizinhas de lugar também conta 1, "cmaa" = "cama")
+function dist(a, b, teto = 99){ if (a === b) return 0; if (Math.abs(a.length - b.length) > teto) return teto + 1;
+  let p2 = null, p = [...Array(b.length + 1).keys()];
+  for (let i = 1; i <= a.length; i++) { const c = [i]; let menor = i;
+    for (let j = 1; j <= b.length; j++) { let v = Math.min(p[j] + 1, c[j-1] + 1, p[j-1] + (a[i-1] === b[j-1] ? 0 : 1));
+      if (p2 && i > 1 && j > 1 && a[i-1] === b[j-2] && a[i-2] === b[j-1]) v = Math.min(v, p2[j-2] + 1);
+      c[j] = v; if (v < menor) menor = v; }
+    if (menor > teto) return teto + 1; p2 = p; p = c; }
+  return p[b.length]; }
+/* erro de digitação aceito. 14/12 (pedido do quito: "o corretor está meio confuso"): agora a regra é UMA SÓ e depende só do tamanho
+   da resposta (antes mudava com a raridade, e a mesma letra errada valia numa resposta e não na outra):
+     até 4 letras: tem que estar certo · 5 a 8 letras: 1 erro · 9 a 13: 2 erros · 14 ou mais: 3 erros
+     nome difícil (~ na lista): 1 erro a mais (a partir de 4 letras)
+   E não "corrige" uma palavra que já existe: "meia" não vira "mesa", "cadeia" não vira "cadeira" (ver acha). */
+const tolera = (n, dificil) => { const t = n <= 4 ? 0 : n <= 8 ? 1 : n <= 13 ? 2 : 3; return dificil && n >= 4 ? Math.min(3, t + 1) : t; };
+const ARTIGO = /^(o|a|os|as|um|uma|uns|umas|the|an)\s+/;
+// formas aceitas do que foi digitado: sem artigo ("o tatu") e no singular ("minhocas", "leões", "animais", "pães")
 function variantes(input){
-  const base = String(input).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").trim(), out = [];
+  const base = String(input).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[‐-―−_]/g, "-").replace(/\s+/g, " ").trim(), out = [];
   const add = k => { if (k && !out.includes(k)) out.push(k); };
-  add(normKey(base)); add(normKey(base.replace(ARTIGO, "")));
+  add(normKey(base.replace(ARTIGO, ""))); add(normKey(base));
   [...out].forEach(k => { if (k.length < 4) return;
     if (/(oes|aes)$/.test(k)) add(k.slice(0, -3) + "ao"); if (k.endsWith("ns")) add(k.slice(0, -2) + "m"); if (k.endsWith("is")) add(k.slice(0, -2) + "l");
+    if (k.endsWith("eis")) add(k.slice(0, -3) + "el"); if (k.endsWith("res") || k.endsWith("zes") || k.endsWith("ses")) add(k.slice(0, -2));
     if (k.endsWith("es")) add(k.slice(0, -2)); if (k.endsWith("s")) add(k.slice(0, -1)); });
   return out;
 }
-// maiúscula e acento não importam; se o erro de digitação deixar dúvida entre duas respostas, não vale
+// 14/12: "som" da palavra, pra aceitar erro de ortografia de quem escreve como fala: "abacachi" = "abacaxi", "melansia" = "melancia", "jiboia" = "giboia"
+const FON = new Map();
+function fonet(k){ let r = FON.get(k); if (r !== undefined) return r;
+  r = k.replace(/ph/g, "f").replace(/th/g, "t").replace(/sh|ch/g, "x").replace(/lh/g, "li").replace(/nh/g, "ni").replace(/(sc|xc|ss|c)(?=[ei])/g, "s").replace(/qu(?=[ei])/g, "k").replace(/gu(?=[ei])/g, "g")
+    .replace(/g(?=[ei])/g, "j").replace(/qu/g, "ku").replace(/c/g, "k").replace(/z/g, "s").replace(/y/g, "i").replace(/w/g, "v").replace(/h/g, "").replace(/l(?=[^aeiou]|$)/g, "u").replace(/(.)\1+/g, "$1");
+  if (FON.size < 20000) FON.set(k, r); return r; }
+// palavra que existe de verdade (lista de palavras do jogo), pra não "corrigir" uma palavra certa em outra
+// (PALSET = todas; PALCOM = as 20 mil mais usadas: quem digita uma dessas quis dizer ela mesma, não é erro de digitação)
+let PALSET = null, PALCOM = null;
+function carregaPal(){ PALSET = new Set(); PALCOM = new Set(); try { palavras("pt").forEach((w, i) => { const k = normKey(w); PALSET.add(k); if (i < 20000) PALCOM.add(k); }); } catch (e) {} }
+const palavraReal = k => { if (!PALSET) carregaPal(); return PALSET.has(k); };
+const palavraComum = k => { if (!PALCOM) carregaPal(); return PALCOM.has(k); };
+/* maiúscula, acento, hífen, espaço e pontuação não importam ("g shock" = "G-Shock" = "gshock"); artigo e plural também não.
+   Erro de digitação: ver tolera. Escrever "do jeito que se fala" (x/ch, s/ç/ss/z, g/j, sem h) conta como meio erro. Não vale se:
+   - ficar em dúvida entre duas respostas diferentes (mesma distância);
+   - o que foi digitado for uma palavra que existe e a resposta for outra palavra que existe ("cadeia" ≠ "cadeira", "porto" ≠ "porta");
+   - o que foi digitado for uma palavra comum do português ("salmo" não vira "salmão", "madre" não vira "Madri"). */
 function acha(input, Q){
   const vs = variantes(input); if (!vs.length) return null;
   for (const v of vs) { const r = Q.lista.find(a => a.chaves.includes(v)); if (r) return r; }
-  const g = vs[0]; if (g.length < 4 || Q.exata) return null;
+  if (Q.exata) return null;
+  const gs = vs.slice(0, 2).filter(g => g.length >= 5), cru = String(input).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(ARTIGO, "").trim();
+  if (!gs.length) return null;
+  const real = gs.some(palavraReal) && !/\s/.test(cru), comum = real && gs.some(palavraComum);
   let best = null, bd = 99, duvida = false;
-  for (const a of Q.lista) for (const k of a.chaves) { const t = tolera(k.length, a.dificil, a.tier); if (!t || Math.abs(k.length - g.length) > t) continue;
-    const d = dist(g, k); if (d > t) continue;
+  const fs = gs.map(fonet);
+  for (const [gi, g] of gs.entries()) for (const a of Q.lista) for (const k of a.chaves) { const t = tolera(k.length, a.dificil); if (!t) continue;
+    const d = fonet(k) === fs[gi] ? .5 : Math.abs(k.length - g.length) > t ? 99 : dist(g, k, t); if (d > t) continue;   // mesmo som = meio erro
+    if (comum && d >= 1) continue;   // palavra comum que existe ("salmo", "madre", "catar"): só vale se for o mesmo som da resposta
+    if (real && k !== g && palavraReal(k)) continue;   // as duas são palavras que existem: é outra coisa, não erro de digitação
     if (d < bd) { bd = d; best = a; duvida = false; } else if (d === bd && best !== a) duvida = true; }
   return best && !duvida ? best : null;
 }
