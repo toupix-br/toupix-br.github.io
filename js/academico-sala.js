@@ -344,6 +344,7 @@
     najaQuadro(c, T, calmo);
     // carteiras e alunos, de trás pra frente; os bichos são desenhados na tela grande (mais nítidos), então cada fileira desenha o pequeno antes
     g.drawImage(fxC, 0, 0, lw * U, lh * U);
+    najaNaTela();
     const fileiras = [...new Set(alunos.map(a => a.z))].sort((p, q) => q - p);
     fileiras.forEach(z => { const linhaA = alunos.filter(a => a.z === z);
       cam.clearRect(0, 0, lw, lh); linhaA.forEach(a => { carteira(cam, a); cadeira(cam, a, "assento"); }); g.drawImage(camC, 0, 0, lw * U, lh * U);
@@ -371,7 +372,12 @@
     const aponta = naja.aponta > T, img = najaImg(naja.humor, pisca, lingua, bal, aponta);
     const esc = L.najaS / 72, w = Math.round(img.width * esc), h = Math.round(img.height * esc), pulo = naja.humor === "feliz" && !calmo ? Math.round(Math.abs(Math.sin(T * 9)) * 2) : 0;
     c.fillStyle = "rgba(60,50,40,.18)"; c.fillRect(Math.round(L.najaX - w * .36), Math.round(L.najaY - 1), Math.round(w * .7), 2);
-    c.drawImage(img, Math.round(L.najaX - w * .5), Math.round(L.najaY - h - pulo), w, h);
+    // a naja vai na tela grande, ampliada por um número inteiro (diminuir o desenho no canvas pequeno deixava ela borrada)
+    najaGrande = { img, pulo };
+  }
+  function najaNaTela() {
+    if (!najaGrande) return; const { img, pulo } = najaGrande, k = Math.max(1, Math.round(L.najaS * U / 72)), w = img.width * k, h = img.height * k;
+    g.imageSmoothingEnabled = false; g.drawImage(img, Math.round(L.najaX * U - w / 2), Math.round((L.najaY - pulo) * U - h), w, h);
   }
 
   /* ---------- reações ---------- */
@@ -388,7 +394,7 @@
   }
 
   /* ---------- montar / ligar ---------- */
-  let fxC = null, fx = null, camC = null, cam = null;   // fxC/fx: a sala em "pixel grande"; camC/cam: uma fileira de carteiras
+  let najaGrande = null, fxC = null, fx = null, camC = null, cam = null;   // fxC/fx: a sala em "pixel grande"; camC/cam: uma fileira de carteiras
   function redimensiona() {
     if (!cv) return; mede(); cv.width = W; cv.height = H; fxC = document.createElement("canvas"); fxC.width = lw; fxC.height = lh; fx = fxC.getContext("2d");
     camC = document.createElement("canvas"); camC.width = lw; camC.height = lh; cam = camC.getContext("2d");
