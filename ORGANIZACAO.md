@@ -6,6 +6,10 @@ O `index.html` agora tem só o HTML das telas. O CSS e o código que ficavam den
 ## Pastas
 - `index.html`: as telas (HTML) e a lista de arquivos que o jogo carrega, em ordem.
 - `css/toupix.css`: todo o visual (cores, botões, painéis).
+- `css/academico.css`: o visual do Desafio Acadêmico.
+- `academico/`: as perguntas do Desafio Acadêmico, um arquivo por matéria (`biologia.js`, `historia.js`…).
+  Cada arquivo só é baixado quando a pessoa escolhe a matéria. Para pôr pergunta nova: `["pergunta?", "resposta|outra forma aceita"]`
+  dentro do tópico certo (a primeira resposta é a que aparece quando a pessoa erra; número tem que ser exato).
 - `js/`: o código que estava dentro do `index.html`, um arquivo por assunto.
 - Na raiz continuam os arquivos que já eram separados: perguntas (`dados*.js`, `perguntas-masmorra.js`), bichos, cenas e Masmorra.
 
@@ -30,6 +34,9 @@ O `index.html` agora tem só o HTML das telas. O CSS e o código que ficavam den
 | `loja-confirma.js` | "Comprar X por N moedas?" |
 | `presente-2000.js` | aviso do presente de 2.000 moedas |
 | `fim-da-cavada.js` | gráfico do fim da Cavada do Dia |
+| `academico-confere.js` | Desafio Acadêmico: correção das respostas (aceita erro de digitação pequeno, recusa outro termo) |
+| `academico-sala.js` | Desafio Acadêmico: a sala de aula em pixel art (Naja professora, bichos alunos) |
+| `academico.js` | Desafio Acadêmico: o modo (matérias, tópicos, 5 vidas, ranking por matéria) e o botão na tela inicial |
 | `firebase.js` | conexão com o Firebase |
 
 ## Cuidado ao mexer
@@ -37,3 +44,8 @@ O `index.html` agora tem só o HTML das telas. O CSS e o código que ficavam den
   (Dentro de um botão ou de uma função que roda depois, pode usar qualquer coisa.)
 - Se alguém tem uma cópia antiga do `index.html` (com tudo dentro), **não suba ela por cima**: pegue a versão nova do GitHub primeiro
   e faça a mudança no arquivo certo da pasta `js/`.
+
+## Ranking do Desafio Acadêmico (Firebase)
+Fica em `academico/<matéria>/<jogador>` = `{ n: nome, a: acertos, t: hora }`. As regras novas estão no `database.rules.json`
+(cada um só escreve o próprio, acertos de 1 a 200, e nunca pode baixar o recorde). Elas só valem depois de coladas
+no console do Firebase (Realtime Database → Regras → Publicar).
