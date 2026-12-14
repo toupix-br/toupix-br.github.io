@@ -28,7 +28,8 @@ const STOP = {"min":8,"min2":12,"amplas":["am_animal","am_comida","am_casa","am_
 const FAMILIAR = {"faixas":[6000,13000,21000,30000,38000],"masm":["mf_","mm_savana","mm_noturno","mm_arvore_vive","mm_prato_arroz","mm_prato_frango","mm_molho","mm_milho","mm_doce_chocolate","mm_preparo","mm_cereal","mm_castanha","mm_salada","mm_aeroporto","mm_fenomeno","mm_planta_vaso"],"geral":["co_banheiro","co_quarto","co_mochila","co_estojo","co_bolsa","co_hospital","co_praia","co_camping","co_aniversario","co_casamento","co_academia","co_escritorio","co_amarelo","co_vermelho","co_verde","co_redondo","co_bolso","co_barulho","co_pilha","co_tomada","co_brinquedos","co_calcados","co_acessorios","co_comodos","co_vendepraia","co_aviao","co_saladeaula","co_geladeira","co_farmacia","co_salao","co_maquiagem","co_limpeza","co_jardim","co_circo","co_parque","co_festajunina","co_natal","co_carnaval","es_objetos","frutas","legumes","mamiferos","aves","peixes","insetos","roupas","moveis","cozinha","ferramentas","transportes","temperos","cm_pizza","cm_pastel","cm_cafedamanha","cm_churrasco","cm_feijoada","cm_junina","cm_festainfantil","cm_boteco","salgados","sorvete","bi_zoo","am_presente","am_rua","am_viagem","am_animal","am_comida","am_casa","am_bebida","am_planta","am_vestir","am_doce","am_hobby","am_lugar"]};
 
 (function(){
-  const nk = s => String(s).toLowerCase().replace(/\+\+/g, "pp").replace(/#/g, "sharp").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/\(.*?\)/g, "").replace(/[^a-z0-9]/g, "");
+  // 14/12: nk guarda o resultado (mesma entrada = mesma saída), pra abrir mais rápido no celular.
+  const nkC = new Map(), nk = s => { s = String(s); let r = nkC.get(s); if (r === undefined) { r = s.toLowerCase().replace(/\+\+/g, "pp").replace(/#/g, "sharp").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/\(.*?\)/g, "").replace(/[^a-z0-9]/g, ""); nkC.set(s, r); } return r; };
   const T = ["c","r","e","m","l","u"], partes = s => String(s).split("|").map(p => p.replace(/^[~=]/, ""));
   const bancos = [typeof BANCO === "undefined" ? [] : BANCO, typeof BANCO2 === "undefined" ? [] : BANCO2, typeof BANCO3 === "undefined" ? [] : BANCO3, typeof BANCO_MASMORRA === "undefined" ? [] : BANCO_MASMORRA];
   const porId = new Map(); bancos.forEach(b => b.forEach(q => porId.set(q.id, q)));
@@ -123,10 +124,12 @@ const FAMILIAR = {"faixas":[6000,13000,21000,30000,38000],"masm":["mf_","mm_sava
         if (!(n >= 15) || temQ.has(x[1]) || temId.has(x[0])) return; const p = { lang:"pt", id:x[0], q:x[1], tags:["palavras"], n, novo:1, tp:tipo }; p[x[2]] = x[3]; PADROES.push(p); temQ.add(x[1]); temId.add(x[0]); padNovos++; }); });
       window.PAD2_F = F; } } catch (e) { console.error("[novas] padrões", e); }
   try { if (typeof BANCO3 !== "undefined" && typeof STOP !== "undefined") {
-      const ART = /^(o|a|os|as|um|uma|the|an)\s+/, amplas = new Set(STOP.amplas), min = Math.max(4, STOP.min | 0), min2 = Math.max(6, STOP.min2 | 0);
+      const ART = /^(o|a|os|as|um|uma|the|an)\s+/, stC = new Map();   // 14/12: a chave de cada resposta é guardada (a mesma resposta aparece em várias listas)
+      const chaveStop = s => { s = String(s); let k = stC.get(s); if (k === undefined) { k = s.replace(/^~/, "").split("|")[0].toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/\(.*?\)/g, "").trim().replace(ART, "").replace(/[^a-z0-9]/g, ""); stC.set(s, k); } return k; };
+      const amplas = new Set(STOP.amplas), min = Math.max(4, STOP.min | 0), min2 = Math.max(6, STOP.min2 | 0);
       const fontes = [].concat(typeof BANCO === "undefined" ? [] : BANCO, typeof BANCO2 === "undefined" ? [] : BANCO2, BANCO3).filter(Q => Q && Q.id && Q.q && /^Cite /.test(Q.q) && !/_l2?_[a-z]+$/.test(Q.id) && !/começa|termina|letra/i.test(Q.q));
       fontes.forEach(Q => { const base = Q.q.replace(/\s*\(.*?\)/g, "").replace(/\s+/g, " ").trim().replace(/^Cite /, "cite "), g1 = {}, g2 = {};
-        T.forEach(t => (Q[t] || []).forEach(s => { const k = String(s).replace(/^~/, "").split("|")[0].toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/\(.*?\)/g, "").trim().replace(ART, "").replace(/[^a-z0-9]/g, "");
+        T.forEach(t => (Q[t] || []).forEach(s => { const k = chaveStop(s);
           if (!/^[a-z]/.test(k)) return; const a = g1[k[0]] = g1[k[0]] || {}; (a[t] = a[t] || []).push(s);
           if (/^[a-z]{2}/.test(k) && k.length >= 3) { const b = g2[k.slice(0, 2)] = g2[k.slice(0, 2)] || {}; (b[t] = b[t] || []).push(s); } }));
         const total = T.reduce((x, t) => x + (Q[t] || []).length, 0);
