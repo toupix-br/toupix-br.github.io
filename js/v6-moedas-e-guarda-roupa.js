@@ -3,7 +3,12 @@ var V6 = (() => {
   const CH6 = "digV6";
   const S = Object.assign({ moedas:0, itens:{}, uso:{}, conq:{}, camadas:0, rec:0, soma:0, n:0, baus:0, tut:0, diaBonus:0 }, ler(CH6, {}));
   if (!S.itens || typeof S.itens !== "object") S.itens = {}; if (!S.uso || typeof S.uso !== "object") S.uso = {}; if (!S.conq || typeof S.conq !== "object") S.conq = {};
-  const salva = () => grava(CH6, S);
+  /* 14/12: SELO DAS MOEDAS. Junto com "ganhou" o jogo grava um selo (uma conta feita em cima do número).
+     Quem muda "ganhou" à mão no navegador não sabe refazer o selo: ao abrir, o jogo volta pro último valor que ele mesmo gravou
+     (cópia em digV6s). Não é cofre (o código é aberto), mas acaba com o "editar o número e pronto". */
+  const SELO = "digV6s";
+  const selo = g => { const t = "toupix·" + g + "·cava"; let h = 2166136261; for (let i = 0; i < t.length; i++) { h ^= t.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36); };
+  const salva = () => { if (typeof S.ganhou === "number") { S.sg = selo(S.ganhou); try { localStorage.setItem(SELO, JSON.stringify({ g:S.ganhou, s:S.sg })); } catch (e) {} } grava(CH6, S); };
   const calmo = () => REDUZ || !!CFG.acess;
 
   /* ---------- textos (en + pt) ---------- */
@@ -186,6 +191,10 @@ var V6 = (() => {
   const gasto = () => Object.keys(S.itens).reduce((n, id) => n + (S.itens[id] && !S.gratis[id] ? precoDe(id) : 0), 0);
   const acerta = () => { S.moedas = Math.max(0, Math.round(S.ganhou - gasto())); };
   if (typeof S.ganhou !== "number") S.ganhou = (+S.moedas || 0) + gasto();           // quem já tinha: o saldo de hoje continua igual
+  { const copia = ler(SELO, null), boa = c => !!c && typeof c.g === "number" && c.s === selo(c.g);   // 14/12: confere o selo (ver SELO, lá em cima)
+    if ((typeof S.sg === "string" || copia) && S.sg !== selo(S.ganhou)) {                // sem selo nenhum = jogo de antes do selo: aceita e passa a selar
+      console.warn("[moedas] selo não bate: volta pro último valor gravado pelo jogo");
+      S.ganhou = boa(copia) ? copia.g : gasto(); } }                                      // sem cópia boa: saldo 0 (fica com os itens)
   if (!S.v2000) {
     GRUPOS.forEach(([k, lista]) => { const id = S.uso[k], it = lista.find(x => x[0] === id);
       if (it && it[1] > 0 && !S.itens[id]) { S.itens[id] = 1; S.gratis[id] = 1; } });   // vestido hoje = fica com ele de graça

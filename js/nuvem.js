@@ -55,6 +55,7 @@
       else if (k === "digNajaVistas") { m = junta(a, b).slice(-900); }
       else if (k === "digAprend4") { m = junta(a, b); Object.keys(m).forEach(id => { if (Array.isArray(m[id])) m[id] = m[id].slice(0, 300); }); }
       else m = junta(a, b);
+      if (k === "digV6" && m && typeof m.ganhou === "number") m.sg = m.ganhou === b.ganhou ? b.sg : a.sg;   // 14/12: o selo das moedas vai junto com o "ganhou" que ficou
       out[k] = JSON.stringify(m);
     });
     return out;
