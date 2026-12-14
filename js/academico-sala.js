@@ -52,7 +52,7 @@
     L.x = (X, z) => L.cx + X * L.Fx / z;                 // x na tela
     L.alt = (h, z) => h * L.Fx / z;                      // altura h vira quantos pixels
     // a naja: na frente do quadro, do lado direito (no retrato, um pouco por cima do canto do quadro)
-    L.najaS = retrato ? cl(Math.round(L.fy - L.qy1 + 16), 40, 60) : cl(Math.round(lh * .3), 44, 80);
+    L.najaS = retrato ? cl(Math.round(L.fy - L.qy1 + 18), 42, 64) : cl(Math.round(lh * .35), 50, 92);
     L.najaX = retrato ? Math.round(lw * .80) : Math.round(lw * .815); L.najaY = L.chao(L.zParede - .35);
     L.mesaX = retrato ? Math.round(lw * .2) : Math.round(lw * .17);
   }
@@ -220,50 +220,72 @@
   function nOut(s, c) { const add = []; for (let y = 0; y < s.h; y++) for (let x = 0; x < s.w; x++)
     if (!nGet(s, x, y) && (nGet(s, x - 1, y) || nGet(s, x + 1, y) || nGet(s, x, y - 1) || nGet(s, x, y + 1))) add.push([x, y]); add.forEach(([x, y]) => nSet(s, x, y, c)); }
   function desenhaNaja(humor, pisca, lingua, balanco, aponta) {
-    const s = nSpr(48, 60), C = 22 + balanco, AV = ["#f7f5ee", "#ffffff", "#d9d4c5"];
-    // rabo (sai da rodilha pela direita e sobe segurando o apontador)
-    const rabo = aponta ? [[34, 52], [42, 50], [44, 40], [40, 30]] : [[34, 53], [43, 52], [45, 45], [43, 38]];
-    for (let i = 0; i <= 24; i++) { const t = i / 24, u = 1 - t, p = rabo, x = u * u * u * p[0][0] + 3 * u * u * t * p[1][0] + 3 * u * t * t * p[2][0] + t * t * t * p[3][0], y = u * u * u * p[0][1] + 3 * u * u * t * p[1][1] + 3 * u * t * t * p[2][1] + t * t * t * p[3][1];
-      nEll(s, x, y, 2.4 - t * 1.3, 2.4 - t * 1.3, NB); }
-    // rodilha (duas voltas, a de baixo maior) com a barriga amarela aparecendo
-    nEll(s, 22, 54, 15, 4.6, NB); nEll(s, 21, 50.5, 11.5, 3.8, NB); for (let x = 9; x <= 35; x += 3) nSet(s, x, 56, NV[2]); for (let x = 12; x <= 30; x += 3) nSet(s, x, 52, NV[2]);
-    // corpo de pé (de frente: a barriga amarela com faixas)
-    for (let y = 24; y <= 50; y++) { const off = Math.round(Math.sin((y - 24) / 26 * Math.PI) * -balanco * .6), cx = C - (C - 22) * (y - 24) / 26 + off;
-      for (let x = -5; x <= 5; x++) nSet(s, cx + x, y, Math.abs(x) >= 4 ? NB[2] : Math.abs(x) === 3 ? NB[0] : (y % 4 === 0 ? NV[2] : NV[0])); }
-    // capuz aberto (a marca da naja) atrás da cabeça
-    nEll(s, C, 21, 13, 11, NB); nEll(s, C, 22, 9.5, 8.5, NV); for (let y = 15; y <= 29; y += 3) for (let x = -7; x <= 7; x++) if (nGet(s, C + x, y) === NV[0] || nGet(s, C + x, y) === NV[1]) nSet(s, C + x, y, NV[2]);
-    nEll(s, C - 6, 20, 1.8, 2.2, NB); nEll(s, C + 6, 20, 1.8, 2.2, NB);   // as "manchas de olho" do capuz
-    // AVENTAL (jaleco de professora): peito + saia, alça no pescoço, bolso com canetas e crachá
-    for (let y = 22; y <= 47; y++) { const meia = y < 30 ? 4 + (y - 22) * .25 : 6 + (y - 30) * .32, cx = C - (C - 22) * Math.max(0, y - 24) / 26;
-      for (let x = Math.round(-meia); x <= Math.round(meia); x++) nSet(s, cx + x, y, x <= -meia + 1 ? AV[2] : (x >= meia - 1 ? AV[2] : (x < -meia + 3 && y > 30 ? AV[0] : AV[1 - (y > 34 ? 1 : 0)]))); }
-    for (let x = -7; x <= 7; x++) if (nGet(s, C + x, 30)) nSet(s, C + x, 30, "#c9c3b2");   // a costura da cintura
-    nSet(s, C - 5, 31, "#c9c3b2"); nSet(s, C + 5, 31, "#c9c3b2");
-    [[C - 4, 19], [C - 5, 20], [C - 5, 21], [C + 4, 19], [C + 5, 20], [C + 5, 21]].forEach(([x, y]) => nSet(s, x, y, AV[2]));                  // alça
-    for (let x = 1; x <= 6; x++) { nSet(s, C + x - 1, 36, "#cfc9b8"); nSet(s, C + x - 1, 40, "#cfc9b8"); } for (let y = 36; y <= 40; y++) { nSet(s, C, y, "#cfc9b8"); nSet(s, C + 5, y, "#cfc9b8"); }   // bolso
-    nSet(s, C + 1, 34, "#e0332a"); nSet(s, C + 1, 35, "#e0332a"); nSet(s, C + 3, 33, "#2f5fd0"); nSet(s, C + 3, 34, "#2f5fd0"); nSet(s, C + 3, 35, "#2f5fd0");   // canetas no bolso
-    for (let x = -4; x <= -1; x++) for (let y = 25; y <= 27; y++) nSet(s, C + x, y, y === 25 ? "#2f5fd0" : "#ffffff"); nSet(s, C - 3, 27, "#9aa3ab"); nSet(s, C - 2, 27, "#9aa3ab");   // crachá
-    // cabeça (de frente, larga e achatada), olhos com brilho, óculos redondos, sorriso
-    nEll(s, C, 12, 7.5, 5.6, NB); nEll(s, C, 13.6, 5.6, 2.8, [NV[1], NV[1], NV[0]]);
-    const ey = 10, oe = humor === "feliz" ? "^" : humor === "brava" ? "-" : pisca ? "_" : "o";
-    [[C - 3, ey], [C + 3, ey]].forEach(([x, y], i) => {
-      // óculos: aro dourado
-      [[-2, -2], [-1, -2], [0, -2], [1, -2], [-2, 2], [-1, 2], [0, 2], [1, 2], [-3, -1], [-3, 0], [-3, 1], [2, -1], [2, 0], [2, 1]].forEach(([dx, dy]) => nSet(s, x + dx, y + dy, "#d9a441"));
-      for (let dy = -1; dy <= 1; dy++) for (let dx = -2; dx <= 1; dx++) nSet(s, x + dx, y + dy, "#e9f4ff");
-      if (oe === "o") { nSet(s, x - 1, y, "#101014"); nSet(s, x, y, "#101014"); nSet(s, x - 1, y + 1, "#101014"); nSet(s, x, y + 1, "#101014"); nSet(s, x - 1, y - 1, "#ffffff"); nSet(s, x, y - 1, "#101014"); }
-      else if (oe === "^") { nSet(s, x - 2, y + 1, "#101014"); nSet(s, x - 1, y, "#101014"); nSet(s, x, y, "#101014"); nSet(s, x + 1, y + 1, "#101014"); }
-      else if (oe === "-") { nSet(s, x - 2, y - (i ? 1 : 0), "#101014"); nSet(s, x - 1, y, "#101014"); nSet(s, x, y, "#101014"); nSet(s, x + 1, y - (i ? 0 : 1), "#101014"); }
-      else { nSet(s, x - 2, y + 1, "#101014"); nSet(s, x - 1, y + 1, "#101014"); nSet(s, x, y + 1, "#101014"); nSet(s, x + 1, y + 1, "#101014"); } });
-    nSet(s, C, ey, "#d9a441");                                                           // ponte dos óculos
-    if (humor === "brava") { nSet(s, C - 1, 15, "#101014"); nSet(s, C, 15, "#101014"); nSet(s, C + 1, 15, "#101014"); }
-    else { nSet(s, C - 2, 14, "#101014"); nSet(s, C - 1, 15, "#101014"); nSet(s, C, 15, "#101014"); nSet(s, C + 1, 15, "#101014"); nSet(s, C + 2, 14, "#101014"); if (humor === "feliz") { nSet(s, C - 1, 16, "#e0332a"); nSet(s, C, 16, "#e0332a"); } }
-    nSet(s, C - 1, 12, NB[2]); nSet(s, C + 1, 12, NB[2]);                               // narinas
-    if (lingua) { nSet(s, C, 17, "#e0332a"); nSet(s, C, 18, "#e0332a"); nSet(s, C - 1, 19, "#e0332a"); nSet(s, C + 1, 19, "#e0332a"); }
-    if (humor === "feliz") { nSet(s, C - 6, 13, "#ff8fa3"); nSet(s, C + 6, 13, "#ff8fa3"); }
-    nOut(s, "#050505");
-    // apontador de madeira preso na ponta do rabo (desenhado depois do contorno, fininho)
+    // 15/12 (pedido do quito: "melhorar o design da cobra"): desenho novo, maior (56 x 72) e no estilo dos bichos do jogo:
+    // cabeção com olhos grandes e brilho, óculos redondos dourados bem visíveis, capuz de naja aberto com as faixas da barriga,
+    // pescoço com escamas, avental de verdade (peitilho, alça no pescoço, laço na cintura, bolso com canetas e uma maçã bordada),
+    // três voltas de rodilha com escamas e o rabo segurando o apontador.
+    const s = nSpr(56, 72), C = 28 + balanco, OUT = "#140f0c";
+    const AV = ["#f4f1e8", "#ffffff", "#d6d0c0"], AZ = ["#3d7bd9", "#6fa3f0", "#234a8a"], OURO = "#e0a93a", OURO2 = "#a8741c";
+    const bez = (p, t) => { const u = 1 - t; return [u * u * u * p[0][0] + 3 * u * u * t * p[1][0] + 3 * u * t * t * p[2][0] + t * t * t * p[3][0], u * u * u * p[0][1] + 3 * u * u * t * p[1][1] + 3 * u * t * t * p[2][1] + t * t * t * p[3][1]]; };
+    // ---- rabo: sai da rodilha pela direita e sobe (segurando o apontador)
+    const rabo = aponta ? [[42, 64], [53, 62], [55, 42], [51, 28]] : [[42, 65], [53, 64], [54, 54], [49, 46]];
+    for (let i = 0; i <= 30; i++) { const t = i / 30, [x, y] = bez(rabo, t), r = 3 - t * 1.8; nEll(s, x, y, r, r, NB); if (i % 4 === 2 && r > 1.6) nSet(s, x - 1, y, NV[2]); }
+    // ---- rodilha: três voltas, de baixo pra cima, com escamas e a barriga aparecendo na borda
+    [[28, 66, 21, 5.6], [27.5, 60.6, 16.5, 5], [28.5, 55.8, 12, 4.2]].forEach(([x, y, rx, ry], k) => {
+      nEll(s, x, y, rx, ry, NB);
+      for (let xx = Math.round(x - rx + 3); xx <= x + rx - 3; xx++) { nSet(s, xx, Math.round(y + ry * .62), (xx + k) % 3 ? NV[0] : NV[2]); }      // barriga amarela embaixo de cada volta
+      for (let xx = Math.round(x - rx * .7); xx <= x + rx * .5; xx++) { const f = (xx - x) / rx; nSet(s, xx, Math.round(y - ry * Math.sqrt(Math.max(0, 1 - f * f)) * .75), "#5c606c"); }   // brilho em cima da volta
+      for (let xx = Math.round(x - rx + 4); xx <= x + rx - 4; xx += 3) nSet(s, xx + (k % 2), Math.round(y - ry * .2), NB[1]);               // escamas
+      for (let xx = Math.round(x - rx + 2); xx <= x + rx - 2; xx++) if (nGet(s, xx, Math.round(y + ry)) === NB[2] || nGet(s, xx, Math.round(y + ry))) nSet(s, xx, Math.round(y + ry), NB[2]);
+    });
+    // ---- pescoço/corpo em pé: barriga amarela com faixas na frente, laterais escuras
+    for (let y = 30; y <= 56; y++) { const f = (y - 30) / 26, meia = 4.2 + f * 2.6, cx = C + (28 - C) * f;
+      for (let x = Math.round(-meia); x <= Math.round(meia); x++) { const a = Math.abs(x) / meia;
+        nSet(s, cx + x, y, a > .8 ? NB[2] : a > .6 ? NB[0] : (y % 4 === 0 ? NV[2] : (x < 0 ? NV[1] : NV[0]))); } }
+    // ---- capuz aberto (atrás da cabeça), afinando até o pescoço
+    nEll(s, C, 24, 16, 13, NB); for (let y = 30; y <= 38; y++) { const meia = 15 - (y - 30) * 1.1; for (let x = -Math.round(meia); x <= Math.round(meia); x++) if (!nGet(s, C + x, y) || y > 33) nSet(s, C + x, y, Math.abs(x) > meia - 2 ? NB[2] : NB[0]); }
+    nEll(s, C, 28, 8.5, 8, NV);                                                         // a parte de dentro do capuz (barriga)
+    for (let y = 26; y <= 35; y += 3) for (let x = -11; x <= 11; x++) { const v = nGet(s, C + x, y + Math.round(Math.abs(x) * .18)); if (v === NV[0] || v === NV[1] || v === NV[2]) nSet(s, C + x, y + Math.round(Math.abs(x) * .18), NV[2]); }   // faixas em V
+    [-1, 1].forEach(l => { nEll(s, C + l * 13, 22, 1.6, 4, [NB[1], NB[1], NB[0]]); });  // brilho na borda do capuz
+    // ---- AVENTAL: peitilho, alças, cintura com laço, saia com barra azul, bolso com canetas e maçã bordada
+    const ay0 = 34, cint = 43, ay1 = 55;
+    for (let y = ay0; y <= ay1; y++) { const meia = y < cint ? 6 + (y - ay0) * .1 : 7.2 + (y - cint) * .4;
+      for (let x = -Math.round(meia); x <= Math.round(meia); x++) { const borda = Math.abs(x) >= Math.round(meia);
+        nSet(s, C + x, y, borda ? AV[2] : y >= ay1 - 1 ? AZ[0] : (x < -meia + 2 ? AV[1] : x > meia - 2 ? AV[2] : AV[0])); } }
+    for (let x = -7; x <= 7; x++) { nSet(s, C + x, cint, AZ[2]); nSet(s, C + x, cint + 1, AZ[0]); }        // faixa da cintura
+    [-1, 1].forEach(l => { [[8, 42], [9, 42], [9, 43], [10, 44], [9, 45], [10, 46], [8, 44]].forEach(([dx, y]) => nSet(s, C + l * dx, y, AZ[l < 0 ? 1 : 0])); });   // laço dos dois lados
+    for (let y = 29; y <= 34; y++) { nSet(s, C - 5 - Math.round((34 - y) * .5), y, AV[2]); nSet(s, C + 5 + Math.round((34 - y) * .5), y, AV[2]); }    // alças subindo pro pescoço
+    for (let x = 1; x <= 7; x++) { nSet(s, C + x - 2, 47, "#c9c2ae"); } for (let y = 47; y <= 52; y++) { nSet(s, C - 2, y, "#c9c2ae"); nSet(s, C + 5, y, "#c9c2ae"); } for (let x = -2; x <= 5; x++) nSet(s, C + x, 52, "#c9c2ae");   // bolso
+    [[C - 1, "#e0332a"], [C + 1, AZ[0]], [C + 3, "#2fa84f"]].forEach(([x, cor], i) => { for (let y = 44 + (i % 2); y <= 47; y++) nSet(s, x, y, cor); nSet(s, x, 43 + (i % 2), "#f4f1e8"); });   // canetas
+    nSet(s, C - 3, 37, "#d62d2d"); nSet(s, C - 2, 37, "#d62d2d"); nSet(s, C - 3, 38, "#d62d2d"); nSet(s, C - 2, 38, "#b01f1f"); nSet(s, C - 2, 36, "#3fae5c");   // maçã bordada no peitilho
+    nSet(s, C + 2, 37, "#9aa3ab"); nSet(s, C + 3, 37, AZ[0]); nSet(s, C + 2, 38, AZ[0]); nSet(s, C + 3, 38, "#9aa3ab");   // crachá
+    // ---- cabeça (de frente, larga), com a parte de baixo amarela
+    for (let y = 3; y <= 25; y++) for (let x = -13; x <= 13; x++) { const dx = (x + .5) / 12, dy = (y + .5 - 14) / 9.6; if (dx * dx + dy * dy <= 1) nSet(s, C + x, y, OUT); }   // contorno da cabeça por cima do capuz
+    nEll(s, C, 14, 11, 8.6, NB); nEll(s, C, 18.6, 7.6, 4.2, ["#ffe7a0", "#fff4cc", "#e8c66a"]);
+    nSet(s, C - 4, 7, NB[1]); nSet(s, C - 3, 7, NB[1]); nSet(s, C - 5, 8, NB[1]);         // brilho no alto da cabeça
+    // olhos grandes com brilho, atrás de óculos redondos dourados
+    const ey = 13;
+    [[C - 5, ey], [C + 5, ey]].forEach(([x, y], i) => {
+      for (let dy = -3; dy <= 3; dy++) for (let dx = -3; dx <= 3; dx++) { const q = dx * dx + dy * dy; if (q <= 12.5 && q > 6) nSet(s, x + dx, y + dy, (dx + dy) < 0 ? OURO : OURO2); else if (q <= 6) nSet(s, x + dx, y + dy, "#f2f7ff"); }
+      if (humor === "feliz") { nSet(s, x - 2, y + 1, OUT); nSet(s, x - 1, y, OUT); nSet(s, x, y - 1, OUT); nSet(s, x + 1, y, OUT); nSet(s, x + 2, y + 1, OUT); }
+      else if (pisca) { for (let dx = -2; dx <= 2; dx++) nSet(s, x + dx, y + 1, OUT); }
+      else { for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 0; dx++) nSet(s, x + dx + (i ? 0 : 1), y + dy, OUT); nSet(s, x + (i ? -1 : 0), y - 1, "#ffffff"); nSet(s, x + (i ? 0 : 1), y + 1, "#3a4a6a"); }
+      if (humor === "brava") { const sob = i ? -1 : 1; for (let dx = -3; dx <= 2; dx++) nSet(s, x + dx, y - 4 + Math.round((dx + .5) * .35 * sob), OUT); }   // sobrancelha franzida
+    });
+    nSet(s, C - 1, ey - 1, OURO); nSet(s, C, ey - 1, OURO); nSet(s, C + 1, ey - 1, OURO);   // ponte dos óculos
+    [-1, 1].forEach(l => { nSet(s, C + l * 9, ey - 1, OURO2); nSet(s, C + l * 10, ey - 1, OURO2); });   // hastes
+    nSet(s, C - 2, 17, NB[2]); nSet(s, C + 2, 17, NB[2]);                                 // narinas
+    // boca
+    if (humor === "feliz") { for (let x = -3; x <= 3; x++) nSet(s, C + x, 19, OUT); for (let x = -2; x <= 2; x++) nSet(s, C + x, 20, "#c42b3a"); nSet(s, C - 1, 21, OUT); nSet(s, C, 21, "#ff7a8a"); nSet(s, C + 1, 21, OUT);
+      nSet(s, C - 8, 17, "#ff8fa3"); nSet(s, C - 7, 17, "#ff8fa3"); nSet(s, C + 7, 17, "#ff8fa3"); nSet(s, C + 8, 17, "#ff8fa3"); }
+    else if (humor === "brava") { nSet(s, C - 3, 20, OUT); for (let x = -2; x <= 2; x++) nSet(s, C + x, 19, OUT); nSet(s, C + 3, 20, OUT); }
+    else { nSet(s, C - 3, 19, OUT); for (let x = -2; x <= 2; x++) nSet(s, C + x, 20, OUT); nSet(s, C + 3, 19, OUT); }
+    if (lingua && humor !== "feliz") { nSet(s, C, 21, "#e0332a"); nSet(s, C, 22, "#e0332a"); nSet(s, C, 23, "#e0332a"); nSet(s, C - 1, 24, "#e0332a"); nSet(s, C + 1, 24, "#e0332a"); }
+    nOut(s, OUT);
+    // apontador de madeira com ponta vermelha, preso na ponta do rabo (fininho, depois do contorno)
     const [tx, ty] = rabo[3];
-    if (aponta) { for (let i = 0; i < 16; i++) nSet(s, tx - i * .7, ty - 2 - i * .85, i > 13 ? "#e0332a" : "#c98b4a"); }
-    else { for (let i = 0; i < 12; i++) nSet(s, tx + 1, ty - 2 - i, i > 9 ? "#e0332a" : "#c98b4a"); }
+    if (aponta) { for (let i = 0; i < 14; i++) nSet(s, tx - 1 - i * .85, ty - 1 - i * .5, i > 11 ? "#e0332a" : i % 5 === 0 ? "#a86b32" : "#c98b4a"); }
+    else { for (let i = 0; i < 16; i++) nSet(s, tx + 1, ty - 2 - i, i > 13 ? "#e0332a" : i % 5 === 0 ? "#a86b32" : "#c98b4a"); }
     // a cor que a pessoa escolheu pra naja na loja (o chapéu da loja não, que é desenhado pro desenho de lado)
     try { if (window.V6 && V6.najaVestida && V6.S) V6.najaVestida(s, { ...V6.S.uso, najaTopo: "nSem" }); } catch (e) {}
     const c = document.createElement("canvas"); c.width = s.w; c.height = s.h; const x2 = c.getContext("2d");
@@ -334,9 +356,9 @@
     const pisca = !calmo && naja.pisca - T < .14, lingua = !calmo && (T % 4.3) < .35 && naja.humor !== "brava";
     let bal = 0; if (!calmo) { if (naja.humor === "brava") bal = Math.round(Math.sin(T * 22) * 2); else bal = Math.round(Math.sin(T * 1.6)); }
     const aponta = naja.aponta > T, img = najaImg(naja.humor, pisca, lingua, bal, aponta);
-    const esc = L.najaS / 60, w = Math.round(48 * esc), h = Math.round(60 * esc), pulo = naja.humor === "feliz" && !calmo ? Math.round(Math.abs(Math.sin(T * 9)) * 2) : 0;
+    const esc = L.najaS / 72, w = Math.round(img.width * esc), h = Math.round(img.height * esc), pulo = naja.humor === "feliz" && !calmo ? Math.round(Math.abs(Math.sin(T * 9)) * 2) : 0;
     c.fillStyle = "rgba(60,50,40,.18)"; c.fillRect(Math.round(L.najaX - w * .36), Math.round(L.najaY - 1), Math.round(w * .7), 2);
-    c.drawImage(img, Math.round(L.najaX - w * .46), Math.round(L.najaY - h - pulo), w, h);
+    c.drawImage(img, Math.round(L.najaX - w * .5), Math.round(L.najaY - h - pulo), w, h);
   }
 
   /* ---------- reações ---------- */
@@ -365,5 +387,5 @@
   function desliga() { vivo = false; cancelAnimationFrame(raf); parts = []; }
   function quadro() { return L ? { x: L.qx0 * U, y: L.qy0 * U, w: (L.qx1 - L.qx0) * U, h: (L.qy1 - L.qy0) * U, najaX: L.najaX * U, najaTopo: (L.najaY - L.najaS) * U, retrato: L.retrato } : null; }
   function vesteDeNovo() { const eu = alunos.find(a => a.eu); if (eu) { try { eu.uso = { ...V6.S.uso }; } catch (e) {} eu.spr = null; } cacheNaja.clear(); }
-  window.ACAD_SALA = { monta, liga, desliga, quadro, reage, vesteDeNovo, aoMedir: fn => { medida = fn; } };
+  window.ACAD_SALA = { monta, liga, desliga, quadro, reage, vesteDeNovo, aoMedir: fn => { medida = fn; }, _naja: (h, p, l, b, a) => desenhaNaja(h, p, l, b, a) };
 })();
