@@ -528,7 +528,7 @@ var V6 = (() => {
   function merg8(b, f, k, uso){
     const R = MERG[b && b.fino] || MERG[emUso("bicho", uso)] || MERG.toupeira, P = PAL8[R.p], F = P[R.f], M = P[R.m], C = 26, s = fNovo();
     const ch = emUso("chapeu", uso), ro = emUso("roupa", uso), ex = emUso("extra", uso);
-    const BR = ["#f5f5f0", "#ffffff", "#cfcfc8"], ESC = P[P.length > 2 ? 2 : 1], vai = [1, 0, -1, 0][f], par = f < 2 ? 1 : -1;
+    const BR = ["#f5f5f0", "#ffffff", "#cfcfc8"], ESC = P[P.length > 2 ? 2 : 1], vai = [1, 0, -1, 0, 0, 0][f], par = f < 2 || f > 3 ? 1 : -1, senta = f > 3;   // 14/12: f 4 = sentado (braços pra baixo), f 5 = sentado com a mão levantada (Desafio Acadêmico)
     const junto = R.est === "heavy" || R.est === "frog" || R.est === "flap";
     const sobeE = junto ? par : vai, sobeD = junto ? par : -vai, lado = par;
     const cy = 33, cabY = 18, hr = R.hr, bw = R.bw;
@@ -562,6 +562,9 @@ var V6 = (() => {
     const braco = R.p === "pand" ? P[1] : R.p === "texu" ? P[2] : R.p === "rapo" ? P[2] : F;
     if (R.est === "flap") { const W8 = R.p === "ping" ? F : P[3]; [-1, 1].forEach(l => { const ab = par > 0 ? 0 : 1; fE(s, C + l * (bw + 4 + ab * 2), 27 + ab * 4, 3.6 + ab * 1.6, 10 - ab * 3, W8); }); }
     else if (R.est === "drill") [-1, 1].forEach(l => fR(s, C + l * 10 - 2, 21, C + l * 10 + 2, 24, 1, M));
+    else if (senta) [-1, 1].forEach(l => { const ox = C + l * (bw - 1);
+      if (f === 5 && l === 1) { const mx = C + l * (bw + 2), my = 4; fCurva(s, [[ox, 27], [ox + l * 3, 22], [mx, my + 8], [mx, my + 3]], 2.7, 2.3, braco); fE(s, mx, my, 3, 2.8, R.p === "pand" ? P[1] : M); return; }
+      fCurva(s, [[ox, 25], [ox + l * 3, 29], [ox + l * 3, 35], [ox + l * 1, 39]], R.est === "heavy" ? 3.4 : 2.7, R.est === "heavy" ? 3 : 2.3, braco); fE(s, ox + l, 40, 3, 2.6, R.p === "pand" ? P[1] : M); })
     else [[-1, sobeE], [1, sobeD]].forEach(([l, sobe]) => { const ox = C + l * (bw - 1), mx = C + l * (bw + 3), my = (R.est === "bite" ? 19 : 13) - sobe * (R.est === "heavy" ? 5 : 4);
       fCurva(s, [[ox, 27], [ox + l * 4, 24], [mx, my + 6], [mx, my + 2]], R.est === "heavy" ? 3.4 : 2.7, R.est === "heavy" ? 3 : 2.3, braco);
       fE(s, mx, my, R.est === "heavy" ? 3.6 : 3, 2.8, R.p === "pand" ? P[1] : M);
@@ -587,6 +590,7 @@ var V6 = (() => {
     return c;
   }
   const mergulho = (s, uso) => [0, 1, 2, 3].map(f => merg8(BICHO[emUso("bicho", uso)], f, s / 2, uso));
+  const aluno = (s, uso, mao) => merg8(BICHO[emUso("bicho", uso)], mao ? 5 : 4, s / 2, uso);   // 14/12: de costas, sentado na carteira (Desafio Acadêmico)
   function veste(){   // troca os desenhos que o jogo usa (parada, piscando, cavando e, no v10b, a pose de mergulho)
     try { SP = { idle:bicho(undefined, SPX), blink:bicho("blink", SPX), dig:bicho("dig", SPX) }; try { SP.mer = mergulho(SPX); } catch (e2) { window.V10ERRO = String(e2); } MOLEIMG = null; } catch (e) {}
   }
@@ -659,7 +663,7 @@ var V6 = (() => {
     S.uso[grupo] = id; salva(); veste(); pintaNaja(); abreLoja();
   }
 
-  return { mergulho, S, tem, salva, calmo, bicho, veste, naja0, najaVestida, pintaNaja, moedasUI, ganha, toast, CONQ, confereConq, abreConq, abreLoja, clicaItem, emUso, nomeItem, gemas, GRUPOS, previa };
+  return { mergulho, aluno, S, tem, salva, calmo, bicho, veste, naja0, najaVestida, pintaNaja, moedasUI, ganha, toast, CONQ, confereConq, abreConq, abreLoja, clicaItem, emUso, nomeItem, gemas, GRUPOS, previa };
 })();
 /* ================= v6 (parte 2): régua de desempenho, imagem de compartilhar, volta à superfície, intro, tutorial, cenário e animações ================= */
 (() => {
