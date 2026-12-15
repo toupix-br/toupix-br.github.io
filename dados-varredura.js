@@ -727,7 +727,7 @@ ge_estadosbr
     const k = nk(partes(s)[0]).replace(/^(o|a|os|as|um|uma|the)(?=[a-z]{3})/, "");
     [id + "_l_" + k[0], id + "_l2_" + k.slice(0, 2)].forEach(sid => { const S = porId.get(sid); if (S) { poe(S, s, t); info.stop++; } }); }
   let Q = null, id = "";
-  String(VARREDURA_TXT).split("\n").forEach(linha => { linha = linha.trim(); if (!linha || linha.startsWith("#")) return;
+  ((typeof WIKIDATA_TXT === "string" ? WIKIDATA_TXT + "\n" : "") + String(VARREDURA_TXT)).split("\n").forEach(linha => { linha = linha.trim(); if (!linha || linha.startsWith("#")) return;
     const m = /^([+>])([crelmu])\s+(.*)$/.exec(linha);
     if (!m) { id = linha; Q = porId.get(id) || null; if (!Q) info.semPergunta.push(id); return; }
     if (!Q) return;
