@@ -12,6 +12,7 @@ O `index.html` agora tem só o HTML das telas. O CSS e o código que ficavam den
   dentro do tópico certo (a primeira resposta é a que aparece quando a pessoa erra; número tem que ser exato).
 - `js/`: o código que estava dentro do `index.html`, um arquivo por assunto.
 - Na raiz continuam os arquivos que já eram separados: perguntas (`dados*.js`, `perguntas-masmorra.js`), bichos, cenas e Masmorra.
+- `dados-wikidata.js` (14/12): ~25 mil respostas a mais puxadas do Wikidata (cães, jogadores, músicos, atores, filmes, séries, games, times, cidades, ilhas, montanhas, rios, bichos...). Gerado por script; a raridade vem de em quantas Wikipédias a coisa tem página. Só entra o que não existia, nunca como COMUM. Quem aplica é o `dados-varredura.js` (antes do texto dele).
 - `dados-varredura.js` (14/12): respostas a mais e raridades corrigidas nas perguntas escritas à mão. É só texto fácil de editar
   (`+c Resposta|outro jeito` acrescenta; `>c Resposta` muda a raridade). Explicação no começo do arquivo.
 
