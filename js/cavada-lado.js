@@ -62,18 +62,21 @@
       if (!FB) { L.off = true; cb && cb(); return; }
       try { await FB.login(); } catch (e) { L.off = true; cb && cb(); return; }
       const ref = FB.ref("lado/" + chave); L.fb = { chave };
-      FB.onValue(ref, s => { const v = s.val() || {}; delete v[meuId]; L.outros = v; L.off = false; if (L.on) atualizaLista(); else painelLista(); cb && (cb(), cb = null); },
+      FB.onValue(ref, s => { if (L.sala) return; const v = s.val() || {}; delete v[meuId]; L.outros = v; L.off = false; if (L.on) atualizaLista(); else painelLista(); cb && (cb(), cb = null); },
         () => { L.off = true; if (!L.on) painelLista(); cb && (cb(), cb = null); });
     });
   }
   // manda o seu progresso (a cada resposta e, enquanto joga, um "sinal de vida" a cada 15 s pra aparecer ao vivo)
   function publica(){
-    if (!L.on || !L.E || !window.FB || L.off) return;
+    if (!L.on || !L.E || !window.FB || (L.off && !L.sala)) return;
     const E = L.E, r = E.log.map(l => l ? String(l.t) : "x").join(""), agora = Date.now(), feito = !!E.done;
     if (r === L.env && feito === L.envF && agora - L.envT < 15000) return;
     if (feito && L.envF && r === L.env) return;
     L.env = r; L.envF = feito; L.envT = agora;
     const a = E.log.map(l => l ? String((CFG.lang === "en" && l.ne) || l.n || "").replace(/\|/g, "/").slice(0, 40) : "").join("|").slice(0, 400);
+    if (L.sala) {   // na sala do Naja Party: vai pra live/<eu>/c (o mesmo lugar que a Masmorra usa; não precisa de regra nova)
+      const c = { g:L.sala.gid, d:E.score | 0, q:r, a, n:E.log.length, x:feito ? 1 : 0 }; try { const ap = masmAp(); if (ap) c.ap = ap; } catch (e) {}
+      FB.update(oRef(`${L.sala.code}/live/${ON.uid}`), { c }).catch(() => {}); return; }
     const rec = { n:L.nome, r, a, p:E.score | 0, f:feito, t:FB.now() }; try { const ap = masmAp(); if (ap) rec.ap = ap; } catch (e) {}
     FB.login().then(() => FB.set(FB.ref(`lado/${E.chave}/${meuId}`), rec)).catch(e => { console.warn("[lado] não gravou", e && e.message); });
   }
@@ -146,7 +149,8 @@
     if (!L.on) return endGame0.apply(this, arguments);
     const r0 = race; race = true;   // "race" só durante o fim: sem curva da Cavada do Dia e sem o bônus de moedas do dia (esse é da Cavada do Dia)
     try { endGame0.apply(this, arguments); } finally { race = r0; }
-    try { publica(); atualizaLista(); fimLista(); } catch (e) { console.error("[lado] fim", e); }
+    try { publica(); atualizaLista(); fimLista();
+      if (L.sala) { show("bAgain", false); show("bTour2", false); const es = $("eStats"); if (es) es.innerHTML = tr("cEnd"); } } catch (e) { console.error("[lado] fim", e); }
   };
   const card0 = mostraCard;
   mostraCard = function(){ card0.apply(this, arguments); try { cardOutros(); } catch (e) { console.error("[lado] cartão", e); } };
@@ -179,7 +183,7 @@
   }
   function sprite(id, ap, pose){
     const k = `${id}|${pose || ""}|${JSON.stringify(ap || {})}`;
-    if (!L.spr.has(k)) { let c = null; try { c = V6.bicho(pose, 3, ap || masmVisual(id)); } catch (e) { try { c = V6.bicho(pose, 3); } catch (e2) {} } L.spr.set(k, c); }
+    if (!L.spr.has(k)) { let c = null; try { c = id === "eu" ? V6.bicho(pose, 3) : V6.bicho(pose, 3, ap || masmVisual(id)); } catch (e) { try { c = V6.bicho(pose, 3); } catch (e2) {} } L.spr.set(k, c); }
     return L.spr.get(k);
   }
 
@@ -260,6 +264,71 @@
     const k = todos.findIndex(x => x.eu), mostra = todos.slice(0, 8); if (k >= 8) mostra.push(todos[k]);
     const quad = r => [...r].map(c => { const T = c === "x" ? null : TIERS[+c]; return `<i style="background:${!T ? "#120c08" : T.col === "rainbow" ? "linear-gradient(135deg,#ff4d6d,#ffd257,#86c24f,#4c8dff,#a35cff)" : T.col}"></i>`; }).join("");
     box.innerHTML = `<div class="ladoRT">${tr("ladoRank")}</div><ol>` + mostra.map(x => `<li class="${x.eu ? "eu" : ""}"><b>${todos.indexOf(x) + 1}º</b><span class="nm">${x.vivo ? '<i class="vivo">●</i> ' : ""}${esc2(x.eu ? `${x.nome} (${tr("ladoVoce").toLowerCase()})` : x.nome)}</span><span class="q">${quad(x.r)}</span><span class="m">${x.f ? fmtL(x.p*10) + " m" : tr("ladoAinda")}</span></li>`).join("") + "</ol>";
+  }
+
+  /* ---------- 16/12 (pedido do quito): o mesmo modo dentro do NAJA PARTY, numa sala, todo mundo ao mesmo tempo ----------
+     O líder sorteia 7 perguntas e todo mundo começa junto. Cada um cava no seu ritmo (com o tempo por pergunta da sala)
+     e vê os outros da sala na pista, ao vivo. Quando todos terminam, aparece o ranking da sala (quem cavou mais fundo ganha).
+     O placar de cada um vai em rooms/<sala>/live/<id>/c, o mesmo lugar da Masmorra (as regras do Firebase já aceitam). */
+  Object.assign(STR.pt, { m_lado:"👥 Cavada Lado a Lado", d_lado:"as mesmas 7 perguntas pra todo mundo, ao mesmo tempo. Cada um cava no seu ritmo e vê os outros cavando do lado. Resposta mais rara cava mais fundo; ganha quem chegar mais fundo." });
+  Object.assign(STR.en, { m_lado:"👥 Side by Side Dig", d_lado:"the same 7 prompts for everyone, at the same time. Each one digs at their own pace and sees the others digging beside them. Rarer answers dig deeper; the deepest digger wins." });
+  const SALA_N = { pt:"LADO A LADO", en:"SIDE BY SIDE" };
+  try {
+    MODOS.push("lado"); TEMPOS.lado = [15, 25, 40]; TEMPO_PAD.lado = 25;
+    const lobby0 = oLobbyModo;
+    oLobbyModo = function(r, lider){ lobby0.apply(this, arguments);
+      const c = lider ? oCfg() : ((r.game && r.game.cfg) || {}); if (c.modo !== "lado") return;
+      ["oLivesL","oTemaL","oRodL","oTipoL"].forEach(id => show(id, false));
+      $("oModoDesc").textContent = `${tr("m_lado")} · ${fmtTempo(c.tempo || 25)} · ${tr("nQ", { n:N_DIA })} — ${tr("d_lado")}`; };
+    const start0 = $("oStartB").onclick;
+    $("oStartB").onclick = function(){
+      if (!ON || oCfg().modo !== "lado") return start0.apply(this, arguments);
+      const pl = ON.room.players || {}, ids = Object.keys(pl).sort((a, b) => pl[a].joined - pl[b].joined); if (ids.length < 2) return;
+      const qs = misturaFamilias(pool().filter(doDia)).filter(id => getQ(id)).slice(0, N_DIA), t0 = FB.now() + 1500;
+      FB.update(oRef(ON.code), { "meta/state":"play", game:{ modo:"lado", cfg:{ ...oCfg() }, order:ids, ids:qs, round:1, phase:"go", t0, gid:t0 } });
+      oGarante(); };
+    const partida0 = oPartida;
+    oPartida = function(r){ const g = r.game; if (!g || g.modo !== "lado") return partida0.apply(this, arguments);
+      return g.phase === "fim" ? salaFim(r) : salaTela(r); };
+    const tick0 = oTickGeral;
+    oTickGeral = function(){ const g = ON && ON.room && ON.room.game; if (!g || g.modo !== "lado") return tick0.apply(this, arguments);
+      if (ON.host !== ON.uid || ON.room.meta.state !== "play" || g.phase === "fim") return;
+      if (!ON.hbT || performance.now() - ON.hbT > 3000) { ON.hbT = performance.now(); FB.update(oGame(), { hb:FB.now() }).catch(() => {}); }   // sinal de vida do líder
+      const pl = ON.room.players || {}, lv = ON.room.live || {}, aqui = g.order.filter(u => pl[u]);
+      const todos = aqui.length && aqui.every(u => (oViva(lv, u, "c", g) || {}).x), estourou = FB.now() > g.t0 + N_DIA*((g.cfg.tempo || 25) + 40)*1000;
+      if (!todos) ON.ladoTodosT = 0; else if (!ON.ladoTodosT) ON.ladoTodosT = performance.now();
+      if ((todos && performance.now() - ON.ladoTodosT > 3500) || estourou) FB.update(oGame(), { phase:"fim" }); };   // 3,5 s pra todo mundo ver a própria cavada antes do pódio
+    const limpa0 = oLimpaCena;
+    oLimpaCena = function(){ if (L.sala) salaSai(); return limpa0.apply(this, arguments); };
+  } catch (e) { console.error("[lado] Naja Party", e); }
+  function salaTela(r){
+    const g = r.game, eu = ON.uid, pl = r.players || {}, lv = r.live || {};
+    if (!ON.jogo || !L.sala || L.sala.gid !== g.gid) { ON.jogo = true; oEntraCena(); salaEntra(g); }
+    const o = {}; g.order.forEach(u => { if (u === eu || !pl[u]) return; const c = oViva(lv, u, "c", g) || {};
+      o[u] = { n:pl[u].name, r:String(c.q || ""), a:String(c.a || ""), p:c.d || 0, f:!!c.x, t:FB.now(), ap:c.ap || null }; });
+    L.outros = o; atualizaLista();
+  }
+  function salaEntra(g){
+    L.sala = { code:ON.code, gid:g.gid }; L.on = true; L.nome = (((ON.room || {}).players || {})[ON.uid] || {}).name || tr("ladoVoce"); L.off = false; L.env = ""; L.envF = false; L.envT = 0; L.anim.clear(); L.cols = []; L.outros = {};
+    L.velho = { day:DAY, key:KEY.dia, tempo:CFG.tempo, s:{ pt:[STR.pt.dailyN, STR.pt.v6Img1], en:[STR.en.dailyN, STR.en.v6Img1] } };
+    STR.pt.dailyN = STR.pt.v6Img1 = SALA_N.pt; STR.en.dailyN = STR.en.v6Img1 = SALA_N.en;
+    KEY.dia = "digLadoSala"; L.E = { dia:hoje, ids:g.ids || [], log:[], score:0, done:false, pend:null, prazo:0 }; DAY = L.E; CFG.tempo = (g.cfg && g.cfg.tempo) || 25;
+    document.body.classList.add("lado");
+    clearInterval(L.tick); L.tick = setInterval(() => { publica(); if (mode !== "end") atualizaLista(); }, 1000);
+    cancelAnimationFrame(L.raf); L.raf = requestAnimationFrame(pinta);
+    if (!g.order.includes(ON.uid)) { mode = "velEsp"; $("cdown").innerHTML = tr("rSpect"); show("cdown", true); return; }
+    free = false; comp = false; race = false; QS = L.E.ids.map(getQ).filter(Boolean); log = []; score = 0; qi = -1; buildSquares();
+    $("hDig").textContent = tr("dailyN", { n:DIA_N }); moleD = -SURF; mode = "dive"; hopV = -320; SOM.init();
+    const gid = g.gid; setTimeout(() => { if (L.sala && L.sala.gid === gid) desce(0, nextQ); }, Math.max(0, g.t0 - FB.now()));
+  }
+  function salaSai(){
+    const v = L.velho; L.sala = null; L.on = false; clearInterval(L.tick); cancelAnimationFrame(L.raf); show("ladoPista", false);
+    if (v) { DAY = v.day; KEY.dia = v.key; CFG.tempo = v.tempo; [STR.pt.dailyN, STR.pt.v6Img1] = v.s.pt; [STR.en.dailyN, STR.en.v6Img1] = v.s.en; }
+    document.body.classList.remove("lado"); const f = $("ladoFim"); if (f) f.remove(); show("bAgain", true); show("bTour2", true); L.outros = {};
+  }
+  function salaFim(r){   // o ranking final da sala: usa a tela de fim de sempre, com os pontos de cada um
+    const g = r.game, lv = r.live || {}, pts = {}; g.order.forEach(u => { const c = u === ON.uid && L.sala ? { d:score } : oViva(lv, u, "c", g); if (c && c.d) pts[u] = c.d; });
+    oFimTela({ ...r, game:{ ...g, modo:"vel1", pts } });
   }
 
   try { monta(); traduz(); } catch (e) { console.error("[lado]", e); }

@@ -243,7 +243,7 @@
      que só é posta depois do primeiro desenho dar certo. Se qualquer coisa falhar, a classe sai e o lobby volta a ser o de antes.
      Só redesenha o que mudou: jogador novo entra com animação, quem já estava não pisca. */
   const LB = { ok: false, sig: {}, cartas: new Map(), mo: null, pend: false, sala: "", eu: ["", null] };
-  const ICO = { naja: "🐍", corrida: "🏰", vel1: "⚡", vel2: "🏁" };
+  const ICO = { naja: "🐍", corrida: "🏰", vel1: "⚡", vel2: "🏁", lado: "👥" };   // 16/12: lado = Cavada Lado a Lado (js/cavada-lado.js)
   function estiloLobby() {
     const st = document.createElement("style"); st.id = "lbCss";
     st.textContent = `
