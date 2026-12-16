@@ -74,7 +74,7 @@ guarda o progresso em outro lugar (`digLado1`, então não mexe na Cavada do Dia
   Sem elas o modo funciona, mas cada um cava sozinho (aparece "sem conexão").
 
 ### Lado a Lado no Naja Party (16/12)
-Também é um modo da sala do Naja Party ("👥 Cavada Lado a Lado"). O líder escolhe o tempo por pergunta e quantas perguntas (7, 10, 15, 20, 30 ou 50, sorteadas do banco inteiro) e começa; todo mundo recebe as
+Também é um modo da sala do Naja Party, que agora se chama **"⛏️ Corrida ao Núcleo"** (nome escolhido pelo quito em 16/12; no código continua `lado`). O líder escolhe o tempo por pergunta e quantas perguntas (7, 10, 15, 20, 30 ou 50, sorteadas do banco inteiro) e começa; todo mundo recebe as
 mesmas perguntas na hora, cava no seu ritmo e vê os outros da sala na pista, ao vivo. Quando todos terminam, aparece o pódio
 (quem fez mais pontos ganha). O placar vai em `rooms/<sala>/live/<jogador>/c` (o mesmo lugar da Masmorra), então **não precisa de regra nova**.
 O código fica no fim do `js/cavada-lado.js` (ele acrescenta o modo na lista `MODOS` do `online-modos.js`).
@@ -82,4 +82,6 @@ O código fica no fim do `js/cavada-lado.js` (ele acrescenta o modo na lista `MO
 ## Salas com até 20 pessoas (16/12)
 O limite de gente numa sala online fica em `SALA_MAX` (`js/naja-e-roda-da-toca.js`), agora 20 (antes 8). As regras do Firebase não limitam.
 Com muita gente, o lobby mostra cartões menores (5 por linha) e a roda da Naja Party usa lugares menores (`css/lado.css`).
-No celular, a Naja Party com mais de 12 pessoas fica apertada; Masmorra, Velocidade e Cavada Lado a Lado cabem bem.
+No celular, a Naja Party com mais de 12 pessoas fica apertada; Masmorra, Velocidade e Corrida ao Núcleo cabem bem.
+
+**Cenário da pista (16/12):** a pista desenha as camadas de verdade do jogo (terra, pedra, fósseis, cavernas, rio, gelo, cristais, magma, rocha-mãe, núcleo, outro lado) em pixel art, com o nome e a profundidade de cada camada, céu de noite com grama, túneis escuros com a luz do capacete, farelinho de terra enquanto cava e uma coroa em quem está mais fundo. O fundo fica guardado (`cenario()`) e só é redesenhado quando a escala muda.
