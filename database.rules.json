@@ -145,6 +145,42 @@
           }
         }
       }
+    },
+    "lado": {
+      "$d": {
+        ".read": "auth != null",
+        ".validate": "$d.matches(/^[0-9]{1,5}-(pt|en)-[a-z0-9]{1,8}$/)",
+        "$p": {
+          ".write": "auth != null && newData.exists() && (!data.exists() || newData.child('r').val().length >= data.child('r').val().length)",
+          ".validate": "$p.matches(/^[a-z0-9]{10}$/) && newData.hasChildren(['n', 'r', 'p', 't'])",
+          "n": {
+            ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 15"
+          },
+          "r": {
+            ".validate": "newData.isString() && newData.val().matches(/^[0-5x]{0,7}$/)"
+          },
+          "a": {
+            ".validate": "newData.isString() && newData.val().length <= 400"
+          },
+          "p": {
+            ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 1000"
+          },
+          "f": {
+            ".validate": "newData.isBoolean()"
+          },
+          "t": {
+            ".validate": "newData.isNumber() && newData.val() <= now + 60000"
+          },
+          "ap": {
+            "$k": {
+              ".validate": "newData.isString() && newData.val().length <= 24"
+            }
+          },
+          "$other": {
+            ".validate": false
+          }
+        }
+      }
     }
   }
 }
