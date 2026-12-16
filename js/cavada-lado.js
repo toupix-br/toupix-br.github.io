@@ -16,14 +16,14 @@
     ladoHoje:"HOJE JÁ CAVARAM {n}", ladoNinguem:"Ninguém cavou ainda hoje. Você vai ser o primeiro!", ladoCarrega:"Vendo quem já cavou…",
     ladoOff:"Sem conexão com os outros agora: você cava do mesmo jeito, mas sozinho.", ladoVivo:"AO VIVO", ladoOffC:"👥 sem conexão: cavando sozinho", ladoVoce:"VOCÊ",
     ladoTopo:"👥 {n} · {v} ao vivo · você {p}º", ladoTopo1:"👥 só você por enquanto", ladoCardT:"OS OUTROS NESSA PERGUNTA", ladoNao:"não valeu",
-    ladoRank:"👥 LADO A LADO HOJE", ladoAinda:"cavando…", ladoMais:"+{n} jogadores" });
+    ladoRank:"👥 LADO A LADO HOJE", ladoRankS:"⛏️ CORRIDA AO NÚCLEO", ladoAinda:"cavando…", ladoMais:"+{n} jogadores" });
   Object.assign(STR.en, { ladoBtn:"SIDE BY SIDE DIG", ladoT:"👥 SIDE BY SIDE DIG",
     ladoDesc:"The same {q} prompts for everyone today, and you dig watching the others beside you. People who already played show up as <b>ghosts</b>, replaying their dig prompt by prompt along with you. People playing right now show up <b>live</b>. Each answer is only shown after you answer that same prompt.",
     ladoNomePh:"your name (others see it)", ladoGo:"DIG ▼", ladoCont:"RESUME ▼", ladoVer:"SEE THE RESULT", ladoErrNome:"TYPE YOUR NAME FIRST",
     ladoHoje:"{n} DUG TODAY", ladoNinguem:"Nobody dug yet today. You'll be the first!", ladoCarrega:"Checking who dug…",
     ladoOff:"Can't reach the others right now: you can still dig, just alone.", ladoVivo:"LIVE", ladoOffC:"👥 offline: digging alone", ladoVoce:"YOU",
     ladoTopo:"👥 {n} · {v} live · you're #{p}", ladoTopo1:"👥 just you so far", ladoCardT:"THE OTHERS ON THIS PROMPT", ladoNao:"missed",
-    ladoRank:"👥 SIDE BY SIDE TODAY", ladoAinda:"digging…", ladoMais:"+{n} players" });
+    ladoRank:"👥 SIDE BY SIDE TODAY", ladoRankS:"⛏️ RACE TO THE CORE", ladoAinda:"digging…", ladoMais:"+{n} players" });
   const LADO_N = { pt:"LADO A LADO #{n}", en:"SIDE BY SIDE #{n}" };
 
   const meuId = (() => { let v = ler(K_ID, ""); if (!/^[a-z0-9]{10}$/.test(v)) { const A = "abcdefghijkmnpqrstuvwxyz23456789"; v = Array.from({ length:10 }, () => A[Math.random()*A.length | 0]).join(""); grava(K_ID, v); } return v; })();
@@ -211,19 +211,23 @@
       .concat(ids.map(id => { const o = L.outros[id], a = A(id); return { d:Math.max(0, a.d || 0), nome:nomeDe(o), vivo:aoVivo(o), mexe:a.mexe, r:(o.r || "").slice(0, a.mexe ? Math.max(0, (a.k || 0) - 1) : (a.k || 0)), ap:o.ap, id, pop:a.pop }; }));
     const ord = [cols[0]]; cols.slice(1).forEach((x, i) => i % 2 ? ord.push(x) : ord.unshift(x));   // você no meio
     const topo = 16, rodape = 14, chao = topo + 10, altura = Hc - chao - rodape - 4;
-    const fundoMax = Math.max(600, ...cols.map(x => x.d)) * 1.12; L.esc += (fundoMax - L.esc)*.06; const esc = Math.max(L.esc, fundoMax*.9);
+    const fundoMax = Math.max(600, ...cols.map(x => x.d)) * 1.12; L.esc += (fundoMax - L.esc)*.06;
+    const esc = Math.pow(1.02, Math.round(Math.log(Math.max(L.esc, fundoMax*.9)) / Math.log(1.02)));   // em degraus de 2%: o cenário só é redesenhado quando a escala muda
     const Y = d => chao + Math.min(1, d / esc) * altura;
-    // terra em faixas de camada
-    g.fillStyle = "#120c08"; g.fillRect(0, 0, Wc, Hc);
-    g.fillStyle = "#1f1220"; g.fillRect(0, 0, Wc, chao);
-    LAYERS.forEach((Ly, i) => { const y0 = Y(Ly.from), y1 = i + 1 < LAYERS.length ? Y(LAYERS[i + 1].from) : Hc; if (y0 >= Hc) return;
-      g.fillStyle = Ly.pal[0]; g.fillRect(0, y0, Wc, y1 - y0); g.fillStyle = Ly.pal[2]; for (let x = (i*7) % 9; x < Wc; x += 9) g.fillRect(x, y0 + ((x*13) % Math.max(1, y1 - y0 - 3)), 3, 3); });
-    g.fillStyle = "#86c24f"; g.fillRect(0, chao - 2, Wc, 3);
-    g.fillStyle = "#120c08"; g.fillRect(0, Hc - rodape - 2, Wc, rodape + 2);   // faixa escura embaixo, pra ler a profundidade
-    const cw = Wc / ord.length;
+    g.drawImage(cenario(Wc, Hc, chao, altura, rodape, esc, estreito), 0, 0);
+    const cw = Wc / ord.length; { const mx = Math.max(...ord.map(x => x.d)); if (mx > 0) ord.find(x => x.d === mx).lider = true; }
     ord.forEach((col, i) => {
       const x = cw*i + cw/2, w = Math.max(10, Math.min(cw*.62, 30)), yb = Y(col.d);
-      g.fillStyle = "rgba(6,4,3,.72)"; g.fillRect(Math.round(x - w/2), chao, Math.round(w), Math.max(0, yb - chao));   // o túnel
+      const tx = Math.round(x - w/2), tw2 = Math.round(w), th = Math.max(0, Math.round(yb - chao));   // o túnel: escuro, com borda clara e pedrinhas
+      if (th > 0) { g.fillStyle = "rgba(10,6,4,.82)"; g.fillRect(tx, chao, tw2, th);
+        g.fillStyle = "rgba(255,230,190,.13)"; g.fillRect(tx - 1, chao, 1, th); g.fillRect(tx + tw2, chao, 1, th);
+        g.fillStyle = "rgba(0,0,0,.35)"; g.fillRect(tx, chao, 2, th);
+        for (let k = 0; k < th; k += 7) if (h(i*31 + k, 9) < .35) { g.fillStyle = "rgba(255,240,210,.08)"; g.fillRect(tx + 2 + Math.floor(h(k, i + 3)*(tw2 - 4)), chao + k, 2, 2); } }
+      { const ly = Math.max(chao, yb - 10), rg = g.createRadialGradient(x, ly, 2, x, ly, w*1.6);   // a lanterna do capacete ilumina em volta
+        rg.addColorStop(0, col.eu ? "rgba(255,200,110,.38)" : "rgba(255,220,150,.24)"); rg.addColorStop(1, "rgba(255,220,150,0)"); g.fillStyle = rg; g.fillRect(x - w*1.6, ly - w*1.6, w*3.2, w*3.2); }
+      if (col.mexe) { const L2 = LAYERS[layerAt(col.d)] || LAYERS[0];   // farelos de terra voando enquanto cava
+        for (let k = 0; k < 5; k++) { const f = ((t / 260 + k / 5 + i*.13) % 1), sx = x + (k - 2) * w*.28 + Math.sin(t / 70 + k)*2, sy = yb + 2 - f*14;
+          g.globalAlpha = 1 - f; g.fillStyle = L2.pal[1 + (k % 3)]; g.fillRect(Math.round(sx), Math.round(sy), 2, 2); } g.globalAlpha = 1; }
       if (col.eu) { g.strokeStyle = "rgba(242,169,59,.55)"; g.lineWidth = 1; g.strokeRect(Math.round(cw*i) + .5, .5, Math.round(cw) - 1, Hc - 1); }
       // uma marquinha por resposta, na profundidade em que ela chegou
       let acc = 0; [...col.r].forEach(ch => { if (ch === "x") return; const T = TIERS[+ch]; acc += T.m; const yy = Y(acc);
@@ -234,6 +238,9 @@
         g.save(); g.translate(x, Math.max(chao + hS/2 - 4, yb - hS/2)); if (col.mexe) g.rotate(Math.PI + Math.sin(t / 60)*.12);
         if (col.pop && t - col.pop < 400) { const s2 = 1 + .25*Math.sin((t - col.pop) / 400 * Math.PI); g.scale(s2, s2); }
         g.globalAlpha = col.eu || col.vivo ? 1 : .8; g.drawImage(spr, -wS/2, -hS/2, wS, hS); g.restore(); g.globalAlpha = 1; }
+      if (col.lider) { const cy2 = Math.max(chao + 2, yb - Math.min(cw*.9, 34) - 6), cx2 = Math.round(x) - 5;   // coroa em quem está mais fundo
+        g.fillStyle = "#ffd257"; g.fillRect(cx2, cy2 + 2, 10, 4); g.fillRect(cx2, cy2, 2, 2); g.fillRect(cx2 + 4, cy2 - 1, 2, 3); g.fillRect(cx2 + 8, cy2, 2, 2);
+        g.fillStyle = "#ff4d6d"; g.fillRect(cx2 + 4, cy2 + 3, 2, 2); g.fillStyle = "#b8862a"; g.fillRect(cx2, cy2 + 5, 10, 1); }
       // nome em cima, profundidade embaixo
       g.font = `${estreito ? 8 : 9}px Silkscreen, monospace`; g.textAlign = "center"; g.textBaseline = "middle";
       let nm = col.nome.toUpperCase(); while (nm.length > 2 && g.measureText(nm).width > cw - (col.vivo ? 9 : 3)) nm = nm.slice(0, -1);
@@ -242,6 +249,49 @@
       let fd = `${fmtL(Math.floor(col.d))}m`; if (g.measureText(fd).width > cw - 3) fd = col.d >= 1000 ? `${(col.d / 1000).toFixed(1).replace(".", CFG.lang === "pt" ? "," : ".")}k` : String(Math.floor(col.d));
       g.fillStyle = col.eu ? "#f2a93b" : "#b9a892"; g.fillText(fd, x, Hc - 8);
     });
+    if (L.cen && L.cen.r) { g.globalAlpha = .9; g.drawImage(L.cen.r, 0, 0); g.globalAlpha = 1; }
+  }
+
+  // o cenário da pista (céu, grama e as camadas de terra em pixel art). Fica guardado e só é refeito quando muda o tamanho ou a escala.
+  function cenario(Wc, Hc, chao, altura, rodape, esc, estreito){
+    const k = [Wc, Hc, chao, altura, esc, CFG.lang, estreito].join("|"); if (L.cen && L.cen.k === k) return L.cen.c;
+    const c = L.cen && L.cen.c || document.createElement("canvas"); c.width = Wc; c.height = Hc; const g = c.getContext("2d"); g.imageSmoothingEnabled = false;
+    const Y = d => chao + Math.min(1, d / esc) * altura, P = 3, R = (x, y, w, hh, cor) => { g.fillStyle = cor; g.fillRect(x, y, w, hh); };
+    // céu de noite: degradê, estrelas, lua e morrinhos no horizonte
+    const ceu = g.createLinearGradient(0, 0, 0, chao); ceu.addColorStop(0, "#0b0814"); ceu.addColorStop(1, "#2a1a2e"); g.fillStyle = ceu; g.fillRect(0, 0, Wc, chao);
+    for (let i = 0; i < Wc / 9; i++) R(Math.floor(h(i, 41)*Wc), Math.floor(h(i, 42)*(chao - 4)), 1, 1, h(i, 43) < .3 ? "#fff6dc" : "#8a7f9a");
+    R(Wc - 14, 3, 6, 6, "#f5e9d6"); R(Wc - 12, 3, 4, 2, "#fffaf0"); R(Wc - 15, 4, 1, 4, "#d8c8b0");
+    for (let x = 0; x < Wc; x += 2) { const hh = 3 + Math.round((Math.sin(x*.05) + Math.sin(x*.013 + 1))*2); R(x, chao - 2 - hh, 2, hh, "#1a1424"); }
+    // camadas: pixels de 3 px nas 4 cores de cada camada, com a divisa ondulando
+    for (let y = chao; y < Hc - rodape - 2; y += P) for (let x = 0; x < Wc; x += P) {
+      const prof = (y - chao) / altura * esc + Math.sin(x*.09 + y*.01)*esc*.006, Li = layerAt(Math.max(0, prof)), Ly = LAYERS[Li] || LAYERS[0], v = h(x / P | 0, y / P | 0);
+      R(x, y, P, P, Ly.pal[v < .45 ? 0 : v < .7 ? 1 : v < .9 ? 2 : 3]); }
+    // enfeites de cada camada (pedra, osso, fóssil, cristal, gelo, lava...)
+    for (let i = 0; i < Wc*altura / 900; i++) {
+      const x = Math.floor(h(i, 61)*(Wc - 8)), y = Math.floor(chao + 6 + h(i, 62)*(altura - 12)), prof = (y - chao) / altura * esc, nm = (LAYERS[layerAt(prof)] || LAYERS[0]).name, v = h(i, 63);
+      if (nm === "TOPSOIL") { if (v < .5) { R(x, y, 4, 3, "#8a8478"); R(x + 1, y, 2, 1, "#b0aa9c"); } else { R(x, y, 6, 2, "#e8dcc4"); R(x - 1, y - 1, 2, 4, "#e8dcc4"); R(x + 5, y - 1, 2, 4, "#e8dcc4"); } }
+      else if (nm === "STONE LAYER") { R(x, y, 7, 5, "#3e3a36"); R(x + 1, y, 5, 2, "#7a736a"); }
+      else if (nm === "FOSSILS") { R(x, y + 2, 9, 1, "#e0d2b4"); for (let j = 0; j < 4; j++) R(x + 1 + j*2, y, 1, 5, "#e0d2b4"); }
+      else if (nm === "DARK CAVES") { R(x, y, 3, 2, "#0d0a10"); if (v < .3) { R(x + 6, y, 1, 1, "#ff4d6d"); R(x + 8, y, 1, 1, "#ff4d6d"); } }
+      else if (nm === "UNDERGROUND RIVER") { R(x, y, 10, 1, "#5fa8d3"); R(x + 3, y + 2, 6, 1, "#3d7fa8"); }
+      else if (nm === "ICE LAYER") { R(x + 2, y, 1, 6, "#d6f0ff"); R(x, y + 2, 5, 1, "#d6f0ff"); R(x + 1, y + 1, 3, 3, "#a8d8f0"); }
+      else if (nm === "CRYSTAL GARDEN") { const cr = v < .5 ? "#c77dff" : "#5ee0c8"; R(x + 1, y, 2, 6, cr); R(x + 4, y + 2, 2, 4, cr); R(x + 1, y, 1, 2, "#ffffff"); }
+      else if (nm === "MAGMA" || nm === "CORE") { R(x, y, 4, 4, "#ff8a1f"); R(x + 1, y + 1, 2, 2, "#ffd257"); }
+      else if (nm === "BEDROCK") { R(x, y, 6, 4, "#0c0a0e"); }
+      else { R(x, y, 2, 2, "#ffffff"); }
+    }
+    // escurece quanto mais fundo (como no jogo) e marca o nome de cada camada que aparece
+    const sombra = g.createLinearGradient(0, chao, 0, Hc - rodape); sombra.addColorStop(0, "rgba(6,4,3,0)"); sombra.addColorStop(1, "rgba(6,4,3,.35)"); g.fillStyle = sombra; g.fillRect(0, chao, Wc, Hc - rodape - chao);
+    // os nomes das camadas ficam numa folha à parte, desenhada por cima dos túneis (senão o túnel esconde o nome)
+    const rt = L.cen && L.cen.r || document.createElement("canvas"); rt.width = Wc; rt.height = Hc; const gr = rt.getContext("2d");
+    gr.font = `${estreito ? 7 : 8}px Silkscreen, monospace`; gr.textAlign = "left"; gr.textBaseline = "top";
+    LAYERS.forEach((Ly, i) => { if (!i) return; const y = Math.round(Y(Ly.from)); if (y > Hc - rodape - 14 || y - Y(LAYERS[i - 1].from) < 14) return;
+      R(0, y, Wc, 1, "rgba(0,0,0,.4)"); const txt = `${L10("layers")[i]} · ${fmtL(Ly.from)}m`; gr.fillStyle = "rgba(0,0,0,.6)"; gr.fillRect(2, y + 2, gr.measureText(txt).width + 4, 9); gr.fillStyle = "rgba(243,233,220,.85)"; gr.fillText(txt, 4, y + 3); });
+    // grama com tufinhos e a faixa escura de baixo
+    R(0, chao - 2, Wc, 3, "#86c24f"); R(0, chao + 1, Wc, 1, "#456b26");
+    for (let x = 0; x < Wc; x += 3) { const hh = Math.floor(h(x, 7)*3); if (hh) R(x, chao - 2 - hh, 1, hh, MOSS[x % 3]); }
+    R(0, Hc - rodape - 2, Wc, rodape + 2, "#120c08"); R(0, Hc - rodape - 2, Wc, 1, "#3a2a20");
+    L.cen = { k, c, r:rt }; return c;
   }
 
   /* ---------- no cartão: o que os outros responderam nessa pergunta ---------- */
@@ -268,16 +318,16 @@
       .sort((a, b) => b.p - a.p || (a.eu ? -1 : b.eu ? 1 : 0));
     const k = todos.findIndex(x => x.eu), mostra = todos.slice(0, 8); if (k >= 8) mostra.push(todos[k]);
     const quad = r => [...r].map(c => { const T = c === "x" ? null : TIERS[+c]; return `<i style="background:${!T ? "#120c08" : T.col === "rainbow" ? "linear-gradient(135deg,#ff4d6d,#ffd257,#86c24f,#4c8dff,#a35cff)" : T.col}"></i>`; }).join("");
-    box.innerHTML = `<div class="ladoRT">${tr("ladoRank")}</div><ol>` + mostra.map(x => `<li class="${x.eu ? "eu" : ""}"><b>${todos.indexOf(x) + 1}º</b><span class="nm">${x.vivo ? '<i class="vivo">●</i> ' : ""}${esc2(x.eu ? `${x.nome} (${tr("ladoVoce").toLowerCase()})` : x.nome)}</span><span class="q">${quad(x.r)}</span><span class="m">${x.f ? fmtL(x.p*10) + " m" : tr("ladoAinda")}</span></li>`).join("") + "</ol>";
+    box.innerHTML = `<div class="ladoRT">${tr(L.sala ? "ladoRankS" : "ladoRank")}</div><ol>` + mostra.map(x => `<li class="${x.eu ? "eu" : ""}"><b>${todos.indexOf(x) + 1}º</b><span class="nm">${x.vivo ? '<i class="vivo">●</i> ' : ""}${esc2(x.eu ? `${x.nome} (${tr("ladoVoce").toLowerCase()})` : x.nome)}</span><span class="q">${quad(x.r)}</span><span class="m">${x.f ? fmtL(x.p*10) + " m" : tr("ladoAinda")}</span></li>`).join("") + "</ol>";
   }
 
   /* ---------- 16/12 (pedido do quito): o mesmo modo dentro do NAJA PARTY, numa sala, todo mundo ao mesmo tempo ----------
      O líder sorteia 7 perguntas e todo mundo começa junto. Cada um cava no seu ritmo (com o tempo por pergunta da sala)
      e vê os outros da sala na pista, ao vivo. Quando todos terminam, aparece o ranking da sala (quem cavou mais fundo ganha).
      O placar de cada um vai em rooms/<sala>/live/<id>/c, o mesmo lugar da Masmorra (as regras do Firebase já aceitam). */
-  Object.assign(STR.pt, { m_lado:"👥 Cavada Lado a Lado", d_lado:"as mesmas perguntas pra todo mundo, sorteadas do banco inteiro, ao mesmo tempo. Cada um cava no seu ritmo e vê os outros cavando do lado. Resposta mais rara cava mais fundo; ganha quem chegar mais fundo." });
-  Object.assign(STR.en, { m_lado:"👥 Side by Side Dig", d_lado:"the same prompts for everyone, drawn from the whole bank, at the same time. Each one digs at their own pace and sees the others digging beside them. Rarer answers dig deeper; the deepest digger wins." });
-  const SALA_N = { pt:"LADO A LADO", en:"SIDE BY SIDE" }, SALA_QS = [7, 10, 15, 20, 30, 50];
+  Object.assign(STR.pt, { m_lado:"⛏️ Corrida ao Núcleo", d_lado:"as mesmas perguntas pra todo mundo, sorteadas do banco inteiro, ao mesmo tempo. Cada um cava no seu ritmo e vê os outros cavando do lado. Resposta mais rara cava mais fundo; ganha quem chegar mais fundo." });
+  Object.assign(STR.en, { m_lado:"⛏️ Race to the Core", d_lado:"the same prompts for everyone, drawn from the whole bank, at the same time. Each one digs at their own pace and sees the others digging beside them. Rarer answers dig deeper; the deepest digger wins." });
+  const SALA_N = { pt:"CORRIDA AO NÚCLEO", en:"RACE TO THE CORE" }, SALA_QS = [7, 10, 15, 20, 30, 50];
   try {
     MODOS.push("lado"); TEMPOS.lado = [15, 25, 40]; TEMPO_PAD.lado = 25;
     const lobby0 = oLobbyModo;
