@@ -11,7 +11,7 @@
 i.vivo { color:#5fe36a; font-style:normal; }
 
 /* a pista: no PC fica à esquerda; no celular, uma faixa em cima da barra de resposta */
-#ladoPista { position:fixed; z-index:4; left:12px; top:76px; width:clamp(190px, calc((100vw - 640px) / 2 - 24px), 330px); height:min(62vh, 520px);
+#ladoPista { position:fixed; z-index:4; left:12px; top:76px; width:clamp(190px, calc((100vw - 640px) / 2 - 24px), 360px); height:min(62vh, 520px);
   background:#241912e6; border:2px solid var(--line); box-shadow:4px 4px 0 #0008; padding:6px; display:flex; flex-direction:column; gap:5px; pointer-events:none; }
 #ladoPista.hide { display:none; }
 #ladoTopo { font-family:var(--display); font-size:10px; letter-spacing:1px; color:var(--amber); text-align:center; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
@@ -56,3 +56,22 @@ body.ladoMuitas #squares { flex-wrap:wrap; gap:2px; max-width:min(300px, 46vw); 
 body.ladoMuitas .sq { width:7px; height:7px; border-width:1px; }
 body.ladoMuitas #eGrid { flex-wrap:wrap; }
 body.ladoMuitas #ladoFim li { grid-template-columns:2.2em 1fr auto; } body.ladoMuitas #ladoFim li .q { display:none; }
+
+/* 16/12 (pedido do quito): salas com até 20 pessoas. Com muita gente, tudo fica um pouco menor pra caber. */
+/* lobby: 5 colunas de cartões menores a partir de 9 jogadores (no celular, 5 também) */
+#lbCartas:has(.lbCarta:nth-child(9):not(.vaga)) { grid-template-columns:repeat(5, minmax(0, 1fr)); gap:10px 6px; }
+#lbCartas:has(.lbCarta:nth-child(9):not(.vaga)) .lbCarta { min-height:0; padding:9px 3px 5px; }
+#lbCartas:has(.lbCarta:nth-child(9):not(.vaga)) .lbCarta img { width:min(50px, 100%); }
+#lbCartas:has(.lbCarta:nth-child(9):not(.vaga)) .lbCarta b { font-size:.72em; }
+#lbCartas:has(.lbCarta:nth-child(9):not(.vaga)) .lbCarta.lider::before { font-size:13px; top:-10px; }
+/* roda da Naja Party: lugares menores com 9+ e ainda menores com 13+ */
+#den:has(.seat:nth-of-type(9)) .seat { width:74px; font-size:calc(var(--fs) * .66); }
+#den:has(.seat:nth-of-type(9)) .seat .mnd { transform:scale(.8); margin-bottom:-6px; }
+#den:has(.seat:nth-of-type(13)) .seat { width:62px; font-size:calc(var(--fs) * .58); }
+#den:has(.seat:nth-of-type(13)) .seat .mnd { transform:scale(.66); margin:-6px auto -10px; }
+@media (max-width:560px) {
+  #den:has(.seat:nth-of-type(9)) .seat { width:56px; font-size:calc(var(--fs) * .52); }
+  #den:has(.seat:nth-of-type(13)) .seat { width:44px; font-size:calc(var(--fs) * .46); letter-spacing:0; }
+  #den:has(.seat:nth-of-type(13)) .seat .mnd { transform:scale(.55); margin:-10px auto -14px; }
+  #den:has(.seat:nth-of-type(13)) .seat > div:not(.mnd):not(.on) { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+}

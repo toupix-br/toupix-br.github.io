@@ -203,7 +203,7 @@
     if (c.width !== Wc*dpr || c.height !== Hc*dpr) { c.width = Wc*dpr; c.height = Hc*dpr; }
     const g = c.getContext("2d"); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.imageSmoothingEnabled = false;
     // quem entra: você + quantos couberem (pelo menos 38 px por coluna)
-    const max = Math.max(1, Math.min(9, Math.floor(Wc / 40) - 1)), ids = escolhidos(max), agora = performance.now();
+    const max = Math.max(1, Math.min(19, Math.floor(Wc / (estreito ? 34 : 30)) - 1)), ids = escolhidos(max), agora = performance.now();
     ids.forEach(id => { const a = A(id); if (a.t0 && agora >= a.t0) { const p = Math.min(1, (agora - a.t0) / a.dur), e = p < .5 ? 4*p*p*p : 1 - Math.pow(-2*p + 2, 3)/2;
       a.d = a.de + (a.para - a.de)*e; a.mexe = p < 1;
       if (p >= 1 && a.chega) { a.chega = 0; a.pop = agora; } } else a.mexe = false; });

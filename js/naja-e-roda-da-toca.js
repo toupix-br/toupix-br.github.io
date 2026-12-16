@@ -159,6 +159,7 @@ const LETRAS = "ABCDEFGHJKLMNPQRSTUVWXYZ";   // sem I e O pra não confundir com
 const oSay = (id, k, v) => { $(id).textContent = k ? tr(k, v) : ""; };
 const oRef = p => FB.ref(`rooms/${p}`);
 function oNome(){ const n = $("oName").value.trim().slice(0, 15); if (!n) { oSay("oSetupMsg", "oErrName"); return null; } return n; }
+const SALA_MAX = 20;   // 16/12 (pedido do quito): até 20 pessoas por sala (antes 8)
 async function oEntra(code, name, criar){
   if (!window.FB) return oSay("oSetupMsg", "oErrNet");
   oSay("oSetupMsg", "oConnecting");
@@ -170,7 +171,7 @@ async function oEntra(code, name, criar){
       // o líder fechou a aba: a sala NÃO fecha; o jogador mais antigo vira líder (oAssume)
     } else {
       const s = await FB.get(oRef(code)); if (!s.exists() || !s.child("meta").exists()) return oSay("oSetupMsg", "oErrCode");
-      const pl = s.child("players").val() || {}; if (!pl[uid] && Object.keys(pl).length >= 8) return oSay("oSetupMsg", "oErrFull");
+      const pl = s.child("players").val() || {}; if (!pl[uid] && Object.keys(pl).length >= SALA_MAX) return oSay("oSetupMsg", "oErrFull");
     }
     const eu = oRef(`${code}/players/${uid}`);
     await FB.set(eu, { name, joined:Date.now() }); FB.onDisconnect(eu).remove();   // fechou a aba = sai da sala

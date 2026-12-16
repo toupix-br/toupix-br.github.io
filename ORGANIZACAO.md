@@ -78,3 +78,8 @@ Também é um modo da sala do Naja Party ("👥 Cavada Lado a Lado"). O líder e
 mesmas perguntas na hora, cava no seu ritmo e vê os outros da sala na pista, ao vivo. Quando todos terminam, aparece o pódio
 (quem fez mais pontos ganha). O placar vai em `rooms/<sala>/live/<jogador>/c` (o mesmo lugar da Masmorra), então **não precisa de regra nova**.
 O código fica no fim do `js/cavada-lado.js` (ele acrescenta o modo na lista `MODOS` do `online-modos.js`).
+
+## Salas com até 20 pessoas (16/12)
+O limite de gente numa sala online fica em `SALA_MAX` (`js/naja-e-roda-da-toca.js`), agora 20 (antes 8). As regras do Firebase não limitam.
+Com muita gente, o lobby mostra cartões menores (5 por linha) e a roda da Naja Party usa lugares menores (`css/lado.css`).
+No celular, a Naja Party com mais de 12 pessoas fica apertada; Masmorra, Velocidade e Cavada Lado a Lado cabem bem.
