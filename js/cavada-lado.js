@@ -8,6 +8,7 @@
    Firebase: lado/<dia>-<idioma>-<código das perguntas>/<jogador> = { n:nome, r:"35x2" (raridade de cada resposta, x = não valeu),
    a:"resp1|resp2|...", p:pontos, f:terminou, t:hora, ap:aparência do bicho }. As regras estão no database.rules.json. */
 (function(){
+  const LADO_DIARIO = false;   // botões do modo diário na tela inicial e no menu (desligados: o modo fica só no Naja Party)
   const K_EST = "digLado1", K_ID = "digLadoId", K_NOME = "digLadoNome";
   Object.assign(STR.pt, { ladoBtn:"CAVADA LADO A LADO", ladoT:"👥 CAVADA LADO A LADO",
     ladoDesc:"As mesmas {q} perguntas pra todo mundo hoje, e você cava vendo os outros do seu lado. Quem já jogou aparece como <b>fantasma</b>, refazendo a cavada dele pergunta a pergunta junto com você. Quem está jogando agora aparece <b>ao vivo</b>. A resposta de cada um só aparece depois que você responde a mesma pergunta.",
@@ -93,12 +94,15 @@
     const pista = document.createElement("div"); pista.id = "ladoPista"; pista.className = "hide"; pista.setAttribute("aria-hidden", "true");
     pista.innerHTML = `<div id="ladoTopo"></div><canvas id="ladoC"></canvas>`; document.body.appendChild(pista);
     const cardL = document.createElement("div"); cardL.id = "ladoCard"; cardL.hidden = true; $("cMore").after(cardL);
-    // botão na tela inicial (na doca, do lado do Desafio Acadêmico) e no menu ☰
+    // 16/12 (pedido do quito): o modo fica só dentro do Naja Party. O botão verde da tela inicial e o do menu ☰ saíram;
+    // pra voltar com eles, troque LADO_DIARIO pra true (o modo diário continua todo aqui embaixo).
+    if (LADO_DIARIO) {
     const doca = $("v8dock"), b = document.createElement("button"); b.type = "button"; b.id = "ladoDock"; b.className = "v8d ladoDock";
     b.appendChild(icone()); const s = document.createElement("span"); s.dataset.t = "ladoBtn"; b.appendChild(s); b.onclick = () => { try { SOM.clique(); } catch (e) {} abre(); };
     if (doca) doca.insertBefore(b, $("acDock") || null); else { const t = $("titleBtns"); if (t) t.appendChild(b); }
     const m = document.createElement("button"); m.type = "button"; m.className = "btn"; m.id = "bLado"; m.dataset.t = "ladoBtn"; m.onclick = abre;
     const grade = document.querySelector("#menu .mgrid"), depois = $("bFree"); grade.insertBefore(m, depois ? depois.nextSibling : null);
+    }
     $("ladoVolta").onclick = fechaPainel; $("ladoVai").onclick = comeca;
     $("ladoNome").addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); comeca(); } });
   }
