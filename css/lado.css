@@ -50,3 +50,9 @@ i.vivo { color:#5fe36a; font-style:normal; }
 #v8dock .ladoDock canvas { width:30px; height:30px; }
 #v8dock:has(.ladoDock) .acDock { grid-column:span 4; }
 @media (max-width:720px) { #v8dock .ladoDock, #v8dock:has(.ladoDock) .acDock { grid-column:span 2; } #v8dock .ladoDock { padding:6px 8px; } #v8dock .ladoDock canvas { width:24px; height:24px; } #v8dock .ladoDock span { font-size:9px; } }
+
+/* sala do Naja Party com muitas perguntas (15, 20, 30, 50): quadradinhos menores e quebrando linha */
+body.ladoMuitas #squares { flex-wrap:wrap; gap:2px; max-width:min(300px, 46vw); margin-left:auto; margin-right:auto; }
+body.ladoMuitas .sq { width:7px; height:7px; border-width:1px; }
+body.ladoMuitas #eGrid { flex-wrap:wrap; }
+body.ladoMuitas #ladoFim li { grid-template-columns:2.2em 1fr auto; } body.ladoMuitas #ladoFim li .q { display:none; }

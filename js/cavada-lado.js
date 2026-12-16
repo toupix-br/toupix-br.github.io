@@ -48,7 +48,8 @@
 
   /* ---------- estado da partida ---------- */
   const L = { on:false, E:null, outros:{}, fb:null, off:false, nome:"", env:"", envT:0, anim:new Map(), spr:new Map(), raf:0, vis:0, esc:600 };
-  const visto = () => !L.E ? 0 : L.E.done ? N_DIA : L.E.log.length;   // quantas perguntas você já respondeu = quanto dos outros dá pra ver
+  const nQ = () => (L.E && L.E.ids && L.E.ids.length) || N_DIA;   // diário: 7; na sala do Naja Party: o que o líder escolheu
+  const visto = () => !L.E ? 0 : L.E.done ? nQ() : L.E.log.length;   // quantas perguntas você já respondeu = quanto dos outros dá pra ver
   const ateAqui = (o, n) => (o.r || "").slice(0, n).split("");
   const fundoDe = (o, n) => ateAqui(o, n).reduce((s, c) => s + (c === "x" ? 0 : TIERS[+c].m), 0);
   const ptsDe = (o, n) => ateAqui(o, n).reduce((s, c) => s + (c === "x" ? 0 : TIERS[+c].pts), 0);
@@ -73,7 +74,7 @@
     if (r === L.env && feito === L.envF && agora - L.envT < 15000) return;
     if (feito && L.envF && r === L.env) return;
     L.env = r; L.envF = feito; L.envT = agora;
-    const a = E.log.map(l => l ? String((CFG.lang === "en" && l.ne) || l.n || "").replace(/\|/g, "/").slice(0, 40) : "").join("|").slice(0, 400);
+    const a = E.log.map(l => l ? String((CFG.lang === "en" && l.ne) || l.n || "").replace(/\|/g, "/").slice(0, 40) : "").join("|").slice(0, L.sala ? 3000 : 400);
     if (L.sala) {   // na sala do Naja Party: vai pra live/<eu>/c (o mesmo lugar que a Masmorra usa; não precisa de regra nova)
       const c = { g:L.sala.gid, d:E.score | 0, q:r, a, n:E.log.length, x:feito ? 1 : 0 }; try { const ap = masmAp(); if (ap) c.ap = ap; } catch (e) {}
       FB.update(oRef(`${L.sala.code}/live/${ON.uid}`), { c }).catch(() => {}); return; }
@@ -259,7 +260,7 @@
     if (!L.on) return; let box = $("ladoFim");
     if (!box) { box = document.createElement("div"); box.id = "ladoFim"; $("eRank").after(box); }
     const eu = { nome:L.nome, p:score, r:L.E.log.map(l => l ? String(l.t) : "x").join(""), eu:true, f:true };
-    const todos = [eu].concat(Object.values(L.outros).filter(o => o && o.r != null).map(o => ({ nome:nomeDe(o), p:ptsDe(o, N_DIA), r:o.r, vivo:aoVivo(o), f:o.f })))
+    const todos = [eu].concat(Object.values(L.outros).filter(o => o && o.r != null).map(o => ({ nome:nomeDe(o), p:ptsDe(o, nQ()), r:o.r, vivo:aoVivo(o), f:o.f })))
       .sort((a, b) => b.p - a.p || (a.eu ? -1 : b.eu ? 1 : 0));
     const k = todos.findIndex(x => x.eu), mostra = todos.slice(0, 8); if (k >= 8) mostra.push(todos[k]);
     const quad = r => [...r].map(c => { const T = c === "x" ? null : TIERS[+c]; return `<i style="background:${!T ? "#120c08" : T.col === "rainbow" ? "linear-gradient(135deg,#ff4d6d,#ffd257,#86c24f,#4c8dff,#a35cff)" : T.col}"></i>`; }).join("");
@@ -270,21 +271,28 @@
      O líder sorteia 7 perguntas e todo mundo começa junto. Cada um cava no seu ritmo (com o tempo por pergunta da sala)
      e vê os outros da sala na pista, ao vivo. Quando todos terminam, aparece o ranking da sala (quem cavou mais fundo ganha).
      O placar de cada um vai em rooms/<sala>/live/<id>/c, o mesmo lugar da Masmorra (as regras do Firebase já aceitam). */
-  Object.assign(STR.pt, { m_lado:"👥 Cavada Lado a Lado", d_lado:"as mesmas 7 perguntas pra todo mundo, ao mesmo tempo. Cada um cava no seu ritmo e vê os outros cavando do lado. Resposta mais rara cava mais fundo; ganha quem chegar mais fundo." });
-  Object.assign(STR.en, { m_lado:"👥 Side by Side Dig", d_lado:"the same 7 prompts for everyone, at the same time. Each one digs at their own pace and sees the others digging beside them. Rarer answers dig deeper; the deepest digger wins." });
-  const SALA_N = { pt:"LADO A LADO", en:"SIDE BY SIDE" };
+  Object.assign(STR.pt, { m_lado:"👥 Cavada Lado a Lado", d_lado:"as mesmas perguntas pra todo mundo, sorteadas do banco inteiro, ao mesmo tempo. Cada um cava no seu ritmo e vê os outros cavando do lado. Resposta mais rara cava mais fundo; ganha quem chegar mais fundo." });
+  Object.assign(STR.en, { m_lado:"👥 Side by Side Dig", d_lado:"the same prompts for everyone, drawn from the whole bank, at the same time. Each one digs at their own pace and sees the others digging beside them. Rarer answers dig deeper; the deepest digger wins." });
+  const SALA_N = { pt:"LADO A LADO", en:"SIDE BY SIDE" }, SALA_QS = [7, 10, 15, 20, 30, 50];
   try {
     MODOS.push("lado"); TEMPOS.lado = [15, 25, 40]; TEMPO_PAD.lado = 25;
     const lobby0 = oLobbyModo;
     oLobbyModo = function(r, lider){ lobby0.apply(this, arguments);
       const c = lider ? oCfg() : ((r.game && r.game.cfg) || {}); if (c.modo !== "lado") return;
-      ["oLivesL","oTemaL","oRodL","oTipoL"].forEach(id => show(id, false));
-      $("oModoDesc").textContent = `${tr("m_lado")} · ${fmtTempo(c.tempo || 25)} · ${tr("nQ", { n:N_DIA })} — ${tr("d_lado")}`; };
+      ["oLivesL","oTemaL","oTipoL"].forEach(id => show(id, false));
+      const rs = $("oRodSel"); if (rs.dataset.k !== "lado") { rs.dataset.k = "lado"; rs.innerHTML = SALA_QS.map(n => `<option>${n}</option>`).join(""); }   // 16/12 (pedido do quito): o líder escolhe quantas
+      const n = SALA_QS.includes(+c.rod) ? +c.rod : 10; if (lider) { rs.value = String(n); if (c.rod !== n) c.rod = n; } show("oRodL", lider);
+      $("oModoDesc").textContent = `${tr("m_lado")} · ${fmtTempo(c.tempo || 25)} · ${tr("nQ", { n })} — ${tr("d_lado")}`; };
+    const lobbyVolta = oLobbyModo;   // nos outros modos o seletor de perguntas volta a ser 10, 15, 20 (Velocidade)
+    oLobbyModo = function(r, lider){ const c = lider ? oCfg() : ((r.game && r.game.cfg) || {}), rs = $("oRodSel");
+      if (c.modo !== "lado" && rs.dataset.k === "lado") { rs.dataset.k = ""; rs.innerHTML = [10, 15, 20].map(n => `<option>${n}</option>`).join(""); if (lider) rs.value = String([10, 15, 20].includes(+c.rod) ? c.rod : 10); }
+      return lobbyVolta.apply(this, arguments); };
+    $("oModoSel").addEventListener("change", e => { if (e.target.value !== "lado") oLobbyModo(ON && ON.room || {}, true); });   // trocou de modo: o seletor volta na hora
     const start0 = $("oStartB").onclick;
     $("oStartB").onclick = function(){
       if (!ON || oCfg().modo !== "lado") return start0.apply(this, arguments);
       const pl = ON.room.players || {}, ids = Object.keys(pl).sort((a, b) => pl[a].joined - pl[b].joined); if (ids.length < 2) return;
-      const qs = misturaFamilias(pool().filter(doDia)).filter(id => getQ(id)).slice(0, N_DIA), t0 = FB.now() + 1500;
+      const qs = misturaFamilias(pool().filter(doDia)).filter(id => getQ(id)).slice(0, SALA_QS.includes(+oCfg().rod) ? +oCfg().rod : 10), t0 = FB.now() + 1500;
       FB.update(oRef(ON.code), { "meta/state":"play", game:{ modo:"lado", cfg:{ ...oCfg() }, order:ids, ids:qs, round:1, phase:"go", t0, gid:t0 } });
       oGarante(); };
     const partida0 = oPartida;
@@ -295,7 +303,7 @@
       if (ON.host !== ON.uid || ON.room.meta.state !== "play" || g.phase === "fim") return;
       if (!ON.hbT || performance.now() - ON.hbT > 3000) { ON.hbT = performance.now(); FB.update(oGame(), { hb:FB.now() }).catch(() => {}); }   // sinal de vida do líder
       const pl = ON.room.players || {}, lv = ON.room.live || {}, aqui = g.order.filter(u => pl[u]);
-      const todos = aqui.length && aqui.every(u => (oViva(lv, u, "c", g) || {}).x), estourou = FB.now() > g.t0 + N_DIA*((g.cfg.tempo || 25) + 40)*1000;
+      const todos = aqui.length && aqui.every(u => (oViva(lv, u, "c", g) || {}).x), estourou = FB.now() > g.t0 + (g.ids || []).length*((g.cfg.tempo || 25) + 40)*1000;
       if (!todos) ON.ladoTodosT = 0; else if (!ON.ladoTodosT) ON.ladoTodosT = performance.now();
       if ((todos && performance.now() - ON.ladoTodosT > 3500) || estourou) FB.update(oGame(), { phase:"fim" }); };   // 3,5 s pra todo mundo ver a própria cavada antes do pódio
     const limpa0 = oLimpaCena;
@@ -313,7 +321,7 @@
     L.velho = { day:DAY, key:KEY.dia, tempo:CFG.tempo, s:{ pt:[STR.pt.dailyN, STR.pt.v6Img1], en:[STR.en.dailyN, STR.en.v6Img1] } };
     STR.pt.dailyN = STR.pt.v6Img1 = SALA_N.pt; STR.en.dailyN = STR.en.v6Img1 = SALA_N.en;
     KEY.dia = "digLadoSala"; L.E = { dia:hoje, ids:g.ids || [], log:[], score:0, done:false, pend:null, prazo:0 }; DAY = L.E; CFG.tempo = (g.cfg && g.cfg.tempo) || 25;
-    document.body.classList.add("lado");
+    document.body.classList.add("lado"); document.body.classList.toggle("ladoMuitas", L.E.ids.length > 10);
     clearInterval(L.tick); L.tick = setInterval(() => { publica(); if (mode !== "end") atualizaLista(); }, 1000);
     cancelAnimationFrame(L.raf); L.raf = requestAnimationFrame(pinta);
     if (!g.order.includes(ON.uid)) { mode = "velEsp"; $("cdown").innerHTML = tr("rSpect"); show("cdown", true); return; }
@@ -324,7 +332,7 @@
   function salaSai(){
     const v = L.velho; L.sala = null; L.on = false; clearInterval(L.tick); cancelAnimationFrame(L.raf); show("ladoPista", false);
     if (v) { DAY = v.day; KEY.dia = v.key; CFG.tempo = v.tempo; [STR.pt.dailyN, STR.pt.v6Img1] = v.s.pt; [STR.en.dailyN, STR.en.v6Img1] = v.s.en; }
-    document.body.classList.remove("lado"); const f = $("ladoFim"); if (f) f.remove(); show("bAgain", true); show("bTour2", true); L.outros = {};
+    document.body.classList.remove("lado", "ladoMuitas"); const f = $("ladoFim"); if (f) f.remove(); show("bAgain", true); show("bTour2", true); L.outros = {};
   }
   function salaFim(r){   // o ranking final da sala: usa a tela de fim de sempre, com os pontos de cada um
     const g = r.game, lv = r.live || {}, pts = {}; g.order.forEach(u => { const c = u === ON.uid && L.sala ? { d:score } : oViva(lv, u, "c", g); if (c && c.d) pts[u] = c.d; });
