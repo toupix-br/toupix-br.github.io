@@ -63,7 +63,7 @@ Fica em `academico/<matéria>/<jogador>` = `{ n: nome, a: acertos, t: hora }`. A
 no console do Firebase (Realtime Database → Regras → Publicar).
 
 ## Cavada Lado a Lado (16/12)
-Botão verde na tela inicial (do lado do Desafio Acadêmico) e no menu ☰. Uma por dia, 7 perguntas iguais pra todo mundo
+**16/12: o quito pediu pra deixar o modo só no Naja Party**, então os botões do modo diário (tela inicial e menu ☰) estão desligados (`LADO_DIARIO = false` no começo do `js/cavada-lado.js`). O resto desta parte explica o modo diário, que continua no código. Uma por dia, 7 perguntas iguais pra todo mundo
 (diferentes das da Cavada do Dia). O jogo é a Cavada do Dia de sempre (`fluxo.js`); o `cavada-lado.js` só troca as perguntas,
 guarda o progresso em outro lugar (`digLado1`, então não mexe na Cavada do Dia, na sequência 🔥 nem na curva do dia) e desenha a pista.
 - **Fantasma**: quem já jogou hoje. Quando você responde a pergunta 1, ele desce a pergunta 1 dele, e assim por diante.
