@@ -1,0 +1,52 @@
+/* 16/12: CAVADA LADO A LADO (js/cavada-lado.js) */
+#ladoP { position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); width:min(500px, calc(100vw - 32px)); max-height:calc(100vh - 40px); overflow:auto; z-index:8; display:grid; gap:12px; font-size:var(--fs); }
+#ladoP h2 { font-family:var(--display); letter-spacing:3px; font-size:18px; color:var(--amber); margin:0; }
+#ladoP p { margin:0; line-height:1.4; } #ladoP p b { color:var(--amber); font-weight:inherit; }
+#ladoP .help { color:var(--muted); font-size:.85em; }
+.ladoLista { display:grid; gap:6px; }
+.ladoLista .ladoH { font-family:var(--display); font-size:11px; letter-spacing:2px; color:var(--muted); }
+.ladoNomes { display:flex; flex-wrap:wrap; gap:6px; }
+.ladoNomes span { border:2px solid var(--line); padding:3px 8px; font-size:.8em; background:#1a120c; }
+.ladoNomes span.vivo { border-color:#5fe36a; } .ladoNomes span.vivo::before { content:"● "; color:#5fe36a; }
+i.vivo { color:#5fe36a; font-style:normal; }
+
+/* a pista: no PC fica à esquerda; no celular, uma faixa em cima da barra de resposta */
+#ladoPista { position:fixed; z-index:4; left:12px; top:76px; width:clamp(190px, calc((100vw - 640px) / 2 - 24px), 330px); height:min(62vh, 520px);
+  background:#241912e6; border:2px solid var(--line); box-shadow:4px 4px 0 #0008; padding:6px; display:flex; flex-direction:column; gap:5px; pointer-events:none; }
+#ladoPista.hide { display:none; }
+#ladoTopo { font-family:var(--display); font-size:10px; letter-spacing:1px; color:var(--amber); text-align:center; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+#ladoC { flex:1; width:100%; min-height:0; image-rendering:pixelated; }
+@media (max-width:699px) {
+  #ladoPista { left:8px; right:30px; width:auto; top:auto; bottom:calc(104px + env(safe-area-inset-bottom, 0px)); height:clamp(118px, 23vh, 170px); padding:4px; gap:3px; }
+  #ladoTopo { font-size:8px; }
+}
+@media (max-width:699px) and (max-height:600px) { #ladoPista { height:104px; } }
+
+/* no cartão: o que os outros responderam */
+#ladoCard { text-align:left; margin:-4px 0 14px; border-top:2px dashed var(--line); padding-top:8px; display:grid; gap:3px; }
+#ladoCard[hidden] { display:none; }
+#ladoCard .mt { font-family:var(--display); font-size:10px; letter-spacing:2px; color:#5fe36a; margin-bottom:2px; }
+#ladoCard .mr { display:flex; gap:10px; align-items:baseline; font-size:calc(var(--fs) * .8); }
+#ladoCard .mr b { flex:none; font-family:var(--display); font-size:9px; letter-spacing:1px; min-width:92px; font-weight:400; }
+#ladoCard .mr span { min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+#ladoCard .mn { color:var(--muted); font-size:calc(var(--fs) * .7); margin:0; }
+@media (max-width:560px) { #ladoCard .mr b { min-width:78px; } }
+
+/* no fim: a classificação de hoje */
+#ladoFim { margin:10px 0 6px; }
+#ladoFim .ladoRT { font-family:var(--display); font-size:11px; letter-spacing:2px; color:var(--amber); text-align:center; margin-bottom:6px; }
+#ladoFim ol { list-style:none; margin:0; padding:0; display:grid; gap:4px; }
+#ladoFim li { display:grid; grid-template-columns:2.2em 1fr auto auto; gap:8px; align-items:center; padding:4px 8px; background:#1a120c; border:2px solid var(--line); font-size:.85em; }
+#ladoFim li.eu { border-color:var(--amber); }
+#ladoFim li b { font-family:var(--display); color:var(--muted); font-weight:400; }
+#ladoFim li .nm { text-align:left; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+#ladoFim li .q { display:flex; gap:2px; } #ladoFim li .q i { width:9px; height:9px; display:block; border:1px solid #120c08; }
+#ladoFim li .m { font-family:var(--display); font-size:11px; color:var(--amber); white-space:nowrap; }
+@media (max-width:420px) { #ladoFim li { grid-template-columns:2em 1fr auto; } #ladoFim li .q { display:none; } }
+
+/* botão na doca da tela inicial: divide a última linha com o Desafio Acadêmico */
+#v8dock .ladoDock { grid-column:span 4; flex-direction:row; justify-content:center; gap:10px; padding:9px 8px; border-color:#5fe36a; }
+#v8dock .ladoDock span { font-size:11px; letter-spacing:2px; color:#d6ffd9; }
+#v8dock .ladoDock canvas { width:30px; height:30px; }
+#v8dock:has(.ladoDock) .acDock { grid-column:span 4; }
+@media (max-width:720px) { #v8dock .ladoDock, #v8dock:has(.ladoDock) .acDock { grid-column:span 2; } #v8dock .ladoDock { padding:6px 8px; } #v8dock .ladoDock canvas { width:24px; height:24px; } #v8dock .ladoDock span { font-size:9px; } }

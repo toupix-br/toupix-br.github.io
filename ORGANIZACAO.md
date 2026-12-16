@@ -7,6 +7,7 @@ O `index.html` agora tem só o HTML das telas. O CSS e o código que ficavam den
 - `index.html`: as telas (HTML) e a lista de arquivos que o jogo carrega, em ordem.
 - `css/toupix.css`: todo o visual (cores, botões, painéis).
 - `css/academico.css`: o visual do Desafio Acadêmico.
+- `css/lado.css`: o visual da Cavada Lado a Lado (16/12).
 - `academico/`: as perguntas do Desafio Acadêmico, um arquivo por matéria (`biologia.js`, `historia.js`…).
   Cada arquivo só é baixado quando a pessoa escolhe a matéria. Para pôr pergunta nova: `["pergunta?", "resposta|outra forma aceita"]`
   dentro do tópico certo (a primeira resposta é a que aparece quando a pessoa erra; número tem que ser exato).
@@ -46,6 +47,7 @@ Não "corrige" uma palavra que já existe em outra ("cadeia" não vira "cadeira"
 | `academico-confere.js` | Desafio Acadêmico: correção das respostas (aceita erro de digitação pequeno, recusa outro termo) |
 | `academico-sala.js` | Desafio Acadêmico: a sala de aula em pixel art (Naja professora, bichos alunos) |
 | `academico.js` | Desafio Acadêmico: o modo (matérias, tópicos, 5 vidas, ranking por matéria) e o botão na tela inicial |
+| `cavada-lado.js` | Cavada Lado a Lado (16/12): a cavada diária vendo os outros cavarem do lado (fantasmas de quem já jogou + quem está jogando ao vivo), a pista, a lista no cartão e a classificação no fim |
 | `firebase.js` | conexão com o Firebase |
 
 ## Cuidado ao mexer
@@ -58,3 +60,14 @@ Não "corrige" uma palavra que já existe em outra ("cadeia" não vira "cadeira"
 Fica em `academico/<matéria>/<jogador>` = `{ n: nome, a: acertos, t: hora }`. As regras novas estão no `database.rules.json`
 (cada um só escreve o próprio, acertos de 1 a 200, e nunca pode baixar o recorde). Elas só valem depois de coladas
 no console do Firebase (Realtime Database → Regras → Publicar).
+
+## Cavada Lado a Lado (16/12)
+Botão verde na tela inicial (do lado do Desafio Acadêmico) e no menu ☰. Uma por dia, 7 perguntas iguais pra todo mundo
+(diferentes das da Cavada do Dia). O jogo é a Cavada do Dia de sempre (`fluxo.js`); o `cavada-lado.js` só troca as perguntas,
+guarda o progresso em outro lugar (`digLado1`, então não mexe na Cavada do Dia, na sequência 🔥 nem na curva do dia) e desenha a pista.
+- **Fantasma**: quem já jogou hoje. Quando você responde a pergunta 1, ele desce a pergunta 1 dele, e assim por diante.
+- **Ao vivo** (bolinha verde): quem está jogando agora. Desce quando responde de verdade (mas nunca passa da pergunta em que você está).
+- A resposta de cada um só aparece no cartão depois que você responde a mesma pergunta.
+- Firebase: `lado/<dia>-<idioma>-<código das perguntas>/<jogador>` = `{ n: nome, r: "35x2" (raridade de cada resposta, x = não valeu), a: respostas, p: pontos, f: terminou, t: hora, ap: bicho e roupa }`.
+  **As regras novas (`lado`) estão no `database.rules.json` e só valem depois de coladas no console do Firebase** (Realtime Database → Regras → Publicar).
+  Sem elas o modo funciona, mas cada um cava sozinho (aparece "sem conexão").
