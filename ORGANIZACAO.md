@@ -71,3 +71,9 @@ guarda o progresso em outro lugar (`digLado1`, então não mexe na Cavada do Dia
 - Firebase: `lado/<dia>-<idioma>-<código das perguntas>/<jogador>` = `{ n: nome, r: "35x2" (raridade de cada resposta, x = não valeu), a: respostas, p: pontos, f: terminou, t: hora, ap: bicho e roupa }`.
   **As regras novas (`lado`) estão no `database.rules.json` e só valem depois de coladas no console do Firebase** (Realtime Database → Regras → Publicar).
   Sem elas o modo funciona, mas cada um cava sozinho (aparece "sem conexão").
+
+### Lado a Lado no Naja Party (16/12)
+Também é um modo da sala do Naja Party ("👥 Cavada Lado a Lado"). O líder escolhe o tempo por pergunta e começa; todo mundo recebe as
+mesmas 7 perguntas na hora, cava no seu ritmo e vê os outros da sala na pista, ao vivo. Quando todos terminam, aparece o pódio
+(quem fez mais pontos ganha). O placar vai em `rooms/<sala>/live/<jogador>/c` (o mesmo lugar da Masmorra), então **não precisa de regra nova**.
+O código fica no fim do `js/cavada-lado.js` (ele acrescenta o modo na lista `MODOS` do `online-modos.js`).
