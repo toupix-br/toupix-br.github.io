@@ -1,0 +1,18 @@
+/* 18/12: toupeiras da Naja Party com movimento (js/naja-movimento.js). O atraso de cada animação vem do JS (segue o relógio). */
+#den.nmOn .seat .mnd img { transform-origin:50% 100%; }
+#den.nmOn .seat .mnd img.nmRespira { animation:nmRespira 2.4s ease-in-out infinite; }
+#den.nmOn .seat .mnd img.nmVez     { animation:nmVez .9s ease-in-out infinite; }
+#den.nmOn .seat .mnd img.nmDigita  { animation:nmDigita .18s steps(2) infinite; }
+#den.nmOn .seat .mnd img.nmPassou  { animation:nmPassou .9s ease-out both; }
+#den.nmOn .seat .mnd img.nmMordido { animation:nmMordido 1.8s ease-in both; }
+#den.nmOn .seat .mnd img.nmOlhaD   { animation:nmOlhaD 3s ease-in-out infinite; }
+#den.nmOn .seat .mnd img.nmOlhaE   { animation:nmOlhaE 3s ease-in-out infinite; }
+#den.nmOn .seat .mnd { overflow:visible; }
+@keyframes nmRespira { 0%,100% { scale:1 1; translate:0 0; } 50% { scale:1.04 .96; translate:0 1px; } }
+@keyframes nmVez     { 0%,100% { translate:0 0; } 50% { translate:0 -8px; } }
+@keyframes nmDigita  { 0% { translate:0 0; rotate:-4deg; } 100% { translate:0 -3px; rotate:4deg; } }
+@keyframes nmPassou  { 0% { translate:0 0; scale:1 1; } 25% { translate:0 -18px; scale:.94 1.08; } 50% { translate:0 0; scale:1.1 .88; } 70%,100% { translate:0 0; scale:1 1; } }
+@keyframes nmMordido { 0% { translate:0 0; rotate:0deg; } 8%,24% { translate:-4px 0; rotate:-9deg; } 16%,32% { translate:4px 0; rotate:9deg; } 45%,80% { translate:0 26px; rotate:0deg; } 100% { translate:0 0; rotate:0deg; } }
+@keyframes nmOlhaD   { 0%,100% { rotate:2deg; } 50% { rotate:7deg; translate:1px 0; } }
+@keyframes nmOlhaE   { 0%,100% { rotate:-2deg; } 50% { rotate:-7deg; translate:-1px 0; } }
+@media (prefers-reduced-motion:reduce) { #den.nmOn .seat .mnd img { animation:none !important; } }
