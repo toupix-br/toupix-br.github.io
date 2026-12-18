@@ -197,6 +197,45 @@ window.TOUPIX_CHIBI = function (K) {
   };
   Object.keys(NOVOS).forEach(k => { if (FINO[k]) FINO[k] = NOVOS[k]; });
 
+  /* ---------- 18/12 (pedido do quito): BICHOS MÁGICOS — unicórnio e dragão ----------
+     Mesmo molde chibi dos outros. O efeito especial ao cavar (arco-íris / fogo) fica em js/bichos-rastro.js. */
+  try {
+    const RB = [["#ff6b8b", "#ff9ab0", "#d94a6a"], ["#ffb347", "#ffd08a", "#d98a1c"], ["#ffe066", "#fff2a8", "#d9b42a"], ["#7ee08a", "#b0f2b8", "#4fb85e"], ["#6ec6ff", "#a8dcff", "#3f94d9"], ["#b38cff", "#d2b8ff", "#8660d9"]];
+    PAL8.unic = [["#f7f4fb", "#ffffff", "#d6cce6"], ["#fbe3ec", "#fff2f7", "#e0b8c8"], ["#c9b2ff", "#e0d2ff", "#9a80d9"], ["#ffc2e2", "#fff0f8", "#e58ab8"]];   // o chifre é pérola rosada (dourado sumia no capacete)
+    PAL8.drag = [["#d9452a", "#ff7a52", "#9c2a18"], ["#ffd98a", "#fff0c0", "#d9a850"], ["#ff9a3d", "#ffc070", "#c96a1c"], ["#7a1f12", "#a8321e", "#4a120a"], ["#f2e6cc", "#fffaf0", "#c9b894"]];
+    const MAGICOS = {
+      unicornio(s, pose) { const [F, M, H, O] = PAL8.unic;
+        return chibi(s, pose, { F, B: M, N: F, pe: H,
+          atras() { RB.forEach((c, i) => fCurva(s, [[C + 6, 43 + i * .6], [C + 13, 47], [C + 19 - i * .4, 42], [C + 17 - i, 32 + i * 1.2]], 1.6, 1.2, c)); },   // rabo de arco-íris
+          cara() { RB.forEach((c, i) => fE(s, C - 12.5 + i * .3, 15 + i * 3.1, 3.6, 2.6, c));                            // crina de arco-íris descendo pelo lado
+            fE(s, C, 29.2, 7.2, 4.6, M); so(s, [[C - 3, 28], [C + 2, 28]], "#b88aa0"); },                                  // focinho rosado e narinas
+          boca: 31, bochecha: ROSA[1],
+          sobre() { fTri(s, [C - 3, 15], [C + 3, 15], [C, 0], O);                                                          // chifre de pérola rosada (na frente do chapéu)
+            for (let y = 3; y <= 14; y += 3) so(s, [[C - 1 - (y > 8 ? 1 : 0), y + 1], [C, y], [C + 1, y]], O[2]); so(s, [[C - 1, 4], [C - 1, 7]], "#ffffff");
+            [-1, 1].forEach(l => { fTri(s, [C + l * 7, 13], [C + l * 13, 14], [C + l * 12, 5], F); fTri(s, [C + l * 9, 12], [C + l * 11, 13], [C + l * 11, 8], M); }); } }); },   // orelhas
+      dragao(s, pose) { const [F, B, O, D, H] = PAL8.drag;
+        return chibi(s, pose, { F, B, N: F, pe: D,
+          atras(and) { [-1, 1].forEach(l => { const ab = and ? 2 : 0;                                                       // asas de morcego atrás do corpo
+              fTri(s, [C + l * 6, 33], [C + l * 23, 20 - ab], [C + l * 21, 42], O); fTri(s, [C + l * 6, 33], [C + l * 23, 20 - ab], [C + l * 16, 26 - ab], [D[0], D[1], D[2]]);
+              for (let t = 0; t <= 1; t += .1) sSet(s, Math.round(C + l * (6 + 17 * t)), Math.round(33 - (13 + ab) * t), D[2]); });
+            fCurva(s, [[C + 6, 44], [C + 13, 47], [C + 19, 45], [C + 22, 40]], 3.8, 1.2, F); fTri(s, [C + 19, 39], [C + 25, 39], [C + 22, 33], O); },   // cauda com ponta de flecha
+          corpo() { for (let y = 37; y <= 46; y += 3) for (let x = C - 6; x <= C + 6; x++) so(s, [[x, y]], B[2]); },     // placas da barriga
+          maos(and, ax, yE, yD) { fP(s, [[C - ax - 2, yE + 4], [C - ax, yE + 4], [C + ax, yD + 4], [C + ax + 2, yD + 4]].map(([a, b]) => [Math.round(a), Math.round(b)]), GARRA); },
+          cara() { fE(s, C, 29.6, 8.6, 4.5, [F[1], F[1], F[0]]); so(s, [[C - 3, 27], [C + 2, 27]], D[2]); },              // focinho e narinas
+          boca(p) { fP(s, [[C - 4, 30], [C - 3, 31], [C - 2, 31], [C - 1, 31], [C, 31], [C + 1, 31], [C + 2, 31], [C + 3, 30]], "#3a0e08"); fP(s, [[C - 3, 32], [C + 2, 32]], "#ffffff"); },   // sorriso com presas
+          bochecha: false,
+          sobre() { [-1, 1].forEach(l => fTri(s, [C + l * 9, 14], [C + l * 13, 14], [C + l * 15, 3], H)); },               // chifres
+          depois() { fP(s, [[C - 12, 16], [C - 13, 19], [C + 11, 16], [C + 12, 19]], D[0]); } }); }                      // escamas do lado da cabeça
+    };
+    Object.assign(FINO, MAGICOS);
+    if (K.MERG) { K.MERG.unicornio = { p:"unic", f:0, m:2, bw:11, hr:8.5, cauda:"longa", ore:"ponta", est:"crawl" };
+                  K.MERG.dragao = { p:"drag", f:0, m:3, bw:11, hr:8, cauda:"dino", ore:"ponta", est:"bite", garra:1, pad:"espinhos" }; }
+    if (K.BICHO) { K.BICHO.unicornio = { fino:"unicornio" }; K.BICHO.dragao = { fino:"dragao" }; }
+    const bichos = GRUPOS.find(g => g[0] === "bicho")[1];
+    [["unicornio", 700], ["dragao", 800]].forEach(it => { if (!bichos.some(x => x[0] === it[0])) bichos.push(it); });
+    Object.assign(STR.pt.v6Itens, { unicornio:"Unicórnio", dragao:"Dragão" }); Object.assign(STR.en.v6Itens, { unicornio:"Unicorn", dragao:"Dragon" });
+  } catch (e) { console.error("[chibi] mágicos", e); }
+
   /* ---------- óculos: os redondos (novos, de graça) e os da loja, refeitos para o olho grande ----------
      a caixa do olho é: colunas x-1..x+3, linhas y-2..y+3; a armação fica um pixel pra fora (x-2..x+4, y-3..y+4) */
   const aro = (s, x, y, cor, redondo) => { for (let yy = y - 3; yy <= y + 4; yy++) for (let xx = x - 2; xx <= x + 4; xx++) { const bx = xx === x - 2 || xx === x + 4, by = yy === y - 3 || yy === y + 4; if (redondo && bx && by) continue;

@@ -97,6 +97,7 @@ var V10B = (function () {
       ctx.save(); ctx.translate(C.x + d[0] * av, C.y + d[1] * av); ctx.rotate(rot); ctx.scale(sx * (1 + sq), sy * (1 - sq));
       ctx.drawImage(spr, -spr.width / 2, -spr.height / 2); ctx.restore();
       if (digging) fx(C, d, est, f, dt);
+      if (digging && window.RASTRO_BICHO) try { RASTRO_BICHO(C, d, dt); } catch (e) {}   // 18/12: arco-íris do unicórnio / fogo do dragão (js/bichos-rastro.js)
       return true;
     }
     // parado, andando ou pulando: o desenho de sempre (virado para o lado que anda)

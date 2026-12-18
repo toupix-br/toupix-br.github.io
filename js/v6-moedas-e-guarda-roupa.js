@@ -524,7 +524,7 @@ var V6 = (() => {
   };
   /* 30/11b (pedido do Mateus): bichos no estilo chibi (cabeção, olhão, sorriso, óculos redondos, capacete amarelo).
      Os desenhos novos vêm de bichos-chibi.js e trocam os do FINO; sem o arquivo (ou se der erro), ficam os de antes. */
-  try { if (window.TOUPIX_CHIBI) TOUPIX_CHIBI({ FINO, PAL8, MERG, ROSTO8, GRUPOS, S, salva:() => salva(), fE, fR, fTri, fCurva, fP, fPoe, sSet, sGet, FW, FH }); } catch (e) { console.error("[chibi]", e); }
+  try { if (window.TOUPIX_CHIBI) TOUPIX_CHIBI({ FINO, PAL8, MERG, BICHO, ROSTO8, GRUPOS, S, salva:() => salva(), fE, fR, fTri, fCurva, fP, fPoe, sSet, sGet, FW, FH }); } catch (e) { console.error("[chibi]", e); }
   function merg8(b, f, k, uso){
     const R = MERG[b && b.fino] || MERG[emUso("bicho", uso)] || MERG.toupeira, P = PAL8[R.p], F = P[R.f], M = P[R.m], C = 26, s = fNovo();
     const ch = emUso("chapeu", uso), ro = emUso("roupa", uso), ex = emUso("extra", uso);
