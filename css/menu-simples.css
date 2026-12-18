@@ -37,3 +37,6 @@ body.msimples #titleBtns { width:min(460px, calc(100vw - 24px)); }
 }
 
 body:has(#v6tut:not(.hide)) #msLinha, body:has(#v6tut:not(.hide)) #msAtalhos { visibility:hidden; }   /* igual à doca: some com o tutorial aberto */
+
+/* 18/12: Competitivo e Camadas saíram da tela inicial, então voltam a aparecer no menu ☰ (antes ficavam escondidos lá) */
+body.msimples #menu #bComp, body.msimples #menu #bTour { display:block; }
