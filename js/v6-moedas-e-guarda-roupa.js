@@ -172,10 +172,10 @@ var V6 = (() => {
     ["najaEst", [["nLisa",0],["nListrada",120],["nPintada",150],["nBrilho",200],["nFantasma",250],["nArco",400],["nFogo",450]]]   // 18/12: estampa da naja (desenhos em js/naja-estilos.js)
   ];
   { const mais = { bicho:[["capivara",300],["gato",250],["caramelo",250],["sapo",300],["coruja",350],["jabuti",350],["panda",450],["dino",600]],
-      chapeu:[["capRoxo",40],["capPreto",60],["bone",70],["palha",90],["chef",110],["noel",130],["pirata",180],["viking",220],["mago",260]],
-      rosto:[["grau",50],["tapaOlho",70],["monoculo",110],["palhaco",80],["mascara",120]],
-      extra:[["colar",90],["medalha",100],["asas",220],["jetpack",280]],
-      roupa:[["brasil",100],["pijama",90],["havaiana",110],["couro",150],["heroi",180],["armadura",240]],
+      chapeu:[["capRoxo",40],["capPreto",60],["bone",70],["palha",90],["chef",110],["noel",130],["pirata",180],["viking",220],["mago",260],["pescador",90]],   // 18/12: chapéu de pescador
+      rosto:[["grau",50],["tapaOlho",70],["monoculo",110],["palhaco",80],["mascara",120],["coracao",90],["snorkel",100]],   // 18/12: 2 novos
+      extra:[["colar",90],["medalha",100],["asas",220],["jetpack",280],["pochete",80],["picareta",120],["boia",130],["violao",160]],   // 18/12: 4 novos
+      roupa:[["brasil",100],["pijama",90],["havaiana",110],["couro",150],["heroi",180],["armadura",240],["abada",110]],   // 18/12: abadá
       najaCor:[["nRosa",140],["nNoite",180],["nLava",220],["nOuro",350]], najaTopo:[["nLaco",80],["nBone",100],["nFesta",120],["nGorro",90],["nPalha",90],["nFone",110],["nFlores",110],["nChifres",130],["nAureola",160]] };   // 18/12: 6 chapéus novos (js/naja-estilos.js)
     GRUPOS.forEach(([k, lista]) => (mais[k] || []).forEach(it => lista.push(it))); }
   const padrao = k => GRUPOS.find(g => g[0] === k)[1][0][0];
@@ -376,6 +376,47 @@ var V6 = (() => {
     medalha(s, a){ const [x, y] = a.peito; so(s, [[x - 1, y - 2], [x + 1, y - 2], [x - 1, y - 1], [x + 1, y - 1]], "#e0332a"); so(s, [[x, y - 1], [x, y - 2]], "#3d7bd9");
       for (let yy = y; yy <= y + 3; yy++) for (let xx = x - 1; xx <= x + 2; xx++) if (!((xx === x - 1 || xx === x + 2) && (yy === y || yy === y + 3))) so(s, [[xx, yy]], "#ffd257"); so(s, [[x, y + 1]], "#fff6a0"); so(s, [[x + 1, y + 3], [x + 2, y + 2]], "#c99a1c"); }
   };
+  /* ---------- 18/12 (pedido do quito): 8 acessórios novos ----------
+     picareta e violão vão nas costas (ATRAS8: atrás do corpo de frente, por cima do tronco quando cava de costas);
+     boia e pochete na frente (EXTRA8); óculos de coração e de mergulho (ROSTO8: a caixa do olho é x-1..x+3, y-2..y+3);
+     chapéu de pescador (CHAPEU) e abadá (ROUPA8). Posições relativas ao encaixe "costas", pra servir de frente e de costas. */
+  {
+    const MAD = ["#9a6a3a", "#c08a52", "#6b4424"], ACO = ["#b8c0cc", "#e3e8f0", "#7a8494"], PAU = ["#d98a3a", "#f2b46a", "#a8601c"];
+    const linha = (s, a, b, r, pal) => fCurva(s, [a, [a[0] + (b[0] - a[0]) / 3, a[1] + (b[1] - a[1]) / 3], [a[0] + (b[0] - a[0]) * 2 / 3, a[1] + (b[1] - a[1]) * 2 / 3], b], r, r, pal);
+    Object.assign(ATRAS8, {
+      picareta(s, a){ const [cx, cy] = a.costas, x = cx - 10, y = cy - 31;                      // cabo na diagonal, a cabeça de ferro aparece no alto à direita
+        linha(s, [x + 10, y + 47], [x + 40, y + 12], 1.3, MAD);
+        fCurva(s, [[x + 31, y + 6], [x + 37, y + 7], [x + 44, y + 11], [x + 48, y + 19]], 1.8, 1.1, ACO); sSet(s, x + 36, y + 6, "#ffffff"); },
+      violao(s, a){ const [cx, cy] = a.costas, x = cx - 10, y = cy - 31;                         // violão pendurado do lado esquerdo
+        linha(s, [x + 8, y + 30], [x + 6, y + 8], 1.2, ["#5a3a1f", "#7a5230", "#3d2510"]); fR(s, x + 3, y + 3, x + 8, y + 8, 1, ["#3d2510", "#5a3a1f", "#2a180a"]);
+        fE(s, x + 8, y + 42, 6, 6.5, PAU); fE(s, x + 8, y + 33.5, 4.6, 4.4, PAU); fE(s, x + 8, y + 39, 1.8, 1.8, ["#2a180a", "#3d2510", "#1a0f06"]);
+        fP(s, [[x + 7, y + 46], [x + 8, y + 46], [x + 9, y + 46]], "#3d2510"); }
+    });
+    Object.assign(EXTRA8, {
+      boia(s, a){ const [px, py] = a.peito, Y = ["#ffd257", "#fff0a0", "#c99a1c"];             // boia de patinho na cintura
+        for (let yy = py + 3; yy <= py + 11; yy++) for (let xx = px - 16; xx <= px + 16; xx++) { const dx = (xx + .5 - px) / 15.5, dy = (yy + .5 - (py + 7)) / 4.4; if (dx * dx + dy * dy > 1) continue;
+          sSet(s, xx, yy, dy < -.45 ? Y[1] : dy > .5 ? Y[2] : Y[0]); }
+        fE(s, px + 14, py + 2, 3.6, 3.4, Y); fP(s, [[px + 18, py + 2], [px + 19, py + 2], [px + 18, py + 3]], "#ff9b3d"); sSet(s, px + 15, py + 1, "#16110f"); },
+      pochete(s, a){ const [px, py] = a.peito;                                                    // cinto e a bolsinha do lado
+        for (let x = px - 12; x <= px + 12; x++) so(s, [[x, py + 5]], "#2a2a30");
+        fR(s, px + 2, py + 4, px + 10, py + 9, 2, ["#ff5fa2", "#ff9ac4", "#b8326c"]); for (let x = px + 3; x <= px + 9; x++) sSet(s, x, py + 6, "#b8326c"); sSet(s, px + 9, py + 6, "#ffd257"); }
+    });
+    const coracao = (s, x, y, cor, luz) => { [[1, -2], [2, -2], [4, -2], [5, -2]].forEach(([dx, dy]) => sSet(s, x - 2 + dx, y + dy, cor));
+      for (let dx = 0; dx <= 6; dx++) { sSet(s, x - 2 + dx, y - 1, cor); sSet(s, x - 2 + dx, y, cor); }
+      for (let dx = 1; dx <= 5; dx++) sSet(s, x - 2 + dx, y + 1, cor); for (let dx = 2; dx <= 4; dx++) sSet(s, x - 2 + dx, y + 2, cor); sSet(s, x + 1, y + 3, cor); sSet(s, x - 1, y - 1, luz); };
+    Object.assign(ROSTO8, {
+      coracao(s, a){ a.olhos.forEach(([x, y]) => coracao(s, x, y, "#ff4f8a", "#ffc2dc")); if (a.olhos.length > 1) { const [x0, y0] = a.olhos[0]; for (let x = x0 + 5; x < a.olhos[1][0] - 2; x++) sSet(s, x, y0 - 1, "#c22a5a"); } },
+      snorkel(s, a){ const xs = a.olhos.map(o => o[0]), y = a.olhos[0][1], x0 = Math.min(...xs) - 3, x1 = Math.max(...xs) + 5, AZ = "#2a7ad9";   // máscara de mergulho + tubo
+        for (let x = x0; x <= x1; x++) { sSet(s, x, y - 3, AZ); sSet(s, x, y + 4, AZ); } for (let yy = y - 3; yy <= y + 4; yy++) { sSet(s, x0, yy, AZ); sSet(s, x1, yy, AZ); }
+        for (let x = x0 + 1; x < x1; x++) sSet(s, x, y - 2, "#bfe8ff");   // reflexo no vidro
+        for (let yy = y - 12; yy <= y + 2; yy++) sSet(s, x1 + 2, yy, "#ff9b3d"); fP(s, [[x1 + 1, y + 2], [x1 + 1, y - 12], [x1 + 3, y - 12]], "#ff9b3d"); }
+    });
+    CHAPEU.pescador = ["................", "....00000000....", "...0BBBBBBBB0...", "...0BBpBBBBB000.", "..0hhhhhhhhh0L0.", ".0BBBBBBBBBBBB0."];
+    const AB = [["#ffd257", "#fff0a0", "#c99a1c"], ["#2f9a4a", "#5fd47a", "#1f6a32"], ["#3d7bd9", "#7fb0ff", "#234a8a"], ["#ff5fa2", "#ffb3d1", "#b8326c"]];
+    ROUPA8.abada = (u, v, x, y) => v < .1 ? AB[3] : (x + y) % 6 === 0 ? AB[1 + ((x - y + 99) >> 3) % 3] : AB[0];   // abadá: amarelo com faixinhas coloridas na diagonal e gola rosa
+    Object.assign(STR.pt.v6Itens, { picareta:"Picareta nas costas", violao:"Violão", boia:"Boia de patinho", pochete:"Pochete", coracao:"Óculos de coração", snorkel:"Óculos de mergulho", pescador:"Chapéu de pescador", abada:"Abadá de carnaval" });
+    Object.assign(STR.en.v6Itens, { picareta:"Pickaxe on the back", violao:"Guitar", boia:"Duck float", pochete:"Fanny pack", coracao:"Heart glasses", snorkel:"Snorkel mask", pescador:"Bucket hat", abada:"Carnival shirt" });
+  }
   // chapéu: os desenhos antigos (16 x 6) passam por um "dobrador" que arredonda as quinas (scale2x), pra combinar com o bicho fino
   function fChapeu(s, linhas, pal, hx, hy){ const g = (x, y) => (y < 0 || y > 5 || x < 0 || x > 15) ? "." : linhas[y][x];
     for (let y = 0; y < 6; y++) for (let x = 0; x < 16; x++) { const P = g(x, y), A = g(x, y - 1), B = g(x + 1, y), C = g(x - 1, y), D = g(x, y + 1);
