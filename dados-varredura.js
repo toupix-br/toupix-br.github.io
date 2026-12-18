@@ -717,6 +717,51 @@ mcu
 spielberg
 +r Dia D|=Disclosure Day|Disclosure Day
 
+
+# ---- 18/12 (pedido do quito): listas do dia a dia mais completas
+frutas
++r Laranja-lima|laranja lima; Laranja-pera|laranja pera; Banana-maçã|banana maçã; Banana-da-terra|banana da terra; Maçã-verde|maçã verde; Uva-verde|uva verde; Ponkan|mexerica-ponkan|tangerina ponkan; Limão-taiti|limão taiti
++e Pomelo; Toranja; Melão-cantalupo|cantalupo; Laranja-bahia|laranja-da-baía|laranja da bahia; Ameixa-preta|ameixa preta; Ananás; Mamão-papaia|papaia; Pera-asiática|nashi; Coco-verde|coco verde
++m Jambolão|jamelão; Figo-da-índia|figo da índia; Maracujá-doce|maracujá doce; Araticum; Gabiroba|guabiroba; Pitomba; Fruta-pão|fruta pão; Noni; Juçara; Tucumã; Taperebá; Cajá-manga|cajarana; Banana-ouro|banana ouro; Cidra; Baru; Tamarillo|tomate-de-árvore
++l Cajuzinho-do-cerrado; Marolo; Patauá; Cambucá; Cabeludinha; Oiti; Sapucaia; Araçá-boi; Abricó-do-pará; Cereja-do-rio-grande; Uva-japonesa|uva japonesa; Melão-pepino|pepino-doce
++u Puçá; Akee|aki; Pulasan; Langsat; Rambai
+
+instrumentos
++r Acordeão|acordeom|sanfona; Melódica|escaleta; Piano elétrico; Bateria eletrônica; Tantã|tan-tan|tantan; Berrante; Flauta de pã|flauta pan; Violão de 7 cordas|violão de sete cordas|sete cordas
++e Bombardino|eufônio; Clarone|clarinete baixo; Pandeirola; Afoxé|xequerê; Matraca; Rebolo; Alfaia; Timbales; Tom-tom|tom; Cowbell; Claves; Güiro|guiro; Kazoo; Charango; Lira; Taiko; Darbuka|darbouka; Hammond|órgão hammond; Moog; Sampler; Pratos de choque|chimbal|hi-hat
++m Flugelhorn; Bandoneón|bandoneon; Concertina; Harmônio; Woodblock|bloco de madeira; Sinos tubulares; Carrilhão; Quena; Zampoña; Viola de cocho; Craviola; Guitarra baiana; Harpa paraguaia; Saltério; Guzheng; Shakuhachi; Gamelão|gamelan; Mbira; Kora; Oud|alaúde árabe; Saz; Duduk; Gonguê; Agbê; Ilu; Keytar
++l Dulcimer; Berimbau de boca; Oito baixos|sanfona de oito baixos|pé de bode; Clarim; Shofar; Mellotron; Bombo leguero; Cuatro; Pipa (instrumento)|pipa chinesa
+
+moveis
++r Mesa de cabeceira|criado-mudo; Cadeira de escritório|cadeira giratória; Armário de cozinha; Cama de casal; Cama de solteiro; Banquinho|banco; Poltrona reclinável|poltrona do papai; Mesa do computador|mesa de computador
++e Bancada; Mesa de escritório; Closet; Espreguiçadeira; Mesa lateral|mesa de canto; Mesa dobrável; Armário de banheiro; Estante de livros|estante
++m Guarda-louça; Treliche; Trocador; Cadeirão|cadeira de alimentação|cadeirinha de comer; Cercadinho; Vitrine; Ilha de cozinha|ilha; Banco de jardim; Armário embutido; Gabinete de banheiro|gabinete; Rack de TV; Porta-revistas
++l Paneleiro; Camiseiro; Mocho; Console; Étagère de parede; Prateleira flutuante; Sofá retrátil; Poltrona Charles Eames|eames; Cadeira Tulipa
+
+insetos
++c Pernilongo|muriçoca|carapanã; Marimbondo; Cupim
++r Zangão|zangão; Formiga-de-fogo|lava-pés|formiga lava-pés; Maria-fedida|fede-fede|percevejo-verde; Lavadeira|libélula; Pirilampo|vaga-lume; Barata-d'água|barata d'água; Bicho-lixeiro|bicho lixeiro; Borboleta-monarca|monarca
++e Mosca-branca; Broca; Bicho-da-farinha|tenébrio; Serra-pau; Mosquito-palha|birigui; Barata-francesinha|francesinha; Borboleta-azul|morpho; Abelha-sem-ferrão|meliponíneo; Formiga-cortadeira
++m Bicho-mineiro; Lagarta-do-cartucho; Besouro-bombardeiro; Uruçu; Mandaçaia; Cavalo-do-cão; Mariposa-atlas; Abelha-europeia|abelha-africanizada; Tripes; Joaninha-asiática
++l Besouro-golias|golias; Besouro-tigre; Bicho-de-cesto; Mané-magro; Vespa-do-figo; Mosca-da-bicheira; Cigarra-periódica
+
+legumes
++r Aipim|macaxeira|mandioca; Moranga|abóbora-moranga; Tomate-cereja|tomate cereja; Alface-americana|alface americana; Pimenta-malagueta|malagueta; Manjericão; Hortelã; Cebola-roxa|cebola roxa; Feijão-verde|vagem; Champignon; Abóbora-cabotiá|cabotiá|abóbora japonesa
++e Repolho-roxo|repolho roxo; Pimenta-biquinho|biquinho; Pimenta-dedo-de-moça|dedo-de-moça; Fava; Soja; Minimilho|mini milho|milho baby; Shiitake|shitake; Shimeji; Alecrim; Orégano; Louro; Feijão-fradinho|fradinho; Jerimum|abóbora
++m Ervilha-torta; Cúrcuma|açafrão-da-terra; Tomilho; Sálvia; Kale|couve kale; Couve-chinesa|acelga chinesa; Broto de alfafa; Vinagreira|hibisco|cuxá; Jambu; Feijão-de-corda; Andu|feijão-guandu|guandu; Amendoim; Edamame
++l Chalota|echalote|cebola-chalota; Jicama; Peixinho-da-horta; Cebolinha-francesa|ciboulette; Estragão; Cerefólio; Mostarda-roxa
+
+ferramentas
++r Fita métrica; Carrinho de mão; Escada; Alavanca; Broca; Espátula; Lixadeira; Roçadeira; Cortador de grama; Canivete|canivete suíço
++e Chave de grifo|grifo; Alicate universal|alicate; Macaco|macaco hidráulico; Régua; Trincha; Desentupidor; Serra mármore|serra de mármore; Enxadão; Forcado; Compasso; Policorte; Furadeira de bancada
++m Alicate de bico; Chave de vela; Chave combinada; Soquete|jogo de soquetes|catraca; Compressor; Pistola de pintura; Torno; Cinzel; Raspador; Nível a laser; Prensa; Chave de teste|chave teste; Mangueira de nível; Linha de pedreiro
++l Alicate desencapador; Alicate amperímetro; Serra de fita; Serra copo; Ponteiro; Sacho; Tenaz; Forja; Fole
+
+co_brinquedos
++r Trenzinho|trem de brinquedo; Caminhãozinho|caminhão de brinquedo; Ludo; Papagaio|pipa|raia; Estilingue|atiradeira|bodoque; Pianinho|piano de brinquedo; Espada de brinquedo|espadinha; Motoca|motoquinha; Pato de borracha|patinho de borracha; Frisbee|disco
++e Helicóptero de controle remoto; Carrinho de boneca; Geleca|amoeba|slime; Pista de carrinho|pista; Soldadinho|soldadinho de chumbo|soldadinho de plástico; Fidget toy; Pião de corda; Trepa-trepa; Ken
++m Matrioska|matrioshka|boneca russa; Cavalinho de balanço; Areia mágica|areia cinética|kinetic sand; Tangram; Bumerangue; Bratz; Monster High; Sylvanian Families; Matchbox; João-bobo|joão bobo; Carrinho de corda|carrinho de fricção; Móbile; Pistola de bolhas|máquina de bolhas
++l Kendama; Diabolô|diabolo; Forte Apache; João-teimoso|joão teimoso; Simple dimple; Hatchimals; Pokébola|pokebola
 `;
 (function(){
   const nkC = new Map(), nk = s => { s = String(s); let r = nkC.get(s); if (r === undefined) { r = s.toLowerCase().replace(/\+\+/g, "pp").replace(/#/g, "sharp").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/\(.*?\)/g, "").replace(/[^a-z0-9]/g, ""); nkC.set(s, r); } return r; };
@@ -762,6 +807,7 @@ spielberg
       const r = poe(C, n, i < 30 ? "c" : i < 80 ? "r" : i < 160 ? "e" : "m"); r === "novo" ? info.add++ : r === "baixou" ? info.mov++ : 0; }); } catch (e) {}
   // devolve as listas pro formato do banco (a ordem dentro de cada raridade é mantida; quem mudou de raridade vai pro fim da nova)
   W.forEach((w, Q) => { T.forEach(t => { if (Q[t]) Q[t] = []; }); w.itens.forEach(it => (Q[it.t] = Q[it.t] || []).push(it.s)); T.forEach(t => { if (Q[t] && !Q[t].length) delete Q[t]; }); });
+  try { const B = porId.get("co_brinquedos"); if (B && !B.kw) B.kw = [["brinquedo","brinquedos","toy","toys"]]; } catch (e) {}   // 18/12: brinquedo fora da lista: confere na Wikipédia
   window.VARREDURA_INFO = info;
   console.info("[varredura] respostas novas", info.add, "· raridade mudada", info.mov, "· já existiam", info.ja, "· não achadas", info.semMover.length, info.semPergunta.length ? "· perguntas não achadas " + info.semPergunta.join(", ") : "");
 })();

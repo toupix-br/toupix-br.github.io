@@ -1,0 +1,6 @@
+dicionario-pt.txt: lista de palavras tirada do VERO, o verificador ortográfico de português do Brasil do LibreOffice
+(pacote npm "dictionary-pt" 4.0.0). Só as palavras-base, em minúsculas, que não estavam na lista principal do jogo.
+
+Autor: Raimundo Moura e equipe — https://pt-br.libreoffice.org/projetos/projeto-vero-verificador-ortografico/
+Copyright (C) 2006 - 2013 by Raimundo Santos Moura <raimundo.smoura@gmail.com>
+Licença: GNU Lesser General Public License versão 3 (LGPLv3) OU Mozilla Public License 2.0 (MPL-2.0), à escolha.
