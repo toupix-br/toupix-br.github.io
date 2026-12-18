@@ -108,7 +108,7 @@ function getQ(id){
     Q = prepara(p, { fechada:!!p.fechada || FECHADAS.has(id), kw });
     if (/^(cidades|mundo)_/.test(id)) Q.tierOnline = 4;   // cidade fora da lista (que já tem as maiores) é rara mesmo. 30/11b: era 5 (ULTRA) sempre; agora é o teto, e as visitas da página podem baixar
   }
-  Q.lista.forEach(a => { const ex = APELIDO_EXTRA[a.chaves[0]] || a.chaves.map(k => APELIDO_EXTRA[k]).find(Boolean); if (ex) ex.forEach(x => { const k = normKey(x); if (!a.chaves.includes(k)) a.chaves.push(k); }); });   // 30/11
+  Q.lista.forEach(a => { const apx = k => Object.prototype.hasOwnProperty.call(APELIDO_EXTRA, k) ? APELIDO_EXTRA[k] : null, ex = apx(a.chaves[0]) || a.chaves.map(apx).find(Boolean);  /* 18/12: "constructor" quebrava "Com a letra C" em inglês */ if (ex) ex.forEach(x => { const k = normKey(x); if (!a.chaves.includes(k)) a.chaves.push(k); }); });   // 30/11
   (aprendidas()[id] || []).forEach(([nome, tier, via, regua]) => { if (!Q.lista.some(a => a.chaves.includes(normKey(nome))))
     Q.lista.push({ nome, en:null, chaves:[normKey(nome)], tier:Math.max(0, Math.min(regua === 2 || (via !== "wiki" && via !== "ia") ? 5 : ON_SEMDADO, tier | 0)), dificil:false, i:Q.lista.length, via }); });   // 30/11b: aprendida na régua antiga = no máximo ÉPICA
   QCACHE.set(id, Q); return Q;
@@ -241,12 +241,22 @@ async function viaDicionario(Q, v){
   const a = { nome:w, en:null, chaves:[k], tier:4, dificil:false, i:-1, via:"dic" };
   Q.lista.push(a); return { ok:true, a };
 }
-const podeConferir = Q => !!Q && !Q.mun && (Q.pad ? Q.pad.lang === "pt" : !Q.fechada);
+/* 18/12 (processo reverso nas outras perguntas): "Com a letra C: cite um animal" era lista fechada ("a internet não sabe a letra").
+   Agora: o jogo confere a LETRA aqui mesmo e depois confere a CATEGORIA na Wikipédia, com as palavras-chave da pergunta de origem
+   ("Cite um animal"). Só vale pra pergunta de origem que já confere na Wikipédia. */
+const ART_STOP = /^(o|a|os|as|um|uma|the|an)\s+/;
+function stopDe(Q){ const d = DBY[Q.id], f = d && d.fonte; if (!f || !f.stop) return null;
+  const m = /_l2?_([a-z]+)$/.exec(Q.id), src = getQ(f.stop); if (!m || !src || !src.kw || src.fechada) return null;
+  return { letra:m[1], kw:src.kw, tierOnline:src.tierOnline }; }
+const letraOk = (st, t) => String(t).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/\(.*?\)/g, "").trim().replace(ART_STOP, "").replace(/[^a-z0-9]/g, "").startsWith(st.letra);
+const podeConferir = Q => !!Q && !Q.mun && (Q.pad ? Q.pad.lang === "pt" : !Q.fechada || !!stopDe(Q));
 async function confereOnline(Q, v){
   if (Q && Q.pad) return viaDicionario(Q, v);   // 18/12: pergunta de palavra: dicionário completo (ver viaDicionario)
   const t = LIMPA(v), k = Q.id + "|" + normKey(t); if (normKey(t).length < 2) return { ok:false, motivo:"nao" };
   if (NEG.has(k)) return { ok:false, motivo:"nao" };
-  let r = await viaClaude(Q, t); if (r === null) r = await viaWiki(Q, t);
+  let r; const st = Q.fechada ? stopDe(Q) : null;
+  if (Q.fechada) { if (!st || !letraOk(st, t)) return { ok:false, motivo:"nao" }; r = await viaWiki({ kw:st.kw, tierOnline:st.tierOnline }, t); if (r && r.ok && !letraOk(st, r.nome)) r = { ok:false }; }   // 18/12: "Com a letra X"
+  else { r = await viaClaude(Q, t); if (r === null) r = await viaWiki(Q, t); }
   if (r === null) return { ok:false, motivo:"off" };
   if (!r.ok) { NEG.add(k); return { ok:false, motivo:"nao" }; }
   const ja = acha(r.nome, Q) || (r.en && acha(String(r.en).replace(/\s*\(.*\)$/, ""), Q)) || acha(t, Q); if (ja) return { ok:true, a:ja };   // 30/11: confere também pelo nome em inglês da página
