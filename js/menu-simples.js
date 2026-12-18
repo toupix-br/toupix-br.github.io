@@ -34,7 +34,7 @@ var MENU_SIMPLES = true;
   /* ---------- 1) linha do meio: NAJA PARTY + MAIS MODOS ---------- */
   const linha = document.createElement("div"); linha.id = "msLinha";
   const naja = $("v8d_bOnline");
-  if (naja) { naja.classList.add("msGrande", "msNaja"); naja.appendChild(texto("small", "msAmigos")); linha.appendChild(naja); }
+  if (naja) { naja.classList.add("msGrande", "msNaja"); linha.appendChild(naja); }   // 18/12: sem o "com amigos" embaixo (pedido do quito)
   const mais = document.createElement("button"); mais.type = "button"; mais.id = "msMaisB"; mais.className = "v8d msGrande msMaisB";
   { const c = document.createElement("canvas"); c.width = c.height = 12; const g = c.getContext("2d");   // ícone "+" em pixel
     g.fillStyle = "#1a1210"; g.fillRect(4, 1, 4, 10); g.fillRect(1, 4, 10, 4); g.fillStyle = "#ffd257"; g.fillRect(5, 2, 2, 8); g.fillRect(2, 5, 8, 2);
