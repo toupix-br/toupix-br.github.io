@@ -236,6 +236,77 @@ window.TOUPIX_CHIBI = function (K) {
     Object.assign(STR.pt.v6Itens, { unicornio:"Unicórnio", dragao:"Dragão" }); Object.assign(STR.en.v6Itens, { unicornio:"Unicorn", dragao:"Dragon" });
   } catch (e) { console.error("[chibi] mágicos", e); }
 
+  /* ---------- 18/12 (pedido do quito): BICHOS DO BRASIL — onça, tucano, boto, preguiça, mico-leão-dourado, tamanduá ---------- */
+  try {
+    PAL8.onca = [["#e8a838", "#f7c868", "#b87a1c"], ["#f5e6c8", "#fffaf0", "#d4c09a"], ["#3a2410", "#5a3a1c", "#24160a"]];
+    PAL8.tuca = [["#1f1d24", "#3a3742", "#0d0c10"], ["#fff4d6", "#ffffff", "#d9cba8"], ["#ff9b3d", "#ffc46a", "#d9661c"], ["#2a2830", "#46434e", "#141218"]];
+    PAL8.boto = [["#f29ab8", "#ffc2d6", "#c86a8c"], ["#ffe0ea", "#fff4f8", "#e8b8c8"], ["#c86a8c", "#e08aa8", "#9a4a68"], ["#d97a9c", "#f29ab8", "#a8506c"]];
+    PAL8.preg = [["#a08a70", "#bfa98c", "#7a664e"], ["#e8dcc4", "#fff4e0", "#c4b498"], ["#f2e6cc", "#fffaf0", "#c9b894"]];
+    PAL8.mico = [["#f29a2a", "#ffc25a", "#c26a10"], ["#8a5a40", "#a8765a", "#5f3a26"], ["#c26a10", "#e08a2a", "#8a4a08"]];
+    PAL8.tama = [["#8a7a66", "#a89880", "#5f5242"], ["#1f1a16", "#3a322a", "#0d0a08"], ["#f0e8dc", "#ffffff", "#c9bfb0"]];
+    const BRASIL = {
+      onca(s, pose) { const [F, B, Kk] = PAL8.onca;
+        const rosetas = pts => pts.forEach(([x, y]) => so(s, [[x, y], [x + 1, y], [x - 1, y + 1], [x + 2, y + 1], [x, y + 2], [x + 1, y + 2]], Kk[0]));
+        return chibi(s, pose, { F, B, N: F, pe: F,
+          atras() { fCurva(s, [[C + 7, 45], [C + 16, 47], [C + 20, 39], [C + 17, 31]], 2.2, 1.8, F); [[C + 13, 46], [C + 19, 41], [C + 19, 35]].forEach(([x, y]) => fP(s, [[x, y], [x + 1, y]], Kk[0])); fE(s, C + 17, 31, 1.8, 1.8, Kk); },   // rabo com anéis e ponta preta
+          corpo() { rosetas([[C - 8, 34], [C + 6, 35], [C - 9, 42], [C + 7, 43]]); },
+          cara() { rosetas([[C - 13, 17], [C + 11, 17], [C - 3, 13], [C - 13, 26], [C + 11, 26]]);
+            fE(s, C, 29.4, 6.4, 4, B); fP(s, [[C - 2, 26], [C - 1, 26], [C, 26], [C + 1, 26], [C - 1, 27], [C, 27]], "#a8506c"); },   // focinho claro e nariz
+          boca(p) { fP(s, [[C - 3, 29], [C - 2, 30], [C - 1, 29], [C, 29], [C + 1, 30], [C + 2, 29]], BOCA); },
+          depois() { fP(s, [[C - 16, 28], [C - 15, 28], [C + 14, 28], [C + 15, 28]], "#fff6e6"); },                        // bigodes
+          sobre() { [-1, 1].forEach(l => { fE(s, C + l * 11, 12.5, 3.2, 3.2, F); fE(s, C + l * 11, 12.8, 1.6, 1.6, Kk); }); } }); },
+      tucano(s, pose) { const [Kk, W, Bk, K2] = PAL8.tuca, AZ = ["#5fd0ff", "#a8e8ff", "#2a9ad9"], AM = ["#ffd257", "#fff0a0", "#c99a1c"];
+        return chibi(s, pose, { F: Kk, N: K2, pe: AZ, bw: 9.8, bochecha: false, boca: false,
+          atras() { fTri(s, [C + 4, 42], [C + 10, 42], [C + 9, 50], K2); },                                                // rabo
+          corpo() { fE(s, C, 40.6, 6.4, 6.4, W, 1); },                                                                   // peito branco
+          maos(and, ax, yE, yD) { fE(s, C - ax - .6, yE + 1.6, 2.4, 4.6, K2); fE(s, C + ax + .6, yD + 1.6, 2.4, 4.6, K2); },   // asas
+          cara() { fE(s, C, 30, 8, 4.4, AM); [[C - 8, 21], [C + 5, 21]].forEach(([x, y]) => fE(s, x + 1.5, y + .5, 3.8, 4, AZ)); },   // papo amarelo e o azul em volta do olho
+          depois() { fE(s, C + 6, 26.5, 10, 3.4, Bk); fR(s, C + 13, 24, C + 17, 29, 1, PRETO); for (let x = C - 3; x <= C + 15; x++) if (sGet(s, x, 24)) sSet(s, x, 24, "#e0332a"); } }); },   // bicão laranja de ponta preta
+      boto(s, pose) { const [Pk, Bl, Dk, Fl] = PAL8.boto;
+        return chibi(s, pose, { F: Pk, B: Bl, N: Fl, pe: Fl, cab: { rx: 14, ry: 12.5, cy: 22 },
+          atras() { [-1, 1].forEach(l => fTri(s, [C + 12, 44], [C + 12 + l * 0 + 9, 40 + l * 5], [C + 20, 44], Fl)); },   // cauda de golfinho
+          maos(and, ax, yE, yD) { fE(s, C - ax - .6, yE + 1.6, 2.6, 4.8, Fl); fE(s, C + ax + .6, yD + 1.6, 2.6, 4.8, Fl); },   // nadadeiras no lugar dos braços
+          cara() { fE(s, C, 30.5, 5.2, 4.6, Bl); fE(s, C, 33, 3.6, 2.6, Bl); so(s, [[C - 1, 12], [C, 12]], Dk[0]); },        // bico comprido (vem pra frente) e o furinho em cima
+          boca: 31, bochecha: ROSA[1] }); },
+      preguica(s, pose) { const [F, Fc, Cl] = PAL8.preg, MS = ["#4a3424", "#6a4a34", "#2a1a10"];
+        return chibi(s, pose, { F, B: Fc, N: F, pe: F,
+          maos(and, ax, yE, yD) { [[C - ax, yE], [C + ax, yD]].forEach(([x, y]) => fP(s, [[x - 2, y + 4], [x - 2, y + 5], [x, y + 4], [x, y + 5], [x, y + 6], [x + 2, y + 4], [x + 2, y + 5]].map(([a, b]) => [Math.round(a), Math.round(b)]), Cl[0])); },   // garras compridas
+          cara() { fE(s, C, 24, 10.5, 9.5, Fc); [-1, 1].forEach(l => fCurva(s, [[C + l * 4, 19], [C + l * 7, 20], [C + l * 10, 23], [C + l * 11, 27]], 2.2, 1.2, MS));   // rosto claro e a "máscara" escura
+            fE(s, C, 27, 2.6, 1.8, MS); },
+          boca(p) { fP(s, [[C - 3, 30], [C - 2, 31], [C - 1, 31], [C, 31], [C + 1, 31], [C + 2, 30]], BOCA); }, bochecha: false,
+          depois() { [[C - 12, 13], [C - 8, 11], [C + 7, 11], [C + 11, 13]].forEach(([x, y]) => so(s, [[x, y], [x + 1, y + 1]], F[2])); } }); },   // pelo bagunçado
+      mico(s, pose) { const [F, Fc, Dk] = PAL8.mico;
+        return chibi(s, pose, { F, N: Fc, pe: Fc,
+          atras() { fCurva(s, [[C + 7, 45], [C + 17, 48], [C + 22, 40], [C + 19, 30]], 1.8, 1.6, F); fE(s, C + 19, 29, 2.6, 2.6, F); },   // rabo comprido
+          maos(and, ax, yE, yD) { fE(s, C - ax, yE + 2.4, 2.4, 2.2, Fc); fE(s, C + ax, yD + 2.4, 2.4, 2.2, Fc); },
+          cara() { for (let k = 0; k < 14; k++) { const a = k / 14 * Math.PI * 2, x = C + Math.cos(a) * 14.5, y = 22.5 + Math.sin(a) * 12.5; fE(s, x, y, 3.2, 3.2, F); }   // juba dourada em volta
+            fE(s, C, 24.5, 8.4, 8.6, Fc); so(s, [[C - 2, 27], [C + 1, 27]], Dk[2]); },                                      // carinha escura
+          olho: (s2, x, y, pose) => { if (pose === "blink") return fP(s, [[x, y + 1], [x + 1, y + 1], [x + 2, y + 1]], "#2a1a10"); fP(s, [[x, y - 1], [x + 1, y - 1], [x, y], [x + 1, y], [x, y + 1], [x + 1, y + 1]], "#1a0f08"); sSet(s, x, y - 1, "#ffffff"); },
+          olhos: [[C - 5, 22], [C + 3, 22]], boca: 29, bochecha: false }); },
+      tamandua(s, pose) { const [F, Kk, W] = PAL8.tama;
+        return chibi(s, pose, { F, B: [F[1], F[1], F[0]], N: F, pe: Kk, boca: false, bochecha: false,
+          atras() { fCurva(s, [[C + 6, 44], [C + 15, 48], [C + 22, 41], [C + 20, 30]], 3.4, 4.8, F); for (let y = 30; y <= 46; y += 3) so(s, [[C + 22, y], [C + 23, y + 1]], F[2]); },   // rabão peludo
+          corpo() { for (let y = 31; y <= 41; y++) for (let x = C - 13; x <= C + 13; x++) { if (s.t[y * FW + x] !== 1) continue; const d = Math.abs(x - (C - 12 + (y - 31) * 1.5));   // a faixa preta com borda branca, do ombro pro peito (a marca do tamanduá)
+              if (d < 1.4) sSet(s, x, y, Kk[0]); else if (d < 2.6) sSet(s, x, y, W[0]); } },
+          maos(and, ax, yE, yD) { fP(s, [[C - ax - 1, yE + 4], [C - ax, yE + 5], [C + ax, yD + 5], [C + ax + 1, yD + 4]].map(([a, b]) => [Math.round(a), Math.round(b)]), GARRA); },
+          cara() { fR(s, C - 2, 24, C + 1, 37, 2, [F[1], F[1], F[0]]); fP(s, [[C - 1, 37], [C, 37], [C - 1, 38], [C, 38]], Kk[0]); },   // focinho comprido pra baixo
+          sobre() { [-1, 1].forEach(l => fE(s, C + l * 11, 13, 2.4, 2.4, F)); } }); }
+    };
+    Object.assign(FINO, BRASIL);
+    if (K.MERG) Object.assign(K.MERG, {
+      onca:{ p:"onca", f:0, m:0, bw:11, hr:8, cauda:"longa", ore:"redonda", est:"crawl", garra:1, pad:"pintas" },
+      tucano:{ p:"tuca", f:0, m:3, bw:10.5, hr:8, cauda:"penas", ore:"", est:"flap" },
+      boto:{ p:"boto", f:0, m:3, bw:12, hr:9, cauda:"", ore:"", est:"flap" },
+      preguica:{ p:"preg", f:0, m:0, bw:12, hr:8.5, cauda:"toco", ore:"", est:"heavy", garra:1 },
+      mico:{ p:"mico", f:0, m:0, bw:10, hr:9.5, cauda:"longa", ore:"redonda", est:"crawl" },
+      tamandua:{ p:"tama", f:0, m:0, bw:11, hr:7, cauda:"peluda", ore:"redonda", est:"crawl", garra:1, pad:"faixa" } });
+    if (K.BICHO) Object.keys(BRASIL).forEach(k => { K.BICHO[k] = { fino: k }; });
+    const lista = GRUPOS.find(g => g[0] === "bicho")[1];
+    [["preguica", 350], ["tucano", 400], ["tamandua", 400], ["mico", 450], ["onca", 500], ["boto", 550]].forEach(it => { if (!lista.some(x => x[0] === it[0])) lista.splice(lista.length - 2, 0, it); });   // antes do unicórnio e do dragão
+    Object.assign(STR.pt.v6Itens, { onca:"Onça-pintada", tucano:"Tucano", boto:"Boto-cor-de-rosa", preguica:"Preguiça", mico:"Mico-leão-dourado", tamandua:"Tamanduá" });
+    Object.assign(STR.en.v6Itens, { onca:"Jaguar", tucano:"Toucan", boto:"Pink river dolphin", preguica:"Sloth", mico:"Golden lion tamarin", tamandua:"Anteater" });
+  } catch (e) { console.error("[chibi] brasil", e); }
+
   /* ---------- óculos: os redondos (novos, de graça) e os da loja, refeitos para o olho grande ----------
      a caixa do olho é: colunas x-1..x+3, linhas y-2..y+3; a armação fica um pixel pra fora (x-2..x+4, y-3..y+4) */
   const aro = (s, x, y, cor, redondo) => { for (let yy = y - 3; yy <= y + 4; yy++) for (let xx = x - 2; xx <= x + 4; xx++) { const bx = xx === x - 2 || xx === x + 4, by = yy === y - 3 || yy === y + 4; if (redondo && bx && by) continue;
