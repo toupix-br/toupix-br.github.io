@@ -1,0 +1,9 @@
+/* 18/12: estampas da naja que mexem (js/naja-estilos.js). Só a naja grande da toca e a prévia do guarda-roupa. */
+body[data-najaest="nArco"] #najaC, body[data-najaest="nArco"] #v6prevN { animation:najaArco 2.4s linear infinite; }
+body[data-najaest="nFogo"] #najaC, body[data-najaest="nFogo"] #v6prevN { animation:najaFogo .5s steps(2) infinite; }
+@keyframes najaArco { to { filter:hue-rotate(360deg); } }
+@keyframes najaFogo { 0% { filter:brightness(1) drop-shadow(0 0 4px #ff7a2a); } 100% { filter:brightness(1.18) drop-shadow(0 0 8px #ffb43a); } }
+/* a naja da toca também treme (#najaC.shk): as duas animações juntas, senão uma apaga a outra */
+body[data-najaest="nArco"] #najaC.shk { animation:cshake var(--spd, 1s) steps(2) infinite, najaArco 2.4s linear infinite; }
+body[data-najaest="nFogo"] #najaC.shk { animation:cshake var(--spd, 1s) steps(2) infinite, najaFogo .5s steps(2) infinite; }
+@media (prefers-reduced-motion:reduce) { #najaC, #v6prevN { animation:none !important; } }

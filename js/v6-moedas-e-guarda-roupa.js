@@ -18,7 +18,7 @@ var V6 = (() => {
     v6ShareT:"SHARE YOUR DIG", v6ShSend:"SHARE", v6ShSave:"SAVE IMAGE", v6ShCopy:"COPY IMAGE", v6ShText:"COPY TEXT",
     v6Saved:"Image saved.", v6Copied:"Copied.", v6NoCopy:"This browser can't copy images. Use SAVE IMAGE.", v6Making:"drawing your dig…",
     v6Use:"WEARING", v6Have:"TAP TO WEAR", v6Poor:"You need {n} more coins.", v6Bought:"Bought: {x}.",
-    v6Tabs:["ANIMAL","HAT","FACE","EXTRA","CLOTHES","NAJA","NAJA HAT"],
+    v6Tabs:["ANIMAL","HAT","FACE","EXTRA","CLOTHES","NAJA","NAJA HAT","NAJA PATTERN"],
     v6Earn:"+{n} coins", v6EarnDig:"this dig", v6EarnDay:"first dig of the day", v6EarnRec:"new record", v6Chest:"buried chest", v6Layer:"new layer: {x}",
     v6RecNew:"NEW RECORD!", v6Rec:"record", v6Avg:"average", v6You:"you",
     v6R1:"You dug <b>{m} m</b>, down to the <b>{layer}</b>.", v6R2:" Only <b>{f} m</b> to reach {next}.", v6R3:" That is <b>{p}%</b> of the way to the core.", v6R4:" You went past the core!",
@@ -42,7 +42,7 @@ var V6 = (() => {
     v6ShareT:"COMPARTILHE SUA CAVADA", v6ShSend:"COMPARTILHAR", v6ShSave:"SALVAR IMAGEM", v6ShCopy:"COPIAR IMAGEM", v6ShText:"COPIAR TEXTO",
     v6Saved:"Imagem salva.", v6Copied:"Copiado.", v6NoCopy:"Este navegador não copia imagem. Use SALVAR IMAGEM.", v6Making:"desenhando sua cavada…",
     v6Use:"EM USO", v6Have:"TOQUE PARA USAR", v6Poor:"Faltam {n} moedas.", v6Bought:"Comprado: {x}.",
-    v6Tabs:["BICHO","CHAPÉU","ROSTO","EXTRA","ROUPA","NAJA","CHAPÉU DA NAJA"],
+    v6Tabs:["BICHO","CHAPÉU","ROSTO","EXTRA","ROUPA","NAJA","CHAPÉU DA NAJA","ESTAMPA DA NAJA"],
     v6Earn:"+{n} moedas", v6EarnDig:"desta cavada", v6EarnDay:"primeira cavada do dia", v6EarnRec:"recorde novo", v6Chest:"baú enterrado", v6Layer:"camada nova: {x}",
     v6RecNew:"RECORDE NOVO!", v6Rec:"recorde", v6Avg:"média", v6You:"você",
     v6R1:"Você cavou <b>{m} m</b> e chegou em: <b>{layer}</b>.", v6R2:" Faltaram só <b>{f} m</b> para {next}.", v6R3:" Isso é <b>{p}%</b> do caminho até o núcleo.", v6R4:" Você passou do núcleo!",
@@ -168,14 +168,15 @@ var V6 = (() => {
     ["extra",   [["semExtra",0],["gravata",60],["cachecol",70],["mochila",110],["capa",150]]],
     ["roupa",   [["semRoupa",0],["camisa",50],["listrada",80],["macacao",120],["smoking",200]]],
     ["najaCor", [["nClassica",0],["nCoral",120],["nEsmeralda",120],["nGelo",160],["nAlbina",200],["nReal",300]]],
-    ["najaTopo",[["nSem",0],["nOculos",100],["nCartola",150],["nCoroa",250]]]
+    ["najaTopo",[["nSem",0],["nOculos",100],["nCartola",150],["nCoroa",250]]],
+    ["najaEst", [["nLisa",0],["nListrada",120],["nPintada",150],["nBrilho",200],["nFantasma",250],["nArco",400],["nFogo",450]]]   // 18/12: estampa da naja (desenhos em js/naja-estilos.js)
   ];
   { const mais = { bicho:[["capivara",300],["gato",250],["caramelo",250],["sapo",300],["coruja",350],["jabuti",350],["panda",450],["dino",600]],
       chapeu:[["capRoxo",40],["capPreto",60],["bone",70],["palha",90],["chef",110],["noel",130],["pirata",180],["viking",220],["mago",260]],
       rosto:[["grau",50],["tapaOlho",70],["monoculo",110],["palhaco",80],["mascara",120]],
       extra:[["colar",90],["medalha",100],["asas",220],["jetpack",280]],
       roupa:[["brasil",100],["pijama",90],["havaiana",110],["couro",150],["heroi",180],["armadura",240]],
-      najaCor:[["nRosa",140],["nNoite",180],["nLava",220],["nOuro",350]], najaTopo:[["nLaco",80],["nBone",100],["nFesta",120]] };
+      najaCor:[["nRosa",140],["nNoite",180],["nLava",220],["nOuro",350]], najaTopo:[["nLaco",80],["nBone",100],["nFesta",120],["nGorro",90],["nPalha",90],["nFone",110],["nFlores",110],["nChifres",130],["nAureola",160]] };   // 18/12: 6 chapéus novos (js/naja-estilos.js)
     GRUPOS.forEach(([k, lista]) => (mais[k] || []).forEach(it => lista.push(it))); }
   const padrao = k => GRUPOS.find(g => g[0] === k)[1][0][0];
   const emUso = (k, uso = S.uso) => { const id = uso[k], g = GRUPOS.find(x => x[0] === k)[1]; return g.some(x => x[0] === id) && (tem(id) || id === padrao(k) || uso !== S.uso) ? id : padrao(k); };
@@ -595,8 +596,12 @@ var V6 = (() => {
     try { SP = { idle:bicho(undefined, SPX), blink:bicho("blink", SPX), dig:bicho("dig", SPX) }; try { SP.mer = mergulho(SPX); } catch (e2) { window.V10ERRO = String(e2); } MOLEIMG = null; } catch (e) {}
   }
   function najaVestida(s, uso){
-    const cor = NAJA_COR[emUso("najaCor", uso)], topo = NAJA_TOPO[emUso("najaTopo", uso)];
+    const X = window.NAJA_EXTRA_ON !== false && window.NAJA_EXTRA, idT = emUso("najaTopo", uso), idE = emUso("najaEst", uso);
+    const cor = NAJA_COR[emUso("najaCor", uso)], topo = NAJA_TOPO[idT] || (X && X.topo[idT]), est = X && X.est[idE];   // 18/12: estampa e chapéus novos
+    if (!uso) try { document.body.dataset.najaest = idE; } catch (e) {}                                                 // arco-íris e fogo mexem na tela (css/naja-estilos.css)
+    if (est && est.antes) est.antes(s);
     if (cor) { const de = ["#25262c","#454852","#101014","#f2c230","#ffe27a","#b88a12"], para = [...cor.b, ...cor.v]; s.p = s.p.map(c => { const i = de.indexOf(c); return i < 0 ? c : para[i]; }); }
+    if (est && est.depois) est.depois(s, cor);
     if (topo) topo(s);
     return s;
   }
@@ -638,7 +643,7 @@ var V6 = (() => {
   }
   function miniatura(grupo, id){
     const uso = { ...S.uso, [grupo]:id };
-    if (grupo === "najaCor" || grupo === "najaTopo") { const c = document.createElement("canvas"); sPaint(c, najaVestida(naja0(), uso), 2); return c; }
+    if (grupo === "najaCor" || grupo === "najaTopo" || grupo === "najaEst") { const c = document.createElement("canvas"); sPaint(c, najaVestida(naja0(), uso), 2); return c; }
     return bicho(undefined, 3, uso);
   }
   function abreLoja(qual){
