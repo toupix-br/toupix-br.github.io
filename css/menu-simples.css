@@ -1,0 +1,39 @@
+/* 18/12: tela inicial mais simples (js/menu-simples.js). Pra voltar como era: MENU_SIMPLES = false no js. */
+body.msimples #v8dock.msEscondida { display:none; }
+body.msimples #title #legend, body.msimples #title #dayline { display:none; }
+body.msimples #titleBtns { width:min(460px, calc(100vw - 24px)); }
+
+#bStart .msDia { display:block; margin-top:5px; font-size:clamp(9px, 2vw, 11px); letter-spacing:1px; color:#5a3410; text-shadow:none; }
+
+#msLinha { display:flex; gap:10px; width:100%; }
+#msLinha .msGrande { flex:1 1 0; flex-direction:row; justify-content:center; align-items:center; gap:10px; padding:10px 8px; position:relative; }
+#msLinha .msGrande canvas { width:30px; height:30px; }
+#msLinha .msGrande span { font-size:12px; letter-spacing:2px; }
+#msLinha .msGrande small { position:absolute; left:0; right:0; bottom:2px; font-size:8px; letter-spacing:1px; opacity:.75; }
+#msLinha .msNaja { border-color:#5fbf4a; }
+#msLinha .msNaja span { color:#d9f5c8; }
+#msLinha .msMaisB small.msSelo { position:absolute; left:auto; right:-6px; top:-8px; bottom:auto; opacity:1; }
+.msSelo { background:#e0332a; color:#fff3d6; font-style:normal; font-size:8px; letter-spacing:1px; padding:2px 5px; border:2px solid #1a1210; }
+
+#msAtalhos { display:flex; justify-content:center; gap:8px; width:100%; }
+#msAtalhos .msMini { flex:0 1 auto; flex-direction:row; gap:6px; padding:5px 10px; background:#1c130ecc; border-width:1px; font-size:8px; }
+#msAtalhos .msMini canvas { width:20px; height:20px; }
+
+#msMaisP { position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); width:min(440px, calc(100vw - 32px)); max-height:calc(100vh - 40px); overflow:auto; z-index:20; }
+#msMaisP h2 { font-family:var(--display); letter-spacing:3px; font-size:16px; color:var(--amber); margin:0 0 6px; }
+#msMaisP .msModo { display:flex; align-items:center; gap:12px; width:100%; margin:8px 0; text-align:left; position:relative; }
+#msMaisP .msModo canvas { width:32px; height:32px; image-rendering:pixelated; flex:none; }
+#msMaisP .msTxt { display:flex; flex-direction:column; gap:4px; }
+#msMaisP .msTxt small { font-size:9px; letter-spacing:.5px; opacity:.75; text-transform:none; }
+#msMaisP .msSelo { position:absolute; right:-6px; top:-8px; }
+
+#oSetup .msRoda { width:100%; margin-top:10px; }
+
+@media (max-width:720px) {
+  #msLinha .msGrande span { font-size:10px; letter-spacing:1px; }
+  #msLinha .msGrande canvas { width:24px; height:24px; }
+  #msAtalhos .msMini { padding:4px 6px; font-size:7px; }
+  #msAtalhos .msMini canvas { width:16px; height:16px; }
+}
+
+body:has(#v6tut:not(.hide)) #msLinha, body:has(#v6tut:not(.hide)) #msAtalhos { visibility:hidden; }   /* igual à doca: some com o tutorial aberto */
