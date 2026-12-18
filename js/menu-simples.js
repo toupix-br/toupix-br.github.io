@@ -53,7 +53,7 @@ var MENU_SIMPLES = true;
   /* ---------- 3) painel "Mais modos" ---------- */
   const p = document.createElement("div"); p.id = "msMaisP"; p.className = "panel hide"; p.setAttribute("role", "dialog"); p.setAttribute("aria-labelledby", "msMaisT");
   const h = texto("h2", "msMaisT"); h.id = "msMaisT"; p.appendChild(h);
-  // 18/12 (pedido do quito): Competitivo saiu daqui e aparece no menu ☰ (ver css/menu-simples.css). Pra voltar: ["v8d_bComp", "v8Comp", "msComp"]
+  // 18/12 (pedido do quito): Competitivo saiu do jogo (não aparece em lugar nenhum; o código fica). Pra voltar: a linha abaixo + #bComp no css/menu-simples.css Pra voltar: ["v8d_bComp", "v8Comp", "msComp"]
   const MODOS = [["v8d_bFree", "v8Free", "msFree"], ["acDock", null, "msAcad", true]];
   MODOS.forEach(([alvo, nome, desc, novo]) => {
     const orig = $(alvo); if (!orig) return;
