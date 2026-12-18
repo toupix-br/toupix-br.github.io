@@ -53,7 +53,8 @@ var MENU_SIMPLES = true;
   /* ---------- 3) painel "Mais modos" ---------- */
   const p = document.createElement("div"); p.id = "msMaisP"; p.className = "panel hide"; p.setAttribute("role", "dialog"); p.setAttribute("aria-labelledby", "msMaisT");
   const h = texto("h2", "msMaisT"); h.id = "msMaisT"; p.appendChild(h);
-  const MODOS = [["v8d_bFree", "v8Free", "msFree"], ["v8d_bComp", "v8Comp", "msComp"], ["acDock", null, "msAcad", true]];
+  // 18/12 (pedido do quito): Competitivo saiu daqui (continua no menu ☰ e o código fica). Pra voltar: ["v8d_bComp", "v8Comp", "msComp"]
+  const MODOS = [["v8d_bFree", "v8Free", "msFree"], ["acDock", null, "msAcad", true]];
   MODOS.forEach(([alvo, nome, desc, novo]) => {
     const orig = $(alvo); if (!orig) return;
     const b = document.createElement("button"); b.type = "button"; b.className = "btn msModo"; b.id = "msM_" + alvo;
