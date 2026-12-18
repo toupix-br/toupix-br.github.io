@@ -92,6 +92,7 @@ function getQ(id){
   const d = DBY[id]; if (!d) return null; let Q;
   if (d.pad) {
     const p = d.pad, ok = testePadrao(p), m = palavras(p.lang).filter(ok), n = m.length;
+    if (p.lang === "pt") dicPt();   // 18/12: já vai baixando o dicionário completo (só o 1º pedido baixa)
     Q = { id, tags:d.tags, q:d.q, en:d.en, fechada:true, exata:true, pad:p, ok,
       lista:m.map((w, i) => ({ nome:w, en:null, chaves:[normKey(w)], tier:tierPal8(p.lang, w, i, n), dificil:false, i })) };
   } else if (d.mun) {
@@ -223,8 +224,26 @@ async function viaWiki(Q, t){
   }
   return falou ? { ok:false } : null;
 }
-const podeConferir = Q => !!Q && !Q.fechada && !Q.pad && !Q.mun;
+/* 18/12 (ideia do quito: "processo reverso"): nas perguntas de PALAVRA ("termina em -lo", "começa com PRA"...) a lista vinha das
+   45 mil palavras mais usadas e o resto era recusado. Agora, quando a palavra não está na lista, o jogo confere a regra da pergunta
+   e depois procura a palavra num dicionário completo de português (dicionario-pt.txt: 219 mil palavras do VERO/LibreOffice,
+   ver dicionario-pt-LICENCA.txt). Achou = vale como LENDÁRIA. O arquivo só é baixado quando aparece uma pergunta de palavra. */
+let DIC_P = null;
+const dicPt = () => DIC_P || (DIC_P = fetch("dicionario-pt.txt").then(r => r.ok ? r.text() : Promise.reject(new Error("dic " + r.status)))
+  .then(t => { const m = new Map(); t.split("\n").forEach(w => { if (w && !m.has(semAc(w))) m.set(semAc(w), w); }); return m; })
+  .catch(e => { DIC_P = null; console.warn("[dicionário]", e && e.message || e); return null; }));
+async function viaDicionario(Q, v){
+  const t = String(v).trim().toLowerCase(); if (!/^[a-záàâãéêíóôõúüç]{3,}$/.test(t)) return { ok:false, motivo:"nao" };
+  const ja0 = Q.lista.find(x => x.chaves.includes(normKey(t))); if (ja0) return { ok:true, a:ja0 };
+  const d = await dicPt(); if (!d) return { ok:false, motivo:"off" };
+  const w = d.get(semAc(t)); if (!w || !Q.ok(w)) return { ok:false, motivo:"nao" };
+  const k = normKey(w), ja = Q.lista.find(x => x.chaves.includes(k)); if (ja) return { ok:true, a:ja };
+  const a = { nome:w, en:null, chaves:[k], tier:4, dificil:false, i:-1, via:"dic" };
+  Q.lista.push(a); return { ok:true, a };
+}
+const podeConferir = Q => !!Q && !Q.mun && (Q.pad ? Q.pad.lang === "pt" : !Q.fechada);
 async function confereOnline(Q, v){
+  if (Q && Q.pad) return viaDicionario(Q, v);   // 18/12: pergunta de palavra: dicionário completo (ver viaDicionario)
   const t = LIMPA(v), k = Q.id + "|" + normKey(t); if (normKey(t).length < 2) return { ok:false, motivo:"nao" };
   if (NEG.has(k)) return { ok:false, motivo:"nao" };
   let r = await viaClaude(Q, t); if (r === null) r = await viaWiki(Q, t);
