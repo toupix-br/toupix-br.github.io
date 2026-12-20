@@ -84,8 +84,10 @@ window.TOUPIX_CHIBI = function (K) {
 
     tatu(s, pose) { const [Cc, H, D, N] = PAL8.tatu;
       return chibi(s, pose, { F: Cc, B: H, N, pe: N, braco: H,
-        atras() { fCurva(s, [[C + 8, 44], [C + 13, 46], [C + 17, 46], [C + 20, 43]], 2, .9, D); },               // rabo fino
-        corpo() { for (let y = 34; y <= 46; y += 3) for (let x = C - 10; x <= C + 10; x++) if (s.t[y * FW + x] === 1 && Math.abs(x + .5 - C) > 6) sSet(s, x, y, D[0]); },   // cintas do casco
+        atras() { fCurva(s, [[C + 8, 44], [C + 13, 46], [C + 17, 46], [C + 20, 43]], 2.2, .9, D); for (let x = C + 12; x <= C + 19; x += 2) so(s, [[x, 46], [x, 47]], D[2]);   // rabo fino, com anéis
+          fE(s, C, 40.5, 14.6, 9.8, D); for (let y = 33; y <= 49; y += 3) for (let x = C - 15; x <= C + 15; x++) so(s, [[x, y]], D[2]);   // 20/12: a carapaça em faixas aparece dos lados do corpo
+          for (let y = 34; y <= 48; y += 3) for (let x = C - 14 + (y % 2); x <= C + 14; x += 3) so(s, [[x, y]], Cc[0]); },
+        corpo() { for (let y = 31; y <= 49; y++) for (let x = C - 12; x <= C + 12; x++) if (s.t[y * FW + x] === 1 && Math.abs(x + .5 - C) > 5.5) sSet(s, x, y, y % 3 === 0 ? D[2] : (x + y) % 4 ? D[0] : D[1]); },   // 20/12: a carapaça cobre os lados do corpo, em faixas   // cintas do casco
         maos(and, ax, yE, yD) { mao(s, C - ax, yE, N, 1); mao(s, C + ax, yD, N, 1); },
         cara() { fE(s, C, 22.5, 14, 12, H);                                                                        // rosto claro
           fE(s, C, 15.5, 13, 6.5, Cc, undefined, (x, y) => y <= 17); for (let x = C - 10; x <= C + 9; x += 3) so(s, [[x, 14], [x + 1, 16]], D[0]);   // placa do casco na testa
@@ -317,10 +319,13 @@ window.TOUPIX_CHIBI = function (K) {
         return chibi(s, pose, { F, N: Fc, pe: Fc,
           atras() { fCurva(s, [[C + 7, 45], [C + 17, 48], [C + 22, 40], [C + 19, 30]], 1.8, 1.6, F); fE(s, C + 19, 29, 2.6, 2.6, F); },   // rabo comprido
           maos(and, ax, yE, yD) { fE(s, C - ax, yE + 2.4, 2.4, 2.2, Fc); fE(s, C + ax, yD + 2.4, 2.4, 2.2, Fc); },
-          cara() { for (let k = 0; k < 14; k++) { const a = k / 14 * Math.PI * 2, x = C + Math.cos(a) * 14.5, y = 22.5 + Math.sin(a) * 12.5; fE(s, x, y, 3.2, 3.2, F); }   // juba dourada em volta
-            fE(s, C, 24.5, 8.4, 8.6, Fc); so(s, [[C - 2, 27], [C + 1, 27]], Dk[2]); },                                      // carinha escura
-          olho: (s2, x, y, pose) => { if (pose === "blink") return fP(s, [[x, y + 1], [x + 1, y + 1], [x + 2, y + 1]], "#2a1a10"); fP(s, [[x, y - 1], [x + 1, y - 1], [x, y], [x + 1, y], [x, y + 1], [x + 1, y + 1]], "#1a0f08"); sSet(s, x, y - 1, "#ffffff"); },
-          olhos: [[C - 5, 22], [C + 3, 22]], boca: 29, bochecha: false }); },
+          cara() { const FUN = [F[2], F[0], F[2]];                                                                          // 20/12: juba mais cheia, em duas camadas, com fios soltos
+            for (let k = 0; k < 16; k++) { const a = k / 16 * Math.PI * 2, x = C + Math.cos(a) * 15.5, y = 22.5 + Math.sin(a) * 13.2; fE(s, x, y, 3.4, 3.4, FUN); }
+            for (let k = 0; k < 14; k++) { const a = (k + .5) / 14 * Math.PI * 2, x = C + Math.cos(a) * 13, y = 22.5 + Math.sin(a) * 11; fE(s, x, y, 3.4, 3.4, F); }
+            [[-1, 9], [1, 9], [-1, 30], [1, 30]].forEach(([l, y]) => so(s, [[C + l * 16, y], [C + l * 17, y + 1], [C + l * 15, y + 2]], F[1]));
+            fE(s, C, 24.5, 8.6, 8.4, ["#b9825e", "#cf9a74", "#8a5a40"]);                                                    // carinha mais clara (o olho e os óculos aparecem)
+            fE(s, C, 28.4, 4.6, 3, ["#d9a882", "#e8bc98", "#b9825e"]); so(s, [[C - 2, 27], [C + 1, 27]], Dk[2]); },          // focinho e narinas
+          olhos: [[C - 6, 22], [C + 4, 22]], boca: 30, bochecha: false }); },
       tamandua(s, pose) { const [F, Kk, W] = PAL8.tama;
         return chibi(s, pose, { F, B: [F[1], F[1], F[0]], N: F, pe: Kk, boca: false, bochecha: false,
           atras() { fCurva(s, [[C + 6, 44], [C + 15, 48], [C + 22, 41], [C + 20, 29]], 3.6, 5.2, F); for (let y = 27; y <= 47; y += 2) so(s, [[C + 18 + (y % 4 ? 1 : 4), y], [C + 19 + (y % 4 ? 1 : 4), y + 1]], F[2]); fP(s, [[C + 25, 30], [C + 26, 33], [C + 26, 37]], F[2]); },   // rabão peludo, com mechas
@@ -335,11 +340,19 @@ window.TOUPIX_CHIBI = function (K) {
     };
     Object.assign(FINO, BRASIL);
     if (K.MERG) Object.assign(K.MERG, {
-      onca:{ p:"onca", f:0, m:0, bw:11, hr:8, cauda:"longa", ore:"redonda", est:"crawl", garra:1, pad:"pintas" },
-      tucano:{ p:"tuca", f:0, m:3, bw:10.5, hr:8, cauda:"penas", ore:"", est:"flap" },
+      onca:{ p:"onca", f:0, m:0, bw:11, hr:8, cauda:"longa", ore:"redonda", est:"crawl", garra:1,
+        cab8(s, o) { const K = PAL8.onca[2][0], ros = (x, y) => [[0, 0], [1, 0], [-1, 1], [2, 1], [0, 2], [1, 2]].forEach(([a, b]) => { if (sGet(s, x + a, y + b)) sSet(s, x + a, y + b, K); });   // 20/12: rosetas pretas nas costas e na nuca
+          [[-6, 30], [4, 29], [-1, 35], [-8, 38], [6, 38], [-3, 42], [3, 44], [-6, 12], [4, 11], [-1, 15]].forEach(([dx, y]) => ros(o.C + dx, y + (y < 20 ? o.cabY - 18 : 0))); } },
+      tucano:{ p:"tuca", f:0, m:3, bw:10.5, hr:8, cauda:"penas", ore:"", est:"flap",
+        cab8(s, o) { fE(s, o.C, 45, 3.6, 1.8, ["#e0332a", "#ff6a5c", "#9c1f1a"]);                                       // 20/12: o vermelho embaixo do rabo
+           [-1, 1].forEach(l => fE(s, o.C + l * (o.hr - 1.5), o.cabY + 1, 1.8, 2.4, ["#5fd0ff", "#a8e8ff", "#2a9ad9"]));   // o azul em volta do olho, aparecendo dos lados
+          fTri(s, [o.C + o.hr - 3, o.cabY - 2], [o.C + o.hr - 3, o.cabY + 3], [o.C + o.hr + 5, o.cabY - 1], ["#ff9b3d", "#ffc46a", "#d9661c"]); sSet(s, o.C + o.hr + 4, o.cabY - 1, "#1a1210"); } },   // a ponta do bicão aparecendo
       boto:{ p:"boto", f:0, m:3, bw:12, hr:9, cauda:"", ore:"", est:"flap", cab8(s, o) { fTri(s, [o.C - 3, 37], [o.C + 3, 37], [o.C + o.par, 29], PAL8.boto[2]); } },   // 20/12: a barbatana nas costas
       preguica:{ p:"preg", f:0, m:0, bw:12, hr:8.5, cauda:"toco", ore:"", est:"heavy", garra:1 },
-      mico:{ p:"mico", f:0, m:0, bw:10, hr:9.5, cauda:"longa", ore:"redonda", est:"crawl" },
+      mico:{ p:"mico", f:0, m:0, bw:10, hr:9.5, cauda:"longa", ore:"", est:"crawl",
+        cab8(s, o) { const F = PAL8.mico[0], r = o.hr, ry = o.hr * .85;                                                 // 20/12: juba fofa em volta da cabeça
+          for (let k = 0; k < 14; k++) { const a = k / 14 * Math.PI * 2; fE(s, o.C + Math.cos(a) * (r + .5), o.cabY + Math.sin(a) * (ry + .5), 3, 3, [F[2], F[0], F[2]]); }
+          fE(s, o.C, o.cabY, r - 1, ry - 1, F); for (let k = 0; k < 6; k++) so(s, [[o.C - 6 + k * 2 + (k % 2), o.cabY - 3 + (k % 3) * 3]], F[2]); } },
       tamandua:{ p:"tama", f:0, m:0, bw:11, hr:7, cauda:"peluda", ore:"redonda", est:"crawl", garra:1, pad:"faixa" } });
     if (K.BICHO) Object.keys(BRASIL).forEach(k => { K.BICHO[k] = { fino: k }; });
     const lista = GRUPOS.find(g => g[0] === "bicho")[1];
