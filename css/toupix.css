@@ -192,6 +192,8 @@
   #menu .mgrid { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
   #menu .mgrid .btn { padding:14px 8px; font-size:12px; }
   #menu select { background:var(--well); border:2px solid var(--line); padding:8px; font-family:var(--ui); font-size:14px; }
+  /* 20/12 (teste no celular): em tela de 320 px a lista de cenários ("Automático (muda todo dia)") alargava o menu e o ✕ ficava pra fora */
+  #menu { grid-template-columns:minmax(0, 1fr); } #menu select { max-width:100%; min-width:0; }
   @media (max-width:420px) { #menu .mgrid { grid-template-columns:1fr; } }
   /* 3A: a toca da naja (cenário só da Naja Party) */
   #toca { position:fixed; inset:0; z-index:2; background:#1c120c; }
