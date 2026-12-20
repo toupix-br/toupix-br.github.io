@@ -101,3 +101,12 @@ correntezas de água com peixe cego no rio subterrâneo, cristais de gelo e mamu
 bolsões de lava e obsidiana no magma, quartzo, granito, granadas e diamantes na rocha-mãe, ferro derretido no núcleo e nuvens no outro lado.
 Desenha uma vez só, dentro do pedaço que já fica guardado (não pesa por quadro). O `js/laco.js` deixa o rio, o gelo e os cristais um pouco menos escuros.
 Pra desligar: `CAMADAS_VIVAS = false` no começo do arquivo.
+
+## Pista da Corrida ao Núcleo e salas da Masmorra caprichadas (20/12)
+- **Pista** (`cenario()` no `js/cavada-lado.js`): terra em faixas de tom onduladas (como no jogo), divisa marcada entre camadas,
+  um desenho com a cara de cada camada (fósseis, cogumelos que brilham, água, gelo, cristais, lava, diamantes, núcleo, nuvens) e céu com morros, pinheiros e a cabana.
+  Cada desenho vira uma imagem pequena uma vez só (`CEN_SPR`) e a pista continua só sendo refeita quando a escala muda.
+- **Masmorra** (`masmorra-capricho.js`, carrega logo depois do `masmorra-arte.js`): mais detalhe no chão de cada sala
+  (escudo e espada; poças, rato e algema; tapete, folhas, livro e vela; velas e flores murchas; moedas, pedras preciosas e baú),
+  limo no pé da parede e rachaduras. Desenhado uma vez por sala. Pra desligar: `MASM_CAPRICHO = false`.
+- A Cavada Livre usa o mesmo subsolo da Cavada do Dia, então já tem as camadas novas do `js/camadas-vivas.js`.

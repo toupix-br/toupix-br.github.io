@@ -253,32 +253,57 @@
   }
 
   // o cenário da pista (céu, grama e as camadas de terra em pixel art). Fica guardado e só é refeito quando muda o tamanho ou a escala.
+  const CEN_SPR = new Map();
   function cenario(Wc, Hc, chao, altura, rodape, esc, estreito){
     const k = [Wc, Hc, chao, altura, esc, CFG.lang, estreito].join("|"); if (L.cen && L.cen.k === k) return L.cen.c;
     const c = L.cen && L.cen.c || document.createElement("canvas"); c.width = Wc; c.height = Hc; const g = c.getContext("2d"); g.imageSmoothingEnabled = false;
     const Y = d => chao + Math.min(1, d / esc) * altura, P = 3, R = (x, y, w, hh, cor) => { g.fillStyle = cor; g.fillRect(x, y, w, hh); };
-    // céu de noite: degradê, estrelas, lua e morrinhos no horizonte
-    const ceu = g.createLinearGradient(0, 0, 0, chao); ceu.addColorStop(0, "#0b0814"); ceu.addColorStop(1, "#2a1a2e"); g.fillStyle = ceu; g.fillRect(0, 0, Wc, chao);
+    // 20/12 (pedido do quito): pista caprichada. Céu com lua, morros, pinheiros e a cabana da base; terra em faixas onduladas
+    // (como no jogo), divisa marcada entre as camadas e um enfeite com a cara de cada camada. Continua guardado: só refaz quando muda a escala.
+    const u = estreito ? 1 : 2;
+    const ceu = g.createLinearGradient(0, 0, 0, chao); ceu.addColorStop(0, "#0b0814"); ceu.addColorStop(.6, "#1c1230"); ceu.addColorStop(1, "#3a2240"); g.fillStyle = ceu; g.fillRect(0, 0, Wc, chao);
     for (let i = 0; i < Wc / 9; i++) R(Math.floor(h(i, 41)*Wc), Math.floor(h(i, 42)*(chao - 4)), 1, 1, h(i, 43) < .3 ? "#fff6dc" : "#8a7f9a");
-    R(Wc - 14, 3, 6, 6, "#f5e9d6"); R(Wc - 12, 3, 4, 2, "#fffaf0"); R(Wc - 15, 4, 1, 4, "#d8c8b0");
-    for (let x = 0; x < Wc; x += 2) { const hh = 3 + Math.round((Math.sin(x*.05) + Math.sin(x*.013 + 1))*2); R(x, chao - 2 - hh, 2, hh, "#1a1424"); }
-    // camadas: pixels de 3 px nas 4 cores de cada camada, com a divisa ondulando
-    for (let y = chao; y < Hc - rodape - 2; y += P) for (let x = 0; x < Wc; x += P) {
-      const prof = (y - chao) / altura * esc + Math.sin(x*.09 + y*.01)*esc*.006, Li = layerAt(Math.max(0, prof)), Ly = LAYERS[Li] || LAYERS[0], v = h(x / P | 0, y / P | 0);
-      R(x, y, P, P, Ly.pal[v < .45 ? 0 : v < .7 ? 1 : v < .9 ? 2 : 3]); }
-    // enfeites de cada camada (pedra, osso, fóssil, cristal, gelo, lava...)
-    for (let i = 0; i < Wc*altura / 900; i++) {
-      const x = Math.floor(h(i, 61)*(Wc - 8)), y = Math.floor(chao + 6 + h(i, 62)*(altura - 12)), prof = (y - chao) / altura * esc, nm = (LAYERS[layerAt(prof)] || LAYERS[0]).name, v = h(i, 63);
-      if (nm === "TOPSOIL") { if (v < .5) { R(x, y, 4, 3, "#8a8478"); R(x + 1, y, 2, 1, "#b0aa9c"); } else { R(x, y, 6, 2, "#e8dcc4"); R(x - 1, y - 1, 2, 4, "#e8dcc4"); R(x + 5, y - 1, 2, 4, "#e8dcc4"); } }
-      else if (nm === "STONE LAYER") { R(x, y, 7, 5, "#3e3a36"); R(x + 1, y, 5, 2, "#7a736a"); }
-      else if (nm === "FOSSILS") { R(x, y + 2, 9, 1, "#e0d2b4"); for (let j = 0; j < 4; j++) R(x + 1 + j*2, y, 1, 5, "#e0d2b4"); }
-      else if (nm === "DARK CAVES") { R(x, y, 3, 2, "#0d0a10"); if (v < .3) { R(x + 6, y, 1, 1, "#ff4d6d"); R(x + 8, y, 1, 1, "#ff4d6d"); } }
-      else if (nm === "UNDERGROUND RIVER") { R(x, y, 10, 1, "#5fa8d3"); R(x + 3, y + 2, 6, 1, "#3d7fa8"); }
-      else if (nm === "ICE LAYER") { R(x + 2, y, 1, 6, "#d6f0ff"); R(x, y + 2, 5, 1, "#d6f0ff"); R(x + 1, y + 1, 3, 3, "#a8d8f0"); }
-      else if (nm === "CRYSTAL GARDEN") { const cr = v < .5 ? "#c77dff" : "#5ee0c8"; R(x + 1, y, 2, 6, cr); R(x + 4, y + 2, 2, 4, cr); R(x + 1, y, 1, 2, "#ffffff"); }
-      else if (nm === "MAGMA" || nm === "CORE") { R(x, y, 4, 4, "#ff8a1f"); R(x + 1, y + 1, 2, 2, "#ffd257"); }
-      else if (nm === "BEDROCK") { R(x, y, 6, 4, "#0c0a0e"); }
-      else { R(x, y, 2, 2, "#ffffff"); }
+    R(Wc - 14, 3, 6, 6, "#f5e9d6"); R(Wc - 12, 3, 4, 2, "#fffaf0"); R(Wc - 15, 4, 1, 4, "#d8c8b0"); R(Wc - 11, 6, 2, 1, "#d8c8b0");
+    for (let x = 0; x < Wc; x += 2) { const hh = 4 + Math.round((Math.sin(x*.05) + Math.sin(x*.013 + 1))*2); R(x, chao - 2 - hh, 2, hh, "#241a34"); }        // morros lá longe
+    for (let x = 0; x < Wc; x += 2) { const hh = 2 + Math.round((Math.sin(x*.09 + 2) + 1)*1.2); R(x, chao - 2 - hh, 2, hh, "#15101e"); }                  // morros de perto
+    for (let i = 0; i < Wc / 26; i++) { const x = Math.floor(h(i, 44)*Wc), a = 4 + Math.floor(h(i, 45)*4);                                        // pinheirinhos
+      for (let k = 0; k < a; k++) R(x - Math.floor((a - k) / 2.5), chao - 2 - a + k, 1 + 2*Math.floor((a - k) / 2.5), 1, "#0e1418"); }
+    { const xc = Math.floor(Wc*.08); R(xc, chao - 6, 7, 4, "#2a1a12"); R(xc - 1, chao - 7, 9, 1, "#4a2e1c"); R(xc + 1, chao - 8, 5, 1, "#4a2e1c"); R(xc + 4, chao - 5, 2, 2, "#ffcf6b"); }   // cabana com janela acesa
+    // camadas: faixas de tom onduladas + grão leve, divisa escura com borda clara
+    const FX = [1, 0, 3, 0, 2], fs = estreito ? 14 : 9;
+    const marcas = [];
+    for (let x = 0; x < Wc; x += P) { let ant = -1, corRun = null, yRun = chao;
+      for (let y = chao; y < Hc - rodape - 2; y += P) {
+        const prof = (y - chao) / altura * esc + Math.sin(x*.09 + y*.01)*esc*.006, Li = layerAt(Math.max(0, prof)), Ly = LAYERS[Li] || LAYERS[0], v = h(x / P | 0, y / P | 0);
+        const onda = Math.sin(x*.05 + Li)*2 + Math.sin(x*.17)*.8, f = Math.floor((y - chao + onda) / fs);
+        let cor = Ly.pal[FX[((f % 5) + 5) % 5]]; if (v < .08) cor = Ly.pal[2]; else if (v > .95) cor = Ly.pal[3];
+        if (ant !== -1 && ant !== Li) { cor = Ly.seam; marcas.push(x, y - P); }
+        if (cor !== corRun) { if (corRun) R(x, yRun, P, y - yRun, corRun); corRun = cor; yRun = y; }   // pinta de uma vez os quadradinhos seguidos da mesma cor
+        ant = Li; }
+      if (corRun) R(x, yRun, P, Hc - rodape - 2 - yRun, corRun); }
+    g.fillStyle = "rgba(0,0,0,.55)"; for (let i = 0; i < marcas.length; i += 2) g.fillRect(marcas[i], marcas[i + 1], P, 1);
+    // enfeites com a cara de cada camada
+    const SP = {
+      "TOPSOIL":       [[["0110", "1221", "0110"], { 1: "#8a8478", 2: "#b0aa9c" }], [["10001", "01110", "10001"], { 1: "#e8dcc4" }], [["011110"], { 1: "#e07a93" }]],
+      "STONE LAYER":   [[["01110", "12221", "11111", "01110"], { 1: "#3e3a36", 2: "#7a736a" }], [["0110", "1211", "0110"], { 1: "#4a4540", 2: "#8a8278" }]],
+      "FOSSILS":       [[["01110", "12221", "12121", "12221", "01110"], { 1: "#cfb380", 2: "#6b5234" }], [["1010101", "1111111", "1010101"], { 1: "#e0d2b4" }], [["011", "121", "111", "010"], { 1: "#d9c39a", 2: "#6e5a40" }]],
+      "DARK CAVES":    [[["0110", "1221", "0330"], { 1: "#36c8c8", 2: "#a8fff4", 3: "#e8f4f0" }, "#57e0e6"], [["10001", "11111", "02020"], { 1: "#1a1220", 2: "#ff4d6d" }]],
+      "UNDERGROUND RIVER": [[["0011111111100", "1222222222221", "0111111111110"], { 1: "#2a7fa2", 2: "#a8ecff" }, "#57c8ec"], [["01110", "12221"], { 1: "#2a7fa2", 2: "#8fd8f0" }]],
+      "ICE LAYER":     [[["00100", "01210", "01210", "12221"], { 1: "#7fb4d4", 2: "#f2fbff" }], [["0010", "0121", "1210"], { 1: "#a8d8f0", 2: "#ffffff" }]],
+      "CRYSTAL GARDEN":[[["0100100", "1210121", "1210121", "1211121"], { 1: "#b8329a", 2: "#ffc2ef" }, "#ff7ad9"], [["01000", "12010", "12121"], { 1: "#2a8fb0", 2: "#c8f7ff" }, "#5ee6ff"], [["00100", "01210", "12121"], { 1: "#6a2cc0", 2: "#e0c4ff" }, "#a35cff"]],
+      "MAGMA":         [[["01110", "12321", "01110"], { 1: "#3a1410", 2: "#ff5a36", 3: "#ffd257" }, "#ff8a2a"], [["1", "2", "1", "2"], { 1: "#ff5a36", 2: "#ffd257" }]],
+      "BEDROCK":       [[["1", "1", "01", "01", "1"], { 1: "#e8e4f0" }], [["11", "21"], { 1: "#c0203a", 2: "#ff8aa0" }], [["020", "121", "010"], { 1: "#4fb8e0", 2: "#ffffff" }, "#9feaff"]],
+      "CORE":          [[["0110", "1221", "0110"], { 1: "#ffb347", 2: "#ffffff" }, "#fff0b0"], [["11", "11"], { 1: "#ffd27a" }]],
+      "OTHER SIDE":    [[["0011100", "0122210", "1222221"], { 1: "#cfe3f7", 2: "#ffffff" }], [["10001", "01010"], { 1: "#2c4a6e" }]]
+    };
+    for (let i = 0; i < Wc*altura / (estreito ? 560 : 520); i++) {
+      const x = Math.floor(h(i, 61)*(Wc - 14*u)), y = Math.floor(chao + 6 + h(i, 62)*(altura - 12 - 6*u)), prof = (y - chao) / altura * esc, nm = (LAYERS[layerAt(prof)] || LAYERS[0]).name;
+      if ((LAYERS[layerAt((y + 6*u - chao) / altura * esc)] || LAYERS[0]).name !== nm) continue;   // não fica metade numa camada e metade na outra
+      const lista = SP[nm] || SP["OTHER SIDE"], s = lista[Math.floor(h(i, 63)*lista.length)];
+      if (s[2]) { const cx = x + s[0][0].length*u/2, cy = y + s[0].length*u/2; g.globalAlpha = .14; g.fillStyle = s[2]; g.fillRect(cx - 5*u - 2, cy - 3*u - 2, 10*u + 4, 6*u + 4); g.fillRect(cx - 3*u - 2, cy - 5*u - 2, 6*u + 4, 10*u + 4); g.globalAlpha = 1; }   // brilho em degraus (mais barato que degradê)
+      const ck = nm + "|" + lista.indexOf(s) + "|" + u; let sc = CEN_SPR.get(ck);   // cada desenho vira uma imagem pequena uma vez só (drawImage é mais barato que pintar pixel por pixel)
+      if (!sc) { sc = document.createElement("canvas"); sc.width = s[0][0].length*u; sc.height = s[0].length*u; const g2 = sc.getContext("2d"); s[0].forEach((l, j) => { for (let i2 = 0; i2 < l.length; i2++) { const cor = s[1][l[i2]]; if (cor) { g2.fillStyle = cor; g2.fillRect(i2*u, j*u, u, u); } } }); CEN_SPR.set(ck, sc); }
+      g.drawImage(sc, x, y);
     }
     // escurece quanto mais fundo (como no jogo) e marca o nome de cada camada que aparece
     const sombra = g.createLinearGradient(0, chao, 0, Hc - rodape); sombra.addColorStop(0, "rgba(6,4,3,0)"); sombra.addColorStop(1, "rgba(6,4,3,.35)"); g.fillStyle = sombra; g.fillRect(0, chao, Wc, Hc - rodape - chao);
