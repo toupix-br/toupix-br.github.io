@@ -93,3 +93,11 @@ No celular, a Naja Party com mais de 12 pessoas fica apertada; Masmorra, Velocid
 - `dicionario/`: o mesmo `dicionario-pt.txt`, repartido em 290 arquivos pelo começo da palavra sem acento (`ca.txt`, `es.txt`...), igual à pasta `flexoes/`.
   O jogo só baixa o pedaço da palavra digitada (e o das flexões, junto). O `dicionario-pt.txt` fica como a lista completa:
   se mudar ele, reparta de novo (cada palavra vai pro arquivo das 2 primeiras letras dela sem acento).
+
+## Camadas com cara própria (20/12)
+`js/camadas-vivas.js` (carrega depois do `terra-a.js`) desenha por cima de cada pedaço do subsolo o que a camada promete:
+fósseis de verdade (dinossauro, amonite, trilobita, peixe, samambaia), cogumelos que brilham, morcegos e teias nas cavernas,
+correntezas de água com peixe cego no rio subterrâneo, cristais de gelo e mamute congelado no gelo, tufos de cristais coloridos,
+bolsões de lava e obsidiana no magma, quartzo, granito, granadas e diamantes na rocha-mãe, ferro derretido no núcleo e nuvens no outro lado.
+Desenha uma vez só, dentro do pedaço que já fica guardado (não pesa por quadro). O `js/laco.js` deixa o rio, o gelo e os cristais um pouco menos escuros.
+Pra desligar: `CAMADAS_VIVAS = false` no começo do arquivo.
