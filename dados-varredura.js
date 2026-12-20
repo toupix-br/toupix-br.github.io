@@ -762,6 +762,262 @@ co_brinquedos
 +e Helicóptero de controle remoto; Carrinho de boneca; Geleca|amoeba|slime; Pista de carrinho|pista; Soldadinho|soldadinho de chumbo|soldadinho de plástico; Fidget toy; Pião de corda; Trepa-trepa; Ken
 +m Matrioska|matrioshka|boneca russa; Cavalinho de balanço; Areia mágica|areia cinética|kinetic sand; Tangram; Bumerangue; Bratz; Monster High; Sylvanian Families; Matchbox; João-bobo|joão bobo; Carrinho de corda|carrinho de fricção; Móbile; Pistola de bolhas|máquina de bolhas
 +l Kendama; Diabolô|diabolo; Forte Apache; João-teimoso|joão teimoso; Simple dimple; Hatchimals; Pokébola|pokebola
+
+# ---- 20/12 (pedido do quito, rodada 2): mais respostas nas listas do dia a dia (só acrescenta: não mexe na raridade de quem já estava)
+@so-novas
+cm_feijoada
++r Feijão|feijão-preto; Carne de porco|porco; Linguiça calabresa|calabresa; Torresmo; Laranja-pera; Couve refogada|couve à mineira
++e Salsicha; Charque; Toucinho; Costela; Bisteca de porco; Farofa de banana; Pimenta-biquinho; Molho de pimenta; Limão; Chuchu; Abóbora; Ovo frito
++m Feijoada light; Feijoada vegana|feijoada vegetariana; Couve com bacon; Mandioca frita|aipim frito; Torresmo de barriga; Linguiça defumada; Costelinha defumada; Rabada; Bucho
+cm_junina
++r Milho verde|espiga de milho; Bolo de milho verde; Pinhão cozido; Arroz-doce com canela; Cocada branca|cocada preta; Pipoca doce; Cachorro-quente de panela
++e Bolo de aipim; Pé de moça; Bolo de laranja; Bolinho caipira; Pastel de feira; Caldo de feijão; Caldo de abóbora; Sopa de ervilha; Pão de queijo; Pinga; Batida; Quentão de vinho; Chá de gengibre
++m Bolo de fubá com goiabada; Cuscuz paulista; Canjicão; Mugunzá|mungunzá; Doce de mamão; Brigadeiro de milho; Pipoca de chocolate; Bolo de pamonha; Bolo de cenoura; Pão de milho
+cm_cortecarne
++r Contrafilé|bife de contrafilé; Filé|filé de alcatra; Coxão de dentro; Carne moída; Acém moído; Bife
++e Chã de dentro; Chã de fora; Cocho; Pá|paleta bovina; Picanha maturada; Músculo traseiro; Músculo dianteiro; Fígado; Língua; Bucho; Rabo|rabada; Mocotó
++m Ponta de contrafilé; Noix; Vazio; Ancho; Fraldinha do vazio; Costela minga; Costela janela; Costela do dianteiro; Peito bovino|brisket; Picanha suína; Bombom de patinho; Tri-tip|maminha americana
++l Tutano; Coração bovino; Rim; Miolo|cérebro; Dobradinha; Tripa
+cm_sul
++r Bergamota; Cuca de banana; Pão caseiro; Linguiça campeira; Chimia|schmier; Galinha com polenta; Polenta mole; Carreteiro de charque
++e Cucas alemãs; Kuchen; Café colonial; Torta alemã; Strudel de maçã; Spätzle; Salsichão; Joelho de porco; Pastel de feira; Bolacha caseira; Pinhão na chapa; Sopa de agnolini; Galeto al primo canto; Rosca de nata; Mate|erva-mate; Tererê
++m Quentão de vinho; Pudim de pinhão; Arroz de china pobre; Carne de panela com pinhão; Caldo de pinhão; Pão de milho; Broa de centeio; Pão de centeio; Pirão de linguiça; Sopa de cebola; Café de chaleira
+cm_festainfantil
++r Pastel; Mini coxinha; Bolinho de carne; Bala; Pirulito; Chiclete; Refrigerante; Suco; Bolo de chocolate; Bolo de aniversário
++e Brigadeiro de colher; Bombom de uva; Cocada; Cookie; Biscoito decorado; Cake pop; Pipoca doce; Pão de batata; Mini sanduíche|sanduichinho; Cachorrinho; Hambúrguer; Nuggets; Esfirra de carne; Pizza
++m Bolo de pote; Brigadeiro gourmet; Brigadeiro de morango; Tortinha de limão; Gelatina colorida; Sorvete de casquinha; Picolé; Algodão doce colorido; Pão de queijo mini; Kibe de forno
+cm_norte
++r Peixe assado; Tucunaré; Tambaqui; Farinha de mandioca|farinha; Tapioca; Castanha-do-brasil|castanha-do-pará; Pirarucu de casaca; Açaí com peixe|açaí com farinha
++e Caldeirada; Peixe frito; Pato; Camarão regional; Mingau de banana; Mingau de tapioca; Bolo de tapioca; Doce de bacuri; Creme de bacuri; Sorvete de açaí; Sorvete de cupuaçu; Picolé de açaí; Guaraná; Guaraná em pó; Mandioca|macaxeira
++m Vinho de açaí; Tucupi com jambu; Pirão de tucupi; Arroz de jambu; Tacacá com camarão; Peixe no tucupi; Galinha caipira com tucupi; Maniçoba com farinha; Farofa de tucupi; Pão de tapioca; Beiju-cica; Tapioca de tucumã
+cm_bombom
++r Bombom; Trufa; Chocolate ao leite; Chocolate branco; Chocolate meio amargo; Chocolate amargo; Ovo de Páscoa; Batom; Nutella; Kinder; Sonho de valsa de morango
++e Ouro Branco de coco; Bis branco; Prestígio branco; Charge branco; Laka Oreo; Bis Oreo; Lacta Shot; Talento Avelã; Talento castanha; Hershey's; Milka; Lindt; Kopenhagen; Cacau Show; Trufa Cacau Show; Bombom Cacau Show; Chocolate com amendoim; Chocolate com passas
++m Nhá Benta; Chumbinho de chocolate; Ovinho de amendoim; Confete; Pastilha de chocolate; Mentos chocolate; Dadinho; Chocobom; Moranguete; Choquito; Bubbaloo de chocolate
+mx_suco
++r Limonada; Laranja com cenoura; Morango com leite; Vitamina de banana; Suco detox; Abacaxi com gengibre; Maracujá com hortelã
++e Uva integral; Melancia com hortelã; Limão com hortelã; Limonada suíça; Mate com limão; Couve com limão; Couve com laranja; Beterraba com laranja; Manga com laranja; Acerola com laranja; Goiaba com leite; Mamão com laranja; Tutti-frutti; Frutas vermelhas; Mix de frutas
++m Kiwi com maçã; Pera com gengibre; Maracujá com manga; Graviola com leite; Abacate com leite; Cenoura com gengibre; Hibisco; Gengibre com limão; Clorofila; Chá gelado; Mel com limão
+mx_padaria
++r Pão de sal|cacetinho|pão carioquinha; Mussarela|queijo mussarela; Pão de leite; Iogurte; Refrigerante; Suco; Rosquinha; Bolacha; Salgado; Pão de hot dog; Pão de hambúrguer; Ovo; Manteiga
++e Café com leite; Pingado; Média; Capuccino; Chocolate quente; Achocolatado; Requeijão cremoso; Peito de peru; Salame; Pastel; Empadão; Quiche; Pizza; Bolo de cenoura; Bolo de fubá; Bolo de chocolate; Torta de frango; Sonho de doce de leite; Pão na chapa; Misto quente; Bauru; Pão com ovo
++m Pão de centeio; Pão de aveia; Pão multigrãos; Pão sem glúten; Pão de fermentação natural|levain; Focaccia; Pão de alho; Pão de coco; Pão de mandioquinha; Pão sovado; Cueca virada; Bolo de rolo; Brownie; Cookie; Pão de minuto; Rosca doce; Bomba de chocolate; Éclair; Mil-folhas de creme
+cm_pastel
++r Carne moída; Queijo mussarela|mussarela; Frango com milho; Calabresa com queijo; Presunto e queijo|misto; Ovo com carne; Pizza de calabresa
++e Carne com azeitona; Frango com requeijão; Carne com catupiry; Calabresa com catupiry; Palmito com catupiry; Escarola com queijo; Milho com catupiry; Atum com queijo; Camarão com catupiry; Bacalhau com batata; Banana com queijo; Goiabada; Chocolate com morango; Morango
++m Frango com bacon; Carne com cheddar; Costela com catupiry; Cupim com queijo; Linguiça com queijo; Pizza de frango; Quatro queijos; Brócolis com bacon; Espinafre com queijo; Carne de sol com queijo coalho; Charque; Paçoca; Ovomaltine; Prestígio com Nutella
+cm_mineira
++r Café com pão de queijo; Biscoito de polvilho|peta; Feijão com couve; Frango caipira; Angu com quiabo; Linguiça de Pirapora|linguiça mineira
++e Doce de leite Viçosa; Queijo meia-cura; Queijo curado; Requeijão; Doce de goiaba; Goiabada cascão; Broa de milho; Bolinho de feijão; Tropeiro com torresmo; Costela com mandioca; Frango ensopado; Canjica mineira; Pamonha mineira; Cachaça mineira; Pinga; Cafezinho
++m Pão de queijo de frigideira; Biscoito de nata; Quentão mineiro; Doce de figo em calda; Doce de jaca; Feijão gordo; Caldo de feijão; Carne de panela; Rocambole mineiro; Pudim de pão
+cm_nordeste
++r Cuscuz nordestino|cuscuz de milho; Tapioca de queijo; Carne de charque|charque; Queijo de manteiga; Feijão de corda; Macaxeira; Inhame; Acarajé com vatapá
++e Moqueca de peixe; Moqueca de camarão; Caldeirada; Peixe frito; Camarão frito; Caranguejo; Siri; Cuscuz com ovo; Cuscuz recheado; Pé de moleque de mandioca; Bolo de macaxeira; Doce de leite de cabra; Queijo coalho assado; Caldo de mocotó; Sarapatel de porco; Guaraná Jesus; Cajuína; Caldo de cana; Rapadura com farinha
++m Paçoca pilada; Paçoca de pilão; Feijão tropeiro nordestino; Buchada de bode; Bode guisado; Galinha à cabidela; Arroz de leite; Baião de dois com queijo coalho; Cuscuz de arroz; Beiju; Pirão de peixe; Moqueca capixaba; Mungunzá salgado; Canjica nordestina; Pamonha de milho
+cm_natal
++r Arroz natalino; Farofa natalina; Salada de batata; Salada de frutas; Frutas cristalizadas; Nozes; Avelã; Amêndoa; Castanha-do-pará; Vinho; Espumante; Torta de nozes; Bolo de frutas
++e Peru recheado; Lombo assado; Pernil assado; Chester assado; Costela assada; Bacalhoada; Bolinho de bacalhau; Maionese; Salpicão de frango; Arroz com amêndoas; Farofa de castanha; Uva-passa branca; Torta de chocolate; Torta de limão; Sorvete; Manjar; Doce de leite; Gelatina; Pêssego em calda; Abacaxi
++m Rabanada de forno; Rabanada assada; Peru com abacaxi; Tender com abacaxi; Molho de laranja; Farofa de ovo; Leitão à pururuca; Cordeiro assado; Pavlova; Panetone trufado; Chocotone trufado; Bolo de nozes; Cookie de Natal; Bengalinha de Natal; Eggnog
+cm_pizza
++r Frango; Calabresa com cebola; Portuguesa especial; Quatro queijos com bacon; Brigadeiro; Banana; Morango com chocolate; Prestígio; Abacaxi; Milho com bacon
++e Calabresa com catupiry; Frango com bacon; Frango com milho; Bacon com milho; Carne de sol; Lombo canadense|lombo com catupiry; Palmito com catupiry; Escarola com queijo; Brócolis com bacon; Champignon com queijo; Alho; Cebola caramelizada; Bacalhau; Salaminho|salame; Pepperoni com cheddar; Abobrinha com queijo
++m Paulista; Mineira; Nordestina; Gaúcha; Grega; Espanhola; Francesa; Alemã; Árabe; Rúcula com parmesão; Parmesão; Provolone; Brie com damasco; Frango com palmito; Atum com cebola; Carbonara; Picanha com cebola; Costela com barbecue; Beijinho com morango; Ovomaltine; Kinder Bueno; Romeu e julieta com catupiry; Doce de leite com coco
+co_estojo
++r Lápis preto|lápis grafite; Caneta azul; Caneta preta; Caneta vermelha; Borracha branca; Cola bastão; Canetinha hidrocor|hidrocor
++e Caneta marca-texto; Caneta esferográfica|esferográfica; Lápis 2B; Lápis de cor aquarelável; Régua de 15 cm|régua de 30 cm; Tesoura sem ponta; Cola branca|cola líquida; Cola glitter; Caneta glitter; Caneta colorida; Giz; Clips; Percevejo|tachinha
++m Caneta com pompom; Lápis com borracha; Borracha de dois lados; Apontador com depósito; Apontador duplo; Minas de grafite; Corretivo líquido; Fita crepe; Durex; Caneta bic|bic; Caneta stabilo|stabilo; Caneta pilot|pilot; Faber-Castell; Lápis de olho
+co_parque
++r Carrinho de bate-bate|bate-bate; Trenzinho; Cavalinho; Chapéu mexicano; Barco pirata|barco viking; Torre de queda livre|queda livre; Montanha-russa infantil; Roda gigante|roda-gigante; Tiro ao alvo
++e Carrossel de cavalinhos; Cadeira voadora|chapéu voador; Samba|samba ride; Tornado; Sky Fly; Balanço gigante; Pêndulo; Tirolesa; Tobogã gigante; Piscina de bolinhas; Cama elástica; Labirinto de espelhos; Casa assombrada; Trem-fantasma; Pescaria; Argola; Derruba-latas; Algodão-doce|algodão doce; Pipoca; Maçã do amor; Barraca de prêmios
++m Montanha-russa de looping; Montanha-russa suspensa; Montanha-russa lançada; Boomerang; Space Mountain; Torre do terror; Rodopio; Mini Kamikaze; Barco giratório; Bote; Carro de corrida; Autódromo; Pedalinho de cisne
+co_mochila
++r Caderno de matérias|caderno de 10 matérias; Livro didático; Apostila; Garrafa de água|squeeze; Lanche; Estojo completo; Material escolar
++e Blusa; Agasalho; Moletom; Boné; Chave de casa; Cartão de transporte; Dinheiro; Carteira; Documento; Bolacha recheada; Salgadinho; Suco de caixinha; Maçã; Banana; Sanduíche; Pote de comida|marmita; Talheres
++m Notebook; Chromebook; Mouse; Livro de leitura; Gibi; Revista; Bola; Chuteira; Tênis; Roupa de educação física; Toalha; Desodorante; Perfume; Protetor solar; Remédio; Máscara; Pente; Escova de cabelo; Espelho; Batom; Hidratante
+co_comodos
++r Sala de estar; Quarto de casal; Quarto das crianças; Área de serviço; Varanda gourmet; Cozinha; Banheiro da suíte; Despensa; Porão; Sótão; Lavanderia
++e Home office; Sala de jantar; Corredor; Escadaria; Quintal; Pátio; Jardim; Horta; Canil; Casinha do cachorro; Garagem coberta; Depósito; Quartinho; Quartinho da bagunça; Salão de festas; Cozinha gourmet; Área de churrasco
++m Sala de estudos; Sala de leitura; Estúdio; Home theater; Sala de cinema; Lareira; Varandão; Sacada; Hall; Lounge; Deck; Gazebo; Quiosque; Casa de máquinas
+co_banheiro
++r Bacia|privada|vaso; Pia do banheiro; Box do chuveiro; Toalha de banho; Escova de dentes; Shampoo; Cesto de lixo; Tapete de banheiro; Assento sanitário; Torneira
++e Armário de banheiro; Gabinete; Nicho; Porta-papel|porta-papel higiênico; Porta-sabonete; Escovinha de unha; Esponja; Bucha vegetal; Sabonete em barra; Lâmina de barbear; Gilete; Cera depilatória; Esmalte; Acetona; Algodão; Hastes flexíveis; Protetor solar; Perfume; Colônia; Talco
++m Chuveiro elétrico; Ducha; Aquecedor; Banheira de hidromassagem; Hidromassagem; Espelho com luz; Lixeira com pedal; Purificador de ar; Bomba de flush; Plunger; Mictório; Rodo; Pano de chão; Desinfetante; Água sanitária; Cloro; Pasta para vaso
+co_bolsa
++r Óculos; Carteira de dinheiro|porta-cartão; Chave do carro; Chave de casa; Celular reserva; Bloco de notas; Caneta; Bala; Chiclete; Remédio; Analgésico; Lenço
++e Escova de dente; Pasta de dente; Absorvente interno; Protetor diário; Calcinha reserva; Meia; Sapatilha dobrável; Casaco fino; Lanche; Fruta; Biscoito; Garrafa de água; Copo dobrável; Talheres; Base; Corretivo; Blush; Lápis de olho; Batom vermelho; Escovinha; Pente; Prendedor; Tiara
++m Tablet; Notebook; Livro; Kindle; Fone bluetooth; Carregador portátil; Cabo USB; Adaptador; Pen drive; Cartão de vacina; Carteira de motorista; Passaporte; Talão de cheques; Nota fiscal; Cupom; Ingresso de cinema; Passagem
+co_circo
++r Malabares; Bola; Monociclo; Trapézio; Cama elástica; Palhaço triste; Mágica; Truque de mágica; Lona colorida; Tenda; Música; Aplausos; Plateia; Show
++e Picolé; Pipoca doce; Algodão doce; Refrigerante; Cachorro-quente; Bilheteiro; Ingresso; Cortina; Holofote; Microfone; Rufar de tambor; Sapato gigante; Peruca colorida; Gravata gigante; Flor que esguicha água; Buzina de palhaço; Torta na cara; Carro de palhaço
++m Cavalo de picadeiro; Domador de leões; Elefante de circo; Leão-marinho; Arame; Corda bamba; Andador na corda bamba; Bambolê de fogo; Cuspidor de fogo; Mulher-elástico; Homem-borracha; Anão; Gigante; Gêmeas siamesas
+mx_higiene
++r Sabonete líquido; Creme dental; Lenço; Escova; Antisséptico bucal; Hidratante corporal; Absorvente noturno; Fralda descartável; Toalha de rosto; Esponja; Gilete
++e Desodorante aerosol; Desodorante roll-on; Desodorante bastão; Xampu anticaspa; Máscara capilar; Creme de pentear; Gel de cabelo; Pomada de cabelo; Óleo capilar; Protetor labial; Manteiga de cacau; Esfoliante corporal; Óleo corporal; Hidratante facial; Sabonete facial; Protetor solar facial
++m Lima de unha; Palito de unha; Esmalte; Base para unha; Removedor de esmalte|acetona; Lenço demaquilante; Disco de algodão; Pinça de sobrancelha; Lâmina descartável; Cera fria; Creme depilatório; Ducha íntima; Gel antisséptico; Spray bucal; Fita dental; Pastilha bucal
+mx_cinema_coisa
++r Pipoca doce; Pipoca salgada; Combo de pipoca; Copo de refrigerante; Telão; Cadeira; Escuro; Som alto; Corredor; Escada; Banheiro; Sala 3D; Fila da pipoca
++e Pôster; Display de filme; Trailer de filme; Propaganda; Comercial; Aviso para desligar o celular; Luz baixa; Sessão; Horário; Estreia; Lançamento; Ingresso online; QR code; Atendente; Segurança; Guardanapo; Canudo; Tampa de copo
++m Fone de tradução; Audiodescrição; Libras; Legenda descritiva; Cinema de rua; Cineclube; Festival de cinema; Sessão de arte; Mostra; Retrospectiva; Pipoca gourmet; Hot dog; Pretzel; Milk-shake; Sorvete; M&M's; Bala de goma
+mx_rodas
++r Carrinho; Carrinho de compras; Carrinho de feira; Mala de rodinha; Lixeira de rodinha; Cadeira de escritório; Bicicleta ergométrica; Velotrol; Motoca; Caminhonete; Táxi; Uber; Viatura
++e Micro-ônibus; Ônibus de dois andares; Ônibus escolar; Caminhão de lixo; Caminhão-tanque; Caminhão-cegonha; Guincho; Reboque; Colheitadeira; Rolo compressor; Escavadeira; Patrol|motoniveladora; Moto de entrega; Bicicleta elétrica; Scooter; Bicicross; Mountain bike; BMX
++m Fusca; Kombi; Limusine; Conversível; Carro de Fórmula 1; Stock car; Dragster; Monster truck; Carro de polícia; Papa-móvel; Carro-forte; Carrinho de sorvete; Carrinho de churros; Carrinho de milho; Carrinho de hospital|maca; Andador de bebê; Cadeira de rodas motorizada; Robô; Rover de Marte; Avião (trem de pouso)
+co_salao
++r Secador de cabelo; Prancha|chapinha; Escova de cabelo; Pente fino; Cadeira de cabeleireiro; Lavatório; Pia de lavar cabelo; Toalha; Avental; Cabeleireira; Barbeiro; Manicure
++e Esmalte vermelho; Base; Top coat; Removedor; Palito; Espátula de cutícula; Lixa; Lixa de pé; Bacia; Creme hidratante; Massagem; Escova progressiva; Chapinha de cerâmica; Modelador de cachos; Difusor; Spray de cabelo; Fixador; Tônico; Ampola; Máscara de hidratação
++m Corte de cabelo; Corte degradê; Pé de galinha; Franja; Tintura loira; Tintura preta; Coloração; Matização; Ombré hair; Balayage; Mechas californianas; Penteado; Trança; Coque; Escova modelada; Babyliss de cachos; Depilação; Design de sobrancelha; Maquiagem de noiva
+mx_pirata_coisa
++r Navio; Barco; Bandeira de caveira; Caveira; Ossos cruzados|caveira com ossos; Ilha; Ilha do tesouro; Mar; Ondas; Tripulação; Marujos; Capitão Gancho; Jack Sparrow; Barba Negra; Barba
++e Garrafa de rum; Mensagem na garrafa; Ouro; Diamantes; Moedas; Pérolas; Baú do tesouro; Dobrões; Prisioneiro; Cela; Calabouço; Andar na prancha; Motim; Saque; Abordagem; Ataque; Tempestade; Tubarão; Kraken; Sereia; Holandês Voador
++m Tricórnio; Casaco de capitão; Camisa de babados; Faixa na cintura; Pistola de pederneira; Adaga; Faca; Machado; Granada; Navio fantasma; Galeão; Fragata; Escuna; Bergantim; Caravela; Bandeira Jolly Roger|Jolly Roger; Porto; Taberna; Caribe; Tortuga
+mx_pascoa
++r Ovo de Páscoa; Coelhinho; Coelho da Páscoa; Cesta de ovos; Bombom de Páscoa; Ovo de colher; Ovo recheado; Ovo de chocolate ao leite; Ovo Kinder; Chocolate amargo; Bacalhoada; Peixe assado; Família; Almoço de Páscoa
++e Ovo com brinquedo; Ovo de chocolate de cereja; Ovo gourmet; Ovo de casca recheada; Colomba; Torta de bacalhau; Bolinho de bacalhau; Sardinha; Pescada; Salmão; Missa do Galo; Igreja; Padre; Cruz de Cristo; Paixão; Calvário; Cristo ressuscitado; Ovos de galinha pintados; Grama verde; Pegadas de coelho
++m Ovo de Páscoa de chocolate branco; Ovo trufado de maracujá; Ovo de Páscoa caseiro; Ovos de amendoim; Ovinhos de chocolate; Coelho de pelúcia; Orelhas de coelho; Tiara de coelho; Fantasia de coelho; Cenoura de chocolate; Pintinho amarelo; Primavera
+mx_biblioteca
++r Livros; Prateleira; Bibliotecário; Leitor; Leitura; Estudo; Pesquisa; Gibi; Mangá; Romance; Livro infantil; Livro didático; Revistinha
++e Balcão de atendimento; Cadastro; Empréstimo; Devolução; Renovação; Reserva; Ficha catalográfica; Fichas; Quadro de avisos; Cartaz; Exposição; Sala de computadores; Ar-condicionado; Bebedouro; Banheiro; Armário guarda-volumes; Cesto de livros; Caixa de doação de livros
++m Biblioteca digital; E-book; Kindle; Base de dados; Sistema online; Livro em braile; Audiobook; Mapa histórico; Jornal antigo; Coleção especial; Obra rara; Primeira edição; Livro autografado; Clube do livro; Sarau; Oficina de escrita; Hora do conto
+co_bolso
++r Bala; Moedas; Notas de dinheiro|nota; Cartão do banco; Cartão de crédito; Bilhete único; Lenço de papel; Canetinha; Lápis; Borrachinha; Papel dobrado; Bilhete; Lista de compras; Isqueiro; Fone sem fio; Pen-drive
++e Óculos de sol dobrável; Pente pequeno; Escova de bolso; Batom; Gloss; Perfume de bolso; Remédio; Comprimido; Pastilha para garganta; Chocolate; Barra de cereal; Biscoito; Amendoim; Sementes; Pedrinha; Folha; Flor; Areia
++m Chave de fenda pequena; Fita métrica; Trena; Lanterna pequena; Relógio de pulso; Bússola de bolso; Faca de bolso; Gaita de boca; Baralho de cartas; Dados; Bolinha de borracha; Bolinha pula-pula; Elástico de dinheiro; Clipe de papel; Grampo; Alfinete; Botão
+co_acessorios
++r Óculos; Lenço de seda; Faixa; Prendedor de cabelo|presilha; Arco de cabelo|tiara; Elástico; Scrunchie|xuxinha; Colar de pérolas; Brinco de argola; Argola; Anel de prata; Pulseira de prata; Corrente de ouro; Relógio de pulso
++e Chapéu de palha; Chapéu fedora|fedora; Bucket hat; Touca; Balaclava; Cachecol de lã; Luvas de couro; Cinto de couro; Bolsa de mão; Bolsa tiracolo; Bolsa transversal; Mochila de couro; Carteira de couro; Óculos aviador; Óculos redondo; Óculos gatinho
++m Joia; Bijuteria; Pingente de coração; Medalha; Crucifixo; Terço; Mangá (bracelete); Pulseira de miçanga; Pulseira da amizade; Anel de compromisso; Anel de formatura; Tiara de flores; Coroa de flores; Lenço de cabeça; Turbante africano; Faixa de cetim; Laço de cabelo; Gravata slim
+mx_inverno
++r Jaqueta; Moletom; Suéter; Pulôver; Casaco de lã; Jaqueta de couro; Jaqueta jeans; Blusa de lã; Meia de lã; Calça de moletom; Pijama de flanela; Cobertor de lã; Edredom de pena
++e Bota de cano alto; Coturno; Sapato fechado; Tênis; Meia grossa; Segunda pele; Camiseta térmica; Luva de lã; Gorro de lã; Cachecol de tricô; Echarpe; Xale; Capuz; Casaco com capuz; Jaqueta acolchoada; Jaqueta puffer; Corta-vento; Capa de chuva; Guarda-chuva grande
++m Fondue de queijo; Fondue de chocolate; Sopa de legumes; Caldo verde; Caldo de feijão; Canja; Chá de canela; Chá de gengibre; Leite quente; Café quente; Quentão; Pipoca; Pinhão cozido; Lareira acesa; Aquecedor a óleo; Aquecedor elétrico; Ar quente; Termômetro
+co_saladeaula
++r Quadro negro; Giz branco; Giz colorido; Mesa; Cadeiras; Livros; Cadernos; Lápis; Canetas; Mochilas; Alunos; Professora; Chamada; Dever; Trabalho; Prova
++e Data show; Notebook; Tablet; Lousa interativa; Caixa de som; Microfone; Câmera de segurança; Extintor; Saída de emergência; Interruptor; Lâmpada fluorescente; Ventilador de teto; Janela com grade; Cortina blackout
++m Mural de recados; Mapa do Brasil; Mapa-múndi; Cartaz do alfabeto; Cartaz dos números; Varal de atividades; Trabalhos dos alunos; Cantinho do brinquedo; Calendário de aniversários; Lista de regras; Combinados da turma
+co_pilha
++r Controle de TV; Controle do ar-condicionado; Relógio de parede; Relógio de pulso; Rádio de pilha; Lanterna de LED; Brinquedo eletrônico; Carrinho de pilha; Boneca que fala; Robô de brinquedo; Teclado; Mouse; Controle do Xbox; Controle do PlayStation
++e Fone sem fio; Caixa de som portátil; Câmera; Flash de câmera; Luzinha de Natal; Vela eletrônica; Lâmpada de LED portátil; Balança de banheiro; Balança de cozinha; Termômetro digital; Medidor de glicose; Medidor de pressão; Fechadura digital; Detector de fumaça; Alarme; Campainha
++m Pião de LED; Ioiô de luz; Tênis de luz; Óculos de LED; Varinha mágica de brinquedo; Espada de luz de brinquedo; Bolha de sabão elétrica; Mini drone; Lâmpada de bicicleta; Farolete; Brinquedo de banho; Peixinho robô; Barco de controle remoto
+mx_halloween
++r Abóbora de Halloween; Jack-o'-lantern; Bruxinha; Fantasminha; Bruxa malvada; Vampira; Monstrinho; Dentes de vampiro; Capa de vampiro; Varinha; Feitiço; Magia; Medo; Susto; Grito; Escuro; Noite
++e Fantasia de bruxa; Fantasia de esqueleto; Fantasia de zumbi; Fantasia de fantasma; Fantasia de abóbora; Doce ou travessura; Cesta de doces; Balde de doces; Chocolate; Bombom; Jujuba; Bala de goma; Pirulito de abóbora; Bolo de Halloween; Cupcake de aranha; Biscoito de caveira; Cemitério de brinquedo; Aranha de plástico; Teia falsa
++m Chucky; Annabelle; Ghostface; Freddy; Jigsaw; Samara; It, a Coisa; Hocus Pocus|Abracadabra; Coraline; Beetlejuice; Gasparzinho; Scooby-Doo; Hotel Transilvânia; O Estranho Mundo de Jack; Casa dos Horrores; Abóbora iluminada; Luz roxa; Luz verde; Lanterna de abóbora
+co_praia
++r Biquíni; Maiô; Sunga; Short; Camiseta de praia; Canga; Cadeira; Guarda-sol; Bóia; Prancha; Óculos escuros; Chapéu de sol; Protetor; Bronzeador; Isopor com gelo; Bebida; Lanche; Frutas; Sanduíche
++e Água de coco gelada; Mate; Biscoito Globo; Picolé; Sorvete; Milho cozido; Queijo coalho; Espetinho; Camarão; Batata frita; Bolsa térmica; Cooler; Barraca; Toldo; Esteira de palha; Cadeira dobrável; Rede; Raquete; Bolinha; Frescobol de madeira
++m Pá de areia; Rastelo de areia; Forminhas; Castelo de areia; Balde e pá; Regador de brinquedo; Peixinho de brinquedo; Bote inflável; Colchão inflável; Boia de unicórnio; Boia de braço|boia de braço; Colete salva-vidas; Óculos de mergulho; Nadadeira|pé de pato
+co_pecascarro
++r Assento; Tapete do carro; Banco traseiro; Banco do motorista; Vidro; Janela; Vidro traseiro; Para-choque dianteiro; Para-choque traseiro; Farol dianteiro; Lanterna traseira; Seta; Pisca-alerta; Chave; Chave do carro; Ignição
++e Óleo do motor; Filtro de combustível; Filtro de cabine; Fluido de freio; Água do radiador; Mangueira; Correia; Corrente; Tambor de freio; Pinça de freio; Cilindro mestre; Caixa de câmbio; Câmbio automático; Câmbio manual; Pedal de freio; Pedal de embreagem; Pedal do acelerador; Painel de instrumentos; Medidor de combustível; Marcador de temperatura
++m Direção hidráulica; Direção elétrica; Caixa de direção; Barra de direção; Barra estabilizadora; Mola; Feixe de mola; Bucha; Rolamento; Junta; Ventoinha; Bomba d'água; Termostato; Válvula termostática; Motor de partida|motor de arranque; Distribuidor; Cabo de vela; Silencioso|abafador; Rack de teto; Bagageiro; Engate
+mx_estimacao
++r Cachorro vira-lata|vira-lata; Gatinho; Filhote; Peixinho; Jabuti; Cágado; Hamster sírio; Hamster anão; Coelhinho; Pássaro; Passarinho; Calopsita; Papagaio-verdadeiro
++e Mandarim|diamante-mandarim; Manon; Agapornis; Ring neck; Lóris|lóris-arco-íris; Pôneis|pônei; Carpa; Kinguio; Guppy|lebiste; Neon; Acará; Tetra; Molinésia; Platy; Cascudo de aquário; Tartaruga-tigre-d'água; Tigre-d'água; Camarão de aquário; Caranguejo-ermitão
++m Jiboia; Corn snake|cobra-do-milho; Píton; Gecko-leopardo; Teiú; Tegu; Sapo; Perereca; Caracol; Bicho-pau; Formigueiro; Abelha; Pombo; Rolinha; Galinha d'angola; Coelho mini lop; Porco mini|miniporco; Cabrito; Burro
+mx_fazenda
++r Boi; Vaca leiteira; Galo; Pintinho amarelo; Cabrito; Bode; Égua; Leitão; Porca; Carneiro; Cordeiro; Vaca holandesa
++e Peixe; Tilápia; Tambaqui; Pacu; Abelha-europeia; Minhoca; Cachorro pastor; Cão de guarda; Gato de celeiro; Pombo; Peru; Marreco; Codorna; Avestruz; Ema; Coelho; Porquinho-da-índia; Chinchila; Faisão; Perdiz
++m Nelore; Gir; Holandesa; Jersey; Angus; Hereford; Brahman; Girolando; Guzerá; Mangalarga; Quarto de milha; Crioulo|cavalo crioulo; Pônei Shetland; Jumento; Jegue; Asno; Bubalino; Caprino; Ovino; Suíno; Bovino; Equino
+mx_listras
++r Gato tigrado|gato rajado; Gato frajola; Gato tricolor; Cachorro dálmata; Pinscher; Vaca malhada; Cavalo pintado; Porco malhado; Galinha carijó; Peixe-palhaço|nemo; Abelha; Vespa; Marimbondo; Lagarta; Borboleta-monarca; Cobra listrada
++e Tigre-de-bengala; Tigre-siberiano; Tigre-branco; Onça-preta (rosetas); Jaguatirica; Gato-maracajá; Lince; Hiena-malhada; Cão-selvagem-africano; Peixe-leão; Peixe-tigre; Peixe-zebra; Moreia pintada; Tubarão-zebra; Arraia-pintada; Raia-manta; Baleia-orca|orca; Lêmure-de-cauda-anelada; Coati|quati; Tamanduá-mirim
++m Cobra-coral-verdadeira; Falsa-coral; Cascavel; Jararaca; Sucuri; Sapo-boi; Sapo-flecha; Dendrobata; Salamandra-de-fogo; Lagarto-teiú; Iguana-listrada; Peixe-mandarim; Peixe-cofre; Peixe-anjo-imperador; Zebra-de-grevy; Antílope; Cervo-pintado; Corça; Veado-mateiro (filhote)
+ci_reflexos
++r Fazer cocô|evacuar; Fazer xixi; Babar; Ficar com fome; Ficar com sede; Ficar com sono; Dormir; Acordar; Crescer; Envelhecer; Suar frio; Tremer de medo; Gaguejar; Rir de nervoso
++e Pupila dilatar no escuro; Coração disparar; Respiração acelerada; Pressão subir; Arrepio de medo; Pelos arrepiados; Ficar com frio na barriga; Borboletas no estômago; Dor de barriga de nervoso; Mão suar; Pé suar; Sangrar; Formar casca; Cicatrizar; Inchar; Ficar roxo|hematoma; Coçar; Sentir cócegas
++m Reflexo de tosse; Reflexo de vômito; Reflexo de deglutição|engolir; Reflexo pupilar; Reflexo corneano; Piscar de susto; Recuar com dor; Pular de susto; Reflexo de defesa; Contração muscular; Espasmo; Mioclonia|puxão do sono; Fasciculação; Tique; Pestanejar; Respiração; Termorregulação; Imunidade|defesa do corpo; Produção de hormônio
+ci_boca
++r Dente da frente; Dente de trás; Presa|dente canino; Siso; Dentes de leite; Dentição; Lábios; Língua; Palato|céu da boca; Garganta; Saliva; Bochechas
++e Lábio superior; Lábio inferior; Canto da boca; Ponta da língua; Base da língua; Raiz da língua; Glândula; Amígdalas|amígdala palatina; Adenoide; Faringe; Mandíbula|maxilar; Arcada dentária; Dentadura; Aparelho|aparelho dental; Obturação; Coroa dentária; Implante; Ponte dentária; Cárie; Tártaro; Placa bacteriana
++m Primeiro molar; Segundo molar; Terceiro molar; Primeiro pré-molar; Segundo pré-molar; Dente incisivo central; Dente incisivo lateral; Canino superior; Canino inferior; Molar superior; Molar inferior; Gengiva marginal; Sulco gengival; Nervo; Polpa dentária|polpa
+ci_nutrientes
++r Vitamina B; Vitamina B2; Vitamina B3; Vitamina B5; Vitamina B7; Vitamina B9; Sal; Gordura boa; Gordura saturada; Gordura trans; Caloria; Energia; Probiótico; Lipídio|lipídeos; Sais minerais; Vitaminas
++e Ômega 9; Ácido graxo essencial; Proteína animal; Proteína vegetal; Fibra solúvel; Fibra insolúvel; Carboidrato complexo; Carboidrato simples; Açúcar refinado; Glúten; Lactose; Caseína; Albumina; Colágeno; Creatina; Cafeína; Taurina; Carnitina; Glutamina; Arginina
++m Vitamina B12 (cobalamina)|cobalamina; Tiamina; Piridoxina; Ácido ascórbico; Retinol; Calciferol; Tocoferol; Ácido linoleico; DHA; EPA; Isoleucina; Valina; Metionina; Fenilalanina; Treonina; Histidina; Glicogênio; Maltose; Galactose; Fitoquímico; Carotenoide; Antocianina
+ci_sintomas
++r Dor; Dor de dente; Dor nas pernas; Dor no estômago; Dor de barriga; Enjoo; Mal-estar; Moleza; Indisposição; Falta de apetite; Tosse seca; Tosse com catarro|catarro; Nariz escorrendo; Espirros; Garganta inflamada; Ardência; Queimação
++e Febre alta; Febre baixa; Suor noturno; Arrepios; Tremedeira; Fadiga; Exaustão; Sono excessivo; Ansiedade; Nervosismo; Taquicardia; Pressão alta; Pressão baixa; Vista embaçada; Vertigem; Desequilíbrio; Inchaço nas pernas; Retenção de líquido; Urina escura; Ardor ao urinar; Vontade de urinar toda hora
++m Dor de cabeça latejante; Pontada; Aperto no peito; Formigamento nas mãos; Dormência; Fraqueza muscular; Rigidez; Rigidez no pescoço; Manchas vermelhas; Bolhas; Feridas; Pele descascando; Olheiras; Unhas fracas; Perda de peso; Ganho de peso; Esquecimento; Dificuldade de concentração; Alucinação; Delírio
+mx_lab
++r Tubo; Frasco; Vidraria; Jaleco branco; Avental; Máscara; Óculos; Reagente; Substância química; Ácido; Base; Água destilada; Álcool; Fogo; Chama; Experimento; Cientista; Professor
++e Lupa; Lâmina de microscópio; Lamínula; Corante; Azul de metileno; Indicador; Fenolftaleína; Termômetro de mercúrio; Cronômetro; Bastão de vidro|bastão; Espátula; Colher de medida; Pinça de madeira; Garra; Mufa; Anel de ferro; Tela de arame; Rolha; Mangueira; Seringa; Conta-gotas
++m Tabela de segurança; Extintor; Chuveiro de emergência; Kit de primeiros socorros; Descarte de resíduos; Lixo químico; Geladeira de reagentes; Freezer; Incubadora; Estufa bacteriológica; Medidor de pH; Densímetro; Refratômetro; Calorímetro; Condutivímetro; Osciloscópio; Gerador de Van de Graaff; Bobina de Tesla; Prisma; Ímã
+ci_corpoexterno
++r Mãos; Pés; Dedos; Dedos do pé; Olhos; Orelhas; Ouvido; Boca; Dentes; Língua; Lábios; Cabelos; Pelos; Barba; Bigode; Cílios; Sobrancelhas; Unhas
++e Bumbum; Bunda; Glúteo; Seio; Mama; Abdômen; Tronco; Lombar; Coluna; Cóccix (região); Clavícula; Escápula|omoplata; Costela (região); Esterno (região); Bíceps; Tríceps; Peitoral; Trapézio; Ombros; Joelhos; Tornozelos; Pulsos
++m Íris; Pupila; Esclera|branco do olho; Canto do olho; Ponte do nariz; Ponta do nariz; Septo nasal; Asa do nariz; Mandíbula; Maxilar; Queixo duplo; Papada; Pescoço (frente); Garganta; Calcanhar de Aquiles; Planta do pé; Dorso da mão; Nó dos dedos|junta dos dedos; Falange
+ci_exames
++r Hemograma; Hemograma completo; Exame de vista|exame oftalmológico; Exame de sangue em jejum; Exame de urina tipo 1|EAS; Exame de fezes|parasitológico; Raio X do tórax; Raio X dental; Ultrassom obstétrico; Ultrassonografia
++e Ultrassom morfológico; Translucência nucal; Ultrassom abdominal; Ultrassom de mama; Ultrassom transvaginal; Tomografia computadorizada; Ressonância do joelho; Ressonância do crânio; Eletrocardiograma de esforço; Teste de esforço; Teste do bafômetro; Exame de vista para CNH; Exame admissional; Exame periódico; Exame demissional; Check-up
++m Ácido úrico; Hormônios; Testosterona; Estradiol; Progesterona; Beta HCG|beta-hCG; Prolactina; Cortisol; Insulina; Glicemia de jejum; Lipidograma; HDL; LDL; Bilirrubina; Albumina; Sódio; Potássio; Cálcio; Ferro sérico; Vitamina B12; Ácido fólico; Plaquetas
+ci_suplementos
++r Whey; Proteína; Pasta de amendoim; Vitamina; Polivitamínico; Ômega; Óleo de peixe; Colágeno hidrolisado; Vitamina B12; Vitamina D3; Magnésio dimalato; Cloreto de magnésio; Ferro quelato; Zinco quelato
++e Whey isolado; Whey concentrado; Whey hidrolisado; Creatina monohidratada; Creapure; Beta alanina; Pré-treino com cafeína; Termogênico com cafeína; Cafeína anidra; Barrinha de proteína; Shake proteico; Shake substituto de refeição; Hipercalórico de massa; Mass gainer; Dextrose; Palatinose; Waxy maize; Gel energético
++m Óleo de prímula; Óleo de linhaça; Óleo de krill; Cranberry em cápsula; Própolis; Geleia real; Spirulina em cápsula; Clorela|chlorella; Moringa; Cúrcuma em cápsula; Vinagre de maçã em cápsula; Fibra de psyllium; Inulina; Lactobacilos; Kefir; Kombucha; Cogumelo reishi; Juba de leão
+ci_doencas
++r Covid|covid-19|coronavírus; Febre; Tosse; Pneumonia; Tuberculose; Hepatite; Diabetes; Pressão alta|hipertensão; Colesterol alto; Obesidade; Depressão; Ansiedade; Estresse; Insônia; Dor nas costas; Hérnia de disco; Artrite; Artrose; Osteoporose; Labirintite
++e Câncer; AVC|derrame; Infarto; Alzheimer; Parkinson; Epilepsia; Autismo; TDAH; Esquizofrenia; Bipolaridade; Anorexia; Bulimia; Gota; Cálculo renal; Apendicite; Úlcera; Hérnia; Cirrose; Malária; Febre amarela; Leptospirose; Toxoplasmose; Raiva; Tétano; Poliomielite|paralisia infantil
++m Lúpus; Fibromialgia; Esclerose múltipla; ELA|esclerose lateral amiotrófica; Doença de Crohn; Síndrome do intestino irritável; Endometriose; Ovário policístico; Hipertireoidismo; Bócio; Glaucoma; Catarata; Miopia; Astigmatismo; Hipermetropia; Daltonismo; Estrabismo; Surdez; Zumbido; Rinite alérgica; Dermatite atópica; Eczema; Rosácea; Melasma
+ci_remedios
++r Tylenol; Advil; Novalgina; Anador; Buscofem; Cataflam; Voltaren; Dipirona sódica; Paracetamol 750; Ibuprofeno 600; Multigrip; Coristina; Benegrip multi; Vick; Sal de fruta; Estomazil; Epocler; Luftal gotas; Dramin B6
++e Amoxicilina com clavulanato|clavulin; Cefalexina; Azitromicina; Ciprofloxacino; Nitrofurantoína|macrodantina; Fluconazol; Aciclovir; Metronidazol|flagyl; Nimesulida; Cetoprofeno; Tramadol; Codeína; Morfina; Insulina; Losartana potássica; Enalapril; Captopril; Hidroclorotiazida; Atenolol; Propranolol; Anlodipino; AAS
++m Sertralina; Escitalopram; Paroxetina; Venlafaxina; Bupropiona; Clonazepam; Alprazolam; Diazepam|valium; Quetiapina; Risperidona; Lítio; Metilfenidato; Venvanse|lisdexanfetamina; Levotiroxina|puran T4|synthroid; Anticoncepcional; Pílula do dia seguinte; Diane 35; Yasmin; Sildenafila; Tadalafila|cialis; Finasterida; Dutasterida
+sorvete
++r Flocos; Creme; Napolitano; Chocolate; Morango; Baunilha; Coco; Limão; Maracujá; Manga; Uva; Abacaxi; Pistache; Doce de leite; Leite condensado
++e Açaí; Cupuaçu; Graviola; Tapioca; Milho verde; Queijo; Goiabada com queijo|romeu e julieta; Brigadeiro; Prestígio; Beijinho; Paçoca; Amendoim; Café; Cappuccino; Chiclete; Menta; Chocolate com menta; Cereja; Frutas vermelhas; Mirtilo; Framboesa
++m Avelã; Gianduia; Stracciatella; Tiramisù; Zabaione; Cheesecake de frutas vermelhas; Torta de limão; Banoffee; Brownie; Cookie dough|massa de cookie; Caramelo; Doce de abóbora; Ameixa; Nozes; Castanha; Gengibre; Lavanda; Matcha|chá verde; Iogurte; Iogurte grego
+cm_comidarua
++r Pastel; Coxinha; Cachorro-quente; Hambúrguer; Espetinho; Churros; Pipoca; Milho cozido; Pamonha; Tapioca; Acarajé; Açaí; Caldo de cana; Água de coco; Crepe; Crepe suíço; Pão de queijo; Sanduíche de pernil|pernil
++e Taco; Burrito; Quesadilla; Nachos; Kebab; Shawarma; Falafel; Pad thai; Dim sum; Bao; Takoyaki; Yakisoba; Lámen|ramen; Gyoza; Pretzel; Hot dog nova-iorquino; Pizza em fatia; Arepa; Empanada; Choripán; Salteña; Anticucho; Ceviche; Elote; Banh mi; Samosa; Crêpe francesa; Waffle; Churro
++m Poutine; Currywurst; Fish and chips; Pão com chouriço; Bifana; Francesinha; Gelato; Raspadinha; Algodão-doce; Maçã do amor; Pinhão; Amendoim torrado; Castanha assada; Queijo coalho no espeto; Batata frita; Batata espiral; Batata recheada; Mini pizza; Esfirra; Kibe; Bolinho de bacalhau; Pastel de feira; Caldo; Sopa de mocotó
+cm_churrasco
++r Picanha; Linguiça; Fraldinha; Maminha; Alcatra; Costela; Coração de frango|coraçãozinho; Asa de frango|asinha; Coxa de frango; Pão de alho; Queijo coalho; Farofa; Vinagrete; Arroz; Maionese; Salada; Cerveja; Refrigerante; Caipirinha
++e Cupim; Contrafilé; Bife ancho; Ancho; Chorizo; Panceta; Barriga de porco; Pernil; Lombo; Costelinha de porco; Linguiça toscana; Linguiça de frango; Kafta; Espetinho de carne; Espetinho de frango; Medalhão de frango; Abacaxi com canela; Banana assada; Batata assada; Mandioca cozida; Polenta frita; Pão de alho recheado; Cebola assada; Pimentão assado; Milho assado
++m Chimichurri; Molho barbecue; Molho de alho; Sal grosso; Carvão|brasa; Picanha de cordeiro; Carré de cordeiro; Costela de tambaqui; Salmão grelhado; Camarão no espeto; Coração de boi; Provoleta; Tomate assado; Berinjela grelhada; Abobrinha grelhada; Cerveja gelada; Chopp; Caipiroska; Vinho; Guaraná; Gelo
+cm_boteco
++r Batata frita; Porção de calabresa|calabresa acebolada; Bolinho de bacalhau; Pastel; Coxinha; Torresmo; Frango a passarinho; Mandioca frita; Isca de peixe; Amendoim; Azeitona; Ovo colorido|ovo cozido; Caldinho de feijão; Mortadela; Salaminho
++e Batata frita com cheddar e bacon; Polenta frita; Bolinho de mandioca; Bolinho de carne; Coxinha de frango com catupiry; Linguiça artesanal; Pernil acebolado; Contrafilé acebolado; Picanha na chapa; Carne de sol com mandioca; Moela; Fígado acebolado; Jiló; Sardinha frita; Lula à dorê; Camarão alho e óleo; Casquinha de siri; Bolinho de aipim com carne seca
++m Tremoço; Pururuca; Linguiça frita; Ovo de codorna; Pé de porco; Rabada; Mocotó; Dobradinha; Mexilhão; Ostra; Moqueca; Croquete; Kibe frito; Esfirra; Pastel de angu; Bolinho de arroz; Bolinho de feijoada; Tábua de frios; Queijo provolone; Queijo coalho com melado
+co_brincadeiras
++r Pega-pega; Esconde-esconde; Pique-esconde; Pular corda; Amarelinha; Queimada; Cabra-cega; Passa anel; Batata quente; Estátua; Ciranda; Ciranda cirandinha; Telefone sem fio; Morto-vivo; Mamãe da rua; Polícia e ladrão|polícia-ladrão; Pique-bandeira|bandeirinha
++e Corre cotia; Escravos de Jó; Adoleta; Lenço atrás; Elefante colorido; Siga o mestre|o mestre mandou; Coelhinho sai da toca; Dança das cadeiras; Corrida de saco; Ovo na colher; Cabo de guerra; Bolinha de gude; Peteca; Pião; Pipa; Taco|bets; Garrafão; Pique-alto; Pique-cola; Mãe-cola; Rouba-bandeira; Detetive; Verdade ou desafio; Stop|adedonha
++m Barra-manteiga; Pião da casa própria; Elástico; Bate-mão; Jogo da velha; Forca; Jo-quem-pô|pedra, papel e tesoura|jokenpô; Pedrinhas|cinco marias; Boca de forno; Lenço mágico; Rodinha; Ciranda de roda; Batata quente musical; Gato e rato; Pula-sela; Carrinho de mão; Corrida de três pernas; Mímica; Imagem e ação
+co_vendepraia
++r Picolé; Sorvete; Água de coco; Mate; Biscoito Globo|biscoito de polvilho; Queijo coalho; Milho cozido; Camarão; Açaí; Cerveja; Refrigerante; Água; Caipirinha; Canga; Óculos de sol; Chapéu; Protetor solar
++e Espetinho de camarão; Pastel; Coxinha; Empada; Sanduíche natural; Amendoim; Castanha; Cocada; Queijadinha; Bolo de pote; Brigadeiro; Churros; Algodão-doce; Raspadinha; Chopp de vinho; Sacolé|geladinho|dindin; Limonada; Caldo de cana; Picolé de frutas
++m Tatuagem de henna|henna; Trança|trancista; Pulseira; Colar de concha; Brinco; Bijuteria; Saída de praia; Boné; Viseira; Bóia; Brinquedo; Pipa; Bola; Frescobol; Raquete; Guarda-sol; Cadeira de praia; Massagem; Ostra; Mexilhão
+mx_fundo_mar
++r Peixe; Tubarão; Polvo; Lula; Água-viva; Estrela-do-mar; Ouriço-do-mar; Cavalo-marinho; Caranguejo; Lagosta; Camarão; Concha; Coral; Recife de coral; Alga; Areia; Pedra; Baleia; Golfinho; Tartaruga marinha
++e Navio naufragado|naufrágio; Tesouro; Âncora; Mergulhador; Submarino; Moreia; Arraia; Peixe-palhaço; Peixe-espada; Peixe-lanterna; Peixe-diabo; Tamboril; Lula-gigante; Pepino-do-mar; Anêmona; Esponja-do-mar; Mexilhão; Ostra; Pérola; Vieira; Krill; Plâncton
++m Fossa das Marianas; Fossa abissal; Fonte hidrotermal; Vulcão submarino; Cabo submarino; Lixo|plástico; Sereia; Atlântida; Kraken; Peixe-bolha; Peixe-víbora; Enguia; Polvo-dumbo; Caravela-portuguesa; Nudibrânquio; Craca; Kelp|floresta de algas; Sargaço
+co_limpeza
++r Vassoura; Rodo; Pano de chão; Balde; Esfregão; Esponja; Detergente; Sabão em pó; Água sanitária|cândida; Desinfetante; Álcool; Lustra-móveis; Limpa-vidros; Sabão em barra; Amaciante; Pá de lixo; Saco de lixo; Luva de borracha
++e Multiuso; Desengordurante; Tira-limo; Limpador de piso; Cera; Lysoform; Veja; Pinho Sol; Omo; Ypê; Bombril|palha de aço; Esponja de aço; Escova; Escovão; Vassoura de piaçava; Mop; Aspirador de pó; Lava-jato; Enceradeira; Flanela; Perfex|pano multiuso; Saponáceo; Cloro; Bicarbonato; Vinagre
++m Robô aspirador; Vaporizador; Lavadora de alta pressão; Desentupidor; Soda cáustica; Ácido muriático; Removedor; Tira-manchas; Alvejante; Sabão de coco; Sabão líquido; Lava-louças; Pastilha de vaso; Pedra sanitária; Odorizador; Bom ar; Inseticida; Repelente; Raid
+mx_aeroporto
++r Avião; Piloto; Comissária de bordo|aeromoça; Mala; Bagagem; Passagem; Cartão de embarque; Passaporte; Check-in; Portão de embarque; Pista; Torre de controle; Esteira de bagagem; Raio-X; Detector de metais; Segurança; Polícia Federal; Free shop|duty free
++e Sala de embarque; Desembarque; Saguão; Painel de voos; Atraso; Cancelamento; Escala; Conexão; Ponte de embarque|finger; Ônibus de pista; Carrinho de malas; Plastificação de mala; Balança; Etiqueta de bagagem; Achados e perdidos; Lanchonete; Café caro; Farmácia; Banco; Câmbio; Táxi; Uber; Estacionamento; Hotel de aeroporto
++m Sala VIP; Lounge; Alfândega; Imigração; Controle de passaporte; Visto; Cão farejador; Hangar; Pátio de aeronaves; Biruta; Radar; Pouso; Decolagem; Turbulência; Esteira rolante; Escada rolante; Trem do aeroporto; Spotter; Avião cargueiro; Helicóptero
+co_academia
++r Esteira; Bicicleta ergométrica; Elíptico|transport; Halter; Anilha; Barra; Supino; Leg press; Banco; Colchonete; Corda; Personal|personal trainer; Espelho; Garrafa d'água; Toalha; Luva de academia; Cinto de musculação
++e Puxador; Polia|cabo; Crossover; Smith; Rack de agachamento; Cadeira extensora; Mesa flexora; Cadeira adutora; Cadeira abdutora; Voador; Peck deck; Remo ergométrico; Escada|simulador de escada; Kettlebell; Medicine ball; Bola suíça; Bosu; Elástico; Faixa elástica; Caneleira; Step; Trx; Rolo de espuma|foam roller
++m Barra W; Barra fixa; Paralelas; Hack machine; Panturrilha em pé; Glúteo máquina; Graviton; Banco Scott; Bloco de yoga; Tapete de yoga; Tatame; Saco de pancada; Luva de boxe; Bandagem; Pneu; Corda naval; Trenó; Caixote de salto|box jump; Assault bike; Bioimpedância; Balança de bioimpedância
+cm_cafedamanha
++r Pão com manteiga; Pão na chapa; Pão de queijo; Café com leite; Leite; Achocolatado; Suco de laranja; Cereal; Iogurte; Granola; Fruta; Banana; Mamão; Ovo mexido; Ovo frito; Tapioca; Cuscuz; Bolo; Biscoito; Torrada
++e Misto quente; Queijo; Presunto; Requeijão; Geleia; Mel; Manteiga de amendoim; Panqueca; Waffle; Crepioca; Omelete; Bacon; Salsicha; Feijão (café inglês); Mingau; Aveia; Vitamina de fruta; Smoothie; Chá; Chá mate; Capuccino; Expresso; Pingado
++m Croissant; Brioche; Bagel; Muffin; Donut; Avocado toast|torrada com abacate; Ovos beneditinos; Shakshuka; Café da manhã inglês; Mingau de aveia|porridge; Overnight oats; Chia pudding; Açaí na tigela; Pão de fermentação natural; Pão integral; Pão francês; Bisnaguinha; Pão de forma
+mx_feira
++r Banana; Maçã; Laranja; Tomate; Alface; Cebola; Batata; Cenoura; Ovo; Pastel; Caldo de cana; Abacaxi; Melancia; Mamão; Manga; Uva; Morango; Limão; Alho; Couve; Cheiro-verde
++e Peixe; Camarão; Frango; Carne; Queijo; Linguiça; Mel; Ovos caipiras; Flores; Plantas; Temperos; Pimenta; Feijão; Arroz; Milho; Amendoim; Castanha; Rapadura; Doce caseiro; Pão caseiro; Bolo caseiro; Pamonha; Tapioca
++m Chuchu; Quiabo; Jiló; Maxixe; Abóbora; Inhame; Cará; Mandioquinha; Beterraba; Rabanete; Nabo; Pepino; Berinjela; Pimentão; Rúcula; Agrião; Espinafre; Hortelã; Manjericão; Coentro; Salsa; Cebolinha; Acerola; Caju; Pitanga; Jabuticaba; Graviola; Atemoia; Pinha
+mx_ingrediente_bolo
++r Farinha de trigo|farinha; Ovo; Açúcar; Leite; Manteiga; Óleo; Fermento; Chocolate em pó; Cacau; Achocolatado; Margarina; Sal
++e Essência de baunilha|baunilha; Leite condensado; Creme de leite; Leite de coco; Coco ralado; Cenoura; Laranja; Limão; Banana; Maçã; Fubá; Milho; Mandioca; Polvilho; Amido de milho|maisena; Aveia; Canela; Cravo; Noz-moscada; Gengibre; Mel; Iogurte; Requeijão; Cream cheese
++m Açúcar mascavo; Açúcar demerara; Açúcar de confeiteiro; Glacê; Chantilly; Granulado; Confeito; Brigadeiro; Doce de leite; Nutella; Frutas cristalizadas; Uva-passa; Nozes; Amêndoa; Castanha; Avelã; Fermento biológico; Bicarbonato de sódio; Cremor tártaro; Gelatina; Raspas de limão; Raspas de laranja; Café; Rum; Licor
+co_geladeira
++r Leite; Água; Refrigerante; Suco; Cerveja; Manteiga; Queijo; Presunto; Ovos; Iogurte; Requeijão; Frutas; Verduras; Legumes; Carne; Frango; Peixe; Gelo; Sorvete; Comida congelada; Sobras|resto de comida
++e Margarina; Maionese; Ketchup; Mostarda; Molho de pimenta; Geleia; Doce de leite; Leite condensado aberto; Creme de leite; Chocolate; Pudim; Gelatina; Mousse; Bolo; Torta; Salada; Marmita; Feijão; Arroz; Mortadela; Salame; Peito de peru; Salsicha; Linguiça
++m Fermento biológico; Ração úmida; Insulina; Vacina; Remédio; Esmalte; Batom; Pilha; Farinha; Café em pó; Pão de forma; Tomate; Alface; Cenoura; Limão; Melancia cortada; Abacate; Manteiga de garrafa; Kefir; Kombucha
 `;
 (function(){
   const nkC = new Map(), nk = s => { s = String(s); let r = nkC.get(s); if (r === undefined) { r = s.toLowerCase().replace(/\+\+/g, "pp").replace(/#/g, "sharp").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/\(.*?\)/g, "").replace(/[^a-z0-9]/g, ""); nkC.set(s, r); } return r; };
@@ -783,16 +1039,17 @@ co_brinquedos
     const w = abre(Q), ps = partes(s), it = ps.map(p => acha(w, p)).find(Boolean);
     if (it) { const novos = s.replace(/^~/, "").split("|").filter(p => { const k = nk(p.replace(/^=/, "")); return k && !w.chave.has(k); });
       if (novos.length) { it.s += "|" + novos.join("|"); novos.forEach(p => w.chave.set(nk(p.replace(/^=/, "")), it)); info.apelido++; }
-      if (T.indexOf(t) < T.indexOf(it.t)) { it.t = t; return "baixou"; } return "ja"; }
+      if (!soNovas && T.indexOf(t) < T.indexOf(it.t)) { it.t = t; return "baixou"; } return "ja"; }
     const novo = { s, t }; w.itens.push(novo); const k0 = nk(ps[0]); if (k0 && !w.nome.has(k0)) w.nome.set(k0, novo);
     ps.forEach(p => { const k = nk(p); if (k && !w.chave.has(k)) w.chave.set(k, novo); }); return "novo"; }
   function espalha(id, s, t){
     (juntasDe[id] || []).forEach(([jid, sobe]) => { const J = porId.get(jid); if (J) { poe(J, s, T[Math.min(TETO_J, T.indexOf(t) + sobe)]); info.juntas++; } });
     const k = nk(partes(s)[0]).replace(/^(o|a|os|as|um|uma|the)(?=[a-z]{3})/, "");
     [id + "_l_" + k[0], id + "_l2_" + k.slice(0, 2)].forEach(sid => { const S = porId.get(sid); if (S) { poe(S, s, t); info.stop++; } }); }
-  let Q = null, id = "";
+  let Q = null, id = "", soNovas = false;   // 20/12: depois da linha "@so-novas", resposta que já existe fica com a raridade que tinha
   ((typeof WIKIDATA_TXT === "string" ? WIKIDATA_TXT + "\n" : "") + String(VARREDURA_TXT)).split("\n").forEach(linha => { linha = linha.trim(); if (!linha || linha.startsWith("#")) return;
     const m = /^([+>])([crelmu])\s+(.*)$/.exec(linha);
+    if (linha === "@so-novas") { soNovas = true; return; }
     if (!m) { id = linha; Q = porId.get(id) || null; if (!Q) info.semPergunta.push(id); return; }
     if (!Q) return;
     const t = m[2], itens = m[3].split(";").map(x => x.trim()).filter(Boolean);
@@ -807,6 +1064,15 @@ co_brinquedos
       const r = poe(C, n, i < 30 ? "c" : i < 80 ? "r" : i < 160 ? "e" : "m"); r === "novo" ? info.add++ : r === "baixou" ? info.mov++ : 0; }); } catch (e) {}
   // devolve as listas pro formato do banco (a ordem dentro de cada raridade é mantida; quem mudou de raridade vai pro fim da nova)
   W.forEach((w, Q) => { T.forEach(t => { if (Q[t]) Q[t] = []; }); w.itens.forEach(it => (Q[it.t] = Q[it.t] || []).push(it.s)); T.forEach(t => { if (Q[t] && !Q[t].length) delete Q[t]; }); });
+  // 20/12: mais perguntas que, fora da lista, passam a conferir na Wikipédia (palavras que o resumo da página precisa ter)
+  try { const KW20 = { ci_remedios:["medicamento","farmaco","remedio","antibiotico","analgesico","drug","medication"], ci_doencas:["doenca","infeccao","sindrome","inflamacao","disease","infection","disorder"],
+      ci_exames:["exame","diagnostico","teste","test","imagem"], ci_suplementos:["suplemento","vitamina","aminoacido","supplement"], ci_nutrientes:["vitamina","mineral","nutriente","aminoacido","vitamin","nutrient"],
+      ci_sintomas:["sintoma","symptom","sinal"], co_celular:["smartphone","smartphones","celular","celulares","telefone","telefones","telemoveis"], co_relogio:["relogio","relogios","relojoaria","watch","watches","watchmaker"],
+      co_cosmeticos:["cosmetico","cosmeticos","maquiagem","cosmetics","beleza","makeup"], co_perfume:["perfume","perfumes","fragrancia","fragrancias","fragrance"], co_luxo:["luxo","luxury","grife","moda","fashion"],
+      co_eletronicos:["eletronicos","eletrodomesticos","electronics","appliances","eletronica"], co_marcasroupa:["roupa","roupas","vestuario","moda","clothing","fashion","apparel"],
+      co_marcastenis:["calcados","esportivos","sportswear","tenis","footwear","esportivo"], co_lojasroupa:["varejo","loja","lojas","retail","moda","roupas"], co_fastfood:["restaurante","restaurantes","fast","lanchonete","lanchonetes","restaurant"],
+      cm_redebr:["restaurante","restaurantes","rede","lanchonete","lanchonetes","cafeteria"], co_chocolate:["chocolate","chocolates","confeitaria","bombom"], cm_bombom:["chocolate","chocolates","bombom","wafer"] };
+    Object.keys(KW20).forEach(id => { const Q = porId.get(id); if (Q && !Q.kw && !Q.fechada) Q.kw = [KW20[id]]; }); } catch (e) {}
   try { const B = porId.get("co_brinquedos"); if (B && !B.kw) B.kw = [["brinquedo","brinquedos","toy","toys"]]; } catch (e) {}   // 18/12: brinquedo fora da lista: confere na Wikipédia
   window.VARREDURA_INFO = info;
   console.info("[varredura] respostas novas", info.add, "· raridade mudada", info.mov, "· já existiam", info.ja, "· não achadas", info.semMover.length, info.semPergunta.length ? "· perguntas não achadas " + info.semPergunta.join(", ") : "");
