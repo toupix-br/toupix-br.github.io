@@ -88,3 +88,11 @@ Com muita gente, o lobby mostra cartões menores (5 por linha) e a roda da Naja 
 No celular, a Naja Party com mais de 12 pessoas fica apertada; Masmorra, Velocidade e Corrida ao Núcleo cabem bem.
 
 **Cenário da pista (16/12):** a pista desenha as camadas de verdade do jogo (terra, pedra, fósseis, cavernas, rio, gelo, cristais, magma, rocha-mãe, núcleo, outro lado) em pixel art, com o nome e a profundidade de cada camada, céu de noite com grama, túneis escuros com a luz do capacete, farelinho de terra enquanto cava e uma coroa em quem está mais fundo. O fundo fica guardado (`cenario()`) e só é redesenhado quando a escala muda.
+
+## Camadas com cara própria (20/12)
+`js/camadas-vivas.js` (carrega depois do `terra-a.js`) desenha por cima de cada pedaço do subsolo o que a camada promete:
+fósseis de verdade (dinossauro, amonite, trilobita, peixe, samambaia), cogumelos que brilham, morcegos e teias nas cavernas,
+correntezas de água com peixe cego no rio subterrâneo, cristais de gelo e mamute congelado no gelo, tufos de cristais coloridos,
+bolsões de lava e obsidiana no magma, quartzo, granito, granadas e diamantes na rocha-mãe, ferro derretido no núcleo e nuvens no outro lado.
+Desenha uma vez só, dentro do pedaço que já fica guardado (não pesa por quadro). O `js/laco.js` deixa o rio, o gelo e os cristais um pouco menos escuros.
+Pra desligar: `CAMADAS_VIVAS = false` no começo do arquivo.

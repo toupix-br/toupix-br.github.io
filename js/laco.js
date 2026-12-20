@@ -102,7 +102,7 @@ function draw(){
 
   // escuridão: quanto mais fundo, mais escuro; a lanterna da toupeira ilumina em volta
   const gdM = Math.max(0, moleD), Lm = layerAt(gdM), C = moleCenter();
-  let a = clamp((gdM - 250) / 2200, 0, .86); if (LAYERS[Lm].name === "MAGMA") a *= .62; if (LAYERS[Lm].name === "CORE") a *= .3; if (LAYERS[Lm].name === "OTHER SIDE") a *= .15;
+  let a = clamp((gdM - 250) / 2200, 0, .86); if (LAYERS[Lm].name === "MAGMA") a *= .62; if (LAYERS[Lm].name === "CORE") a *= .3; if (LAYERS[Lm].name === "OTHER SIDE") a *= .15; if (typeof CAMADAS_VIVAS !== "undefined" && CAMADAS_VIVAS && ["UNDERGROUND RIVER", "ICE LAYER", "CRYSTAL GARDEN"].includes(LAYERS[Lm].name)) a *= .72;   // 20/12: camadas que brilham (água, gelo, cristais) ficam um pouco menos escuras
   if (a > 0) { const rg = ctx.createRadialGradient(C.x, C.y - camY, SPX*8, C.x, C.y - camY, Math.min(W, H)*.55);
     rg.addColorStop(0, "rgba(6,4,3,0)"); rg.addColorStop(1, `rgba(6,4,3,${a})`); ctx.fillStyle = rg; ctx.fillRect(0, 0, W, H); }
   if (LAYERS[Lm].name === "MAGMA") { ctx.fillStyle = "rgba(255,90,40,.07)"; ctx.fillRect(0, 0, W, H); }
