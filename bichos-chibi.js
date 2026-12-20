@@ -204,16 +204,14 @@ window.TOUPIX_CHIBI = function (K) {
     PAL8.unic = [["#f7f4fb", "#ffffff", "#d6cce6"], ["#fbe3ec", "#fff2f7", "#e0b8c8"], ["#c9b2ff", "#e0d2ff", "#9a80d9"], ["#ffc2e2", "#fff0f8", "#e58ab8"]];   // o chifre é pérola rosada (dourado sumia no capacete)
     PAL8.drag = [["#d9452a", "#ff7a52", "#9c2a18"], ["#ffd98a", "#fff0c0", "#d9a850"], ["#ff9a3d", "#ffc070", "#c96a1c"], ["#7a1f12", "#a8321e", "#4a120a"], ["#f2e6cc", "#fffaf0", "#c9b894"]];
     /* 20/12 (pedido do quito: "melhorar o dragão e o unicórnio"): os dois redesenhados.
-       Unicórnio: crina de arco-íris caindo de verdade (em faixas, atrás da cabeça), franja por cima do capacete, focinho de cavalo,
-       cascos lilás, chifre em espiral e brilhinhos. Dragão: asas de morcego com dedos, chifres curvos, babados nas bochechas,
-       olho de réptil (pupila em fenda), escamas no corpo e rabo com espinhos. De costas (cavando) também ganham crina, asas e chifres. */
+       Unicórnio: cabelo cheio em cachos coloridos por cima do capacete, focinho de cavalo,
+       cascos lilás, chifre em espiral e brilhinhos. Dragão: asas de morcego com dedos, chifres curvos,
+       escamas no corpo e rabo com espinhos. De costas (cavando) também ganham crina, asas e chifres. */
     const linha = (a, b, r0, r1, pal) => fCurva(s0, [a, [a[0] + (b[0] - a[0]) / 3, a[1] + (b[1] - a[1]) / 3], [a[0] + (b[0] - a[0]) * 2 / 3, a[1] + (b[1] - a[1]) * 2 / 3], b], r0, r1, pal);
     let s0 = null;                                                                                                   // o desenho em que a "linha" pinta
     const faixas = (s, P, r0, r1, dx, dy, cores = RB) => cores.map((c, i) => [c, i]).reverse().forEach(([c, i]) => fCurva(s, P.map(([x, y]) => [x + dx * i, y + dy * i]), r0, r1, c));   // de fora pra dentro: cada cor fica com a sua faixa   // arco-íris em faixas que seguem a curva
     const brilho = (s, x, y, grande) => { sSet(s, x, y, "#ffffff"); [[1, 0], [-1, 0], [0, 1], [0, -1]].forEach(([a, b]) => sSet(s, x + a, y + b, "#fff2a8")); if (grande) [[2, 0], [-2, 0], [0, 2], [0, -2]].forEach(([a, b]) => sSet(s, x + a, y + b, "#ffe066")); };
     const CASCO = ["#b9a2e6", "#d6c8f5", "#8a72c4"], ROSADO = ["#ffc2d6", "#ffc2d6", "#ffc2d6"];
-    const OLHO_DRAGAO = (s, x, y, pose) => { if (pose === "blink") return pinta(s, x, y, ARCO, OLHO);
-      pinta(s, x, y, FORMA, "#ffc21a"); pinta(s, x, y, [[0, 2], [1, 2], [2, 2]], "#e08a0a"); pinta(s, x, y, [[1, -1], [1, 0], [1, 1], [1, 2]], OLHO); sSet(s, x, y - 1, BRILHO); };   // olho amarelo com pupila em fenda
     function asas(s, l, ab, cor1, cor2, osso, unha, base = [C + l * 7, 33]) {                                         // asa de morcego: braço, 3 dedos e a pele entre eles
       s0 = s; const S = base, W = [C + l * 21, 17 - ab], F1 = [C + l * 25, 29 - ab * .6], F2 = [C + l * 21, 37 - ab * .3], F3 = [C + l * 14, 40];
       fTri(s, S, W, F1, cor1); fTri(s, S, F1, F2, cor2); fTri(s, S, F2, F3, cor1);
@@ -224,8 +222,7 @@ window.TOUPIX_CHIBI = function (K) {
     const MAGICOS = {
       unicornio(s, pose) { const [F, M, H, O] = PAL8.unic, and = pose === "dig";
         return chibi(s, pose, { F, B: M, N: F, pe: CASCO,
-          atras() { faixas(s, [[C - 4, 10], [C - 14, 12], [C - 19, 24], [C - 14, 37]], 1.4, 1.1, -1.2, .15);              // crina caindo por trás da cabeça, até o ombro
-            faixas(s, [[C + 7, 43], [C + 15, 49], [C + 23, 44], [C + 20, 31]], 1.5, 1, -.25, -1.1); },                  // rabão de arco-íris
+          atras() { faixas(s, [[C + 7, 43], [C + 15, 49], [C + 23, 44], [C + 20, 31]], 1.5, 1, -.25, -1.1); },                  // rabão de arco-íris
           maos(and2, ax, yE, yD) { fE(s, C - ax, yE + 3.3, 2.6, 1.3, CASCO); fE(s, C + ax, yD + 3.3, 2.6, 1.3, CASCO); },   // cascos nas mãos
           cara() { fE(s, C, 29.6, 7.8, 5.2, M);                                                                            // focinho de cavalo
             fP(s, [[C - 4, 29], [C - 3, 29], [C - 4, 30], [C + 2, 29], [C + 3, 29], [C + 3, 30]], "#b87a96");   // narinas
@@ -233,14 +230,15 @@ window.TOUPIX_CHIBI = function (K) {
           boca(p) { fP(s, [[C - 2, 32], [C - 1, 33], [C, 33], [C + 1, 32]], BOCA); },
           sobre() {
             [-1, 1].forEach(l => { fTri(s, [C + l * 7, 13], [C + l * 14, 15], [C + l * 13, 4], F); fTri(s, [C + l * 9, 12], [C + l * 12, 13], [C + l * 12, 7], H); });   // orelhas de cavalo
-            faixas(s, [[C + 2, 11], [C - 2, 13], [C - 7, 15], [C - 12, 15]], 1.4, .8, -.2, 1.1, [RB[0], RB[2], RB[5]]);   // franja saindo do capacete
+            [[C - 14, 18, 0], [C + 13, 18, 5], [C - 13, 14, 1], [C + 12, 14, 4], [C - 9, 12, 2], [C + 8, 12, 3], [C - 5, 13, 4], [C + 4, 13, 1], [C - 1, 12, 5], [C - 9, 16, 5], [C - 5, 16.5, 0]]
+              .forEach(([x, y, i]) => fE(s, x, y, 3.5, 3.1, [RB[i][1], RB[i][1], RB[i][0]]));                                // 20/12: cabelo cheio, em cachos, por cima do capacete
             fTri(s, [C - 4, 14], [C + 4, 14], [C, -3], ["#1a1412", "#1a1412", "#1a1412"]); fTri(s, [C - 3, 13], [C + 3, 13], [C, -1], O);   // contorno pra não sumir no capacete                                                                // chifre
             for (let y = 1; y <= 12; y += 3) fP(s, [[C - 2, y + 2], [C - 1, y + 1], [C, y + 1], [C + 1, y]].filter(([x, yy]) => sGet(s, x, yy)), "#d06aa0");   // espiral
             fP(s, [[C - 1, 3], [C - 1, 6], [C - 2, 9]], "#ffffff"); },
           depois() { brilho(s, and ? 46 : 45, and ? 9 : 7, !and); brilho(s, 4, and ? 44 : 42, and); brilho(s, 48, 21, 0); } }); },   // brilhinhos (piscam ao andar)
 
       dragao(s, pose) { const [F, B, O, D, H] = PAL8.drag, MB = ["#ff9a3d", "#ffc070", "#c96a1c"], MB2 = ["#f08030", "#ffad66", "#b85a18"], OSSO = [D[0], D[0], D[2]];
-        return chibi(s, pose, { F, B, N: F, pe: D, olho: OLHO_DRAGAO, bochecha: false,
+        return chibi(s, pose, { F, B, N: F, pe: D, bochecha: false,
           atras(and) { [-1, 1].forEach(l => asas(s, l, and ? 3 : 0, MB, MB2, OSSO, H));
             fCurva(s, [[C + 6, 44], [C + 14, 48], [C + 21, 46], [C + 23, 37]], 4.2, 1.4, F);                              // rabo grosso
             fTri(s, [C + 19, 37], [C + 27, 36], [C + 23, 29], MB); fTri(s, [C + 21, 36], [C + 25, 35], [C + 23, 32], O); },   // ponta de flecha
