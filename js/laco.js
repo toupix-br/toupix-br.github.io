@@ -146,7 +146,11 @@ function draw(){
     ctx.strokeStyle = chip.col ? (chip.col === "rainbow" ? `hsl(${clock*120 % 360} 90% 65%)` : chip.col) : "#f2a93b"; ctx.lineWidth = 2; ctx.strokeRect(cx + 1, cy - 15, tw2 - 2, 30);
     ctx.fillStyle = ctx.strokeStyle; ctx.textAlign = "left"; ctx.textBaseline = "middle"; ctx.fillText(chip.text, cx + 11, cy + 1); }
   // partículas
-  parts.forEach(p => { ctx.globalAlpha = Math.min(1, p.life*2); ctx.fillStyle = p.col; ctx.fillRect(snap(p.x), snap(p.y), PX, PX); }); ctx.globalAlpha = 1;
+  parts.forEach(p => { ctx.globalAlpha = p.l0 ? Math.min(1, p.life / p.l0 * 2.5) : Math.min(1, p.life*2);
+    // 20/12: partícula pode ter tamanho (sz, em pixels) e mudar de cor com a idade (cols: da cor de quando nasce até a de quando some; l0 = vida inicial)
+    const z = p.sz ? Math.max(1, Math.round(p.sz * (p.enc ? Math.max(.35, p.life / p.l0) : 1))) * PX : PX;
+    ctx.fillStyle = p.cols ? p.cols[Math.min(p.cols.length - 1, ((1 - p.life / p.l0) * p.cols.length) | 0)] : p.col;
+    ctx.fillRect(snap(p.x - z / 2 + PX / 2), snap(p.y - z / 2 + PX / 2), z, z); }); ctx.globalAlpha = 1;
   // régua de profundidade + "YOU"
   if (started) { ctx.strokeStyle = "rgba(200,180,155,.45)"; ctx.fillStyle = "rgba(200,180,155,.6)"; ctx.lineWidth = 1; ctx.textAlign = "right"; ctx.textBaseline = "middle"; ctx.font = "10px Silkscreen, monospace";
     ctx.beginPath(); ctx.moveTo(rulerX + .5, Math.max(wyOf(0), camY)); ctx.lineTo(rulerX + .5, camY + H); ctx.stroke();

@@ -258,10 +258,10 @@ window.TOUPIX_CHIBI = function (K) {
                     cab8(s, o) { const PAS = [["#e48aa3", "#f2a7bb", "#b8607c"], ["#f2e27a", "#faf0a8", "#c9b44a"], ["#a9cdef", "#c8e2f8", "#7aa6d4"], ["#b48ccc", "#cbaadc", "#8a64a8"], ["#6fc0cc", "#97d6de", "#4a98a6"]];
                       // 20/12 (pedido do quito, com a imagem que ele mandou): crina de mechas onduladas em tons pastel, caindo pela nuca e pelas costas, com as pontas viradas
                       const mecha = (P, r0, r1, cor) => { fCurva(s, P, r0 + .7, r1 + .6, [cor[2], cor[2], cor[2]]); fCurva(s, P, r0, r1, cor); };   // cada mecha com a borda mais escura, pra se separar das outras
-                      [[-8, -12, 3, 1], [8, 12, 0, 3], [-4, -7, 1, 4], [4, 7, 4, 0], [-1, -2, 0, 2], [2, 3, 2, 4]].forEach(([a, b, c, k], n) => {
-                        const w = (n % 2 ? 2.6 : -2.6), sw = o.par * (1 + (n % 3) * .5), y0 = o.cabY - 7, y3 = o.cabY + 16 + k, cor = PAS[c], l = Math.sign(b) || 1;
-                        mecha([[o.C + a * .5, y0], [o.C + a + w, o.cabY + 3], [o.C + b - w + sw, o.cabY + 11], [o.C + b + sw, y3]], 2.2, 1.4, cor);
-                        mecha([[o.C + b + sw, y3], [o.C + b + sw + l * 1.5, y3 + 2.5], [o.C + b + sw + l * 3.5, y3 + 2], [o.C + b + sw + l * 3.5, y3 - .5]], 1.2, .6, cor); }); } };   // pontinha enrolada
+                      [[-7, -10, 3, 1], [7, 10, 0, 2], [-3, -5, 1, 2], [3, 5, 4, 0], [0, 0, 2, 1]].forEach(([a, b, c, k], n) => {
+                        const w = (n % 2 ? 2.2 : -2.2), sw = o.par * (1 + (n % 3) * .5), y0 = o.cabY - 7, y3 = o.cabY + 13 + k, cor = PAS[c], l = Math.sign(b) || 1;
+                        mecha([[o.C + a * .5, y0], [o.C + a + w, o.cabY + 3], [o.C + b - w + sw, o.cabY + 11], [o.C + b + sw, y3]], 1.8, 1.1, cor);
+                        mecha([[o.C + b + sw, y3], [o.C + b + sw + l * 1.2, y3 + 2], [o.C + b + sw + l * 2.8, y3 + 1.6], [o.C + b + sw + l * 2.8, y3 - .3]], 1, .5, cor); }); } };   // pontinha enrolada
                   K.MERG.dragao = { p:"drag", f:0, m:3, bw:11, hr:8, cauda:"dino", ore:"", est:"bite", garra:1, pad:"espinhos",
                     atras8(s, o) { const [F, B, O, D, H] = PAL8.drag; [-1, 1].forEach(l => asas(s, l, o.par > 0 ? 0 : 3, ["#ff9a3d", "#ffc070", "#c96a1c"], ["#f08030", "#ffad66", "#b85a18"], [D[0], D[0], D[2]], H, [o.C + l * 5, 28])); },
                     cab8(s, o) { const H = PAL8.drag[4]; [-1, 1].forEach(l => { s0 = s; fCurva(s, [[o.C + l * 5, o.cabY - 4], [o.C + l * 9, o.cabY - 6], [o.C + l * 12, o.cabY - 9], [o.C + l * 12, o.cabY - 15]], 2.2, .7, H); }); } }; }
