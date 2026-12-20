@@ -5,5 +5,5 @@ Autor: Raimundo Moura e equipe — https://pt-br.libreoffice.org/projetos/projet
 Copyright (C) 2006 - 2013 by Raimundo Santos Moura <raimundo.smoura@gmail.com>
 Licença: GNU Lesser General Public License versão 3 (LGPLv3) OU Mozilla Public License 2.0 (MPL-2.0), à escolha.
 
-flexoes/*.txt (20/12/2026): as formas flexionadas (plural, feminino, diminutivo, superlativo, verbos conjugados) do mesmo
+flexoes/*.txt (20/12/2026): as formas flexionadas (plural, feminino, superlativo, verbos conjugados) do mesmo
 dicionário VERO, geradas com o "unmunch" do Hunspell sem as regras de prefixo. Mesma licença (LGPLv3 ou MPL-2.0).

@@ -232,8 +232,8 @@ let DIC_P = null;
 const dicPt = () => DIC_P || (DIC_P = fetch("dicionario-pt.txt").then(r => r.ok ? r.text() : Promise.reject(new Error("dic " + r.status)))
   .then(t => { const m = new Map(); t.split("\n").forEach(w => { if (w && !m.has(semAc(w))) m.set(semAc(w), w); }); return m; })
   .catch(e => { DIC_P = null; console.warn("[dicionário]", e && e.message || e); return null; }));
-/* 20/12: FLEXÕES (pedido do quito: "1 milhão de respostas"). Plurais, femininos, diminutivos e verbos conjugados do mesmo dicionário
-   (1,9 milhão de palavras), em 290 arquivos pequenos na pasta flexoes/ (um por começo de palavra: "ca.txt", "es.txt"...).
+/* 20/12: FLEXÕES (pedido do quito: "1 milhão de respostas"). Plurais, femininos e verbos conjugados do mesmo dicionário
+   (1,7 milhão de palavras; sem diminutivos desde 20/12, pedido do quito: "não pode diminutivo"), em 290 arquivos pequenos na pasta flexoes/ (um por começo de palavra: "ca.txt", "es.txt"...).
    O jogo só baixa o arquivo do começo da palavra que a pessoa digitou. */
 const FLEX = new Map();
 async function flexao(t){
