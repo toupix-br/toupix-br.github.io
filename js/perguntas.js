@@ -92,7 +92,6 @@ function getQ(id){
   const d = DBY[id]; if (!d) return null; let Q;
   if (d.pad) {
     const p = d.pad, ok = testePadrao(p), m = palavras(p.lang).filter(ok), n = m.length;
-    if (p.lang === "pt") dicPt();   // 18/12: já vai baixando o dicionário completo (só o 1º pedido baixa)
     Q = { id, tags:d.tags, q:d.q, en:d.en, fechada:true, exata:true, pad:p, ok,
       lista:m.map((w, i) => ({ nome:w, en:null, chaves:[normKey(w)], tier:tierPal8(p.lang, w, i, n), dificil:false, i })) };
   } else if (d.mun) {
@@ -206,48 +205,57 @@ function tituloBate(titulo, t){ const a = normKey(titulo), b = normKey(String(t)
 async function viaWiki(Q, t){
   if (!Q.kw || typeof fetch !== "function") return null;
   const kt = normKey(t); if (Q.kw.some(g => g.some(w => w === kt || w + "s" === kt || w === kt + "s"))) return { ok:false };   // a própria categoria ("cão" pra raça de cachorro) não vale
-  let falou = false;
-  for (const l of CFG.lang === "pt" ? ["pt", "en"] : ["en", "pt"]) {
+  // 20/12 (teste no celular): as duas Wikipédias são consultadas AO MESMO TEMPO (antes era uma depois da outra: resposta errada
+  // esperava as duas em fila, até uns 4 s no 4G). A da língua do jogo continua valendo primeiro; se ela já aceitou, a outra é cancelada.
+  const para = new AbortController();
+  const busca = async l => {
     try {
       const pede = async vis => { const u = `https://${l}.wikipedia.org/w/api.php?action=query&format=json&origin=*&redirects=1&generator=search&gsrlimit=4&gsrsearch=${encodeURIComponent(t)}&prop=extracts|langlinks${vis ? "|pageviews&pvipdays=30" : ""}&lllang=en&lllimit=max&exintro=1&explaintext=1&exchars=700`;
-        const ac = new AbortController(), tm = setTimeout(() => ac.abort(), 7000); try { return await (await fetch(u, { signal:ac.signal })).json(); } finally { clearTimeout(tm); } };
+        const ac = new AbortController(), tm = setTimeout(() => ac.abort(), 7000), solta = () => ac.abort(); para.signal.addEventListener("abort", solta);
+        try { return await (await fetch(u, { signal:ac.signal })).json(); } finally { clearTimeout(tm); para.signal.removeEventListener("abort", solta); } };
       let j = await pede(true); if (j && j.error) j = await pede(false);   // 30/11b: visitas da página (pra raridade)
-      falou = true;
       const pags = Object.values((j && j.query && j.query.pages) || {}).sort((a, b) => (a.index || 0) - (b.index || 0));
       for (const p of pags) {
         const titulo = String(p.title || "").replace(/\s*\(.*\)$/, "");
         if (!tituloBate(titulo, t)) continue;
         const pal = palavrasDe(p.extract || "");
-        if (Q.kw.every(g => g.some(w => w === "*" || pal.has(w) || pal.has(w + "s") || pal.has(w + "es")))) return { ok:true, nome:titulo, en:l === "en" ? titulo : ((p.langlinks || [])[0] || {})["*"] || ((p.langlinks || [])[0] || {}).title || null, tier:tierVisitas(l, p, Q.tierOnline ?? ON_TETO), via:"wiki" };   // 30/11: nome em inglês da página, pra achar "Nova Iorque" = New York City
+        if (Q.kw.every(g => g.some(w => w === "*" || pal.has(w) || pal.has(w + "s") || pal.has(w + "es")))) return { falou:true, r:{ ok:true, nome:titulo, en:l === "en" ? titulo : ((p.langlinks || [])[0] || {})["*"] || ((p.langlinks || [])[0] || {}).title || null, tier:tierVisitas(l, p, Q.tierOnline ?? ON_TETO), via:"wiki" } };   // 30/11: nome em inglês da página, pra achar "Nova Iorque" = New York City
       }
-    } catch (e) {}
-  }
-  return falou ? { ok:false } : null;
+      return { falou:true, r:null };
+    } catch (e) { return { falou:false, r:null }; }
+  };
+  const [p1, p2] = (CFG.lang === "pt" ? ["pt", "en"] : ["en", "pt"]).map(busca);
+  const r1 = await p1; if (r1.r) { para.abort(); return r1.r; }
+  const r2 = await p2; if (r2.r) return r2.r;
+  return r1.falou || r2.falou ? { ok:false } : null;
 }
 /* 18/12 (ideia do quito: "processo reverso"): nas perguntas de PALAVRA ("termina em -lo", "começa com PRA"...) a lista vinha das
    45 mil palavras mais usadas e o resto era recusado. Agora, quando a palavra não está na lista, o jogo confere a regra da pergunta
    e depois procura a palavra num dicionário completo de português (dicionario-pt.txt: 219 mil palavras do VERO/LibreOffice,
    ver dicionario-pt-LICENCA.txt). Achou = vale como LENDÁRIA. O arquivo só é baixado quando aparece uma pergunta de palavra. */
-let DIC_P = null;
-const dicPt = () => DIC_P || (DIC_P = fetch("dicionario-pt.txt").then(r => r.ok ? r.text() : Promise.reject(new Error("dic " + r.status)))
-  .then(t => { const m = new Map(); t.split("\n").forEach(w => { if (w && !m.has(semAc(w))) m.set(semAc(w), w); }); return m; })
-  .catch(e => { DIC_P = null; console.warn("[dicionário]", e && e.message || e); return null; }));
+/* 20/12 (teste no celular): o dicionário (2,4 MB) era baixado inteiro no começo da cavada e virava uma tabela de 219 mil palavras,
+   o que travava o celular por ~1 s. Agora ele fica repartido como as flexões: dicionario/ca.txt, dicionario/es.txt... (um arquivo
+   por começo de palavra, 20 KB no máximo pela rede). Na hora de conferir, o jogo baixa só o pedaço do dicionário e o das flexões
+   daquela palavra, os dois juntos, e procura direto no texto (sem montar tabela). O dicionario-pt.txt continua aqui como a lista completa. */
+const PEDACOS = new Map();
+function pedaco(pasta, k){
+  const u = pasta + "/" + k + ".txt"; let p = PEDACOS.get(u);
+  if (!p) { p = fetch(u).then(r => r.ok ? r.text() : r.status === 404 ? "" : Promise.reject(new Error(pasta + " " + r.status))).then(x => x.split("\n"))
+    .catch(e => { PEDACOS.delete(u); console.warn("[dicionário]", e && e.message || e); return null; }); PEDACOS.set(u, p); }
+  return p;
+}
+// os arquivos estão em NFC e minúsculas: a palavra tem o mesmo tamanho sem acento. Se a pessoa escreveu exatamente uma forma que existe,
+// fica essa ("canções", e não "cancões", que vem antes no arquivo); senão, a primeira com as mesmas letras.
+const achaNoPedaco = (ls, k, t) => { let r = null; t = t.normalize("NFC"); for (const w of ls) if (w.length === k.length && semAc(w) === k) { if (w === t) return w; if (!r) r = w; } return r; };
 /* 20/12: FLEXÕES (pedido do quito: "1 milhão de respostas"). Plurais, femininos e verbos conjugados do mesmo dicionário
    (1,7 milhão de palavras; sem diminutivos desde 20/12, pedido do quito: "não pode diminutivo"), em 290 arquivos pequenos na pasta flexoes/ (um por começo de palavra: "ca.txt", "es.txt"...).
    O jogo só baixa o arquivo do começo da palavra que a pessoa digitou. */
-const FLEX = new Map();
-async function flexao(t){
-  const k = semAc(t).slice(0, 2); if (!/^[a-z]{2}$/.test(k)) return null;
-  let p = FLEX.get(k);
-  if (!p) { p = fetch("flexoes/" + k + ".txt").then(r => r.ok ? r.text() : "").then(x => { const m = new Map(); x.split("\n").forEach(w => { if (w && !m.has(semAc(w))) m.set(semAc(w), w); }); return m; })
-    .catch(() => { FLEX.delete(k); return null; }); FLEX.set(k, p); }
-  const m = await p; return m ? (m.get(semAc(t)) || null) : null;
-}
 async function viaDicionario(Q, v){
   const t = String(v).trim().toLowerCase(); if (!/^[a-záàâãéêíóôõúüç]{3,}$/.test(t)) return { ok:false, motivo:"nao" };
   const ja0 = Q.lista.find(x => x.chaves.includes(normKey(t))); if (ja0) return { ok:true, a:ja0 };
-  const d = await dicPt(); if (!d) return { ok:false, motivo:"off" };
-  let w = d.get(semAc(t)); if (!w) w = await flexao(t);   // 20/12: não é forma de dicionário? procura nos plurais, femininos e verbos conjugados
+  const sa = semAc(t), [d, fl] = await Promise.all([pedaco("dicionario", sa.slice(0, 2)), pedaco("flexoes", sa.slice(0, 2))]);
+  if (!d) return { ok:false, motivo:"off" };
+  const w = achaNoPedaco(d, sa, t) || (fl && achaNoPedaco(fl, sa, t));   // 20/12: não é forma de dicionário? procura nos plurais, femininos e verbos conjugados
   if (!w || !Q.ok(w)) return { ok:false, motivo:"nao" };
   const k = normKey(w), ja = Q.lista.find(x => x.chaves.includes(k)); if (ja) return { ok:true, a:ja };
   const a = { nome:w, en:null, chaves:[k], tier:4, dificil:false, i:-1, via:"dic" };

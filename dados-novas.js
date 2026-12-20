@@ -29,7 +29,7 @@ const FAMILIAR = {"faixas":[6000,13000,21000,30000,38000],"masm":["mf_","mm_sava
 
 (function(){
   // 14/12: nk guarda o resultado (mesma entrada = mesma saída), pra abrir mais rápido no celular.
-  const nkC = new Map(), nk = s => { s = String(s); let r = nkC.get(s); if (r === undefined) { r = s.toLowerCase().replace(/\+\+/g, "pp").replace(/#/g, "sharp").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/\(.*?\)/g, "").replace(/[^a-z0-9]/g, ""); nkC.set(s, r); } return r; };
+  const nkC = new Map(), nk = s => { s = String(s); let r = nkC.get(s); if (r === undefined) { r = s.toLowerCase().replace(/\+\+/g, "pp").replace(/#/g, "sharp"); if (/[^\x00-\x7f]/.test(r)) r = r.normalize("NFD").replace(/[̀-ͯ]/g, ""); if (r.indexOf("(") >= 0) r = r.replace(/\(.*?\)/g, ""); r = r.replace(/[^a-z0-9]/g, ""); nkC.set(s, r); } return r; };
   const T = ["c","r","e","m","l","u"], partes = s => String(s).split("|").map(p => p.replace(/^[~=]/, ""));
   const bancos = [typeof BANCO === "undefined" ? [] : BANCO, typeof BANCO2 === "undefined" ? [] : BANCO2, typeof BANCO3 === "undefined" ? [] : BANCO3, typeof BANCO_MASMORRA === "undefined" ? [] : BANCO_MASMORRA];
   const porId = new Map(); bancos.forEach(b => b.forEach(q => porId.set(q.id, q)));
@@ -125,7 +125,7 @@ const FAMILIAR = {"faixas":[6000,13000,21000,30000,38000],"masm":["mf_","mm_sava
       window.PAD2_F = F; } } catch (e) { console.error("[novas] padrões", e); }
   try { if (typeof BANCO3 !== "undefined" && typeof STOP !== "undefined") {
       const ART = /^(o|a|os|as|um|uma|the|an)\s+/, stC = new Map();   // 14/12: a chave de cada resposta é guardada (a mesma resposta aparece em várias listas)
-      const chaveStop = s => { s = String(s); let k = stC.get(s); if (k === undefined) { k = s.replace(/^~/, "").split("|")[0].toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/\(.*?\)/g, "").trim().replace(ART, "").replace(/[^a-z0-9]/g, ""); stC.set(s, k); } return k; };
+      const chaveStop = s => { s = String(s); let k = stC.get(s); if (k === undefined) { k = s.replace(/^~/, "").split("|")[0].toLowerCase(); if (/[^\x00-\x7f]/.test(k)) k = k.normalize("NFD").replace(/[̀-ͯ]/g, ""); if (k.indexOf("(") >= 0) k = k.replace(/\(.*?\)/g, ""); k = k.trim().replace(ART, "").replace(/[^a-z0-9]/g, ""); stC.set(s, k); } return k; };
       const amplas = new Set(STOP.amplas), min = Math.max(4, STOP.min | 0), min2 = Math.max(6, STOP.min2 | 0);
       const fontes = [].concat(typeof BANCO === "undefined" ? [] : BANCO, typeof BANCO2 === "undefined" ? [] : BANCO2, BANCO3).filter(Q => Q && Q.id && Q.q && /^Cite /.test(Q.q) && !/_l2?_[a-z]+$/.test(Q.id) && !/começa|termina|letra/i.test(Q.q));
       fontes.forEach(Q => { const base = Q.q.replace(/\s*\(.*?\)/g, "").replace(/\s+/g, " ").trim().replace(/^Cite /, "cite "), g1 = {}, g2 = {};

@@ -89,6 +89,11 @@ No celular, a Naja Party com mais de 12 pessoas fica apertada; Masmorra, Velocid
 
 **Cenário da pista (16/12):** a pista desenha as camadas de verdade do jogo (terra, pedra, fósseis, cavernas, rio, gelo, cristais, magma, rocha-mãe, núcleo, outro lado) em pixel art, com o nome e a profundidade de cada camada, céu de noite com grama, túneis escuros com a luz do capacete, farelinho de terra enquanto cava e uma coroa em quem está mais fundo. O fundo fica guardado (`cenario()`) e só é redesenhado quando a escala muda.
 
+## Dicionário repartido (20/12, teste no celular)
+- `dicionario/`: o mesmo `dicionario-pt.txt`, repartido em 290 arquivos pelo começo da palavra sem acento (`ca.txt`, `es.txt`...), igual à pasta `flexoes/`.
+  O jogo só baixa o pedaço da palavra digitada (e o das flexões, junto). O `dicionario-pt.txt` fica como a lista completa:
+  se mudar ele, reparta de novo (cada palavra vai pro arquivo das 2 primeiras letras dela sem acento).
+
 ## Camadas com cara própria (20/12)
 `js/camadas-vivas.js` (carrega depois do `terra-a.js`) desenha por cima de cada pedaço do subsolo o que a camada promete:
 fósseis de verdade (dinossauro, amonite, trilobita, peixe, samambaia), cogumelos que brilham, morcegos e teias nas cavernas,
