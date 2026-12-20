@@ -586,6 +586,7 @@ var V6 = (() => {
     if (R.est === "frog") { const d = par > 0 ? 0 : 3; [-1, 1].forEach(l => { fE(s, C + l * (bw + 1), 41 + d, 4.6, 3.6 + d * .4, F); fR(s, C + l * (bw + 2) - 3, 45 + d, C + l * (bw + 2) + 3, 47 + d, 1, [F[2], F[0], F[2]]); }); }
     else if (R.est !== "drill") { fR(s, C - 9, 43 + (vai > 0 ? 2 : 0), C - 4, 47 + (vai > 0 ? 2 : 0), 1, R.p === "ping" ? P[2] : R.p === "pand" ? P[1] : M); fR(s, C + 4, 43 + (vai < 0 ? 2 : 0), C + 9, 47 + (vai < 0 ? 2 : 0), 1, R.p === "ping" ? P[2] : R.p === "pand" ? P[1] : M); }
     else [-1, 1].forEach(l => fR(s, C + l * 9 - 2, 43, C + l * 9 + 2, 46, 1, M));
+    if (R.atras8) R.atras8(s, { C, cy, bw, par, f, P, F, M });   // 20/12: o que o bicho tem atrás do corpo (asas do dragão, rabo de arco-íris)
     // ----- tronco (marcado como tronco: a roupa pinta aqui)
     fE(s, C, cy, bw, 12.5, F, 1);
     if (R.pad === "cintas") for (let y = 23; y <= 43; y += 4) for (let x = C - 14; x <= C + 14; x++) { const dx = (x + .5 - C) / bw, dy = (y + .5 - cy) / 12.5; if (dx * dx + dy * dy < .92) sSet(s, x, y, P[2][0]); }
@@ -622,6 +623,7 @@ var V6 = (() => {
     if (R.ore === "olhos") [-1, 1].forEach(l => { fE(s, C + l * 5.5, cabY - hr * .75, 3.6, 3.4, F); fE(s, C + l * 5.5, cabY - hr * .8, 2, 1.6, P[2]); });
     if (R.pad === "faixa") for (let y = Math.round(cabY - hr * .85); y <= cabY + 3; y++) for (let x = C - 1; x <= C + 1; x++) if (sGet(s, x, y)) sSet(s, x, y, P[1][0]);
     if (R.est === "bite") fP(s, [[C - 6, cabY - 7], [C - 5, cabY - 8], [C + 5, cabY - 8], [C + 6, cabY - 7]], "#fff8e0");        // dentes aparecendo dos lados da boca
+    if (R.cab8) R.cab8(s, { C, cabY, hr, par, f, P, F, M });      // 20/12: o que fica na cabeça vista de trás (crina, chifres, babados)
     // ----- chapéu / capacete
     const pal = { ...MCOL, ...COR, ...(CASCO[ch] || {}) }, [hx, hy] = a.chapeu;
     if (CHAPEU[ch]) fChapeu(s, CHAPEU[ch], pal, hx, hy); else fCapacete(s, pal, hx, hy);
