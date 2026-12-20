@@ -232,11 +232,23 @@ let DIC_P = null;
 const dicPt = () => DIC_P || (DIC_P = fetch("dicionario-pt.txt").then(r => r.ok ? r.text() : Promise.reject(new Error("dic " + r.status)))
   .then(t => { const m = new Map(); t.split("\n").forEach(w => { if (w && !m.has(semAc(w))) m.set(semAc(w), w); }); return m; })
   .catch(e => { DIC_P = null; console.warn("[dicionário]", e && e.message || e); return null; }));
+/* 20/12: FLEXÕES (pedido do quito: "1 milhão de respostas"). Plurais, femininos, diminutivos e verbos conjugados do mesmo dicionário
+   (1,9 milhão de palavras), em 290 arquivos pequenos na pasta flexoes/ (um por começo de palavra: "ca.txt", "es.txt"...).
+   O jogo só baixa o arquivo do começo da palavra que a pessoa digitou. */
+const FLEX = new Map();
+async function flexao(t){
+  const k = semAc(t).slice(0, 2); if (!/^[a-z]{2}$/.test(k)) return null;
+  let p = FLEX.get(k);
+  if (!p) { p = fetch("flexoes/" + k + ".txt").then(r => r.ok ? r.text() : "").then(x => { const m = new Map(); x.split("\n").forEach(w => { if (w && !m.has(semAc(w))) m.set(semAc(w), w); }); return m; })
+    .catch(() => { FLEX.delete(k); return null; }); FLEX.set(k, p); }
+  const m = await p; return m ? (m.get(semAc(t)) || null) : null;
+}
 async function viaDicionario(Q, v){
   const t = String(v).trim().toLowerCase(); if (!/^[a-záàâãéêíóôõúüç]{3,}$/.test(t)) return { ok:false, motivo:"nao" };
   const ja0 = Q.lista.find(x => x.chaves.includes(normKey(t))); if (ja0) return { ok:true, a:ja0 };
   const d = await dicPt(); if (!d) return { ok:false, motivo:"off" };
-  const w = d.get(semAc(t)); if (!w || !Q.ok(w)) return { ok:false, motivo:"nao" };
+  let w = d.get(semAc(t)); if (!w) w = await flexao(t);   // 20/12: não é forma de dicionário? procura nos plurais, femininos e verbos conjugados
+  if (!w || !Q.ok(w)) return { ok:false, motivo:"nao" };
   const k = normKey(w), ja = Q.lista.find(x => x.chaves.includes(k)); if (ja) return { ok:true, a:ja };
   const a = { nome:w, en:null, chaves:[k], tier:4, dificil:false, i:-1, via:"dic" };
   Q.lista.push(a); return { ok:true, a };
