@@ -1073,6 +1073,22 @@ co_geladeira
       co_marcastenis:["calcados","esportivos","sportswear","tenis","footwear","esportivo"], co_lojasroupa:["varejo","loja","lojas","retail","moda","roupas"], co_fastfood:["restaurante","restaurantes","fast","lanchonete","lanchonetes","restaurant"],
       cm_redebr:["restaurante","restaurantes","rede","lanchonete","lanchonetes","cafeteria"], co_chocolate:["chocolate","chocolates","confeitaria","bombom"], cm_bombom:["chocolate","chocolates","bombom","wafer"] };
     Object.keys(KW20).forEach(id => { const Q = porId.get(id); if (Q && !Q.kw && !Q.fechada) Q.kw = [KW20[id]]; }); } catch (e) {}
+  // 20/12 (pedido do quito: "os dois"): mais perguntas de personagem e de música conferem na Wikipédia quando a resposta não está na lista.
+  // Cada grupo é uma lista de palavras; o resumo da página tem que ter pelo menos uma palavra de CADA grupo ("onepiece" = "One Piece").
+  try { const KW21 = {
+      onepiece:[["onepiece"]], dragonball:[["dragonball"]], harrypotter:[["harrypotter","hogwarts"]], simpsons:[["simpsons"]], horadeaventura:[["horadeaventura","adventuretime"]],
+      looney:[["looneytunes","merriemelodies"]], hannabarbera:[["hannabarbera"]], shrek:[["shrek"]], toystory:[["toystory"]], strangerthings:[["strangerthings"]],
+      friends:[["friends"],["personagem","personagens","character","characters","sitcom"]], cdz:[["cavaleirosdozodiaco","saintseiya"]], mx_sitio:[["picapau","lobato"]], mx_ben10:[["ben10"]],
+      herogames:[["jogo","jogos","videogame","videogames","game","games","franquia","franchise"],["personagem","protagonista","character","protagonist","mascote","mascot"]],
+      hi_antigo_test:[["biblia","biblico","biblica","bible","biblical","testamento","israelita","israelitas","hebreus","profeta","prophet","patriarca","genesis","exodo"]],
+      hi_novo_test:[["jesus","evangelho","evangelhos","novotestamento","newtestament","gospel","gospels","apostolo","apostle"]],
+      mx_disney_classico:[["disney","mickey"],["personagem","personagens","character","characters"]], mx_heroi_anime:[["demonslayer","kimetsunoyaiba","kimetsu","jujutsukaisen","jujutsu","myheroacademia","bokunoheroacademia"]],
+      mx_fnaf:[["fivenightsatfreddy","fivenights","fnaf"]], mx_zelda_sonic:[["zelda","sonic","hyrule"]], mx_casa_papel:[["casadepapel","moneyheist"]],
+      gk_mario:[["mario","nintendo"],["personagem","personagens","character","characters","inimigo","inimigos","enemy","enemies","especie","species"]], gk_minecraft:[["minecraft"]],
+      mx_beatles:[["beatles"],["cancao","song","single","musica"]], mu_rockinrio:[["rockinrio"]],
+      mu_anos2000:[["cantor","cantora","banda","rapper","singer","band","grupo","group","musico","musician","duo","dupla","compositor","songwriter"],["2000","2001","2002","2003","2004","2005","2006","2007","2008","2009","2000s"]],
+      ge_ny:[["novaiorque","newyork","manhattan","brooklyn","queens","bronx"],["ponto","edificio","predio","parque","museu","ponte","arranhaceu","building","skyscraper","park","museum","bridge","landmark","estatua","statue","teatro","theater","theatre","rua","avenida","street","avenue","praca","square","estadio","stadium","arena","igreja","catedral","cathedral","church","bairro","neighborhood","torre","tower","hotel","zoologico","zoo","monumento","monument","memorial","mercado","market","biblioteca","library","terminal","estacao","station","loja","store"]] };
+    Object.keys(KW21).forEach(id => { const Q = porId.get(id); if (Q && !Q.kw) { Q.kw = KW21[id]; Q.fechada = false; } }); } catch (e) {}
   try { const B = porId.get("co_brinquedos"); if (B && !B.kw) B.kw = [["brinquedo","brinquedos","toy","toys"]]; } catch (e) {}   // 18/12: brinquedo fora da lista: confere na Wikipédia
   window.VARREDURA_INFO = info;
   console.info("[varredura] respostas novas", info.add, "· raridade mudada", info.mov, "· já existiam", info.ja, "· não achadas", info.semMover.length, info.semPergunta.length ? "· perguntas não achadas " + info.semPergunta.join(", ") : "");
