@@ -573,7 +573,7 @@ var V6 = (() => {
     const BR = ["#f5f5f0", "#ffffff", "#cfcfc8"], ESC = P[P.length > 2 ? 2 : 1], vai = [1, 0, -1, 0, 0, 0][f], par = f < 2 || f > 3 ? 1 : -1, senta = f > 3;   // 14/12: f 4 = sentado (braços pra baixo), f 5 = sentado com a mão levantada (Desafio Acadêmico)
     const junto = R.est === "heavy" || R.est === "frog" || R.est === "flap";
     const sobeE = junto ? par : vai, sobeD = junto ? par : -vai, lado = par;
-    const cy = 33, cabY = 18, hr = R.hr, bw = R.bw;
+    const cy = 33, cabY = 18, hr = R.hr * 1.4, bw = R.bw;   // 20/12 (pedido do quito): cabeça de costas maior, no tamanho do cabeção chibi (era R.hr)
     // ----- rabo
     if (R.cauda === "toco") fE(s, C, 45, 2, 2.6, M);
     else if (R.cauda === "pom") fE(s, C, 44.5, 3.2, 3, BR);
@@ -614,7 +614,7 @@ var V6 = (() => {
       if (R.garra) fP(s, [[mx - 2, my - 3], [mx, my - 4], [mx + 2, my - 3]], "#fff3ea"); });
     // ----- cabeça (vista de trás) e orelhas
     const cab = R.p === "jabu" ? P[1] : F;
-    if (R.ore === "longa") [-1, 1].forEach(l => { fE(s, C + l * 5, 7, 2.6, 8, F); fE(s, C + l * 5, 8, 1.1, 5.5, P[2]); });
+    fE(s, C, cabY + 1, hr + .4, hr * .85 + .6, [cab[2], cab[2], cab[2]]);                                  // 20/12: sombra embaixo da cabeça (separa a cabeça do corpo)
     fE(s, C, cabY, hr, hr * .85, cab);
     if (R.ore === "redonda") [-1, 1].forEach(l => fE(s, C + l * (hr - 1.5), cabY - hr * .6, 2.6, 2.6, R.p === "pand" ? P[1] : F));
     if (R.ore === "ponta") [-1, 1].forEach(l => { fTri(s, [C + l * (hr - 5), cabY - hr * .5], [C + l * (hr + 1), cabY - hr * .2], [C + l * (hr - 1), cabY - hr - 4], F); if (R.p === "rapo") fP(s, [[C + l * (hr - 1), cabY - hr - 4], [C + l * (hr - 1), cabY - hr - 3]], P[2][0]); });
@@ -627,6 +627,7 @@ var V6 = (() => {
     // ----- chapéu / capacete
     const pal = { ...MCOL, ...COR, ...(CASCO[ch] || {}) }, [hx, hy] = a.chapeu;
     if (CHAPEU[ch]) fChapeu(s, CHAPEU[ch], pal, hx, hy); else fCapacete(s, pal, hx, hy);
+    if (R.ore === "longa") [-1, 1].forEach(l => { fE(s, C + l * 5, 6, 2.6, 6.5, F); fE(s, C + l * 5, 7, 1.1, 4.4, P[2]); });   // 20/12: orelhonas por cima do chapéu (a cabeça maior escondia)
     sOutline(s, FCONT);
     const c = document.createElement("canvas"); c.width = Math.round(FW * k); c.height = Math.round(FH * k); const g2 = c.getContext("2d");
     s.p.forEach((cor, i) => { if (!cor) return; const x = i % FW, y = (i / FW) | 0, x0 = Math.round(x * k), y0 = Math.round(y * k); g2.fillStyle = cor; g2.fillRect(x0, y0, Math.max(1, Math.round((x + 1) * k) - x0), Math.max(1, Math.round((y + 1) * k) - y0)); });
