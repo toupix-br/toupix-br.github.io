@@ -9,6 +9,7 @@ O `index.html` agora tem só o HTML das telas. O CSS e o código que ficavam den
 - `css/academico.css`: o visual do Desafio Acadêmico.
 - `css/lado.css`: o visual da Cavada Lado a Lado (16/12).
 - `academico/`: as perguntas do Desafio Acadêmico, um arquivo por matéria (`biologia.js`, `historia.js`…).
+  Cada matéria lista em `ACAD_BANCO.<matéria>.superior` os tópicos de nível superior; os outros são de nível ENEM e vestibular (a tela de tópicos separa os dois).
   Cada arquivo só é baixado quando a pessoa escolhe a matéria. Para pôr pergunta nova: `["pergunta?", "resposta|outra forma aceita"]`
   dentro do tópico certo (a primeira resposta é a que aparece quando a pessoa erra; número tem que ser exato).
 - `js/`: o código que estava dentro do `index.html`, um arquivo por assunto.
@@ -62,7 +63,7 @@ Não "corrige" uma palavra que já existe em outra ("cadeia" não vira "cadeira"
 
 ## Ranking do Desafio Acadêmico (Firebase)
 Fica em `academico/<matéria>/<jogador>` = `{ n: nome, a: acertos, t: hora }`. As regras novas estão no `database.rules.json`
-(cada um só escreve o próprio, acertos de 1 a 200, e nunca pode baixar o recorde). Elas só valem depois de coladas
+(cada um só escreve o próprio, acertos de 1 a 500, e nunca pode baixar o recorde). Elas só valem depois de coladas
 no console do Firebase (Realtime Database → Regras → Publicar).
 
 ## Cavada Lado a Lado (16/12)
