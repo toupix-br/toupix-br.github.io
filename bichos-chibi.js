@@ -255,7 +255,13 @@ window.TOUPIX_CHIBI = function (K) {
     Object.assign(FINO, MAGICOS);
     if (K.MERG) { K.MERG.unicornio = { p:"unic", f:0, m:2, bw:11, hr:8.5, cauda:"", ore:"ponta", est:"crawl",
                     atras8(s, o) { faixas(s, [[o.C, 42], [o.C + o.par * 6, 47], [o.C + o.par * 12, 44], [o.C + o.par * 12, 36]], 1.8, 1.3, -.9 * o.par, -.5); },   // rabo de arco-íris
-                    cab8(s, o) { for (let y = o.cabY - 8; y <= o.cabY + 13; y++) RB.forEach((c, i) => { const x = o.C - 3 + i + Math.round(Math.sin((y + o.f) * .45) * .8); if (sGet(s, x, y)) sSet(s, x, y, c[0]); }); } };   // crina descendo pela nuca e pelas costas
+                    cab8(s, o) { const PAS = [["#e48aa3", "#f2a7bb", "#b8607c"], ["#f2e27a", "#faf0a8", "#c9b44a"], ["#a9cdef", "#c8e2f8", "#7aa6d4"], ["#b48ccc", "#cbaadc", "#8a64a8"], ["#6fc0cc", "#97d6de", "#4a98a6"]];
+                      // 20/12 (pedido do quito, com a imagem que ele mandou): crina de mechas onduladas em tons pastel, caindo pela nuca e pelas costas, com as pontas viradas
+                      const mecha = (P, r0, r1, cor) => { fCurva(s, P, r0 + .7, r1 + .6, [cor[2], cor[2], cor[2]]); fCurva(s, P, r0, r1, cor); };   // cada mecha com a borda mais escura, pra se separar das outras
+                      [[-8, -12, 3, 1], [8, 12, 0, 3], [-4, -7, 1, 4], [4, 7, 4, 0], [-1, -2, 0, 2], [2, 3, 2, 4]].forEach(([a, b, c, k], n) => {
+                        const w = (n % 2 ? 2.6 : -2.6), sw = o.par * (1 + (n % 3) * .5), y0 = o.cabY - 7, y3 = o.cabY + 16 + k, cor = PAS[c], l = Math.sign(b) || 1;
+                        mecha([[o.C + a * .5, y0], [o.C + a + w, o.cabY + 3], [o.C + b - w + sw, o.cabY + 11], [o.C + b + sw, y3]], 2.2, 1.4, cor);
+                        mecha([[o.C + b + sw, y3], [o.C + b + sw + l * 1.5, y3 + 2.5], [o.C + b + sw + l * 3.5, y3 + 2], [o.C + b + sw + l * 3.5, y3 - .5]], 1.2, .6, cor); }); } };   // pontinha enrolada
                   K.MERG.dragao = { p:"drag", f:0, m:3, bw:11, hr:8, cauda:"dino", ore:"", est:"bite", garra:1, pad:"espinhos",
                     atras8(s, o) { const [F, B, O, D, H] = PAL8.drag; [-1, 1].forEach(l => asas(s, l, o.par > 0 ? 0 : 3, ["#ff9a3d", "#ffc070", "#c96a1c"], ["#f08030", "#ffad66", "#b85a18"], [D[0], D[0], D[2]], H, [o.C + l * 5, 28])); },
                     cab8(s, o) { const H = PAL8.drag[4]; [-1, 1].forEach(l => { s0 = s; fCurva(s, [[o.C + l * 5, o.cabY - 4], [o.C + l * 9, o.cabY - 6], [o.C + l * 12, o.cabY - 9], [o.C + l * 12, o.cabY - 15]], 2.2, .7, H); }); } }; }
