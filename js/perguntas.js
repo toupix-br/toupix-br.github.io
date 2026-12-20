@@ -262,6 +262,7 @@ function stopDe(Q){ const d = DBY[Q.id], f = d && d.fonte; if (!f || !f.stop) re
   return { letra:m[1], kw:src.kw, tierOnline:src.tierOnline }; }
 const letraOk = (st, t) => String(t).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/\(.*?\)/g, "").trim().replace(ART_STOP, "").replace(/[^a-z0-9]/g, "").startsWith(st.letra);
 const podeConferir = Q => !!Q && !Q.mun && (Q.pad ? Q.pad.lang === "pt" : !Q.fechada || !!stopDe(Q));
+const NAO_VALE = { hi_novo_test:"apostolos" };   // 20/12: pergunta que exclui as respostas de outra pergunta
 async function confereOnline(Q, v){
   if (Q && Q.pad) return viaDicionario(Q, v);   // 18/12: pergunta de palavra: dicionário completo (ver viaDicionario)
   const t = LIMPA(v), k = Q.id + "|" + normKey(t); if (normKey(t).length < 2) return { ok:false, motivo:"nao" };
@@ -271,6 +272,7 @@ async function confereOnline(Q, v){
   else { r = await viaClaude(Q, t); if (r === null) r = await viaWiki(Q, t); }
   if (r === null) return { ok:false, motivo:"off" };
   if (!r.ok) { NEG.add(k); return { ok:false, motivo:"nao" }; }
+  const nv = NAO_VALE[Q.id] && getQ(NAO_VALE[Q.id]); if (nv && (acha(r.nome, nv) || acha(t, nv))) { NEG.add(k); return { ok:false, motivo:"nao" }; }   // 20/12: "que não seja um dos 12 apóstolos"
   const ja = acha(r.nome, Q) || (r.en && acha(String(r.en).replace(/\s*\(.*\)$/, ""), Q)) || acha(t, Q); if (ja) return { ok:true, a:ja };   // 30/11: confere também pelo nome em inglês da página
   const a = { nome:r.nome, en:null, chaves:[...new Set([normKey(r.nome), normKey(t)].filter(Boolean))], tier:r.tier, dificil:false, i:Q.lista.length, via:r.via };
   Q.lista.push(a); aprende(Q.id, a); return { ok:true, a };
@@ -352,17 +354,27 @@ const palavraComum = k => { if (!PALCOM) carregaPal(); return PALCOM.has(k); };
    - ficar em dúvida entre duas respostas diferentes (mesma distância);
    - o que foi digitado for uma palavra que existe e a resposta for outra palavra que existe ("cadeia" ≠ "cadeira", "porto" ≠ "porta");
    - o que foi digitado for uma palavra comum do português ("salmo" não vira "salmão", "madre" não vira "Madri"). */
+// palavra de 4 letras: uma letra a mais repetida ("peruu", "luaa") ou duas vizinhas trocadas ("rael")
+function quaseCurta(g, k){ if (g.length === k.length + 1) { for (let i = 1; i < g.length; i++) if (g[i] === g[i - 1] && g.slice(0, i) + g.slice(i + 1) === k) return true; return false; }
+  if (g.length !== k.length) return false; const d = []; for (let i = 0; i < g.length; i++) if (g[i] !== k[i]) d.push(i);
+  return d.length === 2 && d[1] === d[0] + 1 && g[d[0]] === k[d[1]] && g[d[1]] === k[d[0]]; }
 function acha(input, Q){
   const vs = variantes(input); if (!vs.length) return null;
   for (const v of vs) { const r = Q.lista.find(a => a.chaves.includes(v)); if (r) return r; }
   if (Q.exata) return null;
-  const gs = vs.slice(0, 2).filter(g => g.length >= 5), cru = String(input).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(ARTIGO, "").trim();
+  const gs = vs.slice(0, 2).filter(g => g.length >= 3), cru = String(input).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(ARTIGO, "").trim();
   if (!gs.length) return null;
   const real = gs.some(palavraReal) && !/\s/.test(cru), comum = real && gs.some(palavraComum);
   let best = null, bd = 99, duvida = false;
   const fs = gs.map(fonet);
-  for (const [gi, g] of gs.entries()) for (const a of Q.lista) for (const k of a.chaves) { const t = tolera(k.length, a.dificil); if (!t) continue;
-    const d = fonet(k) === fs[gi] ? .5 : Math.abs(k.length - g.length) > t ? 99 : dist(g, k, t); if (d > t) continue;   // mesmo som = meio erro
+  for (const [gi, g] of gs.entries()) for (const a of Q.lista) for (const k of a.chaves) { if (k.length < 3) continue; const t = tolera(k.length, a.dificil);
+    /* 20/12 (pedido do quito: aceitar erro pequeno em todas as perguntas): palavra curta (3 ou 4 letras) agora aceita
+       - o mesmo som: "xile" = Chile, "roza" = Rosa, "assaí" = Açaí;
+       - (só 4 letras) letra repetida sem querer ou duas letras trocadas de lugar: "Peruu" = Peru, "Rael" = Real.
+       Letra errada em palavra curta continua não valendo ("Rua" não vira "Lua"). E o "ç" agora tem som de "s": "passoca" = Paçoca. */
+    const som = fonet(k) === fs[gi] || (/ç/i.test(a.nome) && k === normKey(a.nome) && fonet(normKey(a.nome.replace(/ç/gi, "s"))) === fs[gi]);
+    if (!t && !som && !(k.length === 4 && g[0] === k[0] && quaseCurta(g, k))) continue;
+    const d = som ? .5 : !t ? 1 : Math.abs(k.length - g.length) > t ? 99 : dist(g, k, t); if (d > Math.max(t, 1)) continue;   // mesmo som = meio erro
     if (comum && d >= 1) continue;   // palavra comum que existe ("salmo", "madre", "catar"): só vale se for o mesmo som da resposta
     if (real && k !== g && palavraReal(k)) continue;   // as duas são palavras que existem: é outra coisa, não erro de digitação
     if (d < bd) { bd = d; best = a; duvida = false; } else if (d === bd && best !== a) duvida = true; }
