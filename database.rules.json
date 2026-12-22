@@ -135,7 +135,7 @@
             ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 15"
           },
           "a": {
-            ".validate": "newData.isNumber() && newData.val() >= 1 && newData.val() <= 200 && newData.val() % 1 === 0"
+            ".validate": "newData.isNumber() && newData.val() >= 1 && newData.val() <= 500 && newData.val() % 1 === 0"
           },
           "t": {
             ".validate": "newData.isNumber() && newData.val() <= now + 60000"

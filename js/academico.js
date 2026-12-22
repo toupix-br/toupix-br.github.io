@@ -122,14 +122,20 @@
     let B; try { B = await carrega(mat); } catch (e) { m.innerHTML = `<h2>${M[2]} ${esc(M[1].toUpperCase())}</h2><p class="acAjuda">Não deu pra baixar as perguntas agora. Confira a internet e tente de novo.</p><div class="acLinha"><button type="button" class="btn ghost" data-volta id="acV">◀ VOLTAR</button><button type="button" class="btn" id="acTenta">TENTAR DE NOVO</button></div>`; $("acV").onclick = menuAcad; $("acTenta").onclick = () => topicos(mat); return; }
     const nomes = Object.keys(B.topicos), salvos = LOC.topicos[mat], marcado = t => !Array.isArray(salvos) || !salvos.length || salvos.includes(t);
     const total = nomes.reduce((s, t) => s + B.topicos[t].length, 0);
+    // tópicos separados por nível: ENEM e vestibular / ensino superior (o banco diz quais são de nível superior)
+    const sup = new Set(B.superior || []), medio = nomes.filter(t => !sup.has(t)), alto = nomes.filter(t => sup.has(t));
+    const grupos = [["medio", "ENEM E VESTIBULAR", medio], ["superior", "ENSINO SUPERIOR", alto]].filter(g => g[2].length);
     m.innerHTML = `<h2>${M[2]} ${esc(M[1].toUpperCase())}</h2>
       <p class="acAjuda">Escolha os tópicos da aula (${total} perguntas na matéria). O ranking é da matéria inteira.</p>
-      <div class="acTops">${nomes.map((t, i) => `<label class="acTop"><input type="checkbox" value="${esc(t)}" ${marcado(t) ? "checked" : ""}><span>${esc(t)}</span><small>${B.topicos[t].length}</small></label>`).join("")}</div>
+      ${grupos.map(([nv, rot, ts]) => `${grupos.length > 1 ? `<h3 class="acNivel">${rot} <small>${ts.reduce((s, t) => s + B.topicos[t].length, 0)}</small></h3>` : ""}
+      <div class="acTops">${ts.map(t => `<label class="acTop"><input type="checkbox" data-nivel="${nv}" value="${esc(t)}" ${marcado(t) ? "checked" : ""}><span>${esc(t)}</span><small>${B.topicos[t].length}</small></label>`).join("")}</div>`).join("")}
       <div class="acLinha acPeq"><button type="button" class="btn ghost" id="acTodos">MARCAR TODOS</button><button type="button" class="btn ghost" id="acNenhum">DESMARCAR</button></div>
+      ${grupos.length > 1 ? `<div class="acLinha acPeq"><button type="button" class="btn ghost" data-so="medio">SÓ ENEM E VESTIBULAR</button><button type="button" class="btn ghost" data-so="superior">SÓ ENSINO SUPERIOR</button></div>` : ""}
       <p class="acAjuda" id="acAviso" aria-live="polite"></p>
       <div class="acLinha"><button type="button" class="btn ghost" data-volta id="acV">◀ MATÉRIAS</button><button type="button" class="btn lava" id="acComeca">▶ COMEÇAR A AULA</button></div>`;
     const caixas = () => [...m.querySelectorAll(".acTop input")];
     $("acTodos").onclick = () => caixas().forEach(c => c.checked = true); $("acNenhum").onclick = () => caixas().forEach(c => c.checked = false);
+    m.querySelectorAll("[data-so]").forEach(b => b.onclick = () => { som("clique"); caixas().forEach(c => c.checked = c.dataset.nivel === b.dataset.so); });
     $("acV").onclick = () => { som("clique"); menuAcad(); };
     $("acComeca").onclick = () => { const esc2 = caixas().filter(c => c.checked).map(c => c.value);
       if (!esc2.length) { $("acAviso").textContent = "Marque pelo menos um tópico."; som("erro"); return; }

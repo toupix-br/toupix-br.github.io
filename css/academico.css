@@ -60,6 +60,8 @@ body.acadOn #v6toasts { z-index:60; }
 .acLinha.acPeq { margin-top:8px; }
 .acLinha.acPeq .btn { padding:7px 10px; font-size:11px; }
 .acTops { display:flex; flex-direction:column; gap:6px; text-align:left; }
+.acNivel { margin:14px 0 6px; font-size:13px; letter-spacing:.08em; color:#ffd257; text-align:left; display:flex; justify-content:space-between; }
+.acNivel small { color:var(--muted); font-size:12px; letter-spacing:0; }
 .acTop { display:flex; align-items:center; gap:10px; padding:9px 10px; background:#1c130e; border:2px solid var(--line); cursor:pointer; }
 .acTop:has(input:checked) { border-color:var(--moss); background:#1e2414; }
 .acTop input { width:20px; height:20px; accent-color:#86c24f; flex:none; }
