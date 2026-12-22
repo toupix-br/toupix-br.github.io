@@ -111,3 +111,13 @@ Pra desligar: `CAMADAS_VIVAS = false` no começo do arquivo.
   (escudo e espada; poças, rato e algema; tapete, folhas, livro e vela; velas e flores murchas; moedas, pedras preciosas e baú),
   limo no pé da parede e rachaduras. Desenhado uma vez por sala. Pra desligar: `MASM_CAPRICHO = false`.
 - A Cavada Livre usa o mesmo subsolo da Cavada do Dia, então já tem as camadas novas do `js/camadas-vivas.js`.
+
+## Ajustes pro celular (22/12)
+- `css/celular.css` (carrega por último): no celular, textos longos em letra comum (Rubik); títulos, números e botões continuam em pixel.
+  Quem preferir tudo em pixel escolhe "Pixel" em Configurações > Fonte. No computador nada muda.
+- **Profundidade**: `M_PONTO` (15 metros por ponto, em `js/perguntas.js`) vale em todo lugar. Nunca escreva `score*10`.
+  Os recordes antigos (contados a 10) são convertidos uma vez por `converteMetros`, também quando juntam com a nuvem.
+- **Compartilhar**: COMPARTILHAR e VOLTAR (`#eAcoes`) ficam presos embaixo do painel do fim. No celular o toque abre direto o
+  compartilhar do aparelho, com a imagem e o link do jogo; no computador abre o painel de antes.
+- **Tela inicial**: no celular saíram o botão do cenário e o atalho da Coleção (os dois estão no ☰). O aviso do modo silencioso
+  do iPhone só aparece na tela inicial, embaixo do título.

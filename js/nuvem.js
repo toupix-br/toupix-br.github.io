@@ -47,6 +47,7 @@
     NV_K.forEach(k => {
       if (rem[k] == null) return; if (loc[k] == null) { out[k] = rem[k]; return; }
       const a = J(loc[k]), b = J(rem[k]); if (a == null || b == null) return; let m;
+      if (EM_METROS[k]) { converteMetros(k, a); converteMetros(k, b); }                        // 22/12: os dois lados na mesma medida antes de ficar com o maior
       if (k === "digV9" || k === "digCfg2" || k === "digViuComo") return;                       // gosto pessoal: fica o deste celular
       if (k === "digDia4") { m = (b.dia > a.dia || (b.dia === a.dia && (b.done && !a.done || (b.log || []).length > (a.log || []).length))) ? b : a; }
       else if (k === "digV10") { m = a.dia === b.dia ? { dia:a.dia, pagas:[...new Set([...(a.pagas || []), ...(b.pagas || [])])].slice(0, 400), soma:Math.max(a.soma || 0, b.soma || 0) }

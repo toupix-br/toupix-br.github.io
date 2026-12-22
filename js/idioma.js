@@ -43,7 +43,7 @@ const STR = {
     vRound:"SPEED · {a}/{b}", vHint:"▼ only one answer · be fast ▼", vWrong:"not that · try again", vYou:"✓ you got it in {s} s",
     vAns:"answer: {a}", vNoOne:"nobody got it", voltou:"↻ BACK", voltouHint:"▼ this one's back · no repeated answers ▼",
     deeper:"DEEPER DOWN THERE WAS", couldDig:"YOU COULD HAVE DUG WITH", topFound:"Nothing is deeper than that.", newGem:"✦ NEW IN YOUR COLLECTION", validN:"{n} answers counted for this prompt",
-    share:"SHARE RESULT", copied:"COPIED ✓", copyFail:"Your browser blocked copying. Select the text below and copy it:",
+    share:"SHARE RESULT", copied:"COPIED ✓", fontAuto:"Automatic (easy to read on phones)", copyFail:"Your browser blocked copying. Select the text below and copy it:",
     ranks:["CURIOUS EARTHWORM","APPRENTICE MOLE","EXCAVATOR","HUMAN JACKHAMMER","UNDERGROUND LEGEND","CORE MOLE"],
     nextIn:"next daily dig in {t}", streakTxt:"streak {n}", bestTxt:"deepest {m} m",
     stats:"STATS", sPlayed:"Daily digs", sStreak:"Streak", sMax:"Best streak", sBest:"Deepest", sAvg:"Average", sGems:"ANSWERS BY RARITY · ALL MODES", sNone:"Play a daily dig to start your stats.",
@@ -102,7 +102,7 @@ const STR = {
     vRound:"VELOCIDADE · {a}/{b}", vHint:"▼ uma resposta só · seja rápido ▼", vWrong:"não é isso · tenta de novo", vYou:"✓ você acertou em {s} s",
     vAns:"resposta: {a}", vNoOne:"ninguém acertou", voltou:"↻ VOLTOU", voltouHint:"▼ essa voltou · não vale repetir resposta ▼",
     deeper:"MAIS FUNDO TINHA", couldDig:"DAVA PRA CAVAR COM", topFound:"Mais fundo que isso não existe.", newGem:"✦ NOVA NA SUA COLEÇÃO", validN:"{n} respostas valiam nessa pergunta",
-    share:"COMPARTILHAR", copied:"COPIADO ✓", copyFail:"O navegador bloqueou a cópia. Selecione o texto abaixo e copie:",
+    share:"COMPARTILHAR", copied:"COPIADO ✓", fontAuto:"Automática (fácil de ler no celular)", copyFail:"O navegador bloqueou a cópia. Selecione o texto abaixo e copie:",
     ranks:["MINHOCA CURIOSA","TOUPEIRA APRENDIZ","ESCAVADEIRA","BRITADEIRA HUMANA","LENDA DO SUBSOLO","TOUPEIRA DO NÚCLEO"],
     nextIn:"próxima cavada do dia em {t}", streakTxt:"sequência {n}", bestTxt:"mais fundo {m} m",
     stats:"ESTATÍSTICAS", sPlayed:"Cavadas do dia", sStreak:"Sequência", sMax:"Maior sequência", sBest:"Mais fundo", sAvg:"Média", sGems:"RESPOSTAS POR RARIDADE · TODOS OS MODOS", sNone:"Jogue uma cavada do dia pra começar suas estatísticas.",
@@ -119,11 +119,12 @@ const STR = {
     layers:["TERRA","PEDRA","FÓSSEIS","CAVERNAS ESCURAS","RIO SUBTERRÂNEO","GELO","JARDIM DE CRISTAIS","MAGMA","ROCHA-MÃE","NÚCLEO","OUTRO LADO"],
     facts:["minhoca quase nunca passa daqui","chaves de casa perdidas: 3.412","uma raiz velha manda um oi","camada de pedra · precisa de focinho forte","um pirata enterrou algo aqui. não é problema seu","camada de fósseis · um dinossauro diz que chegou primeiro","um trilobita mais velho que os dinossauros","cavernas escuras · lanterna ligada","os cristais cantarolam se você ficar quieto","rio subterrâneo · essa água nunca viu o Sol","um peixe cego pergunta quem acendeu a lanterna","camada de gelo · −12 °C","um mamute congelado dá tchau","jardim de cristais · cada cristal levou um milhão de anos pra crescer","não encosta. isso aqui é museu","magma · 1.100 °C · não lamba","ninguém volta com sobrancelha","rocha-mãe · a pedra mais velha do jogo","a rocha-mãe está ficando fina · tem algo brilhando lá embaixo","núcleo · 5.400 °C · quase tão quente quanto a superfície do Sol","a pressão aqui é milhões de vezes maior que na superfície","outro lado · aqui o céu fica embaixo e o chão lá em cima","uma toupeira do outro lado do planeta acena de volta","fim do mapa. por enquanto."] },
 };
-const PADRAO    = { acess:false, fs:18, ff:"pixel", tempo:25, contr:false };
+// ff "auto" (22/12): letra pixel no computador; no celular os textos longos usam uma letra comum, mais fácil de ler (css/celular.css)
+const PADRAO    = { acess:false, fs:18, ff:"auto", tempo:25, contr:false };
 const ACESSIVEL = { acess:true,  fs:24, ff:"Verdana, sans-serif", tempo:45, contr:true };
 // o jogo abre em português; só fica em inglês se a pessoa escolheu inglês no seletor (langMan = escolha manual)
-let CFG = { ...PADRAO, lang:"pt", som:true };
-try { const salvo = JSON.parse(localStorage.getItem("digCfg2")); if (salvo) { if (!salvo.langMan) delete salvo.lang; CFG = { ...CFG, ...salvo }; } } catch (e) {}
+let CFG = { ...PADRAO, lang:"pt", som:true, ffv:1 };
+try { const salvo = JSON.parse(localStorage.getItem("digCfg2")); if (salvo) { if (!salvo.langMan) delete salvo.lang; if (!salvo.ffv && salvo.ff === "pixel") delete salvo.ff; CFG = { ...CFG, ...salvo }; } } catch (e) {}
 const tr = (k, v = {}) => String(STR[CFG.lang][k] ?? STR.en[k]).replace(/\{(\w+)\}/g, (_, n) => v[n]);
 const L10 = k => STR[CFG.lang][k];
 const fmtL = n => Math.round(n).toLocaleString(CFG.lang === "pt" ? "pt-BR" : "en-US");

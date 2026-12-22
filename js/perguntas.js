@@ -1,5 +1,5 @@
 /* ================= DADOS ================= */
-// pontuação: cada raridade vale pontos e a toupeira desce 10 m por ponto
+// pontuação: cada raridade vale pontos e a toupeira desce M_PONTO metros por ponto
 const TIERS = [
   { pts:10,  name:"COMMON",    col:"#9a9a9a", say:"Everyone digs here." },
   { pts:20,  name:"RARE",      col:"#4c8dff", say:"Not bad, little digger." },
@@ -8,7 +8,8 @@ const TIERS = [
   { pts:80,  name:"LEGENDARY", col:"#ffb020", say:"Gold-grade dirt." },
   { pts:120, name:"ULTRA",     col:"rainbow", say:"Even the bedrock is impressed." },
 ];
-TIERS.forEach(T => T.m = T.pts * 15);   // 15 m por ponto: dá pra chegar ao Outro lado (10.000 m) na cavada do dia
+const M_PONTO = 15;   // metros por ponto: vale na descida, no placar, no fim, nos recordes e na imagem de compartilhar (22/12: antes o fim contava 10)
+TIERS.forEach(T => T.m = T.pts * M_PONTO);   // 15 m por ponto: dá pra chegar ao Outro lado (10.000 m) na cavada do dia
 const fmt = n => Math.round(n).toLocaleString("en-US");
 // as perguntas ficam em BANCO/BANCO2 (escritas à mão) e GERADAS/PADROES/MUNI_P (geradas de bases abertas, banco.js).
 // Nenhuma é montada no começo: cada uma vira lista pronta só quando aparece (o celular agradece).
@@ -141,7 +142,11 @@ const KEY = { dia:"digDia4", est:"digEst3", col:"digCol4" };
 const ler = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } };
 const grava = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 let DAY = ler(KEY.dia, null); if (!DAY || DAY.dia !== hoje || !Array.isArray(DAY.ids) || !Array.isArray(DAY.log)) DAY = null;
-let EST = { jogos:0, seq:0, maxSeq:0, ultimo:null, melhor:0, soma:0, ...ler(KEY.est, {}) }; if (!Array.isArray(EST.tiers)) EST.tiers = [0,0,0,0,0,0];
+// 22/12: recordes e médias eram guardados a 10 m por ponto; converte uma vez pra M_PONTO (m15 = já convertido). A nuvem usa a mesma função antes de juntar.
+const EM_METROS = { digEst3:["melhor","soma","compMelhor"], digV6:["rec","soma"] };
+function converteMetros(chave, o){ if (!o || typeof o !== "object" || o.m15) return o;
+  EM_METROS[chave].forEach(k => { if (typeof o[k] === "number") o[k] = Math.round(o[k] * M_PONTO / 10); }); o.m15 = 1; return o; }
+let EST = converteMetros(KEY.est, { jogos:0, seq:0, maxSeq:0, ultimo:null, melhor:0, soma:0, ...ler(KEY.est, {}) }); if (!Array.isArray(EST.tiers)) EST.tiers = [0,0,0,0,0,0];
 let COL = ler(KEY.col, {}); if (!COL || typeof COL !== "object" || Array.isArray(COL)) COL = {};
 // a coleção guarda a chave da resposta (não a posição na lista), pra continuar certa se o banco mudar
 function guardaCol(id, a){ const k = a.chaves[0], l = Array.isArray(COL[id]) ? COL[id] : (COL[id] = []); if (l.includes(k)) return false; l.push(k); grava(KEY.col, COL); return true; }

@@ -17,7 +17,9 @@ function traduz(){
 }
 function aplicaCfg(){
   const b = document.body; b.style.setProperty("--fs", CFG.fs + "px");
-  b.style.setProperty("--qf", CFG.ff === "pixel" ? "var(--display)" : CFG.ff); b.style.setProperty("--af", CFG.ff === "pixel" ? "var(--ui)" : CFG.ff);
+  const auto = CFG.ff === "auto"; b.classList.toggle("lerfacil", CFG.ff !== "pixel");
+  if (auto) { b.style.removeProperty("--qf"); b.style.removeProperty("--af"); }
+  else { b.style.setProperty("--qf", CFG.ff === "pixel" ? "var(--display)" : CFG.ff); b.style.setProperty("--af", CFG.ff === "pixel" ? "var(--ui)" : CFG.ff); }
   b.classList.toggle("contraste", CFG.contr);
   $("cAcess").checked = CFG.acess; $("cFs").value = CFG.fs; $("vFs").textContent = CFG.fs + " px"; $("cFf").value = CFG.ff;
   $("cTempo").value = CFG.tempo; $("vTempo").textContent = CFG.tempo + " " + tr("seconds"); $("cContr").checked = CFG.contr; $("cLang").value = CFG.lang;
