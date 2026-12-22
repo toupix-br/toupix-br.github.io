@@ -343,7 +343,7 @@
       .sort((a, b) => b.p - a.p || (a.eu ? -1 : b.eu ? 1 : 0));
     const k = todos.findIndex(x => x.eu), mostra = todos.slice(0, 8); if (k >= 8) mostra.push(todos[k]);
     const quad = r => [...r].map(c => { const T = c === "x" ? null : TIERS[+c]; return `<i style="background:${!T ? "#120c08" : T.col === "rainbow" ? "linear-gradient(135deg,#ff4d6d,#ffd257,#86c24f,#4c8dff,#a35cff)" : T.col}"></i>`; }).join("");
-    box.innerHTML = `<div class="ladoRT">${tr(L.sala ? "ladoRankS" : "ladoRank")}</div><ol>` + mostra.map(x => `<li class="${x.eu ? "eu" : ""}"><b>${todos.indexOf(x) + 1}º</b><span class="nm">${x.vivo ? '<i class="vivo">●</i> ' : ""}${esc2(x.eu ? `${x.nome} (${tr("ladoVoce").toLowerCase()})` : x.nome)}</span><span class="q">${quad(x.r)}</span><span class="m">${x.f ? fmtL(x.p*10) + " m" : tr("ladoAinda")}</span></li>`).join("") + "</ol>";
+    box.innerHTML = `<div class="ladoRT">${tr(L.sala ? "ladoRankS" : "ladoRank")}</div><ol>` + mostra.map(x => `<li class="${x.eu ? "eu" : ""}"><b>${todos.indexOf(x) + 1}º</b><span class="nm">${x.vivo ? '<i class="vivo">●</i> ' : ""}${esc2(x.eu ? `${x.nome} (${tr("ladoVoce").toLowerCase()})` : x.nome)}</span><span class="q">${quad(x.r)}</span><span class="m">${x.f ? fmtL(x.p*M_PONTO) + " m" : tr("ladoAinda")}</span></li>`).join("") + "</ol>";
   }
 
   /* ---------- 16/12 (pedido do quito): o mesmo modo dentro do NAJA PARTY, numa sala, todo mundo ao mesmo tempo ----------

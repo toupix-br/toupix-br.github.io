@@ -43,7 +43,8 @@ Não "corrige" uma palavra que já existe em outra ("cadeia" não vira "cadeira"
 | `botoes-e-paineis.js` | o que cada botão da tela inicial faz, temas da Livre, estatísticas e coleção |
 | `laco.js` | partículas e o laço que desenha a tela |
 | `config.js` | configurações e tradução da tela |
-| `v6-moedas-e-guarda-roupa.js` | moedas, loja, guarda-roupa, conquistas |
+| `conquistas.js` | a lista de conquistas: o que pedir, quanto paga e o texto (22/12) |
+| `v6-moedas-e-guarda-roupa.js` | moedas, loja, preços, guarda-roupa, a tela de conquistas |
 | `v7-arena-naja.js` … `v10-competitivo.js` | as melhorias das versões 7 a 10 |
 | `nuvem.js` | código de jogador (progresso na nuvem) |
 | `loja-confirma.js` | "Comprar X por N moedas?" |
@@ -112,6 +113,23 @@ Pra desligar: `CAMADAS_VIVAS = false` no começo do arquivo.
   (escudo e espada; poças, rato e algema; tapete, folhas, livro e vela; velas e flores murchas; moedas, pedras preciosas e baú),
   limo no pé da parede e rachaduras. Desenhado uma vez por sala. Pra desligar: `MASM_CAPRICHO = false`.
 - A Cavada Livre usa o mesmo subsolo da Cavada do Dia, então já tem as camadas novas do `js/camadas-vivas.js`.
+
+## Moedas, preços e conquistas (22/12)
+- **Preços**: ficam na lista `GRUPOS` (`js/v6-moedas-e-guarda-roupa.js`); os da onça, tucano, boto, preguiça, mico, tamanduá, unicórnio e dragão ficam no `bichos-chibi.js`.
+  Toda compra guarda quanto custou em `S.pago`, então mudar um preço nunca mexe no saldo de quem já comprou.
+  O que foi comprado antes de 22/12 não tem `S.pago` e vale o preço da época (`PRECO_ANTES`). Não apague essa lista.
+- **Conquistas**: ficam em `js/conquistas.js`. Nunca troque o `id` de uma conquista que já saiu (é ele que diz quem já ganhou). As que contam coisas guardadas
+  (cavadas, dias seguidos, coleção...) valem pra quem já tinha cumprido: a pessoa recebe quando abre o jogo.
+
+## Ajustes pro celular (22/12)
+- `css/celular.css` (carrega por último): no celular, textos longos em letra comum (Rubik); títulos, números e botões continuam em pixel.
+  Quem preferir tudo em pixel escolhe "Pixel" em Configurações > Fonte. No computador nada muda.
+- **Profundidade**: `M_PONTO` (15 metros por ponto, em `js/perguntas.js`) vale em todo lugar. Nunca escreva `score*10`.
+  Os recordes antigos (contados a 10) são convertidos uma vez por `converteMetros`, também quando juntam com a nuvem.
+- **Compartilhar**: COMPARTILHAR e VOLTAR (`#eAcoes`) ficam presos embaixo do painel do fim. No celular o toque abre direto o
+  compartilhar do aparelho, com a imagem e o link do jogo; no computador abre o painel de antes.
+- **Tela inicial**: no celular saíram o botão do cenário e o atalho da Coleção (os dois estão no ☰). O aviso do modo silencioso
+  do iPhone só aparece na tela inicial, embaixo do título.
 
 ## Música e sons (22/12)
 Tudo é tocado na hora pelo navegador, nota por nota: não tem arquivo de áudio pra baixar.

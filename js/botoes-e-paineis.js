@@ -73,6 +73,6 @@ function legenda(){ $("legend").innerHTML = TIERS.map((T, k) => T.col === "rainb
 function atualizaTitulo(){ if (mode === "title") legenda();
   const feito = DAY && DAY.done, meio = DAY && !DAY.done && (DAY.log.length > 0 || DAY.pend != null), s = seqAtual();
   $("bStart").textContent = feito ? tr("daySee") : meio ? tr("dayResume") : tr("daily");
-  $("dayline").innerHTML = (feito ? tr("dayDone", { m:fmtL(DAY.fundo ?? DAY.score*10), t:falta() }) : `${tr("dailyN", { n:DIA_N })} · ${tr("dayInfo", { q:N_DIA })}`) + (s ? ` · 🔥 ${s}` : "");
+  $("dayline").innerHTML = (feito ? tr("dayDone", { m:fmtL(DAY.score*M_PONTO), t:falta() }) : `${tr("dailyN", { n:DIA_N })} · ${tr("dayInfo", { q:N_DIA })}`) + (s ? ` · 🔥 ${s}` : "");
 }
 

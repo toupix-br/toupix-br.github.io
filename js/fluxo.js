@@ -18,7 +18,7 @@ function cavaDoDia(){
   QS = DAY.ids.map(getQ).filter(Boolean);
   log = DAY.log.slice(0, QS.length); score = DAY.score; qi = log.length - 1; buildSquares(); log.forEach((l, i) => pintaSq(i, l));
   $("hDig").textContent = tr("dailyN", { n:DIA_N });
-  start(() => desce(score*10, () => DAY.done ? endGame() : nextQ()));
+  start(() => desce(score*M_PONTO, () => DAY.done ? endGame() : nextQ()));
 }
 function tiraDoSaco(){   // cavada livre: sorteia do saco do tema; a partir da 7ª, ~1 em 4 é uma que já saiu (resposta repetida não vale)
   const velhas = VISTAS.slice(-60, -4).filter(id => { const Q = getQ(id); return Q && Q.lista.filter(a => !usada(id, a)).length >= 3; });
@@ -66,7 +66,7 @@ function errou(txt){
   erroResp(txt);
 }
 function compFim(motivo){
-  const fundo = score*10, rec = fundo > (EST.compMelhor || 0); if (rec) { EST.compMelhor = fundo; grava(KEY.est, EST); }
+  const fundo = score*M_PONTO, rec = fundo > (EST.compMelhor || 0); if (rec) { EST.compMelhor = fundo; grava(KEY.est, EST); }
   COMPMSG = (motivo ? motivo + " · " : "") + (rec && fundo > 0 ? tr("newRec") : tr("compBest", { m:fmtL(EST.compMelhor || 0) }));
   endGame();
 }
@@ -142,10 +142,10 @@ function mostraCard(a, nova, picks){
   $("bNext").textContent = !free && qi === QS.length - 1 ? tr("see") : tr("keep"); show("bSurface", free);
   show("qp", false); show("card", true); $("bNext").focus();
 }
-function rankDe(m){ const lim = [0, 1500, 3000, 4500, 6000, 7500]; let k = 0; lim.forEach((v, i) => { if (m >= v) k = i; }); return L10("ranks")[k]; }
+function rankDe(m){ const lim = [0, 150, 300, 450, 600, 750].map(p => p*M_PONTO); let k = 0; lim.forEach((v, i) => { if (m >= v) k = i; }); return L10("ranks")[k]; }
 function endGame(){
   mode = "end"; ["qp","bar","cdown","card","bSurface"].forEach(id => show(id, false));
-  const fundo = score*10;
+  const fundo = score*M_PONTO;
   if (!free && DAY && !DAY.done) { DAY.done = true; DAY.fundo = fundo; grava(KEY.dia, DAY); fechaDia(fundo); }
   $("eTitle").textContent = comp ? tr("compEnd") : free ? tr("freeEnd", { n:log.length }) : tr("dailyN", { n:DIA_N });
   $("eScore").textContent = `${score} ${tr("pts")}`;
@@ -165,7 +165,8 @@ function relogioFim(){ const e = $("eNext"); if (e) e.textContent = tr("nextIn",
 function falta(){ const ag = new Date(), am = new Date(ag); am.setHours(24, 0, 0, 0); const s = Math.max(0, Math.floor((am - ag) / 1000));
   return [s / 3600 | 0, (s % 3600) / 60 | 0, s % 60].map(v => String(v).padStart(2, "0")).join(":"); }
 const EMO = ["⬜","🟦","🟪","🟥","🟨","🌈"];
+const linkJogo = () => /^https?:$/.test(location.protocol) ? location.origin + location.pathname.replace(/index\.html$/, "") : "https://toupix-br.github.io/";
 function textoShare(){
   const cab = comp ? `TOUPIX · ${tr("compShare")}` : free ? `TOUPIX · ${tr("freeEnd", { n:log.length })}` : `TOUPIX #${DIA_N}`, s = seqAtual();
-  return `${cab} · ${fmtL(score*10)} m${!free && s > 1 ? ` · 🔥${s}` : ""}\n${log.map(l => l ? EMO[l.t] : "⬛").join("")}`;
+  return `${cab} · ${fmtL(score*M_PONTO)} m${!free && s > 1 ? ` · 🔥${s}` : ""}\n${log.map(l => l ? EMO[l.t] : "⬛").join("")}\n${linkJogo()}`;
 }

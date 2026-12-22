@@ -2,7 +2,7 @@
    Em cima: curva com a pontuação de todo mundo que fez a Cavada do Dia hoje (Firebase dia/<n>, só o número, sem nome nem código) e "VOCÊ".
    Embaixo: diário da cavada, um fio por pergunta até a gema da raridade; pergunta que não valeu = montinho de terra. */
 (function(){
-  const CW = 540, CH = 560, ARCO = ["#ff3b5c","#ff9a1f","#ffd23f","#4fc24a","#3b82ff","#9d4dff"];
+  let CW = 540; const CH = 560, ARCO = ["#ff3b5c","#ff9a1f","#ffd23f","#4fc24a","#3b82ff","#9d4dff"];
   const TX = "#f3e9dc", MUT = "#b9a892", FRACO = "rgba(243,233,220,.14)", OURO = "#ffb454";
   const pt = () => CFG.lang !== "en";
   const esperaFB = () => new Promise(ok => { let n = 0; const t = () => window.FB ? ok(window.FB) : (++n > 50 ? ok(null) : setTimeout(t, 200)); t(); });
@@ -26,8 +26,9 @@
     g.fillStyle = "rgba(255,255,255,.9)"; g.fillRect(x - 3, y - hC + 1, 3, 1); g.fillRect(x - 4, y - hC + 2, 1, 1);
     const sx = x + w - 1, sy = y - hC - 3; g.fillStyle = "#fff6e0"; g.fillRect(sx, sy - 2, 1, 5); g.fillRect(sx - 2, sy, 5, 1); }
   function desenha(c, meus, todos){
+    const cel = innerWidth <= 720 && CFG.ff !== "pixel"; CW = innerWidth <= 720 ? 380 : 540;   // 22/12: no celular o desenho sai mais estreito, com a letra em tamanho de ler
     const dpr = Math.max(1, window.devicePixelRatio || 1), g = c.getContext("2d"); c.width = CW * dpr; c.height = CH * dpr; g.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const disp = s => `${s}px Silkscreen, "Courier New", monospace`, ui = s => `${s}px "Pixelify Sans", "Courier New", monospace`;
+    const disp = s => `${s}px Silkscreen, "Courier New", monospace`, ui = s => cel ? `${s - 1}px Rubik, system-ui, sans-serif` : `${s}px "Pixelify Sans", "Courier New", monospace`;
     const t = (s, x, y, cor, f, al = "left") => { g.font = f; g.fillStyle = cor; g.textAlign = al; g.fillText(s, x, y); };
     const tq = (s, x, y, cor, f, maxW, lh) => { g.font = f; g.fillStyle = cor; g.textAlign = "left"; let linha = "", yy = y;   // texto que quebra linha
       for (const p of s.split(" ")) { const tst = linha ? linha + " " + p : p; if (g.measureText(tst).width > maxW && linha) { g.fillText(linha, x, yy); linha = p; yy += lh; } else linha = tst; } g.fillText(linha, x, yy); };

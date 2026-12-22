@@ -561,7 +561,7 @@
   function somCss() { if (document.getElementById("tpSomCss")) return;
       const st = document.createElement("style"); st.id = "tpSomCss"; st.textContent = "#tpSomAviso,#tpSomDica{position:fixed;left:45%;top:calc(3px + env(safe-area-inset-top,0px));translate:-50% -8px;z-index:61;pointer-events:none;opacity:0;transition:opacity .2s,translate .2s;" +
         "background:#241912f2;border:2px solid #f2a93b;color:#f5e9d6;font:11px/1.25 'Pixelify Sans',system-ui,sans-serif;padding:3px 8px;white-space:nowrap;text-align:center;box-shadow:0 2px 0 #000}" +
-        "#tpSomDica{white-space:normal;width:max-content;max-width:min(86vw,330px);border-color:#7a5a36}#tpSomAviso.on,#tpSomDica.on{opacity:1;translate:-50% 0}"; document.head.appendChild(st); }
+        "#tpSomDica{top:27vh;left:50%;white-space:normal;font-size:14px;padding:8px 12px;width:max-content;max-width:min(86vw,330px);border-color:#7a5a36}#tpSomAviso.on,#tpSomDica.on{opacity:1;translate:-50% 0}"; document.head.appendChild(st); }
   // o som está ligado no jogo, a página está na frente e o motor está parado há mais de 0,7 s: avisa
   function somConfere() {
     clearTimeout(SOMF.to);
@@ -573,10 +573,13 @@
   function somDicaIphone() {
     try { if (SOMF.dica || !somLigado() || localStorage.getItem("tpDicaSilencio")) return;
       const ua = navigator.userAgent || ""; if (!(/iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1))) return;
+      // 22/12: só na tela inicial e sem painel aberto, no céu embaixo do título (antes cobria o ☰, as moedas e o placar). Fora dela, fica pra próxima vez.
+      const ti = document.getElementById("title"); if (!ti || ti.classList.contains("hide") || document.querySelector(".panel:not(.hide)")) return;
       SOMF.dica = true; localStorage.setItem("tpDicaSilencio", "1");
       const d = document.createElement("div"); d.id = "tpSomDica"; d.setAttribute("role", "status"); somCss();
       d.textContent = pt() ? "🔔 iPhone: no modo silencioso, o som do jogo não toca." : "🔔 iPhone: in silent mode, the game's sound won't play.";
       document.body.appendChild(d); requestAnimationFrame(() => d.classList.add("on")); setTimeout(() => d.remove(), 7000);
+      new MutationObserver((_, o) => { if (ti.classList.contains("hide")) { o.disconnect(); d.remove(); } }).observe(ti, { attributes: true, attributeFilter: ["class"] });   // começou a cavar: some
     } catch (e) {}
   }
   function somLiga() {
