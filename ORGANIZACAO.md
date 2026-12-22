@@ -54,6 +54,7 @@ Não "corrige" uma palavra que já existe em outra ("cadeia" não vira "cadeira"
 | `academico-sala.js` | Desafio Acadêmico: a sala de aula em pixel art (Naja professora, bichos alunos) |
 | `academico.js` | Desafio Acadêmico: o modo (matérias, tópicos, 5 vidas, ranking por matéria) e o botão na tela inicial |
 | `cavada-lado.js` | Cavada Lado a Lado (16/12): a cavada diária vendo os outros cavarem do lado (fantasmas de quem já jogou + quem está jogando ao vivo), a pista, a lista no cartão e a classificação no fim |
+| `musica.js` | música do menu, das camadas, da Velocidade e da Masmorra (22/12) |
 | `firebase.js` | conexão com o Firebase |
 
 ## Cuidado ao mexer
@@ -129,3 +130,11 @@ Pra desligar: `CAMADAS_VIVAS = false` no começo do arquivo.
   compartilhar do aparelho, com a imagem e o link do jogo; no computador abre o painel de antes.
 - **Tela inicial**: no celular saíram o botão do cenário e o atalho da Coleção (os dois estão no ☰). O aviso do modo silencioso
   do iPhone só aparece na tela inicial, embaixo do título.
+
+## Música e sons (22/12)
+Tudo é tocado na hora pelo navegador, nota por nota: não tem arquivo de áudio pra baixar.
+- **Música** (`js/musica.js`): um tema por parte do jogo, que troca sozinho conforme a toupeira desce. A melodia, os acordes e a bateria
+  de cada tema são texto simples no `TEMAS`, com a explicação no começo do arquivo. Naja Party e Roda da Toca ficam sem música de propósito (o chocalho é o aviso).
+  Pra desligar: `MUSICA_LIGADA = false`. Volume: `MUSICA_VOL`.
+- **Sons** (`SOM`, no `js/estado-e-som.js`): a pá soa diferente em cada camada (`PA_DA_CAMADA`). Quando criar uma camada nova, acrescente ela ali e no `TEMA_DA_CAMADA` do `musica.js`.
+- O jogador desliga só a música no menu ☰ (botão MÚSICA); o botão SOM desliga os dois.
