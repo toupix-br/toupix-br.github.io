@@ -26,8 +26,8 @@
     if (p == null || temItem(id) || V6.S.moedas < p) return clicaAntes.call(this, id);   // já tem (veste) ou não dá pra pagar (mostra quanto falta)
     pendente = id;
     $("v7cT").textContent = pt() ? "COMPRAR?" : "BUY?";
-    $("v7cP").innerHTML = (pt() ? `Comprar <b>${esc(V6.nomeItem(id))}</b> por 🪙 ${p}?` : `Buy <b>${esc(V6.nomeItem(id))}</b> for 🪙 ${p}?`)
-      + `<br><small>${pt() ? "Você fica com" : "You'll have"} 🪙 ${V6.S.moedas - p}</small>`;
+    $("v7cP").innerHTML = (pt() ? `Comprar <b>${esc(V6.nomeItem(id))}</b> por 🪙 ${fmtL(p)}?` : `Buy <b>${esc(V6.nomeItem(id))}</b> for 🪙 ${fmtL(p)}?`)
+      + `<br><small>${pt() ? "Você fica com" : "You'll have"} 🪙 ${fmtL(V6.S.moedas - p)}</small>`;
     $("v7cSim").textContent = pt() ? "SIM" : "YES"; $("v7cNao").textContent = pt() ? "NÃO" : "NO";
     box.classList.remove("hide"); $("v7cNao").focus();   // o foco fica no NÃO: Enter sem querer não compra
   };
