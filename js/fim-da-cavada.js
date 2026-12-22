@@ -46,10 +46,11 @@
       const sv = dens.reduce((b, d) => Math.abs(d[0] - meus) < Math.abs(b[0] - meus) ? d : b)[1], xv = X(meus);
       g.fillStyle = "#ff7a45"; g.fillRect(xv - 1, Y(sv), 2, base - Y(sv)); g.beginPath(); g.arc(xv, Y(sv), 4.5, 0, 7); g.fill(); g.lineWidth = 2; g.strokeStyle = "#2a2033"; g.stroke();
       g.fillStyle = FRACO; g.fillRect(x0, base, x1 - x0, 1);
-      for (let v = 0; v <= max; v += max > 600 ? 200 : 100) if (Math.abs(v - meus) > max / 14) t(String(v), X(v), base + 16, MUT, ui(15), "center");
-      t(`${pt() ? "VOCÊ" : "YOU"} · ${meus}`, xv, base + 16, "#ff7a45", ui(17), "center");
-      const pc = Math.round(todos.filter(v => v < meus).length / todos.length * 100);
-      tq(pt() ? `VOCÊ CAVOU MAIS QUE ${pc}% DOS ${todos.length} JOGADORES DE HOJE` : `YOU DUG DEEPER THAN ${pc}% OF TODAY'S ${todos.length} PLAYERS`, 24, base + 40, TX, disp(14), CW - 48, 20);
+      const vc = `${pt() ? "VOCÊ" : "YOU"} · ${meus}`; g.font = ui(17); const meiaVc = g.measureText(vc).width / 2;   // os números da régua não encostam no "VOCÊ"
+      for (let v = 0; v <= max; v += max > 600 ? 200 : 100) if (Math.abs(X(v) - xv) > meiaVc + 18) t(String(v), X(v), base + 16, MUT, ui(15), "center");
+      t(vc, xv, base + 16, "#ff7a45", ui(17), "center");
+      const media = Math.round(todos.reduce((s, v) => s + v, 0) / todos.length), dif = meus - media;   // a posição e a % ficam lá em cima (fim-respostas.js)
+      tq(pt() ? `MÉDIA DE HOJE: ${media} PTS · ${dif === 0 ? "VOCÊ FICOU BEM NELA" : `VOCÊ FEZ ${Math.abs(dif)} A ${dif > 0 ? "MAIS" : "MENOS"}`}` : `TODAY'S AVERAGE: ${media} PTS · ${dif === 0 ? "YOU'RE RIGHT ON IT" : `YOU SCORED ${Math.abs(dif)} ${dif > 0 ? "MORE" : "LESS"}`}`, 24, base + 40, TX, disp(14), CW - 48, 20);
     } else tq(todos ? (pt() ? "VOCÊ ESTÁ ENTRE OS PRIMEIROS A CAVAR HOJE · A CURVA APARECE COM 3 JOGADORES" : "YOU'RE AMONG TODAY'S FIRST DIGGERS · THE CURVE SHOWS UP AT 3 PLAYERS")
                  : (pt() ? "SEM INTERNET: A CURVA DO DIA NÃO CARREGOU" : "OFFLINE: TODAY'S CURVE DIDN'T LOAD"), 24, base - 40, MUT, ui(17), CW - 48, 22);
     // diário da cavada
@@ -69,7 +70,7 @@
   window.fimGrafico = async function(){
     const c = $("eGraf"); if (!c) return; const meus = score;
     show("eGraf", true); desenha(c, meus, null);
-    const todos = await pontosDoDia(meus); if (mode === "end") desenha(c, meus, todos);
+    const todos = await pontosDoDia(meus); if (mode === "end") { desenha(c, meus, todos); if (todos) dispatchEvent(new CustomEvent("diapontos", { detail:todos })); }   // o fim-respostas.js mostra a posição
   };
   const endGameV7 = endGame;
   endGame = function(){ endGameV7.apply(this, arguments); try { if (!free && !comp && !race) fimGrafico(); else show("eGraf", false); } catch (e) { console.error("fim gráfico", e); } };

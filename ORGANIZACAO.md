@@ -54,6 +54,7 @@ Não "corrige" uma palavra que já existe em outra ("cadeia" não vira "cadeira"
 | `academico-sala.js` | Desafio Acadêmico: a sala de aula em pixel art (Naja professora, bichos alunos) |
 | `academico.js` | Desafio Acadêmico: o modo (matérias, tópicos, 5 vidas, ranking por matéria) e o botão na tela inicial |
 | `cavada-lado.js` | Cavada Lado a Lado (16/12): a cavada diária vendo os outros cavarem do lado (fantasmas de quem já jogou + quem está jogando ao vivo), a pista, a lista no cartão e a classificação no fim |
+| `fim-respostas.js` | fim da Cavada do Dia: a sua posição, as mais raras de hoje e o que os outros responderam em cada pergunta (22/12) |
 | `firebase.js` | conexão com o Firebase |
 
 ## Cuidado ao mexer
@@ -129,3 +130,11 @@ Pra desligar: `CAMADAS_VIVAS = false` no começo do arquivo.
   compartilhar do aparelho, com a imagem e o link do jogo; no computador abre o painel de antes.
 - **Tela inicial**: no celular saíram o botão do cenário e o atalho da Coleção (os dois estão no ☰). O aviso do modo silencioso
   do iPhone só aparece na tela inicial, embaixo do título.
+
+## Tela de resultado da Cavada do Dia (22/12)
+- `js/fim-respostas.js` + `css/fim-respostas.css`. A **posição** sai dos pontos que já iam pra `dia/<n>` (o `fim-da-cavada.js` busca e avisa).
+- **Respostas dos outros**: cada aparelho manda as suas uma vez por dia pra `lado/<dia>-<idioma>-<código das perguntas>/<aparelho>`, o mesmo lugar e as
+  mesmas regras da Cavada Lado a Lado, sempre com o nome "Toupeira" (ninguém sabe quem respondeu o quê).
+  **Só funciona com o `database.rules.json` publicado no console do Firebase.** Sem isso, cada pergunta mostra respostas mais fundas que existiam.
+- Só aparece resposta que o jogo reconhece (o texto e a raridade saem da nossa lista). Assim ninguém consegue escrever besteira na tela dos outros.
+- **Masmorra**: a bandeira "ANDAR N" fica logo embaixo dos corações (`layout().bandeira`, no `masmorra-cena.js`) e a caixa da pergunta começa embaixo dela (`--masmQpY`).

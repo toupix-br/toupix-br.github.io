@@ -362,7 +362,7 @@
   @media (max-width:560px) {
     #bar.pula { grid-template-columns:48px 1fr auto auto; } #bSkip { height:48px; padding:0 8px; }
     #oRank { top:auto; bottom:150px; right:10px; width:min(210px, 52vw); font-size:12px; padding:6px 8px; }
-    body.masmorra #oRank { top:calc(var(--masmPortaY, 386px) - 8px); bottom:auto; transform:translateY(-100%); max-height:calc(var(--masmPortaY, 386px) - 230px); overflow:auto; }
+    body.masmorra #oRank { top:calc(var(--masmPortaY, 386px) - 8px); bottom:auto; transform:translateY(-100%); max-height:calc(var(--masmPortaY, 386px) - var(--masmQpY, 94px) - 156px); overflow:auto; }
     /* tela baixa: não sobra parede entre a pergunta e as portas; o ranking usa a parede toda na escolha da porta e some enquanto a pergunta está aberta */
     body.masmorra.masmBaixa #oRank { max-height:calc(var(--masmPortaY, 386px) - 64px); }
     body.masmorra.masmBaixa:has(#qp:not(.hide)) #oRank { visibility:hidden; }
@@ -528,6 +528,7 @@
   /* 30/11: Masmorra com cena própria: some o cenário da cavada; a cena (#masmCena) fica por baixo da pergunta, da resposta e do placar */
   body.masmorra #cv, body.masmorra #hud, body.masmorra #banner { visibility:hidden; }
   #masmCena { z-index:3 !important; }
+  body.masmorra #qp { top:var(--masmQpY, 94px); padding-top:12px; }   /* 22/12: embaixo da bandeira "ANDAR N", sem tampar */
   body.v8indo #cv { transform:scale(2.3); filter:brightness(.55); }
   body.v8indo #title, body.v8indo #titleBtns, body.v8indo #tools, body.v8indo #end { opacity:0; transition:opacity .2s; }
   #v6loja { top:0; left:0; right:0; bottom:0; width:auto; max-height:none; transform:none; padding:0; border:0; box-shadow:none; background:#160d09; overflow:hidden; z-index:20;

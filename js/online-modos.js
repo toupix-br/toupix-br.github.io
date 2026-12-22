@@ -105,7 +105,7 @@ function velCenaAtualiza(r){   // só LÊ a sala: pontos, quem já respondeu nes
 }
 const masmLiga = () => { document.body.classList.add("masmorra"); MASM_CENA.mostra(true); MASM_CENA.redimensiona(innerWidth, innerHeight); masmPosRank(); };
 // no celular o ranking fica na parede, logo acima das portas (embaixo fica a toupeira): guarda a altura do topo das portas
-const masmPosRank = () => { try { const y = MASM_CENA.layout(innerWidth, innerHeight).portas[0].y; document.body.style.setProperty("--masmPortaY", y + "px"); document.body.classList.toggle("masmBaixa", y - 230 < 90); } catch (e) {} };
+const masmPosRank = () => { try { const L = MASM_CENA.layout(innerWidth, innerHeight), y = L.portas[0].y, qp = L.bandeira.y + L.bandeira.h + 14, st = document.body.style; st.setProperty("--masmPortaY", y + "px"); st.setProperty("--masmQpY", qp + "px"); document.body.classList.toggle("masmBaixa", y - qp - 156 < 90); } catch (e) {} };
 addEventListener("resize", () => { if (document.body.classList.contains("masmorra")) masmPosRank(); });
 /* ----- MASMORRA 2 (07/12): todo mundo no MESMO andar. O celular do LÍDER roda a regra (masmorra-juntos.js) e grava em game.m;
    cada celular só segue game.m e grava o próprio live/ID/c = { g, d, n, x, p:{a,i,t} pedido de porta, r:{a,k,t} resultado, ap aparência }.

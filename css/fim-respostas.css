@@ -1,0 +1,26 @@
+/* 22/12: tela de resultado da Cavada do Dia: posição, as mais raras de hoje e o que os outros responderam (js/fim-respostas.js) */
+body.fimDia #eLayer { display:none; }   /* a régua logo abaixo já diz a profundidade e a camada */
+#frPos { margin:10px auto 4px; padding:9px 14px 8px; border:2px solid var(--gold); background:#ffd25714; display:grid; gap:3px; justify-items:center; width:fit-content; max-width:100%; }
+#frPos[hidden], #frRaras[hidden] { display:none; }
+#frPos span { font-family:var(--display); font-size:15px; letter-spacing:1px; color:var(--cream); } #frPos b { color:var(--gold); font-size:22px; }
+#frPos b i { font-style:normal; font-family:Rubik, system-ui, sans-serif; font-weight:700; }   /* o º da fonte pixel parece um + */
+#frPos small { color:var(--muted); font-size:14px; }
+#frRaras { margin:4px 0 18px; padding:12px 14px 6px; background:#120c0899; border:2px solid var(--line); text-align:left; }
+#frRaras h3 { margin:0 0 6px; font-family:var(--display); font-size:12px; letter-spacing:2px; font-weight:400; color:var(--gold); }
+#frRaras ol { list-style:none; margin:0; padding:0; }
+#frRaras li { display:flex; justify-content:space-between; gap:10px; padding:7px 0; border-top:2px dashed var(--line); font-size:var(--fs); }
+#frRaras li > span { min-width:0; overflow-wrap:anywhere; } #frRaras li.eu > span:first-child { color:var(--gold); }
+#frRaras small { display:block; color:var(--muted); font-size:.72em; margin-top:2px; }
+#frRaras .frD { text-align:right; flex:none; } #frRaras .frD b { font-family:var(--display); font-size:12px; letter-spacing:1px; font-weight:400; }
+/* pergunta por pergunta */
+#eLog li:has(details) { flex-wrap:wrap; row-gap:2px; } #eLog li:has(details) > span { flex:1 1 0; overflow-wrap:anywhere; }
+#eLog .frN { color:var(--cream); } #eLog .frN.unica { color:var(--gold); }
+#eLog details { flex:1 0 100%; font-size:15px; }
+#eLog summary { cursor:pointer; color:var(--amber); font-size:14px; padding:6px 0; list-style:none; } #eLog summary::-webkit-details-marker { display:none; }
+#eLog summary::before { content:"▸ "; } #eLog details[open] summary::before { content:"▾ "; }
+#eLog .frT { font-family:var(--display); font-size:10px; letter-spacing:2px; color:var(--muted); margin:6px 0 4px; }
+#eLog .frL { position:relative; display:flex; justify-content:space-between; gap:8px; padding:5px 8px; margin-bottom:4px; background:#120c0899; }
+#eLog .frL i { position:absolute; inset:0 auto 0 0; background:#f2a93b38; } #eLog .frL.eu i { background:#ff5a3666; }
+#eLog .frL span { position:relative; font-size:inherit; overflow-wrap:anywhere; } #eLog .frL em { position:relative; font-style:normal; color:var(--muted); }
+#eLog .frR { display:flex; align-items:baseline; gap:10px; padding:4px 8px; } #eLog .frR span { flex:1; font-size:inherit; overflow-wrap:anywhere; } #eLog .frR small { margin:0; font-size:13px; }
+body.contraste #frPos, body.contraste #frRaras, body.contraste #eLog .frL { background:#000; }
