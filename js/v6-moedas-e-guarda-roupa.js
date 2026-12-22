@@ -13,8 +13,8 @@ var V6 = (() => {
 
   /* ---------- textos (en + pt) ---------- */
   Object.assign(STR.en, {
-    v6Loja:"🧥 WARDROBE", v6Conq:"🏆 REWARDS", v6Tut:"🎓 TUTORIAL", v6Skip:"SKIP", v6Next:"NEXT ▸", v6Go:"▼ START DIGGING",
-    v6ConqHelp:"Finish digs to earn coins. Coins buy clothes, hats and other animals in the wardrobe.",
+    v6Loja:"🧥 WARDROBE", v6Conq:"🏆 ACHIEVEMENTS", v6Tut:"🎓 TUTORIAL", v6Skip:"SKIP", v6Next:"NEXT ▸", v6Go:"▼ START DIGGING",
+    v6ConqHelp:"Each achievement pays coins once. Coins buy clothes, hats and other animals in the wardrobe.", v6ConqN:"{a} of {b} done",
     v6ShareT:"SHARE YOUR DIG", v6ShSend:"SHARE", v6ShSave:"SAVE IMAGE", v6ShCopy:"COPY IMAGE", v6ShText:"COPY TEXT",
     v6Saved:"Image saved.", v6Copied:"Copied.", v6NoCopy:"This browser can't copy images. Use SAVE IMAGE.", v6Making:"drawing your dig…",
     v6Use:"WEARING", v6Have:"TAP TO WEAR", v6Poor:"You need {n} more coins.", v6Bought:"Bought: {x}.",
@@ -22,7 +22,7 @@ var V6 = (() => {
     v6Earn:"+{n} coins", v6EarnDig:"this dig", v6EarnDay:"first dig of the day", v6EarnRec:"new record", v6Chest:"buried chest", v6Layer:"new layer: {x}",
     v6RecNew:"NEW RECORD!", v6Rec:"record", v6Avg:"average", v6You:"you",
     v6R1:"You dug <b>{m} m</b>, down to the <b>{layer}</b>.", v6R2:" Only <b>{f} m</b> to reach {next}.", v6R3:" That is <b>{p}%</b> of the way to the core.", v6R4:" You went past the core!",
-    v6Ach:"REWARD UNLOCKED · {x}", v6Img1:"DAILY DIG #{n}", v6ImgFree:"FREE DIG · {n} prompts", v6ImgComp:"COMPETITIVE", v6ImgStreak:"{n}-day streak", v6ImgBest:"best answer",
+    v6Ach:"ACHIEVEMENT UNLOCKED · {x}", v6Img1:"DAILY DIG #{n}", v6ImgFree:"FREE DIG · {n} prompts", v6ImgComp:"COMPETITIVE", v6ImgStreak:"{n}-day streak", v6ImgBest:"best answer",
     v6T1:"ONE PROMPT, MANY ANSWERS", v6P1:"Every prompt has lots of right answers. You type just one.",
     v6T2:"OBVIOUS DIGS LITTLE", v6P2:"The answer everybody thinks of is COMMON: it digs only a few metres.",
     v6T3:"WEIRD DIGS DEEP", v6P3:"The answer almost nobody remembers is worth much more. The rarer, the deeper.",
@@ -31,14 +31,11 @@ var V6 = (() => {
       capacete:"Mining helmet", capAzul:"Blue helmet", capRosa:"Pink helmet", capVerde:"Green helmet", festa:"Party hat", gorro:"Beanie", cowboy:"Cowboy hat", cartola:"Top hat", coroa:"Crown",
       semRosto:"Nothing", oculos:"Sunglasses", bigode:"Moustache", semExtra:"Nothing", cachecol:"Scarf", gravata:"Bow tie", mochila:"Backpack", capa:"Cape",
       semRoupa:"Nothing", camisa:"Red shirt", listrada:"Striped shirt", macacao:"Overalls", smoking:"Tuxedo",
-      nClassica:"Classic", nCoral:"Coral", nEsmeralda:"Emerald", nGelo:"Ice", nAlbina:"Albino", nReal:"Royal", nSem:"Nothing", nOculos:"Sunglasses", nCartola:"Top hat", nCoroa:"Crown" },
-    v6Conqs:{ c1:["First dig","Finish one dig"], m1:["1,000 m","Dig 1,000 m in one go"], m3:["3,000 m","Dig 3,000 m in one go"], m5:["5,000 m","Dig 5,000 m in one go"], m7:["Other side","Dig 7,500 m in one go"],
-      t4:["Legendary","Find a LEGENDARY answer"], t5:["Ultra","Find an ULTRA answer"], s3:["3 in a row","3-day streak"], s7:["A whole week","7-day streak"],
-      g50:["Collector","50 answers in your collection"], g200:["Museum","200 answers in your collection"], b5:["Treasure hunter","Open 5 buried chests"], l7:["To the core","Reach the core"] }
+      nClassica:"Classic", nCoral:"Coral", nEsmeralda:"Emerald", nGelo:"Ice", nAlbina:"Albino", nReal:"Royal", nSem:"Nothing", nOculos:"Sunglasses", nCartola:"Top hat", nCoroa:"Crown" }
   });
   Object.assign(STR.pt, {
-    v6Loja:"🧥 GUARDA-ROUPA", v6Conq:"🏆 RECOMPENSAS", v6Tut:"🎓 TUTORIAL", v6Skip:"PULAR", v6Next:"PRÓXIMO ▸", v6Go:"▼ COMEÇAR A CAVAR",
-    v6ConqHelp:"Termine cavadas para ganhar moedas. As moedas compram roupas, chapéus e outros bichos no guarda-roupa.",
+    v6Loja:"🧥 GUARDA-ROUPA", v6Conq:"🏆 CONQUISTAS", v6Tut:"🎓 TUTORIAL", v6Skip:"PULAR", v6Next:"PRÓXIMO ▸", v6Go:"▼ COMEÇAR A CAVAR",
+    v6ConqHelp:"Cada conquista paga moedas uma vez. As moedas compram roupas, chapéus e outros bichos no guarda-roupa.", v6ConqN:"{a} de {b} feitas",
     v6ShareT:"COMPARTILHE SUA CAVADA", v6ShSend:"COMPARTILHAR", v6ShSave:"SALVAR IMAGEM", v6ShCopy:"COPIAR IMAGEM", v6ShText:"COPIAR TEXTO",
     v6Saved:"Imagem salva.", v6Copied:"Copiado.", v6NoCopy:"Este navegador não copia imagem. Use SALVAR IMAGEM.", v6Making:"desenhando sua cavada…",
     v6Use:"EM USO", v6Have:"TOQUE PARA USAR", v6Poor:"Faltam {n} moedas.", v6Bought:"Comprado: {x}.",
@@ -46,7 +43,7 @@ var V6 = (() => {
     v6Earn:"+{n} moedas", v6EarnDig:"desta cavada", v6EarnDay:"primeira cavada do dia", v6EarnRec:"recorde novo", v6Chest:"baú enterrado", v6Layer:"camada nova: {x}",
     v6RecNew:"RECORDE NOVO!", v6Rec:"recorde", v6Avg:"média", v6You:"você",
     v6R1:"Você cavou <b>{m} m</b> e chegou em: <b>{layer}</b>.", v6R2:" Faltaram só <b>{f} m</b> para {next}.", v6R3:" Isso é <b>{p}%</b> do caminho até o núcleo.", v6R4:" Você passou do núcleo!",
-    v6Ach:"RECOMPENSA LIBERADA · {x}", v6Img1:"CAVADA DO DIA #{n}", v6ImgFree:"CAVADA LIVRE · {n} perguntas", v6ImgComp:"COMPETITIVO", v6ImgStreak:"{n} dias seguidos", v6ImgBest:"melhor resposta",
+    v6Ach:"CONQUISTA LIBERADA · {x}", v6Img1:"CAVADA DO DIA #{n}", v6ImgFree:"CAVADA LIVRE · {n} perguntas", v6ImgComp:"COMPETITIVO", v6ImgStreak:"{n} dias seguidos", v6ImgBest:"melhor resposta",
     v6T1:"UMA PERGUNTA, MUITAS RESPOSTAS", v6P1:"Toda pergunta tem várias respostas certas. Você digita só uma.",
     v6T2:"O ÓBVIO CAVA POUCO", v6P2:"A resposta que todo mundo pensa é COMUM: cava só alguns metros.",
     v6T3:"O ESTRANHO CAVA FUNDO", v6P3:"A resposta que quase ninguém lembra vale muito mais. Quanto mais rara, mais fundo.",
@@ -55,10 +52,7 @@ var V6 = (() => {
       capacete:"Capacete de mina", capAzul:"Capacete azul", capRosa:"Capacete rosa", capVerde:"Capacete verde", festa:"Chapéu de festa", gorro:"Gorro", cowboy:"Chapéu de cowboy", cartola:"Cartola", coroa:"Coroa",
       semRosto:"Nada", oculos:"Óculos escuros", bigode:"Bigode", semExtra:"Nada", cachecol:"Cachecol", gravata:"Gravata borboleta", mochila:"Mochila", capa:"Capa",
       semRoupa:"Nada", camisa:"Camisa vermelha", listrada:"Camisa listrada", macacao:"Macacão", smoking:"Smoking",
-      nClassica:"Clássica", nCoral:"Coral", nEsmeralda:"Esmeralda", nGelo:"Gelo", nAlbina:"Albina", nReal:"Real", nSem:"Nada", nOculos:"Óculos escuros", nCartola:"Cartola", nCoroa:"Coroa" },
-    v6Conqs:{ c1:["Primeira cavada","Termine uma cavada"], m1:["1.000 m","Cave 1.000 m de uma vez"], m3:["3.000 m","Cave 3.000 m de uma vez"], m5:["5.000 m","Cave 5.000 m de uma vez"], m7:["Outro lado","Cave 7.500 m de uma vez"],
-      t4:["Lendária","Ache uma resposta LENDÁRIA"], t5:["Ultra","Ache uma resposta ULTRA"], s3:["3 seguidas","3 dias seguidos"], s7:["Semana inteira","7 dias seguidos"],
-      g50:["Colecionador","50 respostas na coleção"], g200:["Museu","200 respostas na coleção"], b5:["Caça-tesouros","Abra 5 baús enterrados"], l7:["Até o núcleo","Chegue no núcleo"] }
+      nClassica:"Clássica", nCoral:"Coral", nEsmeralda:"Esmeralda", nGelo:"Gelo", nAlbina:"Albina", nReal:"Real", nSem:"Nada", nOculos:"Óculos escuros", nCartola:"Cartola", nCoroa:"Coroa" }
   });
 
   /* ---------- itens ---------- */
@@ -162,21 +156,21 @@ var V6 = (() => {
   });
   // grupos do guarda-roupa: [chave em S.uso, [[id, preço], ...]] — o primeiro de cada grupo é de graça e é o padrão
   const GRUPOS = [
-    ["bicho",   [["toupeira",0],["toupmarrom",100],["tatu",150],["coelho",200],["raposa",250],["texugo",250],["pinguim",300]]],
-    ["chapeu",  [["capacete",0],["capAzul",40],["capRosa",40],["capVerde",40],["festa",80],["gorro",100],["cowboy",120],["cartola",160],["coroa",400]]],
+    ["bicho",   [["toupeira",0],["toupmarrom",300],["tatu",400],["coelho",500],["raposa",600],["texugo",600],["pinguim",900]]],
+    ["chapeu",  [["capacete",0],["capAzul",40],["capRosa",40],["capVerde",40],["festa",80],["gorro",100],["cowboy",120],["cartola",160],["coroa",1200]]],
     ["rosto",   [["semRosto",0],["bigode",60],["oculos",90]]],
     ["extra",   [["semExtra",0],["gravata",60],["cachecol",70],["mochila",110],["capa",150]]],
-    ["roupa",   [["semRoupa",0],["camisa",50],["listrada",80],["macacao",120],["smoking",200]]],
-    ["najaCor", [["nClassica",0],["nCoral",120],["nEsmeralda",120],["nGelo",160],["nAlbina",200],["nReal",300]]],
-    ["najaTopo",[["nSem",0],["nOculos",100],["nCartola",150],["nCoroa",250]]],
-    ["najaEst", [["nLisa",0],["nListrada",120],["nPintada",150],["nBrilho",200],["nFantasma",250],["nArco",400],["nFogo",450]]]   // 18/12: estampa da naja (desenhos em js/naja-estilos.js)
+    ["roupa",   [["semRoupa",0],["camisa",50],["listrada",80],["macacao",120],["smoking",300]]],
+    ["najaCor", [["nClassica",0],["nCoral",120],["nEsmeralda",120],["nGelo",160],["nAlbina",400],["nReal",700]]],
+    ["najaTopo",[["nSem",0],["nOculos",100],["nCartola",150],["nCoroa",700]]],
+    ["najaEst", [["nLisa",0],["nListrada",120],["nPintada",150],["nBrilho",400],["nFantasma",600],["nArco",1200],["nFogo",1500]]]   // 18/12: estampa da naja (desenhos em js/naja-estilos.js)
   ];
-  { const mais = { bicho:[["capivara",300],["gato",250],["caramelo",250],["sapo",300],["coruja",350],["jabuti",350],["panda",450],["dino",600]],
-      chapeu:[["capRoxo",40],["capPreto",60],["bone",70],["palha",90],["chef",110],["noel",130],["pirata",180],["viking",220],["mago",260],["pescador",90]],   // 18/12: chapéu de pescador
+  { const mais = { bicho:[["capivara",1000],["gato",600],["caramelo",600],["sapo",900],["coruja",1100],["jabuti",1100],["panda",1500],["dino",2500]],
+      chapeu:[["capRoxo",40],["capPreto",60],["bone",70],["palha",90],["chef",110],["noel",130],["pirata",300],["viking",400],["mago",500],["pescador",90]],   // 18/12: chapéu de pescador
       rosto:[["grau",50],["tapaOlho",70],["monoculo",110],["palhaco",80],["mascara",120],["coracao",90],["snorkel",100]],   // 18/12: 2 novos
-      extra:[["colar",90],["medalha",100],["asas",220],["jetpack",280],["pochete",80],["picareta",120],["boia",130],["violao",160]],   // 18/12: 4 novos
-      roupa:[["brasil",100],["pijama",90],["havaiana",110],["couro",150],["heroi",180],["armadura",240],["abada",110]],   // 18/12: abadá
-      najaCor:[["nRosa",140],["nNoite",180],["nLava",220],["nOuro",350]], najaTopo:[["nLaco",80],["nBone",100],["nFesta",120],["nGorro",90],["nPalha",90],["nFone",110],["nFlores",110],["nChifres",130],["nAureola",160]] };   // 18/12: 6 chapéus novos (js/naja-estilos.js)
+      extra:[["colar",90],["medalha",100],["asas",600],["jetpack",800],["pochete",80],["picareta",120],["boia",130],["violao",160]],   // 18/12: 4 novos
+      roupa:[["brasil",100],["pijama",90],["havaiana",110],["couro",150],["heroi",300],["armadura",500],["abada",110]],   // 18/12: abadá
+      najaCor:[["nRosa",140],["nNoite",180],["nLava",500],["nOuro",1000]], najaTopo:[["nLaco",80],["nBone",100],["nFesta",120],["nGorro",90],["nPalha",90],["nFone",110],["nFlores",110],["nChifres",130],["nAureola",160]] };   // 18/12: 6 chapéus novos (js/naja-estilos.js)
     GRUPOS.forEach(([k, lista]) => (mais[k] || []).forEach(it => lista.push(it))); }
   const padrao = k => GRUPOS.find(g => g[0] === k)[1][0][0];
   const emUso = (k, uso = S.uso) => { const id = uso[k], g = GRUPOS.find(x => x[0] === k)[1]; return g.some(x => x[0] === id) && (tem(id) || id === padrao(k) || uso !== S.uso) ? id : padrao(k); };
@@ -189,7 +183,15 @@ var V6 = (() => {
      Agora ganhou (só cresce) e os itens (soma dos dois celulares) se juntam certo, e o saldo é recalculado. */
   if (!S.gratis || typeof S.gratis !== "object") S.gratis = {};
   const precoDe = id => { for (const g of GRUPOS) { const it = g[1].find(x => x[0] === id); if (it) return it[1]; } return 0; };
-  const gasto = () => Object.keys(S.itens).reduce((n, id) => n + (S.itens[id] && !S.gratis[id] ? precoDe(id) : 0), 0);
+  /* 22/12: PREÇOS NOVOS (os bichos ficaram mais caros, pra ter o que conquistar). Quem já tinha comprado não paga a diferença:
+     cada compra guarda em S.pago quanto custou no dia, e o que foi comprado antes disso vale o preço antigo (PRECO_ANTES).
+     Mudou um preço de novo? O que já foi comprado está em S.pago e não muda. Item fora desta lista e sem S.pago conta o preço de hoje.
+     Os 8 bichos do bichos-chibi.js contam 0: até 22/12 o jogo esquecia de descontar eles ao abrir, então o saldo que a pessoa via já era sem eles. */
+  const PRECO_ANTES = { toupmarrom:100, tatu:150, coelho:200, raposa:250, texugo:250, gato:250, caramelo:250, pinguim:300, sapo:300, capivara:300, coruja:350, jabuti:350, panda:450, dino:600, coroa:400, viking:220, mago:260, pirata:180, asas:220, jetpack:280, armadura:240, heroi:180, smoking:200, nAlbina:200, nReal:300, nLava:220, nOuro:350, nCoroa:250, nBrilho:200, nFantasma:250, nArco:400, nFogo:450,
+    preguica:0, tucano:0, tamandua:0, mico:0, onca:0, boto:0, unicornio:0, dragao:0 };
+  if (!S.pago || typeof S.pago !== "object") S.pago = {};
+  const pagou = id => typeof S.pago[id] === "number" ? S.pago[id] : id in PRECO_ANTES ? PRECO_ANTES[id] : precoDe(id);
+  const gasto = () => Object.keys(S.itens).reduce((n, id) => n + (S.itens[id] && !S.gratis[id] ? pagou(id) : 0), 0);
   const acerta = () => { S.moedas = Math.max(0, Math.round(S.ganhou - gasto())); };
   if (typeof S.ganhou !== "number") S.ganhou = (+S.moedas || 0) + gasto();           // quem já tinha: o saldo de hoje continua igual
   { const copia = ler(SELO, null), boa = c => !!c && typeof c.g === "number" && c.s === selo(c.g);   // 14/12: confere o selo (ver SELO, lá em cima)
@@ -661,21 +663,33 @@ var V6 = (() => {
   function ganha(n){ n = Math.max(0, Math.round(n)); if (!n) return 0; S.ganhou += n; acerta(); salva(); moedasUI(true); return n; }
   function toast(txt){ const t = document.createElement("div"); t.className = "v6toast"; t.textContent = txt; $("v6toasts").appendChild(t); setTimeout(() => t.remove(), 3500); }
 
-  /* ---------- conquistas ---------- */
-  const CONQ = [["c1","⛏️",20],["m1","📏",30],["m3","🧊",60],["m5","🌋",120],["m7","🌍",250],["t4","🟨",50],["t5","🌈",150],["s3","🔥",60],["s7","📅",150],["g50","💎",80],["g200","🏛️",200],["b5","💰",60],["l7","☄️",150]];
+  /* ---------- conquistas (a lista, os prêmios e os textos ficam em js/conquistas.js) ---------- */
   const gemas = () => Object.values(COL).reduce((n, l) => n + (Array.isArray(l) ? l.length : 0), 0);
-  function confereConq(fundo, tiers){
-    const seq = Math.max(EST.maxSeq || 0, seqAtual()), g = gemas();
-    const vale = { c1:true, m1:fundo >= 1000, m3:fundo >= 3000, m5:fundo >= 5000, m7:fundo >= 7500, t4:tiers.includes(4) || (EST.tiers[4] || 0) > 0, t5:tiers.includes(5) || (EST.tiers[5] || 0) > 0,
-      s3:seq >= 3, s7:seq >= 7, g50:g >= 50, g200:g >= 200, b5:S.baus >= 5, l7:S.camadas >= LAYERS.findIndex(L => L.name === "CORE") };
-    const novas = [];
-    CONQ.forEach(([id, , premio]) => { if (vale[id] && !S.conq[id]) { S.conq[id] = hoje; S.ganhou += premio; novas.push([id, premio]); } });
+  const textoConq = id => { const c = CONQ.find(x => x.id === id); return c[CFG.lang === "en" ? "en" : "pt"]; };
+  // o que o jogo já guarda sobre a pessoa; fundo e lista de respostas só vêm no fim de uma cavada
+  function fatos(fundo = 0, dia = null){
+    const rec = ler("digAcad1", {}).rec, notas = rec && typeof rec === "object" ? Object.values(rec).map(r => +(r && r.a) || 0) : [];
+    const meus = k => GRUPOS.find(g => g[0] === k)[1].filter(it => it[1] > 0 && S.itens[it[0]]).length;
+    return { cavadas:Math.max(S.n, EST.jogos || 0), fundo:Math.max(fundo, S.rec, EST.melhor || 0), total:Math.max(S.soma, EST.soma || 0), camada:S.camadas, baus:S.baus,
+      seq:Math.max(EST.maxSeq || 0, seqAtual()), gemas:gemas(), tiers:EST.tiers, comp:EST.compMelhor || 0, dia:dia || [],
+      acadMax:Math.max(0, ...notas), acadMat:notas.filter(n => n > 0).length, bichos:meus("bicho"), itens:GRUPOS.reduce((n, [k]) => n + meus(k), 0) };
+  }
+  function confereConq(fundo, dia){
+    const F = fatos(fundo, dia), novas = [];
+    CONQ.forEach(c => { if (!S.conq[c.id] && c.tem(F) >= c.meta) { S.conq[c.id] = hoje; S.ganhou += c.premio; novas.push([c.id, c.premio]); } });
     if (novas.length) { acerta(); salva(); moedasUI(true); }
     return novas;
   }
+  function avisaConq(novas){
+    if (novas.length) toast("🏆 " + tr("v6Ach", { x:novas.slice(0, 2).map(([id]) => textoConq(id)[0]).join(" · ") + (novas.length > 2 ? " +" + (novas.length - 2) : "") }) + " · +" + fmtL(novas.reduce((n, x) => n + x[1], 0)) + " 🪙");
+  }
   function abreConq(){
-    escondePaineis(); moedasUI();
-    $("v6conqL").innerHTML = CONQ.map(([id, ic, premio]) => { const [n, d] = L10("v6Conqs")[id]; return `<li class="${S.conq[id] ? "ok" : ""}"><span>${S.conq[id] ? ic : "🔒"}</span><div><b>${esc(n)}</b><small>${esc(d)}</small></div><em>+${premio} 🪙</em></li>`; }).join("");
+    escondePaineis(); avisaConq(confereConq()); moedasUI();
+    const F = fatos(), en = CFG.lang === "en", feitas = CONQ.filter(c => S.conq[c.id]).length;
+    $("v6conqL").innerHTML = `<li class="tot"><div><b>${tr("v6ConqN", { a:feitas, b:CONQ.length })}</b><i class="v6barra"><u style="width:${feitas / CONQ.length * 100}%"></u></i></div></li>` + CONQ_GRUPOS.map(([g, pt, ing]) => `<li class="grupo"><h3>${en ? ing : pt}</h3></li>` + CONQ.filter(c => c.grupo === g).map(c => {
+      const ok = !!S.conq[c.id], [n, d] = textoConq(c.id), v = Math.min(c.tem(F), c.meta);
+      const barra = ok || c.meta < 2 ? "" : `<i class="v6barra"><u style="width:${v / c.meta * 100}%"></u></i><small class="v6quanto">${fmtL(v)} / ${fmtL(c.meta)}</small>`;
+      return `<li class="${ok ? "ok" : ""}"><span>${ok ? c.ic : "🔒"}</span><div><b>${esc(n)}</b><small>${esc(d)}</small>${barra}</div><em>${ok ? "✓" : "+" + fmtL(c.premio) + " 🪙"}</em></li>`; }).join("")).join("");
     show("v6conqP", true); $("v6conqP").scrollTop = 0; $("v6conqX").focus();
   }
 
@@ -698,7 +712,7 @@ var V6 = (() => {
       const usando = emUso(grupo) === id, meu = tem(id), b = document.createElement("button"); b.type = "button"; b.dataset.item = id;
       b.className = "v6item" + (usando ? " uso" : meu ? " tem" : S.moedas < preco ? " caro" : "");
       b.appendChild(miniatura(grupo, id));
-      const n = document.createElement("b"); n.textContent = nomeItem(id); const p = document.createElement("small"); p.textContent = usando ? tr("v6Use") : meu ? tr("v6Have") : "🪙 " + preco;
+      const n = document.createElement("b"); n.textContent = nomeItem(id); const p = document.createElement("small"); p.textContent = usando ? tr("v6Use") : meu ? tr("v6Have") : "🪙 " + fmtL(preco);
       b.appendChild(n); b.appendChild(p); box.appendChild(b);
     });
     show("v6loja", true);
@@ -707,12 +721,12 @@ var V6 = (() => {
     const [grupo, lista] = GRUPOS[aba], it = lista.find(x => x[0] === id); if (!it) return;
     if (!tem(id)) {
       if (S.moedas < it[1]) { $("v6lojaMsg").textContent = tr("v6Poor", { n:it[1] - S.moedas }); SOM.erro(); return; }
-      S.itens[id] = 1; acerta(); $("v6lojaMsg").textContent = tr("v6Bought", { x:nomeItem(id) }); SOM.pousa(3);
+      S.itens[id] = 1; S.pago[id] = it[1]; acerta(); $("v6lojaMsg").textContent = tr("v6Bought", { x:nomeItem(id) }); SOM.pousa(3);
     } else { $("v6lojaMsg").textContent = ""; SOM.clique(); }
-    S.uso[grupo] = id; salva(); veste(); pintaNaja(); abreLoja();
+    S.uso[grupo] = id; salva(); veste(); pintaNaja(); abreLoja(); avisaConq(confereConq());
   }
 
-  return { mergulho, aluno, S, tem, salva, calmo, bicho, veste, naja0, najaVestida, pintaNaja, moedasUI, ganha, toast, CONQ, confereConq, abreConq, abreLoja, clicaItem, emUso, nomeItem, gemas, GRUPOS, previa };
+  return { mergulho, aluno, S, tem, salva, calmo, bicho, veste, naja0, najaVestida, pintaNaja, moedasUI, ganha, toast, confereConq, avisaConq, textoConq, abreConq, abreLoja, clicaItem, emUso, nomeItem, gemas, GRUPOS, previa };
 })();
 /* ================= v6 (parte 2): régua de desempenho, imagem de compartilhar, volta à superfície, intro, tutorial, cenário e animações ================= */
 (() => {
@@ -754,18 +768,18 @@ var V6 = (() => {
       $("eLayer").after(c, t); const g = document.createElement("div"); g.id = "v6ganho"; $("eGrid").after(g);
     }
     if (!R) {   // paga uma vez só por cavada (trocar de idioma redesenha, não paga de novo)
-      const tiers = log.filter(Boolean).map(l => l.t), ant = { rec:S.rec, n:S.n, med:S.n ? S.soma / S.n : 0 };
+      const doDia = !free && !race && !comp ? log : null, ant = { rec:S.rec, n:S.n, med:S.n ? S.soma / S.n : 0 };
       const base = score > 0 ? Math.max(1, Math.round(score / 10)) : 0, dia = !free && !race && S.diaBonus !== hoje ? 25 : 0, novoRec = fundo > S.rec && S.n > 0, recB = novoRec ? 15 : 0;
       if (dia) S.diaBonus = hoje; S.rec = Math.max(S.rec, fundo); S.soma += fundo; S.n++; V6.salva();
       V6.ganha(base + dia + recB);
-      R = { fundo, ...ant, novoRec, base, dia, recB, baus:bausRun, novas:V6.confereConq(fundo, tiers) };
-      if (R.novas.length) setTimeout(() => V6.toast("🏆 " + tr("v6Ach", { x:R.novas.slice(0, 2).map(([id]) => L10("v6Conqs")[id][0]).join(" · ") + (R.novas.length > 2 ? " +" + (R.novas.length - 2) : "") })), 900);
+      R = { fundo, ...ant, novoRec, base, dia, recB, baus:bausRun, novas:V6.confereConq(fundo, doDia) };
+      if (R.novas.length) setTimeout(() => V6.avisaConq(R.novas), 900);
     }
     const d = R, Li = layerAt(d.fundo), prox = LAYERS[Li + 1], falta = prox ? prox.from - d.fundo : 0;
     $("v6reguaTxt").innerHTML = tr("v6R1", { m:fmtL(d.fundo), layer:L10("layers")[Li].toLowerCase() }) + (prox && falta > 0 && falta <= 450 ? tr("v6R2", { f:fmtL(falta), next:L10("layers")[Li + 1].toLowerCase() }) : "")
       + (d.fundo >= NUCLEO ? tr("v6R4") : tr("v6R3", { p:Math.max(1, Math.round(d.fundo / NUCLEO * 100)) }));
     const linhas = [[d.base, "v6EarnDig"], [d.dia, "v6EarnDay"], [d.recB, "v6EarnRec"], [d.baus, "v6Chest"]].filter(x => x[0] > 0);
-    d.novas.forEach(([id, n]) => linhas.push([n, null, L10("v6Conqs")[id][0]]));
+    d.novas.forEach(([id, n]) => linhas.push([n, null, V6.textoConq(id)[0]]));
     $("v6ganho").innerHTML = linhas.length ? "🪙 " + tr("v6Earn", { n:linhas.reduce((s, x) => s + x[0], 0) }) + `<i>${linhas.map(x => `+${x[0]} ${esc(x[2] || tr(x[1]))}`).join(" · ")}</i>` : "";
     const c = $("v6regua"), g = c.getContext("2d"), t0 = performance.now(), larg = Math.max(240, Math.min(440, $("end").clientWidth - 44)); cancelAnimationFrame(animR);
     c.width = larg*2; c.height = 200; c.style.height = "100px";
@@ -1035,4 +1049,5 @@ var V6 = (() => {
   $("v6itens").onclick = e => { const b = e.target.closest("[data-item]"); if (b) V6.clicaItem(b.dataset.item); };
   addEventListener("resize", () => { V6.veste(); if (!$("v6loja").classList.contains("hide")) V6.previa(); });
   V6.veste(); V6.pintaNaja(); traduz(); V6.moedasUI(); intro();
+  setTimeout(() => { if (mode === "title") V6.avisaConq(V6.confereConq()); }, 3200);   // quem já jogava ganha na hora as conquistas que já tinha cumprido
 })();

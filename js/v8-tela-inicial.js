@@ -5,9 +5,9 @@ var V8 = (function () {
   const som = (n, ...a) => { try { SOM.init(); SOM[n](...a); } catch (e) {} };
 
   /* ---------- textos ---------- */
-  Object.assign(STR.en, { v8Free:"FREE DIG", v8Comp:"COMPETITIVE", v8Naja:"NAJA PARTY", v8Roda:"BURROW CIRCLE", v8Loja:"WARDROBE", v8Col:"COLLECTION", v8Cam:"LAYERS", v8Conq:"REWARDS",
+  Object.assign(STR.en, { v8Free:"FREE DIG", v8Comp:"COMPETITIVE", v8Naja:"NAJA PARTY", v8Roda:"BURROW CIRCLE", v8Loja:"WARDROBE", v8Col:"COLLECTION", v8Cam:"LAYERS", v8Conq:"ACHIEVEMENTS",
     v8Volta:"← BACK TO THE SURFACE", v8Inicio:"🏠 HOME SCREEN", v8Voltar:"← BACK", v8Dock:"Game modes" });
-  Object.assign(STR.pt, { v8Free:"CAVADA LIVRE", v8Comp:"COMPETITIVO", v8Naja:"NAJA PARTY", v8Roda:"RODA DA TOCA", v8Loja:"GUARDA-ROUPA", v8Col:"COLEÇÃO", v8Cam:"CAMADAS", v8Conq:"RECOMPENSAS",
+  Object.assign(STR.pt, { v8Free:"CAVADA LIVRE", v8Comp:"COMPETITIVO", v8Naja:"NAJA PARTY", v8Roda:"RODA DA TOCA", v8Loja:"GUARDA-ROUPA", v8Col:"COLEÇÃO", v8Cam:"CAMADAS", v8Conq:"CONQUISTAS",
     v8Volta:"← VOLTAR À SUPERFÍCIE", v8Inicio:"🏠 TELA INICIAL", v8Voltar:"← VOLTAR", v8Dock:"Modos de jogo" });
 
   Object.assign(STR.en.v6Itens, { capivara:"Capybara", gato:"Cat", caramelo:"Caramel dog", sapo:"Frog", coruja:"Burrowing owl", jabuti:"Tortoise", panda:"Panda", dino:"Dinosaur",

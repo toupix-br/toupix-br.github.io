@@ -269,7 +269,7 @@ window.TOUPIX_CHIBI = function (K) {
                     cab8(s, o) { const H = PAL8.drag[4]; [-1, 1].forEach(l => { s0 = s; fCurva(s, [[o.C + l * 5, o.cabY - 4], [o.C + l * 9, o.cabY - 6], [o.C + l * 12, o.cabY - 9], [o.C + l * 12, o.cabY - 15]], 2.2, .7, H); }); } }; }
     if (K.BICHO) { K.BICHO.unicornio = { fino:"unicornio" }; K.BICHO.dragao = { fino:"dragao" }; }
     const bichos = GRUPOS.find(g => g[0] === "bicho")[1];
-    [["unicornio", 700], ["dragao", 800]].forEach(it => { if (!bichos.some(x => x[0] === it[0])) bichos.push(it); });
+    [["unicornio", 4000], ["dragao", 5000]].forEach(it => { if (!bichos.some(x => x[0] === it[0])) bichos.push(it); });
     Object.assign(STR.pt.v6Itens, { unicornio:"Unicórnio", dragao:"Dragão" }); Object.assign(STR.en.v6Itens, { unicornio:"Unicorn", dragao:"Dragon" });
   } catch (e) { console.error("[chibi] mágicos", e); }
 
@@ -356,7 +356,7 @@ window.TOUPIX_CHIBI = function (K) {
       tamandua:{ p:"tama", f:0, m:0, bw:11, hr:7, cauda:"peluda", ore:"redonda", est:"crawl", garra:1, pad:"faixa" } });
     if (K.BICHO) Object.keys(BRASIL).forEach(k => { K.BICHO[k] = { fino: k }; });
     const lista = GRUPOS.find(g => g[0] === "bicho")[1];
-    [["preguica", 350], ["tucano", 400], ["tamandua", 400], ["mico", 450], ["onca", 500], ["boto", 550]].forEach(it => { if (!lista.some(x => x[0] === it[0])) lista.splice(lista.length - 2, 0, it); });   // antes do unicórnio e do dragão
+    [["preguica", 1200], ["tucano", 1500], ["tamandua", 1500], ["mico", 1800], ["onca", 2200], ["boto", 2200]].forEach(it => { if (!lista.some(x => x[0] === it[0])) lista.splice(lista.length - 2, 0, it); });   // antes do unicórnio e do dragão
     Object.assign(STR.pt.v6Itens, { onca:"Onça-pintada", tucano:"Tucano", boto:"Boto-cor-de-rosa", preguica:"Preguiça", mico:"Mico-leão-dourado", tamandua:"Tamanduá" });
     Object.assign(STR.en.v6Itens, { onca:"Jaguar", tucano:"Toucan", boto:"Pink river dolphin", preguica:"Sloth", mico:"Golden lion tamarin", tamandua:"Anteater" });
   } catch (e) { console.error("[chibi] brasil", e); }

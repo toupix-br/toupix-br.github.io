@@ -197,6 +197,7 @@
     $("acQuadro").classList.add("hide"); $("acBar").classList.add("hide");
     const M = MAT(J.mat), ant = LOC.rec[J.mat], novo = J.acertos > 0 && (!ant || J.acertos > ant.a);
     if (novo) { LOC.rec[J.mat] = { a: J.acertos, t: Date.now() }; gravaL(LOC); }
+    try { V6.avisaConq(V6.confereConq()); } catch (e) {}   // conquistas do Desafio Acadêmico
     const f = $("acFim"); painel("acFim");
     f.innerHTML = `<h2>${zerou ? "🎉 VOCÊ ZEROU OS TÓPICOS!" : "🔔 FIM DA AULA"}</h2>
       <div class="acGrande">${J.acertos}<small>acerto${J.acertos === 1 ? "" : "s"} em ${M[2]} ${esc(M[1])}</small></div>
