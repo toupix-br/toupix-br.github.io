@@ -1,7 +1,7 @@
 /* ================= v6 (parte 1): moedas, guarda-roupa (toupeira, outros bichos e a naja), conquistas ================= */
 var V6 = (() => {
   const CH6 = "digV6";
-  const S = Object.assign({ moedas:0, itens:{}, uso:{}, conq:{}, camadas:0, rec:0, soma:0, n:0, baus:0, tut:0, diaBonus:0 }, ler(CH6, {}));
+  const S = Object.assign({ moedas:0, itens:{}, uso:{}, conq:{}, camadas:0, rec:0, soma:0, n:0, baus:0, tut:0, diaBonus:0 }, ler(CH6, {})); converteMetros(CH6, S);
   if (!S.itens || typeof S.itens !== "object") S.itens = {}; if (!S.uso || typeof S.uso !== "object") S.uso = {}; if (!S.conq || typeof S.conq !== "object") S.conq = {};
   /* 14/12: SELO DAS MOEDAS. Junto com "ganhou" o jogo grava um selo (uma conta feita em cima do número).
      Quem muda "ganhou" à mão no navegador não sabe refazer o selo: ao abrir, o jogo volta pro último valor que ele mesmo gravou
@@ -760,9 +760,9 @@ var V6 = (() => {
   }
 
   /* ---------- fim da cavada: ganhos + régua ---------- */
-  let R = null, animR = 0;
+  let R = null, animR = 0, BLOB = null, URLIMG = "", PRONTA = null, preparaT = 0;
   function fim(){
-    const fundo = score*10;
+    const fundo = score*M_PONTO;
     if (!$("v6regua")) {
       const c = document.createElement("canvas"); c.id = "v6regua"; const t = document.createElement("div"); t.id = "v6reguaTxt";
       $("eLayer").after(c, t); const g = document.createElement("div"); g.id = "v6ganho"; $("eGrid").after(g);
@@ -776,7 +776,7 @@ var V6 = (() => {
       if (R.novas.length) setTimeout(() => V6.avisaConq(R.novas), 900);
     }
     const d = R, Li = layerAt(d.fundo), prox = LAYERS[Li + 1], falta = prox ? prox.from - d.fundo : 0;
-    $("v6reguaTxt").innerHTML = tr("v6R1", { m:fmtL(d.fundo), layer:L10("layers")[Li].toLowerCase() }) + (prox && falta <= 450 ? tr("v6R2", { f:fmtL(falta), next:L10("layers")[Li + 1].toLowerCase() }) : "")
+    $("v6reguaTxt").innerHTML = tr("v6R1", { m:fmtL(d.fundo), layer:L10("layers")[Li].toLowerCase() }) + (prox && falta > 0 && falta <= 450 ? tr("v6R2", { f:fmtL(falta), next:L10("layers")[Li + 1].toLowerCase() }) : "")
       + (d.fundo >= NUCLEO ? tr("v6R4") : tr("v6R3", { p:Math.max(1, Math.round(d.fundo / NUCLEO * 100)) }));
     const linhas = [[d.base, "v6EarnDig"], [d.dia, "v6EarnDay"], [d.recB, "v6EarnRec"], [d.baus, "v6Chest"]].filter(x => x[0] > 0);
     d.novas.forEach(([id, n]) => linhas.push([n, null, V6.textoConq(id)[0]]));
@@ -785,6 +785,7 @@ var V6 = (() => {
     c.width = larg*2; c.height = 200; c.style.height = "100px";
     const passo = () => { const p = calmo() ? 1 : Math.min(1, (performance.now() - t0) / 1300); regua(g, c.width, c.height, d, suave(p)); if (p < 1 && mode === "end") animR = requestAnimationFrame(passo); else regua(g, c.width, c.height, d, 1); };
     passo();
+    BLOB = null; PRONTA = null; clearTimeout(preparaT); preparaT = setTimeout(() => { if (mode === "end") prepara(); }, 1700);   // 22/12: a imagem já fica pronta, então o toque em COMPARTILHAR abre na hora
   }
   const endGame0 = endGame;
   endGame = function(){ endGame0.apply(this, arguments); try { fim(); } catch (e) { console.error("v6 fim", e); } };
@@ -793,7 +794,7 @@ var V6 = (() => {
   async function imagem(){
     try { await Promise.all([document.fonts.load('700 90px "Silkscreen"'), document.fonts.load('400 30px "Silkscreen"'), document.fonts.load('30px "Pixelify Sans"'), document.fonts.ready]); } catch (e) {}
     const W2 = 1080, H2 = 1350, c = document.createElement("canvas"); c.width = W2; c.height = H2; const g = c.getContext("2d"); g.imageSmoothingEnabled = false;
-    const fundo = score*10, d = R || { fundo, rec:S.rec, n:S.n, med:S.n ? S.soma / S.n : 0, novoRec:false }, F = (px, peso = 400) => `${peso} ${px}px Silkscreen, "Courier New", monospace`, U = px => `${px}px "Pixelify Sans", "Courier New", monospace`;
+    const fundo = score*M_PONTO, d = R || { fundo, rec:S.rec, n:S.n, med:S.n ? S.soma / S.n : 0, novoRec:false }, F = (px, peso = 400) => `${peso} ${px}px Silkscreen, "Courier New", monospace`, U = px => `${px}px "Pixelify Sans", "Courier New", monospace`;
     // céu + terra em camadas até a profundidade cavada
     const ceu = g.createLinearGradient(0, 0, 0, 230); ceu.addColorStop(0, "#0b0814"); ceu.addColorStop(1, "#4a2a18"); g.fillStyle = ceu; g.fillRect(0, 0, W2, 230);
     for (let i = 0; i < 70; i++) { g.fillStyle = "#f5e9d6"; g.globalAlpha = .3 + h(i, 21)*.7; g.fillRect(Math.floor(h(i, 22)*W2 / 6)*6, Math.floor(h(i, 23)*200 / 6)*6, 6, 6); } g.globalAlpha = 1;
@@ -829,15 +830,18 @@ var V6 = (() => {
     g.font = F(22); g.fillStyle = "#f2a93b"; g.fillText((location.host + location.pathname).replace(/index\.html$/, "").replace(/\/$/, "") || "toupix", px + 150, H2 - 70 - 44);
     return await new Promise(ok => c.toBlob(ok, "image/png"));
   }
-  let BLOB = null, URLIMG = "";
+  const prepara = () => PRONTA || (PRONTA = imagem().catch(e => { console.error("v6 imagem", e); return null; }));
+  const NO_DEDO = () => { try { return matchMedia("(pointer: coarse)").matches; } catch (e) { return false; } };
+  const podeImagem = () => { try { return !!navigator.canShare && navigator.canShare({ files:[arquivo()] }); } catch (e) { return false; } };
   async function abreShare(){
     const b = $("bShare"); b.textContent = tr("v6Making"); b.disabled = true;
-    try { BLOB = await imagem(); } catch (e) { console.error("v6 imagem", e); BLOB = null; }
+    BLOB = await prepara();
     b.textContent = tr("share"); b.disabled = false;
     if (!BLOB) return copiaTexto("shareMsg");
+    // 22/12: no celular vai direto pro compartilhar do aparelho (WhatsApp, Instagram...). Se ele recusar, abre o painel com a imagem.
+    if (NO_DEDO() && podeImagem()) { try { await navigator.share({ files:[arquivo()], text:textoShare() }); return; } catch (e) { if (e && e.name === "AbortError") return; } }
     if (URLIMG) URL.revokeObjectURL(URLIMG); URLIMG = URL.createObjectURL(BLOB); $("v6shareImg").src = URLIMG; $("v6shMsg").textContent = "";
-    let pode = false; try { pode = !!navigator.canShare && navigator.canShare({ files:[arquivo()] }); } catch (e) {}
-    show("v6shEnv", pode); show("v6shCopia", !!(navigator.clipboard && window.ClipboardItem)); show("v6share", true); $("v6share").scrollTop = 0;
+    show("v6shEnv", podeImagem()); show("v6shCopia", !!(navigator.clipboard && window.ClipboardItem)); show("v6share", true); $("v6share").scrollTop = 0;
   }
   const arquivo = () => new File([BLOB], "toupix.png", { type:"image/png" });
   function copiaTexto(onde){ const t = textoShare(), diz = k => { $(onde).textContent = tr(k); };

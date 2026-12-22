@@ -119,3 +119,13 @@ Pra desligar: `CAMADAS_VIVAS = false` no começo do arquivo.
   O que foi comprado antes de 22/12 não tem `S.pago` e vale o preço da época (`PRECO_ANTES`). Não apague essa lista.
 - **Conquistas**: ficam em `js/conquistas.js`. Nunca troque o `id` de uma conquista que já saiu (é ele que diz quem já ganhou). As que contam coisas guardadas
   (cavadas, dias seguidos, coleção...) valem pra quem já tinha cumprido: a pessoa recebe quando abre o jogo.
+
+## Ajustes pro celular (22/12)
+- `css/celular.css` (carrega por último): no celular, textos longos em letra comum (Rubik); títulos, números e botões continuam em pixel.
+  Quem preferir tudo em pixel escolhe "Pixel" em Configurações > Fonte. No computador nada muda.
+- **Profundidade**: `M_PONTO` (15 metros por ponto, em `js/perguntas.js`) vale em todo lugar. Nunca escreva `score*10`.
+  Os recordes antigos (contados a 10) são convertidos uma vez por `converteMetros`, também quando juntam com a nuvem.
+- **Compartilhar**: COMPARTILHAR e VOLTAR (`#eAcoes`) ficam presos embaixo do painel do fim. No celular o toque abre direto o
+  compartilhar do aparelho, com a imagem e o link do jogo; no computador abre o painel de antes.
+- **Tela inicial**: no celular saíram o botão do cenário e o atalho da Coleção (os dois estão no ☰). O aviso do modo silencioso
+  do iPhone só aparece na tela inicial, embaixo do título.
