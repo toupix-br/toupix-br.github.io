@@ -104,7 +104,7 @@
     const [d0, d1, d2] = lay.portas, chaoY = d0.y + d0.h, deitado = W > H;
     const lado = d0.x, xL = lado > 14 * P ? q(Math.max(0, d0.x - Math.max(10 * P, lado * 0.55))) : 0, xR = W - xL;
     const vp = { x: W / 2, y: d0.y + d0.h * 0.3 };
-    const fsB = Math.max(10, Math.min(20, W * 0.035)), bandeira = { y: q(H * 0.1), h: q(fsB * 2.2), fs: fsB };
+    const bandeira = { y: q(lay.bandeira.y), h: q(lay.bandeira.h), fs: lay.bandeira.fs };
     const faixaTopo = bandeira.y + bandeira.h + 4 * P, faixaBase = d0.y - 5 * P, faixa = faixaBase - faixaTopo;
     const baixo = H - 120;   // embaixo fica o campo de resposta
     return { d0, d1, d2, chaoY, deitado, lado, xL, xR, vp, bandeira, faixaTopo, faixaBase, faixa, baixo, portas: lay.portas, tw: Math.max(8 * P, d1.w * 0.5) };

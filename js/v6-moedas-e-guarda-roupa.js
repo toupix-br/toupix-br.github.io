@@ -809,7 +809,7 @@ var V6 = (() => {
     const px = 60, py = 262, pw = W2 - 120, ph = H2 - py - 70; g.fillStyle = "#241912ee"; g.fillRect(px, py, pw, ph); g.strokeStyle = "#4a3424"; g.lineWidth = 6; g.strokeRect(px + 3, py + 3, pw - 6, ph - 6);
     g.font = F(128, 700); g.fillStyle = "#ff5a36"; g.fillText(`${fmtL(fundo)} m`, W2/2, py + 98);
     g.font = F(36); g.fillStyle = "#ffd257"; g.fillText(rankDe(fundo), W2/2, py + 184);
-    g.font = U(32); g.fillStyle = "#a8927a"; g.fillText(`${score} ${tr("pts")} · ${L10("layers")[layerAt(fundo)]}`, W2/2, py + 230);
+    g.font = U(32); g.fillStyle = "#a8927a"; g.fillText(`${score} ${tr("pts")} · ${L10("layers")[layerAt(fundo)]}${V6.posDia ? ` · 🏆 ${tr("frImg", V6.posDia)}` : ""}`, W2/2, py + 230);
     // quadradinhos das respostas
     const n = log.length, q = Math.min(64, Math.floor((pw - 80) / Math.max(1, n)) - 10), x0 = W2/2 - (n*(q + 10) - 10)/2, yq = py + 266;
     const arco = (x, y, w) => { const gr = g.createLinearGradient(x, y, x + w, y + w); ["#ff4d6d","#ffd257","#86c24f","#4c8dff","#a35cff"].forEach((cor, i) => gr.addColorStop(i / 4, cor)); return gr; };
@@ -830,6 +830,7 @@ var V6 = (() => {
     g.font = F(22); g.fillStyle = "#f2a93b"; g.fillText((location.host + location.pathname).replace(/index\.html$/, "").replace(/\/$/, "") || "toupix", px + 150, H2 - 70 - 44);
     return await new Promise(ok => c.toBlob(ok, "image/png"));
   }
+  V6.refazImagem = () => { BLOB = null; PRONTA = null; clearTimeout(preparaT); preparaT = setTimeout(() => { if (mode === "end") prepara(); }, 300); };   // chegou a posição do dia (fim-respostas.js)
   const prepara = () => PRONTA || (PRONTA = imagem().catch(e => { console.error("v6 imagem", e); return null; }));
   const NO_DEDO = () => { try { return matchMedia("(pointer: coarse)").matches; } catch (e) { return false; } };
   const podeImagem = () => { try { return !!navigator.canShare && navigator.canShare({ files:[arquivo()] }); } catch (e) { return false; } };

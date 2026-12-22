@@ -30,6 +30,8 @@
     const portas = [0, 1, 2].map(i => ({ x: x0 + i * (pw + vao), y: py, w: pw, h: ph }));
     const chao = util - 10, alt = Math.round(Math.max(50, Math.min(170, util * 0.2)));
     const L = { portas, toupeira: { x: Math.round(w / 2), y: chao, escala: alt }, coracoes: { x: Math.round(w / 2), y: Math.round(topo * 0.34), tam: 16 }, chao };
+    // a bandeira "ANDAR N" fica logo embaixo dos corações; a caixa da pergunta começa embaixo dela (--masmQpY, em js/online-modos.js)
+    const fsB = Math.max(10, Math.min(20, w * 0.035)); L.bandeira = { y: L.coracoes.y + 16, h: Math.round(fsB * 2.2), fs: fsB };
     if (n) L.fila = fila(w, h, L, n);   // Masmorra 2: todo mundo lado a lado
     return L;
   }
@@ -323,7 +325,7 @@
     const nomes = ["MOLYMPICS", "DIGATHLON", "TOUPIX"], Z = lados(1.4), fs = Math.max(9, Math.min(16, W * 0.03));
     g.font = FONTE(fs, true); const pw = q(Math.max(...nomes.map(n => g.measureText(n).width)) + 6 * P), ph = q(fs * 2.2);
     // as placas ficam entre a bandeira do andar e o topo das portas
-    const fsB = Math.max(10, Math.min(20, W * 0.035)), baixoBandeira = q(H * 0.1) + q(fsB * 2.2) + 3 * P;
+    const baixoBandeira = q(LAY.bandeira.y) + q(LAY.bandeira.h) + 3 * P;
     const deitado = W > H, yA = baixoBandeira + ph / 2 + (deitado ? Math.max(P, (Z.P0.y - baixoBandeira - ph) / 2) : 3 * P);
     const pos = deitado ? nomes.map((_, i) => [W / 2 + (i - 1) * (pw + 14 * P), yA]) : nomes.map((_, i) => [W / 2, yA + i * (ph + 5 * P)]);
     pos.forEach(([cx, cy], i) => {
@@ -362,8 +364,8 @@
   }
   const SALA_DESENHO = { armaduras, prisao, biblioteca, cripta, secreta };
   function bandeira(g, andar) {
-    const t = String(OP.tr("mAndar", { n: andar })), fs = Math.max(10, Math.min(20, W * 0.035));
-    g.font = FONTE(fs, true); const bw = q(g.measureText(t).width + 8 * P), bx = q(W / 2 - bw / 2), by = q(H * 0.1), bh = q(fs * 2.2);
+    const t = String(OP.tr("mAndar", { n: andar })), fs = LAY.bandeira.fs;
+    g.font = FONTE(fs, true); const bw = q(g.measureText(t).width + 8 * P), bx = q(W / 2 - bw / 2), by = q(LAY.bandeira.y), bh = q(LAY.bandeira.h);
     R(g, bx - P, by - P, bw + 2 * P, P, "#5a3a20");
     R(g, bx, by, bw, bh, "#7a1f24"); R(g, bx, by, bw, P, "#d9a441"); R(g, bx, by + bh - P, bw, P, "#d9a441");
     for (let x = bx; x < bx + bw; x += 2 * P) R(g, x, by + bh, P, P, "#7a1f24");
