@@ -55,6 +55,7 @@ Não "corrige" uma palavra que já existe em outra ("cadeia" não vira "cadeira"
 | `academico.js` | Desafio Acadêmico: o modo (matérias, tópicos, 5 vidas, ranking por matéria) e o botão na tela inicial |
 | `cavada-lado.js` | Cavada Lado a Lado (16/12): a cavada diária vendo os outros cavarem do lado (fantasmas de quem já jogou + quem está jogando ao vivo), a pista, a lista no cartão e a classificação no fim |
 | `fim-respostas.js` | fim da Cavada do Dia: a sua posição, as mais raras de hoje e o que os outros responderam em cada pergunta (22/12) |
+| `musica.js` | música do menu, das camadas, da Velocidade e da Masmorra (22/12) |
 | `firebase.js` | conexão com o Firebase |
 
 ## Cuidado ao mexer
@@ -138,3 +139,10 @@ Pra desligar: `CAMADAS_VIVAS = false` no começo do arquivo.
   **Só funciona com o `database.rules.json` publicado no console do Firebase.** Sem isso, cada pergunta mostra respostas mais fundas que existiam.
 - Só aparece resposta que o jogo reconhece (o texto e a raridade saem da nossa lista). Assim ninguém consegue escrever besteira na tela dos outros.
 - **Masmorra**: a bandeira "ANDAR N" fica logo embaixo dos corações (`layout().bandeira`, no `masmorra-cena.js`) e a caixa da pergunta começa embaixo dela (`--masmQpY`).
+## Música e sons (22/12)
+Tudo é tocado na hora pelo navegador, nota por nota: não tem arquivo de áudio pra baixar.
+- **Música** (`js/musica.js`): um tema por parte do jogo, que troca sozinho conforme a toupeira desce. A melodia, os acordes e a bateria
+  de cada tema são texto simples no `TEMAS`, com a explicação no começo do arquivo. Naja Party e Roda da Toca ficam sem música de propósito (o chocalho é o aviso).
+  Pra desligar: `MUSICA_LIGADA = false`. Volume: `MUSICA_VOL`.
+- **Sons** (`SOM`, no `js/estado-e-som.js`): a pá soa diferente em cada camada (`PA_DA_CAMADA`). Quando criar uma camada nova, acrescente ela ali e no `TEMA_DA_CAMADA` do `musica.js`.
+- O jogador desliga só a música no menu ☰ (botão MÚSICA); o botão SOM desliga os dois.
