@@ -103,6 +103,31 @@
     // chão abaixo da pista
     P(c, 0, pF + 1, LW, 3, "#5e8f35"); P(c, 0, pF + 4, LW, LH - pF, "#4a2f1b");
     for (let k = 0; k < LW * 2; k++) { const x = rnd(k, 16) * LW | 0, y = pF + 5 + (rnd(k, 17) * Math.max(1, LH - pF - 5) | 0); P(c, x, y, 2, 1, rnd(k, 18) < .5 ? "#5b3a22" : "#3d2616"); }
+    capricho(c, G, hor, p0, pF);   // 23/12: mais detalhe no fundo parado
+  }
+  /* 23/12 (pedido do quito): cenário da Velocidade caprichado. Tudo no fundo parado (pintado uma vez), então não pesa por quadro:
+     nuvens finas iluminadas pela lua, fachos de luz dos refletores, grama aparada em faixas com florzinhas, marcas de pegada no meio
+     de cada raia, e embaixo da pista uma cerca branca com arbustos, flores e cones. */
+  function capricho(c, G, hor, p0, pF) {
+    const arq = Math.min(24, Math.max(10, hor * .34)), ya = hor - arq;
+    for (let i = 0; i < 5; i++) { const cx = rnd(i, 81) * LW, cy = Math.max(3, hor * (.08 + rnd(i, 82) * .32)), w = 18 + (rnd(i, 83) * 30 | 0);    // nuvens finas
+      for (let k = 0; k < w; k++) { const t = k / (w - 1), hh = Math.round(Math.sin(t * Math.PI) * 2.4); if (hh > 0) P(c, cx + k, cy - hh, 1, hh, "#3a2a5c"); P(c, cx + k, cy, 1, 1, "#2e2050"); if (hh > 1) P(c, cx + k, cy - hh, 1, 1, "#6a5a8e"); } }
+    c.save(); c.globalAlpha = .07; c.fillStyle = "#fff6c4";                                                                                    // fachos de luz dos refletores
+    [.08, .5, .92].forEach(fx => { const x = Math.round(LW * fx) + 1, y = ya - 18; c.beginPath(); c.moveTo(x - 3, y); c.lineTo(x + 3, y); c.lineTo(x + LW * .12, hor + 2); c.lineTo(x - LW * .12, hor + 2); c.closePath(); c.fill(); });
+    c.restore();
+    for (let x = 0; x < LW; x += 16) P(c, x, hor + 3, 8, Math.max(0, p0 - hor - 3), "#528532");                                             // grama aparada em faixas
+    for (let k = 0; k < LW / 6; k++) { const x = rnd(k, 84) * LW | 0, y = hor + 4 + (rnd(k, 85) * Math.max(1, p0 - hor - 7) | 0); P(c, x, y, 1, 1, ["#ffd257", "#ff8fb1", "#fff3d6"][k % 3]); }   // florzinhas
+    for (let i = 0; i < G.n; i++) { const y = Math.round(G.raia(i) - 2); for (let x = G.xL - 10; x < G.xC + 10; x += 5) if (rnd(x, i + 90) < .55) P(c, x, y + (x / 5 & 1), 2, 1, "rgba(60,36,18,.35)"); }   // pegadas no meio da raia
+    const yc = pF + 6;                                                                                                                              // cerca branca
+    if (LH - yc > 12) {
+      P(c, 0, yc + 2, LW, 1, "#f5e9d6"); P(c, 0, yc + 6, LW, 1, "#f5e9d6"); P(c, 0, yc + 3, LW, 1, "rgba(0,0,0,.25)"); P(c, 0, yc + 7, LW, 1, "rgba(0,0,0,.25)");
+      for (let x = 2; x < LW; x += 10) { P(c, x, yc, 2, 10, "#f5e9d6"); P(c, x + 1, yc, 1, 10, "#c9bba4"); P(c, x, yc + 10, 2, 1, "rgba(0,0,0,.3)"); }
+      for (let x = -4, i = 0; x < LW; i++) { const r = 4 + (rnd(i, 91) * 4 | 0), cy = yc + 12 + r;                                               // arbustos
+        for (let dy = -r; dy <= r; dy++) { const w = Math.round(Math.sqrt(r * r - dy * dy) * 1.3); P(c, x + r - w, cy + dy, w * 2, 1, dy < -r * .3 ? "#4f8a2e" : dy > r * .4 ? "#24401a" : "#36602a"); }
+        if (rnd(i, 92) < .4) { P(c, x + r - 1, cy - r + 2, 1, 1, "#ff8fb1"); P(c, x + r + 2, cy - 1, 1, 1, "#ffd257"); }
+        x += r * 2 + (rnd(i, 93) * 10 | 0); }
+      [.18, .62, .86].forEach((fx, i) => { const x = Math.round(LW * fx), y = yc + 13 + i % 2; P(c, x, y + 5, 7, 1, "#c84a1c"); P(c, x + 1, y + 2, 5, 3, "#ff7a2a"); P(c, x + 2, y, 3, 2, "#ff7a2a"); P(c, x + 1, y + 2, 5, 1, "#f5e9d6"); P(c, x + 3, y - 1, 1, 1, "#ff7a2a"); });   // cones
+    }
   }
   function semeiaTorcida() {
     torcida = []; const G = GEO, arq = Math.min(24, Math.max(10, G.hor * .34)), ya = G.hor - arq;

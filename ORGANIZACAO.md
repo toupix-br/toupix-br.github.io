@@ -147,3 +147,9 @@ Tudo é tocado na hora pelo navegador, nota por nota: não tem arquivo de áudio
   Pra desligar: `MUSICA_LIGADA = false`. Volume: `MUSICA_VOL`.
 - **Sons** (`SOM`, no `js/estado-e-som.js`): a pá soa diferente em cada camada (`PA_DA_CAMADA`). Quando criar uma camada nova, acrescente ela ali e no `TEMA_DA_CAMADA` do `musica.js`.
 - O jogador desliga só a música no menu ☰ (botão MÚSICA); o botão SOM desliga os dois.
+
+## Velocidade e Roda da Toca caprichadas (23/12)
+- **Velocidade** (`vel-cena.js`, função `capricho()` no fim do `pintaFundo`): nuvens finas, fachos de luz dos refletores, grama aparada em faixas com florzinhas,
+  pegadas no meio das raias e, embaixo da pista, cerca branca com arbustos, flores e cones. Tudo no fundo parado (não pesa por quadro).
+- **Roda da Toca / Naja Party** (`js/toca-capricho.js`, carrega logo depois do `js/naja-e-roda-da-toca.js`): musgo e samambaias na beira da arena,
+  pele de cobra trocada no chão, pedrinhas, tufos de cogumelos com brilho e teias nos cantos. Pinta uma vez por cima do fundo parado. Pra desligar: `TOCA_CAPRICHO = false`.
