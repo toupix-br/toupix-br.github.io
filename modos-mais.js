@@ -713,7 +713,7 @@
       if (!ZN.ativa) { ZN.ativa = true; ZN.fx.style.display = "block"; ZN.visto = agora; ZN.lento = 0; }
       // aparelho engasgando (menos de ~20 quadros por segundo durante 3 s seguidos): fica só a cor simples e os enfeites parados
       const passo = agora - ZN.visto; ZN.visto = agora; if (!ZN.leve && passo < 400) { ZN.lento = passo > 50 ? ZN.lento + passo : 0; if (ZN.lento > 3000) ZN.leve = true; }
-      ZN.cor.style.display = ZN.leve ? "none" : "block";   // no modo leve a tela de cor sai (a mistura de cor é a parte cara); ficam os enfeites, parados
+      ZN.cor.style.display = ZN.leve || document.body.classList.contains("masmLuta") ? "none" : "block";   // no modo leve a tela de cor sai (a mistura de cor é a parte cara); ficam os enfeites, parados
       zonaMede(); const parado = calmo() || ZN.leve, comPortas = tipo === "juntos", chave = ZN.z.id + "|" + ZN.w + "x" + ZN.h + "|" + (parado ? 1 : 0), chaveCor = chave + "|" + (comPortas ? 1 : 0) + "|" + ZN.nVidas;
       if (chave !== ZN.chave) { ZN.chave = chave; ZN.chaveCor = ""; zonaPortas(); zonaDeco(); zonaSolta(parado ? 0 : (ZN.w < 160 ? 26 : 44)); ZN.ult = 0; }   // zona, tamanho da tela ou "menos animação" mudou: enfeites e partículas novos
       if (chaveCor !== ZN.chaveCor) { ZN.chaveCor = chaveCor; ZN.comPortas = comPortas; zonaPortas(); zonaPinta(); }   // sala das portas <-> elevador, ou nº de corações: só a cor é repintada

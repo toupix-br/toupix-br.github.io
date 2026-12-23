@@ -189,7 +189,7 @@ function masmAndar(g, r){   // andar novo: a sala do líder, todos lado a lado, 
   mode = RACE.fantasma ? "raceFantasma" : "porta"; RACE.portaT = performance.now();
   ["qp","bar","bSkip","masm"].forEach(id => show(id, false)); $("hDig").textContent = masmTopo();
   const jog = g.order.filter(u => pl[u]).map(u => { const c = oViva(lv, u, "c", g) || {}; return { u, nome:pl[u].name, eu:u === eu, vivo:vivo(u), ap:u === eu ? RACE.ap : (c.ap || null) }; });
-  MASM_CENA.andar({ andar:m.a, sala:m.s, vagas:m.vg, jogadores:jog, fimEscolha:performance.now() + Math.max(0, m.t - FB.now()), vidas, vidasMax:RACE.vidasMax || vidas, inf:!RACE.vid, chefe:m.hp ? { max:m.hp } : null, aoEscolher:i => masmEscolhe(i) });
+  MASM_CENA.andar({ andar:m.a, sala:m.s, vagas:m.vg, jogadores:jog, fimEscolha:performance.now() + Math.max(0, m.t - FB.now()), vidas, vidasMax:RACE.vidasMax || vidas, inf:!RACE.vid, chefe:m.hp ? { max:m.hp, dur:m.t - m.t0 } : null, aoEscolher:i => masmEscolhe(i) });
   try { document.activeElement.blur(); } catch (e) {}   // sem foco automático: um Enter atrasado não abre porta sozinho
   if (m.hp) return masmLuta(m);
   if (RACE.fantasma) { $("cdown").innerHTML = `${tr("cOut")} · ${tr("rPts", { n:fmtL(score) })}`; show("cdown", true); } else masmRodape();
@@ -212,7 +212,7 @@ function masmLuta(m){
   document.body.classList.add("masmLuta"); $("qTag").textContent = etiqueta(Q); $("qText").textContent = qTxt(Q); nota(Q);
   RACE.tot = (m.t - m.t0) / 1000; RACE.fim = Math.min(m.t, RACE.fimTotal);
   ask((RACE.fim - FB.now()) / 1000); $("ans").placeholder = tr("mAtaque"); $("qLabel").textContent = masmTopo(); show("qp", true); show("bSkip", false); $("bar").classList.remove("pula");
-  masmDiz(tr("mChefeDica")); masmTopoChefe(); SOM.bote(); vib([60, 40, 120]);
+  masmDiz(tr("mChefeDica")); masmTopoChefe(); SOM.urro(REDUZ ? 0 : .75); vib([60, 690, 260]);
 }
 function masmGolpes(g, r){   // junta os golpes de todo mundo: barra de vida do chefão e a resposta de cada um no balão
   const m = g.m, lv = r.live || {}, L = RACE.luta; if (!L) return;
@@ -233,7 +233,7 @@ function masmLutaRes(g, r){   // a luta acabou: prêmio ou dano, e todo mundo pa
   const m = g.m, eu = ON.uid, andar = m.a, win = !!m.win, bati = Object.keys(RACE.h.l).length > 0, antes = vidas, eraFantasma = RACE.fantasma;
   RACE.fase = "res"; RACE.fim = Infinity; RACE.luta = null; mode = "raceMsg"; ["bar","qp"].forEach(id => show(id, false)); $("ans").blur();
   if (!m.inf) { vidas = (m.v || {})[eu] ?? 0; if (!win) Object.keys(m.v || {}).forEach(u => { const a = RACE.vAntes[u] ?? 0, d = m.v[u]; if (d < a) MASM_CENA.evento(u, "dano", { antes:a, depois:d }); }); }
-  if (win) { if (bati) score += CHEFE_PREMIO; if (eraFantasma && vidas > 0) RACE.fantasma = false; SOM.pousa(5); vib([40, 50, 120]); } else { SOM.sem(); vib([60, 40, 60]); }
+  if (win) { if (bati) score += CHEFE_PREMIO; if (eraFantasma && vidas > 0) RACE.fantasma = false; SOM.pousa(5); vib([40, 50, 120]); } else { SOM.urro(); SOM.bote(); vib([60, 40, 200]); }
   MASM_CENA.chefeFim(win);
   $("cdown").innerHTML = win ? `<b>${tr("mVenceu")}</b>${bati ? ` · +${CHEFE_PREMIO}` : ""}${eraFantasma && vidas > 0 ? ` · ${tr("mVoltou")}` : ""}` : `${tr("mPerdeu")}${!m.inf && vidas < antes ? " · −1 ❤" : ""}`; show("cdown", true); corridaPublica();
   RACE.passando = true; const mapa = Object.fromEntries(g.order.map(u => [u, { k:1, cor:win ? "#ffd257" : null }]));

@@ -791,17 +791,28 @@
     const alt = Math.max(60, Math.min(base - (barra.y + barra.h + 8), W * 0.62, H * 0.42));
     return { base, topo, fs, barra, alt, x: W / 2 };
   }
+  // 23/12b (pedido dele: mais assustador): a sala escurece, primeiro só os olhos brilham, depois ele urra e aparece.
+  // Durante a luta ele chega mais perto conforme o tempo acaba, e urra de vez em quando. Com "menos animação" ele só aparece, sem tremer nem avançar.
+  const URRO = 750;
   function desenhaChefe(g, agora) {
-    const c = J.chefe; if (!c || !window.MASM_CHEFE) return; const b = window.MASM_CHEFE.imagens(J.andar), B = chefeCaixa(), k = B.alt / b.img.height, w = Math.round(b.img.width * k), reduz = OP.reduz;
-    const chega = reduz ? 1 : Math.min(1, (agora - c.t0) / 550), sai = c.fim ? Math.min(1, (agora - c.fim) / 1100) : 0, morde = c.fim && !c.win && sai < 0.5;
-    let x = B.x, y = B.base - (1 - chega * chega) * H * 0.7, esc = 1 + (morde ? Math.sin(sai * 2 * Math.PI) * 0.22 : 0);
-    const gol = (agora - c.golpe) / 260, verm = gol < 1; if (verm && !reduz) x += Math.round(Math.sin(gol * 22) * P * 2);
-    if (!reduz && !c.fim) y += Math.round(Math.sin(agora / 420) * P);
-    if (sai < 1) {
-      g.save(); g.globalAlpha = c.fim ? (c.win ? 1 - sai : sai < 0.6 ? 1 : (1 - sai) / 0.4) : 1;
-      g.fillStyle = "rgba(0,0,0,.45)"; g.fillRect(Math.round(B.x - w * 0.4), Math.round(B.base - P), Math.round(w * 0.8), 3 * P);
-      if (c.win && c.fim) { y += sai * B.alt * 0.35; }
-      const hh = Math.round(B.alt * esc), ww = Math.round(w * esc); g.drawImage((verm && gol < 0.5) || (c.win && c.fim && Math.floor(sai * 12) % 2) ? b.branco : b.img, Math.round(x - ww / 2), Math.round(y - hh), ww, hh); g.restore();
+    const c = J.chefe; if (!c || !window.MASM_CHEFE) return; const b = window.MASM_CHEFE.imagens(J.andar), B = chefeCaixa(), reduz = OP.reduz, t = agora - c.t0;
+    const vindo = reduz ? 1 : Math.max(0, Math.min(1, (t - URRO) / 250)), sai = c.fim ? Math.min(1, (agora - c.fim) / 1100) : 0, bote = c.fim && !c.win;
+    const perto = reduz ? 0 : Math.min(1, ((c.fim || agora) - c.t0) / (c.dur || 32000)), ciclo = (t - URRO) % 6500, urra = !c.fim && t > URRO && ciclo < 900;
+    const morde = bote ? Math.sin(Math.min(1, sai / 0.75) * Math.PI / 2) : 0, some = c.fim ? (c.win ? 1 - sai : sai < 0.75 ? 1 : (1 - sai) / 0.25) : 1;
+    const esc = 1 + perto * 0.13 + (reduz ? 0 : morde * 0.4) + (urra && !reduz ? 0.05 * Math.sin(ciclo / 900 * Math.PI) : 0), alt = B.alt * esc, k = alt / b.img.height, w = b.img.width * k;
+    const gol = (agora - c.golpe) / 260, dor = gol < 1; let x = B.x, y = B.base + perto * H * 0.025 + morde * H * 0.05;
+    if (!reduz) { if (dor) x += Math.sin(gol * 22) * P * 2; if (urra) x += Math.sin(agora / 18) * P; if (!c.fim) y += Math.sin(agora / 420) * P; if (c.win && c.fim) { y += sai * B.alt * 0.35; x += Math.sin(agora / 20) * P * 2 * (1 - sai); } }
+    g.fillStyle = `rgba(4,0,6,${((reduz ? 0.5 : 0.9 - vindo * 0.38) + perto * 0.12) * some})`; g.fillRect(0, 0, W, H);   // a sala no escuro
+    const bx = Math.round(x - w / 2), by = Math.round(y - alt), bw = Math.round(w), bh = Math.round(alt);
+    if (some > 0) {
+      g.save(); g.globalAlpha = 0.5 * some * vindo; g.fillStyle = "#000"; g.fillRect(Math.round(B.x - w * 0.4), Math.round(y - P), Math.round(w * 0.8), 3 * P);
+      if (vindo < 1) { g.globalAlpha = Math.min(1, t / 400); g.drawImage(b.sombra, bx, by, bw, bh); }
+      g.globalAlpha = some * vindo; g.drawImage((dor && gol < 0.5) || (c.win && c.fim && Math.floor(sai * 12) % 2) ? b.branco : urra || bote || dor || (c.win && c.fim) ? b.aberta : b.img, bx, by, bw, bh);
+      // o brilho dos olhos: pulsa, e no começo é a única luz da sala
+      g.globalCompositeOperation = "lighter"; const pulsa = (0.75 + 0.25 * Math.sin(agora / 240)) * some * Math.min(1, t / 300);
+      b.olhos.forEach(([ox, oy, r]) => { const ex = bx + (ox + 1) * k, ey = by + (oy + 1) * k, rr = r * k * (vindo < 1 ? 1.5 : 1.15), h = g.createRadialGradient(ex, ey, 0, ex, ey, rr); h.addColorStop(0, `rgba(${b.luz},${0.75 * pulsa})`); h.addColorStop(0.35, `rgba(${b.luz},${0.28 * pulsa})`); h.addColorStop(1, `rgba(${b.luz},0)`);
+        g.globalAlpha = 1; g.fillStyle = h; g.fillRect(ex - rr, ey - rr, 2 * rr, 2 * rr); });
+      g.restore();
     }
     if (c.win && c.fim) for (let i = 0; i < 26; i++) { const a = sorte(i, 71) * Math.PI * 2, r = sai * B.alt * (0.3 + sorte(i, 72) * 0.7); g.globalAlpha = 1 - sai; g.fillStyle = ["#ffd257", "#ff5a36", "#fff6e0"][i % 3]; g.fillRect(q(B.x + Math.cos(a) * r), q(B.base - B.alt * 0.5 + Math.sin(a) * r), 2 * P, 2 * P); } g.globalAlpha = 1;
   }
@@ -864,7 +875,7 @@
       for (let k = 0; k < 10; k++) { const sx = p.x + p.w * (0.15 + 0.7 * sorte(k, i + 9)), sy = p.y + p.h * (1 - ((fp * 1.6 + sorte(k, i + 19)) % 1) * 0.85); g.globalAlpha = fa * 0.8; g.fillRect(q(sx), q(sy), P, P); }
       g.globalAlpha = 0.12 * fa; for (let y = p.y + p.h; y < Math.min(H, p.y + p.h + p.h * 0.5); y += P) { const t = (y - p.y - p.h) / (p.h * 0.5), w = p.w * (1 + t * 0.8); g.globalAlpha = 0.14 * fa * (1 - t); g.fillRect(Math.round(p.x + p.w / 2 - w / 2), y, Math.round(w), P); }
       g.restore(); });
-    C.luzes.forEach((l, i) => window.MASM_ARTE.fogo(g, A, l, reduz ? 0 : agora, i));
+    C.luzes.forEach((l, i) => (J.chefe && Math.abs(l.x - W / 2) < chefeCaixa().alt * 0.75) || window.MASM_ARTE.fogo(g, A, l, reduz ? 0 : agora, i));
     g.drawImage(C.frente, Math.round(-J.cam * W * 0.02), 0);
     // nomes (só de quem está no seu lugar), setinha dourada no eu, balões
     if (!P2) J.jog.forEach(j => {
