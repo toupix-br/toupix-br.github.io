@@ -110,7 +110,7 @@
   }
 
   /* ---------- bichos ---------- */
-  function visual(u, eu) { if (eu) return undefined; const h = hash(String(u)); return { bicho: BICHOS[h % BICHOS.length], chapeu: CAPAS[(h >>> 8) % CAPAS.length], rosto: (h >>> 16) % 10 < 7 ? "redondos" : "semRosto" }; }
+  function visual(u, eu) { if (eu) return undefined; const h = hash(String(u)); return { bicho: BICHOS[h % BICHOS.length], chapeu: CAPAS[(h >>> 8) % CAPAS.length], rosto: "semRosto" }; }
   function sprites(j) {
     if (j.spr || !O.bicho) return j.spr; const esc = GEO.kS * 2, uso = visual(j.u, j.eu);   // desenhado direto no tamanho da tela (nítido)
     try { j.spr = { idle: O.bicho(undefined, esc, uso), dig: O.bicho("dig", esc, uso), blink: O.bicho("blink", esc, uso) }; }

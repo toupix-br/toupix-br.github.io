@@ -172,6 +172,7 @@ var V6 = (() => {
       roupa:[["brasil",100],["pijama",90],["havaiana",110],["couro",150],["heroi",300],["armadura",500],["abada",110]],   // 18/12: abadá
       najaCor:[["nRosa",140],["nNoite",180],["nLava",500],["nOuro",1000]], najaTopo:[["nLaco",80],["nBone",100],["nFesta",120],["nGorro",90],["nPalha",90],["nFone",110],["nFlores",110],["nChifres",130],["nAureola",160]] };   // 18/12: 6 chapéus novos (js/naja-estilos.js)
     GRUPOS.forEach(([k, lista]) => (mais[k] || []).forEach(it => lista.push(it))); }
+  const LUZ_MEIO = ["toupeira", "toupmarrom"];   // 23/12 (pedido do quito): bichos com a lanterna no MEIO do capacete; os outros têm ela do lado
   const padrao = k => GRUPOS.find(g => g[0] === k)[1][0][0];
   const emUso = (k, uso = S.uso) => { const id = uso[k], g = GRUPOS.find(x => x[0] === k)[1]; return g.some(x => x[0] === id) && (tem(id) || id === padrao(k) || uso !== S.uso) ? id : padrao(k); };
   const TUDO_LIBERADO = false;  // 09/12 (pedido dele): skins TRANCADAS de novo + presente único de 2.000 moedas (v2000). Quem estava usando uma skin fica com ela de graça. (07/12 era true.)
@@ -427,7 +428,13 @@ var V6 = (() => {
     // um fio de luz no alto do chapéu
     for (let x = 0; x < 32; x++) for (let y = 0; y < 12; y++) { const c = sGet(s, hx + x, hy + y), cima = sGet(s, hx + x, hy + y - 1); if (c && cima === "#2d1411" && c !== "#2d1411" && c !== pal.L && y < 6) sSet(s, hx + x, hy + y, clareia(c)); } }
   // capacete de mina desenhado direto na resolução fina (cúpula redonda, aba e lanterna)
-  function fCapacete(s, pal, hx, hy){
+  function fCapacete(s, pal, hx, hy, meio){
+    if (meio) {                                                            // 23/12: lanterna no meio, tudo simétrico em volta de hx + 15 (o centro da cabeça)
+      fE(s, hx + 15, hy + 10, 11, 9.6, [pal.a, pal.b, pal.d], undefined, (x, y) => y <= hy + 9);
+      for (let x = hx + 5; x <= hx + 24; x++) if (sGet(s, x, hy + 9)) sSet(s, x, hy + 9, pal.d);
+      fR(s, hx + 1, hy + 10, hx + 28, hy + 11, 1, [pal.d, pal.a, pal.d]);
+      fR(s, hx + 12, hy + 3, hx + 17, hy + 8, 1, ["#3a2a1a", "#5a4630", "#1f150c"]); fR(s, hx + 13, hy + 4, hx + 16, hy + 7, 0, [pal.L, pal.L, pal.L]); fP(s, [[hx + 13, hy + 4], [hx + 14, hy + 4], [hx + 13, hy + 5]], "#ffffff");
+      return; }
     fE(s, hx + 14.5, hy + 10, 10.5, 9.6, [pal.a, pal.b, pal.d], undefined, (x, y) => y <= hy + 9);
     for (let x = hx + 6; x <= hx + 23; x++) if (sGet(s, x, hy + 9)) sSet(s, x, hy + 9, pal.d);
     fR(s, hx + 2, hy + 10, hx + 28, hy + 11, 1, [pal.d, pal.a, pal.d]);
@@ -441,9 +448,9 @@ var V6 = (() => {
     if (ROUPA8[ro]) fRoupa(s, ROUPA8[ro]);
     if (EXTRA8[ex]) EXTRA8[ex](s, a);
     const pal = { ...MCOL, ...COR, ...(CASCO[ch] || {}) };
-    const [hx, hy] = a.chapeu;
+    const [hx, hy] = a.chapeu, meio = a.frente && LUZ_MEIO.includes(b.fino);   // a toupeira antiga (sala secreta) é de lado: a lanterna dela continua na frente
     if (a.chapeuK === 1) (CHAPEU[ch] || MOLE.slice(0, 6)).forEach((lin, y) => { for (let x = 0; x < 16; x++) if (pal[lin[x]]) sSet(s, hx + x, hy + y, lin[x] === "0" ? FCONT : pal[lin[x]]); });   // cabeça pequena: chapéu pequeno
-    else if (CHAPEU[ch]) fChapeu(s, CHAPEU[ch], pal, hx, hy); else fCapacete(s, pal, hx, hy);
+    else if (CHAPEU[ch]) fChapeu(s, CHAPEU[ch], pal, hx, hy); else fCapacete(s, pal, hx, hy, meio);
     if (a.sobre) a.sobre();
     if (ROSTO8[fa]) ROSTO8[fa](s, a);
     sOutline(s, FCONT);
@@ -451,7 +458,7 @@ var V6 = (() => {
     // pinta com o tamanho pedido (k pode ser quebrado, tipo 2,5: as bordas de cada pixel são arredondadas pra ficar nítido)
     const c = document.createElement("canvas"); c.width = Math.round(FW * k); c.height = Math.round(FH * k); const g2 = c.getContext("2d");
     s.p.forEach((cor, i) => { if (!cor) return; const x = i % FW, y = (i / FW) | 0, x0 = Math.round(x * k), y0 = Math.round(y * k); g2.fillStyle = cor; g2.fillRect(x0, y0, Math.max(1, Math.round((x + 1) * k) - x0), Math.max(1, Math.round((y + 1) * k) - y0)); });
-    c.v8 = { lamp:a.chapeuK === 1 ? [hx + 13, hy + 4] : [hx + 26, hy + 7], w:FW, h:FH, k };
+    c.v8 = { lamp:a.chapeuK === 1 ? [hx + 13, hy + 4] : meio ? [hx + 14.5, hy + 5.5] : [hx + 26, hy + 7], w:FW, h:FH, k };
     return c;
   }
   /* ---------- v9: a toupeira e os 5 bichos antigos em resolução dobrada (cada um com a silhueta dele) ---------- */
@@ -628,7 +635,7 @@ var V6 = (() => {
     if (R.cab8) R.cab8(s, { C, cabY, hr, par, f, P, F, M });      // 20/12: o que fica na cabeça vista de trás (crina, chifres, babados)
     // ----- chapéu / capacete
     const pal = { ...MCOL, ...COR, ...(CASCO[ch] || {}) }, [hx, hy] = a.chapeu;
-    if (CHAPEU[ch]) fChapeu(s, CHAPEU[ch], pal, hx, hy); else fCapacete(s, pal, hx, hy);
+    if (CHAPEU[ch]) fChapeu(s, CHAPEU[ch], pal, hx, hy); else fCapacete(s, pal, hx, hy, LUZ_MEIO.includes(b && b.fino));
     if (R.ore === "longa") [-1, 1].forEach(l => { fE(s, C + l * 5, 6, 2.6, 6.5, F); fE(s, C + l * 5, 7, 1.1, 4.4, P[2]); });   // 20/12: orelhonas por cima do chapéu (a cabeça maior escondia)
     sOutline(s, FCONT);
     const c = document.createElement("canvas"); c.width = Math.round(FW * k); c.height = Math.round(FH * k); const g2 = c.getContext("2d");

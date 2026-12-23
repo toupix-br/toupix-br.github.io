@@ -5,7 +5,7 @@ O `index.html` agora tem só o HTML das telas. O CSS e o código que ficavam den
 
 ## Pastas
 - `index.html`: as telas (HTML) e a lista de arquivos que o jogo carrega, em ordem.
-- `img/toupix-link.jpg`: a foto que aparece quando alguém manda o link do jogo (22/12). Quem aponta pra ela são as linhas `og:` no começo do `index.html`.
+- `img/toupix-link-2.jpg`: a foto que aparece quando alguém manda o link do jogo (23/12). Mudou a foto? Salve com outro nome, porque os aplicativos guardam a antiga pelo endereço (`toupix-link.jpg` é a de 22/12). Quem aponta pra ela são as linhas `og:` no começo do `index.html`.
 - `css/toupix.css`: todo o visual (cores, botões, painéis).
 - `css/academico.css`: o visual do Desafio Acadêmico.
 - `css/lado.css`: o visual da Cavada Lado a Lado (16/12).
@@ -19,6 +19,8 @@ O `index.html` agora tem só o HTML das telas. O CSS e o código que ficavam den
 - `dados-mais.js` (16/12): mais 103 perguntas novas escritas à mão (~8.300 respostas: bichos, comida, geografia, ciência, cultura, games, esporte, coisas e Brasil). Ids começam com `mx_`. Carrega logo depois do `dados-extra.js` e entra no BANCO3 (por isso também ganha as versões "com a letra X").
 - `dados-mais2.js` a `dados-mais5.js` (16/12 e 20/12): mais lotes de perguntas novas no mesmo formato (o 5 tem séries, games, memes e Brasil atual).
 - `dados-mais6.js` (20/12): lote 6, perguntas de conhecimento geral (arquitetos, escultores, movimentos artísticos, música clássica, Modernismo, literatura brasileira, tratados, sítios arqueológicos, história do Brasil, matemática, física, eras geológicas, economia, ciências humanas, UNESCO no Brasil, reis de Portugal, Guerra Fria, fundadores de empresas).
+- `dados-mais7.js` (23/12): lote 7, perguntas amplas (Antigo Testamento, vôlei, natação, uvas e vinhos, rios do mundo, pintores brasileiros, generais, danças folclóricas, lendas urbanas, xadrez, compostos químicos, correntes filosóficas, jornais e revistas, prêmios).
+- `dados-mais8.js` (23/12): lote 8 (personagens da Idade Média, ginastas, esportes radicais, circuitos e GPs de F1, cidades históricas do Brasil, ilhas brasileiras, parques nacionais, animais famosos).
 - Sorteio (20/12, pedido dele: menos "palavra de completar", mais conhecimento): os pesos de verdade ficam em `dados-novas.js`, no `STOP.peso` (curada 0.68, stop 0.09, geo 0.08, cidades 0.04; palavra fácil de completar, família "palavras", tipo "termina em -ção", só 0.015; palavra difícil, família "palavras2", poucas respostas possíveis, 0.05; "com a letra X" de lista específica 0.03; cidades2 0.01) e no `STOP.cota` da Cavada do Dia (5 escritas à mão, 1 "com a letra X", 1 de geografia, nenhuma de palavra).
 - `dados-varredura.js` (14/12): respostas a mais e raridades corrigidas nas perguntas escritas à mão. É só texto fácil de editar
   (`+c Resposta|outro jeito` acrescenta; `>c Resposta` muda a raridade). Explicação no começo do arquivo.
@@ -118,6 +120,7 @@ Pra desligar: `CAMADAS_VIVAS = false` no começo do arquivo.
 - A Cavada Livre usa o mesmo subsolo da Cavada do Dia, então já tem as camadas novas do `js/camadas-vivas.js`.
 
 ## Moedas, preços e conquistas (22/12)
+- **Óculos e luz do capacete** (23/12): nenhum bicho usa óculos por padrão; os redondos são um item de rosto de graça. A lista `LUZ_MEIO` (`js/v6-moedas-e-guarda-roupa.js`) diz quem tem a luz no meio do capacete; hoje são as duas toupeiras.
 - **Preços**: ficam na lista `GRUPOS` (`js/v6-moedas-e-guarda-roupa.js`); os da onça, tucano, boto, preguiça, mico, tamanduá, unicórnio e dragão ficam no `bichos-chibi.js`.
   Toda compra guarda quanto custou em `S.pago`, então mudar um preço nunca mexe no saldo de quem já comprou.
   O que foi comprado antes de 22/12 não tem `S.pago` e vale o preço da época (`PRECO_ANTES`). Não apague essa lista.
