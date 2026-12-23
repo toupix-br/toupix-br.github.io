@@ -44,6 +44,7 @@ Não "corrige" uma palavra que já existe em outra ("cadeia" não vira "cadeira"
 | `fluxo.js` | a cavada: pergunta, resposta, descida |
 | `naja-e-roda-da-toca.js` | a Naja, a Roda da Toca e a Naja Party online |
 | `menu.js` | menu ☰ |
+| `vel-celular.js` | Velocidade no celular: teclado de números do jogo e desconto no tempo de resposta escrita (22/12) |
 | `online-modos.js` | salas online, Masmorra e Velocidade |
 | `botoes-e-paineis.js` | o que cada botão da tela inicial faz, temas da Livre, estatísticas e coleção |
 | `laco.js` | partículas e o laço que desenha a tela |

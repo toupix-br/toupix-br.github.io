@@ -36,3 +36,10 @@ body.contraste #eAcoes { background:#000; } body.contraste #eAcoes #bShare { col
 /* aviso do modo silencioso do iPhone (modos-mais.js): some se abrir o menu ou outro painel */
 #tpSomDica { font-family:Rubik, system-ui, sans-serif !important; }
 body:has(.panel:not(.hide)) #tpSomDica { display:none; }
+
+/* ---------- Velocidade: teclado de números do jogo (js/vel-celular.js) ---------- */
+#velTec { grid-column:1 / -1; display:grid; grid-template-columns:repeat(3, 1fr); gap:6px; touch-action:manipulation; user-select:none; -webkit-user-select:none; }
+#velTec.hide { display:none; }
+#velTec .btn { min-height:clamp(40px, 7.4vh, 56px); padding:0; font-size:22px; background:#2a1d14ee; touch-action:manipulation; }
+#velTec .btn:active { background:var(--amber); color:#1a0d08; }
+@media (max-height:480px) { #velTec { grid-template-columns:repeat(6, 1fr); } #velTec .btn { min-height:38px; } }
