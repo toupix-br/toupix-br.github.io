@@ -33,7 +33,7 @@ $("oTipoSel").onchange = e => { oCfg().tipo = e.target.value; oCfgMuda(); };
 // sai da cena da partida (toca, corrida, velocidade) e volta pro jeito de sala
 function oLimpaCena(lobby = true){
   if (ON) { ON.jogo = false; ON.velR = null; ON.velResR = null; ON.fimR = null; ON.velFim = null; ON.velPrim = null; ON.fimMandado = null; }
-  race = false; RACE = null; free = false; comp = false;
+  race = false; RACE = null; free = false; comp = false; VEL_TECLADO.sai();
   try { MASM_CENA.para(); } catch (e) {} document.body.classList.remove("masmorra"); if (ON) ON.masmFimT = 0;
   try { if (window.VEL_CENA) VEL_CENA.sai(); } catch (e) {} document.body.classList.remove("velcena"); if (ON) ON.velCena = false;   // 30/11b
   ["toca","qp","bar","den","pbar","oRank","vRes","cdown","card","hud","oQuit","oBoom","bSurface","oFim","end","bSkip","cena","masm"].forEach(id => show(id, false));
@@ -366,7 +366,7 @@ function velUpdate(){
     if (s > 0) { const n = Math.ceil(s); $("cdown").innerHTML = tr("count", { n }); show("cdown", true); if (n !== lastCd) { lastCd = n; SOM.conta(false); } return; }
     show("cdown", false); SOM.conta(true);
     if (!g.order.includes(ON.uid)) { mode = "velEsp"; $("cdown").innerHTML = tr("rSpect"); show("cdown", true); return; }
-    mode = "vel"; show("bar", true); $("ans").value = ""; $("msg").textContent = ""; $("ans").focus(); lastTick = 99; }
+    mode = "vel"; show("bar", true); $("ans").value = ""; $("msg").textContent = ""; if (!VEL_TECLADO.prepara(g.q)) $("ans").focus(); lastTick = 99; }   // 22/12: no celular, conta abre o teclado de números do jogo
   if (mode === "vel") { timeLeft = (g.fim - agora) / 1000; const f = clamp(timeLeft / g.cfg.tempo, 0, 1);
     $("ringN").textContent = Math.max(0, Math.ceil(timeLeft)); $("ringFg").style.strokeDashoffset = 150.8*(1 - f);
     $("ringFg").style.stroke = f < .3 ? "#ff5a36" : "#f2a93b"; $("tFill").style.width = (f*100) + "%"; $("tFill").style.background = f < .3 ? "#ff5a36" : "#f2a93b";
@@ -377,9 +377,10 @@ function velUpdate(){
 function velEnvia(){
   const g = ON && ON.room && ON.room.game; if (!g || mode !== "vel") return; const v = $("ans").value, b = normKey(v); if (!b) return;
   const ok = g.q.r.some(x => { const a = normKey(String(x)); return a === b || (!/^\d+$/.test(a) && a.length >= 4 && dist(a, b) <= tolera(a.length, false)); });
-  if (!ok) return erroResp(tr("vWrong"));
-  const t = FB.now(); mode = "velEsp"; show("bar", false); SOM.pousa(3); burst("#ffd257", 16); vib(25);
-  $("cdown").innerHTML = tr("vYou", { s:fmtSeg(t - g.t0) }); show("cdown", true);
+  if (!ok) { erroResp(tr("vWrong")); return VEL_TECLADO.errou(); }
+  const agora = FB.now(), t = Math.max(g.t0, agora - velDesconto(g.q)), desc = agora - t;   // 22/12: desconto de quem escreve no celular (js/vel-celular.js)
+  mode = "velEsp"; show("bar", false); SOM.pousa(3); burst("#ffd257", 16); vib(25);
+  $("cdown").innerHTML = tr("vYou", { s:fmtSeg(t - g.t0) }) + (desc ? `<br>${tr("vDesc", { s:fmtSeg(desc) })}` : ""); show("cdown", true);
   FB.update(oRef(`${ON.code}/live/${ON.uid}`), { vl:{ g:g.gid, r:g.round, s:t } });
 }
 const fmtSeg = ms => (Math.max(0, ms) / 1000).toFixed(2).replace(".", CFG.lang === "pt" ? "," : ".");
@@ -387,8 +388,10 @@ function velTick(g){   // líder: fecha a pergunta e dá os pontos
   if (g.phase !== "go" || ON.velFim === g.round) return;
   const pl = ON.room.players || {}, lv = ON.room.live || {}, ativos = g.order.filter(u => pl[u]), agora = FB.now();
   const certos = ativos.map(u => ({ u, x:oViva(lv, u, "vl", g) })).filter(o => o.x && o.x.r === g.round).map(o => ({ u:o.u, ms:Math.max(0, o.x.s - g.t0) })).sort((a, b) => a.ms - b.ms);
+  // 22/12: em pergunta escrita, espera também o desconto do celular: quem ainda pode passar na frente do primeiro tem essa chance
+  const espera = 400 + (certos.length ? Math.max(0, g.t0 + certos[0].ms + velDescMax(g.q) - (ON.velPrim || agora)) : 0);
   if (g.modo === "vel1" && certos.length && !ON.velPrim) ON.velPrim = agora;   // espera um tiquinho: dois acertos quase juntos, ganha o que chegou antes de verdade
-  const fecha = agora >= g.fim + 500 || (g.modo === "vel1" ? ON.velPrim && agora >= ON.velPrim + 400 : certos.length >= ativos.length);
+  const fecha = agora >= g.fim + 500 || (g.modo === "vel1" ? ON.velPrim && agora >= ON.velPrim + espera : certos.length >= ativos.length);
   if (!fecha) return;
   ON.velFim = g.round; ON.velPrim = null;
   const n = g.order.length, pts = { ...(g.pts || {}) }, res = (g.modo === "vel1" ? certos.slice(0, 1) : certos).map((x, i) => ({ ...x, p:g.modo === "vel1" ? 1 : Math.max(1, n - i) }));
