@@ -26,6 +26,7 @@ O `index.html` agora tem só o HTML das telas. O CSS e o código que ficavam den
 - `dados-mais11.js` (23/12): lote 11 (raças de gado, musicais, brega e romântico, duplas famosas).
 - `dados-mais12.js` (23/12): lote 12 (igrejas e templos, castelos e palácios, navios famosos).
 - `dados-mais13.js` (23/12): lote 13 (Resident Evil, Final Fantasy, God of War, Roblox).
+- `dados-mais14.js` (23/12): lote 14 (estátuas, torres e arranha-céus, maestros).
 - Sorteio (20/12, pedido dele: menos "palavra de completar", mais conhecimento): os pesos de verdade ficam em `dados-novas.js`, no `STOP.peso` (curada 0.68, stop 0.09, geo 0.08, cidades 0.04; palavra fácil de completar, família "palavras", tipo "termina em -ção", só 0.015; palavra difícil, família "palavras2", poucas respostas possíveis, 0.05; "com a letra X" de lista específica 0.03; cidades2 0.01) e no `STOP.cota` da Cavada do Dia (5 escritas à mão, 1 "com a letra X", 1 de geografia, nenhuma de palavra).
 - `dados-varredura.js` (14/12): respostas a mais e raridades corrigidas nas perguntas escritas à mão. É só texto fácil de editar
   (`+c Resposta|outro jeito` acrescenta; `>c Resposta` muda a raridade). Explicação no começo do arquivo.
