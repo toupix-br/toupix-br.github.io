@@ -30,7 +30,7 @@ const KW_V3 = { nobel:["nobel"], ossos:["osso","bone"], orgaos:["orgao","organ"]
 function prepara(p, extra = {}){ const lista = []; NIV.forEach((k, tier) => (p[k] || []).forEach(s => {
     const dificil = s.startsWith("~"), partes = s.replace(/^~/, "").split("|"), en = (partes.find(x => x.startsWith("=")) || "").slice(1) || null;
     const nomes = partes.map(x => x.replace(/^=/, ""));
-    lista.push({ nome:nomes[0], en, chaves:[...new Set(nomes.map(normKey).filter(Boolean))], tier, dificil, i:lista.length }); }));
+    lista.push({ nome:nomes[0], nomes, en, chaves:[...new Set(nomes.map(normKey).filter(Boolean))], tier, dificil, i:lista.length }); }));
   return { id:p.id, tags:p.tags || [], q:p.q, en:p.en || null, lista, fechada:!!p.fechada, kw:p.kw || null, ...extra }; }
 // elementos químicos por grupo (saem da lista de elementos do v3)
 const ELEM_G = [
@@ -371,10 +371,57 @@ const palavraComum = k => { if (!PALCOM) carregaPal(); return PALCOM.has(k); };
 function quaseCurta(g, k){ if (g.length === k.length + 1) { for (let i = 1; i < g.length; i++) if (g[i] === g[i - 1] && g.slice(0, i) + g.slice(i + 1) === k) return true; return false; }
   if (g.length !== k.length) return false; const d = []; for (let i = 0; i < g.length; i++) if (g[i] !== k[i]) d.push(i);
   return d.length === 2 && d[1] === d[0] + 1 && g[d[0]] === k[d[1]] && g[d[1]] === k[d[0]]; }
+/* 23/12 (aceitar mais respostas certas): a mesma resposta escrita de outro jeito. Só compara por igual, sem adivinhar letra:
+   - singular e plural nos dois lados: a lista tem "Plantas" e a pessoa escreve "planta" (antes era recusado);
+   - palavrinhas do meio não contam: "ir no shopping" = "Ir ao shopping", "trocar de roupa" = "Trocar a roupa";
+   - palavras que querem dizer o mesmo (SINONIMO): "assistir televisão" = "Ver TV", "andar de bike" = "Andar de bicicleta";
+   - verbo de apoio na frente (APOIO): "ir ao cinema" = "Cinema", nos dois sentidos;
+   - o nome da própria pergunta pode faltar ou sobrar (CABECA): num sabor de sopa, "cebola" = "Sopa de cebola"; num museu, "Museu do Louvre" = "Louvre";
+   - feminino e masculino nas perguntas de profissão e de bicho (FEM_PROF, FEM_BICHO): "médica" = "Médico", "leoa" = "Leão".
+   Nas perguntas "Com a letra X" não troca uma palavra por outra nem tira o verbo, senão a letra mudaria. */
+const MIOLO = new Set("o a os as um uma uns umas de do da dos das no na nos nas em ao aos com pra pro pras pros para pelo pela e the an of".split(" "));
+const SINONIMO = { assistir:"ver", olhar:"ver", beber:"tomar", televisao:"tv", televisor:"tv", teve:"tv", bike:"bicicleta", moto:"motocicleta", automovel:"carro", foto:"fotografia", refri:"refrigerante",
+  smartphone:"celular", cel:"celular", computador:"pc", zap:"whatsapp", whats:"whatsapp", wpp:"whatsapp", insta:"instagram", face:"facebook", refrigerador:"geladeira", busao:"onibus", niver:"aniversario",
+  churras:"churrasco", mamae:"mae", papai:"pai", fut:"futebol", grana:"dinheiro", burger:"hamburguer", burguer:"hamburguer", facul:"faculdade", cachorro:"cao", dog:"cao" };
+const APOIO = new Set(["ir", "fazer", "ter", "usar", "jogar", "tomar", "ver", "dar", "ficar", "levar"]);
+const FEM_PROF = /^(profissoes|mx_prof_\w+)$/, FEM_BICHO = /^(am_animal|mamiferos|bi_zoo|bi_faunabr|mx_(fazenda|estimacao|savana|bicho_\w+|carnivoro|herbivoro))$/;
+const FEM_FIXO = { leoa:"leao", egua:"cavalo", cadela:"cao", cachorra:"cao", atriz:"ator", garconete:"garcom", juiza:"juiz", cirurgia:"cirurgiao", tecela:"tecelao", artesa:"artesao", escriva:"escrivao" };
+const CABECA = { mx_sopa:"sopa caldo creme", mx_bolo:"bolo torta", mx_suco:"suco", mx_molho:"molho", mx_energia:"energia", mx_pimenta:"pimenta", mx_lanche:"sanduiche pao", mx_com_banana:"bolo doce torta", cm_cha:"cha", cm_pao:"pao", cm_cafe:"cafe", cm_pizza:"pizza",
+  cm_pastel:"pastel", sorvete:"sorvete", queijos:"queijo", mx_recheio_tapioca:"recheio", mx_museu:"museu", mx_lago:"lago", mx_ponte:"ponte", mx_deserto:"deserto", mx_vulcao:"vulcao monte", mx_cachoeira:"cachoeira catarata salto", mx_praia_br:"praia",
+  mx_estadio:"estadio arena", mx_igreja:"igreja catedral basilica templo", mx_castelo_palacio:"castelo palacio", mx_torre:"torre", mx_ilha_br:"ilha", ilhas:"ilha", rios:"rio", mx_rio_mundo:"rio", montanhas:"monte pico morro serra", mx_parque_nacional:"parque",
+  mx_universidade:"universidade", ci_vacinas:"vacina", ci_exames:"exame", mx_premio:"premio", hi_guerras:"guerra", hi_batalhas:"batalha", mx_tratado:"tratado", mx_teorema:"teorema formula regra", mx_lei_fisica:"lei efeito principio", ge_mares:"mar oceano golfo",
+  mx_tipo_papel:"papel", mx_tipo_relogio:"relogio", mx_tipo_bolsa:"bolsa mala", mx_tipo_festa:"festa", mx_tipo_loja:"loja", mx_chapeu:"chapeu", co_tecidos:"tecido", mx_escola_samba:"escola", cm_biscoito:"biscoito bolacha", mx_sabor_bala:"bala", mx_sabor_chiclete:"chiclete" };
+const umSo = w => w.length < 4 || w === "caos" || w === "chaos" ? w : /(oes|aes)$/.test(w) ? w.slice(0, -3) + "ao" : /ns$/.test(w) ? w.slice(0, -2) + "m" : /[aeo]is$/.test(w) && w.length > 4 ? w.slice(0, -2) + "l" : /[rz]es$/.test(w) ? w.slice(0, -2) : w.endsWith("s") ? w.slice(0, -1) : w;
+const masc = w => FEM_FIXO[w] || (/ora$/.test(w) ? w.slice(0, -1) : w.endsWith("a") ? w.slice(0, -1) + "o" : w);
+function jeitos(txt, troca, fem, cab){
+  let p = String(txt).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\(.*?\)/g, " ").replace(/\+/g, "p").replace(/#/g, "sharp").replace(/video[ -]game/g, "videogame").split(/[^a-z0-9]+/).filter(Boolean);
+  p = p.filter((w, i) => i === p.length - 1 || !MIOLO.has(w)).map(umSo);   // a última palavra fica: "vitamina E" não é "vitamina"
+  if (troca) p = p.map(w => Object.prototype.hasOwnProperty.call(SINONIMO, w) ? SINONIMO[w] : w);
+  if (p.join("").length < 3) return { inteiro:[], semVerbo:[] };
+  const com = [p.join(" ")], sem = [];
+  if (troca && p.length > 1 && APOIO.has(p[0]) && p.slice(1).join("").length > 3) sem.push(p.slice(1).join(" "));
+  if (troca && cab && p.length > 1 && cab.includes(p[0]) && p.slice(1).join("").length > 1) sem.push(p.slice(1).join(" "));
+  if (fem) [com, sem].forEach(l => l.push(...l.map(x => x.split(" ").map(masc).join(" "))));
+  return { inteiro:com, semVerbo:sem };
+}
+const INDJ = new WeakMap();   // índice de cada pergunta: feito uma vez, na primeira resposta que não bate igual
+function achaOutroJeito(input, Q){
+  const d = DBY[Q.id], stop = !!(d && d.fonte && d.fonte.stop), base = stop ? d.fonte.stop : Q.id, prof = FEM_PROF.test(base), cab = Object.prototype.hasOwnProperty.call(CABECA, base) ? CABECA[base].split(" ") : null, bicho = FEM_BICHO.test(base);
+  let ind = INDJ.get(Q);
+  if (!ind || ind.n !== Q.lista.length) { ind = { n:Q.lista.length, igual:new Map(), semVerbo:new Map() };
+    const poe = (m, k, a) => { const b = m.get(k); if (!b || a.tier < b.tier) m.set(k, a); };
+    for (const a of Q.lista) for (const nome of [...(a.nomes || [a.nome]), a.en || ""]) { const j = jeitos(nome, !stop, prof, cab); j.inteiro.forEach(k => poe(ind.igual, k, a)); j.semVerbo.forEach(k => poe(ind.semVerbo, k, a)); }
+    INDJ.set(Q, ind); }
+  const js = jeitos(input, !stop, prof || bicho, cab);
+  // o verbo de apoio pode faltar de um lado só ("cinema" = "Ir ao cinema"); com verbos diferentes dos dois lados é outra coisa
+  for (const [ks, m] of [[js.inteiro, ind.igual], [js.inteiro, ind.semVerbo], [js.semVerbo, ind.igual]]) for (const k of ks) { const r = m.get(k); if (r) return r; }
+  return null;
+}
 function acha(input, Q){
   const vs = variantes(input); if (!vs.length) return null;
   for (const v of vs) { const r = Q.lista.find(a => a.chaves.includes(v)); if (r) return r; }
   if (Q.exata) return null;
+  const outro = achaOutroJeito(input, Q); if (outro) return outro;
   const gs = vs.slice(0, 2).filter(g => g.length >= 3), cru = String(input).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(ARTIGO, "").trim();
   if (!gs.length) return null;
   const real = gs.some(palavraReal) && !/\s/.test(cru), comum = real && gs.some(palavraComum);

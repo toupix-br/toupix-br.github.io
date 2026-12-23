@@ -145,12 +145,18 @@ O `index.html` agora tem só o HTML das telas. O CSS e o código que ficavam den
 - Sorteio (20/12, pedido dele: menos "palavra de completar", mais conhecimento): os pesos de verdade ficam em `dados-novas.js`, no `STOP.peso` (curada 0.68, stop 0.09, geo 0.08, cidades 0.04; palavra fácil de completar, família "palavras", tipo "termina em -ção", só 0.015; palavra difícil, família "palavras2", poucas respostas possíveis, 0.05; "com a letra X" de lista específica 0.03; cidades2 0.01) e no `STOP.cota` da Cavada do Dia (5 escritas à mão, 1 "com a letra X", 1 de geografia, nenhuma de palavra).
 - `dados-varredura.js` (14/12): respostas a mais e raridades corrigidas nas perguntas escritas à mão. É só texto fácil de editar
   (`+c Resposta|outro jeito` acrescenta; `>c Resposta` muda a raridade). Explicação no começo do arquivo.
+  Em 23/12 entraram umas 13,5 mil respostas em mais ou menos 200 perguntas do dia a dia (no fim do texto), porque nelas a conferência online quase nunca ajuda:
+  o que não está na lista acaba recusado. Sem resposta de sexo, droga ou ofensa, porque criança joga.
 
 ## Como o jogo confere a resposta (14/12)
 Fica em `js/perguntas.js` (função `acha`). Não liga pra maiúscula, acento, hífen, espaço, artigo e plural ("g shock" = "G-Shock").
 Erro de digitação depende só do tamanho da resposta: até 4 letras tem que estar certo · 5 a 8: 1 erro · 9 a 13: 2 · 14+: 3
 (nome difícil, com `~`, ganha 1 a mais). Trocar duas letras de lugar conta 1; escrever como se fala ("abacachi", "melansia") conta meio.
 Não "corrige" uma palavra que já existe em outra ("cadeia" não vira "cadeira").
+Outros jeitos de dizer a mesma coisa (23/12, função `achaOutroJeito`): singular = plural ("pássaro" = "Pássaros"); feminino = masculino nas
+profissões e nos bichos ("professora", "leoa"); palavra parecida ("assistir televisão" = "Ver TV", lista `SINONIMO`); verbo leve sobrando ou
+faltando ("ir ao cinema" = "Cinema", lista `APOIO`); e o nome da própria pergunta ("cebola" = "Sopa de cebola", lista `CABECA`).
+Nas "Com a letra X" só vale singular/plural e feminino/masculino, pra ninguém trocar a letra com um sinônimo.
 
 ## Os arquivos de `js/` (na ordem em que carregam)
 | Arquivo | O que tem |
