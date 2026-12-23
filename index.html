@@ -18,6 +18,16 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="A toupeira do Toupix e os outros bichos de capacete amarelo numa caverna com ouro e cristais, em pixel art">
 <meta name="twitter:card" content="summary_large_image">
+<!-- 22/12: instalar na tela de início do celular (ícone próprio, sem a barra do navegador) -->
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="img/icone/toupix-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icone/toupix-192.png">
+<link rel="apple-touch-icon" href="img/icone/toupix-iphone-180.png">
+<meta name="theme-color" content="#0b0814">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Toupix">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
 <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Pixelify+Sans:wght@400;600;700&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/toupix.css">
 <link rel="stylesheet" href="css/academico.css">   <!-- 14/12: Desafio Acadêmico -->
@@ -27,6 +37,7 @@
 <link rel="stylesheet" href="css/naja-estilos.css">   <!-- 18/12: estampas da naja que mexem -->
 <link rel="stylesheet" href="css/fim-respostas.css">   <!-- 22/12: resultado do dia com as respostas dos outros -->
 <link rel="stylesheet" href="css/celular.css">   <!-- 22/12: ajustes pro celular (carrega por último) -->
+<link rel="stylesheet" href="css/instalar.css">   <!-- 22/12: passo a passo pra instalar no celular -->
 </head>
 <body>
 <canvas id="cv"></canvas>
@@ -270,6 +281,8 @@
 <script src="dados-mais6.js"></script>   <!-- 20/12: lote 6, perguntas de conhecimento geral (arte, história, ciência, economia, literatura brasileira) -->
 <script src="dados-mais7.js"></script>   <!-- 23/12: lote 7, perguntas amplas de conhecimento geral -->
 <script src="dados-mais8.js"></script>   <!-- 23/12: lote 8, perguntas amplas (Idade Média, esportes, lugares, animais famosos) -->
+<script src="dados-mais9.js"></script>   <!-- 23/12: lote 9, perguntas amplas (mangá, soul e R&B, novelas, livros infantis) -->
+<script src="dados-mais10.js"></script>   <!-- 23/12: lote 10, perguntas amplas (estilistas, comida mexicana, chefs, balé) -->
 <script src="dados-ajustes.js"></script>
 <script src="perguntas-masmorra.js"></script>
 <script src="dados-novas.js"></script>   <!-- 30/11b: perguntas novas, respostas a mais e perguntas de velocidade (por cima dos de cima) -->
@@ -293,6 +306,7 @@
 <script src="js/estado-e-som.js"></script>
 <script src="js/fluxo.js"></script>
 <script src="js/naja-e-roda-da-toca.js"></script>
+<script src="js/toca-capricho.js"></script>   <!-- 23/12: Roda da Toca caprichada (musgo, pele de cobra, cogumelos, teias) -->
 <script src="js/menu.js"></script>
 <script src="js/vel-celular.js"></script>   <!-- 22/12: Velocidade no celular (teclado de números do jogo e desconto no tempo) -->
 <script src="js/online-modos.js"></script>
@@ -321,6 +335,7 @@
 <script src="js/naja-movimento.js"></script>   <!-- 18/12: toupeiras da Naja Party com movimento (segue o relógio) -->
 <script src="js/bichos-rastro.js"></script>   <!-- 18/12: unicórnio solta arco-íris e dragão solta fogo quando cavam -->
 <script src="js/musica.js"></script>   <!-- 22/12: música de cada parte do jogo (menu, camadas, Masmorra) -->
+<script src="js/instalar.js"></script>   <!-- 22/12: instalar no celular (botão no menu, passo a passo e faixa na tela inicial) -->
 <script type="module" src="js/firebase.js"></script>
 </body>
 </html>

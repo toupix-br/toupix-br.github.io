@@ -1,0 +1,30 @@
+/* 22/12: instalar o Toupix no celular (js/instalar.js) */
+/* faixa pequena no céu da tela inicial; some com qualquer painel aberto ou quando começa a cavar */
+#instFaixa { position:fixed; z-index:6; left:50%; top:27vh; transform:translateX(-50%); width:max-content; max-width:min(92vw, 420px); display:flex; align-items:center; gap:10px;
+  background:#241912f2; border:2px solid var(--amber); box-shadow:0 3px 0 #000; padding:8px 8px 8px 10px; font:14px/1.3 Rubik, system-ui, sans-serif; }
+#instFaixa img { width:40px; height:40px; border-radius:9px; flex:none; }
+#instFaixa span { flex:1 1 auto; min-width:0; }
+#instFaixa .btn { flex:none; min-height:44px; padding:6px 10px; font-size:11px; letter-spacing:1px; }
+#instFaixa .instX { width:44px; padding:0; }
+body:has(#title.hide) #instFaixa, body:has(.panel:not(.hide)) #instFaixa, body:has(#v9pres:not(.hide)) #instFaixa, body:has(#tpSomDica) #instFaixa, body:has(#v6cort.fechada) #instFaixa { display:none; }
+
+#instP { position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); width:min(440px, calc(100vw - 24px)); max-height:calc(100vh - 32px); max-height:calc(100dvh - 32px); overflow:auto; z-index:20; font-family:Rubik, system-ui, sans-serif; }
+#instP .instTopo { display:flex; align-items:center; gap:12px; margin-bottom:8px; }
+#instP .instTopo img { width:56px; height:56px; border-radius:13px; flex:none; }
+#instP h2 { font-family:var(--display); letter-spacing:1px; font-size:16px; line-height:1.3; color:var(--amber); margin:0; }
+#instP p { margin:8px 0; font-size:15px; line-height:1.4; }
+#instP ol { list-style:none; margin:12px 0; padding:0; display:grid; gap:12px; }
+#instP li { display:grid; grid-template-columns:30px 1fr; gap:10px; align-items:start; font-size:16px; line-height:1.4; }
+#instP li > i { font:normal 14px/28px var(--display); width:28px; height:28px; text-align:center; background:var(--amber); color:#1a120c; }
+#instP li small { display:block; color:var(--muted); font-size:14px; margin-top:2px; }
+#instP svg { width:20px; height:20px; vertical-align:-4px; fill:none; stroke:var(--gold); stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+#instP .instProg { border:2px solid var(--line); background:var(--well); padding:10px 12px; margin:12px 0; }
+#instP .instProg p { margin:0 0 10px; }
+#instP .instCod { font-family:var(--display); color:var(--gold); user-select:all; -webkit-user-select:all; }
+#instP .btn { min-height:44px; font-size:12px; letter-spacing:1px; }
+#instP .instJa { width:100%; margin:8px 0 12px; }
+body.contraste #instP, body.contraste #instFaixa { background:#000; }
+body:has(#instP:not(.hide)) #v7veu { opacity:1; }
+@media (max-width:350px) { #instFaixa { top:24vh; } #instFaixa img { display:none; } #instP h2 { font-size:14px; } #instP { padding:14px; } }
+/* aberto como app: os botões de baixo não encostam na barrinha do iPhone */
+@media (display-mode:standalone) { #titleBtns { bottom:max(20px, 4vh, env(safe-area-inset-bottom, 0px)); } #bBack { bottom:max(24px, env(safe-area-inset-bottom, 0px)); } }
