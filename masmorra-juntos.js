@@ -71,8 +71,8 @@
     let sec = m ? (m.sec | 0) : 0;
     const s = ctx.salaDoAndar(a, !!sec); if (s.secreta) sec = 1;
     if (a % CHEFE_CADA === 0 && ctx.sorteiaChefe && !(ctx.fimPartida - agora < SOBRA_MIN_MS)) {
-      const { id, bx } = ctx.sorteiaChefe(us, a) || {};   // bx = qual chefão (todos os celulares desenham o mesmo)
-      if (id != null) { us.push(id); return { a, s: s.sala, f: "luta", t0: agora, t: agora + LUTA_MS, q: [id], vg: 1, o: {}, pz: {}, v, us, sec, inf, hp: vidaChefe((ctx.vivos || []).length, a), bx: bx || "", g: {} }; }
+      const { id, bx } = ctx.sorteiaChefe(us) || {};   // bx = qual chefão (todos os celulares desenham o mesmo)
+      if (id != null) { us.push(id, "@" + bx); return { a, s: s.sala, f: "luta", t0: agora, t: agora + LUTA_MS, q: [id], vg: 1, o: {}, pz: {}, v, us, sec, inf, hp: vidaChefe((ctx.vivos || []).length, a), bx: bx || "", g: {} }; }
     }
     const q = ctx.portas.map(P => { const id = ctx.sorteia(P.nv, us); if (id != null) us.push(id); return id; });
     const base = { v, inf };

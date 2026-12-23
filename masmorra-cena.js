@@ -788,10 +788,10 @@
   function chefeCaixa() {
     const p = J.lay.portas, base = p[0].y + p[0].h + 2 * P + (W > H ? Math.round(H * 0.045) : 0), topo = Math.max(J.lay.bandeira.y + J.lay.bandeira.h, J.chefe.topo) + 6, fs = Math.max(13, Math.min(17, Math.round(W * 0.026)));
     const barra = { x: 0, y: topo + fs + 5, w: Math.round(Math.min(W * 0.72, 420)), h: Math.max(10, fs - 2) }; barra.x = Math.round((W - barra.w) / 2);
-    const alt = Math.max(60, Math.min(base - (barra.y + barra.h + 8), W * 0.62, H * 0.42));
+    const alt = Math.max(60, Math.min(base - (barra.y + barra.h + 8), W * 0.74, H * 0.44));
     return { base, topo, fs, barra, alt, x: W / 2 };
   }
-  // 23/12b (pedido dele: mais assustador): a sala escurece, primeiro só os olhos brilham, depois ele urra e aparece.
+  // 24/12 (pedido dele: monstro de lenda, sem clima de demônio): a sala fica só um pouco mais escura, aparece a sombra dele, e aí ele urra e se mostra.
   // Durante a luta ele chega mais perto conforme o tempo acaba, e urra de vez em quando. Com "menos animação" ele só aparece, sem tremer nem avançar.
   const URRO = 750;
   function desenhaChefe(g, agora) {
@@ -802,15 +802,15 @@
     const esc = 1 + perto * 0.13 + (reduz ? 0 : morde * 0.4) + (urra && !reduz ? 0.05 * Math.sin(ciclo / 900 * Math.PI) : 0), alt = B.alt * esc, k = alt / b.img.height, w = b.img.width * k;
     const gol = (agora - c.golpe) / 260, dor = gol < 1; let x = B.x, y = B.base + perto * H * 0.025 + morde * H * 0.05;
     if (!reduz) { if (dor) x += Math.sin(gol * 22) * P * 2; if (urra) x += Math.sin(agora / 18) * P; if (!c.fim) y += Math.sin(agora / 420) * P; if (c.win && c.fim) { y += sai * B.alt * 0.35; x += Math.sin(agora / 20) * P * 2 * (1 - sai); } }
-    g.fillStyle = `rgba(4,0,6,${((reduz ? 0.5 : 0.9 - vindo * 0.38) + perto * 0.12) * some})`; g.fillRect(0, 0, W, H);   // a sala no escuro
+    g.fillStyle = `rgba(4,0,6,${((reduz ? 0.25 : 0.55 - vindo * 0.3) + perto * 0.05) * some})`; g.fillRect(0, 0, W, H);   // a sala no escuro
     const bx = Math.round(x - w / 2), by = Math.round(y - alt), bw = Math.round(w), bh = Math.round(alt);
     if (some > 0) {
       g.save(); g.globalAlpha = 0.5 * some * vindo; g.fillStyle = "#000"; g.fillRect(Math.round(B.x - w * 0.4), Math.round(y - P), Math.round(w * 0.8), 3 * P);
       if (vindo < 1) { g.globalAlpha = Math.min(1, t / 400); g.drawImage(b.sombra, bx, by, bw, bh); }
-      g.globalAlpha = some * vindo; g.drawImage((dor && gol < 0.5) || (c.win && c.fim && Math.floor(sai * 12) % 2) ? b.branco : urra || bote || dor || (c.win && c.fim) ? b.aberta : b.img, bx, by, bw, bh);
+      g.globalAlpha = some * vindo; g.drawImage((dor && gol < 0.5) || (c.win && c.fim && Math.floor(sai * 12) % 2) ? b.branco : urra || bote || dor || (c.win && c.fim) ? b.aberta : !reduz && Math.floor(agora / 520) % 2 ? b.img2 : b.img, bx, by, bw, bh);
       // o brilho dos olhos: pulsa, e no começo é a única luz da sala
       g.globalCompositeOperation = "lighter"; const pulsa = (0.75 + 0.25 * Math.sin(agora / 240)) * some * Math.min(1, t / 300);
-      b.olhos.forEach(([ox, oy, r]) => { const ex = bx + (ox + 1) * k, ey = by + (oy + 1) * k, rr = r * k * (vindo < 1 ? 1.5 : 1.15), h = g.createRadialGradient(ex, ey, 0, ex, ey, rr); h.addColorStop(0, `rgba(${b.luz},${0.75 * pulsa})`); h.addColorStop(0.35, `rgba(${b.luz},${0.28 * pulsa})`); h.addColorStop(1, `rgba(${b.luz},0)`);
+      b.olhos.forEach(([ox, oy, r]) => { const ex = bx + (ox + 1) * k, ey = by + (oy + 1) * k, rr = r * k * (vindo < 1 ? 1.5 : 1.15), h = g.createRadialGradient(ex, ey, 0, ex, ey, rr); h.addColorStop(0, `rgba(${b.luz},${0.32 * pulsa})`); h.addColorStop(0.35, `rgba(${b.luz},${0.12 * pulsa})`); h.addColorStop(1, `rgba(${b.luz},0)`);
         g.globalAlpha = 1; g.fillStyle = h; g.fillRect(ex - rr, ey - rr, 2 * rr, 2 * rr); });
       g.restore();
     }
