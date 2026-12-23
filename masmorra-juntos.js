@@ -4,10 +4,18 @@
    porque tudo depende só de game.m, do que cada um gravou em live/ID e da hora do servidor.
    Desenho: docs/superpowers/specs/2026-12-07-masmorra-juntos-design.md
    Fases de um andar: "esc" (5 s pra escolher a porta) → "perg" (cada um responde a pergunta da sua porta)
-   → "res" (todo mundo passa pela porta) → "desce" (elevador) → andar novo. */
+   → "res" (todo mundo passa pela porta) → "desce" (elevador) → andar novo.
+   CHEFÃO (23/12, pedido do quito): a cada CHEFE_CADA andares não tem porta. A fase é "luta": uma pergunta só pra sala toda, e cada resposta
+   DIFERENTE tira vida dele (GOLPE, pela raridade). Quem está sem vidas também ataca. Venceu = quem morreu volta com 1 vida; o tempo acabou = −1 vida.
+   Cada um grava os seus golpes em live/ID/c.h = { a, l:{k<posição da resposta na lista>:raridade} }; o líder junta todos em game.m.g. */
 (function () {
   "use strict";
   const ESC_MS = 5000, PENAL_S = 2, RES_MS = 1500, DESCE_MS = 1500, MARGEM_MS = 600;
+  const CHEFE_CADA = 5, LUTA_MS = 32000, FIM_LUTA_MS = 3200, SOBRA_MIN_MS = 15000;   // SOBRA_MIN: com menos que isso de partida, o andar é normal
+  const GOLPE = [1, 2, 3, 4, 5, 6];   // COMUM, RARA, ÉPICA, MÍTICA, LENDÁRIA, ULTRA
+  const vidaChefe = (n, a) => Math.min(60, Math.round((4 + 5 * Math.max(1, n)) * (1 + 0.15 * (a / CHEFE_CADA - 1))));   // teto: a lista de respostas tem fim
+  const juntaGolpes = (g, golpes, a) => { const r = { ...(g || {}) }; (golpes || []).forEach(h => { if (h && h.a === a) Object.entries(h.l || {}).forEach(([k, t]) => { if (!(k in r)) r[k] = t; }); }); return r; };
+  const danoTotal = g => Object.values(g || {}).reduce((s, t) => s + (GOLPE[t] || 1), 0);
 
   // vagas por porta = metade dos vivos, arredondando pra cima (pedido dele, 07/12); nunca 0
   const vagas = vivos => Math.max(1, Math.ceil((vivos | 0) / 2));
@@ -62,6 +70,10 @@
     const us = m ? [...(m.us || [])] : [];
     let sec = m ? (m.sec | 0) : 0;
     const s = ctx.salaDoAndar(a, !!sec); if (s.secreta) sec = 1;
+    if (a % CHEFE_CADA === 0 && ctx.sorteiaChefe && !(ctx.fimPartida - agora < SOBRA_MIN_MS)) {
+      const id = ctx.sorteiaChefe(us);
+      if (id != null) { us.push(id); return { a, s: s.sala, f: "luta", t0: agora, t: agora + LUTA_MS, q: [id], vg: 1, o: {}, pz: {}, v, us, sec, inf, hp: vidaChefe((ctx.vivos || []).length, a), g: {} }; }
+    }
     const q = ctx.portas.map(P => { const id = ctx.sorteia(P.nv, us); if (id != null) us.push(id); return id; });
     const base = { v, inf };
     const vg = vagas((ctx.vivos || []).filter(u => vivo(base, u)).length);
@@ -89,10 +101,16 @@
       if (naSala.every(resp) || agora >= m.t) return { f: "res", t: agora + RES_MS, v: descontaVidas(m, c.resultados, c.portas) };
       return null;
     }
+    if (m.f === "luta") {
+      const g = juntaGolpes(m.g, c.golpes, m.a), v = { ...(m.v || {}) };
+      if (danoTotal(g) >= m.hp) { if (!m.inf) (c.vivos || []).forEach(u => { if (!vivo(m, u)) v[u] = 1; }); return { f: "res", win: 1, g, v, t: agora + FIM_LUTA_MS }; }
+      if (agora >= m.t) { if (!m.inf) vivos.forEach(u => { v[u] = Math.max(0, v[u] - 1); }); return { f: "res", win: 0, g, v, t: agora + FIM_LUTA_MS }; }
+      return Object.keys(g).length !== Object.keys(m.g || {}).length ? { g } : null;
+    }
     if (m.f === "res") return agora >= m.t ? { f: "desce", t: agora + DESCE_MS } : null;
     if (m.f === "desce") { if (agora < m.t) return null; return vivos.length ? { novo: true } : { fim: true }; }
     return null;
   }
 
-  window.MASM_JUNTOS = { ESC_MS, PENAL_S, RES_MS, DESCE_MS, MARGEM_MS, vagas, vivo, aloca, completaEscolha, prazoPerg, prazoDoJogador, descontaVidas, novoAndar, proxFase };
+  window.MASM_JUNTOS = { ESC_MS, PENAL_S, RES_MS, DESCE_MS, MARGEM_MS, CHEFE_CADA, GOLPE, vidaChefe, juntaGolpes, danoTotal, vagas, vivo, aloca, completaEscolha, prazoPerg, prazoDoJogador, descontaVidas, novoAndar, proxFase };
 })();

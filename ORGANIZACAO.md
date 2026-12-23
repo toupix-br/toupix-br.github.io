@@ -249,6 +249,15 @@ Pra desligar: `CAMADAS_VIVAS = false` no começo do arquivo.
 - **Conquistas**: ficam em `js/conquistas.js`. Nunca troque o `id` de uma conquista que já saiu (é ele que diz quem já ganhou). As que contam coisas guardadas
   (cavadas, dias seguidos, coleção...) valem pra quem já tinha cumprido: a pessoa recebe quando abre o jogo.
 
+## Masmorra: respostas extras e chefão (23/12)
+- **Respostas extras**: abriu a porta e ainda tem gente respondendo? A pessoa continua respondendo a mesma pergunta até o andar fechar.
+  Cada extra vale metade dos pontos dela, sem o multiplicador da porta (`masmPtsExtra`), e não custa vida.
+- **Chefão a cada 5 andares** (`CHEFE_CADA`): uma pergunta só pra sala toda, 32 s. Cada resposta diferente tira vida dele (`GOLPE`, pela raridade) e vale os pontos dela.
+  Quem está sem vidas também ataca. Venceram: +100 (`CHEFE_PREMIO`) pra quem acertou alguma, e quem morreu volta com 1 vida. Perderam: −1 vida.
+  A vida dele cresce com o número de jogadores (`vidaChefe`). Com menos de 15 s de partida, o andar é normal.
+- Onde fica: a regra e os números em `masmorra-juntos.js`; o desenho dos bichos em `masmorra-chefe.js`; a luta na tela em `masmorra-cena.js` (`chefe...`);
+  o que a pessoa digita em `js/online-modos.js` (`masmLuta`, `masmExtra`). Usa os mesmos lugares do Firebase, **não precisa de regra nova**.
+
 ## Missões do dia (23/12)
 - `js/missoes.js` + `css/missoes.css`. Três por dia, iguais pra todo mundo, uma de cada lista (`MISSOES_FACIL`, `MISSOES_MEDIA`, `MISSOES_OUTRA`): 15, 25 e 35 moedas, mais 25 por fazer as três.
   Ficam no botão MISSÕES da tela inicial, em cima das conquistas (é o mesmo painel). Pra desligar: `MISSOES_LIGADAS = false`.
