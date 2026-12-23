@@ -5,6 +5,7 @@ O `index.html` agora tem só o HTML das telas. O CSS e o código que ficavam den
 
 ## Pastas
 - `index.html`: as telas (HTML) e a lista de arquivos que o jogo carrega, em ordem.
+- `img/toupix-link.jpg`: a foto que aparece quando alguém manda o link do jogo (22/12). Quem aponta pra ela são as linhas `og:` no começo do `index.html`.
 - `css/toupix.css`: todo o visual (cores, botões, painéis).
 - `css/academico.css`: o visual do Desafio Acadêmico.
 - `css/lado.css`: o visual da Cavada Lado a Lado (16/12).
