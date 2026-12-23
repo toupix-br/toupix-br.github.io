@@ -1,0 +1,7 @@
+/* 23/12: aviso de quem apertou um botão antes de as perguntas terminarem de chegar (js/banco-carrega.js) */
+#bancoAviso { position:fixed; left:50%; bottom:calc(18px + env(safe-area-inset-bottom, 0px)); translate:-50% 0; z-index:55; width:min(340px, calc(100vw - 32px)); box-sizing:border-box;
+  padding:12px 14px; background:#1a120cf5; border:2px solid var(--gold); box-shadow:3px 3px 0 #000a; color:var(--cream); font-family:var(--display); font-size:12px; letter-spacing:1px; text-align:center; }
+#bancoAviso .barra { height:8px; margin-top:10px; background:#3a2a1c; }
+#bancoAviso .barra i { display:block; width:100%; height:100%; background:var(--gold); transform-origin:left; transform:scaleX(0); transition:transform .2s; }
+#bancoAviso .btn { margin-top:10px; }
+.bancoEspera { opacity:.7; }

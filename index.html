@@ -39,6 +39,7 @@
 <link rel="stylesheet" href="css/fim-respostas.css">   <!-- 22/12: resultado do dia com as respostas dos outros -->
 <link rel="stylesheet" href="css/missoes.css">   <!-- 23/12: missões do dia -->
 <link rel="stylesheet" href="css/celular.css">   <!-- 22/12: ajustes pro celular (carrega por último) -->
+<link rel="stylesheet" href="css/banco-carrega.css">   <!-- 23/12: aviso "preparando as perguntas" -->
 <link rel="stylesheet" href="css/instalar.css">   <!-- 22/12: passo a passo pra instalar no celular -->
 </head>
 <body>
@@ -273,156 +274,161 @@
 <div class="draft">v10c</div>
 
 
-<script src="dados.js"></script>
-<script src="dados-extra.js"></script>   <!-- 24/11: perguntas novas (BANCO3), separadas do dados.js -->
-<script src="dados-mais.js"></script>   <!-- 16/12: mais 103 perguntas novas (entram no BANCO3) -->
-<script src="dados-mais2.js"></script>   <!-- 16/12: mais perguntas novas, lote 2 -->
-<script src="dados-mais3.js"></script>   <!-- 16/12: mais perguntas novas, lote 3 -->
-<script src="dados-mais4.js"></script>   <!-- 16/12: mais perguntas novas, lote 4 -->
-<script src="dados-mais5.js"></script>   <!-- 20/12: mais perguntas novas, lote 5 (séries, games, memes, Brasil atual) -->
-<script src="dados-mais6.js"></script>   <!-- 20/12: lote 6, perguntas de conhecimento geral (arte, história, ciência, economia, literatura brasileira) -->
-<script src="dados-mais7.js"></script>   <!-- 23/12: lote 7, perguntas amplas de conhecimento geral -->
-<script src="dados-mais8.js"></script>   <!-- 23/12: lote 8, perguntas amplas (Idade Média, esportes, lugares, animais famosos) -->
-<script src="dados-mais9.js"></script>   <!-- 23/12: lote 9, perguntas amplas (mangá, soul e R&B, novelas, livros infantis) -->
-<script src="dados-mais10.js"></script>   <!-- 23/12: lote 10, perguntas amplas (estilistas, comida mexicana, chefs, balé) -->
-<script src="dados-mais11.js"></script>   <!-- 23/12: lote 11, perguntas amplas (raças de gado, musicais, brega, duplas) -->
-<script src="dados-mais12.js"></script>   <!-- 23/12: lote 12, perguntas amplas (igrejas, castelos e palácios, navios) -->
-<script src="dados-mais13.js"></script>   <!-- 23/12: lote 13, perguntas amplas (Resident Evil, Final Fantasy, God of War, Roblox) -->
-<script src="dados-mais14.js"></script>   <!-- 23/12: lote 14, perguntas amplas (estátuas, torres e arranha-céus, maestros) -->
-<script src="dados-mais15.js"></script>   <!-- 23/12: lote 15, perguntas amplas (cientistas mulheres, lugares da Bíblia, rainhas e imperatrizes) -->
-<script src="dados-mais16.js"></script>   <!-- 23/12: lote 16, perguntas amplas (universidades e organizações internacionais) -->
-<script src="dados-mais17.js"></script>   <!-- 23/12: lote 17, perguntas amplas (boxe, pilotos de corrida fora da F1) -->
-<script src="dados-mais18.js"></script>   <!-- 23/12: lote 18, perguntas amplas (goleiros, jogadoras de futebol) -->
-<script src="dados-mais19.js"></script>   <!-- 23/12: lote 19, perguntas amplas (skatistas e surfistas, personagens de Shakespeare) -->
-<script src="dados-mais20.js"></script>   <!-- 23/12: lote 20, perguntas amplas (parque de diversões, piscina e clube, hotel, posto de gasolina, dentista, joias e acessórios) -->
-<script src="dados-mais21.js"></script>   <!-- 23/12: lote 21, perguntas amplas (sobrenomes, marcas brasileiras) -->
-<script src="dados-mais22.js"></script>   <!-- 23/12: lote 22, perguntas amplas (cores (rosa, laranja, roxo, marrom), cheiros, macio, pontudo) -->
-<script src="dados-mais23.js"></script>   <!-- 23/12: lote 23, perguntas amplas (shopping, restaurante, igreja, fazenda, estádio, oficina, Réveillon, ônibus e metrô) -->
-<script src="dados-mais24.js"></script>   <!-- 23/12: lote 24, perguntas amplas (coisas com tela, botão, dentes; que derrete, gira, abre e fecha) -->
-<script src="dados-mais25.js"></script>   <!-- 23/12: lote 25, perguntas amplas (floresta, caverna, condomínio, bombeiro/polícia, pet shop, trem) -->
-<script src="dados-mais26.js"></script>   <!-- 23/12: lote 26, perguntas amplas (medo, manhã, celular, banho, gírias regionais) -->
-<script src="dados-mais27.js"></script>   <!-- 23/12: lote 27, perguntas amplas (casa brasileira, vó, praia, tédio, almoço de domingo) -->
-<script src="dados-mais28.js"></script>   <!-- 23/12: lote 28, perguntas amplas (azedo, amargo, crocante, picante, pesado, transparente) -->
-<script src="dados-mais29.js"></script>   <!-- 23/12: lote 29, perguntas amplas (brilha, grudento, estica, frágil, parede) -->
-<script src="dados-mais30.js"></script>   <!-- 23/12: lote 30, perguntas amplas (casca, caroço, chifre, números, pernas) -->
-<script src="dados-mais31.js"></script>   <!-- 23/12: lote 31, perguntas amplas (céu, chuva, calor, piquenique, festa/balada, cruzeiro) -->
-<script src="dados-mais32.js"></script>   <!-- 23/12: lote 32, perguntas amplas (pescador, mágico, caubói, detetive, jardineiro, soldado) -->
-<script src="dados-mais33.js"></script>   <!-- 23/12: lote 33, perguntas amplas (professor, médico, cozinheiro, pintor/pedreiro, músico, astronauta) -->
-<script src="dados-mais34.js"></script>   <!-- 23/12: lote 34, perguntas amplas (bebê, rei/rainha, bailarina, gamer, turista, idoso) -->
-<script src="dados-mais35.js"></script>   <!-- 23/12: lote 35, perguntas amplas (supermercado, papelaria, banca, camelô/1,99, material de construção, sorveteria) -->
-<script src="dados-mais36.js"></script>   <!-- 23/12: lote 36, perguntas amplas (com as mãos, com os pés, na cama, no carro, no avião, no trabalho) -->
-<script src="dados-mais37.js"></script>   <!-- 23/12: lote 37, perguntas amplas (aniversário, cozinha, escola) -->
-<script src="dados-mais38.js"></script>   <!-- 23/12: lote 38, perguntas amplas (parentes, apelidos carinhosos, encontro, amigos, quarto de adolescente) -->
-<script src="dados-mais39.js"></script>   <!-- 23/12: lote 39, perguntas amplas (cachorro, gato, coisas que se perde, irrita, dá sono) -->
-<script src="dados-mais40.js"></script>   <!-- 23/12: lote 40, perguntas amplas (felicidade, esquecimentos, sons de bichos, onomatopeias) -->
-<script src="dados-mais41.js"></script>   <!-- 23/12: lote 41, perguntas amplas (show, loja de roupas, cemitério, teatro, área de serviço, quintal) -->
-<script src="dados-mais42.js"></script>   <!-- 23/12: lote 42, perguntas amplas (feito de papel, vidro, plástico, metal; reciclável; lixo) -->
-<script src="dados-mais43.js"></script>   <!-- 23/12: lote 43, perguntas amplas (boia na água, pega fogo, couro, borracha, tecido, precisa de água) -->
-<script src="dados-mais44.js"></script>   <!-- 23/12: lote 44, perguntas amplas (palavras em inglês, francês, japonês e espanhol) -->
-<script src="dados-mais45.js"></script>   <!-- 23/12: lote 45, perguntas amplas (siglas, abreviações de internet, latim, italiano) -->
-<script src="dados-mais46.js"></script>   <!-- 23/12: lote 46, perguntas amplas (lugares com fila, silêncio, férias, que cobram entrada) -->
-<script src="dados-mais47.js"></script>   <!-- 23/12: lote 47, perguntas amplas (pares, quadrado, triângulo, comprido, minúsculo, enorme) -->
-<script src="dados-mais48.js"></script>   <!-- 23/12: lote 48, perguntas amplas (dobra, infla, assopra, listrado) -->
-<script src="dados-mais49.js"></script>   <!-- 23/12: lote 49, perguntas amplas (algo que lembra Brasil, EUA, Japão, Itália, França, Argentina) -->
-<script src="dados-mais50.js"></script>   <!-- 23/12: lote 50, perguntas amplas (algo que lembra Portugal, México, China, Inglaterra, Alemanha, Egito) -->
-<script src="dados-mais51.js"></script>   <!-- 23/12: lote 51, perguntas amplas (algo que lembra Espanha, Índia, Grécia, Rússia, Bahia, Minas) -->
-<script src="dados-mais52.js"></script>   <!-- 23/12: lote 52, perguntas amplas (algo que lembra Rio, São Paulo, RS, Pernambuco, Amazônia) -->
-<script src="dados-mais53.js"></script>   <!-- 23/12: lote 53, perguntas amplas (anos 80, 90, 2000 e infância) -->
-<script src="dados-mais54.js"></script>   <!-- 23/12: lote 54, perguntas amplas (profissões: à noite, de uniforme, com crianças, com animais, com comida) -->
-<script src="dados-mais55.js"></script>   <!-- 23/12: lote 55, perguntas amplas (profissões: ar livre, hospital, computador, manual, faculdade) -->
-<script src="dados-mais56.js"></script>   <!-- 23/12: lote 56, perguntas amplas (bichos noturnos, que pulam, em bando, que hibernam, que comem insetos) -->
-<script src="dados-mais57.js"></script>   <!-- 23/12: lote 57, perguntas amplas (bichos que nadam, nascem de ovo, rápidos, lentos, perigosos) -->
-<script src="dados-mais58.js"></script>   <!-- 23/12: lote 58, perguntas amplas (comidas: com a mão, de colher, fritas, de forno, de quando está doente) -->
-<script src="dados-mais59.js"></script>   <!-- 23/12: lote 59, perguntas amplas (comidas com batata, ovo, carne moída, banana) -->
-<script src="dados-mais60.js"></script>   <!-- 23/12: lote 60, perguntas amplas (comidas com queijo, chocolate, leite condensado, coco, mandioca) -->
-<script src="dados-mais61.js"></script>   <!-- 23/12: lote 61, perguntas amplas (recheios, coberturas, bebidas quentes, sabores de bala) -->
-<script src="dados-mais62.js"></script>   <!-- 23/12: lote 62, perguntas amplas (sala de estar, caixa de ferramentas, primeiros socorros, nécessaire, dentro do carro) -->
-<script src="dados-mais63.js"></script>   <!-- 23/12: lote 63, perguntas amplas (esportes com bola, na água, em equipe, com raquete/taco, com veículo) -->
-<script src="dados-mais64.js"></script>   <!-- 23/12: lote 64, perguntas amplas (cantigas infantis, instrumentos de corda e de sopro, músicas de Natal) -->
-<script src="dados-mais65.js"></script>   <!-- 23/12: lote 65, perguntas amplas (falta de luz, chegar em casa, antes de dormir, tristeza, nervosismo) -->
-<script src="dados-mais66.js"></script>   <!-- 23/12: lote 66, perguntas amplas (salão, banco, parque, shopping) -->
-<script src="dados-mais67.js"></script>   <!-- 23/12: lote 67, perguntas amplas (interior, cidade grande, montanha, deserto, ilha deserta) -->
-<script src="dados-mais68.js"></script>   <!-- 23/12: lote 68, perguntas amplas (rio, Polo Norte, ilha tropical, zoológico) -->
-<script src="dados-mais69.js"></script>   <!-- 23/12: lote 69, perguntas amplas (usa na cabeça, no pescoço, roupa de festa, roupa de praia) -->
-<script src="dados-mais70.js"></script>   <!-- 23/12: lote 70, perguntas amplas (nomes de cachorro, de gato, apelidos e nomes de bicho de sítio) -->
-<script src="dados-mais71.js"></script>   <!-- 23/12: lote 71, perguntas amplas (azar, sorte, fim de semana, Dia das Mães) -->
-<script src="dados-mais72.js"></script>   <!-- 23/12: lote 72, perguntas amplas (cinza, dourado, prateado, colorido, peludo, escorregadio) -->
-<script src="dados-mais73.js"></script>   <!-- 23/12: lote 73, perguntas amplas (gaveta da bagunça, embaixo do sofá, duro, mole, avó, adolescente) -->
-<script src="dados-mais74.js"></script>   <!-- 23/12: lote 74, perguntas amplas (mãe fala, coisa de pai, gripado, desculpa de atraso, vizinho chato, grupo da família) -->
-<script src="dados-mais75.js"></script>   <!-- 23/12: lote 75, perguntas amplas (tem tampa, rabo, bico, espinho, dentes, alça) -->
-<script src="dados-mais76.js"></script>   <!-- 23/12: lote 76, perguntas amplas (buraco, fio, cresce, estoura, precisa de chave, usa corda) -->
-<script src="dados-mais77.js"></script>   <!-- 23/12: lote 77, perguntas amplas (corta, dá luz, limpa, mede, esquenta, afunda) -->
-<script src="dados-mais78.js"></script>   <!-- 23/12: lote 78, perguntas amplas (carteira, garagem, porta-malas, sótão, despensa, varanda) -->
-<script src="dados-mais79.js"></script>   <!-- 23/12: lote 79, perguntas amplas (pet shop, lanchonete, maternidade, formatura) -->
-<script src="dados-mais80.js"></script>   <!-- 23/12: lote 80, perguntas amplas (vergonha, mentira, promessa de Ano-Novo, sonho, saudade da infância, escondido) -->
-<script src="dados-mais81.js"></script>   <!-- 23/12: lote 81, perguntas amplas (coleciona, grita, torcedor, jogos de festa) -->
-<script src="dados-mais82.js"></script>   <!-- 23/12: lote 82, perguntas amplas (academia, fila, ônibus, show, loteria) -->
-<script src="dados-mais83.js"></script>   <!-- 23/12: lote 83, perguntas amplas (aluga, conta do mês, conserto, acende, horta, empresta) -->
-<script src="dados-mais84.js"></script>   <!-- 23/12: lote 84, perguntas amplas (lava, validade, troca de tempos em tempos, esconderijo em casa) -->
-<script src="dados-mais85.js"></script>   <!-- 23/12: lote 85, perguntas amplas (delegacia/tribunal, fábrica, estúdio de TV, loja de conveniência) -->
-<script src="dados-mais86.js"></script>   <!-- 23/12: lote 86, perguntas amplas (mago, cowboy, ninja/samurai, vampiro, espião, conto de fadas) -->
-<script src="dados-mais87.js"></script>   <!-- 23/12: lote 87, perguntas amplas (caminhoneiro, surfe, fotógrafo, enfermeiro, arqueólogo, youtuber) -->
-<script src="dados-mais88.js"></script>   <!-- 23/12: lote 88, perguntas amplas (coceira, fome, engorda, faz bem) -->
-<script src="dados-mais89.js"></script>   <!-- 23/12: lote 89, perguntas amplas (falta de educação, briga de casal, proibido em placa, elogio) -->
-<script src="dados-mais90.js"></script>   <!-- 23/12: lote 90, perguntas amplas (estrada, lembrancinha de viagem, parque aquático, museu) -->
-<script src="dados-mais91.js"></script>   <!-- 23/12: lote 91, perguntas amplas (livraria, floricultura, ótica/joalheria, brechó) -->
-<script src="dados-mais92.js"></script>   <!-- 23/12: lote 92, perguntas amplas (bichos de árvore, pequenos, enormes, carnívoros, herbívoros, de rio) -->
-<script src="dados-mais93.js"></script>   <!-- 23/12: lote 93, perguntas amplas (frango, arroz, feijão, peixe, porco, tomate) -->
-<script src="dados-mais94.js"></script>   <!-- 23/12: lote 94, perguntas amplas (morango, limão, maçã, carne de boi, leite, alho e cebola) -->
-<script src="dados-mais95.js"></script>   <!-- 23/12: lote 95, perguntas amplas (madrugada, bicicleta, tempestade, primavera) -->
-<script src="dados-mais96.js"></script>   <!-- 23/12: lote 96, perguntas amplas (computador, teclas, celular, banheiro público) -->
-<script src="dados-mais97.js"></script>   <!-- 23/12: lote 97, perguntas amplas (recreio, professor, cantina, desculpa da lição) -->
-<script src="dados-mais98.js"></script>   <!-- 23/12: lote 98, perguntas amplas (pedra, lã, barro, cesta de Natal, mesa posta) -->
-<script src="dados-mais99.js"></script>   <!-- 23/12: lote 99, perguntas amplas (fantasia, decoração de festa, Dia dos Namorados, Dia das Crianças) -->
-<script src="dados-mais100.js"></script>   <!-- 23/12: lote 100, perguntas amplas (Olimpíadas, Copa do Mundo, Fórmula 1, basquete, vôlei) -->
-<script src="dados-mais101.js"></script>   <!-- 23/12: lote 101, perguntas amplas (Bíblia, povos indígenas, Idade Média, dinossauros, tesouros) -->
-<script src="dados-mais102.js"></script>   <!-- 23/12: lote 102, perguntas amplas (rock, sertanejo, hip hop, orquestra, funk) -->
-<script src="dados-mais103.js"></script>   <!-- 23/12: lote 103, perguntas amplas (BBB, novela, cinema, teatro) -->
-<script src="dados-mais104.js"></script>   <!-- 23/12: lote 104, perguntas amplas (cachorro-quente, pão, hambúrguer, café, sabores) -->
-<script src="dados-mais105.js"></script>   <!-- 23/12: lote 105, perguntas amplas (onde dormir, lugar frio, lugar quente, lua de mel, lugar perigoso) -->
-<script src="dados-mais106.js"></script>   <!-- 23/12: lote 106, perguntas amplas (bolsa, onde sentar, cerveja, papel, relógio) -->
-<script src="dados-mais107.js"></script>   <!-- 23/12: lote 107, perguntas amplas (tipos de festa, loja, talher, conquistas) -->
-<script src="dados-mais108.js"></script>   <!-- 23/12: lote 108, perguntas amplas (sala de espera, elevador, reunião, condomínio) -->
-<script src="dados-mais109.js"></script>   <!-- 23/12: lote 109, perguntas amplas (rodoviária, estacionamento, cassino, feira de artesanato, praça de alimentação, quartel) -->
-<script src="dados-mais110.js"></script>   <!-- 23/12: lote 110, perguntas amplas (boliche/fliperama, karaokê, padaria, açougue) -->
-<script src="dados-mais111.js"></script>   <!-- 23/12: lote 111, perguntas amplas (aquário, ambulância, creche, chácara) -->
-<script src="dados-mais112.js"></script>   <!-- 23/12: lote 112, perguntas amplas (nojo, acalma, preguiça, arrepio, orgulho de ser brasileiro) -->
-<script src="dados-mais113.js"></script>   <!-- 23/12: lote 113, perguntas amplas (férias escolares, segunda-feira, sexta-feira, férias de adulto, feriado prolongado, inverno) -->
-<script src="dados-mais114.js"></script>   <!-- 23/12: lote 114, perguntas amplas (caro, de graça, economizar, gastar sem perceber) -->
-<script src="dados-mais115.js"></script>   <!-- 23/12: lote 115, perguntas amplas (lata, garrafa, caixa, pacote) -->
-<script src="dados-mais116.js"></script>   <!-- 23/12: lote 116, perguntas amplas (pisca, vibra, rola, balança, freezer) -->
-<script src="dados-mais117.js"></script>   <!-- 23/12: lote 117, perguntas amplas (estraga, mancha, queima, amassa, varal, suja) -->
-<script src="dados-mais118.js"></script>   <!-- 23/12: lote 118, perguntas amplas (gruda, flutua, espeta, gelado, encolhe) -->
-<script src="dados-mais119.js"></script>   <!-- 23/12: lote 119, perguntas amplas (mudança, gravidez, entrevista, aposentado, primeiro dia) -->
-<script src="dados-mais120.js"></script>   <!-- 23/12: lote 120, perguntas amplas (motor, chave, espelho, corda, lâmina, pedal) -->
-<script src="dados-mais121.js"></script>   <!-- 23/12: lote 121, perguntas amplas (bichos: peludo, frio, deserto, barulhento, dorminhoco) -->
-<script src="dados-mais122.js"></script>   <!-- 23/12: lote 122, perguntas amplas (tatuagem, gestos, manias, atraso, fim de semana) -->
-<script src="dados-mais123.js"></script>   <!-- 23/12: lote 123, perguntas amplas (xadrez, baralho, sinuca, jogo de tabuleiro, ciclismo) -->
-<script src="dados-mais124.js"></script>   <!-- 23/12: lote 124, perguntas amplas (invenções, eleição, Semana Santa, Finados, ciências) -->
-<script src="dados-mais125.js"></script>   <!-- 23/12: lote 125, perguntas amplas (Roma Antiga, 2ª Guerra, Renascimento, Revolução Industrial, vikings) -->
-<script src="dados-mais126.js"></script>   <!-- 23/12: lote 126, perguntas amplas (pré-história, navegações, Rev. Francesa, Brasil Colônia, astecas/maias/incas) -->
-<script src="dados-mais127.js"></script>   <!-- 23/12: lote 127, perguntas amplas (fruta brasileira, neve, mangue, planta de casa, fruta de verão) -->
-<script src="dados-mais128.js"></script>   <!-- 23/12: lote 128, perguntas amplas (autoescola, trânsito, carro com defeito, viagem de ônibus, motoboy) -->
-<script src="dados-mais129.js"></script>   <!-- 23/12: lote 129, perguntas amplas (jornal, rádio, propaganda, obra, feirante) -->
-<script src="dados-ajustes.js"></script>
-<script src="perguntas-masmorra.js"></script>
-<script src="dados-novas.js"></script>   <!-- 30/11b: perguntas novas, respostas a mais e perguntas de velocidade (por cima dos de cima) -->
-<script src="dados-wikidata.js"></script>   <!-- 14/12: respostas a mais puxadas do Wikidata (o dados-varredura.js aplica) -->
-<script src="dados-varredura.js"></script>   <!-- 14/12: varredura: mais respostas aceitas e raridades corrigidas (por cima dos de cima) -->
-<script src="dados-natal.js"></script>   <!-- 23/12: evento de Natal (datas de início e fim, e as perguntas da Cavada de Natal) -->
+<!-- 23/12: ARQUIVOS DE PERGUNTAS. O type="toupix/banco" faz o navegador NÃO baixar aqui: quem baixa, nesta mesma ordem, é o js/banco-carrega.js,
+     depois que a tela inicial já abriu. Arquivo novo de pergunta entra nesta lista com o MESMO type="toupix/banco" (sem ele, as perguntas não entram no jogo).
+     data-etapa = arquivo com trabalho pesado (BANCO_CARGA.etapa): os de baixo esperam ele acabar.
+     ?v=2 = arquivo que mudou junto com o index: quem está com a versão antiga guardada no celular (até 10 min) baixa a nova na hora, sem misturar as duas. -->
+<script type="toupix/banco" src="dados.js"></script>
+<script type="toupix/banco" src="dados-extra.js"></script>   <!-- 24/11: perguntas novas (BANCO3), separadas do dados.js -->
+<script type="toupix/banco" src="dados-mais.js"></script>   <!-- 16/12: mais 103 perguntas novas (entram no BANCO3) -->
+<script type="toupix/banco" src="dados-mais2.js"></script>   <!-- 16/12: mais perguntas novas, lote 2 -->
+<script type="toupix/banco" src="dados-mais3.js"></script>   <!-- 16/12: mais perguntas novas, lote 3 -->
+<script type="toupix/banco" src="dados-mais4.js"></script>   <!-- 16/12: mais perguntas novas, lote 4 -->
+<script type="toupix/banco" src="dados-mais5.js"></script>   <!-- 20/12: mais perguntas novas, lote 5 (séries, games, memes, Brasil atual) -->
+<script type="toupix/banco" src="dados-mais6.js"></script>   <!-- 20/12: lote 6, perguntas de conhecimento geral (arte, história, ciência, economia, literatura brasileira) -->
+<script type="toupix/banco" src="dados-mais7.js"></script>   <!-- 23/12: lote 7, perguntas amplas de conhecimento geral -->
+<script type="toupix/banco" src="dados-mais8.js"></script>   <!-- 23/12: lote 8, perguntas amplas (Idade Média, esportes, lugares, animais famosos) -->
+<script type="toupix/banco" src="dados-mais9.js"></script>   <!-- 23/12: lote 9, perguntas amplas (mangá, soul e R&B, novelas, livros infantis) -->
+<script type="toupix/banco" src="dados-mais10.js"></script>   <!-- 23/12: lote 10, perguntas amplas (estilistas, comida mexicana, chefs, balé) -->
+<script type="toupix/banco" src="dados-mais11.js"></script>   <!-- 23/12: lote 11, perguntas amplas (raças de gado, musicais, brega, duplas) -->
+<script type="toupix/banco" src="dados-mais12.js"></script>   <!-- 23/12: lote 12, perguntas amplas (igrejas, castelos e palácios, navios) -->
+<script type="toupix/banco" src="dados-mais13.js"></script>   <!-- 23/12: lote 13, perguntas amplas (Resident Evil, Final Fantasy, God of War, Roblox) -->
+<script type="toupix/banco" src="dados-mais14.js"></script>   <!-- 23/12: lote 14, perguntas amplas (estátuas, torres e arranha-céus, maestros) -->
+<script type="toupix/banco" src="dados-mais15.js"></script>   <!-- 23/12: lote 15, perguntas amplas (cientistas mulheres, lugares da Bíblia, rainhas e imperatrizes) -->
+<script type="toupix/banco" src="dados-mais16.js"></script>   <!-- 23/12: lote 16, perguntas amplas (universidades e organizações internacionais) -->
+<script type="toupix/banco" src="dados-mais17.js"></script>   <!-- 23/12: lote 17, perguntas amplas (boxe, pilotos de corrida fora da F1) -->
+<script type="toupix/banco" src="dados-mais18.js"></script>   <!-- 23/12: lote 18, perguntas amplas (goleiros, jogadoras de futebol) -->
+<script type="toupix/banco" src="dados-mais19.js"></script>   <!-- 23/12: lote 19, perguntas amplas (skatistas e surfistas, personagens de Shakespeare) -->
+<script type="toupix/banco" src="dados-mais20.js"></script>   <!-- 23/12: lote 20, perguntas amplas (parque de diversões, piscina e clube, hotel, posto de gasolina, dentista, joias e acessórios) -->
+<script type="toupix/banco" src="dados-mais21.js"></script>   <!-- 23/12: lote 21, perguntas amplas (sobrenomes, marcas brasileiras) -->
+<script type="toupix/banco" src="dados-mais22.js"></script>   <!-- 23/12: lote 22, perguntas amplas (cores (rosa, laranja, roxo, marrom), cheiros, macio, pontudo) -->
+<script type="toupix/banco" src="dados-mais23.js"></script>   <!-- 23/12: lote 23, perguntas amplas (shopping, restaurante, igreja, fazenda, estádio, oficina, Réveillon, ônibus e metrô) -->
+<script type="toupix/banco" src="dados-mais24.js"></script>   <!-- 23/12: lote 24, perguntas amplas (coisas com tela, botão, dentes; que derrete, gira, abre e fecha) -->
+<script type="toupix/banco" src="dados-mais25.js"></script>   <!-- 23/12: lote 25, perguntas amplas (floresta, caverna, condomínio, bombeiro/polícia, pet shop, trem) -->
+<script type="toupix/banco" src="dados-mais26.js"></script>   <!-- 23/12: lote 26, perguntas amplas (medo, manhã, celular, banho, gírias regionais) -->
+<script type="toupix/banco" src="dados-mais27.js"></script>   <!-- 23/12: lote 27, perguntas amplas (casa brasileira, vó, praia, tédio, almoço de domingo) -->
+<script type="toupix/banco" src="dados-mais28.js"></script>   <!-- 23/12: lote 28, perguntas amplas (azedo, amargo, crocante, picante, pesado, transparente) -->
+<script type="toupix/banco" src="dados-mais29.js"></script>   <!-- 23/12: lote 29, perguntas amplas (brilha, grudento, estica, frágil, parede) -->
+<script type="toupix/banco" src="dados-mais30.js"></script>   <!-- 23/12: lote 30, perguntas amplas (casca, caroço, chifre, números, pernas) -->
+<script type="toupix/banco" src="dados-mais31.js"></script>   <!-- 23/12: lote 31, perguntas amplas (céu, chuva, calor, piquenique, festa/balada, cruzeiro) -->
+<script type="toupix/banco" src="dados-mais32.js"></script>   <!-- 23/12: lote 32, perguntas amplas (pescador, mágico, caubói, detetive, jardineiro, soldado) -->
+<script type="toupix/banco" src="dados-mais33.js"></script>   <!-- 23/12: lote 33, perguntas amplas (professor, médico, cozinheiro, pintor/pedreiro, músico, astronauta) -->
+<script type="toupix/banco" src="dados-mais34.js"></script>   <!-- 23/12: lote 34, perguntas amplas (bebê, rei/rainha, bailarina, gamer, turista, idoso) -->
+<script type="toupix/banco" src="dados-mais35.js"></script>   <!-- 23/12: lote 35, perguntas amplas (supermercado, papelaria, banca, camelô/1,99, material de construção, sorveteria) -->
+<script type="toupix/banco" src="dados-mais36.js"></script>   <!-- 23/12: lote 36, perguntas amplas (com as mãos, com os pés, na cama, no carro, no avião, no trabalho) -->
+<script type="toupix/banco" src="dados-mais37.js"></script>   <!-- 23/12: lote 37, perguntas amplas (aniversário, cozinha, escola) -->
+<script type="toupix/banco" src="dados-mais38.js"></script>   <!-- 23/12: lote 38, perguntas amplas (parentes, apelidos carinhosos, encontro, amigos, quarto de adolescente) -->
+<script type="toupix/banco" src="dados-mais39.js"></script>   <!-- 23/12: lote 39, perguntas amplas (cachorro, gato, coisas que se perde, irrita, dá sono) -->
+<script type="toupix/banco" src="dados-mais40.js"></script>   <!-- 23/12: lote 40, perguntas amplas (felicidade, esquecimentos, sons de bichos, onomatopeias) -->
+<script type="toupix/banco" src="dados-mais41.js"></script>   <!-- 23/12: lote 41, perguntas amplas (show, loja de roupas, cemitério, teatro, área de serviço, quintal) -->
+<script type="toupix/banco" src="dados-mais42.js"></script>   <!-- 23/12: lote 42, perguntas amplas (feito de papel, vidro, plástico, metal; reciclável; lixo) -->
+<script type="toupix/banco" src="dados-mais43.js"></script>   <!-- 23/12: lote 43, perguntas amplas (boia na água, pega fogo, couro, borracha, tecido, precisa de água) -->
+<script type="toupix/banco" src="dados-mais44.js"></script>   <!-- 23/12: lote 44, perguntas amplas (palavras em inglês, francês, japonês e espanhol) -->
+<script type="toupix/banco" src="dados-mais45.js"></script>   <!-- 23/12: lote 45, perguntas amplas (siglas, abreviações de internet, latim, italiano) -->
+<script type="toupix/banco" src="dados-mais46.js"></script>   <!-- 23/12: lote 46, perguntas amplas (lugares com fila, silêncio, férias, que cobram entrada) -->
+<script type="toupix/banco" src="dados-mais47.js"></script>   <!-- 23/12: lote 47, perguntas amplas (pares, quadrado, triângulo, comprido, minúsculo, enorme) -->
+<script type="toupix/banco" src="dados-mais48.js"></script>   <!-- 23/12: lote 48, perguntas amplas (dobra, infla, assopra, listrado) -->
+<script type="toupix/banco" src="dados-mais49.js"></script>   <!-- 23/12: lote 49, perguntas amplas (algo que lembra Brasil, EUA, Japão, Itália, França, Argentina) -->
+<script type="toupix/banco" src="dados-mais50.js"></script>   <!-- 23/12: lote 50, perguntas amplas (algo que lembra Portugal, México, China, Inglaterra, Alemanha, Egito) -->
+<script type="toupix/banco" src="dados-mais51.js"></script>   <!-- 23/12: lote 51, perguntas amplas (algo que lembra Espanha, Índia, Grécia, Rússia, Bahia, Minas) -->
+<script type="toupix/banco" src="dados-mais52.js"></script>   <!-- 23/12: lote 52, perguntas amplas (algo que lembra Rio, São Paulo, RS, Pernambuco, Amazônia) -->
+<script type="toupix/banco" src="dados-mais53.js"></script>   <!-- 23/12: lote 53, perguntas amplas (anos 80, 90, 2000 e infância) -->
+<script type="toupix/banco" src="dados-mais54.js"></script>   <!-- 23/12: lote 54, perguntas amplas (profissões: à noite, de uniforme, com crianças, com animais, com comida) -->
+<script type="toupix/banco" src="dados-mais55.js"></script>   <!-- 23/12: lote 55, perguntas amplas (profissões: ar livre, hospital, computador, manual, faculdade) -->
+<script type="toupix/banco" src="dados-mais56.js"></script>   <!-- 23/12: lote 56, perguntas amplas (bichos noturnos, que pulam, em bando, que hibernam, que comem insetos) -->
+<script type="toupix/banco" src="dados-mais57.js"></script>   <!-- 23/12: lote 57, perguntas amplas (bichos que nadam, nascem de ovo, rápidos, lentos, perigosos) -->
+<script type="toupix/banco" src="dados-mais58.js"></script>   <!-- 23/12: lote 58, perguntas amplas (comidas: com a mão, de colher, fritas, de forno, de quando está doente) -->
+<script type="toupix/banco" src="dados-mais59.js"></script>   <!-- 23/12: lote 59, perguntas amplas (comidas com batata, ovo, carne moída, banana) -->
+<script type="toupix/banco" src="dados-mais60.js"></script>   <!-- 23/12: lote 60, perguntas amplas (comidas com queijo, chocolate, leite condensado, coco, mandioca) -->
+<script type="toupix/banco" src="dados-mais61.js"></script>   <!-- 23/12: lote 61, perguntas amplas (recheios, coberturas, bebidas quentes, sabores de bala) -->
+<script type="toupix/banco" src="dados-mais62.js"></script>   <!-- 23/12: lote 62, perguntas amplas (sala de estar, caixa de ferramentas, primeiros socorros, nécessaire, dentro do carro) -->
+<script type="toupix/banco" src="dados-mais63.js"></script>   <!-- 23/12: lote 63, perguntas amplas (esportes com bola, na água, em equipe, com raquete/taco, com veículo) -->
+<script type="toupix/banco" src="dados-mais64.js"></script>   <!-- 23/12: lote 64, perguntas amplas (cantigas infantis, instrumentos de corda e de sopro, músicas de Natal) -->
+<script type="toupix/banco" src="dados-mais65.js"></script>   <!-- 23/12: lote 65, perguntas amplas (falta de luz, chegar em casa, antes de dormir, tristeza, nervosismo) -->
+<script type="toupix/banco" src="dados-mais66.js"></script>   <!-- 23/12: lote 66, perguntas amplas (salão, banco, parque, shopping) -->
+<script type="toupix/banco" src="dados-mais67.js"></script>   <!-- 23/12: lote 67, perguntas amplas (interior, cidade grande, montanha, deserto, ilha deserta) -->
+<script type="toupix/banco" src="dados-mais68.js"></script>   <!-- 23/12: lote 68, perguntas amplas (rio, Polo Norte, ilha tropical, zoológico) -->
+<script type="toupix/banco" src="dados-mais69.js"></script>   <!-- 23/12: lote 69, perguntas amplas (usa na cabeça, no pescoço, roupa de festa, roupa de praia) -->
+<script type="toupix/banco" src="dados-mais70.js"></script>   <!-- 23/12: lote 70, perguntas amplas (nomes de cachorro, de gato, apelidos e nomes de bicho de sítio) -->
+<script type="toupix/banco" src="dados-mais71.js"></script>   <!-- 23/12: lote 71, perguntas amplas (azar, sorte, fim de semana, Dia das Mães) -->
+<script type="toupix/banco" src="dados-mais72.js"></script>   <!-- 23/12: lote 72, perguntas amplas (cinza, dourado, prateado, colorido, peludo, escorregadio) -->
+<script type="toupix/banco" src="dados-mais73.js"></script>   <!-- 23/12: lote 73, perguntas amplas (gaveta da bagunça, embaixo do sofá, duro, mole, avó, adolescente) -->
+<script type="toupix/banco" src="dados-mais74.js"></script>   <!-- 23/12: lote 74, perguntas amplas (mãe fala, coisa de pai, gripado, desculpa de atraso, vizinho chato, grupo da família) -->
+<script type="toupix/banco" src="dados-mais75.js"></script>   <!-- 23/12: lote 75, perguntas amplas (tem tampa, rabo, bico, espinho, dentes, alça) -->
+<script type="toupix/banco" src="dados-mais76.js"></script>   <!-- 23/12: lote 76, perguntas amplas (buraco, fio, cresce, estoura, precisa de chave, usa corda) -->
+<script type="toupix/banco" src="dados-mais77.js"></script>   <!-- 23/12: lote 77, perguntas amplas (corta, dá luz, limpa, mede, esquenta, afunda) -->
+<script type="toupix/banco" src="dados-mais78.js"></script>   <!-- 23/12: lote 78, perguntas amplas (carteira, garagem, porta-malas, sótão, despensa, varanda) -->
+<script type="toupix/banco" src="dados-mais79.js"></script>   <!-- 23/12: lote 79, perguntas amplas (pet shop, lanchonete, maternidade, formatura) -->
+<script type="toupix/banco" src="dados-mais80.js"></script>   <!-- 23/12: lote 80, perguntas amplas (vergonha, mentira, promessa de Ano-Novo, sonho, saudade da infância, escondido) -->
+<script type="toupix/banco" src="dados-mais81.js"></script>   <!-- 23/12: lote 81, perguntas amplas (coleciona, grita, torcedor, jogos de festa) -->
+<script type="toupix/banco" src="dados-mais82.js"></script>   <!-- 23/12: lote 82, perguntas amplas (academia, fila, ônibus, show, loteria) -->
+<script type="toupix/banco" src="dados-mais83.js"></script>   <!-- 23/12: lote 83, perguntas amplas (aluga, conta do mês, conserto, acende, horta, empresta) -->
+<script type="toupix/banco" src="dados-mais84.js"></script>   <!-- 23/12: lote 84, perguntas amplas (lava, validade, troca de tempos em tempos, esconderijo em casa) -->
+<script type="toupix/banco" src="dados-mais85.js"></script>   <!-- 23/12: lote 85, perguntas amplas (delegacia/tribunal, fábrica, estúdio de TV, loja de conveniência) -->
+<script type="toupix/banco" src="dados-mais86.js"></script>   <!-- 23/12: lote 86, perguntas amplas (mago, cowboy, ninja/samurai, vampiro, espião, conto de fadas) -->
+<script type="toupix/banco" src="dados-mais87.js"></script>   <!-- 23/12: lote 87, perguntas amplas (caminhoneiro, surfe, fotógrafo, enfermeiro, arqueólogo, youtuber) -->
+<script type="toupix/banco" src="dados-mais88.js"></script>   <!-- 23/12: lote 88, perguntas amplas (coceira, fome, engorda, faz bem) -->
+<script type="toupix/banco" src="dados-mais89.js"></script>   <!-- 23/12: lote 89, perguntas amplas (falta de educação, briga de casal, proibido em placa, elogio) -->
+<script type="toupix/banco" src="dados-mais90.js"></script>   <!-- 23/12: lote 90, perguntas amplas (estrada, lembrancinha de viagem, parque aquático, museu) -->
+<script type="toupix/banco" src="dados-mais91.js"></script>   <!-- 23/12: lote 91, perguntas amplas (livraria, floricultura, ótica/joalheria, brechó) -->
+<script type="toupix/banco" src="dados-mais92.js"></script>   <!-- 23/12: lote 92, perguntas amplas (bichos de árvore, pequenos, enormes, carnívoros, herbívoros, de rio) -->
+<script type="toupix/banco" src="dados-mais93.js"></script>   <!-- 23/12: lote 93, perguntas amplas (frango, arroz, feijão, peixe, porco, tomate) -->
+<script type="toupix/banco" src="dados-mais94.js"></script>   <!-- 23/12: lote 94, perguntas amplas (morango, limão, maçã, carne de boi, leite, alho e cebola) -->
+<script type="toupix/banco" src="dados-mais95.js"></script>   <!-- 23/12: lote 95, perguntas amplas (madrugada, bicicleta, tempestade, primavera) -->
+<script type="toupix/banco" src="dados-mais96.js"></script>   <!-- 23/12: lote 96, perguntas amplas (computador, teclas, celular, banheiro público) -->
+<script type="toupix/banco" src="dados-mais97.js"></script>   <!-- 23/12: lote 97, perguntas amplas (recreio, professor, cantina, desculpa da lição) -->
+<script type="toupix/banco" src="dados-mais98.js"></script>   <!-- 23/12: lote 98, perguntas amplas (pedra, lã, barro, cesta de Natal, mesa posta) -->
+<script type="toupix/banco" src="dados-mais99.js"></script>   <!-- 23/12: lote 99, perguntas amplas (fantasia, decoração de festa, Dia dos Namorados, Dia das Crianças) -->
+<script type="toupix/banco" src="dados-mais100.js"></script>   <!-- 23/12: lote 100, perguntas amplas (Olimpíadas, Copa do Mundo, Fórmula 1, basquete, vôlei) -->
+<script type="toupix/banco" src="dados-mais101.js"></script>   <!-- 23/12: lote 101, perguntas amplas (Bíblia, povos indígenas, Idade Média, dinossauros, tesouros) -->
+<script type="toupix/banco" src="dados-mais102.js"></script>   <!-- 23/12: lote 102, perguntas amplas (rock, sertanejo, hip hop, orquestra, funk) -->
+<script type="toupix/banco" src="dados-mais103.js"></script>   <!-- 23/12: lote 103, perguntas amplas (BBB, novela, cinema, teatro) -->
+<script type="toupix/banco" src="dados-mais104.js"></script>   <!-- 23/12: lote 104, perguntas amplas (cachorro-quente, pão, hambúrguer, café, sabores) -->
+<script type="toupix/banco" src="dados-mais105.js"></script>   <!-- 23/12: lote 105, perguntas amplas (onde dormir, lugar frio, lugar quente, lua de mel, lugar perigoso) -->
+<script type="toupix/banco" src="dados-mais106.js"></script>   <!-- 23/12: lote 106, perguntas amplas (bolsa, onde sentar, cerveja, papel, relógio) -->
+<script type="toupix/banco" src="dados-mais107.js"></script>   <!-- 23/12: lote 107, perguntas amplas (tipos de festa, loja, talher, conquistas) -->
+<script type="toupix/banco" src="dados-mais108.js"></script>   <!-- 23/12: lote 108, perguntas amplas (sala de espera, elevador, reunião, condomínio) -->
+<script type="toupix/banco" src="dados-mais109.js"></script>   <!-- 23/12: lote 109, perguntas amplas (rodoviária, estacionamento, cassino, feira de artesanato, praça de alimentação, quartel) -->
+<script type="toupix/banco" src="dados-mais110.js"></script>   <!-- 23/12: lote 110, perguntas amplas (boliche/fliperama, karaokê, padaria, açougue) -->
+<script type="toupix/banco" src="dados-mais111.js"></script>   <!-- 23/12: lote 111, perguntas amplas (aquário, ambulância, creche, chácara) -->
+<script type="toupix/banco" src="dados-mais112.js"></script>   <!-- 23/12: lote 112, perguntas amplas (nojo, acalma, preguiça, arrepio, orgulho de ser brasileiro) -->
+<script type="toupix/banco" src="dados-mais113.js"></script>   <!-- 23/12: lote 113, perguntas amplas (férias escolares, segunda-feira, sexta-feira, férias de adulto, feriado prolongado, inverno) -->
+<script type="toupix/banco" src="dados-mais114.js"></script>   <!-- 23/12: lote 114, perguntas amplas (caro, de graça, economizar, gastar sem perceber) -->
+<script type="toupix/banco" src="dados-mais115.js"></script>   <!-- 23/12: lote 115, perguntas amplas (lata, garrafa, caixa, pacote) -->
+<script type="toupix/banco" src="dados-mais116.js"></script>   <!-- 23/12: lote 116, perguntas amplas (pisca, vibra, rola, balança, freezer) -->
+<script type="toupix/banco" src="dados-mais117.js"></script>   <!-- 23/12: lote 117, perguntas amplas (estraga, mancha, queima, amassa, varal, suja) -->
+<script type="toupix/banco" src="dados-mais118.js"></script>   <!-- 23/12: lote 118, perguntas amplas (gruda, flutua, espeta, gelado, encolhe) -->
+<script type="toupix/banco" src="dados-mais119.js"></script>   <!-- 23/12: lote 119, perguntas amplas (mudança, gravidez, entrevista, aposentado, primeiro dia) -->
+<script type="toupix/banco" src="dados-mais120.js"></script>   <!-- 23/12: lote 120, perguntas amplas (motor, chave, espelho, corda, lâmina, pedal) -->
+<script type="toupix/banco" src="dados-mais121.js"></script>   <!-- 23/12: lote 121, perguntas amplas (bichos: peludo, frio, deserto, barulhento, dorminhoco) -->
+<script type="toupix/banco" src="dados-mais122.js"></script>   <!-- 23/12: lote 122, perguntas amplas (tatuagem, gestos, manias, atraso, fim de semana) -->
+<script type="toupix/banco" src="dados-mais123.js"></script>   <!-- 23/12: lote 123, perguntas amplas (xadrez, baralho, sinuca, jogo de tabuleiro, ciclismo) -->
+<script type="toupix/banco" src="dados-mais124.js"></script>   <!-- 23/12: lote 124, perguntas amplas (invenções, eleição, Semana Santa, Finados, ciências) -->
+<script type="toupix/banco" src="dados-mais125.js"></script>   <!-- 23/12: lote 125, perguntas amplas (Roma Antiga, 2ª Guerra, Renascimento, Revolução Industrial, vikings) -->
+<script type="toupix/banco" src="dados-mais126.js"></script>   <!-- 23/12: lote 126, perguntas amplas (pré-história, navegações, Rev. Francesa, Brasil Colônia, astecas/maias/incas) -->
+<script type="toupix/banco" src="dados-mais127.js"></script>   <!-- 23/12: lote 127, perguntas amplas (fruta brasileira, neve, mangue, planta de casa, fruta de verão) -->
+<script type="toupix/banco" src="dados-mais128.js"></script>   <!-- 23/12: lote 128, perguntas amplas (autoescola, trânsito, carro com defeito, viagem de ônibus, motoboy) -->
+<script type="toupix/banco" src="dados-mais129.js"></script>   <!-- 23/12: lote 129, perguntas amplas (jornal, rádio, propaganda, obra, feirante) -->
+<script type="toupix/banco" data-etapa src="dados-ajustes.js?v=2"></script>
+<script type="toupix/banco" src="perguntas-masmorra.js"></script>
+<script type="toupix/banco" data-etapa src="dados-novas.js?v=2"></script>   <!-- 30/11b: perguntas novas, respostas a mais e perguntas de velocidade (por cima dos de cima) -->
+<script type="toupix/banco" src="dados-wikidata.js"></script>   <!-- 14/12: respostas a mais puxadas do Wikidata (o dados-varredura.js aplica) -->
+<script type="toupix/banco" data-etapa src="dados-varredura.js?v=2"></script>   <!-- 14/12: varredura: mais respostas aceitas e raridades corrigidas (por cima dos de cima) -->
+<script type="toupix/banco" src="dados-natal.js?v=2"></script>   <!-- 23/12: evento de Natal (as perguntas da Cavada de Natal) -->
 <script src="bichos-chibi.js"></script>   <!-- 30/11b: os 15 bichos redesenhados (estilo chibi) -->
 <script src="js/naja-estilos.js"></script>   <!-- 18/12: estampas e chapéus novos da naja -->
 <script src="vel-cena.js"></script>   <!-- 30/11b: a cena própria do modo Velocidade (pista de corrida) -->
-<script src="animacoes.js"></script>   <!-- 30/11b: animações das abas e dos painéis -->
-<script src="modos-mais.js"></script>   <!-- 30/11b: Masmorra e Naja mais claras (placas das portas, como funciona, avisos, bicho de cada jogador) -->
+<script src="animacoes.js?v=2"></script>   <!-- 30/11b: animações das abas e dos painéis -->
+<script src="modos-mais.js?v=2"></script>   <!-- 30/11b: Masmorra e Naja mais claras (placas das portas, como funciona, avisos, bicho de cada jogador) -->
 <script src="masmorra-arte.js"></script>   <!-- 07/12: Masmorra 2 — arte das salas em camadas -->
 <script src="masmorra-capricho.js"></script>   <!-- 20/12: Masmorra — mais detalhe no chão de cada sala (poças, tapete, velas, moedas...) -->
 <script src="masmorra-vida.js"></script>   <!-- 07/12: Masmorra 2 — luz, névoa e salas vivas -->
 <script src="masmorra-juntos.js"></script>   <!-- 07/12: Masmorra 2 — a regra do andar (todos juntos) -->
 <script src="masmorra-cena.js"></script>   <!-- 30/11: a cena própria da Masmorra (castelo, salas, portas, animações) -->   <!-- 30/11: perguntas SÓ da Masmorra (BANCO_MASMORRA), não entram no sorteio dos outros modos -->   <!-- 29/11: correções nas perguntas (revisão + wikidata), por cima dos dois de cima -->
 <!-- 14/12: o código do jogo, que ficava todo aqui dentro, foi separado em arquivos na pasta js/ (mesma ordem de antes). Veja ORGANIZACAO.md. -->
+<script src="js/natal-datas.js"></script>   <!-- 23/12: evento de Natal: datas de início e fim (a tela inicial precisa saber antes das perguntas) -->
 <script src="js/idioma.js"></script>
-<script src="js/perguntas.js"></script>
+<script src="js/perguntas.js?v=2"></script>
 <script src="js/toupeira.js"></script>
 <script src="js/mundo.js"></script>
 <script src="js/estado-e-som.js"></script>
@@ -432,11 +438,11 @@
 <script src="js/menu.js"></script>
 <script src="js/vel-celular.js"></script>   <!-- 22/12: Velocidade no celular (teclado de números do jogo e desconto no tempo) -->
 <script src="js/online-modos.js"></script>
-<script src="js/botoes-e-paineis.js"></script>
+<script src="js/botoes-e-paineis.js?v=2"></script>
 <script src="js/laco.js"></script>
 <script src="js/config.js"></script>
 <script src="js/conquistas.js"></script>   <!-- 22/12: a lista de conquistas (o que pedir, prêmio e texto) -->
-<script src="js/v6-moedas-e-guarda-roupa.js"></script>
+<script src="js/v6-moedas-e-guarda-roupa.js?v=2"></script>
 <script src="js/v7-arena-naja.js"></script>
 <script src="js/v8-tela-inicial.js"></script>
 <script src="js/v9-cenarios.js"></script>
@@ -458,7 +464,8 @@
 <script src="js/bichos-rastro.js"></script>   <!-- 18/12: unicórnio solta arco-íris e dragão solta fogo quando cavam -->
 <script src="js/musica.js"></script>   <!-- 22/12: música de cada parte do jogo (menu, camadas, Masmorra) -->
 <script src="js/instalar.js"></script>   <!-- 22/12: instalar no celular (botão no menu, passo a passo e faixa na tela inicial) -->
-<script src="js/natal.js"></script>   <!-- 23/12: evento de Natal (a Cavada de Natal e o botão na tela inicial) -->
-<script type="module" src="js/firebase.js"></script>
+<script src="js/natal.js?v=2"></script>   <!-- 23/12: evento de Natal (a Cavada de Natal e o botão na tela inicial) -->
+<script src="js/banco-carrega.js"></script>   <!-- 23/12: baixa as perguntas com a tela inicial já aberta (tem que ser o último do jogo) -->
+<script type="module" async src="js/firebase.js"></script>
 </body>
 </html>

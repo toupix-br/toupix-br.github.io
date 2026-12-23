@@ -1019,8 +1019,8 @@ co_geladeira
 +e Margarina; Maionese; Ketchup; Mostarda; Molho de pimenta; Geleia; Doce de leite; Leite condensado aberto; Creme de leite; Chocolate; Pudim; Gelatina; Mousse; Bolo; Torta; Salada; Marmita; Feijão; Arroz; Mortadela; Salame; Peito de peru; Salsicha; Linguiça
 +m Fermento biológico; Ração úmida; Insulina; Vacina; Remédio; Esmalte; Batom; Pilha; Farinha; Café em pó; Pão de forma; Tomate; Alface; Cenoura; Limão; Melancia cortada; Abacate; Manteiga de garrafa; Kefir; Kombucha
 `;
-(function(){
-  const nkC = new Map(), nk = s => { s = String(s); let r = nkC.get(s); if (r === undefined) { r = s.toLowerCase().replace(/\+\+/g, "pp").replace(/#/g, "sharp"); if (/[^\x00-\x7f]/.test(r)) r = r.normalize("NFD").replace(/[̀-ͯ]/g, ""); if (r.indexOf("(") >= 0) r = r.replace(/\(.*?\)/g, ""); r = r.replace(/[^a-z0-9]/g, ""); nkC.set(s, r); } return r; };
+BANCO_CARGA.etapa(function* varredura(){   // 23/12: era (function(){ ... })(); virou etapa pra não travar a tela (ver js/perguntas.js)
+  const nkC = BANCO_CARGA.chaves || new Map(), nk = s => { s = String(s); let r = nkC.get(s); if (r === undefined) { r = s.toLowerCase().replace(/\+\+/g, "pp").replace(/#/g, "sharp"); if (/[^\x00-\x7f]/.test(r)) r = r.normalize("NFD").replace(/[̀-ͯ]/g, ""); if (r.indexOf("(") >= 0) r = r.replace(/\(.*?\)/g, ""); r = r.replace(/[^a-z0-9]/g, ""); nkC.set(s, r); } return r; };
   const T = ["c","r","e","m","l","u"], partes = s => String(s).replace(/^~/, "").split("|").map(p => p.replace(/^[~=]/, ""));
   const bancos = [typeof BANCO === "undefined" ? [] : BANCO, typeof BANCO2 === "undefined" ? [] : BANCO2, typeof BANCO3 === "undefined" ? [] : BANCO3];
   const porId = new Map(); bancos.forEach(b => b.forEach(q => { if (q && q.id) porId.set(q.id, q); }));
@@ -1047,23 +1047,23 @@ co_geladeira
     const k = nk(partes(s)[0]).replace(/^(o|a|os|as|um|uma|the)(?=[a-z]{3})/, "");
     [id + "_l_" + k[0], id + "_l2_" + k.slice(0, 2)].forEach(sid => { const S = porId.get(sid); if (S) { poe(S, s, t); info.stop++; } }); }
   let Q = null, id = "", soNovas = false;   // 20/12: depois da linha "@so-novas", resposta que já existe fica com a raridade que tinha
-  ((typeof WIKIDATA_TXT === "string" ? WIKIDATA_TXT + "\n" : "") + String(VARREDURA_TXT)).split("\n").forEach(linha => { linha = linha.trim(); if (!linha || linha.startsWith("#")) return;
+  for (let linha of ((typeof WIKIDATA_TXT === "string" ? WIKIDATA_TXT + "\n" : "") + String(VARREDURA_TXT)).split("\n")) { yield; linha = linha.trim(); if (!linha || linha.startsWith("#")) continue;
     const m = /^([+>])([crelmu])\s+(.*)$/.exec(linha);
-    if (linha === "@so-novas") { soNovas = true; return; }
-    if (!m) { id = linha; Q = porId.get(id) || null; if (!Q) info.semPergunta.push(id); return; }
-    if (!Q) return;
+    if (linha === "@so-novas") { soNovas = true; continue; }
+    if (!m) { id = linha; Q = porId.get(id) || null; if (!Q) info.semPergunta.push(id); continue; }
+    if (!Q) continue;
     const t = m[2], itens = m[3].split(";").map(x => x.trim()).filter(Boolean);
     itens.forEach(s => {
       if (m[1] === "+") { const r = poe(Q, s, t); r === "novo" ? info.add++ : r === "baixou" ? info.mov++ : info.ja++; espalha(id, s, t); }
       else { const it = acha(abre(Q), s); if (!it) { info.semMover.push(id + ": " + s); return; }
         if (it.t !== t) { it.t = t; info.mov++; espalha(id, it.s, t); } }
     });
-  });
+  }
   // "uma cidade do mundo": as cidades do Brasil não estavam na lista (Curitiba, Manaus, Natal... eram recusadas). Entram as 300 maiores, pela ordem de tamanho.
   try { const C = porId.get("am_cidade"); if (C && typeof MUNI === "string") MUNI.split(";").slice(0, 300).forEach((x, i) => { const n = x.split("|")[0]; if (!n) return;
       const r = poe(C, n, i < 30 ? "c" : i < 80 ? "r" : i < 160 ? "e" : "m"); r === "novo" ? info.add++ : r === "baixou" ? info.mov++ : 0; }); } catch (e) {}
   // devolve as listas pro formato do banco (a ordem dentro de cada raridade é mantida; quem mudou de raridade vai pro fim da nova)
-  W.forEach((w, Q) => { T.forEach(t => { if (Q[t]) Q[t] = []; }); w.itens.forEach(it => (Q[it.t] = Q[it.t] || []).push(it.s)); T.forEach(t => { if (Q[t] && !Q[t].length) delete Q[t]; }); });
+  for (const [Q, w] of W) { yield; T.forEach(t => { if (Q[t]) Q[t] = []; }); w.itens.forEach(it => (Q[it.t] = Q[it.t] || []).push(it.s)); T.forEach(t => { if (Q[t] && !Q[t].length) delete Q[t]; }); }
   // 20/12: mais perguntas que, fora da lista, passam a conferir na Wikipédia (palavras que o resumo da página precisa ter)
   try { const KW20 = { ci_remedios:["medicamento","farmaco","remedio","antibiotico","analgesico","drug","medication"], ci_doencas:["doenca","infeccao","sindrome","inflamacao","disease","infection","disorder"],
       ci_exames:["exame","diagnostico","teste","test","imagem"], ci_suplementos:["suplemento","vitamina","aminoacido","supplement"], ci_nutrientes:["vitamina","mineral","nutriente","aminoacido","vitamin","nutrient"],
@@ -1092,4 +1092,4 @@ co_geladeira
   try { const B = porId.get("co_brinquedos"); if (B && !B.kw) B.kw = [["brinquedo","brinquedos","toy","toys"]]; } catch (e) {}   // 18/12: brinquedo fora da lista: confere na Wikipédia
   window.VARREDURA_INFO = info;
   console.info("[varredura] respostas novas", info.add, "· raridade mudada", info.mov, "· já existiam", info.ja, "· não achadas", info.semMover.length, info.semPergunta.length ? "· perguntas não achadas " + info.semPergunta.join(", ") : "");
-})();
+});

@@ -406,5 +406,5 @@
   // a abertura do jogo começa antes do load: tenta já, quando a página termina de montar e, por último, no load
   let abriuMais = false; const tentaAbertura = () => { if (abriuMais) return; try { abriuMais = !!aberturaMais(); } catch (e) { console.error("[animacoes] abertura", e); } };
   tentaAbertura(); if (!abriuMais) { addEventListener("DOMContentLoaded", tentaAbertura); addEventListener("load", tentaAbertura); }
-  if (document.readyState === "complete") liga(); else addEventListener("load", liga);
+  if (document.readyState === "complete") liga(); else addEventListener("DOMContentLoaded", liga);   // 23/12: era no "load", que agora espera as perguntas
 })();

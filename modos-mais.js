@@ -520,7 +520,7 @@
     const escuta = () => { try { FB.onValue(FB.ref(".info/connected"), s => { try { if (!s.val() || typeof ON === "undefined" || !ON || FIRME.saindo) return;
         const sala = ON.code, uid = ON.uid; FB.onDisconnect(noSala("players", sala, uid)).remove().catch(() => {}); FB.onDisconnect(noSala("live", sala, uid)).remove().catch(() => {});
         setTimeout(() => { try { if (typeof ON !== "undefined" && ON && ON.code === sala && FIRME.cru && FIRME.meu && !((FIRME.cru.players || {})[uid])) firmeVolta(); } catch (e) {} }, 1500); } catch (e) {} }); } catch (e) { console.warn("[modos-mais] conexão", e); } };
-    let n = 0; const espera = setInterval(() => { if (window.FB && FB.onValue && FB.onDisconnect) { clearInterval(espera); escuta(); firmeRecarregou(); } else if (++n > 150) clearInterval(espera); }, 200);
+    let n = 0; const espera = setInterval(() => { if (window.FB && FB.onValue && FB.onDisconnect) { clearInterval(espera); escuta(); BANCO_CARGA.quando(firmeRecarregou); } else if (++n > 150) clearInterval(espera); }, 200);
     try { const nm = el("oName"), salvo = localStorage.getItem("tpNome"); if (nm && !nm.value && salvo) nm.value = salvo.slice(0, 15); } catch (e) {}   // lembra o último nome usado
   }
   // a página recarregou no meio de uma sala (o endereço ainda tem ?sala=XXXX e esta aba estava nela há menos de 15 min): entra de novo sozinho
@@ -792,5 +792,5 @@
     setInterval(() => { try { passo(); } catch (e) {} }, 200);
     addEventListener("resize", () => { placasK = ""; });
   }
-  if (document.readyState === "complete") liga(); else addEventListener("load", liga);
+  if (document.readyState === "complete") liga(); else addEventListener("DOMContentLoaded", liga);   // 23/12: era no "load", que agora espera as perguntas
 })();

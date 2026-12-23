@@ -69,7 +69,7 @@ $("stClose").onclick = () => show("stats", false);
 $("colClose").onclick = () => show("colP", false);
 $("bSom").onclick = () => { CFG.som = !CFG.som; aplicaCfg(); if (CFG.som) { SOM.init(); setTimeout(SOM.clique, 60); } };
 function legenda(){ $("legend").innerHTML = TIERS.map((T, k) => T.col === "rainbow" ? `<span class="lu"><b class="rainbow">${L10("tiers")[k]} +${T.pts}</b></span>` : `<span style="color:${T.col}">${L10("tiers")[k]} +${T.pts}</span>`).join("");
-  $("bankline").textContent = tr("nBank", { n:fmtL(pool().length) }); }
+  $("bankline").textContent = BANCO_CARGA.pronto ? tr("nBank", { n:fmtL(pool().length) }) : tr("bancoVem"); }
 function atualizaTitulo(){ if (mode === "title") legenda();
   const feito = DAY && DAY.done, meio = DAY && !DAY.done && (DAY.log.length > 0 || DAY.pend != null), s = seqAtual();
   $("bStart").textContent = feito ? tr("daySee") : meio ? tr("dayResume") : tr("daily");
