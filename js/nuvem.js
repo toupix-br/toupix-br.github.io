@@ -2,7 +2,7 @@
    Cada jogador ganha um código secreto (ex. TOUPA-7K3M-QX9P). O progresso que está no navegador
    vai pro Firebase em salvos/<código>. Em outro celular/link, a pessoa cola o código e os dois progressos se juntam. */
 (function(){
-  const NV_K = ["digEst3","digCol4","digDia4","digAprend4","digV6","digV9","digV10","digCfg2","digViuComo","digNajaVistas"];
+  const NV_K = ["digEst3","digCol4","digDia4","digAprend4","digV6","digV9","digV10","digMissao","digCfg2","digViuComo","digNajaVistas"];
   const NV_ABC = "23456789ABCDEFGHJKMNPQRSTUVWXYZ";            // sem 0/O, 1/I/L: não confunde ao digitar
   const NV_COD = "digCodigo", NV_RELOAD = "digNvReload";
   let nvUltimo = "", nvHora = 0, nvEstado = "";                // nvEstado: "" | "ok" | "erro" | "sobe"
@@ -52,6 +52,7 @@
       if (k === "digDia4") { m = (b.dia > a.dia || (b.dia === a.dia && (b.done && !a.done || (b.log || []).length > (a.log || []).length))) ? b : a; }
       else if (k === "digV10") { m = a.dia === b.dia ? { dia:a.dia, pagas:[...new Set([...(a.pagas || []), ...(b.pagas || [])])].slice(0, 400), soma:Math.max(a.soma || 0, b.soma || 0) }
                                                        : { ...(b.dia > a.dia ? b : a), soma:Math.max(a.soma || 0, b.soma || 0) }; }
+      else if (k === "digMissao") { const maior = c => a[c].map((x, i) => Math.max(x, b[c][i] || 0)); m = a.dia === b.dia ? { dia:a.dia, p:maior("p"), ok:maior("ok") } : b.dia > a.dia ? b : a; }   // 23/12: missões do dia
       else if (k === "digEst3") { m = junta(a, b); const novo = (+b.ultimo || 0) > (+a.ultimo || 0) ? b : a; m.seq = novo.seq || 0; m.ultimo = novo.ultimo ?? null; }
       else if (k === "digNajaVistas") { m = junta(a, b).slice(-900); }
       else if (k === "digAprend4") { m = junta(a, b); Object.keys(m).forEach(id => { if (Array.isArray(m[id])) m[id] = m[id].slice(0, 300); }); }

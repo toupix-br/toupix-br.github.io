@@ -173,7 +173,7 @@ Não "corrige" uma palavra que já existe em outra ("cadeia" não vira "cadeira"
 | `v7-arena-naja.js` … `v10-competitivo.js` | as melhorias das versões 7 a 10 |
 | `nuvem.js` | código de jogador (progresso na nuvem) |
 | `loja-confirma.js` | "Comprar X por N moedas?" |
-| `presente-2000.js` | aviso do presente de 2.000 moedas |
+| `missoes.js` | missões do dia: as três listas, os prêmios e o que cada uma conta (23/12) |
 | `fim-da-cavada.js` | gráfico do fim da Cavada do Dia |
 | `academico-confere.js` | Desafio Acadêmico: correção das respostas (aceita erro de digitação pequeno, recusa outro termo) |
 | `academico-sala.js` | Desafio Acadêmico: a sala de aula em pixel art (Naja professora, bichos alunos) |
@@ -248,6 +248,12 @@ Pra desligar: `CAMADAS_VIVAS = false` no começo do arquivo.
   O que foi comprado antes de 22/12 não tem `S.pago` e vale o preço da época (`PRECO_ANTES`). Não apague essa lista.
 - **Conquistas**: ficam em `js/conquistas.js`. Nunca troque o `id` de uma conquista que já saiu (é ele que diz quem já ganhou). As que contam coisas guardadas
   (cavadas, dias seguidos, coleção...) valem pra quem já tinha cumprido: a pessoa recebe quando abre o jogo.
+
+## Missões do dia (23/12)
+- `js/missoes.js` + `css/missoes.css`. Três por dia, iguais pra todo mundo, uma de cada lista (`MISSOES_FACIL`, `MISSOES_MEDIA`, `MISSOES_OUTRA`): 15, 25 e 35 moedas, mais 25 por fazer as três.
+  Ficam no botão MISSÕES da tela inicial, em cima das conquistas (é o mesmo painel). Pra desligar: `MISSOES_LIGADAS = false`.
+- O andamento fica em `digMissao` e vai pra nuvem. Dois celulares no mesmo dia: vale o maior de cada missão.
+- **O presente de 2.000 moedas acabou** (23/12): jogador novo começa com 0. Quem já tinha recebido fica com tudo, porque as moedas já estão somadas em `S.ganhou`.
 
 ## Ajustes pro celular (22/12)
 - `css/celular.css` (carrega por último): no celular, textos longos em letra comum (Rubik); títulos, números e botões continuam em pixel.
