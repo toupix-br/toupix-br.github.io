@@ -113,7 +113,7 @@ addEventListener("resize", () => { if (document.body.classList.contains("masmorr
 // quem não mandou a própria aparência aparece com o bicho sorteado pelo código (mesma conta do modos-mais.js)
 const masmVisual = u => { const B = ["toupeira","toupmarrom","tatu","coelho","raposa","texugo","pinguim","capivara","gato","caramelo","sapo","coruja","jabuti","panda","dino"], C = ["capacete","capAzul","capRosa","capVerde","capRoxo","capPreto"];
   let h = 2166136261; const s = String(u); for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } h >>>= 0;
-  return { bicho:B[h % B.length], chapeu:C[(h >>> 8) % C.length], rosto:(h >>> 16) % 10 < 7 ? "redondos" : "semRosto" }; };
+  return { bicho:B[h % B.length], chapeu:C[(h >>> 8) % C.length], rosto:h % B.length > 1 && (h >>> 16) % 10 < 7 ? "redondos" : "semRosto" }; };
 // a minha aparência (bicho + roupas da loja), com os padrões preenchidos (o banco apaga objeto vazio)
 const masmAp = () => { try { return Object.fromEntries(V6.GRUPOS.map(([k]) => [k, V6.emUso(k)])); } catch (e) { return null; } };
 if (window.MASM_CENA) MASM_CENA.opcoes({ bichoDe:(ap, u) => V6.bicho(undefined, 4, ap || masmVisual(u)) });
