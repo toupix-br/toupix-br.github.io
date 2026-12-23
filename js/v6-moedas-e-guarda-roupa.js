@@ -176,7 +176,7 @@ var V6 = (() => {
   const padrao = k => GRUPOS.find(g => g[0] === k)[1][0][0];
   const emUso = (k, uso = S.uso) => { const id = uso[k], g = GRUPOS.find(x => x[0] === k)[1]; return g.some(x => x[0] === id) && (tem(id) || id === padrao(k) || uso !== S.uso) ? id : padrao(k); };
   const TUDO_LIBERADO = false;  // 09/12 (pedido dele): skins TRANCADAS de novo + presente único de 2.000 moedas (v2000). Quem estava usando uma skin fica com ela de graça. (07/12 era true.)
-  const tem = id => TUDO_LIBERADO || !!S.itens[id] || GRUPOS.some(g => g[1][0][0] === id);
+  const tem = id => TUDO_LIBERADO || !!S.itens[id] || (id === "noel" && (window.NATAL || {}).on) || GRUPOS.some(g => g[1][0][0] === id);
   const nomeItem = id => L10("v6Itens")[id] || id;
 
   /* 09/12: CARTEIRA. moedas = ganhou − preço dos itens comprados (os de graça, em S.gratis, não contam).
@@ -204,6 +204,10 @@ var V6 = (() => {
       if (it && it[1] > 0 && !S.itens[id]) { S.itens[id] = 1; S.gratis[id] = 1; } });   // vestido hoje = fica com ele de graça
     S.ganhou += 2000; S.v2000 = Date.now();                                          // o presente (1 vez; a nuvem guarda que já ganhou)
   }
+  /* 23/12: EVENTO DE NATAL (datas no dados-natal.js). Durante o evento o gorro é de graça pra todo mundo (ver "tem", acima) e quem está com o capacete
+     padrão já abre o jogo de gorro, uma vez só: se trocar de chapéu, a escolha fica. Quem usa outro chapéu não muda. Acabou o evento: quem não comprou volta pro capacete. */
+  if ((window.NATAL || {}).on && !S.natal26) { S.natal26 = 1; if (emUso("chapeu") === "capacete") S.uso.chapeu = "noel"; }
+  if (!(window.NATAL || {}).on && S.uso.chapeu === "noel" && !tem("noel")) S.uso.chapeu = "capacete";
   acerta(); salva();
 
   /* ---------- v8: BICHOS EM RESOLUÇÃO DOBRADA (52 x 50 pixels finos), cada um com silhueta própria ----------
@@ -427,6 +431,17 @@ var V6 = (() => {
       q.forEach((ch, k) => { const cor = pal[ch]; if (cor) sSet(s, hx + x * 2 + (k & 1), hy + y * 2 + (k >> 1), cor); }); }
     // um fio de luz no alto do chapéu
     for (let x = 0; x < 32; x++) for (let y = 0; y < 12; y++) { const c = sGet(s, hx + x, hy + y), cima = sGet(s, hx + x, hy + y - 1); if (c && cima === "#2d1411" && c !== "#2d1411" && c !== pal.L && y < 6) sSet(s, hx + x, hy + y, clareia(c)); } }
+  // 23/12: gorro de Natal desenhado na resolução fina: barra branca fofinha, ponta caída com pompom e a lanterna no meio (hx + 15 = centro da cabeça)
+  function fGorro(s, hx, hy){
+    const V = ["#d92f27", "#f0594b", "#a01f19"], N = ["#f7f3ec", "#ffffff", "#cfd6e2"], C = "#7a1511";
+    fE(s, hx + 14.5, hy + 10, 10.5, 9.8, [V[0], V[0], V[2]], undefined, (x, y) => y <= hy + 8);
+    fE(s, hx + 10.5, hy + 4.5, 3.4, 2.4, [V[1], V[1], V[0]]);                                       // luz no pano
+    fCurva(s, [[hx + 17, hy + 4], [hx + 25, hy], [hx + 31, hy + 3], [hx + 31.5, hy + 10]], 4, 1.8, V);   // a ponta cai pro lado
+    fP(s, [[hx + 19, hy + 7], [hx + 20, hy + 6], [hx + 21, hy + 5], [hx + 22, hy + 5], [hx + 23, hy + 4], [hx + 24, hy + 4], [hx + 25, hy + 5]], C);   // dobra
+    fR(s, hx + 2, hy + 8, hx + 26, hy + 12, 2, N);                                                 // barra
+    for (let x = hx + 4; x < hx + 26; x += 4) sSet(s, x, hy + 12, N[2]);
+    fE(s, hx + 31, hy + 13, 4.4, 4.4, [FCONT, FCONT, FCONT]); fE(s, hx + 31, hy + 13, 3.4, 3.4, N);   // pompom, com contorno pra não sumir na barra
+    fR(s, hx + 12, hy + 6, hx + 17, hy + 11, 1, ["#3a2a1a", "#5a4630", "#1f150c"]); fR(s, hx + 13, hy + 7, hx + 16, hy + 10, 0, [MCOL.L, MCOL.L, MCOL.L]); fP(s, [[hx + 13, hy + 7], [hx + 14, hy + 7], [hx + 13, hy + 8]], "#ffffff"); }
   // capacete de mina desenhado direto na resolução fina (cúpula redonda, aba e lanterna)
   function fCapacete(s, pal, hx, hy, meio){
     if (meio) {                                                            // 23/12: lanterna no meio, tudo simétrico em volta de hx + 15 (o centro da cabeça)
@@ -450,6 +465,7 @@ var V6 = (() => {
     const pal = { ...MCOL, ...COR, ...(CASCO[ch] || {}) };
     const [hx, hy] = a.chapeu, meio = a.frente && LUZ_MEIO.includes(b.fino);   // a toupeira antiga (sala secreta) é de lado: a lanterna dela continua na frente
     if (a.chapeuK === 1) (CHAPEU[ch] || MOLE.slice(0, 6)).forEach((lin, y) => { for (let x = 0; x < 16; x++) if (pal[lin[x]]) sSet(s, hx + x, hy + y, lin[x] === "0" ? FCONT : pal[lin[x]]); });   // cabeça pequena: chapéu pequeno
+    else if (ch === "noel") fGorro(s, hx, hy);
     else if (CHAPEU[ch]) fChapeu(s, CHAPEU[ch], pal, hx, hy); else fCapacete(s, pal, hx, hy, meio);
     if (a.sobre) a.sobre();
     if (ROSTO8[fa]) ROSTO8[fa](s, a);
@@ -458,7 +474,7 @@ var V6 = (() => {
     // pinta com o tamanho pedido (k pode ser quebrado, tipo 2,5: as bordas de cada pixel são arredondadas pra ficar nítido)
     const c = document.createElement("canvas"); c.width = Math.round(FW * k); c.height = Math.round(FH * k); const g2 = c.getContext("2d");
     s.p.forEach((cor, i) => { if (!cor) return; const x = i % FW, y = (i / FW) | 0, x0 = Math.round(x * k), y0 = Math.round(y * k); g2.fillStyle = cor; g2.fillRect(x0, y0, Math.max(1, Math.round((x + 1) * k) - x0), Math.max(1, Math.round((y + 1) * k) - y0)); });
-    c.v8 = { lamp:a.chapeuK === 1 ? [hx + 13, hy + 4] : meio ? [hx + 14.5, hy + 5.5] : [hx + 26, hy + 7], w:FW, h:FH, k };
+    c.v8 = { lamp:a.chapeuK === 1 ? [hx + 13, hy + 4] : ch === "noel" ? [hx + 14.5, hy + 8.5] : meio && !CHAPEU[ch] ? [hx + 14.5, hy + 5.5] : [hx + 26, hy + 7], w:FW, h:FH, k };
     return c;
   }
   /* ---------- v9: a toupeira e os 5 bichos antigos em resolução dobrada (cada um com a silhueta dele) ---------- */
@@ -635,7 +651,7 @@ var V6 = (() => {
     if (R.cab8) R.cab8(s, { C, cabY, hr, par, f, P, F, M });      // 20/12: o que fica na cabeça vista de trás (crina, chifres, babados)
     // ----- chapéu / capacete
     const pal = { ...MCOL, ...COR, ...(CASCO[ch] || {}) }, [hx, hy] = a.chapeu;
-    if (CHAPEU[ch]) fChapeu(s, CHAPEU[ch], pal, hx, hy); else fCapacete(s, pal, hx, hy, LUZ_MEIO.includes(b && b.fino));
+    if (ch === "noel") fGorro(s, hx, hy); else if (CHAPEU[ch]) fChapeu(s, CHAPEU[ch], pal, hx, hy); else fCapacete(s, pal, hx, hy, LUZ_MEIO.includes(b && b.fino));
     if (R.ore === "longa") [-1, 1].forEach(l => { fE(s, C + l * 5, 6, 2.6, 6.5, F); fE(s, C + l * 5, 7, 1.1, 4.4, P[2]); });   // 20/12: orelhonas por cima do chapéu (a cabeça maior escondia)
     sOutline(s, FCONT);
     const c = document.createElement("canvas"); c.width = Math.round(FW * k); c.height = Math.round(FH * k); const g2 = c.getContext("2d");
