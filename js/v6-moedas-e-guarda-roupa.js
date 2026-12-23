@@ -175,7 +175,7 @@ var V6 = (() => {
   const LUZ_MEIO = ["toupeira", "toupmarrom"];   // 23/12 (pedido do quito): bichos com a lanterna no MEIO do capacete; os outros têm ela do lado
   const padrao = k => GRUPOS.find(g => g[0] === k)[1][0][0];
   const emUso = (k, uso = S.uso) => { const id = uso[k], g = GRUPOS.find(x => x[0] === k)[1]; return g.some(x => x[0] === id) && (tem(id) || id === padrao(k) || uso !== S.uso) ? id : padrao(k); };
-  const TUDO_LIBERADO = false;  // 09/12 (pedido dele): skins TRANCADAS de novo + presente único de 2.000 moedas (v2000). Quem estava usando uma skin fica com ela de graça. (07/12 era true.)
+  const TUDO_LIBERADO = false;  // 09/12 (pedido dele): skins TRANCADAS de novo (o presente de 2.000 moedas saiu em 23/12). Quem estava usando uma skin fica com ela de graça. (07/12 era true.)
   const tem = id => TUDO_LIBERADO || !!S.itens[id] || (id === "noel" && (window.NATAL || {}).on) || GRUPOS.some(g => g[1][0][0] === id);
   const nomeItem = id => L10("v6Itens")[id] || id;
 
@@ -202,7 +202,7 @@ var V6 = (() => {
   if (!S.v2000) {
     GRUPOS.forEach(([k, lista]) => { const id = S.uso[k], it = lista.find(x => x[0] === id);
       if (it && it[1] > 0 && !S.itens[id]) { S.itens[id] = 1; S.gratis[id] = 1; } });   // vestido hoje = fica com ele de graça
-    S.ganhou += 2000; S.v2000 = Date.now();                                          // o presente (1 vez; a nuvem guarda que já ganhou)
+    S.v2000 = Date.now();   // 23/12 (pedido do quito): ninguém mais ganha 2.000 moedas ao começar. Quem ganhou antes já tem elas somadas em "ganhou" e não muda nada. A marca fica: é ela que faz isto rodar uma vez só
   }
   /* 23/12: EVENTO DE NATAL (datas no dados-natal.js). Durante o evento o gorro é de graça pra todo mundo (ver "tem", acima) e quem está com o capacete
      padrão já abre o jogo de gorro, uma vez só: se trocar de chapéu, a escolha fica. Quem usa outro chapéu não muda. Acabou o evento: quem não comprou volta pro capacete. */
@@ -959,7 +959,7 @@ var V6 = (() => {
     const d = moleD; vel = dt > 0 ? (d - dAnt) / dt : 0;
     if (started && d > 0) { const Li = layerAt(d), a = LAYERS[Li].from, b = LAYERS[Li + 1] ? LAYERS[Li + 1].from : TOUR_END, u = $("v6progU"); if (u) { u.style.width = Math.max(0, Math.min(100, (d - a) / (b - a) * 100)).toFixed(1) + "%"; u.style.background = corCamada(Li + 1); } }
     if (mode === "dig" && !race && d > dAnt) {
-      for (let k = Math.max(1, Math.floor(dAnt / 630) - 1); bauEm(k) <= d; k++) { const m = bauEm(k); if (m > dAnt && m <= d && !abertos.has(k)) { abertos.add(k); const n = 3 + Math.floor(h(k, 92)*6); bausRun += n; S.baus++; V6.ganha(n);
+      for (let k = Math.max(1, Math.floor(dAnt / 630) - 1); bauEm(k) <= d; k++) { const m = bauEm(k); if (m > dAnt && m <= d && !abertos.has(k)) { abertos.add(k); const n = 3 + Math.floor(h(k, 92)*6); bausRun += n; S.baus++; V6.ganha(n); MISSOES.conta("baus");
         const C = moleCenter(); fx.push({ t:0, x:C.x + SPX*17, y:wyOf(m), txt:"+" + n + " 🪙", col:"#ffd257" }); SOM.veio(4); } }
       const Li = layerAt(d); if (Li > S.camadas) { S.camadas = Li; V6.ganha(15); V6.toast("🪙 +15 · " + tr("v6Layer", { x:L10("layers")[Li] })); }
     }

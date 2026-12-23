@@ -1,0 +1,6 @@
+/* 23/12: missões do dia (js/missoes.js). As linhas usam o mesmo visual das conquistas (.v6conq, no css/toupix.css). */
+#misL { margin-bottom:10px; }
+#misL li { opacity:1; }
+#misL .misTopo { justify-content:space-between; padding-top:0; }
+#misL .misNota { padding:0; }
+.misSelo { font-weight:400; color:var(--gold); white-space:nowrap; }

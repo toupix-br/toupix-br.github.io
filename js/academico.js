@@ -174,7 +174,7 @@
     J.travado = true; J.acertos++; J.log.push(1); topoUI(); som("passou"); setTimeout(() => som("camada"), 120);
     ACAD_SALA.reage("certo"); $("acQuadro").classList.add("certo");
     $("acVolta").className = "ok"; $("acVolta").innerHTML = r.quase ? `✓ VALEU! (o certo é <b>${esc(J.atual.r[0])}</b>)` : "✓ CERTO!";
-    try { if (window.V6 && V6.ganha) V6.ganha(MOEDAS_POR_ACERTO); } catch (e) {}
+    try { if (window.V6 && V6.ganha) V6.ganha(MOEDAS_POR_ACERTO); MISSOES.conta("acad"); } catch (e) {}
     $("acIn").disabled = true; $("acVai").disabled = true;
     setTimeout(() => { if (J && J.travado && !J.fim) proxima(); }, r.quase ? 1900 : 1300);
   }
