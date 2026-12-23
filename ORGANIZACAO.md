@@ -21,6 +21,7 @@ O `index.html` agora tem só o HTML das telas. O CSS e o código que ficavam den
 - `dados-mais6.js` (20/12): lote 6, perguntas de conhecimento geral (arquitetos, escultores, movimentos artísticos, música clássica, Modernismo, literatura brasileira, tratados, sítios arqueológicos, história do Brasil, matemática, física, eras geológicas, economia, ciências humanas, UNESCO no Brasil, reis de Portugal, Guerra Fria, fundadores de empresas).
 - `dados-mais7.js` (23/12): lote 7, perguntas amplas (Antigo Testamento, vôlei, natação, uvas e vinhos, rios do mundo, pintores brasileiros, generais, danças folclóricas, lendas urbanas, xadrez, compostos químicos, correntes filosóficas, jornais e revistas, prêmios).
 - `dados-mais8.js` (23/12): lote 8 (personagens da Idade Média, ginastas, esportes radicais, circuitos e GPs de F1, cidades históricas do Brasil, ilhas brasileiras, parques nacionais, animais famosos).
+- `dados-mais9.js` (23/12): lote 9 (mangás, soul/R&B/blues, personagens de novela, personagens de livros infantis e juvenis).
 - Sorteio (20/12, pedido dele: menos "palavra de completar", mais conhecimento): os pesos de verdade ficam em `dados-novas.js`, no `STOP.peso` (curada 0.68, stop 0.09, geo 0.08, cidades 0.04; palavra fácil de completar, família "palavras", tipo "termina em -ção", só 0.015; palavra difícil, família "palavras2", poucas respostas possíveis, 0.05; "com a letra X" de lista específica 0.03; cidades2 0.01) e no `STOP.cota` da Cavada do Dia (5 escritas à mão, 1 "com a letra X", 1 de geografia, nenhuma de palavra).
 - `dados-varredura.js` (14/12): respostas a mais e raridades corrigidas nas perguntas escritas à mão. É só texto fácil de editar
   (`+c Resposta|outro jeito` acrescenta; `>c Resposta` muda a raridade). Explicação no começo do arquivo.
@@ -59,6 +60,7 @@ Não "corrige" uma palavra que já existe em outra ("cadeia" não vira "cadeira"
 | `cavada-lado.js` | Cavada Lado a Lado (16/12): a cavada diária vendo os outros cavarem do lado (fantasmas de quem já jogou + quem está jogando ao vivo), a pista, a lista no cartão e a classificação no fim |
 | `fim-respostas.js` | fim da Cavada do Dia: a sua posição, as mais raras de hoje e o que os outros responderam em cada pergunta (22/12) |
 | `musica.js` | música do menu, das camadas, da Velocidade e da Masmorra (22/12) |
+| `instalar.js` | instalar o jogo na tela de início do celular: botão no menu ☰, passo a passo e faixa na tela inicial (22/12) |
 | `firebase.js` | conexão com o Firebase |
 
 ## Cuidado ao mexer
@@ -151,6 +153,13 @@ Tudo é tocado na hora pelo navegador, nota por nota: não tem arquivo de áudio
 - **Sons** (`SOM`, no `js/estado-e-som.js`): a pá soa diferente em cada camada (`PA_DA_CAMADA`). Quando criar uma camada nova, acrescente ela ali e no `TEMA_DA_CAMADA` do `musica.js`.
 - O jogador desliga só a música no menu ☰ (botão MÚSICA); o botão SOM desliga os dois.
 
+## Instalar no celular (22/12)
+- `manifest.webmanifest` diz o nome, o ícone e que o jogo abre sem a barra do navegador. Os ícones ficam em `img/icone/`:
+  `toupix-*` é o quadrado comum, `toupix-android-*` tem folga em volta (o Android recorta em círculo) e `toupix-iphone-180` é o do iPhone.
+- `js/instalar.js` + `css/instalar.css`: o botão no menu ☰, o passo a passo e a faixa na tela inicial (só no celular, depois da primeira cavada, some pra sempre ao fechar).
+  Pra desligar: `INSTALAR_LIGADO = false`.
+- **Não tem service worker de propósito**: assim as atualizações do site chegam sozinhas em quem instalou. Em troca, o jogo precisa de internet pra abrir.
+- **iPhone**: o app instalado não enxerga o que foi salvo no Safari. Por isso o passo a passo mostra o código do jogador e o app oferece trazer o progresso na primeira vez.
 ## Velocidade e Roda da Toca caprichadas (23/12)
 - **Velocidade** (`vel-cena.js`, função `capricho()` no fim do `pintaFundo`): nuvens finas, fachos de luz dos refletores, grama aparada em faixas com florzinhas,
   pegadas no meio das raias e, embaixo da pista, cerca branca com arbustos, flores e cones. Tudo no fundo parado (não pesa por quadro).
