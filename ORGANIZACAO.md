@@ -290,7 +290,7 @@ Tudo é tocado na hora pelo navegador, nota por nota: não tem arquivo de áudio
 ## Evento de Natal (23/12)
 - **Datas e perguntas**: `dados-natal.js`. O evento liga e desliga sozinho pela data do aparelho (23/12/2026 a 06/01/2027). Pra desligar antes: `NATAL_LIGADO = false`.
   Pra ver fora da época: abra o jogo com `?natal=1` no fim do endereço (`?natal=0` mostra sem o evento).
-- **Cavada de Natal** (`js/natal.js` + `css/natal.css`): botão vermelho na tela inicial, 7 perguntas sorteadas de 16 (14 novas e 2 que já existiam). É uma Cavada Livre com fim:
+- **Cavada de Natal** (`js/natal.js` + `css/natal.css`): botão vermelho na tela inicial, 7 perguntas sorteadas de 43 (quase 5 mil respostas). É uma Cavada Livre com fim:
   dá moedas e entra na coleção, mas não mexe na Cavada do Dia nem na sequência 🔥. As perguntas novas não entram no sorteio dos outros modos.
 - **Cenário** "natal" (`js/v9-cenarios.js`): aparece pra quem usa o cenário automático. Quem escolheu outro cenário fica com ele, com neve caindo por cima.
 - **Gorro** (`fGorro`, no `js/v6-moedas-e-guarda-roupa.js`): de graça durante o evento. Quem está com o capacete padrão já abre o jogo de gorro e pode trocar no guarda-roupa.
