@@ -283,8 +283,8 @@
   .legend { display:flex; flex-wrap:wrap; justify-content:center; gap:5px; }
   .legend span { font-family:var(--display); font-size:10px; letter-spacing:1px; padding:3px 6px; border:2px solid currentColor; background:#0b0814d9; white-space:nowrap; }
   .legend span.lu { border-color:var(--gold); }
-  .bankline { font-family:var(--display); font-size:10px; letter-spacing:2px; color:var(--muted); text-shadow:0 2px 0 #000; }
-  @media (max-height:760px) { .bankline { display:none; } #howto { margin-top:12px; } }
+  .bankline { display:none; }   /* 23/12: o número de perguntas saiu da tela inicial */
+  @media (max-height:760px) { #howto { margin-top:12px; } }
   @media (max-height:640px) { .sub { display:none; } }
   @media (max-height:540px) { #howto { display:none; } }
   /* painel "como jogar" (abre sozinho na primeira visita) */
