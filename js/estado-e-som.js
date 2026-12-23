@@ -73,6 +73,7 @@ const SOM = (() => {
     chocalho: () => ruido(.045, .05, 5200, 3),
     passou: () => { marimba(nota(3), .15, .13); marimba(nota(5), .3, .14, .08); },
     urro: (em = 0) => { tom(95, 1.1, "sawtooth", .16, 34, em, .5); tom(71, 1.2, "square", .08, 28, em + .04, .4); tom(140, .5, "sawtooth", .06, 48, em + .02, .4); },   // 23/12: chefão da Masmorra
+    guizos: () => { for (let i = 0; i < 6; i++) { tom(2100 + (i % 2) * 260, .16, "triangle", .05, 0, i * .12, .6); tom(3150, .1, "sine", .025, 0, i * .12, .6); } },   // sinos antes do Krampus
     bote: () => { ruido(.6, .3, 900, .6); tom(260, .45, "sawtooth", .13, 55); } };
 })();
 

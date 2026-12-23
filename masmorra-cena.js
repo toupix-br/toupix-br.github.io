@@ -795,7 +795,7 @@
   // Durante a luta ele chega mais perto conforme o tempo acaba, e urra de vez em quando. Com "menos animação" ele só aparece, sem tremer nem avançar.
   const URRO = 750;
   function desenhaChefe(g, agora) {
-    const c = J.chefe; if (!c || !window.MASM_CHEFE) return; const b = window.MASM_CHEFE.imagens(J.andar), B = chefeCaixa(), reduz = OP.reduz, t = agora - c.t0;
+    const c = J.chefe; if (!c || !window.MASM_CHEFE) return; const b = window.MASM_CHEFE.imagens(J.andar, c.tipo), B = chefeCaixa(), reduz = OP.reduz, t = agora - c.t0;
     const vindo = reduz ? 1 : Math.max(0, Math.min(1, (t - URRO) / 250)), sai = c.fim ? Math.min(1, (agora - c.fim) / 1100) : 0, bote = c.fim && !c.win;
     const perto = reduz ? 0 : Math.min(1, ((c.fim || agora) - c.t0) / (c.dur || 32000)), ciclo = (t - URRO) % 6500, urra = !c.fim && t > URRO && ciclo < 900;
     const morde = bote ? Math.sin(Math.min(1, sai / 0.75) * Math.PI / 2) : 0, some = c.fim ? (c.win ? 1 - sai : sai < 0.75 ? 1 : (1 - sai) / 0.25) : 1;
@@ -825,7 +825,7 @@
       const d = (agora - t.t0 - VOO) / 900; g.globalAlpha = 1 - d * d; texto(g, "-" + t.dano, B.x + (x0 - B.x) * 0.35, alvoY - d * B.alt * 0.4, Math.round(B.fs * 1.9), t.cor, true); g.globalAlpha = 1; });
     if (c.fim && agora - c.fim > 900) return;
     c.visto += (c.hp - c.visto) * 0.15; const b = B.barra, f = Math.max(0, c.hp / c.max), fv = Math.max(f, c.visto / c.max);
-    texto(g, `${String(OP.tr("mChefe_" + window.MASM_CHEFE.doAndar(J.andar).id))} · ${Math.round(c.hp)}/${c.max}`, W / 2, B.topo + B.fs / 2 + 2, B.fs, "#ffd257", true);
+    texto(g, `${String(OP.tr("mChefe_" + window.MASM_CHEFE.doAndar(J.andar, c.tipo).id))} · ${Math.round(c.hp)}/${c.max}`, W / 2, B.topo + B.fs / 2 + 2, B.fs, "#ffd257", true);
     g.fillStyle = "#121014"; g.fillRect(b.x - 2, b.y - 2, b.w + 4, b.h + 4); g.fillStyle = "#3a1a1c"; g.fillRect(b.x, b.y, b.w, b.h); g.fillStyle = "#fff0b0"; g.fillRect(b.x, b.y, Math.round(b.w * fv), b.h);
     g.fillStyle = "#ff3b3b"; g.fillRect(b.x, b.y, Math.round(b.w * f), b.h); g.fillStyle = "rgba(255,255,255,.28)"; g.fillRect(b.x, b.y, Math.round(b.w * f), Math.max(2, b.h >> 2));
   }

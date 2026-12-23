@@ -85,10 +85,51 @@
     [[2.5, 6], [6, 7], [10, 6], [13.5, 5]].forEach(([x, h]) => poli2([[x - 1.6, 43 + q - x * .35], [x + 1.6, 42 + q - x * .35], [x, 43 + q - x * .35 - h]], "#e9dcc0"));
     if (boca) { px(M - 8, 45, 1, 9, "#c9e0b8"); px(M + 7, 45, 1, 5, "#c9e0b8"); px(M - 8, 55, 1, 2, "#c9e0b8"); }   // baba
   };
+  // KRAMPUS (24/12, ideia do quito): o chefão do evento de Natal. Chifres, língua comprida, capuz vermelho rasgado, correntes e um saco com olhos dentro.
+  const krampus = ({ px, oval, poli, px2, oval2, poli2 }, boca) => {
+    const F0 = "#0d0a0c", F1 = "#1f181b", F2 = "#35292c", F3 = "#55413f", K = "#080305", C1 = "#6e4a2a", C2 = "#a67c48", C3 = "#dcb87c", V1 = "#4d0a12", V2 = "#8c1420", V3 = "#c22433", B = "#d9d2cb", B2 = "#a39a98";
+    // saco nas costas, com coisa viva dentro
+    poli([[M + 14, 40], [M + 22, 22], [M + 34, 16], [M + 46, 24], [M + 51, 44], [M + 48, 62], [M + 30, 66]], "#3b2818"); poli([[M + 20, 40], [M + 26, 25], [M + 35, 19], [M + 44, 27], [M + 47, 44], [M + 40, 58], [M + 28, 60]], "#5a3f25");
+    for (let i = 0; i < 5; i++) px(M + 24 + i * 5, 22 + Math.abs(i - 2) * 3, 1, 26, "#46301b"); px(M + 25, 20, 19, 2, "#8a6a40");
+    [[33, 33], [39, 33], [41, 45], [45, 45]].forEach(([x, y]) => { px(M + x - 1, y - 1, 4, 4, K); px(M + x, y, 2, 2, "#ffcf4a"); });
+    // corpo peludo e manto vermelho com pelo branco sujo
+    for (let i = 0; i < 12; i++) poli2([[8 + i * 2.6, 40 + i * 2.6], [15 + i * 2.7, 41 + i * 2.1 + (i % 2) * 5], [6 + i * 2.4, 54 + i * 2.4]], i % 2 ? F1 : F0);
+    poli2([[0, 38], [20, 38], [31, 50], [33, 70], [28, 86], [23, 78], [17, 87], [11, 79], [5, 87], [0, 80]], F1);
+    for (let i = 0; i < 80; i++) { const x = (sorte(i, 3) - .5) * 54, y = 46 + sorte(i, 4) * 32; poli([[M + x - 1.5, y], [M + x + 1.5, y], [M + x + .5, y + 6]], [F2, F0, F3, F2][i % 4]); }
+    poli2([[9, 36], [23, 36], [36, 50], [39, 74], [33, 69], [31, 80], [25, 66], [19, 54]], V1); poli2([[12, 37], [22, 37], [33, 50], [36, 68], [30, 62], [26, 56]], V2); poli2([[17, 38], [22, 38], [30, 47], [28, 49]], V3);
+    // correntes cruzadas
+    for (let i = 0; i < 11; i++) { const x = -18 + i * 3.6, y = 50 + i * 2.2; px(M + x, y, 4, 3, "#2a2a30"); px(M + x + 1, y, 3, 1, i % 2 ? "#c9ced6" : "#7d838e"); px(M - x - 4, y + 1, 4, 3, "#2a2a30"); px(M - x - 3, y + 1, 3, 1, i % 2 ? "#7d838e" : "#c9ced6"); }
+    // braços, garras e o feixe de varas
+    [[-49, 40], [-46, 34], [-42, 38], [-38, 33], [-51, 47]].forEach(([x, y], i) => poli([[M - 40, 82], [M - 38, 82], [M + x + 2, y], [M + x, y - 1]], i % 2 ? C1 : "#8a6238")); px(M - 43, 62, 6, 3, V3);
+    poli2([[27, 46], [34, 48], [43, 62], [39, 68], [30, 58]], F1); for (let i = 0; i < 6; i++) poli2([[30 + i * 1.8, 49 + i * 2.4], [35 + i * 1.6, 50 + i * 2.2], [31 + i * 2, 57 + i * 2.2]], i % 2 ? F3 : F2);
+    oval2(40, 66, 5.5, 4.5, F2); [[36, 34, 80], [40, 39, 84], [44, 45, 81]].forEach(([a, b, y]) => { poli2([[a - 2, 66], [a + 2, 66], [b + 1, y - 5], [b, y]], C1); poli2([[a - 1, 67], [a + 1, 67], [b, y - 3]], C3); });
+    // chifres: grandes, curvos, com anéis
+    const ch = [[10, 17, 6], [15, 12, 5.8], [21, 9, 5.4], [27, 8, 5], [32, 5, 4.4], [34, 0, 3.6], [32, -4, 2.6], [29, -6, 1.6]];
+    const tronco = f => { for (let i = 0; i < ch.length - 1; i++) { const [x1, y1, r1] = ch[i], [x2, y2, r2] = ch[i + 1]; for (let t = 0; t < 1; t += .2) f(x1 + (x2 - x1) * t, y1 + (y2 - y1) * t + 7, r1 + (r2 - r1) * t, i * 5 + Math.round(t * 5)); } };
+    tronco((x, y, r) => oval2(x, y, r, r, C1)); tronco((x, y, r) => oval2(x - .4, y - r * .25, r * .6, r * .6, C2)); tronco((x, y, r) => oval2(x - .6, y - r * .5, r * .28, r * .28, C3));
+    tronco((x, y, r, n) => { if (n % 4 === 2 && n < 30) oval2(x, y, Math.max(1, r * .3), r * .85, "#4a2f1a"); });   // anéis
+    // orelhas e capuz com borda de pelo
+    poli2([[15, 25], [32, 21], [27, 29], [15, 33]], F1); poli2([[17, 27], [28, 23], [24, 28], [17, 30]], "#6e3238");
+    poli([[M - 19, 24], [M - 13, 11], [M - 2, 5], [M + 10, 8], [M + 18, 24]], V1); poli([[M - 16, 22], [M - 11, 12], [M - 2, 7], [M + 7, 10], [M + 12, 22]], V2); poli([[M - 11, 14], [M - 3, 8], [M + 2, 10], [M - 6, 15]], V3);
+    // cara de bode
+    poli2([[0, 17], [17, 20], [19, 28], [15, 38], [9, 45], [0, 47]], F1); poli2([[0, 19], [14, 21], [15, 29], [10, 38], [0, 41]], "#5b4340"); poli2([[0, 20], [6, 22], [6, 36], [0, 38]], "#7c5e57");
+    for (let i = 0; i < 9; i++) { oval2(i * 2.3, 18 + i * .55 - (i % 2), 2.4, 2.8, B2); oval2(i * 2.3 - .4, 17.2 + i * .55 - (i % 2), 1.8, 1.8, B); }   // pelo branco do capuz
+    poli2([[3, 26], [17, 20], [18, 27], [13, 31], [5, 31]], K); oval2(10.5, 27, 4, 2.6, "#7a2a00"); oval2(10.5, 27, 3, 2.1, "#ffb01e"); px2(9, 26, 4, 1, K); px2(8, 25, 1, 1, "#fff6c8");
+    poli2([[2, 26], [17, 18.5], [18, 21.5], [3, 28.5]], F0); poli2([[1, 34], [4, 32], [5, 35], [2, 36]], K);
+    // boca, presas e a língua
+    const q = boca ? 9 : 1;
+    poli2([[0, 38], [12, 35], [13, 39 + q], [7, 45 + q], [0, 46 + q]], K); if (boca) oval(M, 44, 8, 6, "#4d0712");
+    [[M - 12, 57 + q], [M + 12, 57 + q]].forEach(([x, y], i) => poli([[x, 38 + q], [x + (i ? -5 : 5), 45 + q], [M + (i ? 3 : -3), y + 4], [M + (i ? 6 : -6), y - 3]], F2)); poli([[M - 6, 47 + q], [M + 6, 47 + q], [M + 2, 60 + q], [M - 1, 64 + q]], F3); poli([[M - 2, 48 + q], [M + 3, 48 + q], [M, 61 + q]], B2);   // barba
+    const L = boca ? [[0, 42], [2, 49], [7, 56], [6, 64], [1, 70], [4, 76], [10, 78]] : [[0, 41], [1, 46], [4, 51], [3, 57], [0, 61]];
+    for (let i = 0; i < L.length - 1; i++) for (let t = 0; t < 1; t += .12) { const x = L[i][0] + (L[i + 1][0] - L[i][0]) * t, y = L[i][1] + (L[i + 1][1] - L[i][1]) * t, r = 3.6 - (i + t) / L.length * 2.2; px(M + x - r, y, r * 2 + 1, 2, "#8c1024"); px(M + x - r + 1, y, Math.max(1, r), 2, "#e8435c"); }
+    [[2.5, 4], [6, 5], [10, 10]].forEach(([x, h]) => poli2([[x - 1.6, 37], [x + 1.6, 36], [x, 37 + h]], "#fff3d6")); [[5, 5], [9, 6]].forEach(([x, h]) => poli2([[x - 1.4, 45 + q - x * .4], [x + 1.4, 44 + q - x * .4], [x, 45 + q - x * .4 - h]], "#e6d4ae"));
+  };
   const LISTA = [{ id: "rei", des: rei, luz: "255,60,20", olhos: [[M - 11, 24, 10], [M + 11, 24, 10], [M, 58, 17]] },
     { id: "morcego", des: morcego, luz: "255,40,30", olhos: [[M - 10, 21, 10], [M + 10, 21, 10], [M - 6, 13, 5], [M + 6, 13, 5]] }];
-  const doAndar = a => LISTA[(Math.max(1, Math.round(a / 5)) - 1) % LISTA.length];
+  // só no evento de Natal: quem decide é o js/online-modos.js (masmSorteiaChefe), que grava o id em game.m.bx
+  const ESPECIAIS = [{ id: "krampus", des: krampus, luz: "255,150,20", olhos: [[M - 10.5, 27, 10], [M + 10.5, 27, 10], [M + 37, 34, 7], [M + 44, 46, 6]] }];
+  const doAndar = (a, id) => LISTA.concat(ESPECIAIS).find(x => x.id === id) || LISTA[(Math.max(1, Math.round(a / 5)) - 1) % LISTA.length];
   function pintado(c, cor) { const k = document.createElement("canvas"); k.width = c.width; k.height = c.height; const g = k.getContext("2d"); g.drawImage(c, 0, 0); g.globalCompositeOperation = "source-atop"; g.fillStyle = cor; g.fillRect(0, 0, k.width, k.height); return k; }
-  const imagens = a => { const b = doAndar(a); if (!b.img) { b.img = tela(b.des, 0); b.aberta = tela(b.des, 1); b.branco = pintado(b.aberta, "rgba(255,235,225,.7)"); b.sombra = pintado(b.img, "#050205"); } return b; };
-  window.MASM_CHEFE = { LISTA, doAndar, imagens, LG, AG };
+  const imagens = (a, id) => { const b = doAndar(a, id); if (!b.img) { b.img = tela(b.des, 0); b.aberta = tela(b.des, 1); b.branco = pintado(b.aberta, "rgba(255,235,225,.7)"); b.sombra = pintado(b.img, "#050205"); } return b; };
+  window.MASM_CHEFE = { LISTA, ESPECIAIS, doAndar, imagens, LG, AG };
 })();

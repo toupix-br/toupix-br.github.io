@@ -309,5 +309,7 @@ Tudo é tocado na hora pelo navegador, nota por nota: não tem arquivo de áudio
 - **Cavada de Natal** (`js/natal.js` + `css/natal.css`): botão vermelho na tela inicial, 7 perguntas sorteadas de 43 (quase 5 mil respostas). É uma Cavada Livre com fim:
   dá moedas e entra na coleção, mas não mexe na Cavada do Dia nem na sequência 🔥. As perguntas novas não entram no sorteio dos outros modos.
 - **Cenário** "natal" (`js/v9-cenarios.js`): aparece pra quem usa o cenário automático. Quem escolheu outro cenário fica com ele, com neve caindo por cima.
+- **Krampus** na Masmorra: durante o evento, o chefão do andar 5 é ele, com uma pergunta de Natal (`masmSorteiaChefe`, em `js/online-modos.js`). Rei Toupeira e Morcegão ficam pros andares 10 e 15.
+  Acabou o evento, volta tudo como era. Quem decide é a data do aparelho do líder. O desenho está no `masmorra-chefe.js` (`ESPECIAIS`).
 - **Gorro** (`fGorro`, no `js/v6-moedas-e-guarda-roupa.js`): de graça durante o evento. Quem está com o capacete padrão já abre o jogo de gorro e pode trocar no guarda-roupa.
   Quando o evento acaba, quem não comprou o gorro volta pro capacete.

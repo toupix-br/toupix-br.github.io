@@ -125,7 +125,7 @@ function masmSorteia(nv, usados){
   return L.length ? L[Math.floor(Math.random() * L.length)].id : null;
 }
 const masmPergunta = id => { if (id == null) return null; if (MASM_Q[id]) return MASM_Q[id];
-  const p = (typeof BANCO_MASMORRA === "undefined" ? [] : BANCO_MASMORRA).find(x => x.id === id); return p ? (MASM_Q[id] = prepara(p, { fechada:true })) : null; };
+  const p = (typeof BANCO_MASMORRA === "undefined" ? [] : BANCO_MASMORRA).find(x => x.id === id) || masmPerguntasNatal().find(x => x.id === id); return p ? (MASM_Q[id] = prepara(p, { fechada:true })) : null; };
 function corridaComeca(ids, c){   // só o líder. 9 s de contagem: cabe a entrada (floresta → portão → elevador)
   const t0 = FB.now() + 9000; c.tempo = Math.max(240, c.tempo || 240); c.vidas = c.vidasM ?? MASM_VIDAS;
   FB.update(oRef(ON.code), { "meta/state":"play", game:{ modo:"corrida", cfg:c, order:ids, round:1, phase:"go", t0, gid:t0, fim:t0 + c.tempo*1000 } });
@@ -189,7 +189,7 @@ function masmAndar(g, r){   // andar novo: a sala do líder, todos lado a lado, 
   mode = RACE.fantasma ? "raceFantasma" : "porta"; RACE.portaT = performance.now();
   ["qp","bar","bSkip","masm"].forEach(id => show(id, false)); $("hDig").textContent = masmTopo();
   const jog = g.order.filter(u => pl[u]).map(u => { const c = oViva(lv, u, "c", g) || {}; return { u, nome:pl[u].name, eu:u === eu, vivo:vivo(u), ap:u === eu ? RACE.ap : (c.ap || null) }; });
-  MASM_CENA.andar({ andar:m.a, sala:m.s, vagas:m.vg, jogadores:jog, fimEscolha:performance.now() + Math.max(0, m.t - FB.now()), vidas, vidasMax:RACE.vidasMax || vidas, inf:!RACE.vid, chefe:m.hp ? { max:m.hp, dur:m.t - m.t0 } : null, aoEscolher:i => masmEscolhe(i) });
+  MASM_CENA.andar({ andar:m.a, sala:m.s, vagas:m.vg, jogadores:jog, fimEscolha:performance.now() + Math.max(0, m.t - FB.now()), vidas, vidasMax:RACE.vidasMax || vidas, inf:!RACE.vid, chefe:m.hp ? { max:m.hp, dur:m.t - m.t0, tipo:m.bx } : null, aoEscolher:i => masmEscolhe(i) });
   try { document.activeElement.blur(); } catch (e) {}   // sem foco automático: um Enter atrasado não abre porta sozinho
   if (m.hp) return masmLuta(m);
   if (RACE.fantasma) { $("cdown").innerHTML = `${tr("cOut")} · ${tr("rPts", { n:fmtL(score) })}`; show("cdown", true); } else masmRodape();
@@ -198,9 +198,14 @@ function masmAndar(g, r){   // andar novo: a sala do líder, todos lado a lado, 
    e vale os pontos dela; resposta que alguém já deu não conta. Quem está sem vidas também ataca. Venceram = +CHEFE_PREMIO pra quem acertou
    pelo menos uma e quem morreu volta com 1 vida. O tempo acabou = −1 vida pra todo mundo. A regra e os números: masmorra-juntos.js. ----- */
 const CHEFE_PREMIO = 100;
-function masmSorteiaChefe(usados){   // pergunta com bastante resposta, pra não faltar pra ninguém
+// no evento de Natal (dados-natal.js) o primeiro chefão é o KRAMPUS, com pergunta de Natal; os outros dois vêm depois dele
+const masmPerguntasNatal = () => typeof NATAL_PERGUNTAS === "undefined" ? [] : NATAL_PERGUNTAS;
+function masmSorteiaChefe(usados, andar){   // pergunta com bastante resposta, pra não faltar pra ninguém
+  const natal = !!(window.NATAL && NATAL.on), n = Math.round(andar / MASM_JUNTOS.CHEFE_CADA) - 1, T = MASM_CHEFE.LISTA;
+  if (natal && n === 0) { const N = masmPerguntasNatal().filter(p => (CFG.lang === "pt" || p.en) && (p.c || []).length + (p.r || []).length >= 22); if (N.length) return { id:N[Math.floor(Math.random() * N.length)].id, bx:"krampus" }; }
+  const bx = T[(natal ? n - 1 + T.length : n) % T.length].id;
   const us = new Set(usados || []), B = (typeof BANCO_MASMORRA === "undefined" ? [] : BANCO_MASMORRA).filter(p => p.nv === "media" && (CFG.lang === "pt" || p.en) && NIV.reduce((s, k) => s + (p[k] || []).length, 0) >= 42), L = B.filter(p => !us.has(p.id)), X = L.length ? L : B;
-  return X.length ? X[Math.floor(Math.random() * X.length)].id : null;
+  return X.length ? { id:X[Math.floor(Math.random() * X.length)].id, bx } : null;
 }
 const masmDiz = html => { $("msg").innerHTML = `<span class="mBom">${html}</span>`; };   // aviso bom (dourado) no lugar do aviso de erro
 const masmLimpaResp = () => { $("ans").value = ""; $("ans").focus(); };
@@ -212,7 +217,7 @@ function masmLuta(m){
   document.body.classList.add("masmLuta"); $("qTag").textContent = etiqueta(Q); $("qText").textContent = qTxt(Q); nota(Q);
   RACE.tot = (m.t - m.t0) / 1000; RACE.fim = Math.min(m.t, RACE.fimTotal);
   ask((RACE.fim - FB.now()) / 1000); $("ans").placeholder = tr("mAtaque"); $("qLabel").textContent = masmTopo(); show("qp", true); show("bSkip", false); $("bar").classList.remove("pula");
-  masmDiz(tr("mChefeDica")); masmTopoChefe(); SOM.urro(REDUZ ? 0 : .75); vib([60, 690, 260]);
+  masmDiz(tr("mChefeDica")); masmTopoChefe(); SOM.urro(REDUZ ? 0 : .75); if (m.bx === "krampus") SOM.guizos(); vib([60, 690, 260]);
 }
 function masmGolpes(g, r){   // junta os golpes de todo mundo: barra de vida do chefão e a resposta de cada um no balão
   const m = g.m, lv = r.live || {}, L = RACE.luta; if (!L) return;
@@ -388,10 +393,10 @@ function corridaTick(g){
   document.head.appendChild(st);
   const T = { pt:{ mAndar:"ANDAR {n}", mTempo:"O TEMPO ACABOU", mEscolha:"ESCOLHA UMA PORTA", mPorta_facil:"FÁCIL", mPorta_media:"MÉDIA", mPorta_dificil:"DIFÍCIL", mLotou:"LOTOU!", mPenal:"−2 s (demorou pra escolher)", mEsperando:"ESPERANDO OS OUTROS…", mVagas:"VAGAS POR PORTA: {n}",
                     mAbriu:"PORTA ABERTA! +{p} · manda mais: vale metade", mMais:"mais uma…", mExtra1:"1 resposta extra · +{p}", mExtraN:"{n} respostas extras · +{p}", mFechou:"FECHANDO O ANDAR…",
-                    mAtaque:"ataque!", mChefeDica:"TODOS CONTRA ELE! resposta rara bate mais", mJaDisse:"“{name}” já foi, tenta outra", mVenceu:"CHEFÃO DERROTADO!", mVoltou:"VOCÊ VOLTOU COM 1 ❤", mPerdeu:"O CHEFÃO VENCEU ESSA", mChefe_rei:"REI TOUPEIRA", mChefe_morcego:"MORCEGÃO" },
+                    mAtaque:"ataque!", mChefeDica:"TODOS CONTRA ELE! resposta rara bate mais", mJaDisse:"“{name}” já foi, tenta outra", mVenceu:"CHEFÃO DERROTADO!", mVoltou:"VOCÊ VOLTOU COM 1 ❤", mPerdeu:"O CHEFÃO VENCEU ESSA", mChefe_rei:"REI TOUPEIRA", mChefe_morcego:"MORCEGÃO", mChefe_krampus:"KRAMPUS" },
               en:{ mAndar:"FLOOR {n}", mTempo:"TIME'S UP", mEscolha:"CHOOSE A DOOR", mPorta_facil:"EASY", mPorta_media:"MEDIUM", mPorta_dificil:"HARD", mLotou:"FULL!", mPenal:"−2 s (slow to choose)", mEsperando:"WAITING FOR THE OTHERS…", mVagas:"SPOTS PER DOOR: {n}",
                     mAbriu:"DOOR OPEN! +{p} · keep going: half points", mMais:"one more…", mExtra1:"1 extra answer · +{p}", mExtraN:"{n} extra answers · +{p}", mFechou:"CLOSING THE FLOOR…",
-                    mAtaque:"attack!", mChefeDica:"ALL AGAINST IT! rare answers hit harder", mJaDisse:"“{name}” is taken, try another", mVenceu:"BOSS DEFEATED!", mVoltou:"YOU'RE BACK WITH 1 ❤", mPerdeu:"THE BOSS WON THIS ONE", mChefe_rei:"MOLE KING", mChefe_morcego:"BIG BAT" } };
+                    mAtaque:"attack!", mChefeDica:"ALL AGAINST IT! rare answers hit harder", mJaDisse:"“{name}” is taken, try another", mVenceu:"BOSS DEFEATED!", mVoltou:"YOU'RE BACK WITH 1 ❤", mPerdeu:"THE BOSS WON THIS ONE", mChefe_rei:"MOLE KING", mChefe_morcego:"BIG BAT", mChefe_krampus:"KRAMPUS" } };
   Object.assign(STR.pt, T.pt); Object.assign(STR.en, T.en);
   setInterval(() => { try { if (!race || !RACE || RACE.acabou || (mode !== "ask" && mode !== "porta")) return; const t = masmTopo(); $("hDig").textContent = t;   // o relógio da partida corre na tela
     if (mode === "ask") $("qLabel").textContent = t; else masmRodape(); } catch (e) {} }, 500);
