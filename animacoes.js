@@ -207,7 +207,7 @@
   /* ---------- 5. cenário vivo: visitantes ao fundo e um detalhe por cenário (desenhado logo depois do cenário do jogo, atrás do seu bicho) ---------- */
   function cenarioVivo() {
     if (!window.V9 || typeof V9.ceu !== "function" || !window.V6 || !V6.bicho || typeof ctx === "undefined") return;
-    const c0 = V9.ceu, ELENCO = { floresta: ["coelho", "raposa", "texugo", "coruja", "sapo", "gato"], amanhecer: ["capivara", "caramelo", "coelho", "gato", "jabuti", "panda"], deserto: ["tatu", "jabuti", "dino", "raposa"], artico: ["pinguim"], vulcao: ["dino", "tatu", "texugo", "sapo"] };
+    const c0 = V9.ceu, ELENCO = { floresta: ["coelho", "raposa", "texugo", "coruja", "sapo", "gato"], amanhecer: ["capivara", "caramelo", "coelho", "gato", "jabuti", "panda"], deserto: ["tatu", "jabuti", "dino", "raposa"], artico: ["pinguim"], natal: ["pinguim", "coelho", "raposa", "coruja", "caramelo"], vulcao: ["dino", "tatu", "texugo", "sapo"] };
     const CAPAS = ["capAzul", "capRosa", "capVerde", "capRoxo", "capPreto"], cache = new Map();
     const S = { v: null, prox: 4 + Math.random() * 4, ev: null, evProx: 7 + Math.random() * 6, brasas: [], ultT: 0, bio: "" };
     const spr = (bicho, chapeu, pose, esc) => { const k = [bicho, chapeu, pose || "", esc].join("|"); if (!cache.has(k)) { let c = null; try { c = V6.bicho(pose, esc, { bicho, chapeu, rosto: "semRosto" }); } catch (e) {} cache.set(k, c); } return cache.get(k); };
@@ -215,7 +215,7 @@
     const moleX = () => { try { return tunnelXs(moleWY()) + V10B.dx(); } catch (e) { return W / 2; } };
     function visitante(dt, bio) {
       if (!S.v) { S.prox -= dt; if (S.prox > 0) return; const el2 = ELENCO[bio] || ELENCO.floresta, dir = Math.random() < .5 ? 1 : -1, n = bio === "artico" ? 3 : 1;
-        S.v = { b: el2[Math.random() * el2.length | 0], caps: [0, 1, 2].map(() => CAPAS[Math.random() * CAPAS.length | 0]), dir, x: dir > 0 ? -60 : W + 60, vel: W / (11 + Math.random() * 4), n, parou: false, pausa: 0, t: Math.random() * 9 }; }
+        S.v = { b: el2[Math.random() * el2.length | 0], caps: [0, 1, 2].map(() => bio === "natal" ? "noel" : CAPAS[Math.random() * CAPAS.length | 0]), dir, x: dir > 0 ? -60 : W + 60, vel: W / (11 + Math.random() * 4), n, parou: false, pausa: 0, t: Math.random() * 9 }; }
       const v = S.v, esc = Math.max(2, Math.round(SPX * .5)), mx = moleX(); v.t += dt;
       if (v.pausa > 0) { v.pausa -= dt; } else { v.x += v.dir * v.vel * dt; if (!v.parou && Math.abs(v.x - (mx - v.dir * SPX * 16)) < v.vel * dt * 1.5 + 2) { v.parou = true; v.pausa = 1.5; PALCO.oi = clock; } }
       for (let i = v.n - 1; i >= 0; i--) { const x = v.x - v.dir * i * esc * 17, anda = v.pausa <= 0, pulo = anda ? 0 : -Math.abs(Math.sin((1.5 - v.pausa) * 8.4)) * PX * 3 * (i === 0 ? 1 : .5);

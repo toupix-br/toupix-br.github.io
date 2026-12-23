@@ -5,10 +5,10 @@ var V9 = (function () {
   const S9 = Object.assign({ bioma: "auto" }, ler(CH9, {}));
   const calmo = () => { try { return V6.calmo(); } catch (e) { return false; } };
   Object.assign(STR.en, { v9Cen: "🌄 SCENERY", v9auto: "Auto (changes daily)", v9floresta: "Mystic forest night", v9amanhecer: "Dawn valley", v9deserto: "Desert canyon", v9artico: "Arctic peak · aurora", v9vulcao: "Ash volcano",
-    v9c_floresta: "FOREST", v9c_amanhecer: "DAWN", v9c_deserto: "DESERT", v9c_artico: "ARCTIC", v9c_vulcao: "VOLCANO" });
+    v9natal: "Christmas night", v9c_natal: "CHRISTMAS", v9c_floresta: "FOREST", v9c_amanhecer: "DAWN", v9c_deserto: "DESERT", v9c_artico: "ARCTIC", v9c_vulcao: "VOLCANO" });
   Object.assign(STR.pt, { v9Cen: "🌄 CENÁRIO", v9auto: "Automático (muda todo dia)", v9floresta: "Noite mística na floresta", v9amanhecer: "Vale do amanhecer", v9deserto: "Cânion do deserto", v9artico: "Pico ártico · aurora", v9vulcao: "Vulcão cinzento",
-    v9c_floresta: "FLORESTA", v9c_amanhecer: "AMANHECER", v9c_deserto: "DESERTO", v9c_artico: "ÁRTICO", v9c_vulcao: "VULCÃO" });
-  const atual = () => NOMES.includes(S9.bioma) ? S9.bioma : NOMES[((hoje % NOMES.length) + NOMES.length) % NOMES.length];   // automático: vira junto com a cavada do dia (o mesmo "hoje" do jogo)
+    v9natal: "Noite de Natal", v9c_natal: "NATAL", v9c_floresta: "FLORESTA", v9c_amanhecer: "AMANHECER", v9c_deserto: "DESERTO", v9c_artico: "ÁRTICO", v9c_vulcao: "VULCÃO" });
+  const atual = () => NOMES.includes(S9.bioma) ? S9.bioma : (window.NATAL || {}).on ? "natal" : NOMES[((hoje % NOMES.length) + NOMES.length) % NOMES.length];   // automático: vira junto com a cavada do dia (o mesmo "hoje" do jogo)
 
   /* ---------- biomas: cores e o que cada um tem ---------- */
   const BIO = {
@@ -24,6 +24,9 @@ var V9 = (function () {
     artico: { ceu: [[0, "#040a18"], [.4, "#08182c"], [.7, "#103048"], [1, "#1f5060"]], estrelas: 1, astro: "lua", aurora: 1, consts: 1,
       longe: [["#274a66", "#3c6a8a", "#1a3650"], ["#356080", "#5288a8", "#244660"]], neve: ["#f2fbff", "#a8cfe6"], medio: ["#1a3448", "#2a4e68", "#122636"], nuvem: "#9fc4d8", nuvemA: .18,
       chao: ["#e8f4fa", "#ffffff", "#b8d4e4"], flores: [], vida: { vaga: 0, neve: 70, cadente: 1 } },
+    natal: { ceu: [[0, "#060a1e"], [.4, "#0e1838"], [.68, "#1e2c58"], [.86, "#3c4078"], [1, "#6a5488"]], estrelas: 1, astro: "lua",   // 23/12: evento de Natal (datas no dados-natal.js)
+      longe: [["#28345e", "#3a4a7c", "#1c2648"], ["#34447a", "#4a5e98", "#26325c"]], neve: ["#f2f6ff", "#aebde0"], medio: ["#1c3040", "#2c4858", "#12222e"], nuvem: "#a8b4d8", nuvemA: .16,
+      chao: ["#e8f0fa", "#ffffff", "#bccce4"], flores: [], vida: { vaga: 0, neve: 80, cadente: 1 } },
     vulcao: { ceu: [[0, "#140606"], [.35, "#2c0c0a"], [.6, "#5a160e"], [.8, "#96301a"], [1, "#c8521e"]], estrelas: .15, astro: "",
       longe: [["#2a1414", "#3e1c18", "#1c0c0e"], ["#1e1012", "#32181a", "#140a0c"]], medio: ["#181014", "#2a1a1c", "#0e0a0c"], nuvem: "#4a3838", nuvemA: .5,
       chao: ["#3a3238", "#544a50", "#262026"], flores: [], vida: { vaga: 0, cinza: 46, cadente: 0, brasa: 10 } }
@@ -58,11 +61,31 @@ var V9 = (function () {
   function torre(g, x, base, alt, cor) { P(g, x - U * 3, base - alt, U, alt, cor); P(g, x + U * 2, base - alt, U, alt, cor); for (let k = U * 4; k < alt - U * 6; k += U * 6) { P(g, x - U * 3, base - k, U * 6, U, cor); }
     P(g, x - U * 5, base - alt - U * 5, U * 10, U * 5, cor); P(g, x - U * 6, base - alt - U * 7, U * 12, U * 2, cor); P(g, x - U * 2, base - alt - U * 4, U * 2, U * 2, "#ffcf6b"); }
 
+  /* 23/12: o que é só do cenário de Natal: árvore enfeitada com presentes, boneco de neve e luzinhas na cabana. As luzes ficam em k.pisca (piscam por quadro). */
+  const LUZ_NATAL = ["#ff5a4a", "#ffd257", "#5fe08a", "#6ec6ff", "#ff8fd0"];
+  function natal(g, k, chao, estreito, livre, xb, cw, chh) {
+    const em = f => Math.round(W * f / U) * U, luz = (x, y, i) => k.pisca.push({ x, y: y - chao, cor: LUZ_NATAL[i % 5], ph: i * 1.7 });
+    const xa = em(estreito ? .86 : .74); if (!livre(xa - U * 14)) return;
+    P(g, xa - U * 2, chao - U * 6, U * 4, U * 6, "#4a2e18"); P(g, xa - U * 2, chao - U * 6, U, U * 6, "#6b4424");
+    [[13, 16], [10, 25], [7, 33]].forEach(([larg, topo], a) => { for (let j = 0; j < 12; j++) { const w = Math.max(1, Math.round(larg * (j + 1) / 12)) * U, y = chao - U * (topo - j);   // três andares de galhos com neve na ponta
+        P(g, xa - w, y, w * 2, U, "#1f6a3a"); P(g, xa - w, y, Math.round(w * .6 / U) * U, U, "#2f8a4c"); P(g, xa + Math.round(w * .5 / U) * U, y, w - Math.round(w * .5 / U) * U, U, "#154a2a");
+        if (j === 11) for (let x = -w; x < w; x += U) if (h(x, a + 3) < .7) P(g, xa + x, y, U, U, "#f2f6ff"); }
+      for (let i = 0; i < larg / 2; i++) { const t = (i + .5) / (larg / 2); luz(xa + Math.round((t * 2 - 1) * larg * .72) * U, chao - U * (topo - 9 - (i % 2)), i + a * 3); } });
+    [[0, 0], [-1, 1], [0, 1], [1, 1], [-3, 2], [-2, 2], [-1, 2], [0, 2], [1, 2], [2, 2], [3, 2], [-1, 3], [0, 3], [1, 3], [-2, 4], [2, 4]].forEach(([x, y]) => P(g, xa + x * U, chao - U * (37 - y), U, U, "#ffd257"));
+    k.luzes.push({ x: xa, y: -U * 34, r: U * 14, a: .3 });
+    [[-12, 6, 5, "#e0332a", "#ffd257"], [7, 5, 7, "#3d7bd9", "#ffffff"], [-5, 5, 4, "#8a4fc4", "#ffd257"]].forEach(([dx, w, a, cor, fita]) => { const x = xa + dx * U; P(g, x, chao - a * U, w * U, a * U, cor); P(g, x + (w >> 1) * U, chao - a * U, U, a * U, fita); P(g, x + (w >> 1) * U - U, chao - a * U - U, U * 3, U, fita); });
+    if (!estreito) { const xn = em(.83), bola = (cy, r) => { for (let dy = -r; dy <= r; dy++) for (let dx = -r; dx <= r; dx++) if (dx * dx + dy * dy <= r * r + 1) P(g, xn + dx * U, chao - (cy - dy) * U, U, U, dx + dy > r * .6 ? "#b4c4e0" : "#f7faff"); };   // boneco de neve
+      bola(5, 6); bola(14, 4); P(g, xn - U * 4, chao - U * 19, U * 9, U, "#221d26"); P(g, xn - U * 2, chao - U * 23, U * 5, U * 4, "#221d26"); P(g, xn - U * 2, chao - U * 20, U * 5, U, "#e0332a");
+      P(g, xn - U * 2, chao - U * 15, U, U, "#16110f"); P(g, xn + U * 2, chao - U * 15, U, U, "#16110f"); P(g, xn, chao - U * 14, U * 4, U, "#ff9b3d"); P(g, xn - U * 4, chao - U * 11, U * 9, U * 2, "#e0332a"); P(g, xn + U * 2, chao - U * 9, U * 2, U * 4, "#a8211b");
+      P(g, xn, chao - U * 7, U, U, "#16110f"); P(g, xn, chao - U * 4, U, U, "#16110f"); for (let i = 0; i < 5; i++) { P(g, xn - U * (6 + i), chao - U * (8 + i), U, U, "#5a381e"); P(g, xn + U * (6 + i), chao - U * (8 + i), U, U, "#5a381e"); } }
+    if (xb + cw < W / 2 - SPX * 17) for (let i = 0, x = xb; x <= xb + cw; x += U * 4, i++) luz(x, chao - chh + U * (i % 2), i);   // fio de luzes na beira do telhado
+  }
+
   /* ---------- construção das camadas (uma vez por bioma e por tamanho de tela) ---------- */
   let K = null;                                                   // o que foi construído: telas prontas + listas do que se mexe
   function constroi() {
-    const nome = atual(), b = BIO[nome], HL = Math.ceil(H * .72), cols = Math.ceil(W / U) + 1, r = rng(9001 + NOMES.indexOf(nome) * 77), estreito = W < 700;
-    const k = { nome, b, W, H, PX, HL, estrelas: [], nuvens: [], flores: [], cogus: [], fumaca: [], luzes: [], veios: new Map() };
+    const nome = atual(), b = BIO[nome], HL = Math.ceil(H * .72), cols = Math.ceil(W / U) + 1, r = rng(9001 + NOMES.indexOf(nome) * 77), estreito = W < 700, gelado = nome === "artico" || nome === "natal";
+    const k = { nome, b, W, H, PX, HL, estrelas: [], nuvens: [], flores: [], cogus: [], fumaca: [], luzes: [], pisca: [], veios: new Map() };
     // 1) céu (preso à tela): faixas de cor com emenda pontilhada, astro com halo, constelações
     const ceu = tela(W, H), g = ceu.getContext("2d"), faixa = U * 3, hz = H * .62;
     const corEm = t => { for (let i = 1; i < b.ceu.length; i++) if (t <= b.ceu[i][0]) return mistura(b.ceu[i - 1][1], b.ceu[i][1], (t - b.ceu[i - 1][0]) / (b.ceu[i][0] - b.ceu[i - 1][0])); return b.ceu[b.ceu.length - 1][1]; };
@@ -94,8 +117,8 @@ var V9 = (function () {
       for (let y = 0; y < alt; y += U) { const t = y / alt, w = larg * (.12 + .88 * Math.pow(t, 1.25)), xx = cx - w + (h(y, 3) - .5) * U * 2; P(gl, xx, base - alt + y, w * 2, U, b.longe[0][0]); P(gl, xx, base - alt + y, w * .45, U, b.longe[0][1]); P(gl, cx + w * .35, base - alt + y, w * .65, U, b.longe[0][2]); }
       for (let i = 0; i < 5; i++) { let x = cx + (i - 2) * U * 3, y = base - alt + U * 2; for (let s = 0; s < 14 + i * 5; s++) { P(gl, x, y, U, U * 2, s < 8 ? "#ffd257" : "#ff5a36"); y += U * 2; x += (h(s, i + 9) - .5 + (i - 2) * .25) * U * 3; } }
       k.cratera = { x: cx, y: base - alt }; }
-    else { morro(gl, crista(44, cols, [[1, 1 / 170], [.55, 1 / 61], [.25, 1 / 23]], 1), base, HL * .42, b.longe[0], { neve: nome === "amanhecer" ? .8 : nome === "artico" ? .45 : .68, neveCor: b.neve, grao: 1, seed: 3 });
-      morro(gl, crista(45, cols, [[1, 1 / 120], [.5, 1 / 43], [.2, 1 / 15]], 1), base, HL * .27, b.longe[1], { neve: nome === "artico" ? .5 : .9, neveCor: b.neve, grao: 1, seed: 4 }); }
+    else { morro(gl, crista(44, cols, [[1, 1 / 170], [.55, 1 / 61], [.25, 1 / 23]], 1), base, HL * .42, b.longe[0], { neve: nome === "amanhecer" ? .8 : gelado ? .45 : .68, neveCor: b.neve, grao: 1, seed: 3 });
+      morro(gl, crista(45, cols, [[1, 1 / 120], [.5, 1 / 43], [.2, 1 / 15]], 1), base, HL * .27, b.longe[1], { neve: gelado ? .5 : .9, neveCor: b.neve, grao: 1, seed: 4 }); }
     k.longe = longe;
     // 3) plano médio: colinas com mata, torre e acampamento
     const medio = tela(W, HL), gm = medio.getContext("2d"), vm = crista(46, cols, [[1, 1 / 210], [.45, 1 / 80], [.12, 1 / 29]]), ampM = HL * .13;
@@ -105,7 +128,7 @@ var V9 = (function () {
     for (let x = U * 4; x < W; x += passoArv * (.6 + r() * .9)) { const y = topoM(x) + U * 2, alt = U * (9 + r() * 12);
       if (nome === "deserto") cacto(gm, x, y, alt * 1.1, [b.medio[2], b.medio[1], "#5e2618"]); else if (nome === "vulcao") seca(gm, x, y, alt * 1.2, "#0a0708");
       else if (nome === "amanhecer" && r() < .55) copa(gm, x, y, U * (4 + r() * 4 | 0), [b.medio[2], b.medio[1], "#1c2a1e"]);
-      else pinheiro(gm, x, y, alt * 1.25, [b.medio[2], b.medio[0], "#0a0f18"], nome === "artico" ? "#dff1fa" : null); }
+      else pinheiro(gm, x, y, alt * 1.25, [b.medio[2], b.medio[0], "#0a0f18"], gelado ? "#dff1fa" : null); }
     if (nome === "vulcao") for (let i = 0; i < 3; i++) { let x = W * (.15 + i * .3), y = topoM(x) + U * 3; for (let s = 0; s < 26; s++) { P(gm, x, y, U * 2, U, s % 5 === 0 ? "#ffd257" : "#ff5a36"); y += U; x += (h(s, i + 40) - .35) * U * 3; if (y > base) break; } }
     const xt = Math.round(W * (estreito ? .9 : .78)); if (nome !== "vulcao") torre(gm, xt, topoM(xt) + U, U * (estreito ? 14 : 20), nome === "deserto" ? "#4a1e16" : "#0a0f18");
     const xc = Math.round(W * (estreito ? .58 : .36)), yc = topoM(xc);                                                                                       // acampamento ao longe: barraca + chaminé
@@ -122,13 +145,13 @@ var V9 = (function () {
     const HF = U * 44, frente = tela(W, HF), gf = frente.getContext("2d"), chao = HF, longeBuraco = SPX * 17, livre = x => Math.abs(x - W / 2) > longeBuraco;
     for (let x = 0; x < W; x += U) { if (!livre(x) && typeof started !== "undefined" && false) continue; const t = h(x / U, 91), alt = t < .5 ? 1 : t < .8 ? 2 : t < .95 ? 3 : 5; P(gf, x, chao - alt * U, U, alt * U, b.chao[(h(x / U, 92) * 3) | 0]); }
     const coisa = (fx, f) => { const x = Math.round(W * fx / U) * U; if (livre(x) && x > U * 8 && x < W - U * 8) f(x); };
-    const pedra = x => { const w = U * (4 + (h(x, 93) * 4 | 0)); P(gf, x - w, chao - U * 3, w * 2, U * 3, "#6a665e"); P(gf, x - w + U, chao - U * 5, w * 2 - U * 3, U * 2, "#7d786e"); P(gf, x - w + U, chao - U * 5, w, U, nome === "artico" ? "#f2fbff" : nome === "vulcao" ? "#1a1418" : "#86c24f"); P(gf, x + w - U * 2, chao - U * 3, U * 2, U * 3, "#4a4640"); };
+    const pedra = x => { const w = U * (4 + (h(x, 93) * 4 | 0)); P(gf, x - w, chao - U * 3, w * 2, U * 3, "#6a665e"); P(gf, x - w + U, chao - U * 5, w * 2 - U * 3, U * 2, "#7d786e"); P(gf, x - w + U, chao - U * 5, w, U, gelado ? "#f2fbff" : nome === "vulcao" ? "#1a1418" : "#86c24f"); P(gf, x + w - U * 2, chao - U * 3, U * 2, U * 3, "#4a4640"); };
     [.05, .22, .61, .93, .7].forEach((fx, i) => { if (!estreito || i < 3) coisa(fx, pedra); });
     if (nome === "deserto") { coisa(.17, x => { cacto(gf, x, chao, U * 16, ["#3f7a3a", "#5fa04c", "#2a5a2c"]); }); coisa(.8, x => { cacto(gf, x, chao, U * 12, ["#3f7a3a", "#5fa04c", "#2a5a2c"]); });
       coisa(.66, x => { P(gf, x - U * 3, chao - U * 4, U * 6, U * 3, "#efe4c8"); P(gf, x - U * 6, chao - U * 6, U * 3, U * 2, "#efe4c8"); P(gf, x + U * 3, chao - U * 6, U * 3, U * 2, "#efe4c8"); P(gf, x - U * 2, chao - U * 3, U, U, "#2a1d14"); P(gf, x + U, chao - U * 3, U, U, "#2a1d14"); P(gf, x - U, chao - U, U * 2, U * 2, "#d8caa8"); }); }   // crânio de boi
     if (nome === "vulcao") [.1, .3, .72, .9].forEach((fx, i) => coisa(fx, x => { const a = U * (6 + i * 2); for (let k2 = 0; k2 < a; k2 += U) P(gf, x - (a - k2) * .5, chao - k2 - U, a - k2, U, k2 > a * .6 ? "#3a2a40" : "#141018"); P(gf, x - U, chao - a, U, U, "#7a5a8a"); }));   // obsidiana
     if (nome !== "deserto" && nome !== "vulcao") { const x0 = Math.round(W * (estreito ? .7 : .6) / U) * U;                                             // cerca rústica
-      for (let i = 0; i < (estreito ? 4 : 7); i++) { const x = x0 + i * U * 9; if (!livre(x) || x > W - U * 6) continue; P(gf, x, chao - U * 9, U * 2, U * 9, "#6b4424"); P(gf, x, chao - U * 9, U, U * 9, "#8a5a30"); if (i) { P(gf, x - U * 7, chao - U * 7, U * 7, U, "#6b4424"); P(gf, x - U * 7, chao - U * 4, U * 7, U, "#5a381e"); } if (nome === "artico") P(gf, x, chao - U * 10, U * 2, U, "#f2fbff"); } }
+      for (let i = 0; i < (estreito ? 4 : 7); i++) { const x = x0 + i * U * 9; if (!livre(x) || x > W - U * 6) continue; P(gf, x, chao - U * 9, U * 2, U * 9, "#6b4424"); P(gf, x, chao - U * 9, U, U * 9, "#8a5a30"); if (i) { P(gf, x - U * 7, chao - U * 7, U * 7, U, "#6b4424"); P(gf, x - U * 7, chao - U * 4, U * 7, U, "#5a381e"); } if (gelado) P(gf, x, chao - U * 10, U * 2, U, "#f2fbff"); } }
     coisa(estreito ? .2 : .29, x => { P(gf, x, chao - U * 11, U * 2, U * 11, "#6b4424"); P(gf, x - U * 6, chao - U * 15, U * 14, U * 6, "#8a5a30"); P(gf, x - U * 6, chao - U * 15, U * 14, U, "#a87240"); P(gf, x - U * 6, chao - U * 10, U * 14, U, "#5a381e");   // placa de profundidade "0 m"
       gf.fillStyle = "#2a1d14"; [[0, 0, 3, 1], [0, 0, 1, 4], [2, 0, 1, 4], [0, 3, 3, 1], [5, 1, 1, 3], [5, 1, 3, 1], [6, 1, 1, 3], [7, 1, 1, 3]].forEach(([a, c2, w, hh]) => gf.fillRect(x - U * 4 + a * U, chao - U * 14 + c2 * U, w * U, hh * U)); });
     // base de escavação: cabana de toras com janela acesa, chaminé e lanterna pendurada
@@ -136,12 +159,13 @@ var V9 = (function () {
     if (xb + cw < W / 2 - longeBuraco) { const tor = nome === "artico" ? ["#5a4634", "#73593f", "#3e3024"] : nome === "vulcao" ? ["#3a2a2a", "#4e3838", "#241a1a"] : ["#6b4424", "#8a5a30", "#4a2e18"];
       for (let y = 0; y < chh; y += U * 2) { P(gf, xb, chao - chh + y, cw, U * 2, y % (U * 4) ? tor[0] : tor[1]); P(gf, xb, chao - chh + y + U, cw, U, tor[2]); }
       for (let i = 0; i < cw / 2 + U * 3; i += U) { P(gf, xb - U * 3 + i, chao - chh - i * .62, U, U * 3, i % (U * 4) ? "#3a2418" : "#4a2e1c"); P(gf, xb + cw + U * 2 - i, chao - chh - i * .62, U, U * 3, "#2a1a12"); }
-      if (nome === "artico") for (let i = 0; i < cw / 2 + U * 3; i += U) { P(gf, xb - U * 3 + i, chao - chh - i * .62 - U, U, U * 2, "#f2fbff"); P(gf, xb + cw + U * 2 - i, chao - chh - i * .62 - U, U, U * 2, "#dff1fa"); }
+      if (gelado) for (let i = 0; i < cw / 2 + U * 3; i += U) { P(gf, xb - U * 3 + i, chao - chh - i * .62 - U, U, U * 2, "#f2fbff"); P(gf, xb + cw + U * 2 - i, chao - chh - i * .62 - U, U, U * 2, "#dff1fa"); }
       P(gf, xb + U * 3, chao - U * 8, U * 5, U * 8, "#2a1a12"); P(gf, xb + U * 4, chao - U * 7, U * 3, U * 7, "#3a2418"); P(gf, xb + U * 6, chao - U * 4, U, U, "#ffd257");                       // porta
       P(gf, xb + cw - U * 9, chao - U * 9, U * 6, U * 5, "#2a1a12"); P(gf, xb + cw - U * 8, chao - U * 8, U * 4, U * 3, "#ffcf6b"); P(gf, xb + cw - U * 6, chao - U * 8, U, U * 3, "#2a1a12");   // janela acesa
       P(gf, xb + cw - U * 7, chao - chh - U * 13, U * 3, U * 8, "#4a4640"); P(gf, xb + cw - U * 8, chao - chh - U * 14, U * 5, U, "#6a665e");                                                    // chaminé
       k.fumaca.push({ x: xb + cw - U * 5.5, y: -chh - U * 14 }); k.luzes.push({ x: xb + cw - U * 6, y: -U * 6.5, r: U * 14, a: .22 });
       const xp = xb + cw + U * 6; P(gf, xp, chao - U * 17, U * 2, U * 17, "#4a2e18"); P(gf, xp, chao - U * 17, U * 7, U, "#4a2e18"); k.lanterna = { x: xp + U * 6, y: -U * 16 }; }                 // poste da lanterna
+    if (nome === "natal") natal(gf, k, chao, estreito, livre, xb, cw, chh);
     for (let i = 0; i < (estreito ? 9 : 22); i++) { const x = Math.round((.03 + h(i, 95) * .94) * W / U) * U; if (!livre(x) || !b.flores.length) continue; if (k.lanterna && Math.abs(x - k.lanterna.x) < U * 8) continue; k.flores.push({ x, cor: b.flores[i % b.flores.length], alt: 3 + (h(i, 96) * 4 | 0), ph: h(i, 97) * 6 }); }
     if (nome === "floresta" || nome === "amanhecer") for (let i = 0; i < (estreito ? 3 : 6); i++) { const x = Math.round((.06 + h(i, 98) * .88) * W / U) * U; if (livre(x)) { P(gf, x, chao - U * 3, U, U * 3, "#e8dcc4"); P(gf, x - U * 2, chao - U * 5, U * 5, U * 2, nome === "floresta" ? "#57e0e6" : "#d94a3a"); P(gf, x - U, chao - U * 6, U * 3, U, nome === "floresta" ? "#a8f4f6" : "#ff8a7a"); if (nome === "floresta") k.cogus.push({ x, y: -U * 5, ph: i * 1.3 }); } }
     k.frente = frente; k.HF = HF;
@@ -183,6 +207,7 @@ var V9 = (function () {
       for (let i = 1; i <= 3; i++) P(ctx, Math.round((k.lanterna.x + Math.sin(a) * U * 2 * i) / U) * U, Math.round((k.lanterna.y + U * 2 * i) / U) * U - U * 1, U, U * 2, "#2a1a12");
       brilho(ctx, lx + U, ly + U * 2, U * 15, "#ffcf6b", .1 + (quieto ? 0 : .025 * Math.sin(t * 7)));
       P(ctx, Math.round(lx / U) * U - U, Math.round(ly / U) * U, U * 4, U * 5, "#2a1a12"); P(ctx, Math.round(lx / U) * U, Math.round(ly / U) * U + U, U * 2, U * 3, "#ffe27a"); }
+    for (const p of k.pisca) { const a = quieto ? 1 : .5 + .5 * Math.sin(t * 2.2 + p.ph); ctx.globalAlpha = .45 + .55 * a; P(ctx, p.x, p.y, U, U, p.cor); ctx.globalAlpha = .22 * a; P(ctx, p.x - U, p.y - U, U * 3, U * 3, p.cor); } ctx.globalAlpha = 1;
     for (const l of k.luzes) brilho(ctx, l.x, l.y, l.r * .7, "#ffcf6b", l.a * .4);
     return true;
   }
@@ -198,7 +223,7 @@ var V9 = (function () {
       const zona = H * .62;
       for (let i = 0; i < (v.vaga || 0); i++) { const x = h(i, 51) * W + Math.sin(t * .7 + i * 2.1) * U * 18, y = -U * (5 + h(i, 52) * 46) + Math.cos(t * .9 + i) * U * 6; ctx.globalAlpha = .2 + .8 * Math.abs(Math.sin(t * 1.6 + i * 1.3)); P(ctx, Math.round(x / U) * U, Math.round(y / U) * U, U, U, i % 3 ? "#ffe27a" : "#b6ff7a"); ctx.globalAlpha *= .25; P(ctx, Math.round(x / U) * U - U, Math.round(y / U) * U - U, U * 3, U * 3, "#ffe27a"); }
       for (let i = 0; i < (v.folha || 0); i++) { const p = ((t * (.05 + h(i, 53) * .05) + h(i, 54)) % 1), x = p * (W + 80) - 40, y = -zona * (.1 + h(i, 55) * .7) + Math.sin(p * 18 + i) * U * 9 + p * zona * .25; ctx.globalAlpha = .8; P(ctx, Math.round(x / U) * U, Math.round(y / U) * U, U * 2, U, i % 2 ? "#ff8fb1" : "#ffd98a"); }
-      for (let i = 0; i < (v.neve || 0); i++) { const longe = i % 2, p = ((t * (longe ? .045 : .09) + h(i, 56)) % 1), x = (h(i, 57) * W + Math.sin(t * .8 + i) * U * 8 + p * W * .06) % W, y = -zona + p * zona * 1.02; ctx.globalAlpha = longe ? .45 : .9; P(ctx, Math.round(x / U) * U, Math.round(y / U) * U, longe ? U : U * 2, longe ? U : U * 2, "#ffffff"); }
+      for (let i = 0; i < (v.neve || ((window.NATAL || {}).on ? 50 : 0)); i++) { const longe = i % 2, p = ((t * (longe ? .045 : .09) + h(i, 56)) % 1), x = (h(i, 57) * W + Math.sin(t * .8 + i) * U * 8 + p * W * .06) % W, y = -zona + p * zona * 1.02; ctx.globalAlpha = longe ? .45 : .9; P(ctx, Math.round(x / U) * U, Math.round(y / U) * U, longe ? U : U * 2, longe ? U : U * 2, "#ffffff"); }
       for (let i = 0; i < (v.cinza || 0); i++) { const p = ((t * (.035 + h(i, 58) * .05) + h(i, 59)) % 1), x = (h(i, 60) * W + Math.sin(t * .6 + i) * U * 12) % W, y = -p * zona; ctx.globalAlpha = .55 * (1 - p * .6); P(ctx, Math.round(x / U) * U, Math.round(y / U) * U, U, U, i % 4 ? "#8a7f86" : "#c8bec4"); }
       for (let i = 0; i < (v.brasa || 0); i++) { const p = ((t * (.07 + h(i, 64) * .06) + h(i, 65)) % 1), x = (h(i, 66) * W + Math.sin(t * 1.4 + i) * U * 10) % W, y = -p * zona * .8; ctx.globalAlpha = 1 - p; P(ctx, Math.round(x / U) * U, Math.round(y / U) * U, U, U, i % 2 ? "#ffd257" : "#ff7a2a"); }
       for (let i = 0; i < (v.poeira || 0); i++) { const p = ((t * (.06 + h(i, 67) * .05) + h(i, 68)) % 1), x = p * (W + 60) - 30, y = -U * (2 + h(i, 69) * 16) + Math.sin(p * 20 + i) * U * 2; ctx.globalAlpha = .4; P(ctx, Math.round(x / U) * U, Math.round(y / U) * U, U * 2, U, "#f2c890"); }
@@ -218,7 +243,7 @@ var V9 = (function () {
   const VEIO = { "STONE LAYER": ["#c8763a", "#e9a15e"], "DARK CAVES": ["#57e0e6", "#c79bff"], "ICE LAYER": ["#bfe9ff", "#ffffff"], "MAGMA": ["#ffd257", "#ff9b3d"], "BEDROCK": ["#7fd6ff", "#ffd257"], "CORE": ["#fff6d0", "#ffd27a"] };
   function subsolo(g, ci) {
     const k = pronto(), r = rng(ci * 4513 + 77), meio = W / 2, folga = SPX * 15, cols = Math.ceil(W / B), rows = CH / B;
-    if (ci === 0 && (k.nome === "deserto" || k.nome === "artico" || k.nome === "vulcao")) for (let col = 0; col < cols; col++) for (let rr = 0; rr * B < PX * 3; rr++) { g.fillStyle = k.b.chao[(h(col, rr) * 3) | 0]; g.fillRect(col * B, rr * B, B, B); }
+    if (ci === 0 && (k.nome === "deserto" || k.nome === "artico" || k.nome === "natal" || k.nome === "vulcao")) for (let col = 0; col < cols; col++) for (let rr = 0; rr * B < PX * 3; rr++) { g.fillStyle = k.b.chao[(h(col, rr) * 3) | 0]; g.fillRect(col * B, rr * B, B, B); }
     // divisas entre camadas: uma faixa pontilhada escura embaixo, pedrinhas claras em cima e pingos da camada de cima
     let ant = null;
     for (let rr = 0; rr < rows; rr++) { const wy = ci * CH + rr * B; if (wy < PX * 6) continue; const linha = new Array(cols);
