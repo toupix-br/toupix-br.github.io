@@ -383,11 +383,10 @@ window.TOUPIX_CHIBI = function (K) {
     a.olhos.forEach(([x, yy]) => olhoClaro(s, x, yy, "")); };
   try {
     const rosto = GRUPOS.find(g => g[0] === "rosto")[1];
-    if (!rosto.some(it => it[0] === "redondos")) rosto.unshift(["redondos", 0]);                                     // primeiro da lista = o padrão do grupo
+    if (!rosto.some(it => it[0] === "redondos")) rosto.splice(1, 0, ["redondos", 0]);                                // de graça, logo depois do "Nada" (o primeiro da lista é o padrão)
     STR.pt.v6Itens.redondos = "Óculos redondos"; STR.en.v6Itens.redondos = "Round glasses";
-    // Quem nunca escolheu nada pro rosto aparece de óculos redondos (é o padrão do grupo). NADA é gravado no progresso por causa disso:
-    // quem já escolheu "Nada" ou outro item continua com a escolha, e o que vem da nuvem (código de jogador) não é atropelado.
-    // "Nada" deixa de ser o primeiro da lista, então é marcado como "já tenho" (só na memória; se for salvo depois, não faz mal).
+    // 23/12 (pedido do quito): os bichos nascem SEM óculos; os redondos viraram um item de rosto, de graça.
+    // Quem já escolheu um item de rosto continua com ele. Os redondos não são o primeiro da lista, então são marcados como "já tenho".
     S.itens.redondos = 1; S.itens.semRosto = 1;
   } catch (e) { console.error("[chibi] óculos", e); }
 };
