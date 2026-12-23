@@ -172,11 +172,9 @@ var V6 = (() => {
       roupa:[["brasil",100],["pijama",90],["havaiana",110],["couro",150],["heroi",300],["armadura",500],["abada",110]],   // 18/12: abadá
       najaCor:[["nRosa",140],["nNoite",180],["nLava",500],["nOuro",1000]], najaTopo:[["nLaco",80],["nBone",100],["nFesta",120],["nGorro",90],["nPalha",90],["nFone",110],["nFlores",110],["nChifres",130],["nAureola",160]] };   // 18/12: 6 chapéus novos (js/naja-estilos.js)
     GRUPOS.forEach(([k, lista]) => (mais[k] || []).forEach(it => lista.push(it))); }
-  /* 23/12 (pedido do quito): bichos que, sem ninguém escolher nada, ficam SEM óculos e com a lanterna no MEIO do capacete.
-     Os outros seguem de óculos redondos e lanterna do lado; pra mudar mais algum, é só pôr o nome dele aqui. Os óculos continuam na loja. */
-  const LIMPOS = ["toupeira", "toupmarrom"], bichoDe = uso => (uso && uso.bicho) || "toupeira";
-  const padrao = (k, uso) => k === "rosto" && uso && LIMPOS.includes(bichoDe(uso)) ? "semRosto" : GRUPOS.find(g => g[0] === k)[1][0][0];
-  const emUso = (k, uso = S.uso) => { const id = uso[k], g = GRUPOS.find(x => x[0] === k)[1]; return g.some(x => x[0] === id) && (tem(id) || id === padrao(k, uso) || uso !== S.uso) ? id : padrao(k, uso); };
+  const LUZ_MEIO = ["toupeira", "toupmarrom"];   // 23/12 (pedido do quito): bichos com a lanterna no MEIO do capacete; os outros têm ela do lado
+  const padrao = k => GRUPOS.find(g => g[0] === k)[1][0][0];
+  const emUso = (k, uso = S.uso) => { const id = uso[k], g = GRUPOS.find(x => x[0] === k)[1]; return g.some(x => x[0] === id) && (tem(id) || id === padrao(k) || uso !== S.uso) ? id : padrao(k); };
   const TUDO_LIBERADO = false;  // 09/12 (pedido dele): skins TRANCADAS de novo + presente único de 2.000 moedas (v2000). Quem estava usando uma skin fica com ela de graça. (07/12 era true.)
   const tem = id => TUDO_LIBERADO || !!S.itens[id] || GRUPOS.some(g => g[1][0][0] === id);
   const nomeItem = id => L10("v6Itens")[id] || id;
@@ -450,7 +448,7 @@ var V6 = (() => {
     if (ROUPA8[ro]) fRoupa(s, ROUPA8[ro]);
     if (EXTRA8[ex]) EXTRA8[ex](s, a);
     const pal = { ...MCOL, ...COR, ...(CASCO[ch] || {}) };
-    const [hx, hy] = a.chapeu, meio = a.frente && LIMPOS.includes(b.fino);   // a toupeira antiga (sala secreta) é de lado: a lanterna dela continua na frente
+    const [hx, hy] = a.chapeu, meio = a.frente && LUZ_MEIO.includes(b.fino);   // a toupeira antiga (sala secreta) é de lado: a lanterna dela continua na frente
     if (a.chapeuK === 1) (CHAPEU[ch] || MOLE.slice(0, 6)).forEach((lin, y) => { for (let x = 0; x < 16; x++) if (pal[lin[x]]) sSet(s, hx + x, hy + y, lin[x] === "0" ? FCONT : pal[lin[x]]); });   // cabeça pequena: chapéu pequeno
     else if (CHAPEU[ch]) fChapeu(s, CHAPEU[ch], pal, hx, hy); else fCapacete(s, pal, hx, hy, meio);
     if (a.sobre) a.sobre();
@@ -637,7 +635,7 @@ var V6 = (() => {
     if (R.cab8) R.cab8(s, { C, cabY, hr, par, f, P, F, M });      // 20/12: o que fica na cabeça vista de trás (crina, chifres, babados)
     // ----- chapéu / capacete
     const pal = { ...MCOL, ...COR, ...(CASCO[ch] || {}) }, [hx, hy] = a.chapeu;
-    if (CHAPEU[ch]) fChapeu(s, CHAPEU[ch], pal, hx, hy); else fCapacete(s, pal, hx, hy, LIMPOS.includes(b && b.fino));
+    if (CHAPEU[ch]) fChapeu(s, CHAPEU[ch], pal, hx, hy); else fCapacete(s, pal, hx, hy, LUZ_MEIO.includes(b && b.fino));
     if (R.ore === "longa") [-1, 1].forEach(l => { fE(s, C + l * 5, 6, 2.6, 6.5, F); fE(s, C + l * 5, 7, 1.1, 4.4, P[2]); });   // 20/12: orelhonas por cima do chapéu (a cabeça maior escondia)
     sOutline(s, FCONT);
     const c = document.createElement("canvas"); c.width = Math.round(FW * k); c.height = Math.round(FH * k); const g2 = c.getContext("2d");

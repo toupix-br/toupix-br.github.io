@@ -117,7 +117,7 @@ Pra desligar: `CAMADAS_VIVAS = false` no começo do arquivo.
 - A Cavada Livre usa o mesmo subsolo da Cavada do Dia, então já tem as camadas novas do `js/camadas-vivas.js`.
 
 ## Moedas, preços e conquistas (22/12)
-- **Óculos e luz do capacete**: os bichos da lista `LIMPOS` (`js/v6-moedas-e-guarda-roupa.js`) ficam sem óculos por padrão e com a luz no meio do capacete; hoje são as duas toupeiras (23/12). Os óculos continuam na loja.
+- **Óculos e luz do capacete** (23/12): nenhum bicho usa óculos por padrão; os redondos são um item de rosto de graça. A lista `LUZ_MEIO` (`js/v6-moedas-e-guarda-roupa.js`) diz quem tem a luz no meio do capacete; hoje são as duas toupeiras.
 - **Preços**: ficam na lista `GRUPOS` (`js/v6-moedas-e-guarda-roupa.js`); os da onça, tucano, boto, preguiça, mico, tamanduá, unicórnio e dragão ficam no `bichos-chibi.js`.
   Toda compra guarda quanto custou em `S.pago`, então mudar um preço nunca mexe no saldo de quem já comprou.
   O que foi comprado antes de 22/12 não tem `S.pago` e vale o preço da época (`PRECO_ANTES`). Não apague essa lista.

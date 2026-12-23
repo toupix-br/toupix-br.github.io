@@ -32,7 +32,7 @@
   const BICHOS = ["toupeira", "toupmarrom", "tatu", "coelho", "raposa", "texugo", "pinguim", "capivara", "gato", "caramelo", "sapo", "coruja", "jabuti", "panda", "dino"];
   const CAPAS = ["capacete", "capAzul", "capRosa", "capVerde", "capRoxo", "capPreto"];
   const hash = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; };
-  const visual = u => { const h = hash(String(u)); return { bicho: BICHOS[h % BICHOS.length], chapeu: CAPAS[(h >>> 8) % CAPAS.length], rosto: h % BICHOS.length > 1 && (h >>> 16) % 10 < 7 ? "redondos" : "semRosto" }; };   // igual ao vel-cena.js
+  const visual = u => { const h = hash(String(u)); return { bicho: BICHOS[h % BICHOS.length], chapeu: CAPAS[(h >>> 8) % CAPAS.length], rosto: "semRosto" }; };   // igual ao vel-cena.js
   const el = id => document.getElementById(id);
   const pt = () => { try { return CFG.lang !== "en"; } catch (e) { return true; } };
   const calmo = () => { try { return !!(window.V6 && V6.calmo()); } catch (e) { return false; } };
