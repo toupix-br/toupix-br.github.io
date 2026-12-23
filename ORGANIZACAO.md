@@ -129,6 +129,19 @@ O `index.html` agora tem só o HTML das telas. O CSS e o código que ficavam den
 - `dados-mais114.js` (23/12): lote 114 (caro, de graça, economizar, gastar sem perceber).
 - `dados-mais115.js` (23/12): lote 115 (lata, garrafa, caixa, pacote).
 - `dados-mais116.js` (23/12): lote 116 (pisca, vibra, rola, balança, freezer).
+- `dados-mais117.js` (23/12): lote 117 (estraga, mancha, queima, amassa, varal, suja).
+- `dados-mais118.js` (23/12): lote 118 (gruda, flutua, espeta, gelado, encolhe).
+- `dados-mais119.js` (23/12): lote 119 (mudança, gravidez, entrevista, aposentado, primeiro dia).
+- `dados-mais120.js` (23/12): lote 120 (motor, chave, espelho, corda, lâmina, pedal).
+- `dados-mais121.js` (23/12): lote 121 (bichos: peludo, frio, deserto, barulhento, dorminhoco).
+- `dados-mais122.js` (23/12): lote 122 (tatuagem, gestos, manias, atraso, fim de semana).
+- `dados-mais123.js` (23/12): lote 123 (xadrez, baralho, sinuca, jogo de tabuleiro, ciclismo).
+- `dados-mais124.js` (23/12): lote 124 (invenções, eleição, Semana Santa, Finados, ciências).
+- `dados-mais125.js` (23/12): lote 125 (Roma Antiga, 2ª Guerra, Renascimento, Revolução Industrial, vikings).
+- `dados-mais126.js` (23/12): lote 126 (pré-história, navegações, Rev. Francesa, Brasil Colônia, astecas/maias/incas).
+- `dados-mais127.js` (23/12): lote 127 (fruta brasileira, neve, mangue, planta de casa, fruta de verão).
+- `dados-mais128.js` (23/12): lote 128 (autoescola, trânsito, carro com defeito, viagem de ônibus, motoboy).
+- `dados-mais129.js` (23/12): lote 129 (jornal, rádio, propaganda, obra, feirante).
 - Sorteio (20/12, pedido dele: menos "palavra de completar", mais conhecimento): os pesos de verdade ficam em `dados-novas.js`, no `STOP.peso` (curada 0.68, stop 0.09, geo 0.08, cidades 0.04; palavra fácil de completar, família "palavras", tipo "termina em -ção", só 0.015; palavra difícil, família "palavras2", poucas respostas possíveis, 0.05; "com a letra X" de lista específica 0.03; cidades2 0.01) e no `STOP.cota` da Cavada do Dia (5 escritas à mão, 1 "com a letra X", 1 de geografia, nenhuma de palavra).
 - `dados-varredura.js` (14/12): respostas a mais e raridades corrigidas nas perguntas escritas à mão. É só texto fácil de editar
   (`+c Resposta|outro jeito` acrescenta; `>c Resposta` muda a raridade). Explicação no começo do arquivo.
