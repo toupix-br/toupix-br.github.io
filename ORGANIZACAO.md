@@ -160,3 +160,8 @@ Tudo é tocado na hora pelo navegador, nota por nota: não tem arquivo de áudio
   Pra desligar: `INSTALAR_LIGADO = false`.
 - **Não tem service worker de propósito**: assim as atualizações do site chegam sozinhas em quem instalou. Em troca, o jogo precisa de internet pra abrir.
 - **iPhone**: o app instalado não enxerga o que foi salvo no Safari. Por isso o passo a passo mostra o código do jogador e o app oferece trazer o progresso na primeira vez.
+## Velocidade e Roda da Toca caprichadas (23/12)
+- **Velocidade** (`vel-cena.js`, função `capricho()` no fim do `pintaFundo`): nuvens finas, fachos de luz dos refletores, grama aparada em faixas com florzinhas,
+  pegadas no meio das raias e, embaixo da pista, cerca branca com arbustos, flores e cones. Tudo no fundo parado (não pesa por quadro).
+- **Roda da Toca / Naja Party** (`js/toca-capricho.js`, carrega logo depois do `js/naja-e-roda-da-toca.js`): musgo e samambaias na beira da arena,
+  pele de cobra trocada no chão, pedrinhas, tufos de cogumelos com brilho e teias nos cantos. Pinta uma vez por cima do fundo parado. Pra desligar: `TOCA_CAPRICHO = false`.
