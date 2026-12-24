@@ -43,7 +43,7 @@ function soComeca(rapido){   // rapido = "de novo": sem a chegada pela floresta
   soPainel(false); show("mSoFim", false); if (window.MSIMPLES) MSIMPLES.fecha();
   const agora = Date.now(), t0 = agora + (rapido ? 1400 : 9000); let nome = ""; try { nome = localStorage.getItem("tpNome") || ""; } catch (e) {}
   SO.abre({ meta:{ host:SO_UID, state:"play", lives:SO_VIDAS, created:agora }, players:{ [SO_UID]:{ name:nome.slice(0, 15) || tr("you").toUpperCase(), joined:agora } }, live:{ [SO_UID]:{ t:"", s:0 } },
-    game:{ modo:"corrida", cfg:{ modo:"corrida", tempo:7200, vidas:SO_VIDAS, vidasM:SO_VIDAS }, order:[SO_UID], round:1, phase:"go", t0, gid:t0, fim:t0 + 7200e3 } });
+    game:{ modo:"corrida", cfg:{ modo:"corrida", tempo:0, vidas:SO_VIDAS, vidasM:SO_VIDAS }, order:[SO_UID], round:1, phase:"go", t0, gid:t0, fim:t0 + 864e5 } });
   ON = { code:"SOLO", uid:SO_UID, host:SO_UID, seen:{}, solo:true, rapido:!!rapido, recAntes:soLe().r, caidos:[], chefe:null, pts:0 };
   ON.off = FB.onValue(oRef("SOLO"), s => { soOlha(s.val()); oDesenha(s.val()); }); oGarante();
 }

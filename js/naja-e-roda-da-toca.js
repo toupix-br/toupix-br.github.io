@@ -190,8 +190,9 @@ function oDesenha(r){
   if (!r || !r.meta) return oSai(true);
   const antes = ON.host;
   ON.room = r; ON.host = r.meta.host; const pl = r.players || {}, lider = ON.host === ON.uid;
-  if (ON.host && pl[ON.uid] && (!pl[ON.host] || oLiderParado(r))) oAssume(pl, ON.host);   // o líder saiu ou parou de dar sinal: o mais antigo assume
-  else if (lider && antes && antes !== ON.uid && r.meta.state === "play" && r.game) oViraJuiz(r.game);   // acabei de virar líder no meio da partida
+  // 24/12: o "!lider" é importante. Quem acabou de assumir ainda vê o sinal velho do líder que sumiu; sem ele, caía aqui, não virava juiz e a partida congelava pra todo mundo
+  if (!lider && ON.host && pl[ON.uid] && (!pl[ON.host] || oLiderParado(r))) oAssume(pl, ON.host);   // o líder saiu ou parou de dar sinal: o mais antigo assume
+  else if (lider && antes !== ON.uid && r.meta.state === "play" && r.game) oViraJuiz(r.game);   // acabei de virar líder no meio da partida (ou sou o líder e recarreguei a página)
   const fim = r.meta.state === "play" && r.game && r.game.phase === "fim";
   if (!fim) ON.fimSaiu = false;   // partida nova (ou sala no lobby): a próxima tela final volta a aparecer
   if (r.meta.state === "play" && r.game && r.game.order && !(fim && ON.fimSaiu)) return oPartida(r);
