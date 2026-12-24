@@ -31,11 +31,11 @@
      bebe = a carta mais fraca de cada um (com 2 ou mais) não bate e vira vida pra ele · solo = quanto valem as cartas fora do combo · olho = a carta mais forte bate em dobro
      poucas = com menos cartas que m.mi, o golpe cai pela metade · troca = COMUM é a mais forte e ULTRA a mais fraca · cura = parte da vida que ele recupera por rodada
      carvao = quem só jogar COMUM perde 1 vida · furia = rodada em que ele enfurece · seg = segundos da rodada · menos = cartas a menos por pessoa · volta = levanta uma vez com essa parte da vida
-     tela = só muda o que se vê (some a raridade, a pergunta ou o que a pessoa digita) */
+     tela = só muda o que se vê (some a raridade, a pergunta ou o que a pessoa digita; enigma = a pergunta chega em símbolos e vai se revelando) */
   const PODER = {
     medusa: { hp: 0.68, pedra: 1 }, minotauro: { hp: 0.95, solo: 0.5 }, ness: { hp: 0.68, seg: 17 }, krampus: { hp: 1, carvao: 1 }, ciclope: { hp: 1.2, olho: 1 }, centimano: { hp: 1, poucas: 1 },
     kitsune: { hp: 1, tela: "raridade" }, kappa: { hp: 1.5, pede: 1 }, hidra: { hp: 0.8, cura: 0.06 }, cerbero: { hp: 0.85, furia: 4 }, tengu: { hp: 0.8, menos: 1 }, mapinguari: { hp: 0.75, casca: 1 },
-    pegrande: { hp: 0.8, gelo: 1 }, chupacabra: { hp: 0.85, bebe: 1 }, mula: { hp: 1, tela: "pergunta" }, boitata: { hp: 0.8, tela: "digita" }, cuca: { hp: 1.6, troca: 1 }, corposeco: { hp: 0.72, volta: 0.25 } };
+    pegrande: { hp: 0.8, gelo: 1 }, chupacabra: { hp: 0.85, bebe: 1 }, mula: { hp: 1, tela: "pergunta" }, boitata: { hp: 0.8, tela: "digita" }, cuca: { hp: 1.6, troca: 1 }, corposeco: { hp: 0.72, volta: 0.25 }, esfinge: { hp: 0.9, tela: "enigma" } };
   const TROCADO = [40, 32, 25, 20, 15, 10], NADA = {};   // na Cuca: o dano de COMUM a ULTRA
   const poder = m => (m && PODER[m.po]) || NADA;
   const furiaDe = m => poder(m).furia || FURIA, lutaMs = m => (poder(m).seg || LUTA_MS / 1000) * 1000;

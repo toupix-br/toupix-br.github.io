@@ -31,15 +31,17 @@ const PODER_TXT = {
     ciclope:["OLHO FRACO", "a carta mais forte da mesa bate em dobro"], centimano:["CEM BRAÇOS", "com menos de {n} cartas na mesa, o golpe cai pela metade"], kitsune:["ILUSÃO", "a raridade das cartas fica escondida até o golpe"], kappa:["PRATO D'ÁGUA", "se alguém jogar {r}, o golpe dobra"],
     hidra:["CABEÇA NOVA", "recupera um pouco de vida toda rodada"], cerbero:["RAIVA", "enfurece mais cedo, na rodada 4"], tengu:["VENTANIA", "cada um joga 1 carta a menos"], mapinguari:["COURO GROSSO", "carta COMUM não machuca"],
     pegrande:["NEVASCA", "carta {r} congela e não bate nesta rodada"], chupacabra:["SEDE", "bebe a carta mais fraca de cada um e ganha vida"], mula:["PERGUNTA EM CHAMAS", "a pergunta queima em 9 segundos: decore!"], boitata:["OLHAR DE FOGO", "você digita sem ver as letras"],
-    cuca:["FEITIÇO TROCADO", "COMUM bate mais forte e ULTRA bate mais fraco"], corposeco:["A TERRA NÃO QUER", "quando cai, levanta uma vez com um resto de vida"] },
+    cuca:["FEITIÇO TROCADO", "COMUM bate mais forte e ULTRA bate mais fraco"], corposeco:["A TERRA NÃO QUER", "quando cai, levanta uma vez com um resto de vida"], esfinge:["ENIGMA", "a pergunta chega em símbolos e vai se revelando aos poucos"] },
   en: { medusa:["STONE GAZE", "the strongest card on the table turns to stone and won't hit"], minotauro:["ARMOR", "cards outside the combo deal half"], ness:["HIGH TIDE", "shorter round: 17 seconds"], krampus:["SACK OF COAL", "play only COMMON cards and lose 1 ❤"],
     ciclope:["WEAK EYE", "the strongest card on the table hits twice as hard"], centimano:["HUNDRED ARMS", "with fewer than {n} cards on the table, the hit is halved"], kitsune:["ILLUSION", "card rarities stay hidden until the hit"], kappa:["WATER DISH", "if anyone plays {r}, the hit doubles"],
     hidra:["NEW HEAD", "heals a little every round"], cerbero:["RAGE", "gets enraged earlier, on round 4"], tengu:["GALE", "everyone plays 1 card less"], mapinguari:["THICK HIDE", "COMMON cards don't hurt it"],
     pegrande:["BLIZZARD", "{r} cards freeze and won't hit this round"], chupacabra:["THIRST", "drinks everyone's weakest card and heals"], mula:["BURNING QUESTION", "the question burns away in 9 seconds: memorize it!"], boitata:["FIRE GAZE", "you type without seeing the letters"],
-    cuca:["SWAPPED SPELL", "COMMON hits hardest and ULTRA hits weakest"], corposeco:["THE EARTH SPITS IT OUT", "when it falls, it gets up once with some life left"] } };
+    cuca:["SWAPPED SPELL", "COMMON hits hardest and ULTRA hits weakest"], corposeco:["THE EARTH SPITS IT OUT", "when it falls, it gets up once with some life left"], esfinge:["RIDDLE", "the question arrives in symbols and slowly reveals itself"] } };
 const MULA_MS = 9000;   // quanto a pergunta fica na tela, na Mula
+// na Esfinge: em quanto tempo a pergunta termina de se revelar. Cada letra tem a sua hora, a mesma em todos os celulares; espaço e pontuação aparecem desde o começo
+const ENIGMA_MS = 8000, enigmaTxt = (q, passou) => [...q].map((c, i) => /[\p{L}\p{N}]/u.test(c) && (i * 0.618034 + q.length * 0.37) % 1 > passou / ENIGMA_MS ? "◆▲●■◈▼"[(i * 7 + q.length) % 6] : c).join("");
 const mesaPoder = m => { const X = m && m.po && (PODER_TXT[CFG.lang] || PODER_TXT.en)[m.po]; return X ? [X[0], X[1].replace("{r}", () => `<b style="color:${masmCor(m.px)}">${L10("tiers")[m.px] || "?"}</b>`).replace("{n}", m.mi)] : null; };
-const mesaTela = q => MASM_POKER.poder(RACE && RACE.m).tela === q;   // "raridade" (Kitsune), "pergunta" (Mula) ou "digita" (Boitatá)
+const mesaTela = q => MASM_POKER.poder(RACE && RACE.m).tela === q;   // "raridade" (Kitsune), "pergunta" (Mula), "digita" (Boitatá) ou "enigma" (Esfinge)
 const mesaRar = t => mesaTela("raridade") ? "???" : L10("tiers")[t], mesaRarCor = t => mesaTela("raridade") ? "#9ab4c8" : masmCor(t);
 const mesaNome = i => tr("mMao_" + MASM_POKER.MAOS[i].id);
 const mesaSom = (m, momento) => { if (SOM_CHEFE.toca(m.bx, momento)) return; if (momento === "bate") SOM.bote(); else if (momento !== "cai") SOM.urro(momento === "entra" ? .85 : 0); };   // o som é de cada um (js/masmorra-sons.js); sem som próprio, o urro de sempre
@@ -63,6 +65,7 @@ function mesaRodada(m){   // rodada nova: outra pergunta, mesa vazia
   ask(Math.max(.1, resta)); $("ans").placeholder = tr("mCarta"); $("qLabel").textContent = masmTopo(); show("qp", true); show("bSkip", false); $("bar").classList.remove("pula");
   const po = mesaPoder(m); $("mPoder").innerHTML = po ? `<b>${po[0]}</b> ${po[1]}` : ""; $("mPoder").classList.toggle("novo", m.rd === 1); document.body.classList.toggle("masmCego", mesaTela("digita"));
   $("qText").classList.remove("queimou"); if (mesaTela("pergunta")) setTimeout(() => { if (RACE && RACE.mesa === M && M.rd === m.rd && RACE.m.a === m.a && RACE.m.f === "luta") { $("qText").textContent = tr("mQueimou"); $("qText").classList.add("queimou"); mesaTopo(); } }, Math.max(0, fim - FB.now() - MASM_POKER.lutaMs(m) + MULA_MS));
+  if (mesaTela("enigma")) { const q = qTxt(Q), anda = () => { if (!RACE || RACE.mesa !== M || M.rd !== m.rd || RACE.m.a !== m.a || RACE.m.f !== "luta") return; const passou = FB.now() - fim + MASM_POKER.lutaMs(m); $("qText").textContent = enigmaTxt(q, passou); if (passou < ENIGMA_MS) setTimeout(anda, 250); else mesaTopo(); }; anda(); }
   masmDiz(m.rd >= MASM_POKER.furiaDe(m) ? tr("mFuria") : tr(Object.keys((ON.room || {}).players || {}).length < 2 ? "mMesaSo" : "mMesaDica", { n:mesaCota() }));
   MASM_CENA.chefeRodada(m.t - m.t0); MASM_CENA.chefeVida(m.hv); mesaDesenha(); mesaTopo();
 }
