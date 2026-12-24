@@ -171,6 +171,8 @@ músico e cada gênero, jogador, atleta, técnico, goleiro, filme, novela, séri
 escritos à mão (RARA/ÉPICA, com apelido e sobrenome); o resto veio do Wikidata (ÉPICA/MÍTICA/LENDÁRIA conforme em quantas Wikipédias aparece), sem nada pornográfico.
 As linhas `>` do fim baixam a raridade de famosos que estavam raros demais.
 
+**4ª rodada (24/12, pedido do quito):** umas 4.500 respostas que o jogo recusava, em 96 perguntas (bichos, profissões, objetos, lugares, comidas, marcas, "algo que lembra…"), e umas 1.500 raridades altas demais que desceram. Fica no fim do `VARREDURA_TXT`, no bloco "4ª rodada".
+
 ## Os arquivos de `js/` (na ordem em que carregam)
 | Arquivo | O que tem |
 |---|---|

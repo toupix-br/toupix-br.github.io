@@ -2875,6 +2875,575 @@ mx_selecao_atual
 co_cosmeticos
 >r CeraVe; Phebo
 >e Shiseido; Anastasia Beverly Hills; Nars; Charlotte Tilbury; Kiehl's; Avène; Eucerin; Isdin; The Ordinary; Pantene; Kérastase; Wella; Salon Line; Lola Cosmetics; Seda; Tresemmé; Elseve; Zanphy; Max Love; Bepantol
+# ---- 24/12: 4ª rodada, bichos, profissões, objetos, lugares, comidas, marcas e lembranças
+mx_fazenda
++r Galinha-d'angola|Galinha de angola|Capote
++e Sapo; Papagaio; Garnizé; Novilho; Novilha; Javali; Cisne; Garrote; Emu; Andorinha; Coruja; Codorniz; Calopsita; Periquito; Vira-lata; Mosca; Carrapato
+mx_primata
++r Mico-leão-de-cara-dourada; Mico-leão-de-cara-preta
++e Sauá; Zogue-zogue; Macaco-caranguejeiro; Gorila-das-montanhas; Gorila-de-costas-prateadas; Sagui-pigmeu; Soim; King Kong; Neandertal; Homo sapiens; Homo erectus; Australopiteco; Saguim-imperador|Mico-imperador; Guenon; Mangabei
+mx_roedor
++r Ouriço; Rato-toupeira; Cutiara
++e Punaré; Hamster-anão; Rato de laboratório; Rato-pelado|Rato-toupeira-pelado; Esquilo-cinzento; Twister
+mx_venenoso
++r Formiga; Caranguejeira; Perereca; Escorpião-preto; Víbora; Urutu; Bagre; Mandi; Niquim
++e Ouriço-do-mar; Bicho-preguiça-lento|Lóris; Potó; Mamba-verde; Aranha-lobo; Anêmona; Medusa; Caracol-cone; Salamandra; Cotiara; Boca-de-sapo; Cascavel-diamante; Áspide; Moreia; Peixe-escorpião; Jararacuçu
+mx_australia
++r Tubarão-branco; Cobra; Aranha; Calopsita; Possum|Gambá; Planador-do-açúcar|Petauro-do-açúcar; Cisne-negro; Pinguim; Ave-lira; Lagarto-de-gola|Clamidossauro; Peixe-palhaço; Água-viva; Pastor-australiano; Ovelha; Coelho; Camelo
++e Sapo; Tubarão; Tartaruga; Polvo-de-anéis-azuis; Dragão-barbudo; Lóris; Rosela; Canguru-vermelho; Papagaio; Pelicano; Peixe-pedra; Baleia; Golfinho; Dragão-marinho; Búfalo; Kelpie; Boiadeiro-australiano; Mandarim|Diamante-mandarim; Tawny frogmouth; Aranha-de-costas-vermelhas; Cobra-tigre; Cavalo; Raposa; Mosca
+mx_pantanal
++r Veado; Macaco; Boi; Cavalo; Cavalo pantaneiro; Carcará; Arara; Arara-vermelha; Papagaio; Jabuti; Teiú; Iguana; Cobra; Jararaca; Gavião; Urubu; Onça-parda; Tamanduá-mirim
++e Porco-monteiro|Porco selvagem; Búfalo; Cutia; Paca; Mão-pelada; Irara; Anhuma|Tachã; Mosquito; Tuvira; Jaú; Traíra; Caramujo; Peixe; Sapo; Coruja; João-de-barro; Periquito; Boca-de-sapo; Cascavel; Tartaruga; Jacutinga; Jaçanã; Cardeal; Gato-mourisco; Curimba|Curimbatá; Cachara; Arraia; Pato; Caranguejo; Cágado; Borboleta; Joaninha; Abelha
+amazonia
++r Bicho-preguiça|Preguiça; Tamanduá-bandeira; Tatu; Poraquê|Peixe-elétrico; Sapo; Aranha; Tarântula; Formiga; Mico-leão; Bugio; Guará; Cobra; Jararaca; Coral; Iguana; Camaleão; Quati; Cateto; Lontra; Onça-preta
++e Pacu; Mosquito; Borboleta; Borboleta-azul|Morpho; Vaga-lume; Morcego; Coruja; Beija-flor; Periquito; Perereca; Bacurau; Urubu; Gavião; Garça; Japiim; Japurá; Jaraqui; Matrinxã; Filhote; Dourada; Escorpião; Veado; Jupará; Barrigudo|Macaco-barrigudo; Curica; Arara-azul; Arara-vermelha; Ararajuba; Camarão; Caranguejo; Besouro; Cupim; Abelha; Saúva; Carapanã; Tubarão-touro|Tubarão-cabeça-chata; Rã
+toca
++r Aranha; Cobra; Rato; Grilo; Tamanduá; Esquilo; Cutia; Musaranho; Sapo; Ratazana; Tatu-bola; Tatu-bolinha; Lacraia; Equidna
++e Hiena; Tartaruga; Jabuti; Furão; Porquinho-da-índia; Lobo; Saúva; Castor; Aardvark|Porco-formigueiro; Mangusto; Teiú; Zorrilho; Gerbil; Vespa; Abelha; Martim-pescador; Diabo-da-tasmânia; Bicho-de-pé; Rã; Iguana; Pangolim; Camundongo; Siri; Cachorro-do-mato
+mx_bicho_perigoso
++r Aranha; Cachorro; Pantera; Urso pardo; Jaguar; Lacraia; Formiga; Sapo; Peixe-elétrico|Poraquê
++e Caravela; Guepardo; Caramujo; Lagarta|Taturana; Boi; Pombo; Jiboia; Lula-gigante; Polvo; Harpia; Coiote; Pulga; Porco-espinho; Ornitorrinco; Baleia; Candiru; Vaca; Ganso; Diabo-da-tasmânia; Barata; Macaco; Gambá; Capivara; Tarântula; Homem|Ser humano; Baleia-assassina; Lince; Tiranossauro
+mx_bicho_rapido
++r Cachorro; Peixe-espada; Camelo; Girafa; Veado; Búfalo; Urso; Hiena; Aranha
++e Javali; Elefante; Polvo; Grilo; Mangusto; Morcego; Jacaré; Texugo; Suricato; Suçuarana; Antilocapra; Leopardo-das-neves; Pombo; Coruja; Lontra; Hipopótamo; Rinoceronte; Caracal; Serval
+mx_bicho_lento
++r Hipopótamo; Baleia; Bicho-pau; Manatim; Jiboia; Monstro-de-gila
++e Besouro; Formiga; Capivara; Tartaruga-marinha; Tartaruga-gigante; Mamute; Lagosta; Toupeira; Piolho; Carrapato; Sanguessuga; Cupim; Equidna; Sucuri; Bicho-de-pé
+mx_bicho_noturno
++r Lobo-guará; Coiote; Cachorro-do-mato; Pangolim; Tigre; Esquilo-voador; Suindara|Coruja-das-torres; Mocho; Toupeira
++e Percevejo; Barbeiro; Cupim; Quati; Capivara; Cangambá; Jaritataca; Doninha; Lince; Pantera; Puma; Esperança; Louva-a-deus; Gerbil; Rato-canguru; Jiboia; Tarântula; Coelho; Caburé; Corujão; Murucututu; Aardvark; Leirão
+mx_bicho_pula
++r Aranha; Papa-moscas; Guepardo; Cigarra; Esperança; Sagui; Bode; Raposa; Pantera; Coala; Rato; Cutia; Capivara; Hamster; Chinchila; Zebra
++e Bezerro; Potro; Foca; Peixe; Tainha; Aruanã; Piranha; Alce; Búfalo; Touro; Boi; Suçuarana; Sapo-cururu; Gibão; Chimpanzé; Bugio; Mico; Quokka; Furão; Guaxinim; Serelepe; Leopardo-das-neves; Camurça; Marlim; Tubarão-branco; Cobra; Lobo; Coiote; Percevejo
+mx_bicho_bando
++r Pássaro; Urubu; Porco; Cateto; Cachorro; Quati; Rinoceronte; Alce
++e Guará; Salmão; Tainha; Mandril; Sagui; Coiote; Chacal; Ariranha; Lontra; Avestruz; Ema; Emu; Coelho; Jumento; Burro; Mula; Marreco; Cisne; Tilápia; Tucano; Galinha-d'angola; Canário; Tartaruga; Borboleta; Mosca; Barata
+mx_bicho_nada
++r Porco; Marreco; Cágado; Boi; Vaca; Gato; Macaco; Lobo; Iguana; Ratão-do-banhado; Gaivota
++e Perereca; Sépia; Náutilo; Homem|Ser humano; Beluga; Narval; Cachalote; Jubarte; Albatroz; Atobá; Lagarto; Dragão-de-komodo; Leão; Canguru; Alce; Veado; Rena; Camelo; Coelho; Preguiça; Tatu; Guaxinim; Besouro; Barata-d'água; Sanguessuga; Tartaruga-marinha; Nutria; Javali; Quati; Ema; Esquilo; Paca; Terra-nova; Vieira
+mx_bicho_ovo_ave
++r Galo; Bicho-da-seda; Cavalo-marinho; Caramujo; Siri; Libélula; Louva-a-deus; Gaivota
++e Falcão; Corvo; Andorinha; Pardal; Bem-te-vi; Perereca; Axolote; Teiú; Naja; Píton; Cupim; Marimbondo; Pulga; Traça; Vaga-lume; Cigarra; Emu; Casuar; Garça; Pelicano; Marreco; Galinha-d'angola; Arraia; Piranha; Tilápia; Quero-quero; João-de-barro; Seriema; Tuiuiú; Minhoca; Kiwi
+mx_bicho_hiberna
++r Lêmure; Porco; Capivara; Peixe; Carpa; Iguana; Lagartixa; Escorpião; Jiboia; Víbora
++e Sucuri; Lobo; Coruja; Onça; Cão-da-pradaria; Rato; Formiga; Besouro; Mosca; Bacurau|Noitibó; Zorrilho; Toupeira; Camundongo; Teiú; Aranha; Leopardo; Pantera; Percevejo
+mx_bicho_inseto_come
++r Sagui; Porco-formigueiro|Aardvark; Tartaruga; Teiú; Mico; Quati; Papa-moscas; Suiriri; Tucano; Codorna; Quero-quero; Garça; Ornitorrinco; Lóris; Hamster
++e Rato; Gato; Cachorro; Porco; Texugo; Zorrilho; Axolote; Tilápia; Aruanã; Dragão-barbudo; Vaga-lume; Tarântula; Caranguejeira; Viúva-negra; Aranha-marrom; Curiango; Urutau; Corvo; Anu|Anu-preto; Papa-formigas; Papa-léguas; Mangusto; Numbat; Bandicoot; Mão-pelada; Jacaré; Crocodilo; Homem; Cobra; Jabuti; Peixe-betta|Betta; Caburé; Falcão; Gavião; Carcará; Pavão; Ganso
+mx_bicho_arvore
++r Lagarto; Falcão; Pombo; Gato; Guaxinim; Porco-espinho
++e Gorila; Panda; Bonobo; Muriqui; Mandril; Babuíno; Lóris; Serelepe; Canguru-arborícola; Petauro; Esperança; Urutau; Cardeal; Andorinha; Calopsita; Cacatua; Urubu; Bicho-da-seda; Besouro-rinoceronte; Percevejo; Vaga-lume; Garça; Mutum; Jacu; Aracuã; Leopardo-nebuloso; Cobra-verde; Cobra-papagaio|Periquitamboia; Saguim
+mx_bicho_pequeno
++r Tatu-bolinha; Louva-a-deus; Tartaruguinha|Tartaruga; Passarinho|Pássaro; Caramujo; Percevejo; Vespa; Marimbondo
++e Borrachudo; Muriçoca; Mosca-varejeira; Bicho-de-pé; Larva; Bicho-pau; Lambari; Guppy|Lebiste; Peixe-palhaço; Codorna; Morcego; Lagarto; Tanajura; Saúva; Barbeiro; Bicho-da-seda; Esperança; Paquinha; Sanguessuga; Krill; Plâncton; Mandarim; Pintassilgo; Filhote de gato|Gatinho; Sagui-pigmeu; Hamster-anão; Barata-d'água; Tatuí; Ostra; Mexilhão; Marisco
+mx_bicho_enorme
++r Águia; Arraia; Polvo; Tartaruga; Zebra; Panda; Lhama; Emu; Harpia
++e Marlim; Atum; Beluga; Narval; Baleia-franca; Baleia-fin; Javali; Gnu; Wapiti; Leopardo; Jaguar; Tigre-siberiano; Kodiak; Mula; Golfinho; Caranguejo-gigante; Casuar; Garanhão; Orangotango; Dugongo; Boto; Capivara; Titanoboa; Pterossauro; Estegossauro; Tubarão-martelo; Lobo; Pelicano; Manta|Raia-manta; Percheron
+mx_carnivoro
++r Texugo; Suricato; Lobo-guará; Baleia; Lagartixa; Camaleão; Dingo; Jaguar
++e Caracal; Serval; Leopardo-das-neves; Corvo; Dourado; Traíra; Tucunaré; Cachorro-do-mato; Tartaruga; Vaga-lume; Lacraia; Tuiuiú; Coruja-buraqueira; Homem|Ser humano; Morcego; Peixe; Ornitorrinco; Atum; Marlim; Dentes-de-sabre|Tigre-dentes-de-sabre; Glutão; Gambá; Guaxinim; Quati; Víbora
+mx_herbivoro
++r Hamster; Esquilo; Borboleta; Abelha; Beija-flor; Touro; Pônei; Marmota
++e Grilo; Cigarra; Bicho-pau; Saúva; Gibão; Pacu; Tambaqui; Ouriço-do-mar; Vombate; Wallaby; Quokka; Orangotango; Bugio; Ema; Porco-espinho; Íbex; Camurça; Cudu; Okapi; Esperança; Besouro; Cágado; Iguana-marinha; Degu; Gerbil; Mocó; Tuco-tuco
+mx_bicho_rio
++r Peixe; Camarão; Caranguejo; Cobra; Arraia; Aruanã; Curimba|Curimbatá; Jaú; Filhote; Oscar|Apaiari; Betta
++e Neon; Kinguio|Peixe-dourado; Tuvira; Cachara; Jaraqui; Pirarara; Piramutaba; Matamatá; Barata-d'água; Anta; Búfalo; Ratão-do-banhado; Tamboatá; Jundiá; Lúcio; Perca; Esturjão; Black bass|Robalo; Marisco; Gavial; Jiboia; Piranha-vermelha; Piranha-preta; Camarão-pitu; Tubarão-touro|Tubarão-cabeça-chata; Lampreia
+mx_animal_famoso
++r Bruce; Galinha Pintadinha; Cão Coragem|Coragem; Rabugento; Droopy
++e Rudolph|Rodolfo; Cavalo de Troia; Caramelo|Cavalo Caramelo; Vira-lata Caramelo; Artax; Perebas; Fera; Flecha; Benji; Air Bud; Banzé; Dama; Marie; Duquesa; Toulouse; Berlioz; Oliver; Bernardo e Bianca|Bernardo; Bianca; Grilo Falante; Fígaro
++m Doraemon; Kowalski; Judy Hopps; Nick Wilde; Jorge o Curioso; Cocoricó|Alípio; Barney; Kevin; Meeko; Flit; Quebra-Ossos; Abelha Maya|Maya; Woodstock; Vaca Mimosa; Cuca; Rabicó|Marquês de Rabicó; Baleia|Cachorra Baleia; Panchito; Tico e Teco|Tico; Teco
+profissoes
++r Comissário de bordo|Aeromoça; Influenciador|Blogueira; Cinegrafista; Editor de vídeo; Poeta; Borracheiro; Lavador de carro; Flanelinha; Chefe; Coordenador; Pedagogo; Antropólogo; Meteorologista; Astrônomo; Zootecnista; Agrônomo; Florista; Paisagista; Decorador; Torneiro mecânico|Torneiro; Gesseiro; Azulejista; Mestre de obras; Servente; Operário; Metalúrgico; Mineiro; Petroleiro; Estivador; Esteticista; Depiladora; Massagista; Educador físico; Técnico de futebol|Treinador; Árbitro|Juiz de futebol; Goleiro; Lutador; Surfista; Skatista; Cuidador de idosos|Cuidador; Parteira; Radiologista; Biomédico
++e Assistente social; Analista de sistemas; Técnico de informática|TI; Espião; Agente penitenciário|Carcereiro; Agente de trânsito|Marronzinho; Aviador; Controlador de voo; Guia turístico; Hoteleiro; Camareira; Governanta; Mordomo; Lavadeira; Passadeira; Pipoqueiro; Sorveteiro; Sushiman; Churrasqueiro; Copeira; Merendeira; Ajudante de cozinha; Catador; Artesão; Artista; Escultor; Ceramista; Acrobata; Malabarista; Humorista; Dublador; Cineasta; Radialista|Locutor; Empacotador; Operador de telemarketing|Telemarketing|Atendente de telemarketing; Atendente; Balconista; Representante comercial; Promotor de vendas; Office boy; Estagiário; Auxiliar administrativo; RH|Recursos humanos; Escrivão; Oficial de justiça; Desembargador; Ministro; Embaixador; Cartunista; Animador; Desenvolvedor de jogos; Gamer; Tarólogo; Astrólogo; Cartomante; Trader; Investidor; Banqueiro; Adestrador; Passeador de cachorro; Tosador|Tosadora; Tratador; Boia-fria; Tratorista; Piloto de Fórmula 1; Mergulhador; Alpinista; Dublê; Cerimonialista; Coach; Protético; Instrumentador; Manobrista; Instrutor de autoescola; Vidente; Exterminador|Dedetizador; Limpador de piscina|Piscineiro; Montador de móveis; Tapeceiro; Estofador; Artista plástico; Museólogo; Linguista; Intérprete de Libras; Monitor; Inspetor; Bedel; Freira; Papa; Bispo; Coroinha; Rabino; Pai de santo; Benzedeira; Curandeiro; Vendedor de carros; Diretor de cinema; Estilista; Webdesigner; Social media; Cientista de dados; Engenheiro de software; Engenheiro civil; Desenhista; Projetista
+mx_prof_noite
++r Coveiro; Pizzaiolo; Chef; Faxineiro; Farmacêutico; Motorista de ambulância; Operador de telemarketing; Metalúrgico; Animador; Humorista; Dançarino; Professor; Caixa; Atendente; Hostess
++e Parteira; Detetive; Guarda; Bilheteiro; Faroleiro; Vendedor de cachorro-quente; Churrasqueiro; Sushiman; Zelador; Agente funerário; Mecânico; Técnico de som; Iluminador; Fotógrafo; Apresentador; Âncora de jornal; Estivador; Mineiro; Petroleiro; Delegado; Perito; Legista; Veterinário; Biomédico; Técnico de enfermagem
+mx_prof_uniforme
++r Babá; Empregada doméstica; Guarda; Vigilante; Atendente; Metalúrgico; Motorista; Zelador; Mordomo; Piloto de Fórmula 1; Copeira; Merendeira; Técnico em enfermagem; Vendedor
++e Goleiro; Jogador de basquete; Jogador de vôlei; Judoca; Balconista; Repositor; Engenheiro; Engenheiro civil; Biomédico; Laboratorista; Químico; Personal trainer; Professor de educação física; Barista; Sushiman; Confeiteiro; Pizzaiolo; Ascensorista; Lixeiro; Coveiro; Jardineiro; Piscineiro; Dedetizador; Carcereiro; Militar da Marinha; Almirante; Sargento; Bailarina; Toureiro; Mergulhador
+mx_prof_criancas
++r Educador; Motorista de van escolar|Motorista de van|Tio da van|Perueiro; Berçarista; Enfermeiro; Médico; Inspetor|Bedel; Coordenador; Parteira; Obstetra; Treinador; Youtuber; Cantora infantil; Xuxa; Escritor infantil|Escritor; Nutricionista; Porteiro de escola
++e Auxiliar de classe|Auxiliar; Neuropediatra; Educador físico; Fotógrafo; Barbeiro; Cabeleireiro; Apresentador; Dentista infantil; Governanta; Chefe escoteiro|Escoteiro; Zelador; Faxineira; Cozinheira; Guarda; Salva-vidas; Pintor de rosto; Alfabetizador; Neurologista; Ludoterapeuta; Cirurgião pediátrico; Freira; Padre; Doula
+mx_prof_animais
++r Passeador de cachorro|Passeador|Dog walker; Cuidador; Banhista de pet shop|Banhista; Dono de pet shop|Pet shop; Pet sitter|Babá de cachorro|Babá de pet; Entomologista; Ordenhador|Retireiro; Granjeiro; Ovelheiro; Tosquiador; Ferrador|Ferreiro; Cavaleiro; Treinador; Fotógrafo de natureza|Fotógrafo; Policial da K9|Policial com cão
++e Ambientalista; Ecologista; Etólogo; Toureiro; Carroceiro; Agricultor; Sitiante; Caseiro; Resgatador|Protetor de animais|Protetora; Agente do Ibama|Ibama; Encantador de cavalos; Encantador de cães; Cesar Millan; Richard Rasmussen; Aquarista; Dedetizador; Ranicultor; Cientista; Enfermeiro veterinário|Auxiliar de veterinário|Auxiliar veterinário; Zelador de zoológico; Cirurgião veterinário; Acupunturista de animais
+mx_prof_comida
++r Crítico gastronômico|Crítico de comida; Motoboy do iFood|iFood; Atendente de lanchonete|Atendente; Vendedor de coxinha; Vendedor ambulante|Ambulante; Dono de padaria; Lancheiro; Hamburgueiro; Cumim; Quituteira; Cake designer; Youtuber de culinária
++e Apresentador de culinária; Técnico em alimentos|Tecnólogo de alimentos; Vinicultor; Produtor rural; Horticultor; Vendedor de pastel; Vendedor de sorvete; Vendedor de churros|Churreiro; Vendedor de milho; Hot-dogueiro|Dogueiro; Caixa de supermercado; Repositor; Empregada doméstica; Dona de casa; Ana Maria Braga; Palmirinha; Erick Jacquin; Sous chef; Saucier; Fiambreiro; Magarefe; Mestre-cuca; Personal chef; Banqueteiro|Buffet; Garapeiro
+mx_prof_arlivre
++r Surfista; Agente de trânsito; Boia-fria; Mergulhador; Pintor; Lixeiro; Coveiro; Petroleiro; Escalador; Ambientalista; Montador de andaime
++e Asfaltador; Operário; Oceanógrafo; Catador de latinha|Catador; Vendedor de coco; Vendedor de picolé; Passeador de cachorro; Extrativista; Florestal; Tenista; Golfista; Ciclista; Caddie; Astrônomo; Meteorologista; Músico de rua; Artista de rua; Estátua viva; Malabarista; Segurança; Guarda; Vigia; Instrutor de asa-delta; Balonista; Recenseador; Lavador de carros; Colhedor; Cortador de cana; Barqueiro; Gondoleiro; Veterinário; Engraxate; Panfleteiro; Homem-placa; Escoteiro; Boiadeiro; Zelador; Estivador
+mx_prof_hospital
++r Neurocirurgião; Auxiliar de enfermagem; Administrador; Diretor; Palhaço
++e Laboratorista|Técnico de laboratório; Emergencista; Manutenção; Vigia; Zelador; Lavadeira; Biólogo; Químico; Estagiário; Cirurgião plástico; Advogado; TI; Contador; Almoxarife; Ascensorista; Necropsista; Coletor de sangue|Flebotomista; Camareira; Costureira; Vigilante; Manobrista; Mastologista; Proctologista
+mx_prof_computador
++r Gamer; Administrador; Publicitário; Desenvolvedor de jogos; Desenvolvedor web|Desenvolvedor; Ilustrador; TI; Atendente; Marketing|Analista de marketing; Médico; Policial; Caixa; Astrônomo; Cientista; Desenhista
++e Roteirista; Editor; Testador de software|QA|Tester; Estatístico; Atuário; Meteorologista; Call center; Vendedor online; Estagiário; Investidor; Juiz; Bibliotecário; Diretor de arte; Podcaster; Operador de telemarketing; Assistente virtual; Pro player|Jogador profissional; Afiliado; Bill Gates; Mark Zuckerberg; Engenheiro de computação; Cartógrafo; Agente de viagens; Radiologista; Consultor; Chefe; Técnico em edificações; Operador de máquina
+mx_prof_maos
++r Agricultor; Músico; Pianista; Desenhista; Ilustrador; Artista plástico|Artista; Lavadeira; Faxineira; Diarista; Churrasqueiro
++e Pizzaiolo; Boleira; Pescador; Lenhador; Entalhador; Quiropraxista; Acupunturista; Depiladora; Esteticista; Designer de sobrancelha; Podólogo; Borracheiro; Torneiro; Lanterneiro; Saboeiro; Intérprete de Libras; Sushiman; Marmorista; Engraxate; Estilista; Pipoqueiro; Digitador; Baterista; Violonista; Fotógrafo; Fantocheiro|Titereiro; Goleiro; Operário; Colhedor
+mx_prof_faculdade
++r Educador físico|Professor de educação física; Desembargador
++e Linguista; Teólogo; Cineasta; Músico; Ator; Artista plástico; Ecologista; Engenheiro florestal; Engenheiro de alimentos; Engenheiro de produção; Optometrista; Neurologista; Ginecologista; Ortopedista; Oncologista; Psicopedagogo; Paleontólogo; Piloto; Moda|Estilista; Designer de interiores; Perito criminal; Criminologista; Sanitarista; Quiropraxista; Arquivista; Cientista de dados; Programador; Esteticista; Secretário executivo; Paisagista; Diretor de escola
+mx_parente
++r Tataravó|Trisavó; Bisneta; Tataraneto|Trineto; Primo de terceiro grau
++e Irmão adotivo; Cônjuge; Ex-mulher; Titio; Primo de primeiro grau; Bastardo; Netinho; Primo distante; Tetravô; Tetraneto; Primo-irmão; Sobrinho-bisneto; Trineta; Irmão de leite; Pai de criação
+co_moradias
++r Pensionato; Casa de barro; Orfanato; Edifício; Palacete; Palhoça; Cafofo; Barracão
++e Haras; Alojamento; Prisão; Abrigo; Resort; Moinho; Celeiro; Casa de cachorro; Casa pré-fabricada; Casa de vó; Rua; Ponte; Ocupação; Casa popular; Minha Casa Minha Vida; Garagem; Casa de vila; Colmeia; Ninho; Formigueiro; Quarto alugado; Coliving; Laje
+co_comodos
++r Área gourmet|Espaço gourmet; Dispensa
++e Hobby box; Galeria; Bar; Quarto dos fundos; Sala de visita; Dormitório; Toalete; Quarto de brinquedos; Quarto dos pais; Banheiro de hóspedes; Quadra; Elevador; Átrio; Puxadinho; Berçário; Camarim; Subsolo
+co_calcados
++r Botinha; Pé de pato|Nadadeira; Melissa; Rider; Conga; Kichute; Bota de esqui; Sapato de palhaço; Birken|Birkenstock; Sandália de couro; Sandália de salto
++e Sandália de dedo; Coturno militar; Bota de segurança; Bota ortopédica; Tênis de rodinha; Tênis de mola; Sapato de festa; Ugg; Sapato de golfe; Pantufa de bicho; Sandália franciscana; Percata; Vans; Dr. Martens|Doc Martens; Timberland; Jordan|Air Jordan; Raquete de neve; Bota de pescador; Coturno de cano alto; Sapato de noiva; Patins de gelo; Chinelo slide; Aquashoes
+co_brinquedos
++r Helicóptero; Avião; Casinha; Fogãozinho; Espada; Arminha|Arma de brinquedo; Fidget spinner|Spinner|Hand spinner; Polly|Polly Pocket; Falcon; LOL|Boneca LOL; Labubu; Elástico; Balão; Bate-bate|Bate-bola; Jogo de botão|Futebol de botão; Resta um; Pula Pirata; Pega Varetas; Imagem e Ação; Tapa Certo; Combate; Mega Drive; Playstation; Nintendo
++e Pinball; Aeromodelo; Pinos mágicos; Caminhão; Trator; Bonequinho; Emília; Boneca de papel; Casa de boneca|Casa da Barbie; Kit de maquiagem; Máquina de costura; Bateria; Violãozinho; Xilofone; Telefone; Telefone de brinquedo; Carimbo; Giz de cera; Pogo stick|Pula-pula de mola; Hoverboard; Buggy; Motinha elétrica; Boia; Pá e balde|Baldinho; Pazinha; Dardo; Boliche; Fliperama; Bonecão do posto; Boneca Emília; Bonequinha; Pônei|Meu Pequeno Pônei; Ursinhos Carinhosos; Tartarugas Ninja; Batman; Homem-Aranha; Bakugan; Smurf; Geloucos; Ben 10; Cofrinho; Binóculo; Microscópio; Lanterna; Walkie-talkie; Sabre de luz; Escudo; Fantasia; Máscara; Tenda; Cabana; Carrinho de bebê; Caixa registradora; Dinheirinho; Pelúcia do Stitch; Squishmallow
+co_parque
++r Barco viking|Barco; Escorregador; Balanço; Gangorra; La Tour Eiffel; Kaboom; Evolution; Crazy Dance; Ranger; Tapete mágico; Gira-gira; Casa de espelhos|Espelhos; Bumper boat|Barquinho; Fire Whip; Autopista; Aranha; Surf; Star Mountain; Dragão
++e Rapel; Tobogã aquático; Ciclone; Carrinho; Avião; Navio pirata; Bicho-da-seda; Lagarta; Touro mecânico; Aviãozinho; Looper; Cinema 4D|Cinema 3D; Foguete; Roda; Martelo|Martelo de força; Rio bravo|Rio selvagem; Trem; Helicóptero; Swing; Hang-glider|Asa-delta; Monga; Trampolim; Turbo Drop; Insano; Batedeira; Disco voador; Zipper; Gira-mundo
+ferramentas
++r Prego; Parafuso; Serra elétrica; Solda; Maçarico; Lanterna; Britadeira; Faca; Betoneira; Balde; Corda; Podão; Regador; Mangueira; Pistola de cola quente|Cola quente
++e Fita isolante; Gerador; Bomba; Extensão; Cortador de azulejo; Micro-retífica; Marreta de borracha; Martelo de borracha; Paleta; Arado; Cunha; Metro; Graxa; Óleo; WD-40; Rebolo; Agulha; Pinça; Lupa; Chave canhão; Chave de cano; Jacaré; Guincho; Talha; Politriz; Vassoura; Luva; Óculos de proteção; Parafusadeira elétrica; Ponteira; Rosqueadeira; Aspirador
+moveis
++r Colchão; Mesinha; Fruteira; Mesa de bar; Mesa de sinuca; Chaise longue|Chaise; Escada; Espelho; Gaveta
++e Mesa de estudo; Cadeira de praia; Cadeira de plástico; Mesa de plástico; Canto alemão; Cama king; Roupeiro; Cesto; Abajur; Maca; Cavalete; Sofá de canto; Cantoneira
+transportes
++r Jipe; Limusine; Buggy; Perua; Carruagem; Dirigível|Zepelim; Drone; Disco voador; Cruzeiro
++e Esteira; Lambreta|Vespa; Mobilete; Ciclomotor; Motorhome; Trailer; Carreta; Bitrem; Viatura; Caminhão de bombeiro; Carro elétrico; Ferry boat|Ferry; Jatinho|Jato; Teco-teco; Tanque; Empilhadeira; Aerotrem; Tapete voador; Vassoura; Bicicleta cargueira; Rebocador; Petroleiro; Porta-aviões; A pé|Pé; Carona; Vagão; Locomotiva; Maria-fumaça; Ônibus escolar; Carro alugado; Palanquim; Biga; Avioneta
+roupas
++r Gorro; Chapéu; Paletó; Cinta; Cinto; Echarpe; Lenço; Cueca boxer|Boxer; Fio dental; Tubinho; Batina
++e Uniforme; Calça moletom; Calça social; Calça cargo; Calça legging; Minissaia; Saia longa; Saia midi; Vestido de noiva; Vestido longo; Camiseta regata; Suspensório; Agasalho; Abrigo; Tailleur; Gola alta|Cacharrel; Gola rolê; Jaqueta de couro; Jaqueta jeans; Turbante; Short jeans; Short saia; Salopete; Fralda; Babador; Roupa de banho; Neoprene; Calça pantalona; Farda; Beca; Fantasia; Meião; Manto; Corsário; Culote; Quepe; Anoraque; Bomber
+mx_caixa_ferramenta
++e Pinça; Lupa; Serra; Arco de serra; Lâmina; Caneta; Chave torx; Tachinha; Percevejo; Puxador; Adaptador; Benjamim|T; Interruptor; Pregador; Fita dupla face; Fita adesiva; Punção; Desentupidor; Paquímetro; Estopa; Pano; Cola quente; Serrinha; Torneira; Borracha; Anel de vedação; Mola
+co_documentos
++r Extrato; Declaração; Requerimento; Certificado; Contrato de aluguel; Certidão de divórcio; INSS; Carteirinha do plano de saúde; Orçamento; Licença; Constituição; Lei; Decreto; Ofício
++e Memorando; Exame; CNIS; Declaração de matrícula; Monografia; Carta de alforria; Registro de nascimento; Certidão; Intimação; Mandado; Multa; Apólice; Relatório; Carta de recomendação; Termo de responsabilidade; Autorização; Batistério; Pedigree; Convite; Conta de água; Identidade militar; Prontuário; Passe livre; Magna Carta; Tratado; CREA; Permissão para dirigir|PPD; Protocolo; DARF; MEI; Contrato social; Inscrição estadual
+mx_barco
++r Cruzeiro|Transatlântico; Barco a vela; Barco a motor; Cargueiro; Galé
++e Ferry boat|Ferry; Baleeiro; Chalupa; Stand up|Stand up paddle; Barco inflável; Banana boat; Dragão|Barco dragão; Laser; Optimist; Windsurf; Bateira; Ubá
++m Navio negreiro; Navio-plataforma; Lancha rápida; Moliceiro; Rabelo; Arca|Arca de Noé; Titanic; Barca; Flutuante; Casa flutuante; Wakeboat; Airboat; Zodiac; Patacho; Lugre; Yole|Iole; Skiff; Draga-minas; Patrulha; Barco casa
+mx_chapeu
++r Chapéu de mago; Boné aba reta; Gorro de Papai Noel; Touca de banho; Chapéu de chef|Touca de chef; Capuz; Bibico; Barrete; Chapéu de caipira; Boina francesa; Boné de caminhoneiro; Chapéu de jornal; Chapéu chinês; Touca de lã; Gorro de lã; Chapéu de marinheiro; Boné de beisebol
++e Strapback; Five panel; Dad hat; Boné infantil; Chapéu feminino; Véu; Chapéu de aniversário; Chapéu de bobo|Bobo da corte; Chapéu do Mario|Chapéu do Indiana Jones; Chapéu seletor; Chapéu de guarda; Chapéu de gaúcho; Chapéu de boiadeiro; Floppy; Chapéu de lona; Chapéu de escoteiro; Chapéu de papel; Boné do MST; Boné da CBF; Cata-ovo; Boné com hélice; Touca térmica
+mx_deserto
++r Namibe|Namíbia; Líbia; Judeia; Victoria|Grande Deserto de Vitória
++e Núbia; Salar de Uyuni; Australiano|Deserto australiano; Monte; Cholistão
++m Deserto Branco; Egito; Gilbués; Karoo; Ica; Pinnacles; Tatooine; Arrakis; Nevada; Arizona; Deserto do Leão; White Sands
+mx_lago
++r Lagoa da Pampulha|Pampulha; Maracaibo; Lago Negro; Ibirapuera; Lagoa Azul; Furnas; Sobradinho; Mar da Galileia|Galileia|Tiberíades; Moraine; Lucerna; Zurique
++e Llanquihue; Todos os Santos|Lago de Todos os Santos; Nakuru; Volta; Kariba; Urmia; Balkhash; Biwa; Kawaguchi; Wanaka; Tekapo; Wakatipu; Pukaki; Grande Lago do Urso; Grande Lago do Escravo; Athabasca; Placid|Lake Placid; Mead; Powell; Crater Lake; Okeechobee
++m Lagoa do Peri; Lagoa de Araruama|Araruama; Lagoa do Abaeté|Abaeté; Lagoa Mundaú; Tucuruí; Balbina; Três Marias; Serra da Mesa; Lago São Bernardo|São Bernardo; Igapó; Barigui; Dique do Tororó; Lago dos Cisnes; Lago Azul; Edward; Trasimeno; Lugano; Neuchâtel; Bolsena; Windermere; Loch Lomond; Hallstatt; Königssee; Plitvice; Mývatn; Vänern; Ypacaraí; Viedma; San Martín; Puyehue; Chungará; Junín; Laguna Colorada; Laguna Verde; Texcoco; Chapala
+mx_vulcao
++r Santa Helena|Monte Santa Helena|St. Helens; Osorno; Arenal; Fogo|Pico do Fogo; Bromo; Santorini; Lascar; Puyehue; Galeras; Tungurahua; Misti|El Misti; Aso
++e Katla; Fagradalsfjall; Soufrière; Vulcano; Kazbek; Batur; Rinjani; Semeru; Anak Krakatau; Kelud; Ijen; Toba; Colima; Pico de Orizaba; Fuego|Volcán de Fuego; Pacaya; Santa Maria; Acatenango; Agua; Izalco; Masaya; Momotombo; San Cristóbal; Poás; Irazú; Turrialba; Barú; Lanín; Copahue; Tupungato; Llaima
++m Hudson; Sabancaya; Ubinas; Coropuna; Cayambe; Reventador; Sangay; Pichincha; Lassen; Mount Baker; Novarupta; Katmai; Redoubt; Pavlof; Haleakala; Hualalai; Tongariro; Ngauruhoe; White Island|Whakaari; Taranaki; Yasur; Rabaul; Ulawun; Shiveluch; Tolbachik; Asama; Kirishima; Paektu; Piton de la Fournaise|Fournaise; Karthala; Camarões|Monte Camarões; Nyamuragira; Poços de Caldas; Cabugi|Pico do Cabugi; Mordor|Montanha da Perdição; Nova Iguaçu
+mx_cachoeira
++r Cachoeira Grande; Garganta do Diabo; Santuário|Pedra Caída; Velha|Cachoeira da Velha; Paulo Afonso; Itaimbezinho; Escorrega; Tobogã; Usina Velha; Saltão; Abade; Segredo; Loquinhas; Almécegas; Salto Corumbá; Mosquito; Riachinho
++e Mixila; Ribeirão do Meio; Sossego; Donana; Tijuca|Cascatinha Taunay; Horto; Primatas; Prumirim; Pedra Furada; Serra Azul; Salto Morato; Salto São Francisco; Avencal; Parque das Oito Quedas; Cascata Santa Bárbara; Murchison; Blue Nile|Nilo Azul; Ruacaná; Bridalveil; Horseshoe; Jog; Sutherland; Huka; Bowen; Wallaman
++m Nachi; Shiraito; Erawan; Kuang Si; Dudhsagar; Nohkalikai; Kravice; Krimml; Trummelbach; Staubbach; Montmorency; Agua Azul; Misol-Ha; Dunn's River; Tequendama; Boyoma|Stanley; Cachoeira do Roncador|Roncador; Cachoeira da Saudade; Santo Izidro; Aracá|El Dorado; Farofa
+mx_ponte
++r Ponte Dom Luís|Dom Luís I; Pont Neuf|Ponte Nova; Pont des Arts|Ponte dos Cadeados|Ponte das Artes; Sydney|Harbour Bridge|Ponte da Baía de Sydney; Juscelino Kubitschek|JK|Ponte JK; Ponte do Bósforo|Bósforo; Manhattan|Ponte de Manhattan; Queensboro; Williamsburg; George Washington; Verrazano; Ponte da Baía|Bay Bridge; Baía de Hangzhou
++e Anita Garibaldi; Ayrton Senna; Santo Amaro; Guaíba; Ponte dos Ingleses; Ponte Metálica; Ponte do Saber; Ponte Pênsil|São Vicente; Ponte Pênsil de São Vicente; Ponte do Imperador; Gálata; Margarida; Westminster; Millennium; Forth|Firth of Forth; Clifton; Humber; Confederação; Lions Gate; Puente de la Mujer|Ponte da Mulher; Puente Nuevo|Ronda; Ponte Romana; Alcântara; Pont du Gard
++m Ponte de Avignon|Avignon; Constituição|Calatrava; Milvio; Sant'Angelo; Rio Kwai; Mãos Douradas|Ponte Dourada|Golden Bridge; Ponte de vidro|Zhangjiajie; Ponte Vermelha; Howrah; Langkawi|Sky Bridge; Erasmus|Erasmo; Magere Brug; Si-o-se-pol; Ponte de Capela|Ponte da Capela|Kapellbrücke; Tacoma|Tacoma Narrows; Chesapeake; Sunshine Skyway; Rainbow; Great Belt; Rio-Antirio; Arrábida; Ponte da Integração; Ponte da Fraternidade; Terabítia|Ponte para Terabítia
+mx_estadio
++r Monumental|Monumental de Núñez; Parc des Princes|Parque dos Príncipes; Aflitos; Arena das Dunas; Parque Antarctica|Palestra Itália; Ressacada; Orlando Scarpelli; Nabi Abi Chedid; Curuzu; Batistão; Amigão
++e Presidente Vargas; Raulino de Oliveira; Kleber Andrade; Heriberto Hülse; Alfredo Jaconi; Arena Condá; Arena Joinville; Gávea; Laranjeiras; Rua Javari; Ulrico Mursa; Tottenham; White Hart Lane; Goodison Park; St. James' Park; Villa Park; Olympiastadion; Veltins Arena; Diego Armando Maradona|San Paolo; Vicente Calderón; Sánchez Pizjuán; Benito Villamarín; San Mamés; Montjuïc; Braga; Stade de France; Hampden Park
++m Libertadores de América; El Cilindro|Cilindro; Nuevo Gasómetro; Campeón del Siglo; Parque Central|Gran Parque Central; Casa Blanca; Atahualpa; MetLife|MetLife Stadium; SoFi|SoFi Stadium; Rose Bowl; Mercedes-Benz Stadium; Hard Rock Stadium; AT&T Stadium; Khalifa; Al Bayt; Luzhniki; Maksimir; Puskás Arena; Ernst Happel; Atatürk; Ali Sami Yen|Türk Telekom; Yokohama; Saitama; Ninho do Pássaro; Azadi; Craven Cottage; Selhurst Park; Elland Road; King Power; St. Mary's; Santa Laura; Moça Bonita; Ítalo del Cima; Luso-Brasileiro; Caio Martins; Teixeirão; Prudentão; Fazendinha; Parque São Jorge; Barão de Serra Negra; Bruno José Daniel; Anacleto Campanella; Castelão de São Luís; Antônio Accioly; Serrinha|Hailé Pinheiro
+mx_praia_br
++r Jurerê; Arpoador; Enseada; Morro Branco; Itapuã; Canasvieiras; Ingleses; Recreio; Botafogo; Flamengo; Leme; Itacoatiara; Icaraí; Geribá; João Fernandes; Ferradura; Azeda|Azedinha; Pontal do Atalaia; Praia do Farol; Forno|Praia do Forno; Aventureiro; Dois Rios; Toque-Toque; Camburi; Baleia; Barra do Sahy; Boiçucanga; Gonzaga
++e Pernambuco; Tombo; Riviera de São Lourenço|Riviera; Praia Grande; Itanhaém; Peruíbe; Itamambuca; Lázaro; Félix; Tenório; Caraguatatuba; Arraial d'Ajuda; Taperapuã; Mucugê; Pitinga; Coroa Vermelha; Itacarezinho; Boipeba; Guarajuba; Porto da Barra|Praia do Porto da Barra; Farol da Barra; Ondina; Rio Vermelho; Tamandaré; Calhetas; Muro Alto; Itamaracá; Coroa do Avião; Japaratinga; Barra de São Miguel; Carro Quebrado; Genipabu; Pirangi; Baía Formosa; Praia do Amor; São Miguel do Gostoso
++m Baía da Traição; Meireles; Beach Park|Porto das Dunas; Flecheiras; Icaraizinho; Preá; Barra Grande do Piauí; Calhau; São Marcos; Salinas|Salinópolis; Mosqueiro; Itaparica; Vila Velha|Praia da Costa; Praia do Morro; Barra do Sul; Bombinhas; Quatro Ilhas; Mariscal; Itapema; Porto Belo; Ferrugem; Guarda do Embaú; Imbituba; Laguna; Armação; Matadeiro; Brava|Praia Brava; Daniela; Torres; Capão da Canoa; Tramandaí; Atlântida; Matinhos; Guaratuba; Caiobá; Paraty; Abricó; Joatinga; Rio das Ostras; Saquarema|Itaúna; Boracéia; Cacimba do Padre; Conceição; Praia do Cachorro; Pântano do Sul; Moçambique
+mx_predio
++r Chrysler|Chrysler Building; Altino Arantes|Banespão|Farol Santander; Itália|Edifício Itália|Terraço Itália; MASP; Big Ben; Joelma; Andraus; Trump Tower; Costanera|Gran Torre Santiago; Kavanagh; Barolo|Palácio Barolo; Central do Brasil; One Tower; Senna Tower; Infinity Coast; Platina 220
++e Torre do Lago; Abraj Al Bait|Makkah Royal Clock Tower; CITIC Tower; Shanghai World Financial Center|Abridor de garrafas; Jin Mao; ICC|International Commerce Centre; Bank of China; HSBC; Landmark 81; 432 Park Avenue; 30 Hudson Yards|The Edge; Bank of America Tower; John Hancock|John Hancock Center; Aon Center; Seagram; Lever House; Woolworth; Plaza Hotel; Dakota; MetLife; ONU; Hearst; Vessel; Transamerica|Transamerica Pyramid; Salesforce Tower; US Bank Tower; Nakatomi Plaza; Torre Reforma; Torre Mayor; Messeturm
++m Commerzbank; Montparnasse|Torre Montparnasse; La Défense|Grande Arche; Lakhta Center; Sete Irmãs; Palácio da Cultura e Ciência; Torre Agbar|Agbar; Cayan; Princess Tower; Emirates Towers; Al Faisaliah; Bahrain World Trade Center; Ryugyong; 63 Building; Sunshine 60; Cocoon Tower; Eureka; Unité d'Habitation; Pruitt-Igoe; Bauhaus; Sagrada Família; Ópera de Sydney; Museu do Amanhã; Acaiaca; JK|Conjunto JK; Niemeyer|Edifício Niemeyer; Gustavo Capanema|Capanema; Petrobras; Wilton Paes de Almeida; Sampaio Moreira; Conjunto Nacional; Elevador Lacerda; Holiday; JCPM
+mx_museu
++r Oscar Niemeyer|Museu do Olho|MON; MAC|MAC Niterói; MAR|Museu de Arte do Rio; CCBB; Museu Egípcio; Auschwitz; Dalí|Museu Dalí; Rodin|Museu Rodin; Itaú Cultural; Oficina Brennand|Francisco Brennand; Museu do Homem Americano
++e Museu Nacional de Belas Artes|Belas Artes; Museu Casa de Portinari|Portinari; Casa de Santos Dumont; Museu do Oratório; Museu Aleijadinho; Memorial da América Latina; Museu da TAM; Museu do Automóvel; Museu do Trem; Museu do Café; Museu Pelé; Museu da Casa Brasileira; Museu Iberê Camargo|Iberê Camargo; PUCRS|Museu da PUC; Museu do Perfume; Mini Mundo; Museu da Moda; Museu de Arte Sacra|Arte Sacra; Museu do Doce; Museu do Carnaval; Museu da Gente Sergipana; Rodin Bahia; MAM Bahia; Victoria and Albert; Science Museum; LACMA; The Broad; Whitney; Frick; Art Institute|Instituto de Arte de Chicago; Field Museum; Museu do Ar e do Espaço; 11 de Setembro|Memorial do 11 de Setembro
++m Intrepid; Museu de Antropologia|Antropologia; Botero; Larco; Neues Museum; Museu Judaico; Mercedes-Benz; BMW|Museu BMW; Porsche; Ferrari; Orangerie|L'Orangerie; Quai Branly; Carnavalet; Vasa; ABBA; Tretyakov; Pushkin; Hagia Sophia; Topkapi; Israel|Museu de Israel; Galleria dell'Accademia|Academia|Accademia; Borghese|Galeria Borghese; Capitolinos; Azulejo|Museu do Azulejo; Gulbenkian|Calouste Gulbenkian; MAAT; Serralves; Berardo; Coches|Museu dos Coches; Ghibli; teamLab; Cup Noodles; Guerreiros de Terracota; Museu Olímpico; Museu da FIFA; Museu da Loucura; Museu da Vida; Casa França-Brasil
+mx_ilha_br
++r Ilha Porchat; Ilha do Fogo; Ilha do Massangano; Ilha do Farol
++e Ilha de Cabo Frio; Ilhas Tijucas|Tijucas; Ilha de Villegagnon|Villegagnon; Ilhas Botinas|Botinas; Ilha de Cataguases|Cataguases; Anhatomirim; Ilha do Papagaio; Ilha dos Marinheiros; Ilha dos Lobos; Montão de Trigo; Bom Abrigo; Ilha de Guaratiba; Ilha de Itaoca; Guarapari|Três Ilhas
++m Ilha das Caieiras; Ilha do Amor; Ilha de Deus; Santo Aleixo; Coroa do Avião; Ilha de Assunção; Ilha do Rodeadouro; Croa do Goré; Ilha dos Namorados; Bailique; Ilha de Tatuoca; Cidade Universitária; Ilha do Retiro; Ilha do Leite; Cajaíba; Ilha da Feiticeira
+mx_festa_br
++r Natal; Festa do Peão de Barretos|Barretos|Rodeio; Páscoa; Dia das Crianças; Santo Antônio; Dia de Iemanjá|Festa de Iemanjá|Iemanjá; Carnaval de Salvador; Semana Santa; Paixão de Cristo; Lollapalooza; Halloween|Dia das Bruxas; Nossa Senhora Aparecida; São João de Campina Grande|Campina Grande; São João de Caruaru|Caruaru; Farra do Boi; Expoflora; Festa das Flores; Festa Nacional do Milho|Festa do Milho; Fenaostra; Festa do Imigrante; Vaquejada; Festival de Cinema de Gramado|Festival de Gramado; Virada Cultural; Festa do Boi; Quermesse; Arraial|Arraiá; Quadrilha; Quinze de novembro|Proclamação da República; Sete de setembro|Independência; Dia do Trabalho; Tiradentes; Consciência Negra; Finados; Corpus Christi
++e Festa de Nossa Senhora dos Navegantes|Navegantes; Festa de Achiropita|Achiropita; San Gennaro; Festa do Figo; Festa da Maçã; Festa do Caqui; Festa do Chocolate; Festa da Cerveja; Festa do Pinhão|Pinhão; Festa do Abacaxi; Fortal; Pré-Caju; Festival de Verão; Planeta Atlântida; Bloco de rua|Bloco; Trio elétrico; Desfile das escolas de samba; Sábado de aleluia; Dia dos Pais; Dia das Mães; Ano Novo Chinês; Tanabata; Bon Odori; Festival do Japão; Bauernfest; Fenarreco; Schützenfest; Festa Pomerana; Festa do Marabaixo|Marabaixo; Fandango; Lavagem da Madeleine; Pau da Bandeira; Encontro de Folias; Festa do Tomate; Expozebu; Festa de Trindade|Divino Pai Eterno; Romaria; Juazeiro; Dia de Reis; Festa de debutante|Quinze anos
+frutas
++r Mexerica|Tangerina|Bergamota|Mimosa; Toranja|Grapefruit; Guaraná
++e Yuzu; Nozes; Castanha; Abóbora; Berinjela; Babaçu; Mama-cadela; Umbu-cajá; Dióspiro; Medronho; Granadilla; Lúcuma; Jujuba; Marula; Baobá; Amêndoa
+cores
++c Verde-claro; Rosa-claro; Vermelho-escuro; Vermelho-claro; Amarelo-claro; Arco-íris
++r Verde-esmeralda; Azul-turquesa; Azul-piscina; Goiaba; Uva; Palha; Abacate; Pele; Tijolo
++e Carvão; Azul-bic; Azul-cobalto|Cobalto; Azul-anil; Azul-jeans; Jeans; Amarelo-ouro; Amarelo-canário; Amarelo-escuro; Marsala; Burro quando foge|Cor de burro quando foge; Furta-cor; Transparente; Amarelo neon; Rosa neon; Baunilha; Damasco; Tabaco; Musgo; Carmesim; Rose gold; Titânio; Alaranjado; Cinza-claro; Cinza-escuro; Cor de vinho; Marrom-claro; Marrom-escuro; Roxo-claro; Mirtilo; Lima; Vermelho-cereja; Preto fosco; Açafrão
+docesbr
++c Bolinho de chuva; Leite condensado; Gelatina colorida|Gelatina mosaico; Algodão-doce; Pirulito
++r Casadinho; Doce de batata-doce; Teta de nega|Nhá Benta; Doce de mamão; Doce de figo; Doce de leite cortado|Doce de leite talhado; Marmelada; Pessegada; Figada; Geladinho; Moranguinho; Morango do amor; Maçã do amor; Bombom aberto; Mousse de limão; Ovo de Páscoa
++e Dadinho; Mandolate; Jujuba; Mãe-benta; Nego bom; Chico balanceado; Delícia de abacaxi; Pudim de pão; Pudim de leite condensado; Munguzá; Doce de caju; Doce de jaca; Doce de goiaba; Cocada branca; Bala baiana; Surpresa de uva; Torta de morango; Bolo formigueiro; Bolo de coco; Mousse de chocolate; Creme de papaia; Creme de cupuaçu; Bombom de cupuaçu; Doce de buriti; Bala Juquinha; Ouro Branco; Pipoca doce; Bolo de macaxeira; Chuvisco; Doce de ovos; Biscoito casadinho; Chimia|Schmier; Bala delícia; Melado
+pratosbr
++c Arroz e feijão|Feijão com arroz; Mandioca frita; Carne de panela; Macarronada; Costelinha
++r Caldo de mocotó; Bife a cavalo; Bife acebolado; Camarão na moranga; Galinha à cabidela|Galinha ao molho pardo; Angu; Leitão à pururuca; Torresmo; Peixada; Tambaqui assado; Pirarucu de casaca; Aipim frito; Salpicão; Sopa de feijão; Caldinho de feijão
++e Curau; Marmitex; Mexido; Chico Angu; Rubacão; Carne-seca com abóbora; Jabá com jerimum; Macaxeira com carne de sol; Queijo coalho; Tainha recheada|Tainha assada; Tainha; Arroz de forno; Arroz de coco; Ovo frito; Feijão de corda; Fava; Bode assado; Sururu; Caranguejada; Casquinha de siri; Costela de chão|Fogo de chão; Matambre; Linguiça; Entrevero; Ora-pro-nóbis; Farofa de banana; Caldo de piranha; Macarrão de comitiva; Chipa; Damorida; Pirarucu; Vinagrete
+salgados
++r Empadão; Pizza; Mini hot dog|Mini cachorro-quente; Tartelete; Casquinha de siri; Espetinho; Coxinha com Catupiry; Isca de frango; Provolone à milanesa; Dadinho de tapioca; Sanduíche de metro; Pão recheado; Torresmo
++e Pipoca; Batata chips; Queijo coalho; Coxinha de carne seca; Coxinha de jaca; Boliviano; Saltenha; Samosa; Wrap; Camarão empanado; Anéis de cebola; Folheado; Kibe recheado; Bolinho de peixe; Esfiha de carne; Esfiha de queijo; Pretzel; Coxa creme; Espetinho de frango; Burekas; Mandiopã
+sorvete
++r Creme com passas|Passas ao rum; Iogurte com frutas vermelhas; Macadâmia; Ferrero Rocher; Kinder|Kinder Bueno; Caju; Acerola; Mamão; Kiwi; Pêssego; Figo; Canela
++e Rum; Marshmallow; Groselha; Hortelã; Laranja; Tangerina; Cocada; Nata; Panetone; Bis; Diamante negro; Ouro Branco; M&M's; Snickers; Umbu; Siriguela; Jaca; Lichia; Pitaya; Gergelim; Sésamo; Mascarpone; Ricota; Morango com leite condensado; Queijo com goiabada; Baunilha com macadâmia; Coco queimado; Bem-casado; Red velvet; Malte; Mel; Champanhe; Churros
+bebidas
++r Batida de coco; Jurupinga; Dry Martini; Blue Lagoon|Lagoa azul; White Russian; Black Russian; Cynar; Bourbon; Limoncello; Bombeirinho; Espanhola; Mint Julep; Sake|Caipirinha de saquê|Caipisaquê; Xiboquinha; Xeque-mate
++e Prosecco; Lambrusco; Cauim; Schnapps; Pastis; Kahlúa; Curaçau blue|Curaçau; Sambuca; Boilermaker; Ponche; Clericot; Irish coffee; Shandy; IPA; Pilsen; Stout; Pitú; Dreher; Heineken; Skol; Brahma; Kamikaze; B-52; Bay Breeze; Gimlet; Sidecar; Zombie; Paloma; Michelada; Vesper; French 75; Fitzgerald; Jambu|Cachaça de jambu; Licor de jenipapo
+temperos
++r Pimenta calabresa|Calabresa; Alho-poró; Páprica defumada; Páprica doce; Páprica picante; Páprica apimentada; Dedo-de-moça; Malagueta; Pimenta-branca; Sal grosso; Sal rosa; Sal marinho; Flor de sal; Sal de parrilla; Funcho
++e Ervas de Provence; Tamarindo; Missô; Dashi; Alcaparra; Alcaravia|Kümmel; Papoula; Azeite de dendê|Dendê; Cinco especiarias; Alho em pó; Cebola em pó; Alho granulado; Tomate seco; Fondor; Arisco; Caldo de carne; Amaciante de carne; Mix de pimentas; Aipo|Salsão; Jalapeño; Habanero; Chili|Chilli; Tabasco; Nirá; Chicória-do-pará; Aroeira; Semente de coentro; Vinagre balsâmico
+cm_nordeste
++r Paçoca de carne seca|Paçoca; Canjica; Rabada; Dobradinha; Bode assado|Bode; Jerimum; Farofa; Pé de moleque; Umbuzada; Chambaril; Carne-seca|Charque|Jabá; Cuscuz com leite; Cuscuz com charque; Camarão; Lagosta; Quebra-queixo; Milho assado; Nego bom
++e Coalhada; Tripa; Ensopado de caranguejo; Lambreta; Dendê; Leite de coco; Arroz de coco; Doce de leite; Suco de cajá; Caju; Umbu; Seriguela; Bolinho de goma|Sequilho; Carneiro; Vaca atolada; Angu; Xerém; Acaçá; Batata-doce; Banana-da-terra; Dindin; Guaiamum; Pitu; Dadinho de tapioca; Bolo de puba|Puba
+cm_mineira
++r Goiabada; Costelinha; Mexido; Café; Cachaça; Farofa; Quiabo; Pamonha; Curau; Canjica; Arroz-doce; Rapadura; Mocotó; Rabada; Dobradinha; Fígado com jiló; Feijoada; Frango caipira|Galinha caipira; Pequi; Paçoca; Cocada; Compota; Pastel de queijo; Requeijão de raspa
++e Queijo; Queijadinha; Carne de porco; Bife de fígado; Fígado acebolado; Caldo de cana; Rosquinha; Biscoito frito; Fubá suado; Umbigo de banana; Almeirão; Arroz carreteiro; Macarrão tropeiro; Macarrão na chapa; Kaol; Empada; Empadinha; Tilápia; Truta; Sequilho; Rocambole; Rocambole de doce de leite; Ovo caipira; Quebra-torto; João deitado; Bolo de milho; Vinho de jabuticaba
+cm_junina
++c Brigadeiro; Refrigerante; Batata frita
++r Maria-mole; Suspiro; Coxinha; Salsichão; Pão com linguiça; Caldo de mocotó; Caldo de mandioca|Vaca atolada; Morango do amor; Uva do amor; Beijinho; Bolo de rolo; Bolo de coco; Bolo formigueiro; Creme de milho; Amendoim doce
++e Amendoim torrado; Licor; Licor de jenipapo; Queijo coalho; Carne de sol; Baião de dois; Caruru; Vatapá; Pernil; Sanduíche de pernil; Buraco quente; Galinhada; Feijão tropeiro; Tutu; Doce de coco; Pirulito; Teta de nega; Cuca; Biscoito de polvilho; Mandioca frita; Hambúrguer; Pizza; Xerém; Caldo de cana; Pão com carne louca|Carne louca; Escondidinho; Sagu; Milho com manteiga; Cueca virada; Grostoli
+cm_natal
++c Arroz; Frango; Lasanha; Salada; Torta; Bolo; Refrigerante; Chocolate
++r Biscoito de gengibre; Mousse; Cerveja; Pêssego; Salame; Queijo; Azeitona; Tábua de frios; Mousse de maracujá; Torta holandesa; Bolo de rolo; Biscoito; Pão; Pão de Natal; Farofa de banana; Farofa de passas; Batata; Purê; Purê de maçã; Molho de cranberry; Batata assada
++e Churrasco; Picanha; Costela; Maminha; Carne assada; Camarão; Salmão; Peixe; Carneiro|Cordeiro; Coelho; Codorna; Empadão; Bombom; Brigadeiro; Suco; Melancia; Melão; Lichia; Romã; Maçã; Morango; Merengue; Suspiro; Tiramisu; Cheesecake; Bengala doce|Bengala de açúcar|Candy cane; Leite com biscoito; Bolo inglês; Cookie; Maionese de batata; Vitello tonnato; Carne de porco; Linguiça; Feijão tropeiro; Chester recheado; Lombo com abacaxi
+cm_festainfantil
++c Chocolate; Sanduíche; Torta salgada
++r Moranguinho|Bicho de pé; Amendoim; Doce de leite; Crepe; Tortinha; Biscoito; Bolo de cenoura; Geladinho; Bis; Maçã do amor; Brigadeiro de Ninho; Dadinho
++e Pé de moleque; Fini; Barquete; Donut; Macaron; Salsicha; Fondue; Cascata de chocolate; Espetinho de morango; Salada de frutas; Confete; M&M's; Torta; Lasanha; Macarrão; Carne louca; Sanduíche de metro; Bauru; Docinho; Bala delícia; Folhado; Croissant; Alfajor; Wafer; Mini cachorro-quente
+cm_churrasco
++c Coração de galinha|Coraçãozinho; Tomate; Limão; Suco; Queijo
++r Bacon; Provolone; Banana com canela; Feijão; Macarrão; Salpicão; T-bone; Shoulder; Filé mignon; Filé; Lagarto; Acém; Patinho; Coxão mole; Capa de filé
++e Chuleta; Chinchulín; Tilápia; Tambaqui; Cenoura; Alho; Batata-doce; Maionese de batata; Energético; Sorvete; Pudim; Pavê; Melancia; Queijo com melaço; Linguiça cuiabana; Linguiça apimentada; Pulled pork; Tutano; Ovo; Ovo de codorna; Azeitona; Amendoim; Baguete; Paleta; Mortadela; Salsicha; Presunto; Ketchup; Mostarda
+cm_biscoito
++r Champanhe; Panco; Parati; Isabela; Salpet; Presuntinho; Choco Trio; Galak; São Luiz; Capricche; Liane; Leite e mel; Aveia e mel; Rosquinha de leite; Rosquinha de chocolate; Biscoito de aveia
++e Biscoito de gengibre; Biscoito de nata; Biscoito de chocolate; Biscoito de coco; Pretzel; Pullman; Shortbread; Speculoos|Lotus; Cantucci; Lebkuchen; Snickerdoodle; Barquillo; Palmier; Petit Beurre; Biscoito de queijo; Biscoito de arroz; Broinha; Língua de gato; Biju; Rosquinha Mabel; Nikito; Animados Zoo; Oreo Golden; Vitamassa; Cassini; Jasmine
+co_marcasroupa
++r DC; Thrasher; Approve; Sufgang; Hermès; Yves Saint Laurent|Saint Laurent; Valentino; Moschino; Primark; Topshop; Victoria's Secret; Brooksfield; VR
++e Zoomp; Dress To; Track & Field; Live!; Fashion Nova; ASOS; Boohoo; Brandy Melville; Stone Island; Moncler; Canada Goose; Patagonia; Dickies; Ed Hardy; Von Dutch; Pierre Cardin; Kenzo; Loewe; Celine; Bottega Veneta; Miu Miu; Balmain; Alexander McQueen; Vivienne Westwood; Michael Kors; Tory Burch; Philipp Plein; Ecko Unltd; Ogochi; TNG; Biotipo; Sawary; Loungerie; Duloren; Puket; Tip Top; Lilica Ripilica|Lilica; Tigor; Brandili; Kyly; Carter's; Mash; Zorba; Yeezy
+co_marcastenis
++r Mikasa; Tommy Hilfiger; Emerica; Supra; Red Nose; Quiksilver; West Coast; Caterpillar; Vert|Veja; Cariuma; Conga; Molekinha; Molekinho; Klin; Bibi; Ortopé; Vizzano; Beira Rio; Moleca; Ramarim; Via Marte; Dakota; Usaflex; Piccadilly; Democrata; Ferracini; Colcci; Schutz; Arezzo
++e Anacapri; Kolosh; Modare; Yeezy; Off-White; And1; Champion; Ellesse; Superga; Keds; Finta; Dalponte; Venum; Pretorian; Domyos; Kalenji|Kiprun; Quechua; Slazenger; TYR; Bull Terrier; Mad Rats; Drop Dead; Cavalera; Redley; LA Gear
+co_eletronicos
++c Nokia; Google; Playstation; Xbox
++r Multilaser|Multi; Semp Toshiba|Semp|Toshiba; Amazon; Mueller; Wanke; Colormaq; Fujitsu; Carrier; Daikin; Mitsubishi; Kenwood; Casio; Agratto; Lorenzetti; GoPro; DJI; Garmin; Fitbit; Beats; Edifier; Redragon
++e TP-Link; D-Link; Kindle; Alexa; Sega; Atari; Compaq; Beko; Oppo; Vivo; Realme; OnePlus; BlackBerry; Alcatel; Infinix; Jovi; Vaio; Itautec; MSI; Gigabyte; Kingston; SanDisk; Seagate; Western Digital; Xerox; Roku; Tectoy; Dynacom; Sennheiser; AKG; Amvox; Baseus; Ugreen; Anker; Ninja; iRobot|Roomba; Polishop; Karcher|Kärcher; Fogatti; Metalfrio; Gelopar; IBBL; Prosdócimo; Telefunken; Blaupunkt; Grundig; Skullcandy; QCY; Haylou; Amazfit
+co_maquiagem
++r Lápis de boca|Lápis labial; Bruma|Bruma fixadora; Apontador; Fixador de maquiagem|Fixador|Spray fixador; Delineador líquido; Henna; Pigmento
++e Sérum; Manteiga de cacau; Rouge; Batom vermelho; Palheta; Maleta de maquiagem|Maleta; Lenço umedecido|Lenço demaquilante; Puff; Pincel de base; Pincel de sombra; Quarteto de sombra; Purpurina; Tinta facial; Máscara colorida; Sombra líquida; Marcador de sobrancelha
+co_acessorios
++r Xale; Escapulário; Relicário
++e Máscara; Peruca; Aplique; Unha postiça; Diadema; Munhequeira; Pin|Botton; Presilha de cabelo; Fivela; Tic-tac; Bico de pato; Pulseira de couro; Miçanga; Camafeu; Maxi colar; Maxi brinco; Bolsa de palha; Boá; Porta-moedas; Porta-cartão; Bandoleira; Corda de óculos|Cordinha de óculos; Correntinha
+co_cabelo
++c Curto; Longo
++r Militar; Trança raiz; Tererê; Desfiado; Shaggy; Franja cortina|Cortina; Risca de lado; Repartido ao meio; Tigela|Cuia; Calopsita; Asa-delta; Corte americano|Americano; Cabelo do Neymar
++e Coque abacaxi; Coque alto; Coque baixo; Entrelace; Mega hair; Balayage; Bigudim; Penteado de noiva; Penteado de festa; Costeleta; Arrepiado; Franja lateral; Assimétrico; Side cut; Slick back; Beach waves; Pin-up; Afro puff; Trança francesa; Trança lateral; Corte bordado; Corte Chanel de bico|Chanel de bico; Máquina zero|Máquina 1; Rapunzel
+co_estojo
++c Glitter; Tinta
++r Cola colorida; Washi tape; Caneta BIC 4 cores|Caneta 4 cores; Corretivo em fita; Grampo; Furador; Ponta de lápis|Raspa de lápis
++e Borracha de duas cores; Borrachinha; Cola do teste|Cola para prova; Carimbo; Aquarela; Caneta que apaga|Caneta apagável; Mini grampeador; Extrator de grampo; Fita métrica; Refil de caneta; Pincel atômico
+co_academia
++r Bola|Bola de pilates; Remo|Remador; Peso; Barra olímpica; Barra reta; Trampolim|Jump; Hand grip; Corda de tríceps
++e Presilha; Panturrilha|Banco de panturrilha; Ab roller; Desenvolvimento|Máquina de ombro; T-bar; Pullover; Abdominal|Máquina de abdominal; Cadeira romana; Escada de agilidade; Cone; Barra guiada; Mosquetão; Reformer; Cadillac
+co_pecascarro
++c Limpador|Limpador de para-brisa|Limpador de vidro
++r Bico injetor; Encosto; Alavanca de câmbio; Válvula; Biela; Cardã; Semi-eixo
++e Direção; Reservatório; Fusível; Relé; Lona de freio; Aerofólio; Insulfilm; Aro; Rodas de liga leve; Válvula do pneu; Câmara de ar; Lâmpada; Farol de milha|Farol de neblina; Luz de freio; Alarme; Trava; GPS; Caixa de marcha; Apoio de braço; Cinzeiro; Rack; Borracha da porta; Longarina; Carroceria|Lataria; Coletor
+mx_nome_cachorro
++c Amora; Lulu
++r Cacau; Maya; Nick; Pandora; Meg; Frida; Malu; Laila; Lili; Rambo; Logan; Ted; Feijão; Farofa; Brigadeiro; Batata; Canela; Panqueca; Oreo; Fubá; Mingau; Jujuba; Tufão; Átila; Lord; King; Brutus; Ares; Hades; Joca; Tião; Urso; Ursinho; Estrela; Lua; Flor
++e Cristal; Dengosa; Baby; Fifi; Kika; Lilica; Magali; Cascão; Cebolinha; Elvis; Romeu; Julieta; Moana; Stitch; Dunga; Banzé; Rufus; Jack; Charlie; Buddy; Milo; Cooper; Bailey; Daisy; Molly; Sadie; Akira; Hachi; Yuki; Algodão; Gaia; Atena; Afrodite; Aurora; Penélope; Dolly; Pitty; Xerife; Nino; Boris; Dodô; Otto; Gigi; Fiona; Shrek
+mx_nome_gato
++r Chico; Amora; Pantera; Xaninho|Xanim; Oreo; Tigre; Nino; Belinha; Bola de Neve; Jade; Leo; Maya; Floquinho; Cacau; Kiara; Meg; Bela; Malu; Jiji; Tico; Teco; Tobias; Bento; Tião; Morgana; Merlin; Nix; Shadow; Sombra; Meia-noite; Aurora; Hades; Ísis; Bastet; Anúbis; Fígaro; Vandinha
++e Yoda; Pikachu; Sakura; Yuki; Dengoso; Soneca; Rajado; Rajadinho; Malhado; Laranjinha; Ferrugem; Canela; Lord; Oliver; Milo; Max; Bob; Billy; Tommy; Pompom; Pelúcia; Sansão; Pretinho; Dolly; Penélope; Lilith; Gigi; Fifi; Chaninha|Chana; Napoleão; Freddie Mercury|Freddie; Tigresa
+mx_apelido_br
++r Zezé; Cadu; Edu; Alê; Bebel; Bibi; Celinho; Chicão; Dodô; Fabi; Fernandinho; Gegê; Gil; Jô; Joca; Ju; Léo; Luluzinha; Maneco; Mano; Marcinho; Nina; Pri; Quim; Quinho; Sandrinha; Teco; Tico; Vini; Zequinha; Zinho; Bola; Loirinha; Loira|Loirão; Ferrugem; Palito
++e Bigode; Fabinho; Flavinho; Marquinhos; Joãozinho; Aninha; Mariazinha; Claudinha; Lurdinha; Robinho; Romarinho; Dudinha; Nico; Tina; Tininha; Verinha; Ritinha; Rosinha; Teca; Rafinha; Pati; Paty; Nat; Mila; Lipe; Felipinho; Fred; Isa; Iza; Jajá; Jubinha; Juba; Kika; Leco; Bruninho; Buiú; Carol; Cida; Cidinha; Chiquinho; Chiquinha; Diguinho; Digo; Digão; Drica; Drê; Caçula; Pingo; Pitoco; Sassá; Tiozão; Zoinho|Zoião; Zóio
+mx_lembra_brasil
++c Seleção|Seleção brasileira; Doce de leite; São Paulo; Bahia; Gol; Bola; Verde; Amarelo
++r Onça; Havaianas|Chinelo; SUS; Pagode; Vira-lata caramelo|Caramelo; Hexa; 7 a 1; Lula; Bolsonaro; Dom Pedro; Cabral|Pedro Álvares Cabral; Índio|Indígena; Tiradentes; Fernando de Noronha; Lençóis Maranhenses; Caju; Manga; Jabuticaba; Vitória-régia; Mata Atlântica; Nordeste; Salvador; Turma da Mônica; Faustão; Silvio Santos; Chaves; Big Brother; Capivara; Zé Carioca; Carmen Miranda
++e Hino nacional|Hino; Ordem e Progresso; Real; Marta; Vini Jr; Gambiarra; Bloco de rua; Trio elétrico; Cuíca; Violão; Tereré; Baile funk; Rede; Coqueiro; Miscigenação; Português; Santos Dumont; 14 Bis; Petróleo; Soja; Cana-de-açúcar; Ouro; Machado de Assis; Paulo Coelho; Oscar Niemeyer; Ivete Sangalo; Nossa Senhora Aparecida; Vôlei; Rayssa Leal; Rebeca Andrade; Fernanda Torres; Jaca; Cerveja gelada
+mx_lembra_eua
++c Trump|Donald Trump; iPhone; Rock; Homem-Aranha; Inglês
++r Obama|Barack Obama; Los Angeles; Black Friday; Fast-food; Ação de Graças|Dia de Ação de Graças; Os Simpsons; Friends; Tesla; Elon Musk; Ford; Nike; Peru; Marshmallow; Pasta de amendoim; Ketchup; Costela barbecue|Barbecue; Mac and cheese; Capitalismo
++e Chicago; Boston; São Francisco; Havaí; Alasca; Grammy; Marilyn Monroe; Eminem; Michael Jordan; LeBron James; Muhammad Ali; Martin Luther King; Kennedy; Biden; Pickup|Caminhonete; Xerife; Búfalo; Guerra Civil; Homem na Lua; Barbie; Boliche; Skate; Surfe; Golfe; MLB; UFC; WWE; Waffle; Bagel; Pretzel; Cheddar; Taco Bell; Outlet; Alienígena|Área 51
+mx_lembra_japao
++c Goku|Dragon Ball; Arroz; Peixe; Sonic
++r Nagasaki; Dorama; Otaku; Astro Boy; Cavaleiros do Zodíaco; Jaspion; Changeman; Ultraman; Power Rangers; Akihabara; Hachiko; Gyoza; Takoyaki; Udon; Teppanyaki; Hot roll; Yakuza; Shuriken; Bushidô
++e Kendô; Aikidô; Sombrinha; Lanterna; Dragão; Shiba Inu; Pearl Harbor; Arigatô; Konnichiwa; Sayonara; Organização; Disciplina; Limpeza; Privada inteligente|Vaso sanitário tecnológico; Máquina de venda automática|Máquina de vendas; Vulcão; Neve; Xogum; Budismo; Xintoísmo; Tsubasa|Super Campeões; Demon Slayer; Death Note; Attack on Titan; Doraemon; Yu-Gi-Oh!|Yu-Gi-Oh; Sudoku; Jokenpô|Pedra, papel e tesoura; Nintendo Switch; Sega; Mitsubishi; Nissan; Suzuki; Yamaha; Panasonic; Seiko; Casio; Sabrina Sato; Copa de 2002; Olimpíadas de Tóquio; Yokohama; Bambu; Ichigo; Kabuki; Taiko; Sensei; Senpai
+mx_lembra_rio
++c Cerveja; Morro; Turista
++r Malandro; BOPE|Tropa de Elite; Baía de Guanabara; Globo; Réveillon; Queima de fogos; Bonde; Pôr do sol; Olimpíadas; Zeca Pagodinho; Anitta; Chopp; Carioca; Sotaque; Protetor solar; Guarda-sol
++e Havaianas; BRT; Avenida Brasil; Galeão; Santos Dumont; Biblioteca Nacional; Copacabana Palace; Angra dos Reis; Baixada Fluminense; Duque de Caxias; Família Real; Machado de Assis; Zé Carioca; Capivara; Gringo; Roda de samba; Pagode; Frescobol; Urca; Madureira; Bangu; Méier; Tijuca; 40 graus|Rio 40 graus; São Jorge; Cachoeira; Trilha; Pedra do Telégrafo; Lady Gaga|Show da Lady Gaga; Madonna|Show da Madonna; Vidigal
+mx_lembra_sp
++c Frio; Chuva; Dinheiro; Zoológico
++r Pastel; Tietê; Enchente; Multidão; Luz|Estação da Luz; Motoboy; Lollapalooza; Fórmula 1; Autódromo; Zona Leste; Capão Redondo; Café; Bolsa de Valores; Ônibus lotado; Metrô lotado; Farol Santander; Terraço Itália; Museu do Futebol
++e Aquário; Jardim Zoológico; Parque Villa-Lobos; Pico do Jaraguá; Paraisópolis; Heliópolis; Parada Gay; Corrida de São Silvestre|São Silvestre; Yakisoba; Lámen; Bandeirantes; Borba Gato; Monumento às Bandeiras; Semana de Arte Moderna; Ayrton Senna; Silvio Santos; Helicóptero; Grafite; Skate; Ciclovia; Estação Sé; Santo Amaro; Bilhete Único; Galeria do Rock; Cantareira; Tatuapé; Barra Funda; Vila Mariana; USP; Butantã; Neblina
+mx_lembra_bahia
++c Praia; Calor; Sol; Mar; Festa
++r Água de coco; Léo Santana; É o Tchan; Igreja do Bonfim|Bonfim; Meu rei; Sotaque; Bloco; Pagodão; Arrocha; Feira de Santana; Vitória da Conquista; Tartaruga; Projeto Tamar; Baleia; Bobó de camarão; Sarapatel; Camarão; Alegria
++e Descobrimento|Descobrimento do Brasil; Pedro Álvares Cabral; Tambor; Dique do Tororó; Pitty; Wagner Moura; Lázaro Ramos; Popó; Carne de sol; Vaqueiro; Sertão; Canudos; Antônio Conselheiro; Rio São Francisco; São João; Cravinho; Harmonia do Samba; Psirico; Xanddy; Parangolé; BaianaSystem; Novos Baianos; Rebolation; Caraíva; Boipeba; Manga; Umbu; Exu; Pai de santo; Búzios
+mx_lembra_minas
++c Fazenda; Vaca; Leite; Interior
++r Atlético Mineiro|Atlético|Galo; Igreja; Minério|Minério de ferro; Brumadinho; Galinhada; Broa; Bolo de fubá; Trem bão; Nossa Senhora; Pequi; Jiló; Ora-pro-nóbis; Carlos Drummond de Andrade|Drummond; Grande Sertão Veredas; Santos Dumont; Pelé; Ziraldo; Menino Maluquinho; Chico Xavier; Uberaba; Doze Profetas; Chica da Silva; São Thomé das Letras; ET de Varginha|Varginha
++e Monte Verde; São Lourenço; Lavras Novas; Serra da Canastra; Rio São Francisco; Hospitalidade; Simpatia; Boteco; Capital dos botecos|Comida di Buteco; Roça; Viola; Congado; Folia de Reis; Artesanato; Pedra-sabão; Panela de pedra; Garimpo; Rapadura; Trem de ferro|Maria-fumaça; Lô Borges; Beto Guedes; Clara Nunes; Fernanda Takai; César Menotti e Fabiano; Paula Fernandes; Tancredo Neves; Lobo-guará; América Mineiro; Guaraná Mate Couro|Mate Couro
+mx_infancia_br
++c Bola de gude; Pique-esconde|Esconde-esconde; Videogame; Futebol na rua|Futebol; Bicicleta; Carrinho
++r TV Globinho; Beyblade; Kinder Ovo; Bubbaloo; Pirocóptero; Dip n Lik; Guarda-chuva de chocolate|Guarda-chuvinha de chocolate; Moedas de chocolate; Balão Mágico; Trem da Alegria; Eliana; Angélica; Sandy e Junior; Patati Patatá; Galinha Pintadinha; Balão; Merthiolate; Casa da vó; Recreio; Suco Tang|Tang; Bolinho Ana Maria; Orkut; MSN; Lan house; Atari; PlayStation 2|PS2; Super Mario|Mario; Sonic; Bomberman; Mortal Kombat; Counter-Strike; Habbo; Club Penguin; Fita cassete; Fita de videogame|Assoprar a fita|Cartucho; Locadora; VHS; Discman; Aquaplay; Dominó; Uno; War; Pega Varetas; Taco|Bete
++e Atirei o Pau no Gato; Ciranda Cirandinha|Ciranda; Dia das Crianças; Loira do banheiro; Homem do saco; Fofão; Bozo; Vovó Mafalda; Os Trapalhões; Tartarugas Ninja; Thundercats; He-Man; Caverna do Dragão; Smurfs; Ursinhos Carinhosos; Meu Pequeno Pônei; Moranguinho; TV Cruj; Disney Cruj; Rebelde; Floribella; Chapolin; Três Espiãs Demais; Meninas Superpoderosas; Du, Dudu e Edu|Du Dudu e Edu; Max Steel; Polly; Geloucos; Tênis de luzinha|Tênis que pisca; Kichute; Conga; Melissinha; Mimeógrafo; Tabuada; Chinelada; Joelho ralado; Andar descalço; Tomar banho de chuva|Banho de chuva; Banho de mangueira; Subir em árvore; Soltar pipa; Jogar bola; Brincar na rua; Bolinho de chuva; Biotônico Fontoura; Zé Gotinha; Emulsão Scott; Playcenter; Circo; Mirabel; Fandangos; Cheetos; Ruffles; Boneca Emília; Capitão Planeta; Jaspion; Changeman; Mundo da Lua; Rá-Tim-Bum; Mamonas Assassinas
+mx_fazenda
+>r Mula; Pintinho; Leitão; Carneiro; Cordeiro; Égua; Potro; Búfalo; Codorna; Galinha-d'angola
+>e Pavão; Marreco; Tilápia; Avestruz; Pombo; Rato; Faisão; Lhama; Alpaca; Escargot; Minhoca; Bicho-da-seda; Ema; Capivara; Boi de carro; Camelo
+mx_primata
+>r Gibão; Társio; Lóris; Macaco-japonês; Muriqui; Uacari; Macaco-de-cheiro; Mico-leão-preto
+>e Galago; Colobo; Langur; Macaco-da-noite; Cuxiú; Indri; Sifaka; Macaco-de-gibraltar; Macaco-dourado
+mx_roedor
+>r Marmota; Esquilo-voador; Ratão-do-banhado; Lemingue; Mocó; Cão-da-pradaria
+>e Tuco-tuco; Mara; Rato-almiscarado; Rato-do-campo; Viscacha; Hutia; Rato-canguru; Rato-preto; Esquilo-vermelho; Degu; Rato-de-espinho; Rato-de-bambu
+mx_venenoso
+>r Surucucu; Arraia; Lacraia; Aranha-marrom; Tarântula; Mamba-negra; Dragão-de-komodo; Ornitorrinco; Peixe-leão; Peixe-pedra; Polvo-de-anéis-azuis; Caravela-portuguesa
+>e Sapo-cururu; Escorpião-amarelo; Taipan; Vespa-do-mar; Monstro-de-gila; Musaranho; Cobra-marinha; Krait; Vespa-mandarina; Aranha-de-teia-de-funil
+mx_australia
+>r Quokka; Casuar; Bandicoot; Raposa-voadora; Taipan
+>e Vespa-do-mar; Dugongo; Numbat; Bilby; Quoll; Canguru-arborícola
+mx_pantanal
+>r Lobo-guará; Tucano; Queixada; Cateto; Jaguatirica; Bugio; Macaco-prego; Pintado; Dourado; Pacu; Ema; Seriema; Colhereiro
+>e Mutum; Martim-pescador; Cachorro-do-mato; Cabeça-seca; Curicaca; Socó; Gato-palheiro
+amazonia
+>r Jacaré-açu; Ariranha; Harpia; Jiboia; Tatu-canastra; Poraquê; Tambaqui; Tucunaré; Candiru; Uirapuru; Tartaruga-da-amazônia; Jabuti; Sagui; Sauim-de-coleira; Macaco-aranha; Macaco-de-cheiro; Uacari; Mutum; Cigana
+>e Surucucu; Queixada; Paca; Cutia; Jaguatirica; Onça-parda; Tracajá; Matamatá; Aruanã; Galo-da-serra; Irara; Gato-maracajá; Jacamim
+toca
+>r Coruja-buraqueira; Texugo; Raposa; Marmota; Tuco-tuco; Suricato; Cão-da-pradaria; Caranguejo; Escorpião; Preá; Lagarto; Vombate; Hamster; Paca
+>e Cigarra; Larva; Centopeia; Chinchila; Aardvark; Cobra-cega
+mx_bicho_perigoso
+>r Vespa; Marimbondo; Dragão-de-komodo; Rato
+mx_bicho_rapido
+>r Tubarão; Golfinho; Marlim; Atum; Peixe-vela; Rato; Gato
+mx_bicho_lento
+>r Panda; Morsa
+mx_bicho_noturno
+>r Mariposa; Escorpião; Hamster; Grilo; Aranha; Cobra; Bacurau; Urutau; Coala; Lagartixa; Chinchila
+mx_bicho_pula
+>r Aranha-saltadora; Louva-a-deus
+mx_bicho_bando
+>r Peixe; Piranha; Galinha; Pato; Ganso; Gaivota; Andorinha; Pombo; Morcego; Camelo; Gafanhoto; Cupim; Papagaio; Maritaca; Periquito; Arara
+mx_bicho_nada
+>r Cavalo; Ornitorrinco; Anta; Rato
+mx_bicho_ovo_ave
+>r Dinossauro; Barata; Borboleta; Mosquito; Abelha; Joaninha; Polvo; Lula; Caracol
+mx_bicho_hiberna
+>r Panda; Tatu; Tigre; Furão
+mx_bicho_inseto_come
+>r Louva-a-deus; Libélula; Peixe; Escorpião; Tamanduá-mirim; Joaninha (come pulgão); Lacraia; Formiga; Vespa
+mx_bicho_arvore
+>r Cobra; Formiga; Cigarra; Camaleão; Iguana; Abelha; Cupim; Aranha; Perereca; Lagarta; Borboleta; Besouro; Marimbondo; Vespa; Joaninha
+mx_bicho_pequeno
+>r Sapo; Perereca; Peixinho; Girino; Camarão; Caranguejo; Tartaruguinha; Sagui
+mx_bicho_enorme
+>r Mamute; Leão; Tigre; Megalodonte; Tiranossauro
+mx_carnivoro
+>r Águia; Gavião; Falcão; Coruja; Urubu; Tiranossauro; Pinguim; Aranha; Escorpião; Sapo; Louva-a-deus; Harpia
+mx_herbivoro
+>r Coala; Panda; Canguru; Gafanhoto; Lagarta; Gorila
+mx_bicho_rio
+>r Rã; Pato; Candiru; Caramujo
+mx_animal_famoso
+>r Pica-Pau; Stuart Little; Remy; Manny; Sid; Diego; Balto; Mingau; Jotalhão
+>e Bucéfalo; Incitatus; Marengo
+profissoes
+>r Fonoaudiólogo; Comissário de bordo; Arqueólogo; Geólogo; Oceanógrafo; Alfaiate
+>e Anestesista; Tabelião; Diplomata; Seringueiro; Podólogo; Optometrista; Ascensorista; Restaurador; Topógrafo
+mx_prof_noite
+>r Frentista
+mx_prof_uniforme
+>r Faxineiro; Entregador; Camareira; Salva-vidas
+mx_prof_criancas
+>r Papai Noel
+mx_prof_animais
+>r Caçador; Vendedor de pet shop; Dono de pet shop
+mx_prof_comida
+>r Agricultor; Salgadeira
+mx_prof_arlivre
+>r Vendedor ambulante; Jogador de futebol; Feirante; Pipoqueiro; Sorveteiro; Fotógrafo; Arqueólogo; Flanelinha; Frentista; Piscineiro
+mx_prof_hospital
+>r Faxineiro; Segurança; Cozinheiro; Porteiro; Maqueiro; Assistente social; Dentista
+mx_prof_computador
+>r Bancário; Arquiteto; Recepcionista; Engenheiro; Advogado; Digitador; Suporte técnico; Trader
+mx_prof_maos
+>r Padeiro; Confeiteiro; Dentista; Cirurgião
+mx_prof_faculdade
+>r Juiz; Zootecnista; Assistente social; Educador físico; Promotor; Delegado; Cirurgião; Psiquiatra; Pediatra; Cardiologista; Defensor público; Procurador
+co_moradias
+>r Oca; Sítio; Trailer; Palafita; Cobertura; Loft; Flat; Bangalô; Palácio; Cortiço; República; Pensão; Pousada; Casa na árvore; Casa de pau a pique; Casarão; Duplex; Triplex; Maloca; Quilombo
+>e Casa flutuante; Tiny house; Convento; Mosteiro; Choupana; Casebre; Casa geminada; Rancho; Farol; Bunker; Tipi; Taba; Iurta; Senzala; Casa-grande; Conjunto habitacional; Solar; Motel; Mocambo; Puxadinho
+co_comodos
+>r Closet; Sótão; Despensa; Churrasqueira; Quarto de hóspedes; Quarto de empregada; Laje; Área de lazer; Edícula; Sala de TV; Brinquedoteca; Adega
+>e Sauna; Alpendre; Vestíbulo; Solário; Mezanino; Quarto do pânico; Sala de estudos; Rouparia; Antessala; Pergolado; Deck; Jardim de inverno
+co_calcados
+>r Bota de cowboy
+>e Salto agulha; Dockside; Creeper; Kitten heel; Geta; Tamanco de madeira; Tênis de cano alto; Sapato de sapateado; Huarache
+co_brinquedos
+>r Jogo da memória; Tazo; Pogobol; Aquaplay; Velotrol; Transformers; Moranguinho; Cavalinho de pau; Cavalinho de balanço; Pula-pula
+>e Cinco Marias; Vai e Vem; Mola maluca; Jenga; Twister; Boneca de pano; Pogo stick; Fofolete; Monster High; Bratz; Kinder Ovo; Matrioska; Areia mágica; Bolinha pula-pula
+co_parque
+>r Splash; Pula-pula; Cama elástica; Simulador; Pescaria; Teleférico; Tirolesa; Pedalinho; Looping
+>e Montezum; Big Tower; Katapul; Bungee jump; Free fall; Boomerang; Vurang; Montanha-russa invertida; Space Mountain
+ferramentas
+>r Foice; Marreta; Pé de cabra; Picareta; Facão; Motosserra; Talhadeira; Formão; Colher de pedreiro; Pincel; Ferro de solda; Compressor; Chave de roda; Chave Allen; Plaina; Esquadro; Prumo; Régua; Paquímetro; Multímetro; Martelete; Serra circular
+>e Serra de fita; Tupia; Punção; Desempenadeira; Cavadeira; Pistola de cola quente; Pistola de pintura; Rebitadeira; Alicate de bico; Alicate de corte; Alicate de pressão; Chave de teste; Chave combinada; Chave Torx; Torquímetro; Arco de serra; Cortador de vidro; Soprador térmico; Sacho; Trado; Raspador; Nível a laser; Pistola de pregos
+moveis
+>r Banqueta; Penteadeira; Sapateira; Cristaleira; Mesa de centro; Mesa de jantar; Aparador; Cabideiro; Divã; Painel de TV; Biombo; Cabeceira; Cadeira de balanço; Cadeira gamer; Bicama
+>e Paneleiro; Gaveteiro; Recamier; Trocador; Cadeirão; Tamborete; Futon; Cama box; Oratório; Otomana; Papeleira; Sofá retrátil; Toucador
+transportes
+>r Uber; Carroça; Charrete; Lancha; Jet ski; Jangada; VLT; Triciclo; Kombi; Caminhonete; Bicicleta elétrica; Patinete elétrico; Monotrilho; Teleférico; Asa-delta; Paraquedas; Iate; Veleiro; Catamarã; Caiaque; Gôndola; Quadriciclo
+>e Riquixá; Tuk-tuk; Trenó; Hovercraft; Segway; Hoverboard; Jatinho; BRT; Ônibus espacial; Pedalinho; Paramotor; Liteira
+roupas
+>r Maiô; Blazer; Legging; Macacão; Suéter; Cachecol; Avental; Roupão; Body; Jardineira; Cardigã; Meia-calça; Quimono; Poncho; Saída de praia; Canga; Smoking
+>e Corta-vento; Ceroula; Corset; Toga; Kilt; Sari; Hijab; Pantalona; Bombacha; Baby look; Tomara que caia; Segunda pele; Anágua; Trench coat; Sarongue; Polaina
+mx_caixa_ferramenta
+>r Fita isolante; Lanterna; Cola; Super Bonder; Tesoura; Pincel; Silicone; Durepoxi; Luva; Multímetro; Arame; Ferro de solda; Solda; Óleo
+co_documentos
+>r IPVA; IPTU; Currículo; Ata
+>e Cheque; Nota promissória; Duplicata; Habite-se; Antecedentes criminais; RNE; Estatuto
+mx_barco
+>r Escuna; Pedalinho; Petroleiro; Voadeira; Traineira
+>e Piroga; Corveta; Cruzador; Chata; Bote salva-vidas
+mx_chapeu
+>r Chapéu de praia; Aba reta; Chapéu-coco; Chapéu de couro; Quepe; Turbante; Chapéu de formatura; Chapéu de chef; Tiara; Chapéu de sol; Bandana
+>e Tricorne; Cocar; Chapéu de feltro; Ushanka; Chapéu de Napoleão; Elmo; Pillbox; Fascinator; Boater; Deerstalker
+mx_deserto
+>r Negev; Sinai; Chihuahua
+>e Kyzylkum
+mx_lago
+>r Mar de Aral
+mx_vulcao
+>r Mauna Kea; Villarrica; Cotopaxi; Chimborazo; Teide; Cumbre Vieja; Merapi; Licancabur; Calbuco; Nevado del Ruiz
+>e Taal; Sakurajima; Nyiragongo; Ol Doinyo Lengai; Erta Ale; Grímsvötn; Damavand; Surtsey
+mx_cachoeira
+>r Yosemite; Gullfoss; Skógafoss; Seljalandsfoss; Dettifoss; Sete Quedas
+>e Yumbilla
+mx_ponte
+>r Ponte Dom Luís; Ponte Alexandre III; Pont Neuf; Ponte de Øresund
+>e Ponte Maurício de Nassau
+mx_estadio
+>r Engenhão; Castelão; Parc des Princes; Mané Garrincha; Arena MRV; Arena da Baixada; Couto Pereira; Barradão; Arruda; Ilha do Retiro; Arena Pernambuco; Arena Pantanal; Arena da Amazônia; Canindé; Serra Dourada
+>e Brinco de Ouro; Moisés Lucarelli; Mangueirão; Baenão; Albertão; Rei Pelé; Frasqueirão; Almeidão; Hernando Siles
+mx_praia_br
+>r Maresias; Trindade; Cumbuco; Ponta Negra; Praia do Frances; Pajuçara; Ponta Verde; Tambaba; Praia do Rosa; Joaquina; Grumari; Prainha; Praia Vermelha
+>e Atins
+mx_predio
+>r Willis Tower; Gherkin; Rockefeller Center; Marina Bay Sands; Congresso Nacional; Palácio do Planalto; Turning Torso; Bosco Verticale
+>e Casa Dançante; Mirante do Vale; Abraj Al Bait; Central Park Tower; Steinway Tower; Torre Latino-americana; Kingdom Centre; Q1; Habitat 67
+mx_museu
+>r MAM; Museu de História Natural; Guggenheim; Tate Modern; Museu Imperial; MAC; Rijksmuseum; Smithsonian
+>e Instituto Ricardo Brennand; Paço do Frevo; Cais do Sertão; Museu da Imigração; Museu da República; Museu Histórico Nacional; Museu Casa de Portinari; Museu da Inconfidência; Museu Lasar Segall; MALBA
+mx_ilha_br
+>r Ilha das Couves; Ilha de Maré; Ilha dos Frades
+mx_festa_br
+>r São Pedro; Carnaval de Olinda; Galo da Madrugada; São João de Campina Grande; Festa do Morango; Semana Farroupilha; Festival de Inverno de Campos do Jordão
+>e Tambor de Crioula; Festa de Santa Bárbara; Festa de Nossa Senhora da Penha; Festa da Tainha; Ticumbi; Jongo; Terno de Reis
+frutas
+>r Physalis; Mangostão
+>e Araçá; Noni; Uvaia; Cagaita; Sapoti; Murici; Bacaba; Abiu; Biribá; Cajá-manga; Camu-camu; Araticum; Grumixama; Longan; Salak; Fruta-pão; Pitomba; Bacupari; Gabiroba; Feijoa; Tamarillo; Mamey
+cores
+>r Rosa bebê
+>e Pistache; Grená; Malva; Rosé; Siena; Vermelhão
+docesbr
+>r Papo de anjo; Queijadinha; Cartola; Compota; Brigadeirão
+>e Bicho de pé; Baba de moça; Alfenim; Doce de cidra; Tareco; Bombocado; Sequilho
+pratosbr
+>r Vaca atolada; Cuscuz paulista; Abará; Paçoca de carne; Empadão goiano; Pirão
+>e Caldeirada; Arroz de cuxá; Afogado; Efó; Bauru; Canjiquinha; Pacu assado; Sopa paraguaia
+salgados
+>r Bolinho de arroz; Mini hambúrguer; Canudinho; Barquete; Canapé
+>e Fogazza; Pão de alho; Bolinho de feijoada; Bolinho caipira; Vol-au-vent
+sorvete
+>r Céu azul; Cookie dough; Chocolate amargo
+>e Zabaione; Tiramisù; Gianduia; Mangaba; Murici; Taperebá
+bebidas
+>r Corote; Moscow Mule; Old Fashioned; Manhattan; Mimosa; Bellini
+>e Fernet; Vermute; Pisco Sour; Tiquira; Chicha; Pulque; Mezcal; Ouzo; Raki; Arak; Capeta; Tom Collins; Mai Tai
+temperos
+>r Anis-estrelado
+>e Pimenta-da-jamaica; Ras el hanout; Capim-limão; Alcaravia; Cerefólio; Cumaru; Puxuri; Jambu
+cm_nordeste
+>r Caruru; Bobó de camarão; Mungunzá; Pamonha; Abará; Sururu; Caldo de sururu; Galinha à cabidela; Panelada; Macaxeira com carne de sol; Pirão; Peixada; Manteiga de garrafa; Cartola; Bolo de macaxeira; Bolo Souza Leão; Cajuína; Arroz de cuxá; Maria Isabel; Capote; Galinha caipira
+>e Bolinho de estudante; Rubacão; Queijo manteiga; Sarrabulho; Caranguejada; Efó; Arroz de leite; Doce de caju; Tareco; Alfenim; Mão de vaca; Lelê; Aratu
+cm_mineira
+>r Galinhada; Canjiquinha; Ora-pro-nóbis; Frango ao molho pardo; Bolo de fubá; Queijo canastra; Broa de milho; Biscoito de polvilho; Lombo; Jiló; Pernil; Bambá de couve; Frango caipira; Frango com ora-pro-nóbis; Arroz com pequi
+>e Pé de moleque; Doce de figo; Doce de laranja; Ambrosia; Bolinho de chuva; Pastel de angu; Requeijão moreno; Queijo do Serro; Carne de panela; Caldo de mandioca; Caldo de feijão; Mandioca frita; Mané Pelado; Pão de queijo recheado; Taioba; Chouriço; Jabuticaba
+cm_junina
+>r Bolo de fubá; Arroz-doce; Caldo verde; Milho assado; Pastel; Doce de abóbora; Batata-doce; Bolo de cenoura; Broa de milho; Algodão-doce; Quebra-queixo; Pão de queijo; Caldo de mandioca
+>e Cajuzinho; Bolinho de chuva; Queijadinha
+cm_natal
+>r Castanha; Lombo; Uva; Cereja; Pavê; Pudim; Leitão; Gemada; Salada de maionese; Bolo de Natal; Pêssego em calda; Ameixa; Damasco; Tâmara; Lentilha; Fios de ovos; Abacaxi; Manjar
+>e Ponche; Pavlova; Pudim de Natal; Stollen; Bengala doce; Turrón
+cm_festainfantil
+>r Algodão-doce; Empadinha; Mini pizza; Enroladinho de salsicha; Batata frita; Croquete; Pirulito; Gelatina; Cupcake; Bombom; Marshmallow; Paçoca; Mousse; Suspiro; Maria-mole; Churros; Cookie
+>e Bolo de pote; Palha italiana; Canudinho; Surpresa de uva
+cm_churrasco
+>r Pernil; Feijão tropeiro
+>e Assado de tira; Matambre; Brisket; Torresmo; Picanha de cordeiro
+cm_biscoito
+>r Aymoré; Casadinho; Goiabinha; Chocolícia; Pit Stop; Zabet
+>e Ritz; Tim Tam; Pocky; Digestive
+co_marcasroupa
+>r Aeropostale; Element; Volcom; Hang Loose; Off-White
+>e Bershka; Pull&Bear; Stradivarius; Mango; Guess; Bo.Bô; Redley; Cantão; Dzarm; Polo Wear; Insider; Amaro; Bape
+co_marcastenis
+>r Qix; Speedo; Wilson; Babolat; Head; Yonex; Spalding; Lacoste; Ous; Etnies; Element; Kichute
+>e Bamba; Onitsuka Tiger; Li-Ning; Anta; Peak; Kelme; Hummel; Errea; Macron; Athleta; Poker; Kalenji; Prince; Arena; Merrell; Columbia; The North Face; Hocks
+co_eletronicos
+>r Huawei; Hisense; Razer; Dako; Atlas
+>e KitchenAid; Nespresso; Dolce Gusto; Taiff; Cuisinart; Hamilton Beach; Kodak; HyperX; Corsair; Miele; Smeg; Brother; Lexmark; Marshall; Harman Kardon; Bang & Olufsen; Venax
+co_maquiagem
+>r Lápis de sobrancelha; Contorno; Bronzer; Demaquilante; Cílios postiços; Curvex; Pó translúcido; Pó solto; Lápis de boca; Lip tint; Glitter; Bruma; BB cream; Água micelar; Lip balm; Batom líquido; Batom matte
+>e Pinça; Gel de sobrancelha; Delineador em gel; Base em bastão; Cushion; Lip oil; Blush líquido; Blush cremoso; Pancake; Kajal; Kabuki; Iluminador líquido
+co_acessorios
+>r Grampo; Turbante; Prendedor de gravata
+>e Ecobag; Shoulder bag; Body chain; Pashmina; Monóculo; Berloque; Polaina; Ear cuff; Strass; Bijuteria
+co_cabelo
+>r Trança embutida; Trança espinha de peixe
+>e Navalhado; Low fade; Mid fade; High fade; Quiff; Flat top; Coque banana; Bantu knots; French crop; Trança holandesa; Topknot
+co_estojo
+>r Corretivo; Compasso; Lapiseira; Giz de cera; Grampeador; Esquadro; Transferidor; Fita adesiva; Post-it; Estilete; Adesivo; Chiclete; Pen drive; Pincel
+>e Caneta nanquim; Lápis de olho; Escalímetro; Esfuminho; Normógrafo
+co_academia
+>e Corda naval; Strap; Joelheira; Tatame; Landmine; Caixa de salto; Air bike; Banco romano
+co_pecascarro
+>r Bateria; Radiador; Capô; Cinto de segurança; Airbag; Escapamento; Amortecedor; Para-choque; Lanterna; Painel; Freio de mão; Estepe; Calota; Suspensão; Filtro de óleo; Filtro de ar; Correia dentada; Correia; Alternador; Carburador; Pistão; Virabrequim; Bomba de combustível; Injeção eletrônica; Disco de freio; Pastilha de freio; Junta homocinética; Maçaneta; Chassi; Teto solar; Ar-condicionado; Velocímetro; Hodômetro; Porta-luvas; Antena
+>e Cabeçote; Cárter; Turbina; Catalisador; Silencioso; Diferencial; Eixo; Rolamento; Coxim; Bandeja; Pivô; Mola; Barra estabilizadora; Caixa de direção; Direção hidráulica; Bomba d'água; Termostato; Ventoinha; Distribuidor; Grade; Placa; Junta do cabeçote; Farol de milha; Vidro elétrico; Sensor de estacionamento; Câmera de ré; Engate; Cilindro; Intercooler; Sonda lambda; Bucha; Terminal de direção
+mx_nome_cachorro
+>r Totó; Bolinha; Tobias; Simba; Neguinho; Sansão; Jade; Kiara; Mia; Bento; Paçoca; Biscoito; Chocolate; Nescau; Caramelo; Cookie; Café; Trovão; Faísca
+mx_nome_gato
+>r Thor; Lua; Fred; Branquinho; Zeus; Frida; Loki; Princesa; Neve; Algodão; Lili; Kitty; Hello Kitty; Theo; Pandora
+mx_apelido_br
+>r Juninho; Bia; Rafa; Rô; Dani; Neto; Xande; Bel; Cris; Déia; Didi; Gigi; Lalá; Mimi; Neguinho; Netinho; Pedrinho; Pepê; Quico; Serginho; Tati; Tatá; Titi; Tuca
+>e Careca; Cabeção; Baiano; Paraíba; Mineiro; Gaúcho; Carioca; Ruivo; Tampinha; Pequeno; Grandão
+mx_lembra_brasil
+>r Capoeira; Novela; Funk; Sertanejo; Pix; Forró; Saci; Jeitinho brasileiro; Calor; Sol; Farofa; Banana; Maracanã; Pau-brasil; Favela; Mandioca; Acarajé; Tapioca; Paçoca; Goiabada
+>e Fusca; Kombi; Copa do Mundo; Petrobras; Ipê
+mx_lembra_eua
+>r NBA; Basquete; Futebol americano; Beisebol; Capitão América; Apple; NASA; Super Bowl; Starbucks; Michael Jackson; Elvis Presley; FBI; CIA; Walmart; Armas; Hip hop; Jazz; Country; Marvel; Superman; Netflix
+>e KFC; Burger King; Subway
+mx_lembra_japao
+>r Tecnologia; Hiroshima; Terremoto; Tsunami; Robô; Yakisoba; Imperador; Templo; Torii; J-pop; Cosplay; Sailor Moon
+mx_lembra_rio
+>r Praia; Favela; Flamengo; Calor; Rocinha; Tiroteio; Vasco; Fluminense; Botafogo; Bossa nova; Biquíni; Futevôlei; Cidade de Deus; Novela; Rock in Rio; Tom Jobim; Garota de Ipanema
+>e Búzios; Petrópolis; Paraty
+mx_lembra_sp
+>r Corinthians; Palmeiras; Poluição; Rio Tietê; Trabalho; Correria; Minhocão; Shopping; Adoniran Barbosa; Trem das Onze; Sampa (música); Mano Brown; Meu; Mano; Coxinha; Virado à paulista; Padaria
+mx_lembra_bahia
+>r Ivete Sangalo; Berimbau; Trio elétrico; Rede; Olodum; Coco; Caetano Veloso; Gilberto Gil; Maria Bethânia; Gal Costa; Dorival Caymmi; Jorge Amado; Claudia Leitte; Bell Marques; Chiclete com Banana; Carlinhos Brown; Daniela Mercury; Oxente; Painho; Bahia (time); Vitória (time); Cacau
+mx_lembra_minas
+>r Mineirão; Cachoeira; Atlético Mineiro; Cruzeiro; Pampulha; Cê; Milton Nascimento; Clube da Esquina; Skank; Jota Quest; Pato Fu; Sepultura; Guimarães Rosa; Juscelino Kubitschek
+mx_infancia_br
+>r Castelo Rá-Tim-Bum; Tazo; Geladinho; Bom Dia & Cia; Pokémon; Dragon Ball; Cavaleiros do Zodíaco; Digimon; Tom e Jerry; Pica-Pau; Scooby-Doo; Danoninho; Toddynho; Bala Juquinha; Chiclete Ploc; Merenda; Ki-Suco; Super Nintendo; Mega Drive
+>e Festa junina; Papai Noel; Cuca; Saci; Bicho-papão; Lancheira
 `;
 BANCO_CARGA.etapa(function* varredura(){   // 23/12: era (function(){ ... })(); virou etapa pra não travar a tela (ver js/perguntas.js)
   const nkC = BANCO_CARGA.chaves || new Map(), nk = s => { s = String(s); let r = nkC.get(s); if (r === undefined) { r = s.toLowerCase().replace(/\+\+/g, "pp").replace(/#/g, "sharp"); if (/[^\x00-\x7f]/.test(r)) r = r.normalize("NFD").replace(/[̀-ͯ]/g, ""); if (r.indexOf("(") >= 0) r = r.replace(/\(.*?\)/g, ""); r = r.replace(/[^a-z0-9]/g, ""); nkC.set(s, r); } return r; };
