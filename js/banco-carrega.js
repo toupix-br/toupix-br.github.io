@@ -50,12 +50,13 @@
   // a etapa roda em fatias curtas pra animação não engasgar; se a pessoa já está esperando no aviso, as fatias são maiores
   function etapas(depois) {
     const fn = BANCO_CARGA.etapas.shift(); if (!fn) return depois();
-    const it = fn();
+    const it = fn(); let parou = performance.now();
     (function fatia() {
-      const fim = performance.now() + (guardado ? 250 : 45);
+      // em celular lento o desenho da tela come quase todo o tempo: a fatia cresce junto com a espera, pra montagem não ficar pra trás
+      const agora = performance.now(), fim = agora + (guardado ? 250 : Math.min(200, Math.max(45, (agora - parou) * 2)));
       try { while (performance.now() < fim) if (it.next().done) return etapas(depois); }
       catch (e) { console.error("[banco]", e); return etapas(depois); }
-      setTimeout(fatia, 0);
+      parou = performance.now(); setTimeout(fatia, 0);
     })();
   }
   (function grupo(i) {

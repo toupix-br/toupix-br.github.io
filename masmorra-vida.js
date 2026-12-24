@@ -105,7 +105,7 @@
   }
 
   // a luz: sala escura (camada em meia resolução) com buracos de luz nas tochas, velas, cristais e capacetes; depois um calorzinho somado
-  function luz(g, V, agora, capacetes) {
+  function luz(g, V, agora, capacetes, tapa) {   // tapa = meia largura do chefão: a tocha que fica atrás dele não brilha por cima do desenho
     const W = V.W, H = V.H, P = V.P, c = V.cl, l = c.getContext("2d"), t = (agora || 0);
     const pisca = (i, k) => V.reduz ? 1 : 1 + 0.05 * Math.sin(t / 90 + i * 1.9) + 0.035 * Math.sin(t / 37 + i * 4.1) + (k || 0);
     l.globalCompositeOperation = "source-over"; l.clearRect(0, 0, c.width, c.height);
@@ -124,7 +124,7 @@
     g.save(); g.imageSmoothingEnabled = false; g.drawImage(c, 0, 0, W, H);
     // calor das chamas e brilho frio dos cristais (somado)
     g.globalCompositeOperation = "lighter";
-    V.luzes.forEach((L, i) => { const cor = L.tipo === "cristal" ? L.cor : "#ff9a40", r = L.r * 0.55 * pisca(i);
+    V.luzes.forEach((L, i) => { if (tapa && L.tipo !== "cristal" && Math.abs(L.x - W / 2) < tapa) return; const cor = L.tipo === "cristal" ? L.cor : "#ff9a40", r = L.r * 0.55 * pisca(i);
       g.fillStyle = hexA(cor, L.tipo === "cristal" ? 0.05 : 0.045); disco(g, L.x, L.y, r, P); g.fillStyle = hexA(cor, 0.05); disco(g, L.x, L.y, r * 0.45, P); });
     g.restore();
   }
