@@ -161,6 +161,7 @@ Nas "Com a letra X" só vale singular/plural e feminino/masculino, pra ninguém 
 ## Os arquivos de `js/` (na ordem em que carregam)
 | Arquivo | O que tem |
 |---|---|
+| `natal-datas.js` | evento de Natal: datas de início e fim (23/12) |
 | `idioma.js` | textos em inglês e português |
 | `perguntas.js` | monta as perguntas, confere respostas (Wikipédia), utilidades de texto |
 | `toupeira.js` | desenho da toupeira |
@@ -188,7 +189,19 @@ Nas "Com a letra X" só vale singular/plural e feminino/masculino, pra ninguém 
 | `fim-respostas.js` | fim da Cavada do Dia: a sua posição, as mais raras de hoje e o que os outros responderam em cada pergunta (22/12) |
 | `musica.js` | música do menu, das camadas, da Velocidade e da Masmorra (22/12) |
 | `instalar.js` | instalar o jogo na tela de início do celular: botão no menu ☰, passo a passo e faixa na tela inicial (22/12) |
+| `banco-carrega.js` | baixa as perguntas com a tela inicial já aberta e segura os botões que precisam delas (23/12) |
 | `firebase.js` | conexão com o Firebase |
+
+## O jogo abre antes das perguntas (23/12)
+A tela inicial abre primeiro, e o `js/banco-carrega.js` baixa e monta as perguntas enquanto a pessoa vê a abertura e o tutorial.
+Se alguém aperta um botão que precisa de pergunta antes da hora, aparece um aviso com barrinha e o botão funciona sozinho quando dá.
+- **Arquivo novo de pergunta**: entra na lista do `index.html` com `<script type="toupix/banco" src="dados-....js"></script>`.
+  Sem esse `type`, as perguntas **não entram no jogo** (e aparece um erro `[banco]` no console).
+- **Código de `js/` que usa pergunta logo ao carregar** (`DESC`, `DBY`, `BANCO`...): põe dentro de `BANCO_CARGA.quando(() => { ... })`.
+  Dentro de botão não precisa: o clique já espera.
+- **Arquivo de perguntas com trabalho pesado**: `BANCO_CARGA.etapa(function* nome(){ ... yield; ... })` e `data-etapa` na linha dele no `index.html`
+  (hoje: `dados-ajustes.js`, `dados-novas.js` e `dados-varredura.js`). O `yield` deixa a tela respirar; os arquivos de baixo esperam a etapa acabar.
+- **Botão novo que não precisa de pergunta**: pode entrar na lista `LIVRES` do `js/banco-carrega.js`, pra funcionar antes de elas chegarem.
 
 ## Cuidado ao mexer
 - **A ordem dos `<script>` no `index.html` importa.** Um arquivo só pode usar, logo ao carregar, o que veio antes dele.
@@ -330,7 +343,7 @@ Tudo é tocado na hora pelo navegador, nota por nota: não tem arquivo de áudio
   pele de cobra trocada no chão, pedrinhas, tufos de cogumelos com brilho e teias nos cantos. Pinta uma vez por cima do fundo parado. Pra desligar: `TOCA_CAPRICHO = false`.
 
 ## Evento de Natal (23/12)
-- **Datas e perguntas**: `dados-natal.js`. O evento liga e desliga sozinho pela data do aparelho (23/12/2026 a 06/01/2027). Pra desligar antes: `NATAL_LIGADO = false`.
+- **Datas**: `js/natal-datas.js`. **Perguntas**: `dados-natal.js`. O evento liga e desliga sozinho pela data do aparelho (23/12/2026 a 06/01/2027). Pra desligar antes: `NATAL_LIGADO = false`.
   Pra ver fora da época: abra o jogo com `?natal=1` no fim do endereço (`?natal=0` mostra sem o evento).
 - **Cavada de Natal** (`js/natal.js` + `css/natal.css`): botão vermelho na tela inicial, 7 perguntas sorteadas de 43 (quase 5 mil respostas). É uma Cavada Livre com fim:
   dá moedas e entra na coleção, mas não mexe na Cavada do Dia nem na sequência 🔥. As perguntas novas não entram no sorteio dos outros modos.

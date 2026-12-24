@@ -8,6 +8,7 @@ const mesaLigada = () => !!window.MASM_POKER && MASM_VERSAO === "chefes" && !!wi
 let MESA_B = null;
 const MESA_MIN = [4, 6, 6, 6, 4, 2], MESA_FORA = /^(ci|hi)_|^mu_(opera|punk)|^mx_(matematico|revolucao|sitio_arq)$/;
 function mesaBanco(){
+  if (!DESC.length) return [];   // as perguntas ainda não chegaram: não guarda a lista vazia
   if (!MESA_B) MESA_B = DESC.filter(d => { if (!d.fonte || d.h || d.fam !== "curada" || MESA_FORA.test(d.id)) return false; const n = NIV.map(k => (d.fonte[k] || []).length);
     return n.reduce((s, x) => s + x, 0) >= 60 && n[0] + n[1] >= 14 && n.every((x, i) => x >= MESA_MIN[i]); });
   return CFG.lang === "pt" ? MESA_B : MESA_B.filter(d => d.en);
@@ -215,8 +216,8 @@ function mesaTick(g){   // LÍDER: roda a regra e grava em game.m (igual ao corr
     mVc:"you", mNinguem:"NOBODY PLAYED", mSemCarta:"YOU PLAYED NO CARD", mFuriaDoeu:"IT'S ENRAGED", mCarvao:"ONLY COMMONS? COAL FOR YOU", mQueimou:"THE QUESTION BURNED AWAY!", mIlusao:"WHICH COMBO IS IT? WAIT FOR THE HIT", mNaoBateu:"didn't hit:", mDobrou:"double hit!", mMetade:"too few cards: half damage", mCurou:"healed {n}", mLevantou:"it rose from the grave!",
     mMao_alta:"SOLO ATTACKS", mSozinhas:"{n} solo", mVeneno:"{n} poison", mSegurou:"shield!", mEscudoSegurou:"THE SHIELD BLOCKED THE HIT",
  mMao_par:"PAIR", mMao_doisPares:"TWO PAIR", mMao_trinca:"THREE OF A KIND", mMao_sequencia:"STRAIGHT", mMao_fullHouse:"FULL HOUSE", mMao_quadra:"FOUR OF A KIND", mMao_flush:"FLUSH", mMao_royal:"ROYAL FLUSH" });
-  if (mesaLigada()) {
+  BANCO_CARGA.quando(() => { if (mesaLigada()) {   // espera as perguntas chegarem (js/banco-carrega.js): a lista da mesa é montada aqui
     STR.pt.d_corrida = "um chefão por andar. A cada rodada sai uma pergunta pra sala toda, e cada resposta certa vira uma carta da raridade dela. Cartas combinam como no pôquer (par, trinca, full house, flush...) e batem juntas com multiplicador; as outras batem sozinhas. O chefão mira em alguém por rodada: quem está na mira precisa de uma carta rara pra se defender. Em grupo, quem não responder também perde ❤. A cada 2 chefões tem caça-níqueis, e a sala vota no item. Cada chefão tem um poder que muda uma regra da luta. Ganha quem fizer mais pontos.";
     STR.en.d_corrida = "one boss per floor. Each round the whole room gets one question, and every correct answer becomes a card of its rarity. Cards combine like poker (pair, three of a kind, full house, flush...) and hit together with a multiplier; the rest hit solo. The boss aims at someone each round: targets need a rare card to block. In a group, not answering also costs ❤. Every 2 bosses there's a slot machine and the room votes on the item. Each boss has a power that changes one rule. Most points wins.";
-  }
+  } });
 })();

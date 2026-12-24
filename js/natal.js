@@ -2,7 +2,7 @@
    Um botão na tela inicial (só durante o evento) abre uma cavada de 7 perguntas de Natal, sorteadas de NATAL_PERGUNTAS.
    Pode jogar quantas vezes quiser, e quem já jogou recebe primeiro as perguntas que ainda não viu.
    Por dentro é uma Cavada Livre com fim: usa a mesma pergunta, resposta, descida, moedas e tela de resultado (js/fluxo.js),
-   e não conta pra Cavada do Dia nem pra sequência. Datas e perguntas: dados-natal.js. Visual do botão: css/natal.css. */
+   e não conta pra Cavada do Dia nem pra sequência. Datas: js/natal-datas.js. Perguntas: dados-natal.js. Visual do botão: css/natal.css. */
 (function () {
   if (!window.NATAL || !NATAL.on) return;
   const CH = "digNatal", N = 7;
@@ -13,7 +13,7 @@
   ICONE.natal = "🎄";
 
   // as perguntas ficam só no DBY (é onde getQ e a coleção procuram). Fora do DESC, não entram em nenhum outro sorteio.
-  NATAL_PERGUNTAS.forEach(p => { DBY[p.id] = { id: p.id, tags: p.tags, q: p.q, en: p.en, fam: "natal", fonte: p }; });
+  BANCO_CARGA.quando(() => { if (typeof NATAL_PERGUNTAS !== "undefined") NATAL_PERGUNTAS.forEach(p => { DBY[p.id] = { id: p.id, tags: p.tags, q: p.q, en: p.en, fam: "natal", fonte: p }; }); });
   const ids = () => NATAL_PERGUNTAS.map(p => p.id).concat(NATAL_DO_BANCO).filter(id => DBY[id] && (CFG.lang === "pt" || DBY[id].en));
 
   function enche() {   // embaralha, com as já vistas no fim

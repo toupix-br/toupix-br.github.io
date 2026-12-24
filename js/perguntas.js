@@ -1,4 +1,10 @@
 /* ================= DADOS ================= */
+// 23/12: as perguntas (dados*.js) chegam DEPOIS da tela inicial, baixadas pelo js/banco-carrega.js.
+// Quem precisa delas logo ao carregar usa BANCO_CARGA.quando(função): roda quando tudo chegou, na ordem em que foi pedido (ou na hora, se já chegou).
+const BANCO_CARGA = { pronto:false, feitos:0, total:0, fila:[], quando(fn){ if (this.pronto) fn(); else this.fila.push(fn); },
+  // trabalho pesado de um arquivo de perguntas: função* que dá "yield" de vez em quando, pra tela não travar. O arquivo seguinte da lista só roda quando esta acabar.
+  etapas:[], etapa(fn){ this.etapas.push(fn); } };
+window.BANCO_CARGA = BANCO_CARGA;
 // pontuação: cada raridade vale pontos e a toupeira desce M_PONTO metros por ponto
 const TIERS = [
   { pts:10,  name:"COMMON",    col:"#9a9a9a", say:"Everyone digs here." },
@@ -47,7 +53,8 @@ const ELEM_G = [
   ["el_gases", "Cite um elemento que é gás na temperatura ambiente", "Name an element that is a gas at room temperature", "Hydrogen Helium Nitrogen Oxygen Fluorine Neon Chlorine Argon Krypton Xenon Radon"],
 ];
 // descritores: o que existe (barato). fam = família pra montar a cavada do dia com variedade
-const DESC = [];
+const DESC = [], DBY = {};   // vazios até as perguntas chegarem
+BANCO_CARGA.quando(function montaDescritores(){
 BANCO.concat(typeof BANCO2 === "undefined" ? [] : BANCO2, typeof BANCO3 === "undefined" ? [] : BANCO3).forEach(p => DESC.push({ id:p.id, tags:p.tags || [], q:p.q, en:p.en || null, fam:"curada", fonte:p }));
 ELEM_G.forEach(([id, q, en]) => DESC.push({ id, tags:["ciencia"], q, en, fam:"curada", elem:true }));
 if (typeof GERADAS !== "undefined") GERADAS.forEach(p => DESC.push({ id:p.id, tags:p.tags || [], q:p.q, en:p.en || null, fam:/^(cidades|mundo)_/.test(p.id) ? "cidades" : "geo", fonte:p }));
@@ -58,7 +65,8 @@ if (typeof MUNI_P !== "undefined") MUNI_P.forEach(p => DESC.push({ id:p.id, tags
 const GEO_FACIL = new Set(("bra usa can mex arg chl col per ury pry bol ven ecu cub prt esp fra ita deu gbr irl nld bel che aut swe nor dnk pol grc " +
   "rus tur isr egy mar zaf chn jpn kor ind aus nzl are").split(" "));
 DESC.forEach(d => { const m = /^(cidades|fronteira)_([a-z]{3})$/.exec(d.id); if (m && d.fonte && !GEO_FACIL.has(m[2])) { d.h = true; d.tags = ["geohard"]; } });
-const DBY = Object.fromEntries(DESC.map(d => [d.id, d]));
+DESC.forEach(d => { DBY[d.id] = d; });
+});
 // palavras (banco.js): uma lista por língua, da mais usada pra menos usada
 const PALA = {}, palavras = l => PALA[l] || (PALA[l] = (typeof PAL !== "undefined" && PAL[l] ? PAL[l].split(" ") : []));
 const semAc = w => w.normalize("NFD").replace(/[̀-ͯ]/g, "");

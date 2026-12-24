@@ -27,9 +27,9 @@ const STOP = {"min":8,"min2":12,"amplas":["am_animal","am_comida","am_casa","am_
    a raridade nunca sobe, só desce. faixas = posições na lista de palavras do jogo (que está em ordem de uso). Ver o código, mais abaixo. */
 const FAMILIAR = {"faixas":[6000,13000,21000,30000,38000],"masm":["mf_","mm_savana","mm_noturno","mm_arvore_vive","mm_prato_arroz","mm_prato_frango","mm_molho","mm_milho","mm_doce_chocolate","mm_preparo","mm_cereal","mm_castanha","mm_salada","mm_aeroporto","mm_fenomeno","mm_planta_vaso"],"geral":["co_banheiro","co_quarto","co_mochila","co_estojo","co_bolsa","co_hospital","co_praia","co_camping","co_aniversario","co_casamento","co_academia","co_escritorio","co_amarelo","co_vermelho","co_verde","co_redondo","co_bolso","co_barulho","co_pilha","co_tomada","co_brinquedos","co_calcados","co_acessorios","co_comodos","co_vendepraia","co_aviao","co_saladeaula","co_geladeira","co_farmacia","co_salao","co_maquiagem","co_limpeza","co_jardim","co_circo","co_parque","co_festajunina","co_natal","co_carnaval","es_objetos","frutas","legumes","mamiferos","aves","peixes","insetos","roupas","moveis","cozinha","ferramentas","transportes","temperos","cm_pizza","cm_pastel","cm_cafedamanha","cm_churrasco","cm_feijoada","cm_junina","cm_festainfantil","cm_boteco","salgados","sorvete","bi_zoo","am_presente","am_rua","am_viagem","am_animal","am_comida","am_casa","am_bebida","am_planta","am_vestir","am_doce","am_hobby","am_lugar"]};
 
-(function(){
+BANCO_CARGA.etapa(function* novas(){   // 23/12: era (function(){ ... })(); virou etapa pra não travar a tela (ver js/perguntas.js)
   // 14/12: nk guarda o resultado (mesma entrada = mesma saída), pra abrir mais rápido no celular.
-  const nkC = new Map(), nk = s => { s = String(s); let r = nkC.get(s); if (r === undefined) { r = s.toLowerCase().replace(/\+\+/g, "pp").replace(/#/g, "sharp"); if (/[^\x00-\x7f]/.test(r)) r = r.normalize("NFD").replace(/[̀-ͯ]/g, ""); if (r.indexOf("(") >= 0) r = r.replace(/\(.*?\)/g, ""); r = r.replace(/[^a-z0-9]/g, ""); nkC.set(s, r); } return r; };
+  const nkC = BANCO_CARGA.chaves = new Map(), nk = s => { s = String(s); let r = nkC.get(s); if (r === undefined) { r = s.toLowerCase().replace(/\+\+/g, "pp").replace(/#/g, "sharp"); if (/[^\x00-\x7f]/.test(r)) r = r.normalize("NFD").replace(/[̀-ͯ]/g, ""); if (r.indexOf("(") >= 0) r = r.replace(/\(.*?\)/g, ""); r = r.replace(/[^a-z0-9]/g, ""); nkC.set(s, r); } return r; };
   const T = ["c","r","e","m","l","u"], partes = s => String(s).split("|").map(p => p.replace(/^[~=]/, ""));
   const bancos = [typeof BANCO === "undefined" ? [] : BANCO, typeof BANCO2 === "undefined" ? [] : BANCO2, typeof BANCO3 === "undefined" ? [] : BANCO3, typeof BANCO_MASMORRA === "undefined" ? [] : BANCO_MASMORRA];
   const porId = new Map(); bancos.forEach(b => b.forEach(q => porId.set(q.id, q)));
@@ -54,20 +54,21 @@ const FAMILIAR = {"faixas":[6000,13000,21000,30000,38000],"masm":["mf_","mm_sava
   } catch (e) { console.error("[novas] velocidade", e); }
   let mesmas = 0; const mesmaSemPar = [], mesmaFeita = new Set();
   try { mesmaCoisa(); } catch (e) {}   // 30/11e, 1ª passada: antes de montar as perguntas amplas, para elas já herdarem as respostas juntadas
+  yield;
   // 30/11c: perguntas amplas (juntam listas que já existem; a mesma resposta em duas listas fica com a raridade mais baixa)
   let juntas = 0; const TETO_J = 3;   // pergunta ampla é mais fácil: a resposta mais rara vale MÍTICA (55), nunca LENDÁRIA ou ULTRA
   try { const fontes = new Map(porId); if (typeof GERADAS !== "undefined") GERADAS.forEach(q => { if (!fontes.has(q.id)) fontes.set(q.id, q); });
-    if (typeof BANCO3 !== "undefined") JUNTAS.forEach(J => { if (porId.has(J.id)) return;
+    if (typeof BANCO3 !== "undefined") for (const J of JUNTAS) { yield; if (porId.has(J.id)) continue;
       const itens = [], porChave = new Map(), fora = new Set((J.tira || []).map(nk)), foraAp = new Set((J.tiraApelido || []).map(nk));   // 08/12: respostas (ou apelidos) que entravam pela lista de origem e não cabem na pergunta ampla
       const poe = (s, tier) => { const txt = String(s).replace(/^~/, "").split("|").filter((p, i) => i === 0 || !foraAp.has(nk(p.replace(/^[~=]/, "")))).join("|"), ks = [...new Set(partes(txt).map(nk).filter(Boolean))]; if (!ks.length || fora.has(ks[0])) return;
         const velho = ks.map(k => porChave.get(k)).find(Boolean); if (velho) { if (tier < velho.t) velho.t = tier; return; }
         const it = { s:txt, t:tier }; itens.push(it); ks.forEach(k => porChave.set(k, it)); };
       T.forEach((t, i) => ((J.mais || {})[t] || []).forEach(s => poe(s, Math.min(TETO_J, i))));
       (J.de || []).forEach(([id, sobe]) => { const F = fontes.get(id); if (F) T.forEach((t, i) => (F[t] || []).forEach(s => poe(s, Math.min(TETO_J, i + (sobe || 0))))); });
-      if (itens.length < 20) return;
+      if (itens.length < 20) continue;
       const q = { id:J.id, tags:J.tags || [], q:J.q, en:J.en || null }; if (J.kw) q.kw = J.kw; if (J.fechada) q.fechada = true;
       T.forEach(t => q[t] = []); itens.forEach(it => q[T[it.t]].push(it.s)); T.forEach(t => { if (!q[t].length) delete q[t]; });
-      BANCO3.push(q); porId.set(q.id, q); juntas++; });
+      BANCO3.push(q); porId.set(q.id, q); juntas++; }
   } catch (e) { console.error("[novas] juntas", e); }
   // 30/11e: respostas que são a mesma coisa viram uma só (ver o comentário junto de MESMA)
   function mesmaCoisa() {
@@ -100,6 +101,7 @@ const FAMILIAR = {"faixas":[6000,13000,21000,30000,38000],"masm":["mf_","mm_sava
         família "stop"; as de especialista, a família "stopesp", que aparece bem menos.
      3) CIDADES DO BRASIL por duas letras ("uma cidade brasileira que começa com MI") e por estado e letra
         ("Com a letra S: cite uma cidade do Rio Grande do Sul"). As de estado formam a família "cidades2", que aparece pouco. */
+  yield;
   let padNovos = 0, stopN = 0, stopEsp = 0, munN = 0; const STOP_AMP = new Set(), STOP_ESP = new Set();
   try { if (typeof PADROES !== "undefined" && typeof PAD2 !== "undefined") {
       const temQ = new Set(PADROES.map(p => p.q)), temId = new Set(PADROES.map(p => p.id)), U = x => x.toUpperCase(), cod = k => [...k].map(c => c.charCodeAt(0) < 128 ? c : "0" + c.charCodeAt(0).toString(16).padStart(2, "0")).join(""), LK = k => { const i = k.indexOf("."); return [+k.slice(0, i), k.slice(i + 1)]; };
@@ -128,7 +130,7 @@ const FAMILIAR = {"faixas":[6000,13000,21000,30000,38000],"masm":["mf_","mm_sava
       const chaveStop = s => { s = String(s); let k = stC.get(s); if (k === undefined) { k = s.replace(/^~/, "").split("|")[0].toLowerCase(); if (/[^\x00-\x7f]/.test(k)) k = k.normalize("NFD").replace(/[̀-ͯ]/g, ""); if (k.indexOf("(") >= 0) k = k.replace(/\(.*?\)/g, ""); k = k.trim().replace(ART, "").replace(/[^a-z0-9]/g, ""); stC.set(s, k); } return k; };
       const amplas = new Set(STOP.amplas), min = Math.max(4, STOP.min | 0), min2 = Math.max(6, STOP.min2 | 0);
       const fontes = [].concat(typeof BANCO === "undefined" ? [] : BANCO, typeof BANCO2 === "undefined" ? [] : BANCO2, BANCO3).filter(Q => Q && Q.id && Q.q && /^Cite /.test(Q.q) && !/_l2?_[a-z]+$/.test(Q.id) && !/começa|termina|letra/i.test(Q.q));
-      fontes.forEach(Q => { const base = Q.q.replace(/\s*\(.*?\)/g, "").replace(/\s+/g, " ").trim().replace(/^Cite /, "cite "), g1 = {}, g2 = {};
+      for (const Q of fontes) { yield; const base = Q.q.replace(/\s*\(.*?\)/g, "").replace(/\s+/g, " ").trim().replace(/^Cite /, "cite "), g1 = {}, g2 = {};
         T.forEach(t => (Q[t] || []).forEach(s => { const k = chaveStop(s);
           if (!/^[a-z]/.test(k)) return; const a = g1[k[0]] = g1[k[0]] || {}; (a[t] = a[t] || []).push(s);
           if (/^[a-z]{2}/.test(k) && k.length >= 3) { const b = g2[k.slice(0, 2)] = g2[k.slice(0, 2)] || {}; (b[t] = b[t] || []).push(s); } }));
@@ -137,7 +139,7 @@ const FAMILIAR = {"faixas":[6000,13000,21000,30000,38000],"masm":["mf_","mm_sava
           const q = { id:Q.id + chave, tags:Q.tags || [], q:txt, en:null, fechada:true, stop:Q.id, nResp:n }; if (porId.has(q.id)) return; T.forEach(t => { if (g[t]) q[t] = g[t]; });
           BANCO3.push(q); porId.set(q.id, q); if (amplas.has(Q.id)) { STOP_AMP.add(q.id); stopN++; } else { STOP_ESP.add(q.id); stopEsp++; } };
         Object.keys(g1).forEach(l => faz(g1[l], "_l_" + l, min, "Com a letra " + l.toUpperCase() + ": " + base));
-        Object.keys(g2).forEach(l => faz(g2[l], "_l2_" + l, min2, "Começando com " + l.toUpperCase() + ": " + base)); }); } } catch (e) { console.error("[novas] stop", e); }
+        Object.keys(g2).forEach(l => faz(g2[l], "_l2_" + l, min2, "Começando com " + l.toUpperCase() + ": " + base)); } } } catch (e) { console.error("[novas] stop", e); }
   try { if (typeof MUNI_P !== "undefined" && typeof MUNI === "string") { const doUf = {}, tem = new Set(MUNI_P.map(p => p.id)), c1 = {}, c2 = {}; MUNI_P.forEach(p => { if (p.uf && !p.ini) doUf[p.uf] = p.q; });
       MUNI.split(";").forEach(x => { const i = x.lastIndexOf("|"); if (i < 1) return; const k = nk(x.slice(0, i)), uf = x.slice(i + 1); if (!/^[a-z]/.test(k)) return; c1[uf + k[0]] = (c1[uf + k[0]] || 0) + 1; if (/^[a-z]{2}/.test(k) && k.length >= 3) c2[k.slice(0, 2)] = (c2[k.slice(0, 2)] || 0) + 1; });
       Object.keys(c1).forEach(x => { const uf = x.slice(0, 2), l = x.slice(2), n = c1[x], id = "mun_" + uf.toLowerCase() + "_" + l; if (n < 8 || !doUf[uf] || tem.has(id)) return; MUNI_P.push({ id, q:"Com a letra " + l.toUpperCase() + ": " + doUf[uf].replace(/^Cite /, "cite "), en:null, uf, ini:l, n, novo:1 }); tem.add(id); munN++; });
@@ -213,8 +215,5 @@ const FAMILIAR = {"faixas":[6000,13000,21000,30000,38000],"masm":["mf_","mm_sava
       window.FAMILIAR_INFO = info; window.FAMILIAR_USO = uso;
     } catch (e) { console.error("[novas] raridade pelo uso", e); }
   }
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", sorteio); else sorteio();
-  window.addEventListener("load", sorteio);
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", familiar); else familiar();
-  window.addEventListener("load", familiar);
-})();
+  BANCO_CARGA.quando(sorteio); BANCO_CARGA.quando(familiar);   // 23/12: quando todas as perguntas chegaram e a lista DESC está montada (antes era no DOMContentLoaded)
+});

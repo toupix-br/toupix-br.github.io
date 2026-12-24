@@ -206,7 +206,7 @@ var V6 = (() => {
       if (it && it[1] > 0 && !S.itens[id]) { S.itens[id] = 1; S.gratis[id] = 1; } });   // vestido hoje = fica com ele de graça
     S.v2000 = Date.now();   // 23/12 (pedido do quito): ninguém mais ganha 2.000 moedas ao começar. Quem ganhou antes já tem elas somadas em "ganhou" e não muda nada. A marca fica: é ela que faz isto rodar uma vez só
   }
-  /* 23/12: EVENTO DE NATAL (datas no dados-natal.js). Durante o evento o gorro é de graça pra todo mundo (ver "tem", acima) e quem está com o capacete
+  /* 23/12: EVENTO DE NATAL (datas no js/natal-datas.js). Durante o evento o gorro é de graça pra todo mundo (ver "tem", acima) e quem está com o capacete
      padrão já abre o jogo de gorro, uma vez só: se trocar de chapéu, a escolha fica. Quem usa outro chapéu não muda. Acabou o evento: quem não comprou volta pro capacete. */
   if ((window.NATAL || {}).on && !S.natal26) { S.natal26 = 1; if (emUso("chapeu") === "capacete") S.uso.chapeu = "noel"; }
   if (!(window.NATAL || {}).on && S.uso.chapeu === "noel" && !tem("noel")) S.uso.chapeu = "capacete";
@@ -784,7 +784,7 @@ var V6 = (() => {
 
   /* ---------- perguntas difíceis demais ficam de fora do sorteio (pool() pula quem tem x6) ---------- */
   const DIFICEIS = ["el_halogenios","el_lantanideos","el_pessoa","regiao_centralamerica","regiao_centralasia","lingua_swahili","lingua_malay","moeda_xof","moeda_xaf","moeda_xcd","letra_pt_l","letra_en_l"];
-  DIFICEIS.forEach(id => { if (DBY[id]) DBY[id].x6 = true; });
+  BANCO_CARGA.quando(() => DIFICEIS.forEach(id => { if (DBY[id]) DBY[id].x6 = true; }));
 
   /* ---------- régua de desempenho (fim da cavada e imagem de compartilhar) ---------- */
   // desenha em g, num retângulo w x h; p = 0..1 (animação do "você")
@@ -931,7 +931,7 @@ var V6 = (() => {
   /* ---------- tutorial (opcional): 4 quadros animados ---------- */
   let tutI = 0, tutQ = 0, tutOn = false, tutEx = null;
   function exemplo(){   // uma pergunta de verdade, com uma resposta comum e uma bem rara
-    if (tutEx) return tutEx; tutEx = { c:"Brasil", r:"Butão", t:4 };
+    if (tutEx) return tutEx; tutEx = CFG.lang === "en" ? { c:"Brazil", r:"Bhutan", t:4 } : { c:"Brasil", r:"Butão", t:4 };
     try { const P = pool().filter(Q => Q.fam === "geo" || Q.fam === "curada"); for (let i = 0; i < Math.min(60, P.length); i++) { const Q = getQ(P[(i*37) % P.length].id), nm = a => aTxt(a);
       const c = Q.lista.find(a => a.tier === 0 && nm(a).length <= 10), r = Q.lista.find(a => a.tier >= 4 && nm(a).length <= 10); if (c && r) { tutEx = { c:nm(c), r:nm(r), t:r.tier }; break; } } } catch (e) {}
     return tutEx;
