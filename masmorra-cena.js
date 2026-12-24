@@ -795,12 +795,23 @@
   /* ----- CHEFÃO (23/12): o desenho vem do masmorra-chefe.js. Ele fica na frente das portas; cada golpe é uma pedra que voa de quem respondeu. ----- */
   const chefeTopo = y => { if (J && J.chefe) { if (!J.chefe.topo) J.chefe.topo = y; J.chefe.alvo = y; } };   // onde a pergunta termina: a barra de vida começa ali embaixo
   const chefeVida = hp => { if (J && J.chefe) J.chefe.hp = Math.max(0, hp); };
+  // a marca da mira em volta da toupeira: quatro cantos vermelhos que fecham nela; defendida = azul, com um escudinho
+  const ESCUDINHO = ["kkkkkkk", "kabbbck", "kabbbck", "kabbbck", ".kbbck.", "..kkk.."], COR_ESC = { k: "#0c1a28", a: "#d4f2ff", b: "#6fd0ff", c: "#2f7fc4" };
+  function marcaMira(g, j, ok, t) {
+    const e = Math.min(1, t / 380), r = j.escala * (0.6 + (OP.reduz ? 0 : (1 - e) * 0.9 + (ok ? 0 : Math.sin(t / 170) * 0.035))), l = Math.max(3 * P, r * 0.42), x = j.x, y = j.y - j.escala * 0.48, cor = ok ? "#6fd0ff" : "#ff4a3a", q = v => Math.round(v / P) * P;
+    g.save(); g.globalAlpha = Math.min(1, t / 160);
+    [["#14060a", P], [cor, 0]].forEach(([c, b]) => { g.fillStyle = c; [-1, 1].forEach(a => [-1, 1].forEach(d => { const cx = q(x + a * r), cy = q(y + d * r); g.fillRect((a > 0 ? cx - q(l) : cx) - b, cy - P - b, q(l) + 2 * b, 2 * P + 2 * b); g.fillRect(cx - P - b, (d > 0 ? cy - q(l) : cy) - b, 2 * P + 2 * b, q(l) + 2 * b); })); });
+    if (ok) { const s = Math.max(P, Math.round(j.escala / 26 / P) * P), ex = q(x + r - 4 * s), ey = q(y - r - 3 * s); ESCUDINHO.forEach((L, v) => [...L].forEach((ch, u) => { if (COR_ESC[ch]) { g.fillStyle = COR_ESC[ch]; g.fillRect(ex + u * s, ey + v * s, s, s); } })); }
+    g.restore();
+  }
   const chefeRodada = dur => { if (J && J.chefe) { J.chefe.r0 = performance.now(); J.chefe.dur = dur; } };   // rodada nova: ele recua e volta a chegar perto
   // alvos = [{ u, def }] de quem apanha (def = o escudo segurou). Devolve em quantos ms o golpe chega neles (0 = o bote de sempre)
   const chefeAtaca = alvos => { if (!J || !J.chefe) return 0; const c = J.chefe, id = window.MASM_CHEFE.doAndar(J.andar, c.tipo).id, K = window.MASM_GOLPE;
     if (!K || !c.mesa || !alvos || !K.tem(id)) { c.ataque = performance.now(); return 0; } const pula = OP.reduz ? K.IMPACTO : 0;
     c.gp = { id, t0: performance.now() - pula, alvos: alvos.map(a => ({ j: J.jog.find(x => x.u === a.u), def: !!a.def })).filter(a => a.j) }; return K.IMPACTO - pula; };
   const golpeAgora = agora => { const p = J && J.chefe && J.chefe.gp; return p && agora - p.t0 < window.MASM_GOLPE.DUR ? p : null; };
+  // em quem o chefão mira nesta rodada: L = [{ u, ok }] (ok = já tem a carta que segura o golpe), ou null pra tirar a marca
+  const chefeMira = L => { if (!J || !J.chefe) return; const c = J.chefe, k = (L || []).map(x => x.u).join(), velho = c.mira; c.mira = k ? { k, L, t0: velho && velho.k === k ? velho.t0 : performance.now() } : null; };
   const chefeDiz = (u, txt, cor) => { const j = J && J.jog.find(x => x.u === u); if (j) balao(j, String(txt).length > 14 ? String(txt).slice(0, 13) + "…" : String(txt), cor); };
   function chefeGolpe(u, dano, txt, cor) {
     if (!J || !J.chefe) return; const j = J.jog.find(x => x.u === u); if (!j) return;
@@ -904,6 +915,7 @@
       if (bote) { g.drawImage(bote.frente, bx, by); g.restore(); espuma(g, x, j.y + j.escala * 0.1, j.barco, reduz ? 0 : agora, j.correndo); }
       if (gol < 0.45 && j.eu && !alvo) golpeVoando(g, x, pe - alt * 0.55, alt, gol / 0.45);
     });
+    if (J.chefe && J.chefe.mira && !J.chefe.fim) J.chefe.mira.L.forEach(a => { const j = J.jog.find(x => x.u === a.u); if (j && j.vivo) marcaMira(g, j, a.ok, agora - J.chefe.mira.t0); });
     if (gp && J.chefe.caixa) window.MASM_GOLPE.desenha(g, gp.id, agora - gp.t0, J.chefe.caixa, alvosGp, P, reduz, window.MASM_CHEFE.imagens(J.andar, J.chefe.tipo));
     if (J.V) window.MASM_VIDA.luz(g, J.V, agora, J.jog.filter(j => j.vivo && !(P2 && j.entra != null)).map(j => ({ x: j.x, y: j.y - j.escala * 0.7 })), J.chefe ? chefeCaixa().vao * 0.75 : 0);
     if (P2 && fp != null && !C.lugar) Lp.forEach((p, i) => { const cor = P2.abrem[i]; if (!cor) return; const fa = Math.min(1, fp / 0.35);   // luz da raridade saindo da porta aberta
@@ -966,5 +978,5 @@
   window.MASM_CENA = { SALAS, salaDoAndar, danoDaSala, layout, portaNoPonto, fileiraCoracoes,
     opcoes, monta: montaComEntrada, mostra: on => { mostra(on); if (on) liga(); }, ativa, redimensiona, desenhaSala, desenhaCastelo,
     novaPartida, portas, abre, dano, fecha, entrada, assistir, para, sala: () => SALA_ATUAL,
-    ladoLivre, chefeTopo, chefeVida, chefeGolpe, chefeCai, chefeFim, chefeRodada, chefeAtaca, chefeDiz, andar, estado, evento, passa, juntos, quadroJuntos: () => quadroJuntos(), desce, lugaresElevador, tipo: () => CENA.tipo };
+    ladoLivre, chefeTopo, chefeVida, chefeGolpe, chefeCai, chefeFim, chefeRodada, chefeAtaca, chefeMira, chefeDiz, andar, estado, evento, passa, juntos, quadroJuntos: () => quadroJuntos(), desce, lugaresElevador, tipo: () => CENA.tipo };
 })();
