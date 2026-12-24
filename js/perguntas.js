@@ -118,8 +118,10 @@ function getQ(id){
     if (/^(cidades|mundo)_/.test(id)) Q.tierOnline = 4;   // cidade fora da lista (que já tem as maiores) é rara mesmo. 30/11b: era 5 (ULTRA) sempre; agora é o teto, e as visitas da página podem baixar
   }
   Q.lista.forEach(a => { const apx = k => Object.prototype.hasOwnProperty.call(APELIDO_EXTRA, k) ? APELIDO_EXTRA[k] : null, ex = apx(a.chaves[0]) || a.chaves.map(apx).find(Boolean);  /* 18/12: "constructor" quebrava "Com a letra C" em inglês */ if (ex) ex.forEach(x => { const k = normKey(x); if (!a.chaves.includes(k)) a.chaves.push(k); }); });   // 30/11
-  (aprendidas()[id] || []).forEach(([nome, tier, via, regua]) => { if (!Q.lista.some(a => a.chaves.includes(normKey(nome))))
-    Q.lista.push({ nome, en:null, chaves:[normKey(nome)], tier:Math.max(0, Math.min(regua === 2 || (via !== "wiki" && via !== "ia") ? 5 : ON_SEMDADO, tier | 0)), dificil:false, i:Q.lista.length, via }); });   // 30/11b: aprendida na régua antiga = no máximo ÉPICA
+  (aprendidas()[id] || []).forEach(([nome, tier, via, regua]) => {
+    if (Q.lista.some(a => a.chaves.includes(normKey(nome))) || achaOutroJeito(nome, Q)) return;   // 24/12: a lista já tem, de outro jeito
+    const online = via === "wiki" || via === "ia";   // 30/11b: aprendida na régua antiga = no máximo ÉPICA. 24/12: e nunca acima do teto de resposta óbvia
+    Q.lista.push({ nome, en:null, chaves:[normKey(nome)], tier:Math.max(0, Math.min(regua === 2 || !online ? 5 : ON_SEMDADO, online ? tetoObvio(Q, nome) : 5, tier | 0)), dificil:false, i:Q.lista.length, via }); });
   QCACHE.set(id, Q); return Q;
 }
 const qTxt = Q => (CFG.lang === "en" && Q.en) || Q.q;
@@ -187,6 +189,23 @@ const NIVEL_IA = { common:0, rare:1, epic:2, mythic:3, legendary:4, ultra:5 };
 const ON_TETO = 3, ON_SEMDADO = 2, ON_TETO_IA = 4, ON_VIS = { pt:[1500, 500, 120], en:[15000, 5000, 1200] };
 function tierVisitas(l, p, teto = ON_TETO){ const v = Object.values((p && p.pageviews) || {}).filter(x => typeof x === "number" && x >= 0); if (v.length < 5) return ON_SEMDADO;
   const m = v.reduce((a, b) => a + b, 0) / v.length, L = ON_VIS[l] || ON_VIS.en; return m >= L[0] ? 0 : m >= L[1] ? 1 : m >= L[2] ? 2 : teto; }
+/* 24/12 (pedido do quito: resposta óbvia não pode dar raridade alta). Poucas visitas na Wikipédia não quer dizer resposta difícil: quase ninguém abre a página "Torta".
+   Então a raridade de quem veio da conferência (Wikipédia ou IA) tem um teto, o menor destes:
+   - a resposta é o começo de uma que já está na lista ("Torta" e "Torta de limão"): no máximo a raridade dela;
+   - nas perguntas do dia a dia (tags DIA_A_DIA): palavra muito usada = COMUM, usada = RARA, e o resto nunca passa de ÉPICA. FACIL = até que posição da lista de palavras mais usadas.
+   Em cultura, geografia e esporte vale só a primeira regra, porque lá palavra comum pode ser nome difícil (um filme chamado "Relva"). */
+const DIA_A_DIA = new Set("comida bebidas coisas bichos animais cotidiano natureza casa saude familia trabalho escola transito transporte profissoes lugares moda cores".split(" ")), FORA_DIA = new Set("geo geek esporte cidades historia".split(" "));
+const FACIL = [3000, 10000];
+function tetoObvio(Q, ...nomes){
+  let teto = 5; const d = DBY[Q.id], f = d && d.fonte, tags = (f && f.stop && DBY[f.stop] || Q).tags || [];
+  const ps = nomes.map(n => jeitos(n, false, false).inteiro[0]).filter(Boolean);
+  for (const a of Q.lista) { if (a.via || a.tier >= teto) continue; const x = jeitos(a.nome, false, false).inteiro[0]; if (x && ps.some(p => x === p || x.startsWith(p + " "))) teto = a.tier; }
+  if (!tags.some(t => DIA_A_DIA.has(t)) || tags.some(t => FORA_DIA.has(t))) return teto;
+  teto = Math.min(teto, 2);
+  for (const n of nomes) { const w = palsDe(n).filter(x => !MIOLO.has(x)); if (!w.length) continue;
+    const pior = Math.max(...w.map(postoPal)); teto = Math.min(teto, (pior < FACIL[0] ? 0 : pior < FACIL[1] ? 1 : 2) + (w.length > 1 ? 1 : 0)); }
+  return teto;
+}
 const parecido = (a, b) => { const x = normKey(a), y = normKey(b); return x && y && (x === y || x.includes(y) || y.includes(x) || dist(x, y) <= Math.max(2, Math.floor(Math.min(x.length, y.length) / 3))); };
 async function viaClaude(Q, t){
   const s = await Promise.race([pegaSample(), new Promise(r => setTimeout(() => r(null), 4000))]); if (!s) return null;
@@ -297,6 +316,7 @@ async function confereOnline(Q, v){
   const nv = NAO_VALE[Q.id] && getQ(NAO_VALE[Q.id]); if (nv && (acha(r.nome, nv) || acha(t, nv))) { NEG.add(k); return { ok:false, motivo:"nao" }; }   // 20/12: "que não seja um dos 12 apóstolos"
   const ja = acha(r.nome, Q) || (r.en && acha(String(r.en).replace(/\s*\(.*\)$/, ""), Q)) || acha(t, Q); if (ja) return { ok:true, a:ja };   // 30/11: confere também pelo nome em inglês da página
   const a = { nome:r.nome, en:null, chaves:[...new Set([normKey(r.nome), normKey(t)].filter(Boolean))], tier:r.tier, dificil:false, i:Q.lista.length, via:r.via };
+  a.tier = Math.min(a.tier, tetoObvio(Q, r.nome, t));   // 24/12
   Q.lista.push(a); aprende(Q.id, a); return { ok:true, a };
 }
 let QS = [];
@@ -367,8 +387,9 @@ function fonet(k){ let r = FON.get(k); if (r !== undefined) return r;
   if (FON.size < 20000) FON.set(k, r); return r; }
 // palavra que existe de verdade (lista de palavras do jogo), pra não "corrigir" uma palavra certa em outra
 // (PALSET = todas; PALCOM = as 20 mil mais usadas: quem digita uma dessas quis dizer ela mesma, não é erro de digitação)
-let PALSET = null, PALCOM = null;
-function carregaPal(){ PALSET = new Set(); PALCOM = new Set(); try { palavras("pt").forEach((w, i) => { const k = normKey(w); PALSET.add(k); if (i < 20000) PALCOM.add(k); }); } catch (e) {} }
+let PALSET = null, PALCOM = null, PALPOS = null;   // PALPOS = posição da palavra (no singular) na lista das mais usadas
+function carregaPal(){ PALSET = new Set(); PALCOM = new Set(); PALPOS = new Map(); try { palavras("pt").forEach((w, i) => { const k = normKey(w), u = umSo(k); PALSET.add(k); if (!PALPOS.has(u)) PALPOS.set(u, i); if (i < 20000) PALCOM.add(k); }); } catch (e) {} }
+const postoPal = w => { if (!PALPOS) carregaPal(); return PALPOS.get(w) ?? 1e9; };
 const palavraReal = k => { if (!PALSET) carregaPal(); return PALSET.has(k); };
 const palavraComum = k => { if (!PALCOM) carregaPal(); return PALCOM.has(k); };
 /* maiúscula, acento, hífen, espaço e pontuação não importam ("g shock" = "G-Shock" = "gshock"); artigo e plural também não.
@@ -395,14 +416,22 @@ const SINONIMO = { assistir:"ver", olhar:"ver", beber:"tomar", televisao:"tv", t
 const APOIO = new Set(["ir", "fazer", "ter", "usar", "jogar", "tomar", "ver", "dar", "ficar", "levar"]);
 const FEM_PROF = /^(profissoes|mx_prof_\w+)$/, FEM_BICHO = /^(am_animal|mamiferos|bi_zoo|bi_faunabr|mx_(fazenda|estimacao|savana|bicho_\w+|carnivoro|herbivoro))$/;
 const FEM_FIXO = { leoa:"leao", egua:"cavalo", cadela:"cao", cachorra:"cao", atriz:"ator", garconete:"garcom", juiza:"juiz", cirurgia:"cirurgiao", tecela:"tecelao", artesa:"artesao", escriva:"escrivao" };
-const CABECA = { mx_sopa:"sopa caldo creme", mx_bolo:"bolo torta", mx_suco:"suco", mx_molho:"molho", mx_energia:"energia", mx_pimenta:"pimenta", mx_lanche:"sanduiche pao", mx_com_banana:"bolo doce torta", cm_cha:"cha", cm_pao:"pao", cm_cafe:"cafe", cm_pizza:"pizza",
+const CABECA = { mx_sopa:"sopa caldo creme", mx_bolo:"bolo torta", mx_suco:"suco", mx_molho:"molho", mx_energia:"energia", mx_pimenta:"pimenta", mx_lanche:"sanduiche pao", cm_cha:"cha", cm_pao:"pao", cm_cafe:"cafe", cm_pizza:"pizza",
   cm_pastel:"pastel", sorvete:"sorvete", queijos:"queijo", mx_recheio_tapioca:"recheio", mx_museu:"museu", mx_lago:"lago", mx_ponte:"ponte", mx_deserto:"deserto", mx_vulcao:"vulcao monte", mx_cachoeira:"cachoeira catarata salto", mx_praia_br:"praia",
   mx_estadio:"estadio arena", mx_igreja:"igreja catedral basilica templo", mx_castelo_palacio:"castelo palacio", mx_torre:"torre", mx_ilha_br:"ilha", ilhas:"ilha", rios:"rio", mx_rio_mundo:"rio", montanhas:"monte pico morro serra", mx_parque_nacional:"parque",
   mx_universidade:"universidade", ci_vacinas:"vacina", ci_exames:"exame", mx_premio:"premio", hi_guerras:"guerra", hi_batalhas:"batalha", mx_tratado:"tratado", mx_teorema:"teorema formula regra", mx_lei_fisica:"lei efeito principio", ge_mares:"mar oceano golfo",
   mx_tipo_papel:"papel", mx_tipo_relogio:"relogio", mx_tipo_bolsa:"bolsa mala", mx_tipo_festa:"festa", mx_tipo_loja:"loja", mx_chapeu:"chapeu", co_tecidos:"tecido", mx_escola_samba:"escola", cm_biscoito:"biscoito bolacha", mx_sabor_bala:"bala", mx_sabor_chiclete:"chiclete" };
+/* 24/12 (o quito respondeu "torta" em "doce feito com maçã" e deu MÍTICA): nas perguntas "feito com X" o X pode faltar no fim: "torta" = "Torta de maçã".
+   O X sai do próprio texto da pergunta e só conta se pelo menos 4 respostas da lista acabam nele. */
+const COM_X = /^mx_(com_(batata|ovo|carne_moida|banana|queijo|chocolate|coco|mandioca|frango|carne_porco|tomate|morango|limao|maca|carne_boi)|frango|comida_milho|feito_(papel|vidro|plastico|couro|borracha|tecido|pedra|la|barro))$/;
+const NAO_X = new Set("cite comida doce bebida prato algo fruta feito feita ou outro tipo".split(" "));
+const palsDe = txt => String(txt).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").split(/[^a-z0-9]+/).filter(Boolean).map(umSo);
+function caudaDe(Q){ const n = new Map(), q = new Set(palsDe(Q.q).filter(w => w.length > 1 && !MIOLO.has(w) && !NAO_X.has(w)));
+  Q.lista.forEach(a => { const p = palsDe(a.nome), w = p[p.length - 1]; if (p.length > 1 && q.has(w)) n.set(w, (n.get(w) || 0) + 1); });
+  const c = new Set([...n].filter(x => x[1] >= 4).map(x => x[0])); if (Q.id === "mx_com_carne_moida") c.add("moida"); return c; }
 const umSo = w => w.length < 4 || w === "caos" || w === "chaos" ? w : /(oes|aes)$/.test(w) ? w.slice(0, -3) + "ao" : /ns$/.test(w) ? w.slice(0, -2) + "m" : /[aeo]is$/.test(w) && w.length > 4 ? w.slice(0, -2) + "l" : /[rz]es$/.test(w) ? w.slice(0, -2) : w.endsWith("s") ? w.slice(0, -1) : w;
 const masc = w => FEM_FIXO[w] || (/ora$/.test(w) ? w.slice(0, -1) : w.endsWith("a") ? w.slice(0, -1) + "o" : w);
-function jeitos(txt, troca, fem, cab){
+function jeitos(txt, troca, fem, cab, cauda){
   let p = String(txt).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\(.*?\)/g, " ").replace(/\+/g, "p").replace(/#/g, "sharp").replace(/video[ -]game/g, "videogame").split(/[^a-z0-9]+/).filter(Boolean);
   p = p.filter((w, i) => i === p.length - 1 || !MIOLO.has(w)).map(umSo);   // a última palavra fica: "vitamina E" não é "vitamina"
   if (troca) p = p.map(w => Object.prototype.hasOwnProperty.call(SINONIMO, w) ? SINONIMO[w] : w);
@@ -410,6 +439,7 @@ function jeitos(txt, troca, fem, cab){
   const com = [p.join(" ")], sem = [];
   if (troca && p.length > 1 && APOIO.has(p[0]) && p.slice(1).join("").length > 3) sem.push(p.slice(1).join(" "));
   if (troca && cab && p.length > 1 && cab.includes(p[0]) && p.slice(1).join("").length > 1) sem.push(p.slice(1).join(" "));
+  if (troca && cauda) { let f = p.length; while (f > 1 && (cauda.has(p[f - 1]) || (f < p.length && MIOLO.has(p[f - 1])))) f--; if (f < p.length && p.slice(0, f).join("").length > 2) sem.push(p.slice(0, f).join(" ")); }
   if (fem) [com, sem].forEach(l => l.push(...l.map(x => x.split(" ").map(masc).join(" "))));
   return { inteiro:com, semVerbo:sem };
 }
@@ -417,11 +447,11 @@ const INDJ = new WeakMap();   // índice de cada pergunta: feito uma vez, na pri
 function achaOutroJeito(input, Q){
   const d = DBY[Q.id], stop = !!(d && d.fonte && d.fonte.stop), base = stop ? d.fonte.stop : Q.id, prof = FEM_PROF.test(base), cab = Object.prototype.hasOwnProperty.call(CABECA, base) ? CABECA[base].split(" ") : null, bicho = FEM_BICHO.test(base);
   let ind = INDJ.get(Q);
-  if (!ind || ind.n !== Q.lista.length) { ind = { n:Q.lista.length, igual:new Map(), semVerbo:new Map() };
+  if (!ind || ind.n !== Q.lista.length) { ind = { n:Q.lista.length, igual:new Map(), semVerbo:new Map(), cauda:!stop && COM_X.test(base) ? caudaDe(Q) : null };
     const poe = (m, k, a) => { const b = m.get(k); if (!b || a.tier < b.tier) m.set(k, a); };
-    for (const a of Q.lista) for (const nome of [...(a.nomes || [a.nome]), a.en || ""]) { const j = jeitos(nome, !stop, prof, cab); j.inteiro.forEach(k => poe(ind.igual, k, a)); j.semVerbo.forEach(k => poe(ind.semVerbo, k, a)); }
+    for (const a of Q.lista) for (const nome of [...(a.nomes || [a.nome]), a.en || ""]) { const j = jeitos(nome, !stop, prof, cab, ind.cauda); j.inteiro.forEach(k => poe(ind.igual, k, a)); j.semVerbo.forEach(k => poe(ind.semVerbo, k, a)); }
     INDJ.set(Q, ind); }
-  const js = jeitos(input, !stop, prof || bicho, cab);
+  const js = jeitos(input, !stop, prof || bicho, cab, ind.cauda);
   // o verbo de apoio pode faltar de um lado só ("cinema" = "Ir ao cinema"); com verbos diferentes dos dois lados é outra coisa
   for (const [ks, m] of [[js.inteiro, ind.igual], [js.inteiro, ind.semVerbo], [js.semVerbo, ind.igual]]) for (const k of ks) { const r = m.get(k); if (r) return r; }
   return null;

@@ -156,7 +156,12 @@ Não "corrige" uma palavra que já existe em outra ("cadeia" não vira "cadeira"
 Outros jeitos de dizer a mesma coisa (23/12, função `achaOutroJeito`): singular = plural ("pássaro" = "Pássaros"); feminino = masculino nas
 profissões e nos bichos ("professora", "leoa"); palavra parecida ("assistir televisão" = "Ver TV", lista `SINONIMO`); verbo leve sobrando ou
 faltando ("ir ao cinema" = "Cinema", lista `APOIO`); e o nome da própria pergunta ("cebola" = "Sopa de cebola", lista `CABECA`).
+Nas perguntas "feito com X" (24/12, lista `COM_X`) o X pode faltar: "torta" = "Torta de maçã".
 Nas "Com a letra X" só vale singular/plural e feminino/masculino, pra ninguém trocar a letra com um sinônimo.
+
+Raridade de resposta que não está na lista (24/12, função `tetoObvio`): sai das visitas da página na Wikipédia, mas com teto. Nas perguntas do dia a dia,
+palavra muito usada = COMUM, usada = RARA e o resto no máximo ÉPICA. Em qualquer pergunta, quem é o começo de uma resposta da lista não passa da raridade dela.
+Vale também pras respostas já aprendidas no aparelho do jogador.
 
 ## Os arquivos de `js/` (na ordem em que carregam)
 | Arquivo | O que tem |
