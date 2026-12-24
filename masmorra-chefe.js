@@ -238,7 +238,7 @@
 
   // CENTÍMANO (hecatônquiro): dezenas de braços saindo dos lados e um cacho de cabecinhas no lugar da cabeça (24/12: mais bizarro, pedido do quito)
   const centimano = D => { const { px, oval, poli, bola, tubo, px2, oval2, poli2, tubo2, musc, musc2, pelo, fase, boca } = D;
-    const P = ["#4a1c24", "#86393c", "#bf5f56", "#e58673", "#f7ae96", "#ffd9c4"], F = [["#26101a", "#421b26", "#632c33", "#854142"], ["#34141e", "#5e2830", "#8a4341", "#b26053", "#cf7f6b"]], B = ["#4f2b10", "#87531c", "#c08530", "#ecb955", "#fff0b0"], PANO = VINHO, K = "#0b111c", w = fase ? 1 : -1;
+    const P = ["#2e1712", "#5a2f22", "#874a34", "#ad6a4b", "#cb8e6a", "#e4b591"], F = [["#190d0c", "#2e1814", "#47271e", "#613829"], ["#231310", "#42231b", "#643729", "#85503a", "#a3694d"]], B = ["#4f2b10", "#87531c", "#c08530", "#ecb955", "#fff0b0"], PANO = VINHO, K = "#0b111c", w = fase ? 1 : -1;
     // punho fechado, de frente: os quatro dedos dobrados e o polegar por cima
     const punho = (x, y, e, R, s) => { musc(x, y, 6 * e, 5.6 * e, R); for (let i = 0; i < 4; i++) { oval(x + (-4.2 + i * 2.8) * e, y - 2.2 * e, 1.7 * e, 3 * e, R[0]); bola(x + (-4.2 + i * 2.8) * e, y - 2.6 * e, 1.4 * e, 2.7 * e, R); } tubo([[x + s * 4.6 * e, y + 2.6 * e, 1.7 * e], [x - s * 1.6 * e, y + 1.6 * e, 1.5 * e]], R); };
     const aberta = (x, y, a, e, R) => { bola(x, y, 4.8 * e, 4.6 * e, R); for (let i = -1; i <= 2; i++) { const b = a + (i - .5) * .42, c = Math.cos(b), t = Math.sin(b); tubo([[x + c * 3 * e, y + t * 3 * e, 1.7 * e], [x + c * 9 * e, y + t * 9 * e, 1.2 * e]], R); } tubo([[x + Math.cos(a - 1.5) * 2 * e, y + Math.sin(a - 1.5) * 2 * e, 1.6 * e], [x + Math.cos(a - 1.1) * 7 * e, y + Math.sin(a - 1.1) * 7 * e, 1.2 * e]], R); };
@@ -252,24 +252,22 @@
       for (let i = 0; i < 8; i++) { const y = 36 + i * 11.6, v = w * (i % 2 ? -1 : 1); braco(s, 24, 62 + i * 5, 54 + ((i + l) % 2) * 5, y + 16, 78 + ((i * 3 + l) % 4) * 4, y + 3 + v, .84, F[1], (i + l) % 4 === 1 ? 1 : 0); }
       for (let i = 0; i < 5; i++) { const y = 62 + i * 14.4, v = w * (i % 2 ? 1 : -1); braco(s, 24, 72 + i * 7, 47 + (i % 2) * 4, y + 19, 71 + ((i * 2 + l) % 3) * 4, y + 9 + v, .98, P, (i + l) % 4 === 2 ? 1 : 0); } });
     // pernas grossas, pés descalços
-    tubo2([[15, 116, 16], [21, 133, 14.4], [23, 146, 10.6], [24, 158, 9]], P); musc2(22, 129, 9, 11, P); musc2(23, 143, 7, 5, P); [-1, 1].forEach(s => { musc(M + s * 27, 164, 14, 6.4, P); for (let i = 0; i < 5; i++) { musc(M + s * (17 + i * 5), 167 - (i > 3 ? 1 : 0), 3 - i * .1, 2.8, P); px(M + s * (17 + i * 5) - 1, 166.6, 2, 1.2, "#fff0e4"); } for (let i = 0; i < 2; i++) { px(M + s * 24 - 9.6, 153 + i * 4, 19, 2, B[0]); px(M + s * 24 - 9.6, 153 + i * 4, 19, 1, B[2 + i]); } });
+    tubo2([[15, 116, 16], [21, 133, 14.4], [23, 146, 10.6], [24, 158, 9]], P); musc2(22, 129, 9, 11, P); musc2(23, 143, 7, 5, P); [-1, 1].forEach(s => { musc(M + s * 27, 164, 14, 6.4, P); for (let i = 0; i < 5; i++) { musc(M + s * (17 + i * 5), 167 - (i > 3 ? 1 : 0), 3 - i * .1, 2.8, P); px(M + s * (17 + i * 5) - 1, 166.6, 2, 1.2, P[5]); } for (let i = 0; i < 2; i++) { px(M + s * 24 - 9.6, 153 + i * 4, 19, 2, B[0]); px(M + s * 24 - 9.6, 153 + i * 4, 19, 1, B[2 + i]); } });
     // tronco: peito, barriga em gomos, cicatrizes
     musc(M, 96, 30, 30, P); musc(M, 72, 39, 20, P); [90, 99, 108].forEach(y => musc2(7.4, y, 7.4, 4.8, P)); musc2(22, 97, 6, 10, P); musc2(17, 73 + (fase ? -.8 : 0), 18, 13, P); px(M - .7, 62, 1.4, 50, P[1]); oval2(23, 78, 2.2, 1.7, P[1]); oval(M, 114, 1.6, 2, P[0]);
-    [[-24, 66, 9, 4], [12, 70, 8, -3], [-12, 95, 6, 3], [20, 92, 7, 5]].forEach(([x, y, c, d]) => { for (let i = 0; i <= c; i++) px(M + x + i, y + d * i / c, 1, 1, "#a63a44"); [.25, .55, .85].forEach(t => px(M + x + c * t, y + d * t - 1.4, 1, 3.4, "#7d2733")); });
+    [[-24, 66, 9, 4], [12, 70, 8, -3], [-12, 95, 6, 3], [20, 92, 7, 5]].forEach(([x, y, c, d]) => { for (let i = 0; i <= c; i++) px(M + x + i, y + d * i / c, 1, 1, P[1]); [.25, .55, .85].forEach(t => px(M + x + c * t, y + d * t - 1.4, 1, 3.4, P[0])); });
     // tanga de pano rasgado, com cinto de bronze
     poli([[M - 32, 113], [M + 32, 113], [M + 37, 132], [M + 27, 129], [M + 21, 138], [M + 10, 133], [M + 3, 149], [M - 6, 143], [M - 12, 134], [M - 21, 139], [M - 27, 129], [M - 37, 133]], PANO[0]); poli([[M - 30, 115], [M + 30, 115], [M + 34, 129], [M + 26, 126], [M + 20, 134], [M + 9, 130], [M + 2, 145], [M - 5, 140], [M - 12, 131], [M - 20, 135], [M - 26, 126], [M - 34, 129]], PANO[2]); for (let i = -7; i <= 7; i++) poli([[M + i * 4, 116], [M + i * 4 + 1.6, 116], [M + i * 4.5 + 1.4, 127 + (i & 1) * 4], [M + i * 4.5, 129 + (i & 1) * 4]], PANO[i & 1 ? 1 : 4]);
     for (let i = -16; i <= 16; i++) { const y = 113 + (1 - (i / 16) ** 2) * 3; px(M + i * 2, y - 3, 2.2, 6.4, B[0]); px(M + i * 2, y - 2.2, 2.2, 4.6, i % 3 ? B[2] : B[3]); px(M + i * 2, y - 2.2, 2.2, 1, B[4]); } medalhao(D, M, 116, 7.4);
     // os dois braços gigantes, erguidos, com o muque estufado
     [-1, 1].forEach(s => { const X = v => M + s * v, v = w * s * .8; tubo([[X(33), 64, 15], [X(52), 56, 15], [X(69), 47, 11]], [P[0]]); tubo([[X(33), 64, 14], [X(52), 56, 14], [X(69), 47, 10]], P); musc(X(51), 49, 13, 11, P); musc(X(35), 62, 12, 12, P); tubo([[X(69), 48, 11.6], [X(67), 30, 12], [X(60), 11 + v, 7.6]], [P[0]]); tubo([[X(69), 48, 10.6], [X(67), 30, 11], [X(60), 11 + v, 6.6]], P); musc(X(71), 30, 6, 11, P); pulseira(D, X(60), 15 + v, 16.4, 7, true); punho(X(58), 1 + v, 1.8, P, s); [[44, 46], [47, 51], [58, 45]].forEach(([a, b]) => px(X(a) - 2, b, 5, .8, P[2])); });
     // pescoço largo e o cacho de cabeças: de trás pra frente, de cima pra baixo, cada uma com a sua cara
-    musc(M, 56, 23, 11, P); const PELES = [P, P, ["#43181f", "#773136", "#ad534c", "#d67765", "#ec9c86", "#fbcab3"]], TUFO = [["#241318", "#573039"], ["#3a1d1a", "#7a4534"], ["#6b5a58", "#d2c2b8"]];
-    const cab = (x, y, e, n) => { const R = PELES[n % 3], T = TUFO[(n * 7 + 1) % 3], jeito = (n * 5 + 2) % 6, ab = boca ? 1 : jeito === 1 ? .4 : 0, ol = ((n * 3) % 3 - 1) * .7 + (fase && n % 2 ? .7 : 0), t = (n % 2 ? 1 : -1) * (fase ? .5 : 0); y += t;
-      oval(x, y + .4, 6.4 * e, 7.6 * e, K); oval(x - 5.8 * e, y + .6, 1.6 * e, 2 * e, R[1]); oval(x + 5.8 * e, y + .6, 1.6 * e, 2 * e, R[1]); bola(x, y, 5.6 * e, 6.8 * e, R);
-      if (jeito === 0 || jeito === 3) { oval(x, y - 5 * e, 4.8 * e, 2.4 * e, T[0]); oval(x - 1 * e, y - 5.6 * e, 3 * e, 1.2 * e, T[1]); } if (jeito === 2) { tubo([[x, y - 6 * e, 1.4 * e], [x + 1.6 * e, y - 9.6 * e, .9 * e]], T); }
-      if (jeito === 3 || jeito === 5) { for (let i = -2; i <= 2; i++) poli([[x + (i * 1.9 - 1.3) * e, y + 3.6 * e], [x + (i * 1.9 + 1.3) * e, y + 3.6 * e], [x + i * 1.5 * e, y + (10 - Math.abs(i)) * e]], T[i & 1]); }
-      [-1, 1].forEach(s => { const gr = 1; oval(x + s * 2.3 * e, y - .8 * e, 1.95 * e * gr, 1.75 * e * gr, K); oval(x + s * 2.3 * e, y - .8 * e, 1.5 * e * gr, 1.35 * e * gr, "#fff3cf"); px(x + s * 2.3 * e - .6 + ol, y - 1.4 * e, 1.2, 1.5 * e, K); });
-      if (jeito % 2) poli2 && [-1, 1].forEach(s => poli([[x + s * .5 * e, y - 1.9 * e], [x + s * 4.6 * e, y - 4 * e], [x + s * 4.6 * e, y - 2.7 * e], [x + s * .7 * e, y - .9 * e]], T[0])); px(x - .7 * e, y + .3 * e, 1.5 * e, 1.7 * e, R[4]); px(x - 1 * e, y + 1.9 * e, 2 * e, .8, R[1]);
-      oval(x, y + (3.9 + ab * .7) * e, 2.7 * e, (.75 + ab * 1.6) * e, K); if (ab) { px(x - 1.8 * e, y + 3 * e, 3.6 * e, .9 * e, "#f6efd8"); } else if (jeito !== 5) px(x - 1.6 * e, y + 3.5 * e, 3.2 * e, .8, "#f6efd8"); };
+    musc(M, 56, 23, 11, P);
+    // cabeças de barro: sem cabelo nem dente, só a sombra do rosto, com os olhos e a boca vazios e pretos
+    const cab = (x, y, e, n) => { const t = (n % 2 ? 1 : -1) * (fase ? .5 : 0), jeito = (n * 5 + 2) % 4, gr = [1, .8, 1.15, .95][jeito], ab = boca ? 2.5 : [1.5, .8, 2, 1.1][jeito], V = "#0a0605"; y += t;
+      oval(x, y + .4, 6.4 * e, 7.7 * e, "#160b09"); oval(x - 5.8 * e, y + .6, 1.6 * e, 2 * e, P[1]); oval(x + 5.8 * e, y + .6, 1.6 * e, 2 * e, P[1]); bola(x, y, 5.6 * e, 6.9 * e, P);
+      [-1, 1].forEach(s => { oval(x + s * 2.4 * e, y - .9 * e, 2.2 * e, 2.2 * e, P[1]); oval(x + s * 3.6 * e, y + 2.6 * e, 1.1 * e, 1.7 * e, P[2]); oval(x + s * 2.4 * e, y - .6 * e, 1.55 * e * gr, 1.7 * e * gr, V); });   // órbita funda, bochecha chupada e o vazio do olho
+      px(x - .6 * e, y - 1 * e, 1.2 * e, 2.6 * e, P[4]); px(x + .4 * e, y - .4 * e, .8, 2 * e, P[1]); oval(x, y + 4 * e, 2.7 * e, (ab + .7) * e, P[1]); oval(x, y + 4.1 * e, 2.1 * e, ab * e, V); };
     let n = 0; [[4, 3, 12.6], [17, 4, 13], [31, 5, 12.8], [45, 4, 13.4]].forEach(([y, q, dx]) => { for (let i = 0; i < q; i++) { const o = i - (q - 1) / 2; cab(M + o * dx, y + Math.abs(o) * 1.8, 1.26, n++); } }); [[-28, 22], [28, 23], [-20, 9], [20, 8]].forEach(([x, y]) => cab(M + x, y, 1, n++));
     cab(M - 6.4, 53, 1.14, 9); cab(M + 7, 54, 1.14, 12); cab(M, 33, 1.72, 7);
   };
@@ -329,7 +327,7 @@
   };
   // os que só entram no sorteio da versão só de chefões (mas todo celular sabe desenhar: quem escolhe a versão é o líder)
   const NOVOS = [
-    { id: "ciclope", lg: 176, ag: 172, dy: 10, des: ciclope, luz: "150,240,220", olhos: [[88, 36, 12]] }, { id: "centimano", lg: 214, ag: 186, dy: 14, des: centimano, luz: "255,205,120", olhos: [[103, 47, 5], [111, 47, 5]] },
+    { id: "ciclope", lg: 176, ag: 172, dy: 10, des: ciclope, luz: "150,240,220", olhos: [[88, 36, 12]] }, { id: "centimano", lg: 214, ag: 186, dy: 14, des: centimano, luz: "255,205,120", olhos: [] },
     { id: "kitsune", lg: 190, ag: 170, dy: 8, des: kitsune, luz: "120,205,255", olhos: [[84, 71, 6], [106, 71, 6]] }, { id: "kappa", lg: 168, ag: 170, dy: 4, des: kappa, luz: "255,225,120", olhos: [[74, 50, 6], [95, 50, 6]] }];
   const LISTA = [{ id: "medusa", lg: 172, ag: 152, dy: 8, esc: 1.34, des: medusa, luz: "255,214,90", olhos: [[78, 44, 8], [94, 44, 8]] }, { id: "minotauro", lg: 160, ag: 168, dy: 7, des: minotauro, luz: "255,170,80", olhos: [[70, 42, 6], [90, 42, 6]] },
     { id: "ness", lg: 172, ag: 156, dy: 8, esc: 1.34, des: ness, luz: "150,255,230", olhos: [[74, 35, 8]] }].concat(window.MASM_VERSAO === "portas" ? [] : NOVOS);
