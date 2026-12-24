@@ -203,7 +203,7 @@ function masmAndar(g, r){   // andar novo: a sala do líder, todos lado a lado, 
   mode = RACE.fantasma ? "raceFantasma" : "porta"; RACE.portaT = performance.now();
   ["qp","bar","bSkip","masm"].forEach(id => show(id, false)); $("hDig").textContent = masmTopo();
   const jog = g.order.filter(u => pl[u]).map(u => { const c = oViva(lv, u, "c", g) || {}; return { u, nome:pl[u].name, eu:u === eu, vivo:vivo(u), ap:u === eu ? RACE.ap : (c.ap || null) }; });
-  MASM_CENA.andar({ andar:m.a, sala:m.s, vagas:m.vg, jogadores:jog, fimEscolha:performance.now() + Math.max(0, m.t - FB.now()), vidas, vidasMax:RACE.vidasMax || vidas, inf:!RACE.vid, chefe:m.hp ? { max:m.hp, hp:m.hv, dur:m.t - m.t0, tipo:m.bx, mesa:!!m.pk } : null, aoEscolher:i => masmEscolhe(i) });
+  MASM_CENA.andar({ andar:m.a, sala:m.s, vagas:m.vg, jogadores:jog, fimEscolha:performance.now() + Math.max(0, m.t - FB.now()), vidas, vidasMax:m.vm || RACE.vidasMax || vidas, inf:!RACE.vid, chefe:m.hp ? { max:m.hp, hp:m.hv, dur:m.t - m.t0, tipo:m.bx, mesa:!!m.pk } : null, aoEscolher:i => masmEscolhe(i) });
   try { document.activeElement.blur(); } catch (e) {}   // sem foco automático: um Enter atrasado não abre porta sozinho
   if (m.pk) return;
   if (m.hp) return masmLuta(m);
