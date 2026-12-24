@@ -15,10 +15,15 @@ i.vivo { color:#5fe36a; font-style:normal; }
   background:#241912e6; border:2px solid var(--line); box-shadow:4px 4px 0 #0008; padding:6px; display:flex; flex-direction:column; gap:5px; pointer-events:none; }
 #ladoPista.hide { display:none; }
 #ladoTopo { font-family:var(--display); font-size:10px; letter-spacing:1px; color:var(--amber); text-align:center; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+/* aviso da corrida (passou, foi passado, chegou ao núcleo): ocupa a linha de cima por uns segundos */
+#ladoTopo.aviso { font-size:12px; padding:3px 4px; margin:-3px 0; color:#120c08; background:var(--amber); }
+#ladoTopo.aviso.bom { background:#5fe36a; } #ladoTopo.aviso.ruim { background:#ff5a36; color:#fff; } #ladoTopo.aviso.nuc { background:#ffd257; }
+@media (prefers-reduced-motion:no-preference) { #ladoTopo.aviso { animation:ladoAviso .3s ease-out; } }
+@keyframes ladoAviso { from { transform:scale(1.12); opacity:0; } to { transform:none; opacity:1; } }
 #ladoC { flex:1; width:100%; min-height:0; image-rendering:pixelated; }
 @media (max-width:699px) {
   #ladoPista { left:8px; right:30px; width:auto; top:auto; bottom:calc(104px + env(safe-area-inset-bottom, 0px)); height:clamp(118px, 23vh, 170px); padding:4px; gap:3px; }
-  #ladoTopo { font-size:8px; }
+  #ladoTopo { font-size:9px; letter-spacing:0; } #ladoTopo.aviso { font-size:11px; }
 }
 @media (max-width:699px) and (max-height:600px) { #ladoPista { height:104px; } }
 
@@ -43,6 +48,10 @@ i.vivo { color:#5fe36a; font-style:normal; }
 #ladoFim li .q { display:flex; gap:2px; } #ladoFim li .q i { width:9px; height:9px; display:block; border:1px solid #120c08; }
 #ladoFim li .m { font-family:var(--display); font-size:11px; color:var(--amber); white-space:nowrap; }
 @media (max-width:420px) { #ladoFim li { grid-template-columns:2em 1fr auto; } #ladoFim li .q { display:none; } }
+
+#ladoFim .ladoEsp { margin:8px 0 0; font-size:.85em; color:#5fe36a; text-align:center; }
+/* embaixo do pódio: a resposta mais rara e quem chegou primeiro ao núcleo */
+#ladoResumo { display:grid; gap:4px; text-align:center; font-size:.85em; } #ladoResumo p { margin:0; line-height:1.4; } #ladoResumo b { color:var(--gold); font-weight:600; }
 
 /* botão na doca da tela inicial: divide a última linha com o Desafio Acadêmico */
 #v8dock .ladoDock { grid-column:span 4; flex-direction:row; justify-content:center; gap:10px; padding:9px 8px; border-color:#5fe36a; }

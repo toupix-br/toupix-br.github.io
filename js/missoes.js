@@ -44,7 +44,7 @@ const MISSOES = (() => {
 
   function confere() {   // paga o que ficou pronto, uma vez só
     if (!MISSOES_LIGADAS) return;
-    lista.forEach((m, i) => { if (m.tipo === "dia" && DAY && DAY.dia === hoje && DAY.done) S.p[i] = 1; });   // vale também pra quem já tinha cavado hoje
+    lista.forEach((m, i) => { if (m.tipo === "dia" && DAY && DAY.dia === hoje && DAY.done && !DAY.sala) S.p[i] = 1; });   // vale também pra quem já tinha cavado hoje
     const pagas = [];
     lista.forEach((m, i) => { if (!S.ok[i] && S.p[i] >= m.meta) { S.ok[i] = 1; pagas.push([tr("misFeita", { x:nome(m) }), m.premio, m.ic]); } });
     if (!S.ok[3] && feitas() === 3) { S.ok[3] = 1; pagas.push([tr("misTodas"), MISSAO_BONUS, "🎯"]); }

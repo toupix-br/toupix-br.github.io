@@ -16,14 +16,22 @@
     ladoHoje:"HOJE JÁ CAVARAM {n}", ladoNinguem:"Ninguém cavou ainda hoje. Você vai ser o primeiro!", ladoCarrega:"Vendo quem já cavou…",
     ladoOff:"Sem conexão com os outros agora: você cava do mesmo jeito, mas sozinho.", ladoVivo:"AO VIVO", ladoOffC:"👥 sem conexão: cavando sozinho", ladoVoce:"VOCÊ",
     ladoTopo:"👥 {n} · {v} ao vivo · você {p}º", ladoTopo1:"👥 só você por enquanto", ladoCardT:"OS OUTROS NESSA PERGUNTA", ladoNao:"não valeu",
-    ladoRank:"👥 LADO A LADO HOJE", ladoRankS:"⛏️ CORRIDA AO NÚCLEO", ladoAinda:"cavando…", ladoMais:"+{n} jogadores" });
+    ladoRank:"👥 LADO A LADO HOJE", ladoRankS:"⛏️ CORRIDA AO NÚCLEO", ladoAinda:"cavando…", ladoMais:"+{n} jogadores",
+    ladoTopoS:"você {p}º de {n} · faltam {m} m pro núcleo", ladoTopoN:"você {p}º de {n} · ☀️ passou do núcleo", ladoPassei:"▲ você passou {a}!", ladoPasseiN:"▲ você passou {n} de uma vez!", ladoPassou:"▼ {a} passou você!", ladoPassouN:"▼ {n} passaram você!",
+    ladoNuc1:"☀️ {a} chegou primeiro ao núcleo!", ladoNucEu1:"☀️ você chegou primeiro ao núcleo!", ladoNucEu:"☀️ você chegou ao núcleo!",
+    ladoEspera:"Esperando {a} terminar…", ladoEsperaN:"Esperando {a} terminarem…", ladoJaVem:"Todo mundo chegou! O pódio já vem…", ladoE:" e ", ladoSegue:"▼ CONTINUAR ({s})",
+    ladoMelhor:"Resposta mais rara", ladoPrim:"Primeiro no núcleo", ladoNinguemN:"Ninguém chegou ao núcleo (8.250 m) dessa vez" });
   Object.assign(STR.en, { ladoBtn:"SIDE BY SIDE DIG", ladoT:"👥 SIDE BY SIDE DIG",
     ladoDesc:"The same {q} prompts for everyone today, and you dig watching the others beside you. People who already played show up as <b>ghosts</b>, replaying their dig prompt by prompt along with you. People playing right now show up <b>live</b>. Each answer is only shown after you answer that same prompt.",
     ladoNomePh:"your name (others see it)", ladoGo:"DIG ▼", ladoCont:"RESUME ▼", ladoVer:"SEE THE RESULT", ladoErrNome:"TYPE YOUR NAME FIRST",
     ladoHoje:"{n} DUG TODAY", ladoNinguem:"Nobody dug yet today. You'll be the first!", ladoCarrega:"Checking who dug…",
     ladoOff:"Can't reach the others right now: you can still dig, just alone.", ladoVivo:"LIVE", ladoOffC:"👥 offline: digging alone", ladoVoce:"YOU",
     ladoTopo:"👥 {n} · {v} live · you're #{p}", ladoTopo1:"👥 just you so far", ladoCardT:"THE OTHERS ON THIS PROMPT", ladoNao:"missed",
-    ladoRank:"👥 SIDE BY SIDE TODAY", ladoRankS:"⛏️ RACE TO THE CORE", ladoAinda:"digging…", ladoMais:"+{n} players" });
+    ladoRank:"👥 SIDE BY SIDE TODAY", ladoRankS:"⛏️ RACE TO THE CORE", ladoAinda:"digging…", ladoMais:"+{n} players",
+    ladoTopoS:"you're #{p} of {n} · {m} m to the core", ladoTopoN:"you're #{p} of {n} · ☀️ past the core", ladoPassei:"▲ you passed {a}!", ladoPasseiN:"▲ you passed {n} at once!", ladoPassou:"▼ {a} passed you!", ladoPassouN:"▼ {n} passed you!",
+    ladoNuc1:"☀️ {a} reached the core first!", ladoNucEu1:"☀️ you reached the core first!", ladoNucEu:"☀️ you reached the core!",
+    ladoEspera:"Waiting for {a} to finish…", ladoEsperaN:"Waiting for {a} to finish…", ladoJaVem:"Everyone is done! Podium coming up…", ladoE:" and ", ladoSegue:"▼ CONTINUE ({s})",
+    ladoMelhor:"Rarest answer", ladoPrim:"First to the core", ladoNinguemN:"Nobody reached the core (8,250 m) this time" });
   const LADO_N = { pt:"LADO A LADO #{n}", en:"SIDE BY SIDE #{n}" };
 
   const meuId = (() => { let v = ler(K_ID, ""); if (!/^[a-z0-9]{10}$/.test(v)) { const A = "abcdefghijkmnpqrstuvwxyz23456789"; v = Array.from({ length:10 }, () => A[Math.random()*A.length | 0]).join(""); grava(K_ID, v); } return v; })();
@@ -54,6 +62,7 @@
   const ateAqui = (o, n) => (o.r || "").slice(0, n).split("");
   const fundoDe = (o, n) => ateAqui(o, n).reduce((s, c) => s + (c === "x" ? 0 : TIERS[+c].m), 0);
   const ptsDe = (o, n) => ateAqui(o, n).reduce((s, c) => s + (c === "x" ? 0 : TIERS[+c].pts), 0);
+  const NUCLEO = LAYERS.find(l => l.name === "CORE").from, CARTAO_S = 12, PODIO_MS = 6000;   // sala: quantos segundos o cartão espera antes de seguir sozinho e quanto a última cavada fica na tela antes do pódio
   const aoVivo = o => !o.f && window.FB && FB.now() - (o.t || 0) < 45000;
   const nomeDe = o => String(o.n || "?").slice(0, 15);
   const A = id => { let a = L.anim.get(id); if (!a) L.anim.set(id, a = {}); return a; };   // a animação de cada um (o Firebase troca os objetos a cada novidade)
@@ -77,7 +86,7 @@
     L.env = r; L.envF = feito; L.envT = agora;
     const a = E.log.map(l => l ? String((CFG.lang === "en" && l.ne) || l.n || "").replace(/\|/g, "/").slice(0, 40) : "").join("|").slice(0, L.sala ? 3000 : 400);
     if (L.sala) {   // na sala do Naja Party: vai pra live/<eu>/c (o mesmo lugar que a Masmorra usa; não precisa de regra nova)
-      const c = { g:L.sala.gid, d:E.score | 0, q:r, a, n:E.log.length, x:feito ? 1 : 0 }; try { const ap = masmAp(); if (ap) c.ap = ap; } catch (e) {}
+      const c = { g:L.sala.gid, d:E.score | 0, q:r, a, n:E.log.length, x:feito ? 1 : 0 }; if (!L.nu && fundoDoLog(E.log) >= NUCLEO) L.nu = FB.now(); if (L.nu) c.nu = L.nu; try { const ap = masmAp(); if (ap) c.ap = ap; } catch (e) {}
       FB.update(oRef(`${L.sala.code}/live/${ON.uid}`), { c }).catch(() => {}); return; }
     const rec = { n:L.nome, r, a, p:E.score | 0, f:feito, t:FB.now() }; try { const ap = masmAp(); if (ap) rec.ap = ap; } catch (e) {}
     FB.login().then(() => FB.set(FB.ref(`lado/${E.chave}/${meuId}`), rec)).catch(e => { console.warn("[lado] não gravou", e && e.message); });
@@ -155,7 +164,7 @@
     const r0 = race; race = true;   // "race" só durante o fim: sem curva da Cavada do Dia e sem o bônus de moedas do dia (esse é da Cavada do Dia)
     try { endGame0.apply(this, arguments); } finally { race = r0; }
     try { publica(); atualizaLista(); fimLista();
-      if (L.sala) { show("bAgain", false); show("bTour2", false); const es = $("eStats"); if (es) es.innerHTML = tr("cEnd"); } } catch (e) { console.error("[lado] fim", e); }
+      if (L.sala) { $("eScore").textContent = `${fmtL(fundoDoLog(log))} m`; show("bAgain", false); show("bTour2", false); const es = $("eStats"); if (es) es.innerHTML = tr("cEnd"); } } catch (e) { console.error("[lado] fim", e); }
   };
   const card0 = mostraCard;
   mostraCard = function(){ card0.apply(this, arguments); try { cardOutros(); } catch (e) { console.error("[lado] cartão", e); } };
@@ -173,10 +182,38 @@
       if (alvo !== a.para || k !== a.k) { a.de = a.d; a.para = alvo; a.t0 = agora + (novo ? Math.random()*350 : 0); a.dur = (1.3 + Math.sqrt(Math.abs(alvo - a.de) / 100)*.85)*1000; a.k = k; a.chega = 1; }
     });
     const vivos = Object.values(L.outros).filter(aoVivo).length, outros = Object.values(L.outros).filter(o => o && o.r != null);
+    if (L.sala && log.length === n) avisos(n);
+    if (mode === "card" && L.sala) cardOutros();   // alguém respondeu essa pergunta enquanto você lia o cartão: já aparece
+    if (L.avisoAte > agora || (L.sala && mode === "dig")) return;   // aviso na tela, ou caindo: a posição só muda quando chega
     const meus = fundoDoLog(log), pos = 1 + outros.filter(o => fundoDe(o, n) > meus).length;
     $("ladoTopo").innerHTML = outros.length ? tr("ladoTopo", { n:outros.length + 1, v:vivos, p:pos }) : tr("ladoTopo1");
+    if (L.sala && outros.length) $("ladoTopo").textContent = tr(meus >= NUCLEO ? "ladoTopoN" : "ladoTopoS", { p:pos, n:outros.length + 1, m:fmtL(NUCLEO - meus) });
     if (L.off) $("ladoTopo").textContent = tr("ladoOffC");
     if (mode === "end") fimLista();
+  }
+  // 24/12: a corrida avisa quem passou quem e quem chegou primeiro ao núcleo. Compara sempre na mesma pergunta (a que você já respondeu).
+  // Fica numa fila porque no celular a pista some enquanto o cartão está aberto: o aviso espera ela voltar.
+  function avisos(n){
+    const eu = fundoDoLog(log), passei = [], passou = [], poe = (txt, cls) => { L.avisos = L.avisos.concat({ txt, cls }).slice(-2); };
+    Object.entries(L.outros).forEach(([id, o]) => { if (!o || o.r == null) return; const d = Math.sign(fundoDe(o, n) - eu), antes = L.rel[id];
+      if (d) { if (n > 1 && antes === 1 && d < 0) passei.push(o); if (n > 1 && antes === -1 && d > 0) passou.push(o); L.rel[id] = d; } });
+    if (passou.length) poe(passou.length > 1 ? tr("ladoPassouN", { n:passou.length }) : tr("ladoPassou", { a:nomeDe(passou[0]) }), "ruim");
+    if (passei.length) poe(passei.length > 1 ? tr("ladoPasseiN", { n:passei.length }) : tr("ladoPassei", { a:nomeDe(passei[0]) }), "bom");
+    const la = Object.values(L.outros).filter(o => o && o.nu).sort((a, b) => a.nu - b.nu)[0];
+    if (eu >= NUCLEO && !L.nucEu) { L.nucEu = true; const prim = !la || (L.nu && L.nu <= la.nu); poe(tr(prim ? "ladoNucEu1" : "ladoNucEu"), "nuc"); if (prim) L.nucJa = true; }
+    else if (la && !L.nucJa) { L.nucJa = true; poe(tr("ladoNuc1", { a:nomeDe(la) }), "nuc"); }
+  }
+  function mostraAviso(agora){   // chamado só com a pista na tela
+    if (L.avisoAte > agora) return; const t = $("ladoTopo"), a = L.avisos.shift();
+    if (a) { L.avisoAte = agora + 2800; t.textContent = a.txt; t.className = "aviso " + a.cls; try { a.cls === "ruim" ? SOM.tique(true) : SOM.passou(); } catch (e) {} }
+    else if (L.avisoAte) { L.avisoAte = 0; t.className = ""; atualizaLista(); }
+  }
+  // na sala o cartão não fica parado pra sempre: segue sozinho depois de CARTAO_S segundos, pra ninguém segurar a turma
+  function cartaoAnda(){
+    if (!L.sala || mode !== "card") { L.cardT = 0; return; }
+    const b = $("bNext"), agora = performance.now(); if (!L.cardT) { L.cardT = agora; L.cardTxt = b.textContent; }
+    const resta = Math.ceil(CARTAO_S - (agora - L.cardT) / 1000); if (resta <= 0) { L.cardT = 0; b.click(); return; }
+    b.textContent = qi < QS.length - 1 ? tr("ladoSegue", { s:resta }) : `${L.cardTxt} (${resta})`;
   }
   function escolhidos(max){
     const lista = Object.entries(L.outros).filter(([, o]) => o && o.r != null).map(([id, o]) => ({ id, o }));
@@ -198,6 +235,7 @@
     const box = $("ladoPista"), estreito = innerWidth < 700;
     const mostra = started && mode !== "title" && mode !== "end" && mode !== "up" && !(estreito && (mode === "card" || mode === "land")) && !document.querySelector("#menu:not(.hide), #cfg:not(.hide), #v6loja:not(.hide)");
     box.classList.toggle("hide", !mostra); if (!mostra) return;
+    if (L.sala) mostraAviso(performance.now());
     const c = $("ladoC"), r = c.getBoundingClientRect(); if (r.width < 40 || r.height < 40) return;
     const dpr = Math.min(2, window.devicePixelRatio || 1), Wc = Math.round(r.width), Hc = Math.round(r.height);
     if (c.width !== Wc*dpr || c.height !== Hc*dpr) { c.width = Wc*dpr; c.height = Hc*dpr; }
@@ -339,11 +377,13 @@
     if (!L.on) return; let box = $("ladoFim");
     if (!box) { box = document.createElement("div"); box.id = "ladoFim"; $("eRank").after(box); }
     const eu = { nome:L.nome, p:score, m:fundoDoLog(L.E.log), r:L.E.log.map(l => l ? String(l.t) : "x").join(""), eu:true, f:true };
-    const todos = [eu].concat(Object.values(L.outros).filter(o => o && o.r != null).map(o => ({ nome:nomeDe(o), p:ptsDe(o, nQ()), m:fundoDe(o, nQ()), r:o.r, vivo:aoVivo(o), f:o.f })))
+    const todos = [eu].concat(Object.values(L.outros).filter(o => o && o.r != null).map(o => ({ nome:nomeDe(o), p:ptsDe(o, nQ()), m:fundoDe(o, nQ()), r:o.r, vivo:aoVivo(o), f:o.f, k:o.r.length })))
       .sort((a, b) => b.m - a.m || b.p - a.p || (a.eu ? -1 : b.eu ? 1 : 0));
     const k = todos.findIndex(x => x.eu), mostra = todos.slice(0, 8); if (k >= 8) mostra.push(todos[k]);
     const quad = r => [...r].map(c => { const T = c === "x" ? null : TIERS[+c]; return `<i style="background:${!T ? "#120c08" : T.col === "rainbow" ? "linear-gradient(135deg,#ff4d6d,#ffd257,#86c24f,#4c8dff,#a35cff)" : T.col}"></i>`; }).join("");
-    box.innerHTML = `<div class="ladoRT">${tr(L.sala ? "ladoRankS" : "ladoRank")}</div><ol>` + mostra.map(x => `<li class="${x.eu ? "eu" : ""}"><b>${todos.indexOf(x) + 1}º</b><span class="nm">${x.vivo ? '<i class="vivo">●</i> ' : ""}${esc2(x.eu ? `${x.nome} (${tr("ladoVoce").toLowerCase()})` : x.nome)}</span><span class="q">${quad(x.r)}</span><span class="m">${x.f ? fmtL(x.m) + " m" : tr("ladoAinda")}</span></li>`).join("") + "</ol>";
+    box.innerHTML = `<div class="ladoRT">${tr(L.sala ? "ladoRankS" : "ladoRank")}</div><ol>` + mostra.map(x => `<li class="${x.eu ? "eu" : ""}"><b>${todos.indexOf(x) + 1}º</b><span class="nm">${x.vivo ? '<i class="vivo">●</i> ' : ""}${esc2(x.eu ? `${x.nome} (${tr("ladoVoce").toLowerCase()})` : x.nome)}</span><span class="q">${quad(x.r)}</span><span class="m">${x.f ? fmtL(x.m) + " m" : L.sala ? `⛏️ ${x.k}/${nQ()}` : tr("ladoAinda")}</span></li>`).join("") + "</ol>";
+    if (L.sala) { const p = document.createElement("p"), fal = todos.filter(x => !x.f).map(x => x.nome); p.className = "ladoEsp";   // quem terminou sabe por quem está esperando
+      p.textContent = !fal.length ? tr("ladoJaVem") : fal.length === 1 ? tr("ladoEspera", { a:fal[0] }) : tr("ladoEsperaN", { a:fal.length > 3 ? fal.length : fal.slice(0, -1).join(", ") + tr("ladoE") + fal[fal.length - 1] }); box.appendChild(p); }
   }
 
   /* ---------- 16/12 (pedido do quito): o mesmo modo dentro do NAJA PARTY, numa sala, todo mundo ao mesmo tempo ----------
@@ -384,7 +424,7 @@
       const pl = ON.room.players || {}, lv = ON.room.live || {}, aqui = g.order.filter(u => pl[u]);
       const todos = aqui.length && aqui.every(u => (oViva(lv, u, "c", g) || {}).x), estourou = FB.now() > g.t0 + (g.ids || []).length*((g.cfg.tempo || 25) + 40)*1000;
       if (!todos) ON.ladoTodosT = 0; else if (!ON.ladoTodosT) ON.ladoTodosT = performance.now();
-      if ((todos && performance.now() - ON.ladoTodosT > 3500) || estourou) FB.update(oGame(), { phase:"fim" }); };   // 3,5 s pra todo mundo ver a própria cavada antes do pódio
+      if ((todos && performance.now() - ON.ladoTodosT > PODIO_MS) || estourou) FB.update(oGame(), { phase:"fim" }); };   // um tempinho pra todo mundo ver a própria cavada antes do pódio
     const limpa0 = oLimpaCena;
     oLimpaCena = function(){ if (L.sala) salaSai(); return limpa0.apply(this, arguments); };
   } catch (e) { console.error("[lado] Naja Party", e); }
@@ -392,16 +432,17 @@
     const g = r.game, eu = ON.uid, pl = r.players || {}, lv = r.live || {};
     if (!ON.jogo || !L.sala || L.sala.gid !== g.gid) { ON.jogo = true; oEntraCena(); salaEntra(g); }
     const o = {}; g.order.forEach(u => { if (u === eu || !pl[u]) return; const c = oViva(lv, u, "c", g) || {};
-      o[u] = { n:pl[u].name, r:String(c.q || ""), a:String(c.a || ""), p:c.d || 0, f:!!c.x, t:FB.now(), ap:c.ap || null }; });
+      o[u] = { n:pl[u].name, r:String(c.q || ""), a:String(c.a || ""), p:c.d || 0, f:!!c.x, nu:c.nu || 0, t:FB.now(), ap:c.ap || null }; });
     L.outros = o; atualizaLista();
   }
   function salaEntra(g){
     L.sala = { code:ON.code, gid:g.gid }; L.on = true; L.nome = (((ON.room || {}).players || {})[ON.uid] || {}).name || tr("ladoVoce"); L.off = false; L.env = ""; L.envF = false; L.envT = 0; L.anim.clear(); L.cols = []; L.outros = {};
+    L.nu = 0; L.nucEu = false; L.nucJa = false; L.avisos = []; L.avisoAte = 0; L.rel = {}; L.cardT = 0; $("ladoTopo").className = "";
     L.velho = { day:DAY, key:KEY.dia, tempo:CFG.tempo, s:{ pt:[STR.pt.dailyN, STR.pt.v6Img1], en:[STR.en.dailyN, STR.en.v6Img1] } };
     STR.pt.dailyN = STR.pt.v6Img1 = SALA_N.pt; STR.en.dailyN = STR.en.v6Img1 = SALA_N.en;
-    KEY.dia = "digLadoSala"; L.E = { dia:hoje, ids:g.ids || [], log:[], score:0, done:false, pend:null, prazo:0 }; DAY = L.E; CFG.tempo = (g.cfg && g.cfg.tempo) || 25;
+    KEY.dia = "digLadoSala"; L.E = { dia:hoje, ids:g.ids || [], log:[], score:0, done:false, pend:null, prazo:0, sala:true }; DAY = L.E; CFG.tempo = (g.cfg && g.cfg.tempo) || 25;
     document.body.classList.add("lado"); document.body.classList.toggle("ladoMuitas", L.E.ids.length > 10);
-    clearInterval(L.tick); L.tick = setInterval(() => { publica(); if (mode !== "end") atualizaLista(); }, 1000);
+    clearInterval(L.tick); L.tick = setInterval(() => { publica(); if (mode !== "end") atualizaLista(); cartaoAnda(); }, 1000);
     cancelAnimationFrame(L.raf); L.raf = requestAnimationFrame(pinta);
     if (!g.order.includes(ON.uid)) { mode = "velEsp"; $("cdown").innerHTML = tr("rSpect"); show("cdown", true); return; }
     free = false; comp = false; race = false; QS = L.E.ids.map(getQ).filter(Boolean); log = []; score = 0; qi = -1; buildSquares();
@@ -413,10 +454,22 @@
     if (v) { DAY = v.day; KEY.dia = v.key; CFG.tempo = v.tempo; [STR.pt.dailyN, STR.pt.v6Img1] = v.s.pt; [STR.en.dailyN, STR.en.v6Img1] = v.s.en; }
     document.body.classList.remove("lado", "ladoMuitas"); const f = $("ladoFim"); if (f) f.remove(); show("bAgain", true); show("bTour2", true); L.outros = {};
   }
-  function salaFim(r){   // o ranking final da sala: usa a tela de fim de sempre, com os pontos de cada um
-    const g = r.game, lv = r.live || {}, pts = {}; g.order.forEach(u => { const c = u === ON.uid && L.sala ? { d:score } : oViva(lv, u, "c", g); if (c && c.d) pts[u] = c.d; });
-    oFimTela({ ...r, game:{ ...g, modo:"vel1", pts } });
+  // o ranking final da sala: a tela de fim de sempre, por metros (é o que a pista mostrou), com a resposta mais rara e quem chegou primeiro ao núcleo
+  function salaFim(r){
+    const g = r.game, lv = r.live || {}, pl = r.players || {}, metros = {}, meu = L.sala && L.E ? L.E : null; let raro = null, prim = null;
+    g.order.forEach(u => { const c = oViva(lv, u, "c", g); if (!c) return;
+      const q = u === ON.uid && meu ? meu.log.map(l => l ? String(l.t) : "x").join("") : String(c.q || ""), a = String(c.a || "").split("|"), nome = (pl[u] || {}).name || "?";
+      metros[u] = fundoDe({ r:q }, q.length);
+      [...q].forEach((t, i) => { if (t !== "x" && a[i] && (!raro || +t > raro.t)) raro = { t:+t, a:a[i], nome }; });
+      if (c.nu && (!prim || c.nu < prim.t)) prim = { t:c.nu, nome }; });
+    oFimTela({ ...r, game:{ ...g, metros } });
+    let box = $("ladoResumo"); if (!box) { box = document.createElement("div"); box.id = "ladoResumo"; $("oFimList").after(box); }
+    const T = raro && TIERS[raro.t], rb = T && T.col === "rainbow";
+    box.innerHTML = (raro ? `<p>💎 ${tr("ladoMelhor")}: <b class="${rb ? "rainbow" : ""}"${rb ? "" : ` style="color:${T.col}"`}>${L10("tiers")[raro.t]}</b> “${esc2(raro.a)}” · ${esc2(raro.nome)}</p>` : "")
+      + `<p>☀️ ${prim ? `${tr("ladoPrim")}: <b>${esc2(prim.nome)}</b>` : tr("ladoNinguemN")}</p>`;
   }
+  const fimTela0 = oFimTela;
+  oFimTela = function(r){ if (r.game.modo !== "lado") { const b = $("ladoResumo"); if (b) b.remove(); } return fimTela0.apply(this, arguments); };
 
   try { monta(); traduz(); } catch (e) { console.error("[lado]", e); }
   window.LADO = { abre, _L:L, perguntas };
