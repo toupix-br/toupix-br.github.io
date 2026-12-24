@@ -603,6 +603,9 @@
     }).then(() => { FECHADO = true; quadroParado(CA.getContext("2d"), performance.now()); });
   }
 
+  // FIM na versão só de chefões: não tem porta na sala, então ela só escurece (dura mais que a espera do oFimTela, que tira a cena)
+  const apaga = () => { ESCOLHA = null; return OP.reduz ? Promise.resolve() : anima(1700, (g, f) => { quadroParado(g, performance.now()); g.fillStyle = `rgba(0,0,0,${Math.min(1, f * 1.15) * 0.8})`; g.fillRect(0, 0, W, H); }); };
+
   // ENTRADA: a toupeira sobe do monte de terra, olha o castelo e entra pelo portão
   /* ---------- ENTRADA (07/12): floresta de dia → portão → elevador descendo; e a descida curta entre andares ---------- */
   let ENT = null;
@@ -990,6 +993,6 @@
 
   window.MASM_CENA = { SALAS, salaDoAndar, danoDaSala, layout, portaNoPonto, fileiraCoracoes,
     opcoes, monta: montaComEntrada, mostra: on => { mostra(on); if (on) liga(); }, ativa, redimensiona, desenhaSala, desenhaCastelo,
-    novaPartida, portas, abre, dano, fecha, entrada, assistir, para, sala: () => SALA_ATUAL,
+    novaPartida, portas, abre, dano, fecha, apaga, entrada, assistir, para, sala: () => SALA_ATUAL,
     ladoLivre, chefeTopo, chefeVida, chefeGolpe, chefeCai, chefeFim, chefeVolta, chefeRodada, chefeAtaca, chefeMira, chefeGelo, chefeDiz, andar, estado, evento, passa, juntos, quadroJuntos: () => quadroJuntos(), desce, lugaresElevador, tipo: () => CENA.tipo };
 })();
