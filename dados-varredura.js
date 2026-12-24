@@ -1638,6 +1638,244 @@ am_hobby
 +r Ver televisão|ver tv; Jogar no celular
 mx_quintal
 +r Casa de cachorro|casinha de cachorro
+
+# ---- 24/12: respostas óbvias que estavam com raridade alta demais
+frutosmar
+>e Percebe
+cm_bombom
+>e Sensação
+cm_cortecarne
+>e Pescoço
+>r Miolo
+cm_comidarua
+>r Caldo
+cm_pizza
+>e Tomate seco; Doce de leite
+cm_pastel
+>e Quatro queijos; Tomate seco; Carne de sol; Peito de peru
+cm_junina
+>r Doce de leite; Chocolate quente; Bolo de amendoim
+>e Bom-bocado; Pão de milho; Doce de batata-doce
+cm_natal
+>r Vinho quente; Chocolate quente; Bolo-rei
+>e Pão de mel
+cm_feijoada
+>r Joelho de porco; Pele de porco; Cheiro-verde
+>e Pimenta-do-reino
+cm_nordeste
+>e Bolo de milho; Tapioca de coco; Feijão de corda; Carne de bode
+co_pecascarro
+>r Rádio; Tapete; Pisca
+co_emojis
+>r Borboleta
+>e Tomate
+co_moradias
+>r Hotel; Vila
+co_mochila
+>r Guarda-chuva
+co_bolso
+>e Baralho de cartas; Clipe de papel; Lanterna pequena
+co_praia
+>r Castelo de areia
+>e Óleo de coco; Rede de vôlei
+co_banheiro
+>r Pano de chão
+co_vendepraia
+>r Cachorro-quente; Cadeira de praia
+co_circo
+>r Cachorro-quente; Maçã do amor
+co_saladeaula
+>r Mapa do Brasil; Lista de presença; Dever de casa
+>e Caixa de som
+co_hospital
+>e Bolsa de sangue; Banco de sangue
+co_aviao
+>e Apoio de braço; Luz de leitura; Cartão de segurança
+co_salao
+>r Corte de cabelo
+co_brincadeiras
+>e Futebol de rua; Bate-mão
+co_brinquedos
+>e Gira-gira
+co_comodos
+>e Sala de jogos; Sala de cinema; Quarto do bebê; Quarto de empregada
+moveis
+>r Sofá-cama
+frutas
+>e Banana-ouro
+mx_estimacao
+>r Ovelha; Burro
+>e Abelha
+mx_suco
+>e Tomate; Chá gelado
+mx_padaria
+>e Bauru; Mil-folhas; Pão de milho; Pão de coco; Pão de mel
+>r Bomba de chocolate
+mx_bolo
+>r Bolo de maracujá; Bolo gelado; Bolo de café; Bolo de amendoim
+>e Bolo de tapioca; Bolo de batata-doce; Bolo de abóbora; Bolo de mel
+mx_frango
+>e Frango com batata
+mx_inverno
+>r Meia-calça; Café quente
+>e Leite quente; Saco de dormir
+mx_rodas
+>r Carro de polícia
+>e Carro-forte; Carro de boi
+mx_pirata_coisa
+>r Faca; Navio fantasma
+>e Machado; Caribe; Porto; Bandeira negra
+mx_castelo
+>r Passagem secreta
+>e Biblioteca; Machado
+mx_halloween
+>r Cavaleiro sem cabeça; Lanterna de abóbora
+mx_pascoa
+>r Fantasia de coelho
+mx_feira
+>r Caju
+>e Lula; Meia
+mx_aeroporto
+>r Conexão
+>e Visto; Terminal de cargas; Hotel do aeroporto
+mx_cinema_coisa
+>r Meia-entrada; Pré-estreia
+>e Mostra; Maratona de filmes; Festival de cinema
+mx_biblioteca
+>r Clube do livro
+>e Arquivo; Jornal antigo; Código de barras; Seção infantil
+mx_parque
+>e Palco; Leitura; Quero-quero
+mx_quente
+>r Estrela
+>e Núcleo da Terra
+mx_gelado
+>e Pasta de dente
+mx_ingrediente_bolo
+>e Batata-doce; Pasta americana; Fermento biológico; Pasta de amendoim
+mx_preto
+>r Morcego; Sombra; Pantera
+>e Mar Negro; Diamante negro; Caixa-preta; Areia preta
+mx_azul
+>e Fusca azul; Bandeira da Argentina; Carteira de trabalho; Azul-marinho; Bandeira de Israel; Camisa da França
+mx_branco
+>r Cavalo branco; Sal grosso
+>e Tigre-branco; Leão-branco; Copo-de-leite; Algodão-doce branco
+mx_voa
+>e Dente-de-leão
+mx_marrom
+>r Café com leite
+>e Outono
+mx_floresta
+>r Pau-brasil
+>e Carvalho
+mx_pernas
+>e Mesa de bar
+mx_camelo
+>e Extensão
+mx_comprido
+>r Vestido de noiva
+mx_enorme
+>r Problema
+>e Dívida; Amor de mãe; Bandeira gigante
+mx_minusculo
+>e Mini-pizza
+mx_shopping
+>r Loja de presentes; Loja de games
+mx_cinza
+>e Segunda-feira
+mx_coleciona
+>e Carro antigo; Rádio antigo; Câmera antiga; Máquina de escrever
+mx_acalma
+>r Contar até dez
+mx_faz_bem
+>r Banho quente
+mx_troca_tempo
+>e Turno
+mx_delegacia_tribunal
+>e Visita
+mx_mar
+>e Lula-gigante; Peixe-lua; Peixe-leão
+mx_fundo_mar
+>e Lula-gigante
+antartida
+>e Estrela-do-mar
+am_viagem
+>e Guarda-sol; Cadeira de praia; Ferro de passar; Receita médica; Máscara de dormir
+am_rua
+>r Árvore de Natal; Carro de som; Feira livre
+>e Cerca elétrica; Bloco de carnaval; Posto policial; Carro-forte
+am_lugar
+>r Pronto-socorro
+>e Santa Casa; Casa de câmbio; Loja de tecidos
+am_presente
+>r Kit de ferramentas; Relógio de parede
+>e Jogo de taças; Jogo de chá; Uniforme de time; Globo de neve
+am_animal
+>r Estrela-do-mar
+>e Tartaruga-gigante; Leão-branco; Elefante-africano; Rinoceronte-branco; Rola
+am_planta
+>r Coco-verde
+>e Banana-ouro
+am_casa
+>r Sofá-cama; Bicicleta elétrica
+>e Sala de jogos; Quarto do bebê; Sala de cinema; Limpa-pisos
+am_bebida
+>e Chá de rosa
+am_doce
+>e Bolo de mandioca
+am_comida
+>e Bolo de mandioca; Frango ao molho pardo
+
+# ---- 24/12: o que faltava nas "feito com X" (os pratos mais lembrados)
+mx_com_maca
++r Biscoito; Pudim; Mousse; Rosca; Pão de maçã; Cupcake; Gelatina; Pavê; Gelinho; Brownie; Refrigerante; Croissant; Folhado; Doce em calda; Brigadeiro; Bombom; Rocambole; Charlotte; Farofa de maçã; Maionese; Maçã frita; Maçã com chocolate; Maçã recheada; Barra de cereal; Cookie; Tapioca; Pizza doce; Milkshake; Churros
++e Quiche; Clafoutis; Empada; Rabanada; Granita; Licor; Kuchen
+mx_com_banana
++r Bala; Pizza; Rosca; Geleia; Strudel; Suco; Brownie; Cupcake
++e Rabanada; Waffle; Fondue; Nhoque; Purê; Sushi doce; Cheesecake; Bombom
+mx_com_morango
++r Fondue; Biscoito; Pizza doce; Espetinho; Refrigerante; Bolacha recheada; Donut; Chocolate; Suspiro; Taça da felicidade
++e Mochi; Petit gateau; Vinho; Licor; Chá; Barra de cereal; Croissant; Charlotte; Palha italiana
+mx_com_limao
++r Gelatina; Refrigerante; Trufa; Cookie; Tempero; Cupcake; Drops; Pirulito; Maionese; Raspadinha
++e Rocambole; Macaron; Muffin; Licor; Alfajor; Bombom; Tartelete; Churrasco; Marinada; Pizza doce; Iogurte; Risoto; Chiclete; Lemon pepper
+mx_com_chocolate
++r Biscoito; Croissant; Muffin; Alfajor; Sonho; Pizza doce; Rocambole; Bem-casado; Nutella; Tapioca; Vitamina; Iogurte
++e Macaron; Licor; Marshmallow; Pastel; Barra de cereal; Naked cake; Opera; Danette; Sundae; Cheesecake; Carolina
+mx_com_coco
++r Cuscuz; Bombom; Brigadeiro; Peixe; Rosca; Vitamina; Pé de moleque; Maria-mole; Chocolate
++e Trufa; Alfajor; Rocambole; Curry; Panqueca; Crepe; Rabanada; Gelatina; Mingau; Cupcake; Smoothie; Geladinho; Bem-casado; Licor; Sopa
+mx_com_batata
++r Estrogonofe; Lasanha de batata; Bacalhau
++e Moussaka; Raclette; Pastel; Pizza; Curry; Vodka; Smiles; Batata souflê|batata suflê; Fricassê
+mx_com_ovo
++r Pão; Macarrão; Torta; Sanduíche; Crepioca; Ovos nevados; Virado à paulista; Pão com ovo; Misto-quente
++e Lámen; Frittata; Tortilha; Tamagoyaki; Bauru; Croque-madame; Bibimbap; Pizza portuguesa; Bolovo
+mx_com_queijo
++r Hambúrguer; Coxinha; Batata; Nhoque; Sanduíche; Cachorro-quente; Sopa; Molho; Ravioli; Cheetos; Doritos; Pipoca; Enroladinho; Croissant
++e Suflê; Strudel; Taco; Burrito; Croquete; Cannoli; Arancini; Moussaka; Salgado; Kibe com queijo; Espetinho; Rondelli
+mx_com_frango
++r Estrogonofe; Pizza; Esfiha; Milanesa; Yakisoba; Espetinho; Churrasco; Macarrão; Tapioca; Curry; Kebab; Salada Caesar
++e Ramen; Teriyaki; Crepe; Omelete; Quiche; Arroz de forno; Xinxim; Vatapá; Tikka masala; Bolovo; Rondelli; Nhoque; Suflê; Calzone; Pão; Enroladinho; Torta salgada
+mx_com_carne_moida
++r Macarrão; Nhoque; Cachorro-quente; Polenta; Omelete; Charuto; Purê
++e Rondelli; Steak tartare; Tortilha; Quesadilla; Guioza; Buraco quente; Mandioca; Vaca atolada; Pão; Crepe; Repolho; Madalena
+mx_com_tomate
++r Macarrão; Omelete; Estrogonofe; Cachorro-quente; Risoto; Farofa; Pão; Panqueca; Nhoque; Peixe
++e Focaccia; Ceviche; Curry; Kebab; Espetinho; Esfiha; Pastel; Calzone; Kafta; Salsa; Sardinha; Sardella; Cuscuz
+mx_comida_milho
++r Sorvete; Salada; Suco; Torta; Pastel; Salgadinho; Milho assado; Pudim; Farofa; Empada; Risoto; Pizza; Estrogonofe; Farinha; Picolé; Fandangos; Cheetos; Maisena; Salpicão
++e Mousse; Esquite; Whisky; Omelete; Quiche; Cookie; Panqueca; Xarope; Óleo; Cereal; Biju
+mx_com_mandioca
++r Bobó; Pudim; Coxinha; Sopa; Torta; Carne seca; Sequilho; Broa; Goma; Cuscuz
++e Pastel; Feijão tropeiro; Croquete; Pizza; Barreado; Bolo podre; Casabe; Cocada
+mx_com_carne_porco
++r Churrasco; Tender; Hambúrguer; Sanduíche; Carreteiro; Tutu; Pizza; Espetinho; Milanesa; Farofa; Banha
++e Guioza; Picadinho; Bolinho; Codeguim; Taco; Yakisoba; Rillettes; Salpicão; Patê; Pastel; Torta; Sopa
+mx_com_carne_boi
++r Estrogonofe; Milanesa; Lasanha; Esfiha; Croquete; Bolonhesa; Sopa; Torta; Yakisoba; Baião de dois; Sanduíche
++e Ossobuco; Bourguignon; Tartare; Pizza; Bauru; Buraco quente; Risoto; Língua; Fígado; Moussaka; Bolinho; Fondue; Matambre; Iscas; Caldo
 `;
 BANCO_CARGA.etapa(function* varredura(){   // 23/12: era (function(){ ... })(); virou etapa pra não travar a tela (ver js/perguntas.js)
   const nkC = BANCO_CARGA.chaves || new Map(), nk = s => { s = String(s); let r = nkC.get(s); if (r === undefined) { r = s.toLowerCase().replace(/\+\+/g, "pp").replace(/#/g, "sharp"); if (/[^\x00-\x7f]/.test(r)) r = r.normalize("NFD").replace(/[̀-ͯ]/g, ""); if (r.indexOf("(") >= 0) r = r.replace(/\(.*?\)/g, ""); r = r.replace(/[^a-z0-9]/g, ""); nkC.set(s, r); } return r; };
