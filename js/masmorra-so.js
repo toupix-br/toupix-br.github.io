@@ -7,10 +7,10 @@
    - Entrada: botão MASMORRA no "Mais modos" (js/menu-simples.js), com "jogar sozinho" e "com amigos" (que abre a sala já na Masmorra).
    - A vida do chefão pra uma pessoa: vidaChefe, no masmorra-poker.js. As vidas: SO_VIDAS. Só existe na versão só de chefões (MASM_VERSAO). */
 const SO_VIDAS = 3, SO_CH = "tpMasmSo", SO_UID = "eu";
-Object.assign(STR.pt, { mSoDesc:"19 chefões, sozinho ou com amigos", mSoTxt:"Um chefão por andar. Suas respostas viram cartas e batem nele. Até onde você desce?", mSoVai:"JOGAR SOZINHO ▼", mSoAmigos:"COM AMIGOS", mSoAmigosD:"Cada um no seu celular. A sala toda luta junto contra os chefões.",
+Object.assign(STR.pt, { mSoDesc:"tem coisa acordada lá embaixo", mSoTxt:"Cada andar esconde um monstro. Sua única arma é a resposta: quanto mais rara, mais dói.", mSoItens:"A cada 2 chefões, a roleta mostra 3 destes e você leva 1:", mSoVai:"JOGAR SOZINHO ▼", mSoAmigos:"COM AMIGOS", mSoAmigosD:"Cada um no seu celular. A sala toda luta junto contra os chefões.",
   mSoRec:"🏆 Seu recorde: {n}", mSoSemRec:"3 ❤ · sem tempo de partida", mSoChefe1:"1 chefão", mSoChefeN:"{n} chefões", mSoFim:"FIM DA DESCIDA", mSoCaiu:"VOCÊ CAIU", mSoFechou:"AS CARTAS VÃO BATER…", mSoCalado:"VOCÊ NÃO JOGOU",
   mSoT0:"NÃO FOI DESTA VEZ", mSoT1:"1 CHEFÃO DERRUBADO", mSoTN:"{n} CHEFÕES DERRUBADOS", mSoParou:"Quem te parou: <b>{x}</b>", mSoNovo:"🏆 RECORDE NOVO!", mSoDeNovo:"↻ DE NOVO" });
-Object.assign(STR.en, { mSoDesc:"19 bosses, alone or with friends", mSoTxt:"One boss per floor. Your answers become cards and hit it. How deep can you go?", mSoVai:"PLAY ALONE ▼", mSoAmigos:"WITH FRIENDS", mSoAmigosD:"Each player on their own phone. The whole room fights the bosses together.",
+Object.assign(STR.en, { mSoDesc:"something down there is awake", mSoTxt:"Every floor hides a monster. Your only weapon is your answer: the rarer it is, the more it hurts.", mSoItens:"Every 2 bosses, the slot machine shows 3 of these and you take 1:", mSoVai:"PLAY ALONE ▼", mSoAmigos:"WITH FRIENDS", mSoAmigosD:"Each player on their own phone. The whole room fights the bosses together.",
   mSoRec:"🏆 Your best: {n}", mSoSemRec:"3 ❤ · no match clock", mSoChefe1:"1 boss", mSoChefeN:"{n} bosses", mSoFim:"END OF THE LINE", mSoCaiu:"YOU FELL", mSoFechou:"THE CARDS ARE ABOUT TO HIT…", mSoCalado:"NO CARDS PLAYED",
   mSoT0:"NOT THIS TIME", mSoT1:"1 BOSS DEFEATED", mSoTN:"{n} BOSSES DEFEATED", mSoParou:"Stopped by: <b>{x}</b>", mSoNovo:"🏆 NEW RECORD!", mSoDeNovo:"↻ AGAIN" });
 
@@ -77,13 +77,45 @@ function soPainel(abre){ if (abre) { const r = soLe().r; $("mSoRec").textContent
 (function(){
   if (MASM_VERSAO !== "chefes" || !window.MSIMPLES) return;
   const cria = (id, html) => { const d = document.createElement("div"); d.id = id; d.className = "panel hide mSo"; d.setAttribute("role", "dialog"); d.setAttribute("aria-labelledby", id + "T"); d.innerHTML = html; document.body.appendChild(d); return d; };
-  // a carinha do botão, 12 x 12
-  const ROSTO = ["k..........k", "kk........kk", "kwk.kkkk.kwk", ".kwkrrrrkwk.", "..krrrrrrk..", ".krrrrrrrrk.", ".krykrrkyrk.", ".krrrrrrrdk.", ".krkwkkwkdk.", "..krrrrrdk..", "...krrddk...", "....kkkk...."], COR = { k:"#1a1210", w:"#f3e8cf", r:"#c8432f", d:"#8f2a20", y:"#ffd257" };
-  const rosto = () => { const c = document.createElement("canvas"); c.width = c.height = 12; const g = c.getContext("2d"); ROSTO.forEach((l, y) => [...l].forEach((x, i) => { if (COR[x]) { g.fillStyle = COR[x]; g.fillRect(i, y, 1, 1); } })); c.setAttribute("aria-hidden", "true"); return c; };
-  const P = cria("mSoP", `<h2 id="mSoPT" data-t="cRound"></h2><p data-t="mSoTxt"></p><p id="mSoRec"></p><button type="button" class="btn lava" id="mSoVai" data-t="mSoVai"></button><button type="button" class="btn" id="mSoAmigos" data-t="mSoAmigos"></button><div class="row"><button type="button" class="btn ghost" id="mSoX" data-t="back2"></button></div>`);
-  P.prepend(rosto());
+  /* O DESENHO DO MODO (24/12, no lugar da carinha): o portão da Masmorra, com os olhos dos chefões no escuro. PORTAO = o ícone do botão (16 x 16); portal = a cena do painel (88 x 46), com tocha e olhos piscando */
+  const PORTAO = ["....GggGGggG....", "..GgkkkkkkkkgG..", ".Gkkikkiikkikkg.", ".gkkikkiikkikkg.", "GgkkwkkwwkkwkkgG", "Ggkkkkkkkkkkkkgg", "gGkkkkkkkkkkkkGg", "Ggkyykkkkkkyykgg", "Ggkkyyykkyyykkgg", "gGkkkyykkyykkkGg", "Ggkkkkkkkkkkkkgg", "Ggkkkkkkkkkkkkgg", "gGkkkkkkkkkkkkGg", "GgkkkkkkkkkkkkgG", "SSSSSSSSSSSSSSSS", "ssssssssssssssss"];
+  const P_COR = { k:"#0d0708", g:"#6f5c4c", G:"#a48d74", i:"#5c626c", w:"#e6e0d0", y:"#ffc533", S:"#8a7460", s:"#54443a" };
+  const icone = () => { const c = document.createElement("canvas"); c.width = c.height = 16; const g = c.getContext("2d"); PORTAO.forEach((l, y) => [...l].forEach((x, i) => { if (P_COR[x]) { g.fillStyle = P_COR[x]; g.fillRect(i, y, 1, 1); } })); c.setAttribute("aria-hidden", "true"); return c; };
+  const LP = 88, AP = 46, PM = LP / 2;
+  // olhos no escuro: [x a partir do meio, y, tamanho, cor, de quanto em quanto tempo pisca, em que hora]
+  const OLHOS = [[0, 24, 3, "#ffc533", 4100, 0], [-11, 33, 1, "#7dff9a", 3300, 900], [11, 35, 1, "#ff5a4a", 2900, 1700], [-10, 17, 1, "#8ad4ff", 3700, 2400], [11, 18, 1, "#d79aff", 4500, 3100]];
+  const acaso = n => { const x = Math.sin(n * 127.1) * 43758.5453; return x - Math.floor(x); };
+  let parede = null;
+  function muro(){   // o que não se mexe: parede de pedra, arco, grade levantada e degraus
+    const c = document.createElement("canvas"); c.width = LP; c.height = AP; const g = c.getContext("2d"), R = (x, y, w, h, cor) => { g.fillStyle = cor; g.fillRect(x, y, w, h); };
+    R(0, 0, LP, AP, "#1b1318");
+    for (let l = 0; l < 7; l++) for (let k = -1; k < 9; k++) { const x = k * 11 + (l % 2) * 5, t = acaso(l * 13 + k * 7); R(x, l * 6, 10, 5, t > .66 ? "#3a2c30" : t > .33 ? "#33262b" : "#2c2126"); R(x, l * 6, 10, 1, "#48373a"); if (t > .8) R(x + 3, l * 6 + 2, 2, 1, "#241a1f"); }
+    const dentro = (x, y, r, topo) => y >= topo + r ? Math.abs(x) <= r : Math.hypot(x, y - topo - r) <= r;
+    for (let y = 0; y < 42; y++) for (let x = -22; x < 22; x++) { const X = x + .5, fora = dentro(X, y, 21, 1), vao = dentro(X, y, 16, 6); if (!fora) continue;
+      if (vao) { R(PM + x, y, 1, 1, y > 34 && (x + y) % 2 ? "#1d0b10" : "#0a0508"); continue; }
+      const a = y < 22 ? Math.floor((Math.atan2(22 - y, X) + .12) / .345) : 20 + Math.floor((y - 22) / 6) + (x > 0 ? 9 : 0), borda = !dentro(X, y, 20, 2), quina = !borda && dentro(X, y, 17, 5), t = acaso(a * 3 + 1);
+      const junta = y < 22 ? ((Math.atan2(22 - y, X) + .12) / .345) % 1 < .1 : (y - 22) % 6 === 0; R(PM + x, y, 1, 1, junta ? "#3b2f2b" : borda ? "#b8a184" : quina ? "#5a4a40" : t > .5 ? "#8f7a66" : "#7d6957"); }
+    // a grade levantada, com as pontas pra baixo
+    for (let x = -12; x <= 12; x += 4) { const y0 = Math.ceil(22 - Math.sqrt(Math.max(0, 256 - x * x))), y1 = 13; if (y0 < y1) { R(PM + x - 1, y0, 2, y1 - y0, "#4d535e"); R(PM + x - 1, y0, 1, y1 - y0, "#7d8593"); } R(PM + x - 1, y1, 2, 1, "#aeb6c4"); R(PM + x - 1, y1 + 1, 1, 1, "#aeb6c4"); }
+    R(PM - 13, 10, 26, 1, "#6a717e");
+    [[24, 42, "#8f7a66", "#b8a184"], [29, 44, "#6f5c4c", "#8f7a66"]].forEach(([m, y, a, b]) => { R(PM - m, y, m * 2, 2, a); R(PM - m, y, m * 2, 1, b); });
+    [10, LP - 11].forEach(x => { R(x - 1, 21, 3, 9, "#5a3a20"); R(x - 1, 21, 1, 9, "#8a5a30"); R(x - 2, 20, 5, 2, "#7d8593"); R(x - 2, 26, 5, 1, "#4d535e"); });
+    return c;
+  }
+  function portal(c, t){
+    const g = c.getContext("2d"), R = (x, y, w, h, cor) => { g.fillStyle = cor; g.fillRect(x, y, w, h); }; parede = parede || muro(); g.drawImage(parede, 0, 0);
+    [10, LP - 11].forEach((x, k) => { const f = Math.floor(t / 130 + k * 2), a = f % 3; g.globalCompositeOperation = "lighter"; [[17, .05], [12, .07], [7, .1]].forEach(([r, o]) => { g.fillStyle = `rgba(255,140,50,${o})`; const q = r + a % 2; for (let y = -q; y <= q; y++) { const m = Math.round(Math.sqrt(q * q - y * y)); g.fillRect(x - m, 16 + y, m * 2 + 1, 1); } }); g.globalCompositeOperation = "source-over";
+      R(x - 2, 15, 5, 5, "#e0532a"); R(x - 1 + (a === 1 ? 1 : 0), 12, 2, 4, "#e0532a"); R(x - 1, 14 + (a === 2 ? 1 : 0), 3, 5, "#ff9a3a"); R(x, 16, 1, 3, "#ffe07a"); R(x + (a === 0 ? -1 : 1), 10 - a, 1, 1, "#ff9a3a"); });
+    OLHOS.forEach(([dx, y, n, cor, cada, hora]) => { const p = (t + hora) % cada, fecha = p < 130, meio = !fecha && p < 220; if (n === 1 && p > cada * .72) return;   // os pequenos somem de vez em quando
+      [-1, 1].forEach(s => { const x = PM + dx; if (n === 1) { if (!fecha) R(x + (s < 0 ? -2 : 1), y, 1, 1, cor); return; }
+        if (fecha) return R(s < 0 ? x - 7 : x + 3, y + 2, 4, 1, "#7a4a12"); for (let k = 0; k < 6; k++) { const X = s < 0 ? x - 8 + k : x + 7 - k, alto = meio ? 1 : k === 0 ? 1 : k < 4 ? 3 : 2; R(X, y + Math.floor(k * .6), 1, alto, k > 1 && k < 4 ? "#fff0a8" : cor); } R(s < 0 ? x - 5 : x + 4, y + 2, 1, meio ? 1 : 2, "#5a1a08"); }); });
+    const s = (t % 4100) / 4100; if (s > .3 && s < .62) for (let k = 0; k < 7; k++) { const x = PM - 7 + k * 2, y = 31 + [0, 1, 2, 2, 2, 1, 0][k]; R(x, y, 1, 2, "#e6e0d0"); if (k < 6) R(x + 1, y + 1, 1, 1, "#3a1410"); }   // o sorriso aparece e some
+  }
+  const P = cria("mSoP", `<h2 id="mSoPT" data-t="cRound"></h2><p data-t="mSoTxt"></p><div class="msoItens"><p data-t="mSoItens"></p><div>${MASM_POKER.ITENS.map(k => `<span><img src="${mesaIcone(k)}" alt=""><small data-t="mIt_${k}"></small></span>`).join("")}</div></div><p id="mSoRec"></p><button type="button" class="btn lava" id="mSoVai" data-t="mSoVai"></button><button type="button" class="btn" id="mSoAmigos" data-t="mSoAmigos"></button><div class="row"><button type="button" class="btn ghost" id="mSoX" data-t="back2"></button></div>`);
+  const cena = document.createElement("canvas"); cena.width = LP; cena.height = AP; cena.setAttribute("aria-hidden", "true"); P.prepend(cena);
+  let bate = 0; new MutationObserver(() => { clearInterval(bate); if (P.classList.contains("hide")) return; const t0 = performance.now() - 600, pinta = () => portal(cena, REDUZ ? 600 : performance.now() - t0); pinta(); if (!REDUZ) bate = setInterval(pinta, 110); }).observe(P, { attributes:true, attributeFilter:["class"] });
   cria("mSoFim", `<h2 id="mSoFimT"></h2><div class="msfParou"></div><div class="msfCaidos"></div><p class="msfPts"></p><div class="row"><button type="button" class="btn ghost" id="mSoSair" data-t="oQuit"></button><button type="button" class="btn lava" id="mSoDeNovo" data-t="mSoDeNovo"></button></div>`);
-  const b = document.createElement("button"); b.type = "button"; b.className = "btn msModo"; b.id = "msM_masm"; b.appendChild(rosto());
+  const b = document.createElement("button"); b.type = "button"; b.className = "btn msModo"; b.id = "msM_masm"; b.appendChild(icone());
   b.insertAdjacentHTML("beforeend", `<span class="msTxt"><b data-t="cRound"></b><small data-t="mSoDesc"></small></span><i class="msSelo" data-t="msNovo"></i>`);
   const som = () => { try { SOM.init(); SOM.clique(); } catch (e) {} };
   b.onclick = () => { som(); MSIMPLES.fecha(); soPainel(true); }; $("msMaisP").querySelector(".msModo").before(b);
@@ -100,7 +132,8 @@ function soPainel(abre){ if (abre) { const r = soLe().r; $("mSoRec").textContent
   .panel.mSo { position:fixed; inset:0; margin:auto; width:min(440px, calc(100vw - 32px)); height:fit-content; max-height:calc(100dvh - 32px); overflow:auto; z-index:20; text-align:center; box-sizing:border-box; }
   .mSo h2 { font-family:var(--display); letter-spacing:3px; font-size:16px; line-height:1.5; color:var(--amber); margin:0 0 8px; }
   .mSo p { margin:0 0 12px; line-height:1.45; } #mSoRec { color:var(--gold); }
-  #mSoP > canvas { width:72px; height:72px; image-rendering:pixelated; display:block; margin:0 auto 10px; } #mSoP > .btn { display:block; width:100%; margin:8px 0 0; } .mSo .row { margin-top:14px; }
+  #mSoP > canvas { width:264px; height:138px; max-width:100%; image-rendering:pixelated; display:block; margin:0 auto 12px; border:2px solid #120c08; box-sizing:content-box; } @media (min-width:480px) and (min-height:780px) { #mSoP > canvas { width:352px; height:184px; } } @media (max-height:699px) { #mSoP > canvas { width:176px; height:92px; } }
+  .msoItens { margin:0 0 12px; padding:9px 6px 8px; background:#120c08aa; border:2px dashed var(--line); } .mSo .msoItens p { margin:0 0 8px; font-size:.86em; } .msoItens div { display:flex; justify-content:center; gap:4px; } .msoItens span { flex:1 1 0; min-width:0; max-width:74px; } .msoItens img { width:36px; height:36px; image-rendering:pixelated; display:block; margin:0 auto 4px; } .msoItens small { display:block; font-family:var(--display); font-size:8px; line-height:1.25; color:var(--amber); } #mSoP > .btn { display:block; width:100%; margin:8px 0 0; } .mSo .row { margin-top:14px; }
   .msfParou canvas { width:120px; height:120px; display:block; margin:0 auto 6px; } .msfParou b { color:#ff8a6a; }
   .msfCaidos { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin:0 0 12px; } .msfCaidos:empty { display:none; } .msfCaidos div { width:64px; } .msfCaidos canvas { width:52px; height:52px; display:block; margin:0 auto; background:#120c08; border:2px solid var(--gold); }
   .msfCaidos small { display:block; margin-top:3px; font-size:9px; line-height:1.2; color:var(--muted); } .msfPts b { color:var(--gold); }`;
