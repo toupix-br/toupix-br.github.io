@@ -725,11 +725,13 @@
   function montaJ() {   // (re)desenha a sala na tela de agora e põe cada um no seu lugar
     const A = window.MASM_ARTE.ctx(W, H), lay = layout(W, H, J.jog.length);
     const lugar = J.chefe && J.chefe.mesa && window.MASM_LUGAR ? window.MASM_LUGAR.cenario(A, lay, window.MASM_CHEFE.doAndar(J.andar, J.chefe.tipo).id) : null;   // 24/12 (pedido dele): cada chefão luta no lugar dele
+    J.mar = !!lugar && window.MASM_CHEFE.doAndar(J.andar, J.chefe.tipo).id === "ness";   // no mar do Leviatã a turma luta de barco
     J.A = A; J.lay = lay; J.C = lugar || window.MASM_ARTE.cenario(A, lay, J.sala, J.andar, { cores: OP.cores, tr: OP.tr, extras: OP.extras, soMeio: !!(J.chefe && J.chefe.mesa) });
     J.V = window.MASM_VIDA && !lugar ? window.MASM_VIDA.cria(A, J.C, J.sala, OP.reduz) : null;
     if (J.chefe && J.chefe.mesa) { lay.desce = Math.round(lay.fila[0].escala * 0.2); lay.fila.forEach(f => { f.escala = Math.min(f.escala, Math.max(56, Math.round(f.escala * 0.78))); }); }   // a turma um pouco menor, pro tamanho dos chefões aparecer
     if (J.chefe && J.chefe.mesa && W > H) abreRoda(lay);
     J.jog.forEach((j, i) => { const f = lay.fila[i]; j.casa = f; j.escala = j.vivo ? f.escala : Math.round(f.escala * 0.55); j.y = j.vivo ? f.y : Math.round(f.y - f.escala * 0.35); if (j.x == null) j.x = f.x; });
+    if (J.mar) { const X = lay.fila.map(f => f.x).sort((a, b) => a - b), vao = Math.min(W, ...X.slice(1).map((x, i) => x - X[i])); J.jog.forEach(j => { j.barco = Math.round(Math.min(j.escala * 0.8, vao * 0.49)); }); lay.fila.forEach(f => { f.placa.y += Math.round(f.escala * 0.12) + P; }); }
     if (CF) { const g = CF.getContext("2d"); g.fillStyle = "#07050a"; g.fillRect(0, 0, W, H); }
     arruma();
   }
@@ -891,11 +893,14 @@
       const alvo = gp && gp.alvos.find(a => a.j === j && !a.def), ef = alvo ? window.MASM_GOLPE.toupeira(gp.id, agora - gp.t0, reduz) : null;
       if (ef && ef.tam) alt *= ef.tam;
       const k = alt / s.height, w = Math.round(s.width * k);
+      const bote = J.mar && j.vivo && j.barco ? window.MASM_LUGAR.barco(Math.round(j.escala), j.barco, P > 2 ? Math.round(P / 2) : P) : null, by = Math.round(j.y + j.escala * 0.1 - (bote ? bote.agua : 0)), bx = bote ? Math.round(x - bote.w / 2) : 0;
+      if (bote) { g.save(); if (!reduz) { const t = agora / 620 + j.casa.x, a = (Math.sin(t) * 0.045 + (alvo ? Math.sin((agora - gp.t0) / 90) * 0.13 * Math.max(0, 1 - Math.abs(agora - gp.t0 - 1250) / 700) : 0)); g.translate(x, j.y + Math.round(Math.sin(t * 1.3) * P * 1.4)); g.rotate(a); g.translate(-x, -j.y); } g.drawImage(bote.tras, bx, by); }
       g.globalAlpha = alfa;
-      if (j.vivo) { g.fillStyle = "rgba(0,0,0,.4)"; g.fillRect(Math.round(x - w * 0.35), Math.round(pe - P), Math.round(w * 0.7), 2 * P); }
+      if (j.vivo && !bote) { g.fillStyle = "rgba(0,0,0,.4)"; g.fillRect(Math.round(x - w * 0.35), Math.round(pe - P), Math.round(w * 0.7), 2 * P); }
       if (ef) { const img = ef.a > 0.02 ? pintada(s, ef.cor, ef.a) : s, y = pe - alt - (ef.dura ? 0 : pulo) - (ef.sobe || 0) * j.escala; x += (ef.lado || 0) * j.escala; g.save(); if (ef.afunda) { g.beginPath(); g.rect(0, 0, W, pe + P); g.clip(); g.translate(0, ef.afunda * alt * 1.05); } if (ef.achata) { g.translate(x, pe); g.scale(1 + (1 - ef.achata) * 0.35, ef.achata); g.translate(-x, -pe); } if (ef.gira) { g.translate(x, y + alt / 2); g.rotate(ef.gira); g.translate(-x, -y - alt / 2); } g.drawImage(img, Math.round(x - w / 2), Math.round(y), w, Math.round(alt)); g.restore(); }
       else g.drawImage(verm && !alvo ? tingido(s) : s, Math.round(x - w / 2 + (alvo ? 0 : treme)), Math.round(pe - alt - pulo), w, Math.round(alt));
       g.globalAlpha = 1;
+      if (bote) { g.drawImage(bote.frente, bx, by); g.restore(); espuma(g, x, j.y + j.escala * 0.1, j.barco, reduz ? 0 : agora, j.correndo); }
       if (gol < 0.45 && j.eu && !alvo) golpeVoando(g, x, pe - alt * 0.55, alt, gol / 0.45);
     });
     if (gp && J.chefe.caixa) window.MASM_GOLPE.desenha(g, gp.id, agora - gp.t0, J.chefe.caixa, gp.alvos.map(a => ({ x: a.j.x, y: a.j.y, alt: a.j.escala, def: a.def })), P, reduz);
@@ -921,6 +926,11 @@
     if (!P2 && J.fim > agora && ESCOLHA) { const tot = Math.max(1, J.fim - J.ini), f = (J.fim - agora) / tot; g.fillStyle = "rgba(0,0,0,.5)"; g.fillRect(0, 0, W, 2 * P); g.fillStyle = J.fim - agora < 1500 ? "#ff5a36" : "#ffd257"; g.fillRect(Math.round(W * (1 - f) / 2), 0, Math.round(W * f), 2 * P); }
     if (P2 && fp != null && fp > 0.7) { g.fillStyle = `rgba(0,0,0,${Math.min(1, (fp - 0.7) / 0.3)})`; g.fillRect(0, 0, W, H); }
     if (FADE_IN) { const f = (agora - FADE_IN) / DUR(300); if (f >= 1) FADE_IN = 0; else { g.fillStyle = `rgba(0,0,0,${1 - f})`; g.fillRect(0, 0, W, H); } }
+  }
+  // a água batendo no casco: risquinhos claros que correm na linha d'água
+  function espuma(g, x, y, larg, agora, anda) {
+    const n = Math.round(larg / P); for (let i = -n - 2; i <= n + 2; i++) { const o = Math.sin(i * 0.9 + agora / 260) + Math.sin(i * 2.3 - agora / 340) * 0.6; if (o < (anda ? -0.6 : -0.1)) continue; g.fillStyle = o > 0.8 ? "#e4f6f4" : "#8fc4c8"; g.fillRect(Math.round(x + i * P), Math.round(y - P + Math.round(o) * P * 0.5), P, P); }
+    g.fillStyle = "rgba(8,24,34,.45)"; g.fillRect(Math.round(x - larg * 0.8), Math.round(y + P), Math.round(larg * 1.6), P);
   }
   function seta(g, cx, y, t) { for (let r = 0; r < 3; r++) g.fillRect(Math.round(cx - (2 - r) * t - t / 2), y + r * t, Math.round((2 * (2 - r) + 1) * t), t); }
   function placa(g, j) {

@@ -232,5 +232,19 @@
     if (!GUARDA || GUARDA.chave !== chave) { const D = pincel(W, H, ch), V = LUGAR[id](D), meio = document.createElement("canvas"); meio.width = W; meio.height = H; const g = meio.getContext("2d"); g.imageSmoothingEnabled = false; g.drawImage(D.c, 0, 0, D.w * D.s, D.h * D.s); GUARDA = { chave, meio, vivo: vivo(D, V, W, H) }; }
     return { meio: GUARDA.meio, lugar: GUARDA.vivo, luzes: [], vivos: [], objetos: [], aberturas: [], sombras: [] };
   }
-  window.MASM_LUGAR = { cenario, IDS: Object.keys(LUGAR) };
+  // barquinho de madeira de cada toupeira no mar do Leviatã (24/12, pedido do quito): tras vai antes da toupeira, frente vai depois (esconde os pés).
+  // alt = altura da toupeira, larg = meia largura do barco, P = tamanho do pixel. As duas telas têm o meio em x e a linha d'água em agua.
+  const BARCOS = {};
+  function barco(alt, larg, P) {
+    const k = [alt, larg, P].join(); if (BARCOS[k]) return BARCOS[k]; const n = Math.max(6, Math.round(larg / P)), h = Math.max(5, Math.round(alt * .36 / P)), topo = Math.round(h * 1.5), W = (n + 3) * 2 + 1, H = topo + h + 3, meio = n + 3;
+    const nova = () => { const c = document.createElement("canvas"); c.width = W * P; c.height = H * P; const g = c.getContext("2d"); return { c, p: (x, y, w, a, cor) => { g.fillStyle = cor; g.fillRect((meio + x) * P, Math.round(y) * P, w * P, Math.max(1, Math.round(a)) * P); } }; };
+    const M = ["#1a100b", "#3b2417", "#5c3a22", "#82552f", "#a87843", "#cf9f5e"], T = nova(), F = nova(), borda = x => topo - Math.round(h * .62 * Math.abs(x / n) ** 3.2), fundo = x => topo + Math.round(h * (1 - Math.abs(x / n) ** 4) ** .6), dentro = Math.max(2, Math.round(h * .34));
+    for (let x = -n; x <= n; x++) { const b = borda(x), d = Math.round(dentro * Math.sqrt(1 - (x / n) ** 2)); T.p(x, b - d, 1, d + 2, x & 1 ? "#24150d" : "#2c1a10"); T.p(x, b - d - 1, 1, 1, M[4]); T.p(x, b - d, 1, 1, M[2]); }
+    for (let x = -n; x <= n; x++) { const b = borda(x), f = fundo(x), luz = x < -n * .3 ? 1 : x > n * .5 ? -1 : 0; for (let y = b; y <= f; y++) { const v = (y - b) / Math.max(1, h), t = Math.floor(v * 3.4), l = (y - b) % Math.max(3, Math.round(h / 3)) === 0; F.p(x, y, 1, 1, M[Math.max(0, Math.min(5, l ? 1 : 4 - t + luz - ((x * 7 + t * 5) % 11 === 0 ? 1 : 0)))]); } F.p(x, b, 1, 1, M[5]); F.p(x, b + 1, 1, 1, M[2]); F.p(x, f, 1, 1, M[0]); }
+    [-1, 1].forEach(s => { F.p(s * n, borda(n) - 2, 1, 3, M[3]); F.p(s * n, borda(n) - 3, 1, 1, M[5]); [.45, -.2].forEach(q => F.p(Math.round(s * n * q), borda(n * q) + 2, 1, 1, "#e6c27a")); });
+    const lx = n - 1, ly = borda(n) - 4; T.p(lx, ly - 5, 1, 6, M[2]); T.p(lx - 1, ly - 5, 2, 1, M[2]); T.p(lx - 2, ly - 4, 2, 3, "#ffd45a"); T.p(lx - 2, ly - 4, 1, 1, "#fff6c8"); T.p(lx - 2, ly - 1, 2, 1, M[1]);   // lampião na proa
+    for (let i = 0; i < h * 1.5; i++) F.p(Math.round(-n * .55 - i * .5), borda(n * .55) - 2 + i, 1, 1, M[4]); for (let i = 0; i < 4; i++) F.p(Math.round(-n * .55 - h * .75 - i * .5) - 1, borda(n * .55) - 2 + h * 1.5 + i - 1, 3, 1, M[i ? 4 : 5]);   // remo
+    return (BARCOS[k] = { tras: T.c, frente: F.c, w: W * P, h: H * P, agua: (topo + h) * P });
+  }
+  window.MASM_LUGAR = { cenario, barco, IDS: Object.keys(LUGAR) };
 })();
