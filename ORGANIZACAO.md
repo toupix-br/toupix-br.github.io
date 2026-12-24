@@ -177,6 +177,8 @@ Nas "Com a letra X" só vale singular/plural e feminino/masculino, pra ninguém 
 | `config.js` | configurações e tradução da tela |
 | `conquistas.js` | a lista de conquistas: o que pedir, quanto paga e o texto (22/12) |
 | `v6-moedas-e-guarda-roupa.js` | moedas, loja, preços, guarda-roupa, a tela de conquistas |
+| `galera.js` | o quito e os amigos como personagens (24/12): uma entrada por pessoa em `GENTE`, com tamanho, cores, cabelo, detalhes e a ferramenta com que cava (`cava`, desenhos em `FERRAMENTA`); de graça na aba BICHO |
+| `galera-retratos.js` | o retrato grande de cada um da galera, no cartão do guarda-roupa (24/12) |
 | `v7-arena-naja.js` … `v10-competitivo.js` | as melhorias das versões 7 a 10 |
 | `nuvem.js` | código de jogador (progresso na nuvem) |
 | `loja-confirma.js` | "Comprar X por N moedas?" |

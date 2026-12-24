@@ -368,7 +368,7 @@ window.TOUPIX_CHIBI = function (K) {
       if (bx || by) sSet(s, xx, yy, cor); } };
   const ponte = (s, a, cor) => { if (a.olhos.length > 1) { const [x0, y0] = a.olhos[0], x1 = a.olhos[1][0]; for (let x = x0 + 5; x < x1 - 2; x++) sSet(s, x, y0, cor); } else { const [x0, y0] = a.olhos[0]; so(s, [[x0 - 3, y0], [x0 - 4, y0], [x0 - 5, y0]], cor); } };
   const velhos = { ...ROSTO8 };
-  const ehChibi = a => a && a.frente === 1 && a.olhos && a.pescoco && a.pescoco[0] === 33;                            // só mexe nos bichos deste arquivo
+  const ehChibi = a => a && a.frente === 1 && a.olhos && a.pescoco && (a.pescoco[0] === 33 || a.chibi);                            // só mexe nos bichos deste arquivo
   ROSTO8.redondos = function (s, a) { const OURO = "#d9a441", OURO2 = "#9c6f1c";
     a.olhos.forEach(([x, y]) => { aro(s, x, y, OURO, true); so(s, [[x - 2, y + 2], [x - 2, y + 3], [x + 4, y + 2], [x + 4, y + 3], [x, y + 4], [x + 1, y + 4], [x + 2, y + 4]], OURO2); }); ponte(s, a, OURO); };
   ROSTO8.grau = function (s, a) { if (!ehChibi(a)) return velhos.grau(s, a); a.olhos.forEach(([x, y]) => { aro(s, x, y, "#16110f", false); sSet(s, x + 3, y - 2, "#bfe4ff"); }); ponte(s, a, "#16110f"); };
