@@ -267,7 +267,7 @@ Pra desligar: `CAMADAS_VIVAS = false` no começo do arquivo.
 - **Vidas**: em grupo, quem não responde perde 1 (andares 1 a 3), 2 (4 a 6) ou 3 (7 em diante), nunca todas de uma vez (`perda`). Da rodada 6 em diante (`FURIA`) todo mundo perde 1 por rodada.
 - **Caça-níqueis** a cada 2 chefões (`ROLETA_CADA`): 3 itens, a sala vota, o mais votado vale pra todos; empate é sorteado entre os empatados. Não tem ligação nenhuma com moedas.
 - Perguntas: do banco geral, só as que têm bastante resposta em todas as raridades (`mesaBanco`). A vida do chefão (`vidaChefe`) foi acertada por simulação: umas 3 a 5 rodadas com qualquer tamanho de sala.
-- Onde fica: regra em `masmorra-poker.js`; tela e digitação em `js/masmorra-mesa.js`; bichos em `masmorra-chefe.js` (`NOVOS`: Ciclope, Centímano, Kitsune, Kappa, Hidra, Cérbero, Tengu, Mapinguari). Usa os mesmos lugares do Firebase, **não precisa de regra nova**.
+- Onde fica: regra em `masmorra-poker.js`; tela e digitação em `js/masmorra-mesa.js`; bichos em `masmorra-chefe.js` (`NOVOS`: Ciclope, Centímano, Kitsune, Kappa, Hidra, Cérbero, Tengu, Mapinguari, Pé-Grande, Chupa-Cabra, Mula sem Cabeça, Boitatá, Cuca, Corpo-Seco). Usa os mesmos lugares do Firebase, **não precisa de regra nova**.
 
 ## Missões do dia (23/12)
 - `js/missoes.js` + `css/missoes.css`. Três por dia, iguais pra todo mundo, uma de cada lista (`MISSOES_FACIL`, `MISSOES_MEDIA`, `MISSOES_OUTRA`): 15, 25 e 35 moedas, mais 25 por fazer as três.
