@@ -725,7 +725,7 @@
   function montaJ() {   // (re)desenha a sala na tela de agora e põe cada um no seu lugar
     const A = window.MASM_ARTE.ctx(W, H), lay = layout(W, H, J.jog.length);
     const lugar = J.chefe && J.chefe.mesa && window.MASM_LUGAR ? window.MASM_LUGAR.cenario(A, lay, window.MASM_CHEFE.doAndar(J.andar, J.chefe.tipo).id) : null;   // 24/12 (pedido dele): cada chefão luta no lugar dele
-    J.mar = !!lugar && window.MASM_CHEFE.doAndar(J.andar, J.chefe.tipo).id === "ness";   // no mar do Leviatã a turma luta de barco
+    J.mar = !!lugar && ["ness", "kraken"].includes(window.MASM_CHEFE.doAndar(J.andar, J.chefe.tipo).id);   // no mar do Leviatã e do Kraken a turma luta de barco
     J.A = A; J.lay = lay; J.C = lugar || window.MASM_ARTE.cenario(A, lay, J.sala, J.andar, { cores: OP.cores, tr: OP.tr, extras: OP.extras, soMeio: !!(J.chefe && J.chefe.mesa) });
     J.V = window.MASM_VIDA && !lugar ? window.MASM_VIDA.cria(A, J.C, J.sala, OP.reduz) : null;
     if (J.chefe && J.chefe.mesa) { lay.desce = Math.round(lay.fila[0].escala * 0.2); lay.fila.forEach(f => { f.escala = Math.min(f.escala, Math.max(56, Math.round(f.escala * 0.78))); }); }   // a turma um pouco menor, pro tamanho dos chefões aparecer
@@ -830,7 +830,8 @@
   // Durante a luta ele chega mais perto conforme o tempo acaba, e urra de vez em quando. Com "menos animação" ele só aparece, sem tremer nem avançar.
   const URRO = 750;
   // 24/12 (pedido dele): cada chefão chega e cai do seu jeito (masmorra-atos.js). null = agora ele está lutando, ou é o jeito simples
-  const atoAgora = (c, id, agora) => { const K = window.MASM_ATO; if (!K || !c.mesa || OP.reduz || !K.tem(id)) return null; if (c.fim) return c.win ? { ato: "cai", f: agora - c.fim } : null; return agora - c.t0 < K.ENTRA ? { ato: "entra", f: agora - c.t0 } : null; };
+  const atoAgora = (c, id, agora) => { const K = window.MASM_ATO; if (!K || !c.mesa || OP.reduz || !K.tem(id)) return null; if (c.fim) return c.win ? { ato: "cai", f: agora - c.fim } : null; const f = agora - (c.volta || c.t0); return f < K.ENTRA ? { ato: "entra", f } : null; };
+  const chefeVolta = () => { if (J && J.chefe && !J.chefe.fim) J.chefe.volta = performance.now(); };   // quem levanta de novo (Corpo-seco, Fênix) repete a entrada dele
   // o GELO do caça-níqueis: cristais prendendo os pés do chefão na 1ª rodada; crescem depois que ele chega e se desmancham quando ela acaba
   let cristais = null;
   function chefeGelo(sim) { const c = J && J.chefe; if (!c) return; if (sim) c.gelo = c.gelo || { t0: performance.now() + (window.MASM_ATO && !OP.reduz ? Math.max(0, window.MASM_ATO.ENTRA - (performance.now() - c.t0)) : 0) }; else if (c.gelo && !c.gelo.fim) c.gelo.fim = performance.now(); }
@@ -990,5 +991,5 @@
   window.MASM_CENA = { SALAS, salaDoAndar, danoDaSala, layout, portaNoPonto, fileiraCoracoes,
     opcoes, monta: montaComEntrada, mostra: on => { mostra(on); if (on) liga(); }, ativa, redimensiona, desenhaSala, desenhaCastelo,
     novaPartida, portas, abre, dano, fecha, entrada, assistir, para, sala: () => SALA_ATUAL,
-    ladoLivre, chefeTopo, chefeVida, chefeGolpe, chefeCai, chefeFim, chefeRodada, chefeAtaca, chefeMira, chefeGelo, chefeDiz, andar, estado, evento, passa, juntos, quadroJuntos: () => quadroJuntos(), desce, lugaresElevador, tipo: () => CENA.tipo };
+    ladoLivre, chefeTopo, chefeVida, chefeGolpe, chefeCai, chefeFim, chefeVolta, chefeRodada, chefeAtaca, chefeMira, chefeGelo, chefeDiz, andar, estado, evento, passa, juntos, quadroJuntos: () => quadroJuntos(), desce, lugaresElevador, tipo: () => CENA.tipo };
 })();

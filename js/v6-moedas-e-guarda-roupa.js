@@ -172,6 +172,7 @@ var V6 = (() => {
       roupa:[["brasil",100],["pijama",90],["havaiana",110],["couro",150],["heroi",300],["armadura",500],["abada",110]],   // 18/12: abadá
       najaCor:[["nRosa",140],["nNoite",180],["nLava",500],["nOuro",1000]], najaTopo:[["nLaco",80],["nBone",100],["nFesta",120],["nGorro",90],["nPalha",90],["nFone",110],["nFlores",110],["nChifres",130],["nAureola",160]] };   // 18/12: 6 chapéus novos (js/naja-estilos.js)
     GRUPOS.forEach(([k, lista]) => (mais[k] || []).forEach(it => lista.push(it))); }
+  const TROF = {};   // 24/12: os itens que caem dos chefões da Masmorra (desenhos em masmorra-itens.js). Nos GRUPOS eles vêm com o chefão no 3º lugar: [id, 0, chefão]
   const LUZ_MEIO = ["toupeira", "toupmarrom"];   // 23/12 (pedido do quito): bichos com a lanterna no MEIO do capacete; os outros têm ela do lado
   const padrao = k => GRUPOS.find(g => g[0] === k)[1][0][0];
   const emUso = (k, uso = S.uso) => { const id = uso[k], g = GRUPOS.find(x => x[0] === k)[1]; return g.some(x => x[0] === id) && (tem(id) || id === padrao(k) || uso !== S.uso) ? id : padrao(k); };
@@ -455,26 +456,38 @@ var V6 = (() => {
     fR(s, hx + 2, hy + 10, hx + 28, hy + 11, 1, [pal.d, pal.a, pal.d]);
     fR(s, hx + 24, hy + 5, hx + 28, hy + 9, 1, ["#3a2a1a", "#5a4630", "#1f150c"]); fP(s, [[hx + 25, hy + 6], [hx + 26, hy + 6], [hx + 27, hy + 6], [hx + 25, hy + 7], [hx + 26, hy + 7], [hx + 27, hy + 7], [hx + 25, hy + 8], [hx + 26, hy + 8], [hx + 27, hy + 8]], pal.L); sSet(s, hx + 25, hy + 6, "#ffffff"); }
   const clareia = c => { const n = parseInt(c.slice(1), 16), f = v => Math.min(255, Math.round(v + (255 - v) * .35)); return "#" + [n >> 16, (n >> 8) & 255, n & 255].map(v => f(v).toString(16).padStart(2, "0")).join(""); };
+  const trofeu = (s, a, id, parte) => { const T = TROF[id]; if (T && T[parte]) T[parte](s, a); };
+  // o item sozinho, sem o bicho (o prêmio caindo na Masmorra). Roupa aparece num tronco. Devolve só o pedaço pintado, com k pontos por quadradinho
+  function trofeuSo(id, k){
+    const T = TROF[id], s = fNovo(); if (!T) return null;
+    const a = { frente:1, chapeu:[11, 1], olhos:[[18, 21], [31, 21]], nariz:[25, 26], boca:[25, 29], pescoco:[33, 17, 35], peito:[26, 37], costas:[10, 31] };
+    trofeu(s, a, id, "tras"); if (T.corpo) { fE(s, 26, 39.6, 10.8, 8.6, T8.couro, 1); fRoupa(s, T.corpo); } trofeu(s, a, id, "frente"); sOutline(s, FCONT);
+    let x0 = FW, x1 = 0, y0 = FH, y1 = 0; s.p.forEach((c, i) => { if (c) { const x = i % FW, y = (i / FW) | 0; x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); } });
+    const c = document.createElement("canvas"), g = c.getContext("2d"); c.width = (x1 - x0 + 1) * k; c.height = (y1 - y0 + 1) * k;
+    s.p.forEach((cor, i) => { if (cor) { g.fillStyle = cor; g.fillRect((i % FW - x0) * k, (((i / FW) | 0) - y0) * k, k, k); } }); return c;
+  }
   function fino8(b, tipo, k, uso){
     const s = fNovo(), ch = emUso("chapeu", uso), ro = emUso("roupa", uso), ex = emUso("extra", uso), fa = emUso("rosto", uso);
     const medida = FINO[b.fino](fNovo(), tipo);                           // primeiro só pra saber os encaixes (os de trás vêm antes do corpo)
+    [ch, ex].forEach(id => trofeu(s, medida, id, "tras"));
     if (ATRAS8[ex]) ATRAS8[ex](s, medida);
     const a = FINO[b.fino](s, tipo);
-    if (ROUPA8[ro]) fRoupa(s, ROUPA8[ro]);
+    if (ROUPA8[ro]) fRoupa(s, ROUPA8[ro]); else if (TROF[ro]) fRoupa(s, TROF[ro].corpo);
     if (EXTRA8[ex]) EXTRA8[ex](s, a);
+    [ro, ex].forEach(id => trofeu(s, a, id, "frente"));
     const pal = { ...MCOL, ...COR, ...(CASCO[ch] || {}) };
     const [hx, hy] = a.chapeu, meio = a.frente && LUZ_MEIO.includes(b.fino);   // a toupeira antiga (sala secreta) é de lado: a lanterna dela continua na frente
     if (a.chapeuK === 1) (CHAPEU[ch] || MOLE.slice(0, 6)).forEach((lin, y) => { for (let x = 0; x < 16; x++) if (pal[lin[x]]) sSet(s, hx + x, hy + y, lin[x] === "0" ? FCONT : pal[lin[x]]); });   // cabeça pequena: chapéu pequeno
-    else if (ch === "noel") fGorro(s, hx, hy);
+    else if (ch === "noel") fGorro(s, hx, hy); else if (TROF[ch]) trofeu(s, a, ch, "frente");
     else if (CHAPEU[ch]) fChapeu(s, CHAPEU[ch], pal, hx, hy); else fCapacete(s, pal, hx, hy, meio);
     if (a.sobre) a.sobre();
-    if (ROSTO8[fa]) ROSTO8[fa](s, a);
+    if (ROSTO8[fa]) ROSTO8[fa](s, a); else trofeu(s, a, fa, "frente");
     sOutline(s, FCONT);
     if (a.depois) a.depois();
     // pinta com o tamanho pedido (k pode ser quebrado, tipo 2,5: as bordas de cada pixel são arredondadas pra ficar nítido)
     const c = document.createElement("canvas"); c.width = Math.round(FW * k); c.height = Math.round(FH * k); const g2 = c.getContext("2d");
     s.p.forEach((cor, i) => { if (!cor) return; const x = i % FW, y = (i / FW) | 0, x0 = Math.round(x * k), y0 = Math.round(y * k); g2.fillStyle = cor; g2.fillRect(x0, y0, Math.max(1, Math.round((x + 1) * k) - x0), Math.max(1, Math.round((y + 1) * k) - y0)); });
-    c.v8 = { lamp:a.chapeuK === 1 ? [hx + 13, hy + 4] : ch === "noel" ? [hx + 14.5, hy + 8.5] : meio && !CHAPEU[ch] ? [hx + 14.5, hy + 5.5] : [hx + 26, hy + 7], w:FW, h:FH, k };
+    c.v8 = { lamp:a.chapeuK === 1 ? [hx + 13, hy + 4] : ch === "noel" ? [hx + 14.5, hy + 8.5] : TROF[ch] ? [hx + TROF[ch].luz[0], hy + TROF[ch].luz[1]] : meio && !CHAPEU[ch] ? [hx + 14.5, hy + 5.5] : [hx + 26, hy + 7], w:FW, h:FH, k };
     return c;
   }
   /* ---------- v9: a toupeira e os 5 bichos antigos em resolução dobrada (cada um com a silhueta dele) ---------- */
@@ -592,6 +605,7 @@ var V6 = (() => {
   /* 30/11b (pedido do Mateus): bichos no estilo chibi (cabeção, olhão, sorriso, óculos redondos, capacete amarelo).
      Os desenhos novos vêm de bichos-chibi.js e trocam os do FINO; sem o arquivo (ou se der erro), ficam os de antes. */
   try { if (window.TOUPIX_CHIBI) TOUPIX_CHIBI({ FINO, PAL8, MERG, BICHO, ROSTO8, GRUPOS, S, salva:() => salva(), fE, fR, fTri, fCurva, fP, fPoe, sSet, sGet, FW, FH }); } catch (e) { console.error("[chibi]", e); }
+  try { if (window.TOUPIX_TROFEUS) TOUPIX_TROFEUS({ fE, fR, fTri, fCurva, fP, sSet, sGet, sOutline, fNovo, GRUPOS, TROF }); } catch (e) { console.error("[itens dos chefões]", e); }
   function merg8(b, f, k, uso){
     const R = MERG[b && b.fino] || MERG[emUso("bicho", uso)] || MERG.toupeira, P = PAL8[R.p], F = P[R.f], M = P[R.m], C = 26, s = fNovo();
     const ch = emUso("chapeu", uso), ro = emUso("roupa", uso), ex = emUso("extra", uso);
@@ -620,12 +634,13 @@ var V6 = (() => {
     if (R.pad === "casco") { fE(s, C, cy, bw, 13, P[0], 1); const d = f; for (let y = 22; y <= 44; y++) for (let x = C - 13; x <= C + 13; x++) { const dx = (x + .5 - C) / bw, dy = (y + .5 - cy) / 13; if (dx * dx + dy * dy > .9) continue;
         if ((x + d * 2 + (((y / 6) | 0) % 2) * 4) % 8 === 0 || y % 6 === 0) sSet(s, x, y, P[0][2]); } fE(s, C - 3, cy - 5, 3, 2, [P[0][1], P[0][1], P[0][0]]); }
     if (R.pad === "espinhos") for (let y = 23; y <= 41; y += 4) fTri(s, [C - 2, y + 3], [C + 2, y + 3], [C, y - 1], P[2]);
-    if (ROUPA8[ro]) fRoupa(s, ROUPA8[ro]);
+    if (ROUPA8[ro]) fRoupa(s, ROUPA8[ro]); else if (TROF[ro]) fRoupa(s, TROF[ro].corpo);
     // ----- o que vai nas costas (de costas, aparece por cima do tronco)
-    const a = { costas:[C - 3, 26], pescoco:[24, C - 7, C + 7], peito:[C, 30], frente:true, chapeu:[C - 15, Math.round(cabY - hr * .85 - 7)], olhos:[], nariz:[C, 10], boca:[C, 12] };
+    const a = { costas:[C - 3, 26], pescoco:[24, C - 7, C + 7], peito:[C, 30], frente:true, nuca:1, chapeu:[C - 15, Math.round(cabY - hr * .85 - 7)], olhos:[], nariz:[C, 10], boca:[C, 12] };
     if (ex === "capa") { for (let k2 = 0; k2 <= 19; k2++) for (let x = Math.round(C - 5 - k2 * .35); x <= Math.round(C + 5 + k2 * .35); x++) sSet(s, x, 25 + k2, k2 > 16 ? "#9c1f1a" : (x + k2) % 7 === 0 ? "#ff6a5c" : "#e0332a"); }
     else if (ATRAS8[ex]) ATRAS8[ex](s, a);
     if (ex === "cachecol") EXTRA8.cachecol(s, a);
+    [[ro, "frente"], [ex, "tras"], [ex, "frente"]].forEach(([id, p]) => trofeu(s, a, id, p));
     // ----- patas da frente (ou asas): alternam, cavando para a frente da cabeça
     const braco = R.p === "pand" ? P[1] : R.p === "texu" ? P[2] : R.p === "rapo" ? P[2] : F;
     if (R.est === "flap") { const W8 = R.p === "ping" ? F : P[3]; [-1, 1].forEach(l => { const ab = par > 0 ? 0 : 1; fE(s, C + l * (bw + 4 + ab * 2), 27 + ab * 4, 3.6 + ab * 1.6, 10 - ab * 3, W8); }); }
@@ -651,7 +666,7 @@ var V6 = (() => {
     if (R.cab8) R.cab8(s, { C, cabY, hr, par, f, P, F, M });      // 20/12: o que fica na cabeça vista de trás (crina, chifres, babados)
     // ----- chapéu / capacete
     const pal = { ...MCOL, ...COR, ...(CASCO[ch] || {}) }, [hx, hy] = a.chapeu;
-    if (ch === "noel") fGorro(s, hx, hy); else if (CHAPEU[ch]) fChapeu(s, CHAPEU[ch], pal, hx, hy); else fCapacete(s, pal, hx, hy, LUZ_MEIO.includes(b && b.fino));
+    if (ch === "noel") fGorro(s, hx, hy); else if (TROF[ch]) trofeu(s, a, ch, "frente"); else if (CHAPEU[ch]) fChapeu(s, CHAPEU[ch], pal, hx, hy); else fCapacete(s, pal, hx, hy, LUZ_MEIO.includes(b && b.fino));
     if (R.ore === "longa") [-1, 1].forEach(l => { fE(s, C + l * 5, 6, 2.6, 6.5, F); fE(s, C + l * 5, 7, 1.1, 4.4, P[2]); });   // 20/12: orelhonas por cima do chapéu (a cabeça maior escondia)
     sOutline(s, FCONT);
     const c = document.createElement("canvas"); c.width = Math.round(FW * k); c.height = Math.round(FH * k); const g2 = c.getContext("2d");
@@ -716,6 +731,11 @@ var V6 = (() => {
     show("v6conqP", true); $("v6conqP").scrollTop = 0; $("v6conqX").focus();
   }
 
+  /* ---------- itens dos chefões da Masmorra (24/12): ninguém compra; quem sorteia é o js/masmorra-premio.js ---------- */
+  const trofeuDe = chefe => Object.values(TROF).find(t => t.de === chefe) || null;
+  const ganhaTrofeu = id => { if (TROF[id] && !S.itens[id]) { S.itens[id] = 1; salva(); } };
+  const vesteTrofeu = id => { if (TROF[id] && tem(id)) { S.uso[TROF[id].g] = id; salva(); veste(); } };
+
   /* ---------- guarda-roupa ---------- */
   let aba = 0;
   function previa(){
@@ -731,11 +751,11 @@ var V6 = (() => {
     escondePaineis(); if (typeof qual === "number") aba = qual; moedasUI(); previa();
     $("v6abas").innerHTML = L10("v6Tabs").map((n, i) => `<button type="button" data-aba="${i}" class="${i === aba ? "on" : ""}">${n}</button>`).join("");
     const [grupo, lista] = GRUPOS[aba], box = $("v6itens"); box.innerHTML = "";
-    lista.forEach(([id, preco]) => {
+    lista.forEach(([id, preco, chefe]) => {
       const usando = emUso(grupo) === id, meu = tem(id), b = document.createElement("button"); b.type = "button"; b.dataset.item = id;
-      b.className = "v6item" + (usando ? " uso" : meu ? " tem" : S.moedas < preco ? " caro" : "");
+      b.className = "v6item" + (usando ? " uso" : meu ? " tem" : chefe || S.moedas < preco ? " caro" : "");
       b.appendChild(miniatura(grupo, id));
-      const n = document.createElement("b"); n.textContent = nomeItem(id); const p = document.createElement("small"); p.textContent = usando ? tr("v6Use") : meu ? tr("v6Have") : "🪙 " + fmtL(preco);
+      const n = document.createElement("b"); n.textContent = nomeItem(id); const p = document.createElement("small"); p.textContent = usando ? tr("v6Use") : meu ? tr("v6Have") : chefe ? "🔒 " + tr("mChefe_" + chefe) : "🪙 " + fmtL(preco);
       b.appendChild(n); b.appendChild(p); box.appendChild(b);
     });
     show("v6loja", true);
@@ -743,13 +763,14 @@ var V6 = (() => {
   function clicaItem(id){
     const [grupo, lista] = GRUPOS[aba], it = lista.find(x => x[0] === id); if (!it) return;
     if (!tem(id)) {
+      if (it[2]) { $("v6lojaMsg").textContent = tr("mItSo", { x:tr("mChefe_" + it[2]), p:premioPct() }) + (it[2] === "krampus" ? " " + tr("mItNatal") : ""); SOM.erro(); return; }
       if (S.moedas < it[1]) { $("v6lojaMsg").textContent = tr("v6Poor", { n:it[1] - S.moedas }); SOM.erro(); return; }
       S.itens[id] = 1; S.pago[id] = it[1]; acerta(); $("v6lojaMsg").textContent = tr("v6Bought", { x:nomeItem(id) }); SOM.pousa(3);
     } else { $("v6lojaMsg").textContent = ""; SOM.clique(); }
     S.uso[grupo] = id; salva(); veste(); pintaNaja(); abreLoja(); avisaConq(confereConq());
   }
 
-  return { mergulho, aluno, S, tem, salva, calmo, bicho, veste, naja0, najaVestida, pintaNaja, moedasUI, ganha, toast, confereConq, avisaConq, textoConq, abreConq, abreLoja, clicaItem, emUso, nomeItem, gemas, GRUPOS, previa };
+  return { mergulho, aluno, trofeuSo, trofeuDe, ganhaTrofeu, vesteTrofeu, TROF, S, tem, salva, calmo, bicho, veste, naja0, najaVestida, pintaNaja, moedasUI, ganha, toast, confereConq, avisaConq, textoConq, abreConq, abreLoja, clicaItem, emUso, nomeItem, gemas, GRUPOS, previa };
 })();
 /* ================= v6 (parte 2): régua de desempenho, imagem de compartilhar, volta à superfície, intro, tutorial, cenário e animações ================= */
 (() => {

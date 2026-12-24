@@ -169,6 +169,7 @@ const masmTem = nv => typeof BANCO_MASMORRA !== "undefined" && BANCO_MASMORRA.so
 function masmSegue(g, r){
   const m = g.m; if (!RACE || RACE.acabou || !m || g.gid !== RACE.g.gid) return;
   if (mode === "raceWait") { show("cdown", false); mode = "masmEspera"; }
+  premioOlha(g, r);
   if (m.pk) return mesaSegue(g, r);   // 24/12: só chefões, com mão de pôquer (js/masmorra-mesa.js)
   RACE.m = m; if (m.hp && !(m.f === "luta" || RACE.andar === m.a)) return;   // cheguei no fim da luta: espero o próximo andar
   if (m.a !== RACE.andar) masmAndar(g, r);
@@ -244,9 +245,9 @@ function masmLutaRes(g, r){   // a luta acabou: prêmio ou dano, e todo mundo pa
   RACE.fase = "res"; RACE.fim = Infinity; RACE.luta = null; RACE.mesa = null; mode = "raceMsg"; ["bar","qp"].forEach(id => show(id, false)); $("ans").blur();
   if (!m.inf) { vidas = (m.v || {})[eu] ?? 0; if (!win) Object.keys(m.v || {}).forEach(u => { const a = RACE.vAntes[u] ?? 0, d = m.v[u]; if (d < a) MASM_CENA.evento(u, "dano", { antes:a, depois:d }); });
     else Object.keys(m.v || {}).forEach(u => { if (m.v[u] > (RACE.vAntes[u] ?? 0)) MASM_CENA.chefeDiz(u, "+1 ❤", "#ff9aac"); }); }   // o cálice da roleta, ou quem voltou do além
-  if (win) { if (bati) score += CHEFE_PREMIO; if (eraFantasma && vidas > 0) RACE.fantasma = false; SOM.pousa(5); vib([40, 50, 120]); } else { SOM.urro(); SOM.bote(); vib([60, 40, 200]); }
+  let caiu = ""; if (win) { if (bati) { score += CHEFE_PREMIO; caiu = premioSorteia(m); } if (eraFantasma && vidas > 0) RACE.fantasma = false; SOM.pousa(5); vib([40, 50, 120]); } else { SOM.urro(); SOM.bote(); vib([60, 40, 200]); }
   MASM_CENA.chefeFim(win);
-  $("cdown").innerHTML = win ? `<b>${tr("mVenceu")}</b>${bati ? ` · +${CHEFE_PREMIO}` : ""}${eraFantasma && vidas > 0 ? ` · ${tr("mVoltou")}` : ""}` : `${tr("mPerdeu")}${!m.inf && vidas < antes ? " · −1 ❤" : ""}`; show("cdown", true); corridaPublica();
+  $("cdown").innerHTML = win ? `<b>${tr("mVenceu")}</b>${bati ? ` · +${CHEFE_PREMIO}` : ""}${caiu ? ` · <span style="display:inline-block">🎁 ${caiu}</span>` : ""}${eraFantasma && vidas > 0 ? ` · ${tr("mVoltou")}` : ""}` : `${tr("mPerdeu")}${!m.inf && vidas < antes ? " · −1 ❤" : ""}`; show("cdown", true); corridaPublica();
   RACE.passando = true; const mapa = Object.fromEntries(g.order.map(u => [u, { k:1, cor:win ? "#ffd257" : null }]));
   setTimeout(() => { if (!RACE || RACE.andar !== andar || RACE.acabou || RACE.fechando) return;
     MASM_CENA.passa(mapa).then(() => { if (!RACE || RACE.andar !== andar) return; RACE.passando = false; if (RACE.fase === "desce") masmDesce(); }); }, 1300);
@@ -332,7 +333,7 @@ function corridaAcertou(a){
   $("cdown").innerHTML = `“${esc(aTxt(a))}” · <b>${L10("tiers")[a.tier]}</b> · ${T.pts} × ${P.mult} = +${pts} · ${tr("mEsperando")}`; show("cdown", true);
 }
 function corridaPublica(){ if (!ON || !RACE) return; const c = { g:RACE.g.gid, d:score, n:RACE.andar || 0, x:RACE.acabou || RACE.fantasma ? 1 : 0 };
-  if (RACE.p) c.p = RACE.p; if (RACE.r) c.r = RACE.r; if (RACE.h) c.h = RACE.h; if (RACE.vt) c.vt = RACE.vt; if (RACE.ap) c.ap = RACE.ap;
+  if (RACE.p) c.p = RACE.p; if (RACE.r) c.r = RACE.r; if (RACE.h) c.h = RACE.h; if (RACE.vt) c.vt = RACE.vt; if (RACE.ap) c.ap = RACE.ap; if (RACE.it) c.it = RACE.it;
   FB.update(oRef(`${ON.code}/live/${ON.uid}`), { c }); }
 function corridaParou(txt){ RACE.acabou = true; RACE.fim = Infinity; RACE.fimTotal = Infinity; mode = "raceFim"; ["bar","qp","bSkip","masm"].forEach(id => show(id, false)); $("cdown").innerHTML = txt; show("cdown", true); corridaPublica(); }
 function corridaSemVida(){ if (!RACE || RACE.acabou) return; if (!RACE.fantasma) masmFantasma(); }
@@ -402,10 +403,10 @@ function corridaTick(g){
   document.head.appendChild(st);
   const T = { pt:{ mAndar:"ANDAR {n}", mTempo:"O TEMPO ACABOU", mEscolha:"ESCOLHA UMA PORTA", mPorta_facil:"FÁCIL", mPorta_media:"MÉDIA", mPorta_dificil:"DIFÍCIL", mLotou:"LOTOU!", mPenal:"−2 s (demorou pra escolher)", mEsperando:"ESPERANDO OS OUTROS…", mVagas:"VAGAS POR PORTA: {n}",
                     mAbriu:"PORTA ABERTA! +{p} · manda mais: vale metade", mMais:"mais uma…", mExtra1:"1 resposta extra · +{p}", mExtraN:"{n} respostas extras · +{p}", mFechou:"FECHANDO O ANDAR…",
-                    mAtaque:"ataque!", mChefeDica:"TODOS CONTRA ELE! resposta rara bate mais", mJaDisse:"“{name}” já foi, tenta outra", mVenceu:"CHEFÃO DERROTADO!", mVoltou:"VOCÊ VOLTOU COM 1 ❤", mPerdeu:"O CHEFÃO VENCEU ESSA", mChefe_medusa:"MEDUSA", mChefe_minotauro:"MINOTAURO", mChefe_ness:"LEVIATÃ", mChefe_krampus:"KRAMPUS", mChefe_ciclope:"CICLOPE", mChefe_centimano:"CENTÍMANO", mChefe_kitsune:"KITSUNE", mChefe_kappa:"KAPPA", mChefe_pegrande: "PÉ-GRANDE", mChefe_chupacabra: "CHUPA-CABRA", mChefe_mula: "MULA SEM CABEÇA", mChefe_boitata: "BOITATÁ", mChefe_cuca: "CUCA", mChefe_corposeco: "CORPO-SECO", mChefe_esfinge: "ESFINGE", mChefe_hidra:"HIDRA", mChefe_cerbero:"CÉRBERO", mChefe_tengu:"TENGU", mChefe_mapinguari:"MAPINGUARI" },
+                    mAtaque:"ataque!", mChefeDica:"TODOS CONTRA ELE! resposta rara bate mais", mJaDisse:"“{name}” já foi, tenta outra", mVenceu:"CHEFÃO DERROTADO!", mVoltou:"VOCÊ VOLTOU COM 1 ❤", mPerdeu:"O CHEFÃO VENCEU ESSA", mChefe_medusa:"MEDUSA", mChefe_minotauro:"MINOTAURO", mChefe_ness:"LEVIATÃ", mChefe_krampus:"KRAMPUS", mChefe_ciclope:"CICLOPE", mChefe_centimano:"CENTÍMANO", mChefe_kitsune:"KITSUNE", mChefe_kappa:"KAPPA", mChefe_pegrande: "PÉ-GRANDE", mChefe_chupacabra: "CHUPA-CABRA", mChefe_mula: "MULA SEM CABEÇA", mChefe_boitata: "BOITATÁ", mChefe_cuca: "CUCA", mChefe_corposeco: "CORPO-SECO", mChefe_esfinge: "ESFINGE", mChefe_quimera:"QUIMERA", mChefe_kraken:"KRAKEN", mChefe_fenix:"FÊNIX", mChefe_golem:"GOLEM DE PEDRA", mChefe_wendigo:"WENDIGO", mChefe_manticora:"MANTÍCORA", mChefe_hidra:"HIDRA", mChefe_cerbero:"CÉRBERO", mChefe_tengu:"TENGU", mChefe_mapinguari:"MAPINGUARI" },
               en:{ mAndar:"FLOOR {n}", mTempo:"TIME'S UP", mEscolha:"CHOOSE A DOOR", mPorta_facil:"EASY", mPorta_media:"MEDIUM", mPorta_dificil:"HARD", mLotou:"FULL!", mPenal:"−2 s (slow to choose)", mEsperando:"WAITING FOR THE OTHERS…", mVagas:"SPOTS PER DOOR: {n}",
                     mAbriu:"DOOR OPEN! +{p} · keep going: half points", mMais:"one more…", mExtra1:"1 extra answer · +{p}", mExtraN:"{n} extra answers · +{p}", mFechou:"CLOSING THE FLOOR…",
-                    mAtaque:"attack!", mChefeDica:"ALL AGAINST IT! rare answers hit harder", mJaDisse:"“{name}” is taken, try another", mVenceu:"BOSS DEFEATED!", mVoltou:"YOU'RE BACK WITH 1 ❤", mPerdeu:"THE BOSS WON THIS ONE", mChefe_medusa:"MEDUSA", mChefe_minotauro:"MINOTAUR", mChefe_ness:"LEVIATHAN", mChefe_krampus:"KRAMPUS", mChefe_ciclope:"CYCLOPS", mChefe_centimano:"HECATONCHEIRE", mChefe_kitsune:"KITSUNE", mChefe_kappa:"KAPPA", mChefe_pegrande: "BIGFOOT", mChefe_chupacabra: "CHUPACABRA", mChefe_mula: "HEADLESS MULE", mChefe_boitata: "BOITATÁ", mChefe_cuca: "CUCA", mChefe_corposeco: "DRY CORPSE", mChefe_esfinge: "SPHINX", mChefe_hidra:"HYDRA", mChefe_cerbero:"CERBERUS", mChefe_tengu:"TENGU", mChefe_mapinguari:"MAPINGUARI" } };
+                    mAtaque:"attack!", mChefeDica:"ALL AGAINST IT! rare answers hit harder", mJaDisse:"“{name}” is taken, try another", mVenceu:"BOSS DEFEATED!", mVoltou:"YOU'RE BACK WITH 1 ❤", mPerdeu:"THE BOSS WON THIS ONE", mChefe_medusa:"MEDUSA", mChefe_minotauro:"MINOTAUR", mChefe_ness:"LEVIATHAN", mChefe_krampus:"KRAMPUS", mChefe_ciclope:"CYCLOPS", mChefe_centimano:"HECATONCHEIRE", mChefe_kitsune:"KITSUNE", mChefe_kappa:"KAPPA", mChefe_pegrande: "BIGFOOT", mChefe_chupacabra: "CHUPACABRA", mChefe_mula: "HEADLESS MULE", mChefe_boitata: "BOITATÁ", mChefe_cuca: "CUCA", mChefe_corposeco: "DRY CORPSE", mChefe_esfinge: "SPHINX", mChefe_quimera:"CHIMERA", mChefe_kraken:"KRAKEN", mChefe_fenix:"PHOENIX", mChefe_golem:"STONE GOLEM", mChefe_wendigo:"WENDIGO", mChefe_manticora:"MANTICORE", mChefe_hidra:"HYDRA", mChefe_cerbero:"CERBERUS", mChefe_tengu:"TENGU", mChefe_mapinguari:"MAPINGUARI" } };
   Object.assign(STR.pt, T.pt); Object.assign(STR.en, T.en);
   setInterval(() => { try { if (!race || !RACE || RACE.acabou || (mode !== "ask" && mode !== "porta")) return; const t = masmTopo(); $("hDig").textContent = t;   // o relógio da partida corre na tela
     if (mode === "ask") $("qLabel").textContent = t; else masmRodape(); } catch (e) {} }, 500);
