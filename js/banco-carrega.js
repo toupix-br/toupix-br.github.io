@@ -8,8 +8,8 @@
 (function () {
   const LIVRES = "#v6tut, #cfg, #howP, #instP, #instFaixa, #v6loja, #v6conqP, #menuX, #bMenu, #bSom, #bCfg, #bHow, #bOnline, #oCancel, #v8d_bOnline, #msMaisB, #msMaisX, #v6bLoja, #v6bConq, #v8d_v6bLoja, #v8d_v6bConq, #v6moedas, #bancoAviso";
   const BOTAO = "button, a[href], [role=button], input[type=submit]";
-  Object.assign(STR.pt, { bancoVem: "trazendo as perguntas pra toca…", bancoEspera: "Trazendo as perguntas pra toca…", bancoErro: "As perguntas não chegaram. Confira a internet.", bancoDeNovo: "TENTAR DE NOVO" });
-  Object.assign(STR.en, { bancoVem: "bringing the prompts to the burrow…", bancoEspera: "Bringing the prompts to the burrow…", bancoErro: "The prompts didn't arrive. Check your connection.", bancoDeNovo: "TRY AGAIN" });
+  Object.assign(STR.pt, { bancoEspera: "Trazendo as perguntas pra toca…", bancoErro: "As perguntas não chegaram. Confira a internet.", bancoDeNovo: "TENTAR DE NOVO" });
+  Object.assign(STR.en, { bancoEspera: "Bringing the prompts to the burrow…", bancoErro: "The prompts didn't arrive. Check your connection.", bancoDeNovo: "TRY AGAIN" });
 
   const tags = [...document.querySelectorAll('script[type="toupix/banco"]')];
   const solta = [...document.scripts].find(s => /^(dados|perguntas-)/.test(s.getAttribute("src") || "") && s.type !== "toupix/banco");
