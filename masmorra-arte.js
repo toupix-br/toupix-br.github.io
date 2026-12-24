@@ -752,5 +752,5 @@
     return { fundo, meio, frente, luzes: luzes.concat(extra.L), vivos: extra.V, objetos: ["tocha"].concat(extra.O.filter(o => o !== "tocha")), aberturas: ab, sombras: S, geo: G, tema: T };
   }
 
-  window.MASM_ARTE = { ctx, cenario, porta, vagas, fogo, TEMA, geo: (A, lay) => { usa(A); return geo(lay); }, entrada, geoEntrada, grade, plataforma };
+  window.MASM_ARTE = { ctx, cenario, porta, vagas, fogo, TEMA, geo: (A, lay) => { usa(A); return geo(lay); }, entrada, geoEntrada, grade, plataforma, bandeira: (g, A, lay, andar, tr) => { usa(A); bandeira(g, geo(lay), andar, tr); } };
 })();

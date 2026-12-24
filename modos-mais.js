@@ -762,7 +762,7 @@
     } catch (e) { ZN.ok = false; console.error("[modos-mais] zonas da masmorra", e); try { ZN.cor.remove(); ZN.fx.remove(); ZN.nomeEl.remove(); } catch (e2) {} return; }
     ZN.raf = requestAnimationFrame(zonaQuadro);
   }
-  function zonaEntra(andar, o) { if (!ZN.ok || !zonaTelas()) return; if (o && "vidas" in o) ZN.nVidas = o.inf ? 0 : Math.max(o.vidasMax || 0, o.vidas || 0); const z = ZN.forcada || zonaDoAndar(andar), mudou = !ZN.z || ZN.z.id !== z.id; ZN.andar = andar; ZN.z = z;
+  function zonaEntra(andar, o) { if (!ZN.ok || !zonaTelas()) return; if (o && o.chefe && o.chefe.mesa) { ZN.z = null; ZN.andar = andar; return; }   /* 24/12: cada chefão já tem o seu lugar (masmorra-lugares.js) */ if (o && "vidas" in o) ZN.nVidas = o.inf ? 0 : Math.max(o.vidasMax || 0, o.vidas || 0); const z = ZN.forcada || zonaDoAndar(andar), mudou = !ZN.z || ZN.z.id !== z.id; ZN.andar = andar; ZN.z = z;
     if (mudou && (andar > 1 || ZN.forcada) && !(o && o.chefe)) { const n = ZN.nomeEl, cor = z.cor ? z.cor.replace(/[\d.]+\)$/, "1)") : "#f2a93b"; n.style.setProperty("--zc", cor); n.innerHTML = `<b>${z.icone} ${z.nome[pt() ? 0 : 1]}</b><small>${pt() ? "andar" : "floor"} ${andar}</small>`; n.classList.remove("on"); void n.offsetWidth; n.classList.add("on"); }
     if (ZN.tmo) { clearTimeout(ZN.tmo); ZN.tmo = 0; ZN.raf = 0; }
     if (!ZN.raf) { ZN.ult = ZN.visto = performance.now(); ZN.raf = requestAnimationFrame(zonaQuadro); } }
