@@ -139,5 +139,6 @@
     g.save(); alvos.forEach((A, i) => { if (!reduz) G.viaja(D, f, A, i * 17); if (A.def) redoma(D, reduz ? IMPACTO + 270 : f, A); else if (f >= IMPACTO && !reduz) G.bate(D, f - IMPACTO, A, i * 17); }); g.restore();
   }
   const toupeira = (id, f, reduz) => { if (!GOLPE[id] || f < IMPACTO || f > DUR) return null; const e = GOLPE[id].toupeira(f - IMPACTO); return reduz ? { cor: e.cor, a: e.a || 0, dura: true } : e; };
-  window.MASM_GOLPE = { PREPARA, IMPACTO, DUR, tem: id => !!GOLPE[id], desenha, toupeira, IDS: Object.keys(GOLPE) };
+  window.MASM_GOLPE = { PREPARA, IMPACTO, DUR, tem: id => !!GOLPE[id], desenha, toupeira, IDS: Object.keys(GOLPE),
+    PECAS: { pincel, sorte, ate, estilhaco, fumaca, rocha, mao, tonta, COR: { FOGO, AGUA, POCAO, VENTO, AZUL, ROXO, TERRA, ROCHA, NEVE } } };   // o masmorra-atos.js usa as mesmas peças
 })();
