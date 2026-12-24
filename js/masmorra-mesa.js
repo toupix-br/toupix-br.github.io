@@ -45,7 +45,7 @@ const mesaNome = i => tr("mMao_" + MASM_POKER.MAOS[i].id);
 function mesaSegue(g, r){
   const m = RACE.m = g.m, chegando = ["res", "rol", "sorte", "desce"].includes(m.f); if (chegando && RACE.andar !== m.a) return;   // cheguei no fim da luta: espero o próximo chefão
   if (m.a !== RACE.andar) { masmAndar(g, r); RACE.mesa = { rd:0, g:{}, ditas:{}, bati:false, mao:0 }; document.body.classList.add("masmLuta", "masmMesa");
-    SOM.urro(REDUZ ? 0 : .75); if (m.bx === "krampus") SOM.guizos(); vib([60, 690, 260]); }
+    SOM.urro(REDUZ ? 0 : window.MASM_ATO ? .85 : .75); if (m.bx === "krampus") SOM.guizos(); vib([60, 690, 260]); }
   const M = RACE.mesa;
   if (m.f === "luta") { if (M.rd !== m.rd) mesaRodada(m); return mesaCartas(g, r); }
   if (m.f === "mao") { if (M.mao !== m.rd) mesaMostra(g, r); return; }
@@ -108,7 +108,7 @@ function mesaMostra(g, r){   // a mão da mesa: cartas, nome da mão, conta, e a
   $("mMao").classList.remove("hide"); mesaTopo();
   if (X) { SOM.pousa(Math.min(5, Math.max(0, h.i - 1))); if (cs.some(k => m.g[k][1] === eu) && X.pts) { score += X.pts; corridaPublica(); }
     const bate = REDUZ ? 400 : 1500, todas = cs.concat(so), passo = Math.min(110, 700 / todas.length); todas.forEach((k, i) => setTimeout(vale(() => MASM_CENA.chefeGolpe(m.g[k][1], dano[k], "", masmCor(m.g[k][0]))), bate + (REDUZ ? 0 : i * passo)));
-    setTimeout(vale(() => { MASM_CENA.chefeVida(m.hv); vib(h.i >= 5 ? [40, 50, 120] : 40); }), bate + 380); } else MASM_CENA.chefeVida(m.hv);
+    setTimeout(vale(() => { MASM_CENA.chefeVida(m.hv); vib(h.i >= 5 ? [40, 50, 120] : 40); }), bate + 380); if (m.hv <= 0 && window.MASM_ATO && !REDUZ) setTimeout(vale(() => MASM_CENA.chefeCai()), bate + 1700); } else MASM_CENA.chefeVida(m.hv);
   // depois ele revida: em grupo, quem não jogou carta perde vidas (mais nos andares altos); na fúria, todo mundo perde. O escudo segura uma vez
   const antes = RACE.vAntes, feridos = m.inf ? [] : Object.keys(m.v || {}).filter(u => m.v[u] < (antes[u] ?? 0)); RACE.vAntes = { ...(m.v || {}) };
   const def = h.def || [];
