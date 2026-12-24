@@ -1,9 +1,9 @@
 /* ================= 24/12 (pedido do quito): A QUEDA DE CADA RESPOSTA =================
    Quanto mais rara a resposta, mais fundo a toupeira cai (os metros ficam em TIERS, no js/perguntas.js). Aqui fica o que se vê na queda:
-   - um contador de metros correndo embaixo dela, com a raridade trocando a cada linha que ela passa (COMUM, RARA, ÉPICA...);
+   - o nome da raridade embaixo dela, trocando a cada linha que ela passa (COMUM, RARA, ÉPICA...). Os metros ficam só no painel PROFUNDIDADE, lá em cima (pedido do quito);
    - riscos dos lados conforme a velocidade, e um tranco com terra voando quando fura uma camada nova;
    - um clarão na chegada, da MÍTICA pra cima, e "atravessou N camadas" no cartão.
-   Com "reduzir movimento" fica só o contador. Pra desligar tudo: QUEDA_VIVA = false. */
+   Com "reduzir movimento" fica só o nome da raridade. Pra desligar tudo: QUEDA_VIVA = false. */
 var QUEDA_VIVA = true;
 (function () {
   if (!QUEDA_VIVA) return;
@@ -46,10 +46,9 @@ var QUEDA_VIVA = true;
       for (let i = 0; i < n; i++) { const lado = i % 2 ? 1 : -1, x = C.x + lado * (SPX * 13 + h(i, q) * (W / 2 - SPX * 13)), len = PX * (12 + h(i + 9, q) * 40 * (.4 + f)); ctx.globalAlpha = .1 + .22 * f * h(i, q + 3); ctx.fillRect(snap(x), snap(h(i + 5, q) * H), PX, len); }
       ctx.globalAlpha = 1; }
     if (clarao > 0) { ctx.globalAlpha = clarao; ctx.fillStyle = corClarao; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
-    // contador de metros e raridade, embaixo da toupeira
-    const m = Math.max(0, moleD - Q.lines.from), k = Math.max(0, Q.tier), cor = Q.tier < 0 ? "#f5e9d6" : corDe(k), base = estreito ? 34 : 52, pop = quieto ? 0 : Q.pop * Q.pop, y = Math.min(H - base * 1.9, cy + SPX * 17 + base * .6);
-    texto(`${fmtL(Math.floor(m))} m`, C.x, y + (quieto ? 0 : Q.tranco * PX * 3), Math.round(base * (1 + pop * .16 + k * .05)), cor);
-    if (Q.tier >= 0) texto(L10("tiers")[k] + (k > 0 ? "!".repeat(Math.min(3, k)) : ""), C.x, y + base * 1.15, Math.round(base * .52 * (1 + pop * .5)), cor);
+    // o nome da raridade, embaixo da toupeira
+    if (Q.tier >= 0) { const k = Q.tier, base = estreito ? 34 : 52, pop = quieto ? 0 : Q.pop * Q.pop, y = Math.min(H - base * 1.9, cy + SPX * 17 + base * .6);
+      texto(L10("tiers")[k] + (k > 0 ? "!".repeat(Math.min(3, k)) : ""), C.x, y + (quieto ? 0 : Q.tranco * PX * 3), Math.round(base * .52 * (1 + pop * .5)), corDe(k)); }
     ctx.restore();
   }
   const up = update; update = function (dt) { up(dt); try { passo(dt); } catch (e) {} };
