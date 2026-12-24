@@ -91,9 +91,10 @@ function mesaMostra(g, r){   // a mão da mesa: cartas, nome da mão, conta, e a
   // depois ele revida: em grupo, quem não jogou carta perde vidas (mais nos andares altos); na fúria, todo mundo perde. O escudo segura uma vez
   const antes = RACE.vAntes, feridos = m.inf ? [] : Object.keys(m.v || {}).filter(u => m.v[u] < (antes[u] ?? 0)); RACE.vAntes = { ...(m.v || {}) };
   const def = h.def || [];
-  if (feridos.length || def.length) setTimeout(vale(() => { MASM_CENA.chefeAtaca(); SOM.urro(); SOM.bote(); feridos.forEach(u => MASM_CENA.evento(u, "dano", { antes:antes[u], depois:m.v[u] }));
+  if (feridos.length || def.length) setTimeout(vale(() => { SOM.urro(); const chega = MASM_CENA.chefeAtaca(feridos.map(u => ({ u })).concat(def.map(u => ({ u, def:true }))));   // o golpe próprio do chefão viaja; o coração só some quando chega
+   setTimeout(vale(() => { SOM.bote(); feridos.forEach(u => MASM_CENA.evento(u, "dano", { antes:antes[u], depois:m.v[u] }));
     def.forEach(u => MASM_CENA.chefeDiz(u, tr("mSegurou"), "#8ad4ff")); if (def.includes(eu)) { $("cdown").innerHTML = tr("mEscudoSegurou"); show("cdown", true); }
-    if (feridos.includes(eu)) { const foi = (antes[eu] ?? 0) - (m.v[eu] ?? 0); vidas = m.v[eu] ?? 0; vib([60, 40, 200]); $("cdown").innerHTML = `${tr(MASM_POKER.quantas(m.g, eu) ? "mFuriaDoeu" : "mSemCarta")} · −${foi} ❤`; show("cdown", true); if (vidas <= 0 && !RACE.fantasma) masmFantasma(); } }), REDUZ ? 900 : 3300);
+    if (feridos.includes(eu)) { const foi = (antes[eu] ?? 0) - (m.v[eu] ?? 0); vidas = m.v[eu] ?? 0; vib([60, 40, 200]); $("cdown").innerHTML = `${tr(MASM_POKER.quantas(m.g, eu) ? "mFuriaDoeu" : "mSemCarta")} · −${foi} ❤`; show("cdown", true); if (vidas <= 0 && !RACE.fantasma) masmFantasma(); } }), chega); }), REDUZ ? 900 : 3300);
 }
 /* ----- CAÇA-NÍQUEIS: três rolos giram e param em 3 itens; cada um vota num (dá pra trocar de ideia) e o mais votado vale pra sala toda ----- */
 const MESA_ICO = {   // desenhos 12 x 12
