@@ -3,6 +3,7 @@
    está no masmorra-cena.js (chefe...) e o que a pessoa digita está no js/online-modos.js (masmLuta).
    Monstros de lenda, imponentes mas sem clima de demônio (24/12, pedido dele). O chefão é sorteado no masmSorteiaChefe, sem repetir na partida.
    Chefão novo: faça uma função que desenha numa grade de lg x ag e ponha na LISTA. boca = 0 fechada, 1 aberta; fase = 0 ou 1 (as duas poses de quando ele está parado);
+   "m" = altura em metros, do chão à ponta mais alta: é ela que dá o tamanho na luta, na mesma escala pra todos (MAIOR = o mais alto, que ocupa o espaço todo).
    Pra ficar no estilo dos outros: corpo com musc() (já faz o fio de sombra), bronze e pedra turquesa (medalhao, pulseira, ombreira), pano VINHO. O acabamento de luz e sombra da beirada é igual pra todos, no fim da tela().
    "olhos" = [x, y, raio] de cada brilho. bola() e tubo() já fazem a luz e a sombra: você só dá a lista de cores, da mais escura pra mais clara. */
 (function () {
@@ -321,16 +322,19 @@
   };
   // os que só entram no sorteio da versão só de chefões (mas todo celular sabe desenhar: quem escolhe a versão é o líder)
   const NOVOS = [
-    { id: "ciclope", lg: 176, ag: 172, dy: 10, des: ciclope, luz: "150,240,220", olhos: [[88, 36, 12]] }, { id: "centimano", lg: 226, ag: 184, dy: 13, des: centimano, luz: "255,205,120", olhos: [] },
-    { id: "kitsune", lg: 190, ag: 170, dy: 8, des: kitsune, luz: "120,205,255", olhos: [[84, 71, 6], [106, 71, 6]] }, { id: "kappa", lg: 168, ag: 170, dy: 4, des: kappa, luz: "255,225,120", olhos: [[74, 50, 6], [95, 50, 6]] }];
-  const LISTA = [{ id: "medusa", lg: 172, ag: 152, dy: 8, esc: 1.34, des: medusa, luz: "255,214,90", olhos: [[78, 44, 8], [94, 44, 8]] }, { id: "minotauro", lg: 160, ag: 168, dy: 7, des: minotauro, luz: "255,170,80", olhos: [[70, 42, 6], [90, 42, 6]] },
-    { id: "ness", lg: 172, ag: 156, dy: 8, esc: 1.34, des: ness, luz: "150,255,230", olhos: [[74, 35, 8]] }].concat(window.MASM_VERSAO === "portas" ? [] : NOVOS);
+    { id: "ciclope", m: 4.7, lg: 176, ag: 172, dy: 10, des: ciclope, luz: "150,240,220", olhos: [[88, 36, 12]] }, { id: "centimano", m: 5, lg: 226, ag: 184, dy: 13, des: centimano, luz: "255,205,120", olhos: [] },
+    { id: "kitsune", m: 3.8, lg: 190, ag: 170, dy: 8, des: kitsune, luz: "120,205,255", olhos: [[84, 71, 6], [106, 71, 6]] }, { id: "kappa", m: 3, lg: 168, ag: 170, dy: 4, des: kappa, luz: "255,225,120", olhos: [[74, 50, 6], [95, 50, 6]] }];
+  const LISTA = [{ id: "medusa", m: 3.6, lg: 172, ag: 152, dy: 8, esc: 1.34, des: medusa, luz: "255,214,90", olhos: [[78, 44, 8], [94, 44, 8]] }, { id: "minotauro", m: 4.2, lg: 160, ag: 168, dy: 7, des: minotauro, luz: "255,170,80", olhos: [[70, 42, 6], [90, 42, 6]] },
+    { id: "ness", m: 5.5, lg: 172, ag: 156, dy: 8, esc: 1.34, des: ness, luz: "150,255,230", olhos: [[74, 35, 8]] }].concat(window.MASM_VERSAO === "portas" ? [] : NOVOS);
   // só no evento de Natal: quem decide é o js/online-modos.js (masmSorteiaChefe), que grava o id em game.m.bx
-  const ESPECIAIS = [{ id: "krampus", lg: 160, ag: 174, dy: 13, des: krampus, luz: "255,200,110", olhos: [[71, 52, 6], [89, 52, 6]] }];
+  const ESPECIAIS = [{ id: "krampus", m: 4, lg: 160, ag: 174, dy: 13, des: krampus, luz: "255,200,110", olhos: [[71, 52, 6], [89, 52, 6]] }];
   const doAndar = (a, id) => LISTA.concat(ESPECIAIS, NOVOS).find(x => x.id === id) || LISTA[(Math.max(1, Math.round(a / 5)) - 1) % LISTA.length];
   function pintado(c, cor) { const k = document.createElement("canvas"); k.width = c.width; k.height = c.height; const g = k.getContext("2d"); g.drawImage(c, 0, 0); g.globalCompositeOperation = "source-atop"; g.fillStyle = cor; g.fillRect(0, 0, k.width, k.height); return k; }
   // amplia sem borrar: na tela o desenho é reduzido liso, e os pixels saem todos do mesmo tamanho
   const grande = c => { const k = document.createElement("canvas"); k.width = c.width * 4; k.height = c.height * 4; const g = k.getContext("2d"); g.imageSmoothingEnabled = false; g.drawImage(c, 0, 0, k.width, k.height); return k; };
-  const imagens = (a, id) => { const b = doAndar(a, id); if (!b.img) { b.img = grande(tela(b, 0, 0)); b.img2 = grande(tela(b, 0, 1)); b.aberta = grande(tela(b, 1, 0)); b.branco = pintado(b.aberta, "rgba(255,250,235,.65)"); b.sombra = pintado(b.img, "#0a0c14"); } return b; };
+  // quanto da altura da imagem o bicho ocupa (tirando a folga em cima e embaixo), e o tamanho dele em relação ao maior de todos
+  const ocupa = c => { const w = c.width, d = c.getContext("2d").getImageData(0, 0, w, c.height).data; let a = -1, z = 0; for (let y = 0; y < c.height; y++) for (let x = 0; x < w; x++) if (d[(y * w + x) * 4 + 3]) { if (a < 0) a = y; z = y; break; } return (z - a + 1) / c.height; };
+  const MAIOR = Math.max(...LISTA.concat(ESPECIAIS, NOVOS).map(b => b.m));
+  const imagens = (a, id) => { const b = doAndar(a, id); if (!b.img) { const t = tela(b, 0, 0); b.porte = b.m / MAIOR / ocupa(t); b.img = grande(t); b.img2 = grande(tela(b, 0, 1)); b.aberta = grande(tela(b, 1, 0)); b.branco = pintado(b.aberta, "rgba(255,250,235,.65)"); b.sombra = pintado(b.img, "#0a0c14"); } return b; };
   window.MASM_CHEFE = { LISTA, ESPECIAIS, doAndar, imagens };
 })();
