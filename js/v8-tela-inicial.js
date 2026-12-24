@@ -188,7 +188,7 @@ var V8 = (function () {
   const copia = c => { const k = document.createElement("canvas"); k.width = c.width; k.height = c.height; try { k.getContext("2d").drawImage(c, 0, 0); } catch (e) {} return k; };
   const clica0 = V6.clicaItem;
   V6.clicaItem = function (id) {
-    const antes = JSON.stringify(V6.S.uso), velho = copia(prev), abaNaja = !!(el("v6abas").querySelector(".on") && +el("v6abas").querySelector(".on").dataset.aba >= 5);
+    const antes = JSON.stringify(V6.S.uso), velho = copia(prev), on = el("v6abas").querySelector(".on"), abaNaja = !!on && /^naja/.test(V6.GRUPOS[+on.dataset.aba][0]);
     clica0(id);
     const largura = prev.width; cabe(); if (prev.width !== largura || JSON.stringify(V6.S.uso) !== antes) cena();          // bicho de outro tamanho: o espelho acompanha
     if (JSON.stringify(V6.S.uso) !== antes) troca(abaNaja ? prevN : prev, velho); else arruma();      // sem moedas (ou já vestido): nada de nuvem

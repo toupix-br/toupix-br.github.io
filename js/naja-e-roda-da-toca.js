@@ -219,6 +219,7 @@ function oAssume(pl, velho){
 // o novo líder vira o juiz: liga o relógio do bote; se o líder caiu no meio de um bote, começa a rodada nova
 function oViraJuiz(g){ oMarca(ON.room.live); if (g.phase === "bite") { ON.biting = true; setTimeout(() => oDepoisBote(g.bit), 2500); } else oRelogio(); }
 async function oSai(fechou){
+  if (ON && ON.solo) return soSai();   // Masmorra sozinho (js/masmorra-so.js)
   if (!ON) return; if (ON.jogo) oLimpaCena(false); show("bVida", false); show("oFim", false); show("vRes", false);   // o ranking final fica na tela depois da partida (ON.jogo já é false): fecha sempre
   // started = false: a partida online marcou "começou"; sem desmarcar, a Cavada não começa depois de sair
   const o = ON; ON = null; started = false; if (o.off) o.off(); if (o.tick) clearInterval(o.tick); if (o.vigia) clearInterval(o.vigia);

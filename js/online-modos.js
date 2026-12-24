@@ -57,6 +57,7 @@ function oFimTela(r){
     if (resta > 0) { clearTimeout(ON.masmFimTO); ON.masmFimTO = setTimeout(() => { if (ON && ON.room && ON.room.game && ON.room.game.phase === "fim") oFimTela(ON.room); }, resta + 30); return; }
   }
   if (ON.jogo) oLimpaCena(false);
+  if (ON.solo) return soFim();   // Masmorra sozinho: a tela final é outra (js/masmorra-so.js)
   let lista;
   if (g.modo === "corrida") lista = g.order.map(u => { const x = oViva(lv, u, "c", g) || {}, d = x.d || 0; return { u, v:d, txt:`${tr("rPts", { n:fmtL(d) })} · ${tr("mAndar", { n:x.n || 0 })}` }; });
   else if (ehVel(g.modo)) lista = g.order.map(u => ({ u, v:(g.pts || {})[u] || 0, txt:tr("rPts", { n:(g.pts || {})[u] || 0 }) }));
@@ -136,7 +137,7 @@ function corridaTela(r){
   const g = r.game, eu = ON.uid, joga = g.order.includes(eu), pl = r.players || {}, lv = r.live || {}, vid = g.cfg.vidas || 0;
   if (!ON.jogo) { ON.jogo = true; oEntraCena();
     if (joga) corridaEntra(g); else { masmLiga(); MASM_CENA.assistir(); $("cdown").innerHTML = tr("rSpect"); show("cdown", true); } }
-  oRankDesenha(`🏰 ${tr("cRound")}`, g.order.filter(u => pl[u]).map(u => { const x = oViva(lv, u, "c", g) || {}, v = masmVidaDe(g, u);
+  if (!ON.solo) oRankDesenha(`🏰 ${tr("cRound")}`, g.order.filter(u => pl[u]).map(u => { const x = oViva(lv, u, "c", g) || {}, v = masmVidaDe(g, u);
     return { nome:pl[u].name, me:u === eu, out:!!(vid && v <= 0), d:x.d || 0, txt:`${tr("rPts", { n:fmtL(x.d || 0) })}${vid ? " " + "❤".repeat(Math.max(0, v)) : ""}` }; }).sort((a, b) => b.d - a.d));
   if (joga && RACE && g.m) { try { masmSegue(g, r); } catch (e) { console.error("[masmorra]", e); } }
   if (ON.host === eu) corridaTick(g);
@@ -149,7 +150,7 @@ function corridaEntra(g){
   $("squares").innerHTML = ""; $("hDig").textContent = tr("cRound"); moleD = -SURF; hopV = 0;
   masmLiga(); MASM_CENA.novaPartida(); RACE.vidasMax = vidas;
   const pl = (ON.room && ON.room.players) || {}, jog = g.order.filter(u => pl[u]).map(u => ({ u, nome:pl[u].name, eu:u === ON.uid, ap:u === ON.uid ? RACE.ap : null }));
-  const falta = RACE.t0 - FB.now(); if (falta > 1500) MASM_CENA.entrada(jog, Math.min(8700, falta - 300));   // todos chegam pela floresta e descem no elevador (dentro da contagem)
+  const falta = RACE.t0 - FB.now(); if (falta > 1500) MASM_CENA.entrada(jog, Math.min(8700, falta - 300)); else if (ON.solo) MASM_CENA.desce(Math.max(300, falta), jog);   // todos chegam pela floresta e descem no elevador (dentro da contagem)
   mode = "raceWait"; corridaPublica();
 }
 function corridaEspera(){   // contagem até a largada (o relógio é o do servidor, igual pra todo mundo)
@@ -159,7 +160,7 @@ function corridaEspera(){   // contagem até a largada (o relógio é o do servi
   const g = ON && ON.room && ON.room.game; if (g && g.m && g.gid === RACE.g.gid) masmSegue(g, ON.room);
 }
 const masmRelogio = () => { const s = Math.max(0, Math.ceil((RACE.fimTotal - FB.now()) / 1000)); return `⏱ ${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
-const masmTopo = () => `${tr("mAndar", { n:RACE.andar })} · ${RACE.vid ? "❤".repeat(Math.max(0, vidas)) : "❤ ∞"} · ${masmRelogio()}${RACE.penal && (mode === "ask" || mode === "check") ? ` · ${tr("mPenal")}` : ""}`;
+const masmTopo = () => `${tr("mAndar", { n:RACE.andar })} · ${RACE.vid ? "❤".repeat(Math.max(0, vidas)) : "❤ ∞"} · ${ON && ON.solo ? soTopo() : masmRelogio()}${RACE.penal && (mode === "ask" || mode === "check") ? ` · ${tr("mPenal")}` : ""}`;
 // embaixo, enquanto escolhe: "ESCOLHA UMA PORTA · VAGAS POR PORTA: 2 · ⏱ 3:12 · 1.240 pts" (escolheu = "ESPERANDO OS OUTROS…")
 function masmRodape(){ if (!RACE || mode !== "porta") return; const m = RACE.m, tenho = !!m && ((m.o || {})[ON.uid] != null || !!(RACE.p && RACE.p.a === m.a));
   $("cdown").innerHTML = `${tenho ? tr("mEsperando") : tr("mEscolha") + (m ? " · " + tr("mVagas", { n:m.vg }) : "")} · ${masmRelogio()} · ${tr("rPts", { n:fmtL(score) })}`; show("cdown", true); }
@@ -168,6 +169,7 @@ const masmTem = nv => typeof BANCO_MASMORRA !== "undefined" && BANCO_MASMORRA.so
 function masmSegue(g, r){
   const m = g.m; if (!RACE || RACE.acabou || !m || g.gid !== RACE.g.gid) return;
   if (mode === "raceWait") { show("cdown", false); mode = "masmEspera"; }
+  premioOlha(g, r);
   if (m.pk) return mesaSegue(g, r);   // 24/12: só chefões, com mão de pôquer (js/masmorra-mesa.js)
   RACE.m = m; if (m.hp && !(m.f === "luta" || RACE.andar === m.a)) return;   // cheguei no fim da luta: espero o próximo andar
   if (m.a !== RACE.andar) masmAndar(g, r);
@@ -241,10 +243,11 @@ function corridaGolpe(a){
 function masmLutaRes(g, r){   // a luta acabou: prêmio ou dano, e todo mundo passa pela porta do meio
   const m = g.m, eu = ON.uid, andar = m.a, win = !!m.win, bati = RACE.mesa ? RACE.mesa.bati : Object.keys(RACE.h.l).length > 0, antes = vidas, eraFantasma = RACE.fantasma;
   RACE.fase = "res"; RACE.fim = Infinity; RACE.luta = null; RACE.mesa = null; mode = "raceMsg"; ["bar","qp"].forEach(id => show(id, false)); $("ans").blur();
-  if (!m.inf) { vidas = (m.v || {})[eu] ?? 0; if (!win) Object.keys(m.v || {}).forEach(u => { const a = RACE.vAntes[u] ?? 0, d = m.v[u]; if (d < a) MASM_CENA.evento(u, "dano", { antes:a, depois:d }); }); }
-  if (win) { if (bati) score += CHEFE_PREMIO; if (eraFantasma && vidas > 0) RACE.fantasma = false; SOM.pousa(5); vib([40, 50, 120]); } else { SOM.urro(); SOM.bote(); vib([60, 40, 200]); }
+  if (!m.inf) { vidas = (m.v || {})[eu] ?? 0; if (!win) Object.keys(m.v || {}).forEach(u => { const a = RACE.vAntes[u] ?? 0, d = m.v[u]; if (d < a) MASM_CENA.evento(u, "dano", { antes:a, depois:d }); });
+    else Object.keys(m.v || {}).forEach(u => { if (m.v[u] > (RACE.vAntes[u] ?? 0)) MASM_CENA.chefeDiz(u, "+1 ❤", "#ff9aac"); }); }   // o cálice da roleta, ou quem voltou do além
+  let caiu = ""; if (win) { if (bati) { score += CHEFE_PREMIO; caiu = premioSorteia(m); } if (eraFantasma && vidas > 0) RACE.fantasma = false; SOM.pousa(5); vib([40, 50, 120]); } else { SOM.urro(); SOM.bote(); vib([60, 40, 200]); }
   MASM_CENA.chefeFim(win);
-  $("cdown").innerHTML = win ? `<b>${tr("mVenceu")}</b>${bati ? ` · +${CHEFE_PREMIO}` : ""}${eraFantasma && vidas > 0 ? ` · ${tr("mVoltou")}` : ""}` : `${tr("mPerdeu")}${!m.inf && vidas < antes ? " · −1 ❤" : ""}`; show("cdown", true); corridaPublica();
+  $("cdown").innerHTML = win ? `<b>${tr("mVenceu")}</b>${bati ? ` · +${CHEFE_PREMIO}` : ""}${caiu ? ` · <span style="display:inline-block">🎁 ${caiu}</span>` : ""}${eraFantasma && vidas > 0 ? ` · ${tr("mVoltou")}` : ""}` : `${tr("mPerdeu")}${!m.inf && vidas < antes ? " · −1 ❤" : ""}`; show("cdown", true); corridaPublica();
   RACE.passando = true; const mapa = Object.fromEntries(g.order.map(u => [u, { k:1, cor:win ? "#ffd257" : null }]));
   setTimeout(() => { if (!RACE || RACE.andar !== andar || RACE.acabou || RACE.fechando) return;
     MASM_CENA.passa(mapa).then(() => { if (!RACE || RACE.andar !== andar) return; RACE.passando = false; if (RACE.fase === "desce") masmDesce(); }); }, 1300);
@@ -313,7 +316,7 @@ function masmDesce(){ RACE.fase = "desce"; if (RACE.passando || RACE.desceu || R
 function masmFantasma(){   // sem vidas: vira fantasma e continua vendo a masmorra
   RACE.fantasma = true; RACE.fim = Infinity; SOM.sem(); ["bar","qp","bSkip"].forEach(id => show(id, false));
   if (mode === "ask" || mode === "check" || mode === "porta") mode = "raceFantasma";
-  $("cdown").innerHTML = `${tr("cOut")} · ${tr("rPts", { n:fmtL(score) })} · ${tr("mAndar", { n:RACE.andar })}`; show("cdown", true); corridaPublica();
+  $("cdown").innerHTML = `${tr(ON.solo ? "mSoCaiu" : "cOut")} · ${tr("rPts", { n:fmtL(score) })} · ${tr("mAndar", { n:RACE.andar })}`; show("cdown", true); corridaPublica();
 }
 function corridaAcertou(a){
   if (RACE.mesa) return mesaJoga(a);
@@ -330,14 +333,14 @@ function corridaAcertou(a){
   $("cdown").innerHTML = `“${esc(aTxt(a))}” · <b>${L10("tiers")[a.tier]}</b> · ${T.pts} × ${P.mult} = +${pts} · ${tr("mEsperando")}`; show("cdown", true);
 }
 function corridaPublica(){ if (!ON || !RACE) return; const c = { g:RACE.g.gid, d:score, n:RACE.andar || 0, x:RACE.acabou || RACE.fantasma ? 1 : 0 };
-  if (RACE.p) c.p = RACE.p; if (RACE.r) c.r = RACE.r; if (RACE.h) c.h = RACE.h; if (RACE.vt) c.vt = RACE.vt; if (RACE.ap) c.ap = RACE.ap;
+  if (RACE.p) c.p = RACE.p; if (RACE.r) c.r = RACE.r; if (RACE.h) c.h = RACE.h; if (RACE.vt) c.vt = RACE.vt; if (RACE.ap) c.ap = RACE.ap; if (RACE.it) c.it = RACE.it;
   FB.update(oRef(`${ON.code}/live/${ON.uid}`), { c }); }
 function corridaParou(txt){ RACE.acabou = true; RACE.fim = Infinity; RACE.fimTotal = Infinity; mode = "raceFim"; ["bar","qp","bSkip","masm"].forEach(id => show(id, false)); $("cdown").innerHTML = txt; show("cdown", true); corridaPublica(); }
 function corridaSemVida(){ if (!RACE || RACE.acabou) return; if (!RACE.fantasma) masmFantasma(); }
 // o relógio da partida acabou: as grades fecham (o líder manda a tela final)
 function corridaFimTempo(){ if (!RACE || RACE.acabou || RACE.fechando) return; RACE.fechando = true; SOM.sem(); vib(60);
   mode = "raceMsg"; RACE.fim = Infinity; ["bar","qp","bSkip"].forEach(id => show(id, false)); $("ans").blur();
-  const txt = `${tr("cEnd")} · ${tr("rPts", { n:fmtL(score) })} · ${tr("mAndar", { n:RACE.andar })}`;
+  const txt = `${tr(ON && ON.solo ? "mSoFim" : "cEnd")} · ${tr("rPts", { n:fmtL(score) })} · ${tr("mAndar", { n:RACE.andar })}`;
   MASM_CENA.fecha().then(() => { if (RACE && !RACE.acabou) corridaParou(txt); }); }
 function corridaAcabou(){   // o MEU tempo da porta acabou: aviso o líder (quem tira a vida é ele, no fim da pergunta)
   if (!RACE || RACE.acabou) return;
@@ -400,10 +403,10 @@ function corridaTick(g){
   document.head.appendChild(st);
   const T = { pt:{ mAndar:"ANDAR {n}", mTempo:"O TEMPO ACABOU", mEscolha:"ESCOLHA UMA PORTA", mPorta_facil:"FÁCIL", mPorta_media:"MÉDIA", mPorta_dificil:"DIFÍCIL", mLotou:"LOTOU!", mPenal:"−2 s (demorou pra escolher)", mEsperando:"ESPERANDO OS OUTROS…", mVagas:"VAGAS POR PORTA: {n}",
                     mAbriu:"PORTA ABERTA! +{p} · manda mais: vale metade", mMais:"mais uma…", mExtra1:"1 resposta extra · +{p}", mExtraN:"{n} respostas extras · +{p}", mFechou:"FECHANDO O ANDAR…",
-                    mAtaque:"ataque!", mChefeDica:"TODOS CONTRA ELE! resposta rara bate mais", mJaDisse:"“{name}” já foi, tenta outra", mVenceu:"CHEFÃO DERROTADO!", mVoltou:"VOCÊ VOLTOU COM 1 ❤", mPerdeu:"O CHEFÃO VENCEU ESSA", mChefe_medusa:"MEDUSA", mChefe_minotauro:"MINOTAURO", mChefe_ness:"LEVIATÃ", mChefe_krampus:"KRAMPUS", mChefe_ciclope:"CICLOPE", mChefe_centimano:"CENTÍMANO", mChefe_kitsune:"KITSUNE", mChefe_kappa:"KAPPA", mChefe_pegrande: "PÉ-GRANDE", mChefe_chupacabra: "CHUPA-CABRA", mChefe_mula: "MULA SEM CABEÇA", mChefe_boitata: "BOITATÁ", mChefe_cuca: "CUCA", mChefe_corposeco: "CORPO-SECO", mChefe_hidra:"HIDRA", mChefe_cerbero:"CÉRBERO", mChefe_tengu:"TENGU", mChefe_mapinguari:"MAPINGUARI" },
+                    mAtaque:"ataque!", mChefeDica:"TODOS CONTRA ELE! resposta rara bate mais", mJaDisse:"“{name}” já foi, tenta outra", mVenceu:"CHEFÃO DERROTADO!", mVoltou:"VOCÊ VOLTOU COM 1 ❤", mPerdeu:"O CHEFÃO VENCEU ESSA", mChefe_medusa:"MEDUSA", mChefe_minotauro:"MINOTAURO", mChefe_ness:"LEVIATÃ", mChefe_krampus:"KRAMPUS", mChefe_ciclope:"CICLOPE", mChefe_centimano:"CENTÍMANO", mChefe_kitsune:"KITSUNE", mChefe_kappa:"KAPPA", mChefe_pegrande: "PÉ-GRANDE", mChefe_chupacabra: "CHUPA-CABRA", mChefe_mula: "MULA SEM CABEÇA", mChefe_boitata: "BOITATÁ", mChefe_cuca: "CUCA", mChefe_corposeco: "CORPO-SECO", mChefe_esfinge: "ESFINGE", mChefe_quimera:"QUIMERA", mChefe_kraken:"KRAKEN", mChefe_fenix:"FÊNIX", mChefe_golem:"GOLEM DE PEDRA", mChefe_wendigo:"WENDIGO", mChefe_manticora:"MANTÍCORA", mChefe_hidra:"HIDRA", mChefe_cerbero:"CÉRBERO", mChefe_tengu:"TENGU", mChefe_mapinguari:"MAPINGUARI" },
               en:{ mAndar:"FLOOR {n}", mTempo:"TIME'S UP", mEscolha:"CHOOSE A DOOR", mPorta_facil:"EASY", mPorta_media:"MEDIUM", mPorta_dificil:"HARD", mLotou:"FULL!", mPenal:"−2 s (slow to choose)", mEsperando:"WAITING FOR THE OTHERS…", mVagas:"SPOTS PER DOOR: {n}",
                     mAbriu:"DOOR OPEN! +{p} · keep going: half points", mMais:"one more…", mExtra1:"1 extra answer · +{p}", mExtraN:"{n} extra answers · +{p}", mFechou:"CLOSING THE FLOOR…",
-                    mAtaque:"attack!", mChefeDica:"ALL AGAINST IT! rare answers hit harder", mJaDisse:"“{name}” is taken, try another", mVenceu:"BOSS DEFEATED!", mVoltou:"YOU'RE BACK WITH 1 ❤", mPerdeu:"THE BOSS WON THIS ONE", mChefe_medusa:"MEDUSA", mChefe_minotauro:"MINOTAUR", mChefe_ness:"LEVIATHAN", mChefe_krampus:"KRAMPUS", mChefe_ciclope:"CYCLOPS", mChefe_centimano:"HECATONCHEIRE", mChefe_kitsune:"KITSUNE", mChefe_kappa:"KAPPA", mChefe_pegrande: "BIGFOOT", mChefe_chupacabra: "CHUPACABRA", mChefe_mula: "HEADLESS MULE", mChefe_boitata: "BOITATÁ", mChefe_cuca: "CUCA", mChefe_corposeco: "DRY CORPSE", mChefe_hidra:"HYDRA", mChefe_cerbero:"CERBERUS", mChefe_tengu:"TENGU", mChefe_mapinguari:"MAPINGUARI" } };
+                    mAtaque:"attack!", mChefeDica:"ALL AGAINST IT! rare answers hit harder", mJaDisse:"“{name}” is taken, try another", mVenceu:"BOSS DEFEATED!", mVoltou:"YOU'RE BACK WITH 1 ❤", mPerdeu:"THE BOSS WON THIS ONE", mChefe_medusa:"MEDUSA", mChefe_minotauro:"MINOTAUR", mChefe_ness:"LEVIATHAN", mChefe_krampus:"KRAMPUS", mChefe_ciclope:"CYCLOPS", mChefe_centimano:"HECATONCHEIRE", mChefe_kitsune:"KITSUNE", mChefe_kappa:"KAPPA", mChefe_pegrande: "BIGFOOT", mChefe_chupacabra: "CHUPACABRA", mChefe_mula: "HEADLESS MULE", mChefe_boitata: "BOITATÁ", mChefe_cuca: "CUCA", mChefe_corposeco: "DRY CORPSE", mChefe_esfinge: "SPHINX", mChefe_quimera:"CHIMERA", mChefe_kraken:"KRAKEN", mChefe_fenix:"PHOENIX", mChefe_golem:"STONE GOLEM", mChefe_wendigo:"WENDIGO", mChefe_manticora:"MANTICORE", mChefe_hidra:"HYDRA", mChefe_cerbero:"CERBERUS", mChefe_tengu:"TENGU", mChefe_mapinguari:"MAPINGUARI" } };
   Object.assign(STR.pt, T.pt); Object.assign(STR.en, T.en);
   setInterval(() => { try { if (!race || !RACE || RACE.acabou || (mode !== "ask" && mode !== "porta")) return; const t = masmTopo(); $("hDig").textContent = t;   // o relógio da partida corre na tela
     if (mode === "ask") $("qLabel").textContent = t; else masmRodape(); } catch (e) {} }, 500);
