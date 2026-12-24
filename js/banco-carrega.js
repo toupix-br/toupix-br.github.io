@@ -53,7 +53,7 @@
     const it = fn(); let parou = performance.now();
     (function fatia() {
       // em celular lento o desenho da tela come quase todo o tempo: a fatia cresce junto com a espera, pra montagem não ficar pra trás
-      const agora = performance.now(), fim = agora + (guardado ? 250 : Math.min(200, Math.max(45, (agora - parou) * 2)));
+      const agora = performance.now(), fim = agora + (guardado ? Math.min(900, Math.max(250, (agora - parou) * 5)) : Math.min(200, Math.max(45, (agora - parou) * 2)));
       try { while (performance.now() < fim) if (it.next().done) return etapas(depois); }
       catch (e) { console.error("[banco]", e); return etapas(depois); }
       parou = performance.now(); setTimeout(fatia, 0);
