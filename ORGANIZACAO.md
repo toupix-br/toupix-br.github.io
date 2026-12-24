@@ -173,6 +173,8 @@ As linhas `>` do fim baixam a raridade de famosos que estavam raros demais.
 
 **4ª rodada (24/12, pedido do quito):** umas 4.500 respostas que o jogo recusava, em 96 perguntas (bichos, profissões, objetos, lugares, comidas, marcas, "algo que lembra…"), e umas 1.500 raridades altas demais que desceram. Fica no fim do `VARREDURA_TXT`, no bloco "4ª rodada".
 
+**5ª rodada (24/12, print do quito):** personagens que o jogo recusava em "personagem de filme ou de série", "de desenho" e "de videogame", e nas mesmas perguntas "Com a letra X" ("Edgar Mãos de Tesoura" vale como Edward).
+
 ## Os arquivos de `js/` (na ordem em que carregam)
 | Arquivo | O que tem |
 |---|---|
