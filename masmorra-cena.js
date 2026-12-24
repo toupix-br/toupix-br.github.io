@@ -883,7 +883,7 @@
     if (J.chefe) desenhaChefe(g, agora);
     // toupeiras: fantasmas atrás, depois os outros, eu por último
     const ordem = J.jog.slice().sort((a, b) => (a.vivo - b.vivo) || (a.eu - b.eu));
-    const gp = golpeAgora(agora), alvosGp = gp ? gp.alvos.map(a => ({ x: a.j.x, y: a.j.y, alt: a.j.escala, def: a.def })) : null;
+    const gp = golpeAgora(agora), noGolpe = (j, def) => ({ x: j.x, y: j.y, alt: j.escala, def }), alvosGp = gp ? gp.alvos.map(a => noGolpe(a.j, a.def)) : null;
     ordem.forEach(j => {
       const s = bichoJ(j); if (!s) return;
       let x = j.x, pe = j.y, alt = j.escala, alfa = j.vivo ? 1 : 0.35;
@@ -891,7 +891,7 @@
         x = j.x + (p.x + p.w / 2 - j.x) * fe; pe = j.y + (p.y + p.h - j.y) * fe; alt = j.escala * (1 - 0.35 * fe); alfa *= fe > 0.85 ? (1 - fe) / 0.15 : 1; }
       const anda = j.correndo && !reduz, pulo = anda ? Math.abs(Math.sin(agora / 70)) * P * 2 : (j.vivo ? Math.round(Math.sin(agora / 380 + x) * P * 0.5) : Math.sin(agora / 500 + x) * P * 2);
       const gol = j.golpe ? (agora - j.golpe) / 700 : 9, treme = gol < 0.6 ? Math.round(Math.sin(gol * 60) * P * 1.5) : 0, verm = gol < 0.7 && Math.floor(gol * 14) % 2 === 0;
-      const alvo = gp && gp.alvos.find(a => a.j === j && !a.def), ef = alvo ? window.MASM_GOLPE.toupeira(gp.id, agora - gp.t0, reduz, J.chefe.caixa, alvosGp, j) : null, desvia = gp && !reduz && j.vivo && !gp.alvos.some(a => a.j === j) ? window.MASM_GOLPE.salta(gp.id, agora - gp.t0, J.chefe.caixa, alvosGp, j) * j.escala : 0;
+      const alvo = gp && gp.alvos.find(a => a.j === j && !a.def), ef = alvo ? window.MASM_GOLPE.toupeira(gp.id, agora - gp.t0, reduz, J.chefe.caixa, alvosGp, noGolpe(j)) : null, desvia = gp && !reduz && j.vivo && !gp.alvos.some(a => a.j === j) ? window.MASM_GOLPE.salta(gp.id, agora - gp.t0, J.chefe.caixa, alvosGp, noGolpe(j)) * j.escala : 0;
       if (ef && ef.tam) alt *= ef.tam;
       const k = alt / s.height, w = Math.round(s.width * k);
       const bote = J.mar && j.vivo && j.barco ? window.MASM_LUGAR.barco(Math.round(j.escala), j.barco, P > 2 ? Math.round(P / 2) : P) : null, by = Math.round(j.y + j.escala * 0.1 - (bote ? bote.agua : 0)), bx = bote ? Math.round(x - bote.w / 2) : 0;

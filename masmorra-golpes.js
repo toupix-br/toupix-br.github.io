@@ -44,18 +44,27 @@
     if (v > 0) { const e = Math.max(1, l * .075); g.globalAlpha = v; D.bola(x - l * .04, y - a * .36, l * .34, "rgba(80,230,210,.28)"); simbolo(D, x - l * .04, y - a * .36, e, (sem || 0) % 5, "#a8fff0"); g.globalAlpha = 1; }
     if (racha > 0) for (let k = 0; k < 16 * racha; k++) p(x + Math.sin(k * 2.1 + (sem || 0)) * l * .16 + (k - 8) * l * .03, y - a * (.92 - k * .056), s * (k % 3 ? 1 : 2), s * 2, "#120c0a"); };
 
-  // GIRO DO MINOTAURO: o machado sai da mão esquerda dele, passa numa meia volta (180 graus) na frente de todo mundo, da esquerda pra direita, e segue girando até voltar pra mão.
-  // O desenho é o b.armaImg (4 pixels por ponto): a mão segura no ponto 108 do cabo e o meio da lâmina fica no 37, a CABO pontos dela. Na meia volta o cabo estica conforme a distância; a lâmina não deforma
-  const CABO = 71, GIRA = [600, 1010], VOLTA = 1760, SOBRA = .3, LEVA = Math.PI + SOBRA * 2, macio = t => t * t * (3 - 2 * t);
-  const roda = (c, V) => ({ cx: c.x + c.w / 2, rx: Math.max(c.w * .72, ...V.map(A => Math.abs(A.x - c.x - c.w / 2) * 1.06)) });   // meio da volta e até onde ela alcança
-  const torce = f => f < GIRA[0] ? .13 * macio(ate(f, 70, PREPARA)) : f < 1250 ? .13 - .29 * macio(ate(f, ...GIRA)) : -.16 * (1 - macio(ate(f, 1250, VOLTA)));   // quanto o corpo dele torce pro lado
-  const giroEm = (c, V, x) => { const { cx, rx } = roda(c, V), u = (Math.PI + SOBRA - Math.acos(Math.max(-1, Math.min(1, (x - cx) / rx)))) / LEVA; return GIRA[0] + (.5 - Math.sin(Math.asin(1 - 2 * u) / 3)) * (GIRA[1] - GIRA[0]); };   // em que ms a lâmina passa por quem está em x
+  // GIRO DO MINOTAURO: ele pega o machado com as duas mãos e dá meia volta (180 graus) com ele, da esquerda pra direita, sempre do tamanho que o machado tem parado.
+  // A lâmina não chega nas toupeiras: quando ela aponta pra uma, solta uma meia-lua que voa reto até lá. ONDA = quantos ms a meia-lua leva
+  // O desenho é o b.armaImg (4 pixels por ponto): a mão segura no ponto 108 do cabo, a CABO pontos do meio da lâmina
+  const CABO = 71, GIRA = [490, 820], ONDA = 170, VOLTA = 1700, SOBRA = .3, LEVA = Math.PI + SOBRA * 2, macio = t => t * t * (3 - 2 * t);
+  const torce = f => f < GIRA[0] ? .13 * macio(ate(f, 70, PREPARA)) : f < 1150 ? .13 - .29 * macio(ate(f, ...GIRA)) : -.16 * (1 - macio(ate(f, 1150, VOLTA)));   // quanto o corpo dele torce pro lado
+  const mira = (c, A) => Math.atan2(A.y - A.alt * .45 - c.y - c.h * .66, A.x - c.x - c.w / 2);   // em que direção da mão dele a toupeira está
+  const solta = (c, A) => { const u = Math.max(0, Math.min(1, (Math.PI + SOBRA - mira(c, A)) / LEVA)); return GIRA[0] + (.5 - Math.sin(Math.asin(1 - 2 * u) / 3)) * (GIRA[1] - GIRA[0]); };   // em que ms a lâmina aponta pra ela (o contrário do macio)
   function giro(D, f) {
-    const c = D.caixa, k = c.w / 162, A = D.alvos[0], { cx, rx } = roda(c, D.alvos), meio = { x: cx - torce(f) * c.h * .34, y: c.y + c.h * .66 }, lado = { x: c.x + c.w * .1605, y: c.y + c.h * .677 };
-    const em = t => { const o = Math.PI + SOBRA - LEVA * t, hx = cx + Math.cos(o) * rx, hy = A.y - A.alt * .42 + (Math.sin(o) - .7) * A.alt * .62, dx = hx - meio.x, dy = hy - meio.y; let ang = Math.atan2(dx, -dy); if (ang > .2) ang -= Math.PI * 2; const cabo = Math.hypot(dx, dy); return { x: meio.x, y: meio.y, ang, cabo, esc: Math.max(k * (1.35 + .6 * Math.max(0, Math.sin(o))), cabo / CABO * .5) }; };
-    const mist = (a, b, e) => ({ x: a.x + (b.x - a.x) * e, y: a.y + (b.y - a.y) * e, ang: a.ang + (b.ang - a.ang) * e, cabo: a.cabo + (b.cabo - a.cabo) * e, esc: a.esc + (b.esc - a.esc) * e }), parado = ang => ({ ...lado, ang, cabo: CABO * k, esc: k });
+    const c = D.caixa, k = c.w / 162, meio = { x: c.x + c.w / 2 - torce(f) * c.h * .34, y: c.y + c.h * .66 }, lado = { x: c.x + c.w * .1605, y: c.y + c.h * .677 };
+    const em = t => ({ ...meio, ang: SOBRA - Math.PI / 2 - LEVA * t, k }), parado = ang => ({ ...lado, ang, k }), mist = (a, b, e) => ({ x: a.x + (b.x - a.x) * e, y: a.y + (b.y - a.y) * e, ang: a.ang + (b.ang - a.ang) * e, k });
     if (f < GIRA[0]) return mist(parado(0), em(0), macio(ate(f, 70, PREPARA)));
-    return f < 1180 ? em(macio(ate(f, ...GIRA))) : mist(em(1), parado(-Math.PI * 2), macio(ate(f, 1180, VOLTA)));
+    return f < 1080 ? em(macio(ate(f, ...GIRA))) : mist(em(1), parado(-Math.PI * 2), macio(ate(f, 1080, VOLTA)));
+  }
+  // a meia-lua: sai da ponta da lâmina, cresce no caminho e deixa um rastro
+  function meiaLua(D, f, A) {
+    const { g, s, p, caixa: c } = D, t0 = solta(c, A), o = mira(c, A), k = c.w / 162, x0 = c.x + c.w / 2 + Math.cos(o) * CABO * k, y0 = c.y + c.h * .66 + Math.sin(o) * CABO * k, x1 = A.x, y1 = A.y - A.alt * .45;
+    // um disco menos outro igual, puxado pra trás: q = a grossura. Desenha linha por linha, sem repetir bloco
+    const lua = (X, Y, r, q, cor) => { const bx = X - Math.cos(o) * r * q, by = Y - Math.sin(o) * r * q, meio = y => { const m = r * r - y * y; return m > 0 ? Math.sqrt(m) : 0; }; for (let y = Y - r; y <= Y + r; y += s) { const m = meio(y - Y), n = meio(y - by), a = X - m, z = X + m, c = Math.max(a, bx - n), d = Math.min(z, bx + n); if (m < s / 2) continue; if (!n || c >= d) p(a, y, z - a, s, cor); else { if (c - a > s / 2) p(a, y, c - a, s, cor); if (z - d > s / 2) p(d, y, z - d, s, cor); } } };
+    for (let n = 3; n >= 0; n--) { const t = (f - t0) / ONDA - n * .16; if (t <= 0 || t > 1) continue; const r = A.alt * (.4 + .28 * t), X = x0 + (x1 - x0) * t - Math.cos(o) * r * .6, Y = y0 + (y1 - y0) * t - Math.sin(o) * r * .6;
+      if (n) { g.globalAlpha = .4 - n * .1; lua(X, Y, r, .3, "#ffe9a8"); } else { g.globalAlpha = 1; lua(X, Y, r, .52, "#e08a2c"); lua(X, Y, r, .38, "#ffd257"); lua(X, Y, r, .2, "#ffffff"); } }
+    g.globalAlpha = 1;
   }
 
   const GOLPE = {
@@ -84,13 +93,13 @@
       bate: (D, f, A, i) => { const { p, s, g } = D, v = Math.min(1, f / 120) * (1 - ate(f, 800, 1100)); if (v <= 0) return; for (let n = 0; n < 8; n++) { const h = n / 7, r = A.alt * (.18 + h * .5), y = A.y - h * A.alt * 1.5; for (let k = 0; k < 13; k++) { const a = f / 75 + n * .9 + k * .2, pr = Math.sin(a); g.globalAlpha = v * (.25 + k / 13 * .7) * (pr > 0 ? 1 : .4); p(A.x + Math.cos(a) * r + Math.sin(f / 160 + n * .6) * s * 2, y + pr * r * .26, s * 2, s * 1.4, VENTO[k > 9 ? 2 : k > 4 ? 1 : 0]); } } g.globalAlpha = v; for (let k = 0; k < 10; k++) { const a = f / 110 + k * .63, h = (k / 10 + f / 1100) % 1, r = A.alt * (.3 + h * .5); p(A.x + Math.cos(a) * r, A.y - h * A.alt * 1.6 + Math.sin(a) * r * .25, s * 2, s * 1.5, ["#ffc4d4", "#ec94b0", "#3fae5a"][k % 3]); } g.globalAlpha = 1; },
       toupeira: f => { const v = ate(f, 0, 1050); return { sobe: Math.sin(v * Math.PI) * .85, gira: v < 1 ? v * Math.PI * 6 : 0 }; } },
 
-    // giro do machado: meia volta na frente de todos. Quem apanha sai rodando pelo ar; quem não era alvo pula por cima da lâmina
-    minotauro: { de: [.5, .66], braco: f => f < 90 || f > VOLTA ? null : f < 1480 ? "gira" : "solta", torce, quando: (c, V, A) => giroEm(c, V, A.x), salta: f => Math.sin(ate(f, -210, 230) * Math.PI) * 1.25,
-      viaja: (D, f, A, i) => { const { g, s, p, b, caixa: c } = D; if (i || !b || !b.armaImg || f < 90 || f > VOLTA) return; const q = giro(D, f), P = (e, r) => [e.x + Math.sin(e.ang) * (e.cabo + r * e.esc), e.y - Math.cos(e.ang) * (e.cabo + r * e.esc)];
-        if (f > GIRA[0] && f < 1180) { const R = [...Array(28).keys()].map(n => giro(D, Math.max(GIRA[0], Math.min(f, GIRA[1]) - n * 6.5))), v = 1 - ate(f, GIRA[1], 1180), faixa = (Q, a, z, cor, alfa) => { g.fillStyle = cor; g.globalAlpha = alfa * v; g.beginPath(); Q.map((e, n) => P(e, z)).concat(Q.map((e, n) => P(e, a + (z - a) * n / 28)).reverse()).forEach(([x, y], n) => g[n ? "lineTo" : "moveTo"](x, y)); g.fill(); }; for (let n = 4; n <= 28; n += 3) faixa(R.slice(0, n), -20, 21, "#fff3d8", .075); faixa(R, 17, 22, "#ffffff", .75); g.globalAlpha = 1; }
-        const { armaImg: I } = b, e = q.esc / 4, h = Math.max(1, q.cabo - 23 * q.esc); g.save(); g.imageSmoothingEnabled = true; g.imageSmoothingQuality = "high"; g.translate(q.x, q.y); g.rotate(q.ang); g.drawImage(I, 0, 432, I.width, I.height - 432, -102 * e, 0, I.width * e, (I.height - 432) * e * .8); g.drawImage(I, 0, 240, I.width, 192, -102 * e, -h - 1, I.width * e, h + 2); g.drawImage(I, 0, 0, I.width, 240, -102 * e, -h - 240 * e, I.width * e, 240 * e); g.restore();
-        if (f < 1480) { g.save(); g.imageSmoothingEnabled = true; g.imageSmoothingQuality = "high"; g.translate(c.x + c.w / 2, c.y + c.h); g.transform(1, 0, torce(f), 1, 0, 0); g.drawImage(b.maos, -c.w / 2, -c.h, c.w, c.h); g.restore(); }
-        const t = ate(f, 400, 580); if (t > 0 && t < 1) { const l = s * 10 * Math.sin(t * Math.PI), [X, Y] = P(q, 14); p(X - l, Y - s / 2, l * 2, s, "#ffffff"); p(X - s / 2, Y - l, s, l * 2, "#ffffff"); } },
+    // giro do machado: meia volta na frente de todos. A meia-lua que sai da lâmina joga quem apanha pro alto; quem não era alvo dá um pulo de susto
+    minotauro: { de: [.5, .66], braco: f => f < 90 || f > VOLTA ? null : f < 1400 ? "gira" : "solta", torce, quando: (c, V, A) => solta(c, A) + ONDA, salta: f => Math.sin(ate(f, -210, 230) * Math.PI) * .7,
+      viaja: (D, f, A, i) => { const { g, s, p, b, caixa: c } = D; meiaLua(D, f, A); if (i || !b || !b.armaImg || f < 90 || f > VOLTA) return; const q = giro(D, f), P = (e, r) => [e.x + Math.sin(e.ang) * r * e.k, e.y - Math.cos(e.ang) * r * e.k];
+        if (f > GIRA[0] && f < 1000) { const R = [...Array(24).keys()].map(n => giro(D, Math.max(GIRA[0], Math.min(f, GIRA[1]) - n * 6))), v = 1 - ate(f, GIRA[1], 1000); g.fillStyle = "#fff3d8"; g.globalAlpha = .09 * v; for (let n = 4; n <= 24; n += 4) { const Q = R.slice(0, n); g.beginPath(); Q.map(e => P(e, CABO + 21)).concat(Q.map((e, m) => P(e, CABO - 20 + 41 * m / 24)).reverse()).forEach(([x, y], m) => g[m ? "lineTo" : "moveTo"](x, y)); g.fill(); } g.globalAlpha = 1; }
+        const { armaImg: I } = b, e = q.k / 4; g.save(); g.imageSmoothingEnabled = true; g.imageSmoothingQuality = "high"; g.translate(q.x, q.y); g.rotate(q.ang); g.drawImage(I, -102 * e, -432 * e, I.width * e, I.height * e); g.restore();
+        if (f < 1400) { g.save(); g.imageSmoothingEnabled = true; g.imageSmoothingQuality = "high"; g.translate(c.x + c.w / 2, c.y + c.h); g.transform(1, 0, torce(f), 1, 0, 0); g.drawImage(b.maos, -c.w / 2, -c.h, c.w, c.h); g.restore(); }
+        const t = ate(f, 400, 580); if (t > 0 && t < 1) { const l = s * 10 * Math.sin(t * Math.PI), [X, Y] = P(q, CABO + 14); p(X - l, Y - s / 2, l * 2, s, "#ffffff"); p(X - s / 2, Y - l, s, l * 2, "#ffffff"); } },
       bate: (D, f, A, i) => { const { p, s, g } = D, c = { x: A.x, y: A.y - A.alt * .45 }; if (f < 210) { const e = f / 210, L = A.alt * (.9 + e * .5); for (let k = -L; k < L; k += s) { const m = (1 - Math.abs(k) / L) * A.alt * .13 * (1 - e) + s * .5, x = c.x + k, y = c.y + k * .22 - (1 - (k / L) ** 2) * A.alt * -.12; p(x, y - m - s, s, m * 2 + s * 2, "#ffd257"); p(x, y - m, s, m * 2, "#ffffff"); } }
         const q = ate(f, 0, 520); if (q < 1) for (let k = 0; k < 26; k++) { const a = (sorte(k, i) - .62) * 1.7, v = A.alt * (.6 + sorte(k, i + 1) * 1.5), l = s * (1 + Math.round(sorte(k, 6) * 2)) * (1 - q * .5); p(c.x + Math.cos(a) * v * q, c.y + Math.sin(a) * v * q + q * q * A.alt * .7, l * 1.6, l, ["#ffffff", "#ffd257", "#ff9a3c", "#bfcddb"][k & 3]); }
         if (f > 600) fumaca(D, f - 600, { x: A.x, y: A.y + A.alt * .35, alt: A.alt * .8 }, i, TERRA.slice(1), 380, 9); if (f > 680) tonta(D, f, A, "#ffd257"); g.globalAlpha = 1; },
