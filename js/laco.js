@@ -16,7 +16,7 @@ function frame(now){
 }
 function update(dt){
   digging = false;
-  if (tw) { tw.t += dt; const p = Math.min(1, tw.t / tw.dur), e = p < .5 ? 4*p*p*p : 1 - Math.pow(-2*p + 2, 3)/2;   // acelera e freia suave
+  if (tw) { tw.t += dt; const p = Math.min(1, tw.t / tw.dur), e = tw.leve ? (p < .5 ? 2*p*p : 1 - Math.pow(-2*p + 2, 2)/2) : p < .5 ? 4*p*p*p : 1 - Math.pow(-2*p + 2, 3)/2;   // acelera e freia suave
     moleD = tw.from + (tw.to - tw.from)*e; digging = true;
     if (p >= 1) { const d = tw.done; tw = null; digging = false; d && d(); } }
   if (mode === "tour") { tourT += dt; if (moleD < TOUR_END) { moleD = Math.min(TOUR_END, moleD + Math.min(1300, 220 + tourT*160)*dt*(window.V10B ? V10B.tourK() : 1)); digging = true; } }

@@ -5,17 +5,18 @@ const BANCO_CARGA = { pronto:false, feitos:0, total:0, fila:[], quando(fn){ if (
   // trabalho pesado de um arquivo de perguntas: função* que dá "yield" de vez em quando, pra tela não travar. O arquivo seguinte da lista só roda quando esta acabar.
   etapas:[], etapa(fn){ this.etapas.push(fn); } };
 window.BANCO_CARGA = BANCO_CARGA;
-// pontuação: cada raridade vale pontos e a toupeira desce M_PONTO metros por ponto
+// cada raridade vale pontos (pts) e uma descida em metros (m). 24/12 (pedido do quito): a descida cresce bem mais que os pontos,
+// pra resposta rara atravessar várias camadas. Profundidade de uma cavada = fundoDoLog(log), nunca pontos vezes alguma coisa.
 const TIERS = [
-  { pts:10,  name:"COMMON",    col:"#9a9a9a", say:"Everyone digs here." },
-  { pts:20,  name:"RARE",      col:"#4c8dff", say:"Not bad, little digger." },
-  { pts:35,  name:"EPIC",      col:"#a35cff", say:"Now we're tunneling." },
-  { pts:55,  name:"MYTHIC",    col:"#ff4d6d", say:"The burrow whispers your name." },
-  { pts:80,  name:"LEGENDARY", col:"#ffb020", say:"Gold-grade dirt." },
-  { pts:120, name:"ULTRA",     col:"rainbow", say:"Even the bedrock is impressed." },
+  { pts:10,  m:150,  name:"COMMON",    col:"#9a9a9a", say:"Everyone digs here." },
+  { pts:20,  m:450,  name:"RARE",      col:"#4c8dff", say:"Not bad, little digger." },
+  { pts:35,  m:900,  name:"EPIC",      col:"#a35cff", say:"Now we're tunneling." },
+  { pts:55,  m:1650, name:"MYTHIC",    col:"#ff4d6d", say:"The burrow whispers your name." },
+  { pts:80,  m:2700, name:"LEGENDARY", col:"#ffb020", say:"Gold-grade dirt." },
+  { pts:120, m:4200, name:"ULTRA",     col:"rainbow", say:"Even the bedrock is impressed." },
 ];
-const M_PONTO = 15;   // metros por ponto: vale na descida, no placar, no fim, nos recordes e na imagem de compartilhar (22/12: antes o fim contava 10)
-TIERS.forEach(T => T.m = T.pts * M_PONTO);   // 15 m por ponto: dá pra chegar ao Outro lado (10.000 m) na cavada do dia
+const fundoDoLog = l => (l || []).reduce((s, x) => s + (x && TIERS[x.t] ? TIERS[x.t].m : 0), 0);   // quantos metros essas respostas cavaram
+const M_PONTO = 15;   // só pra converter recorde antigo (de 22/12 a 24/12 a descida era 15 m por ponto; antes, 10)
 const fmt = n => Math.round(n).toLocaleString("en-US");
 // as perguntas ficam em BANCO/BANCO2 (escritas à mão) e GERADAS/PADROES/MUNI_P (geradas de bases abertas, banco.js).
 // Nenhuma é montada no começo: cada uma vira lista pronta só quando aparece (o celular agradece).

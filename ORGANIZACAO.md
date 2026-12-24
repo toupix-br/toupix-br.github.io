@@ -314,7 +314,8 @@ Pra desligar: `CAMADAS_VIVAS = false` no começo do arquivo.
 ## Ajustes pro celular (22/12)
 - `css/celular.css` (carrega por último): no celular, textos longos em letra comum (Rubik); títulos, números e botões continuam em pixel.
   Quem preferir tudo em pixel escolhe "Pixel" em Configurações > Fonte. No computador nada muda.
-- **Profundidade**: `M_PONTO` (15 metros por ponto, em `js/perguntas.js`) vale em todo lugar. Nunca escreva `score*10`.
+- **Profundidade**: cada raridade tem os seus metros (`m`, na lista `TIERS` do `js/perguntas.js`), separados dos pontos: veja "A queda de cada resposta".
+  A profundidade de uma cavada é sempre `fundoDoLog(log)`. Nunca escreva `score` vezes alguma coisa.
   Os recordes antigos (contados a 10) são convertidos uma vez por `converteMetros`, também quando juntam com a nuvem.
 - **Compartilhar**: COMPARTILHAR e VOLTAR (`#eAcoes`) ficam presos embaixo do painel do fim. No celular o toque abre direto o
   compartilhar do aparelho, com a imagem e o link do jogo; no computador abre o painel de antes.
@@ -367,3 +368,11 @@ Tudo é tocado na hora pelo navegador, nota por nota: não tem arquivo de áudio
 - Não conta pra Cavada do Dia, sequência, recordes nem missões. Dá 20 moedas (`MOEDAS`), uma vez só. As respostas entram na coleção.
 - O tutorial antigo de 4 quadros só abre pelo ☰ no meio de uma partida. Pra voltar com ele na primeira visita: `GUIA_LIGADO = false`.
 - Pra testar como jogador novo: abra o jogo numa janela anônima.
+
+## A queda de cada resposta (24/12, pedido do quito)
+- Metros por raridade: COMUM 150, RARA 450, ÉPICA 900, MÍTICA 1.650, LENDÁRIA 2.700, ULTRA 4.200 (`m`, no `TIERS`). Antes era 15 m por ponto.
+  Os **pontos não mudaram** (10, 20, 35, 55, 80, 120), então a posição do dia, a Masmorra e as moedas do fim continuam na mesma conta.
+- `js/queda.js`: contador de metros correndo, o nome da raridade trocando a cada linha que ela passa, riscos e tranco ao furar uma camada, e "atravessou N camadas" no cartão.
+  Pra desligar só os efeitos: `QUEDA_VIVA = false`. Com "reduzir movimento" fica só o contador.
+- A Cavada Lado a Lado e a Corrida ao Núcleo colocam na frente quem está **mais fundo** (metros), que é o que elas mostram.
+- Recordes antigos ficaram como estavam. A missão de metros foi de 5.000 pra 8.000 m, pra dar o mesmo trabalho.

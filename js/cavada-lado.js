@@ -173,7 +173,7 @@
       if (alvo !== a.para || k !== a.k) { a.de = a.d; a.para = alvo; a.t0 = agora + (novo ? Math.random()*350 : 0); a.dur = (1.3 + Math.sqrt(Math.abs(alvo - a.de) / 100)*.85)*1000; a.k = k; a.chega = 1; }
     });
     const vivos = Object.values(L.outros).filter(aoVivo).length, outros = Object.values(L.outros).filter(o => o && o.r != null);
-    const meus = score, pos = 1 + outros.filter(o => ptsDe(o, n) > meus).length;
+    const meus = fundoDoLog(log), pos = 1 + outros.filter(o => fundoDe(o, n) > meus).length;
     $("ladoTopo").innerHTML = outros.length ? tr("ladoTopo", { n:outros.length + 1, v:vivos, p:pos }) : tr("ladoTopo1");
     if (L.off) $("ladoTopo").textContent = tr("ladoOffC");
     if (mode === "end") fimLista();
@@ -338,12 +338,12 @@
   function fimLista(){
     if (!L.on) return; let box = $("ladoFim");
     if (!box) { box = document.createElement("div"); box.id = "ladoFim"; $("eRank").after(box); }
-    const eu = { nome:L.nome, p:score, r:L.E.log.map(l => l ? String(l.t) : "x").join(""), eu:true, f:true };
-    const todos = [eu].concat(Object.values(L.outros).filter(o => o && o.r != null).map(o => ({ nome:nomeDe(o), p:ptsDe(o, nQ()), r:o.r, vivo:aoVivo(o), f:o.f })))
-      .sort((a, b) => b.p - a.p || (a.eu ? -1 : b.eu ? 1 : 0));
+    const eu = { nome:L.nome, p:score, m:fundoDoLog(L.E.log), r:L.E.log.map(l => l ? String(l.t) : "x").join(""), eu:true, f:true };
+    const todos = [eu].concat(Object.values(L.outros).filter(o => o && o.r != null).map(o => ({ nome:nomeDe(o), p:ptsDe(o, nQ()), m:fundoDe(o, nQ()), r:o.r, vivo:aoVivo(o), f:o.f })))
+      .sort((a, b) => b.m - a.m || b.p - a.p || (a.eu ? -1 : b.eu ? 1 : 0));
     const k = todos.findIndex(x => x.eu), mostra = todos.slice(0, 8); if (k >= 8) mostra.push(todos[k]);
     const quad = r => [...r].map(c => { const T = c === "x" ? null : TIERS[+c]; return `<i style="background:${!T ? "#120c08" : T.col === "rainbow" ? "linear-gradient(135deg,#ff4d6d,#ffd257,#86c24f,#4c8dff,#a35cff)" : T.col}"></i>`; }).join("");
-    box.innerHTML = `<div class="ladoRT">${tr(L.sala ? "ladoRankS" : "ladoRank")}</div><ol>` + mostra.map(x => `<li class="${x.eu ? "eu" : ""}"><b>${todos.indexOf(x) + 1}º</b><span class="nm">${x.vivo ? '<i class="vivo">●</i> ' : ""}${esc2(x.eu ? `${x.nome} (${tr("ladoVoce").toLowerCase()})` : x.nome)}</span><span class="q">${quad(x.r)}</span><span class="m">${x.f ? fmtL(x.p*M_PONTO) + " m" : tr("ladoAinda")}</span></li>`).join("") + "</ol>";
+    box.innerHTML = `<div class="ladoRT">${tr(L.sala ? "ladoRankS" : "ladoRank")}</div><ol>` + mostra.map(x => `<li class="${x.eu ? "eu" : ""}"><b>${todos.indexOf(x) + 1}º</b><span class="nm">${x.vivo ? '<i class="vivo">●</i> ' : ""}${esc2(x.eu ? `${x.nome} (${tr("ladoVoce").toLowerCase()})` : x.nome)}</span><span class="q">${quad(x.r)}</span><span class="m">${x.f ? fmtL(x.m) + " m" : tr("ladoAinda")}</span></li>`).join("") + "</ol>";
   }
 
   /* ---------- 16/12 (pedido do quito): o mesmo modo dentro do NAJA PARTY, numa sala, todo mundo ao mesmo tempo ----------
