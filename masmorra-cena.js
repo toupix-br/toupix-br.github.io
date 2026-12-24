@@ -889,7 +889,7 @@
       const k = alt / s.height, w = Math.round(s.width * k);
       g.globalAlpha = alfa;
       if (j.vivo) { g.fillStyle = "rgba(0,0,0,.4)"; g.fillRect(Math.round(x - w * 0.35), Math.round(pe - P), Math.round(w * 0.7), 2 * P); }
-      if (ef) { const img = ef.a > 0.02 ? pintada(s, ef.cor, ef.a) : s, y = pe - alt - (ef.dura ? 0 : pulo) - (ef.sobe || 0) * j.escala; g.save(); if (ef.gira) { g.translate(x, y + alt / 2); g.rotate(ef.gira); g.translate(-x, -y - alt / 2); } g.drawImage(img, Math.round(x - w / 2), Math.round(y), w, Math.round(alt)); g.restore(); }
+      if (ef) { const img = ef.a > 0.02 ? pintada(s, ef.cor, ef.a) : s, y = pe - alt - (ef.dura ? 0 : pulo) - (ef.sobe || 0) * j.escala; x += (ef.lado || 0) * j.escala; g.save(); if (ef.afunda) { g.beginPath(); g.rect(0, 0, W, pe + P); g.clip(); g.translate(0, ef.afunda * alt * 1.05); } if (ef.achata) { g.translate(x, pe); g.scale(1 + (1 - ef.achata) * 0.35, ef.achata); g.translate(-x, -pe); } if (ef.gira) { g.translate(x, y + alt / 2); g.rotate(ef.gira); g.translate(-x, -y - alt / 2); } g.drawImage(img, Math.round(x - w / 2), Math.round(y), w, Math.round(alt)); g.restore(); }
       else g.drawImage(verm && !alvo ? tingido(s) : s, Math.round(x - w / 2 + (alvo ? 0 : treme)), Math.round(pe - alt - pulo), w, Math.round(alt));
       g.globalAlpha = 1;
       if (gol < 0.45 && j.eu && !alvo) golpeVoando(g, x, pe - alt * 0.55, alt, gol / 0.45);
