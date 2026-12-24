@@ -140,7 +140,7 @@
   // guarda o resumo da minha partida enquanto ela acontece (no fim o jogo zera a lista de respostas)
   // 07/12: tempo esgotado entra na lista como vazio (null): sem o filtro a conta quebrava e as placas/faixa de pressa paravam de atualizar
   function anota() { if (typeof RACE === "undefined" || !RACE || !RACE.g || !document.body.classList.contains("masmorra")) return;
-    const ok = log.filter(Boolean), m = ok.slice().sort((a, z) => z.t - a.t)[0]; const gm = RACE.g.m; resumo = { gid: RACE.g.gid, ch: gm && gm.pk ? Math.max(0, gm.a - (gm.hv > 0 ? 1 : 0)) : null, a: Math.max(0, (RACE.andar || 0) - (mode === "porta" ? 1 : 0)), n: ok.filter(l => !l.x).length, m: m ? (pt() ? m.n : (m.ne || m.n)) : "", t: m ? L10("tiers")[m.t] : "" }; }
+    const ok = log.filter(Boolean), m = ok.slice().sort((a, z) => z.t - a.t)[0]; const gm = RACE.m; resumo = { gid: RACE.g.gid, ch: gm && gm.pk ? Math.max(0, gm.a - (gm.hv > 0 ? 1 : 0)) : null, a: Math.max(0, (RACE.andar || 0) - (mode === "porta" ? 1 : 0)), n: ok.filter(l => !l.x).length, m: m ? (pt() ? m.n : (m.ne || m.n)) : "", t: m ? L10("tiers")[m.t] : "" }; }
   function passo() {
     const b = document.body.classList; b.toggle("mmCalmo", calmo()); anota();
     const naMasm = b.contains("masmorra") && typeof RACE !== "undefined" && RACE && !RACE.acabou;
