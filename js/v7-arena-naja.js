@@ -25,12 +25,13 @@ var V7 = (function () {
   /* ---------- 3) câmera presa no bicho na subida e na descida; descida 45% mais lenta ---------- */
   let folga0 = 0, folgaT = 0, arenaOn = false, modoAnt = "";
   const tween0 = tween;
-  tween = function (to, dur, done) {
+  tween = function (to, dur, done, leve) {
     try {
-      if (mode === "up") dur = Math.min(dur * 1.6, dur + 1);                        // subida mais calma (cabe na trava de segurança do "voltar")
+      if (leve) { /* 24/12: a queda da resposta já vem com o tempo certo (js/fluxo.js) */ }
+      else if (mode === "up") dur = Math.min(dur * 1.6, dur + 1);                        // subida mais calma (cabe na trava de segurança do "voltar")
       else if (to > moleD + 1 && !race) dur = Math.min(5.5, dur / 0.55);              // descida 45% mais lenta (menos na corrida, que é contra o relógio)
     } catch (e) {}
-    const r = tween0(to, dur, done);
+    const r = tween0(to, dur, done, leve);
     try { folga0 = Math.abs(camTarget() - camD); folgaT = 0; } catch (e) {}
     return r;
   };
