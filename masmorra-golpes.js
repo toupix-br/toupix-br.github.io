@@ -3,7 +3,8 @@
    f = milissegundos desde o começo do ataque: ele prepara, o golpe viaja, bate no IMPACTO (é aí que o coração some) e o efeito fica na toupeira até o DUR.
    Chefão sem golpe aqui continua com o bote de sempre. Golpe novo: ponha em GOLPE com o id do chefão:
      de = de onde sai, em fração da imagem dele (ou uma lista, pra quem ataca de várias bocas: chega em D.des); viaja(D, f, alvo, i) = o que voa; bate(D, f, alvo, i) = o que fica em volta da toupeira (f já conta do impacto);
-     toupeira(f) = como ela fica: { cor, a (força da cor), sobe, tam, gira, dura (não balança), achata (altura, 1 = normal), afunda (parte que some no chão, 0 a 1), lado }. alvo = { x, y (pés), alt }. */
+     toupeira(f) = como ela fica: { cor, a (força da cor), sobe, tam, gira, dura (não balança), achata (altura, 1 = normal), afunda (parte que some no chão, 0 a 1), lado }. alvo = { x, y (pés), alt }.
+     Se quiser: quando(caixa, alvos, alvo) = em que ms o golpe chega em cada um (sem isso, todos no IMPACTO); braco(f) = qual imagem dele usar; torce(f) = quanto o corpo inclina; salta(f) = o pulo de quem não é alvo. */
 (function () {
   "use strict";
   const PREPARA = 380, IMPACTO = 820, DUR = 2200, FICA = DUR - IMPACTO;
@@ -43,15 +44,18 @@
     if (v > 0) { const e = Math.max(1, l * .075); g.globalAlpha = v; D.bola(x - l * .04, y - a * .36, l * .34, "rgba(80,230,210,.28)"); simbolo(D, x - l * .04, y - a * .36, e, (sem || 0) % 5, "#a8fff0"); g.globalAlpha = 1; }
     if (racha > 0) for (let k = 0; k < 16 * racha; k++) p(x + Math.sin(k * 2.1 + (sem || 0)) * l * .16 + (k - 8) * l * .03, y - a * (.92 - k * .056), s * (k % 3 ? 1 : 2), s * 2, "#120c0a"); };
 
-  // onde está o machado do Minotauro: na mão dele (o desenho é o b.armaImg, com a mão no ponto 25.5, 108), em cima do alvo ou voltando. esc = pixels da tela por ponto do desenho
-  const VOLTA = 1760, RAIO = 71;
-  function machadada(D, f, A) {
-    const c = D.caixa, k = c.w / 162, d = A.x < D.de.x + A.alt * .2 ? -1 : 1, S = Math.max(A.alt * (D.n > 5 ? .019 : .023), k * (D.n > 5 ? .9 : 1.15)), alto = A.y - A.alt * (A.def ? 1.28 : .3) - 20 * S, fim = d * 1.66, prep = -.62;
-    const cai = ate(f, PREPARA, IMPACTO) ** 2.2, vai = f < IMPACTO ? cai : 1, fora = ate(f, IMPACTO + 480, VOLTA), pulo = f > IMPACTO ? Math.exp(-(f - IMPACTO) / 90) * Math.sin((f - IMPACTO) / 22) : 0;
-    let ang = (f < PREPARA ? prep * Math.sin(ate(f, 70, 300) * Math.PI / 2) : prep + (fim - prep) * vai) - d * pulo * .09 - (A.def ? d * .5 * ate(f, IMPACTO, IMPACTO + 260) : 0), esc = k + (S - k) * Math.min(1, vai * 1.25);
-    const X = A.x - Math.sin(fim) * RAIO * S, Y = alto + Math.cos(fim) * RAIO * S; let x = D.de.x + (X - D.de.x) * vai, y = D.de.y + (Y - D.de.y) * vai - Math.sin(vai * Math.PI) * A.alt * .5;
-    if (fora > 0) { const e = fora * fora * (3 - 2 * fora), m = { x: c.x + c.w * .1605, y: c.y + c.h * .677 }; x += (m.x - x) * e; y += (m.y - y) * e - Math.sin(e * Math.PI) * A.alt * .5; ang *= 1 - e; esc += (k - esc) * e; }
-    return { x, y, ang, esc };
+  // GIRO DO MINOTAURO: o machado sai da mão esquerda dele, passa numa meia volta (180 graus) na frente de todo mundo, da esquerda pra direita, e segue girando até voltar pra mão.
+  // O desenho é o b.armaImg (4 pixels por ponto): a mão segura no ponto 108 do cabo e o meio da lâmina fica no 37, a CABO pontos dela. Na meia volta o cabo estica conforme a distância; a lâmina não deforma
+  const CABO = 71, GIRA = [600, 1010], VOLTA = 1760, SOBRA = .3, LEVA = Math.PI + SOBRA * 2, macio = t => t * t * (3 - 2 * t);
+  const roda = (c, V) => ({ cx: c.x + c.w / 2, rx: Math.max(c.w * .72, ...V.map(A => Math.abs(A.x - c.x - c.w / 2) * 1.06)) });   // meio da volta e até onde ela alcança
+  const torce = f => f < GIRA[0] ? .13 * macio(ate(f, 70, PREPARA)) : f < 1250 ? .13 - .29 * macio(ate(f, ...GIRA)) : -.16 * (1 - macio(ate(f, 1250, VOLTA)));   // quanto o corpo dele torce pro lado
+  const giroEm = (c, V, x) => { const { cx, rx } = roda(c, V), u = (Math.PI + SOBRA - Math.acos(Math.max(-1, Math.min(1, (x - cx) / rx)))) / LEVA; return GIRA[0] + (.5 - Math.sin(Math.asin(1 - 2 * u) / 3)) * (GIRA[1] - GIRA[0]); };   // em que ms a lâmina passa por quem está em x
+  function giro(D, f) {
+    const c = D.caixa, k = c.w / 162, A = D.alvos[0], { cx, rx } = roda(c, D.alvos), meio = { x: cx - torce(f) * c.h * .34, y: c.y + c.h * .66 }, lado = { x: c.x + c.w * .1605, y: c.y + c.h * .677 };
+    const em = t => { const o = Math.PI + SOBRA - LEVA * t, hx = cx + Math.cos(o) * rx, hy = A.y - A.alt * .42 + (Math.sin(o) - .7) * A.alt * .62, dx = hx - meio.x, dy = hy - meio.y; let ang = Math.atan2(dx, -dy); if (ang > .2) ang -= Math.PI * 2; const cabo = Math.hypot(dx, dy); return { x: meio.x, y: meio.y, ang, cabo, esc: Math.max(k * (1.35 + .6 * Math.max(0, Math.sin(o))), cabo / CABO * .5) }; };
+    const mist = (a, b, e) => ({ x: a.x + (b.x - a.x) * e, y: a.y + (b.y - a.y) * e, ang: a.ang + (b.ang - a.ang) * e, cabo: a.cabo + (b.cabo - a.cabo) * e, esc: a.esc + (b.esc - a.esc) * e }), parado = ang => ({ ...lado, ang, cabo: CABO * k, esc: k });
+    if (f < GIRA[0]) return mist(parado(0), em(0), macio(ate(f, 70, PREPARA)));
+    return f < 1180 ? em(macio(ate(f, ...GIRA))) : mist(em(1), parado(-Math.PI * 2), macio(ate(f, 1180, VOLTA)));
   }
 
   const GOLPE = {
@@ -80,16 +84,17 @@
       bate: (D, f, A, i) => { const { p, s, g } = D, v = Math.min(1, f / 120) * (1 - ate(f, 800, 1100)); if (v <= 0) return; for (let n = 0; n < 8; n++) { const h = n / 7, r = A.alt * (.18 + h * .5), y = A.y - h * A.alt * 1.5; for (let k = 0; k < 13; k++) { const a = f / 75 + n * .9 + k * .2, pr = Math.sin(a); g.globalAlpha = v * (.25 + k / 13 * .7) * (pr > 0 ? 1 : .4); p(A.x + Math.cos(a) * r + Math.sin(f / 160 + n * .6) * s * 2, y + pr * r * .26, s * 2, s * 1.4, VENTO[k > 9 ? 2 : k > 4 ? 1 : 0]); } } g.globalAlpha = v; for (let k = 0; k < 10; k++) { const a = f / 110 + k * .63, h = (k / 10 + f / 1100) % 1, r = A.alt * (.3 + h * .5); p(A.x + Math.cos(a) * r, A.y - h * A.alt * 1.6 + Math.sin(a) * r * .25, s * 2, s * 1.5, ["#ffc4d4", "#ec94b0", "#3fae5a"][k % 3]); } g.globalAlpha = 1; },
       toupeira: f => { const v = ate(f, 0, 1050); return { sobe: Math.sin(v * Math.PI) * .85, gira: v < 1 ? v * Math.PI * 6 : 0 }; } },
 
-    // machadada: ele ergue o machado, a lâmina vem girando e crescendo e amassa a toupeira; depois o machado volta pra mão
-    minotauro: { de: [.111, .176], braco: f => f < 70 || f > VOLTA ? null : f < 600 ? "ergue" : "solta",
-      viaja: (D, f, A, i) => { const { g, s, p, b, caixa } = D, t = ate(f, PREPARA, IMPACTO), q = b && b.armaImg ? machadada(D, f, A) : null; if (!q || f > VOLTA || f < 70 || (i && !t)) return;
-        if (t > 0 && f < IMPACTO + 130) { const R = [...Array(10).keys()].map(k => machadada(D, Math.max(PREPARA, Math.min(f, IMPACTO) - k * 17), A)), P = (e, r) => [e.x + Math.sin(e.ang) * r * e.esc, e.y - Math.cos(e.ang) * r * e.esc]; g.fillStyle = "#fff3d8"; g.globalAlpha = .075 * (1 - ate(f, IMPACTO, IMPACTO + 130)); for (let k = 2; k <= 10; k++) { const q = R.slice(0, k); g.beginPath(); q.map(e => P(e, 93)).concat(q.map(e => P(e, 50)).reverse()).forEach(([x, y], n) => g[n ? "lineTo" : "moveTo"](x, y)); g.fill(); } g.globalAlpha = 1; }
-        g.save(); g.imageSmoothingEnabled = true; g.imageSmoothingQuality = "high"; g.translate(q.x, q.y); g.rotate(q.ang); g.scale(q.esc / 4, q.esc / 4); g.drawImage(b.armaImg, -102, -432); g.restore();
-        if (t <= 0) { const e = b.ergue, k = caixa.w / e.width; g.save(); g.imageSmoothingEnabled = true; g.drawImage(e, 28, 80, 88, 76, caixa.x + 28 * k, caixa.y + 80 * k, 88 * k, 76 * k); g.restore(); const c = ate(f, 180, 330); if (c > 0 && c < 1) { const l = s * 9 * Math.sin(c * Math.PI), X = q.x + Math.sin(q.ang) * 88 * q.esc, Y = q.y - Math.cos(q.ang) * 88 * q.esc; p(X - l, Y - s / 2, l * 2, s, "#ffffff"); p(X - s / 2, Y - l, s, l * 2, "#ffffff"); } } },
-      bate: (D, f, A, i) => { const { p, s, g } = D, v = 1 - ate(f, 950, FICA), q = ate(f, 0, 200); if (v > 0) { g.globalAlpha = v; [-1, 1].forEach(d => { for (let k = 0; k < 15; k++) { const h = k / 14; if (h > q) break; const x = A.x + d * A.alt * (.2 + h * .75), y = A.y + s * 1.5 + Math.sin(k * 1.9 + i) * s * 1.5, l = s * (1 + 2.4 * (1 - h)); p(x - l, y - l * .4, l * 2.2, l, "#0c080a"); if (k % 4 === 1) p(x, y + l * .4, s * 2, s, ROCHA[2]); } }); g.globalAlpha = 1; }
-        if (f < 230) { const e = f / 230, c = { x: A.x, y: A.y - A.alt * .34 }; for (let k = 0; k < 14; k++) { const a = -Math.PI * (k + .5) / 14, r0 = A.alt * (.35 + e * .8), r1 = r0 + A.alt * .4 * (1 - e) * (k & 1 ? 1 : .55); for (let r = r0; r < r1; r += s) p(c.x + Math.cos(a) * r, c.y + Math.sin(a) * r, s * 1.6, s * 1.6, k & 1 ? "#ffffff" : "#ffd257"); } }
-        estilhaco(D, f, A, i, ROCHA, 24, 650, 1.05); fumaca(D, f, { x: A.x, y: A.y + A.alt * .35, alt: A.alt * .9 }, i, TERRA.slice(1), 420, 9); if (f > 620) tonta(D, f, A, "#ffd257"); },
-      toupeira: f => f < 500 ? { achata: .4 - .08 * Math.sin(ate(f, 0, 160) * Math.PI), dura: true } : { achata: 1 + Math.sin(ate(f, 500, 860) * Math.PI * 2) * .22 * (1 - ate(f, 500, 860)) - .6 * (1 - ate(f, 500, 590)), dura: f < 860, gira: f > 860 ? Math.sin(f / 130) * .1 : 0 } },
+    // giro do machado: meia volta na frente de todos. Quem apanha sai rodando pelo ar; quem não era alvo pula por cima da lâmina
+    minotauro: { de: [.5, .66], braco: f => f < 90 || f > VOLTA ? null : f < 1480 ? "gira" : "solta", torce, quando: (c, V, A) => giroEm(c, V, A.x), salta: f => Math.sin(ate(f, -210, 230) * Math.PI) * 1.25,
+      viaja: (D, f, A, i) => { const { g, s, p, b, caixa: c } = D; if (i || !b || !b.armaImg || f < 90 || f > VOLTA) return; const q = giro(D, f), P = (e, r) => [e.x + Math.sin(e.ang) * (e.cabo + r * e.esc), e.y - Math.cos(e.ang) * (e.cabo + r * e.esc)];
+        if (f > GIRA[0] && f < 1180) { const R = [...Array(28).keys()].map(n => giro(D, Math.max(GIRA[0], Math.min(f, GIRA[1]) - n * 6.5))), v = 1 - ate(f, GIRA[1], 1180), faixa = (Q, a, z, cor, alfa) => { g.fillStyle = cor; g.globalAlpha = alfa * v; g.beginPath(); Q.map((e, n) => P(e, z)).concat(Q.map((e, n) => P(e, a + (z - a) * n / 28)).reverse()).forEach(([x, y], n) => g[n ? "lineTo" : "moveTo"](x, y)); g.fill(); }; for (let n = 4; n <= 28; n += 3) faixa(R.slice(0, n), -20, 21, "#fff3d8", .075); faixa(R, 17, 22, "#ffffff", .75); g.globalAlpha = 1; }
+        const { armaImg: I } = b, e = q.esc / 4, h = Math.max(1, q.cabo - 23 * q.esc); g.save(); g.imageSmoothingEnabled = true; g.imageSmoothingQuality = "high"; g.translate(q.x, q.y); g.rotate(q.ang); g.drawImage(I, 0, 432, I.width, I.height - 432, -102 * e, 0, I.width * e, (I.height - 432) * e * .8); g.drawImage(I, 0, 240, I.width, 192, -102 * e, -h - 1, I.width * e, h + 2); g.drawImage(I, 0, 0, I.width, 240, -102 * e, -h - 240 * e, I.width * e, 240 * e); g.restore();
+        if (f < 1480) { g.save(); g.imageSmoothingEnabled = true; g.imageSmoothingQuality = "high"; g.translate(c.x + c.w / 2, c.y + c.h); g.transform(1, 0, torce(f), 1, 0, 0); g.drawImage(b.maos, -c.w / 2, -c.h, c.w, c.h); g.restore(); }
+        const t = ate(f, 400, 580); if (t > 0 && t < 1) { const l = s * 10 * Math.sin(t * Math.PI), [X, Y] = P(q, 14); p(X - l, Y - s / 2, l * 2, s, "#ffffff"); p(X - s / 2, Y - l, s, l * 2, "#ffffff"); } },
+      bate: (D, f, A, i) => { const { p, s, g } = D, c = { x: A.x, y: A.y - A.alt * .45 }; if (f < 210) { const e = f / 210, L = A.alt * (.9 + e * .5); for (let k = -L; k < L; k += s) { const m = (1 - Math.abs(k) / L) * A.alt * .13 * (1 - e) + s * .5, x = c.x + k, y = c.y + k * .22 - (1 - (k / L) ** 2) * A.alt * -.12; p(x, y - m - s, s, m * 2 + s * 2, "#ffd257"); p(x, y - m, s, m * 2, "#ffffff"); } }
+        const q = ate(f, 0, 520); if (q < 1) for (let k = 0; k < 26; k++) { const a = (sorte(k, i) - .62) * 1.7, v = A.alt * (.6 + sorte(k, i + 1) * 1.5), l = s * (1 + Math.round(sorte(k, 6) * 2)) * (1 - q * .5); p(c.x + Math.cos(a) * v * q, c.y + Math.sin(a) * v * q + q * q * A.alt * .7, l * 1.6, l, ["#ffffff", "#ffd257", "#ff9a3c", "#bfcddb"][k & 3]); }
+        if (f > 600) fumaca(D, f - 600, { x: A.x, y: A.y + A.alt * .35, alt: A.alt * .8 }, i, TERRA.slice(1), 380, 9); if (f > 680) tonta(D, f, A, "#ffd257"); g.globalAlpha = 1; },
+      toupeira: f => { const q = ate(f, 0, 620); return q < 1 ? { sobe: Math.sin(q * Math.PI) * 1.15, lado: Math.sin(q * Math.PI) * .4, gira: q * Math.PI * 4, dura: true } : { achata: 1 - Math.sin(ate(f, 620, 860) * Math.PI) * .38, dura: f < 860, gira: f > 860 ? Math.sin(f / 130) * .12 : 0 }; } },
 
     // o presente do saco: abre no ar e é só carvão
     krampus: { de: [.82, .3], viaja: (D, f, A, i) => { const t = ate(f, PREPARA, IMPACTO); if (t <= 0 || t >= 1) return; const { p, g, s, de } = D, [x, y] = curva(de, { x: A.x, y: A.y - A.alt * .7 }, t, A.alt * 1.7), l = Math.max(s * 4, A.alt * .22); for (let k = 1; k < 7; k++) { const [a, b] = curva(de, { x: A.x, y: A.y - A.alt * .7 }, Math.max(0, t - k * .05), A.alt * 1.7); p(a + (sorte(k, i) - .5) * s * 5, b, s, s, k & 1 ? "#ffffff" : "#ffd257"); } g.save(); g.translate(x, y); g.rotate(t * 7 * (A.x < de.x ? -1 : 1)); g.translate(-x, -y); p(x - l - s, y - l - s, l * 2 + s * 2, l * 2 + s * 2, "#121014"); p(x - l, y - l, l * 2, l * 2, "#b82a2a"); p(x - l, y - l, l * 2, l * .5, "#e04a3c"); p(x - l * .2, y - l, l * .4, l * 2, "#ffd257"); p(x - l, y - l * .1, l * 2, l * .35, "#ffd257"); p(x - l * .7, y - l * 1.5, l * .6, l * .5, "#ffd257"); p(x + l * .1, y - l * 1.5, l * .6, l * .5, "#ffd257"); g.restore(); },
@@ -167,13 +172,16 @@
     g.globalAlpha = v * (f > IMPACTO ? .14 + bate * .4 : .14); D.bola(A.x, A.y - A.alt * .5, r, "#8ad4ff"); g.globalAlpha = v; for (let k = 0; k < 40; k++) { const a = k / 40 * 6.283; p(A.x + Math.cos(a) * r - s / 2, A.y - A.alt * .5 + Math.sin(a) * r, s * 1.5, s * 1.5, k % 5 ? "#8ad4ff" : "#ffffff"); }
     if (f > IMPACTO && bate > 0) for (let k = 0; k < 12; k++) { const a = -Math.PI * sorte(k, 3), d = r * (1 + (1 - bate) * .7); p(A.x + Math.cos(a) * d, A.y - A.alt * .5 + Math.sin(a) * d, s * 2, s * 2, k & 1 ? "#ffffff" : "#8ad4ff"); } g.globalAlpha = 1;
   }
-  // caixa = onde o chefão está na tela; alvos = quem apanha (def = tinha escudo); b = as imagens dele. braco = qual imagem dele usar durante o golpe (ele ergue o braço, solta a arma), ou null
+  // golpe que não pega todos juntos: quando(caixa, alvos, A) = em que ms ele bate em A; atraso = quanto isso fica antes ou depois do IMPACTO
+  const atraso = (id, caixa, alvos, A) => GOLPE[id].quando ? GOLPE[id].quando(caixa, alvos, A) - IMPACTO : 0;
+  // caixa = onde o chefão está na tela; alvos = quem apanha (def = tinha escudo); b = as imagens dele. braco = qual imagem dele usar durante o golpe (as mãos na frente, sem a arma), ou null; corpo = quanto ele torce pro lado
   function desenha(g, id, f, caixa, alvos, s, reduz, b) {
-    const G = GOLPE[id]; if (!G || f > DUR) return; const D = pincel(g, s); D.des = (Array.isArray(G.de[0]) ? G.de : [G.de]).map(([x, y]) => ({ x: caixa.x + caixa.w * x, y: caixa.y + caixa.h * y, w: caixa.w })); D.de = D.des[0]; D.caixa = caixa; D.b = b; D.n = alvos.length;
-    g.save(); alvos.forEach((A, i) => { if (!reduz) G.viaja(D, f, A, i * 17); if (A.def) redoma(D, reduz ? IMPACTO + 270 : f, A); else if (f >= IMPACTO && !reduz) G.bate(D, f - IMPACTO, A, i * 17); }); g.restore();
+    const G = GOLPE[id]; if (!G || f > DUR) return; const D = pincel(g, s); D.des = (Array.isArray(G.de[0]) ? G.de : [G.de]).map(([x, y]) => ({ x: caixa.x + caixa.w * x, y: caixa.y + caixa.h * y, w: caixa.w })); D.de = D.des[0]; D.caixa = caixa; D.alvos = alvos; D.b = b;
+    g.save(); alvos.forEach((A, i) => { if (!reduz) G.viaja(D, f, A, i * 17); }); alvos.forEach((A, i) => { const t = f - (reduz ? 0 : atraso(id, caixa, alvos, A)); if (A.def) redoma(D, reduz ? IMPACTO + 270 : t, A); else if (t >= IMPACTO && !reduz) G.bate(D, t - IMPACTO, A, i * 17); }); g.restore();
   }
-  const toupeira = (id, f, reduz) => { if (!GOLPE[id] || f < IMPACTO || f > DUR) return null; const e = GOLPE[id].toupeira(f - IMPACTO); return reduz ? { cor: e.cor, a: e.a || 0, dura: true } : e; };
-  const braco = (id, f) => GOLPE[id] && GOLPE[id].braco ? GOLPE[id].braco(f) : null;
-  window.MASM_GOLPE = { PREPARA, IMPACTO, DUR, braco, tem: id => !!GOLPE[id], desenha, toupeira, IDS: Object.keys(GOLPE),
+  const toupeira = (id, f, reduz, caixa, alvos, A) => { if (!GOLPE[id]) return null; if (!reduz && caixa) f -= atraso(id, caixa, alvos, A); if (f < IMPACTO || f > DUR) return null; const e = GOLPE[id].toupeira(f - IMPACTO); return reduz ? { cor: e.cor, a: e.a || 0, dura: true } : e; };
+  const salta = (id, f, caixa, alvos, A) => GOLPE[id] && GOLPE[id].salta && caixa ? GOLPE[id].salta(f - IMPACTO - atraso(id, caixa, alvos, A)) : 0;   // quem não é alvo desvia: a altura do pulo, em toupeiras
+  const braco = (id, f) => GOLPE[id] && GOLPE[id].braco ? GOLPE[id].braco(f) : null, corpo = (id, f) => GOLPE[id] && GOLPE[id].torce ? GOLPE[id].torce(f) : 0;
+  window.MASM_GOLPE = { PREPARA, IMPACTO, DUR, braco, corpo, salta, tem: id => !!GOLPE[id], desenha, toupeira, IDS: Object.keys(GOLPE),
     PECAS: { pincel, sorte, ate, estilhaco, fumaca, rocha, mao, tonta, simbolo, COR: { AREIA, FOGO, AGUA, POCAO, VENTO, AZUL, ROXO, TERRA, ROCHA, NEVE } } };   // o masmorra-atos.js usa as mesmas peças
 })();

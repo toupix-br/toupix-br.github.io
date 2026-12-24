@@ -835,7 +835,8 @@
     if (some > 0) {
       g.save(); g.imageSmoothingEnabled = true; g.imageSmoothingQuality = "high"; g.globalAlpha = 0.5 * some * vindo; g.fillStyle = "#000"; g.fillRect(Math.round(B.x - w * 0.4), Math.round(y - P), Math.round(w * 0.8), 3 * P);
       if (vindo < 1) { g.globalAlpha = Math.min(1, t / 160); g.drawImage(b.sombra, bx, by, bw, bh); }
-      g.globalAlpha = some * vindo; g.drawImage((dor && gol < 0.5) || (c.win && c.fim && Math.floor(sai * 12) % 2) ? b.branco : (gp && !reduz && b[window.MASM_GOLPE.braco(gp.id, gf)]) || (urra || bote || dor || (c.win && c.fim) ? b.aberta : !reduz && Math.floor(agora / 520) % 2 ? b.img2 : b.img), bx, by, bw, bh);
+      const torce = gp && !reduz ? window.MASM_GOLPE.corpo(gp.id, gf) : 0; if (torce) { g.save(); g.translate(x, y); g.transform(1, 0, torce, 1, 0, 0); g.translate(-x, -y); }
+      g.globalAlpha = some * vindo; g.drawImage((dor && gol < 0.5) || (c.win && c.fim && Math.floor(sai * 12) % 2) ? b.branco : (gp && !reduz && b[window.MASM_GOLPE.braco(gp.id, gf)]) || (urra || bote || dor || (c.win && c.fim) ? b.aberta : !reduz && Math.floor(agora / 520) % 2 ? b.img2 : b.img), bx, by, bw, bh); if (torce) g.restore();
       // o brilho dos olhos: pulsa, e no começo é a única luz da sala
       g.globalCompositeOperation = "lighter"; const pulsa = (0.75 + 0.25 * Math.sin(agora / 240)) * some * Math.min(1, t / 300);
       b.olhos.forEach(([ox, oy, r]) => { const ex = bx + (ox + 1) * kk, ey = by + (oy + 1) * kk, rr = r * kk * (vindo < 1 ? 1.5 : 1.15), h = g.createRadialGradient(ex, ey, 0, ex, ey, rr); h.addColorStop(0, `rgba(${b.luz},${0.32 * pulsa})`); h.addColorStop(0.35, `rgba(${b.luz},${0.12 * pulsa})`); h.addColorStop(1, `rgba(${b.luz},0)`);
@@ -882,7 +883,7 @@
     if (J.chefe) desenhaChefe(g, agora);
     // toupeiras: fantasmas atrás, depois os outros, eu por último
     const ordem = J.jog.slice().sort((a, b) => (a.vivo - b.vivo) || (a.eu - b.eu));
-    const gp = golpeAgora(agora);
+    const gp = golpeAgora(agora), alvosGp = gp ? gp.alvos.map(a => ({ x: a.j.x, y: a.j.y, alt: a.j.escala, def: a.def })) : null;
     ordem.forEach(j => {
       const s = bichoJ(j); if (!s) return;
       let x = j.x, pe = j.y, alt = j.escala, alfa = j.vivo ? 1 : 0.35;
@@ -890,7 +891,7 @@
         x = j.x + (p.x + p.w / 2 - j.x) * fe; pe = j.y + (p.y + p.h - j.y) * fe; alt = j.escala * (1 - 0.35 * fe); alfa *= fe > 0.85 ? (1 - fe) / 0.15 : 1; }
       const anda = j.correndo && !reduz, pulo = anda ? Math.abs(Math.sin(agora / 70)) * P * 2 : (j.vivo ? Math.round(Math.sin(agora / 380 + x) * P * 0.5) : Math.sin(agora / 500 + x) * P * 2);
       const gol = j.golpe ? (agora - j.golpe) / 700 : 9, treme = gol < 0.6 ? Math.round(Math.sin(gol * 60) * P * 1.5) : 0, verm = gol < 0.7 && Math.floor(gol * 14) % 2 === 0;
-      const alvo = gp && gp.alvos.find(a => a.j === j && !a.def), ef = alvo ? window.MASM_GOLPE.toupeira(gp.id, agora - gp.t0, reduz) : null;
+      const alvo = gp && gp.alvos.find(a => a.j === j && !a.def), ef = alvo ? window.MASM_GOLPE.toupeira(gp.id, agora - gp.t0, reduz, J.chefe.caixa, alvosGp, j) : null, desvia = gp && !reduz && j.vivo && !gp.alvos.some(a => a.j === j) ? window.MASM_GOLPE.salta(gp.id, agora - gp.t0, J.chefe.caixa, alvosGp, j) * j.escala : 0;
       if (ef && ef.tam) alt *= ef.tam;
       const k = alt / s.height, w = Math.round(s.width * k);
       const bote = J.mar && j.vivo && j.barco ? window.MASM_LUGAR.barco(Math.round(j.escala), j.barco, P > 2 ? Math.round(P / 2) : P) : null, by = Math.round(j.y + j.escala * 0.1 - (bote ? bote.agua : 0)), bx = bote ? Math.round(x - bote.w / 2) : 0;
@@ -898,12 +899,12 @@
       g.globalAlpha = alfa;
       if (j.vivo && !bote) { g.fillStyle = "rgba(0,0,0,.4)"; g.fillRect(Math.round(x - w * 0.35), Math.round(pe - P), Math.round(w * 0.7), 2 * P); }
       if (ef) { const img = ef.a > 0.02 ? pintada(s, ef.cor, ef.a) : s, y = pe - alt - (ef.dura ? 0 : pulo) - (ef.sobe || 0) * j.escala; x += (ef.lado || 0) * j.escala; g.save(); if (ef.afunda) { g.beginPath(); g.rect(0, 0, W, pe + P); g.clip(); g.translate(0, ef.afunda * alt * 1.05); } if (ef.achata) { g.translate(x, pe); g.scale(1 + (1 - ef.achata) * 0.35, ef.achata); g.translate(-x, -pe); } if (ef.gira) { g.translate(x, y + alt / 2); g.rotate(ef.gira); g.translate(-x, -y - alt / 2); } g.drawImage(img, Math.round(x - w / 2), Math.round(y), w, Math.round(alt)); g.restore(); }
-      else g.drawImage(verm && !alvo ? tingido(s) : s, Math.round(x - w / 2 + (alvo ? 0 : treme)), Math.round(pe - alt - pulo), w, Math.round(alt));
+      else g.drawImage(verm && !alvo ? tingido(s) : s, Math.round(x - w / 2 + (alvo ? 0 : treme)), Math.round(pe - alt - pulo - desvia), w, Math.round(alt));
       g.globalAlpha = 1;
       if (bote) { g.drawImage(bote.frente, bx, by); g.restore(); espuma(g, x, j.y + j.escala * 0.1, j.barco, reduz ? 0 : agora, j.correndo); }
       if (gol < 0.45 && j.eu && !alvo) golpeVoando(g, x, pe - alt * 0.55, alt, gol / 0.45);
     });
-    if (gp && J.chefe.caixa) window.MASM_GOLPE.desenha(g, gp.id, agora - gp.t0, J.chefe.caixa, gp.alvos.map(a => ({ x: a.j.x, y: a.j.y, alt: a.j.escala, def: a.def })), P, reduz, window.MASM_CHEFE.imagens(J.andar, J.chefe.tipo));
+    if (gp && J.chefe.caixa) window.MASM_GOLPE.desenha(g, gp.id, agora - gp.t0, J.chefe.caixa, alvosGp, P, reduz, window.MASM_CHEFE.imagens(J.andar, J.chefe.tipo));
     if (J.V) window.MASM_VIDA.luz(g, J.V, agora, J.jog.filter(j => j.vivo && !(P2 && j.entra != null)).map(j => ({ x: j.x, y: j.y - j.escala * 0.7 })), J.chefe ? chefeCaixa().vao * 0.75 : 0);
     if (P2 && fp != null && !C.lugar) Lp.forEach((p, i) => { const cor = P2.abrem[i]; if (!cor) return; const fa = Math.min(1, fp / 0.35);   // luz da raridade saindo da porta aberta
       g.save(); g.globalCompositeOperation = "lighter"; g.fillStyle = cor; const fx = arco(p.w, p.h, 3 * P);

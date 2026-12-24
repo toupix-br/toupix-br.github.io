@@ -2,7 +2,7 @@
    Sintetizado na hora, sem arquivo, no mesmo motor do js/estado-e-som.js. Quem chama é o js/masmorra-mesa.js: SOM_CHEFE.toca(id, momento).
    momento: "entra" (o barulho dele chegando; o grito vem aos 0,85 s, junto com o fim da entrada), "grito" (só o grito), "ataca" (o golpe viaja 0,82 s), "bate" (chegou na toupeira) e "cai" (1,7 s).
    Chefão novo: ponha em VOZ com o id dele, com chega, grito, ataca, bate e cai, cada um (s, em) => ..., onde em = em quantos segundos começa.
-   s.tom(f, dur, tipo, vol, f2, em, eco) · s.ruido(dur, vol, freq, q, em, f2, tipo) · s.baque, fogo, agua, bolha, pedra, vento, sino, silvo, corrente, trovao, galho, maraca, concha, pandeiro (em, ...)
+   s.tom(f, dur, tipo, vol, f2, em, eco) · s.ruido(dur, vol, freq, q, em, f2, tipo) · s.baque, fogo, agua, bolha, pedra, vento, lamina, sino, silvo, corrente, trovao, galho, maraca, concha, pandeiro (em, ...)
    s.goela({ dur, vol, em, f:[alturas], boca:[vogais], corpo, sopro, rouco, forca, treme, range }) = garganta de bicho, calculada ponto por ponto (24/12, pedido do quito: som de bicho, não de sintetizador):
    boca = as vogais por onde a boca passa ("m", "u", "o", "a", "e", "i", "h"), corpo = menor que 1 é bicho maior, sopro = ar na voz, rouco = rasgado, forca = berro (satura), range = em vez de voz, madeira rangendo. */
 const SOM_CHEFE = (() => {
@@ -36,6 +36,8 @@ const SOM_CHEFE = (() => {
       agua: (em, dur, vol = .22) => { ruido(dur, vol, 900, .5, em, 350, "bandpass", dur * .15, .3); ruido(dur * .7, vol * .5, 3500, .8, em, 1200, "bandpass", dur * .1); },
       bolha: (em, n = 4, vol = .12) => { for (let i = 0; i < n; i++) { const f = 260 + Math.random() * 380; tom(f, .1, "sine", vol, f * 2.1, em + i * .085 + Math.random() * .03, .4); } },
       pedra: (em, n = 8, vol = .16) => { for (let i = 0; i < n; i++) { const e = em + i * .04 + Math.random() * .03; ruido(.07, vol * (1 - i / n * .6), 600 + Math.random() * 1600, 1.3, e, 250); tom(180 + Math.random() * 300, .05, "triangle", vol * .4, 90, e); } },
+      // lâmina grande cortando o ar: o sopro cresce e some redondo, mais agudo no meio, quando ela passa mais perto
+      lamina: (em, dur, vol = .3, grave = 260, agudo = 1500) => fita(dur, vol, em, .4, (x, n) => { let b = 0, p = 0; for (let i = 0; i < n; i++) { const t = i / n, perto = Math.sin(Math.PI * t) ** 2, f = 2 * Math.sin(Math.PI * (grave + (agudo - grave) * perto) / TX), a = (Math.random() * 2 - 1) - p - .55 * b; b += f * a; p += f * b; x[i] = b * perto * perto; } }),
       vento: (em, dur, vol = .2) => { ruido(dur, vol, 380, 1.6, em, 1300, "bandpass", dur * .45, .3); ruido(dur, vol * .5, 1700, 2, em, 700, "bandpass", dur * .4); },
       sino: (f, dur, vol, em = 0) => { tom(f, dur, "sine", vol, 0, em, .7); tom(f * 2.76, dur * .45, "sine", vol * .3, 0, em, .5); },
       silvo: (em, dur, vol = .12) => { ruido(dur, vol, 6200, 1.2, em, 4300, "bandpass", dur * .25); ruido(dur, vol * .5, 8800, .8, em, 0, "highpass", dur * .3); },
@@ -72,8 +74,8 @@ const SOM_CHEFE = (() => {
     minotauro: {   // boi com peito de gente: começa de boca fechada, abre num berro e bufa
       chega: s => { [0, .13, .25, .36, .47, .58, .68].forEach((e, i) => s.baque(e, .22 + i * .07)); s.ruido(.2, .2, 800, .8, .7, 280, "bandpass", .03); },
       grito: (s, e) => { s.goela({ ...TIMBRE.minotauro, dur:1.7, vol:.6, em:e, f:[177, 213, 240, 234, 213, 156], boca:"mmoaao" }); s.goela({ ...TIMBRE.minotauro, dur:1.35, vol:.2, em:e + .1, f:[150, 192, 225, 219, 180, 132], boca:"muaoou", corpo:.7, sopro:.18, rouco:.76, forca:1.8, treme:[22.5, .2], sobe:.18 }); s.ruido(.28, .13, 900, .7, e + 1.5, 260, "bandpass", .04); },
-      ataca: s => { s.goela({ ...TIMBRE.minotauro, dur:.42, vol:.5, em:.04, f:[140, 205, 230, 150], boca:"uoaa", sobe:.03 }); s.tom(2300, .5, "sine", .035, 0, .2, .5); s.tom(3450, .35, "sine", .02, 0, .2, .5); s.ruido(.42, .34, 420, 1.4, .4, 2300, "bandpass", .3, .2); s.ruido(.3, .16, 1500, 1, .5, 5200, "bandpass", .22); },
-      bate: s => { s.baque(0, 1); [[1240, .5, .09], [1870, .34, .06], [2960, .22, .045], [4310, .12, .03]].forEach(([f, d, v]) => s.tom(f, d, "triangle", v, f * .985, 0, .4)); s.ruido(.05, .4, 3600, .7, 0, 1200); s.galho(.01, .2, 1.2); s.pedra(.05, 9, .16); },
+      ataca: s => { s.goela({ ...TIMBRE.minotauro, dur:.3, vol:.16, em:.05, f:[92, 128, 104], boca:"uou", sobe:.08 }); s.lamina(.45, .7, .5, 300, 2600); },   // bufa e gira o machado; a lâmina passa em cheio aos 0,8 s
+      bate: s => { s.ruido(.16, .6, 1400, .5, 0, 300); s.baque(0, .45); [[1730, .3, .07], [2411, .26, .07], [3187, .2, .055], [4129, .16, .04], [5303, .12, .02]].forEach(([f, d, v]) => s.tom(f, d, "sine", v, f * .985, .005, .5)); s.ruido(.2, .3, 700, .6, .62, 180); s.baque(.62, .3); },   // o talho, e depois a toupeira caindo no chão
       cai: s => { s.goela({ ...TIMBRE.minotauro, dur:1.2, vol:.55, f:[220, 200, 150, 84], boca:"aaoum" }); s.goela({ ...TIMBRE.minotauro, dur:1.1, vol:.35, f:[110, 100, 75, 42], boca:"aoum", corpo:.78, sopro:.5 }); s.baque(.2, .4); s.baque(1, 1.1); s.ruido(.4, .13, 700, .7, 1.1, 220, "bandpass", .05); } },
     ness: {   // trovoada debaixo d'água, com um chamado fundo no meio
       chega: s => { s.trovao(0, 1.1, .5, 420); s.agua(.1, .75, .2); s.bolha(.1, 6, .08); },
@@ -179,7 +181,7 @@ const SOM_CHEFE = (() => {
       cai: s => { s.goela({ ...TIMBRE.esfinge, dur:1, vol:.5, f:[210, 200, 140, 66], boca:"aaou" }); s.pedra(.2, 9, .12); s.tom(720, .08, "triangle", .12, 420, .83); s.pedra(.83, 3, .14); s.ruido(.95, .26, 3200, .5, .85, 1000, "bandpass", .3); s.ruido(.8, .14, 900, .6, .95, 300, "bandpass", .3); } }
   };
   // acerto de volume de cada um: [grito e chegada, ataca, bate, cai], medido gravando os sons, pra ninguém ficar bem mais alto que os outros
-  const VOL = { medusa:[0.48,0.53,3.49,1.31], minotauro:[0.68,0.59,1.87,0.67], ness:[0.2,0.24,0.25,0.29], krampus:[0.95,1.12,2.7,1.87], ciclope:[1.16,0.88,1.57,1.01], centimano:[0.82,0.83,1.06,0.8], kitsune:[0.91,1.0,2.51,0.9], kappa:[1.21,1.36,1.24,1.52], hidra:[0.96,1.63,2.32,0.89], cerbero:[0.87,0.72,0.8,1.5], tengu:[0.9,0.96,3.99,0.96], mapinguari:[1.25,1.01,1.26,1.05], pegrande:[0.62,0.64,1.75,0.77], chupacabra:[0.98,0.85,3.35,1.22], mula:[1.15,0.87,2.4,1.34], boitata:[1.21,0.84,3.08,1.06], cuca:[1.13,0.83,1.9,1.25], corposeco:[0.93,1.19,0.94,0.93], esfinge:[1.32,0.9,1.52,1.4] }, QUAL = { entra:0, grito:0, ataca:1, bate:2, cai:3 };
+  const VOL = { medusa:[0.48,0.53,3.49,1.31], minotauro:[0.62,0.47,2.1,0.64], ness:[0.2,0.24,0.25,0.29], krampus:[0.95,1.12,2.7,1.87], ciclope:[1.16,0.88,1.57,1.01], centimano:[0.82,0.83,1.06,0.8], kitsune:[0.91,1.0,2.51,0.9], kappa:[1.21,1.36,1.24,1.52], hidra:[0.96,1.63,2.32,0.89], cerbero:[0.87,0.72,0.8,1.5], tengu:[0.9,0.96,3.99,0.96], mapinguari:[1.25,1.01,1.26,1.05], pegrande:[0.62,0.64,1.75,0.77], chupacabra:[0.98,0.85,3.35,1.22], mula:[1.15,0.87,2.4,1.34], boitata:[1.21,0.84,3.08,1.06], cuca:[1.13,0.83,1.9,1.25], corposeco:[0.93,1.19,0.94,0.93], esfinge:[1.32,0.9,1.52,1.4] }, QUAL = { entra:0, grito:0, ataca:1, bate:2, cai:3 };
   const GRITO_S = .85, GERAL = .75;
   // a sala: um eco curtinho de masmorra em tudo (sem ele a voz parece motor)
   const SALA = new WeakMap();
