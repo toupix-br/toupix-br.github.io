@@ -720,11 +720,19 @@
   }
   function montaJ() {   // (re)desenha a sala na tela de agora e põe cada um no seu lugar
     const A = window.MASM_ARTE.ctx(W, H), lay = layout(W, H, J.jog.length);
-    J.A = A; J.lay = lay; J.C = window.MASM_ARTE.cenario(A, lay, J.sala, J.andar, { cores: OP.cores, tr: OP.tr, extras: OP.extras });
+    J.A = A; J.lay = lay; J.C = window.MASM_ARTE.cenario(A, lay, J.sala, J.andar, { cores: OP.cores, tr: OP.tr, extras: OP.extras, soMeio: !!(J.chefe && J.chefe.mesa) });
     J.V = window.MASM_VIDA ? window.MASM_VIDA.cria(A, J.C, J.sala, OP.reduz) : null;
+    if (J.chefe && J.chefe.mesa) { lay.desce = Math.round(lay.fila[0].escala * 0.2); lay.fila.forEach(f => { f.escala = Math.min(f.escala, Math.max(56, Math.round(f.escala * 0.78))); }); }   // a turma um pouco menor, pro tamanho dos chefões aparecer
+    if (J.chefe && J.chefe.mesa && W > H) abreRoda(lay);
     J.jog.forEach((j, i) => { const f = lay.fila[i]; j.casa = f; j.escala = j.vivo ? f.escala : Math.round(f.escala * 0.55); j.y = j.vivo ? f.y : Math.round(f.y - f.escala * 0.35); if (j.x == null) j.x = f.x; });
     if (CF) { const g = CF.getContext("2d"); g.fillStyle = "#07050a"; g.fillRect(0, 0, W, H); }
     arruma();
+  }
+  // Masmorra só de chefões, tela deitada: metade da turma de cada lado e o chefão no meio, bem maior (eu fico do lado esquerdo, o mais perto dele)
+  function abreRoda(lay) {
+    const F = lay.fila, n = F.length, vao = ladoLivre() ? Math.min(W * 0.42, H * 0.72) : Math.min(W * 0.34, H * 0.62), lado = (W - vao) / 2 - MARGEM, porLado = Math.ceil(n / 2), slot = Math.min(lado / porLado, 190);
+    lay.roda = F[0].y + (ladoLivre() ? Math.round(H * 0.015) : 0); F.forEach((f, i) => { const esq = i % 2 === 0, k = i >> 1, x = Math.round(W / 2 + (esq ? -1 : 1) * (vao / 2 + slot * (k + 0.5)));
+      f.escala = Math.round(Math.min(f.escala, slot * 0.9)); f.placa = { ...f.placa, w: Math.round(Math.min(90, slot - 4)) }; f.placa.x = Math.round(x - f.placa.w / 2); f.placa.y = f.y + 2; f.x = x; });
   }
   // quem pegou a mesma porta fica agrupado na frente dela; quem não pegou fica no seu lugar
   function arruma() {
@@ -741,7 +749,7 @@
       portas: ["fechada", "fechada", "fechada"], portaT: [0, 0, 0], livres: [o.vagas || 1, o.vagas || 1, o.vagas || 1], cam: 0, antes: 0, passa: null };
     if ("vidas" in o) { VIDAS.n = o.vidas; VIDAS.max = Math.max(o.vidasMax || 0, o.vidas); VIDAS.inf = !!o.inf; } VIDAS.cortando = null;
     SALA_ATUAL = J.sala; FECHADO = false; CENA.tipo = "juntos"; CENA.sala = J.sala; CENA.andar = J.andar;
-    if (o.chefe) { J.chefe = { ...o.chefe, hp: o.chefe.max, visto: o.chefe.max, topo: 0, tiros: [], golpe: 0, fim: 0, win: false, t0: performance.now() }; J.portas = ["lotada", "lotada", "lotada"]; J.fim = 0; }   // CHEFÃO: portas trancadas até a luta acabar
+    if (o.chefe) { J.chefe = { ...o.chefe, hp: o.chefe.hp ?? o.chefe.max, visto: o.chefe.hp ?? o.chefe.max, topo: 0, alvo: 0, perto: 0, tiros: [], golpe: 0, fim: 0, win: false, t0: performance.now() }; J.portas = o.chefe.mesa ? ["", "lotada", ""] : ["lotada", "lotada", "lotada"]; J.fim = 0; }   // CHEFÃO: portas trancadas até a luta acabar
     montaJ();
     const eu = J.jog.find(j => j.eu);
     if (J.chefe) { ESCOLHA = null; FADE_IN = performance.now(); liga(); return J.sala; }
@@ -778,18 +786,22 @@
   }
 
   /* ----- CHEFÃO (23/12): o desenho vem do masmorra-chefe.js. Ele fica na frente das portas; cada golpe é uma pedra que voa de quem respondeu. ----- */
-  const chefeTopo = y => { if (J && J.chefe) J.chefe.topo = y; };   // onde a pergunta termina: a barra de vida começa ali embaixo
+  const chefeTopo = y => { if (J && J.chefe) { if (!J.chefe.topo) J.chefe.topo = y; J.chefe.alvo = y; } };   // onde a pergunta termina: a barra de vida começa ali embaixo
   const chefeVida = hp => { if (J && J.chefe) J.chefe.hp = Math.max(0, hp); };
+  const chefeRodada = dur => { if (J && J.chefe) { J.chefe.r0 = performance.now(); J.chefe.dur = dur; } };   // rodada nova: ele recua e volta a chegar perto
+  const chefeAtaca = () => { if (J && J.chefe) J.chefe.ataque = performance.now(); };
+  const chefeDiz = (u, txt, cor) => { const j = J && J.jog.find(x => x.u === u); if (j) balao(j, String(txt).length > 14 ? String(txt).slice(0, 13) + "…" : String(txt), cor); };
   function chefeGolpe(u, dano, txt, cor) {
     if (!J || !J.chefe) return; const j = J.jog.find(x => x.u === u); if (!j) return;
-    balao(j, String(txt).length > 14 ? String(txt).slice(0, 13) + "…" : String(txt), cor); J.chefe.tiros.push({ j, dano, cor, t0: performance.now() });
+    if (txt) chefeDiz(u, txt, cor); J.chefe.tiros.push({ j, dano, cor, t0: performance.now() });
   }
   function chefeFim(win) { if (J && J.chefe && !J.chefe.fim) { J.chefe.fim = performance.now(); J.chefe.win = !!win; if (win) { J.chefe.hp = 0; J.jog.forEach(j => { if (!j.vivo) { j.vivo = true; j.escala = j.casa.escala; j.y = j.casa.y; balao(j, "+1", "#86c24f"); } }); } } }
+  const ladoLivre = () => W >= 1060 && H >= 580 && W >= H * 1.5;   // computador: cabe a pergunta de um lado e o chefão no meio (js/masmorra-mesa.js)
   function chefeCaixa() {
-    const p = J.lay.portas, base = p[0].y + p[0].h + 3 * P, topo = Math.max(J.lay.bandeira.y + J.lay.bandeira.h, J.chefe.topo) + 6, fs = Math.max(13, Math.min(17, Math.round(W * 0.026)));
+    const p = J.lay.portas, base = J.lay.roda || p[0].y + p[0].h + 3 * P + (J.lay.desce || 0), topo = Math.max(J.lay.bandeira.y + J.lay.bandeira.h, J.chefe.topo) + 6, fs = Math.max(13, Math.min(17, Math.round(W * 0.026)));
     const barra = { x: 0, y: topo + fs + 5, w: Math.round(Math.min(W * 0.72, 420)), h: Math.max(10, fs - 2) }; barra.x = Math.round((W - barra.w) / 2);
-    const alt = Math.max(60, Math.min(base - (barra.y + barra.h + 8), W * 0.74, H * 0.44));
-    return { base, topo, fs, barra, alt, x: W / 2 };
+    const vao = Math.max(60, Math.min(base - (barra.y + barra.h + 8), W * (J.chefe.mesa ? 0.8 : 0.74), H * (J.lay.roda ? (ladoLivre() ? 0.68 : 0.5) : 0.44)));   // o espaço todo é do chefão mais alto; os outros ficam na mesma escala (24/12, pedido dele). Na versão com portas o espaço é pouco, e cada um ocupa tudo
+    return { base, topo, fs, barra, vao, alt: vao * (J.chefe.mesa ? window.MASM_CHEFE.imagens(J.andar, J.chefe.tipo).porte : 1), x: W / 2 };
   }
   // 24/12 (pedido dele: monstro de lenda, sem clima de demônio): a sala fica só um pouco mais escura, aparece a sombra dele, e aí ele urra e se mostra.
   // Durante a luta ele chega mais perto conforme o tempo acaba, e urra de vez em quando. Com "menos animação" ele só aparece, sem tremer nem avançar.
@@ -797,8 +809,9 @@
   function desenhaChefe(g, agora) {
     const c = J.chefe; if (!c || !window.MASM_CHEFE) return; const b = window.MASM_CHEFE.imagens(J.andar, c.tipo), B = chefeCaixa(), reduz = OP.reduz, t = agora - c.t0;
     const vindo = reduz ? 1 : Math.max(0, Math.min(1, (t - URRO) / 250)), sai = c.fim ? Math.min(1, (agora - c.fim) / 1100) : 0, bote = c.fim && !c.win;
-    const perto = reduz ? 0 : Math.min(1, ((c.fim || agora) - c.t0) / (c.dur || 32000)), ciclo = (t - URRO) % 6500, urra = !c.fim && t > URRO && ciclo < 900;
-    const morde = bote ? Math.sin(Math.min(1, sai / 0.75) * Math.PI / 2) : 0, some = c.fim ? (c.win ? 1 - sai : sai < 0.75 ? 1 : (1 - sai) / 0.25) : 1;
+    const alvoP = Math.max(0, Math.min(1, ((c.fim || agora) - (c.r0 || c.t0)) / (c.dur || 32000))); c.perto += (alvoP - c.perto) * 0.12; c.topo += Math.abs(c.alvo - c.topo) < 1 ? c.alvo - c.topo : (c.alvo - c.topo) * 0.18;
+    const perto = reduz ? 0 : c.perto, ciclo = (t - URRO) % 6500, ataca = !c.fim && c.ataque && agora - c.ataque < 620 ? (agora - c.ataque) / 620 : 0, urra = !c.fim && t > URRO && (ciclo < 900 || ataca > 0);
+    const morde = bote ? Math.sin(Math.min(1, sai / 0.75) * Math.PI / 2) : ataca ? Math.sin(ataca * Math.PI) * 0.8 : 0, some = c.fim ? (c.win ? 1 - sai : sai < 0.75 ? 1 : (1 - sai) / 0.25) : 1;
     const deita = W > H, esc = 1 + perto * (deita ? 0.06 : 0.13) + (reduz ? 0 : morde * 0.4) + (urra && !reduz ? 0.05 * Math.sin(ciclo / 900 * Math.PI) : 0), alt = B.alt * esc, k = alt / b.img.height, w = b.img.width * k, kk = k * 4;   // kk = 1 pixel do desenho na tela (a imagem vem 4 vezes maior)
     const gol = (agora - c.golpe) / 260, dor = gol < 1; let x = B.x, y = B.base + perto * H * (deita ? 0.008 : 0.012) + morde * H * 0.05;   // avança pouco: os pés não podem sumir atrás da toupeira
     if (!reduz) { if (dor) x += Math.sin(gol * 22) * P * 2; if (urra) x += Math.sin(agora / 18) * P; if (!c.fim) y += Math.sin(agora / 420) * P; if (c.win && c.fim) { y += sai * B.alt * 0.35; x += Math.sin(agora / 20) * P * 2 * (1 - sai); } }
@@ -868,14 +881,14 @@
       g.globalAlpha = 1;
       if (gol < 0.45 && j.eu) golpeVoando(g, x, pe - alt * 0.55, alt, gol / 0.45);
     });
-    if (J.V) window.MASM_VIDA.luz(g, J.V, agora, J.jog.filter(j => j.vivo && !(P2 && j.entra != null)).map(j => ({ x: j.x, y: j.y - j.escala * 0.7 })), J.chefe ? chefeCaixa().alt * 0.75 : 0);
+    if (J.V) window.MASM_VIDA.luz(g, J.V, agora, J.jog.filter(j => j.vivo && !(P2 && j.entra != null)).map(j => ({ x: j.x, y: j.y - j.escala * 0.7 })), J.chefe ? chefeCaixa().vao * 0.75 : 0);
     if (P2 && fp != null) Lp.forEach((p, i) => { const cor = P2.abrem[i]; if (!cor) return; const fa = Math.min(1, fp / 0.35);   // luz da raridade saindo da porta aberta
       g.save(); g.globalCompositeOperation = "lighter"; g.fillStyle = cor; const fx = arco(p.w, p.h, 3 * P);
       fx.forEach(([y, x0, x1]) => { const t = y / p.h, cx = (x0 + x1) / 2, mw = (x1 - x0) * (0.45 + 0.55 * t); g.globalAlpha = fa * (0.04 + 0.2 * t * t); g.fillRect(Math.round(p.x + cx - mw / 2), p.y + y, Math.round(mw), P); });
       for (let k = 0; k < 10; k++) { const sx = p.x + p.w * (0.15 + 0.7 * sorte(k, i + 9)), sy = p.y + p.h * (1 - ((fp * 1.6 + sorte(k, i + 19)) % 1) * 0.85); g.globalAlpha = fa * 0.8; g.fillRect(q(sx), q(sy), P, P); }
       g.globalAlpha = 0.12 * fa; for (let y = p.y + p.h; y < Math.min(H, p.y + p.h + p.h * 0.5); y += P) { const t = (y - p.y - p.h) / (p.h * 0.5), w = p.w * (1 + t * 0.8); g.globalAlpha = 0.14 * fa * (1 - t); g.fillRect(Math.round(p.x + p.w / 2 - w / 2), y, Math.round(w), P); }
       g.restore(); });
-    C.luzes.forEach((l, i) => (J.chefe && Math.abs(l.x - W / 2) < chefeCaixa().alt * 0.75) || window.MASM_ARTE.fogo(g, A, l, reduz ? 0 : agora, i));
+    C.luzes.forEach((l, i) => (J.chefe && Math.abs(l.x - W / 2) < chefeCaixa().vao * 0.75) || window.MASM_ARTE.fogo(g, A, l, reduz ? 0 : agora, i));
     g.drawImage(C.frente, Math.round(-J.cam * W * 0.02), 0);
     // nomes (só de quem está no seu lugar), setinha dourada no eu, balões
     if (!P2) J.jog.forEach(j => {
@@ -924,5 +937,5 @@
   window.MASM_CENA = { SALAS, salaDoAndar, danoDaSala, layout, portaNoPonto, fileiraCoracoes,
     opcoes, monta: montaComEntrada, mostra: on => { mostra(on); if (on) liga(); }, ativa, redimensiona, desenhaSala, desenhaCastelo,
     novaPartida, portas, abre, dano, fecha, entrada, assistir, para, sala: () => SALA_ATUAL,
-    chefeTopo, chefeVida, chefeGolpe, chefeFim, andar, estado, evento, passa, juntos, quadroJuntos: () => quadroJuntos(), desce, lugaresElevador, tipo: () => CENA.tipo };
+    ladoLivre, chefeTopo, chefeVida, chefeGolpe, chefeFim, chefeRodada, chefeAtaca, chefeDiz, andar, estado, evento, passa, juntos, quadroJuntos: () => quadroJuntos(), desce, lugaresElevador, tipo: () => CENA.tipo };
 })();

@@ -3,6 +3,8 @@
    está no masmorra-cena.js (chefe...) e o que a pessoa digita está no js/online-modos.js (masmLuta).
    Monstros de lenda, imponentes mas sem clima de demônio (24/12, pedido dele). O chefão é sorteado no masmSorteiaChefe, sem repetir na partida.
    Chefão novo: faça uma função que desenha numa grade de lg x ag e ponha na LISTA. boca = 0 fechada, 1 aberta; fase = 0 ou 1 (as duas poses de quando ele está parado);
+   "m" = altura em metros, do chão à ponta mais alta: é ela que dá o tamanho na luta, na mesma escala pra todos (MAIOR = o mais alto, que ocupa o espaço todo).
+   Pra ficar no estilo dos outros: corpo com musc() (já faz o fio de sombra), bronze e pedra turquesa (medalhao, pulseira, ombreira), pano VINHO. O acabamento de luz e sombra da beirada é igual pra todos, no fim da tela().
    "olhos" = [x, y, raio] de cada brilho. bola() e tubo() já fazem a luz e a sombra: você só dá a lista de cores, da mais escura pra mais clara. */
 (function () {
   "use strict";
@@ -37,8 +39,9 @@
     const D = { limpa: (x, y) => { const a = Math.round(x * E), z = Math.round((x + 1) * E); g.clearRect(a + 1, Math.round(y * E) + DY, z - a, AG); }, px, oval, poli, bola, tubo, musc, pelo, musc2: (x, y, rx, ry, R) => { musc(M + x, y, rx, ry, R); musc(M - x, y, rx, ry, R); }, boca, fase, px2: (x, y, w, h, cor) => { px(M + x, y, w, h, cor); px(M - x - w, y, w, h, cor); }, oval2: (x, y, rx, ry, cor) => { oval(M + x, y, rx, ry, cor); oval(M - x, y, rx, ry, cor); }, bola2: (x, y, rx, ry, R) => { bola(M + x, y, rx, ry, R); bola(M - x, y, rx, ry, R); },
       poli2: (pts, cor) => { poli(pts.map(([x, y]) => [M + x, y]), cor); poli(pts.map(([x, y]) => [M - x, y]), cor); }, tubo2: (pts, R, f) => { tubo(pts.map(([x, y, r]) => [M + x, y, r]), R, f); tubo(pts.map(([x, y, r]) => [M - x, y, r]), R, f); } };
     b.des(D, boca);
-    // contorno escuro em volta de tudo
+    // acabamento igual pra todos os chefões: beirada clara em cima e à esquerda (a luz da tocha), sombra embaixo e à direita, pés mais escuros; depois o contorno
     const d = g.getImageData(0, 0, c.width, c.height), o = new Uint8ClampedArray(d.data), W = c.width, cheio = (x, y) => x >= 0 && y >= 0 && x < W && y < c.height && o[(y * W + x) * 4 + 3] > 0;
+    for (let y = 0; y < c.height; y++) for (let x = 0; x < W; x++) if (cheio(x, y)) { const i = (y * W + x) * 4, h = Math.max(0, y / c.height - .55) / .45 + (TRAMA[(y & 3) * 4 + (x & 3)] / 16 - .5) * .22, borda = !cheio(x + 1, y) || !cheio(x, y + 1) ? .56 : !cheio(x + 2, y + 1) || !cheio(x + 1, y + 2) ? .76 : 1, claro = borda === 1 && (!cheio(x - 1, y) || !cheio(x, y - 1)); const f = borda * (1 - Math.max(0, Math.round(h * 4) / 4) * .26); for (let k = 0; k < 3; k++) { let v = o[i + k] * f; if (claro) v += ([255, 226, 176][k] - v) * .24; d.data[i + k] = v; } }
     for (let y = 0; y < c.height; y++) for (let x = 0; x < W; x++) if (!cheio(x, y) && (cheio(x - 1, y) || cheio(x + 1, y) || cheio(x, y - 1) || cheio(x, y + 1))) { const i = (y * W + x) * 4; d.data[i] = 14; d.data[i + 1] = 12; d.data[i + 2] = 18; d.data[i + 3] = 255; }
     g.putImageData(d, 0, 0); return c;
   }
@@ -49,8 +52,8 @@
     const COBRA = ["#12362c", "#1d5a3c", "#2f8349", "#58ad55", "#9ed66a"], BARR = ["#6d6a34", "#a39a4a", "#cfc56c", "#ece59a"], PELE = ["#4d7a63", "#6fa17c", "#98c49a", "#bfe0b4", "#def2cd"], PANO = ["#6f6a86", "#a29dba", "#cdc9dc", "#ebe8f2", "#ffffff"], MANTO = ["#0f3a4d", "#17607a", "#2489a3", "#4db9c9"], K = "#10201c";
     const escama = (t, lado, l, x, y) => Math.abs(lado) > .9 ? ["#0c241d", "#143a2b"] : lado > .5 ? BARR : ((u, v) => (v === 3 && u > 1 && u < 5) || (v === 2 && (u === 1 || u === 5)) ? ["#0d2a22", "#174a32", "#266e3f", "#478f4a"] : v === 0 && u === 3 ? ["#1d5a3c", "#2f8349", "#58ad55", "#9ed66a", "#d6f29a"] : null)((x + (y >> 2 & 1) * 3) % 6, y & 3);
     // cobras do cabelo, de trás pra frente
-    const cobra = (x1, y1, x2, y2, x3, y3, r, frente) => { const f = fase ? 1 : -1, w = f * 2.2; tubo([frente ? [M + x1 * 1.05, 18 + (y1 - 18) * .55, r + .4] : [M + x1 * .35, 30 + y1 * .1, r + .8], [M + x1, y1, r + .4], [M + x2 + w, y2 - w * .4, r], [M + x3 - w, y3, r - .3]], COBRA, (t, lado, l, x, y) => Math.floor(t * 13) % 3 === 0 ? ["#0f2d25", "#19492f", "#2a6b3d", "#3f8a46"] : null);
-      const hx = M + x3 - w, hy = y3, s = x3 < 0 ? -1 : 1; bola(hx + s, hy, r + 1.8, r + .8, COBRA); px(hx + s * 2 - 1, hy - 1, 2, 2, "#ffd257"); px(hx + s * 2, hy - 1, 1, 2, K); if (fase === (Math.abs(x3) & 1)) { px(hx + s * (r + 2), hy + 1, s > 0 ? 4 : 1, 1, "#ff5a6e"); if (s < 0) px(hx - r - 6, hy + 1, 4, 1, "#ff5a6e"); } };
+    const cobra = (x1, y1, x2, y2, x3, y3, r, frente) => { const f = fase ? 1 : -1, w = f * 2.2, T = [frente ? [M + x1 * 1.05, 18 + (y1 - 18) * .55, r + .4] : [M + x1 * .35, 30 + y1 * .1, r + .8], [M + x1, y1, r + .4], [M + x2 + w, y2 - w * .4, r], [M + x3 - w, y3, r - .3]]; tubo(T.map(([x, y, q]) => [x, y, q + .8]), ["#0c241d"]); tubo(T, COBRA, (t, lado, l, x, y) => Math.floor(t * 13) % 3 === 0 ? ["#0f2d25", "#19492f", "#2a6b3d", "#3f8a46"] : null);
+      const hx = M + x3 - w, hy = y3, s = x3 < 0 ? -1 : 1; oval(hx + s, hy, r + 2.5, r + 1.5, "#0c241d"); bola(hx + s, hy, r + 1.8, r + .8, COBRA); px(hx + s * 2 - 1, hy - 1, 2, 2, "#ffd257"); px(hx + s * 2, hy - 1, 1, 2, K); if (fase === (Math.abs(x3) & 1)) { px(hx + s * (r + 2), hy + 1, s > 0 ? 4 : 1, 1, "#ff5a6e"); if (s < 0) px(hx - r - 6, hy + 1, 4, 1, "#ff5a6e"); } };
     [[-14, 18, -24, 10, -36, 14, 3], [14, 18, 24, 10, 36, 14, 3], [-8, 12, -14, 3, -24, 4, 3], [8, 12, 14, 3, 24, 4, 3], [-3, 10, -5, 2, -11, 5, 2.8], [4, 10, 3, 1, 9, 4, 2.8]].forEach(a => cobra(...a));
     // cauda enrolada
     tubo([[M + 14, 84, 11], [M + 40, 90, 10], [M + 54, 80, 7], [M + 55, 66, 4.5], [M + 47, 60, 3], [M + 44, 65, 1.6]], COBRA, escama);
@@ -61,6 +64,7 @@
     poli([[M - 14, 50], [M - 6, 49], [M + 14, 68], [M + 12, 74]], MANTO[1]); poli([[M - 12, 50], [M - 7, 50], [M + 13, 69], [M + 12, 72]], MANTO[2]); poli([[M + 9, 72], [M + 15, 70], [M + 25, 92], [M + 17, 97]], MANTO[1]); poli([[M + 11, 73], [M + 14, 72], [M + 21, 92], [M + 18, 94]], MANTO[3]);
     px(M - 11, 72, 22, 4, OURO[1]); px(M - 11, 72, 22, 1, OURO[4]); for (let i = 0; i < 7; i++) px(M - 10 + i * 3, 74, 2, 1, OURO[3]); bola(M, 74, 3, 3, ["#7a1430", "#c22450", "#ff6a8a"]);
     // braços com braceletes
+    tubo2([[13, 53, 5.8], [24, 60, 5], [30, 70, 4.4], [40, 62, 3.8], [44, 52, 3.4]], ["#24443a"]);
     tubo2([[13, 53, 5], [24, 60, 4.2], [30, 70, 3.6], [40, 62, 3], [44, 52, 2.8]], PELE); poli2([[33, 65], [38, 60], [41, 64], [36, 69]], OURO[2]); poli2([[34, 64], [38, 60], [39, 61], [35, 66]], OURO[4]); poli2([[18, 53], [22, 62], [25, 61], [21, 52]], OURO[2]); px2(20, 55, 1, 4, OURO[4]);
     [[41, 50, 38, 42], [44, 49, 43, 39], [47, 50, 49, 41], [48, 53, 53, 47]].forEach(([a, y, z, w]) => { tubo2([[a, y, 1.5], [(a + z) / 2, (y + w) / 2, 1.3], [z, w, 1]], PELE); px2(z - .5, w - 2, 1, 2, "#c2a13a"); });
     // pescoço, colar e ombros
@@ -77,6 +81,12 @@
     for (let i = -11; i <= 11; i++) { const y = 18.5 - (1 - (i / 12) ** 2) * 3.5; px(M + i, y - 2, 1, 5, COBRA[Math.abs(i) % 3 + 1]); px(M + i, y, 1, 3, OURO[i < -4 ? 4 : i < 4 ? 3 : 2]); px(M + i, y + 2, 1, 1, OURO[1]); } poli([[M - 4, 16], [M, 8], [M + 4, 16]], OURO[3]); px(M - 1, 10, 1, 5, OURO[4]); bola(M, 15, 2, 2.4, ["#7a1430", "#c22450", "#ff9ab0"]);
   };
 
+  // peças que se repetem nos chefões, pra todos parecerem do mesmo mundo: medalhão, pulseira e ombreira de bronze com pedra turquesa
+  const BRONZE = ["#5a3210", "#94591c", "#c98a30", "#efbd58", "#fff0b4"], TURQ = ["#0b4652", "#17808f", "#3bc3cd", "#c4fbf6"], VINHO = ["#430d18", "#6d1623", "#9c2432", "#c93c46", "#ec7470"];
+  const medalhao = (D, x, y, r) => { D.musc(x, y, r, r, BRONZE); D.oval(x, y, r * .72, r * .72, BRONZE[0]); D.bola(x, y, r * .56, r * .56, TURQ); };
+  const pulseira = (D, x, y, l, h, pedra) => { D.px(x - l / 2 - .8, y - h / 2 - .8, l + 1.6, h + 1.6, "#2e180e"); D.px(x - l / 2, y - h / 2, l, h, BRONZE[2]); D.px(x - l / 2, y - h / 2, l, 1.4, BRONZE[4]); D.px(x - l / 2, y + h / 2 - 1.4, l, 1.4, BRONZE[1]); D.px(x - l / 2, y - h / 2, l * .22, h, BRONZE[3]); if (pedra) { D.oval(x, y, h * .42, h * .42, BRONZE[0]); D.bola(x, y, h * .32, h * .32, TURQ); } };
+  const ombreira = (D, x, y, a, b) => { D.musc(x, y + b * .5, a * 1.08, b * .9, BRONZE); D.musc(x, y, a, b, BRONZE); D.oval(x, y, a * .55, b * .5, BRONZE[1]); D.oval(x - .5, y - .5, a * .44, b * .38, BRONZE[3]); for (let i = -2; i <= 2; i++) D.oval(x + i * a * .36, y + b * 1.02 - i * i * .5, 1.2, 1.2, BRONZE[4]); };
+
   // casco fendido com pelo em volta: usado pelo Minotauro e pelo Krampus. x a partir do meio, dos dois lados
   function cascos(D, x, y, R) {
     [1, -1].forEach(s => { const c = M + s * x; D.poli([[c - 8, y], [c + 8, y], [c + 10.5, y + 10], [c - 10.5, y + 10]], "#17110f"); D.poli([[c - 7, y + 1], [c - 1, y + 1], [c - 1.2, y + 9], [c - 9, y + 9]], "#4a3b34"); D.poli([[c + 1, y + 1], [c + 7, y + 1], [c + 9, y + 9], [c + 1.2, y + 9]], "#382b26"); D.poli([[c - 6.4, y + 1], [c - 4, y + 1], [c - 5.4, y + 8], [c - 8, y + 8]], "#8b7768"); D.px(c + 3, y + 2, 1, 5, "#5f4e44"); D.px(c - 9.5, y + 9, 19, 1, "#6d5a4d");
@@ -84,7 +94,7 @@
   }
 
   const minotauro = D => { const { px, oval, poli, bola, tubo, px2, oval2, bola2, poli2, tubo2, musc, musc2, pelo, fase, boca } = D;
-    const PELO = ["#2a1711", "#46291b", "#6b4129", "#8f5d39", "#b5814f", "#d3a56e"], CRINA = ["#160c0a", "#2a1914", "#472c20", "#694532", "#8a6046"], COURO = ["#2e180e", "#54301b", "#7d4a27", "#a86b37", "#cf9554"], ACO = ["#323c4a", "#5a687c", "#8c9cb0", "#bfcddb", "#f4f8fc"], BRONZE = ["#5a3210", "#94591c", "#c98a30", "#efbd58", "#fff0b4"], PANO = ["#430d18", "#6d1623", "#9c2432", "#c93c46", "#ec7470"], K = "#120a08", r = fase ? .8 : 0;
+    const PELO = ["#2a1711", "#46291b", "#6b4129", "#8f5d39", "#b5814f", "#d3a56e"], CRINA = ["#160c0a", "#2a1914", "#472c20", "#694532", "#8a6046"], COURO = ["#2e180e", "#54301b", "#7d4a27", "#a86b37", "#cf9554"], ACO = ["#323c4a", "#5a687c", "#8c9cb0", "#bfcddb", "#f4f8fc"], PANO = ["#430d18", "#6d1623", "#9c2432", "#c93c46", "#ec7470"], K = "#120a08", r = fase ? .8 : 0;
     // capa rasgada, atrás de tudo
     poli2([[0, 58], [28, 56], [44, 78], [50, 132], [43, 128], [38, 142], [31, 133], [24, 145], [14, 136], [0, 142]], PANO[0]); for (let i = 0; i < 6; i++) poli2([[6 + i * 5, 62 + i], [9 + i * 5.4, 62 + i], [14 + i * 6.6, 130 + (i % 3) * 4], [8 + i * 6.4, 132]], PANO[i % 2 ? 1 : 2]);
     // rabo com tufo
@@ -199,14 +209,132 @@
     musc(M, 18, 18.5, 13, V); tubo([[M + 2, 10, 11], [M + 17, 3, 8], [M + 26, 8 + b, 5], [M + 30, 18 + b, 3.4]], V); poli([[M - 12, 10], [M - 4, 4], [M + 8, 1], [M - 2, 7], [M - 9, 15]], V[4]); poli([[M + 12, 8], [M + 20, 5], [M + 24, 10], [M + 17, 10]], V[1]); musc(M + 31, 23 + b, 5.4, 5.4, N); pelo(M + 31, 22 + b, 4, 4, N, 30, 2, 111); for (let i = -7; i <= 7; i++) bola(M + i * 2.8, 24.6 + Math.abs(i) * .45 + (i & 1) * .8, 4, 4.2, N); pelo(M, 24, 19, 3, N, 110, 3, 113);
     tubo2([[2, 26, 1.4], [6, 23, 1.6], [9, 25, .8]], ["#174f2c", "#2f8f4e", "#6cc47a"]); [[-2, 26], [1.6, 27], [.2, 24]].forEach(([x, y]) => musc(M + x, y, 1.6, 1.6, ["#6d0f1c", "#d32f3f", "#ff9a9a"]));   // azevinho
   };
-  const LISTA = [{ id: "medusa", lg: 172, ag: 152, dy: 8, esc: 1.34, des: medusa, luz: "255,214,90", olhos: [[78, 44, 8], [94, 44, 8]] }, { id: "minotauro", lg: 160, ag: 168, dy: 7, des: minotauro, luz: "255,170,80", olhos: [[70, 42, 6], [90, 42, 6]] },
-    { id: "ness", lg: 172, ag: 156, dy: 8, esc: 1.34, des: ness, luz: "150,255,230", olhos: [[74, 35, 8]] }];
+  /* ----- 24/12 (pedido do quito): mais monstros de lenda. Gregos: Ciclope e Centímano. Do Japão (yokai): Kitsune e Kappa. ----- */
+  const ciclope = D => { const { px, oval, poli, bola, tubo, px2, oval2, poli2, tubo2, musc, musc2, pelo, fase, boca } = D;
+    const P = ["#3d2a2c", "#6a4440", "#966252", "#bd8468", "#dcab86", "#f2d0a8"], CAB = ["#1d1210", "#38221a", "#5a3826", "#7c5236"], PELE = ["#33231a", "#5c4029", "#8a633c", "#b48a58", "#d9b680"], PAU = ["#2b1a10", "#4c301b", "#74502c", "#9c7443", "#c39c63"], ACO = ["#3a4452", "#66758a", "#9fb0c2", "#e2ebf2"], K = "#150c0b", r = fase ? .8 : 0;
+    // clava com pregos, erguida no ombro
+    tubo([[M + 51, 112, 4.4], [M + 55, 92, 4], [M + 61, 68, 5.4], [M + 66, 44, 9], [M + 68, 20, 13], [M + 66, 6, 10]], PAU, (t, l) => Math.floor(t * 22) % 7 === 0 && l > -.2 ? ["#1f120b", "#38210f", "#55391d"] : null); [[57, 14], [74, 10], [62, 28], [78, 26], [66, 40], [70, 0]].forEach(([x, y], i) => { oval(M + x, y, 2.6, 2.6, ACO[0]); oval(M + x - .4, y - .4, 1.8, 1.8, ACO[2]); px(M + x - 1, y - 1, 1, 1, ACO[3]); }); for (let i = 0; i < 5; i++) px(M + 52 + i * 1.6, 88 - i * 4, 9, 1.6, PELE[i % 2 ? 1 : 3]);
+    // pernas, pés descalços
+    tubo2([[13, 108, 13.5], [18, 124, 12], [20, 138, 9.4], [21, 150, 8]], P); musc2(19, 134, 7, 5, P); [-1, 1].forEach(s => { musc(M + s * 24, 155, 13, 6.6, P); for (let i = 0; i < 5; i++) { musc(M + s * (15 + i * 4.6), 158 - (i > 3 ? 1 : 0), 2.8 - i * .1, 2.8, P); px(M + s * (15 + i * 4.6) - 1, 158, 2, 1.4, "#f6e2c0"); } for (let i = 0; i < 4; i++) { px(M + s * 20.5 - 8.4, 141 + i * 2.6, 17, 1.3, PELE[i & 1 ? 1 : 2]); } });
+    // tronco e barriga
+    musc(M, 88, 30, 27, P); musc(M, 66, 35, 19, P); musc2(15, 67 - r, 16, 12, P); musc(M, 91, 21, 17, P); oval(M, 96, 2, 2.6, P[1]); pelo(M, 70, 12, 9, CAB, 80, 4, 141); [[-9, 80], [9, 80]].forEach(([x, y]) => px(M + x - 5, y, 10, 1, P[1]));
+    // pele de bicho: saia e alça num ombro só
+    poli([[M - 33, 56], [M - 19, 49], [M + 22, 98], [M + 8, 102]], PELE[1]); poli([[M - 30, 56], [M - 20, 51], [M + 19, 97], [M + 9, 100]], PELE[3]); pelo(M - 6, 77, 15, 17, PELE, 120, 4, 142);
+    poli([[M - 30, 99], [M + 30, 99], [M + 35, 128], [M + 25, 123], [M + 18, 132], [M + 8, 125], [M - 2, 134], [M - 12, 125], [M - 21, 132], [M - 27, 123], [M - 36, 127]], PELE[1]); poli([[M - 28, 101], [M + 28, 101], [M + 32, 123], [M + 24, 119], [M + 17, 128], [M + 8, 121], [M - 2, 130], [M - 12, 121], [M - 20, 128], [M - 26, 119], [M - 33, 122]], PELE[2]); pelo(M, 111, 27, 11, PELE, 260, 6, 143); [[-20, 110], [-6, 116], [10, 109], [22, 114], [2, 107], [-13, 121]].forEach(([x, y]) => { oval(M + x, y, 2.8, 2, PELE[0]); oval(M + x, y, 1.3, .9, PELE[2]); });
+    poli([[M - 31, 97], [M + 31, 97], [M + 31, 104], [M - 31, 104]], PAU[0]); poli([[M - 30, 98], [M + 30, 98], [M + 30, 102.6], [M - 30, 102.6]], PAU[2]); px(M - 30, 98, 60, 1, PAU[4]); musc(M, 101, 7.4, 6.4, MARFIM); oval2(2.6, 100, 1.7, 1.9, K); px(M - .6, 103, 1.4, 1.6, K); for (let i = -2; i <= 2; i++) px(M + i * 1.8 - .5, 105.6, 1, 1.6, MARFIM[1]);   // caveirinha na fivela
+    [-1, 1].forEach(s => { for (let i = 0; i < 6; i++) { const x = M + s * (4 + i * 5.4), y = 104 + (i % 2); poli([[x - 2.4, y], [x + 2.4, y], [x + s * 1.4 + 2.2, y + 14], [x + s * 1.4, y + 17], [x + s * 1.4 - 2.2, y + 14]], PAU[0]); poli([[x - 1.8, y], [x + 1.8, y], [x + s * 1.4 + 1.6, y + 13.4], [x + s * 1.4, y + 15.6], [x + s * 1.4 - 1.6, y + 13.4]], VINHO[2]); px(x - 1.6, y, 1, 13, VINHO[4]); oval(x + s * 1.2, y + 12, 1.2, 1.2, BRONZE[3]); } });
+    // braços: um segura a clava, o outro de punho fechado
+    tubo([[M - 34, 62, 13], [M - 48, 80, 11.6], [M - 50, 98, 9]], P); musc(M - 45, 76, 9.6, 11, P); tubo([[M + 34, 62, 13], [M + 50, 78, 11.4], [M + 53, 90, 8.6]], P); musc(M + 47, 75, 9.4, 11, P);
+    pulseira(D, M - 50, 97, 19, 10, true); pulseira(D, M + 53, 86, 19, 10, true); ombreira(D, M - 36, 57, 15, 9.4); medalhao(D, M + 1, 78, 6.4);
+    musc(M - 50, 111, 10.4, 9.4, P); for (let i = 0; i < 4; i++) musc(M - 57 + i * 4.6, 115.6, 2.7, 5, P); musc(M + 54, 99, 9.4, 8, P); for (let i = 0; i < 4; i++) musc(M + 48 + i * 4, 100 - i * .8, 2.4, 5, P);
+    // pescoço, orelhas, cabeça
+    musc(M, 50, 15, 9, P); musc2(21, 33, 6, 7.4, P); oval2(21.6, 33.4, 3, 4.4, P[1]); musc(M, 30, 22, 23, P); pelo(M, 9, 15, 4, CAB, 90, 6, 144); for (let i = 0; i < 13; i++) poli([[M - 19 + i * 3, 12 - (6 - Math.abs(i - 6)) * .8], [M - 15 + i * 3, 12 - (6 - Math.abs(i - 6)) * .8], [M - 19 + i * 3.3 + (i % 3), 2 - (i % 2) * 4 + Math.abs(i - 6) * .9]], CAB[1 + i % 3]); tubo([[M, 11, 4], [M, 2, 3.4]], MARFIM); tubo([[M, 2, 3.2], [M, -4, 1.4]], ["#4b4038", "#74675a", "#a08f78"]);   // chifrinho no meio
+    // o olho
+    oval(M, 25.8, 15, 11.6, P[0]); bola(M, 26, 13.6, 10.2, ["#b39a8c", "#dcc6ae", "#f6ead2", "#fffaf0"]); bola(M + (fase ? 1 : -1), 26, 8, 8.4, ["#0d4a5a", "#1b7d8c", "#3fb8b4", "#a6ecd2"]); oval(M + (fase ? 1 : -1), 26, 3.4, 3.8, K); oval(M - 3 + (fase ? 1 : -1), 23, 2, 1.8, "#ffffff"); [[-12, 25], [10, 29], [-10.4, 30]].forEach(([x, y]) => px(M + x, y, 2.4, .8, "#d98a7a"));
+    poli([[M - 18, 22], [M - 9, 12], [M, 15.4], [M + 9, 12], [M + 18, 22], [M + 14, 23.4], [M + 6, 18], [M, 20], [M - 6, 18], [M - 14, 23.4]], CAB[0]); poli([[M - 15.6, 20.4], [M - 8.4, 13.4], [M, 16.6], [M + 8.4, 13.4], [M + 15.6, 20.4], [M + 6, 16.4], [M, 18.4], [M - 6, 16.4]], CAB[2]);
+    // nariz, boca e barba
+    const q = boca ? 6 : 0; pelo(M, 47, 17, 6, CAB, 80, 7, 145); for (let i = 0; i < 17; i++) poli([[M - 19 + i * 2.2, 41 + (8 - Math.abs(i - 8)) * .6 + q * .5], [M - 15 + i * 2.2, 41 + (8 - Math.abs(i - 8)) * .6 + q * .5], [M - 16 + i * 1.95, 52 + q + (8 - Math.abs(i - 8)) * 1.3]], CAB[1 + (i * 2) % 3]);
+    oval(M, 44 + q * .5, 9.6, 2.6 + q * .75, K); if (boca) { oval(M, 49, 6.6, 3.4, "#c04a58"); oval(M - 1, 48.4, 4, 1.6, "#ea8b90"); } for (let i = -3; i <= 3; i++) if (i !== 1) px(M + i * 2.5 - 1, 42.4, 2, 2.4, MARFIM[4]); px2(5, 44 + q * 1.1, 2.2, 3, MARFIM[4]); musc(M, 37.6, 5.6, 4.2, P); oval2(2.6, 39, 1.5, 1.1, P[0]);
+  };
+
+  // CENTÍMANO (hecatônquiro): um monte de rostos de barro escuro, agachado, com braços saindo pra todo lado (24/12: do jeito que o quito pediu)
+  const centimano = D => { const { px, oval, poli, bola, tubo, musc, fase, boca } = D;
+    const P = ["#1a0f0c", "#3a221a", "#5f3f2e", "#875f45", "#ad8260", "#d0aa82"], F = [["#120c0c", "#221816", "#372822", "#4e3b30"], ["#170f0d", "#2d1f1a", "#49362a", "#67503d", "#866c51"]], V = "#070404", w = fase ? 1 : -1;
+    // mão aberta, de dedos compridos e curvados, como quem tenta agarrar; a = pra onde ela aponta, g = pra que lado os dedos dobram
+    const mao = (x, y, a, e, R, g) => { const d = (b, l) => [x + Math.cos(b) * l * e, y + Math.sin(b) * l * e]; const dedo = (b, l, r) => { const p = d(b, 3), q = d(b, l * .6), z = d(b + g * .34, l); tubo([[...p, (r + .6) * e], [...q, (r + .5) * e], [...z, r * .8 * e]], [R[0]]); tubo([[...p, r * e], [...q, r * .95 * e], [...z, r * .6 * e]], R); };
+      oval(x, y, 5.3 * e, 5.1 * e, R[0]); [-.62, -.2, .2, .6].forEach((b, i) => dedo(a + b, [10.4, 12.4, 12, 10][i], 1.55)); dedo(a - g * 1.35, 8.4, 1.7); bola(x, y, 4.7 * e, 4.5 * e, R); };
+    // braço: sai do monte no ângulo a, dobra no cotovelo e termina na mão
+    const braco = (a, l, dobra, e, R, n) => { const v = w * (n % 2 ? 1 : -1) * .025, c = a + v, x0 = M + Math.cos(c) * 34, y0 = 78 + Math.sin(c) * 32, x1 = M + Math.cos(c) * (40 + l * .5), y1 = 78 + Math.sin(c) * (34 + l * .4), b = c + dobra, x2 = x1 + Math.cos(b) * l * .62, y2 = y1 + Math.sin(b) * l * .5, T = [[x0, y0, 7.4 * e], [(x0 + x1) / 2, (y0 + y1) / 2, 7.8 * e], [x1, y1, 5.4 * e], [(x1 * 1.2 + x2) / 2.2, (y1 * 1.2 + y2) / 2.2, 5.9 * e], [x2, y2, 3 * e]];
+      tubo(T.map(([p, q, r]) => [p, q, r + 1]), [R[0]]); tubo(T, R); mao(x2 + Math.cos(b) * 3.4 * e, y2 + Math.sin(b) * 3.4 * e, b, e, R, dobra > 0 ? 1 : -1); };
+    const G = Math.PI / 180;
+    for (let i = 0; i < 17; i++) braco((-204 + i * 14.25) * G, 40 + (i * 7 % 5) * 3.4, (i % 3 - 1) * .8 + (i % 2 ? .25 : -.25), .8, F[0], i);
+    for (let i = 0; i < 14; i++) braco((-200 + i * 16.9) * G, 33 + (i * 5 % 4) * 4, (i % 2 ? .75 : -.65) * (i > 6 ? 1 : -1), .95, F[1], i + 1);
+    // pernas agachadas, joelho pra fora
+    [-1, 1].forEach(s => { const X = v => M + s * v; tubo([[X(14), 116, 15], [X(34), 118, 15], [X(41), 130, 11]], [P[0]]); tubo([[X(14), 116, 14], [X(34), 118, 14], [X(41), 130, 10]], P); tubo([[X(41), 130, 11.4], [X(36), 146, 10], [X(31), 160, 7.4]], [P[0]]); tubo([[X(41), 130, 10.4], [X(36), 146, 9], [X(31), 160, 6.4]], P); musc(X(42), 127, 8, 7.4, P); musc(X(35), 166, 13.4, 6, P); for (let i = 0; i < 4; i++) { musc(X(26 + i * 6), 169, 3, 2.8, P); px(X(26 + i * 6) - 1, 169.4, 2, 1.4, P[0]); } });
+    // pano vinho rasgado, com o medalhão
+    poli([[M - 24, 112], [M + 24, 112], [M + 25, 134], [M + 17, 128], [M + 11, 146], [M + 4, 134], [M - 3, 156], [M - 9, 138], [M - 16, 144], [M - 25, 130]], VINHO[0]); poli([[M - 22, 112], [M + 22, 112], [M + 22, 129], [M + 16, 124], [M + 11, 140], [M + 4, 129], [M - 3, 150], [M - 9, 133], [M - 15, 139], [M - 22, 126]], VINHO[1]); for (let i = -4; i <= 4; i++) poli([[M + i * 5, 114], [M + i * 5 + 1.6, 114], [M + i * 5 + 1, 128 + (i & 1) * 5]], VINHO[2]);
+    // o monte: massa escura por trás e os rostos por cima, dos menores da beirada pros maiores do meio
+    musc(M, 76, 51, 47, F[1]); musc(M, 82, 42, 38, P);
+    const cab = (x, y, e, giro, n, R) => { const co = Math.cos(giro), se = Math.sin(giro), t = (n % 2 ? .5 : -.5) * w, L = (u, v) => [x + (u * co - v * se) * e, y + t + (u * se + v * co) * e], O = (u, v, rx, ry, cor) => { const [a, b] = L(u, v); oval(a, b, rx * e, ry * e, cor); }, jeito = (n * 5 + 1) % 4, ab = boca ? 3.1 : [2.6, 1, 1.8, .7][jeito];
+      const C = r => [[...L(0, -2.4), (6 + r) * e], [...L(0, 1.6), (5.5 + r) * e], [...L(0, 5.6 + ab * .5), (3.6 + r) * e]]; tubo(C(1.1 / e), ["#0c0706"]); tubo(C(0), R);
+      const m = R.length - 1; [-1, 1].forEach(s => { O(s * 2.5, -1, 2.3, 2, R[1]); O(s * 3.7, 2.8, 1.1, 1.9, R[Math.max(1, m - 3)]); O(s * 2.4, -.6, 1.6, jeito === 1 ? 1 : 1.5, V); O(s * 2.7, -3.3, 1.7, .6, R[m]); }); O(0, .4, .8, 1.8, R[m - 1]); O(0, 2.3, 1.3, .5, R[1]); O(0, 5 + ab * .3, 2.6, ab + .8, R[1]); O(0, 5.1 + ab * .3, 2, ab, V); };
+    let n = 0; [[15, 46, 40, .82, F[1]], [13, 36, 31, 1.06, P], [8, 23, 19, 1.32, P]].forEach(([q, rx, ry, e, R], c) => { for (let i = 0; i < q; i++) { const a = (i + c * .5) / q * 6.283 - 1.57, k = 1 + (sorte(i, 31 + c) - .5) * .14; cab(M + Math.cos(a) * rx * k, 75 + Math.sin(a) * ry * k, e * (.92 + sorte(i, 35 + c) * .2), (sorte(i, 39 + c) - .5) * 1.3 + Math.cos(a) * .3, n++, c && i % 3 === 1 ? ["#1c0f0c", "#432419", "#6b412d", "#935f42", "#b98461", "#dbb08a"] : c && i % 3 === 2 ? ["#15100e", "#2f231d", "#4d3b30", "#6f5746", "#927661", "#b69a80"] : R); } });
+    cab(M - 9, 64, 1.5, -.25, 3, P); cab(M + 10, 88, 1.5, .3, 5, P); cab(M + 1, 74, 1.95, -.06, 4, P);
+    // braços da frente: um apoiado no chão, o outro esticando a mão enorme pra quem joga
+    tubo([[M - 42, 88, 12], [M - 66, 104, 11.6], [M - 73, 126, 9], [M - 71, 148, 7.4]], [P[0]]); tubo([[M - 42, 88, 11], [M - 66, 104, 10.6], [M - 73, 126, 8], [M - 71, 148, 6.4]], P); musc(M - 57, 96, 11, 9, P); musc(M - 73, 121, 7, 10, P); pulseira(D, M - 71, 147, 17, 7, true); musc(M - 71, 160, 10, 8, P); for (let i = 0; i < 4; i++) musc(M - 79 + i * 5.2, 165, 2.9, 5, P);
+    tubo([[M + 42, 86, 12], [M + 64, 92, 12], [M + 74, 106, 11]], [P[0]]); tubo([[M + 42, 86, 11], [M + 64, 92, 11], [M + 74, 106, 10]], P); musc(M + 57, 88, 11, 9, P); musc(M + 74, 107, 10.6, 10, P); pulseira(D, M + 75, 116, 21, 7, true);
+    const mx = M + 75, my = 132 + w * .8; [[-.95, 27, 1], [-.36, 34, 1], [.16, 35, -1], [.68, 29, -1]].forEach(([a, l, g]) => { const b = Math.PI / 2 - a, c = b + g * .16, X = (r, k) => mx + Math.cos(k) * r, Y = (r, k) => my + Math.sin(k) * r, T = [[X(6, b), Y(6, b), 4.6], [X(l * .56, b), Y(l * .56, b), 4.3], [X(l * .84, c), Y(l * .84, c), 3.6], [X(l, c), Y(l, c), 2.6]]; tubo(T.map(([p, q, r]) => [p, q, r + 1]), [P[0]]); tubo(T, P); musc(X(l * .57, b), Y(l * .57, b), 4.1, 3.6, P); poli([[X(l, c) - 2, Y(l, c)], [X(l, c) + 2, Y(l, c)], [X(l + 5, c), Y(l + 5, c)]], "#e6d3ad"); });
+    const DG = [[mx - 7, my - 4, 5], [mx - 17, my + 1, 4.4], [mx - 21, my + 10, 3.2]]; tubo(DG.map(([p, q, r]) => [p, q, r + 1]), [P[0]]); tubo(DG, P); poli([[mx - 23, my + 11], [mx - 19, my + 12], [mx - 22.4, my + 17]], "#e6d3ad"); musc(mx, my, 11.4, 10.4, P); [[-5.4, 4], [0, 5.6], [5.4, 4.4]].forEach(([x, y]) => px(mx + x - .5, my + y, 1, 4, P[1]));
+  };
+
+  // KITSUNE: a raposa branca de nove caudas, guardiã de templo, com fogo azul (kitsune-bi), corda sagrada e joias de bronze
+  const kitsune = D => { const { px, oval, poli, bola, tubo, px2, oval2, poli2, tubo2, musc, musc2, pelo, fase, boca } = D;
+    const P = ["#4d5272", "#7f86a6", "#b0b6cc", "#d6d8e2", "#efece8", "#fffdf6"], S = ["#3b4060", "#5f6789", "#8b93b2", "#b3b9ce", "#d3d6e0"], AZ = ["#16306e", "#2456a6", "#3f8fd0", "#7fcbe8", "#c8f2f8"], V = VINHO, FOGO = ["#1d3fa8", "#2f7fe0", "#59c3f5", "#c5f4ff"], K = "#141222", w = fase ? 1.6 : -1.6;
+    // nove caudas em leque, uma separada da outra, com a ponta azul em mechas
+    [-4, 4, -3, 3, -2, 2, -1, 1, 0].forEach((i, n) => { const a = i * .37, x = Math.sin(a), y = -Math.cos(a), L = 86 - Math.abs(i) * 1.5, d = w * (i % 2 ? 1 : -1), R = Math.abs(i) % 2 ? S : P, cu = i * 2.4, T = [[M + x * 12, 116, 5], [M + x * L * .42 + cu, 116 + y * L * .42, 10], [M + x * L * .76 + cu + d, 114 + y * L * .82, 12.4], [M + x * L * .97 + i + d * 1.6, 110 + y * L * 1.08, 7], [M + x * L * 1.03 - i * .8 + d * 2.4, 106 + y * L * 1.23, 1]];
+      tubo(T.map(([p, q, r]) => [p, q, r + 1.3]), ["#23263f"]); tubo(T, R, (t, lado) => t > .7 + Math.abs(Math.sin(lado * 7)) * .09 ? AZ : null); for (let k = 0; k < 4; k++) { const c = (k - 1.5) * 4.4, ux = M + x * L * .5 + cu - y * c, uy = 116 + y * L * .5 + x * c; for (let t = 0; t < 1; t += .05) px(ux + x * t * 24, uy + y * t * 24, 1, 1, R[k % 2 ? 1 : R.length - 1]); } });
+    // fogos azuis flutuando
+    [[-68, 134, 1], [68, 132, 1]].forEach(([x, y, e], i) => { const Y = y + w * (i ? 1 : -1); [[0, 9, 10], [1, 7, 7.6], [2, 5, 5.2], [3, 2.8, 3]].forEach(([c, a, b]) => { oval(M + x, Y + 2, a * e * .8, b * e * .72, FOGO[c]); poli([[M + x - a * e * .72, Y + 1], [M + x + a * e * .72, Y + 1], [M + x + w * .8, Y - b * e * 1.7]], FOGO[c]); }); });
+    // corpo sentado: ancas, tronco e patas firmes
+    musc2(24, 133, 17, 20, P); musc2(30, 152, 13, 6.4, P); [-1, 1].forEach(s => { pelo(M + s * 26, 130, 11, 12, P, 70, 5, 171 + s); for (let i = 0; i < 3; i++) px(M + s * (28 + i * 4.4), 152, 1, 5, P[0]); });
+    musc(M, 116, 24, 34, P); tubo2([[13, 112, 11], [13, 134, 8.4], [12, 149, 7.4]], [P[0]]); tubo2([[13, 112, 10], [13, 134, 7.6], [12, 149, 6.6]], P); musc2(12.6, 153.4, 9.6, 6, P); [-1, 1].forEach(s => { for (let i = -1; i <= 1; i++) { px(M + s * 12.6 + i * 4.4 - .5, 153.4, 1, 4.8, P[0]); poli([[M + s * 12.6 + i * 4.4 - 1.4, 157], [M + s * 12.6 + i * 4.4 + 1.4, 157], [M + s * 12.6 + i * 4.4, 160.4]], K); } pulseira(D, M + s * 12.6, 141, 16, 6.4, true); });
+    // juba do peito, em camadas de mechas
+    [[121, 12, 4], [110, 17, 5], [99, 21, 6]].forEach(([y, l, n]) => { for (let k = 0; k < n; k++) { const t = k / (n - 1) * 2 - 1, X = M + t * l, h = 21 - t * t * 6, c = X - t * 3, L = t < -.3 ? 5 : t < .4 ? 4 : 3; poli([[X - 6, y - 6], [X + 6, y - 6], [X + 4.4, y + h * .45], [c, y + h], [X - 4.4, y + h * .45]], P[1]); poli([[X - 5.4, y - 6], [X + 5.2, y - 6], [X + 3.4, y + h * .42], [c, y + h - 2], [X - 3.8, y + h * .42]], P[L]); poli([[X + 1.4, y - 6], [X + 5.2, y - 6], [X + 3.4, y + h * .42], [c, y + h - 2]], P[L - 1]); } });
+    // corda sagrada e o medalhão
+    for (let i = 0; i <= 30; i++) { const a = Math.PI * i / 30, x = M + Math.cos(a) * 24, y = 88 + Math.sin(a) * 12; oval(x, y, 3.8, 3.6, V[0]); oval(x - .3, y - .4, 3, 2.8, V[1 + i % 3]); } medalhao(D, M, 102, 7.6);
+    // orelhas altas com argola
+    [-1, 1].forEach(s => { const m = s * w > 0 ? 1 : 0; poli([[M + s * 5, 50], [M + s * 27, 58], [M + s * 29, 16 + m]], P[0]); poli([[M + s * 6.4, 50], [M + s * 25.4, 56], [M + s * 28, 20 + m]], P[s < 0 ? 4 : 3]); poli([[M + s * 12, 50], [M + s * 22.6, 54], [M + s * 26, 29 + m]], V[1]); poli([[M + s * 15, 50], [M + s * 21, 53], [M + s * 24.8, 35 + m]], V[3]); poli([[M + s * 24.4, 34], [M + s * 28.4, 36], [M + s * 28.6, 17 + m]], AZ[2]); });
+    // cabeça: testa, bochechas em mechas e focinho fino
+    [-1, 1].forEach(s => { for (let i = 0; i < 5; i++) { poli([[M + s * 14, 60 + i * 3], [M + s * 20, 70 + i * 3.6], [M + s * (36 - i * 3.6), 72 + i * 5]], P[0]); poli([[M + s * 14, 61 + i * 3], [M + s * 19, 69 + i * 3.6], [M + s * (34 - i * 3.6), 71.4 + i * 5]], P[(s < 0 ? 4 : 2) - (i & 1)]); } }); musc(M, 63, 25, 19, P); pelo(M, 53, 12, 5, P, 40, 4, 174);
+    const q = boca ? 6 : 0; if (boca) { musc(M, 89.6, 7.6, 4.6, P); oval(M, 85.4, 8.6, 6.6, K); oval(M, 88.6, 5.6, 3, "#c23c52"); oval(M - .8, 88, 3.4, 1.4, "#f0909a"); } else musc(M, 83.4, 7.6, 4, P);
+    musc(M, 75.4, 12, 7.6, P); tubo([[M, 60, 7.6], [M, 70, 7], [M, 76, 6.4]], P); oval(M, 74.4, 4.2, 2.8, K); px(M - 2.4, 72.8, 2.2, 1, "#8f88a8"); if (boca) { poli2([[3.6, 80.6], [7.4, 79.8], [5.8, 87]], "#ffffff"); poli2([[3, 90.8], [5.4, 90.8], [4.4, 87]], "#ffffff"); } else { px(M - .5, 77, 1, 3.4, P[0]); poli2([[0, 80.4], [6, 81.6], [11.4, 78.4], [11.6, 80], [6, 83.4], [0, 82]], K); poli2([[5.4, 82], [8.2, 81.4], [7, 86]], "#ffffff"); }
+    // olhos dourados, sérios, e as pinturas vermelhas de templo
+    poli2([[4.6, 65.4], [9, 60], [21, 55.6], [18, 63.6], [10, 67.4]], K); poli2([[6.6, 65], [10, 61.6], [18, 58.4], [15.6, 63.2], [10, 66]], "#ffe58a"); oval2(11.6, 62.8, 2.8, 2.9, "#d9861c"); px2(11, 60, 1.4, 5.4, K); px2(9.2, 60.8, 1.4, 1.3, "#ffffff"); poli2([[4, 61.4], [9, 56.6], [21, 51.4], [22, 54], [9.6, 59.4]], P[0]); poli2([[5.4, 60.4], [9.4, 56.8], [20.4, 52.4], [20.8, 53.4], [9.6, 58.4]], P[4]);
+    poli2([[17.6, 66], [25, 60], [25.6, 62], [19, 68.4]], V[2]); poli2([[18, 70.4], [25, 66.4], [25, 68.4], [19, 72.4]], V[2]); poli([[M, 43], [M + 3.8, 50], [M, 57.4], [M - 3.8, 50]], V[1]); poli([[M, 45], [M + 2.4, 50], [M, 55], [M - 2.4, 50]], V[3]); poli2([[5, 50], [8, 45.6], [9.6, 47], [7, 51.4]], V[2]);
+  };
+
+  // KAPPA: o yokai dos rios, com água no prato da cabeça, casco de tartaruga e pepinos (que ele adora)
+  const kappa = D => { const { px, oval, poli, bola, tubo, px2, oval2, poli2, tubo2, musc, musc2, pelo, fase, boca } = D;
+    const P = ["#123a34", "#1f5c48", "#35825a", "#59a866", "#8fcf7a", "#c9ee9c"], B = ["#8a7a42", "#b9a65c", "#dccd86", "#f3ebb8"], C = ["#2a1c14", "#4b3322", "#735233", "#9c7646", "#c7a266"], CAB = ["#0f1518", "#1e2a2e", "#33454a", "#4f666a"], AG = ["#1c5f8c", "#3696c2", "#73cde6", "#d6f7ff"], BICO = ["#7a4a14", "#b5781f", "#e3ac3c", "#ffdc80"], K = "#0c1614", w = fase ? 1 : -1;
+    const esc = (t, l, z, x, y) => ((x + (y >> 1) * 3) % 7 === 0 && y % 2 ? ["#0e2f2b", "#184b3c", "#2a6b4b", "#478c56"] : null);
+    // casco atrás
+    musc(M, 86, 47, 48, C); [[0, 56, 15], [-27, 66, 14], [27, 66, 14], [-36, 92, 13], [36, 92, 13], [-26, 116, 13], [26, 116, 13]].forEach(([x, y, r]) => { poli([0, 1, 2, 3, 4, 5].map(i => [M + x + Math.cos(i * 1.047) * r, y + Math.sin(i * 1.047) * r]), C[0]); poli([0, 1, 2, 3, 4, 5].map(i => [M + x + Math.cos(i * 1.047) * (r - 1.6), y + Math.sin(i * 1.047) * (r - 1.6)]), C[2]); poli([0, 1, 2, 3, 4, 5].map(i => [M + x - 1 + Math.cos(i * 1.047) * (r - 5), y - 1 + Math.sin(i * 1.047) * (r - 5)]), C[3]); px(M + x - r * .45, y - r * .6, r * .7, 1.2, C[4]); });
+    // pernas e pés de pato
+    tubo2([[15, 122, 12], [20, 136, 9.6], [19, 150, 7]], P, esc); musc2(20, 136, 6.6, 5.4, P); [-1, 1].forEach(s => { const x = M + s * 24; poli([[x - 6, 150], [x + 6, 150], [x + 17, 161], [x + 6, 159], [x, 163], [x - 7, 159], [x - 16, 161]], P[1]); poli([[x - 5, 151], [x + 5, 151], [x + 13, 159], [x + 5, 157], [x, 161], [x - 6, 157], [x - 12, 159]], P[3]); [-13, 0, 14].forEach(k => { tubo([[x + k * .2, 151, 2], [x + k, 160, 1.5]], P); poli([[x + k - 1.6, 160], [x + k + 1.6, 160], [x + k * 1.1, 164]], MARFIM[3]); }); });
+    // barriga em placas
+    musc(M, 100, 29, 31, P); musc(M, 101, 21, 27, B); for (let i = 0; i < 5; i++) { const y = 82 + i * 9, l = 20 * Math.sqrt(Math.max(0, 1 - ((y - 101) / 27) ** 2)); px(M - l, y, l * 2, 1.2, B[0]); px(M - l + 1, y + 1.2, l * 1.3, 1, B[3]); } px(M - .6, 77, 1.2, 48, B[0]);
+    // cinto de palha com cabaça e pepino
+    for (let i = -14; i <= 14; i++) { const y = 116 + (1 - (i / 14) ** 2) * 5; px(M + i * 2.1, y - 2.4, 2.4, 5, C[0]); px(M + i * 2.1, y - 1.8, 2.4, 3.8, i % 2 ? "#c9a85a" : "#e6cb80"); } for (let i = -5; i <= 5; i++) poli([[M + i * 4.6 - 2, 122], [M + i * 4.6 + 2, 122], [M + i * 5.2 + (i % 2), 134 + (i & 1) * 3]], i & 1 ? "#a88a45" : "#dcc077"); tubo([[M + 25, 118, 2.4], [M + 27, 126, 5], [M + 28, 136, 7]], ["#6b3a14", "#a3601f", "#d5923a", "#f8ca78"]); px(M + 22.6, 115, 5, 3, "#8c2f2a");
+    for (let i = 0; i <= 12; i++) { const a = Math.PI * i / 12; musc(M + Math.cos(a) * 22, 72 + Math.sin(a) * 11, 3, 3, i % 3 ? VINHO : BRONZE); } medalhao(D, M, 86, 5.6);
+    // braços: um levanta um pepino, o outro com a mão aberta
+    tubo([[M - 27, 82, 9.6], [M - 46, 88, 8], [M - 56, 72 + w, 6.4]], P, esc); tubo([[M + 27, 82, 9.6], [M + 46, 94, 8], [M + 58, 84 - w, 6.4]], P, esc); musc(M - 42, 86, 7, 7, P); musc(M + 42, 91, 7, 7, P);
+    tubo([[M - 72, 66 + w, 3.6], [M - 62, 60 + w, 5.4], [M - 50, 54 + w, 5.6], [M - 42, 46 + w, 3.4]], ["#143f1d", "#256b2c", "#44963b", "#80c653"], (t, l, z, x, y) => (x * 3 + y * 5) % 11 === 0 ? ["#80c653", "#a9de74", "#cdf09a", "#e8ffc0"] : null); musc(M - 57, 62 + w, 7.6, 7, P); for (let i = 0; i < 4; i++) tubo([[M - 63 + i * 4, 62 + w - i * 1.6, 2.2], [M - 62 + i * 4, 54 + w - i * 1.6, 1.9]], P);
+    musc(M + 60, 77 - w, 7.6, 7, P); [[-.5, 11], [0, 13], [.5, 12], [1.1, 9]].forEach(([a, l]) => { const x = M + 60 + Math.sin(a) * l, y = 76 - w - Math.cos(a) * l; poli([[M + 57, 76 - w], [M + 63, 74 - w], [x, y]], P[2]); tubo([[M + 60 + Math.sin(a) * 5, 76 - w - Math.cos(a) * 5, 2], [x, y, 1.6]], P); poli([[x - 1.3, y], [x + 1.3, y], [x + Math.sin(a) * 3.4, y - 4]], MARFIM[4]); });
+    pulseira(D, M - 54.6, 76 + w, 15, 6.4, true); pulseira(D, M + 56, 88 - w, 15, 6.4, true); [-1, 1].forEach(s => pulseira(D, M + s * 19, 146, 17, 5, false));
+    // cabeça
+    musc(M, 47, 28, 24, P); [[-18, 56], [18, 57], [-22, 50], [22, 49], [-15, 61], [15, 62]].forEach(([x, y]) => oval(M + x, y, 1.8, 1.3, P[1])); musc2(27, 44, 5, 6.4, P); oval2(28, 44.6, 2.6, 3.8, P[1]);
+    // cabelo em volta do prato e a água
+    for (let i = 0; i < 25; i++) { const t = i / 24 * 2 - 1, x = t * 27, y = 29 + t * t * 7; poli([[M + x - 3, y - 6], [M + x + 3, y - 6], [M + x * 1.14 + (i % 2 ? 1 : -1), y + 9 + (i * 7 % 5) * 1.3]], CAB[(i * 2) % 4]); } oval(M, 25, 25, 8.6, CAB[1]); oval(M, 23.4, 22, 7.4, C[1]); oval(M, 22.6, 20.6, 6.4, C[4]); oval(M, 23, 18.6, 5.2, AG[0]); oval(M - 1, 22.4, 16.6, 4, AG[1]); oval(M - 4 + w * 2, 21.4, 9, 1.8, AG[2]); px(M - 11 + w * 2, 20.4, 8, 1, AG[3]); [[-13, 12, 2], [6, 9, 2.4], [15, 14, 1.6]].forEach(([x, y, r]) => { const Y = y + w * (x > 0 ? 1.4 : -1.4); oval(M + x, Y, r, r, AG[1]); poli([[M + x - r * .8, Y], [M + x + r * .8, Y], [M + x, Y - r * 2.4]], AG[1]); px(M + x - 1, Y - .6, 1, 1, AG[3]); });
+    // olhos grandes
+    oval2(11.6, 45.6, 8.4, 8, P[0]); oval2(11.6, 45.8, 7.2, 6.9, "#fff7d2"); oval2(10.8, 46.6, 4.4, 4.8, "#d9a11e"); oval2(10.4, 46.8, 2.6, 3.4, K); oval2(8.8, 44.4, 1.6, 1.5, "#ffffff"); poli2([[2, 41.4], [20, 34.6], [21.4, 38.4], [3, 44.4]], P[1]); poli2([[3.4, 41], [19.6, 35.4], [20, 36.8], [4, 42.6]], P[3]);
+    // bico
+    const q = boca ? 8 : 1; if (boca) { oval(M, 64, 11, 8, K); oval(M, 67, 7, 4, "#c9485c"); oval(M - 1, 66.4, 4, 1.8, "#f0909a"); } poli([[M - 12, 60 + q], [M + 12, 60 + q], [M + 7, 66 + q], [M, 68.6 + q], [M - 7, 66 + q]], BICO[0]); poli([[M - 10, 61 + q], [M + 10, 61 + q], [M + 5.6, 64.8 + q], [M, 67 + q], [M - 5.6, 64.8 + q]], BICO[1]); musc(M, 57, 14, 5.6, BICO); poli([[M - 5, 57], [M + 5, 57], [M, 65]], BICO[2]); poli([[M - 4, 53], [M + 1, 53], [M, 63]], BICO[3]); oval2(4, 54.4, 1.2, .9, BICO[0]); if (!boca) poli2([[2, 60.8], [14, 58.4], [14, 59.8], [2, 62.2]], BICO[0]);
+  };
+  // os que só entram no sorteio da versão só de chefões (mas todo celular sabe desenhar: quem escolhe a versão é o líder)
+  const NOVOS = [
+    { id: "ciclope", m: 4.7, lg: 176, ag: 172, dy: 10, des: ciclope, luz: "150,240,220", olhos: [[88, 36, 12]] }, { id: "centimano", m: 5, lg: 226, ag: 184, dy: 13, des: centimano, luz: "255,205,120", olhos: [] },
+    { id: "kitsune", m: 3.8, lg: 190, ag: 170, dy: 8, des: kitsune, luz: "120,205,255", olhos: [[84, 71, 6], [106, 71, 6]] }, { id: "kappa", m: 3, lg: 168, ag: 170, dy: 4, des: kappa, luz: "255,225,120", olhos: [[74, 50, 6], [95, 50, 6]] }];
+  const LISTA = [{ id: "medusa", m: 3.6, lg: 172, ag: 152, dy: 8, esc: 1.34, des: medusa, luz: "255,214,90", olhos: [[78, 44, 8], [94, 44, 8]] }, { id: "minotauro", m: 4.2, lg: 160, ag: 168, dy: 7, des: minotauro, luz: "255,170,80", olhos: [[70, 42, 6], [90, 42, 6]] },
+    { id: "ness", m: 5.5, lg: 172, ag: 156, dy: 8, esc: 1.34, des: ness, luz: "150,255,230", olhos: [[74, 35, 8]] }].concat(window.MASM_VERSAO === "portas" ? [] : NOVOS);
   // só no evento de Natal: quem decide é o js/online-modos.js (masmSorteiaChefe), que grava o id em game.m.bx
-  const ESPECIAIS = [{ id: "krampus", lg: 160, ag: 174, dy: 13, des: krampus, luz: "255,200,110", olhos: [[71, 52, 6], [89, 52, 6]] }];
-  const doAndar = (a, id) => LISTA.concat(ESPECIAIS).find(x => x.id === id) || LISTA[(Math.max(1, Math.round(a / 5)) - 1) % LISTA.length];
+  const ESPECIAIS = [{ id: "krampus", m: 4, lg: 160, ag: 174, dy: 13, des: krampus, luz: "255,200,110", olhos: [[71, 52, 6], [89, 52, 6]] }];
+  const doAndar = (a, id) => LISTA.concat(ESPECIAIS, NOVOS).find(x => x.id === id) || LISTA[(Math.max(1, Math.round(a / 5)) - 1) % LISTA.length];
   function pintado(c, cor) { const k = document.createElement("canvas"); k.width = c.width; k.height = c.height; const g = k.getContext("2d"); g.drawImage(c, 0, 0); g.globalCompositeOperation = "source-atop"; g.fillStyle = cor; g.fillRect(0, 0, k.width, k.height); return k; }
   // amplia sem borrar: na tela o desenho é reduzido liso, e os pixels saem todos do mesmo tamanho
   const grande = c => { const k = document.createElement("canvas"); k.width = c.width * 4; k.height = c.height * 4; const g = k.getContext("2d"); g.imageSmoothingEnabled = false; g.drawImage(c, 0, 0, k.width, k.height); return k; };
-  const imagens = (a, id) => { const b = doAndar(a, id); if (!b.img) { b.img = grande(tela(b, 0, 0)); b.img2 = grande(tela(b, 0, 1)); b.aberta = grande(tela(b, 1, 0)); b.branco = pintado(b.aberta, "rgba(255,250,235,.65)"); b.sombra = pintado(b.img, "#0a0c14"); } return b; };
+  // quanto da altura da imagem o bicho ocupa (tirando a folga em cima e embaixo), e o tamanho dele em relação ao maior de todos
+  const ocupa = c => { const w = c.width, d = c.getContext("2d").getImageData(0, 0, w, c.height).data; let a = -1, z = 0; for (let y = 0; y < c.height; y++) for (let x = 0; x < w; x++) if (d[(y * w + x) * 4 + 3]) { if (a < 0) a = y; z = y; break; } return (z - a + 1) / c.height; };
+  const MAIOR = Math.max(...LISTA.concat(ESPECIAIS, NOVOS).map(b => b.m));
+  const imagens = (a, id) => { const b = doAndar(a, id); if (!b.img) { const t = tela(b, 0, 0); b.porte = b.m / MAIOR / ocupa(t); b.img = grande(t); b.img2 = grande(tela(b, 0, 1)); b.aberta = grande(tela(b, 1, 0)); b.branco = pintado(b.aberta, "rgba(255,250,235,.65)"); b.sombra = pintado(b.img, "#0a0c14"); } return b; };
   window.MASM_CHEFE = { LISTA, ESPECIAIS, doAndar, imagens };
 })();

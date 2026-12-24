@@ -207,8 +207,8 @@
     faixa(g, G.chaoY + P, H, y => xa(y) + P * 2, y => xa(y) + P * 3, borda); faixa(g, G.chaoY + P, H, y => xb(y) - P * 3, y => xb(y) - P * 2, borda);
   }
   // degrau de pedra na frente de cada porta
-  function degraus(g, G, T) {
-    G.portas.forEach(p => { const y = G.chaoY, w = p.w + 4 * P; R(g, p.x - 2 * P, y, w, 2 * P, T.parede[2]); R(g, p.x - 3 * P, y + 2 * P, w + 2 * P, 2 * P, T.parede[0]); R(g, p.x - 3 * P, y + 4 * P, w + 2 * P, P, "rgba(0,0,0,.45)"); });
+  function degraus(g, G, T, soMeio) {
+    G.portas.forEach((p, i) => { if (soMeio && i !== 1) return; const y = G.chaoY, w = p.w + 4 * P; R(g, p.x - 2 * P, y, w, 2 * P, T.parede[2]); R(g, p.x - 3 * P, y + 2 * P, w + 2 * P, 2 * P, T.parede[0]); R(g, p.x - 3 * P, y + 4 * P, w + 2 * P, P, "rgba(0,0,0,.45)"); });
   }
   // pilastras entre as portas, com suporte de tocha
   function pilastras(g, G, T, tochaCor) {
@@ -251,6 +251,16 @@
     const alt = (H - G.chaoY) * 0.42;
     luzes.forEach((l, n) => { for (let y = G.chaoY + 3 * P; y < G.chaoY + alt; y += P) { const t = (y - G.chaoY) / alt; if (sorte(n, Math.round(y / P)) < 0.3 * t) continue;
       const w = Math.max(P, (3 + t * 5) * P), a = 0.16 * (1 - t); g.fillStyle = `rgba(255,170,90,${a.toFixed(3)})`; g.fillRect(q(l.x - w / 2), q(y), q(w), P); } });
+  }
+
+  // no lugar das portas dos lados (Masmorra só de chefões): tapeçaria vermelha com a garra da toupeira
+  function tapecaria(g, G, p) {
+    const w = q(p.w * 0.62), h = q(p.h * 0.72), x = q(p.x + (p.w - w) / 2), y = q(p.y + p.h * 0.02), m = x + w / 2, C = ["#2c0b12", "#4f1420", "#701e2c", "#8e2c3a"], O = ["#6b4a1c", "#a87a2c", "#d9a441"];
+    R(g, x - 3 * P, y - 2 * P, w + 6 * P, 2 * P, O[1]); R(g, x - 3 * P, y - 2 * P, w + 6 * P, P, O[2]); R(g, x - 4 * P, y - 3 * P, 2 * P, 4 * P, O[2]); R(g, x + w + 2 * P, y - 3 * P, 2 * P, 4 * P, O[2]);
+    for (let a = 0; a < w; a += P) { const t = a / w, d = q(Math.abs(t - 0.5) * 2 * h * 0.16), dobra = Math.sin(t * 19) , c = C[dobra > 0.45 ? 3 : dobra > -0.35 ? 2 : 1]; R(g, x + a, y, P, h - d, a < P || a >= w - P ? C[0] : c); if (a >= 2 * P && a < w - 2 * P) R(g, x + a, y + h - d - 3 * P, P, P, O[1]); R(g, x + a, y + h - d, P, (a / P) % 2 ? 2 * P : P, O[a / P % 2 ? 1 : 0]); }
+    R(g, x + 2 * P, y + 2 * P, w - 4 * P, P, O[1]); R(g, x + 2 * P, y + 2 * P, P, h * 0.78, O[1]); R(g, x + w - 3 * P, y + 2 * P, P, h * 0.78, O[1]);
+    const k = Math.max(P, q(w / 16)), cy = y + h * 0.42; R(g, m - 3 * k, cy, 6 * k, 4 * k, O[2]); R(g, m - 4 * k, cy + k, 8 * k, 2 * k, O[2]); R(g, m - 3 * k, cy + 3 * k, 6 * k, k, O[1]);
+    [-3, -1, 1, 3].forEach(i => { const alto = Math.abs(i) === 1 ? 5 : 4; R(g, m + i * k - k / 2, cy - alto * k, k, alto * k, O[2]); R(g, m + i * k - k / 2, cy - (alto + 1) * k, k, k, "#f3e0a8"); });
   }
 
   /* ---------- as portas ---------- */
@@ -734,9 +744,9 @@
     const luzes = pilastras(g, G, T, sala === "secreta" ? "#ffd257" : null);
     luzes.forEach(l => poçaLuz(g, l.x, l.y, Math.min(W, H) * 0.13, T.luz));
     chao(g, G, T, true); reflexos(g, G, luzes); for (let i = 0; i < 5; i++) { g.fillStyle = `rgba(0,0,0,${(0.07 * (5 - i)).toFixed(2)})`; g.fillRect(0, q(G.chaoY + 2 * P + i * P), W, P); }
-    degraus(g, G, T);
+    degraus(g, G, T, opts.soMeio);
     const S = [], extra = SALA[sala](g, G, T, ab, S, opts);
-    G.portas.forEach((p, i) => porta(g, A, p, i, "fechada", 0, opts.cores));
+    G.portas.forEach((p, i) => opts.soMeio && i !== 1 ? tapecaria(g, G, p) : porta(g, A, p, i, "fechada", 0, opts.cores));   // soMeio = Masmorra só de chefões: uma passagem, no meio
     bandeira(g, G, andar || 1, opts.tr);
     desenhaFrente(frente, sala, G);
     return { fundo, meio, frente, luzes: luzes.concat(extra.L), vivos: extra.V, objetos: ["tocha"].concat(extra.O.filter(o => o !== "tocha")), aberturas: ab, sombras: S, geo: G, tema: T };
