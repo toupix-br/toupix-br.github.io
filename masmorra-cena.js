@@ -835,7 +835,7 @@
     if (some > 0) {
       g.save(); g.imageSmoothingEnabled = true; g.imageSmoothingQuality = "high"; g.globalAlpha = 0.5 * some * vindo; g.fillStyle = "#000"; g.fillRect(Math.round(B.x - w * 0.4), Math.round(y - P), Math.round(w * 0.8), 3 * P);
       if (vindo < 1) { g.globalAlpha = Math.min(1, t / 160); g.drawImage(b.sombra, bx, by, bw, bh); }
-      g.globalAlpha = some * vindo; g.drawImage((dor && gol < 0.5) || (c.win && c.fim && Math.floor(sai * 12) % 2) ? b.branco : urra || bote || dor || (c.win && c.fim) ? b.aberta : !reduz && Math.floor(agora / 520) % 2 ? b.img2 : b.img, bx, by, bw, bh);
+      g.globalAlpha = some * vindo; g.drawImage((dor && gol < 0.5) || (c.win && c.fim && Math.floor(sai * 12) % 2) ? b.branco : (gp && !reduz && b[window.MASM_GOLPE.braco(gp.id, gf)]) || (urra || bote || dor || (c.win && c.fim) ? b.aberta : !reduz && Math.floor(agora / 520) % 2 ? b.img2 : b.img), bx, by, bw, bh);
       // o brilho dos olhos: pulsa, e no começo é a única luz da sala
       g.globalCompositeOperation = "lighter"; const pulsa = (0.75 + 0.25 * Math.sin(agora / 240)) * some * Math.min(1, t / 300);
       b.olhos.forEach(([ox, oy, r]) => { const ex = bx + (ox + 1) * kk, ey = by + (oy + 1) * kk, rr = r * kk * (vindo < 1 ? 1.5 : 1.15), h = g.createRadialGradient(ex, ey, 0, ex, ey, rr); h.addColorStop(0, `rgba(${b.luz},${0.32 * pulsa})`); h.addColorStop(0.35, `rgba(${b.luz},${0.12 * pulsa})`); h.addColorStop(1, `rgba(${b.luz},0)`);
@@ -903,7 +903,7 @@
       if (bote) { g.drawImage(bote.frente, bx, by); g.restore(); espuma(g, x, j.y + j.escala * 0.1, j.barco, reduz ? 0 : agora, j.correndo); }
       if (gol < 0.45 && j.eu && !alvo) golpeVoando(g, x, pe - alt * 0.55, alt, gol / 0.45);
     });
-    if (gp && J.chefe.caixa) window.MASM_GOLPE.desenha(g, gp.id, agora - gp.t0, J.chefe.caixa, gp.alvos.map(a => ({ x: a.j.x, y: a.j.y, alt: a.j.escala, def: a.def })), P, reduz);
+    if (gp && J.chefe.caixa) window.MASM_GOLPE.desenha(g, gp.id, agora - gp.t0, J.chefe.caixa, gp.alvos.map(a => ({ x: a.j.x, y: a.j.y, alt: a.j.escala, def: a.def })), P, reduz, window.MASM_CHEFE.imagens(J.andar, J.chefe.tipo));
     if (J.V) window.MASM_VIDA.luz(g, J.V, agora, J.jog.filter(j => j.vivo && !(P2 && j.entra != null)).map(j => ({ x: j.x, y: j.y - j.escala * 0.7 })), J.chefe ? chefeCaixa().vao * 0.75 : 0);
     if (P2 && fp != null && !C.lugar) Lp.forEach((p, i) => { const cor = P2.abrem[i]; if (!cor) return; const fa = Math.min(1, fp / 0.35);   // luz da raridade saindo da porta aberta
       g.save(); g.globalCompositeOperation = "lighter"; g.fillStyle = cor; const fx = arco(p.w, p.h, 3 * P);
