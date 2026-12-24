@@ -268,6 +268,7 @@ Pra desligar: `CAMADAS_VIVAS = false` no começo do arquivo.
 - **Caça-níqueis** a cada 2 chefões (`ROLETA_CADA`): 3 itens, a sala vota, o mais votado vale pra todos; empate é sorteado entre os empatados. Não tem ligação nenhuma com moedas.
 - Perguntas: do banco geral, só as que têm bastante resposta em todas as raridades (`mesaBanco`). A vida do chefão (`vidaChefe`) foi acertada por simulação: umas 3 a 5 rodadas com qualquer tamanho de sala.
 - Cada chefão luta no **lugar dele** (Tengu no templo, Cérbero no inferno, Hidra na floresta, Corpo-Seco no cemitério...): `masmorra-lugares.js`, um desenho por id em `LUGAR`, feito por código só quando ele aparece. Sem lugar pro id, volta a sala de pedra. Na versão com portas nada muda.
+- **Ataque próprio** (`masmorra-golpes.js`, `GOLPE` por id): os 18 têm o seu (Mula cospe fogo, Medusa petrifica, Corpo-Seco puxa pra cova...). É só desenho, não muda o dano; chefão novo sem golpe dá o bote de sempre.
 - Onde fica: regra em `masmorra-poker.js`; tela e digitação em `js/masmorra-mesa.js`; bichos em `masmorra-chefe.js` (`NOVOS`: Ciclope, Centímano, Kitsune, Kappa, Hidra, Cérbero, Tengu, Mapinguari, Pé-Grande, Chupa-Cabra, Mula sem Cabeça, Boitatá, Cuca, Corpo-Seco). Usa os mesmos lugares do Firebase, **não precisa de regra nova**.
 
 ## Missões do dia (23/12)
