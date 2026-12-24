@@ -255,7 +255,7 @@ Pra desligar: `CAMADAS_VIVAS = false` no começo do arquivo.
 - **Chefão a cada 5 andares** (`CHEFE_CADA`): uma pergunta só pra sala toda, 32 s. Cada resposta diferente tira vida dele (`GOLPE`, pela raridade) e vale os pontos dela.
   Quem está sem vidas também ataca. Venceram: +100 (`CHEFE_PREMIO`) pra quem acertou alguma, e quem morreu volta com 1 vida. Perderam: −1 vida.
   A vida dele cresce com o número de jogadores (`vidaChefe`). Com menos de 15 s de partida, o andar é normal.
-- O chefão é sorteado, sem repetir na partida: Medusa, Minotauro e Monstro do Lago Ness (`LISTA`, no `masmorra-chefe.js`). Cada um tem duas poses parado e uma de boca aberta.
+- O chefão é sorteado, sem repetir na partida: Medusa, Minotauro e Leviatã (id `ness`; `LISTA`, no `masmorra-chefe.js`). Cada um tem duas poses parado e uma de boca aberta.
 - Na tela: a sala escurece um pouco, aparece a sombra dele, ele urra e se mostra, e chega mais perto conforme o tempo acaba. Com "menos animação", ele só aparece.
 - Onde fica: a regra e os números em `masmorra-juntos.js`; o desenho dos bichos em `masmorra-chefe.js`; a luta na tela em `masmorra-cena.js` (`chefe...`);
   o que a pessoa digita em `js/online-modos.js` (`masmLuta`, `masmExtra`). Usa os mesmos lugares do Firebase, **não precisa de regra nova**.
