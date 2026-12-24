@@ -245,9 +245,9 @@ function masmLutaRes(g, r){   // a luta acabou: prêmio ou dano, e todo mundo pa
   RACE.fase = "res"; RACE.fim = Infinity; RACE.luta = null; RACE.mesa = null; mode = "raceMsg"; ["bar","qp"].forEach(id => show(id, false)); $("ans").blur();
   if (!m.inf) { vidas = (m.v || {})[eu] ?? 0; if (!win) Object.keys(m.v || {}).forEach(u => { const a = RACE.vAntes[u] ?? 0, d = m.v[u]; if (d < a) MASM_CENA.evento(u, "dano", { antes:a, depois:d }); });
     else Object.keys(m.v || {}).forEach(u => { if (m.v[u] > (RACE.vAntes[u] ?? 0)) MASM_CENA.chefeDiz(u, "+1 ❤", "#ff9aac"); }); }   // o cálice da roleta, ou quem voltou do além
-  let caiu = ""; if (win) { if (bati) { score += CHEFE_PREMIO; caiu = premioSorteia(m); } if (eraFantasma && vidas > 0) RACE.fantasma = false; SOM.pousa(5); vib([40, 50, 120]); } else { SOM.urro(); SOM.bote(); vib([60, 40, 200]); }
+  let caiu = ""; if (win) { if (bati) { score += CHEFE_PREMIO; const nova = albumConta(m.bx); caiu = premioSorteia(m); if (caiu) caiu = "🎁 " + caiu; if (nova && !(RACE.it && RACE.it.a === m.a)) caiu = `📖 <b>${tr("mAlbNovo")}</b>`; } if (eraFantasma && vidas > 0) RACE.fantasma = false; SOM.pousa(5); vib([40, 50, 120]); } else { SOM.urro(); SOM.bote(); vib([60, 40, 200]); }
   MASM_CENA.chefeFim(win);
-  $("cdown").innerHTML = win ? `<b>${tr("mVenceu")}</b>${bati ? ` · +${CHEFE_PREMIO}` : ""}${caiu ? ` · <span style="display:inline-block">🎁 ${caiu}</span>` : ""}${eraFantasma && vidas > 0 ? ` · ${tr("mVoltou")}` : ""}` : `${tr("mPerdeu")}${!m.inf && vidas < antes ? " · −1 ❤" : ""}`; show("cdown", true); corridaPublica();
+  $("cdown").innerHTML = win ? `<b>${tr("mVenceu")}</b>${bati ? ` · +${CHEFE_PREMIO}` : ""}${caiu ? ` · <span style="display:inline-block">${caiu}</span>` : ""}${eraFantasma && vidas > 0 ? ` · ${tr("mVoltou")}` : ""}` : `${tr("mPerdeu")}${!m.inf && vidas < antes ? " · −1 ❤" : ""}`; show("cdown", true); corridaPublica();
   RACE.passando = true; const mapa = Object.fromEntries(g.order.map(u => [u, { k:1, cor:win ? "#ffd257" : null }]));
   setTimeout(() => { if (!RACE || RACE.andar !== andar || RACE.acabou || RACE.fechando) return;
     MASM_CENA.passa(mapa).then(() => { if (!RACE || RACE.andar !== andar) return; RACE.passando = false; if (RACE.fase === "desce") masmDesce(); }); }, 1300);

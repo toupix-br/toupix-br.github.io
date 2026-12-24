@@ -822,5 +822,6 @@
   // cada bicho pronto ocupa uns 13 MB de memória: só os 2 últimos ficam guardados, os outros são redesenhados se voltarem
   const PRONTOS = [];
   const imagens = (a, id) => { const b = doAndar(a, id); if (!b.img) { PRONTOS.push(b); if (PRONTOS.length > 2) { const v = PRONTOS.shift(); v.img = v.img2 = v.aberta = v.branco = v.sombra = v.gira = v.maos = v.solta = v.armaImg = null; } const t = tela(b, 0, 0); b.porte = b.m / MAIOR / ocupa(t); b.img = grande(t); b.img2 = grande(tela(b, 0, 1)); b.aberta = grande(tela(b, 1, 0)); b.branco = pintado(b.aberta, "rgba(255,250,235,.65)"); b.sombra = pintado(b.img, "#0a0c14"); if (b.bracos) { b.gira = grande(tela(b, 1, 0, 1)); b.maos = grande(tela(b, 1, 0, 2)); b.solta = grande(tela(b, 1, 0, 3)); b.armaImg = grande(tela(b.arma, 0, 0)); } } return b; };
-  window.MASM_CHEFE = { LISTA, ESPECIAIS, doAndar, imagens };
+  const retrato = id => { const b = doAndar(1, id); return { c: tela(b, 0, 0), b }; };   // só o desenho parado, no tamanho natural (o álbum)
+  window.MASM_CHEFE = { LISTA, ESPECIAIS, doAndar, imagens, retrato };
 })();
