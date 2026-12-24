@@ -59,6 +59,11 @@
     TXT.pt.masmCurto = "respostas viram cartas · raridades iguais fazem combo · as outras batem sozinhas · está na mira do chefão? jogue uma carta rara pra se defender · quem não responde perde ❤ · caça-níqueis a cada 2 chefões";
     TXT.en.masm = ["Every floor has a <b>boss</b>. The whole room answers the <b>same question</b>.", "Each correct answer becomes a <b>card</b> of its rarity. Matching rarities make a <b>combo</b> (pair, three of a kind, full house, flush...) and hit together; the rest hit solo.", "The boss <b>aims</b> at someone each round. Are you the target? Play a <b>rare</b> card to block. Not answering also <b>costs ❤</b>.", "Every 2 bosses there's a <b>slot machine</b>: the room votes on the item."];
     TXT.en.masmCurto = "answers become cards · matching rarities make combos · the rest hit solo · boss aiming at you? play a rare card to block · no answer costs ❤ · slot machine every 2 bosses";
+    // sozinho (js/masmorra-so.js)
+    TXT.pt.masmSo = ["Cada andar tem um <b>chefão</b>. Você tem <b>3 ❤</b> e não tem tempo de partida: desça o máximo que conseguir.", "Cada resposta certa vira uma <b>carta</b> da raridade dela. Raridades iguais fazem <b>combo</b> (par, trinca, full house, flush...) e batem mais.", "Se ele continua de pé, ele <b>ataca</b>. Pra se defender, jogue pelo menos uma carta da raridade que ele pede.", "A cada 2 chefões tem <b>caça-níqueis</b>: você escolhe o item."];
+    TXT.pt.masmSoCurto = "até 5 respostas por rodada · raridades iguais fazem combo · jogue a carta que ele pede pra se defender · caça-níqueis a cada 2 chefões";
+    TXT.en.masmSo = ["Every floor has a <b>boss</b>. You have <b>3 ❤</b> and no match clock: go as deep as you can.", "Each correct answer becomes a <b>card</b> of its rarity. Matching rarities make a <b>combo</b> (pair, three of a kind, full house, flush...) and hit harder.", "If it's still standing, it <b>attacks</b>. To block, play at least one card of the rarity it asks for.", "Every 2 bosses there's a <b>slot machine</b>: you pick the item."];
+    TXT.en.masmSoCurto = "up to 5 answers per round · matching rarities make combos · play the card it asks for to block · slot machine every 2 bosses";
   }
   const T = () => TXT[pt() ? "pt" : "en"];
 
@@ -122,7 +127,7 @@
   function dica(modo, seg) {
     fechaDica(); const n = lerN(), ja = n[modo] || 0; n[modo] = ja + 1; gravaN(n);
     if (modo === "naja") { if (ja < 3) setTimeout(() => { if (document.body.classList.contains("toca")) fita(`<b>${T().como}</b> · ${T().najaCurto}`, seg); }, 300); return; }   // na Naja a partida já está valendo: só a faixa
-    if (ja >= 3) return fita(T().masmCurto, Math.min(6, seg));
+    if (ja >= 3) return fita(T()[modo + "Curto"], Math.min(6, seg));
     const d = document.createElement("div"); d.id = "mmDica"; d.dataset.modo = modo; d.setAttribute("role", "note"); d.style.setProperty("--mmT", seg + "s");
     d.innerHTML = `<h3>${T().como}</h3><div class="mmBarra"><i></i></div><ol>${T()[modo].map(x => `<li><span>${x}</span></li>`).join("")}</ol><button type="button">${T().ok}</button>`;
     d.querySelector("button").onclick = fechaDica; document.body.appendChild(d); dicaT = setTimeout(fechaDica, seg * 1000);
@@ -150,7 +155,7 @@
     if (naMasm && mode === "ask" && RACE.porta && !RACE.extra) { const falta = (RACE.fim - FB.now()) / 1000; urg = falta > 0 && falta <= 5 && RACE.vid; if (urg) el("mmRisco").textContent = T().risco(RACE.porta.vid); }
     b.toggle("mmUrg", !!urg);
     if (naMasm && RACE.g && isFinite(RACE.fimTotal)) { const resta = RACE.fimTotal - FB.now(); if (resta <= 30000 && resta > 26000 && avisou30 !== RACE.g.gid) { avisou30 = RACE.g.gid; aviso(T().ultimos); try { SOM.conta(false); } catch (e) {} } }
-    if (!naMasm && el("mmDica") && el("mmDica").dataset.modo === "masm") fechaDica();
+    if (!naMasm && el("mmDica") && el("mmDica").dataset.modo.startsWith("masm")) fechaDica();
   }
 
   /* ---------- Naja: bicho de cada um, "SUA VEZ!" ---------- */
@@ -490,7 +495,7 @@
   }
   // recebe a sala como veio do banco e devolve a sala que o jogo vai enxergar (com quem sumiu há menos de 20 s ainda dentro)
   function firmeOlha(r) {
-    if (typeof ON === "undefined" || !ON || !r || !r.meta || JA_VISTA.has(r)) return r;
+    if (typeof ON === "undefined" || !ON || ON.solo || !r || !r.meta || JA_VISTA.has(r)) return r;
     const agora = Date.now(), pl = r.players || {}, lv = r.live || {};
     if (FIRME.sala !== ON.code) { FIRME.sala = ON.code; FIRME.gente = {}; FIRME.vivos = {}; FIRME.sumiu = {}; FIRME.meu = null; FIRME.refazT = 0; FIRME.gravouT = 0; }
     FIRME.cru = r;
@@ -786,7 +791,7 @@
     embrulha("oTela", o => function (r) { const x = o.apply(this, arguments); try { najaDepois(r); } catch (e) { console.error("[modos-mais] naja", e); } return x; });
     embrulha("oEntraNaToca", o => function () { fechaTut(); const x = o.apply(this, arguments); try { eraMinha = false; dica("naja", 9); tocaLiga(); } catch (e) {} return x; });
     embrulha("oEntraCena", o => function () { fechaTut(); return o.apply(this, arguments); });
-    embrulha("corridaEntra", o => function (g) { const x = o.apply(this, arguments); try { resumo = null; avisou30 = null; const falta = (g.t0 - FB.now()) / 1000; dica("masm", Math.max(3.5, Math.min(10, falta + 2.5))); } catch (e) {} return x; });
+    embrulha("corridaEntra", o => function (g) { const x = o.apply(this, arguments); try { resumo = null; avisou30 = null; const falta = (g.t0 - FB.now()) / 1000; if (!ON.rapido) dica(ON.solo ? "masmSo" : "masm", ON.solo ? Math.max(3.5, falta - .3) : Math.max(3.5, Math.min(10, falta + 2.5))); } catch (e) {} return x; });
     embrulha("masmEscolhe", o => function () { const x = o.apply(this, arguments); if (x !== false) fechaDica(); return x; });
     embrulha("oFimTela", o => function (r) {
       try { anota(); } catch (e) {}
