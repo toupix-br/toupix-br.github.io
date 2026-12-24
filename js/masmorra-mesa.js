@@ -42,10 +42,11 @@ const mesaPoder = m => { const X = m && m.po && (PODER_TXT[CFG.lang] || PODER_TX
 const mesaTela = q => MASM_POKER.poder(RACE && RACE.m).tela === q;   // "raridade" (Kitsune), "pergunta" (Mula) ou "digita" (Boitatá)
 const mesaRar = t => mesaTela("raridade") ? "???" : L10("tiers")[t], mesaRarCor = t => mesaTela("raridade") ? "#9ab4c8" : masmCor(t);
 const mesaNome = i => tr("mMao_" + MASM_POKER.MAOS[i].id);
+const mesaSom = (m, momento) => { if (SOM_CHEFE.toca(m.bx, momento)) return; if (momento === "bate") SOM.bote(); else if (momento !== "cai") SOM.urro(momento === "entra" ? .85 : 0); };   // o som é de cada um (js/masmorra-sons.js); sem som próprio, o urro de sempre
 function mesaSegue(g, r){
   const m = RACE.m = g.m, chegando = ["res", "rol", "sorte", "desce"].includes(m.f); if (chegando && RACE.andar !== m.a) return;   // cheguei no fim da luta: espero o próximo chefão
   if (m.a !== RACE.andar) { masmAndar(g, r); RACE.mesa = { rd:0, g:{}, ditas:{}, bati:false, mao:0 }; document.body.classList.add("masmLuta", "masmMesa");
-    SOM.urro(REDUZ ? 0 : window.MASM_ATO ? .85 : .75); if (m.bx === "krampus") SOM.guizos(); vib([60, 690, 260]); }
+    mesaSom(m, REDUZ ? "grito" : "entra"); vib([60, 690, 260]); }
   const M = RACE.mesa;
   if (m.f === "luta") { if (M.rd !== m.rd) mesaRodada(m); return mesaCartas(g, r); }
   if (m.f === "mao") { if (M.mao !== m.rd) mesaMostra(g, r); return; }
@@ -108,12 +109,12 @@ function mesaMostra(g, r){   // a mão da mesa: cartas, nome da mão, conta, e a
   $("mMao").classList.remove("hide"); mesaTopo();
   if (X) { SOM.pousa(Math.min(5, Math.max(0, h.i - 1))); if (cs.some(k => m.g[k][1] === eu) && X.pts) { score += X.pts; corridaPublica(); }
     const bate = REDUZ ? 400 : 1500, todas = cs.concat(so), passo = Math.min(110, 700 / todas.length); todas.forEach((k, i) => setTimeout(vale(() => MASM_CENA.chefeGolpe(m.g[k][1], dano[k], "", masmCor(m.g[k][0]))), bate + (REDUZ ? 0 : i * passo)));
-    setTimeout(vale(() => { MASM_CENA.chefeVida(m.hv); vib(h.i >= 5 ? [40, 50, 120] : 40); }), bate + 380); if (m.hv <= 0 && window.MASM_ATO && !REDUZ) setTimeout(vale(() => MASM_CENA.chefeCai()), bate + 1700); } else MASM_CENA.chefeVida(m.hv);
+    setTimeout(vale(() => { MASM_CENA.chefeVida(m.hv); vib(h.i >= 5 ? [40, 50, 120] : 40); }), bate + 380); if (m.hv <= 0 && window.MASM_ATO && !REDUZ) setTimeout(vale(() => MASM_CENA.chefeCai()), bate + 1700); if (m.hv <= 0) setTimeout(vale(() => mesaSom(m, "cai")), bate + 1700); if (h.re) setTimeout(vale(() => mesaSom(m, "grito")), bate + 1100); } else MASM_CENA.chefeVida(m.hv);
   // depois ele revida: em grupo, quem não jogou carta perde vidas (mais nos andares altos); na fúria, todo mundo perde. O escudo segura uma vez
   const antes = RACE.vAntes, feridos = m.inf ? [] : Object.keys(m.v || {}).filter(u => m.v[u] < (antes[u] ?? 0)); RACE.vAntes = { ...(m.v || {}) };
   const def = h.def || [];
-  if (feridos.length || def.length) setTimeout(vale(() => { SOM.urro(); const chega = MASM_CENA.chefeAtaca(feridos.map(u => ({ u })).concat(def.map(u => ({ u, def:true }))));   // o golpe próprio do chefão viaja; o coração só some quando chega
-   setTimeout(vale(() => { SOM.bote(); feridos.forEach(u => MASM_CENA.evento(u, "dano", { antes:antes[u], depois:m.v[u] }));
+  if (feridos.length || def.length) setTimeout(vale(() => { mesaSom(m, "ataca"); const chega = MASM_CENA.chefeAtaca(feridos.map(u => ({ u })).concat(def.map(u => ({ u, def:true }))));   // o golpe próprio do chefão viaja; o coração só some quando chega
+   setTimeout(vale(() => { mesaSom(m, "bate"); feridos.forEach(u => MASM_CENA.evento(u, "dano", { antes:antes[u], depois:m.v[u] }));
     def.forEach(u => MASM_CENA.chefeDiz(u, tr("mSegurou"), "#8ad4ff")); if (def.includes(eu)) { $("cdown").innerHTML = tr("mEscudoSegurou"); show("cdown", true); }
     if (feridos.includes(eu)) { const foi = (antes[eu] ?? 0) - (m.v[eu] ?? 0); vidas = m.v[eu] ?? 0; vib([60, 40, 200]); $("cdown").innerHTML = `${tr(!MASM_POKER.quantas(m.g, eu) ? "mSemCarta" : m.rd >= MASM_POKER.furiaDe(m) ? "mFuriaDoeu" : "mCarvao")} · −${foi} ❤`; show("cdown", true); if (vidas <= 0 && !RACE.fantasma) masmFantasma(); } }), chega); }), REDUZ ? 900 : 3300);
 }
