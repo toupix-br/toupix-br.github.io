@@ -166,6 +166,11 @@ Vale também pras respostas já aprendidas no aparelho do jogador.
 2ª rodada (24/12): mais 100 perguntas do dia a dia e raridade de nomes famosos (cidade, país, ator, música, time...). Uma linha `>r`/`>e` agora vale também
 nas perguntas amplas (`am_*`) e nas "Com a letra X"; antes, depois da linha `@so-novas`, essas continuavam com a raridade antiga.
 
+3ª rodada (24/12, pedido dele: "Renato Albani" e "Léo Lins" eram recusados): gente e coisas famosas nas perguntas de lista (humorista, youtuber, apresentador, ator,
+músico e cada gênero, jogador, atleta, técnico, goleiro, filme, novela, série, programa de TV, marca, podcast, meme, pizza, comida de rua...). Os famosos foram
+escritos à mão (RARA/ÉPICA, com apelido e sobrenome); o resto veio do Wikidata (ÉPICA/MÍTICA/LENDÁRIA conforme em quantas Wikipédias aparece), sem nada pornográfico.
+As linhas `>` do fim baixam a raridade de famosos que estavam raros demais.
+
 ## Os arquivos de `js/` (na ordem em que carregam)
 | Arquivo | O que tem |
 |---|---|
