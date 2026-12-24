@@ -56,7 +56,7 @@
      bau = 3 baús fechados: ❤, item ou mímico (morde 1 ❤, mas nunca derruba) · loja = paga com os PONTOS da partida (quem desconta é o celular de quem comprou) · fonte = +1 ❤ ou um escudo
      altar = votação: a sala leva o item agora, e o próximo chefão chega com PACTO a mais de vida (m.pa = combinado, m.pc = é este que está na luta)
      O que uma pessoa ganha sozinha só pode ser item que vale pra ela (PESSOAIS). ❤ pra quem está com a vida cheia vira escudo */
-  const SALA_MS = 15000, SAIU_MS = 5000, SALA_CHANCE = 0.7, PACTO = 0.4, PASSA = 9, SALAS = ["bau", "loja", "fonte", "altar"], PESSOAIS = ["escudo", "fenix", "forca", "carta", "trevo", "dado", "diamante", "pimenta", "martelo", "presas", "calice"];
+  const SALA_MS = 15000, SAIU_MS = 5000, SALA_CHANCE = 0.7, PACTO = 0.2, PASSA = 9, SALAS = ["bau", "loja", "fonte", "altar"], PESSOAIS = ["escudo", "fenix", "forca", "carta", "trevo", "dado", "diamante", "pimenta", "martelo", "presas", "calice"];
 
   /* PODER DE CADA CHEFÃO (24/12, pedido do quito): uma regra só dele, que vale a luta inteira. Vai em game.m.po (o id do chefão). Os textos ficam no js/masmorra-mesa.js (PODER_TXT).
      hp = multiplica a vida dele, pra luta durar o mesmo que as outras (acertado por simulação); quem tira uma carta por pessoa tem menos vida em sala grande, onde cada um joga só 2. O resto é o que muda:
