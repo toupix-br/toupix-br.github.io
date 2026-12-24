@@ -7,7 +7,9 @@
      Sem internet, mostra o seu recorde guardado no aparelho.
    - As perguntas de cada matéria ficam em academico/<matéria>.js e só são baixadas quando a pessoa escolhe a matéria
      (não pesam na abertura do jogo).
-   Cada acerto dá 2 moedas. */
+   Cada acerto dá 2 moedas; a cada 5 seguidos, mais 5 de bônus.
+   - 24/12: a aula começa pelas perguntas de ENEM/vestibular e vai subindo pras de nível superior (montaBaralho); as que a pessoa ainda não viu
+     vêm antes, e até 3 que ela errou da última vez voltam no meio. No fim aparece "PRA REVISAR", com cada erro e a resposta certa. */
 (function () {
   const MATERIAS = [
     ["historia", "História", "🏛️", "#d9a441"], ["geografia", "Geografia", "🌎", "#3fae5c"], ["matematica", "Matemática", "➗", "#4aa3ff"],
@@ -15,12 +17,12 @@
     ["fisiologia", "Fisiologia e Anatomia", "🫀", "#ff5f7a"], ["filosofia", "Filosofia", "🦉", "#c9a0ff"], ["sociologia", "Sociologia", "👥", "#57e0e6"],
     ["literatura", "Literatura", "📚", "#f5c36b"]
   ];
-  const VIDAS = 5, MOEDAS_POR_ACERTO = 2, CHAVE = "digAcad1", VERSAO_BANCO = "1";
+  const VIDAS = 5, MOEDAS_POR_ACERTO = 2, CHAVE = "digAcad1", VERSAO_BANCO = "2", SEQ = 5, BONUS_SEQ = 5;
   const $ = id => document.getElementById(id);
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const lerL = () => { try { const v = JSON.parse(localStorage.getItem(CHAVE)); return v && typeof v === "object" ? v : {}; } catch (e) { return {}; } };
   const gravaL = v => { try { localStorage.setItem(CHAVE, JSON.stringify(v)); } catch (e) {} };
-  let LOC = Object.assign({ nome: "", rec: {}, topicos: {} }, lerL());
+  let LOC = Object.assign({ nome: "", rec: {}, topicos: {}, vistas: {}, errei: {} }, lerL());
   const som = k => { try { SOM.init(); SOM[k] && SOM[k](); } catch (e) {} };
   window.ACAD_BANCO = window.ACAD_BANCO || {};
 
@@ -63,7 +65,7 @@
       <div id="acRank" class="acPainel hide"></div>`;
     document.body.appendChild(d);
     ACAD_SALA.monta(d);
-    ACAD_SALA.aoMedir(posQuadro);
+    ACAD_SALA.aoMedir(posQuadro); teclado();
     let certeza = 0;   // sair no meio da aula pede um segundo toque (a partida não vai pro ranking)
     $("acSair").onclick = () => { som("clique"); if (J && !J.fim && Date.now() > certeza) { certeza = Date.now() + 3000; $("acSair").textContent = "SAIR MESMO?"; setTimeout(() => { if ($("acSair")) $("acSair").textContent = "◀ SAIR"; }, 3000); return; }
       certeza = 0; $("acSair").textContent = "◀ SAIR"; J = null; if ($("acMenu").classList.contains("hide") || !J) menuAcad(); };
@@ -72,6 +74,13 @@
     $("acProx").onclick = () => { som("clique"); proxima(); };
     addEventListener("keydown", e => { if (!aberto) return; if (e.key === "Escape") { const v = [...document.querySelectorAll("#acad .acPainel:not(.hide) [data-volta]")][0]; if (v) v.click(); }
       if (e.key === "Enter" && J && J.travado && !$("acProx").classList.contains("hide")) { e.preventDefault(); proxima(); } });
+  }
+  // celular: o teclado do aparelho cobre a parte de baixo. A barra de resposta sobe pra cima dele e a sala volta pro topo, pra pergunta não sumir
+  function teclado() {
+    const vv = window.visualViewport; if (!vv) return;
+    const ve = () => { const d = $("acad"); if (!aberto) return; const kb = Math.round(innerHeight - vv.height), on = kb > 120 && vv.scale < 1.05;
+      d.style.transform = on && vv.offsetTop > 0 ? `translateY(${Math.round(vv.offsetTop)}px)` : ""; $("acBar").style.bottom = on ? kb + 6 + "px" : ""; };
+    vv.addEventListener("resize", ve); vv.addEventListener("scroll", ve);
   }
   function posQuadro(q) {
     const el = $("acQuadro"); if (!el || !q) return;
@@ -132,7 +141,7 @@
       <div class="acLinha acPeq"><button type="button" class="btn ghost" id="acTodos">MARCAR TODOS</button><button type="button" class="btn ghost" id="acNenhum">DESMARCAR</button></div>
       ${grupos.length > 1 ? `<div class="acLinha acPeq"><button type="button" class="btn ghost" data-so="medio">SÓ ENEM E VESTIBULAR</button><button type="button" class="btn ghost" data-so="superior">SÓ ENSINO SUPERIOR</button></div>` : ""}
       <p class="acAjuda" id="acAviso" aria-live="polite"></p>
-      <div class="acLinha"><button type="button" class="btn ghost" data-volta id="acV">◀ MATÉRIAS</button><button type="button" class="btn lava" id="acComeca">▶ COMEÇAR A AULA</button></div>`;
+      <div class="acLinha acPe"><button type="button" class="btn ghost" data-volta id="acV">◀ MATÉRIAS</button><button type="button" class="btn lava" id="acComeca">▶ COMEÇAR A AULA</button></div>`;
     const caixas = () => [...m.querySelectorAll(".acTop input")];
     $("acTodos").onclick = () => caixas().forEach(c => c.checked = true); $("acNenhum").onclick = () => caixas().forEach(c => c.checked = false);
     m.querySelectorAll("[data-so]").forEach(b => b.onclick = () => { som("clique"); caixas().forEach(c => c.checked = c.dataset.nivel === b.dataset.so); });
@@ -144,10 +153,25 @@
 
   /* ---------- 3) a aula ---------- */
   function embaralha(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+  // cada pergunta vira um número curto, pra guardar no aparelho quais a pessoa já viu e quais errou
+  const cod = q => { let x = 5381; for (let i = 0; i < q.length; i++) x = (x * 33 ^ q.charCodeAt(i)) >>> 0; return x.toString(36); };
+  const guardado = (k, mat) => { const o = LOC[k] && typeof LOC[k] === "object" ? LOC[k] : (LOC[k] = {}); return Array.isArray(o[mat]) ? o[mat] : (o[mat] = []); };
+  // ordem da aula: em cada nível, primeiro as que ainda não viu. Começa só no nível médio e vai misturando as de nível superior
+  // (nas 5 primeiras nenhuma, da 6ª à 15ª uma em três, depois duas em três). Até 3 que errou antes voltam entre a 3ª e a 12ª.
+  function montaBaralho(B, mat, tops) {
+    const sup = new Set(B.superior || []), vistas = new Set(guardado("vistas", mat)), errei = new Set(guardado("errei", mat)), nivel = [[], []], volta = [];
+    tops.forEach(t => (B.topicos[t] || []).forEach(q => nivel[sup.has(t) ? 1 : 0].push({ t, q: q[0], r: respostas(q), dica: q[2] || "", c: cod(q[0]) })));
+    nivel.forEach((l, k) => { embaralha(l); nivel[k] = l.filter(x => !vistas.has(x.c)).concat(l.filter(x => vistas.has(x.c))); });
+    for (const l of nivel) for (let i = l.length - 1; i >= 0 && volta.length < 3; i--) if (errei.has(l[i].c)) volta.push({ ...l.splice(i, 1)[0], volta: true });
+    const [facil, dificil] = nivel, out = [];
+    while (facil.length || dificil.length) { const n = out.length, querDificil = n < 5 ? false : n < 15 ? n % 3 === 2 : n % 3 !== 0;
+      out.push((querDificil && dificil.length) || !facil.length ? dificil.shift() : facil.shift()); }
+    volta.forEach((x, k) => out.splice(Math.min(out.length, 2 + k * 4), 0, x));
+    return out;
+  }
+  function anota(k, mat, c, on, max) { const l = guardado(k, mat).filter(x => x !== c); if (on) l.push(c); LOC[k][mat] = l.slice(-max); }
   function comeca(mat, tops) {
-    const B = ACAD_BANCO[mat], baralho = [];
-    tops.forEach(t => (B.topicos[t] || []).forEach(q => baralho.push({ t, q: q[0], r: respostas(q), dica: q[2] || "" })));
-    J = { mat, topicos: tops, baralho: embaralha(baralho), i: -1, vidas: VIDAS, acertos: 0, travado: false, inicio: Date.now(), fim: false, log: [] };
+    J = { mat, topicos: tops, baralho: montaBaralho(ACAD_BANCO[mat], mat, tops), rever: [], seq: 0, melhorSeq: 0, bonus: 0, i: -1, vidas: VIDAS, acertos: 0, travado: false, inicio: Date.now(), fim: false, log: [] };
     painel(null); $("acTopo").classList.remove("noMenu"); topoUI(); $("acQuadro").classList.remove("hide"); $("acBar").classList.remove("hide");
     proxima();
   }
@@ -156,7 +180,7 @@
     J.i++; if (J.i >= J.baralho.length) return fim(true);
     J.atual = J.baralho[J.i]; J.travado = false;
     const M = MAT(J.mat);
-    $("acCab").textContent = `${M[1]} · ${J.atual.t} · nº ${J.i + 1}`;
+    $("acCab").textContent = `${M[1]} · ${J.atual.t} · nº ${J.i + 1}${J.atual.volta ? " · 🔁 você errou essa antes" : ""}`;
     $("acPerg").textContent = J.atual.q; $("acVolta").textContent = ""; $("acVolta").className = "";
     $("acIn").value = ""; $("acIn").disabled = false; $("acVai").disabled = false;
     $("acVai").classList.remove("hide"); $("acNaoSei").classList.remove("hide"); $("acProx").classList.add("hide");
@@ -171,15 +195,19 @@
     if (r.ok) acertou(v, r); else errou(v, r);
   }
   function acertou(v, r) {
-    J.travado = true; J.acertos++; J.log.push(1); topoUI(); som("passou"); setTimeout(() => som("camada"), 120);
+    J.travado = true; J.acertos++; J.seq++; J.melhorSeq = Math.max(J.melhorSeq, J.seq); J.log.push(1); guardaVista(true); topoUI(); som("passou"); setTimeout(() => som("camada"), 120);
     ACAD_SALA.reage("certo"); $("acQuadro").classList.add("certo");
     $("acVolta").className = "ok"; $("acVolta").innerHTML = r.quase ? `✓ VALEU! (o certo é <b>${esc(J.atual.r[0])}</b>)` : "✓ CERTO!";
-    try { if (window.V6 && V6.ganha) V6.ganha(MOEDAS_POR_ACERTO); MISSOES.conta("acad"); } catch (e) {}
-    $("acIn").disabled = true; $("acVai").disabled = true;
-    setTimeout(() => { if (J && J.travado && !J.fim) proxima(); }, r.quase ? 1900 : 1300);
+    const bonus = J.seq % SEQ === 0 ? BONUS_SEQ : 0, rec = (LOC.rec[J.mat] || {}).a || 0, falta = rec - J.acertos; J.bonus += bonus;
+    const extra = bonus ? `🔥 ${J.seq} SEGUIDAS! +${bonus} 🪙` : rec && falta === -1 ? "⭐ PASSOU SEU RECORDE!" : rec && falta === 0 ? "⭐ IGUALOU SEU RECORDE!" : rec && falta > 0 && falta <= 3 ? `FALTA${falta > 1 ? "M" : ""} ${falta} PRO SEU RECORDE` : J.seq >= 3 ? `🔥 ${J.seq} seguidas` : "";
+    if (extra) $("acVolta").innerHTML += ` <em>${extra}</em>`; if (bonus) setTimeout(() => som("camada"), 350);
+    ajustaTexto();
+    try { if (window.V6 && V6.ganha) V6.ganha(MOEDAS_POR_ACERTO + bonus); MISSOES.conta("acad"); } catch (e) {}
+    $("acIn").disabled = true; $("acVai").disabled = true; const esta = J;
+    setTimeout(() => { if (J === esta && J.travado && !J.fim) proxima(); }, r.quase || extra ? 1900 : 1300);
   }
   function errou(v, r) {
-    J.travado = true; J.vidas--; J.log.push(0); topoUI(); som("erro");
+    J.travado = true; J.vidas--; J.seq = 0; J.log.push(0); guardaVista(false); J.rever.push({ q: J.atual.q, r: J.atual.r[0], v }); topoUI(); som("erro");
     ACAD_SALA.reage("erro"); $("acQuadro").classList.add("errado");
     const motivo = r && r.rival ? ` <small>(“${esc(v)}” é outra coisa)</small>` : "";
     $("acVolta").className = "nao"; $("acVolta").innerHTML = `✗ Resposta: <b>${esc(J.atual.r[0])}</b>${motivo}`;
@@ -189,6 +217,7 @@
     $("acProx").textContent = J.vidas <= 0 ? "VER RESULTADO ▶" : "PRÓXIMA ▶"; ajustaTexto();
     setTimeout(() => { try { $("acProx").focus({ preventScroll: true }); } catch (e) {} }, 80);
   }
+  function guardaVista(ok) { anota("vistas", J.mat, J.atual.c, true, 400); anota("errei", J.mat, J.atual.c, !ok, 60); gravaL(LOC); }
   function naoSei() { if (!J || J.travado || J.fim) return; errou("", null); }
 
   /* ---------- 4) fim da aula + ranking ---------- */
@@ -201,12 +230,13 @@
     const f = $("acFim"); painel("acFim");
     f.innerHTML = `<h2>${zerou ? "🎉 VOCÊ ZEROU OS TÓPICOS!" : "🔔 FIM DA AULA"}</h2>
       <div class="acGrande">${J.acertos}<small>acerto${J.acertos === 1 ? "" : "s"} em ${M[2]} ${esc(M[1])}</small></div>
-      <p class="acAjuda">${novo ? "⭐ Seu novo recorde nessa matéria!" : ant ? `Seu recorde: ${ant.a}` : ""} ${J.acertos ? `· +${J.acertos * MOEDAS_POR_ACERTO} 🪙` : ""}</p>
+      <p class="acAjuda">${novo ? "⭐ Seu novo recorde nessa matéria!" : ant ? `Seu recorde: ${ant.a}` : ""} ${J.acertos ? `· +${J.acertos * MOEDAS_POR_ACERTO + J.bonus} 🪙` : ""}${J.melhorSeq >= 3 ? ` · 🔥 ${J.melhorSeq} seguidas` : ""}</p>
       <div class="acNome ${J.acertos ? "" : "hide"}"><label for="acNomeIn">Seu nome no ranking</label>
         <div class="acLinha acPeq"><input id="acNomeIn" maxlength="15" value="${esc(LOC.nome || "")}" placeholder="seu nome"><button type="button" class="btn" id="acEnvia">ENVIAR</button></div>
         <p class="acAjuda" id="acEnvMsg" aria-live="polite"></p></div>
+      ${J.rever.length ? `<h3 class="acNivel">📝 PRA REVISAR <small>${J.rever.length}</small></h3><ul class="acRever">${J.rever.map(x => `<li><span>${esc(x.q)}</span><b>${esc(x.r)}</b>${x.v ? `<small>você escreveu: ${esc(x.v)}</small>` : ""}</li>`).join("")}</ul>` : ""}
       <div id="acLista"></div>
-      <div class="acLinha"><button type="button" class="btn ghost" data-volta id="acOutra">◀ MATÉRIAS</button><button type="button" class="btn lava" id="acDeNovo">↻ DE NOVO</button></div>`;
+      <div class="acLinha acPe"><button type="button" class="btn ghost" data-volta id="acOutra">◀ MATÉRIAS</button><button type="button" class="btn lava" id="acDeNovo">↻ DE NOVO</button></div>`;
     const mat = J.mat, tops = J.topicos, acertos = J.acertos;
     $("acOutra").onclick = () => { som("clique"); menuAcad(); };
     $("acDeNovo").onclick = () => { som("clique"); comeca(mat, tops); };
@@ -227,7 +257,7 @@
       if (!v || acertos > (v.a || 0)) await FB.set(ref, { n, a: acertos, t: FB.now() });
       else if (v.n !== n) await FB.set(ref, { n, a: v.a + 0, t: FB.now() }).catch(() => {});
       if (msg) msg.textContent = "✓ No ranking!";
-    } catch (e) { if (msg) msg.textContent = "O ranking online não aceitou agora (" + (e && e.code || "erro") + "). Seu recorde ficou guardado aqui."; }
+    } catch (e) { if (msg) msg.textContent = "O ranking online não aceitou agora. Seu recorde ficou guardado aqui, tente de novo daqui a pouco."; console.warn("[academico] ranking", e); }
     mostraLista(mat, $("acLista"), n);
   }
   async function leRanking(mat) {

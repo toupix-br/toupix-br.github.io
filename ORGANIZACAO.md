@@ -247,7 +247,7 @@ guarda o progresso em outro lugar (`digLado1`, então não mexe na Cavada do Dia
 ### Lado a Lado no Naja Party (16/12)
 Também é um modo da sala do Naja Party, que agora se chama **"⛏️ Corrida ao Núcleo"** (nome escolhido pelo quito em 16/12; no código continua `lado`). O líder escolhe o tempo por pergunta e quantas perguntas (7, 10, 15, 20, 30 ou 50, sorteadas do banco inteiro) e começa; todo mundo recebe as
 mesmas perguntas na hora, cava no seu ritmo e vê os outros da sala na pista, ao vivo. Quando todos terminam, aparece o pódio
-(quem fez mais pontos ganha). O placar vai em `rooms/<sala>/live/<jogador>/c` (o mesmo lugar da Masmorra), então **não precisa de regra nova**.
+(quem cavou mais fundo ganha). O placar vai em `rooms/<sala>/live/<jogador>/c` (o mesmo lugar da Masmorra), então **não precisa de regra nova**.
 O código fica no fim do `js/cavada-lado.js` (ele acrescenta o modo na lista `MODOS` do `online-modos.js`).
 
 ## Salas com até 20 pessoas (16/12)
@@ -394,3 +394,16 @@ Tudo é tocado na hora pelo navegador, nota por nota: não tem arquivo de áudio
   Pra desligar só os efeitos: `QUEDA_VIVA = false`. Com "reduzir movimento" fica só o nome da raridade.
 - A Cavada Lado a Lado e a Corrida ao Núcleo colocam na frente quem está **mais fundo** (metros), que é o que elas mostram.
 - Recordes antigos ficaram como estavam. A missão de metros foi de 5.000 pra 8.000 m, pra dar o mesmo trabalho.
+
+## Corrida ao Núcleo e Desafio Acadêmico (24/12)
+- **Corrida** (`js/cavada-lado.js`): o pódio agora é por **metros**, igual à pista (antes era por pontos e podia dar outro vencedor). Embaixo do pódio (`salaFim`)
+  aparecem a resposta mais rara da partida e quem chegou primeiro ao núcleo (8.250 m).
+  - A linha em cima da pista avisa quem passou quem e quem chegou ao núcleo (`avisos`), e mostra quanto falta pro núcleo.
+  - O cartão da resposta segue sozinho depois de 12 s (`CARTAO_S`), pra ninguém segurar a sala. O último a terminar tem 6 s antes do pódio (`PODIO_MS`).
+  - Cada celular grava também `nu` (hora em que chegou ao núcleo) em `live/<jogador>/c`. Não precisa de regra nova no Firebase.
+  - Terminar a Corrida não paga mais a missão "Termine a Cavada do Dia" (`DAY.sala`).
+- **Desafio** (`js/academico.js`): a aula começa por ENEM e vestibular e vai subindo (`montaBaralho`); pergunta nova vem antes de repetida, e até 3 que a pessoa errou voltam.
+  A cada 5 acertos seguidos, +5 moedas (`SEQ`, `BONUS_SEQ`). No fim, a lista "PRA REVISAR". No celular, a barra de resposta sobe quando o teclado abre (`teclado`).
+  - O que já viu e o que errou ficam só no aparelho, no `digAcad1` (`vistas`, `errei`).
+  - A primeira resposta de cada pergunta é a que aparece na tela: escreva com maiúscula certa ("Eric Hobsbawm", "DNA ligase"). A correção não liga pra isso.
+    Mudou pergunta? Aumente o `VERSAO_BANCO`, senão o navegador pode usar o arquivo antigo.

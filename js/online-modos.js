@@ -61,6 +61,7 @@ function oFimTela(r){
   if (ON.solo) return soFim();   // Masmorra sozinho: a tela final é outra (js/masmorra-so.js)
   let lista;
   if (g.modo === "corrida") lista = g.order.map(u => { const x = oViva(lv, u, "c", g) || {}, d = x.d || 0; return { u, v:d, txt:`${tr("rPts", { n:fmtL(d) })} · ${tr("mAndar", { n:x.n || 0 })}` }; });
+  else if (g.modo === "lado") lista = g.order.map(u => { const m = (g.metros || {})[u] || 0; return { u, v:m, txt:`${fmtL(m)} m` }; });   // Corrida ao Núcleo: ganha quem cavou mais fundo
   else if (ehVel(g.modo)) lista = g.order.map(u => ({ u, v:(g.pts || {})[u] || 0, txt:tr("rPts", { n:(g.pts || {})[u] || 0 }) }));
   else { const vid = (g.cfg && g.cfg.vidas) || 0;
     lista = g.order.map(u => { const b = (g.bites || {})[u] || 0; return { u, v:u === g.vence ? 1e9 : -b, txt:u === g.vence ? "🏆" : (g.out || {})[u] ? tr("najaOut") : vid ? "❤".repeat(Math.max(0, vid - b)) : tr(b === 1 ? "bite1" : "biteN", { n:b }) }; }); }
