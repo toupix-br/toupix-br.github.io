@@ -730,8 +730,8 @@
   }
   // Masmorra só de chefões, tela deitada: metade da turma de cada lado e o chefão no meio, bem maior (eu fico do lado esquerdo, o mais perto dele)
   function abreRoda(lay) {
-    const F = lay.fila, n = F.length, vao = Math.min(W * 0.34, H * 0.62), lado = (W - vao) / 2 - MARGEM, porLado = Math.ceil(n / 2), slot = Math.min(lado / porLado, 190);
-    lay.roda = F[0].y; F.forEach((f, i) => { const esq = i % 2 === 0, k = i >> 1, x = Math.round(W / 2 + (esq ? -1 : 1) * (vao / 2 + slot * (k + 0.5)));
+    const F = lay.fila, n = F.length, vao = ladoLivre() ? Math.min(W * 0.42, H * 0.72) : Math.min(W * 0.34, H * 0.62), lado = (W - vao) / 2 - MARGEM, porLado = Math.ceil(n / 2), slot = Math.min(lado / porLado, 190);
+    lay.roda = F[0].y + (ladoLivre() ? Math.round(H * 0.015) : 0); F.forEach((f, i) => { const esq = i % 2 === 0, k = i >> 1, x = Math.round(W / 2 + (esq ? -1 : 1) * (vao / 2 + slot * (k + 0.5)));
       f.escala = Math.round(Math.min(f.escala, slot * 0.9)); f.placa = { ...f.placa, w: Math.round(Math.min(90, slot - 4)) }; f.placa.x = Math.round(x - f.placa.w / 2); f.placa.y = f.y + 2; f.x = x; });
   }
   // quem pegou a mesma porta fica agrupado na frente dela; quem não pegou fica no seu lugar
@@ -796,10 +796,11 @@
     if (txt) chefeDiz(u, txt, cor); J.chefe.tiros.push({ j, dano, cor, t0: performance.now() });
   }
   function chefeFim(win) { if (J && J.chefe && !J.chefe.fim) { J.chefe.fim = performance.now(); J.chefe.win = !!win; if (win) { J.chefe.hp = 0; J.jog.forEach(j => { if (!j.vivo) { j.vivo = true; j.escala = j.casa.escala; j.y = j.casa.y; balao(j, "+1", "#86c24f"); } }); } } }
+  const ladoLivre = () => W >= 1060 && H >= 580 && W >= H * 1.5;   // computador: cabe a pergunta de um lado e o chefão no meio (js/masmorra-mesa.js)
   function chefeCaixa() {
     const p = J.lay.portas, base = J.lay.roda || p[0].y + p[0].h + 3 * P + (J.lay.desce || 0), topo = Math.max(J.lay.bandeira.y + J.lay.bandeira.h, J.chefe.topo) + 6, fs = Math.max(13, Math.min(17, Math.round(W * 0.026)));
     const barra = { x: 0, y: topo + fs + 5, w: Math.round(Math.min(W * 0.72, 420)), h: Math.max(10, fs - 2) }; barra.x = Math.round((W - barra.w) / 2);
-    const vao = Math.max(60, Math.min(base - (barra.y + barra.h + 8), W * (J.chefe.mesa ? 0.8 : 0.74), H * (J.lay.roda ? 0.5 : 0.44)));   // o espaço todo é do chefão mais alto; os outros ficam na mesma escala (24/12, pedido dele). Na versão com portas o espaço é pouco, e cada um ocupa tudo
+    const vao = Math.max(60, Math.min(base - (barra.y + barra.h + 8), W * (J.chefe.mesa ? 0.8 : 0.74), H * (J.lay.roda ? (ladoLivre() ? 0.68 : 0.5) : 0.44)));   // o espaço todo é do chefão mais alto; os outros ficam na mesma escala (24/12, pedido dele). Na versão com portas o espaço é pouco, e cada um ocupa tudo
     return { base, topo, fs, barra, vao, alt: vao * (J.chefe.mesa ? window.MASM_CHEFE.imagens(J.andar, J.chefe.tipo).porte : 1), x: W / 2 };
   }
   // 24/12 (pedido dele: monstro de lenda, sem clima de demônio): a sala fica só um pouco mais escura, aparece a sombra dele, e aí ele urra e se mostra.
@@ -936,5 +937,5 @@
   window.MASM_CENA = { SALAS, salaDoAndar, danoDaSala, layout, portaNoPonto, fileiraCoracoes,
     opcoes, monta: montaComEntrada, mostra: on => { mostra(on); if (on) liga(); }, ativa, redimensiona, desenhaSala, desenhaCastelo,
     novaPartida, portas, abre, dano, fecha, entrada, assistir, para, sala: () => SALA_ATUAL,
-    chefeTopo, chefeVida, chefeGolpe, chefeFim, chefeRodada, chefeAtaca, chefeDiz, andar, estado, evento, passa, juntos, quadroJuntos: () => quadroJuntos(), desce, lugaresElevador, tipo: () => CENA.tipo };
+    ladoLivre, chefeTopo, chefeVida, chefeGolpe, chefeFim, chefeRodada, chefeAtaca, chefeDiz, andar, estado, evento, passa, juntos, quadroJuntos: () => quadroJuntos(), desce, lugaresElevador, tipo: () => CENA.tipo };
 })();

@@ -70,9 +70,10 @@ function mesaDesenha(){   // a mesa, dentro da caixa da pergunta: o combo de ago
   $("mMesa").innerHTML = `<div class="mFila${L.length > 5 ? " cheia" : ""}">${L.slice(0, 12).map(k => mesaCarta(M.g[k][0], h.c.includes(k) || !h.i)).join("")}${`<div class="mCarta vazia"></div>`.repeat(Math.max(0, 5 - L.length))}</div>
     <div class="mConta">${h ? `${h.i ? `<b>${mesaNome(h.i)} ×${mesaTxt(MASM_POKER.MAOS[h.i].x)}</b> · ` : ""}${tr("mDano", { n:fmtL(h.d) })}` : tr("mMesaVazia")}${MASM_POKER.ITENS.filter(tem).map(k => `<img class="mIt" src="${mesaIcone(k)}" alt="${tr("mIt_" + k)}">`).join("")}</div>`;
 }
-const mesaTopo = () => { if (RACE && RACE.mesa) { const e = $("mMao").classList.contains("hide") ? $("qp") : $("mMao"); if (!e.classList.contains("hide")) MASM_CENA.chefeTopo(e.offsetTop + e.offsetHeight); } };
+// no computador (tela larga) a pergunta e as cartas ficam na esquerda, a barra de vida sobe, e o chefão usa a altura quase toda (24/12, pedido dele)
+const mesaTopo = () => { if (RACE && RACE.mesa) { const lado = MASM_CENA.ladoLivre(); document.body.classList.toggle("masmLado", lado); if (lado) return MASM_CENA.chefeTopo(1); const e = $("mMao").classList.contains("hide") ? $("qp") : $("mMao"); if (!e.classList.contains("hide")) MASM_CENA.chefeTopo(e.offsetTop + e.offsetHeight); } };
 addEventListener("resize", mesaTopo);
-function mesaFecha(){ const e = $("mMao"); if (e) e.classList.add("hide"); document.body.classList.remove("masmMesa"); }
+function mesaFecha(){ const e = $("mMao"); if (e) e.classList.add("hide"); document.body.classList.remove("masmMesa", "masmLado"); }
 function mesaMostra(g, r){   // a mão da mesa: cartas, nome da mão, conta, e a pancada no chefão
   const m = g.m, M = RACE.mesa, h = m.h || { i:-1 }, eu = ON.uid, pl = r.players || {}, cs = h.c || [], Q = masmPergunta((m.q || [])[0]), a = m.a, rd = m.rd, vale = f => () => { try { if (RACE && RACE.andar === a && RACE.mesa && RACE.mesa.mao === rd && RACE.m.a === a && RACE.m.rd === rd && RACE.m.f !== "luta" && RACE.fase === "luta") f(); } catch (e) { console.error("[masmorra]", e); } };
   M.mao = rd; M.rd = rd; RACE.fase = "luta"; RACE.fim = Infinity; if (mode !== "raceFantasma") mode = "raceMsg"; ["bar", "qp", "cdown"].forEach(id => show(id, false)); $("ans").blur();
@@ -166,6 +167,9 @@ function mesaTick(g){   // LÍDER: roda a regra e grava em game.m (igual ao corr
   #mMao .f3, #mMao .f4 { color:#ffd257; } #mMao .f5, #mMao .f6 { color:#ff9a4a; } #mMao .f7, #mMao .f8 { color:#ff6ad0; }
   #mMao .mConta { font-size:14px; color:#f3e8cf; text-shadow:1px 1px 0 #120c08; margin-top:4px; animation:mBate .3s 1.05s both; } #mMao .mConta b { font-size:18px; }
   @keyframes mCai { from { transform:translateY(-10px); opacity:0; } } @keyframes mVira { from { transform:translateY(-24px) scaleX(0); opacity:0; } } @keyframes mBate { from { transform:scale(1.7); opacity:0; } }
+  body.masmMesa.masmLado #qp, body.masmMesa.masmLado #mMao { left:24px; top:24px; transform:none; width:min(460px, calc(50vw - 37vh - 48px)); }
+  body.masmLado .mFila { gap:4px; } body.masmLado #mMesa .mCarta b { font-size:9px; } body.masmLado #mMao { padding:14px 12px; background:#1a120cd9; border:2px solid #4a3524; box-sizing:border-box; } body.masmLado #mMao .mCarta { height:84px; } body.masmLado #mMao .mCarta b { font-size:11px; } body.masmLado #mMao .mCarta i { font-size:8px; }
+  body.masmLado .mSolo { flex-wrap:wrap; } body.masmLado #mMao .mNomeMao { font-size:26px; } body.masmLado .ql { letter-spacing:1px; }
   @media (prefers-reduced-motion: reduce) { .mCarta, #mMao *, #mRol .mrR, #mRol .mrO { animation:none !important; } }
   @media (max-height:520px) { #mMao .mCarta { height:58px; } #mMao .mCarta small { display:none; } #mMao .mNomeMao { margin-top:4px; font-size:18px; } }`;
   document.head.appendChild(st);
