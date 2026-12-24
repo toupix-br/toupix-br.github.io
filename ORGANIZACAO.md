@@ -255,6 +255,31 @@ Pra desligar: `CAMADAS_VIVAS = false` no começo do arquivo.
 - **Conquistas**: ficam em `js/conquistas.js`. Nunca troque o `id` de uma conquista que já saiu (é ele que diz quem já ganhou). As que contam coisas guardadas
   (cavadas, dias seguidos, coleção...) valem pra quem já tinha cumprido: a pessoa recebe quando abre o jogo.
 
+## Masmorra: respostas extras e chefão (23/12)
+- **Respostas extras**: abriu a porta e ainda tem gente respondendo? A pessoa continua respondendo a mesma pergunta até o andar fechar.
+  Cada extra vale metade dos pontos dela, sem o multiplicador da porta (`masmPtsExtra`), e não custa vida.
+- **Chefão a cada 5 andares** (`CHEFE_CADA`): uma pergunta só pra sala toda, 32 s. Cada resposta diferente tira vida dele (`GOLPE`, pela raridade) e vale os pontos dela.
+  Quem está sem vidas também ataca. Venceram: +100 (`CHEFE_PREMIO`) pra quem acertou alguma, e quem morreu volta com 1 vida. Perderam: −1 vida.
+  A vida dele cresce com o número de jogadores (`vidaChefe`). Com menos de 15 s de partida, o andar é normal.
+- O chefão é sorteado, sem repetir na partida: Medusa, Minotauro e Leviatã (id `ness`; `LISTA`, no `masmorra-chefe.js`). Cada um tem duas poses parado e uma de boca aberta.
+- Na tela: a sala escurece um pouco, aparece a sombra dele, ele urra e se mostra, e chega mais perto conforme o tempo acaba. Com "menos animação", ele só aparece.
+- Onde fica: a regra e os números em `masmorra-juntos.js`; o desenho dos bichos em `masmorra-chefe.js`; a luta na tela em `masmorra-cena.js` (`chefe...`);
+  o que a pessoa digita em `js/online-modos.js` (`masmLuta`, `masmExtra`). Usa os mesmos lugares do Firebase, **não precisa de regra nova**.
+
+## Masmorra: só chefões, com combos de pôquer (24/12)
+- **Duas versões no jogo.** `MASM_VERSAO` (`masmorra-poker.js`): "chefes" é a nova, "portas" é a de antes, inteira. `?masmorra=chefes` ou `?masmorra=portas` no link troca só pra quem abriu;
+  quem manda é o celular do **líder** da sala (`game.m.pk`), os outros seguem.
+- **Rodada**: uma pergunta pra sala toda, 25 s. Cada resposta certa vira uma carta da raridade dela. O melhor combo da mesa bate junto, multiplicado (`MAOS`), e as outras cartas batem sozinhas (`VALOR`).
+- **Vidas**: em grupo, quem não responde perde 1 (andares 1 a 3), 2 (4 a 6) ou 3 (7 em diante), nunca todas de uma vez (`perda`). Da rodada 6 em diante (`FURIA`) todo mundo perde 1 por rodada.
+- **Caça-níqueis** a cada 2 chefões (`ROLETA_CADA`): 3 itens, a sala vota, o mais votado vale pra todos; empate é sorteado entre os empatados. Não tem ligação nenhuma com moedas.
+- Perguntas: do banco geral, só as que têm bastante resposta em todas as raridades (`mesaBanco`). A vida do chefão (`vidaChefe`) foi acertada por simulação: umas 3 a 5 rodadas com qualquer tamanho de sala.
+- Cada chefão luta no **lugar dele** (Tengu no templo, Cérbero no inferno, Hidra na floresta, Corpo-Seco no cemitério...): `masmorra-lugares.js`, um desenho por id em `LUGAR`, feito por código só quando ele aparece. Sem lugar pro id, volta a sala de pedra. Na versão com portas nada muda.
+- **Ataque próprio** (`masmorra-golpes.js`, `GOLPE` por id): os 18 têm o seu (Mula cospe fogo, Medusa petrifica, Corpo-Seco puxa pra cova...). É só desenho, não muda o dano; chefão novo sem golpe dá o bote de sempre.
+- **Entrada e derrota** (`masmorra-atos.js`, `ATO` por id): cada um chega (0,9 s) e cai (1,7 s) do seu jeito (Medusa vira pedra e quebra, Chupa-Cabra é levado por um disco voador...). Só desenho. Com "menos animação", ou sem ato, ele aparece e some do jeito simples.
+- **Som de cada chefão** (`js/masmorra-sons.js`, `VOZ` por id): chegada, grito, ataque, impacto e queda, sintetizados na hora, sem arquivo. `VOL` acerta o volume de cada um. Chefão sem som próprio usa o urro de sempre. A versão com portas continua com o urro.
+- **Poder de cada chefão** (24/12): cada um muda UMA regra da luta (Medusa petrifica a carta mais forte, Tengu tira 1 carta por pessoa, Mula queima a pergunta...). A regra e a vida (`hp`) ficam em `PODER`, no `masmorra-poker.js` (a conta é a `bate`); o nome e a frase, em `PODER_TXT`, no `js/masmorra-mesa.js`. Vai em `game.m.po`; chefão sem entrada luta sem poder. A vida foi acertada por simulação, pra todas as lutas durarem parecido.
+- Onde fica: regra em `masmorra-poker.js`; tela e digitação em `js/masmorra-mesa.js`; bichos em `masmorra-chefe.js` (`NOVOS`: Ciclope, Centímano, Kitsune, Kappa, Hidra, Cérbero, Tengu, Mapinguari, Pé-Grande, Chupa-Cabra, Mula sem Cabeça, Boitatá, Cuca, Corpo-Seco). Usa os mesmos lugares do Firebase, **não precisa de regra nova**.
+
 ## Missões do dia (23/12)
 - `js/missoes.js` + `css/missoes.css`. Três por dia, iguais pra todo mundo, uma de cada lista (`MISSOES_FACIL`, `MISSOES_MEDIA`, `MISSOES_OUTRA`): 15, 25 e 35 moedas, mais 25 por fazer as três.
   Ficam no botão MISSÕES da tela inicial, em cima das conquistas (é o mesmo painel). Pra desligar: `MISSOES_LIGADAS = false`.
@@ -305,5 +330,7 @@ Tudo é tocado na hora pelo navegador, nota por nota: não tem arquivo de áudio
 - **Cavada de Natal** (`js/natal.js` + `css/natal.css`): botão vermelho na tela inicial, 7 perguntas sorteadas de 43 (quase 5 mil respostas). É uma Cavada Livre com fim:
   dá moedas e entra na coleção, mas não mexe na Cavada do Dia nem na sequência 🔥. As perguntas novas não entram no sorteio dos outros modos.
 - **Cenário** "natal" (`js/v9-cenarios.js`): aparece pra quem usa o cenário automático. Quem escolheu outro cenário fica com ele, com neve caindo por cima.
+- **Krampus** na Masmorra: durante o evento ele entra no sorteio dos chefões, com mais chance que os outros (`KRAMPUS_CHANCE`, em `js/online-modos.js`) e uma pergunta de Natal.
+  Acabou o evento, ele sai. Quem decide é a data do aparelho do líder. O desenho está no `masmorra-chefe.js` (`ESPECIAIS`).
 - **Gorro** (`fGorro`, no `js/v6-moedas-e-guarda-roupa.js`): de graça durante o evento. Quem está com o capacete padrão já abre o jogo de gorro e pode trocar no guarda-roupa.
   Quando o evento acaba, quem não comprou o gorro volta pro capacete.
