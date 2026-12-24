@@ -200,7 +200,8 @@ function mesaTick(g){   // LÍDER: roda a regra e grava em game.m (igual ao corr
   #mRol .mrO:not([data-n=""])::after { content:attr(data-n); position:absolute; top:-12px; right:-8px; min-width:24px; line-height:24px; background:#ffd257; color:#120c08; border:2px solid #120c08; font-weight:700; }
   #mRol .mrB { width:min(620px, 100%); height:6px; margin-top:8px; background:#0008; } #mRol .mrB i { display:block; height:100%; background:#ffd257; transform-origin:left; animation:mEsvai linear both; } #mRol.fim .mrB { visibility:hidden; }
   #mRol.fim .mrO { pointer-events:none; } #mRol.fim .mrO:not(.ganhou) { opacity:.3; } #mRol .mrO.ganhou { border-color:#ffd257; box-shadow:0 0 0 3px #ffd257, 0 0 28px #ffd25799; animation:mBate .4s cubic-bezier(.2, 1.6, .5, 1); } body.masmRol #oRank { visibility:hidden; }
-  @keyframes mGira { from { transform:translateY(0); } } @keyframes mEsvai { to { transform:scaleX(0); } }
+  #mRol .mrO b, #mRol .mrO small { animation:mSurge .2s calc(1s + var(--i) * .35s) both; }   /* o nome só aparece quando o rolo dele para */
+  @keyframes mSurge { from { opacity:0; } } @keyframes mGira { from { transform:translateY(0); } } @keyframes mEsvai { to { transform:scaleX(0); } }
   .mConta { font-family:var(--display); font-size:11px; letter-spacing:1px; color:var(--muted); margin-top:7px; text-align:center; } .mConta b { color:var(--gold); white-space:nowrap; }
   #mMao { position:fixed; top:var(--masmQpY, 94px); left:50%; transform:translateX(-50%); width:min(600px, calc(100vw - 24px)); z-index:4; pointer-events:none; }
   #mMao .mCarta { height:clamp(74px, 21vw, 92px); display:flex; flex-direction:column; padding-bottom:4px; animation:mVira .3s calc(var(--i) * .14s) cubic-bezier(.3, 1.5, .6, 1) both; }
@@ -215,7 +216,7 @@ function mesaTick(g){   // LÍDER: roda a regra e grava em game.m (igual ao corr
   body.masmMesa.masmLado #qp, body.masmMesa.masmLado #mMao { left:24px; top:24px; transform:none; width:min(460px, calc(50vw - 37vh - 48px)); }
   body.masmLado .mFila { gap:4px; } body.masmLado #mMesa .mCarta b { font-size:9px; } body.masmLado #mMao { padding:14px 12px; background:#1a120cd9; border:2px solid #4a3524; box-sizing:border-box; } body.masmLado #mMao .mCarta { height:84px; } body.masmLado #mMao .mCarta b { font-size:11px; } body.masmLado #mMao .mCarta i { font-size:8px; }
   body.masmLado .mSolo { flex-wrap:wrap; } body.masmLado #mMao .mNomeMao { font-size:26px; } body.masmLado .ql { letter-spacing:1px; }
-  @media (prefers-reduced-motion: reduce) { .mCarta, #mMao *, #mRol .mrR, #mRol .mrO { animation:none !important; } }
+  @media (prefers-reduced-motion: reduce) { .mCarta, #mMao *, #mRol .mrR, #mRol .mrO, #mRol .mrO b, #mRol .mrO small { animation:none !important; } }
   @media (max-height:520px) { #mMao .mCarta { height:58px; } #mMao .mCarta small { display:none; } #mMao .mNomeMao { margin-top:4px; font-size:18px; } }`;
   document.head.appendChild(st);
   Object.assign(STR.pt, { mCarta:"sua resposta…", mMesaDica:"até {n} respostas cada · iguais em raridade fazem combo", mMesaSo:"até {n} respostas · iguais em raridade fazem combo", mFuria:"ELE ENFURECEU! todo mundo perde 1 ❤ por rodada", mMesaVazia:"RESPOSTAS VIRAM CARTAS E COMBOS",
