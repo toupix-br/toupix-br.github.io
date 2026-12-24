@@ -18,12 +18,12 @@
   const cota = n => n <= 1 ? 5 : n === 2 ? 4 : n === 3 ? 3 : 2;   // quantas cartas cada um pode jogar por rodada: sala pequena joga mais, pra dar combo também
   // vida do chefão pelo número de gente (n) e pelo andar (a). Números acertados por simulação: umas 3 a 5 rodadas em qualquer sala
   // uma pessoa só (24/12, Masmorra sozinho): menos vida, umas 3 rodadas por chefão, e ela sobe mais rápido a cada andar
-  const vidaChefe = (n, a) => Math.round((n <= 1 ? 260 : n <= 4 ? [1000, 1200, 1300][n - 2] : 1300 + 300 * (n - 4)) * (1 + (n <= 1 ? 0.25 : 0.2) * (a - 1)) / 10) * 10;
+  const vidaChefe = (n, a) => Math.round((n <= 1 ? 180 : n <= 4 ? [1000, 1200, 1300][n - 2] : 1300 + 300 * (n - 4)) * (1 + (n <= 1 ? 0.35 : 0.2) * (a - 1)) / 10) * 10;
   // quem não responde (em grupo) perde mais vidas nos andares altos; nunca todas de uma vez, a não ser que só tenha 1
   const perda = (a, max) => Math.min(a <= 3 ? 1 : a <= 6 ? 2 : 3, Math.max(1, (max || 5) - 1));
-  /* A MIRA (24/12, pro chefão atacar em toda rodada): alvosDe = em quantos ele mira; defesa = a raridade que segura o golpe dele (1 = RARA, 2 = ÉPICA, 3 = MÍTICA). Números acertados por simulação.
+  /* A MIRA (24/12, pro chefão atacar em toda rodada): alvosDe = em quantos ele mira; defesa = a raridade que segura o golpe dele (1 = RARA, 2 = ÉPICA, 3 = MÍTICA); sozinho (m.so) ela sobe um andar depois. Números acertados por simulação.
      Quem foi mirado menos vezes na partida (m.mk) vai primeiro, pra não cair sempre na mesma pessoa. Sem m.al (líder com a versão velha) ninguém está na mira. */
-  const alvosDe = n => Math.max(1, Math.ceil(n / 2)), defesa = m => Math.max(1, (m.a <= 1 ? 1 : m.a <= 5 ? 2 : 3) - (poder(m).menos ? 1 : 0));
+  const alvosDe = n => Math.max(1, Math.ceil(n / 2)), defesa = m => Math.max(1, (m.a <= (m.so ? 2 : 1) ? 1 : m.a <= (m.so ? 6 : 5) ? 2 : 3) - (poder(m).menos ? 1 : 0));
   const segurou = (m, g, u) => Object.values(g || {}).some(x => x[1] === u && x[0] >= defesa(m));
   function mira(mk, vivos, rnd) {
     const n = { ...(mk || {}) }, L = vivos.map(u => [n[u] | 0, rnd(), u]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).slice(0, vivos.length ? alvosDe(vivos.length) : 0).map(x => x[2]);
@@ -97,7 +97,7 @@
     let sec = m ? (m.sec | 0) : 0; const s = ctx.salaDoAndar(a, !!sec); if (s.secreta) sec = 1;
     const ch = ctx.sorteiaChefe(us) || {}, id = ch.id != null ? ch.id : ctx.sorteiaPergunta(us), po = PODER[ch.bx] ? ch.bx : "", P = poder({ po }), hp = Math.round(vidaChefe(n, a) * (P.hp || 1) * (P.menos || P.bebe ? 1 - 1 / cota(n) : 1) / 10) * 10; us.push("@" + ch.bx, id);
     const alvo = mira(m && m.mk, (ctx.vivos || []).filter(u => inf || v[u] > 0), ctx.rnd || Math.random);
-    return { pk: 1, a, rd: 1, ...alvo, s: s.sala, f: "luta", t0: agora, t: agora + ENTRA_MS + lutaMs({ po }) + MARGEM_MS, q: [id], n: cota(n), hp, hv: hp, bx: ch.bx || "", po, px: sorteiaPx(P, ctx.rnd || Math.random), mi: minimo(n), re: 0, g: {}, v, us, sec, inf, vm: m ? m.vm || 0 : ctx.vidas || 0, it: m ? m.it || {} : {} };
+    return { pk: 1, a, rd: 1, so: n <= 1 ? 1 : 0, ...alvo, s: s.sala, f: "luta", t0: agora, t: agora + ENTRA_MS + lutaMs({ po }) + MARGEM_MS, q: [id], n: cota(n), hp, hv: hp, bx: ch.bx || "", po, px: sorteiaPx(P, ctx.rnd || Math.random), mi: minimo(n), re: 0, g: {}, v, us, sec, inf, vm: m ? m.vm || 0 : ctx.vidas || 0, it: m ? m.it || {} : {} };
   }
   // a roleta sorteia OPCOES itens diferentes (só os que servem pra alguém); a sala vota e o mais votado vale pra todo mundo
   function opcoes(m, naSala, rnd) {
