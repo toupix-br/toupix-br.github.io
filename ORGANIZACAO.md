@@ -163,6 +163,9 @@ Raridade de resposta que não está na lista (24/12, função `tetoObvio`): sai 
 palavra muito usada = COMUM, usada = RARA e o resto no máximo ÉPICA. Em qualquer pergunta, quem é o começo de uma resposta da lista não passa da raridade dela.
 Vale também pras respostas já aprendidas no aparelho do jogador.
 
+2ª rodada (24/12): mais 100 perguntas do dia a dia e raridade de nomes famosos (cidade, país, ator, música, time...). Uma linha `>r`/`>e` agora vale também
+nas perguntas amplas (`am_*`) e nas "Com a letra X"; antes, depois da linha `@so-novas`, essas continuavam com a raridade antiga.
+
 ## Os arquivos de `js/` (na ordem em que carregam)
 | Arquivo | O que tem |
 |---|---|

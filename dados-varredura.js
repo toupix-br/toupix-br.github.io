@@ -1876,6 +1876,723 @@ mx_com_carne_porco
 mx_com_carne_boi
 +r Estrogonofe; Milanesa; Lasanha; Esfiha; Croquete; Bolonhesa; Sopa; Torta; Yakisoba; Baião de dois; Sanduíche
 +e Ossobuco; Bourguignon; Tartare; Pizza; Bauru; Buraco quente; Risoto; Língua; Fígado; Moussaka; Bolinho; Fondue; Matambre; Iscas; Caldo
+
+# ---- 24/12: 2ª rodada nas perguntas do dia a dia (outras 100 perguntas)
+mx_sala_estar
++r Mesa; Luz; Relógio; Gente; Criança; Parede
++e Aquário; Sapateira; Incenso; Adega; Modem; Bíblia; Santo; Estátua; Lixeira
+mx_caixa_ferramenta
++r Lápis; Fio; Durex; Machadinha; Espátula
++e Grampeador; Plaina; Compasso; Silicone; Fusível; Torquês
+mx_primeiros_socorros
++r Remédio; Soro; Faixa; Agulha; Dorflex; Sabão; Aspirina
++e Torniquete; Bisturi; Cobertor térmico; Manual; Estetoscópio; Anti-inflamatório; Vaselina; Tipoia; Bombinha; Lenço; Água; Alfinete
+mx_necessaire
++r Escova; Creme; Barbeador; Espelho; Lenço; Brinco; Tesoura
++e Óleo; Gel; Hidratante labial; Toalha; Bucha; Touca; Carregador; Fone; Iluminador; Xuxinha; Prendedor; Alicate de unha; Joia; Lente
+mx_dentro_carro
++r Chave; Pano; Celular; Papel; Bolsa; Lenço; Dinheiro; Comida; Roupa; Cabo; Manual; Livro; Lanterna
++e Chupeta; Almofada; Maquiagem; Bíblia; Cigarro; Isqueiro; Chinelo; Biscoito; Farelo; Areia; Cartão
+mx_falta_luz
++r Celular; Contar história; Ler; Violão; Comer; Brincar; Sombra na parede; Rádio; Carregador portátil; Sair de casa; Xingar; Gritar; Deitar
++e Olhar o disjuntor; Notebook; Olhar a janela; Falar com vizinho; Desligar os aparelhos; Pensar; Chorar; Cozinhar; Dominó; Ouvir música; Fogueira; Ligar a lanterna do celular; Acender vela
+mx_antes_dormir
++r Ligar o despertador; Comer; Conversar; Namorar; Tomar leite; Pensar; Beijar os filhos; Chorar; Jogar videogame; Bocejar; Deitar; Passar fio dental
++e Ligar o ar-condicionado; Separar a roupa; Planejar o dia; Tirar os óculos; Tirar a dentadura; Abraçar; Jantar; Lavar a louça; Passar perfume; Colocar o lixo pra fora; Olhar o Instagram; Colocar meia; Fazer lição; Preparar a marmita; Dar comida pro cachorro; Passar repelente; Colocar aparelho; Colocar as crianças pra dormir
+mx_triste_faz
++r Comer; Ouvir música; Ver filme; Ficar quieto; Conversar com amigo; Deitar; Abraçar; Passear; Tomar banho; Se isolar; Gritar; Comprar; Ler; Pensar; Mexer no celular; Reclamar; Brincar com o cachorro
++e Dançar; Quebrar coisas; Ver meme; Pintar o cabelo; Ver o mar; Ouvir sertanejo
+mx_nervoso_faz
++r Comer; Brigar; Tomar remédio; Tomar chá; Quebrar coisas; Dormir; Correr; Caminhar; Bater porta; Reclamar; Ouvir música; Falar palavrão
++e Vomitar; Desmaiar; Rir; Chutar; Socar a parede; Estourar plástico bolha; Arrancar cabelo; Discutir; Terapia; Franzir a testa; Fechar a cara; Tomar água com açúcar; Piscar; Academia
+mx_servico_salao
++r Esmalte; Reflexo
++e Drenagem; Alongamento de unha; Alongamento de cílios; Ombré hair; Californiana; Tonalização; Cera; Secar; Hidratar; Penteado de noiva; Banho de lua; Barboterapia; Risquinho
+mx_faz_banco
++r Pegar empréstimo; Fila; Tirar extrato; Fechar conta; Trabalhar
++e Recarga; Bolsa Família; Cadastrar biometria; Guardar dinheiro; Financiar casa; Conferir extrato; Conversar; Trocar moeda
+mx_faz_parque
++r Descansar; Patinar; Dormir; Comer; Sentar; Ver a natureza; Respirar ar puro; Dar comida pros pombos; Beber água
++e Subir em árvore; Observar pássaros; Pique-pega; Pular corda; Capoeira; Basquete; Festa de aniversário; Beijar; Ensaio de fotos; Rolar na grama; Dançar; Cantar
+mx_faz_shopping
++r Jogar; Ir ao banheiro; Paquerar; Subir escada rolante; Brincar; Tirar foto; Trocar roupa; Sentar; Conversar; Comprar sapato; Conhecer o Papai Noel; Tomar milkshake; Ver filme
++e Descansar; Andar de elevador; Aproveitar o ar-condicionado; Perder o carro; Patinar no gelo; Pedir desconto; Provar perfume; Levar as crianças; Esperar
+mx_interior
++r Cavalo; Vaca; Gente sentada na calçada; Vizinho; Paz; Casa; Árvore; Boi; Trator; Cachorro; Posto; Ar puro; Estrela; Charrete; Botequim; Idoso; Roça; Moto; Sino
++e Açude; Milharal; Mato; Baile; Banda; Caipira; Dominó; Café coado; Pracinha; Coronel; Chafariz; Poeira; Galo; Sapo; Grilo; Queijo; Serenata; Quadrilha; Cavaleiro
+mx_cidade_grande
++r Carro; Gente; Loja; Escola; Faculdade; Moto; Rua; Supermercado; Luz; Trem; Pressa; Farmácia
++e Elevador; Bicicleta; Igreja; Radar; Helicóptero; Buraco; Estacionamento; Estação; McDonald's; Desigualdade; Emprego; Prefeitura; Asfalto; Passarela; Calçada; Solidão; Loja 24 horas; Rio poluído
+mx_montanha_tem
++r Cabra; Mato; Floresta; Animal; Terra; Flor; Pássaro; Esqui; Altura; Sol; Cobra; Cruz
++e Ar puro; Escalada; Casa; Monge; Túnel; Estrada; Abismo; Pé-grande; Falta de ar; Grama; Onça; Macaco; Coelho; Rapel; Parapente; Turista; Ouro; Cascata; Observatório; Castelo; Ovelha; Placa; Raposa; Fóssil; Falcão
+mx_deserto_tem
++r Raposa; Aranha; Rato; Morte; Caveira; Solidão
++e Turista; Jipe; Céu azul; Seca; Rali; Lagartixa; Noite fria; Poeira; Tapete voador; Gênio; Lâmpada mágica; Aladim; Aeroporto; Erva seca; Coruja; Avião caído; Cabra; Tribo; Estrada; Arqueólogo
+mx_ilha_deserta
++r Família; Biquíni; Chinelo; Colchão; Televisão; Arma; Isca
++e Espelho; Martelo; Prego; Avião; Helicóptero; Arroz; Abridor de lata; Guarda-sol; Remo; Jangada; Copo; Caixa de som; Balde; Dinheiro; Netflix
+mx_rio_tem
++r Cobra; Planta; Camarão; Folha; Tronco; Árvore; Pneu; Peixe-boi
++e Arraia; Poraquê; Caracol; Sanguessuga; Mergulhador; Leito; Espuma; Ouro; Garimpo; Garrafa; Jet ski; Seixo; Barro; Castor; Caramujo; Musgo; Lodo; Hipopótamo; Marreco; Cascata; Oferenda
+mx_polo_norte
++r Raposa; Lobo; Mar; Água; Peixe; Vento; Casaco; Duende; Cachorro; Navio; Coelho; Bota; Coruja; Noite longa; Caverna de gelo
++e Barraca; Urso; Submarino; Trenó de cães; Silêncio; Avião; Base militar; Barco; Tempestade; Turista; Bacalhau; Salmão; Petróleo; Gaivota; Lua; Estrela
+mx_ilha_tropical
++r Peixe; Tartaruga; Turista; Hotel; Onda; Prancha; Água cristalina; Flor; Floresta; Gaivota; Fruta; Casal; Surfista; Pedra; Lagarto; Cadeira de praia; Trilha; Lagoa; Jet ski; Pescador
++e Colar havaiano; Jangada; Caverna; Bar; Canoa; Cobra; Aeroporto; Spa; Piscina; Quiosque; Massagem; Arraia; Baía; Chuva; Vento; Recife; Bicicleta; Bananeira; Camaleão
+mx_zoo_tem
++r Visitante; Família; Guarda; Comida; Funcionário; Gaiola; Grama; Turista; Escola; Segurança; Flor; Planta; Cheiro ruim; Souvenir; Restaurante
++e Mamadeira; Balão; Palmeira; Terrário; Quiosque; Passarela; Monitor; Pedalinho; Folha; Bilhete; Cocô; Muro; Uniforme
+mx_usa_cabeca
++r Óculos; Fone; Brinco; Flor; Xuxinha; Headset; Bobes; Trança; Pente; Piercing
++e Mega hair; Auréola; Chifre; Prendedor; Lanterna; Kufi; Orelha de coelho; Gel; Óculos de sol; Óculos VR; Curativo; Turbante de toalha; Máscara de solda; Tapa-olho
+mx_usa_pescoco
++r Travesseiro de viagem; Perfume; Fone; Cruz; Guia; Tatuagem; Óculos; Pérola
++e Gola alta; Protetor solar; Rosário; Xale; Almofada; Chave; Cobra; Figa; Capa; Creme; Emplastro; Piercing; Headphone; Celular; Faixa; Guizo; Dente de tubarão; Placa de identificação; Olho grego; Jabô
+mx_roupa_festa
++r Bolsa; Joia; Saia; Luva; Sandália; Calça social; Macacão; Batom; Lenço; Chapéu; Casaco de pele
++e Cartola; Sobretudo; Bengala; Boá; Broche; Sapato; Salto; Blusa de seda; Bolero; Corpete; Corselet; Body; Diamante; Pérola; Presilha; Mule; Sapatilha; Meia; Peruca; Óculos; Cropped; Kimono; Pingente; Máscara
+mx_roupa_praia
++r Bolsa; Vestido; Camisa; Roupa de mergulho; Saia; Colar; Sacola
++e Short jeans; Tanga; Colete salva-vidas; Brinco; Macaquinho; Kaftan; Pareô; Touca; Lycra; Bata; Alpargata; Biquíni cortininha; Tiara; Óculos; Bolsa de palha; Sainha; Tomara que caia; Piercing; Miçanga
+mx_cinza
++r Cabelo; Prata; Rua; Gato; Carro; Coelho; Terno; Dia de chuva; Ovelha; Metal; Tênis; Computador
++e Totoro; Navio; Guaxinim; Lousa; Robô; Teia de aranha; Hulk cinza; Pernalonga; Garça; Fuligem; Areia; Tinta; Saco de lixo; Avestruz; Alien; Canguru; Lixeira; São Paulo; Dumbo; Âncora; Tijolo; Piso; Bueiro
+mx_dourado
++r Estrela; Relógio; Cabelo; Peixe; Dente; Papel de presente; Vestido; Sapato; Chave; Mico-leão-dourado; Azeite; Estrela de xerife
++e Homem de Ferro; Vela; Cruz; Pirita; Enfeite; Trono; Violino; Unha; Esmalte; Besouro; Óculos; Bandeja; Talher; Celular; Máscara; Grammy; Bala; Espada; Cavaleiro do Zodíaco
+mx_prateado
++r Anel; Colar; Carro; Aliança; Medalha; Cinto; Geladeira; Ferro; Taça; Cabelo; Disco voador; Bisturi; Algema
++e Zíper; Fita; Fivela; Apito; Bola de discoteca; Bola de Natal; Flauta; Microfone; Sino; Bicicleta; Botão; Capacete; Antena; Martelo; Cruz; Papel de bombom; Satélite; Alicate; Copo; Câmera; Pilha; Dobradiça
+mx_colorido
++r M&M; Peixe; Roupa; Brinquedo; Jardim; Guarda-chuva; Granulado; Glitter; Uno; Desenho; Livro infantil; Aquário; Tapete; Festa; Semáforo; Bola; Colcha de retalhos
++e Miçanga; Slime; Chiclete; Bolo; Cocar; Caleidoscópio; Adesivo; Biquíni; Pena; Uniforme de goleiro; Romero Britto; Havaianas; Post-it; Pintura; Paleta de maquiagem; Teclado gamer; LED; Bambolê; Google; Restart; Pop It; Quarto de criança
+mx_peludo
++r Aranha; Cavalo; Rato; Tony Ramos; Orelha; Braço; Costas; Cabra; Guaxinim
++e Tarântula; Preguiça; Boi; Vaca; Burro; Alce; Bode; Pé de Hobbit; Primo It; Wolverine; Homem das cavernas; Toupeira; Morcego; Gorro; Vassoura; Escova; Milho; Hiena; Capivara; Pônei; Mofo; Alf; Colcha; Unicórnio
+mx_escorregadio
++r Chão encerado; Shampoo; Banheira; Piso; Ladeira; Pista de patinação; Alga; Banheiro; Lodo
++e Água; Ostra; Mármore; Porcelanato; Pista molhada; Maionese; Sashimi; Cachoeira; Gordura; Futebol de sabão; Verniz; Amaciante; Banha; Macarrão; Manga; Sorvete; Ovo
+mx_gaveta_bagunca
++r Papel; Fio; Cabo; Fita; Martelo; Barbante; Cartão; Foto; Óculos; Relógio; Celular velho; Baralho; Brinquedo; Fone
++e Bilhete; Papel de presente; Adesivo; Lixa; Calculadora; Percevejo; Caderno; Batom; Carta; CD; Extensão; Tomada; Adaptador; Lâmpada; Corretivo; Conta velha; Receita; Brinco; Pente; Lixo; Dedal; Documento; Estilete; Laço; Corda; Panfleto
+mx_embaixo_sofa
++r Lixo; Bola; Comida; Pelo; Osso; Baralho; Tapete; Sujeira; Fio; Ácaro; Sandália
++e Fone; Elástico; Presilha; Grampo; Clipe; Chupeta; Cotonete; Isqueiro; Ração; Escorpião; Almofada; Cartão; Colchão; Presente; Diário; Chão; Unha; Amendoim; Carta; Traça; Mosca; Tomada; Bolinha de papel; Mordedor
+mx_duro
++r Cabeça; Plástico; Tábua; Porta; Azulejo; Ouro; Trabalho; Vida; Casca; Banco de igreja; Crânio
++e Joelho; Cotovelo; Poste; Muro; Bola de gude; Cadeado; Panela; Faca; Barra de chocolate; Torrone; Coração; Trilho; Calçada; Ônix; Lápis; Capô; Quina da mesa; Carbono; Tungstênio; Bronze; Cano; Escada; Queijo parmesão; Músculo; Lego
+mx_mole
++r Geleia; Banana; Pão; Sorvete; Massa; Queijo; Chiclete; Borracha; Tomate; Cobertor; Sofá; Nuvem; Pano; Macarrão; Abacate; Nhoque; Meia; Manga; Brigadeiro
++e Preguiça; Lábio; Caramujo; Areia movediça; Lençol; Pele; Danone; Gordura; Mochi; Tofu; Balão; Caracol; Larva; Biscoito molhado; Pão de queijo; Molusco; Cola; Pasta de dente; Cama; Tapete; Carne; Peixe; Bala; Prova fácil; Toalha; Maria-mole; Fini; Silicone; Corpo mole; Pastel; Uva; Lagarta; Moleza
+mx_adolescente
++r Namorar; Dormir muito; Bagunça; Fone; Quarto fechado; Ficar no quarto; Vergonha; Amigos; Chorar; Puberdade; Reclamar; Chulé; Paixão; Funk; Mentira
++e Barba nascendo; Hormônio; Free Fire; Chegar tarde; Cara fechada; Comer muito; Ficante; Perfume forte; Pijama; Trancar a porta; Desodorante
+mx_coisa_de_pai
++r Contar piada ruim; Dar bronca; Buscar na escola; Jogar bola; Usar chinelo com meia; Dar dinheiro; Dar conselho; Abraçar; Reclamar; Quando eu tinha a sua idade; Pagar conta; Não sou sócio da companhia de luz; Cortar a grama; Matar barata; Tomar café; Abrir pote; Acordar cedo; Brincar; Dar carona; Falar alto; Já volto
++e Soltar pum; Coçar a barriga; Jogar o filho pro alto; Trocar lâmpada; Trocar pneu; Montar móvel; Levar mala; Segurar a bolsa da mãe; Ouvir rock antigo; Pentear o bigode; Fazer trilha; Perguntar quem vai; Ameaçar tirar o celular; Esquecer aniversário; Comprar ferramenta; Vai dar certo; Eu avisei; Tá achando que dinheiro dá em árvore; Conferir se trancou a porta; Mexer no carro; Guardar parafuso
+mx_gripado_faz
++r Tomar chá; Repousar; Tomar mel; Se cobrir; Ver TV; Lavar o nariz; Soro; Comer fruta
++e Fungar; Pedir colo; Chamar a mãe; Usar cachecol; Chocolate quente; Canela; Papel higiênico no nariz; Não ir à escola; Respirar pela boca; Resfenol; Rezar; Comer; Água com açúcar
+mx_desculpa_atraso
++r Acordei tarde; Fila; Reunião; Esqueci; Estava no banho; Minha mãe; Não achei vaga; Semáforo; Falta de gasolina; Morreu alguém; Problema em casa
++e Protesto; Esqueci o documento; Tive que voltar; Assalto; Fui assaltado; Sapato quebrou; Banheiro; Cachorro doente; Fui ajudar uma velhinha; Fui deixar o filho na escola; Bati o carro; Alergia; Multa; Bateria acabou; Manifestação; Não passou ônibus; Porta emperrou
+mx_vizinho_chato
++r Reclamar; Fofocar; Brigar; Gritar; Pedir emprestado; Bater porta; Fazer barulho; Espionar; Olhar pela janela; Chamar a polícia; Estacionar na minha vaga; Pegar o Wi-Fi; Tocar a campainha; Dar palpite; Martelar; Interfonar; Tocar bateria; Falar alto; Se meter na vida dos outros; Colocar funk; Soltar fogos; Furar a bola; Não dar bom dia; Bater no teto
++e Pular o muro; Jogar bola; Roubar jornal; Furar pneu; Mudar móvel de lugar; Varrer sujeira pra porta do outro; Queimar lixo; Criar galinha; Regar a planta e molhar embaixo; Usar secador de madrugada; Mandar mensagem no grupo; Aspirador de madrugada; Deixar lixo no corredor; Mexer nas plantas; Colocar pagode; Rezar alto; Sentar na calçada; Reclamar do barulho
+mx_whatsapp_grupo
++r Foto; Fofoca; Vídeo; Convite; Aniversário; Emoji; Tia; Feliz Natal; Mensagem religiosa; Marcar churrasco; Notícia; Ligação; Combinar festa; Mensagem de voz; Gif; Reclamação; Amém; Reencaminhar; Link
++e Pedir Pix; Áudio de cinco minutos; Mandar mensagem errada; Trocar a foto do grupo; Remover alguém; Áudio sem querer; Vídeo de bichinho; Propaganda; Pedir voto; Rifa; Vender coisa; Digitar errado; Lembrete; Remédio caseiro; Futebol
+mx_tem_tampa
++r Copo; Shampoo; Ralo; Lente de câmera; Frasco; Detergente; Pen drive; Refrigerante; Caçarola
++e Piscina; Churrasqueira; Fogão; Azeite; Travessa; Sarcófago; Tambor; Aquário; Tinta; Porta-malas; Bebedouro; Pirex; Maionese; Tubo de ensaio
+mx_tem_rabo
++r Guaxinim
++e Mico-leão-dourado; Touro; Pônei; Salamandra; Gerbil; Pangolim; Ratazana; Coiote; Panda-vermelho; Girino; Axolote
+mx_tem_bico
++r Pomba; Caneta; Pintinho
++e Andorinha; Marreco; Quero-quero; Rolinha; Seriema; Tuiuiú; Emu; Maçarico; Jacu; Tico-tico; Grou; Íbis; Curió; Golfinho; Lamparina; Garrafa; Copo de bebê; Pingu
+mx_tem_espinho
++r Buganvília; Coroa de Jesus; Pitaya; Bardana; Bromélia
++e Tucum; Pupunha; Jurema; Joá; Palmeira; Limão; Laranja; Azevinho; Rambutã; Lagarta; Bagre; Mandi; Berinjela; Castanha; Aroeira; Pau-brasil; Unha-de-gato; Amoreira; Aloe vera; Mimosa; Dormideira
+mx_tem_alca
++r Vestido; Caixão; Blusa; Carrinho; Violão; Guitarra; Isopor; Camiseta; Caixa de som; Top; Bandeja
++e Sanfona; Sandália; Camisola; Cropped; Colete; Lampião; Mamadeira; Saco de boxe; Kettlebell; Bolsa de água quente; Colete salva-vidas; Tacho; Cantil; Baú; Caixa organizadora
+mx_tem_buraco
++r Rua; Parede; Orelha; Dente; Pneu; Roupa; Terra; Pão; Biscoito; Bambolê; Macarrão; Calça jeans
++e Crocs; Dedal; Osso; Papel de fichário; Canudo; Cano; Caixa de som; Tijolo; Vulcão; Poro; Espaço; Vaso de planta; Miçanga; Fone; Telha; Boia; Camisa; Escumadeira; Rolo de papel higiênico; Caçapa; Oboé; Cratera; Apontador
+mx_tem_fio
++r Fone; Roupa; Aspirador; Faca; Violão; Tomada; Teia; Rádio; Controle; Navalha; Espada; Bordado; Aparelho dental
++e Chuveiro; Carretel; Máquina de costura; Teleférico; Árvore de Natal; Tecido; Elevador; Disjuntor; Lustre; Forno; Fogão; Motosserra; Alarme; Projetor; Tear; Harpa
+mx_estoura
++r Fogos; Botijão; Refrigerante; Guerra; Garrafa; Caldeira; Tímpano
++e Apêndice; Adutora; Bolsa d'água; Piscina inflável; Botão da calça; Airbag; Mamona; Hidrante; Calo; Colchão inflável; Conta de luz; Radiador; Spray; Cartão de crédito; Pastel; Linguiça; Pólvora; Supernova; Petardo; Saco de pipoca
+mx_precisa_chave
++r Casa; Correio; Bicicleta elétrica; Quarto; Máquina; Jaula; Avião; Tesouro; Caixinha de música; Castelo; Porta-luvas; Fechadura; Geladeira
++e Escola; Sala; Piano; Porta de aço; Van; Kart; Fase de videogame; Vitrine; Máquina de refrigerante; Cemitério; Carrinho de golfe; Patinete; Sala secreta; Masmorra; Trava de volante
+mx_tem_corda
++r Relógio; Baixo; Alpinista; Slackline; Bombeiro; Caixinha de música; Marinheiro
++e Brinquedo de corda; Pescador; Esqui aquático; Escada; Motosserra; Cortador de grama; Tenda; Cítara; Ginástica rítmica; Crossfit; Jangada; Montanhista; Relógio cuco; Lira; Alaúde; Procissão do Círio; Moletom; Banana boat; Kitesurf; Arapuca
+mx_corta
++r Vidro; Alicate; Cabeleireiro; Liquidificador; Papel sulfite; Açougueiro
++e Fio dental; Cisalha; Espelho quebrado; Linha; Faca elétrica; Garrafa quebrada; Plasma; Maçarico; Cirurgião; Alfaiate; Jardineiro; Barbeiro; Sabre de luz; Caranguejo; Lenhador; Peixeira; Tupia; Podão; Ceifador; Gume; Abridor de lata; Folha
+mx_mede
++r Colher; Xícara; Metro; Passo; Palmo; Pé; Mão; Fita; Litro; Teste; Olho; Calculadora; Satélite; Quilo; Laser; Quilômetro
++e Aplicativo; Celular; Goniômetro; Escala Richter; Oscilômetro; Sonar; Nota; Densímetro; Manômetro; Dosador; Podômetro; Caneca; Barbante; Bomba de gasolina; Polegada; Milha; Trigonometria; Tacômetro; Dinamômetro; Ultrassom
+mx_esquenta
++r Computador; Panela; Verão; Febre; Carro; Areia; Chapa; Roupa
++e Mão; Banho; Bolsa térmica; Banco do carro; Cama; Deserto; Ferro; Fósforo; Videogame; Lã; Cachorro; Gato; Incubadora; Chimarrão; Clima; Conhaque; Uísque; Soldador; Laje; Escapamento; Caldeira; Vapor; Banheira; Rechaud; Fritadeira; Cera; Fondue
+mx_afunda
++r Barco; Martelo; Avião; Metal; Mármore; Aço; Bigorna; Canoa; Moto; Chuteira; Computador; Roupa molhada; Geladeira; Brinco
++e Bala; Dente; Dado; Tesoura; Alicate; Lata; Televisão; Caminhão; Ônibus; Biscoito no café; Barra de ferro; Estátua; Colar; Bote furado; Peso; Alumínio; Cobre; Granito; Pérola; Coral; Notebook; Fogão; Anzol; Trator
+mx_carteira_tem
++r Papel; Documento; Nota; Receita; Extrato; Figurinha; Lembrança; Carta; Foto do filho; Habilitação; Boleto
++e Nota de dois reais; Trevo; Selo; Ficha; OAB; Reservista; Certidão; Patuá; Anel; Aliança; Medalha; Ticket; Carteira de vacinação; Nota de cem; Nota rasgada; Papel de bala; Cartão de crédito da mãe; Documento do carro
+mx_garagem_tem
++r Lixo; Carrinho; Tinta; Brinquedo; Luz; Chave; Extintor; Teia de aranha; Cadeira; Mesa; Lavadora; Tomada; Tapete
++e Freezer; Rede; Barco; Estante; Compressor; Bomba de ar; Lona; Cimento; Corda; Livro velho; Computador velho; Televisão velha; Jornal; Jet ski; Lagartixa; Regador; Planta; Tralha; Saco de lixo; Colchão; Botijão; Capacete; Rampa; Ralo; Saco de boxe; Isopor; Triciclo; Bebê conforto; Porta; Janela; Parede; Calota; Capa de carro; Boneca
+mx_porta_malas
++r Caixa; Cachorro; Brinquedo; Bolsa; Sapato; Instrumento; Colchão; Travesseiro; Comida; Churrasqueira; Patins; Supermercado; Cadeira; Galão de água; Sacola
++e Som; Escada; Bebida; Pneu; Uniforme; Chuteira; Taco de golfe; Boia; Feira; Fruta; Caixa de ferramentas; Ração; Kit gás; Material escolar; Livro; Casaco; Balde; Vassoura; Fralda; Marmita; Bolo; Botijão; Berço; Drone; Máquina fotográfica; Muda de roupa; Bagunça
+mx_sotao_porao
++r Foto; Livro; Bicicleta; Colchão; Televisão velha; Disco; Cadeira; Lembrança; Documento; Sapato; Espelho; Tapete; Tralha; Tinta; Vela; Lanterna; Jornal; Revista; Instrumento; Bola; Ventilador; Relógio; Cobertor; Escada; Gaiola
++e Rádio; Vitrola; Jogo; Cortina; Caixa de papelão; Caderno; Carvão; Barraca; Prancha; Piscina inflável; Quinquilharia; Bíblia; Chapéu; Brinquedo; Roupa de bebê; Penico; Vaso; Armário; Mesa; Lâmpada; Piano; Guitarra; Extensão; Pneu; Pá; Boneco; Moldura; Tábua Ouija; Porta-retrato; Cabide; Guarda-chuva; Geladeira velha
+mx_despensa_tem
++r Enlatado; Leite; Milho; Bolacha; Tempero; Papel higiênico; Lata; Pote; Maisena; Pão; Suco; Detergente; Sabão; Pipoca
++e Produto de limpeza; Farofa; Azeitona; Palmito; Fósforo; Barra de cereal; Adoçante; Leite de coco; Sopa; Farinha de rosca; Esponja; Banana; Abóbora; Linhaça; Chia; Quinoa; Rapadura; Nutella; Bolo pronto; Canjica; Carvão; Água de coco; Suco em pó; Tang; Potes vazios
+mx_varanda_tem
++r Janela; Porta; Roupa; Poltrona; Brinquedo; Parapeito; Piso; Casinha de cachorro; Lixeira; Comedouro; Ralo
++e Mosquito; Cadeira de praia; Telescópio; Binóculo; Piscina inflável; Fonte; Teto; Frigobar; Cooler; Skate; Areia de gato; Pote de ração; Papagaio; Gerânio; Manjericão; Espada-de-são-jorge; Jiboia; Cadeira de vime; Muro; Escada; Carrinho de bebê; Trepadeira; Teia de aranha; Lagartixa; Ninho; Mesa de plástico; Santo; Sino; Torneira; Tomada
+mx_lanchonete_tem
++r Mesa; Cadeira; Sanduíche; Café; Copo; Geladeira; Pizza; Esfiha; Cliente; Lixeira; Tapioca
++e Televisão; Banheiro; Liquidificador; Espremedor; Sachê; Croissant; Ovo cozido; Bacon; Alface; Tomate; Queijo; Presunto; Gelo; Avental; Touca; Cozinheiro; Preço; Gorjeta; Brinde; Chá; Achocolatado; Catupiry; Nuggets; Onion rings; Wi-Fi; Freezer; Sal; Açúcar; Adoçante; Garfo; Faca; Brigadeiro; Picolé; Marmita; Bolinho; Churros; Energético; Cookie; Donut; Panqueca; Comanda; Senha
+mx_maternidade
++r Roupa; Mala; Luva; Sabonete; Calcinha; Shampoo; Perfume; Roupão; Escova de cabelo; Bolsa; Creme; Laço
++e Dinheiro; Comida; Pente; Berço; Identidade; Plano de saúde; Carteirinha; Almofada; Bomba de leite; Terço; Óleo; Condicionador; Prendedor de cabelo; Chuquinha; Termômetro; Filmadora; Tripé; Caderno; Certidão; Máscara; Playlist; Casaco; Toalhinha; Pulseira; Brinco; Papel higiênico; Sacola; Naninha
+mx_formatura_tem
++r Vestido; Comida; Homenagem; Dança
++e Balão; Garçom; Mesa; Hino; Cerimonialista; Confete; Buzina; Gravata; Lembrancinha; Luz; Drink; Comissão; Álbum; Alívio; Orgulho; Fogos; Cartaz; Formando
+mx_da_vergonha
++r Peidar; Esquecer o nome; Mandar mensagem errada; Arrotar; Mãe gritando; Errar o nome; Foto antiga; Ficar pelado; Vomitar; Dar tchau pra pessoa errada; Parabéns no restaurante; Meleca; Áudio vazado
++e Voz gravada; Ser zoado; Apresentar trabalho; Pedir dinheiro; Meia furada; Desodorante vencido; Entupir o vaso; Empurrar porta de puxar; Serenata; Apelido; Ser pego mentindo; Babar; Roncar; Falar errado; Pisar no pé; Paquerar; Etiqueta na roupa; Câmera ligada; Errar a letra; Piada sem graça; Ser demitido; Brasil 7 a 1
+mx_mentira_comum
++r Li os termos de uso; Tô a caminho; Amanhã eu começo; Segunda começo a dieta; Já escovei os dentes; Acabou a bateria; Não foi nada; Estudei; Não tenho dinheiro; Idade; Vou te pagar; Tá linda; Só vou dar uma olhada; Não comi; O cachorro comeu; Vou dormir; Não estou chorando; Eu te ligo; Não vou contar pra ninguém
++e Foi sem querer; Tô sem internet; Tomei banho; Lavei as mãos; Tava no silencioso; Não lembro; Não conheço; Li o livro; Vai ficar tudo bem; Inglês fluente; Trânsito; Não doeu; Não quero nada; Não sou ciumento; Você não engordou; Minha mãe não deixou; Pode falar que tô ouvindo; Tô ocupado; Eu entendi; Não tô com sono; Você é o primeiro; Na volta a gente compra; O problema não é você sou eu; Foi o gato; Vou pensar; Cancelei; Tô na reunião; Somos só amigos; Não ronco; Ligação caiu
+mx_promessa_ano
++r Arrumar emprego; Beber água; Trocar de emprego; Ficar rico; Ser feliz; Mudar de vida; Tirar carteira; Parar de comer doce; Ficar mais com a família; Perdoar; Ser uma pessoa melhor
++e Aprender violão; Trabalhar menos; Reciclar; Parar de reclamar; Parar de mentir; Ficar forte; Visitar os pais; Cuidar da pele; Ser mais organizado; Não brigar; Amar mais; Estudar mais
+mx_sonho_comum
++r Morrer; Correr sem sair do lugar; Água; Pessoa morta; Mar; Beijar alguém famoso; Cachorro; Fogo; Se atrasar; Cemitério; Onda gigante; Viajar
++e Elevador; Formatura; Rato; Palhaço; Extraterrestre; Vampiro; Velório; Ser rico; Lobo; Tornado; Leão; Paralisia; Esquecer a roupa; Não achar o banheiro; Falar em público
+mx_saudade_de
++r Avó; Escola; Não pagar boleto; Bala; Videogame; Amigos; Boneca; Comida da mãe; Colo; Professora; Subir em árvore; Chiclete; Dente de leite; Não ter preocupação; Brinquedo; Balanço; Festa de aniversário; Parquinho; Carrinho; Família reunida
++e Gibi; Cachorro; Kinder ovo; Guarda-chuvinha de chocolate; Mesada; Primeiro beijo; Álbum da Copa; Lego; Rouba-bandeira; Acampar; Quintal; Pai; Turma da Mônica; Pula-pula; Autorama; Barbie; Ursinho; Livro; Cantiga; Dormir no carro; Mamadeira; Chupeta; Cinema; Circo; Tia da cantina; Carnaval; Educação física
+mx_escondido
++r Mexer no celular; Peidar; Comer; Ver o celular do outro; Dançar; Ver filme; Mentir; Falar com o ex; Comprar presente; Xixi na piscina; Espiar; Falar mal dos outros; Sair de casa; Tomar sorvete
++e Beber leite na caixa; Usar a escova do outro; Jogar comida fora; Jogar no bicho; Mandar mensagem; Furar dieta; Fazer cirurgia plástica; Procurar emprego; Pesquisar sintoma; Dar comida pro cachorro; Ouvir sertanejo; Fazer dívida; Tomar remédio; Entrar sem pagar; Fazer xixi no banho; Ver BBB; Espionar; Faltar ao trabalho; Comer o lanche do colega; Experimentar maquiagem; Ouvir conversa; Usar o perfume da mãe; Sair com amigos
+mx_grita
++r Eu te amo; Vai; Não; Sai; Aleluia; Olha o ovo; Vem; Tá na mesa; Volta aqui; Independência ou morte; Bravo; Aí sim; Amém; Acorda; Chega
++e Banzai; Brasil; Yeah; Deus; É tetra; Desce daí; Hexa; Vai Corinthians; Mengo; Timão; Greve; Abaixo a ditadura; Ei; Oba; Yes; Eba; Quem é; Ordem no tribunal; Olha a cobra; Geronimo; Senta; Liberdade; Ui; Tira o pé do chão; Ih; Olé; Pare o ônibus
+mx_torcedor_faz
++r Gritar; Usar a camisa; Comemorar gol; Abraçar; Buzinar; Soltar fogos; Tocar bateria; Reclamar; Comer pipoca; Aplaudir; Beijar o escudo; Discutir; Fazer promessa; Viajar; Colocar bandeira na janela; Tatuar o escudo; Tirar a camisa
++e Ser sócio; Comer cachorro-quente; Quebrar TV; Balançar bandeira; Apitar; Pedir a demissão do técnico; Pagar promessa; Usar cueca da sorte; Colecionar figurinha; Torcer; Vibrar; Bater tambor; Chegar cedo; Pedir pênalti; Bater boca; Ajoelhar; Assistir no bar; Passar mal; Xingar no Twitter; Levar o filho; Acender vela; Vestir o cachorro com a camisa; Esperar no aeroporto; Ver replay; Gritar na janela
+mx_faz_academia
++r Correr; Levantar peso; Alongar; Tirar foto; Descansar; Luta; Puxar ferro; Olhar no espelho; Barra; Pagar mensalidade; Caminhar
++e Mexer no celular; Se machucar; Pedir ajuda; Bater papo; Elevação pélvica; Cadeira flexora; Se pesar; Respirar; Contar repetição; Aquecer; Fazer amizade; Postar; Cansar; Crucifixo; Ficar com dor; Fingir que treina; Secar o suor; Olhar os outros
+mx_faz_fila
++r Dormir; Pensar; Olhar em volta; Esperar; Cantar; Brincar; Balançar a perna; Assobiar; Tomar café; Cochilar; Jogar Candy Crush
++e Planejar o dia; Escutar conversa dos outros; Responder e-mail; Ler placa; Tricotar; Andar; Cutucar o nariz; Estudar; Coçar a cabeça; Contar azulejo; Jogar baralho; Sair pra ir ao banheiro; Discutir; Dançar; Batucar; Organizar a bolsa; Contar dinheiro; Pagar conta; Sorrir; Abraçar; Beijar; Ouvir áudio; Desenhar; Fazer lista; Dar lugar pro idoso; Meditar
+mx_faz_onibus
++r Dar lugar; Vender bala; Brigar; Reclamar; Pensar; Se espremer; Empurrar; Pedir dinheiro; Cantar; Falar ao telefone; Descer; Se maquiar; Ver vídeo; Passar mal; Vomitar; Peidar; Ouvir funk sem fone; Tocar violão
++e Beijar; Namorar; Escutar conversa; Olhar o celular do outro; Dar bom dia ao motorista; Segurar bolsa dos outros; Correr atrás do ônibus; Bater a cabeça no vidro; Mascar chiclete; Bocejar; Pedir informação; Esperar; Espirrar; Tossir; Esquecer o guarda-chuva; Ler notícia; Mandar áudio; Responder mensagem; Fazer amizade; Xingar o motorista; Descansar; Tirar foto; Fazer crochê; Desembarcar; Olhar os outros; Dormir no ombro do outro; Procurar o cartão; Contar moeda; Dividir o fone
+mx_faz_show
++r Ligar a lanterna do celular; Empurrar; Desmaiar; Fila; Fazer live; Levantar cartaz; Curtir; Pegar autógrafo; Abraçar; Jogar roupa no palco; Acampar; Aplaudir; Se perder dos amigos; Vaiar; Invadir o palco; Namorar; Acender isqueiro; Pagar caro
++e Balançar os braços; Trabalhar; Fazer amizade; Passar mal; Pedir água; Pedir em casamento; Tietar; Tocar; Fotografar; Jogar água; Rebolar; Jogar flor; Ver a banda; Usar óculos escuros; Reclamar do som; Carregar bandeira; Mandar áudio pro ex; Ligar pra amiga; Errar a letra; Ir embora antes; Selfie
+mx_ganha_loteria
++r Pedir demissão; Guardar; Comprar uma mansão; Abrir empresa; Gastar; Comprar iate; Comprar roupa; Comprar jatinho; Aposentar; Dividir; Ficar quieto; Churrasco; Celular novo; Casar; Construir; Chorar; Gritar; Colocar no banco; Dar pros pais; Comprar um time; Contratar segurança
++e Desmaiar; Morar na praia; Adotar cachorros; Estudar; Contratar empregada; Mudar de nome; Comprar moto; Carro pro pai; Comprar helicóptero; Comprar lancha; Reformar a casa; Contratar cozinheiro; Comprar cavalo; Comprar videogame; Mandar o chefe embora; Comprar a empresa; Comprar Bitcoin; Escola pros filhos; Agradecer a Deus; Comprar bolsa; Ficar com medo; Comprar supermercado inteiro; Spa; Ter filhos; Comprar cobertura
+mx_se_aluga
++r Roupa; Vestido; Sala; Cadeira; Brinquedo; Caçamba; Vaga; Campo; Hotel; Trailer; Cadeira de praia; Guarda-sol
++e Consultório; Kart; Freezer; Banheiro químico; Mesa de sinuca; Karaokê; Máquina de fumaça; Snorkel; Roupa de mergulho; Estúdio; Instrumento; Piano; Violão; Castelo; Ilha; Teatro; Estádio; Triciclo; Quitinete; Ponto comercial; Aquecedor; Purificador de água
+mx_paga_todo_mes
++r Telefone; Carro; Creche; Imposto; Boleto; Cartão; Mensalidade; INSS; Empregada; Inglês
++e Dentista; Plano dental; Van escolar; Natação; Personal; Funerária; PS Plus; MEI; Vale-refeição; Assinatura; Taxa de lixo; Hipoteca; Pilates; Aulas de música; Convênio; Hospedagem de site; Manutenção do aparelho; Sem Parar; Sindicato
+mx_se_conserta
++r Roupa; Fone; Tela; Elevador; Rua; Controle; Chinelo
++e Vaso sanitário; Batedeira; Air fryer; Fio; Salto; Rádio; Caixa de som; Impressora do trabalho; Bebedouro; Semáforo; Escada rolante; Ônibus; Metrô; Trem; Máquina de costura; Suspensão; Teclado; Mouse; HD; Câmera; Drone; Patinete; Aliança; Joia; Dentadura; Asfalto; Barco; Avião; Exaustor; Cadeado; Catraca; Cafeteira; Torradeira; Escada; Bomba d'água
+mx_se_acende
++r Celular; Semáforo; Vaga-lume; Sabre de luz
++e Painel; Seta; Flash; LED; Aquecedor; Boca do fogão; Dinamite; Traque; Giroflex; Tênis de luzinha; Chama; Fornalha; Farolete
+mx_planta_horta
++e Cúrcuma; Lentilha; Peixinho; Endro; Estragão; Arruda; Lavanda; Rúcula selvagem; Tomate-cereja; Pimenta biquinho; Malagueta; Poejo; Melissa; Carqueja; Manjerona; Cebola roxa; Moranga; Batata-baroa; Mandioquinha; Azedinha; Grão-de-bico; Edamame; Physalis; Losna; Repolho roxo; Radicchio; Jambu
+mx_se_empresta
++r Fone; Terno; Apontador; Corretivo; Boné; Óculos; Elástico de cabelo; Absorvente
++e Arroz; Farinha; Sabão; Relógio; Gravata; Cabo; Computador; Bomba de bicicleta; Prancha; Isopor; Vassoura; Cadeado; Senha; Durex; Trena; Pente; Toalha; Meia; Chinelo; Fantasia; Berço; Carrinho de bebê; Roupa de bebê; Liquidificador; Forma; Ferro de passar; Moeda; Alicate; Serrote; Chuteira; Luva; Capacete; Fósforo; Extensão; Pilha; Lanterna; Caixa térmica; Prato; Colher
+mx_se_lava
++r Dente; Vaso sanitário; Orelha; Piso
++e Bebê; Tomate; Uva; Banheira; Fralda; Nariz; Olho; Umbigo; Ferida; Pincel; Garfo; Faca; Colher; Chupeta; Balde; Rede; Biquíni; Camisa; Bolsa; Cadeira; Mesa; Marmita; Forma; Liquidificador; Peneira; Máquina de lavar; Filtro; Ventilador; Telhado; Muro; Fachada; Rua; Gato; Cavalo; Casa; Cozinha; Prato do cachorro; Gaiola; Aquário; Barba; Dentadura; Óculos; Boca; Morango; Cebolinha; Persiana; Portão; Estofado; Capacete
+mx_tem_validade
++r Margarina; Molho; Shampoo; Achocolatado; Danone; Desodorante
++e Pasta de dente; Sabonete; Café; Açúcar; Óleo; Salgadinho; Mortadela; Hambúrguer; Azeite; Tempero; Mel; Chiclete; Barra de cereal; Tinta; Cola; Cimento; Inseticida; Água sanitária; Detergente; Repelente; Álcool; Band-aid; Antibiótico; Receita; Crédito de celular; Milhas; Concurso; Pizza congelada; Pudim; Tapioca; Papinha; Leite em pó; Fralda; Absorvente; Chá; Energético; Oferta
+mx_troca_tempo
++r Bateria; Meia; Geladeira; Televisão; Tênis; Cor da parede; Sofá; Pasta de dente; Correia
++e Professor; Calcinha; Mochila; Fogão; Panela; Bucha; Rolo de papel higiênico; Chuveiro; Resistência; Água; Carteira de motorista; Documento; Passaporte; Internet; Jogador; Horário; Caderno; Tinta da impressora; Cartão de crédito; Terra do vaso; Vela do carro; Extintor; Mangueira do gás; Cadeira; Perfume; Diretor; Governador; Ministro; Borrachinha do aparelho
+mx_esconder_casa
++r Atrás da porta; Banheiro; Atrás do sofá; Embaixo da mesa; Cortina; Cozinha; Máquina de lavar; Quarto; Dentro do sapato; Caixa; Embaixo da escada; Telhado; Box; Lixeira; Despensa; Micro-ondas; Teto; Lavanderia; Baú; Estante; Dentro da meia
++e Pote; Bolso do casaco; Embaixo da pia; Bolsa; Embaixo do cobertor; Atrás da televisão; Fogão; Cesto de roupa suja; Closet; Criado-mudo; Sofá; Poltrona; Ventilação; Piano; Escrivaninha; Abajur; Terraço; Laje; Cômoda; Banheira; Cama; Caixa de brinquedo; Air fryer; Prateleira; Lavabo; Muro; Escritório; Gabinete; Edícula; Edredom
+mx_da_coceira
++r Pelo; Roupa; Peruca; Cicatriz; Gola alta; Cachecol
++e Bijuteria; Sabão; Sutiã; Cobertor; Bicho-de-pé; Bicho geográfico; Psoríase; Creme; Maquiagem; Inhame; Lycra; Fantasia; Palha; Cabelo cortado; Tatuagem; Estresse; Colchão velho; Desodorante; Escabiose; Fungo; Oxiúros
+mx_da_fome
++r Cheiro de comida; Propaganda; Vídeo de comida; Cheiro de pão; Fumaça de churrasco; Foto de comida
++e Programa de culinária; Rodízio; Sorvete
+mx_engorda
++r Açúcar; Biscoito; Gordura; Pipoca; Massa; Salgado; Óleo; Álcool; Miojo; Farinha
++e Coca-Cola; Caldo de cana; Tapioca; Cuscuz; Nhoque; Mel; Molho; Risoto; Presunto; Carne gorda; Hipercalórico; Banha; Carboidrato; Beijinho; Queijo derretido; Marmelada; Goiabada
+mx_faz_bem
++r Esporte; Suco; Sol; Natação; Amigos; Vitamina; Academia; Oração; Férias; Beijo; Bicicleta; Feijão; Respirar; Leite
++e Café; Chocolate amargo; Banho; Cachorro; Musculação; Futebol; Subir escada; Probiótico; Linhaça; Chia; Arroz integral; Pão integral; Uva; Alimentação saudável; Paz; Perdoar; Silêncio; Hidroginástica; Surfe; Sorrir; Brincar; Trilha; Namorar; Kombucha; Lentilha; Grão-de-bico; Quinoa; Medir a pressão; Sardinha; Salmão; Soja; Sopa; Amamentar; Melancia; Morango; Kiwi
+mx_falta_educacao
++r Peidar; Falar palavrão; Mostrar a língua; Som alto; Não pedir licença; Mostrar o dedo; Colocar o pé na mesa; Rir dos outros; Mentir; Ignorar; Falar no cinema; Entrar sem bater; Comer com a mão; Colocar o cotovelo na mesa; Cutucar o nariz; Ouvir áudio alto
++e Tossir sem cobrir a boca; Espirrar na cara; Responder os pais; Lamber o prato; Falar mal da comida; Virar as costas; Dedo na cara; Buzinar; Cochichar; Roubar comida; Sair sem se despedir; Falar gritando no telefone; Dormir na aula; Sujar o banheiro; Não lavar a louça; Fazer barulho; Mandar calar a boca; Atrapalhar; Grosseria; Bullying; Comer fazendo barulho; Limpar a boca na toalha
+mx_casal_briga
++r Roncar; Instagram; Não responder; Limpeza; WhatsApp; Filme; Louça suja
++e Grosseria; Cabelo no ralo; Ventilador; Netflix; Assistir sem o outro; Churrasco; Cunhado; Vizinha; Nome do filho; Localização; Volume da TV; Luz acesa; Banho demorado; Dívida; Aposta; Jogo; Orgulho; Ciúme do trabalho; Meia suja; Cueca no chão; Fofoca; Colega de trabalho; Comida que o outro comeu; Escova de dente; Preguiça
+mx_proibido_placa
++r Virar à direita; Entrar; Comer; Cachorro; Pedestre; Conversar; Beber; Acima de 60; Acima de 80; Carroça; Trator
++e Empinar pipa; Soltar fogos; Acender fogo; Encostar; Mudar de faixa; Seguir em frente; Carga e descarga; Jogar papel no vaso; Trânsito de bicicletas; Trânsito de pedestres; Acionar buzina; Panfletar; Selfie; Jet ski; Cortar árvore; Carrinho de supermercado; Vidro na piscina; Transitar; Empurrar
+mx_elogio
++r Querido; Competente; Especial; Sensacional; Bacana; Top; Fiel; Sincero; Amigo; Responsável
++e Magnífico; Espetacular; Encantador; Esplêndido; Majestoso; Que cabelo lindo; Que sorriso bonito; Canta bem; Organizado; Pontual; Mito; Diferenciado; Batuta; Supimpa; Guerreira; Batalhador; Culto; Atraente; Fotogênico; Meigo; Amável; Carismático; Musa; Bom; Excelente; Ótimo; Excepcional; Admirável; Exemplar; Prestativo; Bem-humorado; Capaz; Eficiente; Determinado; Solidário; Bom de bola; Único; Fantástico; Espetáculo; Galã; Deusa; Fabuloso; Nota dez; Formoso
+mx_estrada_ve
++r Polícia; Restaurante; Mato; Animal morto; Curva; Bicicleta; Pássaro; Asfalto; Poste; Caminhoneiro; Gado; Pneu; Casa; Guincho; Pedestre; Lixo
++e Cana; Ambulância; Carona; Barraca de fruta; Borracheiro; Capim; Barro; Poeira; Van; Tatu; Tamanduá; Cobra; Lagarto; Raposa; Cupinzeiro; Usina; Silo; Galpão; Loja de conveniência; Churrascaria; Pamonha; Olho de gato; Mureta; Pedra; Rocha; Bambu; Coqueiro; Cidade; Trânsito; Viatura; Andarilho; Trilho; Trem; Horizonte; Cegonheira; Torre eólica; Sinalização; Garça; Seriema
+mx_lembrancinha_viagem
++r Areia; Bebida; Comida; Cocada; Porta-retrato
++e Renda; Toalha de mesa; Berimbau; Boneca; Castanha; Goiabada; Rapadura; Tequila; Máscara; Escultura; Estátua; Lenço; Pingente; Bijuteria; Maquiagem; Vela; Incenso; Sino; Dedal; Porta-copos; Agenda; Caderno; Bottom; Broche; Ingresso; Farinha; Pimenta; Carrancas; Garrafa de areia colorida; Santinho; Terço; Imagem de santo; Shampoo do hotel; Filtro dos sonhos; Cinzeiro; Ukulele; Maraca; Bumerangue; Sarongue; Protetor labial
+mx_parque_aquatico
++r Banheiro; Cadeira; Colete; Xixi; Óculos escuros; Cerveja
++e Catraca; Bilheteria; Bar; Sauna; Água quente; Ducha; Tirolesa; Mergulho; Trampolim; Navio pirata; Cogumelo; Canhão de água; Escorregador inflável; Tapete; Restaurante; Quiosque; Coqueiro; Boné; Chapéu; Capinha à prova d'água; Corrimão; Segurança; Ingresso; Estacionamento; Bola; Espaguete; Rede de vôlei; Vôlei; Hidroginástica; Monitor; Enfermaria; Lixeira; Balde
+mx_museu_tem
++r Vaso; História; Moeda; Foto; Roupa antiga; Loja; Livro; Câmera; Arma; Placa; Exposição; Relíquia; Mapa; Documento; Artefato; Criança
++e Pedra; Avião; Trono; Desenho; Tapeçaria; Capacete; Máscara; Máquina antiga; Globo; Selo; Relógio; Recepção; Excursão; Auditório; Holofote; Corda; Mosaico; Vitral; Gravura; Cocar; Arte indígena; Arte moderna; Arte contemporânea; Fotografia; Totem; Boneco de cera; Réplica; Projeção; Catraca; Pergaminho; Papiro; Barco; Bandeira; Instrumento; Concha; Crânio; Machado; Lança; Flecha; Tela; Autorretrato; Cálice; Santo; Porcelana; Talher; Telefone antigo; Rádio antigo; Extintor; Historiador; Arqueólogo
+mx_livraria_tem
++r Jogo; Brinquedo; Papelaria; Presente
++e Disco; Luminária; Papel de presente; Turma da Mônica; Dom Casmurro; O Pequeno Príncipe; Borracha; Apontador; Giz de cera; Régua; Cola; Tinta; Tesoura; Adesivo; Papel; Envelope; Globo terrestre
+mx_mae_fala
++r Eu te amo; Quando eu era da sua idade; Desce daí; Deus te abençoe; Cuidado; Lava a louça; Sai do celular; Leva guarda-chuva; Faz a lição; Bota o chinelo; Não fala de boca cheia; Volta cedo; Acorda; Vem comer; Meu filho; Para de gritar; Tá com frio?; Você vai cair
++e Tá de castigo; Dinheiro não dá em árvore; Apaga a luz; Olha pra mim quando eu falo; Vai com Deus; Tá pensando que eu sou banco?; Quem vai?; Desliga o videogame; Não corre; Pega o lixo; Obedece; Respeita sua mãe; Cadê o troco?; Vou pegar o chinelo; Um dia você vai me agradecer; Quando você tiver filhos vai entender; Só acredito vendo; Meu bebê; Que orgulho; Tira a roupa do varal; Tira a carne do congelador; Tira o frango do congelador; Não esquece o casaco; Vai pegar um resfriado; Toma água; Toma o remédio; Cadê você?; Que horas você volta?; Tá namorando?; Você tá magro; Não aceita bala de estranho; Olha os dois lados antes de atravessar; Pede desculpa; Para de brigar com seu irmão; Divide com seu irmão; Lava a mão; Penteia esse cabelo; Tira a toalha da cama; Não fiz mais que minha obrigação; Vou chamar seu pai; Espera seu pai chegar; Isso aqui não é hotel; Eu não nasci ontem; Filho; Meu amor; Vem cá; Agora; Já chega; Abaixa o som
+mx_da_azar
++r Abrir guarda-chuva em casa; Pé esquerdo; Ver a noiva antes; Vassoura; Sal; Pé-frio; Cruzar talher; Mariposa; Morcego; Cemitério; Praga; Bruxa
++e Varrer à noite; Dormir de frente pro espelho; Dormir com o pé pra porta; Contar vitória antes da hora; Sair pela porta errada; Falar Macbeth; Chinelo de cabeça pra baixo; Vela apagar; Guarda-chuva; Pena de pavão; Concha em casa; Passar o sal na mão; Roupa preta; Planta seca; Pássaro em casa; Aliança cair; Deixar a aliança cair; Matar sapo; Matar grilo; Quebrar corrente; Colocar chapéu na cama; Três na foto; Ser o do meio na foto; Galo cantar fora de hora; Escorpião; Espelho; Comer frango no Ano-Novo; Usar preto no Ano-Novo; Mick Jagger; Pisar na linha
+mx_da_sorte
++r Santo; Rezar; Fonte dos desejos; Dente de alho; Deus; Vela; Medalha; Guizo; Louro na carteira; Bilhete da sorte
++e Biscoito da sorte; Roupa amarela; Libélula; Coruja; Sapo; Dragão; Carpa; Pimenta; Olho de tigre; Ametista; Jesus; Nossa Senhora Aparecida; Santo Expedito; Crucifixo; Cruz; Pata de coelho; Nota de dois reais; Nota de um dólar; Moeda no chão; Pisar no cocô; Cocô de passarinho; Beija-flor; Folha de louro; Mandala; Vestir a mesma camisa; Peixe; Escaravelho; Cílio; Assoprar vela; Horas iguais; 11:11; Porquinho; Porco; Guiné; Água benta; Feng shui; Sete; Galho de arruda; Concha; Comer lentilha; Guardar semente de romã; Número da sorte; Vestido branco; Dinheiro no sapato
+mx_fim_semana
++r Passear; Visitar a família; Comer fora; Acordar tarde; Ir pra casa da avó; Fazer nada; Ver amigos; Brincar; Sorveteria; Dançar
++e Poker; Passear com o cachorro; Dar banho no cachorro; Cuidar do jardim; Ver novela; Macarronada; Feijoada; Lasanha; Pedir delivery; Fazer maratona; Surfar; Andar de skate; Dormir na casa do amigo; Circo; Kart; Paintball; Visitar amigos; Tomar sorvete; Ouvir música; Tocar violão; Pintar; Encontro; Ver o pôr do sol; Cochilar; Ver TV; Ficar em casa; Ficar no celular; Rolê; Beber cerveja; Fazer trabalho da escola; Fórmula 1; Tirar foto
+mx_presente_mae
++r Carta; Vestido; Geladeira; Casa; Máquina de lavar; Carro; Blusa; Amor; Óculos escuros; Toalha
++e Fogão; Micro-ondas; Aspirador de pó; Aspirador robô; Televisão; Secador; Chapinha; Escova secadora; Vela; Óculos; Xale; Cachecol; Casaco; Meia; Tênis; Salto; Necessaire; Pingente; Gargantilha; Jogo de cama; Cobertor; Toalha de mesa; Vaso; Tapete; Aparelho de jantar; Xícara; Avental; Livro de receitas; Terço; Bíblia; Santinho; Computador; Echo Dot; Alexa; Máquina de costura; Ferro de passar; Cadeira de balanço; Rede; Sofá; Lava-louças; Folga; Descanso; Ajuda em casa; Boletim com nota boa; Trabalho da escola; Coração de papel; Biscoito; Cesta; Camiseta; Cruzeiro; Calça; Saia; Brigadeiro; Garrafa térmica; Protetor solar; Mixer; Processador; Jardim
+mx_cresce
++r Cachorro; Massa; Animal; Pessoa; Gato; Fruta; Nariz; Filho; Balão; Raiz; Conhecimento
++e Cílio; Rabo; Pepino; Alface; Capim; Galho; Folha; Cacto; Elefante; Girafa; Pinto; Potro; Bezerro; Galinha; Cavalo; Desmatamento; Violência; Desemprego; Trânsito; Salário; Lucro; Bitcoin; Audiência; Rede social; Suflê; Ódio; Raiva; Medo; Esperança; Ansiedade; Vontade; Fé; Família; Autoestima; Responsabilidade; Trepadeira; Expectativa; Altura; Peso
+mx_coleciona
++r Lata; Cartão; Sapato; Revista; Disco; Bola de gude; Carro; Brinquedo; Jogo
++e Pokémon; Pulseira; Colar; Broche; Folha seca; Sino; Dedal; Colher; Xícara; Bule; Coruja; Elefante; Mapa; Passaporte carimbado; Bandeira; Chapéu; Gravata; Ferrorama; Boneca russa; Máscara; Santo; Rádio; Telefone antigo; Câmera; Instrumento; Guitarra; Palheta; Jornal; Recorte de jornal; Dado; Quebra-cabeça; Baralho; Papel de bala; Sachê; Bolinha; Antiguidade; Chave; Botão; Ursinho; Dinossauro; Areia; Figurinha de WhatsApp; Álbum; Pena; Tampa; Marca-página; HQ
+mx_vampiro
++r Preto; Imortal; Vítima; Lua; Canino; Terno; Roupa preta; Asa; Unha; Medo; Conde; Charme; Cálice; Pele branca
++e Bengala; Cartola; Anel; Colar; Medalhão; Taça; Superforça; Olheira; Cabelo preto; Colete; Gravata-borboleta; Relógio de bolso; Alergia a alho; Servo; Noiva; Clã; Bebê vampiro; Dentadura; Lente de contato; Coruja; Neblina; Sombra; Maldição; Garra; Título de nobreza; Sotaque; Séculos; Solidão; Quadro antigo; Corvo; Janela; Convite; Porão; Vampiro Brasileiro; Bento Carneiro
+
+# ---- 24/12: raridade: nomes muito conhecidos (no mundo todo ou no Brasil) que saíam MÍTICA ou mais
+capitais
+>e Liubliana; Malé; Riga; Tallinn; Vilnius
+capitaismundo
+>e Liubliana; Riga; Tallinn; Vilnius
+capitaisasia
+>e Malé
+ge_metro
+>r Amsterdã; Atenas; Boston; Bruxelas; Budapeste; Cairo; Caracas; Copenhague; Estocolmo; Istambul; Lima; Los Angeles; Miami; Milão; Montreal; Mumbai; Munique; Nápoles; Oslo; Porto; Praga; Quito; Sydney; São Francisco; Toronto; Vancouver; Viena
+>e Alexandria; Argel; Atlanta; Baltimore; Bilbao; Bucareste; Calcutá; Cidade do Panamá; Filadélfia; Frankfurt; Glasgow; Guadalajara; Gênova; Hamburgo; Hanói; Helsinque; Hiroshima; Jacarta; Kiev; Kuala Lumpur; Kyoto; Lagos; Lausana; Lyon; Marselha; Meca; Medellín; Minsk; Nagoia; Osaka; Pyongyang; Riade; San Juan; Santo Domingo; Sevilha; São Petersburgo; Sófia; Taipé; Teerã; Turim; Valparaíso; Valência; Varsóvia; Wuhan; Yokohama
+ge_cidadeseuropa
+>e Alexandria; Antuérpia; Basileia; Braga; Bristol; Bruges; Coimbra; Cracóvia; Donetsk; Dortmund; Dresden; Düsseldorf; Estrasburgo; Faro; Lausana; Leeds; Leicester; Leipzig; Odessa; Palermo; Parma; Pádua; Salamanca; Santiago de Compostela; Siena; Southampton; Stuttgart; Toulouse
+ge_cidadesasia
+>e Fukushima; Nazaré; Trípoli; Wuhan
+ge_cidadesamsul
+>e San Juan
+ge_cidadesamnorte
+>r Hollywood; La Paz; Manchester
+>e Anchorage; Austin; Baltimore; Birmingham; Bristol; Cambridge; Cleveland; Córdoba; Jacksonville; Kansas City; Memphis; Milwaukee; Nashville; Nassau; Oklahoma City; Pittsburgh; Sacramento; Salt Lake City; San Antonio; San Juan; São Petersburgo; Tampa
+am_cidade
+>r Belo Horizonte; Belém; Fortaleza; Hollywood; Porto Alegre; Salvador
+>e Anchorage; Antuérpia; Austin; Baltimore; Basileia; Braga; Brisbane; Bristol; Bruges; Calcutá; Cleveland; Coimbra; Cracóvia; Dortmund; Dresden; Düsseldorf; Estrasburgo; Faro; Fukushima; Jacksonville; Kansas City; Kobe; Leeds; Leicester; Leipzig; Liubliana; Malé; Meca; Medina; Melbourne; Memphis; Milwaukee; Nagasaki; Nashville; Nazaré; Odessa; Oklahoma City; Palermo; Parma; Pittsburgh; Pádua; Riga; Sacramento; Salamanca; Salt Lake City; San Antonio; Santiago de Compostela; Siena; Stuttgart; Taipé; Tallinn; Tampa; Tel Aviv; Toulouse; Vilnius; Wuhan
+africa
+>e Guiné; Guiné Equatorial; República Centro-Africana; Togo
+ge_europa
+>r Hungria; Romênia
+>e Albânia; Andorra; Armênia; Azerbaijão; Bielorrússia; Bulgária; Bósnia e Herzegovina; Cazaquistão; Chipre; Eslováquia; Eslovênia; Estônia; Geórgia; Letônia; Lituânia; Luxemburgo; Macedônia do Norte; Malta; Moldávia; Montenegro; Mônaco; País de Gales; San Marino; Sérvia
+ge_asia
+>e Armênia; Azerbaijão; Bangladesh; Camboja; Cazaquistão; Chipre; Geórgia; Iêmen; Jordânia; Kuwait; Sri Lanka; Timor-Leste
+ge_americas
+>e Bahamas; Barbados; Guiana; Guiana Francesa; Suriname; Trinidad e Tobago
+ge_ingles
+>r Camarões
+>e Barbados; Fiji; Guiana; Namíbia; Papua-Nova Guiné; Ruanda; Sudão; Tanzânia; Trinidad e Tobago; Uganda; Zimbábue; Zâmbia
+ge_frances
+>e Guiné; Guiné Equatorial; Mali; República Centro-Africana; Togo
+ge_semmar
+>e Armênia; Azerbaijão; Macedônia do Norte; Mali; Moldávia; República Centro-Africana
+ge_rei
+>r Jamaica
+>e Andorra; Bahamas; Malásia; Papua-Nova Guiné; País de Gales
+ge_bandestrela
+>r Angola
+>e Azerbaijão; Bósnia e Herzegovina; Cabo Verde; Etiópia; Guiné Equatorial; Guiné-Bissau; Jordânia; Líbia; Moçambique; Papua-Nova Guiné; República Democrática do Congo; Somália; Suriname; São Tomé e Príncipe; Timor-Leste; Togo; Zimbábue
+ge_bandsollua
+>r Equador
+>e Mongólia; Namíbia; Nepal; Ruanda; Taiwan
+ge_bandtres
+>r Camarões; Canadá; Croácia; Equador; Senegal; Venezuela
+>e Andorra; Barbados; Costa do Marfim; El Salvador; Eslováquia; Eslovênia; Etiópia; Gana; Guatemala; Guiné; Honduras; Iraque; Irã; Letônia; Líbano; Líbia; Mali; Moldávia; Mongólia; Nicarágua; Quênia; Ruanda; Sudão; Sérvia; Síria
+ge_semcopa
+>r Angola; Bolívia; Canadá; China; Cuba; Egito; Escócia; Grécia; Hungria; Irlanda; Israel; Jamaica; Noruega; Romênia; Rússia; Turquia; Ucrânia; Áustria
+>e Argélia; Bulgária; Bósnia e Herzegovina; Cabo Verde; Catar; Coreia do Norte; Costa do Marfim; El Salvador; Emirados Árabes Unidos; Eslováquia; Eslovênia; Haiti; Honduras; Iraque; Irã; Islândia; Jordânia; Kuwait; Nova Zelândia; Panamá; País de Gales; Togo; Trinidad e Tobago; Tunísia
+ge_nomecomposto
+>e Guiné-Bissau; Macedônia do Norte; País de Gales; República Centro-Africana; República Democrática do Congo; São Tomé e Príncipe; Timor-Leste
+mx_ilhapais
+>e Porto Rico
+am_pais
+>e Guiné; Guiné Equatorial; País de Gales; República Centro-Africana; Togo
+am_ator
+>r Andrew Garfield; Ben Stiller; Daniel Craig; Jack Black; Jason Statham; John Cena; Kate Winslet; Orlando Bloom; Sean Connery; Tobey Maguire; Zac Efron
+>e Alain Delon; Alan Rickman; Alec Baldwin; Amanda Seyfried; Amber Heard; Amy Adams; Anna Kendrick; Ashton Kutcher; Bella Thorne; Bill Cosby; Bill Murray; Blake Lively; Brendan Fraser; Brigitte Bardot; Bryan Cranston; Carrie Fisher; Chadwick Boseman; Charlie Sheen; Charlize Theron; Christina Ricci; Christoph Waltz; Christopher Reeve; Cillian Murphy; Colin Firth; Courteney Cox; Dakota Fanning; Dakota Johnson; Danny DeVito; Dean Martin; Demi Moore; Dove Cameron; Eddie Redmayne; Edward Norton; Elijah Wood; Elizabeth Olsen; Emilia Clarke; Emily Blunt; Emma Roberts; Emma Thompson; Eva Longoria; Eva Mendes; Ewan McGregor; Gary Oldman; Glenn Close; Greta Garbo; Halle Berry; Helena Bonham Carter; Henry Cavill; Hilary Duff; Hilary Swank; Hugh Grant; Hugh Laurie; Humphrey Bogart; Ian McKellen; Idris Elba; Ingrid Bergman; Jake Gyllenhaal; James Franco; Jamie Foxx; Jamie Lee Curtis; Jared Leto; Jean Reno; Jeff Goldblum; Jennifer Connelly; Jennifer Garner; Jeremy Renner; Jessica Chastain; Jodie Foster; Joey King; Jude Law; Judi Dench; Julie Andrews; Kaley Cuoco; Kate Hudson; Kathy Bates; Katie Holmes; Keira Knightley; Kevin Costner; Kevin Spacey; Kristen Bell; Kurt Russell; Leslie Nielsen; Liam Neeson; Lily Collins; Lindsay Lohan; Lisa Kudrow; Lucy Liu; Macaulay Culkin; Maggie Smith; Marion Cotillard; Marlene Dietrich; Matt LeBlanc; Matthew McConaughey; Matthew Perry; Meg Ryan; Michael Caine; Michael J. Fox; Michelle Pfeiffer; Michelle Rodriguez; Mike Myers; Monica Bellucci; Naomi Watts; Nina Dobrev; Owen Wilson; Patrick Swayze; Peter Dinklage; Pierce Brosnan; Rachel McAdams; Rami Malek; Renée Zellweger; Richard Gere; Robert Redford; Roberto Benigni; Roger Moore; Rupert Grint; Russell Crowe; Sarah Jessica Parker; Sharon Stone; Shia LaBeouf; Shirley Temple; Sigourney Weaver; Sophia Loren; Sydney Sweeney; Tom Hardy; Tom Hiddleston; Tommy Lee Jones; Uma Thurman; Val Kilmer; Vanessa Hudgens; Viggo Mortensen; Whoopi Goldberg; Will Ferrell; Willem Dafoe; Winona Ryder; Woody Harrelson; Zooey Deschanel
+nobel
+>e Fritz Haber; James Chadwick; Louis de Broglie; Max Born; Max Planck; Otto Hahn; Peter Higgs; Rita Levi-Montalcini; Roger Penrose; Santiago Ramón y Cajal; Tu Youyou; Wolfgang Pauli
+filosofos
+>e Avicena; Bertrand Russell; Demócrito; Giordano Bruno; Hipátia; Jeremy Bentham; John Stuart Mill; Mary Wollstonecraft; Noam Chomsky; Parmênides; Slavoj Žižek; Tales de Mileto; Theodor W. Adorno; Walter Benjamin
+mx_pensador_social
+>e Erich Fromm; Heródoto
+elementos
+>r Boro; Bromo; Bário; Césio; Rádio
+>e Antimônio; Arsênio; Berílio; Bismuto; Cobalto; Cromo; Cádmio; Escândio; Estrôncio; Frâncio; Germânio; Gálio; Lantânio; Manganês; Nióbio; Paládio; Polônio; Rubídio; Selênio; Tungstênio; Tório; Vanádio; Xenônio; Zircônio
+constelacoes
+>r Baleia; Golfinho; Serpente; Triângulo
+>e Bússola; Camaleão; Corvo; Escudo; Flecha; Girafa; Lagarto; Lebre; Lince; Microscópio; Raposa; Relógio; Telescópio; Tucano; Unicórnio; Vela
+ci_doencas
+>r Anemia; Caspa; Catarata; Hemorroida; Insônia; Miopia; Piolho; Verruga
+>e Daltonismo; Esclerose múltipla; Gastroenterite; Glaucoma; Psoríase; Vitiligo
+orgaos
+>e Cerebelo; Hipófise; Medula espinhal; Medula óssea; Placenta; Reto; Uretra
+ci_corpoexterno
+>r Canela; Dedo indicador; Dedo médio; Garganta; Mandíbula; Pupila; Pálpebra
+>e Pomo de adão
+am_corpo
+>r Canela; Dedo indicador; Dedo médio; Pálpebra
+>e Bigorna; Hipotálamo; Hipófise; Martelo; Medula óssea; Nervo; Placenta; Pomo de adão; Reto; Uretra
+ci_nutrientes
+>r Amido; Cobre; Flúor; Lactose
+>e Aminoácido; Cobalto; Cromo; Frutose; Manganês; Sacarose
+ci_especialidades
+>r Acupuntura; Homeopatia
+>e Patologia
+ci_remedios
+>r Penicilina
+>e Lítio
+ci_vacinas
+>r Cólera
+>e Antraz; Febre tifoide; Mpox
+ci_exames
+>r Insulina; Vitamina D
+>e Cálcio; Potássio; Sódio; Testosterona; Ureia
+ci_sintomas
+>r Alucinação; Soluço
+ci_medicos
+>e Anton Tchekhov; Arthur Conan Doyle; Jacques Lacan
+ci_biologos
+>e Aristóteles
+ci_plantasmed
+>e Alcachofra; Cravo-da-índia
+co_formas
+>r Triângulo equilátero; Triângulo retângulo
+>e Parábola
+mx_matematico
+>e Charles Babbage; Eratóstenes; George Boole
+mx_energia
+>r Urânio
+>e Antimatéria
+mx_pc_peca
+>r Disquete; Modem
+mx_extensao
+>r PHP; SQL
+mx_espaco_coisa
+>r Plutão
+>e Nebulosa de Órion; Titã
+ci_unidades
+>r Acre
+>e Elétron-volt; Parsec; Unidade astronômica
+am_materia
+>r Anatomia; Artes Visuais; Geologia; Teologia; Trigonometria
+>e Antropologia; Arqueologia; Biotecnologia; Caligrafia; Cartografia; Ciência Política; Engenharia de Software; Linguística; Lógica; Meteorologia; Oceanografia; Paleontologia; Radiologia; Retórica; Topografia
+am_planta
+>r Couve-flor; Grão-de-bico
+olimpicos
+>r Caratê; Críquete; Esqui; Hóquei no gelo
+>e Biatlo
+mx_termo_futebol
+>r Zagueiro
+mx_copa_mundo
+>r Shakira
+es_timesbr
+>e Treze
+es_jogadoresbr
+>e Branco; Elias; Grafite; Jonas; Leo; Leão; Viola
+es_craques
+>r Fernando Torres
+>e Bobby Charlton; David Villa; George Best; Xabi Alonso
+es_timeseuropa
+>r Eintracht Frankfurt
+>e Bari; Borussia Mönchengladbach; Bournemouth; Brighton; Cagliari; Como; Empoli; Getafe; Girona; Hamburgo; Lecce; Leeds; Lille; Mainz; Middlesbrough; Montpellier; Monza; Málaga; Nantes; Nice; Norwich; Palermo; Parma; Rennes; Saint-Étienne; Southampton; Sunderland; Toulouse; Verona; Wolfsburg; Wolverhampton
+es_exercicios
+>r Remo
+es_tenistas
+>e Anna Kournikova
+am_esportista
+>r Fernando Torres
+>e Anna Kournikova; Bobby Charlton; Branco; David Villa; Elias; George Best; Grafite; Jonas; Leo; Leão; Viola; Xabi Alonso
+am_time
+>r Eintracht Frankfurt
+>e Bari; Borussia Mönchengladbach; Bournemouth; Brighton; Cagliari; Como; Empoli; Getafe; Girona; Hamburgo; Lecce; Leeds; Lille; Mainz; Middlesbrough; Montpellier; Monza; Málaga; Nantes; Nice; Norwich; Palermo; Parma; Rennes; Saint-Étienne; Southampton; Sunderland; Toulouse; Treze; Verona; Wolfsburg; Wolverhampton
+pintores
+>e Albrecht Dürer; Amedeo Modigliani; Francis Bacon; Georges Braque; Georgia O'Keeffe; Hieronymus Bosch; Jan van Eyck; Paul Klee; Tintoretto; William Turner
+hi_herois_gregos
+>e Castor
+hi_papas
+>e Constantino
+hi_antigo_test
+>e Rainha de Sabá
+hi_novo_test
+>e Apolo; Tito
+hi_imperios
+>e Dinastia Han; Dinastia Ming; Dinastia Qing; Império Austríaco
+hi_guerras
+>e Guerra do Iraque
+mx_escritor_mundo
+>e Aldous Huxley; Bertolt Brecht; Charlotte Brontë; Chimamanda Ngozi Adichie; Emily Brontë; Emily Dickinson; F. Scott Fitzgerald; H. P. Lovecraft; Han Kang; Herman Melville; Hermann Hesse; Isaac Asimov; Jean-Paul Sartre; Kazuo Ishiguro; Lewis Carroll; Marcel Proust; Philip K. Dick; Ray Bradbury; Roald Dahl; Salman Rushdie; Samuel Beckett; Simone de Beauvoir; Sylvia Plath; Thomas Mann; Toni Morrison; Umberto Eco; Vladimir Nabokov; William Faulkner
+mx_presidente_eua
+>e Andrew Johnson; Herbert Hoover; John Quincy Adams; William McKinley
+mx_revolucao
+>e Revolução de Outubro
+mx_diretor
+>e François Truffaut; Jean-Luc Godard; Roman Polanski
+mx_arquiteto
+>e Gustave Eiffel
+mx_guerra_fria
+>r Papa João Paulo II
+>e Ho Chi Minh; Lech Wałęsa; Tito
+mx_general
+>e Ariel Sharon; Clóvis; Emiliano Zapata; Espártaco; Hamurabi; Shaka Zulu; Trajano; Vlad, o Empalador
+mx_idade_media
+>e Macbeth; Zheng He
+mx_pers_shakespeare
+>r Joana d'Arc
+>e Péricles
+rock
+>e Boston; Fresno; Interpol; Motörhead; Toto
+mu_divas
+>r Cher; Pink; Tina Turner
+>e Alanis Morissette; Alicia Keys; Björk; Hilary Duff; Janet Jackson; Kelly Clarkson; Kylie Minogue; Nelly Furtado; Vanessa Hudgens; Zendaya
+mu_popmasc
+>r Elvis Presley
+mu_latino
+>r Jennifer Lopez
+mu_anos2000
+>r Jennifer Lopez; Katy Perry; Lady Gaga; Madonna; Mariah Carey; Miley Cyrus; Pink; Taylor Swift
+>e Enrique Iglesias; Hilary Duff; Kylie Minogue; Lindsay Lohan; Paramore
+mu_rockinrio
+>r Avril Lavigne; Bruno Mars; Demi Lovato; Lulu Santos; Mariah Carey; Prince; Stevie Wonder; Taylor Swift
+>e Alicia Keys; Bruce Springsteen; George Michael; Motörhead; Nightwish
+mu_opera
+>e Romeu e Julieta
+mu_reggae
+>e SOJA
+am_musico
+>r Cher; Elvis Presley; Pink; Stevie Wonder; Tina Turner
+>e Alanis Morissette; Alicia Keys; Björk; Boston; Bruce Springsteen; Hilary Duff; Interpol; Janet Jackson; João Bosco; Kelly Clarkson; Kylie Minogue; Lindsay Lohan; Maysa; Nightwish; SOJA; Toto; Vanessa Hudgens; Zendaya
+anime
+>r Doraemon
+series
+>r Arquivo X; Batman; Harry Potter; Sherlock Holmes
+games
+>r Euro Truck Simulator; Left 4 Dead
+>e Europa Universalis; Hearts of Iron
+anos80
+>r Jesus
+anos90
+>r Anna Karenina; Os Três Mosqueteiros; The X-Files
+>e A Vida é Bela; Malcolm X; Selena
+mx_fantasia
+>r Banana; Hambúrguer; Papai Noel; Pizza; Árvore de Natal
+>e Jason
+am_filme
+>r Anna Karenina; As Aventuras de Tintim; Blade Runner; Django; Jesus; Mad Max; Os Miseráveis; Os Três Mosqueteiros; The X-Files
+>e A Caça; A Vida é Bela; Austrália; Chocolate; Malcolm X; Selena; Steve Jobs
+am_persdesenho
+>r Fred; Medusa; Robin Hood; Thor
+>e Afrodite; Esmeralda
+am_jogo
+>r Euro Truck Simulator; Left 4 Dead
+>e Europa Universalis; Hearts of Iron
+am_seriedesenho
+>r Arquivo X; Harry Potter; Sherlock Holmes
+
+# ---- 24/12: raridade: coisas do dia a dia que saíam MÍTICA ou mais
+cm_pizza
+>r Doce de leite; Quatro estações; Tomate seco
+cm_pastel
+>r Quatro queijos; Carne de sol; Morango com chocolate; Chocolate branco; Pizza de frango
+cm_nordeste
+>r Bolo de milho; Tapioca de coco; Feijão de corda
+cm_junina
+>r Doce de leite; Bolo de amendoim; Chocolate quente
+cm_natal
+>r Chocolate quente
+>e Vinho quente; Pão de mel; Arroz à grega
+cm_feijoada
+>r Pimenta-do-reino; Cheiro-verde
+>e Joelho de porco; Pele de porco
+cm_churrasco
+>r Sal grosso; Coração de boi
+cm_festainfantil
+>r Bala de coco; Pão de mel
+co_vendepraia
+>r Cachorro-quente; Cadeira de praia; Saída de praia
+co_circo
+>r Maçã do amor; Cachorro-quente
+co_praia
+>r Castelo de areia; Rede de vôlei
+co_mochila
+>r Guarda-chuva
+co_saladeaula
+>r Dever de casa; Lista de presença; Caixa de som
+co_hospital
+>r Bolsa de sangue; Banco de sangue
+co_salao
+>r Corte de cabelo
+co_banheiro
+>r Pano de chão
+co_acessorios
+>r Meia-calça
+co_escritorio
+>r Cartão de visita
+co_comodos
+>r Quarto do bebê; Cozinha americana; Sala de jogos
+>e Sala de música; Quarto de empregada; Sala de cinema
+co_documentos
+>r Porte de arma
+co_tomada
+>r Bicicleta elétrica
+>e Máquina de pão; Máquina de gelo
+mx_bolo
+>r Bolo de amendoim; Bolo de maracujá; Bolo gelado; Mil-folhas
+>e Bolo de mel; Bolo de café; Bolo de tapioca; Bolo de abóbora
+mx_padaria
+>r Pão de mel; Pão de milho; Pão de coco; Mil-folhas; Bomba de chocolate
+mx_inverno
+>r Meia-calça; Leite quente; Café quente
+>e Saco de dormir
+mx_rodas
+>r Carro de polícia; Carro-forte
+>e Carro de boi
+mx_pirata_coisa
+>r Navio fantasma; Bandeira negra
+mx_castelo
+>r Passagem secreta
+mx_branco
+>r Sal grosso; Cavalo branco; Tigre-branco
+mx_azul
+>r Azul-marinho; Queijo azul
+>e Bandeira da Argentina; Bandeira de Israel; Fusca azul; Carteira de trabalho
+mx_biblioteca
+>r Código de barras; Clube do livro; Seção infantil; Jornal antigo
+mx_cinema_coisa
+>r Meia-entrada; Pré-estreia
+mx_marrom
+>r Café com leite
+mx_shopping
+>r Loja de presentes; Loja de games; Escada
+mx_comprido
+>r Vestido de noiva
+mx_floresta
+>r Pau-brasil
+mx_ingrediente_bolo
+>r Fermento biológico
+mx_cresce
+>r Massa de bolo; Fermento biológico
+mx_coleciona
+>r Carro antigo; Máquina de escrever; Rádio antigo
+mx_faz_bem
+>r Banho quente
+mx_museu_tem
+>r Noite no Museu
+mx_acalma
+>r Contar até dez
+mx_engorda
+>r Batata
+mx_estoura
+>r Plástico
+mx_apresentador
+>r Ana Maria
+mx_preto
+>r Pantera
+mx_voa
+>r Dente-de-leão
+mx_enorme
+>e Bandeira gigante
+co_barulho
+>r Língua de sogra
+co_pecascarro
+>r Pisca; Tapete
+>e Bomba de combustível; Conta-giros
+co_brincadeiras
+>r Imagem e ação; Futebol de rua; Pular
+bi_flores
+>e Rosa-do-deserto; Coroa-de-cristo; Bico-de-papagaio
+bi_repteis
+>r Cobra-rei
+cobras
+>r Cobra-rei
+antartida
+>r Estrela-do-mar
+am_animal
+>r Estrela-do-mar; Cobra-rei; Rola
+am_lugar
+>r Pronto-socorro; Casa de câmbio; Loja de tecidos; Receita Federal
+>e Centro de convenções; Santa Casa; Depósito de bebidas; Junta militar
+am_presente
+>r Relógio de parede; Kit de ferramentas; Uniforme de time
+>e Caixa de música; Globo de neve; Jogo de chá; Jogo de taças
+am_rua
+>r Árvore de Natal; Feira livre; Carro de som; Bloco de carnaval; Cerca elétrica
+>e Carro-forte; Posto policial; Relógio de rua; Mesa de xadrez
+am_viagem
+>r Guarda-sol; Cadeira de praia; Ferro de passar
+>e Receita médica; Máscara de dormir; Capa de mala; Autorização de viagem
+am_hobby
+>r Aprender idiomas; Produzir música
+>e Fazer velas; Fazer cerveja; Café especial
+am_casa
+>r Sofá-cama; Sala de jogos; Quarto do bebê; Cozinha americana
+>e Bicicleta elétrica; Guarda-louça; Ilha de cozinha; Serra circular; Chave de roda
+moveis
+>r Sofá-cama; Porta-revistas
+>e Banco de piano; Banco de jardim; Ilha de cozinha; Guarda-louça
+transportes
+>r Trem-bala
+>e Carro de boi; Pau de arara
+sorvete
+>r Algodão-doce
+>e Doce de abóbora; Chá verde
 `;
 BANCO_CARGA.etapa(function* varredura(){   // 23/12: era (function(){ ... })(); virou etapa pra não travar a tela (ver js/perguntas.js)
   const nkC = BANCO_CARGA.chaves || new Map(), nk = s => { s = String(s); let r = nkC.get(s); if (r === undefined) { r = s.toLowerCase().replace(/\+\+/g, "pp").replace(/#/g, "sharp"); if (/[^\x00-\x7f]/.test(r)) r = r.normalize("NFD").replace(/[̀-ͯ]/g, ""); if (r.indexOf("(") >= 0) r = r.replace(/\(.*?\)/g, ""); r = r.replace(/[^a-z0-9]/g, ""); nkC.set(s, r); } return r; };
@@ -1897,14 +2614,14 @@ BANCO_CARGA.etapa(function* varredura(){   // 23/12: era (function(){ ... })(); 
     const w = abre(Q), ps = partes(s), it = ps.map(p => acha(w, p)).find(Boolean);
     if (it) { const novos = s.replace(/^~/, "").split("|").filter(p => { const k = nk(p.replace(/^=/, "")); return k && !w.chave.has(k); });
       if (novos.length) { it.s += "|" + novos.join("|"); novos.forEach(p => w.chave.set(nk(p.replace(/^=/, "")), it)); info.apelido++; }
-      if (!soNovas && T.indexOf(t) < T.indexOf(it.t)) { it.t = t; return "baixou"; } return "ja"; }
+      if ((!soNovas || baixa) && T.indexOf(t) < T.indexOf(it.t)) { it.t = t; return "baixou"; } return "ja"; }
     const novo = { s, t }; w.itens.push(novo); const k0 = nk(ps[0]); if (k0 && !w.nome.has(k0)) w.nome.set(k0, novo);
     ps.forEach(p => { const k = nk(p); if (k && !w.chave.has(k)) w.chave.set(k, novo); }); return "novo"; }
   function espalha(id, s, t){
     (juntasDe[id] || []).forEach(([jid, sobe]) => { const J = porId.get(jid); if (J) { poe(J, s, T[Math.min(TETO_J, T.indexOf(t) + sobe)]); info.juntas++; } });
     const k = nk(partes(s)[0]).replace(/^(o|a|os|as|um|uma|the)(?=[a-z]{3})/, "");
     [id + "_l_" + k[0], id + "_l2_" + k.slice(0, 2)].forEach(sid => { const S = porId.get(sid); if (S) { poe(S, s, t); info.stop++; } }); }
-  let Q = null, id = "", soNovas = false;   // 20/12: depois da linha "@so-novas", resposta que já existe fica com a raridade que tinha
+  let Q = null, id = "", soNovas = false, baixa = false;   // 20/12: depois da linha "@so-novas", resposta que já existe fica com a raridade que tinha
   for (let linha of ((typeof WIKIDATA_TXT === "string" ? WIKIDATA_TXT + "\n" : "") + String(VARREDURA_TXT)).split("\n")) { yield; linha = linha.trim(); if (!linha || linha.startsWith("#")) continue;
     const m = /^([+>])([crelmu])\s+(.*)$/.exec(linha);
     if (linha === "@so-novas") { soNovas = true; continue; }
@@ -1913,8 +2630,9 @@ BANCO_CARGA.etapa(function* varredura(){   // 23/12: era (function(){ ... })(); 
     const t = m[2], itens = m[3].split(";").map(x => x.trim()).filter(Boolean);
     itens.forEach(s => {
       if (m[1] === "+") { const r = poe(Q, s, t); r === "novo" ? info.add++ : r === "baixou" ? info.mov++ : info.ja++; espalha(id, s, t); }
+      // 24/12: a raridade corrigida vale também nas amplas e nas "Com a letra X", mesmo depois do @so-novas
       else { const it = acha(abre(Q), s); if (!it) { info.semMover.push(id + ": " + s); return; }
-        if (it.t !== t) { it.t = t; info.mov++; espalha(id, it.s, t); } }
+        if (it.t !== t) { it.t = t; info.mov++; baixa = true; espalha(id, it.s, t); baixa = false; } }
     });
   }
   // "uma cidade do mundo": as cidades do Brasil não estavam na lista (Curitiba, Manaus, Natal... eram recusadas). Entram as 300 maiores, pela ordem de tamanho.
