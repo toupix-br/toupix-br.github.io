@@ -720,8 +720,9 @@
   }
   function montaJ() {   // (re)desenha a sala na tela de agora e põe cada um no seu lugar
     const A = window.MASM_ARTE.ctx(W, H), lay = layout(W, H, J.jog.length);
-    J.A = A; J.lay = lay; J.C = window.MASM_ARTE.cenario(A, lay, J.sala, J.andar, { cores: OP.cores, tr: OP.tr, extras: OP.extras, soMeio: !!(J.chefe && J.chefe.mesa) });
-    J.V = window.MASM_VIDA ? window.MASM_VIDA.cria(A, J.C, J.sala, OP.reduz) : null;
+    const lugar = J.chefe && J.chefe.mesa && window.MASM_LUGAR ? window.MASM_LUGAR.cenario(A, lay, window.MASM_CHEFE.doAndar(J.andar, J.chefe.tipo).id) : null;   // 24/12 (pedido dele): cada chefão luta no lugar dele
+    J.A = A; J.lay = lay; J.C = lugar || window.MASM_ARTE.cenario(A, lay, J.sala, J.andar, { cores: OP.cores, tr: OP.tr, extras: OP.extras, soMeio: !!(J.chefe && J.chefe.mesa) });
+    J.V = window.MASM_VIDA && !lugar ? window.MASM_VIDA.cria(A, J.C, J.sala, OP.reduz) : null;
     if (J.chefe && J.chefe.mesa) { lay.desce = Math.round(lay.fila[0].escala * 0.2); lay.fila.forEach(f => { f.escala = Math.min(f.escala, Math.max(56, Math.round(f.escala * 0.78))); }); }   // a turma um pouco menor, pro tamanho dos chefões aparecer
     if (J.chefe && J.chefe.mesa && W > H) abreRoda(lay);
     J.jog.forEach((j, i) => { const f = lay.fila[i]; j.casa = f; j.escala = j.vivo ? f.escala : Math.round(f.escala * 0.55); j.y = j.vivo ? f.y : Math.round(f.y - f.escala * 0.35); if (j.x == null) j.x = f.x; });
@@ -853,10 +854,10 @@
     if (J.V) window.MASM_VIDA.passo(J.V, dt, J.jog.filter(j => j.vivo).map(j => ({ x: j.x, y: j.y, correndo: j.correndo })));
     const eu = J.jog.find(j => j.eu); J.cam += ((eu ? (eu.x - W / 2) / W : 0) - J.cam) * Math.min(1, dt * 2);
     g.clearRect(0, 0, W, H);
-    g.drawImage(C.fundo, -Math.round(W * (0.05 + J.cam * 0.08)), 0); g.drawImage(C.meio, 0, 0);
+    if (C.fundo) g.drawImage(C.fundo, -Math.round(W * (0.05 + J.cam * 0.08)), 0); g.drawImage(C.meio, 0, 0); if (C.lugar) { C.lugar(g, agora, reduz); window.MASM_ARTE.bandeira(g, A, J.lay, J.andar, OP.tr); }
     // portas: lotando → lotada; no passa, as de quem foi abrem
     const P2 = J.passa;
-    Lp.forEach((p, i) => {
+    if (!C.lugar) Lp.forEach((p, i) => {
       if (P2 && P2.abrem[i] != null && fp != null) { const fa = Math.min(1, fp / 0.35); window.MASM_ARTE.porta(g, A, p, i, "abrindo", fa, OP.cores);
         return; }
       if (J.portas[i] === "lotando") { const f = (agora - J.portaT[i]) / LOTA_MS; if (f >= 1) J.portas[i] = "lotada"; else { window.MASM_ARTE.porta(g, A, p, i, "lotando", f, OP.cores); return; } }
@@ -882,14 +883,14 @@
       if (gol < 0.45 && j.eu) golpeVoando(g, x, pe - alt * 0.55, alt, gol / 0.45);
     });
     if (J.V) window.MASM_VIDA.luz(g, J.V, agora, J.jog.filter(j => j.vivo && !(P2 && j.entra != null)).map(j => ({ x: j.x, y: j.y - j.escala * 0.7 })), J.chefe ? chefeCaixa().vao * 0.75 : 0);
-    if (P2 && fp != null) Lp.forEach((p, i) => { const cor = P2.abrem[i]; if (!cor) return; const fa = Math.min(1, fp / 0.35);   // luz da raridade saindo da porta aberta
+    if (P2 && fp != null && !C.lugar) Lp.forEach((p, i) => { const cor = P2.abrem[i]; if (!cor) return; const fa = Math.min(1, fp / 0.35);   // luz da raridade saindo da porta aberta
       g.save(); g.globalCompositeOperation = "lighter"; g.fillStyle = cor; const fx = arco(p.w, p.h, 3 * P);
       fx.forEach(([y, x0, x1]) => { const t = y / p.h, cx = (x0 + x1) / 2, mw = (x1 - x0) * (0.45 + 0.55 * t); g.globalAlpha = fa * (0.04 + 0.2 * t * t); g.fillRect(Math.round(p.x + cx - mw / 2), p.y + y, Math.round(mw), P); });
       for (let k = 0; k < 10; k++) { const sx = p.x + p.w * (0.15 + 0.7 * sorte(k, i + 9)), sy = p.y + p.h * (1 - ((fp * 1.6 + sorte(k, i + 19)) % 1) * 0.85); g.globalAlpha = fa * 0.8; g.fillRect(q(sx), q(sy), P, P); }
       g.globalAlpha = 0.12 * fa; for (let y = p.y + p.h; y < Math.min(H, p.y + p.h + p.h * 0.5); y += P) { const t = (y - p.y - p.h) / (p.h * 0.5), w = p.w * (1 + t * 0.8); g.globalAlpha = 0.14 * fa * (1 - t); g.fillRect(Math.round(p.x + p.w / 2 - w / 2), y, Math.round(w), P); }
       g.restore(); });
     C.luzes.forEach((l, i) => (J.chefe && Math.abs(l.x - W / 2) < chefeCaixa().vao * 0.75) || window.MASM_ARTE.fogo(g, A, l, reduz ? 0 : agora, i));
-    g.drawImage(C.frente, Math.round(-J.cam * W * 0.02), 0);
+    if (C.frente) g.drawImage(C.frente, Math.round(-J.cam * W * 0.02), 0);
     // nomes (só de quem está no seu lugar), setinha dourada no eu, balões
     if (!P2) J.jog.forEach(j => {
       if (j.vivo && Math.abs(j.x - j.casa.x) < 3 && j.nome) placa(g, j);
