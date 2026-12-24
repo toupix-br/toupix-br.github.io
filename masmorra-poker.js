@@ -30,10 +30,13 @@
     L.forEach(u => { n[u] = (n[u] | 0) + 1; }); return { al: L, mk: n };
   }
   /* CAÇA-NÍQUEIS: a cada ROLETA_CADA chefões vencidos. A roleta mostra 3 itens, a sala vota e o mais votado vale pra todo mundo. Só vale dentro da partida (não tem nada a ver com moedas).
-     escudo = segura a próxima perda de vidas (fica até usar, no máximo 2) · vida = +1 ❤ · até a próxima roleta: veneno = tira VENENO da vida do chefão por rodada,
+     escudo = segura a próxima perda de vidas (fica até usar, no máximo 2) · vida = +1 ❤ · fenix = quem ia cair fica com 1 ❤ (fica até usar) · bomba = o próximo chefão já chega sem BOMBA da vida dele
+     até a próxima roleta: tempo = TEMPO segundos a mais por rodada · trevo = as COMUNS da pessoa viram RARAS · coroa = o combo multiplica COROA a mais · calice = +1 ❤ a cada chefão vencido
+     gelo = o chefão não ataca na 1ª rodada · veneno = tira VENENO da vida do chefão por rodada,
      forca = as cartas da pessoa batem 50% mais, carta = 1 carta a mais por rodada */
-  const ROLETA_CADA = 2, ITENS = ["escudo", "veneno", "forca", "carta", "vida"], OPCOES = 3, VENENO = 0.1, FORCA = 1.5;
-  const item = (m, u, k) => ((m.it || {})[u] || {})[k] | 0;
+  const ROLETA_CADA = 2, ITENS = ["escudo", "veneno", "forca", "carta", "vida", "tempo", "trevo", "coroa", "bomba", "calice", "gelo", "fenix"], OPCOES = 3, VENENO = 0.1, FORCA = 1.5, TEMPO = 8, COROA = 1, BOMBA = 0.3;
+  const SO_VIDAS = ["escudo", "vida", "calice", "gelo", "fenix"];   // não servem pra nada com vidas infinitas
+  const item = (m, u, k) => ((m.it || {})[u] || {})[k] | 0, alguem = (m, k) => Object.keys(m.it || {}).some(u => item(m, u, k));   // alguem = o item vale pra mesa toda (todo mundo da sala ganha junto)
 
   /* PODER DE CADA CHEFÃO (24/12, pedido do quito): uma regra só dele, que vale a luta inteira. Vai em game.m.po (o id do chefão). Os textos ficam no js/masmorra-mesa.js (PODER_TXT).
      hp = multiplica a vida dele, pra luta durar o mesmo que as outras (acertado por simulação); quem tira uma carta por pessoa tem menos vida em sala grande, onde cada um joga só 2. O resto é o que muda:
@@ -48,10 +51,13 @@
     pegrande: { hp: 0.8, gelo: 1 }, chupacabra: { hp: 0.85, bebe: 1 }, mula: { hp: 1, tela: "pergunta" }, boitata: { hp: 0.8, tela: "digita" }, cuca: { hp: 1.6, troca: 1 }, corposeco: { hp: 0.72, volta: 0.25 }, esfinge: { hp: 0.9, tela: "enigma" } };
   const TROCADO = [40, 32, 25, 20, 15, 10], NADA = {};   // na Cuca: o dano de COMUM a ULTRA
   const poder = m => (m && PODER[m.po]) || NADA;
-  const furiaDe = m => poder(m).furia || FURIA, lutaMs = m => (poder(m).seg || LUTA_MS / 1000) * 1000;
+  const furiaDe = m => poder(m).furia || FURIA, lutaMs = m => ((poder(m).seg || LUTA_MS / 1000) + (alguem(m, "tempo") ? TEMPO : 0)) * 1000;
   const sorteiaPx = (P, rnd) => P.gelo ? Math.floor(rnd() * 4) : P.pede ? 1 + Math.floor(rnd() * 3) : null;   // nunca uma rara demais
   const minimo = n => Math.ceil(n * cota(n) / 2);
   const cotaDe = (m, u) => Math.max(1, (m.n || 2) - (poder(m).menos || 0)) + (item(m, u, "carta") ? 1 : 0);
+
+  const sobe = (m, u, t) => t === 0 && item(m, u, "trevo") && !poder(m).troca ? 1 : t;   // o TREVO; na Cuca não vale, porque lá a COMUM é a mais forte
+  const frio = m => m.rd === 1 && alguem(m, "gelo");
 
   // o combo que mais tira vida, e o resto bate sozinho. val(k) = dano da carta k. Devolve { i, c: cartas do combo, s: as que sobram, b: soma do combo, dc, di, d }
   function melhorMao(g, val) {
@@ -69,7 +75,7 @@
   // cartas = [{ u, a, rd, l }]. Resposta repetida é de quem o líder viu primeiro; ninguém passa da cota
   function junta(g, cartas, m) {
     const r = { ...(g || {}) }, n = {}; Object.values(r).forEach(([, u]) => { n[u] = (n[u] || 0) + 1; });
-    (cartas || []).forEach(h => { if (!h || h.a !== m.a || h.rd !== m.rd) return; Object.entries(h.l || {}).forEach(([k, t]) => { if (!(k in r) && VALOR[t] && (n[h.u] || 0) < cotaDe(m, h.u)) { r[k] = [t, h.u]; n[h.u] = (n[h.u] || 0) + 1; } }); });
+    (cartas || []).forEach(h => { if (!h || h.a !== m.a || h.rd !== m.rd) return; Object.entries(h.l || {}).forEach(([k, t]) => { if (!(k in r) && VALOR[t] && (n[h.u] || 0) < cotaDe(m, h.u)) { r[k] = [sobe(m, h.u, t), h.u]; n[h.u] = (n[h.u] || 0) + 1; } }); });
     return r;
   }
   const valorDe = (m, g) => k => Math.round((poder(m).troca ? TROCADO : VALOR)[g[k][0]] * (item(m, g[k][1], "forca") ? FORCA : 1));
@@ -82,9 +88,9 @@
     if (P.gelo) ks.forEach(k => { if (g[k][0] === m.px) fo.push(k); });
     if (P.bebe) { const de = {}; ord.forEach(k => (de[g[k][1]] = de[g[k][1]] || []).push(k)); Object.values(de).forEach(L => { if (L.length > 1) fo.push(L[L.length - 1]); }); }
     const val = P.olho ? k => base(k) * (k === ord[0] ? 2 : 1) : base, b = Object.fromEntries(ks.filter(k => !fo.includes(k)).map(k => [k, g[k]]));
-    const h = melhorMao(b, val) || { i: 0, c: [], s: [], b: 0, dc: 0, di: 0, d: 0 }, solo = k => Math.round(val(k) * (h.i > 0 && P.solo ? P.solo : 1));
+    const h = melhorMao(b, val) || { i: 0, c: [], s: [], b: 0, dc: 0, di: 0, d: 0 }, x = MAOS[h.i].x + (h.i > 0 && ks.some(k => item(m, g[k][1], "coroa")) ? COROA : 0), dc = Math.round(h.b * x), solo = k => Math.round(val(k) * (h.i > 0 && P.solo ? P.solo : 1));
     const mu = P.pede && ks.some(k => g[k][0] === m.px) ? 2 : P.poucas && ks.length < (m.mi || 0) ? 0.5 : 1, di = h.s.reduce((x, k) => x + solo(k), 0);
-    return { ...h, di, d: Math.round((h.dc + di) * mu), fo, mu, dn: Object.fromEntries(h.c.map(k => [k, val(k)]).concat(h.s.map(k => [k, solo(k)]))), cu: P.bebe ? fo.reduce((x, k) => x + base(k), 0) : 0 };
+    return { ...h, x, dc, di, d: Math.round((dc + di) * mu), fo, mu, dn: Object.fromEntries(h.c.map(k => [k, val(k)]).concat(h.s.map(k => [k, solo(k)]))), cu: P.bebe ? fo.reduce((x, k) => x + base(k), 0) : 0 };
   }
   const venenoDe = (m, naSala) => naSala.some(u => item(m, u, "veneno")) ? Math.round(m.hp * VENENO) : 0;
   const quantas = (g, u) => Object.values(g || {}).filter(x => x[1] === u).length;
@@ -96,18 +102,19 @@
     const v = m ? { ...(m.v || {}) } : (inf ? {} : Object.fromEntries((ctx.jogadores || ctx.vivos || []).map(u => [u, ctx.vidas])));
     let sec = m ? (m.sec | 0) : 0; const s = ctx.salaDoAndar(a, !!sec); if (s.secreta) sec = 1;
     const ch = ctx.sorteiaChefe(us) || {}, id = ch.id != null ? ch.id : ctx.sorteiaPergunta(us), po = PODER[ch.bx] ? ch.bx : "", P = poder({ po }), hp = Math.round(vidaChefe(n, a) * (P.hp || 1) * (P.menos || P.bebe ? 1 - 1 / cota(n) : 1) / 10) * 10; us.push("@" + ch.bx, id);
-    const alvo = mira(m && m.mk, (ctx.vivos || []).filter(u => inf || v[u] > 0), ctx.rnd || Math.random);
-    return { pk: 1, a, rd: 1, so: n <= 1 ? 1 : 0, ...alvo, s: s.sala, f: "luta", t0: agora, t: agora + ENTRA_MS + lutaMs({ po }) + MARGEM_MS, q: [id], n: cota(n), hp, hv: hp, bx: ch.bx || "", po, px: sorteiaPx(P, ctx.rnd || Math.random), mi: minimo(n), re: 0, g: {}, v, us, sec, inf, vm: m ? m.vm || 0 : ctx.vidas || 0, it: m ? m.it || {} : {} };
+    let it = m ? m.it || {} : {}; const bo = alguem({ it }, "bomba") ? Math.round(hp * BOMBA) : 0; if (bo) it = Object.fromEntries(Object.entries(it).map(([u, x]) => { const { bomba, ...resto } = x; return [u, resto]; }));
+    const alvo = frio({ rd: 1, it }) ? { al: [], mk: (m && m.mk) || {} } : mira(m && m.mk, (ctx.vivos || []).filter(u => inf || v[u] > 0), ctx.rnd || Math.random);
+    return { pk: 1, a, rd: 1, so: n <= 1 ? 1 : 0, ...alvo, s: s.sala, f: "luta", t0: agora, t: agora + ENTRA_MS + lutaMs({ po, it }) + MARGEM_MS, q: [id], n: cota(n), hp, hv: hp - bo, bo, bx: ch.bx || "", po, px: sorteiaPx(P, ctx.rnd || Math.random), mi: minimo(n), re: 0, g: {}, v, us, sec, inf, vm: m ? m.vm || 0 : ctx.vidas || 0, it };
   }
   // a roleta sorteia OPCOES itens diferentes (só os que servem pra alguém); a sala vota e o mais votado vale pra todo mundo
   function opcoes(m, naSala, rnd) {
-    const L = ITENS.filter(k => !(k === "vida" && (m.inf || naSala.every(u => ((m.v || {})[u] || 0) >= m.vm))) && !(k === "escudo" && (m.inf || naSala.every(u => item(m, u, "escudo") >= 2))));
+    const L = ITENS.filter(k => !(m.inf && SO_VIDAS.includes(k)) && !(k === "vida" && naSala.every(u => ((m.v || {})[u] || 0) >= m.vm)) && !(k === "escudo" && naSala.every(u => item(m, u, "escudo") >= 2)) && !(k === "fenix" && naSala.every(u => item(m, u, "fenix"))));
     for (let i = L.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [L[i], L[j]] = [L[j], L[i]]; } return L.slice(0, OPCOES);
   }
   // votos = { uid: 0, 1 ou 2 }. Empate (ou ninguém votou) = a roleta decide entre os empatados
   function apura(m, votos, naSala, rnd) {
     const n = m.op.map((_, i) => Object.values(votos).filter(x => x === i).length), max = Math.max(...n), E = n.map((x, i) => i).filter(i => n[i] === max), i = E[Math.floor(rnd() * E.length)], k = m.op[i], it = {}, v = { ...(m.v || {}) };
-    naSala.forEach(u => { const x = it[u] = { escudo: item(m, u, "escudo") }; if (k === "vida") v[u] = Math.min(m.vm, (v[u] || 0) + 1); else x[k] = Math.min(2, (x[k] || 0) + 1); });
+    naSala.forEach(u => { const x = it[u] = { escudo: item(m, u, "escudo"), fenix: item(m, u, "fenix") }; if (k === "vida") v[u] = Math.min(m.vm, (v[u] || 0) + 1); else x[k] = Math.min(k === "escudo" ? 2 : 1, (x[k] || 0) + 1); });
     return { ven: i, emp: E.length > 1 ? 1 : 0, vt: votos, it, v };
   }
   // devolve o que muda em game.m, {novo:true}, {fim:true} ou null. c = { vivos, cartas, fimPartida, sorteiaPergunta }
@@ -119,12 +126,12 @@
       if (agora < m.t && !(vivos.length && vivos.every(u => quantas(g, u) >= cotaDe(m, u)))) return Object.keys(g).length !== Object.keys(m.g || {}).length ? { g } : null;
       const P = poder(m), h = bate(m, g) || { i: -1, c: [], s: [], b: 0, dc: 0, di: 0, d: 0 }, ve = venenoDe(m, naSala); let hv = Math.max(0, m.hv - h.d - ve), cu = 0, re = m.re | 0;
       if (hv > 0) { cu = Math.min(m.hp - hv, (h.cu || 0) + Math.round(m.hp * (P.cura || 0))); hv += cu; } else if (P.volta && !re) { re = 1; hv = Math.round(m.hp * P.volta); }
-      const levanta = re !== (m.re | 0) ? 1 : 0, v = { ...(m.v || {}) }, it = { ...(m.it || {}) }, def = [], at = [], bl = [];   // at = levou o golpe da mira, bl = segurou com a carta, def = o escudo segurou
-      if (hv > 0) vivos.forEach(u => { const meu = Object.values(g).filter(x => x[1] === u), calado = naSala.length > 1 && !meu.length, naMira = (m.al || []).includes(u), levou = naMira && !segurou(m, g, u);
+      const levanta = re !== (m.re | 0) ? 1 : 0, v = { ...(m.v || {}) }, it = { ...(m.it || {}) }, def = [], at = [], bl = [], fe = [];   // at = levou o golpe da mira, bl = segurou com a carta, def = o escudo segurou, fe = ia cair e a fênix segurou
+      if (hv > 0 && !frio(m)) vivos.forEach(u => { const meu = Object.values(g).filter(x => x[1] === u), calado = naSala.length > 1 && !meu.length, naMira = (m.al || []).includes(u), levou = naMira && !segurou(m, g, u);
         const p = Math.max(calado || levou ? perda(m.a, m.vm) : 0, m.rd >= furiaDe(m) ? 1 : 0, P.carvao && meu.length && meu.every(x => x[0] === 0) ? 1 : 0);
         if (p && !m.inf && item(m, u, "escudo")) { it[u] = { ...it[u], escudo: item(m, u, "escudo") - 1 }; def.push(u); return; }
-        if (p && !m.inf) v[u] = Math.max(0, (v[u] || 0) - p); if (levou) at.push(u); else if (naMira && !p) bl.push(u); });
-      return { f: "mao", g, h: { ...h, dn: null, ve, d: h.d + ve, def, at, bl, cu, re: levanta }, hv, re, v, it, t0: agora, t: agora + MAO_MS };
+        if (p && !m.inf) { v[u] = Math.max(0, (v[u] || 0) - p); if (!v[u] && item(m, u, "fenix")) { v[u] = 1; it[u] = { ...it[u], fenix: 0 }; fe.push(u); } } if (levou) at.push(u); else if (naMira && !p) bl.push(u); });
+      return { f: "mao", g, h: { ...h, dn: null, ve, d: h.d + ve, def, at, bl, fe, cu, re: levanta }, hv, re, v, it, t0: agora, t: agora + MAO_MS };
     }
     if (m.f === "rol") {   // c.votos = { uid: { a, i } }
       const vt = {}; naSala.forEach(u => { const x = (c.votos || {})[u]; if (x && x.a === m.a && x.i >= 0 && x.i < m.op.length) vt[u] = x.i; });
@@ -133,7 +140,7 @@
     }
     if (agora < m.t) return null;
     if (m.f === "mao") {
-      if (m.hv <= 0) { const v = { ...(m.v || {}) }; if (!m.inf) naSala.forEach(u => { if (!vivo(m, u)) v[u] = 1; }); return { f: "res", win: 1, v, t: agora + FIM_MS }; }
+      if (m.hv <= 0) { const v = { ...(m.v || {}) }; if (!m.inf) naSala.forEach(u => { if (!vivo(m, u)) v[u] = 1; else if (item(m, u, "calice")) v[u] = Math.min(m.vm || 9, v[u] + 1); }); return { f: "res", win: 1, v, t: agora + FIM_MS }; }
       if (!vivos.length) return { fim: true };
       const us = [...(m.us || [])], id = c.sorteiaPergunta(us, m); us.push(id);
       return { f: "luta", rd: m.rd + 1, ...(m.al ? mira(m.mk, vivos, c.rnd || Math.random) : {}), q: [id], us, g: {}, h: null, n: cota(naSala.length), px: sorteiaPx(poder(m), c.rnd || Math.random), mi: minimo(naSala.length), t0: agora, t: agora + lutaMs(m) + MARGEM_MS };
@@ -142,5 +149,5 @@
     if (m.f === "res" || m.f === "sorte") return { f: "desce", t: agora + DESCE_MS };
     return m.f === "desce" ? { novo: true } : null;
   }
-  window.MASM_POKER = { ENTRA_MS, LUTA_MS, MAO_MS, FIM_MS, ROL_MS, SORTE_MS, DESCE_MS, MARGEM_MS, FURIA, VALOR, MAOS, ROLETA_CADA, ITENS, OPCOES, VENENO, FORCA, PODER, poder, furiaDe, lutaMs, bate, cota, cotaDe, item, valorDe, venenoDe, perda, alvosDe, defesa, segurou, mira, vidaChefe, melhorMao, junta, quantas, vivo, opcoes, apura, novoAndar, proxFase };
+  window.MASM_POKER = { ENTRA_MS, LUTA_MS, MAO_MS, FIM_MS, ROL_MS, SORTE_MS, DESCE_MS, MARGEM_MS, FURIA, VALOR, MAOS, ROLETA_CADA, ITENS, OPCOES, VENENO, FORCA, TEMPO, COROA, BOMBA, alguem, sobe, frio, PODER, poder, furiaDe, lutaMs, bate, cota, cotaDe, item, valorDe, venenoDe, perda, alvosDe, defesa, segurou, mira, vidaChefe, melhorMao, junta, quantas, vivo, opcoes, apura, novoAndar, proxFase };
 })();

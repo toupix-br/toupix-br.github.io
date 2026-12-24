@@ -242,7 +242,8 @@ function corridaGolpe(a){
 function masmLutaRes(g, r){   // a luta acabou: prêmio ou dano, e todo mundo passa pela porta do meio
   const m = g.m, eu = ON.uid, andar = m.a, win = !!m.win, bati = RACE.mesa ? RACE.mesa.bati : Object.keys(RACE.h.l).length > 0, antes = vidas, eraFantasma = RACE.fantasma;
   RACE.fase = "res"; RACE.fim = Infinity; RACE.luta = null; RACE.mesa = null; mode = "raceMsg"; ["bar","qp"].forEach(id => show(id, false)); $("ans").blur();
-  if (!m.inf) { vidas = (m.v || {})[eu] ?? 0; if (!win) Object.keys(m.v || {}).forEach(u => { const a = RACE.vAntes[u] ?? 0, d = m.v[u]; if (d < a) MASM_CENA.evento(u, "dano", { antes:a, depois:d }); }); }
+  if (!m.inf) { vidas = (m.v || {})[eu] ?? 0; if (!win) Object.keys(m.v || {}).forEach(u => { const a = RACE.vAntes[u] ?? 0, d = m.v[u]; if (d < a) MASM_CENA.evento(u, "dano", { antes:a, depois:d }); });
+    else Object.keys(m.v || {}).forEach(u => { if (m.v[u] > (RACE.vAntes[u] ?? 0)) MASM_CENA.chefeDiz(u, "+1 ❤", "#ff9aac"); }); }   // o cálice da roleta, ou quem voltou do além
   if (win) { if (bati) score += CHEFE_PREMIO; if (eraFantasma && vidas > 0) RACE.fantasma = false; SOM.pousa(5); vib([40, 50, 120]); } else { SOM.urro(); SOM.bote(); vib([60, 40, 200]); }
   MASM_CENA.chefeFim(win);
   $("cdown").innerHTML = win ? `<b>${tr("mVenceu")}</b>${bati ? ` · +${CHEFE_PREMIO}` : ""}${eraFantasma && vidas > 0 ? ` · ${tr("mVoltou")}` : ""}` : `${tr("mPerdeu")}${!m.inf && vidas < antes ? " · −1 ❤" : ""}`; show("cdown", true); corridaPublica();
