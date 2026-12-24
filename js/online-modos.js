@@ -35,7 +35,7 @@ $("oTipoSel").onchange = e => { oCfg().tipo = e.target.value; oCfgMuda(); };
 function oLimpaCena(lobby = true){
   if (ON) { ON.jogo = false; ON.velR = null; ON.velResR = null; ON.fimR = null; ON.velFim = null; ON.velPrim = null; ON.fimMandado = null; }
   race = false; RACE = null; free = false; comp = false; VEL_TECLADO.sai();
-  try { MASM_CENA.para(); } catch (e) {} document.body.classList.remove("masmorra", "masmLuta"); mesaFecha(); mesaSaiRoleta(); $("ans").placeholder = tr("ph"); if (ON) ON.masmFimT = 0;
+  try { MASM_CENA.para(); } catch (e) {} document.body.classList.remove("masmorra", "masmLuta"); mesaFecha(); mesaSaiRoleta(); mesaSaiSala(); $("ans").placeholder = tr("ph"); if (ON) ON.masmFimT = 0;
   try { if (window.VEL_CENA) VEL_CENA.sai(); } catch (e) {} document.body.classList.remove("velcena"); if (ON) ON.velCena = false;   // 30/11b
   ["toca","qp","bar","den","pbar","oRank","vRes","cdown","card","hud","oQuit","oEncerra","oBoom","bSurface","oFim","end","bSkip","cena","masm"].forEach(id => show(id, false));
   document.body.classList.remove("party", "toca", "fim"); $("bar").classList.remove("pula");
