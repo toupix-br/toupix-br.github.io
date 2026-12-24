@@ -388,7 +388,7 @@ Tudo é tocado na hora pelo navegador, nota por nota: não tem arquivo de áudio
 ## A queda de cada resposta (24/12, pedido do quito)
 - Metros por raridade: COMUM 150, RARA 450, ÉPICA 900, MÍTICA 1.650, LENDÁRIA 2.700, ULTRA 4.200 (`m`, no `TIERS`). Antes era 15 m por ponto.
   Os **pontos não mudaram** (10, 20, 35, 55, 80, 120), então a posição do dia, a Masmorra e as moedas do fim continuam na mesma conta.
-- `js/queda.js`: contador de metros correndo, o nome da raridade trocando a cada linha que ela passa, riscos e tranco ao furar uma camada, e "atravessou N camadas" no cartão.
-  Pra desligar só os efeitos: `QUEDA_VIVA = false`. Com "reduzir movimento" fica só o contador.
+- `js/queda.js`: o nome da raridade trocando a cada linha que ela passa, riscos e tranco ao furar uma camada, e "atravessou N camadas" no cartão.
+  Pra desligar só os efeitos: `QUEDA_VIVA = false`. Com "reduzir movimento" fica só o nome da raridade.
 - A Cavada Lado a Lado e a Corrida ao Núcleo colocam na frente quem está **mais fundo** (metros), que é o que elas mostram.
 - Recordes antigos ficaram como estavam. A missão de metros foi de 5.000 pra 8.000 m, pra dar o mesmo trabalho.
