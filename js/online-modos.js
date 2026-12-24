@@ -57,6 +57,7 @@ function oFimTela(r){
     if (resta > 0) { clearTimeout(ON.masmFimTO); ON.masmFimTO = setTimeout(() => { if (ON && ON.room && ON.room.game && ON.room.game.phase === "fim") oFimTela(ON.room); }, resta + 30); return; }
   }
   if (ON.jogo) oLimpaCena(false);
+  if (ON.solo) return soFim();   // Masmorra sozinho: a tela final é outra (js/masmorra-so.js)
   let lista;
   if (g.modo === "corrida") lista = g.order.map(u => { const x = oViva(lv, u, "c", g) || {}, d = x.d || 0; return { u, v:d, txt:`${tr("rPts", { n:fmtL(d) })} · ${tr("mAndar", { n:x.n || 0 })}` }; });
   else if (ehVel(g.modo)) lista = g.order.map(u => ({ u, v:(g.pts || {})[u] || 0, txt:tr("rPts", { n:(g.pts || {})[u] || 0 }) }));
@@ -136,7 +137,7 @@ function corridaTela(r){
   const g = r.game, eu = ON.uid, joga = g.order.includes(eu), pl = r.players || {}, lv = r.live || {}, vid = g.cfg.vidas || 0;
   if (!ON.jogo) { ON.jogo = true; oEntraCena();
     if (joga) corridaEntra(g); else { masmLiga(); MASM_CENA.assistir(); $("cdown").innerHTML = tr("rSpect"); show("cdown", true); } }
-  oRankDesenha(`🏰 ${tr("cRound")}`, g.order.filter(u => pl[u]).map(u => { const x = oViva(lv, u, "c", g) || {}, v = masmVidaDe(g, u);
+  if (!ON.solo) oRankDesenha(`🏰 ${tr("cRound")}`, g.order.filter(u => pl[u]).map(u => { const x = oViva(lv, u, "c", g) || {}, v = masmVidaDe(g, u);
     return { nome:pl[u].name, me:u === eu, out:!!(vid && v <= 0), d:x.d || 0, txt:`${tr("rPts", { n:fmtL(x.d || 0) })}${vid ? " " + "❤".repeat(Math.max(0, v)) : ""}` }; }).sort((a, b) => b.d - a.d));
   if (joga && RACE && g.m) { try { masmSegue(g, r); } catch (e) { console.error("[masmorra]", e); } }
   if (ON.host === eu) corridaTick(g);
@@ -149,7 +150,7 @@ function corridaEntra(g){
   $("squares").innerHTML = ""; $("hDig").textContent = tr("cRound"); moleD = -SURF; hopV = 0;
   masmLiga(); MASM_CENA.novaPartida(); RACE.vidasMax = vidas;
   const pl = (ON.room && ON.room.players) || {}, jog = g.order.filter(u => pl[u]).map(u => ({ u, nome:pl[u].name, eu:u === ON.uid, ap:u === ON.uid ? RACE.ap : null }));
-  const falta = RACE.t0 - FB.now(); if (falta > 1500) MASM_CENA.entrada(jog, Math.min(8700, falta - 300));   // todos chegam pela floresta e descem no elevador (dentro da contagem)
+  const falta = RACE.t0 - FB.now(); if (falta > 1500) MASM_CENA.entrada(jog, Math.min(8700, falta - 300)); else if (ON.solo) MASM_CENA.desce(Math.max(300, falta), jog);   // todos chegam pela floresta e descem no elevador (dentro da contagem)
   mode = "raceWait"; corridaPublica();
 }
 function corridaEspera(){   // contagem até a largada (o relógio é o do servidor, igual pra todo mundo)
@@ -159,7 +160,7 @@ function corridaEspera(){   // contagem até a largada (o relógio é o do servi
   const g = ON && ON.room && ON.room.game; if (g && g.m && g.gid === RACE.g.gid) masmSegue(g, ON.room);
 }
 const masmRelogio = () => { const s = Math.max(0, Math.ceil((RACE.fimTotal - FB.now()) / 1000)); return `⏱ ${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
-const masmTopo = () => `${tr("mAndar", { n:RACE.andar })} · ${RACE.vid ? "❤".repeat(Math.max(0, vidas)) : "❤ ∞"} · ${masmRelogio()}${RACE.penal && (mode === "ask" || mode === "check") ? ` · ${tr("mPenal")}` : ""}`;
+const masmTopo = () => `${tr("mAndar", { n:RACE.andar })} · ${RACE.vid ? "❤".repeat(Math.max(0, vidas)) : "❤ ∞"} · ${ON && ON.solo ? soTopo() : masmRelogio()}${RACE.penal && (mode === "ask" || mode === "check") ? ` · ${tr("mPenal")}` : ""}`;
 // embaixo, enquanto escolhe: "ESCOLHA UMA PORTA · VAGAS POR PORTA: 2 · ⏱ 3:12 · 1.240 pts" (escolheu = "ESPERANDO OS OUTROS…")
 function masmRodape(){ if (!RACE || mode !== "porta") return; const m = RACE.m, tenho = !!m && ((m.o || {})[ON.uid] != null || !!(RACE.p && RACE.p.a === m.a));
   $("cdown").innerHTML = `${tenho ? tr("mEsperando") : tr("mEscolha") + (m ? " · " + tr("mVagas", { n:m.vg }) : "")} · ${masmRelogio()} · ${tr("rPts", { n:fmtL(score) })}`; show("cdown", true); }
@@ -313,7 +314,7 @@ function masmDesce(){ RACE.fase = "desce"; if (RACE.passando || RACE.desceu || R
 function masmFantasma(){   // sem vidas: vira fantasma e continua vendo a masmorra
   RACE.fantasma = true; RACE.fim = Infinity; SOM.sem(); ["bar","qp","bSkip"].forEach(id => show(id, false));
   if (mode === "ask" || mode === "check" || mode === "porta") mode = "raceFantasma";
-  $("cdown").innerHTML = `${tr("cOut")} · ${tr("rPts", { n:fmtL(score) })} · ${tr("mAndar", { n:RACE.andar })}`; show("cdown", true); corridaPublica();
+  $("cdown").innerHTML = `${tr(ON.solo ? "mSoCaiu" : "cOut")} · ${tr("rPts", { n:fmtL(score) })} · ${tr("mAndar", { n:RACE.andar })}`; show("cdown", true); corridaPublica();
 }
 function corridaAcertou(a){
   if (RACE.mesa) return mesaJoga(a);
@@ -337,7 +338,7 @@ function corridaSemVida(){ if (!RACE || RACE.acabou) return; if (!RACE.fantasma)
 // o relógio da partida acabou: as grades fecham (o líder manda a tela final)
 function corridaFimTempo(){ if (!RACE || RACE.acabou || RACE.fechando) return; RACE.fechando = true; SOM.sem(); vib(60);
   mode = "raceMsg"; RACE.fim = Infinity; ["bar","qp","bSkip"].forEach(id => show(id, false)); $("ans").blur();
-  const txt = `${tr("cEnd")} · ${tr("rPts", { n:fmtL(score) })} · ${tr("mAndar", { n:RACE.andar })}`;
+  const txt = `${tr(ON && ON.solo ? "mSoFim" : "cEnd")} · ${tr("rPts", { n:fmtL(score) })} · ${tr("mAndar", { n:RACE.andar })}`;
   MASM_CENA.fecha().then(() => { if (RACE && !RACE.acabou) corridaParou(txt); }); }
 function corridaAcabou(){   // o MEU tempo da porta acabou: aviso o líder (quem tira a vida é ele, no fim da pergunta)
   if (!RACE || RACE.acabou) return;

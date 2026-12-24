@@ -672,8 +672,8 @@
     const prom = anima(ms || 5000, quadro); if (CA) try { quadro(CA.getContext("2d"), 0); } catch (e) { console.error("[masmorra]", e); }   // 1º quadro já, sem piscar
     return prom;
   }
-  function desce(ms) {
-    const jog = J ? ENTRA_JOG(J.jog) : [{ u: "eu", eu: true }]; ESCOLHA = null; CENA.tipo = "desce";
+  function desce(ms, lista) {   // lista = quem desce, quando ainda não tem andar nenhum montado
+    const jog = lista ? ENTRA_JOG(lista) : J ? ENTRA_JOG(J.jog) : [{ u: "eu", eu: true }]; ESCOLHA = null; CENA.tipo = "desce";
     return anima(ms || 1500, (g, f) => { elevador(g, performance.now(), 0.35 + 0.5 * suave(f), 0.75, jog);
       const pr = f < 0.15 ? 1 - f / 0.15 : f > 0.85 ? (f - 0.85) / 0.15 : 0; if (pr > 0) { g.fillStyle = `rgba(0,0,0,${Math.min(1, pr)})`; g.fillRect(0, 0, W, H); } });
   }

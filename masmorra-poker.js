@@ -17,7 +17,8 @@
     { id: "fullHouse", x: 3.5, pts: 70 }, { id: "quadra", x: 4, pts: 80 }, { id: "flush", x: 5, pts: 100 }, { id: "royal", x: 7, pts: 200 }];
   const cota = n => n <= 1 ? 5 : n === 2 ? 4 : n === 3 ? 3 : 2;   // quantas cartas cada um pode jogar por rodada: sala pequena joga mais, pra dar combo também
   // vida do chefão pelo número de gente (n) e pelo andar (a). Números acertados por simulação: umas 3 a 5 rodadas em qualquer sala
-  const vidaChefe = (n, a) => Math.round((n <= 4 ? [500, 500, 1000, 1200, 1300][Math.max(0, n)] : 1300 + 300 * (n - 4)) * (1 + 0.2 * (a - 1)) / 10) * 10;
+  // uma pessoa só (24/12, Masmorra sozinho): menos vida, umas 3 rodadas por chefão, e ela sobe mais rápido a cada andar
+  const vidaChefe = (n, a) => Math.round((n <= 1 ? 260 : n <= 4 ? [1000, 1200, 1300][n - 2] : 1300 + 300 * (n - 4)) * (1 + (n <= 1 ? 0.25 : 0.2) * (a - 1)) / 10) * 10;
   // quem não responde (em grupo) perde mais vidas nos andares altos; nunca todas de uma vez, a não ser que só tenha 1
   const perda = (a, max) => Math.min(a <= 3 ? 1 : a <= 6 ? 2 : 3, Math.max(1, (max || 5) - 1));
   /* A MIRA (24/12, pro chefão atacar em toda rodada): alvosDe = em quantos ele mira; defesa = a raridade que segura o golpe dele (1 = RARA, 2 = ÉPICA, 3 = MÍTICA). Números acertados por simulação.

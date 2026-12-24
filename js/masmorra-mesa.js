@@ -82,7 +82,7 @@ function mesaJoga(a){
   if (k in M.g) return erroResp(tr("mJaDisse", { name:aTxt(a) }));
   M.g[k] = [a.tier, ON.uid]; RACE.h.l[k] = a.tier; M.bati = true; score += T.pts; log.push({ id:curQ.id, k:a.chaves[0], n:a.nome, ne:a.en || null, t:a.tier, x:1 });
   EST.tiers[a.tier] = (EST.tiers[a.tier] || 0) + 1; grava(KEY.est, EST); SOM.pousa(mesaTela("raridade") ? 0 : a.tier); vib(25); corridaPublica(); MASM_CENA.chefeDiz(ON.uid, aTxt(a), mesaRarCor(a.tier)); mesaDesenha(); mesaTopo();
-  if (n + 1 >= max) { mode = "raceMsg"; RACE.fim = Infinity; show("bar", false); $("ans").blur(); $("cdown").innerHTML = `${esc(aTxt(a))} · <b>${mesaRar(a.tier)}</b> · ${tr("mEsperando")}`; return show("cdown", true); }
+  if (n + 1 >= max) { mode = "raceMsg"; RACE.fim = Infinity; show("bar", false); $("ans").blur(); $("cdown").innerHTML = `${esc(aTxt(a))} · <b>${mesaRar(a.tier)}</b> · ${tr(ON.solo ? "mSoFechou" : "mEsperando")}`; return show("cdown", true); }
   masmDiz(`${esc(aTxt(a))} · ${mesaRar(a.tier)} · ${mesaTela("raridade") ? "" : `+${T.pts} ${tr("pts")} · `}${tr(max - n - 1 === 1 ? "mFalta1" : "mFaltaN", { n:max - n - 1 })}`); masmLimpaResp();
 }
 function mesaTempo(){ RACE.fim = Infinity; mode = "raceMsg"; show("bar", false); $("ans").blur(); $("cdown").innerHTML = tr("mFechaMao"); show("cdown", true); }
@@ -117,7 +117,7 @@ function mesaMostra(g, r){   // a mão da mesa: cartas, nome da mão, conta, e a
   const fez = !po ? "" : [fo.length ? `${tr("mNaoBateu")} ${fo.slice(0, 4).map(k => `<u>${txt(k)}</u>`).join(", ")}${fo.length > 4 ? ` +${fo.length - 4}` : ""}` : "", mu > 1 ? tr("mDobrou") : mu < 1 ? tr("mMetade") : "", h.cu ? tr("mCurou", { n:fmtL(h.cu) }) : "", h.re ? tr("mLevantou") : ""].filter(Boolean).join(" · ");
   $("mMao").innerHTML = X ? `<div class="mFila">${cima.map((k, i) => { const [t, u] = m.g[k]; return mesaCarta(t, true, `<i>${L10("tiers")[t]}</i><b>${txt(k)}</b><small>${nome(u)}</small>`).replace("style=\"", `style="--i:${i};`); }).join("")}</div>
     ${baixo.length ? `<div class="mSolo${baixo.length > 4 ? " muitos" : ""}">${baixo.slice(0, 10).map(k => `<span style="--c:${masmCor(m.g[k][0])}"><u>${txt(k)}</u><b>−${dano[k]}</b></span>`).join("")}${baixo.length > 10 ? `<span>+${baixo.length - 10}</span>` : ""}</div>` : ""}
-    <div class="mNomeMao f${h.i}">${mesaNome(h.i)}</div><div class="mConta">${conta ? (mu !== 1 ? `(${conta}) × ${mesaTxt(mu)}` : conta) + " = " : ""}<b>${tr("mDano", { n:fmtL(h.d) })}</b></div>` : `<div class="mNomeMao f0">${tr("mNinguem")}</div>${h.ve ? `<div class="mConta">${tr("mVeneno", { n:fmtL(h.ve) })}</div>` : ""}`;
+    <div class="mNomeMao f${h.i}">${mesaNome(h.i)}</div><div class="mConta">${conta ? (mu !== 1 ? `(${conta}) × ${mesaTxt(mu)}` : conta) + " = " : ""}<b>${tr("mDano", { n:fmtL(h.d) })}</b></div>` : `<div class="mNomeMao f0">${tr(ON.solo ? "mSoCalado" : "mNinguem")}</div>${h.ve ? `<div class="mConta">${tr("mVeneno", { n:fmtL(h.ve) })}</div>` : ""}`;
   if (fez) $("mMao").insertAdjacentHTML("beforeend", `<div class="mFez"><b>${po[0]}</b> ${fez}</div>`);
   $("mMao").classList.remove("hide"); mesaTopo();
   if (X) { SOM.pousa(Math.min(5, Math.max(0, h.i - 1))); if (cs.some(k => m.g[k][1] === eu) && X.pts) { score += X.pts; corridaPublica(); }
