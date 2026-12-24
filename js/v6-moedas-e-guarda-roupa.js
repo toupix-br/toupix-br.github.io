@@ -19,7 +19,7 @@ var V6 = (() => {
     v6Saved:"Image saved.", v6Copied:"Copied.", v6NoCopy:"This browser can't copy images. Use SAVE IMAGE.", v6Making:"drawing your dig…",
     v6Use:"WEARING", v6Have:"TAP TO WEAR", v6Poor:"You need {n} more coins.", v6Bought:"Bought: {x}.",
     v6Tabs:["ANIMAL","HAT","FACE","EXTRA","CLOTHES","PET","NAJA","NAJA HAT","NAJA PATTERN"],
-    v6Earn:"+{n} coins", v6EarnDig:"this dig", v6EarnDay:"first dig of the day", v6EarnRec:"new record", v6Chest:"buried chest", v6Layer:"new layer: {x}",
+    v6Earn:"+{n} coins", v6EarnDig:"this dig", v6EarnDay:"first dig of the day", v6EarnRec:"new record", v6Chest:"buried chest", v6Layer:"new layer: {x}", v6LayerN:"{n} new layers, down to {x}",
     v6RecNew:"NEW RECORD!", v6Rec:"record", v6Avg:"average", v6You:"you",
     v6R1:"You dug <b>{m} m</b>, down to the <b>{layer}</b>.", v6R2:" Only <b>{f} m</b> to reach {next}.", v6R3:" That is <b>{p}%</b> of the way to the core.", v6R4:" You went past the core!",
     v6Ach:"ACHIEVEMENT UNLOCKED · {x}", v6Img1:"DAILY DIG #{n}", v6ImgFree:"FREE DIG · {n} prompts", v6ImgComp:"COMPETITIVE", v6ImgStreak:"{n}-day streak", v6ImgBest:"best answer",
@@ -40,7 +40,7 @@ var V6 = (() => {
     v6Saved:"Imagem salva.", v6Copied:"Copiado.", v6NoCopy:"Este navegador não copia imagem. Use SALVAR IMAGEM.", v6Making:"desenhando sua cavada…",
     v6Use:"EM USO", v6Have:"TOQUE PARA USAR", v6Poor:"Faltam {n} moedas.", v6Bought:"Comprado: {x}.",
     v6Tabs:["BICHO","CHAPÉU","ROSTO","EXTRA","ROUPA","MASCOTE","NAJA","CHAPÉU DA NAJA","ESTAMPA DA NAJA"],
-    v6Earn:"+{n} moedas", v6EarnDig:"desta cavada", v6EarnDay:"primeira cavada do dia", v6EarnRec:"recorde novo", v6Chest:"baú enterrado", v6Layer:"camada nova: {x}",
+    v6Earn:"+{n} moedas", v6EarnDig:"desta cavada", v6EarnDay:"primeira cavada do dia", v6EarnRec:"recorde novo", v6Chest:"baú enterrado", v6Layer:"camada nova: {x}", v6LayerN:"{n} camadas novas, até {x}",
     v6RecNew:"RECORDE NOVO!", v6Rec:"recorde", v6Avg:"média", v6You:"você",
     v6R1:"Você cavou <b>{m} m</b> e chegou em: <b>{layer}</b>.", v6R2:" Faltaram só <b>{f} m</b> para {next}.", v6R3:" Isso é <b>{p}%</b> do caminho até o núcleo.", v6R4:" Você passou do núcleo!",
     v6Ach:"CONQUISTA LIBERADA · {x}", v6Img1:"CAVADA DO DIA #{n}", v6ImgFree:"CAVADA LIVRE · {n} perguntas", v6ImgComp:"COMPETITIVO", v6ImgStreak:"{n} dias seguidos", v6ImgBest:"melhor resposta",
@@ -797,7 +797,7 @@ var V6 = (() => {
       g.fillStyle = L.pal[1]; g.fillRect(X(a), y0, X(Math.min(b, max)) - X(a), bh); g.fillStyle = L.pal[3]; g.fillRect(X(a), y0, X(Math.min(b, max)) - X(a), Math.max(1, bh >> 3)); g.fillStyle = "#0008"; g.fillRect(X(a), y0, 1, bh); });
     g.strokeStyle = "#120c08"; g.lineWidth = 2; g.strokeRect(8, y0, w - 16, bh);
     g.font = `${fs}px Silkscreen, monospace`; g.fillStyle = "#a8927a"; g.textAlign = "center";
-    for (let m = 1000; m < max; m += max > 12000 ? 2000 : 1000) { g.fillStyle = "#0009"; g.fillRect(X(m), y0 + bh, 1, 4); g.fillStyle = "#a8927a"; g.fillText((m / 1000) + "k", X(m), y0 + bh + 5 + fs*.6); }
+    for (let m = 1000; m < max; m += max > 24000 ? 5000 : max > 12000 ? 2000 : 1000) { g.fillStyle = "#0009"; g.fillRect(X(m), y0 + bh, 1, 4); g.fillStyle = "#a8927a"; g.fillText((m / 1000) + "k", X(m), y0 + bh + 5 + fs*.6); }
     const marca = (m, cor, txt, cima) => { const x = X(m), yy = cima ? y0 - 3 : y0 + bh + 3; g.fillStyle = cor; g.beginPath(); g.moveTo(x, yy); g.lineTo(x - 4, yy + (cima ? -6 : 6)); g.lineTo(x + 4, yy + (cima ? -6 : 6)); g.fill();
       g.textAlign = x < 40 ? "left" : x > w - 40 ? "right" : "center"; g.fillText(txt, x, yy + (cima ? -6 - fs*.7 : 6 + fs*1.9)); };
     if (d.n > 0 && d.med > 0) marca(d.med, "#a8927a", tr("v6Avg"), false);
@@ -811,7 +811,7 @@ var V6 = (() => {
   /* ---------- fim da cavada: ganhos + régua ---------- */
   let R = null, animR = 0, BLOB = null, URLIMG = "", PRONTA = null, preparaT = 0;
   function fim(){
-    const fundo = score*M_PONTO;
+    const fundo = fundoDoLog(log);
     if (!$("v6regua")) {
       const c = document.createElement("canvas"); c.id = "v6regua"; const t = document.createElement("div"); t.id = "v6reguaTxt";
       $("eLayer").after(c, t); const g = document.createElement("div"); g.id = "v6ganho"; $("eGrid").after(g);
@@ -843,7 +843,7 @@ var V6 = (() => {
   async function imagem(){
     try { await Promise.all([document.fonts.load('700 90px "Silkscreen"'), document.fonts.load('400 30px "Silkscreen"'), document.fonts.load('30px "Pixelify Sans"'), document.fonts.ready]); } catch (e) {}
     const W2 = 1080, H2 = 1350, c = document.createElement("canvas"); c.width = W2; c.height = H2; const g = c.getContext("2d"); g.imageSmoothingEnabled = false;
-    const fundo = score*M_PONTO, d = R || { fundo, rec:S.rec, n:S.n, med:S.n ? S.soma / S.n : 0, novoRec:false }, F = (px, peso = 400) => `${peso} ${px}px Silkscreen, "Courier New", monospace`, U = px => `${px}px "Pixelify Sans", "Courier New", monospace`;
+    const fundo = fundoDoLog(log), d = R || { fundo, rec:S.rec, n:S.n, med:S.n ? S.soma / S.n : 0, novoRec:false }, F = (px, peso = 400) => `${peso} ${px}px Silkscreen, "Courier New", monospace`, U = px => `${px}px "Pixelify Sans", "Courier New", monospace`;
     // céu + terra em camadas até a profundidade cavada
     const ceu = g.createLinearGradient(0, 0, 0, 230); ceu.addColorStop(0, "#0b0814"); ceu.addColorStop(1, "#4a2a18"); g.fillStyle = ceu; g.fillRect(0, 0, W2, 230);
     for (let i = 0; i < 70; i++) { g.fillStyle = "#f5e9d6"; g.globalAlpha = .3 + h(i, 21)*.7; g.fillRect(Math.floor(h(i, 22)*W2 / 6)*6, Math.floor(h(i, 23)*200 / 6)*6, 6, 6); } g.globalAlpha = 1;
@@ -857,7 +857,7 @@ var V6 = (() => {
     // cartão
     const px = 60, py = 262, pw = W2 - 120, ph = H2 - py - 70; g.fillStyle = "#241912ee"; g.fillRect(px, py, pw, ph); g.strokeStyle = "#4a3424"; g.lineWidth = 6; g.strokeRect(px + 3, py + 3, pw - 6, ph - 6);
     g.font = F(128, 700); g.fillStyle = "#ff5a36"; g.fillText(`${fmtL(fundo)} m`, W2/2, py + 98);
-    g.font = F(36); g.fillStyle = "#ffd257"; g.fillText(rankDe(fundo), W2/2, py + 184);
+    g.font = F(36); g.fillStyle = "#ffd257"; g.fillText(rankDe(score), W2/2, py + 184);
     g.font = U(32); g.fillStyle = "#a8927a"; g.fillText(`${score} ${tr("pts")} · ${L10("layers")[layerAt(fundo)]}${V6.posDia ? ` · 🏆 ${tr("frImg", V6.posDia)}` : ""}`, W2/2, py + 230);
     // quadradinhos das respostas
     const n = log.length, q = Math.min(64, Math.floor((pw - 80) / Math.max(1, n)) - 10), x0 = W2/2 - (n*(q + 10) - 10)/2, yq = py + 266;
@@ -979,7 +979,7 @@ var V6 = (() => {
   cache.clear();
 
   /* ---------- baús enterrados + prêmio de camada nova + barra da camada ---------- */
-  const bauEm = k => 630*k + Math.floor(h(k, 91)*360), abertos = new Set(); let bausRun = 0, dAnt = moleD, vel = 0;
+  const bauEm = k => 630*k + Math.floor(h(k, 91)*360), abertos = new Set(); let bausRun = 0, dAnt = moleD, vel = 0, camNovas = [];
   V6.novaCavada = () => { abertos.clear(); bausRun = 0; };   // 24/12: a Cavada do Dia que emenda na primeira cavada, sem recarregar a página
   const fx = [];   // anéis e textos que sobem
   function tique(dt){
@@ -988,8 +988,9 @@ var V6 = (() => {
     if (mode === "dig" && !race && d > dAnt) {
       for (let k = Math.max(1, Math.floor(dAnt / 630) - 1); bauEm(k) <= d; k++) { const m = bauEm(k); if (m > dAnt && m <= d && !abertos.has(k)) { abertos.add(k); const n = 3 + Math.floor(h(k, 92)*6); bausRun += n; S.baus++; V6.ganha(n); MISSOES.conta("baus");
         const C = moleCenter(); fx.push({ t:0, x:C.x + SPX*17, y:wyOf(m), txt:"+" + n + " 🪙", col:"#ffd257" }); SOM.veio(4); } }
-      const Li = layerAt(d); if (Li > S.camadas) { S.camadas = Li; V6.ganha(15); V6.toast("🪙 +15 · " + tr("v6Layer", { x:L10("layers")[Li] })); }
-    }
+      const Li = layerAt(d); if (Li > S.camadas) { S.camadas = Li; V6.ganha(15); camNovas.push(Li); }
+    } else if (camNovas.length) {   // 24/12: a queda pode abrir várias camadas de uma vez: um aviso só, quando ela chega
+      V6.toast(`🪙 +${15*camNovas.length} · ` + (camNovas.length > 1 ? tr("v6LayerN", { n:camNovas.length, x:L10("layers")[camNovas[camNovas.length - 1]] }) : tr("v6Layer", { x:L10("layers")[camNovas[0]] }))); camNovas = []; }
     for (let i = fx.length - 1; i >= 0; i--) { fx[i].t += dt; if (fx[i].t > 1.1) fx.splice(i, 1); }
     dAnt = d;
   }

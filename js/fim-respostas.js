@@ -8,10 +8,10 @@
    Qualquer aparelho pode escrever lá, então só mostramos resposta que o próprio jogo reconhece (o texto e a raridade saem da NOSSA lista).
    Sem internet, ou com as regras ainda não publicadas, cada pergunta mostra respostas mais fundas que existiam. */
 (function(){
-  Object.assign(STR.pt, { frPos:"<b>{p}<i>º</i></b> de {n} hoje", frMais:"mais fundo que {x}% de quem já cavou", frTopo:"ninguém cavou mais fundo que você", frPrimeiro:"Você é o primeiro a cavar hoje!", frVolta:"Volte mais tarde pra ver a sua posição.",
+  Object.assign(STR.pt, { frPos:"<b>{p}<i>º</i></b> de {n} hoje", frMais:"mais pontos que {x}% de quem já cavou", frTopo:"ninguém fez mais pontos que você", frPrimeiro:"Você é o primeiro a cavar hoje!", frVolta:"Volte mais tarde pra ver a sua posição.",
     frRaras:"AS MAIS RARAS DE HOJE", frVoce:"você!", frSo1:"só 1 pessoa", frNp:"{n} pessoas", frSoVoce:"só você deu essa", frMesma:"{k} de {n} deram a mesma", frErr:"{k} de {n} não conseguiram", frErr1:"só você não conseguiu",
     frVer:"o que os outros responderam", frComuns:"MAIS DADAS", frRara:"MAIS RARA", frFundo:"dava pra cavar mais fundo", frMax:"você achou a mais funda que tem!", frShare:"🏆 {p}º de {n} hoje", frImg:"{p}º de {n} hoje" });
-  Object.assign(STR.en, { frPos:"<b>#{p}</b> of {n} today", frMais:"deeper than {x}% of today's diggers", frTopo:"nobody dug deeper than you", frPrimeiro:"You're the first to dig today!", frVolta:"Come back later to see where you rank.",
+  Object.assign(STR.en, { frPos:"<b>#{p}</b> of {n} today", frMais:"more points than {x}% of today's diggers", frTopo:"nobody scored more than you", frPrimeiro:"You're the first to dig today!", frVolta:"Come back later to see where you rank.",
     frRaras:"TODAY'S RAREST", frVoce:"you!", frSo1:"only 1 person", frNp:"{n} people", frSoVoce:"only you said this", frMesma:"{k} of {n} said the same", frErr:"{k} of {n} missed it", frErr1:"only you missed it",
     frVer:"what others answered", frComuns:"MOST COMMON", frRara:"RAREST", frFundo:"you could have dug deeper", frMax:"you found the deepest one!", frShare:"🏆 #{p} of {n} today", frImg:"#{p} of {n} today" });
 

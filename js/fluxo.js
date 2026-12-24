@@ -1,12 +1,12 @@
 /* ================= FLUXO ================= */
 const show = (id, on) => $(id).classList.toggle("hide", !on);
-function tween(to, dur, done){ tw = { from:moleD, to, t:0, dur, done }; }
+function tween(to, dur, done, leve){ tw = { from:moleD, to, t:0, dur, done, leve }; }   // leve = acelera menos no meio (a queda da resposta)
 function start(depois){
   if (started) return; started = true; SOM.init();
   show("title", false); show("titleBtns", false); show("tools", false); escondePaineis(); mode = "dive"; hopV = -320; depois();
 }
 // desce até a profundidade (0 m = começo; numa cavada retomada, até onde parou)
-const desce = (fundo, fim) => tween(fundo, fundo > 0 ? 1.6 + Math.sqrt(fundo / 100)*.45 : 1.6, () => { show("hud", true); fim(); });
+const desce = (fundo, fim) => tween(fundo, fundo > 0 ? 1.6 + Math.min(4.5, Math.sqrt(fundo / 100)*.45) : 1.6, () => { show("hud", true); fim(); });
 function buildSquares(){ $("squares").innerHTML = QS.map(() => '<span class="sq"></span>').join(""); }
 function pintaSq(i, l){ const s = $("squares").children[i]; if (!s) return; s.classList.remove("now");
   if (!l) { s.classList.add("miss"); return; } const T = TIERS[l.t];
@@ -18,7 +18,7 @@ function cavaDoDia(){
   QS = DAY.ids.map(getQ).filter(Boolean);
   log = DAY.log.slice(0, QS.length); score = DAY.score; qi = log.length - 1; buildSquares(); log.forEach((l, i) => pintaSq(i, l));
   $("hDig").textContent = tr("dailyN", { n:DIA_N });
-  start(() => desce(score*M_PONTO, () => DAY.done ? endGame() : nextQ()));
+  start(() => desce(fundoDoLog(log), () => DAY.done ? endGame() : nextQ()));
 }
 function tiraDoSaco(){   // cavada livre: sorteia do saco do tema; a partir da 7ª, ~1 em 4 é uma que já saiu (resposta repetida não vale)
   const velhas = VISTAS.slice(-60, -4).filter(id => { const Q = getQ(id); return Q && Q.lista.filter(a => !usada(id, a)).length >= 3; });
@@ -66,7 +66,7 @@ function errou(txt){
   erroResp(txt);
 }
 function compFim(motivo){
-  const fundo = score*M_PONTO, rec = fundo > (EST.compMelhor || 0); if (rec) { EST.compMelhor = fundo; grava(KEY.est, EST); }
+  const fundo = fundoDoLog(log), rec = fundo > (EST.compMelhor || 0); if (rec) { EST.compMelhor = fundo; grava(KEY.est, EST); }
   COMPMSG = (motivo ? motivo + " · " : "") + (rec && fundo > 0 ? tr("newRec") : tr("compBest", { m:fmtL(EST.compMelhor || 0) }));
   endGame();
 }
@@ -113,7 +113,7 @@ async function submit(e){
   if (!free && !race && DAY) { DAY.log = [...log, entrada]; DAY.score = score + T.pts; DAY.pend = null; DAY.prazo = 0; grava(KEY.dia, DAY); }   // já vale, mesmo se a página fechar na descida
   lines = { from:moleD, lit:TIERS.map(() => false), alpha:1 };
   chip = { text:`“${aTxt(a).toUpperCase()}”`, col:null };
-  tween(moleD + T.m, 1.3 + Math.sqrt(T.m / 100)*.85, () => land(a, entrada));   // queda proporcional: mais pontos = mais fundo
+  tween(moleD + T.m, 2.6 + Math.sqrt(T.m / 100)*.66, () => land(a, entrada), true);   // mais rara = queda mais longa (COMUM 3,4 s, ULTRA 6,9 s); os efeitos da queda estão no js/queda.js
 }
 function land(a, entrada){
   mode = "land"; happy = true; const T = TIERS[a.tier]; chip.col = T.col;
@@ -142,14 +142,14 @@ function mostraCard(a, nova, picks){
   $("bNext").textContent = !free && qi === QS.length - 1 ? tr("see") : tr("keep"); show("bSurface", free);
   show("qp", false); show("card", true); $("bNext").focus();
 }
-function rankDe(m){ const lim = [0, 150, 300, 450, 600, 750].map(p => p*M_PONTO); let k = 0; lim.forEach((v, i) => { if (m >= v) k = i; }); return L10("ranks")[k]; }
+function rankDe(p){ let k = 0; [0, 150, 300, 450, 600, 750].forEach((v, i) => { if (p >= v) k = i; }); return L10("ranks")[k]; }
 function endGame(){
   mode = "end"; ["qp","bar","cdown","card","bSurface"].forEach(id => show(id, false));
-  const fundo = score*M_PONTO;
+  const fundo = fundoDoLog(log);
   if (!free && DAY && !DAY.done) { DAY.done = true; DAY.fundo = fundo; grava(KEY.dia, DAY); fechaDia(fundo); }
   $("eTitle").textContent = comp ? tr("compEnd") : free ? tr("freeEnd", { n:log.length }) : tr("dailyN", { n:DIA_N });
   $("eScore").textContent = `${score} ${tr("pts")}`;
-  $("eRank").textContent = rankDe(fundo); document.body.classList.add("fim");
+  $("eRank").textContent = rankDe(score); document.body.classList.add("fim");
   $("eGrid").innerHTML = log.map(l => { const T = l && TIERS[l.t]; return `<i style="background:${!T ? "#120c08" : T.col === "rainbow" ? "linear-gradient(135deg,#ff4d6d,#ffd257,#86c24f,#4c8dff,#a35cff)" : T.col}"></i>`; }).join("");
   $("eLayer").textContent = tr("dugTo", { m:fmtL(fundo), layer:L10("layers")[layerAt(fundo)].toLowerCase() });
   $("eLog").innerHTML = log.map((l, i) => { const Q = l && (DBY[l.id] || null), a = l && l.n ? { nome:l.n, en:l.ne, tier:l.t } : null;
@@ -168,5 +168,5 @@ const EMO = ["⬜","🟦","🟪","🟥","🟨","🌈"];
 const linkJogo = () => /^https?:$/.test(location.protocol) ? location.origin + location.pathname.replace(/index\.html$/, "") : "https://toupix-br.github.io/";
 function textoShare(){
   const cab = comp ? `TOUPIX · ${tr("compShare")}` : free ? `TOUPIX · ${tr("freeEnd", { n:log.length })}` : `TOUPIX #${DIA_N}`, s = seqAtual();
-  return `${cab} · ${fmtL(score*M_PONTO)} m${!free && s > 1 ? ` · 🔥${s}` : ""}\n${log.map(l => l ? EMO[l.t] : "⬛").join("")}\n${linkJogo()}`;
+  return `${cab} · ${fmtL(fundoDoLog(log))} m${!free && s > 1 ? ` · 🔥${s}` : ""}\n${log.map(l => l ? EMO[l.t] : "⬛").join("")}\n${linkJogo()}`;
 }

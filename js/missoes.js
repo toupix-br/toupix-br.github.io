@@ -22,7 +22,7 @@ const MISSOES_OUTRA = [
   { tipo:"acad",      ic:"🎓", meta:8, premio:35, pt:"Acerte 8 perguntas no Desafio Acadêmico", en:"Get 8 right in the Academic Challenge" },
   { tipo:"livre",     ic:"♾️", meta:8, premio:35, pt:"Acerte 8 perguntas na Cavada Livre", en:"Get 8 prompts right in Free Dig" },
   { tipo:"lendarias", ic:"🌟", meta:1, premio:35, pt:"Ache uma resposta LENDÁRIA ou melhor", en:"Find one answer that is LEGENDARY or better" },
-  { tipo:"metros",    ic:"📏", meta:5000, premio:35, pt:"Cave 5.000 m somando as cavadas", en:"Dig 5,000 m across your digs" },
+  { tipo:"metros",    ic:"📏", meta:8000, premio:35, pt:"Cave 8.000 m somando as cavadas", en:"Dig 8,000 m across your digs" },
   { tipo:"epicasSeg", ic:"💫", meta:2, premio:35, pt:"Ache 2 ÉPICAS ou melhores seguidas", en:"Find 2 EPIC or better in a row" }
 ];
 

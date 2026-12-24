@@ -129,7 +129,7 @@ var GUIA = (function () {
   const pf = cria("div", "guiaFim", "panel hide"); pf.setAttribute("role", "dialog"); pf.setAttribute("aria-labelledby", "guiaFimT"); document.body.appendChild(pf);
   let pagou = false;
   function pintaFim() {
-    pf.innerHTML = `<h2 id="guiaFimT">${tr("gFim")}</h2><p class="guiaM">${tr("gFimM", { m:fmtL(score*M_PONTO) })}</p>
+    pf.innerHTML = `<h2 id="guiaFimT">${tr("gFim")}</h2><p class="guiaM">${tr("gFimM", { m:fmtL(fundoDoLog(log)) })}</p>
       <ul><li><i>⛏️</i><span>${tr("gF1", { q:N_DIA })}</span></li><li><i>🔥</i><span>${tr("gF2")}</span></li><li><i>🪙</i><span>${tr(pagou ? "gF3" : "gF3b", { n:MOEDAS })}</span></li></ul>`;
     const vai = botao("guiaVai", "btn lava", "", emenda), casa = botao("guiaCasa", "btn ghost", "", () => { SOM.clique(); show("guiaFim", false); V6.voltar(); });
     vai.textContent = DAY && DAY.done ? tr("daySee") : tr("gVai"); casa.textContent = tr("gCasa"); pf.append(vai, casa);
