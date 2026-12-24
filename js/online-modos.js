@@ -34,7 +34,7 @@ $("oTipoSel").onchange = e => { oCfg().tipo = e.target.value; oCfgMuda(); };
 function oLimpaCena(lobby = true){
   if (ON) { ON.jogo = false; ON.velR = null; ON.velResR = null; ON.fimR = null; ON.velFim = null; ON.velPrim = null; ON.fimMandado = null; }
   race = false; RACE = null; free = false; comp = false; VEL_TECLADO.sai();
-  try { MASM_CENA.para(); } catch (e) {} document.body.classList.remove("masmorra", "masmLuta"); $("ans").placeholder = tr("ph"); if (ON) ON.masmFimT = 0;
+  try { MASM_CENA.para(); } catch (e) {} document.body.classList.remove("masmorra", "masmLuta"); mesaFecha(); mesaSaiRoleta(); $("ans").placeholder = tr("ph"); if (ON) ON.masmFimT = 0;
   try { if (window.VEL_CENA) VEL_CENA.sai(); } catch (e) {} document.body.classList.remove("velcena"); if (ON) ON.velCena = false;   // 30/11b
   ["toca","qp","bar","den","pbar","oRank","vRes","cdown","card","hud","oQuit","oBoom","bSurface","oFim","end","bSkip","cena","masm"].forEach(id => show(id, false));
   document.body.classList.remove("party", "toca", "fim"); $("bar").classList.remove("pula");
@@ -124,7 +124,7 @@ function masmSorteia(nv, usados){
   const todas = B.filter(p => p.nv === nv && (CFG.lang === "pt" || p.en)), livres = todas.filter(p => !us.has(p.id)), L = livres.length ? livres : todas;
   return L.length ? L[Math.floor(Math.random() * L.length)].id : null;
 }
-const masmPergunta = id => { if (id == null) return null; if (MASM_Q[id]) return MASM_Q[id];
+const masmPergunta = id => { if (id == null) return null; if (MASM_Q[id]) return MASM_Q[id]; if (typeof id === "string" && id.startsWith("#")) return mesaPergunta(id);   // # = pergunta do banco geral (js/masmorra-mesa.js)
   const p = (typeof BANCO_MASMORRA === "undefined" ? [] : BANCO_MASMORRA).find(x => x.id === id) || masmPerguntasNatal().find(x => x.id === id); return p ? (MASM_Q[id] = prepara(p, { fechada:true })) : null; };
 function corridaComeca(ids, c){   // só o líder. 9 s de contagem: cabe a entrada (floresta → portão → elevador)
   const t0 = FB.now() + 9000; c.tempo = Math.max(240, c.tempo || 240); c.vidas = c.vidasM ?? MASM_VIDAS;
@@ -168,6 +168,7 @@ const masmTem = nv => typeof BANCO_MASMORRA !== "undefined" && BANCO_MASMORRA.so
 function masmSegue(g, r){
   const m = g.m; if (!RACE || RACE.acabou || !m || g.gid !== RACE.g.gid) return;
   if (mode === "raceWait") { show("cdown", false); mode = "masmEspera"; }
+  if (m.pk) return mesaSegue(g, r);   // 24/12: só chefões, com mão de pôquer (js/masmorra-mesa.js)
   RACE.m = m; if (m.hp && !(m.f === "luta" || RACE.andar === m.a)) return;   // cheguei no fim da luta: espero o próximo andar
   if (m.a !== RACE.andar) masmAndar(g, r);
   if (m.hp) { if (RACE.fase === "luta") masmGolpes(g, r); if (m.f === "luta") return; if (RACE.fase === "luta") masmLutaRes(g, r); if (m.f === "desce" && RACE.fase === "res") masmDesce(); return; }   // CHEFÃO
@@ -189,8 +190,9 @@ function masmAndar(g, r){   // andar novo: a sala do líder, todos lado a lado, 
   mode = RACE.fantasma ? "raceFantasma" : "porta"; RACE.portaT = performance.now();
   ["qp","bar","bSkip","masm"].forEach(id => show(id, false)); $("hDig").textContent = masmTopo();
   const jog = g.order.filter(u => pl[u]).map(u => { const c = oViva(lv, u, "c", g) || {}; return { u, nome:pl[u].name, eu:u === eu, vivo:vivo(u), ap:u === eu ? RACE.ap : (c.ap || null) }; });
-  MASM_CENA.andar({ andar:m.a, sala:m.s, vagas:m.vg, jogadores:jog, fimEscolha:performance.now() + Math.max(0, m.t - FB.now()), vidas, vidasMax:RACE.vidasMax || vidas, inf:!RACE.vid, chefe:m.hp ? { max:m.hp, dur:m.t - m.t0, tipo:m.bx } : null, aoEscolher:i => masmEscolhe(i) });
+  MASM_CENA.andar({ andar:m.a, sala:m.s, vagas:m.vg, jogadores:jog, fimEscolha:performance.now() + Math.max(0, m.t - FB.now()), vidas, vidasMax:RACE.vidasMax || vidas, inf:!RACE.vid, chefe:m.hp ? { max:m.hp, hp:m.hv, dur:m.t - m.t0, tipo:m.bx, mesa:!!m.pk } : null, aoEscolher:i => masmEscolhe(i) });
   try { document.activeElement.blur(); } catch (e) {}   // sem foco automático: um Enter atrasado não abre porta sozinho
+  if (m.pk) return;
   if (m.hp) return masmLuta(m);
   if (RACE.fantasma) { $("cdown").innerHTML = `${tr("cOut")} · ${tr("rPts", { n:fmtL(score) })}`; show("cdown", true); } else masmRodape();
 }
@@ -237,8 +239,8 @@ function corridaGolpe(a){
   MASM_CENA.chefeGolpe(ON.uid, d, aTxt(a), masmCor(a.tier)); MASM_CENA.chefeVida(RACE.m.hp - MASM_JUNTOS.danoTotal(L.g));
 }
 function masmLutaRes(g, r){   // a luta acabou: prêmio ou dano, e todo mundo passa pela porta do meio
-  const m = g.m, eu = ON.uid, andar = m.a, win = !!m.win, bati = Object.keys(RACE.h.l).length > 0, antes = vidas, eraFantasma = RACE.fantasma;
-  RACE.fase = "res"; RACE.fim = Infinity; RACE.luta = null; mode = "raceMsg"; ["bar","qp"].forEach(id => show(id, false)); $("ans").blur();
+  const m = g.m, eu = ON.uid, andar = m.a, win = !!m.win, bati = RACE.mesa ? RACE.mesa.bati : Object.keys(RACE.h.l).length > 0, antes = vidas, eraFantasma = RACE.fantasma;
+  RACE.fase = "res"; RACE.fim = Infinity; RACE.luta = null; RACE.mesa = null; mode = "raceMsg"; ["bar","qp"].forEach(id => show(id, false)); $("ans").blur();
   if (!m.inf) { vidas = (m.v || {})[eu] ?? 0; if (!win) Object.keys(m.v || {}).forEach(u => { const a = RACE.vAntes[u] ?? 0, d = m.v[u]; if (d < a) MASM_CENA.evento(u, "dano", { antes:a, depois:d }); }); }
   if (win) { if (bati) score += CHEFE_PREMIO; if (eraFantasma && vidas > 0) RACE.fantasma = false; SOM.pousa(5); vib([40, 50, 120]); } else { SOM.urro(); SOM.bote(); vib([60, 40, 200]); }
   MASM_CENA.chefeFim(win);
@@ -314,6 +316,7 @@ function masmFantasma(){   // sem vidas: vira fantasma e continua vendo a masmor
   $("cdown").innerHTML = `${tr("cOut")} · ${tr("rPts", { n:fmtL(score) })} · ${tr("mAndar", { n:RACE.andar })}`; show("cdown", true); corridaPublica();
 }
 function corridaAcertou(a){
+  if (RACE.mesa) return mesaJoga(a);
   if (RACE.luta) return corridaGolpe(a);
   if (RACE.extra) return corridaExtra(a);
     // pontos da raridade × multiplicador da porta; espera os outros (o líder abre as portas)
@@ -327,7 +330,7 @@ function corridaAcertou(a){
   $("cdown").innerHTML = `“${esc(aTxt(a))}” · <b>${L10("tiers")[a.tier]}</b> · ${T.pts} × ${P.mult} = +${pts} · ${tr("mEsperando")}`; show("cdown", true);
 }
 function corridaPublica(){ if (!ON || !RACE) return; const c = { g:RACE.g.gid, d:score, n:RACE.andar || 0, x:RACE.acabou || RACE.fantasma ? 1 : 0 };
-  if (RACE.p) c.p = RACE.p; if (RACE.r) c.r = RACE.r; if (RACE.h) c.h = RACE.h; if (RACE.ap) c.ap = RACE.ap;
+  if (RACE.p) c.p = RACE.p; if (RACE.r) c.r = RACE.r; if (RACE.h) c.h = RACE.h; if (RACE.vt) c.vt = RACE.vt; if (RACE.ap) c.ap = RACE.ap;
   FB.update(oRef(`${ON.code}/live/${ON.uid}`), { c }); }
 function corridaParou(txt){ RACE.acabou = true; RACE.fim = Infinity; RACE.fimTotal = Infinity; mode = "raceFim"; ["bar","qp","bSkip","masm"].forEach(id => show(id, false)); $("cdown").innerHTML = txt; show("cdown", true); corridaPublica(); }
 function corridaSemVida(){ if (!RACE || RACE.acabou) return; if (!RACE.fantasma) masmFantasma(); }
@@ -340,6 +343,7 @@ function corridaAcabou(){   // o MEU tempo da porta acabou: aviso o líder (quem
   if (!RACE || RACE.acabou) return;
   if (FB.now() >= RACE.fimTotal) return corridaFimTempo();
   if (mode !== "ask") { RACE.fim = Infinity; return; }
+  if (RACE.mesa) return mesaTempo();
   if (RACE.extra || RACE.luta) { RACE.fim = Infinity; mode = "raceMsg"; show("bar", false); show("qp", false); $("ans").blur(); $("cdown").innerHTML = tr("mFechou"); show("cdown", true); return; }   // extras e chefão: aqui o tempo não tira vida
   RACE.fim = Infinity; mode = "raceMsg"; show("bar", false); $("ans").blur(); log.push(null); SOM.sem(); vib([60, 40, 60]); show("qp", false);
   $("cdown").innerHTML = `${tr("mTempo")}${RACE.vid ? ` · −${(RACE.porta || PORTAS[0]).vid} ❤` : ""} · ${tr("mEsperando")}`; show("cdown", true);
@@ -350,6 +354,7 @@ const masmCtx = (g, vivos) => ({ portas:PORTAS, vivos, sorteia:masmSorteia, sort
 function corridaTick(g){
   if (g.phase !== "go" || ON.fimMandado === g.t0 || !window.MASM_JUNTOS || !window.MASM_CENA) return;
   const agora = FB.now(); if (agora < g.t0) return;
+  if (g.m ? g.m.pk : mesaLigada()) return mesaTick(g);
   const base = JSON.stringify(g.m || null);
   if (ON.masmBase === base && performance.now() - ON.masmBaseT < 2000) return;   // já mandei a mudança deste estado: espera o banco devolver (sem gravar 2×)
   const pl = ON.room.players || {}, lv = ON.room.live || {}, vivos = g.order.filter(u => pl[u]);
@@ -395,10 +400,10 @@ function corridaTick(g){
   document.head.appendChild(st);
   const T = { pt:{ mAndar:"ANDAR {n}", mTempo:"O TEMPO ACABOU", mEscolha:"ESCOLHA UMA PORTA", mPorta_facil:"FÁCIL", mPorta_media:"MÉDIA", mPorta_dificil:"DIFÍCIL", mLotou:"LOTOU!", mPenal:"−2 s (demorou pra escolher)", mEsperando:"ESPERANDO OS OUTROS…", mVagas:"VAGAS POR PORTA: {n}",
                     mAbriu:"PORTA ABERTA! +{p} · manda mais: vale metade", mMais:"mais uma…", mExtra1:"1 resposta extra · +{p}", mExtraN:"{n} respostas extras · +{p}", mFechou:"FECHANDO O ANDAR…",
-                    mAtaque:"ataque!", mChefeDica:"TODOS CONTRA ELE! resposta rara bate mais", mJaDisse:"“{name}” já foi, tenta outra", mVenceu:"CHEFÃO DERROTADO!", mVoltou:"VOCÊ VOLTOU COM 1 ❤", mPerdeu:"O CHEFÃO VENCEU ESSA", mChefe_medusa:"MEDUSA", mChefe_minotauro:"MINOTAURO", mChefe_ness:"LEVIATÃ", mChefe_krampus:"KRAMPUS" },
+                    mAtaque:"ataque!", mChefeDica:"TODOS CONTRA ELE! resposta rara bate mais", mJaDisse:"“{name}” já foi, tenta outra", mVenceu:"CHEFÃO DERROTADO!", mVoltou:"VOCÊ VOLTOU COM 1 ❤", mPerdeu:"O CHEFÃO VENCEU ESSA", mChefe_medusa:"MEDUSA", mChefe_minotauro:"MINOTAURO", mChefe_ness:"LEVIATÃ", mChefe_krampus:"KRAMPUS", mChefe_ciclope:"CICLOPE", mChefe_centimano:"CENTÍMANO", mChefe_kitsune:"KITSUNE", mChefe_kappa:"KAPPA" },
               en:{ mAndar:"FLOOR {n}", mTempo:"TIME'S UP", mEscolha:"CHOOSE A DOOR", mPorta_facil:"EASY", mPorta_media:"MEDIUM", mPorta_dificil:"HARD", mLotou:"FULL!", mPenal:"−2 s (slow to choose)", mEsperando:"WAITING FOR THE OTHERS…", mVagas:"SPOTS PER DOOR: {n}",
                     mAbriu:"DOOR OPEN! +{p} · keep going: half points", mMais:"one more…", mExtra1:"1 extra answer · +{p}", mExtraN:"{n} extra answers · +{p}", mFechou:"CLOSING THE FLOOR…",
-                    mAtaque:"attack!", mChefeDica:"ALL AGAINST IT! rare answers hit harder", mJaDisse:"“{name}” is taken, try another", mVenceu:"BOSS DEFEATED!", mVoltou:"YOU'RE BACK WITH 1 ❤", mPerdeu:"THE BOSS WON THIS ONE", mChefe_medusa:"MEDUSA", mChefe_minotauro:"MINOTAUR", mChefe_ness:"LEVIATHAN", mChefe_krampus:"KRAMPUS" } };
+                    mAtaque:"attack!", mChefeDica:"ALL AGAINST IT! rare answers hit harder", mJaDisse:"“{name}” is taken, try another", mVenceu:"BOSS DEFEATED!", mVoltou:"YOU'RE BACK WITH 1 ❤", mPerdeu:"THE BOSS WON THIS ONE", mChefe_medusa:"MEDUSA", mChefe_minotauro:"MINOTAUR", mChefe_ness:"LEVIATHAN", mChefe_krampus:"KRAMPUS", mChefe_ciclope:"CYCLOPS", mChefe_centimano:"HECATONCHEIRE", mChefe_kitsune:"KITSUNE", mChefe_kappa:"KAPPA" } };
   Object.assign(STR.pt, T.pt); Object.assign(STR.en, T.en);
   setInterval(() => { try { if (!race || !RACE || RACE.acabou || (mode !== "ask" && mode !== "porta")) return; const t = masmTopo(); $("hDig").textContent = t;   // o relógio da partida corre na tela
     if (mode === "ask") $("qLabel").textContent = t; else masmRodape(); } catch (e) {} }, 500);

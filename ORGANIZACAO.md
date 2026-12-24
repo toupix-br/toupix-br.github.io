@@ -260,6 +260,15 @@ Pra desligar: `CAMADAS_VIVAS = false` no começo do arquivo.
 - Onde fica: a regra e os números em `masmorra-juntos.js`; o desenho dos bichos em `masmorra-chefe.js`; a luta na tela em `masmorra-cena.js` (`chefe...`);
   o que a pessoa digita em `js/online-modos.js` (`masmLuta`, `masmExtra`). Usa os mesmos lugares do Firebase, **não precisa de regra nova**.
 
+## Masmorra: só chefões, com combos de pôquer (24/12)
+- **Duas versões no jogo.** `MASM_VERSAO` (`masmorra-poker.js`): "chefes" é a nova, "portas" é a de antes, inteira. `?masmorra=chefes` ou `?masmorra=portas` no link troca só pra quem abriu;
+  quem manda é o celular do **líder** da sala (`game.m.pk`), os outros seguem.
+- **Rodada**: uma pergunta pra sala toda, 25 s. Cada resposta certa vira uma carta da raridade dela. O melhor combo da mesa bate junto, multiplicado (`MAOS`), e as outras cartas batem sozinhas (`VALOR`).
+- **Vidas**: em grupo, quem não responde perde 1 (andares 1 a 3), 2 (4 a 6) ou 3 (7 em diante), nunca todas de uma vez (`perda`). Da rodada 6 em diante (`FURIA`) todo mundo perde 1 por rodada.
+- **Caça-níqueis** a cada 2 chefões (`ROLETA_CADA`): 3 itens, a sala vota, o mais votado vale pra todos; empate é sorteado entre os empatados. Não tem ligação nenhuma com moedas.
+- Perguntas: do banco geral, só as que têm bastante resposta em todas as raridades (`mesaBanco`). A vida do chefão (`vidaChefe`) foi acertada por simulação: umas 3 a 5 rodadas com qualquer tamanho de sala.
+- Onde fica: regra em `masmorra-poker.js`; tela e digitação em `js/masmorra-mesa.js`; bichos em `masmorra-chefe.js` (`NOVOS`: Ciclope, Centímano, Kitsune, Kappa). Usa os mesmos lugares do Firebase, **não precisa de regra nova**.
+
 ## Missões do dia (23/12)
 - `js/missoes.js` + `css/missoes.css`. Três por dia, iguais pra todo mundo, uma de cada lista (`MISSOES_FACIL`, `MISSOES_MEDIA`, `MISSOES_OUTRA`): 15, 25 e 35 moedas, mais 25 por fazer as três.
   Ficam no botão MISSÕES da tela inicial, em cima das conquistas (é o mesmo painel). Pra desligar: `MISSOES_LIGADAS = false`.

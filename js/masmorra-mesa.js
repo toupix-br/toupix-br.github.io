@@ -1,0 +1,184 @@
+/* ================= MASMORRA · SÓ CHEFÕES, COM MÃO DE PÔQUER (24/12/2026, pedido do quito) =================
+   O que cada celular mostra e digita. A regra e os números: masmorra-poker.js. A cena: masmorra-cena.js. Os bichos: masmorra-chefe.js.
+   Cada resposta certa vira uma carta da raridade dela: o melhor combo da mesa bate junto (multiplicado) e as outras batem sozinhas. A cada 2 chefões, o caça-níqueis.
+   A versão com portas continua inteira no js/online-modos.js: pra voltar, troque MASM_VERSAO pra "portas" (no masmorra-poker.js) ou abra com ?masmorra=portas.
+   Quem manda é o celular do líder: os outros seguem game.m (m.pk = esta versão). */
+const mesaLigada = () => !!window.MASM_POKER && MASM_VERSAO === "chefes" && !!window.MASM_CHEFE && mesaBanco().length > 0;
+// perguntas do banco geral que têm bastante resposta em TODAS as raridades (sem isso não dá pra montar as mãos raras). Fora: as muito específicas
+let MESA_B = null;
+const MESA_MIN = [4, 6, 6, 6, 4, 2], MESA_FORA = /^(ci|hi)_|^mu_(opera|punk)|^mx_(matematico|revolucao|sitio_arq)$/;
+function mesaBanco(){
+  if (!MESA_B) MESA_B = DESC.filter(d => { if (!d.fonte || d.h || d.fam !== "curada" || MESA_FORA.test(d.id)) return false; const n = NIV.map(k => (d.fonte[k] || []).length);
+    return n.reduce((s, x) => s + x, 0) >= 60 && n[0] + n[1] >= 14 && n.every((x, i) => x >= MESA_MIN[i]); });
+  return CFG.lang === "pt" ? MESA_B : MESA_B.filter(d => d.en);
+}
+const mesaPergunta = id => { const Q = getQ(id.slice(1)); return Q ? (MASM_Q[id] = { ...Q, id, fechada:true }) : null; };   // # na frente = do banco geral; só vale o que está na lista
+const mesaUm = L => L[Math.floor(Math.random() * L.length)];
+function mesaSorteiaPergunta(usados, m){
+  const us = new Set(usados || []), livre = L => { const x = L.filter(p => !us.has(p)); return x.length ? x : L; };
+  if (m && m.bx === "krampus") { const N = masmPerguntasNatal().filter(p => CFG.lang === "pt" || p.en).map(p => p.id); if (N.length) return mesaUm(livre(N)); }
+  return mesaUm(livre(mesaBanco().map(d => "#" + d.id)));
+}
+function mesaSorteiaChefe(usados){   // sem repetir na partida; no evento de Natal o Krampus entra, com pergunta de Natal
+  const us = usados || []; if (window.NATAL && NATAL.on && !us.includes("@krampus") && masmPerguntasNatal().length && Math.random() < KRAMPUS_CHANCE) return { bx:"krampus", id:mesaSorteiaPergunta(us, { bx:"krampus" }) };
+  const L = MASM_CHEFE.LISTA.map(c => c.id), ultimo = us.filter(x => String(x)[0] === "@").pop(), livres = L.filter(x => !us.includes("@" + x)); return { bx:mesaUm(livres.length ? livres : L.filter(x => "@" + x !== ultimo)) };
+}
+const mesaCota = () => MASM_POKER.cotaDe(RACE.m, ON.uid);
+const mesaTxt = d => String(d).replace(".", CFG.lang === "pt" ? "," : ".");
+const mesaNome = i => tr("mMao_" + MASM_POKER.MAOS[i].id);
+function mesaSegue(g, r){
+  const m = RACE.m = g.m, chegando = ["res", "rol", "sorte", "desce"].includes(m.f); if (chegando && RACE.andar !== m.a) return;   // cheguei no fim da luta: espero o próximo chefão
+  if (m.a !== RACE.andar) { masmAndar(g, r); RACE.mesa = { rd:0, g:{}, ditas:{}, bati:false, mao:0 }; document.body.classList.add("masmLuta", "masmMesa");
+    SOM.urro(REDUZ ? 0 : .75); if (m.bx === "krampus") SOM.guizos(); vib([60, 690, 260]); }
+  const M = RACE.mesa;
+  if (m.f === "luta") { if (M.rd !== m.rd) mesaRodada(m); return mesaCartas(g, r); }
+  if (m.f === "mao") { if (M.mao !== m.rd) mesaMostra(g, r); return; }
+  if (RACE.fase === "luta") { mesaFecha(); masmLutaRes(g, r); }
+  if (m.f === "rol" || m.f === "sorte") return mesaRoleta(g, r);
+  mesaSaiRoleta();
+  if (m.f === "desce" && RACE.fase === "res") masmDesce();
+}
+function mesaRodada(m){   // rodada nova: outra pergunta, mesa vazia
+  const M = RACE.mesa, Q = masmPergunta((m.q || [])[0]); Object.assign(M, { rd:m.rd, g:{}, ditas:{} }); RACE.fase = "luta"; $("mMao").classList.add("hide"); if (!Q) return;
+  RACE.h = { a:m.a, rd:m.rd, l:{} }; RACE.i++; qi = RACE.i; curQ = Q; lines = null; chip = null;
+  $("qTag").textContent = etiqueta(Q); $("qText").textContent = qTxt(Q); nota(Q); show("cdown", false);
+  const fim = Math.min(m.t - MASM_POKER.MARGEM_MS, RACE.fimTotal), resta = (fim - FB.now()) / 1000; RACE.fim = fim; RACE.tot = MASM_POKER.LUTA_MS / 1000;
+  ask(Math.max(.1, resta)); $("ans").placeholder = tr("mCarta"); $("qLabel").textContent = masmTopo(); show("qp", true); show("bSkip", false); $("bar").classList.remove("pula");
+  masmDiz(m.rd >= MASM_POKER.FURIA ? tr("mFuria") : tr(Object.keys((ON.room || {}).players || {}).length < 2 ? "mMesaSo" : "mMesaDica", { n:mesaCota() }));
+  MASM_CENA.chefeRodada(m.t - m.t0); MASM_CENA.chefeVida(m.hv); mesaDesenha(); mesaTopo();
+}
+function mesaCartas(g, r){   // junta as cartas de todo mundo; cada resposta aparece no balão de quem deu
+  const m = g.m, M = RACE.mesa, lv = r.live || {}, antes = Object.keys(M.g).length; Object.assign(M.g, m.g || {});
+  g.order.forEach(u => { const c = u === ON.uid ? { h:RACE.h } : oViva(lv, u, "c", g), h = c && c.h; if (!h || h.a !== m.a || h.rd !== m.rd) return;
+    Object.entries(h.l || {}).forEach(([k, t]) => { if (!(k in M.g)) M.g[k] = [t, u]; if (u === ON.uid || M.ditas[u + k]) return; M.ditas[u + k] = 1; const a = curQ.lista[+k.slice(1)]; if (a) MASM_CENA.chefeDiz(u, aTxt(a), masmCor(t)); }); });
+  if (Object.keys(M.g).length !== antes) mesaDesenha();
+}
+function mesaJoga(a){
+  const m = RACE.m, M = RACE.mesa, k = "k" + a.i, T = TIERS[a.tier], n = Object.keys(RACE.h.l).length, max = mesaCota();
+  if (m.f !== "luta" || m.rd !== M.rd || n >= max) return;
+  if (k in M.g) return erroResp(tr("mJaDisse", { name:aTxt(a) }));
+  M.g[k] = [a.tier, ON.uid]; RACE.h.l[k] = a.tier; M.bati = true; score += T.pts; log.push({ id:curQ.id, k:a.chaves[0], n:a.nome, ne:a.en || null, t:a.tier, x:1 });
+  EST.tiers[a.tier] = (EST.tiers[a.tier] || 0) + 1; grava(KEY.est, EST); SOM.pousa(a.tier); vib(25); corridaPublica(); MASM_CENA.chefeDiz(ON.uid, aTxt(a), masmCor(a.tier)); mesaDesenha(); mesaTopo();
+  if (n + 1 >= max) { mode = "raceMsg"; RACE.fim = Infinity; show("bar", false); $("ans").blur(); $("cdown").innerHTML = `${esc(aTxt(a))} · <b>${L10("tiers")[a.tier]}</b> · ${tr("mEsperando")}`; return show("cdown", true); }
+  masmDiz(`${esc(aTxt(a))} · ${L10("tiers")[a.tier]} · +${T.pts} ${tr("pts")} · ${tr(max - n - 1 === 1 ? "mFalta1" : "mFaltaN", { n:max - n - 1 })}`); masmLimpaResp();
+}
+function mesaTempo(){ RACE.fim = Infinity; mode = "raceMsg"; show("bar", false); $("ans").blur(); $("cdown").innerHTML = tr("mFechaMao"); show("cdown", true); }
+// a carta: a cor é a raridade
+const mesaCarta = (t, dentro, extra) => `<div class="mCarta t${t}${dentro ? "" : " fora"}" style="--c:${masmCor(t)}">${extra || `<b>${L10("tiers")[t]}</b>`}</div>`;
+function mesaDesenha(){   // a mesa, dentro da caixa da pergunta: o combo de agora na frente, as que batem sozinhas depois
+  const M = RACE.mesa, m = RACE.m, h = MASM_POKER.melhorMao(M.g, MASM_POKER.valorDe(m, M.g)), L = h ? h.c.concat(h.s) : [], tem = k => MASM_POKER.item(m, ON.uid, k);
+  $("mMesa").innerHTML = `<div class="mFila${L.length > 5 ? " cheia" : ""}">${L.slice(0, 12).map(k => mesaCarta(M.g[k][0], h.c.includes(k) || !h.i)).join("")}${`<div class="mCarta vazia"></div>`.repeat(Math.max(0, 5 - L.length))}</div>
+    <div class="mConta">${h ? `${h.i ? `<b>${mesaNome(h.i)} ×${mesaTxt(MASM_POKER.MAOS[h.i].x)}</b> · ` : ""}${tr("mDano", { n:fmtL(h.d) })}` : tr("mMesaVazia")}${MASM_POKER.ITENS.filter(tem).map(k => `<img class="mIt" src="${mesaIcone(k)}" alt="${tr("mIt_" + k)}">`).join("")}</div>`;
+}
+const mesaTopo = () => { if (RACE && RACE.mesa) { const e = $("mMao").classList.contains("hide") ? $("qp") : $("mMao"); if (!e.classList.contains("hide")) MASM_CENA.chefeTopo(e.offsetTop + e.offsetHeight); } };
+addEventListener("resize", mesaTopo);
+function mesaFecha(){ const e = $("mMao"); if (e) e.classList.add("hide"); document.body.classList.remove("masmMesa"); }
+function mesaMostra(g, r){   // a mão da mesa: cartas, nome da mão, conta, e a pancada no chefão
+  const m = g.m, M = RACE.mesa, h = m.h || { i:-1 }, eu = ON.uid, pl = r.players || {}, cs = h.c || [], Q = masmPergunta((m.q || [])[0]), a = m.a, rd = m.rd, vale = f => () => { try { if (RACE && RACE.andar === a && RACE.mesa && RACE.mesa.mao === rd && RACE.m.a === a && RACE.m.rd === rd && RACE.m.f !== "luta" && RACE.fase === "luta") f(); } catch (e) { console.error("[masmorra]", e); } };
+  M.mao = rd; M.rd = rd; RACE.fase = "luta"; RACE.fim = Infinity; if (mode !== "raceFantasma") mode = "raceMsg"; ["bar", "qp", "cdown"].forEach(id => show(id, false)); $("ans").blur();
+  const nome = u => esc(u === eu ? tr("mVc") : (pl[u] || {}).name || "?"), txt = k => { const x = Q && Q.lista[+k.slice(1)]; return x ? esc(aTxt(x)) : ""; }, X = h.i >= 0 ? MASM_POKER.MAOS[h.i] : null, val = MASM_POKER.valorDe(m, m.g || {}), so = h.s || [];
+  // em cima, as cartas do combo (sem combo: as 5 mais fortes); embaixo, os ataques individuais, cada um com o seu dano
+  const cima = h.i > 0 ? cs : so.slice(0, 5), baixo = h.i > 0 ? so : so.slice(5), dano = {}; let resto = h.dc || 0; cs.forEach((k, i) => { const d = i === cs.length - 1 ? resto : Math.round(h.dc * val(k) / h.b); resto -= d; dano[k] = d; }); so.forEach(k => dano[k] = val(k));
+  const conta = [h.i > 0 ? `${h.b} × ${mesaTxt(X.x)}` : "", h.i > 0 && so.length ? tr("mSozinhas", { n:fmtL(h.di) }) : "", h.ve ? tr("mVeneno", { n:fmtL(h.ve) }) : ""].filter(Boolean).join(" + ");
+  $("mMao").innerHTML = X ? `<div class="mFila">${cima.map((k, i) => { const [t, u] = m.g[k]; return mesaCarta(t, true, `<i>${L10("tiers")[t]}</i><b>${txt(k)}</b><small>${nome(u)}</small>`).replace("style=\"", `style="--i:${i};`); }).join("")}</div>
+    ${baixo.length ? `<div class="mSolo${baixo.length > 4 ? " muitos" : ""}">${baixo.slice(0, 10).map(k => `<span style="--c:${masmCor(m.g[k][0])}"><u>${txt(k)}</u><b>−${dano[k]}</b></span>`).join("")}${baixo.length > 10 ? `<span>+${baixo.length - 10}</span>` : ""}</div>` : ""}
+    <div class="mNomeMao f${h.i}">${mesaNome(h.i)}</div><div class="mConta">${conta ? conta + " = " : ""}<b>${tr("mDano", { n:fmtL(h.d) })}</b></div>` : `<div class="mNomeMao f0">${tr("mNinguem")}</div>${h.ve ? `<div class="mConta">${tr("mVeneno", { n:fmtL(h.ve) })}</div>` : ""}`;
+  $("mMao").classList.remove("hide"); mesaTopo();
+  if (X) { SOM.pousa(Math.min(5, Math.max(0, h.i - 1))); if (cs.some(k => m.g[k][1] === eu) && X.pts) { score += X.pts; corridaPublica(); }
+    const bate = REDUZ ? 400 : 1500, todas = cs.concat(so), passo = Math.min(110, 700 / todas.length); todas.forEach((k, i) => setTimeout(vale(() => MASM_CENA.chefeGolpe(m.g[k][1], dano[k], "", masmCor(m.g[k][0]))), bate + (REDUZ ? 0 : i * passo)));
+    setTimeout(vale(() => { MASM_CENA.chefeVida(m.hv); vib(h.i >= 5 ? [40, 50, 120] : 40); }), bate + 380); } else MASM_CENA.chefeVida(m.hv);
+  // depois ele revida: em grupo, quem não jogou carta perde vidas (mais nos andares altos); na fúria, todo mundo perde. O escudo segura uma vez
+  const antes = RACE.vAntes, feridos = m.inf ? [] : Object.keys(m.v || {}).filter(u => m.v[u] < (antes[u] ?? 0)); RACE.vAntes = { ...(m.v || {}) };
+  const def = h.def || [];
+  if (feridos.length || def.length) setTimeout(vale(() => { MASM_CENA.chefeAtaca(); SOM.urro(); SOM.bote(); feridos.forEach(u => MASM_CENA.evento(u, "dano", { antes:antes[u], depois:m.v[u] }));
+    def.forEach(u => MASM_CENA.chefeDiz(u, tr("mSegurou"), "#8ad4ff")); if (def.includes(eu)) { $("cdown").innerHTML = tr("mEscudoSegurou"); show("cdown", true); }
+    if (feridos.includes(eu)) { const foi = (antes[eu] ?? 0) - (m.v[eu] ?? 0); vidas = m.v[eu] ?? 0; vib([60, 40, 200]); $("cdown").innerHTML = `${tr(MASM_POKER.quantas(m.g, eu) ? "mFuriaDoeu" : "mSemCarta")} · −${foi} ❤`; show("cdown", true); if (vidas <= 0 && !RACE.fantasma) masmFantasma(); } }), REDUZ ? 900 : 3300);
+}
+/* ----- CAÇA-NÍQUEIS: três rolos giram e param em 3 itens; cada um vota num (dá pra trocar de ideia) e o mais votado vale pra sala toda ----- */
+const MESA_ICO = {   // desenhos 12 x 12
+  escudo:["............", ".kkkkkkkkkk.", ".kaaaabbbbk.", ".kabbabccck.", ".kabbabccck.", ".kaaaabbbbk.", ".kbbbbcccck.", "..kbbbccck..", "..kbbbccck..", "...kbbcck...", "....kbck....", ".....kk....."],
+  veneno:["....kkkk....", "....kmmk....", "....kkkk....", "....kwwk....", "...kwwwwk...", "..kwggggwk..", ".kwgggGggwk.", ".kwggggggwk.", ".kwgGggggwk.", ".kwggggGgwk.", "..kwwwwwwk..", "...kkkkkk..."],
+  forca:["..........kk", ".........ksk", "........kssk", ".......kssk.", "......kssk..", ".....kssk...", ".k..kssk....", ".kokssk.....", "..kook......", "..kokok.....", ".kmk.kk.....", ".kk........."],
+  carta:["....kkkkkkk.", "....kwwwwwk.", ".kkkkkkkkwk.", ".kwwwwwwkwk.", ".kwrwwwwkwk.", ".kwwrrwwkwk.", ".kwrrrrwkwk.", ".kwwrrwwkwk.", ".kwwwwwwkkk.", ".kwwwwrwk...", ".kwwwwwwk...", ".kkkkkkkk..."],
+  vida:["............", "..kkk..kkk..", ".krrrkkrrrk.", "krhhrrrrrrrk", "krhrrrrrrrrk", "krrrrrrrrrdk", ".krrrrrrrdk.", "..krrrrrdk..", "...krrrdk...", "....krdk....", ".....kk.....", "............"] };
+const MESA_COR = { k:"#120c08", a:"#8ad4ff", b:"#4c8dff", c:"#2f5fc4", m:"#8a5a30", w:"#f3e8cf", g:"#6fc24f", G:"#c8f09a", s:"#cfe0ea", o:"#ffd257", r:"#ff4d6d", h:"#ffb3c0", d:"#b52a46" }, MESA_PNG = {};
+function mesaIcone(k){ if (!MESA_PNG[k]) { const c = document.createElement("canvas"); c.width = c.height = 48; const x = c.getContext("2d"); MESA_ICO[k].forEach((l, y) => [...l].forEach((ch, i) => { const cor = MESA_COR[ch]; if (cor) { x.fillStyle = cor; x.fillRect(i * 4, y * 4, 4, 4); } })); MESA_PNG[k] = c.toDataURL(); } return MESA_PNG[k]; }
+function mesaRoleta(g, r){
+  const m = g.m, e = $("mRol"), pl = r.players || {}, lv = r.live || {}, eu = ON.uid, op = m.op || [], naSala = g.order.filter(u => pl[u]), so = naSala.length < 2, chave = m.a + m.f;
+  if (RACE.rol !== m.a) {   // rolos girando: param um de cada vez
+    RACE.rol = m.a; RACE.vt = null; show("cdown", false); mode = "raceMsg"; const I = MASM_POKER.ITENS, tira = k => I.concat(I, I).map(x => `<img src="${mesaIcone(x)}" alt="">`).join("") + `<img src="${mesaIcone(k)}" alt="">`;
+    e.innerHTML = `<div class="mrT">${tr("mRolTit")}</div><div class="mrS"></div><div class="mrF">${op.map((k, i) => `<button type="button" class="mrO" data-i="${i}" style="--i:${i}"><span class="mrJ"><span class="mrR">${tira(k)}</span></span><b>${tr("mIt_" + k)}</b><small>${tr("mItd_" + k)}</small><em></em></button>`).join("")}</div><div class="mrB"><i style="animation-duration:${Math.max(.1, (m.t - FB.now()) / 1000)}s"></i></div>`;
+    e.classList.remove("hide", "fim"); document.body.classList.add("masmRol"); if (!REDUZ) for (let i = 0; i < 14; i++) setTimeout(() => { if (RACE && RACE.rol === m.a) SOM.tique(false); }, i * 120); op.forEach((k, i) => setTimeout(() => { if (RACE && RACE.rol === m.a) SOM.passou(); }, REDUZ ? 0 : 1000 + i * 350));
+  }
+  const votos = m.f === "sorte" ? { ...(m.vt || {}) } : Object.fromEntries(naSala.map(u => { const c = u === eu ? { vt:RACE.vt } : oViva(lv, u, "c", g), v = c && c.vt; return v && v.a === m.a ? [u, v.i] : null; }).filter(Boolean));
+  e.querySelectorAll(".mrO").forEach((b, i) => { const q = Object.keys(votos).filter(u => votos[u] === i); b.classList.toggle("meu", votos[eu] === i); b.querySelector("em").textContent = so ? "" : q.map(u => u === eu ? tr("mVc") : (pl[u] || {}).name || "?").join(", "); b.dataset.n = so || !q.length ? "" : q.length; b.classList.toggle("ganhou", m.f === "sorte" && m.ven === i); });
+  e.querySelector(".mrS").textContent = m.f === "sorte" ? tr(m.emp && !so ? "mRolEmpate" : so ? "mRolSeu" : "mRolGanhou", { n:tr("mIt_" + op[m.ven]) }) : tr(so ? "mRolEscolha" : "mRolVote");
+  if (m.f === "sorte" && RACE.rolF !== chave) { RACE.rolF = chave; e.classList.add("fim"); SOM.pousa(4); vib([40, 50, 120]); if (!m.inf) { vidas = (m.v || {})[eu] ?? vidas; } }
+}
+function mesaVota(i){ const m = RACE && RACE.m; if (!m || m.f !== "rol" || !(i >= 0 && i < (m.op || []).length) || RACE.acabou) return; RACE.vt = { a:m.a, i }; SOM.clique(); corridaPublica(); mesaRoleta(ON.room.game, ON.room); }
+function mesaSaiRoleta(){ const e = $("mRol"); if (e && !e.classList.contains("hide")) { e.classList.add("hide"); document.body.classList.remove("masmRol"); } }
+function mesaTick(g){   // LÍDER: roda a regra e grava em game.m (igual ao corridaTick das portas)
+  const agora = FB.now(), base = JSON.stringify(g.m || null); if (ON.masmBase === base && performance.now() - ON.masmBaseT < 2000) return;
+  const pl = ON.room.players || {}, lv = ON.room.live || {}, vivos = g.order.filter(u => pl[u]), ctx = { vivos, jogadores:g.order, vidas:g.cfg.vidas || 0, inf:!((g.cfg.vidas || 0) > 0), fimPartida:g.fim, sorteiaPergunta:mesaSorteiaPergunta, sorteiaChefe:mesaSorteiaChefe, salaDoAndar:(a, usada) => MASM_CENA.salaDoAndar(a, usada) };
+  let novo;
+  if (!g.m) novo = MASM_POKER.novoAndar(null, agora, ctx);
+  else {
+    const cartas = vivos.map(u => { const c = oViva(lv, u, "c", g); return c && c.h ? { ...c.h, u } : null; }).filter(Boolean), votos = Object.fromEntries(vivos.map(u => [u, (oViva(lv, u, "c", g) || {}).vt])), p = MASM_POKER.proxFase(g.m, agora, { ...ctx, cartas, votos });
+    if (!p) return; if (p.fim) { ON.fimMandado = g.t0; FB.update(oGame(), { phase:"fim" }); return; }
+    novo = p.novo ? MASM_POKER.novoAndar(g.m, agora, ctx) : { ...g.m, ...p };
+  }
+  ON.masmBase = base; ON.masmBaseT = performance.now(); FB.update(oGame(), { m:novo });
+}
+(function(){
+  const mesa = document.createElement("div"); mesa.id = "mMesa"; $("qText").after(mesa);
+  const mao = document.createElement("div"); mao.id = "mMao"; mao.className = "hide"; mao.setAttribute("aria-live", "polite"); document.body.appendChild(mao);
+  const rol = document.createElement("div"); rol.id = "mRol"; rol.className = "hide"; rol.setAttribute("role", "dialog"); document.body.appendChild(rol);
+  rol.addEventListener("click", e => { const b = e.target.closest(".mrO"); if (b) mesaVota(+b.dataset.i); });
+  document.addEventListener("keydown", e => { if (rol.classList.contains("hide")) return; const n = "123".indexOf(e.key); if (n >= 0) { e.preventDefault(); mesaVota(n); } });
+  const st = document.createElement("style"); st.textContent = `
+  #mMesa { display:none; } body.masmMesa #mMesa { display:block; } body.masmMesa #qp .qh { display:none; }
+  body.masmMesa .qt { margin:6px 0 8px; }
+  .mFila { display:flex; gap:6px; justify-content:center; }
+  .mCarta { --c:#9a9a9a; flex:1 1 0; min-width:0; max-width:112px; box-sizing:border-box; background:#f3e8cf; color:#1a120c; border:2px solid #120c08; box-shadow:inset 0 0 0 2px var(--c), 2px 2px 0 #0008; font-family:var(--display); text-align:center; overflow:hidden; }
+  #mMesa .mCarta { height:24px; line-height:20px; background:var(--c); animation:mCai .22s ease both; } #mMesa .mCarta b { font-size:clamp(8px, 2.3vw, 11px); font-weight:700; letter-spacing:0; }
+  #mMesa .mCarta.vazia { background:#0006; border:2px dashed #f3e8cf33; box-shadow:none; animation:none; }
+  .mCarta.t5 { background:linear-gradient(100deg, #ff9a9a, #ffe07a 30%, #9af0a8 55%, #8ad4ff 78%, #d9a8ff) !important; }
+  #mMesa .mFila.cheia { gap:3px; } #mMesa .mFila.cheia .mCarta b { font-size:0; } #mMesa .mCarta.fora { opacity:.55; } .mIt { width:16px; height:16px; margin-left:7px; vertical-align:-4px; image-rendering:pixelated; }
+  .mSolo { display:flex; justify-content:center; gap:4px; margin-top:7px; animation:mBate .3s .7s both; } .mSolo span { font-family:var(--ui); font-size:11px; line-height:18px; padding:0 6px; background:#1a120ce6; color:#f3e8cf; border-left:4px solid var(--c, #9a9a9a); display:flex; gap:5px; min-width:0; white-space:nowrap; } .mSolo u { text-decoration:none; overflow:hidden; text-overflow:ellipsis; } .mSolo b { color:var(--gold); } .mSolo.muitos u { display:none; } body.masmMesa .ql { white-space:nowrap; } @media (max-width:520px) { body.masmMesa .ql { letter-spacing:1px; } #mMao .mConta { font-size:12px; } #mMao .mConta b { font-size:15px; } }
+  #mRol { position:fixed; inset:0; z-index:5; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:12px; padding:16px 12px 40px; box-sizing:border-box; background:radial-gradient(circle at 50% 45%, #3a1524, #0b0608 72%); font-family:var(--display); color:var(--cream); text-align:center; } #mRol.hide { display:none; }
+  #mRol .mrT { font-size:clamp(20px, 6vw, 34px); font-weight:700; letter-spacing:3px; color:#ffd257; text-shadow:3px 3px 0 #120c08; } #mRol .mrS { font-size:clamp(12px, 3.4vw, 16px); min-height:1.4em; }
+  #mRol .mrF { display:flex; gap:clamp(6px, 2vw, 14px); width:min(620px, 100%); padding:clamp(8px, 2.4vw, 16px); box-sizing:border-box; background:#8e2c3a; border:4px solid #d9a441; box-shadow:0 0 0 4px #120c08, inset 0 0 0 4px #5c1622, 0 10px 0 4px #0009; }
+  #mRol .mrO { position:relative; flex:1 1 0; min-width:0; display:flex; flex-direction:column; align-items:center; gap:5px; padding:8px 4px 10px; background:#1a120c; color:var(--cream); border:3px solid #5a3a20; font-family:var(--display); cursor:pointer; } #mRol .mrO:hover, #mRol .mrO:focus-visible { border-color:#ffd257; outline:none; } #mRol .mrO.meu { border-color:#ffd257; background:#3a2614; }
+  #mRol .mrJ { display:block; width:clamp(64px, 20vw, 104px); height:clamp(64px, 20vw, 104px); overflow:hidden; background:linear-gradient(#cdbf9f, #f7eed8 30%, #f7eed8 70%, #cdbf9f); border:3px solid #120c08; } #mRol .mrR { display:block; transform:translateY(-93.75%); animation:mGira calc(1s + var(--i) * .35s) cubic-bezier(.15, .6, .3, 1) both; } #mRol .mrR img { display:block; width:78%; height:auto; aspect-ratio:1; margin:0 auto; padding:11% 0; image-rendering:pixelated; }
+  #mRol .mrO b { font-size:clamp(11px, 3.2vw, 16px); color:#ffd257; } #mRol .mrO small { font-family:var(--ui); font-size:clamp(11px, 2.9vw, 13px); line-height:1.25; color:#e6d8bd; flex:1; } #mRol .mrO em { font-family:var(--ui); font-style:normal; font-size:11px; min-height:14px; color:#8ad4ff; overflow-wrap:anywhere; }
+  #mRol .mrO:not([data-n=""])::after { content:attr(data-n); position:absolute; top:-12px; right:-8px; min-width:24px; line-height:24px; background:#ffd257; color:#120c08; border:2px solid #120c08; font-weight:700; }
+  #mRol .mrB { width:min(620px, 100%); height:6px; margin-top:8px; background:#0008; } #mRol .mrB i { display:block; height:100%; background:#ffd257; transform-origin:left; animation:mEsvai linear both; } #mRol.fim .mrB { visibility:hidden; }
+  #mRol.fim .mrO { pointer-events:none; } #mRol.fim .mrO:not(.ganhou) { opacity:.3; } #mRol .mrO.ganhou { border-color:#ffd257; box-shadow:0 0 0 3px #ffd257, 0 0 28px #ffd25799; animation:mBate .4s cubic-bezier(.2, 1.6, .5, 1); } body.masmRol #oRank { visibility:hidden; }
+  @keyframes mGira { from { transform:translateY(0); } } @keyframes mEsvai { to { transform:scaleX(0); } }
+  .mConta { font-family:var(--display); font-size:11px; letter-spacing:1px; color:var(--muted); margin-top:7px; text-align:center; } .mConta b { color:var(--gold); white-space:nowrap; }
+  #mMao { position:fixed; top:var(--masmQpY, 94px); left:50%; transform:translateX(-50%); width:min(600px, calc(100vw - 24px)); z-index:4; pointer-events:none; }
+  #mMao .mCarta { height:clamp(74px, 21vw, 92px); display:flex; flex-direction:column; padding-bottom:4px; animation:mVira .3s calc(var(--i) * .14s) cubic-bezier(.3, 1.5, .6, 1) both; }
+  #mMao .mCarta i { font-style:normal; font-size:clamp(8px, 2.2vw, 10px); line-height:17px; background:var(--c); color:#120c08; }
+  #mMao .mCarta.t5 i { background:#120c08; color:#ffe07a; }
+  #mMao .mCarta b { flex:1; display:flex; align-items:center; justify-content:center; font-family:var(--ui); font-size:clamp(11px, 3vw, 14px); line-height:1.1; padding:0 3px; overflow-wrap:anywhere; }
+  #mMao .mCarta small { font-family:var(--ui); font-size:10px; color:#6b5745; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; padding:0 3px; }
+  #mMao .mNomeMao { font-family:var(--display); font-weight:700; font-size:clamp(20px, 6vw, 32px); letter-spacing:2px; color:#f3e8cf; text-align:center; margin-top:10px; text-shadow:2px 2px 0 #120c08, -2px 0 0 #120c08, 0 -2px 0 #120c08; animation:mBate .35s .8s cubic-bezier(.2, 1.6, .5, 1) both; }
+  #mMao .f3, #mMao .f4 { color:#ffd257; } #mMao .f5, #mMao .f6 { color:#ff9a4a; } #mMao .f7, #mMao .f8 { color:#ff6ad0; }
+  #mMao .mConta { font-size:14px; color:#f3e8cf; text-shadow:1px 1px 0 #120c08; margin-top:4px; animation:mBate .3s 1.05s both; } #mMao .mConta b { font-size:18px; }
+  @keyframes mCai { from { transform:translateY(-10px); opacity:0; } } @keyframes mVira { from { transform:translateY(-24px) scaleX(0); opacity:0; } } @keyframes mBate { from { transform:scale(1.7); opacity:0; } }
+  @media (prefers-reduced-motion: reduce) { .mCarta, #mMao *, #mRol .mrR, #mRol .mrO { animation:none !important; } }
+  @media (max-height:520px) { #mMao .mCarta { height:58px; } #mMao .mCarta small { display:none; } #mMao .mNomeMao { margin-top:4px; font-size:18px; } }`;
+  document.head.appendChild(st);
+  Object.assign(STR.pt, { mCarta:"sua resposta…", mMesaDica:"até {n} respostas cada · iguais em raridade fazem combo", mMesaSo:"até {n} respostas · iguais em raridade fazem combo", mFuria:"ELE ENFURECEU! todo mundo perde 1 ❤ por rodada", mMesaVazia:"RESPOSTAS VIRAM CARTAS E COMBOS",
+    mDano:"{n} DE DANO", mFalta1:"falta 1 carta", mFaltaN:"faltam {n} cartas", mFechaMao:"FECHANDO A MÃO…", mVc:"você", mNinguem:"NINGUÉM JOGOU", mSemCarta:"VOCÊ NÃO JOGOU CARTA", mFuriaDoeu:"ELE ESTÁ FURIOSO",
+    mMao_alta:"ATAQUES INDIVIDUAIS", mSozinhas:"{n} individuais", mVeneno:"{n} de veneno", mSegurou:"escudo!", mEscudoSegurou:"O ESCUDO SEGUROU O GOLPE", mRolTit:"CAÇA-NÍQUEIS", mRolVote:"vote num item: o mais votado vale pra todo mundo", mRolEscolha:"escolha um item", mRolGanhou:"{n} venceu! vale pra todo mundo", mRolSeu:"{n} é seu!", mRolEmpate:"empate! a roleta decidiu: {n}",
+    mIt_escudo:"ESCUDO", mIt_veneno:"VENENO", mIt_forca:"FORÇA", mIt_carta:"CARTA EXTRA", mIt_vida:"VIDA", mItd_escudo:"segura o próximo golpe", mItd_veneno:"tira 10% do chefão por rodada, nos próximos 2", mItd_forca:"cartas batem 50% mais nos próximos 2", mItd_carta:"+1 resposta por rodada nos próximos 2", mItd_vida:"+1 ❤ pra quem perdeu", mMao_par:"PAR", mMao_doisPares:"DOIS PARES", mMao_trinca:"TRINCA", mMao_sequencia:"SEQUÊNCIA", mMao_fullHouse:"FULL HOUSE", mMao_quadra:"QUADRA", mMao_flush:"FLUSH", mMao_royal:"ROYAL FLUSH" });
+  Object.assign(STR.en, { mCarta:"your answer…", mMesaDica:"up to {n} answers each · same rarity makes combos", mMesaSo:"up to {n} answers · same rarity makes combos", mFuria:"IT'S ENRAGED! everyone loses 1 ❤ per round", mMesaVazia:"ANSWERS BECOME CARDS AND COMBOS",
+    mDano:"{n} DAMAGE", mFalta1:"1 card left", mFaltaN:"{n} cards left", mFechaMao:"CLOSING THE HAND…", mVc:"you", mNinguem:"NOBODY PLAYED", mSemCarta:"YOU PLAYED NO CARD", mFuriaDoeu:"IT'S ENRAGED",
+    mMao_alta:"SOLO ATTACKS", mSozinhas:"{n} solo", mVeneno:"{n} poison", mSegurou:"shield!", mEscudoSegurou:"THE SHIELD BLOCKED THE HIT", mRolTit:"SLOT MACHINE", mRolVote:"vote for an item: the most voted goes to everyone", mRolEscolha:"pick an item", mRolGanhou:"{n} wins! everyone gets it", mRolSeu:"{n} is yours!", mRolEmpate:"tie! the machine picked: {n}",
+    mIt_escudo:"SHIELD", mIt_veneno:"POISON", mIt_forca:"POWER", mIt_carta:"EXTRA CARD", mIt_vida:"LIFE", mItd_escudo:"blocks the next hit", mItd_veneno:"10% of the boss per round, next 2 bosses", mItd_forca:"cards hit 50% harder, next 2 bosses", mItd_carta:"+1 answer per round, next 2 bosses", mItd_vida:"+1 ❤ if you lost any", mMao_par:"PAIR", mMao_doisPares:"TWO PAIR", mMao_trinca:"THREE OF A KIND", mMao_sequencia:"STRAIGHT", mMao_fullHouse:"FULL HOUSE", mMao_quadra:"FOUR OF A KIND", mMao_flush:"FLUSH", mMao_royal:"ROYAL FLUSH" });
+  if (mesaLigada()) {
+    STR.pt.d_corrida = "um chefão por andar. A cada rodada sai uma pergunta pra sala toda, e cada resposta certa vira uma carta da raridade dela. Cartas combinam como no pôquer (par, trinca, full house, flush...) e batem juntas com multiplicador; as outras batem sozinhas. Em grupo, quem não responder perde ❤. A cada 2 chefões tem caça-níqueis, e a sala vota no item. Ganha quem fizer mais pontos.";
+    STR.en.d_corrida = "one boss per floor. Each round the whole room gets one question, and every correct answer becomes a card of its rarity. Cards combine like poker (pair, three of a kind, full house, flush...) and hit together with a multiplier; the rest hit solo. In a group, not answering costs ❤. Every 2 bosses there's a slot machine and the room votes on the item. Most points wins.";
+  }
+})();

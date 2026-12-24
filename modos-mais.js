@@ -46,14 +46,20 @@
       masmCurto: "3 portas por andar · cada porta tem vagas · 5 s pra escolher (demorou = −2 s) · mais difícil = mais pontos (×1, ×3, ×5) · o tempo da porta acabar tira vida · abriu? continue respondendo · chefão a cada 5 andares",
       najaCurto: "com a naja em você, responda certo pra passar · no bote, quem estiver com ela perde ❤ · o último vivo vence",
       lb: { gente: "JOGADORES", vaga: "chame alguém", voce: "VOCÊ", modo: "MODO", soLider: "o líder escolhe", ajustes: "AJUSTES DA PARTIDA", partida: "COMO VAI SER", compart: "COMPARTILHAR", toque: "toque no código para copiar", copiado: "código copiado!", convite: c => `Entra na minha sala do Toupix: ${c}`, n: n => n === 1 ? "1 na sala" : `${n} na sala` },
-      vez: "SUA VEZ!", risco: n => `tempo acabando · −${n} ❤`, ultimos: "ÚLTIMOS 30 SEGUNDOS!", resumo: (a, n, m, t) => `Você: ${n} ${n === 1 ? "porta aberta" : "portas abertas"}${m ? ` · melhor achado: “${m}” (${t})` : ""}` },
+      vez: "SUA VEZ!", risco: n => `tempo acabando · −${n} ❤`, ultimos: "ÚLTIMOS 30 SEGUNDOS!", resumo: (a, n, m, t, ch) => `Você: ${ch != null ? (ch === 1 ? "1 chefão derrotado" : ch + " chefões derrotados") : n + (n === 1 ? " porta aberta" : " portas abertas")}${m ? ` · melhor achado: “${m}” (${t})` : ""}` },
     en: { como: "HOW IT WORKS", ok: "GOT IT",
       masm: ["Each floor has <b>3 doors</b>, and everyone plays the same floor. Pick one and answer its question.", "Each door has <b>spots</b> (half the room) and fills up. You have <b>5 s</b> to choose; too slow = you land on a door with <b>−2 s</b>.", "Harder doors pay more: the answer's points are multiplied by <b>×1</b>, <b>×3</b> or <b>×5</b>.", "<b>Wrong guesses are free.</b> If the door's time runs out, you lose the lives shown on it.", "Opened your door early? <b>Keep answering</b>: each extra answer is worth half points.", "Every <b>5 floors</b> there's a <b>boss</b>: the whole room attacks together and each different answer hurts it. Win = fallen players come back.", "Most points when the match clock hits zero wins."],
       masmCurto: "3 doors per floor · each door has spots · 5 s to choose (too slow = −2 s) · harder = more points (×1, ×3, ×5) · running out of a door's time costs lives · door open? keep answering · boss every 5 floors",
       najaCurto: "cobra on you? answer correctly to pass it · when it strikes, whoever holds it loses ❤ · last one alive wins",
       lb: { gente: "PLAYERS", vaga: "invite someone", voce: "YOU", modo: "MODE", soLider: "the leader picks", ajustes: "MATCH SETTINGS", partida: "THIS MATCH", compart: "SHARE", toque: "tap the code to copy", copiado: "code copied!", convite: c => `Join my Toupix room: ${c}`, n: n => n === 1 ? "1 in the room" : `${n} in the room` },
-      vez: "YOUR TURN!", risco: n => `time running out · −${n} ❤`, ultimos: "LAST 30 SECONDS!", resumo: (a, n, m, t) => `You: ${n} ${n === 1 ? "door opened" : "doors opened"}${m ? ` · best find: “${m}” (${t})` : ""}` }
+      vez: "YOUR TURN!", risco: n => `time running out · −${n} ❤`, ultimos: "LAST 30 SECONDS!", resumo: (a, n, m, t, ch) => `You: ${ch != null ? (ch === 1 ? "1 boss defeated" : ch + " bosses defeated") : n + (n === 1 ? " door opened" : " doors opened")}${m ? ` · best find: “${m}” (${t})` : ""}` }
   };
+  if (window.MASM_VERSAO === "chefes") {   // 24/12: Masmorra só de chefões, com mão de pôquer
+    TXT.pt.masm = ["Cada andar tem um <b>chefão</b>. A sala toda responde a <b>mesma pergunta</b>.", "Cada resposta certa vira uma <b>carta</b> da raridade dela. Raridades iguais fazem <b>combo</b> (par, trinca, full house, flush...) e batem juntas; as outras batem sozinhas.", "Em grupo, quem não responde <b>perde ❤</b>. A cada 2 chefões tem <b>caça-níqueis</b>: a sala vota no item."];
+    TXT.pt.masmCurto = "respostas viram cartas · raridades iguais fazem combo · as outras batem sozinhas · em grupo, quem não responde perde ❤ · caça-níqueis a cada 2 chefões";
+    TXT.en.masm = ["Every floor has a <b>boss</b>. The whole room answers the <b>same question</b>.", "Each correct answer becomes a <b>card</b> of its rarity. Matching rarities make a <b>combo</b> (pair, three of a kind, full house, flush...) and hit together; the rest hit solo.", "In a group, not answering <b>costs ❤</b>. Every 2 bosses there's a <b>slot machine</b>: the room votes on the item."];
+    TXT.en.masmCurto = "answers become cards · matching rarities make combos · the rest hit solo · in a group, no answer costs ❤ · slot machine every 2 bosses";
+  }
   const T = () => TXT[pt() ? "pt" : "en"];
 
   function estilo() {
@@ -134,7 +140,7 @@
   // guarda o resumo da minha partida enquanto ela acontece (no fim o jogo zera a lista de respostas)
   // 07/12: tempo esgotado entra na lista como vazio (null): sem o filtro a conta quebrava e as placas/faixa de pressa paravam de atualizar
   function anota() { if (typeof RACE === "undefined" || !RACE || !RACE.g || !document.body.classList.contains("masmorra")) return;
-    const ok = log.filter(Boolean), m = ok.slice().sort((a, z) => z.t - a.t)[0]; resumo = { gid: RACE.g.gid, a: Math.max(0, (RACE.andar || 0) - (mode === "porta" ? 1 : 0)), n: ok.filter(l => !l.x).length, m: m ? (pt() ? m.n : (m.ne || m.n)) : "", t: m ? L10("tiers")[m.t] : "" }; }
+    const ok = log.filter(Boolean), m = ok.slice().sort((a, z) => z.t - a.t)[0]; const gm = RACE.g.m; resumo = { gid: RACE.g.gid, ch: gm && gm.pk ? Math.max(0, gm.a - (gm.hv > 0 ? 1 : 0)) : null, a: Math.max(0, (RACE.andar || 0) - (mode === "porta" ? 1 : 0)), n: ok.filter(l => !l.x).length, m: m ? (pt() ? m.n : (m.ne || m.n)) : "", t: m ? L10("tiers")[m.t] : "" }; }
   function passo() {
     const b = document.body.classList; b.toggle("mmCalmo", calmo()); anota();
     const naMasm = b.contains("masmorra") && typeof RACE !== "undefined" && RACE && !RACE.acabou;
@@ -785,7 +791,7 @@
     embrulha("oFimTela", o => function (r) {
       try { anota(); } catch (e) {}
       const x = o.apply(this, arguments);
-      try { const velho = el("mmResumo"), g = r.game, vale = resumo && g && g.modo === "corrida" && resumo.gid === g.gid && !el("oFim").classList.contains("hide"), txt = vale ? T().resumo(resumo.a, resumo.n, resumo.m, resumo.t) : "";
+      try { const velho = el("mmResumo"), g = r.game, vale = resumo && g && g.modo === "corrida" && resumo.gid === g.gid && !el("oFim").classList.contains("hide"), txt = vale ? T().resumo(resumo.a, resumo.n, resumo.m, resumo.t, resumo.ch) : "";
         if (!vale) { if (velho) velho.remove(); } else if (!velho) { const p = document.createElement("p"); p.id = "mmResumo"; p.textContent = txt; el("oFimList").insertAdjacentElement("afterend", p); } else if (velho.textContent !== txt) velho.textContent = txt; } catch (e) {}
       return x; });
     embrulha("oLimpaCena", o => function () { const x = o.apply(this, arguments); try { fechaDica(); document.body.classList.remove("mmPortas", "mmUrg", "najaMinha"); eraMinha = false; eraFase = ""; clarao = 0; const v = el("mmAviso"); if (v) v.remove(); } catch (e) {} return x; });
