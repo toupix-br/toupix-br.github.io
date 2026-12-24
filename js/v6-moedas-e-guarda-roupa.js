@@ -978,6 +978,7 @@ var V6 = (() => {
 
   /* ---------- baús enterrados + prêmio de camada nova + barra da camada ---------- */
   const bauEm = k => 630*k + Math.floor(h(k, 91)*360), abertos = new Set(); let bausRun = 0, dAnt = moleD, vel = 0;
+  V6.novaCavada = () => { abertos.clear(); bausRun = 0; };   // 24/12: a Cavada do Dia que emenda na primeira cavada, sem recarregar a página
   const fx = [];   // anéis e textos que sobem
   function tique(dt){
     const d = moleD; vel = dt > 0 ? (d - dAnt) / dt : 0;
