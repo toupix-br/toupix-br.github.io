@@ -1,0 +1,63 @@
+/* 24/12: primeira cavada guiada (js/primeira-cavada.js) */
+/* ---------- tela inicial da primeira visita: só o botão grande e "já sei jogar" ---------- */
+#bGuia, #guiaPula { display:none; }
+body.guiaNova #titleBtns > * { display:none; }
+body.guiaNova #titleBtns > #bGuia { display:flex; flex-direction:column; align-items:center; gap:7px; width:min(340px, 100%); padding:18px 12px 16px; border:0; color:#2a1606; text-shadow:0 1px 0 #ffe9a8;
+  background:linear-gradient(#ffd257, #f2a93b 60%, #d98a24); box-shadow:inset 0 3px 0 #fff3bf, inset 0 -4px 0 #9a5a14, inset 3px 0 0 #ffe08a, inset -3px 0 0 #b8731c, 0 6px 0 #3a2008, 0 6px 0 3px #000a; animation:guiaPulsa 1.8s ease-in-out infinite alternate; }
+#bGuia b { font-size:15px; letter-spacing:1px; }
+#bGuia small { font-family:Rubik, system-ui, sans-serif; font-size:14px; letter-spacing:0; color:#4a2a0c; text-shadow:none; }
+body.guiaNova #titleBtns > #guiaPula { display:block; min-height:44px; padding:8px 18px; font-size:11px; background:#1c130ecc; }
+body.guiaNova #title #dayline, body.guiaNova #title #howto { display:none; }
+@keyframes guiaPulsa { from { filter:brightness(1); } to { filter:brightness(1.1); } }
+
+/* ---------- balão da toupeira ---------- */
+.guiaFala { display:none; }
+body.guia .guiaFala { display:block; position:relative; background:#fff3d6; color:#2a1a10; border:3px solid #1a1210; font:500 16px/1.35 Rubik, system-ui, sans-serif; padding:10px 14px; text-align:center; text-wrap:balance; }
+.guiaFala b { color:#b3260f; font-weight:700; }
+body.guia #guiaB { margin:10px 0 -26px; }
+body.guia #guiaB::after, body.guia #guiaC::before { content:""; position:absolute; left:50%; width:18px; height:9px; margin-left:-9px; background:#fff3d6; border:solid #1a1210; }
+body.guia #guiaB::after { bottom:-11px; border-width:0 3px 3px; }
+body.guia #guiaC::before { top:-11px; border-width:3px 3px 0; }
+body.guia #guiaC { margin:8px 0 12px; }
+.guiaFala.guiaChega { animation:guiaPop .3s cubic-bezier(.2,1.4,.4,1) both; }
+@keyframes guiaPop { from { scale:.9; opacity:0; } to { scale:1; opacity:1; } }
+body.guia #qp .qh, body.guia #qTag { display:none; }
+
+/* ---------- barra de resposta: sem relógio nos dois primeiros passos ---------- */
+body.guia #bar { grid-template-columns:56px 1fr auto; }
+body.guia #bSkip { display:none; }
+body.guiaSemRelogio #bar { grid-template-columns:1fr auto; }
+body.guiaSemRelogio #bar .ring, body.guiaSemRelogio #bar .tline { display:none; }
+#guiaD { grid-column:1 / -1; display:flex; flex-wrap:wrap; gap:8px; justify-content:center; align-items:center; }
+#guiaD:empty { display:none; }
+#guiaD span { flex:1 0 100%; text-align:center; font:14px/1.2 Rubik, system-ui, sans-serif; color:var(--cream); text-shadow:0 1px 2px #000, 0 0 4px #000; }
+#guiaD button { min-height:44px; padding:6px 14px; background:#1a120cf2; border:2px solid var(--amber); color:var(--amber); font:500 16px Rubik, system-ui, sans-serif; cursor:pointer; }
+
+/* ---------- cartão: a comparação das duas respostas no lugar da lista ---------- */
+#guiaDuas:empty { display:none; }
+#guiaDuas { display:grid; gap:8px; margin:12px 0 14px; }
+#guiaDuas div { display:grid; grid-template-columns:minmax(0, 7.5em) 1fr 4.6em; gap:8px; align-items:center; font:15px/1.2 Rubik, system-ui, sans-serif; }
+#guiaDuas span { text-align:right; overflow-wrap:anywhere; }
+#guiaDuas i { height:14px; background:#120c08; border:1px solid var(--line); }
+#guiaDuas em { display:block; height:100%; animation:guiaBarra .8s .2s ease-out both; transform-origin:left; }
+#guiaDuas b { text-align:left; white-space:nowrap; }
+@keyframes guiaBarra { from { transform:scaleX(0); } }
+body.guia #card:has(#guiaDuas:not(:empty)) :is(#cMore, #cPts) { display:none; }
+body.guia #card #cSay { display:none; }
+/* o botão fica sempre à vista, mesmo em tela baixa */
+body.guia #card { padding-bottom:0; }
+body.guia #card .row { position:sticky; bottom:0; margin:0 -20px; padding:10px 20px 14px; background:#241912; }
+@media (max-height:740px) { body.guia #gem { display:none; } body.guia #cTier { font-size:26px; margin:0; } body.guia #guiaC { margin:4px 0 8px; } body.guia #cMore .mn { display:none; } }
+
+/* ---------- fim ---------- */
+#guiaFim { position:fixed; left:50%; bottom:max(16px, env(safe-area-inset-bottom)); transform:translateX(-50%); width:min(440px, calc(100vw - 24px)); max-height:calc(100vh - 32px); overflow:auto; z-index:8; text-align:center; }
+#guiaFim h2 { font-family:var(--display); font-size:18px; letter-spacing:2px; color:var(--amber); margin:0 0 6px; }
+#guiaFim .guiaM { margin:0 0 14px; font:16px/1.3 Rubik, system-ui, sans-serif; color:var(--muted); }
+#guiaFim ul { list-style:none; margin:0 0 16px; padding:0; display:grid; gap:10px; text-align:left; font:16px/1.35 Rubik, system-ui, sans-serif; }
+#guiaFim li { display:flex; gap:12px; align-items:center; }
+#guiaFim li i { font-style:normal; font-size:22px; flex:none; }
+#guiaFim li b { color:var(--amber); }
+#guiaFim .btn { display:block; width:100%; min-height:50px; margin-top:10px; }
+@media (min-width:721px) { #guiaFim { bottom:auto; top:calc(36vh + 40px); } }
+@media (prefers-reduced-motion:reduce) { body.guiaNova #titleBtns > #bGuia, .guiaFala.guiaChega, #guiaDuas em { animation:none; } }
+body.contraste .guiaFala { background:#fff; color:#000; } body.contraste .guiaFala b { color:#8a0f00; }

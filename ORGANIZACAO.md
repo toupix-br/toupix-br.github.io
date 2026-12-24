@@ -352,3 +352,11 @@ Tudo é tocado na hora pelo navegador, nota por nota: não tem arquivo de áudio
   Acabou o evento, ele sai. Quem decide é a data do aparelho do líder. O desenho está no `masmorra-chefe.js` (`ESPECIAIS`).
 - **Gorro** (`fGorro`, no `js/v6-moedas-e-guarda-roupa.js`): de graça durante o evento. Quem está com o capacete padrão já abre o jogo de gorro e pode trocar no guarda-roupa.
   Quando o evento acaba, quem não comprou o gorro volta pro capacete.
+
+## Primeira cavada guiada (24/12)
+- `js/primeira-cavada.js` + `css/primeira-cavada.css`. Quem abre o jogo pela primeira vez vê só o botão PRIMEIRA CAVADA e "JÁ SEI JOGAR" (`body.guiaNova`).
+  São 3 passos: uma pergunta sem relógio, a mesma pergunta atrás de uma resposta mais rara (com a comparação das duas) e uma com relógio. No fim emenda na Cavada do Dia.
+- Os textos e as falas da toupeira ficam no começo do arquivo (`STR.pt`, `STR.en`); as perguntas são `P1` e `P2`. O texto da primeira também está ali (`gQ1`), porque ela aparece antes de as perguntas chegarem.
+- Não conta pra Cavada do Dia, sequência, recordes nem missões. Dá 20 moedas (`MOEDAS`), uma vez só. As respostas entram na coleção.
+- O tutorial antigo de 4 quadros só abre pelo ☰ no meio de uma partida. Pra voltar com ele na primeira visita: `GUIA_LIGADO = false`.
+- Pra testar como jogador novo: abra o jogo numa janela anônima.

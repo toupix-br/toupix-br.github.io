@@ -48,5 +48,5 @@ addEventListener("resize", resize);
 resize(); camD = titleCam(); requestAnimationFrame(frame);
 // link de convite (?sala=ABCD): já abre a festa com o código preenchido
 { const c = new URLSearchParams(location.search).get("sala"); if (c && /^[A-Za-z]{4}$/.test(c)) { $("oCode").value = c.toUpperCase(); onlineSetup(); } }
-if (!ler("digViuComo", 0) && !EST.jogos && !DAY) setTimeout(() => (window.V6 && V6.primeiraVez ? V6.primeiraVez() : abreComo()), 2300);   // primeira visita: explica o jogo
+// primeira visita: quem explica o jogo é a cavada guiada (js/primeira-cavada.js)
 setTimeout(pegaSample, 0);   // no claude.ai: já deixa o juiz (Claude) pronto pra conferir respostas fora da lista
