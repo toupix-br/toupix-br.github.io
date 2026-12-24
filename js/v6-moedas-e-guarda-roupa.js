@@ -775,7 +775,8 @@ var V6 = (() => {
     S.uso[grupo] = id; salva(); veste(); pintaNaja(); abreLoja(); avisaConq(confereConq());
   }
 
-  return { mergulho, aluno, trofeuSo, trofeuDe, ganhaTrofeu, vesteTrofeu, TROF, S, tem, salva, calmo, bicho, veste, naja0, najaVestida, pintaNaja, moedasUI, ganha, toast, confereConq, avisaConq, textoConq, abreConq, abreLoja, clicaItem, emUso, nomeItem, gemas, GRUPOS, previa };
+  const ehGalera = id => !!(BICHO[id] && BICHO[id].cava);   // os personagens da galera têm a pose de cavar em pé, com ferramenta
+  return { ehGalera, mergulho, aluno, trofeuSo, trofeuDe, ganhaTrofeu, vesteTrofeu, TROF, S, tem, salva, calmo, bicho, veste, naja0, najaVestida, pintaNaja, moedasUI, ganha, toast, confereConq, avisaConq, textoConq, abreConq, abreLoja, clicaItem, emUso, nomeItem, gemas, GRUPOS, previa };
 })();
 /* ================= v6 (parte 2): régua de desempenho, imagem de compartilhar, volta à superfície, intro, tutorial, cenário e animações ================= */
 (() => {
@@ -840,45 +841,8 @@ var V6 = (() => {
   endGame = function(){ endGame0.apply(this, arguments); try { fim(); } catch (e) { console.error("v6 fim", e); } };
 
   /* ---------- imagem de compartilhar ---------- */
-  async function imagem(){
-    try { await Promise.all([document.fonts.load('700 90px "Silkscreen"'), document.fonts.load('400 30px "Silkscreen"'), document.fonts.load('30px "Pixelify Sans"'), document.fonts.ready]); } catch (e) {}
-    const W2 = 1080, H2 = 1350, c = document.createElement("canvas"); c.width = W2; c.height = H2; const g = c.getContext("2d"); g.imageSmoothingEnabled = false;
-    const fundo = fundoDoLog(log), d = R || { fundo, rec:S.rec, n:S.n, med:S.n ? S.soma / S.n : 0, novoRec:false }, F = (px, peso = 400) => `${peso} ${px}px Silkscreen, "Courier New", monospace`, U = px => `${px}px "Pixelify Sans", "Courier New", monospace`;
-    // céu + terra em camadas até a profundidade cavada
-    const ceu = g.createLinearGradient(0, 0, 0, 230); ceu.addColorStop(0, "#0b0814"); ceu.addColorStop(1, "#4a2a18"); g.fillStyle = ceu; g.fillRect(0, 0, W2, 230);
-    for (let i = 0; i < 70; i++) { g.fillStyle = "#f5e9d6"; g.globalAlpha = .3 + h(i, 21)*.7; g.fillRect(Math.floor(h(i, 22)*W2 / 6)*6, Math.floor(h(i, 23)*200 / 6)*6, 6, 6); } g.globalAlpha = 1;
-    const B2 = 18, alcance = Math.max(1500, fundo*1.08);
-    for (let y = 230; y < H2; y += B2) { const m = (y - 230) / (H2 - 230) * alcance, L = LAYERS[layerAt(m)];
-      for (let x = 0; x < W2; x += B2) { g.fillStyle = y < 230 + B2 ? MOSS[(h(x, y)*3) | 0] : L.pal[Math.min(3, (h(x / B2 | 0, y / B2 | 0)*4) | 0)]; g.fillRect(x, y, B2, B2); } }
-    g.fillStyle = "#0b0814b8"; g.fillRect(0, 230, W2, H2 - 230);
-    g.textAlign = "center"; g.textBaseline = "middle";
-    g.font = F(104, 700); [["#2e1d10", 12], ["#5b3a1f", 8], ["#8a5a2b", 4], ["#f5e9d6", 0]].forEach(([cor, dy]) => { g.fillStyle = cor; g.fillText("TOUPIX", W2/2, 92 + dy); });
-    g.font = F(34); g.fillStyle = "#f2a93b"; g.fillText(comp ? tr("v6ImgComp") : free ? tr("v6ImgFree", { n:log.length }) : tr("v6Img1", { n:DIA_N }), W2/2, 186);
-    // cartão
-    const px = 60, py = 262, pw = W2 - 120, ph = H2 - py - 70; g.fillStyle = "#241912ee"; g.fillRect(px, py, pw, ph); g.strokeStyle = "#4a3424"; g.lineWidth = 6; g.strokeRect(px + 3, py + 3, pw - 6, ph - 6);
-    g.font = F(128, 700); g.fillStyle = "#ff5a36"; g.fillText(`${fmtL(fundo)} m`, W2/2, py + 98);
-    g.font = F(36); g.fillStyle = "#ffd257"; g.fillText(rankDe(score), W2/2, py + 184);
-    g.font = U(32); g.fillStyle = "#a8927a"; g.fillText(`${score} ${tr("pts")} · ${L10("layers")[layerAt(fundo)]}${V6.posDia ? ` · 🏆 ${tr("frImg", V6.posDia)}` : ""}`, W2/2, py + 230);
-    // quadradinhos das respostas
-    const n = log.length, q = Math.min(64, Math.floor((pw - 80) / Math.max(1, n)) - 10), x0 = W2/2 - (n*(q + 10) - 10)/2, yq = py + 266;
-    const arco = (x, y, w) => { const gr = g.createLinearGradient(x, y, x + w, y + w); ["#ff4d6d","#ffd257","#86c24f","#4c8dff","#a35cff"].forEach((cor, i) => gr.addColorStop(i / 4, cor)); return gr; };
-    log.forEach((l, i) => { const T = l && TIERS[l.t], x = x0 + i*(q + 10); g.fillStyle = !T ? "#120c08" : T.col === "rainbow" ? arco(x, yq, q) : T.col; g.fillRect(x, yq, q, q); g.strokeStyle = "#120c08"; g.lineWidth = 4; g.strokeRect(x, yq, q, q); });
-    // lista (as melhores primeiro, no máximo 6)
-    const ordem = log.map((l, i) => ({ l, i })).filter(x => x.l && x.l.n).sort((a, b) => b.l.t - a.l.t || a.i - b.i).slice(0, 5); let yl = yq + q + 52;
-    ordem.forEach(({ l }) => { const T = TIERS[l.t] || TIERS[0], nome = (CFG.lang === "en" && l.ne) || l.n;
-      g.textAlign = "left"; g.font = U(36); g.fillStyle = "#f5e9d6"; let txt = String(nome); while (g.measureText(txt).width > pw - 430 && txt.length > 4) txt = txt.slice(0, -2); g.fillText(txt === String(nome) ? txt : txt + "…", px + 50, yl);
-      g.textAlign = "right"; g.font = F(28); g.fillStyle = T.col === "rainbow" ? arco(px + pw - 330, yl - 20, 280) : T.col; g.fillText(`${L10("tiers")[l.t]} +${T.pts}`, px + pw - 50, yl);
-      g.fillStyle = "#4a342488"; g.fillRect(px + 50, yl + 28, pw - 100, 3); yl += 60; });
-    // régua
-    const rc = document.createElement("canvas"); rc.width = 860; rc.height = 200; regua(rc.getContext("2d"), rc.width, rc.height, d, 1); g.drawImage(rc, W2/2 - 430, H2 - 70 - 330);
-    // rodapé do cartão: bicho + sequência + moedas
-    const spr = V6.bicho(undefined, 8); g.drawImage(spr, px + 44, H2 - 70 - 16 - spr.height*.62, spr.width*.62, spr.height*.62);
-    g.textAlign = "left"; g.font = F(26); g.fillStyle = "#a8927a"; const s = seqAtual(), rod = [];
-    if (!free && s > 1) rod.push("🔥 " + tr("v6ImgStreak", { n:s })); if (d.novoRec) rod.push("★ " + tr("v6RecNew")); rod.push("💎 " + V6.gemas());
-    g.fillText(rod.join("   "), px + 150, H2 - 70 - 84);
-    g.font = F(22); g.fillStyle = "#f2a93b"; g.fillText((location.host + location.pathname).replace(/index\.html$/, "").replace(/\/$/, "") || "toupix", px + 150, H2 - 70 - 44);
-    return await new Promise(ok => c.toBlob(ok, "image/png"));
-  }
+  // o desenho está no js/foto-da-cavada.js
+  const imagem = async () => { const c = await FOTO_CAVADA.pinta(R || {}); return new Promise(ok => c.toBlob(ok, "image/png")); };
   V6.refazImagem = () => { BLOB = null; PRONTA = null; clearTimeout(preparaT); preparaT = setTimeout(() => { if (mode === "end") prepara(); }, 300); };   // chegou a posição do dia (fim-respostas.js)
   const prepara = () => PRONTA || (PRONTA = imagem().catch(e => { console.error("v6 imagem", e); return null; }));
   const NO_DEDO = () => { try { return matchMedia("(pointer: coarse)").matches; } catch (e) { return false; } };

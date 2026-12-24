@@ -196,6 +196,7 @@ nas perguntas amplas (`am_*`) e nas "Com a letra X"; antes, depois da linha `@so
 | `academico-sala.js` | Desafio Acadêmico: a sala de aula em pixel art (Naja professora, bichos alunos) |
 | `academico.js` | Desafio Acadêmico: o modo (matérias, tópicos, 5 vidas, ranking por matéria) e o botão na tela inicial |
 | `cavada-lado.js` | Cavada Lado a Lado (16/12): a cavada diária vendo os outros cavarem do lado (fantasmas de quem já jogou + quem está jogando ao vivo), a pista, a lista no cartão e a classificação no fim |
+| `foto-da-cavada.js` | A imagem de compartilhar no fim da partida (24/12): personagem no fundo do túnel, metros, posição do dia e a resposta mais rara |
 | `fim-respostas.js` | fim da Cavada do Dia: a sua posição, as mais raras de hoje e o que os outros responderam em cada pergunta (22/12) |
 | `musica.js` | música do menu, das camadas, da Velocidade e da Masmorra (22/12) |
 | `instalar.js` | instalar o jogo na tela de início do celular: botão no menu ☰, passo a passo e faixa na tela inicial (22/12) |
@@ -379,3 +380,10 @@ Tudo é tocado na hora pelo navegador, nota por nota: não tem arquivo de áudio
   Pra desligar só os efeitos: `QUEDA_VIVA = false`. Com "reduzir movimento" fica só o contador.
 - A Cavada Lado a Lado e a Corrida ao Núcleo colocam na frente quem está **mais fundo** (metros), que é o que elas mostram.
 - Recordes antigos ficaram como estavam. A missão de metros foi de 5.000 pra 8.000 m, pra dar o mesmo trabalho.
+
+## A imagem de compartilhar (24/12, pedido do quito)
+- `js/foto-da-cavada.js`: `FOTO_CAVADA.pinta({ novoRec })` devolve um canvas de 1080×1350. Quem chama é o botão COMPARTILHAR (`js/v6-moedas-e-guarda-roupa.js`).
+- Mostra o personagem com as roupas dele (a galera aparece com a ferramenta e o nome), os metros, as camadas que ele atravessou, a resposta mais rara e um quadradinho por pergunta.
+  A posição do dia e a sequência só aparecem na Cavada do Dia.
+- O subsolo é o mesmo desenho da pista da Corrida ao Núcleo (`LADO_CENARIO`, no `js/cavada-lado.js`), então mexer lá muda aqui também.
+- Vale pra tela de fim comum (Cavada do Dia, Livre, Competitivo, Natal). A Masmorra e o Desafio Acadêmico têm telas de fim próprias, sem essa imagem.

@@ -319,6 +319,9 @@
     L.cen = { k, c, r:rt }; return c;
   }
 
+  // o mesmo subsolo pra outra tela (a imagem de compartilhar, js/foto-da-cavada.js), sem mexer no que a pista tem guardado
+  window.LADO_CENARIO = (...a) => { const v = L.cen; L.cen = null; try { return cenario(...a); } finally { L.cen = v; } };
+
   /* ---------- no cartão: o que os outros responderam nessa pergunta ---------- */
   function cardOutros(){
     const box = $("ladoCard"); if (!box) return; if (!L.on || free || comp) { box.hidden = true; return; }
