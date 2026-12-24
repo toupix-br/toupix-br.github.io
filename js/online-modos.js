@@ -34,7 +34,7 @@ $("oTipoSel").onchange = e => { oCfg().tipo = e.target.value; oCfgMuda(); };
 function oLimpaCena(lobby = true){
   if (ON) { ON.jogo = false; ON.velR = null; ON.velResR = null; ON.fimR = null; ON.velFim = null; ON.velPrim = null; ON.fimMandado = null; }
   race = false; RACE = null; free = false; comp = false; VEL_TECLADO.sai();
-  try { MASM_CENA.para(); } catch (e) {} document.body.classList.remove("masmorra"); if (ON) ON.masmFimT = 0;
+  try { MASM_CENA.para(); } catch (e) {} document.body.classList.remove("masmorra", "masmLuta"); $("ans").placeholder = tr("ph"); if (ON) ON.masmFimT = 0;
   try { if (window.VEL_CENA) VEL_CENA.sai(); } catch (e) {} document.body.classList.remove("velcena"); if (ON) ON.velCena = false;   // 30/11b
   ["toca","qp","bar","den","pbar","oRank","vRes","cdown","card","hud","oQuit","oBoom","bSurface","oFim","end","bSkip","cena","masm"].forEach(id => show(id, false));
   document.body.classList.remove("party", "toca", "fim"); $("bar").classList.remove("pula");
@@ -125,7 +125,7 @@ function masmSorteia(nv, usados){
   return L.length ? L[Math.floor(Math.random() * L.length)].id : null;
 }
 const masmPergunta = id => { if (id == null) return null; if (MASM_Q[id]) return MASM_Q[id];
-  const p = (typeof BANCO_MASMORRA === "undefined" ? [] : BANCO_MASMORRA).find(x => x.id === id); return p ? (MASM_Q[id] = prepara(p, { fechada:true })) : null; };
+  const p = (typeof BANCO_MASMORRA === "undefined" ? [] : BANCO_MASMORRA).find(x => x.id === id) || masmPerguntasNatal().find(x => x.id === id); return p ? (MASM_Q[id] = prepara(p, { fechada:true })) : null; };
 function corridaComeca(ids, c){   // só o líder. 9 s de contagem: cabe a entrada (floresta → portão → elevador)
   const t0 = FB.now() + 9000; c.tempo = Math.max(240, c.tempo || 240); c.vidas = c.vidasM ?? MASM_VIDAS;
   FB.update(oRef(ON.code), { "meta/state":"play", game:{ modo:"corrida", cfg:c, order:ids, round:1, phase:"go", t0, gid:t0, fim:t0 + c.tempo*1000 } });
@@ -168,8 +168,9 @@ const masmTem = nv => typeof BANCO_MASMORRA !== "undefined" && BANCO_MASMORRA.so
 function masmSegue(g, r){
   const m = g.m; if (!RACE || RACE.acabou || !m || g.gid !== RACE.g.gid) return;
   if (mode === "raceWait") { show("cdown", false); mode = "masmEspera"; }
-  RACE.m = m;
+  RACE.m = m; if (m.hp && !(m.f === "luta" || RACE.andar === m.a)) return;   // cheguei no fim da luta: espero o próximo andar
   if (m.a !== RACE.andar) masmAndar(g, r);
+  if (m.hp) { if (RACE.fase === "luta") masmGolpes(g, r); if (m.f === "luta") return; if (RACE.fase === "luta") masmLutaRes(g, r); if (m.f === "desce" && RACE.fase === "res") masmDesce(); return; }   // CHEFÃO
   masmEstado(m);
   if (m.f === "esc") return;
   if (RACE.fase === "esc") masmPerg(m);
@@ -182,13 +183,86 @@ function masmAndar(g, r){   // andar novo: a sala do líder, todos lado a lado, 
   const m = g.m, eu = ON.uid, pl = r.players || {}, lv = r.live || {}, vivo = u => MASM_JUNTOS.vivo(m, u);
   Object.assign(RACE, { andar:m.a, fase:"esc", p:null, r:null, porta:null, portaI:null, penal:false, fim:Infinity, vAntes:{ ...(m.v || {}) }, vistos:new Set(), passando:false, desceu:false });
   if (!m.inf) vidas = (m.v || {})[eu] ?? 0;
+  Object.assign(RACE, { extra:null, luta:null, h:null, vExtra:{} }); document.body.classList.remove("masmLuta");
   if (!vivo(eu) && !RACE.fantasma) masmFantasma();
+  if (vivo(eu) && RACE.fantasma) RACE.fantasma = false;   // a sala venceu o chefão: voltei
   mode = RACE.fantasma ? "raceFantasma" : "porta"; RACE.portaT = performance.now();
   ["qp","bar","bSkip","masm"].forEach(id => show(id, false)); $("hDig").textContent = masmTopo();
   const jog = g.order.filter(u => pl[u]).map(u => { const c = oViva(lv, u, "c", g) || {}; return { u, nome:pl[u].name, eu:u === eu, vivo:vivo(u), ap:u === eu ? RACE.ap : (c.ap || null) }; });
-  MASM_CENA.andar({ andar:m.a, sala:m.s, vagas:m.vg, jogadores:jog, fimEscolha:performance.now() + Math.max(0, m.t - FB.now()), vidas, vidasMax:RACE.vidasMax || vidas, inf:!RACE.vid, aoEscolher:i => masmEscolhe(i) });
+  MASM_CENA.andar({ andar:m.a, sala:m.s, vagas:m.vg, jogadores:jog, fimEscolha:performance.now() + Math.max(0, m.t - FB.now()), vidas, vidasMax:RACE.vidasMax || vidas, inf:!RACE.vid, chefe:m.hp ? { max:m.hp, dur:m.t - m.t0, tipo:m.bx } : null, aoEscolher:i => masmEscolhe(i) });
   try { document.activeElement.blur(); } catch (e) {}   // sem foco automático: um Enter atrasado não abre porta sozinho
+  if (m.hp) return masmLuta(m);
   if (RACE.fantasma) { $("cdown").innerHTML = `${tr("cOut")} · ${tr("rPts", { n:fmtL(score) })}`; show("cdown", true); } else masmRodape();
+}
+/* ----- CHEFÃO (23/12, pedido do quito): a cada 5 andares a sala toda responde a MESMA pergunta. Cada resposta diferente tira vida dele (a rara tira mais)
+   e vale os pontos dela; resposta que alguém já deu não conta. Quem está sem vidas também ataca. Venceram = +CHEFE_PREMIO pra quem acertou
+   pelo menos uma e quem morreu volta com 1 vida. O tempo acabou = −1 vida pra todo mundo. A regra e os números: masmorra-juntos.js. ----- */
+const CHEFE_PREMIO = 100;
+// sorteia o chefão sem repetir na partida (os que já vieram ficam em usados, com @ na frente). No evento de Natal (dados-natal.js) o KRAMPUS
+// entra no sorteio, com mais chance que os outros (KRAMPUS_CHANCE) e pergunta de Natal.
+const KRAMPUS_CHANCE = .4;
+const masmPerguntasNatal = () => typeof NATAL_PERGUNTAS === "undefined" ? [] : NATAL_PERGUNTAS;
+function masmSorteiaChefe(usados){   // pergunta com bastante resposta, pra não faltar pra ninguém
+  const sobra = L => { const x = L.filter(c => !(usados || []).includes("@" + c.id)); return x.length ? x : L; }, sorteio = L => L[Math.floor(Math.random() * L.length)];
+  if (window.NATAL && NATAL.on && !(usados || []).includes("@krampus") && Math.random() < KRAMPUS_CHANCE) { const N = masmPerguntasNatal().filter(p => (CFG.lang === "pt" || p.en) && (p.c || []).length + (p.r || []).length >= 22); if (N.length) return { id:sorteio(N).id, bx:"krampus" }; }
+  const bx = sorteio(sobra(MASM_CHEFE.LISTA)).id;
+  const us = new Set(usados || []), B = (typeof BANCO_MASMORRA === "undefined" ? [] : BANCO_MASMORRA).filter(p => p.nv === "media" && (CFG.lang === "pt" || p.en) && NIV.reduce((s, k) => s + (p[k] || []).length, 0) >= 42), L = B.filter(p => !us.has(p.id)), X = L.length ? L : B;
+  return X.length ? { id:X[Math.floor(Math.random() * X.length)].id, bx } : null;
+}
+const masmDiz = html => { $("msg").innerHTML = `<span class="mBom">${html}</span>`; };   // aviso bom (dourado) no lugar do aviso de erro
+const masmLimpaResp = () => { $("ans").value = ""; $("ans").focus(); };
+const masmTopoChefe = () => { if (RACE && RACE.luta) MASM_CENA.chefeTopo($("qp").getBoundingClientRect().bottom); };
+addEventListener("resize", masmTopoChefe);
+function masmLuta(m){
+  const Q = masmPergunta((m.q || [])[0]); RACE.fase = "luta"; if (!Q) return;
+  RACE.luta = { g:{ ...(m.g || {}) }, n:{} }; RACE.h = { a:m.a, l:{} }; RACE.i++; qi = RACE.i; curQ = Q; lines = null; chip = null;
+  document.body.classList.add("masmLuta"); $("qTag").textContent = etiqueta(Q); $("qText").textContent = qTxt(Q); nota(Q);
+  RACE.tot = (m.t - m.t0) / 1000; RACE.fim = Math.min(m.t, RACE.fimTotal);
+  ask((RACE.fim - FB.now()) / 1000); $("ans").placeholder = tr("mAtaque"); $("qLabel").textContent = masmTopo(); show("qp", true); show("bSkip", false); $("bar").classList.remove("pula");
+  masmDiz(tr("mChefeDica")); masmTopoChefe(); SOM.urro(REDUZ ? 0 : .75); if (m.bx === "krampus") SOM.guizos(); vib([60, 690, 260]);
+}
+function masmGolpes(g, r){   // junta os golpes de todo mundo: barra de vida do chefão e a resposta de cada um no balão
+  const m = g.m, lv = r.live || {}, L = RACE.luta; if (!L) return;
+  Object.assign(L.g, m.g || {}, RACE.h.l);
+  g.order.forEach(u => { if (u === ON.uid) return; const c = oViva(lv, u, "c", g), h = c && c.h; if (!h || h.a !== m.a) return;
+    Object.entries(h.l || {}).forEach(([k, t]) => { if (L.n[u + k]) return; L.n[u + k] = 1; const a = curQ.lista[+k.slice(1)]; if (!(k in L.g) || (m.g || {})[k] != null) L.g[k] = t; if (a) MASM_CENA.chefeGolpe(u, MASM_JUNTOS.GOLPE[t] || 1, aTxt(a), masmCor(t)); }); });
+  MASM_CENA.chefeVida(m.hp - MASM_JUNTOS.danoTotal(L.g));
+}
+function corridaGolpe(a){
+  const k = "k" + a.i, L = RACE.luta, T = TIERS[a.tier], d = MASM_JUNTOS.GOLPE[a.tier];
+  if (k in L.g) return erroResp(tr("mJaDisse", { name:aTxt(a) }));   // outra pessoa já usou essa
+  L.g[k] = a.tier; RACE.h.l[k] = a.tier; score += T.pts; log.push({ id:curQ.id, k:a.chaves[0], n:a.nome, ne:a.en || null, t:a.tier, x:1 });
+  EST.tiers[a.tier] = (EST.tiers[a.tier] || 0) + 1; grava(KEY.est, EST); SOM.pousa(a.tier); vib(25); corridaPublica();
+  masmDiz(`${esc(aTxt(a))} · −${d} · +${T.pts} ${tr("pts")}`); masmLimpaResp();
+  MASM_CENA.chefeGolpe(ON.uid, d, aTxt(a), masmCor(a.tier)); MASM_CENA.chefeVida(RACE.m.hp - MASM_JUNTOS.danoTotal(L.g));
+}
+function masmLutaRes(g, r){   // a luta acabou: prêmio ou dano, e todo mundo passa pela porta do meio
+  const m = g.m, eu = ON.uid, andar = m.a, win = !!m.win, bati = Object.keys(RACE.h.l).length > 0, antes = vidas, eraFantasma = RACE.fantasma;
+  RACE.fase = "res"; RACE.fim = Infinity; RACE.luta = null; mode = "raceMsg"; ["bar","qp"].forEach(id => show(id, false)); $("ans").blur();
+  if (!m.inf) { vidas = (m.v || {})[eu] ?? 0; if (!win) Object.keys(m.v || {}).forEach(u => { const a = RACE.vAntes[u] ?? 0, d = m.v[u]; if (d < a) MASM_CENA.evento(u, "dano", { antes:a, depois:d }); }); }
+  if (win) { if (bati) score += CHEFE_PREMIO; if (eraFantasma && vidas > 0) RACE.fantasma = false; SOM.pousa(5); vib([40, 50, 120]); } else { SOM.urro(); SOM.bote(); vib([60, 40, 200]); }
+  MASM_CENA.chefeFim(win);
+  $("cdown").innerHTML = win ? `<b>${tr("mVenceu")}</b>${bati ? ` · +${CHEFE_PREMIO}` : ""}${eraFantasma && vidas > 0 ? ` · ${tr("mVoltou")}` : ""}` : `${tr("mPerdeu")}${!m.inf && vidas < antes ? " · −1 ❤" : ""}`; show("cdown", true); corridaPublica();
+  RACE.passando = true; const mapa = Object.fromEntries(g.order.map(u => [u, { k:1, cor:win ? "#ffd257" : null }]));
+  setTimeout(() => { if (!RACE || RACE.andar !== andar || RACE.acabou || RACE.fechando) return;
+    MASM_CENA.passa(mapa).then(() => { if (!RACE || RACE.andar !== andar) return; RACE.passando = false; if (RACE.fase === "desce") masmDesce(); }); }, 1300);
+  if (!m.inf && vidas <= 0 && !RACE.fantasma) masmFantasma();
+  $("hDig").textContent = masmTopo();
+}
+/* ----- RESPOSTAS EXTRAS (23/12, pedido do quito): abriu a porta e ainda tem gente respondendo? Continua dando respostas da mesma pergunta
+   até o andar fechar. Cada uma vale metade dos pontos dela, sem o multiplicador da porta. Não custa vida. ----- */
+const masmPtsExtra = t => Math.ceil(TIERS[t].pts / 2);
+function masmExtra(msg){   // true = entrei nas extras; false = ninguém mais está respondendo
+  const g = ON && ON.room && ON.room.game, m = RACE.m, lv = (ON.room || {}).live || {}, pl = (ON.room || {}).players || {}; if (!g || !m || m.f !== "perg") return false;
+  const falta = Object.keys(m.o || {}).some(u => { if (u === ON.uid || !pl[u]) return false; const c = oViva(lv, u, "c", g); return !(c && c.r && c.r.a === m.a); });
+  const fim = Math.min(m.t - MASM_JUNTOS.MARGEM_MS, RACE.fimTotal), resta = (fim - FB.now()) / 1000; if (!falta || resta < 1.5) return false;
+  RACE.extra = { n:0, p:0 }; RACE.penal = false; RACE.fim = fim; RACE.tot = resta; ask(resta); show("bSkip", false); $("bar").classList.remove("pula"); $("ans").placeholder = tr("mMais"); masmDiz(msg); return true;
+}
+function corridaExtra(a){
+  const pts = masmPtsExtra(a.tier), X = RACE.extra; X.n++; X.p += pts; score += pts; log.push({ id:curQ.id, k:a.chaves[0], n:a.nome, ne:a.en || null, t:a.tier, x:1 });
+  EST.tiers[a.tier] = (EST.tiers[a.tier] || 0) + 1; grava(KEY.est, EST); SOM.pousa(a.tier); vib(25);
+  RACE.r = { ...RACE.r, x:X.n, y:a.tier }; corridaPublica(); masmDiz(`${esc(aTxt(a))} · +${pts} ${tr("pts")}`); masmLimpaResp();
+  MASM_CENA.evento(ON.uid, "acerto", { txt:"+" + pts, cor:masmCor(a.tier) });
 }
 function masmEstado(m){   // quem está em qual porta, vagas que sobram; minha porta lotou = escolho outra
   const o = m.o || {}, livres = [0, 1, 2].map(i => m.vg - Object.values(o).filter(k => k === i).length);
@@ -210,17 +284,19 @@ function masmPerg(m){   // começou a PERGUNTA: cada um responde a da sua porta,
   if (RACE.penal) MASM_CENA.evento(eu, "penal");
   $("qTag").textContent = etiqueta(curQ); $("qText").textContent = qTxt(curQ); nota(curQ);
   RACE.tot = prazo / 1000; RACE.fim = Math.min((m.t0 || FB.now()) + prazo, RACE.fimTotal);
-  ask((RACE.fim - FB.now()) / 1000); $("qLabel").textContent = masmTopo(); $("hDig").textContent = masmTopo(); show("qp", true);
+  $("ans").placeholder = tr("ph"); ask((RACE.fim - FB.now()) / 1000); $("qLabel").textContent = masmTopo(); $("hDig").textContent = masmTopo(); show("qp", true);
   show("bSkip", false); $("bar").classList.remove("pula");
 }
 function masmAcertos(g, r){   // balão em cima de quem acertou (só o acerto e a raridade, nunca o que a pessoa digitou)
   const m = g.m, lv = r.live || {};
-  Object.keys(m.o || {}).forEach(u => { if (RACE.vistos.has(u)) return; const c = oViva(lv, u, "c", g);
+  Object.keys(m.o || {}).forEach(u => { const c = oViva(lv, u, "c", g);
+    if (RACE.vistos.has(u)) { const x = c && c.r && c.r.a === m.a && c.r.x; if (u !== ON.uid && x && x !== RACE.vExtra[u]) { RACE.vExtra[u] = x; MASM_CENA.evento(u, "acerto", { txt:"+" + masmPtsExtra(c.r.y), cor:masmCor(c.r.y) }); } return; }
     if (c && c.r && c.r.a === m.a && c.r.k === 1) { RACE.vistos.add(u); MASM_CENA.evento(u, "acerto", { txt:L10("tiers")[c.r.t] || "✓", cor:masmCor(c.r.t) }); } });
 }
 function masmRes(g, r){   // RESULTADO: o líder tirou as vidas de quem não acertou; cada um passa pela sua porta
   const m = g.m, eu = ON.uid, lv = r.live || {}, andar = m.a; RACE.fase = "res"; RACE.fim = Infinity;
   if (mode === "ask" || mode === "check") { mode = "raceMsg"; show("bar", false); show("qp", false); $("ans").blur(); }
+  if (RACE.extra) { const X = RACE.extra; $("cdown").innerHTML = X.n ? tr(X.n === 1 ? "mExtra1" : "mExtraN", { n:X.n, p:X.p }) : tr("mFechou"); show("cdown", true); }
   if (!m.inf) {
     Object.keys(m.o || {}).forEach(u => { const a = RACE.vAntes[u] ?? 0, d = (m.v || {})[u] ?? 0; if (d < a) MASM_CENA.evento(u, "dano", { antes:a, depois:d }); });
     const antes = vidas; vidas = (m.v || {})[eu] ?? 0; if (vidas < antes) vib([60, 40, 60]);
@@ -237,17 +313,21 @@ function masmFantasma(){   // sem vidas: vira fantasma e continua vendo a masmor
   if (mode === "ask" || mode === "check" || mode === "porta") mode = "raceFantasma";
   $("cdown").innerHTML = `${tr("cOut")} · ${tr("rPts", { n:fmtL(score) })} · ${tr("mAndar", { n:RACE.andar })}`; show("cdown", true); corridaPublica();
 }
-function corridaAcertou(a){   // pontos da raridade × multiplicador da porta; espera os outros (o líder abre as portas)
+function corridaAcertou(a){
+  if (RACE.luta) return corridaGolpe(a);
+  if (RACE.extra) return corridaExtra(a);
+    // pontos da raridade × multiplicador da porta; espera os outros (o líder abre as portas)
   const T = TIERS[a.tier], P = RACE.porta || PORTAS[0], pts = T.pts*P.mult, entrada = { id:curQ.id, k:a.chaves[0], n:a.nome, ne:a.en || null, t:a.tier };
-  RACE.fim = Infinity; mode = "raceMsg"; show("bar", false); $("ans").blur();
-  score += pts; log.push(entrada); SOM.pousa(a.tier); vib(25); happy = true; show("qp", false);
+  score += pts; log.push(entrada); SOM.pousa(a.tier); vib(25); happy = true;
   EST.tiers[a.tier] = (EST.tiers[a.tier] || 0) + 1; grava(KEY.est, EST);
-  $("cdown").innerHTML = `“${esc(aTxt(a))}” · <b>${L10("tiers")[a.tier]}</b> · ${T.pts} × ${P.mult} = +${pts} · ${tr("mEsperando")}`; show("cdown", true);
   RACE.r = { a:RACE.andar, k:1, t:a.tier }; RACE.vistos.add(ON.uid); corridaPublica();
   MASM_CENA.evento(ON.uid, "acerto", { txt:L10("tiers")[a.tier], cor:masmCor(a.tier) });
+  if (masmExtra(tr("mAbriu", { p:pts }))) return;
+  RACE.fim = Infinity; mode = "raceMsg"; show("bar", false); show("qp", false); $("ans").blur();
+  $("cdown").innerHTML = `“${esc(aTxt(a))}” · <b>${L10("tiers")[a.tier]}</b> · ${T.pts} × ${P.mult} = +${pts} · ${tr("mEsperando")}`; show("cdown", true);
 }
 function corridaPublica(){ if (!ON || !RACE) return; const c = { g:RACE.g.gid, d:score, n:RACE.andar || 0, x:RACE.acabou || RACE.fantasma ? 1 : 0 };
-  if (RACE.p) c.p = RACE.p; if (RACE.r) c.r = RACE.r; if (RACE.ap) c.ap = RACE.ap;
+  if (RACE.p) c.p = RACE.p; if (RACE.r) c.r = RACE.r; if (RACE.h) c.h = RACE.h; if (RACE.ap) c.ap = RACE.ap;
   FB.update(oRef(`${ON.code}/live/${ON.uid}`), { c }); }
 function corridaParou(txt){ RACE.acabou = true; RACE.fim = Infinity; RACE.fimTotal = Infinity; mode = "raceFim"; ["bar","qp","bSkip","masm"].forEach(id => show(id, false)); $("cdown").innerHTML = txt; show("cdown", true); corridaPublica(); }
 function corridaSemVida(){ if (!RACE || RACE.acabou) return; if (!RACE.fantasma) masmFantasma(); }
@@ -260,12 +340,13 @@ function corridaAcabou(){   // o MEU tempo da porta acabou: aviso o líder (quem
   if (!RACE || RACE.acabou) return;
   if (FB.now() >= RACE.fimTotal) return corridaFimTempo();
   if (mode !== "ask") { RACE.fim = Infinity; return; }
+  if (RACE.extra || RACE.luta) { RACE.fim = Infinity; mode = "raceMsg"; show("bar", false); show("qp", false); $("ans").blur(); $("cdown").innerHTML = tr("mFechou"); show("cdown", true); return; }   // extras e chefão: aqui o tempo não tira vida
   RACE.fim = Infinity; mode = "raceMsg"; show("bar", false); $("ans").blur(); log.push(null); SOM.sem(); vib([60, 40, 60]); show("qp", false);
   $("cdown").innerHTML = `${tr("mTempo")}${RACE.vid ? ` · −${(RACE.porta || PORTAS[0]).vid} ❤` : ""} · ${tr("mEsperando")}`; show("cdown", true);
   RACE.r = { a:RACE.andar, k:2, t:0 }; corridaPublica();
 }
 // LÍDER: roda a regra do andar e grava em game.m. Um líder novo (oAssume) continua do mesmo ponto: tudo vem de game.m + live + hora do servidor.
-const masmCtx = (g, vivos) => ({ portas:PORTAS, vivos, sorteia:masmSorteia, salaDoAndar:(a, usada) => MASM_CENA.salaDoAndar(a, usada), vidas:g.cfg.vidas || 0, inf:!((g.cfg.vidas || 0) > 0), jogadores:g.order });
+const masmCtx = (g, vivos) => ({ portas:PORTAS, vivos, sorteia:masmSorteia, sorteiaChefe:window.MASM_CHEFE ? masmSorteiaChefe : null, fimPartida:g.fim, salaDoAndar:(a, usada) => MASM_CENA.salaDoAndar(a, usada), vidas:g.cfg.vidas || 0, inf:!((g.cfg.vidas || 0) > 0), jogadores:g.order });
 function corridaTick(g){
   if (g.phase !== "go" || ON.fimMandado === g.t0 || !window.MASM_JUNTOS || !window.MASM_CENA) return;
   const agora = FB.now(); if (agora < g.t0) return;
@@ -275,9 +356,9 @@ function corridaTick(g){
   let novo;
   if (!g.m) novo = MASM_JUNTOS.novoAndar(null, agora, masmCtx(g, vivos));
   else {
-    const pedidos = [], resultados = {};
-    vivos.forEach(u => { const c = oViva(lv, u, "c", g); if (!c) return; if (c.p) pedidos.push({ u, a:c.p.a, i:c.p.i, t:c.p.t }); if (c.r) resultados[u] = c.r; });
-    const p = MASM_JUNTOS.proxFase(g.m, agora, { vivos, pedidos, resultados, portas:PORTAS, fimPartida:g.fim });
+    const pedidos = [], resultados = {}, golpes = [];
+    vivos.forEach(u => { const c = oViva(lv, u, "c", g); if (!c) return; if (c.p) pedidos.push({ u, a:c.p.a, i:c.p.i, t:c.p.t }); if (c.r) resultados[u] = c.r; if (c.h) golpes.push(c.h); });
+    const p = MASM_JUNTOS.proxFase(g.m, agora, { vivos, pedidos, resultados, golpes, portas:PORTAS, fimPartida:g.fim });
     if (!p) return;
     if (p.fim) { ON.fimMandado = g.t0; FB.update(oGame(), { phase:"fim" }); return; }
     novo = p.novo ? MASM_JUNTOS.novoAndar(g.m, agora, masmCtx(g, vivos)) : { ...g.m, ...p };
@@ -308,10 +389,16 @@ function corridaTick(g){
   #masm .mTecla { position:absolute; left:8px; bottom:6px; font-style:normal; font-size:10px; color:#ffffff55; }
   #masm .mPorta:hover:not(:disabled), #masm .mPorta:focus-visible { transform:translateY(-4px); box-shadow:0 10px 0 #000a, 0 0 18px var(--pc); outline:none; }
   #masm .mPorta:disabled { opacity:.35; cursor:not-allowed; }
+  #msg .mBom { color:var(--gold); }
+  @media (max-width:720px) { body.masmLuta #oRank { visibility:hidden; } }   /* no celular o chefão ocupa o lugar do ranking */
   @media (max-width:520px) { #masm .mPorta { min-height:128px; } #masm .mArco { height:34px; } #masm .mTecla { display:none; } }`;
   document.head.appendChild(st);
-  const T = { pt:{ mAndar:"ANDAR {n}", mTempo:"O TEMPO ACABOU", mEscolha:"ESCOLHA UMA PORTA", mPorta_facil:"FÁCIL", mPorta_media:"MÉDIA", mPorta_dificil:"DIFÍCIL", mLotou:"LOTOU!", mPenal:"−2 s (demorou pra escolher)", mEsperando:"ESPERANDO OS OUTROS…", mVagas:"VAGAS POR PORTA: {n}" },
-              en:{ mAndar:"FLOOR {n}", mTempo:"TIME'S UP", mEscolha:"CHOOSE A DOOR", mPorta_facil:"EASY", mPorta_media:"MEDIUM", mPorta_dificil:"HARD", mLotou:"FULL!", mPenal:"−2 s (slow to choose)", mEsperando:"WAITING FOR THE OTHERS…", mVagas:"SPOTS PER DOOR: {n}" } };
+  const T = { pt:{ mAndar:"ANDAR {n}", mTempo:"O TEMPO ACABOU", mEscolha:"ESCOLHA UMA PORTA", mPorta_facil:"FÁCIL", mPorta_media:"MÉDIA", mPorta_dificil:"DIFÍCIL", mLotou:"LOTOU!", mPenal:"−2 s (demorou pra escolher)", mEsperando:"ESPERANDO OS OUTROS…", mVagas:"VAGAS POR PORTA: {n}",
+                    mAbriu:"PORTA ABERTA! +{p} · manda mais: vale metade", mMais:"mais uma…", mExtra1:"1 resposta extra · +{p}", mExtraN:"{n} respostas extras · +{p}", mFechou:"FECHANDO O ANDAR…",
+                    mAtaque:"ataque!", mChefeDica:"TODOS CONTRA ELE! resposta rara bate mais", mJaDisse:"“{name}” já foi, tenta outra", mVenceu:"CHEFÃO DERROTADO!", mVoltou:"VOCÊ VOLTOU COM 1 ❤", mPerdeu:"O CHEFÃO VENCEU ESSA", mChefe_medusa:"MEDUSA", mChefe_minotauro:"MINOTAURO", mChefe_ness:"LEVIATÃ", mChefe_krampus:"KRAMPUS" },
+              en:{ mAndar:"FLOOR {n}", mTempo:"TIME'S UP", mEscolha:"CHOOSE A DOOR", mPorta_facil:"EASY", mPorta_media:"MEDIUM", mPorta_dificil:"HARD", mLotou:"FULL!", mPenal:"−2 s (slow to choose)", mEsperando:"WAITING FOR THE OTHERS…", mVagas:"SPOTS PER DOOR: {n}",
+                    mAbriu:"DOOR OPEN! +{p} · keep going: half points", mMais:"one more…", mExtra1:"1 extra answer · +{p}", mExtraN:"{n} extra answers · +{p}", mFechou:"CLOSING THE FLOOR…",
+                    mAtaque:"attack!", mChefeDica:"ALL AGAINST IT! rare answers hit harder", mJaDisse:"“{name}” is taken, try another", mVenceu:"BOSS DEFEATED!", mVoltou:"YOU'RE BACK WITH 1 ❤", mPerdeu:"THE BOSS WON THIS ONE", mChefe_medusa:"MEDUSA", mChefe_minotauro:"MINOTAUR", mChefe_ness:"LEVIATHAN", mChefe_krampus:"KRAMPUS" } };
   Object.assign(STR.pt, T.pt); Object.assign(STR.en, T.en);
   setInterval(() => { try { if (!race || !RACE || RACE.acabou || (mode !== "ask" && mode !== "porta")) return; const t = masmTopo(); $("hDig").textContent = t;   // o relógio da partida corre na tela
     if (mode === "ask") $("qLabel").textContent = t; else masmRodape(); } catch (e) {} }, 500);

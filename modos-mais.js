@@ -42,14 +42,14 @@
 
   const TXT = {
     pt: { como: "COMO FUNCIONA", ok: "ENTENDI",
-      masm: ["Cada andar tem <b>3 portas</b>, e todo mundo joga no mesmo andar. Escolha uma e responda a pergunta dela.", "Cada porta tem <b>vagas</b> (metade da sala) e lota. Você tem <b>5 s</b> pra escolher; demorou = cai numa porta com <b>−2 s</b>.", "Porta mais difícil vale mais: os pontos da resposta são multiplicados por <b>×1</b>, <b>×3</b> ou <b>×5</b>.", "<b>Errar não custa nada.</b> Se o tempo da porta acabar, você perde as vidas marcadas nela.", "Quem tiver mais pontos quando o relógio da partida zerar, vence."],
-      masmCurto: "3 portas por andar · cada porta tem vagas · 5 s pra escolher (demorou = −2 s) · mais difícil = mais pontos (×1, ×3, ×5) · o tempo da porta acabar tira vida",
+      masm: ["Cada andar tem <b>3 portas</b>, e todo mundo joga no mesmo andar. Escolha uma e responda a pergunta dela.", "Cada porta tem <b>vagas</b> (metade da sala) e lota. Você tem <b>5 s</b> pra escolher; demorou = cai numa porta com <b>−2 s</b>.", "Porta mais difícil vale mais: os pontos da resposta são multiplicados por <b>×1</b>, <b>×3</b> ou <b>×5</b>.", "<b>Errar não custa nada.</b> Se o tempo da porta acabar, você perde as vidas marcadas nela.", "Abriu a porta antes dos outros? <b>Continue respondendo</b>: cada resposta extra vale metade dos pontos.", "A cada <b>5 andares</b> tem um <b>chefão</b>: a sala toda ataca junto e cada resposta diferente tira vida dele. Venceram = quem morreu volta.", "Quem tiver mais pontos quando o relógio da partida zerar, vence."],
+      masmCurto: "3 portas por andar · cada porta tem vagas · 5 s pra escolher (demorou = −2 s) · mais difícil = mais pontos (×1, ×3, ×5) · o tempo da porta acabar tira vida · abriu? continue respondendo · chefão a cada 5 andares",
       najaCurto: "com a naja em você, responda certo pra passar · no bote, quem estiver com ela perde ❤ · o último vivo vence",
       lb: { gente: "JOGADORES", vaga: "chame alguém", voce: "VOCÊ", modo: "MODO", soLider: "o líder escolhe", ajustes: "AJUSTES DA PARTIDA", partida: "COMO VAI SER", compart: "COMPARTILHAR", toque: "toque no código para copiar", copiado: "código copiado!", convite: c => `Entra na minha sala do Toupix: ${c}`, n: n => n === 1 ? "1 na sala" : `${n} na sala` },
       vez: "SUA VEZ!", risco: n => `tempo acabando · −${n} ❤`, ultimos: "ÚLTIMOS 30 SEGUNDOS!", resumo: (a, n, m, t) => `Você: ${n} ${n === 1 ? "porta aberta" : "portas abertas"}${m ? ` · melhor achado: “${m}” (${t})` : ""}` },
     en: { como: "HOW IT WORKS", ok: "GOT IT",
-      masm: ["Each floor has <b>3 doors</b>, and everyone plays the same floor. Pick one and answer its question.", "Each door has <b>spots</b> (half the room) and fills up. You have <b>5 s</b> to choose; too slow = you land on a door with <b>−2 s</b>.", "Harder doors pay more: the answer's points are multiplied by <b>×1</b>, <b>×3</b> or <b>×5</b>.", "<b>Wrong guesses are free.</b> If the door's time runs out, you lose the lives shown on it.", "Most points when the match clock hits zero wins."],
-      masmCurto: "3 doors per floor · each door has spots · 5 s to choose (too slow = −2 s) · harder = more points (×1, ×3, ×5) · running out of a door's time costs lives",
+      masm: ["Each floor has <b>3 doors</b>, and everyone plays the same floor. Pick one and answer its question.", "Each door has <b>spots</b> (half the room) and fills up. You have <b>5 s</b> to choose; too slow = you land on a door with <b>−2 s</b>.", "Harder doors pay more: the answer's points are multiplied by <b>×1</b>, <b>×3</b> or <b>×5</b>.", "<b>Wrong guesses are free.</b> If the door's time runs out, you lose the lives shown on it.", "Opened your door early? <b>Keep answering</b>: each extra answer is worth half points.", "Every <b>5 floors</b> there's a <b>boss</b>: the whole room attacks together and each different answer hurts it. Win = fallen players come back.", "Most points when the match clock hits zero wins."],
+      masmCurto: "3 doors per floor · each door has spots · 5 s to choose (too slow = −2 s) · harder = more points (×1, ×3, ×5) · running out of a door's time costs lives · door open? keep answering · boss every 5 floors",
       najaCurto: "cobra on you? answer correctly to pass it · when it strikes, whoever holds it loses ❤ · last one alive wins",
       lb: { gente: "PLAYERS", vaga: "invite someone", voce: "YOU", modo: "MODE", soLider: "the leader picks", ajustes: "MATCH SETTINGS", partida: "THIS MATCH", compart: "SHARE", toque: "tap the code to copy", copiado: "code copied!", convite: c => `Join my Toupix room: ${c}`, n: n => n === 1 ? "1 in the room" : `${n} in the room` },
       vez: "YOUR TURN!", risco: n => `time running out · −${n} ❤`, ultimos: "LAST 30 SECONDS!", resumo: (a, n, m, t) => `You: ${n} ${n === 1 ? "door opened" : "doors opened"}${m ? ` · best find: “${m}” (${t})` : ""}` }
@@ -134,14 +134,14 @@
   // guarda o resumo da minha partida enquanto ela acontece (no fim o jogo zera a lista de respostas)
   // 07/12: tempo esgotado entra na lista como vazio (null): sem o filtro a conta quebrava e as placas/faixa de pressa paravam de atualizar
   function anota() { if (typeof RACE === "undefined" || !RACE || !RACE.g || !document.body.classList.contains("masmorra")) return;
-    const ok = log.filter(Boolean), m = ok.slice().sort((a, z) => z.t - a.t)[0]; resumo = { gid: RACE.g.gid, a: Math.max(0, (RACE.andar || 0) - (mode === "porta" ? 1 : 0)), n: ok.length, m: m ? (pt() ? m.n : (m.ne || m.n)) : "", t: m ? L10("tiers")[m.t] : "" }; }
+    const ok = log.filter(Boolean), m = ok.slice().sort((a, z) => z.t - a.t)[0]; resumo = { gid: RACE.g.gid, a: Math.max(0, (RACE.andar || 0) - (mode === "porta" ? 1 : 0)), n: ok.filter(l => !l.x).length, m: m ? (pt() ? m.n : (m.ne || m.n)) : "", t: m ? L10("tiers")[m.t] : "" }; }
   function passo() {
     const b = document.body.classList; b.toggle("mmCalmo", calmo()); anota();
     const naMasm = b.contains("masmorra") && typeof RACE !== "undefined" && RACE && !RACE.acabou;
     const escolhendo = naMasm && mode === "porta"; if (escolhendo) placas(); b.toggle("mmPortas", !!escolhendo);
     if (escolhendo) try { [...el("mmPlacas").children].forEach((d, i) => { d.style.opacity = RACE.livres && RACE.livres[i] <= 0 ? ".45" : "1"; }); } catch (e) {}   // 07/12 (Masmorra 2): porta lotada = placa apagada
     let urg = false;
-    if (naMasm && mode === "ask" && RACE.porta) { const falta = (RACE.fim - FB.now()) / 1000; urg = falta > 0 && falta <= 5 && RACE.vid; if (urg) el("mmRisco").textContent = T().risco(RACE.porta.vid); }
+    if (naMasm && mode === "ask" && RACE.porta && !RACE.extra) { const falta = (RACE.fim - FB.now()) / 1000; urg = falta > 0 && falta <= 5 && RACE.vid; if (urg) el("mmRisco").textContent = T().risco(RACE.porta.vid); }
     b.toggle("mmUrg", !!urg);
     if (naMasm && RACE.g && isFinite(RACE.fimTotal)) { const resta = RACE.fimTotal - FB.now(); if (resta <= 30000 && resta > 26000 && avisou30 !== RACE.g.gid) { avisou30 = RACE.g.gid; aviso(T().ultimos); try { SOM.conta(false); } catch (e) {} } }
     if (!naMasm && el("mmDica") && el("mmDica").dataset.modo === "masm") fechaDica();
@@ -713,7 +713,7 @@
       if (!ZN.ativa) { ZN.ativa = true; ZN.fx.style.display = "block"; ZN.visto = agora; ZN.lento = 0; }
       // aparelho engasgando (menos de ~20 quadros por segundo durante 3 s seguidos): fica só a cor simples e os enfeites parados
       const passo = agora - ZN.visto; ZN.visto = agora; if (!ZN.leve && passo < 400) { ZN.lento = passo > 50 ? ZN.lento + passo : 0; if (ZN.lento > 3000) ZN.leve = true; }
-      ZN.cor.style.display = ZN.leve ? "none" : "block";   // no modo leve a tela de cor sai (a mistura de cor é a parte cara); ficam os enfeites, parados
+      ZN.cor.style.display = ZN.leve || document.body.classList.contains("masmLuta") ? "none" : "block";   // no modo leve a tela de cor sai (a mistura de cor é a parte cara); ficam os enfeites, parados
       zonaMede(); const parado = calmo() || ZN.leve, comPortas = tipo === "juntos", chave = ZN.z.id + "|" + ZN.w + "x" + ZN.h + "|" + (parado ? 1 : 0), chaveCor = chave + "|" + (comPortas ? 1 : 0) + "|" + ZN.nVidas;
       if (chave !== ZN.chave) { ZN.chave = chave; ZN.chaveCor = ""; zonaPortas(); zonaDeco(); zonaSolta(parado ? 0 : (ZN.w < 160 ? 26 : 44)); ZN.ult = 0; }   // zona, tamanho da tela ou "menos animação" mudou: enfeites e partículas novos
       if (chaveCor !== ZN.chaveCor) { ZN.chaveCor = chaveCor; ZN.comPortas = comPortas; zonaPortas(); zonaPinta(); }   // sala das portas <-> elevador, ou nº de corações: só a cor é repintada
@@ -757,7 +757,7 @@
     ZN.raf = requestAnimationFrame(zonaQuadro);
   }
   function zonaEntra(andar, o) { if (!ZN.ok || !zonaTelas()) return; if (o && "vidas" in o) ZN.nVidas = o.inf ? 0 : Math.max(o.vidasMax || 0, o.vidas || 0); const z = ZN.forcada || zonaDoAndar(andar), mudou = !ZN.z || ZN.z.id !== z.id; ZN.andar = andar; ZN.z = z;
-    if (mudou && (andar > 1 || ZN.forcada)) { const n = ZN.nomeEl, cor = z.cor ? z.cor.replace(/[\d.]+\)$/, "1)") : "#f2a93b"; n.style.setProperty("--zc", cor); n.innerHTML = `<b>${z.icone} ${z.nome[pt() ? 0 : 1]}</b><small>${pt() ? "andar" : "floor"} ${andar}</small>`; n.classList.remove("on"); void n.offsetWidth; n.classList.add("on"); }
+    if (mudou && (andar > 1 || ZN.forcada) && !(o && o.chefe)) { const n = ZN.nomeEl, cor = z.cor ? z.cor.replace(/[\d.]+\)$/, "1)") : "#f2a93b"; n.style.setProperty("--zc", cor); n.innerHTML = `<b>${z.icone} ${z.nome[pt() ? 0 : 1]}</b><small>${pt() ? "andar" : "floor"} ${andar}</small>`; n.classList.remove("on"); void n.offsetWidth; n.classList.add("on"); }
     if (ZN.tmo) { clearTimeout(ZN.tmo); ZN.tmo = 0; ZN.raf = 0; }
     if (!ZN.raf) { ZN.ult = ZN.visto = performance.now(); ZN.raf = requestAnimationFrame(zonaQuadro); } }
   function zonaLiga() { if (!window.MASM_CENA || typeof MASM_CENA.andar !== "function" || typeof MASM_CENA.layout !== "function" || typeof MASM_CENA.tipo !== "function") return;
