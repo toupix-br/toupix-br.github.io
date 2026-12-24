@@ -35,6 +35,14 @@
   };
   const curva = (a, b, t, alto) => [a.x + (b.x - a.x) * t, a.y + (b.y - a.y) * t - Math.sin(t * Math.PI) * alto];
 
+  // ENIGMA DA ESFINGE: os símbolos (olho, ankh, água, pirâmide, sol) em pontinhos, e a pirâmide que tranca a toupeira. v = quanto o olho dela brilha, racha = 0 a 1
+  const AREIA = ["#7a4f28", "#a87840", "#d2a45c", "#f0d08c"];
+  const SIMB = [["..###..", ".#...#.", "#..#..#", ".#...#.", "..###..", "...##..", "..#...."], ["..###..", "..#.#..", "..###..", "...#...", ".#####.", "...#...", "...#..."], [".......", ".#...#.", "#.#.#.#", "...#...", ".#...#.", "#.#.#.#", "...#..."], ["...#...", "..###..", "..#.#..", ".##.##.", ".#...#.", "##...##", "#######"], ["...#...", ".#...#.", "..###..", "#.###.#", "..###..", ".#...#.", "...#..."]];
+  const simbolo = (D, x, y, l, n, cor) => { for (const [dx, dy, c] of [[1, 1, "#0a2a30"], [0, 0, cor]]) SIMB[n].forEach((L, j) => { for (let k = 0; k < 7; k++) if (L[k] === "#") { D.g.fillStyle = c; D.g.fillRect(Math.round(x + (k - 3.5) * l + dx * l * .5), Math.round(y + (j - 3.5) * l + dy * l * .5), Math.ceil(l), Math.ceil(l)); } }); };
+  const piramide = (D, x, y, l, a, v, sem, racha) => { const { p, s, g } = D, n = Math.floor(a / s); for (let j = 0; j < n; j++) { const t = j / n, m = l * (1 - t), q = m * .24, Y = y - j * s, junta = j % 5 === 4; p(x - m - s, Y, m * 2 + s * 2, s, "#120c0a"); if (m < s) continue; p(x - m, Y, m + q, s, t > .86 ? "#ffe9a0" : junta ? AREIA[1] : AREIA[2]); p(x + q, Y, m - q, s, t > .86 ? "#c98f34" : junta ? "#5c3a1e" : AREIA[0]); if (!junta && t < .86) { const f = Math.floor(j / 5); for (let k = 0; k < 4; k++) { const X = x - m + (k + (f & 1) * .5) * l * .34; if (X < x + q - s) p(X, Y, s, s, AREIA[1]); } p(x - m, Y, s, s, AREIA[3]); } }
+    if (v > 0) { const e = Math.max(1, l * .075); g.globalAlpha = v; D.bola(x - l * .04, y - a * .36, l * .34, "rgba(80,230,210,.28)"); simbolo(D, x - l * .04, y - a * .36, e, (sem || 0) % 5, "#a8fff0"); g.globalAlpha = 1; }
+    if (racha > 0) for (let k = 0; k < 16 * racha; k++) p(x + Math.sin(k * 2.1 + (sem || 0)) * l * .16 + (k - 8) * l * .03, y - a * (.92 - k * .056), s * (k % 3 ? 1 : 2), s * 2, "#120c0a"); };
+
   // onde está o machado do Minotauro: na mão dele (o desenho é o b.armaImg, com a mão no ponto 25.5, 108), em cima do alvo ou voltando. esc = pixels da tela por ponto do desenho
   const VOLTA = 1760, RAIO = 71;
   function machadada(D, f, A) {
@@ -141,7 +149,16 @@
     // a cova abre embaixo dela, uma mão puxa pra dentro, e depois a terra cospe de volta
     corposeco: { de: [.45, .98], viaja: (D, f, A, i) => { const t = ate(f, PREPARA * .5, IMPACTO), { p, s, de } = D; if (t <= 0 || f > IMPACTO) return; const n = 26; for (let k = 0; k < n * t; k++) { const h = k / n, x = de.x + (A.x - de.x) * h, y = de.y + (A.y - de.y) * h, a = Math.sin(ate(t * n - k, 0, 9) * Math.PI) * A.alt * .2; p(x - s * 4, y - a, s * 8, a + s * 2, TERRA[1]); p(x - s * 3, y - a, s * 4, s * 2, TERRA[3]); } },
       bate: (D, f, A, i) => { const { p, s } = D, v = ate(f, 0, 160) * (1 - ate(f, 1180, FICA)), l = A.alt * .72 * v; for (let j = -4; j <= 4; j++) { const m = l * Math.sqrt(1 - j * j / 20); p(A.x - m - s * 2, A.y + j * s, m * 2 + s * 4, s, TERRA[j < 0 ? 1 : 2]); if (Math.abs(j) < 4) p(A.x - m, A.y + j * s, m * 2, s, "#0a0706"); } const q = ate(f, 60, 240) * (1 - ate(f, 560, 800)), O = ["#2a2219", "#85745a", "#ab9a78", "#cfc09c"]; [-.6, .6].forEach(d => mao(D, A.x + d * A.alt, A.y + s * 2, A.alt * 1.2, q, -Math.sign(d), O)); estilhaco(D, f, A, i, TERRA, 18, 550, .8); if (f > 950) estilhaco(D, f - 950, A, i + 5, TERRA, 28, 420, 1.3); },
-      toupeira: f => { const v = f < 950 ? ate(f, 220, 760) : 1 - ate(f, 950, 1010); return { afunda: v, sobe: f > 1000 ? Math.sin(ate(f, 1000, 1330) * Math.PI) * .5 : 0, lado: f < 760 ? Math.sin(f / 26) * .03 : 0, cor: "#4a3524", a: f > 900 ? .5 * (1 - ate(f, 1100, FICA)) : 0, dura: true }; } }
+      toupeira: f => { const v = f < 950 ? ate(f, 220, 760) : 1 - ate(f, 950, 1010); return { afunda: v, sobe: f > 1000 ? Math.sin(ate(f, 1000, 1330) * Math.PI) * .5 : 0, lado: f < 760 ? Math.sin(f / 26) * .03 : 0, cor: "#4a3524", a: f > 900 ? .5 * (1 - ate(f, 1100, FICA)) : 0, dura: true }; } },
+
+    // os símbolos do enigma voam dos olhos dela, uma pirâmide desce e tranca a toupeira lá dentro; depois tudo vira areia
+    esfinge: { de: [.5, .33], viaja: (D, f, A, i) => { const { p, s, de, g, bola } = D, c = ate(f, 0, PREPARA); if (f < PREPARA + 60) [-1, 1].forEach(d => { const x = de.x + d * de.w * .044; bola(x, de.y, s * (.8 + c * 2), "#6ff0dc"); bola(x, de.y, s * (.5 + c), "#ffffff"); });
+        for (let k = 0; k < 7; k++) { const t = (f - PREPARA * .75 - k * 34) / (IMPACTO - PREPARA * .75 - 150); if (t <= 0 || t >= 1) continue; const z = { x: A.x, y: A.y - A.alt * .5 }, [x, y] = curva(de, z, t, A.alt * .7), a = t * 7 + k * .9, r = A.alt * .55 * Math.sin(t * Math.PI); for (let n = 1; n < 4; n++) { const [u, v] = curva(de, z, Math.max(0, t - n * .04), A.alt * .7); g.globalAlpha = .5 - n * .13; bola(u + Math.cos(a - n * .28) * r, v + Math.sin(a - n * .28) * r * .6, s * 1.5, "#2cb0ae"); } g.globalAlpha = 1; simbolo(D, x + Math.cos(a) * r, y + Math.sin(a) * r * .6, Math.max(1, s * (.6 + t * .5)), (k + i) % 5, "#a8fff0"); }
+        const t = ate(f, IMPACTO - 210, IMPACTO); if (t > 0 && t < 1) { g.globalAlpha = .35 * t; for (let j = -2; j <= 2; j++) { const m = A.alt * .8 * Math.sqrt(1 - j * j / 7); p(A.x - m, A.y + j * s, m * 2, s, "#120c0a"); } g.globalAlpha = 1; piramide(D, A.x, A.y + s * 2 - (1 - t * t) * A.alt * 3.4, A.alt * .92, A.alt * 1.5, 0); } },
+      bate: (D, f, A, i) => { const { p, s, g } = D, t = ate(f, 930, FICA), tremeu = f > 760 && f < 930 ? Math.sin(f / 13) * s : 0; if (f < 930) piramide(D, A.x + tremeu, A.y + s * 2, A.alt * (.92 + .1 * Math.sin(ate(f, 0, 150) * Math.PI)), A.alt * (1.5 - .2 * Math.sin(ate(f, 0, 150) * Math.PI)), ate(f, 120, 320) * (.7 + .3 * Math.sin(f / 70)), i, ate(f, 700, 930));
+        estilhaco(D, f, A, i, AREIA, 22, 520, 1); fumaca(D, f, { x: A.x, y: A.y + A.alt * .35, alt: A.alt * 1.1 }, i, AREIA.slice(1), 430, 9);
+        if (t > 0) { for (let k = 0; k < 70; k++) { const h = sorte(k, i), y0 = h * A.alt * 1.45, x0 = (sorte(k, i + 1) - .5) * 2 * A.alt * .9 * (1 - h), q = Math.min(1, t * (1.3 + sorte(k, 5) * .8)), l = s * (1.4 + Math.round(sorte(k, 6) * 3) * (1 - q * .5)); p(A.x + x0 * (1 + q * .5) - l / 2, A.y - Math.max(0, y0 * (1 - q * q)) - l, l, l, AREIA[k % 4]); } const m = A.alt * .95 * Math.sin(ate(f, 930, 1150) * Math.PI / 2) * (1 - ate(f, 1230, FICA)); for (let j = 0; j < A.alt * .16; j += s) p(A.x - m * (1 - j / A.alt * 5), A.y + s * 2 - j, m * 2 * (1 - j / A.alt * 5), s, AREIA[j < s * 2 ? 1 : 2]); } },
+      toupeira: f => f < 930 ? { a: 0, afunda: .02, dura: true } : { cor: "#d8ac62", a: .75 * (1 - ate(f, 1080, FICA)), sobe: Math.sin(ate(f, 930, 1180) * Math.PI) * .22, gira: f > 1100 ? Math.sin(f / 34) * .09 * (1 - ate(f, 1100, FICA)) : 0 } }
   };
 
   // quem tem escudo: uma redoma azul segura o golpe
@@ -158,5 +175,5 @@
   const toupeira = (id, f, reduz) => { if (!GOLPE[id] || f < IMPACTO || f > DUR) return null; const e = GOLPE[id].toupeira(f - IMPACTO); return reduz ? { cor: e.cor, a: e.a || 0, dura: true } : e; };
   const braco = (id, f) => GOLPE[id] && GOLPE[id].braco ? GOLPE[id].braco(f) : null;
   window.MASM_GOLPE = { PREPARA, IMPACTO, DUR, braco, tem: id => !!GOLPE[id], desenha, toupeira, IDS: Object.keys(GOLPE),
-    PECAS: { pincel, sorte, ate, estilhaco, fumaca, rocha, mao, tonta, COR: { FOGO, AGUA, POCAO, VENTO, AZUL, ROXO, TERRA, ROCHA, NEVE } } };   // o masmorra-atos.js usa as mesmas peças
+    PECAS: { pincel, sorte, ate, estilhaco, fumaca, rocha, mao, tonta, simbolo, COR: { AREIA, FOGO, AGUA, POCAO, VENTO, AZUL, ROXO, TERRA, ROCHA, NEVE } } };   // o masmorra-atos.js usa as mesmas peças
 })();
