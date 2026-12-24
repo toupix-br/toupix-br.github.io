@@ -786,7 +786,7 @@
   }
   function chefeFim(win) { if (J && J.chefe && !J.chefe.fim) { J.chefe.fim = performance.now(); J.chefe.win = !!win; if (win) { J.chefe.hp = 0; J.jog.forEach(j => { if (!j.vivo) { j.vivo = true; j.escala = j.casa.escala; j.y = j.casa.y; balao(j, "+1", "#86c24f"); } }); } } }
   function chefeCaixa() {
-    const p = J.lay.portas, base = p[0].y + p[0].h + 2 * P + (W > H ? Math.round(H * 0.045) : 0), topo = Math.max(J.lay.bandeira.y + J.lay.bandeira.h, J.chefe.topo) + 6, fs = Math.max(13, Math.min(17, Math.round(W * 0.026)));
+    const p = J.lay.portas, base = p[0].y + p[0].h + 3 * P, topo = Math.max(J.lay.bandeira.y + J.lay.bandeira.h, J.chefe.topo) + 6, fs = Math.max(13, Math.min(17, Math.round(W * 0.026)));
     const barra = { x: 0, y: topo + fs + 5, w: Math.round(Math.min(W * 0.72, 420)), h: Math.max(10, fs - 2) }; barra.x = Math.round((W - barra.w) / 2);
     const alt = Math.max(60, Math.min(base - (barra.y + barra.h + 8), W * 0.74, H * 0.44));
     return { base, topo, fs, barra, alt, x: W / 2 };
@@ -799,18 +799,18 @@
     const vindo = reduz ? 1 : Math.max(0, Math.min(1, (t - URRO) / 250)), sai = c.fim ? Math.min(1, (agora - c.fim) / 1100) : 0, bote = c.fim && !c.win;
     const perto = reduz ? 0 : Math.min(1, ((c.fim || agora) - c.t0) / (c.dur || 32000)), ciclo = (t - URRO) % 6500, urra = !c.fim && t > URRO && ciclo < 900;
     const morde = bote ? Math.sin(Math.min(1, sai / 0.75) * Math.PI / 2) : 0, some = c.fim ? (c.win ? 1 - sai : sai < 0.75 ? 1 : (1 - sai) / 0.25) : 1;
-    const esc = 1 + perto * 0.13 + (reduz ? 0 : morde * 0.4) + (urra && !reduz ? 0.05 * Math.sin(ciclo / 900 * Math.PI) : 0), alt = B.alt * esc, k = alt / b.img.height, w = b.img.width * k;
-    const gol = (agora - c.golpe) / 260, dor = gol < 1; let x = B.x, y = B.base + perto * H * 0.025 + morde * H * 0.05;
+    const deita = W > H, esc = 1 + perto * (deita ? 0.06 : 0.13) + (reduz ? 0 : morde * 0.4) + (urra && !reduz ? 0.05 * Math.sin(ciclo / 900 * Math.PI) : 0), alt = B.alt * esc, k = alt / b.img.height, w = b.img.width * k, kk = k * 4;   // kk = 1 pixel do desenho na tela (a imagem vem 4 vezes maior)
+    const gol = (agora - c.golpe) / 260, dor = gol < 1; let x = B.x, y = B.base + perto * H * (deita ? 0.008 : 0.012) + morde * H * 0.05;   // avança pouco: os pés não podem sumir atrás da toupeira
     if (!reduz) { if (dor) x += Math.sin(gol * 22) * P * 2; if (urra) x += Math.sin(agora / 18) * P; if (!c.fim) y += Math.sin(agora / 420) * P; if (c.win && c.fim) { y += sai * B.alt * 0.35; x += Math.sin(agora / 20) * P * 2 * (1 - sai); } }
     g.fillStyle = `rgba(4,0,6,${((reduz ? 0.25 : 0.55 - vindo * 0.3) + perto * 0.05) * some})`; g.fillRect(0, 0, W, H);   // a sala no escuro
     const bx = Math.round(x - w / 2), by = Math.round(y - alt), bw = Math.round(w), bh = Math.round(alt);
     if (some > 0) {
-      g.save(); g.globalAlpha = 0.5 * some * vindo; g.fillStyle = "#000"; g.fillRect(Math.round(B.x - w * 0.4), Math.round(y - P), Math.round(w * 0.8), 3 * P);
-      if (vindo < 1) { g.globalAlpha = Math.min(1, t / 400); g.drawImage(b.sombra, bx, by, bw, bh); }
+      g.save(); g.imageSmoothingEnabled = true; g.imageSmoothingQuality = "high"; g.globalAlpha = 0.5 * some * vindo; g.fillStyle = "#000"; g.fillRect(Math.round(B.x - w * 0.4), Math.round(y - P), Math.round(w * 0.8), 3 * P);
+      if (vindo < 1) { g.globalAlpha = Math.min(1, t / 160); g.drawImage(b.sombra, bx, by, bw, bh); }
       g.globalAlpha = some * vindo; g.drawImage((dor && gol < 0.5) || (c.win && c.fim && Math.floor(sai * 12) % 2) ? b.branco : urra || bote || dor || (c.win && c.fim) ? b.aberta : !reduz && Math.floor(agora / 520) % 2 ? b.img2 : b.img, bx, by, bw, bh);
       // o brilho dos olhos: pulsa, e no começo é a única luz da sala
       g.globalCompositeOperation = "lighter"; const pulsa = (0.75 + 0.25 * Math.sin(agora / 240)) * some * Math.min(1, t / 300);
-      b.olhos.forEach(([ox, oy, r]) => { const ex = bx + (ox + 1) * k, ey = by + (oy + 1) * k, rr = r * k * (vindo < 1 ? 1.5 : 1.15), h = g.createRadialGradient(ex, ey, 0, ex, ey, rr); h.addColorStop(0, `rgba(${b.luz},${0.32 * pulsa})`); h.addColorStop(0.35, `rgba(${b.luz},${0.12 * pulsa})`); h.addColorStop(1, `rgba(${b.luz},0)`);
+      b.olhos.forEach(([ox, oy, r]) => { const ex = bx + (ox + 1) * kk, ey = by + (oy + 1) * kk, rr = r * kk * (vindo < 1 ? 1.5 : 1.15), h = g.createRadialGradient(ex, ey, 0, ex, ey, rr); h.addColorStop(0, `rgba(${b.luz},${0.32 * pulsa})`); h.addColorStop(0.35, `rgba(${b.luz},${0.12 * pulsa})`); h.addColorStop(1, `rgba(${b.luz},0)`);
         g.globalAlpha = 1; g.fillStyle = h; g.fillRect(ex - rr, ey - rr, 2 * rr, 2 * rr); });
       g.restore();
     }
@@ -868,7 +868,7 @@
       g.globalAlpha = 1;
       if (gol < 0.45 && j.eu) golpeVoando(g, x, pe - alt * 0.55, alt, gol / 0.45);
     });
-    if (J.V) window.MASM_VIDA.luz(g, J.V, agora, J.jog.filter(j => j.vivo && !(P2 && j.entra != null)).map(j => ({ x: j.x, y: j.y - j.escala * 0.7 })));
+    if (J.V) window.MASM_VIDA.luz(g, J.V, agora, J.jog.filter(j => j.vivo && !(P2 && j.entra != null)).map(j => ({ x: j.x, y: j.y - j.escala * 0.7 })), J.chefe ? chefeCaixa().alt * 0.75 : 0);
     if (P2 && fp != null) Lp.forEach((p, i) => { const cor = P2.abrem[i]; if (!cor) return; const fa = Math.min(1, fp / 0.35);   // luz da raridade saindo da porta aberta
       g.save(); g.globalCompositeOperation = "lighter"; g.fillStyle = cor; const fx = arco(p.w, p.h, 3 * P);
       fx.forEach(([y, x0, x1]) => { const t = y / p.h, cx = (x0 + x1) / 2, mw = (x1 - x0) * (0.45 + 0.55 * t); g.globalAlpha = fa * (0.04 + 0.2 * t * t); g.fillRect(Math.round(p.x + cx - mw / 2), p.y + y, Math.round(mw), P); });
