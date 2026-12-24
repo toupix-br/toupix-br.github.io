@@ -152,14 +152,14 @@ var V10B = (function () {
     };
     const clica0 = V6.clicaItem;
     V6.clicaItem = function (id) {
-      const antes = JSON.stringify(V6.S.uso), on = abas.querySelector(".on"), aba = on ? +on.dataset.aba : 0;
+      const antes = JSON.stringify(V6.S.uso), on = abas.querySelector(".on"), grupo = V6.GRUPOS[on ? +on.dataset.aba : 0][0], daNaja = /^naja/.test(grupo), gira = grupo === "extra" || grupo === "roupa";
       clica0(id);
       if (JSON.stringify(V6.S.uso) === antes || calmo()) return;
-      const prev = document.getElementById("v6prev"), prevN = document.getElementById("v6prevN"), alvo = aba >= 5 ? prevN : prev, cls = aba === 1 ? "v10cai" : aba === 3 || aba === 4 ? "v10gira" : aba >= 5 ? "v10bote" : "";
+      const prev = document.getElementById("v6prev"), prevN = document.getElementById("v6prevN"), alvo = daNaja ? prevN : prev, cls = grupo === "chapeu" || grupo === "mascote" ? "v10cai" : gira ? "v10gira" : daNaja ? "v10bote" : "";
       if (!alvo) return;
       ["v10cai", "v10gira", "v10bote"].forEach(c => { prev && prev.classList.remove(c); prevN && prevN.classList.remove(c); });
       if (cls) { alvo.classList.add(cls); setTimeout(() => alvo.classList.remove(cls), 1200); }
-      if (aba === 3 || aba === 4) setTimeout(() => { const r = alvo.getBoundingClientRect(), loja = document.getElementById("v6loja"); if (!r.width || !loja) return;      // estrelinhas em volta
+      if (gira) setTimeout(() => { const r = alvo.getBoundingClientRect(), loja = document.getElementById("v6loja"); if (!r.width || !loja) return;      // estrelinhas em volta
         for (let i = 0; i < 9; i++) { const s = document.createElement("i"); s.className = "v10estrela"; s.textContent = "✦"; const a = i / 9 * 6.283, d = r.width * (.55 + (i % 3) * .12);
           s.style.left = (r.left + r.width / 2 + Math.cos(a) * d) + "px"; s.style.top = (r.top + r.height / 2 + Math.sin(a) * d * .8) + "px"; s.style.animationDelay = (i * 35) + "ms"; loja.appendChild(s); setTimeout(() => s.remove(), 1000); } }, 300);
     };

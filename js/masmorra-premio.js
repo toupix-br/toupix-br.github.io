@@ -1,12 +1,12 @@
 /* ================= O ITEM DO CHEFÃO (24/12/2026, pedido do quito) =================
-   Venceu um chefão? Cada pessoa que bateu nele tem PREMIO_CHANCE de ganhar o item dele (o machado do Minotauro, a cabeça da Medusa...).
+   Venceu um chefão? Cada pessoa que bateu nele tem PREMIO_CHANCE de ganhar o item dele (o machado do Minotauro, um mini Leviatã de mascote...).
    O sorteio é feito no aparelho de cada um, sem olhar o dos outros: num grupo podem ganhar todos, um só ou ninguém. Vale em grupo e sozinho.
    Quem já tem o item não sorteia de novo. Não é moeda: o item vai pro guarda-roupa e fica (sobe pra nuvem junto com o resto, em digV6).
    Os desenhos e os nomes: masmorra-itens.js. Quem chama: masmLutaRes e masmSegue (js/online-modos.js). A sala fica sabendo por live/<eu>/c.it = { a: andar, i: item }. */
 const PREMIO_CHANCE = .01, PREMIO_MS = 6500;
-Object.assign(STR.pt, { mItNao:"o item dele não caiu", mItCaiu:"CAIU O ITEM DELE!", mItRaro:"só cai em {p}% das vitórias", mItGuardado:"Já está no seu guarda-roupa.", mItVestir:"VESTIR AGORA", mItVestido:"Vestido! Aparece no próximo andar.", mItOutro:"🎁 {nome} ganhou: {item}!", mItGanhou:"ITEM RARO!",
+Object.assign(STR.pt, { mItNao:"o item dele não caiu", mItCaiu:"CAIU O ITEM DELE!", mItRaro:"só cai em {p}% das vitórias", mItGuardado:"Já está no seu guarda-roupa.", mItVestir:"VESTIR AGORA", mItVestido:"Vestido! Aparece no próximo andar.", mItLevar:"LEVAR JUNTO", mItLevado:"Agora ele vai com você! Aparece no próximo andar.", mItMasc:"MASCOTE RARO!", mItOutro:"🎁 {nome} ganhou: {item}!", mItGanhou:"ITEM RARO!",
   mItSo:"Só cai na Masmorra, quando você vence: {x}. A chance é de {p}% por vitória.", mItNatal:"Ele só aparece na época do Natal.", mItConta:"🎁 Itens dos chefões: {n} de {t}", mItFim:"🎁 Foi pro guarda-roupa: <b>{x}</b>" });
-Object.assign(STR.en, { mItNao:"no item drop", mItCaiu:"IT DROPPED ITS ITEM!", mItRaro:"drops in only {p}% of wins", mItGuardado:"It's in your wardrobe now.", mItVestir:"WEAR IT NOW", mItVestido:"Wearing it! It shows on the next floor.", mItOutro:"🎁 {nome} got: {item}!", mItGanhou:"RARE ITEM!",
+Object.assign(STR.en, { mItNao:"no item drop", mItCaiu:"IT DROPPED ITS ITEM!", mItRaro:"drops in only {p}% of wins", mItGuardado:"It's in your wardrobe now.", mItVestir:"WEAR IT NOW", mItVestido:"Wearing it! It shows on the next floor.", mItLevar:"TAKE IT ALONG", mItLevado:"It goes with you now! It shows on the next floor.", mItMasc:"RARE PET!", mItOutro:"🎁 {nome} got: {item}!", mItGanhou:"RARE ITEM!",
   mItSo:"Only drops in the Dungeon, when you defeat: {x}. The chance is {p}% per win.", mItNatal:"It only shows up around Christmas.", mItConta:"🎁 Boss items: {n} of {t}", mItFim:"🎁 Sent to your wardrobe: <b>{x}</b>" });
 const premioPct = () => String(PREMIO_CHANCE * 100), premioConta = () => { const L = Object.keys(V6.TROF || {}); return L.length ? tr("mItConta", { n:L.filter(id => V6.tem(id)).length, t:L.length }) : ""; };
 // sorteia o item do chefão que eu ajudei a vencer. Devolve o que escrever embaixo do "CHEFÃO DERROTADO!" ("" = já tenho ou ele não tem item)
@@ -20,11 +20,11 @@ function premioSorteia(m){
 // o item caindo no meio da tela, com o botão de vestir. Não trava nada: some sozinho, com um toque, ou quando a próxima luta começa
 let premioTO = 0;
 function premioMostra(id){
-  const e = $("mPremio"), T = V6.TROF[id]; if (!e || !T || !RACE) return;
-  const c = V6.trofeuSo(id, 4), b = document.createElement("button"); c.setAttribute("aria-hidden", "true"); b.type = "button"; b.className = "btn lava"; b.textContent = tr("mItVestir");
-  e.innerHTML = `<div class="mpC" role="status"><div class="mpI"></div><p class="mpD">${tr("mItGanhou")}</p><h3>${esc(V6.nomeItem(id))}</h3><p class="mpT">${tr("mItGuardado")}</p><small>${tr("mChefe_" + T.de)} · ${tr("mItRaro", { p:premioPct() })}</small></div>`;
+  const e = $("mPremio"), T = V6.TROF[id], pet = T && T.g === "mascote"; if (!e || !T || !RACE) return;
+  const c = V6.trofeuSo(id, 4), b = document.createElement("button"); c.setAttribute("aria-hidden", "true"); b.type = "button"; b.className = "btn lava"; b.textContent = tr(pet ? "mItLevar" : "mItVestir");
+  e.innerHTML = `<div class="mpC" role="status"><div class="mpI"></div><p class="mpD">${tr(pet ? "mItMasc" : "mItGanhou")}</p><h3>${esc(V6.nomeItem(id))}</h3><p class="mpT">${tr("mItGuardado")}</p><small>${tr("mChefe_" + T.de)} · ${tr("mItRaro", { p:premioPct() })}</small></div>`;
   e.querySelector(".mpI").appendChild(c); e.querySelector(".mpT").after(b);
-  b.onclick = v => { v.stopPropagation(); V6.vesteTrofeu(id); if (RACE) { RACE.ap = masmAp(); corridaPublica(); } b.remove(); e.querySelector(".mpT").textContent = tr("mItVestido"); const d = V6.bicho(undefined, W < 700 ? 6 : 7); e.querySelector(".mpI").replaceChildren(d); SOM.pousa(1); premioFecha(2600); };
+  b.onclick = v => { v.stopPropagation(); V6.vesteTrofeu(id); if (RACE) { RACE.ap = masmAp(); corridaPublica(); } b.remove(); e.querySelector(".mpT").textContent = tr(pet ? "mItLevado" : "mItVestido"); const d = V6.bicho(undefined, W < 700 ? 6 : 7); e.querySelector(".mpI").replaceChildren(d); SOM.pousa(1); premioFecha(2600); };
   e.querySelector(".mpC").onclick = () => premioFecha(0);
   e.classList.remove("hide"); SOM.camada(); setTimeout(() => SOM.guizos(), 350); vib([30, 40, 30, 40, 120]); if (!REDUZ) burst("#ffd257", 40); premioFecha(PREMIO_MS);
 }

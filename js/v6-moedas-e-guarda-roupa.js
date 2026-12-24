@@ -18,7 +18,7 @@ var V6 = (() => {
     v6ShareT:"SHARE YOUR DIG", v6ShSend:"SHARE", v6ShSave:"SAVE IMAGE", v6ShCopy:"COPY IMAGE", v6ShText:"COPY TEXT",
     v6Saved:"Image saved.", v6Copied:"Copied.", v6NoCopy:"This browser can't copy images. Use SAVE IMAGE.", v6Making:"drawing your dig…",
     v6Use:"WEARING", v6Have:"TAP TO WEAR", v6Poor:"You need {n} more coins.", v6Bought:"Bought: {x}.",
-    v6Tabs:["ANIMAL","HAT","FACE","EXTRA","CLOTHES","NAJA","NAJA HAT","NAJA PATTERN"],
+    v6Tabs:["ANIMAL","HAT","FACE","EXTRA","CLOTHES","PET","NAJA","NAJA HAT","NAJA PATTERN"],
     v6Earn:"+{n} coins", v6EarnDig:"this dig", v6EarnDay:"first dig of the day", v6EarnRec:"new record", v6Chest:"buried chest", v6Layer:"new layer: {x}",
     v6RecNew:"NEW RECORD!", v6Rec:"record", v6Avg:"average", v6You:"you",
     v6R1:"You dug <b>{m} m</b>, down to the <b>{layer}</b>.", v6R2:" Only <b>{f} m</b> to reach {next}.", v6R3:" That is <b>{p}%</b> of the way to the core.", v6R4:" You went past the core!",
@@ -29,7 +29,7 @@ var V6 = (() => {
     v6T4:"{n} PROMPTS A DAY", v6P4:"Each day has a new dig. Keep your streak, fill your collection, earn coins and dress your mole.",
     v6Itens:{ toupeira:"Mole", toupmarrom:"Brown mole", tatu:"Armadillo", coelho:"Rabbit", raposa:"Fox", texugo:"Badger", pinguim:"Penguin",
       capacete:"Mining helmet", capAzul:"Blue helmet", capRosa:"Pink helmet", capVerde:"Green helmet", festa:"Party hat", gorro:"Beanie", cowboy:"Cowboy hat", cartola:"Top hat", coroa:"Crown",
-      semRosto:"Nothing", oculos:"Sunglasses", bigode:"Moustache", semExtra:"Nothing", cachecol:"Scarf", gravata:"Bow tie", mochila:"Backpack", capa:"Cape",
+      semRosto:"Nothing", semMascote:"Nothing", oculos:"Sunglasses", bigode:"Moustache", semExtra:"Nothing", cachecol:"Scarf", gravata:"Bow tie", mochila:"Backpack", capa:"Cape",
       semRoupa:"Nothing", camisa:"Red shirt", listrada:"Striped shirt", macacao:"Overalls", smoking:"Tuxedo",
       nClassica:"Classic", nCoral:"Coral", nEsmeralda:"Emerald", nGelo:"Ice", nAlbina:"Albino", nReal:"Royal", nSem:"Nothing", nOculos:"Sunglasses", nCartola:"Top hat", nCoroa:"Crown" }
   });
@@ -39,7 +39,7 @@ var V6 = (() => {
     v6ShareT:"COMPARTILHE SUA CAVADA", v6ShSend:"COMPARTILHAR", v6ShSave:"SALVAR IMAGEM", v6ShCopy:"COPIAR IMAGEM", v6ShText:"COPIAR TEXTO",
     v6Saved:"Imagem salva.", v6Copied:"Copiado.", v6NoCopy:"Este navegador não copia imagem. Use SALVAR IMAGEM.", v6Making:"desenhando sua cavada…",
     v6Use:"EM USO", v6Have:"TOQUE PARA USAR", v6Poor:"Faltam {n} moedas.", v6Bought:"Comprado: {x}.",
-    v6Tabs:["BICHO","CHAPÉU","ROSTO","EXTRA","ROUPA","NAJA","CHAPÉU DA NAJA","ESTAMPA DA NAJA"],
+    v6Tabs:["BICHO","CHAPÉU","ROSTO","EXTRA","ROUPA","MASCOTE","NAJA","CHAPÉU DA NAJA","ESTAMPA DA NAJA"],
     v6Earn:"+{n} moedas", v6EarnDig:"desta cavada", v6EarnDay:"primeira cavada do dia", v6EarnRec:"recorde novo", v6Chest:"baú enterrado", v6Layer:"camada nova: {x}",
     v6RecNew:"RECORDE NOVO!", v6Rec:"recorde", v6Avg:"média", v6You:"você",
     v6R1:"Você cavou <b>{m} m</b> e chegou em: <b>{layer}</b>.", v6R2:" Faltaram só <b>{f} m</b> para {next}.", v6R3:" Isso é <b>{p}%</b> do caminho até o núcleo.", v6R4:" Você passou do núcleo!",
@@ -50,7 +50,7 @@ var V6 = (() => {
     v6T4:"{n} PERGUNTAS POR DIA", v6P4:"Todo dia tem uma cavada nova. Mantenha a sequência, encha a coleção, ganhe moedas e vista a sua toupeira.",
     v6Itens:{ toupeira:"Toupeira", toupmarrom:"Toupeira marrom", tatu:"Tatu", coelho:"Coelho", raposa:"Raposa", texugo:"Texugo", pinguim:"Pinguim",
       capacete:"Capacete de mina", capAzul:"Capacete azul", capRosa:"Capacete rosa", capVerde:"Capacete verde", festa:"Chapéu de festa", gorro:"Gorro", cowboy:"Chapéu de cowboy", cartola:"Cartola", coroa:"Coroa",
-      semRosto:"Nada", oculos:"Óculos escuros", bigode:"Bigode", semExtra:"Nada", cachecol:"Cachecol", gravata:"Gravata borboleta", mochila:"Mochila", capa:"Capa",
+      semRosto:"Nada", semMascote:"Nada", oculos:"Óculos escuros", bigode:"Bigode", semExtra:"Nada", cachecol:"Cachecol", gravata:"Gravata borboleta", mochila:"Mochila", capa:"Capa",
       semRoupa:"Nada", camisa:"Camisa vermelha", listrada:"Camisa listrada", macacao:"Macacão", smoking:"Smoking",
       nClassica:"Clássica", nCoral:"Coral", nEsmeralda:"Esmeralda", nGelo:"Gelo", nAlbina:"Albina", nReal:"Real", nSem:"Nada", nOculos:"Óculos escuros", nCartola:"Cartola", nCoroa:"Coroa" }
   });
@@ -161,6 +161,7 @@ var V6 = (() => {
     ["rosto",   [["semRosto",0],["bigode",60],["oculos",90]]],
     ["extra",   [["semExtra",0],["gravata",60],["cachecol",70],["mochila",110],["capa",150]]],
     ["roupa",   [["semRoupa",0],["camisa",50],["listrada",80],["macacao",120],["smoking",300]]],
+    ["mascote", [["semMascote",0]]],   // 24/12: só cai dos chefões da Masmorra (desenhos em masmorra-itens.js)
     ["najaCor", [["nClassica",0],["nCoral",120],["nEsmeralda",120],["nGelo",160],["nAlbina",400],["nReal",700]]],
     ["najaTopo",[["nSem",0],["nOculos",100],["nCartola",150],["nCoroa",700]]],
     ["najaEst", [["nLisa",0],["nListrada",120],["nPintada",150],["nBrilho",400],["nFantasma",600],["nArco",1200],["nFogo",1500]]]   // 18/12: estampa da naja (desenhos em js/naja-estilos.js)
@@ -461,7 +462,7 @@ var V6 = (() => {
   function trofeuSo(id, k){
     const T = TROF[id], s = fNovo(); if (!T) return null;
     const a = { frente:1, chapeu:[11, 1], olhos:[[18, 21], [31, 21]], nariz:[25, 26], boca:[25, 29], pescoco:[33, 17, 35], peito:[26, 37], costas:[10, 31] };
-    trofeu(s, a, id, "tras"); if (T.corpo) { fE(s, 26, 39.6, 10.8, 8.6, T8.couro, 1); fRoupa(s, T.corpo); } trofeu(s, a, id, "frente"); sOutline(s, FCONT);
+    trofeu(s, a, id, "tras"); if (T.corpo) { fE(s, 26, 39.6, 10.8, 8.6, T8.couro, 1); fRoupa(s, T.corpo); } trofeu(s, a, id, "frente"); if (!T.mini) sOutline(s, FCONT);
     let x0 = FW, x1 = 0, y0 = FH, y1 = 0; s.p.forEach((c, i) => { if (c) { const x = i % FW, y = (i / FW) | 0; x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); } });
     const c = document.createElement("canvas"), g = c.getContext("2d"); c.width = (x1 - x0 + 1) * k; c.height = (y1 - y0 + 1) * k;
     s.p.forEach((cor, i) => { if (cor) { g.fillStyle = cor; g.fillRect((i % FW - x0) * k, (((i / FW) | 0) - y0) * k, k, k); } }); return c;
@@ -484,6 +485,7 @@ var V6 = (() => {
     if (ROSTO8[fa]) ROSTO8[fa](s, a); else trofeu(s, a, fa, "frente");
     sOutline(s, FCONT);
     if (a.depois) a.depois();
+    a.pose = tipo; trofeu(s, a, emUso("mascote", uso), "frente");        // 24/12: o mascote já vem com o contorno dele
     // pinta com o tamanho pedido (k pode ser quebrado, tipo 2,5: as bordas de cada pixel são arredondadas pra ficar nítido)
     const c = document.createElement("canvas"); c.width = Math.round(FW * k); c.height = Math.round(FH * k); const g2 = c.getContext("2d");
     s.p.forEach((cor, i) => { if (!cor) return; const x = i % FW, y = (i / FW) | 0, x0 = Math.round(x * k), y0 = Math.round(y * k); g2.fillStyle = cor; g2.fillRect(x0, y0, Math.max(1, Math.round((x + 1) * k) - x0), Math.max(1, Math.round((y + 1) * k) - y0)); });
@@ -668,7 +670,7 @@ var V6 = (() => {
     const pal = { ...MCOL, ...COR, ...(CASCO[ch] || {}) }, [hx, hy] = a.chapeu;
     if (ch === "noel") fGorro(s, hx, hy); else if (TROF[ch]) trofeu(s, a, ch, "frente"); else if (CHAPEU[ch]) fChapeu(s, CHAPEU[ch], pal, hx, hy); else fCapacete(s, pal, hx, hy, LUZ_MEIO.includes(b && b.fino));
     if (R.ore === "longa") [-1, 1].forEach(l => { fE(s, C + l * 5, 6, 2.6, 6.5, F); fE(s, C + l * 5, 7, 1.1, 4.4, P[2]); });   // 20/12: orelhonas por cima do chapéu (a cabeça maior escondia)
-    sOutline(s, FCONT);
+    sOutline(s, FCONT); a.passo = f; trofeu(s, a, emUso("mascote", uso), "frente");
     const c = document.createElement("canvas"); c.width = Math.round(FW * k); c.height = Math.round(FH * k); const g2 = c.getContext("2d");
     s.p.forEach((cor, i) => { if (!cor) return; const x = i % FW, y = (i / FW) | 0, x0 = Math.round(x * k), y0 = Math.round(y * k); g2.fillStyle = cor; g2.fillRect(x0, y0, Math.max(1, Math.round((x + 1) * k) - x0), Math.max(1, Math.round((y + 1) * k) - y0)); });
     c.v10 = { est:R.est, cab:[C, cabY - hr], k };
@@ -745,6 +747,7 @@ var V6 = (() => {
   function miniatura(grupo, id){
     const uso = { ...S.uso, [grupo]:id };
     if (grupo === "najaCor" || grupo === "najaTopo" || grupo === "najaEst") { const c = document.createElement("canvas"); sPaint(c, najaVestida(naja0(), uso), 2); return c; }
+    if (grupo === "mascote" && TROF[id]) return trofeuSo(id, 3);   // o mascote é pequeno: no cartão ele aparece sozinho e maior
     return bicho(undefined, 3, uso);
   }
   function abreLoja(qual){
