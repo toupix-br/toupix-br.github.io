@@ -79,7 +79,15 @@ var V10B = (function () {
   function desenha(C) {
     const dt = Math.min(.05, Math.max(0, clock - ult)); ult = clock; vida(dt);
     const mer = SP.mer, sub = !!(window.V6 && V6.subindo);
-    if (mer && Math.abs(ang) > .75) {                                                          // cavando (ou subindo): a pose nova
+    const gente = !sub && SP.cava;                                                             // 24/12: a galera (js/galera.js) cava de pé, com a ferramenta de cada um
+    if (gente && digging) {
+      const treme = gente.tipo === "britadeira" || gente.tipo === "broca", f = Math.floor(clock * (treme ? 18 : 11)) % 4, spr = gente.q[f], pesa = !treme && f === 0 ? SPX * .8 : 0;
+      { ctx.save(); ctx.globalCompositeOperation = "lighter"; const gl = ctx.createRadialGradient(C.x, C.y, SPX * 2, C.x, C.y, SPX * 15); gl.addColorStop(0, "rgba(255,214,150,.2)"); gl.addColorStop(1, "rgba(255,214,150,0)"); ctx.fillStyle = gl; ctx.fillRect(C.x - SPX * 15, C.y - SPX * 15, SPX * 30, SPX * 30); ctx.restore(); }
+      ctx.save(); ctx.translate(C.x + (treme && !calmo() ? (f % 2 ? 1 : -1) * SPX * .15 : 0), C.y + pesa); ctx.scale(1 + sq, 1 - sq); ctx.drawImage(spr, -spr.width / 2, MH * SPX / 2 - spr.height); ctx.restore();
+      fx(C, [0, 1], treme ? "drill" : gente.tipo === "marreta" ? "heavy" : "crawl", f, dt);
+      return true;
+    }
+    if (mer && !gente && Math.abs(ang) > .75) {                                                          // cavando (ou subindo): a pose nova
       const est = mer[0].v10.est, fps = est === "heavy" ? 9 : est === "frog" ? 8 : 14, f = Math.floor(clock * fps) % 4, spr = mer[f];
       let rot = sub ? ang + Math.PI / 2 : Math.PI + (ang - Math.PI / 2), sx = 1, sy = 1, av = 0;
       if (est === "frog") { sy = 1 + Math.sin(clock * 8 * Math.PI / 2) * .1; av = Math.sin(clock * 8 * Math.PI / 2) * SPX * 1.2; }      // impulsos de rã
@@ -105,7 +113,7 @@ var V10B = (function () {
     const spr = digging ? (Math.floor(clock * 12) % 2 ? SP.dig : SP.idle) : anda ? (Math.floor(I.passo * 9) % 2 ? SP.dig : SP.idle) : ((clock % 3.4) < .13 ? SP.blink : SP.idle);
     let extra = 0;                                                                              // salto mortal ao sair da toca
     if (window.V6 && V6.saindo && !V6.subindo && hopY < 0 && !calmo()) { if (!saltoT) saltoT = clock; extra = Math.min(1, (clock - saltoT) / .46) * Math.PI * 2; }
-    const dir = I.dir < 0 ? -1 : 1, bob = anda ? -Math.abs(Math.sin(I.passo * 13)) * SPX * .45 : 0, a = ang + I.tilt + extra;
+    const dir = I.dir < 0 ? -1 : 1, bob = anda ? -Math.abs(Math.sin(I.passo * 13)) * SPX * .45 : 0, a = (gente ? 0 : ang) + I.tilt + extra;
     ctx.save(); ctx.translate(C.x, C.y + bob); ctx.scale(dir, 1); ctx.rotate(a); ctx.scale(1 + sq, 1 - sq);
     ctx.drawImage(spr, -spr.width / 2, MH * SPX / 2 - spr.height); ctx.restore();
     const ca = Math.cos(a), sa = Math.sin(a), v8s = spr.v8, ox = v8s ? (v8s.lamp[0] + .5 - v8s.w / 2) * v8s.k : (LAMPXY[0] - MW / 2) * SPX, oy = v8s ? MH * SPX / 2 - (v8s.h - v8s.lamp[1] - .5) * v8s.k : (LAMPXY[1] - MH / 2) * SPX;
