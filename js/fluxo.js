@@ -131,7 +131,7 @@ function mostraCard(a, nova, picks){
   cardState = { a, nova, picks };
   const tn = $("cTier");
   if (a) { const T = TIERS[a.tier]; gemDraw(T.col); tn.textContent = L10("tiers")[a.tier]; tn.className = T.col === "rainbow" ? "rainbow" : ""; tn.style.color = T.col === "rainbow" ? "" : T.col;
-    $("cAns").textContent = `“${aTxt(a)}”`; $("cVia").hidden = !a.via; $("cVia").textContent = a.via === "ia" ? "✓ " + tr("viaAi") : a.via === "wiki" ? "✓ " + tr("viaWiki") : a.via ? "✦ " + tr("rare") : ""; $("cPts").innerHTML = `<span style="color:#ff5a36">+${T.pts} ${tr("pts")}</span> · ${tr("digM", { m:fmtL(T.m) })}`; $("cSay").textContent = L10("says")[a.tier]; }
+    $("cAns").textContent = `“${aTxt(a)}”`; $("cVia").hidden = !a.via; $("cVia").textContent = a.via === "ia" ? "✓ " + tr("viaAi") : a.via === "wiki" ? "✓ " + tr("viaWiki") : a.via === "acervo" ? "✓ " + tr("viaAcervo") : a.via ? "✦ " + tr("rare") : ""; $("cPts").innerHTML = `<span style="color:#ff5a36">+${T.pts} ${tr("pts")}</span> · ${tr("digM", { m:fmtL(T.m) })}`; $("cSay").textContent = L10("says")[a.tier]; }
   else { $("cVia").hidden = true; gemDraw("#4a3a30"); tn.textContent = tr("missed"); tn.className = ""; tn.style.color = "#a8927a"; $("cAns").textContent = "—"; $("cPts").innerHTML = `+0 ${tr("pts")}`; $("cSay").textContent = ""; }
   $("cNew").hidden = !nova;
   $("cMore").innerHTML = picks.length

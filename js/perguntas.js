@@ -302,14 +302,42 @@ function stopDe(Q){ const d = DBY[Q.id], f = d && d.fonte; if (!f || !f.stop) re
   const m = /_l2?_([a-z]+)$/.exec(Q.id), src = getQ(f.stop); if (!m || !src || !src.kw || src.fechada) return null;
   return { letra:m[1], kw:src.kw, tierOnline:src.tierOnline }; }
 const letraOk = (st, t) => String(t).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/\(.*?\)/g, "").trim().replace(ART_STOP, "").replace(/[^a-z0-9]/g, "").startsWith(st.letra);
-const podeConferir = Q => !!Q && !Q.mun && (Q.pad ? Q.pad.lang === "pt" : !Q.fechada || !!stopDe(Q));
+const podeConferir = Q => !!Q && !Q.mun && (!!acervoDe(Q) || (Q.pad ? Q.pad.lang === "pt" : !Q.fechada || !!stopDe(Q)));
+/* 26/12: LISTA GRANDE (pedido do quito: "rumo a 1 milhão de novas"). Atletas, atores, músicos, escritores, filmes, livros, jogos,
+   cidades, montanhas... que têm página em alguma Wikipédia (Wikidata) ou estão na lista mundial de cidades (GeoNames).
+   Fica fora do que o jogo carrega pra abrir: são arquivos pequenos na pasta acervo/ (p = pessoas, o = obras, l = lugares e times), um por
+   começo de nome. O jogo só baixa um pedaço quando a resposta não está na lista da pergunta, antes de perguntar pra Wikipédia.
+   Linha: "Nome|outro nome<tab>fama + letras das perguntas" (fama 1 a 3 = RARA, ÉPICA, MÍTICA). Quem monta é o script da rodada 6.
+   ACERVO = pergunta -> pasta + letra ("pE" = pasta p, letra E). As perguntas "Com a letra X" usam a lista da pergunta de origem e conferem a letra. */
+const ACERVO = { am_esportista:"pE", es_craques:"pF", es_jogadoresbr:"pB", es_basquete:"pK", es_tenistas:"pT", es_pilotosf1:"p1", es_atletasbr:"pA", mx_volei:"pV", mx_natacao:"pN", mx_ginastica:"pG", mx_enxadrista:"pX", mx_boxe:"pU", mx_tecnico:"pC", mx_ufc:"pM", mx_skate_surf:"pS", mx_piloto_outros:"pP", mx_goleiro:"pg", mx_jogadora:"pj", am_ator:"pa", am_musico:"pm", escritores:"pw", mx_escritor_mundo:"pW", mx_poeta_br:"pq", pintores:"pp", mx_pintor_br:"pb", filosofos:"pf", mx_diretor:"pd", mx_arquiteto:"pr", mx_escultor:"ps", ci_cientistas:"pc", mx_cientista_mulher:"pl", mx_matematico:"pt", ci_biologos:"py", mx_maestro:"ph", mx_estilista:"pe", mx_chef:"po", mx_guitarrista:"pu", mu_djs:"pD", mu_lirico:"pO", mx_humorista:"pH", mx_apresentador:"pI", mx_youtuber_br:"pY", mx_bale:"pn", mu_rapeua:"pR", mu_rapbr:"pJ", cientistasbr:"pk", mx_navegador:"pQ", classicos:"p2", mx_soul_rnb:"p3", mu_rockbr:"p4", mu_metal:"p5", rock:"p6", am_filme:"of", terror:"ot", mx_scifi:"os", mx_filme_br:"ob", am_seriedesenho:"oS", series:"or", cu_novelas:"on", anime:"oa", cu_desenhos:"od", mx_sitcom:"oc", mx_netflix:"oN", mx_serie_br:"oh", mx_manga:"oM", am_jogo:"oj", games:"og", jogos:"ok", mx_livro:"ol", mx_jornal_revista:"oJ", mx_quadro:"oq", mu_opera:"oo", mx_musical:"ou", am_persfilme:"op", am_persgame:"ov", am_persdesenho:"oe", programacao:"oP", am_cidade:"lc", ge_cidadeseuropa:"le", ge_cidadesasia:"la", ge_cidadesamsul:"ls", ge_cidadesafrica:"lf", ge_cidadesamnorte:"ln", montanhas:"lm", mx_vulcao:"lv", ilhas:"li", mx_ilha_br:"lI", mx_rio_mundo:"lr", rios:"lR", mx_lago:"lL", mx_cachoeira:"lC", mx_deserto:"ld", mx_praia_br:"lp", mx_parque_nacional:"lP", mx_museu:"lu", mx_igreja:"lg", mx_castelo_palacio:"lk", mx_ponte:"lo", mx_estadio:"lE", mx_universidade:"lU", mx_navio:"lN", mx_torre:"lT", mx_predio:"lA", am_time:"lt", es_timesbr:"lb", es_timeseuropa:"lO", am_marca:"lM", mx_marca_br:"lx", am_turistico:"lB" };
+function acervoDe(Q){ if (!Q) return null; const id = Q.id, d = ACERVO[id]; if (d) return { g:d[0], c:d[1], letra:"" };
+  const m = /^(.+)_l2?_([a-z]+)$/.exec(id), b = m && ACERVO[m[1]]; return b ? { g:b[0], c:b[1], letra:m[2] } : null; }
+// o pedaço do começo do nome: os começos com muita gente são divididos ("ma" vira "mar", "mat"...); o _ marca nome que acaba ali
+const ACERVO_IDX = {};
+const acervoIndice = g => ACERVO_IDX[g] || (ACERVO_IDX[g] = pedaco("acervo/" + g, "indice").then(l => { if (!l) { delete ACERVO_IDX[g]; return null; } return new Set(l); }));
+function acervoArq(idx, k){ for (let n = 1; n <= k.length; n++) if (idx.has(k.slice(0, n))) return k.slice(0, n); return idx.has(k + "_") ? k + "_" : null; }
+async function viaAcervo(Q, t){
+  const A = acervoDe(Q); if (!A || typeof fetch !== "function") return null;
+  const idx = await acervoIndice(A.g); if (!idx) return null;
+  const ks = [...new Set([normKey(String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim().replace(ARTIGO, "")), normKey(t)])].filter(k => k.length > 1);
+  let perto = null, duvida = false;
+  for (const k of ks) { const arq = acervoArq(idx, k), ls = arq && await pedaco("acervo/" + A.g, arq); if (!ls) continue;
+    for (const l of ls) { const i = l.indexOf("\t"); if (i < 0 || l.indexOf(A.c, i + 2) < 0) continue;
+      const nomes = l.slice(0, i).split("|"); if (A.letra && !letraOk(A, nomes[0])) continue;
+      for (const n of nomes) { const kn = normKey(n);
+        if (kn === k || normKey(n.replace(/^(O|A|Os|As|The)\s+/, "")) === k) return acervoResp(nomes[0], +l[i + 1], k);
+        if (k.length >= 9 && Math.abs(kn.length - k.length) <= 1 && dist(kn, k, 1) <= 1) { if (perto && perto.nome !== nomes[0]) duvida = true; perto = { nome:nomes[0], f:+l[i + 1], k }; } } } }
+  return perto && !duvida ? acervoResp(perto.nome, perto.f, perto.k) : null;
+}
+// nome que é uma palavra comum do português ("Rosa", "Porto") não vale mais que RARA: dá pra acertar no chute
+const acervoResp = (nome, f, k) => ({ ok:true, nome, en:null, tier:Math.min(f, palavraComum(k) ? 1 : 3), via:"acervo" });
 const NAO_VALE = { hi_novo_test:"apostolos" };   // 20/12: pergunta que exclui as respostas de outra pergunta
 async function confereOnline(Q, v){
   if (Q && Q.pad) return viaDicionario(Q, v);   // 18/12: pergunta de palavra: dicionário completo (ver viaDicionario)
   const t = LIMPA(v), k = Q.id + "|" + normKey(t); if (normKey(t).length < 2) return { ok:false, motivo:"nao" };
   if (NEG.has(k)) return { ok:false, motivo:"nao" };
-  let r; const st = Q.fechada ? stopDe(Q) : null;
-  if (Q.fechada) { if (!st || !letraOk(st, t)) return { ok:false, motivo:"nao" }; r = await viaWiki({ kw:st.kw, tierOnline:st.tierOnline }, t); if (r && r.ok && !letraOk(st, r.nome)) r = { ok:false }; }   // 18/12: "Com a letra X"
+  let r = await viaAcervo(Q, t); const st = Q.fechada ? stopDe(Q) : null;   // 26/12: antes da internet, a lista grande do próprio jogo
+  if (r) {} else if (Q.fechada) { if (!st || !letraOk(st, t)) return { ok:false, motivo:"nao" }; r = await viaWiki({ kw:st.kw, tierOnline:st.tierOnline }, t); if (r && r.ok && !letraOk(st, r.nome)) r = { ok:false }; }   // 18/12: "Com a letra X"
   else { r = await viaClaude(Q, t); if (r === null) r = await viaWiki(Q, t); }
   if (r === null) return { ok:false, motivo:"off" };
   if (!r.ok) { NEG.add(k); return { ok:false, motivo:"nao" }; }
