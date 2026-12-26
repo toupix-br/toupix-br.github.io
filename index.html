@@ -32,7 +32,8 @@
 <link rel="stylesheet" href="css/toupix.css">
 <link rel="stylesheet" href="css/academico.css?v=2">   <!-- 14/12: Desafio Acadêmico -->
 <link rel="stylesheet" href="css/lado.css?v=2">   <!-- 16/12: Cavada Lado a Lado -->
-<link rel="stylesheet" href="css/natal.css">   <!-- 23/12: evento de Natal -->
+<link rel="stylesheet" href="css/natal.css?v=2">   <!-- 23/12: evento de Natal (e o formato do botão dos eventos) -->
+<link rel="stylesheet" href="css/ano-novo.css">   <!-- 26/12: evento de Ano Novo -->
 <link rel="stylesheet" href="css/menu-simples.css">   <!-- 18/12: tela inicial mais simples -->
 <link rel="stylesheet" href="css/naja-movimento.css">   <!-- 18/12: toupeiras da Naja Party com movimento -->
 <link rel="stylesheet" href="css/naja-estilos.css">   <!-- 18/12: estampas da naja que mexem -->
@@ -416,13 +417,14 @@
 <script type="toupix/banco" src="dados-wikidata.js"></script>   <!-- 14/12: respostas a mais puxadas do Wikidata (o dados-varredura.js aplica) -->
 <script type="toupix/banco" data-etapa src="dados-varredura.js?v=6"></script>   <!-- 14/12: varredura: mais respostas aceitas e raridades corrigidas (por cima dos de cima) -->
 <script type="toupix/banco" src="dados-natal.js?v=2"></script>   <!-- 23/12: evento de Natal (as perguntas da Cavada de Natal) -->
+<script type="toupix/banco" src="dados-ano-novo.js"></script>   <!-- 26/12: evento de Ano Novo (as perguntas da Cavada da Virada) -->
 <script src="js/galera-retratos.js"></script>   <!-- 24/12: o rosto de cada um da galera, no guarda-roupa -->
 <script src="js/galera.js"></script>   <!-- 24/12: o quito e os amigos como personagens -->
 <script src="bichos-chibi.js?v=2"></script>   <!-- 30/11b: os 15 bichos redesenhados (estilo chibi) -->
 <script src="masmorra-itens.js"></script>   <!-- 24/12: os itens de vestir que caem dos chefões da Masmorra -->
 <script src="js/naja-estilos.js"></script>   <!-- 18/12: estampas e chapéus novos da naja -->
 <script src="vel-cena.js"></script>   <!-- 30/11b: a cena própria do modo Velocidade (pista de corrida) -->
-<script src="animacoes.js?v=2"></script>   <!-- 30/11b: animações das abas e dos painéis -->
+<script src="animacoes.js?v=3"></script>   <!-- 30/11b: animações das abas e dos painéis -->
 <script src="masmorra-poker.js?v=4"></script>   <!-- 24/12: Masmorra só de chefões — a regra; vem antes do modos-mais.js, que lê MASM_VERSAO (mão de pôquer pela raridade) -->
 <script src="modos-mais.js?v=4"></script>   <!-- 30/11b: Masmorra e Naja mais claras (placas das portas, como funciona, avisos, bicho de cada jogador) -->
 <script src="masmorra-arte.js"></script>   <!-- 07/12: Masmorra 2 — arte das salas em camadas -->
@@ -436,6 +438,7 @@
 <script src="masmorra-cena.js"></script>   <!-- 30/11: a cena própria da Masmorra (castelo, salas, portas, animações) -->   <!-- 30/11: perguntas SÓ da Masmorra (BANCO_MASMORRA), não entram no sorteio dos outros modos -->   <!-- 29/11: correções nas perguntas (revisão + wikidata), por cima dos dois de cima -->
 <!-- 14/12: o código do jogo, que ficava todo aqui dentro, foi separado em arquivos na pasta js/ (mesma ordem de antes). Veja ORGANIZACAO.md. -->
 <script src="js/natal-datas.js"></script>   <!-- 23/12: evento de Natal: datas de início e fim (a tela inicial precisa saber antes das perguntas) -->
+<script src="js/ano-novo-datas.js"></script>   <!-- 26/12: evento de Ano Novo: datas (vem depois das do Natal: decide qual dos dois fica na tela inicial) -->
 <script src="js/idioma.js"></script>
 <script src="js/perguntas.js?v=3"></script>
 <script src="js/toupeira.js"></script>
@@ -457,10 +460,10 @@
 <script src="js/laco.js?v=2"></script>
 <script src="js/config.js?v=2"></script>
 <script src="js/conquistas.js"></script>   <!-- 22/12: a lista de conquistas (o que pedir, prêmio e texto) -->
-<script src="js/v6-moedas-e-guarda-roupa.js?v=4"></script>
+<script src="js/v6-moedas-e-guarda-roupa.js?v=5"></script>
 <script src="js/v7-arena-naja.js?v=2"></script>
-<script src="js/v8-tela-inicial.js"></script>
-<script src="js/v9-cenarios.js"></script>
+<script src="js/v8-tela-inicial.js?v=2"></script>
+<script src="js/v9-cenarios.js?v=2"></script>
 <script src="js/v10-competitivo.js?v=2"></script>
 <script src="js/nuvem.js"></script>
 <script src="js/loja-confirma.js"></script>
@@ -481,7 +484,9 @@
 <script src="js/bichos-rastro.js"></script>   <!-- 18/12: unicórnio solta arco-íris e dragão solta fogo quando cavam -->
 <script src="js/musica.js"></script>   <!-- 22/12: música de cada parte do jogo (menu, camadas, Masmorra) -->
 <script src="js/instalar.js"></script>   <!-- 22/12: instalar no celular (botão no menu, passo a passo e faixa na tela inicial) -->
-<script src="js/natal.js?v=2"></script>   <!-- 23/12: evento de Natal (a Cavada de Natal e o botão na tela inicial) -->
+<script src="js/cavada-evento.js"></script>   <!-- 26/12: a cavada de 7 perguntas dos eventos (Natal e Ano Novo usam) -->
+<script src="js/natal.js?v=3"></script>   <!-- 23/12: evento de Natal (a Cavada de Natal e o botão na tela inicial) -->
+<script src="js/ano-novo.js"></script>   <!-- 26/12: evento de Ano Novo (a Cavada da Virada e a contagem regressiva) -->
 <script src="js/primeira-cavada.js?v=2"></script>   <!-- 24/12: primeira cavada guiada (quem abre o jogo pela primeira vez aprende jogando) -->
 <script src="js/banco-carrega.js?v=2"></script>   <!-- 23/12: baixa as perguntas com a tela inicial já aberta (tem que ser o último do jogo) -->
 <script type="module" async src="js/firebase.js"></script>

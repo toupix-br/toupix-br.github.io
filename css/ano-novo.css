@@ -1,0 +1,23 @@
+/* 26/12: evento de Ano Novo (js/ano-novo.js): a contagem embaixo do nome, o número grande da virada e as cores do botão. O formato do botão é o do css/natal.css (.bEvento). */
+#bAnoNovo { background:#3b2378; border-color:#ffd257; box-shadow:inset 0 -3px 0 #2a175c, 0 3px 0 #140a2e, 0 0 14px #ffd25744; text-shadow:0 1px 0 #1a0d3a; }
+#bAnoNovo:hover { background:#4c2f96; }
+#bAnoNovo small { color:#ffe9b0; }
+
+#anConta { margin-top:18px; font-family:var(--display); color:#fff6ea; text-shadow:0 2px 0 #0a0820; }
+#anConta small { display:block; font-size:11px; letter-spacing:3px; color:#ffe9b0; }
+#anConta div { display:inline-flex; gap:8px; margin-top:8px; }
+#anConta span { min-width:58px; padding:7px 6px 6px; background:#0d0a24e6; border:2px solid #ffd257; }
+#anConta b { display:block; font-weight:400; font-size:24px; line-height:1; color:#ffd257; }
+#anConta i { display:block; margin-top:5px; font-style:normal; font-size:9px; letter-spacing:1px; }
+#anConta strong { display:block; font-weight:400; font-size:clamp(24px, 6vw, 36px); letter-spacing:4px; color:#ffd257; margin-bottom:6px; }
+
+#anGrande { position:fixed; left:0; right:0; z-index:15; text-align:center; pointer-events:none; font-family:var(--display); color:#ffd257; text-shadow:0 .05em 0 #7a4a10, 0 0 .5em #ff9b3d88; line-height:1; }
+#anGrande.conta { font-size:clamp(64px, 14vh, 130px); }
+#anGrande.feliz { font-size:clamp(38px, 10vw, 88px); letter-spacing:.05em; }
+#anGrande.bate { animation:anBate .45s cubic-bezier(.2,1.6,.4,1) both; }
+@keyframes anBate { from { scale:1.7; opacity:0; } to { scale:1; opacity:1; } }
+@media (prefers-reduced-motion:reduce) { #anGrande.bate { animation:none; } }
+
+@media (max-width:720px) { #anConta { margin-top:12px; } #anConta span { min-width:52px; } #anConta b { font-size:21px; } }
+@media (max-height:720px) { #anConta { margin-top:8px; } #anConta div { margin-top:5px; } #anConta span { padding:4px 5px; } #anConta b { font-size:18px; } #anConta i { margin-top:3px; } }
+body:has(#v6tut:not(.hide)) #anConta { visibility:hidden; }

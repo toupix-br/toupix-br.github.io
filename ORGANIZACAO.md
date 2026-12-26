@@ -179,6 +179,9 @@ As linhas `>` do fim baixam a raridade de famosos que estavam raros demais.
 | Arquivo | O que tem |
 |---|---|
 | `natal-datas.js` | evento de Natal: datas de início e fim (23/12) |
+| `ano-novo-datas.js` | evento de Ano Novo: datas, e quem fica na tela inicial quando os dois eventos se cruzam (26/12) |
+| `cavada-evento.js` | a cavada de 7 perguntas dos eventos, com o botão na tela inicial (Natal e Ano Novo usam) (26/12) |
+| `ano-novo.js` | evento de Ano Novo: a Cavada da Virada e a contagem regressiva (26/12) |
 | `idioma.js` | textos em inglês e português |
 | `perguntas.js` | monta as perguntas, confere respostas (Wikipédia), utilidades de texto |
 | `toupeira.js` | desenho da toupeira |
@@ -367,6 +370,15 @@ Tudo é tocado na hora pelo navegador, nota por nota: não tem arquivo de áudio
   pegadas no meio das raias e, embaixo da pista, cerca branca com arbustos, flores e cones. Tudo no fundo parado (não pesa por quadro).
 - **Roda da Toca / Naja Party** (`js/toca-capricho.js`, carrega logo depois do `js/naja-e-roda-da-toca.js`): musgo e samambaias na beira da arena,
   pele de cobra trocada no chão, pedrinhas, tufos de cogumelos com brilho e teias nos cantos. Pinta uma vez por cima do fundo parado. Pra desligar: `TOCA_CAPRICHO = false`.
+
+## Evento de Ano Novo (26/12)
+- **Datas**: `js/ano-novo-datas.js` (28/12/2026 a 06/01/2027). Liga e desliga sozinho. Pra desligar antes: `ANONOVO_LIGADO = false` (o Natal volta pra tela inicial até 06/01).
+  Pra ver fora da época: `?anonovo=1` (`?anonovo=0` mostra sem). Pra ver a virada na hora: `?anonovo=1&virada=15`, faltando 15 segundos.
+- **Junto com o Natal**: de 28/12 em diante a tela inicial, o chapéu e o botão são os do Ano Novo (`NATAL.tela`). O Krampus e o gorro de graça seguem até 06/01 (`NATAL.on`).
+- **Contagem** (`js/ano-novo.js` + `css/ano-novo.css`): segue a meia-noite do aparelho; os 10 segundos finais aparecem grandes e depois vira "FELIZ 2027!".
+- **Cavada da Virada**: 7 perguntas sorteadas de 27 (25 no `dados-ano-novo.js` e 2 que já existiam no banco). Não conta pra Cavada do Dia.
+- **Cenário** "anonovo" e os **fogos** (`js/v9-cenarios.js`): a praia aparece no cenário automático; os fogos aparecem em todos.
+- **Chapéu da virada** (`fFesta`, em `js/v6-moedas-e-guarda-roupa.js`): de graça durante o evento, 130 moedas depois.
 
 ## Evento de Natal (23/12)
 - **Datas**: `js/natal-datas.js`. **Perguntas**: `dados-natal.js`. O evento liga e desliga sozinho pela data do aparelho (23/12/2026 a 06/01/2027). Pra desligar antes: `NATAL_LIGADO = false`.
