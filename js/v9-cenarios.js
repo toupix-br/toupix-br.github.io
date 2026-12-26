@@ -89,7 +89,8 @@ var V9 = (function () {
     const nivel = HL - Math.round(HL * .13 / U) * U, b = k.b;                             // linha da água
     const domo = (cx, larg, alt, cor) => { for (let x = -larg; x <= larg; x += U) { const t = Math.abs(x) / larg, a = Math.round(alt * Math.pow(1 - t * t, .62) / U) * U; if (a <= 0) continue;
       P(gl, cx + x, nivel - a, U, a, cor[0]); P(gl, cx + x, nivel - a, U, U * 2, x < larg * .15 ? cor[1] : cor[2]); if (h(x, 12) < .3) P(gl, cx + x, nivel - a + U * (3 + (h(x, 13) * 12 | 0)), U, U * 2, h(x, 14) < .5 ? cor[1] : cor[2]); } };
-    const xp = Math.round(W * (estreito ? .72 : .76) / U) * U; domo(xp - U * (estreito ? 34 : 58), U * (estreito ? 26 : 46), HL * .12, b.longe[1]); domo(xp + U * 34, U * (estreito ? 30 : 56), HL * .1, b.longe[1]); domo(xp, U * (estreito ? 17 : 27), HL * (estreito ? .25 : .32), b.longe[0]);
+    const xp = Math.round(W * (estreito ? .74 : .76) / U) * U, e = estreito ? .62 : 1; domo(xp + U * Math.round(44 * e), U * Math.round(52 * e), HL * .085, b.longe[1]); domo(xp - U * Math.round(92 * e), U * Math.round(40 * e), HL * .07, b.longe[1]);
+    paoDeAcucar(k, gl, nivel, xp, HL, e);
     const janela = ["#ffd98a", "#ffc46a", "#fff1c8", "#9fd0ff"];
     for (let x = 0, i = 0; x < W * (estreito ? .56 : .62); i++) { const w = U * (6 + (h(i, 201) * 7 | 0)), a = U * (9 + (h(i, 202) * (estreito ? 20 : 27) | 0)), y = nivel - a, cor = ["#1b1838", "#231d46", "#151230"][i % 3];   // prédios da orla
       P(gl, x, y, w, a, cor); P(gl, x, y, U, a, "#322a5c"); if (h(i, 203) < .3) { P(gl, x + (w >> 1), y - U * 4, U, U * 4, cor); k.pisca.push({ longe: 1, x: x + (w >> 1), y: y - U * 4 - HL, cor: "#ff5a4a", ph: i }); }
@@ -105,6 +106,36 @@ var V9 = (function () {
     for (let x = 0; x < W; x += U) { const y = Math.round(Math.sin(x * .021) * 1.6 + Math.sin(x * .05) * 1.1); P(g, x, HL - U * (5 + y), U, U * (2 + (h(x, 218) < .4 ? 1 : 0)), "#e8f2ff"); P(g, x, HL - U * (3 + y), U, U * (8), "#b89a64"); }   // espuma na beira
     k.balsas = (estreito ? [.2, .58] : [.2, .44, .66]).map((f, i) => { const x = Math.round(W * f / U) * U, y = nivel + U * (2 + i % 2); P(g, x - U * 7, y, U * 14, U * 2, "#0b0a1e"); P(g, x - U * 5, y + U * 2, U * 10, U, "#0b0a1e"); P(g, x - U * 5, y - U * 2, U * 3, U * 2, "#1c1838"); for (let q = 0; q < 3; q++) P(g, x + U * q * 2, y - U * 2, U, U * 2, "#2a2450"); P(g, x - U * 4, y - U, U, U, "#ffd98a"); return x; });
     k.nivel = nivel - HL; return medio;
+  }
+  /* 26/12 (pedido do quito): o Pão de Açúcar detalhado. Pedra com a luz da lua vindo da direita, fendas, mata no pé e no alto, o Morro da Urca do lado,
+     as estações acesas e o bondinho indo e voltando no cabo (o carrinho é desenhado por quadro, em bondinho()). */
+  function paoDeAcucar(k, g, nivel, xp, HL, e) {
+    const PEDRA = ["#1c1a42", "#282657", "#37356e", "#4a4888", "#625fa6"], MATA = ["#122c38", "#1b3f48", "#28575a"], n = v => Math.max(1, Math.round(v * e));
+    const morroDe = (cx, esq, dir, alt, pe, pd, verde, sem) => { const topos = {};
+      for (let i = -esq; i <= dir; i++) { const t = i < 0 ? -i / esq : i / dir, a = Math.round(alt * Math.pow(1 - Math.pow(t, i < 0 ? pe : pd), .8) + (h(i, sem) < .3 ? 1 : 0)); if (a < 1) continue; topos[i] = a;
+        for (let y = 0; y < a; y++) { const f = y / alt, desvio = Math.sin(y * .13 + sem) * 1.6 + Math.sin(y * .05) * 2, u = i + desvio, larg = (u < 0 ? esq : dir);   // y = altura a partir da água
+          let tom = 1.7 + u / larg * 2.1 + (h(i, y + sem) - .5) * .9 + Math.sin(u * .55 + sem) * .55;                                         // luz da direita, com as canaletas que a chuva cava na pedra
+          const veio = ((Math.round(u) % 7) + 7) % 7; if (veio === 0 && h(Math.floor(u / 7), Math.floor(y / 9) + sem) < .72) tom -= 1.5; if (veio === 1 && h(Math.floor(u / 7), Math.floor(y / 9) + sem) < .4) tom += .8;
+          if (a - y <= 1) tom += i > -esq * .3 ? 1.6 : .4;                                                                                  // fio de luar no contorno
+          let cor = PEDRA[Math.max(0, Math.min(4, Math.round(tom)))];
+          const borda = verde + Math.sin(i * .35 + sem) * .035 + Math.sin(i * .9) * .02, tufo = h(i >> 1, (y >> 1) + sem);                  // mata no pé, tufos nas fendas e no alto
+          if (f < borda || (f < borda + .12 && tufo < .38) || (a - y <= n(3) && f > .8 && h(i, sem + 3) < .75) || tufo < .025) cor = MATA[Math.max(0, Math.min(2, Math.round(.6 + u / larg + h(i, y) * 1.1)))];
+          P(g, cx + i * U, nivel - (y + 1) * U, U, U, cor); } }
+      return topos; };
+    const altP = Math.round(HL * (e < 1 ? .27 : .34) / U), altU = Math.round(altP * .43), xu = xp - n(58) * U;
+    const urca = morroDe(xu, n(30), n(36), altU, 2.4, 2.2, .5, 7), pao = morroDe(xp, n(23), n(30), altP, 3.4, 2.3, .13, 23);
+    // estações: um predinho aceso no alto de cada morro e a luz vermelha de avião
+    const estacao = (x, a, larg) => { const y = nivel - a * U; P(g, x - larg * U, y - U * 3, larg * 2 * U, U * 4, "#1a1838"); P(g, x - (larg + 1) * U, y - U * 4, (larg * 2 + 2) * U, U, "#6a68a8"); for (let i = -larg + 1; i < larg; i += 2) P(g, x + i * U, y - U * 2, U, U, "#ffd98a"); return y; };
+    const yP = estacao(xp - U * 2, pao[-2], n(5)), yU = estacao(xu + U * 2, urca[2], n(6));
+    P(g, xp + U * 2, yP - U * 8, U, U * 5, "#6a68a8"); k.pisca.push({ longe: 1, x: xp + U * 2, y: yP - U * 9 - HL, cor: "#ff5a4a", ph: 2 });
+    // cabos: da praia pra Urca e da Urca pro Pão de Açúcar, com a barriga do peso
+    const cabo = (x0, y0, x1, y1, barriga) => { const c = { x0, y0: y0 - HL, x1, y1: y1 - HL, barriga }; for (let x = x0; x <= x1; x += U) { const t = (x - x0) / (x1 - x0); P(g, x, Math.round((y0 + (y1 - y0) * t + Math.sin(t * Math.PI) * barriga) / U) * U, U, U, "#8583bd"); } return c; };
+    k.cabos = [cabo(xu - n(62) * U, nivel - U * 5, xu - n(5) * U, yU - U * 3, U * n(4)), cabo(xu + n(9) * U, yU - U * 3, xp - n(8) * U, yP - U * 3, U * n(6))];
+  }
+  function bondinho(k, yL, t, quieto) {
+    k.cabos.forEach((c, i) => { const v = quieto ? .5 : (t * .045 + i * .37) % 1, q = v < .5 ? v * 2 : 2 - v * 2, p = Math.max(0, Math.min(1, q * 1.16 - .08));       // para um pouquinho em cada ponta
+      const x = Math.round((c.x0 + (c.x1 - c.x0) * p) / U) * U, y = Math.round((yL + k.HL + c.y0 + (c.y1 - c.y0) * p + Math.sin(p * Math.PI) * c.barriga) / U) * U;
+      P(ctx, x, y, U, U * 2, "#8583bd"); P(ctx, x - U * 3, y + U * 2, U * 7, U * 4, "#c8c6e8"); P(ctx, x - U * 2, y + U * 3, U * 5, U * 2, "#ffd98a"); P(ctx, x, y + U * 3, U, U * 2, "#c8c6e8"); P(ctx, x - U * 2, y + U * 6, U * 5, U, "#8583bd"); });
   }
   function praia(g, k, chao, estreito, livre) {
     const em = f => Math.round(W * f / U) * U, luz = (x, y, i) => k.pisca.push({ x, y: y - chao, cor: ["#ffd257", "#fff6ea", "#ff9b3d"][i % 3], ph: i * 1.7 });
@@ -264,7 +295,7 @@ var V9 = (function () {
       else if (p >= 0 && bd.y != null) for (let i = 0; i < 7; i++) { const x = (bd.dir > 0 ? -40 : W + 40) + bd.dir * p * (W + 160) - bd.dir * Math.abs(i - 3) * U * 5, y = topo + bd.y + (i - 3) * U * 3 + Math.sin(t * 2 + i) * U * 2, bate = Math.sin(t * (b.vida.morcego ? 14 : 9) + i) > 0;
         ctx.fillStyle = b.vida.morcego ? "#0a0812" : "#2a1a2e"; ctx.fillRect(Math.round(x / U) * U, Math.round(y / U) * U, U, U); ctx.fillRect(Math.round(x / U) * U - U * 2, Math.round(y / U) * U + (bate ? -U : U), U * 2, U); ctx.fillRect(Math.round(x / U) * U + U, Math.round(y / U) * U + (bate ? -U : U), U * 2, U); } }
     const yL = -k.HL + d * .82, vesperas = (window.ANONOVO || {}).on; if (vesperas) fogos(topo, t, quieto);
-    ctx.drawImage(k.longe, 0, Math.round(yL));                                                // horizonte: quase parado
+    ctx.drawImage(k.longe, 0, Math.round(yL)); if (k.cabos) bondinho(k, Math.round(yL), t, quieto);                                                // horizonte: quase parado
     if (k.cratera && !quieto) { const cx = k.cratera.x, cy = yL + k.cratera.y; brilho(ctx, cx, cy - U * 2, U * 16, "#ff7a2a", .16 + .08 * Math.sin(t * 1.7));
       for (let i = 0; i < 9; i++) { const f = ((t * .09 + i / 9) % 1), x = cx + Math.sin(f * 5 + i) * U * (6 + f * 30) + f * W * .05, y = cy - f * H * .34, s = U * (3 + f * 9 | 0); ctx.globalAlpha = .34 * (1 - f); P(ctx, Math.round(x / U) * U - s, Math.round(y / U) * U, s * 2, s, "#3a2c2c"); } ctx.globalAlpha = 1; }
     for (const n of k.nuvens) { const spr = k.nuvemSpr[n.s], x = ((n.x + (quieto ? 0 : t * n.v)) % (W + spr.width + 60)) - spr.width - 30; ctx.globalAlpha = b.nuvemA; ctx.drawImage(spr, Math.round(x / U) * U, Math.round((topo + n.y + d * .0) / U) * U); } ctx.globalAlpha = 1;
