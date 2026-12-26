@@ -6,6 +6,7 @@ O `index.html` agora tem só o HTML das telas. O CSS e o código que ficavam den
 ## Pastas
 - `index.html`: as telas (HTML) e a lista de arquivos que o jogo carrega, em ordem.
 - `img/toupix-link-2.jpg`: a foto que aparece quando alguém manda o link do jogo (23/12). Mudou a foto? Salve com outro nome, porque os aplicativos guardam a antiga pelo endereço (`toupix-link.jpg` é a de 22/12). Quem aponta pra ela são as linhas `og:` no começo do `index.html`.
+- `acervo/`: a lista grande de respostas (26/12), em partes pequenas que só baixam na hora de conferir. Veja "6ª rodada" em "Como o jogo confere a resposta".
 - `css/toupix.css`: todo o visual (cores, botões, painéis).
 - `css/academico.css`: o visual do Desafio Acadêmico.
 - `css/lado.css`: o visual da Cavada Lado a Lado (16/12).
@@ -174,6 +175,11 @@ As linhas `>` do fim baixam a raridade de famosos que estavam raros demais.
 **4ª rodada (24/12, pedido do quito):** umas 4.500 respostas que o jogo recusava, em 96 perguntas (bichos, profissões, objetos, lugares, comidas, marcas, "algo que lembra…"), e umas 1.500 raridades altas demais que desceram. Fica no fim do `VARREDURA_TXT`, no bloco "4ª rodada".
 
 **5ª rodada (24/12, print do quito):** personagens que o jogo recusava em "personagem de filme ou de série", "de desenho" e "de videogame", e nas mesmas perguntas "Com a letra X" ("Edgar Mãos de Tesoura" vale como Edward).
+
+**6ª rodada, a lista grande (26/12, pedido do quito: "rumo a 1 milhão de novas"):** umas 1,8 milhão de nomes diferentes (pessoas, obras, lugares, times e marcas) que valem em 109 perguntas e nas "Com a letra X" delas.
+- Fica na pasta `acervo/` (`p` = pessoas, `o` = obras, `l` = lugares, times e marcas), umas 9.600 partes pequenas separadas pelo começo do nome, e um `indice.txt` em cada pasta. Nada disso carrega pra abrir o jogo: `viaAcervo` (`js/perguntas.js`) só baixa um pedaço quando a resposta não está na lista da pergunta, antes de perguntar pra Wikipédia.
+- Linha: `Nome|outro nome<tab>fama + letras das perguntas`. Fama 1, 2, 3 = RARA, ÉPICA, MÍTICA (pelo número de Wikipédias que falam da pessoa ou coisa; cidade é pela população). Palavra comum do português não passa de RARA. O mapa `ACERVO` liga cada pergunta à pasta e à letra.
+- Vem do Wikidata (domínio público) e do GeoNames (CC BY 4.0, créditos em `acervo/LICENCA.txt`). É gerada por script: não edite à mão. Resposta com raridade errada se corrige na lista da pergunta, que vale antes da lista grande.
 
 ## Os arquivos de `js/` (na ordem em que carregam)
 | Arquivo | O que tem |

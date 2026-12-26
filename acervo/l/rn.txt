@@ -1,0 +1,305 @@
+Acciaio|RN Acciaio	3N
+Adua|RN Adua	3N
+Affondatore|RN Affondatore	3N
+Agostino Barbarigo|RN Agostino Barbarigo	3N
+Agostino Bertani|RN Agostino Bertani	3N
+Alagi|RN Alagi	3N
+Italian submarine chaser Albatros|RN Albatros	3N
+Alberto di Giussano|RN Alberto di Giussano	3N
+Alberto Guglielmotti|RN Alberto Guglielmotti	3N
+Alessandro Malaspina|RN Alessandro Malaspina	3N
+Italian monitor Alfredo Cappellini|RN Alfredo Cappellini	3N
+Alfredo Oriani|RN Alfredo Oriani	3N
+Alpino|RN Alpino	2N
+Alvise Da Mosto|RN Alvise Da Mosto	3N
+Amalfi|RN Amalfi	2Ns
+Ambra|RN Ambra	2Ncer
+Ammiraglio Cagni|RN Ammiraglio Cagni	3N
+Ammiraglio Caracciolo|RN Ammiraglio Caracciolo	3N
+Ammiraglio di Saint Bon|RN Ammiraglio di Saint Bon	3N
+Ammiraglio Millo|RN Ammiraglio Millo	3N
+Ammiraglio Saint Bon|RN Ammiraglio Saint Bon	3N
+Italian ironclad Ancona|RN Ancona	3N
+Andrea Provana|RN Andrea Provana	3N
+Anfitrite|RN Anfitrite	3N
+Angelo Bassini|RN Angelo Bassini	3N
+Angelo Emo|RN Angelo Emo	3N
+Animoso|RN Animoso	3N
+Antonio da Noli|RN Antonio da Noli	3N
+Antonio Mosto|RN Antonio Mosto	3N
+Antonio Pacinotti|RN Antonio Pacinotti	3N
+Antonio Pigafetta|RN Antonio Pigafetta	3N
+Antonio Sciesa|RN Antonio Sciesa	3N
+Antoniotto Usodimare|RN Antoniotto Usodimare	3N
+Aquilone|RN Aquilone	3N
+Aradam|RN Aradam	3N
+Archimède|RN Archimede	2N
+Ardito|RN Ardito	3N
+Argento|RN Argento	3N
+Argo|RN Argo	1cfmn
+Argonauta|RN Argonauta	2N
+Artigliere|RN Artigliere	2N
+Ascaro|RN Ascaro	3N
+Ascianghi|RN Ascianghi	3N
+Asteria|RN Asteria	3N
+Atropo|RN Atropo	3N
+Italian destroyer Audace|RN Audace	3N
+Augusto Riboty|RN Augusto Riboty	3N
+Aviere|RN Aviere	2Nr
+Avorio|RN Avorio	3N
+Axum|RN Axum	3N
+Baleno|RN Baleno	2MNac
+Balilla|RN Balilla	3N
+Barbarigo|RN Barbarigo	3N
+Bartolomeo Colleoni|RN Bartolomeo Colleoni	3N
+Basilicata|RN Basilicata	3N
+Beilul|RN Beilul	3N
+Benedetto Brin|RN Benedetto Brin	3N
+Berillo|RN Berillo	3N
+Bersagliere|RN Bersagliere	2N
+Bolzano|RN Bolzano	3N
+Bombardiere|RN Bombardiere	3N
+Borea|RN Borea	3N
+Brin|RN Brin	3N
+Bronzo|RN Bronzo	3N
+Calatafimi|RN Calatafimi	3Nce
+Capitano Tarantini|RN Capitano Tarantini	3N
+Carabiniere|RN Carabiniere	2N
+Caracciolo|RN Caracciolo	3N
+Carlo Alberto Racchia|RN Carlo Alberto Racchia	3N
+Carlo Mirabello|RN Carlo Mirabello	3N
+Castelfidardo|RN Castelfidardo	2Nce
+Cesare Battisti|RN Cesare Battisti	3N
+Cesare Rossarol|RN Cesare Rossarol	3N
+Ciro Menotti|RN Ciro Menotti	3N
+Comandante Faà di Bruno|RN Comandante Faà di Bruno	3N
+Console Generale Liuzzi|RN Console Generale Liuzzi	3N
+Italian ironclad Conte Verde|RN Conte Verde	3N
+Corallo|RN Corallo	3N
+Corazziere|RN Corazziere	3N
+Corsaro|RN Corsaro	3N
+Cortellazzo|RN Cortellazzo	3N
+Costituzione|RN Costituzione	3N
+Italian corvette Cristoforo Colombo|RN Cristoforo Colombo	3N
+Curtatone|RN Curtatone	3N
+Dagabur|RN Dagabur	3N
+Daniele Manin|RN Daniele Manin	3N
+Dante Alighieri|RN Dante Alighieri	2N
+Delfino|RN Delfino	3N
+Des Geneys|RN Des Geneys	3N
+Dessiè|RN Dessiè	3N
+Diaspro|RN Diaspro	3N
+Dogali|RN Dogali	3N
+Domenico Millelire|RN Domenico Millelire	3N
+Duca degli Abruzzi|RN Duca degli Abruzzi	3N
+Duca di Genova|RN Duca di Genova	3N
+Durbo|RN Durbo	3N
+Emanuele Filiberto|RN Emanuele Filiberto	3N
+Emanuele Pessagno|RN Emanuele Pessagno	3N
+Enrico Tazzoli|RN Enrico Tazzoli	3N
+Enrico Toti|RN Enrico Toti	3N
+Ermanno Carlotto|RN Ermanno Carlotto	3N
+R-net	3M
+Etna|Mount Etna|RN Etna	1Ncnr
+Italian corvette Etna|RN Etna	3N
+Euridice|RN Euridice	3N
+Evangelista Torricelli|RN Evangelista Torricelli	3N
+F 1|RN F 1	3N
+F 10|RN F 10	3N
+F 11|RN F 11	3N
+F 12|RN F 12	3N
+F 13|RN F 13	3N
+F 15|RN F 15	3N
+F 16|RN F 16	3N
+F 17|RN F 17	3N
+F 18|RN F 18	3N
+F 19|RN F 19	3N
+F 2|RN F 2	3MN
+F 20|RN F 20	3N
+F 21|RN F 21	3N
+F 3|RN F 3	3N
+F 4|RN F 4	3N
+F 5|RN F 5	3N
+f6|RN F 6	3MN
+F 7|RN F 7	3N
+F 8|RN F 8	3N
+F 9|RN F 9	3N
+Italian monitor Faà di Bruno|RN Faà di Bruno	3N
+Filippo Corridoni|RN Filippo Corridoni	3N
+Fisalia|RN Fisalia	3N
+Fiume|RN Fiume	2N
+Flutto|RN Flutto	3N
+Folgore|RN Folgore	3N
+Formidabile|RN Formidabile	3N
+Francesco Morosini|RN Francesco Morosini	3N
+Francesco Nullo|RN Francesco Nullo	3N
+Fratelli Bandiera|RN Fratelli Bandiera	3N
+Freccia|RN Freccia	3N
+Fulminante|RN Fulminante	3N
+Fulmine|RN Fulmine	3N
+Gaeta|RN Gaeta	3Nce
+Galatea|RN Galatea	3N
+Galileo Ferraris|RN Galileo Ferraris	3N
+Garibaldino|RN Garibaldino	3N
+Gemma|RN Gemma	3N
+Generale Marcello Prestinari|RN Generale Marcello Prestinari	3N
+Geniere|RN Geniere	3N
+Giacinto Pullino|RN Giacinto Pullino	3N
+Giacomo Medici|RN Giacomo Medici	3N
+Giacomo Nani|RN Giacomo Nani	3N
+Giosuè Carducci|RN Giosuè Carducci	3N
+Giovanni Bausan|RN Giovanni Bausan	3N
+Giovanni da Procida|RN Giovanni da Procida	3N
+Giovanni da Verrazzano|RN Giovanni da Verrazzano	3N
+Giuseppe Cesare Abba|RN Giuseppe Cesare Abba	3N
+Giuseppe Finzi|RN Giuseppe Finzi	3N
+Giuseppe La Farina|RN Giuseppe La Farina	3N
+Goffredo Mameli|RN Goffredo Mameli	3N
+Gondar|RN Gondar	3N
+Gorgo|RN Gorgo	3N
+Gorizia|RN Gorizia	3Nce
+Governolo|RN Governolo	3N
+Granatiere|RN Granatiere	2N
+Guglielmo Marconi|RN Guglielmo Marconi	2N
+Impavido|RN Impavido	3N
+Impetuoso|RN Impetuoso	3N
+Indomito|RN Indomito	3N
+Insidioso|RN Insidioso	3N
+Intrepido|RN Intrepido	3N
+Iride|RN Iride	3N
+Irrequieto|RN Irrequieto	3N
+Italia|RN Italia	3N
+Jalea|RN Jalea	3N
+Jantina|RN Jantina	3N
+RNK Split	2O
+Lafolè|RN Lafolè	3N
+Lampo|RN Lampo	3N
+Lanciere|RN Lanciere	3N
+Lanzerotto Malocello|RN Lanzerotto Malocello	3N
+Lazzaro Mocenigo|RN Lazzaro Mocenigo	3N
+RNLB B-536	3N
+RNLB Duncan	3N
+RNLB Forester’s Centenary	3N
+RNLB Helen Smitton	3N
+RNLB J C Madge	3N
+RNLB Jesse Lumb	3N
+RNLB Julia Park Barry of Glasgow	3N
+RNLB Lucy Lavers	3u
+RNLB Margaret Russell Fraser	3N
+RNLB The Manchester Unity of Oddfellows	3N
+RNLB The Oddfellows	3N
+Legionario|RN Legionario	3N
+Leonardo da Vinci|RN Leonardo da Vinci	2N
+Leone Pancaldo|RN Leone Pancaldo	3N
+Lepanto|RN Lepanto	2Nan
+Libeccio|RN Libeccio	3N
+Lombardia|RN Lombardia	3Ncn
+Lorenzo Marcello|RN Lorenzo Marcello	3N
+Luca Tarigo|RN Luca Tarigo	3N
+Luciano Manara|RN Luciano Manara	3N
+Luigi Galvani|RN Luigi Galvani	3N
+Luigi Settembrini|RN Luigi Settembrini	3N
+Macallé|RN Macallé	3N
+Maggiore Baracca|RN Maggiore Baracca	3N
+Malachite|RN Malachite	3N
+Marcantonio Bragadin|RN Marcantonio Bragadin	3N
+Marcantonio Colonna|RN Marcantonio Colonna	3N
+Marea|RN Marea	3N
+Maria Adelaide|RN Maria Adelaide	3N
+Italian ironclad Messina|RN Messina	3N
+Michele Bianchi|RN Michele Bianchi	3N
+Mitragliere|RN Mitragliere	3N
+Monzambano|RN Monzambano	2Nce
+Murena|RN Murena	3N
+N 1|RN N 1	3N
+N 2|RN N 2	3N
+N 3|RN N 3	3N
+N 4|RN N 4	3N
+N 5|RN N 5	3N
+N 6|RN N 6	3N
+Naiade|RN Naiade	3N
+Narenta|RN Narenta	3N
+Narvalo|RN Narvalo	3N
+Nazario Sauro|RN Nazario Sauro	3N
+Neghelli|RN Neghelli	3N
+Nembo|RN Nembo	3N
+Nereide|RN Nereide	2N
+Nibbio|RN Nibbio	3N
+Nichelio|RN Nichelio	3N
+Nicola Fabrizi|RN Nicola Fabrizi	3N
+Nicolò Zeno|RN Nicolò Zeno	3N
+Ondina|RN Ondina	3N
+Onice|RN Onice	3N
+Otaria|RN Otaria	3N
+RNOV Shabab Oman II	3N
+Pier Capponi|RN Pier Capponi	3N
+Italian ship Piero Foscari|RN Piero Foscari	3N
+Pietro Calvi|RN Pietro Calvi	3N
+Pietro Micca|RN Pietro Micca	3N
+Pisa|RN Pisa	2Nr
+Platino|RN Platino	3N
+Pola|RN Pola	2MNacr
+Porfido|RN Porfido	3N
+Italian ironclad Principe di Carignano|RN Principe di Carignano	3N
+Puglia|RN Puglia	3N
+Quintino Sella|RN Quintino Sella	3N
+Italian ironclad Re di Portogallo|RN Re di Portogallo	3N
+Re Galantuomo|RN Re Galantuomo	3N
+Reginaldo Giuliani|RN Reginaldo Giuliani	3N
+Regina Margherita|RN Regina Margherita	3N
+Re Umberto|RN Re Umberto	3N
+Roma|RN Roma	1Nenr
+Romolo|RN Romolo	3N
+Rubino|RN Rubino	3N
+Ruggiero di Lauria|RN Ruggiero di Lauria	3N
+Ruggiero Settimo|RN Ruggiero Settimo	3N
+Saetta|RN Saetta	3N
+Salpa|RN Salpa	3N
+Italian cruiser San Giorgio|RN San Giorgio	3N
+San Giovanni|RN San Giovanni	2Nce
+Italian cruiser San Marco|RN San Marco	3N
+San Martino|RN San Martino	1BNcegi
+Santorre Santarosa|RN Santorre Santarosa	3N
+Sardegna|RN Sardegna	3N
+Scirè|RN Scirè	3N
+Scirocco|RN Scirocco	3N
+Sebastiano Veniero|RN Sebastiano Veniero	3N
+Smeraldo|RN Smeraldo	3N
+SM U-42|RN SM U-42	3N
+Sparide|RN Sparide	3N
+Squalo|RN Squalo	3N
+Italian destroyer Strale|RN Strale	3N
+Strale|RN Strale	3N
+Tembien|RN Tembien	3N
+Terribile|RN Terribile	3N
+Tito Speri|RN Tito Speri	3N
+Torricelli|RN Torricelli	3N
+Trento|RN Trento	2Nace
+Tricheco|RN Tricheco	3N
+Trieste|RN Trieste	2N
+Tripoli|RN Tripoli	2Nen
+Tritone|RN Tritone	3N
+Tukery|RN Tukery	3N
+Turbine|RN Turbine	3N
+Turchese|RN Turchese	3N
+Uarsciek|RN Uarsciek	3N
+Uebi Scebeli|RN Uebi Scebeli	3N
+Ugolino Vivaldi|RN Ugolino Vivaldi	3N
+Ulpio Traiano|RN Ulpio Traiano	3N
+Italian cruiser Urania|RN Urania	3N
+Valoroso|RN Valoroso	3N
+Velella|RN Velella	3N
+Velite|RN Velite	3N
+Venezia|RN Venezia	2N
+Vesúvio|Mount Vesuvius|Vesuvius|RN Vesuvio	1N
+Italian cruiser Vettor Pisani|RN Vettor Pisani	3N
+Vettor Pisani|RN Vettor Pisani	3N
+Vincenzo Gioberti|RN Vincenzo Gioberti	3N
+Vincenzo Giordano Orsini|RN Vincenzo Giordano Orsini	3N
+Vittorio Alfieri|RN Vittorio Alfieri	3N
+Vittorio Emanuele|RN Vittorio Emanuele	3N
+Vittorio Veneto|RN Vittorio Veneto	2Nce
+Volframio|RN Volframio	3N
+Zaffiro|RN Zaffiro	3N
+Zeffiro|RN Zeffiro	2N
+Zoea|RN Zoea	3N

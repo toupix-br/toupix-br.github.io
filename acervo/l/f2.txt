@@ -1,0 +1,10 @@
+F 2|RN F 2	3MN
+F 20|RN F 20	3N
+F 21|RN F 21	3N
+F220 Köln	3N
+F221 Emden	3N
+F222 Augsburg	3N
+F223 Karlsruhe|Karlsruhe	3N
+F24	3M
+F260 Braunschweig|Braunschweig	3N
+F263 Oldenburg|Oldenburg	3N
