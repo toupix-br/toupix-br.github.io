@@ -11,12 +11,12 @@ var V8 = (function () {
     v8Volta:"← VOLTAR À SUPERFÍCIE", v8Inicio:"🏠 TELA INICIAL", v8Voltar:"← VOLTAR", v8Dock:"Modos de jogo" });
 
   Object.assign(STR.en.v6Itens, { capivara:"Capybara", gato:"Cat", caramelo:"Caramel dog", sapo:"Frog", coruja:"Burrowing owl", jabuti:"Tortoise", panda:"Panda", dino:"Dinosaur",
-    capRoxo:"Purple helmet", capPreto:"Black helmet", bone:"Cap", palha:"Straw hat", chef:"Chef hat", noel:"Santa hat", pirata:"Pirate hat", viking:"Viking helmet", mago:"Wizard hat",
+    capRoxo:"Purple helmet", capPreto:"Black helmet", bone:"Cap", palha:"Straw hat", chef:"Chef hat", noel:"Santa hat", anonovo:"New Year hat", pirata:"Pirate hat", viking:"Viking helmet", mago:"Wizard hat",
     grau:"Glasses", tapaOlho:"Eye patch", monoculo:"Monocle", palhaco:"Clown nose", mascara:"Hero mask", colar:"Gold chain", medalha:"Medal", asas:"Wings", jetpack:"Jetpack",
     brasil:"Brazil jersey", pijama:"Pajamas", havaiana:"Hawaiian shirt", couro:"Leather jacket", heroi:"Hero suit", armadura:"Armor",
     nRosa:"Pink", nNoite:"Night", nLava:"Lava", nOuro:"Gold", nLaco:"Bow", nBone:"Cap", nFesta:"Party hat" });
   Object.assign(STR.pt.v6Itens, { capivara:"Capivara", gato:"Gato", caramelo:"Vira-lata caramelo", sapo:"Sapo", coruja:"Coruja-buraqueira", jabuti:"Jabuti", panda:"Panda", dino:"Dinossauro",
-    capRoxo:"Capacete roxo", capPreto:"Capacete preto", bone:"Boné", palha:"Chapéu de palha", chef:"Chapéu de chef", noel:"Gorro de Natal", pirata:"Chapéu de pirata", viking:"Elmo viking", mago:"Chapéu de mago",
+    capRoxo:"Capacete roxo", capPreto:"Capacete preto", bone:"Boné", palha:"Chapéu de palha", chef:"Chapéu de chef", noel:"Gorro de Natal", anonovo:"Chapéu da virada", pirata:"Chapéu de pirata", viking:"Elmo viking", mago:"Chapéu de mago",
     grau:"Óculos de grau", tapaOlho:"Tapa-olho", monoculo:"Monóculo", palhaco:"Nariz de palhaço", mascara:"Máscara de herói", colar:"Corrente de ouro", medalha:"Medalha", asas:"Asas", jetpack:"Mochila a jato",
     brasil:"Camisa do Brasil", pijama:"Pijama", havaiana:"Camisa havaiana", couro:"Jaqueta de couro", heroi:"Roupa de herói", armadura:"Armadura",
     nRosa:"Rosa", nNoite:"Noite", nLava:"Lava", nOuro:"Ouro", nLaco:"Laço", nBone:"Boné", nFesta:"Chapéu de festa" });
