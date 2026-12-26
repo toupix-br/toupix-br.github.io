@@ -1,0 +1,527 @@
+MS	3M
+MSA Bermagui	3N
+MS Achille Lauro|Achille Lauro	2N
+FC MSA Dolní Benešov|MSA Dolní Benešov	3Ot
+MS Adventure of the Seas|Adventure of the Seas	2N
+MS A Galeotta|A Galeotta	3N
+MS Agamemnon|Agamemnon	3N
+MS Agdenes|Agdenes	3N
+Msaken	3cf
+MS Albatros|Albatros	3N
+M/S Alfågeln	3N
+MS Allure of the Seas|Allure of the Seas	2N
+Al Salam Boccaccio 98|MS al-Salam Boccaccio 98	2N
+MS Amadea|Amadea	3N
+M/S Ambal	3N
+MS American Monarch|American Monarch	3N
+MS Ana	3N
+MS Ancerville|Ancerville	3N
+Msanga	3cf
+Msangazi River|Msangazi	3r
+MS Anna Marine|Anna Marine	3N
+MS Anne Line|Anne Line	3N
+MS ANT 1|ANT 1	3N
+MS Antenor|Antenor	3N
+MS Anthem of the Seas|Anthem of the Seas	3N
+MS Anthi Marina|Anthi Marina	3N
+MS Antilla|Antilla	3N
+MS Apollo|Apollo	3N
+Teia Maru|MS Aramis|Aramis	3N
+MS Arberia|Arberia	3N
+MS «Årdal»|«Årdal»	3N
+MS Ari	3N
+MS Arion|Arion	3N
+MS Arrow|Arrow	3N
+MS Askungen|Askungen	3N
+MS Asterix|Asterix	3N
+M/S Astrea	3N
+MS Asuka II|Asuka II	3N
+M/S Atene	3BNu
+MS Athina B|Athina B	3N
+MS Athlone Castle|MS Athlone|Athlone Castle	3N
+MS «Atløy»|«Atløy»	3N
+MS Augustus|Augustus	3N
+MSA University	3U
+MS Aure|Aure	3N
+M/S Auto Baltic	3N
+M/S Auto Bank	3N
+M/S Auto Bay	3N
+MS Awazisan Maru|Awazisan Maru	3N
+MS Azura|Azura	3N
+MS Bahamas Celebration|Bahamas Celebration	3N
+MS Baltic Ferry|Baltic Ferry	3N
+MS Bantam|Bantam	3N
+MS Baronen|Baronen	3N
+MS Baronessa|Baronessa	3N
+MS Baronessen|Baronessen	3N
+MS Batory|Batory	3N
+MS Bergensfjord|Bergensfjord	3N
+M/S Birka Express	3N
+M/S Birka Shipper	3N
+MS Blue Charm|Blue Charm	3N
+MSB Medical School Berlin	3U
+MS Bolette|Bolette	3N
+MS Bolmia|Bolmia	3N
+MS Bore|Bore	3Bu
+MS Borgestad|Borgestad	3N
+M/S Braheborg	3N
+Bremen|MS Bremen	2Nn
+MS Bremnes|Bremnes	3N
+MS Brilliance of the Seas|Brilliance of the Seas	2N
+M/S Capella	3N
+MSC Aries	3N
+MSC Armonia	3N
+M/S Carolinian	3N
+MSC Athos	3N
+MSC Aurelia	3N
+MSC Beatrice	3N
+MSC Bellissima	3N
+MSC Brasilia VII	3N
+MSC Bridge	3N
+MSC Camille	3N
+MSC Carla	3N
+MSC Carmen	3N
+MSC Clara	3N
+MSC Cyberport Tower	3AT
+MSC Daniela	3N
+MSC Danit	3N
+MSC Divina	3N
+MSC Domna X	3N
+MS Celestyal Olympia|Celestyal Olympia	3N
+MSC Ellen X	3N
+MSC Euribia	3N
+MSC Fantasia	2N
+MSC Grandiosa	3N
+MSC Gülsün	3N
+MS Charming|Charming	3N
+MS Cherchell|Cherchell	3t
+MS Chi-Cheemaun|Chi-Cheemaun	3N
+MS Chrobry|Chrobry	3N
+Mścichowski manor	3Bk
+Mscislaŭ Castle|Mscislaŭ	3Bk
+Mscislaŭ Historical and Archaeological Museum|Mscislaŭ Historical and Archaeological	3Bu
+MSC Jade	3N
+MSC Katrina	3N
+MSC Leigh	3N
+MS Clio|Clio	3N
+MS Clipper Pennant|Clipper Pennant	3N
+MS Clipper Ranger|Clipper Ranger	3N
+MSC Lirica	3N
+MSC Madeleine	3N
+MSC Magnifica	3N
+MSC Maya	3N
+MSC Meraviglia	3N
+MSC Monterey V	3N
+MSC Mumbai VIII	3N
+MSC Mundra VIII	3N
+MSC Musica	2N
+MSC Napoli	3N
+MSC Nederland III	3N
+MSC Nile III	3N
+MSC Nuria	3N
+MSC Oliver	3N
+MS Concorde II|Concorde II	3N
+MS Coolaroo|Coolaroo	3N
+MSC Opera	3N
+MSC Orchestra	3N
+M-Scores Stadion	3E
+M/S Corfu Star	3N
+MSC Oscar	3N
+Costa Allegra|MS Costa Allegra	2N
+Costa Marina|MS Costa Marina	3N
+MSC Pamela	3N
+MSC Poesia	3N
+MSC Polaris	3N
+MSC Preziosa	3N
+MSC Rosaria	3N
+MS Crown iris|Crown iris	3N
+MS Cruise Sardegna|Cruise Sardegna	3N
+MSC Sabrina III	3N
+MSC Seascape	3N
+MSC Seashore	3N
+MSC Seaside	3N
+MSC Seaview	3N
+MSC Sindy	3N
+MSC Sinfonia	3N
+MSC Splendida	2N
+MSC Sveva	3N
+MSC Togo	3N
+MSC Virtuosa	3N
+MSC World America	3N
+MSC World Europa	3N
+MSC Zoe	3N
+MS Danielle Casanova|Danielle Casanova	3N
+MS Daniya|Daniya	3N
+MS Deutschland|Deutschland	3N
+MS Draupner|Draupner	3N
+MS Dronningen|Dronningen	3N
+MS Dunnottar Castle|MS Dunnottar|Dunnottar Castle	3N
+M/S Dux	3N
+MS Eidfjord|Eidfjord	3N
+Mseilha Fort	3Bk
+M/S Elise	3N
+M/S Embla	3N
+MS Empress|Empress	3N
+MS Empress of Australia|Empress of Australia	3N
+MS Enchantment of the Seas|Enchantment of the Seas	3N
+M/S Enköping	3N
+Mšeno	3ce
+MS Espeværekspressen|Espeværekspressen	3N
+MS Estelle|Estelle	3N
+MS Estonia|Estonia	2N
+MSE Târgu Mureș	3Ot
+Mseto Sports	3t
+MS Etzel|Etzel	3N
+MS Eurodam|Eurodam	3N
+MS Europa|Europa	3N
+Europa II|MS Europa 2|Europa 2	3N
+MS European Envoy|European Envoy	3N
+MS European Mariner|European Mariner	3N
+MS European Seaway|European Seaway	3N
+MS Expedition|Expedition	3N
+MS Explorer of the Seas|Explorer of the Seas	2N
+MS Express Samina|Express Samina	3N
+MS Falkefjell|Falkefjell	3N
+MS Falkenstein|Falkenstein	3N
+MS Fantasy|Fantasy	3N
+MS Femund II|Femund II	3N
+M/S Fingard	3N
+MS Finlandia|Finlandia	3N
+M/S Finnlady	3N
+M/S Finnpulp	3N
+M/S Finnstar	3N
+M/S Finnswan	3N
+MS Fjordbris|Fjordbris	3N
+MS Fjorddrott|Fjorddrott	3N
+MS Fjordglytt|Fjordglytt	3N
+MS Fjordkatt|Fjordkatt	3N
+MS Fjordprins|Fjordprins	3N
+MS Fjordsol|Fjordsol	3N
+MS Folla|Folla	3N
+MS Fram|Fram	3N
+M/S Fredrika	3N
+MS Freedom of the Seas|Freedom of the Seas	2N
+MS Free Enterprise II|Free Enterprise II	3N
+MS Fridtjof Nansen|Fridtjof Nansen	3N
+MS Frostfjord|Frostfjord	3N
+MS Frøya|Frøya	3N
+MS Fru Inger|Fru Inger	3N
+MS Galaxy I|Galaxy I	3N
+MS Gemini|Gemini	3N
+MS Georges Philippar|Georges Philippar	3N
+MS Georg Ots|Georg Ots	3N
+M/S Gezina	3N
+MS Giulio Cesare|Giulio Cesare	3N
+MS GNV Cristal|GNV Cristal	3N
+MS Golden Iris|Golden Iris	3N
+MS Gotenland|Gotenland	3N
+M/S Gotland|Drotten	3N
+M/S Gråen	3N
+MS Grigoriy Ordzhonikidze|Grigoriy Ordzhonikidze	3N
+MS Gripsholm|Gripsholm	3N
+MS Gullving|Gullving	3N
+M/S Gurli	3N
+M/S Gustaf III	3N
+Mshaga	3r
+Mshaknots	3m
+MS Hamnen|Hamnen	3N
+Mshanets	3r
+MS Hans Hedtoft|Hans Hedtoft	3N
+MS «Hardangerfjord»|«Hardangerfjord»	3N
+Msharka	3r
+MS Harmony of the Seas|Harmony of the Seas	2N
+M/S Hättan	3N
+M Shed	3Bu
+Msheireb Museums	3Bu
+MS Helliar|Helliar	3N
+Mshena	3r
+MS Herald of Free Enterprise|Herald of Free Enterprise	2N
+Mshinskaya	3ce
+MS Hordaland|Hordaland	3N
+Mshrali Bridge|Mshrali	3Bo
+Msida Saint-Joseph F.C.|Msida Saint-Joseph	3Ot
+Msikaba Bridge|Msikaba	3o
+M’Sila	3cf
+MS Ilmatar|Ilmatar	3N
+MS Ilos|Ilos	3N
+Msimbazi River|Msimbazi	3r
+MS Independence of the Seas|Independence of the Seas	2N
+MS Insignia|Insignia	3N
+MS Iona|Iona	3N
+M/S Ionian Spirit	3N
+MS Island Constructor|Island Constructor	3N
+MS Isle of Inishmore|Isle of Inishmore	3N
+M/S Isosaari	3N
+MS Ivan Franko|Ivan Franko	3N
+MS Jan Heweliusz|Jan Heweliusz	3N
+MS Jubilee|Jubilee	3N
+MS Jupiter|Jupiter	3N
+MS Jutlandia|Jutlandia	3N
+MS Kaiarahi|Kaiarahi	3N
+MS Karlsøyfjord|Karlsøyfjord	3N
+M/S Katarina	3N
+MSK Břeclav	3Ot
+MŠK Fomat Martin	3Ot
+MŠK Iskra Petržalka	3Ot
+MŠK Kráľová pri Senci	3Ot
+MŠK Kysucké Nové Mesto	3Ot
+MŠK Námestovo	3Ot
+MŠK Novohrad Lučenec	3Ot
+MS Kommandøren|Kommandøren	3N
+MS «Kong Olav»|«Kong Olav»	3N
+M/S Korsön	3N
+MŠK Rimavská Sobota	3Ot
+MŠK Senec	3Ot
+MŠK Slovan Trenčianske Teplice	3Ot
+MŠK Spišské Podhradie	3Ot
+MŠK Tesla Stropkov	3Ot
+MŠK - Thermál Veľký Meder	3Ot
+M/S Kung Ring	3N
+M/S Kungshatt	3N
+MS Kungsholm|Kungsholm	3N
+MŠK Žilina	1O
+MŠK Žilina Africa F.C.|MŠK Žilina Africa	3t
+MS Lastochka|Lastochka	3N
+MS Legend of the Seas|Marella Discovery 2|Legend of the Seas	3N
+MS Lene|Lene	3N
+MS Liberty of the Seas|Liberty of the Seas	2N
+MS Lodbrog|Lodbrog	3N
+MS Lofoten|Lofoten	3N
+MS Logna|Logna	3N
+MS Lønningdal II|Lønningdal II	3N
+MS Lord Selkirk II|Lord Selkirk II	3N
+MS Lux	3N
+MS Lygra|Lygra	3N
+MS Maetsuycker|Maetsuycker	3N
+MS Majesty of the Seas|Majesty of the Oceans|Majesty of the Seas	2N
+M/S Mälar Victoria	3N
+M/S Malmö	3N
+MS Manara|Manara	3N
+MS Marina	3N
+MS Mariner of the Seas|Mariner of the Seas	2N
+MS Marko Polo|Marko Polo	3N
+Ms Marple	3N
+MS Mega Smeralda|Mega Smeralda	3N
+MS Mega Victoria|Mega Victoria	3N
+M/S Merkurius	3N
+M/S Midas	3N
+MS Midhordland|Midhordland	3N
+MS Midnatsol|Midnatsol|«Midnatsol»	3N
+MS Mikhail Kalinin|Mikhail Kalinin	3N
+MS Mikhail Lermontov|Mikhail Lermontov	3N
+MS Mikołaj Kopernik|Mikołaj Kopernik	3N
+MS Milwaukee|Milwaukee	3N
+M/S Miranda	3N
+M/S Misida	3N
+MS Moby Prince|Moby Prince	3N
+MS Mode|Mode	3M
+MS Moldanger|Moldanger	3N
+MS Monarch of the Seas|Monarch|Monarch of the Seas	3N
+MS Moondance|Moondance	3N
+MS Mount Washington|Mount Washington	3N
+MS Nala|Nala	3N
+MS Nautica|Nautica	3N
+MS Navigator of the Seas|Navigator of the Seas	2N
+MS Nils Dacke|Nils Dacke	3N
+MS Noordam|Noordam	3N
+M/S Nora	3N
+MS Norcape|Norcape	3N
+MS Nordic Crown|Nordic Crown	3N
+MS Nordic Pearl|Nordic Pearl	3N
+MS Nordkapp|Nordkapp	3N
+MS Nordsyssel|Nordsyssel	3N
+MS Nordvard|Nordvard	3N
+MS Norgoma|Norgoma	3N
+MS Normac|Normac	3N
+MS Norröna|Norröna	3N
+M.S.Ö. Air & Space Museum|M.S.Ö. Air & Space	3u
+MS Oasis of the Seas|Oasis of the Seas	1N
+MS Oldenburg|Oldenburg	3N
+MS Oleander|Oleander	3N
+MS Oliva	3N
+MS Omar El Khayam|Omar El Khayam	3N
+MS Ondina|Ondina	3N
+MS Oranje|Oranje	3N
+MS Orazio|Orazio	3N
+MS Oscar Wilde|Oscar Wilde	3N
+MS Östan|Östan	3N
+MS Östanvik|Östanvik	3N
+Msowero	3cf
+MS Palatia|Palatia	3N
+MS Panagia Soumela|Panagia Soumela	3N
+MS Pascal Lota|Pascal Lota	3N
+MSP Batna	3t
+MS Phocine|Phocine	3N
+MS Piłsudski|Piłsudski	3N
+MS Plaskus|Plaskus	3N
+MS Polarfront|Polarfront	3N
+MS Polarlys|Polarlys	3N
+MS Polstjerna|Polstjerna	3N
+MS Port Link|Port Link	3N
+MS Pride of Burgundy|Pride of Burgundy	3N
+MS Pride of Calais|Pride of Calais	3N
+MS Pride of Dover|Pride of Dover	3N
+MS Pride of Kent|Pride of Kent	3N
+MS Pride of Winchester|Pride of Winchester	3N
+M/S Prince Bertil	3N
+MS Princesa Marissa|Princesa Marissa	3N
+MS Princesse Marie-Astrid|Princesse Marie-Astrid	3N
+M/S Prins Carl Philip	3N
+MS Prinsen|Prinsen	3N
+MS Prinsendam|Prinsendam	3N
+M/S Prinsesse Benedikte	3N
+M/S Prins Richard	3N
+MS Puck|Puck	3N
+MS Quantum of the Seas|Quantum of the Seas	2N
+MS Queen Elizabeth|Queen Elizabeth	2N
+MS Queen Victoria|Queen Victoria	2N
+MS Rangitane|Rangitane	3N
+MS Regal Star|Regal Star	3N
+MS Regina Baltica|Regina Baltica	3N
+MS Renaissance|Renaissance	3N
+M/S RG I	3N
+MS Rigel|Rigel	3N
+MS River Anuket|River Anuket	3N
+MS Riverdance|Riverdance	3N
+MS Riviera|Riviera	3N
+M/S Roald Amundsen	3N
+MS Roger|Roger	3N
+MS Ronja Queen|Ronja Queen	3N
+MS Ronja Vest|Ronja Vest	3N
+M/S Roslagen	3N
+MS Royal Iris|Royal Iris	3N
+MS Ruahine|Ruahine	3N
+MS Rygercruise|Rygercruise	3N
+MS Sagafjord|Sagafjord	3N
+MS Salamis Filoxenia|Salamis Filoxenia	3N
+MS Sama	3N
+M/S Sandhamn|Sandhamn	3N
+MS Santa Regina|Santa Regina	3N
+MS Sapphire|IMO 6513994|Sapphire	3N
+MS Sarny|Sarny	3N
+M/S Saxaren	3N
+MS Scandinavian Star|Scandinavian Star	2N
+MS SeaFrance Cézanne|SeaFrance Cézanne	3N
+MS Seattle|Seattle	3N
+M/S Sea Wind	3N
+MS Sea Witch|Sea Witch	3N
+M/S Shamrock|Shamrock	3N
+MS Shota Rustaveli|Shota Rustaveli	3N
+MS Sigyn|Sigyn	3N
+MS Silja Europa|Silja Europa	3N
+MS Silja Festival|Silja Festival	3N
+MS Silver Spirit|Silver Spirit	3N
+MS Sinfra|Sinfra	3N
+MS Sirena|IMO 9187899	3N
+MS Sis	3N
+M/S Sjöbris	3N
+M/S Sjögull	3N
+M/S Skandia	3N
+MS Skandi Foula|Skandi Foula	3N
+MS Skania|Skania	3N
+M/S Skärgården	3N
+MS Skaubryn|Skaubryn	3N
+M/S Slangenkuil	3N
+MS Sleipner|Sleipner	3N
+MS Sobieski|Sobieski	3N
+MS Solskär|Solskär	3N
+MS Solundir|Solundir	3N
+MS Sørland|Sørland	3N
+MS Sounds of Orient|Sounds of Orient	3N
+MS Southward|Southward	3N
+MS Sovereign of the Seas|MS Sovereign|Sovereign of the Seas|Sovereign	3N
+MS Splendour of the Seas|Marella Discovery|Splendour of the Seas	3N
+MS Star Clipper|Star Clipper	3N
+MS Stavangerfjord|Stavangerfjord	3N
+MS Stena Europe|Stena Europe	3N
+MS Stena Scandinavica|Stena Scandinavica	3N
+MS Stena Scotia|Stena Scotia	3N
+MS Stena Seafarer|Stena Seafarer	3N
+MS Stena Superfast VII|Stena Superfast VII	3N
+MS Stena Superfast VIII|Stena Superfast VIII	3N
+MS St. Louis|St. Louis	2N
+MS Stockholm|Stockholm	3N
+MS St. Olaf|St. Olaf	3N
+M/S Suokki	3N
+MS Svea Corona|Svea Corona	3N
+MS Svea Regina|Svea Regina	3N
+M.S.S. Wakf Board College	3U
+MS Symphony of the Seas|Symphony of the Seas	2N
+Rio Msta|Msta	2r
+MS Tala|Tala	3t
+M Stand	3M
+MV M. Star|M. Star	3N
+MS Taras Shevchenko|Taras Shevchenko	3N
+M/S Teaterskeppet	3N
+MS-Technologie-Arena	3E
+MS Teisten|Teisten	3N
+Mstěnice Castle|Mstěnice	3k
+Mstera	3ce
+MS The World|The World	3N
+M.S. Thomas Bridge|M.S. Thomas	3o
+MS Thomson Spirit|Thomson Spirit	3N
+MS Thorbjørn|Thorbjørn	3N
+Mstikhino	3ce
+Mstino	2L
+Mstinskiy bridge|Mstinskiy	3Bo
+Mstislav Rostropovich	3N
+Mstów	3ce
+MS Toyvo Antikaynen|Toyvo Antikaynen	3N
+MS Translandia|Translandia	3N
+MS Transpet|Transpet	3N
+M Street Bridge|M Street	3o
+MS Trelleborg|Trelleborg	3N
+MS Trollfjord|Trollfjord	3N
+MS Trondheimsfjord I|Trondheimsfjord I	3N
+Mstsislaw	3ce
+Mstyorka	3r
+MS Tyrhaug|Tyrhaug	3N
+MS Tyrving|Tyrving	3N
+MS Tysnes|Tysnes	3N
+MSU Museum of History of Moscow University|MSU Museum of History of Moscow	3Bu
+MS UND Adriyatik|UND Adriyatik	3N
+Rio Msunduzi|Msunduzi River|Msunduzi	3r
+MSU Soccer Park at Pittser Field|MSU Soccer Park	3E
+MS Utgar|Utgar	3N
+M/S Väddö	3N
+MS Vana Tallinn|Vana Tallinn	3N
+M/S Vånö	3N
+M/S Värmdö	3N
+M/S Vaxö	3N
+M.S. Vaz Diasbrug	3o
+Meidericher Spielverein Duisburg|MSV Duisburg	1O
+MSV Duisburg II	3t
+MS Venus|Venus	3N
+MS Vereshchagino|Vereshchagino	3N
+M/S Veronica	3N
+MS Vesterålen|Vesterålen	3N
+MS Vetlefjord|Vetlefjord	3N
+M/S Viberö	3N
+M/S Viggen	3N
+MS Viking 1|Viking 1	3N
+MS Viking 5|Viking 5	3N
+MS Viking I|Viking I	3N
+M/S Viktor	3N
+IMO 9223784|M/S Visby	3N
+MSV Neuruppin	3Ot
+MSV Normannia 08	3Ot
+MS Voyager of the Seas|Voyager of the Seas	2N
+MSV Seawell	3N
+Vulcania|MS Vulcania	3BNu
+MS Vulcanus|Vulcanus	3N
+MSV Well Enhancer	3N
+MS Wanganella|Wanganella	3N
+MS Wawel|Wawel	3N
+MS Windoc|Windoc	3N
+MS Windward|Windward	3N
+MS Winston Churchill|Winston Churchill	3N
+MS Wissenschaft|Wissenschaft	3N
+MS World Discoverer|World Discoverer	3N
+M/S Yxlan	3N
+Mszana	3cem
+Mszana Dolna	3ce
+Mszana Górna	3ce
+Mszanka	3r
+Mszczonów	3ce
+MS Zenobia|Zenobia	3N
+MS Zhen Hua 33|Zhen Hua 33	3N
