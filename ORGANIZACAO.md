@@ -163,7 +163,7 @@ O `index.html` agora tem só o HTML das telas. O CSS e o código que ficavam den
 - `dados-mais147.js` (26/12): lote 147 (músicas da Disney, rock clássico, hits dos anos 90 e 2000).
 - `dados-mais148.js` (26/12): lote 148 (Beyoncé, Rihanna, Lady Gaga, Eminem, Coldplay, Linkin Park).
 - `dados-mais149.js` (26/12): lote 149 (Bruno Mars, Ed Sheeran, Ariana Grande, Justin Bieber, Metallica, Elvis).
-- `dados-mais150.js` (26/12): lote 150 (palavras do tupi, do árabe, de línguas africanas e do francês; marcas que viraram nome).
+- `dados-mais150.js` (26/12): lote 150 (palavras do árabe e de línguas africanas; marcas que viraram nome).
 - `dados-mais151.js` (26/12): lote 151 (Antiguidade, Renascimento, astronautas, Nobel de Literatura, líderes religiosos, século 20).
 - `dados-mais152.js` (26/12): lote 152 (jogadores de Vasco, Grêmio, Inter, Cruzeiro, Atlético-MG e Fluminense).
 - `dados-mais153.js` (26/12): lote 153 (jogadores de Botafogo, Manchester United, Liverpool, Milan e Juventus).
