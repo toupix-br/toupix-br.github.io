@@ -5314,6 +5314,1207 @@ mx_acalma
 +r Terço
 mx_pokemon_gen4
 >l Carnivine; Finneon; Lumineon; Mothim
+
+# ---- 27/12: refino 2. Respostas óbvias que o jogo recusava, nas perguntas de cultura, jogos, filmes, músicas, times e temas gerais
+mx_lembra_japao
++c Ilha
++r Bomba atômica|bomba; Lua; Kamikaze; Máscara; Sapato na porta|tirar o sapato; Celular; Banheiro inteligente|vaso inteligente; sol; Jiban; Jiu-jitsu; Banzai; Uniforme escolar; Metrô lotado; Hotel cápsula|Capsula; Panda
+mx_lembra_italia
++c Queijo; Super Mario|mario; Nonna|vó; Futebol; Mussolini
++r Leonardo da Vinci|Da Vinci; Mona Lisa; Tarantella; Buffon; Baggio; Carbonara; Lambreta; Måneskin; Laura Pausini; Falar com as mãos; Bella ciao; Uva; Arte; Terra Nostra; Muçarela|Mozzarella; Bento Gonçalves; Igreja; Imigrante; Romeu e Julieta; Luca
+>r Super Mario
+mx_lembra_franca
++c Biquinho; Escargot|caracol; Bigode; Pão
++r Copa de 98; Miraculous; Emily em Paris; Lupin; Bidê; Fondue; Brioche; PSG; Benzema; Croque monsieur; Rosa; Sarkozy; Pantera Cor-de-Rosa; Cabaré; O Corcunda de Notre-Dame; Abajur; Pepe Le Gambá; Carrefour; Olimpíada de 2024|olimpíadas; Coco Chanel; Rei; Cigarro
+mx_lembra_argentina
++c Futebol; Rivalidade; Carne; Frio; Rebelde Way; Peso; Hermano
++r Milei; Inflação|Crise; Catimba; Espanhol; Chiquititas; Copa do Mundo; Azul e branco|camisa azul e branca; Malvinas|Guerra das Malvinas; Panelaço; Gardel|Carlos Gardel; Dibu Martínez; Riquelme; Tevez; Cataratas; Andes; Cabelo comprido|mullet; Cachecol; Violetta; Kun Agüero; Ricardo Darín; Relatos Selvagens; Papa; Vinho tinto; Calote; Dólar blue; Cristina Kirchner; Racing; Floricienta
+mx_lembra_portugal
++c Padaria; Vinho; Bigode; Galo de Barcelos|galo; Manuel; Joaquim; piada; Tamanco; Castelo; Navegação; Navio
++r Ouro; Família real; Roberto Leal; Euro; Imigrante; Rabanada; Bandeira; Jorge Jesus; Toalha; Trás-os-Montes; Ilha da Madeira; Pão; Pastel de Santa Clara; Vira; Rio Tejo; Alheira; Sangria; Sobrenome Silva; Uva; Lusa; Coroa; Ginja; Pepe
+mx_lembra_mexico
++c Novela; viva; Doritos; A Usurpadora; Tortilha
++r Speedy Gonzales|ligeirinho; La Casa de las Flores; Copa de 86; Máscara; Imigrante; Calor; Chihuahua; Terremoto; Maite Perroni; Dulce María; Anahí; Maria Mercedes; Marimar; Montezuma; Canelo Álvarez; Checo Pérez; América; Mole; Bola; Gato de Botas; Águia; Carrossel; Narcos; Chiclete; Baunilha; Cacau
+mx_lembra_china
++c Muralha; Shein|Shopee; Covid|coronavírus; População; Celular; Fogos de artifício; Bandeira vermelha|vermelho; Tênis falso|falsificação
++r 25 de Março; BYD|Carro elétrico; Poluição; Horóscopo; Macarrão; Olimpíada de 2008; Pandemia; Xi Jinping; Jade; pato; Pingue-pongue|Tênis de mesa; Macaco; Loja de 1,99; Robô; Guarda-chuva; Imperador; Ideograma|letra chinesa; Tartaruga; Wuhan; Mercado; Brinquedo; Tigre; Alibaba; Filho único; Sopa; Wushu; Censura; Máscara; Gengibre
+>r Shein
+mx_lembra_inglaterra
++c Futebol; Cabine telefônica; Príncipe; Inglês; Relógio; Coroa; Beckham
++r Castelo; James Bond|007; Realeza; One Direction; Harry Styles; Charles; Elizabeth; William; Kate; Meghan; Amy Winehouse; Hooligans; Copa de 66; Jack, o Estripador; Hamilton; Emma Watson; Mão inglesa|Dirigir do lado direito|volante do lado direito; Mary Poppins; Punk; Bandeira; Ponte da Torre; Colonização; Rei Arthur; Bacon; Feijão; Charles Darwin; Leão; Robin Hood; Cartola; Biscoito; Dua Lipa; Terno; Muffin; Pudim
+mx_lembra_alemanha
++c Nazismo; Hitler; 7 a 1|7x1; Futebol; Carro; Kroos; Suástica; Frio
++r Holocausto; Campo de concentração; Loiro; Castelo; Pastor alemão; Schweinsteiger; Dark; Copa de 2014; Copa de 2006; Bandeira; Santa Catarina; Mineirão; Hambúrguer; Anne Frank; João e Maria; Trabant; Tokio Hotel; Freud; Bayer|Aspirina; Ozil; Modern Talking; Trem; Repolho; Haribo; Tanque; Roupa típica; Podolski; Linguiça; Neve; Mostarda; Salsicha|Dachshund; Techno
+>r 7 a 1
+mx_lembra_egito
++c Ouro; Dez pragas|Praga; Maldição; Deuses|deus; Escorpião; Yu-Gi-Oh!
++r Brendan Fraser; José do Egito; Turbante; Delineado; Bíblia; Sinai; Katy Perry|dark horse; Indiana Jones; África; Arqueólogo; Museu; Os Dez Mandamentos; Alienígena; Ankh|Cruz ansata; Arquitetura; Cajado; Elizabeth Taylor; Joia; Triângulo; Quéops; Caixão; Pedra; História; Tut; Júlio César; É o Tchan; Seca; Linho; Falcão; Moon Knight|cavaleiro da lua
+>r Dez pragas
+mx_lembra_espanha
++c Messi; Futebol; La Tomatina|guerra de tomate; Espanhol; Yamal|lamine yamal; Vermelho|roupa vermelha; Tiki-taka
++r Vinícius Júnior|vini jr; Puyol; Salvador Dalí; Fernando Alonso|Alonso; Violão; Rosa; Colonização; Tortilla|Tortilha; Vestido vermelho; Bola; Máscara de Dalí; Uva; Franco; Piqué; Shakira; Gavi; Pedri; Dança; Guardiola; Chorizo; Bandeira; Gato de Botas; Professor; Tóquio; Nairóbi; Laranja; Museu do Prado
+>r La Tomatina
+mx_lembra_india
++c Dança; Hare baba|are baba; Comida apimentada; Comida de rua; Jasmine; Aladdin; Ouro; Calor
++r Arroz; Chá; Casamento; Joia; Vegetariano; Lótus; Tandoori|Frango tandoori; Mogli; Pintura no corpo; Bandeira; Hindu; Bhagavad Gita; Rajá; Marajá; Juliana Paes; Hare Krishna; Colônia inglesa; Seda; Brâmane; Trânsito; Zero; Matemática; Programador; Rei Leão; Apu; Dharma; RRR; Naja; Monções; Guru; Fakir|faquir; Flor
+mx_lembra_grecia
++c Iogurte; Deuses; Quebrar pratos|prato quebrado; Azul e branco|casa branca; Ilha; Praia; Queijo feta|queijo; Teatro
++r Guerra; Alfabeto; Os Cavaleiros do Zodíaco|cavaleiros do zodíaco; Filósofo; Mar; Churrasco grego; Oráculo; Sereia; Leônidas; Vaso; Nudez; Helena de Troia; Ciclope; Rodes; Copa Euro 2004; Barba; Harpa; Lira; Espartano; Cérbero; Mármore; Matemática; Vulcão; Pandora; Moeda; Tocha; Eros; Casamento Grego; Onassis; Beleza grega; Édipo
+>r Quebrar pratos; Queijo feta
+mx_lembra_russia
++c Guerra; Balé|balé bolshoi; Roleta russa; Ucrânia; Yuri Gagarin|Gagarin; Chapéu de pele; Bomba nuclear; Vermelho; Montanha-russa; Masha e o Urso; Catedral de São Basílio|são basílio
++r Ginástica; Zangief; Ivan Drago; Casaco; Petróleo; t.A.T.u.|tatu; Trem; Trump; Gelo; Bandeira; Viúva Negra; Husky; Estrela vermelha|estrela; Zenit; Yashin; Gorbachev; Lada; Hacker; Moscow Mule; Navalny; Patinação; O Quebra-Nozes; Doping; Trotsky; Ivan, o Terrível; Medvedev; Foguete; Wagner; Isinbayeva; Batalha de Stalingrado; Submarino; Khabib; Vladivostok; Mendeleev
+mx_lembra_bahia
++r Oxe; Tambor|timbau; Micareta; Asa de Águia; Igreja; Axé Bahia; Capitães da Areia; Carla Perez; Saulo; Pagode; Lauro de Freitas; Negritude|cultura negra; Renascer; Velho Chico; Baianidade; Colorido; Bamor; Coqueiro; Sossego; Arembepe
+mx_lembra_minas
++c Carnaval; Come quieto|mineiro come quieto; Boteco|Bar
++r 7 a 1|7x1; Barragem; Sotaque; Diminutivo|in no final das palavras; Caipira; Triângulo Mineiro; Jabuticaba; Café coado; Sem mar|não tem mar; Doce; Djonga; Pururuca; Cavalo; Ladeira; Prosa; Vale do Jequitinhonha; Rancho
+>r Come quieto; Boteco
+mx_lembra_rs
++c Serra; Revolução Farroupilha|farroupilha; Chapéu; Prenda; Ronaldinho|Ronaldinho Gaúcho; Mate
++r Festival de Cinema|festival de cinema de gramado; Chocolate; Pelotas; Alemão; Italiano; Gado; Getúlio Vargas; Boi; Uruguai; Capitão Rodrigo; Faca; Bandeira; Dança; Fogo de chão; Cânion Itaimbezinho; Galpão; Trova; Dunga; Tarcísio Meira; Cambará do Sul; Capa|poncho; Facão; Viola; Sotaque; Renato Gaúcho|Renato Portaluppi; Lupicínio Rodrigues; Polar; Taffarel; Sagu; Negrinho do Pastoreio; Torres; Guaiaca; Querência; Luís Fernando Veríssimo; Estância; Pinhão; Chimia
+>r Ronaldinho
+mx_lembra_pe
++c Sombrinha; São João; Calor; Caranguejo; Mangue
++r Reginaldo Rossi; Cana-de-açúcar; João Gomes; Oxente; Nova Jerusalém; Queijo coalho; Bacurau; Kleber Mendonça Filho; O Agente Secreto; Bode; Jegue; Coco; Rapadura; Forte; Itamaracá; Priscila Senna; Brega; Passinho; Sotaque; Nordeste; Seca; Brennand; Rivaldo; Caju; Praia dos Carneiros; Guerra dos Mascates; Dominguinhos; Papangu; Vaquejada; Arrumadinho; Engenho; Troça; Bonecos
+mx_lembra_norte
++c Parintins|Festival de Parintins; Peixe; Árvore; Sucuri|Cobra; Rio; Mata|mato; Pará; banda calypso
++r Ouro; Tartaruga; Marabá; Bicho-preguiça; Boiúna|cobra grande; Oca; Sapo; Garimpeiro; Pescaria|pesca; COP30; Cipó; Verde; Ayahuasca; Dona Onete; Manu Batidão; Poraquê; Anta; Formiga; Monte Roraima; Tarântula|aranha; Terra|terra indígena; Mapará; Transamazônica; Transporte de barco; Peixe frito com açaí; Lenda|lendas; Jalapão; Usina
+mx_prof_noite
++c Motorista
++r Comissário de bordo|Aeromoça; Controlador de voo|controlador de tráfego aéreo; Produtor de eventos; Palhaço; Telemarketing; Salva-vidas; Hacker; Cobrador; Escrivão
+mx_prof_uniforme
++c Empregada doméstica|doméstica
++r Estudante (uniforme escolar)|aluno; Nutricionista; Chapeiro; Lutador; Animador de festa; Karateca; Taxista; Cheerleader|líder de torcida
+mx_prof_criancas
++c Tia da creche
++r Ama de leite; Personagem vivo|cosplay; Bailarina; Auxiliar de creche; Marionetista|ventríloquo
+mx_prof_animais
++c Cowboy
++r Circense; Encantador de cobras; Criador de cães; Charreteiro; Sericicultor; Produtor rural|criador de gado
+mx_prof_comida
++c Baiana de acarajé|baiana; Vendedor de cachorro-quente|vendedor
++r Crítico gastronômico|crítico; Ambulante|Camelô; Dono de restaurante|dono de lanchonete; Leiteiro; Blogueiro|influenciador; Pamonheiro; Subchef; Cafeicultor; Culinarista; Masseiro; Forneiro; Açaizeiro; Dietista
+mx_prof_arlivre
++c Jogador de futebol|jogador; Engenheiro
++r Varredor; Instrutor; Botânico; Músico; Ecologista; Jornalista; Paraquedista; Mateiro; Bugueiro; Carregador
+mx_prof_hospital
++r Otorrino|Otorrinolaringologista; Técnico de informática; Terapeuta; Ultrassonografista; Tia do café
+mx_prof_computador
++r Recursos humanos; Escriturário; Matemático; Escrivão; Dono de lan house; Radialista; Assistente; Testador|testador de jogos; Faturista
+mx_prof_maos
++c Crocheteira|crochê
++r Quiroprata; Designer; Cartunista; Pasteleiro; Trançadeira; Boxeador; Esmaltador; Ferramenteiro; Sorveteiro
+mx_prof_faculdade
++r Bioquímico; Engenheiro de software; Perito; Obstetra; Linguista|Letrólogo; Recursos humanos; Auditor; Médico veterinário; Biotecnólogo; Podólogo
+mx_bicho_noturno
++r Demônio-da-tasmânia; Gato-do-mato; Porco-da-terra; Bugio; Mocó; Lebre; Cigarra; Cateto
+mx_bicho_pula
++r Piolho; Jaguatirica; Dourado; Robalo; Gálago
+mx_bicho_bando
++r Humano; Quero-quero; Cachorro selvagem; Carneiro; Gralha; Bonobo; Iaque; Lêmure
+mx_bicho_hiberna
++r mamangaba; Tenreque; Dragão-barbudo
+mx_bicho_inseto_come
++r Furão; Timbu; Abelharuco; Canário; Galo; Marimbondo; Aranha-saltadora; Grilo; Capuchinho; Formiga-leão; Cachorro-do-mato; Opilião; Babuíno; Raposa-orelhuda|otocião; Porco-da-terra; Chapim
+mx_bicho_nada
++c Humano
++r Arraia; Tubarão; Teiú; Bicho-preguiça; Flamingo; Lontra-marinha; Jaguar; Jiboia; Elefante-marinho; Papagaio-do-mar
+mx_bicho_rapido
++r Touro; Jaguatirica; Dromedário; Calango; Lobo-guará; Barracuda; Camarão-louva-a-deus; Pônei
+mx_bicho_lento
++r Preguiça-gigante; Gongolo|piolho-de-cobra
+mx_bicho_perigoso
++c Humano; Coral|cobra-coral
++r Ariranha; Enguia; Dinossauro; Demônio-da-tasmânia; Jaguatirica; Megalodonte
+mx_bicho_arvore
++r Puma; Suçuarana; Cuíca; Jandaia; Caninana; Uirapuru; Guaxe; Araponga
+mx_bicho_pequeno
++c Tatu-bola
++r Gongolo; Zangão; Piaba; Aranha-saltadora; Mosca-das-frutas; Escaravelho; Rato-canguru; Sardinha; Berne; Aranha-marrom; Petauro-do-açúcar|sugar glider; Mutuca
+mx_bicho_enorme
++r Tiranossauro rex|t-rex; Arraia|arraia-jamanta; Jubarte|Baleia-jubarte; Pterodáctilo; Okapi
+mx_anos90
++c Pogobol; Patins; Nirvana
++r Carla Perez; Grunge; Friends; Fax; Calça baggy; Itamar Franco; Tiazinha; Feiticeira; Cruzeiro; Ronaldo; Michael Jackson; Banana de Pijamas; Trapalhões; Lego; Vídeo Show; Britney Spears; Geloucos; Sega Saturn; Super Mario; Claudinho e Buchecha; CD; Winamp; Pirocóptero; Bala Soft; tijolão; Teletubbies; Furby; Nintendo 64; Barney; Brinquedo de mola|mola maluca; Chitãozinho & Xororó; Barrados no Baile; Um Maluco no Pedaço; Princesa Diana; Copa União
+mx_anos2000
++c Motorola V3|Celular V3; Pentacampeonato; Big Brother; Calça colorida; Crazy Frog; Calça de cintura baixa|calça cintura baixa; Torres Gêmeas; Beyblade; Felipe Dylon; Kelly Key; TV Globinho; Internet discada; Jogo da cobrinha|cobrinha; Naruto; Bob Esponja; Bonde do Tigrão|Tigrão; Ben 10; Yu-Gi-Oh!
++r Black Eyed Peas; Wanessa Camargo; Floribella; Tamagotchi; Todo Mundo em Pânico; Furacão 2000; Michael Jackson; Flogão; Disk MTV; MTV; Latino; Piercing no umbigo; Homem-Aranha; Todo Mundo Odeia o Chris; Charlie Brown Jr.; Beyoncé; Rihanna; Paris Hilton; Lost; Mensalão; Bush; Obama; Nintendo Wii; Colheita Feliz; Medabots; Digimon; Trakinas; Bubaloo; Procurando Nemo; Matrix; Sandy & Junior|sandy e junior; Cueca aparecendo; Smartphone; iPhone; Cinema 3D|avatar; A Fazenda; Tela de tubo|TV de tubo
+>r Bonde do Tigrão
+mx_anos80
++c Rock; Fusca; Trapalhões; Cabelo grande; Discoteca; Cubo mágico|Rubik; Jaspion; Aquaplay; Rock in Rio; Chaves; Fofão; Changeman; Ditadura
++r Ursinhos Carinhosos; Paralamas do Sucesso; Aids; VHS|Fita VHS; Opala; Chevette; Monza; Calça baggy; Moranguinho; Tancredo Neves; Maradona; Nintendo; Super Mario; Princesa Diana; Raul Seixas; Máquina de escrever; Lambada; Dona Beija; Constituição; Cruzado; Telejogo; Show da Xuxa; Ploc; Susi; Alf; Disco; Cometa Halley; Sidney Magal
+mx_infancia_br
++c Bala; Futebol na rua|jogar bola na rua; Desenho animado; Biscoito recheado; Palavra Cantada; Dente de leite; Backyardigans
++r Cubo mágico; Brigadeiro; Parquinho; Medo do escuro; Ciranda|Cirandinha; Peixonauta; Discovery Kids; Parque de diversões; Piscina de plástico; Balanço; Chupeta; Estilingue; Peppa Pig; Três Porquinhos; Skate; Slime; Pipoca; Banana de Pijamas; Naruto; Patins; Ursinho; Autorama; Morto-vivo; Mamadeira
+mx_chega_casa
++c Ir ao banheiro|Usar o banheiro; Beijar a esposa|beijar; Guardar a chave|colocar a chave; Limpar a casa
++r Trancar a porta|fechar a porta; Gritar mãe|chamar a mãe; Tomar café; Dar comida pro cachorro|dar comida ao cachorro; jogar a bolsa; Cumprimentar|Cumprimentar a família; Abrir a porta; Tirar a calça; Falar oi; Usar o wi-fi|conectar no wi-fi; Passear com o cachorro; Tirar o cinto; Pendurar o casaco; Ver se tem alguém; Fofocar; Escovar os dentes
+>r Ir ao banheiro
+mx_estudio_tv
++c Cadeira; Televisão|TV; Maquiador|maquiagem; Ator; Cabo|Fio|fios; Chroma key|Tela verde; Computador; Cortina; Painel; Espelho
++r Caixa de som; Ar-condicionado; Café; Iluminação; claque; Música; Porta; Copo de água|água; Tapete; Contrarregra; Escada; Ficha; Ao vivo|Placa ao vivo; Editor; Caneca; Controle; Celular; Lapela; Cadeira do diretor|cadeira de diretor; Extintor; Rádio; Terno; Cozinha; Público; Balcão; Planta; Famoso|artista; Notícia; Quadro; Humorista; Estagiário; Operador de áudio|operador de som; Propaganda; Entrevista; Lâmpada
+>r Maquiador
+mx_loja_conveniencia
++c Coxinha|salgado; Camisinha; Sanduíche; Cachorro-quente; Hambúrguer; Pizza
++r Guarda-chuva; Fini; Cookie; Donut; Achocolatado; Lanche; Cabo USB|cabo; Red Bull; Fralda; Bolo; Torrada; Catuaba; Sabonete; Ketchup; Copo descartável|copo; Dipirona; Shampoo; Toddynho; Garrafa; Chá gelado|chá; Empada; Recarga de celular|crédito de celular; Corote; Nescau; Macarrão; Chaveiro; Isotônico|Gatorade; Churros; Guardanapo; Dorflex; Coca-Cola; Engov
+mx_giria_internet
++c Shippar|shippo; Biscoiteiro; Bugou|Bugado; Gado; Print|Printar; Zueira|zoeira; Trend; PV; Based|Base; Exposed; Six seven|67
++r Diva; Migs; Flw; Partiu; Sqn; Mozão; Dar unfollow|unfollow; Follow; Block; Militar|militou; Passar pano|passador de pano; Cortar pra 18; Cria; Chavoso; Tá ligado; Mandrake; Quebrei a cara; É sobre isso; Lá ele; Calma, calabreso|calabreso; Tá osso; F; Webamigo; Clickbait; Emo; Otaku; E-girl; Gamer; Ban|banido; Chorume; Ratinho; Morri|morta; Tô passada|passada; ASMR; POV; Outfit; Bot; Lag|Lagado; Mico; Bolado; Sussa; Zerou a vida|zerar a vida; Serumaninho; Ícone; Tilt|tiltado; Low profile; Meia-noite te conto; Brabo|braba; Gratiluz; Good vibes; Fofoca
+>r Bugou; Based
+>e Brabo
+mx_giria_regional
++c Bergamota; Macaxeira; Ó paí ó; Caô; Véi; Macho; Moleque; Porreta; Arre égua; Vala; Jerimum; Cacetinho
++r Lasqueira; Cria; Parça; Marminino|mar menino; Fuleiro; Nu; Maneiro; Jacu; Bora; Piseiro; Mexerica; Aipim; Sinaleira; Xiru; Gaiato; Buliçoso; Peba; Rebuliço; Mina; Tá doido; Chibata; Bodega; Vôte; Cusco; Trampo; Sangue bom; Prenda; Pivete; Ligeiro; Fi; Bróder; Vumbora; Cabuloso
+mx_apelido_carinho
++c Anjo|Meu anjo; Mô; Vidinha; Bebezinho; Boneca; Tchutchuca; Filhota; Lindinha
++r Sweetie; Cheiro; Estrela; Girassol; Raio de sol; Chatinho; Gatão; Tigrão; Coisinha; Lindeza; Abelhinha; Delícia; Maninha; Meu mundo; Magrela; Nenezinho; Mãezinha; Vozinha; Paizinho; Alma gêmea; Bichinho; Bombom; Macaquinho; Jujuba; Sol; Meu tudo; Brotinho; Deusa; Caçula; Preciosa; Doçura; Panda; Vidoca; Amada; Bebezão; Molequinho; Fiote; Magrelo; Lindona
+mx_apelido_br
++c Gu; Lula; Pelé; Binho
++r Bolinha; Thi; Biel; Tito; Ziza; Nena; Lucão; Mô; Belinha; Lena; Leninha; Sol; Teteu; Jeh; Dri; Samu; Deco; Zito; Pipoca; Tripa; Perninha; Bolacha; Batata; Lagartixa; Formiga; Moreno; Vitinho; Cebolinha; Seu Zé; Lôro|louro; Sil; Lucinha; Guilherminho
+mx_onomatopeia
++c Miau; Au au; haha; Piu-piu|piu; Glub glub|glub; Ratatá; Cocoricó; Muu; Nhac; Quá quá
++r Pum; Blim blom; Kabum|kaboom; Oinc; Vupt; Beep; Hmm; Buzz; Uhul; Pong; Fon fon; Tá tá tá; Tilim; Pif paf; Slap; Bam; Woof; Roar; Tuc tuc; Buu|buuu; Hihihi; Ho ho ho; Pop; Plop; Dlin dlon; Xixi; Pam; Brrr; Cri cri; Quack; Vapt; Tlec; Clang; Swoosh; Zip; Tum tum tum
+mx_som_bicho
++c Piu-piu|piu; Uh uh|u u u; grunhir; Pruu|pru
++r Quack; Woof; Ió-ió; Tô fraco; huu; Crá crá|crá; Ão ão|ão; Fiu; Ronco; Au au au; Ciciar; Regougar
+mx_ingles_br
++c Internet; Hot dog; Bullying; Light; Diet; Designer; Layout; Drive-thru; Outdoor; Password; Stop; Fashion; Podcast; Cheeseburger; Thank you; Love; Pub; Laser; Backup; Software; Hardware
++r Brother; Cooler; Best-seller; Holding; Hobby; Coach; Cream cheese; Cheddar; Nuggets; Workshop; Follow; Block; Influencer; Gamer; Lag; Noob; Boss; Bot; Scanner; Mousepad; Joystick; Hacker; Browser; Chat; Emoji; Timeline; Reels; Trend; Spinning; Step; Whey; Test drive; Airbag; Pickup; Lounge; Camping; Tour; Royalties; Cashback; Remix; Backstage; Reality show; Talk show; Making of; Sitcom; Nerd; Geek; Teen; Kids; Kit; Lan house; Impeachment; Ranking; Time|team; Bluetooth; Flash; Zoom; Off-line|offline; Mindset; Brainstorm; Target
+mx_sigla_br
++c PIX; IA; BO; ICMS; EJA; AABB; FAB; DJ; CPI; LGBT; APAE; TCC; EAD; TDAH; FUNAI; CNT; CDB; SAC; IPI; MMA; RPG; WC; ANATEL; SERASA; SPC; CAPES; CNPq; UERJ; TED; DOC; CREA; COFINS; ISS; ITBI; PEC; PIB; SELIC; IPCA; IGP-M; PAC; UPP; BOPE; ROTA; GCM; ANAC; INCRA; IPHAN; PCdoB; PTB; DEM; PV; TRE; TRT; CNJ; CNBB; FEBRABAN; CDC; ECA; LGPD; CAPS; CRAS; CREAS; CIPA; EPI; CFC; CRLV; CND; DARF; AI-5; FHC; FM; MTV; HBO; ESPN; UEFA; CBV; PVC; PET; EVA; MDF; FPS; TOC; TEA; UFMG; UFBA
+mx_abrev_internet
++c BFF; CTG; QNT; S2; ADM; NVD; PDP; TDS; DNV; DLC; FB; WPP|whats|zap; TT; RT
++r NPC; MLK; SMP; OK; XOXO; IRL; ROFL; TYSM; HMU; NSFW; POV; RIP; FAQ; NIVER; REFRI; VDD; VDDS; PDS; PRFV; TNTF; GLR; QLQR; ALGM; ACC; FZD; SRSLY; BLQ; ANIV; TEL; APT
+mx_latim
++c Honoris causa; Pro labore; Corpus Christi; Vade mecum
++r Magna carta; Carpe noctem; Pari passu; Rigor mortis; Per se; Requiem; Lorem ipsum; Dura lex sed lex; Ex officio; Tabula rasa; Sub judice; Vade retro; Ego; Anno Domini; Urbi et orbi; Expecto patronum; In dubio pro reo; Ex nihilo; Amicus curiae; In natura; Quid pro quo; Modus vivendi; Vulgo; Erga omnes; Ex tunc; Habeas data; Sursum corda; Ad hominem; Pecunia non olet; Casus belli; Ab ovo; Veritas; Lex; Salve
+mx_espanhol_conhecida
++c Por favor; No; Perro; Agua; Amor; Usted; Pollo; Rojo; Vamos; Buenas tardes; Libro; Padre; Madre; Me gusta
++r Te amo; Caliente; Zapato; Silla; Apellido; Amarillo; Blanco; Negro; Uno; Dos; Tres; Diez; Lunes; Cumpleaños; Feliz Navidad; Feliz cumpleaños; Feliz; Mamá; Papá; Abuelo; Hijo; Rico; Bonita; Coche; Trabajo; Escuela; Cocina; Ventana; Puerta; Huevo; Queso; Leche; Jamón; Naranja; Fresa; Helado; Ciudad; Mucho; Bienvenido; Bienvenidos; Salud; Suerte; Ahora; Hoy; Ayer; Aquí; Donde; Quién; Cuando; Cuánto cuesta; Rápido; Tranquilo; Ropa; Nosotros; Ojo; Oye; Che; Mi amor; Chau; Reloj; Lápiz; Rey; Reina; Mariposa; Zanahoria; Noche; Fuego; Bebé; Pan; Basura; Oficina; Exquisito; Ratón; Luna; Cielo; Sangre; Guerra; Paz; Juego; Fútbol; Dale
+mx_japones_br
++c Hai; Nani; Onegai; Sumimasen; Moshi moshi; Oni; Gohan; Nissei
++r Aishiteru; Daisuki; Oniichan; Mottainai; Neko; Inu; Yakuza; Missô|missoshiro; Tomodachi; Oyasumi; Okaasan; Gomen; Gomenasai; Konbanwa; Watashi; Ippon; Sugoi; Shinigami; Kami; Kitsune; Yokai; Sudoku; Nori; Teppanyaki; Tokusatsu; Nihon; Nippon; Kakkoii; Ganbatte; Dekassegui; Gaijin; Issei; Yukata; Taiko; Tanuki; Ojisan; Onee-san|oneechan; Tadaima; Okaeri; Hajimemashite; Ichi; Ni
+mx_filme_comedia
++c Todo Poderoso; O Mentiroso; American Pie; Vovó... Zona; Zohan|zohan - um agente bom de corte; Deadpool; Barbie; Meu Malvado Favorito
++r Jumanji; Crô; Billy Madison; Mr. Bean; O Ditador; Vida de Inseto; Os Penetras; Loucademia de Polícia; Projeto X; As Loucuras de Dick e Jane; O Virgem de 40 Anos; Quero Matar Meu Chefe; Um Espião e Meio; Professora Sem Classe; Golpe Baixo; O Paizão; A Hora do Rush; Mudança de Hábito; Matilda; Férias Frustradas; Vizinhos; Meninas Malvadas; Legalmente Loira
+mx_filme_acao
++c Vingadores; Batman; Homem-Aranha; Homem de Ferro; Deadpool; Superman; Pantera Negra; Karatê Kid; Star Wars; Jurassic Park
++r Logan; Adrenalina; Capitão América; Mulher-Maravilha; Jogos Vorazes; Hulk; Venom; Thor; Vingador Tóxico; Triplo X; Bullet Train|trem-bala; Rei Arthur; Troia; Kingsman; Esquadrão Suicida; Liga da Justiça; Godzilla; Pearl Harbor; Creed; Aladdin; Django Livre; Aquaman; Coringa; Uncharted; Free Guy; Ip Man|o grande mestre; Alerta Vermelho; Cidade de Deus
+mx_comedia_romantica
++c Simplesmente Acontece; La La Land; Esposa de Mentirinha; Todos Menos Você; P.S. Eu Te Amo
++r Ela É o Cara; A Nova Cinderela; Enquanto Você Dormia; Você de Novo; Plano B; Ingresso para o Paraíso; Legalmente Loira; O Príncipe e Eu; Grease; Cartas para Julieta; As Patricinhas de Beverly Hills|Clueless; Todas as Mulheres do Mundo; Emma; Crush à Altura; Juntos pelo Acaso; O Date Perfeito; Dirty Dancing
+mx_filme_livro
++c O Pequeno Príncipe; O Diário de Anne Frank; Diário de um Banana; Drácula; Marley e Eu; Romeu e Julieta; A Cabana; Carrie, a Estranha|Carrie; É Assim que Acaba
++r Para Todos os Garotos que Já Amei; Querido John; Sherlock Holmes; Bird Box; O Perfume; Stuart Little|O Pequeno Stuart Little; A Bela e a Fera; Cidades de Papel; A Hora da Estrela; Como Treinar o Seu Dragão; A Barraca do Beijo; Ainda Estou Aqui; O Quarto de Jack; Bambi; 1984; Tarzan
+mx_filme_anos2000
++c Harry Potter; O Senhor dos Anéis; Batman: O Cavaleiro das Trevas; High School Musical; Up|Up: Altas Aventuras; Star Wars; Efeito Borboleta; Matrix Reloaded|matrix; Legalmente Loira; Dois Filhos de Francisco|2 filhos de francisco
++r A Paixão de Cristo; O Grito; A Noiva Cadáver; King Kong; Constantine; Atividade Paranormal; Hannah Montana: O Filme; Van Helsing; Resident Evil; Bob Esponja: O Filme; Norbit; Ela É o Cara; Como Se Fosse a Primeira Vez; Premonição; Marley e Eu; Horton e o Mundo dos Quem!; Tá Dando Onda; Os Simpsons: O Filme; Rei Arthur
+>r Matrix Reloaded
+mx_filme_anos2010
++c It - A Coisa|it; Capitão América; Star Wars; Crepúsculo; Malévola; Extraordinário; Shrek para Sempre; Zootopia|zootopia: essa cidade é o bicho; Homem-Aranha; Truque de Mestre
++r A Bela e a Fera; Os Mercenários; Gente Grande; O Grande Gatsby; Venom; O Rei Leão; Aladdin; Velozes e Furiosos; Projeto X; Animais Fantásticos; Harry Potter; O Hobbit; O Homem de Aço|Superman; Midsommar; Us|nós; Simplesmente Acontece; Emoji: O Filme; A Freira; Angry Birds; Creed; Fragmentado; Nerve; Podres de Ricos; Lucy; Hotel Transilvânia
+>r It - A Coisa
+mx_filme_suspense
++c O Iluminado; Nós|us; Efeito Borboleta; O Homem Invisível; A Órfã; Millennium|millennium: os homens que não amavam as mulheres; O Chamado; Vidro; Tubarão
++r Águas Rasas; Coringa; Escape Room; Tempo; Hush: A Morte Ouve|hush; O Colecionador; Misery|louca obsessão; O Telefone Preto; A Mulher na Janela; A Visita; Boa Noite, Mamãe; Ex Machina; O Operário; O Número 23; O Menu; Colateral; A Empregada; Tenet; Caché
+mx_serie_teen
++c Zack & Cody|gêmeos em ação; Sam & Cat; Sabrina|o mundo sombrio de Sabrina; Um Maluco no Pedaço; Cobra Kai
++r The 100; Shadowhunters; Anne with an E; Sintonia; Buffy; Friday Night Lights; Um de Nós Está Mentindo; Shake It Up|no ritmo; Kally's Mashup; Henry Danger; H2O|h2o: meninas sereias; My Life with the Walter Boys|minha vida com a família walter; Fate: A Saga Winx|Winx; Dance Academy; Os Thundermans|the thundermans; Percy Jackson; Control Z; Greenhouse Academy; The Society; Daria
+mx_jogo_celular
++c Xadrez; FIFA Mobile|fifa
++r Dama; Bubble Shooter|bubble; Vector; Head Ball; Jogo da velha; eFootball|pes; Blockman Go; Color Switch; Tiles Hop; Block Puzzle; Moto Traffic; Extreme Car Driving; Injustice; Farm Heroes; Pet Rescue; Mahjong
+mx_jogo_luta
++c Naruto Shippuden: Ultimate Ninja Storm|Naruto Storm; WWE 2K|wwe; Def Jam; Dragon Ball; Street of Rage|streets of rage; Double Dragon; Final Fight
++r Punch-Out!!; Shaq Fu; One Punch Man; Shadow Fight; Dragon Ball Sparking! Zero|sparking zero; My Hero One's Justice; Sifu; Super Smash Bros. Ultimate; Ultimate Marvel vs. Capcom 3; Naruto Ultimate Ninja; JoJo's Bizarre Adventure; For Honor; Dissidia; Demon Slayer; Gang Beasts; Yu Yu Hakusho; Playstation All-Stars; Backyard Wrestling; Smackdown; Karate Champ; 2XKO|Two X KO
+mx_jogo_corrida
++c Forza Horizon|forza; Sonic & All-Stars Racing|Sonic Racing; Hot Wheels Unleashed|hot wheels
++r Wacky Races|corrida maluca; Colin McRae; Trials; Need for Speed Underground|underground; Mario Kart 8|mario kart 8 deluxe; Micro Machines; Drag Racing; LEGO 2K Drive; Kart Rider; Crash Nitro Kart; Super Hang-On; MX vs. ATV; Initial D; Virtua Racing; Garfield Kart; Star Wars Racer; Gran Turismo 4; Beamng.drive|beamng; NASCAR; Ride; Sonic R
+>r Hot Wheels Unleashed
+mx_jogo_tiro
++c GTA; Resident Evil; Max Payne; GoldenEye 007|007 goldeneye; Call of Duty Mobile
++r Black Ops|call of duty: black ops; Dead Space; Uncharted; The Last of Us; Black; Red Dead Redemption; Metal Gear; Metro; Hitman; Space Invaders; Dead Trigger; Superhot; Watch Dogs; Cyberpunk 2077; Fallout; Turok; Arc Raiders; Delta Force; Pixel Gun 3D|pixel gun; Bulletstorm; Sunset Riders; Ratchet & Clank; State of Decay; Tomb Raider; Syphon Filter; Brothers in Arms; Mass Effect; Just Cause; Plants vs. Zombies: Garden Warfare; River Raid; Galaga; Vanquish
+mx_jogo_rpg
++c Persona; MU Online|mu; Zelda; Perfect World; Dungeons & Dragons; Grand Chase; Horizon Zero Dawn; Xenoblade; Mother 3
++r Digimon; Vampire: The Masquerade; Gothic; Phantasy Star; RPG Maker; Omori; Lunar; Legend of Dragoon; Darkest Dungeon; Vagrant Story; Sea of Stars; Wizardry; Ultima; Pokémon Emerald; EVE Online; Ordem Paranormal|enigma do medo
+>r MU Online
+mx_jogo_retro
++c Super Mario Bros|super mario; The Legend of Zelda|Zelda
++r Moon Patrol; Sunset Riders; Kirby; Ms. Pac-Man; Road Rash; Mickey|castle of illusion; Jogo do Senna|super monaco gp; Seaquest; Galaxian; Kung Fu Master; Tazmania|taz-mania; Out Run; Freeway; Elevador|elevator action; Bosconian; Gradius; Ristar
+mx_jogo_plataforma_aventura
++c Donkey Kong Country|donkey kong; Minecraft; Spyro|spyro the dragon; Super Mario Odyssey; Super Mario 64; The Last of Us; Super Mario World
++r Terraria; Lego Star Wars; Fall Guys; Aladdin; Geometry Dash; Conker's Bad Fur Day; Red Dead Redemption; Wario Land; Indiana Jones; Fireboy and Watergirl|fogo e água; Super Mario Maker; Super Mario Galaxy; Super Mario Sunshine; Getting Over It; Monkey Island; Grim Fandango; Beyond Good & Evil; Bloodstained; Vector; Super Princess Peach; Grounded
+mx_jogo_nintendo
++c Super Mario; Zelda|the legend of zelda; Pokémon; Super Smash Bros.; Kirby; Metroid; Just Dance; Fire Emblem; Yoshi; Pokémon Sword e Shield|Pokémon Sword
++r Tetris; Pokémon Legends: Arceus|legends arceus; Pokémon Scarlet; Hollow Knight; Sonic; Brain Age|brain training; Phoenix Wright|ace attorney; Super Paper Mario; Pokkén Tournament; Minecraft; Fortnite; Mario vs. Donkey Kong; Snipperclips; Super Princess Peach; Resident Evil 4
+>r Pokémon Sword e Shield
+mx_jogo_pc_xbox
++c GTA V|gta; Forza Horizon|forza; Roblox; Call of Duty; Ragnarok; Red Dead Redemption 2|red dead redemption
++r Microsoft Flight Simulator|Flight Simulator; Need for Speed; Banjo-Kazooie; Battlefield; Assassin's Creed; Elden Ring; Black Myth: Wukong; Grounded; Goat Simulator; FIFA; Tomb Raider; Kinect Sports; Kinect Adventures; Subnautica; The Forest; Hello Neighbor; Papers, Please; Football Manager; Slime Rancher; Dead by Daylight; Sunset Overdrive; Crackdown; Quantum Break; Viva Piñata; Hi-Fi Rush; Psychonauts 2; Rise of Nations; Ark: Survival Evolved; Unturned
+mx_jogo_esporte
++c Tony Hawk's Pro Skater|tony hawk; EA Sports FC|fc 25|ea fc; Mario Kart; Madden NFL|madden; F1; Gran Turismo
++r Mario & Sonic nos Jogos Olímpicos|mario e sonic nas olimpíadas; Everybody's Golf; Moto GP; International Superstar Soccer Deluxe; Wii Fit; Mario Hoops; Skater XL; OlliOlli; Super Dodge Ball; NBA 2K24; FIFA 23; Soccer Stars; Football Strike; Blood Bowl; Super Mario Strikers
+mx_jogo_playstation
++c GTA San Andreas|gta; Bomba Patch; Horizon Zero Dawn|horizon; FIFA; Dragon Ball Z: Budokai Tenkaichi 3|budokai tenkaichi; Call of Duty; Fortnite; Black; Naruto; Detroit: Become Human|detroit
++r Castlevania; Street Fighter; Yu-Gi-Oh!; Assassin's Creed; Red Dead Redemption; Minecraft; Digimon Rumble Arena; Metal Slug; Stray; Free Fire; The Warriors; Harry Potter; Pepsiman; Tenchu; Midnight Club; Dark Souls; Elden Ring; Batman: Arkham; Nier: Automata; Suikoden II; Rock Band; Just Dance; Legacy of Kain|soul reaver; Bloody Roar; Fatal Frame; Scarface; Hogwarts Legacy; Oddworld; Rocket League; Marvel vs. Capcom
+mx_jogo_terror
++c Amnesia|amnesia: the dark descent; Slender|Slender Man; Visage; Sexta-Feira 13|friday the 13th; Baldi's Basics|baldi; Doki Doki Literature Club|doki doki; The Forest; Eyes; Limbo
++r Fran Bow; Sally Face; Inside; The Walking Dead; BioShock; Backrooms|escape the backrooms; The Quarry; Doom; Ao Oni; House of the Dead; Tattletail; Spooky's Jump Scare Mansion; Choo-Choo Charles; Devour; Emily Wants to Play; R.E.P.O.; Man of Medan; Luigi's Mansion; Forewarned; Slendrina; Agony; Resident Evil 2; Tormented Souls
+>r Baldi's Basics; Doki Doki Literature Club
+mx_musica_michael_jackson
++r Pretty Young Thing; Chicago
+mx_musica_queen
++r Invisible Man|the invisible man; The March of the Black Queen; Cool Cat; Face It Alone
+mx_musica_roberto_carlos
++r Coisa Bonita; Quando; Olha; Meu Querido, Meu Velho, Meu Amigo; Guerra dos Meninos; Rotina; Verde e Amarelo; O Divã; De Tanto Amor; Luz Divina; Chegaste; Eu Te Amo, Te Amo, Te Amo
+mx_musica_rihanna
++r Hard; Rockstar 101; Lemon; Sex with Me; Can't Remember to Forget You; Born Again; Higher; Right Now; Numb; Skin; Friend of Mine
+mx_musica_beyonce
++r Before I Let Go; Dangerously in Love; Party; I Care; Work It Out; Resentment; I Was Here; Savage
+mx_musica_lady_gaga
++c Disease
++r Monster; Hair; Venus; Perfect Celebrity; Teeth; Artpop; Gypsy; Swine; The Beast; Blade of Grass; Heal Me; Hair Body Face; Why Did You Do That?
+mx_musica_eminem
++c River; Smack That; Forgot About Dre; Forever
++r Fall; Darkness; Survival; Phenomenal; Encore; Lighters; 97 Bonnie & Clyde; Kill You; Soldier; Bagpipes from Baghdad; Medicine Ball; Déjà Vu; Going Through Changes; 25 to Life; Bad Guy; Legacy; So Far...; You Don't Know; Bad Meets Evil
+mx_musica_coldplay
++r Hypnotised; O; Green Eyes; What If; Ghost Story; Birds; A Message; Aliens; A Whisper; Jupiter
+mx_musica_linkin_park
++c Powerless
++r Nobody Can Save Me; Two Faced; In Between; Robot Boy; When They Come for Me; Blackout; The Messenger; Skin to Bone; In My Remains; Wastelands; Keys to the Kingdom; Halfway Right; Sorry for Now; Casualty; We Made It
+mx_musica_bruno_mars
++c Our First Time
++r Show Me; If I Knew; Bonde do Brunão
+mx_musica_ed_sheeran
++r One; I'm a Mess; Nina; Runaway; All of the Stars; Tides; Everything Has Changed; End Game; Autumn Leaves; U.N.I.; Sunburn; Be Right Now; Even My Dad Does Sometimes; The Man
+mx_musica_ariana_grande
++c Bye; The Boy Is Mine; Save Your Tears
++r Defying Gravity; Goodnight n Go; Blazed; Leave Me Lonely; Sometimes; Touch It; Bad Decisions; Knew Better; Piano; Daydreamin'; Lovin' It; Put Your Hearts Up; Just a Little Bit of Your Heart; Be My Baby; Best Mistake; My Everything; Why Try; Obvious; West Side; Shut Up; Six Thirty; Love Language; Nasty; True Story; Imperfect for You; I Wish I Hated You; Ordinary Things; What Is This Feeling?; Beauty and the Beast
+mx_musica_justin_bieber
++c Off My Face; Pray; That Should Be Me; Believe
++r Turn to You; Heartbreaker; Common Denominator; Runaway Love; Stuck in the Moment; Love Me; Forever; Get Me; Somebody; I'll Show You; The Feeling; No Pressure; All in It; Catching Feelings; Fall; Maria; Recovery; Roller Coaster; Born to Be Somebody; Swag
+mx_musica_metallica
++c Seek & Destroy|seek and destroy; Welcome Home|sanitarium
++r Escape; Halo on Fire; (Anesthesia) Pulling Teeth; Am I Evil?; So What; Some Kind of Monster; The Outlaw Torn; My Apocalypse; Inamorata; Die, Die My Darling; Low Man's Lyric; Fixxxer; Suicide & Redemption; Now That We're Dead
+mx_musica_elvis
++c Kiss Me Quick; Blue Moon
++r Don't; Hawaiian Wedding Song; Blue Hawaii; You Were Always on My Mind; Bridge over Troubled Water; You've Lost That Lovin' Feelin'; Amazing Grace; How Great Thou Art; Peace in the Valley; Proud Mary; What Now My Love; Baby, Let's Play House; Good Rockin' Tonight; Crawfish; Edge of Reality; Don't Cry Daddy; I Got Stung
+mx_musica_legiao
++c Os Anjos; Teorema; Metal Contra as Nuvens; Só por Hoje; Love in the Afternoon; 1º de Julho|primeiro de julho; Eu Era um Lobisomem Juvenil; La Nuova Gioventù; O Livro dos Dias; Soul Parsifal; A Fonte
+mx_musica_titas
++c Cabeça Dinossauro; Lugar Nenhum; Diversão; Domingo; Toda Cor; Provas de Amor
++r 32 Dentes; Dívidas; Nem Sempre se Pode Ser Deus; Saia de Mim; Aluga-se; Todo Mundo Quer Amor; Dona Nenê; Racio Símio; Eu Não Aguento; Hereditário; Apocalipse Só; Uma Coisa de Cada Vez; O Mundo É Bão, Sebastião!; Vou Duvidar; A Face do Destruidor
+mx_musica_tim_maia
++c Eu Amo Você; Acenda o Farol; Não Vou Ficar; Você e Eu, Eu e Você; Paixão Antiga; Telefone; Rational Culture; Lábios de Mel; O Que Me Importa; Como Uma Onda|como uma onda no mar; A Festa do Santo Reis|festa do santo reis; These Are the Songs; Canário do Reino; Rodésia; Padre Cícero
+mx_musica_rita_lee
++c Nem Luxo nem Lixo; Jardins da Babilônia; Chega Mais; Todas as Mulheres do Mundo; Tudo Vira Bosta; Vírus do Amor; Alô, Alô, Marciano; Coisas da Vida; Luz del Fuego; Atlântida; On the Rocks; Bwana; Lá Vou Eu; Miss Brasil 2000; Corre-Corre; Dançar pra Não Dançar; Bem-Me-Quer; Pega Rapaz
+mx_musica_anitta
++c Rave de Favela; Ritmo Perfeito; Onda Diferente; No Chão Novinha; Faz Gostoso; Modo Turbo; Menina Má; Loco; Bola Rebola; Atención; Será que Eu Sou Louca; Tócame; Romeo; Muito Calor
++r Não Para; Favela Chegou; Fica Tudo Bem; R.I.P.; Sin Miedo; Zé do Caroço; Fala Mal de Mim; Fica Só Olhando
+mx_jogador_flamengo
++c Danilo; Jorginho; Alex Sandro; Luiz Araújo; Samuel Lino; Hernane Brocador
++r Matheuzinho; Santos; Marinho; Pará; Renê; Felipe Melo; Liédson; Alecsandro; Alan Patrick; Saúl; Emerson Royal; Evertton Araújo; Cirino; Matheus Gonçalves; Lorran; Carrascal
+mx_jogador_corinthians
++c Guerrero|Paolo Guerrero; Memphis Depay|memphis; Roberto Carlos; Willian; Adriano; Douglas; Alexandre Pato; Romero|ángel romero; Marquinhos
++r Garrincha; Kléber; André Santos; Cristian; Bruno Méndez; Gustavo Henrique; Matheuzinho; Gabriel; Luan; Guilherme Arana; Walter; Felipe; Defederico; Betão; Rosinei; Carlos Miguel; Petros; Martínez; Coronado; Cláudio; Gilmar; Ataliba
+>r Memphis Depay
+mx_jogador_palmeiras
++c Cafu; Djalma Santos; Vavá; Marcos Rocha|Rocha; Andreas Pereira
++r Júnior; Henrique; Allan; Mancha; Bruno Fuchs; Khellven; Luan; Lucas Barrios; Rafael Marques; Robinho; Jean; Eduard Atuesta; Matías Viña; Oberdan Cattani; Julinho Botelho; Mazzola; Valdir Joaquim de Moraes; Jorginho; Cleiton Xavier; Keirrison; Carlos Miguel; Ramón Sosa
+>r Marcos Rocha
+mx_jogador_sao_paulo
++c Rafael; Júlio Baptista; Rodrigo Nestor; Reinaldo; Cicinho; Muricy Ramalho; Souza
++r Junior; Adriano; Rivaldo; Pratto; Pablo; Tiago Volpi; Beraldo; Michel Araújo; Bobadilla; Éder; Wendell; Welington; Marcos Guilherme; David Neres; Éder Militão; Calazans; Ricardo Rocha; Antônio Carlos; Mauro Ramos; Gérson; Fábio Aurélio; Gustavo Nery; Ilsinho; Cícero; Enzo Díaz; Cédric Soares; Tapia; Ryan Francisco
+mx_jogador_santos
++c Renato; Léo; Alex; Edu; Danilo; Zé Eduardo; Borges; Guilherme
++r Rildo; Cejas; Narciso; Viola; Deivid; Zé Love; André; Alison; Diego Pituca; Lucas Braga; Camacho; Sasha|eduardo sasha; Yuri Alberto; Miralles; Molina; Tabata; Kléber; Maikon Leite; Adriano; Keirrison; Léo Baptistão; Leandrinho; Damião; Willian Bigode; Patati; Miguelito; Cueva; Robson Bambu; Vladimir; João Schmidt; Joaquim; Wendel Silva; Lima; Aílton Lira
+mx_jogador_real_madrid
++c Kaká; Alexander-Arnold
++r Morata; Khedira; Jovic|Luka Jovic; Míchel Salgado|Salgado; Emerson; Adebayor; Chicharito|Chicharito Hernández; Carreras; Mastantuono; Gonzalo García; Valdano; Didi; Canário; Evaristo de Macedo; Helguera; Lass Diarra; Carvalho|ricardo carvalho; Mariano Díaz; Reinier
+mx_jogador_barcelona
++c Vidal|arturo vidal; Pedro; Adriano
++r Rijkaard; Márquez|rafa márquez; Sonny Anderson; Hughes; Evaristo de Macedo; Van Bommel; Davids; Overmars; Milito; Hleb; Henrique; Douglas; Memphis Depay; Luuk de Jong; Iñigo Martínez; Eric García; Marc Casadó; Szczesny; Iñaki Peña; Joan García; Rashford; Boateng|kevin-prince boateng; Bravo|claudio bravo; Cillessen; Cancelo; Yerry Mina; Riqui Puig
+>r Vidal
+mx_ator_brasileiro
++c Miguel Falabella; Humberto Carrão; Seu Jorge; Marcos Mion; Marcello Novaes; Paulo Vilhena; Marcius Melhem; Dado Dolabella
++r Osmar Prado; Ângelo Antônio; Caio Blat; Dalton Vigh; Marco Pigossi; Emílio Dantas; Silvero Pereira; Ailton Graça; Paulo Goulart; Carlos Vereza; Pedro Cardoso; Luis Fernando Guimarães|luiz fernando guimarães; Evandro Mesquita; Tuca Andrada; Samuel de Assis; Paulo Betti; Nuno Leal Maia; Gracindo Júnior; Jorge Fernando; Renato Aragão; Felipe Simas; Bruno Fagundes; Du Moscovis; Oscar Magrini; Tato Gabus Mendes; Marcelo Médici; Otávio Müller; Júlio Andrade; Alejandro Claveaux; José Lewgoy; Jonas Bloch; Jackson Antunes; Ícaro Silva; Gregório Duvivier; Max Fercondini; Sérgio Malheiros; João Guilherme
+mx_atriz_brasileira
++c Débora Nascimento; Samara Felippo; Juliana Paiva; Bella Campos; Jade Picon
++r Cacau Protásio; Fernanda Lima; Juliana Didone; Thaila Ayala; Sophia Abrahão; Bianca Rinaldi; Nívea Stelmann; Letícia Spiller; Mel Lisboa; Alice Braga; Hermila Guedes; Marjorie Estiano; Maria Clara Gueiros; Thalita Carauta; Mariana Rios; Fernanda Paes Leme; Lúcia Veríssimo; Yara Cortes; Elizangela; Maria Flor; Letícia Colin; Valentina Herszage; Giulia Benite; Isabelle Drummond; Clara Moneke; Lucy Alves; Totia Meireles; Zezé Polessa; Zezeh Barbosa; Mariana Lima; Karine Teles; Shirley Cruz; Karin Hils; Bruna Lombardi; Xuxa; Angélica; Fernanda Souza; Milena Toscano; Rafa Kalimann; Suzana Alves; Tânia Alves; Ludmila Dayer; Suely Franco
+mx_dorama
++c Se a Vida Te Der Tangerinas...; A Lição; O Rei Eterno; Descendentes do Sol|Descendants of the Sun; Propriedade do Rei; My Name; Hellbound|profecia do inferno; Start-Up|apostando alto
++r Meu Demônio Favorito; Strong Woman Do Bong Soon|mulher forte do bong-soon; W: Two Worlds|w; Crash Course in Romance|intensivão de amor; Racket Boys; Lovely Runner|adorável corredora; The Trauma Code|código do trauma; Bon Appétit, Vossa Majestade; Dynamite Kiss; D.P.|D.P. Dog Day; Love Next Door; The K2; Doctor Slump|médicos em colapso; Legend of the Blue Sea; A Beleza Verdadeira; Quando o Telefone Toca
+mx_novela_mexicana
++c Abraça-me Muito Forte; Império de Mentiras
++r No Limite da Paixão; Canavial de Paixões; Manancial|o manancial; Salomé; A Outra; Feridas de Amor; Por Teu Amor; Amigas e Rivais; Alegrifes e Rabujos; Lágrimas de Amor; Estranho Poder; Pícara Sonhadora; Camila; Mariana da Noite; Maria Isabel; Pedro, o Escamoso; Floricienta; Inocente de Ti; Corações Feridos; Um Caminho para o Destino; Primeiro Amor; Preciosa; Rebelde Way; Dona Bárbara
+mx_personagem_mcu
++c Rocket|Rocket Raccoon; Jarvis
++r Ned; Miek; Lady Sif; Frigga; Phil Coulson|Agente Coulson; Mercúrio|pietro; Modok; Cassie Lang; Luis; J. Jonah Jameson; Lagarto; Homem-Areia; Zeus; Hércules; Gilgamesh; Riri Williams|coração de ferro; Eco|echo; Clea; Sentinela|sentry; Fantasma; Demolidor; Rei do Crime; Justiceiro; Jessica Jones; Luke Cage; Punho de Ferro; Doutor Destino; Goose; Morgan Stark; Skurge; Klaue|garra sônica; Proxima Meia-Noite; Fauce de Ébano; Corvus Glaive; Chicote Negro; Obadiah Stane|monge de ferro; Mulher-Aranha; Homem-Coisa; Lobisomem
+mx_personagem_dc
++c Pacificador; Krypto
++r Mister Frio|senhor frio; Jimmy Olsen; Sr. Destino|senhor destino; Speedy; Donna Troy; Caçadora; Vibro; Nevasca; Raio Negro; Super-Choque; Homem-Animal; Orion; Steppenwolf|lobo da estepe; Desafiador; Lúcifer; Morte; Magia; Rick Flag; El Diablo; Tubarão-Rei; Caça-Ratos 2|caça-ratos; Bloodsport|sanguinário; Homem das Bolinhas; Starro; Vigilante; Ventríloquo; Hugo Strange; Talia al Ghul; Lucius Fox; Martha Kent; Jor-El; Poderosa; Senhor Milagre|mister miracle; Mr. Terrific|senhor incrível; Miss Marte; Terra; Trigon; Irmão Sangue; Jinx; Gizmo; Mamute; Slade; Bat-Mirim; Mxyzptlk
+mx_personagem_homem_aranha
++c Ned; Capitão Stacy|george stacy; Curt Connors|Dr. Connors
++r Hydro-Man|homem-hídrico; Spider-Punk|Homem-Aranha Punk; Silk|cindy moon; Michelle; Jefferson Davis; Rio Morales; Ganke Lee; Homem de Ferro; Demolidor; Pavitr Prabhakar; Aranha de Ferro; Alistair Smythe; Sexteto Sinistro; Riot; Shriek; Knull; Homem-Lobo; Ezekiel; Mayday Parker|Menina Aranha; Yuri Watanabe|Capitã Yuri Watanabe; Randy Robertson; Superior Homem-Aranha; Simbionte; Richard Parker; Mary Parker; Tinkerer|consertador; Molten Man; Swarm|enxame; Tocha Humana
+>r Curt Connors
+mx_personagem_disney_moderno
++c Flynn Rider|josé bezerra; Felix|conserta-tudo félix jr.; Bolt; Flash|preguiça flash; Dr. Facilier|doutor facilier
++r Louis; Ray; Magnífico|Rei Magnífico; Nibbles; Fred; Yokai|Callaghan; Marshmallow; Honeymaren; Ryder; Calhoun; Rei Doce|king candy; Turbo; Mittens; Rhino; Penny; Charlotte La Bouff; Lawrence; Matangi; Simea; Moto; Kele; Moni; Tui; Mariano; Searcher Clade; Ethan Clade; Splat; Taffyta; Sour Bill; Rei Agnarr; Gazelle
+>r Flynn Rider; Felix; Dr. Facilier
+profissoes
++r Ajudante de pedreiro; Animador de festa; Trancista; Designer de sobrancelha; Doceira; Cambista
+ferramentas
++c Cola; Caixa de ferramentas|caixa; Peneira; Podador
+roupas
++c Tênis; Sapato; Chinelo; Touca; Bota; Sandália; Lingerie
+transportes
++c Tapete mágico; Carrinho de mão; Hidroavião; Tirolesa; Trio elétrico; Biplano
+pratosbr
++c Macarrão com salsicha; Farofa de ovo; Costela; Bacalhoada; Arroz de leite; Arroz biro-biro; Arrumadinho
+cm_churrasco
++c Whisky; Vodka; Macarronese|salada de macarrão; Molho à campanha; Mussarela; Baby beef; Coca-Cola; Corote; Gin; Javali
+cm_junina
++c Milho; Caldo; Bolo; Suco; Broa; Cerveja; Chocolate; Sequilhos; Canjiquinha; Geladinho; Bolo pé de moleque; Fogazza; Arroz carreteiro
+cm_festainfantil
++c Carolina; Canapé; Lanche natural; Bolo gelado; Espetinho de fruta|morango com chocolate; Kinder Ovo; Rocambole; Sonho; Batata chips
+cm_cafedamanha
++c Laranja; Melancia; Abacaxi; Uva; Morango; Salame; Pão com ovo; Coxinha; Banana com aveia; Kiwi; Danone; Manga; Rocambole; Sanduíche natural; Ameixa; Água com limão; Resto da janta|resto da pizza; Brownie; Castanha; Yakult
+cm_boteco
++c Ovo colorido|ovo cor-de-rosa; Tilápia; Pizza; Feijoada; Caldo; Amendoim japonês; Hambúrguer; Contrafilé acebolado|carne acebolada; cebola empanada; Cachorro-quente; Aipim; Macaxeira; Milho
+>r Contrafilé acebolado
+docesbr
++c Geleia de mocotó; Doce de coco; Espera-marido; Doce de amendoim; Abacaxi com coco; Tortuguita; Bolo gelado
+salgados
++c Dogão; Bolovo; Churrasquinho; Coxinha de frango com catupiry; Salsicha empanada|salsichão; Rolinho primavera; Palito de queijo
+sorvete
++c Creme de avelã; Doce de leite com ameixa; Açúcar queimado; Leite Ninho com Nutella; Floresta negra; Charge; Maçã verde; Alpino; Negresco; Nozes|Noz-pecã
+bebidas
++c Sidra|Cidra; Pau do Índio; Whisky com energético; Gin com energético; Tubão; Copão; Black Princess; Tequila rose; Malibu; Maria-mole; Askov; Contini; Paratudo; Chá de fita; Vinho chapinha|chapinha; Cantina da Serra; Bitter; São João da Barra; Cachaça com mel; Batida de maracujá; Cataia
+frutosmar
++c Ouriço; Cação|Tubarão; Sépia; Pitu; Camarão-rosa; Caranguejo-real|Centolla
+>r Cação; Caranguejo-real
+legumes
++c Batata-inglesa; Cambuquira; Alface-crespa
+temperos
++c Fumaça em pó|fumaça líquida; Pimenta-malagueta; Molho de pimenta
+jogos
++c Jogo da memória; Lince; Pula Pirata; Pokémon TCG|pokémon; Hora do Rush; Puxa-Puxa Batatinha; Dungeons & Dragons; Codenames|Código Secreto; Cartas Contra a Humanidade; Sobe e desce|cobras e escadas; Zombicide; Halli Galli; Ligue 4|lig 4; Bohnanza; Quem sou eu|Eu Sou...?; Halma; Black Stories; Cidade Dorme; Sete Belo; Baccarat
+es_esporte
++c Tiro ao alvo; Pesca; Poker; Breaking; Vaquejada; Airsoft; Paintball; BMX; Cabo de guerra; Queda de braço
+es_exercicios
++c Tríceps corda; Dança; Rosca concentrada; Crossfit; Supino inclinado; Boxe; Futebol; Trote; Levantar peso|peso; Rosca alternada; Kettlebell|swing com kettlebell; Crossover; Cárdio; Extensão de quadril; Rosca inversa; Muay thai; Elevação frontal; Aeróbica; Alteres|halteres; Supino reto
+co_brinquedos
++c Pega-peixe|pescaria; Balde de areia; Boneco do Homem-Aranha; Pianinho|Piano; Cobrinha; Lousa mágica|lousa; Mr. Potato|senhor batata; Tapete musical; Maleta de maquiagem|maquiagem; patinho; Buzz Lightyear; Woody
+co_emojis
++c Mãos rezando|Mãos juntas; Envergonhado; Carinha triste|Tristeza; Explodindo a cabeça|cabeça explodindo; Derretendo|Rosto derretendo; Assustado|Surpresa; Suando; Doente|Com febre; Suspeito; Nojo; Coração branco; Tímido; Silêncio; Café; Vergonha; Chapéu de festa; Lágrima; Rato; Cenoura; Neutro; Coração com as mãos; Chuva; Champanhe; Soco; Dançando; Princesa; Papai Noel; Tubarão; Girassol; Leão; Porco; Vaca; Câmera; Pimenta; Salto alto; Batom; Unha pintada|pintando a unha; Seta; Telefone; Cavalo; Burro; Música|nota musical; Polícia; Bebê; Bandeira LGBT; Família; Grávida; Sushi; Mandando beijo; Jogando os braços|dando de ombros; Verificado; Proibido; Árvore; Praia
+>r Explodindo a cabeça; Derretendo; Doente
+am_materia
++c Estética; Segurança do Trabalho; Moral e Cívica|educação moral e cívica; Matemática Financeira; Eletrônica; Italiano; Japonês; Educação Sexual; Fotografia; Ecologia; Educação Ambiental; Desenho; OSPB; Produção de Texto; Mecânica; Cosmetologia; Oratória
+am_sentimento
++c Tensão; Fé; Respeito; Bondade; Desconforto; Excitação; Ingratidão; Ranço; Mau humor; Chateação; Sofrimento; Descontentamento; Realização; Simpatia; Antipatia; Incerteza; Consolo; Horror
+am_hobby
++c Mexer no celular; Passear com o cachorro; Dirigir; Sair com os amigos; Vôlei; Colorir; Andar de moto; Fofocar; Conversar; Tênis; Basquete; Beach tennis; Gravar vídeo; Airsoft; Truco; Ouvir podcast; Caçar; Mexer em carro; Tiro ao alvo; Crossfit; Ver vídeos|youtube; Cubo mágico|Resolver cubo mágico
+>r Cubo mágico
+am_superpoder
++c Soltar teia|Lançar teias; Laser nos olhos; Controlar o gelo|Congelar; Curar; Clonagem|Clonar; Dinheiro infinito; Soltar fogo; Duplicar; Ressuscitar|Reviver os mortos; Ficar rico; Ver fantasmas; Dobrar os elementos|controlar os elementos; Super sopro; Controlar o som|grito supersônico; Comer sem engordar; Nunca dormir; Super memória; Falar com os mortos; Transformar em ouro; Realizar desejos; Sorte|Controlar a sorte; Mexer coisas com a mente; Mudar a realidade; Dar vida a objetos; Voltar no tempo; Saber se estão mentindo
+>r Ressuscitar; Controlar o som
+
+# ---- 27/12: refino 2. Respostas raras de verdade para as perguntas "Com a letra X" que tinham ficado sem nenhuma ULTRA
+tupi
++u Pacova; Puçá
+>u Jururu; Capenga; Tapera; Coivara
+olimpicos
++u Balonismo; Bandy
+>u Pelota basca; Croquet; Jeu de paume; Rackets; Motonáutica
+docesbr
++e Pastel de Santa Clara
+sorvete
++u Cambuci; Cagaita
+>u Gergelim preto; Ube
+transportes
++u Bobsled
+>u Draisiana; Penny-farthing; Autogiro; Ekranoplano; Aeromóvel; Ônibus anfíbio; Girocóptero
+got
++u Rickard Karstark
+>u Edd Doloroso; Locke; Yoren; Hizdahr zo Loraq; Qhorin Meia-Mão
+strangerthings
++u Doris Driscoll
+>u Bruce Lowe
+cm_festainfantil
++u Pastel de forno
+>u Mãe-benta; Bolo no palito; Bala de goma; Salgadinho de pacote; Mini quiche
+co_pecascarro
++u Polia do alternador; Pinhão
+>u Árvore de comando de válvulas; Bieleta; Cubo de roda; Bobina de ignição; Volante do motor
+co_praia
++e Binóculo
+co_casamento
++e Porta-guardanapo
++u Bem-vivido
+>u Sapato da noiva; Recém-casados; Livro de assinaturas; Lista de padrinhos; Save the date; Mapa de mesas; After party
+co_amarelo
++u Percevejo de latão
+>u Snapchat; Escudo da Ferrari; IKEA; Bonequinho de Lego; Kodak
+co_vermelho
++e Pimenta-biquinho; Carmim
+co_barulho
++e Berimbau; Bigorna; Bumbo
+co_brinquedos
++e Cama de gato; Catapulta
+co_vendepraia
++u Caipifruta
+>u Sorvete Itália; Bala baiana; Pé de moleque
+co_farmacia
++u Calamina; Cataplasma
+>u Bicarbonato de sódio; Óleo mineral; Ácido bórico; Leite de magnésia; Biotônico Fontoura; Emulsão Scott; Maracugina; Rinosoro; Sorine
+mx_clash
++u Pirotécnica
+>u Super Mini P.E.K.K.A; Super Corredor
+mx_termo_futebol
++e Gandula
+mx_ufc
++u Jessica Eye; Cung Le; Carla Esparza; Diego Sanchez
+>u Ikuhisa Minowa; Zuluzinho; Hugo Duarte; Vitor Shaolin
+mx_tecnico
++u Ricardo La Volpe
+>u Pim Verbeek; Guus Hiddink; Bora Milutinović; Velibor Milutinović
+mx_torneio
++u Memorial Cup; Mitropa Cup
+>u Torneio Roberto Gomes Pedrosa; Taça dos Campeões Estaduais; Copa Jules Rimet
+mx_barco
++u Navio-sonda; Narcossubmarino
+>u Ajojo; Gabarra; Tartana
+mx_modelo_carro
++u Cordoba; Comodoro
+>u Vemag Belcar; Aero-Willys 2600; Willys Rural Pick-up; Romi-Isetta Turismo
+mx_branco
++u Magnésia
+>u Pavão branco; Cavalo lipizzaner
+mx_ingrediente_bolo
++e Café solúvel
++u Cúrcuma
+>u Amoníaco de padeiro; Sal amoníaco; Fécula de batata
+mx_site
++u TinyURL; DuckDuckGo
+>u Gopher; Usenet; BBS; Prodigy; CompuServe
+mx_scifi
++e Cocoon
+mx_diretor
++u Leni Riefenstahl; László Nemes
+>u Dziga Vertov; Kira Muratova; Med Hondo
+mx_jogo_celular
++e Papers, Please
++u Framed; Pixel Dungeon; Rayman Jungle Run; Rolando
+>u Snake II; Space Impact; Bounce
+mx_medalhista
++u Burkhard Cordes; Bárbara Seixas
+mx_meme_br
++e Cala a boca, Magda; Barril dobrado
+mx_youtuber_br
++e Rafinha Bastos
++u Rolandinho
+>u Pokemaobr
+mx_selecao_atual
++e Lyanco
+mx_perslit_br
++u Janjão
+>u Totonha; Carlinhos
+mx_lenda_urbana
++u Loira do Bonfim
+mx_animal_famoso
++u Tornado
+mx_dupla
++e Teodoro & Sampaio
++u Belmonte & Amaraí; Butch Cassidy e Sundance Kid; Rosencrantz e Guildenstern; Mutt e Jeff; Píramo e Tisbe; Pedro & Bino
+mx_organizacao
++u FATF
+mx_sobrenome
++e Peçanha; Fagundes; Figueira; Gusmão
++u Penteado; Catunda; Feijó; Garrastazu; Galhardo; Gadelha; Vilhena
+mx_marrom
++e Tabaco; Mariposa
++u Cogumelo shiitake; Terracota; Tatu-bola; Betume; Bisonte
+>u UPS; Sapoti
+mx_shopping
++e Loja de colchão; Loja-âncora; Sala VIP
++u Planta artificial; Subsolo
+>u Carrinho para pets; Heliponto; Capela; Doca de carga; Brigadista
+mx_floresta
++e Bugio
++u Filodendro; Mandrágora; Palafita
+>u Ent
+mx_casa_br
++e Saca-rolha; Santinho; Bule; Tábua de passar
++u Pano de prato de galinha; Fita do Bonfim; Cadeira de macarrão; Bacia de alumínio; Bíblia aberta no salmo
+mx_camelo
++e Canivete; Barbeador
++u Cabo de vassoura; Bateria de relógio; Buzina; Porta-incenso; Palmilha
+mx_ingles_br
++e Merchandising; Mainstream; Franchising
++u Spread; Mockup; Benchmarking; Bullet point
+mx_frances_br
++e Boulevard
++u Bustiê
+>u Vernissage; Démodé; Marchand; Plissê; Rechaud
+mx_sigla_br
++e SUDENE; IBOPE; FEBEM
++u CADE; CONAB; CVM; CODEVASF; SUSEP; SECOM; SINE; IPEA; FUNARTE; FINEP; FUNASA; PASEP; PRONATEC
+mx_latim
++u Verbi gratia
+>u Lapsus
+mx_italiano_conhecida
++e Carpaccio
++u Cappella
+>u Sprezzatura; Piacere; Magari; Figurati; Boh; Mannaggia
+mx_comprido
++u Píer
+>u Intestino delgado; Transiberiana; Genoma; Oleoduto; Gasoduto; Cordilheira dos Andes
+mx_minusculo
++e Bit; Borrachudo; Cisco
++u Bóson; Cromossomo
+>u Tardígrado
+mx_enorme
++e Eclipse
++u Encouraçado; Titanoboa
+>u Aglomerado de galáxias; Supervulcão
+mx_lembra_brasil
++e Fitinha do Bonfim
+mx_lembra_eua
++e Sequoia
++u Salão oval
+>u Ação de Graças com peru; Dunkin; Caixa de correio de rua; Monster truck; Quarterback
+mx_lembra_rio
++e Cinelândia
++u Cordão da Bola Preta; Cais do Valongo; Cacique de Ramos
+>u Biscoito de polvilho Globo; Pedra do Sal; Bondinho de Santa Teresa; Real Gabinete Português de Leitura; Vista Chinesa
+mx_lembra_sp
++u Sala São Paulo; Sesc Pompeia
+>u Mosteiro de São Bento; Catavento
+mx_anos90
++e Tetris; Tiririca; CD-ROM; Comandos em Ação; Bate-bola
++u Pense Bem; BBS
+>u URV
+mx_anos2000
++e Blog
++u Bina
+>u Tamagotchi Connection; ICQ; Palm Top
+mx_anos80
++e Conga
++u TK-85; Bambalalão; Balança Mas Não Cai; Perdidos na Noite
+>u Armação Ilimitada
+mx_infancia_br
++e Cama de gato; Cantiga de roda
++u Caderno de caligrafia; Colar de macarrão; Cartilha Caminho Suave
+>u Estojo de dois andares
+mx_cidade_grande
++e Marginal; Minhocão; Mirante; Escada rolante; Embaixada; Ciclofaixa; Corpo de bombeiros
++u Estação de tratamento; Edifício-garagem; Cracolândia
+>u Heliponto; Galeria subterrânea; Zoneamento; Piscinão; Usina de lixo
+mx_montanha_tem
++u Caldeira
+>u Moraina; Bivaque; Via ferrata; Funicular
+mx_ilha_tropical
++e Mangue; Maré
++u Moreia; Mosquiteiro
+>u Atol; Naufrágio; Hidroavião; Fruta-pão; Restinga; Dragão-de-komodo; Tiki
+mx_nome_cachorro
++e Muttley; Peludo; Costelinha
++u Milu; Biruta; Piloto; Chewbacca
+>u Quincas; Sultão; Jagunço
+mx_apelido_br
++e Dunga; Dadá; Picolé; Paçoca
++u Didico; Peninha; Perna de Pau
+>u Tonico; Lalau; Nhô; Bastião
+mx_cinza
++e Tubo de PVC
++u Tainha; Titânio; Talco mineral
+>u Galena; Cimento queimado
+mx_cresce
++e Pança; Pinheiro
++u Pólipo; Cárie; Caule; Crina
+>u Grão-de-bico germinado
+mx_garagem_tem
++e Baú
++u Bomba de encher pneu; Bateria velha; Barril de chope
+>u Macaco hidráulico; Esmeril
+mx_coleciona
++u Calendário de bolso; Bengalas; Porta-chaves
+mx_grita
++e Ponto; Chupa; Calma
+mx_se_aluga
++e Carro alegórico; Contêiner
++u Bugue
+>u Traje de mergulho; Toga
+mx_tem_validade
++e Medicamento; Multa
++u Mandato; Munição
+>u Extintor de incêndio; Procuração; Certificado digital
+mx_delegacia_tribunal
++e Cartório
++u Carcereiro; Citação; Corregedoria; Sala de reconhecimento; Súmula; Soro da verdade
+>u Taquígrafo; Tornozeleira eletrônica
+mx_estudio_tv
++u Ciclorama; Sonoplasta
+>u Fresnel; Gelatina (filtro)
+mx_caminhoneiro
++u Para-barro; Posto fiscal; Parachoque com frase
+>u Quinta roda; Cinta de amarração; Romaneio
+mx_faz_bem
++e Magnésio
++u Mindfulness
+>u Chucrute; Tai chi; Doar sangue; Espirulina; Quiropraxia
+mx_elogio
++e Cavalheiro
+mx_estrada_ve
++e Carro de boi; Mirante
++u Caminhão tombado; Pé de manga; Posto da PRF; Mata-burro
+>u Fumaça de queimada; Romeiros
+mx_fantasia
++e Pierrô; Baiana; Bobo da corte; Soldado romano; Salsicha; Colombina; Carmen Miranda
++u Bufão; Mariachi; Centurião
+mx_olimpiadas
++e Comitê Olímpico Internacional
++u Ciclismo de pista; Coroa de louros; Citius, Altius, Fortius; Cavalo com alças
+>u Trégua olímpica
+mx_copa_mundo
++e Fan Fest; Folha seca; Copa das Confederações
++u Battiston; Footix; Meazza; Cafusa; Caxirola; Ciao
+>u We Are One; Sticker
+mx_formula1
++e Cockpit; Cronômetro
++u Carenagem; Copersucar
+>u Parque fechado; Safety car virtual; Undercut; Volta de apresentação
+mx_biblia_algo
++e Jeová; Jezabel; Jericó; Salomé
++u Jafé; Jubal; Melquisedeque; Mefibosete; Sadraque; Septuaginta; Putifar; Priscila
+mx_ligado_hiphop
++u MPC
+>u Zulu Nation; Sampler; Crossfader; Kool Herc
+mx_acalma
++e Capim-limão
++u Canto gregoriano; Cromoterapia
+>u Origami; Reiki; Valeriana; Jardim zen; Passiflora
+mx_tatuagem
++e Fada; Flecha; Faca
+mx_ciencia_conceito
++e Metamorfose
++u Mutualismo; Mol
+>u Entropia; Isótopo; Homeostase; Simbiose
+mx_filme_comedia
++e Porky's
++u O Panaca; O Pequeno Nicolau; Pagando Bem, Que Mal Tem?; Parente É Serpente
+mx_filme_acao
++e Miami Vice
++u Mandando Bala; Rota de Fuga
+mx_filme_livro
++e O Crime do Padre Amaro; Psicopata Americano; Precisamos Falar sobre o Kevin
++u Cujo; O Estrangeiro
+mx_filme_anos2000
++u Match Point; Mestre dos Mares; Mulholland Drive; Munique
+>u Estômago; O Céu de Suely; Lavoura Arcaica
+mx_serie_fantasia_scifi
++u Dirk Gently; Defiance
+>u Lexx; Sapphire & Steel; Space: 1999
+mx_reality_show
++e Ink Master; SuperStar
++u Superchef Celebridades; Solitários
+>u Amazônia
+mx_jogador_barcelona
++e Mark van Bommel; Bojan Krkić; Gica Hagi; Giovanni van Bronckhorst
++u Miguel Ángel Nadal; Maxi López; Martín Cáceres; Boudewijn Zenden; Carles Rexach; Gabri
+>u Junior Firpo
+mx_musica_mpb
++e Tico-Tico no Fubá; Samba da Bênção
++u Chão de Estrelas; Tatuagem; Sabiá; Sinal Fechado; São São Paulo; Sangrando; Morro Velho; Me Deixe Mudo; Mucuripe; Modinha; Ponta de Areia; Partido Alto; Ponteio
+mx_musica_anos80_intl
++e True; Everywhere; West End Girls; Walking on Sunshine; Who Can It Be Now?
++u Two of Hearts; Life in a Northern Town; Living on Video; Lessons in Love; Enola Gay; Doctor! Doctor!; Dr. Beat; Words; Wouldn't It Be Good
+mx_jogo_playstation
++e Guacamelee!
++u G-Police; Gitaroo Man; Grandia
+>u Vib-Ribbon; Tomba!; Legend of Mana
+mx_jogo_retro
++u Splatterhouse; Strider; Popful Mail
+mx_personagem_pixar
++u Gerald
+>u Chicharrón; Moonwind; Dewdrop; Machiavelli; Priya; Lord Grigon; Lance Slashblade; Bloofy; Pouchy
+mx_personagem_dc
++u Copperhead
+mx_personagem_mcu
++u Hogun; Korath
+mx_cantor_mpb
++u Cátia de França; Claudia Barroso; Clementina de Jesus; Eliana Pittman; Elton Medeiros; Márcia; Marlui Miranda; Leny Andrade
+mx_vocalista_rock
++e Sebastian Bach; David Lee Roth; Jack Black
++u Bruno Gouveia; Chris Robinson; Jello Biafra; Joey Tempest; Jon Anderson; Paul Di'Anno; Phil Anselmo; Perry Farrell
+mx_pianista
++u Jacques Loussier; Jorge Bolet
+>u Ben Folds; Bruce Hornsby
+mx_jogador_nfl
++u Cris Carter; Chad Johnson
+mx_personagem_sitcom
++e Rose; Manny; Jake; Judith
++u Ranjit; Merle; James Stinson
+>u Lisa Turtle; Kitty Forman
+mx_personagem_pokemon_anime
++u Looker
+>u Maxie; Ghetsis; N; Guzma; Plumeria; Chairman Rose; Volo; Ritchie; Duplica; Burgh
+mx_atriz_brasileira
++e Myrian Rios; Maria Zilda; Beth Goulart
++u Maria Della Costa; Mila Moreira; Camila Amado; Berta Loran
+>u Yoná Magalhães; Joana Fomm; Elizabeth Savalla
+mx_ator_brasileiro
++e Jece Valadão
++u Rogério Cardoso; Rubens Corrêa; Rubens de Falco; Rui Rezende; José Dumont; Jofre Soares; Jonas Mello
+>u Gustavo Falcão; Fábio Lago
+mx_politico_br
++e José Maria Eymael; Marco Maciel; Roberto Requião; Rubens Paiva
++u Jarbas Passarinho; Marechal Lott; Magalhães Pinto; Celso Furtado; Ranieri Mazzilli
+>u Pedro Simon
+mx_musica_rock_br
++e Sangue Latino; Sobradinho
+mx_musica_rock_classico
++e Sultans of Swing; School's Out
++u Suffragette City; Substitute; Sweet Leaf; Roundabout; Rainbow in the Dark; Radar Love; White Room; Wishing Well
+mx_musica_anos90_intl
++u Barrel of a Gun; Buddy Holly
+mx_pessoa_antiguidade
++u Sila; Suetônio; Sargão da Acádia; Senaqueribe; Teofrasto; Terêncio
+mx_nobel_literatura
++u Henrik Pontoppidan; Harry Martinson
+>u Maurice Maeterlinck; Paul Heyse; Gerhart Hauptmann; Theodor Mommsen; Rudolf Eucken; John Galsworthy; Patrick White
+mx_pessoa_seculo20
++e Rosa Luxemburgo; Rasputin
++u Mossadegh; Marcus Garvey; Michael Collins; Margaret Mead; Syngman Rhee
+mx_jogador_man_united
++u David May; Djemba-Djemba; Paul McGrath; Bojan Djordjic; Martin Buchan; Mark Bosnich
+>u Gabriel Heinze
+mx_jogador_bayern
++e Jorginho
++u Jupp Kapellmann
+>u Søren Lerby; Raimond Aumann; Roland Wohlfarth; Olaf Thon; Adolfo Valencia
+mx_jogador_psg
++u Joël Bats
+>u Fabrice Fiorèse; Vikash Dhorasoo; Branko Bošković
+mx_jogador_boca_river
++e Mario Kempes
++u Mastrángelo
+>u Neri Cardozo; Pablo Mouche; Lucas Viatri; Juan Manuel Insaurralde; Carlos Izquierdoz; Agustín Almendra
+mx_personagem_jojo
++e Santana
++u Spice Girl; Soft & Wet
+mx_filme_grandes_diretores
++u Piranha II; Topázio; O Terceiro Tiro; Boxcar Bertha
+mx_filme_astros_hollywood
++u Eclipse de uma Paixão
+>u Lendas da Vida; Seis Graus de Separação
+mx_musica_kpop
++e Hot; Hard to Love; Home; Savage
++u Hala Hala; HIP; Sherlock; Lucifer; Lilac; Lullaby
+mx_jogador_alemao
++e Jupp Heynckes; Joachim Löw
++u Max Morlock; Mario Basler
+mx_jogador_italiano
++u Franco Causio; Fulvio Collovati; Christian Panucci; Cristiano Lucarelli; Mario Corso; Sebastiano Rossi
+>u Riccardo Montolivo; Emanuele Giaccherini; Nicolò Zaniolo; Bryan Cristante
+mx_jogador_ingles
++u Jermaine Jenas; Jackie Milburn; Joey Barton
+mx_jogador_espanhol
++u Dani Güiza; Diego Capel; Joseba Etxeberria; José Emilio Amavisca; Juan Carlos Valerón; Miguel Ángel Nadal; Manuel Sanchís
+>u Vicente; Cañizares; Raúl Tamudo; Bojan; Gerard Deulofeu; Asier Illarramendi; Ander Iturraspe
+mx_jogador_holandes
++u Mario Melchiot; Dick Nanninga; Demy de Zeeuw
+>u Jordan Teze; Calvin Stengs; Noa Lang; Lutsharel Geertruida; Sven Botman; Quinten Timber; Ian Maatsen; Jan Vennegoor of Hesselink
+mx_musica_latina
++e Mayores
++u Dile; Dutty Love; Machika; Soy Peor
+>u Contando Lunares; Una Noche en Medellín; Qué Pasaría
+mx_musica_rap_intl
++e Stronger
++u Life's a Bitch; Slob on My Knob; Bring the Pain; B.O.B.; Broccoli
+mx_musica_anos70_intl
++e I Shot the Sheriff
++u I'm Not in Love; Instant Karma!; It's Too Late; If You Leave Me Now
+mx_musica_anos2010_intl
++e Shut Up and Dance; Say Something; Sweater Weather; Home; Happier; Pumped Up Kicks; We Are Young
++u Safe and Sound; Habits; Wiggle; Waves
+>u Thunderclouds
+mx_filme_classico_hollywood
++e O Dia em que a Terra Parou
++u Charada; A Condessa Descalça; O Colosso de Rodes; O Mensageiro do Diabo; Mortalmente Perigosa; Paixão dos Fortes; Pérfida; O Picolino; Bravura Indômita; Duelo ao Sol; Da Terra Nascem os Homens
+mx_filme_animacao_outros
++u Planeta Fantástico; O Segredo de Kells; Song of the Sea; Steamboy
+>u Wolfwalkers; A Canção do Oceano; Kirikou; As Bicicletas de Belleville; A Tartaruga Vermelha; Ernest e Célestine; O Ilusionista; Valsa com Bashir; Mary e Max; Memórias de um Caracol
+mx_youtuber_gringo
++e SSSniperWolf; Smosh
++u Lachlan; SethBling
+mx_comediante_intl
++u Dudley Moore; Don Rickles; Dany Boon; Dieter Hallervorden; Danny Kaye
+mx_jogo_nintendo
++e Metroid Fusion
++u Star Fox Adventures; Sin and Punishment; StarTropics; Mischief Makers; Mega Man Battle Network; Mario Strikers Charged; Lost Kingdoms; Little King's Story; Link's Crossbow Training; Lufia
+mx_jogo_pc_xbox
++u Syberia
+mx_jogo_esporte
++u Rugby 08; Rory McIlroy PGA Tour
+>u Sports Story; Windjammers; Lethal League; Super Mega Baseball; Out of the Park Baseball; Sociable Soccer
+mx_jogo_plataforma_aventura
++e Bastion
++u Syberia; Skul; Cave Story; Broken Age; Brothers: A Tale of Two Sons
+mx_lider_mundial_atual
++u Sebastian Kurz; Sauli Niinistö; Salva Kiir
+mx_musica_br_anos90
++e Pimpolho; Eva; Sozinho
++u Samba Makossa
+mx_musica_br_anos2010
++u Cê Que Sabe
+mx_personagem_herois_80_90
++u Blackarachnia; Scorpina
+mx_sobrenome_italiano
++u Gambino; Gentileschi; Ghirlandaio; Palladio; Petrucci; Panzeri
+>u Battisti; Modugno; Celentano; Jovanotti; Ligabue; Antonioni; Argento; Eco; Verrazzano
+mx_sobrenome_alemao
++u Messerschmitt; Möbius; Münchhausen
+mx_sobrenome_japones
++u Shirakawa; Sugihara; Yanagida
+mx_sobrenome_ingles
++e Sutherland; Joyce; Jarvis; Middleton; Montgomery; Chamberlain; Chaplin
++u Stanhope; Marlowe; Tudor; Thackeray; Livingstone; Longfellow; Hawthorne; Hargreaves; Higginbotham; Cromwell
+>u Frazier; Fowler
+mx_sobrenome_espanhol
++e Mujica; Paz; Pizarro; Calderón
++u Mondragón; Menchú; Poniatowska; Benedetti; Bolaño; Balaguer; Cienfuegos; Cisneros
+>u Etxeberria; Zubizarreta; Urquiza; Goicoechea; Iturbe; Arizmendi
+mx_nome_ingles
++e Clarence; Clyde; Courtney; Stanley; Sheldon; Stacy; Kendrick; Lloyd; Lindsay; Lionel
++u Cecil; Cornelius; Sherman; Silas; Kelsey; Leroy; Loretta
+mx_nome_japones
++u Hisao; Hatsue; Haruhiko; Hideyoshi; Rikako; Rokuro
+mx_nome_russo_arabe
++u Inessa; Mansur; Muammar; Mstislav
+mx_nome_italiano_frances
++e Fiorella; Mirella; Marcello; Damiano
++u Fulvio; Florent; Maximilien; Lisandro; Donatien; Maxence
+mx_ator_hollywood
++e Bill Pullman; Burt Reynolds; Ben Kingsley; Jean Reno; Jon Voight; Donald Sutherland; Dennis Quaid; Dolph Lundgren
++u Burt Lancaster; Jason Robards; James Cagney; Jackie Coogan; Douglas Fairbanks; Sal Mineo; Stellan Skarsgård; Spencer Tracy
+mx_atriz_hollywood
++e Shirley MacLaine; Sarah Paulson; Emily Watson; Elizabeth Shue
++u Susan Hayward; Shelley Winters; Eva Marie Saint; Ethel Barrymore; Claudette Colbert; Cloris Leachman; Carole Lombard; Kim Novak; Katharine Ross
+>u Thora Birch
+mx_sobrenome_frances
++e Montesquieu; Diderot; Leblanc
++u Malraux; Daguerre; Dassault; Proudhon; Pissarro; Champollion; Clemenceau; Chateaubriand
+>u Truffaut
+mx_sobrenome_russo
++e Lukashenko
++u Lermontov; Lobachevsky; Glinka; Gromyko; Godunov
+mx_jogador_man_city
++u Rodney Marsh; Rolando Bianchi; Michael Johnson
+mx_jogador_tottenham
++u Garth Crooks; Gary Mabbutt; Graham Roberts
+mx_jogador_atletico_madrid
++u Tiago Mendes; José Eulogio Gárate; Juan Vizcaíno; Joaquín Peiró
+>u Ivan Cuéllar; Marc Pubill
+mx_jogador_dortmund_ajax
++u Ryan Babel; Michael Zorc; Michael Rummenigge; Jan Wouters
+mx_nome_espanhol
++e Jacinta; Jerónimo
++u Cayetano; Candelaria; Rigoberto; Ramiro; Gumersindo; Griselda
+>u Xabier; Macarena; Eneko; Leocadio
+mx_nome_alemao_holandes
++u Gudrun; Griet
+mx_sobrenome_asiatico
++u Lai; Yeo
+mx_sobrenome_holandes_nordico
++u Damgaard; Dreyer
+mx_jogador_nba_classicos
++u Bob McAdoo; Bill Sharman; Brian Scalabrine; Bill Cartwright
+mx_jogador_napoli_roma
++u Diego Demme; Pietro Vierchowod; Paolo Di Canio
+mx_jogador_benfica_porto
++u Rui Águas; Rui Barros; Rui Jordão
+mx_selecao_copas_antigas
++e Zito; Mazinho
++u Roberto Miranda; Zé Sérgio; Mengálvio
+mx_zagueiro_famoso
++e Mário Yepes; Ronald Koeman; José María Giménez; Danny Blind
++u Marius Trésor; Morten Olsen; Giuseppe Bergomi; Gary Medel; Davinson Sánchez
+mx_atacante_famoso
++e Larsson; Gianluca Vialli; Gervinho; Giovane Élber; Fernando Llorente
++u Rabah Madjer; Lato
+mx_meia_famoso
++e Fernando Redondo; Freddie Ljungberg; Francesc Fàbregas; Júnior Baiano
++u Paulo Isidoro; Josef Masopust
+mx_jogador_asia_eua
++u Saeed Al-Owairan
+>u Masami Ihara
+mx_artista_anos80_intl
++u Paul Young; Prefab Sprout; Dexys Midnight Runners; Kim Carnes
+mx_artista_anos90_intl
++u C+C Music Factory; Robert Miles; Rednex; Right Said Fred
+>u Haddaway; Deep Forest
+mx_artista_anos60_70_intl
++e Paul Anka
++u Percy Sledge; Small Faces
+>u Isaac Hayes; Gladys Knight; Funkadelic; George Clinton; Vangelis; Jean-Michel Jarre; Mike Oldfield
+mx_artista_br_pop_atual
++e Pitty
++u Letrux; Potyguara Bardo; Marcelo Jeneci; Mahmundi; Mateus Aleluia
+mx_artista_br_anos80_90
++e Magal; Marcelo D2; Beto Barbosa; Cheiro de Amor
++u Mundo Livre S/A; Replicantes
+mx_artista_br_anos2000
++e Cachorro Grande; Papas da Língua; Banda Beijo
++u Cordel do Fogo Encantado; Pedro Luís e a Parede
+es_esporte
++u Floorball; Fistball
+cm_cafedamanha
++u Pão sueco; Pumpernickel
+>u Ovos beneditinos; Shakshuka; Chia pudding
+cm_boteco
++u Patinha de caranguejo
+>u Queijo coalho com melado
+am_nome
++e Ruth; Reinaldo; Sebastiana; Samara; Nivaldo; Norma
++u Rosalvo; Rufino; Rosicleide; Saturnino; Sinval; Nicodemos
+am_lugar
++e Fundação
+am_superpoder
++u Cristalocinese
+>u Termocinese; Xenoglossia; Hiperestesia
+am_presente
++e Bumerangue; Violino; Gravura; Gramofone
++u Bibelô
+am_rua
++e Realejo
++u Rebaixamento de guia
+am_viagem
++e Travesseiro de pescoço
++u Tradutor de bolso
+am_seriedesenho
++e Voltron
++u Vigilante Rodoviário; Vandread
+antartida_l_p
+>u Petrel-das-neves; Peixe-gelo
+disney_l_m
+>u Madame Min; Medusa
+f1_l_j
+>u Jochen Rindt; Jody Scheckter
+cozinha_l_f
+>u Fouet
+eua_l_m
+>u Montana; Maine; Missouri
+pokemon_l_c
+>u Cloyster
+pokemon_l_s
+>u Seel; Shellder; Seadra
+pokemon_l_m
+>u Marowak
+pokemon_l_g
+>u Grimer
+pokemon_l_v
+>u Venomoth; Victreebel
+naruto_l_k
+>u Kidomaru; Kimimaro
+dreamworks_l_s
+>u Sinbad: A Lenda dos Sete Mares
+luta_l_r
+>u Reiko; Rolento
+luta_l_c
+>u Chameleon; Cetrion
+friends_l_j
+>u Jill Green; Joanna
+co_praia_l_p
+>u Puçá; Pareô
+co_supermercado_l_m
+>u Max Atacadista; Multi Market
+co_acessorios_l_p
+>u Pashmina; Porta-moedas
+mx_estadio_l_s
+>u Selhurst Park; Santa Laura; Serrinha
+mx_pc_peca_l_p
+>u Placa de captura
+mx_so_l2_wi
+>u Windows ME
+mx_poeta_br_l_c
+>u Cláudio Manuel da Costa; Cassiano Ricardo; Cacaso
+mx_lol_l_k
+>u Kled
+mx_lol_l_s
+>u Skarner
+mx_clash_l_c
+>u Clone; Curandeira Guerreira
+mx_tecnico_l_c
+>u Cláudio Coutinho; Cléber Xavier; Candinho
+mx_torneio_l_m
+>u Mundial de Esportes Aquáticos
+mx_torneio_l2_mu
+>u Mundial de Esportes Aquáticos
+mx_higiene_l_e
+>u Escova interdental; Escova de unha
+mx_parque_l_b
+>u Busto
+mx_site_l_i
+>u Imgur
+mx_scifi_l_m
+>u Metropolis
+mx_scifi_l_d
+>u Dark Star
+mx_medalhista_l_t
+>u Tetsuo Okamoto
+mx_medalhista_l_j
+>u José Telles da Conceição; Jorge Fernandes
+mx_meme_br_l_p
+>u Profissão perigo; Passinho do romano
+mx_giria_internet_l_g
+>u Gyatt; Grind
+mx_perslit_br_l_m
+>u Mundinho Falcão; Miguilim
+mx_dupla_l_t
+>u Tristão e Isolda
+mx_dupla_l_s
+>u Siegfried & Roy; Sacco e Vanzetti
+mx_universidade_l_c
+>u Complutense
+mx_latim_l_s
+>u Semper fidelis; Summa cum laude
+mx_quadrado_l_t
+>u Travessa; Tamagoyaki
+mx_rio_tem_l_l
+>u Leito; Lodo
+mx_cresce_l_b
+>u Boato; Bitcoin
+mx_lembrancinha_viagem_l_m
+>u Matryoshka; Maraca
+mx_filme_acao_l_c
+>u O Clã das Adagas Voadoras; Comando Delta
+mx_pokemon_gen3_l_m
+>u Masquerain
+mx_pokemon_gen3_l_s
+>u Spoink; Shuppet
+mx_pokemon_gen3_l_l
+>u Lairon; Luvdisc
+mx_pokemon_gen3_l_w
+>u Whiscash
+mx_pokemon_gen4_l_s
+>u Stunky; Skorupi
+mx_pokemon_gen5_l_p
+>u Palpitoad; Pawniard
+mx_pokemon_gen9_l_g
+>u Glimmet
+mx_pokemon_gen9_l_t
+>u Toedscruel
+mx_pokemon_gen9_l_i
+>u Iron Jugulis
+mx_personagem_pixar_l_e
+>u Etch; Ercole
+mx_personagem_mcu_l_s
+>u Sersi; Supremo Inteligência
+mx_personagem_mcu_l_m
+>u Mordo; Makkari
+mx_musica_rock_classico_l_p
+>u Pinball Wizard
+mx_pessoa_seculo20_l_j
+>u Jomo Kenyatta; Julius Nyerere; Jonas Salk
+mx_pessoa_seculo20_l_r
+>u Roald Amundsen
+mx_filme_grandes_diretores_l_g
+>u Glória Feita de Sangue; Grandes Olhos
+mx_jogador_frances_l_m
+>u Marius Trésor; Manuel Amoros; Mickaël Landreau
+mx_jogador_frances_l_d
+>u Dominique Rocheteau; Didier Six
+mx_poeta_estrangeiro_l_w
+>u Wallace Stevens; William Carlos Williams; Wisława Szymborska
+mx_youtuber_gringo_l_j
+>u Joshua Weissman; Jacksfilms
+mx_sobrenome_asiatico_l_s
+>u Shi; Seo
+mx_artista_br_anos80_90_l_l
+>u Leci Brandão
+mx_artista_br_anos80_90_l_b
+>u Banana Split; Byafra
+am_lugar_l_f
+>u Funilaria
+docesbr_l_p
+>u Puxa-puxa
+salgados_l_c
+>u Cigarrete
+co_brinquedos_l_c
+>u Corrupio
+mx_terror_vilao_l_p
+>u Pumpkinhead; Pale Man
+mx_marrom_l_c
+>u Castor
+mx_marrom_l_m
+>u Marrom-glacê
+mx_marrom_l2_ca
+>u Castor
+mx_floresta_l_b
+>u Bicho-pau
+mx_casa_br_l_g
+>u Galinha de porta ovos
+mx_anos90_l_t
+>u Topo Gigio
+mx_anos80_l_c
+>u Commodore
+mx_grita_l_c
+>u Cowabunga
+mx_se_aluga_l_c
+>u Cama hospitalar
+mx_se_aluga_l_p
+>u Purificador de água
+mx_se_aluga_l2_ca
+>u Cama hospitalar
+mx_filme_livro_l_d
+>u Doutor Jivago
+mx_reality_show_l_i
+>u Is It Cake?
+mx_vocalista_rock_l_d
+>u Deryck Whibley; Dexter Holland
+mx_musica_rock_br_l_s
+>u Sou Boy
+mx_jogador_alemao_l_j
+>u Jens Jeremies; Jens Nowotny
+mx_musica_br_anos90_l_p
+>u Pânico na Zona Sul
+mx_musica_br_anos90_l_e
+>u Eu Quero Ver o Oco
+mx_selecao_copas_antigas_l_c
+>u Carlos Germano; Chicão
+mx_zagueiro_famoso_l_r
+>u Ruud Krol
+mx_zagueiro_famoso_l_j
+>u Jürgen Kohler
+mx_atacante_famoso_l_f
+>u Friedenreich
+mx_artista_br_anos2000_l_b
+>u Bonde do Rolê
+am_presente_l_g
+>u Gamão
+mx_giria_internet_l_c
+>e Core; Cope; Caiu no golpe; Cilada; Contatinho; Crush não correspondido
+mx_ingles_br_l_h
+>e Hostel; Hall; Hello; Hype
+mx_ingles_br_l_c
+>e Case; Call; Check-in; Check-out; Closet; Cool; Cringe
+mx_sigla_br_l_m
+>e MG; MT; MS; MA
+mx_jogo_retro_l_m
+>e Monkey Island
+mx_personagem_mcu_l_c
+>e Coisa
+mx_jogo_pc_xbox_l_c
+>e CrossFire; Club Penguin; Campo Minado
+mx_jogo_pc_xbox_l_h
+>e Habbo; Hearthstone
+mx_jogo_pc_xbox_l_f
+>e Farming Simulator; Final Fantasy XIV
+mx_jogo_pc_xbox_l_r
+>e Rainbow Six Siege; RuneScape; Ragnarök Online
+mx_jogo_pc_xbox_l_p
+>e Perfect World; Point Blank; Pinball 3D Space Cadet
 `;
 BANCO_CARGA.etapa(function* varredura(){   // 23/12: era (function(){ ... })(); virou etapa pra não travar a tela (ver js/perguntas.js)
   const nkC = BANCO_CARGA.chaves || new Map(), nk = s => { s = String(s); let r = nkC.get(s); if (r === undefined) { r = s.toLowerCase().replace(/\+\+/g, "pp").replace(/#/g, "sharp"); if (/[^\x00-\x7f]/.test(r)) r = r.normalize("NFD").replace(/[̀-ͯ]/g, ""); if (r.indexOf("(") >= 0) r = r.replace(/\(.*?\)/g, ""); r = r.replace(/[^a-z0-9]/g, ""); nkC.set(s, r); } return r; };
