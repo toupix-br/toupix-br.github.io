@@ -138,7 +138,7 @@ function mostraCard(a, nova, picks){
     ? `<div class="mt">${tr(a ? "deeper" : "couldDig")}</div>` + picks.map(x => { const T = TIERS[x.tier], rb = T.col === "rainbow";
         return `<div class="mr"><b class="${rb ? "rainbow" : ""}" style="${rb ? "" : `color:${T.col}`}">${L10("tiers")[x.tier]}</b><span>${esc(aTxt(x))}</span></div>`; }).join("")
       + `<p class="mn">${tr("validN", { n:curQ.lista.length })}</p>`
-    : a ? `<p class="mz">${tr("topFound")}</p>` : "";
+    : a ? `<p class="mz">${tr(a.tier === 5 ? "topFound" : "topEmpate")}</p>` : "";
   $("bNext").textContent = !free && qi === QS.length - 1 ? tr("see") : tr("keep"); show("bSurface", free);
   show("qp", false); show("card", true); $("bNext").focus();
 }

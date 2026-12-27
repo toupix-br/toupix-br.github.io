@@ -22,7 +22,7 @@ const fmt = n => Math.round(n).toLocaleString("en-US");
 // Nenhuma é montada no começo: cada uma vira lista pronta só quando aparece (o celular agradece).
 // 30/11: outras grafias comuns que faltavam nas listas geradas (ex.: "Nova Iorque" valia ULTRA pela Wikipédia em vez de COMUM)
 const APELIDO_EXTRA = { novayork:["Nova Iorque","NY","NYC"], newyork:["Nova Iorque"], newyorkcity:["Nova Iorque"], moscou:["Moscovo"], moscow:["Moscovo"], teera:["Teerão"], toquio:["Tokio"],
-  amsterda:["Amesterdão","Amsterdã"], amsterdam:["Amesterdão","Amsterdã"], hanoi:["Hanói"], cairo:["O Cairo"], kiev:["Kyiv","Quieve"], pequim:["Beijing"], nouakchott:["Nuaquechote"] };
+  amsterda:["Amesterdão","Amsterdã"], amsterdam:["Amesterdão","Amsterdã"], hanoi:["Hanói"], cairo:["O Cairo"], kiev:["Kyiv","Quieve"], pequim:["Beijing"], nouakchott:["Nuaquechote"], burkinafaso:["Burkina"], bahrein:["Bareine","Barém"] };
 const NIV = ["c","r","e","m","l","u"];
 // listas completas (o que não está nelas não vale); as outras aceitam conferência online
 const FECHADAS = new Set(["nota","vizinhos","lusofonia","hispano","sedes","zodiaco","brasileirao","presidentes","capitaisbr","capitais","elementos","africa","constelacoes"]);
@@ -96,6 +96,13 @@ const munis = () => MUNA || (MUNA = (typeof MUNI === "undefined" ? "" : MUNI).sp
 // o que o jogo aprendeu conferindo online (fica neste navegador; entra na lista da pergunta da próxima vez)
 let APR = null; const aprendidas = () => APR || (APR = ler("digAprend4", {}));
 function aprende(id, a){ const m = aprendidas(), l = Array.isArray(m[id]) ? m[id] : (m[id] = []); if (l.length < 300 && !l.some(x => normKey(x[0]) === normKey(a.nome))) { l.push([a.nome, a.tier, a.via || "", 2]); grava("digAprend4", m); } }   // 30/11b: o 4º campo (2) marca "raridade medida pela régua nova"
+/* 27/12 (o quito respondeu Burundi em "Com a letra B: cite um país", deu MÍTICA e o jogo disse que não tinha nada mais fundo):
+   pergunta sem nenhuma ULTRA na lista: as mais raras dela viram ULTRA. Só quando são raras mesmo (MÍTICA ou LENDÁRIA) e poucas (até COROA_MAX e até
+   COROA_FATIA da lista). Se a mais rara é ÉPICA ou menos, a pergunta é fácil e fica como está: resposta óbvia não vira ULTRA.
+   As de palavra ("termina em -ção") ficam de fora: a raridade delas vem de quanto a palavra é usada, e o dicionário tem outras fora da lista. */
+const COROA_MAX = 10, COROA_FATIA = 1/3;
+function coroaRaras(Q){ if (Q.pad) return; const topo = Q.lista.reduce((m, a) => Math.max(m, a.tier), 0); if (topo < 3 || topo > 4) return;
+  const raras = Q.lista.filter(a => a.tier === topo); if (raras.length <= COROA_MAX && raras.length <= Q.lista.length * COROA_FATIA) raras.forEach(a => { a.tier = 5; }); }
 const QCACHE = new Map();
 function getQ(id){
   if (QCACHE.has(id)) return QCACHE.get(id);
@@ -117,6 +124,7 @@ function getQ(id){
     Q = prepara(p, { fechada:!!p.fechada || FECHADAS.has(id), kw });
     if (/^(cidades|mundo)_/.test(id)) Q.tierOnline = 4;   // cidade fora da lista (que já tem as maiores) é rara mesmo. 30/11b: era 5 (ULTRA) sempre; agora é o teto, e as visitas da página podem baixar
   }
+  coroaRaras(Q);
   Q.lista.forEach(a => { const apx = k => Object.prototype.hasOwnProperty.call(APELIDO_EXTRA, k) ? APELIDO_EXTRA[k] : null, ex = apx(a.chaves[0]) || a.chaves.map(apx).find(Boolean);  /* 18/12: "constructor" quebrava "Com a letra C" em inglês */ if (ex) ex.forEach(x => { const k = normKey(x); if (!a.chaves.includes(k)) a.chaves.push(k); }); });   // 30/11
   (aprendidas()[id] || []).forEach(([nome, tier, via, regua]) => {
     if (Q.lista.some(a => a.chaves.includes(normKey(nome))) || achaOutroJeito(nome, Q)) return;   // 24/12: a lista já tem, de outro jeito
