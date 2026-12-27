@@ -212,6 +212,9 @@ faltando ("ir ao cinema" = "Cinema", lista `APOIO`); e o nome da própria pergun
 Nas perguntas "feito com X" (24/12, lista `COM_X`) o X pode faltar: "torta" = "Torta de maçã".
 Nas "Com a letra X" só vale singular/plural e feminino/masculino, pra ninguém trocar a letra com um sinônimo.
 
+Pergunta sem nenhuma ULTRA (27/12, função `coroaRaras`): as mais raras dela viram ULTRA quando são MÍTICAS ou LENDÁRIAS e poucas (até 10 respostas e até 1/3 da lista; `COROA_MAX` e `COROA_FATIA`).
+Vale na hora de montar a pergunta, sem mexer nos arquivos de dados. Perguntas de palavra e perguntas fáceis (a mais rara é ÉPICA) ficam como estão.
+
 Raridade de resposta que não está na lista (24/12, função `tetoObvio`): sai das visitas da página na Wikipédia, mas com teto. Nas perguntas do dia a dia,
 palavra muito usada = COMUM, usada = RARA e o resto no máximo ÉPICA. Em qualquer pergunta, quem é o começo de uma resposta da lista não passa da raridade dela.
 Vale também pras respostas já aprendidas no aparelho do jogador.
