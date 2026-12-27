@@ -188,6 +188,7 @@ O `index.html` agora tem só o HTML das telas. O CSS e o código que ficavam den
 - `dados-mais172.js` (26/12): lote 172 (jogadores do Manchester City, Tottenham, Atlético de Madrid, Dortmund e Ajax).
 - `dados-mais173.js` (26/12): lote 173 (músicas do Raul Seixas, Caetano e Gil, Chico e Djavan, Skank, Paralamas e Charlie Brown Jr.).
 - `dados-mais174.js` (26/12): lote 174 (nomes espanhóis e alemães ou nórdicos, sobrenomes asiáticos e holandeses ou nórdicos).
+- `dados-mais175.js` (26/12): lote 175 (jogadores do Lakers, Bulls e Celtics, de Napoli, Roma e Lazio, de Benfica, Porto e Sporting e de Athletico, Bahia, Sport e Coritiba).
 - Sorteio (20/12, pedido dele: menos "palavra de completar", mais conhecimento): os pesos de verdade ficam em `dados-novas.js`, no `STOP.peso` (curada 0.68, stop 0.09, geo 0.08, cidades 0.04; palavra fácil de completar, família "palavras", tipo "termina em -ção", só 0.015; palavra difícil, família "palavras2", poucas respostas possíveis, 0.05; "com a letra X" de lista específica 0.03; cidades2 0.01) e no `STOP.cota` da Cavada do Dia (5 escritas à mão, 1 "com a letra X", 1 de geografia, nenhuma de palavra).
 - `dados-varredura.js` (14/12): respostas a mais e raridades corrigidas nas perguntas escritas à mão. É só texto fácil de editar
   (`+c Resposta|outro jeito` acrescenta; `>c Resposta` muda a raridade). Explicação no começo do arquivo.
