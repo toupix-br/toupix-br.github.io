@@ -55,7 +55,6 @@ Museu da Cultura Mundial|Museum of World Culture|Cultura Mundial	2Bu
 Museu da Cultura Pop|Museum of Pop Culture|Cultura Pop	2Bu
 Museu da Educação e do Brinquedo|Museum of Education and Toys|Educação e do Brinquedo	3u
 Museu da Eletricidade|Electricity Museum|Eletricidade|Electricity	2Bu
-Museu da Eletricidade do Rio Grande do Sul - MERGS|Eletricidade do Rio Grande do Sul - MERGS	3u
 Museu da Escola Catarinense|Escola Catarinense	3u
 Museu da Escola de Lavra|Museum of Lavra School|Escola de Lavra	3Bu
 Museu da Escrita do Sudoeste|Escrita do Sudoeste	3Bu
@@ -78,7 +77,6 @@ Museu da Guerra da Estónia|Estonian War Museum - General Laidoner Museum|Guerra
 Museu da Guerra de Atenas|Athens War Museum|Guerra de Atenas|Athens War	2Bu
 Museu da História|Museum of history of Khartsyzsk	3Bu
 Museu da História Cultural da Halland|Halland Museum of Cultural History|História Cultural da Halland	3Bu
-Museu da História da Medicina da Associação Paulista de Medicina|História da Medicina da Associação Paulista de Medicina	3u
 Museu da História da Taipa e Coloane|Museum of Taipa and Coloane History|História da Taipa e Coloane	3Bu
 Museu da História do Computador|Computer History Museum|História do Computador|Computer History	2Bu
 Museu da Homossexualidade|Schwules Museum|Homossexualidade|Schwules	2Bu
@@ -174,7 +172,6 @@ Museu da Tecnologia de Viena|Vienna Technical Museum|Tecnologia de Viena|Vienna 
 Museu da Terra de Miranda|Terra de Miranda	3Bu
 Museu da Trindade|Museo de la Trinidad	3Bu
 Museu da Universidade Federal do Pará|Universidade Federal do Pará museum|Universidade Federal do Pará|Federal do Pará museum	3u
-Museu da Universidade Federal do Rio Grande do Sul|Universidade Federal do Rio Grande do Sul	3Bu
 Museu da Uppland|Upplandsmuseet|Uppland	3Bu
 Tibidabo’s Automata Museum|Museu d'Autòmats|Tibidabo’s Automata|d'Autòmats	3u
 Museu da Uva e do Vinho Primo Slomp|Uva e do Vinho Primo Slomp	3u
@@ -192,7 +189,6 @@ Museu de Amesterdão|Amsterdam Museum|Amesterdão|Amsterdam	2Bu
 Museu de Angra do Heroísmo|Angra do Heroísmo	3Bu
 Museu de Antropologia|Museum of Anthropology at UBC	3B
 Museu de Armas da Nação|Armas da Nação	3Bu
-Museu de Armas, Veículos e Máquinas Eduardo André Matarazzo|André Matarazzo Museum of Arms, Vehicles and Machines Eduardo|Armas, Veículos e Máquinas Eduardo André Matarazzo	3Bu
 Museu de Arqueologia Bíblica Paulo Bork|Museum of Biblical Archeology Paulo Bork|Arqueologia Bíblica Paulo Bork	3u
 Museu de Arqueologia D. Diogo de Sousa|D. Diogo de Sousa Museum|Arqueologia D. Diogo de Sousa|D. Diogo de Sousa	3Bu
 Museu de Arqueologia de Alta Montanha|Museum of High Altitude Archaeology|Arqueologia de Alta Montanha	3Bu
@@ -200,11 +196,7 @@ Museu de Arqueologia de Itaipu|Arqueologia de Itaipu	3u
 Museu de Arqueologia de Piatra Neamț|Museum of History and Archaeology of Piatra Neamț|Arqueologia de Piatra Neamț	3Bu
 Museu de Arqueologia de Ponta Grossa|Arqueologia de Ponta Grossa	3u
 Museu de Arqueologia de Xingó|Arqueologia de Xingó	3u
-Museu de Arqueologia e Etnografia do Distrito de Setúbal|Museum of Archeology and Ethnography of the District of Setúbal|Arqueologia e Etnografia do Distrito de Setúbal	3u
-Museu de Arqueologia e Etnologia da Universidade de São Paulo|Museum of Archaeology and Ethnology of the University of São Paulo|Arqueologia e Etnologia da Universidade de São Paulo	3Bu
-Museu de Arqueologia e Etnologia da Universidade Federal da Bahia|Museum of Archeology and Ethnology of the Federal University of Bahia|Arqueologia e Etnologia da Universidade Federal da Bahia	3u
 Museu de Arqueologia e Mosaicos de Şanlıurfa|Şanlıurfa Archaeology and Mosaic Museum|Arqueologia e Mosaicos de Şanlıurfa|Şanlıurfa Archaeology and Mosaic	3Bu
-Museu de Arqueologia e Paleontologia de Araraquara|Arqueologia e Paleontologia de Araraquara	3u
 Museu de Arqueologia Nacional|National Archaeological Museum|Arqueologia Nacional|National Archaeological	3Bu
 Museu de Arte Americana Crystal Bridges|Crystal Bridges Museum of American Art|Arte Americana Crystal Bridges	2Bu
 Museu de Arte A. N. Radishchev|Radishchev Art Museum|Arte A. N. Radishchev|Radishchev Art	3Bu
@@ -216,10 +208,8 @@ Museu de Arte Brauer|Brauer Museum of Art|Arte Brauer	3Bu
 Museu de Arte Chichu|Chichu Art Museum|Arte Chichu|Chichu Art	3Bu
 Museu de Arte Cicládica|Museum of Cycladic Art|Arte Cicládica	2Bu
 Museu de Arte Contemporânea Armando Martins|Arte Contemporânea Armando Martins	3u
-Museu de Arte Contemporânea - Centro Cultural de Belém|Museum of Contemporary Art - Belém Cultural Center|Arte Contemporânea - Centro Cultural de Belém	3u
 Museu de Arte Contemporânea da Bahia|Museum of Contemporary Art of Bahia|Arte Contemporânea da Bahia	3u
 Museu de Arte Contemporânea da Estónia|Contemporary Art Museum of Estonia|Arte Contemporânea da Estónia	3Bu
-Museu de Arte Contemporânea da Universidade de São Paulo|Museum of Contemporary Art of the University of São Paulo|Arte Contemporânea da Universidade de São Paulo	3Bu
 Museu de Arte Contemporânea de Barcelona|Barcelona Museum of Contemporary Art|Arte Contemporânea de Barcelona	2Bu
 Museu de Arte Contemporânea de Campinas|Museu de Arte Contemporânea de Campinas-José Pancetti|Arte Contemporânea de Campinas|Arte Contemporânea de Campinas-José Pancetti	3Bu
 Museu de Arte Contemporânea de Caracas|Contemporary Art Museum of Caracas|Arte Contemporânea de Caracas	3Bu
@@ -289,7 +279,6 @@ Museu de Arte do Rio Grande do Sul Ado Malagoli|Rio Grande do Sul Museum of Art|
 Museu de arte e da história Friburgo|Museum of Art and History|arte e da história Friburgo	3Bu
 Museu de Arte e de Cultura Popular|Arte e de Cultura Popular	3u
 Museu de Arte e História|Musée d’Art et d’Histoire Genève|Arte e História	2Bu
-Museu de Arte e História das Culturas da África Ocidental|Museum of Art and History of West African Cultures|Arte e História das Culturas da África Ocidental	3Bu
 Museu de Arte e História de Arapongas|Arte e História de Arapongas	3u
 Museu de Arte e História de Dreux|Dreux museum of Art and History|Arte e História de Dreux	3u
 Museu de Arte e História de Neuchatel|Musée d'Art et d'Histoire|Arte e História de Neuchatel	3Bu
@@ -337,8 +326,6 @@ Museu de Arte Pierre Chalita|Arte Pierre Chalita	3u
 Museu de Arte Popular|Arte Popular	3Bu
 Museu de Arte Popular da Paraíba|Museum of Popular Arts of Paraíba|Arte Popular da Paraíba	3Bu
 Museu de Arte Pré-colombiana e Indígena|Museum of Pre-Columbian and Indigenous Art|Arte Pré-colombiana e Indígena	3Bu
-Museu de Arte Pré-Histórica e do Sagrado no Vale do Tejo|Arte Pré-Histórica e do Sagrado no Vale do Tejo	3u
-Museu de Arte Profissional Miniatura Henryk Jan Dominiak em Tychy|Arte Profissional Miniatura Henryk Jan Dominiak em Tychy	3Bu
 Museu de Arte Religiosa e Tradicional|Museum of Religious and Traditional Art|Arte Religiosa e Tradicional	3u
 Museu de Arte Sacra|Arte Sacra|Museum of Sacred Art	2B
 Museu de Arte Sacra da Arquidiocese de Curitiba|Arte Sacra da Arquidiocese de Curitiba	3Bu
@@ -440,7 +427,6 @@ Museu de Ciències Naturals de València|Ciències Naturals de València	3Bu
 Museu de Cinema de Xangai|Shanghai Film Museum|Cinema de Xangai|Shanghai Film	3Bu
 Museu de Cluny|Musée de Cluny|Cluny	2Bu
 Museu de Cobre em Legnica|Muzeum Miedzi w Legnicy|Cobre em Legnica	3Bu
-Museu de Comunicação Social Hipólito José da Costa|Comunicação Social Hipólito José da Costa	3Bu
 Museu de Copenhaga|Museum of Copenhagen|Copenhaga	3Bu
 Museu de Cultures del Món|Museo de Culturas del Món|Cultures del Món	3u
 Museu de Curiositats Marineres Roig Toqués|Curiositats Marineres Roig Toqués	3u
@@ -471,7 +457,6 @@ Museu de História da Carolina do Norte|North Carolina Museum of History|Histór
 Museu de História da Cidade de Simferopol|Museum of Simferopol History|História da Cidade de Simferopol	3Bu
 Museu de História da França|Musée de l'Histoire de France|História da França	3Bu
 Museu de História da Medicina|Museum of Medical History, Gothenburg|História da Medicina	3Bu
-Museu de História da Medicina do Rio Grande do Sul|História da Medicina do Rio Grande do Sul	3u
 Museu de História da Religião|Museum of history of religion|História da Religião	3Bu
 Museu de História das Ciências|Musée d'histoire des sciences de la Ville de Genève|História das Ciências	3Bu
 Museu de História de Ajudá|Ouidah Museum of History|História de Ajudá	3Bu
@@ -479,7 +464,6 @@ Museu de História de Barcelona|Museu d'Història de Barcelona|História de Barc
 Museu de História de Seul|Seoul Museum of History|História de Seul	3Bu
 Museu de História do Estado do Pará|State Historical Museum of Pará|História do Estado do Pará	3Bu
 Museu de História do Pantanal|Pantanal History Museum|História do Pantanal|Pantanal History	3u
-Museu de História e Artes do Estado do Rio de Janeiro|História e Artes do Estado do Rio de Janeiro	3Bu
 Museu de História e Tecnologia do Algodão|History and Technology Museum of Algodão|História e Tecnologia do Algodão	3u
 Museu de História Local de Ivankiv|Ivankiv Historical and Local History Museum|História Local de Ivankiv|Ivankiv Historical and Local History	2Bu
 Museu de História Local de Melitopol|Melitopol Museum|História Local de Melitopol|Melitopol	2Bu
@@ -490,9 +474,7 @@ Museu de História Militar de Viena|Heeresgeschichtliches Museum|História Milit
 Museu de História Natural Capão da Imbuia|História Natural Capão da Imbuia	3Bu
 Museu de História Natural da Palestina|Palestine Museum of Natural History|História Natural da Palestina	3Bu
 Museu de História Natural da Universidade de Oslo|Natural History Museum in Oslo|História Natural da Universidade de Oslo	3Bu
-Museu de História Natural da Universidade de Oxford|Oxford University Museum of Natural History|História Natural da Universidade de Oxford	2Bu
 Museu de História Natural da Universidade de Pisa|Natural History Museum of the University of Pisa|História Natural da Universidade de Pisa	3Bu
-Museu de História Natural da Universidade Federal de Alagoas|História Natural da Universidade Federal de Alagoas	3u
 Museu de História Natural de Basileia|Natural History Museum of Basel|História Natural de Basileia	3Bu
 Museu de História Natural de Bielefeld|Naturkunde-Museum Bielefeld|História Natural de Bielefeld	3Bu
 Museu de História Natural de Cleveland|Cleveland Museum of Natural History|História Natural de Cleveland	3Bu
@@ -509,20 +491,15 @@ Museu de História Natural de Sintra|Sintra Natural History Museum|História Nat
 Museu de História Natural de Tring|Natural History Museum at Tring|História Natural de Tring	3Bu
 Museu de História Natural de Utah|Natural History Museum of Utah|História Natural de Utah	3Bu
 Museu de História Natural de Xangai|Shanghai Natural History Museum|História Natural de Xangai|Shanghai Natural History	3Bu
-Museu de História Natural do Condado de Los Angeles|Natural History Museum of Los Angeles County|História Natural do Condado de Los Angeles	2Bu
 Museu de História Natural do Funchal|História Natural do Funchal	3Bu
-Museu de História Natural e Ciência do Novo México|New Mexico Museum of Natural History and Science|História Natural e Ciência do Novo México	3Bu
-Museu de História Natural e da Ciência da Universidade do Porto|Museum of Natural History and Science of the University of Porto|História Natural e da Ciência da Universidade do Porto	3u
 Museu de História Natural Louis Jacques Brunet|História Natural Louis Jacques Brunet	3u
 Museu de História Natural Marinha de Busan|Busan Marine Natural History Museum|História Natural Marinha de Busan|Busan Marine Natural History	3Bu
-Museu de História Natural Princesa Maha Chakri Sirindhorn|Princess Maha Chakri Sirindhorn Natural History Museum|História Natural Princesa Maha Chakri Sirindhorn|Princess Maha Chakri Sirindhorn Natural History	3Bu
 Museu de História Natural Senckenberg|Senckenberg Museum|História Natural Senckenberg|Senckenberg	2Bu
 Museu de História Regional de Nizhny Tagil|Nizhny Tagil Local History Museum|História Regional de Nizhny Tagil|Nizhny Tagil Local History	3Bu
 Museu de Huesca|Museum of Huesca|Huesca	3Bu
 Museu de Ilulissat|Ilulissat Art Museum|Ilulissat|Ilulissat Art	3Bu
 Museu de Imagens do Inconsciente|Imagens do Inconsciente	3Bu
 Museu de Imprensa da Madeira|Madeira Printing Press Museum|Imprensa da Madeira|Madeira Printing Press	3u
-Museu d'Eines del Pagès de Sant Climent de Llobregat|d'Eines del Pagès de Sant Climent de Llobregat	3u
 Museu de Israel|Israel Museum|Israel	1B
 Museu de José Malhoa|José Malhoa Museum|José Malhoa	3Bu
 Museu de Kargul e Pawlak em Lubomierz|Kargul and Pawlak Museum|Kargul e Pawlak em Lubomierz|Kargul and Pawlak	3Bu
@@ -539,7 +516,6 @@ Museu de la Marina|Museo de la Marina|la Marina	3Bu
 Museu de Lamego|Lamego City Museum|Lamego City	3u
 Museu de la Moto de Bassella|Museo de la Moto de Bassella|la Moto de Bassella	3u
 Museu de la Música de Barcelona|Museo de la Música|la Música de Barcelona	3Bu
-Museu de Lanifícios da Universidade da Beira Interior|Wool Museum of University of Beira Interior|Lanifícios da Universidade da Beira Interior	3u
 Museu de la Noguera|la Noguera	3u
 Museu de la Pagesia|la Pagesia	3Bu
 Museu de la Pauma|Museo de la Pauma|la Pauma	3u
@@ -606,7 +582,6 @@ Museu de Olaria	3Bu
 Museu de Operações Especiais e Aerotransportadas|Airborne & Special Operations Museum|Operações Especiais e Aerotransportadas|Airborne & Special Operations	3Bu
 Museu de Óptica da Madeira|Madeira Optics Museum|Óptica da Madeira|Madeira Optics	3u
 Museu de Orsay|Musée d'Orsay|Orsay	1Bu
-Museu de Paleontologia da Universidade Regional do Cariri|Paleontologia da Universidade Regional do Cariri	3Bu
 Museu de Paleontologia de Marília|Paleontologia de Marília	3Bu
 Museu de Paleontologia de Monte Alto|Paleontologia de Monte Alto	3u
 Museu de Pera|Pera Museum|Pera	2Bu
@@ -634,7 +609,6 @@ Museu de São Raimundo|Musée Saint-Raymond|São Raimundo	2Bu
 Museu de São Roque|São Roque	3u
 Museu de Saranate|Sarnath Museum|Saranate|Sarnath	3Bu
 Museu de Saúde Pública Emílio Ribas|Museum of Public Health Emílio Ribas|Saúde Pública Emílio Ribas	3u
-Museu de Sinchon das atrocidades de guerra estadunidenses|Sinchon Museum of American War Atrocities|Sinchon das atrocidades de guerra estadunidenses	3Bu
 Museu de Sóller|Sóller	3Bu
 Museu de Somerset|Museum of Somerset|Somerset	3Bu
 Museu de Sörmland|Sörmland Museum|Sörmland	3Bu
@@ -772,12 +746,10 @@ Museu do Homem Americano|Homem Americano	3B
 Museu do Homem do Sambaqui|Museu Homem do Sambaqui|Homem do Sambaqui	3Bu
 Museu do Humor Cearense|Humor Cearense	3u
 Museu do Índio de Manaus|Índio de Manaus	3u
-Museu do Instituto Histórico e Geográfico de Alagoas|Museum of the Historical and Geographic Institute of Alagoas|Instituto Histórico e Geográfico de Alagoas	3u
 Museu do Instituto Nacional de Bitola|NI Institute and Museum Bitola|Instituto Nacional de Bitola	3Bu
 Museu do Irão Antigo|Museum of Ancient Iran|Irão Antigo	3Bu
 Museu do Lago Malawi|Lake Malawi National Park Museum|Lago Malawi|Malawi National Park Museum	3Bu
 Museu do Lemano|Lake Geneva Museum|Lemano|Geneva Museum	3Bu
-Museu do Lixo da Companhia Melhoramentos da Capital|Lixo da Companhia Melhoramentos da Capital	3u
 Museu do Mankon|Royal Museum of Mankon|Mankon	3Bu
 Museu do Mar|Museum of the Sea	3Bu
 Museu Nacional do Mar|Museu do Mar|Nacional do Mar	3u

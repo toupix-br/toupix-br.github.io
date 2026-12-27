@@ -33,7 +33,7 @@ Sgeir nam Feusgan	3i
 Sgeotasaigh	3i
 SGFC Eagles Maryland	3t
 SG Finnentrop/Bamenohl	3Ot
-S.G. Gallaratese A.S.D.	3Ot
+S.G. Gallaratese A.S.D.	3OtĂ
 SG Germania Wiesbaden	3Ot
 SG Großaspach Sonnenhof|SG Sonnenhof Großaspach	2Ot
 SG Heidelberg-Kirchheim	3Ot
@@ -43,7 +43,7 @@ Sgiath Chùil	3m
 River Sgitheach|Abhainn Sgitheach|Sgitheach	3r
 SGL Arena|WWK Arena	2E
 S Goiás|USS Trumpetfish|Trumpetfish	3N
-Sgonico	3ce
+Sgonico	3ceł
 Sgòr an Lochain Uaine	2m
 Sgòr Dubh	3m
 Sgòr Gaibhre	3m
@@ -59,9 +59,9 @@ SG Post/Süd Regensburg	3Ot
 SG Quelle Fürth	3Ot
 Əsgəran museum|Əsgəran	3u
 's Gravenkasteel	3k
-'s Gravenmoer	3ce
+'s Gravenmoer	3ceţ
 FC 's-Gravenzande|'s-Gravenzande	3t
-'s-Gravenzande	3ce
+'s-Gravenzande	3ceţ
 Sgribhis-bheinn	3m
 SG Rotation Leipzig	3Ot
 SGS Essen	2t
@@ -71,7 +71,7 @@ S Guanabara|USS Dogfish|Dogfish	3N
 An Sgùman	3m
 Sgùman Còinntich	3m
 SG Union Solingen	3Ot
-Sgurgola	3ce
+Sgurgola	3ceł
 An Sgùrr	3m
 Sgùrr a' Bhealaich Dheirg	3m
 Sgurra Bhreac	3m
@@ -87,7 +87,6 @@ Sgùrr Alasdair	2m
 Sgùrr a' Mhadaidh	3m
 Sgùrr a' Mhàim	3m
 Sgùrr a' Mhaoraich	3m
-Sgurr a' Mhaoraich - Sgurr Coire nan Eiricheallach	3m
 Sgùrr a' Mhuilinn	3m
 Sgùrr an Airgid	3m
 Sgùrr an Doire Leathain	3m

@@ -20,15 +20,15 @@ Whale and Sea Science Museum|Whale and Sea Science	3u
 Whaleback Barge 101	3N
 Whaleback Rocks	3i
 Whales of Iceland	3u
-Whaley Bridge	3ce
+Whaley Bridge	3ceİ
 Whaley House	3Bu
-Whalley	3ce
+Whalley	3ceİ
 Whalsay	2i
 Whampoa Military Academy	3U
 Whanaki River|Whanaki	3r
 Whāngae River|Whāngae	3r
 Whangaehu River|Whangaehu	3r
-Whangamata	3c
+Whangamata	3cŦ
 Whangamoa River|Whangamoa	3r
 Whangamōmona River|Whangamōmona	3r
 Whanganui River|Whanganui	2r
@@ -42,7 +42,7 @@ Whangārei Falls|Whangārei	3BC
 Whangarei Steam and Model Railway Club	3u
 HMAS Whang Pu|Whang Pu	3N
 Whanki Museum|Whanki	3Bu
-Whaplode	3ce
+Whaplode	3ceİ
 Whareama River|Whareama	3r
 Whareatea River|Whareatea	3r
 Wharehine River|Wharehine	3r
@@ -55,7 +55,7 @@ Wharite Peak|Wharite	3m
 Wharncliffe Viaduct	3Bo
 Mount Wharton|Wharton	3m
 USS Wharton|Wharton	3N
-Wharton	3cn
+Wharton	3cnƇƨƲ
 Wharton Esherick Studio	3u
 Wharton School|The Wharton School	2U
 Whataroa River|Whataroa	3r
@@ -65,7 +65,7 @@ Whatcom Peak|Whatcom	3m
 Lake Whatcom|Whatcom	3L
 Whatcom Chief	3N
 Whatcom Museum of History and Art	3Bu
-Whately	3cn
+Whately	3cnƇƠ
 Whatitirinui Island|Whatitirinui	3i
 Whau River|Whau	3r
 Wha Wha FC|Wha Wha	3t
@@ -74,21 +74,21 @@ WHDH-TV tower	3T
 Wheal Martyn	3u
 Mount Wheat|Wheat	3m
 Wheat Creek Culvert	3o
-Wheathampstead	3ce
+Wheathampstead	3ceİ
 Wheat Hill	3m
 HMS Wheatland|Wheatland	3N
 USS Wheatland|Wheatland	3N
-Wheatland	3cn
+Wheatland	3cnƇƓ
 Wheatland Ferry	3N
-Wheatley	3ce
+Wheatley	3ceİ
 Wheatley Eyot	3i
-Wheatley Heights	3cn
+Wheatley Heights	3cnƇƫ
 Wheatley Viaduct	3o
 Wheaton Lake|Wheaton	3L
-Wheaton	2cn
-Wheaton Aston	3ce
+Wheaton	2cnƇƣ
+Wheaton Aston	3ceİ
 Wheaton College	3U
-Wheat Ridge	3cn
+Wheat Ridge	3cnƇ
 Wheat Thins	3M
 Wheel Mountain|Wheel	3m
 Wheel	3M
@@ -99,18 +99,17 @@ Mount Wheeler|Wheeler	3m
 Wheeler Island|Wheeler	3i
 Wheeler Islands|Wheeler	3i
 Wheeler Mountain|Wheeler	3m
-Wheeler	3cn
-Wheelersburg	3cn
+Wheeler	3cnƇƲ
+Wheelersburg	3cnƇƬ
 Wheeling University|Wheeling	3U
 Wheeling Island|Wheeling	3i
 USS Wheeling|Wheeling	3N
-Wheeling	3cn
+Wheeling	3cnƇ
 Wheeling Creek	3r
 Wheeling Suspension Bridge|Wheeling Suspension	3Bo
 The Wheelwright museum|Museo del carraio|The Wheelwright	3u
-Wheelwright Museum of the American Indian	3Bu
 Whelan Nunatak	3m
-Wheldrake	3ce
+Wheldrake	3ceİ
 HMS Whelp|Whelp	3N
 Whenuakura River|Whenuakura	3r
 Where bridge|Where	3o
@@ -118,7 +117,7 @@ Whernside	3m
 Whetstone River|Whetstone	3r
 Whetstone Mountain|Whetstone	3m
 USS Whetstone|Whetstone	3N
-Whetstone	3cn
+Whetstone	3cnƇƒ
 Whetter Nunatak	3m
 Mount Whewell|Whewell	3m
 W.H.H. Clayton House	3u
@@ -126,7 +125,7 @@ Which?	3M
 Whicher National Park|Whicher	3BP
 Which Wich?	3M
 Whickham F.C.|Whickham	3Ot
-Whickham	3ce
+Whickham	3ceİ
 Whidbey Island|Whidbey	2i
 USS Whidbey|Whidbey	3N
 USS Whidbey Island|USS Whidbey|Whidbey Island	3N
@@ -137,7 +136,7 @@ Lake Whillans|Whillans	3L
 Mount Whillans|Whillans	3m
 Whiltilla Mountain|Whiltilla	3m
 HMS Whimbrel|Whimbrel	3N
-Whimple	3ce
+Whimple	3ceİ
 Whinlatter	3m
 Whinnimic Falls|Whinnimic	3BC
 Whin Rigg	3m
@@ -147,7 +146,6 @@ Whippany Railway Museum|Whippany Railway	3u
 Whippet	3M
 USS Whippet|Whippet	3N
 USS Whipple|Whipple	2N
-Whipple Cast and Wrought Iron Bowstring Truss Bridge|Whipple Cast and Wrought Iron Bowstring Truss	3Bo
 Whipple Museum of the History of Science	3Bu
 USS Whippoorwill|Whippoorwill	3N
 Whirinaki River|Whirinaki	3r
@@ -163,7 +161,7 @@ Whisbih	3M
 Whiskas	2M
 Whiskey Mountain|Whiskey	3m
 Whiskey Island|Whiskey	3i
-Whiskey Creek	3cn
+Whiskey Creek	3cnƇƖ
 Whiskey Dick Mountain|Whiskey Dick	3m
 Whiskeytown Falls|Whiskeytown	3BC
 Whiskukun Island|Whiskukun	3i
@@ -172,32 +170,33 @@ Mount Whisler|Whisler	3m
 Whisler Island|Whisler	3i
 Whisnant Nunatak	3m
 Whispering Falls|Whispering	3C
-Whispering Pines	3cn
+Whispering Pines	3cnƇƦ
 Whisps	3M
 Montanha Whistler|Whistler Mountain|Whistler	2m
 Whistler River|Whistler	3r
 Whistler Mountain|Whistler	3m
 USS Whistler|Whistler	3N
+Whistler	3Ė
 Whistler Nunatak	3m
 The Whistlers	3m
 Kirklees Light Railway|Whistlestop Valley	3Bu
 Whistling Cay	3i
-Whiston	3ce
+Whiston	3ceİ
 Whitacre College of Engineering	3U
 Whitacre Tower	3ABT
 Whitaker Mountain|Whitaker	3m
 HMS Whitaker|Whitaker	3N
-Whitaker	3cn
-Whitburn	3ce
+Whitaker	3cnƇƯ
+Whitburn	3ceİ
 HMCS Whitby|Whitby	3N
 Whitby Museum|Whitby	3u
 HMS Whitby|Whitby	3N
-Whitby	3ce
+Whitby	3ceİ
 Abadia de Whitby|Whitby Abbey	2Bu
 Whitby Swing Bridge|Whitby Swing	3o
-Whitby Town F.C.|Whitby Town	3Ot
+Whitby Town F.C.|Whitby Town	3Otā
 Whitchurch Bridge|Whitchurch	3o
-Whitchurch	2ce
+Whitchurch	2ceİ
 Whitchurch Silk Mill	3u
 Whitchurch United F.C.|Whitchurch United	3Ot
 Mount Whitcombe|Whitcombe	3m
@@ -205,13 +204,13 @@ Whitcombe River|Whitcombe	3r
 Whitcombe Church|Whitcombe	3g
 Whitcoulls	3M
 Deserto Branco|White Desert|Branco|White	2BP
-White Castle|White	2Bckn
-White River|White	1cfnr
+White Castle|White	2BcknƇƟ
+White River|White	1cfnrƇƍƒ
 Rio White|White River|White	2r
 Ilha White|White Island|White	3i
 White Island|White	2i
 Ilha Branca|White Island|White	3Ii
-White Bridge|White	2Bco
+White Bridge|White	2Bcoċ
 Mount White|White	3m
 White Mountain|White	2m
 White Lake|White	3L
@@ -221,10 +220,10 @@ White Abbey	3g
 Whiteadder Water	3r
 USCGC White Alder|White Alder	3N
 Mount Whiteaves|Whiteaves	3m
-White Bear Lake|White Bear	3Lcn
+White Bear Lake|White Bear	3LcnƇ
 White Bear	3N
 White Berel|Aq Berel	3r
-White Bluff	3cn
+White Bluff	3cnƇƱ
 White Bridge, Kutaisi	3o
 White Bridge, Stonehaven	3o
 White Butte	3m
@@ -237,19 +236,18 @@ White Carniola Museum in Metlika	3u
 White Cart Bridge|White Cart	3Bo
 White Cart Water	3r
 White Cay	3i
-White Center	3cn
+White Center	3cnƇƵ
 Whitechapel Gallery	3Bu
 White Chuck Mountain|White Chuck	3m
 White Chuck Cinder Cone	3mv
 White Church, Iași	3g
 White Church, Karan	3g
 White City FC|White City Woodville|White City	3t
-White City	2cn
+White City	2cnĖƇƖƮƳ
 Whiteclay Lake|Whiteclay	3L
 White Clay Creek Presbyterian Church|White Clay Creek Presbyterian	3g
-Whitecliffe University of Applied Sciences	3U
 White Cloud Island|White Cloud	3i
-White Cloud	3cn
+White Cloud	3cnƇƢ
 White Cloud Peak 1	3m
 White Cloud Peak 10	3m
 White Cloud Peak 2	3m
@@ -263,9 +261,9 @@ White Cloud Peak 9	3m
 White Community Memorial Chapel	3g
 The White Company	3m
 White Coomb	3m
-Whitecourt	3cn
+Whitecourt	3cnĖ
 White Covered Bridge|White Covered	3o
-White Craig	3cem
+White Craig	3cemİ
 Whitecrow Mountain|Whitecrow	3m
 White Crown Mountain|White Crown	3m
 White Dacha	3Bu
@@ -283,37 +281,36 @@ Whiteface Mountain|Whiteface	3m
 Mount Whiteface|Whiteface	3m
 White Factory	3Bu
 Whitefield Castle|Whitefield	3Bk
-Whitefield	2cen
+Whitefield	2cenİƇ
 Whitefield's Tabernacle, Kingswood	3g
 Whitefield's Tabernacle, Moorfields	3g
-Whitefield's Tabernacle, Tottenham Court Road	3g
 Whitefin sailing yacht	3N
 Whitefish Lake|Whitefish	3L
 Whitefish Island|Whitefish	3i
 USS Whitefish|Whitefish	3N
-Whitefish	3cn
-Whitefish Bay	3Ncn
+Whitefish	3cnƇ
+Whitefish Bay	3NcnƇƶ
 Whitefish Creek Bridge|Bridge No. 3355-Kathio Township|Whitefish Creek	3o
 Mount White-Fraser|White-Fraser	3m
 Whitefriars Bridge|Whitefriars	3o
 Whitefriar Street Carmelite Church|Whitefriar Street Carmelite	3Bg
-Whitegate	3ce
+Whitegate	3ceĽ
 White guard and Lotta sister exhibition	3u
 Palácio de Whitehall|Palace of Whitehall|Whitehall	1Bk
 HMS Whitehall|Whitehall	3N
-Whitehall	1cnu
+Whitehall	1cnuƇƑƛƢƫƶ
 USS Whitehall|Whitehall	3N
 Whitehall Building Annex	3AT
-Whitehall Township	3cn
-Whitehaven	3cen
+Whitehall Township	3cnƇ
+Whitehaven	3cenİƇƯ
 Whitehawk F.C.|Whitehawk	3Ot
 White Head Island|White Head|Whitehead	3i
-Whitehead	3ce
+Whitehead	3ceİ
 Whitehead Eagles F.C.|Whitehead Eagles	3t
 Whitehead Memorial Museum|Whitehead Memorial	3u
 White Head Tower in Stargard	3BT
 White Hill	3m
-Whitehills	3ce
+Whitehills	3ceİ
 Whitehill Welfare Football Club|Whitehill Welfare F.C.|Whitehill Welfare	3Ot
 MV White Holly|White Holly	3N
 Whitehorn Mountain|Whitehorn	3m
@@ -321,23 +318,23 @@ Whitehorn	3m
 Whitehorse Mountain|Whitehorse	3m
 White Horse Bridge|White Horse	3Bo
 White Horse Island|White Horse	3i
-White Horse	2u
+White Horse	2uĖƇƨ
 Whitehorse Falls|Whitehorse	3C
 White Horse Bluff	3m
 Whitehorse Creek	3r
 Casa Branca|White House	1c
 Whitehouse Mountain|Whitehouse	3m
-White House	2cn
+White House	2cnƇƬƱƲ
 White House Black Market	3M
 White House in Łazienki	3Bk
 White House of Choghtu Khong Tayiji	3k
 White House of the Confederacy	3Bu
-Whitehouse Station	3cn
+Whitehouse Station	3cnƇƨ
 Gabinete de Visitantes da Casa Branca|White House Visitors Office	3Bu
 USS Whitehurst|Whitehurst	3N
-White Island Shores	3cn
+White Island Shores	3cnƇƠ
 The White Knight	3Ot
-Whiteland	3cn
+Whiteland	3cnƇƜ
 White-Landspitze	3m
 Whiteless Pike	3m
 White Lick Creek	3r
@@ -346,22 +343,22 @@ USCGC White Lupine|White Lupine	3N
 White Lyne	3r
 White Main	2r
 White Man Mountain|White Man	3m
-Whiteman Air Force Base	3cn
+Whiteman Air Force Base	3cnƇƤ
 Whitemans Pond	3L
 USS White Marsh|White Marsh	3N
-White Marsh	3cn
-Whitemarsh Island	3cn
-White Meadow Lake	3cn
+White Marsh	3cnƇơ
+Whitemarsh Island	3cnƇƗ
+White Meadow Lake	3cnƇƨ
 White Mill	3u
 White Minaret	3BT
 White Mountain Peak|White Mountain	3m
 White Mountain Central Railroad	3Bu
-White Mountain Lake	3cn
+White Mountain Lake	3cnƇƒ
 White Mountains National Park|White Mountains	3BP
 Whitemouth River|Whitemouth	3r
 Whitemud River|Whitemud	3r
 White Nunataks	3m
-White Oak	2cn
+White Oak	2cnƇƯƲ
 White Oak Bayou	3r
 White Oak Conservation	3Bu
 Whiteoak Creek Falls|Whiteoak Creek	3BC
@@ -370,27 +367,27 @@ Whiteout Nunataks	3m
 White Owl	3M
 White Pagoda	3BT
 White Pagoda Temple	3T
-Whiteparish	3ce
+Whiteparish	3ceİ
 White Peaks	3m
 SY A|White Pearl	2N
 White Picacho	3m
-White Pigeon	3cn
+White Pigeon	3cnƇƢ
 USCGC White Pine|White Pine	3N
-White Pine	3cn
+White Pine	3cnƇƱ
 USS White Plains|White Plains	3N
-White Plains	2cn
+White Plains	2cnƇƦ
 White-Pool House	3u
 White Purl	3N
 White Pyramid	3m
 White Rapid	3C
-Rio Branco|Branco River|Branco|White River	2rs
+Rio Branco|Branco River|Branco|White River	2rsƈ
 White River Bridge|White River	3Bo
 USS White River|USS White|White River	3N
 White River Bridge at Elkins	3o
-White River Junction	3cn
+White River Junction	3cnƇ
 White River Valley Museum|White River Valley	3u
 White Rock Lake|White Rock	3L
-White Rock	2cmn
+White Rock	2cmnċĖƇƩ
 White Rock River|White Rock	3r
 White Rock Forge Covered Bridge|White Rock Forge Covered	3o
 White Rose Bridge|White Rose	3Bo
@@ -403,17 +400,17 @@ Whites Bridge|Whites	3o
 Whitesaddle Mountain|Whitesaddle	3m
 USCGC White Sage|White Sage	3N
 White Salmon River|White Salmon	3r
-White Salmon	3cn
+White Salmon	3cnƇƵ
 Whitesand River|Whitesand	3r
 Whitesand Lake|Whitesand	3L
 Parque Nacional de White Sands|White Sands National Park|White Sands	2BP
 USS White Sands|White Sands	3N
-White Sands	3cn
+White Sands	3cnƇƩ
 White Sands National Monument Visitor Center|White Sands Visitor Center	3u
-Whitesboro	2cn
-Whitesboro-Burleigh	3cn
-Whitesburg	3cn
-White Settlement	3cn
+Whitesboro	2cnƇƐƨƫƲ
+Whitesboro-Burleigh	3cnƇƨ
+Whitesburg	3cnƇƞ
+White Settlement	3cnƇƲ
 Rio Whiteshell|Whiteshell River|Whiteshell	3r
 Whiteshield Mountain|Whiteshield	3m
 Whites Hill	3m
@@ -427,10 +424,10 @@ White Spot	3M
 White Star Lauwe	3Ot
 White Star Wanderers F.C.|White Star Wanderers	3t
 Whitestone River|Whitestone	3r
-Whitestone	3cn
+Whitestone	3cnƇ
 The White Stork Museum in Kłopot	3u
-Whitestown	3cn
-White Sulphur Springs	3cn
+Whitestown	3cnƇƜ
+White Sulphur Springs	3cnƇ
 USCGC White Sumac|White Sumac	3N
 White Swallow	3N
 White Swan	3Bo
@@ -445,53 +442,53 @@ White Tower in Gdańsk	3BT
 White Tower, Velikiy Novgorod	3T
 White Trinity Church|White Trinity	3g
 White Umfolozi River|White Umfolozi	3r
-Whiteville	3cn
+Whiteville	3cnƇƦƱ
 White Vistula	3r
 Rio Volta Branco|White Volta|Volta Branco	2r
-White Waltham	3ce
+White Waltham	3ceİ
 River Whitewater|Whitewater	3r
 Rio Whitewater|Whitewater River|Whitewater	3r
 Whitewater Lake|Whitewater	3L
-Whitewater	3cn
+Whitewater	3cnƇƶ
 Whitewater Baldy	3m
 Whitewhale Bastion	3m
 White Witch of Rose Hall	3Bu
-Whitewright	3cn
+Whitewright	3cnƇƲ
 Whitfell	3m
-Whitfield	3cn
+Whitfield	3cnƇƖƯ
 Mount Whitford|Whitford	3m
-Whitford	3ce
+Whitford	3ceİ
 Isle of Whithorn Castle|Whithorn Castle|Isle of Whithorn	3k
-Whitianga	3c
+Whitianga	3cŦ
 Mount Whiting|Whiting	3m
 Whiting Peak|Whiting	3m
 HMS Whiting|Whiting	2N
 USS Whiting|Whiting	3N
-Whiting	3cn
+Whiting	3cnƇƜƶ
 Whiting Rocks	3i
-Whitinsville	3cn
-Whitland	3ce
+Whitinsville	3cnƇƠ
+Whitland	3ceİ
 Whitletts Victoria F.C.|Whitletts Victoria	3Ot
 HMS Whitley|Whitley	3N
 USS Whitley|Whitley	3N
-Whitley	3ce
+Whitley	3ceİ
 Whitley Bay F.C.|Whitley Bay	3Ot
-Whitley Bay	3ce
-Whitley City	3cn
+Whitley Bay	3ceİ
+Whitley City	3cnƇƞ
 Whitley Neill Gin	3M
 Whitlock	3M
 Whitlock Island|Whitlock	3i
 USS Whitman|Whitman	3N
-Whitman	3cn
+Whitman	3cnƇƠ
 Whitmill Nunatak	3m
-Whitmire	3cn
+Whitmire	3cnƇư
 Whitmore Hall	3Bu
-Whitmore Lake	3cn
-Whitmore Village	3cn
+Whitmore Lake	3cnƇƢ
+Whitmore Village	3cnƇƘ
 Whitney Peak|Whitney	3m
 Whitney Island|Whitney	3i
 USS Whitney|Whitney	3N
-Whitney	3cn
+Whitney	3cnƇƲ
 Whitney Museum of American Art	2Bu
 Whitney-on-Wye toll bridge|Whitney-on-Wye toll	3o
 Whitney Plantation Historic District	3Bu
@@ -500,7 +497,7 @@ Whit Rock	3i
 Whitrope Siding	3u
 HMS Whitshed|Whitshed	3N
 Torre Whitslaid|Whitslaid Tower	3Bk
-Whitstable	3ce
+Whitstable	3ceİ
 Whitstable Museum and Gallery	3u
 Whitstable Town F.C.|Whitstable Town	3Ot
 Whitsunday Islands|Whitsunday	2i
@@ -510,22 +507,22 @@ Whittard of Chelsea	3M
 Whitten Peak|Whitten	3m
 Mount Whittier|Whittier	3m
 Whittier Bridge|Whittier	3o
-Whittier	3cn
+Whittier	3cnƇ
 Torre Whittingehame|Whittingehame Tower	3Bk
-Whittingham	3cen
+Whittingham	3cenİƇƨ
 Whittington Castle|Whittington	3Bk
-Whittington	3ce
-Whittlesea	3cf
+Whittington	3ceİ
+Whittlesea	3cfƍ
 Whittlesey Museum|Whittlesey	3u
-Whittlesey	3ce
-Whittlesford	3ce
+Whittlesey	3ceİ
+Whittlesford	3ceİ
 Lac Whitton|Whitton	3L
-Whitton	3ce
+Whitton	3ceİ
 Whitton United F.C.|Whitton United	3Ot
-Whitwell	3cen
+Whitwell	3cenİƇƱ
 Whitwick Castle|Whitwick	3Bk
 Whitworth University|Whitworth	3U
-Whitworth	3ce
+Whitworth	3ceİ
 Whitworth Art Gallery	3Bu
 Wholdaia Lake|Wholdaia	3L
 The Whole Bowl	3M
@@ -546,5 +543,5 @@ Mount Whymper|Whymper	3m
 Mount Whyte|Whyte	3m
 Whyte Museum|Whyte	3Bu
 Whyte River|Whyte	3r
-Whyteleafe F.C.|Whyteleafe	3Ot
-Whyteleafe	3ce
+Whyteleafe F.C.|Whyteleafe	3Otā
+Whyteleafe	3ceİ

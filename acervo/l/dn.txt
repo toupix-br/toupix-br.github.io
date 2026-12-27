@@ -2,10 +2,10 @@ DN-1	3N
 DNA Tower	3BT
 Dnepr Mogilev|FC Dnepr Mogilev	2O
 FK Dnepr-Mogilev|Dnepr-Mogilev	3Ot
-Dneprovka	3ce
-Dneprovskaya	3ce
+Dneprovka	3ceƅ
+Dneprovskaya	3ceŲ
 FC Dnepr Smolensk|Dnepr Smolensk	3Ot
-Dnestrovsc	3ce
+Dnestrovsc	3ceŔ
 Dniaprec	3r
 FC Dniapro Rahačoŭ|Dniapro Rahačoŭ	3Ot
 Dniaproŭska-Brahinskaje	3L
@@ -27,22 +27,18 @@ FC Dnipro-75|Dnipro-75	3t
 Dnipro Arena	2E
 Dnipro Art Museum|Dnipro Art	3Bu
 FC Dnipro Cherkasy|Dnipro Cherkasy	3t
-FC Dnipro Dnipropetrovsk Reserves and Youth Team|Dnipro Dnipropetrovsk Reserves and Youth Team	3Ot
-Dnipro Institute of Infrastructure and Transport	3U
-Dnipropetrovsk Folk Museum of Police History	3u
-Dniprorudne	3ce
+Dniprorudne	3ceƅ
 Dnipro State Agrarian University|Dnipro State Agrarian	3U
 Dnipro State Financial Academy	3U
 Dnipro State Medical University|Dnipro State Medical	3U
-Dnipro State University of Internal Affairs	3U
 Dnipro University of Technology	3U
-Dniprovka	3ce
+Dniprovka	3ceƅ
 Dniprovsky State Technical University|Dniprovsky State Technical	3U
-Dnipryany	3ce
+Dnipryany	3ceƅ
 FC Dnister Zalishchyky|Dnister Zalishchyky	3Ot
 FC Dnistrovets Bilhorod-Dnistrovskyi|Dnistrovets Bilhorod-Dnistrovskyi	3Ot
 DNK	3M
-Dno	3ce
+Dno	3ceŲ
 DNS	3M
 DNŠ Prevalje	3Ot
 DNŠ Primorje	3Ot

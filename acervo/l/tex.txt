@@ -2,19 +2,18 @@ Texa|Texa - Teugsa	3i
 Texaco	2M
 Texaco Center	3ABT
 Texada Island|Texada	3i
-Texalpan de Abajo	3cn
-Texalpan de Arriba	3cn
-Texan de Palomeque	3cn
-Texanna	3cn
+Texalpan de Abajo	3cnŜ
+Texalpan de Arriba	3cnŜ
+Texan de Palomeque	3cnŜ
+Texanna	3cnƇƭ
 Texan schooner Independence	3N
 Texan schooner Invincible	3N
 Texan schooner Zavala	3N
-Texarkana	3cn
+Texarkana	3cnƇ
 USS Texas|Texas	2N
 Texas Air Museum|Texas Air	3u
 Texas Air & Space Museum|Texas Air & Space	3u
 Universidade Texas A&M|Texas A&M University|Texas A&M	2U
-Texas A&M College of Agriculture and Life Sciences	3U
 Texas A&M College of Architecture	3U
 Texas A&M College of Science	3U
 Texas A&M Health Science Center	3U
@@ -27,7 +26,7 @@ Texas A&M University–Kingsville	3U
 Texas A&M University–San Antonio	3U
 Texas A&M University–Victoria	3U
 Texas Christian University|Texas Christian	2U
-Texas City	3cn
+Texas City	3cnƇ
 Texas Clipper	3N
 Texas Cowboy Hall of Fame	3u
 Texas de Brazil	3M
@@ -49,9 +48,6 @@ Universidade Estadual do Texas|Texas State University|Estadual do Texas|Texas St
 Texas State Railroad	3Bu
 Texas Station	3ABT
 Universidade de Tecnologia do Texas|Texas Tech University|Tecnologia do Texas|Texas Tech	2U
-Texas Tech University College of Arts & Sciences	3U
-Texas Tech University Health Sciences Center	3U
-Texas Tech University Health Sciences Center Amarillo Campus	3U
 Texas Toast	3M
 Texas Transportation Museum|Texas Transportation	3u
 Texas United	3t
@@ -59,35 +55,35 @@ Texas Wendish Heritage Museum|Texas Wendish Heritage	3Bu
 Texas Wesleyan University|Texas Wesleyan	3U
 Texas White House|LBJ Ranch House	3u
 Texas Woman's University|Texas Woman's	3U
-Texca	3cn
-Texcaco	3cn
-Texcala	3cn
-Texcalapa de Juárez	3cn
-Texcaltepec	3cn
-Texcaltic	3cn
-Texcaltitán Xoteapan (Texcaltitán)	3cn
-Texcaltitlán	3cn
-Texcalyacac	3cn
-Texcapa	3cn
-Texcapilla	3cn
-Texcatepec	3cn
-Texcatitlán	3cn
+Texca	3cnŜ
+Texcaco	3cnŜ
+Texcala	3cnŜ
+Texcalapa de Juárez	3cnŜ
+Texcaltepec	3cnŜ
+Texcaltic	3cnŜ
+Texcaltitán Xoteapan (Texcaltitán)	3cnŜ
+Texcaltitlán	3cnŜ
+Texcalyacac	3cnŜ
+Texcapa	3cnŜ
+Texcapilla	3cnŜ
+Texcatepec	3cnŜ
+Texcatitlán	3cnŜ
 Lago de Texcoco|Lake Texcocan|Texcoco|Texcocan	2L
 Texcoco de Mora	3cn
 Texel	3i
 Texelspitze	3m
 Texelstroom	3N
-Texhuacán	3cn
-Texico	3cn
-Texíguat	3c
+Texhuacán	3cnŜ
+Texico	3cnƇƩ
+Texíguat	3cĸ
 Texila American University Zambia	3U
-Texin	3cn
-Texistepec	3cn
-Texistepeque	3c
+Texin	3cnŜ
+Texistepec	3cnŜ
+Texistepeque	3cŻ
 Texmar United	3t
-Texmelucan	3cn
-Texmola	3cn
-Texocoyohuac	3cn
+Texmelucan	3cnŜ
+Texmola	3cnŜ
+Texocoyohuac	3cnŜ
 Lake Texoma|Texoma	3L
 Texoma FC|Texoma	3t
 TextielMuseum	3Bu

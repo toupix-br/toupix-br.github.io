@@ -12,8 +12,8 @@ Italian monitor Alfredo Cappellini|RN Alfredo Cappellini	3N
 Alfredo Oriani|RN Alfredo Oriani	3N
 Alpino|RN Alpino	2N
 Alvise Da Mosto|RN Alvise Da Mosto	3N
-Amalfi|RN Amalfi	2Ns
-Ambra|RN Ambra	2Ncer
+Amalfi|RN Amalfi	2Nsğł
+Ambra|RN Ambra	2Ncerł
 Ammiraglio Cagni|RN Ammiraglio Cagni	3N
 Ammiraglio Caracciolo|RN Ammiraglio Caracciolo	3N
 Ammiraglio di Saint Bon|RN Ammiraglio di Saint Bon	3N
@@ -36,7 +36,7 @@ Aradam|RN Aradam	3N
 Archimède|RN Archimede	2N
 Ardito|RN Ardito	3N
 Argento|RN Argento	3N
-Argo|RN Argo	1cfmn
+Argo|RN Argo	1cfmnŵƇƐ
 Argonauta|RN Argonauta	2N
 Artigliere|RN Artigliere	2N
 Ascaro|RN Ascaro	3N
@@ -47,8 +47,8 @@ Italian destroyer Audace|RN Audace	3N
 Augusto Riboty|RN Augusto Riboty	3N
 Aviere|RN Aviere	2Nr
 Avorio|RN Avorio	3N
-Axum|RN Axum	3N
-Baleno|RN Baleno	2MNac
+Axum|RN Axum	3NĬ
+Baleno|RN Baleno	2MNacŪ
 Balilla|RN Balilla	3N
 Barbarigo|RN Barbarigo	3N
 Bartolomeo Colleoni|RN Bartolomeo Colleoni	3N
@@ -62,13 +62,13 @@ Bombardiere|RN Bombardiere	3N
 Borea|RN Borea	3N
 Brin|RN Brin	3N
 Bronzo|RN Bronzo	3N
-Calatafimi|RN Calatafimi	3Nce
+Calatafimi|RN Calatafimi	3Nceł
 Capitano Tarantini|RN Capitano Tarantini	3N
 Carabiniere|RN Carabiniere	2N
 Caracciolo|RN Caracciolo	3N
 Carlo Alberto Racchia|RN Carlo Alberto Racchia	3N
 Carlo Mirabello|RN Carlo Mirabello	3N
-Castelfidardo|RN Castelfidardo	2Nce
+Castelfidardo|RN Castelfidardo	2Nceł
 Cesare Battisti|RN Cesare Battisti	3N
 Cesare Rossarol|RN Cesare Rossarol	3N
 Ciro Menotti|RN Ciro Menotti	3N
@@ -100,7 +100,7 @@ Enrico Tazzoli|RN Enrico Tazzoli	3N
 Enrico Toti|RN Enrico Toti	3N
 Ermanno Carlotto|RN Ermanno Carlotto	3N
 R-net	3M
-Etna|Mount Etna|RN Etna	1Ncnr
+Etna|Mount Etna|RN Etna	1NcnrƇƬƯ
 Italian corvette Etna|RN Etna	3N
 Euridice|RN Euridice	3N
 Evangelista Torricelli|RN Evangelista Torricelli	3N
@@ -137,7 +137,7 @@ Fratelli Bandiera|RN Fratelli Bandiera	3N
 Freccia|RN Freccia	3N
 Fulminante|RN Fulminante	3N
 Fulmine|RN Fulmine	3N
-Gaeta|RN Gaeta	3Nce
+Gaeta|RN Gaeta	3Nceł
 Galatea|RN Galatea	3N
 Galileo Ferraris|RN Galileo Ferraris	3N
 Garibaldino|RN Garibaldino	3N
@@ -157,7 +157,7 @@ Giuseppe La Farina|RN Giuseppe La Farina	3N
 Goffredo Mameli|RN Goffredo Mameli	3N
 Gondar|RN Gondar	3N
 Gorgo|RN Gorgo	3N
-Gorizia|RN Gorizia	3Nce
+Gorizia|RN Gorizia	3Nceł
 Governolo|RN Governolo	3N
 Granatiere|RN Granatiere	2N
 Guglielmo Marconi|RN Guglielmo Marconi	2N
@@ -191,9 +191,9 @@ RNLB The Oddfellows	3N
 Legionario|RN Legionario	3N
 Leonardo da Vinci|RN Leonardo da Vinci	2N
 Leone Pancaldo|RN Leone Pancaldo	3N
-Lepanto|RN Lepanto	2Nan
+Lepanto|RN Lepanto	2NanŪƇƑ
 Libeccio|RN Libeccio	3N
-Lombardia|RN Lombardia	3Ncn
+Lombardia|RN Lombardia	3NcnŜ
 Lorenzo Marcello|RN Lorenzo Marcello	3N
 Luca Tarigo|RN Luca Tarigo	3N
 Luciano Manara|RN Luciano Manara	3N
@@ -209,7 +209,7 @@ Maria Adelaide|RN Maria Adelaide	3N
 Italian ironclad Messina|RN Messina	3N
 Michele Bianchi|RN Michele Bianchi	3N
 Mitragliere|RN Mitragliere	3N
-Monzambano|RN Monzambano	2Nce
+Monzambano|RN Monzambano	2Nceł
 Murena|RN Murena	3N
 N 1|RN N 1	3N
 N 2|RN N 2	3N
@@ -238,7 +238,7 @@ Pietro Calvi|RN Pietro Calvi	3N
 Pietro Micca|RN Pietro Micca	3N
 Pisa|RN Pisa	2Nr
 Platino|RN Platino	3N
-Pola|RN Pola	2MNacr
+Pola|RN Pola	2MNacrŪ
 Porfido|RN Porfido	3N
 Italian ironclad Principe di Carignano|RN Principe di Carignano	3N
 Puglia|RN Puglia	3N
@@ -248,7 +248,7 @@ Re Galantuomo|RN Re Galantuomo	3N
 Reginaldo Giuliani|RN Reginaldo Giuliani	3N
 Regina Margherita|RN Regina Margherita	3N
 Re Umberto|RN Re Umberto	3N
-Roma|RN Roma	1Nenr
+Roma|RN Roma	1NenrċŰƇƲ
 Romolo|RN Romolo	3N
 Rubino|RN Rubino	3N
 Ruggiero di Lauria|RN Ruggiero di Lauria	3N
@@ -256,9 +256,9 @@ Ruggiero Settimo|RN Ruggiero Settimo	3N
 Saetta|RN Saetta	3N
 Salpa|RN Salpa	3N
 Italian cruiser San Giorgio|RN San Giorgio	3N
-San Giovanni|RN San Giovanni	2Nce
+San Giovanni|RN San Giovanni	2Nceł
 Italian cruiser San Marco|RN San Marco	3N
-San Martino|RN San Martino	1BNcegi
+San Martino|RN San Martino	1BNcegił
 Santorre Santarosa|RN Santorre Santarosa	3N
 Sardegna|RN Sardegna	3N
 Scirè|RN Scirè	3N
@@ -274,10 +274,10 @@ Tembien|RN Tembien	3N
 Terribile|RN Terribile	3N
 Tito Speri|RN Tito Speri	3N
 Torricelli|RN Torricelli	3N
-Trento|RN Trento	2Nace
+Trento|RN Trento	2NaceŪ
 Tricheco|RN Tricheco	3N
 Trieste|RN Trieste	2N
-Tripoli|RN Tripoli	2Nen
+Tripoli|RN Tripoli	2NenƇƙ
 Tritone|RN Tritone	3N
 Tukery|RN Tukery	3N
 Turbine|RN Turbine	3N
@@ -298,7 +298,7 @@ Vincenzo Gioberti|RN Vincenzo Gioberti	3N
 Vincenzo Giordano Orsini|RN Vincenzo Giordano Orsini	3N
 Vittorio Alfieri|RN Vittorio Alfieri	3N
 Vittorio Emanuele|RN Vittorio Emanuele	3N
-Vittorio Veneto|RN Vittorio Veneto	2Nce
+Vittorio Veneto|RN Vittorio Veneto	2Nceł
 Volframio|RN Volframio	3N
 Zaffiro|RN Zaffiro	3N
 Zeffiro|RN Zeffiro	2N

@@ -2,7 +2,7 @@ K-S 14 U cihelny casemate	3Bu
 KS-411 Orenburg|Orenburg	3N
 K-S 5 U potoka casemate	3Bu
 KS Ada Velipojë|K.FAda Velipojë	3Ot
-Ksamil	3ce
+Ksamil	3ceĆ
 Ksamil Islets	2i
 'Ksan	3u
 Ksani	2r
@@ -14,7 +14,7 @@ Ksar El Kebir	3cf
 Ksar Hellal	3cf
 Palácio de Ksar Said|Ksar Said Palace|Ksar Said	3Bk
 Ksawerów Palace|Ksawerów	3k
-Ksawerów	3ce
+Ksawerów	3ceŬ
 KS Burreli	3Ot
 KSB West Sumbawa	3t
 KS Bylis Ballsh	2O
@@ -41,17 +41,17 @@ KSF Zielona Góra	3Ot
 KS Gramozi Ersekë	3Ot
 Ksharsky Istok	3r
 Kshen	3r
-Kshenskiy	3ce
+Kshenskiy	3ceŲ
 Kshtut	3r
 Kshuk	3r
 Książ|Książ Castle and park complex	2Bk
 Książęca Tower in Tarnów	3T
-Książenice	3ce
-Książki	3ce
-Książ Wielkopolski	3ce
-Ksibet el Mediouni	3cf
-Księżomierz	3ce
-Księżpol	3ce
+Książenice	3ceŬ
+Książki	3ceŬ
+Książ Wielkopolski	3ceŬ
+Ksibet el Mediouni	3cfƂ
+Księżomierz	3ceŬ
+Księżpol	3ceŬ
 KS Iliria	3Ot
 KS Inter Banten	3t
 K. Sint-Niklase S.K.E.	3Ot
@@ -70,8 +70,8 @@ KSK Ronse	3Ot
 KSK Tambun Tulang FC|KSK Tambun Tulang	3t
 K.S.K. Tongeren	3Ot
 KSK Vigri Tallinn	3t
-Kışlak	3ac
-Kışlaköy	3ac
+Kışlak	3acƃ
+Kışlaköy	3acƃ
 Lechia Gdańsk|KS Lechia Gdańsk	1O
 KS Lublinianka	3Ot
 KS Lushnja	2Ot
@@ -92,7 +92,7 @@ KSS Klaipėda	3t
 K. Stade Leuven	3Ot
 KS Tekstilisti Stalin Yzberisht	3Ot
 KS Tiga Naga	3t
-Kstovo	3ce
+Kstovo	3ceŲ
 K Street Bridge|K Street	3o
 KS Turbina	3Ot
 Ksudach	2m

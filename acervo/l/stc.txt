@@ -30,7 +30,6 @@ St. Catherine church in Toruń	3g
 St. Catherine Junior College	3U
 St. Catherine of Alexandria Church|St. Catherine of Alexandria	3g
 St. Catherine of Genoa's Church|St. Catherine of Genoa's	3g
-St. Catherine of Ricci Cathedral, Guantánamo	3Bg
 St. Catherine of Siena Church and School	3g
 St Catherine of Siena Church, Cocking	3g
 St Catherine of Siena, Richmond	3g
@@ -61,7 +60,6 @@ St. Catherine's Old Church, Żejtun	3g
 St Catherine's Oratory	3BT
 St. Catherine's Orthodox Church|St. Catherine's Orthodox	3Bg
 St. Catherine's Priory	3Bg
-St. Catherine's Roman Catholic Church, Riga	3Bg
 St. Catherine 'Tat-Torba' Church|St. Catherine 'Tat-Torba'	3g
 St. Cecilia Cathedral|St. Cecilia	3Bg
 St. Cecilia Chapel	3g
@@ -87,7 +85,7 @@ St Chad's Church, Tushingham	3g
 St Chad's Church, Wishaw	3g
 St. Charalampus Church|St. Charalampus	3Bg
 St. Charles Bridge|St. Charles	3o
-St. Charles	3Ncn
+St. Charles	3NcnƇ
 St. Charles Air Line Bridge|St. Charles Air Line	3Bo
 St Charles Borromeo Cathedral|St Charles Borromeo	3Bg
 St. Charles Borromeo Church|St. Charles Borromeo	3g
@@ -129,7 +127,6 @@ St Clement Danes	2Bg
 St Clement Eastcheap	3Bg
 St. Clement of Ohrid Church|St. Clement of Ohrid	2g
 St. Clement of Ohrid Macedonian Orthodox Cathedral|St. Clement of Ohrid Macedonian Orthodox	3Bg
-St. Clement of Ohrid University of Bitola	2U
 St Clement's Church|St Clement's|St. Clement's	2Bg
 St. Clements University|St. Clements	3U
 St. Clement's Cathedral, Prague	3Bg
@@ -139,12 +136,10 @@ St Clement's Church, Norwich	3g
 St Clement's Church, Oxford	3g
 St Clement's Isle	3i
 St. Clement the Lesser Church|St. Clement the Lesser	3g
-St. Clement Ukrainian Catholic University in Rome	3U
 St. Cleophas Church|St. Cleophas	3Bg
 St. Cloud State University|St. Cloud State	3U
 St Colman's Cathedral|St Colman's	3Bg
 St Colman's Park	3Ot
-St. Colman's Roman Catholic Church and Cemetery	3g
 St. Coloman	3Bg
 St. Colombo Cathedral|St. Colombo	3g
 St. Columba Cathedral|St. Columba	3Bg
@@ -159,7 +154,6 @@ St Columba's Church, London	3g
 St Columba's Church of Ireland	3g
 St Columba's Church, Warcop	3g
 St Columba's Presbyterian Church|St Columba's Presbyterian	3g
-St Columba's Roman Catholic Church, 74-76 Hopehill Road, Glasgow	3g
 St. Columbkille Cathedral|St. Columbkille	3g
 St Columb Minor Church|St Columb Minor	3g
 St Columb's Cathedral|St Columb's	3Bg
@@ -168,13 +162,10 @@ St.-Concordia-Kirche	3g
 St. Conrad's Church|St. Conrad's	3g
 St Corentine’s Church, Cury	3Bg
 St. Cornelius	3g
-St Cornelius and St Cyprian Church of Chartrettes	3g
 St. Cosmas' Church|St. Cosmas'	3g
 St. Cosmas and Damian	3g
-St. Cosmas and Damian church on the Gremyachaya Hill	3g
 St Cosmas and St Damian Church|St Cosmas and St Damian	3Bg
 St Cosmas and St Damian Church, Keymer	3g
-St Cosmas and St Damian's Church, Stretford	3g
 St. Criasus	3g
 St Crida's Church, Creed	3g
 St Crispin's Bridge|St Crispin's	3o
@@ -196,7 +187,7 @@ St Cuthbert's Church, Holme Lacy	3g
 St Cuthbert's Church, Lytham	3g
 St Cuthbert's Church, Redmarshall	3g
 St Cuthbert's, Earls Court	3g
-St. Cuthbert Wanderers F.C.|St. Cuthbert Wanderers	3Ot
+St. Cuthbert Wanderers F.C.|St. Cuthbert Wanderers	3Otā
 St Cwyfan's Church|St Cwyfan's	3g
 St Cwyllog's Church, Llangwyllog	3g
 St Cybi's Church|St Cybi's	3g

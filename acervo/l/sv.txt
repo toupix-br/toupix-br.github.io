@@ -26,11 +26,11 @@ SV Alemannia Waldalgesheim	3Ot
 SV Algermissen	3Ot
 Svalia River|Svalia	3r
 SV Allenstein	3t
-Svalöv	3ce
+Svalöv	3ceŶ
 SV Alsenborn	3Ot
-Svalsta	3ce
+Svalsta	3ceŶ
 SV Altlüdersdorf	3Ot
-Svalyava	3ce
+Svalyava	3ceƅ
 Švamberk Castle|Švamberk	3Bk
 Svånåtindene	3m
 Sv. Ana v Slov. Goricah	3ce
@@ -40,7 +40,7 @@ Svaneke Church|Svaneke	3Bg
 Svaneklapperne	3i
 Svanelvmo kapell	3g
 Svanen	3N
-Svanesund	3ce
+Svanesund	3ceŶ
 Svanetian tower	2BT
 Svaneti History and Ethnography Museum|Svaneti History and Ethnography	3Bu
 Svanevatn	2L
@@ -48,7 +48,7 @@ Svanevik	3Nu
 Svanfossen	3BC
 Svangaskarð	2E
 Svangsfjellet	3m
-Svängsta	3ce
+Svängsta	3ceŶ
 Svanholmen	3i
 Mount Svanhvit|Svanhvit	3m
 Svanøya	3i
@@ -61,7 +61,7 @@ Svara	3r
 SV ARC|ARC	3Ot
 Švarcava|Černá	3r
 Švarcenštajn Castle|Švarcenštajn	3k
-Svärdsjö	3ce
+Svärdsjö	3ceŶ
 Svärdsö	3i
 SV Argo	3N
 SV Argon	3Ot
@@ -98,7 +98,7 @@ Svarthorna Peaks	3m
 Svarthornkammen Ridge	3m
 Svarthukfjellet	3m
 Svartifoss	2BC
-Svärtinge	3ce
+Svärtinge	3ceŶ
 Svartlöga	3i
 Svartnestinden	3m
 Svartnipa	3m
@@ -116,32 +116,31 @@ Svartungbråteberget	3m
 Svartviks IF	3Ot
 Svarvarnuten	3m
 Svarvestolåsen	3m
-Svarychiv	3ce
+Svarychiv	3ceƅ
 Svatá hora	3m
 Svatá Kateřina	3m
-Svatava	3cer
-Svatkovo	3ce
+Svatava	3cerģ
+Svatkovo	3ceŲ
 SV Atlas Delmenhorst	3Ot
 Svatobor	3BTm
 Svatojánský most	3Bo
 Svatolikha	3r
 Svaton Peaks	3m
 Svatopluk Čech Bridge|Čechův most|Svatopluk Čech	3Bo
-Svatove	3ce
+Svatove	3ceƅ
 Svatovítský most	3o
 Svatsum Church|Svatsum	3Bg
-Svätý Anton	3ce
-Svätý Jur	3ce
+Svätý Anton	3ceŷ
+Svätý Jur	3ceŷ
 Svatý Kopeček	3T
 SV Auersmacher	3Ot
 Sportverein Austria Salzburg|SV Austria Salzburg	1O
 SV AWC	3t
-Svay Chek	3ac
+Svay Chek	3acŇ
 Svay Rieng Stadium|Svay Rieng	3E
 Svay Rieng	3ac
 Svay Rieng Football Club|Preah Khan Reach Svay Rieng F.C.|Preah Khan Reach Svay Rieng	2t
-Svay Teab	3ac
-Svaz českých a moravských spotřebních družstev	3M
+Svay Teab	3acŇ
 SV Babberich	3Ot
 Sportverein Babelsberg 1903|SV Babelsberg 03	2Ot
 SV Bad Aussee	3Ot
@@ -197,19 +196,19 @@ MS Svea Corona|Svea Corona	3N
 Svea Jarl	3N
 MS Svea Regina|Svea Regina	3N
 Sveasund	3N
-Svebølle	3ce
+Svebølle	3ceĥ
 Svebølle B&I	3t
 Švecburg	3k
-Svecha	2cer
+Svecha	2cerŲ
 Svecofennides	3m
-Svedala	3ce
+Svedala	3ceŶ
 Svedala IF	3Ot
 Svėdasas	3L
 Sveddalstinden	3m
 Svedinos Bil- & Flymuseum	3u
 Svedjebron	3o
 Švédský most	3o
-Sveg	3ce
+Sveg	3ceŶ
 Svegs IK	3Ot
 Svegs kyrka	3g
 Svegssjön	3L
@@ -225,11 +224,11 @@ Sveinstindur	3m
 SV Eintracht 08 Osnabrück	3Ot
 SV Eintracht Trier 05	2Ot
 Sveio Church|Sveio	3Bg
-Sveio	3Nce
-Svejbæk	3ce
+Sveio	3NceŤ
+Svejbæk	3ceĥ
 Svekeur	3r
 Švėkšna footbridge	3o
-Svelgen	3ce
+Svelgen	3ceŤ
 Svelgen Chapel	3Bg
 Svellnosbreahesten	3m
 Svellnuten Peak|Svellnuten	3m
@@ -238,11 +237,11 @@ SV Eltanin	3N
 Svelten Peak|Svelten	3m
 SpVgg 07 Elversberg Saar|SV Elversberg	2O
 Svelvik Church|Svelvik	3Bg
-Svelvik	3Nce
+Svelvik	3NceŤ
 Svelviksund	3N
-Sven’	3ce
-Švenčionėliai	3ce
-Švenčionys	3ce
+Sven’	3ceŲ
+Švenčionėliai	3ceŐ
+Švenčionys	3ceŐ
 FC Svendborg|Svendborg	3Ot
 Svendborg	3e
 Svendborg Boldklub	3t
@@ -252,32 +251,31 @@ Ponte Svendborgsund|Svendborgsund Bridge|Svendborgsund	3Bo
 Svene Church|Svene	3Bg
 Sven-Harry's Art Museum|Sven-Harry's Art	3Bu
 Sveningen	3m
-Svenljunga	3ce
+Svenljunga	3ceŶ
 Svenneby Old Church|Svenneby Old	3g
 Svenner	3i
 Sven Nilssonfjellet	3m
 Sven Rock	3i
 Svenska Bio	3M
 Svenska Högarna	3i
-Svenska Mission Kyrka I Sodre Maple Ridge	3g
 Svenska Stenarna	3i
 svenska Vikingagården Gunnes gård	3Bu
 Svenskøya	2i
 Svenskt Industri- och Handelsmuseum	3u
-Svensson Heights	3c
+Svensson Heights	3cċ
 Svenstrup Church|Svenstrup	3g
-Svenstrup	3ce
+Svenstrup	3ceĥ
 Šventas	3L
 Lake Svente|Svente	3L
 Svente Bridge|Svente	3Bo
-Šventoji	2cer
+Šventoji	2cerŐ
 SV Epe	3t
 Sverchikha	3r
 Sverdloff Hut	3u
 Sverdlov Island|Sverdlov	3i
 Sverdlov	3N
-Sverdlovs’k	3ce
-Sverdlovskiy	3ce
+Sverdlovs’k	3ceƅ
+Sverdlovskiy	3ceŲ
 Sverdlovsk Regional Natural History Museum|Sverdlovsk Regional Natural History	3Bu
 Ilha Sverdrup|Sverdrup Island|Sverdrup	2i
 Sverdrup Island|Sverdrup	3i
@@ -305,10 +303,10 @@ Sveta Fumija	3i
 Sveta Gera	2m
 Sveta Gora	3Bgm
 Sveta Katarina	3i
-Sveta Marija	3ce
+Sveta Marija	3ceĹ
 Sveta Marija na Škriljinah	3Bg
 Catedral de Sveta-Nedelya|Saint Nedelya Church|Sveta-Nedelya|Saint Nedelya	2Bg
-Sveta Nedjelja	3ce
+Sveta Nedjelja	3ceĹ
 Sveta Neđelja	3i
 Sveta Petka	3Bg
 Sveta Srca	3g
@@ -316,73 +314,73 @@ Svetcha	3r
 Švėtė	2r
 Sveti Church|Sveti	3g
 Sveti Andrija	2i
-Sveti Filip i Jakov	3ce
+Sveti Filip i Jakov	3ceĹ
 Sveti Grgur	2i
-Sveti Ilija	3ce
+Sveti Ilija	3ceĹ
 Sveti Ilija Tunnel	3Bg
-Sveti Ivan Žabno	3ce
-Sveti Ivan Zelina	3ce
+Sveti Ivan Žabno	3ceĹ
+Sveti Ivan Zelina	3ceĹ
 Sveti Jerolim	3i
 Sveti Jure	2m
 Sveti Jurij	3ce
 Sveti Klement	2i
-Sveti Križ Začretje	3ce
+Sveti Križ Začretje	3ceĹ
 MV Sveti Krševan|Sveti Krševan	3N
-Sveti Lovreč	3ce
+Sveti Lovreč	3ceĹ
 Sveti Marin	3i
 Sveti Marko Island|Sveti Marko	3i
 Sveti Marko	3i
-Sveti Martin na Muri	3ce
+Sveti Martin na Muri	3ceĹ
 Ilha Sveti Nikola|Sveti Nikola Island|Sveti Nikola	2i
 Sveti Nikola church|Sveti Nikola	3g
 Sveti Nikola	3m
 Sveti Nikola Church, Jelićka	3g
-Sveti Nikole	3ce
+Sveti Nikole	3ceŖ
 Ilha de Sveti Đorđe|Sveti Đorđe	2i
-Sveti Petar Orehovec	3ce
-Sveti Petar u Šumi	3ce
+Sveti Petar Orehovec	3ceĹ
+Sveti Petar u Šumi	3ceĹ
 Sveti Srdj	3Bg
 Sveti Stefan	1i
 Sveti Stefan II	3N
 Sveti Tomaž	3ce
 Svetitsa	2r
 Svetitskhoveli Cathedral|Svetitskhoveli	2Bg
-Sveti Ðurđ	3ce
+Sveti Ðurđ	3ceĹ
 Sveti Vid	3m
-Sveti Vlas	3ce
+Sveti Vlas	3ceđ
 FC Svetkavitsa Targovishte|Svetkavitsa Targovishte	3Ot
 Světlá	3m
 Svetlana	3N
-Světlá nad Sázavou	3ce
-Svetlaya	1cer
+Světlá nad Sázavou	3ceģ
+Svetlaya	1cerŲ
 Svetlaya Olma	3r
 Svetlik	3r
 Svetlin Rusev Donative Exhibition	3Bu
 Svetlitsa	2r
-Svetlodarsk	3ce
+Svetlodarsk	3ceƅ
 Svetloe	3L
-Svetlogorsk	3ce
-Svetlograd	3ce
-Svetlopolyansk	3ce
+Svetlogorsk	3ceŲ
+Svetlograd	3ceŲ
+Svetlopolyansk	3ceŲ
 Lake Svetloyar|Svetloyar	3L
-Svetloye	3ce
+Svetloye	3ceƅ
 Svetluga	3r
 Svetlukha	3r
 Svetlya Peak|Svetlya	3m
 Svetlyanka	3r
-Svetlyy	2ce
-Svetlyy Yar	3ce
+Svetlyy	2ceŲ
+Svetlyy Yar	3ceŲ
 Sveto brdo	3m
 Svetofor	3M
 FC Svetogorets|Svetogorets	3Ot
-Svetogorsk	3ce
+Svetogorsk	3ceŲ
 FC Svetotekhnika Mayli-Su|Svetotekhnika Mayli-Su	3t
 Svetotroična church|Svetotroična	3g
 Svět techniky Ostrava	3u
 Svettgrund	3i
 Ilha Svetulka|Svetulka Island|Svetulka	3i
 Svētupe	3r
-Svetvinčenat	3ce
+Svetvinčenat	3ceĹ
 Svetyolka	3r
 Sport Vereniging Excelsior|SV Excelsior	3t
 Svezheye Ozero	3L
@@ -418,7 +416,7 @@ SV Honselersdijk	3t
 SV Horn	2Ot
 SV Huizen	3t
 Sviačanka River|Sviačanka	3r
-Sviadnov	3ce
+Sviadnov	3ceģ
 Sviata Hora	3m
 Sviatca	3L
 Sviatohirsk Lavra History museum|Sviatohirsk Lavra History	3Bu
@@ -432,16 +430,16 @@ Sviby Kasberg	3m
 Svicha	3r
 Sviciaź Lake|Sviciaź	3L
 Svid	3r
-Svidník	3ce
+Svidník	3ceŷ
 Svidník Museum of Ukrainian Culture	3Bu
 Svídový Potok	3r
 Sviedź	3r
 FC Svietlahorsk|Svietlahorsk	3Ot
 Švihov Castle|Švihov	3Bk
-Švihov	3ce
+Švihov	3ceģ
 Švihov Reservoir	3L
 Svilaj Bridge|Svilaj	3o
-Svilajnac	3ce
+Svilajnac	3ceű
 Svilan	3i
 Sviland Church|Sviland	3Bg
 Svilengrad	3ce
@@ -456,11 +454,11 @@ Svinestranda	3m
 Ponte de Svinesund|Svinesund Bridge|Svinesund	2Bo
 Svingbrua	3o
 Sviní hora	3m
-Sviniţa	3ce
+Sviniţa	3ceŰ
 Svinjak	3m
 Svinka	3mr
 Svinndal Church|Svinndal	3g
-Svinninge	3ce
+Svinninge	3ceĥ
 SV Innsbruck	3Ot
 Svino	2Li
 Svinoe	3i
@@ -477,10 +475,10 @@ Svinurka	3r
 Rio Svir|Svir	1r
 Svir Lake|Svir	2L
 Svir Castle|Svir	3Bk
-Svir	3ce
+Svir	3ceĕ
 Soviet destroyer Svirepy|Svirepy	3N
 Svirepyy	3N
-Svirsk	3ce
+Svirsk	3ceŲ
 Svirskaya Church|Svirskaya	3Bg
 Svirzh Castle|Svirzh	3Bk
 Svirzh	3r
@@ -489,17 +487,17 @@ Svishtov	3ce
 Svislač Castle|Svislač	3Bk
 FC Svislač|Svislač	3Ot
 Svislach River|Svislach	2r
-Svislach	3ce
+Svislach	3ceĕ
 Svislax	2r
 S/V Isolda	3Nu
 Svišťovky	3m
 Svišťový štít	3m
 Svistun	3r
 FK Svit|Svit	3Ot
-Svit	3ce
+Svit	3ceŷ
 FC Svitanok-Ahrosvit Shliakhova|Svitanok-Ahrosvit Shliakhova	3Ot
 Svitava	2r
-Svitavka	3cer
+Svitavka	3cerģ
 Svitávka hill fort	3k
 Svitavsko Lake|Svitavsko	3L
 Svitavy	3ce
@@ -508,12 +506,12 @@ Svitiaz	2L
 Svitiaz Monastery	3g
 Svítková	3m
 Svitliza	3r
-Svitlodolynske	3ce
-Svitlovods’k	3ce
+Svitlodolynske	3ceƅ
+Svitlovods’k	3ceƅ
 Svitochnaya tower	3T
-Svityaz’	3ce
+Svityaz’	3ceƅ
 Sviyaga	2r
-Sviyazhsk	3ce
+Sviyazhsk	3ceŲ
 Sviyazhsk History and Architectural Museum|Sviyazhsk History and Architectural	3Bu
 Sport Vereniging Jai Hanuman|SV Jai Hanuman	3t
 SV Jong Ambon	3t
@@ -563,31 +561,31 @@ Svobod	3r
 NK Svoboda|Svoboda	3Ot
 Svoboda	3MN
 NK Svoboda Kisovec|Svoboda Kisovec	3Ot
-Svoboda nad Úpou	3ce
+Svoboda nad Úpou	3ceģ
 FC Svoboda Peshtera|Svoboda Peshtera	3Ot
 Soviet destroyer Svobodny|Svobodny	3N
-Svobodnyy	2ce
-Svobody	3ce
-Svodín	3ce
-Svodna	3ce
-Svoge	3ce
+Svobodnyy	2ceŲ
+Svobody	3ceŲ
+Svodín	3ceŷ
+Svodna	3ceč
+Svoge	3ceđ
 Svoge Knoll	3m
 SVO Germaringen	3Ot
-Svogerslev	3ce
+Svogerslev	3ceĥ
 Svojanov Castle|Svojanov	3Bk
-Svojat	3ce
+Svojat	3ceč
 Svojkov Castle|Svojkov	3k
 SV Olbernhau	3Ot
 Svolhusgreini	3m
 Svoĺna	3r
 Svolvær Church|Svolvær	3Bg
-Svolvær	3ce
+Svolvær	3ceŤ
 Svolværgeita	3m
 SV Oranje Wit	3t
 SV Orion	3t
 Svorksjøen	3L
-Svorónos	3ce
-Svortland	3ce
+Svorónos	3ceĵ
+Svortland	3ceŤ
 Svotitsa	3r
 Svøufallet	3BC
 Svöðufoss	3BC
@@ -605,7 +603,7 @@ Racing Club Aruba|SV Racing Club Aruba	3t
 SV Rap	3t
 SV Rapid Marburg	3Ot
 SV Ratibor 03	3t
-Svratka	2cer
+Svratka	2cerģ
 Svrčin lake|Svrčin	3L
 Svrčin	3Bk
 Svrčinník	3m
@@ -614,7 +612,7 @@ S/V Rembrandt van Rijn	3N
 SV Rhenania Würselen 05	3Ot
 SV Ried	2O
 SV River Plate Aruba	2t
-Svrljig	3ce
+Svrljig	3ceű
 Svrljig Mountains	3m
 Svrljiški Timok	3r
 Sport Vereniging Robinhood|S.V. Robinhood	2t
@@ -704,7 +702,7 @@ Svyatichka	3r
 Svyatitsa	2r
 Svyato-Duhov Monastery in Volgograd	3g
 Svyatoe	3L
-Svyatogorsk	3ce
+Svyatogorsk	3ceƅ
 Svyatoy	3i
 Svyatoye Ozero	3L
 Svyatoy Georgiy	3N
@@ -713,7 +711,7 @@ Svyatoy Vladimir	3N
 Svyatozero	3L
 Švýcárna	3u
 SK Yesilyurt 07|SV Yeşilyurt|Yesilyurt 07	3Ot
-Svyetlahorsk	3ce
+Svyetlahorsk	3ceĕ
 Svynya	3r
 SV Young Boys	3t
 SV Zulte-Waregem	2O

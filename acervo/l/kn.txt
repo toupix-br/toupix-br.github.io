@@ -2,13 +2,13 @@ KN-490	3N
 Knaackberg	3m
 Ilha Knaesel|Knaesel	3I
 Knajka	3r
-Kınalı	3ac
+Kınalı	3acƃ
 Kınalıada	2i
 Kınalıada Surp Krikor Lusavoriç Church|Kınalıada Surp Krikor Lusavoriç	3g
 Knallen Peak|Knallen	3m
 Knallstein	3m
-Knaphill F.C.|Knaphill	3Ot
-Knaphill	3ce
+Knaphill F.C.|Knaphill	3Otā
+Knaphill	3ceİ
 Knaplundsøya	3i
 USS Knapp|Knapp	3BNu
 Knappane Peaks	3m
@@ -21,18 +21,18 @@ Knapperskär	3i
 Knappeshöjden Observation Tower	3T
 Knappogue Castle|Knappogue	3Bk
 Knapp's Covered Bridge|Knapp's Covered	3o
-Knappskog	3ce
-Knappstad	3ce
+Knappskog	3ceŤ
+Knappstad	3ceŤ
 Knapsack Viaduct	3o
-Knäred	3ce
+Knäred	3ceŶ
 Castelo de Knaresborough|Knaresborough Castle|Knaresborough	3Bku
-Knaresborough	3ce
-Knaresborough Town F.C.|Knaresborough Town	3Ot
+Knaresborough	3ceİ
+Knaresborough Town F.C.|Knaresborough Town	3Otā
 Knaresborough Viaduct	3o
 Knarrholmen	3i
 Knarrlagsundet bridge|Knarrlagsundet	3o
 Knarvik Church|Knarvik	3Bg
-Knarvik	3ce
+Knarvik	3ceŤ
 Knatthøin	3m
 Knattspyrnudeild Hamars	3Ot
 Ungmennafélag Grindavíkur|Knattspyrnudeild UMFG	2Ot
@@ -55,7 +55,7 @@ Knauf-Museum Iphofen	3u
 Knausen	3m
 Knaut-Rhuland House	3u
 Knead	3M
-Knebworth	3ce
+Knebworth	3ceİ
 Knebworth House	3Bu
 Knechtsand	3N
 Knecht's Mill Covered Bridge|Knecht's Mill Covered	3o
@@ -65,30 +65,30 @@ Kneifelspitze	3m
 Kneiss	3i
 Knekten	3im
 Knepp Castle|Knepp	3Bk
-Knesselare	3ce
+Knesselare	3ceď
 Knesset Museum|Knesset	3u
 Knetschberg	3m
-Knetzgau	3ce
+Knetzgau	3ceĤ
 Kneuterdijk Palace|Kneuterdijk	3Bk
-Knevichi	3ce
+Knevichi	3ceŲ
 Knewstubb Lake|Knewstubb	3L
 K'NEX	2M
 Knežak	3i
-Kněždub	3ce
-Kneževi Vinogradi	3ce
-Kneževo	3ce
+Kněždub	3ceģ
+Kneževi Vinogradi	3ceĹ
+Kneževo	3ceč
 Knezha Island|Knezha	3i
-Knezha	3ce
-Knežica	3ce
-Kněžice	3ce
+Knezha	3ceđ
+Knežica	3ceč
+Kněžice	3ceģ
 Knežija Castle|Knežija	3k
-Kněžmost	3ce
+Kněžmost	3ceģ
 Kněžna	3r
-Kněžpole	3ce
+Kněžpole	3ceģ
 Kngghasar	3m
 Kniaz Pozharsky	3N
-Knić	3ce
-Knićanin	3ce
+Knić	3ceű
+Knićanin	3ceű
 Knickelberg	3m
 USS Knickerbocker|Knickerbocker	3N
 Kniebis	3m
@@ -100,13 +100,13 @@ Kniggenberg	3m
 Knight Island|Knight	3i
 USS Knight|Knight	3N
 Knight Peak|Knight	3m
-Knightdale	3cn
+Knightdale	3cnƇƦ
 Knight Nunatak	3m
 RMS Knight of Malta|Knight of Malta	3N
-Knighton	3ce
+Knighton	3ceİ
 Knighton Town F.C.|Knighton Town	3Ot
 Knight Rocks	3i
-Knightsen	3cn
+Knightsen	3cnƇƓ
 Knight's Ferry Bridge|Knight's Ferry	3o
 Knightshayes Court	3Bu
 Knights Hill	3m
@@ -116,32 +116,32 @@ Knights of Columbus Building	3ABT
 Knight Stainforth Bridge|Knight Stainforth	3o
 Knights' tower in Rakowice Wielkie	3k
 Knight's Tower in Warsaw	3BT
-Knightstown	3cn
+Knightstown	3cnƇƜ
 Knight Street Bridge|Knight Street	3Bo
 Knihy Dobrovský	3M
 Kniivilä Local Heritage Museum|Kniivilä Local Heritage	3u
 Knik River|Knik	3r
-Knik-Fairview	3cn
-Knin	3ce
+Knik-Fairview	3cnƇ
+Knin	3ceĹ
 Knipan	3N
 Knipenborg	3m
 Knippelsbro	3Bo
 Knippovich Nunatak	3m
 Kniprodestraßenbrücke	3o
 Knislinge Church|Knislinge	3g
-Knislinge	3ce
+Knislinge	3ceŶ
 Knista Church|Knista	3g
 Knisterbach	3r
-Knittelfeld	3ce
+Knittelfeld	3ceĊ
 Knittelkar Spitze	3m
-Knittelsheim	3ce
+Knittelsheim	3ceĤ
 Knitting Museum|Knitting	3u
-Knittlingen	3ce
+Knittlingen	3ceĤ
 Kniven	3m
-Knivsta	3ce
+Knivsta	3ceŶ
 Knížecí stolec	3m
 Knjazevac	3ce
-Kınık	3ac
+Kınık	3acƃ
 KNM Blink	3u
 KNM Fridtjof Nansen|HNoMS Fridtjof Nansen	3N
 KNMI-mast Cabauw	3BT
@@ -158,7 +158,7 @@ The Knob	3m
 Knob Creek	3M
 Knobhead	3m
 Knoblauchhaus	3Bu
-Knob Noster	3cn
+Knob Noster	3cnƇƤ
 River Knobs|Knobs	3m
 Knochen	3m
 Knock Castle|Knock	3Bk
@@ -169,7 +169,7 @@ Knockanaffrin	3m
 Knockanore Mountain|Knockanore	3m
 Knock basilica	3g
 Knockboy	3m
-Knockbreda F.C.|Knockbreda	3Ot
+Knockbreda F.C.|Knockbreda	3Otā
 Knock Castle, Largs	3Bk
 Knockemdown Key	3i
 Knockeyon	3m
@@ -180,7 +180,7 @@ Castelo Knockhall|Knockhall Castle|Knockhall	3Bk
 Knockin Castle|Knockin	3Bk
 Knocklayd	3m
 Knocklyne Castle|Knocklyne	3k
-Knocklyon	3ce
+Knocklyon	3ceĽ
 Knockmealdown	3m
 Knockmore	3im
 Knocknadobar	3m
@@ -199,8 +199,8 @@ Knogl	3m
 Knokke-Heist	3ce
 Knole|Knole House	2Bu
 Knollerbach	3r
-Knollwood	3cn
-Knonau	3ce
+Knollwood	3cnƇƛ
+Knonau	3ceĚ
 Knopaiamoi	3m
 Knöpflesbrunnen	3m
 Isla Knorr|Knorr	3i
@@ -212,31 +212,32 @@ Knott	3m
 The Knott	3m
 Knotted	3M
 Knott House	3u
-Knottingley	3ce
+Knottingley	3ceİ
 Knott Nunatak	3m
 Knott Rigg	3m
 Knotts Island|Knotts	3i
-Knottsville	3cn
+Knottsville	3cnƇƞ
 Knov	3r
-Knowe of Burrian, broch 190m SSW of Burrian, Rousay	3T
-Knowle	3ce
+Knowle F.C.|Knowle	3ā
+Knowle	3ceİ
 Knowledge University|Knowledge	3U
 Knowle Parish Church|Knowle Parish	3g
 Knowles Memorial Chapel	3g
 Knowlton Covered Bridge|Knowlton Covered	3o
-Knowsley	3ce
+Knowsley	3ceİ
 USS Knox|Knox	3N
 Knox Peak|Knox	3m
 Mount Knox|Knox	3m
 Knox Church|Knox	3g
-Knox	3cn
+Knox	3cnƇƜƯ
 Ņadikdik|Knox Atoll	2i
-Knox City	3cn
+Knox City	3cnƇƲ
 Knox-Little Nunatak	3m
 Knox-Metropolitan United Church|Knox-Metropolitan United	3g
 Knox Presbyterian Church|Knox Presbyterian	3g
 Knox United Church|Knox United	3g
 USS Knoxville|Knoxville	3N
+Knoxville	2Ɨƙƛ
 Knoxville Force	3t
 Knoxville Museum of Art	3Bu
 Universidade de Tecnologia K. N. Toosi|K. N. Toosi University of Technology|Tecnologia K. N. Toosi	2U
@@ -252,29 +253,29 @@ Knúkur	2m
 Knula	3r
 Knüllköpfchen	3mv
 Knurów	3ce
-Knutange	3ce
+Knutange	3ceĮ
 KNUTE	3Ot
 Knuten	3Bo
 Knute Nelson	3N
 Knut Hamsun Centre	3Bu
-Knutsford	3ce
+Knutsford	3ceİ
 Knutshøa	3m
 Knutstad Chapel	3Bg
 Castelo de Knutstorp|Knutstorp Castle|Knutstorp	2Bk
-Knutwil	3ce
+Knutwil	3ceĚ
 Knutzen Peak|Knutzen	3m
 Knya	3r
-Knyaginino	3ce
+Knyaginino	3ceŲ
 Knyaginya	3r
 Knyaspinsky Istok	3r
 Knyazevka	3r
-Knyaze-Volkonskoye	3ce
+Knyaze-Volkonskoye	3ceŲ
 Knyazevsky	3i
 Knyazha	3r
 FC Knyazha-2 Schaslyve|Knyazha-2 Schaslyve	3Ot
 FC Knyazha Shchaslyve|Knyazha Shchaslyve	3Ot
 Knyazhaya	3r
-Knyazhichi	3ce
+Knyazhichi	3ceƅ
 Knyazhna Anastasiya	3N
 Knyazhnya	3r
 Knyaz Oleg	3N
@@ -284,4 +285,4 @@ Knyazya	3r
 Knybawa Bridge|Knybawa	3o
 Knysna River|Knysna	3r
 Knysna	3cf
-Knyszyn	3ce
+Knyszyn	3ceŬ

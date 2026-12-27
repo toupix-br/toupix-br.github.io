@@ -3,8 +3,8 @@ Ura	3r
 Uracane	3i
 Urach	3r
 Uracher Wasserfall	3BC
-Urachiche	3cs
-Uracoa	3cs
+Urachiche	3csƊ
+Uracoa	3csƊ
 Urada	3r
 Urado Castle|Urado	3k
 Urædd FK	3Ot
@@ -15,7 +15,7 @@ Ura e Vashës	3o
 Uraevka	3r
 Urðafjall	3m
 Russian monitor Uragan|Uragan	3N
-Urago d'Oglio	3ce
+Urago d'Oglio	3ceł
 Uraim	3r
 Uraim River|Uraim	3R
 Urajärvi	3L
@@ -29,22 +29,21 @@ Urak asztala	3m
 Urakaze|Japanese destroyer Urakaze	3N
 Ura Kidane Mehret	3Bg
 Rio Ural|Ural	1r
-Ural	2Nce
+Ural	2NceŲ
 FC Ural-2 Yekaterinburg|Ural-2 Yekaterinburg	3Ot
 Ura Lanetit	3o
 FC Uralan Plus Moscow|Uralan Plus Moscow	3t
 HMAS Uralba|Uralba	3N
-Uralets	3Nce
+Uralets	3NceŲ
 FC Uralets Nizhny Tagil|Uralets Nizhny Tagil	3t
 Ural Geological Museum|Ural Geological	3Bu
-Uralla	3c
+Uralla	3cċ
 Ural-Luka	3r
 SS Ural Maru|Ural Maru	3N
 Ural Museum of Energy	3u
-Uralo-Kavkaz	3ce
+Uralo-Kavkaz	3ceƅ
 Uralsib	3ABT
 Uralsky Bridge|Uralsky	3Bo
-Ural State Academy of Architecture and Arts	3U
 Ural State Agrarian University|Ural State Agrarian	3U
 Ural State Forest Engineering University|Ural State Forest Engineering	3U
 Ural State Law University|Ural State Law	3U
@@ -53,17 +52,13 @@ Ural State Mining University|Ural State Mining	3U
 Ural State Pedagogical University|Ural State Pedagogical	3U
 Ural State Technical University|Ural State Technical	2U
 Ural State University of Economics	3U
-Ural State University of Physical Culture	3U
-Ural State University of Railway Transport	3U
 FC Ural Sverdlovskaya Oblast|FC Ural Yekaterinburg|Ural Sverdlovskaya Oblast|Ural Yekaterinburg	1Ot
 Ural Tansykbayev Museum, Tashkent	3Bu
-Ural Technical Institute of Communications and Informatics	3U
 Ural'yu	3r
-Uramba Bahía Málaga National Natural Park	3BP
 Urambo	3cf
-Uramita	3cs
+Uramita	3csğ
 Uran Island|Pulau Uran|Uran	3i
-Uran	3ac
+Uran	3acĿ
 Urana FC|Urana	3t
 Ura-nagaone	3m
 Uranami|Japanese destroyer Uranami	3N
@@ -72,7 +67,7 @@ Japanese destroyer Uranami|Uranami	3N
 Uranchik	3r
 Urangan Pier	3o
 HMS Urania|Urania	3N
-Urania	3Ncn
+Urania	3NcnƇƟ
 Urania Genève Sport	3Ot
 Urania House	3Bu
 Uranienborg|Uraniborg	2Bk
@@ -82,7 +77,7 @@ Uranienborg Church|Uranienborg	3Bg
 Uranius group of volcanoes	3mv
 Uranius Patera|Uranius Mons	3mv
 Uranius Tholus	3mv
-Monte Urano|Urano	3cem
+Monte Urano|Urano	3cemł
 Uranosi	3m
 USS Uranus|Uranus	3N
 Uranus	3N
@@ -92,50 +87,49 @@ Uraricaá River|Uraricaá	3R
 Ura River	3r
 Ura River, Lena basin	3r
 Urartu Stadium|Urartu	2E
-Uras	3cer
+Uras	3cerł
 Urasar	3m
 Urash	3r
 Uraslinka	3r
 Urasoe Castle|Urasoe	3Bk
-Urasoe	3ac
+Urasoe	3acń
 Urasoe Art Museum|Urasoe Art	3Bu
-Urasqui	3cs
+Urasqui	3csũ
 Ürätmä	3r
 Uratman	3mv
 Urato Bridge|Urato	3Bo
 Urauchi River|Urauchi	3r
-Ura Vajgurore	3ce
-Uravakonda	3ac
+Ura Vajgurore	3ceĆ
+Uravakonda	3acĿ
 Uravash	3r
 Uraveli	3r
 Urawa University|Urawa	3U
 Urawa Motobuto Ladies FC|Urawa Motobuto Ladies	3t
 Urawa Museum of Traditional Architecture	3u
 Urawa Red Diamonds Ladies	3t
-Uray	3cer
-Urayasu	3a
+Uray	3cerŲ
+Urayasu	3ań
 Urayasu City Folk Museum|Urayasu City Folk	3u
 Uraypatya	3r
 Uraz Castle|Uraz	3Bk
 Urazan	3r
 Urazh	3r
 Urazova	3r
-Urazovka	3ce
-Urazovo	3ce
-Urbach	3ce
+Urazovka	3ceŲ
+Urazovo	3ceŲ
+Urbach	3ceĤ
 Urbach Tower	3BT
-Urbach-Überdorf	3ce
+Urbach-Überdorf	3ceĤ
 Urbanak Peak|Urbanak	3m
 Urbana University	3U
 Urban Behavior	3M
 Urban Council Building Exhibition Center	3u
-Urbancrest	3cn
-Urbandale	3cn
+Urbancrest	3cnƇƬ
+Urbandale	3cnƇ
 Urbanek Crag	3m
 Urban Farmer	3M
 Urbania Cathedral|Urbania	3Bg
-Urbania	3ce
-Urban Nation Museum For Urban Contempory Art	3Bu
+Urbania	3ceł
 Urbannet Nagoya Building	3AT
 Urbannet Uchisaiwaichō Building	3AT
 Estádio Urbano Caldeira|Urbano Caldeira	2E
@@ -146,24 +140,25 @@ Urban Public Transport Museum|Urban Public Transport	3Bu
 Urbansee	3L
 Urban Titu	3Ot
 Urban View Grand Tower	3ABT
-Urbar	3ce
-Urbe	3ce
+Urbar	3ceĤ
+Urbe	3ceł
 Úrbel	3r
 Urbeleskarspitze	3m
 Urbey	3r
 Universidade de Urbino|University of Urbino|Urbino	2U
+Urbino	3ł
 Pico Urbión|Urbión	3m
 Urbis	3Bu
-Urbisaglia	3ce
-Urbiztondo	3ac
+Urbisaglia	3ceł
+Urbiztondo	3acŪ
 Urbnisi Cathedral|Urbnisi	3Bg
 HMS Urchin|Urchin	3N
 Urchin Rock	3i
 Urchosyol	3r
-Určice	3ce
-Urcos	3cs
-Urcuit	3ce
-Urda	3cer
+Určice	3ceģ
+Urcos	3csũ
+Urcuit	3ceĮ
+Urda	3cerī
 Urdaburu	3m
 Urdadalstindene	3m
 Urdaibai Bird Center	3Bu
@@ -177,57 +172,57 @@ Urdaneta City University|Urdaneta City	3U
 Templo de Urdaneta|Urdaneta Philippines Temple	3g
 Urdanibia jauregia	3k
 Urdanostindene	3m
-Urdari	3ce
+Urdari	3ceŰ
 Urdaza	3r
 Urddalsknuten	3m
 Urdevassfjell	3m
-Urdgol	3ac
-Urdiales del Páramo	3ce
-Urdinarrain	3cs
+Urdgol	3acř
+Urdiales del Páramo	3ceī
+Urdinarrain	3csĉ
 Urdok II	3m
 Urdok Kangri	3m
-Urdoma	3cer
+Urdoma	3cerŲ
 Urdomka	3r
 Urdón River|Urdón	3r
-Urdorf	3ce
+Urdorf	3ceĚ
 Urdox	3M
 União Recreativa e Desportiva de Tires|URD Tires	3Ot
-Urduliz FT	3Ot
-Urduña / Orduña	3ce
+Urduliz FT	3Otă
+Urduña / Orduña	3ceī
 Urdy	3r
 Urdyuga	3r
 Urdyuzhskaya Viska	3r
 Ure|River Ure	2r
-Urechcha	3ce
-Urecheni	3ce
-Urecheşti	3ce
-Urecho	3cn
+Urechcha	3ceĕ
+Urecheni	3ceŰ
+Urecheşti	3ceŰ
+Urecho	3cnŜ
 Urederra	3r
 Uref	3r
 Urêka	3u
-Urek’i	3ac
+Urek’i	3acı
 Urélapa	3i
 Ure Museum of Greek Archaeology	3Bu
-Uren	2cenr
+Uren	2cenrŜŲ
 Ureña	3cs
-Ureña SC	3t
-Urengoy	3Nce
+Ureña SC	3tĀ
+Urengoy	3NceŲ
 Urenkopf Tower	3T
-Ðurđenovac	3ce
+Ðurđenovac	3ceĹ
 Urenui River|Urenui	3r
 Uréparapara	2i
 Ureryakha	3r
-Ures	3cn
-Ureshino	3ac
-Ureshinomachi-shimojuku	3ac
+Ures	3cnŜ
+Ureshino	3acń
+Ureshinomachi-shimojuku	3acń
 Ureta dorretxea	3BTk
-Ureterp	3ce
-Đurđevac	3ce
+Ureterp	3ceţ
+Đurđevac	3ceĹ
 Urevassnutane	3m
 Urevassnutene	3m
 Đurđevića Tara Bridge|Đurđevića Tara	2Bo
 Urevka	3r
-Ðurđevo	3ce
+Ðurđevo	3ceű
 Urey	3r
 Urez	3r
 Urfjellgavlen	3m
@@ -245,61 +240,62 @@ Urgench	3t
 Urgench State University|Urgench State	3U
 HMS Urgent|Urgent	3N
 Urgeschichtliches Museum im Rathaus	3u
-Urgeses	3ce
+Urgeses	3ceŭ
 Urginka	3r
-Urgnano	3ce
+Urgnano	3ceł
 Urguda	3r
 Urgulka	3r
 Urgull	2m
-Urgun	3Lac
-Ürgüp	3ac
+Urgun	3Lacą
+Ürgüp	3acƃ
 Ürgüp Watch Tower	3T
 Urgu-Telyak	3r
 Urgut Shahri	3ac
 Urguza	3r
-Urho	3ac
+Urho	3acĞ
 Parque Nacional Urho Kekkonen|Urho Kekkonen National Park|Urho Kekkonen	2BP
-Uri	2acei
-Uriangato	3cn
+Uri	2aceiĻĿł
+Uriangato	3cnŜ
 Uriarte Jauregia, Lekeitio	3Bk
 Uribante River|Uribante	3r
-Uribe	3cs
-Uribia	3cs
-Uriburu	3cs
-Uricani	3ce
+Uribe	3csğ
+Uribia	3csğ
+Uriburu	3csĉ
+Uricani	3ceŰ
 Urich	3r
-Uricho	3cn
-Ðurići	3ce
+Uricho	3cnŜ
+Ðurići	3ceű
 River Urie|Urie	3r
 Urie Lingey	3i
 ‘Ūrīf	3ac
 Uriil	3N
-Urik	3cer
+Urik	3cerŲ
 Urikid	3r
-Uriménil	3ce
-Uripa	3cs
-Uripitio	3cn
+Uriménil	3ceĮ
+Uripa	3csũ
+Uripitio	3cnŜ
 Uripiv	3i
-Urique	3cn
+Urique	3cnŜ
 Urirchar Union	3i
-Urireo	3cn
+Urireo	3cnŜ
 Uri-Rotstock	3m
 Urisee	3L
 Urishay Castle|Urishay	3Bk
 Urishay Castle Chapel	3g
+Uritarra KT	3ă
 Uritorco	3m
 Mount Uritorco|Uritorco	3m
 Uritskoe	3L
-Uriu	3ce
+Uriu	3ceŰ
 Uriurana River|Uriurana	3R
 Uriwari Falls|Uriwari	3C
 Uriypegu	3r
 Uriypityyogan	3r
 Urjala Church|Urjala	3g
-Urjala	3ce
-Urk	3ce
+Urjala	3ceĭ
+Urk	3ceţ
 Urkan	3r
-Urkarakh	3ce
+Urkarakh	3ceŲ
 Urkash	3L
 Urkat	3r
 Urkedalstindane	3m
@@ -311,32 +307,32 @@ Urkizu-Iturbe Jauregia	3k
 Urkübl	3m
 Urkulu	3m
 Urkundkolm	3m
-Úrkút	3ce
+Úrkút	3ceĻ
 Úrkút SK	3Ot
 Urla	3ac
 UR La Louvière Centre	3Ot
-Urlaţi	3ce
+Urlaţi	3ceŰ
 Urlaur Lough	3L
-Urleasca	3ce
+Urleasca	3ceŰ
 Urlep	3r
-Urleta	3ce
+Urleta	3ceŰ
 Urleyka	3r
 Urlinger-Warte	3T
 Urlyada	3r
 Urlyay	3r
-Urma	2cer
+Urma	2cerŲ
 Urmaeva	3m
 Urmala	3r
-Urman	3ce
-Ðurmanec	3ce
+Urman	3ceŲ
+Ðurmanec	3ceĹ
 Urmanga	3r
 Urmanka	3r
 Urman-Tashla	3r
 Ur mara	3u
-Urmary	3ce
-Urmatt	3ce
+Urmary	3ceŲ
+Urmatt	3ceĮ
 Urmeniș River|Urmeniș	3r
-Urmeniş	3ce
+Urmeniş	3ceŰ
 Urmensch-Museum	3u
 Urmi	2r
 Lago Urmia|Urmia Lake|Urmia	1L
@@ -349,37 +345,37 @@ Urmia University of Technology	3U
 Urmiberg	3m
 Urmikeyevka	3r
 União Recreativa Mirense|U.R. Mirense	3Ot
-Urmitz	3ce
+Urmitz	3ceĤ
 Urmitzer Eisenbahnbrücke	3o
 Urmiya	3r
-Urmond	3ce
-Urmston	3ce
+Urmond	3ceţ
+Urmston	3ceİ
 Urnas	3r
-Urnäsch	3cer
+Urnäsch	3cerĚ
 Urnäschbrücke im Kubel	3o
 Urnersee	3L
 Igreja de madeira de Urnes|Urnes Stave Church|madeira de Urnes|Urnes Stave	1Bg
 Urngiyavin	3r
-Urnieta	3ce
+Urnieta	3ceī
 Urnsburg	3k
 Uroko House & Observation Gallery	3Bu
 Urola	2r
 Urolka	3r
-Üröm	3ce
+Üröm	3ceĻ
 Uromi	3cf
 Uromka	3r
-Urones de Castroponce	3ce
+Urones de Castroponce	3ceī
 Urop	3r
 Ilhas Flutuantes dos Uros|Uros floating islands|Flutuantes dos Uros|Uros floating	3i
 Urov	3r
 Urovna	3r
 Urozgan University|Urozgan	3U
-Urozhaynoye	2ce
+Urozhaynoye	2ceŲƅ
 Urozhka	3r
 Urpad Beel	3L
 Urpalanjoki	3r
 Urpalonjärvi	3L
-Urpay	3cs
+Urpay	3csũ
 Urpechka	3r
 Urpi Marka	3m
 Urqipi	3m
@@ -387,47 +383,47 @@ Castelo de Urquhart|Urquhart Castle|Urquhart	2B
 Urquiola	3N
 Urqu Jawira	3r
 Urqu Jipiña	3m
-Urra	3ce
-Urraca CF	3Ot
-Urrácal	3ce
-Urrao	3cs
-Urraween	3c
-Urrea de Jalón	3ce
-Urretxu	3ce
+Urra	3ceŭ
+Urraca CF	3Otă
+Urrácal	3ceī
+Urrao	3csğ
+Urraween	3cċ
+Urrea de Jalón	3ceī
+Urretxu	3ceī
 Urriðafoss	3BC
-Urriés	3ce
+Urriés	3ceī
 Urris Hills	3m
 Urritxe	3E
 Urrobi	3r
 Urros de Liencres	3i
 Urru Lake|Urru	3L
-Urrugne	3ce
-Urrut	3ac
+Urrugne	3ceĮ
+Urrut	3acć
 Urrutia jauregia, Balmaseda	3k
 Rio Urr|Urr Water	3r
 HMS Ursa|Ursa	3N
-Ursa	3ce
+Ursa	3ceŰ
 Ursala	3r
 Ursa Major	3N
-Ursberg	3ce
+Ursberg	3ceĤ
 Ursdon	3r
 Urselbach	3r
-Urseni	3ce
-Ursensollen	3ce
+Urseni	3ceŰ
+Ursensollen	3ceĤ
 Ursersberg	3m
 Urshak	2r
-Urshel’skiy	3ce
+Urshel’skiy	3ceŲ
 Urshma	3r
-Urși	3ce
+Urși	3ceŰ
 FC Ursidos Chișinău|Ursidos Chișinău	3Ot
-Ursk	3ce
+Ursk	3ceŲ
 Urskog–Høland Line|Urskog–Hølandsbanen	3Bu
 Urslau	3r
 Uršlja Mountain|Uršlja	3m
 URSL Visé	3Ot
 Lago do Urso|Bear Lake|Urso|Bear	2L
 Urspring	3r
-Urspringen	3ce
+Urspringen	3ceĤ
 Urstein Castle Ruins	3k
 Lake Ursu|Ursu	3L
 Ursuia	3m
@@ -441,27 +437,27 @@ Ursuline Church of St. Michael	3Bg
 Ursuline Church of the Holy Trinity	3Bg
 Ursuline College	3U
 Ursulinenkirche St. Corpus Christi	3g
-Úrsulo Galván	2cn
+Úrsulo Galván	2cnŜ
 Ursus	2MNce
 Ursus Major Mountain|Ursus Major	3m
 Ursus Minor Mountain|Ursus Minor	3m
-Ursviken	3ce
+Ursviken	3ceŶ
 Ursynów	3ce
-Urszulin	3ce
-Urt	3ace
+Urszulin	3ceŬ
+Urt	3aceĮř
 Urta	3m
 Urtaayry	3r
 Urtaburtya	3r
 Urtair	3r
 Urtamka	3r
-Ŭrtaowul	3ac
+Ŭrtaowul	3acƉ
 Urtash	3r
 Urtasvaara	3m
 Urta Tagail	3i
 Urtayelga	3r
 Urtelga	3r
 Urtene	3r
-Urtenen	3ce
+Urtenen	3ceĚ
 Urtext	3M
 Monte Urtigu|Urtigu	3m
 Igreja de Urtkva|Urtkva Saint George church|Urtkva|Urtkva Saint George	3Bg
@@ -471,21 +467,21 @@ Urts	3m
 Urtusaustegiko Dorrea	3Tk
 Uruá River|Uruá	3R
 Ilha Uruá|Uruá	3I
-Uruachi	3cn
+Uruachi	3cnŜ
 Uruaçu	3c
 Uruaçu Futebol Clube	3bt
-Urua Inyang	3cf
-Urualla	3cf
+Urua Inyang	3cfš
+Urualla	3cfš
 Uruana	3c
 Uruapan	3cn
 Rio Uruará|Uruará	3R
 Uruashraju	3m
 Praia de Uruaú|Uruaú	3p
 Rio Urubamba|Urubamba River|Urubamba	2r
-Urubamba	3cs
+Urubamba	3csũ
 Urubaxi River|Urubaxi	3R
 Ilhas Urubian|Urubian	3I
-Urubichá	3cs
+Urubichá	3csē
 Urubu Grande River|Urubu Grande	3R
 Ilha Urubuqueçaba|Urubuqueçaba Island|Urubuqueçaba	3Ii
 Uruburetama	3c
@@ -501,41 +497,41 @@ Rio Uruçuí-vermelho|Uruçuí-Vermelho River|Uruçuí-vermelho	3R
 Ilha Urucuricaia|Urucuricaia	3I
 Urucurituba	3c
 Urueña River|Urueña	3r
-Urueña	3ce
-Urueñas	3ce
-Urue Offong	3cf
-Uruétaro	3cn
+Urueña	3ceī
+Urueñas	3ceī
+Urue Offong	3cfš
+Uruétaro	3cnŜ
 Urugami Island|Urugami	3i
 Rio Uruguai|Uruguay River|Uruguai|Uruguay	1R
 Urugua-í River|Urugua-í	3r
 Uruguay Island|Uruguay	3i
 Uruguay	3N
-Uruguay Athletic Club	3t
+Uruguay Athletic Club	3tĀ
 Seleção Uruguaia de Futebol|Uruguay men's national football team	1t
 Uruguay Military School	3U
-Uruguay Montevideo Football Club|Uruguay Montevideo FC|Uruguay Montevideo	3t
-Seleção Uruguaia de Futebol Americano|Uruguay national american football team	3t
-Urukh	2cer
+Uruguay Montevideo Football Club|Uruguay Montevideo FC|Uruguay Montevideo	3tĀ
+Seleção Uruguaia de Futebol Americano|Uruguay national american football team	3tĀ
+Urukh	2cerŲ
 Uruk SC	3t
 Urulapu	3m
 Urulyunguy	3r
-Uruma	3ac
+Uruma	3acń
 Uruma City Marine History Museum|Uruma City Marine History	3u
-Urumaco	3cs
+Urumaco	3csƊ
 Sporting Fonte Nova|Urumajó Futebol Clube	3bt
 Ilha Urumar|Urumar	3I
 Urumea River|Urumea	2r
 Japanese escort ship Urumi|Urumi	3N
-Urumita	3cs
+Urumita	3csğ
 Chinese destroyer Ürümqi|Ürümqi	3N
 Urumqi Museum|Urumqi	3u
 Urumqi Art Museum|Urumqi Art	3u
 Urumqi City Planning Exhibition Hall	3u
 Uruna	3r
 Urundi	3N
-Urunga	3c
-Uruñuela	3ce
-Uruobo-Okija	3cf
+Urunga	3cċ
+Uruñuela	3ceī
+Uruobo-Okija	3cfš
 Urup	2r
 Urup Church|Urup	3g
 Rio Urupá|Urupá River|Urupá	3R
@@ -544,29 +540,29 @@ Urupadi River|Urupadi	3R
 Urupês	3c
 Urupukapuka Island|Urupukapuka	3i
 Rio Ururaí|Ururaí River|Ururaí	3R
-Ururi	3ce
+Ururi	3ceł
 Rio Uru|Uru River	3R
 Uru River	3R
-Urus	2acemr
+Urus	2acemrīƃ
 Urush	3r
 Urusha River|Urusha	3r
-Urusha	3ce
+Urusha	3ceŲ
 Urushka	3r
 Urushten	3r
 Uruskisken	3r
-Urus-Martan	3ce
+Urus-Martan	3ceŲ
 Urussanga	3c
-Urussu	3ce
+Urussu	3ceŲ
 Praia de Urussuquara|Urussuquara	3p
 Urut	3r
 Ilha Urutaí|Urutaí	3I
 Lago Uru Uru|Uru Uru Lake|Uru Uru	2L
-Uruzgān	3ac
+Uruzgān	3acą
 Urva	3r
-Urvan	3cer
+Urvan	3cerŲ
 Urvaste Church|Urvaste	3g
 Urverahu	3i
-Urville-Nacqueville	3ce
+Urville-Nacqueville	3ceĮ
 Urweltmuseum GEOSKOP	3u
 Urwelt-Museum Hauff	3u
 Urwelt-Museum Oberfranken	3u
@@ -585,29 +581,29 @@ Uryuk	3r
 Uryum	3Lr
 Uryumkan	3r
 Uryup	3r
-Uryupinsk	3ce
+Uryupinsk	3ceŲ
 Uryush	3r
-Uryv-Pokrovka	3ce
+Uryv-Pokrovka	3ceŲ
 Uryzhar	3r
-Urzainqui	3ce
+Urzainqui	3ceī
 Urzay	3r
-Urzędów	3ce
+Urzędów	3ceŬ
 Urzeitmuseum Nußdorf ob der Traisen	3u
 Urzeitpark Sebnitz	3u
-Urzejowice	3ce
+Urzejowice	3ceŬ
 Vulcão da Urzelina|Urzelina	3mv
 Pico das Urzes|Urzes	3m
 Urzeva	3r
-Urzhar	3ac
+Urzhar	3acŋ
 Urzhdon	3r
-Urzhum	3ce
+Urzhum	3ceŲ
 Urzhumka	3r
 Urzhunka	3r
-Urzica	3ce
-Urziceanca	3ce
+Urzica	3ceŰ
+Urziceanca	3ceŰ
 Urziceni	3ce
-Urzicuţa	3ce
-Urzuf	3ce
-Urzulei	3ce
-Urzy	3ce
+Urzicuţa	3ceŰ
+Urzuf	3ceƅ
+Urzulei	3ceł
+Urzy	3ceĮ
 Urzya	3r

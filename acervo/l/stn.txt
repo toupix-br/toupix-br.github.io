@@ -4,7 +4,7 @@ St Nectan's Church, Hartland	3g
 St Nectan's Kieve	3BC
 St. Nedela Church|St. Nedela	2Bg
 St. Nedelya Church|St. Nedelya	3g
-St Neots Town F.C.|St Neots Town	3Ot
+St Neots Town F.C.|St Neots Town	3Otā
 Igreja de São Nicolau|St. Nicholas' Church|São Nicolau|St. Nicholas'	1Bg
 St. Nicholas' Church|St. Nicholas'|St. Nicholas|St Nicholas	1Bg
 St. Nicholas Cathedral|St. Nicholas	1Bg
@@ -14,7 +14,6 @@ St. Nicholas Abbey Heritage Railway	3Bu
 St Nicholas, Aberdeen	3Bg
 St. Nicholas and George Church|St. Nicholas and George	3g
 St Nicholas and St Lucy Chapel, Rabat	3g
-St. Nicholas Antiochian Orthodox Cathedral, New York	3g
 St Nicholas, Bristol	3g
 St. Nicholas Built-in-a-Day Church|St. Nicholas Built-in-a-Day	3g
 St. Nicholas Cathedral, Elbląg	3Bg
@@ -42,7 +41,6 @@ St. Nicholas Church, Fehmarn	3g
 St Nicholas' Church, Gloucester	3Bg
 St. Nicholas Church Gorni	3g
 St. Nicholas Church, Hamburg	2Bg
-St. Nicholas Church in Ferești, Maramureș	3g
 St. Nicholas Church in Kiliia	3g
 St. Nicholas Church in Old Bar	3g
 St. Nicholas Church in Wysocice	3g
@@ -68,16 +66,12 @@ St Nicholas Church Wismar	3Bg
 St. Nicholas' Coastal Church|St. Nicholas' Coastal	3g
 St Nicholas Cole Abbey	3Bg
 St. Nicholas' Collegiate Church|St. Nicholas' Collegiate	3Bg
-St. Nicholas Collegiate Reformed Protestant Dutch Church|St. Nicholas Collegiate Reformed Protestant Dutch	3g
 St. Nicholas Cossack Cathedral|St. Nicholas Cossack	3g
 St. Nicholas' Deanery Church, Znojmo	3Bg
 St. Nicholas Gerakomija Church|St. Nicholas Gerakomija	3g
 St. Nicholas Greek Orthodox Church|St. Nicholas Greek Orthodox	2Bg
-St Nicholas Greek Orthodox Cathedral, London	3g
 St Nicholas in the Possad	3g
-St. Nicholas Macedonian Orthodox Church, Windsor, Ontario	3g
 St. Nicholas Mokrinsaya Church|St. Nicholas Mokrinsaya	3g
-St. Nicholas' Monastery Church, Mesopotam	3g
 Catedral de São Nicolau dos Marinheiros|St. Nicholas Naval Cathedral, St. Petersburg|São Nicolau dos Marinheiros	2Bg
 St. Nicholas of Myra Church|St. Nicholas of Myra	3g
 St. Nicholas of Myra Cathedral, Lungro	3Bg
@@ -87,7 +81,6 @@ St. Nicholas Old Church|St. Nicholas Old	3g
 St. Nicholas Old Believers Church|St. Nicholas Old Believers	3g
 St. Nicholas Orthodox Church|St. Nicholas Orthodox	3Bg
 Catedral de São Nicolau de São Paulo|St. Nicholas Orthodox Cathedral|São Nicolau de São Paulo|St. Nicholas Orthodox	3g
-St. Nicholas Orthodox Church in Lukiškės prison	3g
 St. Nicholas Orthodox church in Szczecin	3g
 St. Nicholas ortodox church|St. Nicholas ortodox	3Bg
 St Nicholas Priory	3Bu

@@ -8,8 +8,8 @@ Al-Sadeq SC	3t
 Al Saeed University|Al Saeed	3U
 Al Safa FC|Al Safa	3t
 Al-Safa' Beirut Sporting Club|Safa SC	2t
-Alsager	3ce
-Alsager Town F.C.|Alsager Town	3Ot
+Alsager	3ceİ
+Alsager Town F.C.|Alsager Town	3Otā
 Al-Sahel FC|Al-Sahel	3t
 Al-Sahel SC	3t
 Al Said	3N
@@ -45,9 +45,9 @@ Al-Sareeh Sports Club|Al-Sareeh SC	3t
 Alsa Torina reservoir	3L
 Al Sawa'ed	3t
 Al Sayah Island|Al Sayah	3i
-Alsbach-Hähnlein	3ce
+Alsbach-Hähnlein	3ceĤ
 Als Church	3g
-Alsdorf	3ce
+Alsdorf	3ceĤ
 Alsea River|Alsea	3r
 USS Alsea|Alsea	3N
 Alsea Falls|Alsea	3C
@@ -58,13 +58,13 @@ Alsek River|Alsek	2r
 Al-Sekka Al-Hadid	3t
 Al Selmiyah Club	3t
 Alsenbrücke	3o
-Alseno	3ce
+Alseno	3ceł
 Alsensjön	3L
-Alsenz	3cer
+Alsenz	3cerĤ
 Lake Alserio|Alserio	3L
-Alserio	3ce
+Alserio	3ceł
 Álsey	3i
-Alsfeld	3ce
+Alsfeld	3ceĤ
 Al-Shaab|Al-Shaab CSC	2t
 Al-Sha'ab Hadramaut	3t
 Al-Sha'ab Ibb|Shaab Ibb SCC	3t
@@ -91,11 +91,11 @@ Al-Sharqiya SC	3t
 Al-Shat S.C.	3t
 al-Sheikh Deeb Castle|al-Sheikh Deeb	3Bk
 Al-Sheikh Hussein FC|Al-Sheikh Hussein	3t
-Alsheim	3ce
+Alsheim	3ceĤ
 Al Shinana Tower	3T
 Al Shindagha Museum|Al Shindagha	3u
 Al-Shirqat FC|Al-Shirqat	3t
-Al Shirūj	3ac
+Al Shirūj	3acƌ
 Al-Shoalah	3t
 Al Shomoukh Palace|Al Shomoukh	3Bk
 Al-Shorija SC	3t
@@ -112,31 +112,31 @@ Alšia	3r
 Al-Sihha wal-Bi'a SC	3t
 Al-Sikak SC	3t
 Alsike church|Alsike	3g
-Alsike	3ce
+Alsike	3ceŶ
 Alsina Bridge|Alsina	3Bo
 Al-Sinaa	3t
 Al-Sinaat Al-Harbiya SC	3t
 Al-Sinaat Al-Kahrabaiya	3t
-Alsip	3cn
+Alsip	3cnƇ
 Al-Siyaha SC	3t
 Alskog Church|Alskog	3Bg
-Alsleben	3ce
+Alsleben	3ceĤ
 Alsma	3r
 Alsnö hus	3Bk
-Alsodux	3ce
-Alsónémedi	3ce
+Alsodux	3ceī
+Alsónémedi	3ceĻ
 Aĺšoŭka	3r
 Al Soukour	3t
 Alsóváros Franciscan church, Nagykanizsa	3g
 Alsóváros Reformed church in Târgu Mureș	3g
-Alsózsolca	3ce
+Alsózsolca	3ceĻ
 Åls stenhus	3k
 Alssund Bridge|Alssund	3Bo
 Alsta	2i
 Alstadhaug Church|Alstadhaug	3Bg
 Alstahaug Church|Alstahaug	3Bg
 Ål stavkirke	3g
-Alstead	3cn
+Alstead	3cnƇ
 USS Alstede|Alstede	3N
 Alster	2Nr
 Alsterån	3r
@@ -145,11 +145,11 @@ Alstermo IF Fotboll	3Ot
 Alsters herrgård	3Bu
 MV Alsterufer|Alsterufer	3N
 Alsterweiler Schlössel	3k
-Alsting	3ce
+Alsting	3ceĮ
 Mount Alston|Alston	3m
-Alston	3ce
+Alston	3ceİ
 Alston Arches Viaduct	3o
-Alstonville	3c
+Alstonville	3cċ
 Al-Subaie Palace|Al-Subaie	3k
 Al Subeaei Tower Complex	3ABT
 Al-Sudour SC	3t
@@ -158,7 +158,7 @@ Al-Sukar SC	3t
 Al-Sulaikh SC	3t
 Al-Sumoud SC	3t
 Alsunga Castle|Alsunga	3Bk
-Alsunga	3ce
+Alsunga	3ceő
 Alsuper	3M
 Alsusyogan	3r
 Al-Suwaiq|Al-Suwaiq Club	2t

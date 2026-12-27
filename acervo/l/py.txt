@@ -16,7 +16,7 @@ Pyandymyyakha	3r
 P'yanka	2r
 Pyantymyogan	3r
 Pyaozero	2L
-Pyaozerskiy	3ce
+Pyaozerskiy	3ceŲ
 Pyapon	3ac
 Pyartsoreyakha	3r
 Pyartus	3r
@@ -30,23 +30,22 @@ Pyaterochka	3M
 Pyateyyakha	3r
 Pyatidyrka	3r
 Pyatigorsk	3ce
-Pyatigorskiy	3ce
+Pyatigorskiy	3ceŲ
 Pyatigorsk Local Museum|Pyatigorsk Local	3Bu
 Pyatigorsk State University|Pyatigorsk State	3U
-Pyatikhatka	3ce
+Pyatikhatka	3ceƅ
 Pyativyorstka	3r
 Pyatizvyozdnaya	3M
 Pyatnadtsataya	3r
 Pyatnikyakha	3r
 Pyatnitskaya Tower	3T
-Pyatnitskaya Tower, Troitse-Sergiyeva Lavra	3T
-Pyatnitskoye	3ce
+Pyatnitskoye	3ceŲ
 Pyatomboyyu	3r
 Pyatovskaya Viska	3r
-Pyatovskiy	3ce
-Pyatryshki	3ce
+Pyatovskiy	3ceŲ
+Pyatryshki	3ceĕ
 Pyatumboy	3r
-P'yatypill'ya	3ce
+P'yatypill'ya	3ceƅ
 Pyavarkuta	3r
 Pyay University|Pyay	3U
 Pyay	3ac
@@ -55,7 +54,7 @@ Pyayve	3r
 Pyazhelka	3r
 Pyazhma	3r
 Pycha	3r
-Pychas	2cer
+Pychas	2cerŲ
 Pycha-Voyvozh	3r
 Pychayol	3r
 Pychim	3r
@@ -67,36 +66,36 @@ Pye Green BT Tower	3T
 Pyela	3r
 Pyelka	3r
 Pyeongchang FC|Pyeongchang	3t
-Pyeongchang	3ac
+Pyeongchang	3acŉ
 Pyeongchang United FC|Pyeongchang United	3t
 Pyeongildo	3i
 Pyeongtaek University|Pyeongtaek	3U
 Pyeongtaek Citizen FC|Pyeongtaek Citizen	3t
 Pyesachanka|Piesačanka	3r
-Pyetrykaw	3ce
+Pyetrykaw	3ceĕ
 Lac des Pygargues|Pygargues	3L
 Pyhä-Häkki National Park|Pyhä-Häkki	2BP
-Pyhäjärvi	1Lce
-Pyhäjoki	3cer
+Pyhäjärvi	1Lceĭ
+Pyhäjoki	3cerĭ
 Pyhä-Luosto National Park|Pyhä-Luosto	2BP
 Pyhämaa Church|Pyhämaa	3g
 Pyhämaa Old Church|Pyhämaa Old	3g
 Catedral de Santo Henrique|Pyhän Henrikin katedraali|Santo Henrique	2Bg
 Pyhän Kolminaisuuden kirkko	3Bg
 Pyhän sydämen kappeli, Helsinki	3g
-Pyhäntä	3ce
+Pyhäntä	3ceĭ
 Pyhäranta Church|Pyhäranta	3g
-Pyhäranta	3ce
+Pyhäranta	3ceĭ
 Pyhäsaari	3i
-Pyhäsalmi	3ce
-Pyhäselkä	3Lce
+Pyhäsalmi	3ceĭ
+Pyhäselkä	3Lceĭ
 Pyhätunturi	3m
 Pyhävesi	3L
 Pyhikki	3L
-Pyhra	3ce
+Pyhra	3ceĊ
 Pyhrner Kampl	3m
 Pyhtää Church|Pyhtää	3g
-Pyhtää	3ce
+Pyhtää	3ceĭ
 Pyinmana	3ac
 Pyin Oo Lwin	3ac
 Pykara	3BCr
@@ -112,27 +111,27 @@ Pykhtyneigay	3r
 Pykoyayakha	3r
 Pyktyganyogan	3r
 Pyl	3r
-Pýla	3ce
+Pýla	3ceĢ
 HMS Pylades|Pylades	3N
 Pylaía	3ce
-Pyle	3ce
+Pyle	3ceİ
 Pylema	3r
 Pylets	3L
-Pylí	3ce
+Pylí	3ceĵ
 Pyli Kos F.C.|Pyli Kos	3Ot
 Pylinskaya River|Pylinskaya	3r
 Pylkiy	3N
 Pylkönmäki Church|Pylkönmäki	3g
-Pylkönmäki	3ce
+Pylkönmäki	3ceĭ
 Pylon Peak|Pylon	3m
 Pylons of Messina	3BT
-Pýlos	3ce
+Pýlos	3ceĵ
 Pylosovka	3r
-Pylypets	3ce
+Pylypets	3ceƅ
 Pylyp Orlyk International Classical University|Pylyp Orlyk International Classical	3U
 Pylyu	3r
-Pymatuning Central	3cn
-Pymble	3c
+Pymatuning Central	3cnƇƯ
+Pymble	3cċ
 Pymmes Brook	3r
 Pymta	3r
 Pymvashor	3r
@@ -141,7 +140,7 @@ Pynovka	3r
 Pynsur	3r
 Pynya river|Pynya	3r
 Pyokhgykipelikigol	3r
-Pyŏksŏng-ŭp	3ac
+Pyŏksŏng-ŭp	3acň
 P’yŏngsŏng	3ac
 Pyongyang	1M
 Pyongyang FC|Pyongyang	3t
@@ -149,8 +148,6 @@ Pyongyang Agricultural College	3U
 Pyongyang City Sports Club	2t
 Pyongyang Cultural Exhibition Centre	3u
 Pyongyang General Hospital	3ABT
-Pyongyang Han Tok Su University of Light Industry	3U
-Pyongyang Jang Chol-gu University of Commerce	3U
 Pyongyang Maternity Hospital	3ABT
 Pyongyang Medical University|Pyongyang Medical	3U
 Pyongyang Metro Museum|Pyongyang Metro	3Bu
@@ -158,10 +155,8 @@ Pyongyang Railway Museum|Pyongyang Railway	3Bu
 Pyongyang Sci-Tech Complex	3Bu
 Torre de TV de Pyongyang|Pyongyang TV Tower	2BT
 Pyongyang University of Architecture	3U
-Pyongyang University of Dramatic and Cinematic Arts	3U
 Pyongyang University of Fine Arts	3U
 Pyongyang University of Foreign Studies	3U
-Pyongyang University of Mechanical Engineering	3U
 Universidade de Ciência e Tecnologia de Pyongyang|Pyongyang University of Science and Technology|Ciência e Tecnologia de Pyongyang	2U
 Pyöräsaari	3i
 Pyorka	3r
@@ -172,7 +167,7 @@ Pyot	3r
 Pyoza	2r
 Pypiny Estate, Saratov	3u
 Pyr	3r
-Pyra	3cer
+Pyra	3cerŲ
 Pyram	3r
 Pyramid Lake|Pyramid	2L
 Pyramid Island|Pyramid	2Li
@@ -192,17 +187,17 @@ Pyramid Rock	3i
 HMS Pyramus|Pyramus	3N
 Pyranka	3r
 Pyrasos F.C.|Pyrasos	3Ot
-Pyrbaum	3ce
+Pyrbaum	3ceĤ
 Parque Nacional dos Pirenéus|Pyrénées National Park|Pirenéus|Pyrénées	2BP
 Pyrex	2M
 Pyreyyakha	3r
 Pyrgan	3r
 Pyrgetos F.C.|Pyrgetos	3Ot
-Pyrgetós	3ce
+Pyrgetós	3ceĵ
 Pyrgo Park	3k
-Pyrgos	2ce
+Pyrgos	2ceĢ
 Pyrgos Tower	3BT
-Pyriatyn	3ce
+Pyriatyn	3ceƅ
 Pyriatyn National Nature Park	3BP
 Pyrites Island|Pyrites	3i
 Pyrkagigay	3r
@@ -229,18 +224,18 @@ Pyryatanyo	3r
 Pyryayakha	3r
 Pyrza	3r
 Pyrzyan	3r
-Pyrzyce	3ce
+Pyrzyce	3ceŬ
 Pysanka Museum|Pysanka	2Bu
-Pyšely	3ce
+Pyšely	3ceģ
 Pysen	3i
-Pyshchug	3cer
+Pyshchug	3cerŲ
 Pyshega	2r
 Pyshentsa	3r
 Pyshey	3r
 Pyshkets	3r
-Pyshma	2cer
+Pyshma	2cerŲ
 Pyshya	3r
-Pyskowice	3ce
+Pyskowice	3ceŬ
 Pyskowice railway museum|Pyskowice railway	3Bu
 Pyšný štít	3m
 Pysochemyol	3r
@@ -248,14 +243,14 @@ Pyšolec	3Bk
 Pysoma	3r
 Pyssa	3r
 Pyssoma	3r
-Pysznica	3ce
+Pysznica	3ceŬ
 Pytal	3r
-Pytalovo	3ce
+Pytalovo	3ceŲ
 HMS Pytchley|Pytchley	3N
 Pythagoras Peak|Pythagoras	3m
 Pythagoras Museum|Pythagoras	3u
 Pythagoras Mechanical Workshop Museum|Pythagoras Mechanical Workshop	3Bu
-Pythagóreio	3ce
+Pythagóreio	3ceĵ
 Pythia Island|Pythia	3i
 Python Bridge|Python	3Bo
 Lac Pythonga|Pythonga	3L
@@ -265,7 +260,7 @@ Pytlák	3m
 Pyttebron	3o
 Pyttodyakha	3r
 Pytyagun	3r
-Pytyakh	3cer
+Pytyakh	3cerŲ
 Pytyryu	3r
 Pyu	3ac
 Pyudlya	3r
@@ -287,7 +282,7 @@ Pyurmanongy	3r
 Pyurmylkike	3r
 Pyurneney	3r
 Pyusyokyke	3r
-Pyūthān	3ac
+Pyūthān	3acť
 Pyvesa	3r
 Pyvsyana	3r
 Pyvsyanyu	3r
@@ -304,7 +299,7 @@ Pyysaari	3i
 Pyytti	3i
 Pyyvesi	3L
 Pyzas	3r
-Pyzdry	3ce
+Pyzdry	3ceŬ
 Pyzdry Land Museum|Pyzdry Land	3u
 Pyzep	3r
 Pyzh River|Pyzh	3r

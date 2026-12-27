@@ -9,10 +9,9 @@ Unitarian church in Kocsord	3g
 Unitarian church in Sânmiclăuș, Alba	3g
 Unitarian church in Sânvăsii, Mureș	3g
 Unitarian church in Târnăveni	3g
-Unitarian Universalist Church of Arlington	3g
-Unitarian Universalist Church of Berkeley	3g
 Unitas	3N
 Unitas '30	3Ot
+Unitas Sciacca Calcio	3Ă
 Unitas Sports Club	3Ot
 Unitech F.C.|Unitech	3t
 Unitec Institute of Technology	3U
@@ -71,14 +70,10 @@ SS United States|United States	2i
 USS United States|United States	2N
 United States Mountain|United States	3m
 Academia da Força Aérea dos Estados Unidos|United States Air Force Academy	2U
-Capela de Cadetes da Academia da Força Aérea dos Estados Unidos|United States Air Force Academy Cadet Chapel	3Bg
 United States Army Armor School	3U
 United States Army Aviation Museum|United States Army Aviation	3Bu
-United States Army Field Artillery School	3U
 United States Army Infantry School	3U
 United States Army Medical Department Museum|United States Army Medical Department	3u
-United States Army Medical Department Center and School	3U
-United States Army Ordnance Training Support Facility	3Bu
 United States Army Sniper School	3U
 Hall da Fama dos Astronautas dos Estados Unidos|United States Astronaut Hall of Fame	3Bu
 United States Capitol Visitor Center	3Bu
@@ -89,10 +84,8 @@ United States Customshouse	3u
 United States Express Company Building	3AT
 Museu Memorial do Holocausto dos Estados Unidos|United States Holocaust Memorial Museum|Memorial do Holocausto dos Estados Unidos|United States Holocaust Memorial	2Bu
 United States International University|United States International	3U
-United States International University Africa	3U
 United States Lightship Nantucket	3N
 United States Lightship WLV-613|WLV-613	3N
-United States Marine Corps School of Infantry	3U
 Seleção de Futebol dos Estados Unidos|United States men's national soccer team	1t
 United States Merchant Marine Academy	3U
 Academia Militar dos Estados Unidos|United States Military Academy	1BUu
@@ -104,7 +97,6 @@ United States Olympic & Paralympic Museum|United States Olympic & Paralympic	3u
 United States Post Office	3u
 United States Service academies	3U
 United States Vice Presidential Museum|United States Vice Presidential	3u
-Seleção das Ilhas Virgens Americanas de Futebol|United States Virgin Islands men's national soccer team	2t
 United Tower	3AT
 United Tribes Technical College	3U
 United Victory	3t
@@ -117,7 +109,7 @@ HMS Unity|Unity	2N
 Unity University|Unity	3U
 Unity FC|Unity	3t
 Unity Bridge|Unity	3o
-Unity	3cn
+Unity	3cnĖƇ
 Unity Bridge 2	3o
 Unity Chapel	3Bg
 Unity of Lynn	3N

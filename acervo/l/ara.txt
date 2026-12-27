@@ -1,4 +1,4 @@
-Araal	3ac
+Araal	3acŪ
 ARA Almirante Brown	3N
 ARA Almirante Domecq Garcia	3N
 ARA Almirante Storni	3N
@@ -6,9 +6,7 @@ Araara Island|Araara	3i
 ARA Azopardo	3N
 Mount Arab|Arab	3m
 HMS Arab|Arab	2N
-Arab	3cn
-Arab Academy for Management, Banking and Financial Sciences	3U
-Arab Academy for Science and Technology and Maritime Transport	3U
+Arab	3cnƇƐ
 Arava|Arabah	2d
 ARA Bahía Agradable	3N
 ARA Bahía Aguirre	3N
@@ -16,13 +14,13 @@ ARA Bahía Buen Suceso	3N
 ARA Bahía San Blas	3N
 Arab American University|Arab American	3U
 Arab American National Museum|Arab American National	3Bu
-Araban	3ac
+Araban	3acƃ
 ‘Arab ar Rashāydah	3ac
 Arabella	3N
 Araberg	3m
 Arabi Island|Arabi	2i
 Monte Arabí|Arabí	3m
-Arabi	3cn
+Arabi	3cnƇƟ
 Arabia Deserta	2d
 Arabia Mountain	3m
 Arabian Falcons FC|Arabian Falcons	3t
@@ -48,7 +46,7 @@ Burgruine Araburg|Araburg	3Bk
 Arabutã|SS Arabutan|Arabutan	3N
 Instituto do Mundo Árabe|Arab World Institute	2Bu
 Arabyl-Aryta	3i
-Arac	3acr
+Arac	3acrƃ
 Arača	3Bg
 Araçá River|Araçá	3R
 Praia do Araçá|Araçá	3p
@@ -71,15 +69,15 @@ Rio Aracatiaçu|Aracatiaçu River|Aracatiaçu	3R
 Rio Aracatimirim|Aracatimirim River|Aracatimirim	3R
 Ilha de Araçatuba|Ilha da Fortaleza|Araçatuba	3Ii
 Praia de Araçatuba|Araçatuba	3p
-Araceli	3ac
+Araceli	3acŪ
 Aracena Island|Aracena	2i
-Aracena	3ce
+Aracena	3ceī
 ARA Cervantes	3N
 Arach	3r
-Arâches-la-Frasse	3ce
+Arâches-la-Frasse	3ceĮ
 Ara–Chhapra Bridge|Ara–Chhapra	3Bo
 Arachnaion	3m
-Aráchova	3ce
+Aráchova	3ceĵ
 Arachthos	2r
 Rio Araci|Araci River	3r
 ARA Ciudad de Rosario	3N
@@ -99,13 +97,13 @@ Aracynthus	3m
 Mount Arad|Arad	3m
 Arad	3a
 Rio Arada|Arada River|Arada	3r
-Arada	3c
-Aradac	3ce
+Arada	3cĸ
+Aradac	3ceű
 Aradam|RN Aradam	3N
-Ārādān	3ac
-Aradas	3ce
+Ārādān	3acŁ
+Aradas	3ceŭ
 Rio Arade|Arade River|Arade	2r
-Aradeo	3ce
+Aradeo	3ceł
 Qal'at Arad|Arad Fort	3Bk
 Aradíppou	3ce
 Arad Museum Complex	3Bu
@@ -115,15 +113,15 @@ ARA El Plata	3N
 ARA Entre Rios	3N
 ARA Espora	3N
 ARA Estrecho de San Carlos	3N
-Arafat	3cf
-Arafo	3ce
+Arafat	3cfŚ
+Arafo	3ceī
 ARA Forrest	3N
 ARA Fortuna III	3N
 ARA Francisco de Gurruchaga|USS Luiseno|Luiseno	3N
 Mount Arafune|Arafune	3m
 Aragarças	3c
 ARA Garibaldi	3N
-Aragats|Mount Aragats	1ac
+Aragats|Mount Aragats	1acć
 FC Aragats|Aragats	3t
 ARA General Belgrano	2N
 Arago	3N
@@ -132,8 +130,8 @@ ARA Gómez Roca	3N
 Rio Aragón|Aragón	2r
 Spanish cruiser Aragon|Aragon	3N
 Aragón F.C.|Aragón	3t
-Aragon	3cn
-Aragona	3ce
+Aragon	3cnƇƗ
+Aragona	3ceł
 Aragonbrug	3o
 Aragonese Castle|Aragonese	2Bk
 Aragonese Museum of Paleontology	3Bu
@@ -146,7 +144,7 @@ Arag-Tower	3ABT
 Rio Aragua|Aragua River|Aragua|Araguá River	3Rr
 Aragua	3cs
 Aragua de Barcelona	3cs
-Aragua Fútbol Club	3t
+Aragua Fútbol Club	3tĀ
 Rio Araguaia|Araguaia River|Araguaia	1R
 Parque Nacional do Araguaia|Araguaia National Park|Araguaia	2BP
 CT Araguaia|Araguaia	3N
@@ -155,7 +153,7 @@ Araguanã	3c
 Araguari Atlético Clube	3bt
 Rio Araguari|Araguari River	3Rr
 ARA Guerrico	3N
-Aragüés del Puerto	3ce
+Aragüés del Puerto	3ceī
 Araguez Island|Araguez	3i
 Ara Güler Museum|Ara Güler	3Bu
 Aragvi River|Aragvi	2r
@@ -163,13 +161,13 @@ FC Aragvi Dusheti|Aragvi Dusheti	3t
 ARA Hércules	3N
 ARA Heroína	3N
 ARA Hipólito Bouchard|Hipólito Bouchard	3N
-Arahuay	3cs
-Arahuetes	3ce
+Arahuay	3csũ
+Arahuetes	3ceī
 Rio Arahura|Arahura River|Arahura	3r
 Arahura	3N
 Arai Castle|Arai	3k
-Arai	3ac
-Araia	3ce
+Arai	3acń
+Araia	3ceī
 HMS Warrior|Warrior|ARA Independencia	2BNu
 ARA Ingeniero Julio Krause	3N
 Ara Institute of Canterbury	3U
@@ -203,28 +201,28 @@ Araki Island|Araki	3i
 Rio Araquil|Arakil River|Araquil|Arakil	3r
 Araki Syuseikan Museum|Araki Syuseikan	3Bu
 Arakkal Museum|Arakkal	3Bu
-Arakkonam	3ac
-Araklı	3ac
+Arakkonam	3acĿ
+Araklı	3acƃ
 Araklıspor	3t
 Arakoon National Park|Arakoon	3BP
 FC Araks|FC Araks Ararat|Araks|Araks Ararat	3t
-Arak’s	3ac
+Arak’s	3acć
 FC Araks Ararat|Araks Ararat FC|Araks Ararat	2t
 Åraksfjorden	3L
 Lake Arakul|Arakul	3L
 Arak University of Medical Sciences	3U
 Arak University of Technology	3U
-Arakvāz-e Malekshāhī	3ac
+Arakvāz-e Malekshāhī	3acŁ
 Arakwal National Park|Arakwal	3BP
-Aral	3ac
+Aral	3acĞ
 ARA La Argentina	2N
 Aral AG	2M
 ARA La Plata	3N
 ARA La Rioja	3N
 Aralcha	3r
 Araldite	3M
-Aralez	3ac
-Aralık	3ac
+Aralez	3acć
+Aralık	3acƃ
 Aral Karakum	2d
 Deserto de Aralkum|Aralkum	1d
 Aralkum National Nature Park	3P
@@ -236,67 +234,67 @@ Araluen Cultural Precinct	3Bu
 ARA Luisito	3N
 Åram Church|Åram	3Bg
 Aramá River|Aramá	3R
-Arama	3ce
+Arama	3ceī
 Aramac Tramway Museum|Aramac Tramway	3u
-Aramango	3cs
+Aramango	3csũ
 Aramark Tower	3ABT
 Aramashka	3r
-Aramawayan	3ac
-Aramayuan	3ac
+Aramawayan	3acŪ
+Aramayuan	3acŪ
 Aramazd	3m
-Arāmbāgh	3ac
+Arāmbāgh	3acĿ
 Arambagh Football Academy	3t
 Arambagh Krira Sangha	3t
-Aramberri	3cn
-Arambol	3ac
+Aramberri	3cnŜ
+Arambol	3acĿ
 Aramco Stadium|Aramco	3E
 Seleção dos Arameus de Futebol|Aramean Syriac football team|Aramean Syriac Football Association	3t
-Aramecina	3c
+Aramecina	3cĸ
 Syrianska Botkyrka IF|Arameiska-Syrianska Botkyrka IF	3Ot
 ARA Mendoza	3N
-Aramengo	3ce
-Aramil	3ce
+Aramengo	3ceł
+Aramil	3ceŲ
 Aramilka	3r
 Teia Maru|MS Aramis|Aramis	3N
 USS Aramis|Aramis	3N
 ARA Misiones	3N
 Aram Khachaturian Museum|Aram Khachaturian	2Bu
 Aramoko-Ekiti	3cf
-Aramon	3ce
+Aramon	3ceĮ
 ARA Monsumen	3N
 ARA Moreno	3N
-Aramus	3ac
+Aramus	3acć
 Aramusi diq	3m
 Aramus Tsiranavor church|Aramus Tsiranavor	3g
 Ilhas de Aran|Aran Islands|Aran	1i
-Aran	2Nacr
+Aran	2NacrČƃ
 Aranaí	3I
 Ilha Aranaí|Aranaí	3I
 Arana Jauregia	3k
 Arana Jauregia, Izurtza	3k
 Ilha do Aranap|Aranap	3I
 Ilha Aranapé|Aranapé	3I
-Aranarache	3ce
+Aranarache	3ceī
 ARA Narwal	3N
-Aranas Sur	3ac
+Aranas Sur	3acŪ
 Ilha Aranatuba|Aranatuba	3I
 Aran Benllyn	3m
 Ārān Bīdgol	3ac
 Aranburu jauregia	3Bk
 Rio Aranca|Aranca River|Aranca	3r
-Arancay	3cs
+Arancay	3csũ
 Lago Arancio|Arancio	3L
-Arancón	3ce
+Arancón	3ceī
 Rio Aranda|Aranda river|Aranda	3r
-Aranda	3ac
-Aranda de Duero	3ce
-Aranda de Moncayo	3ce
-Arandas	3cn
-Arándiga	3ce
-Arandilla	3cer
-Arandilla del Arroyo	3ce
-Arandina Club de Fútbol|Gimnástica Arandina CF	3Ot
-Arandis	3cf
+Aranda	3acŪ
+Aranda de Duero	3ceī
+Aranda de Moncayo	3ceī
+Arandas	3cnŜ
+Arándiga	3ceī
+Arandilla	3cerī
+Arandilla del Arroyo	3ceī
+Arandina Club de Fútbol|Gimnástica Arandina CF	3Otă
+Arandis	3cfş
 SS Arandora Star|Arandora Star	3N
 Aranđelovac	3ce
 USS Araner|Araner	3N
@@ -304,51 +302,52 @@ Aranets	3r
 ARA Neuquén|HMNZS Hickleton	3N
 Aran Fawddwy	3m
 Arang Island|Arang	3i
-Arang	3ac
-Aranga	3ce
-Ārangaon	3ac
+Arang	3acĿ
+Aranga	3ceī
+Ārangaon	3acĿ
 Arangastakh	3i
-Aranguren	3cs
+Aranguren	3csĉ
 Praia das Aranhas|Aranhas	3p
 Arani river|Arani	3r
-Arani	3cs
-Aranitas	3ce
+Arani	3csē
+Aranitas	3ceĆ
 Aranjuez River|Aranjuez	3r
+Aranjuez	3ī
 Aran Laai Island|Pulau Aran Laai|Aran Laai	3i
 Aranmula Mangattu Palace|Aranmula Mangattu	3k
-Arano	3ce
-Aranos	3cf
-Ara Nova	3ce
+Arano	3ceī
+Aranos	3cfş
+Ara Nova	3ceł
 Aransas River|Aransas	3r
-Aransas Pass	3cn
-Arantāngi	3ac
-Arantepacua	3cn
-Arantza	3ce
+Aransas Pass	3cnƇƲ
+Arantāngi	3acĿ
+Arantepacua	3cnŜ
+Arantza	3ceī
 Arantzibia tower house	3Bk
-Arañuel	3ce
+Arañuel	3ceī
 ARA Nueve de Julio	3N
 Aranui 5	3N
 Aranuka	2i
 Aranuka, Tabiteuea	3i
-Aranyaprathet	3ac
+Aranyaprathet	3acſ
 Arany-hegy	3m
-Aranyosapáti	3ce
+Aranyosapáti	3ceĻ
 Arany Sas pharmacy museum|Arany Sas pharmacy	3Bu
-Aranza	3cn
-Aranzazu	3cs
-Aranzueque	3ce
-Arao	3ac
+Aranza	3cnŜ
+Aranzazu	3csğ
+Aranzueque	3ceī
+Arao	3acń
 Araopán Tepuy	3m
 Ponte Ferroviária do Arão|Arão Railway Bridge|Ferroviária do Arão|Arão Railway	3Bo
-Araouane	3cf
+Araouane	3cfŗ
 Lake Arapa|Arapa	3L
-Arapa	3cs
+Arapa	3csũ
 Ara Pacis	2u
 Arap Islet|Arap Adası	3i
 USS Arapaho|Arapaho	3N
-Arapaho	3cn
+Arapaho	3cnƇƭ
 USS Arapahoe|Arapahoe	3N
-Arapahoe	3cn
+Arapahoe	3cnƇƧ
 ARA Palace	3Bk
 Arapaoa Island|Arapaoa	2i
 Rio Arapaoa|Arapaoa River|Arapaoa	3r
@@ -362,12 +361,12 @@ ARA Patagonia	3N
 ARA Patria	3N
 Arapey Chico River|Arapey Chico	3r
 Arapey Grande River|Río Arapey Grande|Arapey Grande	3r
-Arapgir	3ac
+Arapgir	3acƃ
 ARA Piedra Buena	3N
 Arapikha	3r
 Spanish ironclad Arapiles|Arapiles	3N
 Mount Arapiles|Arapiles	3m
-Arapiles	3ce
+Arapiles	3ceī
 Ilha Arapiranga|Arapiranga	3I
 Ilha Arapiriri|Arapiriri	3I
 Ilha Arapiuns|Arapiuns	3I
@@ -378,7 +377,7 @@ ARA Presidente Sarmiento	3N
 Arapsu Bridge|Arapsu	3Bo
 Praia de Arapuca|Arapuca beach|Arapuca	3p
 ARA Puerto Deseado	3N
-Arapuey	3cs
+Arapuey	3csƊ
 ARA Pueyrredón	3N
 Lake Arapuni|Arapuni	3L
 Arapuni Suspension Bridge|Arapuni Suspension	3Bo
@@ -399,7 +398,7 @@ Ilha Araraquara|Araraquara	3I
 Arara River	3R
 Araras River|Araras	3R
 Ilha das Araras|Araras	2I
-Ararat	2Mac
+Ararat	2Macċ
 HMAS Ararat|Ararat	3N
 Mount Ararat|Ararat	3m
 Ararat-Eskijian Museum|Ararat-Eskijian	3u
@@ -408,7 +407,7 @@ Ararat SC	3t
 FC Ararat Tallinn|Ararat Tallinn	3Ot
 Japanese destroyer Arare|Arare	3N
 Lake Arareco|Arareco	3L
-Arāria	3ac
+Arāria	3acĿ
 ARA Río Santiago	3N
 Araripe	3c
 Araripina	3c
@@ -417,14 +416,14 @@ Ararirá River|Ararirá	3R
 Rio Arari|Arari River	3R
 ARA Rivadavia	3N
 Ara River	3r
-Araró	3cn
+Araró	3cnŜ
 ARA Robinson	3N
 Ara Rock	3m
-Araromi-Opin	3cf
+Araromi-Opin	3cfš
 ARA Rosales	3N
 Araruna	3c
 Rio Arax|Aras River|Arax|Aras	1r
-Aras	3ace
+Aras	3aceīƃ
 Arasalar River|Arasalar	3r
 ARA Salta	3N
 ARA San Juan	2N
@@ -437,37 +436,37 @@ ARA Santísima Trinidad	3N
 Arasar	3m
 ARA Sarandí	3N
 Ara Sargsyan and Hakob Kojoyan house museum|Ara Sargsyan and Hakob Kojoyan house	3Bu
-Aras-asan	3ac
+Aras-asan	3acŪ
 Arasawa Dake	3m
 Arasbarã|Arasbaran	2m
 Arasbaran national park|Arasbaran	3BP
 Åråsen stadion	2E
-Ar-Asgat	3ac
+Ar-Asgat	3acř
 Arashi|Japanese destroyer Arashi	2N
 Mount Arashi|Arashi	3m
 Mount Arashima|Arashima	3m
 Japanese destroyer Arashio|Arashio	2N
-Arashiyama	2acm
+Arashiyama	2acmń
 Araskan	3r
 Rio Araso|Aratso|Araso	3r
 ARA Spiro	3N
 Aras Reservoir	3L
 Arasta Bridge|Arasta	3o
 Arata River|Arata-gawa|Arata	3r
-Arata	3cs
+Arata	3csĉ
 Mount Arataki|Arataki	3m
 Aratakisan Castle|Aratakisan	3Bk
 Arataki Visitor Centre	3u
 ARA Teniente Olivieri	3N
 Aratere	3N
-Aratichanguío	3cn
+Aratichanguío	3cnŜ
 Araticu River|Araticu	3R
 Aratika	2i
 Aratka	3r
 Arato	3L
 Arato Castle|Arato	3k
-Aratoca	3cs
-Áratos	3ce
+Aratoca	3csğ
+Áratos	3ceĵ
 Aratsu Bridge|Aratsu	3Bo
 Rio Aratu|Aratu River|Aratu	3R
 Praia de Aratuba|Aratuba	3p
@@ -481,7 +480,7 @@ Arauca	3cs
 Araucano	3N
 Parque Nacional das Araucárias|Araucárias National Park|Araucárias	3BP
 Palácio das Araucárias|Araucárias	3Bk
-Arauco	3cs
+Arauco	3csĉ
 Castelo de Araújo|Araúxo Castle|Araújo|Araúxo	3k
 Rio Araújo|Araújo	3R
 Ilha do Araújo|Araújo	3I
@@ -490,21 +489,22 @@ Ilha dos Araújos de Dentro|Araújos de Dentro	3I
 Ilha dos Araújos de Fora|Araújos de Fora	3I
 Ilha dos Araújos do Meio|Araújos do Meio	3I
 Araukhokh	3m
-Araulí	3c
+Araulí	3cĸ
 Araullo University|Araullo	3U
-Arauquita	3cs
+Arauquita	3csğƊ
 Araure	3cs
 ARA Uruguay	3BNu
-Arauzo de Miel	3ce
-Arauzo de Salce	3ce
-Arauzo de Torre	3ce
+Arauzo de Miel	3ceī
+Arauzo de Salce	3ceī
+Arauzo de Torre	3ceī
+Aravaca CF	3ă
 Aravalle River|Aravalle	3r
 Aravan River|Aravan	3r
-Aravan	3ac
+Aravan	3acņ
 ARA Veinticinco de Mayo	2N
 Aravena	3i
 Araviana River|Araviana	3r
-Aravissós	3ce
+Aravissós	3ceĵ
 SS Arawa|Arawa	3N
 Arawa	3Nc
 Arawak Cay	3i
@@ -513,16 +513,16 @@ Rio Arawhata|Arawhata River|Arawhata	3r
 Araxes River|Araxes	3r
 Ilha Araxical|Araxical	3I
 Aray Bridge|Aray	3Bo
-Araya	3cs
+Araya	3csƊ
 Mount Arayat|Aláya|Arayat	2mv
 USS Arayat|Arayat	3N
 Arayat	3ac
 Mount Arayat National Park|Arayat National Park|Mount Arayat	3BP
 Araysu	3r
-Arazane	3cf
-Arazap’	3ac
+Arazane	3cfœ
+Arazap’	3acć
 Arazas River|Arazas	3r
-Arazede	3ce
+Arazede	3ceŭ
 Araz PFK	2t
 Araz Saatli	3t
 Araz Supermercado|Araz Supermarket	3M

@@ -3,10 +3,10 @@ Rio Sela|Sella|Sela	2r
 Sela Church	3Bg
 Selafail	3N
 Ilha Sela Gineta|Sela Gineta	3I
-Selah	3acn
+Selah	3acnƃƇƵ
 Selahaddin Eyyubi University|Selahaddin Eyyubi	3U
 SS Selah Chamberlain|Selah Chamberlain	3N
-Selajambe	3ac
+Selajambe	3acļ
 Selalopi	3r
 Selander Bridge|Selander	3Bo
 Selandia	3N
@@ -19,27 +19,27 @@ Selangor F.C. U-23	3t
 Selangor Islamic University|Selangor Islamic	3U
 Selangor Public Bank Football Club|Public Bank FC|Public Bank	3t
 Selaön	2i
-Selaphum	3ac
+Selaphum	3acſ
 Selapiu Island|Selapiu	3i
-Selargius	3ce
-Selaru|Selaru Island	3cei
-Selas	3ce
+Selargius	3ceł
+Selaru|Selaru Island	3ceiŰ
+Selas	3ceī
 Selassie Lake|Selassie	3L
-Selat Panjang	3ac
+Selat Panjang	3acļ
 Selavatnet	3L
 Lago Selawik|Selawik Lake|Selawik	3L
-Selaya FC|Selaya	3Ot
-Selaya	3ce
+Selaya FC|Selaya	3Otă
+Selaya	3ceī
 Ilha Selayar|Selayar Island|Selayar	2i
 Ilhas Selayar|Selayar Islands|Selayar	3i
-Selb	3ce
+Selb	3ceĤ
 Selbak TIF	3Ot
 Selbbach	3r
 Selbe	3r
 Selberg	3m
 Selberg Tower	3T
 Selbhorn	3m
-Selbitz	3cer
+Selbitz	3cerĤ
 Selbjørn	3i
 Selbjørn bridge|Selbjørn	3Bo
 Selbjørnsfjord	3N
@@ -49,26 +49,26 @@ Selbusjøen	2L
 Selbustrand Church|Selbustrand	3Bg
 Mount Selby|Selby	3m
 Lac Selby|Selby	3L
-Selby	3cen
+Selby	3cenİƇ
 Selby Abbey	3Bg
-Selby-on-the-Bay	3cn
+Selby-on-the-Bay	3cnƇơ
 Selby toll bridge|Selby toll	3o
-Selby Town F.C.|Selby Town	3Ot
-Selbyville	3cn
-Selca	3ce
-Selce	3ce
-Selcetta	3ce
+Selby Town F.C.|Selby Town	3Otā
+Selbyville	3cnƇ
+Selca	3ceĹ
+Selce	3ceĹŖ
+Selcetta	3ceł
 Selchiga	3r
 Selchikha	3r
-Selci	3ce
-Selçikler	3ac
-Selci-Lama	3ce
+Selci	3ceł
+Selçikler	3acƃ
+Selci-Lama	3ceł
 Universidade Selçuk|Selçuk University|Selçuk	3U
-Selçuk	3a
-Selçuklu	3ac
+Selçuk	3aƃ
+Selçuklu	3acƃ
 Seld	3r
 Selden Island|Selden	3i
-Selden	3cn
+Selden	3cnƇƫ
 Seldenga	3r
 Seldy	3r
 Sele	2r
@@ -148,7 +148,7 @@ Seleção da Córsega de Futebol|Corsica national football team	2t
 Seleção da Guiana de Futebol|Guyana men's national football team	2t
 Seleção da Guiana Francesa de Futebol|French Guiana football team	2t
 Seleção da Ilha de Man de Futebol|Isle of Man national association football team|Man national association football team	2t
-Seleção da Ilha de Páscoa de Futebol|CF Rapa Nui	3t
+Seleção da Ilha de Páscoa de Futebol|CF Rapa Nui	3tĀ
 Seleção da Madeira de Futebol|Selection of Madeira soccer	3t
 Seleção da Occitânia de Futebol|Occitania national football team	2t
 Seleção da Ossétia do Sul de Futebol|South Ossetia national football team	2t
@@ -158,9 +158,6 @@ Seleção da Samoa Americana de Futebol|American Samoa men's national football t
 Seleção das Ilhas Åland de Futebol|Åland Islands official football team	2t
 Seleção das Ilhas Malvinas de Futebol|Falkland Islands official football team	3t
 Seleção das Ilhas Molucas do Sul de Futebol|South Maluku national football team	3t
-Seleção das Ilhas Virgens Americanas de Futebol|United States Virgin Islands men's national soccer team	2t
-Seleção das Ilhas Virgens Britânicas de Futebol|British Virgin Islands men's national football team	2t
-Seleção das Marianas Setentrionais de Futebol|Northern Mariana Islands national football team	2t
 Seleção da Transnístria de Futebol|Transnistria national football team	3t
 Seleção de Anglesey de Futebol|Ynys Môn football team	3t
 Seleção de Artsakh de Futebol|Nagorno-Karabakh national football team	2t
@@ -186,7 +183,6 @@ Seleção de Futebol de Sark|Sark association football team	2t
 Seleção de Futebol do Cantão de Ticino|Canton Ticino football team	3t
 Seleção de Futebol do Chipre do Norte|Northern Cyprus national football team	2t
 Seleção de Futebol do Condado de Nice|County of Nice national football team	3t
-Seleção de Futebol do Mandato Britânico da Palestina|Mandatory Palestine national football team	2t
 Seleção de Futebol do País Sículo|Székely Land national football team	3t
 Seleção de Futebol do Panjabe|Panjab football team	3t
 Seleção de Futebol do Saara Ocidental|Sahrawi national football team	2t
@@ -201,7 +197,6 @@ Seleção de Jersey de Futebol|Jersey official association football team	2t
 Seleção de Laos de Futebol|Laos men's national football team	1t
 Seleção de Mônaco de Futebol|Monaco national football team	2t
 Seleção de Saint-Martin de Futebol|Saint-Martin national football team	2t
-Seleção de Saint-Pierre e Miquelon de Futebol|Saint Pierre and Miquelon national football team	2t
 Seleção de Sint Maarten de Futebol|Sint Maarten national football team	2t
 Seleção de Taipé Chinês de Futebol|Chinese Taipei men's national football team	2t
 Seleção de Wallis e Futuna de Futebol|Wallis and Futuna national football team	2t
@@ -378,7 +373,7 @@ Seleção Tuvaluana de Futebol|Tuvalu national football team	2t
 Seleção Ucraniana de Futebol|Ukraine men's national football team	1t
 Seleção Ugandense de Futebol|Uganda men's national football team	1t
 Seleção Uruguaia de Futebol|Uruguay men's national football team	1t
-Seleção Uruguaia de Futebol Americano|Uruguay national american football team	3t
+Seleção Uruguaia de Futebol Americano|Uruguay national american football team	3tĀ
 Seleção Uzbeque de Futebol|Uzbekistan men's national football team	1t
 Seleção Valenciana de Futebol|Valencian Community autonomous football team	3t
 Seleção Vanuatuense de Futebol|Vanuatu men's national football team	2t
@@ -391,7 +386,7 @@ Selecção Angolana de Futebol|Angola men's national football team	1t
 Selección Jalisco	3t
 Selechka Mountain|Selechka	3m
 Selecta	3M
-Selegas	3ce
+Selegas	3ceł
 Rio Seleguá|Selegua River|Seleguá	3r
 Selegvozh	3r
 Selek	3r
@@ -401,36 +396,36 @@ Selemdzha River|Selemdzha	2r
 Selemnos	3r
 Selemyu	3r
 MV Selendang Ayu|Selendang Ayu	3N
-Selendi	3ac
-Selenduma	3ce
+Selendi	3acƃ
+Selenduma	3ceŲ
 Selene Nunatak	3m
 Selene Prahm	3N
 Rio Selenga|Selenga	1r
-Selenge	3ac
+Selenge	3acř
 Football Club SelengePress|Selenge Press	2t
-Selenicë	3ce
+Selenicë	3ceĆ
 Selennyakh River|Selennyakh	2r
-Selent	3ce
+Selent	3ceĤ
 Selenter See	3L
 Seleo Island|Seleo	3i
 Selepyugan	3r
 Mount Seler|Seler	3m
-Sélero	3ce
+Sélero	3ceĵ
 Selesnya	3r
 SC Sélestat|Sélestat	3Ot
-Sélestat	3ce
+Sélestat	3ceĮ
 Seletskoye Ozero	3L
 Selety River|Selety	3r
 Seleuk	3r
-Seleuș	2ce
+Seleuș	2ceŰű
 Selex Competition	3M
 Selexyz	3M
 Seley	3i
 Seleya River|Seleya	3r
 Selezen	3r
 Selezione di calcio delle Azzorre	3t
-Selezni	3ce
-Selezyan	3Lce
+Selezni	3ceŲ
+Selezyan	3LceŲ
 Self Creek Bridge|Self Creek	3o
 Selfors Church|Selfors	3Bg
 Selfors bridge|Selfors	3Bo
@@ -440,7 +435,7 @@ USS Selfridge|Selfridge	3N
 Selfridge Military Air Museum|Selfridge Military Air	3u
 Selfridges	2M
 Selglaid	3i
-Selho	3ce
+Selho	3ceŭ
 Lake Seli|Seli	3L
 Seli 1	3N
 Selian	3r
@@ -448,45 +443,44 @@ Sélibaby	3cf
 Seličevica	3m
 Selievka	3r
 Selifantovitsa	3r
-Seligenstadt	3ce
-Seligenstadt (b Würzburg)–Volkach (Main) railway	3u
+Seligenstadt	3ceĤ
 Lago Seliger|Seliger	2L
-Selikhino	3ce
+Selikhino	3ceŲ
 Selikhtysoim	3r
-Selim	3ac
+Selim	3acƃ
 Rio Sulema|Selimaget|Sulema	3r
-Şelimbăr	3ce
+Şelimbăr	3ceŰ
 Selime Cathedral|Selime	3g
-Selimiye	3ac
-Selimpaşa	3ac
+Selimiye	3acƃ
+Selimpaşa	3acƃ
 Selim Sırrı Pasha Mansion	3Bu
 Lake Selina|Selina	3L
 Lago de Sélingué|Lake Sélingué|Sélingué	3L
-Selínia	3ce
-Selino Basso	3ce
-Selinsgrove	3cn
+Selínia	3ceĵ
+Selino Basso	3ceł
+Selinsgrove	3cnƇƯ
 Selinunte	2Bu
 Selinunte Jet	3N
 USS Selinur|Selinur	3N
 Selirong Island|Selirong	3i
 Selischnaya	3r
-Selishche	3ce
-Selishtë	3ce
+Selishche	3ceŲ
+Selishtë	3ceĆ
 Seliški vrh	3m
-Selitë	3ce
+Selitë	3ceĆ
 Selitkan	3r
 Selitra	3r
 Selitryanoye Lake|Selitryanoye	3L
 Seliuk Island|Pulau Seliuk|Seliuk	3i
 Selizharovka	2r
-Selizharovo	3ce
+Selizharovo	3ceŲ
 Selja	3i
 Selja River|Selja	3r
 Seljalandsfoss	2B
 Selje Church|Selje	3Bg
 Seljebottstinden	3m
 Seljord Church|Seljord	3Bg
-Seljord	3ce
+Seljord	3ceŤ
 Seljordsvatn	3L
 Seljuk palace of Konya	3Bk
 Seljuk Tower	3ABT
@@ -499,117 +493,117 @@ Selke bridge near Mägdesprung	3o
 Selkefall	3C
 Selker Noor	3L
 Mount Selkirk|Selkirk	3m
-Selkirk	3cen
+Selkirk	3cenĖİ
 Selkirk College	3U
 Selknam	3m
 Selkojärvi	3L
 Lago de Sella|Lago della Sella|Sella|della Sella	3L
 Sella River|Sella	3r
-Sella	3ce
-Sellack	3ce
+Sella	3ceī
+Sellack	3ceİ
 Sella Kasou	3i
 Sellandafjall	3m
-Sellano	3ce
+Sellano	3ceł
 Sella Towers	3m
 Selle	3r
-Sellenbüren / Ofengüpf, medieval castle site	3k
 Sellent River|Sellent	3r
-Sellent	3ce
-Sellero	3ce
+Sellent	3ceī
+Sellero	3ceł
 USS Sellers|Sellers	3N
 Sellers	3M
-Sellersburg	3cn
-Sellersville	3cn
+Sellersburg	3cnƇƜ
+Sellersville	3cnƇƯ
 Sellery	3m
-Selles-Saint-Denis	3ce
-Selles-sur-Cher	3ce
-Sellia	3ce
-Sellia Marina	3ce
-Sellin	3ce
+Selles-Saint-Denis	3ceĮ
+Selles-sur-Cher	3ceĮ
+Sellia	3ceł
+Sellia Marina	3ceł
+Sellin	3ceĤ
 Selliner See	3L
-Sellingen	3ce
-Sellrain	3ce
-Sells	3cn
+Sellingen	3ceţ
+Sellrain	3ceĊ
+Sells	3cnƇƒ
 USS Sellstrom|Sellstrom	3N
 Sellwood Bridge|Sellwood	3Bo
 Sellyakh	3r
-Sellye	3ce
+Sellye	3ceĻ
 Selly Manor Museum|Selly Manor	3u
 Selly Oak Elim Church|Selly Oak Elim	3g
-Selm	3ce
-Selma	2cnr
+Selm	3ceĤ
+Selma	2cnrƇƓƦƲ
 Selma University|Selma	3U
 Mount Selma|Selma	3m
 Selman Stërmasi Stadium|Selman Stërmasi	3E
 Šelmberk	3Bk
 Selmec Museum Library	3u
 Selmenga	3r
-Selmer	3cn
+Selmer	3cnƇƱ
 Selmo River|Selmo	3r
-Selmont-West Selmont	3cn
-Selmsdorf	3ce
+Selmont-West Selmont	3cnƇƐ
+Selmsdorf	3ceĤ
 Šelmuo	3r
 SS Selnes|Selnes	3N
-Selnica	3ce
+Selnica	3ceĹ
 Selnica ob Dravi	3ce
 Selnica ob Muri	3ce
 Selnitsa	3r
 Seloang Island|Pulau Seloang|Seloang	3i
-Selogiri	3ac
-Seloncourt	3ce
-Selong	3ac
+Selogiri	3acļ
+Seloncourt	3ceĮ
+Selong	3acļ
 SC Selongey|Selongey	3Ot
-Selongey	3ce
-Selorejo	3ac
+Selongey	3ceĮ
+Selorejo	3acļ
 Selo Rotunda	3g
 Selouane	3cf
 Seløyna	3i
 Selset Reservoir	3L
 Selsey F.C.|Selsey	3Ot
-Selsey	3ce
-Selsingen	3ce
+Selsey	3ceİ
+Selsingen	3ceĤ
 Selska River|Selska	3r
 Selška Sora	3r
 Selskjera	3i
 Selsley Church, King's Stanley	3g
 Selsø	3Bu
+Selston F.C.|Selston	3ā
 Selsun azul|Selsun Blue	3M
 Seltannasaggart	3m
 Seltenbach	3r
 Água carbonatada|Selters	3M
-Selters	3ce
-Seltisberg	3ce
+Selters	3ceĤ
+Seltisberg	3ceĚ
 Seltjarnarnes	3e
 Seltjarnarneskirkja	3g
-Sel’tso	3ce
+Sel’tso	3ceŲ
 Seltsou Monastery	3g
-Selty	3ce
+Selty	3ceŲ
 Seltytsos	3r
-Seltz	3ce
-Selu	3ac
+Seltz	3ceĮ
+Selu	3acĿ
 Selun	3m
 Rio Sélune|Sélune	2r
 Selura	3L
 Selva de Florencia National Natural Park	3BP
-Selva dei Molini	3ce
-Selva del Montello	3ce
-Selva di Cadore	3ce
-Selva di Progno	3ce
+Selva dei Molini	3ceł
+Selva del Montello	3ceł
+Selva di Cadore	3ceł
+Selva di Progno	3ceł
 Selvær	3i
 Selvagem Grande|Selvagem Grande Island	2i
 Selvagem Pequena|Selvagem Pequena Island	3i
 Ilhas Selvagens|Savage Islands|Selvagens|Savage	2i
-Selvatelle	3ce
+Selvatelle	3ceł
 Selvatura Park	3u
-Selvazzano Dentro	3ce
-Selve Marcone	3ce
+Selvazzano Dentro	3ceł
+Selve Marcone	3ceł
 Selver	3M
 Selves	3r
 Selvet	3r
-Selvigny	3ce
-Selvik	3ce
+Selvigny	3ceĮ
+Selvik	3ceŤ
 Mount Selvili|Selvili	2m
-Selvino	3ce
+Selvino	3ceł
 Mount Selwood|Selwood	3m
 Sel wooden church|Sel wooden	3Bg
 Selwyn Lake|Selwyn	3L
@@ -618,19 +612,19 @@ Selwyn Rapids	3C
 Selwyn River / Waikirikiri	3r
 Selwyn United FC|Selwyn United	3t
 Selyanka	3r
-Selyatino	3ce
+Selyatino	3ceŲ
 Selyatl	3r
 Selychka	3r
-Selydove	3ce
+Selydove	3ceƅ
 Selye János University|Selye János	2U
 Selyemrét church|Selyemrét	3g
 Selyngsoim	3r
 Selyuga	3r
 Selyuzyak	3r
 Selz	2r
-Selzach	3ce
-Selzen	3ce
+Selzach	3ceĚ
+Selzen	3ceĤ
 Selzenbach	3r
 Selztaldom Großwinternheim	3g
-Selzthal	3ce
+Selzthal	3ceĊ
 Selzya	3r

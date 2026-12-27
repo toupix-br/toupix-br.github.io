@@ -1,83 +1,85 @@
-NH10	3f
+NH10	3fĄ
+NH 47	3Ā
 NH6	3Sr
-NH-8 Road to Nidhivan	3ft
-Nha Fala	3f
-NHAMO	3f
+NH-8 Road to Nidhivan	3ftĄ
+Nha Fala	3făĊ
+NHAMO	3fĄ
 Nhan	3p
 Nhar Mabrouk	3Sr
+Nhar Tzad Tfa Dow	3Ą
 Nhị độ mai	3l
 NHK Kōhaku Quiz Gassen	3gj
-NHK Network 54	3Sr
-NHK News 7	3Sr
-NHK Taiga Drama: Taiheiki	3gj
-NHL 06	3gj
-NHL 07	3gj
-NHL 08	3gj
-NHL 09	3gj
-NHL 10	3gj
-NHL 11	3gj
-NHL 12	3gj
-NHL 13	3gj
-NHL 14	3gj
-NHL 15	3gj
-NHL 16	3gj
-NHL 17	3gj
-NHL 18	3gj
-NHL 19	3gj
-NHL 20	3gj
-NHL 2000	3gj
-NHL 2001	3gj
-NHL 2002	3gj
-NHL 2003	3gj
-NHL 2004	3gj
-NHL 2005	3gj
-NHL 21	3gj
-NHL 22	3gj
-NHL 23	3gj
-NHL 24	3gj
-NHL 25	3gj
-NHL 26	3gj
+NHK Network 54	3Srĕ
+NHK News 7	3Srĕ
+NHK Taiga Drama: Taiheiki	3gjġ
+NHL 06	3gjĜ
+NHL 07	3gjĜ
+NHL 08	3gjĜ
+NHL 09	3gjĜ
+NHL 10	3gjĜ
+NHL 11	3gjĜ
+NHL 12	3gjĜ
+NHL 13	3gjĜ
+NHL 14	3gjĜ
+NHL 15	3gjĜ
+NHL 16	3gjĜ
+NHL 17	3gjĜ
+NHL 18	3gjĜ
+NHL 19	3gjĜ
+NHL 20	3gjĜ
+NHL 2000	3gjĜ
+NHL 2001	3gjĜ
+NHL 2002	3gjĜ
+NHL 2003	3gjĜ
+NHL 2004	3gjĜ
+NHL 2005	3gjĜ
+NHL 21	3gjĜ
+NHL 22	3gjĜ
+NHL 23	3gjĜ
+NHL 24	3gjĜ
+NHL 25	3gjĜ
+NHL 26	3gjĜ
 NHL 27	3gj
-NHL 2K	3gj
-NHL 2K10	3gj
-NHL 2K11	3gj
+NHL 2K	2gją
+NHL 2K10	3gjĜ
+NHL 2K11	3gją
 NHL 2K2	3gj
-NHL 2K3	3gj
-NHL 2K6	3gj
-NHL 2K7	3gj
-NHL 2K8	3gj
-NHL 2K9	3gj
+NHL 2K3	3gjĜ
+NHL 2K6	3gjĜ
+NHL 2K7	3gjĜ
+NHL 2K8	3gjĜ
+NHL 2K9	3gjĜ
 NHL 2Night	3Sr
 NHL 5-On-5 2006	3gj
-NHL '94	3gj
-NHL 95	3gj
-NHL 96	3gj
-NHL 97	3gj
-NHL 98	3gj
-NHL 99	3gj
+NHL '94	3gjġ
+NHL 95	3gjġ
+NHL 96	3gjġ
+NHL 97	3gjĜġ
+NHL 98	3gjĜġ
+NHL 99	3gjĜġ
 NHL All-Star Hockey	3gj
-NHL All-Star Hockey '95	3gj
-NHL Blades of Steel 2000	3gj
-NHL Blades of Steel '99	3gj
-NHL Breakaway 98	3gj
-NHL Breakaway 99	3gj
-NHL Championship 2000	3gj
+NHL All-Star Hockey '95	2gjġ
+NHL Blades of Steel 2000	3gjĜ
+NHL Blades of Steel '99	3gjġ
+NHL Breakaway 98	3gjĜġ
+NHL Breakaway 99	3gjġ
+NHL Championship 2000	3gjĜ
 NHL Eastside Hockey Manager	3gj
 NHL Eastside Hockey Manager 2005	3gj
 NHL Eastside Hockey Manager 2007	3gj
-NHL FaceOff	3gj
-NHL FaceOff 2000	3gj
-NHL FaceOff 2001	3gj
-NHL FaceOff 2003	3gj
+NHL FaceOff	3gjĜ
+NHL FaceOff 2000	3gjĜ
+NHL FaceOff 2001	3gjĜ
+NHL FaceOff 2003	3gjĜ
 NHL FaceOff '97	3gj
-NHL FaceOff 98	3gj
-NHL FaceOff 99	3gj
+NHL FaceOff 98	3gjĜ
+NHL FaceOff 99	3gjĜ
 NHL Game of the Week	3Sr
-NHL Hitz 2002	3gj
-NHL Hitz 2003	3gj
-NHL Hitz Pro	3gj
-NHL Hockey	3gj
-NHL: Legacy Edition	3gj
+NHL Hitz 2002	3gjĜ
+NHL Hitz 2003	3gjĜ
+NHL Hitz Pro	3gjĜ
+NHL Hockey	2gjġ
+NHL: Legacy Edition	3gjĜ
 NHL Network Showcase	3Sr
 NHL on CBS	3Sr
 NHL on CTV	3Sr
@@ -90,15 +92,17 @@ NHL on RKO General	3Sr
 NHL on Sportsnet	3Sr
 NHL on TSN	3Sr
 NHL on USA	3Sr
-NHLPA Hockey '93	3gj
-NHL Powerplay '96	3gj
+NHLPA Hockey '93	3gjġ
+NHL Powerplay '96	3gjĜ
 NHL Powerplay 98	3gj
 NHL Rivals 2004	3gj
-NHL Rock the Rink	3gj
+NHL Rock the Rink	3gjĜ
 NHL Slapshot	3gj
-NHL Stanley Cup	3gj
+NHL Stanley Cup	3gjġ
 Nhô Anastácio Chegou de Viagem	3bf
-NHRA Drag Racing	3gj
+NHRA Drag Racing	3gjĞ
 NHS the Musical	3u
+Những chuyến đò ngang	3ă
 Những nẻo đường gần xa	3Sr
-Những người thợ xẻ	3f
+Những người đã hết thời	3ă
+Những người thợ xẻ	3fā

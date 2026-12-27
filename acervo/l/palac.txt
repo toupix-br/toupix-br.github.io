@@ -1,6 +1,6 @@
 Palača Direkcije željeznica u Rijeci	3Bk
 Palác Adria	3k
-Palacagüina	3c
+Palacagüina	3cŢ
 Palača Keglević	3k
 Palác Akropolis	3Bk
 Pala Castle	3BTk
@@ -19,7 +19,6 @@ The Palace Museum|The Palace	2Bu
 Palace Abdellia	3Bk
 Palace and chapel of Rugama	3k
 Palace and folwark in Poznań Morasko	3k
-The palace and park complex Tyzengauz, Postavy	3Bk
 Palace and park ensemble in Falenty	3Bk
 Palace and Temple of Queen Mainamati	3k
 Palace and Tower of Valdés Salas	3Bk
@@ -72,7 +71,6 @@ Palace in Brzeg Głogowski	3Bk
 Palace in Brzeżany	3k
 Palace in Brzezina	3k
 Palace in Brzezinka	3Bk
-Palace in Brzeźno, Lower Silesian Voivodeship	3k
 Palace in Brzózka	3k
 Palace in Brzyska	3Bk
 Palace in Bulowice	3k
@@ -137,7 +135,6 @@ Palace in Grabiszyce Górne	3k
 Palace in Grabiszyce Średnie	3k
 Palace in Granowo	3k
 Palace in Grębocice	3k
-Palace in Grodziec, Lower Silesian Voivodeship	3Bk
 Palace in Grodziszcze	3k
 Palace in Grubno	3Bk
 Palace in Gulczewo	3k
@@ -326,7 +323,6 @@ Palace in Piszkowice	3k
 Palace in Pławowice	3k
 Palace in Pniewy	3Bk
 Palace in Pniów	3k
-Palace in Pobiedna, Lower Silesian Voivodeship	3Bk
 Palace in Podgórki	3k
 Palace in Podzamcze	3k
 Palace in Pogrzebień	3k
@@ -384,7 +380,6 @@ Palace in Siedlce	3k
 Palace in Siedlec	3k
 Palace in Siemczyno	3k
 Palace in Siemianice	3k
-Palace in Siemianice, Lower Silesian Voivodeship	3k
 Palace in Sieraków Śląski	3k
 Palace in Sieroszów	3k
 Palace in Sieroszowice	3Bk
@@ -480,7 +475,6 @@ Palace in Wilka–Ksawerów	3k
 Palace in Wilkanów	3Bk
 Palace in Wilkowice	3k
 Palace in Wiry	3k
-Palace in Wiśniowa, Lower Silesian Voivodeship	3k
 Palace in Witoszów Dolny	3Bk
 Palace in Witoszyce	3k
 Palace in Włosień	3Bk
@@ -498,7 +492,6 @@ Palace in Wysoka	3Bk
 Palace in Wziąchowo Małe	3k
 Palace in Żabiczyn	3k
 Palace in Zaborów	3k
-Palace in Zaborów, Lower Silesian Voivodeship	3k
 palace in Zabrze-Mikulczyce	3k
 Palace in Zagórzany	3k
 Palace in Zagórze Śląskie	3k
@@ -526,7 +519,6 @@ Palace Museum	3Bk
 Museu do Palácio de Wilanów|Palace Museum in Wilanów|Palácio de Wilanów	3Bu
 Palace Museum North Branch	3u
 Palácio de Aquisgrão|Palace of Aachen|Aquisgrão	2Bk
-Palace of Aguado Pardo - Casa de los Junco	3k
 Palace of Aigai	3Bk
 Palácio Nacional da Ajuda|Palace of Ajuda|Nacional da Ajuda	2Bk
 Palace of Albéniz	3Bk
@@ -584,9 +576,6 @@ Palace of Gastañaga	3Bk
 Palace of Gnecco	3Bk
 Palace of Government	3Bk
 Palace of Goyeneche	3Bk
-Palace of Grand Duke Michael Alexandrovich of Russia	3k
-Palace of Grand Duke Mikhail Mikhailovich	3k
-Palace of Grand Duke Nikolai Konstantinovich Romanov, Tashkent	3Bk
 Palace of Grokholsky in Voronovytsia	3Bk
 Palace of Heavenly Purity	3Bk
 Palace of Infantado	3Bk
@@ -678,7 +667,6 @@ Palácio Valada-Azambuja|Palace of the Counts of Azambuja|Valada-Azambuja	3Bk
 Palácio dos Condes de Farrobo|Palace of the Counts of Farrobo|Condes de Farrobo	3Bk
 Palace of the counts of Isla-Fernández	3k
 Palace of the Counts of Ròtova|palau dels Comtes de Ròtova	3Bk
-Palace of the Croatian Academy of Sciences and Arts	3Bk
 Palace of the Cuesta de la Vega	3k
 Paço dos Duques de Bragança|Palace of the Dukes of Braganza	3Bk
 Palace of the Dukes of Burgundy	2Bk
@@ -690,10 +678,8 @@ Palace of the Dynasty	3k
 Palacete das Onze Janelas|Palace of the Eleven Windows	3Bu
 Palace of the Emir of Bukhara	3Bk
 Palace of the Emir of Bukhara, Yalta	3Bk
-Palace of the faculty of Medicine in Bucharest	3k
 Palace of the Forgotten	3Bu
 Palácio Teppera-Dückerta|Palace of the Four Winds|Teppera-Dückerta	3Bk
-Palace of the General Captaincy of the Canary Islands|Palace of the General Captaincy of the Canary	3Bk
 Palace of the General Council	3k
 Palace of the governor of Khulbuk	3Bk
 Palace of the Governors	3Bk
@@ -711,8 +697,6 @@ Palace of the Kings of Majorca	3Bk
 Palace of the kings of Mallorca in Sineu	3k
 Palácio dos Reis de Navarra|Palace of the Kings of Navarre|Reis de Navarra	3Bk
 Palace of the Kraków Bishops in Kielce	3Bk
-Palace of the Larisch family and the Counts d'Arco in Gorzyce	3k
-Palace of the Legion Command police Sardinia	3k
 Palácio dos Leões|Palace of the Lions|Leões	3Bk
 Palace of the Lithuanian Writers' Union	3k
 Palace of the Marqués de la Alameda	3Bk
@@ -726,8 +710,6 @@ Palace of the Marquis of Manzanedo	3k
 Palace of the Marquis of Pombal	3Bk
 Palace of the marquis of Sant Joseph	3Bk
 Palace of the Minister of Treasury	3Bk
-Palace of the Ministry of Agriculture and Rural Development	3k
-Palace of the Ministry of Revenues and Treasury	3Bk
 Palace of the Mount of Piety	3Bk
 Palace of the Nation	3Bk
 Palace of Theodoric	3Bk
@@ -940,7 +922,6 @@ Palacio de Bendaña	3Bk
 Palácio de Beniel|Beniel	3Bk
 Palacio de Bermejillo	3Bk
 Palácio de Beylerbeyi|Beylerbeyi Palace|Beylerbeyi	2Bk
-Palacio de Biblioteca y Museos Nacionales	3Bk
 Palacio de Blasco Núñez Vela	3k
 Palácio de Blenheim|Blenheim Palace|Blenheim	1Bu
 Palacio de Bracamonte, Ávila	3k
@@ -1021,7 +1002,6 @@ Palácio de Kensington|Kensington Palace|Kensington	1u
 Palácio de Ksar Said|Ksar Said Palace|Ksar Said	3Bk
 Palacio de la Aduana	3Bku
 Palacio de la Aljafería|Aljafería	2Bk
-Palacio de la antigua Capitanía General de Aragón	3Bk
 Palacio de La Cava	3Bk
 Palacio del Acebrón	3ku
 Palacio de la Condesa de Lebrija	3Bk
@@ -1031,8 +1011,6 @@ Palacio de la Corte Electoral	3k
 Palacio de la Diputación de Guadalajara	3k
 Palacio de la Diputación de Palencia	3k
 Palacio de la Diputación Provincial	3k
-Palacio de la Diputación Provincial de Ciudad Real	3k
-Palacio de la Duquesa de Medina de las Torres, Madrid	3Bk
 Palacio de la Exposición	3Bk
 Palacio de la Generala	3k
 Palacio de Laguna de Contreras	3k
@@ -1044,7 +1022,6 @@ Palacio de la Marquesa de Sonora	3Bk
 Palacio de la Mosquera	3Bk
 Palácio de Langenstein|Langenstein Castle|Langenstein	3Bku
 Palacio del Antiguo Círculo Militar	3ku
-Palacio de la Orden de San Juan de Jerusalén	3Bk
 Palacio de la Prefectura de Chuquisaca	3k
 Palacio de la Princesa de Belmonte	3k
 Palácio de La Ravardière|La Ravardière	3k
@@ -1069,7 +1046,6 @@ Palacio del Cordón	3k
 Palacio del Deán Ortega	3Bk
 Palacio del Duque de Arión	3Bk
 Palacio del duque de Frías	3k
-Palacio del Duque de Granada de Ega, Madrid	3k
 Palacio del Duque del Infantado, Madrid	3Bk
 Palacio del Duque de Medina Sidonia	3k
 Palacio del Duque de Osuna, Madrid	3k
@@ -1079,7 +1055,6 @@ Palácio de Leh|Leh Palace	2Bk
 Palácio Delfini|Palazzo Delfini|Delfini	3k
 Palacio del Gobernador de Estella	3Bku
 Palácio de Linderhof|Linderhof Palace|Linderhof	2Bku
-Palacio del Infantado o del Condestable, Colindres	3T
 Palácio de Linköping|Linköping Castle|Linköping	3Bk
 Palácio de Linlithgow|Linlithgow Palace|Linlithgow	2Bk
 Palácio de Liria|Liria Palace|Liria	2Bku
@@ -1116,7 +1091,6 @@ Palacio de López	2Bk
 Palacio de los Águila	3k
 Palacio de los Álava Esquivel	3Bk
 Palacio de los Almarza	3k
-Palacio de los Almirantes de Castilla, Medina de Rioseco	3k
 Palacio de los Altamira	3k
 Palacio de los Arias, Molina de Aragón	3k
 Palácio dos Capitães-Generais|Palacio de los Capitanes Generales|Capitães-Generais	2Bk
@@ -1126,19 +1100,16 @@ Palacio de los Colomera	3k
 Palacio de los Condes de Alba y Aliste	3Bk
 Palacio de los condes de Aranda	3k
 Palacio de los condes de Atarés	3k
-Palacio de los Condes de Benavente, Valladolid	3k
 Palacio de los Condes de Buenavista	3Bku
 Palacio de los condes de Buendía	3k
 Palacio de los Condes de Bureta	3Bk
 Palacio de los Condes de Cervellón	3Bk
 Palacio de los Condes de Frigiliana	3k
 Palacio de los Condes de Guevara	3Bk
-Palacio de los Condes de Miranda, Peñaranda de Duero	3k
 Palacio de los Condes de Montijo y Teba	3k
 Palacio de los Condes de Mora	3k
 Palacio de los Condes de Peñalba	3Bk
 Palacio de los Condes de San Julián	3Bk
-Palacio de los Condes de San Mateo de Valparaiso	3u
 Palacio de los Condes de Santa Ana	3k
 Palacio de los Condes de Santa Coloma	3k
 Palacio de los condes de Sástago	3Bk
@@ -1153,7 +1124,6 @@ Palacio de los duques de San Carlos	3k
 Palacio de los Duques de Villahermosa	2k
 Palacio de los Enríquez	3k
 Palacio de los Escudero-Herrera	3k
-Palacio de los Fernández-Zorrilla, Huérmeces	3k
 Palacio de los Garcés de Marcilla	3k
 Palacio de los García, Tineo	3Bk
 Palácio dos Golfines de Abajo|Palacio de los Golfines de Abajo|Golfines de Abajo	3Bk
@@ -1427,7 +1397,6 @@ Palácio Fialho|Fialho	3Bk
 Palácio Ficalho|Ficalho	3k
 Museu Palácio Floriano Peixoto|Palácio Floriano Peixoto	3u
 Palacio fortificado de los Desvalls	3Bk
-Palacio fortificado de los duques de Villahermosa	3k
 Palacio fortificado del Prior	3k
 Palácio Foz	3Bk
 Palácio Fukiage|Fukiage Palace|Fukiage	3Bk
@@ -1536,7 +1505,6 @@ Palácio Real de Bruxelas|Royal Palace of Brussels|Real de Bruxelas	2Bk
 Palacio Real de El Pardo|Royal Palace of El Pardo	2Bku
 Palácio Real de Estocolmo|Stockholm Palace|Real de Estocolmo|Stockholm	1Bku
 Palácio Real de La Almudaina|Royal Palace of La Almudaina|Real de La Almudaina	2Bku
-Palacio Real de La Granja de San Ildefonso|Royal Palace of La Granja de San Ildefonso	2Bku
 Palácio Real de Madrid|Royal Palace of Madrid|Real de Madrid	1Bku
 Palácio Real de Oslo|Royal Palace, Oslo|Real de Oslo	2Bk
 Palácio Real de Phnom Penh|Royal Palace|Real de Phnom Penh|Royal	2Bk
@@ -1551,7 +1519,7 @@ Palácio Rio Negro|Rio Negro Palace|Rio Negro|Negro Palace	3Bk
 Palácio romano de Fishbourne|Fishbourne Roman Palace|romano de Fishbourne|Fishbourne Roman	2Bu
 Palácio Rosenau|Schloss Rosenau|Rosenau	3Bu
 Palácio Rucellai|Palazzo Rucellai|Rucellai	2Bk
-Palacios	3cn
+Palacios	3cnƇƲ
 Palácio Sabugosa e Jardins|Sabugosa e Jardins	3Bk
 Palácio Sa'dābād|Sa'dabad Palace|Sa'dābād	2Bu
 Palácio Salvo|Salvo	2ABT
@@ -1565,22 +1533,21 @@ Palácio Saporiti|Palazzo Saporiti|Saporiti	3Bk
 Palácio Sara Braun|Sara Braun	3Bu
 Palácio Savoy|Savoy Palace|Savoy	2Bk
 Palácio Saxão|Saxon Palace|Saxão|Saxon	2Bk
-Palacios de Goda	3ce
-Palacios del Arzobispo	3ce
-Palacios de la Sierra	3ce
-Palacios de la Valduerna	3ce
-Palacios del Pan	3ce
-Palacios del Sil	3ce
-Palacios de Sanabria	3ce
+Palacios de Goda	3ceī
+Palacios del Arzobispo	3ceī
+Palacios de la Sierra	3ceī
+Palacios de la Valduerna	3ceī
+Palacios del Pan	3ceī
+Palacios del Sil	3ceī
+Palacios de Sanabria	3ceī
 Palácio Senador Hélio Campos|Senador Hélio Campos palace|Senador Hélio Campos	3k
-Palacio Señorial de los Abades de La Oliva	3Bk
 Palácio Sinel de Cordes|Sinel de Cordes	3k
 Palácio Soestdijk|Soestdijk Palace|Soestdijk	2Bk
 Palácio Solliden|Solliden Palace|Solliden	2Bk
 Palácio Sotto Maior|Sotto Maior	3k
 Palácio Sotto Mayor, anexos e logradouro|Sotto Mayor, anexos e logradouro	3Bk
 Palácios Reais de Abomei|Royal Palaces of Abomey	2Bk
-Palaciosrubios	3ce
+Palaciosrubios	3ceī
 Palácio Stroganov|Stroganov Palace|Stroganov	2Bk
 Palácio Strozzi|Palais Strozzi|Strozzi	3Bk
 Palácio Strozzi de Mântua|Palazzo Guadagni dell'Opera|Strozzi de Mântua	3Bk
@@ -1612,7 +1579,7 @@ Palacio Zuloaga	3k
 Palacio Zurbano	3Bk
 Palaciu de Valdecarzana y Vallehermoso	3k
 Palác Karlín	3Bk
-Palackattumala	3ac
+Palackattumala	3acĿ
 Pałac Kawalera	3k
 Palacký Bridge|Palackého most|Palacký	3Bo
 Palác Kinských	3k
@@ -1627,7 +1594,7 @@ Palác Merkur	3k
 Palác Metychů z Čečova	3Bk
 Palác Orbis	3k
 Palác Pachtů z Rájova	3Bk
-Palacpalac	3ac
+Palacpalac	3acŪ
 Palác pánů z Hradce	3Bk
 Pałac pod Karczochem	3Bk
 Palác Podstatských z Prusinovic	3k

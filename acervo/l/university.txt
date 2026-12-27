@@ -1,12 +1,10 @@
 University Peak|University	2m
 University Bridge|University	3Bo
-University	3cn
+University	3cnƇ
 University AbdelHafid Boussouf - Mila	3U
 Centro Universitário Adventista de São Paulo|University Adventist Center of São Paulo	3U
-University Ahmed Ben Yahia EL-Wancharissi of Tissemsilt	3U
 University Akli Mohand Oulhadj Bouira|Université Akli Mohand Oulhadj-Bouira	3U
 University American College Skopje	3U
-The University Art Museum, Tokyo University of the Arts	3Bu
 Universidade de Buffalo|University at Buffalo|Buffalo	2U
 University Avenue Bridge|University Avenue	3o
 University Bridge in Bydgoszcz	3Bo
@@ -14,7 +12,7 @@ University Business Academy	3U
 Universidade Camilo José Cela|University Camilo José Cela|Camilo José Cela	3U
 University Canada West	3U
 University Carlo Cattaneo	3U
-University Center	3cn
+University Center	3cnƇƴ
 Centro Universitário Fieo|University Center FIEO	3U
 Centro Universitário da Cidade|University Center of the City of Rio de Janeiro	3U
 University Center of Tipaza	3U
@@ -23,8 +21,7 @@ Universidade CEU Cardenal Herrera|University CEU Cardenal Herrera|CEU Cardenal H
 University Church, Freiburg	3g
 University Church of Marburg	3g
 University Church of St Mary the Virgin	3Bg
-University Church of the Blessed Name of Jesus in Wrocław	3Bg
-University City	3cn
+University City	3cnƇ
 University Club Tower	3ABT
 University College Absalon	3U
 University College Birmingham	3U
@@ -36,8 +33,6 @@ University College Dublin Association Football Club|University College Dublin A.
 University College for Women, Koti	3U
 University College of Azarabadegan	3U
 University College of Bahrain	3U
-University College of Engineering, Nagercoil	3U
-University College of Enterprise and Administration in Lublin	3U
 University College of Islamabad	3U
 University College of Technology Sarawak	3U
 University College of the Cayman Islands|University College of the Cayman	3U
@@ -48,22 +43,17 @@ University de Oñati|University of Oñati	3U
 Universidade do Vale do Paraíba|University do Vale do Paraíba|Vale do Paraíba	3U
 University Elmergib	3U
 University Espoir du Congo	3U
-University Faculty of Educational Sciences Toy Museum|University Faculty of Educational Sciences Toy	3Bu
 University Fermín Toro	3U
 University for Business and Technology	3U
-University for Continuing Education Krems	3U
 University for Development Studies	3U
 Universidade para a Paz|University for Peace|para a Paz	2U
-University for the Arts, Sciences, and Communication	3U
 University for the Creative Arts	3U
-University Gardens	3cn
+University Gardens	3cnƇƫ
 University Grants Commission	3U
 University Hall	3AT
 University Heights Bridge|University Heights	3Bo
-University Heights	2cn
-University History Museum, University of Pavia	3Bu
+University Heights	2cnƇƙƬ
 University Hospital Center of Oran	3U
-University Institute of the Argentine Federal Police	3U
 University Inter F.C.|University Inter	3t
 Universidade de Uagadugu|University Joseph Ki-Zerbo|Uagadugu	2U
 University Julius Nyerere of Kankan|Nyerere Univeristy	3U
@@ -74,17 +64,13 @@ University Malaysia Sarawak	3U
 University Medal	3U
 University Metropolitan Tirana	3U
 University Mohamed Boudiaf of M'sila	3U
-University Mohamed Lamine Debaghine Setif 2	3U
 University Mohammed VI Polytechnic	3U
 University-Mount Wellington Association Football Club|University-Mount Wellington	3t
 University Museum A Domus do Mitreo	3Bu
-University Museum and Art Gallery, University of  Hong Kong	3Bu
 University Museum Groningen	3Bu
 Museu de Bergen|University Museum of Bergen|Bergen	2Bu
 University Museum of Contemporary Art	3u
 University Museum of Navarra	3Bu
-University Museums at the University of Delaware	3Bu
-The University Museum, The University of Tokyo	3Bu
 University Museum Utrecht	3u
 University Nancy II|Université Nancy-II	3U
 University Nord	3U
@@ -106,16 +92,10 @@ University of Africa, Toru-Orua	3U
 University of Afrin	3U
 University of Agadez	3U
 Universidade de Agder|University of Agder|Agder	2U
-University of Agricultural Sciences, Bengaluru	3U
-University of Agricultural Sciences, Dharwad	3U
-University of Agricultural Sciences, Raichur	3U
-University of Agriculture, Dera Ismail Khan	3U
 University of Agriculture Faisalabad	3U
 University of Agriculture, Peshawar	3U
-University of Agronomic Sciences and Veterinary Medicine of Bucharest	3U
 University of Ahmed Draia Adrar	3U
 University of Aizu	3U
-The University of Aizu, Junior College Division	3U
 University of Akron	2U
 Universidade de Akureyri|University of Akureyri|Akureyri	2U
 Universidade do Alabama|University of Alabama|Alabama	2U
@@ -154,33 +134,21 @@ University of Antioquia	2U
 University of Antique	3U
 Universidade de Antofagasta|University of Antofagasta|Antofagasta	3U
 Universidade da Antuérpia|University of Antwerp|Antuérpia	2U
-University of Applied and Environmental Sciences	3U
 University of Applied Arts Vienna|Universität für angewandte Kunst Wien	2U
 Hochschule für angewandtes Management|University of Applied Management	3U
-University of Applied Science and Technology	3U
-University of applied science for international management	3U
-University of applied science in Finance Nordrhein-Westfalen	3U
 University of Applied Sciences Berlin	3U
 University of Applied Sciences Biberach	3U
 University of Applied Sciences Bingen	3U
-University of Applied Sciences Bremerhaven	3U
 University of Applied Sciences Dresden	3U
 University of Applied Sciences Erfurt	3U
-University of Applied Sciences for Police Baden-Württemberg	3U
 University of Applied Sciences Hof	3U
 Fachhochschule Brandenburg|University of Applied Sciences in Brandenburg	3U
-University of Applied Sciences in Ferizaj	3U
 University of Applied Sciences Jena|Ernst-Abbe-Hochschule Jena	3U
-University of Applied Sciences Kaiserslautern	3U
 University of Applied Sciences Kehl|Hochschule Kehl	3U
 University of Applied Sciences Koblenz	3U
 University of Applied Sciences Landshut	3U
-University of Applied Sciences Ludwigsburg	3U
-University of Applied Sciences Ludwigshafen	3U
 University of Applied Sciences Neu-Ulm	3U
-University of Applied Sciences Northwestern Switzerland	3U
 University of Applied Sciences Offenburg	3U
-University of Applied Sciences of the Grisons	3U
 University of Applied Sciences Potsdam	3U
 University of Applied Sciences Rosenheim	3U
 University of Applied Sciences Stuttgart	3U
@@ -190,7 +158,6 @@ University of Applied Sciences Worms|Hochschule Worms	3U
 Universidade de Aquino Bolívia|University of Aquino Bolivia|Aquino Bolívia	3U
 University of Arak	3U
 Universidade de Araraquara|University of Araraquara|Araraquara	3U
-University of Architecture, Civil Engineering and Geodesy	3U
 Universidade do Arizona|University of Arizona|Arizona	1U
 University of Arizona Global Campus	3U
 University of Arizona Mineral Museum|University of Arizona Mineral	3Bu
@@ -199,7 +166,6 @@ Universidade do Arkansas|University of Arkansas|Arkansas	2U
 University of Arkansas at Little Rock	3U
 University of Arkansas at Monticello	3U
 University of Arkansas at Pine Bluff	3U
-University of Arkansas for Medical Sciences	3U
 University of Arkansas-Fort Smith	3U
 University of Arkansas Grantham	3U
 University of Art and Design Linz	3U
@@ -253,7 +219,6 @@ Universidade de Bedfordshine|University of Bedfordshire|Bedfordshine	2U
 Universidade da Beira Interior|University of Beira Interior|Beira Interior	3U
 University of Béjaïa	3U
 Universidade de Belgrado|University of Belgrade|Belgrado	1U
-University of Belgrade Faculty of Economics	3U
 Universidade de Belgrano|University of Belgrano|Belgrano	2U
 Universidade de Belize|University of Belize|Belize	3U
 University of Benghazi	2U
@@ -278,7 +243,6 @@ Universidade de Bordéus|University of Bordeaux|Bordéus	2U
 Universidade Bordéus I|University of Bordeaux 1|Bordéus I	2U
 Universidade do Botswana|University of Botswana|Botswana	2U
 University of Botswana Stadium|University of Botswana	3E
-University of Botswana, Lesotho and Swaziland	3U
 Universidade de Bourges|University of Bourges|Bourges	3U
 University of Boyaca	3U
 Universidade de Bradford|University of Bradford|Bradford	2U
@@ -298,7 +262,6 @@ University of Buraimi	3U
 University of Burdwan	3U
 Universidade de Burgos|University of Burgos	3U
 Université de Bourgogne|University of Burgundy Europe	2U
-University of Business and Integrated Development Studies	3U
 University of Business and Technology	3U
 University of Business in Prague	3U
 Universidade de Cádis|University of Cádiz|Cádis	2U
@@ -312,12 +275,10 @@ Universidade de Calgary|University of Calgary|Calgary	2U
 University of Calicut	3U
 Universidade da Califórnia|University of California|Califórnia	1U
 Universidade da Califórnia em Berkeley|University of California, Berkeley|Califórnia em Berkeley	1U
-University of California College of the Law, San Francisco	2U
 Davis University of California|University of California, Davis	1U
 Universidade da Califórnia em Irvine|University of California, Irvine|Califórnia em Irvine	1U
 Universidade da Califórnia em Los Angeles|University of California, Los Angeles|Califórnia em Los Angeles	1U
 University of California, Merced	2U
-University of California Museum of Paleontology	3Bu
 University of California, Riverside	2U
 Universidade da Califórnia em San Diego|University of California, San Diego|Califórnia em San Diego	1U
 Universidade da Califórnia em São Francisco|University of California, San Francisco|Califórnia em São Francisco	2U
@@ -328,7 +289,6 @@ University of Camagüey	3U
 University of Camarines Norte	3U
 Universidade do Camboja|University of Cambodia|Camboja	3U
 Universidade de Cambridge|University of Cambridge|Cambridge	1U
-University of Cambridge Museums & Botanic Garden	3u
 University of Camerino	2U
 Universidade Estadual de Campinas|University of Campinas|Estadual de Campinas	2U
 Universidade de Canberra|University of Canberra|Canberra	2U
@@ -357,12 +317,10 @@ University of Cervera	3U
 University of Ceylon	3U
 University of Chalcatongo	3U
 University of Charleston	3U
-University of Chemical Technology and Metallurgy	3U
 University of Chemistry and Technology|Vysoká škola chemicko-technologická v Praze	3U
 Universidade de Chester|University of Chester|Chester	2U
 University of Chichester	3U
 Universidade da Academia Chinesa de Ciências|University of Chinese Academy of Sciences|Academia Chinesa de Ciências	3U
-University of Chinese Academy of Social Sciences	3U
 University of Chitral	3U
 University of Chittagong	3U
 University of Chubut	3U
@@ -370,18 +328,14 @@ University of Ciego de Ávila	3U
 University of Cienfuegos	3U
 University of Cincinnati	2U
 Fundação Universidade do Cinema|University of Cinema	3U
-University of Civil Engineering of Vietnam	3U
 University of Clermont-Ferrand|université de Clermont-Ferrand	3U
 University of Colima	3U
 Universidade de Colónia|University of Cologne|Colónia	1U
 Universidade de Colombo|University of Colombo|Colombo	2U
-University of Colombo School of Computing	3U
 Universidade do Colorado|University of Colorado|Colorado	2U
 Universidade do Colorado em Boulder|University of Colorado Boulder|Colorado em Boulder	2U
 University of Colorado Colorado Springs	3U
 Universidade do Colorado em Denver|University of Colorado Denver|Colorado em Denver	2U
-University of Colorado Museum of Natural History	3Bu
-University of Computer Sciences and Economics in Olsztyn	3U
 University of Computer Studies, Hinthada	3U
 University of Computer Studies, Mandalay	3U
 University of Computer Studies, Yangon	3U
@@ -392,7 +346,6 @@ Universidade de Connecticut|University of Connecticut|Connecticut	2U
 Universidade Mentouri de Constantina|University of Constantine 1|Mentouri de Constantina	3U
 University of Constantine 2	3U
 University of Constantine 3	3U
-University of Constantine the Philosopher	3U
 Universidade de Constantinopla|University of Constantinople|Constantinopla	2U
 University of Continuing Education	3U
 Museu Zoológico da Universidade de Copenhague|University of Copenhagen Zoological Museum|Zoológico da Universidade de Copenhague|University of Copenhagen Zoological	3Bu
@@ -402,7 +355,6 @@ University of Corsica Pasquale Paoli	2U
 Universidade da Costa Rica|University of Costa Rica|Costa Rica	2U
 University of Côte d'Azur	3U
 University of Craiova	2U
-University of Creative Technology Chittagong	3U
 Universidade de Creta|University of Crete|Creta	2U
 University of Cross River State	3U
 Universidade de Cruz Alta|University of Cruz Alta|Cruz Alta	3U
@@ -436,13 +388,11 @@ Universidade de Daca|University of Dhaka|Daca	1U
 University of Diffa	3U
 University of Dillingen	3U
 University of Dir	3U
-University of Distance Education, Mandalay	3U
 University of Distance Education, Yangon	3U
 University of Divinity	3U
 University of Diyala	3U
 Universidade de Djibouti|University of Djibouti|Djibouti	3U
 University of Dodoma	3U
-University of Doha for Science and Technology	3U
 University of Dongola	3U
 University of Donja Gorica	3U
 University of Dosso	3U
@@ -468,17 +418,13 @@ University of Eastern Philippines	3U
 University of Eastern Piedmont	3U
 Universidade do Leste de Londres|University of East London|Leste de Londres	2U
 University of East Sarajevo	3U
-University of Ecology and Management in Warsaw	3U
 University of Economics and Innovation	3U
-University of Economics, Ho Chi Minh City	3U
 University of Economics in Bratislava	3U
-University of Economics - Technology for Industries	3U
 University of Economics - Varna	3U
 University of Economy and Enterprise	3U
 University of Economy in Bydgoszcz	3U
 University of Education	3U
 University of Education Freiburg	3U
-University of Education Schwaebisch Gmuend	3U
 University of Education, Winneba	3U
 University of Eldoret	3U
 University of Electro-Communications	3U
@@ -487,20 +433,13 @@ University of El Geneina	3U
 University of El Imam El Mahdi	3U
 Universidade de El Salvador|University of El Salvador|El Salvador	2U
 University of Embu	3U
-University of Energy and Natural Resources	3U
 Universidade de Engenharia e Tecnologia de Laore|University of Engineering and Technology|Engenharia e Tecnologia de Laore	2U
 University of Engineering and Technology	3U
-University of Engineering and Technology, Peshawar	3U
-University of Engineering and Technology Taxila	3U
-University of Engineering & Management, Kolkata	3U
-University of Engineering & Technology, Rasul	3U
-University of Environment and Sustainable Development	3U
 Universidade de Erfurt|University of Erfurt|Erfurt	2U
 University of Erfurt	3U
 Universidade Friedrich-Alexander de Erlangen-Nurembergue|University of Erlangen–Nuremberg|Friedrich-Alexander de Erlangen-Nurembergue	2U
 Universidade de Essex|University of Essex|Essex	2U
 Universidade de Essuatíni|University of Eswatini|Essuatíni	2U
-University of European Studies of Moldova|Universitatea de Studii Europene din Moldova	3U
 Universidade de Évora|University of Évora|Évora	2U
 Universidade Évry-Val-d'Essonne|University of Évry Val d'Essonne|Évry-Val-d'Essonne	2U
 Universidade de Exeter|University of Exeter|Exeter	2U
@@ -514,13 +453,10 @@ Universidade de Fiji|university of Fiji|Fiji	3U
 University of Film Arts	3U
 University of Finance and Administration	3U
 University of Finance and Economics	3U
-University of Finance and Management In Warsaw	3U
 University of Findlay	3U
 University of Flensburg	2U
 Universidade de Florença|University of Florence|Florença	2U
 Universidade da Flórida|University of Florida|Flórida	1U
-University of Florida Center for African Studies	3U
-University of Florida Division of Continuing Education	3U
 Universidade de Foggia|University of Foggia|Foggia	2U
 University of Food Technologies	3U
 University of Forestry	3U
@@ -534,7 +470,6 @@ University of Fredericton	3U
 Universidade de Friburgo|University of Freiburg|Friburgo|University of Fribourg	1U
 University of French Guiana	3U
 Universidade da Polinésia Francesa|University of French Polynesia|Polinésia Francesa	3U
-University of Frontier Technology, Bangladesh	3U
 University of Fukuchiyama	3U
 University of Fukui	3U
 University of Fulda	3U
@@ -601,11 +536,9 @@ University of Haripur	3U
 University of Hartford	2U
 Universidade de Havana|University of Havana|Havana	2U
 University of Health and Allied Sciences	3U
-University of Health and Rehabilitation Sciences	3U
 University of Health Sciences	3U
 University of Health Sciences Antigua	3U
 University of Health Sciences – Cambodia	3U
-University of Health Sciences Hugo Chávez Frías	3U
 Universidade de Helmstedt|University of Helmstedt|Helmstedt	2U
 Universidade de Hertfordshire|University of Hertfordshire|Hertfordshire	2U
 University of Herzegovina	3U
@@ -613,8 +546,6 @@ University of Hildesheim	3U
 Universidade de Hohenheim|University of Hohenheim|Hohenheim	2U
 University of Holguín|Universidad de Holguín	3U
 University of Home Economics	3U
-University of Horticultural Sciences, Bagalkot	3U
-University of Horticulture and Food Industry	3U
 universidade de Houston|University of Houston|Houston	2U
 University of Houston–Clear Lake|University of Houston–Clear	3U
 University of Houston–Downtown	3U
@@ -632,7 +563,6 @@ Universidade de Ibadan|University of Ibadan|Ibadan	2U
 Universidade da Islândia|University of Iceland|Islândia	1U
 Faculdade de Educação da Islândia|University of Iceland -School of Education	3U
 Universidade de Idaho|University of Idaho|Idaho	2U
-University of Illinois at Chicago College of Dentistry	3U
 Universidade de Illinois Chicago|University of Illinois Chicago|Illinois Chicago	2U
 Sangamon State University|University of Illinois Springfield|Sangamon State	3U
 Universidade de Illinois em Urbana-Champaign|University of Illinois Urbana-Champaign|Illinois em Urbana-Champaign	1U
@@ -643,23 +573,16 @@ Universidade da Indonésia|University of Indonesia|Indonésia	2U
 Universidade Ucinf|University of Informatics Sciences|Ucinf	3U
 Universidade de Ciência da Informação|University of Information Science|Ciência da Informação	3U
 University of Information Technology	3U
-University of Information Technology and Communication	3U
-University of Information Technology and Sciences	3U
 Universidade de Ingolstadt|University of Ingolstadt|Ingolstadt	2U
 University of Inland Norway	3U
 Universidade de Innsbruck|University of Innsbruck|Innsbruck	2U
 University of Insubria	2U
-University of Internal Affairs of Mongolia	3U
-University of International and Public Relations Prague	3U
-University of International Business and Economics	3U
 University of International Relations	3U
 Universidade de Ioannina|University of Ioannina|Ioannina	3U
 Universidade de Iowa|University of Iowa|Iowa	2U
-University of Iowa Museum of Natural History	3u
 University of Iowa Stanley Museum of Art	3Bu
 University of Isfahan	2U
 University of Islamic Religions	3U
-University of Islamic Republic of Iran Broadcasting	3U
 Universidade de Itaúna|University of Itaúna	3U
 Universidade de Jaén|University of Jaén|Jaén	3U
 University of Jaffna	3U
@@ -676,7 +599,6 @@ Universidade da Jordânia|University of Jordan|Jordânia	2U
 University of Jordan, Aqaba	3U
 University of Jos	3U
 Universidade de Juba|University of Juba|Juba	2U
-University of Judicial Sciences and Administrative Services	3U
 Universidade de Jyväskylä|University of Jyväskylä|Jyväskylä	2U
 University of Kabianga	3U
 University of Kairouan	3U
@@ -735,7 +657,6 @@ University of Lahore	3U
 Universidade de La Laguna|University of La Laguna|La Laguna	2U
 Universidade de Lancaster|University of Lancaster|Lancaster	2U
 University of Landshut	3U
-University of Languages and International Studies	3U
 University of Lapland|Lapin yliopisto	2U
 University of La Punta	3U
 University of L'Aquila|Università degli Studi dell'Aquila	3U
@@ -752,7 +673,6 @@ Universidade de Lausanne|University of Lausanne|Lausanne	1U
 University of La Verne	3U
 University of Law	3U
 Universidade de Leeds|University of Leeds|Leeds	1U
-University of Legal and Political Sciences of Bamako	3U
 University of Le Havre	3U
 Universidade de Leicester|University of Leicester|Leicester	2U
 Universidade de Leiria e Oeste|University of Leiria and Oeste|Leiria e Oeste	3U
@@ -760,7 +680,6 @@ University of León	2U
 Universidade de Lethbridge|University of Lethbridge|Lethbridge	2U
 University of Liberal Arts Bangladesh	3U
 University of Liberia	2U
-University of Library and Information Science	3U
 University of Libya	3U
 Universidade de Liechtenstein|University of Liechtenstein|Liechtenstein	2U
 Universidade de Lieja|University of Liège|Lieja	2U
@@ -800,7 +719,6 @@ Universidade de Macau|University of Macau|Macau	2U
 Universidade da Macedônia|University of Macedonia|Macedônia	2U
 University of Macerata	2U
 University of Madagascar	3U
-University of Madagascar's Museum of Art and Archaeology	3Bu
 University of Madaure	3U
 Universidade da Madeira|University of Madeira	3U
 Universidade de Madras|University of Madras|Madras	2U
@@ -825,14 +743,12 @@ University of Malaya F.C.|University of Malaya	3t
 Universidade de Malta|University of Malta|Malta	2U
 University of Management and Technology	3U
 Universidade de Manchester|University of Manchester|Manchester	1U
-University of Manchester Institute of Science and Technology	3U
 University of Manila	3U
 Universidade de Manitoba|University of Manitoba|Manitoba	2U
 Universidade de Mannheim|University of Mannheim|Mannheim	2U
 University of Maragheh	3U
 Universidade de Marburgo|University of Marburg|Marburgo	1U
 Universidade de Maribor|University of Maribor|Maribor	2U
-University of Marketing and Distribution Sciences	3U
 University of Mary	3U
 University of Mary Hardin–Baylor	3U
 Universidade de Maryland|University of Maryland|Maryland	1U
@@ -841,7 +757,6 @@ University of Maryland, Baltimore	3U
 University of Maryland, Baltimore County	2U
 University of Maryland Eastern Shore	3U
 University of Maryland Global Campus	3U
-University of Maryland School of Nursing Living History Museum|University of Maryland School of Nursing Living History	3u
 University of Mary Washington	3U
 Universidade de Massachusetts Amherst|University of Massachusetts Amherst|Massachusetts Amherst	2U
 University of Massachusetts Boston	3U
@@ -854,11 +769,8 @@ University of Mauritius	2U
 University of Mazandaran	3U
 University of Medellín	3U
 Instituto de Jornalismo de Gana|University of Media, Arts and Communication	3U
-University of Medical Sciences and Technology	3U
-University of Medical Sciences, Cienfuegos	3U
 University of Medicine 1, Yangon	3U
 University of Medicine 2	3U
-University of Medicine and Health Sciences	3U
 University of Medicine, Mandalay	3U
 University of Medicine, Tirana	3U
 University of Mediterranean Karpasia	3U
@@ -866,18 +778,12 @@ University of Memphis	2U
 University of Mendoza	3U
 University of Messina	2U
 Universidade de Miami|University of Miami|Miami	2U
-University of Michigan College of Engineering	3U
 University of Michigan–Dearborn	3U
 University of Michigan–Flint	3U
 University of Michigan Museum of Art	3Bu
-University of Michigan Museum of Natural History	3Bu
-University of Michigan Museum of Paleontology	3u
 University of Michigan Museum of Zoology	3u
-University of Michigan School of Public Health	3U
 Universidade de Milão|University of Milan|Milão	1U
 University of Milan-Bicocca	2U
-University of Milan, Ca' Granda headquarters	3Bk
-University of Military Science and Technology	3U
 University of Mindanao	3U
 Universidade do Mindelo|University of Mindelo|Mindelo	3U
 University of Mines and Technology	3U
@@ -889,7 +795,6 @@ University of Minnesota Rochester	3U
 University of Misan	3U
 Universidade de Miskolc|University of Miskolc|Miskolc	2U
 Universidade do Mississippi|University of Mississippi|Mississippi	2U
-University of Mississippi Medical Center School of Dentistry	3U
 Universidade do Missouri|University of Missouri|Missouri	2U
 University of Missouri–Kansas City	3U
 University of Missouri–St. Louis	3U
@@ -920,8 +825,6 @@ University of Muhammadiyah Aceh	3U
 Universidade de Bombaim|University of Mumbai|Bombaim	1U
 Universidade de Münster|University of Münster|Münster	2U
 Universidade de Múrcia|University of Murcia|Múrcia	2U
-University of Music and Performing Arts Graz	2U
-Universidade de Música e Performances Artísticas de Viena|University of Music and Performing Arts Vienna|Música e Performances Artísticas de Viena	2U
 Escola Superior de música e arte dramática Felix Mendelssohn Bartholdy|University of Music and Theatre Leipzig	2U
 University of Music and Theatre Munich	2U
 University of Mysore	2U
@@ -944,7 +847,6 @@ University of Nebraska at Kearney	3U
 Universidade de Nebraska-Lincoln|University of Nebraska–Lincoln|Nebraska-Lincoln	2U
 University of Nebraska Omaha	3U
 Museu Estadual da Universidade de Nebraska|University of Nebraska State Museum|Estadual da Universidade de Nebraska|University of Nebraska State	3Bu
-University of Negros Occidental – Recoletos	3U
 University of Nepal	3U
 Universidade de Neuchâtel|University of Neuchâtel|Neuchâtel	2U
 University of Nevada, Las Vegas	2U
@@ -955,7 +857,6 @@ Universidade de Newcastle|Newcastle University|Newcastle|University of Newcastle
 Universidade da Nova Inglaterra|University of New England|Nova Inglaterra	2U
 University of New England	3U
 Universidade de Nova Hampshire|University of New Hampshire|Nova Hampshire	2U
-University of New Hampshire at Manchester	3U
 University of New Haven	3U
 Universidade do Novo México|University of New Mexico|Novo México	2U
 Universidade de Nova Gales do Sul|University of New South Wales|Nova Gales do Sul	2U
@@ -980,9 +881,7 @@ University of Northampton	3U
 University of North Bengal	3U
 Universidade da Carolina do Norte em Chapel Hill|University of North Carolina at Chapel Hill|Carolina do Norte em Chapel Hill	1U
 Universidade da Carolina do Norte em Charlotte|University of North Carolina at Charlotte|Carolina do Norte em Charlotte	2U
-University of North Carolina at Greensboro	3U
 University of North Carolina at Pembroke	3U
-University of North Carolina School of the Arts	3U
 University of North Carolina Wilmington	2U
 Universidade de Dakota do Norte|University of North Dakota|Dakota do Norte	2U
 University of Northern Bahr El-Ghazal	3U
@@ -1010,8 +909,6 @@ University of Novo Mesto	3U
 University of Nueva Caceres	3U
 University of Nusa Cendana	3U
 University of Nyíregyháza	3U
-University of Occupational and Environmental Health Japan	3U
-University of Occupational Safety Management in Katowice	3U
 University of O'Higgins	3U
 University of Okara	3U
 Universidade de Oklahoma|University of Oklahoma|Oklahoma	2U
@@ -1066,13 +963,8 @@ Universidade de Pavia|University of Pavia|Pavia	2U
 Universidade de Pécs|University of Pécs|Pécs	2U
 Universidade de Ciências Pedagógicas Hector Alfredo Pineda Zaldivar|University of Pedagogical Sciences|Ciências Pedagógicas Hector Alfredo Pineda Zaldivar	3U
 University of Peloponnese	3U
-University of Pembangunan Nasional Veteran	3U
-University of Pennsylvania Museum of Archaeology and Anthropology	2Bu
 University of Peradeniya	3U
 Universidade de Pernambuco|University of Pernambuco	3U
-University of Perpetual Help System DALTA	3U
-University of Perpetual Help System JONELTA - GMA Campus	3U
-University of Perpetual Help System JONELTA – Manila Campus	3U
 University of Perpignan	3U
 Universidade de Perúgia|University of Perugia|Perúgia	2U
 University of Peshawar	2U
@@ -1081,7 +973,6 @@ University of Phayao	3U
 University of Phoenix	2U
 University of Picardie Jules Verne	2U
 University of Pikeville	3U
-University of Pinar del Río Hermanos Saíz Montes de Oca	3U
 University of Piraeus	2U
 Universidade de Pisa|University of Pisa|Pisa	1U
 University of Pitești	3U
@@ -1108,7 +999,6 @@ University of Prince Mugrin	3U
 Universidade de Pristina|University of Pristina|Pristina	2U
 University of Priština	3U
 Universidade de Prizren|University of Prizren|Prizren	2U
-University of Professional Studies, Accra	3U
 University of Provence - Aix-Marseille I	3U
 University of Providence	3U
 Universidade de Porto Rico|University of Puerto Rico|Porto Rico	2U
@@ -1119,7 +1009,6 @@ University of Puerto Rico at Humacao	3U
 University of Puerto Rico at Mayaguez	3U
 University of Puerto Rico at Ponce	3U
 University of Puerto Rico at Utuado	3U
-University of Puerto Rico, Río Piedras Campus	3U
 Universidade Juraj Dobrila de Pula|University of Pula|Juraj Dobrila de Pula	1U
 University of Putra Malaysia	2U
 University of Qom	3U
@@ -1139,7 +1028,6 @@ University of Redlands	3U
 Universidade de Ratisbona|University of Regensburg|Ratisbona	2U
 Universidade de Regina|University of Regina|Regina	2U
 University of Reims|Université de Reims	3U
-University of Religions and Denominations	3U
 Universidade de Rennes|University of Rennes|Rennes	3U
 Universidade de Rennes I|University of Rennes 1|Rennes I	2U
 Universidade de Rennes II Alta Bretanha|University of Rennes 2 – Upper Brittany|Rennes II Alta Bretanha	2U
@@ -1147,7 +1035,6 @@ Universidade de Rhode Island|University of Rhode Island|Rhode Island|Universidad
 Universidade de Richmond|University of Richmond|Richmond	2U
 University of Rijeka	2U
 University of Rinteln	3U
-University of Rio Grande and Rio Grande Community College	3U
 University of Rizal System	3U
 Universidade de Rochester|University of Rochester|Rochester	2U
 University of Roehampton	3U
@@ -1162,7 +1049,6 @@ University of Sadat City	3U
 University of Sahiwal	3U
 University of Saida Dr Moulay Tahar	3U
 University of Saint Anthony	3U
-University of Saint Augustine in Kinshasa	3U
 University of Saint Francis	3U
 University of Saint Ignatius	3U
 Universidade de São José|University of Saint Joseph|São José	3U
@@ -1199,34 +1085,20 @@ University of Santo Tomas–Legazpi	3U
 Universidade de São Tomé e Príncipe|University of São Tomé and Príncipe|São Tomé e Príncipe	3U
 Universidade de Sarajevo|University of Sarajevo|Sarajevo	2U
 University of Sargodha	3U
-University of Sarjanawiyata Tamansiswa in Yogyakarta	3U
 Universidade de Saskatchewan|University of Saskatchewan|Saskatchewan	2U
 University of Sassari|Universita' degli Studi di Sassari	2U
-University of Science and Arts of Oklahoma	3U
 University of Science and Culture	3U
-University of Science and Technology, Bannu	3U
 Universidade de Ciência e Tecnologia de Pequim|University of Science and Technology Beijing|Ciência e Tecnologia de Pequim	3U
-University of Science and Technology, Chittagong	3U
 Universidade de Ciência e Tecnologia Houari-Boumediene|University of Science and Technology, Houari Boumediene|Ciência e Tecnologia Houari-Boumediene	3U
-University of Science and Technology in Sana'a - Yemen	3U
-University of Science and Technology Liaoning	3U
-University of Science and Technology, Meghalaya	3U
-University of Science and Technology of Ati	3U
 Universidade de Ciências e Tecnologias de Benim|University of Science and Technology of Benin|Ciências e Tecnologias de Benim	3U
 Universidade de Ciência e Tecnologia da China|University of Science and Technology of China|Ciência e Tecnologia da China	2U
-University of Science and Technology of Oran - Mohamed-Boudiaf	3U
-University of Science and Technology – Omdurman	3U
-University of Science, Arts and Technology	3U
-University of Sciences and Arts of Chiapas	3U
 Universidade de Scranton|University of Scranton|Scranton	3U
-University of Security Management in Košice	3U
 University of Selangor	3U
 Universidade de Seul|University of Seoul|Seul	2U
 Universidade de Sevilha|University of Seville|Sevilha	2U
 Universidade de Seicheles|University of Seychelles|Seicheles	3U
 University of Sfax	3U
 University of Shanghai	3U
-University of Shanghai for Science and Technology	3U
 University of Sharjah	3U
 Universidade de Sheffield|University of Sheffield|Sheffield	1U
 Universidade de Sherbrooke|University of Sherbrooke|Sherbrooke	2U
@@ -1246,8 +1118,6 @@ University of Sioux Falls|University of Sioux	3U
 University of Sistan and Baluchestan	3U
 University of Skikda	3U
 University of Slavonski Brod	3U
-University of Social Sciences and Humanities, VNU Hanoi	3U
-University of Social Welfare and Rehabilitation Sciences	3U
 University of Somalia	3U
 University of Sopron	2U
 University of Souk Ahras	3U
@@ -1257,7 +1127,6 @@ University of South Alabama	3U
 Universidade de Southampton|University of Southampton|Southampton	2U
 University of South Asia, Bangladesh	3U
 University of South Asia, Lahore	3U
-University of South Bohemia in České Budějovice	3U
 Universidade da Carolina do Sul|University of South Carolina|Carolina do Sul	2U
 University of South Carolina Aiken	3U
 University of South Carolina Beaufort	3U
@@ -1272,17 +1141,13 @@ University of Southern Indiana	3U
 University of Southern Maine	3U
 University of Southern Mindanao	3U
 University of Southern Mississippi	3U
-University of Southern Philippines Foundation	3U
 Universidade do Sul de Queensland|University of Southern Queensland|Sul de Queensland	3U
 University of Southern Somalia	3U
 Universidade do Sul da Flórida|University of South Florida|Sul da Flórida	2U
-University of South Florida Contemporary Art Museum|University of South Florida Contemporary Art	3Bu
-University of South Florida St. Petersburg	3U
 University of South Wales	3U
 University of Split	2U
 University of Sports	3U
 University of Sri Jayewardenepura	3U
-University of Ss. Cyril and Methodius in Trnava	3U
 Staffordshire University|University of Staffordshire|Staffordshire	3U
 Universidade de St Andrews|University of St Andrews|St Andrews	1U
 Universidade de Stavanger|University of Stavanger|Stavanger	2U
@@ -1331,9 +1196,7 @@ Universidade da Tasmânia|University of Tasmania|Tasmânia	2U
 University of Tasmania SC	3t
 University of Teacher Education Fukuoka	3U
 University of Technology	3U
-University of Technology and Applied Sciences	3U
 University of Technology and Engineering	3U
-University of Technology and Life Sciences in Bydgoszcz	3U
 University of Technology and Management	3U
 University of Technology Brunei	3U
 University of Technology, Iraq	3U
@@ -1342,7 +1205,6 @@ University of Technology Nuremberg	3U
 University of Technology of Compiègne|Université de Technologie de Compiègne	3U
 University of Technology of Troyes	3U
 Universidade de Tecnologia de Sydney|University of Technology Sydney|Tecnologia de Sydney	2U
-University of Technology Tarbes Occitanie Pyrénées	3U
 Universidade de Teerã|University of Tehran|Teerã	1U
 University of Television and Film Munich|Hochschule für Fernsehen und Film München	3U
 Universidade do Tennessee|University of Tennessee|Tennessee	2U
@@ -1352,15 +1214,11 @@ University of Tennessee Space Institute	3U
 University of Teramo	3U
 University of Texas at Arlington	2U
 Universidade do Texas em Austin|University of Texas at Austin|Texas em Austin	1U
-University of Texas at Austin College of Liberal Arts	3U
 University of Texas at Brownsville	3U
 University of Texas at Dallas	2U
 Universidade do Texas em El Paso|University of Texas at El Paso|Texas em El Paso	2U
 University of Texas at San Antonio	2U
 University of Texas at Tyler	3U
-University of Texas Health Science Center at Houston	3U
-University of Texas Health Science Center at San Antonio	3U
-The University of Texas MD Anderson Cancer Center	2U
 University of Texas–Pan American	3U
 University of Texas Permian Basin	3U
 University of Texas Rio Grande Valley	3U
@@ -1381,7 +1239,6 @@ University of the Arts Singapore	3U
 University of the Assumption	3U
 University of the Assumption in Congo	3U
 University of Theatre and Film Arts	2U
-University of the Autonomous Regions of the Nicaraguan Caribbean Coast	3U
 Universidade dos Açores|University of the Azores|Açores	2U
 University of The Bahamas	3U
 Universidade das Ilhas Baleares|University of the Balearic Islands|Ilhas Baleares|University of the Balearic	2U
@@ -1400,16 +1257,13 @@ University of the East	3U
 Universidade das Ilhas Faroé|University of the Faroe Islands|Ilhas Faroé|University of the Faroe	2U
 University of the Free State	2U
 Université des Antilles|University of the French Antilles	3U
-University of the French West Indies and Guiana	3U
 University of the Gambia	3U
 University of the Highlands and Islands|University of the Highlands and	2U
-University of the Holy Quran and Islamic Sciences	3U
 University of the Humanities	3U
 University of the Immaculate Conception	3U
 University of the Incarnate Word	3U
 University of the Lagoons	3U
 University of the Llanos	3U
-University of the Mediterranean - Aix Marseille II	3U
 University of the National Defence	3U
 Universidade de Pedagogia de Cracóvia|University of the National Education Commission|Pedagogia de Cracóvia	3U
 University of the Nations	3U
@@ -1419,13 +1273,10 @@ Universidade do Povo|University of the People|Povo	2U
 Universidade das Filipinas|University of the Philippines|Filipinas	2U
 University of the Philippines Baguio	3U
 University of the Philippines Cebu	3U
-University of the Philippines Computer Center	3U
 University of the Philippines Diliman	3U
-University of the Philippines Diliman Extension Program in Pampanga	3U
 University of the Philippines Los Baños	3U
 University of the Philippines Manila	3U
 University of the Philippines Mindanao	3U
-University of the Philippines Museum of a History of Ideas	3u
 University of the Philippines Open University|University of the Philippines Open	3U
 University of the Philippines Visayas	3U
 University of the Potomac	3U
@@ -1436,7 +1287,6 @@ University of the Ryukyus	3U
 Universidade do Sagrado Coração|University of the Sacred Heart|Sagrado Coração	3U
 University of the Sacred Heart Gulu	3U
 Universidad del Salvador|University of the Salvador	3U
-University of the Sciences in Philadelphia	3U
 University of the Southern Caribbean	3U
 Universidade do Pacífico Sul|University of the South Pacific|Pacífico Sul	2U
 University of the Southwest	3U
@@ -1444,10 +1294,8 @@ University of Thessaly	2U
 Universidade do Estado do Amazonas|University of the State of Amazonas|Estado do Amazonas	3U
 University of the State of New York	3U
 Universidade de Sunshine Coast|University of the Sunshine Coast|Sunshine Coast	3U
-University of the Thai Chamber of Commerce	3U
 University of the Virgin Islands|University of the Virgin	3U
 University of the Visayas	3U
-University of the Visual & Performing Arts	3U
 University of the West	3U
 Universidade do Cabo Ocidental|University of the Western Cape|Cabo Ocidental	2U
 Universidade das Índias Ocidentais|University of the West Indies|Índias Ocidentais	2U
@@ -1473,7 +1321,6 @@ Universidade de Toulouse|University of Toulouse|Toulouse	2U
 University of Toulouse|Université de Toulouse	3U
 Universidade de Toyama|University of Toyama|Toyama	3U
 University of Transkei	3U
-University of Transport and Communications	3U
 University of Transport Technology	3U
 Universidade de Trás-os-Montes e Alto Douro|University of Trás-os-Montes and Alto Douro|Trás-os-Montes e Alto Douro	3U
 University of Travnik	3U
@@ -1491,7 +1338,6 @@ universidade de Tubinga|University of Tübingen|Tubinga	1U
 Universidade de Tulsa|University of Tulsa|Tulsa	2U
 University of Turbat	3U
 Universidade de Turim|University of Turin|Turim	1U
-University of Turkish Aeronautical Association	3U
 Universidade de Turku|University of Turku|Turku	2U
 Universidade de Tuscia|University of Tuscia|Tuscia	3U
 University of Tuzla	2U
@@ -1517,15 +1363,9 @@ University of Venda	2U
 Universidade de Vermont|University of Vermont|Vermont	2U
 Universidade de Verona|University of Verona|Verona	2U
 Universidade de Versalhes Saint Quentin en Yvelines|University of Versailles Saint-Quentin-en-Yvelines|Versalhes Saint Quentin en Yvelines	1U
-University of Veterinary and Animal Sciences	3U
-University of Veterinary Medicine and Pharmacy in Košice	3U
-University of Veterinary Medicine Budapest	3U
-University of Veterinary Medicine Hannover	3U
 University of Veterinary Medicine Vienna|Veterinärmedizinische Universität Wien	3U
 University of Veterinary Sciences Brno	3U
-University of Vic - Central University of Catalonia|Universitat de Vic - Universitat Central de Catalunya	3U
 Universidade de Vicenza|University of Vicenza|Vicenza	3U
-University of Victoria Legacy Art Galleries	3Bu
 University of Vincennes	3U
 Universidade da Virgínia|University of Virginia|Virgínia	1U
 University of Virginia's College at Wise	3U
@@ -1536,8 +1376,6 @@ Universidade de Waikato|University of Waikato|Waikato	2U
 Universidade do País de Gales|University of Wales|País de Gales	2U
 University of Wales, Newport	3U
 University of Wales Trinity Saint David	3U
-University of Wales Trinity Saint David - Lampeter Campus	3U
-University of Wales Trinity Saint David - Swansea Campus	3U
 Universidade de Vármia-Masúria|University of Warmia and Mazury in Olsztyn|Vármia-Masúria	3U
 Universidade de Warwick|University of Warwick|Warwick	2U
 University of Washington Bothell	3U
@@ -1569,25 +1407,19 @@ University of Wisconsin–Fond du Lac	3U
 University of Wisconsin–Green Bay	3U
 University of Wisconsin–La Crosse	3U
 Universidade do Wisconsin-Madison|University of Wisconsin–Madison|Wisconsin-Madison	1U
-University of Wisconsin–Madison College of Engineering	3U
 University of Wisconsin–Manitowoc	3U
 University of Wisconsin–Marathon County	3U
 University of Wisconsin–Marinette	3U
-University of Wisconsin–Marshfield/Wood County	3U
 University of Wisconsin–Milwaukee	2U
-University of Wisconsin–Milwaukee School of Freshwater Sciences	3U
 University of Wisconsin–Oshkosh	3U
 University of Wisconsin–Parkside	3U
 University of Wisconsin–Platteville	3U
-University of Wisconsin–Platteville Baraboo Sauk County	3U
 University of Wisconsin–Richland	3U
 University of Wisconsin–River Falls|University of Wisconsin–River	3U
 University of Wisconsin–Rock County	3U
 University of Wisconsin–Sheboygan	3U
 University of Wisconsin–Stevens Point	3U
-University of Wisconsin–Stout Polytechnic	3U
 University of Wisconsin-Superior	3U
-University of Wisconsin–Washington County	3U
 University of Wisconsin–Waukesha	3U
 University of Wisconsin–Whitewater	3U
 University of Wittenberg	3U
@@ -1595,7 +1427,6 @@ Universidade de Wollongong|University of Wollongong|Wollongong	2U
 University of Wollongong in Dubai	3U
 University of Wolverhampton	2U
 University of Worcester	2U
-University of World Economy and Diplomacy	3U
 Universidade de Wrocław|University of Wrocław|Wrocław	2U
 Universidade de Wuppertal|University of Wuppertal|Wuppertal	2U
 Universidade de Würzburgo|University of Würzburg|Würzburgo	2U
@@ -1622,8 +1453,8 @@ Universidade do Zulia|University of Zulia|Zulia	3U
 Universidade da Zululândia|University of Zululand|Zululândia	3U
 Universidade de Zurique|University of Zurich|Zurique	1U
 University Palace, Bucharest	3Bk
-University Park	2cn
-University Place	3cn
+University Park	2cnƇơƩ
+University Place	3cnƇ
 University Primagraha	3U
 Universidade Ramon Llull|University Ramon Llull|Ramon Llull	2U
 University San Gregorio de Portoviejo	3U
@@ -1631,4 +1462,3 @@ University Sinergija	3U
 Universidade de Toulouse-Le-Mirail|University Toulouse - Jean Jaurès|Toulouse-Le-Mirail	2U
 University Tower	3ABT
 University Village	3ABT
-University Visvesvaraya College of Engineering	3U

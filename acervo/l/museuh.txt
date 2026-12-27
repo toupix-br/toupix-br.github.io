@@ -11,7 +11,6 @@ Museu Histórico Alemão|Deutsches Historisches Museum|Histórico Alemão|Deutsc
 Museu Histórico Casa do Imigrante|Histórico Casa do Imigrante	3u
 Museu Histórico Chikatsu-Asuka|Osaka Prefectural Chikatsu Asuka Museum|Histórico Chikatsu-Asuka|Osaka Prefectural Chikatsu Asuka	3Bu
 Museu Histórico da Cidade do Rio de Janeiro|Museum of the City of Rio de Janeiro|Histórico da Cidade do Rio de Janeiro	3Bu
-Museu Histórico da Imigração Japonesa no Brasil|Histórico da Imigração Japonesa no Brasil	3Bu
 Museu Histórico de Abomey|Historical Museum of Abomey|Histórico de Abomey	3Bu
 Museu Histórico de Alcântara|Histórico de Alcântara	3u
 Museu Histórico de Armas|Museo Histórico y de Armas del Morro de Arica|Histórico de Armas	3Bu
@@ -23,14 +22,12 @@ Museu Histórico de Ipê|Histórico de Ipê	3Bu
 Museu Histórico de Jaboticabal|Histórico de Jaboticabal	3u
 Museu Histórico de Mato Grosso|Mato Grosso Historical Museum|Histórico de Mato Grosso|Mato Grosso Historical	3u
 Museu Histórico de Santa Catarina|Santa Catarina's Historical Museum|Histórico de Santa Catarina|Santa Catarina's Historical	3u
-Museu Histórico Desembargador Edmundo Mercer Júnior|Histórico Desembargador Edmundo Mercer Júnior	3u
 Museu Historico de Sergipe|Historico de Sergipe	3u
 Museu Histórico de Shaanxi|Shaanxi History Museum|Histórico de Shaanxi|Shaanxi History	3Bu
 Museu Histórico do Estado|State Historical Museum|Histórico do Estado|State Historical	2Bu
 Instituto Butantan - Museu Histórico|Museu Histórico do Instituto Butantan|Histórico do Instituto Butantan	3u
 Museu Histórico do Tocantins|Histórico do Tocantins	3u
 Museu Histórico do Vaticano|Vatican Historical Museum|Histórico do Vaticano|Vatican Historical	3Bu
-Museu Histórico e Antropológico Maurice van de Maele|Museo Histórico y Antropológico Maurice van de Maele|Histórico e Antropológico Maurice van de Maele	3Bu
 Museu Histórico e Artístico de Planaltina|Histórico e Artístico de Planaltina	3u
 Museu Histórico e Artístico do Maranhão|Histórico e Artístico do Maranhão	3u
 Museu Histórico e Cultural de Jundiaí|Histórico e Cultural de Jundiaí	3u
@@ -38,9 +35,6 @@ Museu Histórico e da Porcelana de Pedreira|Histórico e da Porcelana de Pedreir
 Museu Histórico e Diplomático do Itamaraty|Itamaraty Historical and Diplomatic Museum|Histórico e Diplomático do Itamaraty|Itamaraty Historical and Diplomatic	3u
 Museu Histórico e Militar do Chile|Museo Histórico y Militar de Chile|Histórico e Militar do Chile	3Bu
 Museu Histórico em Lubin|Lubin Historical Museum|Histórico em Lubin|Lubin Historical	3Bu
-Museu Histórico e Pedagógico Conselheiro Rodrigues Alves|Histórico e Pedagógico Conselheiro Rodrigues Alves	3Bu
-Museu Histórico e Pedagógico D. Pedro I e Dona Leopoldina|Museu Histórico Pedagógico Dom Pedro I e Dona Leopoldina|Histórico e Pedagógico D. Pedro I e Dona Leopoldina|Histórico Pedagógico Dom Pedro I e Dona Leopoldina	3u
-Museu Histórico e Pedagógico Prudente de Morais|Museu Histórico e Pedagógico Prudente de Moraes|Histórico e Pedagógico Prudente de Morais|Histórico e Pedagógico Prudente de Moraes	3u
 Museu Histórico e Pedagógico Visconde de Mauá|Histórico e Pedagógico Visconde de Mauá	3u
 Museu Histórico Jacinto de Sousa|Histórico Jacinto de Sousa	3u
 Museu Histórico Militar|Museo Histórico Militar|Histórico Militar	3Bu

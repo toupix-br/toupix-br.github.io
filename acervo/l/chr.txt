@@ -3,14 +3,14 @@ Chrám Svätého Ducha	3g
 Chrám svätého Rastislava	3Bg
 Chrapaŭlianka	3r
 Chraptovič Palace|Chraptovič	3Bk
-Chrast	3ce
-Chrastava	3ce
+Chrast	3ceģ
+Chrastava	3ceģ
 Chratzerengrat	3m
 Chrea National Park|Chrea	2BP
 Chrebet Dzjetim-Bel	3m
 Chřenovice	3k
 Chreso University|Chreso	3U
-Chřibská	3ce
+Chřibská	3ceģ
 Chřibská Kamenice	3r
 Chřibská Reservoir	3L
 Chřibské vodopády	3C
@@ -18,12 +18,12 @@ Chřibský hrádek	3Bk
 Chrinnenhorn	3m
 Chris Chenery	3N
 Chrisland University|Chrisland	3U
-Chrisman	3cn
+Chrisman	3cnƇƛ
 Chrisp Street Market Clock Tower	3T
 Chrissi|Chrysi	2i
 Chrissi Avgi	3N
 Lake Chrissie|Chrissie	3L
-Christ Church|Christ	1Beg
+Christ Church|Christ	1Begİ
 Christ University|Christ	3U
 USS Christabel|Christabel	3N
 Christaturm	3m
@@ -90,7 +90,6 @@ Christ Church, Ore	3g
 Christ Church, Over Wyresdale	3g
 Christ Church Parish Church|Christ Church Parish	3g
 Christ Church Picture Gallery	3Bu
-Christchurch Polytechnic Institute of Technology	3U
 Christ Church, Port Sunlight	3g
 Christchurch Priory	3Bg
 Christ Church Royal Chapel	3g
@@ -129,7 +128,7 @@ Christian Island|Christian	3i
 Christian Museum|Christian	3Bu
 Christiana Islands|Christiana	3i
 USS Christiana|Christiana	3N
-Christiana	2cfn
+Christiana	2cfnƇƍƯƱ
 Christian Bilingual University of Congo	3U
 Christian Brothers University|Christian Brothers	3U
 Christian Brothers Cadets men's soccer	3t
@@ -145,7 +144,6 @@ Igreja Cristã Congregacional de Samoa|Christian Congregational Church of Samoa|
 Christian C. Sanderson Museum|Christian C. Sanderson	3u
 Christian den Syvende	3N
 Igreja Cristã Evangélica Sangihe Talaud|Christian Evangelical Church in Sangihe-Talaud|Cristã Evangélica Sangihe Talaud	3g
-Christian Heritage College, Brisbane, Australia	3U
 Christiani island|Christiani	3i
 Christiania	3N
 Christiania bikes	3M
@@ -156,17 +154,17 @@ Christian's Church|Christian's	2Bg
 Palácio de Christiansborg|Christiansborg Palace|Christiansborg	2Bk
 Christiansborg	3N
 Christiansborg Slotskirke	3g
-Christiansburg	3cn
+Christiansburg	3cnƇ
 Christian Science Society	3g
 Christian Service University|Christian Service	3U
-Christiansfeld	3ce
-Christianshavn	3ce
+Christiansfeld	3ceĥ
+Christianshavn	3ceĥ
 Christianshavns Boldklub	3Ot
 Christian Shenzhen Church|Christian Shenzhen	3g
 Christiansholm	3i
 Christianskirken	3g
 Christianskirkjan	3Bg
-Christiansø	2cei
+Christiansø	2ceiĥ
 Christiansø Church|Christiansø	3Bg
 Lilletårn|Christiansø Museum|Christiansø	3BTu
 Christian television	3M
@@ -186,7 +184,6 @@ Christina Lake|Christina	3L
 Christina Church|Christina	3Bg
 Mount Christina|Christina	3m
 igreja Kristina|Christina Church|Kristina|Christina	3g
-Christina and John Markey Memorial Pedestrian Bridge|Christina and John Markey Memorial Pedestrian	3o
 Christina Nilsson	3N
 Christina O	3N
 Christine Falls|Christine	3BC
@@ -201,7 +198,7 @@ Christman Covered Bridge|Christman Covered	3o
 Mount Christmas|Christmas	3m
 Christmas Church|Christmas	3g
 Russian ship Rozhdestwo Khristovo|Christmas	3N
-Christmas	3cn
+Christmas	3cnƇƖ
 Christmas battles museum|Christmas battles	3u
 Christmas church in Ternopil	3Bg
 Córrego Christmas Creek|Christmas Creek	3r
@@ -221,7 +218,7 @@ CTE Benevente|USS Christopher|Christopher	3N
 Christopher University|Christopher	3U
 Christopher River|Christopher	3r
 HMS Christopher|Christopher	3N
-Christopher	3cn
+Christopher	3cnƇƛ
 Christopher Columbus Museum|Christopher Columbus	3Bu
 Christopher Hall Island|Christopher Hall	3i
 Christopher Newport University|Christopher Newport	3U
@@ -256,7 +253,6 @@ Christ The King Chapel	3g
 Christ the King Church, Arubo	3g
 Christ the King churches in Klaipėda	3g
 Christ the King church in Gliwice	3g
-Christ the King Church in Gorzów Wielkopolski	3g
 Christ the King church in Radzieje	3g
 Christ the King church in Recz	3g
 Christ the King church in Świnoujście	3g
@@ -275,12 +271,10 @@ Christ the Redeemer Parish	3g
 Catedral de Cristo Salvador|Christ the Savior Church in Birky|Cristo Salvador	3B
 Christ the Savior Church in Uralsk	3Bg
 Christ the Savior Church, Vidin	3g
-Christ the Savior Russian Military Cemetery Church|Christ the Savior Russian Military Cemetery	3g
 Christ the Saviour Cathedral|Christ the Saviour	3Bg
 Christ the Saviour Church|Christ the Saviour	3g
 Christ the Saviour Church, Riga	3g
 Christ the Saviour Orthodox Cathedral|Christ the Saviour Orthodox	3g
-Christ the Saviour Orthodox church in Oslo	3g
 Christ the Saviour Seminary	3g
 Christ the Worker Parish	3g
 Christ Tower of the Sagrada Família	3T
@@ -297,18 +291,18 @@ Chrobry Głogów	3Ot
 Chrome Island|Chrome	3i
 Chromepet Flyover	3o
 Chronius Mons	3m
-Chropyně	3ce
-Chróścice	3ce
-Chrościna	3ce
-Chrostkowo	3ce
-Chroustovice	3ce
+Chropyně	3ceģ
+Chróścice	3ceŬ
+Chrościna	3ceŬ
+Chrostkowo	3ceŬ
+Chroustovice	3ceģ
 Chroy Changva Bridge|Chroy Changva	3Bo
 Chrudim	3ce
 Chrudimka	2r
 Chrudim Regional Museum|Chrudim Regional	3Bu
 Chrummhorn	3m
 Chrustenická šachta	3Bu
-Chruszczobród	3ce
+Chruszczobród	3ceŬ
 Chrüz	3m
 Chrüzlistock	3m
 Chrysal Creek	3r
@@ -317,17 +311,17 @@ HMS Chrysanthemum|Chrysanthemum	3N
 Chrysavgi bridge|Chrysavgi	3o
 Chryse Island|Chryse	3i
 Chrysler Museum of Art	3Bu
-Chrysó	3ce
+Chrysó	3ceĵ
 Chrysocheria Castle|Chrysocheria	3Bk
-Chrysochórafa	3ce
-Chrysochóri	3ce
+Chrysochórafa	3ceĵ
+Chrysochóri	3ceĵ
 Chrysosotiros church|Chrysosotiros	3g
-Chrysoúpolis	3ce
+Chrysoúpolis	3ceĵ
 Chryssopigi Monastery	3g
-Chryston	3ce
+Chryston	3ceİ
 Chryszczata	3m
 Chrzanów	3e
-Chrząstowice	3ce
+Chrząstowice	3ceŬ
 Chrząszczewska Island|Chrząszczewska	3i
 Chrzelice Castle|Chrzelice	3Bk
-Chrzypsko Wielkie	3ce
+Chrzypsko Wielkie	3ceŬ

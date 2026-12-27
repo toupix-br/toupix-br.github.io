@@ -5,15 +5,15 @@ Met 3	3AT
 Rio Meta|Meta River|Meta	2r
 Metaalbewerkersbrug	3o
 Lac Métabeskéga|Métabeskéga	3L
-Métabetchouan	3cn
+Métabetchouan	3cnĖ
 Lac Métabetchouane|Métabetchouane	3L
-Metabetchouan-Lac-a-la-Croix	3cn
+Metabetchouan-Lac-a-la-Croix	3cnĖ
 USS Metacomet|Metacomet	3N
 SS Metagama|Metagama	3N
-Metahāra	3cf
+Metahāra	3cfĬ
 Meta History: Museum of War	3u
-Metairie	3cn
-Metairie Terrace	3cn
+Metairie	3cnƇ
+Metairie Terrace	3cnƇ
 Metalac Stadium|Metalac	3E
 FK Metalac Gornji Milanovac|Metalac Gornji Milanovac	2Ot
 FK Metalac Kraljevo|Metalac Kraljevo	3Ot
@@ -33,7 +33,7 @@ FC Metalist Sevastopol|Metalist Sevastopol	3t
 FC Metal Kharkiv|Metal Kharkiv	3Ot
 NK Metalleghe-BSI|Metalleghe-BSI	3Ot
 Metallic tower of Fourvière	3BT
-Metallostroy	3ce
+Metallostroy	3ceŲ
 Metallurg Stadium|Metallurg	2E
 FC Metallurg Aldan|Metallurg Aldan	3t
 SS Metallurg Anosov|Metallurg Anosov	3N
@@ -62,32 +62,32 @@ FC Metalurh Komsomolske|Metalurh Komsomolske	3Ot
 FC Metalurh Samar|Metalurh Samar	3Ot
 FC Metalurh Zaporizhya|FC Metalurh Zaporizhzhia|Metalurh Zaporizhya|Metalurh Zaporizhzhia	2t
 Metamauco	3N
-Metamora	3cn
+Metamora	3cnƇƛ
 Metamora Courthouse State Historic Site	3u
 Metamórfosi	3ce
-Metán	3cs
-Metapa	3cn
+Metán	3csĉ
+Metapa	3cnŜ
 Metapán	3c
 Metaponto National Archaeological Museum|Metaponto National Archaeological	3Bu
 Meta Portal	3M
 Metarklippan	3i
-Metato	3ce
+Metato	3ceł
 Rio Metauro|Metauro	2r
-Metauten	3ce
+Metauten	3ceī
 Metavolcanic Mountain|Metavolcanic	3m
 The Met Breuer	3Bu
 USS Metcalf|Metcalf	3N
 Metcalf Lake|Metcalf	3L
 Metcalf Mountain|Metcalf	3m
 Montanha Metcalfe|Mount Metcalfe|Metcalfe	3m
-Metcalfe	3cn
-Metchosin	3cn
+Metcalfe	3cnĖƇƥ
+Metchosin	3cnĖ
 Metehara Sugar	3t
 Metekhi church|Metekhi	2Bg
 Metekhi bridge|Metekhi	3Bo
 Metel	3N
 Metela Island|Metela	3i
-Metelen	3ce
+Metelen	3ceĤ
 Metelik Island|Metelik	3i
 Metelinkiukaat	3i
 Metelys	3L
@@ -102,11 +102,11 @@ Meteorite cars	3M
 Meteorological Science Museum|Meteorological Science	3u
 FK Meteor Prague VIII|Meteor Prague VIII	3Ot
 FC Meteor Tallinn|Meteor Tallinn	3Ot
-Metepec	2cn
-Metepec Primero	3cn
-Méteren	3ce
-Meteş	3ce
-Metetí	3c
+Metepec	2cnŜ
+Metepec Primero	3cnŜ
+Méteren	3ceĮţ
+Meteş	3ceŰ
+Metetí	3cŨ
 Metevo	3r
 Methana Volcano|Methana	3mv
 USS Metha Nelson|Metha Nelson	3N
@@ -114,9 +114,9 @@ Methane Pioneer	3N
 Methane Princess	3N
 Methania|IMO 7357452	3N
 Methan mani	3BT
-Metheringham	3ce
-Methil	3ce
-Methley	3ce
+Metheringham	3ceİ
+Methil	3ceİ
+Methley	3ceİ
 Methodist Mountain|Methodist	3m
 Methodist University|Methodist	3U
 Westminster Central Hall|Methodist Central Hall	3Bg
@@ -129,11 +129,11 @@ Universidade Metodista de Angola|Methodist University of Angola|Metodista de Ang
 Universidade Metodista de Piracicaba|Methodist University of Piracicaba|Metodista de Piracicaba	3U
 Universidade Metodista de São Paulo|Methodist University of São Paulo|Metodista de São Paulo	3U
 Methoni Castle|Methoni	3Bk
-Methóni	3ce
+Methóni	3ceĵ
 Methow River|Methow	3r
-Methuen	3cn
+Methuen	3cnƇ
 Castelo de Methven|Methven Castle|Methven	3Bk
-Methven	3ce
+Methven	3ceİŦ
 Metica River|Metica	3r
 Metilstein	3m
 Metimarang Island|Pulau Metimarang|Metimarang	3i
@@ -143,16 +143,16 @@ Metis Shoal	3i
 USS Metivier|Metivier	3N
 FC Metiznik Magnitogorsk|Metiznik Magnitogorsk	3t
 Metkiy	3N
-Metković	3ce
-Mętków	3ce
-Metlac Hernández (Metlac Primero)	3cn
-Metlakatla	3cn
+Metković	3ceĹű
+Mętków	3ceŬ
+Metlac Hernández (Metlac Primero)	3cnŜ
+Metlakatla	3cnƇ
 Metlako Falls|Metlako	3BC
-Metlaltoyuca	3cn
+Metlaltoyuca	3cnŜ
 Metlaoui	3cf
-Metlapa	3cn
+Metlapa	3cnŜ
 Metlar-Bodine House Museum|Metlar-Bodine House	3u
-Metlatónoc	3cn
+Metlatónoc	3cnŜ
 Metlatulin Mountain|Metlatulin	3m
 Metley	3r
 MetLife Building	2ABT
@@ -161,10 +161,9 @@ Metlika	3ce
 Metlili Chaamba	3cf
 Metl'mekhigl'	3r
 Metlyuta	3r
-Metnitz	3cer
+Metnitz	3cerĊ
 Metochion of the Holy Sepulchre	3g
 Metochion of Valaam Monastery	3g
-Metochion of Zelenetsky-Troitsky Monastery	3Bg
 Igreja Metodista Central|Metodista Central	3g
 Igreja Metodista de Putney|Putney Methodist Church|Metodista de Putney|Putney Methodist	3g
 Igreja Metodista Esterlina|Sterling Methodist Church|Metodista Esterlina|Sterling Methodist	3g
@@ -198,7 +197,7 @@ Metrom Brașov	3Ot
 Metro Museum of St. Petersburg	3u
 Metronom Eisenbahngesellschaft	3M
 Metropolis Bridge|Metropolis	3Bo
-Metropolis	3cn
+Metropolis	3cnƇƛ
 Metropolis at Dadeland	3AT
 Metropolis of Mystras	3Bg
 Metropol Istanbul Tower A	3ABT
@@ -207,7 +206,6 @@ Metropolitan Cathedral|Metropolitan	3Bg
 The Metropolitan	3ABT
 Metropolitan University|Metropolitan	2U
 Metropolitan church|Metropolitan	3g
-Catedral Metropolitana Basílica do Senhor Bom Jesus|Cathedral Basilica of the Good Lord Jesus|Metropolitana Basílica do Senhor Bom Jesus	3Bg
 Catedral Metropolitana da Cidade do México|Mexico City Metropolitan Cathedral|Metropolitana da Cidade do México|Mexico City Metropolitan	1Bg
 Catedral Metropolitana de Aracaju|Our Lady of the Conception Cathedral, Aracaju|Metropolitana de Aracaju	3Bg
 Catedral Metropolitana de Assunção|Metropolitan Cathedral of Our Lady of the Assumption, Asunción|Metropolitana de Assunção	3Bg
@@ -248,28 +246,20 @@ Universidade Metropolitana de Toronto|Toronto Metropolitan University|Metropolit
 Catedral Metropolitana de Uberaba|Sacred Heart of Jesus Cathedral, Uberaba|Metropolitana de Uberaba	3g
 Catedral Metropolitana de Vitória|Our Lady of Victory Cathedral, Vitória|Metropolitana de Vitória	3Bg
 Metropolitan African Methodist Episcopal Church|Metropolitan African Methodist Episcopal	3g
-Metropolitan and Primatial Cathedral Basilica of St. Tecla	2Bg
-Catedral Metropolitana Nossa Senhora da Abadia e Santo Antônio|Metropolitana Nossa Senhora da Abadia e Santo Antônio	3Bg
 Catedral Metropolitana Nossa Senhora das Dores|Metropolitana Nossa Senhora das Dores	3g
 Catedral Metropolitana Ortodoxa|Metropolitana Ortodoxa	3Bg
 Metropolitan Bible Church|Metropolitan Bible	3g
-Metropolitan Cathedral and Parish of Saint John the Evangelist	3Bg
 Catedral Nossa Senhora Aparecida|Metropolitan Cathedral of Our Lady of Apparition, Cascavel|Nossa Senhora Aparecida|Our Lady of Apparition Cathedral, Montes Claros	3Bg
 Basílica Catedral de Santa Maria|Metropolitan Cathedral of Panama City	2Bg
-Metropolitan cathedral of Saint Nicholas, Volos	3g
-Metropolitan Cathedral of Saint Sebastian	3Bg
 Metropolitan Cathedral of San José	3Bg
 Catedral São João Batista|Metropolitan Cathedral of St. John the Baptist, Niterói|São João Batista	3Bg
 Metropolitan Cathedral of Sucre	3Bg
 Metropolitan Center Complex	3ABT
-Metropolitan church of Panagia Spilaeotissa	3Bg
-Metropolitan Community Church of New York	3g
 Metropolitan Community Church of Toronto	3g
 Metropolitan FA|Metropolitan Football Academy	3t
 Metropolitan Hospital College of Nursing	3U
 Metropolitan Hotels	3M
 Metropolitankathedrale Hagia Trias	3Bg
-Metropolitan Life Insurance Company Tower	2ABT
 Metropolitan Life North Building	3ABT
 Metropolitan Missionary Baptist Church|Metropolitan Missionary Baptist	3g
 Metropolitan Museum of Art	1u
@@ -280,7 +270,7 @@ Estádio Metropolitano de Mérida|Metropolitano de Mérida	3E
 Metropolitano de Nova Athos|New Athos Cave Railway	2Bu
 Museu Metropolitano de Tóquio|Tokyo Metro Museum|Metropolitano de Tóquio|Tokyo Metro	2Bu
 Estádio Metropolitano Roberto Meléndez|Metropolitano Roberto Meléndez	2E
-Metropolitanos Fútbol Club|Metropolitanos FC|Metropolitanos	3t
+Metropolitanos Fútbol Club|Metropolitanos FC|Metropolitanos	3tĀ
 Metropolitan Oval	3E
 Metropolitan Palace in Iași	3k
 Metropolitan Police F.C.|Metropolitan Police	3Ot
@@ -290,7 +280,6 @@ Metropolitan State University of Denver	3U
 Tabernáculo Metropolitano|Metropolitan Tabernacle	3Bg
 Metropolitan Tower	2ABT
 Metropolitan United Church|Metropolitan United	3g
-Metropolitan University of Educational Sciences	3U
 Metropolitan University of Technology	3U
 Metropolitan University Prague	3U
 Metropolitan Waterworks Museum|Metropolitan Waterworks	3Bu
@@ -302,66 +291,66 @@ Metrozly	3r
 Met-Rx	3M
 Metsämaa Church|Metsämaa	3g
 Rio Metsamor|Metsamor	2r
-Metsamor	3ac
-Metsavan	3ac
+Metsamor	3acć
+Metsavan	3acć
 Mount Metschel|Metschel	3m
-Metsemotlhaba	3cf
+Metsemotlhaba	3cfĔ
 Metsimotlhabe River|Metsimotlhabe	3r
 Mets Ishkhanasar	3mv
 Metskogh	3m
-Mets Mant’ash	3ac
-Mets Masrik	3ac
+Mets Mant’ash	3acć
+Mets Masrik	3acć
 Mets Maymegh	3m
 Metsola Cemetery Chapel	3g
-Metsovo	3ce
-Mets Parni	3ac
+Metsovo	3ceĵ
+Mets Parni	3acć
 FS METTA/Latvijas Universitāte|FK Metta|Metta	2Ot
 Mettawee River|Mettawee	3r
 USS Mettawee|Mettawee	3N
 Mettelhorn	3m
 Mette Miljo	3N
-Metten	3ce
+Metten	3ceĤ
 Mettenbach	3r
 Mettenberg|Mättenberg	2m
-Mettendorf	3ce
-Mettenheim	3ce
+Mettendorf	3ceĤ
+Mettenheim	3ceĤ
 Metten motorway bridge|Metten motorway	3Bo
-Metter	3cnr
+Metter	3cnrƇƗ
 Mettermich	3m
 Metternich Castle|Metternich	3Bk
-Mettersdorf am Saßbach	3ce
-Mettet	3ce
-Mettingen	3ce
+Mettersdorf am Saßbach	3ceĊ
+Mettet	3ceď
+Mettingen	3ceĤ
 Mettingham Castle|Mettingham	3Bk
-Mettlach	3ce
+Mettlach	3ceĤ
 Mettma	3r
-Mettmann	3ce
+Mettmann	3ceĤ
 Mettmecke	3r
 Lago Mettmenhaslisee|Mettmenhaslisee	3L
 Mettnau-Turm	3T
-Mettray	3ce
-Mettupalayam	3ac
-Mettuppālaiyam	3ac
-Mettur	3ac
+Mettray	3ceĮ
+Mettupalayam	3acĿ
+Mettuppālaiyam	3acĿ
+Mettur	3acĿ
 Metu	3cf
-Metuchen	3cn
+Metuchen	3cnƇƨ
 Metuje	2r
-Metulla	3ac
-Metung	3c
+Metulla	3acľ
+Metung	3cċ
 METU Science and Technology Museum|METU Science and Technology	3Bu
-Metylovice	3ce
+Metylovice	3ceģ
 Metyolka	3r
 Football Club de Metz|FC Metz|Metz	1Ot
 Catedral Saint Etienne|Metz Cathedral|Saint Etienne|Metz	2Bg
 FC Metz|Metz	3t
 Metz Citadel	3Bk
 Metz & Co	3M
-Metzeral	3ce
-Metzervisse	3ce
+Metzeral	3ceĮ
+Metzervisse	3ceĮ
 Metzgar Nunatak	3m
-Metzger	3cn
+Metzger	3cnƇƮ
 Metzgerbrücke	3o
 Metzgerturm	3T
-Metzingen	3ce
-Metz-Tessy	3ce
-Metztitlán	3cn
+Metzingen	3ceĤ
+Metz-Tessy	3ceĮ
+Metztitlán	3cnŜ

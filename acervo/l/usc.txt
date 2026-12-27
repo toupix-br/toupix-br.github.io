@@ -1,10 +1,10 @@
 USCA Foot	3t
-U.S. Castelnuovo Garfagnana	3Ot
-U.S. Castrovillari Calcio	3Ot
+U.S. Castelnuovo Garfagnana	3OtĂ
+U.S. Castrovillari Calcio	3OtĂ
 US Cattin	3t
 U.S. Cavalry Museum|U.S. Cavalry	3u
 USC Bassam	3t
-U.S.C. Colognese	3Ot
+U.S.C. Colognese	3OtĂ
 USC Corte	3Ot
 U.S.C.C. Témouchent	3Ot
 FK Ušće Novi Beograd|Ušće Novi Beograd	3Ot
@@ -225,12 +225,12 @@ US Chantilly	3Ot
 US Chaouia	3t
 US Chauvigny	3Ot
 Uschazh	3r
-Uście Gorlickie	3ce
-Uścimów Stary	3ce
-Uscio	3ce
-U.S. Ciserano	3Ot
-U.S. Città di Jesolo	3Ot
-Unione Sportiva Città di Pontedera|U.S. Città di Pontedera S.S.D.	3Ot
+Uście Gorlickie	3ceŬ
+Uścimów Stary	3ceŬ
+Uscio	3ceł
+U.S. Ciserano	3OtĂ
+U.S. Città di Jesolo	3OtĂ
+Unione Sportiva Città di Pontedera|U.S. Città di Pontedera S.S.D.	3OtĂ
 USC Kita	3t
 US Club Soccer	3t
 USC Nouméa	3Ot
@@ -238,8 +238,9 @@ Union Sportive de la Comoé|USCO Banfora	3t
 Union Sportive Colomiers football|US Colomiers Football	3Ot
 U.S. Compiègne Club Oise	3Ot
 Union Sportive Concarnoise|US Concarneau	2Ot
+US Corsico	3Ă
 USC Paloma Hamburg	3Ot
-Unione Sportiva Cremonese|US Cremonese	1O
+Unione Sportiva Cremonese|US Cremonese	1OĂ
 Union Sportive Créteil-Lusitanos|US Créteil-Lusitanos	2Ot
 USCS Active	3N
 USCS Baltimore	3N

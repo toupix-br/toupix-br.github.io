@@ -3,8 +3,8 @@ Viača	3Lr
 Viação Férrea Campinas-Jaguariúna	3Bu
 Viachava	3L
 Via Costeira	3p
-Viadana	3ce
-Viadanica	3ce
+Viadana	3ceł
+Viadanica	3ceł
 Via del Campo 29 Rosso	3Bu
 Estádio Via del Mare|Stadio Via del Mare|Via del Mare	2E
 Via del Seminario Antiquarium, Trieste	3u
@@ -41,7 +41,6 @@ Viaduc de Darnétal	3o
 Viaduc de Druyes-les-Belles-Fontaines	3o
 Viaduc de Fleurimont	3o
 Viaduc de Foulpougne	3o
-Viaduc de franchissement de la rocade de Rennes	3o
 Viaduc de Frébuge	3o
 Viaduc de Gennevilliers	3Bo
 Viaduc de Gien	3Bo
@@ -62,7 +61,6 @@ Viaduc de la Fouillerie	3o
 Viaduc de la Horvaie	3o
 Viaduto da Jonction|Viaduc de la jonction	3Bo
 viaduc de la ligne b du métro de Rennes	3o
-Viaduc de la ligne B du métro de Toulouse	3o
 Viaduc de Lalleyriat	3o
 Viaduc de l'Alses	3o
 Viaduc de la Maine	3Bo
@@ -281,12 +279,12 @@ Viadzieta	3L
 Museu de via estreita|Pereslavl Railway Museum|via estreita|Pereslavl Railway	3Bu
 Via Férrea de Talyllyn|Talyllyn Railway	2Bu
 Via Ghibellina 93	3k
-Viagrande	3ce
+Viagrande	3ceł
 VIA INN	3M
 Vial Island|Vial	3i
 French ship Viala|Viala	3N
-Viale	3ces
-Vialfrè	3ce
+Viale	3cesĉł
+Vialfrè	3ceł
 FC Vialies-2020|Vialies-2020	3Ot
 Vialikaja Viazanka	3r
 Vialikaja Vosmata	3L
@@ -300,45 +298,46 @@ Vialikaje Ukliejna	3L
 Vialiki Bolcik	3L
 Vialikija Švakšty	3L
 Vialiki Pierakop	3r
-Via Lippia	3ce
+Via Lippia	3ceł
 Vialleton bridge|Vialleton	3o
-Vialonga	3ce
+Vialonga	3ceŭ
 Viamala-Brücke	3o
 Viamaterras Miyazaki	3t
-Viamonte	3cs
-Vian	3cn
-Viana de Cega	3ce
-Viana de Duero	3ce
-Viana de Jadraque	3ce
+Viamonte	3csĉ
+Viamonte Fútbol Club	3Ā
+Vian	3cnƇƭ
+Viana de Cega	3ceī
+Viana de Duero	3ceī
+Viana de Jadraque	3ceī
 Castelo de Viana do Alentejo|Castle of Viana do Alentejo|Viana do Alentejo	3Bk
-Viana do Alentejo	3ce
+Viana do Alentejo	3ceŭ
 Viana do Castelo	3ce
-Viandar de la Vera	3ce
+Viandar de la Vera	3ceī
 Castelo de Vianden|Vianden Castle|Vianden	2Bk
 Vianden	3ce
-Vianen	3Nce
+Vianen	3Nceţ
 Sport Clube Vianense|SC Vianense|Vianense	3Ot
 Ilha do Vianez|Vianez	3I
-Viangxai	3ac
-Vianí	3cs
-Vianne	3ce
-Viano	3ce
+Viangxai	3acŌ
+Vianí	3csğ
+Vianne	3ceĮ
+Viano	3ceł
 Vianópolis	3c
 River Viar|Viar	3r
 Viarchita	3r
 Viaredssjön	3L
 Viareggio	3ce
-Football Club Esperia Viareggio|Viareggio Calcio	3Ot
+Football Club Esperia Viareggio|Viareggio Calcio	3OtĂ
 Viðareiði	3ce
 Viðareiðis Church|Viðareiðis	3Bg
 Viarenka	3r
-Viarigi	3ce
+Viarigi	3ceł
 Viarkudskaje	3L
-Viarmes	3ce
-Vias	3ce
+Viarmes	3ceĮ
+Vias	3ceĮ
 Viata	3r
 SS Viator|Viator	3N
-Viator	3ce
+Viator	3ceī
 Viau	3r
 Rio Viaur|Viaur	2r
 Viaur Viaduct	3Bo

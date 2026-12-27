@@ -23,21 +23,21 @@ Syambotayakha	3r
 Syamenga	3r
 Syamozero	2L
 Syamtuyyakha	3r
-Syamzha	3cer
+Syamzha	3cerŲ
 Syamzhena	3r
 Syamzhenga	3r
-Syanno	3ce
+Syanno	3ceĕ
 Syapchozero	3L
 Syapsya	3r
 Syarif Masahor	3N
 Syarnatosë	3r
 Syarnayu	3r
 Syas	2r
-Syas’stroy	3ce
+Syas’stroy	3ceŲ
 Syatteytyvis	3r
 Syatteyvis	3r
 SY Aurora	3N
-Syava	2cer
+Syava	2cerŲ
 Syavtasyo	3r
 Syavtavis	3r
 Syayvanteyakha	3r
@@ -49,18 +49,18 @@ SS Sybil|Sybil	3N
 Sybillenort Castle|Sybillenort	3Bk
 Sybiraków Bridge in Opole	3o
 USCGC Sycamore|Sycamore	3N
-Sycamore	3cn
+Sycamore	3cnƇƛ
 Sycamore Creek	3r
 Sycan River|Sycan	3r
 Sych	3r
 Castelo de Sycharth|Sycharth Castle|Sycharth	3Bk
 Sychev	3r
-Sychëvka	3ce
-Sychëvo	3ce
+Sychëvka	3ceŲ
+Sychëvo	3ceŲ
 Sychrov Castle|Sychrov	3k
 Sychrovský viadukt	3o
 Sychyovka	3r
-Syców	3ce
+Syców	3ceŬ
 Syda	3r
 S/Y Daphne	3Bu
 Sydbank Park	3E
@@ -87,7 +87,7 @@ Sydney Harbour National Park|Sydney Harbour	3BP
 Sydney hydrofoils	3N
 Sydney Jewish Museum|Sydney Jewish	3Bu
 Sydney Maritime Museum|Sydney Maritime	3Bu
-Sydney Mines	3cn
+Sydney Mines	3cnĖ
 Sydney Mint	3Bu
 Sydney Observatory	3Bu
 Sydney Olympic Football Club|Sydney Olympic FC|Sydney Olympic	3t
@@ -102,13 +102,13 @@ Sydyyakha	3r
 Sye	3r
 Syed Masood Rumi	3o
 Syed Nazrul Islam Bridge|Syed Nazrul Islam	3o
-Syedove	3ce
+Syedove	3ceƅ
 S/Y Ellen	3BNu
-Syenitsa	3ce
-Syevyerodonets’k	3ce
+Syenitsa	3ceĕ
+Syevyerodonets’k	3ceƅ
 Syezha	3r
 Syezzhaya	3r
-Syfteland	3ce
+Syfteland	3ceŤ
 Syga	3r
 Sygatyokh	3r
 Sygleg	3r
@@ -121,26 +121,26 @@ Sygun Copper Mine|Sygun Mine	3u
 Sygysyakh	3r
 SY Hiawatha	3N
 Syiah Kuala University|Syiah Kuala	3U
-Syke	3ce
+Syke	3ceĤ
 Syke–Eystrup railway line	3u
-Sykesville	3cn
+Sykesville	3cnƇơƯ
 Sykhtingyogan	3r
-Sykiá	3ce
+Sykiá	3ceĵ
 Sykiés	3ce
 Sykkyllaka-Syrylkike	3r
 Sykkylven Church|Sykkylven	3Bg
 Sykkylven Bridge|Sykkylven	3Bo
-Sykkylven	3ce
-Sykoúrio	3ce
+Sykkylven	3ceŤ
+Sykoúrio	3ceĵ
 Sykzas	3r
-Sylacauga	3cn
+Sylacauga	3cnƇƐ
 Lac de Sylans|Sylans	3L
 Sylchim	3r
 Sylhet Agricultural University|Sylhet Agricultural	3U
 Sylhet Government Polytechnic Institute	3U
 Sylhet International University|Sylhet International	3U
 Sylhet Medical University|Sylhet Medical	3U
-Sylivainiótika	3ce
+Sylivainiótika	3ceĵ
 Sylkyyagun	3r
 Sylling Church|Sylling	3Bg
 Sylna	3r
@@ -151,27 +151,27 @@ Sylsna	3r
 Sylte Church|Sylte	3Bg
 Syltefjord Chapel	3Bg
 Syltexpress	3N
-Sylt-Ost	3ce
+Sylt-Ost	3ceĤ
 Rio Sylva|Sylva	2r
-Sylva	2cen
+Sylva	2cenŲƇƦ
 Sylva Kalteng F.C.|Sylva Kalteng	3t
 Lago Sylvan|Sylvan Lake|Sylvan	3L
-Sylvan Lake|Sylvan	2Lcn
+Sylvan Lake|Sylvan	2LcnĖƇƢ
 Sylvan Peak|Sylvan	3m
 USS Sylvan Arrow|Sylvan Arrow	3N
-Sylvan Beach	3cn
+Sylvan Beach	3cnƇƫ
 RMS Sylvania|Sylvania	3N
 Mount Sylvania|Sylvania	3m
 USS Sylvania|Sylvania	3N
-Sylvania	2Mcn
+Sylvania	2McnƇƐƗ
 SS Sylvania|Sylvania	3N
 Sylvania Tablemount	3m
-Sylvan Springs	3cn
+Sylvan Springs	3cnƇƐ
 Sylva-Rassokha	3r
 Sylvarnes	3N
 Sylvensteinsee	3L
 Mount Sylvester|Sylvester	3m
-Sylvester	3cn
+Sylvester	3cnƇƗ
 Sylvesterkapelle	3g
 HMS Sylvia|Sylvia	3N
 Sylvia Falls|Sylvia	3C
@@ -187,8 +187,8 @@ Symbat fashion academy	3U
 Symbiosis International University|Symbiosis International	3U
 Symbiosis Skills and Professional University|Symbiosis Skills and Professional	3U
 Symes Nunatak	3m
-Symi	3Nce
-Symington	3ce
+Symi	3Nceĵ
+Symington	3ceİ
 Symmes Creek	3r
 Symmetry Spire	3m
 Symonowicz Palace|Symonowicz	3Bk
@@ -204,7 +204,6 @@ MS Symphony of the Seas|Symphony of the Seas	2N
 Symphony Place	3ABT
 Symphony Towers	3ABT
 Symposion Lindabrunn	3u
-Symposium de sculpture sur granit de Laongo	3Bu
 Rio Sym|Sym River	2r
 Symsarna	3r
 Symtu	3r
@@ -217,7 +216,6 @@ Synagoge Halderstraße	3Bu
 Synagoge in Ermreuth	3u
 Synagoge Sulzburg	3u
 Synagoge Ulmer Straße	3u
-Synagoge Veitshöchheim und Jüdisches Kulturmuseum	3Bu
 Synagogue Church|Synagogue	3Bg
 Synagogue	3Bgu
 Synagogue Affaltrach	3u
@@ -252,11 +250,11 @@ Syndalya	3r
 Syndicate Bank	3M
 Syndle	3L
 Syndotose	3r
-Synej	3ce
-Synel’nykove	3ce
-Synevyr	2Lce
+Synej	3ceĆ
+Synel’nykove	3ceƅ
+Synevyr	2Lceƅ
 Synevyr National Nature Park	2BP
-Synevyrska Poliana	3ce
+Synevyrska Poliana	3ceƅ
 Mount Synge|Synge	3m
 Syngryoyakha	3r
 Syni	3mv
@@ -266,18 +264,17 @@ Synkulim	3r
 Synkulima	3r
 Synna	3r
 Synodal Palace of Sens	3Bk
-Synoikismós Chavaríou	3ce
+Synoikismós Chavaríou	3ceĵ
 Synok	3r
 Synoptik	3M
 Synot Tip Aréna|Fortuna Arena	2E
 Synpiggen	3m
 Synsiä	3L
-Syntagma Metro Station Archaeological Collection	3Bu
 Synthol	3M
-Syntul	3ce
+Syntul	3ceŲ
 Syntulka	3r
 Synva	3r
-Synya	3cer
+Synya	3cerŲ
 Synyak	3m
 Syn'yakha	3r
 Synytsia	3r
@@ -288,14 +285,14 @@ Syobutyasoim	3r
 Syodyu	3r
 Syogoryakha	3r
 Syol	3r
-Syomkava	3ce
+Syomkava	3ceĕ
 Syomras	3r
 Syomya	3r
 Syomzha	3r
 Syon House	2Bu
 Syordyol	3r
 Syorysyakh	3r
-Syosset	3cn
+Syosset	3cnƇƫ
 Syöte National Park|Syöte	2BP
 Syouwa-o-hashi, Niigata	3o
 Syova	3r
@@ -307,19 +304,19 @@ Sypalky	3r
 Sypan	3r
 Mount Syphax|Syphax	3m
 Sýpka – Muzeum Orlických hor	3u
-Sypniewo	2ce
+Sypniewo	2ceŬ
 Syra	3r
 Syrabach	3r
 Universidade de Syracuse|Syracuse University|Syracuse	1U
 Syracuse Football Club|Syracuse FC|Syracuse	3t
-Syracuse	2n
+Syracuse	2nƇƜƝƧ
 Syracuse Pulse	3t
 Syracuse Salty Dogs	3t
 Syracuse Scorpions|Syracuse Suns	3t
 Siracusia|Syracusia	2N
 Syratalbrücke	3o
 Syratalviadukt	3Bo
-Syrau	3ce
+Syrau	3ceĤ
 Syraya	3r
 Syraya Kirzya	3r
 Syraya Rechka	3r
@@ -341,7 +338,7 @@ Syrezol Rocks	3m
 Syria	3N
 Catedral Catolíca Siríaca de São Paulo|Syriac Catholic cathedral|Catolíca Siríaca de São Paulo|Syriac Catholic	3Bg
 Syriac Heritage Museum|Syriac Heritage	3Bu
-Syriam	3ac
+Syriam	3acŘ
 Seleção Síria de Futebol|Syria men's national association football team	1t
 Syria Mons	3m
 Deserto Sírio|Syrian Desert|Sírio|Syrian	1d
@@ -355,16 +352,15 @@ Syrka	3r
 Syrkonyokhy	3r
 USS Syrma|Syrma	3N
 Syrna	2i
-Syro-Malabar Cathedral of St Alphonsa, Preston	3Bg
 Igreja Syros, Agios Nikolaos|Syros, Agios Nikolaos in Ermoupolis|Syros, Agios Nikolaos	3g
-Syrostan	3cer
+Syrostan	3cerŲ
 Syrotalka	3r
 Syrovatka	3r
 Syroverka	3r
 Syroy Atolyam	3r
 Syroy Lopach	3r
 Syroy Shchugor	3r
-Syrskoye	3ce
+Syrskoye	3ceŲ
 Syrstad Rock	3m
 Syrtan	3r
 Syrtbyttnosi	3m
@@ -373,24 +369,24 @@ Syrtis Hill	3m
 Syrtis Major|Syrtis Major Planum	2mv
 Syrtlingur	3im
 Syrtsa	3r
-Syrtych	3ce
+Syrtych	3ceŲ
 Syrtym	3r
 Syrtyp	3r
 Syrvozh	3r
 Syryaga	3r
 Syrylkike	3r
-Syrynia	3ce
+Syrynia	3ceŬ
 Syryyelga	3r
 Sys	3r
 Šyša	3r
 Sysenvatnet	3L
-Sysert	3cer
+Sysert	3cerŲ
 S/Y Shanti Devi	3N
 Syskan	3r
 Syskyänjoki	3r
 Syskyjärvi	3L
 Syslík	3m
-Sysmä	2Lce
+Sysmä	2Lceĭ
 Sysmä Church|Sysmä	3g
 Sysola	2r
 System 3 FC|System 3	3t
@@ -398,7 +394,7 @@ System 76	2M
 Systemafjellet	3m
 FC Systema-KKhP Cherniakhiv|Systema-KKhP Cherniakhiv	3Ot
 System Source Computer Museum|System Source Computer	3Bu
-Syston	3ce
+Syston	3ceİ
 Systrafoss	3BC
 Systyg-Khem	3r
 Sysvozh	3r
@@ -422,7 +418,7 @@ Syul'ban	3r
 Syulyugan	3r
 Syulzi	3r
 Syumedyol	3r
-Syumsi	3ce
+Syumsi	3ceŲ
 Syumsilka	3r
 Syun	2r
 Syunchik	3r
@@ -476,7 +472,7 @@ Syvtuga	3r
 Syvulia	3m
 Syvvozh	3r
 Syvyu	3r
-Sywell	3ce
+Sywell	3ceİ
 Sywell Aviation Museum|Sywell Aviation	3u
 Syysjärvi	3L
 Syzganka	3r

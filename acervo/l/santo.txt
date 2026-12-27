@@ -18,7 +18,7 @@ Catedral de Santo André|Saint Andrew's Cathedral, St Petersburg|Santo André	2B
 Igreja de Santo André|St. Andreas Church|Santo André|St. Andreas	1Bg
 Museu de Santo André|Santo André	3u
 Praia de Santo André|Santo André	3p
-Santo André	2e
+Santo André	2eŭ
 Igreja de Santo André no Quirinal|Sant'Andrea al Quirinale|Santo André no Quirinal	2Bg
 Santo Ângelo	3c
 Santo Angelo Custode al Tritone	3Bg
@@ -27,7 +27,7 @@ Ponte do Santo Anjo|Ponte Sant'Angelo|Santo Anjo|Sant'Angelo	2Bo
 Catedral de Santo Ansgário|St. Ansgar's Cathedral|Santo Ansgário|St. Ansgar's	2Bg
 Igreja de Santo Antão|Church of San Antón|Santo Antão	3Bg
 Ponte de Santo Antão|San Antón Bridge|Santo Antão|San Antón	3Bo
-Santo Antão do Tojal	3ce
+Santo Antão do Tojal	3ceŭ
 Igreja de Santo Antolín de Toques|church of Santo Antuíño de Toques|Santo Antolín de Toques	3Bg
 Igreja de Santo António|St. Anthony's Church|Santo António|St. Anthony's	2Bgu
 Catedral Santo Antônio|St. Anthony of Padua Cathedral, Governador Valadares|Santo Antônio	3Bg
@@ -39,7 +39,7 @@ Ilha Santo Antônio|Santo Antônio	2I
 Santo Antônio	3cf
 Igreja de Santo António abade|Sant'Antonio abate|Santo António abade	3Bg
 Igreja de Santo Antônio da Barra|Church of Saint Antony of Barra|Santo Antônio da Barra	3g
-Santo António da Charneca	3ce
+Santo António da Charneca	3ceŭ
 Igreja de Santo Antônio da Mouraria|Santo Antônio da Mouraria	3g
 Santo Antônio da Platina	3c
 Catedral de Santo Antonio de Baucau|Saint Anthony Cathedral|Santo Antonio de Baucau|Saint Anthony	3Bg
@@ -75,51 +75,50 @@ Santo Augusto	3c
 Santoba FC|Santoba	3t
 Igreja do Santo Condestável|Santo Condestável	3g
 Igreja do Santo Cristo|Christuskirche|Santo Cristo	3g
-Santo Cristo	2acg
+Santo Cristo	2acgŪ
 Monte Santo di Lussari|Santo di Lussari	3m
 Santo do Mar island|Santo do Mar	3i
 Santo Domingo Church|Santo Domingo	3Bg
 Igreja de Santo Domingo|Church of Saint Dominic|Santo Domingo	3Bg
 Santo Domingo River|Santo Domingo	3r
-Santo Domingo	1ags
-Santo Domingo Armenta	3cn
-Santo Domingo Atoyatempan	3cn
-Santo Domingo Aztacameca	3cn
-Santo Domingo Chihuitán	3cn
+Santo Domingo	1agsğĠŜŢŨũŪƊ
+Santo Domingo Armenta	3cnŜ
+Santo Domingo Atoyatempan	3cnŜ
+Santo Domingo Aztacameca	3cnŜ
+Santo Domingo Chihuitán	3cnŜ
 Santo Domingo Church in Guatemala City	3Bg
 Santo Domingo Church, Santiago de Chile	3Bg
 Santo Domingo convent	3Bg
-Santo Domingo de Guzmán	3cn
-Santo Domingo de la Calzada	3ce
-Santo Domingo de las Palmas	3cn
-Santo Domingo de las Posadas	3ce
+Santo Domingo de Guzmán	3cnŜ
+Santo Domingo de la Calzada	3ceī
+Santo Domingo de las Palmas	3cnŜ
+Santo Domingo de las Posadas	3ceī
 Santo Domingo de los Colorados	3cs
-Santo Domingo de Morelos	3cn
-Santo Domingo de Pirón	3ce
-Santo Domingo de Silos	3ce
+Santo Domingo de Morelos	3cnŜ
+Santo Domingo de Pirón	3ceī
+Santo Domingo de Silos	3ceī
 Templo de Santo Domingo|Santo Domingo Dominican Republic Temple	3Bg
 Santo Domingo Este	2c
-Santo Domingo Huehuetlán	3cn
-Santo Domingo in San Cristobal de las Casas	3Bg
-Santo Domingo Jalieza	3cn
-Santo Domingo Kesté	3cn
-Santo Domingo Ocotitlán	3cn
-Santo Domingo Oeste	2c
-Santo Domingo Ozolotepec	3cn
-Santo Domingo Petapa	3cn
-Santo Domingo Pueblo	3cn
-Santo Domingo Roayaga	3cn
-Santo Domingo Shomege (Shomege)	3cn
-Santo Domingo Suchitepéquez	3c
-Santo Domingo Tehuantepec	3cn
-Santo Domingo Tepuxtepec	3cn
-Santo Domingo Tlatayapam	3cn
-Santo Domingo Tomaltepec	3cn
-Santo Domingo Tonalá	3cn
-Santo Domingo Xenacoj	3c
-Santo Domingo Yanhuitlán	3cn
-Santo Domingo Yodohino	3cn
-Santo Domingo Zanatepec	3cn
+Santo Domingo Huehuetlán	3cnŜ
+Santo Domingo Jalieza	3cnŜ
+Santo Domingo Kesté	3cnŜ
+Santo Domingo Ocotitlán	3cnŜ
+Santo Domingo Oeste	2cĦ
+Santo Domingo Ozolotepec	3cnŜ
+Santo Domingo Petapa	3cnŜ
+Santo Domingo Pueblo	3cnƇƩ
+Santo Domingo Roayaga	3cnŜ
+Santo Domingo Shomege (Shomege)	3cnŜ
+Santo Domingo Suchitepéquez	3cĶ
+Santo Domingo Tehuantepec	3cnŜ
+Santo Domingo Tepuxtepec	3cnŜ
+Santo Domingo Tlatayapam	3cnŜ
+Santo Domingo Tomaltepec	3cnŜ
+Santo Domingo Tonalá	3cnŜ
+Santo Domingo Xenacoj	3cĶ
+Santo Domingo Yanhuitlán	3cnŜ
+Santo Domingo Yodohino	3cnŜ
+Santo Domingo Zanatepec	3cnŜ
 Catedral de Santo Egídio|St Giles' Cathedral|Santo Egídio|St Giles'	2Bg
 Catedral de Santo Elias|Saint Elias Greek Catholic Cathedral|Santo Elias|Saint Elias Greek Catholic	3Bg
 Catedral de Santo Elias, Aleppo|Saint Elias Cathedral|Santo Elias, Aleppo|Saint Elias	2Bg
@@ -149,19 +148,19 @@ Santoire	3r
 Igreja de Santo Ireneu, Lyon|Saint Irenaeus Church, Lyon|Santo Ireneu, Lyon	3Bg
 Catedral de Santo Isaac|Saint Isaac's Cathedral|Santo Isaac|Saint Isaac's	1Bu
 Igreja de Santo Isidoro|Santo Isidoro	3g
-Santo Isidoro	3ce
-Santo Izidoro	3ce
-Santok	3ce
-Santokhgarh	3ac
+Santo Isidoro	3ceŭ
+Santo Izidoro	3ceŭ
+Santok	3ceŬ
+Santokhgarh	3acĿ
 Santol	2ac
 Igreja de Santo Martinho de Porres|Iglesia de San Martín de Porres|Santo Martinho de Porres	3g
 San Tomaso Becket	3g
 San Tomaso in Terramara Church|San Tomaso in Terramara	3g
 San Tomà, Venice	3Bg
-Santomenna	3ce
-Santomera	3ce
-Santomera CF	3Ot
-Sant'Omero	3ce
+Santomenna	3ceł
+Santomera	3ceī
+Santomera CF	3Otă
+Sant'Omero	3ceł
 San Tommaso a Capuana	3g
 San Tommaso ai Cenci	3Bg
 San Tommaso, Ascoli Piceno	3Bg
@@ -173,54 +172,53 @@ San Tommaso in Parione	3Bg
 San Tommaso, Lucca	3g
 San Tommaso Moro|Church of Saint Thomas More	3Bg
 San Tommaso, Parma	3Bg
-San Tommaso Tre Archi	3ce
+San Tommaso Tre Archi	3ceł
 Sant'Omobono	3Bg
-Sant'Omobono Terme	3ce
-Santō Murakami Memorial Museum of Calligraphy	3Bu
+Sant'Omobono Terme	3ceł
 Santon	2cem
-Santoña	3ce
-Santoña CF	3Ot
-Santo Niño	1ac
-Santo Niño Aguanaval	3cn
+Santoña	3ceī
+Santoña CF	3Otă
+Santo Niño	1acŪ
+Santo Niño Aguanaval	3cnŜ
 Santo Niño Parish Church|Santo Niño Parish	3g
 Santo Niño Shrine and Heritage Museum|Santo Niño Shrine and Heritage	3u
-Sant'Onofrio	2ceg
+Sant'Onofrio	2cegł
 Sant'Onofrio a Capuana	3g
 Sant'Onofrio al Gianicolo	2Bg
 Sant'Onofrio dei Vecchi	3g
 Sant'Onofrio Viaduct	3o
-Santo Nombre	3cn
+Santo Nombre	3cnŜ
 Catedral do Santo Nome|Holy Name Cathedral, Chicago|Santo Nome	3Bg
 Catedral do Santo Nome de Jesus|Holy Name of Jesus Cathedral, Raleigh|Santo Nome de Jesus	3Bg
 Catedral de Santo Olavo|St. Olav's Cathedral|Santo Olavo|St. Olav's	2Bg
 Igreja de Santo Olavo|St Olave's Church, York|Santo Olavo	3Bg
 Rio Santo Onofre|Santo Onofre River|Santo Onofre	3R
 Igreja de Santo Osvaldo|St Oswald's Church, Winwick|Santo Osvaldo	3Bg
-Santopadre	3ce
+Santopadre	3ceł
 Lago Santo parmense|Santo parmense	3L
-Santo Pipó	3cs
-Santor	3ac
-Santorcaz	3ce
-San Torcuato	3ce
-Sant'Oreste	3ce
+Santo Pipó	3csĉ
+Santor	3acŪ
+Santorcaz	3ceī
+San Torcuato	3ceī
+Sant'Oreste	3ceł
 Santorini 2020 F.C.|Santorini 2020	3Ot
 Santorini archipelago	3i
 Santorini caldera	2m
-Santo Rosario	2acg
+Santo Rosario	2acgŪ
 San Torpete	3Bg
 Santorre Santarosa|RN Santorre Santarosa	3N
-Santorso	3ce
-Sant'Orsola	2ceg
+Santorso	3ceł
+Sant'Orsola	2cegł
 Sant'Orsola a Chiaia, Naples	3Bg
 Sant'Orsola dei Rossi	3g
 Sant'Orsola della Pietà	3g
 Sant'Orsola, Palermo	3Bg
-Sant'Orsola Terme	3ce
+Sant'Orsola Terme	3ceł
 Santos Futebol Clube|Santos F.C.|Santos|Santos Futebol Clube Amapá	1bt
 Ilhas dos Santos|Îles des Saintes|Santos	2i
 Santos Football Club|Santos F.C.|Santos	2t
 Pico Santos|Santos Peak|Santos	3m
-Santos FC|Santos|Santos de Nasca	2t
+Santos FC|Santos|Santos de Nasca	2tĀ
 Catedral de Santos|Our Lady of the Rosary Cathedral, Santos|Santos	3Bg
 Ponte dos Santos|Santos	3o
 Santos Anjos da Guarda na Città Giardino|Santi Angeli Custodi a Città Giardino	3Bg
@@ -243,7 +241,7 @@ Santos FC Golbol	3bt
 Santos FC Judô	3bt
 Santos FC Reserves and Academy	3bt
 Santos Futebol Clube de Angola	3t
-Santoshpur	3ac
+Santoshpur	3acĿ
 Igreja dos Santos Inocentes|Church of Holy Innocents|Santos Inocentes	3g
 Santos Laguna Premier	3t
 Santos Laguna Reserves and Academy	3t
@@ -261,70 +259,70 @@ Santo Spirito in Sassia	2Bg
 Santos Place	3ABT
 Museu do Porto de Santos|Santos Port Museum|Porto de Santos|Santos Port	3u
 Igreja dos Santos Quarenta Mártires|Holy Forty Martyrs Church|Santos Quarenta Mártires|Holy Forty Martyrs	2Bgu
-Santos Reyes Nopala	3cn
-Santos Reyes Pápalo	3cn
-Santos Reyes Tepejillo	3cn
+Santos Reyes Nopala	3cnŜ
+Santos Reyes Pápalo	3cnŜ
+Santos Reyes Tepejillo	3cnŜ
 Museu Municipal Santos Rocha|Santos Rocha Municipal Museum|Municipal Santos Rocha|Santos Rocha Municipal	3Bu
 San Tossano, Sefro	3g
 San Stanislao alle Botteghe Oscure|Santo Stanislao dei Polacchi	3Bg
 FC Santos Tartu|Santos Tartu	2Ot
-Santo Stefano	1Bcegi
+Santo Stefano	1Bcegił
 Santo Stefano Church|Complesso monumentale di Santo Stefano|Santo Stefano	3Bg
 Santo Stefano al Colle Church and Ossary	3g
-Santo Stefano al Mare	3ce
+Santo Stefano al Mare	3ceł
 Santo Stefano al Ponte	3Bg
 Santo Stefano a Pozzolatico	3g
 Santo Stefano Basilica	3g
-Santo Stefano Belbo	3ce
-Santo Stefano-Bonaldo	3ce
-Santo Stefano-Carraie	3ce
-Santo Stefano d'Aveto	3ce
+Santo Stefano Belbo	3ceł
+Santo Stefano-Bonaldo	3ceł
+Santo Stefano-Carraie	3ceł
+Santo Stefano d'Aveto	3ceł
 Santo Stefano degli Abissini|St Stephen of the Abyssinians	3Bg
 Santo Stefano degli Ungheresi	3Bg
 Santo Stefano dei Cavalieri	3Bg
 Santo Stefano del Cacco	3Bg
-Santo Stefano del Sole	3ce
+Santo Stefano del Sole	3ceł
 Santo Stefano del Trullo	3g
-Santo Stefano di Cadore	3ce
-Santo Stefano di Camastra	3ce
-Santo Stefano di Magra	3ce
-Santo Stefano di Rogliano	3ce
-Santo Stefano di Sessanio	3ce
+Santo Stefano di Cadore	3ceł
+Santo Stefano di Camastra	3ceł
+Santo Stefano di Magra	3ceł
+Santo Stefano di Rogliano	3ceł
+Santo Stefano di Sessanio	3ceł
 Santo Stefano di Sessano	3Bg
 Santo Stefano extra moenia	3g
-Santo Stefano in Aspromonte	3ce
+Santo Stefano in Aspromonte	3ceł
 Santo Stefano in Piscinula	3g
-Santo Stefano Lodigiano	3ce
+Santo Stefano Lodigiano	3ceł
 Santo Stefano Oratory	3g
 Santo Stefano, Poggio alla Malva	3g
 Santo Stefano protomartire	3g
 Santo Stefano Protomartire Church|Santo Stefano Protomartire	3g
 Santo Stefano Protomartire a Tuscolano|Chiesa di Santo Stefano protomartire	3g
-Santo Stefano Quisquina	3ce
-Santo Stefano Roero	3ce
+Santo Stefano Quisquina	3ceł
+Santo Stefano Roero	3ceł
 Santo Stefano Rotondo	2Bg
-Santo Stefano Ticino	3ce
-Santo Tirso	3ce
+Santo Stefano Ticino	3ceł
+Santo Tirso	3ceŭ
 Mosteiro de Santo Tirso|Santo Tirso Monastery	3g
 Mount Santo Tomas|Santo Tomas	3m
-Santo Tomás	1acns
-Santo Tomás Atzingo	3cn
-Santo Tomás Chautla	3cn
-Santo Tomás Chiconautla	3cn
+Santo Tomás	1acnsğŜŢŨũŪŻ
+Santo Tomás Atzingo	3cnŜ
+Santo Tomás Chautla	3cnŜ
+Santo Tomás Chiconautla	3cnŜ
 Santo Tomás de las Ollas	3Bg
-Santo Tomás del Norte	3c
-Santo Tomás de los Plátanos	3cn
-Santo Tomás Huatzindeo	3cn
-Santo Tomás Jalieza	3cn
-Santo Tomás la Concordia	3cn
-Santo Tomás La Unión	3c
-Santo Tomás Mazaltepec	3cn
-Santo Tomás Tamazulapam	3cn
-Santo Tomé	2ces
-Santo Tomé de Zabarcos	3ce
-Santovenia	3ce
-Santovenia de Pisuerga	3ce
+Santo Tomás del Norte	3cŢ
+Santo Tomás de los Plátanos	3cnŜ
+Santo Tomás Huatzindeo	3cnŜ
+Santo Tomás Jalieza	3cnŜ
+Santo Tomás la Concordia	3cnŜ
+Santo Tomás La Unión	3cĶ
+Santo Tomás Mazaltepec	3cnŜ
+Santo Tomás Tamazulapam	3cnŜ
+Santo Tomé	2cesī
+Santo Tomé de Zabarcos	3ceī
+Santovenia	3ceī
+Santovenia de Pisuerga	3ceī
 Igreja de Santo Vitalis em Włocławek|St. Vitalis Church in Włocławek|Santo Vitalis em Włocławek	3Bg
 Santo Volto di Gesù	3Bg
 Santower See	3L
-Santoyo	3ce
+Santoyo	3ceī

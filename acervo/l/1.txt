@@ -13,7 +13,7 @@
 100 King Street West	3ABT
 100 Light Street	3ABT
 100 McAllister Street|McAllister Tower Apartments	3ABT
-100 Mile House	3cn
+100 Mile House	3cnĖ
 100 Montgomery Street	3ABT
 100 North Main	3ABT
 100 North Main Street	3ABT
@@ -49,7 +49,7 @@ Football Canon 105 de Libreville|FC 105 Libreville|105 Libreville	3t
 108 Mile Ranch	3Bu
 1090 Vermont Avenue	3ABT
 1095 Avenue of the Americas	3ABT
-10 de Abril	3cn
+10 de Abril	3cnŜ
 10 East 40th Street	3ABT
 10 Holloway Circus	3ABT
 10 Hudson Yards	2ABT
@@ -85,11 +85,9 @@ Estádio Nacional 11 de Novembro|Estádio 11 de Novembro|Nacional 11 de Novembro
 Universidade 11 de Novembro|11 de Novembro University|11 de Novembro	3U
 11 East Forsyth	3AT
 11 foot 8 Bridge|11 foot 8	3Bo
-11 Kniazia Yaroslava Mudroho Street, Dnipro	3u
 11 Lystopadovoho Chynu Street	3Bu
 FK 11 Oktomvri|11 Oktomvri	3Ot
 №11 Round Tower of Genoese fortress	3T
-11 Sigismund Augustus Boulevard in Elbląg, former malthouse	3Bk
 11 Stanwix Street	3ABT
 11th Kamennoostrovsky Bridge|11th Kamennoostrovsky	3o
 11th Street Bridge|11th Street	3o
@@ -118,11 +116,10 @@ Washington Mutual Tower|1201 Third Avenue	2ABT
 1270 Avenue of the Americas	3ABT
 1271 Avenue of the Americas	3ABT
 12 Blues	3i
-12 de Octubre Football Club|Club 12 de Octubre	2t
+12 de Octubre Football Club|Club 12 de Octubre	2tĀ
 12 Garbary Street in Elbląg	3g
 12 Kościuszki Street in Włocławek	3k
 12 Mile Road–Kalamazoo River Bridge|12 Mile Road–Kalamazoo River	3o
-№12 Pasquali Giudice Tower of Genoese fortress	3BT
 12 Şubat Stadium|12 Şubat	3E
 1310 G Street	3AT
 1322 Golden Empire Tower	3ABT
@@ -137,7 +134,6 @@ FC 13 Sofia|13 Sofia	3Ot
 1450 Brickell	3ABT
 145th Street Bridge|145th Street	3Bo
 1461 Trabzon	3t
-№14 Bernabo di Franchi di Pagano Tower of Genoese fortress	3T
 14 Henrietta Street	3Bu
 FK 14. Oktobar|14. Oktobar	3Ot
 1-4 Smolenskie Bridges	3o
@@ -162,8 +158,8 @@ FK 14. Oktobar|14. Oktobar	3Ot
 15 Central Park West	3ABT
 Estádio 15 de Abril|15 de Abril	3E
 FC 15 de Agosto|15 de Agosto	3t
+15 de Septiembre de Trujillo	3Ā
 15 Hudson Yards	3ABT
-№15 Jacobo Torsello Tower of Genoese fortress	3BT
 15 Penn Plaza	3ABT
 15 Sarnie Uroczysko Street in Kraków	3Bu
 15th May Bridge|15th May	3Bo
@@ -206,7 +202,7 @@ Igreja Batista da 16th Street|16th Street Baptist Church|Batista da 16th Street|
 1850 House	3u
 1862 Battle of Harpers Ferry Museum|1862 Battle of Harpers Ferry	3u
 1874 Northwich F.C.|1874 Northwich	3Ot
-18 de Marzo	3cn
+18 de Marzo	3cnŜ
 18 Mikołajska street in Kraków	3u
 18 Pershotravnevyi Avenue, Poltava	3u
 18th Newtownabbey Old Boys F.C.|18th Newtownabbey Old Boys	3Ot
@@ -236,7 +232,7 @@ Estádio 19 de Maio de Ancara|Ankara 19 Mayıs Stadium|19 de Maio de Ancara|Anka
 1. Bockenheimer FC 1899	3Ot
 One California Plaza|1 Cal Plaza	3ABT
 1. CfR Pforzheim	3Ot
-1 Decembrie	3ce
+1 Decembrie	3ceŰ
 1 Decembrie 1918 University, Alba Iulia	3U
 1 Denison Street	3ABT
 1. Deutsches Toyota-Museum	3u
@@ -307,7 +303,6 @@ Frankfurter FC Viktoria|1. FC Frankfurt	2Ot
 1. FFC Turbine Potsdam	2t
 1. FFV Erfurt	3t
 1. FK Příbram|FK Příbram|Příbram	2O
-1 Floriana Straszewskiego Street in Kraków	3k
 VfL Köln 99|1. FSV Köln 1899	3Ot
 1. Fußball- und Sportverein Mainz 05|1. FSV Mainz 05	1O
 1. FSV Mainz 05 II	3t
@@ -324,11 +319,10 @@ VfL Köln 99|1. FSV Köln 1899	3Ot
 1. Münchner FC 1896	3Ot
 1 Nankiera Square, Wrocław	3k
 One New York Plaza|1 New York Plaza	2ABT
-1. Niederbayerisches Automobil- und Motorradmuseum	3u
 1 O'Connell Street	3ABT
 1 Partyzantów Street in Pionki	3u
 1 QPS Tower	3AT
-1ra. Sección de Izapa	3cn
+1ra. Sección de Izapa	3cnŜ
 1. Rödelheimer FC 02	3Ot
 1. Salzburger Sportklub 1919	3Ot
 1. SC Znojmo	3Ot

@@ -5,8 +5,6 @@ MV St Faith|St Faith	3N
 St Faith, Farmcote	3g
 St Faith's Church, Nottingham	3g
 St. Faith's Church, Sélestat	3Bg
-St Felicitas and St Piala's Church, Phillack	3g
-St. Ferdinand the King Cathedral, Resistencia	3Bg
 St Fethlimidh's Cathedral|St Fethlimidh's	3Bg
 St Fillan's Church, Aberdour	3g
 St. Finnan's Basilica	3Bg
@@ -20,7 +18,7 @@ St. Florian's Cathedral|St. Florian's	2Bg
 St. Florian's Church|St. Florian's	2Bg
 St. Frances Cabrini Catholic Church|St. Frances Cabrini Catholic	3Bg
 St. Frances Xavier Church|St. Frances Xavier	3g
-Saint Francis|St. Francis River|St. Francis	2cnr
+Saint Francis|St. Francis River|St. Francis	2cnrƇƝƣƶ
 Igreja de São Francisco|St. Francis Church|São Francisco|St. Francis	2B
 St. Francis Church|St. Francis|St. Francis'	3Bg
 St Francis F.C.|St Francis	3Ot
@@ -44,8 +42,6 @@ Catedral de São Francisco de Assis|St. Francis of Assisi Cathedral|São Francis
 St. Francis of Assisi Cathedral|St. Francis of Assisi	3Bg
 St. Francis of Assisi Church|St. Francis of Assisi	2g
 St. Francis of Assisi Cathedral, Rhodes	3Bg
-St. Francis of Assisi Cathedral, Sincelejo	3Bg
-St. Francis of Assisi Catholic Church, Jebel Ali	3Bg
 St. Francis of Assisi Church, Aden	3Bg
 St. Francis of Assisi Church, Malnia	3g
 St. Francis of Assisi Church, Oranjestad	3Bg
@@ -79,11 +75,8 @@ St. Francis Xavier Church, Zagreb	3g
 St. Francis Xavier College Church|St. Francis Xavier College	3g
 St. Francis Xavier Forane Church, Velur	3g
 St Francis Xavier's Cathedral|St Francis Xavier's	3Bg
-St. Francis Xavier's Cathedral, Bengaluru	3Bg
 St Francis Xavier's Cathedral, Geraldton	3Bg
 St. Francis Xavier's Cathedral, Kottar	3Bg
-St Francis Xavier's Cathedral, Wollongong	3Bg
-St. Francis Xavier's Church, Petaling Jaya	3g
 St. Francis Xavier's Church, Pizhala	3g
 St. Francis Xavier's Church, Sampaloor	3g
 St. Francis Xavier's Roman Catholic Church|St. Francis Xavier's Roman Catholic	3g

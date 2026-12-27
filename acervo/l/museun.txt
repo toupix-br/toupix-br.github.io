@@ -14,7 +14,6 @@ Museu Nacional da Dinamarca|National Museum of Denmark|Nacional da Dinamarca	2Bu
 Museu Nacional da Escravatura|National Museum of Slavery|Nacional da Escravatura	3Bu
 Museu Nacional da Eslovénia|National Museum of Slovenia|Nacional da Eslovénia	2Bu
 Museu Nacional da Estónia|Estonian National Museum|Nacional da Estónia|Estonian National	2Bu
-Museu Nacional da Força Aérea dos Estados Unidos|National Museum of the United States Air Force|Nacional da Força Aérea dos Estados Unidos	2Bu
 Museu Nacional da Geórgia|Georgian National Museum|Nacional da Geórgia|Georgian National	2Bu
 Museu Nacional da Groenlândia|Greenland National Museum|Nacional da Groenlândia|Greenland National	2Bu
 Museu Nacional da Guiné|Conakry National Museum|Nacional da Guiné|Conakry National	3Bu
@@ -42,11 +41,9 @@ Museu Nacional de Arqueologia Subaquática|National Museum of Underwater Archeol
 Museu Nacional de Arte|National Museum of Art, Architecture and Design|Nacional de Arte|Museo Nacional de Arte	2Bu
 Museu Nacional de Arte Africana|National Museum of African Art|Nacional de Arte Africana	2Bu
 Museu Nacional de Arte Antiga|National Museum of Ancient Art|Nacional de Arte Antiga	2Bu
-Museu Nacional de Arte Contemporânea - Museu do Chiado|National Museum of Contemporary Art - Chiado Museum|Nacional de Arte Contemporânea - Museu do Chiado|National Museum of Contemporary Art - Chiado	3Bu
 Museu Nacional de Arte da Bielorrússia|Belarusian National Arts Museum|Nacional de Arte da Bielorrússia|Belarusian National Arts	2Bu
 Museu Nacional de Arte da Ucrânia|National Art Museum of Ukraine|Nacional de Arte da Ucrânia	2Bu
 Museu Nacional de Arte de Odessa|Odesa Fine Arts Museum|Nacional de Arte de Odessa|Odesa Fine Arts	2Bu
-Museu Nacional de Arte Folclórica Hutsulshchyna e Pokuttia|National Museum of Hutsulshchyna and Pokuttya Folk Art|Nacional de Arte Folclórica Hutsulshchyna e Pokuttia	2Bu
 Museu Nacional de Arte Islâmica de Raqqada|Raqqada National Museum of Islamic Art|Nacional de Arte Islâmica de Raqqada	3Bu
 Museu Nacional de Arte Letã|Latvian National Museum of Art|Nacional de Arte Letã	2Bu
 Museu Nacional de Arte Mexicana|National Museum of Mexican Art|Nacional de Arte Mexicana	3Bu
@@ -69,7 +66,6 @@ Museu Nacional de Chuncheon|Chuncheon National Museum|Nacional de Chuncheon|Chun
 Museu Nacional de Ciência do Japão|National Museum of Nature and Science|Nacional de Ciência do Japão	2Bu
 Museu Nacional de Ciências Emergentes e Inovação|Miraikan|Nacional de Ciências Emergentes e Inovação	2Bu
 Museu Nacional de Ciências Naturais|National Museum of Natural Sciences|Nacional de Ciências Naturais	2Bu
-Museu Nacional de Ciência, Tecnologia e Espaço de Israel|Israel National Museum of Science, Technology, and Space|Nacional de Ciência, Tecnologia e Espaço de Israel	3Bu
 Museu Nacional de Comores|National Museum of Comoros|Nacional de Comores	3Bu
 Museu Nacional de Conímbriga|Museu Monográfico de Conimbriga|Nacional de Conímbriga|Monográfico de Conimbriga	3Bu
 Museu Nacional de Cracóvia|National Museum in Kraków|Nacional de Cracóvia	2Bu
@@ -82,14 +78,10 @@ Museu Nacional de Gwangju|Gwangju National Museum|Nacional de Gwangju|Gwangju Na
 Museu Nacional de História|Museo Nacional de Historia|Nacional de História	3Bu
 Museu Nacional de História da Romênia|National History Museum of Romania|Nacional de História da Romênia	2Bu
 Museu Nacional de História da Ucrânia|National Museum of the History of Ukraine|Nacional de História da Ucrânia	2Bu
-Museu Nacional de História e Cultura Afro-Americana|National Museum of African American History and Culture|Nacional de História e Cultura Afro-Americana	2Bu
 Museu Nacional de História Marítima|Maritime Museum|Nacional de História Marítima|Maritime	2Bu
 Museu Nacional de História Militar|National Museum of Military History|Nacional de História Militar	3Bu
-Museu Nacional de História Militar da África do Sul|South African National Museum of Military History|Nacional de História Militar da África do Sul	3Bu
 Museu Nacional de História Natural|National Museum of Natural History|Nacional de História Natural|Muséum national d'histoire naturelle	1Bu
 Museu Nacional de História Natural de Angola|Nacional de História Natural de Angola	3Bu
-Museu Nacional de História Natural do Luxemburgo|National Museum of Natural History, Luxembourg|Nacional de História Natural do Luxemburgo	3Bu
-Museu Nacional de História Natural e da Ciência|National Museum of Natural History and Science, Lisbon|Nacional de História Natural e da Ciência	3Bu
 Museu Nacional de Ife|Ife National Museum|Nacional de Ife|Ife National	3Bu
 Museu Nacional de Imigração e Colonização de Joinville|Museu Nacional de Imigração e Colonização|Nacional de Imigração e Colonização de Joinville|Nacional de Imigração e Colonização	3u
 Museu Nacional de Jeonju|Jeonju National Museum|Nacional de Jeonju|Jeonju National	3Bu
@@ -114,7 +106,6 @@ Museu Nacional de Teatro|National Museum of Performing Arts|Nacional de Teatro	3
 Museu Nacional de Tóquio|Tokyo National Museum|Nacional de Tóquio|Tokyo National	1B
 Museu Nacional de Varsóvia|National Museum in Warsaw|Nacional de Varsóvia	2Bu
 Museu Nacional de Villa Guinigi|Villa Guinigi National Museum|Nacional de Villa Guinigi|Villa Guinigi National	3Bu
-Museu Nacional d'Història, Arqueologia i Etnologia de Catalunya|Nacional d'Història, Arqueologia i Etnologia de Catalunya	3u
 Museu Nacional do Automóvel|National Automobile Museum|Nacional do Automóvel|National Automobile	3Bu
 Museu Nacional do Automóvel dos Emirados|Emirates National Auto Museum|Nacional do Automóvel dos Emirados|Emirates National Auto	3Bu
 Museu Nacional do Automóvel em Mulhouse|Cité de l'Automobile|Nacional do Automóvel em Mulhouse	3Bu
@@ -138,7 +129,6 @@ Museu Nacional dos Direitos Civis|National Civil Rights Museum|Nacional dos Dire
 Museu Nacional dos Direitos Humanos|National Human Rights Museum|Nacional dos Direitos Humanos|National Human Rights	3Bu
 Museu Nacional do Teatro e da Dança|National Theatre and Dance Museum|Nacional do Teatro e da Dança|National Theatre and Dance	3Bku
 Museu Nacional do Traje|National Museum of Costume|Nacional do Traje	3Bku
-Museu Nacional e Centro de Pesquisa de Altamira|National Museum and Research Center of Altamira|Nacional e Centro de Pesquisa de Altamira	3Bu
 Museu Nacional Etrusco|Museo Nazionale Etrusco di Villa Giulia|Nacional Etrusco	2Bu
 Museu Nacional Ferroviário|National Railway Museum|Nacional Ferroviário|National Railway	3Bu
 Museu Nacional Frei Manuel do Cenáculo|National Museum Frei Manuel do Cenáculo|Nacional Frei Manuel do Cenáculo	3Bu

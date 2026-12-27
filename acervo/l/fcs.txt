@@ -15,17 +15,17 @@ FC Sambir|Sambir	3Ot
 FC Sambir-Nyva-II Ternopil|Sambir-Nyva-II Ternopil	3Ot
 FC Samegrelo Chkorotsku|Samegrelo Chkorotsku	3t
 FC Samgurali Tskhaltubo|Samgurali Tskhaltubo	2t
-F.C. Sangiuliano City	3Ot
-Sangiuseppese|F.C. Sangiuseppese	3Ot
+F.C. Sangiuliano City	3OtĂ
+Sangiuseppese|F.C. Sangiuseppese	3OtĂ
 FC San Marcos|San Marcos	3t
-FC San Marcos de Huari|San Marcos de Huari	3t
+FC San Marcos de Huari|San Marcos de Huari	3tĀ
 Football Club San Pédro|FC San Pédro|San Pédro	3t
 FC Santa Clarita|Santa Clarita	3t
 FC Santa Claus|Santa Claus	3Ot
 Futbol Club Santa Coloma|FC Santa Coloma|Santa Coloma	1O
 F.C. Santa Lucía	3t
-F.C. Sant'Antonio Abate	3Ot
-FC Santboià|Santboià	3Ot
+F.C. Sant'Antonio Abate	3OtĂ
+FC Santboià|Santboià	3Otă
 Fútbol Club Santiago de Cuba|FC Santiago de Cuba|Santiago de Cuba	3t
 FC Santos Tartu|Santos Tartu	2Ot
 FC Sapovnela Terjola|Sapovnela Terjola	3t
@@ -224,7 +224,7 @@ FC Spicul Chișcăreni|Spicul Chișcăreni	3Ot
 FC Spicul Fălești|Spicul Fălești	3Ot
 FC Spitak|Spitak	3t
 FC Sportakademklub Moscou|FC Sportakademklub Moscow|Sportakademklub Moscou|Sportakademklub Moscow	3Ot
-F.C. Sporting Genzano	3Ot
+F.C. Sporting Genzano	3OtĂ
 FC Sporting Trestieni|Sporting Trestieni	3Ot
 FC Sportist General Toshevo|Sportist General Toshevo	3Ot
 FC Sportist Svoge|Sportist Svoge	3Ot
@@ -271,7 +271,7 @@ FC STU Tbilisi|STU Tbilisi	3t
 FC St. Veit|St. Veit	3Ot
 FC Sudnobudivnyk Mykolaiv|Sudnobudivnyk Mykolaiv	3Ot
 FC Sudnostroitel Sevastopol|Sudnostroitel Sevastopol	3Ot
-F.C. Südtirol-Alto Adige|F.C. Südtirol	2O
+F.C. Südtirol-Alto Adige|F.C. Südtirol	2OĂ
 FC Suhareka|Suhareka	3Ot
 FC Sula Lubny|Sula Lubny	3Ot
 FC Sulori Vani|Sulori Vani	3t

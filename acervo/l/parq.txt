@@ -11,14 +11,12 @@ Parque Arqueolóxico da Arte Rupestre	3Bu
 Parque Asturias	3E
 Parque Carlos Angel Fossa	3E
 Parque Central Torre Este	3AT
-Parque Criollo y Museo Gauchesco Ricardo Gu͏̈iraldes	3u
 Parque Cultural del Caribe	3u
 Parque Cultural de Valparaíso	3Bu
 Parque da Cascata	3C
 Parque da Natureza do Río Barosa	3BC
 Parque da Paz de Nagasaki|Nagasaki Peace Park	2Bu
 Parque das Esculturas Francisco Brennand|Francisco Brenand Sculpture Park	3u
-Parque de Ciência e Tecnologia da Universidade de São Paulo|Science and Technology Park of the University of São Paulo	3u
 Parque de Esculpturas Engelbrecht|Sculpture Park Engelbrecht	3Bu
 Estádio Comendador Joaquim de Almeida Freitas|Parque de Jogos Comendador Joaquim de Almeida Freitas|Comendador Joaquim de Almeida Freitas	3E
 Parque de la Ciencia Fundadores	3u
@@ -29,14 +27,13 @@ Parque de las Ciencias	3Bu
 Parque de las Esculturas	3u
 Parque de la Torre	3u
 Parque del Tren Trinitarios	3u
-Parque de Poblamiento Solidaridad	3cn
+Parque de Poblamiento Solidaridad	3cnŜ
 Parque Deportivo Veracruzano	3E
 Parque de Prince's Island|Prince's Island Park|Parque de Prince's	3i
 Parque de Windsor|Windsor Park	2E
 Parque dos Poetas	3Bu
 Parque Dr. Enrique Falco Lichtemberger Stadium|Parque Dr. Enrique Falco Lichtemberger	3E
 Parque Ecológico do Tietê|Ecological Park of Tietê	3Bu
-Parque Ecológico Promotor Franscisco Lins do Rego|Prosecutor Francisco Lins do Rego Ecological Park	3I
 Parque El Mirador	3E
 Parque e Reserva Nacional Arquipélago Mingan|Mingan Archipelago National Park Reserve	2BP
 Parque e Reserva Nacional Kluane|Kluane National Park and Reserve	1BP
@@ -44,7 +41,6 @@ Parque e Reserva Nacional Montanhas Torngat|Torngat Mountains National Park|Torn
 Parque Estadual Bosque das Araucárias	3u
 Parque Estadual da Serra do Conduru|Serra do Conduru State Park	3Bu
 Parque Estadual Mãe Bonifácia _ Honéia Vaz|Mãe Bonifácia State Park	3Bu
-Parque Etnografico de Kujawy e Dobrzyń em Kłóbka|Kujawsko-Dobrzyński Ethnographic Park in Kłóbka	3Bu
 Parque Explora	3Bu
 Parque Florestal Salim Ali|Salim Ali National Park|Salim Ali	3BP
 Parque Geológico do Varvito	3P
@@ -54,7 +50,7 @@ Parque Hernández	2Bu
 Parque Histórico de Carambeí	3u
 Parque Histórico do Mate|Antigo Engenho de Mate da Rondinha	3Bu
 Parque Histórico General Bento Gonçalves	3u
-Parque Industrial Ciudad Mitras	3cn
+Parque Industrial Ciudad Mitras	3cnŜ
 Parque Isidora Cousiño	3u
 Parque José Nasazzi|Estadio José Nasazzi	3E
 Parque Kinabalu|Kinabalu Park	1BP
@@ -316,7 +312,6 @@ Parque Nacional de Magoe|Magoe National Park|Magoe	3BP
 Parque Nacional de Majella|Maiella National Park|Majella|Maiella	2BP
 Parque Nacional de Mammoth Cave|Mammoth Cave National Park|Mammoth Cave	1BP
 Parque Nacional de Mana Pools|Mana Pools	1BP
-Parque Nacional de Mana Pools e Áreas de Safari de Sapi e Chewore|Mana Pools National Park, Sapi and Chewore Safari Areas|Mana Pools e Áreas de Safari de Sapi e Chewore	3BP
 Parque Nacional de Manovo-Gounda St. Floris|Manovo-Gounda St. Floris National Park|Manovo-Gounda St. Floris	1BP
 Parque Nacional de Manu|Manu National Park|Manu	1BP
 Parque Nacional de Maputo|Maputo National Park|Maputo	2BP
@@ -400,7 +395,6 @@ Parque Nacional Dilijan|Dilijan National Park|Dilijan	2BP
 Parque Nacional Djebel Aissa|Djebel Aissa National Park|Djebel Aissa	3BP
 Parque Nacional do Acari|Acari National Park|Acari	3BP
 Parque Nacional do Alto Cariri|Alto Cariri National Park|Alto Cariri	3BP
-Parque Nacional do Appennino Lucano - Val d'Agri - Lagonegrese|Appennino Lucano - Val d'Agri - Lagonegrese National Park|Appennino Lucano - Val d'Agri - Lagonegrese	2BP
 Parque Nacional do Araguaia|Araguaia National Park|Araguaia	2BP
 Parque Nacional do Árctico Russo|Russian Arctic National Park|Árctico Russo|Russian Arctic	2BP
 Parque Nacional do Arquipélago de Suakin|Suakin Archipelago National Park|Arquipélago de Suakin|Suakin Archipelago	3BP
@@ -480,7 +474,6 @@ Parque Nacional do Vodlozero|Vodlozersky National Park|Vodlozero|Vodlozersky	2BP
 Parque Nacional Dovrefjell-Sunndalsfjella|Dovrefjell–Sunndalsfjella National Park|Dovrefjell-Sunndalsfjella	2BP
 Parque Nacional do Zinave|Zinave National Park|Zinave	3BP
 Parque Nacional Durmitor|Durmitor National Park|Durmitor	2BP
-Parque Nacional e Área Natural de Gestão Integrada de Cotapata|Cotapata National Park and Integrated Management Natural Area|e Área Natural de Gestão Integrada de Cotapata	2BP
 Parque Nacional e Floresta Natural do Monte Quénia|Mount Kenya National Park|e Floresta Natural do Monte Quénia|Kenya National Park	1BP
 Parque Nacional El Ávila|El Avila National park|El Ávila	3BP
 Parque Nacional Elk Island|Elk Island National Park|Elk Island|Parque Nacional Elk	2BP
@@ -782,7 +775,7 @@ Arena Parque Santiago|Estádio Parque Santiago|Parque Santiago	3E
 Estádio Alfredo Schürig|Estádio Parque São Jorge|Alfredo Schürig|Parque São Jorge	3E
 parques naturais regionais da França|regional natural park	3BP
 Parque Towneley|Towneley Hall Art Gallery and Museum|Towneley Hall Art Gallery and	3Bu
-Parque Urbano Napateco	3cn
+Parque Urbano Napateco	3cnŜ
 Parquinho Futebol Clube	3bt
 Parqu Qucha	3L
 Parqu Quta	3m

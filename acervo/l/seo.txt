@@ -7,7 +7,7 @@ Seogeochado	3i
 Seogeomdo	3i
 Seogwipo	3ac
 Seohae Bridge|Seohae Daegyo|Seohae	3Bo
-Seohāra	3ac
+Seohāra	3acĿ
 Seokbong Ceramic Museum|Seokbong Ceramic	3Bu
 Seokgatap	3BT
 Seokjeong Literary Museum|Seokjeong Literary	3Bu
@@ -15,15 +15,15 @@ Seokseongsan	3m
 Seokyeong University|Seokyeong	3U
 Seo Kyung Island|Seo Kyung	3N
 Seokyung Paradise	3N
-Seolcheon	3ac
+Seolcheon	3acŉ
 Seollimwonji Samcheungseoktap	3T
 Seomjin River|Seomjin	3r
 Seomjingang Train Village	3Bu
-Seon	3ce
+Seon	3ceĚ
 Seonbawi Museum of Art	3Bu
 Seonbawisan	3m
 Seondalsan	3m
-Seondha	3ac
+Seondha	3acĿ
 Seongaksan	3m
 Seong Hee	3N
 Seonghwan	3ac
@@ -35,22 +35,22 @@ Seongnyongsan	3m
 Seongsan Bridge|Seongsan	3Bo
 Seongsan Ilchulbong	2m
 Ponte Seongsu|Seongsu Bridge|Seongsu	3Bo
-Seongsu	3ac
+Seongsu	3acŉ
 Seongsusan	3m
-Seoni	3ac
+Seoni	3acĿ
 Seonim Bridge|Seonim	3o
-Seoni Mālwa	3ac
+Seoni Mālwa	3acĿ
 Seonjaedo	3i
 Seonunsan	3m
-Seonwon	3ac
+Seonwon	3acŉ
 Seonyudo	3i
 Seoraksan	2m
 Seoraksan National Park|Seoraksan	2BP
-Seorīnārāyan	3ac
+Seorīnārāyan	3acĿ
 Seosaengpo Castle|Seosaengpo	3Bk
 Seosan	3ac
-Seosang	3ac
-Seoseok	3ac
+Seosang	3acŉ
+Seoseok	3acŉ
 Seoul Anglican Cathedral|Seoul Anglican	3Bg
 Seoul Archdiocesan Catholic History Museum|Seoul Archdiocesan Catholic History	3u
 Seoul Baekje Museum|Seoul Baekje	3Bu
@@ -64,12 +64,10 @@ Seoul Jungnang FC|Seoul Jungnang	3t
 Templo de Seul|Seoul Korea Temple	3Bg
 Digital Media City Landmark Building|Seoul Lite	3ABT
 Seoul Metropolitan Government FC|Seoul Metropolitan Government	3t
-Seoul Metropolitan Government Amazones WFC	3t
 Seoul Museum of Art	3Bu
 Seoul Museum of Craft Art	3Bu
 Museu de História de Seul|Seoul Museum of History|História de Seul	3Bu
 Seoul Museum of Korean Folk Music	3u
-Seoul Nakseongdae Three-storey Stone Pagoda	3T
 Universidade Nacional de Seul|Seoul National University|Nacional de Seul|Seoul National	1U
 Seoul National University Museum|Seoul National University	3u
 Seoul National University Museum of Art	3Bu
@@ -79,7 +77,6 @@ Seoul Nowon United FC|Seoul Nowon United	3t
 Seoul Olympic Museum|Seoul Olympic	3Bu
 Seoul Pabal FC|Seoul Pabal	3t
 Seoul Robot & AI Museum|Seoul Robot & AI	3Bu
-Seoul School of Integrated Sciences and Technologies	3U
 Seoul Science Center	3u
 Seoul Station Overpass	3o
 Seoul Theological University|Seoul Theological	3U

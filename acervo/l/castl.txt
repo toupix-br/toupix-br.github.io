@@ -3,8 +3,8 @@ Castle Mountain|Castle	2m
 Rio Castle|Castle	3Bk
 Castle Peak|Castle	2m
 Castle Lake|Castle	3L
-Castle Island|Castle	1cei
-Castle Bridge|Castle	2Bceo
+Castle Island|Castle	1ceiĽ
+Castle Bridge|Castle	2BceoĽ
 The Castle	2mu
 castle	1Bk
 USS Castle|Castle	3N
@@ -33,18 +33,18 @@ Castle Badenburg	3k
 Castle Balduinstein	3Bk
 Castle Balfour	3Bk
 Castle Bank	3k
-Castlebar	3ce
+Castlebar	3ceĽ
 Torre del Barbarossa|Castle Barbarossa	3Tku
 Castlebar Celtic F.C.|Castlebar Celtic	3Ot
 Castle Batch	3Bk
 Castle Baun	3Bk
-Castlebellingham	3ce
+Castlebellingham	3ceĽ
 Castle Białej Cerkwi	3Bk
 Castle Białym Kamieniu	3k
 Castle Bibra	3Bk
 Castle Birkenleiten	3k
 Castle Blankenheim	3Bk
-Castleblayney	3ce
+Castleblayney	3ceĽ
 Castle Bohusławiu	3k
 Castelo Bolczów|Castle Bolczów|Bolczów	3Bk
 Castle Bonndorf	3k
@@ -74,7 +74,7 @@ Castle Camps	3Bk
 Castle Caputh	3Bu
 Castle Carra	3Bk
 Castelo Castle Cary|Castle Cary Castle|Castle Cary	3Bk
-Castle Cary	3ce
+Castle Cary	3ceİ
 Castelo de Caulfield|Castle Caulfield|Caulfield	3Bk
 Castlecaulfield F.C.|Castlecaulfield	3t
 Castle Cavour of Santena	3Bku
@@ -89,8 +89,8 @@ Castle Church in Vaŭkavysk	3g
 Castelo Cluggy|Castle Cluggy|Cluggy	3Bk
 Castle Colombier	3k
 Castle Combe Castle|Castle Combe	3Bk
-Castlecomer	3ce
-Castle Connell	3cek
+Castlecomer	3ceĽ
+Castle Connell	3cekĽ
 Castle Conway	3k
 Castle Cornet	3Bku
 Castle Crag	3m
@@ -99,23 +99,23 @@ Castelo Craig|Castlecraig|Craig	3Bk
 Castle Craig	3BT
 Castle Crap da Sass	3k
 Castle Csobánc	3k
-Castle Dale	3cn
+Castle Dale	3cnƇƳ
 Castelo da Rocha Forte|Castle da Rocha Forte|Rocha Forte	3Bk
-Castledawson	3ce
+Castledawson	3ceİ
 Kasteel de Haar|Castle de Haar	2Bu
 Castle della Dragonara	3k
 Castelo do Príncipe|Castle del Príncipe	3Bk
 Castlederg Castle|Castlederg	3k
-Castlederg	3ce
-Castledermot	3ce
+Castlederg	3ceİ
+Castledermot	3ceĽ
 Castle d'Erp	3Bk
 Castle Dome	3m
-Castle Donington	3ce
+Castle Donington	3ceİ
 Castle Donovan	3Bk
 Castello Doria|Castle Doria	3Bk
 Castle Doria	3k
 Castle Doubí	3k
-Castle Douglas	3ce
+Castle Douglas	3ceİ
 Castle Downeen	3k
 Castle Dragač	3k
 Castelo Drogo|Castle Drogo|Drogo	3Bu
@@ -133,13 +133,13 @@ Castle farm of Housse	3Bk
 Castle Fassati	3k
 Castle Felsztynie	3k
 Castelo Forbes|Castle Forbes|Forbes	3Bk
-Castleford	3ce
+Castleford	3ceİ
 Castlefore Lough	3L
 Castelo Fraser|Castle Fraser|Fraser	3Bk
 Castle Freudenstein	3Bk
 Castle Friedlingen	3Bk
 Castle Gandegg|Gandegg	3Bk
-Castlegar	3cn
+Castlegar	3cnĖ
 Castle Gernstein	3Bk
 Castle Głębokiem	3Bk
 Burg Gleichen|Castle Gleichen	3Bk
@@ -155,12 +155,12 @@ Castleguard Mountain|Castleguard	3m
 Castle Hackett	3Bk
 HMS Castle Harbour|Castle Harbour	3N
 Castle Hauenstein	3Bk
-Castle Hayne	3cn
-Castle Hedingham	3ce
+Castle Hayne	3cnƇƦ
+Castle Hedingham	3ceİ
 Castle Heimenburg, Hainburg an der Donau|Heimenburg	3Bk
 Castle Hill	2Bkm
 Castle Hill of Verpelét	3mv
-Castle Hills	3cn
+Castle Hills	3cnƇƲ
 Castlehill Tower	3k
 Castle Hochnaturns	3Bk
 Castle Hofen	3k
@@ -168,7 +168,6 @@ Castle Hollende	3k
 Castle Holydean	3k
 Castle Hotel	3k
 Castle House	3Bu
-Castle, house and outbuildings, pavilion, towers, ramparts and ditches	3k
 Castle Howard	2Bu
 Castle Howe	3Bk
 Castle Huntly	3Bk
@@ -258,7 +257,7 @@ Castle Khust	3Bk
 Castlekirk	3Bk
 Castle Kłaczyna	3Bk
 Castleknock Castle|Castleknock	3Bk
-Castleknock	3ce
+Castleknock	3ceĽ
 Castle Kokšín	3k
 Castle Könitz	3Bk
 Castle Kopec	3k
@@ -269,7 +268,6 @@ Castle Labers	3Bk
 Castle Lachowcach	3k
 Torre dei Lanfranconi|Castle Lafranconi	3T
 Castle Landskron|Landskron	3Bk
-castle Le Castellas of Saint-Bonnet-de-Salendrinque	3k
 Castle Lelowie	3k
 Castle Lemberg	3Bk
 Castelo Leod|Castle Leod|Leod	3Bk
@@ -288,12 +286,12 @@ Castle MacEwen	3k
 Castle Machland|Burg Machland	3k
 Castle Madoc Mound	3k
 HMAS Castlemaine|Castlemaine	3BNu
-Castlemaine	3c
+Castlemaine	3cċ
 Castlemaine Art Museum|Castlemaine Art	3Bu
 Castle Malaspina Fieschi Doria	3Bk
 Castle Malevirade	3k
-Castlemartin	3ce
-Castlemartyr	3ce
+Castlemartin	3ceİ
+Castlemartyr	3ceĽ
 Castlemead	3BT
 Castle Menkulasi	3k
 Castelo Menzies|Castle Menzies|Menzies	3Bk
@@ -356,13 +354,12 @@ Castelo de Alcácer do Sal|Castle of Alcácer do Sal|Alcácer do Sal	3Bk
 Castle of Alcaine	3k
 Castle of Alcalá de Ebro	3k
 Castle of Alcalá de los Gazules	3Bk
-Castle of Alcalá la Vieja, Alcalá de Henares	3Bk
 Castle of Alcalans	3Bk
 Castelo de Alcanede|Castle of Alcanede|Alcanede	3Bk
 Castelo de Alcanizes|Castle of Alcañices|Alcanizes	3Bk
 Castelo de Alcantarilha|Castle of Alcantarilha|Alcantarilha	3Bk
 Castelo de Alcobaça|Castle of Alcobaça|Alcobaça	3Bk
-Alcocer|Castle of Alcocer	2Bcekn
+Alcocer|Castle of Alcocer	2BceknīŜ
 Castle of Alcosser de Planes	3k
 Castelo de Alcoutim|Castle of Alcoutim|Alcoutim	3Bk
 Castelo de Alcudia de Veo|Castle of Alcúdia de Veo|Alcudia de Veo	3Bk
@@ -1119,20 +1116,15 @@ Castle of the counts of Gruyères	2Bk
 Castle of the Counts of Modica	3Bk
 Castle of the Dukes of Głogów	3Bk
 castle of the Empress Eugenia de Montijo	3Bk
-Castle of the Knights Hospitaller in Magione	3k
 Castle of the lakes	3k
 Castle of the Luna family	3k
 Castelo de Vélez-Blanco|Castle of the Marquises of the Vélez|Vélez-Blanco	3Bk
-Castle of the Masovian Dukes in Ciechanów	3Bku
 Castle of the Masovian Dukes in Czersk	3Bk
 Castle of the Masovian Dukes in Płock	3Bk
 Castelo dos Mouros|Castle of the Moors|Mouros	2B
 Castle of the Order of St. John in Łagów	3Bk
-Castle of the Pomeranian Dukes in Szczecinek	3Bk
 Castle of the Porte du Scex	3Bk
-Castle of the President of the Republic of Poland in Wisła	3Bk
 Castle of the Princes of Acaja	3Bk
-Castle of the Pure and Clean Conception of Monfort de Lemus	3k
 Castle of the Queen	3k
 Castle of the Unnamed	3k
 Castle of Thiers-sur-Thève	3k
@@ -1228,7 +1220,6 @@ Castle of Volta Mantovana	3k
 Castle of Voorde	3k
 Castle of Wannegem	3Bk
 Castle of Warfusée	3Bk
-Castle of Warmian Bishops in Lidzbark Warmiński	3Bk
 Castle of Warmian Bishops in Olsztyn	3Bk
 Castle of Wolkenburg	3Bu
 Castelo de Xavier|Castle of Xabier|Xavier	2Bk
@@ -1242,13 +1233,11 @@ Castle of Yeste	3Bk
 Castelo de Zafra|Castle of Zafra|Zafra	3Bk
 Palácio dos Duques de Feria|Castle of Zafra|Duques de Feria	3Bk
 Castle of Zahara de la Sierra	3BTk
-Castle of Zahara de los Atunes and Palace of Jadraza	3Bk
 Castle of Žakýl	3Bk
 Castelo de Zalatambor|Castle of Zalatambor|Zalatambor	3Bk
 Castle of Zalia, Alcaucín	3Bk
 Castle of Zamora, Spain	3Bk
 Castelo de Zoppola|castle of Zoppola|Zoppola	3k
-Castle of Zorita de los Canes-Alcazaba de Zorita	3Bk
 Castle of Zschorna	3Bk
 Castle Old Blumberg	3k
 Castle Oliver	3Bk
@@ -1262,13 +1251,13 @@ Castle Park View	3T
 Castle Payrsberg|Payrsberg	3Bk
 Castle Perrin	3k
 Castle Pienzenau	3Bk
-Castle Pines	3cn
-Castle Pines North	3cn
+Castle Pines	3cnƇƔ
+Castle Pines North	3cnƇƔ
 Castle Piškera	3k
 Castle-Plaace of Zayd Abu Zayd|Castell Palau de Zayd Abu Zayd	3BTk
 Castle Poběžovice	3Bk
-Castlepoint	3cn
-Castlepollard	3ce
+Castlepoint	3cnŦƇƤ
+Castlepollard	3ceĽ
 Castello di Pollenzo|Castle Pollenzo	3Bk
 Castle Połonnem	3k
 Castlepook	3Bk
@@ -1277,9 +1266,9 @@ Castle Przegorzały	3Bk
 Castle Quarko	3k
 Castle Rabenstein	3Bk
 Castle Raipoltenbach|Ruine Raipoltenbach	3k
-Castlerea	3ce
+Castlerea	3ceĽ
 Castlereagh River|Castlereagh	3r
-Castlereagh	3ce
+Castlereagh	3ceİ
 Castlerea Railway Museum|Castlerea Railway	3Bu
 Castle Reckenberg	3k
 Castle Rest	3k
@@ -1287,7 +1276,7 @@ Castle Rheineck	3Bk
 Castle Ried|Ried	3Bk
 Castelo Rising|Castle Rising Castle|Rising|Castle Rising	3Bgk
 Castle Roche	3Bk
-Castle Rock	1ceimn
+Castle Rock	1ceimnİƇƵ
 Castle Rock Lake|Castle Rock	3L
 Castle Rock Mountain|Castle Rock	3m
 USS Castle Rock|Castle Rock	3N
@@ -1325,9 +1314,9 @@ Castle Schweckhausen	3Bk
 Castle Semple	3Bk
 Castle Semple Collegiate Church|Castle Semple Collegiate	3g
 Castle Semple Loch	3L
-Castle Shannon	3cn
+Castle Shannon	3cnƇƯ
 Castle Sichelburg	3Bk
-Castleside	3ce
+Castleside	3ceİ
 Castle Sinclair Girnigoe	3Bk
 Castles in Montecchio Maggiore	3Bk
 Castles in Stadtlengsfeld	3k
@@ -1358,21 +1347,21 @@ Castle Tarbet	3k
 Castle Tartalja	3k
 Castle Thamsbrück	3k
 Castlethorpe Castle|Castlethorpe	3Bk
-Castlethorpe	3ce
+Castlethorpe	3ceİ
 Castle Thurnstein|Thurnstein	3Bk
 Castle Tioram	3Bk
 Castle Tisovec	3k
 Castleton University|Castleton	3U
 Castleton Bridge|Castleton	3Bo
-Castleton	3cn
-Castleton-on-Hudson	3cn
+Castleton	3cnƇ
+Castleton-on-Hudson	3cnƇƫ
 Castleton Tower	3m
 Castle Toot	3Bk
 Castle Torczynie	3k
 Castle Tower National Park|Castle Tower	3BP
 Castle Towers Mountain|Castle Towers	3m
 Castletown River|Castletown	3r
-Castletown	3ce
+Castletown	3ceĽ
 Castletown House	3Bu
 Castletown Metropolitan F.C.|Castletown Metropolitan	3Ot
 Castle Townsend	3k
@@ -1386,7 +1375,7 @@ Castle Upton	3Bk
 Castle Urmaneo	3k
 Castle Uttenheim	3k
 Castle Vale F.C.|Castle Vale	3Ot
-Castle Vale	3ce
+Castle Vale	3ceİ
 Castle Valečov	3Bk
 Castle Varrich	3Bk
 Castle Vasio	3Bk
@@ -1401,10 +1390,9 @@ Castle Ward	3Bu
 Castle Way	3Bo
 Castle Weinegg	3Bk
 Castle Weißenburg	3Bk
-Castlewellan	3ce
+Castlewellan	3ceİ
 castle with chapel	3g
-Castle with outbuilding and Château des Rôdeurs	3Bk
 Castle Wolkenstein	3Bk
-Castlewood	3cn
+Castlewood	3cnƇƴ
 Castle Završje	3k
 Castle Zelem	3Bk

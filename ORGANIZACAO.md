@@ -206,9 +206,15 @@ As linhas `>` do fim baixam a raridade de famosos que estavam raros demais.
 **5ª rodada (24/12, print do quito):** personagens que o jogo recusava em "personagem de filme ou de série", "de desenho" e "de videogame", e nas mesmas perguntas "Com a letra X" ("Edgar Mãos de Tesoura" vale como Edward).
 
 **6ª rodada, a lista grande (26/12, pedido do quito: "rumo a 1 milhão de novas"):** umas 1,8 milhão de nomes diferentes (pessoas, obras, lugares, times e marcas) que valem em 109 perguntas e nas "Com a letra X" delas.
-- Fica na pasta `acervo/` (`p` = pessoas, `o` = obras, `l` = lugares, times e marcas), umas 9.600 partes pequenas separadas pelo começo do nome, e um `indice.txt` em cada pasta. Nada disso carrega pra abrir o jogo: `viaAcervo` (`js/perguntas.js`) só baixa um pedaço quando a resposta não está na lista da pergunta, antes de perguntar pra Wikipédia.
+- Fica na pasta `acervo/` (`p` = pessoas, `o` = obras, `l` = lugares, times e marcas, `c` = coisas), milhares de partes pequenas separadas pelo começo do nome, e um `indice.txt` em cada pasta. Nada disso carrega pra abrir o jogo: `viaAcervo` (`js/perguntas.js`) só baixa um pedaço quando a resposta não está na lista da pergunta, antes de perguntar pra Wikipédia.
 - Linha: `Nome|outro nome<tab>fama + letras das perguntas`. Fama 1, 2, 3 = RARA, ÉPICA, MÍTICA (pelo número de Wikipédias que falam da pessoa ou coisa; cidade é pela população). Palavra comum do português não passa de RARA. O mapa `ACERVO` liga cada pergunta à pasta e à letra.
 - Vem do Wikidata (domínio público) e do GeoNames (CC BY 4.0, créditos em `acervo/LICENCA.txt`). É gerada por script: não edite à mão. Resposta com raridade errada se corrige na lista da pergunta, que vale antes da lista grande.
+
+**7ª rodada (26/12, pedido do quito: "pique 1 milhão também"):** a lista grande cresceu de 1,8 milhão pra 3,6 milhões de nomes, em 489 perguntas.
+- Entraram as pessoas com página em 1 ou 2 Wikipédias, uma pasta nova `acervo/c` (coisas: bichos, plantas, comida, ciência, história, marcas, tecnologia), "uma cidade de cada país" e as perguntas novas de filme, série, livro, jogo, música e esporte.
+- Nome feito só de nome e sobrenome muito comuns ("João Silva") não passa de RARA, porque dá pra acertar no chute.
+- As perguntas ligadas nesta rodada ficam nas linhas `liga(...)` do `js/perguntas.js`; a letra delas é pela ordem, então a lista e o acervo têm que ser montados juntos (scripts em `rodada7`, nos arquivos do projeto).
+- Umas 1.500 respostas à mão nas perguntas do dia a dia estão no fim do `VARREDURA_TXT`, no bloco "7ª rodada".
 
 ## Os arquivos de `js/` (na ordem em que carregam)
 | Arquivo | O que tem |

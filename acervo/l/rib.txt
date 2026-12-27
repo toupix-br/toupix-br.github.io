@@ -1,28 +1,28 @@
 Castelo de Ribadavia|Castillo de Ribadavia|Ribadavia	3Bk
-Ribadavia	3ce
-Riba de Ave	3ce
-Ribadeo FC|Ribadeo	3Ot
-Ribadeo	3ce
-Riba de Saelices	3ce
+Ribadavia	3ceī
+Riba de Ave	3ceŭ
+Ribadeo FC|Ribadeo	3Otă
+Ribadeo	3ceī
+Riba de Saelices	3ceī
 Castelo de Riba de Santiuste|Castle of Riba de Santiuste|Riba de Santiuste	3Bk
-Ribadesella	3ce
-Ribadesella CF	3Ot
-Ribadumia	3ce
-Ribadumia CF	3Ot
-Ribaforada	3ce
-Ribah	3cf
+Ribadesella	3ceī
+Ribadesella CF	3Otă
+Ribadumia	3ceī
+Ribadumia CF	3Otă
+Ribaforada	3ceī
+Ribah	3cfš
 Palácio Ribamar|Ribamar	3Bk
-Ribari	3ce
-Ribarroja CF	3Ot
-Ribarroja del Turia	3ce
+Ribari	3ceű
+Ribarroja CF	3Otă
+Ribarroja del Turia	3ceī
 Barragem de Riba-roja|Ribarroja Reservoir	3L
-Ribas de Campos	3ce
+Ribas de Campos	3ceī
 Ribas do Rio Pardo	3c
-Ribatejada	3ce
+Ribatejada	3ceī
 Ponte da Praia do Ribatejo|Praia do Ribatejo Bridge|Praia do Ribatejo|Ribatejo Bridge	3Bo
 Monte Ribáue|Ribáue	3m
-Ribaute-les-Tavernes	3ce
-Ribbesbüttel	3ce
+Ribaute-les-Tavernes	3ceĮ
+Ribbesbüttel	3ceĤ
 River Ribble|Ribble	2r
 HMS Ribble|Ribble	3N
 Ribblehead Viaduct	3Bo
@@ -30,12 +30,12 @@ Ribbon Falls|Ribbon Fall|Ribbon	3BC
 Ribbon Cascade	3C
 Ribchester Bridge|Ribchester	3o
 Ribe Cathedral|Ribe	2Bg
-Ribe	3ce
-Ribeauvillé	3ce
+Ribe	3ceĥ
+Ribeauvillé	3ceĮ
 Paço da Ribeira|Ribeira Palace|Ribeira	2Bk
 praia da Ribeira|Ribeira beach	2p
 Ribeira Bote	3t
-Ribeira Brava	3cef
+Ribeira Brava	3cefŭ
 Ribeira da Garça	3r
 Ribeira da Isna|Isna River|Isna	3r
 Ribeira da Raia	3r
@@ -58,7 +58,7 @@ Ribeira de Odeleite|Odeleite River|Odeleite	3r
 Ribeira de Odelouca|Odelouca River|Odelouca	3r
 Ribeira de Odivelas	3r
 Ribeira de Oeiras	3r
-Ribeira de Pena	3ce
+Ribeira de Pena	3ceŭ
 Ribeira de Quarteira|Quarteira River	3r
 Ribeira de Seixe	3r
 Ribeira de Sor|Sor River	3r
@@ -68,7 +68,7 @@ Ribeira do Paul	3r
 Ribeira do Pombal	3c
 Ribeira do Rabil	3r
 Ponte da Ribeira do Roxo|Ribeira do Roxo	3o
-Ribeira Grande	2cefr
+Ribeira Grande	2cefrŭ
 Ribeirão Água Branca	3R
 Ribeirão Andirá	3R
 Ribeirão Anhumaí	3R
@@ -156,26 +156,26 @@ Ribeirão Ubá	3R
 FC Ribeira Peixe|Ribeira Peixe	3t
 Ribeira Principal	3r
 Ribeira River	3R
-Ribeira Seca	2ce
+Ribeira Seca	2ceŭ
 Ribeirópolis	3c
 Ribe Kunstmuseum	3Bu
-Ribemont	3ce
+Ribemont	3ceĮ
 Ribena	3M
-Ribera	3ce
-Ribérac	3ce
-Ribera del Fresno	3ce
+Ribera	3ceł
+Ribérac	3ceĮ
+Ribera del Fresno	3ceī
 Lago de Ribereta|Estanh de Ribereta de Baish|Ribereta	3L
 Riberhus	3Bk
-Riberos de la Cueza	3ce
-Ribesalbes	3ce
-Ribes de Freser	3ce
+Riberos de la Cueza	3ceī
+Ribesalbes	3ceī
+Ribes de Freser	3ceī
 Ribe VikingeCenter	3Bu
 Ribeyre Island|Ribeyre	3i
 Ribeyrès viaduct	3o
 Ribine	3r
-Ribiţa	3ce
+Ribiţa	3ceŰ
 Rib Lake	3L
-Rib Mountain	2cmn
+Rib Mountain	2cmnƇƶ
 Ribnica	2cer
 FK Ribnica|Ribnica	3Ot
 Lake Ribnica|Ribnica	3L
@@ -183,11 +183,11 @@ Ribnica Castle|Ribnica	3Bk
 Ribnica Monastery	3g
 Ribnica na Pohorju	3ce
 Ribni Ezera	3L
-Ribnik	3cer
+Ribnik	3cerĹ
 Ribnik Island|Ribnik	3i
 Rîbniţa	3e
 Ribnitsa	3r
-Ribnitz-Damgarten	3ce
-Ribolla	3ce
-Ribordone	3ce
-Ribota	3ce
+Ribnitz-Damgarten	3ceĤ
+Ribolla	3ceł
+Ribordone	3ceł
+Ribota	3ceī

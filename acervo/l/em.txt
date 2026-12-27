@@ -6,7 +6,7 @@ Emajagua	3c
 Rio Emajõgi|Emajõgi	1r
 Emäjoki	3r
 Casa Museu Ema Klabin|The Ema Klabin House Museum|The Ema Klabin House	3Bu
-Emancipación Quetzalapa	3cn
+Emancipación Quetzalapa	3cnŜ
 Emanda	3L
 Emanuel African Methodist Episcopal Church|Emanuel African Methodist Episcopal	3Bg
 Emanuela Loi bridge|Emanuela Loi	3o
@@ -19,9 +19,9 @@ Emanuel Vigeland Museum|Emanuel Vigeland	3Bu
 Emanzelga	3r
 Emanzhelinka	3r
 Emao	3i
-Emar	3ce
+Emar	3ceŲ
 Emarat-e Badgir	3k
-Emarese	3ce
+Emarese	3ceł
 emart	3M
 Emart24	3M
 Parque Nacional das Emas|Emas National Park|Emas	2B
@@ -30,10 +30,10 @@ Emashla	3r
 Emawbum National Park|Emawbum	3BP
 Emazy	3r
 Rio Emba|Emba River|Emba	2r
-Emba	3ce
-Embajador Martini	3cs
+Emba	3ceĢ
+Embajador Martini	3csĉ
 eMbalenhle	3cf
-Embalse	3cs
+Embalse	3csĉ
 Embalse Bullileo	3L
 Embalse Cerros Colorados	3L
 Embalse Cogoti	3L
@@ -69,7 +69,7 @@ Embalse Troneras	3L
 Emba Museum of Chinese Modern Art	3u
 Embangweni United Football Club	3t
 Embarcação de pesquisa russa Yantar|Yantar	3N
-Embarcación	3cs
+Embarcación	3csĉ
 Embarcadero Center	3ABT
 Embarcadero West	3ABT
 Praia do Embaré|Embaré Beach|Embaré	3p
@@ -82,24 +82,24 @@ Embassy Suites Hotels	3M
 Embeleyka	3r
 Embenchime	3r
 Ember Inns	3M
-Emberton	3ce
+Emberton	3ceİ
 Embi	3ac
-Embid	3ce
-Embid de Ariza	3ce
+Embid	3ceī
+Embid de Ariza	3ceī
 île des Embiez|Embiez	3i
-Embleton	3ce
+Embleton	3ceİ
 Embleton Tower	3Bk
 Embolat	3r
-Embrach	3ce
+Embrach	3ceĚ
 Embriaci Tower	3BT
 Embroidery Machine Museum, Plauen	3Bu
 Embrun Cathedral|Embrun	3Bg
-Embrun	3ce
+Embrun	3ceĮ
 Embryo Lake|Embryo	3L
 Embry-Riddle Aeronautical University|Embry-Riddle Aeronautical	3U
-Embsay	3ce
+Embsay	3ceİ
 Embsay and Bolton Abbey Steam Railway	3u
-Embsen	3ce
+Embsen	3ceĤ
 Embudo Creek	3r
 Rio Embu-Guaçu|Embu-Guaçu River|Embu-Guaçu	3R
 Embu Guaçu	3c
@@ -108,7 +108,7 @@ Rio Embu-mirim|Embumirim River|Embu-mirim	3R
 Embūte Castle|Embūte	3Bk
 emCAMPUS	3AT
 Emdalstindane	3m
-Emden	2Nce
+Emden	2NceĤ
 German corvette Emden|Emden	3N
 Emdrup Church|Emdrup	3g
 Emekh	3r
@@ -122,7 +122,7 @@ Emen Island|Emen	3i
 Emenets	3L
 Emenga	3r
 Emenka	3r
-Émerainville	3ce
+Émerainville	3ceĮ
 Ilha Emerald|Emerald Isle|Emerald	2i
 HMS Emerald|Emerald	2N
 Emerald Lake|Emerald	2L
@@ -131,15 +131,15 @@ SS Emerald|Emerald	3N
 Emerald Peak|Emerald	3m
 Emerald Island|Emerald	3i
 USS Emerald|Emerald	2N
-Emerald	3c
+Emerald	3cċ
 Emerald Ace	3N
-Emerald Beach	3c
+Emerald Beach	3cċ
 Emerald Coast Science Center	3u
-Emerald Isle	3cn
-Emerald Lake Hills	3cn
+Emerald Isle	3cnƇƦ
+Emerald Lake Hills	3cnƇƓ
 Emerald Lake, Ooty	3L
-Emerald Lakes	3Lcn
-Emerald Mountain	3cn
+Emerald Lakes	3LcnƇƯ
+Emerald Mountain	3cnƇƐ
 Emerald Nunatak	3m
 Emerald Plaza	3ABT
 Emerald Pool	3L
@@ -147,23 +147,23 @@ Emerald Pool, Dominica	3BC
 Emerald Princess	3N
 Émeraude	3N
 Lac Émeraude|Émeraude	3L
-Émerchicourt	3ce
+Émerchicourt	3ceĮ
 Emerging Island|Emerging	3i
 Emerick Island|Emerick	3i
 EMERON	3M
-Emersacker	3ce
+Emersacker	3ceĤ
 Mount Emerson|Emerson	3m
-Emerson	3cn
+Emerson	3cnƇƗƨ
 Emerson Bromo-Seltzer Tower	3BT
 Emerson College	2U
-Emerson Hill	3cn
+Emerson Hill	3cnƇƫ
 Emerson Radio Corporation	3M
 Mount Emery|Emery	3m
 USS Emery|Emery	3N
 The Emeryk Hutten-Czapski Museum|The Emeryk Hutten-Czapski	3Bu
-Emeryville	3cn
+Emeryville	3cnƇƓ
 Emery Walker's House	3u
-Emet	3ac
+Emet	3acƃ
 Émetteur de Molesmes	3T
 Émetteur de Mulhouse	3BT
 Émetteur de Roc'h Trédudon	3BT
@@ -174,17 +174,16 @@ Emet	3ac
 Émetteur du mont Saint-Baudille	3T
 Émetteur du pic du Midi de Bigorre	3T
 Émetteur TDF de Chennevières-sur-Marne	3T
-EMF CD Cobeña	3Ot
+EMF CD Cobeña	3Otă
 Castelo em Golub|Golub-Dobrzyń Castle|em Golub|Golub-Dobrzyń	3Bk
 Emichsburg	3k
 SS Emidio|Emidio	3N
 Emigrant Church|Emigrant	3Bg
 Emigrant Peak|Emigrant	3m
 Emigrantes das Ilhas	3t
-Emigrant Industrial Savings Bank Building	3ABT
 Emigrants Mountain|Emigrants	3m
 Emigration Museum|Emigration	3Bu
-Emigsville	3cn
+Emigsville	3cnƇƯ
 Emi Koussi	2mv
 Emil|Emil River	2r
 Emil Aaltonen Museum|Emil Aaltonen	3Bu
@@ -199,30 +198,28 @@ Emile Serisier Bridge|Emile Serisier	3o
 Émile Solacroup	3N
 Emile Van Dorenmuseum	3u
 Museu Emilia Darci de Souza Cuyabano|Museu Histórico de Cáceres|Emilia Darci de Souza Cuyabano|Histórico de Cáceres	3u
-Emiliano Zapata	1cn
-Emilio Azzarini Museum of Musical Instruments	3Bu
-Emilio Carranza	3cn
+Emiliano Zapata	1cnŜ
+Emilio Carranza	3cnŜ
 Emilio Greco Museum|Emilio Greco	3Bu
-Emilio Portes Gil	3cn
+Emilio Portes Gil	3cnŜ
 Monte Emilius|Emilius	3m
 Emil Kirdorf	3N
 Emil Pitter Bridge|Emil Pitter	3o
-Emil Racoviță	3ce
+Emil Racoviță	3ceŰ
 Emil-Schumacher-Museum	3Bu
 Mount Emily|Emily	2m
 Emily Falls|Emily	3BC
 USS Emily|Emily	3N
 Universidade Emily Carr de Arte e Design|Emily Carr University of Art and Design|Emily Carr de Arte e Design	3U
 Emily Dickinson Museum|Emily Dickinson	3Bu
-Emin	3ac
-Eminabad	3ac
+Emin	3acĞ
+Eminabad	3acū
 Emina Mostar	3Ot
-Eminbey	3ac
-Eminence	2Ncn
+Eminbey	3acƃ
+Eminence	2NcnƇƞƤ
 Emin Minaret	2BT
 Emir Abdelkader University|Emir Abdelkader	3U
-Emiralem	3ac
-The Emirates Academy of Hospitality Management	3U
+Emiralem	3acƃ
 Emirates Aviation University|Emirates Aviation	3U
 Emirates Club	2t
 Emirates Crown	2ABT
@@ -233,16 +230,15 @@ Emirates Office Tower	2ABT
 Emirates Soil Museum|Emirates Soil	3u
 Emirau Island|Emirau	3i
 Emir Bukharskiy	3N
-Emirdağ	3ac
+Emirdağ	3acƃ
 Emir Faours' Palace|Emir Faours'	3k
-Emirgazi	3ac
-Emirler Archaeological Site and City Forest Museum|Emirler Archaeological Site and City Forest	3Bu
+Emirgazi	3acƃ
 Lac Emirockoteak|Emirockoteak	3L
 Emir of Bukhara House	3Bk
 Mount Emison|Emison	3m
 Emita	3r
-Emkendorf	3ce
-eMkhomazi	3cf
+Emkendorf	3ceĤ
+eMkhomazi	3cfƍ
 Emki	3r
 Emkuch	3r
 EML Admiral Pitka	3N
@@ -250,9 +246,9 @@ EML Ahti	3N
 Emlembe	2m
 Emlen Peaks	3m
 Emlenton Bridge|Emlenton	3o
-Emley	3ce
+Emley	3ceİ
 Emley Moor|Emley Moor transmitting station	3BT
-Emlichheim	3ce
+Emlichheim	3ceĤ
 EML Kalev	3N
 EML Lembit|Lembit	3N
 EML Olev	3N
@@ -264,7 +260,7 @@ Lake Emma|Emma	3L
 Mount Emma|Emma	3m
 SC Emma|Emma	3t
 USS Emma|Emma	3N
-Emmaboda	3ce
+Emmaboda	3ceŶ
 Emmaboda IS	3Ot
 Emmabrug	3o
 EMMA – Espoo Museum of Modern Art	3Bu
@@ -282,11 +278,10 @@ Emmanuel College	3U
 Emmanuel Episcopal Church|Emmanuel Episcopal	3g
 Emmanuel Episcopal Church, Boston	3g
 Emmanuel Lutheran Church|Emmanuel Lutheran	3g
-Emmanuel United Reformed Church, Cambridge	3g
 Emmapiramide	3BT
 Emmaste Church|Emmaste	3g
 Emmaste rear light beacon	3T
-Emmaus	3cen
+Emmaus	3cenŲƇƯ
 Emmaus Bible College	3U
 Church of Emmaus|Emmaus-Kirche	3g
 Emmauskirche	3g
@@ -295,65 +290,63 @@ Emme	2r
 Emmelke	3r
 Emmeloord	3ce
 Emmels	3r
-Emmelsbüll-Horsbüll	3ce
-Emmelshausen	3ce
+Emmelsbüll-Horsbüll	3ceĤ
+Emmelshausen	3ceĤ
 FC Emmen|Emmen	2O
 Emmen	3ce
 FC Emmenbrücke|Emmenbrücke	3Ot
 FC Emmendingen|Emmendingen	3Ot
-Emmendingen	3ce
+Emmendingen	3ceĤ
 Emmensteg	3o
 Emmer	3r
 Emmerbach	3r
-Emmer-Compascuum	3ce
-Emmer-Erfscheidenveen	3ce
-Emmerich	3ce
+Emmer-Compascuum	3ceţ
+Emmer-Erfscheidenveen	3ceţ
+Emmerich	3ceĤ
 Emmerich Kálmán Memorial House	3Bu
 Emmerich Rhine Bridge|Emmerich Rhine	3Bo
-Emmerin	3ce
-Emmering	3ce
+Emmerin	3ceĮ
+Emmering	3ceĤ
 Emmeringer Leite	3m
 Emmerlev Church|Emmerlev	3g
-Emmerschans	3ce
-Emmersdorf an der Donau	3ce
+Emmerschans	3ceţ
+Emmersdorf an der Donau	3ceĊ
 Emmet	3m
-Emmetsburg	3cn
-Emmett	3cn
-Emmetten	3ce
-Emmiganūr	3ac
-Emmingen-Liptingen	3ce
+Emmetsburg	3cnƇƙ
+Emmett	3cnƇƚ
+Emmetten	3ceĚ
+Emmiganūr	3acĿ
+Emmingen-Liptingen	3ceĤ
 Emmislöv Church|Emmislöv	3g
-Emmitsburg	3cn
+Emmitsburg	3cnƇơ
 Mount Emmons|Emmons	2mv
 USS Emmons|Emmons	3N
 Emm Rock	3i
 Emna	3r
-Emneth	3ce
+Emneth	3ceİ
 Emo	3M
 EMOBILE	3M
-Emőd	3ce
+Emőd	3ceĻ
 Emogadong	3m
 Museu e Monumento dos Vinte e Seis Mártires|Twenty-Six Martyrs Museum and Monument|e Monumento dos Vinte e Seis Mártires	3Bu
 Universidade Emory|Emory University|Emory	2U
 Pico Emory|Emory Peak|Emory	3m
 Emory River|Emory	3r
-Emory	3cn
+Emory	3cnƇƲƴ
 USS Emory S. Land|Emory S. Land	3N
 Emosnerka	3r
 Lago de Emosson|Lac d'Émosson|Emosson|d'Émosson	3L
-Igreja e Mosteiro da Cartuxa de Santa Maria Vallis Misericordiae|e Mosteiro da Cartuxa de Santa Maria Vallis Misericordiae	3g
-Igreja e Mosteiro de Nossa Senhora do Monte Serrat|Church and Monastery of Our Lady of Monserrate|e Mosteiro de Nossa Senhora do Monte Serrat	3g
 Igreja e Mosteiro de São Bento|Basilica and Monastery of St. Benedict, Olinda|e Mosteiro de São Bento	3Bg
 Igreja e Mosteiro de São Hallvard|St. Hallvard's Church and Monastery|e Mosteiro de São Hallvard	3Bg
 Palácio e mosteiro de Shey|Shey Monastery|e mosteiro de Shey	3Bk
-Empalme	3cn
-Empalme Escobedo	3cn
-Empalme Olmos	3cs
-Empangeni	3cf
-Empaque Tarriba	3cn
+Empalme	3cnŜ
+Empalme Escobedo	3cnŜ
+Empalme Olmos	3csƈ
+Empangeni	3cfƍ
+Empaque Tarriba	3cnŜ
 Empédocles	2mv
-Empedrado	3cs
-Emperador	3ce
+Empedrado	3csĉ
+Emperador	3ceī
 Torre Espacio|Emperador Castellana Tower	2ABT
 Catedral Emperatriz de Santa Elena|Emperatriz de Santa Elena	3g
 Empereur Island|Empereur	3i
@@ -370,11 +363,11 @@ Emperor's bridge|Emperor's	3Bo
 Emperor Shōwa Memorial Museum|Emperor Shōwa Memorial	3u
 Emperor's Rooms	3k
 Emperor William Tower	3T
-Empersdorf	3ce
-Empfingen	3ce
-Empingham	3ce
+Empersdorf	3ceĊ
+Empfingen	3ceĤ
+Empingham	3ceİ
 Empire F.C.|Empire	3t
-Empire	3cn
+Empire	3cnƇƓ
 MV Empire Abercorn|Empire Abercorn	3N
 SS Empire Addison|Empire Addison	3N
 SS Empire Admiral|Empire Admiral	3N
@@ -434,20 +427,20 @@ Empire State Aerosciences Museum|Empire State Aerosciences	3u
 Empire State V	3N
 Empire Tower	3ABT
 Empire Windrush	3N
-Empoli Football Club|Empoli FC|Empoli	1Ot
-Empoli	3ce
-Empoli FC Youth Sector	3Ot
+Empoli Football Club|Empoli FC|Empoli	1OtĂ
+Empoli	3ceł
+Empoli FC Youth Sector	3OtĂ
 Empoli Ladies FBC	3t
-Émponas	3ce
-Emporeío	3ce
+Émponas	3ceĵ
+Emporeío	3ceĵ
 USS Emporia|Emporia	3N
-Emporia	3cn
+Emporia	3cnƇƴ
 Emporia State University|Emporia State	3U
-Empório	3ce
+Empório	3ceĵ
 The Emporium	3M
-Emporium	3cn
+Emporium	3cnƇƯ
 Emporté	3N
-Club Empresa Minera Huanuni|Empresa Minera Huanuni	3t
+Club Empresa Minera Huanuni|Empresa Minera Huanuni	3tĀ
 Empresas Copec	3M
 MS Empress|Empress	3N
 HMS Empress|Empress	3N
@@ -480,34 +473,34 @@ SS Empress Queen|Empress Queen	3N
 Empress State Building	3ABT
 Empson River|Empson	3r
 Mount Empung|Empung	3mv
-Empuriabrava	3ce
+Empuriabrava	3ceī
 Emra River|Emra	3r
 Emrespor	3t
 Rio Ems|Ems	1r
 Ems	2N
 Emsbach	3r
-Emsbüren	3ce
+Emsbüren	3ceĤ
 Emscher	2r
 Emscherbrücke Lindberghstraße	3o
 Emschertal-Museum	3u
-Emsdetten	3ce
+Emsdetten	3ceĤ
 Emsdettener Mühlenbach	3r
 Emse	3r
 Emsger	3i
 Emsi	3M
 Emskaer	3i
-Emskirchen	3ce
+Emskirchen	3ceĤ
 Emskirchen Viaduct	3o
 Emsland Moormuseum	3u
 Emsmoon|IMO 9213894	3N
 MV Emsstrom|Emsstrom	3N
-Emst	3ce
+Emst	3ceţ
 Igreja em Steinhof|Kirche am Steinhof|em Steinhof	2Bg
-Emstek	3ce
-Emsworth	3cen
+Emstek	3ceĤ
+Emsworth	3cenİƇƯ
 EMTÉ	3M
-Emtinghausen	3ce
-Emtmannsberg	3ce
+Emtinghausen	3ceĤ
+Emtmannsberg	3ceĤ
 Emtorigol	3r
 Emtorpeteyogan	3r
 Emtorpogol-Yogan	3r
@@ -518,8 +511,8 @@ Mount Emu Creek|Emu Creek	3r
 Emuer	3r
 Emulation	3Ot
 HMS Emulous|Emulous	3N
-Emuoha	3cf
-Emu Park	3c
+Emuoha	3cfš
+Emu Park	3cċ
 Castelo e Muralhas de Castelo Branco|Castle of Castelo Branco|e Muralhas de Castelo Branco	3Bk
 Emure-Ekiti	3cf
 Emu River	3r

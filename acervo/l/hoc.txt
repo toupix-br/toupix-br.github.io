@@ -1,6 +1,6 @@
-Hocaba	3cn
-Hocalar	3ac
-Hoceni	3ce
+Hocaba	3cnŜ
+Hocalar	3acƃ
+Hoceni	3ceŰ
 Hochalmkreuz	3m
 Hochalmspitze	2m
 Hochalp	3m
@@ -13,7 +13,7 @@ Höchänzi	3m
 Hocharn	3m
 Hochbärneck	3m
 Hochbehälter Wintersheim	3T
-Hochberg	2cem
+Hochberg	2cemĤ
 Hochblanken	3m
 Hochblaser	3m
 Hochblassen	3m
@@ -25,11 +25,11 @@ Hochbruckenberg	3m
 Hochbuchberg	3m
 Hochbunker Boschetsrieder Straße	3T
 Hochburg	3Bk
-Hochburg-Ach	3ce
-Hochdonn	3ce
+Hochburg-Ach	3ceĊ
+Hochdonn	3ceĤ
 Hochdonn High Bridge|Hochdonn High	3Bo
-Hochdorf	2ce
-Hochdorf-Assenheim	3ce
+Hochdorf	2ceĚĤ
+Hochdorf-Assenheim	3ceĤ
 Hochdorf Chieftain's Grave	2Bu
 Hoch Ducan	3m
 Hoche	3N
@@ -39,17 +39,17 @@ Hocheisspitze	3m
 Arquipélago de Hochelaga|Hochelaga Archipelago|Hochelaga	2i
 HMCS Hochelaga|Hochelaga	3N
 Höchenberg|Hechenberg	3m
-Höchenschwand	3ce
+Höchenschwand	3ceĤ
 Hocheppan Castle|Hocheppan	3Bk
 Höcherberg	3m
 Hochfall im Moosbachtal	3C
 Hochfeiler	2m
 Hochfeind	3m
-Hochfelden	3ce
+Hochfelden	3ceĚĮ
 Hochfelln	3m
 Hochfernerspitze	3m
 Hochficht	3m
-Hochfilzen	3ce
+Hochfilzen	3ceĊ
 Hochfinsler	3m
 Hochfirst	3m
 Hochfirst Tower	3BT
@@ -80,8 +80,8 @@ Hochhaus Uptown München	3ABT
 Hochhaus zur Palme	3AT
 Hochheide	3m
 Hochheideturm	3BT
-Höchheim	3ce
-Hochheim am Main	3ce
+Höchheim	3ceĤ
+Hochheim am Main	3ceĤ
 Hochhirn	3m
 Höch Hirschberg	3m
 Hoch Horefellistock	3m
@@ -100,13 +100,8 @@ Ho Chi Minh City Museum of History	3Bu
 Ho Chi Minh City Open University|Ho Chi Minh City Open	3U
 Hồ Chí Minh City Police FC|Hồ Chí Minh City Police	3t
 Ho Chi Minh City University of Culture	3U
-Universidade de Economia e Direito da Cidade de Ho Chi Minh|Ho Chi Minh City University of Economics and Law|Economia e Direito da Cidade de Ho Chi Minh	3U
 Ho Chi Minh City University of Law	3U
-Ho Chi Minh City University of Physical Education and Sports	3U
 Ho Chi Minh City University of Science	3U
-Ho Chi Minh City University of Technology	3U
-Ho Chi Minh City University of Technology and Engineering	3U
-Ho Chi Minh City University of Transportation	3U
 Ho Chi Minh City Youth FC|Ho Chi Minh City Youth	3t
 Ho Chi Minh National Academy of Politics	3U
 Ho Chi Minh University of Education	3U
@@ -120,14 +115,14 @@ Hochkeil	3m
 Hochkelberg	3mv
 Hochkessel	3m
 Hochkesselkopf	3m
-Hochkirch	3ce
+Hochkirch	3ceĤ
 Hochkogel	3m
 Hochkopf	3m
 Hochkreuz	3m
 Hochkünzelspitze	3m
 Hochlantsch	3m
 Hochleitenspitze	3m
-Hochleithen	3ce
+Hochleithen	3ceĊ
 Hochlichtspitze	3m
 Mount Hochlin|Hochlin	3m
 Hochmaderer	3m
@@ -159,41 +154,30 @@ Hochschlag	3m
 Hochschlegel	3m
 Hochschober	3m
 Hochschule Anhalt	3U
-Hochschule Bielefeld - University of Applied Sciences and Arts	3U
 Bremen University of Applied Sciences|Hochschule Bremen	3U
 Hochschule der bildenden Künste Essen	3U
 Hochschule der Deutschen Bundesbank	3U
 Stuttgart Media University|Hochschule der Medien|Stuttgart Media	3U
-Hochschule der Polizei des Landes Brandenburg	3U
 Hochschule Düsseldorf	3U
 Hochschule Emden / Leer	3U
 Flensburg University of Applied Sciences|Hochschule Flensburg	3U
-Hochschule Fresenius University of Applied Sciences	3U
 Hochschule für angewandtes Management|University of Applied Management	3U
 Braunschweig University of Art|Hochschule für Bildende Künste Braunschweig	3U
 Hochschule für bildende Künste Hamburg	3U
-Hochschule für evangelische Kirchenmusik Bayreuth	3U
 University of Television and Film Munich|Hochschule für Fernsehen und Film München	3U
 Hochschule für Gesellschaftsgestaltung	3U
 Hochschule für Gestaltung Offenbach	3U
-Hochschule für Gestaltung Schwäbisch Gmünd	3U
-Hochschule für Katholische Kirchenmusik und Musikpädagogik Regensburg	3U
-Hochschule für Kirchenmusik der Evangelischen Kirche von Westfalen	3U
 Hochschule für Kirchenmusik Heidelberg	3U
 University of the Arts Bremen|Hochschule für Künste Bremen	3U
-Hochschule für Musik Carl Maria von Weber	3U
 Hochschule für Musik Detmold	3U
 Hochschule für Musik Franz Liszt Weimar	3U
 Hochschule für Musik Freiburg	3U
 Hanns Eisler Music School Berlin|Hochschule für Musik Hanns Eisler Berlin	2U
 Hochschule für Musik Karlsruhe	3U
 Hochschule für Musik Mainz	3U
-Hanover University of Music, Drama and Media|Hochschule für Musik, Theater und Medien Hannover	3U
 Hochschule für Musik und Tanz Köln	3U
 Hochschule für Musik Würzburg	3U
-Eberswalde University for Sustainable Development|Hochschule für nachhaltige Entwicklung Eberswalde	3U
 Hochschule für Politik München	3U
-Hochschule für Polizei und öffentliche Verwaltung Nordrhein-Westfalen	3U
 Hochschule für Telekommunikation Leipzig	3U
 Furtwangen University|Hochschule Furtwangen|Furtwangen	3U
 Hochschule Geisenheim University|Hochschule Geisenheim	3U
@@ -216,19 +200,19 @@ Hochseiler	3m
 Hochsimmer	3mv
 Hochsimmer Tower	3BT
 Hochsolling-Tower	3T
-Hochspeyer	3ce
+Hochspeyer	3ceĤ
 Hochspeyerbach	3r
 FC Höchst|Höchst	3Ot
-Höchst	3ce
+Höchst	3ceĊ
 Hochstadel	3m
 Hochstadl	3m
-Hochstadt	3ce
-Hochstadt am Main	3ce
-Höchstadt an der Aisch	3ce
-Höchstädt an der Donau	3ce
-Höchstädt bei Thiersheim	3ce
+Hochstadt	3ceĤ
+Hochstadt am Main	3ceĤ
+Höchstadt an der Aisch	3ceĤ
+Höchstädt an der Donau	3ceĤ
+Höchstädt bei Thiersheim	3ceĤ
 Hochstaff	3m
-Hochstatt	3ce
+Hochstatt	3ceĮ
 Hochstaufen	3m
 Höchstein	1mv
 Hochsteinchen	3m
@@ -237,9 +221,9 @@ Hochstein Ridge	3m
 Hochsteller	3m
 Höchsten	3m
 Höchster	3m
-Hochstetten-Dhaun	3ce
+Hochstetten-Dhaun	3ceĤ
 Hochstetter Peak|Hochstetter	3m
-Höchst im Odenwald	3ce
+Höchst im Odenwald	3ceĤ
 Hochstollen	3m
 Hochstraße Elbmarsch	3Bo
 Hochstraße Lenneberg	3o
@@ -252,7 +236,7 @@ Hochtennspitze	3m
 Hochthürmerberg	3m
 Hochtor	2m
 Hochtörl	3m
-Hochtregist	3ce
+Hochtregist	3ceĊ
 Hochtrötsch	3m
 Höch Turm	2Tm
 Hochvernaglwand	3m
@@ -263,40 +247,40 @@ Hochwacht Observation tower	3T
 Hochwachtturm	3T
 Hochwacht Wildensbuch Observation Tower	3T
 Hochwaidkopf	3m
-Hochwald	3cem
+Hochwald	3cemĚ
 Hochwand	3m
 Hochwang	3m
 Hochwart	2m
 Hochwilde	3m
 Hochwildstelle	3m
 Schächentaler Windgällen|Höch Windgällen	3m
-Hochwolkersdorf	3ce
+Hochwolkersdorf	3ceĊ
 Hochwurzen	3m
 Hochzeiger	3m
 Hochzeitshaus Fritzlar	3u
 Hochzeitsturm	3BT
 Hochzellberg	3m
 Hochzinödl	3m
-Hoçisht	3ce
-Hociungi	3ce
+Hoçisht	3ceĆ
+Hociungi	3ceŰ
 Höckelsburg	3k
 Hockelstuerm	3BT
 Hocken Collections	3Bu
-Höckendorf	3ce
-Hockenheim	3ce
+Höckendorf	3ceĤ
+Hockenheim	3ceĤ
 Hockenheimring Motor-Sport-Museum	3u
 Hockenhorn	2m
-Hockessin	3cn
+Hockessin	3cnƇ
 Hocking River|Hocking	3r
 USS Hocking|Hocking	3N
-Hockinson	3cn
+Hockinson	3cnƇƵ
 Höcklerbrücke	3o
-Hockley Heath	3ce
+Hockley Heath	3ceİ
 Hockley Railway Viaduct	3o
-Hockliffe	3ce
-Hockwold cum Wilton	3ce
+Hockliffe	3ceİ
+Hockwold cum Wilton	3ceİ
 Hocmard	3r
-Hóc Môn	3ac
+Hóc Môn	3acƋ
 Hoċokata Ti	3u
-Hoctun	3cn
+Hoctun	3cnŜ
 Hoczewka	3r

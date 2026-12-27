@@ -6,7 +6,6 @@ Museo Adolfo Suárez y la Transición	3Bu
 Museu Aeronáutico de Montevidéu|Museo Aeronáutico de la Fuerza Aérea Uruguaya|Aeronáutico de Montevidéu	3Bu
 Museo africano	3u
 Museo Agostino Pepoli	3Bu
-Museo Agrícola y Etnográfico de Autilla del Pino	3u
 Museo Aguilar y Eslava	3u
 Museo Alberto Arvelo Torrealba	3u
 Museu Alejandro Otero|Museo Alejandro Otero|Alejandro Otero	3Bu
@@ -18,28 +17,21 @@ Museo Amazónico	3u
 Museo Ampelográfico de El Encín	3u
 Museo anatomico Leonetto Comparini	3u
 Museo Ángel Mateos	3u
-Museo Ángel Orensanz y Artes del Serrablo	3Bu
 Museo Antinum	3u
 Museu Antoniano|Museo antoniano|Antoniano	3u
 Museo Antonio Campillo	3Bu
-Museo Antropologico y de Arte Contemporaneo	3Bu
 Museo Aquagraria	3u
 Museo archeologico	2Bu
 Museo archeologico al teatro romano	3Bu
 Museo Archeologico Civico	3u
-Museo archeologico comunale Ferruccio Barreca	3u
 Museo archeologico del Canavese	3u
 Museo Archeologico del Chianti	3Bu
 Museo archeologico della Badia	3u
-Museo archeologico della Fondazione De Palo-Ungaro	3u
 Museo archeologico dell'Agro atellano	3u
 Museo Archeologico dell'Agro Falisco	3Bu
 Museo archeologico dell'agro nocerino	3u
 Museo Archeologico dell'alto Mantovano	3u
-Museo archeologico dell'Altopiano dei Sette Comuni	3Bu
-Museo Archeologico della Media Valle del Sele	3u
 Museo archeologico della Val Tidone	3u
-Museo archeologico del territorio di Suasa	3u
 Museo archeologico di Artimino	3Bu
 Museo Archeologico di Calatia	3u
 Museo archeologico di Caltanissetta	3u
@@ -51,11 +43,9 @@ Museo Archeologico di Monasterace	3Bu
 Museo archeologico di Monteriggioni	3u
 Museo archeologico di Palazzo Cappellani	3u
 Museo archeologico di Portus Scabris	3Bu
-Museo archeologico di Santa Maria dei Raccomandati	3u
 Museo archeologico di Santa Scolastica	3Bu
 Museo archeologico di Terni	3Bu
 Museo archeologico di Vasto	3u
-Museo archeologico e d'arte della Maremma	3Bu
 Museo archeologico e della collegiata	3u
 Museo archeologico etrusco De Feis	3u
 Museo archeologico Giovio	3u
@@ -64,35 +54,26 @@ Museo Archeologico Ibleo	3Bu
 Museo archeologico Isidoro Falchi	3Bu
 Museo archeologico Metauros	3u
 Museo Archeologico Nazionale	2Bu
-Museo archeologico nazionale della Basilicata|Museo Archeologico Nazionale della Basilicata «Dinu Adameșteanu»	3u
-Museo archeologico nazionale della Valle del Sarno	3u
 Museu Arqueológico Nacional da Úmbria|Museo archeologico nazionale dell'Umbria|Arqueológico Nacional da Úmbria	3Bu
 Museo archeologico nazionale di Adria	3u
 Museo Archeologico Nazionale di Altino	3Bu
-Museo archeologico nazionale di Castiglioncello	3Bu
 Museo Archeologico Nazionale di Formia	3u
-Museo archeologico nazionale di Manfredonia	3u
 Museo archeologico nazionale di Nuoro	3Bu
 Museu Arqueológico Nacional de Orvieto|Museo archeologico nazionale di Orvieto|Arqueológico Nacional de Orvieto	3Bu
 Museo archeologico nazionale di Parma	3Bu
 Museo archeologico nazionale di Siena	3u
-Museo archeologico nazionale di Sperlonga	3u
 Museo archeologico nazionale di Venosa	3Bu
 Museo archeologico nazionale di Verona	3u
 Museo Archeologico Nazionale di Vulci	3Bu
-Museo Archeologico Nazionale G. Carettoni di Cassino	3u
 Museo archeologico nazionale Jatta	3Bu
 Museo Archeologico Nazionale, Venice	3Bu
 Museo archeologico oliveriano	3Bu
 Museo Archeologico Ostiense	3Bu
 Museo archeologico provinciale	3u
-Museo archeologico provinciale della Lucania occ	3u
-Museo archeologico provinciale di Salerno	3u
 Museo Archeologico Regionale	3Bu
 Museo archeologico regionale di Kamarina	3Bu
 Museo archeologico regionale eoliano	3Bu
 Museu Arqueológico Regional de Siracusa|Museo archeologico regionale Paolo Orsi|Arqueológico Regional de Siracusa	3Bu
-Museo archeologico regionale Pietro Griffo	3Bu
 Museo Archeologico Virtuale di Narce|Virtual Archaeological Museum of Narce	3u
 Museo Archivo de la Fotografía	3Bu
 Museu-Arxiu Doctor Pere Virgili|Museo-Archivo Doctor Pere Virgili	3Bu
@@ -109,43 +90,31 @@ Museo Arqueológico de Campeche	3u
 Museo Arqueológico de Córdoba	3Bu
 Museo Arqueológico de Espera	3u
 Museo Arqueológico de Fuerteventura	3u
-Museo Arqueológico de Guardamar del Segura	3u
 Museu Arqueológico de Ibiza e Formentera|Museo Arqueológico de Ibiza y Formentera|Arqueológico de Ibiza e Formentera	3Bu
 Museu Arqueológico de La Gomera|Museo Arqueológico de La Gomera|Arqueológico de La Gomera	3Bu
 Museo Arqueológico de La Unión	3u
 Museo Arqueológico de Linares	3ku
 Museo Arqueológico de Mazatlán	3u
 Museo Arqueológico de Medina Sidonia	3u
-Museo Arqueológico de Puerto Vallarta Cuale	3u
 Museo Arqueológico de Santiago	3Bu
 Museo Arqueológico de Úbeda	3u
 Museo Arqueológico de Yecla	3u
-Museo Arqueológico Etnológico Gratiniano Baches	3u
 Museo Arqueológico Julio Cesar Cubillos	3u
 Museo arqueológico La Merced	3u
 Museo Arqueológico, La Serena	3Bu
 Museo Arqueológico ''Los Baños''	3u
-Museo Arqueológico Municipal de Cartagena	3Bu
-Museo Arqueológico Municipal de Crevillente	3Bu
-Museo Arqueológico Municipal de El Puerto de Santa María	3Bu
 Museo Arqueológico Municipal de Jerez	3Bu
-Museo Arqueológico Municipal Santiago Cano y Consuelo Torrión	3Bu
-Museo Arqueológico-Paleontológico de Rojales	3Bu
 Museo Arqueológico Provincial de Ourense	3Bu
 Museo Arqueológico y Antropológico de San Miguel d…|Museo Arqueológico San Miguel de Azapa	3Bu
 Museo Arqueológico Weilbauer	3u
 Museo Arqueológico y Etnológico de Granada|Archaeological Museum of Granada	3Bu
-Museo Arqueológico y Etnológico de Lucena	3u
-Museo Arqueológico y Paleontológico de la Comunidad de Madrid	3Bu
 Museo Arqueolóxico e Histórico	3Bu
 Museo arte contemporanea Sicilia	3u
 Museo arte Gallarate|Gallarate Art Museum|Gallarate Art	3Bu
-Museo Arte Moderna Informazione e della Fotografia	3u
 Museo Artequin	3Bu
 Museo Artequin Viña del Mar	3Bu
 Museo Arte, Storia e Territorio	3u
 Museo arte tempo	3u
-Museo artistico industriale 'Filippo Palizzi'	3Bu
 Museo Arturo Michelena de Caracas	3u
 Museo Baltasar Lobo	3u
 Museo Bardini	3Bu
@@ -154,7 +123,6 @@ Museo Bellapart	3Bu
 Museo Bellini	3Bu
 Museo Belliniano	3u
 Museo Bello	3u
-Museo benedettino nonantolano e diocesano d'arte sacra	3u
 Museu Bíblic Tarraconense|Museo Bíblico Tarraconense|Bíblic Tarraconense	3u
 Museo-Biblioteca Gabriela Mistral	3u
 Museo Biscari	3u
@@ -189,13 +157,10 @@ Museo Casa de las Bolas	3u
 Museo Casa del Risco	3Bu
 Museo Casa de Moneda	3Bu
 Museo casa Don Bosco	3u
-Museo Casa Estudio Diego Rivera y Frida Kahlo	3Bu
 Museo Casa Ibáñez	3u
 Museo Casa Juárez	3Bu
 Calixto García's birthplace museum|Museo casa natal de Calixto García|Calixto García's birthplace	3u
-Museo Casa Natal del Marqués de Sargadelos	3u
 Museo-casa natale di Giacomo Puccini	3u
-Museo Casa Natale di Michelangelo Buonarroti	3Bu
 Museo Casa Orduña	3u
 Museo Casa Pezzolla|Museo del Territorio Casa Pezzolla	3u
 Museo Casa Redonda de Chihuahua	3u
@@ -209,7 +174,6 @@ Museo Catedralicio de Ourense	3Bu
 Museo Catedralicio de Zamora	3u
 Museo Catedralicio Diocesano de León	3u
 Museo Centrale del Risorgimento	3u
-Museo Centro Cultural de las Telecomunicaciones	3u
 Museo Centro Gaiás	3u
 Museo Chiaramonti	3Bu
 Museo Chierici di Paletnologia	3u
@@ -220,29 +184,16 @@ Museu Cívico Ala Ponzone|Museo Civico Ala Ponzone|Cívico Ala Ponzone	3Bu
 Museo civico Antonino Olmo	3Bu
 Museo civico Antonio Eugenio Baruffaldi	3u
 Museo civico archeologico	2Bu
-Museo Civico Archeologico 'Antonio De Nino'	3Bu
 Museo civico archeologico Cesare Cellini	3u
-museo civico archeologico della città romana di Suasa	3u
-Museo civico archeologico della Linguella	3u
 Museo Civico Archeologico delle Acque	3Bu
-Museo civico archeologico di Cologna Veneta	3u
-Museo civico archeologico di Jesi e del territorio	3u
-Museo civico archeologico di Magliano Sabina	3Bu
 Museo civico archeologico di Pitigliano	3Bu
 Museo civico archeologico di Sarteano	3Bu
-Museo civico archeologico di Villa Mirabello	3Bu
-Museo Civico Archeologico 'Francesco Savini'	3Bu
 Museo civico archeologico Monte Rinaldo	3u
-Museo civico archeologico of Monterubbiano	3u
 Museo civico archeologico Ugo Granafei	3u
-Museo Civico Aufidenate 'Antonio De Nino'	3Bu
 Museo Civico, Bevagna	3u
 Museo Civico d'Arte Antica	3Bu
-Museo civico d'arte contemporanea - Pinacoteca Cascella	3u
 Museo civico d'arte di Pordenone	3u
-Museo civico d'arte siamese Stefano Cardu	3u
 Museo civico della città di Naro	3u
-Museo civico della Filigrana Pietro Carlo Bosio	3u
 Museo civico della Laguna Sud	3u
 Museo civico del marmo di Carrara	3Bu
 Museo civico di archeologia ligure	3Bu
@@ -264,9 +215,7 @@ Museo civico di Palazzo Santi	3u
 Museo civico di Rovereto	3u
 Museo Civico di Sansepolcro	3Bu
 Museo civico di scienze naturali	3u
-Museo civico di scienze naturali e archeologia della Valdinievole	3u
 Museu Cívico de História Natural de Milão|Museo Civico di Storia Naturale di Milano|Cívico de História Natural de Milão	2Bku
-Museo Civico di Storia Naturale di Trieste	3Bu
 Museo civico di Treviglio	3u
 Museo civico di Velletri	3u
 Museo Civico di Zoologia	3Bu
@@ -274,9 +223,7 @@ Museo civico Duilio Cambellotti	3u
 Museo civico e archeologico	3u
 Museo Civico e della Ceramica	3Bu
 Museo Civico e della Mail Art	3u
-Museo civico e diocesano di arte sacra di San Galgano	3u
 Museo Civico e Foro Romano	3u
-Museo civico etrusco romano Prof. G. Bianchini di Trevignano Romano	3u
 Museo Civico - Ex Carcere Borbonico	3Bu
 Museo civico Floriano Bodini	3u
 Museo Civico Giovanni Fattori	3Bu
@@ -286,8 +233,6 @@ Museo Civico Navale	3u
 Museo Civico Nicola Barbato	3Bu
 Museo Civico Nòssi Ràis	3u
 Museo Civico Ornitologico	3u
-Museo civico per la preistoria del monte Cetona	3u
-Museo Civico Pietro Micca e dell'assedio di Torino	3u
 Museo Civico Polironiano	3u
 Museo Civico San Domenico	3Bu
 Museo civico Ubaldo Formentini	3u
@@ -302,7 +247,6 @@ Museo Colonial Alemán de Frutillar	3Bu
 Museo Comarcal de Berga	3u
 Museo Comarcal de L'Horta Sud	3Bu
 Museo comunale d'arte moderna	3u
-Museo comunale dell'Alta Valmarecchia toscana	3u
 Museo Contisuyo	3u
 Museo Corralito de Villa Montes	3u
 Museu Correr|Museo Correr|Correr	2Bu
@@ -317,13 +261,10 @@ Darder Museum|Museo Darder|Darder	3Bu
 Museo d'arte	3u
 Museo d'Arte Adria e Delta	3u
 Museo d'Arte Antica	3Bu
-Museo d'arte contemporanea del castello di Rivoli	3Bu
 Museo d'arte contemporanea di Gibellina	3u
 Museo d'arte della fondazione Pagliara	3Bu
 Museo d'arte di Palazzo Gavotti	3u
 Museo d'Arte e Scienza	3Bu
-Museo d'arte moderna e contemporanea di Trento e Rovereto|Museum of Modern and Contemporary Art of Trento and Rovereto	3Bu
-Museo d'arte moderna e contemporanea Filippo de	3u
 museum of religious art|Museo d'arte sacra	2u
 Museo d'arte sacra	3u
 Museo d'Arte Sacra della Marsica	3Bu
@@ -348,31 +289,21 @@ Museo de Antropología de Xalapa	3Bu
 Museo de Anzoátegui	3u
 Museo de Armería de Álava	3Bu
 Museo de Arqueología de Álava	3Bku
-Museo de Arqueología Subacuática Fuerte de San José el Alto	3u
 Museo de Arqueología y Antropología	3Bu
-Museo de Arqueología y Etnología de Segorbe	3u
-Museo de Arquitectura Maya Baluarte de la Soledad	3u
 Museo de Arte Abstracto Español	3Bu
 Museo de Arte Acarigua-Araure	3u
 Museo de Arte Antonio Paredes Candia	3Bu
-Museo de arte bizantino del monasterio de la Trinidad	3u
 Museo de Arte Contemporáneo	3Bu
-Museo de Arte Contemporáneo Alfredo Zalce	3u
-Museo de Arte Contemporáneo Ateneo de Yucatán	3u
 Museo de Arte Contemporáneo Buenos Aires	3Bu
-Museo de Arte Contemporáneo de Castilla y León	3Bu
 Museo de Arte Contemporáneo de Monterrey	3Bu
 Museo de Arte Contemporáneo de Pego	3Bu
 Museo de Arte Contemporáneo de Salta	3u
 Museo de Arte Contemporáneo de Traiguén	3u
-Museo de Arte Contemporáneo Esteban Vicente	3u
-Museo de Arte Contemporáneo José María Moreno Galván	3u
 Museo de Arte Contemporáneo Valdivia	3Bu
 Museo de Arte de Almería	3Bu
 Museo de Arte de Baja California Sur	3u
 Museo de Arte de Coro	3u
 Museo de Arte de El Salvador	3Bu
-Museo de Arte de la Universidad Nacional Mayor de San Marcos	3Bu
 Lima Art Museum|Museo de Arte de Lima|Lima Art	3Bu
 Museo de Arte del Tolima	3Bu
 Museo de Arte de Matanzas	3Bu
@@ -388,15 +319,12 @@ Museo de Arte Moderno de México|Museo de Arte Moderno	3Bu
 Museo de Arte Moderno	3Bu
 Museo de Arte Moderno Chiloé	3u
 Museo de Arte Moderno de Barranquilla	3u
-Museo de Arte Moderno y Contemporáneo de Santander y Cantabria	3Bu
 Museo de Arte Popular Americano	3Bu
 Museo de Arte Precolombino Cusco	3Bu
 Museo de Arte Religioso de Santa Mónica	3u
-Museo de Arte Sacro El Tesoro de la Concepción, La Orotava	3u
 Museo de Arte Sagrado|Museo de la Catedral Metropolitana de Santiago	3Bu
 Museo de Artes Decorativas	3u
 Museo de Artes Visuales	3u
-Museo de Artes y Costumbres Populares de Begíjar	3u
 Museo de Arte Virreinal de Taxco	3u
 Museo de Arte y Artesanía de Linares	3u
 Museo de Art Nouveau y Art Déco	3Bu
@@ -424,10 +352,7 @@ Museo de Cera Veracruz	3u
 Museo de Cetáceos de Canarias	3u
 Museo de Charrería	3Bu
 Museo de Chiclana	3u
-Museo de Ciencias del Instituto Padre Suárez de Granada	3u
 Museo de Ciencias Naturales de Álava	3Bu
-Museo de Ciencias Naturales de la Universidad de Zaragoza	3Bu
-Museo de Ciencias Naturales Gesué Pedro Noseda	3u
 Museo de Ciencias Naturales La Salle	3Bu
 Museo de Ciencia y Tecnología	3u
 Museo de Ciencia y Tecnología de Chiapas	3u
@@ -436,16 +361,11 @@ Museo de Ciudad Real	3Bu
 Museo de Colchagua	3u
 Museu do Colo-Colo|Museo de Colo-Colo|Colo-Colo	3Bu
 Museo de Covadonga	3Bu
-Museo de Creencias y Religiosidad Popular del Pirineo Central	3u
 Museo de Cuenca	3u
 Museo de Cultura Popular	3Bu
 Museu de Cultures del Món|Museo de Culturas del Món|Cultures del Món	3u
-Museo de Culturas Populares e Indígenas de Sonora	3u
 Museo de El Bierzo	3Bu
 Museo de escola de Svartbäcken|Svartbäcken School Museum|Svartbäcken School	3u
-Museo de Escultura al Aire Libre de Alcalá de Henares	3Bu
-Museo de Escultura al Aire Libre de La Castellana	3Bu
-Museo de Escultura en Vidrio Javier Gómez	3u
 Museo de Esculturas Luis Perlotti	3u
 Museo de Filatelia de Oaxaca	3Bu
 Museo de Geología	3Bu
@@ -459,21 +379,13 @@ Museo de Guadalajara	3Bu
 Museo de Historia de Arévalo|Arévalo History Museum|Arévalo History	3Bu
 Museo de Historia de Borriol	3u
 Museo de Historia de Girona	3Bu
-Museo de Historia de la Automoción de Salamanca	3Bu
 Museo de Historia de la Ciudad	3u
 Museo de Historia del Arte	3Bu
 Museo de Historia de la Villa	3u
 Museo de Historia de los Judíos	3Bu
 Museo de Historia de Santa Cruz	3u
-Museo de Historia de Tabasco Casa de los Azulejos	3u
 Museo de Historia Natural de El Salvador	3Bu
 Museo de Historia Natural de Valparaíso	3Bu
-Museo de Historia Natural Dr. Carlos Torres de la Llosa	3u
-Museo de Historia Natural e Histórico de San Antonio	3u
-Museo de Historia Natural Noel Kempff Mercado	3u
-Museo de Historia y Antropología de Cholula	3Bu
-Museo de Historia y Antropología de Tenerife	3u
-Museo dei bronzi dorati e della città di Pergola	3u
 Museo dei campionissimi	3Bu
 Museo dei Cappuccini	3Bu
 Museo dei cuochi	3u
@@ -481,20 +393,16 @@ Museum of Ideas and Inventions|Museo de Ideas e Inventos	3Bu
 Museo dei Fori Imperiali	3u
 Museo dei Fossili di Bolca	3u
 Museo dei Grandi Fiumi	3u
-Museo de Informática de la República Argentina	3u
 Museo de Intramuros	3Bgu
 Museo dei pupi	3u
 Museo dei Tasso e della storia postale	3u
 Museo dei viaggiatori in Sicilia	3u
-Museo de la Academia de Caballería de Valladolid	3u
 Museu da Alhambra|Museo de la Alhambra	3Bu
 Museo de la Arquitectura Ponceña	3u
 Museo de la Automoción de Lérida	3u
-Museo de la Canción Yucateca Asociación Civil	3Bu
 Museo de la Cárcel Real de Coria	3u
 Ernesto de la Cárcova Museum|Museo de la Cárcova|Ernesto de la Cárcova	3Bu
 Museo de la carpintería y fragua	3u
-Museo de la Casa de Luis Alberto de Herrera	3Bu
 Museo de la Catedral de Murcia	3u
 Museo de la Ciudad	3Bu
 Museo de la Ciudad de Antequera	3u
@@ -503,11 +411,9 @@ Museo de la Ciudad de Cuernavaca	3u
 Museo de la Ciudad de Murcia	3u
 Museo de la Ciudad de Querétaro	3u
 Museo de la Ciudad de Torrejón de Ardoz	3u
-Museo de la Educación de la Universidad de La Laguna	3u
 Museo de la Educación Gabriela Mistral	3u
 Museo de la Electricidad	3u
 Museo de la Energía	3u
-Museo de la Exploración Rudolph Amandus Philippi	3Bu
 Museo de la Farmacia Militar	3Bu
 Museo de la Fauna Salvaje	3u
 Museu Militar da Força Armada de El Salvador|Museo de la Fuerza Armada de El Salvador|Militar da Força Armada de El Salvador	3Bu
@@ -516,19 +422,15 @@ Museo del Agrarismo Mexicano	3u
 Museo de la Guerra del Pacífico	3Bu
 Museo del Ahorro	3u
 Museo de la Iglesia de Oviedo	3Bu
-Museo de la Independencia Casa del Florero	3Bu
 Museo de la Inquisición y del Congreso	3Bu
 museo de la Insurgencia	3u
 Museo del Aire	3Bu
-Museo de la Laca and the Santo Domingo monastery	3Bu
 Museo del Algodón y Lienzo de la Tierra	3u
 Museo de La Ligua	3u
 Museo de la Madera de Caso	3u
 Museu de la Marina|Museo de la Marina|la Marina	3Bu
 Museo de la Memoria	3Bu
 Museu da Memória|Museo de la Memoria	3Bu
-Museo de la Memoria de San Martín del Rey Aurelio	3u
-Museo de la Minería y el Carbonífero de Puertollano	3u
 Museu de la Moto de Bassella|Museo de la Moto de Bassella|la Moto de Bassella	3u
 Museo de la Movilidad y las Identidades	3Bu
 Museo de la Mujer	3Bu
@@ -550,15 +452,12 @@ Museo de la Romanización	3Bu
 Museo de las Artes Populares de Jalisco	3u
 Museo de las Brujas	3u
 Museo de las Casas Reales	3Bu
-Museo de las Ciencias de Castilla-La Mancha	3u
 Museo de las Cortes de Cádiz	3Bu
 Museo de las Culturas Aborígenes	3u
 Museo de las Culturas del Norte	3u
-Museo de la Secretaría de Hacienda y Crédito Público	3Bu
 Museo de la Semana Santa Marinera	3Bu
 Museo de las Ferias	3u
 Museo de las Fiestas de la Reconquista	3u
-Museo de la Siderurgia y la Minería de Castilla y León	3u
 Museo de las Mariposas de Cataluña	3Bu
 Museo de la Solidaridad Salvador Allende	3Bu
 Museu de les Trementinaires|Museo de las Trementinaires|les Trementinaires	3u
@@ -570,7 +469,6 @@ Museo del Automóvil de Melilla	3Bu
 Museo del Autonomismo Puertorriqueño	3u
 Museo de la Uva y el Vino	3Bu
 Museo del Azulejo	3u
-Museo del Banco Central de Reserva del Perú	3Bu
 Museo del Banditismo	3Bu
 Museo del Bandolero	3Bu
 Museo del Barro	3Bu
@@ -580,12 +478,9 @@ Museo del Bigallo	3u
 Museo del Bijou	3Bu
 Museo del Bolso	3u
 Museo del Bonsái	3Bu
-Museo del Botijo de Toral de los Guzmanes	3u
 Museo del Botijo de Villena	3Bu
-Museo del brigantaggio e dell'Unità d'Italia	3u
 Museo del Calamar Gigante	3u
 Museo del Calcio	3Bu
-Museo del Cáñamo Roque Francisco Albert Lucas	3u
 Museo del Cántaro	3u
 Museo del Caracol	3u
 Museo del Carlismo de Estella	3u
@@ -597,7 +492,6 @@ Museo del Carro y Aperos de Labranza	3u
 Museo del Cassero	3u
 Museo del Cenacolo Vinciano	3u
 Museo del Cenedese	3u
-Museo del Centro Cultural Casa Horacio Quiroga	3Bu
 Museo del Chocolate de Astorga	3u
 Museo del ciclismo Gino Bartali	3Bu
 Museo del Ciclismo Madonna del Ghisallo|Cycling Museum of Lake Como	3Bu
@@ -607,8 +501,6 @@ Museo del Císter	3u
 Museo del Colle del Duomo	3u
 Museo del Comercio y la Industria	3u
 Museu do Concorde|Museo del Concorde	3Bu
-Museo del conservatorio di San Pietro a Majella	3Bu
-Museo del Convento de Santa Clara de Zafra	3u
 Coral Jewellery Museum|Museo del corallo|Coral Jewellery	3Bu
 Museu del Vidre|Museo del Cristal|del Vidre	3u
 Museo del Cristallo	3u
@@ -620,7 +512,6 @@ Museo del Duomo	3Bu
 Museo del Duomo-Cattedrale di Udine	3u
 Duomo di Milano Museum|Museo del Duomo di Milano|Duomo di Milano	3Bu
 Museo del Ejercito, Puebla	3u
-Museo del Ejército y Fuerza Aerea Mexicanos	3u
 Museo de León	3Bu
 Museo del Estanquillo	3Bu
 Museo del Estudio Jurídico	3u
@@ -642,7 +533,6 @@ Museo del Grabado Español Contemporáneo	3u
 Museo del Grano	3Bu
 Museo del Hombre Dominicano	3u
 Museo del Hombre y la Tecnología	3Bu
-Museo del Indio y del Gaucho Washington Escobar	3u
 Museum of Jade and Pre-Columbian Culture|Museo del Jade y de la Cultura Precolombina	3Bu
 Museo del Juguete Antiguo México	3u
 Museu da Basílica de Santa Maria delle Grazie|Museo della Basilica di Santa Maria delle Grazie|Basílica de Santa Maria delle Grazie	3u
@@ -655,7 +545,6 @@ Museo della carta|Paper Museum in Pescia	3Bu
 Museo della Casa alla Fasanese	3u
 Museo della casa contadina	3u
 Museo della Cattedrale	3u
-Museo dell'Accademia Ligustica di Belle Arti	3u
 Museo della centuriazione	3u
 Museo della Centuriazione Romana	3u
 Museo della ceramica	3u
@@ -665,12 +554,8 @@ Museo della Certosa	3u
 Museo dell'aceto balsamico tradizionale	3u
 Museu da Cidade|City Museum of Salvador|Museo della città	2Bu
 Museo della città di palazzo San Sebastiano|MACA - Mantova Collezioni Antiche	3Bu
-Museo della città e del territorio di Sepino	3u
 Museo della città romana di Claterna	3u
 Museo della civiltà contadina	3u
-Museo della civiltà contadina del Friuli imperiale	3u
-Museo della civiltà contadina e pastorale	3u
-Museo della civiltà contadina Valle dell'Aniene	3u
 Museo della civiltà solandra	3u
 Museo della collegiata di Sant'Andrea|Museum of the Collegiate Church of Sant’Andrea	3Bu
 Museo della Corte di Ca' Cappello	3u
@@ -687,13 +572,10 @@ Museo dell'Alto Tavoliere	3u
 Museo della memoria, Assisi 1943-1944	3u
 Museo della Memoria di Borgo a Mozzano	3u
 Museo della Mezzadria Senese	3u
-Museo della miniera di zolfo di Cabernardi	3u
-Museo della Moda Napoli - Mondragone Foundation	3u
 Museo della pesca	3u
 Museo del Lapidario di Urbino	3u
 Museu de Santa Maria dos Anjos|Museo della Porziuncola|Santa Maria dos Anjos	3Bu
 Museo della Radio e della Televisione|Museum of Radio and Television Rai	3u
-Museo della Repubblica partigiana di Montefiorino	3Bu
 Museo della Resistenza di Bologna	3u
 Museo della Resistenza piacentina	3u
 Museo dell'Aria e dello Spazio	3Bu
@@ -701,7 +583,6 @@ Museo della Rocca di Dozza	3u
 Museo dell'arte ceramica	3u
 Museo dell'arte della lana	3u
 Museo dell'arte serica e laterizia	3u
-Museo dell'Artigianato Valdostano di tradizione	3Bu
 Museo della sanità e dell'assistenza	3u
 Museo della Santa	3u
 Museo della Scultura Contemporanea	3u
@@ -709,11 +590,8 @@ Museo della Scuola Paolo e Ornella Ricca	3u
 Museo della seta di Abbadia	3u
 Museo della seta di Como	3Bu
 Museo della Sindone	3u
-Museo della Società di esecutori di pie disposizioni	3u
-Museo della Società gallaratese per gli studi patri	3u
 Museo della Specola	3Bu
 Museo della Stampa	3u
-Museo della statuaria preistorica in Sardegna	3Bu
 Museo della Storia del Genoa	3u
 Museo della tarsia	3u
 Museo della Terra Pontina	3u
@@ -722,14 +600,11 @@ Museo Dell'automobile Bonfanti	3Bu
 Museo della Venere e dell'elefante	3u
 Museo della via Ostiense	3Bu
 Museo dell'aviazione	3Bu
-Museo della vita del soldato nella Grande Guerra	3u
 Museo della vite e del vino	3Bu
 Museo del lavoro e della civiltà rurale	3u
 Museo della Zampogna	3Bu
 Museu das Almas do Purgatorio|Museo delle anime del Purgatorio|Almas do Purgatorio	3Bu
 Museum of the Ancient People of Lucania|Museo delle antiche genti di Lucania	3u
-Museo delle Api - Centro Apicoltura di Ca' Cappellino	3u
-Museo delle armi bianche e delle pergamene	3Bu
 Museo delle arti	3u
 Museo delle arti e tradizioni popolari	3u
 Museo delle arti in ghisa nella Maremma	3u
@@ -745,18 +620,14 @@ Museo delle Genti d'Abruzzo	3Bu
 Museo delle Grigne	3Bu
 museo delle guerre mondiali	3u
 Museo delle Icone russe	3Bu
-Museo delle Industrie e del Lavoro del Saronnese	3Bu
 Museo delle Maschere Mediterranee	3Bu
-Museo delle Miniere di Mercurio del Monte Amiata	3u
 Museo delle mummie	3u
 Museo delle Mura	3Bu
 Museo delle Navi Antiche	3Bu
 Museo delle navi romane	3Bu
-Museo dell'energia idroelettrica di Valcamonica	3u
 Museo delle palafitte di Fiavé	3Bu
 Museo delle Porcellane	3Bu
 Museo delle poste e telecomunicazioni	3u
-Museo delle Sinopie del Camposanto monumentale	3Bu
 Museo delle solfare di Trabia Tallarita	3u
 Museo delle statue stele lunigianesi	3Bu
 Museo delle Storie di Pieve	3u
@@ -765,7 +636,6 @@ Museo delle tradizioni musicali	3u
 Museo del Libro	3Bu
 Museo del Libro Fadrique de Basilea	3u
 Museo del Libro Gardel y su Tiempo	3u
-Museo del Libro y de la Lengua Horacio González	3u
 Museo del Limarí	3u
 Museo dell'intrattenimento elettronico	3u
 museo dell'Islam	3Bu
@@ -777,10 +647,8 @@ Museo dell'Opera di Santa Maria del Fiore|Museo dell'Opera del Duomo	2Bu
 Museo dell'Opera del Duomo|Museo dell'Opera Metropolitana del Duomo	2Bu
 Musei Diocesani|Museo dell'Opera del Duomo	3Bu
 Museo dell'Opera di S. Chiara	3u
-Museo dell'Opificio delle pietre dure di Firenze	3Bu
 Museo dell'Oro e della Bessa	3u
 Museo dell'orologio da torre	3u
-Museo dell'orologio da torre Giovanni Battista Bergallo	3u
 Museo dell'orso marsicano	3u
 Museo dello sbarco e Salerno Capitale	3u
 Museo dello spazzacamino	3Bu
@@ -806,9 +674,7 @@ Zenú Gold Museum|Museo del Oro Zenú|Zenú Gold	3u
 Museo de los Almadieros	3Bu
 Museo de los Altos de Chiapas	3u
 Museo de los Caminos	3u
-Museo de los Concilios y de la Cultura Visigoda	3u
 Museo de los Descalzos	3u
-Museo de los Faroles y Rosario de Cristal	3u
 Museo de los Ferrocarrileros	3Bu
 Museo de los Pintores Oaxaqueños	3u
 Museo de los Pueblos Leoneses	3u
@@ -817,25 +683,17 @@ Museo del Paesaggio	3u
 Museo del Palmeral	3Bu
 Museu do Pão|Museo del Pan|Museum of Bread	2Bu
 Museo del Pan	3Bu
-Museo del Parco Nazionale della Val Grande	3u
 Museo del Parmigiano-Reggiano	3Bu
 Museo del Patriarca|Museu del Patriarca|del Patriarca	3Bu
 Museo del Patrimonio Municipal	3u
 Museu do Prado|Museo del Prado|Prado	1B
-Museo del presepe di Maragliano e pinacoteca civica	3u
 Museo del profumo	3u
 Museo del prosciutto di Parma	3u
 Museo del Pueblo Español	3u
 Museo del Realismo Español Contemporáneo	3u
 Museo del Retablo	3u
 Museo del Risorgimento	2u
-Museo del Risorgimento di Solferino e San Martino	3u
-Museo del Risorgimento e della Resistenza	3Bu
-Museo del Risorgimento e dell'età contemporanea	3u
-Museo del Risorgimento e dell'Ottocento veneziano	3u
-Museo del Risorgimento e sacrario di Oberdan	3u
 Museo del Risorgimento Faustino Tanara	3u
-Museo del Risorgimento Vittorio Emanuele Orlando	3u
 Museo del risparmio di Torino	3Bu
 Museo del Romanticismo|Museum of Romanticism	3Bu
 Museo del salame di Felino	3u
@@ -849,14 +707,12 @@ Museo del Teatro Romano de Cartagena	3Bu
 Museo del Telégrafo	3Bu
 Museo del Tequila y el Mezcal	3u
 Museo del territorio biellese	3u
-Museo del Territorio dell'alta valle Aulella	3u
 Museu do Tesouro de São Pedro|Museo del tesoro di San Pietro|Tesouro de São Pedro	3Bu
 Museo del tessile	3u
 Museo del tessile e del costume. Spoleto	3u
 Museo del Títere	3u
 Museo del Traje	3Bu
 Museo del Traje Ansotano	3u
-Museo del trasporto ferroviario attraverso le Alpi	3u
 Museu del Blat i la Pagesia|Museo del Trigo y la Pagesia|del Blat i la Pagesia	3u
 Museo del Turrón	3u
 Museo del Valle de Arán	3Bu
@@ -870,7 +726,6 @@ Museo del Vino Málaga	3Bu
 Museo del Violino	3Bu
 Museo del Virreinato	3u
 Museo de Málaga	3Bu
-Museo de Martirio do Beato Padre Jerzy Popiełuszko|Museum of Martyrdom of the Blessed Father Jerzy Popiełuszko	3Bu
 Museo de' Medici	3Bu
 Museo de Medicina Maya	3Bu
 Museo de Memoria de Colombia	3u
@@ -878,7 +733,6 @@ Museo de Metales Preciosos Precolombinos	3Bu
 Museo de Microminiaturas	3u
 Museo de Miniaturas de Mijas	3u
 Museu de Miniatures i Microminiatures de Besalú|Museo de Miniaturas y Microminiaturas de Besalú|Miniatures i Microminiatures de Besalú	3Bu
-Museo Demologico dell'Economia, del Lavoro e del	3u
 Museo de Mujeres Artistas Mexicanas	3u
 Museo de Oro Tairona	3Bu
 Museo de Osuna	3u
@@ -888,7 +742,6 @@ Museu de Pré-história e Arqueologia da Cantábria|Museo de Prehistoria y Arque
 Museo de Roncesvalles	3Bu
 Museo de Ronda	3Bu
 Museo de Salamanca	3u
-Museo de San Clemente, Mosque-Cathedral of Córdoba	3u
 Museo de San Isidro	3Bu
 Museo de San José	3u
 Museo de Santianes	3u
@@ -900,7 +753,6 @@ Museo de sitio Campo Alaska	3u
 Museo de Sitio Casa de Juárez	3u
 Museo de Sitio Castillo de Niebla	3u
 Museo de Sitio de El Tajín	3u
-Museo de Sitio del Centro Cultural de España en México	3u
 Museo de Sitio de Monte Albán	3u
 Museo de Sitio de Palenque	3Bu
 Museo de Sitio de Toniná	3u
@@ -913,7 +765,6 @@ Museo de Teruel	3Bu
 Museu de Vestits de Paper|Museo de Trajes de Papel|Vestits de Paper	3u
 Museo de Trajes Regionales	3Bu
 Museo de Ulía	3u
-Museo de Unicaja de Artes y Costumbres Populares	3u
 Museo de UTE	3Bu
 Museo de Valladolid	3Bu
 Museo de Villena	3Bu
@@ -922,33 +773,23 @@ Museo Di	3u
 Museo di anatomia di Modena	3Bu
 Museo di Antiguedad Aruba	3Bu
 Museo di Antropologia ed Etnografia	3u
-Museo di archeologia dell'Università di Catania	3u
-Museo di archeologia e scienze naturali Giuseppe Zannato	3Bu
-Museo di arte Contemporanea e del Novecento	3u
 Museo di Arte e Storia Ebraica	3Bu
 Museo di Arte Moderna e Contemporanea	3u
 Museo di arte sacra	3Bu
-Museo di arte sacra di San Michele Arcangelo	3u
 Reggia di Capodimonte|Museo di Capodimonte|Palace of Capodimonte	2Bku
-Museo di civiltà preclassiche della Murgia meridionale	3u
-Museo Didáctico e Interactivo de Ciencias de Orihuela	3Bu
 Museo di Firenze com'era	3Bu
 Museo di Genga arte storia territorio	3u
 Museo di Lazzaro Spallanzani	3u
 Museo di Mineralogia Roma	3u
-Museo dinamico del laterizio e delle terrecotte	3u
 Museo Diocesano	2Bu
 Museo diocesano d'arte sacra	3u
-Museo diocesano d'arte sacra Sant'Apollonia	3Bu
 Museo Diocesano de Albarracín	3u
 Museo Diocesano de Arte Antiguo	3u
 Museo Diocesano de Arte Religioso|Museo Diocesano de Cuenca	3u
 Museo Diocesano de Arte Sacro	3Bu
 Museo Diocesano de Arte Sacro de Álava	3Bu
-Museo Diocesano de Arte Sacro de Las Palmas de Gran Canaria	3u
 Museo Diocesano de Barcelona	3Bu
 Museo Diocesano de Jaca	3Bu
-Museo Diocesano de la Catedral de Pamplona	3Bu
 Museo Diocesano de Palencia	3u
 Museo Diocesano de San Ignacio Guazú	3u
 Museo Diocesano de Tarragona	3Bu
@@ -959,7 +800,6 @@ Museo Diocesano di Ischia	3u
 Museo diocesano di Lanciano	3Bu
 Museu diocesano de Monreale|Museo diocesano di Monreale|diocesano de Monreale	3u
 Museo Diocesano di Sant'Agata de' Goti	3u
-Museo diocesano di Santo Stefano al Ponte	3Bu
 Museo diocesano di Spoleto	3u
 Museo diocesano di Sulmona	3u
 Museo Diocesano e Catedralicio de Lugo	3Bu
@@ -991,7 +831,6 @@ Museo di Santa Giulia	3Bu
 Museo di Santa Restituta	3u
 Museo di Sant'Eustorgio	3Bu
 Museo di scienze della Terra	3u
-Museo di scienze naturali del Collegio Mellerio Rosmini	3u
 Museo di scienze planetarie	3u
 Museu Barracco|Museo di Scultura Antica Giovanni Barracco|Barracco	3Bu
 Museo di Storia della Fisica	3u
@@ -1000,9 +839,7 @@ Museo di Storia della Medicina	3Bu
 Museo di storia della mezzadria	3u
 Museo di storia francescana e contadina	3u
 Museo di Storia Naturale	3Bu
-Museo di storia naturale dell'Accademia dei Fisiocritici	3u
 Museo di storia naturale della Maremma	3Bu
-Museo di Storia Naturale del Mediterraneo	3u
 Museu de História Natural de Florença|Museo di Storia Naturale di Firenze|História Natural de Florença	3Bu
 Museo di storia naturale di Rosignano	3u
 Museo di Storia Naturale di Venezia	3Bu
@@ -1024,7 +861,6 @@ Museo Emanuele Luzzati	3u
 Museo Emilio Greco	3u
 Museo Enrico Butti	3Bu
 Museo Enrico Caruso	3u
-Museo Entomológico Francisco Luis Gallego	3u
 Museo Enzo Ferrari	3Bu
 Museo Errementari	3u
 Museo Escarcega	3u
@@ -1040,29 +876,22 @@ Museo etnográfico Carlos Soriano	3u
 Museo etnografico Casalino del Castagno	3u
 Museo Etnográfico de Cantabria	3Bu
 Museo Etnográfico de Castilla y León	3u
-Museo etnografico del bosco e della mezzadria	3u
 Museo etnografico del Friuli	3Bu
-Museo etnografico della civiltà e del lavoro in Polesine	3u
 Museo etnografico dell'Alta Brianza	3u
 Museo etnografico della Val Varatella	3u
 Museo etnografico della Valvestino	3u
-Museo Etnográfico del Oriente de Asturias	3Bu
 Museo Etnográfico de Quirós	3u
-Museo Etnográfico de Valencia de Alcántara	3u
 Museo Etnográfico de Zalduondo	3u
-Museo Etnografico e dello Strumento Musicale a Fiato	3Bu
 Museo Etnográfico El Caserón	3u
 Museo Etnográfico Las Vistillas	3u
 Museo Etnográfico Liste	3Bu
 Museo Etnográfico Municipal de Biar	3u
 Museo Etnografico Oliva Carta Cannas	3Bu
-Museo etnografico sulla lavorazione del legno	3u
 Museo Etnografico Tiranese	3Bu
 Museo etnografico trentino San Michele	3u
 Museu Etnogràfic Vallhonrat|Museo Etnogràfico Vallhonrat|Etnogràfic Vallhonrat	3u
 Museo etnografico val Trebbia	3u
 Museo etnografico walser di Rimella	3u
-Museo Etnográfico y Colonial Juan de Garay	3u
 Museo Etnológico de Alpuente	3Bu
 Museo Etnológico de Camuñas	3u
 Museo etnologico delle Apuane	3u
@@ -1075,7 +904,6 @@ Museo Etnolóxico de Ribadavia	3Bu
 Museo Ettore Fico	3u
 Museo e villaggio africano	3u
 Museo Experimental el Eco	3Bu
-Museu Estremenho e Ibero-americano de Arte Contemporânea|Museo Extremeño e Iberoamericano de Arte Contemporáneo|Estremenho e Ibero-americano de Arte Contemporânea	3Bu
 Museo Fantoni	3u
 Museo Federico II Stupor Mundi	3u
 Museo Felipe Santiago Gutiérrez	3u
@@ -1103,15 +931,12 @@ Museo Fratelli Cozzi	3u
 Museo Friulano di Storia Naturale	3u
 Museo Fuego Nuevo	3u
 Museo Fundación Cristóbal Gabarrón	3u
-Museo Galego de Arte Contemporánea Carlos Maside	3u
 Museo Galego do Entroido	3u
-Museo Galería de Arte Mexiquense Torres Bicentenario	3u
 Museu Galileo|Museo Galileo|Galileo	2Bu
 Museo Gaspare Spontini	3u
 Museo Gasparri	3u
 Museo Gaspar Rodríguez de Francia	3u
 Museo Geologico	3u
-Museo Geológico del Seminario de Barcelona	3Bu
 Museo Geologico Giovanni Capellini	3Bu
 Museo geomineralogico e del caolino	3u
 Museo Geominero	3Bu
@@ -1123,7 +948,6 @@ Museo Giovanni Battista Filippa	3u
 Museo Giuseppe Scarabelli	3u
 Museo Glauco Lombardi	3Bu
 Museo Gran Mariscal de Ayacucho	3Bu
-Museographic Collection of Heavy Material	3u
 Museo Guanche	3Bu
 Museo Guatelli	3u
 Museo Gurvich	3Bu
@@ -1133,7 +957,6 @@ Museo Hendrik Christian Andersen	3Bu
 Museo Heráldico de Álava	3u
 Museo Histórico Carabineros de Chile	3Bu
 Museo Histórico Casa de Artigas	3u
-Museo Histórico de Acapulco Fuerte de San Diego	3u
 Museo Histórico de Almedinilla	3u
 Museo Histórico Departamental de Florida|Museo Histórico de Florida	3u
 Museo histórico de la Revolución	3Bu
@@ -1152,17 +975,13 @@ Museo Histórico Militar de Figueras	3u
 Museu de História Militar de Melilha|Museo Histórico Militar de Melilla|História Militar de Melilha	3Bu
 Museo Histórico Militar de San Carlos	3Bu
 Museo Histórico Militar de Sevilla	3Bu
-Museo Histórico Minero Don Felipe de Borbón y Grecia	3u
 Museo Histórico Municipal de Écija	3Bu
-Museo Histórico Municipal de Priego de Córdoba	3u
-Museo Histórico Municipal de San Fernando	3Bu
 Museo Histórico Municipal de Teba	3u
 Museo Histórico Municipal de Terque	3u
 Museo Histórico Nacional	3Bu
 Museo Historico Provincial de Matanzas	3u
 Museo Histórico Regional de Cusco	3u
 Museo Histórico Regional Hipólito Unanue	3u
-Museu Histórico e Antropológico Maurice van de Maele|Museo Histórico y Antropológico Maurice van de Maele|Histórico e Antropológico Maurice van de Maele	3Bu
 Museo Histórico y Arqueológico de Baena	3u
 Museu Histórico de Armas|Museo Histórico y de Armas del Morro de Arica|Histórico de Armas	3Bu
 Museu Histórico e Militar do Chile|Museo Histórico y Militar de Chile|Histórico e Militar do Chile	3Bu
@@ -1175,17 +994,13 @@ Museo Inka	3Bu
 Museo Interactivo de Xalapa	3u
 Museo Interactivo Las Condes	3u
 Museo Interactivo Mirador	3Bu
-Museo Internacional de Arte Contemporáneo	3u
-Museo internazionale del cinema e dello spettacolo	3u
 Museo internazionale della calzatura	3Bu
 Museo internazionale della campana	3u
 Museo internazionale delle ceramiche	3Bu
-Museo internazionale delle marionette Antonio Pasqualino	3Bu
 Museo Internazionale del Presepe	3u
 Museo Irpino	3u
 Museu Isern de la Moto|Museo Isern de la Moto|Isern de la Moto	3u
 Museo It Akean	3u
-Museo italiano dell’immaginario folklorico	3u
 Museo ItaloAmericano	3Bu
 Museo Jacinto Jijón y Caamaño	3u
 Museu Jovellanos|Museo Jovellanos|Jovellanos	3Bu
@@ -1195,9 +1010,6 @@ Museo Julio Sosa	3u
 Museo Kaluz	3u
 Museo Ken Damy	3u
 Museo Kuntur Wasi	3u
-Museo Laberinto de las Ciencias y las Artes	3u
-Museo-laboratorio della Civiltà Contadina	3Bu
-Museo Laboratorio dell'Oro e della Pietra	3u
 Museo La Celestina	3u
 Museo Ladin de Fascia	3Bu
 Museo Lamborghini|MUDETEC	2Bu
@@ -1224,7 +1036,6 @@ Museo Mario Praz	3Bu
 Museo Marítimo de Asturias	3Bu
 Museo Marítimo del Cantábrico	3Bu
 Museo Marítimo Seno de Corcubión	3u
-Museo Marítimo Vasco - Donostia-San Sebastián	3Bu
 Museo Martinitt e Stelline	3Bu
 Museo Massó	3u
 Museo Matris Domini	3Bu
@@ -1235,9 +1046,6 @@ Museo Metropolitano de Monterrey	3u
 Museo Michelangelo Antonioni	3Bu
 Museo Michetti	3u
 Museo Mille Miglia	3Bu
-Museo Mineralógico de la Universidad de Atacama	3u
-Museo mineralogico e paleontologico del Cenacolo Italo Mus	3u
-Museo Mineralogico Naturalistico Valli di Bormio	3u
 Museo minerario di Abbadia San Salvatore	3Bu
 Museo Minero de Escucha	3u
 Museo Minero de Tierra Amarilla	3u
@@ -1245,14 +1053,10 @@ Museo Miraflores	3Bu
 Museo Mitre	3Bu
 Museo Mondonovo delle maschere	3u
 Museu monogràfic de Poŀlèntia|Museo monográfico de Polentia|monogràfic de Poŀlèntia	3u
-Museo Monumento al Deportato politico e razziale	3Bu
 Museo Municipal de Albacete	3u
 Museo Municipal de Algeciras	3Bu
-Museo Municipal de Bellas Artes de Santa Cruz de Tenerife	3Bu
-Museo Municipal de Ciencias Naturales Lorenzo Scaglia	3Bu
 Museo Municipal de Estepona	3u
 Museo Municipal de Jérica	3Bu
-Museo Municipal de la Cuchillería de Albacete	3u
 Museo Municipal de Llívia	3Bu
 Museo Municipal de Palma del Río	3u
 Museo Municipal de Requena	3u
@@ -1270,17 +1074,11 @@ Museo Musicale d'Abruzzo	3u
 Museo Nacional Aeronáutico y del Espacio	3Bu
 Museu Nacional Centro de Arte Reina Sofia|Museo Nacional Centro de Arte Reina Sofía|Nacional Centro de Arte Reina Sofia	1Bu
 Museo Nacional de Antropología|National Museum of Anthropology	3u
-Museo Nacional de Antropología Dr. David J. Guzmán	3Bu
-Museo Nacional de Antropología e Historia de Tlaxcala	3u
-Museo Nacional de Arqueología y Etnología	3Bu
 Museu Nacional de Arte|National Museum of Art, Architecture and Design|Nacional de Arte|Museo Nacional de Arte	2Bu
 National Museum of Decorative Arts|Museo Nacional de Artes Decorativas	3Bu
-Museo Nacional de Artes Decorativas Palacio Taranco	3u
 Museo Nacional de Culturas Populares	3Bu
 Museu Nacional de História|Museo Nacional de Historia|Nacional de História	3Bu
 Museo Nacional de Historia Natural	3u
-Museo Nacional de Historia Natural de Bolivia	3Bu
-Museo Nacional de Historia Natural de Cuba	3Bu
 Museo Nacional de la Cartografía	3u
 Museo Nacional de la Cultura Peruana	3Bu
 Museo Nacional de la Estampa	3Bu
@@ -1293,7 +1091,6 @@ Museo Nacional de las Intervenciones	3Bu
 Museo Nacional del Petróleo	3u
 Museo Nacional del Títere	3Bu
 Museo Nacional del Virreinato	3Bu
-Museo Nacional de Medicina Dr Enrique Laval	3u
 Museo Nacional de Pueblos Mágicos	3u
 Museu Nacional de São Carlos|Museo Nacional de San Carlos|Nacional de São Carlos	3Bu
 Museo Nacional Numismático	3Bu
@@ -1307,7 +1104,6 @@ Museo Naval de Ferrol	3Bu
 Museo Naval del Barco de la Virgen	3u
 Museo Naval del Perú	3Bu
 Museo Naval de San Fernando	3Bu
-Museo Navale Internazionale del Ponente Ligure	3u
 Museo navale Ottorino Zibetti	3Bu
 Museo Navale Romano	3Bu
 Museo Nazionale Alinari della Fotografia	3Bu
@@ -1315,23 +1111,15 @@ Museo Nazionale Archeologico	3Bu
 Museo Nazionale Atestino	3Bu
 Museo nazionale Collezione Salce	3Bu
 National Museum of Abruzzo|Museo nazionale d'Abruzzo	3Bu
-National Museum of Medieval and Modern Art of Basilicata|Museo nazionale d'arte medievale e moderna della Basilicata	3Bu
 Museo nazionale dei trasporti La Spezia	3Bu
 Museo nazionale del Ducato di Spoleto	3Bu
-Museo Nazionale della Ceramica Duca di Martina	3Bu
 Museo Nazionale dell'Alta Val D'Agri	3u
 Museo nazionale dell'Alto Medioevo, Rome	3Bu
-Museo Nazionale della Montagna Duca degli Abruzzi CAI	3Bu
 Museo nazionale della Siritide	3u
-Museo Nazionale delle Arti e Tradizioni Popolari	3Bu
-Museo nazionale dell’emigrazione italiana	3u
-Museo nazionale del Risorgimento italiano|National Museum of the italian Risorgimento	3Bu
-Museo nazionale di archeologia subacquea dell'Alto Adriatico	3Bu
 Museo Nazionale di Casa Giusti	3u
 Museo nazionale di Castello Pandone	3u
 National Museum of Photography|Den Nationale Fotosamling|Museo Nazionale di Fotografia	3Bu
 Museu Nacional de San Martino|Museo Nazionale di San Martino|Nacional de San Martino	3Bu
-Museo nazionale di Santa Maria delle Monache	3u
 Museu Nacional Etrusco|Museo Nazionale Etrusco di Villa Giulia|Nacional Etrusco	2Bu
 Museo Nazionale Giuseppe Verdi	3Bu
 Museu Nacional Romano|Museo Nazionale Romano|Nacional Romano	2Bu
@@ -1346,7 +1134,6 @@ Museo Nino Bravo	3Bu
 Museon-Omniversum	3Bu
 Museo Novecento	3Bu
 Museo Nueva Tabarca	3u
-Museo Numismático del Banco Central de Chile	3Bu
 Numismatic Museum of Ecuador|Museo Numismático del Ecuador	3Bu
 Museo officina Rancilio 1926	3u
 Museo Officine Benelli	3u
@@ -1363,7 +1150,6 @@ Museo Palazzo Ricci	3ku
 Museo paleocristiano	3Bu
 Museo paleolitico di Isernia	3u
 Museo paleontologico	3u
-Museo Paleontologico Astigiano e Monferrato	3u
 Museo paleontologico di Montevarchi	3Bu
 Museo Paludi di Celano	3Bu
 Museo Pambata	3Bu
@@ -1371,17 +1157,13 @@ Museo PAN	3Bu
 Museo Panini Maserati	3Bu
 Muséoparc d'Alésia	3Bu
 Museo Parque de Bombas	3Bu
-Museo Parque de las Esculturas de Providencia	3u
 Museo parrocchiale di Morgex	3Bu
 Museo parrocchiale Gromo	3u
 Museo Parroquial de el Bonillo	3u
 Museo Patio Herreriano	3Bu
 Museo Pedagógico de Aragón	3u
-Museo Pedagógico Experimental de Barcelona	3u
 Museu Pedagógico José Pedro Varela|Museo Pedagógico José Pedro Varela|Pedagógico José Pedro Varela	3Bu
 Museo Pedagógico Nacional	3u
-Museo Pedagógico Provincial de las Baleares	3u
-Museo Pedagógico y del Niño de Castilla-La Mancha	3u
 Museo Pedagóxico de Galicia	3u
 Museo Pedro Coronel	3Bu
 Museo Pedro de Osma	3Bu
@@ -1396,13 +1178,10 @@ Museu Poldi Pezzoli|Museo Poldi Pezzoli|Poldi Pezzoli	2Bku
 Museo Popol Vuh	3Bu
 Museo Postal Cubano	3u
 Museo Postal y Telegráfico	3u
-Museo prerrománico de San Martín de Salas	3u
-Museo Principe Diego Aragona Pignatelli Cortés	3u
 Museu de Belas Artes de Granada|Museo Provincial de Bellas Artes|Belas Artes de Granada	3Bu
 Museo Provincial de Lugo	3u
 Museo provinciale di Potenza	3u
 Museo provinciale di Torcello	3Bu
-Museo provinciale Sigismondo Castromediano	3u
 Museo Pumapungo	3Bu
 Museo Q	3u
 Museo Quiñones de León	3Bu
@@ -1413,25 +1192,19 @@ Museo Regional Americanista	3u
 Museo Regional Daniel Hernández Morillo	3u
 Museo Regional de Aguascalientes	3u
 Museu Regional de Antofagasta|Museo Regional de Antofagasta|Regional de Antofagasta	3Bu
-Museo Regional de Antropología e Historia de Baja California Sur	3u
-Museo Regional de Arqueología de la Democracia, Escuintla	3u
 Museo Regional de Atacama	3Bu
 Museo Regional de Aysén	3u
 Museo Regional de Cholula	3u
-Museo Regional de Durango Ángel Rodríguez Solórzano	3u
 Museu Regional de Guadalajara|Museo Regional de Guadalajara|Regional de Guadalajara	3u
 Museo Regional de Historia de Colima	3u
 Museo Regional de Ica	3Bu
 Museo Regional de la Araucanía	3u
-Museo Regional de la Ceramica, Tlaquepaque	3Bu
 Museo Regional de La Laguna	3u
 Museo Regional del Sureste de Petén	3Bu
 Museo Regional de Nayarit	3u
 Museo Regional de Querétaro	3u
 Museo Regional de Rancagua	3Bu
 Regional Museum of Sonora|Museo Regional de Sonora	3u
-Museo Regionale della Bonifica di Ca' Vendramin	3u
-Museo regionale della ceramica di Caltagirone	3Bu
 Museu Regional Michoacano|Museo Regional Michoacano|Regional Michoacano	3u
 Museo Regional Potosino	3Bu
 Museo Remondini	3Bu
@@ -1462,26 +1235,19 @@ Museos de la Atalaya	3u
 Museo Sefardí	3Bu
 Museo Sierra Pambley	3u
 Museo Sor María Jesús de Ágreda	3u
-Museo speleo paleontologico e archeologico di Genga	3u
 Museo sperimentale d'arte contemporanea	3u
 Museo Stibbert	3Bu
 Museo storico aloisiano	3Bu
-Museo storico degli Alpini e della civiltà locale	3u
 Museo Storico dei Bersaglieri	3Bu
 Museo storico dei Granatieri di Sardegna	3u
-Museo Storico della Motorizzazione Militare	3Bu
 Museo Storico dell'Arma dei Carabinieri	3Bu
 Museo storico dell'arma di cavalleria	3Bu
 Museo Storico delle Aviotruppe	3u
-Museo storico del parco nazionale d'Abruzzo, Lazio e Molise	3u
 Museo storico di Bergamo	3u
-Museo storico didattico di giochi e giocattoli del Novecento	3u
 Museo storico di Voghera	3u
 Museo Storico Etnografico	3u
 Museo storico Giuseppe Garibaldi	3Bu
-Museo Storico Militare Forte di Punta Corbin	3u
 Museo Storico Navale	3Bu
-Museo Storico Nazionale dell'Arte Sanitaria	3Bu
 Museo Sugbo	3Bu
 Museo Taller Litográfico	3Bu
 Museo Taller Nishizawa	3u
@@ -1494,7 +1260,6 @@ Museo Taurino de Madrid	3u
 Museo Tazio Nuvolari	3u
 Museo Teatrale alla Scala	3Bu
 Museo teatrale Carlo Schmidl	3Bu
-Museo Tecnológico de la Comisión Federal de Electricidad	3u
 Museo tecnologico di Telespazio	3u
 Museo Textil de Oaxaca	3Bu
 Museo Toma de Zacatecas	3u
@@ -1513,7 +1278,6 @@ Museo Universitario de Antropología	3u
 Museo Universitario de Ciencias y Artes	3u
 Museo Universitario del Chopo	3Bu
 Museo Universitario de Mexicali	3u
-Museo Universitario Universidad de Antioquia	3u
 Museo Usina Molet	3Bu
 Museo Valenciano del Juguete	3Bu
 Museo Valenciano del Papel	3Bu
@@ -1525,10 +1289,7 @@ Museo Villa dei Cedri	3Bu
 Museo Vincenzo Vela	3Bu
 Museo Violeta Parra	3Bu
 Museo Virgiliano	3u
-Museo Virreinal de San Miguel Zinacantepec	3u
 Museu Virtual da Mulher Combatente|Museo Virtual de la Mujer Combatiente|Virtual da Mulher Combatente	3Bu
-Museo virtuale della scuola medica salernitana	3u
-Museo vivo de Al-Andalus Torre de la Calahorra	3u
 Museo vivo del mare	3u
 Museo Vivo del Muralismo	3u
 Museo Volvo Ocean Race	3Bu

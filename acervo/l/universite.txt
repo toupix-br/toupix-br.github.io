@@ -10,7 +10,6 @@ Université Bordeaux Montaigne|Bordeaux Montaigne University|Bordeaux Montaigne	
 Université Canadienne du Niger	3U
 Université Caraïbe	3U
 Université catholique de Bukavu	3U
-Université catholique de l'Afrique de l'Ouest	3U
 Université Catholique de Madagascar	3U
 Université Catholique du Congo	3U
 Catholic University of La Sapientia of Goma|Université Catholique la Sapientia	3U
@@ -19,7 +18,6 @@ Universidade Cheikh Anta Diop|Université Cheikh Anta Diop|Cheikh Anta Diop	2U
 Université Claude-Bernard-Lyon-I|Claude Bernard University Lyon 1	2U
 Université Clermont-Auvergne|Clermont Auvergne University|Clermont Auvergne	2U
 Université Dakar Bourguiba	3U
-Université Dan Dicko Dankoulodo de Maradi	3U
 Université d'Angers|University of Angers	2U
 University of Auvergne - Clermont I|université d'Auvergne - Clermont I	3U
 Université d'Avignon et des Pays de Vaucluse|Avignon University|Avignon	2U
@@ -67,15 +65,9 @@ Universidade de Saint-Boniface|Université de Saint-Boniface|Saint-Boniface	3U
 Université des Antilles|University of the French Antilles	3U
 Université de Sarh	3U
 Université de Sétif	3U
-Université des lettres et des sciences humaines de Bamako	3U
 Université des Montagnes	3U
-Université des Sciences, des Techniques et des Technologies de Bamako	3U
-Université des Sciences et Techniques de Masuku	3U
 Montpellier 2 University|Université des sciences et techniques de Montpellier 2|Montpellier 2	3U
-Université des sciences sociales de Grenoble	3U
-Université des sciences sociales et de gestion de Bamako	3U
 University of Strasbourg|Université de Strasbourg	3U
-Université de technologie de Belfort-Montbéliard	3U
 University of Technology of Compiègne|Université de Technologie de Compiègne	3U
 Université de Thiès	3U
 University of Toulouse|Université de Toulouse	3U
@@ -89,11 +81,9 @@ Université du Québec à Chicoutimi	3U
 Universidade do Quebec em Montreal|Université du Québec à Montréal|Quebec em Montreal	2U
 Université du Québec à Rimouski	3U
 Université du Québec à Trois-Rivières	3U
-Université du Québec en Abitibi-Témiscamingue	3U
 Université du Québec en Outaouais	3U
 Université Emi Koussi	3U
 Université Espoir d'Afrique	3U
-Université Européenne des Senteurs & Saveurs	3U
 Université Européenne de Tunis	3U
 Université Evangélique en Afrique	3U
 Université FC de Ngaoundéré	3t
@@ -108,17 +98,13 @@ Université Indochinoise	3U
 Université Internationale de Casablanca	3U
 Hasselt University|Universiteit Hasselt|Hasselt	2U
 University of Twente|Universiteit Twente	2U
-Université Larbi Ben M'hidi de Oum El Bouaghi	3U
 Université La Sagesse	3U
-Université Libanaise Internationale en Mauritanie	3U
 Universidade Livre de Bruxelas|Université libre de Bruxelles|Livre de Bruxelas|Free University of Brussels	2U
 Université Libre de Kinshasa	3U
 Université Lille Nord de France|University of Lille	2U
 Louis Pasteur University|Université Louis Pasteur|Louis Pasteur	3U
 Université Lumière de Bujumbura	3U
 Université Lumière Lyon 2|Lumière University Lyon 2	3U
-Université Mohamed El Bachir El Ibrahimi de Bordj Bou Arréridj	3U
-Université Mohammed VI des Sciences de la Santé	3U
 Montesquieu University – Bordeaux IV|Université Montesquieu Bordeaux 4	3U
 Université Moulay-Ismaïl	3U
 Université Mustapha Stambouli de Mascara	3U
@@ -133,7 +119,6 @@ Université Paris-Dauphine|Paris Dauphine University|Paris Dauphine	2U
 Université Paris-Dauphine Tunis	3U
 Université Paris-Est Marne-la-Vallée|University of Paris-Est Marne-la-Vallée	3U
 Paul-Valéry University|Université Paul Valéry|Paul-Valéry	3U
-Université Paul Valéry. Musée des moulages	3u
 Université Pedagogique Nationale	3U
 Université populaire de Niamey	3U
 Université Privée de Fès	3U

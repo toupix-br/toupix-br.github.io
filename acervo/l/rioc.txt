@@ -118,7 +118,7 @@ Rio Cârcinov|Cârcinov	3r
 Rio Căreac|Căreac River|Căreac	3r
 Rio Cares|Cares	2r
 Rio Cariacá|Cariaçã River|Cariacá	3R
-Río Caribe	3cs
+Río Caribe	3csƊ
 Rio Caripetuba|Caripetuba River|Caripetuba	3R
 Rio Cariús|Cariús River|Cariús	3R
 Rio Cârligate|Cârligate River|Cârligate	3r
@@ -173,7 +173,7 @@ Rio Caura|Caura River|Caura	2r
 Rio Cautín|Cautín River|Cautín	3r
 Río Cauto	3c
 Rio Cávado|Cávado River|Cávado	2r
-Riocavado de la Sierra	3ce
+Riocavado de la Sierra	3ceī
 Rio Cavalla|Cavalla River|Cavalla	2r
 Rio Cavernoso|Cavernoso River|Cavernoso	3R
 Rio Caxitoré|Caxitoré River|Caxitoré	3R
@@ -181,7 +181,7 @@ Rio Cea|Cea River	2r
 Rio Ceair|Ceair River|Ceair	3r
 Rio Ceará|Ceara River|Ceará	3R
 Rio Ceará-Mirim|Ceará-Mirim River|Ceará-Mirim	3R
-Río Ceballos	3cs
+Río Ceballos	3csĉ
 Rio Cebollatí|Cebollatí River|Cebollatí	2r
 Rio Cedena|Cedena River|Cedena	3r
 Rio Cega	3r
@@ -225,7 +225,7 @@ Rio Chambeshi|Chambeshi River|Chambeshi	2r
 Rio Chamelecón|Chamelecón River|Chamelecón	3r
 Rio Chamoso|Chamoso River|Chamoso	3r
 Rio Chança|Chanza River|Chança|Chanza	3r
-Río Chancalá	3cn
+Río Chancalá	3cnŜ
 Rio Chandler|Chandler River|Chandler	3r
 Rio Changaral|Changaral	3r
 Rio Changuinola|Changuinola River|Changuinola	3r
@@ -266,7 +266,7 @@ Rio Chichiregu|Chichiregu River|Chichiregu	3r
 Rio Chichișul|Chichișul River|Chichișul	3r
 Rio Chici|Chici River|Chici	3r
 Rio Chiciura|Chiciura River|Chiciura	3r
-Rio Chico	3crs
+Rio Chico	3crsƊ
 Río chico de Nono	3r
 Rio Chidea|Chidea River|Chidea	3r
 Rio Chiers|Chiers	2r
@@ -286,7 +286,7 @@ Rio Chioara|Chioara River|Chioara	3r
 Rio Chiojdeanca|Chiojdeanca River|Chiojdeanca	3r
 Rio Chiojdul|Chiojdul River|Chiojdul	3r
 Rio Chipeșii|Chipeșii River|Chipeșii	3r
-Río Chiquito	3cn
+Río Chiquito	3cnĸŜ
 Rio Chiraleș|Chiraleș River|Chiraleș	3r
 Rio Chire|Shire River|Chire|Shire	1r
 Rio Chiricanu|Chiricanu River|Chiricanu	3r
@@ -414,7 +414,7 @@ Rio Colagne|Colagne	3r
 Rio Colbe|Koghb|Colbe	3r
 Rio Colin|Colin River|Colin	3r
 Rio Colne|River Colne|Colne	3r
-Rio Colorado|Colorado River|Colorado	1crs
+Rio Colorado|Colorado River|Colorado	1crsĉ
 Rio Colții lui Andrei|Colții lui Andrei River|Colții lui Andrei	3r
 Rio Colții lui Andrei Mari|Colții lui Andrei Mari River|Colții lui Andrei Mari	3r
 Rio Colții lui Andrei Mici|Colții lui Andrei Mici River|Colții lui Andrei Mici	3r
@@ -429,14 +429,14 @@ Rio Comandante Fontoura|Comandante Fontoura	3R
 Rio Comarnic|Comarnic River|Comarnic	3r
 Rio Combahee|Combahee River|Combahee	3r
 Rio Combate|Combate River	3R
-Rio Communities	3cn
+Rio Communities	3cnƇƩ
 Rio Comprido|Comprido River	3R
 Rio Conceição|Conceição River	2R
 Rio Concho|Concho River|Concho	3r
 Rio Conchos|Conchos	2r
 Rio Condrea|Condrea River|Condrea	3r
 Rio Côney|Côney	3r
-Río Congo	3c
+Río Congo	3cŨ
 Rio Congonhas|Congonhas River	3R
 Rio Connecticut|Connecticut River|Connecticut	2r
 Rio Conop|Conop River|Conop	3r
