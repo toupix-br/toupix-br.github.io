@@ -213,6 +213,7 @@ Nas perguntas "feito com X" (24/12, lista `COM_X`) o X pode faltar: "torta" = "T
 Nas "Com a letra X" só vale singular/plural e feminino/masculino, pra ninguém trocar a letra com um sinônimo.
 
 Pergunta sem nenhuma ULTRA (27/12, função `coroaRaras`): as mais raras dela viram ULTRA quando são MÍTICAS ou LENDÁRIAS e poucas (até 10 respostas e até 1/3 da lista; `COROA_MAX` e `COROA_FATIA`).
+Por isso, ao pôr uma resposta famosa como MÍTICA, confira: ela pode virar ULTRA. No refino de 27/12 (fim do `VARREDURA_TXT`) umas 2.200 dessas desceram, e as perguntas que ficariam sem nada no topo ganharam respostas raras de verdade.
 Vale na hora de montar a pergunta, sem mexer nos arquivos de dados. Perguntas de palavra e perguntas fáceis (a mais rara é ÉPICA) ficam como estão.
 
 Raridade de resposta que não está na lista (24/12, função `tetoObvio`): sai das visitas da página na Wikipédia, mas com teto. Nas perguntas do dia a dia,
