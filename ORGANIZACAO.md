@@ -214,6 +214,7 @@ Nas "Com a letra X" só vale singular/plural e feminino/masculino, pra ninguém 
 
 Pergunta sem nenhuma ULTRA (27/12, função `coroaRaras`): as mais raras dela viram ULTRA quando são MÍTICAS ou LENDÁRIAS e poucas (até 10 respostas e até 1/3 da lista; `COROA_MAX` e `COROA_FATIA`).
 Por isso, ao pôr uma resposta famosa como MÍTICA, confira: ela pode virar ULTRA. No refino de 27/12 (fim do `VARREDURA_TXT`) umas 2.200 dessas desceram, e as perguntas que ficariam sem nada no topo ganharam respostas raras de verdade.
+O "refino 2" (mesmo dia) fez o resto: respostas óbvias em mais 143 perguntas e ULTRA nas "Com a letra X" que tinham ficado sem. Para subir a raridade só numa letra, escreva o id dela (`eua_l_m`) e `>u Nome`: subir na pergunta-mãe não passa para as letras (baixar passa).
 Vale na hora de montar a pergunta, sem mexer nos arquivos de dados. Perguntas de palavra e perguntas fáceis (a mais rara é ÉPICA) ficam como estão.
 
 Raridade de resposta que não está na lista (24/12, função `tetoObvio`): sai das visitas da página na Wikipédia, mas com teto. Nas perguntas do dia a dia,
