@@ -1,59 +1,59 @@
 T-S 19 Turov casemate	3u
 Tsable Lake|Tsable	3L
 Tsachdon	3r
-Tsáda	3ce
-Tsada - Tremithousa - Tala (Borders)	3ce
+Tsáda	3ceĢ
+Tsada - Tremithousa - Tala (Borders)	3ceĢ
 Tsa de l'Ano	3m
-Tsafe	3cf
-Tsagaanchuluut	3ac
-Tsagaanders	3ac
-Tsagaandörvölj	3ac
-Tsagaanhayrhan	3ac
-Tsagaannuur	3ac
-Tsagaan-Olom	3ac
-Tsagaan-Ovoo	3ac
-Tsagaan-Owoo	3ac
-Tsagaantüngi	3ac
-Tsagan Aman	3ce
+Tsafe	3cfš
+Tsagaanchuluut	3acř
+Tsagaanders	3acř
+Tsagaandörvölj	3acř
+Tsagaanhayrhan	3acř
+Tsagaannuur	3acř
+Tsagaan-Olom	3acř
+Tsagaan-Ovoo	3acř
+Tsagaan-Owoo	3acř
+Tsagaantüngi	3acř
+Tsagan Aman	3ceŲ
 Tsagan-Khak	3L
-Tsageri	3ac
+Tsageri	3acı
 Tsaggaris Peledriou	3Ot
-Tsaghkaber	3ac
-Tsaghkadzor	3ac
+Tsaghkaber	3acć
+Tsaghkadzor	3acć
 Rio Salcacovite|Tsaghkahovit|Salcacovite	3r
-Tsaghkahovit	3ac
+Tsaghkahovit	3acć
 Tsaghkavet	3m
 Tsaghkevank chapel	3g
-Tsaghkunk’	3ac
-Ts’aghveri	3ac
-Tsahir	3ac
+Tsaghkunk’	3acć
+Ts’aghveri	3acı
+Tsahir	3acř
 Tsähkkok massif	3m
-Tsaile	3cn
+Tsaile	3cnƇƒ
 An t-Sàil Mhòr	3m
 Tsakhvoa	3m
 Tsakkar	3r
 Tsakona Arch Bridge|Tsakona Arch	3Bo
 Tsąkuı Thedá Dezé	3r
 Tsalenjikha Cathedral|Tsalenjikha	2Bg
-Ts’alenjikha	3ac
-Tsalgar	3ac
+Ts’alenjikha	3acı
+Tsalgar	3acř
 Tsalhanqox	3r
 Rio Tsaliet|Tsaliet	3r
-Ts’alk’a	3ac
+Ts’alk’a	3acı
 Tsalka Reservoir	3L
 Parque Nacional Tsambagarav|Tsambagarav Uul National Park|Tsambagarav|Tsambagarav Uul	3BP
 Tsambagarav	3m
 Tsambika Monastery	3Bg
 Tsamblak Hill	3m
-Tsamkanī	3ac
+Tsamkanī	3acą
 Tsamtichay	3r
 Tsannkuen 3C	3M
-Tsant	3ac
+Tsant	3acř
 Tsanta	3m
 Tsanteleina	3m
-Tsanyawa	3cf
+Tsanyawa	3cfš
 Tsao-kiang	3N
-Tsapêraī	3ac
+Tsapêraī	3acą
 Tsarabanjina	3i
 Rio Tsarap|Tsarap River|Tsarap	3r
 Tsarasar	3m
@@ -65,16 +65,16 @@ Tsareva	3r
 Tsarevich	3r
 Tsarevich Chapel in Mariupol	3Bg
 Tsarevna	3N
-Tsarevo	3ce
+Tsarevo	3ceđ
 Pico Tsarigrad|Tsarigrad Peak|Tsarigrad	3m
 Tsariitdon	3r
 Tsari Mali Grad	3Bu
 Tsaritsa	3r
-Tsarítsani	3ce
+Tsarítsani	3ceĵ
 Tsaritsyno museum|Musee de Tsatitsyno|Tsaritsyno	3u
 Tsaritsyno Palace Building	3k
 Tsaritsyno Park + palace|Tsaritsyno Park +	2Bku
-Tsar Kaloyan	3ce
+Tsar Kaloyan	3ceđ
 Tsarouchi islet	3i
 Tsar Palace ensemble in Białowieża	3Bk
 Tsarska Bistritsa	3Bk
@@ -83,23 +83,23 @@ Tsarsko Selo|FC Tsarsko Selo	2Ot
 Tsarskoselsky Railway Bridge|Tsarskoselsky Railway	3Bo
 Tsarskoye Selo	2Bu
 Tsarsky Bridge, Yekaterinburg	3o
-Tsarychanka	3ce
+Tsarychanka	3ceƅ
 Tsata	3r
-Tsau	3cf
+Tsau	3cfĔ
 Tsauchab	3r
 Tsaus	3m
 Tsav	3r
 Tsavo River|Tsavo	2r
 Parque Nacional do Este de Tsavo|Tsavo East National Park|Este de Tsavo|Tsavo East	2BP
 Parque Nacional Tsavo West|Tsavo West National Park|Tsavo West	2BP
-Tsawwassen	3cn
+Tsawwassen	3cnĖ
 Tsaydaychuz Peak|Tsaydaychuz	3m
 TSC Arena	3E
 Tschadinhorn	3m
-Tschagguns	3ce
+Tschagguns	3ceĊ
 Tschaggunser Mittagspitze	3m
 Tschajetuhorn	3m
-Tschanigraben	3ce
+Tschanigraben	3ceĊ
 Castelo Tschanüff|Tschanüff Castle|Tschanüff	3Bk
 Tschaukofall	3BC
 Lago Tschawinersee|Tschawinersee	3L
@@ -113,7 +113,7 @@ Tschenglsburg	3Bk
 Tschenglser Hochwand	3m
 Lago de Tscheppa|Lej da la Tscheppa|Tscheppa	3L
 Tschermakfjellet	3m
-Tschernitz	3ce
+Tschernitz	3ceĤ
 Tscheyeck|Tscheyegg	3m
 Tschiernock	3m
 Tschifflicker Burg	3k
@@ -131,48 +131,48 @@ Tschuffert Peak|Tschuffert	3m
 Tschuggen	3m
 TSC Zweibrücken	3Ot
 TS Duchess of Montrose	3N
-Tse-Agberagba	3cf
+Tse-Agberagba	3cfš
 Cone Tseax|Tseax Cone	3m
 Tsebrisberg	3m
 Tsechetlyar	3r
 Tsech'i River|Tsech'i	3r
 Tseden	3r
-Tseel	3ac
+Tseel	3acř
 Tsekone Ridge	3m
 Tsekuri	3m
-Tselina	3ce
-Tselinnoye	2ce
+Tselina	3ceŲ
+Tselinnoye	2ceŲƅ
 Tselovalnikova	3m
 Tselubani	3m
 Tselyuga	3r
 Tsema	3r
 Tsemaror	3r
 FC Tsement Mikhaylovka|Tsement Mikhaylovka	3Ot
-Tsementnozavodskiy	3ce
-Tsementnyy	3ce
+Tsementnozavodskiy	3ceŲ
+Tsementnyy	3ceŲ
 Tsemperou	3m
-Tsengel	3ac
+Tsengel	3acř
 Tsengel Khairkhan	3m
-Tsenher	3ac
+Tsenher	3acř
 Tsenivka	3r
 Tsenku Waterfall	3BC
-Tsenovo	3ce
-Tsentoroy	3ce
+Tsenovo	3ceđ
+Tsentoroy	3ceŲ
 Tsentralny Bridge|Tsentralny	3Bo
 Tsentralnyi Profsoyuz Stadion	3E
 Tsentral'nyi Stadion	3E
-Tsentral’nyy	3ce
+Tsentral’nyy	3ceŲ
 Tsentsy	3r
 Tsepel	3r
 Tsepiya	3r
 Tsepyol	3r
-Tséri	3ce
+Tséri	3ceĢ
 Tserik-Kyol	3L
 Tserkva	3r
 Tserovo Waterfall	3C
-Tses	3cf
+Tses	3cfş
 Tsesarevich	2N
-Tsetsegnuur	3ac
+Tsetsegnuur	3acř
 Tsetserleg	3ac
 Tsetsyno Fortress	3Bk
 Lago de Tseuzier|Lac de Tseuzier|Tseuzier	3L
@@ -196,7 +196,7 @@ TSG Pfeddersheim	3Ot
 TSG Sprockhövel	3Ot
 TSG Thannhausen	3Ot
 MV TSgt John A. Chapman|TSgt John A. Chapman	3N
-Tshabong	3cf
+Tshabong	3cfĔ
 Tshakhuma Tsha Madzivhandila F.C.|Tshakhuma Tsha Madzivhandila	3t
 Tshaneni	3cf
 Lake Tshangalele|Tshangalele	3L
@@ -211,27 +211,26 @@ Tshopo Bridge|Tshopo	3Bo
 Tsho Rolpa	3L
 Tshuapa River|Tshuapa	2r
 Tshwane University of Technology	3U
-Tshwane University of Technology women's football club	3t
 Tsiafajavona	3m
 Tsiarta	3m
-Tsiatsan	3ac
+Tsiatsan	3acć
 Tsiatsiapas Mansion	3u
-Tsibanobalka	3ce
+Tsibanobalka	3ceŲ
 Tsibritsa	3r
-Tsibulev	3ce
+Tsibulev	3ceƅ
 Tsichli Bampa	3i
 Tsidjé	3cf
-Tsiflikópoulo	3ce
-Tsikalariá	3ce
+Tsiflikópoulo	3ceĵ
+Tsikalariá	3ceĵ
 Tsikhe mountain|Tsikhe	3m
-Tsikhisdziri	3ac
+Tsikhisdziri	3acı
 Tsiklitiras Pylos F.C.|Tsiklitiras Pylos	3Ot
 Tsilenga	3r
 Lago Chilko|Tŝilhqox Biny|Chilko	3L
 Tsilin church|Tsilin	3g
 Catedral de Tsilkani|Tsilkani Cathedral|Tsilkani	3Bg
 Tsilma	2r
-Tsilna	3cer
+Tsilna	3cerŲ
 Tŝ’ilʔoŝ	3m
 Lake Tsimanampetsotsa|Tsimanampetsotsa	2L
 Tsimasham	3ac
@@ -239,12 +238,12 @@ Tsimbeo	3cf
 Tsim Chau	3i
 Tsiminka	3r
 Tsimintiri	3i
-Tsimkavichy	3ce
+Tsimkavichy	3ceĕ
 Tsimla	3r
-Tsimlyansk	3ce
+Tsimlyansk	3ceŲ
 Tsimlyanskiye Peski	3d
 Tsimlyansk Reservoir	2L
-Ts’inandali	3ac
+Ts’inandali	3acı
 Tsinandali Park	3Bu
 Tsing Chau	3i
 Tsing Fung Street Flyover	3o
@@ -261,9 +260,8 @@ Tsing Yi Bridge|Tsing Yi	3Bo
 Tsing Yi Peak|Tsing Yi	3m
 Tsing Yi North Bridge|Tsing Yi North	3Bo
 Tsiolkovskiy Island|Tsiolkovskiy	3i
-Tsiolkovskiy	3ce
+Tsiolkovskiy	3ceŲ
 Tsiolkovsky memorial house	3Bu
-Tsiolkovsky State Museum of the History of Cosmonautics	3Bu
 Tsiombe	3cf
 Tsipa River|Tsipa	2r
 Tsipilya	3L
@@ -289,7 +287,7 @@ Tsit Wing Coffee Co	3M
 Tsivi River|Tsivi	3r
 Tsivi	3m
 Tsivil	2r
-Tsivil’sk	3ce
+Tsivil’sk	3ceŲ
 Tsivlou lake|Tsivlou	3L
 Tsjerke oan it Dok	3g
 Tsjerke op 'e Terp	3g
@@ -316,7 +314,7 @@ TSMV Brading	3N
 TSMV Shanklin	3N
 Tsna	2r
 Tsna River|Tsna	2r
-Ts’nori	3ac
+Ts’nori	3acı
 Tsoboje	3m
 Tsodilo Hills	3m
 Tsoilaunung Island|Tsoilaunung	3i
@@ -326,7 +324,7 @@ Tsokur	3L
 Tso Lhamo Lake|Tso Lhamo	3L
 Tsolum River|Tsolum	3r
 Rio Tsomo|Tsomo River|Tsomo	3r
-Tsomog	3ac
+Tsomog	3acř
 Tso Moriri	2L
 Tson	3r
 Lago Tsonag|Cona Lake|Tsonag|Cona	3L
@@ -334,12 +332,12 @@ Tsondab	3r
 Tsonevo Reservoir	3L
 Lake Tsongmo|Tsongmo	2L
 Tso Ngön	3L
-Tsoohor	3ac
+Tsoohor	3acř
 Lake Tsopa|Tsopa	3L
 Tsopi fortress	3Bk
 Tso Tang	3L
-Tsotíli	3ce
-Tsotsin-Yurt	3ce
+Tsotíli	3ceĵ
+Tsotsin-Yurt	3ceŲ
 Mount Tsotsorkov|Tsotsorkov	3m
 Tsougria	2i
 Tsouka Chalkis	3i
@@ -350,19 +348,19 @@ Tsouka Patmou	3i
 Tsoukari Bridge|Tsoukari	3o
 Tsounkriaki Skiathou	3i
 Tsoutsouli	3m
-Tsovagyugh	3ac
-Tsovak	3ac
-Tsovasar	3ac
-Tsovazard	3ac
-Tsovinar	3ac
-Tsowkêy	3ac
+Tsovagyugh	3acć
+Tsovak	3acć
+Tsovasar	3acć
+Tsovazard	3acć
+Tsovinar	3acć
+Tsowkêy	3acą
 TS Patriot State	3N
 TS Playfair	3N
 TS Pretoria	3N
-Ts’q’alt’ubo	3ac
-Tsqnet’i	3ac
+Ts’q’alt’ubo	3acı
+Tsqnet’i	3acı
 TS Queen Mary	3N
-Tsrār Sharīf	3ac
+Tsrār Sharīf	3acĿ
 Tsraudon	3r
 TSR Olympia Wilhelmshaven	3Ot
 Igreja Tsromi|Church of Tsromi|Tsromi	3Bg
@@ -413,9 +411,9 @@ Tsu	3ac
 Japanese destroyer Tsubaki|Tsubaki	3N
 Tsubaki	3N
 Mount Tsubakuro|Tsubakuro	3m
-Tsubame	3ac
+Tsubame	3acń
 Tsubame Industrial Materials Museum|Tsubame Industrial Materials	3Bu
-Tsubata	3ac
+Tsubata	3acń
 Tsubata Museum of Local History	3u
 Tsube Castle|Tsube	3k
 Tsubo River|Tsubo-gawa|Tsubo	3r
@@ -425,7 +423,7 @@ Mount Tsubone|Tsubone	3m
 Tsu Castle	3Bk
 Tsuchimaya Resource Center	3u
 Tsuchiura Castle|Tsuchiura	3Bk
-Tsuchiura	3a
+Tsuchiura	3ań
 Tsuchiura City Museum|Tsuchiura City	3u
 Tsu City College	3U
 Tsuda University|Tsuda	3U
@@ -433,7 +431,7 @@ Tsuen Wan	3act
 Japanese destroyer Tsuga|Tsuga	3N
 Mount Tsugadachinoatama|Tsugadachinoatama	3m
 Japanese cruiser Tsugaru|Tsugaru	3N
-Tsugaru	3ac
+Tsugaru	3acń
 Tsugaru-han Neputa Village	3u
 Tsugaru Kokeshi Museum|Tsugaru Kokeshi	3u
 Tsugaru Maru	3N
@@ -441,7 +439,7 @@ Tsugaru Traditional Craft Centre	3u
 Tsugawa Castle|Tsugawa	3k
 Igreja de Tsughrughashenia|Tsughrughasheni Church|Tsughrughashenia|Tsughrughasheni	3Bg
 Tsugitaka Taroko National Park|Tsugitaka Taroko	3BP
-Tsuiki	3ac
+Tsuiki	3acń
 Tsui Sing Lau Pagoda	3BT
 Tsuitachi Mochi	3M
 Tsui Wah Restaurant	3M
@@ -449,7 +447,7 @@ Tsūji Island|Tsūji	3i
 Tsūjun Bridge|Tsūjun	3Bo
 Tsukahara Ruins	3Bu
 Tsukaikoku	3i
-Tsukawaki	3ac
+Tsukawaki	3acń
 Tsuken Island|Tsuken	3i
 Tsukigata Kabato Museum|Tsukigata Kabato	3u
 Tsukiji Bridge|Tsukiji	3o
@@ -465,15 +463,15 @@ Tsukuba Expo Center	3u
 Tsukuba Gakuin University|Tsukuba Gakuin	3U
 Tsukuba International University|Tsukuba International	3U
 Tsukuba International Junior College	3U
-Tsukubamirai	3ac
+Tsukubamirai	3acń
 Tsukuda Island|Tsukuda	3i
 Tsukuda Bridge|Tsukuda	3o
 Tsukuda Small Bridge|Tsukuda Small	3o
-Tsukumiura	3ac
+Tsukumiura	3acń
 TSUKUMO	3M
 Tsukumo Bridge|Tsukumo	3o
-Tsul-Ulaan	3ac
-Tsuma	3ac
+Tsul-Ulaan	3acř
+Tsuma	3acń
 Tsumago Castle|Tsumago	3k
 Tsumagoi History Museum|Tsumagoi History	3u
 Tsumaki Castle|Tsumaki	3k
@@ -490,21 +488,21 @@ Tsunohazu Girder	3o
 Tsunomure Castle|Tsunomure	3Bk
 Tsunoshima Bridge|Tsunoshima	3Bo
 Tsunoshima	3i
-Tsurib	3ce
+Tsurib	3ceŲ
 Tsuru University|Tsuru	3U
 Tsuru River|Tsuru	3r
-Tsuru	3ac
+Tsuru	3acń
 Tsuru City Museum of Mercantile House	3u
 Tsuruga Castle|Tsuruga	3Bk
-Tsuruga	3ac
+Tsuruga	3acń
 Tsuruga College	3U
 Tsuruga Municipal Museum|Tsuruga Municipal	3Bu
 Tsuruga Nursing University|Tsuruga Nursing	3U
 Tsurugaoka Castle|Tsurugaoka	3Bk
-Tsurugashima	3ac
+Tsurugashima	3acń
 Mount Tsurugata|Tsurugata	3m
 Mount Tsurugi|Tsurugi	2m
-Tsurugi-asahimachi	3ac
+Tsurugi-asahimachi	3acń
 Tsurui Museum of Art	3u
 Tsurui Sports Square	3E
 Tsurumi River|Tsurumi	3r
@@ -514,13 +512,13 @@ Tsurumi Bridge|Tsurumi	3o
 Tsurumigawa Bridge|Tsurumigawa	3o
 Tsurumi Tsubasa Bridge|Tsurumi Tsubasa	3Bo
 Tsuru-no-Mai Bridge|Tsuru-no-Mai	3o
-Tsuruoka	3a
+Tsuruoka	3ań
 Tsuruoka Art Forum	3u
 Tsuruoka National College of Technology	3U
-Tsurusaki	3ac
+Tsurusaki	3acń
 Tsuru Shima	3i
 Tsuruya	3M
-Tsushima|Japanese cruiser Tsushima	2Nac
+Tsushima|Japanese cruiser Tsushima	2Nacń
 Japanese escort ship Tsushima|Tsushima	3N
 Tsushima Museum|Tsushima	3u
 Tsushima Maru	3N
@@ -539,7 +537,7 @@ Mount Tsutsujo|Tsutsujo	3m
 Tsuwano Castle|Tsuwano	3Bk
 Tsuwano Kyōdokan	3u
 Tsuyama Castle|Tsuyama	3Bk
-Tsuyama	3ac
+Tsuyama	3acń
 Tsuyama Archives of Western Learning	3u
 Tsuyama National College of Technology	3U
 Tsuyama Railroad Educational Museum|Tsuyama Railroad Educational	3Bu
@@ -560,7 +558,7 @@ TSV Buchbach	3Ot
 TSV Chemie Premnitz	3Ot
 TSV Detmold	3Ot
 TSV Eintracht Stadtallendorf	3Ot
-Tsvetochnoye	3ce
+Tsvetochnoye	3ceƅ
 Tsvetyn	3r
 TSV Gerbrunn	3Ot
 TSV Germania Windeck	3Ot
@@ -573,7 +571,7 @@ TSV Hanau	3Ot
 TSV Hartberg	2O
 TSV Havelse	2Ot
 TSV Hirschaid	3Ot
-Tsvitkove	3ce
+Tsvitkove	3ceƅ
 TSV Kottern	3Ot
 TSV LONGA	3Ot
 TSV Marl-Hüls	3Ot
@@ -598,11 +596,11 @@ Tswapong Hills	3m
 TS Woltmershausen	3Ot
 TSX Broadway	3ABT
 Tsybikha	3r
-Tsybli	3ce
-Tsybulevka	3ce
+Tsybli	3ceƅ
+Tsybulevka	3ceƅ
 Tsybulnik River|Tsybulnik	3r
 Tsydovka	3r
-Tsyelyakhany	3ce
+Tsyelyakhany	3ceĕ
 Tsyganka	3r
 Tsyhanka	3r
 Tsynga	3r
@@ -612,5 +610,5 @@ Tsypina	3r
 Tsypka	3r
 Tsyrkikal	3r
 Tsytsa River|Tsytsa	3r
-Tsyurupyns’k	3ce
+Tsyurupyns’k	3ceƅ
 Tsz Kan Chau	3i

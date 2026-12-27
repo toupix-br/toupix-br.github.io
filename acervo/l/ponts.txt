@@ -1,4 +1,4 @@
-Ponts	3ce
+Ponts	3ceī
 Pont Saint-André	3o
 Pont Saint-Antoine, Clisson	3Bo
 Ponte Saint-Bénézet|pont Saint-Bénézet|Saint-Bénézet	2Bo
@@ -8,9 +8,9 @@ Pont Saint-Christophe	3o
 Pont Saint-Côme	3o
 Pont Sainte-Anne	3o
 Pont Sainte-Élisabeth	3o
-Pont-Sainte-Marie	3ce
-Pont-Sainte-Maxence	3ce
-Pont-Saint-Esprit	3ce
+Pont-Sainte-Marie	3ceĮ
+Pont-Sainte-Maxence	3ceĮ
+Pont-Saint-Esprit	3ceĮ
 Pont Saint-Esprit, Bayonne	3Bo
 Pont Saint-François	3o
 Pont Saint-Georges	3o
@@ -22,23 +22,23 @@ Pont Saint-Laurent	3Bo
 Ponte Saint-Louis|pont Saint-Louis|Saint-Louis	2Bo
 Pont Saint-Louis	3Bo
 Pont Saint-Martial	3Bo
-Pont Saint-Martin	2Bceo
+Pont Saint-Martin	2BceoĮł
 Pont Saint Martin Castle|Pont Saint Martin	3Bk
 pont Saint-Michel	2Bo
 pont Saint-Mihiel	3o
 Pont Saint-Nicolas	3o
-Pont-Saint-Pierre	3ce
+Pont-Saint-Pierre	3ceĮ
 pont Saint-Pierre de Toulouse	3Bo
 Pont Saint-Roch	3o
 Pont Saint-Thomas	3Bo
-Pont-Saint-Vincent	3ce
-Pont-Salomon	3ce
+Pont-Saint-Vincent	3ceĮ
+Pont-Salomon	3ceĮ
 Pontsatyvis	3r
 Pont Savoyard	3o
 Pontsaytya	3r
 Ponts Bernard	3Bo
 Ponts Chartrains	3Bo
-Pont-Scorff	3ce
+Pont-Scorff	3ceĮ
 Pont Scott	3Bo
 Ponts Couverts, Strasbourg	3Bo
 Ponts de Campelles	3o
@@ -46,7 +46,6 @@ Ponts de Cubzac	3Bo
 Ponts de Gombrèn	3o
 Ponts de la Mulatière	3o
 Ponts de la route des Courses	3o
-Ponts del ferrocarril de Can Palau i de Gallicant	3o
 Ponts de l'Île	3Bo
 Ponts de Llanars	3o
 Ponts del Relliquer	3o
@@ -70,7 +69,6 @@ Pont sobre el Fluvià	3o
 Pont sobre el Llobregat	3Bo
 Pont sobre el riu Francolí	3o
 Pont sobre el riu Ser	3o
-Pont sobre la riera de Sant Sebastià dels Gorgs	3o
 Pont sobre la riera d'Osor	3o
 Ponte Sous-Terre|Pont Sous-Terre|Sous-Terre	3Bo
 Pont Spin'à Cavallu	3Bo
@@ -79,7 +77,6 @@ Pont St. Jean du Gard	3Bo
 Pont sur la Cure	3o
 Pont sur la Durèze	3o
 Pont sur la Laye	3Bo
-Pont sur la Loue de Mouthier-Haute-Pierre	3o
 Pont sur la Loue de Vuillafans	3o
 Pont sur l'Alrance de Brousse-le-Château	3Bo
 Pont sur la rue de Gouédic	3o
@@ -105,8 +102,8 @@ Pont sur le Sânon	3o
 Pont sur l’Isch	3o
 Pont sur l'Orbise	3o
 Pont sur l'Ouvèze	3o
-Pont-sur-Sambre	3ce
-Pont-sur-Yonne	3ce
+Pont-sur-Sambre	3ceĮ
+Pont-sur-Yonne	3ceĮ
 Pont suspendu d'Ancenis	3Bo
 Pont suspendu de Beauregard	3o
 Pont suspendu de Bonneuil-Matours	3o

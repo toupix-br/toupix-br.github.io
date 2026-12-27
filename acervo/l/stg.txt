@@ -25,7 +25,7 @@ St George River|St George	3r
 St. George Church|St. George|St George	2g
 St. George Cathedral|St. George	3g
 USS St. George|St. George	3N
-St. George	3cn
+St. George	3cnĖ
 St. George and St. Adalbert Church|St. George and St. Adalbert	3g
 St. George Antiochian Orthodox Church|St. George Antiochian Orthodox	2Bg
 St. George Antiochian Orthodox Cathedral|St. George Antiochian Orthodox	3Bg
@@ -37,7 +37,6 @@ St George Cathedral, Nea Zichni	3g
 St. George Chapel	3Bg
 St. George chapel in Vilnius	3g
 St. George church, Acre	3Bg
-St. George Church and Name of Mary, Zagreb	3g
 St. George church in Brașov	3g
 St. George church in Chișinău	3Bg
 St. George Church in Crni Kao	3g
@@ -54,11 +53,10 @@ St George in the East	3Bg
 St George in the Fields, Hockley	3g
 St. George Island Bridge|St. George Island	3o
 St. Georgen	3g
-St. Georgen am Längsee	3ce
+St. Georgen am Längsee	3ceĊ
 St. George of Kratovo Church|St. George of Kratovo	3g
 St George of the Greeks, Famagusta	3g
 St George of the Latins	3Bg
-St. George Orthodox Church, Chandanapally	3g
 St. George Orthodox Church, Puthuppally	3g
 St. George, Piran parish church|St. George, Piran parish	3Bg
 Catedral São Jorge de Adis Abeba|St. George's Cathedral|São Jorge de Adis Abeba|St. George's	2Bg
@@ -69,13 +67,13 @@ St. George's Island|St. George's	3i
 St. George's University|St. George's	3U
 St Georges A.F.C.|St Georges	3Ot
 St. Georges Bridge|St. Georges	3o
-St. Georges	3e
+St. Georges	3eİ
 St. George Saints Football Club	3t
 St. George's Anglican Church|St. George's Anglican|St. George's Anglican (Round)	2Bg
 St. George's Anglican Church, Berlin	3Bg
 St George’s Anglican Church, Tunis	3g
 St. George's Basilica|Saint George Basilica	2Bg
-St Georges Basin	3Lc
+St Georges Basin	3Lcċ
 St George's, Bloomsbury	3Bg
 St. George's Cathedral, Amman	3Bg
 St. George's Cathedral, Freetown	3Bg
@@ -143,18 +141,13 @@ St. George's Episcopal Church|St. George's Episcopal	3Bg
 St. George's Girls' School	3U
 St. George's Greek Orthodox Cathedral|St. George's Greek Orthodox	3Bg
 St George's, Hanover Square	3Bg
-St George Shrine Pilgrim Centre Kulathuvayal	3g
-St George’s Interdenominational Chapel, Heathrow Airport	3g
 St George's Minster	3Bg
 St. George's Oratory|Oratorio di San Giorgio	3Bg
-St George's Roman Catholic Church, Taunton	3g
 St. George's SC	3t
 St. George's Syrian Catholic Church|St. George's Syrian Catholic	3Bg
 St George's Tower	3BT
 St George's-Tron Church|St George's-Tron	3Bg
-St. George & St. Shenouda Coptic Orthodox Church|St. George & St. Shenouda Coptic Orthodox	3g
 St. George's United Methodist Church|St. George's United Methodist	3g
-St. George Syro-Malabar Catholic Basilica, Angamaly	3Bg
 St George the Conqueror Chapel Mausoleum	3Bu
 St George the Martyr	3g
 St George the Martyr Holborn	3g
@@ -207,14 +200,12 @@ St Giles' Church, Imber	3g
 St. Giles-Church in Inowłódz	3g
 St Giles' Church, Longstone	3g
 St Giles' Church, Normanton, Derby	3g
-St Giles' Church of Scotland, High Street, Elgin	3g
 St Giles' Church, Oxford	3g
 St. Giles' Church, Pontefract	3g
 St Giles in the Fields, Holborn	3Bg
 St Giles-without-Cripplegate	3Bg
 St Giles, Wormshill	3g
 St. Giragos Armenian Church|St. Giragos Armenian	2Bg
-St. Gobnet's Church (Kilgobnet) Innisheer	3g
 St. Godehard	3Bg
 St. Godehard's Rotunda, Strzelin	3g
 St. Göran's Church ruin	3g
@@ -233,11 +224,8 @@ St Gregory's Church, Norwich	3g
 St Gregory's Church, Preshome	3g
 St Gregory's Minster	3Bg
 St. Gregory the Great Armenian Church|St. Gregory the Great Armenian	3Bg
-St Gregory the Great's Church, Small Heath	3g
 St. Gregory the Illuminator Cathedral|St. Gregory the Illuminator	3Bg
 St. Gregory the Illuminator	3g
-St. Gregory the Illuminator Cathedral, Athens	3Bg
-São Gregório, o Iluminador Catedral, São Paulo|St. Gregory the Illuminator Cathedral, São Paulo	3Bg
 St. Gregory the Illuminator's Church|St. Gregory the Illuminator's	3Bg
 St. Grigor Church|St. Grigor	2g
 St Grwst's Church|St Grwst's	3g

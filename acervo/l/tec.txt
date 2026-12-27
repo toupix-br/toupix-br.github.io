@@ -1,42 +1,41 @@
-Tecacahuaco	3cn
-Tecajec	3cn
-Tecali	3cn
-Tecalitlán	3cn
-Tecalpulco	3cn
-Tecama	3cn
-Tecámac	3cn
-Tecámac de Felipe Villanueva	3cn
+Tecacahuaco	3cnŜ
+Tecajec	3cnŜ
+Tecali	3cnŜ
+Tecalitlán	3cnŜ
+Tecalpulco	3cnŜ
+Tecama	3cnŜ
+Tecámac	3cnŜ
+Tecámac de Felipe Villanueva	3cnŜ
 Tecamachalco F.C.|Tecamachalco	3t
-Tecamachalco	3cn
+Tecamachalco	3cnŜ
 Tecamachalco Sur	3t
-Tecamalucan	3cn
+Tecamalucan	3cnŜ
 Tecapa	3m
-Tecario	3cn
-Tecate	3cn
+Tecario	3cnŜ
+Tecate	3cnŜ
 Tecate Peak|Tecate	3m
-Tecax	3cn
-Tecaxic	3cn
-Tecchiena	3ce
+Tecax	3cnŜ
+Tecaxic	3cnŜ
+Tecchiena	3ceł
 Tece Castle|Tece	3Bk
 Tech	2r
 Techa|Techa River	2r
-Techachaltitla	3cn
-Techaluta de Montenegro	3cn
+Techachaltitla	3cnŜ
+Techaluta de Montenegro	3cnŜ
 Têche	3r
 Techelsberger Kleinsee	3L
 TECH Universidad Tecnológica|TECH Global University|TECH Global	3U
-Techichili	3cn
+Techichili	3cnŜ
 Techiman	3cf
 Techiman Eleven Wonders FC|Techiman Eleven Wonders	3t
 The Tech Interactive	3Bu
 Techi Reservoir	3L
 Lake Techirghiol|Techirghiol	2L
-Techirghiol	3ce
+Techirghiol	3ceŰ
 Techirghiol TV Tower	3BT
 Techmania Science Center	3Bu
 Technical College, Yamagata University|Technical College, Yamagata	3U
 Technical College, Yamaguchi University|Technical College, Yamaguchi	3U
-Technical Junior College University of Osaka Prefecture	3U
 Technical Museum in Brno	3Bu
 Technical Museum Nizhny Novgorod	3u
 Technical Museum of East Iceland	3u
@@ -48,8 +47,6 @@ Technical Naval Museum at La Spezia	3Bu
 Technical Trainers College	3U
 Technical University in Zvolen	3U
 Universidade Técnica de Angola|Technical University of Angola|Técnica de Angola	3U
-Technical University of Applied Sciences Wildau	3U
-Technical University of Applied Sciences Würzburg-Schweinfurt	3U
 Technical University of British Columbia	3U
 Technical University of Civil Engineering of Bucharest|Universitatea Tehnică de Construcții	3U
 Technical University of Cluj-Napoca	3U
@@ -94,7 +91,6 @@ Technische Hochschule Georg Agricola	3U
 Technische Hochschule Leuna-Merseburg	3U
 Technische Hochschule Lübeck	3U
 Mannheim Technical University of Applied Sciences|Technische Hochschule Mannheim	3U
-Universidade de Ciências Aplicadas Georg-Simon-Ohm Nuremberga|Technische Hochschule Nuremberg Georg Simon Ohm|Ciências Aplicadas Georg-Simon-Ohm Nuremberga	3U
 Universidade de Ciências Aplicadas Ostwestfalen-Lippe|Technische Hochschule OWL|Ciências Aplicadas Ostwestfalen-Lippe	3U
 Technische Marineschule Kiel	3U
 Technische Sammlungen Dresden	3Bu
@@ -107,7 +103,6 @@ Technoda - Hadera	3Bu
 TechnoFirst FaceOcean	3N
 Techno India University|Techno India	3U
 Technological University|Technological	3U
-Technological Educational Institute of Peloponnese	3U
 Technological Institute of Celaya	3U
 Technological Institute of Ensenada	3U
 Technological Institute of Querétaro	3U
@@ -132,9 +127,6 @@ Universidade Tecnológica do Panamá|Technological University of Panama|Tecnoló
 Universidad Tecnológica De Pereira|Technological University of Pereira	3U
 Universidade Tecnológica de Santiago|Technological University of Santiago|Tecnológica de Santiago	3U
 Technological University of the Mixteca	3U
-Technological University of the Philippines	3U
-Technological University of the Philippines-Cavite Campus	3U
-Technological University of the Philippines-Visayas Campus	3U
 Technological University, Pakokku	3U
 Technological University, Panglong	3U
 Technological University, Pathein	3U
@@ -155,13 +147,13 @@ Techron	3M
 Techrules	3M
 TechStyle Fashion Group	3M
 Tech University of Korea	3U
-Tecirli	3ac
+Tecirli	3acƃ
 Castelo de Teck|Teck	3Bk
 Tecka River|Tecka	3r
-Tecka	3cs
+Tecka	3csĉ
 Teckberg	3m
-Tecklenburg	3Bcek
-Teckomatorp	3ce
+Tecklenburg	3BcekĤ
+Teckomatorp	3ceŶ
 Museu da Técnica|National Museum of Science and Technology|Técnica	2Bu
 Universidade Técnica Academia de Minas de Freiberg|Freiberg University of Mining and Technology|Técnica Academia de Minas de Freiberg	2U
 Universidade Técnica Chalmers|Chalmers University of Technology|Técnica Chalmers	2U
@@ -186,7 +178,7 @@ Universidade Técnica do Oriente Médio|Middle East Technical University|Técnic
 Universidade Técnica Estatal Bauman de Moscou|Bauman Moscow State Technical University|Técnica Estatal Bauman de Moscou|Bauman Moscow State Technical	2U
 Universidade Técnica Federico Santa María|Federico Santa María Technical University|Técnica Federico Santa María|Federico Santa María Technical	3U
 Universidade Técnica Tadeusz Kościuszko|Kraków University of Technology|Técnica Tadeusz Kościuszko	2U
-Club Deportivo Técnico Universitario|Técnico Universitario	3t
+Club Deportivo Técnico Universitario|Técnico Universitario	3tĀ
 Museu da Tecnologia da ULBRA|Tecnologia da ULBRA	3u
 Universidade de Tecnologia de Hefei|Hefei University of Technology|Tecnologia de Hefei	3U
 Universidade de Tecnologia de Helsínquia|Helsinki University of Technology|Tecnologia de Helsínquia	2U
@@ -208,45 +200,45 @@ Universidade Tecnológica do Tennessee|Tennessee Technological University|Tecnol
 Universidade Tecnológica Federal do Paraná|Tecnológica Federal do Paraná	2U
 Universidade Tecnológica Nacional|National Technological University|Tecnológica Nacional|National Technological	3U
 Tecnológico de Antioquia	2U
-Tecnológico de Pucallpa	3t
+Tecnológico de Pucallpa	3tĀ
 Museu Tecnológico Ferroviário do Funicular|Railway Technology Museum|Tecnológico Ferroviário do Funicular|Railway Technology	3u
-Tecoac (Santa María Nativitas)	3cn
-Tecoanapa	3cn
-Tecolapan	3cn
-Tecolcuautla	3cn
-Tecolotlán	3cn
-Tecolots	3cn
-Tecoltepec	3cn
-Tecoluca	3c
-Tecoluta 2da. Sección	3cn
+Tecoac (Santa María Nativitas)	3cnŜ
+Tecoanapa	3cnŜ
+Tecolapan	3cnŜ
+Tecolcuautla	3cnŜ
+Tecolotlán	3cnŜ
+Tecolots	3cnŜ
+Tecoltepec	3cnŜ
+Tecoluca	3cŻ
+Tecoluta 2da. Sección	3cnŜ
 Tecolutla River|Tecolutla	3r
-Tecolutla	3cn
-Tecomán	3cn
-Tecomatán	3cn
-Tecomatepec	3cn
-Tecomates	3cn
-Tecomatlán	3cn
-Tecomavaca	3cn
-Tecominoacán	3cn
+Tecolutla	3cnŜ
+Tecomán	3cnŜ
+Tecomatán	3cnŜ
+Tecomatepec	3cnŜ
+Tecomates	3cnŜ
+Tecomatlán	3cnŜ
+Tecomavaca	3cnŜ
+Tecominoacán	3cnŜ
 Tecora	3N
 Club Deportivo Estudiantes Tecos|Tecos F.C.|Tecos	2t
-Tečovice	3ce
-Tecozautla	3cn
-Técpan de Galeana	3cn
+Tečovice	3ceģ
+Tecozautla	3cnŜ
+Técpan de Galeana	3cnŜ
 Tecpán Guatemala	3c
-Tecpantzacoalco	3cn
-Tecpatán	3cn
-Tectitán	3c
-Tecuala	3cn
-Tecualilla	3cn
-Tecualtitán	3cn
+Tecpantzacoalco	3cnŜ
+Tecpatán	3cnŜ
+Tectitán	3cĶ
+Tecuala	3cnŜ
+Tecualilla	3cnŜ
+Tecualtitán	3cnŜ
 Tecuamburro	2mv
-Tecuanipa	3cn
-Tecuanipan	3cn
+Tecuanipa	3cnŜ
+Tecuanipan	3cnŜ
 Tecuci	3ce
-Tecuexcontitlán (Tecoescontitlán)	3cn
-Teculután	3c
+Tecuexcontitlán (Tecoescontitlán)	3cnŜ
+Teculután	3cĶ
 USS Tecumseh|Tecumseh	3N
 Mount Tecumseh|Tecumseh	3m
-Tecumseh	2cn
+Tecumseh	2cnƇƢƧƭ
 TEC VV	3t

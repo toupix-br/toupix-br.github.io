@@ -1,21 +1,21 @@
 Eiao	2i
 Eiavatnet	3L
-Eibar	3e
-Eibau	3ce
-Eibelstadt	3ce
+Eibar	3eī
+Eibau	3ceĤ
+Eibelstadt	3ceĤ
 Eibenberg	3m
 Eibensee	3L
-Eibenstock	3ce
+Eibenstock	3ceĤ
 Eiberg	3m
-Eibergen	3ce
-Eibiswald	3ce
+Eibergen	3ceţ
+Eibiswald	3ceĊ
 Eiblgupf	3m
 Eiblkogel	3m
 Eiblschrofen	3m
 Eibsee	2L
-Eich	3ce
+Eich	3ceĚ
 Eichbach	3r
-Eichberg	2cem
+Eichberg	2cemĊĚ
 Eichberg Tower	3BT
 Eichel	3r
 Eichelbach	3r
@@ -24,48 +24,48 @@ Eichelberg-Tower	3T
 Eichelnkopf	3m
 Eichelspitze	3m
 Eichelspitzturm	3T
-Eichenau	3ce
+Eichenau	3ceĤ
 Eichen-Bach	3r
-Eichenbarleben	3ce
-Eichenberg	3ce
+Eichenbarleben	3ceĤ
+Eichenberg	3ceĊ
 USS Eichenberger|Eichenberger	3N
 Eichenberger Bach	3r
-Eichenbühl	3ce
-Eichendorf	3ce
+Eichenbühl	3ceĤ
+Eichendorf	3ceĤ
 Eichener See	3L
-Eichenried	3ce
+Eichenried	3ceĤ
 Eichenturm	3T
 Eichenwaldgraben	3r
-Eichenzell	3ce
+Eichenzell	3ceĤ
 Eichenzeller Warte	3T
 Eicher	3M
 Eicher See	3L
 Eichert	3m
-Eichfeld	3ce
+Eichfeld	3ceĊ
 Eich Gate	3BT
-Eichgraben	3ce
+Eichgraben	3ceĊ
 Eichholz Info Center	3u
 Eichholzkopf	3m
-Eichigt	3ce
+Eichigt	3ceĤ
 Eichkogel	3m
 Eichorst Island|Eichorst	3i
 Eichsfelder Heimatmuseum	3Bu
 Eichstädter Warte	3k
 Eichstätt Cathedral|Eichstätt	2Bg
-Eichstätt	3ce
-Eichstetten	3ce
-Eichwalde	3ce
+Eichstätt	3ceĤ
+Eichstetten	3ceĤ
+Eichwalde	3ceĤ
 Eickelberg Peak|Eickelberg	3mv
-Eickendorf	3ce
-Eicklingen	3ce
+Eickendorf	3ceĤ
+Eicklingen	3ceĤ
 Eickumer Mühlenbach	3r
 Eidai S.C.	3t
 Eidanger Church|Eidanger	3Bg
 Eid Church	2Bg
 Eide Church|Eide	3Bg
-Eide	3ce
+Eide	3ceŤ
 Eidechsspitze	3m
-Eidenberg	3ce
+Eidenberg	3ceĊ
 Eide og Omegn FK	3Ot
 Rio Eider|Eider	1r
 Eider	3N
@@ -74,9 +74,9 @@ Eidetinden	3m
 Eide Wrestler	3N
 Eidfjord Church|Eidfjord	3Bg
 MS Eidfjord|Eidfjord	3N
-Eidfjord	3ce
+Eidfjord	3ceŤ
 Eidfjordvatnet	3L
-Eidgah	3ac
+Eidgah	3acū
 Eididh nan Clach Geala	3m
 Eidinghauser-Berg	3m
 Eidsberg Church|Eidsberg	3Bg
@@ -90,22 +90,22 @@ Eidshornet	3m
 Eidskog Church|Eidskog	3Bg
 Eidskyrkja	3m
 Eidsland kapell	3g
-Eidson Road	3cn
+Eidson Road	3cnƇƲ
 Eidsvaag Junior	3N
 Eidsvåg Church|Eidsvåg	3g
-Eidsvåg	3ce
+Eidsvåg	3ceŤ
 Eidsvatnet	3L
 MV Eidsvold|Eidsvold	3N
 Eidsvold TF|Eidsvold Turnforening Friidrett	3Ot
 Eidsvoll Church|Eidsvoll	3Bg
 Eidsvoll museum|Eidsvoll	3u
-Eidsvoll	3ce
+Eidsvoll	3ceŤ
 Eidsvoll 1814	3Bu
 Eidsvoll bygdetun	3Bu
 Eidsvollfjellet	3m
 Eidsvoll okkupasjonsmuseum	3u
 Eidvatnet	3L
-Eielson Air Force Base	3cn
+Eielson Air Force Base	3cnƇ
 Eierhauckberg	3m
 Eiermann-Magnani-Haus	3u
 Eiersberg	3m
@@ -117,7 +117,7 @@ Eiffel Bridge, Láchar	3Bo
 Eifgenbach	3r
 Eifuku Seamount	3mv
 Eigart	3m
-Eigeltingen	3ce
+Eigeltingen	3ceĤ
 Eigenturm	3T
 Eiger IL	3Ot
 Eigerøy Church|Eigerøy	3g
@@ -128,7 +128,7 @@ Eigg Mountain|Eigg	3m
 MV Eigg|Eigg	3N
 Eight-arch Bridge|Eight-arch	3o
 Eight-Arch Sorkheh Deh Bridge|Eight-Arch Sorkheh Deh	3o
-Eight Ash Green	3ce
+Eight Ash Green	3ceİ
 Eight Bears Island|Eight Bears	3i
 Eight Bridges	3o
 Eighteen Mile Creek	3r
@@ -145,16 +145,16 @@ Eiðis Church|Eiðis	3g
 Eiðis Bóltfelag	3t
 Eiðiskollur	3m
 Eijsden Castle|Eijsden	3Bk
-Eijsden	3ce
+Eijsden	3ceţ
 Eika	3i
 Eik Church	3g
-Eike	3ce
+Eike	3ceŤ
 Eikefjord Church|Eikefjord	3Bg
 Eikei University of Hiroshima	3U
 Eikeland kapell	3g
-Eikelandsosen	3ce
+Eikelandsosen	3ceŤ
 Eiken Church|Eiken	3Bg
-Eiken	3ce
+Eiken	3ceĚ
 Palácio de Eikenhorst|Villa Eikenhorst|Eikenhorst	3Bk
 Eikeren	3L
 Eikesdal Church|Eikesdal	3Bg
@@ -164,8 +164,8 @@ Eiksmarka Church|Eiksmarka	3g
 Eiksund Bridge|Eiksund	3Bo
 FK Eik Tønsberg|Eik Tønsberg	3Ot
 Eiktunet	3Bu
-Eil	3ce
-‘Eilabun	3ac
+Eil	3ceĤ
+‘Eilabun	3acľ
 Eilandbrug	3Bo
 Eilandsbrug	3o
 Eiland van Brienenoord	3i
@@ -237,20 +237,20 @@ Eilean Trodday	3i
 Eilefsen Peak|Eilefsen	3m
 Eilenbach	3r
 FC Eilenburg|Eilenburg	3Ot
-Eilenburg	3ce
+Eilenburg	3ceĤ
 Eilenriedestadion	3E
 Eilers Peak|Eilers	3m
 Eillium Island|Eillium	3i
 Eil Malk	3i
-Eilsleben	3ce
+Eilsleben	3ceĤ
 Eilsum Church|Eilsum	3g
 Eilumer Horn	3m
 Eilvese transmitter	3BT
-Eime	3cei
-Eimeldingen	3ce
-Eimen	3ce
+Eime	3ceiĤ
+Eimeldingen	3ceĤ
+Eimen	3ceĤ
 Eimhjellevatnet	3L
-Eimke	3ce
+Eimke	3ceĤ
 Eimsbütteler Brücke	3o
 Eimsbütteler TV	3Ot
 Eina Church|Eina	3Bg
@@ -259,7 +259,7 @@ Einar Jónsson Museum|Einar Jónsson	3Bu
 Einasleigh River Bridge|Einasleigh River	3Bo
 Einavatnet	3L
 Ein Avdat	2BP
-Einbeck	3ce
+Einbeck	3ceĤ
 Einbeck Municipal Museum|Einbeck Municipal	3u
 Eindawya Pagoda	3BT
 FC Eindhoven|Eindhoven	2O
@@ -274,7 +274,7 @@ Ein Gedi	2B
 Ein Gedi Mineral Water	3M
 Einhardsbasilika Michelstadt-Steinbach	3g
 Ein Harod museum of art	3Bu
-Einhausen	3ce
+Einhausen	3ceĤ
 SC Einheit Dresden|Einheit Dresden	3t
 Einheit Greifswald	3Ot
 Einheit Rudolstadt	3Ot
@@ -283,7 +283,7 @@ Ein Hemed	3BP
 Ein Hinya	3P
 Ein Hoga	3r
 Einhyrningur	3m
-Einighausen	3ce
+Einighausen	3ceţ
 E Ink	2M
 Einkorn	3m
 Einkornturm	3T
@@ -329,39 +329,39 @@ Eintracht-Stadion	2E
 Eintracht-Stadion am Heideweg	3E
 Eintracht Wetzlar	3Ot
 Eintveit Bridge|Eintveit	3Bo
-Einville-au-Jard	3ce
+Einville-au-Jard	3ceĮ
 Eio	3r
 Eipbach	3r
 Eira	3Nr
 Eirek	3i
 Eiríksjökull	2m
 EiríksstaðIr	3Bu
-Eiriña CF	3Ot
+Eiriña CF	3Otă
 Eiringsburg	3k
-Eirinoúpoli	3ce
+Eirinoúpoli	3ceĵ
 Eiru River|Eiru	3R
 Eirunepé	3c
 Eisack	2r
-EI San Martín	3Ot
-Eisbach	2cer
+EI San Martín	3Otă
+Eisbach	2cerĊ
 Eisbachbrücke	3Bo
 Sportfreunde Eisbachtal|Eisbachtaler Sportfreunde	3Ot
 Eisbär	3N
 Eisberg	2m
 Eisch	2r
 Eischen	3ce
-Eisdorf am Harz	3ce
+Eisdorf am Harz	3ceĤ
 Eiseb	3r
 Eise Eisinga Planetarium	2Bu
 Eisei Bunko Museum|Eisei Bunko	3Bu
 USS Eisele|Eisele	3N
-Eiselfing	3ce
+Eiselfing	3ceĤ
 Mount Eisen|Eisen	3m
 Eisen	3ac
 FC Eisenach|Eisenach	3Ot
-Eisenach	3ce
+Eisenach	3ceĤ
 Eisenacher Burg	3Bk
-Eisenbach	2cer
+Eisenbach	2cerĤ
 Eisenbacher Tor 1 und 3	3k
 Eisenbahnbrücke	3o
 Eisenbahnbrücke am Rheinfall	3Bo
@@ -400,30 +400,28 @@ Eisenbahnmuseum Weimar	3Bu
 Eisenbahnmuseum Würzburg	3Bu
 Eisenbahnüberführung Denkendorfer Tal	3o
 Eisenbahnüberführung Sulzbachtal	3o
-Eisenbahnüberführung über die Königstraße	3o
 Eisenbahnviadukt bei Waldkappel	3o
 Eisenbahnviadukt Hornberg	3Bo
 Eisenbahnviadukt Stefansbachtal	3o
 Eisenbahnviadukt Stuttgart-Münster	3o
 Eisenbaum	3T
-Eisenberg	1cekm
+Eisenberg	1cekmĤ
 Eisenberg Castle|Eisenberg	3Bk
 Eisenberg castle ruins	3Bk
-Eisenburg	3ce
-Eisenerz	3ce
+Eisenburg	3ceĤ
+Eisenerz	3ceĊ
 Eisenerzer Reichenstein	3m
 Mount Eisenhower|Eisenhower	3m
-Eisenhower Birthplace State Historic Site	3Bu
 Eisenhower College	3U
 Eisenhut	2m
-Eisenhüttenstadt	3ce
+Eisenhüttenstadt	3ceĤ
 Eisenhüttenstädter FC Stahl	3Ot
 Eisenkunstgussmuseum	3u
 Eisenmühle	3u
 Eisenspitze	3m
 Eisenstadt Cathedral|Eisenstadt	3Bg
 SC Eisenstadt|Eisenstadt	3Ot
-Eisenstadt	3ce
+Eisenstadt	3ceĊ
 Eisenstein	3m
 Eisenzeithaus Darpvenne	3u
 Eiserbuder See	3L
@@ -432,19 +430,19 @@ Eiserne Bridge|Eiserne	3Bo
 Eiserner Steg	3Bo
 Eisernes Bergl	3m
 Eisernhardt	3m
-Eisfeld	3ce
-Eisgarn	3ce
+Eisfeld	3ceĤ
+Eisgarn	3ceĊ
 Eis-Graben	3r
-Eisingen	3ce
-Eišiškės	3ce
+Eisingen	3ceĤ
+Eišiškės	3ceŐ
 Eišiškių piliavietė	3Bk
 Eiskarlspitze	3m
 Eiskarsee	3L
 Eiskastenspitze	3m
 Eiskogel	3m
 Eiskögele	3m
-Eisleben Lutherstadt	3ce
-Eislingen	3ce
+Eisleben Lutherstadt	3ceĤ
+Eislingen	3ceĤ
 Eisner Peak|Eisner	3m
 USS Eisner|Eisner	3N
 Eissee	3L
@@ -463,15 +461,14 @@ Eitai Bridge|Eitai	3Bo
 Eita, Tarawa	3i
 Eita Village	3c
 EITB	2M
-Eitelborn	3ce
-Eiteljorg Museum of American Indians and Western Art	3Bu
+Eitelborn	3ceĤ
 Eiter	3r
-Eiterfeld	3ce
-Eitorf	3ce
+Eiterfeld	3ceĤ
+Eitorf	3ceĤ
 Eitra	3r
-Eitting	3ce
+Eitting	3ceĤ
 Rio Eiul|Eiul River|Eiul	3r
-Eivindvik	3ce
+Eivindvik	3ceŤ
 Eixer See	3Lr
 O Eixo Viaduct	3o
 Eizmoos Stadium|Eizmoos	3E

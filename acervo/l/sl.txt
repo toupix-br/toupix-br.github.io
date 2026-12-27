@@ -2,7 +2,7 @@ SL16 FC|SL16	3Ot
 Slaakbrug	3o
 Slaapmutske	3M
 Slab Island|Slab	3i
-Slabada	3ce
+Slabada	3ceĕ
 Slabošovka	3T
 Slachtetille	3o
 Slachthuisbrug	3o
@@ -15,9 +15,9 @@ Slade's Ferry Bridge|Slade's Ferry	3o
 Sladinkopf	3m
 Sladkaya Balka	3r
 Sladkaya Rechka	3r
-Sládkovičovo	3ce
-Sladkovo	3ce
-Sladna	3ce
+Sládkovičovo	3ceŷ
+Sladkovo	3ceŲ
+Sladna	3ceč
 Slåensø	3L
 Slagelse Museum|Slagelse	3Bu
 Slagelse	3ce
@@ -31,34 +31,34 @@ Slagnäs Church|Slagnäs	3g
 Slahpejávrre	3L
 Castelo Slains|New Slains Castle|Slains|New Slains	3Bk
 Slak	3r
-Slaley	3ce
+Slaley	3ceİ
 Slalok Mountain|Slalok	3m
 Slalom Lake|Slalom	3L
-Slamannan	3ce
+Slamannan	3ceİ
 Slamat	3N
 Slamet|Mountain Slamet	2v
 Slamník	3m
 Castelo de Slane|Slane Castle|Slane	2Bk
-Slane	3ce
+Slane	3ceĽ
 Slanec Castle|Slanec	3Bk
 River Slaney|Slaney	2r
 Slangerup Church|Slangerup	3g
-Slangerup	3ce
+Slangerup	3ceĥ
 Slanghoekberge	3m
 Slănic River|Slănic	3r
-Slănic	3ce
+Slănic	3ceŰ
 Slanický ostrov	3i
-Slănic-Moldova	3ce
+Slănic-Moldova	3ceŰ
 Lake Slano|Slano	3L
-Slano	3ce
+Slano	3ceĹ
 Slanska River|Slanska	3r
 Slánská hora	3mv
-Slantsy	3ce
+Slantsy	3ceŲ
 Slaný	3ce
-Šlapanice	3ce
+Šlapanice	3ceģ
 Šlapanka	3r
 Slapy Reservoir	3L
-Slashchevskaya	3ce
+Slashchevskaya	3ceŲ
 SS Śląsk|Śląsk	3N
 Śląska Ochla	3r
 Śląskie Kamienie	3m
@@ -75,54 +75,54 @@ Slate Covered Bridge|Slate Covered	3o
 Slateford Aqueduct	3Bo
 Slatenka	3r
 USS Slater|Slater	3BNu
-Slater	3cn
-Slater-Marietta	3cn
+Slater	3cnƇƙƤ
+Slater-Marietta	3cnƇư
 Slater Memorial Museum|Slater Memorial	3Bu
 Slater Mill Historic Site	3Bu
 Slater Rocks	3m
 Slater's Bridge|Slater's	3o
-Slatina	2cer
+Slatina	2cerĹ
 Slatina Peak|Slatina	3m
 Slatina River|Slatina	3r
 Slatina Bridge|Slatina	3Bo
-Slatiňany	3ce
+Slatiňany	3ceģ
 Slatina observation tower	3T
-Slatina-Timiş	3ce
-Slatine	3ce
-Slatington	3cn
-Slatinice	3ce
-Slatino	3ce
-Slătioara	3ce
-Slaton	3cn
+Slatina-Timiş	3ceŰ
+Slatine	3ceĹ
+Slatington	3cnƇƯ
+Slatinice	3ceģ
+Slatino	3ceŖ
+Slătioara	3ceŰ
+Slaton	3cnƇƲ
 Slätta SK	3Ot
 Slattery Peak|Slattery	3m
-Slatyne	3ce
+Slatyne	3ceƅ
 Slauch	3r
 Slauerhoffbrug	3Bo
 Mount Slaughter|Slaughter	3m
 Slaughter Mountain|Slaughter	3m
 Slaughter House Covered Bridge|Slaughter House Covered	3o
-Slaughterville	3cn
+Slaughterville	3cnƇƭ
 Slava	2BNu
-Slava Cercheză	3ce
+Slava Cercheză	3ceŰ
 Slava Rossii	3N
-Slava Rusă	3ce
+Slava Rusă	3ceŰ
 Slavasshøgda	3m
 Rio Slave|Slave River|Slave	2r
 Burkle Estate|slavehavenmuseum.org	3u
 Slave History Museum|Slave History	3u
 Šlaveita	3r
-Slave Lake	3cn
+Slave Lake	3cnĖ
 Slave Lodge	3Bu
 NK Slaven Belupo Koprivnica|NK Slaven Belupo|Slaven Belupo Koprivnica|Slaven Belupo	2O
-Slăveni	3ce
+Slăveni	3ceŰ
 NK Slaven Živinice|Slaven Živinice	3Ot
 Slavětínská rozhledna	3T
 Slaveykov Peak|Slaveykov	3m
 Slaveykov House	3Bu
 Slaveykov School	3u
-Slavgorod	3ce
-Slavgorodskoye	3ce
+Slavgorod	3ceŲ
+Slavgorodskoye	3ceŲ
 Slavia Museum|Slavia	3Bu
 FC Slavia Karlovy Vary|Slavia Karlovy Vary	3Ot
 FC Slavia-Mozyr|Slavia-Mozyr	2O
@@ -133,7 +133,7 @@ Slavia Sofia|PFC Slavia Sofia	2O
 Slavíč	3m
 Slaviček	3m
 Slavičí most	3o
-Slavičín	3ce
+Slavičín	3ceģ
 FK Slavija Beograd|Slavija Beograd	3Ot
 FK Slavija Sarajevo|FK Slavija Istočno Sarajevo|Slavija Sarajevo|Slavija Istočno Sarajevo	2Ot
 FK Slavija Kragujevac|Slavija Kragujevac	3Ot
@@ -142,51 +142,51 @@ Slavija Osijek	3Ot
 NK Slavija Pleternica|Slavija Pleternica	3Ot
 NK Slavija Vevče|Slavija Vevče	3Ot
 FC Slavkhlib Sloviansk|Slavkhlib Sloviansk	3Ot
-Slavkov	3ce
+Slavkov	3ceģ
 Slavkovská kopa	3m
 Slavkovské pliesko	3L
 Slavkovský potok	3r
 Slavkovský štít	3m
-Slavkov u Brna	3ce
+Slavkov u Brna	3ceģ
 Slavnik	3m
-Slavniy	3ce
-Slavnoye	3ce
+Slavniy	3ceŲ
+Slavnoye	3ceƅ
 Soviet destroyer Slavny|Slavny	3N
 FK Slavoj Trebišov|Slavoj Trebišov	3Ot
 FC Slavoj Vyšehrad|Slavoj Vyšehrad	3Ot
 NK Slavonac CO|Slavonac CO	3Ot
-Slavonice	3ce
+Slavonice	3ceģ
 Slavonický potok|Zlabingsbach	3r
 NK Slavonija Požega|Slavonija Požega	3Ot
 Slavonski Brod	3ce
-Slavonski Šamac	3ce
-Slavsk	3ce
+Slavonski Šamac	3ceĹ
+Slavsk	3ceŲ
 Slavs'ka	3r
-Slavske	3ce
+Slavske	3ceƅ
 Slāvu bridge|Slāvu	3Bo
-Slavuta	3ce
-Slavutych	3Nce
+Slavuta	3ceƅ
+Slavutych	3Nceƅ
 FC Slavutych|Slavutych	3Ot
 Slavutych Arena	3E
-Slavyanka	2cemr
-Slavyanovo	3ce
-Slavyansk-na-Kubani	3ce
-Slavyanskoye	3ce
+Slavyanka	2cemrŲ
+Slavyanovo	3ceđ
+Slavyansk-na-Kubani	3ceŲ
+Slavyanskoye	3ceƅ
 FC Slavyansk Slavyansk-na-Kubani|Slavyansk Slavyansk-na-Kubani	3t
 FC Slavyansky Slavyansk-na-Kubani|Slavyansky Slavyansk-na-Kubani	3t
 Sława Lake|Sława	3L
 Sława Palace|Sława	3Bk
-Sława	3ce
-Sławatycze	3ce
+Sława	3ceŬ
+Sławatycze	3ceŬ
 Slawenburg Raddusch	3Bku
 Slawendorf Passentin	3Bu
-Slawharad	3ce
-Slawi	3ac
+Slawharad	3ceĕ
+Slawi	3acļ
 Sławków Castle|Sławków	3k
-Sławków	3ce
-Sławno	3ce
-Sławoborze	3ce
-Slayton	3cn
+Sławków	3ceŬ
+Sławno	3ceŬ
+Sławoborze	3ceŬ
+Slayton	3cnƇƣ
 Šlažai bridge|Šlažai	3o
 Slazenger Challenge 4-Star|Challenge 4-star	3M
 Sport Lisboa e Benfica|S.L. Benfica	1O
@@ -200,13 +200,13 @@ Casa do Sport Lisboa e Benfica em Macau|S.L. Benfica de Macau	2Ot
 Sport Laulara e Benfica|SLB Laulara	3t
 Sleady Castle|Sleady	3Bk
 Sleaford Castle|Sleaford	3Bk
-Sleaford	3ce
+Sleaford	3ceİ
 Sleaford Mere	3L
 Sleaford Town F.C.|Sleaford Town	3Ot
 Ilha Sledge|Sledge Island|Sledge	3i
 Sledmere House	3Bu
 Slee Juniors FC|Slee Juniors	3t
-Sleen	3ce
+Sleen	3ceţ
 Sleeper	3M
 The Sleepers	3m
 Sleeping Beauty Mountain, Kalinga	3m
@@ -215,24 +215,24 @@ Sleeping Giant Tower	3T
 Sleepy Cat Peak|Sleepy Cat	3m
 Sleepy Cove Gull Island|Sleepy Cove Gull	3i
 Sleepy Creek Mountain|Sleepy Creek	3m
-Sleepy Eye	3cn
-Sleepy Hollow	2cn
-Sleights	3ce
+Sleepy Eye	3cnƇƣ
+Sleepy Hollow	2cnƇƓƛƫ
+Sleights	3ceİ
 MS Sleipner|Sleipner	3N
 Sleipner	3N
 Slemä	3m
-Sleman	3ac
+Sleman	3acļ
 Slemani Polytechnic University|Slemani Polytechnic	3U
 Sleman United F.C.|Sleman United	3t
 Slemen	3m
-Ślemień	3ce
+Ślemień	3ceŬ
 Slemish	3m
 Slemmestad Church|Slemmestad	3g
-Slemmestad	3ce
+Slemmestad	3ceŤ
 Slender West Lake|Slender West	3L
 Slepaya	3r
-Slepče	3ce
-Ślesin	3ce
+Slepče	3ceŖ
+Ślesin	3ceŬ
 Ślesińskie Lake|Ślesińskie	3L
 Slesse Mountain|Slesse	3m
 Slessor Peak|Slessor	3m
@@ -267,13 +267,13 @@ Sliačska Magura	3m
 Slice	3M
 SliceWorks	3M
 Slick Rock Falls|Slick Rock	3C
-Slidell	3cn
+Slidell	3cnƇ
 Slide Mountain	3m
 Sliding Rock	3BC
-Slidre	3ce
+Slidre	3ceŤ
 Slidredomen	3Bg
 Slidrefjord	3L
-Sliedrecht	3ce
+Sliedrecht	3ceţ
 Sliedrechts Museum|Sliedrechts	3u
 Sliema	3ce
 Sliema Wanderers Football Club|Sliema Wanderers F.C.|Sliema Wanderers	2O
@@ -312,18 +312,18 @@ Sligo Rovers|Sligo Rovers F.C.	2O
 Sligo Rovers F.C.|Sligo Rovers	3O
 Šlikův palác	3k
 Slimáková	3m
-Slimbridge F.C.|Slimbridge	3Ot
+Slimbridge F.C.|Slimbridge	3Otā
 Slim Chickens	3M
 Slime	2M
 Slim Fast	3M
 Slim Jim	3M
-Slimnic	3ce
+Slimnic	3ceŰ
 Slims River|Slims	3r
 Ślina	3r
-Şlinfah	3ac
-Slinfold	3ce
+Şlinfah	3acż
+Slinfold	3ceİ
 HMS Slinger|Slinger	3N
-Slinger	3cn
+Slinger	3cnƇƶ
 Slingerz FC|Slingerz	3t
 Slingsby Castle|Slingsby	3Bk
 Slingsbytinden	3m
@@ -334,7 +334,7 @@ Sliporid	3r
 Slipper Island|Slipper	3i
 Slipper Chapel	3Bg
 Slippery Rock University|Slippery Rock	2U
-Slippery Rock	3cn
+Slippery Rock	3cnƇƯ
 Slipsteinfjellet	3m
 Slite Church|Slite	3g
 Slītere National Park|Slītere	2BP
@@ -346,20 +346,20 @@ FC Sliven|Sliven	3Ot
 Sliven	3e
 Sliveni Monastery	3g
 Sliver Island|Sliver	3i
-Slivileşti	3ce
+Slivileşti	3ceŰ
 Slivnica	3m
 Lake Slivnica|Slivnica	3L
 FC Slivnishki Geroy|Slivnishki Geroy	3Ot
-Slivnitsa	3ce
+Slivnitsa	3ceđ
 Slivodolsko padalo	3C
-Slivo Pole	3ce
+Slivo Pole	3ceđ
 Slivsø	3L
-Śliwice	3ce
+Śliwice	3ceŬ
 Śliwno-Waniewo footbridge	3o
 Slizza	3r
 SLJB PG College	3U
 Sljemenska Planina	3m
-Sllovë	3ce
+Sllovë	3ceĆ
 Sĺňava Reservoir	3L
 Sport Lisboa e Nelas|S.L. Nelas	3Ot
 SLNS Gajabahu	3N
@@ -368,13 +368,13 @@ SLNS Sindurala	3N
 Sloan Peak|Sloan	3m
 Sloan Lake|Sloan	3L
 Sloan Museum|Sloan	3u
-Sloan	3cn
+Sloan	3cnƇƫ
 Sloans Ferry Bridge|Sloans Ferry	3o
 USS Sloat|Sloat	3N
-Sloatsburg	3cn
-Slobidka	3ce
+Sloatsburg	3cnƇƫ
+Slobidka	3ceƅ
 Słobity Palace|Słobity	3Bk
-Sloboda	3cer
+Sloboda	3cerƅ
 FK Sloboda Čačak|Sloboda Čačak	3Ot
 FK Sloboda Mrkonjić Grad|Sloboda Mrkonjić Grad	3Ot
 Sloboda National Nature Park	3BP
@@ -384,28 +384,28 @@ FK Sloboda Užice|Sloboda Užice	2Ot
 NK Sloboda Varaždin|Sloboda Varaždin	3Ot
 FK Sloboden|Sloboden	3Ot
 Slobodka	3r
-Slobodnica	3ce
-Slobodskoy	3ce
+Slobodnica	3ceĹ
+Slobodskoy	3ceŲ
 Slobomir University|Slobomir	3U
 Slobozerka	3r
-Slobozhans’ke	3ce
+Slobozhans’ke	3ceƅ
 Slobozhanske museum of local history	3u
 Slobozia Church|Slobozia	3Bg
 Slobozia	1ce
-Slobozia Bradului	3ce
-Slobozia-Câmpineanca	3ce
-Slobozia-Ciorăşti	3ce
-Slobozia Conachi	3ce
-Slobozia-Mândra	3ce
+Slobozia Bradului	3ceŰ
+Slobozia-Câmpineanca	3ceŰ
+Slobozia-Ciorăşti	3ceŰ
+Slobozia Conachi	3ceŰ
+Slobozia-Mândra	3ceŰ
 FC Slobozia Mare|Slobozia Mare	3Ot
-Slobozia Moara	3ce
+Slobozia Moara	3ceŰ
 Slocan Lake|Slocan	3L
 Slocene	3r
 Slochd Summit	3m
 Sloche	3M
 Slochterbrug	3o
-Slochteren	3ce
-Slocomb	3cn
+Slochteren	3ceţ
+Slocomb	3cnƇƐ
 Słodowa Island|Słodowa	3i
 Słodowa footbridge	3o
 Słodowy Bridge|Słodowy	3o
@@ -435,9 +435,9 @@ Lake Sloka|Sloka	3L
 Sloknuten Peak|Sloknuten	3m
 Slokstallen Mountain|Slokstallen	3m
 Słomianka	3r
-Słomniki	3ce
+Słomniki	3ceŬ
 Slon Island|Slon	3i
-Slon	3ce
+Slon	3ceŰ
 Słona Góra	3m
 Słoneczna	3m
 FC Slonim|Slonim	3Ot
@@ -445,11 +445,11 @@ Slonim	3ce
 Slonim District Homeland Museum|Slonim District Homeland	3Bu
 Slonivka	3r
 Słonny	3m
-Słońsk	3ce
+Słońsk	3ceŬ
 Sloop Woody Guthrie	3N
-Slootdorp	3ce
+Slootdorp	3ceţ
 Sloping Island|Sloping	3i
-Słopnice	3ce
+Słopnice	3ceŬ
 Slossarczyk Crag	3m
 Sloss Furnaces	3Bu
 Slot	3r
@@ -463,7 +463,7 @@ Sloterplas	3L
 Slot Honingen	3k
 Slotkapel	3g
 Slotø	3i
-Słotowa	3ce
+Słotowa	3ceŬ
 Slotsholmen	2i
 Slot Spangen	3Bk
 Slotten Chapel	3Bg
@@ -471,7 +471,7 @@ Slottet	3m
 Slottet Tre Kronor|Tre Kronor Castle|Tre Kronor	2Bk
 Slot Teylingen	3Bk
 Slotthøa	3m
-Slottsbron	3ceo
+Slottsbron	3ceoŶ
 Slottsbrons IF	3Ot
 Slottsfjellsmuseet	3Bu
 Slottskapellet	3Bg
@@ -480,7 +480,7 @@ Slot Wilp	3k
 Slough	3e
 Slough Creek	3r
 Slough Fort	3Bu
-Slough Town Football Club|Slough Town F.C.|Slough Town	3Ot
+Slough Town Football Club|Slough Town F.C.|Slough Town	3Otā
 Sloup Castle|Sloup	3Bk
 Sloŭst	3r
 FC Slovácká Slavia Uherské Hradiště|Slovácká Slavia Uherské Hradiště	3Ot
@@ -490,13 +490,10 @@ Slovácké muzeum	3u
 Slovak Film Institute	3Bu
 Seleção Eslovaca de Futebol|Slovakia men's national football team	1t
 Slovakian museum of Beekeeping	3u
-Slovak Institute of Saints Cyril and Methodius	3U
 Slovak Karst National Park|Slovak Karst	2BP
 Slovak Medical University|Slovak Medical	3U
 Slovak National Museum|Slovak National	2Bu
 Slovak National Museum in Martin	3Bu
-Slovak National Museum –Museum of Jewish Culture	3Bu
-Slovak National Museum – Museum of Puppet Cultures and Toys	3Bu
 Slovak National Museum – Music Museum|Slovak National Museum – Music	3u
 Slovak Paradise National Park|Slovak Paradise	2BP
 Slovak Red Cross Museum|Slovak Red Cross	3u
@@ -541,12 +538,12 @@ Sloviansk	3e
 Slovinj	3m
 Slovinka	3r
 Slovnaft	2M
-Slov`yanoserbsk	3ce
+Slov`yanoserbsk	3ceƅ
 Słowiński National Park|Słowiński	2BP
 SL-ryggen	3m
 SLS Brickell	3AT
 Sľubica	3m
-Słubice	3e
+Słubice	3eŬ
 Sluč	2r
 Sluch River|Sluch	2r
 FC Sluch Berezne|Sluch Berezne	3Ot
@@ -554,34 +551,34 @@ Santa Lucia della Tinta|S. Lucia della Tinta	3Bg
 Sluck Gate in Niasviž	3g
 Sluck Homeland Museum|Sluck Homeland	3Bu
 Sluda	3r
-Sluderno	3ce
+Sluderno	3ceł
 Słudwia River|Słudwia	3r
 Slug and Lettuce	3M
 Sluggá	3m
 Sluggan Bridge|Sluggan	3Bo
 Sluice Miřejovice	3o
-Sluis	3ce
+Sluis	3ceţ
 Sluis bij Hasselt	3o
 Sluiscomplex Heumen	3o
 Sluiscomplex Weurt	3o
 Sluisgracht	3N
 Sluiskil Bridge|Sluiskil	3Bo
-Sluiskil	3ce
+Sluiskil	3ceţ
 Sluiskin Mountain|Sluiskin	3m
-Sluke	3ac
+Sluke	3acļ
 Šluŋkkajávri	3L
-Šluknov	3ce
+Šluknov	3ceģ
 Slumkey Island|Slumkey	3i
 Slump Mountain|Slump	3m
 Slunečná	3Tm
-Slunj	3ce
+Slunj	3ceĹ
 Slunjčica	3r
 Słupca Lake|Słupca	3L
-Słupca	3ce
-Słupia	2cer
-Słupia pod Kępnem	3ce
-Słupiec	3cem
-Słupno	3ce
+Słupca	3ceŬ
+Słupia	2cerŬ
+Słupia pod Kępnem	3ceŬ
+Słupiec	3cemŬ
+Słupno	3ceŬ
 Sluppen Bridge|Sluppen	3o
 Słupsk Castle|Słupsk	3Bk
 Słupsk	3e
@@ -589,7 +586,7 @@ Slusher Nunatak	3m
 Slushko Palace|Slushko	3Bk
 Slush Puppie	3M
 FC Slušovice|Slušovice	3Ot
-Slušovice	3ce
+Slušovice	3ceģ
 Šluspárk	3k
 Slussbron	3o
 FC Slutsk|FC Slutsk-2024|Slutsk|Slutsk-2024	2O
@@ -599,4 +596,4 @@ HMS Sluys|Sluys	3N
 SLY art space	3u
 Šlyna	3r
 Sly River	3r
-Slyudyanka	3ce
+Slyudyanka	3ceŲ

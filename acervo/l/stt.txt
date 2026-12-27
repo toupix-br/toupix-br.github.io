@@ -5,7 +5,6 @@ St Teilo's Church|St Teilo's	2Bg
 St. Teodora de la Sihla Church|St. Teodora de la Sihla	3Bg
 St. Teresa Catholic Church, Ankara	3Bg
 St Teresa of Avila Church, Chiddingfold	3g
-St. Teresa of Infant Jesus Cathedral in Bouaké	3g
 St. Teresa's Church|St. Teresa's	3g
 St Tewdric's Church|St Tewdric's	3g
 The St. Thaddeus Church|The St. Thaddeus	3Bg
@@ -14,7 +13,6 @@ St. Thalelaeus Church|St. Thalelaeus	3g
 St. Thekla	3g
 St Theobald's Church|St Theobald's	3Bg
 St. Theodore of Amasea Church|St. Theodore of Amasea	2g
-St. Theodore of Amasea Church, Gorno Dupeni	3g
 St. Theodore's Church|St. Theodore's	3Bg
 St. Theodorus's Church|St. Theodorus's	3g
 St. Theodosius Church|St. Theodosius	3g
@@ -24,8 +22,6 @@ St. Theresa Cathedral, Juba	3Bg
 St. Theresa Church, Charlestown	3g
 St. Theresa Church, Perambur	3g
 St. Theresa of Avila Roman Catholic Church|St. Theresa of Avila Roman Catholic	3g
-St. Theresa of the Child Jesus Cathedral, Urawa	3Bg
-St. Theresa of the Child Jesus Church, Moroni	3Bg
 St. Theresa of the Infant Jesus Church|St. Theresa of the Infant Jesus	3g
 St. Theresa's Church|St. Theresa's	2Bg
 Igreja de Santa Teresa|St. Theresa's Church|Santa Teresa|St. Theresa's	3Bg
@@ -44,7 +40,7 @@ Universidade St. Thomas|St. Thomas University|St. Thomas	3U
 St. Thomas University|St. Thomas	3U
 St. Thomas Cathedral|St. Thomas	3Bg
 HMCS St. Thomas|St. Thomas	3N
-St. Thomas	3Ncn
+St. Thomas	3NcnĖ
 St Thomas à Becket Church|St Thomas à Becket	3g
 St Thomas à Becket Church, Pensford	3g
 St Thomas à Becket Church, Widcombe	3g
@@ -58,7 +54,6 @@ St. Thomas Cathedral, Mumbai	3Bg
 St. Thomas Cathedral, Pala	3Bg
 St. Thomas' Cathedral, Vaddukoddai	3g
 St. Thomas Catholic Church|St. Thomas Catholic	3g
-St Thomas' Catholic Church, Chapel Street, Keith	3g
 St. Thomas Church and Convent	3g
 St Thomas Church Dhaka	3Bg
 St Thomas' Church, Henbury	3g
@@ -71,7 +66,6 @@ St Thomas' Church, Stourbridge	3g
 St. Thomas Episcopal Church|St. Thomas Episcopal	3g
 St. Thomas Monastery, Van	3Bg
 St. Thomas More's Church|St. Thomas More's	3g
-St Thomas of Canterbury Church, Canterbury	3g
 St Thomas of Canterbury Church, Chester	3g
 St. Thomas of Villanova Church|St. Thomas of Villanova	3g
 St Thomas's Church|St Thomas's	3Bg
@@ -80,7 +74,6 @@ St. Thomas's Church (old), Dublin	3g
 St. Thomas's Church, Rateče	3g
 St Thomas's Church, Salisbury	3g
 St. Thomas Seminary	3U
-St. Thomas Syro-Malabar Catholic Church, Palayur	3Bg
 St. Thomas The Apostle Church|St. Thomas The Apostle|St. Thomas the Apostle	3g
 St. Thomas the Apostle's Church|St. Thomas the Apostle's	3g
 St Thomas the Martyr, Bristol	3g
@@ -89,7 +82,6 @@ St. Thomas University, Japan	3U
 St Thomé Castle|St Thomé	3k
 St. Thorfinn's Church|St. Thorfinn's	3g
 St. Thorlak Church|St. Thorlak	3Bg
-St. Timothy's Episcopal Church, Kaohsiung	3g
 St. Toma Syriac Catholic Cathedral|St. Toma Syriac Catholic	3g
 St-Trémeur	3g
 St Trinian's Church|St Trinian's	3g

@@ -1,10 +1,9 @@
 Ilha Japacari|Japacari	3I
 Ilha Japacuá|Japacuá	3I
-Japah	3ac
+Japah	3acļ
 Japan Bridge|Japan	3Bo
 Japana	3L
 Japan Actuel's FC|Japan Actuel's	3t
-Japan Advanced Institute of Science and Technology	3U
 Japan Center	3ABT
 Japan Center for Michigan Universities	3U
 Japan Coast Guard Museum|Japan Coast Guard	3Bu
@@ -40,27 +39,26 @@ Japanese aviso Anegawa|Anegawa	3N
 Japanese aviso Yaeyama|Yaeyama	3N
 Japanese battlecruiser Amagi|Amagi	3N
 Japanese battlecruiser Kurama|Kurama	3N
-Aki|Japanese battleship Aki	3Nac
-Asahi|Japanese battleship Asahi	2Nac
-Fuji|Japanese battleship Fuji	2Na
+Aki|Japanese battleship Aki	3Nacń
+Asahi|Japanese battleship Asahi	2Nacń
+Fuji|Japanese battleship Fuji	2NaĞ
 Haruna|Japanese battleship Haruna	2N
 Hatsuse|Japanese battleship Hatsuse	3N
-Ise|Japanese battleship Ise	2Nar
+Ise|Japanese battleship Ise	2Narń
 Kaiyo Maru|Japanese battleship Kaiyō Maru	3N
-Kashima|Japanese battleship Kashima	2Naci
+Kashima|Japanese battleship Kashima	2Naciń
 Katori|Japanese battleship Katori	3N
 Kawachi|Japanese battleship Kawachi	2N
-Kirishima|Japanese battleship Kirishima	2Nac
+Kirishima|Japanese battleship Kirishima	2Nacń
 Kongō|Japanese battleship Kongō	2N
-Mutsu|Japanese battleship Mutsu	2Nac
-Nagato|Japanese battleship Nagato	2Nac
-Satsuma|Japanese battleship Satsuma	3Ncn
-Settsu|Japanese battleship Settsu	2Nac
+Mutsu|Japanese battleship Mutsu	2Nacń
+Nagato|Japanese battleship Nagato	2Nacń
+Satsuma|Japanese battleship Satsuma	3NcnƇƐ
+Settsu|Japanese battleship Settsu	2Nacń
 Shikishima|Japanese battleship Shikishima	3N
-Tosa|Japanese battleship Tosa	2Nac
+Tosa|Japanese battleship Tosa	2Nacń
 Yashima|Japanese battleship Yashima	2Nim
 Japanese Church of Christ	3g
-Japanese clubs in the AFC Champions League	3t
 Japanese corvette Amagi|Amagi	3N
 Japanese corvette Hiei|Hiei	3N
 Japanese corvette Kaimon|Kaimon	3N
@@ -89,7 +87,7 @@ Ibuki|Japanese cruiser Ibuki	2N
 Japanese cruiser Ikoma|Ikoma	3N
 Japanese cruiser Isuzu|Isuzu	2N
 Japanese cruiser Itsukushima|Itsukushima	3N
-Izumo|Japanese cruiser Izumo	3Na
+Izumo|Japanese cruiser Izumo	3Nań
 Japanese cruiser Kasagi|Kasagi	3N
 Japanese cruiser Kashii|Kashii	3N
 Japanese cruiser Kashima|Kashima	3N
@@ -126,7 +124,7 @@ Tone|Japanese cruiser Tone	2N
 Japanese cruiser Tone|Tone	3N
 Japanese cruiser Tsugaru|Tsugaru	3N
 Japanese cruiser Tsukuba|Tsukuba	3N
-Tsushima|Japanese cruiser Tsushima	2Nac
+Tsushima|Japanese cruiser Tsushima	2Nacń
 Yahagi|Japanese cruiser Yahagi	2N
 Japanese cruiser Yahagi|Yahagi	3N
 Japanese cruiser Yoshino|Yoshino	3N
@@ -408,15 +406,7 @@ Japanese No.6 submarine	3N
 Japanese oiler Irō|Irō	3N
 Japanese oiler Tōhō Maru|Tōhō Maru	3N
 Japanese Overseas Migration Museum|Japanese Overseas Migration	3u
-Japanese Red Cross Central Junior College for Women	3U
 Japanese Red Cross College of Nursing	3U
-The Japanese Red Cross Hiroshima College of Nursing	3U
-Japanese Red Cross Hokkaido College of Nursing	3U
-The Japanese Red Cross Junior College of Akita	3U
-Japanese Red Cross Musashino Junior College Of Nursing	3U
-Japanese Red Cross Nagoya Daiichi Hospital	3AT
-Japanese Red Cross Tohoku College of Nursing	3U
-Japanese Red Cross Toyota College of Nursing	3U
 Japanese repair ship Akashi	3N
 Japanese seaplane carrier Mizuho|Mizuho	3N
 Japanese seaplane carrier Nisshin|Nisshin	3N
@@ -672,7 +662,6 @@ Japanese yacht Jingei|Jingei	3N
 Japan Folk Art Museum|Japan Folk Art	3u
 Japan Folk Crafts Museum, Osaka	3u
 Japan Football Museum|Japan Football	3Bu
-Japan Ground Self-Defense Force Public Information Center	3u
 Japan Health Care College	3U
 Japanika	3M
 Japan Institute of the Moving Image	3U
@@ -695,7 +684,6 @@ Japan University of Economics	3U
 Japan University of Health Science	3U
 Japan-U.S. Friendship Memorial Museum|Japan-U.S. Friendship Memorial	3u
 Universidade de Mulheres do Japão|Japan Women's University|Mulheres do Japão|Japan Women's	3U
-Japan Women's College of Physical Education	3U
 Rio Japara-Mirim|Japara-Mirim River|Japara-Mirim	3R
 Rio Japaratuba|Japaratuba River|Japaratuba	3R
 Japaratuba	3c
@@ -708,19 +696,19 @@ Japeri	3c
 Japeri Esporte Clube	3bt
 Japetić	3m
 Ilha Japichaua|Japichaua	3I
-Japitan	3ac
+Japitan	3acŪ
 Jeunesse Athlétique du Plateau|JA Plateau	3t
 Japoatã	3c
 Estádio Japoma|Japoma Sports Complex|Japoma	2E
 Japoma Bridge|Japoma	3Bo
 Japon Louvre Sculpture Museum|Japon Louvre Sculpture	3Bu
-Japons	3ce
+Japons	3ceĊ
 Japonski Island|Japonski	3i
 Japoon National Park|Japoon	3BP
 Japoré River|Japoré	3R
 Jappic	3M
 Jäppilä Church|Jäppilä	3g
-Jäppilä	3ce
+Jäppilä	3ceĭ
 Japra River|Japra	3r
 Japsand	3i
 Ilha Japu|Japu	3I

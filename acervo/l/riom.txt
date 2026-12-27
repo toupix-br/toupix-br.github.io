@@ -1,5 +1,5 @@
 Riom Castle|Riom	3Bk
-Riom	3ce
+Riom	3ceĮ
 Rio Ma|Ma River	2r
 Rio Macabu|Macabu River|Macabu	3R
 Rio Macabuzinho|Macabuzinho River|Macabuzinho	3R
@@ -23,7 +23,7 @@ Rio Madre de Dios|Madre de Dios River|Madre de Dios	2r
 Rio Madre Vieja|Madre Vieja River|Madre Vieja	3r
 Rio Magdalena|Magdalena River|Magdalena	1r
 Rio Magech|Magech River|Magech	3r
-Riomaggiore	3ce
+Riomaggiore	3ceł
 Rio Mago|Mago River	3r
 Rio Mahajamba|Mahajamba River|Mahajamba	2r
 Rio Mahakam|Mahakam River|Mahakam	2r
@@ -33,7 +33,7 @@ Rio Mahury|Mahury	3r
 Rio Maicimirim|Maicimirim	3R
 Rio Maicuru|Maicuru River|Maicuru	3R
 Rio Maine|Maine	2r
-Rio Maior	3ce
+Rio Maior	3ceŭ
 Rio Maipo|Maipo River|Maipo	2r
 Rio Majé|Magé River|Majé|Magé	3R
 Rio Makhaleng|Makhaleng River|Makhaleng	2r
@@ -78,7 +78,7 @@ Rio María Linda|María Linda River|María Linda	3r
 Rio Maria Paula|Maria Paula River|Maria Paula	3R
 Rio Maria Preta|Maria Preta River|Maria Preta	3R
 Rio Maribyrnong|Maribyrnong River|Maribyrnong	3r
-Rio Marina	3ce
+Rio Marina	3ceł
 Rio Marina Bella|Marina Bella	3N
 Rio Marinho	3R
 Rio Maritsa|Maritsa	1r
@@ -107,7 +107,7 @@ Rio Matola|Matola River	3r
 Río Matón Bridge|Río Matón	3o
 Rio Matrenochka|Matryonochka|Matrenochka	3r
 Rio Mattaponi|Mattaponi River|Mattaponi	3r
-Rio Mau	3ce
+Rio Mau	3ceŭ
 Rio Mauá|Mauá River|Mauá	3R
 Rio Maule|Maule River|Maule	2r
 Rio Maullín|Maullín River|Maullín	2r
@@ -115,17 +115,17 @@ Rio Maumee|Maumee River|Maumee	2r
 Rio Maxaranguape|Maxaranguape River|Maxaranguape	3R
 Rio Mayenne|Mayenne	2r
 Río Mayer	3r
-Río Mayo	3cs
+Río Mayo	3csĉ
 Rio Mazaruni|Mazaruni River|Mazaruni	3r
 Rio Mbam|Mbam River|Mbam	2r
 Rio Mbashe|Mbhashe River|Mbashe|Mbhashe	3r
 Rio Mbomou|Mbomou River|Mbomou	2r
 Rio Mbridge|Mbridge River|Mbridge	3r
-Rio Meão	3ce
+Rio Meão	3ceŭ
 Rio Mearim|Mearim River|Mearim	2R
 Rio Medellín|Medellín River|Medellín	2r
 rio Medina|Medina River	3r
-Río Medio [Granja]	3cn
+Río Medio [Granja]	3cnŜ
 Rio Medjerda|Medjerda River|Medjerda	2r
 Rio Medonho|Medonho River|Medonho	3R
 Rio Meguro|Meguro River|Meguro	3r
@@ -148,7 +148,7 @@ Rio Merri|Merri River|Merri	3r
 Rio Merrimack|Merrimack River|Merrimack	2r
 Rio Mersey|River Mersey|Mersey	1r
 Rio Merwede|Merwede	2r
-Riom-ès-Montagnes	3ce
+Riom-ès-Montagnes	3ceĮ
 Rio Meta|Meta River|Meta	2r
 Rio Metauro|Metauro	2r
 Rio Metsamor|Metsamor	2r

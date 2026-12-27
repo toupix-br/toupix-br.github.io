@@ -4,7 +4,7 @@ Ponte 4 de Abril|4 de Abril Bridge|4 de Abril	3Bo
 Ponte 516 Arouca|516 Arouca	2Bo
 Ponte 6 de Março|6 de Março	3o
 Ponte Acquedotto|Acquedotto	3Bo
-Ponte A Elsa	3ce
+Ponte A Elsa	3ceł
 Ponte Affonso Penna|Affonso Penna bridge|Affonso Penna	3o
 Ponte Akashi-Kaikyo|Akashi Kaikyō Bridge|Akashi-Kaikyo	1B
 Ponte Akinada|Akinada Bridge|Akinada	3Bo
@@ -32,16 +32,16 @@ Ponte antico sul Naviglio Grande|antico sul Naviglio Grande	3Bo
 Ponte antiga em Cheleiros|antiga em Cheleiros	3o
 Ponte antiga sobre a ribeira de Cobres|antiga sobre a ribeira de Cobres	3Bo
 Ponte antiga sobre o Rio Gilão|antiga sobre o Rio Gilão	3o
-Ponte a Poppi	3ce
+Ponte a Poppi	3ceł
 Ponte Aquífera de Magdeburgo|Magdeburg Canal Bridge|Aquífera de Magdeburgo|Magdeburg Canal	2Bo
 Ponte Aracaju-Barra dos Coqueiros|Aracaju-Barra dos Coqueiros	3o
-Ponte Arche	3ce
-Ponteareas	3ce
+Ponte Arche	3ceł
+Ponteareas	3ceī
 Ponte a Sieve|a Sieve	3o
 Ponte Askøy|Askøy Bridge|Askøy	2Bo
 Ponte Atchafalaya Basin|Atchafalaya Basin Bridge|Atchafalaya Basin	3Bo
 Ponte Atlântico|Atlantic Bridge|Atlantic	3Bo
-Ponte A Tressa	3ce
+Ponte A Tressa	3ceł
 Ponte Aurelio|Aurelio	3o
 Ponte Ayrton Senna|Ayrton Senna Bridge|Ayrton Senna	3Bo
 Ponte Azzone Visconti|Azzone Visconti	3Bo
@@ -49,7 +49,7 @@ Ponte Bagration|Bagration Bridge|Bagration	2Bo
 Ponte Baluarte|Baluarte Bridge|Baluarte	2Bo
 Ponte Banpo|Banpo Bridge|Banpo	2B
 Ponte do Barão|Ponte Barão, Quarteira river|Barão, Quarteira river|Ponte Barão, Quarteira	3o
-Pontebba	3ce
+Pontebba	3ceł
 Ponte Beipangjiang|Duge Bridge|Beipangjiang|Duge	2Bo
 Ponte Betancourt|Betancourt Bridge|Betancourt	3Bo
 Ponte Binacional Franco-Brasileira|Franco-Brazilian Binational Bridge|Binacional Franco-Brasileira|Franco-Brazilian Binational	3Bo
@@ -58,14 +58,14 @@ Ponte Birchenough|Birchenough Bridge|Birchenough	2Bo
 Ponte Blagoveshchensky|Blagoveshchensky Bridge|Blagoveshchensky	2Bo
 Ponte Blue Water|Blue Water Bridge|Blue Water	3Bo
 Ponte Britannia|Britannia Bridge|Britannia	2Bo
-Ponte Buggianese	3ce
+Ponte Buggianese	3ceł
 Ponte Bugrinsky|Bugrinsky Bridge|Bugrinsky	3Bo
 Ponte Buriano|Buriano	3Bo
 Ponte Butin|Pont Butin|Butin	3Bo
-Ponte Caffaro	3ce
-Pontecagnano	3ce
+Ponte Caffaro	3ceł
+Pontecagnano	3ceł
 Ponte Cagrana|Cagrana	3o
-Ponte Caldelas	3ce
+Ponte Caldelas	3ceī
 Ponte Çanakkale 1915|1915 Çanakkale Bridge|Çanakkale 1915|1915 Çanakkale	1Bo
 Ponte Canal de Suez|Suez Canal Bridge|Canal de Suez|Suez Canal	2Bo
 Ponte Canale sul Tevere|Canale sul Tevere	3o
@@ -76,16 +76,16 @@ Ponte Carrega	3Bo
 Ponte Caulaincourt|Caulaincourt Bridge|Caulaincourt	3Bo
 Ponte Cavallo|Cavallo	3o
 Ponte Cavour|Cavour	3Bo
-Pontecchio Polesine	3ce
+Pontecchio Polesine	3ceł
 Ponte Centenária|Centennial Bridge, Panama|Centenária	2Bo
 Ponte Céstio|Pons Cestius|Céstio	2Bo
 Ponte Champlain|Champlain Bridge|Champlain	3Bo
 Ponte Changtai Rio Yangtzé|Changtai Yangtze River Bridge|Changtai Rio Yangtzé|Changtai Yangtze River	3Bo
 Ponte Chaotianmen|Chaotianmen Bridge|Chaotianmen	2Bo
 Ponte Cheonho|Cheonho Bridge|Cheonho	3Bo
-Pontechianale	3ce
+Pontechianale	3ceł
 Ponte Chiodo|Chiodo	3Bo
-Ponte Cingoli	3ce
+Ponte Cingoli	3ceł
 Ponte Cittadella|Cittadella	3o
 Ponte City Apartments|City Apartments	2ABT
 Ponte Clementino|Clementino	3Bo
@@ -98,12 +98,12 @@ Ponte Colombo Salles|Colombo Salles Bridge|Colombo Salles	3Bo
 Ponte Conde de Linhares|Conde de Linhares	3Bo
 Ponte Confederation|Confederation Bridge|Confederation	2Bo
 Ponte Coperto|Coperto	3Bo
-Ponte Corvo	3Bceo
+Ponte Corvo	3Bceoł
 Ponte Costa e Silva|Costa e Silva	3o
 Ponte Costanzo|Costanzo	3Bo
-Pont-Écrepin	3ce
+Pont-Écrepin	3ceĮ
 Ponte Ćumurija|Ćumurija Bridge|Ćumurija	3Bo
-Pontecurone	3ce
+Pontecurone	3ceł
 Ponte da Academia|Ponte dell'Accademia|Academia|dell'Accademia	2Bo
 Ponte da Ajuda	3Bo
 Ponte da Amizade|Amizade Bridge|Amizade	2B
@@ -118,7 +118,7 @@ Ponte da Azenha|Azenha Bridge|Azenha	3Bo
 Ponte da Baía de Hangzhou|Hangzhou Bay Bridge|Baía de Hangzhou|Hangzhou Bay	2Bo
 Ponte da Baía de Kola|Kola Bay Bridge|Baía de Kola|Kola Bay	3Bo
 Ponte da Baía de Sydney|Sydney Harbour Bridge|Baía de Sydney|Sydney Harbour	1B
-Ponte da Barca|Barca Bridge	3Bceo
+Ponte da Barca|Barca Bridge	3Bceoŭ
 Ponte de Ponte da Barca|Ponte da Barca	3o
 Ponte da barragem de Monsin|Pont-barrage de Monsin|barragem de Monsin	3Bo
 Ponte da Biscaia|Vizcaya Bridge|Biscaia|Vizcaya	1Bo
@@ -163,7 +163,7 @@ Ponte das Cataratas Vitória|Victoria Falls Bridge|Cataratas Vitória|Victoria F
 Ponte das Correntes|Corrientes Bridge|Correntes|Corrientes	3B
 Ponte das filhas de Jacó|Daughters of Jacob Bridge|filhas de Jacó|Daughters of Jacob	3Bo
 Ponte das Pías|Pías	3o
-Pontedassio	3ce
+Pontedassio	3ceł
 Ponte das Tetas|Ponte delle Tette|Tetas|delle Tette	2Bo
 Ponte da Tôr|Ponte de Tôr	3Bo
 Ponte d'Augusto|d'Augusto	2Bo
@@ -268,7 +268,7 @@ Ponte della Sanità|della Sanità	3Bo
 Ponte della Scafa|della Scafa	3o
 Ponte della Scienza|della Scienza	3Bo
 Ponte della tramvia|della tramvia	3Bo
-Ponte della Venturina	3ce
+Ponte della Venturina	3ceł
 Ponte della Vittoria|della Vittoria	2Bo
 Ponte delle Catene|delle Catene	3Bo
 Ponte delle Chianche|delle Chianche	3Bo
@@ -278,7 +278,7 @@ Ponte delle Sirenette|delle Sirenette	3Bo
 Ponte delle Torri|delle Torri	3Bo
 Ponte delle Zigherane|delle Zigherane	3o
 Ponte dell'Industria|dell'Industria	3Bo
-Ponte dell'Olio	3ce
+Ponte dell'Olio	3ceł
 Ponte dell'Università|dell'Università	3Bo
 ponte del Maglione|del Maglione	3o
 Ponte del Mare|del Mare	3Bo
@@ -316,7 +316,7 @@ Ponte de Pria|Pria	3o
 Ponte de Probo|Pons Probi|Probo	3Bo
 Ponte do Porto|Ponte de Prozelo|Prozelo	3Bo
 Ponte de Quebec|Quebec Bridge|Quebec	2Bo
-Pontedera	3ce
+Pontedera	3ceł
 Ponte de Rača|Rača Bridge	3Bo
 Ponte de Rande|Rande Bridge|Rande	2Bo
 Ponte de Remagen|Ludendorff Bridge|Remagen|Ludendorff	2Bo
@@ -345,7 +345,7 @@ Ponte de Segura	3Bo
 Ponte de Sequeiros|Sequeiros	3o
 Ponte de Serves|Serves	3Bo
 Ponte de Sèvres|Pont de Sèvres|Sèvres	3Bo
-Ponte de Sôr	3ce
+Ponte de Sôr	3ceŭ
 Ponte de Southwark|Southwark Bridge|Southwark	2Bo
 Ponte de Svinesund|Svinesund Bridge|Svinesund	2Bo
 Ponte de Tacoma Narrows|Tacoma Narrows Bridge|Tacoma Narrows	2Bo
@@ -369,22 +369,22 @@ Ponte de Waterloo|Waterloo Bridge|Waterloo	2Bo
 Ponte de Westminster|Westminster Bridge|Westminster	1o
 Ponte de Zarafexã|Zarafshan Bridge|Zarafexã|Zarafshan	3Bo
 Ponte di Annibale|di Annibale	3o
-Ponte di Barbarano	3ce
+Ponte di Barbarano	3ceł
 Ponte di Bard|di Bard	3Bo
 Ponte di Brenta d'Abbà|di Brenta d'Abbà	3o
 Ponte di Carignano|di Carignano	3o
-Ponte di Castegnero	3ce
+Ponte di Castegnero	3ceł
 Ponte di Cecco|di Cecco	3Bo
 Ponte di Cò|di Cò	3o
 Ponte di Cornigliano|di Cornigliano	3o
 Ponte di Ganda|di Ganda	3o
-Ponte di Legno	3ce
+Ponte di Legno	3ceł
 ponte di Mantignano|di Mantignano	3o
 Ponte di Mezzo|di Mezzo	3Bo
 Ponte di Mezzocammino|di Mezzocammino	3Bo
-Ponte di Nanto	3ce
+Ponte di Nanto	3ceł
 Ponte di Oleggio|di Oleggio	3Bo
-Ponte di Piave	3ce
+Ponte di Piave	3ceł
 Ponte di Pinzano|di Pinzano	3Bo
 Ponte di Pioraco|di Pioraco	3Bo
 Ponte di Quintodecimo|di Quintodecimo	3Bo
@@ -494,7 +494,7 @@ Ponte Fabio Massimo|Fabio Massimo	3Bo
 Ponte Fabrício|Pons Fabricius|Fabrício	2Bo
 Ponte Faidherbe|Faidherbe Bridge|Faidherbe	3Bo
 Ponte Fatih Sultão Mehmet|Fatih Sultan Mehmet Bridge|Fatih Sultão Mehmet|Fatih Sultan Mehmet	2Bo
-Ponte Felcino	3ce
+Ponte Felcino	3ceł
 Ponte Fernando Henrique Cardoso|Fernando Henrique Cardoso	3o
 Ponte Ferroviária Dangsan|Dangsan Railway Bridge|Ferroviária Dangsan|Dangsan Railway	3Bo
 Ponte Ferroviária de Abrantes|Abrantes Railway Bridge|Ferroviária de Abrantes|Abrantes Railway	3Bo
@@ -530,13 +530,13 @@ Ponte Forbato|Forbato	3o
 Ponte Forth Road|Forth Road Bridge|Forth Road	2Bo
 Pontefract Castle|Pontefract	3Bku
 Pontefract Museum|Pontefract	3u
-Pontefract	3ce
-Pontefract Collieries F.C.|Pontefract Collieries	3Ot
+Pontefract	3ceİ
+Pontefract Collieries F.C.|Pontefract Collieries	3Otā
 Ponte Francisco de Sá|Francisco de Sá	3Bo
 Ponte Francis Scott Key|Francis Scott Key Bridge|Francis Scott Key	2Bo
-Ponte Galeria-La Pisana	3ce
+Ponte Galeria-La Pisana	3ceł
 Pontegana Castle|Pontegana	3k
-Ponte Gardena	3ce
+Ponte Gardena	3ceł
 Ponte General Artigas|General Artigas Bridge|General Artigas	3Bo
 Ponte General Rafael Urdaneta|General Rafael Urdaneta Bridge|General Rafael Urdaneta	2Bo
 Ponte George Washington|George Washington Bridge|George Washington	1Bo
@@ -553,7 +553,7 @@ Ponte Glienicke|Glienicke Bridge|Glienicke	2Bo
 Ponte Gobbo|Gobbo	3Bo
 Ponte Governador José Sarney|Governador José Sarney	3o
 Ponte Governador Nobre de Carvalho|Governor Nobre de Carvalho Bridge|Governador Nobre de Carvalho|Governor Nobre de Carvalho	2Bo
-Pontegradella	3ce
+Pontegradella	3ceł
 Estádio da Ponte Grande|Estádio do Bom Retiro|Ponte Grande|Bom Retiro	3E
 Ponte Gregoriano|Gregoriano	3Bo
 Ponte Guangji|Guangji Bridge|Guangji	3Bo
@@ -576,7 +576,7 @@ Ponte Hungerford|Hungerford Bridge and Golden Jubilee Bridges|Hungerford	2Bo
 Ponte I-35W do rio Mississippi|I-35W Mississippi River bridge|I-35W do rio Mississippi|I-35W Mississippi River	2Bo
 Pont Eiffel	3o
 Pont Eiffel de Conflans-Sainte-Honorine	3o
-Ponteilla	3ce
+Ponteilla	3ceĮ
 Ponte Ilsan|Ilsan Bridge|Ilsan	3Bo
 Ponte Infante Dom Henrique|Infante Dom Henrique bridge|Infante Dom Henrique	3Bo
 Ponte Inglês|English Bridge|English	3Bo
@@ -584,7 +584,6 @@ Ponte Innoshima|Innoshima Bridge|Innoshima	3Bo
 Ponte in pietra sulla fiumara Rosmarino|in pietra sulla fiumara Rosmarino	3o
 Ponte Internacional Alba Posse - Porto Mauá|Internacional Alba Posse - Porto Mauá	3Bo
 Ponte Internacional Barão de Mauá|Baron of Mauá International Bridge|Internacional Barão de Mauá|Baron of Mauá International	3Bo
-Ponte Internacional Bella Unión - Barra do Quaraí|Internacional Bella Unión - Barra do Quaraí	3o
 Ponte Internacional Brasil e Peru|Brazil-Peru Integration Bridge|Internacional Brasil e Peru|Brazil-Peru Integration	3Bo
 Ponte Internacional da Amizade|Friendship Bridge|Internacional da Amizade|Friendship	2Bo
 Ponte Internacional da Concórdia|Puente Internacional de la Concordia|Internacional da Concórdia	3Bo
@@ -600,8 +599,7 @@ Ponte Internacional José Antonio Páez|José Antonio Páez International Bridge
 Ponte Internacional Peperi Guaçu|Internacional Peperi Guaçu	3o
 Ponte Internacional San Roque González de Santa Cruz|San Roque González de Santa Cruz Bridge|Internacional San Roque González de Santa Cruz|San Roque González de Santa Cruz	3Bo
 Ponte Internacional sobre o Rio Santo Antônio|Internacional sobre o Rio Santo Antônio	3o
-Ponte Internacional Uruguaiana-Paso de los Libres|Paso de los Libres – Uruguaiana International Bridge|Internacional Uruguaiana-Paso de los Libres|Paso de los Libres – Uruguaiana International	3Bo
-Ponte in Valtellina	3ce
+Ponte in Valtellina	3ceł
 Ponte Isidro dos Reis|Ponte Isidro Reis|Isidro dos Reis|Isidro Reis	3Bo
 Ponte Jacques-Cartier|Jacques Cartier Bridge|Jacques-Cartier	3Bo
 Ponte Jamaraat|Jamaraat Bridge|Jamaraat	2Bo
@@ -619,13 +617,13 @@ Ponte Kintai|Kintai Bridge|Kintai	2B
 Ponte Kita-Bisan|Kita Bisan-Seto Bridge|Kita-Bisan|Kita Bisan-Seto	3Bo
 Ponte Krk|Krk Bridge	2Bo
 Ponte Kurushima-Kaikyo|Kurushima-Kaikyō Bridge|Kurushima-Kaikyo	3Bo
-Ponte Lambro	3ce
+Ponte Lambro	3ceł
 Ponteland Castle|Ponteland	3Bk
-Ponteland	3ce
-Pontelandolfo	3ce
-Pontelangorino	3ce
+Ponteland	3ceİ
+Pontelandolfo	3ceł
+Pontelangorino	3ceł
 Ponte Latina|Latin Bridge|Latina|Latin	2Bo
-Pontelatone	3ce
+Pontelatone	3ceł
 Ponte Laureano Gómez|Laureano Gómez bridge|Laureano Gómez	3Bo
 Ponte Leopoldo II|Leopoldo II	3o
 Ponte Leproso	3Bo
@@ -633,7 +631,7 @@ Ponte Libeň|Libeň Bridge|Libeň	3Bo
 Ponte Libertador General San Martín|Libertador General San Martín Bridge|Libertador General San Martín	3Bo
 Ponte Little Belt|Little Belt Bridge|Little Belt	2Bo
 Pont El Kantara	3Bo
-Pontelongo	3ce
+Pontelongo	3ceł
 Ponte Lucano|Lucano	3Bo
 Pontelungo	3o
 Ponte Lusitânia|Lusitania Bridge	3Bo
@@ -688,29 +686,29 @@ Ponte Narayani|Narayani Bridge|Narayani	3Bo
 Ponte Navarro|Puente Navarro	3Bo
 A Ponte Navea	3o
 Ponte Navi|Navi	3Bo
-Ponte nelle Alpi	3ce
-Ponte nelle Alpi-Polpet	3ce
+Ponte nelle Alpi	3ceł
+Ponte nelle Alpi-Polpet	3ceł
 Ponte Neroniana|Pons Neronianus|Neroniana	3Bo
 Ponte Newton Navarro|Newton Navarro Bridge|Newton Navarro	3B
-Ponte Nizza	3ce
+Ponte Nizza	3ceł
 Ponte Nomentano|Nomentano	3Bo
 Ponte Nordhordland|Nordhordland Bridge|Nordhordland	3Bo
-Ponte Nossa	3ce
+Ponte Nossa	3ceł
 Ponte Nova|Puente Nuevo|Nova	2Bc
 Ponte Nova de Portimão|New Portimão Bridge|Nova de Portimão|New Portimão	3Bo
 Ponte Nova Europa|New Europe Bridge|Nova Europa|New Europe	2Bo
 Ponte Nova Futebol Clube|Nova Futebol Clube	3bt
 Pont en pierre sur la Liane	3o
-Pont-en-Royans	3ce
+Pont-en-Royans	3ceĮ
 Pont en Royans's Water Museum|Pont en Royans's Water	3u
 Ponte Nuovo|Nuovo	2Bo
-Pontenure	3ce
-Pontenx-les-Forges	3ce
+Pontenure	3ceł
+Pontenx-les-Forges	3ceĮ
 Ponte Octávio Frias de Oliveira|Octávio Frias de Oliveira Bridge|Octávio Frias de Oliveira	2Bo
 Ponte Olímpica|Olympic Bridge|Olympic	3Bo
 Ponte Palatino	3Bo
 Ponte Paldang|Paldang Bridge|Paldang	3Bo
-Ponte Pattoli	3ce
+Ponte Pattoli	3ceł
 Ponte Pedonal Circular|Circular Pedestrian Bridge|Pedonal Circular|Circular Pedestrian	3Bo
 Ponte Pedonal de Odemira|Pedonal de Odemira	3o
 Ponte Pedro e Inês|Pedro e Inês bridge|Pedro e Inês	3Bo
@@ -735,7 +733,7 @@ Ponte Rainha D. Amélia|Dona Amélia Bridge|Rainha D. Amélia|Dona Amélia	3Bo
 Ponte Rainha Elizabeth II|Queen Elizabeth II Bridge|Rainha Elizabeth II|Queen Elizabeth II	3Bo
 Ponte Rainha Santa Isabel|Rainha Santa Isabel	3Bo
 Monte Ponteranica|Ponteranica	3m
-Ponteranica	3ce
+Ponteranica	3ceł
 Ponte Raspi o Sansoni|Raspi o Sansoni	3o
 Ponte Regina Margherita|Regina Margherita	3Bo
 Ponte Régis Bittencourt|Régis Bittencourt	3o
@@ -745,7 +743,7 @@ Pont Éric-Tabarly	3Bo
 Ponte Rio-Antirio|Rio-Antirrio bridge|Rio-Antirio|Rio-Antirrio	2Bo
 Ponte Rio Negro|Rio Negro Bridge|Rio Negro|Negro Bridge	2B
 Ponte Rio-Niterói|Rio–Niterói Bridge|Rio-Niterói	2B
-Ponterio-Pian di Porto	3ce
+Ponterio-Pian di Porto	3ceł
 Ponte Rodoferroviária de Marcelino Ramos|Rodoferroviária de Marcelino Ramos	3o
 Ponte Rodo-Ferroviária de Valença|Valença-Tui international bridge|Rodo-Ferroviária de Valença|Valença-Tui international	3Bo
 Ponte Rodoferroviária Rollemberg-Vuolo|Rollemberg–Vuolo Road–Railway Bridge|Rodoferroviária Rollemberg-Vuolo|Rollemberg–Vuolo Road–Railway	3Bo
@@ -770,7 +768,7 @@ Ponte romano di Pietralunga|romano di Pietralunga	3Bo
 Ponte romano di Rieti|romano di Rieti	3o
 Ponte Romano di Solestà|Romano di Solestà	3Bo
 Ponte romano e medievale|romano e medievale	3o
-Ponte Ronca	3ce
+Ponte Ronca	3ceł
 Ponte Rosário-Victoria|Rosario-Victoria Bridge|Rosário-Victoria	3Bo
 Ponte Rosello|Rosello	3o
 Ponte Rosso|Rosso	3Bo
@@ -793,19 +791,19 @@ Ponte San Francesco|San Francesco	3o
 Ponte Sanguinario|Sanguinario	3o
 Ponte Sanjo Ohashi|Sanjō Ōhashi Bridge|Sanjo Ohashi	2Bo
 Ponte San Lorenzo|San Lorenzo	3Bo
-Ponte San Marco	3ce
+Ponte San Marco	3ceł
 Ponte San Martino|San Martino	3o
 Ponte San Michele|San Michele	3Bo
 Ponte San Niccolò|San Niccolò	3Bo
-Ponte San Nicolò	3ce
+Ponte San Nicolò	3ceł
 Ponte San Paolo|San Paolo	3Bo
-Ponte San Pietro	3ce
+Ponte San Pietro	3ceł
 Ponte San Rafael|San Rafael Bridge|San Rafael	3Bo
 Ponte Santa Isabel|Santa Isabel	3o
 Ponte Santa Trinita|Santa Trinita	2Bo
-Pontesbury	3ce
+Pontesbury	3ceİ
 Pont Esclangon	3o
-As Pontes de García Rodríguez	3ce
+As Pontes de García Rodríguez	3ceī
 Pontes do Reno de Júlio César|Caesar's Rhine bridges	3Bo
 Pontes e Lacerda	3c
 Ponte Seogang|Seogang Bridge|Seogang	3Bo
@@ -830,10 +828,10 @@ Ponte sospeso di San Marcello Piteglio|sospeso di San Marcello Piteglio	3Bo
 Ponte Sotra|Old Sotra Bridge|Sotra|Old Sotra	3Bo
 Ponte Sous-Terre|Pont Sous-Terre|Sous-Terre	3Bo
 Ponte Stavanger|Stavanger City Bridge|Stavanger|Stavanger City	3Bo
-Pontestazzemese	3ce
+Pontestazzemese	3ceł
 Ponte Stord|Stord Bridge|Stord	3Bo
 Ponte Storseisundet|Storseisundet Bridge|Storseisundet	2Bo
-Pontestura	3ce
+Pontestura	3ceł
 Ponte Sublícia|Pons Sublicius|Sublícia	2Bo
 Ponte Sublicio|Sublicio	3Bo
 Ponte Sultão Haji Omar Ali Saifuddien|Sultan Haji Omar Ali Saifuddien Bridge|Sultão Haji Omar Ali Saifuddien|Sultan Haji Omar Ali Saifuddien	3Bo
@@ -846,7 +844,7 @@ Ponte Svendborgsund|Svendborgsund Bridge|Svendborgsund	3Bo
 Ponte Szabadság|Liberty Bridge|Szabadság|Liberty	2Bo
 Ponte Széchenyi Lánchíd|Széchenyi Chain Bridge|Széchenyi Lánchíd|Széchenyi Chain	1Bo
 Ponte Taboada|Taboada	3Bo
-Ponte Taro	3ce
+Ponte Taro	3ceł
 Ponte Tasman|Tasman Bridge|Tasman	3Bo
 Ponte Tatara|Tatara Bridge|Tatara	2Bo
 Ponte Tazio|Tazio	3Bo
@@ -872,12 +870,13 @@ Pontevea bridge|Pontevea	3Bo
 Ponte Vecchio, Bassano|Vecchio, Bassano	3Bo
 Ponte Vecchio, Cesena|Vecchio, Cesena	3Bo
 Museu de Pontevedra|Pontevedra Museum|Pontevedra	3Bu
-Pontevedra	2aces
-Ponte Vedra Beach	3cn
-Pontevedra Club de Fútbol|Pontevedra CF	2O
-Pontevedra CF B	3Ot
+Pontevedra	2acesĉŪ
+Pontevedra Athletic	3ă
+Ponte Vedra Beach	3cnƇ
+Pontevedra Club de Fútbol|Pontevedra CF	2Oă
+Pontevedra CF B	3Otă
 Ponte Vejle Fjord|Vejle Fjord Bridge|Vejle Fjord	3Bo
-Pontével	3ce
+Pontével	3ceŭ
 Ponte Velha|Alte Lahnbrücke	3Bo
 Ponte Velha de Castro Laboreiro|Velha de Castro Laboreiro	3Bo
 Ponte Velha de Monforte de Lemos|Old Bridge|Velha de Monforte de Lemos	3Bo
@@ -886,11 +885,11 @@ Ponte Velha de Silves|Velha de Silves	3Bo
 Ponte Velha de Terena|Velha de Terena	3o
 Ponte Velha de Vizela|Velha de Vizela	3Bo
 Ponte Velha do Almargem|Velha do Almargem	3o
-Pont-Évêque	3ce
+Pont-Évêque	3ceĮ
 Ponte Verdi|Verdi	3o
 Ponte Vermelha|Red Bridge|Vermelha	2B
 Ponte Verrazano-Narrows|Verrazzano-Narrows Bridge|Verrazano-Narrows|Verrazzano-Narrows	1Bo
-Pontevico	3ce
+Pontevico	3ceł
 Ponte Vincent Thomas|Vincent Thomas Bridge|Vincent Thomas	2Bo
 Ponte visconteo|visconteo	3Bo
 Ponte vittime dell'immigrazione|vittime dell'immigrazione	3o
@@ -899,7 +898,7 @@ Ponte Vittorio Emanuele I|Vittorio Emanuele I	3Bo
 Ponte Vittorio Emanuele II|Bridge Vittorio Emanuele II|Vittorio Emanuele II	2Bo
 Ponte Williamsburg|Williamsburg Bridge|Williamsburg	2Bo
 Ponte Wonhyo|Wonhyo Bridge|Wonhyo	3Bo
-Pontey	3ce
+Pontey	3ceł
 Ponte Yakov Novichenko|Yakov Novichenko Bridge|Yakov Novichenko	3Bo
 Ponte Yavuz Sultan Selim|Yavuz Sultan Selim Bridge|Yavuz Sultan Selim	1Bo
 Ponte Youyi|Youyi Bridge|Youyi	3Bo

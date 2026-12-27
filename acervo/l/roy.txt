@@ -1,4 +1,4 @@
-Roy	3cn
+Roy	3cnƇ
 Roya	2r
 Royal National Park|Royal	2BP
 Palácio Real de Phnom Penh|Royal Palace|Real de Phnom Penh|Royal	2Bk
@@ -12,9 +12,6 @@ Royal Abbey of Our Lady of Chaalis	3Bu
 Royal Academy in Košice	3U
 Academia Real Inglesa|Royal Academy of Arts	2Bu
 Royal Academy of Cambodia	3U
-Real Academia de Ciencias Exactas, Físicas y Naturales|Royal Academy of Exact, Physical and Natural Sciences	2Bu
-Royal Academy of Fine Arts of Saint Isabel of Hungary	3Bu
-Real Academia de Belas-Artes de São Fernando|Royal Academy of Fine Arts of San Fernando	2Bu
 Royal Academy of Music	2U
 Royal Academy of Music Museum|Royal Academy of Music	3u
 Royal Academy of Turin	3U
@@ -36,7 +33,6 @@ Royal Albert Memorial Museum|Royal Albert Memorial Museum & Art Gallery|Royal Al
 Alcázar Real de Segóvia|Royal Alcázar of Segovia	2Bk
 HMS Royal Alfred|Royal Alfred	3N
 Royal and Ancient Polar Bear Society	3Bu
-Royal and Pontifical University of Mexico	3U
 Royal Antwerp Football Club|Royal Antwerp F.C.|Royal Antwerp	1O
 Royal Arch Cascade	3BC
 Royal Architectural Museum|Royal Architectural	3Bu
@@ -51,13 +47,11 @@ Royal Arsenal	3Bu
 HMS Royal Arthur|Royal Arthur	3N
 Firepower - Museu da Artilharia Real|Royal Artillery Museum|Royal Artillery	3Bu
 Royal Asiatic Society|Royal Asiatic Society of Great Britain and Ireland	2Bu
-Royal Australian Naval College, HMAS Creswell	3U
 Royal Australian Navy Heritage Centre	3u
 Royal Automobile Museum|Royal Automobile	3Bu
 Royal Aviation Museum of Western Canada	3Bu
 Royal Aywaille Football Club	3Ot
 Real Basílica de San Francisco el Grande|Royal Basilica of Saint Francis the Great	2Bgu
-Royal Basilica of San Lorenzo de El Escorial	3Bg
 Royal Basilica of St. Lawrence, Huesca	3Bg
 Royal Belize	3i
 Royal Beskids National Nature Park	3BP
@@ -85,21 +79,19 @@ Royal Chapel in Gdańsk	3Bg
 Royal Chapel of All Saints	3g
 Capela Real de Granada|Royal Chapel of Granada	2Bgu
 Ermita de San Antonio de la Florida|Royal Chapel of St. Anthony of La Florida	3Bgu
-Royal Chapel of St Katherine-upon-the-Hoe	3g
 Capela real do Tesouro de San Gennaro|Royal Chapel of the Treasure of San Gennaro	3Bg
 Sporting du Pays de Charleroi|Royal Charleroi S.C.	2O
 HMS Royal Charles|Royal Charles	3N
 Royal Charlotte	3N
 Royal Charter	3N
 Royal Citadel	3Bu
-Royal City	3cn
+Royal City	3cnƇƵ
 Royal Clipper	2N
 Royal Collection	2Bu
 Galería de Colecciones Reales|Royal Collections Gallery	3Bu
 Royal College of Art	2U
 Royal College of Music	2U
 Royal College of Science and Technology	3U
-Royal College of Science, Arts and Commerce	3U
 Royal College of Science for Ireland	3U
 Royal Collegiate church of San Fernando	3Bgu
 Royal Convent of La Encarnación	3Bu
@@ -170,9 +162,9 @@ Royalist	3N
 HMS Royal James|Royal James	2N
 Royal Jewelry Museum|Royal Jewelry	3Bku
 HMS Royal Katherine|Royal Katherine	3N
-Royal Kunia	3cn
+Royal Kunia	3cnƇƘ
 Royal Landmark Tower	3ABT
-Royal Leamington Spa	3ce
+Royal Leamington Spa	3ceİ
 Royal Leopards Football Club|Royal Leopards F.C.|Royal Leopards	2t
 Royal Léopold Club Hornu	3Ot
 Royal Logistic Corps Museum|Royal Logistic Corps	3u
@@ -186,7 +178,6 @@ Royal Marines A.F.C.|Royal Marines	3Ot
 Royal Marine VSV	3N
 Royal Mews	3Bu
 Royal Military Academy	3U
-Royal Military Academy of Mathematics and Fortification	3U
 Real Academia Militar|Royal Military Academy of Rio de Janeiro	3U
 Real Academia Militar de Sandhurst|Royal Military Academy Sandhurst	2U
 Royal Military Academy, Woolwich	3U
@@ -204,9 +195,7 @@ Museu Real de Belas Artes de Antuérpia|Royal Museum of Fine Arts Antwerp|Real d
 Museu do Mankon|Royal Museum of Mankon|Mankon	3Bu
 Royal Museum of Mariemont	3Bu
 Royal Museum of Mokolo	3Bu
-Royal Museum of Physics and Natural History of Florence	3Bu
 Museu Real da Escócia|Royal Museum of Scotland|Real da Escócia	3Bu
-Royal Museum of the Armed Forces and Military History	2Bu
 Museus Reais de Belas-Artes da Bélgica|Royal Museums of Fine Arts of Belgium	2Bu
 Real Academia Nacional de Medicina|Royal National Academy of Medicine	3Bu
 Mount Royal National Park|Royal National Park|Mount Royal	3BP
@@ -219,12 +208,12 @@ Royal Norwegian Air Force Academy	3U
 Royal Norwegian Naval Academy	3U
 Royal Norwegian Navy Museum|Royal Norwegian Navy	3Bu
 HMS Royal Oak|Royal Oak	2N
-Royal Oak	3cn
+Royal Oak	3cnƇ
 Observatório Real de Greenwich|Royal Observatory	1Bu
 Royal Observatory of Madrid	3Bu
 Museu Real de Ontário|Royal Ontario Museum|Real de Ontário|Royal Ontario	2Bu
 Royal Ontario Museum Iconic Objects	3Bu
-Royal Ordnance Factories F.C.|Royal Ordnance Factories	3Ot
+Royal Ordnance Factories F.C.|Royal Ordnance Factories	3Otā
 Royal Palace Museum|Royal Palace	3Bku
 The Royal Palace, Angkor Thom	3k
 Royal Palace, Luang Prabang	3Bk
@@ -242,7 +231,6 @@ Palacio Real de El Pardo|Royal Palace of El Pardo	2Bku
 Royal Palace of Genoa	3Bku
 Royal Palace of Kandy	3Bk
 Palácio Real de La Almudaina|Royal Palace of La Almudaina|Real de La Almudaina	2Bku
-Palacio Real de La Granja de San Ildefonso|Royal Palace of La Granja de San Ildefonso	2Bku
 Palácio Real de Madrid|Royal Palace of Madrid|Real de Madrid	1Bku
 Royal Palace of Mari	3Bk
 Palácio Real|Royal Palace of Naples|Real|Royal Palace of Milan	2Bu
@@ -262,13 +250,13 @@ Royal palace of Werla	3Bk
 Palácio Real de Oslo|Royal Palace, Oslo|Real de Oslo	2Bk
 Palácios Reais de Abomei|Royal Palaces of Abomey	2Bk
 Royal Palace, Tell el-Ful	3Bk
-Royal Palm Beach	3cn
-Royal Palm Estates	3cn
+Royal Palm Beach	3cnƇ
+Royal Palm Estates	3cnƇƖ
 Royal Park Hotels	3M
 Royal Pavilion	2Bku
 Royal Pavilion, Aldershot	3Bk
 The Royal Penny Cabinet	3Bu
-Royal Pines	3cn
+Royal Pines	3cnƇƦ
 Royal Portrait Museum|Royal Portrait	3u
 Royal Prince	3N
 Royal Princess	3N
@@ -280,14 +268,11 @@ Royal Residence of La Mareta	3Bk
 Royal Roads Military College	3U
 Royal Romance	3N
 Royal Salute whisky	3M
-Royal Sanctuary of Saint Joseph of the Mountain.	3g
-Royal Sanctuary of the Blessed Virgin of the Graces	3g
 Royal Saskatchewan Museum|Royal Saskatchewan	3Bu
 Royal Scots College	3U
 HMS Royal Scotsman|Royal Scotsman	3N
 Royal Select de Beauport	3t
 Royal Signals Museum|Royal Signals	3Bu
-Royal Site of San Lorenzo de El Escorial and Escorial	3Bu
 Royal Society Island|Royal Society	3i
 Royal Society Volcano|Royal Society	3m
 HMS Royal Sovereign|Royal Sovereign	2N
@@ -298,7 +283,7 @@ SS Royal Standard|Royal Standard	3N
 Estoa Real|Royal Stoa	3Bg
 Royal Stockay Saint-Georges-sur-Meuse	3Ot
 Royalston Falls|Royalston	3BC
-Royalston	3cn
+Royalston	3cnƇƠ
 Royal Swedish Air Force War College	3U
 Royal Swedish Army Staff College	3U
 Museu Real de Tanques|Royal Tank Museum|Real de Tanques|Royal Tank	3Bu
@@ -312,15 +297,14 @@ Navy Football Club|Royal Thai Navy F.C.|Royal Thai Navy	3t
 Royal Thimphu College	3U
 Royal Thimphu College FC|Royal Thimphu College	3t
 The Royal Tombs of Sipan Museum|The Royal Tombs of Sipan	3Bu
-Royalton	2cn
+Royalton	2cnƇƛƣƯ
 Royal Tru	3M
-Royal Tunbridge Wells	3ce
+Royal Tunbridge Wells	3ceİ
 Royal Tweed Bridge|Royal Tweed	3Bo
 Museu Real Tyrrell de Paleontologia|Royal Tyrrell Museum of Palaeontology|Real Tyrrell de Paleontologia	2Bu
 Royal United Services Institute	3Bu
 Universidade Mount Royal|Mount Royal University|Mount Royal|Royal University	3U
 Royal University for Women	3U
-Royal University of Agriculture, Cambodia	3U
 Universidade Real do Butão|Royal University of Bhutan|Real do Butão	2U
 Royal University of Dhaka	3U
 Royal University of Fine Arts	3U
@@ -328,7 +312,6 @@ Royal University of Irache	3U
 Royal University of Ireland	3U
 Royal University of Law and Economics	3U
 Royal University of Phnom Penh	2U
-Royal University of Saint Ignatius of Loyola	3U
 Real Universidade de Toledo|Royal University of Toledo	3U
 Royal Victoria Dock Bridge|Royal Victoria Dock	3Bo
 Royal Wahingdoh FC|Royal Wahingdoh	3t
@@ -338,24 +321,24 @@ The Royal Welshbrug	3o
 Royal West of England Academy	3Bu
 SS Royal William|Royal William	3N
 HMS Royal William|Royal William	3N
-Royal Wootton Bassett	3ce
-Royan	3ce
+Royal Wootton Bassett	3ceİ
+Royan	3ceĮ
 Royapettah Clock Tower, Chennai	3T
-Royat	3ce
-Roybon	3ce
+Royat	3ceĮ
+Roybon	3ceĮ
 Royco	3M
 Roydon Island|Roydon	3i
-Roydon	3ce
-Roye	3ce
+Roydon	3ceİ
+Roye	3ceĮ
 Royersbrug	3o
-Royersford	3cn
-Royítika	3ce
+Royersford	3cnƇƯ
+Royítika	3ceĵ
 Royka	3r
 Røyken Church|Røyken	3g
-Røyken	3ce
+Røyken	3ceŤ
 Røykeskardhøi	3m
 Royknavolotskoye	3L
-Roylyanka	3ce
+Roylyanka	3ceƅ
 Røyne Church|Røyne	3g
 Røynevarden	3Bu
 Royn Hvalba	3t
@@ -366,14 +349,14 @@ Roy Rogers-Dale Evans Museum|Roy Rogers-Dale Evans	3u
 Roy Rogers Restaurants	3M
 Røyrvatnet	3L
 Røyrvik Church|Røyrvik	3Bg
-Røyrvik	3ce
+Røyrvik	3ceŤ
 Roys Peak|Roys	3m
-Royse City	3cn
+Royse City	3cnƇƲ
 Röysö	3i
 Royston Island|Royston	3i
-Royston	2cen
-Royston Town F.C.|Royston Town	3Ot
-Royton	3ce
+Royston	2cenĖİƇƗ
+Royston Town F.C.|Royston Town	3Otā
+Royton	3ceİ
 Röyttä	3i
-Royuela	3ce
-Royuela de Río Franco	3ce
+Royuela	3ceī
+Royuela de Río Franco	3ceī

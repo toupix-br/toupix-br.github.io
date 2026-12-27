@@ -1,18 +1,18 @@
-Csabrendek	3ce
+Csabrendek	3ceĻ
 CS ACU Arad	3Ot
 ČSAD	3M
 CS Afumați	3Ot
-Csákvár	3ce
+Csákvár	3ceĻ
 Csákyho palác	3Bk
-Csanádapáca	3ce
-Csanádpalota	3ce
+Csanádapáca	3ceĻ
+Csanádpalota	3ceĻ
 Csango Ethnographical Museum|Csango Ethnographical	3u
-Csány	3ce
-Csanytelek	3ce
-Császár	3ce
-Császártöltés	3ce
+Csány	3ceĻ
+Csanytelek	3ceĻ
+Császár	3ceĻ
+Császártöltés	3ceĻ
 CS Avion	3Ot
-Csávoly	3ce
+Csávoly	3ceĻ
 CS Balotești	3Ot
 CS Bayou City	3N
 CS Blejoi	3Ot
@@ -43,31 +43,31 @@ CS Concordia Chiajna	2Ot
 CS Conpet Ploiești	3Ot
 Chabab Sportif de Constantine|CS Constantine	2t
 CS Constantine	3t
-CSD Arzúa	3Ot
+CSD Arzúa	3Otă
 C.S.D. Benfica	3t
 Centro Social e Desportivo de Câmara de Lobos|CSD de Câmara de Lobos	3Ot
 Club Social y Deportivo Municipal|C.S.D. Municipal	2t
 C.S.D. Municipal Femení	3t
 Cercle Sportif Don Bosco de Lubumbashi|CS Don Bosco	3t
 CS Duguwolofila	3t
-Club Social y Deportivo Villa Española|C.S.D. Villa Española	3t
+Club Social y Deportivo Villa Española|C.S.D. Villa Española	3tĀ
 Club Social y Deportivo Xelajú Mario Camposeco|C.S.D. Xelajú MC	2t
 Mount Csejtey|Csejtey	3m
-Csemő	3ce
-Csengele	3ce
-Csenger	3ce
-Csengőd	3ce
+Csemő	3ceĻ
+Csengele	3ceĻ
+Csenger	3ceĻ
+Csengőd	3ceĻ
 Ilha Csepel|Csepel Island|Csepel	2i
 Csepel FC|Csepel	3Ot
 Csepel SC	2Ot
-Csepreg	3ce
-Cserkeszőlő	3ce
-Cserszegtomaj	3ce
+Csepreg	3ceĻ
+Cserkeszőlő	3ceĻ
+Cserszegtomaj	3ceĻ
 Cserta	3r
-Csetény	3ce
+Csetény	3ceĻ
 CS Faraday	3N
 CSF CFR 1933 Timișoara	3Ot
-C.S. Firenze	3Ot
+C.S. Firenze	3OtĂ
 Cercle Sportif Fola Esch|CS Fola Esch	2O
 CSF Sparta Chișinău	3Ot
 CSF Spartanii Selemet	3Ot
@@ -98,6 +98,7 @@ CS Korba	3t
 ČSK Uherský Brod	3Ot
 Cercle Sportif La Mancha|CS La Mancha	3t
 CS LaSalle	3t
+CS Lebowski	3Ă
 CSL Nanov	3Ot
 CS Longueuil	3t
 Club Sportif Louhans-Cuiseaux|CS Louhans-Cuiseaux	2Ot
@@ -110,7 +111,7 @@ CSM Alexandria	3Ot
 Club Sport Marítimo|C.S. Marítimo	1Ot
 Futebol feminino do Club Sport Marítimo|C.S. Marítimo	3t
 Club Sport Marítimo B|C.S. Marítimo B	3Ot
-Club Sport Marítimo de Venezuela|C.S. Marítimo de La Guaira	3t
+Club Sport Marítimo de Venezuela|C.S. Marítimo de La Guaira	3tĀ
 C.S. Marítimo Under-23s	3Ot
 C.S. Mars Bischheim 1905	3Ot
 CSM Avântul Reghin	3Ot
@@ -157,20 +158,20 @@ CS Năvodari	3Ot
 CSO Amnéville	3Ot
 CS Oașul Negrești-Oaș	3Ot
 Csobánc	3m
-Csobánka	3ce
+Csobánka	3ceĻ
 CS Oberkorn	3Ot
 CS Ocna Mureș	3Ot
-Csökmő	3ce
-Csolnok	3ce
+Csökmő	3ceĻ
+Csolnok	3ceĻ
 CS Olympia București|Olympia București	3Ot
-Csömör	3ce
+Csömör	3ceĻ
 Csongrád	3ce
 Csontváry Museum|Csontváry	3Bu
-Csopak	3ce
+Csopak	3ceĻ
 CSO Plopeni	3Ot
-Csorna	3ce
+Csorna	3ceĻ
 Csornai SE	3Ot
-Csorvás	3ce
+Csorvás	3ceĻ
 CS Otopeni	3Ot
 CSO Tricolorul Breaza	3Ot
 Csóványos	2m
@@ -272,7 +273,7 @@ CSS Winslow	3N
 CS Târgu Mureș	3Ot
 C.S. Terreaux	3Ot
 CS Tiligul-Tiras Tiraspol	2Ot
-C.S. Trevigliese	3Ot
+C.S. Trevigliese	3OtĂ
 CS Tunari	3Ot
 CS Turnu Severin	3Ot
 CSU Alba Iulia	3Ot
@@ -283,7 +284,7 @@ CS Unirea Jucu	3Ot
 CS Unirea Sânnicolau Mare	3Ot
 CS Unirea Tărlungeni	3Ot
 CS Universitatea Craiova	2O
-Csurgó	3ce
+Csurgó	3ceĻ
 CSU Voința Sibiu	3Ot
 CSV Apeldoorn	3t
 CSV BOL	3t

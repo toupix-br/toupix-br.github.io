@@ -6,16 +6,17 @@ Racing Club de Bobo|RC Bobo	3t
 RCB Oued Rhiou	3t
 RC Boumerdes	3t
 RC Calais	3Ot
-Real Club Celta de Vigo|RC Celta de Vigo	1O
-Real Club Celta de Vigo B|RC Celta Fortuna	2Ot
+Real Club Celta de Vigo|RC Celta de Vigo	1Oă
+RC Celta de Vigo Cantera	3ă
+Real Club Celta de Vigo B|RC Celta Fortuna	2Otă
 RC Daloa	3t
-Real Club Deportivo Carabanchel|RCD Carabanchel	3Ot
-RCD Córdoba	3Ot
+Real Club Deportivo Carabanchel|RCD Carabanchel	3Otă
+RCD Córdoba	3Otă
 Stage Front Stadium|RCDE Stadium|Stage Front|RCDE	2E
-RCD Espanyol B	2Ot
-Reial Club Deportiu Espanyol de Barcelona|RCD Espanyol de Barcelona	1Ot
-RCD Espanyol Youth	3Ot
-Real Club Deportivo Mallorca|RCD Mallorca	1O
+RCD Espanyol B	2Otă
+Reial Club Deportiu Espanyol de Barcelona|RCD Espanyol de Barcelona	1Otă
+RCD Espanyol Youth	3Otă
+Real Club Deportivo Mallorca|RCD Mallorca	1Oă
 RC Épernay Champagne	3Ot
 RC Fontainebleau	3Ot
 RCG Oran	3t
@@ -44,4 +45,4 @@ RC Strasbourg	3Ot
 Racing Club de Strasbourg Alsace|RC Strasbourg Alsace	1O
 R.C.S. Verviétois	3Ot
 RC Vichy	3Ot
-RC Villalbés	3Ot
+RC Villalbés	3Otă

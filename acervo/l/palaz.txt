@@ -1,9 +1,9 @@
-Palazuelo de Vedija	3ce
+Palazuelo de Vedija	3ceī
 Castelo de Palazuelos|Castle of Palazuelos|Palazuelos	3Bk
-Palazuelos de Eresma	3ce
-Palazuelos de la Sierra	3ce
-Palazuelos de Muñó	3ce
-Palazzago	3ce
+Palazuelos de Eresma	3ceī
+Palazuelos de la Sierra	3ceī
+Palazuelos de Muñó	3ceī
+Palazzago	3ceł
 Palazzata	3Bk
 Palazzati Barbarigo	3Bk
 Palazzetto Baviera	3Bku
@@ -69,7 +69,7 @@ Palazzina Torsellini delle Ruote	3k
 Palazzina Velardi	3Bk
 Palazzi Zen	3Bk
 The Palazzo	2ABT
-Palazzo	3ce
+Palazzo	3ceł
 Palazzo Abatellis	3Bku
 Palazzo abbaziale di Loreto	3Bk
 Palazzo Acciaiuoli	3Bk
@@ -83,7 +83,7 @@ Palazzo Adoldo	3Bk
 Palazzo Adorni	3Bk
 Palazzo Adorni Braccesi	3Bk
 Palazzo Adorno	3k
-Palazzo Adriano	3ce
+Palazzo Adriano	3ceł
 Palazzo Aedes	3Bk
 Palazzo Aeronautica, Rome	3Bk
 Palazzo Agliardi	3k
@@ -161,7 +161,6 @@ Palazzo Archinto	3k
 Palazzo Arcipretale	3k
 Palazzo Arcivescovile|Archbishop's Palace|Archbishop's	2Bk
 Palazzo Arcivescovile di Vercelli	3k
-Palazzo Arcivescovile e Palazzo del Seminario	3Bk
 Palazzo Ardinghelli	3k
 Palazzo Arena	3Bk
 Palazzo Arese	3k
@@ -454,7 +453,7 @@ Palazzo Campanella	3Bk
 Palazzo Campofranco	3k
 Palazzo Camponeschi	3k
 Palazzo Canacci-Giandonati|Palazzo Canacci, Florence	3Bk
-Palazzo Canavese	3ce
+Palazzo Canavese	3ceł
 Palazzo Cancellieri	3k
 Palazzo Canigiani, Florence	3Bk
 Palazzo Canossa	3Bk
@@ -474,7 +473,6 @@ Palazzo Cappello	3k
 Palazzo Cappello a Santa Maria Nova	3Bk
 Palazzo di Gino Capponi|Palazzo Capponi	3Bk
 Palazzo Capponi alle Rovinate	3Bk
-Palazzo Capponi Casali dall'Olio Antonelli	3k
 Palazzo Capponi-Covoni	3Bk
 Palazzo Capponi Stampa	3Bk
 Palazzo Capponi-Vettori	3Bk
@@ -615,7 +613,6 @@ Palazzo Clemente della Rovere	3Bk
 Palazzo Clementini	3k
 Palazzo Cocchi-Serristori	3Bk
 Palazzo Coccia-Cirillo	3k
-Palazzo Coccina Giunti Foscarini Giovannelli	3Bk
 Palazzo Coccina Tiepolo Papadopoli	3Bk
 Palazzo Colleoni alla Pace	3k
 Palazzo Colocci	3u
@@ -628,7 +625,6 @@ Palazzo Comitini	3Bk
 Palazzo Compagni	3Bk
 Palazzo Compagnoni Marefoschi, Macerata	3Bk
 Palazzo Comunale|Palazzo Pubblico|Palazzo del Comune	1Bku
-Palazzo comunale di Concordia sulla Secchia	3k
 Palazzo Comunale, Saluzzo	3u
 Palazzo Conestabile della Staffa	3k
 Palazzo Conforti	3Bk
@@ -697,7 +693,6 @@ Palazzo Criscuolo	3Bk
 Palazzo Crispo-Marsciano	3k
 Palazzo Cristoforo Spinola	3Bk
 Palazzo Crivelli	3Bk
-Palazzo Crivelli former Sangiovanni Toffetti, Schiavini	3k
 Palazzo Croce De Marini	3Bk
 Palazzo Crociferi	3k
 Palazzo Cugurra	3k
@@ -712,7 +707,6 @@ Palazzo d'Afflitto	3Bk
 Palazzo Da Filicaja	3k
 Palazzo Dal Borgo	3k
 Palazzo D'Alessandro di Pescolanciano	3k
-Palazzo D'Alessandro di Pescolanciano al Corso	3Bk
 Palazzo D'Alì	3k
 Palazzo Dall’Armi Marescalchi, Bologna	3Bk
 Palazzo Dalla Rosa Prati	3Bk
@@ -727,9 +721,7 @@ Palazzo Dami	3Bk
 Palazzo da Monte	3k
 Palazzo Da Mula Morosini	3Bk
 Palazzo Dandolo Paolucci	3Bk
-Palazzo D'Anna Viaro Martinengo Volpi di Misurata	3Bk
 Palazzo D'Aquino	3k
-Palazzo d'Aquino di Caramanico al Chiatamone	3Bk
 Palazzo d'Aquino di Caramanico, Naples	3Bk
 Palazzo d'Arco	3Bku
 Palazzo Dardinelli-Fenzi	3k
@@ -821,7 +813,6 @@ Palazzo dei Signori della Missione	3Bk
 Palazzo dei Trecento	3Bk
 Palazzo dei Tribunali	2Bk
 Palazzo dei Vescovi	3k
-Palazzo dei Vescovi a San Miniato al Monte	3Bk
 Palazzo dei Vicari	3k
 Palazzo dei Vicari imperiali	3k
 Palazzo dei Visacci	3Bk
@@ -849,15 +840,12 @@ Palazzo del Catasto	3k
 Palazzo del cavaliere	3Bk
 Palazzo del Chiarone	3k
 Palazzo del Circolo dell'Unione	3Bk
-Palazzo del Collegio dei Mercanti, Piacenza	3k
 Palazzo del Collegio delle Province	3k
 Palazzo del Collegio Puteano	3Bk
 Palazzo del Collegio Raffaello	3k
 Palazzo del Comune	2Bk
 Palazzo del Comune del Galluzzo	3k
-Palazzo del Conservatorio dello Spirito Santo	3k
 Palazzo del Consiglio dei Dodici	3Bk
-Palazzo del Consiglio regionale della Sardegna	3k
 Palazzo del Conte	3k
 Palazzo del Convitto	3Bk
 Palazzo del Corpo di Guardia	3k
@@ -890,16 +878,9 @@ Palazzo della Cancelleria	2Bk
 Palazzo della Canonica	3Bk
 Palazzo della Carovana	3Bk
 Palazzo della Cassa di Risparmio	2Bk
-Palazzo della Cassa di Risparmio delle Provincie Lombarde	3k
-Palazzo della Cassa di Risparmio di Mirandola	3Bk
-Palazzo della Cassa di Risparmio di Pistoia e Pescia	3Bk
 Palazzo della Cavallerizza a Chiaia	3Bk
 Palazzo dell'Accademia delle Scienze	3Bk
-Palazzo dell'Accademia ligustica di belle arti	3Bk
-Palazzo dell'Accademia nazionale virgiliana	3k
 Palazzo della Civiltà Italiana	2Bk
-Palazzo della Commenda del Santo Sepolcro	3k
-Palazzo della Confederazione del Commercio e del Turismo	3k
 Palazzo della Congrega di Santa Maria di Monteoliveto|Palazzo Ventapane	3Bk
 Palazzo della Consulta	3Bk
 Palazzo della Corgna|Palazzo della Corgna, Castiglione del Lago	3Bk
@@ -928,7 +909,6 @@ Palazzo della Loggia	3Bk
 Palazzo della Luna	3k
 Palazzo della Macina	3k
 Palazzo della Magione del Tempio	3k
-Palazzo della Magnifica Comunità di Fiemme	3ku
 Palazzo della Marchesa di Castelluccio	3Bk
 Palazzo della Marescialla	3k
 Palazzo della Marra	3Bk
@@ -950,8 +930,6 @@ Palazzo Della Posta-D'Aponte	3k
 Palazzo della Prefettura	2Bk
 Palazzo della Prefettura, Piacenza	3Bk
 Palazzo della Provincia	1Bk
-Palazzo della Provincia Autonoma di Trento	3k
-Palazzo della Provincia e della Prefettura	3Bk
 Palazzo della Provincia e Prefettura	3k
 Palazzo della Pubblica Assistenza	3k
 Palazzo della Questura	3k
@@ -972,8 +950,6 @@ Palazzo dell'Arte della Lana	3Bk
 Palazzo dell'Arte della Seta	3k
 Palazzo della Sapienza	3Bk
 Palazzo della Signoria	3k
-Palazzo della società Buonarroti-Carpaccio-Giotto	3k
-Palazzo della Società Reale Mutua di Assicurazioni	3Bk
 Palazzo della Stufa	3Bk
 Palazzo Della Torre	3Bk
 Palazzo Della Valle	3Bk
@@ -1010,10 +986,8 @@ Palazzo delle Orsoline	3Bk
 Palazzo delle Papesse	3Bku
 Palazzo delle Paure	3ku
 Palazzo delle Poste|Palazzo delle Poste Centrali in Florence	1Bk
-Palazzo delle Poste a Piazza di San Silvestro	3Bk
 Palazzo delle Poste, Catania	3Bk
 Palazzo delle Poste e dei Telegrafi	3k
-Palazzo delle Poste e Telegrafi in Alessandria, Italy	3k
 Palazzo delle Poste, Naples	3Bk
 Palazzo delle scienze	3k
 Palazzo delle Scienze, Catania	3k
@@ -1029,7 +1003,6 @@ Palazzo dell'INAIL	3k
 Palazzo dell'Intendenza di Finanza	3Bk
 Palazzo del Littorio	3k
 Palazzo del Lloyd Triestino	3Bk
-Palazzo dell'Opera della Primaziale Pisana	3k
 Palazzo dell'Orologio	3Bk
 Palazzo dello Schiantarelli	3Bk
 Palazzo dello Spagnolo	3Bk
@@ -1042,7 +1015,6 @@ Palazzo del Maino	3Bk
 Palazzo Del Medico	3k
 Palazzo del Merenda	3Bk
 Palazzo del Michelerio	3k
-Palazzo del Ministero della Pubblica Istruzione	3Bk
 Palazzo del monte	2Bku
 Palazzo del Monte dei Paschi di Siena	3Bk
 Palazzo del Monte di Pietà	2Bgk
@@ -1110,8 +1082,6 @@ Palazzo di Giulio d'Este	3Bk
 Palazzo di Giustizia	2Bk
 Palazzo Di Gregorio	3k
 Palazzo di ingresso alla Fiera Cavalli	3k
-Palazzo di Ludovico di Bux a via Nilo, Naples	3Bk
-Palazzo di Ludovico il Moro - Museo archeologico nazionale di Ferrara	3Bku
 palazzo di Majo	3Bk
 Palazzo Dini	3Bk
 Palazzo di Niccolò Caracciolo	3k
@@ -1147,7 +1117,6 @@ Palazzo Donà delle Rose a San Stin	3Bk
 Palazzo Donà Giovannelli	3Bk
 Palazzo Donà-Ottobon, Venice	3Bk
 Palazzo Donati	3BTk
-Palazzo Donati former Albergoni, Vimercati	3k
 Palazzo Donati former Benzoni, Bernardi	3k
 Palazzo Dondini Ghiselli, Bologna	3k
 Palazzo Doni	3k
@@ -1200,7 +1169,6 @@ Palazzo Estense	3Bk
 Palazzo ex Ducale	3k
 Palazzo ex GIL	3k
 Palazzo ex Hotel Miramare	3Bk
-Palazzo ex Ristorante Ufficiale dell'Ente EUR	3k
 Palazzo Fabroni	3ku
 Palazzo Fadda-Tonini	3k
 Palazzo Fadini	3k
@@ -1429,7 +1397,6 @@ Palazzo Grimani di Santa Maria Formosa	3Bku
 Palazzo Grimani Marcello	3Bk
 Palazzo Grioni	3Bk
 Palazzo Gritti	3Bk
-Palazzo Gritti a San Francesco della Vigna	3Bk
 Palazzo Gritti Morosini Badoer|Palazzo Gritti Badoer	3Bk
 Palazzo Grossi	3Bk
 Palazzo Grumelli Pesenti	3k
@@ -1449,7 +1416,6 @@ Palazzo Guicciardini Corsi Salviati	3k
 Palazzo Guidiccioni	3Bk
 Palazzo Guidi di Bagno	3k
 Palazzo Guidi Raggio	3k
-Palazzo Guidobono-Cavalchini-Malaspina-Penati	3k
 Palazzo Guinigi	3k
 Palazzo Gulinelli	3Bk
 Palazzo Gussoni Grimani Della Vida	3Bk
@@ -1480,11 +1446,8 @@ Palazzo in Piazza Sedil Capuano n.243	3k
 Palazzo in Via Atri 33	3Bk
 Palazzo in Via Carbonara 52	3Bk
 Palazzo in Via Materdei 20	3Bk
-Palazzo in via Pallonetto di Santa Chiara 15	3Bk
-Palazzo in Via San Giovanni Maggiore dei Pignatelli 29	3Bk
 Palazzo in via Santa Chiara 26	3Bk
 Palazzo in via Speranzella 123	3Bk
-Palazzo in via Trinità degli Spagnoli n.31	3k
 Palazzo in Vico Purgatorio ad Arco 15	3k
 Palazzo in vico Sedil Capuano 21	3k
 Palazzo Isimbardi	3Bk
@@ -1539,10 +1502,10 @@ Palazzo Lieto	3k
 Palazzo Litta	3Bk
 Palazzo Littorio	3Bk
 Palazzo Liviano	3Bk
-Palazzolo	3ce
-Palazzolo Acreide	3ce
+Palazzolo	3ceł
+Palazzolo Acreide	3ceł
 Casa Locati|Palazzo Locati	3Bk
-Palazzolo dello Stella	3ce
+Palazzolo dello Stella	3ceł
 Palazzo Lodron	3Bk
 Palazzo Loffredo	3Bk
 Palazzo Lombardia	2ABT
@@ -1559,11 +1522,11 @@ Palazzo Loredan in Campo Santo Stefano	3Bk
 Palazzo Lorenzo Cattaneo	3k
 Palazzo Loria-Giunta	3k
 Palazzo Lorini Pittei	3k
-Palazzolo sull'Oglio	3ce
+Palazzolo sull'Oglio	3ceł
 Palazzo Lottini	3k
 Palazzo Loup	3Bk
 Palazzo Lovatelli	3k
-Palazzolo Vercellese	3ce
+Palazzolo Vercellese	3ceł
 Palazzo Lucarini	3k
 Palazzo Lucentini Bonanni	3k
 Palazzo Luci	3k
@@ -1619,7 +1582,6 @@ Palazzo Manzoni	3Bk
 Palazzo Marano Giuffrida	3Bk
 Palazzo Maravegia	3Bk
 Palazzo Marazzi former Clavelli	3k
-Palazzo Marazzi former Vimercati, Griffoni Sant'Angelo, Scotti	3k
 Palazzo Marcantonio Giustiniani	3k
 Palazzo Marcantonio Sauli	3k
 Palazzo Marc'Aurelio Rebuffo	3Bk
@@ -1732,7 +1694,6 @@ Palazzo Molin del Cuoridoro	3Bk
 Palazzo Molin Querini	3Bk
 Palazzo Molo	3Bk
 Palazzo Monaco di Lapio	3k
-Palazzo Monaldeschi della Cervara Marsciano	3k
 Palazzo Moncada	3Bk
 Palazzo Moncada di Paternò	3k
 Palazzo Mondragone	3Bk
@@ -1913,7 +1874,7 @@ Palazzo Piccolomini-Clementini	3Bk
 Palazzo Piella	3Bk
 Palazzo Piero Durazzo	3k
 Palazzo Pietro Spinola di San Luca	3Bk
-Palazzo Pignano	3ce
+Palazzo Pignano	3ceł
 Palazzo Pignatelli di Monteleone, Naples	3Bk
 Palazzo Pignatelli di Monteroduni	3k
 Palazzo Pignatelli di Strongoli	3Bk
@@ -2094,7 +2055,7 @@ Palazzo San Demetrio, Catania	3Bk
 Palazzo San Felice	3Bk
 Palazzo San Francesco	3u
 Palazzo San Galgano, Siena	3Bk
-Palazzo San Gervasio	3ce
+Palazzo San Gervasio	3ceł
 Palazzo San Giacomo	2Bk
 Palazzo Sangiorgi	3Bk
 Palazzo San Giorgio	2Bk
@@ -2272,7 +2233,6 @@ Palazzo Tobler	3k
 Palazzo Tobler sul Lungarno	3k
 Palazzo Tocco	3k
 Palazzo Tocco di Montemiletto	3Bk
-Palazzo Tocco di Montemiletto alla Cesarea	3Bk
 Palazzo Tognetti	3Bk
 Palazzo Tola	3k
 Palazzo Tolomei	3Bk
@@ -2298,7 +2258,6 @@ Palazzo Tremi	3k
 Palazzo Trevisan Cappello	3Bk
 Palazzo Trevisan-Mion	3k
 Palazzo Trevisan Pisani	3Bk
-Palazzo Trigona della Floresta e di San Cono	3Bk
 Palazzo Trinci	3Bk
 Palazzo Trissino al Corso	3Bk
 Palazzo Trissino al Duomo	3k
@@ -2413,4 +2372,4 @@ Palazzo Zuckermann	3Bku
 Palazzo Zurla De Poli	3k
 Palazzo Zurlo-Soda	3k
 Palazzo Zuzi	3k
-Palazzuolo sul Senio	3ce
+Palazzuolo sul Senio	3ceł

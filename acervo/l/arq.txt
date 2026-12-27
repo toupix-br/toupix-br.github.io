@@ -1,10 +1,10 @@
 Arq. Alejandro Leonides Guadarrama	3u
-Arıqdam	3ac
-Arıqıran	3ac
-Arquà Petrarca	3ce
-Arquà Polesine	3ce
-Arquata del Tronto	3ce
-Arquata Scrivia	3ce
+Arıqdam	3acČ
+Arıqıran	3acČ
+Arquà Petrarca	3ceł
+Arquà Polesine	3ceł
+Arquata del Tronto	3ceł
+Arquata Scrivia	3ceł
 Río Arque|Arque River|Arque	3r
 Arquebuse	3N
 Arquebus krigshistorisk museum|Arquebus krigshistorisk	3Bu
@@ -15,11 +15,7 @@ Museu de Arqueologia de Itaipu|Arqueologia de Itaipu	3u
 Museu de Arqueologia de Piatra Neamț|Museum of History and Archaeology of Piatra Neamț|Arqueologia de Piatra Neamț	3Bu
 Museu de Arqueologia de Ponta Grossa|Arqueologia de Ponta Grossa	3u
 Museu de Arqueologia de Xingó|Arqueologia de Xingó	3u
-Museu de Arqueologia e Etnografia do Distrito de Setúbal|Museum of Archeology and Ethnography of the District of Setúbal|Arqueologia e Etnografia do Distrito de Setúbal	3u
-Museu de Arqueologia e Etnologia da Universidade de São Paulo|Museum of Archaeology and Ethnology of the University of São Paulo|Arqueologia e Etnologia da Universidade de São Paulo	3Bu
-Museu de Arqueologia e Etnologia da Universidade Federal da Bahia|Museum of Archeology and Ethnology of the Federal University of Bahia|Arqueologia e Etnologia da Universidade Federal da Bahia	3u
 Museu de Arqueologia e Mosaicos de Şanlıurfa|Şanlıurfa Archaeology and Mosaic Museum|Arqueologia e Mosaicos de Şanlıurfa|Şanlıurfa Archaeology and Mosaic	3Bu
-Museu de Arqueologia e Paleontologia de Araraquara|Arqueologia e Paleontologia de Araraquara	3u
 Museu de Arqueologia Nacional|National Archaeological Museum|Arqueologia Nacional|National Archaeological	3Bu
 Museu Arqueològic Camil Visedo|Arqueològic Camil Visedo	3Bu
 Museu Arqueològic Comarcal de Banyoles|Arqueològic Comarcal de Banyoles	3Bu
@@ -28,7 +24,6 @@ Museu Arqueològic de Gandia|Arqueològic de Gandia	3Bu
 Museu Arqueològic de la Vall d'Uixó|Arqueològic de la Vall d'Uixó	3u
 Museu Arqueològic de Llíria|Arqueològic de Llíria	3Bu
 Museum of Son Fornés|Museu Arqueològic de Son Fornés|Arqueològic de Son Fornés	3Bu
-Museu Arqueològic d'Ontinyent i la Vall d'Albaida|Arqueològic d'Ontinyent i la Vall d'Albaida	3u
 Museu Arqueològic i d'Història d'Elx|Arqueològic i d'Història d'Elx	3Bu
 Museu Arqueològic i Etnològic del Comtat|Arqueològic i Etnològic del Comtat	3u
 Museu Arqueológico Antonini|Museo Arqueológico Antonini|Arqueológico Antonini	3Bu
@@ -68,16 +63,15 @@ Museu Arqueológico Regional de Siracusa|Museo archeologico regionale Paolo Orsi
 Museu Arqueológico R. P. Gustavo Le Paige|R. P. Gustavo Le Paige Archaeological Museum|Arqueológico R. P. Gustavo Le Paige|R. P. Gustavo Le Paige Archaeological	3Bu
 Arqueossítio da Rua de D. Hugo	3u
 Rio Arques|Arques	3r
-Arques	3ce
-Arques-la-Bataille	3ce
-Arquicatedral Basílica da Assunção da Virgem Maria	2Bg
+Arques	3ceĮ
+Arques-la-Bataille	3ceĮ
 Arquidiocese de Nueva Pamplona|Roman Catholic Archdiocese of Nueva Pamplona	3Bu
 Palácio Arquiepiscopal de Alcalá de Henares|Archbishop's Palace of Alcalá de Henares|Arquiepiscopal de Alcalá de Henares	3Bk
 Palácio Arquiepiscopal de Lima|Archbishop's Palace of Lima|Arquiepiscopal de Lima	3Bk
 Palácio Arquiepiscopal de Salvador|Archbishop's Palace of Salvador|Arquiepiscopal de Salvador	3Bk
 Palácio Arquiepiscopal de Toledo|Palacio Arzobispal, Toledo|Arquiepiscopal de Toledo	3Bk
-Arquillinos	3ce
-Arquillos	3ce
+Arquillinos	3ceī
+Arquillos	3ceī
 Arquipélago Ártico Canadiano|Canadian Arctic Archipelago|Ártico Canadiano	1i
 Arquipélago Bonaparte|Bonaparte Archipelago|Bonaparte	3i
 Arquipélago Dahlak|Dahlak Archipelago|Dahlak	2i
@@ -138,7 +132,7 @@ Arquipélago Ritchie|Ritchie's Archipelago|Ritchie	3i
 Arquipélago Sedov|Sedov Archipelago|Sedov	3i
 Parque Nacional Arquipélago Toscano|Arcipelago Toscano National Park|Arquipélago Toscano|Arcipelago Toscano	2BP
 Arquipélago Wilhelm|Wilhelm Archipelago|Wilhelm	2i
-Arquitecto Tomás Romero Pereira	3cs
+Arquitecto Tomás Romero Pereira	3csŮ
 Museu da Arquitetura Estoniana|Estonian Museum of Architecture|Arquitetura Estoniana	2Bu
 Museu da Arquitetura Finlandesa|Museum of Finnish Architecture|Arquitetura Finlandesa	2Bu
 Arquivo Bauhaus|Bauhaus-Archiv	2Bu

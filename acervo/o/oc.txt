@@ -1,39 +1,40 @@
 Òc	3Jf
 O cabaleiro das botas azuis	3l
 O Cabeleira	3l
-O Caçador|The Deer Hunter	1f
+O Caçador|The Deer Hunter	1fĂĉČ
 O Caçador de Diamantes	3bf
-O Caçador de Esmeraldas	3bf
-O Caçulha do Barulho|O Caçula do Barulho	3bf
-O Caçula Heroico|Tol'able David	3f
+O Caçador de Esmeraldas	3bfĂ
+O Caçulha do Barulho|O Caçula do Barulho	3bfĊ
+O Caçula Heroico|Tol'able David	3fď
+O Cadáver de Arlequim|The Dead Harlequin	3ě
 O cadáver vivente|The Living Corpse	3f
-O Caderno Negro|The Black Book	3f
+O Caderno Negro|The Black Book	3fĄď
 O Caderno Rosa de Lori Lamby	3l
 O Café à Noite na Place Lamartine|The Night Café	2q
 O Café-concerto|The Café-Concert	3q
 O café-concerto d'Os Embaixadores|Le Café-concert aux ambassadeurs	3q
 O Cafona	3hr
 O Cais Chain, Brighton|The Chain Pier, Brighton	3q
-O Calabouço da Morte|Deathtrap Dungeon	3l
-Ocalenie	3l
-O Cálice dos Deuses|The Chalice of the Gods	3l
+O Calabouço da Morte|Deathtrap Dungeon	3lę
+Ocalenie	3lĂ
+O Cálice dos Deuses|The Chalice of the Gods	3lę
 O Calvário|Crucifixion with the Virgin Mary, St John and St Mary Magdalene	3q
 O cambista e a sua mulher|The Moneylender and his Wife	3q
-O Camelô da Rua Larga	3bf
+O Camelô da Rua Larga	3bfĊ
 O cameretta che già fosti un porto	3l
 O Caminhão do Meu Pai|My Father´s Truck	3bf
 O Caminho da Esperança|Path of Hope	3f
 O caminho da Máquina, Louveciennes|Le chemin de la Machine, Louveciennes	3q
 O Caminho da Servidão|The Road to Serfdom	2l
 O Caminho das Estrelas	3Sr
-O Caminho das Nuvens|The Middle of the World	3f
+O Caminho das Nuvens|The Middle of the World	3fă
 O Caminho da Vida|Road to Life	2f
 O caminho de ferro|The Railway	2q
 O Caminho do Artista|The Artist's Way	3l
 O Caminho Não Escolhido|The Road Not Taken	2l
-O Caminho para Casa|The Road Home	2f
+O Caminho para Casa|The Road Home	2fā
 O Caminho para Sófia|The way to Sofia	3Sr
-O Campeão|The Champ	2Sfr
+O Campeão|The Champ	2SfrĀĂ
 O campeão de canoa individual|Max Schmitt in a Single Scull	3q
 O Campeão de Fato Cinzento|The Horse in the Gray Flannel Suit	3f
 O Campo de Cereais|The Cornfield	3q
@@ -41,93 +42,104 @@ O Campo de Trigo|The Wheat Field	3q
 O Campo de Waterloo|The Field of Waterloo	3q
 O Camponês Eloquente|The Eloquent Peasant	2l
 O Camponês e o Diabo|The Peasant and the Devil	3l
-Ocana, an Intermittent Portrait	3f
+Ocana, an Intermittent Portrait	3fĂ
 O Canada	3Sr
-Ocaña, la memoria del sol	3f
+Ocaña, la memoria del sol	3fă
 O Canal de Gravelines|The Channel of Gravelines, Petit Fort Philippe	3q
 O Canal de Gravelines, em direção ao mar|The Gravelines Channel, towards the sea	3q
 O Canal do Crime|The Big Night	3f
 O Canal em Gravelines, ao anoitecer|The Channel at Gravelines, Evening	3q
 O Canal Saint-Martin|Le Canal Saint-Martin	3q
-O Canário Amarelo|The Yellow Canary	3f
-O Candidato|The Candidate	2f
-O Candidato Honesto	3f
-O Candidato Honesto 2	3bf
-O Candidato Vieira	3f
-O.C. and Stiggs	3f
-O Cangaceiro|The Bandit of Brazil	3f
-O Cangaceiro do Futuro	3NSr
-O Cangaceiro Trapalhão	3bf
-O Canto da Missão|The Mission Song	3l
+O Canário Amarelo|The Yellow Canary	3fđ
+O Candidato|The Candidate	2fĂ
+O Candidato Honesto	3fĄ
+O Candidato Honesto 2	3bfĄĊ
+O Candidato Vieira	3fă
+O.C. and Stiggs	3fĀ
+O Cangaceiro|The Bandit of Brazil	2fāċ
+O Cangaceiro do Futuro	3NSrĉ
+O Cangaceiro Trapalhão	3bfĀ
+O Canto da Cidade	3ĉ
+O Canto da Missão|The Mission Song	3lě
 O Canto da Saudade	3f
-O Canto da Sereia	3Sr
+O Canto da Sereia	3Srĉ
 O Canto das Sereias	3Sr
 O canto de funeral en Psara|The Dirge in Psara	3q
-O Canto do Cisne|Swan Song	3l
+O Canto do Cisne|Swan Song	3lě
 O Canto do Mar|Song of the Sea	3f
 O Cantor das Multidões	3bf
+O Cantor de Jazz|The Jazz Singer	1ď
 O Cantor e o Milionário	3bf
 O Cantor Espanhol|The Spanish Singer	2q
 O Cão|The Dog	2Sqr
 O Cão Amarelo|Yellow Dog	3l
-O cão de barro|The Terracotta Dog	3l
-O Cão de Flandres|The Dog of Flanders	3f
+O cão de barro|The Terracotta Dog	3lě
+O Cão de Flandres|The Dog of Flanders	3fāď
 O Cão dos Baskervilles|The Hound of the Baskervilles	1l
 O Cão e a Carne|The Dog and Its Reflection	2l
 O cão e o pardal|The Dog and the Sparrow	3l
 O Cão Que Guarda as Estrelas|Stargazing Dog	3M
-O cão que salvou o Natal|The Dog Who Saved Christmas	3f
-O Capacete Dourado	3f
+O cão que salvou o Natal|The Dog Who Saved Christmas	3fĈ
+O Capacete Dourado	3fă
 O Capanga	3bf
-O Capital|Capital: A Critique of Political Economy|Le Capital	1fl
+O Capital|Capital: A Critique of Political Economy|Le Capital	1flĄ
 O Capital, Livro I|Capital, Volume I	3l
 O Capital, Livro II|Capital, Volume II	3l
 O Capital, Livro III|Capital, Volume III	3l
-O Capitão Bandeira contra o Dr. Moura Brasil	3bf
-O Capitão Blood|Captain Blood	3f
+O Capitão Blood|Captain Blood	3fċď
 O capitão George K. H. Coussmaker|Captain George K. H. Coussmaker	3q
 O Capitão Invencível|Captain Caution	3f
+O capitão Mendonça	3Ę
 O Captain! My Captain!	2l
 O Capuchinho Vermelho|Rotkäppchen	3l
 Ocara	3v
 O Cara que Estou a Fim Não é um Cara?!|The Guy She Was Interested In Wasn't a Guy at All	3M
 O Cara Suja	3Sr
-O Cardeal|The Cardinal	2f
-O Carma de um Assassino|Accident Man	3f
+O Cardeal|The Cardinal	2fď
+O Carma de um Assassino|Accident Man	3fĄđ
 O Carnaval Cantado de 1932	3bf
 O Carregador e as Três Jovens de Bagdá|The Porter and the Three Ladies of Baghdad	3l
 O Cartaz|L'Affiche	3f
-O Carteiro	3bf
+O Carteiro	3bfĄ
 O carvalho e o bezerro|The Oak and the Calf	3l
 O Casaco de Castor|The Beaver Coat	3l
-O Casal	3bf
+O Casal	3bfĂ
 O Casal da Porta ao Lado|The Couple Next Door	3Sr
-O Casamento	3f
-O Casamento da Vovó|Grandma's Wedding	3f
+O Casamento	3fĂ
+O Casamento da Vovó|Grandma's Wedding	3fĄĎ
 O casamento de Dona Raposa|The Wedding of Mrs. Fox	3l
 O casamento de João|Hans Gets Married	3l
-O Casamento de Louise	3bf
-O Casamento de Romeu e Julieta	3f
+O Casamento de Louise	3bfăĊ
+O Casamento de Muriel|Muriel's Wedding	2Ď
+O Casamento de Romeu e Julieta	3făĊ
 O Casamento Desigual|Ill-Matched Marriage	3q
-O Casamento de Tuya|Tuya's Marriage	2f
-O Casamento dos Trapalhões	3bf
+O Casamento de Tuya|Tuya's Marriage	2fă
+O Casamento dos Trapalhões	3bfĀĊ
 O Casamento em Caná|The Wedding at Cana|The Marriage Feast at Cana|The Marriage Feast at Cana.	2q
 O Casamento Místico de Santa Catarina|The Mystic Marriage of Saint Catherine	3q
 O Casarão	3hr
-O Caseiro|The Caretaker	3bf
-O Caso Cláudia	3bf
-O Caso Collini|The Collini Case	3f
+O Caseiro|The Caretaker	3bfĄđ
+O Caso Cláudia	3bfĂ
+O Caso Collini|The Collini Case	3fĄď
+O Caso da Mulher Desaparecida|The Case of the Missing Lady	3ě
+O Caso da Mulher Rica|The Case of the Rich Woman	3ě
+O Caso da Pérola Roubada|The Affair of the Pink Pearl	3ě
 O Caso da Vara|The Case of the Stick	3l
 Ocaso de un pistolero	3f
 O Caso de Wagner|The Case of Wagner	2l
+O Caso do Baile-Vitória|The Affair at the Victory Ball	3ě
+O Caso do Bangaló|The Affair at the Bungalow	3ě
+O Caso do Empregado da City|The Case of the City Clerk	3ě
+O Caso do Marido Desgostoso|The Case of the Discontented Husband	3ě
 O Caso dos Irmãos Naves|Case of the Naves Brothers	3f
-O Caso Rembrandt|The Rembrandt Affair	3l
-O Castelo|The Castle	1bfl
+O Caso do Soldado Descontente|The Case of the Discontented Soldier	3ě
+O Caso Rembrandt|The Rembrandt Affair	3lě
+O Castelo|The Castle	1bflĄ
 O Castelo de Cagliostro|The Castle of Cagliostro	2Sadf
 O Castelo de Eureka|Eureeka's Castle	3Sr
 O Castelo de Otranto|The Castle of Otranto	2l
 O Castelo de Windsor a partir do Tamisa|Windsor Castle from the Thames	3q
-O Castelo dos Cárpatos|The Castle From Carpathians	2l
+O Castelo dos Cárpatos|The Castle From Carpathians	2lĚ
 O Castelo no Céu|Castle in the Sky	1Sads
 O Catecismo Católico|The Catholic Catechism	3l
 O Cavaleiro Azul|The Blue Rider	3q
@@ -136,66 +148,74 @@ O Cavaleiro da Esperança|The Knight of Hope	3l
 O Cavaleiro da Morte|The Pale Horseman	3l
 O Cavaleiro da Noite|The Moonraker	3f
 O Cavaleiro de Ouro|The Golden Knight	3q
-O Cavaleiro Didi e a Princesa Lili|The Knight Didi and the Princess Lili	3bf
+O Cavaleiro Didi e a Princesa Lili|The Knight Didi and the Princess Lili	3bfăĊ
 O cavaleiro do balde|The Bucket Rider	3l
-O Cavaleiro Inexistente|The Nonexistent Knight	3l
+O Cavaleiro Inexistente|The Nonexistent Knight	3lę
 O Cavaleiro na Pele de Pantera|The Knight in the Panther's Skin	1l
 O Cavaleiro Negro|Cavaleiro Negro	3f
 O Cavaleiro Polonês|The Polish Rider	3q
-O cavaleiro preso na armadura|The Knight in Rusty Armor	3l
-O Cavalinho Azul	3bf
+O cavaleiro preso na armadura|The Knight in Rusty Armor	3lę
+O Cavalinho Azul	3bfĀ
 O Cavalinho Branco|The Little White Horse	3l
 O Cavalo a Saltar|The Leaping Horse	3q
 O Cavalo branco|The White Horse	3q
 O Cavalo Gullfaxi e a Espada Gunnfoder|The Horse Gullfaxi and the Sword Gunnfoder	3l
+O Cavalo Negro|Dark Horse	3ā
 O cavalo que defecava dinheiro	3l
+Occam's Razor	3Ě
 Occasio and Poenitentia	3q
+Occasional Coarse Language	3ā
 Occasionally Yours	3f
 An Occasional Waiter	3f
 Occasional Wife	3Scr
 Occasion for Loving	3l
-Occhei, occhei	3f
-Occhi di cristallo|Eyes of Crystal	3f
-Occhio	3fjk
-Occhio alla perestrojka	3f
+Occhei, occhei	3fĀĊ
+Occhi di cristallo|Eyes of Crystal	3făđ
+Occhio	2fjkĀĊ
+Occhio alla perestrojka	3fāĊ
 Occhio per occhio, dente per dente	3f
-OcchioPinocchio	3f
-Occident	3f
-Occidental	3f
+OcchioPinocchio	3fā
+Occident	3fă
+Occidental	3fĄĊ
 Occidental Observer	3J
 The Occidental Quarterly	3J
-The Occident and American Jewish Advocate	3J
 Occitania	3J
 Occitans !	3J
-Occult	3ft
+Occult	3ftă
 Seikimatsu Occult Gakuin|Occult Academy	3Sad
+Occult Bolshevism	3Ą
 The Occult History of the Third Reich	3Sr
 Occultismo	3f
 The Occult Review	3J
 Occult science: an outline	3l
 Occult Science in Medicine	3l
 The Occult World	3l
-The Occupant	3f
-Occupant	3l
-Occupation	3Sfr
-The Occupation	3gj
-Occupation 101	3f
+The Occupant	2fĀđ
+Occupant	3lĄđ
+Occupation	2SfrĄ
+The Occupation	3gjĜ
+Occupation 101	3fă
+Occupation 1968	3Ą
 Occupational Outlook Handbook	3l
+Occupation Double	3Ĕ
 Occupation: Dreamland	3f
-Okupacija u 26 slika|Occupation in 26 Pictures	3f
-The Occupation of the American Mind	3f
+Okupacija u 26 slika|Occupation in 26 Pictures	3fĂČ
+Occupation: Mill Worker	3ā
+The Occupation of the American Mind	3fĄ
 Occupation: Rainfall	3f
 Occupe-toi d'Amélie!	3l
 Occupied	2Sr
 Occupied City	3f
+The Occupiers	3Ą
 Occupy	3l
 Occupy Boston	3J
-Occupy Unmasked	3f
+Occupy Love	3Ą
+Occupy Unmasked	3fĄ
 An Occurrence at Owl Creek Bridge	2lo
 La Rivière du hibou|An Occurrence at Owl Creek Bridge	3f
 OCD	3f
-The OCD Project	3Sr
-Ocean	2Sfr
+The OCD Project	3SrĔ
+Ocean	1SfrĂăĄ
 Oceàna	3o
 Oceana Fine	3l
 An Ocean Apart	3Sr
@@ -205,140 +225,151 @@ Ocean Breakers	3f
 Ocean Conqueror	3gj
 Ocean Drive	3J
 Oceane	3o
-Ocean Flame	3f
-Ocean Force	3Sr
+Ocean Flame	3fă
+Ocean Force	3SrĔ
 The Ocean Full of Bowling Balls	3l
 Ocean Girl/Odyssey	3Sr
 Ocean Grove Times	3J
-Ocean Heaven	3f
+Ocean Heaven	3fĄ
 The Ocean Hop	3f
-Oceanhorn 2: Knights of the Lost Realm	3gj
-Oceanhorn: Monster of Uncharted Seas	3gj
+Oceanhorn 2: Knights of the Lost Realm	3gjąĠ
+Oceanhorn: Monster of Uncharted Seas	3gjąĜ
 The Ocean Hunter	3gj
 Oceania	3jk
-Oceanic	3l
-Océanie	3f
-Mestre do Oceano|Ocean Master	3ep
+Oceanic	2lĚ
+Océanie	3fă
+Mestre do Oceano|Ocean Master	2ep
 Ocean Mysteries with Jeff Corwin	3Sr
 Ocean Nymph	3q
 Ocean Odyssey	3Sr
 Ocean of Blood	3l
 Ocean of Definitive Meaning	3l
-Ocean of Pearls	3f
-Ocean of Tears	3f
+Ocean of Pearls	3fă
+Ocean of Tears	3fĄ
 Ocean of Words	3l
 Oceanos|Oceans	3jk
-Os Oceanos de Vênus|Lucky Starr and the Oceans of Venus	3l
-Oceanos Mortíferos|Oceans Rising	3f
+Os Oceanos de Vênus|Lucky Starr and the Oceans of Venus	3lĚ
+Oceanos Mortíferos|Oceans Rising	3fĄ
 Ocean Pony	3e
 Ocean Ranger	3gj
-Océans	2Sfr
+Océans	2SfrĄ
+Ocean's Eleven|Ocean's 11	1ăĊċ
+Ocean's 8	1ĄĊċđ
 Oceans Are the Real Continents	3f
 Ocean Seabreeze	3e
-Ocean's Heart	3gj
-Oceans of Fire	3f
+Ocean's Heart	3gjĠ
+Oceans of Fire	3fĀċ
 Oceans of the Mind	3J
 Ocean Star	3Sr
 Ocean State	3Sr
+Ocean's Thirteen	1ăĊċ
+Ocean's Twelve	1ăĊċ
 Ocean Trader	3gjk
-Oceanus: Act One	3fs
-Ocean Voyagers	3f
+Ocean Under the Ice	3Ě
+Oceanus: Act One	3fsĄ
+Ocean Voyagers	3fă
 The Ocean Waif	3f
 Umi ga Kikoeru|Ocean Waves	2Sadf
 Ocean with David Attenborough	3f
-OceanWorld 3D	3f
+OceanWorld 3D	3fă
 O Cego de Jericó|The Blind of Jericho	3q
 O Cego Rabequista	3q
 O célebre roubo de Glasgow|Robbery	3f
 O Cemitério de Praga|The Prague Cemetery	2l
 O cemitério judeu|The Jewish Cemetery	3q
 O Centauro no Jardim	3l
-O Cerco	3f
+O Cerco	3fĂ
 O cérebro da criança|The Child's Brain	3q
 Očeta Vincenca smrt	3l
-O Céu como Limite|Heaven's Reach	3l
-O Céu da Meia-Noite|The Midnight Sky	2fs
-O Céu de Suely|Suely in the Sky	3f
+O Céu como Limite|Heaven's Reach	3lĚ
+O Céu da Meia-Noite|The Midnight Sky	2fsď
+O Céu de Suely|Suely in the Sky	3fă
 O Céu É de Todos	3Sr
 O Céu e o Inferno|Heaven and Hell	3l
-O Céu Existe Mesmo|Heaven Is for Real	2f
-O céu impiedoso|The Cruel Sky	3l
-O Céu Pode Esperar|Heaven Can Wait	2f
-O Céu Sobre os Ombros	3bf
+O Céu Existe Mesmo|Heaven Is for Real	2fĄ
+O céu impiedoso|The Cruel Sky	3lĚ
+O Céu Pode Esperar|Heaven Can Wait	2fĂĎ
+O Céu Sobre os Ombros	3bfĄ
 Fathers and Forefathers|Očevi i oci	3l
+O Chacal|The Jackal	2ċďđ
 Ochaco Uraraka	3e
 Ocha-Maro Karakuri	3v
 Ocha Nigosu	3M
-O-Chan no Oekaki Logic	3gj
+O-Chan no Oekaki Logic	3gjĜġ
+Ochanoma Transformation	3ăĊ
 O Chão que Ela Pisa|The Ground Beneath Her Feet	3l
-O Chapéu Florentino|The Leghorn Hat	3f
+O Chapéu Florentino|The Leghorn Hat	3fĊ
 Ocharcoaga	3f
-Ochayee	3f
-Ochazuke no Aji|The Flavor of Green Tea over Rice	3f
-O Cheiro do Ralo	3f
+Ochayee	3fĄ
+Ochazuke no Aji|The Flavor of Green Tea over Rice	3fā
+O Cheiro do Ralo	3făĊ
+Ochen russkiy detektiv	3ăĊđ
 O Chifrudo	3l
+Ochiki	3Ą
 Ochikubo Monogatari	3l
-O Chinadana	3f
+O Chinadana	3făĎ
 O Chinês Americano|American Born Chinese	3l
 O Chinês Convertido|Michael Shen Fu-Tsung	3q
 Ōchi ni Kaerō	3M
 Ochi of Bestoon	3p
-O Chiste e Sua Relação com o Inconsciente|Jokes and Their Relation to the Unconscious	2l
+Ochi o Tsuke Nanse	3Ą
+Ochiru	3ĄĊ
 Ochitaru ten'nyo	3o
 Ochiyuku Kyōshitsu	3gj
-Och, Karol	3f
-Och, Karol 2	3f
+Och, Karol	3fĀĊ
+Och, Karol 2	3fĄĊ
 Ochlim	3l
-Ocho apellidos catalanes	3f
+Ocho apellidos catalanes	3fĄĊ
 Ochobot	3p
-Ochocinco: The Ultimate Catch	3Sr
-Ocho comedias y ocho entremeses nuevos, nunca representados	3l
-Ochoyan	3Sr
-Och Piccadilly Circus ligger inte i Kumla	3f
+Ochocinco: The Ultimate Catch	3SrĔ
+Ochoyan	3Srĕ
 Ochr 1	3Sr
 Ochrana warszawska i jej tajemnice	3f
 O Christos xanastavronete	3Sr
-Ochtendzwemmers	3f
-O chyom govoryat muzhchiny. Prostye udovolstviya	3f
+Ochtendzwemmers	3fă
 O chyom molchala tayga	3f
-O chyom molchat devushki	3f
+O chyom molchat devushki	3fĄĊ
 Ocidentais	3l
-O Cinderelo Trapalhão	3bf
-Mazzaropi - O Cineasta das Plateias|O Cineasta das Platéias	3bf
-O Cinema Falado	3bf
+O Cinderelo Trapalhão	3bfĂĊ
+Mazzaropi - O Cineasta das Plateias|O Cineasta das Platéias	3bfă
+O Cinema Falado	3bfĀ
 O cinto mágico|The Magic Belt	3f
+O Cinturão de Hipólita|The Girdle of Hyppolita	3ě
+Ocio	3Ą
 O Ócio Criativo	3l
-O Circo|The Circus	1q
+O Circo|The Circus	1qĊ
 O Circo da Jojô|JoJo's Circus	3Sd
-O Circo das Qualidades Humanas	3f
+O Circo das Qualidades Humanas	3fă
 O Circo do Terror|Circus of Fear	3ft
+O circuito de Macauley|The Macauley Circuit	3Ě
 O Círculo de Giz Caucasiano|The Caucasian Chalk Circle	2l
-O Círculo do Poder|The Inner Circle	2f
+O Círculo do Poder|The Inner Circle	2fā
 O Círculo Mágico|The Magic Circle	3q
-O Círculo Negro|The Black Circle	3l
+O Círculo Negro|The Black Circle	3lę
 O Cisne|The Swan	3l
-O Cisne Negro|The Black Swan	2f
-O Clã dos Guerreiros|War Party	3f
+O Cisne Negro|The Black Swan	2fď
+O Clã dos Guerreiros|War Party	3fĀċ
 O claras águas deste blando rio	3l
 O Clarim	3J
 O Clarim Diário|The Daily Bugle	3Sr
-O Cliente|The Client	2Sr
+O Cliente|The Client	2Srď
 O Clone	2hr
-O Clube|The Breakfast Club|The Good Girls Club	1Sfr
+O Clube|The Breakfast Club|The Good Girls Club	1SfrĀ
 O Clube da Meia-noite|The Midnight Club	3NSr
 O Clube das Chaves	3Sr
-O Clube das Infiéis	3bf
-O Clube de Leitura de Jane Austen|The Jane Austen Book Club	2f
+O Clube das Infiéis	3bfĂĊ
+O Clube de Leitura de Jane Austen|The Jane Austen Book Club	2fă
 O Clube do Crime das Quintas-Feiras|The Thursday Murder Club	3l
-O Clube do Imperador|The Emperor’s Club	2f
+O Clube do Imperador|The Emperor’s Club	2fă
 O Clube dos Anjos|The Club of Angels	3bf
-O Clube dos Incompreendidos|The Misfits Club	3f
+O Clube dos Incompreendidos|The Misfits Club	3fĄ
 O Clube dos Milagres|The Miracle Club	3f
-O Clube dos Poetas Mortos|Dead Poets Society	1f
+O Clube dos Poetas Mortos|Dead Poets Society	1fĀā
+O Clube Nocturno das Terças-Feiras|The Tuesday Night Club	3ě
 O Cobarde|Toward the Unknown	3f
 O Cobrador de Fraque	3bf
-O Cocheiro da Morte|Thy Soul Shall Bear Witness!	3l
-O... Çocuklari	3f
+O Cocheiro da Morte|Thy Soul Shall Bear Witness!	3lę
+O... Çocuklari	3fă
 O Código Bill Gates|Inside Bill's Brain: Decoding Bill Gates	3NSr
 O coelhinho branco|The White Rabbit	3l
 O coelho|The Rabbit	3q
@@ -346,167 +377,174 @@ O Coelho Crusader|Crusader Rabbit	3Sd
 Ô... Coitado!	3Sr
 O colar|The Necklace	2l
 O Colar da Rainha|The Queen's Necklace	2l
-O colar de Semley|The Dowry of Angyar	3l
+O colar de Semley|The Dowry of Angyar	3lĚ
 O Colecionador|The Collector	2l
 O Columbia	3o
 O Comandante Fort|Commander Fort	3Sr
 O Combate entre o Carnaval e a Quaresma|The Fight Between Carnival and Lent	2q
-O Combate: Mulher suplicando pelos Vencidos|The Combat: Woman Pleading for the Vanquished	3q
-O Comboio do Medo|Sorcerer	2f
-O Comboio dos Malucos|Smokey and the Bandit II	2f
+O Comboio do Medo|Sorcerer	2fĀĂċďđ
+O Comboio dos Malucos|Smokey and the Bandit II	2fĀĊċ
 O Comboio Nocturno para Lisboa|Night Train to Lisbon	3l
-O Comboio para Rowland's Castle|The Girl in the Train	3l
+O Comboio para Rowland's Castle|The Girl in the Train	3lě
 O Comércio de Guimarães	3J
 O Comércio do Porto|Comércio do Porto	3J
-O comissário Montalbano|Inspector Montalbano	2Sr
-O Compadre de Ogum	3l
-O Comprador de Fazendas	3bf
+O Cometa	3ĉ
+O comissário Montalbano|Inspector Montalbano	2SrĒ
+O Compadre de Ogum	3lĘ
+O Comprador de Fazendas	3bfĊ
 O Comunista Exposto|The Naked Communist	3l
 O concerto|The Concert	2q
 O Concerto no Ovo|Concert in the Egg	3q
-O Concorrente|The Running Man	2l
-O Concurso	3f
+O Concorrente|The Running Man	2lĚ
+O Concurso	3fĄĊ
 O Conde de Chanteleine|The Count of Chanteleine	2l
+O Conde de Monte Cristo|The Count of Monte Cristo	1Ăăċđ
 O Conde de Paris|The Count of Paris	3l
-O Conde Drácula na Baviera|Dracula Blows His Cool	3f
+O Conde Drácula na Baviera|Dracula Blows His Cool	3fĀĂĊ
 O Condenado|Gallows Thief	3l
 O Conde Zebra	3Sr
-O Confessor|The Confessor	3l
-O Confronto|The Clash	3Sr
+O Cônego ou Metafísica do Estilo	3Ę
+O Confessor|The Confessor	3lě
+O Confronto|The Clash	3SrĔ
 O Confronto dos Thundermans|Clash of the Thundermans	3f
-Oconomowoc	3f
-O Construtor de Universos|The Maker of Universes	3l
-O Cônsul de Bordéus|The Consul of Bordeaux	3f
-O Contador de Histórias	3f
-O Contestado - Restos Mortais	3bf
+Oconomowoc	3fĄĊ
+O Construtor de Universos|The Maker of Universes	3lęĚ
+O Cônsul de Bordéus|The Consul of Bordeaux	3fĄ
+O Contador de Histórias	3fă
+O contentor e a barreira|The Pod in the Barrier	3Ě
+O Contestado - Restos Mortais	3bfă
 O Conto da Aia|The Handmaid's Tale	1l
 O Conto da Princesa Kaguya|The Tale of the Princess Kaguya	2Sad
 O Conto de Aragorn e Arwen|The Tale of Aragorn and Arwen	3l
 O Conto de Li Wa|The Tale of Li Wa	3l
-O Conto do Padre e de seu Empregado Balda|The Tale of the Priest and of His Workman Balda	3f
-O Convento|The Convent	3f
-O Convite|The Invitation	2f
+O Convento|The Convent	3fā
+O Convite|The Invitation	2fĂĊ
 O Convite ao Prazer|The Invitation to Pleasure	3bf
 O Copo de Vinho|The Glass of Wine	2q
-O coração de nanquim|The Ink Black Heart	3l
+O coração de nanquim|The Ink Black Heart	3lě
 O Coração não Envelhece	3Sr
 O corcundinha|François le bossu	3l
 O Cordeiro de Deus|Agnus Dei	3q
-O Corintiano	3bf
-O Corneteiro Lopes	3bf
-O Coronel e o Lobisomem	2Sbfnr
-O Coro: Sucesso, Aqui Vou Eu|The Chorus: Success, Here I Go	3Shr
-O Corpo	3bf
+O Corintiano	3bfĊ
+O Corneteiro Lopes	3bfă
+O Coronel e o Lobisomem	2SbfnrĂăĊ
+O Coro: Sucesso, Aqui Vou Eu|The Chorus: Success, Here I Go	3Shrĉ
+O Corpo	3bfā
 O Corredor de Fundo|The Front Runner	3l
 O Correio	3J
 O Corsário|Corsaren	3J
 O Corsário Negro|The Black Corsair	3lo
-O Cortiço	2bf
-O Corvo|The Crow	1t
-O Corvo - A Cidade dos Anjos|The Crow: City of Angels	2f
-O Costa d'África	3f
-O Costa do Castelo	3f
-Očovské pastorale	3f
+O Cortiço	2bfĂĊ
+O Corvo|The Crow	1tċďđ
+O Corvo - A Cidade dos Anjos|The Crow: City of Angels	2fāċď
+O Costa d'África	3fĊ
+O Costa do Castelo	3fĊ
+Očovské pastorale	3fĂ
 O Cravo e a Rosa	3hr
-O Cravo Negro|The Black Pimpernel	3f
+O Cravo Negro|The Black Pimpernel	3fă
 O creado do estrujeitante|The Magician's Servant	3l
-O Criado Secreto|The Secret Servant	3l
+O Criado Secreto|The Secret Servant	3lě
 O Crime da Aldeia Velha|The Crime of Aldeia Velha	3f
-O Crime da Gávea	3bf
+O Crime da Gávea	3bfĄ
 O Crime de Cravinhos	3bf
 O Crime do Grande Hotel|The Great Hotel Murder	3f
-O Crime do Padre Amaro|The Crime of Father Amaro	2fl
-O Crime do Zé Bigorna	3bf
+O Crime do Padre Amaro|The Crime of Father Amaro	2flăď
+O Crime do Zé Bigorna	3bfĂ
 O Crime exige Propaganda|Murder Must Advertise	3l
 O criminoso|The Murderer	3l
 O Cristo Amarelo|The Yellow Christ	2q
-O Cristo Cego|The Blind Christ	3f
+O Cristo Cego|The Blind Christ	3fĄ
 O Crocodilo|The Crocodile	2l
 Octaaf De Bolle	3p
 Octaedro	3l
-The Octagon	2f
-Octagon	3gj
-The Octagonal Raven	3l
-Octaman	3fst
-Octane	2Jftv
+The Octagon	2fĀċđ
+Octagon	3gją
+The Octagonal Raven	3lĚ
+Octaman	3fstĂ
+Octane	2Jftvă
 Octapolis	3gj
-Octav	3f
+Octav	3fĄ
 Octave	3M
-Octavia	2eflov
+Octavia	1eflovĀă
 Octavia Blake	3p
 Octavia Laurent	3p
 Octavia Melody	3e
 Octavia of the Julii	3p
-Octavio	3fv
-Octavio Is Dead!	3f
+Octavio	2fvĄ
+Octavio Is Dead!	3fĄ
 Octavius Ogilvy	3ep
 Octavo	3v
-OCTB	3Sfr
-Octet	3f
+OCTB	2Sfrāċ
+O.C.T.B. Case - The Floating Body	3ā
+Octet	3fď
 The O.C. Thailand	3Sr
 Octi	3jk
-October	2Jfq
-Octubre|October	3Jf
-1 de Outubro|October 1	3f
+October	2JfqĄ
+Octubre|October	2JfĄ
+1 de Outubro|October 1	3fĄđ
 October 1970	3Sr
-October 22	3f
-October Baby	3f
-The October Country	3l
+October 22	3fā
+October Baby	3fĄ
+October Boy	3Ą
+The October Country	3lę
 October Days	3f
 October Faction	3NSr
-October Festival evening outside the walls of Rome	3q
-October Gale	3f
+October Gale	3fĄđ
 October H8TE	3f
 The October Man	3f
-October Moon	3ft
+October Moon	3ftă
 October Moth	3f
-October November	3f
+October November	3fĄ
 October Road	3Sr
-October Sonata	3f
+October Sonata	3fă
 October the First Is Too Late	3l
-October War: Doctrine and Tactics in the Yom Kippur Conflict, 1973	3jk
-Octobre	3f
+Octobre	2fāă
 Octobre à Paris	3f
+Octobre blanc	3Ą
 Octodad	3gj
-Octodad: Dadliest Catch	3gj
+Octodad: Dadliest Catch	3gjąĜ
 OctoFairy	3v
 Octogeddon	3gj
 Octogenarian and the 90s	3Sr
 Octogesima Adveniens	3l
 Octoman	3ev
 Octomania	3gj
-Octomom Home Alone	3f
+Octomom Home Alone	3fĄ
 Octonautas|Octonauts	2Sd
 Octonauts: Above & Beyond	3Sd
 Octopako	3e
-Octopath Traveler	2gj
-Octopath Traveler 0	3gj
-Octopath Traveler: Champions of the Continent	3gj
-Octopath Traveler II	3gj
-Octopus	2Sfprt
-The Octopus	3f
-Octopus 1: White forehead	3f
+Octopath Traveler	2gjĜ
+Octopath Traveler 0	3gjĜ
+Octopath Traveler II	3gjĜĠ
+Octopus	2Sfprtăċđ
+The Octopus	2fāď
+Octopus 1: White forehead	3fĄ
 Octopus 2: River of Fear	3ft
-Octopusalarm	3f
+Octopusalarm	3fă
 The Octopus: A Story of California	3l
-The Octopus Cycle	3l
+The Octopus Cycle	3lĚ
 Octopus Girl	3M
 Octopus's Garden	3l
-Octopussy	1p
-Octopussy and The Living Daylights	2l
-Octopus with Broken Arms	3f
-The Octoroon	3f
+Octopussy	1pċďđ
+Octopussy and The Living Daylights	2lě
+Octopus with Broken Arms	3fđ
+The Octoroon	3fď
+Octo Suave	3ă
 Octoverso	3jk
 O Cubo|The Cube	3Sr
+O Cuco e o Burro|The Chuckoo and the Donkey	3Ą
+Os óculos de Pedro Antão	3Ę
 Os Óculos do Vovô	3bf
-O Culto de Chucky|Cult of Chucky	2ft
+O Culto de Chucky|Cult of Chucky	2ftĄđ
 O Culto do Amador|The Cult of the Amateur	3l
-Ocupação de Terras na Beira-Baixa	3f
-O Cupim	3bf
+Oculto el sol	3Ą
+Oculus	2Ą
+Ocupação de Terras na Beira-Baixa	3fĂ
+O Cupim	3bfĊ
 O Curioso Mundo de James|Oddballs	3Sd
 O Curioso Mundo de Pio|Peep and the Big Wide World	2Sd
 O curral|The Barnyard	3q
 Ocurrió Así	3Sr
 O cvrčkovi	3Sr
 OC Weekly	3J
-Oczy uroczne	3ft
+Oczy uroczne	3ftĂ

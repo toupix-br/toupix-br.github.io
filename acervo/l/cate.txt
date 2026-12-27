@@ -1,4 +1,4 @@
-Căteasca	3ce
+Căteasca	3ceŰ
 Catedral Angelopolitana|Guardian Angel Cathedral|Angelopolitana|Guardian Angel	3Bg
 Catedral Armênia da Assunção Bem-Aventurada Virgem Maria|Armenian Cathedral of Lviv|Armênia da Assunção Bem-Aventurada Virgem Maria	2Bg
 Catedral Armênia da Santa Cruz|Armenian Cathedral of the Holy Cross|Armênia da Santa Cruz	2Bg
@@ -6,15 +6,11 @@ Catedral Basílica da Imaculada Conceição|Cathedral Basilica of the Immaculate
 Catedral Basílica da Sagrada Família|Cathedral Basilica of the Holy Family|Basílica da Sagrada Família	2Bg
 Catedral Basílica da Santíssima Trindade|Cathedral Basilica of the Most Holy Trinity, Onitsha|Basílica da Santíssima Trindade	3Bg
 Catedral Basílica de Győr|Cathedral Basilica of the Assumption of Our Lady, Győr|Basílica de Győr	3Bg
-Cathedral Basilica of the Immaculate Conception, Mazatlán|Catedral Basílica de la Inmaculada Concepción, Mazatlán|Basílica de la Inmaculada Concepción, Mazatlán	3Bg
 Catedral Basílica de Mercedes-Luján|Basílica de Mercedes-Luján	3Bg
-Catedral-Basílica de Nossa Mãe do Palmar Coroada|Cathedral-Basilica of Our Crowned Mother of Palmar	3Bg
 Catedral Basílica de Nossa Senhora das Neves|Cathedral Basilica of Our Lady of the Snows, João Pessoa|Basílica de Nossa Senhora das Neves	3Bg
 Catedral Basílica de Nossa Senhora das Sete Dores|Cathedral Basilica of Our Lady of Seven Sorrows|Basílica de Nossa Senhora das Sete Dores	3Bg
 Catedral Basílica de Nossa Senhora de Guadalupe|Basse-Terre Cathedral|Basílica de Nossa Senhora de Guadalupe|Basse-Terre	3Bg
 Catedral Basílica de Nossa Senhora do Pilar|Cathedral Basilica of Our Lady of the Pillar|Basílica de Nossa Senhora do Pilar	3Bg
-Catedral Basílica de Nossa Senhora dos Milagres, Caacupé|Cathedral Basilica of Our Lady of Miracles, Caacupé|Basílica de Nossa Senhora dos Milagres, Caacupé	3Bg
-Catedral Basílica de Nuestra Señora de Guadalupe, San Luis Potosí|Basílica de Nuestra Señora de Guadalupe, San Luis Potosí	3g
 Catedral Basílica de Nuestra Señora del Valle|Basílica de Nuestra Señora del Valle	3Bg
 Cathedral of San José de Mayo|Catedral Basílica de San José de Mayo|Basílica de San José de Mayo	3Bg
 Cathedral of Salto|Catedral Basílica de San Juan Bautista|Basílica de San Juan Bautista	3Bg
@@ -22,11 +18,9 @@ Catedral Basílica de San Salvador de Jujuy|Basílica de San Salvador de Jujuy	3
 Catedral Basílica de São Bento|Catedral Basílica Menor de São Bento|Basílica de São Bento|Basílica Menor de São Bento	3g
 Catedral Basílica de St. Louis|Cathedral Basilica of Saint Louis|Basílica de St. Louis	3Bg
 Catedral Basílica do Sagrado Coração|Cathedral Basilica of the Sacred Heart|Basílica do Sagrado Coração	3Bg
-Catedral Basílica Inmaculada Concepción del Buen Viaje|Basílica Inmaculada Concepción del Buen Viaje	3Bg
 Catedral basílica Maria Rainha do Mundo|Mary, Queen of the World Cathedral|basílica Maria Rainha do Mundo|Mary, Queen of the World	2Bg
 Catedral Basílica Menor de Nossa Senhora da Glória|Cathedral of Maringá|Basílica Menor de Nossa Senhora da Glória	2Bg
 Catedral Basílica Menor de Nossa Senhora da Luz|Cathedral Basilica Minor of Our Lady of Light, Curitiba|Basílica Menor de Nossa Senhora da Luz	3Bg
-Catedral Basílica Metropolitana Nuestra Señora del Rosario|Basílica Metropolitana Nuestra Señora del Rosario	3Bg
 Catedral Basílica Nossa Senhora da Assunção|Cathedral Basilica of Our Lady of Assumption, Mariana|Basílica Nossa Senhora da Assunção	3Bg
 Catedral Basílica Nossa Senhora de Lourdes|Catedral de Apucarana|Basílica Nossa Senhora de Lourdes|Apucarana	3g
 Catedral-Basílica Primacial de São Salvador|Cathedral of Salvador	3Bg
@@ -44,7 +38,6 @@ Catedral da Coroação|Coronation Cathedral, Alba Iulia|Coroação	2Bg
 Catedral da Dormição|Dormition Cathedral|Dormição|Dormition	2Bg
 Catedral da Epifania|Yelokhovo Cathedral|Epifania|Yelokhovo	2Bg
 Catedral da Imaculada Conceição|Immaculate Conception Cathedral|Imaculada Conceição|Immaculate Conception	3Bg
-Catedral da Imaculada Conceição da Bem-Aventurada Virgem Maria|Imaculada Conceição da Bem-Aventurada Virgem Maria	2Bg
 Catedral da Imaculada Conceição da Virgem Santa Maria|Cathedral of the Immaculate Conception|Imaculada Conceição da Virgem Santa Maria	2Bg
 Catedral da Imaculada Conceição de Hong Kong|Cathedral of the Immaculate Conception|Imaculada Conceição de Hong Kong	2Bg
 Catedral da Imaculada Conceição de Uagadugu|Ouagadougou Cathedral|Imaculada Conceição de Uagadugu|Ouagadougou	2Bg
@@ -225,7 +218,6 @@ Catedral de Nossa Senhora da Dormição|Our Lady of the Assumption Cathedral|Nos
 Catedral de Nossa Senhora da Glória|Our Lady of Glory Cathedral, Valença|Nossa Senhora da Glória	3Bg
 Catedral de Nossa Senhora da Guia|Cathedral of Our Lady of Guidance|Nossa Senhora da Guia	3g
 Catedral de Nossa Senhora da Luz|Our Lady of Light Cathedral|Nossa Senhora da Luz|Our Lady of Light	3Bg
-Catedral de Nossa Senhora da Penha da França de Crato|Nossa Senhora da Penha da França de Crato	3g
 Catedral de Nossa Senhora das Dores|Cathedral of Mary Mother of Sorrows|Nossa Senhora das Dores|Cathedral of Our Lady of Sorrows	3Bg
 Catedral de Nossa Senhora das Vitórias|Nossa Senhora das Vitórias	3Bg
 Catedral de Nossa Senhora de Cazã|Kazan Cathedral|Nossa Senhora de Cazã|Kazan	1Bg
@@ -332,7 +324,6 @@ Catedral de Santa Maria Assunta|Asti Cathedral|Santa Maria Assunta|Asti	3Bg
 Catedral de Santa María de la Asunción de Coria|Santa María de la Asunción de Coria	3Bg
 Catedral de Santa Maria de Pamplona|Pamplona Cathedral|Santa Maria de Pamplona|Pamplona	2Bgu
 Catedral de Tui|Catedral de Santa María de Tuy|Santa María de Tuy	3Bg
-Catedral de Santa Maria e Igreja de São Miguel em Hildesheim|St Mary's Cathedral and St Michael's Church at Hildesheim|Santa Maria e Igreja de São Miguel em Hildesheim	3Bg
 catedral de Santa Maria Madalena|cathedral of Saint Mary Magdalene|Santa Maria Madalena	3Bg
 Catedral de Santa Maria, Tallinn|St. Mary's Cathedral|Santa Maria, Tallinn|St. Mary's	2Bg
 Catedral de Sant'ana|St. Ann Cathedral, Ponta Grossa|Santana Cathedral	3Bg
@@ -505,7 +496,6 @@ Catedral Latina de São José|Latin Saint Joseph Cathedral Baghdad|Latina de Sã
 Catedral Mariamita de Damasco|Mariamite Cathedral of Damascus|Mariamita de Damasco	2Bg
 Catedral Maronita de São Jorge|Maronite Cathedral of Saint George, Beirut|Maronita de São Jorge	3Bg
 Catedral Martinho Lutero, Daugavpils|Martin Luther Cathedral, Daugavpils|Martinho Lutero, Daugavpils	3Bg
-Catedral Metropolitana Basílica do Senhor Bom Jesus|Cathedral Basilica of the Good Lord Jesus|Metropolitana Basílica do Senhor Bom Jesus	3Bg
 Catedral Metropolitana da Cidade do México|Mexico City Metropolitan Cathedral|Metropolitana da Cidade do México|Mexico City Metropolitan	1Bg
 Catedral Metropolitana de Aracaju|Our Lady of the Conception Cathedral, Aracaju|Metropolitana de Aracaju	3Bg
 Catedral Metropolitana de Assunção|Metropolitan Cathedral of Our Lady of the Assumption, Asunción|Metropolitana de Assunção	3Bg
@@ -541,7 +531,6 @@ Catedral Metropolitana de São Paulo|São Paulo Cathedral|Metropolitana de São 
 Catedral Metropolitana de Sorocaba|Sorocaba Metropolitan Cathedral|Metropolitana de Sorocaba|Sorocaba Metropolitan	3Bg
 Catedral Metropolitana de Uberaba|Sacred Heart of Jesus Cathedral, Uberaba|Metropolitana de Uberaba	3g
 Catedral Metropolitana de Vitória|Our Lady of Victory Cathedral, Vitória|Metropolitana de Vitória	3Bg
-Catedral Metropolitana Nossa Senhora da Abadia e Santo Antônio|Metropolitana Nossa Senhora da Abadia e Santo Antônio	3Bg
 Catedral Metropolitana Nossa Senhora das Dores|Metropolitana Nossa Senhora das Dores	3g
 Catedral Metropolitana Ortodoxa|Metropolitana Ortodoxa	3Bg
 Catedral Militar Rainha da Paz|Militar Rainha da Paz	3Bg
@@ -579,19 +568,19 @@ Catedral São José|St. Joseph's Cathedral, Criciúma|São José|St. Joseph's Ca
 Catedral Velha de Plasencia|Old Roman Cathedral of St. Mary|Velha de Plasencia	3Bg
 Catedral Vieja de Salamanca|Salamanca Old Cathedral|Vieja de Salamanca|Salamanca Old	2Bg
 Catedráticos Elite F.C.|Catedráticos Elite	3t
-Cateel	3ac
-Cățelu	3ce
+Cateel	3acŪ
+Cățelu	3ceŰ
 Lago Catemaco|Laguna Catemaco|Catemaco	3L
-Catemaco	3cn
-Catena	3ce
-Catenanuova	3ce
+Catemaco	3cnŜ
+Catena	3ceł
+Catenanuova	3ceł
 USCGC Catenary|Catenary	3N
 Catende	3c
-Catenoy	3ce
-Caterham	3ce
+Catenoy	3ceĮ
+Caterham	3ceİ
 Caterina Accame	3N
 Caterina Costa	3N
-Caterman	3ac
+Caterman	3acŪ
 USS Cates|Cates	3N
 Catete River|Catete	3R
 Catetinho	3Bu

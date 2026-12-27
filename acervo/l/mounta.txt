@@ -60,11 +60,11 @@ Mount Ahır	3m
 Mount Aibetsu|Aibetsu	3m
 Monte Agulha|Mount Aiguille|Agulha|Aiguille	2m
 Lake Mountain|Mountain|Lake	3m
-Mountain Lake|Mountain	3Lcn
+Mountain Lake|Mountain	3LcnƇƣ
 Mountain Church|Mountain	3g
-Mountain	3cs
+Mountain	3csğ
 Mountain Abong Abong	3m
-Mountainaire	3cn
+Mountainaire	3cnƇƒ
 Mountain Alas	3m
 Mountain Alem	3m
 Mountain Alue Punto	3m
@@ -72,7 +72,7 @@ Mountain Alur Mas	3m
 Sun Devil Stadium|Mountain America Stadium|Sun Devil|Mountain America	3E
 Mountain Argopuro	3m
 Mountain Argowayang	3m
-Mountain Ash	3ce
+Mountain Ash	3ceİ
 Mountain Ayamayam	3m
 Mountain Babahangkup	3m
 Mountain Badak	3m
@@ -87,11 +87,11 @@ Mountain Beureulang	3m
 Mountain Bipak Dua	3m
 Mountain Bipak Satu	3m
 Mountain Bipak Tiga	3m
-Mountain Brook	3cn
+Mountain Brook	3cnƇ
 Mountain Buluh	3m
 Mountain Cakrabuana	3m
 Mountain Calancang	3m
-Mountain City	3cn
+Mountain City	3cnƇƗƱ
 Mountain Dampal	3m
 Mountain Dew Amp	3M
 Mountain Dzhufudag	3m
@@ -103,19 +103,19 @@ Mountain Gajah	3m
 Mountain Glegoh	3m
 Mountain Gle-gohdara	3m
 Mountain Gleran	3m
-Mountain Green	3cn
-Mountain Grove	3cn
+Mountain Green	3cnƇƳ
+Mountain Grove	3cnƇƤ
 mountain guide museum|mountain guide	3u
 Mountain Gulu	3m
 Mountain Harun	3m
 Mountain Hiran	3m
 Mountain Hohoban	3m
-Mountain Home	2cn
+Mountain Home	2cnƇƑƚƦƯ
 Mountain Homeplace	3u
-Mountain House	3cn
+Mountain House	3cnƇƓ
 Mountain Hudah	3m
 Mountain Hulumasen	3m
-Mountain Iron	3cn
+Mountain Iron	3cnƇƣ
 Mountain Jajat	3m
 Mountain Jambuawi	3m
 Mountain Jamur Puncak	3m
@@ -139,8 +139,8 @@ Mountain Krueng Pakie	3m
 Mountain Kualasikuleh	3m
 Mountain Kucir	3m
 Mountain Ladang Sineubok	3m
-Mountain Lake Park	3cn
-Mountain Lakes	3cn
+Mountain Lake Park	3cnƇơ
+Mountain Lakes	3cnƇƨ
 Mountain Lakhta	3m
 Mountain Lamme	3m
 Mountain Lembu	3m
@@ -148,7 +148,7 @@ Mountain Leunop	3m
 Mountain Liangpran	3m
 Mountain Lipis	3m
 Mountain Litung	3m
-Mountain Lodge Park	3cn
+Mountain Lodge Park	3cnƇƫ
 Mountain Loser	3m
 Mountain Luh	3m
 Mountain Manglayang	3m
@@ -162,20 +162,18 @@ Mountain Music Museum|Mountain Music	3u
 Mountain Obar	3m
 Mountain of Ali Sabieh	3m
 Mountain of Fire and Miracles Football Club|MFM FC	3t
-The Mountain of Israeli-Palestinian Friendship	3m
 Mountain of Mystery	3m
 Mountain of Smoke	2m
 Mountain of the Sun	3m
 Monte Ainos|Mount Ainos|Ainos	2m
 Mountain Panton Binuang	3m
-Mountain Park	3cn
+Mountain Park	3cnƇƗ
 Mountain Patuha	2mv
 Mountain Paya Kumba	3m
 Mountain Paya Tungkelen	3m
 Mountain Peumalin	3m
 Mountain Peunti	3m
 Mountain Pojoktiga	3m
-Mountain Province State Polytechnic College	3U
 Mountain Pucuk Alue Bade	3m
 Mountain Pucuk Alue Dua	3m
 Mountain Pucuk Angkasan	3m
@@ -188,11 +186,11 @@ Mountain Pulau Bakoh	3m
 Mountain Quarries Bridge|Mountain Quarries	3o
 Mountain Rale	3m
 Mountain Ramarayeu	3m
-Mountain Ranch	3cn
+Mountain Ranch	3cnƇƓ
 Mountain Ranti	3m
 Mountain Ratai	3m
 Mountain Rawa	3m
-Mountain Road	3cn
+Mountain Road	3cnƇƴ
 Mountain Rotan	3m
 Mountain Sagup	3m
 Mountain Salak	3m
@@ -206,7 +204,7 @@ Mountain Seminung	3m
 Mountain Sepung	3m
 Mountain Serbuk	3m
 Mountain Sewu Geopark	3m
-Mountainside	3cn
+Mountainside	3cnƇƨ
 Mountain Sigepak	3m
 Mountain Sigersang	3m
 Mountain Sikulat	3m
@@ -233,7 +231,7 @@ Mountain Tijibatee	3m
 Mountain Tiusa	3m
 Mountain Tok Reung	3m
 Mountain Top University|Mountain Top	3U
-Mountain Top	3cn
+Mountain Top	3cnƇƯ
 Mountain Topi	3m
 Mountain Tungkuh Tige	3m
 Mountain Uling Ijuk	3m
@@ -241,14 +239,14 @@ Mountain Umsini	3m
 Mountain Ungaran	2mv
 Mountain Uning	3m
 Mountain Uning Sigugur	3m
-Mountain View	2cn
+Mountain View	2cnƇƑƘƤƦ
 Mountain View College	3U
 Mountainview Ridge	3m
-Mountain Village	3cn
+Mountain Village	3cnƇƔ
 Gunung Welirang|Mountain Welirang	3mv
 Mountain Yangantau	3m
 Mountain Zebra National Park|Mountain Zebra	2BP
-Mount Airy	2cn
+Mount Airy	2cnƇƗơƦ
 Mount Aitken|Aitken	3m
 Mount Aix	3m
 Mount Aizu-Komagatake|Aizu-Komagatake	3m
@@ -268,7 +266,7 @@ Mount Alab|Alab	3m
 Mount Alarm|Alarm	3m
 Mount Alayta|Alayta	2mv
 Mount Alba	3m
-Mount Albert|Albert	2cmn
+Mount Albert|Albert	2cmnĖ
 Monte Alberta|Mount Alberta|Alberta	2m
 Monte Albert Edward|Mount Albert Edward|Albert Edward	3m
 Mount Albert Edward|Albert Edward	3m
@@ -347,7 +345,7 @@ Mount Andromache|Andromache	3m
 Monte Andromeda|Mount Andromeda|Andromeda	2m
 Mount Andromeda|Andromeda	3mv
 Monte Andrus|Mount Andrus|Andrus	2m
-Mount Angel	3cn
+Mount Angel	3cnƇƮ
 Mount Angel Abbey|Angel Abbey	3U
 Mount Angeles|Angeles	3m
 Mount Angier|Angier	3m
@@ -379,7 +377,7 @@ Mount Ara	2mv
 Mount Arab|Arab	3m
 Mount Arad|Arad	3m
 Mount Arafune|Arafune	3m
-Aragats|Mount Aragats	1ac
+Aragats|Mount Aragats	1acć
 Mount Aragorn|Aragorn	3m
 Mount Arakai|Arakai	3m
 Mount Arapiles|Arapiles	3m
@@ -406,7 +404,7 @@ Mount Ariel|Ariel	3m
 Mount Arkan|Arkan	3m
 Mount Arkansas|Arkansas	3m
 Monte Arlan|Mount Arlan|Arlan	3m
-Mount Arlington	3cn
+Mount Arlington	3cnƇƨ
 Mount Armaghan|Armaghan	3m
 Mount Armagost|Armagost	3m
 Mount Armour|Armour	3m
@@ -485,9 +483,9 @@ Mount Ayalu|Ayalu	2mv
 Mount Ayanganna|Ayanganna	3m
 Mount Ayles|Ayles	3m
 Mount Aylesworth|Aylesworth	3m
-Mount Ayliff	3cf
+Mount Ayliff	3cfƍ
 Mount Aylmer|Aylmer	3m
-Mount Ayr	3cn
+Mount Ayr	3cnƇƙ
 Mount Ayres|Ayres	3m
 Mount Azami|Azami	3m
 Mount Azegamaru|Azegamaru	3m

@@ -3,7 +3,7 @@ Pont d'Ademús	3Bo
 Pont d'Aël	3Bo
 Ponte das Aigues-Vertes|Pont d'Aigues-Vertes|Aigues-Vertes	3Bo
 Pont d'Aiguines	3o
-Pont-d'Ain	3ce
+Pont-d'Ain	3ceĮ
 Pont d'Ainay	3o
 Pont d'Alentorn	3o
 Pont d'Alet-les-Bains	3o
@@ -116,7 +116,7 @@ Pont de Châtillon-sur-Loire	3Bo
 Pont de Chatou	3o
 Pont de Chazey	3o
 Pont de Chennevières-sur-Marne	3o
-Pont-de-Chéruy	3ce
+Pont-de-Chéruy	3ceĮ
 Pont de Cheviré	3Bo
 Pont de Choisy-le-Roi	3Bo
 Pont de Cinc Claus	3o
@@ -246,10 +246,8 @@ Pont de la Parròquia	3o
 Pont de la Petxina	3Bo
 Pont de la Pierre	3o
 Pont de la place Balard	3o
-Pont de la place de la Justice - Gerechtspleinbrug	3o
 Ponte de La Plaine|pont de La Plaine|La Plaine	3Bo
 Pont de la Plana	3o
-Pont de la Porte de Flandre - Brug van de Vlaamse Poort	3o
 Pont de la Porte de France	3o
 Pont de la Première-Armée-Française	3o
 Pont de la Puce	3o
@@ -265,7 +263,7 @@ Pont de la riera	3o
 Pont de la riera de la Terra Negra	3o
 Pont de la Rivière de l'Est	3Bo
 Pont de la Rivière des Pluies	3o
-Pont-de-Larn	3ce
+Pont-de-Larn	3ceĮ
 Pont de La Roche-Guyon	3o
 Pont de la Rotonde	3o
 Pont de l'Artuby	3Bo
@@ -349,7 +347,6 @@ Pont de Lézardrieux	3Bo
 Pont del Far	3o
 Pont del Ferrocarril	3o
 Pont del Flamisell	3o
-Pont del Fossat del castell cartoixa de Vallparadís	3o
 Pont de l'Harteloire	3Bo
 Pont de l'Hêtre	3o
 Pont de l'Hostalot	3o
@@ -433,11 +430,11 @@ Pont de Maria Cristina	3Bo
 Pont de Martís	3o
 Pont de Mas Riera	3o
 Pont de Mersch	3o
-Pont-de-Metz	3ce
+Pont-de-Metz	3ceĮ
 Pont de Meung-sur-Loire	3Bo
 Pont de Milby	3o
 Pont de Mirepoix-sur-Tarn	3o
-Pont de Molins	3ce
+Pont de Molins	3ceī
 pont de Monseigneur-Albert-Gravel	3o
 Pont de Montferrand	3o
 Pont de Montifort	3Bo
@@ -472,7 +469,6 @@ Pont de Pacé	3o
 Pont de Paris	3o
 Pont de Pedra	3o
 Pont de pedra d'Agramunt	3o
-Pont de pedra del canal de la dreta de l'Ebre	3o
 Pont de pedra de Santes Creus	3o
 Pont de Pedret	3o
 Pont de Pélussin	3o
@@ -516,14 +512,13 @@ Pont de Rochemaure	3o
 Pont de Roderie	3o
 Pont de Rognonas	3Bo
 Pont de Rohannec'h	3o
-Pont-de-Roide	3ce
+Pont-de-Roide	3ceĮ
 Pont de Rupit	3o
 Pont de Sablons	3Bo
 Ponte das Acacias|Pont des Acacias|Acacias	3Bo
 Pont de Saint-Cloud	3Bo
 Pont de Sainte-Catherine	3Bo
 Pont de Saint-Edgar	3o
-Pont de Saint-Étienne de la Salvetat-sur-Agout	3o
 Pont de Saint-Etienne d'Issensac	3o
 Pont de Saint-Florent-le-Vieil	3Bo
 Pont de Saint-Georges de Camboulas	3o
@@ -540,7 +535,7 @@ Pont de Saint-Pons	3o
 Pont de Saint-Projet	3Bo
 Pont de Saint-Rémy-de-Maurienne	3o
 Pont de Saint-Savin	3Bo
-Pont-de-Salars	3ce
+Pont-de-Salars	3ceĮ
 Pont des Allemands	3Bo
 Pont de Sallent	3o
 Pont des Amours	3Bo
@@ -592,7 +587,6 @@ Pont des Défricheurs	3o
 Pont des Droits-de-l'Homme	3o
 Pont de Segré	3Bo
 Pont de Sénard	3o
-Pont de senyals de l'estació de Barcelona-França	3o
 Pont de Seraing	3o
 Pont de Serrières-sur-Ain	3o
 Pont des Etats du Languedoc	3o
@@ -670,12 +664,12 @@ Pont de Vallfogona	3o
 Pont de Vall-llonga	3o
 Pont de Varades	3Bo
 Pont de Vaugon	3o
-Pont-de-Vaux	3ce
+Pont-de-Vaux	3ceĮ
 Pont de Venterol	3o
 Pont de Verdun	3o
 Pont de Vernay	3Bo
 Pont de Vessy	3Bo
-Pont-de-Veyle	3ce
+Pont-de-Veyle	3ceĮ
 Pont de Vieille-Brioude	3Bo
 Pont de Vielha	3o
 Pont de Vierzon	3o
@@ -705,7 +699,7 @@ Pont d’Ordino	3Bo
 Pont Nou d'Orniu|Pont d'Orniu	3o
 Pont d'Orrit	3o
 Pont d'Ougrée	3Bo
-Pont-d'Ouilly	3ce
+Pont-d'Ouilly	3ceĮ
 Pont d'Oxford	3Bo
 Pont Drouin	3o
 15 August 1960 Bridge|Pont du 15 Août 1960|15 August 1960	3o
@@ -717,11 +711,11 @@ Pont Dubuc	3o
 Pont du Cadre Noir	3Bo
 Pont du canal de l'Ourcq	3o
 Pont du Carrousel	2Bo
-Pont-du-Casse	3ce
+Pont-du-Casse	3ceĮ
 Pont du Cayla	3o
 Pont du Centenaire	3o
 Pont du Change	3o
-Pont-du-Château	3ce
+Pont-du-Château	3ceĮ
 Pont du Château Luxembourg City	3Bo
 Pont du Châtelet	3o
 Pont du Chef-du-Bois	3Bo

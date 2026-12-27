@@ -55,7 +55,7 @@ SS Ancon|Ancon	3N
 SS Ancona	3N
 SS Andrea Doria|Andrea Doria	2N
 SS Andrios|Andrios	3N
-Ssangchi	3ac
+Ssangchi	3acŉ
 SS Anglo Saxon|Anglo Saxon	3N
 Aníbal Benévolo|SS Annibal Benévolo|Annibal Benévolo	3N
 SS Antares|Antares	3N
@@ -77,7 +77,7 @@ SS Arawa|Arawa	3N
 SS Arcadia|Arcadia	3N
 SS Archimedes|Archimedes	3N
 SS Ardena|Ardena	3N
-S.S. Arezzo	2Ot
+S.S. Arezzo	2OtĂ
 SS Argentina	3N
 SS Argus|Argus	3N
 SS Argyllshire|Argyllshire	3N
@@ -207,7 +207,7 @@ SS Canadian|Canadian	3N
 SS Canadiana	3N
 SS Canastota|Canastota	3N
 SS Canberra|Canberra	3N
-SSC Ancona	2O
+SSC Ancona	2OĂ
 SS Canonbar|Canonbar	3N
 SS Canonesa|Canonesa	3N
 SS Canopic|Canopic	3N
@@ -236,7 +236,7 @@ SS Castilian|Castilian	3N
 SS Catala	3N
 SS Catalina	3N
 SS Cayuga|Cayuga	3N
-Associazione Sportiva Bari|SSC Bari	1O
+Associazione Sportiva Bari|SSC Bari	1OĂ
 SS Cedarville|Cedarville	3N
 SS Celtic|Celtic	3N
 SS Cephalonia|Cephalonia	3N
@@ -244,8 +244,8 @@ SS Ceramic|Ceramic	3N
 SS Ceres|Ceres	3N
 SS Ceuta|Ceuta	3N
 Fotbal Club Farul Constanța|SSC Farul Constanța	2O
-S.S.C. Giugliano	3Ot
-S.S.C. Gragnano	3Ot
+S.S.C. Giugliano	3OtĂ
+S.S.C. Gragnano	3OtĂ
 SS Champlain|Champlain	3N
 SS Charles S. Price|Charles S. Price	3N
 SS Chelyuskin|Chelyuskin	2N
@@ -255,7 +255,7 @@ SS Chesterfield|Chesterfield	3N
 SS Cheviot|Cheviot	3N
 SS Chicora|Chicora	3N
 SS Chief Wawatam|Chief Wawatam	3N
-S.S. Chieti Calcio	3Ot
+S.S. Chieti Calcio	3OtĂ
 SS Chusan|Chusan	3N
 SS City of Adelaide|City of Adelaide	3N
 SS City of Benares|City of Benares	3N
@@ -293,8 +293,8 @@ SS Clement|Clement	3N
 SS Cleveland|Cleveland	3N
 SS Clifford D. Mallory|Clifford D. Mallory	3N
 SS Clifton|Clifton	3N
-Società Sportiva Calcio Napoli|SSC Napoli	1O
-S.S.C. Napoli Youth Sector	3Ot
+Società Sportiva Calcio Napoli|SSC Napoli	1OĂ
+S.S.C. Napoli Youth Sector	3OtĂ
 SS Coamo|Coamo	3N
 SS Coccolita|Coccolita	3N
 SS Collaroy|Collaroy	3N
@@ -303,7 +303,7 @@ SS Columbia|Columbia	2N
 SS Columbus|Columbus	3N
 SS Colvile|Colvile	3N
 SS Commissaire Ramel|Commissaire Ramel	3N
-S.S. Comprensorio Montalto Uffugo Calcio	3Ot
+S.S. Comprensorio Montalto Uffugo Calcio	3OtĂ
 SS Conister|Conister	3N
 SS Connemara|Connemara	3N
 SS Constitution|Constitution	3N
@@ -345,20 +345,20 @@ SS Cyprus|Cyprus	3N
 Ss. Cyril and Methodius Cathedral|Ss. Cyril and Methodius	2Bg
 SS. Cyril and Methodius in Lemont	3g
 SS. Cyril and Methodius Seminary	3U
-Ss. Cyril and Methodius University of Skopje	2U
 SS Dainichi Maru|Dainichi Maru	3N
 SS Dakota|Dakota	3N
 SS Dakotan|Dakotan	3N
 SS Daniel J. Morrell|Daniel J. Morrell	3N
 SS Dante Alighieri|Dante Alighieri	3N
 SS Daphne|Daphne	3N
-S.S.D. Calcio San Donà	3Ot
-S.S.D. Casarano Calcio	3Ot
-S.S.D. Castel San Pietro Terme Calcio	3Ot
-S.S.D. Centobuchi	3Ot
-S.S.D. Città di Messina	3Ot
-S.S.D. Correggese Calcio 1948	3Ot
-S.S.D. Domegliara	3Ot
+S.S.D. Calcio Castelfiorentino	3Ă
+S.S.D. Calcio San Donà	3OtĂ
+S.S.D. Casarano Calcio	3OtĂ
+S.S.D. Castel San Pietro Terme Calcio	3OtĂ
+S.S.D. Centobuchi	3OtĂ
+S.S.D. Città di Messina	3OtĂ
+S.S.D. Correggese Calcio 1948	3OtĂ
+S.S.D. Domegliara	3OtĂ
 SS De Dageraad|De Dageraad	3N
 SS De Grasse|De Grasse	3N
 SS Dekabrist|Dekabrist	3N
@@ -368,23 +368,23 @@ SS Delphine|Delphine	3N
 SS Demosthenes|Demosthenes	3N
 SS Deneb|Deneb	3N
 SS Denebola|Denebola	3N
-S.S.D. Eretum Monterotondo	3Ot
+S.S.D. Eretum Monterotondo	3OtĂ
 SS Derwentfield|Derwentfield	3N
 SS Desabla|Desabla	3N
 SS Dessoug|Dessoug	3N
-S.S.D. Eurotezze	3Ot
+S.S.D. Eurotezze	3OtĂ
 SS Deutschland|Deutschland	2N
 SS Devanha|Devanha	3N
 SS Devonian|Devonian	3N
-S.S.D. Group Città di Castello	3Ot
+S.S.D. Group Città di Castello	3OtĂ
 SS Dia	3N
 SS Diamond State|Diamond State	3N
 SS Dicky|Dicky	3N
 SS. Diecimila Martiri	3g
 SS Dieppe|Dieppe	3N
-Società Sportiva Ischia Isolaverde|S.S.D. Ischia Isolaverde	3Ot
-S.S.D. Jesina Calcio	3Ot
-S.S.D. Licata 1931	3Ot
+Società Sportiva Ischia Isolaverde|S.S.D. Ischia Isolaverde	3OtĂ
+S.S.D. Jesina Calcio	3OtĂ
+S.S.D. Licata 1931	3OtĂ
 SS D. M. Clemson|D. M. Clemson	3N
 S.S.D. Napoli Femminile|Napoli Women	2t
 SS Dollart|Dollart	3N
@@ -398,18 +398,18 @@ SS Dordogne|Dordogne	3N
 SS Doric|Doric	3N
 SS Douglas|Douglas	3N
 SS Dover Hill|Dover Hill	3N
-S.S.D. Puteolana 1902 Internapoli	3Ot
+S.S.D. Puteolana 1902 Internapoli	3OtĂ
 SS Drakensburg Castle|SS Drakensburg|Drakensburg Castle	3N
 SS Dresden|Dresden	3N
 SS D.R. Hanna|D.R. Hanna	3N
 SS Dronning Maud|Dronning Maud	3N
 SS Drottningholm|RMS Virginian|Drottningholm|Virginian	3N
 SS Drummond Castle|SS Drummond|Drummond Castle	3N
-S.S.D. San Nicolò Calcio	3Ot
-S.S.D. Sansepolcro Calcio	3Ot
-S.S.D. Sapri Calcio	3Ot
-S.S.D. Settimo Calcio	3Ot
-S.S.D. Tivoli Calcio 1919	3Ot
+S.S.D. San Nicolò Calcio	3OtĂ
+S.S.D. Sansepolcro Calcio	3OtĂ
+S.S.D. Sapri Calcio	3OtĂ
+S.S.D. Settimo Calcio	3OtĂ
+S.S.D. Tivoli Calcio 1919	3OtĂ
 SS Duca d'Aosta|Duca d'Aosta	3N
 SS Duchess of York|Duchess of York	3N
 SS Dufferin|Dufferin	3N
@@ -418,7 +418,7 @@ SS Dumaru|Dumaru	3N
 SS Dumbo	3N
 SS Dundee|Dundee	3N
 SS Dunraven|Dunraven	3N
-S.S.D. Vigontina Calcio	3Ot
+S.S.D. Vigontina Calcio	3OtĂ
 SS Dwarka|Dwarka	3N
 SS Dwinsk|Dwinsk	3N
 SS Dzhurma|Dzhurma	3N
@@ -522,7 +522,7 @@ SS Flynderborg|Flynderborg	3N
 SS Folgefonden|Folgefonden	3N
 S.S. Folgore Falciano Calcio	2O
 SS Folia	3N
-S.S. Formia Calcio	3Ot
+S.S. Formia Calcio	3OtĂ
 SS Fort Cataraqui|Fort Cataraqui	3N
 SS Fort Mercer|Fort Mercer	3N
 SS Fort Stikine|Fort Stikine	3N
@@ -726,7 +726,7 @@ SS-Junkerschule Bad Tölz|SS Junker School Bad Tölz|Junker School Bad Tölz	3U
 SS Justicia|Justicia	3N
 SS Justinian|Justinian	3N
 S.S. Juvenes	3Ot
-S.S. Juventus Roma	3Ot
+S.S. Juventus Roma	3OtĂ
 Juve Stabia|S.S. Juve Stabia	2O
 SS Kachidoki Maru|Kachidoki Maru	3N
 SS Kaffraria|Kaffraria	3N
@@ -796,9 +796,9 @@ SS La Touraine|La Touraine	3N
 SS Laura	2N
 SS Laurentic|Laurentic	3N
 SS Lavia|Lavia	3N
-Società Sportiva Lazio|SS Lazio|Lazio	1O
+Società Sportiva Lazio|SS Lazio|Lazio	1OĂ
 S.S. Lazio C.F.	3t
-S.S. Lazio Primavera	3Ot
+S.S. Lazio Primavera	3OtĂ
 S.S. Lazio Women 2015	3t
 SS Leander|Leander	3N
 SS Lenin|Lenin	3N
@@ -828,7 +828,7 @@ SS Lowland|Lowland	3N
 SS Lurline|Lurline	3N
 SS Mabel|Mabel	3N
 SS Macclesfield|Macclesfield	3N
-Società Sportiva Maceratese 1922|S.S. Maceratese 1922	3Ot
+Società Sportiva Maceratese 1922|S.S. Maceratese 1922	3OtĂ
 SS Mactan|Mactan	3N
 SS Madiana|Madiana	3N
 SS Magellan|Magellan	3N
@@ -872,7 +872,7 @@ SS Marylebone|Marylebone	3N
 SS Mary Luckenbach|Mary Luckenbach	3N
 SS Masuren|Masuren	3N
 SS Mataafa|Mataafa	3N
-S.S. Matelica Calcio	3Ot
+S.S. Matelica Calcio	3OtĂ
 SS Matunga|Matunga	3N
 SS Maudie|Maudie	3N
 SS Mauna Loa|Mauna Loa	3N
@@ -894,12 +894,11 @@ SS Messina|Messina	3N
 SS Metagama|Metagama	3N
 SS Metallurg Anosov|Metallurg Anosov	3N
 SS Metallurg Baykov|Metallurg Baykov	3N
-SS. Michael and Gabriel Cathedral, Satu Mare	3Bg
 SS Michael de Kovats|Michael de Kovats	3N
 Michelangelo|SS Michelangelo	3N
 SS Michigan|Michigan	3N
 SS Midland City|Midland City	3N
-S.S. Milazzo|Milazzo	3NOt
+S.S. Milazzo|Milazzo	2NOtĂ
 SS Miltiades|Miltiades	3N
 SS Milwaukee|Milwaukee	3N
 SS Minden|Minden	3N
@@ -923,7 +922,7 @@ SS Monarch|Monarch	3N
 SS Monark|Monark	3N
 SS Mona's Isle|Mona's Isle	3N
 SS Mongolia|Mongolia	3N
-Associazione Calcio Monopoli|S.S. Monopoli 1966	3Ot
+Associazione Calcio Monopoli|S.S. Monopoli 1966	3OtĂ
 SS Monrovia|Monrovia	3N
 SS Montanan|Montanan	3N
 SS Mont-Blanc|Mont-Blanc	3N
@@ -1017,6 +1016,7 @@ SS Otway|Otway	3N
 SS Pacific|Pacific	3N
 SS Paderewski|Paderewski	3N
 SS Panaman|Panaman	3N
+SS Panchina|Panchina	3Ă
 SS Pan-Pennsylvania|Pan-Pennsylvania	3N
 SS Papoose|Papoose	3N
 SS Paris	3N
@@ -1092,7 +1092,7 @@ SS Prinz August Wilhelm|Prinz August Wilhelm	3N
 SS Prinz Eitel Friedrich|Prinz Eitel Friedrich	3N
 SS Prinz Friedrich Wilhelm|Prinz Friedrich Wilhelm	3N
 SS Prinz Oskar|Prinz Oskar	3N
-SS Pro Italia Taranto|Pro Italia Taranto	3Ot
+SS Pro Italia Taranto|Pro Italia Taranto	3OtĂ
 SS Pruth|Pruth	3N
 SS Puerto Rican|Puerto Rican	3N
 SS Puke|Puke	3N
@@ -1102,8 +1102,8 @@ SS Queen of Scotland|Queen of Scotland	3N
 SS Queenworth|Queenworth	3N
 SS Quersee|Quersee	3N
 SS Quistconck|Quistconck	3N
-S.S. Racing Club Fondi	3Ot
-Società Sportiva Racing Club Roma|S.S. Racing Club Roma	3Ot
+S.S. Racing Club Fondi	3OtĂ
+Società Sportiva Racing Club Roma|S.S. Racing Club Roma	3OtĂ
 Raffaello|SS Raffaello	2N
 SS Ragnhild|Ragnhild	3N
 SS Raifuku Maru|Raifuku Maru	3N
@@ -1115,7 +1115,7 @@ SS Ravelston|Ravelston	3N
 SS Raven|Raven	3N
 SS Ravenscrag|Ravenscrag	3N
 SS Rawcliffe|Rawcliffe	3N
-S.S. Real Montecchio	3Ot
+S.S. Real Montecchio	3OtĂ
 SS Regina	3N
 SS Regulus|Regulus	3N
 SS Reina del Mar|Reina del Mar	3N
@@ -1144,7 +1144,7 @@ SS Rodina|Rodina	3N
 SS Rohilla|Rohilla	3N
 SS Roma	3N
 SS Scandinavian|SS Romanic|Scandinavian|Romanic	3N
-S.S. Romulea	3Ot
+S.S. Romulea	3OtĂ
 SS Rooseboom|Rooseboom	3N
 SS Roosevelt|Roosevelt	3N
 SS Rose Ann|Rose Ann	3N
@@ -1164,18 +1164,19 @@ SS Sagamo|Sagamo	3N
 SS Said|Said	3N
 SS Saint-Louisienne|Saint-Louisienne	3Ot
 SS Saint Ninian|Saint Ninian	3N
+SS Salernitanaudax|Salernitanaudax	3Ă
 SS Saltfleet|Saltfleet	3N
 SS Saltmarshe|Saltmarshe	3N
 SS Samara|Samara	3N
 SS Samarkand|Samarkand	3N
-Società Sportiva Sambenedettese Calcio|S.S. Sambenedettese Calcio	2Ot
+Società Sportiva Sambenedettese Calcio|S.S. Sambenedettese Calcio	2OtĂ
 SS Samland|Samland	3N
 SS Samoa|Samoa	3N
 SS Samoland|Samoland	3N
 SS Samtampa|Samtampa	3N
 SS Sanct Svithun|Sanct Svithun	3N
 SS San Flaviano|San Flaviano	3N
-Società Sportiva San Giovanni|S.S. San Giovanni	2Ot
+Società Sportiva San Giovanni|S.S. San Giovanni	2OtĂ
 SS San Mateo|San Mateo	3N
 SS Sansinena|Sansinena	3N
 SS Santa Fe|Santa Fe|Santa Fé	3N
@@ -1196,7 +1197,7 @@ SS Sauternes|Sauternes	3N
 SS Savannah|Savannah	2N
 SS Savoia|Savoia	3N
 S/S Savonlinna	3N
-S.S. Scafatese Calcio 1922	3Ot
+S.S. Scafatese Calcio 1922	3OtĂ
 SS Scharnhorst|Scharnhorst	3N
 SS Schenectady|Schenectady	3N
 SS Schiller|Schiller	3N
@@ -1278,10 +1279,10 @@ S/S Tarjanne	3N
 SS Taroona|Taroona	3N
 SS Tauric|Tauric	3N
 SS Tavolara|Tavolara	3N
-S.S. Tavolara Calcio	3Ot
+S.S. Tavolara Calcio	3OtĂ
 SS Teiryu Maru|Teiryu Maru	3N
 SS Tenyo Maru|Tenyo Maru	3N
-Società Sportiva Teramo Calcio|S.S. Teramo Calcio	2Ot
+Società Sportiva Teramo Calcio|S.S. Teramo Calcio	2OtĂ
 SS Themis|Themis	3N
 SS Themistocles|Themistocles	3N
 Ss. Theodore Church|Ss. Theodore	3g
@@ -1308,7 +1309,7 @@ SS Trent|Trent	3N
 SS Tristram Dalton|Tristram Dalton	3N
 SS Trondhjemsfjord|Trondhjemsfjord	3N
 SS Tubantia|Tubantia	3N
-SS Turris Calcio|Turris Calcio	3Ot
+SS Turris Calcio|Turris Calcio	3OtĂ
 SS Turso|Turso	3BNu
 SS Tuscania|Tuscania	3N
 SS Tuxpam|Tuxpam	3N
@@ -1321,7 +1322,6 @@ SS Uhenfels|Uhenfels	3N
 Ssuk Islet	3i
 SS Ulysses|Ulysses	3N
 SS Umbria	3N
-SS- und Polizeisportgemeinschaft Warschau	3t
 SS Unicorn|Unicorn	3N
 SS United States|United States	2i
 SS Uniwaleco|Uniwaleco	3N
@@ -1361,7 +1361,7 @@ SS Victoria|Victoria	3N
 SS Vienna|Vienna	2N
 SS Vigilancia	3N
 SS Viking	3N
-S.S. Villacidrese Calcio	3Ot
+S.S. Villacidrese Calcio	3OtĂ
 SS Ville du Havre|Ville du Havre	3N
 Sport- und Schwimmverein Jahn 2000 Regensburg|SSV Jahn Regensburg	2Ot
 SSV Jahn Regensburg II	3t

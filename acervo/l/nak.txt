@@ -2,7 +2,7 @@ Japanese cruiser Naka|Naka	2N
 Naka River|Naka|Naka-gawa|Naka Gawa	2r
 Mount Naka|Naka	2m
 Naka Bridge|Naka	3o
-Naka	3acf
+Naka	3acfńš
 Nakaa Islet	3i
 Mount Nakaazuma|Nakaazuma	3m
 Nakabashi Bridge|Nakabashi	3o
@@ -10,12 +10,11 @@ Nakabyo Castle|Nakabyo	3k
 Nakachchaafushi	3i
 Nakačia	3r
 Nakadōri Island|Nakadōri	3i
-Na Kae	3ac
+Na Kae	3acſ
 Nakaenoshima	3i
 Nakae Tōju Memorial Museum|Nakae Tōju Memorial	3u
 Nakagawa Bridge|Nakagawa	3o
 Nakagawa Kazumasa Art Museum|Nakagawa Kazumasa Art	3u
-Nakagawa-machi Batō Hiroshige Museum of Art	3Bu
 Nakagawa Museum of Art	3Bu
 Nakagawa Ōhashi Bridge|Nakagawa Ōhashi	3o
 Nakagusuku|Nakagusuku Castle	2Bk
@@ -26,15 +25,15 @@ Mount Naka Katsuragi|Naka Katsuragi	3m
 Nakakoshiki Island|Nakakoshiki	3i
 Nakam Castle|Nakam	3k
 Nakama River|Nakama	3r
-Nakama	3ac
-Nakambala	3cf
+Nakama	3acń
+Nakambala	3cfƎ
 Nakambale House, Church and Cemetery	3Bu
 Nakameguro Atlas Tower	3ABT
 Nakamichi	2M
 Nakamun Lake|Nakamun	3L
 Nakamura River|Nakamura-gawa|Nakamura	3r
 Nakamura Castle|Nakamura	3k
-Nakamura	3ac
+Nakamura	3acń
 Nakamura Gakuen University|Nakamura Gakuen	3U
 Nakamura Hajime Memorial Hall	3u
 Nakamura House	3Bu
@@ -47,7 +46,7 @@ Nakano City Museum|Nakano City	3u
 Nakanodake	3m
 Nakano Esperanza	3t
 Nakano Historical Museum|Nakano Historical	3u
-Nakanojōmachi	3ac
+Nakanojōmachi	3acń
 Nakanojō Museum of Folk and History	3u
 Nakanokamishima	3i
 Mount Nakanomaru|Nakanomaru	3m
@@ -60,16 +59,16 @@ Nakanoshima Garden Bridge|Nakanoshima Garden	3o
 Nakanoshima Museum of Art, Osaka|Nakanoshima Museum of Art	3Bu
 Nakano Summit	3m
 Nakanoto Agricultural Bridge|Nakanoto Agricultural	3o
-Nakapiripirit	3cf
+Nakapiripirit	3cfƆ
 Nakas	3r
 Nakasatsunai Art Village	3u
-Nakaseke	3cf
+Nakaseke	3cfƆ
 Nakasendō Hishiya Museum|Nakasendō Hishiya	3u
 Nakasendō Unuma-juku Machiya-kan	3u
 Nakashima River|Nakashima	3r
 Nakashima	3i
 Mount Nakashirane|Nakashirane	3m
-Nakasongola	3cf
+Nakasongola	3cfƆ
 Nakata Museum|Nakata	3Bu
 Nakatomi Memorial Medicine Museum|Nakatomi Memorial Medicine	3u
 Nakatosa Town Art Museum|Nakatosa Town Art	3u
@@ -78,13 +77,12 @@ Nakatsu River|Nakatsu-gawa|Nakatsu	3r
 Mount Nakatsu|Nakatsu	3m
 FC Nakatsu|Nakatsu	3t
 Nakatsu Bridge|Nakatsu	3o
-Nakatsu	3ac
-Nakatsugawa	3ac
+Nakatsu	3acń
+Nakatsugawa	3acń
 Nakatsu History Museum|Nakatsu History	3u
 Mount Nakatsumine|Nakatsumine	3m
-Nakatsu Municipal Museum for History and Folklore	3u
 Mount Nakatsumyōjin|Nakatsumyōjin	3m
-Nakatunguru	3cf
+Nakatunguru	3cfƄ
 Nakau	3M
 Nakaumi	3L
 Mount Nakayama|Nakayama	3m
@@ -97,11 +95,12 @@ Rio Nakdong|Nakdong River|Nakdong	2r
 Nakdong River Victory Memorial Hall	3Bu
 Naked Juice	3M
 Nakedtop	3m
-Nakhabino	3ce
+Nakhabino	3ceŲ
 Forte de Nakhal|Nakhal Fort	3Bk
 Nakhar	3m
 Nakhavnya	3r
 Nakhchivan University|Nakhchivan	3U
+Nakhchivan	3Č
 Nakhchivan Literature Museum|Nakhchivan Literature	3Bu
 Nakhchivan Memorial Museum|Nakhchivan Memorial	3u
 Nakhchivan State University|Nakhchivan State	3U
@@ -114,18 +113,18 @@ Nakhimov Naval School, Saint Petersburg	3U
 Nakhimovskoe	3L
 Nakhodka	3ce
 Nakholmen	3i
-Nakhon Chai Si	3ac
-Nakhon Luang	3ac
+Nakhon Chai Si	3acſ
+Nakhon Luang	3acſ
 Nakhon Mae Sot United F.C.|Nakhon Mae Sot United	3t
 Nakhon Nayok River|Nakhon Nayok	3r
 Nakhon Nayok F.C.|Nakhon Nayok	3t
-Nakhon Nayok	3ac
+Nakhon Nayok	3acſ
 Nakhon Pathom	3ac
 Nakhon Pathom Rajabhat University|Nakhon Pathom Rajabhat	3U
 Nakhon Pathom United F.C.|Nakhon Pathom United	3t
 Nakhon Phanom University|Nakhon Phanom	3U
 Nakhon Phanom F.C.|Nakhon Phanom	3t
-Nakhon Phanom	3ac
+Nakhon Phanom	3acſ
 Nakhonratchasima Mazda Football Club|Nakhon Ratchasima F.C.|Nakhon Ratchasima	2t
 Nakhon Ratchasima Rajabhat University|Nakhon Ratchasima Rajabhat	3U
 Nakhon Ratchasima V-One Fustal Club	3t
@@ -135,11 +134,11 @@ Nakhon Sawan Rajabhat University|Nakhon Sawan Rajabhat	3U
 Nakhon Si Thammarat F.C.|Nakhon Si Thammarat	3t
 Nakhon Si Thammarat	3ac
 Nakhon Si Thammarat National Museum|Nakhon Si Thammarat National	3Bu
-Nakhon Thai	3ac
+Nakhon Thai	3acſ
 Nakhor	3r
 Nakhoy	3r
 Nakhta	3r
-Na Khu	3ac
+Na Khu	3acſ
 Gusuku de Nakijin|Nakijin Castle|Nakijin	2Bk
 Nakina River|Nakina	3r
 Näkinsilta	3o
@@ -151,37 +150,37 @@ Nakkehage	3N
 Nakkher	3r
 Nakki Lake|Nakki	3L
 Nakkila Church|Nakkila	3g
-Nakkila	3ce
+Nakkila	3ceĭ
 Nakkna	3M
-Na Klang	3ac
+Na Klang	3acſ
 Nakléřovská výšina	3m
 NK Naklo|Naklo	3Ot
-Náklo	2cem
-Nakło nad Notecią	3ce
-Na Kluea	3ac
+Náklo	2cemģŬ
+Nakło nad Notecią	3ceŬ
+Na Kluea	3acſ
 Naknek River|Naknek	2r
 Naknek Lake|Naknek	3L
 NAK Novi Sad	3Ot
 Nako Lake|Nako	3L
 Nako	3cf
-Nakodar	3ac
+Nakodar	3acĿ
 Nakōdo Island|Nakōdo	3i
 Nakoku-no-oka Historical Park	3u
 Nakonde	3cf
 Na Kopečku	3T
-Nakovo	3ce
+Nakovo	3ceű
 Nakra	3r
-Naksalbāri	3ac
+Naksalbāri	3acĿ
 Naksan	3m
-Nakskov	3ce
+Nakskov	3ceĥ
 Nakskov Skibs- og Søfartsmuseum	3u
 Näkten	3L
 Nakumatt FC|Nakumatt	3t
-Nakūr	3ac
+Nakūr	3acĿ
 Nakura	3i
 Lake Nakuru|Nakuru	2L
 Nakuru	3cf
 Nakuru AllStars	3t
 Lake Nakuru National Park|Nakuru National Park|Lake Nakuru	2BP
-Nakusp	3cn
+Nakusp	3cnĖ
 Nakva	3r

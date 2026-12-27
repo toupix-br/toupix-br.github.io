@@ -16,7 +16,6 @@ St. Paraskeva Church in Čukarička padina	3g
 St. Paraskeva Church in Lviv	3Bg
 St. Paraskeva of Rome Church, Bedinje	3g
 St. Paraskevi Church, Radruż	3Bg
-St. Paraskevi the Venerable Chapel, Vevčani	3g
 St. Patrick F.C.|St. Patrick	3Ot
 St Patrick	3N
 Restaurador Lusitano|RMS St. Patrick|St. Patrick	3N
@@ -66,7 +65,7 @@ St. Patrokli, Soest	3Bg
 St. Paul Island|St. Paul	3i
 St. Paul Cathedral|St. Paul	2Bg
 St. Paul River|rivière Saint-Paul|St. Paul	3r
-St. Paul	3g
+St. Paul	3gĖ
 St. Paul and Peter Church|St. Paul and Peter|St. Paul And Peter	3Bg
 St. Paul and St. Peter Church at Rumenka	3g
 St. Paul Baptist Church and Cemetery	3g
@@ -107,7 +106,6 @@ St Paul's Church, Balsall Heath	3g
 St Paul's Church, Bedford	3g
 St Paul's Church, Boughton	3g
 St Paul's Church, Bristol	3g
-St. Paul's Church, Carlton-in-the-Willows	3g
 St Paul's Church, Charlestown	3g
 St Paul's Church, Christchurch	3g
 St Paul's Church, Covent Garden	3Bg
@@ -135,7 +133,6 @@ St. Paul's Conversion Church|St. Paul's Conversion	3g
 St. Paul's, Deptford	3Bg
 St. Paul's Episcopal Church|St. Paul's Episcopal	1g
 St. Paul's Evangelical Lutheran Church|St. Paul's Evangelical Lutheran	3g
-St. Paul's Evangelical Lutheran Church & Parsonage	3g
 St. Paulskirche	3Bg
 St. Paul's Lutheran Church|St. Paul's Lutheran	3Bg
 St. Paul's Mass Centre	3g
@@ -146,7 +143,6 @@ St Pauls Tower	3AT
 St. Paul's United FC|St. Paul's United	3t
 St Paul's Within the Walls	3Bg
 Igreja de São Paulo Apóstolo|St. Paul the Apostle Church|São Paulo Apóstolo|St. Paul the Apostle	3Bg
-St. Paul Union Pacific Vertical-lift Rail Bridge|St. Paul Union Pacific Vertical-lift Rail	3o
 St. Paul United Methodist Church|St. Paul United Methodist	3g
 St. Paul University Manila	3U
 St. Paul University Philippines	3U
@@ -163,43 +159,28 @@ Lake St. Peter|St. Peter	3L
 Igreja de São Pedro ad Vincula|St Peter ad Vincula, Coggeshall|São Pedro ad Vincula	3g
 St Peter ad Vincula, South Newington	3g
 São Pedro am Perlach|St. Peter am Perlach	3Bg
-St Peter and All Hallows Church, West Huntspill	3g
 St. Peter an der Sperr	3Bu
 St. Peter and Paul Church|St. Peter and Paul	3Bg
 St. Peter and Paul	2g
 St Peter and Paul church, Lviv	3g
-St. Peter and Paul-Collegiate in Kruszwica	3Bg
-St. Peter and Paul Temple in Petropavlivka	3g
 St. Peter and St. Florus Cathedral|St. Peter and St. Florus	3Bg
-St Peter and St Leonard's Church, Horbury	3g
 St. Peter and St. Paul Church|St. Peter and St. Paul	3Bg
 St Peter and St Paul, Baoding	3Bg
 St Peter and St Paul, Bristol	3g
 St Peter and St Paul, Buckingham	3g
-St. Peter and St. Paul Cathedral, Abeokuta	3Bg
-St. Peter and St. Paul Cathedral, Maracaibo	3Bg
-St. Peter and St. Paul Cathedral, Saratov	3Bg
 St Peter and St Paul, Checkendon	3g
 St. Peter and St. Paul's Church|St. Peter and St. Paul's	3g
-St Peter and St Paul's Church, Bolton-by-Bowland	3g
 St. Peter and St. Paul's Church, Brebbia	3g
 Igreja de São Pedro e São Paulo|St. Peter and St. Paul's Church, Cairo|São Pedro e São Paulo|Church of Aileu	2Bg
-St. Peter and St. Paul's Church, Kolenchery	3g
 St Peter and St Paul's Church, Lavenham	3g
-St. Peter and St. Paul's Church, Mansfield	3g
-St Peter and St Paul's Church, Mottistone	3g
-St. Peter and St. Paul's Church, Neuwiller-lès-Saverne	3Bg
 St. Peter and St. Paul's Church, Obernai	3g
-St Peter and St Paul's Church, Preston Deanery	3g
 St. Peter and St. Paul's Church, Tbilisi	3Bg
 St. Peter and St. Paul's Church, Tula	3Bg
-St. Peter and St. Paul's Church, Wissembourg	3g
 St. Peter Apostle Metropolitan Cathedral|St. Peter Apostle Metropolitan	3Bg
 St Peter Canisius Church, Nijmegen	3g
 Catedral de São Pedro|Cathedral of Saint Peter|São Pedro|St. Peter Cathedral	2Bg
 St. Peter Cathedral, Riobamba	3g
 St. Peter Chaldean Catholic Cathedral|St. Peter Chaldean Catholic	3Bg
-St. Peter Church in Lakhta, St.-Petersburg	3g
 St. Peter church in Odesa	3Bg
 St. Peter Claver Cathedral, Bangassou	3g
 St Peter, Greenhill	3g
@@ -220,12 +201,9 @@ Catedral de São Pedro de Rabat|St. Peter's Cathedral|São Pedro de Rabat|St. Pe
 Basílica Menor e Convento de São Pedro|St. Peter's Church|St. Peter's	3Bg
 St. Peter's Bridge|St. Peter's	3Bo
 Catedral de São Pedro e São Paulo|cathedral of St. Peter and Paul|São Pedro e São Paulo|St. Peter's and St. Paul's Cathedral	2Bg
-St Peter's and St Paul's Church, East Sutton	3g
-St Peter's and St Paul's Church in Bydgoszcz	3Bg
 St. Peter's Basilica Church|St. Peter's Basilica	3Bg
 St Peter's Bridge, Burton upon Trent	3o
 SS St Petersburg|St Petersburg	3N
-St. Petersburg Institute of the FSB of Russia	3U
 St. Petersburg Kickers	3t
 St. Petersburg Museum of dolls	3Bu
 St. Petersburg Museum of History	3u
@@ -298,19 +276,14 @@ St. Peter's Parish Church|St. Peter's Parish	3Bg
 St. Peter's Presbyterian Church|St. Peter's Presbyterian	3g
 St. Peter's Priory, Lund	3Bg
 St. Peter's Roman Catholic Church|St. Peter's Roman Catholic	3Bg
-St Peter's Roman Catholic Church,  2 Chapel Court,  Aberdeen	3g
-St. Peter's Roman Catholic Church, Drogheda	3g
-St Peter's Roman Catholic Church, St Andrew's Square, Buckie	3g
 St Peter's Seminary	3U
 St. Peters Strikers FC|St. Peters Strikers	3t
 St. Peter & St. Paul Church, Shefa-Amr	3Bg
-St Peter & St Paul's Church, Gringley-on-the-Hill	3g
 St Peter & St Paul, Syston	3g
 St. Peters United Evangelical Lutheran Church|St. Peters United Evangelical Lutheran	3g
 St. Peter the Apostle Church|St. Peter the Apostle	3g
 St. Peter the Apostle Cathedral, Buga	3Bg
 Catedral de São Pedro Apóstolo|St. Peter the Apostle Cathedral, La Guaira|São Pedro Apóstolo	3Bg
-St. Peter the Apostle Cathedral, Pointe-Noire	3Bg
 St Peter the Apostle Church in Lublin	3g
 St. Peter und Alexander|Basilica of SS. Peter and Alexander	3Bg
 St. Peter und Paul	1Bg
@@ -331,7 +304,6 @@ St. Petrus	2gu
 St. Petrus-Kirche	3g
 St Peulan's Church|St Peulan's	3g
 St Philip and St Jacob, Bristol	3g
-St Philip and St James Church, Leckhampton	3g
 St. Philip Howard Church, Kingston	3Bg
 St. Philip Neri Cathedral, Los Teques	3Bg
 St. Philip Neri's Church|St. Philip Neri's	3g
@@ -346,7 +318,6 @@ St Philip's Church, Sydney	3Bg
 St. Philip's Episcopal Church|St. Philip's Episcopal	2g
 St Philip's Footbridge	3Bo
 St. Philip's in the Hills Episcopal Church|St. Philip's in the Hills Episcopal	3g
-St. Philip the Apostle Cathedral, Puerto Plata	3Bg
 St. Phillip's Church|St. Phillip's	3g
 St. Philomena's Cathedral|St. Philomena's	2Bg
 St. Philomena's Church|St. Philomena's	3Bg

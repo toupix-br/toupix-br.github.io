@@ -1,8 +1,8 @@
 Lago Caiambé|Caiambé	3L
 Ilha Caiambé|Caiambé	3I
-Caianello	3ce
-Căianu	3ce
-Căianu Mic	3ce
+Caianello	3ceł
+Căianu	3ceŰ
+Căianu Mic	3ceŰ
 Rio Caiapó|Caiapó River|Caiapó	3R
 Caiapó River|Caiapó	3R
 Caiapônia	3c
@@ -10,13 +10,13 @@ Ilha dos Caiapós|Caiapós	3I
 Caiapozinho River|Caiapozinho	3R
 Rio Caia|Caia River	3r
 Caiazzo Cathedral|Caiazzo	3Bg
-Caiazzo	3ce
+Caiazzo	3ceł
 Caibarién	3c
-Caibiran	3ac
+Caibiran	3acŪ
 Caicara del Orinoco	3cs
 Ilha Caiçaras|Caiçaras	3I
-Caicay	3cs
-Caicedo	3cs
+Caicay	3csũ
+Caicedo	3csğ
 Caicedonia	3cs
 Lake Caicedo-Yuso|Caicedo-Yuso	3L
 Caichinque	2mv
@@ -27,63 +27,63 @@ HMS Caicos|Caicos	3N
 Caicos do Norte|North Caicos	2i
 Caicos Oeste|West Caicos	3i
 Caicos Sul|South Caicos	3i
-Cái Dầu	3ac
-Caidian	3ac
-Cai Doi Vam	3ac
+Cái Dầu	3acƋ
+Caidian	3acĞ
+Cai Doi Vam	3acƋ
 Praia da Caieira|Caieira	3p
 Ilha da Caieira|Caieira	3I
 Rio Caiena|Cayenne River|Caiena|Cayenne	2r
-Caigangan	3ac
-Caijia	3ac
+Caigangan	3acŪ
+Caijia	3acĞ
 Caijia Jialing River Rail Transit Bridge|Caijia Jialing River Rail Transit	3o
-Caijiapu	3ac
+Caijiapu	3acĞ
 Caillan	3r
 Caille Island|Caille	3i
 Caillet Bois	3m
 Caillou Museum|Caillou	3Bu
-Cailloux-sur-Fontaines	3ce
+Cailloux-sur-Fontaines	3ceĮ
 Cailly	3r
 Rio Caima|Caima River|Caima	3r
 USS Caiman|Caiman	3N
 Caïman	3N
 French ironclad Caïman|Caïman	3N
 Caïman Akwa Club Douala|Caïman Douala	3t
-Caimancito	3cs
-Caimanero	3cn
+Caimancito	3csĉ
+Caimanero	3cnŜ
 Caimão Brac|Cayman Brac	2i
-Caimitillo	3c
-Caimito	2cs
+Caimitillo	3cŨ
+Caimito	2csğġŨ
 Ca' Impenta	3k
 Mount Cain|Cain	3m
 Rio Caine|Caine River|Caine	2r
-Câinenii Mici	3ce
+Câinenii Mici	3ceŰ
 Caine Road Covered Bridge|Caine Road Covered	3o
-Caines	3Mce
-Caines - Kuens	3ce
+Caines	3Mceł
+Caines - Kuens	3ceł
 Cái Nha Trang River|Cái Nha Trang	3r
 Ponte das Cainheiras|Cainheiras	3Bo
 Cainhoe Castle|Cainhoe	3Bk
-Cái Nhum	3ac
+Cái Nhum	3acƋ
 Cain Nunatak	3m
-Caino	3ce
+Caino	3ceł
 Cainta Church|Cainta	3g
-Cainta	3ac
-Cái Nước	3ac
+Cainta	3acŪ
+Cái Nước	3acƋ
 Cainz	3M
 Ilha Caiobá|Caiobá	3I
 Caio Duilio|Duilio	2N
 Italian destroyer Caio Duilio|Caio Duilio	3N
-Caiolo	3ce
+Caiolo	3ceł
 Caio Longo|Long Cay	3i
 Caio Mario	3N
 Rio Caipora|Igarapé Caipora|Caipora	3R
-Caira	3ce
+Caira	3ceł
 Cairahuiri	3m
 Cái Răng	3ac
-Cairani	3cs
-Cairano	3ce
+Cairani	3csũ
+Cairano	3ceł
 Cairari River|Cairari	3R
-Cairate	3ce
+Cairate	3ceł
 Rio Caí|Caí River|Rio Cahy|Cahy	3R
 Cairn Island|Cairn	3i
 Cairn Mountain|Cairn	3m
@@ -93,11 +93,11 @@ Cairnburgh Castle|Cairnburgh	3Bk
 Cairn Curran Reservoir	3L
 Cairn Dulnan	3m
 Mount Cairnes|Cairnes	3m
-Cairneyhill	3ce
+Cairneyhill	3ceİ
 Cairn Gorm	2m
 Parque Nacional de Cairngorms|Cairngorms National Park|Cairngorms	2BP
 Cairn Hill	3m
-Albion Rovers Football Club|Albion Rovers F.C.|Albion Rovers|Cairnlea FC Sports Club	2Ot
+Albion Rovers Football Club|Albion Rovers F.C.|Albion Rovers|Cairnlea FC Sports Club	2Otā
 Cairn Lick	3m
 Cairn Lochan	3m
 Cairn Mon Earn	3m
@@ -106,7 +106,7 @@ Cairn na Burgh Mòr	3i
 Cairn of Claise	3m
 Cairn of Gowal	3m
 Cairnpapple Hill	3m
-Cairnryan	3ce
+Cairnryan	3ceİ
 HMAS Cairns|Cairns	3N
 Cairns Castle|Cairns	3Bk
 Cairnsmore of Carsphairn|Càrnas Mòr Cars Feàrna	3m
@@ -115,7 +115,7 @@ Cairns O' The Bu	3T
 Cairn Toul	2m
 Cairn Water	3r
 The Cairnwell|The Cairnwell - An Càrn Bhalg	3m
-Cairo	1n
+Cairo	1nƇƗƛƫ
 Cairo Citadel Clock	3BT
 Ilha de Cairoçu|Cairoçu	3I
 Cairo/Gezira|Gezira Island|Gezira	2i
@@ -124,34 +124,33 @@ Estádio Internacional do Cairo|Cairo International Stadium|Internacional do Cai
 Cairo Military Academy Stadium|Cairo Military Academy	2E
 Cairo Mississippi River Bridge|Cairo Mississippi River	3Bo
 Cairo Montenotte Castle|Cairo Montenotte	3k
-Cairo Montenotte	3ce
-Cairon	3ce
+Cairo Montenotte	3ceł
+Cairon	3ceĮ
 Cairo Ohio River Bridge|Cairo Ohio River	3Bo
 Cairo Rail Bridge|Cairo Rail	3Bo
 Torre do Cairo|Cairo Tower	2BT
 Cairo University Clock	3BT
-Cairo University Kasr Alainy Faculty of Medicine	3U
 Čair Stadium	3E
 Ilha de Cairu|Cairu	3Ii
 Cais River|Cais	3R
 Cais das Artes	3u
-Cais do Pico	3ce
+Cais do Pico	3ceŭ
 Museu Cais do Sertão|Cais do Sertão	3u
-Caissargues	3ce
+Caissargues	3ceĮ
 An Caisteal	3m
 Caisteal Abhail	3m
 Caisteal Grugaig	3BT
 Caisteal Maol	3Bk
 Caisteal Uisdean	3k
 Caister Castle|Caister	3Bku
-Caister-on-Sea	3ce
-Caistor	3ce
-Cái Tàu Hạ	3ac
+Caister-on-Sea	3ceİ
+Caistor	3ceİ
+Cái Tàu Hạ	3acƋ
 Ribeirão Caiuá|Caiuá River|Caiuá	3R
 Rio Căiuți|Căiuți River|Căiuți	3r
-Căiuți	3ce
+Căiuți	3ceŰ
 Rio Căiuțul Mic|Căiuțul Mic River|Căiuțul Mic	3r
-Caivano	3ce
+Caivano	3ceł
 Caixa Cultural São Paulo	3Bu
 Praia do Caixa de Aço|Caixa de Aço	3p
 CaixaForum Barcelona	3Bu
@@ -160,5 +159,5 @@ CaixaForum Madrid	3Bu
 CaixaForum Palma	3u
 Caixão Grande	3t
 Rio dos Caixões|Dos Caixões River|Caixões|Dos Caixões	3R
-Caiyuan	3ac
+Caiyuan	3acĞ
 Caiyuanba Bridge|Caiyuanba	3Bo

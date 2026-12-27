@@ -1,6 +1,6 @@
 Iwabitsu Castle|Iwabitsu	3Bk
 Mount Iwabitsu|Iwabitsu	3m
-Iwade	3ace
+Iwade	3aceİń
 Iwadeyama Castle|Iwadeyama	3Bk
 Iwadono Castle|Iwadono	3Bk
 Mount Iwafune|Iwafune	3m
@@ -10,7 +10,7 @@ Iwahana Railway bridge|Iwahana Railway	3o
 Mount Iwahara|Iwahara	3m
 Mount Iwahashi|Iwahashi	3m
 Iwai Bridge|Iwai	3o
-Iwai	3ac
+Iwai	3acń
 Mount Iwaigame|Iwaigame	3m
 Iwaishima	3i
 Iwa Island	3i
@@ -29,12 +29,12 @@ Iwakishi Sekitan Kasekikan	3Bu
 Iwakitaira Castle|Iwakitaira	3Bk
 Mount Iwakoya|Iwakoya	3m
 Iwakuni Castle|Iwakuni	3Bk
-Iwakuni	3a
+Iwakuni	3ań
 Iwakuni Chōkokan	3Bu
 Iwakuni School Education Archive Museum|Iwakuni School Education Archive	3u
 Mount Iwakura|Iwakura	3m
 Iwakura Castle|Iwakura	3Bk
-Iwakura	3ac
+Iwakura	3acń
 Iwakurojima	3i
 Iwakurojima Bridge|Iwakurojima	3Bo
 Iwakurojima Viaduct	3o
@@ -42,26 +42,26 @@ Iwami	3N
 Iwami Art Museum|Iwami Art	3Bu
 Iwami Ginzan World Heritage Center	3u
 Iwami Silver Mine Museum|Iwami Silver Mine	3u
-Iwamizawa	3ac
+Iwamizawa	3acń
 Iwamizawa Folk and Science Museum|Iwamizawa Folk and Science	3u
 Mount Iwamoto|Iwamoto	3m
 Castelo Iwamura|Iwamura Castle|Iwamura	2Bk
 Iwan	3N
 Mount Iwanai|Iwanai	3m
-Iwanai	3ac
-Iwaniska	3ce
+Iwanai	3acń
+Iwaniska	3ceŬ
 Iwanowice	3Bg
-Iwanuma	3ac
+Iwanuma	3acń
 Mount Iwao|Iwao	3mv
 Iwasaki Castle|Iwasaki	3Bk
 Mount Iwasaki|Iwasaki	3m
 Iwasaki Art Museum|Iwasaki Art	3Bu
 Iwase River|Iwase-gawa|Iwase	3r
-Iwase	3ac
+Iwase	3acń
 Iwase Bunko Library	3Bu
 Iwashijima	3i
 Mount Iwasuge|Iwasuge	3m
-Iwata	3a
+Iwata	3ań
 Mount Iwatakeishi|Iwatakeishi	3m
 Monte Iwate|Mount Iwate|Iwate	2mv
 Iwate	3N
@@ -73,12 +73,9 @@ Iwate Museum of Art	3Bu
 Iwate Prefectural Museum|Iwate Prefectural	3Bu
 Iwate Prefectural University|Iwate Prefectural	3U
 Iwate Prefectural Government Office	3AT
-Iwate Prefectural University, Miyako Junior College	3U
-Iwate Prefectural University, Morioka Junior College	3U
-Iwate University of Health and Medical Sciences	3U
 Iwato Castle|Iwato	3k
 Iwatsuki Castle|Iwatsuki	3Bk
-Iwatsuki	3ac
+Iwatsuki	3acń
 Iwatsuki Ningyō Museum|Iwatsuki Ningyō	3Bu
 Iwatsurugi Castle|Iwatsurugi	3k
 Iwawa Island|Iwawa	3i
@@ -88,15 +85,15 @@ Mount Iwaya|Iwaya	3m
 Iwaya Castle|Iwaya	3k
 Iwayadō Castle|Iwayadō	3k
 Iwa-zima	3i
-Iwere-Ile	3cf
+Iwere-Ile	3cfš
 I.W. Harper	3M
-Iwierzyce	3ce
-Iwkowa	3ce
+Iwierzyce	3ceŬ
+Iwkowa	3ceŬ
 Iwo	3cf
 Iwo Jima|Iō-tō	1i
 USS Iwo Jima|Iwo Jima	2N
-Iwon	3ac
-Iwonicz-Zdrój	3ce
+Iwon	3acŉ
+Iwonicz-Zdrój	3ceŬ
 Iwŏn-ŭp	3ac
-Iwuy	3ce
-Iwye	3ce
+Iwuy	3ceĮ
+Iwye	3ceĕ

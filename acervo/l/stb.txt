@@ -8,7 +8,6 @@ St. Barbara's Church, Kutná Hora	2Bg
 St Barbara's Church, Strzelce Opolskie	3g
 St. Barbara's Church, Vienna	3Bg
 St. Barbara's Church, Za Kalvarijo	3g
-St. Barbara the Great Martyr and St. Sava of Jerusalem Church|St. Barbara the Great Martyr and St. Sava of Jerusalem	3g
 St Barbe Museum and Art Gallery	3u
 St. Barnabas' Church|St. Barnabas'|St Barnabas'	2g
 St Barnabas' Church, Birmingham	3g
@@ -26,7 +25,6 @@ St. Bartholomew Cathedral|St. Bartholomew	3Bg
 St Bartholomew-by-the-Exchange	3g
 St. Bartholomew church in Baku	3g
 St. Bartholomew church in Czerwieńczyce	3g
-St. Bartholomew parish church with parish house and cemetery	3g
 St Bartholomew's Church|St Bartholomew's|St. Bartholomew's|St Bartholomews	1Bg
 St Bartholomew's Chapel, Oxford	3g
 St Bartholomew's Chapel, Rabat	3g
@@ -46,13 +44,10 @@ St Bartholomew's Church, Longnor	3g
 St Bartholomew's Church, Lostwithiel	3g
 St Bartholomew's Church, Lower Basildon	3g
 St. Bartholomew's Church, Mysore	3g
-St Bartholomew's Church, Newbiggin-by-the-Sea	3g
 St Bartholomew's Church, Sealand	3g
 St. Bartholomew's Church, Thurstaston	3g
 St Bartholomew's Church, Wilmslow	3g
 St. Bartholomew's Episcopal Church|St. Bartholomew's Episcopal	3Bg
-St. Bartholomew's Protestant Episcopal Church and Rectory	3g
-St. Bartholomew the Apostle Church, Kafr Kanna	3Bg
 Igreja de São Bartolomeu, o Grande|St Bartholomew-the-Great|São Bartolomeu, o Grande	3Bg
 St Bartholomew-the-Less	3Bg
 St. Basil of Ostrog Church, Preljina	3g
@@ -86,10 +81,8 @@ St. Bernard Church|St. Bernard	3Bg
 St. Bernard Cathedral, San Bernardo	3Bg
 St Bernard's Football Club|St. Bernard's F.C.|St. Bernard's	3t
 St. Bernard's Church|St. Bernard's	3g
-St. Bernard's School of Theology and Ministry	3U
 Cervejaria St. Bernardus|St. Bernardus Brewery	3M
 St. Bernhard	3g
-St. Bernhard church in Brandenburg a.d.Havel	3g
 St. Bernward	3g
 St. Bernward's Church, Hildesheim	3g
 St Berres' Church|St Berres'	3g
@@ -107,7 +100,7 @@ St Blane’s Chapel	3g
 St. Blasii	3g
 St. Blasius Church|St. Blasius	3g
 St. Blasius	3g
-St Blazey A.F.C.|St Blazey	3Ot
+St Blazey A.F.C.|St Blazey	3Otā
 St Bodil's Church|St Bodil's	3Bg
 St. Bonaventure University|St. Bonaventure	3U
 St. Bonaventure Cathedral, Cuautitlán	3Bg
@@ -150,7 +143,6 @@ St. Bridget's church ruins	3g
 St. Bridget's Church, Skenfrith	3g
 St Bridget's Church, West Kirby	3g
 St Bridget's Kirk, Dalgety Bay	3g
-St. Bridget's Roman Catholic Church Complex	3g
 St. Brigida	3g
 St Brigid's Church, Perth	3g
 St. Brigid's Church, Prince Edward Island|St. Brigid's Church, Prince Edward	3g
@@ -158,5 +150,5 @@ St Brigid's Roman Catholic Church|St Brigid's Roman Catholic	3g
 St Brothen's Church|St Brothen's	3g
 St Brynach's Church|St Brynach's	3g
 St. Burchardi	3g
-St. Buryan	3ce
+St. Buryan	3ceİ
 St Buryan's Church|St Buryan's	3g

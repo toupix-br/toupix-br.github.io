@@ -29,10 +29,10 @@ Rio Velikaya|Velikaya	2r
 Rio Vendeia|Vendée|Vendeia	2r
 Rio Ventuari|Ventuari River|Ventuari	2r
 Rio Verdão|Verdão River	3R
-Rio Verde|Verde River	1nr
+Rio Verde|Verde River	1nrŜƇƒ
 Praia do Rio Verde|Praia da Juréia|Rio Verde|Juréia	3p
 Ilha do Rio Verde|Rio Verde	3I
-Río Verde Arriba	3c
+Río Verde Arriba	3cĦ
 Rio Verde de Mato Grosso	3c
 Rio Verde Esporte Clube|Verde Esporte Clube	3bt
 Rio Verde Pequeno|Verde Pequeno River|Verde Pequeno	3R
@@ -50,8 +50,8 @@ Rio Vet|Vet River	3r
 Rio Vez|Vez River	3r
 Rio Vézère|Vézère	2r
 Rio Viaur|Viaur	2r
-Río Viejo	3cs
-Río Viejo Primera Sección	3cn
+Río Viejo	3csğ
+Río Viejo Primera Sección	3cnŜ
 Río Viejo San Camilo National Park|Río Viejo San Camilo	3BP
 Rio Vienne|Vienne	2r
 Rio Vilaine|Vilaine	1r
@@ -62,7 +62,7 @@ Rio Vire|Vire	2r
 Rio Vis	3r
 Rio Vishera|Vishera	2r
 Rio Vista Bridge|Vista Bridge|Rio Vista	3o
-Rio Vista	3cn
+Rio Vista	3cnƇƓ
 Rio Vístula|Vistula	1r
 Rio Vitim|Vitim	1r
 Rio Vitorino|Vitorino River|Vitorino	3R

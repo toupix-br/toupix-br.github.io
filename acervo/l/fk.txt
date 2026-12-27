@@ -734,7 +734,6 @@ FK Železnik|Železnik	3Ot
 FK Željezničar Banja Luka|Željezničar Banja Luka	3Ot
 FK Željezničar Doboj|Željezničar Doboj	3Ot
 FK Željezničar Sarajevo|Željezničar Sarajevo	1O
-FK Željezničar Sarajevo in European football|Željezničar Sarajevo in European football	3Ot
 FK Zemljoradnik Trnjane|Zemljoradnik Trnjane	3Ot
 Zemun Belgrado|FK Zemun|Zemun	2Ot
 FK Zenit Leningrad|Zenit Leningrad	3t

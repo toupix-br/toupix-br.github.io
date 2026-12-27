@@ -1,77 +1,84 @@
-SD Almazán	3Ot
-SD Amorebieta	2Ot
-SD Atlético Albericia	3Ot
-SD Balmaseda FC|SD Balmaseda	3Ot
-SD Barreda Balompié	3Ot
-SD Beasain	3Ot
-SD Becerreá	3Ot
-SD Begoña	3Ot
-SD Borja	3Ot
+SD Almazán	3Otă
+SD Amorebieta	2Otă
+SD Atlético Albericia	3Otă
+SD Atlético Camocha	3ă
+SD Balmaseda FC|SD Balmaseda	3Otă
+SD Barreda Balompié	3Otă
+SD Beasain	3Otă
+SD Becerreá	3Otă
+SD Begoña	3Otă
+SD Borja	3Otă
 SD Bountiful	3N
 ŠD Brezje	3Ot
-SD Buelna	3Ot
-Centro Ítalo Fútbol Club|SD Centro Italo Venezolano	3t
-SD Ceuta	3Ot
-SDC Galicia Mugardos	3Ot
-SD Chantada	3Ot
-SD Ciudad de Santiago	3Ot
-SD Colloto	3Ot
-SDC Polvorín	3Ot
-SD Deusto	3Ot
-Sociedad Deportiva Eibar|SD Eibar	1O
-SD Eibar B	3Ot
-SD Eibar Urko	3Ot
-SD Ejea	3Ot
-SD Erandio Club	3Ot
+SD Buelna	3Otă
+Centro Ítalo Fútbol Club|SD Centro Italo Venezolano	3tĀ
+SD Ceuta	3Otă
+SDC Galicia Mugardos	3Otă
+SD Chantada	3Otă
+SD Ciudad de Santiago	3Otă
+SD Colloto	3Otă
+SD Compostela B	3ă
+SDC Polvorín	3Otă
+SDC Teixeiro	3ă
+SD Deusto	3Otă
+Sociedad Deportiva Eibar|SD Eibar	1Oă
+SD Eibar B	3Otă
+SD Eibar Urko	3Otă
+SD Ejea	3Otă
+SD Erandio Club	3Otă
 Sderot Cinematheque	3u
 Sderzhanny	3N
 S.D. Erzya Museum House	3Bu
-SD Fisterra	3Ot
-SD Formentera	3Ot
-SD Gama	3Ot
+SD Fisterra	3Otă
+SD Formentera	3Otă
+SD Gama	3Otă
 SDH Institute	3U
-SD Huesca B	3Ot
-SD Hullera Vasco-Leonesa	3Ot
-SD Ibiza	3Ot
+SD Huesca B	3Otă
+SD Hullera Vasco-Leonesa	3Otă
+SD Ibiza	3Otă
 S. Dillon Ripley Center	3Bu
-SD Indautxu	3Ot
-SD Juvenil	3Ot
-SD Lagunak	3Ot
-SD Laredo	3Ot
-SD Leioa	3Ot
-SD Lemona	2Ot
-SD Lenense	3Ot
-SD Logroñés	2Ot
+SD Indautxu	3Otă
+SD Juvenil	3Otă
+SD Lagunak	3Otă
+SD Laredo	3Otă
+SD Leioa	3Otă
+SD Lemona	2Otă
+SD Lenense	3Otă
+SD Logroñés	2Otă
 SD Lovćen Cetinje	3t
-SD Melilla	3Ot
+SD Melilla	3Otă
 SDMS Kepala Batas FC|SDMS Kepala Batas	3t
-SD Navarro CF	3Ot
-SD Negreira	3Ot
+SD Navarro CF	3Otă
+SD Negreira	3Otă
 ŠD NK Križevci	3Ot
-SD Noja	3Ot
+SD Noja	3Otă
 SD Northern River|SD Northern	3N
 Nogometno Društvo Mura 05|ŠD NŠ Mura 05|ND Mura 05	2O
 SDO Bussum	3t
 Sdoos Club	3t
-SD Órdenes	3Ot
-SD O Val	3Ot
-SD Oyonesa	3Ot
+SD Órdenes	3Otă
+SD O Val	3Otă
+SD Oyonesa	3Otă
 S.D. Panamá Oeste|Sociedad Deportiva Panamá Oeste	3t
-SD Ponferradina B	3Ot
-Sociedad Deportivo Quito|S.D. Quito	2t
-SD Reocín	3Ot
-SD Retuerto Sport	3Ot
-SD Salvatierra	3Ot
-SD San Pedro	3Ot
-SD Sarriana	3Ot
-SD Sofán	3Ot
-SD Sporting Sada	3Ot
-SD Tarazona	3Ot
-SD Tenisca	3Ot
-SD Textil Escudo	3Ot
-SD Torina	3Ot
+SD Ponferradina B	3Otă
+SD Portmany	3ă
+Sociedad Deportivo Quito|S.D. Quito	2tĀ
+SD Reocín	3Otă
+SD Retuerto Sport	3Otă
+SDR San Lázaro	3ă
+SD Salvatierra	3Otă
+SD San Pedro	3Otă
+SD Sarriana	3Otă
+SD Sofán	3Otă
+SD Sporting Sada	3Otă
+SD Tarazona	3Otă
+SD Tenisca	3Otă
+SD Textil Escudo	3Otă
+SD Torina	3Otă
 SDU Kolding	3U
-SD Unión Club	3Ot
+SD Unión Club	3Otă
 SDU University	3U
 SDV Barneveld	3t
 SD Victoria	3N
+SD Vilasantar	3ă
+SD Villaverde Norte	3ă

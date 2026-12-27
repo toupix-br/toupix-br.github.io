@@ -49,7 +49,7 @@ Mount Carlisle|Carlisle	2mv
 Mount Carmel National Park|Carmel National Park|Mount Carmel	3BP
 Mount Carmel University|Carmel University|Mount Carmel	3U
 Mount Carmel Church|Carmel Church|Mount Carmel	3g
-Mount Carmel	2cn
+Mount Carmel	2cnƇƛƬƯƱ
 Mount Carmer|Carmer	3m
 Mount Carnarvon|Carnarvon	3m
 Mount Carnes|Carnes	3m
@@ -59,7 +59,7 @@ Mount Carr|Carr	3m
 Mount Carrara|Carrara	3m
 Mount Carrie|Carrie	3m
 Mount Carrigain|Carrigain	3m
-Mount Carroll|Carroll	3cmn
+Mount Carroll|Carroll	3cmnƇƛ
 Mount Carse|Carse	3m
 Mount Carson|Carson	3m
 Mount Carter|Carter	3m
@@ -184,7 +184,7 @@ Mount Clarke|Clarke	3m
 Mount Clay|Clay	3m
 Mount Cleary|Cleary	3m
 Mount Clemenceau|Clemenceau	3m
-Mount Clemens	3cn
+Mount Clemens	3cnƇ
 Monte Cleveland|Mount Cleveland|Cleveland	2v
 Mount Cline|Cline	3m
 Mount Clitheroe|Clitheroe	3m
@@ -192,7 +192,7 @@ Mount Cloos|Cloos	3m
 Mount Clough|Clough	3m
 Mount Clunie National Park|Clunie National Park|Mount Clunie	3BP
 Mount Coates|Coates	3m
-Mount Cobb|Cobb	3cmn
+Mount Cobb|Cobb	3cmnƇƯ
 Mount Cobbler|Cobbler	3m
 Monte Cobetas|Mount Cobetas|Cobetas	3m
 Mount Cocks|Cocks	3m
@@ -204,7 +204,7 @@ Mount Colbert|Colbert	3m
 Mount Colburn|Colburn	3m
 Mount Colden|Colden	3m
 Mount Cole	3m
-Coleman|Mount Coleman	2cmn
+Coleman|Mount Coleman	2cmnƇƢƲ
 Mount Coleman|Coleman	3m
 Mount Coley|Coley	3m
 Mount Colin|Colin	3m
@@ -222,7 +222,7 @@ Mount Colzim|Colzim	3m
 Mount Coman|Coman	3m
 Mount Combs|Combs	3m
 Mount Comercocha|Comercocha	3m
-Mount Compass	3c
+Mount Compass	3cċ
 Mount Confederation|Confederation	3m
 Monte Conner|Mount Conner|Conner	3m
 Monte Conness|Mount Conness|Conness	3m
@@ -234,7 +234,7 @@ Mount Conway|Conway	3m
 Mount Cook National Park|Cook National Park|Mount Cook	3BP
 Mount Cooke|Cooke	3m
 Mount Coolum National Park|Coolum National Park|Mount Coolum	3BP
-Mount Coolum	3c
+Mount Coolum	3cċ
 Mount Coonowrin|Coonowrin	3m
 Mount Cooper|Cooper	2m
 Mount Cooroora|Cooroora	3m

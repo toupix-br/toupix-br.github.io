@@ -13,7 +13,7 @@ USS Abraham Lincoln|Abraham Lincoln	2N
 USS Absaroka|Absaroka	3N
 USS Absecon|Absecon	3N
 USS Absegami|Absegami	3N
-Ussac	3ce
+Ussac	3ceĮ
 USS Accokeek|Accokeek	3N
 USS LST-710|USS Accomac|LST-710|Accomac	3N
 USS Achelous|Achelous	3N
@@ -107,7 +107,7 @@ USS Aldebaran|Aldebaran	3N
 USS Alden|Alden	3N
 USS Alderamin|Alderamin	3N
 USS Alecto|Alecto	3N
-U.S. Salernitana 1919	1Ot
+U.S. Salernitana 1919	1OtĂ
 USS Alert|Alert	2N
 USS Alexander Hamilton|Alexander Hamilton	3N
 USS Alexander J. Luke|Alexander J. Luke	3N
@@ -171,7 +171,7 @@ USS Amphion|Amphion	3N
 USS Amphitrite|Amphitrite	3N
 USS Amsterdam|Amsterdam	3N
 USS LST-489|USS Amycus|LST-489|Amycus	3N
-Ussana	3ce
+Ussana	3ceł
 USS Anacapa|Anacapa	3N
 USS Anacostia|Anacostia	3N
 USS Anado|Anado	3N
@@ -214,7 +214,7 @@ USS Aquarius|Aquarius	3N
 USS Aquila|Aquila	3N
 USS Ara	3N
 USS Arabia	3N
-Ussaramanna	3ce
+Ussaramanna	3ceł
 USS Aramis|Aramis	3N
 USS Araner|Araner	3N
 USS Arapaho|Arapaho	3N
@@ -278,9 +278,9 @@ USS Askari|Askari	3N
 USS Asp	3N
 USS Asphalt|Asphalt	3N
 USS Aspro|Aspro	3N
-Ussassai	3ce
-Unione Sportiva Sassuolo Calcio|US Sassuolo Calcio	1O
-U.S. Sassuolo Calcio Primavera	3Ot
+Ussassai	3ceł
+Unione Sportiva Sassuolo Calcio|US Sassuolo Calcio	1OĂ
+U.S. Sassuolo Calcio Primavera	3OtĂ
 USS Aster|Aster	3N
 USS Asterion|Asterion	3N
 USS Astoria|Astoria	2N

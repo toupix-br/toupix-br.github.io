@@ -20,13 +20,13 @@ Rio Salaqui|Salaquí River|Salaqui	3r
 Rio Salas|Salas River, Galiza|Salas	3r
 Rio Salcacovite|Tsaghkahovit|Salcacovite	3r
 Rio Salgir|Salhyr|Salgir	2r
-Rio Saliceto	3ce
+Rio Saliceto	3ceł
 Rio Salinas|Salinas River|Salinas	2Rr
 Rio Salitre|Salitre River	3R
 Rio Salleron|Salleron	3r
 Rio Salmon|Salmon River|Salmon	2r
 Rio Salor|Salor River|Salor	3r
-Rio Salso-Case Bernardi	3ce
+Rio Salso-Case Bernardi	3ceł
 Rio Salvador|Salvador River	3R
 Rio Salween|Salween River|Salween	1r
 Rio Salzach|Salzach	1r
@@ -50,7 +50,7 @@ Rio Sanhauá|Sanhauá River|Sanhauá	3R
 Rio San Joaquin|San Joaquin River|San Joaquin	2r
 Rio San Jorge|San Jorge River|San Jorge	2r
 Rio San José|San José River|San José	3r
-Rio San Juan|San Juan|San Juan River	2cr
+Rio San Juan|San Juan|San Juan River	2crĦ
 San Juan River|San Juan|Rio San Juan	1r
 Río San Juan de la Posesión	3r
 Rio Sankarani|Sankarani River|Sankarani	2r
@@ -136,10 +136,10 @@ Rio Schwentine|Schwentine	2r
 Rio Sebeș|Sebeș River|Sebeș	3r
 Rio Secchia|Secchia	2r
 Rio Seco	3r
-Río Seco 2da. Sección (Santiaguito)	3cn
-Río Seco Puente de Doria	3cn
+Río Seco 2da. Sección (Santiaguito)	3cnŜ
+Río Seco Puente de Doria	3cnŜ
 Rio Segre|Segre	2r
-Río Segundo	3cs
+Río Segundo	3csĉĠ
 Rio Segura|Segura	1r
 Rio Seille|Seille	2r
 Rio Seim|Seym|Seim	1r
@@ -160,7 +160,7 @@ Rio Séqua|Gilão River|Séqua|Gilão	3r
 Rio Sequillo|Sequillo	3r
 Riosequillo Reservoir	3L
 Rio Serchio|Serchio	2r
-Rio Sereno|Sereno River	3Rc
+Rio Sereno|Sereno River	3RcŨ
 Rio Sergipe|Sergipe River|Sergipe	3R
 Rio Serra Negra|Serra Negra River|Serra Negra	3R
 Rio Severn|River Severn|Severn	1r
@@ -255,7 +255,7 @@ Rio Subaúma|Subaúma	3R
 Parque Nacional do rio subterrâneo de Puerto Princesa|Puerto Princesa Subterranean River National Park|rio subterrâneo de Puerto Princesa|Puerto Princesa Subterranean River	1BP
 Rio Suceava|Suceava River|Suceava	2r
 Rio Suchiate|Suchiate River|Suchiate	2r
-Riosucio	3cs
+Riosucio	3csğ
 Rio Sucuru|Sucuru River|Sucuru	3R
 Rio Suippe|Suippe	3r
 Rio Suir|Suir	2r

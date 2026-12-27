@@ -86,7 +86,6 @@ Mount Saunders|Saunders	3m
 Mount Saw	3m
 Mount Sazae|Sazae	3m
 Mounts Badondo	3m
-Mounts Banahaw–San Cristobal Protected Landscape	3P
 NRP Vasco da Gama|HMS Mounts Bay|Mounts Bay	2N
 Mount Scabby|Scabby	3m
 Mount Scenery|Scenery	2v
@@ -185,7 +184,7 @@ Mount Shaoshi|Shaoshi	3m
 Mount Shari|Shari	2mv
 Mount Shark|Shark	3m
 Mount Sharp|Sharp	3m
-Mount Shasta	3cn
+Mount Shasta	3cnƇƓ
 Mount Shattuck|Shattuck	3m
 Mount Shaul|Shaul	3m
 Mount Shavano|Shavano	3m
@@ -295,7 +294,7 @@ Mount Simon|Simon	3m
 Mount Simpson|Simpson	3m
 Mount Simsarian|Simsarian	3m
 Monte Sinabung|Mount Sinabung|Sinabung	1mv
-Mount Sinai	3cn
+Mount Sinai	3cnƇƫ
 Mount Sinai Holy Church of America|Sinai Holy Church of America	3g
 Mount Sin Bishar|Sin Bishar	3m
 Monte Sundoro|Mount Sindoro|Sundoro|Sindoro	2mv
@@ -375,7 +374,7 @@ Mount Soond|Soond	3m
 Mount Sopris|Sopris	3m
 Mount Soranuma|Soranuma	3m
 Mount Sorell|Sorell	3m
-Mountsorrel	3ce
+Mountsorrel	3ceİ
 Mountsorrel Railway	3u
 Mount Sotetsu|Sotetsu	3m
 Mount Soucek|Soucek	3m
@@ -386,7 +385,6 @@ Mount Southern|Southern	3m
 Mount Southwick|Southwick	3m
 Mount Soza|Soza	3m
 Mount Spaaman|Spaaman	3m
-Mounts Palay-Palay–Mataas-na-Gulod Protected Landscape	3m
 Mount Spann|Spann	3m
 Mount Sparrowhawk|Sparrowhawk	3m
 Mount Spatz|Spatz	3m
@@ -438,7 +436,7 @@ Mount Stephen|Stephen	3m
 Mount Stephens|Stephens	3m
 Monte Stephenson|Mount Stephenson|Stephenson	3m
 Mount Stephenson|Stephenson	3m
-Mount Sterling|Sterling	2cmn
+Mount Sterling|Sterling	2cmnƇƛƞƬ
 Mount Sterling Methodist Church|Sterling Methodist Church|Mount Sterling Methodist	3g
 Mount Stevens	3m
 Mount Stevenson|Stevenson	3m

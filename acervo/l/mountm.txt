@@ -7,7 +7,7 @@ Mount Macbain|Macbain	3m
 Mount Macdonald|Macdonald	3m
 Mount Macduff|Macduff	3m
 Mount Mace|Mace	3m
-Mount Macedon|Macedon	3cm
+Mount Macedon|Macedon	3cmċ
 Mount Macelwane|Macelwane	3m
 Mount Macey|Macey	3m
 Mount MacFarlane|MacFarlane	3m
@@ -111,8 +111,8 @@ Mount Maria, Malaysia|Maria, Malaysia	3mv
 Mount Marilyn|Marilyn	3m
 Montanhas Mariveles|Mount Mariveles|Mariveles	3m
 Mount Markab|Markab	3m
-Markham|Mount Markham	2m
-Marks|Mount Marks	2Mcemn
+Markham|Mount Markham	2mƇƛƲ
+Marks|Mount Marks	2McemnŲƇƥ
 Mount Marlay|Marlay	3m
 Mount Maroon|Maroon	3m
 Mount Maropea|Maropea	3m
@@ -211,7 +211,7 @@ Mount McKay|McKay	3m
 Mount McKelvey|McKelvey	3m
 Mount McKelvie|McKelvie	3m
 Mount McKenny|McKenny	3m
-McKenzie|Mount McKenzie	3cmn
+McKenzie|Mount McKenzie	3cmnƇƱ
 Mount McKeown|McKeown	3m
 Mount McKercher|McKercher	3m
 Mount McKerrow|McKerrow	3m
@@ -247,9 +247,9 @@ Mount Mekunnai|Mekunnai	3mv
 Mount Melania|Melania	3m
 Monte Melbourne|Mount Melbourne|Melbourne	2m
 Mount Mellenthin|Mellenthin	3m
-Mountmellick	3ce
+Mountmellick	3ceĽ
 Mount Melton|Melton	3m
-Mount Melville	3c
+Mount Melville	3cċ
 Mount Memuro|Memuro	3m
 Mount Mende|Mende	3m
 Mount Mendel|Mendel	3m
@@ -321,7 +321,7 @@ Mount Misery|Misery	3m
 Mount Mishodaghi|Mishodaghi	3m
 Mount Mishōtai|Mishōtai	3m
 Mount Mitake|Mitake	2m
-Mitchell|Mount Mitchell	2cmn
+Mitchell|Mount Mitchell	2cmnċƇƛƜƧ
 Mount Mitchell Museum|Mitchell Museum|Mount Mitchell	3u
 Monte Mitrídates|Mount Mithridat|Mitrídates|Mithridat	3m
 Mount Mithridat|Mithridat	3m
@@ -378,7 +378,7 @@ Mount Morappu|Morappu	3m
 Mount Morden Long|Morden Long	3m
 Mount Moresby|Moresby	3m
 Mount Morfee|Morfee	3m
-Mount Morgan|Morgan	2cm
+Mount Morgan|Morgan	2cmċ
 Mount Mori|Mori	3m
 Mount Moriah|Moriah	3m
 Mount Moriarty|Moriarty	3m
@@ -390,7 +390,7 @@ Morning|Mount Morning	2m
 Mount Moroni|Moroni	3m
 Mount Morosuke|Morosuke	3m
 Monte Moroto|Mount Moroto|Moroto	2m
-Mount Morris|Morris	2cmn
+Mount Morris|Morris	2cmnƇƛƢƫƶ
 Mount Morrison|Morrison	2m
 Mount Morrumbala|Morrumbala	3m
 Mount Morse	3m

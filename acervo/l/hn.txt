@@ -1,13 +1,13 @@
-Hnaberd	3ac
+Hnaberd	3acć
 HNA Building	3ABT
 Mount Hnatasya|Hnatasya	3m
 Hnatowe Berdo	3m
 Hnědý vrch	3Tm
 Hněvín Castle|Hněvín	3BTk
 Hněvín	3m
-Hněvošice	3ce
-Hněvotín	3ce
-Hnidyn	3ce
+Hněvošice	3ceģ
+Hněvotín	3ceģ
+Hnidyn	3ceƅ
 Hnilec	2r
 Hnilica	3r
 Hnilická Kýčera	3m
@@ -99,7 +99,6 @@ HNLMS K IV	3N
 HNLMS Koning der Nederlanden	3N
 HNLMS Koningin Emma der Nederlanden	3N
 HNLMS Koningin Regentes	3N
-HNLMS Koningin Wilhelmina der Nederlanden	3N
 HNLMS Kortenaer	3N
 HNLMS K VII	3N
 HNLMS K VIII	3N
@@ -194,7 +193,7 @@ HNLMS Zwaardvis	3N
 HNLMS Zwaardvisch	3N
 HNMLS Evertsen	3N
 HNMS Marsdiep	3N
-Hnojník	3ce
+Hnojník	3ceģ
 HNoMS Æger	3N
 HNoMS B-1	3N
 HNoMS B-2	3N
@@ -261,7 +260,7 @@ HNoMS Utvær	3N
 HNoMS Valkyrien	3N
 HNoMS Viking	3N
 Norge|HNoMY Norge	3N
-Hınıs	3ac
+Hınıs	3acƃ
 HNŠK Moslavina	3Ot
 H.N. Werkmanbrug	3o
 Hnyla	3r

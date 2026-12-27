@@ -1,27 +1,27 @@
 Ner	2r
 Nera	2ir
 Nera River|Nera|Néra	2r
-Nérac	3ce
+Nérac	3ceĮ
 Neradje Mosque	3Bg
 Nera Kalymnou	3i
-Neral	3ac
+Neral	3acĿ
 Nerandzis-Aivazis Mansion	3u
 Nerang River|Nerang	3r
 Nerang National Park|Nerang	3BP
 Néran tower	3BT
-Nerašte	3ce
+Nerašte	3ceŖ
 Neratovice	3ce
 FK Neratovice-Byškovice|Neratovice-Byškovice	3Ot
 Neratzia	3Bk
-Nerău	3ce
+Nerău	3ceŰ
 Nercha	2r
-Nerchau	3ce
+Nerchau	3ceĤ
 Nercheyyu	3r
-Nerchinsk	3ce
-Nerchinskiy Zavod	3ce
+Nerchinsk	3ceŲ
+Nerchinskiy Zavod	3ceŲ
 Nerchuga	3r
 Nerchugan	3r
-Nercillac	3ce
+Nercillac	3ceĮ
 Igreja de Nercón|Church of Nercón|Nercón	3Bg
 Nerda	3r
 Nerds	3M
@@ -33,17 +33,17 @@ Nereg	3r
 Nereide|RN Nereide	2N
 HMS Nereide|Nereide	3N
 Nereidum Montes	3m
-Nereju	3ce
-Nereju Mic	3ce
-Nerekhta	2cer
-Neresheim	3ce
+Nereju	3ceŰ
+Nereju Mic	3ceŰ
+Nerekhta	2cerŲ
+Neresheim	3ceĤ
 Nereśl	3r
 Neresnica	3r
-Neresnytsya	3ce
+Neresnytsya	3ceƅ
 Nerestovka	3r
-Nereta	2cer
+Nereta	2cerő
 Nereth tower	3T
-Nereto	3ce
+Nereto	3ceł
 Rio Neretva|Neretva	1r
 NK Neretva|Neretva	3Ot
 NK Neretvanac Opuzen|Neretvanac Opuzen	3Ot
@@ -52,7 +52,7 @@ USS Nereus|Nereus	2N
 Nereus	3N
 HMAS Nereus|Nereus	3N
 Nerezhda	3r
-Nerežišće	3ce
+Nerežišće	3ceĹ
 Nerezma	3r
 Nerf	2M
 Nerga	3r
@@ -66,22 +66,22 @@ Nerima Shakujiikoen Furusato Museum|Nerima Shakujiikoen Furusato	3u
 Nërimigl'	3r
 Nërimkotymigl'	3r
 Nerimyu	3r
-Neringa	3ce
+Neringa	3ceŐ
 Neris	1r
 Neriska	3r
-Néris-les-Bains	3ce
+Néris-les-Bains	3ceĮ
 SS Nerissa|Nerissa	3N
 FK Neris Vilnius|Neris Vilnius	3t
-Nerito	3ce
+Nerito	3ceł
 Neritsa	3r
 Né River|Né	3r
-Nerja	3ce
+Nerja	3ceī
 USS Nerka|Nerka	3N
 Lake Nerka|Nerka	3L
 Nerkayu	3r
-Nerk’in Getashen	3ac
+Nerk’in Getashen	3acć
 Nerkoonjärvi	3L
-Nerl	2cer
+Nerl	2cerŲ
 Nerlandsøy Bridge|Nerlandsøy	3Bo
 Nerlandsøya	3i
 Nerleyka	3r
@@ -92,13 +92,13 @@ NEROCA FC|NEROCA	3t
 Nerocha	3r
 Nerodimka	2mr
 Nero Island	3i
-Nerokoúros	3ce
-Nerola	3ce
+Nerokoúros	3ceĵ
+Nerola	3ceł
 Nerolavayakha	3r
 Neromka	3r
 Neromoyakha	3r
 Néron	3m
-Nérondes	3ce
+Nérondes	3ceĮ
 Monte Nerone|Nerone	3m
 Ponte Neroniana|Pons Neronianus|Neroniana	3Bo
 Neroparovy	3r
@@ -113,29 +113,29 @@ Nerpa	2Nir
 Nerpichy	3i
 Nerpichye Lake|Nerpichye	2L
 Nerpichye	3L
-Nerpio	3ce
+Nerpio	3ceī
 Nerp'ya	3r
-Nersac	3ce
+Nersac	3ceĮ
 Nersho	3r
-Nersingen	3ce
+Nersingen	3ceĤ
 Nerskaya	2r
 Nerskogen Chapel	3Bg
 Nersma	3r
 Nertseta	3r
-Nerubayske	3ce
+Nerubayske	3ceƅ
 Neruch	3r
 Nerusaveyyakha	3r
 Nerushai	3r
-Nerushay	3ce
+Nerushay	3ceƅ
 Nerussa	2r
 Neruta	3r
 Nerutavozh	3r
 Nerutayakha	3r
 Neru-Yu	3r
-Nerva	3cei
-Nervesa della Battaglia	3ce
+Nerva	3ceiī
+Nervesa della Battaglia	3ceł
 Nervia	3r
-Nerviano	3ce
+Nerviano	3ceł
 Rio Nervión|Nervión	2r
 Nervión Waterfall	3BC
 Nervi Viaduct	3o
@@ -143,4 +143,4 @@ Nerya	3r
 Nerys	3r
 Ner-Yu	3r
 Neryuga	3r
-Neryungri	3ce
+Neryungri	3ceŲ

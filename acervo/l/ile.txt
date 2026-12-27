@@ -7,8 +7,8 @@ Lac Île-à-la-Crosse|Île-à-la-Crosse	3L
 Parque Nacional de Ile-Alatau|Ile-Alatau National Park|Ile-Alatau	2BP
 Île Altazin|Altazin	3i
 Amesterdão|Île Amsterdam|Amsterdam	1mv
-Ileana	3ce
-Ileanda	3ce
+Ileana	3ceŰ
+Ileanda	3ceŰ
 Île Anselme-Fay|Anselme-Fay	3i
 Île à Pinard|à Pinard	3i
 île Ar-Morbic|Ar-Morbic	3i
@@ -152,7 +152,7 @@ Ilha de Nantes|île de Nantes|Nantes	3i
 Île de Saint-Cado|Saint-Cado	3i
 Ile de Sainte Piastre	3i
 Ile des Cendres	3m
-Ile des Chênes	3cn
+Ile des Chênes	3cnĖ
 Île des Cygnes|Cygnes	3i
 Île-de-Sein|Sein	2Ni
 île des Embiez|Embiez	3i
@@ -236,7 +236,7 @@ Ile Esumba	3i
 Île Iluric|Iluric	3i
 île Jarre|Jarre	3i
 Ilha de Jesus|Île Jésus|Jesus	2i
-Ilek	2cer
+Ilek	2cerŲ
 Île Kanty|Kanty	3i
 Ilekhova	3r
 Ileksa	3r
@@ -258,15 +258,15 @@ Ile Marc	3i
 île Maudez|Maudez	3i
 Ile Maudite	3i
 Ilemba Island|Ilemba	3i
-Ilembo	3cf
-Ilembula	3cf
+Ilembo	3cfƄ
+Ilembula	3cfƄ
 île Melon|Melon	3i
 Île Melville|Melville	3i
 île Milliau|Milliau	3i
 Île Mintunikus Misaupinanuch|Mintunikus Misaupinanuch	3i
 Ilemka	3r
 Ilemnia Waterfall	3C
-Ilemona	3cf
+Ilemona	3cfš
 Île Morris|Morris	3i
 île Morville|Morville	3i
 île Moukmouk|Moukmouk	3i
@@ -276,8 +276,8 @@ Ilenka	2r
 Ile Nkasa	3i
 Île Notre-Dame|Notre-Dame	3i
 Île Nukuaéta|Nukuaéta	3i
-Ile-Ogbo	3cf
-Ile-Oluji	3cf
+Ile-Ogbo	3cfš
+Ile-Oluji	3cfš
 Île Ouen|Ouen	3i
 Île Ozac'h|Ozac'h	3i
 Ile Parasol	3i
@@ -305,7 +305,7 @@ Ilha Rousseau|Île Rousseau|Rousseau	3i
 Île Rouzic|Rouzic	3i
 Île Royale|Royale	3i
 Lac des Îles|Îles	3L
-Iles	3crs
+Iles	3crsğ
 Ilesa	3cf
 île Saint-Aubin|Saint-Aubin	3i
 Île Saint-Bernard|Saint-Bernard	3i
@@ -388,5 +388,5 @@ Ile Warramous Island|Ile Warramous	3i
 HMS Ilex|Ilex	3N
 Île Yandé|Yandé	3i
 Île Yeye|Yeye	3i
-Ileza	3cer
+Ileza	3cerŲ
 Ilezem	3r

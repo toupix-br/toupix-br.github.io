@@ -3,32 +3,32 @@ Rio Pari|Pari River|Pari	3R
 Paria River|Paria	3r
 Pariacaca	3m
 Pariaguán	3cs
-Pariaman	3ac
-Parian Dakula	3ac
-Pariang	3cf
+Pariaman	3acļ
+Parian Dakula	3acŪ
+Pariang	3cfź
 Pariauccro	3m
 Ilha Paricá|Paricá	3I
 Paricarana River|Paricarana	3R
 Pari Chata	3m
-Pārīchha	3ac
-Parīchhatgarh	3ac
-Parícuaro	3cn
+Pārīchha	3acĿ
+Parīchhatgarh	3acĿ
+Parícuaro	3cnŜ
 USS Paricutin|Paricutin	3N
 Parideio Drosias	3Ot
-Parigi	3ac
-Parigné	3ce
-Parigné-le-Pôlin	3ce
-Parigny	3ce
+Parigi	3acļ
+Parigné	3ceĮ
+Parigné-le-Pôlin	3ceĮ
+Parigny	3ceĮ
 Igreja da Parigoritissa|Church of the Parigoritissa|Parigoritissa	3Bg
 Lake Parika|Parika	3L
 Parika	3cs
 Parikhunetov	3r
 Parikkala Church|Parikkala	3g
-Parikkala	3ce
+Parikkala	3ceĭ
 Parikkala Sculpture Park	3Bu
 Parikunda waterfall	3BC
 Parikvasshor	3r
-Parilla	3cn
+Parilla	3cnŜ
 Parilova	3r
 Parim Bridge|Parim	3o
 Parima River|Parima	3R
@@ -39,22 +39,22 @@ Parina	3r
 Lake Parinacochas|Parinacochas	3L
 Vulcão Parinacota|Parinacota	2v
 Lake Parinacota|Parinacota	3L
-Parinari	3cs
-Parincea	3ce
+Parinari	3csũ
+Parincea	3ceŰ
 Paringa River|Paringa	3r
 Lake Paringa|Paringa	3L
 Paringa Bridge|Paringa	3Bo
-Paringao	3ac
-Paringin	3ac
+Paringao	3acŪ
+Paringin	3acļ
 FC Pari NN-2 Nizhny Novgorod|Pari NN-2 Nizhny Novgorod	3Ot
-Parioc Segundo	3ac
-Parion	3ac
+Parioc Segundo	3acŪ
+Parion	3acŪ
 Paripiranga	3c
 Paripueira	3p
 Rio Pariquera-Açu|Pariquera-Açu River|Pariquera-Açu	3R
 Pariquera Açu	3c
 Paris FC|Paris	2O
-Paris	1MNn
+Paris	1MNnĖŨƇƑƚƛƞƤƱ
 Universidade Paris-Est-Créteil-Val-de-Marne|Paris 12 University|Paris-Est-Créteil-Val-de-Marne|Paris 12	2U
 Paris 13 Atletico	3Ot
 Universidade Paris 1 Panthéon-Sorbonne|University of Paris 1 Pantheon-Sorbonne|Paris 1 Panthéon-Sorbonne	1U
@@ -82,7 +82,6 @@ parish church Götzens	3g
 parish church Gutau	3g
 Parish Church Hirschbach	3g
 Parish church Hohenzell	3g
-Parish church in Allerheiligen im Mühlkreis	3g
 Parish church in Arbing	3g
 Parish Church in Bad Kreuzen	3g
 Parish Church in Dobiegniew	3g
@@ -91,7 +90,6 @@ Parish church in Katsdorf	3g
 Parish Church in Klam	3g
 Parish Church in Magyaróvár	3g
 Parish Church in Mauthausen	3g
-Parish Church in Mitterkirchen im Machland	3g
 Parish Church in Münzbach	3g
 Parish church in Naarn	3g
 Parish church in Pabneukirchen	3g
@@ -100,13 +98,9 @@ Parish Church in Pergkirchen	3g
 Parish church in Rechberg	3g
 Parish church in Ried in der Riedmark	3g
 Parish church in Sankt Georgen am Walde	3g
-Parish church in Sankt Marienkirchen an der Polsenz	3g
-Parish Church in Sankt Thomas am Blasenstein	3g
 Parish church in Saxen	3g
-Parish church in St. Georgen an der Gusen	3g
 Parish church in Windhaag bei Perg	3g
 Parish Church Lauffen	3g
-parish church Micheldorf in Upper Austria	3g
 Parish church Müllrose	3g
 Parish church Nemmersdorf	3g
 Parish Church of All Saints	3g
@@ -116,11 +110,7 @@ Parish Church of Holy Trinity	3g
 Parish Church of Laussa	3g
 parish church of Monasterio de Hermo	3Bg
 Matriz de Caeté|Parish Church of Our Lady of Good Success	3g
-Parish Church of Our Lady of Graces, Żabbar	3Bg
-Parish Church of Our Lady of Mount Carmel	3Bg
-Parish Church of Our Lady of Mount Carmel, Fleur-de-Lys	3g
 Igreja de Nossa do Pilar e Santa Luzia|Parish Church of Our Lady of Pilar and Saint Lucy|Nossa do Pilar e Santa Luzia	3g
-Parish Church of Our Lady of Pompei, Marsaxlokk	3Bg
 Igreja de Nossa Senhora de Portillo|Parish Church of Our Lady of Portillo|Nossa Senhora de Portillo	3g
 Igreja Matriz de Nossa Senhora do Rosário|Parish Church of Our Lady of the Rosary|Matriz de Nossa Senhora do Rosário	3g
 Igreja Matriz de Nossa Senhora da Vitória|Parish Church of Our Lady of Victory|Matriz de Nossa Senhora da Vitória	3Bg
@@ -128,14 +118,10 @@ Igreja Matriz de Santo Antônio|Parish Church of Saint Antony|Matriz de Santo An
 Igreja Matriz de Paracatu|Parish Church of Saint Antony|Matriz de Paracatu	3g
 Parish Church of Saint Augustinus	3Bg
 Parish Church of Saint Helier	3g
-Parish church of Saint James, Ludmannsdorf	3g
-Parish Church of Saint John and Saint Ermolao	3g
 Parish Church of Saint Mary	3Bg
 Parish Church of Saint Mary in Bredolo|Pieve di Santa Maria in Bredolo	3g
 The Parish Church of Saint Peter	3g
-Parish church of Saints Ippolito and Cassiano	3g
 Parish church of San Biagio in Revecchia	3g
-Parish church of Santa Cristina Gherdëina	3g
 Igreja Matriz de Santiago do Iguape|Parish Church of Santiago, Iguape|Matriz de Santiago do Iguape	3g
 Igreja Matriz de Santo Antônio em Jacobina|Parish Church of Santo Antonio of Jacobina|Matriz de Santo Antônio em Jacobina	3g
 Parish Church of Sipbachzell	3g
@@ -148,8 +134,6 @@ Parish Church of St Catherine, Żurrieq	3Bg
 Parish Church of St Edward the Confessor	3g
 Parish church of Steinbach an der Steyr	3g
 Parish church of St. Gallus	3g
-Parish church of St. Gallus and Ulrich, Kißlegg	3g
-Parish Church of St. Gallus in Gallneukirche	3g
 Parish Church of St George	3g
 Parish Church of St. Gertraud in Ulten	3g
 The Parish Church of St James, Ashurst	3g
@@ -159,42 +143,25 @@ Parish Church of St. Leonard	3Bg
 The Parish Church of St Margaret	3g
 Parish Church of St. Margaret	3g
 Parish Church of St Mary	2g
-The Parish Church of St Mary and St Eanswythe	3g
 Parish Church of St Mary and St Giles	3g
 Parish Church of St Mary Magdalen	3g
 Parish Church of St Mary, Radcliffe	3g
-Parish Church of St Mary with St Peter, Oldham	3g
 Parish Church of St. Maurice	3T
-Parish Church of St Nicholas and St Faith	3g
 Parish Church of St Peter	3g
 Parish Church of St Peter and St Paul	3Bg
-The Parish Church of St Peter and St Paul	3g
 Parish Church of St Peter, Freshford	3g
-Parish Church of St Ricarius Or St Riquier	3g
-Parish Church of St. Stephen in Offenhausen	3g
 Parish Church of St Tanwg	3g
-Parish Church of the Annunciation, Balzan	3Bg
 Parish Church of the Assumption	3Bg
-Parish Church of the Assumption in Aistersheim	3g
-Parish Church of the Assumption of Mary, Żebbuġ, Gozo	3g
 Parish Church of the Assumption, Qrendi	3Bg
-Parish church of the Holy Cross in Pötting	3g
 Parish Church of the Holy Trinity	3g
-The Parish Church of the Holy Trinity, Bosham	3Bg
-Parish Church of the Immaculate Conception	3Bg
-Parish Church of the Immaculate Conception, Ħamrun	3Bg
-Parish Church of the Nativity of the Virgin Mary, Mellieħa	3Bg
 Parish Church of the Sacred Heart	3Bg
 Parish Church of Urtijëi	3Bg
-Parish Church of Waldhausen im Strudengau	3g
-Parish church of Weißkirchen an der Traun	3g
 Parish church of Zell am Moos	3g
 Parish Church Peter and Paul	3g
 Parish Church Pieve di Santa Maria	3g
 Parish church Riedberg	3g
 Parish Church Rohrbach	3g
 Parish Church Ruggell	3g
-Parish church Saint James, St. Jakob im Rosental	3g
 parish church Saint Michael	3g
 Parish church Saint-Nicholas Balzers	3g
 Igreja paroquial de Sankt Wolfgang im Salzkammergut|Parish church Saint Wolfgang|paroquial de Sankt Wolfgang im Salzkammergut	3Bgu
@@ -206,7 +173,6 @@ Parish church Triesenberg	3g
 parish church Vöcklamarkt	3g
 Parish Community Center Holy Ghost	3Bg
 Parish de São João Batista|Parish of San Juan Bautista	3g
-Parish of Jesús María and Our Lady of Mercy	3g
 Parish of Santa Clara	3g
 Parish of the Holy Sacrifice	3Bg
 SS Parisian|Parisian	3N
@@ -229,20 +195,20 @@ Universidade de Paris-Sorbonne|Paris-Sorbonne University - Paris IV|Paris-Sorbon
 Universidade Paris-Sorbonne-Abu-Dhabi|Paris-Sorbonne University Abu Dhabi|Paris-Sorbonne-Abu-Dhabi	3U
 Paris Star	3Ot
 Universidade Paris-Sul|University of Paris-Sud|Paris-Sul	2U
-Parista	3ac
+Parista	3acŪ
 Paristan Lake|Paristan	3L
 Paris Tribunal	3ABT
-Parita	3c
-Parit Buntar	3ac
+Parita	3cŨ
+Parit Buntar	3acŝ
 Pariti Island|Pariti	3i
-Paritilla	3c
-Parit Malintang	3ac
-Parit Raja	3ac
+Paritilla	3cŨ
+Parit Malintang	3acļ
+Parit Raja	3acŝ
 Parit Sulong Bridge|Parit Sulong	3o
 Pari Urqu	3m
 Pariwana	3m
 Pariwhakaoho River|Pariwhakaoho	3r
-Pariyāpuram	3ac
+Pariyāpuram	3acĿ
 Paríž River|Paríž	3r
-Parizh	3ce
+Parizh	3ceŲ
 Parizhskaya Kommuna	3N

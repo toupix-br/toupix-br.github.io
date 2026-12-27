@@ -16,7 +16,7 @@ M/S Ambal	3N
 MS American Monarch|American Monarch	3N
 MS Ana	3N
 MS Ancerville|Ancerville	3N
-Msanga	3cf
+Msanga	3cfƄ
 Msangazi River|Msangazi	3r
 MS Anna Marine|Anna Marine	3N
 MS Anne Line|Anne Line	3N
@@ -65,7 +65,7 @@ MS Bolmia|Bolmia	3N
 MS Bore|Bore	3Bu
 MS Borgestad|Borgestad	3N
 M/S Braheborg	3N
-Bremen|MS Bremen	2Nn
+Bremen|MS Bremen	2NnƇƗƜƬ
 MS Bremnes|Bremnes	3N
 MS Brilliance of the Seas|Brilliance of the Seas	2N
 M/S Capella	3N
@@ -165,7 +165,7 @@ MS Empress|Empress	3N
 MS Empress of Australia|Empress of Australia	3N
 MS Enchantment of the Seas|Enchantment of the Seas	3N
 M/S Enköping	3N
-Mšeno	3ce
+Mšeno	3ceģ
 MS Espeværekspressen|Espeværekspressen	3N
 MS Estelle|Estelle	3N
 MS Estonia|Estonia	2N
@@ -236,7 +236,7 @@ Msheireb Museums	3Bu
 MS Helliar|Helliar	3N
 Mshena	3r
 MS Herald of Free Enterprise|Herald of Free Enterprise	2N
-Mshinskaya	3ce
+Mshinskaya	3ceŲ
 MS Hordaland|Hordaland	3N
 Mshrali Bridge|Mshrali	3Bo
 Msida Saint-Joseph F.C.|Msida Saint-Joseph	3Ot
@@ -346,7 +346,7 @@ MS Orazio|Orazio	3N
 MS Oscar Wilde|Oscar Wilde	3N
 MS Östan|Östan	3N
 MS Östanvik|Östanvik	3N
-Msowero	3cf
+Msowero	3cfƄ
 MS Palatia|Palatia	3N
 MS Panagia Soumela|Panagia Soumela	3N
 MS Pascal Lota|Pascal Lota	3N
@@ -456,16 +456,16 @@ M/S Teaterskeppet	3N
 MS-Technologie-Arena	3E
 MS Teisten|Teisten	3N
 Mstěnice Castle|Mstěnice	3k
-Mstera	3ce
+Mstera	3ceŲ
 MS The World|The World	3N
 M.S. Thomas Bridge|M.S. Thomas	3o
 MS Thomson Spirit|Thomson Spirit	3N
 MS Thorbjørn|Thorbjørn	3N
-Mstikhino	3ce
+Mstikhino	3ceŲ
 Mstino	2L
 Mstinskiy bridge|Mstinskiy	3Bo
 Mstislav Rostropovich	3N
-Mstów	3ce
+Mstów	3ceŬ
 MS Toyvo Antikaynen|Toyvo Antikaynen	3N
 MS Translandia|Translandia	3N
 MS Transpet|Transpet	3N
@@ -473,7 +473,7 @@ M Street Bridge|M Street	3o
 MS Trelleborg|Trelleborg	3N
 MS Trollfjord|Trollfjord	3N
 MS Trondheimsfjord I|Trondheimsfjord I	3N
-Mstsislaw	3ce
+Mstsislaw	3ceĕ
 Mstyorka	3r
 MS Tyrhaug|Tyrhaug	3N
 MS Tyrving|Tyrving	3N
@@ -518,10 +518,10 @@ MS Winston Churchill|Winston Churchill	3N
 MS Wissenschaft|Wissenschaft	3N
 MS World Discoverer|World Discoverer	3N
 M/S Yxlan	3N
-Mszana	3cem
-Mszana Dolna	3ce
-Mszana Górna	3ce
+Mszana	3cemŬ
+Mszana Dolna	3ceŬ
+Mszana Górna	3ceŬ
 Mszanka	3r
-Mszczonów	3ce
+Mszczonów	3ceŬ
 MS Zenobia|Zenobia	3N
 MS Zhen Hua 33|Zhen Hua 33	3N

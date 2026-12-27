@@ -1,5 +1,5 @@
 EVA-316	3N
-Evadale	3cn
+Evadale	3cnƇƲ
 HMS Evadne|Evadne	3N
 Eva Enea	3k
 Evagoras Amiandos	3Ot
@@ -13,7 +13,7 @@ Evale FC|Evale	3t
 Evalga	3r
 Ilha Eva-Liv|Eva-Liv Island|Eva-Liv	2i
 Évançon	3r
-Evandale	3c
+Evandale	3cċ
 Evangel University|Evangel	3U
 Igreja do Evangelho Pleno|Yoido Full Gospel Church|Evangelho Pleno|Yoido Full Gospel	2Bg
 Evangelic church|Evangelic	3Bg
@@ -23,7 +23,6 @@ Catedral Evangélica de Sibiu|Sibiu Lutheran Cathedral|Evangélica de Sibiu|Sibi
 Evangelical church|Evangelical	1BTg
 Evangelical University|Evangelical	3U
 Evangelical A. C. Church|Evangelical A. C.|Evangelical a. c.|Evangelical A C	1Bg
-Evangelical A. C. Temple of the Holy Trinity	3g
 Evangelical Apostle Paul Church|Evangelical Apostle Paul	3g
 Evangelical-Augsburg Church in Kluczbork	3g
 Evangelical-Augsburg church in Maciejów	3g
@@ -35,7 +34,6 @@ Igreja Cristã Evangélica em Papua|Evangelical Christian Church in West Papua|C
 Evangelical Church (Bratislava	3g
 Evangelical Church Centre Kronsberg	3g
 Evangelical church from Bytom-Bobrek	3g
-Evangelical church from Obervorstadt, Brașov	3g
 Evangelical Church, Hărman	3g
 Evangelical church in Bučina	3g
 Evangelical church in Čáslav	3g
@@ -48,7 +46,6 @@ Evangelical church in Hranice	3g
 Evangelical church in Jędrzychów	3Bk
 Evangelical church in Kętrzyn	3g
 Evangelical church in Lidzbark	3g
-Evangelical church in Nové Město pod Smrkem	3g
 Evangelical church in Pančevo	3g
 Evangelical church in Prostřední Suchá	3g
 Evangelical church in Rusovce	3g
@@ -65,23 +62,19 @@ Evangelical church, Pezinok	3g
 Evangelical Church, Târgu Mureș	3g
 Evangelical Lutheran Church|Evangelical Lutheran	3g
 Evangelical Lutheran Church in Būtingė	3g
-Evangelical Lutheran Church in Juodkrantė	3g
 Evangelical Lutheran Church in Kalvarija	3g
 Evangelical Lutheran Church in Katyčiai	3g
 Evangelical Lutheran Church in Kaunas	3g
 Evangelical Lutheran Church in Kintai	3g
 Evangelical Lutheran Church in Kretinga	3g
-Evangelical Lutheran Church in Marijampolė	3g
 Evangelical Lutheran Church in Mažeikiai	3g
 Evangelical Lutheran Church in Pagėgiai	3g
 Evangelical Lutheran Church in Palanga	3g
 Evangelical Lutheran Church in Panevėžys	3g
 Evangelical Lutheran Church in Rukai	3g
 Evangelical Lutheran Church in Rusnė	3Bg
-Evangelical Lutheran Church in Sartininkai	3g
 Evangelical Lutheran Church in Saugos	3g
 Evangelical Lutheran Church in Šilutė	3Bg
-Evangelical Lutheran Church in Smalininkai	3g
 Evangelical Lutheran Church in Sudargas	3g
 Evangelical Lutheran Church in Tashkent	3Bg
 Evangelical Lutheran Church in Tauragė	3g
@@ -89,10 +82,6 @@ Evangelical Lutheran Church in Vanagai	3g
 Evangelical Lutheran Church in Verdainė	3g
 Evangelical Lutheran Church in Vilnius	3Bg
 Evangelical Lutheran Church in Virbalis	3g
-Evangelical-Lutheran Church of Budapest-Fasor	3Bg
-Evangelical Lutheran Church of Saint Katarina	3Bg
-Evangelical Lutheran Church of Saint Mary	3Bg
-Evangelical Lutheran Church of Saint Peter and Saint Paul	3g
 Igreja Evangélica Luterana de São Paulo|Evangelical Lutheran Church of São Paulo|Evangélica Luterana de São Paulo	3Bg
 Evangelical Lutheran Church of St. Peter	3g
 Evangelical Lutheran Church, Vilkyškiai	3g
@@ -106,7 +95,6 @@ Evangelical Reformed Church in Kėdainiai	3g
 Evangelical Reformed Church in Vilnius	3Bg
 evangelical-reformed parish church|evangelical-reformed parish	3g
 evangelical reformed Stadtkirche	3g
-The Evangelical Reformed St. Peter Church in Groothusen	3g
 Evangelical Theological Faculty	3U
 Evangelical United Brethren Church|Evangelical United Brethren	3g
 Catedral Evangelica Reformada|Evangelica Reformada	3g
@@ -115,15 +103,12 @@ Evangelic church in Fosowskie	3g
 Evangelic church in Kežmarok	3Bg
 Evangelic church in Nejdek	3g
 Evangelic church, Martin	3g
-Evangelic church of Saints Peter and Paul in Františkovy Lázně	3g
 Evangelička crkva	3g
 Evangelikų baptistų bažnyčia	3g
 Evangelisch-altreformierte Kirche	3g
 Evangelische Christuskirche	3g
 Evangelische Christuskirche Walsdorf	3g
-Evangelische Heilig-Kreuz-Kirche Augsburg	3g
 Evangelische Hochschule Darmstadt	3U
-Evangelische Hochschule für Kirchenmusik Tübingen	3U
 Evangelische Kirche|Evangelische Kirche Bommern|Evangelische Kirche Herbede	1g
 Evangelische Kirche Banfe	3g
 Evangelische Kirche Blankenstein	3g
@@ -152,7 +137,6 @@ Evangelische St.-Trinitatis-Kirche	3g
 Evangelische Universitätskirche Münster	3g
 Evangelisch-lutherische Kirche	3g
 Evangelisch-lutherische Marienkirche	3g
-Evangelisch-lutherische St. Peter und Paul	3g
 Evangelisch-Lutherse Kerk	3g
 Evangelisch-Lutherse kerk, Harlingen	3g
 Evangelisch-Lutherse kerk, Leeuwarden	3g
@@ -160,8 +144,7 @@ Evangelisch reformierte Kirche Iserlohn	3g
 Ilhéus Evangelistas|Evangelistas Islets	3i
 Evangelista Torricelli|RN Evangelista Torricelli	3N
 Evangelist Church in Bački Petrovac	3g
-Evangelisti-Rubino	3ce
-Evangelist-Lutheran Church of Christ the Saviour	3Bg
+Evangelisti-Rubino	3ceł
 Evangelistria church|Evangelistria	3g
 Evangelistria Church of Piraeus	3g
 Evangel Theological Seminary	3U
@@ -177,34 +160,33 @@ Evans Lake|Evans	3L
 Evans River|Evans	3r
 Evans Island|Evans	2i
 Mount Evans|Evans	3m
-Evans	2Mcn
-Evansburg	3cn
+Evans	2McnƇ
+Evansburg	3cnƇƯ
 Evans Butte	3m
-Evans City	3cn
-Evansdale	3cn
-Evans Head	3c
+Evans City	3cnƇƯ
+Evansdale	3cnƇƙ
+Evans Head	3cċ
 Evans Heights	3m
 Evans Memorial Chapel	3g
-Evanston	3cn
+Evanston	3cnƇ
 USS Evansville|Evansville	3N
-Evansville	2cn
-Evansville Museum of Arts, History and Science	3u
+Evansville	2cnƇƶ
 Evans & Williams A.F.C.|Evans & Williams	3Ot
 Mount Evan-Thomas|Evan-Thomas	3m
-Evanton	3ce
+Evanton	3ceİ
 Evan Walker Bridge|Evan Walker	3o
 Estádio Eva Perón|Eva Perón Stadium|Eva Perón	3E
 Evar	3r
 Evaristo Valle Museum|Evaristo Valle	3Bu
 Eva River	3r
-Evart	3cn
+Evart	3cnƇƢ
 USS Evarts|Evarts	3N
 Eva Schalkbrug	3o
 EVA-Tower Ahrweiler	3T
-Évaux-les-Bains	3ce
+Évaux-les-Bains	3ceĮ
 Evbaza	3r
 Castelo de Evciler|Evciler Castle|Evciler	3Bk
-Evciler	3ac
+Evciler	3acƃ
 Évêché de Viviers	3k
 Eve Cone	3m
 Eveil FC|Eveil	3t
@@ -212,28 +194,28 @@ French ship Éveillé|Éveillé	3N
 Éveillé	3N
 Ével	3r
 Eveland Bridge|Eveland	3o
-Eveleth	3cn
+Eveleth	3cnƇƣ
 River Evelix|Abhainn Èibhleag|Evelix	3r
 Evelyn Creek	3r
 Evelyn Mærsk	3N
 Evelyu	3r
 Evenburg	3Bk
-Evendale	3cn
+Evendale	3cnƇƬ
 Evenementenbrug ArenA	3o
 Evenes Church|Evenes	3Bg
 River Evenlode|Evenlode	3r
-Évenos	3ce
+Évenos	3ceĮ
 Lac Evens|Evens	3L
 Evensen Nunatak	3m
-Evensk	3ce
-Evenskjer	3ce
+Evensk	3ceŲ
+Evenskjer	3ceŤ
 Evenstad Church|Evenstad	3Bg
 Evenstad bru	3o
 Event Cinemas	3M
 Eventi	3ABT
 Eventin	3N
-Evenwood	3ce
-Even Yehuda	3ac
+Evenwood	3ceİ
+Even Yehuda	3acľ
 Évêques-de-Trois-Rivières Mausoleum	3g
 Ever Ace	3N
 Ever After High	2M
@@ -243,7 +225,7 @@ Everard Ranges	3m
 Ever Arm	3N
 EverBank Center	3AT
 Everclear	3M
-Evercreech	3ce
+Evercreech	3ceİ
 Eveready Battery Company	3M
 Evereste|Mount Everest|Everest	1m
 Everest	3M
@@ -252,6 +234,7 @@ Everest Atlético Clube	3bt
 Mount Everest Nepal|Everest Nepal	3t
 Mount Everett|Everett	3m
 USS Everett|Everett	3N
+Everett	2ƇƯ
 USS Everett F. Larson|Everett F. Larson	3BNu
 Everett Nunatak	3m
 Ever Forward	3N
@@ -260,34 +243,33 @@ Evergi Viborg Arena	3E
 Parque Nacional Everglades|Everglades National Park|Everglades	1BP
 USS Everglades|Everglades	3N
 Everglades University|Everglades	3U
-Evergrande International Financial Center T1	3ABT
 USCGC Evergreen|Evergreen	3N
 Evergreen Football Club|Evergreen FC|Evergreen	3t
-Evergreen	2cn
+Evergreen	2cnƇƐƔƶ
 Evergreen Aviation & Space Museum|Evergreen Aviation & Space	3Bu
 Evergreen Maritime Museum|Evergreen Maritime	3Bu
 Evergreen Museum & Library	3u
-Evergreen Park	3cn
+Evergreen Park	3cnƇ
 Evergreen Point Floating Bridge|Evergreen Point Floating	3Bo
 MV Evergreen State|Evergreen State	3N
 Ever Greet	3N
 Everhart Museum|Everhart	3Bu
 Everlöv Church|Everlöv	3g
-Everman	3cn
+Everman	3cnƇƲ
 Everöd Church|Everöd	3g
 MV Ever Queen Emilia|Ever Queen Emilia	3N
 MV Ever Queen of Asia|Ever Queen of Asia	3N
-Eversholt	3ce
-Eversley	3ce
-Eversley & California F.C.|Eversley & California	3Ot
+Eversholt	3ceİ
+Eversley	3ceİ
+Eversley & California F.C.|Eversley & California	3Otā
 Eversmann Zoology Museum|Eversmann Zoology	3Bu
 USS Eversole|Eversole	3BNu
-Everson	3cn
+Everson	3cnƇƵ
 Everson Museum of Art	3Bu
-Everswinkel	3ce
-Everton Football Club|Everton F.C.|Everton	1Ot
+Everswinkel	3ceĤ
+Everton Football Club|Everton F.C.|Everton	1Otā
 Everton F.C.|Everton F.C. Women|Everton	2t
-Everton	3ce
+Everton	3ceİ
 Everton F.C. Reserves and Academy	3Ot
 Evert Prahm	3N
 Mount Everts|Everts	3m
@@ -297,46 +279,45 @@ Evert van der Wallbrug	3o
 Everus	3M
 Everyman Cinemas	3M
 Every Person Has a Name	3Bu
-Evesbatch	3ce
-Evesham	3ce
+Evesbatch	3ceİ
+Evesham	3ceİ
 Evesham Bell Tower	3T
-Evesham United F.C.|Evesham United	3Ot
-Evessen	3ce
+Evesham United F.C.|Evesham United	3Otā
+Evessen	3ceĤ
 Evgenia Bosh Bridge|Evgenia Bosh	3Bo
 Evgenios Evgenidis	3N
 EVgo	3M
 Evgraf Fedorov Geological Museum|Evgraf Fedorov Geological	3Bu
-Évian-les-Bains	3ce
+Évian-les-Bains	3ceĮ
 Évian Thonon Gaillard Football Club|Evian Thonon Gaillard F.C.|Evian Thonon Gaillard	2O
 Evick Knob	3m
 Lake Evijärvi|Evijärvi	3L
 Evijärvi Church|Evijärvi	3g
-Evijärvi	3ce
+Evijärvi	3ceĭ
 Mount Evil|Evil	3m
-Evilard	3ce
+Evilard	3ceĚ
 Evinayong	3cf
-Évin-Malmaison	3ce
+Évin-Malmaison	3ceĮ
 Evinos	2r
 Evinos Lake|Evinos	3L
-Evionnaz	3ce
-Évires	3ce
+Evionnaz	3ceĚ
+Évires	3ceĮ
 Museu de Belas Artes Evita|Evita Fine Arts Museum|Belas Artes Evita|Evita Fine Arts	3Bu
-Evita Museum - Eva Perón National Institute of Historical Research	3Bu
 Evitts Mountain|Evitts	3m
 Evje Church|Evje	3Bg
-Evje	3ce
-Evjen	3ce
+Evje	3ceŤ
+Evjen	3ceŤ
 Evje og Hornnes geomuseum Fennefoss	3u
 Evje Stave Church|Evje Stave	3g
 Evkarpia Tower	3BT
 Evkhovets	3r
 Evkhovka	3r
-Évlalo	3ce
+Évlalo	3ceĵ
 Pico Evlogi|Evlogi Peak|Evlogi	3m
-Évodoula	3cf
+Évodoula	3cfĝ
 Évoissons	3r
 Évol Church of Saint Andrew	3Bg
-Evolène	3ce
+Evolène	3ceĚ
 Evolucas	3Ot
 Evoluon|Evoluon Exploitatie B.V.	3Bu
 Evolution FC|Evolution	3t
@@ -353,21 +334,21 @@ EvoShield	3M
 Mount Evota|Evota	3m
 Evo United	3t
 Ev. Pfarrkirche Herdecke	3g
-Évran	3ce
+Évran	3ceĮ
 Rio Èvre|Èvre	3r
-Évrecy	3ce
-Evren	3ac
-Evrenseki	3ac
-Evreşe	3ac
+Évrecy	3ceĮ
+Evren	3acƃ
+Evrenseki	3acƃ
+Evreşe	3acƃ
 Evretou Reservoir	3L
 Évreux Cathedral|Évreux	3Bg
 Évreux	3ce
 Évreux FC 27	3Ot
 Evrima	3N
 Evriokastro	3i
-Évron	3ce
+Évron	3ceĮ
 Evroopt	3M
-Evropós	3ce
+Evropós	3ceĵ
 Evros Delta National Park|Evros Delta	3BP
 Evrotas	3N
 Évry Cathedral|Évry	3Bg
@@ -384,6 +365,6 @@ Evuteyyakha	3r
 EVV	3Ot
 Evva	3r
 EVV Eindhoven AV	3t
-Evxinoúpolis	3ce
+Evxinoúpolis	3ceĵ
 Evy	3r
 Evyogan	3r

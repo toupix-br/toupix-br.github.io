@@ -1,10 +1,10 @@
 Lowa	3r
-Low Ackworth	3ce
+Low Ackworth	3ceİ
 Low Beskid	3m
-Low Bradley	3ce
+Low Bradley	3ceİ
 Low bridge	3o
 Low Desert	3d
-Lowdham	3ce
+Lowdham	3ceİ
 Mount Lowe|Lowe	2m
 Lowe Peak|Lowe	3m
 USS Lowe|Lowe	3N
@@ -12,54 +12,54 @@ Lowe River|Lowe	3r
 Lowe Art Museum|Lowe Art	3Bu
 Lowell Bridge|Lowell	3Bo
 USS Lowell|Lowell	3N
-Lowellville	3cn
+Lowell	2ƇƑƜƢƦƮ
+Lowellville	3cnƇƬ
 Löwenbrücke	2o
 Löwenburg	2Bkm
 Löwenburg and Philippsburg	3Bk
 Löwenfluss	3r
 Löwenhaupt	3m
 Löwenkopfbrücke	3o
-Löwenstein	3ce
+Löwenstein	3ceĤ
 Löwenturm	3T
 Lowe Nunataks	3m
 Lower Castle|Lower	3Bk
-Lower Allen	3cn
+Lower Allen	3cnƇƯ
 Basílica inferior de S. Francisco de Assis|Lower Basilica of San Francesco	3g
 Lower Bavarian Open-Air Museums	3Bu
 Lower Beckett Falls|Lower Beckett	3BC
 Lower Beverley Lake|Lower Beverley	3L
 Lower Birch Island|Lower Birch	3i
 Lower Blateštica lake|Lower Blateštica	3L
-Lower Brailes	3ce
+Lower Brailes	3ceİ
 Lower Brandywine Presbyterian Church|Lower Brandywine Presbyterian	3g
-Lower Broadheath	3ce
+Lower Broadheath	3ceİ
 Lower Buckhorn Lake|Lower Buckhorn	3L
-Lower Bullingham	3ce
-Lower Burrell	3cn
+Lower Bullingham	3ceİ
+Lower Burrell	3cnƇƯ
 Lower Carniola Museum in Novo Mesto	3Bu
 Lower Cascades	3BC
 Lower Castle (Johannesstift) with Garden	3k
 Lower Castle with Garden Grounds	3Bk
 Lower Chindwin	3m
-Lower Chittering	3c
+Lower Chittering	3cċ
 Lower church in Hrodna	3g
 Lower Cox Brook Covered Bridge|Lower Cox Brook Covered	3o
-Lower Creek Road truss bridge over the Wickecheoke Creek	3o
 Lower Čretež Castle|Lower Čretež	3k
 Lower Daliol	3r
 Lower Dnieper National Nature Park	3BP
 Lower Dniester National Nature Park	3BP
-Lower Earley	3ce
+Lower Earley	3ceİ
 Lower Foster Lake|Lower Foster	3L
 Lower Franconian Museum|Lower Franconian	3Bu
 Lower Fruitland Falls|Lower Fruitland	3BC
 Lower Ghaghri Falls|Lower Ghaghri	3BC
 Lower Glenelg National Park|Lower Glenelg	3BP
 Lower Goulburn National Park|Lower Goulburn	3BP
-Lower Grand Lagoon	3cn
+Lower Grand Lagoon	3cnƇƖ
 Ponte Internacional do Baixo Guadiana|Lower Guadiana International Bridge|Internacional do Baixo Guadiana|Lower Guadiana International	3Bo
 Lower Hack Lift	3o
-Lower Halstow	3ce
+Lower Halstow	3ceİ
 Lower Harbor Keys	3i
 Lower Hopkins Cascade	3BC
 Lower Horse	3i
@@ -67,9 +67,9 @@ Lower Humbert Covered Bridge|Lower Humbert Covered	3o
 Lower Hutt City AFC|Lower Hutt City	3t
 Lower Kachura Lake|Lower Kachura	3L
 Lower Kananaskis Lake|Lower Kananaskis	3L
-Lower Kingswood	3ce
+Lower Kingswood	3ceİ
 Lower Klamath Lake|Lower Klamath	3L
-Lower Lake	3cn
+Lower Lake	3cnƇƓ
 Lower Little Falls|Lower Little	3BC
 Lower Lough Erne	3L
 Lower Lydbrook Viaduct	3o
@@ -118,21 +118,21 @@ Lowe's	2M
 Lowes Bridge|Lowes	3o
 Lowe's Canada	3M
 Lowes Foods	3M
-Lowes Island	3cn
+Lowes Island	3cnƇƴ
 HMS Lowestoffe|Lowestoffe	3N
 HMS Lowestoft|Lowestoft	2N
-Lowestoft	3ce
+Lowestoft	3ceİ
 Lowestoft Maritime Museum|Lowestoft Maritime	3u
 Lowestoft Town F.C.|Lowestoft Town	3Ot
 Lowestoft War Memorial Museum|Lowestoft War Memorial	3u
-Lowesville	3cn
+Lowesville	3cnƇƦ
 Loweswater	3L
 Mount Loweth|Loweth	3m
-Low Etherley	3ce
+Low Etherley	3ceİ
 Low Fell	3m
 Low Force	3BC
-Lowick	3ce
-Łowicz	3ce
+Lowick	3ceİ
+Łowicz	3ceŬ
 Ilha Baixa|Low Island|Baixa	2i
 Low Island	2i
 Low Isles	3i
@@ -143,7 +143,7 @@ Mount Lowman|Lowman	3m
 USS Lowndes|Lowndes	3N
 Lowndes County Historical Society Museum|Lowndes County Historical Society	3u
 Low Nunatak	3m
-Lowood	3c
+Lowood	3cċ
 Low Parks Museum|Low Parks	3Bu
 Low Pike	3m
 Low Rock	3m
@@ -152,7 +152,7 @@ USS Lowry|Lowry	3N
 Lowry Lake|Lowry	3L
 The Lowry	3Bu
 Lowry Avenue Bridge|Lowry Avenue	3o
-Lowry Crossing	3cn
+Lowry Crossing	3cnƇƲ
 Lowshan Adobe Bridge|Lowshan Adobe	3Bo
 Low Summit	3m
 Low Tatras National Park|Low Tatras	2BP
@@ -161,6 +161,6 @@ Lowther Castle|Lowther	3Bk
 Lowther Island|Lowther	3i
 Lowther Castle Stead	3Bk
 Lo Wu Bridge|Lo Wu	3Bo
-Lowville	3cn
+Lowville	3cnƇƫ
 Low Wooded Island|Low Wooded	3i
 Lowzowfjella	3m

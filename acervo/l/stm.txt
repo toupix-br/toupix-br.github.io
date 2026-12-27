@@ -21,7 +21,6 @@ St. Marcus Church|St. Marcus	3Bg
 St. Marcus	3g
 St. Margaret	3g
 St Margareta	3g
-St Margaret and St James' Church, Long Marton	3g
 St. Margaretha	3g
 St. Margarethen	3g
 St. Margarethen Chapel	3Bg
@@ -32,6 +31,7 @@ St Margaret Pattens	3Bg
 St Margaret's	3Bg
 St Margaret's Island|St Margaret's	3i
 St. Margaret's Church|St. Margaret's|St Margaret's|Església de Santa Margalida	1Bg
+St. Margaretsbury F.C.|St. Margaretsbury	3ā
 St Margaret's Church, Babington	3g
 St Margaret's Church, Barking	3g
 St Margaret's Church, Durham	3g
@@ -44,7 +44,6 @@ St Margaret's Church, Ward End	3g
 St Margaret's Church, West Hoathly	3g
 Igreja de Santa Margarida|St Margaret's Church, Westminster|Santa Margarida|Church of St Margaret, Streatley, Bedfordshire	2Bg
 St Margaret's, Cley	3g
-St Margaret's Episcopal Church and Burial Ground, Aberlour	3g
 St.Margarita in Lembach im Mühlkreis	3g
 St. Marguerite chapel of Ollomont	3g
 St. Maria	2g
@@ -68,7 +67,6 @@ St.-Maria-Kirche	3g
 St. Maria Lyskirchen, Cologne	3Bg
 St. Maria Magdalena	2g
 St. Maria Meeresstern	3g
-St. Marianna University School of Medicine	3U
 St. Maria of Lourde Roman Catholic Church|St. Maria of Lourde Roman Catholic	3Bg
 St. Maria Rosenkranz	3g
 St. Maria- und Nikolaus-Kirche	3g
@@ -98,7 +96,6 @@ St. Mark's Cathedral|St. Mark's	3g
 Basílica de São Marcos|St Mark's Basilica	1B
 Campanário de São Marcos|St Mark's Campanile	2B
 St. Mark's Cathedral, Bangalore	3g
-St Mark's Cathedral, George, Western Cape	3g
 St Mark's Cathedral, Port Pirie	3Bg
 St. Mark's Chapel	3g
 St Mark’s Church, Badulla	3g
@@ -143,7 +140,6 @@ Lake St. Martin|St. Martin	3L
 St. Martin Church|St. Martin	3g
 St. Martin Island|St. Martin	3i
 Collégiale Saint-Martin de Brive-la-Gaillarde|St-Martin	3g
-St. Martin and St. Nicholas Cathedral, Bydgoszcz	3Bg
 St. Martin church in Ćwiklice	3g
 St Martin church in Krnov	3g
 St-Martin de Clamecy	3Bg
@@ -162,11 +158,10 @@ St.-Martin-Kirche Heilbad Heiligenstadt	3g
 St. Martin, Lorch	3g
 St Martin, Ludgate	3Bg
 St. Martin Morsum	3g
-St. Martin of Tennengebirge	3ce
+St. Martin of Tennengebirge	3ceĊ
 St Martin of Tours Church, Detling	3g
 St. Martin of Tours' Church, Marigot	3Bg
 St Martin of Tours' Church, Saundby	3g
-St. Martin of Tours' Church, Sint Maarten	3Bg
 St Martin-on-the-Hill, Scarborough	3g
 St Martin Orgar	3g
 St. Martin parish church|St. Martin parish	3Bg
@@ -179,7 +174,6 @@ St Martin's Basilica, Liège	3Bg
 St. Martin's Cathedral, Bratislava	2Bg
 St. Martin's Cathedral, Utrecht	2Bg
 St Martin's Catholic Church, Brackley	3g
-St. Martin's catholic church with St. Anne's ossuary	3g
 St Martin's Chapel	3g
 St Martin's Chapel, Baħrija	3g
 St Martin's Chapel, Chisbury	3g
@@ -189,7 +183,6 @@ St Martin's Church, Arlon	3Bg
 St Martin's Church, Ashton upon Mersey	3g
 St Martin's Church, Bladon	3Bg
 St Martin's Church, Bole	3g
-St Martin's Church, Bowness-on-Windermere	3g
 St Martin's Church, Brampton	3g
 St Martin's Church, Colmar	3Bg
 St Martin's Church, Großengottern	3g
@@ -226,22 +219,15 @@ St Mary Aldermanbury	3g
 St Mary Aldermary	3Bg
 St Mary al-Tahira Church, Bakhdida	3Bg
 St Mary and All Saints' Church, Conwy	3g
-St Mary and All Saints' Church, Great Budworth	3g
-St Mary and All Saints' Church, Kidderminster	3g
 St Mary and Bodfan	3g
 St Mary and St Barlock's Church, Norbury	3g
-St Mary and St Cuthbert, Chester-le-Street	3g
-St Mary and St Margaret's Church, Castle Bromwich	3g
 St. Mary and St. Martin’s Church, Blyth	3g
-St Mary and St Michael's Church, Great Urswick	3g
 St. Mary and St. Nicholas church|St. Mary and St. Nicholas	3g
 St Mary and St Nicolas	3g
 St Mary and St Peter’s Church, Harlaxton	3g
-St Mary and St Peter's Church, Wilmington	3g
 St Mary Arches Church|St Mary Arches	3g
 St. Mary Armenian Church|St. Mary Armenian	3Bg
 St. Mary Armenian Apostolic Church|St. Mary Armenian Apostolic	3g
-St. Mary Assumpta Cathedral, Tanjung Selor	3Bg
 St Mary-at-Finchley Church|St Mary-at-Finchley	3g
 St Mary-at-Hill	3g
 St Mary at Stoke	3g
@@ -272,10 +258,8 @@ St Mary Magdalene, Paddington	3g
 St. Mary Magdalene's Church|St. Mary Magdalene's|St Mary Magdalene's	2Bg
 St Mary Magdalene's Church, Alsager	3g
 St Mary Magdalene's Church, Battlefield	3g
-St Mary Magdalene's Church, Bexhill-on-Sea	3g
 St Mary Magdalene's Church, Bolney	3g
 St Mary Magdalene's Church, Caldecote	3g
-St Mary Magdalene's Church, Croome D'Abitot	3g
 St Mary Magdalene's Church, Langridge	3g
 St Mary Magdalene's Church, Ribbleton	3g
 St Mary Magdalene's Church, Stapleford	3g
@@ -300,7 +284,6 @@ St. Mary of the Angels in Chicago	3Bg
 St Mary of the Angels R C Church, Canton	3g
 St. Mary of the Assumption	3Bg
 St. Mary of the Assumption Church|St. Mary of the Assumption	3Bg
-St. Mary of the Assumption Church and School	3g
 St. Mary of the Isle Church|St. Mary of the Isle	3g
 St. Mary of the Snow Church, Pécs	3g
 St. Mary of the Visitation Catholic Church|St. Mary of the Visitation Catholic	3g
@@ -316,7 +299,7 @@ St. Mary Roman Catholic Church|St. Mary Roman Catholic	3g
 St Mary's Stadium|St Mary's	1E
 Catedral de Santa Maria, Tallinn|St. Mary's Cathedral|Santa Maria, Tallinn|St. Mary's	2Bg
 Rio Saint Mary's|St. Marys River|Saint Mary's|St. Marys	2r
-St Mary's	2cein
+St Mary's	2ceinİƇ
 St. Mary's Church|St. Mary's|St Mary's|St. Mary`s	1Bg
 St Mary’s Cathedral|St Mary’s|St Mary's|St. Mary's	1Bg
 St. Marys River|St. Marys	2r
@@ -327,23 +310,18 @@ St Marys A.F.C.|St Marys|St. Mary's	3Ot
 USS St. Mary's|St. Mary's	3N
 Abadia de Santa Maria|St Mary's Abbey, York	3Bg
 St Mary's and All Saints Church, Boxley	3g
-St Mary's and All Saints' Church, Checkley	3g
 St Mary's and St Helen's Church, Neston	3g
-St Mary's and St Michael's Church, Burleydam	3g
-St Mary's and St Nicholas's Church, Beaumaris	3g
-St Mary's Anglican Church, Kangaroo Point	3g
 St. Mary's Assumption Church|St. Mary's Assumption	3g
 St. Mary's Basilica	2Bg
 St. Mary's Basilica, Bangalore	3Bg
 St. Mary's Basilica in Gdańsk	2Bg
 Basílica de Santa Maria|St. Mary's Basilica in Kraków|Basilica of Saint Mary	2Bg
-St Mary's Bay	3ce
+St Mary's Bay	3ceİ
 St Mary's, Bryanston Square	3g
 St Mary's, Cadogan Street	3g
 St. Mary's Castle Church|St. Mary's Castle	3g
 St Mary's Cathedral Church|St Mary's Cathedral	3g
 St. Mary's Cathedral and Rectory	3Bg
-Catedral de Santa Maria e Igreja de São Miguel em Hildesheim|St Mary's Cathedral and St Michael's Church at Hildesheim|Santa Maria e Igreja de São Miguel em Hildesheim	3Bg
 St. Mary’s Cathedral, Badulla	3Bg
 St. Mary's Cathedral, Batticaloa	3Bg
 St. Mary’s Cathedral, Dhaka	3Bg
@@ -517,7 +495,6 @@ St. Mary's Church Ohlsdorf	3g
 St Mary's Church, Old Dilton	3g
 St Mary's Church, Osterley	3g
 St Mary's Church, Ottery St Mary	3Bg
-St. Mary's Church-Our Lady of Mount Carmel Catholic Church|St. Mary's Church-Our Lady of Mount Carmel Catholic	3g
 St Mary's Church, Patshull	3g
 St Mary's Church, Penzance	3g
 St. Mary's Church, Pirna|Stadtkirche St. Marien, Pirna	3Bg
@@ -546,7 +523,6 @@ St. Mary's Church, South Stoneham	3g
 St Mary's Church, Stainburn	3g
 St Mary's Church, Stamford	3g
 St. Mary's Church, Stargard	3Bg
-St. Mary's Church, St. Mary's Lane, Kilkenny	3u
 St Mary's Church, Stockport	3g
 St Mary's Church, Stoke-by-Nayland	3g
 St Mary's Church, Studley Royal	3g
@@ -580,7 +556,6 @@ St Mary's Church, Wimbledon	3Bg
 St Mary's Church, Windermere	3g
 St Mary's Church, Wingham	3g
 St Mary's Church, Wirksworth	3g
-St. Mary’s Church with St. Luke’s Belltower	3Bg
 St Mary's Church, Woolton	3g
 St Mary's Church, Wormsley	3g
 St Mary's Church, Wythall	3g
@@ -622,15 +597,10 @@ St Mary's Priory Church, Deerhurst	3g
 St. Mary's Pro-Cathedral, Christchurch	3Bg
 St. Mary's Reformed Church with Cemetery	3g
 St Mary's Roman Catholic Church|St Mary's Roman Catholic|St. Mary's Roman Catholic	2Bg
-St Mary's Roman Catholic Church, Huntly Street, Inverness	3g
 St. Mary's Royal Church|St. Mary's Royal	3Bg
 St Mary's School	3g
 St Mary's Star of the Sea Cathedral|St Mary's Star of the Sea	3Bg
 St. Mary's Syriac Orthodox Church|St. Mary's Syriac Orthodox	3g
-St. Mary's Syro-Malabar Catholic Cathedral Basilica	3Bg
-St. Mary's Syro-Malabar Catholic Church, Arakuzha	3g
-St. Mary's Syro-Malabar Catholic Church, Koratty	3g
-St. Mary's Syro-Malabar Catholic Forane Church, Champakulam	3g
 St. Mary & St. Antonios Coptic Orthodox Church|St. Mary & St. Antonios Coptic Orthodox	3g
 St Mary Star of the Sea	3g
 St Mary Star of the Sea RC Church|St Mary Star of the Sea RC	3g
@@ -659,10 +629,7 @@ St Mary the Virgin's Church, Bottesford	3g
 St Mary the Virgin's Church, Bromfield	3g
 St Mary the Virgin's Church, Cavendish	3g
 St Mary the Virgin's Church, Leigh	3g
-St Mary the Virgin's Church, Little Hormead	3g
 St Mary the Virgin's Church, North Stoke	3g
-St Mary the Virgin's Church, Stansted Mountfitchet	3g
-St Mary the Virgin's Church, Stonham Parva	3g
 St Mary the Virgin's Church, Walney	3g
 St Mary the Virgin's Church, Yazor	3g
 St Mary the Virgin, Tarrant Crawford	3g
@@ -701,7 +668,6 @@ St Matthew's Church, Widcombe	3g
 St Matthew's Church, Willesden	3g
 St Matthew's Church, Wolverhampton	3g
 St. Matthew's Episcopal Church|St. Matthew's Episcopal	3g
-St. Matthew the Apostle and Evangelist Church, Zagreb	3g
 St. Matthias	2g
 St. Matthias' Abbey	3Bg
 St. Matthias, Berlin	3Bg
@@ -714,7 +680,6 @@ St Maurice's Church of Soultz-les-Bains	3g
 St. Mauritius	1g
 St. Mauritius church|St. Mauritius	3g
 St.-Mauritius-Kirche	3g
-St. Mauritius Lutheran Church, Wolkenburg	3g
 St. Mauritz Church|St. Mauritz	3g
 Castelo de St Mawes|St Mawes Castle|St Mawes	3Bk
 St Mawes' Church, St Mawes	3g
@@ -722,7 +687,6 @@ St Maxentius' Church|St Maxentius'	3g
 St. Maximilian	3Bg
 St. Maximilian's Church|St. Maximilian's	3g
 St. Medardus	3g
-St Medardus and St Gildardus Church, Little Bytham	3Bg
 St. Meinrad Archabbey	3U
 St Melangell's Church|St Melangell's	3Bg
 St Mellon's Church|St Mellon's	3g
@@ -738,24 +702,10 @@ St. Michael	1BMg
 St. Michael Church|St. Michael	2Bg
 HMS St Michael|St Michael	3N
 St Michael and All Angels Church|St Michael and All Angels	3g
-St Michael and All Angels' Church, Ashton-under-Lyne	3g
-St Michael and All Angels Church, Barton Turf	3g
-St Michael and All Angels Church, Bassett	3g
-St Michael and All Angels Church, Blantyre, Malawi	3Bg
-St Michael and All Angels Church, Brownsover	3g
-St Michael and All Angels Church, Gidea Park	3g
-St Michael and All Angels Church, Hawkshead	3g
 Igreja de São Miguel e Todos os Anjos|St Michael and All Angels' Church, Haworth|São Miguel e Todos os Anjos|Church of St Michael and All Angels, Martin Hussingtree	3g
-St Michael and All Angels Church, Hughenden	3g
-St Michael and All Angels Church, Lowfield Heath	3g
-St Michael and All Angels Church, Polwatte	3g
-St Michael and All Angels' Church, Thornton	3g
-St Michael and All Angels' Church, Welshampton	3g
 St. Michael and All Angels Episcopal Church|St. Michael and All Angels Episcopal	3g
 St Michael and All Angels, Middlewich	3g
 St. Michael and St. George Cathedral|St. Michael and St. George	3g
-St Michael and St Martin's Church, Eastleach Martin	3g
-St Michael and St Mary Magdalene's Church, Easthampstead	3g
 St. Michael Archangel Church|St. Michael Archangel	3Bg
 St. Michael Archangel Church in Wrocław	3g
 St. Michael Archangel's Church, Binarowa	3Bg
@@ -769,7 +719,6 @@ St. Michael Church, Moscopole	3Bg
 St Michael, Cornhill	3Bg
 St Michael Coslany, Norwich	3g
 St. Michael, Crooked Lane	3g
-St. Michael Eastern Catholic Church, West Pullman	3g
 Catedral de St. Michael e St. Gudula|Cathedral of St. Michael and St. Gudula|St. Michael e St. Gudula	2Bg
 St Michael in Berg am Laim	3Bg
 St. Michaelis	2Bg
@@ -787,8 +736,6 @@ St. Michael's Cathedral|St. Michael's|St. Michael’s|St Michael's	1Bg
 St. Michael's Church|St. Michael's|St Michael's	1Bg
 Catedral de São Miguel de Springfield|St. Michael's Cathedral|São Miguel de Springfield|St. Michael's	3Bg
 St Michael's Abbey, Farnborough	3Bg
-St Michael's and All Angels Church, Guiting Power	3g
-St. Michael's and All Angels Church, Sandakan	3Bg
 St Michael's Antiochian Orthodox Church|St Michael's Antiochian Orthodox	3Bg
 St. Michael's Basilica	3Bg
 St. Michael's Cathedral of Man	3g
@@ -825,7 +772,6 @@ St Michael's Church, Shotwick	3g
 St. Michael's Church, Sihanoukville	3g
 St Michael's Church, Songyae	3g
 St. Michael's Church, Southampton	3g
-St Michael's Church, Stretton en le Field	3g
 St Michael's Church, Torpenhow	3g
 St Michael's Church, Upton Cressett	3g
 St Michael's Church, Weeton	3g
@@ -833,7 +779,6 @@ St Michael's Church, Wincle	3g
 St Michael's Church, Winterbourne	3g
 St. Michael's College, Iligan City	3U
 St. Michael's Episcopal Church|St. Michael's Episcopal	3g
-St. Michael's fortified church in Cisnadioara	3g
 Mosteiro de São Miguel das Cúpulas Douradas|St. Michael's Golden-Domed Monastery	1Bg
 St Michael's Isle	3i
 St. Michaelskapelle	3g
@@ -843,23 +788,14 @@ St Michael's Mount	2i
 St Michael's Mount Castle|St Michael's Mount	3Bgku
 St Michael's parish church|St Michael's parish	3g
 St Michael's Parish Church, Linlithgow	3Bg
-St. Michael's Roman Catholic Church, Convent, Rectory, and School	3g
-St Michael's Roman Catholic Church, Linlithgow	3g
 St Michael's Tower	3BT
 St Michael's Uniting Church|St Michael's Uniting	3g
 St. Michael the Archangel Church|St. Michael the Archangel	1Bg
-St. Michael the Archangel Cathedral, Orizaba	3Bg
-St. Michael the Archangel Cathedral, Tegucigalpa	3Bg
-St. Michael the Archangel Cathedral Tharae	3g
-St. Michael the Archangel Church, Bishkek	3g
 St Michael the Archangel Church, Chatham	3g
-St. Michael the Archangel Church, Ciechocinek	3g
 St. Michael the Archangel Glavatov Church|St. Michael the Archangel Glavatov	3g
 St Michael the Archangel, Llanyblodwel	3g
 St Michael the Archangel's Church, Halam	3g
-St Michael the Archangel's Church, Laxton	3g
 St. Michael the Archangel's Parish	3g
-St. Michael the Archangel Ukrainian Catholic Church|St. Michael the Archangel Ukrainian Catholic	3g
 St. Michael volcanic field	3m
 St Michael Wood Street	3g
 St. Michan's Church|St. Michan's	3g
@@ -875,7 +811,7 @@ St Mildred, Poultry	3g
 St. Mildred's Church, Whippingham	3g
 St Miles Bridge|St Miles	3o
 St Mirin's Cathedral|St Mirin's	3Bg
-Saint Mirren Football Club|St. Mirren F.C.|St. Mirren	1O
+Saint Mirren Football Club|St. Mirren F.C.|St. Mirren	1Oā
 New St Mirren Park|St. Mirren Park	2E
 St Mirren Park|Love Street	3E
 St. Mochta’s F.C.|St. Mochta’s	3Ot
@@ -884,9 +820,8 @@ St Moluag's Cathedral, Lismore	3Bg
 St Monica's Old Cathedral, Cairns	3g
 St Monica's War Memorial Cathedral|St Monica's War Memorial	3Bg
 Lago de São Moritz|Lake St. Moritz|São Moritz|St. Moritz	2L
-St. Moritz	2ceg
+St. Moritz	2cegĚ
 STM Sports F.C.|STM Sports	3Ot
-St Mungo Museum of Religious Life and Art	3Bu
 St Mungo's Church, Bromfield	3g
 St Mungo's Church, Dearham	3g
 St. Mungo's Parish Church|St. Mungo's Parish	3g

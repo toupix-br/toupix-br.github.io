@@ -5,16 +5,16 @@ Monte Pulag|Mount Pulag|Pulag	2m
 Mount Pulag National Park|Pulag National Park|Mount Pulag	3BP
 Mount Pulai|Pulai	3m
 Pulai River|Pulai	3r
-Pulai Chondong	3ac
-Pulandian	3ac
-Pulangbato	3ac
+Pulai Chondong	3acŝ
+Pulandian	3acĞ
+Pulangbato	3acŪ
 Pulangi River|Pulangi	3r
-Pulang Pisau	3ac
+Pulang Pisau	3acļ
 Pulap	2ci
 Pular	2mv
 Pulari	3i
 Pulaski Bridge|Pulaski	3Bo
-Pulaski	2Ncn
+Pulaski	2NcnƇƫƱƴƶ
 USS Pulaski|Pulaski	3N
 Pulaski County Bridge No. 31	3o
 Pulaski Skyway	3Bo
@@ -130,7 +130,7 @@ Berhala Island|Pulau Berhala|Berhala	2i
 Berikopek Island|Pulau Berikopek|Berikopek	3i
 Berikuret Island|Pulau Berikuret|Berikuret	3i
 Beriloga Sigoiso Island|Pulau Beriloga Sigoiso|Beriloga Sigoiso	3i
-Pulauberingin	3ac
+Pulauberingin	3acļ
 Bertuah Island|Pulau Bertuah|Bertuah	3i
 Besar Island|Besar|Pulau Besar	2i
 Pulau Betong	3i
@@ -349,7 +349,7 @@ Kerbau Island|Pulau Kerbau|Kerbau	3i
 Kerisek Island|Pulau Kerisek|Kerisek	3i
 Kerumputan Island|Pulau Kerumputan|Kerumputan	3i
 Pulau Ketam	3i
-Pulaukijang	3ac
+Pulaukijang	3acļ
 Kimar Island|Pulau Kimar|Kimar	3i
 Klah Island|Pulau Klah|Klah	3i
 Pulau Klang	3i
@@ -578,7 +578,7 @@ Pandan Island|Pulau Pandan|Pandan	3i
 Pandang Island|Pulau Pandang|Pandang	3i
 Pane Island|Pulau Pane	3i
 Pangabatang Island|Pulau Pangabatang|Pangabatang	3i
-Pulaupanggung	3ac
+Pulaupanggung	3acļ
 Pangka Island|Pulau Pangka|Pangka	3i
 Panikan Island|Pulau Panikan|Panikan	3i
 Paniki Island|Pulau Paniki|Paniki	3i
@@ -624,7 +624,7 @@ Perangatan Besar Island|Pulau Perangatan Besar|Perangatan Besar	3i
 Peteloran Kecil Island|Pulau Peteloran Kecil|Peteloran Kecil	3i
 Pieh Island|Pulau Pieh|Pieh	3i
 Pigago Island|Pulau Pigago|Pigago	3i
-Pulau Pinang	3Nac
+Pulau Pinang	3Nacļ
 Pini Island|Pulau Pini|Pini	3i
 Pisang Gadang Island|Pulau Pisang Gadang|Pisang Gadang	3i
 Poat Island|Pulau Poat|Poat	3i
@@ -636,12 +636,12 @@ Pono Island|Pulau Pono|Pono	3i
 Popole Island|Pulau Popole|Popole	3i
 Porlak Island|Pulau Porlak|Porlak	3i
 Pramuka Island|Pulau Pramuka|Pramuka	3i
-Pulau Pramuka	3ac
+Pulau Pramuka	3acļ
 Pua Island|Pulau Pua	3i
 Pulau-Pulau Nusela	3i
 Pune Island|Pulau Pune	3i
 Punggur Island|Pulau Punggur|Punggur	3i
-Pulau Punjung	3ac
+Pulau Punjung	3acļ
 Puntu Da'a Island|Pulau Puntu Da'a|Puntu Da'a	3i
 Pura Island|Pulau Pura	3i
 Puteri Gundul Island|Pulau Puteri Gundul|Puteri Gundul	3i
@@ -710,7 +710,7 @@ Saseel Island|Pulau Saseel|Saseel	3i
 Satonda Island|Pulau Satonda|Satonda	3i
 Satu Island|Pulau Satu|Satu	3i
 Pulau Satumu	3i
-Pulau Sebang	3ac
+Pulau Sebang	3acŝ
 Sebaru Besar Island|Pulau Sebaru Besar|Sebaru Besar	3i
 Sebaru Kecil Island|Pulau Sebaru Kecil|Sebaru Kecil	3i
 Sebetul Island|Pulau Sebetul|Sebetul	3i
@@ -848,7 +848,7 @@ Pulau Tekong Kechil	3i
 Pulau Tekukor	3i
 Tello Island|Pulau Tello|Tello	3i
 Telotelo Sebua Island|Pulau Telotelo Sebua|Telotelo Sebua	3i
-Pulau Temiang	3ac
+Pulau Temiang	3acļ
 Tempurung Island|Pulau Tempurung|Tempurung	3i
 Tengah Island|Tengah|Pulau Tengah	3i
 Pulau Tenggol	3i
@@ -860,7 +860,7 @@ Tia'ta Island|Pulau Tia'ta|Tia'ta	3i
 Tidung Island|Pulau Tidung|Tidung	3i
 Tidung Besar Island|Pulau Tidung Besar|Tidung Besar	3i
 Tidung Kecil Island|Pulau Tidung Kecil|Tidung Kecil	3i
-Pulau Tiga	3aci
+Pulau Tiga	3aciļ
 Pulau Tiga National Park|Pulau Tiga	3BP
 Tikus Island|Tikus|Pulau Tikus	2i
 Timpaus Island|Pulau Timpaus|Timpaus	3i
@@ -921,90 +921,91 @@ Yu Besar Island|Pulau Yu Besar|Yu Besar	3i
 Yu Kecil Island|Pulau Yu Kecil|Yu Kecil	3i
 Yupa Island|Pulau Yupa|Yupa	3i
 Puławy	3ce
-Pulborough	3ce
-Pulce	3ce
+Pulborough	3ceİ
+Pulce	3ceł
 Pulchenga	3r
 Pulcherada Abbey	3g
 Pulčín	3k
-Pul-e ‘Alam	3ac
-Pul-e Ḩişār	3ac
-Pulei	3ac
+Pul-e ‘Alam	3acą
+Pul-e Ḩişār	3acą
+Pulei	3acŘ
 Pul-e Khumrī	3ac
 Lake Pulemets|Pulemets	3L
-Pul-e Sangī	3ac
+Pul-e Sangī	3acą
 Puleyigl	3r
-Pulfero	3ce
+Pulfero	3ceł
 Pulford Castle|Pulford	3Bk
 Pulfrich Peak|Pulfrich	3m
 Pulga Bridges	3Bo
 Pulgalaid	3i
-Pulgaon	3ac
-Pulgar	3ce
-Pulgon	3ac
+Pulgaon	3acĿ
+Pulgar	3ceī
+Pulgon	3acņ
 Pulhapanzak	3BC
-Pulheim	3e
+Pulheim	3eĤ
 Pulheimer Bach	3r
 Puli Bridge|Puli	3Bo
-Pulí	3acs
-Pulianas	3ce
+Pulí	3acsğ
+Pulianas	3ceī
 Pulicat Lake|Pulicat	2L
 Pulido River|Pulido	3r
 Pulilan	3ac
 Mount Pulitzer|Pulitzer	3m
 Pulitzer Foundation for the Arts	3Bu
-Pulivendla	3ac
-Puliyangudi	3ac
-Puliyūr	3ac
-Pulkau	3cer
+Pulivendla	3acĿ
+Puliyangudi	3acĿ
+Puliyūr	3acĿ
+Pulkau	3cerĊ
 Pulkau Pöltingerhof	3u
 Pulkkila Church|Pulkkila	3g
-Pulkkila	3ce
+Pulkkila	3ceĭ
 Pulkkilansaari	3i
 Pulkorga	3i
 Pulkov Castle|Pulkov	3Bk
-Pullach im Isartal	3ce
-Pullambādi	3ac
+Pullach im Isartal	3ceĤ
+Pullambādi	3acĿ
 Pullebrug	3o
 Pullen Island|Pullen	2i
 Igreja Batista Pullen Memorial|Pullen Memorial Baptist Church|Batista Pullen Memorial|Pullen Memorial Baptist	3g
-Pullenreuth	3ce
+Pullenreuth	3ceĤ
 The Pulley builders house	3u
 Lake Pulli|Pulli	3L
-Pulligny	3ce
+Pulligny	3ceĮ
 Pullinki	3m
 Pullinque Lake|Pullinque	3L
+Pullman	3Ƈ
 Pullman Hotéis e Resorts|Pullman Hotels and Resorts	3M
 Pullman Memorial Universalist Church|Pullman Memorial Universalist	3g
 Pullman Paris Montparnasse Hotel	3ABT
-Pullo	3cs
-Pulloxhill	3ce
+Pullo	3csũ
+Pulloxhill	3ceİ
 Pull Shoes Branch	3r
 Pulltop	3M
 Pully	3ce
 Lago Pulmarí|Pulmarí	3L
 Pulmesha	3r
-Pulnoy	3ce
+Pulnoy	3ceĮ
 Pulo Anna	3i
-Pulo Batal	3ac
+Pulo Batal	3acļ
 Cascata do Pulo do Lobo|Pulo do Lobo	3BC
-Pulo Ie	3ac
+Pulo Ie	3acļ
 Pulokhma	3r
 Pulomilo	3i
 Pulomya	3r
 Pulonga	3r
 Mount Pulong Bato|Pulong Bato	3m
-Pulong Gubat	3ac
-Pulong Sampalok	3ac
+Pulong Gubat	3acŪ
+Pulong Sampalok	3acŪ
 Pulong Santa Cruz	3ac
 Pulong Tau National Park|Pulong Tau	3BP
-Pulopaya	3ac
+Pulopaya	3acļ
 Mount Pulosari|Pulosari	3mv
-Pulosari	3ac
+Pulosari	3acļ
 Pulower See	3L
-Puloypuloy	3ac
+Puloypuloy	3acŪ
 Pulozero	3L
 Pulpca	3N
-Pulpí	3ce
+Pulpí	3ceī
 Pulpit Mountain|Pulpit	3m
 Pulpit Peak|Pulpit	3m
 Pulpit Bridge, Watford Park	3o
@@ -1012,7 +1013,7 @@ Rio Púlpito|Púlpito River	3R
 Pulp Mill Covered Bridge|Pulp Mill Covered	3o
 Pulrose United A.F.C.|Pulrose United	3Ot
 Puls 5	3Bu
-Pulsano	3ce
+Pulsano	3ceł
 Pul'sets	3r
 Pulskaya Viska	3r
 Pulsnitz	3r
@@ -1022,25 +1023,25 @@ Ponte Pulteney|Pulteney Bridge|Pulteney	2Bo
 Pultsis	3r
 Pułtusk Castle|Pułtusk	3Bk
 French ship Pultusk|Pultusk	3N
-Pułtusk	3ce
+Pułtusk	3ceŬ
 Pulu Cocos Museum|Pulu Cocos	3Bu
 Pulu Islet	3i
 Pulu Keeling National Park|Pulu Keeling	3P
 Pululagua	2m
-Pulumer	3ac
-Pulungmasle	3ac
-Pulung Santol	3ac
+Pulumer	3acƃ
+Pulungmasle	3acŪ
+Pulung Santol	3acŪ
 Pulunyakh	3r
 Puluostrov Urunos	3i
-Pulupandan	3ac
+Pulupandan	3acŪ
 Isla Puluqui|Puluqui	3i
-Pulur	3ac
+Pulur	3acƃ
 Pulusuk	3i
 Pulvar River|Pulvar	3r
 Pulverbach	3r
 Pulvermaar	3L
 Pulvermuhl Viaduct	3Bo
-Pulversheim	3ce
+Pulversheim	3ceĮ
 Pulverturm	1BT
 Pulverturm, Andernach	3BT
 Pulvertürmchen	3T
@@ -1052,10 +1053,10 @@ Pulverturm, Wiedenbrück	3T
 Pulverturm Zofingen	3T
 Pulvlanigol	3r
 Pulwa	3r
-Pulwama	3ac
+Pulwama	3acĿ
 Pulya	3r
 Pulyakhyegart	3r
 Pulyanigl	3r
 Pulybka	3r
-Pulyny	3ce
+Pulyny	3ceƅ
 Pulyytigay	3r

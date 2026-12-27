@@ -33,7 +33,6 @@ St. James Cathedral|St. James	3Bg
 HMS St. James|St. James	3N
 St. James Island|St. James	3i
 St. James' A. M. E. Church|St. James' A. M. E.	3g
-St. James and Our Lady of the Pillar Cathedral, Bata	3Bg
 St James' and St Paul's Church, Marton	3g
 St. James Anglican Church|St. James Anglican	3g
 St. James Cathedral, Chicago	3g
@@ -79,13 +78,11 @@ St. James Church, Powroźnik	3Bg
 St. James' Church, Seacroft	3g
 St James Church, Shardlow	3g
 St James' Church, Stanstead Abbotts	3g
-St James' Church, Stretham, Cambridgeshire	3g
 Igreja de St James, Sydney|St James’ Church, Sydney|St James, Sydney	3Bg
 St James' Church, West Derby, Liverpool	3g
 St James' Church, Whitehaven	3g
 St James' Church, Wrightington Bar	3g
 St. James Episcopal Church|St. James Episcopal|St. James' Episcopal	2g
-St. James Episcopal Church, Florence, Italy	3g
 St James Garlickhythe, London	3Bg
 St. James House of Prayer Episcopal Church|St. James House of Prayer Episcopal	3g
 St. James, Levoča	3Bg
@@ -107,9 +104,6 @@ St James's English Methodist Church|St James's English Methodist	3Bg
 St. James's Gate Dublin|St James's Gate F.C.|St James's Gate	3Ot
 St. James's, Spanish Place	3Bg
 St. James' Swifts F.C.|St. James' Swifts	3Ot
-St. James the Apostle Cathedral, Santiago de los Caballeros	3g
-St. James the Apostle Cathedral, Santiago de Veraguas	3Bg
-St. James the Apostle Church in Ścinawka Dolna	3g
 St James the Great Church|St James the Great	3Bg
 Igreja de St James the Less|Church of St James the Less|St James the Less	3g
 St James the Less Church, Lancing	3g
@@ -121,9 +115,9 @@ Stjärnholms skulpturpark	3u
 St. Jax Montréal	3Bg
 St. Jean Baptiste Catholic Church|St. Jean Baptiste Catholic	3g
 HMS St Jean d'Acre|St Jean d'Acre	3N
-St-Jean-Port-Joli	3cn
+St-Jean-Port-Joli	3cnĖ
 NK Stjepan Polje|Stjepan Polje	3Ot
-Stjepan-Polje	3ce
+Stjepan-Polje	3ceč
 Stjerneborg	3N
 Stjernen	3N
 Stjernen I	3N
@@ -184,20 +178,17 @@ St. John church in Haifa	3g
 St. John Church in Hamina	3g
 St. John' Church, Mainz	3Bg
 St John Clerkenwell	3g
-St. John Climacus's Orthodox Church in Warsaw	3Bg
 St. John Eudes Cathedral, Baie-Comeau	3Bg
 St. John Evangelical Church|St. John Evangelical	3g
 Universidade de São João Fisher|St. John Fisher University|São João Fisher|St. John Fisher	3U
 St. John Henry Newman Catholic Church|St. John Henry Newman Catholic	3g
 St John Horsleydown	3g
-St. John of Damascus Institute of Theology	3U
 St John of Jerusalem's Church, Winkburn	3g
 St. John of Nepomuk church, Budaörs	3g
 St. John of Nepomuk Church, Zagreb	3g
 St. John of Rila Church|St. John of Rila	3Bg
 St John on Bethnal Green	3g
 St. John Paul II Church|St. John Paul II	3g
-St. John Paul II Cathedral, Ciudad Guayana	3g
 Rio St. Johns|St. Johns River|St. Johns	2r
 St. John's Church|St. John's|St John's|Valga Jaani kirik	1BTg
 St. John's University|St. John's	2U
@@ -211,7 +202,7 @@ St John's Anglican Church, Wentworth	3g
 St. John's Archcathedral	2Bg
 St John's Ashfield	3g
 St. John's Baptist Church|St. John's Baptist	3g
-St Johnsbury	3cn
+St Johnsbury	3cnƇ
 St. Johnsbury Athenaeum	3Bu
 St. John's Cathedral, Cashel	3Bg
 St John's Cathedral, Langzhong	3Bg
@@ -260,7 +251,6 @@ Igreja Episcopal de São João|St. John's Episcopal Church|Episcopal de São Jo�
 St. John's Episcopal Cathedral|St. John's Episcopal	3Bg
 St. John's Episcopal Church|St. John's Episcopal	1g
 St. John's Episcopal Church and Rectory	3g
-St. John's Evangelical Lutheran German Church and Cemetery	3g
 St. John's Evangelist Church|St. John's Evangelist	3g
 St John's House Museum, Warwick	3u
 Ilha de São João|St. John's Island, Egypt|São João	2i
@@ -277,7 +267,7 @@ St. Johns River Veterans Memorial Bridge|St. Johns River Veterans Memorial	3o
 St. John's S.C.	3t
 St. John's Seminary	3U
 Praça St John's Smith|St John's, Smith Square	3Bg
-St. Johnstone F.C.|St. Johnstone	2O
+St. Johnstone F.C.|St. Johnstone	2Oā
 St Johns United A.F.C.|St Johns United	3Ot
 St. John's University of Tanzania	3U
 St John's Wood Church|St John's Wood	3g
@@ -288,14 +278,10 @@ St. John the Baptist Cathedral|St. John the Baptist|St John the Baptist	2Bg
 St. John the Baptist Church|St. John the Baptist|St John the Baptist	1Bg
 Catedral Católica Bizantina de São João Batista|St. John the Baptist Byzantine Catholic Cathedral|Católica Bizantina de São João Batista|St. John the Baptist Byzantine Catholic	3Bg
 St. John the Baptist Cathedral, Calama	3Bg
-St. John the Baptist Cathedral, Chachapoyas	3Bg
-St. John the Baptist Cathedral, Ciudad Altamirano	3Bg
 St. John the Baptist Cathedral, Lublin	3Bg
 St. John the Baptist Cathedral, San Juan	3Bg
-St. John the Baptist Cathedral, Santorini	2Bg
 St John the Baptist Cathedral, Sligo	3g
 St. John the Baptist Cathedral, Trujillo	3g
-St. John the Baptist Cathedral, Tulancingo	3Bg
 St. John the Baptist Catholic Church|St. John the Baptist Catholic	3Tg
 St. John the Baptist Church, Beeston	3g
 St. John the Baptist Church, Caransebeș	3g
@@ -303,25 +289,18 @@ St John the Baptist Church, Christchurch	3g
 St John the Baptist Church, Clarborough	3g
 St John the Baptist Church, Coventry	3g
 St John the Baptist Church, Frenchay	3g
-St. John the Baptist Church, Gorno Lakočerej	3g
 St John the Baptist Church, Inglesham	3Bg
-St. John the Baptist church in Reichenau im Mühlkreis	3g
 St. John the Baptist Church in Yaroslavl	3Bg
 St. John the Baptist Church, Kavala	3g
-St John the Baptist church, Kirk Hammerton	3g
-St John the Baptist Church, Newcastle upon Tyne	3g
 St John the Baptist Church, Reid	3Bg
-St. John the Baptist Church, Saint Petersburg	3Bg
 St. John the Baptist Church, Samarkand	3Bg
 St John the Baptist Church, Toodyay	3g
 St John the Baptist Church, Yaverland	3g
 St. John the Baptist Greek Catholic Church|St. John the Baptist Greek Catholic	3g
 St John the Baptist, Hoxton	3Bg
-St. John the Baptist Macedonian Orthodox Church, Geelong	3g
 St John the Baptist's Church|St John the Baptist's	2g
 St John the Baptist's Church, Allington	3g
 St John the Baptist's Church, Atherton	3g
-St John the Baptist's Church, Avon Dassett	3g
 St John the Baptist's Church, Barnack	3g
 St John the Baptist's Church, Blawith	3g
 St John the Baptist's Church, Bollington	3g
@@ -335,7 +314,6 @@ St John the Baptist's Church, Clayton	3g
 St John the Baptist's Church, Collingham	3g
 St John the Baptist's Church, Dronfield	3g
 St John the Baptist's Church, Flookburgh	3g
-St John the Baptist's Church, Harrietsham	3g
 St John the Baptist's Church, Hellington	3g
 St John the Baptist's Church, Hope Bagot	3g
 St John the Baptist's Church, Hove	3g
@@ -343,11 +321,7 @@ St John the Baptist's Church, Knutsford	3g
 St John the Baptist's Church, Llanrothal	3g
 St John the Baptist's Church, Mayfield	3g
 St John the Baptist's Church, Mongewell	3g
-St John the Baptist's Church, Papworth St Agnes	3g
 St John the Baptist's Church, Pilling	3g
-St. John the Baptist's Church, Ribčev Laz	3g
-St. John the Baptist's Church, Rimavská Sobota	3g
-St John the Baptist's Church, Smallbridge	3g
 St John the Baptist's Church, Stamford	3g
 St John the Baptist's Church, Stanwick	3g
 St John the Baptist's Church, Strensham	3g
@@ -359,68 +333,34 @@ St John the Baptist's Church, Westbourne	3g
 St John the Baptist's Church, Yarburgh	3g
 St John the Baptist, Tideswell	3g
 St. John the Baptist Ukrainian Catholic Church|St. John the Baptist Ukrainian Catholic	3g
-St John the Baptist Ukrainian Catholic National Shrine	3Bg
-St. John the Baptist Ukrainian Greek Catholic Church|St. John the Baptist Ukrainian Greek Catholic	3g
 St John the Divine, Kennington	3g
 St John the Divine's Church, Morecambe	3g
 St John the Divine's Church, Pemberton	3g
 St. John the Evangelist Church|St. John the Evangelist	3Bg
 St John the Evangelist	3g
 St. John the Evangelist Catholic Church|St. John the Evangelist Catholic	2Bg
-St John the Evangelist Church, Heron's Ghyll	3g
-St. John the Evangelist Church in Szczecin	3g
 St John the Evangelist Church, Oxford	3g
-St John the Evangelist Church, Wallerawang	3g
 St John the Evangelist RC Church|St John the Evangelist RC	3g
 St John the Evangelist's Church|St John the Evangelist's|St. John the Evangelist's	3g
 St. John the Evangelist's Anglican Church|St. John the Evangelist's Anglican	3Bg
-St John the Evangelist's Catholic Church, Nottingham	3g
-St John the Evangelist's Church, Alvanley	3g
-St John the Evangelist's Church, Ashton Hayes	3g
-St John the Evangelist's Church, Burgess Hill	3g
 St John the Evangelist's Church, Cadeby	3g
-St John the Evangelist's Church, Cambridge	3g
-St John the Evangelist's Church, Carlton in Lindrick	3g
-St John the Evangelist's Church, Chelford	3g
-St John the Evangelist's Church, Chichester	3g
 St John the Evangelist's Church, Clifton	3g
-St John the Evangelist's Church, Corby Glen	3g
 St John the Evangelist's Church, Cowgill	3g
-St John the Evangelist's Church, Crawshawbooth	3g
-St John the Evangelist's Church, Crosscanonby	3g
-St John the Evangelist's Church, Farnworth	3g
-St John the Evangelist's Church, Greenock	3g
-St John the Evangelist's Church, Gressingham	3g
-St. John the Evangelist's Church in Trzebiatów	3g
-St John the Evangelist's Church, Kirkby Woodhouse	3g
-St John the Evangelist's Church, Kirkdale	3g
 St John the Evangelist's Church, Kirkham	3g
-St John the Evangelist's Church, Lancaster	3g
 St John the Evangelist's Church, Leeds	3g
-St John the Evangelist's Church, Newton Arlosh	3g
 St John the Evangelist's Church, Norley	3g
-St John the Evangelist's Church, Osmotherley	3g
-St. John the Evangelist's Church, Paczków	3Bg
-St John the Evangelist's Church, Perry Barr	3g
-St John the Evangelist's Church, Preston Village, Brighton	3g
-St John the Evangelist's Church, Sandiway	3g
 St John the Evangelist's Church, Truro	3g
-St John the Evangelist's Church, Warrington	3g
 St John the Evangelist's Church, Weston	3g
-St John the Evangelist's Church, Winsford	3g
-St John the Evangelist's Church, Worsthorne	3g
-St John the Evangelist's Church, Yealand Conyers	3g
 St John The Evangelist's Episcopal Church|St John The Evangelist's Episcopal	3g
 St John the Evangelist, Upper Norwood	3g
 St. John the Martyr's Church|St. John the Martyr's	3g
-St. John Theologian's Cathedral in Nicosia	3Bg
 St. John the Precursor Church|St. John the Precursor	3Bg
 St John the Theologian's Church|St John the Theologian's	3g
 St. John Vianney College Seminary	3U
 St. John Vianney Seminary	3U
 St. Jones River|St. Jones	3r
 Stjørdal Church|Stjørdal	3g
-Stjørdal	3ce
+Stjørdal	3ceŤ
 IL Stjørdals-Blink|Stjørdals-Blink IL	3Ot
 Stjørdalselva	3r
 Stjørdalshalsen	3ce
@@ -440,8 +380,6 @@ Lake St. Joseph|St. Joseph	3L
 St. Joseph Island|St. Joseph	3i
 St Joseph Church|St Joseph|St. Joseph	2Bg
 St. Joseph	3Bg
-St Joseph and St Francis Xavier Church, Richmond	3g
-St. Joseph and St. Paulus Catholic Church Klepu	3g
 St. Joseph Atoll	3i
 St. Joseph Basilica	3Bg
 St. Joseph Cathedral, Ciudad Guzmán	3Bg
@@ -455,7 +393,6 @@ St. Joseph Cathedral, Tula de Allende	3Bg
 St. Joseph Catholic Church|St. Joseph Catholic	3g
 St. Joseph Catholic Church Medari	3g
 St Joseph Church, Aldershot	3g
-St. Joseph Church, Edinburgh of the Seven Seas	3Bg
 St. Joseph Church in Klimontów	3Bg
 St Joseph Church, Roehampton	3g
 St Joseph Church, Southampton	3g
@@ -472,8 +409,7 @@ St. Joseph Parish Church|St. Joseph Parish|St Joseph Parish	3Bg
 St. Joseph Parish Complex	3g
 St. Joseph Polish Catholic Church|St. Joseph Polish Catholic	3g
 St. Joseph Pro-Cathedral	3g
-St. Joseph Roman Catholic Church, Nishijin, Kyoto	3g
-St Joseph's Football Club|St Joseph's F.C.|St Joseph's	2Ot
+St Joseph's Football Club|St Joseph's F.C.|St Joseph's	2Otā
 St. Joseph's Church|St. Joseph's|St Joseph's	1Bg
 St Joseph's Cathedral|St Joseph's|St. Joseph's|St. Joseph’s	2Bg
 St Joseph's A.F.C.|St Joseph's	3t
@@ -542,11 +478,9 @@ St. Joseph's Minor Basilica Church|St. Joseph's Minor Basilica	3g
 St. Joseph's on the Brandywine	3g
 St. Joseph's Roman Catholic Church|St. Joseph's Roman Catholic	2g
 St Joseph's Roman Catholic Church, Leigh	3g
-St. Joseph's Roman Catholic Church of Denver	3g
 St. Joseph's Seminary	3U
 Igreja e Seminário de São José|St. Joseph's Seminary and Church|e Seminário de São José|St. Joseph's Seminary and	3Bg
 St. Joseph Swing Bridge|St. Joseph Swing	3o
-St. Joseph the Betrothed Ukrainian Greek Catholic Church|St. Joseph the Betrothed Ukrainian Greek Catholic	3g
 Igreja de São José Operário|St. Joseph the Worker Church|São José Operário|St. Joseph the Worker	3Bg
 St. Joseph the Worker Cathedral, Raiganj	3g
 St. Joseph the Worker Church, Gros Islet	3g
@@ -559,7 +493,6 @@ St. Jude's Cathedral|St. Jude's	3Bg
 St. Jude's Church|St. Jude's	3g
 St Jude's Church, Birmingham	3g
 St. Jude's Church, Glasgow	3g
-St Jude's Church, Hampstead Garden Suburb	3g
 St Jude's Roman Catholic Church|St Jude's Roman Catholic	3g
 St. Jude's Shrine, Jhansi	3g
 St. Julian's Church|St. Julian's	3Bg
@@ -572,6 +505,6 @@ HMCS St. Julien|St. Julien	3N
 St. Jürgen	3g
 St.-Jürgen-Kapelle	3g
 St. Jürgen-Kirche	3g
-St Just	3ce
+St Just	3ceİ
 St Just in Penwith Parish Church|St Just in Penwith Parish	3g
 St. Justinus und St. Laurentius	3g

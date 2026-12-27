@@ -1,7 +1,6 @@
 300 George Street, Brisbane	3ABT
 300 North LaSalle	3ABT
 303 East 51st Street	3AT
-30d-e-f Katowicka Street in Świętochłowice	3k
 Goldman Sachs Tower|30 Hudson Street	2ABT
 30 Hudson Yards	2BT
 30 Kopernika Street in Kraków	3k
@@ -11,7 +10,7 @@ GE Building|30 Rockefeller Plaza	2ABT
 30th Street Bridge|30th Street	3o
 311 South Wacker Drive	2ABT
 31 Building	3ABT
-31 de Octubre	3cn
+31 de Octubre	3cnŜ
 31st Street Bridge|31st Street	3o
 320 South Boston Building	3ABT
 321 North Clark	3ABT
@@ -58,7 +57,6 @@ Bear Stearns World Headquarters|383 Madison Avenue	2ABT
 399 Fremont Street	3ABT
 399 Park Avenue	3ABT
 39 Francuska Street in Zgorzelec	3k
-3a Księcia Józefa Poniatowskiego Street in Prudnik	3k
 3 burės	3ABT
 3 Coins	3M
 3ČSAD	3M

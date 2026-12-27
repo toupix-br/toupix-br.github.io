@@ -8,7 +8,6 @@ Universidade Federal de Alagoas|Federal de Alagoas	3U
 Universidade Federal de Alfenas|Federal University of Alfenas|Federal de Alfenas	3U
 Universidade Federal de Campina Grande|Federal University of Campina Grande|Federal de Campina Grande	3U
 Universidade Federal de Catalão|Federal de Catalão	3U
-Universidade Federal de Ciência e Inovação de Minas Gerais|Federal University of Science and Innovation of Minas Gerais|Federal de Ciência e Inovação de Minas Gerais	1U
 Universidade Federal de Goiás|Federal de Goiás	1U
 Universidade Federal de Itajubá|Federal University of Itajubá|Federal de Itajubá	3U
 Universidade Federal de Jataí|Federal University of Jataí|Federal de Jataí	3U
@@ -60,11 +59,8 @@ Universidade Federal do Rio de Janeiro|Federal University of Rio de Janeiro|Fede
 Universidade Federal do Rio Grande|Federal University of Rio Grande|Federal do Rio Grande	3U
 Universidade Federal do Rio Grande do Norte|Federal University of Rio Grande do Norte|Federal do Rio Grande do Norte	3U
 Universidade Federal do Rio Grande do Sul|Federal University of Rio Grande do Sul|Federal do Rio Grande do Sul	3U
-Museu da Universidade Federal do Rio Grande do Sul|Universidade Federal do Rio Grande do Sul	3Bu
-Universidade Federal dos Recursos Petrolíferos Effurun|Federal University of Petroleum Resource Effurun|Federal dos Recursos Petrolíferos Effurun	3U
 Universidade Federal do Sul da Bahia|Federal University of Southern Bahia|Federal do Sul da Bahia	3U
 Universidade Federal do Sul e Sudeste do Pará|Federal University of South and Southeast of Pará|Federal do Sul e Sudeste do Pará	3U
-Universidade Federal dos Vales do Jequitinhonha e Mucuri|Federal University of the Valleys of Jequitinhonha and Mucuri|Federal dos Vales do Jequitinhonha e Mucuri	3U
 Universidade Federal do Tocantins|Federal do Tocantins	3U
 Universidade Federal do Triângulo Mineiro|Federal University of Triângulo Mineiro|Federal do Triângulo Mineiro	3U
 Fundação Universidade Federal do Vale do São Francisco|Universidade Federal do Vale do São Francisco|Federal do Vale do São Francisco	3U

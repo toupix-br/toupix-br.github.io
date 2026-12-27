@@ -4,12 +4,11 @@ St. Adalbert-Kirche	3g
 St. Adalbert Roman Catholic Church|St. Adalbert Roman Catholic	3g
 St. Adalbert's church|St. Adalbert's	2Bg
 St. Adalbert's Basilica, Buffalo	3Bg
-St Adalbert's Church and Convent of Benedictine	3Bg
 St. Adalbert's in Chicago	3g
 St. Adalbert's Parish	3g
 St. Adamnan's Church, Lonan	3g
 Stad Amsterdam	3N
-Stade	3ce
+Stade	3ceĤ
 Estádio 5 de Julho de 1962|Stade 5 Juillet 1962|5 de Julho de 1962	2E
 Estádio 8 de Maio de 1945|Stade 8 Mai 1945|8 de Maio de 1945	3E
 Stade Abdoulaye Nakoro Cissoko	3E
@@ -42,7 +41,7 @@ Stade Centrafricain	3t
 Stade Chaban-Delmas	2E
 Stade Charles de Gaulle	3E
 Stade Charles-Ehrmann	3E
-Stadecken-Elsheim	3ce
+Stadecken-Elsheim	3ceĤ
 Stade Colmar	3Ot
 Stade Colonel-Amirouche	3E
 Stade d'Abidjan	2t
@@ -99,7 +98,6 @@ Stade Francis-Le Blé	2E
 Stade François Coty|Stade Michel Moretti	2E
 Stade Gabèsien	3t
 Stade Gaston-Petit	3E
-Stade Général Aboubacar Sangoulé Lamizana	3E
 Stade Général Seyni Kountché	2E
 Stade George V	3E
 Stade Germain Comarmond	3E
@@ -130,7 +128,7 @@ Stade Léon-Bollée	3E
 Estádio Léopold Sédar Senghor|Stade Léopold Sédar Senghor|Léopold Sédar Senghor	2E
 St. Adelheid	3g
 Stadelheim Transmitter	3T
-Stadelhofen	3ce
+Stadelhofen	3ceĤ
 Stadelhorn	3m
 Stade Linité	3E
 Stade Louis II	2E
@@ -155,8 +153,8 @@ Stade Municipal de Vieux-Habitants	3E
 Stade Municipale	3E
 Stade Municipal Saint-Symphorien|Stade Saint-Symphorien	2E
 Estádio Mustapha Tchaker|Stade Mustapha Tchaker|Mustapha Tchaker	3E
-Staden	3ce
-Stadensen	3ce
+Staden	3ceď
+Stadensen	3ceĤ
 Stade Nungesser	3E
 Football Club Stade Nyonnais|FC Stade Nyonnais|Stade Nyonnais	2Ot
 Stade Océane	2E
@@ -596,17 +594,17 @@ Stadium Moretti	3E
 Stadium Municipal de Toulouse|Stadium Municipal	2E
 Stadium near the Sombor Gate	3E
 Städjan	3m
-Stadl an der Mur	3ce
+Stadl an der Mur	3ceĊ
 Stadlau Eastern Railway Bridge|Stadlau Eastern Railway	3o
 Stádlec Suspension Bridge|Stádlec Suspension	3Bo
 Mount Stadler|Stadler	3m
 Stadler Berg Observation tower	3T
 Stadler Weiher	3L
-Stadl-Hausruck	3ce
-Stadl-Paura	3ce
-Stadl-Traun	3ce
+Stadl-Hausruck	3ceĊ
+Stadl-Paura	3ceĊ
+Stadl-Traun	3ceĊ
 St. Adolfus	3g
-St. Adolphe	3cn
+St. Adolphe	3cnĖ
 Stadsbrug, Kampen	3Bo
 Stadsbygd Church|Stadsbygd	3Bg
 Stad Schiedam	3N
@@ -615,7 +613,7 @@ Stadshagsberget	3m
 StadsHeer	3ABT
 Stadsholmen	2i
 Stadshusbron	3Bo
-Stadskanaal	3ce
+Stadskanaal	3ceţ
 Stadskasteel Oudaen	3k
 Stadslaankerk	3g
 Stadsmuseum De Hofstadt	3u
@@ -626,7 +624,7 @@ Stadsmuseum Rhenen	3u
 Stadsmuseum Tilburg	3u
 Stadsmuseum 't Schippershof	3u
 Stadspark Groningen	3Bu
-Stadtallendorf	3ce
+Stadtallendorf	3ceĤ
 Stadtarchiv und Stadtmuseum Innsbruck	3u
 Stadtarchiv Wiener Neustadt	3u
 Stadt Bad Ems	3N
@@ -635,7 +633,7 @@ Stadtbahnbrücke	3o
 Stadt Bamberg	3N
 Stadtbefestigung	3Bk
 Stadtbefestigung Grebenstein	3k
-Stadtbergen	3ce
+Stadtbergen	3ceĤ
 Stadt Biel	3N
 Stadt Boppard	3N
 Stadtbredimus	3ce
@@ -647,28 +645,25 @@ Stadtgalerie Mannheim	3u
 Stadtgeschichtliches Museum|Stadtgeschichtliches	3u
 Museum of City History Leipzig|Stadtgeschichtliches Museum Leipzig	3Bu
 Stadtgrabenbrücke	3o
-Stadthagen	3ce
+Stadthagen	3ceĤ
 Stadt Halle	3N
 Stadthallenbrücke	3Bo
 Stadthausbrücke	3o
 Stadthaus Ulm	3Bu
 Stadthistorisches Museum Mainz	3u
 Stadtholder palais	3Bk
-Stadtilm	3ce
+Stadtilm	3ceĤ
 Städtische Galerie Bremen	3u
 Städtische Galerie Delmenhorst	3u
 Städtische Galerie im Park Viersen	3Bu
-Städtische Galerie im Schlosspark Strünkede	3Bu
 Städtische Galerie Rosenheim	3u
 Städtische Kunsthalle Recklinghausen	3Bu
 Städtisches Lapidarium	3u
-Städtisches Museum Am Rykenberg – Wendelin-Leidinger-Haus	3u
 Städtisches Museum Braunschweig	3u
 Städtisches Museum Eisenhüttenstadt	3u
 Städtisches Museum Göttingen	3u
 Städtisches Museum Kalkar	3u
 Städtisches Museum Medebach	3u
-Städtisches Museum Neunkirchen, Lower Austria	3u
 Städtisches Museum Waiblingen	3u
 Städtisches Museum Zirndorf	3u
 Städtische Wessenberg-Galerie	3u
@@ -698,11 +693,11 @@ Stadtkirche St. Wenzel	3g
 Stadtkirche Unserer Lieben Frauen	3g
 Stadtkirche Winterthur	3g
 Stadtkirche Wittenberg	3Bg
-Stadtkyll	3ce
-Stadtlauringen	3ce
-Stadtlengsfeld	3ce
+Stadtkyll	3ceĤ
+Stadtlauringen	3ceĤ
+Stadtlengsfeld	3ceĤ
 Stadt Linz	3N
-Stadtlohn	3ce
+Stadtlohn	3ceĤ
 Stadtmuseum Abensberg	3u
 Stadtmuseum Aichach	3u
 Stadtmuseum Baden-Baden	3u
@@ -728,7 +723,6 @@ Stadtmuseum Heimathaus	3u
 Stadtmuseum Hildburghausen	3Bu
 Stadtmuseum Hofheim	3u
 Stadtmuseum Hollabrunn Alte Hofmühle	3u
-Stadtmuseum im Augustinerkloster Bad Langensalza	3u
 Stadtmuseum im Prinz-Max-Palais	3u
 Stadtmuseum im Schweizer Hof	3u
 Stadtmuseum Iserlohn	3Bu
@@ -747,7 +741,6 @@ Stadtmuseum Nordhorn	3u
 Stadtmuseum Oldenburg	3u
 Stadtmuseum Pforzheim	3u
 Stadtmuseum Riesa	3u
-Stadtmuseum Saalfeld im Franziskanerkloster	3Bu
 Stadtmuseum Schongau	3u
 Stadtmuseum Schorndorf	3u
 Stadtmuseum Schwandorf	3u
@@ -764,7 +757,7 @@ Stadtmuseum Wiener Neustadt	3Bu
 Stadtmuseum Wittenberge	3u
 Stadtmuseum Zella-Mehlis	3Bu
 Stadtmuseum Zweibrücken	3u
-Stadtoldendorf	3ce
+Stadtoldendorf	3ceĤ
 Stadtpalais Liechtenstein	3Bku
 Stadtpalais Waldburg-Wolfegg	3k
 Stadtparksteg	3o
@@ -781,18 +774,18 @@ Stadtpfarrkirche Stockerau	3u
 Stadtpfarrkirche Traun	3g
 Stadtpfarrkirche Vöcklabruck	3g
 Stadt Potsdam	3N
-Stadtprozelten	3ce
+Stadtprozelten	3ceĤ
 Stadt Rapperswil	3N
-Stadtroda	3ce
+Stadtroda	3ceĤ
 Stadt Rüdesheim	3N
-Stadtschlaining	3ce
+Stadtschlaining	3ceĊ
 Stadtschloss Eisenach	3Bk
 Stadtschloss Jena	3Bk
 Stadtschloss Kassel	3Bk
 Stadtschloss Krefeld	3Bk
 Stadt Schönebeck	3N
 Stadtsee	3L
-Stadtsteinach	3ce
+Stadtsteinach	3ceĤ
 Stadttheater Lindau	3g
 Stadttor	3T
 Stadtturm	2BT
@@ -803,15 +796,14 @@ Stadtturm Straubing	3BT
 Stadtturm Vilshofen	3T
 Stadt- und Bergbaumuseum	3u
 Stadt- und Dampfmaschinenmuseum Werdau	3u
-Stadt und Heimatgeschichtliches Museum Uetersen	3u
 Stadt- und Hochstiftmuseum	3u
 Stadt- und Regionalmuseum Perleberg	3u
 Stadt-Viadukt und Ruhrbrücke Mülheim	3o
 Stadt Vöcklabruck	3N
-Stadt Wehlen	3ce
+Stadt Wehlen	3ceĤ
 Stadtweiher	3L
 Stadt Wien	3N
-Stadt Winterthur (Kreis 1)	3ce
+Stadt Winterthur (Kreis 1)	3ceĚ
 Stadt Würzburg	3N
-Stadum	3ce
+Stadum	3ceĤ
 Igreja de St Adwen|Church of St Adwen|St Adwen	3g

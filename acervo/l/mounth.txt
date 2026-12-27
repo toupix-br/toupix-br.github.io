@@ -97,7 +97,7 @@ Mount Hatobuki|Hatobuki	3m
 Mount Hatsuka|Hatsuka	3m
 Mount Havener|Havener	3m
 Mount Hāwea|Hāwea	3m
-Mount Hawke	3ce
+Mount Hawke	3ceİ
 Mount Hawkes|Hawkes	3m
 Mount Hawkins|Hawkins	3m
 Mount Hawthorne|Hawthorne	3m
@@ -114,8 +114,8 @@ Mount Hayward|Hayward	3m
 Mount Hazlett|Hazlett	3m
 Mount Hazon|Hazon	3m
 Mount Head|Head	3m
-Mount Healthy	3cn
-Mount Healthy Heights	3cn
+Mount Healthy	3cnƇƬ
+Mount Healthy Heights	3cnƇƬ
 Mount Healy|Healy	3m
 Mount Heber|Heber	3m
 Mount Hebo|Hebo	3m
@@ -159,7 +159,7 @@ Mount Herbert / Te Ahu Pātiki|Herbert / Te Ahu Pātiki	3m
 Mount Hercules|Hercules	3m
 Mount Heret|Heret	3m
 Mount Hermanson|Hermanson	3m
-Mount Hermon	3cn
+Mount Hermon	3cnƇƓƴ
 Mount Hermon Female Seminary|Hermon Female Seminary	3U
 Mount Herr|Herr	3m
 Mount Herschel|Herschel	2m
@@ -245,8 +245,8 @@ Mount Holdsworth|Holdsworth	3m
 Mount Hollingshead|Hollingshead	3m
 Mount Hollingsworth|Hollingsworth	3m
 Mount Holloway|Holloway	3m
-Mount Holly	2cn
-Mount Holly Springs	3cn
+Mount Holly	2cnƇƦƨ
+Mount Holly Springs	3cnƇƯ
 Mount Hollywood|Hollywood	3m
 Mount Holmboe|Holmboe	3m
 Mount Holmes|Holmes	3m
@@ -265,12 +265,12 @@ Mount Hongu|Hongu|Hongū	3m
 Mount Hōō	3m
 USS Mount Hood|Mount Hood	3N
 Mount Hood Railroad|Hood Railroad	3Bu
-Mount Hood Village	3cn
+Mount Hood Village	3cnƇƮ
 Mount Hook|Hook	3m
 Mount Hooker|Hooker	2m
 Mount Hōonji|Hōonji	3mv
 Monte Hope|Mount Hope|Hope	2m
-Mount Hope|Hope	2cmn
+Mount Hope|Hope	2cmnƇ
 Mount Hope Bridge|Hope Bridge|Mount Hope	3Bo
 Mount Hopeful|Hopeful	3m
 Mount Hopeless|Hopeless	2m
@@ -282,7 +282,7 @@ Mount Hōrai|Hōrai	3m
 Mount Horaiji|Horaiji	3m
 Mount Hordern|Hordern	3m
 Horebe|Mount Horeb|Horeb	2m
-Mount Horeb|Horeb	3cmn
+Mount Horeb|Horeb	3cmnƇƶ
 Mount Hornaday|Hornaday	3m
 Mount Horne|Horne	3m
 Mount Hornsby|Hornsby	3m

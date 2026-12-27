@@ -25,7 +25,7 @@ Mount Ganos|Ganos	3m
 Mount Ganseki|Ganseki	3mv
 Mount Ganymede|Ganymede	3m
 Mount Garan|Garan	3mv
-Gardiner|Mount Gardiner	3cmn
+Gardiner|Mount Gardiner	3cmnƇ
 Mount Gardiner|Gardiner	3m
 Mount Gardner|Gardner	3m
 Mount Garfield|Garfield	3m
@@ -43,7 +43,7 @@ Mount Gauss	3m
 Mount Gavaghan|Gavaghan	3m
 Mount Gawn|Gawn	3m
 Mount Gayong|Gayong	3m
-Mount Gay-Shamrock	3cn
+Mount Gay-Shamrock	3cnƇ
 Mount GEC	3m
 Mount Gede|Gede	2mv
 Mount Gede-Pangrango National Park|Gede-Pangrango National Park|Mount Gede-Pangrango	2BP
@@ -77,7 +77,7 @@ Mount Gibraltar|Gibraltar	3m
 Mount Giddings|Giddings	3m
 Mount Gifford|Gifford	3m
 Mount Gilbert|Gilbert	2mv
-Mount Gilead	3cn
+Mount Gilead	3cnƇƦƬ
 Mount Giles|Giles	3m
 Mount Gillmor|Gillmor	3m
 Mount Gilmour|Gilmour	3m
@@ -132,7 +132,7 @@ Mount Gordon|Gordon	3mv
 Mount Gorecki|Gorecki	3m
 Mount Gorham|Gorham	3m
 Mount Gorman|Gorman	3m
-Gorman|Mount Gorman	2Mcmn
+Gorman|Mount Gorman	2McmnƇƦƲ
 Mount Gorogoro|Gorogoro	3m
 Mount Gorongosa|Gorongosa	3m
 Mount Gorton|Gorton	3m
