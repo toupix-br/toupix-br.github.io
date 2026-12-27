@@ -22,7 +22,7 @@ const fmt = n => Math.round(n).toLocaleString("en-US");
 // Nenhuma é montada no começo: cada uma vira lista pronta só quando aparece (o celular agradece).
 // 30/11: outras grafias comuns que faltavam nas listas geradas (ex.: "Nova Iorque" valia ULTRA pela Wikipédia em vez de COMUM)
 const APELIDO_EXTRA = { novayork:["Nova Iorque","NY","NYC"], newyork:["Nova Iorque"], newyorkcity:["Nova Iorque"], moscou:["Moscovo"], moscow:["Moscovo"], teera:["Teerão"], toquio:["Tokio"],
-  amsterda:["Amesterdão","Amsterdã"], amsterdam:["Amesterdão","Amsterdã"], hanoi:["Hanói"], cairo:["O Cairo"], kiev:["Kyiv","Quieve"], pequim:["Beijing"], nouakchott:["Nuaquechote"] };
+  amsterda:["Amesterdão","Amsterdã"], amsterdam:["Amesterdão","Amsterdã"], hanoi:["Hanói"], cairo:["O Cairo"], kiev:["Kyiv","Quieve"], pequim:["Beijing"], nouakchott:["Nuaquechote"], burkinafaso:["Burkina"], bahrein:["Bareine","Barém"] };
 const NIV = ["c","r","e","m","l","u"];
 // listas completas (o que não está nelas não vale); as outras aceitam conferência online
 const FECHADAS = new Set(["nota","vizinhos","lusofonia","hispano","sedes","zodiaco","brasileirao","presidentes","capitaisbr","capitais","elementos","africa","constelacoes"]);
