@@ -4,7 +4,7 @@
    Deus novo: ponha na lista DEUS. Tudo que não muda fica guardado pronto numa telinha (P$), pra não pesar no celular: por quadro é só colar imagem.
      luz = a cor do brilho ("r,g,b"); C = as cinco cores da força dele, da mais escura pra mais clara; ceu = a cor que escurece a sala;
      aureola(ro, th, q) = a cor de cada ponto da auréola (ro = 0 no meio, 1 na ponta; th = ângulo; q = 0 a 1, o passo do giro);
-     maos = onde ficam as mãos (fração do desenho), que é de onde a força sai; nuvem e pedra = as cores do que voa em volta.
+     maos = onde ficam as mãos (fração do desenho), que é de onde a força sai; olhar = tamanho do clarão dos olhos (1 = o normal; menos em rosto pequeno); nuvem e pedra = as cores do que voa em volta.
    Com "menos animação" (reduz) fica tudo parado: a auréola, a luz e as nuvens aparecem, mas nada gira, pisca nem cai. */
 (function () {
   "use strict";
@@ -17,7 +17,7 @@
 
   const DEUS = {
     // Zeus: disco de ouro com a barra grega, doze raios em zigue-zague na volta, e a tempestade rodando
-    zeus: { luz: "120,185,255", C: ["#14348c", "#2f74d8", "#6cc0ff", "#cdeaff", "#ffffff"], ceu: "5,8,36", maos: [[.166, .27], [.8, .19]], nuvem: ["#141a3c", "#28315e", "#454f86", "#727db4", "#b2bce4"], pedra: ["#2a3050", "#59628a", "#8e98bc", "#c6cee4", "#ffffff"], raios: true, leque: true, alto: true,
+    zeus: { luz: "120,185,255", C: ["#14348c", "#2f74d8", "#6cc0ff", "#cdeaff", "#ffffff"], ceu: "5,8,36", maos: [[.235, .2], [.63, .17]], nuvem: ["#141a3c", "#28315e", "#454f86", "#727db4", "#b2bce4"], pedra: ["#2a3050", "#59628a", "#8e98bc", "#c6cee4", "#ffffff"], raios: true, leque: true, alto: true,
       aureola: (ro, th, q) => { const v = th / PI2;
         if (ro > .735) { const l = dente(v + q / 12, 12), m = dente(v + q / 12 + 1 / 24, 12), z = (Math.abs((ro * 14) % 2 - 1) - .5) * .16, a = 1 - (ro - .735) / .265, b = 1 - (ro - .735) / .15; if (Math.abs(l + z) < .21 * a) return Math.abs(l + z) < .07 * a ? "#ffffff" : Math.abs(l + z) < .14 * a ? "#a4dcff" : "#3a8cff"; if (b > 0 && Math.abs(m) < .13 * b) return Math.abs(m) < .05 * b ? OURO[4] : OURO[2]; return null; }
         if (ro > .72 || (ro < .662 && ro > .646)) return OURO[ro > .72 ? 3 : 2]; if (ro > .662) { const k = Math.floor((ro - .662) / .058 * 7), c = Math.floor(((v + q / 12) * 48 % 1 + 1) % 1 * 8); return GREGA[Math.min(6, k)][c] === "1" ? OURO[4] : "#1a2a6c"; }
@@ -98,7 +98,7 @@
     const K = quadro(id, o), X = DEUS[id], { agora: T, caixa: c, W, abre = 1, forca = 0, carga = 0, some = 1, reduz, b } = o, v = some * Math.min(1, abre); if (v <= 0) return; const M = X.maos.map(([x, y]) => [c.x + c.w * x, c.y + c.h * y]), k = c.h / b.img.height * (b.zoom || 4);
     g.save(); g.globalCompositeOperation = "lighter"; M.forEach(([x, y], i) => { const r = c.h * (.3 + carga * .5) * (reduz ? 1 : 1 + .12 * Math.sin(T / 130 + i * 2)); g.globalAlpha = (.5 + carga * .4) * v; cola(g, brilho(id), x, y, r, r); });
     // olhos: o clarão comprido
-    b.olhos.forEach(([ox, oy]) => { const x = c.x + (ox + 1) * k, y = c.y + (oy + 1) * k, l = c.h * (.17 + carga * .2) * (reduz ? 1 : 1 + .2 * Math.sin(T / 170)); g.globalAlpha = .8 * v; cola(g, brilho(id), x, y, l, l * .13); cola(g, brilho(id), x, y, l * .3, l * .3); }); g.globalCompositeOperation = "source-over";
+    b.olhos.forEach(([ox, oy]) => { const x = c.x + (ox + 1) * k, y = c.y + (oy + 1) * k, l = c.h * (.17 + carga * .2) * (X.olhar || 1) * (reduz ? 1 : 1 + .2 * Math.sin(T / 170)); g.globalAlpha = .8 * v; cola(g, brilho(id), x, y, l, l * .13); cola(g, brilho(id), x, y, l * .3, l * .3); }); g.globalCompositeOperation = "source-over";
     if (!reduz) { // arco de uma mão até a outra, por cima da cabeça
       if (M.length > 1 && X.raios) { const f = T % 1700; if (f < 300 || carga > .15) { g.globalAlpha = v * (Math.floor(T / 45) % 3 ? .9 : .35); const s = Math.floor(T / 60), y = c.y - c.h * .02; relampago(g, M[0][0], M[0][1], c.x + c.w / 2, y, c.h * .0055, s, X.C, 2); relampago(g, c.x + c.w / 2, y, M[1][0], M[1][1], c.h * .0055, s + 3, X.C, 2); } }
       if (X.fagulha) X.fagulha(g, K); else { const D = pincel(g, Math.max(1.5, c.h * .006)); for (let i = 0; i < 34 - leve * 12; i++) { const t = (T / (1900 + sorte(i, 91) * 1500) * (1 + forca * .6 + carga) + sorte(i, 92)) % 1, a = sorte(i, 93) * 2 - 1; g.globalAlpha = Math.sin(t * Math.PI) * v; D.p(c.x + c.w / 2 + a * Math.min(W * .5, c.w * .62) + Math.sin(t * 7 + i) * c.h * .02, c.y + c.h * (1.02 - t * (1 + sorte(i, 94) * .4)), D.s * (1 + (i % 3 === 0)), D.s * (1 + (i % 3 === 0)), i % 4 ? X.C[2 + i % 3] : OURO[4]); } } }
@@ -119,7 +119,7 @@
   }
   /* ----- a chegada: a sala vira noite, dois olhos enormes abrem no céu, três raios rasgam o chão, a coluna de luz desce e ele aparece dentro dela ----- */
   function entra(g, id, f, o) {
-    const K = quadro(id, o), X = DEUS[id], { caixa: c, W, H, b, agora } = o, cx = c.x + c.w / 2, base = c.y + c.h, C = X.C; if (!P$["pronto" + id]) { P$["pronto" + id] = 1; const h = tela(4, 4).getContext("2d"), q = { ...o, abre: 1, some: 1 }; tras(h, id, q); frente(h, id, q); }   // tudo dele já fica desenhado no primeiro quadro, com a tela ainda escura, pra não engasgar no meio da chegada
+    const K = quadro(id, o), X = DEUS[id], { caixa: c, W, H, b, agora } = o, cx = c.x + c.w / 2, base = c.y + c.h, C = X.C; const falta = (X.antes || [])[P$["antes" + id] | 0]; if (falta) { P$["antes" + id] = (P$["antes" + id] | 0) + 1; falta(); } else if (!P$["pronto" + id]) { P$["pronto" + id] = 1; const h = tela(4, 4).getContext("2d"), q = { ...o, abre: 1, some: 1 }; tras(h, id, q); frente(h, id, q); }   // tudo dele já fica desenhado no primeiro quadro, com a tela ainda escura, pra não engasgar no meio da chegada. antes = as peças pesadas, uma por quadro (Osíris e Seth)
     g.save(); const noite = ate(f, 0, 380) * (1 - ate(f, 1500, 2300)); claro(g, W, H, .86 * noite, `rgb(${X.ceu})`);
     if (X.presagio) X.presagio(g, f, K); else olhosNoCeu(g, id, f, o);
     // a coluna de luz e ele descendo dentro dela
@@ -134,9 +134,9 @@
   /* ----- a despedida: a luz sai de dentro dele, a auréola se parte e ele sobe de volta pro céu numa coluna de luz ----- */
   function cai(g, id, f, o) {
     const K = quadro(id, o), X = DEUS[id], { caixa: c, W, H, b } = o, cx = c.x + c.w / 2, base = c.y + c.h, cy = c.y + c.h * .42, C = X.C; g.save();
-    const parte = ate(f, 620, 1250), vai = ate(f, 1000, 2050); tras(g, id, { ...o, some: 1 - parte, carga: ate(f, 0, 600), abre: 1 + parte * .5 }); const treme = f < 1000 ? Math.sin(f / 12) * c.h * .008 : 0, sobe = vai * vai * c.h * (X.desce ? -1.1 : 1.5); if (X.desce) { g.beginPath(); g.rect(-20, -20, W + 40, base + c.h * .03 + 20); g.clip(); }
+    const parte = ate(f, 620, 1250), vai = ate(f, 1000, 2050); tras(g, id, { ...o, some: 1 - parte, carga: ate(f, 0, 600), abre: 1 + parte * .5 }); if (X.fundo && f > 620) { X.fundo(g, f, K); g.globalAlpha = 1; } const treme = f < 1000 ? Math.sin(f / 12) * c.h * .008 : 0, sobe = vai * vai * c.h * (X.desce ? -1.1 : 1.5); if (X.desce) { g.beginPath(); g.rect(-20, -20, W + 40, base + c.h * .03 + 20); g.clip(); }
     if (f > 900 && X.coluna !== false) { const v = ate(f, 900, 1100) * (1 - ate(f, 1850, 2300)); g.globalCompositeOperation = "lighter"; [[1, .3], [.5, .6]].forEach(([k, a]) => { const l = c.w * .5 * k * v, L = g.createLinearGradient(cx - l, 0, cx + l, 0); L.addColorStop(0, `rgba(${X.luz},0)`); L.addColorStop(.5, `rgba(${k < 1 ? "255,255,255" : X.luz},${a * v})`); L.addColorStop(1, `rgba(${X.luz},0)`); g.fillStyle = L; g.fillRect(cx - l, 0, l * 2, base); }); g.globalCompositeOperation = "source-over"; }
-    boneco(g, b.aberta, c, 1 - ate(f, 700, 1000), treme, 0); boneco(g, b.branco, c, (f < 700 ? .35 + .35 * Math.sin(f / 40) : 1) * (1 - ate(f, 1500, 2050)), treme, -sobe, 1 - vai * .35, 1);
+    boneco(g, b.aberta, c, 1 - ate(f, 700, 1000), treme, 0); boneco(g, b.branco, c, (f < 700 ? .35 + .35 * Math.sin(f / 40) : 1) * (1 - ate(f, 1500, 2050)), treme, -sobe, 1 - vai * .35, 1); if (!X.desce && vai > 0) { const q = 1 - vai * .35; g.globalCompositeOperation = "lighter"; g.globalAlpha = Math.min(1, vai * 5) * (1 - ate(f, 1700, 2050)); [1.5, .9].forEach(k => cola(g, brilho(id), cx, c.y + c.h - sobe, c.w * k * q, c.h * .34 * k * q)); g.globalCompositeOperation = "source-over"; }   // uma nuvem de luz embaixo dele, pra subir sem aparecer a base cortada
     // feixes saindo do peito
     g.globalCompositeOperation = "lighter"; const fx = ate(f, 80, 700) * (1 - ate(f, 1000, 1400)); if (fx > 0) for (let i = 0; i < 9; i++) { const a = i / 9 * PI2 + f / 2600, l = Math.max(W, H) * fx, e = .05 + .04 * sorte(i, 5), L = g.createRadialGradient(cx, cy, 0, cx, cy, l); L.addColorStop(0, `rgba(255,255,255,${.75 * fx})`); L.addColorStop(.3, `rgba(${X.luz},${.4 * fx})`); L.addColorStop(1, `rgba(${X.luz},0)`); g.fillStyle = L; g.beginPath(); g.moveTo(cx, cy); g.lineTo(cx + Math.cos(a - e) * l, cy + Math.sin(a - e) * l); g.lineTo(cx + Math.cos(a + e) * l, cy + Math.sin(a + e) * l); g.fill(); } g.globalAlpha = Math.min(1, fx + parte) * (1 - ate(f, 1300, 2100)); cola(g, brilho(id), cx, cy - sobe, c.h * (.6 + fx), c.h * (.6 + fx)); g.globalCompositeOperation = "source-over"; g.globalAlpha = 1;
     // a auréola vira caco de ouro e a sala se enche de fagulha
