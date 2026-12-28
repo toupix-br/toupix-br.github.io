@@ -708,7 +708,7 @@
     const y = Math.round(base + escala * 1.25 + Math.max(0, livre - escala * 1.25) * 0.5);
     const ordem = Array.from({ length: n }, (_, s) => s).sort((a, b) => Math.abs(a + 0.5 - n / 2) - Math.abs(b + 0.5 - n / 2) || a - b);
     return ordem.map(s => { const x = Math.round(ini + slot * (s + 0.5)), lin = umaLinha ? 0 : s % 2;
-      return { x, y, escala, placa: { x: Math.round(Math.max(2, Math.min(w - 2 - pw, x - pw / 2))), y: y + 2 + lin * (ph + 2), w: pw, h: ph } }; });
+      return { x, y, escala, placa: { x: Math.round(Math.max(L.deita || 2, Math.min(w - (L.deita || 2) - pw, x - pw / 2))), y: y + 2 + lin * (ph + 2), w: pw, h: ph } }; });
   }
 
   let J = null;   // o andar de agora
@@ -743,7 +743,7 @@
     J.jog.forEach((j, i) => { const f = lay.fila[i]; j.casa = f; j.escala = j.vivo ? f.escala : Math.round(f.escala * 0.55); j.y = j.vivo ? f.y : Math.round(f.y - f.escala * 0.35); if (j.x == null) j.x = f.x; });
     if (J.mar) { const X = lay.fila.map(f => f.x).sort((a, b) => a - b), vao = Math.min(W, ...X.slice(1).map((x, i) => x - X[i])); J.jog.forEach(j => { j.barco = Math.round(Math.min(j.escala * 0.8, vao * 0.49)); }); lay.fila.forEach(f => { f.placa.y += Math.round(f.escala * 0.12) + P; }); }
     if (CF) { const g = CF.getContext("2d"); g.fillStyle = "#07050a"; g.fillRect(0, 0, W, H); }
-    arruma();
+    arruma(); if (J.larg && J.larg !== W) J.jog.forEach(j => { j.x = j.alvo; }); J.larg = W;   // virou o celular no meio da luta: cada um já aparece no lugar novo
   }
   // Masmorra só de chefões, tela deitada: metade da turma de cada lado e o chefão no meio, bem maior (eu fico do lado esquerdo, o mais perto dele)
   function abreRoda(lay) {

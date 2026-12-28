@@ -1,5 +1,5 @@
 /* ================= MASMORRA SOZINHO (24/12/2026, pedido do quito) =================
-   A mesma luta da Masmorra só de chefões (masmorra-poker.js, js/masmorra-mesa.js), pra uma pessoa: 3 vidas, sem tempo de partida, vale até onde a pessoa chegar.
+   A mesma luta da Masmorra só de chefões (masmorra-poker.js, js/masmorra-mesa.js), pra uma pessoa: 5 vidas, sem tempo de partida, vale até onde a pessoa chegar.
    - Como funciona por dentro: a "sala" fica na memória deste aparelho. Enquanto ON.solo está ligado, FB (o banco) é o LOCAL daqui, então nada vai pro Firebase, não cria sala
      e funciona sem internet. O resto do jogo não sabe a diferença: quem está sozinho é o líder de uma sala de um.
    - O relógio para quando a pessoa troca de aba ou de aplicativo (LOCAL.now).
@@ -8,10 +8,10 @@
    - A vida do chefão pra uma pessoa: vidaChefe, no masmorra-poker.js. As vidas: SO_VIDAS. Só existe na versão só de chefões (MASM_VERSAO). */
 const SO_VIDAS = 5, SO_CH = "tpMasmSo", SO_UID = "eu";
 Object.assign(STR.pt, { mSoDesc:"tem coisa acordada lá embaixo", mSoTxt:"Cada andar esconde um monstro. Sua única arma é a resposta: quanto mais rara, mais dói.", mSoItens:"A cada 2 chefões, a roleta mostra 3 destes e você leva 1 até o fim. Repetiu, sobe de nível:", mSoItDica:"toque num item pra ver o que ele faz", mSoVai:"JOGAR SOZINHO ▼", mSoAmigos:"COM AMIGOS", mSoAmigosD:"Cada um no seu celular. A sala toda luta junto contra os chefões.",
-  mSoRec:"🏆 Seu recorde: {n}", mSoSemRec:"3 ❤ · sem tempo de partida", mSoChefe1:"1 chefão", mSoChefeN:"{n} chefões", mSoFim:"FIM DA DESCIDA", mSoCaiu:"VOCÊ CAIU", mSoFechou:"AS CARTAS VÃO BATER…", mSoCalado:"VOCÊ NÃO JOGOU",
+  mSoRec:"🏆 Seu recorde: {n}", mSoSemRec:"5 ❤ · sem tempo de partida", mSoChefe1:"1 chefão", mSoChefeN:"{n} chefões", mSoFim:"FIM DA DESCIDA", mSoCaiu:"VOCÊ CAIU", mSoFechou:"AS CARTAS VÃO BATER…", mSoCalado:"VOCÊ NÃO JOGOU",
   mSoT0:"NÃO FOI DESTA VEZ", mSoT1:"1 CHEFÃO DERRUBADO", mSoTN:"{n} CHEFÕES DERRUBADOS", mSoParou:"Quem te parou: <b>{x}</b>", mSoNovo:"🏆 RECORDE NOVO!", mSoDeNovo:"↻ DE NOVO" });
 Object.assign(STR.en, { mSoDesc:"something down there is awake", mSoTxt:"Every floor hides a monster. Your only weapon is your answer: the rarer it is, the more it hurts.", mSoItens:"Every 2 bosses, the slot machine shows 3 of these and you keep 1 until the end. Repeats level up:", mSoItDica:"tap an item to see what it does", mSoVai:"PLAY ALONE ▼", mSoAmigos:"WITH FRIENDS", mSoAmigosD:"Each player on their own phone. The whole room fights the bosses together.",
-  mSoRec:"🏆 Your best: {n}", mSoSemRec:"3 ❤ · no match clock", mSoChefe1:"1 boss", mSoChefeN:"{n} bosses", mSoFim:"END OF THE LINE", mSoCaiu:"YOU FELL", mSoFechou:"THE CARDS ARE ABOUT TO HIT…", mSoCalado:"NO CARDS PLAYED",
+  mSoRec:"🏆 Your best: {n}", mSoSemRec:"5 ❤ · no match clock", mSoChefe1:"1 boss", mSoChefeN:"{n} bosses", mSoFim:"END OF THE LINE", mSoCaiu:"YOU FELL", mSoFechou:"THE CARDS ARE ABOUT TO HIT…", mSoCalado:"NO CARDS PLAYED",
   mSoT0:"NOT THIS TIME", mSoT1:"1 BOSS DEFEATED", mSoTN:"{n} BOSSES DEFEATED", mSoParou:"Stopped by: <b>{x}</b>", mSoNovo:"🏆 NEW RECORD!", mSoDeNovo:"↻ AGAIN" });
 
 /* ----- o banco de mentira: a sala rooms/SOLO mora aqui; qualquer outro caminho vai pro Firebase de verdade, quando ele existir ----- */
