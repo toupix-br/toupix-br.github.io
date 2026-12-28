@@ -6,7 +6,7 @@ Rua Dálmatas 101|101 Dalmatian Street	2Sd
 Rua da Matriz	3ĉ
 Rua das Flores	3Sqr
 Rua de la Paix	3f
-A Rua do Delfim Verde|Green Dolphin Street	2fď
+A Rua do Delfim Verde|Green Dolphin Street	2fďƇ
 Rua dos Bobos	3bfă
 Rua dos Prazeres|52nd Street	3f
 Rua do Zoo 64|64 Zoo Lane	2Sd
@@ -23,7 +23,7 @@ Ruan Mei	3v
 Ruanskaya deva po prozvishchu Pyshka	3fĀ
 Ruas Da Amargura	3ă
 Ruas da Glória|Streets of Gloria	3f
-A Rua Sem Nome|The Street with No Name	3f
+A Rua Sem Nome|The Street with No Name	3fƇ
 Rua Sésamo	3Sr
 Ruas Rivais	3fĄĊ
 Rubaai	3fĄ
@@ -36,8 +36,11 @@ Rubbadubbers	3Sr
 Rubbeldiekatz	3fĄĊ
 Rubber	2flĄď
 Rubber and Pencil	3f
-Rubber Bandits	3gjĜ
+Rubber Band	3ƀ
+Rubberband Banks	3Ɓ
+Rubber Bandits	3gjĜƊ
 rubber bridge	3jk
+Rubber Bullets	3Żƃ
 Rubberface	3f
 The Rubber Gun	3fĂ
 Rubber Heels	3f
@@ -65,7 +68,7 @@ The Rube and the Baron	3f
 Ruben	2pv
 Ruben Andrade	3p
 Ruben Blades Is Not My Name	3fĄ
-Ruben Brandt, Collector	3f
+Ruben Brandt, Collector	3fƈ
 Ruben Chagar	3e
 Ruben Guthrie	3fĄ
 Rubenow-Tafel	3q
@@ -81,26 +84,26 @@ Rubi	1frĂ
 Rubia's Jungle	3fĂ
 Rubick	3v
 Rubicon	3Sgjr
-Rubies of Eventide	3gj
+Rubies of Eventide	3gjƊ
 Rubikon	3fs
 Rubik's Cube Boy	3p
-Rubik's Games	3gj
+Rubik's Games	3gjƊ
 Rubik's Puzzle Match	3jk
-Rubik's Puzzle World	3gj
+Rubik's Puzzle World	3gjƉ
 Rubik, the Amazing Cube	3Sr
 Rubina	3e
 Rubin and Ed	3fā
 The Rubin Report	3Sr
 Rubinrot	3fstĄċď
-Ruby Red|Rubinrot	3lęĚ
+Ruby Red|Rubinrot	3lęĚƃ
 Rubí rebelde	3SrĖ
 Rubirosa	3Sr
 Rubljovka – Road to Bliss	3ă
 Rub Love	3āċ
 A Rubovian Legend	3Sr
-The Rub Rabbits!	3gj
+The Rub Rabbits!	3gjƉ
 Rubt	3Sr
-Ruby	1SefprtĂĔ
+Ruby	1SefprtĂĔŽƖ
 Ruby, a Conspiração do Silêncio|Ruby	3fā
 Ruby Allen	3p
 Ruby and Oswald	3f
@@ -122,14 +125,14 @@ Ruby Duby Hub Dub	3Sr
 Ruby Finch	3p
 Ruby Fruit	3fā
 Rubyfruit Jungle	3l
-Ruby Gentry	3f
+Ruby Gentry	3fƇ
 Ruby Gillman, Teenage Kraken	2f
 Ruby Gloom	3Sd
 Ruby, Gold and Malachite	3q
 Ruby Hoshino	3e
 Ruby House	3fĊ
 Ruby in Paradise	3fāď
-The Ruby in the Smoke	2lăďě
+The Ruby in the Smoke	2lăďěƍ
 Ruby Is Dead	3f
 Ruby Jean and Joe	3fāĊ
 Ruby & Jodi: A Cult of Sin and Influence	3Sr
@@ -143,8 +146,8 @@ Ruby Mitchell	3p
 The Ruby of Kishmoor	3l
 The Ruby Prince	3l
 Tais-toi !|Ruby & Quentin	2făĊċ
-Ruby Ring	3Srĕ
 The Ruby Ring	2Sfrā
+Ruby Ring	3Srĕ
 Ruby Romaine	3p
 Ruby Rose	3ev
 Ruby Ruby Love	3Srĕ
@@ -181,6 +184,7 @@ Rudder	3e
 Rudderless	2fĄ
 Ruddigore	3o
 Rudd's New Selection	3f
+Rude	2ž
 Rude Awakening	2ScfrĀĊ
 Rude Awakenings	3Sr
 Rude Boy	3fĀ
@@ -213,7 +217,7 @@ Rudobel Republic	3fĂ
 Rudo e Cursi|Rudo y Cursi	3făĊ
 Rudolf	3uv
 Rudolf Andersson	3ep
-Rudolf and Ippaiattena	3Sadf
+Rudolf and Ippaiattena	3Sadfƈ
 Rudolf Hagen	3e
 Vertumnus|Rudolf II as Vertumnus	2q
 Rudolf Nureyev. Island of His Dreams	3Ą
@@ -221,7 +225,7 @@ Rudolf's Gold	3ĄĊ
 Rudolf Ushiromiya	3ev
 Rudolf von Goldenbaum	3e
 Rudolph	3ep
-Rudolph and Frosty's Christmas in July	3fĂĈ
+Rudolph and Frosty's Christmas in July	3fĂĈƈ
 Rudolph Cobrato	3ep
 Rudolph Holiday	3v
 Rudolph Niaflem	3e
@@ -229,7 +233,7 @@ Rudolpho	3p
 As Doces Iguarias de Rudolph|Rudolph's Bakery	3Sr
 Rudolph's Shiny New Year	3Ĉ
 Rudolph Tegner	3fă
-Rudolph the Red-Nosed Reindeer	2fgj
+Rudolph the Red-Nosed Reindeer	2fgjƈƉƌ
 Rudo Surebrec	3e
 Rudra	2fĀĄċ
 Rudraksh	3fsăċ
@@ -247,7 +251,7 @@ Rudra: The Edge of Darkness	3Sr
 Rudravanam PS	3Sr
 Rudraveena	2SfrĀ
 Rudy	2efpvā
-The Jungle Book|Rudyard Kipling's The Jungle Book	1gjluĄċďġ
+The Jungle Book|Rudyard Kipling's The Jungle Book	1gjluĄċďġƉƊƌ
 Rudy Gillespie	3p
 Rudy Habibie	3fĄ
 Rudy Huxtable	3p
@@ -290,7 +294,7 @@ Rue Mosnier com bandeiras|The Rue Mosnier Dressed with Flags	3q
 Rue Noir	3gj
 Rue princesse	3fāĊ
 Ruescott Melshi	3p
-Rue Valley	3gjĜĠ
+Rue Valley	3gjĜĠƉƊƌ
 R U Faster Than a Redneck?	3Sr
 Ruffa & Ai	3Sr
 Ruff and Honours	3jk
@@ -300,13 +304,14 @@ The Ruffian on the Stair	3l
 Ruffington	3ep
 Ruffled Riffian	3v
 Ruff Love	3M
-Ruff 'n' Tumble	3gj
+Ruff 'n' Tumble	3gjƌ
 Ruffnut Thorston	3ep
 The Ruff & Reddy Show	3Sd
 Ruff-Ruff, Tweet and Dave	3Sd
+Ruff Ryders' Anthem	3ż
 Ruff Trigger: The Vanocore Conspiracy	3gjĜ
 Ruffus the Dog	3Sr
-Ruffy and the Riverside	3gjĜ
+Ruffy and the Riverside	3gjĜƉƊƌ
 Rufin and Priscilla	3l
 Ruf! Mich! An!	3l
 Rufo Scrimgeour|Rufus Scrimgeour	3p
@@ -319,38 +324,38 @@ Rufus Higby	3ep
 Rufus Humphrey	3p
 Rufus Shinra	3v
 Rufus T. Firefly	3p
-Rufus Turner	3p
+Rufus Turner	3pƝ
 Rufus Winterbottom	3ep
 Rufus Zeno	3p
 Rugal	3Srĕ
 Rugal Bernstein	3pv
 Rugantino	2fluĂĊ
 Rugantino, dítě Říma	3u
-Rugby	3gjĜ
-Rugby 06	3gjĜ
-Rugby 08	3gjĜ
-Rugby 15	3gjĜ
-Rugby 18	3gjĜ
-RUGBY 20	3gjĜ
-Rugby 2004	3gjĜ
-Rugby 2005	3gjĜ
-Rugby 22	3gjĜ
-Rugby 25	3gjĜ
-Rugby Challenge	3gjĜ
-Rugby Challenge 2	3gjĜ
-Rugby Challenge 2006	3gjĜ
-Rugby Challenge 3	3gjĜ
-Rugby Challenge 4	3gjĜ
-Rugby League	3gjĜ
-Rugby League 2	3gjĜ
-Rugby League 26	3gjĜ
-Rugby League 2: World Cup Edition	3gjĜ
-Rugby League 3	3gj
-Rugby League Challenge	3gjĜ
-Rugby League Live	3gjĜ
-Rugby League Live 2	3gjĜ
-Rugby League Live 3	3gjĜ
-Rugby League Live 4	3gj
+Rugby	3gjĜƊƋ
+Rugby 06	3gjĜƊƋ
+Rugby 08	3gjĜƊ
+Rugby 15	3gjĜƊƋ
+Rugby 18	3gjĜƊƋ
+RUGBY 20	3gjĜƊƋ
+Rugby 2004	3gjĜƊƋ
+Rugby 2005	3gjĜƊƋ
+Rugby 22	3gjĜƊƋ
+Rugby 25	3gjĜƊƋ
+Rugby Challenge	3gjĜƊƋ
+Rugby Challenge 2	3gjĜƊƋ
+Rugby Challenge 2006	3gjĜƊƋ
+Rugby Challenge 3	3gjĜƊ
+Rugby Challenge 4	3gjĜƊ
+Rugby League	3gjĜƊƋ
+Rugby League 2	3gjĜƊƋ
+Rugby League 26	3gjĜƊƋ
+Rugby League 2: World Cup Edition	3gjĜƋ
+Rugby League 3	3gjƉƋ
+Rugby League Challenge	3gjĜƋ
+Rugby League Live	3gjĜƊƋ
+Rugby League Live 2	3gjĜƊƋ
+Rugby League Live 3	3gjĜƊƋ
+Rugby League Live 4	3gjƊ
 Rugby League Raw	3Sr
 Rugby League Review	3J
 Rugby League World	3J
@@ -360,13 +365,14 @@ Rugby Rumble	3M
 Rugby Special	3Sr
 Rugby - The World Cup	3gj
 Rugby World	3J
-Rugby World Cup 2011	3gjĜ
-Rugby World Cup 2015	3gjĜ
+Rugby World Cup 2011	3gjĜƊƋ
+Rugby World Cup 2015	3gjĜƊƋ
 Rugby World Cup '95	3gj
 The Rug Cop	3ă
 Ruger	3v
 Rugged	2SfrĄĕ
 Rugged Bear	3f
+Rugged-n-Raw	3Ɓ
 The Rugged Priest	3fĄ
 Rugged Water	3f
 Ruggero	3o
@@ -374,30 +380,30 @@ Ruggero De Ceglie	3p
 Angélica Acorrentada|Ruggiero Rescuing Angelica|Angelica in Chains	3q
 Ruggine	3fĄ
 The Ruggles	3Scr
-Ruggles of Red Gap	2fĊčď
+Ruggles of Red Gap	2fĊčďƇ
 Rugle	3v
 Rugma	3Ā
 The Rug Maker's Daughter	3f
 Rugmini	3fĀ
 Rugrats	1ć
-Rugrats Adventure Game	3gj
-Rugrats: All Growed-Up	3gj
-Rugrats: Castle Capers	3gj
-Rugrats Go Wild	2f
-Rugrats: I Gotta Go Party	3gj
-Rugrats in Paris: The Movie	2fgjĜġ
-The Rugrats Movie	2fgj
+Rugrats Adventure Game	3gjƊƌ
+Rugrats: All Growed-Up	3gjƊƌ
+Rugrats: Castle Capers	3gjƉ
+Rugrats Go Wild	2fƈ
+Rugrats: I Gotta Go Party	3gjƉƌ
+Rugrats in Paris: The Movie	2fgjĜġƈƉƊƌ
+The Rugrats Movie	2fgjƈƉƌ
 The Rugrats Movie Activity Challenge	3gj
-Rugrats Mystery Adventures	3gj
+Rugrats Mystery Adventures	3gjƊ
 Angelica and Susie's Pre-School Daze|Rugrats Pre-School Daze	3Sd
 Rugrats: Retro Rewind Collection	3gj
-Rugrats: Royal Ransom	3gjĜ
-Rugrats: Scavenger Hunt	3gjġ
-Rugrats: Search for Reptar	3gjĜ
+Rugrats: Royal Ransom	3gjĜƉƌ
+Rugrats: Scavenger Hunt	3gjġƉ
+Rugrats: Search for Reptar	3gjĜƌ
 Rugrats: Studio Tour	3gjĜ
 Rugrats Tales from the Crib: Snow White	3Sr
-Rugrats: Time Travelers	3gj
-Rugrats: Totally Angelica	3gjĜ
+Rugrats: Time Travelers	3gjƉ
+Rugrats: Totally Angelica	3gjĜƉ
 Ru guo|Perhaps Love	3fă
 Ruh al-Qudus	3J
 Ruhe-Tawhid, Nafye Obudiate GheireKhoda	3l
@@ -423,10 +429,10 @@ Ruili Fashion Pioneer	3J
 Ruimteschip Aarde	3Sr
 The Ruin	3l
 Ruin	3fă
-Ruina: Fairy Tale of the Forgotten Ruins	3gjĠ
+Ruina: Fairy Tale of the Forgotten Ruins	3gjĠƊ
 Rui Nagata	3e
 Ruin and Rising	3lę
-Ruin Arm	3gjĠġ
+Ruin Arm	3gjĠġƉ
 Ruínas	3ă
 As ruínas circulares|The Circular Ruins	3lę
 Ruínas em Grandcamp|Ruines à Grandcamp	3q
@@ -438,18 +444,19 @@ Ruined City	3l
 Ruined Dragon	3v
 Ruined Heart	3fĄ
 The Ruined House	3l
-Ruined King: A League of Legends Story	3gjĜĠ
+Ruined King: A League of Legends Story	3gjĜĠƉƊ
 Ett hemligt giftermål|A Ruined Life	3f
 The Ruined Nest	3l
 Ruined Reeds	3fĀ
 The Ruined Shopkeeper	3f
-Ruiner	3gjĜ
+Ruiner	3gjĜƉƊ
 Ruiner Pinball	3gj
 Ruin Explorers	3Sadf
+Ruin My Life	3ž
 Rui Nonoyama / MashuLulu	3e
 The Ruins	2fltăď
 Ruins	2flqăĚ
-Ruins Magus	3gjĠ
+Ruins Magus	3gjĠƊ
 The Ruins of Ambrai	3ę
 The Ruins of Balaclava	3l
 The Ruins of Cawdor	3gjĠ
@@ -459,7 +466,7 @@ The Ruins of Isis	3lĚ
 The Ruins of Lifta	3Ą
 Ruins of the Castle of Kenilworth	3q
 Ruins of the Imperial Palace in Rome	3q
-The Ruins Of The Lost Kingdom	3gjĠ
+The Ruins Of The Lost Kingdom	3gjĠƊ
 Ruins of the Oybin	3q
 Ruins of the Reich	3fă
 Ruin the Friendship	3Ĥ
@@ -468,7 +475,7 @@ Rui Onda	3e
 Rui, O pequeno cid|Ruy, the Little Cid	3Sad
 Ruise Sanjō	3e
 A Ruiva Com Blusa Branca|La Rousse in a White Blouse	3q
-Rui wa Tomo o Yobu	3gjĜ
+Rui wa Tomo o Yobu	3gjĜƊ
 Rui Yashio	3ev
 Ruiz-Mateos, el primer fenómeno viral	3Sr
 Ruka	3ev
@@ -519,8 +526,8 @@ The Rule of the Congregation	3l
 Rule of the Fists	3ă
 The Rule of the Game	3ăĊ
 The Rule of Thoughts	3lĚ
-Rule of Three	2fltĄ
 The Rule of Three	3l
+Rule of Three	2fltĄ
 The Rule of Time	3f
 The Rule of Violence	3Ą
 Rule of Wolves	3lę
@@ -533,11 +540,11 @@ Os governantes|The Rulers	3Ě
 Rulership	3v
 Rulers of Destiny	3Sr
 Os Donos do Jogo|Rulers of Fortune	3Srĉ
-Rulers of Nations	3gj
+Rulers of Nations	3gjƊ
 Rulers of the Darkness	3l
 Senhores do Mar|Rulers of the Sea	3f
 The Rules	3l
-Rules	2fgjĄą
+Rules	2fgjĄąžƁ
 Rules Don't Apply	2fĄ
 Spielregel für einen Wiedertäuferfilm|Rules For a Film about Anabaptists	3fĂ
 Rules for a Knight	3l
@@ -552,25 +559,26 @@ Rules of Dating	3făĎ
 Rules of Engagement	2fgjlăċČĚ
 Rules of Engagement 2	3gj
 Rules of Lies	3făđ
-Rules of Love	3Srĕ
 The Rules of Love	3Sr
+Rules of Love	3Srĕ
 Rules of Play	3l
 Rules of Silence	3fă
 Rules of Single Life	3Ą
 As Regras do Método Sociológico|The Rules of Sociological Method	3l
-Rules of Survival	3gją
 The Rules of Survival	3l
+Rules of Survival	3gjąƊ
 Rules of the Fight	3fĄ
 A Regra do Jogo|The Rules of the Game	2hr
-Rules of the Game	2SfrāĄċ
 The rules of the game	3lā
+Rules of the Game	2SfrāĄċ
 The Rules of the Underworld	3ăċ
 Rules of Zoovenia	3Sr
+Rule/Sparkle	3Ž
 Rules: Pyaar Ka Superhit Formula	3fă
 Rules Ranjann	3f
 Ruletero a toda marcha	3fĊ
 Rule The School	3Sr
-Rule the World	3Sr
+Rule the World	3SrŬŽž
 Ruli	3v
 Rulinda	3p
 The Ruling Class	2fĂď
@@ -600,30 +608,31 @@ Rumah untuk Alie	3ď
 Ruma kreivitär	3l
 Ruma Maida	3fă
 Rum and Wall Paper	3f
-Rumba	2Jfă
+Rumba	2JfăƂ
 Hot Rhumba|Rumba caliente	3f
 Rumba Lumber	3gj
 Rumba Royale	3f
 Rumba Therapy	3fĊ
+Rumbatón	3Ƃ
 Rumba Tres, de ida y vuelta	3Ą
-Rumble	2făĄĊċ
+Rumble	2făĄĊċƈƞ
 Rumble Ages	3f
-Rumble Fighter	3gjĝ
+Rumble Fighter	3gjĝƊ
+The Rumble Fish	3gjĜĝƊ
 Juventude Inquieta|Rumble Fish	2fĀď
-The Rumble Fish	3gjĜĝ
 Rumble Fish	3Ml
-The Rumble Fish 2	3gjĜĝ
+The Rumble Fish 2	3gjĜĝƉƊ
 Rumble Garanndoll	3Sad
 Rumble in the Streets	3āċ
 Rumble McSkirmish	3epv
 El rumor de las piedras|The Rumble of the Stones	3fĄ
 Frutos da Violência|Rumble on the Docks	3f
-Rumble Racing	3gjĜ
-Rumble Roses	3gjĜ
-Rumble Roses XX	3gjĝ
+Rumble Racing	3gjĜƋ
+Rumble Roses	3gjĜƋ
+Rumble Roses XX	3gjĝƊ
 Rumble: The Indians Who Rocked The World	3fĄ
 Rumble Through the Dark	3f
-Rumbleverse	3gjĜ
+Rumbleverse	3gjĜƊ
 Rumbo	3f
 Rumbo al mar	3fĄ
 Rumbos malditos	3f
@@ -667,8 +676,10 @@ Rumor Has It	3Sr
 A Rumor of Angels	2flă
 A Rumor of Love	3f
 A Rumor of War	3Sr
-Rumors	3fl
+Rumors	3flŽ
+Rumors: A Luxe Novel	3ƍ
 The Rumour	3Sr
+Rumour Has It	2ž
 The Rumour Room	3Sr
 Rumours	2Scfr
 Rumours of Rain	3l
@@ -682,40 +693,44 @@ Rumphia	3l
 Rumplcimprcampr	3fā
 Rumplestiltskin	3p
 Rumpole of the Bailey	3Sr
+Rum Pum Pum Pum	3ƀ
 Rumpus in the Harem	3fĊ
 Rumspringa	3f
 Rumsshi	3e
 Rumstudie i - Ii - Iii	3f
-Rumu	3gj
+Rumu	3gjƊ
 The Rumyantsev Case	3f
-Run	1SefrtāăĄċđĤ
 The Run	2fĄĚ
-Run 2 U	3ă
+Run	1SefrtāăĄċđĤžƁ
+Run 2 U	3ăƀ
 Runa ABC	3l
-Runabout 2	3gjĜĞ
+Runabout	3Ɯ
+Runabout 2	3gjĜĞƋ
 Run All Night	2fĄċ
 Runa Minase	3e
 Runamukthalu	3fĀ
 Runan	3v
 Runan Caycu	3Ă
-Run and Gun	3gj
-Run and Gun II	3gj
+Run and Gun	3gjƋ
+Run and Gun II	3gjƋ
+Run and Hide|Run & Hide	3Ž
 Run and Kill	3ftāċ
 Run, Angel	3fċ
 Run Anthony	3fĄ
 Runanubandham	3f
 Runanubandha - The HE without HIM	3Ą
-Runaround	2SlrĚ
 The Runaround	2fĊ
+Runaround	2SlrĚ
 The Runarounds	3Sr
 Runa Suruga	3e
-Runaway	1NSflrsĀāăĄċđĕ
-The Runaway	2SflrăĊ
+The Runaway	2SflrăĊƇ
 Kaçış|Runaway	3Sr
-Runaway 2: The Dream of the Turtle	3gją
+Runaway	1NSflrsĀāăĄċđĕżŽžƂ
+Runaway 2: The Dream of the Turtle	3gjąƉƊƌ
 The Runaway Angel	3f
-Runaway: A Road Adventure	3gją
-Runaway: A Twist of Fate	3gją
+Runaway: A Road Adventure	3gjąƊƌ
+Runaway: A Twist of Fate	3gjąƉƊ
+Runaway Baby	3ž
 Runaway Bay	3Sr
 Runaway Blues	3fĀċ
 The Runaway Boy And The Great Adventures	3fā
@@ -726,13 +741,13 @@ Runaway Car	3f
 Runaway Daughters	3f
 The Runaway Express	3fċ
 Lari dari Blora|Runaway from Blora	3fă
-Runaway Girl	3f
-The Runaway Girl	3f
 A Runaway Girl	3u
+The Runaway Girl	3f
+Runaway Girl	3f
 Runaway Girls	3f
 Runaway Grooms	3fă
-Runaway Horse	2flăĊ
 The Runaway Horse	3fĊ
+Runaway Horse	2flăĊ
 Runaway Horses	3l
 The Runaway in Oz	3ę
 Runaway Island	2SfrĄ
@@ -740,15 +755,17 @@ Runaway Item Seller	3v
 Runaway June	3f
 O Júri|Runaway Jury	2ăď
 The Runaway Jury	3lě
+Runaway Love	3Ɓ
 Runaway Match	3f
 Runaway Mummy	3fă
+Runaway / My Girlfriend	3ƀ
 Runaway Nightmare	3fĀ
 Run Away Or Get Married	3fĄĊ
 The Runaway Papoose	3l
 The Runaway Princess	3f
-Runaway, Romany	3f
+Runaway, Romany	3fƇ
 The Runaways	2SfruĂĄ
-Runaways	3u
+Runaways	3už
 The Runaway Season	3Ă
 The Runaway Shadows	3lę
 Runaway Skidding	3ă
@@ -757,15 +774,16 @@ Runaway Slave	3Ą
 The Runaway Sleigh Ride|Titta Madicken, det snöar!	3l
 Runaway Stage Coach	3f
 The Runaway Summer of Davie Shaw	3l
-Runaway Train	2ċđ
+Runaway Train	2ċđƃ
 The Runaway Wife	3f
+Run Away with Me	3ž
 Run Away with Me, Girl	3M
 Run Baby Run	1SfrăĄĊċđ
 Run Barbi Run	3fā
 Run BASIC	3P
 Run Bhola Run	3ĄĎ
 Run, BIGBANG Scout!	3Ĕ
-Runbow	3gjĜ
+Runbow	3gjĜƉƊƌ
 Run Boy Run	3fĄČ
 Run BTS!	3Sr
 Run, Buddy, Run	3Scr
@@ -776,57 +794,59 @@ Runda 6	3f
 Run Daddy Run	3Sr
 Run Day Burst	3M
 The Rundelstone of Oz	3ę
+Run Devil Run	3ž
 Rundi	3fā
 Run=Dim	2Sdfă
 The Rundown	2Srăċ
 The Rundown with José Diaz-Balart	3Sr
 Rund um die Uhr	3Sr
 Rundum gesund	3Sr
-Rune	2fgjăđĜ
+Rune	2fgjăđĜƊƌ
 Runeberginkatu	3Sr
 Runebound	3jk
-Rune Factory 2: A Fantasy Harvest Moon|Rune Factory 2	3gj
-Rune Factory 3	3gjĠ
-Rune Factory 4	3gjĠ
-Rune Factory 5	3gjĠ
-Rune Factory: A Fantasy Harvest Moon	3gjĠ
-Rune Factory Frontier	3gjĠ
-Rune Factory: Guardians of Azuma	3gjĜĠ
-Rune Factory: Tides of Destiny	3gjĜ
+Rune Factory 2: A Fantasy Harvest Moon|Rune Factory 2	3gjƉ
+Rune Factory 3	3gjĠƉ
+Rune Factory 4	3gjĠƉ
+Rune Factory 5	3gjĠƉƊ
+Rune Factory: A Fantasy Harvest Moon	3gjĠƉ
+Rune Factory Frontier	3gjĠƉ
+Rune Factory: Guardians of Azuma	3gjĜĠƉƊ
+Rune Factory: Tides of Destiny	3gjĜƉ
 Rune Haako	3p
-Rune: Halls of Valhalla	3gj
-Rune II	3gj
+Rune: Halls of Valhalla	3gjƊƌ
+Rune II	3gjƊ
+rune king thor	3Ǝ
 Rune Legend	3gj
 Runelight	3ę
-Rune Lord	3gj
+Rune Lord	3gjƊ
 Runemarks	3lę
 Runemaster	3gj
 Rune Princess	3gjĜ
 Runes	3Sd
 RuneScape	1ą
 RuneScape Classic	3gj
-RuneScape: Dragonwilds	3gjĜĠ
-Runes of Magic	2gj
+RuneScape: Dragonwilds	3gjĜĠƉƊ
+Runes of Magic	2gjƊ
 The Runes of the Earth	3lę
 The Runes of Zendos	3gj
 The Runestaff	3l
 The Runestone	3ftā
-Runestone Keeper	3gjąĜ
+Runestone Keeper	3gjąĜƊ
 Runesword	3ę
 Runewars	3jk
 R U Next?	3Srĕ
 Run Fatboy Run	2făĎ
-Run for Cover	3fč
+Run for Cover	3fčŽƇ
 Run for Love	3fĄ
 Kaç para kaç|Run for Money	3fā
 Run for Money: The Great Mission	3Sad
 Run for money: Tosochu	3SrĔĕ
 Run for the Hills	3f
-Run for the Money	3gj
+Run for the Money	3gjƊ
 Run for the Roses	3fĂ
-Run for the Sun	3fċď
+Run for the Sun	3fċďƇ
 Run for Young	3Sr
-Run for Your Life	2SfrāĈđ
+Run for Your Life	2SfrāĈđƀ
 Fugindo da Morte|Run for Your Life	3fĀ
 A Run for Your Money	3fĊ
 Run for Your Wife	2flĄĊ
@@ -839,28 +859,32 @@ Run Hide Fight	3fċđ
 Run Hide Fight: Infidels	3fċđ
 Run If You Can	3fĄĊ
 Runin: Banished	3ă
+Run It!	3ƀƁ
 Run, Jang-mi	3Srĕ
 runjewonline.info	3J
 Run, Joe, Run	3Sr
 Run & Jump	3fĄ
-Run Like Hell	3gjĜğ
+Run Like Hell	2gjĜğƃƊƌ
 Lola rennt|Run Lola Run	1fāđ
 Run, Man, Run!	2fĂě
 Run, Melos!	3l
 Runna-hime Hōrōki	3M
 The Runner	1SfrĀāĄċđ
-Runner	2fċđ
-Runner2	3gjąĜ
-Runner3	3gj
+Runner	2fċđƄ
+Runner2	3gjąĜƉƊƌ
+Runner3	3gjƉƊ
 Runner of Pern	3Ě
 Runner, Runner	2fĄđ
-Runners	2fvĀ
 The Runners	3Ě
+Runners	2fvĀ
 The Runner Stumbles	3fĂď
 Runner's World	3J
+Runnin'	3Ťżž
 A Morte Transparente|Runnin' After Love	3bf
+Runnin' Blue	3ƃ
 Runnin' Down a Dream	3fă
-Running	2SfrĂĕ
+Runnin' for the Red Light	3ƃ
+Running	2SfrĂĕž
 Running 7 Dogs	3făċ
 The Running Actress	3fĄ
 Correndo Atrás|Running After	3bfĄĊ
@@ -869,9 +893,10 @@ Running Against Time	3fsāċ
 Running A.T. Full Speed	3Ą
 Running Away	3f
 Running away from youth	3Sr
+Running Back	3ƃ
 Running Battle	3gjġ
 Running Blind	3l
-Running Boy: Star Soldier no Himitsu	3Sadf
+Running Boy: Star Soldier no Himitsu	3Sadfƈ
 Running Brave	3fĀ
 Running Cool	3fāċ
 Running Deer	3fĄ
@@ -892,12 +917,13 @@ Running High	3gjĜ
 Running in Heels	3SrĔ
 Running in Madness, Dying in Love	3f
 Running in Traffic	3fă
-The Running Man	2gjlsċďđ
-Running Man	1fvĄĊċđĔĕ
+The Running Man	2gjlsċďđƍ
 O Concorrente|The Running Man	2lĚ
+Running Man	1fvĄĊċđĔĕ
 Running Man Philippines	3Sr
 Running Man Vietnam	3SrĔ
 Running Mates	3f
+Running on Air	2ž
 Running on Climate	3fĄ
 Running on Empty	1ăĄċě
 Running on Empty Dreams	3fă
@@ -911,33 +937,36 @@ Running Point	3NSr
 Running Red	3fāċ
 Running Riot	3făĊ
 Running Russell Simmons	3Sr
-Running Scared	1SfrĀĂăĊċ
+Running Scared	1SfrĀĂăĊċž
 Running Shaadi	3fĄĎ
 Running Target	3fč
 Running the Halls	3Scr
 Running the Sahara	3fă
 Running Time	3fāđ
+Running to the Edge of the World	3Ž
 Running to the Sky	3fĄ
-Running Train	3gj
+Running Train	3gjƊ
 Running Turtle	3făċđ
+Running Up That Hill	3Ž
 Running Water	3fl
-Running Wild	1SfgjlrāăĄċĜĞ
+Running Wild	1SfgjlrāăĄċĜĞƋ
 Running Wilde	3Scr
 Running Wild with Bear Grylls	3Sr
 Running with Beto	3fĄ
-Running with Rifles	3gj
+Running with Rifles	3gjƊ
 Running with Scissors	2flăĊď
 Running with the Demon	3lę
 Running with the Devil	3fĄ
 Running With Violet	3Sr
-Running Woman	3fāċ
 A running woman	3Sr
+Running Woman	3fāċ
 The Runnin' Kind	3fĀĊ
+Runnin' with the Devil	3Ż
 Runoff	2fĄ
-Run of the Arrow	3fč
+Run of the Arrow	3fčƇ
 The Run of the Country	3fā
 Run of the House	3Scr
-Run of the mill	3fă
+Run of the mill	3făƃ
 Runo Misaki	3e
 Run On	3Sr
 The Run on the Bank	3f
@@ -945,42 +974,47 @@ Run on Your New Legs	3M
 Run Out	3ăĄċ
 Run Papa Run	3fă
 Run, Psycho, Run	3ft
-Run Rabbit Run	2fgjtđ
+Run Rabbit Run	2fgjtđƊƌ
 Run Raja Run	3fĄĎ
 Run Rebecca, Run	3Ā
+Run, Republic of Korea	3ƀ
 Run Ronnie Run	3făĊ
-Run Roo Run	3gją
+Run Roo Run	3gjąƌ
+Run Rudolph Run	3ƃ
+Run & Run	3ƀ
 Run, Run, Joe!	3fĂĊċ
 Run, Run, Sweet Road Runner	3f
-Run Saber	3gjġ
+Run Saber	3gjġƉ
 Run Sackboy! Run!	3gjąĜ
 Run Sheep, Run!	3f
-Run's House	3SrĔ
-Run Silent|Run Silent, Run Deep	2fċČď
+Run's House	3SrĔƁ
+Run Silent|Run Silent, Run Deep	2fċČďƇ
 Run Silent, Run Deep	3l
 Run, Simon, Run	3fĂđ
 Run Sister Run!	3fĄ
 Run Sweetheart Run	3ft
-Runt	2fpđ
 The Runt	3f
+Runt	2fpđ
 Run the Beast	3āċ
 Run the Burbs	3Sr
-Run the Gauntlet	3gjĞ
+Run the Gauntlet	3gjĞƋ
 Run the Race	3fĄ
 Run the Risk	3Sr
+Run the Show	3Ž
 Run the Tide	3fĄ
 Run the World	3Sr
 Run This Town	3fĄ
+Run Through the Jungle	3Żƃ
 Run, Tiger, Run	2fĀāċđ
-Run To Me	3Sr
+Run To Me	3SrŻ
 Run to Starlight	3Ě
-Run to You	3f
+Run to You	2fżƃ
 Run Uje Run	3f
 Runumi	3f
 Run, Vino	3ă
 Run, Virgin, Run	3fĊ
-Runway	2SfrăĄ
 The Runway	3fĄ
+Runway	2SfrăĄŦƁ
 Runway 06-24	3Ą
 Runway 24	3Srĕ
 Runway 34	3fđ
@@ -992,6 +1026,7 @@ Run Wild, Run Free	3f
 Run with Fear	3ăċđ
 Run with the Devil	3f
 Run with the Hunted	3fĄ
+Run with the Lions	3ž
 Run with the Wind	3l
 Runyon Millworthy	3p
 Ruodlieb	3l
@@ -1003,8 +1038,8 @@ Rupahi	3f
 Rupalim	3l
 Rupali Saikate	3fĂ
 Rupamati	3l
-Rupan Sansei	3gj
-Rupan sansei: Babiron no Ōgon Densetsu|Legend of the Gold of Babylon	3f
+Rupan Sansei	3gjƌ
+Rupan sansei: Babiron no Ōgon Densetsu|Legend of the Gold of Babylon	3fƈ
 Rupan Sansei - Babylon no ōgon densetsu	3gj
 Rupan Sansei: Master File	3fĄ
 Rupan Sansei official Magazine	3J
@@ -1038,8 +1073,8 @@ Rüpel	3f
 Rupert	2Sdepr
 Rupert and Sam	3Sd
 Rupert and the Frog Song	3f
-Rupert and the Ice Castle	3gj
-Rupert and the Toymaker's Party	3gj
+Rupert and the Ice Castle	3gjƌ
+Rupert and the Toymaker's Party	3gjƌ
 Rupert Bear, Follow the Magic...	3Sd
 Rupert Campbell-Black	3p
 Rupert Chatwin	3p
@@ -1100,7 +1135,7 @@ Rurouni Kenshin: Restoration	3M
 Rurouni Kenshin: The Beginning	3fċď
 Rurouni Kenshin: The Final	3fċď
 Rurouni Kenshin: The Hokkaido Arc	3M
-Rurouni Kenshin – The Movie	3Sadf
+Rurouni Kenshin – The Movie	3Sadfƈ
 Rurouni Kenshin: Trust & Betrayal	3Sadf
 RUR-PLE	3P
 Ruru Amour	3e
@@ -1110,50 +1145,53 @@ Ruru Yurigazaki	3e
 Rury	3e
 Rusalka|The Mermaid|The Water Nymph	1flăďę
 Rusar i hans famn	3fā
-R.U.S.E.	2gjĜ
 The Ruse	3f
+R.U.S.E.	2gjĜƊ
 Ruse of Engagement	3SrĒ
 The Ruse of the Rattler	3fč
 Ruses|Ruses, Rhymes and Roughnecks	3f
 Rus Gelin	3făĊ
 Rush	1MSrsĀāăĄċđĒ
 Rush 2001	3ă
-Rush 2: Extreme Racing USA	3gjĞġ
-Kinect Rush: A Disney-Pixar Adventure|Rush: A Disney-Pixar Adventure	3gj
+Rush 2: Extreme Racing USA	3gjĞġƉƋ
+Kinect Rush: A Disney-Pixar Adventure|Rush: A Disney-Pixar Adventure	3gjƊƌ
 Rush: Beyond the Lighted Stage	3fĄ
 Rush Brothers	3Ą
-Rushdown	3gjĜ
+Rushdown	3gjĜƋ
 Rushed	3f
 Rushed to Death	3f
 Rushen Coatie	3l
-Rush for Berlin	3gj
-Rush Hour	1SgjrăćċĒ
+Rush for Berlin	3gjƊ
 The Rush Hour	3f
+Rush Hour	1SgjrăćċĒƀ
 Rush Hour 2	1ăĊċ
 Rush Hour 3	1ăĊċ
-Rushing Beat X: Return of Brawl Brothers	3gjĜ
+Rushing Beat X: Return of Brawl Brothers	3gjĜƉƊ
 Rushing Roulette	3f
 The Rushing Tide	3f
 Rushing to Paradise	3l
 Rush It	3fĂ
 Rushlights	3fĄđ
 Rushmore	2ăĊ
-Rush'n Attack	2gjġ
-Rush'n Attack: Ex-Patriot	3gjĜ
+Rush'n Attack	2gjġƉƊƌ
+Rush'n Attack: Ex-Patriot	3gjĜƊ
+A Rush of Blood to the Head	3Ũ
 Rush of Fear	3făċ
 Rush Rally	3gj
-Rush Rally 2	3gjąĞ
-Rush Rally 3	3gjĞ
-Rush Rally Origins	3gją
+Rush Rally 2	3gjąĞƋ
+Rush Rally 3	3gjĞƊƋ
+Rush Rally Origins	3gjąƉƊƋ
 R.U.S.H.: Road Ultimate Speed Hunting	3gj
-Rush Royale	3gją
-Rush Rush Rally Racing	3gjĞ
-Rush Team	3gjğ
+Rush Royale	3gjąƊ
+Rush Rush	2ż
+Rush Rush Rally Racing	3gjĞƋ
+Rush Team	3gjğƊ
 Rush TV	3Sr
 Records of Entering Shu|Rù Shǔ jì	3l
 Rush Week	3fĀ
 Rusi	3f
 Rusi Kanda Poonai	3f
+Rusinka	3ž
 Rusinoita	3fĀ
 Rusiyat i Gugutkata	3f
 Ruska istorychna biblioteka	3l
@@ -1167,8 +1205,8 @@ Ruslana	3v
 Ruslan and Ludmila	2fĂď
 Ruslan and Lyudmila	3o
 Ruslanda Esperantisto	3J
-Russ	2ev
 Jakirrucel|Russ	3v
+Russ	2ev
 The Russ Abbot Show	3Sr
 Russ Cargill	3e
 Russel Hobbs	3e
@@ -1218,7 +1256,7 @@ A Russian Beauty	3l
 Russian Beauty	3fă
 The Russian Bride	3ftĄ
 The Russian Campaign	3jk
-Russian Car Driver	3gjąĞ
+Russian Car Driver	3gjąĞƊƋ
 Russian Civil War 1918–1922	3jk
 Russian contemporary 1924	3J
 The Russian Debutante's Handbook	3l
@@ -1233,7 +1271,7 @@ The russian fairy book	3l
 Russian Fairy Tales	2l
 Russian Federation Today	3J
 Russian field	3fĂ
-Russian Fishing 4	3gj
+Russian Fishing 4	3gjƊƋ
 The Russian Five	3Ą
 Russian Flu	3fĊ
 The Russian Game	3făĊ
@@ -1250,7 +1288,7 @@ Russian Lessons	3fă
 Russian Libertine	3fĄ
 Russian Life	3J
 Russian Meat	3fā
-The Russian Melodies	3f
+The Russian Melodies	3fƈ
 The Russian Messenger	3J
 Russkaya Mysl|Russian Mind	3J
 Russian mining	3J
@@ -1269,7 +1307,7 @@ Russian Raid	3fċ
 Russian Railroads	3jk
 Vermelho Russo|Russian Red	3bfĄ
 Russian Rhapsody	3f
-Russian Roulette	3fĂ
+Russian Roulette	2fĂŽž
 Russian Roulette II: The Next Worlds	3gj
 The Russian's are coming	3fČ
 Russian Satirical Leaflet	3J
@@ -1298,6 +1336,7 @@ Russian Venus	3q
 Wikinotícias em russo|Russian Wikinews	3J
 Russian winter	3q
 Russian Winter. Hoarfrost	3q
+Russian Woman	2Ɓ
 The Russian Woodpecker	3fĄ
 A Russian Youth	3fĄČ
 Rússia Primária|Primary Russia	3fĀČď
@@ -1346,9 +1385,9 @@ Russky Invalid	3J
 Russky Mir	3J
 Russky Palomnik	3J
 Russ Owen	3p
-Rust	1fāĄčđĜ
 The Rust	3f
-Rust 2	3gj
+Rust	1fāĄčđĜƌ
+Rust 2	3gjƊ
 Rusta	3v
 Rustam and Suhrab	2foĂ
 Rustam and Zohrab	3o
@@ -1359,8 +1398,8 @@ Rust Buccaneers	3gjĜ
 Rust Cohle	3p
 Rust Creek	3fĄđ
 Rusted Caravaggios	3f
-Rusted Moss	3gjĜ
-Rusted Warfare	3gj
+Rusted Moss	3gjĜƉƊ
+Rusted Warfare	3gjƊ
 Rüstem Pasha	3p
 Rust en Vreugd	3Sr
 Rusthum Jodi	3fċ
@@ -1375,7 +1414,7 @@ Rustin	2f
 The Rustle of Silk	3f
 Rustle of Spring	3f
 The Rustler	3fĀĊ
-Rustler	3gjĜĞĠ
+Rustler	3gjĜĞĠƊƋƌ
 Rustlers|The Rustlers	2fĄč
 The Rustler Sheriff	3f
 Rustlers' Hideout	3fċč
@@ -1402,16 +1441,17 @@ Rust Valley Restorers	3SrĔ
 Rusty	2egjpĆć
 Rusty: A Dog's Tale	3fā
 Rusty Boys	3fĄĊ
+Rusty Cage	3ż
 Rusty Collins	3ep
-Rusty Hearts	3gjĠ
+Rusty Hearts	3gjĠƊ
 Rusty Knife	3f
 Rusty Knowlton	3p
-Rusty Lake: Hotel	3gją
-Rusty Lake: Paradise	3gj
-Rusty Lake: Roots	3gj
+Rusty Lake: Hotel	3gjąƊ
+Rusty Lake: Paradise	3gjƊƌ
+Rusty Lake: Roots	3gjƊƌ
 Rusty Leads the Way	3f
-Rusty Nail	3p
-Rusty Rabbit	3gjĜ
+Rusty Nail	3pżƃ
+Rusty Rabbit	3gjĜƉƊƌ
 Rusty Rides Alone	3fč
 Rusty Rivets	2Sd
 Rusty Romeos	3fĊ
@@ -1419,8 +1459,8 @@ Rusty Ryan	3p
 Rusty Saves a Life	3f
 Rusty's Birthday	3f
 Rusty Spokes	3p
-Rusty's Real Deal Baseball	3gj
-Rusty's Retirement	3gj
+Rusty's Real Deal Baseball	3gjƉƋ
+Rusty's Retirement	3gjƊ
 Rusutaku no Jiken	3Srĕ
 Ruta 35	3SrĖ
 Rutaceae. Fragmenta botanica	3l
@@ -1459,8 +1499,8 @@ Ruthie Camden	3p
 Ruthie O'Neil	3p
 Ruthie on the Telephone	3Sr
 Ruth: Justice Ginsburg in Her Own Words	3f
-Ruthless	2Sfru
 The Ruthless	3fĄ
+Ruthless	2SfruƇ
 The Ruthless Four	3f
 Ruthless People	2Ċ
 Ruthless Tactics	3fĀ

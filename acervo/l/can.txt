@@ -1,11 +1,11 @@
 Çan	3acƃ
 Canaã Esporte Clube	3bt
-Sport Real Futebol Clube|Canaã Futebol Clube	3bt
+Sport Real Futebol Clube|Canaã Futebol Clube	3btǂ
 Mount Canaan|Canaan	3m
 Canaan	3cnƇƕ
+Ilha da Cana Brava|Cana Brava	3I
 Cana Brava River|Cana Brava|Cana-brava	2R
 Rio Cana-brava|Cana Brava River|Cana-brava	3R
-Ilha da Cana Brava|Cana Brava	3I
 Cana Chapetón	3cĦ
 Canacona	3acĿ
 Canada Agriculture and Food Museum|Canada Agriculture and Food	3Bu
@@ -148,8 +148,8 @@ Canaman	3acŪ
 Cañamaque	3ceī
 Cañamares	3cerī
 Cañamero	3ceī
-Canandaigua Lake|Canandaigua	3L
 USS Canandaigua|Canandaigua	2N
+Canandaigua Lake|Canandaigua	3L
 Canandaigua	3cnƇƫ
 Cananea	3cnŜ
 Ilha de Cananéia|Cananéia	3I
@@ -166,9 +166,9 @@ Rio Canaraua Fetei|Canaraua Fetei River|Canaraua Fetei	3r
 River Canari|Canari	3r
 Canaria	3csũ
 El Museo Canario|Canarian Museum|Canarian	3Bu
-Canarias	3N
 Spanish frigate Canarias|Canarias	3N
 Ilha das Canárias|Canárias	3I
+Canarias	3N
 Canarias Green	3N
 Canaries	3c
 Canarill	3m
@@ -177,12 +177,12 @@ Canã River	3R
 Canaro	3ceł
 Canarsie	3cnƇƫ
 Canarsie Pol	3i
-Canary Island|Canary	3i
 USS Canary|Canary	3N
+Canary Island|Canary	3i
 Canary Islands autonomous football team	3t
+Ilha das Canas|Canas	3I
 Isla de Cañas|Cañas	3i
 Cañas	2ceinīŜŨ
-Ilha das Canas|Canas	3I
 Canaschal Castle|Canaschal	3Bk
 Canas de Senhorim	3ceŭ
 Cañasgordas	3csğŨ
@@ -205,9 +205,9 @@ Canayan	3acŪ
 Cañazas	3cŨ
 Canazei	3ceł
 Can Badia tower	3T
+USS Canberra|Canberra	3N
 Universidade de Canberra|University of Canberra|Canberra	2U
 HMAS Canberra|Canberra	3N
-USS Canberra|Canberra	3N
 SS Canberra|Canberra	3N
 Canberra Football Club|Canberra FC|Canberra	3t
 Canberra City FC|Canberra City	3t
@@ -327,12 +327,12 @@ Caneadea Bridge|Caneadea	3o
 Caneças	3ceŭ
 Cane Creek Falls|Cane Creek	3BC
 Cane Creek Cascades	3BC
-Canedo Futebol Clube|Canedo F.C.|Canedo	3Ot
+Canedo Futebol Clube|Canedo F.C.|Canedo	3Otǁ
 Canedo Palace|Canedo	3k
 Canegrate	3ceł
 Canéjan	3ceĮ
 Canelas	3cenŜŭ
-Canelas Gaia Futebol Clube|CF Canelas 2010	3Ot
+Canelas Gaia Futebol Clube|CF Canelas 2010	3Otǁ
 Praia da Canelinha|Canelinha	3p
 Canella	3r
 Canelles Reservoir	3L
@@ -351,11 +351,11 @@ Cañete de las Torres	3ceī
 Cañete la Real	3ceī
 Canet-en-Roussillon	3ceĮ
 Canet lo Roig	3ceī
-Canet Roussillon Football Club	3Ot
+Canet Roussillon Football Club	3Otǀ
 Caneva	3ceł
 Canewdon	3ceİ
-Caney River|Caney	3r
 USS Caney|Caney	3N
+Caney River|Caney	3r
 Caney	3cnƇƝ
 Caney Fork	3r
 USS Canfield|Canfield	3N
@@ -452,13 +452,13 @@ Canjilón Mountain|Canjilón	3m
 Canjulao	3acŪ
 Universidade Çankaya|Çankaya University|Çankaya	2U
 Çankaya	2ac
-Çankaya FK	3t
+Çankaya FK	3tǁ
 Çankaya Mansion	3Bk
 Cankdeska Cikana Community College	3U
 Cankova	3ce
 Çankırı Museum|Çankırı	3u
 Çankırı Karatekin University|Çankırı Karatekin	3U
-Çankırıspor	3t
+Çankırıspor	3tǁ
 Cankuzo	3cf
 Canlaon	3acŪ
 Rio Canlia|Canlia River|Canlia	3r
@@ -496,9 +496,9 @@ Cannobino	2r
 Cannobio	3ceł
 Cannock	3ce
 Cannole	3ceł
+CTE Baependi|USS Cannon|Cannon	3N
 Cannon Mountain|Cannon	3m
 Mount Cannon|Cannon	3m
-CTE Baependi|USS Cannon|Cannon	3N
 Cannon River|Cannon	3r
 Cannon Air Force Base	3cnƇƩ
 Cannonball River|Cannonball	3r
@@ -560,11 +560,11 @@ Canoona River|Canoona	3r
 Caño Paujil, Caquetá	3BC
 Canopée	3N
 SS Canopic|Canopic	3N
+USS Canopus|Canopus	3N
 HMS Canopus|Canopus	3N
 Mount Canopus|Canopus	3m
 Lake Canopus|Canopus	3L
 Canopus Island|Canopus	3i
-USS Canopus|Canopus	3N
 Canopy by Hilton	3M
 Rio Canora|Kanagyol|Canora	3r
 Canora	3cnĖ
@@ -597,6 +597,7 @@ Cansano	3ceł
 Cansilayan	3acŪ
 Canso Causeway	3Bo
 Cansolungon	3acŪ
+Çanspor	3ǁ
 Cansuje	3acŪ
 Cantabrana	3ceī
 Universidade da Cantábria|University of Cantabria|Cantábria	2U
@@ -607,8 +608,8 @@ Cantache	3r
 Cantacorbs	3m
 Cantacuzino palace|Cantacuzino	3Bk
 Cantagallo	2cesğīł
-Ilha do Cantagalo|Cantagalo	3I
 Ilha Cantagalo|Cantagalo	3I
+Ilha do Cantagalo|Cantagalo	3I
 Cantagalo	3c
 Cantagrillo-Casalguidi	3ceł
 Cantalapiedra	3ceī
@@ -647,8 +648,8 @@ Cantenac	3ceĮ
 Cantenay-Épinard	3ceĮ
 Cantera de Villagrán	3cnŜ
 Canterano	3ceł
-Catedral de Cantuária|Canterbury Cathedral|Cantuária|Canterbury	1Bg
 Universidade de Canterbury|University of Canterbury|Canterbury	2U
+Catedral de Cantuária|Canterbury Cathedral|Cantuária|Canterbury	1Bg
 Museu de Canterbury|Canterbury Museum|Canterbury	2Bu
 Castelo de Cantuária|Canterbury Castle|Cantuária|Canterbury	3Bk
 HMS Canterbury|Canterbury	3N
@@ -662,8 +663,8 @@ Canterbury United Football Club|Canterbury United	2t
 Canterrane	3r
 Canterra Tower	3ABT
 Canterwood	3cnƇƵ
-Ponte de Cần Thơ|Cần Thơ Bridge|Cần Thơ	2Bo
 Universidade Can Tho|Can Tho University|Can Tho	3U
+Ponte de Cần Thơ|Cần Thơ Bridge|Cần Thơ	2Bo
 XSKT Can Tho FC|Cần Thơ F.C.|XSKT Can Tho|Cần Thơ	3t
 Can Tho Museum|Can Tho	3Bu
 Cần Thơ Cathedral|Cần Thơ	3g
@@ -687,6 +688,7 @@ Canto do Buriti	3c
 Praia do Canto do Forte|Canto do Forte	3p
 Praia do Canto do Morro|Canto do Morro	3p
 Praia do Canto do Norte|Canto do Norte	3p
+Canto do Rio Foot-Ball Club	3ǃ
 Praia de Canto Grande|Canto Grande	3p
 Cantoira	3ceł
 Canton	1cnƇƛƤƥƦƫƯƲ

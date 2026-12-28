@@ -92,7 +92,7 @@ Helgö	2i
 Helgoland|Heligoland	1NceiĤ
 Heligoland|Helgoland	3i
 Helgoland Island|Helgoland	3i
-Helgoland Berlin	3Ot
+Helgoland Berlin	3Otǀ
 Helgoland radio tower	3BT
 Helgø Matsenter	3M
 Helgøy Church|Helgøy	3Bg
@@ -121,13 +121,13 @@ Heliopolis University|Heliopolis	3U
 SS Heliopolis|Heliopolis	3N
 Héliopolis	3cf
 Heliópolis Atlético Clube	3bt
+NO Belmonte - G 24|USS Helios|Helios	3N
 Helios	2MN
 Mount Helios|Helios	3m
-NO Belmonte - G 24|USS Helios|Helios	3N
 FC Helios Kharkiv|Helios Kharkiv	3Ot
 Helios Ridge	3m
-HMS Heliotrope|Heliotrope	3N
 USS Heliotrope|Heliotrope	3N
+HMS Heliotrope|Heliotrope	3N
 Helis Nunatak	3m
 Helisson	3r
 Heliveh Castle|Heliveh	3k
@@ -232,9 +232,9 @@ Hell-Ville	3cf
 Hellweg	3M
 Hellwege	3ceĤ
 Hellyer River|Hellyer	3r
+USS Helm|Helm	3N
 Helm	3m
 Helm Peak|Helm	3m
-USS Helm|Helm	3N
 Rio Helmand|Helmand River|Helmand	1r
 Helmand University|Helmand	3U
 Helmas	3ceĆ
@@ -259,7 +259,7 @@ Helmi	3Nu
 Helmick Covered Bridge|Helmick Covered	3o
 Helmick Mill Covered Bridge|Helmick Mill Covered	3o
 Helmond	3e
-SC Helmondia|Helmondia	3Ot
+SC Helmondia|Helmondia	3Otǁ
 Helmond Sport	2Ot
 Helmont House	3ABT
 Mount Helms|Helms	3m
@@ -335,7 +335,7 @@ HMS Helverson|Helverson	3N
 Helvetestinden	3m
 USS Helvetia|Helvetia	3N
 Helvetia	3N
-Helvetia Berlin	3Ot
+Helvetia Berlin	3Otǀ
 Helvetiafjellet	3m
 Helvétie	3N
 Helvetinjärvi National Park|Helvetinjärvi	2BP

@@ -22,8 +22,8 @@ Rio Couesnon|Couesnon	2r
 Couffé	3ceĮ
 Couffo River|Couffo	3r
 Coufouleux	3ceĮ
-Cougar Mountain|Cougar	3m
 HMCS Cougar|Cougar	3N
+Cougar Mountain|Cougar	3m
 MV Cougar Ace|Cougar Ace	3N
 Cougar Park	3E
 Coughlin Campanile	3BT
@@ -51,8 +51,8 @@ Coulombs	3ceĮ
 Coulommiers	3ceĮ
 Coulomp	3r
 Coulon	3ceĮ
-Rivière Coulonge|Coulonge River|Coulonge	3r
 Lac Coulonge|Coulonge	3L
+Rivière Coulonge|Coulonge River|Coulonge	3r
 Coulonge Chutes	3BC
 Coulonges-sur-l'Autize	3ceĮ
 Coulounieix	3ceĮ
@@ -130,17 +130,17 @@ Couraçado Richelieu|Richelieu	2N
 Couraçado russo Imperator Nikolai I|Imperator Nikolai I	3N
 Couraçado Scharnhorst|Scharnhorst	2N
 USS Courage|Courage	3N
-HMS Courageous|Courageous	2BNu
 USCGC Courageous|Courageous	3N
+HMS Courageous|Courageous	2BNu
 Courageous	3N
 Courageuse	3N
+French ship Courageux|Courageux	3N
 HMS Courageux|Courageux	3N
 Courageux	3N
-French ship Courageux|Courageux	3N
 Courant de Contis	3r
 Rio Corentyne|Courantyne River|Corentyne|Courantyne	2r
-Courbet	3N
 French ironclad Courbet|Courbet	3N
+Courbet	3N
 Pont de Courbevoie|Courbevoie Bridge|Courbevoie	3Bo
 Courbevoie	3ce
 Courcelette Peak|Courcelette	3m
@@ -170,7 +170,7 @@ Courlon-sur-Yonne	3ceĮ
 Courmayeur	3ceł
 Courmelles	3ceĮ
 Cournanel Castle|Cournanel	3Bk
-FC Cournon-d'Auvergne|Cournon-d'Auvergne	3Ot
+FC Cournon-d'Auvergne|Cournon-d'Auvergne	3Otǀ
 Cournon-d'Auvergne	3ceĮ
 Cournonsec	3ceĮ
 Cournonterral	3ceĮ
@@ -200,16 +200,16 @@ Courtbrack	3ceĽ
 Court Chapel|Hofburgkapelle	3g
 Courteilles	3ceĮ
 Courtelary	3ceĚ
-Courtenay River|Courtenay	3r
 HMCS Courtenay|Courtenay	3N
+Courtenay River|Courtenay	3r
 Courtenay	3cenĖĮ
 USS Courtenay P|Courtenay P	3N
 Courtételle	3ceĚ
 Courthézon	3ceĮ
 Courthézon - Beffroi	3T
+The Courthouse Museum|The Courthouse	3u
 Courthouse Falls|Courthouse	3BC
 Courthouse Mountain|Courthouse	3m
-The Courthouse Museum|The Courthouse	3u
 Courthouse Center	3AT
 Courthouse in Kalisz	3k
 Courthouse in Żagań	3k
@@ -218,8 +218,8 @@ Courtisols	3ceĮ
 Courtland	3cnƇƴ
 Court Ligerz	3k
 Courtly church in Wrocław	3g
-Courtney Peak|Courtney	3m
 USS Courtney|Courtney	3N
+Courtney Peak|Courtney	3m
 Courtney Campbell Causeway	3o
 Court Nunatak	3m
 Lac Courtois|Courtois	3L

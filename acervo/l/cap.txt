@@ -35,7 +35,7 @@ Parque Nacional de Caparaó|Caparaó National Park|Caparaó	3BP
 Cap Arcona|SS Cap Arcona	2N
 Capari	3ceŖ
 Caparica	3ce
-Cercle Athlétique de Paris-Charenton|CA Paris-Charenton	2Ot
+Cercle Athlétique de Paris-Charenton|CA Paris-Charenton	2Otǀ
 Caparra	3Bu
 Caparrapí	3csğ
 Caparroso	3cenīŜ
@@ -134,9 +134,9 @@ SS Cape Island|SS Cape|Cape Island	3N
 SS Cape Jacob|Cape Jacob	3N
 MV Cape Kennedy|Cape Kennedy	3N
 MV Cape Knox|Cape Knox	3N
+HMS Capel|Capel	3N
 Capel River|Capel	3r
 Capel Island|Capel	3i
-HMS Capel|Capel	3N
 Capel	3ceċİ
 Capela Anglicana de Salvador|Anglican Chapel of Salvador	3g
 Capela arcebispal|Archbishop's Chapel, Ravenna	2Bg
@@ -268,15 +268,16 @@ Capela Sassetti|Sassetti Chapel	3Bg
 Capela Sepulcral|Grabkapelle	3Bg
 Capela Tornabuoni|Tornabuoni Chapel	2Bg
 Parque Nacional Cabo Le Grand|Cape Le Grand National Park|Cabo Le Grand|Cape Le Grand	3BP
+Capelense Sport Clube|Capelense SC	3ǁ
 USS Capelin|Capelin	3N
 HMS Capelin|Capelin	3N
 Capelinha das Aparições|Chapel of the Apparitions	3Bg
 Vulcão dos Capelinhos|Capelinhos	2mv
+USS Capella|Capella	3N
+SS Capella|Capella	3N
 Capella University|Capella	3U
 Capella Island|Capella	3i
 Capella bridge|Capella	3Bo
-SS Capella|Capella	3N
-USS Capella|Capella	3N
 Capella	2Nceċī
 Capella de casa Rossell	3Bg
 Cappella dei Re Magi|Capella dei Re Magi	3Bg
@@ -386,11 +387,11 @@ Lac Capichinatoune|Capichinatoune	3L
 Capie pleso	3L
 Capiíbary	3csŮ
 Universidade Capilano|Capilano University|Capilano	3U
+HMCS Capilano|Capilano	3N
 Capilano River|Capilano	3r
 Lago Capilano|Capilano Lake|Capilano	3L
 Capilano Bridge|Capilano	3Bo
 Capilano	3N
-HMCS Capilano|Capilano	3N
 Capilano Suspension Bridge|Capilano Suspension	2Bo
 Capileira	3ceī
 Capilla	3ceī
@@ -450,8 +451,8 @@ Palácio dos Capitães-Generais|Palacio de los Capitanes Generales|Capitães-Gen
 CapitaGreen	3ABT
 USS Capitaine|Capitaine	3N
 Capitaine Mehl	3N
-Capital Museum|Capital	2Bu
 Universidade de Helwan|Capital University|Helwan|Capital	2U
+Capital Museum|Capital	2Bu
 Capital at Brickell	3AT
 Capital City University|Capital City	3U
 Capital City	3N
@@ -528,6 +529,7 @@ Capivara River	2R
 Rio Capivaras|Capivaras River|Capivaras	3R
 Arroio Capivara|Capivara Stream	3R
 Capivari	3c
+Capivariano Futebol Clube	3ǃ
 Museu Capixaba do Negro|Capixaba do Negro	3u
 Sport Club Capixaba|Capixaba Sport Club	3bt
 Capiz State University|Capiz State	3U
@@ -574,7 +576,7 @@ Capon Chapel	3Bg
 Capones Island|Capones	3i
 Praia de Caponga|Caponga	3p
 Capon Lake Whipple Truss Bridge|Capon Lake Whipple Truss	3Bo
-CA Pontarlier	3Ot
+CA Pontarlier	3Otǀ
 Capoocan	3acŪ
 Capoompeta National Park|Capoompeta	3BP
 Caporal Alexa	3ceŰ
@@ -642,8 +644,8 @@ Cappy	3M
 Cappy Mountain|Cappy	3m
 Rio Capra|Capra River|Capra	3r
 Capracotta	3ceł
-Capraia	2i
 Ilha de Capraia|Isola di Capraia|Capraia	3i
+Capraia	2i
 Capraia e Limite	3ceł
 Capraia Isola	3ceł
 Capralba	3ceł
@@ -660,9 +662,9 @@ Căpreni	3ceŰ
 Capreol	3cnĖ
 Caprese Michelangelo	3ceł
 Caprezzo	3ceł
-Capri	1MNceł
 Neapolitan ship Capri|Capri	3N
 Praia do Capri|Capri	3p
+Capri	1MNceł
 Capriana	3ceł
 Căpriana monastery	2Bg
 Capriano	3ceł
@@ -670,8 +672,8 @@ Capriano del Colle	3ceł
 Capriata d'Orba	3ceł
 Capriate San Gervasio	3ceł
 Capriati A Volturno	3ceł
-HMS Caprice|Caprice	3N
 USS Caprice|Caprice	3N
+HMS Caprice|Caprice	3N
 Capricorn Mountain|Capricorn	3m
 Capricorn and Bunker Group	3i
 Capricorn Coast National Park|Capricorn Coast	3BP

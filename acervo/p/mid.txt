@@ -1,13 +1,13 @@
 M.I.D.	3m
-Mida	3m
+Mida	3mȊ
 Mida Fah Jaiman	3E
 Mida Huber	3Wp
 Midaircondo	3m
 Mid-Air Thief	3m
-Midajah	3Ea
+Midajah	3EaǰǴ
 Midam	3W
 Midana Cassamá	3EF
-Midana Sambú	3EF
+Midana Sambú	3EFǧ
 Midani Ben Salah	3Wě
 Midas	3m
 Midas 104	3Dm
@@ -20,6 +20,15 @@ Midat Galbayev	3EF
 Midathala Seetharamaraju	3cy
 Midat Selimov	3cy
 Midde Hamrin	3EKī
+Middelberg	3ǿȆ
+Middeldorf	3ǿ
+Middeldorpf	3ǿ
+Middelkoop	3Ȇ
+Middendorf	3ǿ
+Middendorff	3ǿ
+Middendorp	3ǿȆ
+Middias of Athens	3ǻ
+Middlebrooks	3ȁ
 Middle Class	3mċ
 Middle Class Fantasies	3mċ
 Middle Class Rut	3m
@@ -27,6 +36,7 @@ The Middle East	3m
 Middlefingers	3ċ
 Middle Kids	3m
 Middleman	3m
+Middlemore	3ȁ
 Middlesex County Volunteers	3m
 Middleton Jameson	3p
 Middleton Stuart Elliott	3Ĕ
@@ -34,9 +44,9 @@ Middle years of Rabindranath Tagore	3W
 Middy Morgan|Maria Morgan	3W
 Mide F.M Abiodun	3a
 Midel	3m
-Mide Martins	3a
+Mide Martins	3aǲǴ
 Midenistis	3m
-Mideon	3E
+Mideon	3Eǰ
 Midgårds Söner	3m
 Midge Bosworth	3EP
 Midge Costin	3Ed
@@ -50,11 +60,13 @@ Midget	3m
 Midget Farrelly	3ES
 Midget Wolgast	3EU
 Midge Ure	2auĨķ
-Midge Ware	3a
+Midge Ware	3aǴ
 Midge Williams	3m
+Midgley	3ȁ
+Midhat	3ȉ
 Midhat Ahmadov	3m
 Midhat Ajanović	3W
-Midhat Frashëri	2Wě
+Midhat Frashëri	2Wěǵ
 Midhat Gluhačević	3EF
 Midhat J. Gazalé	3c
 Midhat Kušljugić	3a
@@ -83,8 +95,8 @@ Midkhat Mavlyutov	3c
 Midlake	2m
 Midland	3m
 Midnattsol	2m
-Midnight	25amķ
 The Midnight	3m
+Midnight	25amķ
 Midnight Band	3Ā
 The Midnight Beast	3m
 Midnight Black	3m
@@ -110,15 +122,16 @@ Midnight 'Til Morning	3m
 Midnight Youth	36m
 Midnite|Ras Cory	3mā
 Midnite Follies Orchestra	3Ā
-Mido	2CEFm
-Mido Bimbi	3EF
+Mido	2CEFmǝ
+Mido Bimbi	3EFǝǤ
 Mido Hamada	3a
-Mido Hossam	3EF
+Mido Hossam	3EFǪ
 Mido Kotaini	3a
 Mido Mostafa	3EF
 Midori	2WmĀ
 Midori Andō	3a
-Midori Arai	3EFgj
+Midori Aoi	3Ǵ
+Midori Arai	3EFgjǬ
 Midori Castillo Meza	3ET
 Midori Chika	3Om
 Midori de Habich	3ě
@@ -137,13 +150,14 @@ Midori Hara	3m
 Midori Haruka	3a
 Midori Hatakeyama	3m
 Midori Hatsukaze	3a
+Midori Hinata	3Ǵ
 Midori Hiro	3a
 Midori Holland	3E
-Midori Honda	2CEFj
+Midori Honda	2CEFjǬǯ
 Midori Hoshino	3a
 Midori Hosokawa	32m
 Midori Ishikawa	3EĮ
-Midori Isokane	3EFj
+Midori Isokane	3EFjǬ
 Midori Isomura	3a
 Midori Ito	2E
 Midoriiwa Saburō	3E
@@ -152,6 +166,7 @@ Midori Kanazawa	3EKa
 Midori Karashima	3WmĒ
 Midori Kataoka	3mĨ
 Midori Katō	3Wa
+Midorikawa	3Ȁ
 Midorikawa Kenkichi	3E
 Midori Kawamura	3a
 Midori Kazama	3EK
@@ -168,8 +183,9 @@ Midori Komatsu	3Wa
 Midoriko Satō	3W
 Midoriko Tamiya	3a
 Midori Kurosaki	3W
+Midori Kuzuoka	3Ǵ
 Midori Lau	3m
-Midori Laurence Ota	3a
+Midori Laurence Ota	3aǴ
 Midori Maki	3a
 Midori Matsuya	3mĨ
 Midori Mikase	3E
@@ -191,7 +207,7 @@ Midori Ogawa	3a
 Midori Oka	3m
 Midori Okamura	3m
 Midori Osaki	3W
-Midori Saitō	3E
+Midori Saitō	3Eǰ
 Midori Sangōmi	3a
 Midori Saotome	3a
 Midori Sasa	3m
@@ -201,7 +217,7 @@ Midori Shimotsuma	3W
 Midori Shinbashi	3m
 Midori Shintani	3E
 Midori Shirayuki	3a
-Midori Snyder	3W
+Midori Snyder	3Wǵ
 Midori Sugiyama	3Ea
 Midori Suiren	3a
 Midori Suzuki	3mp
@@ -230,13 +246,15 @@ Midori Yajima	3E
 Midori Yamamoto	2ETa
 Midori Yamane	3W
 Midori Yamazaki	3cy
+Midori Yokoyama	3ǲ
 Midori Yuma	3W
 Midori Yūzaki	3a
 Mido Taha	3EK
 Midre Cummings	3EĮ
 Midtown	3mċČ
-Midu	3a
+Midu	3aǴ
 The Midway State	3m
 Midway Still	3ċ
+Midwinter	3ȁ
 Midwxst	3Rm
 Midxät Minşin	3W

@@ -2,7 +2,7 @@ Nača	3r
 Na Cabot	3i
 Nacajuca	3cnŜ
 Nacala	3cf
-Nação Esportes	3bt
+Nação Esportes	3btǃ
 Nacaome	3cĸ
 NAC Breda	2O
 Načeradec	3ceģ
@@ -26,8 +26,8 @@ Nachchaduwa wewa	3L
 Nachenalka	3r
 Rio Naches|Naches River|Naches	3r
 Naches Peak|Naches	3m
-Cataratas de Nachi|Nachi Falls|Nachi	2BC
 Nachi|Japanese cruiser Nachi	2N
+Cataratas de Nachi|Nachi Falls|Nachi	2BC
 Mount Nachi|Nachi	3m
 Lac Nachicapau|Nachicapau	3L
 Nachig	3cnŜ
@@ -54,6 +54,8 @@ Estádio Nacional 12 de Julho|Nacional 12 de Julho	3E
 Estádio Nacional 24 de Setembro|Estádio 24 de Setembro|Nacional 24 de Setembro|24 de Setembro	3E
 Universidade Nacional Aberta Indira Gandhi|Indira Gandhi National Open University|Nacional Aberta Indira Gandhi|Indira Gandhi National Open	2U
 Museu Nacional Alemão|Germanisches Nationalmuseum|Nacional Alemão	2Bu
+Nacional Atlético Clube	2ǂǃ
+Nacional Atlético Clube Sociedade Civil|Nacional Atlético Clube Sociedade Civil Ltda.	3ǃ
 Universidade Nacional Autónoma da Nicarágua em León|National Autonomous University of Nicaragua at León|Nacional Autónoma da Nicarágua em León	3U
 Universidade Nacional Autónoma das Honduras|National Autonomous University of Honduras|Nacional Autónoma das Honduras	2U
 Universidade Nacional Autónoma de México|National Autonomous University of Mexico|Nacional Autónoma de México	1U
@@ -64,15 +66,15 @@ Museu Nacional Centro de Arte Reina Sofia|Museo Nacional Centro de Arte Reina So
 Museu Nacional Colégio de São Gregório|National Museum of Sculpture|Nacional Colégio de São Gregório	2Bu
 Palácio Nacional da Ajuda|Palace of Ajuda|Nacional da Ajuda	2Bk
 Museu Nacional da Aldeia Dimitrie Gusti|Dimitrie Gusti National Village Museum in Bucharest|Nacional da Aldeia Dimitrie Gusti	2Bu
-Universidade Nacional da Austrália|Australian National University|Nacional da Austrália|Australian National	1U
 Museu Nacional da Austrália|National Museum of Australia|Nacional da Austrália	2Bu
+Universidade Nacional da Austrália|Australian National University|Nacional da Austrália|Australian National	1U
 Museu Nacional da Baviera|Bavarian National Museum|Nacional da Baviera|Bavarian National	2Bu
 Universidade Nacional da Carcóvia|National University of Kharkiv|Nacional da Carcóvia	2U
 Museu Nacional da China|National Museum of China|Nacional da China	1Bu
 Universidade nacional da cidade de Ho Chi Minh|Vietnam National University|nacional da cidade de Ho Chi Minh|Vietnam National	2U
 Museu Nacional da Ciência e Tecnologia|National Museum of Science and Technology|Nacional da Ciência e Tecnologia	3Bu
-Universidade Nacional da Colômbia|National University of Colombia|Nacional da Colômbia	2U
 Museu Nacional da Colômbia|Colombian National Museum|Nacional da Colômbia|Colombian National	2Bu
+Universidade Nacional da Colômbia|National University of Colombia|Nacional da Colômbia	2U
 Museu Nacional da Coreia|National Museum of Korea|Nacional da Coreia	2Bu
 Palácio Nacional da Cultura|National Palace of Culture|Nacional da Cultura	3Bk
 Museu Nacional da Cultura Afro-Brasileira|The National Museum of Afro-Brazilian Culture|Nacional da Cultura Afro-Brasileira	3u
@@ -243,8 +245,8 @@ Universidade Nacional de Tecnologia de Defesa|National University of Defense Tec
 Museu Nacional de Tóquio|Tokyo National Museum|Nacional de Tóquio|Tokyo National	1B
 Universidade Nacional de Tucumán|National University of Tucumán|Nacional de Tucumán	3U
 Nacional Deva Boys	3t
-Estádio Nacional de Varsóvia|Kazimierz Górski National Stadium|Nacional de Varsóvia|Kazimierz Górski National	1E
 Museu Nacional de Varsóvia|National Museum in Warsaw|Nacional de Varsóvia	2Bu
+Estádio Nacional de Varsóvia|Kazimierz Górski National Stadium|Nacional de Varsóvia|Kazimierz Górski National	1E
 Museu Nacional de Villa Guinigi|Villa Guinigi National Museum|Nacional de Villa Guinigi|Villa Guinigi National	3Bu
 Catedral Nacional de Washington|Washington National Cathedral|Nacional de Washington|Washington National	2B
 Nacional de Yvahai	3Otă
@@ -283,15 +285,16 @@ Universidade Nacional do Sul|Universidad Nacional del Sur|Nacional do Sul	3U
 Museu Nacional do Teatro e da Dança|National Theatre and Dance Museum|Nacional do Teatro e da Dança|National Theatre and Dance	3Bku
 Museu Nacional do Traje|National Museum of Costume|Nacional do Traje	3Bku
 Universidade Nacional do Zaire|National University of Zaire|Nacional do Zaire	3U
-Nacional Esporte Clube Ltda|Nacional Esporte Clube	3bt
+Nacional Esporte Clube Ltda|Nacional Esporte Clube	3btǃ
 Nacional Esporte Clube	3bt
 Museu Nacional Etrusco|Museo Nazionale Etrusco di Villa Giulia|Nacional Etrusco	2Bu
 Universidade Nacional Experimental del Táchira|Universidad Nacional Experimental del Táchira|Nacional Experimental del Táchira	3U
 Universidade Nacional Experimental Politécnica|Universidad Nacional Experimental Politécnica Antonio José de Sucre|Nacional Experimental Politécnica	3U
+Nacional Fast Clube	3ǂ
 Museu Nacional Ferroviário|National Railway Museum|Nacional Ferroviário|National Railway	3Bu
-Nacional FootBall Club	3bt
+Nacional FootBall Club	3btǂ
 Museu Nacional Frei Manuel do Cenáculo|National Museum Frei Manuel do Cenáculo|Nacional Frei Manuel do Cenáculo	3Bu
-Nacional Futebol Clube	2bt
+Nacional Futebol Clube	2btǂǃ
 Museu Nacional Grão Vasco|Grão Vasco National Museum|Nacional Grão Vasco|Grão Vasco National	3Bu
 Universidade Nacional Gyeongguk|Gyeongguk National University|Nacional Gyeongguk|Gyeongguk National	3U
 Museu Nacional Húngaro|Hungarian National Museum|Nacional Húngaro|Hungarian National	2Bu

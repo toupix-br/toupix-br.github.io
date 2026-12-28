@@ -6,12 +6,12 @@ Willi Salvenmoser	3cy
 Willi Sandforth	3p
 Willi Sanner	3mĀ
 Willis A. Reeve	3Q
-Willis Lee|Willis Augustus Lee	2E
+Willis Lee|Willis Augustus Lee	2Eǽ
 Willi Sauter	3cy
 Willi Sawall	3E
 Willis A. Wood	3c
 Willis Ball	3r
-Willis Barnstone	3W
+Willis Barnstone	3Wǵ
 Willis Blatchley|Willis Stanley Blatchley	3Wcy
 Willis Bouchey	3a
 Willis Boughton	3W
@@ -19,7 +19,7 @@ Willis Boyd Allen	3W
 Willis Brennan	3EĪ
 The Willis Brothers	3m
 Willis Burks II	3a
-Willis Carrier	2c
+Willis Carrier	2cǽ
 Willi Schaeffers	3a
 Willi Schäfer	3E
 Willi Schäferdiek	3W
@@ -27,14 +27,14 @@ Willi Schagen|Willy Schagen	3EU
 Willi Scharf	3c
 Willi Scheidhauer	3EP
 Willi Schertle|Willy Schertle	3EĬ
-Willi Schimankowitz	3EF
+Willi Schimankowitz	3EFǓ
 Willi Schlage	3EX
 Willi Schlageter	3hm
 Willi Schlinske	3mu
 Willi Schlüter	3W
 Willi Schmid	3Wm
 Willi Schmidt	3s
-Willi Schober	3CEF
+Willi Schober	3CEFǣ
 Willi Schoder	3p
 Willi Scholz	3a
 Willi Schomann	3p
@@ -42,12 +42,12 @@ Willi Schrade	3a
 Willi Schramm	3p
 Willi Schreyer	3EG
 Willi Schrobel	3E
-Willi Schröder	3EF
+Willi Schröder	3EFǣ
 Willi Schropp	3p
-Willi Schuh	3EF
+Willi Schuh	3EFǣ
 Willi Schultheis	3E
-Willi Schultz	3EF
-Willi Schulz	2EFp
+Willi Schultz	3EFǓǣ
+Willi Schulz	2EFpǣ
 Willi Schur	3am
 Willis Church Lamott	3W
 Willi Schuster	3EF
@@ -55,7 +55,7 @@ Willi Schütten	3EF
 Willi Schütz	3p
 Willi Schwabe	3am
 Will Schwarz|Willi Schwarz	3pr
-Willi Schweiß	3EF
+Willi Schweiß	3EFǣ
 Willi Schwenkreis	3Om
 Willis Cole	3EĮ
 Willis Conover	3m
@@ -68,12 +68,12 @@ Willis Drummond	36m
 Willis Eadon	3p
 Willis Earl Beal	3m
 Willis E. Davis	3ETp
-Willis Edwards	3CEF
-Willi Seebauer	3EF
+Willis Edwards	3CEFǥ
+Willi Seebauer	3EFǣ
 Willi Seitz	3m
 Willis E. McNelly	3W
 Willi Semmler, Sr.	3ě
-Willis Eugene Lamb|Willis Lamb	1c
+Willis Eugene Lamb|Willis Lamb	1cǽ
 Willi Sevcik	3EF
 Willi Seyer	3ES
 Willis Fawley	3E
@@ -81,11 +81,11 @@ Willis F. Denny	3r
 Willis Feasey	3E
 Willis Fletcher Johnson	3ě
 Willis Flournoy	3EĮ
-Willis Forko	3EF
+Willis Forko	3EFǪǬ
 Willis Francis	3EF
-Willis Furtado	3EF
+Willis Furtado	3EFǪ
 Willis García	3E
-Willis Gaylord Clark	3W
+Willis Gaylord Clark	3Wǵ
 Willis G. Hale	3r
 Willis Gibson	3į
 Willis Glassgow	3EĪ
@@ -104,7 +104,7 @@ Willis Hudlin	3EĮ
 Willis Ware|Willis H. Ware	3c
 Willi Siber	3ps
 Willi Sinnwell	3E
-Willi Sippel	3EF
+Willi Sippel	3EFǣ
 Willis Isbister Milham	3c
 Willi Sitte	3p
 Willis J. Abbot	3W
@@ -136,15 +136,15 @@ Willis Mota Moreira	3BE
 Willis M. Rivinus	3W
 Willis Nathaniel Huggins	3ě
 Willis Norton Whitney	3WĔ
-Willis Ochieng	3EFg
+Willis Ochieng	3EFgǪ
 Willis Otáñez	3EĮ
 Willi Soukop	3s
-Willi Soya	3EF
+Willi Soya	3EFǣ
 Willis Page	3hm
 Willis Patterson	3Om
 Willis Peguese	3EĪ
 Willis Perkins	3EĪ
-Willi Spieß	3EFp
+Willi Spieß	3EFpǣ
 Willis Plaza	3EF
 Willis P. Sweatnam	3a
 Willis Ray Gregg	3c
@@ -152,11 +152,11 @@ Willis R. Biggers	3r
 Willis Reeve	3E
 Willis Richard Edwin Hudson	3p
 Willis Richardson	3W
-Willis Rippon	3EF
+Willis Rippon	3EFǖ
 Willis Ritchie	3r
 Willis Robards	3a
 Willis Roberts	3EĮ
-Willis Rodney Whitney	3c
+Willis Rodney Whitney	3cǽ
 Willis Rushton	3E
 Willis Seaver Adams	3p
 Willis Sharpe Kilmer	3c
@@ -164,9 +164,9 @@ Willis S. Olson	3E
 Willi Stadel	3EG
 Willi Stanke	3m
 Willi Stech	3hm
-Willi Steffen	3EF
+Willi Steffen	3EFǕǭ
 Willi Steindl	3EP
-Willi Steinhof|Willy Steinhof	3EFī
+Willi Steinhof|Willy Steinhof	3EFīǣ
 Willi Steputat|Wilhelm Steputat	3E
 Willi Steul	3m
 Willis Thomas	3EK
@@ -175,16 +175,17 @@ Willis Thomas Pope	3cy
 Willis Todman	3Eī
 Williston B. Palmer	3ĝ
 Williston Walker	3Wě
+Willi Stoph	2ǽ
 Willi Stöppler	3W
 Willi Störring	3Om
-Willi Streit	3EF
-Willi Strobl	3EF
+Willi Streit	3EFǣ
+Willi Strobl	3EFǣ
 Willis T. Stewart	3EĪ
 Willi Studer	3Ğ
 Willi Sturm	3E
 Willis Van Dusen	3a
 Willis Vaughton	3EF
-Willis Vernon Cole	3W
+Willis Vernon Cole	3Wǵ
 Willis Wagner Wirth	3cy
 Willis Walker	3EFg
 Willis Ward	3EĪī

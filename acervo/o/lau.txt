@@ -26,7 +26,7 @@ Lauf der Dinge	3ă
 Laufen	3e
 Laufey	3pv
 Lauget	3făđ
-Laugh|Laugh, Clown, Laugh	2flq
+Laugh|Laugh, Clown, Laugh	2flqƇ
 Laugh 24 Hrs	3ĄĊ
 Risíveis Amores|Laughable Loves	3l
 Laugh and Get Rich	3fĊ
@@ -45,10 +45,10 @@ Laughing at Death	3fđ
 Laughing at Life	3f
 Laughing at Trouble	3fĊ
 Laughing Bill Hyde	3f
-Laughing Boy	2flpqď
+Laughing Boy	2flpqďƇƍ
 Laughing boy with a flute	3q
-Laughing Cavalier	2q
 The Laughing Cavalier	3fď
+Laughing Cavalier	2q
 The laughing child	3l
 The Laughing Corpse	3l
 The Laughing Dead	3ftĀ
@@ -80,7 +80,7 @@ The Laughing Policeman	2fĂđ
 Laughing Room Only	3u
 The Laughing Salesman	3M
 The Laughing Saskia	3f
-Laughing Sinners	3f
+Laughing Sinners	3fƇ
 Laughing Song	3l
 Laughing Target	3M
 Laughing Times	3fĀĊ
@@ -92,7 +92,7 @@ Laugh in the Dark	3fā
 Laugh in the Sleeve	3Sr
 Laugh It Off	3f
 Laugh Killer Laugh	3fĄđ
-Laugh! Laugh! Laugh!	3fĊ
+Laugh! Laugh! Laugh!	3fĊƀ
 Laugh Lines	3Ą
 Laugh Literary and Man the Humping Guns	3J
 The Laugh of the Medusa	3l
@@ -101,8 +101,8 @@ The Laugh on Dad	3f
 Laugh or Die	3fĄ
 Laugh Out Loud	3Sr
 Laugh, Pagliacci	3f
-Laughter	2fĊ
-Laughter and Grief by the White Sea	3f
+Laughter	2fĊƇ
+Laughter and Grief by the White Sea	3fƈ
 Rire et Châtiment|Laughter and Punishment	3făĊ
 Laughter and Tears	3f
 Laughter at the World's End	3M
@@ -112,10 +112,11 @@ Laughter in Hell	3f
 Laughter in Paradise	3fĊ
 Riso no Escuro|Laughter in the Dark	3l
 Laughter in the Dark	3fď
+Laughter in the Rain	3Ż
 Laughter Is a Gift from Heaven	3Ċ
 Laughter, Joy, Work and Love	3fā
 Laughter Knights	3Sr
-Laughter Land	3gj
+Laughter Land	3gjƊ
 Laughter Medical Center	3Sr
 Laughter of a Rat	3o
 The Laughter of Fools	3f
@@ -216,7 +217,9 @@ Laura Moser	3p
 Laura Murphy	3p
 Laurana Kanan	3e
 Laura Nogueira	3p
+Laura non c'è	3ż
 Laura nuda	3f
+Laura Palmer	3ž
 Laura Pausini: Pleasure to Meet You	3f
 Laura Peterson	3p
 Laura Powers	3p
@@ -224,12 +227,12 @@ Laura Rivers	3p
 Laura Roslin	3p
 Laura's Christmas Star	3ă
 Laura Selmhorst	3p
-Laura's Happy Adventures	3gj
+Laura's Happy Adventures	3gjƉƊƌ
 Laura Sinclair	3p
 Laura Spencer	3p
 Laura's Room	3fĀĊ
-Laura's Star|Lauras Stern	2f
-Laura's Star and the Dream Monster	3f
+Laura's Star|Lauras Stern	2fƈ
+Laura's Star and the Dream Monster	3fƈ
 Lauras Stern	3Sr
 Laura Stuart	3e
 Laura's Wish List	3ă
@@ -245,13 +248,14 @@ Laura Warner	3p
 Laura Wright	3p
 Laura y Zoe	3SrĖ
 Laure	3fĀĂ
+Laurea ad honorem	3Ɓ
 The Laureate	3f
 O Gordo e o Magro|Laurel and Hardy	3Sd
 Laurel Avenue	3Sr
 Laurel Canyon	2Sfră
 Laurel Castillo	3p
 Laurel Gand	3ĥ
-Laurel & Hardy	3gj
+Laurel & Hardy	3gjƌ
 The Laurel-Hardy Murder Case	3f
 Laurel Hedare	3p
 L'aureliano	3o
@@ -314,6 +318,7 @@ La Usurpadora: The Musical	3fĊ
 Lausus und Lydie	3o
 Laut Aao Trisha	3Sr
 Lautan Cinta	3Sr
+Lăutar	3ž
 Lăutarii	3fĂ
 Lautaro	3o
 Laut Bercerita	3l

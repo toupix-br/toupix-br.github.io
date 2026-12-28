@@ -17,8 +17,8 @@ Libčice nad Vltavou	3ceģ
 Libeccio|RN Libeccio	3N
 Liběhrad	3k
 Libelle	3N
-Ponte Libeň|Libeň Bridge|Libeň	3Bo
 SK Libeň|Libeň	3t
+Ponte Libeň|Libeň Bridge|Libeň	3Bo
 Libenge	3cf
 Liberace Museum|Liberace	3Bu
 Liberalia Mons	3m
@@ -41,7 +41,7 @@ Liberia	3c
 Seleção Liberiana de Futebol|Liberia men's national football team	1t
 Liberian National Museum|Liberian National	3Bu
 LPRC Oilers|Liberia Petroleum Refining Company Oilers	3t
-Libermorro Futebol Clube	3bt
+Libermorro Futebol Clube	3btǂ
 Estádio Libero Liberati|Stadio Libero Liberati|Libero Liberati	2E
 Libero Schiaffino	3N
 Libertad	1NacinsĉŜƈƊ
@@ -58,13 +58,13 @@ Libertad Ventanas	3cnŜ
 Torre de Liberton|Liberton Tower	3Bk
 Libertów	3ceŬ
 Libertum	3Bu
-Liberty Stadium|Liberty	2E
 Ponte Szabadság|Liberty Bridge|Szabadság|Liberty	2Bo
+USCGC Liberty|Liberty	3N
+Liberty Stadium|Liberty	2E
 Liberty University|Liberty	2U
 Liberty Bridge|Liberty	2Bo
 Mount Liberty|Liberty	3m
 Liberty Peak|Liberty	3m
-USCGC Liberty|Liberty	3N
 Liberty Mountain|Liberty	3m
 Liberty	1NacnŪƇƜƞƥƦƫƯưƲƳ
 HMS Liberty|Liberty	3N
@@ -132,7 +132,7 @@ Liboro	3acŪ
 Libotin	3ceŰ
 Libouchec	3ceģ
 Liboumba	3r
-Football Club Libourne-Saint-Seurin|FC Libourne|Libourne	2Ot
+Football Club Libourne-Saint-Seurin|FC Libourne|Libourne	2Otǀ
 Libourne	3ceĮ
 Librairie Joseph Gibert	3M
 Library Bridge|Library	3Bo

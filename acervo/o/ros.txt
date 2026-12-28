@@ -33,14 +33,14 @@ Rosalba, la fanciulla di Pompei	3f
 The Rosales Saga	3l
 Rosalía	2SfrăĖ
 Rosalia di San Miniato	3o
-Rosalie	2fuď
+Rosalie	2fuďƇ
 Rosalie Aprile	3p
 Rosalie Blum	3fĄĊ
 Rosalie Goes Shopping	3fĀĊ
 Rosalie Hale	3p
 Rosalie La Morlière	3e
 Rosalie Octavius	3pv
-Rosalinda	2f
+Rosalinda	2fƂ
 Rosalind and Helen	3l
 Rosalinda / Rosie	3p
 Rosalind Harker	3p
@@ -48,6 +48,7 @@ Rosalind Lutece	3v
 Rosalind Myers	3v
 Rosalind Warren	3p
 Rosaline	3fĎ
+Rosalita	3ƃ
 Rosalka	3Sr
 Rosa Luxemburg	2fĀ
 Rosalya	3v
@@ -64,6 +65,7 @@ Rosa Morena	3bfĄ
 Rosamunde	2foā
 Rosamunde Pilcher	3ć
 Rosamund's Bower	3jk
+Rosana	3Ɓ
 Rosanella	3l
 Rosanero	3Ċ
 Rosángela	3SrĖ
@@ -100,8 +102,9 @@ Rosas em vaso de vidro|Roses in a Glas Vase	3q
 Rosa Sisters	3v
 Rosas para Verónica	3SrĖ
 Rosa's Wedding	3fĊ
-A Rosa Tatuada|The Rose Tattoo	2fď
+A Rosa Tatuada|The Rose Tattoo	2fďƇ
 Rosa: The Movie	3făĄĊď
+Rosa tormento	3Ƃ
 Tríptico Rosa|Rosa Triplex	3q
 Rosaura at 10 O'Clock	3fď
 Rosauro Castro	3f
@@ -115,7 +118,7 @@ Rosbiratschka	3jk
 Roš chodeš	3J
 Roscoe	2epv
 Roscoe Dellums	3p
-Rosco McQueen Firefighter Extreme	3gjĜ
+Rosco McQueen Firefighter Extreme	3gjĜƌ
 Rosco P. Coltrane	3p
 Rosco & Sonny	3J
 The Rose	1SefloqrĀĂ
@@ -186,10 +189,10 @@ Rose Garden	3Srĕ
 Rose-Girl Resli	3f
 Rose Granger-Weasley	3p
 Rose Guitarinaal	3fĄ
-Rose Guns Days	3gją
+Rose Guns Days	3gjąƊ
 Rosehaven	3Scr
 Rose Hawkins	3p
-Rose Henderson|Rose Nadler	3p
+Rose Henderson|Rose Nadler	3pƝ
 Rose Hill	3fă
 Rose Hip Rose	3M
 Rose Hip Zero	3M
@@ -197,7 +200,7 @@ Rose Hobart	3f
 Rose/House	3Ě
 Rose in Bloom	3l
 The Rose in the Ring	3l
-A Rose in the Twilight	3gjĜ
+A Rose in the Twilight	3gjĜƊƌ
 A Rose in Winter	3Ą
 Roseira Brava	3Sr
 Rose Island	2fĊ
@@ -218,16 +221,16 @@ Rose Madder	2lę
 The Rose Maker	3fĊ
 Rose Mansion	3Srĕ
 Rosemari|Framing Mom	3fĄ
-Rose Marie	2Mfopď
+Rose Marie	2MfopďƇ
 Rose Marie Clericuzio	3p
 Rosemarie Hathaway	3p
 Rose Martial World	3Sr
 Rosemary|Rosemary, That's for Remembrance|Rozmaring	1Sflprvĕ
 Rosemary Chalmers	3e
-Rosemary Climbs the Heights	3f
+Rosemary Climbs the Heights	3fƇ
 Rosemary Daniels	3p
 Rosemary King	3p
-Rosemary's Baby	1Slrđę
+Rosemary's Baby	1SlrđęƇ
 Rosemary's Daughter	3fĂ
 Rosemary Shrager's School for Cooks	3Sr
 Rosemary & Thyme	3Sr
@@ -250,16 +253,17 @@ Rosengarten zu Worms	3l
 Rosenmontag	3f
 Rosenn	3fĄ
 Rose Noble	3p
+Rosenrot	2Ž
 Rosen's Brigade	3gj
 Rosenstraße	2făČ
 Rosenwald	3fĄ
 Rose Nylund	3p
 Rosen-Zeitung	3J
 The Rose of Algeria	3u
-The Rose of Blood	3f
+The Rose of Blood	3fƇ
 Rose of Bokor	3f
 The Rose of Castille	3o
-Rose of Cimarron	3fč
+Rose of Cimarron	3fčƃ
 The Rose of Granada	3f
 The Rose of Kentucky	3f
 The Rose of Kildare	3f
@@ -267,7 +271,7 @@ The Rose of Madame Husson	3l
 Rose of Nevada	3fs
 A Rose of Old Mexico	3f
 The Rose of Old St. Augustine	3f
-The Rose of Paris	3f
+The Rose of Paris	3fƇ
 The Rose of Persia	3o
 The Rose of San Juan	3f
 Rose of Santa Rosa	3fĊ
@@ -281,22 +285,22 @@ The Rose of the Flyer	3f
 Rose of the Golden West	3f
 Rose of the Mountain	3fĊ
 Rose of the Prophet trilogy	3ę
-Rose of the Rancho	2fċč
+Rose of the Rancho	2fċčƇ
 O Novo Zorro|Rose of the Rio Grande	3f
 Rose of the South	3f
 Rose of the Tenements	3f
 Rose of the West	3f
 Rose of the Wilderness	3f
 Rose of the Winds	3o
-Rose of the World	3f
+Rose of the World	3fƇ
 Rose of the Yukon	3f
 The Rose of Tistelön	3f
 Rose of Tralee	3f
 Versailles no Bara|The Rose of Versailles	2M
-The Rose of Versailles	3Sadf
-Rose of Washington Square	3f
+The Rose of Versailles	3Sadfƈ
+Rose of Washington Square	3fƇ
 The Rose on His Arm	3f
-ROSE Online	3gj
+ROSE Online	3gjƊ
 Rose on the Heath	3f
 Rose o'Paradise	3f
 Rose Oriana	3e
@@ -341,17 +345,18 @@ Roses noires	3f
 The Rose Society	3ę
 The Roses of Damascus	3Ą
 The Roses of Eyam	3l
-Roses Of Love	3gj
+Roses Of Love	3gjƊ
 The Roses of Matmata	3Ā
 Roses of Picardy	2fuČ
 The Roses of the Desert	3fă
 Rose Spot	3fĂ
 Rose Stone Star	3f
+Rose Street	3ƃ
 Rose Street Attractors	3ę
 The Rose Tattoo	3l
 The Rose Technique	3ă
 The Rose That Grew from Concrete	3l
-The Rose & the Dagger	3ę
+The Rose & the Dagger	3ęƍ
 Rose the Hat	3p
 The Rose-Tree	3l
 Rosetta	2elvăĚ
@@ -359,11 +364,11 @@ Rosetta Cammeniti	3p
 Rosetta Passel	3e
 Rosette Christopher	3e
 Rosetti and Ryan	3Sr
-Rose Under Fire	3l
+Rose Under Fire	3lƍ
 [Rose Valley]	3Ą
 Roseville	3ftĄđ
 Rose Walker	3ĥ
-Rosewater	2fgjĄĚ
+Rosewater	2fgjĄĚƊƌ
 Rose Water from Port Said	3Ă
 The Rosewater Insurrection	3l
 The Rosewater Redemption	3Ě
@@ -398,6 +403,7 @@ Rosie Molloy Gives Up Everything	3Sr
 The Rosie O'Donnell Show	3Sr
 Rosie O'Grady	3f
 The Rosie Project	3l
+Rosier	3ƃ
 The Rosie Result	3l
 The Rosie Show	3Sr
 Rosies of the North	3fā
@@ -413,7 +419,7 @@ Rosinda	3o
 Rosine	2efvāĊ
 Rosinha do Sobrado	3hr
 Rosins Restaurants	3Sr
-Rosita	2fpĄď
+Rosita	2fpĄďƇ
 Rosita Espinosa	3p
 Rosita, please!	3fāĊ
 Roskilde	3ă
@@ -436,6 +442,7 @@ Rossane	3o
 Rossassa Fel Qalb	3f
 Rossella	3Sr
 Rossetti and His Circle	3l
+Rossetto	3Ɓ
 Rosshalde	3l
 Rossi	3v
 Rossignol	3Ě
@@ -480,7 +487,7 @@ Rostered On	3Sr
 Rosti Nauman	3e
 Um Rosto de Mulher	3hr
 O rosto impassível da guerra|War's Unwomanly Face	2l
-Um Rosto na Multidão|A Face in the Crowd	2f
+Um Rosto na Multidão|A Face in the Crowd	2fƇ
 Um Rosto Perdido	3Sr
 Rostov-Luanda	3ā
 Rosvina de la Forest	3o

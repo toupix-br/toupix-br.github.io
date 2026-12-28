@@ -22,8 +22,8 @@ San Marcello al Corso	2Bg
 San Marcello Pistoiese	3ceł
 San Marcelo	3cŨ
 San Marcial Ozolotepec	3cnŜ
-San Marco Church|San Marco	2Bg
 Italian ship San Marco|San Marco	3N
+San Marco Church|San Marco	2Bg
 San Marco	2Ncegł
 San Marco al Molo	3g
 San Marco Argentano	3ceł
@@ -78,14 +78,14 @@ San Marino Academy	3Ot
 San Marino Calcio	2Ot
 Seleção São-Marinhense de Futebol|San Marino men's national football team	1t
 San Marone	3Bg
-San Martín bridge|San Martín	3Bo
-Palácio San Martín|San Martín Palace|San Martín	3Bk
+Chilean ship San Martín|San Martín	3N
 Igreja de São Martinho de Oliván|San Martín|São Martinho de Oliván	3Bg
+Isla San Martín|San Martín	3i
+Palácio San Martín|San Martín Palace|San Martín	3Bk
+San Martín bridge|San Martín	3Bo
 San Martin River|San Martin	3r
 San Martín	1acegnsğŪŰƇƓ
-Isla San Martín|San Martín	3i
 San Martin church|San Martin	3g
-Chilean ship San Martín|San Martín	3N
 San Martín Ahuatepec	3cnŜ
 San Martín Azcatepec	3cnŜ
 San Martín Cachihuapan	3cnŜ
@@ -132,10 +132,10 @@ San Martín Jilotepeque	3cĶ
 San Martín Lachila	3cnŜ
 San Martín Mazateopan	3cnŜ
 San Martín National Institute	3Bu
-San Martino|RN San Martino	1BNcegił
 Monte San Martino|San Martino	2cemł
-San Martino Church|San Martino	2Bg
 Ponte San Martino|San Martino	3o
+San Martino|RN San Martino	1BNcegił
+San Martino Church|San Martino	2Bg
 San Martino a Gangalandi	3g
 San Martino ai Monti	2Bg
 San Martino ai Pelamantelli	3g
@@ -201,9 +201,9 @@ San Marzano sul Sarno	3ceł
 San Marziale	3Bg
 San Massimo	3ceł
 Ponte de San Mateo|San Mateo–Hayward Bridge|San Mateo|San Mateo–Hayward	3Bo
+SS San Mateo|San Mateo	3N
 San Matéo River|San Matéo	3r
 San Mateo Peak|San Mateo	3m
-SS San Mateo|San Mateo	3N
 San Mateo	1acnsğĶŜũŪƇ
 San Mateo Almomoloha	3cnŜ
 San Mateo Atarasquíllo	3cnŜ
@@ -266,10 +266,10 @@ San Melchor Betaza	3cnŜ
 San Menna	3g
 Sanmen Zhou	3i
 San Mercuriale abbey	3Bg
-São Miguel|San Michele	2ci
+Castelo de San Michele|Castle of San Michele|San Michele	3Bku
 Monte San Michele|San Michele	3m
 Ponte San Michele|San Michele	3Bo
-Castelo de San Michele|Castle of San Michele|San Michele	3Bku
+São Miguel|San Michele	2ci
 San Michele	1BNcegł
 San Michele a Castiglione	3g
 San Michele All'Adige	3ceł
@@ -308,15 +308,15 @@ San Michele, Oleggio	3g
 San Michele Salentino	3ceł
 San Michele Tiorre	3ceł
 San Michele Visdomini	3Bg
+N/T S. Miguel|San Miguel	3N
+Spanish ship San Miguel|San Miguel	3N
 Chaparrastique|San Miguel	2m
 San Miguel Island|San Miguel	2i
 San Miguel River|San Miguel	2r
 San Miguel Mountain|San Miguel	3m
 San Miguel national park|San Miguel	3BP
 San Miguel	1amsğĨŜŪŮƇƓƩ
-Spanish ship San Miguel|San Miguel	3N
 San Miguel bridge|San Miguel	3o
-N/T S. Miguel|San Miguel	3N
 San Miguel Abejones	3cnŜ
 San Miguel Acatán	3cĶ
 San Miguel Achiutla	3cnŜ
@@ -453,8 +453,8 @@ Catedral de San Miniato|Duomo of San Miniato|San Miniato	3Bg
 San Miniato	3ceł
 Basílica di San Miniato al Monte|San Miniato al Monte	2Bg
 San Miniato Basso	3ceł
-San Moisè	2Bg
 Ponte de San Moise|San Moise	3Bo
+San Moisè	2Bg
 San Morales	3ceī
 Sanmu	3acń
 San Muñoz	3ceī

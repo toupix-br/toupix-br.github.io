@@ -1,5 +1,6 @@
 Haru	2amĒ
 Harua	3m
+Haruaki	3Ȉ
 Haruaki Harada	3EĮ
 Haruaki Katō	3Wm
 Haruaki Otsuki	3EU
@@ -14,7 +15,7 @@ Haru Aoi	3a
 Harua Umemori	3E
 Haru Bandō	3a
 Harube Ima	3W
-Haruchika	3p
+Haruchika	3pȈ
 Haruchika Aoki	3EP
 H. A. Rudall	3W
 Harue Akagi	3a
@@ -32,7 +33,7 @@ Harue Okitsu	3E
 Harue Okuna	3W
 Harue Oyama McVay	3s
 Harue Saitō	3EV
-Harue Sato	2EFj
+Harue Sato	2EFjǬǮ
 Haru Esora	3W
 Harue Tone	3a
 Harue Toyo	3a
@@ -41,7 +42,7 @@ Harue Wakahara	3am
 Haru Fujita	3a
 Harufumi Nishida	3cy
 Haru Glory	3E
-HARUHI	3m
+HARUHI	3mȀ
 Haruhi Aiso	3m
 Haruhide Shiba	3f
 Haruhi Fujiwara	3E
@@ -65,7 +66,7 @@ Haruhiko Kawasu	3E
 Haruhiko Kon	3E
 Haruhiko Kondō	3EĮ
 Haruhiko Kunimochi	3E
-Haruhiko Kuroda	2ě
+Haruhiko Kuroda	2ěǽ
 Haruhiko Masaki	3f
 Haruhiko Mera	3m
 Haruhiko Mikimoto	3d
@@ -79,12 +80,12 @@ Haruhiko Okumura	3c
 Haruhiko Ōyabu	3W
 Haruhiko Saitō	3a
 Haruhiko Sakai	3EĮ
-Haruhiko Sato	2EFa
+Haruhiko Sato	2EFaǬǭ
 Haruhiko Shirae	3E
 Haruhiko Shiratori	3W
 Haruhiko Sunagawa	3cps
 Haruhiko Suzuki	3EĮ
-Haruhiko Takimoto	3EFg
+Haruhiko Takimoto	3EFgǬ
 Haruhiko Tanaka	3s
 Haruhiko Tsuda	3m
 Haruhiko Uemura	3E
@@ -98,11 +99,13 @@ Haruhiro Hamaguchi	3EĮ
 Haruhiro Miwa	3W
 Haruhiro Yamashita	2EG
 Haruhi Ryōga	3a
+Haruhisa	3Ȉ
 Haruhisa Andō	3EĮ
 Haruhisa Chiba	3E
 Haruhisa Duran Naito	33muķ
-Haruhisa Handa	3Whmn
+Haruhisa Handa	3Whmnǹ
 Haruhisa Hase	3EP
+Haruhisa Hasegawa	2ǬǮ
 Haruhisa Hiramoto	3EĪ
 Haruhisa Ijiri	3EĮ
 Haruhisa Ishida	3c
@@ -113,9 +116,9 @@ Haruhisa Kurokawa	3EĪ
 Haruhisa Shinshi	3a
 Haruhisa Suzuki	3a
 Haruhisa Yokoyama	3EĮ
-Haruhi Suzuki	3EFj
-Haruhi Taneda	3EF
-Haruhi Terashima	3EF
+Haruhi Suzuki	3EFjǬ
+Haruhi Taneda	3EFǬ
+Haruhi Terashima	3EFǬ
 Haruhito Shishito	3EK
 Haruhito Suetsugu	3d
 Haruhito Totsune	3W
@@ -131,19 +134,20 @@ Haruichi Shindo	3Wmu
 Haru Igarashi	3m
 Haru Isomura	3e
 Haruji Uenishi	3W
-Haruka	2Eamu
+Haruka	2EamuǰǴ
 Haruka Abe	3a
 Haruka Agatsuma	3E
-Haruka Aikawa	3Ea
+Haruka Aikawa	3Eaǰ
 Haruka Amamiya	3mĨ
 Haruka Aoki	3a
 Haruka Asada	3a
 Haruka Asakura	3m
+Ayase Haruka|Haruka Ayase	2amǴ
 Haruka Chisuga	3am
 Haruka Dan	3a
 Haruka Ebi	3EĮ
 Haruka Echigo	3a
-Haruka Eigen	3E
+Haruka Eigen	3Eǰ
 Haruka Enomoto	3E
 Haruka Fujii	3m
 Haruka Fujita	3E
@@ -152,7 +156,7 @@ Haruka Funakubo	3E
 Haruka Funyu	3EK
 Haruka Fushimi	3a
 Haruka Gima	3E
-Haruka Hamada	3EFj
+Haruka Hamada	3EFjǬ
 Haruka Hatakenaka	3EK
 Haruka Hayashi	3m
 Haruka Hie	3a
@@ -163,7 +167,7 @@ Haruka Hōjō	3W
 Haruka Hummingbird	3m
 Haruka Igarashi	3a
 Haruka Igawa	3a
-Haruka Ikuta	3a
+Haruka Ikuta	3aǴ
 Haruka Imai	3Ea
 Haruka Imō	3a
 Haruka Inaba	3E
@@ -172,6 +176,7 @@ Haruka Ishida	3am
 Haruka Ishii	3a
 Haruka Itō	2a
 Haruka Iwasa	3E
+Haruka Iwasaki	3Ǵ
 Haruka Jin'ya	3a
 Haruka Kaburagi	3W
 Haruka Kaji	3ETV
@@ -182,7 +187,7 @@ Haruka Kanamori	3EV
 Haruka Kasai	3E
 Haruka Kashimura	3f
 Haruka Katayama	3a
-Haruka Katō	3E
+Haruka Katō	3Eǰ
 Haruka Kawabata	3E
 Haruka Kawai	3a
 Haruka Kawamura	3E
@@ -204,16 +209,16 @@ Haruka Kokai	3Eī
 Haruka Kokoro	3a
 Haruka Kose	3a
 Haruka Kubo	3a
-Haruka Kubota	3EFaj
-Haruka Kudo	2Eamĭ
+Haruka Kubota	3EFajǬ
+Haruka Kudo	2EamĭǴ
 Haruka Kumazaki	3a
 Haruka KurodaHaruka Kuroda|Haruka Kuroda	3am
 Haruka Kurosawa	3a
 Haruka Kyuma	3Eī
 Haruka Maeda	3EĮ
 Haruka Manase	3a
-Haruka Matsumura	3a
-Haruka Matsuo	3E
+Haruka Matsumura	3aǴ
+Haruka Matsuo	3Eǰ
 Haruka Megumi	3a
 Haruka Michii	3a
 Haruka Mihara	3EĮ
@@ -221,12 +226,15 @@ Haruka Mikami	3a
 Haruka Mimura	3a
 Haruka Minami	3a
 Haruka Mine	3a
+Haruka Misaki	3Ǵ
 Haruka Miwa	3a
 Haruka Miyake	3amuĨķ
 Haruka Miyashita	3EV
 Haruka Miyoshi	3EK
 Haruka Momokawa	3a
-Haruka Motoyama	3EF
+Haruka Mori	3Ǵ
+Haruka Motohashi	3Ǵ
+Haruka Motoyama	3EFǬ
 Haruka Mugihara	3W
 Haruka Murakami	3m
 Haruka Murata	3a
@@ -241,8 +249,9 @@ Haruka Nakano	3Eī
 Haruka Nakao	3E
 Haruka Nakatake	3EK
 Haruka Nakazawa	3EĬ
+Haruka Nayuta	3Ǵ
 Haruka Nemoto	3EĮ
-Haru Kano	3EF
+Haru Kano	3EFǬ
 Haruka No. 2	3m
 Haruka Noda	3EK
 Haruka Ogura	3a
@@ -251,8 +260,8 @@ Haruka Okamura	3a
 Haruka Ōkubo	3E
 Haruka Ono	3m
 Haruka Oota	3m
-Haruka Orth	3ad
-Haruka Osawa	3EFj
+Haruka Orth	3adǷ
+Haruka Osawa	3EFjǬ
 Haruka Ōshima	3a
 Haruka Ōta	3mp
 Haruka Oyama	3EV
@@ -267,7 +276,7 @@ Haruka Shibai	3a
 Haruka Shibutani	3a
 Haruka Shibuya	3a
 Haruka Shimada	3a
-Haruka Shimazaki	3a
+Haruka Shimazaki	3aǲ
 Haruka Shimizu	3a
 Haruka Shimotsuki	3m
 Haruka Shiraishi	3a
@@ -280,16 +289,17 @@ Haruka Sugita	3a
 Haruka Sugitani	3m
 Haruka Sugiura	3Eī
 Haruka Sunada	3EV
-Haruka Suzuki	2EFKW
+Haruka Suzuki	2EFKWǬ
 Haruka Tachimoto	2E
 Haruka Takachiho	3W
 Haruka Takagi	3amħ
-Haruka Takahashi	3EFaj
+Haruka Takahashi	3EFajǬ
 Haruka Takamura	3a
 Haruka Takase	3a
 Haruka Takashima	3E
+Haruka Tanabe	3Ǵ
 Haruka Tani	3E
-Haruka Tateishi	3a
+Haruka Tateishi	3aǴ
 Haruka Tennou	3EP
 Haruka Togawa	3W
 Haruka Tōjō	3m
@@ -297,15 +307,17 @@ Haruka Toko	3E
 Haruka Tomatsu	2am
 Haruka Tōmi	3a
 Haruka to Miyuki	3m
+Haruka Tomoe	3Ǵ
 Haruka Tomosaka	3a
 Haruka Tono	3W
 Haruka Uchimura	3a
 Haruka Ueda	3E
 Haruka Umeda	3am
-Haruka Umesaki	3E
+Haruka Umesaki	3Eǰ
 Haruka Umino	3ad
 Haruka Uno	3a
 Haruka Usui	3a
+Harukawa	3Ȁ
 Harukawa Ashihiro	3p
 Harukawa Eichō	3p
 Harukawa Eizan	3p
@@ -322,27 +334,29 @@ Haruka Yamazaki	3a
 Haruka Yasumatsu	3E
 Haruka Yokoshima	3E
 Haruka Yonemoto	3E
+Haruka Yoshida	3Ǵ
 Haruka Yoshimura	3a
 Haruka Yoshiyasu	3E
 Haruka Yū	3a
-Haru Kazashiro	3E
+Haru Kazashiro	3Eǰ
 Harukazu Kanō	3r
 Harukazu Kitami	3a
 Harukazu Nagaoka	3W
+Haruki	3Ȁ
 Haruki Aikawa	3f
 Haruki Amanuma	3W
-Haruki Arai	3EF
+Haruki Arai	3EFǬ
 Haruki Asada	3a
 Haruki Azusa	3a
 Harukichi Hyakutake	2ĝ
 Harukichi Imamura	3p
-Harukichi Kitamura	3EFct
-Harukichi Shimoi	3W
+Harukichi Kitamura	3EFctǬ
+Harukichi Shimoi	3Wǵ
 Harukichi Yamamoto	3m
-Haruki Fukushima	3EFg
+Haruki Fukushima	3EFgǬ
 Haruki Hamada	3a
 HARUKI/HARKEY	3m
-Haruki Hayashi	3EF
+Haruki Hayashi	3EFǬ
 Haruki Hinata	3a
 Haruki Hosono	3EĮ
 Haruki Ichikawa	3a
@@ -353,10 +367,10 @@ Haruki Ishiya	3a
 Haruki Ishizaka	3a
 Haruki Ito	3EK
 Haruki Iwata	3a
-Haruki Izawa	3EF
+Haruki Izawa	3EFǬǯ
 Haruki Jō	3a
 Haruki Kadokawa	3ad
-Haruki Kanashiro	3CEFg
+Haruki Kanashiro	3CEFgǫ
 Haruki Kanazawa	3E
 Haruki Karube	3cy
 Haruki Kasuga	3W
@@ -371,9 +385,9 @@ Haruki Kuou	3W
 Haruki Kurokawa	3EĮ
 Haruki Kurosawa	3EP
 Haruki Kurose	3EĮ
-Haruki Matsui	3EFa
+Haruki Matsui	3EFaǬ
 Haruki Mihira	3EĮ
-Haruki Mitsuda	3EF
+Haruki Mitsuda	3EFǬ
 Haruki Miyauchi	3EĮ
 Haruki Mochida	3a
 Haruki Mochizuki	3a
@@ -387,23 +401,23 @@ Nammei|Haruki Nammei	3p
 Haruki Nanka	3p
 Haruki Nanko	3p
 Haruki Nishikawa	3EĮ
-Haruki Nishimura	3EF
+Haruki Nishimura	3EFǬ
 Haruki Noguchi	3EP
 Haruki Ohmichi	3EĮ
 Haruki Okada	3E
 Haruki Okue	3W
 Haruki Ono	3EV
-Haruki Oshima	3EF
+Haruki Oshima	3EFǬ
 Haruki Ōta	3E
 Haruki Saito	3E
-Haruki Saruta	3EF
-Haruki Sasaki	3EFĮ
+Haruki Saruta	3EFǬ
+Haruki Sasaki	3EFĮǬ
 Haruki Satō	3E
 Haruki Sayama	3a
 Haruki Seiko	3p
-Haruki Seto	2EF
-Haruki Shinjo	3EF
-Haruki Shirai	3EF
+Haruki Seto	2EFǬǭ
+Haruki Shinjo	3EFǬ
+Haruki Shirai	3EFǬ
 Haruki Suenaga	3cy
 Haruki Sugiyama	3EĮ
 Haruki Tachibana	3Wa
@@ -413,22 +427,23 @@ Haruki Takeuchi	3a
 Haruki Tango	3W
 Haruki Tatsuta	3cy
 Haruki Tatsuyama	3EĮ
-Haruki Toyama	3EF
+Haruki Toyama	3EFǬ
 Haruki Tsuji	3a
-Haruki Tsutsumi	3EF
+Haruki Tsutsumi	3EFǬ
 Haruki Uemura	3E
-Haruki Umemura	3EF
+Haruki Umemura	3EFǬǯ
 Haruki Wada	3ě
 Haruki Watanabe	3c
 Haruki Yamashita	3E
-Haruki Yamauchi	3EF
-Haruki Yamazaki	3EF
-Haruki Yauchi	3W
-Haru Kiyokawa	3EF
-Haruki Yoshida	3EF
+Haruki Yamauchi	3EFǬ
+Haruki Yamazaki	3EFǬ
+Haruki Yauchi	3Wǲ
+Haru Kiyokawa	3EFǬ
+Haruki Yoshida	3EFǬ
 Haruki Yoshitake	3EĮ
 Haruki Yukimura	3d
 Haru Kizaki	3a
+Haruko	2ǴȈ
 Haruko Akune	3W
 Haru Kobayashi	3m
 Hasegawa Haruko|Haruko Hasegawa	3p
@@ -450,7 +465,7 @@ Haruko Matsuda	3E
 Haruko Matsumoto	3W
 Haruko Miyagi	3mĨ
 Haruko Miyaji	3a
-Haruko Momoi	3Wam
+Haruko Momoi	3Wamǵ
 Haruko Nagata	3p
 Haruko Nagatani	3W
 Haruko Nagaya	3m
@@ -472,7 +487,7 @@ Haruko Sekiya	3am
 Haruko Shiokawa	3W
 Haruko Shōgenji	3W
 Sugimura Haruko|Haruko Sugimura	3a
-Haruko Suzuki	2EFa
+Haruko Suzuki	2EFaǬ
 Haruko Takagi	3W
 Haruko Takahagi	3a
 Haruko Toda	3a
@@ -497,15 +512,15 @@ Haruman Shimizu	3p
 Haruma Sōmi	3a
 Haru Matsumoto	3EĮ
 Harume Kosaka	3d
-Harumi	3m
+Harumi	3mȈ
 Harumi Aoki	3Wm
 Harumi Arai	3a
 Harumi Baba	3a
 Harumichi Kitao	3r
-Harumichi no Tsuraki	3W
+Harumichi no Tsuraki	3Wǵ
 Harumichi Saito	3EW
 Harumichi Shibasaki	3p
-Harumichi Shiokawa	3EF
+Harumichi Shiokawa	3EFǬ
 Harumichi Tatekawa	3E
 Harumi Fujita	3cm
 Harumi Fūki	3mĨ
@@ -527,13 +542,13 @@ Harumi Kawaguchi	3W
 Harumi Kiritachi	3a
 Harumi Klossowska de Rola	3s
 Harumi Kohara	3E
-Harumi Kori	2CEF
+Harumi Kori	2CEFǬ
 Harumi Kurihara	3Wo
 Harumi Mano	3EĮ
 Harumi Maruyama	3W
 Harumi Matsukaze	3a
 Harumi Mikami	3W
-Harumi Minamino	3EF
+Harumi Minamino	3EFǬ
 Harumi Miura	3E
 Harumi Miyako	3am
 Harumi Mizuochi	3W
@@ -542,9 +557,9 @@ Harumi Munechika	3a
 Harumi Murakami	3a
 Harumi Naitō	3m
 Harumi Nakahashi	3E
-Harumi Nakajima	3a
+Harumi Nakajima	3aǴ
 Harumi Nakazato	3E
-Harumi Nemoto	3a
+Harumi Nemoto	3aǴ
 Harumi Ochi	3cly
 Harumi Ogawa	3am
 Harumi Okamoto	3Eī
@@ -563,6 +578,7 @@ Harumi Takahashi	3Dm
 Harumi Tamano	3d
 Harumi Tateishi	3p
 Harumi Torii	3c
+Harumitsu	3Ȉ
 Harumitsu Hamano	3Eĭ
 Harumitsu Okada	3EĬ
 Harumi Tsuyuzaki	33m
@@ -580,31 +596,32 @@ Haru Miyawaki	3p
 Harumi Yomo	3a
 Harumi Yoshizawa	3E
 Haru M. Reischauer	3W
-Harumu Kubo	3EF
-Harumu Nabeshima	3EF
+Harumu Kubo	3EFǬ
+Harumu Nabeshima	3EFǬ
 Harumy de Freitas	3AEG
 Haruna Ono|Haruna	3mu
 Haruna Abdullahi	3m
-Haruna Aikawa	3EFj
-Haruna Akagi	3E
-Haruna Aliyu	3EF
+Haruna Aikawa	3EFjǬ
+Haruna Akagi	3Eǰ
+Haruna Aliyu	3EFǪ
 Haruna Amano	3a
 Haruna Amari	3a
+Haruna Arai	3Ǵ
 Haruna Arakawa	3ET
-Haruna Asakura	3EF
+Haruna Asakura	3EFǬ
 Haruna Asami	3Ea
-Haruna Aziz Dari	3EF
-Haruna Babangida	2EFĥ
+Haruna Aziz Dari	3EFǪ
+Haruna Babangida	2EFĥǜǪ
 Haruna Bayirga	3r
-Haruna Chanongo	3EF
-Haruna Doda	3EF
+Haruna Chanongo	3EFǪ
+Haruna Doda	3EFǪ
 Harun Adongo	3ct
-Haruna Fatawu	3EF
+Haruna Fatawu	3EFǪ
 Haruna Fujisaki	3E
 Haruna Fukuoka	3E
 Haruna Fukushima	3a
-Haruna Fukuta	3EFj
-Haruna Garba	3EF
+Haruna Fukuta	3EFjǬ
+Haruna Garba	3EFǪ
 Haruna Hasegawa	3a
 Haruna Hitomi	3a
 Haruna Honcoop	3ad
@@ -613,26 +630,27 @@ Haruna Hori	3a
 Haruna Hosoya	3E
 Haruna Iikubo	3am
 Haruna Ikezawa	3am
-Haruna Ilerika	3EF
+Haruna Ilerika	3EFǪ
 Haruna Imai	3a
 Haruna Isaoka	3a
 Haruna Ishii	3a
 Haruna Ishikawa	3E
 Haruna Ishola	3m
 Haruna Iwasaki	3a
-Haruna Jammeh	3EF
+Haruna Jammeh	3EFǪ
 Haruna Kaburagi	3a
 Haruna Kakiage	3a
 Haruna Kasagi	3EK
 Haruna Katō	3a
 Harunaka Utagawa	3p
 Haruna Kawabata	3EV
-Haruna Kawaguchi	3a
+Haruna Kawaguchi	3aǴ
 Haruna Kawai	3a
 Haruna Kawamura	3m
-Haruna Kawashima	3EFj
+Haruna Kawashima	3EFjǬ
 Haruna Kirishima	3a
 Haruna Kishimoto	3a
+Haruna Kojima	2ǲ
 Haruna Koya	3a
 Haruna Kuboyama	3Eī
 Haruna Kuramoto	3a
@@ -651,31 +669,34 @@ Haruna Miyata	3a
 Haruna Miyazawa	3a
 Haruna Momono	3a
 Haruna Morimi	3a
-Haruna Moshi	3EF
+Haruna Moshi	3EFǪ
 Haruna Murakami	3Ea
 Haruna Nagaishi	3EK
 Haruna Nagamori	3E
 Haruna Nagatomo	3a
-Haruna Niyonzima	3EF
+Haruna Nishio	3Ǵ
+Haruna Niyonzima	3EFǪǯ
+Haruna Noro	3Ǵ
 Haruna Nsubuga	3EX
 Harun Antakyalı	3p
 Haruna Ogata	3m
 Haruna Ojio	3E
 Haruna Okawa	3a
+Haruna Oki	3Ǵ
 Haruna Okuno	3E
 Haruna Onodera	3a
-Haruna Oshima	3EFjm
+Haruna Oshima	3EFjmǬ
 Haruna Ōta	3E
-Haruna Ramadhan Shamte	3EF
+Haruna Ramadhan Shamte	3EFǪ
 Haruna Rasid Njie	3EF
 Harun-Ar-Rashid	3ĝ
 Haruna Sakakibara	3ES
 Haruna Sakurai	3a
 Haruna Sentongo	3r
-Haruna Shaibu	3EF
+Haruna Shaibu	3EFǪ
 Haruna Soga	3EV
 Haruna Suzuki	3E
-Haruna Tabata	3EFj
+Haruna Tabata	3EFjǬ
 Haruna Tadano	3EĮ
 Harun Atak	3W
 Haruna Takatsu	3a
@@ -696,9 +717,9 @@ Haruna Yakubu	3c
 Haruna Yamashita	3EV
 Harun Aydoslu	3CEF
 Haruna Yokota	3m
-Haruna Yoneyama	3EFj
-Haruna Yusif	3EF
-Haruna Yuzuki	3a
+Haruna Yoneyama	3EFjǬ
+Haruna Yusif	3EFǪ
+Haruna Yuzuki	3aǴ
 Harun Bilir	3Eī
 Harun Bozoğlu	3E
 Harun bəy Sultanov	3c
@@ -714,14 +735,14 @@ Harun Farocki	2ad
 Harun Hacıoğlu	3E
 Harun Hamid	3EF
 Harun Hashim	3a
-Harun Hashim Rashid	3W
+Harun Hashim Rashid	3Wǵ
 Harun Hodžić	3E
 Hārūn ibn Yaḥyā	3W
-Harun Ibrahim	3EF
+Harun Ibrahim	3EFǪ
 Harun İlik	3EF
 Harun Iman	3Eī
 Harun Isa	3EF
-Harun Jusoh	3EF
+Harun Jusoh	3EFǬ
 Harun Karadaş	3EF
 Harun Karić	3EF
 Harun Kavaklidere	3EF
@@ -732,7 +753,7 @@ Harun Kolçak	3mĒ
 Harun Mehmedinović	3d
 Harun Mohammad Hasaan	3W
 Harun Njoroge Mbugua	3Eī
-Haruno	3a
+Haruno	3aȈ
 Haruno Anzu|Anzu Haruno	3a
 Harunobu	3p
 Harunobu Deno	3E
@@ -740,6 +761,7 @@ Harunobu Fujii	3Eĭ
 Harunobu Kitajima	3W
 Harunobu Komazawa	3a
 Harunobu Murata	3e
+Harunobu Okuno	3ǲ
 Haruno Inoue	3a
 Harun Omar	3a
 Haruno Matsumoto	3W
@@ -747,6 +769,7 @@ Haru Nomura	3Eĭ
 Haruno Nagae	3a
 Haruno Nemoto	3EK
 Haruno Niiyama	3a
+Harunori	3Ȉ
 Harunori Ishikawa	3cy
 Harunori Izumi	3f
 Harunori Tsuruya	3E
@@ -769,7 +792,7 @@ Harun Sjarief	3a
 Harun Sulimani	3EF
 Harun Sürek	3m
 Harun Tekin	2EFgmķ
-Harun Toprak	3EF
+Harun Toprak	3EFǣ
 Harun Turgut	3W
 Harun Tutum	3EF
 Harun Ülman	3E
@@ -778,10 +801,12 @@ Harun Uzunlar	3EF
 Vedii Tosuncuk|Harun Vedi Tosuncuk	3EF
 Harun Yildirim|Harun Yıldırım	3a
 Harun Yosıpof	3c
+Haruo	3Ȉ
 Haruo Aichiyama	3E
 Haruo Aizawa	3a
 Haruo Akimoto	3Ĕ
 Haruo Aozora	3a
+Haruo Arima	2Ǭǯ
 Haruo Chikada	3Wmķ
 Haruo Chino	3cy
 Haruo Fujita	3W
@@ -789,7 +814,7 @@ Haruo Fukuda	3cy
 Haruo Furukawa	3cy
 Haruo Handa	3EĮ
 Haruo Hayashi	3WĔ
-Haruo Hiroyama	3EF
+Haruo Hiroyama	3EFǬ
 Haruo Hosoya	3c
 Haruo Ichikura	3d
 Haruo Ikari	3W
@@ -803,9 +828,9 @@ Haruo Kaneko	3f
 Haruo Kanki	3m
 Haruo Katakura	3cy
 Haruo Katō	3EĮ
-Haruo Kawamoto	3CEF
+Haruo Kawamoto	3CEFǬ
 Haruo Kobayashi	3c
-Haruo Kotaki	3EF
+Haruo Kotaki	3EFǬ
 Haruo Kubota	3mu
 Haruo Kurawaka	3m
 Haruo Maegashio	3E
@@ -837,12 +862,12 @@ Haruo Oka	3am
 Haruo Okazaki	3a
 Haruo Ōmura	3f
 Haruo Ono	3p
-Haruo Ōshima	3EF
+Haruo Ōshima	3EFǬ
 Haruo Ōsono	3W
 Haruo Ozeki	3cy
 Haruo Saegusa	3cy
 Haruo Saitō	3c
-Haruo Satō	2EWaĮ
+Haruo Satō	2EWaĮǵ
 Haruo Sugi	3cy
 Haruo Sugimoto	3W
 Haruo Suzuki	3act
@@ -856,7 +881,7 @@ Haruo Tsusaka	3W
 Haruo Uesugi	3mĨ
 Haruo Umeda	3W
 Haruo Urata	3Eī
-Haruo Wada	3EF
+Haruo Wada	3EFǬ
 Haru Owaki	3EK
 Haruo Washi	3E
 Haruo Yamagishi	3a
@@ -866,8 +891,8 @@ Haruo Yamashita	3WĴ
 Haruo Yamazaki	3c
 Haruo Yasuda	3Eĭ
 Haruo Yoshimuta	3EN
-Haruo Yūki	3EF
-Harura Matsushita	3EF
+Haruo Yūki	3EFǬ
+Harura Matsushita	3EFǬ
 Haru Reika	3a
 Haru Riona	3a
 Harurō Ishitani	3c
@@ -881,14 +906,15 @@ Harusaruhi	3m
 Haruse Akune	3a
 Haruse Narita	3E
 Haru Shibata	3E
-Haru Shinonome	3a
+Haru Shinonome	3aǲ
+Haruta	3Ȁ
 Haru Tajima	3EU
 Harutaka Hata	3cy
 Harutaka Kuramoto	3EĮ
-Harutaka Ono	2EF
+Harutaka Ono	2EFǬǯ
 Harutaka Sakai	3c
-Haruta Kume	3EF
-Haru Tanaka	3EFg
+Haruta Kume	3EFǬ
+Haru Tanaka	3EFgǬ
 Haru Taninaka	3Eī
 Harutaro Murakami	3c
 Harutarō Tandokoro	3EN
@@ -902,62 +928,63 @@ Harutiun Jangülian	3ėě
 Harutiun Svadjian	3W
 Harutjun Hakobjan|Harutyun Hakobyan	3Wa
 Harutjun Therzjan	3EU
-Harut Karapetyan	3EF
+Harut Karapetyan	3EFǬ
 Haruto Doi	3m
-Haruto Fujii	3EF
+Haruto Fujii	3EFǬ
 Haruto Fujiwara	3EĮ
 Haruto Hakoyama	3EĮ
-Haruto Hidaka	3EF
+Haruto Hidaka	3EFǬ
 Haruto Igarashi	3E
 Haruto Imai	3a
 Haruto Inoue	3EĮ
-Haruto Kawamae	3EF
-Harutoki	3E
+Haruto Kawamae	3EFǬ
+Harutoki	3Eǰ
 Haruto Kida	3E
 Haruto Kimura	3EK
-Haruto Kō	3W
+Haruto Kō	3Wǵ
 Haruto Kobayashi	3r
 Haruto Kuma	3W
 Haruto Kuroki	3a
 Haruto Kusano	3E
 Haruto Mana	3a
-Haruto Matsumoto	3EF
+Haruto Matsumoto	3EFǬ
 Haruto Mihara	3W
 Harutomi Utagawa	3p
+Harutomo	3Ȉ
 Harutomo Takeyama	3EU
 Harutomo Tsuji	3EĮ
 Harutomo Watanabe	3EĬ
-Haruto Murakami	3EF
+Haruto Murakami	3EFǬ
 Haruto Nakagomi	3EĮ
-Haruto Nakano	3EF
+Haruto Nakano	3EFǬ
 Haruto Ouchi	3E
 Haruto Sakai	3E
 Haruto Sakuraba	3a
 Haruto Satō	3a
 Harutoshi Fukui	3W
 Harutoshi Inada	3f
-Haruto Shirai	3EF
+Haruto Shirai	3EFǬǮ
 Haruto Shiratori	3a
 Haruto Shōji	3EĮ
 Haruto Sōno	3a
-Haruto Suzuki	3EF
+Haruto Suzuki	3EFǬ
 Haruto Takahashi	3EĮ
 Haruto Takemoto	3m
 Haruto Tanaka	3EĮ
 Haruto Tsuchiya	3a
 Haruto Tsuruya	3a
-Haruto Usui	3EFg
+Haruto Usui	3EFgǬ
 Haruto Watanabe	3EĮ
 Haruto Yamada	3EĮ
 Haruto Yoshida	3a
-Haruto Yoshino	3EF
+Haruto Yoshino	3EFǬ
 Haruto Yoshizumi	3EĮ
 Harut Sassounian	3W
 Harutsugi Kurosu	3E
 Haru Tsukishima	3W
 Harutsuna Sasaki	3W
 Harutyun Abrahamyan	3CEFg
-Harutyun Alamdaryan	3W
+Harutyun Alamdaryan	3Wǵ
 Harutyun Aleksanyan	3a
 Harutyun Anzhur	3c
 Harutyun Arzumanyan	3hm
@@ -974,7 +1001,7 @@ Harutyun Hanesyan	3m
 Harutyun Harutyunyan	3EW
 Harutyun Hovhannesyan	3CEF
 Harutyun Hovhannisyan	3E
-Harutyun Hovnatan	3W
+Harutyun Hovnatan	3Wǵ
 Harutyun Kalents	3p
 Harutyun Kardanyan	3E
 Harutyun Khachatrayn	3Ĕ
@@ -1008,9 +1035,10 @@ Harutyun Yengibaryan	3E
 Harutyun Yenokyan	3E
 Harutyun Zakiev	3r
 Haru Wada	3m
-Haruya Fujii	2EF
-Haruya Goto	3EF
-Haruya Ide	2EF
+Haruya	3Ȉ
+Haruya Fujii	2EFǬǭ
+Haruya Goto	3EFǬ
+Haruya Ide	2EFǬǯ
 Haruya Indō	3EV
 Haruya Katō	3a
 Haruya Kono	3cy
@@ -1023,9 +1051,11 @@ Haruyasu Nakajima	3EĮ
 Haruyasu Noguchi	3d
 Haruya Tanaka	3E
 Haruya Yamazaki	3W
+Haruyo	3Ȉ
 Haruyo Ichikawa	3am
 Haruyo Kobayashi	3a
 Haruyo Nomoto	3W
+Haruyoshi	3Ȉ
 Haruyoshi Hamaguchi	3EĮ
 Haru Yoshikawa	3EĮ
 Haruyoshi Kitamura	3s

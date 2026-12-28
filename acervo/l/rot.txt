@@ -24,7 +24,7 @@ SK Rote Elf|Rote Elf	3t
 Roteflue	3m
 Rote Flüh	3m
 Roteglia	3ceł
-Rote Jäger	3Ot
+Rote Jäger	3Otǀ
 Rötelbach	3r
 Rotella	3ceł
 Rotello	3ceł
@@ -36,7 +36,7 @@ Rötenbach	3r
 Rotenberg	3m
 Rotenburg	3ceĤ
 Rotenburg an der Fulda	3ceĤ
-Rotenburger SV	3Ot
+Rotenburger SV	3Otǀ
 Burgruine Rotenburg|Rotenburg ruins	3Bk
 Rotenfels	3Nm
 Rotenfluh|Rotenflue	3m
@@ -129,8 +129,8 @@ Röthlein	3ceĤ
 Rothley Castle|Rothley	3Bk
 Rothley	3ceİ
 Rotholmen	3i
-Rothorn	1m
 Monte Rothorn|Rothorn	3m
+Rothorn	1m
 Rothrist	3ceĚ
 Ilha Rothschild|Rothschild Island|Rothschild	3i
 Rothschild	3cnƇƶ
@@ -160,8 +160,8 @@ Rotnes Church|Rotnes	3g
 Rotnes	3ceŤ
 Lake Rotoaira|Rotoaira	3L
 Lake Rotoehu|Rotoehu	3L
-Lago Rotoiti|Lake Rotoiti|Rotoiti|Lake Rotoiti / Te Roto kite ā Ihenga i ariki ai Kahu	3L
 Mount Rotoiti|Rotoiti	3m
+Lago Rotoiti|Lake Rotoiti|Rotoiti|Lake Rotoiti / Te Roto kite ā Ihenga i ariki ai Kahu	3L
 Lake Rotokākahi / Green Lake|Rotokākahi / Green Lake|Lake Rotokākahi / Green	3L
 Lake Rotokare|Rotokare	3L
 Mount Rotolante|Rotolante	3m
@@ -176,8 +176,8 @@ Rotonda West	3cnƇƖ
 Rotonde de Delémont	3Bu
 Rotondella	3ceł
 Rotondi	3ceł
-Mount Rotondo|Rotondo	3m
 Monte Rotondo|Rotondo	2cemł
+Mount Rotondo|Rotondo	3m
 Rotopōhueroa / Lake Constance	3L
 Lake Rotopounamu|Rotopounamu	3L
 FC Rotor-2 Volgograd|Rotor-2 Volgograd	3Ot
@@ -281,15 +281,15 @@ Rotvatnet	3L
 Rotwand	3m
 Rotwandlspitze	3m
 Rotwassergraben	3r
-Rot-Weiß Ahlen	2O
-Rot-Weiss Darmstadt	3Ot
-Fußball-Club Rot-Weiß Erfurt|FC Rot-Weiß Erfurt|Rot-Weiß Erfurt	2O
+Rot-Weiß Ahlen	2Oǀ
+Rot-Weiss Darmstadt	3Otǀ
+Fußball-Club Rot-Weiß Erfurt|FC Rot-Weiß Erfurt|Rot-Weiß Erfurt	2Oǀ
 Rot-Weiß Essen	2O
-Rot-Weiss Frankfurt	3Ot
-Rot-Weiss Hasborn-Dautweiler	3Ot
-Rot-Weiß Lüdenscheid	3Ot
-SC Rot-Weiß Oberhausen-Rhld. 1904|Rot-Weiß Oberhausen|Rot-Weiß Oberhausen-Rhld. 1904	2O
-FC Rot-Weiß Wolgast|Rot-Weiß Wolgast	3Ot
+Rot-Weiss Frankfurt	3Otǀ
+Rot-Weiss Hasborn-Dautweiler	3Otǀ
+Rot-Weiß Lüdenscheid	3Otǀ
+SC Rot-Weiß Oberhausen-Rhld. 1904|Rot-Weiß Oberhausen|Rot-Weiß Oberhausen-Rhld. 1904	2Oǀ
+FC Rot-Weiß Wolgast|Rot-Weiß Wolgast	3Otǀ
 Rot Wichel	3m
 Rotynya	3r
 Rotypkhulyum	3r

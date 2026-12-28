@@ -1,5 +1,5 @@
-Boz	3m
-Boza	3m
+Boz	3mǻ
+Boza	3mȂ
 Bóža Dvořák	3pr
 Boža Ilić	3p
 Boža Jovanović	3m
@@ -16,8 +16,8 @@ Božena Angelova	3m
 Bożena Bąk	3E
 Bożena Baranowska	3a
 Bożena Batycka	3e
-Božena Begović	3W
-Božena Benešová	3W
+Božena Begović	3Wǵ
+Božena Benešová	3Wǵ
 Božena Bervicová	3m
 Bożena Betley	3Om
 Bożena Boba-Dyga	3Wm
@@ -75,7 +75,7 @@ Božena Jelínková-Jirásková	3p
 Božena Kacerovská	3Om
 Bożena Kamińska-Kaczmarek	3cy
 Bożena Karkut	3E
-Bożena Keff	3Wf
+Bożena Keff	3Wfǵ
 Bożena Kiełbińska	3Om
 Bożena Kinasz-Mikołajczak	3Om
 Bożena Kiziewicz	3cly
@@ -115,7 +115,7 @@ Božena Moserová	3E
 Božena Možíšová	3d
 Bożena Mrowińska	3a
 Božena Mrštíková	3W
-Božena Němcová	2WĴ
+Božena Němcová	2WĴǵ
 Bożena Nerlo-Pomorska	3cl
 Božena Neumannová	3W
 Božena Nevolová	3p
@@ -148,7 +148,7 @@ Bożena Sikora-Giżyńska	3EX
 Božena Šimková	3W
 Božena Slabejová	3a
 Bożena Śmiałkowska	3cl
-Božena Správcová	3W
+Božena Správcová	3Wǵ
 Božena Srámková	3E
 Božena Srncová	3EG
 Bożena Stachura	3a
@@ -156,7 +156,7 @@ Bozena Steinerova	3mĨ
 Bożena Stelmachowska	3ě
 Bożena Storożyńska	3EK
 Bożena Stryjkówna	3a
-Božena Studničková	3W
+Božena Studničková	3Wǵ
 Božena Šustrová	3a
 Božena Svobodov	3E
 Božena Svobodová	3a
@@ -166,7 +166,7 @@ Bożena Ugowska	3W
 Božena Valužienė	3cl
 Božena Vejrychová-Solarová	3Wp
 Božena Věrná	3W
-Božena Viková-Kunětická	3Wa
+Božena Viková-Kunětická	3Waǵ
 Božena Vohánková	3p
 Božena Vranješ-Šoljan	3ě
 Bozena Vrbanc Goles	3E
@@ -185,7 +185,7 @@ Bożenna Biskupska	3ps
 Bożenna Czarnecka	3cly
 Bożenna Golankiewicz	3cl
 Bożenna Hołownia	3cl
-Bozenna Intrator	3Wdm
+Bozenna Intrator	3Wdmǵ
 Bożenna Jaśkiewicz	3cy
 Bożenna Nawrocka	3cy
 Bożenna Olszańska	3cly
@@ -198,23 +198,24 @@ Bozgul Isoeva	3n
 Bozhana Apostolova	3W
 Bozhana Dimitrova	3cy
 Bo Zhang|Zhang Bo	1cry
-Bo Zhao	3cy
+Bo Zhao	3cyǻ
 Bozhena Dar	3m
 Bozhena Piddubna	3EX
+Bozhenko	3Ȅ
 Bozhenna Kovalenko	3W
-Bozhidar	3W
+Bozhidar	3Wǵ
 Bozhidar Abrashev	3hm
 Bojidar Andreev|Bozhidar Andreev	3E
 Bozhidara Simeonova	3m
 Bozhidar Avramov	3EK
 Bozhidar Boyadzhiev	3E
-Bozhidar Bozhilov	3W
+Bozhidar Bozhilov	3Wǵ
 Bozhidar Chorbadzhiyski	3EF
 Bozhidar Dimitrov	3EFě
 Bozhidar Glavev	3mu
-Bozhidar Grigorov	3EF
+Bozhidar Grigorov	3EFǮ
 Bozhidar Iliev	3E
-Bozhidar Iskrenov	3EF
+Bozhidar Iskrenov	3EFǯ
 Bozhidar Ivanov	3EU
 Bozhidar Karastoyanov	3p
 Bozhidar Katsarov	3EF
@@ -237,23 +238,28 @@ Bozhidar Tomov	3W
 Bozhidar Vasev	3EF
 Bozhidar Vukovich	3W
 Bozhik Panteleimon	3W
-Bozhil Kolev	3CEF
+Bozhil Kolev	3CEFǯ
 Bozhil Lozanov	3EU
+Bozhilov	3Ȅ
 Bozhil Stoyanov	3a
 Bozhimir Davidov	3cy
 Bozhin Laskov	3CEF
+Bozhinov	3Ȅ
 Bozhin Tanev	3r
 Bozhirad Tatarchev	3Ĕ
 Bozhiy Mikhail Mikhailovich	3p
+Bozhko	3Ȅ
+Bozhkov	3Ȅ
 Bozhou Lan	3Wě
 Bozhuang Chen	3W
 Bozi Boziana	3mu
+Božič	3Ȅ
 Bozica Brkan	3W
 Bozica Greguric	3E
 Božica Jelušić	3W
 Božica Marković	3EV
 Božica Mujović	3EK
-Božica Pažur	3W
+Božica Pažur	3Wǵ
 Božić Božićević	3W
 Božidar Đaja	3W
 Božidar Alić	3a
@@ -319,6 +325,7 @@ Božidar Mandić	3Wp
 Božidar Markićević	3E
 Božidar Marković	3Eī
 Božidar Maslarić	3ĝ
+Božidar Matić	3Ǻ
 Božidar Merc	3f
 Božidar Milenković	3CEF
 Božidar Milenović	3p
@@ -353,7 +360,7 @@ Božidar Rašica	3pr
 Božidar Sakač	3EX
 Božidar Sandić	3CEF
 Božidar Savićević	3a
-Božidar Senčar	3EF
+Božidar Senčar	3EFǓ
 Božidar Širola	3m
 Božidar Šitić	3EF
 Božidar Škobić	3W
@@ -382,7 +389,7 @@ Božidar Vujanović	3c
 Božidar Wolfand	3m
 Božidar Zečević	3Wd
 Božidar Žlender	3cy
-Bozilla	3E
+Bozilla	3Eǰ
 Bozimir Davidov	3cy
 Božina Ivanović	3cě
 Božin Pavlovski	3W
@@ -393,11 +400,12 @@ Bozkurt Ergör	3W
 Bozkurt Güvenç	3c
 Bozkurt Kuruç	3a
 Bozlur Rashid	3E
+Bozó	3Ȅ
 Božo Anđelić	3E
-Božo Bakota	3EF
+Božo Bakota	3EFǯ
 Božo Barać	3EK
 Božo Božović	3ĝ
-Božo Broketa	2EF
+Božo Broketa	2EFǜǭ
 Božo Budar	3EF
 Božo Bulatović	3W
 Božo Bunjevac	3a
@@ -413,13 +421,16 @@ Božo Kos	3Wc
 Božo Kovačević	3EF
 Božo Krišto	3E
 Bozo Krncevic	3EK
+Bozóky	3Ȅ
 Božo Lovrić	3W
 Božo Marijančić	3p
 Božo Marković	3EF
 Božo Mikulić	3EF
 Božo Milić	3EF
 Božo Musa	3EF
+Bozon	3ȃ
 Božo Nedoklan	3EF
+Bozonnet	3ȃ
 Božo Paradžik	3m
 Božo Peričić	3Ĕ
 Božo Petek	3W
@@ -429,19 +440,19 @@ Božo Potočnik	3m
 Božo Puhalović	3EN
 Božo Račič	3W
 Božo Repe	3ě
-Bozorg Alavi	2W
+Bozorg Alavi	2Wǵ
 Bozorgmer|Bozorgmehr	3Wf
 Bozorgmehr Hosseinpour	3d
-Bozorgmehr Qaeni	3W
+Bozorgmehr Qaeni	3Wǵ
 Bozorgmehr Sharafedin	3d
-Bozor Sobir	3W
+Bozor Sobir	3Wǵ
 Božo Škerlj	3Wcě
 Božo Sofronievski	3a
 Božo Švarc	3Eī
 Božo Težak	3c
 Božo Udovičić	3c
 Božo Đumić	3EK
-Božo Vodušek	3W
+Božo Vodušek	3Wǵ
 Božo Vovk	3a
 Božo Vrećo	3Wm
 Božo Vuletić	3E
@@ -449,7 +460,14 @@ Božo Žepić	3ě
 Božo Zuanella	3W
 Boz Scaggs	2muķ
 Bözsi Balogh	3a
+Bozsik	3Ȅ
+Bozsoki	3Ȅ
+Bōzu	3ǲ
 Božur Ivanović	3p
 Božur Matejić	3EF
+Bożyk	3Ȅ
 Bozza	3m
+Bozzano	3Ǿ
+Bozzetto	3Ǿ
+Bozzio	3Ǿ
 Bozzio Levin Stevens	3m

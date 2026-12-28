@@ -268,8 +268,8 @@ Smeraldo|RN Smeraldo	3N
 SM U-42|RN SM U-42	3N
 Sparide|RN Sparide	3N
 Squalo|RN Squalo	3N
-Italian destroyer Strale|RN Strale	3N
 Strale|RN Strale	3N
+Italian destroyer Strale|RN Strale	3N
 Tembien|RN Tembien	3N
 Terribile|RN Terribile	3N
 Tito Speri|RN Tito Speri	3N
@@ -292,8 +292,8 @@ Velella|RN Velella	3N
 Velite|RN Velite	3N
 Venezia|RN Venezia	2N
 Vesúvio|Mount Vesuvius|Vesuvius|RN Vesuvio	1N
-Italian cruiser Vettor Pisani|RN Vettor Pisani	3N
 Vettor Pisani|RN Vettor Pisani	3N
+Italian cruiser Vettor Pisani|RN Vettor Pisani	3N
 Vincenzo Gioberti|RN Vincenzo Gioberti	3N
 Vincenzo Giordano Orsini|RN Vincenzo Giordano Orsini	3N
 Vittorio Alfieri|RN Vittorio Alfieri	3N

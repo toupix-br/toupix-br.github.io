@@ -13,8 +13,8 @@ William Raeburn St. Clair Andrew	3W
 William Rae Macdonald	3ct
 William Raeside	3CEF
 William Rae Wilson	3W
-William González|William Rafael González	1EF
-William Ragsdale	3a
+William González|William Rafael González	1EFǫ
+William Ragsdale	3aǶ
 William Railton	3r
 William Rainen	3W
 William Rainey	3p
@@ -33,9 +33,9 @@ William Ralph Turner	1p
 William Ralston	3W
 William Ralston Balch	3W
 William Ralston Shedden Ralston	3W
-Luis Ramallo|William Ramallo	3CEF
+Luis Ramallo|William Ramallo	3CEFǫǮ
 William Ramírez-Benavides	3cy
-William Ramsay	1cě
+William Ramsay	1cěǽ
 William Ramsay Hutchison	3E
 William Ramsay Smith	3cyĔě
 William Ramsden Brealey	3p
@@ -49,7 +49,7 @@ William Randolph Lovelace II	3Ĕ
 William Randolph Taylor	3cy
 William Rankin	3EUW
 William Milligan, Lord Milligan|William Rankine Milligan, Lord Milligan	3Eī
-William Rankins	3W
+William Rankins	3Wǵ
 William Tylee Ranney|William Ranney	3p
 William Ranwell	3p
 William Raphael	1p
@@ -70,7 +70,7 @@ William R. A. Wilson	3W
 William Rawle Weeks	3W
 William Rawlinson	3E
 William Rawn	3r
-William Rawson|William Stepney Rawson	3EF
+William Rawson|William Stepney Rawson	3EFǥǪ
 William Ray	1Oam
 William Ray Allen	1Wcy
 William Ray Forrester	3c
@@ -106,7 +106,7 @@ William R. Dunlap	3p
 William R. Dunn	3a
 William Rea	3EhmĨ
 William Read	3WĚ
-William Readdy|William F. Readdy	3ĕ
+William Readdy|William F. Readdy	3ĕǽ
 William Reade	3crt
 William Reader	3p
 William Reading	3W
@@ -116,7 +116,7 @@ William Rebeyrotte	3E
 William Redd	3Ğ
 William Reddaway|William Fiddian Reddaway	3ě
 William Redfern	3Ĕ
-William Redfield	3a
+William Redfield	3aǶ
 William Redgrave	3p
 William Redmond Ryan	3p
 William Redmore Bigg	3p
@@ -124,14 +124,14 @@ William Redworth|William Josiah Redworth	3p
 William Reed	2EWhmī
 William Reed Rayburn	3cy
 William Reenberg	3E
-William Rees|William E. Rees	2EWcy
+William Rees|William E. Rees	2EWcyǵ
 William Rees Brebner Robertson	3c
 William Rees-Davies|William Rupert Rees-Davies	3E
 William Reese Jones	3am
 William Rees-Mogg	3ě
 William Reeve	3ESm
 William Reeves	2Ecdě
-William Regal	2E
+William Regal	2Eǰ
 William Reginald Armour	3EĮ
 William Reginald Dean	3ct
 William Reginald Halliday	3cě
@@ -141,7 +141,7 @@ Sir William Reid|William Reid	3cĝ
 William Reid	1EKWmuĮ
 William Reid Clanny	3c
 William Reid Dick	1s
-Will Reilly|William Reilly	3EF
+Will Reilly|William Reilly	3EFǬ
 William Reimann	3s
 William Reiss	3d
 William Reitan	3E
@@ -152,8 +152,8 @@ William Relling Jr.	3W
 William Relph	3EF
 William Relton	3hm
 William Remington|William P. Remington	3Eī
-William Rémy	3EF
-William Renderos Iraheta	3CEF
+William Rémy	3EFǢ
+William Renderos Iraheta	3CEFǫ
 William R. Shea|William René Shea	3f
 William Renner	3EĪ
 William Renwick	3E
@@ -168,7 +168,7 @@ William Rex Patrick	3r
 William Rexter	3EĮ
 William Rey	3m
 William Rey Ashfield	3r
-William Reynolds	2CEFQWa
+William Reynolds	2CEFQWaǙ
 William Reynolds-Stephens	3ps
 William Rezé	3m
 William R. Ferguson	3W
@@ -249,8 +249,8 @@ William Riedell	3E
 William Rigley	3E
 William Rignold	3a
 William Riker|William T. Riker	2am
-William Riley	3E
 William Edward Riley|William Riley	3r
+William Riley	3E
 William Rimkratt-Milkowski	3EĬ
 William Rimmer	3Whmps
 William Ringrose	3E
@@ -287,7 +287,7 @@ William R. Miller	1r
 William R. Millie	3cy
 William R. Moore	1EĪ
 William R. Morrison	3ě
-William R. Moses	3a
+William R. Moses	3aǶ
 William R. Muehlberger	3c
 William R. Mziray	3cy
 William R. Newman	3ě
@@ -312,28 +312,28 @@ William Robert Guilfoyle|William Guilfoyle	3cy
 William Robert Headley	3r
 William Robert Jarvis	3cy
 William Roberto Cereja	3w
-William Roberto Figueroa	3EF
+William Roberto Figueroa	3EFǫ
 William Robert Ogilvie-Grant	2cy
 William Robert Olson	3W
 William Robert Osborne	3Ecr
 William Robert Pearmain	3p
 William Robert Price	3cy
 William Robert Prince	3cy
-William Roberts|Bill Roberts	1EFWpĔĪīĬ
 William, II Roberts|William Roberts	1Wě
+William Roberts|Bill Roberts	1EFWpĔĪīĬ
 William Robert Samuel Bloom|William Bloom	3Wě
 William J. Scott|William Robert Scott	1ě
 William Roberts Flett	3c
 William Robert Shepherd	3ě
 William Robert Sherrin	3cy
 William Roberts Jones	1CEF
-William Robertson	1CEFSWrě
 Sir William Robertson|William Robertson	3Wĝ
+William Robertson	1CEFSWrěǏ
 William Robertson Desobry	3ĝ
 William Robertson Nicoll	3W
 William Robertson Smith	1Wcě
 William Robertson Smith Stott	3p
-William Robert Spencer	1W
+William Robert Spencer	1Wǵ
 William Robert Symonds|William R. Symonds	3p
 William Robert Taylor	1ě
 William Robert Ware	3Wr
@@ -348,7 +348,7 @@ William Robinson Brown	1W
 William Robinson Clark	1W
 William Robin Thompson	1cfy
 William Robison	3E
-William Robledo	3EFg
+William Robledo	3EFgǫ
 William Robson	2EFpě
 William Robyn	3ahmĒ
 William R. O'Byrne	3W
@@ -381,7 +381,7 @@ William Roller	3E
 William Romaine Govett	3p
 William Romaine Newbold	3f
 William Romaine Paterson	3W
-William Román Zapata	3EF
+William Román Zapata	3EFǫ
 William Rombouts	3E
 William Romfors	3E
 William Ronald	1p
@@ -396,10 +396,10 @@ William Roper	3Wm
 William Rosado	3E
 William Rosa Oliveira Soares	3cky
 William Rosbotham	3E
-William Roscoe	2Wcyě
-William Roscoe Thayer	3Wě
-William Rose	1EFgp
-William Rose Benét	3W
+William Roscoe	2Wcyěǵ
+William Roscoe Thayer	3Wěǵ
+William Rose	1EFgpǥ
+William Rose Benét	3Wǵ
 William Roseberry	3c
 William Rosecrans	2cĝ
 William Rosen	3E
@@ -411,7 +411,7 @@ William Rossa Cole	3W
 William Ross Adey	3cy
 William Ross Ashby|W. Ross Ashby	2Ĕě
 William Ross Elder	3cy
-William Ross Wallace	1W
+William Ross Wallace	1Wǵ
 William Rostène	3cy
 William Rotch Bullard	3c
 William Rotch Sr.	3E
@@ -451,8 +451,8 @@ William R. Young|William Roy Young	1c
 William Rozier	3EN
 William R. Peck	3ĝ
 William R. Perl	3ě
-W. R. P. George|William R. P. George	3W
-William Pogue|William R. Pogue	2Wctĕ
+W. R. P. George|William R. P. George	3Wǵ
+William Pogue|William R. Pogue	2Wctĕǽ
 William R. Polk	3Wě
 William R. Rathvon	3W
 William R. Reed	3E
@@ -492,15 +492,15 @@ William Ruhl	3a
 William Rune Liltved	3cy
 William Rupp	3r
 William Ruschenberger	3QcyĔ
-William Rush	2EFas
+William Rush	2EFasǬ
 William Rushby	3EF
 William Rush Dunton	3Ĕ
 William Rushworth	3E
 William Ruskin Butterfield	3cy
-William Russ	3a
+William Russ	3aǶ
 William Russel Buck	3cy
 William Russel Dudley	3cy
-William Russell	1ENWadmpěĨ
+William Russell	1ENWadmpěĨǶ
 William Russell, 1st Duke of Bedford	3ĝ
 William Russell Anderson	1Qcy
 William Birch|William Russell Birch	2EFp

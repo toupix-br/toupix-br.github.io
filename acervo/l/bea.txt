@@ -32,17 +32,17 @@ Beacon Tower Residence	3AT
 Beade	3ceī
 Mount Beadell|Beadell	3m
 Beadnell	3ceİ
+USS Beagle|Beagle	3N
 Beagle Peak|Beagle	3m
 Beagle Island|Beagle	3i
-USS Beagle|Beagle	3N
 Beagleboard	2M
 Beahcegealháldi	3m
 Beaivvašgieddi kapell	3g
 Beak Island|Beak	3i
 River Beal|Beal	3r
 Bealanana	3cf
-Beale Peak|Beale	3m
 USS Beale|Beale	3N
+Beale Peak|Beale	3m
 Beale Air Force Base	3cnƇƓ
 Beale Pinnacle	3m
 Beale Street Baptist Church|Beale Street Baptist	3g
@@ -65,16 +65,16 @@ Beanley Island|Beanley	3i
 Beann Mhádagháin F.C.|Beann Mhádagháin	3t
 Bean Peaks	3m
 Bean Station	3cnƇƱ
-Bear River|Bear	2r
-Lago do Urso|Bear Lake|Urso|Bear	2L
+USS Bear|Bear	3N
 Ilha Bear|Bear Island|Bear	3i
+USCGC Bear|Bear	3N
+Lago do Urso|Bear Lake|Urso|Bear	2L
+Bear River|Bear	2r
 Mount Bear|Bear	3m
 Bear Mountain|Bear	1m
 Bear Lake|Bear	2L
-USS Bear|Bear	3N
 Bear Peak|Bear	3m
 Bear Island|Bear	2i
-USCGC Bear|Bear	3N
 Bear falls|Bear	3BC
 Bear	3NcnƇ
 Bearasaigh	3i
@@ -209,14 +209,14 @@ Beaudesert	3cċ
 Beaudoin Peak|Beaudoin	3m
 Lac Beaudry|Beaudry	3L
 Beaufay	3ceĮ
-Castelo de Beaufort|Beaufort Castle|Beaufort	2Bk
+USS Beaufort|Beaufort	2N
 Ilha Beaufort|Beaufort Island|Beaufort	2i
+Castelo de Beaufort|Beaufort Castle|Beaufort	2Bk
 Beaufort River|Beaufort	3r
 HMS Beaufort|Beaufort	3N
 Beaufort Island|Beaufort	3i
 Mount Beaufort|Beaufort	3m
 Beaufort Lake|Beaufort	3L
-USS Beaufort|Beaufort	2N
 Beaufort	2NacenċĮŝƇƦư
 Beaufort Château	3Bk
 Beaufort-en-Vallée	3ceĮ
@@ -246,9 +246,9 @@ Beaume	3r
 Beaumes-de-Venise	3ceĮ
 Lac Beaumesnil|Beaumesnil	3L
 Beaumetz-lès-Loges	3ceĮ
+Rio Beaumont|Beaumont River|Beaumont	3r
 Beaumont Palace|Beaumont	2Bk
 Beaumont Island|Beaumont	3i
-Rio Beaumont|Beaumont River|Beaumont	3r
 Lac Beaumont|Beaumont	3L
 Beaumont Castle|Beaumont	3Bk
 Beaumont	1eċďĖĮĽƇƓ
@@ -271,7 +271,7 @@ Beaumont-sur-Oise	3ceĮ
 Beaumont-sur-Sarthe	3ceĮ
 Beaumont Tower	3T
 Beaumys Castle|Beaumys	3Bk
-Beaune FC|Beaune	3Ot
+Beaune FC|Beaune	3Otǀ
 Beaune	3ceĮ
 Beaune-la-Rolande	3ceĮ
 Beauplan River|Beauplan	3r
@@ -285,8 +285,8 @@ Beauquesne	3ceĮ
 Beauraing	3ceď
 Beaurains	3ceĮ
 Beaurainville	3ceĮ
-Beauregard Castle|Beauregard	3Bk
 USS Beauregard|Beauregard	3N
+Beauregard Castle|Beauregard	3Bk
 Beaurepaire	3ceĮ
 Beaurevoir	3ceĮ
 Beau Rivage	3ABT
@@ -320,12 +320,12 @@ Escola Nacional Superior das Belas-Artes|Beaux-Arts de Paris	2Bu
 Beaux-Arts Mons	3Bu
 Beauzac	3ceĮ
 Beauzelle	3ceĮ
-Beaver Island|Beaver	2i
+USS Beaver|Beaver	3N
 Rio Beaver|Beaver River|Beaver	2r
+Beaver Island|Beaver	2i
 Beaver Lake|Beaver	2L
 HMS Beaver|Beaver	3N
 Beaver Bridge|Beaver	3Bo
-USS Beaver|Beaver	3N
 HMCS Beaver|Beaver	3N
 Beaver	2cnƇƭƯƳ
 Beaver Brook	3r
@@ -346,8 +346,8 @@ Beaverdam Lake-Salisbury Mills	3cnƇƫ
 Beaver Dam Wash	3r
 Beaver Falls	3ƇƯ
 Beaverford	3N
-Rio Beaverhead|Beaverhead River|Beaverhead	3r
 USS Beaverhead|Beaverhead	3N
+Rio Beaverhead|Beaverhead River|Beaverhead	3r
 Lago Beaverhill|Beaverhill Lake|Beaverhill	3L
 Beaver Hill Lake|Beaver Hill	3L
 Beaver Kill	3r

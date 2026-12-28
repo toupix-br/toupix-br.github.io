@@ -1,8 +1,8 @@
 Lago Mono|Mono Lake|Mono	1L
 Rio Mono|Mono River|Mono	2r
 Monobe River|Monobe	3r
-Monocacy River|Monocacy	3r
 USS Monocacy|Monocacy	3N
+Monocacy River|Monocacy	3r
 Monocacy Aqueduct	3Bo
 Monocacy River bridge and viaduct	3o
 Monocryl	3M
@@ -21,15 +21,15 @@ Monolia	3i
 The Monolith	3m
 FC Monolit Moscow|Monolit Moscow	3t
 Monomotapa United Football Club|Monomotapa United F.C.|Monomotapa United	3t
-Monomoy Island|Monomoy	3i
 USS Monomoy|Monomoy	3N
 USCGC Monomoy|Monomoy	3N
+Monomoy Island|Monomoy	3i
 Monon	3cnƇƜ
 Lake Monona|Monona	3L
 Monona	3cnƇƙƶ
 Monongah	3cnƇ
-Monongahela River|Monongahela	2r
 USS Monongahela|Monongahela	2N
+Monongahela River|Monongahela	2r
 Monongahela	3cnƇƯ
 Monongahela City Bridge|Monongahela City	3o
 Monopoli Cathedral|Monopoli	3Bg

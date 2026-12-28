@@ -20,8 +20,8 @@ Tholi	3i
 Tholon	3r
 Mount Tholus|Tholus	3m
 Thomagata Patera	3mv
-USS Thomas|Thomas	3N
 Mount Thomas|Thomas	3m
+USS Thomas|Thomas	3N
 Lake Thomas|Thomas	3L
 Thomas River|Thomas	3r
 Thomas Island|Thomas	3i
@@ -50,8 +50,8 @@ USS Thomas G. Kelley|Thomas G. Kelley	3N
 Thomas Hardy's Cottage	3Bu
 Museu Thomas-Henry|Musée Thomas-Henry|Thomas-Henry	3Bu
 USS Thomas Hudner|Thomas Hudner	3N
-Thomas Jefferson University|Thomas Jefferson	3U
 USS Thomas Jefferson|Thomas Jefferson	3N
+Thomas Jefferson University|Thomas Jefferson	3U
 USS Thomas J. Gary|Thomas J. Gary	3N
 Thomas J. Hatem Memorial Bridge|Thomas J. Hatem Memorial	3o
 Thomaskerk	3g
@@ -74,8 +74,8 @@ Mount Thomas, Saint John|Thomas, Saint John	3m
 USS Thomas S. Gates|Thomas S. Gates	3N
 Thomassique	3cĺ
 USS Thomas Stone|Thomas Stone	3N
-Castelo Thomaston|Thomaston Castle|Thomaston	3Bk
 USS Thomaston|Thomaston	3N
+Castelo Thomaston|Thomaston Castle|Thomaston	3Bk
 Thomaston	2cnƇƕƗƫ
 Thomas Tower	3BT
 Thomastown	3ceĽ
@@ -95,12 +95,12 @@ Thomond Bridge|Thomond	3o
 Thomond College of Education, Limerick	3U
 Thomonde	3cĺ
 Thomond Park	3E
-Thompson River|Thompson	2r
 Mount Thompson|Thompson	2m
+USS Thompson|Thompson	3N
+Thompson River|Thompson	2r
 Thompson Mountain|Thompson	3m
 Thompson Peak|Thompson	2m
 Thompson Island|Thompson	2i
-USS Thompson|Thompson	3N
 Thompson	2ĖƇƕ
 Thompson Falls	3cnƇ
 Thompson Mill Covered Bridge|Thompson Mill Covered	3o
@@ -110,11 +110,11 @@ Thompson's Island|Thompson's	3i
 Thompson's Bridge|Thompson's	3o
 Thompson's Station	3cnƇƱ
 Thompsonville	3cnƇƕƯ
-Thomson River|Thomson	3r
-Rio Thomson|Thomson River|Thomson	3r
-Thomson Peak|Thomson	3m
 Chilean submarine Thomson|Thomson	3N
 Mount Thomson|Thomson	3m
+Rio Thomson|Thomson River|Thomson	3r
+Thomson River|Thomson	3r
+Thomson Peak|Thomson	3m
 Thomson	3McnƇƗ
 Thomson Rock	3m
 Thomson's Falls|Thomson's	2BC
@@ -138,7 +138,7 @@ Thong Saen Khan	3acſ
 Thongue	3r
 Thongwa	3ac
 Thonne	3r
-Thonon Évian Grand Genève Football Club	3Ot
+Thonon Évian Grand Genève Football Club	3Otǀ
 Thonon-les-Bains	3ceĮ
 Thonotosassa	3cnƇƖ
 Thoon Kramom	3N
@@ -146,9 +146,9 @@ Thoor Ballylee	3Bk
 Thoothukudi	2a
 Thoothukudi Medical College	3U
 Tho Pa Ga	3N
+Mount Thor|Thor	3m
 Thor Peak|Thor	2m
 Thor	1Nmuv
-Mount Thor|Thor	3m
 Thor Island|Thor	3i
 Lac Thor|Thor	3L
 Thorah Island|Thorah	3i
@@ -171,8 +171,8 @@ Thorington Tower	3m
 Lago Thórisvatn|Þórisvatn|Thórisvatn	2L
 Thörl	3ceĊ
 HMCS Thorlock|Thorlock	3N
-HMS Thorn|Thorn	3N
 USS Thorn|Thorn	3N
+HMS Thorn|Thorn	3N
 Thorn Museum|Thorn	3u
 Thorn	3ceţ
 Thornaby F.C.|Thornaby	3Ot
@@ -255,7 +255,7 @@ Thouarcé	3ceĮ
 Thouaré-sur-Loire	3ceĮ
 Thouaret	3r
 Thouars	3ceĮ
-Thouars Foot 79	3Ot
+Thouars Foot 79	3Otǀ
 Thouars Viaduct	3Bo
 Thoubāl	3acĿ
 Rio Thouet|Thouet	2r

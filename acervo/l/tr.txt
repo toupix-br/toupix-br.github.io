@@ -1,7 +1,7 @@
 Trabada	3ceī
 Trabadelo	3ceī
 Estádio dos Trabalhadores|Workers Stadium|Trabalhadores|Workers	2E
-Trabalhista Futebol Clube	3bt
+Trabalhista Futebol Clube	3btǃ
 Trabanca	3ceī
 Rio Trabancos|Trabancos	3r
 Trabaque River|Trabaque	3r
@@ -21,10 +21,10 @@ Trabuco Canyon	3cnƇƓ
 Trabuco Peak	3m
 Trabzon Museum|Trabzon	3Bu
 Trabzon University|Trabzon	3U
-Trabzon Akçaabat Futbol Kulübü	3t
+Trabzon Akçaabat Futbol Kulübü	3tǁ
 Trabzon İdmanocağı	3t
-Trabzonspor A2	3t
-Trabzon Telekomspor	3t
+Trabzonspor A2	3tǁ
+Trabzon Telekomspor	3tǁ
 Tracadie-Sheila	3cnĖ
 Ilha do Tracajá|Tracajá	3I
 USS Tracer|Tracer	3N
@@ -192,7 +192,7 @@ Tramacastiel	3ceī
 Tramacastilla	3ceī
 Tramaced	3ceī
 Tramagal	3ceŭ
-Tramagal Sport União	3Ot
+Tramagal Sport União	3Otǁ
 Rio Tramandaí|Tramandaí River|Tramandaí	3R
 Tramandaí	3c
 Praia de Tramataia|Tramataia beach|Tramataia	3p
@@ -787,7 +787,7 @@ Trelech	3ceİ
 Trélévern	3ceĮ
 Trelewis Welfare F.C.|Trelewis Welfare	3Ot
 Trélex	3ceĚ
-Trélissac Football Club|Trélissac FC|Trélissac	3Ot
+Trélissac Football Club|Trélissac FC|Trélissac	3Otǀ
 Trélissac	3ceĮ
 Trélivan	3ceĮ
 MS Trelleborg|Trelleborg	3N
@@ -808,6 +808,7 @@ Tremblay-en-France	3eĮ
 Trembleur Lake|Trembleur	3L
 Trembling Bridge, Tsarskoe Selo	3o
 Trem da Vale	3Bu
+Trem Desportivo Clube	3ǂ
 Tremedal	3c
 Tremedal de Tormes	3ceī
 Tremelo	3ceď
@@ -903,7 +904,7 @@ Treppo Carnico	3ceł
 Treppo Grande	3ceł
 Trepponti bridge|Trepponti	3Bo
 Trept	3ceĮ
-FC Treptow|Treptow	3Ot
+FC Treptow|Treptow	3Otǀ
 Treptower Brücke	3o
 Treptowers	3ABT
 Treptow-See	3L
@@ -985,6 +986,7 @@ Tres Palos	3cnŜ
 Trespass	3M
 HMS Trespasser|Trespasser	3N
 Três Passos	3c
+Três Passos Atlético Clube	3ǃ
 Tres Picachos	3m
 Tres Picos	3cnŜ
 Tres Pics	3m
@@ -995,7 +997,7 @@ Tresques	3ceĮ
 Tresques tower	3T
 Ilhas Três Reis|Manawatāwhi / Three Kings Islands|Três Reis|Manawatāwhi / Three Kings	2i
 Três Rios	3cĠ
-Três Rios Futebol Clube	3bt
+Três Rios Futebol Clube	3btǃ
 Tressa	3r
 Tressange	3ceĮ
 Tressenstein	3m
@@ -1097,7 +1099,7 @@ Trey	3r
 Trey Peaks	3m
 Treyvaux	3ceĚ
 Trézée	3r
-Treze Futebol Clube	2bt
+Treze Futebol Clube	2btǂ
 Treznea	3ceŰ
 Trezubec	3m
 Trezzano Rosa	3ceł
@@ -1376,9 +1378,9 @@ Trinitatiskirche Wien-Hütteldorf	3g
 Trinitatis Kirke	3g
 Trinitea3	3M
 Trinitron	2M
+Igreja da Santíssima Trindade|Trinity Church|Santíssima Trindade|Trinity	2Bg
 Rio Trinity|Trinity River|Trinity	2r
 Trinity Bridge|Trinity	2Bo
-Igreja da Santíssima Trindade|Trinity Church|Santíssima Trindade|Trinity	2Bg
 Trinity Island|Trinity	3i
 Trinity Church|Trinity	1g
 Trinity River|Trinity	3r
@@ -1452,7 +1454,7 @@ Trinnensee	3L
 Trino	3ceł
 Trins	3ceĊ
 Trinwillershagen	3ceĤ
-Trio Futebol Clube	3bt
+Trio Futebol Clube	3btǃ
 Triola	3M
 Triolet	3cf
 Triollo	3ceī
@@ -1931,7 +1933,7 @@ Troyebratskiy	3acŋ
 Troyes Cathedral|Troyes	2Bg
 Lac Troyes|Troyes	3L
 Troyes	3ce
-Troyes Aube Football	3Ot
+Troyes Aube Football	3Otǀ
 Troy Hill	3m
 Troyits’ke	3ceƅ
 Trpanj	3ceĹ

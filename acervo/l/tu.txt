@@ -41,7 +41,8 @@ Tubao	3acŪ
 Tubará	3csğ
 Tubaran	3acŪ
 Rio Tubarão|Tubarão River|Tubarão	3R
-Tubarão Esporte Clube	3bt
+Tubarão Esporte Clube	3btǂ
+Tubarão Futebol Clube	3ǃ
 Ţubarjal	3ac
 Tubarões do Cerrado	3bt
 Ţūbās	3ac
@@ -748,7 +749,7 @@ Tun Abdul Razak Memorial	3Bu
 Tunaforsarna	3C
 Tunakino River|Tunakino	3r
 Tunal	3csũ
-Tuna Luso Brasileira	3bt
+Tuna Luso Brasileira	3btǂ
 Tunamanokhtyugan	3r
 Tunapuna	3c
 Tunapuy	3csƊ
@@ -763,7 +764,8 @@ Mount Tunbubudla|Tunbubudla	3m
 Tunca Bridge|Tunca	3Bo
 Tunceli Museum|Tunceli	3u
 Tunceli	3ƃ
-Tunceli Belediyespor	3t
+Tunceli Belediyespor	3tǁ
+Tuncelispor	3ǁ
 Tuncheng	3acĞ
 Tuncingo	3cnŜ
 Tuncurry	3cċ
@@ -990,6 +992,7 @@ Tupelo	3cnƇ
 Tupelo Automobile Museum|Tupelo Automobile	3u
 Ilha Tupenduba|Tupenduba	3I
 Tupesy	3ceģ
+Tupi Football Club	2ǃ
 Tupilaţi	3ceŰ
 Tupinambarana	2Ii
 Tupi Paulista	3c
@@ -1012,8 +1015,10 @@ Tupungatito	2mv
 Tupungato	2csĉ
 Tupungato River|Tupungato	3r
 Tupyargas	3r
+Tupy Futebol Clube	3ǃ
 Tupyi	3m
-Tupy Sport Club	3bt
+Tupynambás Futebol Clube	3ǃ
+Tupy Sport Club	3btǃ
 Tuqma	3m
 Tuqma Urqu	3m
 Tuqtu	2m
@@ -1028,7 +1033,7 @@ Tura	2acerĻĿŲ
 Ponte Tura|Tura	3o
 Turabah	3ac
 Tura Beach	3cċ
-TuRa Bergkamen	3Ot
+TuRa Bergkamen	3Otǀ
 Turabichitskaro	3r
 Turag River|Turag	3r
 Turağayçay	3r
@@ -1087,7 +1092,7 @@ FC Turbina Naberezhnye Chelny|Turbina Naberezhnye Chelny	3t
 FK Turbina Vreoci|Turbina Vreoci	3Ot
 Turbine|RN Turbine	3N
 SC Turbine Erfurt|Turbine Erfurt	3t
-Turbine Halle	3Ot
+Turbine Halle	3Otǀ
 Turbinhuset, Västerås	3u
 Turbinia	2Bu
 Turbio River|Turbio	2r
@@ -1159,7 +1164,7 @@ Turgush	3r
 Turgusun	3r
 Turgut	3acƃ
 Turgutlu	3ac
-Turgutluspor	3t
+Turgutluspor	3tǁ
 Turgut Özal University|Turgut Özal	3U
 Turgutreis	3acƃ
 Turhal	3ac
@@ -1216,7 +1221,7 @@ Turkeyenhof	3u
 Turkey Hill Minit Markets	3M
 Seleção Turca de Futebol|Turkey men's national football team	1t
 Turkey Mountain Urban Wilderness Area	3m
-Türkgücü München	2Ot
+Türkgücü München	2Otǀ
 Turkhanovka	3r
 Türkheim	3ceĤ
 Turki	3ceŲ
@@ -1240,8 +1245,8 @@ Turkish State Cemetery	3Bu
 Turkiye-Azerbaijan University|Turkiye-Azerbaijan	3U
 Türkiye İş Bankası Museum|Türkiye İş Bankası	3Bu
 Türkiye İş Bankası Economic Independence Museum|Türkiye İş Bankası Economic Independence	3Bu
-FC Türkiyemspor|Türkiyemspor	3Ot
-Türkiyemspor Berlin	3Ot
+FC Türkiyemspor|Türkiyemspor	3Otǁ
+Türkiyemspor Berlin	3Otǀ
 Türkler	3acƃ
 Mount Türkmen|Türkmen	3m
 Türkmenbaşy	3ac
@@ -1253,16 +1258,17 @@ Torre Turcomenistão|Turkmenistan Tower	2ABT
 Turkmen Museum of Fine Arts	3Bu
 Turkmen State Institute of Culture	3U
 Turkmen State Pedagogical Institute	3U
-Türk Ocağı Limasol S.K.	3t
+Türk Ocağı Limasol S.K.	3tǁ
 Türkoğlu	3acƃ
 Seleção Turco-Caicense de Futebol|Turks and Caicos Islands men's national football team	2t
 Turks and Caicos National Museum|Turks and Caicos National	3Bu
 Turk's Head Building	3ABT
-Türkspor Dortmund	3Ot
+Türkspor Dortmund	3Otǀ
+Türkspor Neckarsulm	3ǀ
 FC Turksport Antwerpen|Turksport Antwerpen	3Ot
-Türk Telekom FC|Türk Telekom	3t
+Türk Telekom FC|Türk Telekom	3tǁ
 Türk Telekom Arena|Rams Park	1E
-Türk Telekom GSK	3t
+Türk Telekom GSK	3tǁ
 Universidade de Turku|University of Turku|Turku	2U
 Catedral de Turku|Turku Cathedral|Turku	2Bg
 Castelo de Turku|Turku Castle|Turku	2Bku
@@ -1403,7 +1409,7 @@ Turnul Colței	3BT
 Turnul Dulgherilor	3BT
 Turnu Măgurele	3ce
 Turn- und Sportverein 1973 Yokkaichi	3t
-Turn- und Sportverein München von 1860|TSV 1860 München	1O
+Turn- und Sportverein München von 1860|TSV 1860 München	1Oǀ
 Turnu Roşu	3ceŰ
 Turnu Ruieni	3ceŰ
 Turobin	3ceŬ
@@ -1727,14 +1733,16 @@ Turzovka	3ceŷ
 Turzy	3r
 Turzyanka	3r
 Turzyna	3m
-TuS 08 Langerwehe	3Ot
-TuS 64 Bösinghoven	3Ot
+TuS 08 Langerwehe	3Otǀ
+TuS 64 Bösinghoven	3Otǀ
 Tusa	3ceł
-TuS Altrip	3Ot
+TuS Altrip	3Otǀ
 Tusayan Museum|Tusayan	3u
 Tusayan Lookout Tree	3T
 Tusbab Stallions FC|Tusbab Stallions	3t
-TuS Bochum	3Ot
+TuS Bad Driburg	3ǀ
+TuS Bar Kochba Nürnberg	3ǀ
+TuS Bochum	3Otǀ
 TuS Bövinghausen	3t
 Tušćak Old Town	3k
 USS Tuscaloosa|Tuscaloosa	3N
@@ -1752,7 +1760,7 @@ USS Tuscarora|Tuscarora	3N
 HMS Tuscarora|Tuscarora	3N
 Tuscarora Club Bridge|Tuscarora Club	3o
 Tuşçıbas	3L
-TuS Celle FC|TuS Celle	3Ot
+TuS Celle FC|TuS Celle	3Otǀ
 Universidade de Tuscia|University of Tuscia|Tuscia	3U
 Tusciano	3r
 Tus citadel	3k
@@ -1761,23 +1769,26 @@ Monte Tuscolo|Tuscolo	3m
 Tusculum	3cnƇƱ
 USS Tuscumbia|Tuscumbia	3N
 Tuscumbia	3cnƇƐƤ
-TuS Dassendorf	3Ot
-TuS Dornberg	3Ot
+TuS Dassendorf	3Otǀ
+TuS Dehrn	3ǀ
+TuS Dornberg	3Otǀ
 Tuse Church|Tuse	3Bg
 Tusenøyane	3i
-TuS Essen-West	3Ot
+TuS Essen-West	3Otǀ
+TuS Fortuna Kottenheim	3ǀ
 Tushanwan Museum|Tushanwan	3u
-TuS Heeslingen	3Ot
-TuS Helene Altenessen	3Ot
+TuS Heeslingen	3Otǀ
+TuS Helene Altenessen	3Otǀ
 Tushemelka	3r
 Tushenka	3r
 Tusheti National Park|Tusheti	2BP
 Tushetian Alazani	3r
+TuS Heven	3ǀ
 Tushkanikha	3r
 Tushken	3r
 Tushma	3r
-TuS Hoisdorf	3Ot
-TuS Holtenau	3Ot
+TuS Hoisdorf	3Otǀ
+TuS Holtenau	3Otǀ
 Tushvoshyogan	3r
 Tushyonka	3r
 Tusing Peak|Tusing	3m
@@ -1791,21 +1802,22 @@ Tusker Football Club|Tusker F.C.|Tusker	2t
 Tusker	3M
 Tusker Rock	3i
 Tusket River|Tusket	3r
-TuS Koblenz	2O
+TuS Koblenz	2Oǀ
 Tuskul	3r
 Tus Lake	3L
-TuS Lingen	3Ot
+TuS Lingen	3Otǀ
 TuS Lipine	3t
-TuS Makkabi Berlim|TuS Makkabi Berlin	3Ot
-TuS Mayen	3Ot
-TuS Mechtersheim	3Ot
+TuS Lörrach-Stetten	3ǀ
+TuS Makkabi Berlim|TuS Makkabi Berlin	3Otǀ
+TuS Mayen	3Otǀ
+TuS Mechtersheim	3Otǀ
 Tuşnad	3ceŰ
 Tușnadu Nou	3ceŰ
 Tušnica	3m
-TuS Osnabrück-Haste 01	3Ot
-TuS Pegau	3Ot
-Tuspo Fürth	3Ot
-TuS Rot-Weiss Koblenz	3Ot
+TuS Osnabrück-Haste 01	3Otǀ
+TuS Pegau	3Otǀ
+Tuspo Fürth	3Otǀ
+TuS Rot-Weiss Koblenz	3Otǀ
 Tussaaq Island|Tussaaq	3i
 Tussan	3m
 Tussekallen	3m

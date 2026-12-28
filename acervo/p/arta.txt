@@ -1,23 +1,39 @@
 Arta Arnicane	3mĨ
 Arta Bajrami	3m
 Artaballabha Mohanty	3W
-Artabanes	3ĝ
+Artabanes	3ĝǻ
+Artabano da Pérsia|Artabanus	2ǻ
+Artabano I da Pártia|Artabanus I	2ǻ
+Artabano II da Pártia|Artabanus II	2ǻ
+Artabano III da Pártia|Artabanus III of Parthia	2ǻ
+Artabano IV da Pártia|Artabanus IV of Parthia	2ǻ
+Artabanus	3ǻ
+Artabanus of Parthia	3ǻ
 Arta Basha Jakupi	3r
+Artabazo|Artabazos I of Phrygia	2ǻ
+Artabazos II of Phrygia	2ǻ
+Artabazos I of Characene	3ǻ
 Artabhaga	3f
 Arta Biseniece	3d
+Artač	3Ȅ
+Artachaies	3ǻ
 Art Acker	3EKĪī
-Art Acord	2a
+Art Acord	2aǶ
 Art Adams	3m
 Arta Dobroshi	2a
 Artadokht	3ě
 Arta Driza	3EX
 Arta Dumpe	3s
-Artafernes|Artaphernes	2ĝ
+Artafernes|Artaphernes	2ĝǻ
 Arta Florescu	3Om
 Artagão Junior	3ĳ
+Artag da Ibéria|Artoces of Iberia	3ǻ
 Artaguin Buyanjargal	3E
+Artaha	3ǻ
 Arta Jekabsone	3m
+Artajo	3Ȃ
 Artak Aleksanyan|Artak Alexanyan	3EF
+Artakama	2ǻ
 Artak Andrikyan	3EF
 Artak Avdalyan	3d
 Artak Ayvazyan	3ps
@@ -40,25 +56,29 @@ Artak Mkhitaryan	3E
 Artak Mkrtchyan	3E
 Artak Movsisyan	3ě
 Artak Òseyan	3CEF
-Artak Vardanyan	3W
-Artak Voskanyan	3W
+Artak Vardanyan	3Wǵ
+Artak Voskanyan	3Wǵ
 Artak Yedigaryan	3EF
 Artak Zeynalyan	3Ĕ
 Art Alade	3m
 Art Albrecht	3EĪ
 Artal de Claramunt	3W
+Artalejo	3Ȃ
 Art Alexakis	3Wmuķ
 Art Alexandre	3E
 Art Allison	3EĮ
 Art Allmägi	3s
 Arta Luize Lubina	3EFj
 Artamon Matveyev	3ě
+Artamonov	3Ȅ
 Arta Muçaj	3a
 Artan Bano	3CEF
 Artan Bushati	3CEF
 Art Anderson	3EKĪ
 Art Andrew	3E
 Artane Band	3m
+Artanes	3ǻ
+Artanes da Arménia|Orontes IV.	3ǻ
 Artan Iljazi	3EF
 Artan Imami	3a
 Artan Jazxhi	3EF
@@ -71,6 +91,7 @@ Artan Memedov	3EF
 Artan Mërgjyshi	3CEF
 Artan Minarolli	3Wad
 Artan Mullaj	3W
+Artano	3Ȃ
 Artan Pali	3EF
 Artan Peqini	3s
 Artan Sakaj	3CEF
@@ -83,11 +104,13 @@ Artan Thorja	3EF
 Art Antonyan	3Wm
 Artan Vila	3EF
 Artapanus	3ĝ
-Artapanus of Alexandria	3Wě
+Artapanus of Alexandria	3Wěǻ
 Art Aragon	3EUa
 Art Arfons	3EP
-Artas	3m
+Artarius	3ǻ
+Artas	3mǻ
 Artasches Sarkissjan|Artashes Sarkisyan	3a
+Artashen Mamikonyan	3ǻ
 Artashes Abeghyan	3ě
 Artashes Abelyan	3a
 Artashes Abrahamyan	3p
@@ -123,17 +146,27 @@ Artashes Shahverdyan	3a
 Artashes Ter-Martirosyan	3W
 Artashes Vrouyr	3ac
 Artashes Ziroyan	3cy
-Artasiro|Artasyrus	3Wĝ
+Artasiro|Artasyrus	3Wĝǻ
 Artat al-Fazarí	3W
+Artatama II	2ǻ
 Art Atkinson	3E
 Artatrana Sahu	3W
 The Art Attacks	3mċ
 Art Atwood	3E
+Artaud	3ȃ
 The Artaud Beats	3m
 Artaud Seth	3m
+Artavasdes I da Arménia|Artavasdes I of Armenia	2ǻ
+Artavasdes I da Média Atropatene|Artavasdes I of Media Atropatene	3ǻ
+Artavasdes II da Arménia|Artavasdes II of Armenia	2ǻ
+Artavasdes III|Artavazde III	3ǻ
+Artavasdes II Mamicônio|Artavazd II Mamiconian	3ǻ
+Artavasdes I Mamicônio|Artavazd I Mamikonian	3ǻ
+Artavasdes IV	3ǻ
 Artavazd Arakelyan	3cy
 Artavazd Avakyan	3cy
 Artavazd Bayatian	3m
+Artavazdes	3ǻ
 Artavazd Hovakimian	3W
 Artavazd Karamyan	3EF
 Artavazd Kefchyan	3a
@@ -144,6 +177,16 @@ Artavazd Tumanyan	3Wap
 Artavis Pierce	3EĪ
 Artavis Scott	3EĪ
 Artax	3m
-Artaxerxes II da Pérsia|Artaxerxes II	2ę
-Artaxerxes III da Pérsia|Artaxerxes III	1ę
-Artaxerxes IV	2ę
+Artaxer I Cuxanxá|Ardashir I Kushanshah	3ǻ
+Artaxerxes I da Pérsia|Artaxerxes I	1ǻ
+Artaxerxes II da Pérsia|Artaxerxes II	2ęǻ
+Artaxerxes III da Pérsia|Artaxerxes III	1ęǻ
+Artaxerxes IV|Arses	2ęǻ
+Artaxes IV|Artaxias IV	3ǻ
+Artaxias I da Ibéria|Artaxias I of Iberia	3ǻ
+Artaxias I de Arménia|Artaxias I of Armenia	2ǻ
+Artaxias II	2ǻ
+Artaxias III	3ǻ
+Artayctes	3ǻ
+Artaÿntes	3ǻ
+Artazostra|Artazostre	3ǻ

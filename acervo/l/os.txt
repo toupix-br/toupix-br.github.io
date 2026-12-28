@@ -7,15 +7,15 @@ Osada z doby železné	3u
 Osa de la Vega	3ceī
 Osado	3N
 Osadzki	3m
-Osage River|Osage	2r
 USS Osage|Osage	3N
+Osage River|Osage	2r
 Osage	3cnƇƙ
 Osage Beach	3cnƇƤ
 Osage City	3cnƇƝ
 Osage Creek Bridge|Osage Creek	3o
+Football Club Osaka|FC Osaka|Osaka	3t
 Universidade de Osaka|University of Osaka|Osaka	1U
 Castelo de Osaka|Osaka Castle|Osaka	1B
-Football Club Osaka|FC Osaka|Osaka	3t
 Mount Ōsaka|Osakayama|Ōsaka	3m
 Osaka Castle|Osaka	3k
 Osaka Aoyama College	3U
@@ -120,8 +120,8 @@ Osawatomie	3cnƇƝ
 USS Osberg|Osberg	3N
 Mount Osborn|Osborn	3m
 Osborn Islands|Osborn	3i
-Mount Osborne|Osborne	3m
 USS Osborne|Osborne	3N
+Mount Osborne|Osborne	3m
 Osborne	3cnƇƝ
 Osborne House	2Bu
 Recife Osborne|Osborne Reef	3i
@@ -129,6 +129,7 @@ Osburg	3ceĤ
 Osburn	3cnƇƚ
 Osby	3ceŶ
 OSCAM	3u
+OSC Amsterdam	3ǁ
 Oscano	3ceł
 Oscar Anderson House Museum|Oscar Anderson House	3Bu
 USS Oscar Austin|Oscar Austin	3N
@@ -143,11 +144,11 @@ Oscarsborg, Söderhamn	3T
 Palácio de Oscarshall|Oscarshall	3Bk
 Oscar Soto Maynez	3cnŜ
 Oscar Vankesbeeck Stadion	3E
-Oscar Wilde	3N
 MS Oscar Wilde|Oscar Wilde	3N
+Oscar Wilde	3N
 Oscar-Zero Missile Alert Facility	3u
-Mount Osceola|Osceola	3m
 USS Osceola|Osceola	3N
+Mount Osceola|Osceola	3m
 Osceola	2cnƇƑƙƜƤƧƶ
 Osceola and St. Croix Valley Railway	3u
 Osceola Mills	3cnƇƯ
@@ -158,12 +159,12 @@ Oschatz City and Weighing Museum|Oschatz City and Weighing	3u
 Oschen Berg	3m
 Castelo de Oschersleben|Burg Oschersleben|Oschersleben	3Bk
 Oschersleben	3ceĤ
-Oscherslebener SC 1990	3Ot
+Oscherslebener SC 1990	3Otǀ
 Oschiri	3ceł
 Os Church	2Bg
 Oschütztal-Viadukt Weida	3Bo
 Oscott College|St Mary's College, Oscott	3U
-OSC Vellmar	3Ot
+OSC Vellmar	3Otǀ
 Os de Balaguer	3ceī
 Os Dinâmicos	3t
 Osdorf	3ceĤ
@@ -386,6 +387,7 @@ Oslo Plaza	3ABT
 Oslo Police Museum|Oslo Police	3Bu
 Osloß	3ceĤ
 Oslo Zoological Museum|Oslo Zoological	3Bu
+Os Lusitanos Futebol Clube Santa Cruz	3ǁ
 Osly	3m
 Oslyabya	2N
 Oslyanka	2mr
@@ -408,7 +410,8 @@ HMS Osmanieh|Osmanieh	3N
 Ottoman ironclad Osmaniye|Osmaniye	3N
 Osmaniye City Museum|Osmaniye City	3Bu
 Osmaniye Korkut Ata University|Osmaniye Korkut Ata	3U
-Osmaniyespor	3t
+Osmaniyespor	3tǁ
+Osmaniyespor F.C.	3ǁ
 Osmankajärvi	3L
 Osmanlı Stadyumu	3E
 Osmanpaşa	3acƃ
@@ -486,9 +489,9 @@ Ospitale di Cadore	3ceł
 Ospitaletto	3ceł
 Ospizio Scrovegni	3k
 OS Plaza Building	3AT
+USS Osprey|Osprey	3N
 HMS Osprey|Osprey	3N
 Osprey Falls|Osprey	3BC
-USS Osprey|Osprey	3N
 Osprey	3cnƇƖ
 Ośrodek Propagandy Sztuki w Łodzi	3u
 Oss	3ce
@@ -523,9 +526,9 @@ Ossian	3cnƇƜ
 Ossimo Superiore	3ceł
 Ossinger	3m
 Ossining	3cnƇ
+USS Ossipee|Ossipee	3N
 Ossipee River|Ossipee	3r
 Ossipee Lake|Ossipee	3L
-USS Ossipee|Ossipee	3N
 Ossipee	3cnƇ
 Oßling	3ceĤ
 Oßlinger Berg	3m
@@ -728,7 +731,7 @@ OSTIM Technical University|OSTIM Technical	3U
 Östliches Zwillingsköpfl	3m
 Ostmark	3N
 Østmarka National Park|Østmarka	3BP
-Ostmark Danzig	3Ot
+Ostmark Danzig	3Otǀ
 Østofte Church|Østofte	3g
 Ostojićevo	3ceű
 Ostola	3r
@@ -790,8 +793,8 @@ Ostrężnica	3ceŬ
 Ostrężnik Castle|Ostrężnik	3Bk
 Ostrhauderfehn	3ceĤ
 Oštrica	3i
-HMS Ostrich|Ostrich	3N
 USS Ostrich|Ostrich	3N
+HMS Ostrich|Ostrich	3N
 Ostriconi	3r
 Ostricourt	3ceĮ
 Ostriež	3m
@@ -922,8 +925,8 @@ Osuga	2r
 Mount Osugimaru|Osugimaru	3m
 Osukhi	3r
 Osule	3k
-O'Sullivan Peak|O'Sullivan	3m
 Lac O'Sullivan|O'Sullivan	3L
+O'Sullivan Peak|O'Sullivan	3m
 Osum	2r
 Osumacinta	3cnŜ
 Rio Osun|Osun River|Osun	2r
@@ -939,11 +942,11 @@ Osvaldo Cruz Futebol Clube	3bt
 Osvaldo Soriano Football Club	3Ă
 Yugoslav submarine Osvetnik|Osvetnik	3N
 Osveya	3ceĕ
-OSV Hannover	3Ot
+OSV Hannover	3Otǀ
 Ósvör	3Bu
 Osvračín	3k
-HMS Oswald|Oswald	3N
 USS Oswald|Oswald	3N
+HMS Oswald|Oswald	3N
 USS Oswald A. Powers|Oswald A. Powers	3N
 Oswald Dome	3m
 Oswaldiberg	3m

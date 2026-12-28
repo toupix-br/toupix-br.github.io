@@ -797,6 +797,7 @@ Estampon	3r
 Estancia de Ánimas	3cnŜ
 Estancia de Guadalupe	3cnŜ
 Estancia del Llano	3cnŜ
+Estanciano Esporte Clube	3ǂ
 estancia of Jesús María	3u
 Estancias de Florida	3c
 Estância Velha	3c
@@ -887,13 +888,13 @@ Esteibar-Arauna jauregia	3k
 Estela	3ceŭ
 Estelas Islands|Estelas	3i
 Es Teler 77	3M
-Estelí	3cm
 FC Esteli|Esteli	3t
+Estelí	3cm
 USS Estella|Estella	3N
 Estella-Lizarra	3ceī
-Estelle Mountain|Estelle	3m
 MS Estelle|Estelle	3N
 USS Estelle|Estelle	3N
+Estelle Mountain|Estelle	3m
 Estelle	3cnƇ
 Estelle Mærsk	3N
 Estellencs	3ceī
@@ -918,8 +919,8 @@ Esterhazy castle in Darda	3Bk
 Rio Este|Este River	3r
 Esterliturm	3T
 Esternay	3ceĮ
-Estero Island|Estero	3i
 USS Estero|Estero	3N
+Estero Island|Estero	3i
 Estero	3cnƇ
 Estero Alhué	3r
 Estero Arrayán	3r
@@ -955,15 +956,15 @@ Estero Zamorano	3r
 Ester Tower	3T
 Esterwegen	3ceĤ
 Esterzili	3ceł
-Mount Estes|Estes	3m
 USS Estes|Estes	3N
+Mount Estes|Estes	3m
 Estes Park	3cnƇƔ
 Catedral de Estetino|Cathedral Basilica of St. James the Apostle|Estetino	2Bg
 Estevan	3cnĖ
 Estevelles	3ceĮ
 Esteves	3i
 Esthal	3ceĤ
-ES Thaon	3Ot
+ES Thaon	3Otǀ
 Esther Island|Esther	3i
 Esther Mountain|Esther	3m
 Esther	3cnƇƤ
@@ -990,8 +991,8 @@ Estivella	3ceī
 Estland	3i
 Estoa Real|Royal Stoa	3Bg
 USS Estocin|Estocin	3N
-Universidade de Estocolmo|Stockholm University|Estocolmo|Stockholm	1U
 Arquipélago de Estocolmo|Stockholm archipelago|Estocolmo	2i
+Universidade de Estocolmo|Stockholm University|Estocolmo|Stockholm	1U
 Palácio de Estoi|Estoi	3Bk
 Estói	3ceŭ
 Estollo	3ceī
@@ -1036,8 +1037,8 @@ Museu da Estrada de Ferro Madeira-Mamoré|Estrada de Ferro Madeira-Mamoré	3u
 Estrada de Ferro Oeste de Minas	3Bu
 Estraden	3N
 Estramina	3N
-Universidade de Estrasburgo|University of Strasbourg|Estrasburgo	1U
 Catedral de Estrasburgo|Cathedral of Our Lady of Strasbourg|Estrasburgo	1B
+Universidade de Estrasburgo|University of Strasbourg|Estrasburgo	1U
 Estrées	3ceĮ
 Estrées-Saint-Denis	3ceĮ
 Estreito da Calheta	3ceŭ
@@ -1046,23 +1047,24 @@ Estreito dos Mosquitos	3R
 Basílica da Estrela|Estrela Basilica	2Bg
 Estrela Clube Primeiro de Maio	2t
 Estrela da Bela Vista Esporte Clube	3bt
-Estrela da Calheta Futebol Clube	3Ot
+Estrela da Calheta Futebol Clube	3Otǁ
 Estrela da Saúde Futebol Clube	3bt
-Estrela da Serra Futebol Clube	3bt
+Estrela da Serra Futebol Clube	3btǃ
 Estrela de Cantanhez FC|Estrela de Cantanhez	3t
-Estrela Futebol Clube de Vendas Novas|Estrela de Vendas Novas	3Ot
+Estrela Futebol Clube de Vendas Novas|Estrela de Vendas Novas	3Otǁ
 Estrela do Mar Esporte Clube	3bt
-Estrela do Norte Esporte Clube	3bt
+Estrela do Norte Esporte Clube	3btǃ
 Estrela dos Amadores	3t
 Estrela Esporte Clube	3bt
 Estrela Futebol Clube	3bt
+Estrela Futebol Clube Ouriquense	3ǁ
 Estrela Miyazaki	3t
 Estrela Negra de Bissau	3t
 Rio Estrela|Estrela River	3R
 Estrela Vermelha de Belgrado|FK Crvena zvezda|Crvena zvezda	1Ot
+USS Estrella|Estrella	3N
 Castelo da Estrela|Estrella Castle|Estrella	3Bk
 Estrella	2NacŪ
-USS Estrella|Estrella	3N
 Estrella Beira	3t
 Estrella CF	3Otă
 Estrella Damm	2M
@@ -1084,10 +1086,12 @@ Estremoz	3ceŭ
 Estriégana	3ceī
 Estrigon	3r
 Estrófades|Strofades	2i
-Espérance Sportive Troyes Aube Champagne|ES Troyes AC	1O
+E.S. Trois Cités Poitiers	3ǀ
+Espérance Sportive Troyes Aube Champagne|ES Troyes AC	1Oǀ
 Rio Estrúmica|Strumica|Estrúmica	2r
 Ria de Bilbau|Estuary of Bilbao	3L
 Estubeny	3ceī
+Estudantes Sport Club	3ǂ
 Estudiantes F.C.|Estudiantes	3t
 Estudiantes de Altamira	3t
 Estudiantes de Guárico Fútbol Club|Estudiantes de Guárico	3tĀ

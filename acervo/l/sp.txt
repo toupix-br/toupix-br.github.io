@@ -63,9 +63,9 @@ Spanaŭka	3r
 Spanaway	3cnƇ
 Spandaryan	3acć
 Spandaryan Reservoir	3L
-FC Spandau 06|Spandau 06	3Ot
+FC Spandau 06|Spandau 06	3Otǀ
 Spandauer-See-Brücke	3o
-Spandauer SV	3Ot
+Spandauer SV	3Otǀ
 Spandau Gord	3k
 Spandaukop	3m
 Spandoniev House	3u
@@ -310,7 +310,7 @@ USS Spartanburg County|Spartanburg County	3N
 Spartan Football Club|ALHCS Spartan FC|ALHCS Spartan	3Ot
 Spartan Health Sciences University|Spartan Health Sciences	3U
 Spartan hypogeum museum of Taranto	3u
-VV Sparta Nijkerk|Sparta Nijkerk	3Ot
+VV Sparta Nijkerk|Sparta Nijkerk	3Otǁ
 Spartan MK Gallactico Sylhet FC|Spartan MK Gallactico Sylhet	3t
 SpartanNash	3M
 Spartans F.C.|Spartans	3Ot
@@ -318,10 +318,11 @@ Spartan Scout	3N
 Spartans FC Puerto Rico	3t
 Spartans W.F.C.	3t
 AC Sparta Praha|AC Sparta Prague|Sparta Praha|Sparta Prague	1Ot
-Sparta Roterdã|Sparta Rotterdam	1O
+Sparta Roterdã|Sparta Rotterdam	1Oǁ
 FK Sparta Sarpsborg|Sparta Sarpsborg	3Ot
 Sparta Stadion Het Kasteel	2E
 Sparta Szamotuły	3Ot
+Sparta Youth Academy	3ǁ
 Spartel	3im
 Sparti	3ceiĵ
 HMS Spartiate|Spartiate	3N
@@ -523,7 +524,7 @@ FC Speranța Crihana Veche|Speranța Crihana Veche	3Ot
 FC Speranța Drochia|Speranța Drochia	3t
 CSF Speranța Nisporeni|Speranța Nisporeni	2Ot
 Sperber	3N
-SC Sperber Hamburg|Sperber Hamburg	3Ot
+SC Sperber Hamburg|Sperber Hamburg	3Otǀ
 Spercheiáda	3ceĵ
 Spercheios	2r
 Sperchios	3N
@@ -651,8 +652,8 @@ Spieleckkogel	3m
 Spielfeld	3ceĊ
 Spieljoch	3m
 Spielmann	3m
-Spielvereinigung Greuther Fürth|SpVgg Greuther Fürth	1O
-Spielvereinigung Unterhaching|SpVgg Unterhaching	2O
+Spielvereinigung Greuther Fürth|SpVgg Greuther Fürth	1Oǀ
+Spielvereinigung Unterhaching|SpVgg Unterhaching	2Oǀ
 Spielzeugmuseum im Havelland	3u
 Spielzeugsammlung Waldfee	3u
 Spielzeugwelt	3u
@@ -896,6 +897,7 @@ Splitters Creek Railway Bridge|Splitters Creek Railway	3o
 Splitwind Island|Splitwind	3i
 Monte Spluga|Spluga	3m
 Splügen Castle|Splügen	3Bk
+SP Milizac	3ǀ
 Spodnja Hajdina	3ce
 Spodnja Idrija	3ce
 Spodnje Hoče	3ce
@@ -987,107 +989,129 @@ FC Sportakademklub Moscou|FC Sportakademklub Moscow|Sportakademklub Moscou|Sport
 Club Sport Áncash|Sport Áncash	3tĀ
 Sportanlage Langenau	3E
 Sportanlage Leitawis	3E
-Sport Benfica e Castelo Branco	3Ot
+Sport athlétique sézannais	3ǀ
+Sport Benfica e Castelo Branco	3Otǁ
 Sport Benguela e Benfica	3t
 Benfica de Bissau|Sport Bissau e Benfica	3t
 Sport Boys Association|Sport Boys	2tĀ
 Sport Boys Warnes	2tĀ
+Sportbrüder Leipzig	3ǀ
 Sport Chavelines|Sport Chavelines Juniors	3tĀ
 Sport Chek	3M
 Sport Chorrillos	3tĀ
 SportCity	3M
 Sport Clips	3M
 Sport Club Agrimaq Pilarense	3bt
-Sport Club Americano	2bt
+Sport Club Americano	2btǃ
 Sportclub Arena	3E
-Lemense Futebol Clube|Sport Club Atibaia	3bt
+Lemense Futebol Clube|Sport Club Atibaia	3btǃ
 Sport Club Audace Torino	3OtĂ
 Sport Club Aymorés	3bt
 Sport Club Bagé	3bt
 Sport Club Bahiano	3bt
+Sport Club Barreiro	3ǁ
 Sport Club Barueri	3bt
-Sport Club Bom Jesus	3bt
-Sport Club Brasil	3bt
-Sportclub Cambuur|SC Cambuur|Cambuur	2O
-Sport Club Campina Grande	3bt
-Sport Club Campo Mourão	3bt
+Sport Club Belém	3ǂ
+Sport Club Bom Jesus	3btǂ
+Sport Club Brasil	3btǃ
+Sportclub Cambuur|SC Cambuur|Cambuur	2Oǁ
+Sport Club Campina Grande	3btǂ
+Sport Club Campo Mourão	3btǃ
 Sport Club Capixaba|Capixaba Sport Club	3bt
-Sport Club Corinthians Paranaense	3bt
-Sport Club Corinthians Paulista B|Sport Club Corinthians Paulista	3bt
+Sport Club Corinthians Alagoano	2ǂ
+Sport Club Corinthians Paranaense	3btǃ
+Sport Club Corinthians Paulista B|Sport Club Corinthians Paulista	3btǃ
+Sport Club Corinthians Paulista|S.C. Corinthians Paulista	1ǃ
 Sport Club Corinthians São Vicente|Corinthians São Vicente	3t
 Sport Club Corinthians USA	3t
-Sport Club do Recife	2bt
-Sport Clube Alba|SC Alba	3Ot
-Sport Clube Angrense|S.C. Angrense	3Ot
-Sport Clube Beira-Mar|S.C. Beira-Mar	2O
+Sport Club do Recife	2btǂ
+Sport Clube Alba|SC Alba	3Otǁ
+Sport Clube Angrense|S.C. Angrense	3Otǁ
+Sport Clube Beira-Mar|S.C. Beira-Mar	2Oǁ
 Sport Clube Beira Mar do Tarrafal	3t
 Sport Clube Camaçariense	3bt
-Sport Clube da Catumbela	3Ot
-Sport Clube da Régua|SC Régua	3Ot
-Sport Clube de Freamunde|S.C. Freamunde	2Ot
-Sport Clube de Mirandela|SC Mirandela|Mirandela	3Ot
+Sport Clube Campo de Ourique	3ǁ
+Sport Clube Castêlo da Maia	3ǁ
+Sport Clube Conimbricense	3ǁ
+Sport Clube da Catumbela	3Otǁ
+Sport Clube da Régua|SC Régua	3Otǁ
+Sport Clube de Canidelo	3ǁ
+Sport Clube de Freamunde|S.C. Freamunde	2Otǁ
+Sport Clube de Mirandela|SC Mirandela|Mirandela	3Otǁ
 Sport Clube dos Portos de Bissau|SC Portos de Bissau|Portos de Bissau	3t
-Sport Clube Escolar Bombarralense	3Ot
-Sport Clube Itupiranga	3bt
-Sport Clube Leiria e Marrazes	3Ot
-Sport Clube Lusitânia|S.C. Lusitânia	3Ot
-Sport Clube Maria da Fonte|SC Maria da Fonte|Maria da Fonte	3Ot
-Sport Clube Marítimo|S.C. Marítimo	3Ot
-Sport Clube Melgacense|SC Melgacense|Melgacense	3Ot
-Sport Clube Mineiro Aljustrelense|S.C. Mineiro Aljustrelense	3Ot
-Sportclub Enschede	3Ot
-Sport Clube Os Dragões Sandinenses|S.C. Dragões Sandinenses	3Ot
-Sport Clube Paraná	3bt
-Sport Clube Penalva do Castelo|SC Penalva do Castelo|Penalva do Castelo	3Ot
-Sport Clube Praiense|S.C. Praiense	3Ot
-Sport Clube Rio de Moinhos	3Ot
-Sport Clube Salgueiros 08|SC Salgueiros 08|Salgueiros 08	3Ot
-Sport Clube Santa Cruz	3bt
+Sport Clube Escolar Bombarralense	3Otǁ
+Sport Clube Humaitá	3ǂ
+Sport Clube Itupiranga	3btǂ
+Sport Clube Leiria e Marrazes	3Otǁ
+Sport Clube Lusitânia|S.C. Lusitânia	3Otǁ
+Sport Clube Maria da Fonte|SC Maria da Fonte|Maria da Fonte	3Otǁ
+Sport Clube Marítimo|S.C. Marítimo	3Otǁ
+Sport Clube Melgacense|SC Melgacense|Melgacense	3Otǁ
+Sport Clube Mineiro Aljustrelense|S.C. Mineiro Aljustrelense	3Otǁ
+Sportclub Enschede	3Otǁ
+Sport Clube Nun'Alvares	3ǁ
+Sport Clube Odemirense	3ǁ
+Sport Clube Os Dragões Sandinenses|S.C. Dragões Sandinenses	3Otǁ
+Sport Clube Paraná	3btǃ
+Sport Clube Penalva do Castelo|SC Penalva do Castelo|Penalva do Castelo	3Otǁ
+Sport Clube Praiense|S.C. Praiense	3Otǁ
+Sport Clube Rio de Moinhos	3Otǁ
+Sport Clube Rio Tinto	3ǁ
+Sport Clube Salgueiros 08|SC Salgueiros 08|Salgueiros 08	3Otǁ
+Sport Clube Salvadorense	3ǁ
+Sport Clube Santa Cruz	3btǂ
 Sport Clube Santa Maria|Sport Club Santa Maria	3t
-Sport Clube Santo Antônio	3bt
+Sport Clube Santo Antônio	3btǂ
 Sport Clube São José	3bt
-Sport Clube Shallon	3bt
-União Sport Clube Paredes|Sport Clube União Paredes	3Ot
-Sport Clube União Torreense|S.C.U. Torreense	2O
-Sport Clube Valenciano|S.C. Valenciano	3Ot
+Sport Clube Senhora da Hora	3ǁ
+Sport Clube Shallon	3btǂ
+União Sport Clube Paredes|Sport Clube União Paredes	3Otǁ
+Sport Clube União Torreense|S.C.U. Torreense	2Oǁ
+Sport Clube Valenciano|S.C. Valenciano	3Otǁ
 Sport Clube Verdun	3t
-Sport Clube Vianense|SC Vianense|Vianense	3Ot
-Sport Clube Vila Real|SC Vila Real|Vila Real	3Ot
-Sport Club Flamengo	3bt
-Sport Club Foot-Ball	3bt
-Sport-Club Freiburg|SC Freiburg|Freiburg	1O
-Sport Club Gararu	3bt
-Sport-Club Germania Hamburg|SC Germania Hamburg|Germania Hamburg	3Ot
-Sport Club Guaraí	3bt
-Sport Club Guarany	3bt
-Sport Club Internacional|S.C. Internacional	1bt
-Sport Club Jaraguá	3bt
+Sport Clube Vianense|SC Vianense|Vianense	3Otǁ
+Sport Clube Vilanovense	3ǁ
+Sport Clube Vilar do Pinheiro	3ǁ
+Sport Clube Vila Real|SC Vila Real|Vila Real	3Otǁ
+Sport Club Ferreira do Zêzere	3ǁ
+Sport Club Flamengo	3btǂ
+Sport Club Foot-Ball	3btǃ
+Sport-Club Freiburg|SC Freiburg|Freiburg	1Oǀ
+Sport Club Gararu	3btǂ
+Sport Club Gaúcho	3ǃ
+Sport-Club Germania Hamburg|SC Germania Hamburg|Germania Hamburg	3Otǀ
+Sport Club Guaraí	3btǂ
+Sport Club Guarany	3btǃ
+Sport Club Internacional|S.C. Internacional	1btǃ
+Sport Club Jaraguá	3btǃ
 Sport Club Juiz de Fora	3bt
 Sport Club Kriens|SC Kriens|Kriens	2Ot
 Sport Club Libertas Palermo	3OtĂ
 Sport Club Ligorna 1922	3OtĂ
-Sport Club Luso Brasileiro	3bt
+Sport Club Luso Brasileiro	3btǂ
 Sport Club Luzitano	3bt
 Sport Club Mackenzie	3bt
-Sport Club Maguari	3bt
+Sport Club Maguari	3btǂ
 Sport Club Maguary	3bt
-Sport Club Nacional	3bt
+Sport Club Nacional	3btǃ
 Sport Club Ouricuri	3bt
-Sport Club Penedense	3bt
-Sportclub Preußen 1906 e.V. Münster|SC Preußen Münster|Preußen Münster	2O
+Sport Club Penedense	3btǂ
+Sportclub Preußen 1906 e.V. Münster|SC Preußen Münster|Preußen Münster	2Oǀ
 Sport Club República	3bt
 Sportclub Rijssen	3t
 Sport Club Rio de Janeiro	3bt
-Sport Club Santa Cruz	3bt
-Sport Club São Paulo	3bt
+Sport Club Rio Grande	3ǃ
+Sport Club Santa Cruz	3btǂ
+Sport Club São Paulo	3btǃ
 Sport Club Sírio	3bt
 Sportclub Sofia	3Ot
 Sport Club Sorocabano	3bt
-Sport Club Tabira	3bt
+Sport Club Tabira	3btǂ
 Sport Club Tangará	3bt
+Sport Club Ulbra Ji-Paraná	3ǂ
 Sport Club Virtus	3Ă
 Sportclub Young Fellows Juventus|SC Young Fellows Juventus|Young Fellows Juventus	2Ot
-Sport Comércio e Salgueiros|S.C. Salgueiros	2Ot
+Sport Comércio e Salgueiros|S.C. Salgueiros	2Otǁ
 Sport Coopsol	3tĀ
 Rio Sport d'Anyama|Sport d'Anyama	3t
 Sport Dos de Mayo	3tĀ
@@ -1095,27 +1119,30 @@ Sportequipe	3M
 Sport Estrella	3tĀ
 Sport Extremadura CD	3ă
 Sport footbridge in Cieszyn	3o
-Sportfreunde 01 Dresden-Nord	3Ot
-Sportfreunde 05 Saarbrücken	3Ot
-SF Baumberg|Sportfreunde Baumberg	3Ot
-Sportfreunde Dorfmerkingen	3Ot
-Sportfreunde Eisbachtal|Eisbachtaler Sportfreunde	3Ot
-Sportfreunde Gladbeck	3Ot
-Sportfreunde Katernberg	3Ot
+Sportfreunde 01 Dresden-Nord	3Otǀ
+Sportfreunde 05 Saarbrücken	3Otǀ
+SF Baumberg|Sportfreunde Baumberg	3Otǀ
+Sportfreunde Dorfmerkingen	3Otǀ
+Sportfreunde Düren	3ǀ
+Sportfreunde Eisbachtal|Eisbachtaler Sportfreunde	3Otǀ
+Sportfreunde Gladbeck	3Otǀ
+Sportfreunde Katernberg	3Otǀ
 Sportfreunde Klausberg	3t
-Sportfreunde Köllerbach	3Ot
-Sportfreunde Lotte	2Ot
-Sportfreunde Oestrich-Iserlohn	3Ot
-Sportfreunde Seligenstadt	3Ot
-Sportfreunde Siegen	2Ot
-Sportfreunde Stuttgart	3Ot
-Sport Futebol Damaiense	3Ot
-Sportgemeinschaft Bornim e. V.|SG Bornim	3Ot
-Sportgemeinschaft Dynamo Dresden|Dynamo Dresden	1O
+Sportfreunde Köllerbach	3Otǀ
+Sportfreunde Lotte	2Otǀ
+Sportfreunde Oestrich-Iserlohn	3Otǀ
+Sportfreunde Schwäbisch Hall	3ǀ
+Sportfreunde Seligenstadt	3Otǀ
+Sportfreunde Siegen	2Otǀ
+Sportfreunde Stuttgart	3Otǀ
+Sport Futebol Damaiense	3Otǁ
+Sport Futebol Palmense	3ǁ
+Sportgemeinschaft Bornim e. V.|SG Bornim	3Otǀ
+Sportgemeinschaft Dynamo Dresden|Dynamo Dresden	1Oǀ
 Sporthallsbron	3o
 Sporth Clube Corinthians	3bt
 Sport Huamanga	3tĀ
-Sport Huambo e Benfica|S.H. Benfica	3Ot
+Sport Huambo e Benfica|S.H. Benfica	3Otǁ
 Club Social y Deportivo Sport Huancayo|Sport Huancayo	2tĀ
 Sport Huanta	3Ā
 Sportief Rotselaar	3Ot
@@ -1128,7 +1155,8 @@ Sporting Bengal United F.C.|Sporting Bengal United	3Otā
 Sporting Canamy	3t
 Sporting Central Academy	3t
 Sporting-Club	3t
-Sporting Club Bastiais|SC Bastia|Bastia	1O
+Sporting Club angérien	3ǀ
+Sporting Club Bastiais|SC Bastia|Bastia	1Oǀ
 Sporting Club Bengaluru	3t
 Sporting Club Casablanca	3t
 Sporting Club Cilu|SC Cilu|Cilu	3t
@@ -1137,60 +1165,73 @@ Sporting Club de Bruxelles	3Ot
 Sporting Club de Gagnoa	3t
 Sporting Club de Lutxana	3Otă
 Sporting Club d'Escaldes	3Ot
-Sporting Clube Campomaiorense|S.C. Campomaiorense	2Ot
+Sporting Clube Campomaiorense|S.C. Campomaiorense	2Otǁ
 Sporting Clube da Beira	3t
 Sporting Clube da Boa Vista	3t
 Sporting Clube da Brava	3t
-Sporting Clube da Covilhã|S.C. Covilhã	2Ot
-Sporting Clube da Mêda|SC Mêda|Mêda	3Ot
+Sporting Clube da Covilhã|S.C. Covilhã	2Otǁ
+Sporting Clube da Cruz	3ǁ
+Sporting Clube da Mêda|SC Mêda|Mêda	3Otǁ
 Sporting Clube da Praia	3t
+Sporting Clube de Arcozelo	3ǁ
 Sporting Clube de Bafatá	3t
 Sporting Clube de Benguela	3t
 Sporting Clube de Bissau	2t
-Sporting Clube de Braga|S.C. Braga	1Ot
-Sporting Clube de Braga B|S.C. Braga B	3Ot
-Sporting Clube de Bustelo|SC Bustelo|Bustelo	3Ot
-Sporting Clube de Coimbrões|S.C. Coimbrões	3Ot
-Sporting Clube de Esmoriz|S.C. Esmoriz	3Ot
-Sporting Clube de Espinho|S.C. Espinho	3Ot
+Sporting Clube de Braga|S.C. Braga	1Otǁ
+Sporting Clube de Braga B|S.C. Braga B	3Otǁ
+Sporting Clube de Bustelo|SC Bustelo|Bustelo	3Otǁ
+Sporting Clube de Casainhos	3ǁ
+Sporting Clube de Coimbrões|S.C. Coimbrões	3Otǁ
+Sporting Clube de Cumieira	3ǁ
+Sporting Clube de Esmoriz|S.C. Esmoriz	3Otǁ
+Sporting Clube de Espinho|S.C. Espinho	3Otǁ
+Sporting Clube de Fermentelos	3ǁ
 Sporting Clube de Goa	2t
-Sporting Clube de Lamego|SC Lamego	3Ot
+Sporting Clube de Guadalupe	3ǁ
+Sporting Clube de Lamego|SC Lamego	3Otǁ
 Sporting Clube de Luanda	3t
 Sporting Clube de Macau	3t
-Sporting Clube de Pombal|SC Pombal	3Ot
+Sporting Clube de Pombal|SC Pombal	3Otǁ
 Sporting Clube do Porto Novo|Sporting Clube de Porto Novo	3t
-Sporting Clube de Portugal|Sporting CP	1Ot
-Sporting Clube de Portugal B|Sporting CP B	2Ot
+Sporting Clube de Portugal|Sporting CP	1Otǁ
+Sporting Clube de Portugal B|Sporting CP B	2Otǁ
+Sporting Clube de Santa Maria da Feira	3ǁ
 Sporting Clube de São Tomé	3t
 Sporting Clube de Timor	3t
 Sporting Clube do Príncipe	3t
-Sporting Clube Farense|S.C. Farense	2O
+Sporting Clube Encarnacense	3ǁ
+Sporting Clube Farense|S.C. Farense	2Oǁ
 Sporting Clube Farim	3t
+Sporting Clube Ferreirense	3ǁ
 Sporting Club Eghezée	3Ot
-Sporting Clube Ideal|S.C. Ideal	3Ot
-Sporting Clube Lourinhanense	3Ot
-Sporting Clube Olhanense|S.C. Olhanense	2O
-Sporting Clube Olhanense 1912|SC Olhanense 1912|Olhanense 1912	3Ot
+Sporting Clube Ideal|S.C. Ideal	3Otǁ
+Sporting Clube Lourinhanense	3Otǁ
+Sporting Clube Olhanense|S.C. Olhanense	2Oǁ
+Sporting Clube Olhanense 1912|SC Olhanense 1912|Olhanense 1912	3Otǁ
 Sporting Clube Petróleos de Cabinda	3t
 Sporting Clube Petróleos do Bié	3t
-Sporting Clube Pinheiro de Loures|S.C. Pinheiro de Loures	3Ot
-Sporting Clube São João de Ver|SC São João de Ver|São João de Ver	3Ot
-Sporting Club Fivois|SC Fives|Fives	2Ot
-Sporting club hazebrouckois|SC Hazebrouck|Hazebrouck	3Ot
+Sporting Clube Pinheiro de Loures|S.C. Pinheiro de Loures	3Otǁ
+Sporting Clube Santacruzense	3ǁ
+Sporting Clube São João de Ver|SC São João de Ver|São João de Ver	3Otǁ
+Sporting Club Fivois|SC Fives|Fives	2Otǀ
+Sporting club hazebrouckois|SC Hazebrouck|Hazebrouck	3Otǀ
 Sporting Club Inkberrow F.C.|Sporting Club Inkberrow	3t
 Sporting Club Jacksonville	3t
 Sporting Club Jacksonville women	3t
+Sporting Club Le Rheu football	3ǀ
 Sporting Club Luxembourg	3Ot
-Association Sportive Lyon-Duchère|Sporting Club Lyon	3Ot
-Sporting Club Maccabi de Paris|Maccabi Paris	3Ot
+Association Sportive Lyon-Duchère|Sporting Club Lyon	3Otǀ
+Sporting Club Maccabi de Paris|Maccabi Paris	3Otǀ
 Sporting club Mecheria	3t
-Sporting Club Nimes	3Ot
+Sporting Club Nimes	3Otǀ
+Sporting Club Portes de l'Ain	3ǀ
 Sporting Club Thamesmead F.C.|Sporting Club Thamesmead	3Ot
 Sporting Colón	3t
 Futebol de Praia do Sporting Clube de Portugal|Sporting CP	3t
-Atletismo do Sporting Clube de Portugal|Sporting CP	3Ot
-Sporting C.P. Youth and Academy	3Ot
+Atletismo do Sporting Clube de Portugal|Sporting CP	3Otǁ
+Sporting C.P. Youth and Academy	3Otǁ
 Sporting Cultural Club Al-Oruba Zabid|Al-Oruba	3t
+Sporting da Madeira	3ǁ
 Sporting de Barranquilla	3tĀ
 Real Sporting de Gijón|Sporting de Gijón	1Oă
 Sporting de Gijón B	2Otă
@@ -1215,7 +1256,7 @@ Sporting Saint Mirren Football Club|Sporting Saint Mirren F.C.|Sporting Saint Mi
 Sporting Salé	3t
 Sporting San Miguelito	3t
 Sporting Tabaco	3tĀ
-Sporting Toulon Var	2Ot
+Sporting Toulon Var	2Otǀ
 FC Sporting Trestieni|Sporting Trestieni	3Ot
 Sporting Victoria	3Ā
 Sporting Villanueva Promesas	3Otă
@@ -1250,17 +1291,18 @@ Sportkring Sint-Niklaas	3Ot
 Sportland Arena	3E
 Sport Laulara e Benfica|SLB Laulara	3t
 Sport & Leisure Swifts F.C.|Sport & Leisure Swifts	3Ot
-Sport Lisboa e Benfica|S.L. Benfica	1O
-Sport Lisboa e Benfica B|S.L. Benfica B	2Ot
-Sport Lisboa e Elvas	3Ot
-Sport Lisboa e Fanhões|SL Fanhões	3Ot
-Sport Lisboa e Nelas|S.L. Nelas	3Ot
+Sport Lisboa e Benfica|S.L. Benfica	1Oǁ
+Sport Lisboa e Benfica B|S.L. Benfica B	2Otǁ
+Sport Lisboa e Elvas	3Otǁ
+Sport Lisboa e Évora	3ǁ
+Sport Lisboa e Fanhões|SL Fanhões	3Otǁ
+Sport Lisboa e Nelas|S.L. Nelas	3Otǁ
 Club Deportivo Sport Loreto|Sport Loreto	3tĀ
 Sport Luanda e Benfica|S.L. Benfica	2t
 Sport Lubango e Benfica|S.L. Benfica	3t
 Sportlust '46	3t
 Sport Macúti e Benfica	3t
-Sport Marítimo Murtoense	3Ot
+Sport Marítimo Murtoense	3Otǁ
 Sportmaster	3M
 Sportmuseum Leipzig	3Bu
 Sportmuseum Schweiz	3Bu
@@ -1278,14 +1320,17 @@ Sport Pilsen Callao	3tĀ
 Sportplatz at Rothenbaum	3E
 Sportplatz Rheinau	3E
 Sport Progreso	3tĀ
+Sport Progresso	3ǁ
 Sport Quelimane e Benfica	3t
-Sport Real Futebol Clube|Canaã Futebol Clube	3bt
+Sport Real Futebol Clube|Canaã Futebol Clube	3btǂ
+Sportring BV 1897 Erfurt	3ǀ
 Club Sport Rosario|Sport Rosario	3tĀ
 Sports Museum|Sports	3Bu
 Sport Sáenz Peña	3tĀ
 Sport Saint Petersburg	3t
 Club Sport Alianza Atlético de Sullana|Sports Association Club Alianza Atlético de Sullana	2tĀ
 Sports Association of Kozah Drivers	3t
+Sports athlétiques mamertins	3ǀ
 Sports Car Museum Lány	3u
 SportScheck	3M
 Sports Club Tenerife Fans	3ă
@@ -1298,24 +1343,26 @@ Sports Museum, Dorog	3u
 Sports museum of Aruba	3u
 Sports Odisha	3t
 Sportsplatz Rheinwiese	3E
+Sports réunis dellois	3ǀ
 Sportstadion Gratkorn	3E
 FC Sportul Studențesc București|Sportul Studențesc București	2Ot
-Sport- und Schwimmverein Jahn 2000 Regensburg|SSV Jahn Regensburg	2Ot
-Sport União Sintrense|SU Sintrense	3Ot
-Sportverein 1916 Sandhausen|SV Sandhausen	2O
+Sport- und Schwimmverein Jahn 2000 Regensburg|SSV Jahn Regensburg	2Otǀ
+Sport União Belenense	3ǁ
+Sport União Sintrense|SU Sintrense	3Otǁ
+Sportverein 1916 Sandhausen|SV Sandhausen	2Oǀ
 Sportverein Austria Salzburg|SV Austria Salzburg	1O
-Sportverein Babelsberg 1903|SV Babelsberg 03	2Ot
-Sportverein Darmstadt 98|SV Darmstadt 98	1Ot
+Sportverein Babelsberg 1903|SV Babelsberg 03	2Otǀ
+Sportverein Darmstadt 98|SV Darmstadt 98	1Otǀ
 Sportverein Mattersburg|SV Mattersburg	2O
 Sportverein Memel	3Ot
-Sportverein Stuttgarter Kickers|Stuttgarter Kickers	2O
-Sportverein Wehen Wiesbaden|SV Wehen Wiesbaden	2O
+Sportverein Stuttgarter Kickers|Stuttgarter Kickers	2Oǀ
+Sportverein Wehen Wiesbaden|SV Wehen Wiesbaden	2Oǀ
 Sport Vereniging Arsenal|S.V. Arsenal	3t
 Sport Vereniging Boma Star|Boma Star	3t
 Sport Vereniging Boskamp|SV Boskamp	3t
 Sport Vereniging Botopasi|S.V. Botopasi	3t
 Sport Vereniging Brazil Juniors|SV Brazil Juniors	3bt
-Sport Vereniging Britannia|SV Britannia	3Ot
+Sport Vereniging Britannia|SV Britannia	3Otǁ
 Sport Vereniging Caiquetio|SV Caiquetio	3t
 Sport Vereniging Dakota|SV Dakota	3t
 Sport Vereniging Deportivo Nacional|SV Deportivo Nacional	3t
@@ -1325,7 +1372,7 @@ Sport Vereniging Independiente Caravel|SV Independiente Caravel	3t
 Sport Vereniging Jai Hanuman|SV Jai Hanuman	3t
 Sport Vereniging Jong Aruba|SV Jong Aruba	3t
 Sport Vereniging Jong Rambaan|S.V. Jong Rambaan	3t
-Sport Vereniging La Fama|SV La Fama	3Ot
+Sport Vereniging La Fama|SV La Fama	3Otǁ
 Sport Vereniging Langbroek	3t
 Sport Vereniging Leo Victor|SV Leo Victor	3t
 Sport Vereniging Notch|S.V. Notch	3t
@@ -1337,10 +1384,11 @@ Sport Vereniging Sportboys|SV Sportboys	3t
 Sport Vereniging Transvaal|S.V. Transvaal	2t
 Sport Vereniging Trupial|SV Trupial	3t
 Sport Vereniging Tuna|S.V. Tuna	3t
-Sport Vereniging Vespo|Vespo	3Ot
-Sport Vereniging Vitesse|SV Vitesse	3Ot
+Sport Vereniging Vespo|Vespo	3Otǁ
+Sport Vereniging Vitesse|SV Vitesse	3Otǁ
 Sportvereniging Zwaluwen Den Hoorn	3t
 Sport Victoria	3tĀ
+Sport Viseu e Benfica	3ǁ
 Sporty FC|Sporty	3t
 Sportzentrum Fischl	3E
 Sporveismuseet Vognhall 5	3Bu
@@ -1557,46 +1605,53 @@ USS Spuyten Duyvil|Spuyten Duyvil	3N
 Spuyten Duyvil	3cnƇƫ
 Spuyten Duyvil Creek	3r
 Spuž	3ce
-SpVg Aurich	3Ot
-SpVg Bönen	3Ot
-SpVgg 03 Neu-Isenburg	3Ot
-SpVgg 05 Oberrad	3Ot
-SpVgg 07 Elversberg Saar|SV Elversberg	2O
-SpVgg 1899 Leipzig	3Ot
-SpVgg Aidlingen	3Ot
-SpVgg Ansbach	3Ot
+SpVg Aurich	3Otǀ
+SpVg Bönen	3Otǀ
+SpVg Brakel	3ǀ
+SpVgg 03 Neu-Isenburg	3Otǀ
+SpVgg 05 Oberrad	3Otǀ
+SpVgg 07 Elversberg Saar|SV Elversberg	2Oǀ
+SpVgg 1897 Hannover	3ǀ
+SpVgg 1899 Leipzig	3Otǀ
+SpVgg Aidlingen	3Otǀ
+SpVgg Ansbach	3Otǀ
 SpVgg ASCO Königsberg	3t
-SpVgg Au/Iller	3Ot
-SpVgg Bad Homburg	3Ot
-SpVgg Bayern Hof	3Ot
-SpVgg Bayreuth	2Ot
-Beckumer Spielvereinigung|SpVgg Beckum	3Ot
-SpVgg Bendorf	3Ot
-SpVgg Blau-Weiß 1890 Berlin	2Ot
-SpVgg Cannstatt	3Ot
-SpVgg Edenkoben	3Ot
-SpVgg EGC Wirges	3Ot
-SpVgg Emsdetten 05	3Ot
-SpVgg Erkenschwick	3Ot
-SpVgg Greuther Fürth II	3Ot
-SpVgg Grün-Weiss Deggendorf	3Ot
-SpVgg Hankofen-Hailing	3Ot
-SpVgg Helios München	3Ot
-SpVgg Hellas-Nordwest 04	3Ot
-SpVgg Jahn Forchheim	3Ot
-SpVgg Kaufbeuren	3Ot
-SpVgg Landshut	3Ot
-SpVgg Lindau	3Ot
-SpVgg Ludwigsburg	3Ot
-SpVgg Neckarelz	3Ot
-SpVgg Plattling	3Ot
-SpVgg Ruhmannsfelden	3Ot
-SpVgg Schupo Liegnitz	3Ot
-SpVgg Selbitz	3Ot
-SpVgg Stegaurach	3Ot
+SpVgg Au/Iller	3Otǀ
+SpVgg Bad Homburg	3Otǀ
+SpVgg Bad Pyrmont	3ǀ
+SpVgg Bayern Hof	3Otǀ
+SpVgg Bayreuth	2Otǀ
+Beckumer Spielvereinigung|SpVgg Beckum	3Otǀ
+SpVgg Bendorf	3Otǀ
+SpVgg Blau-Weiß 1890 Berlin	2Otǀ
+SpVgg Cannstatt	3Otǀ
+SpVgg Edenkoben	3Otǀ
+SpVgg EGC Wirges	3Otǀ
+SpVgg Emsdetten 05	3Otǀ
+SpVgg Erkenschwick	3Otǀ
+SpVgg Greuther Fürth II	3Otǀ
+SpVgg Grün-Weiss Deggendorf	3Otǀ
+SpVgg Hankofen-Hailing	3Otǀ
+SpVgg Helios München	3Otǀ
+SpVgg Hellas-Nordwest 04	3Otǀ
+SpVgg Jahn Forchheim	3Otǀ
+SpVgg Kaufbeuren	3Otǀ
+SpVgg Landshut	3Otǀ
+SpVgg Lindau	3Otǀ
+SpVgg Ludwigsburg	3Otǀ
+SpVgg Neckarelz	3Otǀ
+SpVgg Plattling	3Otǀ
+SpVgg Potsdam	3ǀ
+SpVgg Ruhmannsfelden	3Otǀ
+SpVgg Schupo Liegnitz	3Otǀ
+SpVgg Selbitz	3Otǀ
+SpVgg Stegaurach	3Otǀ
+SpVgg Sülz 07	3ǀ
 SpVgg Unterhaching II	3t
-SpVgg Vohenstrauß	3Ot
-SpVgg Weiden 2010|SpVgg Weiden	3Ot
+SpVgg Vohenstrauß	3Otǀ
+SpVgg Weiden 2010|SpVgg Weiden	3Otǀ
+SpVg. Porz	3ǀ
+Spvg Wesseling-Urfeld	3ǀ
 SP Villafranca	3Otă
 SPX Tower	3ABT
 Spycker	3ceĮ

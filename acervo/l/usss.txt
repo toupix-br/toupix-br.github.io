@@ -427,8 +427,8 @@ USS Stansbury|Stansbury	3N
 USS Stanton|Stanton	3N
 USS Starboard Unit|Starboard Unit	3N
 USS Stark|Stark	3N
-USS Stark County|Stark County	3BNu
 USS LST-1134|USS Stark County|LST-1134|Stark County	3N
+USS Stark County|Stark County	3BNu
 USS Starlight|Starlight	3N
 USS Starr|Starr	3N
 USS St. Augustine|St. Augustine	3N
@@ -453,8 +453,8 @@ USS LST-1138|USS Steuben County|LST-1138|Steuben County	3N
 USS Stevens	3N
 USS Stevenson|Stevenson	3N
 USS Stewart|Stewart	2BNu
-USS St. Francis River|USS St. Francis|St. Francis River	3N
 USS St. Francis|St. Francis	3N
+USS St. Francis River|USS St. Francis|St. Francis River	3N
 USS St. George|St. George	3N
 USS Stickell|Stickell	3N
 USS Stickleback|Stickleback	3N

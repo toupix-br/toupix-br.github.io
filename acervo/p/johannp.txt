@@ -7,15 +7,15 @@ Jóhann Páll Árnason	3ě
 Johann Palsa|Jan Palsa	3m
 Johann Pankraz Kober	3p
 Johann Papius|Johann Pape	3f
-Johann Parler der Jüngere|Johann Parler	3rs
-Johann Parler der Ältere|Johann Parler the Elder	3rs
+Johann Parler der Jüngere|Johann Parler	3rsǼ
+Johann Parler der Ältere|Johann Parler the Elder	3rsǼ
 Johann Parmi	3a
 Johann Parum Schultze	3W
 Johann Pasquich|Ivan Paskvić	3ct
 Johann Passler	3E
 Johann Patat	3hm
 Johann Paterer	3s
-Johann Paul	1EF
+Johann Paul	1EFǪ
 Johann Paul Arnold	1cy
 Johann Paul Auer	3p
 Johann Paul Carl von Moll	3cy
@@ -26,10 +26,10 @@ Johann Paul Ebner von Eschenbach	3c
 Johann Paul Hebenstreit	3f
 Johann Paul Heumann	3r
 Johann Pauli	3r
-Paul Kaiser|Johann Paul Kaiser	2EFWa
+Paul Kaiser|Johann Paul Kaiser	2EFWaǣǵ
 Johann Paul Kaltenbaeck	3W
 Johann Paul Karplus	3Ĕ
-Johann Paul Kremer|Johann Kremer	3cyĔ
+Johann Paul Kremer|Johann Kremer	3cyĔǽ
 Johann Paul Kunzen	3m
 Johann Paul Loschy	3r
 Johann Paul Lüdden	3p
@@ -58,7 +58,7 @@ Johann Peisker	3ě
 Johann Pendl	3s
 Johann Perger	3s
 Johann Pernet	3c
-Johann Peter	1W
+Johann Peter	1Wǵ
 Johann Peter Abesch	3p
 Johann Peter Alexander Wagner	3rs
 Johann Peter Apollonius Weltrich|Johann Apollonius Peter Weltrich	3c
@@ -70,7 +70,7 @@ Johann Peter Carl Luck	3W
 Johann Peter Cavallo	3mĨ
 Johann Peter Cremer	3r
 Johann Peter Eberhard	3ctyĔ
-Johann Peter Eckermann	2Wf
+Johann Peter Eckermann	2Wfǵ
 Johann Peter Engelhard	3p
 Johann Peter Engstler	3p
 Johann Peter Ernst Rohrer	3r
@@ -92,7 +92,7 @@ Johann Peter Gustav Lejeune Dirichlet	1ct
 Johann Peter Guzinger	3m
 Johann Peter Hasenclever	3p
 Johann Peter Haseney	3W
-Johann Peter Hebel	2W
+Johann Peter Hebel	2Wǵ
 Johann Peter Heel	3s
 Johann Peter Herrlein	3p
 Johann Peter Heuschkel	3mĨ
@@ -108,7 +108,7 @@ Johann Peter Kirsch	3cě
 Johann Peter Kohl	3W
 Peter Krafft|Johann Peter Krafft	3p
 Johann Peter Lamy	3p
-Johann Peter Lotichius	3WĔě
+Johann Peter Lotichius	3WĔěǵ
 Johann Peter Lüth	3r
 Johann Peter Lyser	3Wamp
 Johann Peter Maria Cerroni|Jan Petr Cerroni	3ě
@@ -209,7 +209,7 @@ Johann Philipp Mattlener	3r
 Johann Philipp Mayer	3f
 Johann Philipp Mihm	3s
 Johann Philipp Murray	1fě
-Johann Philipp Neumann	3Wcm
+Johann Philipp Neumann	3Wcmǵ
 Johann Friedrich Nonne|Johann Philipp Nonne	3cyĔ
 Johann Philipp Odelem	3Wf
 Johann Philipp Ostertag	3Wct
@@ -278,7 +278,7 @@ Promberger, Johann d. J.|Johann Promberger den yngre	3mĨ
 Johann Promintzer	3EF
 Johann P. Tammen	3Wam
 Johann P. Theodor Nehrlich	3mĨ
-Johann Puch	3cĞ
+Johann Puch	3cĞǽ
 Johann Püllenberg	3f
 Johann Pungg	3E
 Johann Punz	3E

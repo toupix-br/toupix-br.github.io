@@ -25,7 +25,7 @@ Johann Balthasar Lorey	3cĔ
 Balthasar Neumann|Johann Balthasar Neumann	2pr
 Johann Balthasar Reimann	3m
 Johann Balthasar Riepp|Balthasar Riepp	3p
-Johann Balthasar Schupp	3Wě
+Johann Balthasar Schupp	3Wěǵ
 Johann Balthasar von Antesperg	3W
 Johann Balthasar Wernher	3ctě
 Johann Bämler	3p
@@ -126,7 +126,7 @@ Johann Baptist Klerr	3hm
 Johann Baptist Kral	3s
 Johann Baptist Krall	3hm
 Johann Baptist Kraus	3ě
-Johann Baptist Krebs	3OWm
+Johann Baptist Krebs	3OWmǵ
 Johann Baptist Kuhn	3p
 Johann Baptist Laule	3p
 Johann Baptist Lechner	3crt
@@ -201,10 +201,10 @@ Johann Baptist Tuttine	3p
 Johann Baptist Ullersperger	3Ĕ
 Johann Baptist Vanhal	22mĨ
 Johann Baptist Vogl	3W
-Johann Baptist von Alxinger	3W
+Johann Baptist von Alxinger	3Wǵ
 Johann von Paccassi|Johann Baptist von Pacassi	3cprt
 Johann Baptist von Pfeilschifter	3Wf
-Jean Baptista von Schweitzer|Johann Baptist von Schweitzer	3W
+Jean Baptista von Schweitzer|Johann Baptist von Schweitzer	3Wǵ
 Johann Baptist von Waldstätten	3ĝ
 Johann Baptist Zahlhas|Johann Baptist von Zahlhaas	3Wam
 Johann Baptist Walpoth	3s
@@ -250,20 +250,20 @@ Johann Baumann	3p
 Johann Baumgart	3Wm
 Johann Baumgartner	3m
 Johann Bauschinger	3ct
-Johann Bayer	2Wcf
+Johann Bayer	2Wcfǵ
 Johann Heinrich Beck|Johann Beck	3hmp
 Johann Beck	3WaĔ
 Johann Becker	1cky
 Johann Beckmann	2cfpyě
 Johann Bednar	3a
-Johann Beer	3Wm
+Johann Beer	3Wmǵ
 Johann Behm	3W
 Johann Gerhard Behrens|Johann Behrens	3c
 Johann Behrens	3ě
 Johann Beimler	3d
 Johann Below	3Ĕ
-Johann Belz	3s
 Johannes Belz|Johann Belz	3s
+Johann Belz	3s
 Johann Belzer	3r
 Johann Adam Benckiser|Johann Benckiser	3cĞ
 Johann Benedict	3ct
@@ -288,7 +288,7 @@ Johann Benjamin Michaelis	3W
 Johann Benz	3ct
 Johann Berckmann	3W
 Johann Berg	1r
-Johann Berger	2EFXmpĝ
+Johann Berger	2EFXmpĝǣ
 Jóhann Berg Guðmundsson	2EF
 Johannes Bering|Johann Bering	3cft
 Johann Beringer	3cfyĔ
@@ -319,7 +319,7 @@ Johann Bernhard Schwarzeburger	3s
 Johann Bernhard Siemerding	3p
 Johann Bernhard Spatz	3r
 Johann Bernhard Staudt	3m
-Johann Bernhard Vermehren	3Wf
+Johann Bernhard Vermehren	3Wfǵ
 Johann Bernhard Wiedeburg	3cft
 Johann Bernhard Wilbrand	3cfyĔ
 Johann Bernhard Wilhelm Lindenberg	3cy
@@ -328,7 +328,7 @@ Johann Bernoulli	1ctĔ
 Johann Berthelsen	3p
 Johann Berthold von Höffer	3m
 Johann Bertolini	3r
-Johann Besser	3Wě
+Johann Besser	3Wěǵ
 Johann Bessler	3c
 Johann Betichius	3Wm
 Johann Beyer	3Wc
@@ -352,7 +352,7 @@ Johann Blieberger	3c
 Johann Bliesener	3m
 Johann Blum	3s
 Johann Blumhardt	3W
-Johann Bocatius	3Wě
+Johann Bocatius	3Wěǵ
 Johann Bock	3f
 Jan. Boeckhorst|Johann Bockhorst	3p
 Johann Bohadsch	3cyĔ

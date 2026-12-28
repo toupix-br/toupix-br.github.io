@@ -1,6 +1,6 @@
+Mount Neva|Neva	3m
 Rio Neva|Neva	1r
 Neva	3N
-Mount Neva|Neva	3m
 USS Nevada|Nevada	2N
 Universidade de Nevada|University of Nevada, Reno|Nevada	2U
 Nevada City	3cnƇƓ
@@ -75,7 +75,7 @@ Nevernes Church|Nevernes	3Bg
 Nevers Cathedral|Nevers	2Bg
 Nevers	3ceĮ
 Neversdorfer See	3L
-Nevers Football	3Ot
+Nevers Football	3Otǀ
 Neversink River|Neversink	3r
 Neversink Reservoir	3L
 Nevers railway bridge|Nevers railway	3Bo
@@ -83,7 +83,7 @@ Never Surrender High-Top	3M
 Neves|Nevis	1ceŭ
 FC Neves|Neves	3t
 Rio Neves|Neves	3R
-Neves Futebol Clube|Neves FC|Neves	3Ot
+Neves Futebol Clube|Neves FC|Neves	3Otǁ
 Praia das Neves|Neves	3p
 Nevesel	3r
 Nevesinje	3ceč
@@ -122,7 +122,9 @@ Pico da Nevosa|Nevosa	3m
 Nevoy	3ceĮ
 Nevşehir Museum|Nevşehir	3Bu
 Nevşehir Castle|Nevşehir	3k
+Nevşehir Belediyespor	3ǁ
 Nevşehir Hacı Bektaş Veli University|Nevşehir Hacı Bektaş Veli	3U
+Nevşehirspor	3ǁ
 Nevskiye Nunataks	3m
 Nevskoye Lake|Nevskoye	3L
 Nevsky 14 - School building	3u

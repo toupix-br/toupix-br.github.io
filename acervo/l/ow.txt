@@ -12,9 +12,9 @@ Owaraha	3i
 Owari Bridge|Owari	3Bo
 Owari Fuji	3m
 Owariki	3i
-Owasco Lake|Owasco	3L
-USS Owasco|Owasco	3N
 USCGC Owasco|Owasco	3N
+USS Owasco|Owasco	3N
+Owasco Lake|Owasco	3L
 Owasco Inlet	3r
 Owase	3acń
 Owasso	3cnƇ
@@ -22,10 +22,10 @@ Owatonna	3cnƇ
 Owczarnia	3ceŬ
 Owcze Turniczki	3m
 Owego	3cnƇƫ
+USS Owen|Owen	3N
 Mount Owen|Owen	2m
 Owen Falls|Owen	3BC
 Owen Peak|Owen	3m
-USS Owen|Owen	3N
 Owen Island|Owen	2i
 Owen River|Owen	3r
 HMS Owen|Owen	3N
@@ -78,5 +78,5 @@ Owston Ferry Castle|Owston Ferry	3Bk
 Owston Ferry	3ceİ
 Owu-Isin	3cfš
 Owu Waterfalls	3BC
-Owyhee River|Owyhee	3r
 Deserto de Owyhee|Owyhee Desert|Owyhee	3d
+Owyhee River|Owyhee	3r

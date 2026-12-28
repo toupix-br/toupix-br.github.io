@@ -233,7 +233,7 @@ Kehlbach	3r
 Kehlburg castle|Kehlburg	3Bk
 FC Kehlen|Kehlen	3Ot
 Kehlen	3ce
-Kehler FV	3Ot
+Kehler FV	3Otǀ
 Kehlstein	3m
 Kehra	3ceĩ
 Kehräsaari Bridge|Kehräsaari	3o
@@ -306,10 +306,10 @@ Keisuke Kinoshita Memorial Museum|Keisuke Kinoshita Memorial	3Bu
 Keïta	3cfŠ
 Lake Keitele|Keitele	2L
 Keitele	3ceĭ
+USS Keith|Keith	3N
 HMS Keith|Keith	3N
 Mount Keith|Keith	3m
 Keith F.C.|Keith	3Otā
-USS Keith|Keith	3N
 Keith	3ceċİ
 Keith-Albee-Orpheum	3M
 Keith and Dufftown Railway	3Bu
@@ -575,7 +575,7 @@ Kemaliye	3acƃ
 Kemal Kaynaş Stadyumu|Kemal Kaynas Stadyum	3E
 Kemalpaşa	3acƃ
 Kemalpaşa Osmaniye Bridge|Kemalpaşa Osmaniye	3Bo
-Kemalpaşaspor	3t
+Kemalpaşaspor	3tǁ
 Kemal Sunal Museum|Kemal Sunal	3u
 Kemaman River|Kemaman	3r
 Kemang	3acļ
@@ -612,7 +612,8 @@ Kemerhisar	3acƃ
 Ķemeri National Park|Ķemeri	2BP
 Kemerovo Oblast Museum of Fine Arts	3u
 Kemerovo State Medical University|Kemerovo State Medical	3U
-Kemer Tekirovaspor	3t
+Kemerspor	3ǁ
+Kemer Tekirovaspor	3tǁ
 Kemet	3N
 Kemeten	3ceĊ
 Kemeys Inferior Mound & Bailey Castle|Kemeys Inferior Mound & Bailey	3k
@@ -684,7 +685,7 @@ Kempston	3ceİ
 Kempston Hardwick	3ceİ
 Kempt Lake|Kempt	3L
 Kempt	3r
-FC Kempten|Kempten	3Ot
+FC Kempten|Kempten	3Otǀ
 Kempten Museum|Kempten	3u
 Kempten (Allgäu)	3ceĤ
 Kempten University of Applied Sciences	3U
@@ -756,8 +757,8 @@ Kendi Island|Kendi	3i
 Kendlspitze|Vordere Kendlspitze	3m
 Ken Domon Museum of Photography	3Bu
 Kendrāparha	3acĿ
-Mount Kendrick|Kendrick	3m
 USS Kendrick|Kendrick	3N
+Mount Kendrick|Kendrick	3m
 Kendrick Peak|Kendrick	3m
 Kenduadīh	3acĿ
 Kenduskeag	3cnƇ
@@ -806,20 +807,20 @@ Kenna	3i
 Kennaway Lake|Kennaway	3L
 USS Kennebago|Kennebago	3N
 Kennebago Divide	3m
-Rio Kennebec|Kennebec River|Kennebec	2r
 USS Kennebec|Kennebec	3N
+Rio Kennebec|Kennebec River|Kennebec	2r
 Kennebec	3Ƈ
 Kennebecasis Island|Kennebecasis	3i
 Kennebunk River|Kennebunk	3r
 Kennebunk	3cnƇ
 Kennebunkport	3cnƇ
 Kennedale	3cnƇƲ
+USS Kennedy|Kennedy	3N
 Mount Kennedy|Kennedy	2m
 Kennedy Island|Kennedy	3i
 Kennedy Bridge|Kennedy	3Bo
 Lago Kennedy|Kennedy Lake|Kennedy	3L
 Kennedy Peak|Kennedy	3m
-USS Kennedy|Kennedy	3N
 Kennedy River|Kennedy	3r
 Kennedy Falls|Kennedy	3C
 Kennedy	3cnƇƓ
@@ -886,8 +887,8 @@ Kenscoff	3c
 Kensett	3cnƇƑ
 Kensha	3r
 Kensico Reservoir	3L
-Palácio de Kensington|Kensington Palace|Kensington	1u
 USS Kensington|Kensington	3N
+Palácio de Kensington|Kensington Palace|Kensington	1u
 SS Kensington|Kensington	3N
 Kensington	1cenĖİƇƓƕơƫ
 Kensington Park	3cnƇƖ
@@ -939,9 +940,9 @@ Kent State University at Salem	3U
 Kent State University at Stark	3U
 Kentstown	3ceĽ
 SS Kentuckian|Kentuckian	3N
+USS Kentucky|Kentucky	3N
 Universidade de Kentucky|University of Kentucky|Kentucky	2U
 Rio Kentucky|Kentucky River|Kentucky	2r
-USS Kentucky|Kentucky	3N
 Kentucky Lake|Kentucky	3L
 Kentucky	3N
 Kentucky Christian University|Kentucky Christian	3U
@@ -1021,8 +1022,10 @@ Kepaluškalnis	3m
 Kepanjen	3acļ
 KEPCO Building	3ABT
 Kepez	3acƃ
-Mount Kephart|Kephart	3m
+Kepez Belediyespor	3ǁ
+Kepezspor	3ǁ
 USS Kephart|Kephart	3N
+Mount Kephart|Kephart	3m
 Kepi	3acļ
 Kępice	3ceŬ
 Kępie Żaleszańskie	3ceŬ
@@ -1287,9 +1290,9 @@ USS Kermit Roosevelt|Kermit Roosevelt	3N
 Mount Kermode|Kermode	3m
 USS Kermoor|Kermoor	3N
 Kermylky	3r
+USS Kern|Kern	3N
 Kern River|Kern	3r
 Kern Peak|Kern	3m
-USS Kern|Kern	3N
 Kernaalanjärvi	3L
 Kernas	3r
 Kernavė	1Bk
@@ -1346,8 +1349,8 @@ Kerse Castle|Kerse	3Bk
 Nunatak Kerseblept|Kerseblept Nunatak	3m
 Kersey	3cnƇƔ
 Kershal	3r
-Mount Kershaw|Kershaw	3m
 USS Kershaw|Kershaw	3N
+Mount Kershaw|Kershaw	3m
 Kershaw	3cnƇư
 Kershaw Peaks	3m
 Kershope Burn	3r
@@ -1393,6 +1396,7 @@ Kesamben	3acļ
 Keşan	3acƃ
 Kesang River|Kesang	3r
 Kesänki	3m
+Keşanspor	3ǁ
 Keşap	3acƃ
 Kẻ Sặt	3acƋ
 Kesavadasapuram	3U
@@ -1423,6 +1427,7 @@ Keskijärvi	3L
 Keskikoski Bridge|Keskikoski	3Bo
 Keskin	3acƃ
 Keskinenjärvi	3L
+Keskinspor	3ǁ
 KESK Leopoldsburg	3Ot
 Keskmäne Suujärv	3L
 Keskmine Vaika	3i
@@ -1457,6 +1462,7 @@ Kessler Tower	3T
 Kessock Bridge|Kessock	3Bo
 Kestanty	3r
 Kestel	3acƃ
+Kestel Belediyespor	3ǁ
 Kesteren	3ceţ
 Kester Peaks	3m
 Kestilä Church|Kestilä	3g
@@ -1656,8 +1662,8 @@ Key Tower	2ABT
 Key Vaca|Vaca Key	3i
 Keyva Waterfall	3C
 Key Vista	3cnƇƖ
-Key West	3iƇ
 USS Key West|Key West	2N
+Key West	3iƇ
 Key West Shipwreck Museum|Key West Shipwreck	3Bu
 Keyworth	3ceİ
 Keyzes	3r

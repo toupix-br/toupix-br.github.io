@@ -39,7 +39,7 @@ Mieczysław Bogucki	3cy
 Mieczysław Bojeś	3p
 Mieczysław Boruta-Spiechowicz	3ĝ
 Mieczysław Bram	3a
-Mieczysław Braun	3W
+Mieczysław Braun	3Wǵ
 Mieczysław Bręczewski	3Eī
 Mieczysław Broniewski	3c
 Mieczysław Broniszewski	3CEF
@@ -106,7 +106,7 @@ Mieczysław Grudzień	3ĝ
 Mieczysław Grydzewski	3ě
 Mieczysław Gryza	3s
 Mieczysław Guranowski	3W
-Mieczysław Gwalbert Pawlikowski	3W
+Mieczysław Gwalbert Pawlikowski	3Wǵ
 Mieczysław Haiman	3Wě
 Mieczysław Haspel	3Eī
 Mieczysław Hertz	3Wě
@@ -124,7 +124,7 @@ Mieczyslaw Jaronski	3m
 Mieczysław Jarosławski	3W
 Mieczysław Jaskierski	3E
 Mieczysław Jasnowski	3cy
-Mieczysław Jastrun	3W
+Mieczysław Jastrun	3Wǵ
 Mieczysław Jerzy Adamczyk	3ě
 Mieczysław Jerzy Gamski	3Ĕ
 Mieczysław Jeżewski	3c
@@ -198,7 +198,7 @@ Mieczyslaw Majewski	3p
 Mieczysław Smorawiński|Mieczysław Makary Smorawiński	3ĝ
 Mieczysław Mąkosza	3c
 Mieczysław Makowski	32mĨ
-Mieczysław Maliński	3W
+Mieczysław Maliński	3Wǵ
 Mieczysław Massier	3EU
 Mieczysław Mastyło	3ct
 Mieczysław Maziarz	3Ĕ
@@ -231,7 +231,7 @@ Mieczysław Obiedziński	3ĝ
 Mieczysław Olesiak	3EF
 Mieczysław Olszewski	3p
 Mieczysław Omyła	3ft
-Mieczysław Opałek	3Wě
+Mieczysław Opałek	3Wěǵ
 Mieczysław Orski	3W
 Mieczysław Oxner	3cy
 Mieczysław Ożóg	3EF
@@ -261,7 +261,7 @@ Mieczysław Raba	3E
 Mieczysław Rakowski	2Wě
 Mieczyslaw Reyzner	3p
 Mieczysław Róg-Świostek	3ě
-Mieczysław Romanowski	3W
+Mieczysław Romanowski	3Wǵ
 Mieczysław Ruszkowski	3s
 Mieczysław Rutyna	3Eī
 Mieczysław Ryba	3ě
@@ -279,12 +279,12 @@ Mieczysław Sikora	3EF
 Mieczysław Skotnicki	3W
 Mieczysław Słaby	3Ĕ
 Mieczysław Słowakiewicz	3E
-Mieczysław Smolarski	3W
+Mieczysław Smolarski	3Wǵ
 Mieczysław Sobczak	3EN
 Mieczysław Sokołowski	3ě
 Mieczysław Sołtys	3hm
 Mieczysław Sroka	3d
-Mieczysław Srokowski	3W
+Mieczysław Srokowski	3Wǵ
 Mieczysław Stachiewicz	3r
 Mieczysław Stachowiak	3cy
 Mieczysław Stadler	3r
@@ -301,7 +301,7 @@ Mieczysław Święcicki	3am
 Mieczysław Świerz	3E
 Mieczysław Szadkowski	3s
 Mieczysław Szaleski	3m
-Mieczysław Szargan	3Wa
+Mieczysław Szargan	3Waǵ
 Mieczysław Szawleski	3ě
 Mieczysław Szczuka|Mieczyslaw Szcuka	3ps
 Mieczysław Szczepański	3E
@@ -372,7 +372,9 @@ Mieczysław Zudar	3Om
 Mieczysław Zygmunt Wiśniewski	3CEFg
 Mieczysław Żywczyński	3ě
 Mie d'Aghonne	3W
+Mieder	3ǿ
 Miedżek Czaryjew	3d
+Miedziński	3Ȅ
 Mie Elen Rakstad	3E
 Mie Haginaka	3c
 Mie Hama	2a
@@ -386,7 +388,7 @@ Mie Itō	3ae
 Miejer Ajzienštat	3s
 Mieka Pauley	3m
 Mie Kataoka	3a
-Mie Kawashima	3a
+Mie Kawashima	3aǲ
 Miek Dorrestein	3WĴ
 Mieke	3m
 Mieke Amalia	3a
@@ -452,6 +454,7 @@ Miekichi Suzuki	3WĴ
 Mie Kimura	3a
 Mie Kitahara	3a
 Miek Janssen	3Wp
+Mieko	3Ȉ
 Mieko Aoyama	3a
 Mieko Arima	3W
 Mie Kobayashi	3am
@@ -467,9 +470,9 @@ Mieko Hoshino	3a
 Mieko Ishikawa	3m
 Mieko Kako	3m
 Mieko Kamiya	3WfĔě
-Mieko Kanai	3W
+Mieko Kanai	3Wǵ
 Mieko Kato	3E
-Mieko Kawakami	2Wm
+Mieko Kawakami	2Wmǵ
 Mieko Kawamichi	3cly
 Mieko Kenjō	3W
 Mieko Kondō	3a
@@ -516,18 +519,24 @@ Miel Anjel Elustondo	3W
 Miela Reina	3p
 Miela Sowah	3EK
 Mielavs un Pārcēlāji	3m
-Miel Bredouw	3Wa
+Miel Bredouw	3Waǳ
+Mielcarz	3Ȅ
 Miel Cools	3Wmu
-Miel d'Hooghe	3EF
+Mielczarek	3Ȅ
+Miel d'Hooghe	3EFǩ
+Mieleszczuk	3Ȅ
 Mie Leth Jans|Mie Leth Karshøj	3EFj
+Mielewski	3Ȅ
 Miel Fajardo	3EU
 Miel Govaert	3E
+Mielich	3ǿ
 Mielikki Ivalo	3W
+Mielke	3ǿ
 Miel Krutzmann	3p
-Miel Mans	3EF
-Miel Mundt	3EFT
+Miel Mans	3EFǩ
+Miel Mundt	3EFTǩǯ
 Miel Otto	3ě
-Miel Pijs	3EF
+Miel Pijs	3EFǩ
 Miel Puttemans|Emiel Puttemans	2Eī
 Miel San Marcos	3m
 Miel Sasieta	3c
@@ -536,7 +545,7 @@ Mieltxo Saralegi|Mieltxo Saralegui	3E
 Mieluță Bibescu	3m
 Miel Vanattenhoven	3a
 Miel Van Hoogenbemt	3d
-Miel van Leijden	3EF
+Miel van Leijden	3EFǬ
 Miel Vanstreels	3W
 Miematsu Tanabe	3p
 Miemie Louw-Theron	3W
@@ -596,13 +605,21 @@ Miep Stegmann	3Ĕ
 Miep van Beek	3E
 Miep van Luin	3mĨ
 Miep van Rooy-Berlage	3W
-Mi Er	3W
+Mi Er	3Wȁȃ
+Miera	3Ȅ
 Mie Raja Lawak	3a
 Miera Leyana	3a
+Mieres	3Ȃ
 M.I. Eristavi	3cly
+Mierlea	3Ȅ
 Miermīlis Steiga	3W
+Miernik	3Ȅ
 Mieroslav Hysko	3W
 Mieroslav Pinka	3W
+Mieroszewski	3Ȅ
+Mierry	3ȃ
+Miersch	3ǿ
+Mierscheid	3ǿ
 Miers Fisher Longstreth	3c
 Mierul Aiman	3a
 Miervaldis Birze	3WĔ
@@ -612,18 +629,22 @@ Miervaldis Jursevskis	3EX
 Miervaldis Ozoliņš	3a
 Miervaldis Polis	3p
 Miervaldis Ramāns	3EK
+Mierzejewski	3Ȅ
 Mie Saabye	3EĬ
 Mie Saijo	3a
 Mie Saitō	3Dm
 Mie Sakai	3a
 Mie Sasaki	3a
+Mie Sayama	3Ǵ
 Mies Bloch	3p
-Mies Bouhuys	3WĴ
+Mies Bouhuys	3WĴǵ
 Mies Bouwman	3a
 Mies Callenfels-Carsten	3p
+Miescher	3ǿ
 Mie Schjøtt-Kristensen	3E
 Mies de Heer	3a
 Mies Elout-Drabbe|Mies Elout	3p
+Miesenböck	3ǿ
 Mie Senoo	3W
 Miesha Alexandria Blackshear	3EK
 Mies Hagens	3a
@@ -640,6 +661,7 @@ Mies Meulders	3am
 Mięśnie	3Ā
 Mie Sophie Sando	3E
 Mie Sørensen	3E
+Mięsowicz	3Ȅ
 Mie Suzuki	3p
 Mies van Hout	3W
 Mies van Oppenraaij	3p
@@ -649,6 +671,7 @@ Mieszko Jabłoński	3p
 Mieszko Talarczyk	3muķ
 Mieszko Tałasiewicz	3f
 Mieszko Tylka	3s
+Mieszkowski	3Ȅ
 Mie Takahashi	3Wm
 Mie Takaki	3EK
 Mie Takase	3W
@@ -659,17 +682,21 @@ Mietek Bakalarz	3EX
 Mietek Grocher	3W
 Mietek Jaroniec	3c
 Mietek Pemper	3W
+Mietelski	3Ȅ
 Miet Filipović	3E
 Mietje Bontjes van Beek	3Wp
 Mietje Germonpré	3cy
+Mietkowski	3Ȅ
 Miet Ooms	3W
 Mietta	3Wam
 Mietta Albertini	3a
 Mietta O'Donnell	3o
 Miêtta Santiago	3qĳ
 Mietta Sieghele	3Om
+Miętus	3Ȅ
 Miet Warlop	3m
 Miety de Groot-Crolla	3s
+Mietz	3ȃ
 Mie Ueda	3a
 Mie Uehara	3E
 Mie Yamamoto	3Wm
@@ -680,3 +707,5 @@ Miezan Edoukou	3E
 Mieze Katz	3m
 Mieze Mardner-Klaas	3p
 Mieze Medusa	3Wm
+Miezis	3Ȅ
+Miezītis	3Ȅ

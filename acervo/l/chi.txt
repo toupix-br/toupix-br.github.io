@@ -126,8 +126,8 @@ Chiby	3r
 Chibyu	3r
 Chicabal	3m
 Chicacao	3c
-Rio Chicago|Chicago River|Chicago	2r
 USS Chicago|Chicago	2N
+Rio Chicago|Chicago River|Chicago	2r
 Chicago Peak|Chicago	3m
 Chicago Americans	3t
 Chicago and North Western Railroad Bridge|Chicago and North Western Railroad	3o
@@ -297,8 +297,8 @@ Chicontepec	3cnŜ
 Chicontla	3cnŜ
 Chicony Electronics Headquarters	3ABT
 Ilha do Chico Pedro|Chico Pedro	3Ii
-Chicopee River|Chicopee	3r
 USS Chicopee|Chicopee	3N
+Chicopee River|Chicopee	3r
 Chicopee	3cnƇ
 SS Chicora|Chicora	3N
 Chicora	3cnƇƯ
@@ -306,8 +306,8 @@ Chicoral	3csğ
 Chico River	2r
 Chico Rooks	3t
 Chico's Tacos	3M
-Lake Chicot|Chicot	3L
 USS Chicot|Chicot	3N
+Lake Chicot|Chicot	3L
 Lac des Chicots|Chicots	3L
 HMCS Chicoutimi|Chicoutimi	3N
 Chicualoque	3cnŜ
@@ -643,8 +643,8 @@ Chikamin Peak|Chikamin	3m
 Chikami-yama	3m
 Chikan	3acĞ
 Chikashka	3r
-Chikaskia River|Chikaskia	3r
 USS Chikaskia|Chikaskia	3N
+Chikaskia River|Chikaskia	3r
 Chik Ballāpur	3acĿ
 Chikhachyov Island|Chikhachyov	3i
 Chikhli	3acĿ
@@ -1297,8 +1297,8 @@ Chinog	3r
 Chino Hills	3cnƇ
 Castelo de Chinon|Chinon Castle|Chinon	2Bk
 Chinon	3ceĮ
-Chinook Peak|Chinook	3m
 USS Chinook|Chinook	3N
+Chinook Peak|Chinook	3m
 Chinook	3cnƇ
 Chinook Pass Entrance Arch	3Bo
 Chino Valley	3cnƇƒ
@@ -1360,16 +1360,16 @@ Chipley	3cnƇƖ
 Chiplūn	3acĿ
 Chipmunk Mountain|Chipmunk	3m
 Chipoka	3cfś
-Chipola River|Chipola	3r
 USS Chipola|Chipola	3N
+Chipola River|Chipola	3r
 Chipotle Mexican Grill	2M
 Chippa United Football Club|Chippa United F.C.|Chippa United	3t
 Chippenham	3ceİ
 Chippenham Park F.C.|Chippenham Park	3Ot
 Chippenham Town F.C.|Chippenham Town	3Otā
 USS Chipper|Chipper	3N
-Chippewa River|Chippewa	2r
 USS Chippewa|Chippewa	2N
+Chippewa River|Chippewa	2r
 Chippewa Island|Chippewa	3i
 Chippewa Falls	3cnƇƶ
 HMS Chippeway|Chippeway	3N
@@ -1434,8 +1434,8 @@ Chircha	3r
 Chirchik city history museum|Chirchik city history	3Bu
 Chirchik State Pedagogical University|Chirchik State Pedagogical	3U
 Chirchim	3r
-Chirchiq	2acr
 FK Chirchiq|Chirchiq	3t
+Chirchiq	2acr
 Rio Chire|Shire River|Chire|Shire	1r
 Chiredzi River|Chiredzi	3r
 Chiredzi	3cf
@@ -1726,9 +1726,9 @@ Chivolo	3csğ
 Chivor	3csğ
 Chiwana	3m
 USS Chiwaukum|Chiwaukum	3N
+USS Chiwawa|Chiwawa	3N
 Chiwawa River|Chiwawa	3r
 Chiwawa Mountain|Chiwawa	3m
-USS Chiwawa|Chiwawa	3N
 Chixi	3acĞ
 Rio Chixoy|Chixoy River|Chixoy	3r
 Chixtontic	3cnŜ

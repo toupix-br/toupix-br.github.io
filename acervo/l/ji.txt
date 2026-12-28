@@ -108,8 +108,8 @@ Jiaoyu Island|Jiaoyu	3i
 Jiaozheng Yellow River Bridge|Jiaozheng Yellow River	3o
 Jiaozhou	3acĞ
 Jiaozi Snow Mountain|Jiaozi Snow	3m
-Jiaozuo Museum|Jiaozuo	3u
 Chinese destroyer Jiaozuo|Jiaozuo	3N
+Jiaozuo Museum|Jiaozuo	3u
 Jiaozuo	2aĞ
 Jiashi	3acĞ
 Jiaxian Bridge|Jiaxian	3Bo
@@ -312,9 +312,9 @@ Jin-ai University|Jin-ai	3U
 Jinai-tō	3i
 Jin-ai Women's College	3U
 Jinaksan	3m
+Chinese destroyer Jinan|Jinan	3BNu
 Universidade Jinan|Jinan University|Jinan	3U
 Jin'an Bridge|Jin'an	3Bo
-Chinese destroyer Jinan|Jinan	3BNu
 Jinan Museum|Jinan	3u
 Jinan-gun	3ac
 Jinan Han Meilin Art Museum|Jinan Han Meilin Art	3u
@@ -371,8 +371,8 @@ Japanese submarine tender Jingei|Jingei	3N
 Japanese yacht Jingei|Jingei	3N
 Jingfeng	3acĞ
 Jinggan	3acĞ
-Jinggangshan University|Jinggangshan	3U
 Chinese landing ship Jinggang Shan|Jinggang Shan	3N
+Jinggangshan University|Jinggangshan	3U
 Jinggangshan	3M
 Jinggangshan Revolution Museum|Jinggangshan Revolution	3u
 Jinghai	3acĞ
@@ -505,6 +505,7 @@ Jinzū River|Jinzū	2r
 Jinzu Bridge|Jinzu	3o
 Jio-BP	3M
 Jion Falls|Jion	3C
+Ji-Paraná Futebol Clube	3ǂ
 Lake Jipe|Jipe	2L
 Jip Golsteijnbrug	3o
 Jipijapa	3cs

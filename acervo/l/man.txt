@@ -124,8 +124,8 @@ FC Manas-Ordo Talas|Manas-Ordo Talas	3t
 Manas Ostrov	3i
 Manasota Key	3cnƇƖ
 Manasozen	3r
-Manasquan River|Manasquan	3r
 USS Manasquan|Manasquan	3N
+Manasquan River|Manasquan	3r
 Manasquan	3cnƇƨ
 Manassa Rose M	3N
 Manassas	3cnƇ
@@ -148,8 +148,8 @@ Mañasu	3m
 Manat	3acŪ
 Manatal	3acŪ
 Manatawny Creek	3r
-Manatee River|Manatee	3r
 USS Manatee|Manatee	3N
+Manatee River|Manatee	3r
 Manatee Road	3cnƇƖ
 Manatee Village Historical Park	3u
 Manatí	2csğġ
@@ -170,6 +170,7 @@ Manavālakurichi	3acĿ
 Manav Bharti University|Manav Bharti	3U
 Manavgat River|Manavgat	2r
 Manavgat	3ac
+Manavgat Belediyespor	3ǁ
 Manavgat Waterfall	3BC
 Manavis Tsivi	3m
 Manawa	3cnƇƶ
@@ -204,11 +205,11 @@ Manchar	3acĿ
 Mancha Real	3ceī
 Manchenky	3ceƅ
 Mancherāl	3acĿ
+USS Manchester|Manchester	3N
 Universidade de Manchester|University of Manchester|Manchester	1U
 Catedral de Manchester|Manchester Cathedral|Manchester	2Bg
 Museu de Manchester|Manchester Museum|Manchester	2Bu
 HMS Manchester|Manchester	2N
-USS Manchester|Manchester	3N
 Manchester Castle|Manchester	3Bk
 Manchester University|Manchester	3U
 Mount Manchester|Manchester	3m
@@ -231,6 +232,7 @@ Manchester Street Bridge|Manchester Street	3o
 Manchester United Football Club|Manchester United F.C.|Manchester United	1Otā
 Manchester United Museum|Manchester United	3u
 Manchester United WFC	2Oā
+Manchete Futebol Clube do Recife	3ǂ
 Manchewe Falls|Manchewe	3C
 Manching	3ceĤ
 Manchioneal	3c
@@ -556,8 +558,8 @@ Manglet Island|Manglet	3i
 Manglisi Cathedral|Manglisi	3Bg
 Manglisi	3acı
 Manglot National Park|Manglot	3P
-Mango	2ceinłƇƖ
 USS Mango|Mango	3N
+Mango	2ceinłƇƖ
 Mangochi	3cf
 Mango Gusor	3m
 Mango Hill	3cċ
@@ -588,8 +590,8 @@ Rio Manguaba|Manguaba River|Manguaba	3R
 Lagoa Manguaba|Manguaba Lagoon	3L
 Lake Manguao|Manguao	3L
 Ilha do Mangue Seco|Mangue Seco	3I
-Ilha do Manguinho|Manguinho	3I
 Ilha de Manguinho|Manguinho	3I
+Ilha do Manguinho|Manguinho	3I
 Manguinhos	3p
 Praia de Manguinhos|Manguinhos	3p
 Manguito	3cġ
@@ -609,10 +611,10 @@ USS Manhasset|Manhasset	3N
 Manhasset	3cnƇƫ
 Manhasset Hills	3cnƇƫ
 Manhasset Viaduct	3o
+USS Manhattan|Manhattan	3N
 Ponte de Manhattan|Manhattan Bridge|Manhattan	1B
 Manhattan	2Nnƛ
 SS Manhattan|Manhattan	3N
-USS Manhattan|Manhattan	3N
 Manhattan Beach	3cnƇƓ
 Manhattan Christian College	3U
 Manhattan Heights	3ABT
@@ -730,8 +732,9 @@ Manisa Museum|Manisa	3Bu
 Manisa 19 Mayıs Stadium|Manisa 19 Mayıs	3E
 Manisa Celal Bayar University|Manisa Celal Bayar	3U
 Manisa Clock Tower	3T
-Manisa FK	3t
+Manisa FK	3tǁ
 Manisan	3m
+Vestel Manisaspor|Manisaspor	2ǁ
 Manises	3ceī
 Manises CF	3ă
 Maniska	3r
@@ -745,10 +748,10 @@ Manistique River|Manistique	3r
 Manistique	3cnƇƢ
 Manitashor	3r
 Manito	3acnŪƇƛ
-Lago Manitoba|Lake Manitoba|Manitoba	2L
 Universidade de Manitoba|University of Manitoba|Manitoba	2U
-Manitoba Museum|Manitoba	3Bu
 FC Manitoba|Manitoba	3t
+Lago Manitoba|Lake Manitoba|Manitoba	2L
+Manitoba Museum|Manitoba	3Bu
 Manitoba Agricultural Museum|Manitoba Agricultural	3Bu
 Manitoba Children's Museum|Manitoba Children's	3Bu
 Manitoba Electrical Museum|Manitoba Electrical	3u
@@ -874,8 +877,9 @@ Manneville-sur-Risle	3ceĮ
 Mannford	3cnƇƭ
 Universidade de Mannheim|University of Mannheim|Mannheim	2U
 Palácio de Mannheim|Mannheim Palace|Mannheim	2Bku
-Mannheimer FG Germania 1897	3Ot
-Mannheimer FV 1898	3Ot
+Mannheimer FG 1896	3ǀ
+Mannheimer FG Germania 1897	3Otǀ
+Mannheimer FV 1898	3Otǀ
 Mannheim Observatory	3BT
 Mannheim Palace Church|Mannheim Palace	3g
 Mannheim Technical University of Applied Sciences|Technische Hochschule Mannheim	3U
@@ -883,11 +887,11 @@ Mannheller	3N
 Männikjärv	3L
 Lake Männiku|Männiku	3L
 Männiku Stadium|Männiku	3E
+USS Manning|Manning	3N
 Manning River|Manning	3r
 Manning Island|Manning	3i
 Mount Manning|Manning	3m
 Manning Lake|Manning	3L
-USS Manning|Manning	3N
 Manning	2cenĊĖƇƙư
 Manning Nunataks	3m
 Manning Rangers Football Club|Manning Rangers F.C.|Manning Rangers	3t
@@ -1067,8 +1071,8 @@ Mansface Hill	3m
 Mansfeld	3ceĤ
 Mansfeld Mining Railway	3Bu
 Mansfeld-Museum	3u
-Monte Mansfield|Mount Mansfield|Mansfield	2m
 USS Mansfield|Mansfield	3N
+Monte Mansfield|Mount Mansfield|Mansfield	2m
 Mansfield F.C.|Mansfield	3Ot
 Mansfield Museum|Mansfield	3u
 Mansfield	1cenċƇƑƟƤƯ
@@ -1157,7 +1161,7 @@ Manteno	3cnƇƛ
 Mantenópolis	3c
 Manteo	3cnƇƦ
 Manternach	3ce
-Football Club Mantois|FC Mantes|Mantes	3Ot
+Football Club Mantois|FC Mantes|Mantes	3Otǀ
 Mantes-la-Jolie	3ce
 Mantes-la-Ville	3ceĮ
 Mantgum	3ceţ

@@ -43,7 +43,7 @@ BANCO_CARGA.etapa(function* revisao(){
       const c = k.replace(/^(o|a|os|as|um|uma|the)(?=[a-z]{3})/, ""), ini = nomes(s)[0].match(/^(o|a|os|as|um|uma|the)\s/i) ? c : k;
       [fica + "_l_" + ini[0], fica + "_l2_" + ini.slice(0, 2)].forEach(id => { const L = porId.get(id); if (!L) return; if (!letras.has(id)) letras.set(id, abre(L)); poe(L, letras.get(id), s, t); }); }));
     if (q) F.q = q; if (en) F.en = en; if (!F.kw && !F.fechada && S.kw) F.kw = S.kw;
-    if (typeof ACERVO !== "undefined" && !ACERVO[fica] && ACERVO[sai]) ACERVO[fica] = ACERVO[sai];
+    if (typeof ACERVO !== "undefined" && ACERVO[sai]) { if (!ACERVO[fica]) ACERVO[fica] = ACERVO[sai]; else if (ACERVO[fica][0] === ACERVO[sai][0]) ACERVO[fica] += ACERVO[sai][1]; }   // a lista grande de quem sai também passa
     info.juntas++; }
   const some = new Set(REVISAO.tira), geo = /^(continente|lingua)_|^sem_mar$/, semL = new Set(REVISAO.semLetra.concat(REVISAO.tira));
   REVISAO.junta.forEach(([fica, sai]) => { some.add(sai); if (!geo.test(fica)) semL.add(sai); });

@@ -241,12 +241,12 @@ Mount Warrawolong|Warrawolong	3m
 Warrego River|Warrego	3r
 HMAS Warrego|Warrego	3N
 Museu dos Vestígios de Guerra|War Remnants Museum|Vestígios de Guerra|War Remnants	2Bu
-Warren National Park|Warren	3BP
+USS Warren|Warren	2N
 Mount Warren|Warren	2m
+Warren National Park|Warren	3BP
 Warren Peak|Warren	3m
 Warren River|Warren	3r
 Warren Island|Warren	3i
-USS Warren|Warren	2N
 Warren Bridge|Warren	3o
 Warren	1ċƇƑƛƜƠƣƮƯ
 Warren Ballpark	3E
@@ -267,8 +267,8 @@ Warri	2cf
 USS Warrick|Warrick	3N
 SS Warrimoo|Warrimoo	3N
 Warriner Island|Warriner	3i
-Warrington Island|Warrington	3i
 USS Warrington|Warrington	2N
+Warrington Island|Warrington	3i
 Warrington	2enƇƖ
 Warrington Museum and Art Gallery	3u
 Warrington Rylands 1906 F.C.|Warrington Rylands 1906	3Ot
@@ -283,8 +283,8 @@ Singapore Armed Forces Football Club|Warriors FC|Warriors	2t
 Warrior Spirit	3N
 FC Warrior Valga|Warrior Valga	3Ot
 Warri Wolves Football Club|Warri Wolves F.C.|Warri Wolves	2t
-HMAS Warrnambool|Warrnambool	3N
 Mount Warrnambool|Warrnambool	3m
+HMAS Warrnambool|Warrnambool	3N
 Warrnambool	3c
 Warro National Park|Warro	3BP
 Warroad	3cnƇƣ
@@ -315,8 +315,8 @@ Warship Number 797	3N
 Warship Preservation Trust	3u
 Warson Woods	3cnƇƤ
 Warsop	3ceİ
-HMS Warspite|Warspite	2N
 Mount Warspite|Warspite	3m
+HMS Warspite|Warspite	2N
 Warspite	3N
 Warstein	3ceĤ
 Warszawaryggen	3m

@@ -34,8 +34,8 @@ Sainte-Clotilde Church|Sainte-Clotilde	2Bg
 Sainte-Colombe	3ceĮ
 Sainte-Colombe-en-Bruilhois	3ceĮ
 Sainte-Consorce	3ceĮ
-Lake of Sainte-Croix|lac de Sainte-Croix|of Sainte-Croix|Sainte-Croix	3L
 Museu Sainte-Croix|Musée Sainte-Croix|Sainte-Croix	3Bu
+Lake of Sainte-Croix|lac de Sainte-Croix|of Sainte-Croix|Sainte-Croix	3L
 Sainte-Croix	2cegnĖĚ
 Sainte-Croix-aux-Mines	3ceĮ
 Sainte-Croix chapel|chapelle Sainte-Croix	3g
@@ -65,7 +65,7 @@ Sainte-Gemmes-sur-Loire	3ceĮ
 Sainte-Geneviève	3cenĮƇƤ
 Sainte-Geneviève-des-Ardents	3Bg
 Sainte-Geneviève-des-Bois	3ceĮ
-Sainte-Geneviève Sports	3Ot
+Sainte-Geneviève Sports	3Otǀ
 Sainte-Geneviève-sur-Argence	3ceĮ
 Saint-Égrève	3ceĮ
 Sainte-Hélène	3ceĮ
@@ -189,8 +189,8 @@ Sainte-Thècle	3cnĖ
 Sainte-Thérèse Island|Sainte-Thérèse	3i
 Sainte-Thérèse	3cnĖ
 Catedral Saint Etienne|Metz Cathedral|Saint Etienne|Metz	2Bg
-Saint-Étienne Cathedral|Saint-Étienne	3Bg
 Ponte Saint-Étienne|Saint-Étienne bridge|Saint-Étienne	3Bo
+Saint-Étienne Cathedral|Saint-Étienne	3Bg
 Saint-Étienne	2Bg
 Igreja de Saint-Étienne|Église Saint-Étienne|Saint-Étienne	3Bg
 Saint-Étienne abbey of Saint-Estève	3g

@@ -4,7 +4,7 @@ Zsanett Borbély	3E
 Zsanett Bragmayer	3E
 Zsanett Czető	3am
 Zsanett Egyed	3E
-Zsanett Jakabfi	3EFj
+Zsanett Jakabfi	3EFjǮ
 Zsanett Kaján	3EFj
 Zsanett Kötél	3EV
 Zsanett Kovács	3EFj
@@ -13,7 +13,7 @@ Zsanett Németh	3Eī
 Zsanett Rőhberg	3EFj
 Zsanna Éry-Kovács	3a
 Zsa Zsa	3m
-Zsa Zsa Gábor	1a
+Zsa Zsa Gábor	1aǷ
 Zsá Zsá Inci Bürkle	3am
 Zsa Zsa Padilla	3am
 Zsazsa Pálffy	3a
@@ -22,15 +22,28 @@ Zsa Zsa Speck	3m
 Zsazsa Utari	3a
 Z. S. Bronstein	3cy
 Z-Scars	36m
+Zschacke	3ǿ
+Zschau	3ǿ
+Zschiesche	3ǿ
+Zschoch	3ǿ
+Zschoche	3ǿ
+Zschocke	3ǿ
 ZSD	3ċ
+Zsebők	3Ȅ
 Zséda	3mĒ
+Zsédenyi	3Ȅ
 Zsela	3m
 Zselyke Szabó	3a
+Zsengellér	3Ȅ
+Zsengeri	3Ȅ
 Zseni Serfőzy	3a
-Zseni Várnai	3W
+Zseni Várnai	3Wǵ
 Z.S. Gorlacheva	3cly
 Z. Shabdin	3cy
-Zsigmond Ádám	3W
+Zsidai	3Ȅ
+Zsiga	3Ȅ
+Zsigmond	3Ȅ
+Zsigmond Ádám	3Wǵ
 Zsigmond Adler	3EU
 Zsigmond Andor	3hm
 Zsigmond Aradi	3s
@@ -39,11 +52,11 @@ Zsigmond Bán	3ě
 Zsigmond Bánfi	3f
 Zsigmond Barász	3EX
 Zsigmond Benyovszky	3W
-Zsigmond Beöthy	3Wa
+Zsigmond Beöthy	3Waǵ
 Zsigmond Bödők	3Wcě
 Zsigmond Bodrogi	3Wm
 Zsigmond Bozsódi	3r
-Zsigmond Bródy	3W
+Zsigmond Bródy	3Wǵ
 Zsigmond Bubics	3pě
 Zsigmond Bürger	3m
 Zsigmond Chorin	3W
@@ -138,9 +151,14 @@ Zsigmond Vajda	3p
 Zsigmond Vidor	3Ĕ
 Zsigmond Villányi	3E
 Zsigmond Vincze	3hmĨ
+Zsigmondy	3Ȅ
 Zsigmond Zoltán Bobróczky	3EK
 Zsigmond Zsiray	3W
+Zsigó	3Ȅ
+Zsitvay	3Ȅ
+Zsivóczky	3Ȅ
 Zsizsi Ferenczy	3m
+Zsizsmann	3Ȅ
 ZSK	3mċ
 Z. Sodov	3cy
 Zsófia Alberti	3a
@@ -148,7 +166,7 @@ Zsófia Arlóy	3E
 Zsófia Bach	3a
 Zsófia Bakos	3E
 Zsofia Balazs	3EN
-Zsófia Balla	3Wm
+Zsófia Balla	3Wmǵ
 Zsófia Bán	3W
 Zsófia Bánfalvi	3cly
 Zsófia Bárczi	3W
@@ -224,8 +242,9 @@ Zsófia Vörös	3E
 Zsófia Wessely	3a
 Zsófia Znajkay	3W
 Zsófi Barabás	3p
+Zsofi Horvath	3Ǵ
 Zsófi Kabarcz	3d
-Zsófi Kemény	3Wm
+Zsófi Kemény	3Wmǵ
 Zsófi Korponay	3am
 Zsófi Molnár	3W
 Zsófi Szemerey	3E
@@ -238,7 +257,10 @@ Zsóka Gaál	3EX
 Zsóka Ölvedy	3a
 Zsoka Rektenwald	3p
 Zsold Balagh	3E
+Zsoldosi	3Ȅ
+Zsolnai	3Ȅ
 Zsolna Ugron	3W
+Zsolnay	3Ȅ
 Zsolt Ábel	3EF
 Zsolt Anger	3a
 Zsolt Antal	3E
@@ -377,11 +399,11 @@ Zsolt Juhász	3EĬ
 Zsolt Kácsor	3W
 Zsolt Kajcsos	3c
 Zsolt Kalló	3m
-Zsolt Kalmár	2EF
+Zsolt Kalmár	2EFǯ
 Zsolt Kaltenecker	3mĨ
 Zsolt Kántor	3W
 Zsolt Karacs	3E
-Zsolt Karácsonyi	3W
+Zsolt Karácsonyi	3Wǵ
 Zsolt Károly Nagy	3c
 Zsolt Keller	3ě
 Zsolt Kerekes	3EF
@@ -397,7 +419,7 @@ Zsolt Koncz	3EF
 Zsolt Kontra	3E
 Zsolt Koppány	3W
 Zsolt Koppány Nagy	3W
-Zsolt Korcsmár	3EF
+Zsolt Korcsmár	3EFǭ
 Zsolt Kornya	3W
 Zsolt Körtvélyessy	3a
 Zsolt Kósa	3Wam
@@ -440,8 +462,8 @@ Zsolt Molics	3Wm
 Zsolt Molnár	3EF
 Zsolt Mráv	3c
 Zsolt Müller	3EF
-Zsolt Muzsnay	3CEF
-Zsolt Nagy	2CEFaghmĥ
+Zsolt Muzsnay	3CEFǯ
+Zsolt Nagy	2CEFaghmĥǭǯ
 Zsolt Náray	3c
 Zsolt Nemcsik	3E
 Zsolt Németh	2EFě
@@ -564,7 +586,7 @@ Zsüliet Novák	3W
 Zsuzsa Koncz|Zsusza Konc	2mĒ
 Zsuzsa Adorjáni	3a
 Zsuzsa Ákody	3W
-Zsuzsa Albert	3Wp
+Zsuzsa Albert	3Wpǵ
 Zsuzsa Almássy	3E
 Zsuzsa Almer	3p
 Zsuzsa Alpár	3ě
@@ -579,7 +601,7 @@ Zsuzsa Barlay	3Om
 Zsuzsa Bartal	3a
 Zsuzsa Becsey	3d
 Zsuzsa Bende	3Dm
-Zsuzsa Beney	3WĔ
+Zsuzsa Beney	3WĔǵ
 Zsuzsa Besztercei	3a
 Zsuzsa Bíró	3W
 Zsuzsa Biszku	3EV
@@ -600,7 +622,7 @@ Zsuzsa Czifra	3E
 Zsuzsa Czinkóczi	3a
 Zsuzsa Dárdai	3p
 Zsuzsa Daróczi	3a
-Zsuzsa Demcsák	3ě
+Zsuzsa Demcsák	3ěǴ
 Zsuzsa Diószegi	3E
 Zsuzsa Domonkos	3Oam
 Zsuzsa Dósa	3a
@@ -632,7 +654,7 @@ Zsuzsa Járó	3a
 Zsuzsa Kalocsai	3Oam
 Zsuzsa Kántor	3W
 Zsuzsa Kapecz	3W
-Zsuzsa Kartal	3W
+Zsuzsa Kartal	3Wǵ
 Zsuzsa Katona	3s
 Zsuzsa Kemény	3W
 Zsuzsa Kertész	3Eě
@@ -647,7 +669,7 @@ Zsuzsa L. Merényi	3n
 Zsuzsa Lóránt	3s
 Zsuzsa Lovag	3c
 Zsuzsa Lugossy	3a
-Zsuzsa Madarassy	3W
+Zsuzsa Madarassy	3Wǵ
 Zsuzsa Makai	3EX
 Zsuzsa Málnai	3a
 Zsuzsa Malovecz	3Eī
@@ -675,7 +697,7 @@ Zsuzsanna Bihari Tóth	3Om
 Zsuzsanna Boros	3ě
 Zsuzsanna Borvendég	3ě
 Zsuzsanna Bräger	3cy
-Zsuzsanna Budapest	3W
+Zsuzsanna Budapest	3Wǹ
 Zsuzsanna Csobánki	3EN
 Zsuzsanna Csonka	3Oam
 Zsuzsanna Darvas	3cly
@@ -710,6 +732,7 @@ Zsuzsanna Krajnyák	3E
 Zsuzsanna Kranjecz	3EK
 Zsuzsanna Kulcsár	3ě
 Zsuzsanna Külüs	3EFj
+Zsuzsanna Laky	3Ǵ
 Zsuzsanna László	3p
 Zsuzsanna Lerner	3EK
 Zsuzsanna Loj	3EFj
@@ -726,7 +749,7 @@ Zsuzsanna Orsós	3cly
 Zsuzsanna Pálffy	3E
 Zsuzsanna Patai	3p
 Zsuzsanna P. Komáromy	3cly
-Zsuzsanna Ripli	3a
+Zsuzsanna Ripli	3aǴ
 Zsuzsanna Sándor	3EK
 Zsuzsánna Sinka	3EFj
 Zsuzsanna Sirokay	3mĨ
@@ -759,10 +782,10 @@ Zsuzsa Pertis	3m
 Zsuzsa Petress	3a
 Zsuzsa Polyák	3a
 Zsuzsa Pongrácz	3W
-Zsuzsa Rab	3W
+Zsuzsa Rab	3Wǵ
 Zsuzsa Rácz	3W
 Zsuzsa Radnóti	3W
-Zsuzsa Rakovszky	3W
+Zsuzsa Rakovszky	3Wǵ
 Zsuzsa Roșca Bonczos	3ě
 Zsuzsa Rózsa	3cly
 Zsuzsa Sárközi	3cl
@@ -777,7 +800,7 @@ Zsuzsa Szikra	3p
 Zsuzsa Szilágyi	3a
 Zsuzsa Szloboda	3EV
 Zsuzsa Szőcs	3p
-Zsuzsa Takács	3W
+Zsuzsa Takács	3WǴǵ
 Zsuzsa Tapodi	3ě
 Zsuzsa Tarjányi	3EK
 Zsuzsa Tarnai	3EK

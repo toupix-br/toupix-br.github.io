@@ -26,9 +26,9 @@ St.-Jakobs-Wasserturm	3T
 St. Jakobus	2BTg
 St. Jakobus der Ältere	3g
 St. Jakobus, Rüdesheim	3g
-Palácio de St. James|St James's Palace|St. James|St James's	1k
 Catedral de Santiago de Bilbau|St. James' Cathedral|Santiago de Bilbau|St. James'	2Bg
 St. James' Church|St. James'|Šentjakobska cerkev|St. James	1Bg
+Palácio de St. James|St James's Palace|St. James|St James's	1k
 St. James Cathedral|St. James	3Bg
 HMS St. James|St. James	3N
 St. James Island|St. James	3i
@@ -162,9 +162,9 @@ St.-Johannis-Kapelle Stadthagen	3g
 St.-Johannis-Kirche	2Bg
 St. Johannis, Schalkau	3g
 St. Johann von Capistran	3g
-Lake St. John|St. John	2L
-Igreja de São João Batista|Saint-Jean-Baptiste|São João Batista|St. John	1Bg
 Castelo de St. John|Castle of St. John|St. John	3Bku
+Igreja de São João Batista|Saint-Jean-Baptiste|São João Batista|St. John	1Bg
+Lake St. John|St. John	2L
 St. John Cathedral|St. John	2Bg
 St. John Church|St. John	3g
 St. John Island|St. John	3i
@@ -189,10 +189,10 @@ St. John of Nepomuk Church, Zagreb	3g
 St. John of Rila Church|St. John of Rila	3Bg
 St John on Bethnal Green	3g
 St. John Paul II Church|St. John Paul II	3g
+Catedral de São João|St. John's Cathedral|São João|St. John's	2Bg
 Rio St. Johns|St. Johns River|St. Johns	2r
 St. John's Church|St. John's|St John's|Valga Jaani kirik	1BTg
 St. John's University|St. John's	2U
-Catedral de São João|St. John's Cathedral|São João|St. John's	2Bg
 St John's Cathedral|St John's|St. John's	1Bg
 St. Johns Bridge|St. Johns|St. John's	3Bo
 HMCS St. John's|St. John's	3N

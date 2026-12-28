@@ -147,9 +147,9 @@ Ulkoluoto	3i
 Ul-Komys	3r
 Ulkoriisi	3i
 Ulko-Tammio	3i
-Ülküspor	3t
-Rio Ulla|Ulla	2r
+Ülküspor	3tǁ
 Mount Ulla|Ulla	3m
+Rio Ulla|Ulla	2r
 Ullà	3ceī
 Ulladulla	3cċ
 Ulla Fersen	3N
@@ -221,6 +221,7 @@ Ulmen	3cerĤ
 Ulmener Maar	3L
 Ulmeni	2ceŰ
 Mount Ulmer|Ulmer	3m
+Ulmer FV 1894	3ǀ
 Ulmi	3ceŰ
 Ulmitsa	3r
 Catedral de Ulm|Ulm Minster	1B
@@ -282,10 +283,10 @@ Ulsted Church|Ulsted	3g
 Ulstein Church|Ulstein	3Bg
 Ulsteinvik	3ceŤ
 Ulsteinvik weather pws station	3ceŤ
+HMS Ulster|Ulster	3N
 Ulster University|Ulster	2U
 Ulster Museum|Ulster	3Bu
 Ulster	3r
-HMS Ulster|Ulster	3N
 Ulster F.C.|Ulster	3t
 Ulster American Folk Park	3Bu
 Ulster Aviation Society	3u
@@ -320,8 +321,8 @@ Ultyagun	3r
 Ultymya	3r
 Ultzama River|Ultzama	3r
 Ulu	3aciļ
-Rio Ulúa|Ulúa River|Ulúa	2r
 USS Ulua|Ulua	3N
+Rio Ulúa|Ulúa River|Ulúa	2r
 Lake Uluabat|Ulubat Gölü|Uluabat	2L
 Uluale	3acļ
 Ulubey	3acƃ
@@ -411,11 +412,11 @@ Ulys Lovpua	3r
 Ulys-Remyol	3r
 Ulysse	3N
 Mount Ulysses|Ulysses	3m
+SS Ulysses|Ulysses	3N
 MV Ulysses|Ulysses	3N
 HMS Ulysses|Ulysses	3N
-Ulysses	3NcnƇƝ
 USS Ulysses|Ulysses	3N
-SS Ulysses|Ulysses	3N
+Ulysses	3NcnƇƝ
 Ulysses Patera|Ulysses Tholus	3mv
 USS Ulysses S. Grant|Ulysses S. Grant	3N
 Ulys Surna	3r

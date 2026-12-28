@@ -9,8 +9,8 @@ Carabinani River|Carabinani	3R
 Carabine	3N
 Carabinier	3N
 Carabiniere|RN Carabiniere	2N
-Carabobo Fútbol Club|Carabobo F.C.|Carabobo	2tĀ
 Universidade de Carabobo|University of Carabobo|Carabobo	3U
+Carabobo Fútbol Club|Carabobo F.C.|Carabobo	2tĀ
 Club Athlétique Renaissance Aiglon Brazzaville|CARA Brazzaville	2t
 Lake Carabundup|Carabundup	3L
 Carac	3csũ
@@ -28,11 +28,11 @@ Museu de Belas Artes de Caracas|Caracas Museum of Fine Arts|Belas Artes de Carac
 Caracas Museum of Natural Sciences	3Bu
 Templo de Caracas|Caracas Venezuela Temple	3Bg
 Caracău Viaduct	3Bo
-Caracciolo Castle|Caracciolo	3Bk
 Caracciolo|RN Caracciolo	3N
 Isla Caracciolo|Caracciolo	3i
-Caracena River|Caracena	3r
+Caracciolo Castle|Caracciolo	3Bk
 Castelo de Caracena|Castle of Caracena|Caracena	3Bk
+Caracena River|Caracena	3r
 Caracena	3ceī
 Ilha de Carache|Carache	3i
 Carache	3csƊ
@@ -90,7 +90,7 @@ Carampoma	3csũ
 Caramuca	3csƊ
 Museu do Caramulo|Caramulo Museum	3Bu
 Edifício Caramuru|Caramuru Building	3ABT
-Caramuru Esporte Clube	3bt
+Caramuru Esporte Clube	3btǃ
 Viaduto Caramuru|Caramuru Viaduct	3Bo
 Caramutan	3acŪ
 Caramy	3r
@@ -115,7 +115,7 @@ Cara Paraná River|Cara Paraná	3r
 Caraparí River|Caraparí	3r
 Ilha Carapeba|Carapeba	3I
 Praia do Carapebus|Carapebus	3p
-Carapebus Esporte Clube	3bt
+Carapebus Esporte Clube	3btǃ
 Carapeguá	3csŮ
 Carapelle	3cerł
 Carapelle Calvisio	3ceł
@@ -242,7 +242,7 @@ Carcassells d'en Dalmau	3m
 Carcassola Palace|Carcassola	3k
 Carcassonne Cathedral|Carcassonne	2Bg
 Carcastillo	3ceī
-Carcavelinhos Football Clube	3Ot
+Carcavelinhos Football Clube	3Otǁ
 Cârcea	3ceŰ
 Carcedo de Bureba	3ceī
 Carcedo de Burgos	3ceī
@@ -313,19 +313,19 @@ Cardiff Metropolitan University|Cardiff Metropolitan	3U
 Cardiff Metropolitan University F.C.|Cardiff Metropolitan University	2Otā
 Cardiff School of Art & Design	3U
 Cardiff University F.C.|Cardiff University	3Ot
+Mount Cardigan|Cardigan	3m
 Castelo de Cardigan|Cardigan Castle|Cardigan	3Bk
 Cardigan Island|Cardigan	3i
-Mount Cardigan|Cardigan	3m
 Cardigan	3ceİ
 HMS Cardigan Bay|Cardigan Bay	3N
 Cardigan Town F.C.|Cardigan Town	3t
 Museu Cardina|Cardina Museum|Cardina	3u
+USS Cardinal|Cardinal	3N
+Mount Cardinal|Cardinal	3m
 Cardinal Peak|Cardinal	3m
 Cardinal River|Cardinal	3r
 Cardinal Lake|Cardinal	3L
 Cardinal Mountain|Cardinal	3m
-Mount Cardinal|Cardinal	3m
-USS Cardinal|Cardinal	3N
 Cardinale	3ceł
 Cardinal Frings Bridge|Cardinal Frings	3Bo
 Mount Cardinall|Cardinall	3m
@@ -341,8 +341,8 @@ Cardissa	3N
 Cardito	3ceł
 Cardium	3N
 Castelo de Cardona|Castle of Cardona|Cardona	3Bk
-Isla Cardona|Cardona	3i
 Ponte Cardona|Cardona	3o
+Isla Cardona|Cardona	3i
 Cardona	2acesīŪƈ
 Cardonal	3cnŜ
 Cardonald College	3U
@@ -351,8 +351,8 @@ Ilha dos Cardos|Cardos	3I
 Monte Cardosa|Cardosa	3m
 Cardoso	3c
 Cardoso Moreira Futebol Clube	3bt
-Cardrona River|Cardrona	3r
 Mount Cardrona|Cardrona	3m
+Cardrona River|Cardrona	3r
 Cardross	3ceİ
 Cardston	3cnĖ
 Templo de Cardston|Cardston Alberta Temple	3Bg
@@ -438,12 +438,12 @@ Caribbean Sailing Yachts	3N
 Carib Hurricane FC|Carib Hurricane	3t
 MV Caribia|Caribia	3N
 Cariboo River|Cariboo	3r
+USS Caribou|Caribou	3N
 Caribou Mountain|Caribou	2m
 SS Caribou|Caribou	3N
 MV Caribou|Caribou	3N
 Caribou Lake|Caribou	3L
 Caribou Island|Caribou	3i
-USS Caribou|Caribou	3N
 HMCS Caribou|Caribou	3N
 Caribou	3cnƇ
 Caribou Coffee	3M
@@ -464,8 +464,8 @@ Carignan-de-Bordeaux	3ceĮ
 Carignano	3ceł
 Vulcão Carihuairazo|Carihuairazo volcano|Carihuairazo	2mv
 Lago Cari Laufquén Grande|Cari Laufquén Grande	3L
-Lac Carillon|Carillon	3L
 Mount Carillon|Carillon	3m
+Lac Carillon|Carillon	3L
 Carillon Barracks	3u
 Carillon in Berlin-Tiergarten	3BT
 Carillon Tower	3ABT
@@ -556,12 +556,12 @@ Carlingwark Loch	3L
 Carlino	3ceł
 Carlinville	3cnƇƛ
 Carli Palace of Verona	3k
+USS Carlisle|Carlisle	3N
+Mount Carlisle|Carlisle	2mv
 Catedral de Carlisle|Carlisle Cathedral|Carlisle	2Bg
 Castelo de Carlisle|Carlisle Castle|Carlisle	2Bk
-Mount Carlisle|Carlisle	2mv
 Carlisle Island|Carlisle	3i
 HMS Carlisle|Carlisle	2N
-USS Carlisle|Carlisle	3N
 Carlisle Bridge|Carlisle	3o
 Carlisle	2enƇƑƙƞƠƬ
 Carlisle City F.C.|Carlisle City	3Ot
@@ -581,8 +581,8 @@ Carl Nielsen's childhood home	3u
 Monte Carlo|Carlo	2Ncesĉł
 Italian cruiser Carlo Alberto|Carlo Alberto	3N
 Carlo Alberto Racchia|RN Carlo Alberto Racchia	3N
-Carlo Bergamini	3N
 Italian frigate Carlo Bergamini|Carlo Bergamini	3N
+Carlo Bergamini	3N
 Carlo Bilotti Museum|Carlo Bilotti	3Bu
 Estádio Carlo Castellani|Stadio Carlo Castellani|Carlo Castellani	2E
 Italian submarine Carlo Feccia di Cossato|Carlo Feccia di Cossato	3N
@@ -618,8 +618,8 @@ Carlos Reyles	3csƈ
 Fútbol Club Carlos Stein|FC Carlos Stein|Carlos Stein	3tĀ
 Estádio Carlos Tartiere|Carlos Tartiere Stadium|Carlos Tartiere	2E
 Carlos Tejedor	3csĉ
-Palácio de Carlos V|Palace of Charles V|Carlos V	2Bk
 Spanish cruiser Emperador Carlos V|Carlos V	3N
+Palácio de Carlos V|Palace of Charles V|Carlos V	2Bk
 Carlos V|Carlos V chocolate bar	3Mm
 Carlota Island|Carlota	3i
 USS Carlotta|Carlotta	3N
@@ -642,9 +642,9 @@ Carlsen Island|Carlsen	3i
 Carlsfjella	3m
 Carlshaushöhe	3m
 Carlskrona	3N
+USS Carlson|Carlson	3N
 Carlson Peak|Carlson	3m
 Carlson Island|Carlson	3i
-USS Carlson|Carlson	3N
 Carlsro	3u
 Carlstadt	3cnƇƨ
 Carlstad United BK	3Ot
@@ -670,7 +670,7 @@ Carlyle Lake|Carlyle	3L
 Carlyle	3cnĖƇƛ
 Carlyle's House	3u
 Carlyss	3cnƇƟ
-Fußballclub Carl Zeiss Jena|FC Carl Zeiss Jena|Carl Zeiss Jena	2O
+Fußballclub Carl Zeiss Jena|FC Carl Zeiss Jena|Carl Zeiss Jena	2Oǀ
 Carmagnola	3ceł
 Carmagnola civic historical natural museum|Carmagnola civic historical natural	3u
 Carman	3cnĖ
@@ -706,13 +706,13 @@ Mount Carmel National Park|Carmel National Park|Mount Carmel	3BP
 Carmelo Bridge	3Bo
 Mount Carmel University|Carmel University|Mount Carmel	3U
 Carmel Valley Village	3cnƇƓ
-HMS Carmen|Carmen	3N
 Ilha Carmen|Carmen	3I
+HMS Carmen|Carmen	3N
 Carmen	1acnŜŪ
 Carmena	3ceī
 Carmen Alto	3csũ
-Carmen București	3Ot
 FC Carmen București|Carmen București	3Ot
+Carmen București	3Ot
 Carmen de Apicalá	3csğ
 Carmen de Areco	3csĉ
 Carmen de Carupa	3csğ
@@ -744,17 +744,17 @@ USS Carmick|Carmick	3N
 Carmignano	3ceł
 Carmignano di Brenta	3ceł
 Carmike Cinemas	3M
+Monte Carmine|Carmine	3m
 Carmine Castle|Carmine	3Bk
 Carmine	2BNg
 Carmine Church|Carmine	3g
 Igreja Nossa Senhora do Carmo|Carmine Church|Nossa Senhora do Carmo|Carmine	3g
-Monte Carmine|Carmine	3m
 Carminiello ai Mannesi	3g
 Čarmisca Lake|Čarmisca	3L
-Monte Carmo|Carmo	3m
 igreja do Carmo|Church of Carmel|Carmo|Church of Carmo	2Bg
-Ponte do Carmo sobre o Rio das Almas|Carmo Bridge|Carmo sobre o Rio das Almas|Carmo	3o
 Ilha do Carmo|Carmo	3I
+Monte Carmo|Carmo	3m
+Ponte do Carmo sobre o Rio das Almas|Carmo Bridge|Carmo sobre o Rio das Almas|Carmo	3o
 Carmo	3c
 Museu Arqueológico do Carmo|Carmo Archaeological Museum|Arqueológico do Carmo|Carmo Archaeological	3Bu
 Carmo di Brocchi	3m
@@ -793,9 +793,9 @@ Carn an t-Sagairt Mor	3m
 Càrn an Tuirc	3m
 Càrn Aosda	3m
 Ilha Carnapijó|Carnapijó	3I
+Mount Carnarvon|Carnarvon	3m
 Carnarvon National Park|Carnarvon	3BP
 HMS Carnarvon|Carnarvon	3N
-Mount Carnarvon|Carnarvon	3m
 Carnarvon	3cfċƍ
 HMS Carnarvon Castle|HMS Carnarvon|Carnarvon Castle	3N
 Cairnsmore of Carsphairn|Càrnas Mòr Cars Feàrna	3m
@@ -804,9 +804,9 @@ Castelo Carnasserie|Carnasserie Castle|Carnasserie	3Bk
 Carnate	3ceł
 HMS Carnatic|Carnatic	3N
 SS Carnatic|Carnatic	3N
+USS Carnation|Carnation	3N
 Carnation	3McnƇƵ
 HMS Carnation|Carnation	3N
-USS Carnation|Carnation	3N
 Rio Carnaúba|Carnaúba River	3R
 Palácio das Carnaúbas|Carnaúba's Palace|Carnaúbas	3k
 Praia de Carnaubinha|Carnaubinha	3p
@@ -857,8 +857,8 @@ Carnerillo	3csĉ
 Mount Carnes|Carnes	3m
 Carnesville	3cnƇƗ
 Carnew	3ceĽ
-Ilha Carney|Carney Island|Carney	2i
 USS Carney|Carney	2N
+Ilha Carney|Carney Island|Carney	2i
 Carney	3cnƇ
 Carneys Point	3cnƇƨ
 Carn Fadryn castle and hillfort|Carn Fadryn Castle|Carn Fadryn	3k
@@ -943,6 +943,7 @@ Carnoules	3ceĮ
 Carnoustie	3ceİ
 Carnoustie Panmure F.C.|Carnoustie Panmure	3Ot
 Carnoux-en-Provence	3ceĮ
+Carnoux F.C.	3ǀ
 Shalloch on Minnoch|An Càrn Seilich	3m
 Carn Sgulain	3m
 Carns State Aid Bridge|Carns State Aid	3o
@@ -983,8 +984,8 @@ Carolina Lightnin'	3t
 Ilhas Carolinas|Caroline Islands|Carolinas|Caroline	1i
 Carolina Shores	3cnƇƦ
 Carol I National Defence University|Universitatea Națională de Apărare Carol I|Carol I National Defence	3U
-HMS Caroline|Caroline	2BNu
 USS Caroline|Caroline	3N
+HMS Caroline|Caroline	2BNu
 MV Caroline|Caroline	3N
 Caroline Augusta Bridge|Caroline Augusta	3o
 Caroline Bezengi	3N
@@ -1022,8 +1023,8 @@ Carot	3acŪ
 Carouge	3ce
 Carovigno	3ceł
 Carovilli	3ceł
-Carp Island|Carp	3i
 USS Carp|Carp	3N
+Carp Island|Carp	3i
 Carp Lake|Carp	3L
 Ilha de Charpanaque|Çarpanak Island|Charpanaque|Çarpanak	2i
 Carpaneto Piacentino	3ceł
@@ -1070,9 +1071,9 @@ Carpi F. C. 1909|A.C. Carpi	1OĂ
 Carpignano Salentino	3ceł
 Carpignano Sesia	3ceł
 Carpin	3ceĤ
-Carpina Sport Club	3bt
+Carpina Sport Club	3btǂ
 Rio Cărpinei|Cărpinei River|Cărpinei	3r
-Carpinense Esporte Clube	3bt
+Carpinense Esporte Clube	3btǂ
 Carpiner See	3L
 Cărpinet	3ceŰ
 Carpineti	3ceł
@@ -1093,9 +1094,9 @@ Carquefou	3ceĮ
 Carqueiranne	3ceĮ
 Carquinez Bridge|Carquinez	3Bo
 Carquois	3N
+USS Carr|Carr	3N
 Mount Carr|Carr	3m
 Carr Peak|Carr	3m
-USS Carr|Carr	3N
 Carra Castle|Carra	3Bk
 USS Carrabasset|Carrabasset	3N
 Carrabassett River|Carrabassett	3r
@@ -1117,8 +1118,8 @@ Carranque	3ceī
 Carrao River|Río Carrao	3r
 Carrao Tepuy	3m
 Ilha Carrapatal|Carrapatal	3I
-Carrara Cathedral|Carrara	3Bg
 Mount Carrara|Carrara	3m
+Carrara Cathedral|Carrara	3Bg
 Carrara-Pontenuovo	3ceł
 Carrara San Giorgio	3ceł
 Carrarese Castle|Carrarese	3k
@@ -1221,9 +1222,9 @@ Carrillo	3cnŜ
 Carrillo Puerto	2cnŜ
 Carrillos	3cĠ
 Carrilobo	3csĉ
+Isla Carrington|Carrington	3i
 Carrington Falls|Carrington	3BC
 Carrington Island|Carrington	3i
-Isla Carrington|Carrington	3i
 Carrington Bridge|Carrington	3o
 Carrington	3cenİƇ
 Rio Carrión|Carrión River|Carrión	2r
@@ -1244,10 +1245,10 @@ Carrocera	3ceī
 Carrock Fell	3m
 Carrodano	3ceł
 Museu do Carro Eléctrico|Porto Tram Museum|Carro Eléctrico|Porto Tram	3Bu
-Carroll University|Carroll	3U
-Mount Carroll|Carroll	3cmnƇƛ
-Carroll Lake|Carroll	3L
 USS Carroll|Carroll	3N
+Mount Carroll|Carroll	3cmnƇƛ
+Carroll University|Carroll	3U
+Carroll Lake|Carroll	3L
 Carroll	3cnƇƙ
 Carroll A. Deering	3N
 Carroll Avenue Bridge|Carroll Avenue	3o
@@ -1270,8 +1271,8 @@ Carron River|Carron	3r
 HMS Carron|Carron	3N
 Carron Bridge|Carron	3o
 Carron	3ceİ
-Carronade Island|Carronade	3i
 USS Carronade|Carronade	3N
+Carronade Island|Carronade	3i
 Carronshore	3ceİ
 Carron Water|Uisge Carrann	3r
 Museu de carros de cavalos|Geraz do Lima Carriage Museum|carros de cavalos|Geraz do Lima Carriage	3Bu
@@ -1296,7 +1297,7 @@ Carsac-Aillac	3ceĮ
 Carsae Football Club|Carsae FC|Carsae	3t
 Çarşamba	3acƃ
 Çarşamba Çayı	3r
-Çarşambaspor	3t
+Çarşambaspor	3tǁ
 Çarşıbaşı	3acƃ
 SS Carsbreck|Carsbreck	3N
 Čarscviackaje Lake|Čarscviackaje	3L
@@ -1309,9 +1310,9 @@ Carsington Water	3L
 Carska Bara	2L
 Castelo Carsluith|Carsluith Castle|Carsluith	3Bk
 Carsoli	3ceł
+Mount Carson|Carson	3m
 Rio Carson|Carson River|Carson	2r
 Carson Desert|Carson	3d
-Mount Carson|Carson	3m
 Carson Peak|Carson	3m
 Carson	2cnƇƵ
 USS Carson City|Carson City	3N
@@ -1327,10 +1328,10 @@ Carstensfjella	3m
 Carstens Shoal	3i
 Carstensz East	3m
 River Cart|Cart	3r
+Universidade de Cartagena|Universidad de Cartagena|Cartagena	3U
 Fútbol Club Cartagena|FC Cartagena|Cartagena	2Oă
 Cartagena Cathedral|Cartagena	3Bg
 Cartagena FC|Cartagena	3Otă
-Universidade de Cartagena|Universidad de Cartagena|Cartagena	3U
 Cartagena	2aeŪ
 Cartagena Atlético	3ă
 FC Cartagena B|Cartagena B	3Otă
@@ -1339,8 +1340,8 @@ Cartagena CF	3Otă
 Cartagena del Chairá	3csğ
 Cartagena [Fraccionamiento]	3cnŜ
 Cartagena Iron Drydock	3N
-Palácio de Cartago|Carthage Palace|Cartago|Carthage	3Bk
 Igreja de Cartago|Church of Carthage|Cartago	3Bg
+Palácio de Cartago|Carthage Palace|Cartago|Carthage	3Bk
 Cartago	2s
 Cartajima	3ceī
 Rio Cartal|Cartal River|Cartal	3r
@@ -1354,11 +1355,11 @@ Carte d’Or	3M
 Carteia	3Bk
 MV Cartela|Cartela	3N
 Cartelle	3ceī
+USS Carter|Carter	3N
+Mount Carter|Carter	3m
 Carter Bridge|Carter	3Bo
 Carter Peak|Carter	3m
 Carter Island|Carter	3i
-USS Carter|Carter	3N
-Mount Carter|Carter	3m
 Carter Lake|Carter	3LcnƇƙ
 Carter Mountain|Carter	3m
 Carter County Museum|Carter County	3Bu
@@ -1373,8 +1374,8 @@ Carterton	3ceİ
 Carterville	3cnƇƛƤ
 Cartes	3ceī
 Cartford Bridge|Cartford	3o
-Carthage University|Carthage	3U
 RMS Carthage|Carthage	3N
+Carthage University|Carthage	3U
 Carthage	1NcfnƇƛƤƥƦƫƱƲ
 Carthage Jail	3Bu
 Museu Nacional de Cartago|Carthage National Museum|Nacional de Cartago|Carthage National	3Bu
@@ -1385,9 +1386,9 @@ Carthago Reisemobilbau	3M
 Mount Carthew|Carthew	3m
 Rio Cârțibașu|Cârțibașu River|Cârțibașu	3r
 Rio Cârțibașu Mare|Cârțibașu Mare River|Cârțibașu Mare	3r
+Mount Cartier|Cartier	3m
 Cartier SA|Cartier	2M
 Cartier Island|Cartier	3i
-Mount Cartier|Cartier	3m
 HMCS Cartier|Cartier	3N
 Cartiera-Stazione	3ceł
 Cartigliano	3ceł
@@ -1454,8 +1455,8 @@ Carvin	3ceĮ
 Carvoeira	3c
 Carvoeiro	3ceŭ
 Carwitzer See	3L
-Cary Castle|Cary	3Bk
 River Cary|Cary	3r
+Cary Castle|Cary	3Bk
 Cary	3cnƇƛ
 HMS Carysfort|Carysfort	2N
 Caryville	3cnƇƱ

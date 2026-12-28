@@ -1,4 +1,4 @@
-Alen	3WmĨ
+Alen	3WmĨȂ
 Alena Abramchuk	3Eī
 Alena Abramovich	3E
 Alena Adanichkina	3E
@@ -161,7 +161,7 @@ Alena Maxová	3W
 Alena Mazouka	3Eī
 Alen Ambartsumyan	3EF
 Alen Amedovski	3EM
-Alena Melicharová	3W
+Alena Melicharová	3Wǵ
 Alena Mihulová	3a
 Alyona Mikhaylova|Alena Mikhailova	3a
 Alena Mikhailova	3m
@@ -175,7 +175,7 @@ Alena Mrázová	3W
 Alena Mrvová	3EX
 Alena Munková	3W
 Alena Myslivcova Fucikova	3cly
-Alena Nádvorníková	3Wp
+Alena Nádvorníková	3Wpǵ
 Alena Nazdrova	3E
 Alena Němcová	3Wm
 Alena Neumiarzhitskaya	3E
@@ -213,6 +213,7 @@ Alena Prokopenko	3E
 Alena Prokopová	3Wě
 Alena Prosková	3Eī
 Alena Prouzová	3E
+Alena Raeva	3Ǵ
 Alena Reichová	3EG
 Alena Reji	3EĬ
 Alena Rodygina	3EFgj
@@ -227,17 +228,18 @@ Alena Saili	3E
 Alena Samokhvalova	3Eī
 Alena Sannikova	3E
 Alena Santarová	3W
-Alena Savostikova	3ad
+Alena Savostikova	3adǴ
 Alena Scheinostová	3W
 Alena Schelová	3p
 Alena Schröder	3W
 Alena Schyn	3E
 Alena Seliverstova	3E
-Alena Šeredová	3a
+Alena Šeredová	3aǴ
 Alena Serzhantova	3E
 Alena Shamal	3Ĕ
 Alena Sharp	3Eĭ
 Alena Sharypa	3p
+Alena Shishkova	3Ǵ
 Alena Shkatula	3n
 Alena Shokhan	3E
 Alena Šimečková	3W
@@ -247,6 +249,7 @@ Alena Smith	3a
 Alena Sobaleva	3Eī
 Alena Šolcová	3cltě
 Alena Spejchalová	3EK
+Alena Spodynyuk	3Ǵ
 Alena Šrámková	3r
 Alena Šromová	3Ĕ
 Alena Starkova	3E
@@ -273,7 +276,7 @@ Alena Varmužová	3clt
 Alena Vasilevich	3W
 Alena Vašková	3ET
 Alena Vávrová	3W
-Alen Avdić	2EF
+Alen Avdić	2EFǮ
 Alena Veselá	3m
 Alena Viana	3E
 Alen Avidzba	3ET
@@ -290,7 +293,7 @@ Alena Wagnerová	3Wě
 Alena Walkawez	3E
 Alena Wu	3a
 Alena Yiv	3ad
-Alen Aymanov	3EF
+Alen Aymanov	3EFǬ
 Alena Zakharava	3ES
 Alena Zárybnická	3EWc
 Alena Zavarzina	2E
@@ -301,12 +304,12 @@ Alen Bajgoric	3E
 Alen Bajkuša	3EF
 Alen Banovac	3ES
 Alen Bašić	3EF
-Alen Bešić	3W
+Alen Bešić	3Wǵ
 Alen Bibic	3E
 Alen Bičakčić	3E
 Alen Bisevac	3ET
 Alen Blažević	3E
-Alen Bokšić	2EF
+Alen Bokšić	2EFǒǝǮ
 Alen Bošković	3E
 Alencar Araripe	3ĳ
 Alencar da Silveira Júnior	3ĳ
@@ -318,7 +321,7 @@ Alencastro Carneiro da Fontoura	3ĳ
 Alencier Ley Lopez	3a
 Alén de Ancos	3m
 Alen Dejanović	3EF
-Alen Deory	3EF
+Alen Deory	3EFǬ
 Alén Diviš	3p
 Alen Dizdarević	3EF
 Alen Djordjevič-Kameni	3EV
@@ -336,7 +339,7 @@ Alen Hadžibegović	3EK
 Alen Hadzic	3E
 Alen Halilović	2EF
 Alen Hanson	3E
-Alen Harbas	3EF
+Alen Harbas	3EFǬ
 Alen Hodžić	3EK
 Alen Hodzovic	3am
 Alen Horvat	3CEF
@@ -344,7 +347,8 @@ Alen Hriberšek	3E
 Alen Ilijic	3m
 Alen Islamović	3mķ
 Aleni Smith	3E
-Alenis Vargas	3EF
+Alenis Vargas	3EFǫ
+Alenius	3Ȇ
 Alen Jasarevic	3r
 Alen Jašaroski	3EF
 Alen Jelen	3Wa
@@ -354,7 +358,7 @@ Alenka Artnik	3EN
 Alenka Bernot	3E
 Alenka Bikar	3Eī
 Alenka Bole Vrabec	3a
-Alenka Bratušek	2ě
+Alenka Bratušek	2ěǺ
 Alenka Čebašek	3E
 Alenka Cuderman	3E
 Alenka Dekleva	3mĨ
@@ -386,7 +390,7 @@ Alenka Pinterič	3am
 Alenka Pirjevec	3a
 Alenka Puhar	3Wě
 Alenka Rančić	3a
-Alenka Rebula Tuta	3Wě
+Alenka Rebula Tuta	3Wěǵ
 Alenka Ribič Laufer	3n
 Alenka Saksida	3hm
 Alenka Šček Lorenz	3mĨ
@@ -398,6 +402,7 @@ Alenka Svetel	3a
 Alenka Terlep	3E
 Alenka Tetičkovič	3a
 Alenka Viceljo	3s
+Alenka Vindiš	3Ǵ
 Alenka Vipotnik	3a
 Alenka Zidar	3E
 Alenka Zupančič	3f
@@ -406,7 +411,7 @@ Alen Kjosevski	3E
 Alen Kobilica	3E
 Alen Kopunovic Legetin	3m
 Alen Kozar	3EF
-Alen Kozić	3EF
+Alen Kozić	3EFǬ
 Alen Krajnc	3EF
 Alen Krasnici	3EF
 Alen Krcić	3EF
@@ -415,7 +420,7 @@ Alen Kurt	3CEF
 Alen Liverić	3a
 Alen Lončar	3EN
 Alen Maras	3EF
-Alen Marcina	3CEF
+Alen Marcina	3CEFǬ
 Alen Markaryan	3W
 Alen Mašović	3EF
 Alen Melunović	3EF
@@ -452,7 +457,7 @@ Alen Roj	3E
 Alen Sakic	3am
 Alen Šalinović	3a
 Alen Sherri	3EFg
-Alen Simonyan	2a
+Alen Simonyan	2aǺ
 Alen Sinkauz	3m
 Alen Šket	3EV
 Alen Škoro	3EF
@@ -460,14 +465,14 @@ Alen Skribek	3EF
 Alen Slavica	3m
 Alen Smailagić	3EK
 Alen Spahic	3EF
-Alen Stajcic	3CEF
+Alen Stajcic	3CEFǬ
 Alen Stanešić	3EF
 Alen Stepanjan	3EF
 Alen Steržaj	3mu
-Alan Stevanović|Alen Stevanović	2EF
+Alan Stevanović|Alen Stevanović	2EFǗǮ
 Alen Šubić	3EF
 Ale Nuñez	3m
-Alenush Terian	2cl
+Alenush Terian	2clǽ
 Alen Velcic	3EK
 Alen Veziko	3m
 Alen Vitasović	3mĒ

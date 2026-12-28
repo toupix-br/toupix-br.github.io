@@ -142,8 +142,8 @@ Tibberoowuccum	3m
 Tibbers Castle|Tibbers	3Bk
 Tibbitt Lake|Tibbitt	3L
 Țibeni	3ceŰ
-Rio Tibre|Tiber|Tibre	1r
 Ilha Tiberina|Tiber Island|Tiberina|Tiber	2i
+Rio Tibre|Tiber|Tibre	1r
 Tiberias Football Stadium|Tiberias Football	3E
 Monte Tibert|Tibert	3m
 SS Tiberton|Tiberton	3N
@@ -709,7 +709,7 @@ USS Timbalier|Timbalier	3N
 Timbang Island|Timbang	3i
 Timbarra River|Timbarra	3r
 Timbarra National Park|Timbarra	3P
-Timbaúba Futebol Clube	3bt
+Timbaúba Futebol Clube	3btǂ
 Ilha do Timbaubal|Timbaubal	3I
 Timbavati River|Timbavati	3r
 Timber Peak|Timber	3m
@@ -737,7 +737,7 @@ Time Church	3Bg
 O Time de Ouro|Golden Team	2t
 Timelkam	3ceĊ
 Time museum	3Bu
-Time Negra Carajás Clube	3bt
+Time Negra Carajás Clube	3btǂ
 Timenka	3r
 Time Out	3M
 Timercea River|Timercea	3r
@@ -796,7 +796,7 @@ Timofey Guzhenko	3N
 Rio Timok|Timok	2r
 FK Timok 1919|Timok 1919	3Ot
 Timonan	3acŪ
-Timon Esporte Clube	3bt
+Timon Esporte Clube	3btǂ
 Rio Timonha|Timonha River|Timonha	3R
 Timoninskaya	3r
 Timonium	3cnƇơ
@@ -1014,7 +1014,7 @@ Tinovatka	3r
 Tinovroso	3m
 Tinpot Island|Tinpot	3i
 TinQ	3M
-SC Tinqueux|Tinqueux	3Ot
+SC Tinqueux|Tinqueux	3Otǀ
 Tinqueux	3ceĮ
 Tinquilco Lake|Tinquilco	3L
 Tinro-2	3N
@@ -1178,8 +1178,8 @@ Tīreļi	3ceő
 Mount Tire'm|Tire'm	3m
 Tireo Arriba	3cĦ
 Tires	3ceł
-Tirespor	3t
-Tirespor 1922	3t
+Tirespor	3tǁ
+Tirespor 1922	3tǁ
 Tirgamysh	3r
 Tirgaush	3r
 Tirgo	3ceī
@@ -1461,8 +1461,8 @@ Tividale F.C.|Tividale	3Otā
 Tivissa	3ceī
 SS Tivives|Tivives	3N
 TIV MPI Adventure	3N
-New Tivoli|Tivoli	2E
 Estádio Tivoli|Old Tivoli|Tivoli	3E
+New Tivoli|Tivoli	2E
 Tivoli	2EcenłƇƫ
 Tivoli Hotels & Resorts|Tivoli	3M
 Tivolibron	3o

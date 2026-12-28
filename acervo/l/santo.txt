@@ -22,20 +22,20 @@ Santo André	2eŭ
 Igreja de Santo André no Quirinal|Sant'Andrea al Quirinale|Santo André no Quirinal	2Bg
 Santo Ângelo	3c
 Santo Angelo Custode al Tritone	3Bg
-Castelo do Santo Anjo|Castel Sant'Angelo|Santo Anjo	1Bku
 Ponte do Santo Anjo|Ponte Sant'Angelo|Santo Anjo|Sant'Angelo	2Bo
+Castelo do Santo Anjo|Castel Sant'Angelo|Santo Anjo	1Bku
 Catedral de Santo Ansgário|St. Ansgar's Cathedral|Santo Ansgário|St. Ansgar's	2Bg
 Igreja de Santo Antão|Church of San Antón|Santo Antão	3Bg
 Ponte de Santo Antão|San Antón Bridge|Santo Antão|San Antón	3Bo
 Santo Antão do Tojal	3ceŭ
 Igreja de Santo Antolín de Toques|church of Santo Antuíño de Toques|Santo Antolín de Toques	3Bg
+Ilha Santo Antônio|Santo Antônio	2I
+Monte Santo António|Santo António	3m
 Igreja de Santo António|St. Anthony's Church|Santo António|St. Anthony's	2Bgu
 Catedral Santo Antônio|St. Anthony of Padua Cathedral, Governador Valadares|Santo Antônio	3Bg
 Catedral de Santo Antônio|St. Anthony of Padua Cathedral, Patos de Minas|Santo Antônio|St. Anthony Cathedral, Campo Maior	2Bg
-Monte Santo António|Santo António	3m
 Santo Antônio River|Santo Antônio|Santo António	2R
 Praia de Santo Antônio|Santo Antônio	3p
-Ilha Santo Antônio|Santo Antônio	2I
 Santo Antônio	3cf
 Igreja de Santo António abade|Sant'Antonio abate|Santo António abade	3Bg
 Igreja de Santo Antônio da Barra|Church of Saint Antony of Barra|Santo Antônio da Barra	3g
@@ -124,10 +124,10 @@ Catedral de Santo Elias|Saint Elias Greek Catholic Cathedral|Santo Elias|Saint E
 Catedral de Santo Elias, Aleppo|Saint Elias Cathedral|Santo Elias, Aleppo|Saint Elias	2Bg
 Igreja de Santo Elidan|St Elidan's Church|Santo Elidan|St Elidan's	3g
 Catedral de Santo Érico|St. Eric's Cathedral, Stockholm|Santo Érico	2Bg
-Catedral de Santo Estêvão|St. Stephen's Cathedral|Santo Estêvão|St. Stephen's	1B
 Ilha de Santo Estêvão|Santo Stefano Island|Santo Estêvão|Santo Stefano	2i
-Igreja de Santo Estêvão|Santo Stefano, Venice|Santo Estêvão|église Saint-Étienne d'Entrammes	2Bg
 Castelo de Santo Estêvão|Castle of Santo Estêvão|Santo Estêvão	3Bk
+Catedral de Santo Estêvão|St. Stephen's Cathedral|Santo Estêvão|St. Stephen's	1B
+Igreja de Santo Estêvão|Santo Stefano, Venice|Santo Estêvão|église Saint-Étienne d'Entrammes	2Bg
 Santo Estêvão	3c
 Igreja de Santo Estêvão alla Lizza|Santo Stefano alla Lizza|Santo Estêvão alla Lizza	3Bg
 Igreja de Santo Estêvão de Boofzheim|Église Saint-Étienne de Boofzheim|Santo Estêvão de Boofzheim	3g
@@ -140,9 +140,9 @@ Universidade Santo-Francis-Xavier|St. Francis Xavier University|Santo-Francis-Xa
 Catedral de Santo Henrique|Pyhän Henrikin katedraali|Santo Henrique	2Bg
 Santo Hipólito|Sant'Ippolito	3Bg
 Igreja de Santo Ildefonso|Santo Ildefonso	2Bg
+Ilhas Santo Inácio|Santo Inácio	3I
 Catedral de Santo Inácio|Saint Ignatius Cathedral|Santo Inácio|Saint Ignatius	2Bg
 Rio de Santo Inácio|Santo Inácio River|Santo Inácio	3R
-Ilhas Santo Inácio|Santo Inácio	3I
 Igreja de Santo Inácio de Loyola|Sant'Ignazio Church|Santo Inácio de Loyola|Sant'Ignazio	2Bg
 Santoire	3r
 Igreja de Santo Ireneu, Lyon|Saint Irenaeus Church, Lyon|Santo Ireneu, Lyon	3Bg
@@ -190,8 +190,8 @@ Sant'Onofrio Viaduct	3o
 Santo Nombre	3cnŜ
 Catedral do Santo Nome|Holy Name Cathedral, Chicago|Santo Nome	3Bg
 Catedral do Santo Nome de Jesus|Holy Name of Jesus Cathedral, Raleigh|Santo Nome de Jesus	3Bg
-Catedral de Santo Olavo|St. Olav's Cathedral|Santo Olavo|St. Olav's	2Bg
 Igreja de Santo Olavo|St Olave's Church, York|Santo Olavo	3Bg
+Catedral de Santo Olavo|St. Olav's Cathedral|Santo Olavo|St. Olav's	2Bg
 Rio Santo Onofre|Santo Onofre River|Santo Onofre	3R
 Igreja de Santo Osvaldo|St Oswald's Church, Winwick|Santo Osvaldo	3Bg
 Santopadre	3ceł
@@ -214,18 +214,18 @@ Sant'Orsola dei Rossi	3g
 Sant'Orsola della Pietà	3g
 Sant'Orsola, Palermo	3Bg
 Sant'Orsola Terme	3ceł
-Santos Futebol Clube|Santos F.C.|Santos|Santos Futebol Clube Amapá	1bt
+Catedral de Santos|Our Lady of the Rosary Cathedral, Santos|Santos	3Bg
 Ilhas dos Santos|Îles des Saintes|Santos	2i
+Santos Futebol Clube|Santos F.C.|Santos|Santos Futebol Clube Amapá	1btǂǃ
 Santos Football Club|Santos F.C.|Santos	2t
 Pico Santos|Santos Peak|Santos	3m
 Santos FC|Santos|Santos de Nasca	2tĀ
-Catedral de Santos|Our Lady of the Rosary Cathedral, Santos|Santos	3Bg
 Ponte dos Santos|Santos	3o
 Santos Anjos da Guarda na Città Giardino|Santi Angeli Custodi a Città Giardino	3Bg
 Igreja dos Santos Apóstolos|Church of the Holy Apostles|Santos Apóstolos	2Bg
 Catedral dos Santos Apóstolos Pedro e Paulo|Legnica Cathedral|Santos Apóstolos Pedro e Paulo|Legnica	3Bg
 Igreja dos Santos Apóstolos Pedro e Paulo|Church of SS. Peter and Paul in Katowice|Santos Apóstolos Pedro e Paulo	3g
-Santos da Venda Nova	3Ot
+Santos da Venda Nova	3Otǁ
 Santos de Guápiles	3t
 Santos de Soledad	3t
 Santos Dumont	3c
@@ -266,8 +266,8 @@ Museu Municipal Santos Rocha|Santos Rocha Municipal Museum|Municipal Santos Roch
 San Tossano, Sefro	3g
 San Stanislao alle Botteghe Oscure|Santo Stanislao dei Polacchi	3Bg
 FC Santos Tartu|Santos Tartu	2Ot
-Santo Stefano	1Bcegił
 Santo Stefano Church|Complesso monumentale di Santo Stefano|Santo Stefano	3Bg
+Santo Stefano	1Bcegił
 Santo Stefano al Colle Church and Ossary	3g
 Santo Stefano al Mare	3ceł
 Santo Stefano al Ponte	3Bg

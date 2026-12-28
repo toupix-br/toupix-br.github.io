@@ -1,4 +1,4 @@
-João	1Wėě
+João|Joannes	1Wėěǻ
 João Abade	3ĳ
 João Abel Manta	3pr
 João Abraão Sobrinho	3ĳ
@@ -13,12 +13,12 @@ João Adolfo Hansen	3w
 João Adolfo I, Duque de Saxe-Weissenfels|John Adolphus I of Saxe-Weissenfels	3m
 João Adolfo II de Saxe-Weissenfels|Johann Adolf II, Duke of Saxe-Weissenfels	3ĝ
 João Affonso	3wěĲ
-João Ricardo da Silva Afonso|João Afonso	3EF
-João Miguel Duarte Afonso|João Afonso	3EF
+João Ricardo da Silva Afonso|João Afonso	3EFǧ
+João Miguel Duarte Afonso|João Afonso	3EFǧ
 João Afonso	2EFms
-João Afonso Crispim	3BE
+João Afonso Crispim	3BEǊ
 João Afonso do Estreito	3Q
-João Afonso Paula Silva	3EF
+João Afonso Paula Silva	3EFǧ
 João Afonso Sólis	3ĳ
 João Agripino de Vasconcelos Maia	3ĳ
 João Agripino de Vasconcelos Maia Filho	3ĳ
@@ -39,11 +39,11 @@ João Alcino de Faria	3ĳ
 João Alemão|Juan Alemán	3s
 João Alexandre	1ĉĸ
 João Alexandre Barbosa	3w
-João Alexandre Duarte Ferreira Fernandes	3CEF
-João Alexandre Graça Rodrigues	3EF
-João Alexandre Santos Vilacova|João Alexandre Santos	3CEF
+João Alexandre Duarte Ferreira Fernandes|Neca	3CEFǧ
+João Alexandre Graça Rodrigues	3EFǧ
+João Alexandre Santos Vilacova|João Alexandre Santos	3CEFǧ
 João Alfacinha da Silva	3W
-João Alfonso|Jean Alfonse	1Q
+João Alfonso|Jean Alfonse	1QǼ
 João Cid dos Santos|João Alfonso Cid dos Santos	3Ĕ
 João Alfredo	1ĳ
 João Alfredo Correia de Oliveira	3ĳ
@@ -51,33 +51,33 @@ João Alfredo Medeiros Vieira	3w
 João Alfredo Rohr	3ck
 João Pedro Almeida|João Almeida	1EĬ
 João Almeida	1BEckĳ
-João Almeida Jurado|João Jurado	3EF
+João Almeida Jurado|João Jurado	3EFǞǧ
 João Alphonsus	3qĲ
-João Álvares Fagundes	3Q
+João Álvares Fagundes	3QǼ
 João Álvares Frovo	3m
 João Álvares Rubião Júnior	3ĳ
 João Álvaro Lima Pantoja	3cy
-João Artur Rosa Alves|João Alves	3EF
+João Artur Rosa Alves|João Alves	3EFǞǧ
 João Alves	1Eīĳ
 João Alves da Costa	3W
 João Alves de Sá	3p
 João Alves de Souza	3AEī
 João Alves Filho	3ĳ
-João Amaral	3EF
+João Amaral	3EFǧ
 João Amazonas	3ĳ
 João Ameal	3Wě
 João Amin	3ĳ
 João Amoêdo|João Dionísio Amoêdo	3ĳ
-João Amorim	3EFıĲĳ
+João Amorim	3EFıĲĳǧ
 João Anagnostes|John Anagnostes	3ě
 João Ananias Jordão Júnior|João Ananias	3BE
 João Anastácio Rosa	3as
 João André	1Emī
-João André Ribeiro Vieira	3EF
+João André Ribeiro Vieira	3EFǧ
 João André Schwebel|Johann Andreas Schwebel	3r
 João Andresen	3r
 João Aniceto	3W
-João Aniceto Grandela Nunes	3EF
+João Aniceto Grandela Nunes	3EFǧ
 João Antero	3s
 João Antônio Ferreira Filho|João Antônio	3wĲ
 João Antonio Corrêa	3ĳ
@@ -90,11 +90,11 @@ João Antonio de Avellar	3ĳ
 João Antônio de Lemos	3ĳ
 João Antônio de Miranda	3ĳ
 João Antônio de Oliveira Guimarães	3ĳ
-João Antônio de Oliveira Martins	3BE
+João Antônio de Oliveira Martins	3BEǉǊǟ
 João António de Pádua	3s
 João Antônio de Vasconcelos	3ĳ
 João Antônio Dib	3ĳ
-João António Ferreira Resende Alves|João Resende Alves	3CEF
+João António Ferreira Resende Alves|João Resende Alves	3CEFǔǞǧ
 João António Garcia de Abranches	3wĲ
 João Antônio Lopes Gondin	3ĳ
 João Antônio Luís Coelho	3ĳ
@@ -109,12 +109,12 @@ João Anzanello Carrascoza	3w
 João Aparecido Cahulla	3ĳ
 João Apocaucos|John Apokaukos	3W
 João Apolinário	3Wm
-João Aragão	3EF
+João Aragão	3EFǧ
 João Araújo	2ENckm
 João Archer	3r
-João Argiropoulos|John Argyropoulos	2Wf
+João Argiropoulos|John Argyropoulos	2WfǼ
 João Aristeu da Rosa	3cky
-João Arlete Pinto	3EF
+João Arlete Pinto	3EFǧ
 João Arrais	3a
 João Marcelino Arroio|João Arroyo	3m
 João Arruda	3ĳ
@@ -126,7 +126,7 @@ João Ascânio Moura Tubino	3ĳ
 João Asser|Asser	2Wě
 João Assis	3AE
 João Assis Meira Filho	3ĳ
-João Augusto Alves	1BCEģ
+João Augusto Alves	1BCEģǟ
 João Augusto de Nardo	3d
 João Augusto Figueiredo de Oliveira	3ĳ
 João Augusto Marques Gomes	3W
@@ -134,16 +134,16 @@ João Augusto Nardes	3ĳ
 João Augusto Ribeiro	1p
 João Augusto Soares Brandão	3qwı
 João Aureliano Correia dos Santos	3ĳ
-João Aurélio	3EF
+João Aurélio	3EFǧ
 João Aurispa|Giovanni Aurispa	3ě
 João Avamileno	3ĳ
 João Axuco|John Axouch	3ĝ
-João Azevedo	2EFgĳ
-João Bachi	3EF
+João Azevedo	2EFgĳǞǧ
+João Bachi	3EFǧǪ
 João Baconthorpe|John Baconthorpe	3f
 João Baião	3a
 João Baldasserini	3ı
-João Baldé	3EF
+João Baldé	3EFǧ
 João Bandaró	3BE
 João Baptista	3a
 João Baptista Borges Pereira	3ck
@@ -157,9 +157,9 @@ João Baptista Lavanha	3ct
 João Baptista Leal	3ĳ
 João Baptista Leopoldo Figueiredo	3ĳ
 João Baptista Lisboa	3ĳ
-João Baptista Martins	3EF
+João Baptista Martins	3EFǞǧ
 João Baptista Ribeiro	3p
-João Baptista Robalo	3EF
+João Baptista Robalo	3EFǪ
 João Baptista Schiappa de Azevedo|Juan Bautista Schiappa de Azevedo	3c
 João Barata Feyo	3s
 João Barbalho Uchôa Cavalcanti	3Ĳĳ
@@ -170,9 +170,10 @@ João Barbosa Vicente	3E
 João Barion	3AEP
 João Barone	3āě
 João Barradas	3mĀ
+João Barreira	3Ǵ
 João Barreiros	3W
 João Barrento	3EW
-João Barros	3EFP
+João Barros	3EFPǧ
 João Barros da Silveira	3cy
 João Bastos	3W
 João Batista	3BE
@@ -183,7 +184,7 @@ João Batista Casemiro Marques	3BE
 João Batista Corrêa da Silva	3ckl
 João Batista Crespo	3Ĳ
 João Batista da Costa	3bp
-João Batista da Silva|João da Silva	2FġīĲ
+João Batista da Silva|João da Silva	2FġīĲǉǊǝǫǬǯ
 João Batista de Andrade	3d
 João Batista de Arruda	3ĳ
 João Batista de Assis	3ı
@@ -221,7 +222,7 @@ João Batista Reus|Johann Baptist Reus	3w
 João Batista Ribeiro Júnior	3ĳ
 João Batista Rodrigues	3ĳ
 João Batista Rosa	3ĳ
-João Batista Viana Santos|João Batista Viana dos Santos	3BE
+João Batista Viana Santos|João Batista Viana dos Santos	3BEǌǟ
 João Batista Vilanova Artigas	3r
 João Bayer Filho	3ĳ
 João Belém	3wĲ
@@ -233,11 +234,11 @@ Joao Benavides	3E
 João Benício da Silva	3ĳ
 João Benta	3EĬ
 João Bentes Castel-Branco	3W
-João Bermudes	3QĔ
+João Bermudes	3QĔǼ
 João Bernardo	1W
 João Bernardo da Rocha Loureiro	3W
 João Bernardo de Azevedo Bringel	3cy
-João Bernardo Vieira	2ĝ
+João Bernardo Vieira	2ĝǺ
 João Bertoli	3ĳ
 João Bethencourt	3wı
 João Bettencourt	3a
@@ -248,7 +249,7 @@ João Bley Filho	3ĳ
 João Bloem	3r
 João Bogas|John Bogas	3ĝ
 João Bonança	3W
-João Bonde	3EF
+João Bonde	3EFǪ
 João Bonfim	3ĳ
 João Bonifácio Gomes de Siqueira	3ĳ
 João Bonneville	3a
@@ -256,19 +257,20 @@ João Borges Junior|João Borges	3AES
 João Borges	3ĳ
 João Borges Fortes	3w
 João Borsch	3m
-João Bosco	3uĊĒĳ
+João Bosco|John Bosco	1uĊĒĳǹ
 João Bosco Barros Rego	3ĳ
 João Bosco Cabral	3EF
+Bosco|João Bosco de Freitas Chaves	3gĢǋǟ
 João Bosco de Lima	3Ĳĳ
 João Bosco dos Santos	3BE
 João Bosco Homem de Carvalho Filho	3m
 João Bosco Martins	3Ĳ
 João Bosco Murta Lages	3ĳ
 João Bosco Nonato Fernandes	3ĳ
-João Botelho	3EFWdg
+João Botelho	3EFWdgǧ
 João Bourbonnais	3ı
 João Braga	3m
-João Bragança Moutinho|João Moutinho	3EF
+João Bragança Moutinho|João Moutinho	3EFǧ
 João Branco	3a
 João Branco Núncio	3E
 João Brandão	3Cě
@@ -283,7 +285,7 @@ João Braz	3W
 João Brenha	3EV
 João Brigatti	3BCEg
 João Brígido dos Santos	3ěĲĳ
-João Bruno	1EF
+João Bruno	1EFǧ
 João Brusa Netto	3ĳ
 João B. Siqueira	3BE
 João Burse	3BCE
@@ -310,11 +312,11 @@ João Camargo	3ı
 João Camilo de Oliveira Torres	3wěĲ
 João Camilo Pires de Campos	3ĝĳ
 João Camilo Teixeira Fontes	3ĳ
-João Caminata	3EF
+João Caminata	3EFǧ
 João Caminiata|John Kaminiates	3Wě
 João Camões	3m
 João Campo Dall'Orto	3ĳ
-João Campos	2EFī
+João Campos	2EFīǧ
 João Cananos|John Cananus	3ě
 João Câncio|John Cantius	2cė
 João Câncio Gomes	3Ĳ
@@ -335,22 +337,22 @@ João Capistrano Pereira Leite	3m
 João Félix Capucho|João Capucho	3E
 João Caramez	3ĳ
 João Carbone	3EF
-João Cardoso	2Fmĳ
+João Cardoso	2Fmĳǧ
 João Cardoso de Meneses e Sousa|João Cardoso de Meneses e Sousa, Baron of Paranapiacaba	3qwĲĳ
-João Carlos Costa|João Carlos	1C
-Joao Carlos	1Fg
+João Carlos Costa|João Carlos	1Cǭ
+Joao Carlos	1Fgǧ
 João Carlos Albuquerque	3Ĳ
 João Carlos Almeida	1Eī
-João Carlos Almeida Leandro	3EF
+João Carlos Almeida Leandro	3EFǧ
 João Carlos Alves de Vasconcelos Ribeiro	3d
-João Carlos Amaral Marques Coimbra	3EF
+João Carlos Amaral Marques Coimbra|João Coimbra	3EFǞǧ
 João Carlos Ângelo	1CEF
-João Carlos Araújo Fonseca Silva	3EF
+João Carlos Araújo Fonseca Silva|Talocha	3EFǧ
 João Carlos Bacelar	3ĳ
 João Carlos Bacelar Batista	3ĳ
 João Carlos Bacelar Filho	3ĳ
 João Carlos Barroso	3ı
-João Carlos Batista Pinheiro	3BCE
+João Carlos Batista Pinheiro	3BCEǍǟǭ
 João Carlos Bozzo Nascimento	3ı
 João Carlos Callixto|João Carlos Calixto	3W
 João Carlos Campos Wisnesky	3BEĔ
@@ -370,44 +372,45 @@ João Carlos de Almeida Peixoto	3ĳ
 João Carlos de Castro Cavalcanti	3ck
 João Carlos de Castro Ferreira	3BE
 João Carlos de Oliveira	2ĳ
-João Carlos dos Santos	2CĠ
-João Carlos dos Santos Torres	3BE
-João Carlos Ferreira Capela|João Carlos Ferreira	3EF
+João Carlos dos Santos	2CĠǋǎǭ
+João Carlos dos Santos Torres	3BEǋ
+João Carlos Ferreira Capela|João Carlos Ferreira	3EFǧ
 João Carlos Forssell Neto	3ĳ
 João Carlos Galhardo	3p
 João Carlos Garrote Paiva	3EF
 João Carlos Gastal	3ĳ
 João Carlos Gonçalves Filho	3BE
-João Carlos Heidemann	3BEg
+João Carlos Heidemann	3BEgǟ
 João Carlos Jordão	3AE
 João Carlos Marinho Silva|João Carlos Marinho	3qwĴ
 João Carlos Massinatori	3EV
-João Carlos Nogueira Amorim	3EF
+João Carlos Nogueira Amorim	3EFǧ
 João Carlos Nunes Abreu	3W
 João Carlos Oliveira da Silva	3ĳ
 João Carlos Pardal	3ĳ
-João Carlos Pereira	1CEF
+João Carlos Pereira	1CEFǧ
 João Carlos Pereira Leite	3Ĳĳ
-João Carlos Pires de Deus	3CEF
-João Carlos Reis Graça	3EF
+João Carlos Pinto Chaves	3ǈǭ
+João Carlos Pires de Deus	3CEFǧ
+João Carlos Reis Graça	3EFǞǧ
 João Carlos Ribeiro de Navarro	3ĳ
 João Carlos Rocha	3BE
-João Carlos Rocha Vicente	3EF
+João Carlos Rocha Vicente	3EFǧ
 João Carlos Rodrigues	1BEġ
-João Carlos Rodrigues da Costa	3CEFW
+João Carlos Rodrigues da Costa	3CEFWǞǧ
 João Carlos Saad	3Ĳ
 João Carlos Salles Pires da Silva	3f
 João Carlos Senna-Martínez	3c
 Joao Carlos Silva	1o
-João Carlos Silva Faria	3EF
+João Carlos Silva Faria	3EFǧ
 João Carlos Siqueira	3ĳ
 João Carlos Tavares Fidalgo	3ě
-João Carlos Teixeira	2EF
+João Carlos Teixeira	2EFǐǧǯ
 João Carlos Teixeira Gomes	3wĲ
 João Carlos Tourinho Dantas	3ĳ
 João Carlos Vital	3ĳ
 João Carlos Wanderley	3ĳ
-João Carneiro	3EF
+João Carneiro	3EFǧ
 João Carneiro da Silva Rego	3ĳ
 João Carqueijeiro	3s
 João Carreira Bom	3W
@@ -415,8 +418,8 @@ João Carrington da Costa	3c
 João Cartaxo Alves	3ĝ
 João Caruso MacDonald	3ĳ
 João Caruso Scuderi	3ĳ
-João Carvalho	1EFm
-João Cassiano|John Cassian	2Wė
+João Carvalho	1EFmǞǧǯ
+João Cassiano|John Cassian	2Wėǻ
 João Castel-Branco Goulão	3Ĕ
 João Castelo	3ĳ
 João Castro Silva	1s
@@ -435,7 +438,7 @@ João Chede	3ĳ
 João Chianca	3E
 João Chiarini	3Ĳ
 João Chichorro	3p
-João Chissano	3CEF
+João Chissano	3CEFǪ
 João Cid	3Wp
 João Cinamo|John Kinnamos	2Wě
 Joao Cirilo Muniz	3mĨ
@@ -459,16 +462,16 @@ João Cordeiro	3ĳ
 João Cordeiro da Silva	3m
 João Cordovil	3EX
 João Corrêa de Bittencourt	3ĳ
-João Correia	2EFĬĳ
+João Correia	2EFĬĳǞǧ
 João Correia de Oliveira	3W
 João Correia Manuel Aboim	3W
 João Correia Rebelo	3r
 João Côrtes	3ı
 João Coser	3ĳ
 João Cosme Santos Guerreiro	3ct
-João Costa	1EFNW
+João Costa	1EFNWǧ
 João Costa Amorim	3ES
-João Costa Gomes	1EF
+João Costa Gomes	1EFǧ
 João Costa Lima Neto	3AEN
 João Costa Menezes	3ad
 Joao Costa Neto	3BE
@@ -476,19 +479,19 @@ João Costa Ribeiro Filho	3ĳ
 João Craveiro	3a
 João Cravo	3ES
 João Crevelim	3BEğ
-João Crisóstomo|John Chrysostom	1EW
+João Crisóstomo|John Chrysostom	1EWǻ
 João Crisóstomo da Rocha Cabral	3ĳ
 João Crisóstomo de Abreu e Sousa	3ĝ
 João Crisóstomo de Oliveira	3ĳ
 João Crisóstomo Pacheco	3Ĳ
 João Crispiniano Soares	3ĳ
-João Cristiano de Araújo	3BE
+João Cristiano de Araújo	3BEǈ
 João Cristino da Silva	3p
 João Cristóvão Moreira	3W
-João Cruz	1BEF
+João Cruz	1BEFǞǧ
 João Cruz Costa	1fě
 João Cubas	3BE
-João Cucúzeles|John Koukouzeles	3mė
+João Cucúzeles|John Koukouzeles	3mėǼ
 João Cumno|John Choumnos	3W
 João Cunha	2AEĳ
 João Cunha e Silva	3ET
@@ -520,18 +523,18 @@ João da Mata de Oliveira Roma	3W
 João da Mata Machado	3ĳ
 João da Matta	3hm
 João Daniel	1Wĳ
-João Daniel Mendes Real	3EF
+João Daniel Mendes Real	3EFǧ
 João Daniel Santos	1EF
 João Daniel Tikhomiroff	3d
-João da Nóvoa|João de Nóvoa	2Q
+João da Nóvoa|João de Nóvoa	2QǼ
 João Dantas	3ĳ
 João da Paula	1ES
 João da Rocha	3W
-João da Rocha Ribeiro	3EF
+João da Rocha Ribeiro	3EFǞǧ
 João da Rocha Ribeiro Dias	3ĳ
 João da Sérvia	3ė
 João Henrique da Silva|João da Silva	3BEU
-João da Silva	1EFps
+João da Silva	1EFpsǞǧ
 João da Silva Caldeira	3ck
 João da Silva Campos Fluminense	3m
 João da Silva Carrão	3ĳ
@@ -570,16 +573,16 @@ João de Biclaro|John of Biclaro	3ě
 João de Brito	3p
 João de Bruçó	3m
 João de Burgo Miller|Jon de Burgh Miller	3W
-João de Cangas|Xohán de Cangas	3Wm
+João de Cangas|Xohán de Cangas	3WmǵǼ
 João de Carvalho	1aĳ
 João de Carvalho e Vasconcellos	3cy
 João de Carvalho Oliveira	3ĳ
 João de Carvalho Sá	3Ĳĳ
-João de Castilho	3r
-João de Castro	1QW
+João de Castilho	3rǼ
+João de Castro	1QWǼ
 João de Castro Osório	3W
 João de Citópolis|John of Scythopolis	3W
-João de Deus	3Wa
+João de Deus	3Waǵ
 João de Deus Antunes	3ĳ
 João de Deus Antunes Pinto	3W
 João de Deus Barbosa de Jesus	3ĳ
@@ -611,11 +614,11 @@ João de Laet|Joannes de Laet	3Ğ
 João de Lebre e Lima	3W
 João de Lemos	3W
 João de Lemos Gomes	3p
-João Delgado	3EFcrt
+João Delgado	3EFcrtǧ
 João de Lima Teixeira	3Ĳĳ
 João de Lira Tavares	3ĳ
-João de Lisboa	3EQS
-João de Lobeira|João Lobeira	3Wm
+João de Lisboa	3EQSǼ
+João de Lobeira|João Lobeira	3Wmǵ
 João de Lodi|John of Lodi	3ė
 João de Loureiro	2WctyĔ
 João de Lucca	3N
@@ -625,7 +628,7 @@ João de Magalhães	3Q
 Joāo de María	1BE
 João de Matos	3ĝ
 João de Matos Antunes Varela	3W
-João de Matos Moura Lourenço|João Lourenço	3EF
+João de Matos Moura Lourenço|João Lourenço	3EFǞǧǮ
 João de Meira	3Wě
 João de Mello Macedo	3w
 João de Melo	3W
@@ -641,6 +644,7 @@ João de Oliveira	1Ĳ
 João de Oliveira Rosa	3ĳ
 João de Oliveira Souza	3ĳ
 João de Paiva Menezes	3ĳ
+João de Patmos|John of Patmos	2ǻ
 João de Pina Cabral	3cě
 João de Prócida|John of Procida	3Ĕ
 João Derly	3ĳ
@@ -649,7 +653,7 @@ João de Sá	3Q
 João de Sahagún|John of Sahagún	3ė
 João de Salisbury|John of Salisbury	2Wě
 João de Santa Bárbara	3ĳ
-João de Santarém	3Q
+João de Santarém	3QǼ
 João de Santo Tomás|John of St. Thomas	3f
 João de Scantimburgo	3Ĳ
 João de Segadas Viana	3ĳ
@@ -675,20 +679,21 @@ João Dias Afonso	3W
 João Dias de Carvalho	3ĳ
 João Dias de Castro	3ĳ
 João Dias Talaia Sotomaior	3W
-João Dickson Carvalho	3BE
+João Dickson Carvalho	3BEǍ
 João Didelet	3a
-João Diogo	3EF
-João Diogo Alves Rodrigues	3EF
+João Diogo	3EFǧ
+João Diogo Alves Rodrigues	3EFǧ
 João Diogo Jennings	3BE
-João Diogo Serpa Meira	3EF
+João Diogo Serpa Meira	3EFǧ
 João Dirceu Nazzari	3ĳ
 João Divino Dorneles	3ĳ
 João Dixo	3p
 João do Couto Silva	3rs
 João do Éfeso	2W
+João do Egito|John of Egypt	3ǻ
 João Domingos Bomtempo	3hmĨ
 João Domingos Fassarella	3ĳ
-João Domingos Pinto	2CEF
+João Domingos Pinto	2CEFǞǧǭ
 João Domingues	3ET
 Abade Arede|João Domingues Arêde	3ě
 João Donato	3Ā
@@ -707,13 +712,13 @@ João dos Reis de Sousa Dantas	3ĳ
 João dos Reis Gomes	3Waf
 João dos Santos	1BE
 João dos Santos Ala	3p
-João dos Santos Ferreira	3BE
+João dos Santos Ferreira	3BEǍ
 João Drumond	3ĳ
-João Duarte	2EFs
+João Duarte	2EFsǧ
 João Duarte Dantas	3Ĳ
 João Duarte de Sousa	3ě
 João Duarte Lisboa Serra	3ĳ
-João Duarte Vieira Pereira|João Duarte Pereira	3EF
+João Duarte Vieira Pereira|João Duarte Pereira	3EFǞǧ
 João Dubraz	3W
 João Duns Escoto|John Duns Scotus	1Wf
 João Durval Carneiro	3ĳ
@@ -721,7 +726,7 @@ João Dutra	3cky
 João Eduardo Cerdeira de Santana	3ĳ
 João Eduardo Lobo de Moura	3W
 João Eleutério	3m
-João Elias	1EFawıĲ
+João Elias	1EFawıĲǪ
 João Elias da Cunha	3hm
 João Elias Neto	3ĳ
 João Elísio Ferraz de Campos	3ĳ
@@ -733,9 +738,9 @@ João Erick	3BEģ
 João Ernesto	1m
 João Ernesto I, Duque de Saxe-Weimar|John Ernest I, Duke of Saxe-Weimar	3ĝ
 João Ernesto Viriato de Medeiros	3ĳ
-Joao Escobar	3EF
+Joao Escobar	3EFǫ
 João Escoto Erígena|Johannes Scotus Eriugena	1Wf
-João Escoval	3EF
+João Escoval	3EFǞǧ
 João Esteves de Oliveira	3ě
 João Estivalet Pires	3ĳ
 João Eurico Matta	3wĳ
@@ -752,10 +757,10 @@ João Fabricio de Melo Sarmento	3cky
 João Fachini	3ĳ
 João Facundo de Castro Meneses	3ĳ
 João Fahrion	3bp
-João Paulo Silva Freitas Fajardo|João Fajardo	3EF
+João Paulo Silva Freitas Fajardo|João Fajardo	3EFǧ
 João Falcão	2EadwīıĲĳ
 João Fanfa Ribas	3ĳ
-João Fantoni	3C
+João Fantoni	3Cǋǝ
 João Faria da Costa	3r
 João Faria Vianna	3bp
 João Faustino	3ĳ
@@ -765,22 +770,23 @@ João Felipe	1BE
 João Felipe Antunes	3BEğ
 João Felipe Coelho	3AE
 João Felipe de Saboia Ribeiro	3w
+João Félix	1Ǯ
 João Félix de Andrade Filho	3ĳ
 João Fellet	3Ĳ
 João Fenerich	3ı
 João Fera	3mā
-João Fernandes	1EFKPQSmĬı
+João Fernandes	1EFKPQSmĬıǧ
 João Fernandes de Herédia|Juan Fernández de Heredia	2ĝ
 João Fernandes de Leão e Pacheco|Juán Fernández de León	3Q
 João Fernandes de Lima	3ĳ
 João Fernandes de Sousa	3ĳ
-João Fernandes Lavrador	3Q
+João Fernandes Lavrador	3QǼ
 João Fernando	1E
 João Fernando Pontual Coutinho	3ĳ
 João Ferrador	3a
 João Ferrari	3EF
 João Ferraz	3E
-João Ferreira	1Fcyğī
+João Ferreira|Bigode	1FcyğīǌǍǧǭ
 João Ferreira de Almeida	3W
 João Ferreira de Araújo Pinho	3ĳ
 João Ferreira de Moura	3ĳ
@@ -795,14 +801,14 @@ João Ferreira-Rosa	3m
 João Fersura	3BE
 João Fiadeiro	3n
 João Fidalgo	3EV
-João Figueiredo	2ĝ
+João Figueiredo	2ĝǌǬǽ
 João Filgueiras Lima	3bp
 João Filho	3w
-João Filipe	3Ģ
+João Filipe	3ĢǍǎ
 João Filipe Bettendorff	3p
-João Filipe Caldas Amorim	3EF
+João Filipe Caldas Amorim	3EFǧ
 João Filipe Pereira	3ĳ
-João Filipe Pereira Freitas	3EF
+João Filipe Pereira Freitas	3EFǧ
 João Filipe Poceiro	3EF
 João Filopono|John Philoponus	2Wcft
 João Firmino Cabral	3w
@@ -810,7 +816,7 @@ João Fischer	1ĳ
 João Flor dos Santos Neto	3cky
 João Florêncio Gomes	3cky
 João Florentino Meira de Vasconcelos	3ĳ
-João Fonseca	2CFg
+João Fonseca	2CFgǞǧ
 Fonseca Amaral|João Fonseca Amaral	3W
 João Fontes	3ĳ
 João Fragoso	3s
@@ -832,9 +838,9 @@ João Francisco Favaro Amaral	3EF
 João Francisco Garcia	1Qı
 João Francisco Lisboa	3Ĳ
 João Francisco Lopes Rodrigues	3bp
-João Francisco Maia	3EF
+João Francisco Maia	3EFǞǧ
 João Francisco Marques	3W
-João Francisco Mendonça Júnior	3EF
+João Francisco Mendonça Júnior	3EFǧǪ
 João Francisco Nóbrega da Silva	3BCEğ
 João Francisco Vieira Braga	3ĳ
 João Franco Barreto	3W
@@ -848,8 +854,8 @@ João Frederico Normano|J. F. Normano	3ě
 João Freire Correia	3d
 João F.R. Tonini	3cy
 João Fumaça	3EF
-João Gabriel	1FS
-João Gabriel Vasconcellos|João Gabriel	3ı
+João Gabriel	1FSǋǤǬǮǯ
+João Gabriel Vasconcellos|João Gabriel	3ıǴ
 João Gabriel da Silva	3BE
 João Gabriel da Silva Teles	3BE
 João Gabriel de Lima	3wĲ
@@ -857,19 +863,20 @@ João Gabriel Farinello Rosa	3BE
 João Gabriel Filogiônio Gaetti	3BE
 João Gabriel Santos Souza	3AEī
 João Gabriel Silveira	3AE
-João Galaz	3EF
+João Gaddi|John Gaddi	3ǻ
+João Galaz	3EFǞ
 João Galeão Carvalhal	3ĳ
 João Galeão Carvalhal Filho	3ĳ
-João Galo	3EF
+João Galo	3EFǧ
 João Galvão Mexia de Sousa Mascarenhas	3W
-João Gamboa	3EF
+João Gamboa	3EFǧ
 João Garcia|João Garci	1E
-João Garcia de Guilhade	3Wm
+João Garcia de Guilhade	3Wmǵ
 João Garcia Miguel	1Wa
 João Garizo do Carmo|João Garizo de Carmo	3r
 João Gaspar Rosa	3ĳ
 João Gaspar Simões	3Wě
-João Gastão	3EF
+João Gastão	3EFǪ
 João Geraldo	3E
 João Geraldo Kuhlmann	3cky
 João Geraldo Piquet Carneiro	3ĳ
@@ -877,13 +884,13 @@ João Gerdau	3Ğ
 João Ghelfi	3bp
 João Gião	3C
 João Gibin	3Om
-João Gil	1EFacmy
+João Gil	1EFacmyǧ
 João Gilberto	2uĒ
 João Gilberto Lucas Coelho	3ĳ
-João Gil Dias	3EF
+João Gil Dias	3EFǧ
 João Glama Ströberle	3p
-João Godinho	3EFg
-João Góis	3EF
+João Godinho	3EFgǧ
+João Góis	3EFǧ
 João Gomes da Silva	3r
 João Gomes da Silveira Mendonça	3ĳ
 João Gomes de Abreu	3W
@@ -895,21 +902,21 @@ João Gomes Freire	3ĳ
 João Gomes Moreira	3ĳ
 João Gomes Ribeiro Filho	3ĝ
 João Gomez de Araújo	3m
-João Gonçalves	2EFmp
-João Gonçalves Correia Pires	3EF
+João Gonçalves	2EFmpǞǧ
+João Gonçalves Correia Pires	3EFǞǧ
 João Gonçalves de Amorim Sobrinho	3ĳ
 João Gonçalves de Oliveira	3ĳ
 João Gonçalves de Sá	3ĳ
 João Gonçalves dos Reis	3ĳ
 João Gonçalves Filho	3N
-João Gonçalves Zarco	2Q
+João Gonçalves Zarco	2QǼ
 João Gonçalves Zarco da Câmara	3W
 João Gonzalez	1dm
 João Gordo	3Ĳ
 João Gorópio Becano|Johannes Goropius Becanus	3cyĔě
-João Goulart	2EF
-João Graça	3EF
-João Gradíssimo	3EF
+João Goulart	2EFǧ
+João Graça	3EFǧ
+João Gradíssimo	3EFǧ
 Joao Granate	3E
 João Grandão	3ĳ
 João Grande	3m
@@ -917,6 +924,7 @@ João Grangeiro	3AEV
 João Grave	3W
 João Grego	3Q
 João G. Ribeiro	1p
+Joao Grimaldo	1ǫǮ
 João Grosso	3EKa
 João Gualberto	3ĳ
 João Gualberto Bittencourt	3ĳ
@@ -924,16 +932,16 @@ João Gualberto Torreão da Costa	3ĳ
 João Guedes	3Ea
 João Guerreiro	3EK
 João Guido	1ĳ
-João Guilherme Leme Amorim|João Guilherme	3BE
+João Guilherme Leme Amorim|João Guilherme	3BEǊ
 João Guilherme	2FI
 João Guilherme Ávila	3amı
 João Guilherme Daddi	3mĨ
 João Guilherme de Aragão	3wĳ
-João Guilherme Estevão da Silva	3BE
+João Guilherme Estevão da Silva	3BEǟ
 João Guilherme Faria da Costa	3r
 João Guilherme Fischer	3ckwy
-Joao Guilherme Garcia	3CEF
-João Guilherme Gonçalves Sousa	3EF
+Joao Guilherme Garcia	3CEFǬ
+João Guilherme Gonçalves Sousa	3EFǧ
 João Guilherme Lameira Bittencourt	3ĳ
 João Guilherme Ratcliff	3W
 João Guilherme Ripper	3hm
@@ -947,7 +955,7 @@ João Henrique Böhn	3ĝ
 João Henrique Caldas|João Henrique Holanda Caldas	3ĳ
 João Henrique Carneiro	3ěĳ
 João Henrique de Almeida Sousa	3ĳ
-João Henrique de Andrade Amaral	3BEģ
+João Henrique de Andrade Amaral	3BEģǈǟ
 João Henrique de Souza	3ĳ
 João Henrique dos Santos de Souza	3BE
 João Henrique Enes Ulrich|João Henrique Ulrich	3W
@@ -959,13 +967,14 @@ João Henrique Ulrich, Jr.|João Henrique Ulrich Junior	3w
 João Henrique Zahdi Ricetti	3cy
 João Herbert Érico Colin	3ĳ
 João Herculino de Souza Lopes	3ĳ
-João Hericles Nascimento De Lima|Joao Maria Lima do Nascimento	3BE
+João Hericles Nascimento De Lima|Joao Maria Lima do Nascimento	3BEǟ
 João Herlânder da Costa Vieira	3E
 João Hermano de Carvalho	3ĳ
 João Hermeto Coelho de Amarante	3W
-João Hernani Rosa Manucho Barros|Manucho Barros	3EF
+João Hernani Rosa Manucho Barros|Manucho Barros	3EFǪ
 João Herrmann Neto	3ĳ
 João Hickling Anglin	3W
+João Hircano|John Hyrcanus	2ǻ
 João Hogan	3p
 Joao Hou	3E
 João I, Conde de Foix|John I, Count of Foix	3ĝ
@@ -973,9 +982,9 @@ João I (II) de Alexandria|Pope John I (II) of Alexandria	3ė
 João I de Brabante	2Wm
 João Igor Carvalho	1ĳ
 João Igor Oliveira de Santana	3BEģ
-João II de Jerusalém	3ė
+João II de Jerusalém|John II	3ėǻ
 João II de Ribagorza	3ĝ
-João II, Duque de Lorena|John II, Duke of Lorraine	2W
+João II, Duque de Lorena|John II, Duke of Lorraine	2WǵǼ
 João II Gabegiano|Hovhannès II Gabeghian	3ė
 João III de Ozum	3fė
 João III Ducas Vatatzes|John III Doukas Vatatzes	2ė
@@ -986,7 +995,7 @@ Joao Inacio de Jesus Cerqueria	3BE
 João Inácio Júnior	3Ĳ
 João Inácio Padilha	3wĲ
 João Inácio Rodrigues do Carmo	3ĳ
-João Infante	3Q
+João Infante	3QǼ
 João Ises|John Ises	3ĝ
 João Itiberê da Cunha	3w
 João IV de Portugal|John IV of Portugal	1m
@@ -997,18 +1006,18 @@ João Jacob Ramos	1E
 João Jacques Henri Montandon	3ĳ
 João Jaime	1ĳ
 João Janeiro	3C
-João Jaquité	3EF
+João Jaquité	3EFǪ
 João Jardim	3AEd
 João Jardim de Vilhena	3W
 João Jens	1AE
 João Jesus	1a
 João Joaquim da Cunha Rego Barros	3ĳ
 João Joaquim dos Santos	3Eī
-Joao Johanning	3EF
+Joao Johanning	3EFǪ
 João Jones Gonçalves da Rocha	3ĳ
 João Jordani	3m
 João Jorge	1BE
-João Jorge da Saxónia	3ĝ
+João Jorge da Saxónia|Prince Johann Georg of Saxony	3ĝǽ
 João Jorge de Pontes Vieira	3ĳ
 João Jorge Ferreira Couto	3EF
 João Jorge I de Saxe-Eisenach|John George I, Duke of Saxe-Eisenach	3ĝ
@@ -1054,38 +1063,39 @@ João José Lopes Mendes Ribeiro	3ĳ
 João José Sinel de Cordes|João José Ludovice Sinel de Cordes	3ĝ
 João José Luiz Vianna|João José Luiz Viana	3ckt
 João José Pedrosa	3ĳ
-João José Pereira	1E
+João José Pereira	1EǞ
 João José Pinheiro	3ĳ
 João José Pompeo	3ı
 João José Reis	3w
 João José Samouco da Fonseca	3W
 João José Teodoro da Costa	3Ĳĳ
 João José Tinoco	3r
-Joao Joshimar Rojas	3EF
+Joao Joshimar Rojas	3EFǙǫ
 João Juarez Bernardes	3ĳ
 João Junges	3cky
 João Junqueira	3Eī
 João Juracy Palhano Freire	3ĳ
 João Justiniano da Fonseca	3qw
-João Justino Amaral dos Santos	2Ġģ
+João Justino Amaral dos Santos|Amaral	2Ġģǭ
 João Juvêncio Ferreira de Aguiar	3ĳ
 João Keating	3w
+João Klauss de Mello|João Klauss	3Ǯ
 João Kléber	3Ĳ
 João Köpke	3w
-Kosilek|João Kosilek Júnior	3BE
-João Lacerda Filho	3BCE
+Kosilek|João Kosilek Júnior	3BEǟ
+João Lacerda Filho	3BCEǌ
 João Lagarto	3a
 João Lagos	3ET
 João Lamego Netto	3ĳ
-João Lameira	3EF
-Lanzoninho|João Lanzoni	3C
+João Lameira	3EFǧ
+Lanzoninho|João Lanzoni	3Cǟ
 João Lara Mesquita	3Ĳ
-João Laranjeira	3EF
+João Laranjeira	3EFǞǧ
 João Larocca	3cy
 João Leal Neto	3BCE
 João Leão	3ěĳ
-João Leitão Gonçalves Manuel	3EFg
-João Leite da Silva Neto	3BEgĳ
+João Leitão Gonçalves Manuel	3EFgǧ
+João Leite da Silva Neto	3BEgĳǌ
 João Leite da Silva Ortiz	3Q
 João Leite de Azevedo	3m
 João Leite Neto	3Ĳ
@@ -1095,11 +1105,11 @@ João lemos Esteves	3W
 João Lenhari	3m
 João Leocádio da Silva	3m
 João Leonardo|Giovanni Leonardi	1ė
-João Leonardo de Paula Reginato	3BE
+João Leonardo de Paula Reginato	3BEǟ
 João Leonardo Risuenho do Rosário	3BE
 João Leonir Dall'Alba	3w
 João L. Guilherme	3cy
-João Lima	1EFī
+João Lima	1EFīǧ
 João Lima Guimarães	3ĳ
 João Lino Braun	3ĳ
 João Lins Vieira Cansanção de Sinimbu	3ĳ
@@ -1117,7 +1127,7 @@ João Lopes Marques	3W
 João Lopes Pedro	3EF
 João Loredo	3ı
 João Loureiro	3m
-João Lourenço	2EFaĬ
+João Lourenço	1EFaĬǽ
 João Lourenço Monteiro	3cfy
 João Lourenço Pais de Sousa	3ĳ
 João Lourenço Porto	3ĳ
@@ -1125,6 +1135,7 @@ João Lourenço Rebelo	3m
 João Louro	3p
 João Loy	3a
 João Lucas	1Fğ
+João Nuno da Silva Cardoso Lucas|João Lucas	3EFǧ
 João Lucas Cardoso	3BE
 João Lucas & Marcelo	3m
 João Lucas Marques Barbosa	3ckt
@@ -1132,7 +1143,7 @@ João Lucas Reis da Silva	3T
 João Lúcio Brandão	3qwĲ
 João Lúcio de Azevedo	3cky
 João Lúcio Magalhães Bifano	3ĳ
-João Lúcio Pousão Pereira	3W
+João Lúcio Pousão Pereira	3Wǵ
 João Luís Alves	1wĳ
 João Luís Barreto Guimarães	3WĔ
 João Luis Cardoso	3c
@@ -1144,7 +1155,7 @@ João Luís de Farias Santos	3ĳ
 João Luís do Livramento	3ĳ
 João Luís Ferreira	1ĳ
 João Luís Ferreira de Melo	3ĳ
-João Luís Martins	1CEF
+João Luís Martins	1CEFǧ
 João Luís Nabo	3m
 João Luiz Ramires Vieira|João Luiz	3BE
 João Luiz	1ĳ
@@ -1152,8 +1163,8 @@ João Luiz Alves Soares	3EF
 João Luiz da Ros	3AE
 João Luiz de Carvalho	3ĳ
 João Luiz de Freitas	3ĳ
-João Luiz dos Santos	3BE
-João Luiz Ferreira Baptista	3BE
+João Luiz dos Santos	3BEǈ
+João Luiz Ferreira Baptista	3BEǈ
 João Luiz Ferreira da Silva	3BE
 João Luiz Filgueiras de Azevedo	3ck
 João Luiz Gasparini	3cky
@@ -1180,34 +1191,34 @@ João Maia de Loureiro	3W
 João Maia Ferreira	3m
 João Maio	3AES
 João Malalas|John Malalas	2ě
-João Maldonado|Juan Maldonado	3f
-João Maleck	3EF
+João Maldonado|Juan Maldonado	3fǼ
+João Maleck	3EFǫǬ
 João Malheiros	3ĳ
 João Mamicônio|John Mamikonean	3ě
 João Mangabeira	3ĳ
 João Manoel de Borba Neto	3ĳ
 João Mansur	3ĳ
-João Manuel	1EF
+João Manuel	1EFǧ
 João Manuel Abreu	3Wct
 João Manuel Antonio do Amaral Franco	3cy
-João Manuel Antunes Dias	3EF
+João Manuel Antunes Dias	3EFǞǧ
 João Manuel da Costa Félix Oom	3s
 João Manuel de Carvalho	3ĳ
 João Manuel de Castela	2W
 João Manuel de Jesus Brito	3EĬ
 João Manuel de Sousa	3ĳ
-João Manuel Dinis	3EF
+João Manuel Dinis	3EFǧ
 João Manuel Espregueira Mendes	3Ĕ
 João Manuel F. Miguel	3EU
 João Manuel Fogaça	3cy
 João Manuel Lopez Prates	3C
 João Manuel Pereira da Silva	3qěĲĳ
-João Manuel Pinto	1CEF
+João Manuel Pinto	1CEFǞǧ
 João Manuel Ribeiro	1W
 João Manuel Serra	3a
-João Manuel Vinhas Festas	3EF
+João Manuel Vinhas Festas	3EFǧ
 João Manzarra	3a
-João Marçal	3EFp
+João Marçal	3EFpǧ
 João Marcelino	3EĬ
 João Marcelino de Mesquita Pimentel	3W
 João Marcelino de Sousa Gonzaga	3ĳ
@@ -1219,7 +1230,7 @@ João Marcelo Gaspar	3AEĬ
 João Marcelo Pais de Rezende	3cky
 João Marchetti	3bps
 João Márcio Arrais	3BE
-João Marcos|John Mark	1gėġ
+João Marcos|John Mark	1gėġǉǻ
 João Marcos Alves Ferreira	3BE
 João Marcos Andrade	3BE
 João Marcos Bezerra do Ó	3ckt
@@ -1235,17 +1246,17 @@ João Maria Franco de Camargo	3cy
 João Maria Loureiro	3W
 João Maria Mendes	3W
 João Maria Menezes Bezerra	3BCE
-João-Maria Nabais	3WĔ
+João-Maria Nabais	3WĔǵ
 João Maria Tudela	3m
 João Maria Ventura Trindade	3r
 João Marinho	3E
-João Mário	1EFp
-João Mário Ferreira Oliveira	3CEF
+João Mário	1EFpǪǯ
+João Mário Ferreira Oliveira	3CEFǧ
 João Mário Grilo	3d
-João Mário Neto Lopes	3EF
-João Mário Nunes Fernandes	3EF
+João Mário Neto Lopes	3EFǧǮ
+João Mário Nunes Fernandes	3EFǪ
 João Mario Ribeiro	1EX
-João Marques	3EF
+João Marques	3EFǧ
 João Marques de Oliveira	3p
 João Marques de Vasconcellos	3ĳ
 João Marques dos Reis	3ĳ
@@ -1258,24 +1269,24 @@ João Mascarenhas	3W
 João Massé	3r
 João Massena Melo	3ĳ
 João Matias	1EĬ
-João Matos	3EF
+João Matos	3EFǧ
 João Matos Cunha	3E
 João Maurício de Medeiros	3ĳ
 João Maurício de Nassau|John Maurice, Prince of Nassau-Siegen	2ĝ
 João Maurício Wanderley|João Maurício Vanderlei, Baron of Cotegipe	3ĳ
-João Mauropos|John Mauropous	3Wė
-João Mawete	3EF
+João Mauropos|John Mauropous	3Wėǵ
+João Mawete	3EFǞǪ
 João Maxêncio|Joannes Maxentius	3W
 João Maximiano Mafra	3bps
-João Mazive	3EF
+João Mazive	3EFǪ
 João Medeiros	3EĬ
 João Medina	3Wf
 João Medina Corte-Real	3c
 João Melchíades Ferreira da Silva	3qw
 João Mellão Neto	3Ĳĳ
 João Mello	3m
-João Melo	3W
-João Mendes	2BEFdĳ
+João Melo	3Wǵ
+João Mendes	2BEFdĳǦǧ
 João Mendes da Costa Filho	3ĳ
 João Mendes de Almeida	3Ĳĳ
 João Mendes de Almeida Júnior	3ĳ
@@ -1290,47 +1301,48 @@ João Menezes	3T
 João Menezes Dória	3ĳ
 João Miguel|João Miguel Serrano Leonelli	1BEd
 João Miguel Pinto da Silva|João Miguel	3BE
-João Miguel Afonso Fernandes	3EF
+João Miguel Afonso Fernandes	3EFǧ
 João Miguel Alves-Nunes	3cky
-João Miguel Barbosa Moreira	3EF
+João Miguel Barbosa Moreira	3EFǧ
 João Miguel Brazão Rodrigues	3E
-João Miguel Cândido Duarte	3EF
+João Miguel Cândido Duarte	3EFǧ
 João Miguel Coelho Borges	3W
-João Miguel da Cunha Teixeira	3CEF
+João Miguel da Cunha Teixeira	3CEFǧ
 João Miguel de Matos Nogueira	3cy
 João Miguel dos Santos Simões	3W
 João Miguel Espiridião	3ĳ
 João Miguel Fernandes Jorge	3W
-João Miguel Macedo Silva	3EFg
+João Miguel Macedo Silva	3EFgǧǬ
 João Miguel Marques	3E
 João Miguel Melo Oliveira	3EF
 João Miguel Neto	3AE
 João Miguel Rodrigues	1a
 João Miguel Tavares	3W
 João Miguel Torrão	3E
-João Miguel Traquina André	3EF
+João Miguel Traquina André	3EFǧ
 João Miguel Vitaca	3ĳ
-João Miguel Xavier	1EF
+João Miguel Xavier	1EFǧ
 João Milanez	3Ĳ
 João Miller Guerra	3d
 João M. Leite	3cy
-João Modesto	3BE
+João Modesto	3BEǟ
 João Mohana	3w
 João Monge	3Wm
-João Moniz	3EFp
+João Moniz	3EFpǧ
 João Moniz Pereira	3p
-João Monteiro	2EFĔ
+João Monteiro	2EFĔǧ
 João Monteiro Andrade e Sousa	3r
 João Montez	3a
-Carlos Montoya|Joao Montoya	3EFmu
+Carlos Montoya|Joao Montoya	3EFmuǫ
 João Moojen de Oliveira	3cky
-João Morais	3EF
-João Moreira	2AEFp
+João Morais	3EFǞǧ
+João Moreira	2AEFpǧ
+João Vítor Rocha de Carvalho Moreira|João Moreira	3EFǧ
 João Moreira Garcez	3ĳ
 João Moreira Salles	3d
 João Morgado	3Wr
 João Mosco|John Moschus	2W
-João Mota	3a
+João Mota	3aǴ
 João Moura	3BE
 João Moura Caetano	3E
 João Moura Júnior	3E
@@ -1343,6 +1355,7 @@ João Murça Pires	3cky
 João Muxfeldt	3ĳ
 João Narciso da Silveira	3ĳ
 João Nascimento Godoi	3ĳ
+João Natailton Ramos dos Santos|Joãozinho	2ǯ
 João Natal	3ĳ
 João Negreiros	3W
 João Nepomuceno|John of Nepomuk	2ė
@@ -1360,34 +1373,34 @@ João Nicolau Carvalho	3Ĳ
 João Nicolau de Hontheim|Johann Nikolaus von Hontheim	3ě
 João Niza Ribeiro	3d
 João N. M. Farminhão	3cy
-João Nogueira	3EF
+João Nogueira	3EFǧ
 João Nogueira Penido	3ĳ
 João Norberto Coelho Neto	3ĳ
-João Novais	3EF
+João Novais	3EFǧ
 João N'Tyamba	3Eī
 João Nunes	3cmy
 João Nunes da Silva Tavares	3ĝĳ
 João Nunes de Campos	3ĳ
 João Nunes Tinoco	3r
 João Nuno Brochado	3d
-João Nuno da Silva Cardoso Lucas	3EF
 João Nuno Fonseca	3C
 João Nuno Pinto	3d
-João Nuno Rodrigues Carromeu	3CEF
+João Nuno Rodrigues Carromeu	3CEFǧ
+João, o Anão|John the Dwarf	3ǻ
 João, o Corcunda	3Wĝ
 João, o Diácono|John the Deacon	3W
 João, o Exarca|John the Exarch	3W
-João, o Geômetra|John Geometres	3Wct
+João, o Geômetra|John Geometres	3Wctǵ
 João Ogilvie|John Ogilvie	2ė
 João Olavo Souza|João Souza	3AET
 João Oliva|João Victor Marcari Oliva	3AE
-João Oliveira	1EFV
-João Oliveira Pinto	1EF
+João Oliveira	1EFVǞǧ
+João Oliveira Pinto	1EFǞǧ
 João Olivir Gabardo	3ĳ
 João Omar Macagnan	3ĳ
 João Onofre da Costa	3Eī
 João, o Profeta	3ė
-Joao Ortiz	3CEF
+Joao Ortiz	3CEFǫ
 João Osório	3ĳ
 João Osório de Castro	3W
 João Pacheco de Oliveira	3ckĲĳ
@@ -1395,37 +1408,38 @@ João Pacheco dos Santos Lima	3ĳ
 João Paciência	3r
 João Paes	3m
 João Paganella	3ĳ
-João Pais	3EF
-João Paiva	3CEFĲ
+João Pais	3EFǧ
+João Paiva	3CEFĲǞǧ
 João Paiva Raposo de Almeida	3r
 João Palha Ribeiro Telles	3E
-João Palhinha	2EF
+João Palhinha	2EFǯ
 João Palma	3ĉĸ
 João Palma-Ferreira	3W
 João Palomino	3Ĳ
 João Panji	3EF
 João Pantaleão Gonçalves Leite	3w
 João Parahyba	3Āķ
-João Paredes	3EF
+João Paredes	3EFǧǫ
 João Parrinha	3mps
 João Paternoster	3ĳ
-João Patrão	3EF
-João Paulino	3EF
-João Paulo Silva|João Paulo	1BE
+João Patrão	3EFǧ
+João Paulino	3EFǪ
+Sérgio Luís Donizetti|João Paulo	2ĠǈǟǮǯ
+João Paulo Silva|João Paulo	1BEǟ
 João Paulo|João Paulo de Lima Filho	1FğĠġ
 João Paulo Adour	3ı
 João Paulo Albuquerque Coelho	3ĳ
-João Paulo Andrade	3EF
+João Paulo Andrade	3EFǞǧ
 João Paulo Azevedo Barbosa	3BEg
 João Paulo Barbosa Leal Segundo	3ĳ
 João Paulo Barreto|Joao Paulo Lima Barreto	3ck
 João Paulo Barros	3C
 João Paulo Batista|J. P. Batista	3AEK
-João Paulo Bersch	3BE
+João Paulo Bersch	3BEǟ
 João Paulo Bessa	3Er
 João Paulo Bitello	3BE
 João Paulo Borges Coelho	3Wě
-João Paulo Brito	3EF
+João Paulo Brito	3EFǧ
 João Paulo Campos	3AE
 João Paulo Capobianco	3cy
 João Paulo Capretz Batista da Silva	3cky
@@ -1436,20 +1450,20 @@ João Paulo Cuenca	3Ĳ
 João Paulo Cunha	3ĳ
 João Paulo Daniel	1BE
 João Paulo da Silva Alves	3BE
-João Paulo da Silva Araújo	3BE
-João Paulo da Silva Gouveia Morais	3EFg
-João Paulo de Melo Paulino	3BE
-João Paulo de Oliveira	3ABEP
+João Paulo da Silva Araújo	3BEǮǯ
+João Paulo da Silva Gouveia Morais	3EFgǧ
+João Paulo de Melo Paulino	3BEǌ
+João Paulo de Oliveira	3ABEPǍ
 João Paulo de Silva	3E
 João Paulo de Souza	3ĳ
-João Paulo Dias Fernandes	2EF
-João Paulo Fabio|João Paulo di Fabio	1BE
+João Paulo Dias Fernandes	2EFǧǮ
+João Paulo Fabio|João Paulo di Fabio	1BEǟ
 João Paulo Diniz	3a
 Joao Paulo dos Santos	3E
 João Paulo Esteves da Silva	3mĀĨ
 João Paulo Felix Augusto de Almeida	3cky
-João Paulo Fernandes	3EF
-João Paulo Marangon|João Paulo Fernando Marangon	3BE
+João Paulo Fernandes	3EFǪ
+João Paulo Marangon|João Paulo Fernando Marangon	3BEǝ
 João Paulo F. Zorzanelli	3cy
 João Paulo Gomes	1c
 João Paulo Gomes da Costa	3BEğġ
@@ -1461,20 +1475,21 @@ João Paulo Heidemann	3BE
 João Paulo Ismael	3ĳ
 João Paulo Kleinübing	3ĳ
 João Paulo Krajewski	3ckyĲ
-João Paulo Lázaro Lucas	3EF
+João Paulo Lázaro Lucas	3EFǞǧ
 João Paulo Lima e Silva	3ĳ
-João Paulo Lopes Caetano	3EF
+João Paulo Lopes Caetano	3EFǧ
 João Paulo Lorenzon	3ı
 João Paulo Mendonça	3E
+João Paulo Mior	3Ǌ
 João Paulo Miranda Maria	3d
 João Paulo Monteiro de Andrade	3ĳ
-João Paulo Moreira Santos	3EF
+João Paulo Moreira Santos	3EFǧ
 João Paulo Morselli	3cy
-João Paulo Neto Martins	3EF
-João Paulo Oliveira	1BE
+João Paulo Neto Martins	3EFǞǧ
+João Paulo Oliveira	1BEǉ
 João Paulo Pereira da Silva	3BE
-João Paulo Pereira Gomes	3EF
-João Paulo Pinto Ribeiro	3EF
+João Paulo Pereira Gomes	3EFǧ
+João Paulo Pinto Ribeiro	3EFǧ
 João Paulo Pio de Abreu	3ĳ
 João Paulo Pires de Vasconcelos	3ĳ
 João Paulo P. Pena-Barbosa	3cky
@@ -1485,11 +1500,11 @@ João Paulo Rodrigues	1a
 João Paulo Sales de Souza	3BE
 João Paulo Sanches	3BCE
 João Paulo Santos	1hmĨ
-João Paulo Santos Costa	3EFg
-João Paulo Santos de Oliveira Gomes	3BE
+João Paulo Santos Costa	3EFgǞǧ
+João Paulo Santos de Oliveira Gomes	3BEǈ
 João Paulo Schmalz	3ĳ
 João Paulo Silva Martins	3BEgģ
-João Paulo Soares Almeida	3EF
+João Paulo Soares Almeida	3EFǧ
 João Paulo Sousa	1Wa
 João Paulo Sousa Lustosa	3EK
 João Paulo Tavares	3V
@@ -1497,13 +1512,14 @@ João Paulo Tavares Papa	3ĳ
 João Paulo Vinicios Rodrigues	3cky
 João Pavão Filho	3ĳ
 João Pedro	1g
-João Pedro Almeida Machado	3EF
+João Pedro Junqueira de Jesus|João Pedro	2BEǕǮ
+João Pedro Almeida Machado	3EFǧ
 João Pedro Almendra	3m
-João Pedro Araújo Correia	3EF
-João Pedro Azevedo Silva|João Pedro Silva	3EF
+João Pedro Araújo Correia	3EFǧǪ
+João Pedro Azevedo Silva|João Pedro Silva	3EFǞǧ
 João Pedro Azul	3W
 João Pedro Belfort Vieira	3ĳ
-João Pedro Belo	3EF
+João Pedro Belo	3EFǧ
 João Pedro Bonini	3AET
 João Pedro Cardoso	3ck
 João Pedro Carvalho de Morais	3ĳ
@@ -1516,7 +1532,7 @@ João Pedro da Cruz Oliveira	3EF
 João Pedro da Ponte	3ct
 João Pedro da Silva Ferreira	3ĳ
 João Pedro da Silva Freitas	3EF
-João Pedro da Silva Teixeira|João Teixeira	3EF
+João Pedro da Silva Teixeira|João Teixeira	3EFǧ
 João Pedro de Almeida Mota	3hm
 João Pedro de Andrade	3W
 João Pedro de Magalhães	3cy
@@ -1526,41 +1542,41 @@ João Pedro de Sá Mendonça	3BE
 João Pedro de Sousa Rodrigues	3BE
 João Pedro Dias Vieira	3ĳ
 João Pedro Maturano dos Santos|João Pedro dos Santos	3BEġ
-João Pedro dos Santos Gonçalves|João Pedro Santos Gonçalves	3EF
+João Pedro dos Santos Gonçalves|João Pedro Santos Gonçalves	3EFǧ
 João Pedro Falcão de Campos	3r
-João Pedro Fernandes	3EF
+João Pedro Fernandes	3EFǧ
 João Pedro Figueira	3ĳ
 João Pedro Filho	3ĳ
 João Pedro Fontenelle	3cy
 João Pedro Francisco da Silva|João Pedro Silva	3AE
+João Pedro Galvão	2ǤǮ
 João Pedro Garcia Santos Pinto	3E
 João Pedro George	1W
-João Pedro Gomes Camacho	3EF
+João Pedro Gomes Camacho	3EFǧ
 Joäo Pedro Gomes Cardim	3hm
 João Pedro Gomez da Silva	3BE
 João Pedro Gonçalves da Costa	3ĳ
-João Pedro Guerra Cunha	3EF
+João Pedro Guerra Cunha	3EFǧ
 João Pedro Gustin	3ĳ
-João Pedro Heinen	3BE
-João Pedro Henriques Neto	3EF
-João Pedro Junqueira de Jesus	2BE
-João Pedro Lima Santos	3EF
+João Pedro Heinen	3BEǟ
+João Pedro Henriques Neto	3EFǧ
+João Pedro Lima Santos	3EFǧ
 João Pedro Ludovice	3r
 João Pedro Marques	3W
 João Pedro Mendes Santos	3BE
-João Pedro Mendes Silva	3EF
+João Pedro Mendes Silva	3EFǧ
 João Pedro Mésseder	3W
-João Pedro Moreira Mendes	3EF
+João Pedro Moreira Mendes	3EFǧ
 João Pedro Murilo de Paula Morais	3BE
-João Pedro Mussica	3EF
+João Pedro Mussica	3EFǪ
 João Pedro Oliveira	1BEm
-João Pedro Oliveira Araújo	3EF
+João Pedro Oliveira Araújo	3EFǧ
 João Pedro Pais	3m
 João Pedro Palmberg	3BE
 João Pedro Pereira dos Santos	3BE
-João Pedro Pereira Silva	3EF
-João Pedro Pinto Cardoso	3EF
-João Pedro Pinto Martins	3EF
+João Pedro Pereira Silva	3EFǧǮ
+João Pedro Pinto Cardoso	3EFǞǧ
+João Pedro Pinto Martins	3EFǧǪ
 João Pedro Pio	3BE
 João Pedro Reginaldo	3BE
 João Pedro Ribeiro	1W
@@ -1574,27 +1590,28 @@ João Pedroso	3p
 João Pedro Soares de Luna	3W
 João Pedro Sorgi	3AET
 João Pedro Sousa	1CEF
-João Pedro Sousa Silva	3EF
+João Pedro Sousa Silva	3EFǧ
 João Pedro Stédile	3ě
 João Pedro Vale	3s
 João Pedro Vilardi Pinto	3BEğ
 João Pedro Xavier da Câmara	3ĳ
 João Pedro Zappa	3ı
+João Peglow	3Ǌ
 João Peixoto	3ĳ
 João Penalva	3p
 João Penca e Seus Miquinhos Amestrados	3m
 João Penedones	3c
-João Penha	3W
+João Penha	3Wǵ
 João Pereira	1CFN
-João Pereira Albertine	3EF
+João Pereira Albertine	3EFǪ
 João Pereira Bastos	3Wĝ
 João Pereira Coutinho	3W
 João Pereira Darrigue de Faro	3ĳ
 João Pereira de Almeida	3ĳ
 João Pereira de Oliveira	3s
 João Pereira Ferraz	3ĳ
-Joao Pereira Flores	3EF
-João Pereira Jamba	2EF
+Joao Pereira Flores	3EFǫ
+João Pereira Jamba|Jamba	2EFǪǭ
 João Pereira Vidal	3ĳ
 João Peres de Aboim|Johan Perez de Avoin	3Wm
 João Pernambuco	3uĀ
@@ -1603,9 +1620,9 @@ João Perry	1a
 João Pessanha	3E
 João Pessoa Cavalcanti de Albuquerque	3ĳ
 João Peste	3m
-João Pica	3EF
+João Pica	3EFǧ
 João Pilarski	3bp
-João Pimenta	3EF
+João Pimenta	3EFǧ
 Pimenta da Veiga|João Pimenta da Veiga Filho	3ĳ
 João Pimenta Lopes	3cy
 João Pina	3E
@@ -1613,7 +1630,7 @@ João Pina de Morais	3W
 João Pinheiro Chagas	2wĲĳ
 João Pinheiro da Silva	3ĳ
 João Pinheiro da Silva Filho	3ĳ
-João Pinho	3EFgĳ
+João Pinho	3EFgĳǧ
 João Pinto Coelho	3Wr
 João Pinto da Fonseca Guimarães	3Ĳ
 João Pinto da Luz	3ĳ
@@ -1624,9 +1641,9 @@ João Pires	2Eěīĳ
 João Pires Sobrinho	3AE
 João Pizolatti	3ĳ
 João Pizzolatti	3ĳ
-Joao Plata	3EF
+Joao Plata	3EFǫ
 João Policarpo dos Santos Campos	3ĳ
-João Pombeiro	3d
+João Pombeiro	3dǳ
 João Ponce de Arruda	3ĳ
 João Ponces de Carvalho	3d
 João Pôncio	3f
@@ -1640,13 +1657,13 @@ João Punaro Bley	3ĳ
 João Pupo	3d
 João Py Crespo	3ĳ
 João Queimado	3E
-João Queirós	3EF
+João Queirós	3EFǧ
 João Queiroz	3pr
 Joao Quiñónez	3EF
 João Quirino da Rocha Werneck	3ĳ
 João Rafael Alves-Oliveira	3cy
 João Rafael Ferreira|João Rafael de Barros Ferreira	1V
-João Rafael Kapango	3EFg
+João Rafael Kapango	3EFgǪ
 João Raimundo Coelho	3m
 João Ramalho|José Ramalho	3AEQS
 Joao Ramon	1BE
@@ -1654,17 +1671,17 @@ João Ramos	1EFĳ
 João Ramos do Nacimento	3AE
 João Ramos Filho	3ĳ
 João Ramos Pereira da Costa	3ck
-João Rangel	3EF
+João Rangel	3EFǧ
 João Rasteiro	3W
 João Rebello	3Dm
 João Rebelo	2EĬĳ
 João Rebouças	3mĉĨĸ
-João Rego	3EF
+João Rego	3EFǧ
 João Reinelli	3ĳ
-João Reis	2EFWap
+João Reis	2EFWapǧ
 João Renato Franco	1ĳ
 João Renato Stehmann	3cy
-João Resende	3EF
+João Resende	3EFǧ
 João Resina	3cf
 João Restiffe	3ı
 João Rezek	3ĳ
@@ -1673,15 +1690,16 @@ João Ribeiro	1EPdĳ
 João Ribeiro Cristino da Silva	3p
 João Ribeiro de Brito	3Ĳĳ
 João Ribeiro de Oliveira e Sousa	3ĳ
-João Ribeiro Oliveira	1EF
+João Ribeiro Oliveira	1EFǧ
 João Ribeiro Pessoa de Melo Montenegro	3ĳ
-João Ricardo	1WamĉĒĸ
+João Ricardo	1WamĉĒĸǵ
+João Ricardo Pereira Batalha Santos Ferreira|João Ricardo	2Ǫ
 João Ricardo Cordeiro	3W
 João Ricardo Pedro	1W
-João Ricardo Pinto Silva	3EF
+João Ricardo Pinto Silva	3EFǧ
 João Ricardo Riedi	3g
 João Ricardo Vieira Iganci	3cy
-João Ricciulli	3EF
+João Ricciulli	3EFǪ
 João Rick|Johannes Rick	1cky
 João Roberto Basílio	3BCEĠ
 João Roberto Braz	3EF
@@ -1693,7 +1711,7 @@ João Rodarte	3Ĳ
 João Rodolfo Ribeiro Gonçalves	3ĳ
 João Rodrigo	1BEa
 João Rodrigues	1EScmyĬĳ
-João Rodrigues Cabrilho|Juan Rodríguez Cabrillo	2Q
+João Rodrigues Cabrilho|Juan Rodríguez Cabrillo	2QǼ
 João Rodrigues Chaves	3ĳ
 Coriolano de Medeiros|João Rodrigues Coriolano de Medeiros	3qwĲ
 João Rodrigues da Silva Couto	3ě
@@ -1707,9 +1725,9 @@ João Rodrigues Miguel	1cy
 João Rodrigues Mouro	3r
 João Rodrigues Pereira de Almeida	3ĳ
 João Rodrigues Vieira	3p
-Joao Rodríguez	1EF
-João Roiz de Castel-Branco	3W
-Joao Rojas	2EF
+Joao Rodríguez	1EFǕǫ
+João Roiz de Castel-Branco	3Wǵ
+Joao Rojas	2EFǫ
 João Roma	3ĳ
 João Romão Ferreira da Silva	3m
 João Ronaldo da Silva	3BE
@@ -1723,25 +1741,27 @@ João Rui Guerra da Mata	3d
 João Ruiz de Castelo-Blanco	3W
 João Ruy de Queiroz Pinheiro	3ĳ
 João Sabiá	3ı
-João Sabino Mendes	3EF
-João Sacramento	3CEF
+João Sabino Mendes	3EFǧ
+João Sacramento	3CEFǧ
 João Salame Neto	3ĳ
 João Salaviza	3ad
-João Saldanha	3CĲ
+João Saldanha	3CĲǎǭ
+João Sales	3Ǯ
 João Salgueiro	3E
 João Salla	3BE
 João Sampaio	3rĳ
 João Santa Cruz	3ĳ
 João Santana	3wěĲ
 João Santa-Rita	3r
-João Santos	1CEFKNS
-João Santos Flores	3EF
+João Santos	1CEFKNSǧ
+João Santos Flores	3EFǧ
 João Santos Lopes	3Wa
 João Sarkander|John Sarkander	3ė
 João Sassetti	3E
 João Sayad	3ě
-João Schmidt	1Ģ
+João Schmidt	1Ģǯ
 João Scortecci	3w
+João Seabra	3ǳ
 João Sebastião Costa	3bp
 João Secundino	3a
 Joâo Selva	3mu
@@ -1750,7 +1770,7 @@ João Semir	3cky
 João Sena	3E
 João Senise	3ĉĸ
 João Serapião	3Ĕ
-João Serrão	3Q
+João Serrão	3QǼ
 João Sertório	3ĳ
 João Severiano da Câmara	3ĳ
 João Severiano da Fonseca	3ĝĳ
@@ -1759,11 +1779,11 @@ João Siemsen	3E
 João Sigismundo Zápolya|John Sigismund Zápolya	2m
 João Signorelli	3ı
 João Signorini	3AE
-João Silva	1BEFamĀ
+João Silva	1BEFamĀǧ
 João Silva Tavares	3Wm
 João Silveira de Sousa	3qwĳ
 João Silvério Trevisan	3dĲ
-João Simões	2EFVr
+João Simões	2EFVrǧ
 João Simões Lopes	3ĳ
 João Simões Lopes Neto	3qĲ
 João Simplício Alves de Carvalho	3ĳ
@@ -1772,12 +1792,12 @@ Joãosinho Trinta	3d
 João Skylitzes|John Skylitzes	2Wě
 João Só	3m
 João Soan de Goto|John of Goto	3ė
-João Soares	2KTW
-João Soares de Almeida Filho|João Soares Almeida Filho	3BCEġ
-João Soares Cardoso	3EF
+João Soares	2KTWǞ
+João Soares de Almeida Filho|João Soares Almeida Filho	3BCEġǊǋǟ
+João Soares Cardoso	3EFǧ
 João Soares Coelho	3Wm
 João Soares de Alarcão	3W
-João Soares de Almeida Neto	3BE
+João Soares de Almeida Neto	3BEǋǍǟ
 João Soares I de Paiva	3Wm
 João Soares Lisboa	3Ĳ
 João Soares Lyra Neto	3ĳ
@@ -1792,28 +1812,28 @@ João Suaçuna	3ĳ
 João Suplicy	3ĉĸ
 João Tarcísio Bueno	3ĝ
 João Targino de Araújo	3w
-João Tarzan	3EF
-João Tavares Almeida	3EF
+João Tarzan	3EFǧ
+João Tavares Almeida	3EFǞǧ
 João Tavares Correia Beraldo	3ĳ
 João Tavares da Silva Neto	3ĳ
 João Taveira	3E
-João Teixeira	2EF
-João Teixeira Almeida	3EF
+João Teixeira	2EFǞǧ
+João Teixeira Almeida	3EFǢǧ
 João Teixeira Soares de Sousa	3cě
 João Tempera	3d
 João Tendeiro	3cy
 João Tenório	3ĳ
 João Teodoro Descourtilz|Jean-Théodore Descourtilz	3cpy
 João Teodoro Xavier de Matos	3rĳ
-João Tiago Oliveira Cunha	3EF
-João Tiago Serrão Garcês	3EF
+João Tiago Oliveira Cunha	3EFǧ
+João Tiago Serrão Garcês	3EFǧ
 João Tibiriçá Piratininga	3ĳ
 João Timóteo da Costa	3bp
 João Tito	3E
-João Tomás	1EF
+João Tomás	1EFǞǠǧ
 João Tomás Carvalhal	3ĳ
 João Tomás da Fonseca	3ps
-João Tomé	3EF
+João Tomé	3EFǧ
 João Tomé da Silva	3ĳ
 João Tomé de Saboia e Silva	3ĳ
 João Tordo	3W
@@ -1824,11 +1844,11 @@ João Tralhão	3C
 João Trovão	3cy
 João T'Serklaes von Tilly|Johann Tserclaes, Count of Tilly	2ĝ
 João Turíbio Monteiro de Santana	3ĳ
-João Tzetzes|John Tzetzes	2W
+João Tzetzes|John Tzetzes	2Wǵ
 João Tzibo|John Tzibos	3ĝ
 João Ubaldo Ribeiro	2ĲĴ
 João Ubiratan Moreira dos Santos	3cky
-Joao Urbáez	3EF
+Joao Urbáez	3EFǦǫ
 João Urbano	3EP
 João Úrsulo	3ĳ
 João Uva	3E
@@ -1838,34 +1858,34 @@ João Valdetaro de Amorim e Mello	3ĝ
 João Valente Filho	3r
 João Valentino Dantas Pinajé	3ĳ
 João Valério	3ĳ
-João Valido	3EF
+João Valido	3EFǧ
 João Valsecchi	3cy
-João Van Zeller	3EF
-João Vário	3WcĔ
-João Varudo	3EF
-João Vasco	3EFa
+João Van Zeller	3EFǧ
+João Vário	3WcĔǵ
+João Varudo	3EFǧ
+João Vasco	3EFaǧ
 João Vasco Almeida	3W
 João Vasconcellos-Neto	3cky
 João Vasconcelos Esteves	3r
 João Vaseu|Johannes Vasaeus	3ě
 João Vaz	3mp
-João Vaz Corte-Real	2Q
+João Vaz Corte-Real	2QǼ
 João Vaz da Silva Sobrinho	3ĳ
 João Vaz de Oliveira	3ĳ
 João Veiga	3ĳ
 João Velho	3ı
-João Veloso	3EF
-João Ventura	3EF
+João Veloso	3EFǧ
+João Ventura	3EFǧ
 João Veras	3BE
 João Vergara	3EP
 João Verle	3ěĳ
 João Vialle	3BE
-João Viana	3EFd
+João Viana	3EFdǧ
 João Vianna	3AEK
 João VI Cantacuzeno|John VI Kantakouzenos	2Wě
 Mestre João Vicente|João Vicente	3Ĕ
 João Vicente Claudino	3ĳ
-João Vicente da Nova	3EF
+João Vicente da Nova	3EFǞǧ
 João Vicente da Silva	3w
 João Vicente de Castro	3ıĲ
 João Vicente Duarte Silva	3ĳ
@@ -1874,42 +1894,43 @@ João Vicente Friedrichs	3s
 João Vicente Goulart	3ĳ
 João Vicente Pimentel Maldonado	3W
 João Victal de Mattos	3m
-João Victor	1F
+João Victor	1FǞǟ
 João Victor Andrade Caetano	3BEĠ
 João Victor Broad Moreira	3EF
 João Victor Couto Loureiro	3ET
 João Victor d'Alves	3ı
-João Victor da Vitória Fernandes	3BE
+João Victor da Vitória Fernandes	3BEǌ
 João Victor de Albuquerque Bruno	3BE
 João Victor de Souza Menezes	3BE
+João Victor Gomes da Silva	2ǯ
 João Victor Gonçalves	3ı
 João Victor Horto	3AEP
 João Victor Lima Ferreira	3BE
 João Victor Lopes do Nascimento Silveira	3BE
 João Victor Ramos	1w
-João Victor Santos Sá	3ġ
-João Victor Severino	3BE
+João Victor Santos Sá	3ġǮ
+João Victor Severino	3BEǋ
 João Victor Souza	1AE
 João Victor Tornich	3BE
 João VI de Portugal|John VI of Portugal	2Ğ
 João Vieira	2AEFKWī
 João Vieira de Araújo	3ĳ
 João Vieira de Carvalho	3ĳ
-João Vieira Pinto	2EF
+João Vieira Pinto	2EFǛǮ
 Xavier Madruga|João Vieira Xavier Madruga	3W
-João Vigário	3EF
+João Vigário	3EFǧ
 João VIII de Constantinopla|John VIII of Constantinople	3W
 João Vilas Boas	3ĳ
-João Vilela	3EF
+João Vilela	3EFǞǧ
 João Villa	3a
-Joao Villamarín	3EFĥ
+Joao Villamarín	3EFĥǫ
 João Villaret	3a
 João Villas-Boas	3a
-João Virgínia	3EFg
+João Virgínia	3EFgǖǞǧ
 João Vital	3EN
 João Vithor Oliveira	3ı
 João Vitor	2F
-João Vítor Albano Manuel	3EF
+João Vítor Albano Manuel	3EFǧ
 João Vitor Barros Silva	3EF
 Maria Joaquina Cavalcanti Reikdal|João Vitor Cavalcanti	3AE
 João Vitor Cordeiro	3BE
@@ -1919,7 +1940,6 @@ João Vitor França	3AEK
 João Vitor Gaudencio Nunes	3BE
 João Vitor Lima Gomes	3BEġ
 João Vitor Ribeiro Rodrigues	3BEğ
-João Vítor Rocha de Carvalho Moreira	3EF
 João Vitor Silva	3ı
 João Vítor Xavier	3Ĳĳ
 João Vitor Xavier de Almeida	3BE

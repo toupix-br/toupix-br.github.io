@@ -3,7 +3,7 @@
 Ça va faire mal	3fĀĊ
 Cavafy	3fā
 A cavalaria está galopando.	3Č
-Cavalgada|Cavalcade	1Č
+Cavalgada|Cavalcade	1ČƇ
 Cavalcade	2Jlă
 Cavalcade of America	3Sr
 Cavalcade of Bands	3Sr
@@ -33,7 +33,7 @@ Cavaleiros das Estrelas|Saber Rider and the Star Sheriffs	2Sd
 Os Cavaleiros da Sombra|The Shadow Riders	3f
 Cavaleiros de Água Doce	3ă
 Os Cavaleiros do Zodíaco|Saint Seiya	2M
-Os Cavaleiros do Zodíaco: A Lenda do Santuário|Saint Seiya: Legend of Sanctuary	3SadfĄċď
+Os Cavaleiros do Zodíaco: A Lenda do Santuário|Saint Seiya: Legend of Sanctuary	3SadfĄċďƈ
 Cavaleiros espanhóis|Spanish Cavaliers	3q
 Cavalgada com o Diabo|Ride with the Devil	2ăČč
 Cavalheiro Fantasma|Gentleman Ghost	3eĥ
@@ -86,11 +86,13 @@ The Cavanaughs	3Scr
 Cavan Echo	3J
 Ca va pas etre triste	3fĀĊ
 Ca va pas la tete	3Ă
-The Cave	1fgjostăĄąċđĜ
+The Cave	1fgjostăĄąċđĜžƉƊƌ
+Cave	2ż
 Caveat	3ft
-Caveblazers	3gj
+Caveblazers	3gjƉƊƌ
 The Cave Boy of the Age of Stone	3l
 Cave Canem	3lq
+The Cave Children	3ƍ
 Cavedigger	3f
 Caved In: Prehistoric Terror	3fs
 Cavedweller	3făď
@@ -102,18 +104,18 @@ Caveira com Cigarro Aceso|Skull of a Skeleton with Burning Cigarette	2q
 Cave Johnson	3v
 Cave Kids	3Sd
 Caveleiro em pé|Standing Cavalier	3q
-Cavelord	3gj
+Cavelord	3gjƌ
 Caveman	2fpĀĊ
 The Caveman	2foě
-Caveman Ninja|Joe & Mac	3gjġ
+Caveman Ninja|Joe & Mac	3gjġƉƌ
 The Caveman of Atomic City	3Ą
 The Caveman's Valentine	2fă
-Caveman Ughlympics	3gjġ
-A Cave Man Wooing	3f
+Caveman Ughlympics	3gjġƉƋ
+A Cave Man Wooing	3fƇ
 Cavemen	2ScfrĄĊ
 Cavendish	3Scrv
 Cavendish tobacco	3f
-Cave Noire	3gj
+Cave Noire	3gjƉ
 Cave of Forgotten Dreams	3fĄ
 Cave of Outlaws	3fč
 The Cave of the Demons	3ft
@@ -129,8 +131,8 @@ The Cavern	2ftăČ
 Cavern	3fĄ
 A Caverna Encantada	3hr
 As Cavernas de Aço|The Caves of Steel	2lĚě
-As Cavernas de Kalte|The Caverns of Kalte	3l
-As Cavernas de Marte|David Starr, Space Ranger	3lĚ
+As Cavernas de Kalte|The Caverns of Kalte	3lƍ
+As Cavernas de Marte|David Starr, Space Ranger	3lĚƍ
 Caverna: The Cave Farmers	3jk
 Cavern Creatures	3gj
 The Cavern Crimes	3fđ
@@ -147,9 +149,9 @@ The Caves of Drach	3Ě
 Caves of Fear	3gj
 The Caves of Mount Chaya	3l
 Caves of Olympus	3gj
-Caves of Qud	3gj
-Cave Story	2ąğ
-Cave Story 3D	3gj
+Caves of Qud	3gjƉƊ
+Cave Story	2ąğƉƊ
+Cave Story 3D	3gjƉ
 Cavewars	3gj
 Cavey	3p
 Caviar and lentils	3l

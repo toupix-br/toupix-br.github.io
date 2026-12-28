@@ -24,8 +24,8 @@ Kaien Island|Kaien	3i
 Kaien|Kaienspitz	3m
 Cataratas de Kaieteur|Kaieteur Falls|Kaieteur	2BC
 Parque nacional Kaieteur|Kaieteur National Park|Kaieteur	2BP
-Kaifeng Museum|Kaifeng	3Bu
 Chinese destroyer Kaifeng|Kaifeng	3N
+Kaifeng Museum|Kaifeng	3Bu
 Kaifeng University|Kaifeng	3U
 Kaifeng Parachute Tower	3BT
 Kaifeng TV Tower	3BT
@@ -76,8 +76,8 @@ Kaimei School	3Bu
 Kaimganj	3acĿ
 Kaimiloa	3N
 Kaimin Lake|Kaimin	3L
-Vulcão Kaimondake|Mount Kaimon|Kaimondake|Kaimon	2mv
 Japanese corvette Kaimon|Kaimon	3N
+Vulcão Kaimondake|Mount Kaimon|Kaimondake|Kaimon	2mv
 Kaimon Bridge|Kaimon	3o
 Kaimori	3acĿ
 Mount Kain|Kain	3m
@@ -136,7 +136,7 @@ Kaiseraugst	3ceĚ
 Kaiserbrücke	3Bo
 Kaiserbrunnberg	3m
 Kaiserburg	3k
-Kaiserburg Futebol Clube	3bt
+Kaiserburg Futebol Clube	3btǃ
 Kaiser Center	3ABT
 Kaiseregg	2m
 Kaiser Ferdinand Bridge|Kaiser Ferdinand	3o

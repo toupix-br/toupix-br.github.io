@@ -63,6 +63,7 @@ Aya Triada Rum Ortodoks Kilisesi	3g
 Ayaviri	3cs
 Ay-Aykayogan	3r
 Ayaz	3r
+Ayazağaspor	3ǁ
 Ayba	3r
 Aybastı	3acƃ
 Ay-Bay-Tarka	3r
@@ -83,8 +84,8 @@ Aydıncık	3acƃ
 Aydınkonak	3acƃ
 Aydınlar	3acƃ
 Aydın Mountains	3m
-Aydınspor	3t
-Aydınspor 1923	3t
+Aydınspor	3tǁ
+Aydınspor 1923	3tǁ
 Aydıntepe	3acƃ
 Aydoilles	3ceĮ
 Aydon Castle|Aydon	3Bku
@@ -211,8 +212,8 @@ Mount Aylesworth|Aylesworth	3m
 Ay-Lilangyogan	3r
 Ayllón	3ceī
 Aylman	3m
-Lago Aylmer|Aylmer Lake|Aylmer	3L
 Mount Aylmer|Aylmer	3m
+Lago Aylmer|Aylmer Lake|Aylmer	3L
 Lac Aylmer|Aylmer	3L
 HMS Aylmer|Aylmer	3N
 Aylmer	3cn
@@ -362,6 +363,7 @@ Ay-Syunyugan	3r
 Ay-Tagryogan	3r
 Ay-Tegyogan	3r
 Ay-Tellayogan	3r
+Aytemiz Alanyaspor|Alanyaspor	2ǁ
 Ay-Tlyakom-Koim-Yagun	3r
 Ay-Todor II	3Bk
 Castelo de Ayton|Ayton Castle|Ayton	3Bk
@@ -411,7 +413,7 @@ Ayva	2r
 Ay-Vachimyaun	3r
 Ayvacık	3acƃ
 Ayvalık	3ac
-Ayvalıkgücü Belediyespor	3t
+Ayvalıkgücü Belediyespor	3tǁ
 Ayvansaray Panayia Balino Church|Ayvansaray Panayia Balino	3g
 Ay-Varesyugan	3r
 Ayvasedapur	3r

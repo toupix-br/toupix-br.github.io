@@ -65,7 +65,7 @@ GE Building|30 Rockefeller Plaza	2ABT
 Gebura	3r
 Geburtstagsrücken	3m
 Gebze	3ac
-Gebzespor	3t
+Gebzespor	3tǁ
 Gebze Technical University|Gebze Technical	3U
 Gecheng	3acĞ
 Gechepsin	3r
@@ -204,8 +204,8 @@ Gehrensee	3L
 Gehrenspitze	3m
 Gehrihorn	3m
 Geidam	3cfš
-Geier	3m
 Mount Geier|Geier	3m
+Geier	3m
 Geiereck	3m
 Geierhaupt	3m
 Geierköpfe	3m
@@ -263,7 +263,7 @@ Geisingen	3ceĤ
 Geislbach	3r
 Geislede	3r
 Geisleden	3ceĤ
-SC Geislingen|Geislingen	3Ot
+SC Geislingen|Geislingen	3Otǀ
 Geislingen	3ceĤ
 Geislingen an der Steige	3ceĤ
 Geismar	3ceĤ
@@ -332,7 +332,7 @@ Gelber Berg	3m
 Gelber Turm	3T
 Gelbes Hörnl	3m
 Monte Sacro|Monte Gelbison|Sacro|Gelbison	3m
-Gelb-Weiß Görlitz	3Ot
+Gelb-Weiß Görlitz	3Otǀ
 Geldermalsen	3Nce
 Geldern	3ceĤ
 Gelderner Fleuth	3r
@@ -364,6 +364,7 @@ FK Geležinis vilkas|Geležinis vilkas	3Ot
 Geležinis Vilkas Bridge|Geležinis Vilkas	3Bo
 Gelgaudiškis	3ceŐ
 Gelibolu	3acƃ
+Geliboluspor	3ǁ
 Gelibolu War Museum|Gelibolu War	3Bu
 Gelida	3ceī
 Cascata de Geli Ali Beg|Geli Eli Beg Waterfall	3BC
@@ -392,6 +393,7 @@ Gelon	3r
 Estádio Gelora Bung Karno|Gelora Bung Karno Stadium|Gelora Bung Karno	2E
 Gelorup	3cċ
 Gelos	3ceĮ
+Gelria	3ǁ
 Gelsa	3ceī
 Gelsenkirchen Art Museum|Gelsenkirchen Art	3Bu
 Gelster	3r
@@ -507,10 +509,12 @@ Genç	3acƃ
 Genca	3N
 Gencek	3acƃ
 Genčić`s family house	3Bk
-FC Genç Kalemler|Genç Kalemler	3t
+FC Genç Kalemler|Genç Kalemler	3tǁ
+Gençlerbirliği Spor Kulübü|Gençlerbirliği S.K.	2ǁ
+Gençlerbirliği Sports Club	3ǁ
 Gençlik Stadium|Gençlik	3E
 Gençlik Gücü S.K.	3t
-Genç Muratspor	3t
+Genç Muratspor	3tǁ
 Gencsapáti	3ceĻ
 Gendarme Mountain|Gendarme	3m
 Gendarmerie Nationale FC|Gendarmerie Nationale	3t
@@ -519,14 +523,14 @@ Genderkingen	3ceĤ
 USS Gendreau|Gendreau	3N
 Gendringen	3ceţ
 Gendt	3ceţ
-Universidade de Genebra|University of Geneva|Genebra	1U
 Catedral de Genebra|St. Pierre Cathedral|Genebra|St. Pierre	2Bg
+Universidade de Genebra|University of Geneva|Genebra	1U
 Mount Genecand|Genecand	3m
 Genech	3ceĮ
 Geneina	3cfŵ
 Génelard	3ceĮ
 Gen. Elżbieta Zawacka Bridge in Toruń	3Bo
-SC Genemuiden|Genemuiden	3Ot
+SC Genemuiden|Genemuiden	3Otǁ
 Génépi	3m
 Generaal Maczek Museum|Generaal Maczek	3u
 Générac	3ceĮ
@@ -597,8 +601,8 @@ USS General George M. Randall|General George M. Randall	3N
 General George S. Patton Memorial Museum|General George S. Patton Memorial	3u
 General Goddard	3N
 USS General G. O. Squier|General G. O. Squier	3N
-General Grant	3N
 USS General Grant|General Grant	3N
+General Grant	3N
 USS General Greene|General Greene	3N
 General Guido	3csĉ
 USS General G. W. Goethals|General G. W. Goethals	3N
@@ -609,8 +613,8 @@ General Higinio Morínigo	3csŮ
 USS General H. L. Scott|General H. L. Scott	3N
 HMS General Hunter|General Hunter	3N
 USS General H. W. Butner|General H. W. Butner	3N
-Generali Arena|Letná Stadium|Letná	2E
 Estádio Franz Horr|Generali Arena|Franz Horr	2E
+Generali Arena|Letná Stadium|Letná	2E
 Generalife	1Bk
 Generali Foundation	3Bu
 General Ignacio Zaragoza	3cnŜ
@@ -729,8 +733,8 @@ French ship Généreux|Généreux	3N
 Generic Motorcycle	3M
 Museu do Gênero Dinamarca|KØN - Gender Museum Denmark|Gênero Dinamarca	3Bu
 Monte Generoso|Generoso	2m
-Rio Genesee|Genesee River|Genesee	3r
 USS Genesee|Genesee	3N
+Rio Genesee|Genesee River|Genesee	3r
 Genesee	3cnƇƔ
 Genesee Arch Bridge|Genesee Arch	3Bo
 Genesee Country Village & Museum|Genesee Country Village &	3u
@@ -742,11 +746,11 @@ Genesta	3N
 Geneston	3ceĮ
 Genet	3cf
 Geneta Maryam church|Geneta Maryam	3g
-Genêts Anglet	3Ot
+Genêts Anglet	3Otǀ
 Lago Léman|Lake Geneva|Léman|Geneva	1L
+USS Geneva|Geneva	3N
 Geneva Lake|Geneva	3L
 Geneva River|Geneva	3r
-USS Geneva|Geneva	3N
 Geneva	1nƇƐƖƜƧƫƬƵ
 Conservatório e Jardim Botânico de Genebra|Geneva Botanic Garden	3Bu
 Geneva Business School	3U
@@ -831,6 +835,7 @@ Gen River	3r
 Gensac-la-Pallue	3ceĮ
 Gensai Bridge|Gensai	3o
 Gensingen	3ceĤ
+Gens Sport Clube	3ǁ
 Gent	3ce
 Gentala Arasy	3BT
 Gentala Arasy Tower Museum|Gentala Arasy Tower	3Bu
@@ -840,8 +845,8 @@ Genteng Besar Island|Pulau Genteng Besar|Genteng Besar	3i
 Genteng Kecil Island|Pulau Genteng Kecil|Genteng Kecil	3i
 Museu da Gente Sergipana|Gente Sergipana	3B
 Genthin	3ceĤ
-HMS Gentian|Gentian	3N
 USCGC Gentian|Gentian	3N
+HMS Gentian|Gentian	3N
 Gentiane Express	3u
 Gentile	3i
 Gentiles dorretxea	3k
@@ -938,11 +943,11 @@ Geopark Turold	3u
 Georege Nakashima Memorial Gallery	3u
 Georg Breusing	3Bu
 Georg Danzer Bridge|Georg Danzer	3o
-Lake George|George	2L
-George Island|George	2i
 Mount George|George	3m
-George River|George	3r
+Lake George|George	2L
 USS George|George	3N
+George Island|George	2i
+George River|George	3r
 George Peak|George	3m
 George Museum|George	3Bu
 George	2McfnƇƙ
@@ -963,8 +968,8 @@ SS George Dewey|George Dewey	3N
 George Dog Island|George Dog	3i
 George D. Stuart Bridge|George D. Stuart	3o
 George Dunbar Bridge|George Dunbar	3Bo
-George Eastman Museum|George Eastman	2Bu
 USS George Eastman|George Eastman	3N
+George Eastman Museum|George Eastman	2Bu
 USS George E. Badger|George E. Badger	3N
 USS George E. Davis|George E. Davis	3N
 George Enescu Museum|George Enescu	3u
@@ -1008,8 +1013,8 @@ George S. Eccles 2002 Legacy Bridge|George S. Eccles 2002 Legacy	3o
 George Severeanu Museum|George Severeanu	3u
 SS George Sharswood|George Sharswood	3N
 Museu Georges Labit|Georges Labit Museum|Georges Labit	3Bu
-Georges Leygues	3N
 French frigate Georges Leygues|Georges Leygues	3N
+Georges Leygues	3N
 George's Meeting House	3g
 SS George Spencer|George Spencer	3N
 MS Georges Philippar|Georges Philippar	3N
@@ -1029,18 +1034,18 @@ Georgetown Ibayani Football Club|Georgetown Ibayani	3t
 George Town Sports Club|George Town SC	3Ot
 SS Georgetown Victory|Georgetown Victory	3N
 SS Georgette|Georgette	3N
-George V Bridge|George V	3Bo
 Mount George V|George V	3m
+George V Bridge|George V	3Bo
 George V Bridge, Orléans	3Bo
 George V. Voinovich Bridges	3o
 George Walter Vincent Smith Art Museum|George Walter Vincent Smith Art	3u
-Ponte George Washington|George Washington Bridge|George Washington	1Bo
 Universidade George Washington|George Washington University|George Washington	1U
-USS George Washington|George Washington	2N
+Ponte George Washington|George Washington Bridge|George Washington	1Bo
 SS George Washington|George Washington	3N
+USS George Washington|George Washington	2N
+SS George Washington Carver|George Washington Carver	3N
 USS George Washington Carver|George Washington Carver	3N
 The George Washington Carver Museum|The George Washington Carver	3u
-SS George Washington Carver|George Washington Carver	3N
 George Washington Memorial Bridge|George Washington Memorial	3Bo
 George W. Blunt, No. 11	3N
 USS George W. Bush|George W. Bush	3N
@@ -1054,9 +1059,9 @@ USS George W. Rodgers|George W. Rodgers	3N
 George Wythe University|George Wythe	3U
 Georg-Gaßmann-Stadion	3E
 Universidade da Geórgia|University of Georgia|Geórgia	2U
+SS Georgia|Georgia	3N
 USS Georgia|Georgia	2N
 Georgia	3M
-SS Georgia|Georgia	3N
 Georgia Mountain|Georgia	3m
 Georgia FC|Georgia	3t
 Georgia College & State University|Georgia College & State	3U
@@ -1168,8 +1173,8 @@ HMAS Geraldton|Geraldton	3N
 Geraldton	3c
 Geráni	3ceĵ
 Geraņimovas Ilzas ezers	3L
-HMS Geranium|Geranium	3N
 USS Geranium|Geranium	3N
+HMS Geranium|Geranium	3N
 Gerano	3ceł
 Gerard Falls|Gerard	3C
 Gérardmer Lake|Gérardmer	3L
@@ -1411,19 +1416,19 @@ German hospital ship Ophelia	3N
 German Huguenot Museum in Bad Karlshafen	3Bu
 German Hygiene Museum|German Hygiene	3Bu
 Germania	3N
-Fußball Verein Germania von 1899 Bremen|SC Germania 1899 Bremen|Germania 1899 Bremen	3Ot
-Germania Bieber	3Ot
-Germania Bochum	3Ot
+Fußball Verein Germania von 1899 Bremen|SC Germania 1899 Bremen|Germania 1899 Bremen	3Otǀ
+Germania Bieber	3Otǀ
+Germania Bochum	3Otǀ
 Germania Breslau	3t
-Germania Brötzingen	3Ot
-FC Germania Friedrichstal|Germania Friedrichstal	3Ot
+Germania Brötzingen	3Otǀ
+FC Germania Friedrichstal|Germania Friedrichstal	3Otǀ
 Germania FV	3t
-Germania Gladbeck	3Ot
-Sport-Club Germania Hamburg|SC Germania Hamburg|Germania Hamburg	3Ot
+Germania Gladbeck	3Otǀ
+Sport-Club Germania Hamburg|SC Germania Hamburg|Germania Hamburg	3Otǀ
 FC Germania Helsinki|Germania Helsinki	3Ot
 Germania Kattowitz	3t
-Germania Mittweida	3Ot
-Germania Teveren	3Ot
+Germania Mittweida	3Otǀ
+Germania Teveren	3Otǀ
 SS Germanic|Germanic	3N
 German Imperial Naval Academy	3U
 German Inland Waterways Museum|German Inland Waterways	3Bu
@@ -1677,6 +1682,7 @@ Gerzkopf	3m
 Gerzog Edinburgski	3N
 Feistritz Castle|Gesamtanlage Burg Feistritz|Feistritz	3Bk
 Mount Gesan|Gesan	3m
+Grêmio Esportivo Sãocarlense|G.E. Sãocarlense	3ǃ
 Gesäuse National Park|Gesäuse	2BP
 Gescher	3ceĤ
 Geschichtenhof Wyhra	3u

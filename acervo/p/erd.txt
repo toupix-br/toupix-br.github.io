@@ -1,5 +1,5 @@
 Erdal Acet	3EN
-Erdal Akdarı	3EF
+Erdal Akdarı	3EFǣ
 Erdal Akpınar	3EF
 Alantar|Erdal Alantar	3p
 Erdal Alıcı	3EF
@@ -11,16 +11,16 @@ Erdal Barkay	3Eī
 Erdal Bayrakoğlu	3m
 Erdal Beşikçioğlu	3a
 Erdal Bibo	3EK
-Erdal Çelik	3EFm
+Erdal Çelik	3EFmǣ
 Erdal Cindoruk	3a
 Erdal Erzincan	3m
 Erdal Güneş	3CEF
 Erdal Güney	3Wmē
-Erdal İnönü	3ct
+Erdal İnönü	3ctǽ
 Erdal Kara	3d
 Erdal Kaya	3acy
-Erdal Keser	3CEF
-Erdal Kılıçaslan	3EF
+Erdal Keser	3CEFǜ
+Erdal Kılıçaslan	3EFǓǣ
 Erdal Kocaçimen	3EF
 Erdal Koşan	3EK
 Erdal Küçükkömürcü	3a
@@ -28,22 +28,26 @@ Erdal Küçükyalçın	3W
 Erdal Kızılçay	3m
 Erdal Merdan	3Wad
 Erdal Öz	3W
-Erdal Öztürk	3EF
+Erdal Öztürk	3EFǓǣ
 Erdal Özyağcılar	3a
 Erdal Pekdemir	3EF
 Erdal Poyrazoğlu	3EK
-Erdal Rakip	3EF
+Erdal Rakip	3EFǯ
 Erdal Sezek	3EF
 Erdal Sunar	3E
 Erdal Tosun	3am
 Erdal Tuğcular	3m
 Erdal Tuncer	3EF
 Erdal Türkmen	3a
-Erdal Yıldız	3EFa
+Erdal Yıldız	3EFaǣ
 Erdan Muhovic	3EV
 Erda Sudiana	3E
-Erddy Titaley	3EF
+Erddy Titaley	3EFǬ
+Erdei	3Ȅ
+Erdeli	3Ȅ
 Erdeli Natalia	3W
+Erdély	3Ȅ
+Erdélyi	3Ȅ
 Csaba Erdélyi|Erdélyi Csaba	3m
 Erdélyi Eta|Eta Erdélyi	3p
 Erdem Acar	3EF
@@ -115,6 +119,8 @@ Erden Kajıbek	3c
 Erden Kıral	3d
 Erdensüchijn Narangerel	3E
 Erdewan Zaxoyî	3m
+Erdey	3Ȅ
+Érdi	3Ȅ
 Erdi Bakırcı	3EF
 Erdi Demir	3CEF
 Erdi Dikmen	3EF
@@ -132,7 +138,7 @@ Erdinç Dinçer	3Wa
 Erdinç Ecevit Yıldız	3m
 Erdinç Gülener	3a
 Erdinci Septar	3E
-Erdinc Karakas	3EF
+Erdinc Karakas	3EFǣ
 Erdinç Kayan	3EF
 Erdinç Kebapçı	3E
 Erdinç Oğur	3cy
@@ -144,10 +150,12 @@ Erdin Demir	3EF
 Erdin Werdrayana Wijaya	3a
 Erdi Öner	3EF
 Erdi Şehit	3EF
-Erdis Kraja	3EF
+Erdis Kraja	3EFǤ
 Erdi Yokuşlu	3EFg
 Erdling	3m
+Erdman	3ȁ
 Erdman B. Palmore	3W
+Erdmann	3ǿȌ
 Erdmann Encke	3s
 Erdmann Gottreich Christaller	3W
 Erdmann Graeser	3W
@@ -157,25 +165,28 @@ Erdmann Julius Dietrich	3p
 Erdmann Kopernikus	3Wm
 Erdmann Lüth	3EF
 Erdmann-Michael Hinz	3s
-Erdmann Neumeister	3Wm
+Erdmann Neumeister	3Wmǵ
 Erdmann Rudolf Fischer|Erdmann Rudolph Fischer	3W
 Erdmann Schultz	3p
+Erdmannsdörfer	3ǿ
+Erdmannsdörffer	3ǿ
 Erdmann Tolgsdorf	3W
 Erdmann Uhse	3W
 Erdmann Wagner	3p
 Erdmann Werner Böhme	3hm
-Erdman Penner	3Wdm
+Erdman Penner	3Wdmǵ
 Erdmöbel	3m
 Erdmut Bramke	3p
 Erdmut Dauter	3am
 Erdmute Alber	3cě
 Erdmute Schmid-Christian	3a
 Erdmute Sommerfeld	3cl
-Erdmuthe Dorothea of Reuss-Ebersdorf	3Wm
+Erdmuthe Dorothea of Reuss-Ebersdorf	3Wmǵ
 Erdmuthe Meyer zu Bexten	3cl
 Erdmut Oelschläger	3p
 Erdoan Maksut	3a
 E. R. Dodds	3cě
+Erdődy	3Ȅ
 Erdo Faraj	3m
 Erdoğan Akduman	3a
 Erdoğan Akın	3EF
@@ -212,13 +223,15 @@ Erdoğan Tokatlı	3d
 Erdoğan Tokol	3CEF
 Erdoğan Tuncel	3a
 Erdoğan Üçüncü	3EF
-Erdoğan Yeşilyurt	3EF
+Erdoğan Yeşilyurt	3EFǣ
 Erdoğan Yılmaz	3CEF
 Erdoğan Zümrütoğlu	3p
 Erdohegyi Brigitta	3m
 Erdoitza Goikoetxea	3E
 Erdöl Boratap	3a
 Erdon Daci	3EF
+Erdős	3Ȅ
 Erdo Vatan	3a
 Erdwin Lahmann	3c
+Érdy	3Ȅ
 Erdzhanik Avetisyan	3E

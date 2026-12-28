@@ -124,8 +124,8 @@ Church of the Augustinians	3Bg
 Church of the Beatitudes	2Bg
 Church of the Benedettine, Piacenza	3g
 Church of the Black Madonna	3g
-Church of the Blessed Sacrament	3g
 Igreja do Santíssimo Sacramento da Antiga Sé|Church of the Blessed Sacrament|Santíssimo Sacramento da Antiga Sé	3g
+Church of the Blessed Sacrament	3g
 Igreja do Santíssimo Sacramento da Rua do Passo|Church of the Blessed Sacrament at Rua do Passo|Santíssimo Sacramento da Rua do Passo	3g
 Church of the Blessed Sacrament, Kaunas	3g
 Church of the Body of Christ, Zagreb	3g
@@ -203,8 +203,8 @@ Church of the Forty Martyrs of Sebaste	3g
 Church of the Free Port	3g
 Igreja de Jesus|Church of the Gesù|Jesus	2Bg
 Church of the Gesù	2Bg
-Church of the Good Shepherd	1Bg
 Igreja do Bom Pastor|Church of the Good Shepherd|Bom Pastor	3g
+Church of the Good Shepherd	1Bg
 Church of the Good Shepherd, Brighton	3g
 Church of the Good Shepherd, Nottingham	3g
 Church of the Heavenly Rest	3g
@@ -271,8 +271,8 @@ Church of the Holy Seal|Surb Nshan Armenian Church, Tbilisi	3Bg
 Santo Sepulcro|Church of the Holy Sepulchre	1B
 Church of the Holy Sepulchre	3B
 Church of the Holy Souls in Purgatory	3g
-Church of the Holy Spirit	1Bg
 Igreja do Espírito Santo|Church of the Holy Spirit|Espírito Santo|Igreja Matriz da Calheta	2Bg
+Church of the Holy Spirit	1Bg
 Church of the Holy Spirit, Heidelberg	2Bg
 Church of the Holy Spirit in Białystok	3g
 Church of the Holy Spirit in Kraków	3g
@@ -365,8 +365,8 @@ Church of the Holy Twelve Apostles	2Bg
 Church of the Holy Virgin	3Bg
 church of the Immaculate	2g
 Igreja da Imaculada Conceição|Church of the Immaculate Conception|Imaculada Conceição|Immaculate Conception Church	2Bg
-Church of the Immaculate Conception|Iglesia de la Inmaculada Concepción	1Bg
 Igreja Imaculada Conceição|Church of the Immaculate Conception|Imaculada Conceição	3g
+Church of the Immaculate Conception|Iglesia de la Inmaculada Concepción	1Bg
 Santuario de la Inmaculada Concepción|Church of the Immaculate Conception, La Línea de la Concepción	3g
 Church of the Immaculate Heart of Mary	3g
 Church of the Incarnation, Episcopal	3g

@@ -165,8 +165,8 @@ Slavs'ka	3r
 Slavske	3ceƅ
 Slāvu bridge|Slāvu	3Bo
 Slavuta	3ceƅ
-Slavutych	3Nceƅ
 FC Slavutych|Slavutych	3Ot
+Slavutych	3Nceƅ
 Slavutych Arena	3E
 Slavyanka	2cemrŲ
 Slavyanovo	3ceđ
@@ -189,14 +189,15 @@ Sławoborze	3ceŬ
 Slayton	3cnƇƣ
 Šlažai bridge|Šlažai	3o
 Slazenger Challenge 4-Star|Challenge 4-star	3M
-Sport Lisboa e Benfica|S.L. Benfica	1O
-Futebol Feminino do Sport Lisboa e Benfica|S.L. Benfica	2t
+Sport Lisboa e Benfica|S.L. Benfica	1Oǁ
 Sport Luanda e Benfica|S.L. Benfica	2t
-Futsal do Sport Lisboa e Benfica|S.L. Benfica	3Ot
 Sport Lubango e Benfica|S.L. Benfica	3t
-Atletismo do Sport Lisboa e Benfica|S.L. Benfica	3Ot
-Sport Lisboa e Benfica B|S.L. Benfica B	2Ot
-Casa do Sport Lisboa e Benfica em Macau|S.L. Benfica de Macau	2Ot
+Atletismo do Sport Lisboa e Benfica|S.L. Benfica	3Otǁ
+Futebol Feminino do Sport Lisboa e Benfica|S.L. Benfica	2t
+Futsal do Sport Lisboa e Benfica|S.L. Benfica	3Otǁ
+S.L. Benfica	3ǁ
+Sport Lisboa e Benfica B|S.L. Benfica B	2Otǁ
+Casa do Sport Lisboa e Benfica em Macau|S.L. Benfica de Macau	2Otǁ
 Sport Laulara e Benfica|SLB Laulara	3t
 Sleady Castle|Sleady	3Bk
 Sleaford Castle|Sleaford	3Bk
@@ -252,15 +253,15 @@ Slettmarkkampen	3m
 Slettmarkpiggen	3m
 Slettningen	3L
 Sleutelbrug	3o
-HMS Sleuth|Sleuth	3N
 HMAS Sleuth|Sleuth	3N
+HMS Sleuth|Sleuth	3N
 Ślęża	2mr
 Ślęża transmitter	3T
 Ślęza Wrocław	3Ot
 Slezská Harta Reservoir	3L
 Silesian Museum|Slezské zemské muzeum|Silesian	3Bu
 Slezyanka	3r
-Sport Lisboa e Fanhões|SL Fanhões	3Ot
+Sport Lisboa e Fanhões|SL Fanhões	3Otǁ
 Slhanay	3m
 Sliabh Beagh	3m
 Sliačska Magura	3m
@@ -341,14 +342,14 @@ Slītere National Park|Slītere	2BP
 Slite sjöfartsmuseum	3u
 Slitrig Water	3r
 Slity	3i
-Sliven Peak|Sliven	3m
 FC Sliven|Sliven	3Ot
+Sliven Peak|Sliven	3m
 Sliven	3e
 Sliveni Monastery	3g
 Sliver Island|Sliver	3i
 Slivileşti	3ceŰ
-Slivnica	3m
 Lake Slivnica|Slivnica	3L
+Slivnica	3m
 FC Slivnishki Geroy|Slivnishki Geroy	3Ot
 Slivnitsa	3ceđ
 Slivodolsko padalo	3C
@@ -361,7 +362,7 @@ SLJB PG College	3U
 Sljemenska Planina	3m
 Sllovë	3ceĆ
 Sĺňava Reservoir	3L
-Sport Lisboa e Nelas|S.L. Nelas	3Ot
+Sport Lisboa e Nelas|S.L. Nelas	3Otǁ
 SLNS Gajabahu	3N
 SLNS Samudura	3N
 SLNS Sindurala	3N
@@ -429,8 +430,8 @@ FK Sloga Sjenica|Sloga Sjenica	3Ot
 FK Sloga Temerin|Sloga Temerin	3Ot
 Slogavka	3r
 Slogen	3m
-Sloka	3E
 Lake Sloka|Sloka	3L
+Sloka	3E
 Šlokenbeka Castle|Šlokenbeka	3Bk
 Sloknuten Peak|Sloknuten	3m
 Slokstallen Mountain|Slokstallen	3m
@@ -452,8 +453,8 @@ Sloping Island|Sloping	3i
 Słopnice	3ceŬ
 Slossarczyk Crag	3m
 Sloss Furnaces	3Bu
-Slot	3r
 The Slot	3C
+Slot	3r
 Slöta Church|Slöta	3g
 Slot Amstel	3k
 Sloterbrug	3o

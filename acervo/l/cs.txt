@@ -11,18 +11,19 @@ Csány	3ceĻ
 Csanytelek	3ceĻ
 Császár	3ceĻ
 Császártöltés	3ceĻ
-CS Avion	3Ot
+CS Avion	3Otǀ
 Csávoly	3ceĻ
 CS Balotești	3Ot
 CS Bayou City	3N
 CS Blejoi	3Ot
-C.S. Blénod	3Ot
+C.S. Blénod	3Otǀ
 CS Building Vânju Mare	3Ot
-CSC 03 Kassel	3Ot
+CSC 03 Kassel	3Otǀ
 CSC 1599 Șelimbăr	3Ot
+C.S. Caenn	3ǀ
 Club Sport Cartaginés|C.S. Cartaginés	2t
-CS Case-Pilote	3Ot
-CSC Cayenne	3Ot
+CS Case-Pilote	3Otǀ
+CSC Cayenne	3Otǀ
 CSC Champa Football Club|CSC Champa F.C.|CSC Champa	3t
 CSC Dumbrăvița	3Ot
 CS CFR Simeria	3Ot
@@ -43,9 +44,10 @@ CS Concordia Chiajna	2Ot
 CS Conpet Ploiești	3Ot
 Chabab Sportif de Constantine|CS Constantine	2t
 CS Constantine	3t
+C.S. Cuiseaux	3ǀ
 CSD Arzúa	3Otă
 C.S.D. Benfica	3t
-Centro Social e Desportivo de Câmara de Lobos|CSD de Câmara de Lobos	3Ot
+Centro Social e Desportivo de Câmara de Lobos|CSD de Câmara de Lobos	3Otǁ
 Club Social y Deportivo Municipal|C.S.D. Municipal	2t
 C.S.D. Municipal Femení	3t
 Cercle Sportif Don Bosco de Lubumbashi|CS Don Bosco	3t
@@ -98,29 +100,35 @@ CS Korba	3t
 ČSK Uherský Brod	3Ot
 Cercle Sportif La Mancha|CS La Mancha	3t
 CS LaSalle	3t
+C.S.L Dijon	3ǀ
 CS Lebowski	3Ă
+C.S. Le Havre	3ǀ
+CS Le Thillot	3ǀ
 CSL Nanov	3Ot
 CS Longueuil	3t
-Club Sportif Louhans-Cuiseaux|CS Louhans-Cuiseaux	2Ot
+C.S. Louhans	3ǀ
+Club Sportif Louhans-Cuiseaux|CS Louhans-Cuiseaux	2Otǀ
 CSL Tadoussac	3N
 CSL Tecumseh	3N
 CS Luceafărul Oradea	3Ot
 CS Mackay-Bennett	3N
 CS Makiso	3t
 CSM Alexandria	3Ot
-Club Sport Marítimo|C.S. Marítimo	1Ot
+Club Sport Marítimo|C.S. Marítimo	1Otǁ
 Futebol feminino do Club Sport Marítimo|C.S. Marítimo	3t
-Club Sport Marítimo B|C.S. Marítimo B	3Ot
+Club Sport Marítimo B|C.S. Marítimo B	3Otǁ
+C.S. Marítimo C	3ǁ
 Club Sport Marítimo de Venezuela|C.S. Marítimo de La Guaira	3tĀ
-C.S. Marítimo Under-23s	3Ot
-C.S. Mars Bischheim 1905	3Ot
+C.S. Marítimo Juniors	3ǁ
+C.S. Marítimo Under-23s	3Otǁ
+C.S. Mars Bischheim 1905	3Otǀ
 CSM Avântul Reghin	3Ot
 FC Ceahlăul Piatra Neamț|CSM Ceahlăul Piatra Neamț|Ceahlăul Piatra Neamț	2Ot
 CSM Cetatea Suceava	3Ot
 CSM Cetatea Turnu Măgurele	3Ot
 CSM Dacia Orăștie	3Ot
 CSM Deva	3Ot
-CS Meaux	3Ot
+CS Meaux	3Otǀ
 CS Metalurgistul Cugir	3Ot
 CSM Făgăraș	3Ot
 CSM Fetești	3Ot
@@ -139,7 +147,7 @@ CSM Olimpia Salonta	3Ot
 CSM Oltenița	3Ot
 CS Monteuil	3t
 Club Soccer Mont-Royal Outremont|CS Mont-Royal Outremont	3t
-CS Moulien	3Ot
+CS Moulien	3Otǀ
 CSM Pașcani	3Ot
 Clubul Sportiv Municipal Studențesc Iași|CSM Politehnica Iași	2Ot
 CSM Râmnicu Sărat	3Ot
@@ -148,6 +156,7 @@ CS M'saken	3t
 CSM Sibiu	3Ot
 CSM Sighetu Marmației	3Ot
 CSM Suceava	3Ot
+CSM Sully-sur-Loire	3ǀ
 CSM Târgu Jiu	3Ot
 CS Muhlenbach Lusitanos	3Ot
 CS Muncitorul Reșița	3Ot
@@ -155,7 +164,8 @@ CSM Unirea Alba Iulia	3Ot
 CS Mureșul Deva	3Ot
 CSM Victoria Carei	3Ot
 CS Năvodari	3Ot
-CSO Amnéville	3Ot
+C.S. Nivolas-Vermelle	3ǀ
+CSO Amnéville	3Otǀ
 CS Oașul Negrești-Oaș	3Ot
 Csobánc	3m
 Csobánka	3ceĻ
@@ -179,6 +189,7 @@ Csóványos observation tower	3T
 CS Pacific	3N
 CS Pandurii Lignitul Târgu Jiu|CS Pandurii Târgu Jiu	2O
 CS Pétange	3Ot
+C.S. Pogon Auchel	3ǀ
 CS Portul Constanța	3Ot
 CS Progresul Mogoșoaia	3Ot
 CS Progresul Șomcuta Mare	3t
@@ -203,7 +214,7 @@ CSS Columbia	3N
 CSS Curlew	3N
 CSS David	3N
 CSS Drewry	3N
-Club Sportif Sedan Ardennes|CS Sedan Ardennes	2O
+Club Sportif Sedan Ardennes|CS Sedan Ardennes	2Oǀ
 CSS Ellis	3N
 CSS Florida	3N
 CSS Fredericksburg	3N
@@ -258,7 +269,7 @@ CSS Spray	3N
 CSS Stonewall Jackson	3N
 CSS St. Patrick	3N
 CSS Tallahassee	3N
-CS St-Denis	3Ot
+CS St-Denis	3Otǀ
 CSS Teaser	3N
 CSS Tennessee	3N
 CSS Texas	3N
@@ -271,7 +282,7 @@ CSS Virginia II	3N
 CSS Wilmington	3N
 CSS Winslow	3N
 CS Târgu Mureș	3Ot
-C.S. Terreaux	3Ot
+C.S. Terreaux	3Otǀ
 CS Tiligul-Tiras Tiraspol	2Ot
 C.S. Trevigliese	3OtĂ
 CS Tunari	3Ot
@@ -289,7 +300,7 @@ CSU Voința Sibiu	3Ot
 CSV Apeldoorn	3t
 CSV BOL	3t
 C.S. Visé	3Ot
-CSV Olympia 1897	3Ot
+CSV Olympia 1897	3Otǀ
 CS Vulcan	3Ot
 CSX A-Line Bridge|CSX A-Line	3o
 CSX Chef Menteur Pass Bridge|CSX Chef Menteur Pass	3o

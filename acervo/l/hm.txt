@@ -900,8 +900,8 @@ HMS Blossom|Blossom	3N
 HMS Bluebell|Bluebell	3N
 HMS Boadicea|Boadicea	2N
 HMS Bold|Bold	3N
-HMS Bombay Castle|HMS Bombay|Bombay Castle	3N
 HMS Bombay|Bombay	2N
+HMS Bombay Castle|HMS Bombay|Bombay Castle	3N
 HMS Bonaventure|Bonaventure	2N
 HMS Bonetta|Bonetta	3N
 HMS Bonne Citoyenne|Bonne Citoyenne	3N
@@ -1507,8 +1507,8 @@ HMS Gibraltar Prize|Gibraltar Prize	3N
 HMS Gifford|Gifford	3u
 HMS Gipsy|Gipsy	3N
 HMS Gladiator|Gladiator	2N
-HMS Gladiolus|Gladiolus	3N
 NRP República|HMS Gladiolus|Gladiolus	3N
+HMS Gladiolus|Gladiolus	3N
 HMS Glaisdale|Glaisdale	3N
 HMS Glamorgan|Glamorgan	3N
 HMS Glasgow|Glasgow	2N
@@ -1689,7 +1689,7 @@ HMS Imaun|Imaun	3N
 HMS Immortalité|Immortalité	3N
 HMS Imogen|Imogen	3N
 HMS Imogene|Imogene	3N
-HMS Imogene FC|HMS Imogene|Imogene FC	3t
+HMS Imogene FC|HMS Imogene|Imogene FC	3tǁ
 HMS Imperial	3N
 HMS Imperieuse|Imperieuse	2N
 HMS Implacable|Implacable	2N
@@ -2183,8 +2183,8 @@ HMS Ouse	3N
 HMS Owen|Owen	3N
 HMS Owen Glendower|Owen Glendower	3N
 HMS Owl	3N
-HMS Oxford Castle|HMS Oxford|Oxford Castle	3N
 HMS Oxford|Oxford	3N
+HMS Oxford Castle|HMS Oxford|Oxford Castle	3N
 HMS Oxley|Oxley	3N
 HMS Oxlip|Oxlip	3N
 HMS P222|P222	3N

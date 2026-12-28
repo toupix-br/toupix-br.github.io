@@ -130,8 +130,8 @@ Goderich	3cnĖ
 Goderville	3ceĮ
 Godesberger Bach	3r
 Godesburg	3BNk
-HMS Godetia|Godetia	3N
 Belgian ship Godetia|Godetia	3N
+HMS Godetia|Godetia	3N
 Godew	3L
 Godewaersvelde	3ceĮ
 Godfarfossen	3BC
@@ -434,7 +434,7 @@ Golcowa	3ceŬ
 Lake Gölcük|Gölcük	3L
 Gölcük Stadium|Gölcük	3E
 Gölcük	3acƃ
-Gölcükspor	3t
+Gölcükspor	3tǁ
 Golčův Jeníkov	3ceģ
 Golczewo Castle|Golczewo	3BT
 Golczewo	3ceŬ
@@ -540,7 +540,7 @@ Goldensee	3L
 Golden Shores	3cnƇƒ
 Golden South	3N
 Golden Spoon	3M
-Golden Star	3Ot
+Golden Star	3Otǀ
 Golden star balm	3M
 Golden State	3N
 Golden State Model Railroad Museum|Golden State Model Railroad	3u
@@ -905,7 +905,7 @@ Gondi Chapel	3g
 Gondizalves	3ceŭ
 Gondomar	3ceī
 Gondomar CF	3Otă
-Gondomar Sport Clube|Gondomar S.C.	2Ot
+Gondomar Sport Clube|Gondomar S.C.	2Otǁ
 Gond-Pontouvre	3ceĮ
 Gondrecourt-le-Château	3ceĮ
 Gondreville	3ceĮ
@@ -917,7 +917,7 @@ Gondyrvayka	3r
 Goneaway National Park|Goneaway	3BP
 Gönen River|Gönen	3r
 Gönen	3acƃ
-Gönenspor	3t
+Gönenspor	3tǁ
 Gonesse	3ceĮ
 Gonfaron	3ceĮ
 Gong Peak|Gong	3m
@@ -974,16 +974,16 @@ Gontaud-de-Nogaret	3ceĮ
 Gonte	3ceł
 Gonten	3ceĚ
 Gontenschwil	3ceĚ
-Gönyeli S.K.	3t
-Gonzaga University|Gonzaga	2U
+Gönyeli S.K.	3tǁ
 Praia do Gonzaga|Gonzaga beach|Gonzaga	3p
+Gonzaga University|Gonzaga	2U
 Gonzaga	3acełŪ
 Gonzaga Gallery	3k
 Praia do Gonzaguinha|Gonzaguinha beach|Gonzaguinha	3p
 Gonzales	2cnƇƓƟƲ
 Gonzales Ortega	3cnŜ
-USS Gonzalez|Gonzalez	3N
 Mount González|González	3m
+USS Gonzalez|Gonzalez	3N
 González Island|González	3i
 González	2cnsğŜƇƖ
 Casa González-Alvarez|González-Alvarez House	3Bu
@@ -1003,15 +1003,15 @@ Mount Goodall|Goodall	3m
 HMS Goodall|Goodall	3N
 GoodBarber	3M
 The Good Burger	3M
-Goode Mountain|Goode	3m
 Mount Goode|Goode	3m
+Goode Mountain|Goode	3m
 Goodedulla National Park|Goodedulla	3BP
 Ilha Goodenough|Goodenough Island|Goodenough	2i
 Goodenoughfjellet	3m
 Good & Fruity	3M
 The Good Guys	3M
-HMS Good Hope|Good Hope	2N
 Mount Good Hope|Good Hope	3m
+HMS Good Hope|Good Hope	2N
 Goodhope River|Goodhope|Good Hope	3r
 Good Hope	3cnƇƐƓ
 USS Goodhue|Goodhue	3N
@@ -1024,7 +1024,7 @@ Goodland	3cnƇƜƝ
 Goodlands	3cf
 SS Goodleigh|Goodleigh	3N
 Goodlettsville	3cnƇ
-Good Luck	3Ot
+Good Luck	3Otǀ
 Mount Goodman|Goodman	3m
 Goodman	3cnƇƤƥ
 Good Morning MACC	3M
@@ -1062,8 +1062,8 @@ Goodwick United A.F.C.|Goodwick United	3Ot
 Goodwill Bridge|Goodwill	3Bo
 USS Goodwill|Goodwill	3N
 Goodwill Industries	3M
-Goodwin Peak|Goodwin	3m
 Goodwin|Mount Goodwin	3m
+Goodwin Peak|Goodwin	3m
 Goodwin Island|Goodwin	3i
 Goodwood House	3Bu
 Goodwood Overpass	3o
@@ -1349,10 +1349,10 @@ USS Gordius|Gordius	3N
 Gordogana jauregia	3k
 Gordola	3ceĚ
 Gordolasque	3r
+Mount Gordon|Gordon	3mv
 Gordon River|Gordon	2r
 Lake Gordon|Gordon	2L
 Gordon Island|Gordon	3i
-Mount Gordon|Gordon	3mv
 Gordon Peak|Gordon	3m
 Gordon Castle|Gordon	3Bk
 Gordon Falls|Gordon	3C
@@ -1384,6 +1384,7 @@ Goregaon	3acĿ
 Gore Island	3i
 Gorelaya	2mr
 Görele	3acƃ
+Görelespor	3ǁ
 Gorelka	2r
 Gorel'nitsa	3r
 Gorelovka	3r
@@ -1643,8 +1644,8 @@ Gorom Island|Pulau Gorom|Gorom	3i
 Gorom-Gorom	3cfĐ
 Goromuru River|Goromuru	3r
 Arquipélago Gorong|Gorong archipelago|Gorong	3i
-Parque Nacional da Gorongosa|Gorongosa National Park|Gorongosa	2BP
 Mount Gorongosa|Gorongosa	3m
+Parque Nacional da Gorongosa|Gorongosa National Park|Gorongosa	2BP
 Gorontalo University|Gorontalo	3U
 Gorontalo	3ac
 Goronyo	3cfš
@@ -1805,7 +1806,7 @@ NK GOŠK Gabela|GOŠK Gabela	2Ot
 Goslar Cathedral|Goslar	3Bg
 Goslar	3ceĤ
 Goslarer Museum|Goslarer	3Bu
-Goslarer SC 08	3Ot
+Goslarer SC 08	3Otǀ
 Gosławice Castle|Gosławice	3Bk
 Gosławskie Lake|Gosławskie	3L
 Gösleswand	3m
@@ -1902,11 +1903,11 @@ Göteborgs IF	3Ot
 Konsthall|Göteborgs konsthall	3Bu
 Göteborgs Rapé	3M
 Goteik viaduct	2Bo
+Arquipélago de Gotemburgo|Archipelago of Gothenburg|Gotemburgo	3i
 Universidade de Gotemburgo|University of Gothenburg|Gotemburgo	2U
 Catedral de Gotemburgo|Gothenburg Cathedral|Gotemburgo|Gothenburg	2Bg
-Arquipélago de Gotemburgo|Archipelago of Gothenburg|Gotemburgo	3i
-Goten Mountain|Goten	3m
 Mount Goten|Goten	3m
+Goten Mountain|Goten	3m
 Gotenba	3acń
 Götene	3ceŶ
 Götene IF	3Ot
@@ -2063,8 +2064,8 @@ Goulburn Pumping Station	3u
 Goulburn Rail Heritage Centre	3Bu
 Goulburn River National Park|Goulburn River	3BP
 Goulburn Valley Suns FC|Goulburn Valley Suns	3t
-Gould Peak|Gould	3m
 Mount Gould|Gould	2m
+Gould Peak|Gould	3m
 Gould Island|Gould	3i
 HMS Gould|Gould	3N
 Gould Dome	3m
@@ -2135,6 +2136,7 @@ Gouyave	3c
 Gouy-sous-Bellonne	3ceĮ
 Gouzeaucourt	3ceĮ
 Gouzon	3ceĮ
+GOVA	3ǁ
 Govan Old Parish Church|Govan Old Parish	3g
 Govan-Partick Bridge|Govan-Partick	3Bo
 Govardhan	3acĿ
@@ -2292,6 +2294,7 @@ Goyō-zan	3m
 Gøystavatnet	3L
 River Goyt|Goyt	3r
 Goyta	3r
+Goytacaz Futebol Clube	3ǃ
 Goytre A.F.C.|Goytre	3Ot
 Goytre United F.C.|Goytre United	3Otā
 Goyty	3ceŲ

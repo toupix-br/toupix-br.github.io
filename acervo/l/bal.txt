@@ -149,8 +149,8 @@ Balass Palace|Balass	3Bk
 Balassagyarmat	3ceĻ
 Balassagyarmati VSE	3Ot
 Balástya	3ceĻ
-Lake Baláta|Baláta	3L
 Ilha da Balata|Balata	3I
+Lake Baláta|Baláta	3L
 Balāţah	3ac
 Balatan	3acŪ
 Rio Bălăteasa|Bălăteasa River|Bălăteasa	3r
@@ -278,12 +278,12 @@ Baldučyca	3L
 Balduinbrücke	3Bo
 Balduk	3L
 Baldum River|Baldum	3R
+ICGV Baldur|Baldur	3N
 Baldur	3N
 SS Baldur|Baldur	3N
-ICGV Baldur|Baldur	3N
 Baldushk	3ceĆ
-Baldwin Peak|Baldwin	3m
 USS Baldwin|Baldwin	3N
+Baldwin Peak|Baldwin	3m
 Mount Baldwin|Baldwin	3m
 Baldwin River|Baldwin	3r
 Baldwin	2cnƇƖƗƟƢƶ
@@ -342,8 +342,8 @@ Baleyka	3r
 Balezino	3ceŲ
 Balfluig Castle|Balfluig	3Bk
 Bålforsens dämningsområde	3L
-Mount Balfour|Balfour	3m
 Rio Balfour|Balfour River|Balfour	3r
+Mount Balfour|Balfour	3m
 Castelo de Balfour|Balfour Castle|Balfour	3Bk
 HMS Balfour|Balfour	3N
 Balfour	3cfnƇƦ
@@ -486,9 +486,9 @@ Balke Church|Balke	3Bg
 Balıkesir University|Balıkesir	3U
 Balıkesir Atatürk Stadium|Balıkesir Atatürk	3E
 Balıkesir Clock Tower	3BT
-Balıkesirspor	2t
-Balkh River|Balkh	2r
+Balıkesirspor	2tǁ
 Universidade de Balkh|Balkh University|Balkh	2U
+Balkh River|Balkh	2r
 Balkh	3ac
 Lago Balkhash|Lake Balkhash|Balkhash	1L
 Balkhashtu	3r
@@ -536,8 +536,8 @@ Ballarat	3N
 Ballarat Aviation Museum|Ballarat Aviation	3u
 Ballarat Bitter	3M
 Ballarat Tramway Museum|Ballarat Tramway	3u
-Mount Ballard|Ballard	2m
 USS Ballard|Ballard	3N
+Mount Ballard|Ballard	2m
 Lake Ballard|Ballard	3L
 Ballard Bridge|Ballard	3Bo
 Ballard	3cnƇƳ
@@ -561,8 +561,8 @@ Ballens	3ceĚ
 Ballenstedt	3ceĤ
 Balleny Seamounts	3m
 Ballerina	3N
-Ballerup Church|Ballerup	3g
 AC Ballerup|Ballerup	3t
+Ballerup Church|Ballerup	3g
 Ballerup	3ce
 Ballerup Idrætspark	3E
 Ballerup-Skovlunde Fodbold	3t
@@ -713,7 +713,7 @@ Balmahorn	3m
 Balmain SC	3t
 Torre Balmangan|Balmangan Tower	3Bk
 Balmanno Castle|Balmanno	3Bk
-Balma SC	3Ot
+Balma SC	3Otǀ
 Balmaseda	3ceī
 Balmazújváros	3ce
 Balmazújvárosi FC|Balmazújvárosi	3Ot
@@ -783,9 +783,9 @@ Balrothery Tower	3Bk
 Balș	3ce
 Balsa de Ves	3ceī
 Balsall Common	3ceİ
+USCGC Balsam|Balsam	3N
 Balsam Lake|Balsam	3LcnƇƶ
 Balsam Mountain|Balsam	3m
-USCGC Balsam|Balsam	3N
 HMS Balsam|Balsam	3N
 Balsamand Lake|Balsamand	3L
 Balsam Cap	3m
@@ -816,8 +816,8 @@ Balsorano	3ceł
 Balsorano Nuovo	3ceł
 Bålsta	3ceŶ
 Balsthal	3ceĚ
-Balta	2ceirŰƅ
 Rio Bâlta|Bâlta River|Bâlta	3r
+Balta	2ceirŰƅ
 Balta Albă	3ceŰ
 Balta Doamnei	3ceŰ
 Baltadvaris Castle|Baltadvaris	3Bk
@@ -842,8 +842,8 @@ Balthazar River|Balthazar	3r
 Balthazar River, Grenada	3r
 FC Olimpia Bălți|FC Bălți|Olimpia Bălți|Bălți	2O
 RMS Baltic|Baltic	2N
-SS Baltic|Baltic	3N
 Universidade do Báltico|Baltic University|Baltic	3U
+SS Baltic|Baltic	3N
 Baltic Bridge|Baltic	3Bo
 Baltic Peak|Baltic	3m
 Baltic	3cnƇƕ

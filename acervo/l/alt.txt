@@ -24,11 +24,11 @@ FC Al Tahrir|Al Tahrir	3t
 Al-Tai FC|Al-Tai	2t
 Altai	3ac
 Al-Taibah SC	3t
+Ilha Altair|Altair	3I
 Altair	2ABNT
 SS Altair|Altair	3N
 USS Altair|Altair	3N
 Altair Peak|Altair	3m
-Ilha Altair|Altair	3I
 FC Altai Semey|Altai Semey	3t
 Altai State Agrarian University|Altai State Agrarian	3U
 Altai State Medical University|Altai State Medical	3U
@@ -49,7 +49,7 @@ Altamaha Technical College	3U
 Ilha de Altamar|Akdamar Island|Altamar|Akdamar	2i
 Altamira	2nsğĦŜƊ
 Altamira de Zináparo	3cnŜ
-Altamira Esporte Clube	3bt
+Altamira Esporte Clube	3btǂ
 Altamirano	3cnŜ
 Torres de Altamira|Altamira towers	3BT
 Altamont	2cnƇƛƝƫƱ
@@ -78,8 +78,8 @@ Altare	3ceł
 Monumento a Vítor Emanuel II da Itália|Altare della Patria	2Bu
 Altarejos	3ceī
 Ältaren	3L
-Alta River	3r
 Ponte Alta River|Alta River|Ponte Alta	3R
+Alta River	3r
 Al-Tarmiya SC	3t
 Altar Mountain	3m
 Altarniyoc	3m
@@ -111,6 +111,7 @@ Al-Tawiya Tower	3T
 Altay	3acĞ
 Altay cellphone system tower	3T
 FC Altay Constanța|Altay Constanța	3Ot
+Altay Spor Kulübü|Altay S.K.	2ǁ
 Altayskiy	3acŋ
 Altayskoye	3ceŲ
 Altay state loval museum|Altay state loval	3Bu
@@ -166,7 +167,7 @@ Alte Gerberei	3Bu
 Alteglofsheim	3ceĤ
 Alte Gmündertobelbrücke	3o
 Alte Grimme	3m
-FC Alte Haide-DSC München|Alte Haide-DSC München	3Ot
+FC Alte Haide-DSC München|Alte Haide-DSC München	3Otǀ
 Alte Harburger Elbbrücke	3o
 Alte Hessel	3r
 Alte Hofmühle	3u
@@ -180,8 +181,8 @@ Alte Kirche Langerfeld	3g
 Alte Kirche Leuben	3g
 Alte Kirche Wilferdingen	3g
 Alte Kornbrennerei	3u
-Alte Lahnbrücke	3Bo
 Ponte Velha|Alte Lahnbrücke	3Bo
+Alte Lahnbrücke	3Bo
 Alte Lateinschule|Lateinschule Alfeld	3u
 Alte Limburg	3Bk
 Alte Lindauer Burg	3k
@@ -232,9 +233,9 @@ Altenholz	3ceĤ
 Alte Niedeck	3k
 Alte Niederräder Brücke	3o
 Old St. Nicholas church|Alte Nikolaikirche|Old St. Nicholas	3Bg
-SC Altenkessel|Altenkessel	3Ot
+SC Altenkessel|Altenkessel	3Otǀ
 Altenkirchen	2ceĤ
-Altenkirchener SG	3Ot
+Altenkirchener SG	3Otǀ
 Altenklingen Castle|Altenklingen	3Bk
 Altenkraehkopf	3m
 Altenkrempe	3ceĤ
@@ -263,8 +264,8 @@ Alte Pfarrkirche St. Margaret	3g
 Antiga Pinacoteca|Alte Pinakothek	1Bu
 Alterbach	3r
 Alter Berg	3m
-Alter do Chão	3ceŭ
 Castelo de Alter do Chão|Castle of Alter do Chão|Alter do Chão	3Bk
+Alter do Chão	3ceŭ
 Alter Dorfsee	3L
 Älterer Dalberger Hof	3k
 Alte Residenz	3k
@@ -395,15 +396,16 @@ Altınköy Open Air Museum|Altınköy Open Air	3u
 Altınkum	3acƃ
 Altınoluk	3acƃ
 Altınordu	3acƃ
-Altınordu Futbol Kulübü|Altınordu F.K.	2t
-Altınordu İdman Yurdu SK	3t
+Altınordu Futbol Kulübü|Altınordu F.K.	2tǁ
+Altınordu İdman Yurdu SK	3tǁ
 Altınova	3acƃ
 Altınözü	3acƃ
 Altıntaş	3acƃ
+Altıntepsi Makelspor	3ǁ
 Altınyaka	3acƃ
 Altınyayla	3acƃ
 Alto Abedules	3m
-Alto Acre Futebol Club	3bt
+Alto Acre Futebol Club	3btǂ
 Alto Araguaia	3c
 Alto Barinas	3cs
 Alto Beni river|Alto Beni	3r
@@ -411,7 +413,7 @@ Alt-Oberhofen Castle|Alt-Oberhofen	3k
 Alto Boquete	3cŨ
 Rio Alto Braço|Alto Braço River|Alto Braço	3R
 Alto Caballero	3cŨ
-Alto Camaragibe Esporte Clube	3bt
+Alto Camaragibe Esporte Clube	3btǂ
 Parque Nacional do Alto Cariri|Alto Cariri National Park|Alto Cariri	3BP
 Alto das Nações	3ABT
 Alto de Coloane	2m
@@ -444,7 +446,7 @@ Alton Bridge|Alton	3Bo
 Alton	2cenİƇƙƤƲ
 Altona	3cnĖ
 Altonaer Museum|Altonaer	3Bu
-Altonaer FC 83|Altonaer FC von 1893	2Ot
+Altonaer FC 83|Altonaer FC von 1893	2Otǀ
 Altonaer Stadion	3E
 Altona Magic SC	3t
 Alto Nangaritza	3m
@@ -464,7 +466,7 @@ Alto Río Senguer	3csĉ
 Rio Alto|Alto River	3r
 Altos	3csŮ
 Alto San Juan	3m
-Alto Santo Esporte Clube	3bt
+Alto Santo Esporte Clube	3btǂ
 Altos de Campana National Park|Altos de Campana	3BP
 Altos de Chipión	3csĉ
 Altos de Güera	3cŨ

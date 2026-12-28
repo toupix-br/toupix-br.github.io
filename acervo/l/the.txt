@@ -136,8 +136,8 @@ The Brack	3m
 The Branch	3r
 The Breadknife	3m
 The Breakers	3Bu
-The Bridge	3ABT
 The Bridge University|The Bridge	3U
+The Bridge	3ABT
 The Bridge of Aksay	3Bo
 The Bridge of Siadanshui River|The Bridge of Siadanshui	3Bo
 The Brighton Flint Grotto	3u
@@ -620,8 +620,8 @@ The Mind Museum|The Mind	3Bu
 The Minnows	3i
 The Minories	3u
 The Mint	3Bk
-Thémis	3N
 SS Themis|Themis	3N
+Thémis	3N
 Themis Nunatak	3m
 French ship Thémistocle|Thémistocle	3N
 SS Themistocles|Themistocles	3N
@@ -753,8 +753,8 @@ Theodore Deck museum|Theodore Deck	3u
 USS Theodore E. Chandler|Theodore E. Chandler	3N
 Theodore Limpergbrug	3o
 Museu Théodore Monod de Arte Africana|IFAN Museum of African Arts|Théodore Monod de Arte Africana	3Bu
-Parque Nacional Theodore Roosevelt|Theodore Roosevelt National Park|Theodore Roosevelt	2BP
 USS Theodore Roosevelt|Theodore Roosevelt	2N
+Parque Nacional Theodore Roosevelt|Theodore Roosevelt National Park|Theodore Roosevelt	2BP
 Theodore Roosevelt Island|Theodore Roosevelt	2i
 Theodore Roosevelt Lake|Theodore Roosevelt	3L
 Theodore Roosevelt Bridge|Theodore Roosevelt	3Bo
@@ -942,7 +942,7 @@ The Residences Providence	3AT
 Theresienfeld	3ceĊ
 Theresienturm	3T
 Theresienwarte	3T
-Theresinense Foot-Ball Club	3bt
+Theresinense Foot-Ball Club	3btǂ
 The Riddler	3m
 The Rifles (Berkshire and Wiltshire) Museum|The Rifles (Berkshire and Wiltshire)	3u
 The Rishon LeZion nation leaders park	3u
@@ -1013,8 +1013,8 @@ The Sentinel	3m
 The Sentinel, Hout Bay	3m
 The Setai Hotel and Residences	3AT
 the Settlement Exhibition	3Bu
-HMS Theseus|Theseus	2N
 Mount Theseus|Theseus	3m
+HMS Theseus|Theseus	2N
 The Seven	3ABT
 The Shakhty Museum of local lore	3Bu
 The Shang Grand Tower	3ABT
@@ -1112,16 +1112,16 @@ The Thumb	2m
 The Thunderer	3m
 The Tides	3AT
 The Times Square Building	3ABT
-SMS Thetis|HMS Thetis|Thetis	3N
-HMS Thetis|Thetis	2N
-Lake Thetis|Thetis	3L
-Thetis Island|Thetis	3i
-Mount Thetis|Thetis	3m
+French frigate Thétis|Thétis	3N
 French ironclad Thétis|Thétis	3N
-Thetis	3i
+Mount Thetis|Thetis	3m
 USCGC Thetis|Thetis	3N
 USS Thetis|Thetis	3N
-French frigate Thétis|Thétis	3N
+Lake Thetis|Thetis	3L
+SMS Thetis|HMS Thetis|Thetis	3N
+HMS Thetis|Thetis	2N
+Thetis Island|Thetis	3i
+Thetis	3i
 USS Thetis Bay|Thetis Bay	3N
 Thetis Mound	3m
 The Tokugawa Museum|The Tokugawa	3u
@@ -1196,8 +1196,8 @@ The Volunteer	3N
 The VUE at Lake Eola	3AT
 The Vyne	3Bu
 Thewakam Rangrak Bridge|Thewakam Rangrak	3o
-The Wall	3m
 FC The Wall|The Wall	3t
+The Wall	3m
 The Wallows	3L
 Walt Disney Family Museum|The Walt Disney Family Museum|Walt Disney Family|The Walt Disney Family	3Bu
 The Walther Collection	3Bu
@@ -1218,7 +1218,7 @@ The Wheelwright museum|Museo del carraio|The Wheelwright	3u
 The Whistlers	3m
 The White Company	3m
 The White Knight	3Ot
-White Rovers|The White Rovers	3Ot
+White Rovers|The White Rovers	3Otǀ
 Al Akhdar Sports Club|the White S.C.	3t
 The White Stork Museum in Kłopot	3u
 The White Tower	3BTm

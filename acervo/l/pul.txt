@@ -13,9 +13,9 @@ Pulang Pisau	3acļ
 Pulap	2ci
 Pular	2mv
 Pulari	3i
+USS Pulaski|Pulaski	3N
 Pulaski Bridge|Pulaski	3Bo
 Pulaski	2NcnƇƫƱƴƶ
-USS Pulaski|Pulaski	3N
 Pulaski County Bridge No. 31	3o
 Pulaski Skyway	3Bo
 Pulau River|Pulau	3r
@@ -65,8 +65,8 @@ Babi Island|Pulau Babi|Babi	2i
 Babi Ketek Island|Pulau Babi Ketek|Babi Ketek	3i
 Badi Island|Pulau Badi|Badi	3i
 Bais Island|Pulau Bais|Bais	3i
-Pulau Bajau	3i
 Bajau Island|Pulau Bajau|Bajau	3i
+Pulau Bajau	3i
 Bakar Island|Pulau Bakar|Bakar	3i
 Bakat Menuang Island|Pulau Bakat Menuang|Bakat Menuang	3i
 Bakat Peigu Island|Pulau Bakat Peigu|Bakat Peigu	3i
@@ -181,8 +181,8 @@ Bungin Island|Pulau Bungin|Bungin	3i
 Bunta Island|Pulau Bunta|Bunta	3i
 Buntal Island|Pulau Buntal|Buntal	3i
 Bunyu Island|Pulau Bunyu|Bunyu	3i
-Pulau Burung	3i
 Burung Island|Pulau Burung|Burung	2i
+Pulau Burung	3i
 Busak Island|Pulau Busak|Busak	3i
 Pulau Busing	3i
 Catur Island|Pulau Catur|Catur	3i
@@ -1021,8 +1021,8 @@ Pulsztyn	3m
 Pult	3r
 Ponte Pulteney|Pulteney Bridge|Pulteney	2Bo
 Pultsis	3r
-Pułtusk Castle|Pułtusk	3Bk
 French ship Pultusk|Pultusk	3N
+Pułtusk Castle|Pułtusk	3Bk
 Pułtusk	3ceŬ
 Pulu Cocos Museum|Pulu Cocos	3Bu
 Pulu Islet	3i

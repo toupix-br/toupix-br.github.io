@@ -1,15 +1,16 @@
 AliA	3m
 Alia Abbas	3cly
 Ali A. Abdi	3cě
-Alia Abu El Hawa	3EFj
-Alia Zenouki|Aliaa El Zenouki	3EFj
+Alia Abu El Hawa	3EFjǬ
+Alia Zenouki|Aliaa El Zenouki	3EFjǪ
 Alia Aftab	3ě
 Alia Al Mansoori	3cl
 Alia al-Mundhir	3m
 Alia Al Neyadi	3n
 Alia Al-Saji	3f
-Alia Al Shamsi	3W
-Ali Aamer	3EF
+Alia Al Shamsi	3Wǵ
+Ali Aaltonen	3ǽ
+Ali Aamer	3EFǬ
 Aliaa Rafea	3W
 Alia Arasoughly	3d
 Alia Armstrong	3Eī
@@ -18,15 +19,15 @@ Alia Atkinson	3EN
 Alia Bano	3W
 Ali Abasov	3c
 Ali Abbas	3a
-Ali Abbas Al-Hilfi	3EF
+Ali Abbas Al-Hilfi	3EFǬ
 Aliabbas Gadirov	3a
 Ali Abbas Hussaini	3W
 Ali Abbasi	2d
-Ali Abbas Muznib	3W
+Ali Abbas Muznib	3Wǵ
 Ali Abbasov|Əli Abbasov	3c
-Ali Abbas Yasin	3EF
+Ali Abbas Yasin	3EFǬ
 Ali Abbas Zafar	3Wd
-Ali Abdaal	3W
+Ali Abdaal	3Wǲ
 Ali Abdalla	3E
 Ali Abdelaziz	3EM
 Ali Abdel Bari	3m
@@ -39,7 +40,7 @@ Ali Abd El Rahim	3a
 Ali Abdel Raziq	2W
 Ali Abdel Sami	3ES
 Ali Abdelwahab	3d
-Ali Abdi	2EFW
+Ali Abdi	2EFWǪ
 Ali Abdi Farah	3CEF
 Ali Abdihoxha	3W
 Ali Abdi Hurre	3cy
@@ -47,40 +48,43 @@ Ali Abdilmana	3Eī
 Ali Abdo	2EU
 Ali Abdol'alizadeh	3d
 Ali Abdoli	3E
-Ali Abdollahzadeh	3EF
+Ali Abdollahzadeh	3EFǬ
 Ali Abdolmaleki	3m
-Ali Abdolrezaei	3W
+Ali Abdolrezaei	3Wǵ
 Ali Abdosh	3E
-Ali Abdulaziz Mohamed	3EF
-Ali Abdul-Jabbar	3CEF
+Ali Abdulaziz Mohamed	3EFǬ
+Ali Abdul-Jabbar	3CEFǬ
 Ali Abdul Kader Maneer	3E
 Ali Abdul-Kadhim	3EF
-Ali Abdulkadir	3EF
-Ali Abdulkareem	3EF
-Ali Abdulla	3EF
+Ali Abdulkadir	3EFǪ
+Ali Abdulkareem	3EFǬ
+Ali Abdulla	3EFǬ
 Ali Abdullah Al-Daffa	3ct
 Ali Abdullah Al-Shamlan	3W
+Ali Abdullah Ayyoub	2ǽ
 Ali Abdullah gafar Aman	3Wm
+Ali Abdullah Saleh	1Ǻ
 Ali Abdulnabi	3EF
 Ali Abdul Qayoom	3W
-Ali Abdul Rasul	3EF
-Ali Abdulreda Asel	3EF
+Ali Abdul Rasul	3EFǬ
+Ali Abdulreda Asel	3EFǬ
 Ali Abdulsalam	3a
-Ali Abdul-Zahra Dhaher|Ali Abdul Zahra	3CEF
+Ali Abdul-Zahra Dhaher|Ali Abdul Zahra	3CEFǬ
 Ali Abdul Zhawa Jawad	3EU
-Ali Abedi	3EF
+Ali Abedi	3EFǬ
 Ali Abeer	3EX
 Alia Belaid	3m
 Alia Bhatt	1m
 Alia Bitonci	3E
-Ali Abo Greisha	3CEF
+Ali Abo Greisha	3CEFǪ
 Ali Abolhassani	3Waě
-Ali Abondo	3EF
-Ali Abu-Alfa	3EF
+Ali Abondo	3EFǪ
+Ali Abu-Alfa	3EFǣ
 Ali Abu al-Fotouh	3Wě
+Ali Abu al-Ragheb	3Ǻ
 Ali Abu Assaf	3Wc
 Ali Abubakr AsSakran	3W
-Ali Abu Eshrein	3EFg
+Ali Abu Eshrein	3EFgǪ
 Ali Abu Khumra	3d
 Ali Abunimah	3W
 Ali Aburumaila	3E
@@ -90,20 +94,21 @@ Ali Adams	1EF
 Alia Dannenberg	3EWX
 Ali Adel Al-Saadi	3E
 Alia Delia Eichinger	3E
-Ali Adel Jadoua	3EF
+Ali Adel Jadoua	3EFǬ
 Ali Adem	3EF
 Alia De Vercelli	3a
 Ali Adnan	3E
 Ali Adnan al-Ghorayfi	3W
-Ali Adnan Kadhim	2EF
+Ali Adnan Kadhim	2EFǬǭ
 Alia Ekka	3W
 Ali A. Elgharbawy	3cy
 Ali A.F. Al-Furaih	3Wc
 Alia Farid	3s
-Ali Afif	3EF
+Ali Afif	3EFǮ
 Al Iafrate	3E
 Ali Afshar	3EPa
 Ali Aftab Saeed	3m
+Aliaga	3Ȃ
 Aliaga Alim	3W
 Aliağa Aslan	3W
 Aliaga Guliyev	3m
@@ -113,12 +118,13 @@ Aliaga Mammadli	3cě
 Əliağa Ağayev|Aliagha Aghayev	3a
 Ali Aghaei	3a
 Ali Aghamirzaei	3E
-Aliagha Vahid	3W
-Alia Guagni	3EFj
+Ali-Agha Shikhlinski	2ǽ
+Aliagha Vahid	3Wǵ
+Alia Guagni	3EFjǤ
 Alí Agüero	3m
 Ali Aguilar	3E
 Alia Gurtov	3c
-Ali Ahamada	2EFg
+Ali Ahamada	2EFgǢǪ
 Ali Ahamad Kamel Ali Harfouche	3Ĳ
 Alia Hayat	3cy
 Ali A Haydar	3Ĕ
@@ -126,22 +132,22 @@ Aliah Faik al-Mughairi	3Eī
 Aliah Gavalez	3E
 Ali Ahmad	1EWa
 Ali Ahmad al-Assadi	3Wm
-Ali Ahmad Bakathir	3W
-Ali Ahmad Bazzi|Ali Bazzi	3EF
+Ali Ahmad Bakathir	3Wǵ
+Ali Ahmad Bazzi|Ali Bazzi	3EFǬ
 Ali Ahmad Fallanie	3EĬ
-Ali Ahmadi	2EF
+Ali Ahmadi	2EFǬ
 Ali Ahmadifar	3m
 Ali Ahmadi Vafa	3E
 Ali Ahmad Nadwi	3W
 Ali Ahmad Shahab	3W
 Ali Ahmadzadeh	3d
-Ali Ahmed	1EFa
+Ali Ahmed	1EFaǬǭ
 Ali Ahmed Al-Rifai	3W
 Ali Ahmed Aslam	3o
 Ali Ahmed El Khateeb	3E
 Ali Ahmed Hussain Khan	3m
 Ali Ahmed Salem	3a
-Ali Ahmed Sayed	3EF
+Ali Ahmed Sayed	3EFǪ
 Ali Ahmet Çapraz	3E
 Ali Ahmeti	3a
 Ali Ahn	3a
@@ -155,10 +161,10 @@ Ali A.K.A. Mind	3m
 Ali Akan	3C
 Ali Akansu|Ali Naci Akansu	3ct
 Alia Kas	3m
-Ali Akash	3W
+Ali Akash	3Wǵ
 Ali Akbar	3Wdm
 Ali-Akbar Abdolrashidi	3W
-Ali Akbar Ahaki	3EFg
+Ali Akbar Ahaki	3EFgǬ
 Ali Akbar Alemzadeh	3ct
 Aliakbar Allanazarov	3Eī
 Ali Akbar Amiri	3E
@@ -174,7 +180,7 @@ Ali-Akbar Gulshan	3W
 Ali Akbar Hashemi Rafsanjani|Akbar Hashemi Rafsanjani	1W
 Ali Akbar Heidari	3E
 Ali-Akbar Heydari	3W
-Ali Akbarian	3EF
+Ali Akbarian	3EFǬ
 Ali Akbar Isfahani	3r
 Ali Akbar Jafar Dehbashi	3W
 Ali Akbar Jafari	3W
@@ -184,10 +190,10 @@ Ali Akbar Khoshnevis	3E
 Ali Akbar Mahdavifar	3a
 Ali Akbar Moosavi-Movahedi	3cy
 Ali Akbar Moradi	3m
-Ali Akbar Natiq	3W
+Ali Akbar Natiq	3Wǵ
 Ali Akbar Navis	3W
 Ali Akbarnejad	3E
-Ali Akbar Ostad-Asadi	3CEF
+Ali Akbar Ostad-Asadi	3CEFǬǭ
 Aliakbar Ranjbar	3EF
 Ali Akbar Rashad	3f
 Ali Akbar Rupu	3m
@@ -195,21 +201,21 @@ Ali Akbar Sadeghi	3dp
 Ali Akbar Safaian	3ps
 Ali-Akbar Saghafi	3d
 Ali-Akbar Sa'idi Sirjani	3Wě
-Ali Akbar Salehi	2c
+Ali Akbar Salehi	2cǽ
 Ali Akbar Sanati	3ps
 Ali Akbar Sarafraz	3c
 Ali Akbar Saremi	3r
 Ali Akbar Sarfaraz	3c
 Ali-Akbar Shahnazi	3m
 Aliakbar Shekarchi	3m
-Ali Akbar Sheyda	3Wm
+Ali Akbar Sheyda	3Wmǵ
 Aliakbar Shoarinejad	3Wě
 Ali Akbar Siassi	3Wě
 Ali Akbar Tajvidi	3p
 Ali-Akbar Toufanpanah	3a
 Ali Akbar Velayati	2Ĕ
 Ali Akbar Yasemi	3p
-Ali Akbar Yousefi	3EF
+Ali Akbar Yousefi	3EFǬ
 Aliakbar Zaroudi	3E
 Ali Akburç	3EF
 Ali Akdemir	3ě
@@ -280,7 +286,7 @@ Aliaksandr G. Kakhanouski	3ě
 Aliaksandr Grytsanau	3fě
 Aliaksandr Halouski	3EK
 Aliaksandr Hierasimovič	3EF
-Alyaksandar Hleb|Aliaksandr Hleb	2ĥ
+Alyaksandar Hleb|Aliaksandr Hleb	2ĥǖ
 Aliaksandr Hrábovik	3E
 Aliaksandr Hukau	3EN
 Aliaksandr Hurynovič	3CEF
@@ -421,8 +427,8 @@ Aliaksiej Žačko	3EF
 Aliaksiej Žuk	3E
 Aliaksiey Shkadarevich	3c
 Ali Alaa al-Din al-Alusi	3W
-Ali Alaaeddine	3EF
-Ali Al-Abdali	3EF
+Ali Alaaeddine	3EFǬ
+Ali Al-Abdali	3EFǬ
 Ali al-Abdallah	3W
 Ali Al-Abed	3E
 Ali Al-Aboda	3E
@@ -430,47 +436,47 @@ Ali Alaca	3EF
 Ali Alahmadi miyanji	3W
 Ali al-Ahmed	3Wcy
 Ali Al Ahrach	3E
-Ali Al-Ahsaei	3EFg
+Ali Al-Ahsaei	3EFgǬ
 Ali al-Ali	3d
-Ali Al-Aliany	3EF
+Ali Al-Aliany	3EFǬ
 Ali Alam	3mr
-Ali Al-Ameer	3EFg
-Ali Al-Ameri	3EFg
-Ali Al-Amri	3EFī
+Ali Al-Ameer	3EFgǬ
+Ali Al-Ameri	3EFgǬ
+Ali Al-Amri	3EFīǬ
 Ali Alanç	3EF
-Ali Al Ansari	3EFī
+Ali Al Ansari	3EFīǬ
 Ali Al-Asmar	3E
-Ali Al-Asmari	3EF
+Ali Al-Asmari	3EFǬ
 Ali Alava	3W
 Ali Alavi	3c
-Ali Alawi	3EF
-Ali Al-Azaizeh	3EF
-Ali Al-Badwawi	3EF
+Ali Alawi	3EFǬ
+Ali Al-Azaizeh	3EFǬ
+Ali Al-Badwawi	3EFǬ
 Ali al-Bahadili	3cy
 Ali Al-Bahrani	3E
-Ali al-Bakharzi	3W
+Ali al-Bakharzi	3Wǵ
 Ali Al-Baluchi	3EU
 Ali Al Balushi	3E
 Ali Albar	3am
 Ali Al-Barrak	3m
 Ali al-Bazi	3W
-Ali Al-Beshari	3EF
+Ali Al-Beshari	3EFǪ
 Ali al-Biblawi|Biblavi	3Wě
 Ali Albidhan	3E
-Ali Al-Biladi	3Wě
+Ali Al-Biladi	3Wěǵ
 Ali al-Bistami	3W
 Ali Al-Blooshi	3EF
-Ali Al-Bulaihi	2EF
-Ali Al-Busaidi	3EF
+Ali Al-Bulaihi	2EFǬǭ
+Ali Al-Busaidi	3EFǬ
 Ali Alchagirov	3CEF
 Ali Al-Daba	3E
 Ali Aldabbagh	3W
-Ali Al-Dabski	3EF
+Ali Al-Dabski	3EFǪ
 Ali al-Deraan	3Eī
-Ali Al-Dhanhani	3EF
-Ali Al-Diwan	3EF
+Ali Al-Dhanhani	3EFǬ
+Ali Al-Diwan	3EFǬ
 Ali Al-Dumayni	3W
-Ali Alekasir	3EF
+Ali Alekasir	3EFǬ
 Ali Al Farhan	3a
 Ali al-Fazza'	3W
 Ali Al-Fridawy	3W
@@ -480,18 +486,18 @@ Ali Al-Ghafiri	3E
 Ali Al-Ghassani	3W
 Ali Al-Ghazawi	3EĬ
 Ali Al Ghurair	3a
-Ali Al Habsi	2EFg
+Ali Al Habsi	2EFgǬ
 Ali Al Hadad	3E
-Ali Al Haidhani	3EF
-Ali Al Haj	3EF
-Ali Al-Hamadi	2EF
-Ali Al-Hammadi	3EF
+Ali Al Haidhani	3EFǬ
+Ali Al Haj	3EFǬ
+Ali Al-Hamadi	2EFǬǮ
+Ali Al-Hammadi	3EFǬ
 Ali Al-Hasan	3Eī
 Ali al-Hashimi	3W
-Ali Al-Hassan	2EF
-Ali Al-Hawasin	3EF
+Ali Al-Hassan	2EFǬǯ
+Ali Al-Hawasin	3EFǬ
 Ali Al-Hayari	3ĝ
-Ali Al-Hosani	3EFg
+Ali Al-Hosani	3EFgǬ
 Ali Al Husseini	3a
 Ali Alian	3E
 Ali Ali Awad	3W
@@ -503,69 +509,69 @@ Ali Aliji	3EF
 Ali Ali-Khodja	3p
 Ali Alikoski	3m
 Ali Alimardanli	3EF
-Ali Alipour	2EF
+Ali Alipour	2EFǬ
 Alí Alisultánov	3E
 Ali Aliu	3Wě
-Ali Aliyev	2CEFUacy
+Ali Aliyev	2CEFUacyǬ
 Ali Alizada	3EF
 Ali Alizade	3amē
-Ali Alizadeh	3EF
-Ali Al-Jabri	3EF
-Ali Al Jallawi	3W
+Ali Alizadeh	3EFǬǲ
+Ali Al-Jabri	3EFǬ
+Ali Al Jallawi	3Wǵ
 Ali al-Jamil	3W
-Ali Al Jassem	3EF
+Ali Al Jassem	3EFǬ
 Ali al-Jishi	3W
-Ali Al Kandari	3EF
+Ali Al Kandari	3EFǬ
 Ali Al-Kassar	3a
 Ali al-Kattani	3c
 Ali Al-Khadrawi	3E
-Ali Al-Khaibari	3EF
-Ali Al-Khajah	3EF
+Ali Al-Khaibari	3EFǬ
+Ali Al-Khajah	3EFǬ
 Ali al-Khalidi	3W
 Ali Al-Khalifa	3E
 Ali al-Khaqani	3W
 Ali Al-Khawajah	3E
 Ali Al Khawar	3W
-Ali Al-Kodaisi	3EF
+Ali Al-Kodaisi	3EFǬ
 Ali Al-Kourani	3W
 Ali Allahverdi	3EK
 Ali Allahverdiyev	3c
-Ali al-Laythi	3W
-Ali al-Marhun	3W
-Ali Al-Masoud	3EF
+Ali al-Laythi	3Wǵ
+Ali al-Marhun	3Wǵ
+Ali Al-Masoud	3EFǬ
 Ali al-Matraji	3W
-Ali Al-Mayyad	3EF
-Ali Al-Mazyadei	3EFg
+Ali Al-Mayyad	3EFǬ
+Ali Al-Mazyadei	3EFgǬ
 Ali Al-Mdfa	3a
 Ali Al-Mokhtar	3EFg
 Ali Almossawi	3W
 Ali Al-Mufidi	3a
-Ali Al-Muhannadi	3EF
+Ali Al-Muhannadi	3EFǬ
 Ali al-Muqri	3W
-Ali Al Namash	3EF
-Ali al-Nasir	3WĔ
-Ali Al-Nemer	3EF
-Ali Al-Nono	3EF
+Ali Al Namash	3EFǬ
+Ali al-Nasir	3WĔǵ
+Ali Al-Nemer	3EFǬ
+Ali Al-Nono	3EFǮ
 Ali Al Numairy	3Ĕ
 Ali Al-Obaidi	3E
 Ali Al-Omar Asiri	3W
 Ali Al-Omari	3EF
-Ali Aloob	3EFj
+Ali Aloob	3EFjǬ
 Ali Alpar	3c
-Ali al-Qari	3f
+Ali al-Qari	3fǼ
 Ali AlQarni	3ĕ
 Ali Al-Qasim	3a
 Ali Al-Qasir	3W
-Ali Al-Rasheed	3EF
+Ali Al-Rasheed	3EFǬ
 Ali Al-Rawi	3cy
 Ali Al-Rekabi	3E
-Ali Alrida Ismail	3EF
+Ali Alrida Ismail	3EFǬ
 Ali Al-Rie	3EF
 Ali al-Rimawi	3W
 Ali Al Rina	3EF
 Ali Al-Rthoom	3EF
 Ali Al Rumaihi	3E
-Ali Al Saadi	3EF
+Ali Al Saadi	3EFǬ
 Ali al-Sabagha	3Eī
 Ali al-Sabti	3W
 Ali Al-Saffar	3E
@@ -579,29 +585,29 @@ Ali Al Sarraf	3E
 Ali Al-Sebaa	3a
 Ali AlShaali	3W
 Ali Al-Shahrani	3Eĭ
-Ali Al-Shaikhi	3EF
-Ali Al Shamali	3EF
+Ali Al-Shaikhi	3EFǬ
+Ali Al Shamali	3EFǬ
 Ali Al-Shareef	3EF
 Ali Al Sharif	3a
 Ali al-Sharqawi	3Wm
 Ali al-Sharqi	3W
-Ali Al-Shoalah	3EF
+Ali Al-Shoalah	3EFǬ
 Ali al-Shubashi	3W
-Ali Al-Sqoor	3EF
+Ali Al-Sqoor	3EFǬ
 Ali Al Tajer	3p
 Ali al-Tamimi	3cy
 Alí Altamirano-Sierra	3cy
-Ali Al Thani	3EFg
-Ali Altun	3E
+Ali Al Thani	3EFgǬ
+Ali Altun	3Eǰ
 Ali al-Turk	3W
-Ali Al Turki	3EF
+Ali Al Turki	3EFǬ
 Ali Al-Wardi	3Wcě
-Ali Al-Wehaibi	3EF
+Ali Al-Wehaibi	3EFǬ
 Ali Al-Yazidi	3EF
 Ali Al-Zamil	3EN
-Ali Al-Zaqaan	3EF
+Ali Al-Zaqaan	3EFǬ
 Ali Al-Zein	3a
-Ali Al-Zubaidi	3EF
+Ali Al-Zubaidi	3EFǬ
 Alia Mabrouk	3W
 Ali Amahan	3c
 Alia Mamdouh	3W
@@ -611,10 +617,10 @@ Alia Martin	3EFj
 Ali Ameri	3cy
 Ali Aminali	3W
 Alia Miranti	3a
-Ali Amiri	2EF
+Ali Amiri	2EFǣǪǬ
 Ali Amirian	3Eī
 Ali Amirli	3W
-Ali Ammar	2EFaī
+Ali Ammar	2EFaīǬ
 Alia Moujahid	3m
 Ali Amran	3mu
 Ali Amri	3EK
@@ -623,20 +629,20 @@ Aliana Brodmann-Menkes	3W
 Alian Akkermans	3a
 Aliana Reihs	3E
 Aliana Schmitz	3a
-Aliana Vakaloloma	3EFgj
+Aliana Vakaloloma	3EFgjǬ
 Alián Devetac	3a
-Aliando Syarief	3am
+Aliando Syarief	3amǴ
 Aliane Baquerot	3Ea
 Alia Neve Leat	3E
 Alian Moroz França	3w
 Ali Annabi	3E
 Alianne Diehl	3a
 Aliannis Ramírez	3E
-Aliannis Urgellés	3EF
+Aliannis Urgellés	3EFǫ
 Aliann Pompey	3Eī
 Alians	3mċ
-Ali Ansari	3aměħ
-Ali Ansarian	3EFa
+Ali Ansari	3aměħǴ
+Ali Ansarian	3EFaǬ
 Ali Anwar	3W
 Ali Anwar Ali al-Balushi	3Eī
 Alianza	35m
@@ -654,7 +660,7 @@ Ali Arif Ersen	3p
 Ali A. Rizvi	3W
 Ali Arman	3E
 Ali Arsalan	3E
-Ali Arshad Mir	3W
+Ali Arshad Mir	3Wǵ
 Ali Arslan	3EW
 Ali Artuner	3EFg
 Ali Artwork	3a
@@ -662,6 +668,7 @@ Alia Sabur	3Eclt
 Ali Asad	3E
 Ali Asad Abbas	3E
 Ali Asadollahi	3W
+Ali Asadov	2Ǻ
 Alia Saeed Mohammed	3Eī
 Äliä Şahieva	3p
 Alia Sazana Azahari	3E
@@ -675,10 +682,10 @@ Ali Asgar Mammadov	3m
 Ali Asgarov	3m
 Aliasger K. Salem	3c
 Ali Asghar	3EFp
-Aliasghar Aarabi	3EF
+Aliasghar Aarabi	3EFǬ
 Ali Asghar Ahmadi	3cy
 Ali-Asghar Asgarian	3d
-Ali Asghar Ashouri	3EF
+Ali Asghar Ashouri	3EFǬ
 Ali Asghar Asiabari	3E
 Ali-Asghar Badiezadegan	3c
 Ali-Asghar Bahari	3m
@@ -686,13 +693,13 @@ Ali Asghar Bazri	3E
 Ali-Asghar Ezzati-Pak	3W
 Ali-Asghar Garmsiri	3a
 Ali-Asghar Gharavi	3W
-Ali Asghar Hassanzadeh	3EF
+Ali Asghar Hassanzadeh	3EFǬ
 Ali-Asghar Hekmat	3W
 Ali Asghar Kazemi	3EU
 Ali Asghar Khan	3r
 Ali Asghar Khodadoust	3Ĕ
 Ali Asghar Maassoumi	3cy
-Ali Asghar Modir Roosta	3CEF
+Ali Asghar Modir Roosta	3CEFǬ
 Ali Asghar Mohtaj	3p
 Aliasghar Mojarad	3EV
 Ali-Asghar Montazer-Haghighi	3c
@@ -700,7 +707,7 @@ Ali Asghar Mosleh	3Wf
 Ali Asghar Pashapour	3E
 Ali-Asghar Petgar	3p
 Ali Asghar Razmfar	3EV
-Ali Asghar Sadeghi Nasab	3EF
+Ali Asghar Sadeghi Nasab	3EFǬ
 Ali Asghar Saeidi	3ě
 Ali Asghar Seraj	3cy
 Ali-Asghar Shadravan	3d
@@ -714,14 +721,14 @@ Ali Asghar Talebi	3cy
 Ali-Asghar Zand Vakili	3m
 Ali Ashabi	3m
 Alia Shatanawi	3cl
-Alia Shawkat	2amp
-Ali Ashfaq	2EF
-Ali Ashkanani	3EF
+Alia Shawkat	2ampǷ
+Ali Ashfaq	2EFǮ
+Ali Ashkanani	3EFǬ
 Ali Ashkani	3E
-Ali Ashoor	3CEF
+Ali Ashoor	3CEFǬ
 Ali Ashor	3CEF
 Ali Ashour Al-Jaffar	3WĴ
-Ali Ashourizad	3EF
+Ali Ashourizad	3EFǬ
 Ali Ashraf Naqqash Avshar|'Ali Ashraf	3p
 Ali-Ashraf Abdollah Porihoseini	3ě
 Ali Ashraf Alizade	3c
@@ -739,36 +746,37 @@ Aliaskhab Ramazanov	3E
 Aliaskiej Kaŭka	3ě
 Ali N. Aşkın|Ali Aşkın	3amē
 Ali Aslan Dönmez	3cy
-Alias Lembakoali	3EF
-Ali Asllani	3W
+Alias Lembakoali	3EFǪ
+Ali Asllani	3Wǵ
 Alias Man	3cy
 Alias Mohamed	3W
-Ali Assadalla|Ali Assad	2EF
-Aliassou Sanou	3EF
+Ali Assadalla|Ali Assad	2EFǬǯ
+Aliassou Sanou	3EFǪ
 Ali as-Sudais	3m
-Ali Astani	3EF
-Alia Sylla	3EF
+Ali Astani	3EFǬ
+Alia Sylla	3EFǪ
 Alia Tabaï	3W
 Ali Ataoğlu	3EF
 Ali Atay	3ad
 Alia Tempora	3m
+Aliates|Alyattes of Lydia	2ǻ
 Ali Atik	3d
 Alia Trabucco	3W
 Ali Atshani	3d
 Ali Atta	3W
 Ali Attalah Obeidi	3ĝ
-Ali Attar	3EF
-Ali Attoui	3CEF
+Ali Attar	3EFǬ
+Ali Attoui	3CEFǪ
 Ali Audah	3W
-Ali Auglah	3EF
+Ali Auglah	3EFǬ
 Ali Avaz	3a
 Alí Ávila	3EF
 Ali Avni Çelebi	3p
 Alia Volz	3W
 Ali Awad Abdullah	3W
 Ali Awadh al-Hilli	3W
-Ali Awadh Boujalouf	3EF
-Ali Awagi	3EF
+Ali Awadh Boujalouf	3EFǬ
+Ali Awagi	3EFǬ
 Ali Awana	3EF
 Aliaxandra Hryshyna	3E
 Aliaxandra Vysotskaya	3EN
@@ -778,15 +786,15 @@ Aliaxandr Venskel	3E
 Aliaxandr Zubok	3E
 Aliaxei Alfiorau	3EU
 Alexey Kuzmich|Aliaxey Kuzmich	3p
-Ali Ayari	3EFg
+Ali Ayari	3EFgǪ
 Alia Yassin Elkatib	3E
 Ali Aydın	3EFg
 Ali̇ Aytemur	3EF
 Ali Azad	3ad
-Ali Azadmanesh	3EF
+Ali Azadmanesh	3EFǬ
 Ali Azami Sansari	3Wě
-Ali Azari Karki	3EF
-Ali Azayku|Ali Azaykou	3Wfě
+Ali Azari Karki	3EFǬ
+Ali Azayku|Ali Azaykou	3Wfěǵ
 Ali Azertekin	3W
 Ali Azim	3a
 Ali Azimi	3m

@@ -8,7 +8,7 @@ Arthur Hadley	3EF
 Arthur Haegebaert	3p
 Arthur Haferkorn	3p
 Arthur Häggblad	3E
-Captain Haggerty|Arthur Haggerty	3a
+Captain Haggerty|Arthur Haggerty	3aǶ
 Arthur Hagmeier	3cy
 Arthur Haigh	3E
 Arthur Hailey	2W
@@ -17,7 +17,7 @@ Arthur Hakalahti	3a
 Arthur Håkansson	3EX
 Arthur Halbert	3Wm
 Arthur Hall	1EWcmy
-Arthur Hallam	3W
+Arthur Hallam	3Wǵ
 Arthur Halligan	3Eī
 Arthur Halloway	3E
 Arthur Hall Smith	1p
@@ -44,7 +44,7 @@ Arthur Hanson	3a
 Arthur Häny	3W
 Arthur Harari	3ad
 Arthur Harcourt	3E
-Arthur Harden	1cy
+Arthur Harden	1cyǽ
 Arthur Hardgrave	3E
 Arthur Harding	3E
 Arthur H. Marsh|Arthur Hardwick Marsh	3p
@@ -68,7 +68,7 @@ Arthur Hary	3W
 Arthur Hassall	3Wě
 Arthur Hathaway|Arthur Stafford Hathaway	3ct
 Arthur Hauffe	3ĝ
-Arthur Haulot	3W
+Arthur Haulot	3Wǵ
 Arthur Havemeyer	3Eĭ
 Arthur Havers	3Eĭ
 Arthur Hawes	3EF
@@ -80,7 +80,7 @@ Arthur Hayden	3W
 Arthur Hayes	3E
 Arthur Haygarth	3E
 Arthur Hayley	3E
-Arthur Haynes	3a
+Arthur Haynes	3aǳ
 Arthur Haythorne Studd|Arthur Studd	3Ep
 Arthur Hayward	3E
 Arthur Hazlerigg, 1st Baron Hazlerigg	3E
@@ -119,7 +119,7 @@ Arthur Hendrik Cornette	3W
 Arthur Hendrix	3ET
 Arthur Hendryckx	3EĬ
 Arthur Hendy	3E
-Arthur Henfrey	3EFcyĔ
+Arthur Henfrey	3EFcyĔǥ
 Arthur Hennessy	3E
 Arthur Henney	3EP
 Arthur Henninger	3c
@@ -129,10 +129,10 @@ Arthur Henrique Santos|Arthur Henrique	1BEğ
 Arthur Henrique Bernhardt|Arthuro Henrique Bernhardt	3BEğ
 Arthur Henrique Bittencourt	3BE
 Arthur Henrique Machado	3ĳ
-Arthur Henrique Ramos de Oliveira Melo	2ģ
+Arthur Henrique Ramos de Oliveira Melo|Arthur Melo	2ģǯ
 Arthur Henrique Ricciardi Oyama	3BE
 Arthur Henry	1W
-Arthur Henry Adams	1Wm
+Arthur Henry Adams	1Wmǵ
 Arthur Austen-Leigh|Arthur Henry Austen-Leigh	3EF
 Arthur Henry Aylmer Morton	3E
 Arthur Henry Behrend	3m
@@ -153,7 +153,7 @@ Arthur Henry Patterson	3c
 Arthur Henry Reginald Buller	3cy
 Arthur Henry Reid	1r
 Arthur Henry Roberts	1p
-Arthur Henrys	3EF
+Arthur Henrys	3EFǏ
 Arthur Henry Shakespeare Lucas	3cy
 Arthur Henry Walker	1E
 Arthur Henry Winnington Ingram	3c
@@ -202,7 +202,7 @@ Arthur Hilbert	3EG
 Arthur Hill	1Eadpr
 Arthur Hill, 4th Marquess of Downshire	3E
 Arthur Hill Daniels	3f
-Arthur Hiller	2EFad
+Arthur Hiller	2EFadǣ
 Arthur Hill Gilbert	1p
 Arthur Hill Hassall	3cyĔ
 Arthur Hills	3r
@@ -214,7 +214,7 @@ Arthur Hirsch	3ct
 Arthur Hirth	3p
 Arthur Hiscoe	3r
 Arthur Hiskins	3E
-Arthur Hitchins	3EF
+Arthur Hitchins	3EFǚ
 Arthur H. Landis	3Wě
 Arthur H. Lefebvre	3c
 Arthur H. Millier	3p
@@ -236,13 +236,13 @@ Arthur Hofmann	3W
 Arthur Hoger	3W
 Arthur Hogg	3E
 Arthur Högstedt	3Wm
-Arthur Hohl	3a
+Arthur Hohl	3aǶ
 Arthur Holch	3d
-Arthur Holden	3EFa
+Arthur Holden	3EFaǕ
 Arthur Holitscher	3W
 Arthur Hollick	3cy
 Arthur Hollins	3EF
-Arthur Holly Compton	1c
+Arthur Holly Compton	1cǽ
 Arthur Holmes	2c
 Arthur Holmwood	3E
 Arthur Holroyd	3Q
@@ -251,8 +251,8 @@ Arthur Holz	3E
 Arthur Honegger	2Wmē
 Arthur Honeyman	3W
 Arthur Hook	3E
-Arthur Hooper	3EF
-Arthur Hoops	3a
+Arthur Hooper	3EFǏ
+Arthur Hoops	3aǶ
 Arthur Hopcraft	3W
 Arthur Hope, 2nd Baron Rankeillour	3E
 Arthur Hopkins	3dp
@@ -276,9 +276,9 @@ Arthur Howard Noll	3W
 Arthur Howard Williams	1EX
 Arthur Howes	3EFdg
 Arthur Howes Weigall	3p
-Arthur Hoyer	3EF
+Arthur Hoyer	3EFǩ
 Arthur Hoyle	3Wě
-Arthur Hoyt	3ad
+Arthur Hoyt	3adǶ
 Arthur H. Parmelee	3Ĕ
 Arthur Hranti Minasyan	3CEF
 Arthur Rosenfeld|Arthur H. Rosenfeld	3c
@@ -297,8 +297,8 @@ Arthur Hübscher	3Wf
 Arthur Hudgell	3EF
 Arthur Hudson	3E
 Arthur Huggett	3E
-Arthur Hugh Clough	3W
-Arthur Hughes	1CEFWap
+Arthur Hugh Clough	3Wǵ
+Arthur Hughes	1CEFWapǙǶ
 Arthur Hugh Garfit Alston	3cy
 Arthur Hugh Lister	3cy
 Arthur Hugo Göpfert|Arthur Göpfert	3rě
@@ -318,7 +318,7 @@ Arthur Frederick Hurst|Arthur Hurst	3Ĕ
 Arthur Hussey	3Eĭ
 Arthur Hustin	3Wp
 Arthur Hutchings	3Wm
-Arthur Hutchins	3EF
+Arthur Hutchins	3EFǖ
 Arthur Hutchinson	3Ec
 Arthur Hutschenreuther	3p
 Arthur Hutton	3r

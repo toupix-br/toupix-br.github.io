@@ -33,7 +33,7 @@ Maria Cristina Falls|Maria Cristina	2BC
 María Cristina Bridge|María Cristina|Maria Cristina	3Bo
 Maria Cristina Reservoir	3L
 Universidade Marie Curie Sklodowska em Lublin|Maria Curie-Skłodowska University|Marie Curie Sklodowska em Lublin|Maria Curie-Skłodowska	2U
-Sport Clube Maria da Fonte|SC Maria da Fonte|Maria da Fonte	3Ot
+Sport Clube Maria da Fonte|SC Maria da Fonte|Maria da Fonte	3Otǁ
 Ilha Maria de Araújo|Maria de Araújo	3I
 María de Huerva	3ceī
 Maria de la Salut	3ceī
@@ -100,8 +100,8 @@ MV Mariam|Mariam	3N
 Maria Maddalena	3N
 Isla María Madre|María Madre	3i
 Santa Maria Madre della Provvidenza a Monte Verde|Maria Madre della Provvidenza	3Bg
-Maria Magdalena Church|Maria Magdalena	3Bg
 Isla María Magdalena|María Magdalena	3i
+Maria Magdalena Church|Maria Magdalena	3Bg
 Maria Magdalena	3g
 Maria Magdalenakerk	3Bg
 Maria Magdalenakerk, Maasland	3g
@@ -110,8 +110,8 @@ Maria-Magdalenen-Kirche	3Bg
 Mount Maria, Malaysia|Maria, Malaysia	3mv
 Catedral Mariamita de Damasco|Mariamite Cathedral of Damascus|Mariamita de Damasco	2Bg
 Mariam Mayri vank in Navur	3g
-Marian University|Marian	3U
 Lake Marian|Marian	3L
+Marian University|Marian	3U
 Marian	3cċ
 Ilhas Marianas|Mariana Islands|Marianas|Mariana	1i
 Mariana Mantovana	3ceł
@@ -240,8 +240,8 @@ Maribojoc	3acŪ
 Maribondo	3Cc
 Maribong	3acŪ
 Maribo Open-Air Museum|Maribo Open-Air	3Bu
-NK Maribor|Maribor	1O
 Universidade de Maribor|University of Maribor|Maribor	2U
+NK Maribor|Maribor	1O
 Maribor Cathedral|Maribor	2Bg
 Maribor Castle|Maribor	3Bk
 Maribor Island|Maribor	3i
@@ -256,7 +256,7 @@ Maricaban	3acŪ
 FC Marica Belovo|Marica Belovo	3Ot
 Maricalom	3acŪ
 Maricao	3c
-Esporte Clube Maricá|Maricá Sports Club	3bt
+Esporte Clube Maricá|Maricá Sports Club	3btǃ
 Maricel Museum|Maricel	3Bu
 SS Mari Chandris|Mari Chandris	3N
 Maricheika	3L
@@ -272,9 +272,9 @@ Marid Castle|Marid	3Bk
 Maridalen Church|Maridalen	3Bg
 Maridalsvannet	3L
 Maridi	3cfź
+USS Marie|Marie	3N
 Marie Island|Marie	3i
 Marié River|Marié	3R
-USS Marie|Marie	3N
 Marie and Louis Pasteur University|université de Franche-Comté|Marie and Louis Pasteur	3U
 HMS Marie Antoinette|Marie Antoinette	3N
 Marie baz museum|Marie baz	3u
@@ -313,9 +313,10 @@ Marienberg Abbey	3Bgu
 Marienberg Nordstemmen	3m
 Marienbrücke	2Bo
 Marienburg	2Bcks
+Marienburger SV 1905	3ǀ
 Marienburg, Papua New Guinea	3m
 Mariendal Church|Mariendal	3Bg
-Mariendorfer SV	3Ot
+Mariendorfer SV	3Otǀ
 Marienfeld Abbey	3g
 Marienhafe	3ceĤ
 Marienheide	3ceĤ
@@ -352,8 +353,8 @@ Mariestads BK	3Ot
 Marieta River|Marieta	3r
 Marie Tak van Poortvliet Museum|Marie Tak van Poortvliet	3Bu
 Marie-Thérèse Bridge|Pont Marie-Thérèse|Marie-Thérèse	3o
-Marietta	2cnrƇƬƭƯƵ
 USS Marietta|Marietta	3N
+Marietta	2cnrƇƬƭƯƵ
 Marietta-Alderwood	3cnƇƵ
 Mariette	3N
 Marieville	3cnĖ
@@ -361,16 +362,16 @@ Marifjell	3m
 Mariglianella	3ceł
 Marigliano	3ceł
 Marignane	3ceĮ
-Marignane Gignac Football Club|US Marignane	3Ot
+Marignane Gignac Football Club|US Marignane	3Otǀ
 Marigné-Laillé	3ceĮ
 Marignier	3ceĮ
 Marigny	3ceĮ
 Marigny-Brizay	3ceĮ
 Marigny-le-Châtel	3ceĮ
 Marigny-les-Usages	3ceĮ
-HMS Marigold|Marigold	3N
 USS Marigold|Marigold	3N
-FC Marigot|Marigot	3Ot
+HMS Marigold|Marigold	3N
+FC Marigot|Marigot	3Otǀ
 Marigot	2cĺ
 Marigüitar	3csƊ
 Marihatag	3acŪ
@@ -401,14 +402,15 @@ Marikovský potok	3r
 Marilândia	3c
 Marilao	3acŪ
 Universidade de Marília|UNIMAR|Marília	3U
+Marília Atlético Clube	3ǃ
 Ponte Marília de Dirceu|Marília de Dirceu	3o
-Marília Futebol Clube	3bt
+Marília Futebol Clube	3btǂ
 Mari-Lizig	3N
 Marilú	3M
 Mount Marilyn|Marilyn	3m
 Marilyn Anne	3N
-Marimari River|Marimari	3R
 Ilha Mari-Mari|Mari-Mari|Marimari	2I
+Marimari River|Marimari	3R
 Mari Mari Cultural Village	3Bu
 Ilha Marimatuba|Marimatuba	3I
 Marimbona	3r
@@ -501,6 +503,7 @@ Marinette	3cnƇƶ
 Marineunteroffizierschule	3U
 Marine Way Bridge|Marine Way	3o
 Maringá Esporte Iguatemi	3bt
+Sociedade Esportiva Alvorada Club|Maringá Futebol Clube	3ǃ
 Maringa River	3r
 Maringma-tepui	3m
 Maring-Noviand	3ceĤ
@@ -511,8 +514,8 @@ Parque Marinha do Brasil|Marinha do Brasil Park	3Bu
 Marinha Grande	3ce
 Marinhais	3ceŭ
 Museu da Marinha israelense|Israeli Navy Museum|Marinha israelense|Israeli Navy	3Bu
+Futebol Clube de Marinhas|FC Marinhas|Marinhas	3Otǁ
 Museu das Marinhas|Museo das Mariñas|Marinhas	3Bu
-Futebol Clube de Marinhas|FC Marinhas|Marinhas	3Ot
 Marinhas	3ceŭ
 Ilha dos Marinheiros|Marinheiros	3i
 Parque Nacional Marinho da Ilha Lampi|Lampi Island Marine National Park|Marinho da Ilha Lampi|Lampi Island Marine	3BP
@@ -542,9 +545,9 @@ Marintoc	3acŪ
 Estádio Mario Alberto Kempes|Mario Alberto Kempes Stadium|Mario Alberto Kempes	2E
 Mario Brozoski Municipal Museum|Mario Brozoski Municipal	3u
 Pico de Mariola|Mariola	3m
-Marion Island|Marion	2imv
-Lake Marion|Marion	3L
 USS Marion|Marion	3N
+Lake Marion|Marion	3L
+Marion Island|Marion	2imv
 Marion	1cnċƇƐƑƛƝƞƠƥƦƫưƲƴƶ
 Marion Center	3cnƇƠ
 USS LST-975|USS Marion County|LST-975|Marion County	3N
@@ -606,8 +609,8 @@ Maritiem Museum|Maritiem	3u
 Universidade Marítima da Nigéria|Nigeria Maritime University|Marítima da Nigéria|Nigeria Maritime	3U
 Maritiman	3Bu
 Museu Nacional de História Marítima|Maritime Museum|Nacional de História Marítima|Maritime	2Bu
-Maritime Museum|Maritime	2Bu
 Museu Marítimo|Maritime Museum|Maritime|Macau Maritime Museum	2Bu
+Maritime Museum|Maritime	2Bu
 Maritime University|Maritime	3U
 Maritime and Naval History Museum|Maritime and Naval History	3Bu
 Maritime Centre Vellamo	3Bu
@@ -641,9 +644,11 @@ SS Maritime Victory|Maritime Victory	3N
 Maritim Hotelgesellschaft	3M
 Museu Marítimo de Aberdeen|Aberdeen Maritime Museum|Marítimo de Aberdeen|Aberdeen Maritime	3Bu
 Museu marítimo de Treleburgo|Trelleborgs sjöfartsmuseum|marítimo de Treleburgo	3Bu
+Marítimo Futebol Clube Rosarense	3ǁ
 Museu Marítimo Merseyside|Merseyside Maritime Museum|Marítimo Merseyside|Merseyside Maritime	3Bu
 Museu Marítimo Nacional|National Maritime Museum|Marítimo Nacional|National Maritime	2Bu
 Museu Marítimo Ria de Bilbau|Itsasmuseum Bilbao|Marítimo Ria de Bilbau	3Bu
+Marítimo Sport Clube	3ǁ
 Maritinden	3m
 Rio Maritsa|Maritsa	1r
 Maritsa Peak|Maritsa	3m
@@ -661,8 +666,8 @@ Mariupol Museum of Local Lore	3Bu
 Universidade Estatal de Mariupol|Mariupol State University|Estatal de Mariupol|Mariupol State	3U
 Parque Nacional Mariusa|Delta del Orinoco National Park|Mariusa|Delta del Orinoco	3BP
 Marīvān	3ac
-Montanhas Mariveles|Mount Mariveles|Mariveles	3m
 USS Mariveles|Mariveles	3N
+Montanhas Mariveles|Mount Mariveles|Mariveles	3m
 Mariveles	3ac
 Rio Ma|Ma River	2r
 Mariwood Lake|Mariwood	3L

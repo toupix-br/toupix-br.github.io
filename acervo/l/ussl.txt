@@ -31,8 +31,8 @@ USS Lakewood Victory|Lakewood Victory	3N
 USS Lamar|Lamar	3N
 USS Lamberton|Lamberton	3N
 USS Lamons|Lamons	3N
-USS La Moure County|La Moure County	3N
 USS LST-883|USS La Moure County|LST-883|La Moure County	3N
+USS La Moure County|La Moure County	3N
 USS Lamprey|Lamprey	3N
 USS Lamson|Lamson	2N
 USS Lancaster|Lancaster	2N
@@ -175,9 +175,9 @@ USS Lofberg|Lofberg	3N
 USS Logan|Logan	3N
 USS Loggerhead|Loggerhead	3N
 USS Lomado|Lomado	3N
+USS Long|Long	3N
 USS Long Beach|USS Long|Long Beach	2N
 USS Long Island|USS Long|Long Island	2N
-USS Long|Long	3N
 USS Longshaw|Longshaw	3N
 USS Longspur|Longspur	3N
 USS Lookout|Lookout	3N

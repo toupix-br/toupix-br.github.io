@@ -332,7 +332,7 @@ SS Cretic|Cretic	3N
 SS Cristoforo Colombo|Cristoforo Colombo	3N
 SS Cromer|Cromer	3N
 SS Crown Arun|Crown Arun	3N
-SSC Südwest 1947	3Ot
+SSC Südwest 1947	3Otǀ
 SS Cuba	3N
 SS Cufic|Cufic	3N
 SS Culross|Culross	3N
@@ -703,7 +703,7 @@ SS Jan Pieterszoon Coen|Jan Pieterszoon Coen	3N
 SS Jarvis Lord|Jarvis Lord	3N
 SS Jasper F. Cropsey|Jasper F. Cropsey	3N
 SS Java	3N
-SS Jeanne d'Arc|Jeanne d'Arc	3Ot
+SS Jeanne d'Arc|Jeanne d'Arc	3Otǀ
 SS Jebba|Jebba	3N
 SS Jeremiah O'Brien|Jeremiah O'Brien	3N
 SS J.H.G. Hagarty|J.H.G. Hagarty	3N
@@ -1130,6 +1130,7 @@ SS Rijndam|Rijndam	3N
 SS Rio de Janeiro|Rio de Janeiro	3N
 SS River Burnett|River Burnett	3N
 SS River Clyde|River Clyde	3N
+SS Rivière Sport	3ǀ
 SS R.J. Hackett|R.J. Hackett	3N
 SS Roanoke|Roanoke	3N
 SS Robert Coryndon|Robert Coryndon	3N
@@ -1162,7 +1163,7 @@ SS Saale|Saale	3N
 SS Saar|Saar	3N
 SS Sagamo|Sagamo	3N
 SS Said|Said	3N
-SS Saint-Louisienne|Saint-Louisienne	3Ot
+SS Saint-Louisienne|Saint-Louisienne	3Otǀ
 SS Saint Ninian|Saint Ninian	3N
 SS Salernitanaudax|Salernitanaudax	3Ă
 SS Saltfleet|Saltfleet	3N
@@ -1330,8 +1331,9 @@ SS Üsküdar|Üsküdar	3N
 SS U.S.O.	3N
 SS Usoga|Usoga	3N
 SS Utopia	3N
+SSV 1919 Magdeburg	3ǀ
 SSV-33 Ural	2N
-SSV Aalen	3Ot
+SSV Aalen	3Otǀ
 SS Vadala|Vadala	3N
 SS Vaderland|Vaderland	3N
 SS V. A. Fogg|V. A. Fogg	3N
@@ -1344,7 +1346,8 @@ SS Van Waerwijck|Van Waerwijck	3N
 SS Vanzetti|Vanzetti	3N
 SS Vasari|Vasari	3N
 SS Vaterland|Vaterland	3N
-SSV Barmen	3Ot
+SSV Barmen	3Otǀ
+SSV Bornheim	3ǀ
 SS Vedic|Vedic	3N
 SS Veendam|Veendam	3N
 SS Vega|Vega	2N
@@ -1353,9 +1356,9 @@ SS Vernon	3N
 SS Vespasian|Vespasian	3N
 SS Vesta	3N
 SS Vestris|Vestris	3N
-SSV Glött	3Ot
-SSVg. Velbert	3Ot
-SSV Hagen	3Ot
+SSV Glött	3Otǀ
+SSVg. Velbert	3Otǀ
+SSV Hagen	3Otǀ
 SS Viator|Viator	3N
 SS Victoria|Victoria	3N
 SS Vienna|Vienna	2N
@@ -1363,20 +1366,20 @@ SS Vigilancia	3N
 SS Viking	3N
 S.S. Villacidrese Calcio	3OtĂ
 SS Ville du Havre|Ville du Havre	3N
-Sport- und Schwimmverein Jahn 2000 Regensburg|SSV Jahn Regensburg	2Ot
+Sport- und Schwimmverein Jahn 2000 Regensburg|SSV Jahn Regensburg	2Otǀ
 SSV Jahn Regensburg II	3t
-SSV Jeddeloh	3Ot
-SSV Köpenick-Oberspree	3Ot
-SSV Markranstädt	3Ot
+SSV Jeddeloh	3Otǀ
+SSV Köpenick-Oberspree	3Otǀ
+SSV Markranstädt	3Otǀ
 SS Volendam|Volendam	3N
 SS Volo|Volo	3N
 SS Volodarskiy|Volodarskiy	3N
 SS Volturno|Volturno	3N
 SS Vorios Hellas|Vorios Hellas	3N
-SSV Reutlingen 05	2Ot
-SSV Stötteritz	3Ot
+SSV Reutlingen 05	2Otǀ
+SSV Stötteritz	3Otǀ
 SSV Tabor Boy	3N
-SSV Ulm 1846 Fußball	2Ot
+SSV Ulm 1846 Fußball	2Otǀ
 SS Wafra oil spill|Wafra oil spill	3N
 SS Wahehe|Wahehe	3N
 SS Waihora|Waihora	3N
@@ -1423,8 +1426,8 @@ SS Worthing|Worthing	3N
 SS Wright|Wright	3N
 SS Wyola|Wyola	3N
 SS Yale|Yale	3N
-SS Yarmouth Castle|SS Yarmouth|Yarmouth Castle	3N
 SS Yarmouth|Yarmouth	3N
+SS Yarmouth Castle|SS Yarmouth|Yarmouth Castle	3N
 SS Yelkenci|Yelkenci	3N
 SS Yewforest|Yewforest	3N
 SS Yoma|Yoma	3N

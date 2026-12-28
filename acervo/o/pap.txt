@@ -11,6 +11,7 @@ Papa Be Good!	3fĊ
 Papa Benji	3Sr
 Papa Buka	3f
 Papa By Chance	3Sr
+Papa Can You Hear Me?	3Ɓ
 Papa, Can You Hear Me Sing	3fĀ
 Papacito lindo	3fĊ
 Papá corazón	3SrĖ
@@ -37,6 +38,7 @@ Papà Giovanni	3o
 Papa Gold	3fĄ
 Papa Haydn	3f
 Papahl	3v
+Grande Smurf|Papa Smurf|Grande|Papai	2Ɵ
 Papai Coração	3Sr
 Papai é do Contra|Hobson's Choice	2fĊ
 Papai Fanfarrão	3bf
@@ -53,18 +55,19 @@ På palmblad och rosor	3fĂ
 Papa Louie	3v
 Pope John Paul I: The Smile of God|Papa Luciani - Il sorriso di Dio	3Sr
 Papa lumière	3fĄ
-Papa Mama Bye bye	3f
+Papa Mama Bye bye	3fƈ
 Papa, maman, la bonne et moi	3fĊ
 Papa, maman, ma femme et moi	3fĊ
 Papà Martin	3o
 Papa Midnite	3pĥ
-PAPA MOVIE: Game On	3f
+PAPA MOVIE: Game On	3fƈ
 Papam Pasivadu	2SfrĂ
 Papam Prathap	3f
 Papanasam	3fĄđ
 Papaneel	3e
 Papá o mamá	3Ċ
 Papa ou Maman|Daddy or Mommy	2SfrĄĊ
+Papaoutai	2žƁ
 Pa pa pa	3l
 Papà Pacifico	3fĊ
 Papapapá	3fā
@@ -78,19 +81,19 @@ Papa Punya	3fĀ
 Papa Rainbow	3Ą
 Paparazzi	1SfgjrāăĊċĜ
 Paparazzi: Eye in the Dark	3fĄ
-Paparazzi!: Tales of Tinseltown	3gj
+Paparazzi!: Tales of Tinseltown	3gjƊ
 Paparazzo	3fāĊ
 Paparoni	3e
 Papas	3e
 Papa Sangre	3gją
 Papa Sartre	3l
-Papa's Delicate Condition	3fĊ
+Papa's Delicate Condition	3fĊƇ
 Papa Sea	3Srĕ
 Papá se desenreda	3fĊ
 Papá se enreda otra vez	3f
 Papá se Volvió Loco	3făĊ
 Papá soltero	3Scr
-Papá, soy una Zombi|Daddy, I'm a Zombie	3ft
+Papá, soy una Zombi|Daddy, I'm a Zombie	3ftƈ
 Papás por conveniencia	1SrĖ
 Papás por siempre	3Ė
 Papa Survival	3Srĕ
@@ -106,12 +109,14 @@ Papaver field|Champ d'avoine aux coquelicots	3q
 Papawa	3Sd
 Pa Pa Wadi See Yin Khan	3f
 Papa wa Newscaster	3Srĕ
+Papa Was a Rollin' Stone	3Ż
 Papa Was Not a Rolling Stone	3fĄ
 Papaya	3bf
 Papaya Bull	3ĉ
 Papaya, Love Goddess of the Cannibals	3fĂ
 Papa Zola	3p
 Papa Zombie	3fĄ
+Papa'z Song	3żƁ
 Papeeha	3fā
 Papéis Avulsos	3l
 Papéis Velhos	3Ę
@@ -125,16 +130,17 @@ Papelucho and the Martian	3făď
 Pape Naa Pranam	3fă
 O Jornal|The Paper	2fāĊ
 The Paper	2JSrĔ
-Paper	2JfĄ
+Paper	2JfĄž
 Paperama	3gją
 Paperback Hero	2fāĂĊ
-Paperbark	3gją
-Paper Beast	3gjĜ
+Paperback Writer	2ƃ
+Paperbark	3gjąƊ
+Paper Beast	3gjĜƊƌ
 Paper Bird	3Āđ
 Paper Boats	3f
 The Paperboy	2fltāĄďđ
-Paperboy	2fgjĄą
-Paperboy 2	3gjġ
+Paperboy	2fgjĄąƉ
+Paperboy 2	3gjġƉ
 Paperboys	2fă
 The Paper Brigade	3fā
 Paper Bullets	2fā
@@ -144,14 +150,16 @@ Paper Chasers	3fă
 Paper Clips	3fă
 Paper Crane	3Srĕ
 Paper Credit	3l
-Papercutting	3f
-Paper Doll	3lě
+Papercut	2Ž
+Paper Cuts	3ƀƁ
+Papercutting	3fƈ
+Paper Doll	3lěƁ
 Paper Dolls	2Sfgjră
-Paper Dolls Original	3gjĆĜ
+Paper Dolls Original	3gjĆĜƊ
 Paper Doll's Whisper of Spring	3f
 Paper Dove	3fă
 Paper Dragons	3ā
-Paper Dungeon - Deep Down	3gjĠ
+Paper Dungeon - Deep Down	3gjĠƊ
 Paper Fish	3l
 Paper Flags	3fĄ
 Paper Flower	3fĄ
@@ -162,8 +170,8 @@ Paper Girls	3Sr
 Paper Heads	3fā
 Paper Heart	2fĀăĎ
 Paper Hearts	3fā
-Paperhouse	3fĀď
 The Paper House	3Ą
+Paperhouse	3fĀď
 Paperino e altre avventure	3J
 Paper.io	3gj
 Paper.io 2	3gj
@@ -173,27 +181,27 @@ Paperland: The Bureaucrat Observed	3fĂ
 Paper Lanterns	3qĄ
 Paper Lion	3fĊ
 Paper Lives	3fl
-Paperman	2fgjsăĄĊğ
-El hombre de papel|The Paper Man	3f
 Lafortune en papier|The Paper Man	3f
+El hombre de papel|The Paper Man	3f
 The Paper Man	3Sr
-Paper Mario	2ġ
-Paper Mario: Color Splash	2gjĠ
-Paper Mario: Sticker Star	2gjĠ
-Paper Mario: The Origami King	2gjĠ
-Paper Mario: The Thousand-Year Door	2Ġ
-Paper Marriage	2fĀāċ
+Paperman	2fgjsăĄĊğ
+Paper Mario	2ġƌ
+Paper Mario: Color Splash	2gjĠƉƌ
+Paper Mario: Sticker Star	2gjĠƉ
+Paper Mario: The Origami King	2gjĠƉƌ
+Paper Mario: The Thousand-Year Door	2ĠƉ
 A Paper Marriage	3Ą
+Paper Marriage	2fĀāċ
 Paper Mask	3fā
 The Paper Menagerie	3lĚ
 Paper Money	3l
-Paper Moon	2ScruĂĊďĕ
 The Paper Moon	3lě
+Paper Moon	2ScruĂĊďĕ
 PaperofRecord.com	3J
 Paper Orchid	3ď
 The Paper People	3f
 Paper Pete	3e
-Paper Plane	3gjĞ
+Paper Plane	3gjĞŻƃƉƋ
 Paper Planes	3fĄ
 Paper Planes : Secret List	3fĄ
 Porto Papel|Paper Port	3Sr
@@ -202,13 +210,14 @@ Paper Rocket	3Sr
 Papers	3fđ
 Papers from an Unemployed Person	3l
 The Papers of Tony Veitch	3l
-Paper Soldier	3fă
 The Paper Soldier	3lě
+Paper Soldier	3fă
 Paper Soldiers	3făĊ
 Paper Spiders	3f
-Papers, Please	2ąĜ
+Papers, Please	2ąĜƌ
 Paper Star	3fĀ
 The Paper Store	3Ą
+Paper Street	3Ɓ
 Paper Tales	3Sd
 Tigre de Papel|Paper Tiger	2f
 Paper Tiger	3fĂ
@@ -217,24 +226,25 @@ Paper Titans	3gją
 Paper Toss	3gją
 Paper Toss: World Tour	3gją
 Cidades de Papel|Paper Towns	2lĄĎďě
-Papertrail	2fgjāđĜ
-Paper Wars: Cannon Fodder	3gjąĜ
+Papertrail	2fgjāđĜƉƊ
+Paper Umbrella	3ƀ
+Paper Wars: Cannon Fodder	3gjąĜƉ
 The Paper Wedding	3f
 Bodas de Papel|Paper Wedding Anniversary	3bfă
 Paper Wheat	3fĂ
 The Paper Will Be Blue	3fă
 Paper World	3Ą
 Paper Year	3fĄ
-Papetura	3gj
-Papi	2efpvĄ
+Papetura	3gjƉƊƌ
+Papi	2efpvĄž
 Papi Boulevardez	3p
-Papi Chulo	3fĄ
+Papi Chulo	3fĄŽƂ
 Papież Polak	3fā
 Papi Gudia	3fā
 Papik	3Sr
 Papilio Buddha	3fĄ
+Butterfly|Papillon	1MSflrvĀăĄĚż
 Papillon	1MSejkrĂĄ
-Butterfly|Papillon	1MSflrvĀăĄĚ
 Papillon Rose New Season|Papillon Rose	3Sadf
 Papiny dochki. Novye	3Scr
 Papirdragen	3f
@@ -252,6 +262,7 @@ Papisa Joana|Pope Joan	3l
 Papis muy padres|Muy padres	3SrĖ
 Papissa Ioanna	3l
 Papita, maní, tostón	3fĄ
+Papi Te Quiero	3Ƃ
 Papitu	3J
 Paplo Espuma	3e
 Papo Animado com Marcelo Tas	3ĉ
@@ -259,7 +270,7 @@ Papoosh	3Ă
 Papori	3fĀ
 Pa ¡Por mis hijos lo que sea!	3fĄ
 Papoula Pomfrey|Poppy Pomfrey	3p
-Papo & Yo	3gjĜ
+Papo & Yo	3gjĜƊƌ
 Pappa ante portas	3fāĊ
 Pappa Bom	3f
 Pappachan Olivilanu	3fĊ

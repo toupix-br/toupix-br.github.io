@@ -65,9 +65,9 @@ Xavante River	3R
 Xavantinho River|Xavantinho	3R
 Xaver Hafner Bridge|Xaver Hafner	3o
 SC Xaverov|Xaverov	3Ot
+Ilha do Xavier|Xavier	3Ii
 Castelo de Xavier|Castle of Xabier|Xavier	2Bk
 Xavier University|Xavier	2U
-Ilha do Xavier|Xavier	3Ii
 Xavier	3M
 Xavier University – Ateneo de Cagayan	3U
 Xavier University of Louisiana	3U
@@ -114,7 +114,7 @@ Xerox Tower	3ABT
 Xertigny	3ceĮ
 Xeruã River|Xeruã	3R
 Xerxes Peak|Xerxes	3m
-XerxesDZB	3Ot
+XerxesDZB	3Otǁ
 Rio Xévora|Gévora River|Xévora|Gévora	3r
 Xewkija	3ce
 Xewkija Tigers Football Club|Xewkija Tigers F.C.|Xewkija Tigers	3Ot
@@ -136,10 +136,10 @@ Xiahu	3acĞ
 Xiajiang	3acĞ
 Xiajin bridge|Xiajin	3o
 Xialiang	3acĞ
+Chinese destroyer Xiamen|Xiamen	3N
 Universidade de Xiamen|Xiamen University|Xiamen	2U
 Xiamen Island|Xiamen	3i
 Xiamen Bridge|Xiamen	3Bo
-Chinese destroyer Xiamen|Xiamen	3N
 Xiamen Museum|Xiamen	3u
 Xiamen 1026 F.C.|Xiamen 1026	3t
 Xiamen Blue Lions F.C.|Xiamen Blue Lions	3t
@@ -148,8 +148,8 @@ Xiamen International Centre	3ABT
 Xiamen University Malaysia	3U
 Xiamen University of Technology	3U
 Xiamen Zhangzhou Bridge|Xiamen Zhangzhou	3Bo
-Xi'an Museum|Xi'an	3Bu
 Chinese destroyer Xi'an|Xi'an	3BNu
+Xi'an Museum|Xi'an	3Bu
 Xi'an Palace|Xi'an	3Bk
 Xi'an University|Xi'an	3U
 Xi'an Art Museum|Xi'an Art	3u
@@ -180,8 +180,8 @@ Xiangshan	3m
 Xiangshan Commercial Culture Museum|Xiangshan Commercial Culture	3u
 Xiangshan Harbor Bridge|Xiangshan Harbor	3Bo
 Xiangshui	3acĞ
-Xiangtan University|Xiangtan	3U
 Chinese frigate Xiangtan|Xiangtan	3N
+Xiangtan University|Xiangtan	3U
 Xiangtan	2aĞ
 Xiangtan First Bridge|Xiangtan First	3o
 Xiangui Bridge|Xiangui	3o
@@ -390,8 +390,8 @@ Xingsha	3acĞ
 Xingsheng Bridge|Xingsheng	3o
 Xingtai University|Xingtai	3U
 Xingtai	2acĞ
-Rio Xingu|Xingu River|Xingu	1R
 Museu Xingu|Xingu Museum|Xingu	3u
+Rio Xingu|Xingu River|Xingu	1R
 Xinguan	3acĞ
 Xinguang Bridge|Xinguang	3Bo
 MV Xin Guang Hua|Xin Guang Hua	3N
@@ -668,7 +668,7 @@ Xuzhou Museum|Xuzhou	3Bu
 Xuzhou	3a
 Xuzhou Medical University|Xuzhou Medical	3U
 Xuzhou University of Technology	3U
-XV de Araruama Futebol e Regatas	3bt
+XV de Araruama Futebol e Regatas	3btǃ
 XV de Novembro Esporte Clube	3bt
 XV Patrick Blackett	3N
 XX Bitter	3M

@@ -17,7 +17,7 @@ FC Tekstilshchik Kamyshin|Tekstilshchik Kamyshin	3Ot
 FC Telavi|Telavi	2t
 FC Tempo Prague|Tempo Prague	3Ot
 FC Temp Shepetivka|Temp Shepetivka	3Ot
-FC Teningen|Teningen	3Ot
+FC Teningen|Teningen	3Otǀ
 FC Teplovyk Ivano-Frankivsk|Teplovyk Ivano-Frankivsk	3Ot
 FC TerDU|TerDU	3t
 FC Terek-2 Grozny|Terek-2 Grozny	3t
@@ -25,19 +25,19 @@ FC Term|Term	3Ot
 FC Ternopil|Ternopil	3Ot
 Football Club Tertons|F.C. Terton	3t
 FC Tétouan|Tétouan	3t
-FC Teutonia München|Teutonia München	3Ot
-FC Teutonia Ottensen|Teutonia Ottensen	3Ot
+FC Teutonia München|Teutonia München	3Otǀ
+FC Teutonia Ottensen|Teutonia Ottensen	3Otǀ
 FC Tevragh Zeïna|Tevragh Zeïna	3t
 FC The Belval Belvaux|The Belval Belvaux	3Ot
 FC The Wall|The Wall	3t
 FC Thun|Thun	1O
-FC Thüringen Weida|Thüringen Weida	3Ot
+FC Thüringen Weida|Thüringen Weida	3Otǀ
 FC TIAMO Hirakata|TIAMO Hirakata	3t
 FC Tighina|Tighina	2Ot
 Football Club Tira|F.C. Tira	3t
 FC Tiraspol|Tiraspol	2O
 FC Tirol Innsbruck|Tirol Innsbruck	2Ot
-Futebol Clube Tirsense|F.C. Tirsense	3Ot
+Futebol Clube Tirsense|F.C. Tirsense	3Otǁ
 FC Tiszaújváros|Tiszaújváros	3Ot
 FC Titan Klin|Titan Klin	3t
 FC Titus Lamadelaine|Titus Lamadelaine	3Ot
@@ -80,7 +80,7 @@ FC Transimpeks Vyshneve|Transimpeks Vyshneve	3Ot
 FC Transmash Mogilev|Transmash Mogilev	3t
 FC Tranzit|Tranzit	3Ot
 Trapani Calcio|F.C. Trapani 1905	2OtĂ
-FC Treptow|Treptow	3Ot
+FC Treptow|Treptow	3Otǀ
 FC Trestar Ostankino|Trestar Ostankino	3t
 FC Triesen|Triesen	2Ot
 FC Triesenberg|Triesenberg	2Ot
@@ -100,13 +100,13 @@ FC Tundzha|Tundzha	3Ot
 FC Turan|Turan	3t
 FC Turbina Naberezhnye Chelny|Turbina Naberezhnye Chelny	3t
 FC Turbostroitel Kaluga|Turbostroitel Kaluga	3t
-FC Türkiyemspor|Türkiyemspor	3Ot
+FC Türkiyemspor|Türkiyemspor	3Otǁ
 FC Turksport Antwerpen|Turksport Antwerpen	3Ot
 FC Turon|Turon	3t
 FC TVD Slavičín|TVD Slavičín	3Ot
 FC Tver|Tver	3Ot
 FC TVMK Tallinn|TVMK Tallinn	2t
-FC Twente|Twente	1Ot
+FC Twente|Twente	1Otǁ
 FC Twenty 11|Twenty 11	3t
 FC Tytan Armiansk|Tytan Armiansk	3t
 FC Tytan Donetsk|Tytan Donetsk	3Ot

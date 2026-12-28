@@ -174,9 +174,9 @@ Huangascar	3csũ
 Mount Huangbo|Huangbo	3m
 Huangcai Reservoir	3L
 Huangcaotuo	3acĞ
+Chinese frigate Huanggang|Huanggang	3N
 Mount Huanggang|Huanggang	3m
 Huanggang River|Huanggang	3r
-Chinese frigate Huanggang|Huanggang	3N
 Huanggang Museum|Huanggang	3u
 Huanggang	3aĞ
 Huanggang Normal University|Huanggang Normal	3U
@@ -195,8 +195,8 @@ Huangmei	3acĞ
 Huangni River|Huangni	3r
 Huangnihe	3acĞ
 Huangpi	3acĞ
-Rio Huangpu|Huangpu River|Huangpu	2r
 Ponte de Huangpu|Huangpu Bridge|Huangpu	3Bo
+Rio Huangpu|Huangpu River|Huangpu	2r
 Lake Huangqi|Huangqi	3L
 Huangqiao	3acĞ
 Huang Qiuyuan Memorial	3u
@@ -342,10 +342,10 @@ Huazulco	3cnŜ
 Huazuntlán	3cnŜ
 The Hub	3Bg
 Hubba Bubba	2M
-Monte Hubbard|Mount Hubbard|Hubbard	2m
-Hubbard Lake|Hubbard	3LcnƇƢ
 USS Hubbard|Hubbard	3N
+Monte Hubbard|Mount Hubbard|Hubbard	2m
 Mount Hubbard|Hubbard	3m
+Hubbard Lake|Hubbard	3LcnƇƢ
 MV Hubbard|Hubbard	3N
 Hubbard	2cnƇƬƮƲ
 Hubbard, Mount	3m
@@ -440,11 +440,11 @@ Hudiksvalls ABK|Hudiksvalls FF	3Ot
 Hudinja	3r
 Hudlice	3ceģ
 Hudong Bridge|Hudong	3o
-Rio Hudson|Hudson River|Hudson	1r
-Monte Hudson|Mount Hudson|Hudson	2mv
 USS Hudson|Hudson	3N
-Hudson Island|Hudson	2i
+Monte Hudson|Mount Hudson|Hudson	2mv
 SS Hudson|Hudson	3N
+Rio Hudson|Hudson River|Hudson	1r
+Hudson Island|Hudson	2i
 Hudson	1cnĖƇƔƖƙƛƠƢƦƫƯƲƶ
 Hudson Bay Mountain|Hudson Bay	3m
 Hudson Bay	3cnĖ
@@ -581,8 +581,8 @@ Huggins Lake|Huggins	3L
 Huggler Peak|Huggler	3m
 Hughenden	3cċ
 Hughenden Manor	3Bu
-Mount Hughes|Hughes	3m
 USS Hughes|Hughes	3N
+Mount Hughes|Hughes	3m
 Hughes Island|Hughes	3i
 Hughes Mountain|Hughes	3m
 Hughes River|Hughes	3r
@@ -808,9 +808,9 @@ Huliao	3acĞ
 Hulihee Palace|Hulihee	3Bku
 Hulín	3ceģ
 Hülkari light beacon	3T
+USS Hull|Hull	2N
 Universidade de Hull|University of Hull|Hull	2U
 River Hull|Hull	2r
-USS Hull|Hull	2N
 Hull Island|Hull	3i
 Hull	3cnƇƙƠ
 Hullám	3N
@@ -890,10 +890,10 @@ Humbach	3r
 Humbachtalbrücke	3o
 Humbeekbrug	3o
 Ponte Humber|Humber Bridge|Humber	2Bo
+SS Humber|Humber	3N
 Rio Humber|Humber River|Humber	2r
 HMS Humber|Humber	3N
 Humber River|Humber	3r
-SS Humber|Humber	3N
 Humber	3ceİ
 Humber Bay Arch Bridge|Humber Bay Arch	3Bo
 Humberg	3m
@@ -902,20 +902,20 @@ Humber Polytechnic	3U
 Humberston	3ceİ
 Humbert Falls|Humbert	3BC
 Humberto de Campos	3c
-Humble Island|Humble	3i
 Mount Humble|Humble	3m
+Humble Island|Humble	3i
 Humble	3cnƇƲ
 Humble Lions F.C.|Humble Lions	3t
 Humbleton	3ceİ
-Humboldt River|Humboldt	2r
-Pico Humboldt|Humboldt peak|Humboldt	2m
-Humboldt Falls|Humboldt	3BC
+USCGC Humboldt|Humboldt	3N
 Mount Humboldt|Humboldt	3m
-Humboldt Peak|Humboldt	3m
+Pico Humboldt|Humboldt peak|Humboldt	2m
 Lake Humboldt|Humboldt	3L
+Humboldt River|Humboldt	2r
+Humboldt Falls|Humboldt	3BC
+Humboldt Peak|Humboldt	3m
 Humboldt National Park|Humboldt	3BP
 Rio Humboldt|Humboldt River|Humboldt	3R
-USCGC Humboldt|Humboldt	3N
 Humboldt	2cnĖƇƙƝƱ
 The Humboldt Bank Building	3ABT
 Humboldt Bay Maritime Museum|Humboldt Bay Maritime	3u
@@ -959,8 +959,8 @@ Hummelo	3ceţ
 Hummelsberg	3mv
 Hummelstown	3cnƇƯ
 Hummels Wharf	3cnƇƯ
-Mount Hummer|Hummer	3m
 USS Hummer|Hummer	3N
+Mount Hummer|Hummer	3m
 Hummersölandet	3i
 USS Hummingbird|Hummingbird|Humming Bird	3N
 Hummock Island|Hummock	3i
@@ -978,9 +978,9 @@ Humpback Rock	3m
 Humpfertturm	3T
 Humphery Railway Bridge|Humphery Railway	3Bo
 Mount Humphrey Lloyd|Humphrey Lloyd	3m
-Pico Humphreys|Humphreys Peak|Humphreys	2m
-Mount Humphreys|Humphreys	3m
 USS Humphreys|Humphreys	3N
+Mount Humphreys|Humphreys	3m
+Pico Humphreys|Humphreys Peak|Humphreys	2m
 Humphreys Ridge	3m
 Humphries Heights	3m
 Humpis-Quartier	3u
@@ -1083,7 +1083,7 @@ Hünersedel	3m
 Hunewill Peak|Hunewill	3m
 Huney	3i
 Hünfeld	3ceĤ
-Hünfelder SV	3Ot
+Hünfelder SV	3Otǀ
 Hunga	3i
 Mount Hungabee|Hungabee	3m
 Hungaria FbC Roma	3OtĂ
@@ -1162,17 +1162,17 @@ Hunstanton	3ceİ
 Hünstein	3m
 Hünstollen	3m
 Hunsūr	3acĿ
-Museu Hunt|Hunt Museum|Hunt	3Bu
 USS Hunt|Hunt	3N
-Hunt Peak|Hunt	3m
+Museu Hunt|Hunt Museum|Hunt	3Bu
 Mount Hunt|Hunt	3m
+Hunt Peak|Hunt	3m
 Hunt Mountain|Hunt	3m
 Hunt	3acř
 Hunt Brothers Pizza	3M
 Hunte	2r
+Mount Hunter|Hunter	3m
 Hunter River|Hunter	2r
 HMS Hunter|Hunter	2N
-Mount Hunter|Hunter	3m
 Hunter Island|Hunter	2i
 Hunter Mountain|Hunter	3m
 Hunter Peak|Hunter	3m
@@ -1212,8 +1212,8 @@ Huntingdon Town F.C.|Huntingdon Town	3Otā
 Hunting lodge in Gorzyce	3k
 Hunting Lodge in Promnice	3Bk
 Hunting lodges of Shuvalov	3k
-Mount Huntington|Huntington	3m
 USS Huntington|Huntington	3N
+Mount Huntington|Huntington	3m
 Huntington Castle|Huntington	3Bk
 Huntington University|Huntington	3U
 Huntington Falls|Huntington	3C
@@ -1228,7 +1228,7 @@ Huntington Ravine	3m
 Huntington Station	3cnƇ
 Huntington Woods	3cnƇƢ
 Castelo Huntingtower|Huntingtower Castle|Huntingtower	3Bk
-Huntingtower F.C.|Huntingtower	3ā
+Huntingtower F.C.|Huntingtower	3āǁ
 Huntingtown	3cnƇơ
 Huntingtown Town Center	3cnƇơ
 Mount Huntley|Huntley	3m
@@ -1355,10 +1355,10 @@ Hürm	3ceĊ
 Hurma	3N
 Hurman Castle|Hurman	3k
 Hurn Museum|Hurn	3u
+USS Huron|Huron	2N
 HMCS Huron|Huron	3N
 Huron River|Huron	3r
 Huron Peak|Huron	3m
-USS Huron|Huron	2N
 Huron Islands|Huron	3i
 Huron	2cnƇƓƬ
 Huron East	3cnĖ
@@ -1382,9 +1382,9 @@ Hurry-up Peak|Hurry-up	3m
 Hursch-Tower	3T
 Hurshat Tal	3BP
 HMS Hursley|Hursley	3N
+USS Hurst|Hurst	3N
 Hurst Castle|Hurst	3Bu
 Hurst Peak|Hurst	3m
-USS Hurst|Hurst	3N
 Hurst	3cenİƇ
 Hurstbourne	3cnƇƞ
 Hurstbourne Acres	3cnƇƞ
@@ -1394,7 +1394,7 @@ Hurst Point	3N
 Hurt	3cnƇƴ
 Hurtado River|Hurtado	3r
 Hürten-Museum	3u
-FC Hürth|Hürth	3Ot
+FC Hürth|Hürth	3Otǀ
 Hürth	3ceĤ
 Hurtigruten Museum|Hurtigruten	3Bu
 Hurtumpascual	3ceī
@@ -1531,9 +1531,9 @@ Hutchins Bridge|Hutchins	3o
 Hutchins	3cnƇƲ
 Hutchins Covered Bridge|Hutchins Covered	3o
 Hutchins Nunataks	3m
+USS Hutchinson|Hutchinson	3N
 Hutchinson River|Hutchinson	3r
 Hutchinson Island|Hutchinson	2i
-USS Hutchinson|Hutchinson	3N
 Hutchinson	3cnƇƣ
 Hutchinson Island South	3cnƇƖ
 Hutchison Hill	3m

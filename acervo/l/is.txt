@@ -1,6 +1,6 @@
 Is	3cerŲ
-Isaac River|Isaac	3r
 Mount Isaac|Isaac	3m
+Isaac River|Isaac	3r
 Isaac Peak|Isaac	3m
 Isaac Arriaga (Santa Ana Mancera)	3cnŜ
 Isaac Bell House	3Bu
@@ -9,8 +9,8 @@ Isaac H. Evans	3N
 Isaac Israëlsbrug	3o
 Isaac Lee Patterson Bridge|Isaac Lee Patterson	3Bo
 Isaac Newton	3N
-Isaac Peral	3N
 Spanish submarine C-1|Isaac Peral	3N
+Isaac Peral	3N
 Isaacs Art Center	3u
 Isaac Todd	3N
 Isaac Watson House	3u
@@ -25,9 +25,9 @@ Isabela Soccer Club	3t
 Isabela State University|Isabela State	3U
 Isabel del Mar	3N
 Isabel Garcia	3M
-Ilha de Isabel II|Isla de Isabel II|Isabel II	2i
-ponte de Triana|Isabel II Bridge|Triana|Isabel II	3Bo
 Spanish cruiser Isabel II|Isabel II	3N
+ponte de Triana|Isabel II Bridge|Triana|Isabel II	3Bo
+Ilha de Isabel II|Isla de Isabel II|Isabel II	2i
 Isabel Island	2i
 Lake Isabella|Isabella	2LcnƇƓƢ
 Isabella River|Isabella	3r
@@ -164,8 +164,8 @@ Isesaki	3a
 Parque Nacional Ise-Shima|Ise-Shima National Park|Ise-Shima	2BP
 Ise-Shima Summit Memorial Museum|Ise-Shima Summit Memorial	3u
 Isesjøen	3L
-Rio Iset|Iset	2r
 Lake Iset|Iset	3L
+Rio Iset|Iset	2r
 Iset’	3ceŲ
 Isetan	3M
 Isetan Mitsukoshi Food Service	3M
@@ -194,8 +194,8 @@ Ishek	3r
 Rio Ishëm|Ishmi|Ishëm	2r
 Ishëm	3ceĆ
 Ishëm Fortress	3Bk
-USS Isherwood|Isherwood	3N
 Mount Isherwood|Isherwood	3m
+USS Isherwood|Isherwood	3N
 Ishet	3r
 Ishetka	3r
 Isheyevka	3ceŲ
@@ -205,9 +205,9 @@ Ishibe Historical Museum|Ishibe Historical	3u
 Ishida Castle|Ishida	3Bk
 Mount Ishidana|Ishidana	3m
 Mount Ishidate|Ishidate	3m
-Ishigaki|Ishigaki Island	2acń
 Japanese escort Ishigaki|Ishigaki	3N
 Mount Ishigaki|Ishigaki	3m
+Ishigaki|Ishigaki Island	2acń
 Ishigaki beef	3M
 Ishigaki City Yaeyama Museum|Ishigaki City Yaeyama	3Bu
 Ishigaki Yaima Village	3u
@@ -215,8 +215,8 @@ Ishigakiyama Castle|Ishigakiyama	3Bk
 Ishige	3acń
 Ishihara-Yoshiharaueno Site	3k
 Ishii	3acń
-Rio Ishikari|Ishikari River|Ishikari	2r
 Mount Ishikari|Ishikari	3m
+Rio Ishikari|Ishikari River|Ishikari	2r
 Ishikari	3Nacń
 Ishikari City Hamamasu Folk Museum|Ishikari City Hamamasu Folk	3Bu
 Ishikari Maru	3N
@@ -328,9 +328,9 @@ Iskayuni	3m
 Iskay Wasi	3m
 Iskele	3N
 İskenderun 5 Temmuz Stadium|İskenderun 5 Temmuz	3E
-İskenderun Demir Çelikspor	3t
+İskenderun Demir Çelikspor	3tǁ
 İskenderun Naval Museum|İskenderun Naval	3Bu
-İskenderunspor	3t
+İskenderunspor	3tǁ
 Iskenderun Technical University|Iskenderun Technical	3U
 İske Qazan museum-preserve	3Bu
 Iskhodnaya	3m
@@ -466,8 +466,8 @@ Isla de los Leones|los Leones	3i
 Isla de los Micos|los Micos	3i
 Isla de los Vascos|los Vascos	3i
 Ilha do Pescado|Isla del Pescado|del Pescado	3m
-Ilha do Rei|King Island|King|Isla del Rey	2i
 Isla del Rey|del Rey	3i
+Ilha do Rei|King Island|King|Isla del Rey	2i
 Isla del Sol|del Sol	2i
 Isla del Sujeto|del Sujeto	3m
 Isla del Tesoro|del Tesoro	3i
@@ -524,6 +524,7 @@ Isla Guayabo|Guayabo	3i
 Isla Guezalaga|Guezalaga	3i
 Isla Herbosa, Asturias|Herbosa|Herbosa, Asturias	3i
 İslahiye	3acƃ
+İslahiyespor	3ǁ
 Ilha Holbox|Isla Holbox|Holbox	2i
 Isla Holbox	3cnŜ
 Isla Hyatt|Hyatt	3i
@@ -551,8 +552,8 @@ Isla Lort|Lort	3i
 MV Islamabad|Islamabad	3N
 Isla Macapule|Macapule	3i
 Isla Maderas Negras|Maderas Negras	3i
-Parque Nacional Isla Magdalena|Isla Magdalena National Park|Isla Magdalena|Magdalena National Park	3BP
 Isla Magdalena|Magdalena	3i
+Parque Nacional Isla Magdalena|Isla Magdalena National Park|Isla Magdalena|Magdalena National Park	3BP
 Isla Magueyes|Magueyes	3i
 Isla Mancarrón|Mancarrón	3i
 Isla Maravilla|Maravilla	3i
@@ -651,18 +652,18 @@ Ilha das Mulheres|Isla Mujeres|Mulheres|Mujeres	2i
 Isla Mujeres	3cnŜ
 Isla Multiespacio|Multiespacio	3ABT
 Isla Natividad|Natividad	3i
+A Ilha|The Island	3i
+Mount Island|Island|Mount	3i
 Ilha do Pico|Pico Island|Pico|Island	1I
-Lago Island|Island Lake|Island|Lago	2L
 River Island|Island|River	3Mi
+Lake Island|Island|Lake	3i
+Lago Island|Island Lake|Island|Lago	2L
 island castle|island	3Bk
 Island Bridge|Island	3Bo
 Island	3i
 Island Lake|Island	2LcnƇƛ
-Lake Island|Island|Lake	3i
 Island Mountain|Island	3m
-A Ilha|The Island	3i
 The Island	3i
-Mount Island|Island|Mount	3i
 Islandadd Bridge|Islandadd	3o
 Island Adventure	3N
 Island Bay United	3t
@@ -854,9 +855,9 @@ Isla Zacate Grande|Zacate Grande	3imv
 Isla Zacatillo|Zacatillo	3i
 Isla Zapatera|Zapatera	3i
 Isla Zuraita|Zuraita	3i
+River Isle|Isle	3r
 Rio Isle|Isle	2r
 Isle Lake|Isle	3L
-River Isle|Isle	3r
 Isle	3ceĮ
 Isle-aux-Grues archipelago	3i
 Isle aux Herbes	3i
@@ -918,9 +919,9 @@ Isle of Wight County Museum|Wight County Museum|Isle of Wight County	3u
 Isle of Wight official association football team|Wight official association football team	3t
 Isle of Wight Steam Railway|Wight Steam Railway	3Bu
 Isle Ristol|Isle Ristol - Eilean Ruisdeil	3i
+USS Isle Royale|Isle Royale	3N
 Parque Nacional de Isle Royale|Isle Royale National Park|Isle Royale	2BP
 Isle Royale	2i
-USS Isle Royale|Isle Royale	3N
 Isle Royale Queen IV	3N
 Ilhas Scilly|Isles of Scilly|Scilly	1i
 Isles of Scilly Museum|Isles of Scilly	3u
@@ -979,7 +980,7 @@ Ismail Gaspirali House museum|Ismail Gaspirali House	3Bu
 Estádio de Ismaília|Ismailia Stadium|Ismaília	2E
 SS Ismailia|Ismailia	3N
 Ismail Khan Castle|Ismail Khan	3k
-FC Ismaning|Ismaning	3Ot
+FC Ismaning|Ismaning	3Otǀ
 Ismaning	3ceĤ
 Ismaninger Speichersee	3L
 Lake Ismarida|Ismarida	3L
@@ -1171,9 +1172,9 @@ Ispahbudhan Castle|Ispahbudhan	3k
 ISPA - Instituto Universitário|ISPA – University Institute	3U
 Ispani	3ceł
 Isparta Museum|Isparta	3Bu
-Isparta 32 SK	3t
+Isparta 32 SK	3tǁ
 Isparta Atatürk Stadium|Isparta Atatürk	3E
-Ispartaspor	3t
+Ispartaspor	3tǁ
 Isparta University of Applied Sciences	3U
 Ispas	3ceƅ
 Ispatinow Island|Ispatinow	3i
@@ -1288,13 +1289,14 @@ Museus Arqueológicos de Istambul|Istanbul Archaeology Museums	2Bu
 Istanbul Arel University|Istanbul Arel	3U
 Museu de Aviação de Istambul|Istanbul Aviation Museum|Aviação de Istambul|Istanbul Aviation	3Bu
 Istanbul Aydın University|Istanbul Aydın	3U
+İstanbul Büyükşehir Belediyespor|İstanbul Başakşehir F.K.	1ǁ
 Istanbul Beykent University|Istanbul Beykent	3U
 Istanbul Bilgi University|Istanbul Bilgi	3U
 Istanbul Bilim University|Istanbul Bilim	3U
 Istanbul Commerce University|Istanbul Commerce	3U
 Istanbul Contemporary Art Museum|Istanbul Contemporary Art	3Bu
 Istanbul Gelisim University|Istanbul Gelisim	3U
-İstanbul Güngörenspor	3t
+İstanbul Güngörenspor	3tǁ
 Istanbul Health and Technology University|Istanbul Health and Technology	3U
 Istanbul Kent University|Istanbul Kent	3U
 Istanbul Kültür University|Istanbul Kültür	3U
@@ -1311,6 +1313,7 @@ Istanbul Robot Museum|Istanbul Robot	3u
 Istanbul Sabahattin Zaim University|Istanbul Sabahattin Zaim	3U
 Istanbul Sapphire	2ABT
 Istanbul Şehir University|Istanbul Şehir	3U
+İstanbulspor Anonim Şirketi|İstanbulspor A.Ş.	2ǁ
 Universidade Técnica de Istambul|Istanbul Technical University|Técnica de Istambul|Istanbul Technical	2U
 İstanbul Topkapı University|İstanbul Topkapı	3U
 Istanbul Tower 205	3ABT
@@ -1371,16 +1374,16 @@ Istomka	3r
 Istopenka	3r
 History Museum in Dimitrovgrad|Istoricheski muzeĭ – Dimitrovgrad	3u
 Istor-o-Nal	2m
+FC Istra|Istra	3t
 Rio Istra|Istra	2r
 NK Istra Pula|NK Istra|Istra Pula|Istra	3Ot
 Istra River|Istra	3r
-FC Istra|Istra	3t
 Istra	2NcerŲ
 NK Istra 1961|Istra 1961	2O
 Istrana	3ceł
 Įstras	3r
 I Street Bridge|I Street	3Bo
-Football Club Istres Ouest Provence|FC Istres|Istres	2O
+Football Club Istres Ouest Provence|FC Istres|Istres	2Oǀ
 Istres	3ce
 Istria	3ceŰ
 Istria Contemporary Art Museum|Muzej suvremene umjetnosti Istre|Istria Contemporary Art	3Bu

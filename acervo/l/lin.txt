@@ -332,10 +332,10 @@ Link Island	3i
 Link Lake	3L
 Linkläuer Bach	3r
 Linkmenas	3L
+FK Linköping|Linköping	3t
 Universidade de Linköping|Linköping University|Linköping	2U
 Catedral de Linköping|Linköping Cathedral|Linköping	2Bg
 Palácio de Linköping|Linköping Castle|Linköping	3Bk
-FK Linköping|Linköping	3t
 Linköping Castle and Cathedral Museum|Linköping Castle and Cathedral	3u
 FC Linköping City|Linköping City	3Ot
 Linkoping Railway Museum|Östergötlands Järnvägsmuseum|Linkoping Railway	3u
@@ -457,8 +457,8 @@ Chinese frigate Linyi|Linyi	3N
 Linyi	3ac
 Linyi Confucian Temple	3u
 Linyola	3ceī
-FC Linz|Linz	2Ot
 Universidade de Linz|Johannes Kepler University Linz|Linz	2U
+FC Linz|Linz	2Ot
 SS Linz|Linz	3N
 Linz am Rhein	3ceĤ
 Linzer Stadion	3E

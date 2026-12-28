@@ -13584,6 +13584,42 @@ mx_mentira_comum
 +c Tô saindo de casa|já saí de casa|saí de casa|tô a caminho|já tô indo|tô indo; Li e aceito os termos|li e aceito|aceito os termos; Começo a dieta segunda|segunda começo a dieta|vou fazer dieta|amanhã começo a dieta
 +r Eu já ia fazer isso|já ia fazer|eu ia fazer agora; Tô chegando em cinco minutos|chego em cinco minutos|chego já; Eu te amo|te amo; Não peguei|não fui eu que peguei; Tô ocupado|tava ocupado|estou ocupado; Não tenho|não tenho dinheiro|tô duro; Já escovei os dentes|escovei os dentes; Já tomei banho|tomei banho; Tava sem bateria|acabou a bateria|celular sem bateria; Tô doente hoje|tô com dor de cabeça|dor de cabeça|dor de barriga; Nunca mais eu bebo|nunca mais vou beber|vou parar de beber; Eu não peidei|não fui eu que peidei; Esqueci em casa|esqueci o caderno|deixei em casa; Não vi|não vi a mensagem|só vi agora|vi agora; Eu sou solteiro|sou solteiro|tô solteiro; Não tem ninguém em casa|minha mãe não tá em casa|minha mãe não tá; Eu não colei|não colei; Tô com saudade|saudades|tô com saudades; Prometo|eu juro|juro; Foi sem querer|não foi por querer
 +e Só vou dar uma olhadinha|só tô olhando|tô só olhando; É só um amigo|é só amigo|é só uma amiga|somos só amigos; Não aconteceu nada|não foi nada|nada; O problema não sou eu nem você|o problema sou eu|não é você sou eu; Vou devolver|eu devolvo|já devolvo; Tava no trabalho|tô no trabalho|tô trabalhando; Eu leio muito|já li esse livro; Já vi esse filme|já assisti; Eu falo inglês|inglês avançado|inglês intermediário; Tá linda|você tá linda|que lindo; Não ligo pra isso|nem ligo|não me importo; Eu tava brincando|é brincadeira|foi brincadeira; Não comi|não fui eu que comi; Tenho compromisso|já tenho compromisso|já marquei outra coisa; Amanhã eu faço|depois eu faço|já vou fazer; Tô na casa de um amigo|vou dormir na casa de uma amiga|tô na casa da minha amiga; Gostei muito|gostei|adorei; O ônibus atrasou|trânsito parado|foi o trânsito; Meu pneu furou|o pneu furou; Perdi seu número|perdi o contato
+
+# ---- 28/12: revisão da semana, respostas comuns que faltavam nas perguntas novas
+mx_jogador_frances
++m Just Fontaine|Fontaine
+mx_jogador_africano
++r Yassine Bounou|Bounou|Bono
+mx_jogador_uruguaio
++r Guillermo Varela|Varela
++e Carlos Sánchez
+mx_zagueiro_famoso
++r David Alaba|Alaba
++e Vitor Reis
+mx_youtuber_gringo
++m Sketch
+mx_lider_mundial_atual
++r Justin Trudeau|Trudeau; Gustavo Petro|Petro; Gabriel Boric|Boric; Claudia Sheinbaum|Sheinbaum
++e Sanae Takaichi|Takaichi; José Antonio Kast|Kast
+mx_sobrenome_italiano
++r Basso
++e Bortolotto
+mx_nome_japones
++r Kazuo
+mx_personagem_dreamworks
++r Chefinho|O Poderoso Chefinho
++e Lorde Shen|Shen
+mx_personagem_animacao_adulta
++r Joe Swanson|Joe
++e Charlie Morningstar
+mx_musica_gospel_br
++r Quem É Esse
++e Caminho no Deserto
+mx_filme_animacao_outros
++r Demon Slayer: Castelo Infinito|Demon Slayer Castelo Infinito
+mx_jogador_br_outros
++r Santos
++e Rossi; Charles
 `;
 BANCO_CARGA.etapa(function* varredura(){   // 23/12: era (function(){ ... })(); virou etapa pra não travar a tela (ver js/perguntas.js)
   const nkC = BANCO_CARGA.chaves || new Map(), nk = s => { s = String(s); let r = nkC.get(s); if (r === undefined) { r = s.toLowerCase().replace(/\+\+/g, "pp").replace(/#/g, "sharp"); if (/[^\x00-\x7f]/.test(r)) r = r.normalize("NFD").replace(/[̀-ͯ]/g, ""); if (r.indexOf("(") >= 0) r = r.replace(/\(.*?\)/g, ""); r = r.replace(/[^a-z0-9]/g, ""); nkC.set(s, r); } return r; };

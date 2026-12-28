@@ -6,8 +6,8 @@ FLACC	3P
 Flachsmann the Educator	3fĊď
 Flack	3Sr
 Fladum	3v
-Flag	2SadfqĀċ
 The Flag	2flqăĄ
+Flag	2SadfqĀċ
 The Flag Bearer	3fĀČ
 Flag Capture	3gjġ
 Flag Day	2f
@@ -15,8 +15,8 @@ A Flagelação de Cristo|Flagellation of Christ|The Flagellation of Christ	2q
 Flagelação de Cristo|The Flagellation of Christ|Christ at the Column	2q
 Os Flagelados do Vento Leste	3l
 Flagellation	3q
-Flagellation of Christ	3q
 The Flagellation of Christ	3q
+Flagellation of Christ	3q
 Flagellazione of Cristo	3q
 The Flageolet Player on the Cliff	3q
 Flagermusen	3fĊ
@@ -35,13 +35,13 @@ A Flag of Two Wars	3f
 A Flag on the Island	3l
 Flagpole Jitters	3fĊ
 Flagrant désir	3fĀ
-Flags	3M
+Flags	3MŨ
 Flags and Waves	3Ā
 FlagShip	3P
 Flags in the Dust	3l
 Flags of Our Fathers	2ăċČ
 Flags on the Battlements	3l
-Flag to Flag	3gjĞ
+Flag to Flag	3gjĞƋ
 Flag Wars	3fă
 Uma Bandeira Sem País|A Flag Without a Country	3fĄ
 Flahooley	3u
@@ -54,8 +54,8 @@ Flair de famille	3Sr
 Flak	3v
 Flaked	3NSr
 Flakes	3făĎ
-Flåklypa – From Paris to the Pyramids|Flåklypa – fra Paris til pyramidene	3f
-Pinchcliffe Grand Prix|Flåklypa Grand Prix	2gjĞ
+Flåklypa – From Paris to the Pyramids|Flåklypa – fra Paris til pyramidene	3fƈ
+Pinchcliffe Grand Prix|Flåklypa Grand Prix	2gjĞƉƊƋ
 Flak: The Ultimate Flight Experience	3gj
 Flaky	3p
 Flam	3e
@@ -65,57 +65,60 @@ Flambeau	3J
 Flamberede hjerter	3fĀĊ
 Flamberge	3J
 Flamboyant 108|Flamboyan 108	3Sr
+Flamboyant	3ŽƁ
 The Flame|Il fuoco	2fl
 Flame	2SefrāĂċČ
-The Flame and the Arrow	2f
-Flame and the Flesh	3f
+The Flame and the Arrow	2fƇ
+Flame and the Flesh	3fƇ
 The Flame Barrier	3fs
 Flame Beaufort	3p
 Pássaro Flamejante|Flamebird	3ĥ
-Uma Chama Brilha no Igloo|Flame Burns in the Igloo	3f
+Uma Chama Brilha no Igloo|Flame Burns in the Igloo	3fƈ
 Flame & Citron	2făČđ
 Flamecraft	3jk
 Flame Dragon Plus: Marks of Wind	3gjĠ
 The Flame Fighter	3f
 A Flame in Hali	3lęĚ
 Uma Chama no Meu Coração|A Flame in My Heart	3fĀ
-The Flame in the Flood	3gjĜ
+The Flame in the Flood	3gjĜƊ
 Flame in the Heather	3f
-Flame in the Mist	3ę
+Flame in the Mist	3ęƍ
 Flame in the Streets	3f
 Flame in the Valley	3f
 A Flame in the Wind	3Sr
+Flame Is Burning	3ž
 Flame Jester	3e
 Flame King	3e
 Flamenco at 5:15	3f
 The Flamenco Clan	3fă
 Flamenco Flamenco	3fĄ
 The Flamenco Guitar of Yerai Cortés	3f
+Flamenco paranoia	3Ƃ
 Flame of Araby	3f
-Flame of Barbary Coast	3fč
+Flame of Barbary Coast	3fčƇ
 A Chama de Calcutá|Flame of Calcutta	3f
 Flame of Desire	3u
 The Flame of Hellgate	3f
-The Flame of Life	2fď
+The Flame of Life	2fďƇ
 The Flame of Love	3f
 Flame of My Love	3f
-The Flame of New Orleans	3f
+The Flame of New Orleans	3fƇ
 Pegasus e o Fogo do Olimpo|The Flame of Olympus	3ę
 Flame of Passion	3f
 Flame of Recca	2M
 Flame of Stamboul	3fđ
 Flame of the Argentine	3fċ
-Flame of the Desert	3f
+Flame of the Desert	3fƇ
 Flame of the Islands	3f
 Flame of the West	3f
-The Flame of the Yukon	3f
-Flame of Youth	3f
+The Flame of the Yukon	3fƇ
 The Flame of Youth	3f
+Flame of Youth	3fƇ
 Flame Over Vietnam	3fČ
 Flame Prince	3e
 Flame Princess	3p
 Flamer	3l
-Flames	2Sfqr
+Flames	2Sfqrž
 The Flames: A Fantasy	3Ě
 Flames and Fortune	3f
 A Filha do Fogo|The Flame's Daughter	3Sr
@@ -140,15 +143,16 @@ The Flame That Will Not Die	3f
 Tulipää|Flame Top	3f
 The Flame Trees of Thika	3Sr
 The Flame Within	3f
+Flaming	2ƃ
 The Flaming Arrow	3Ě
 Flaming Arrows	3f
-Flaming Barriers	3f
+Flaming Barriers	3fƇ
 Flaming Brothers	2SfrĀđ
 Flaming Bullets	3f
 Flaming Butterfly	3Sr
 Flaming Cloud	3f
 The Flaming Clue	3f
-Flaming Creatures	3f
+Flaming Creatures	3fƇ
 The Flaming Crisis	3fč
 The Flaming Disc	3f
 Flaming Ears	3fsā
@@ -173,15 +177,15 @@ The Flamingoes	3q
 The Flamingo Kid	3fĀĎ
 The Flaming Omen	3f
 The Flamingo Rising	3fă
-Flamingo Road	3Sfr
+Flamingo Road	3SfrƇ
 Flamingo: The Bird of Luck|Õnnelind flamingo	3fĀ
 The Flaming Rocks Treasure	3f
 The Flaming Signal	3f
-Flaming Star	2fč
+Flaming Star	2fčůƇ
 The Flaming Sword	3f
 The Flaming Urge	3f
 Flaming Waters	3f
-Flaming Youth	2flď
+Flaming Youth	2flďŻƃƇ
 Flamin' Hot: O Sabor que Mudou a História|Flamin' Hot	3f
 Flaminia	3fĊ
 The Flamin' Thongs	3Sd
@@ -205,7 +209,7 @@ The Flanders Panel	3lě
 The Flanders Road	3l
 Flandre Scarlet	3ev
 Flandria illustrata	3l
-Flanker 2.0	3gj
+Flanker 2.0	3gjƊ
 Flanker 2.5	3gj
 Flannelfoot	3f
 Flannel Pajamas	3ă
@@ -213,27 +217,29 @@ The Flannerys	3fă
 Flap	3fĂ
 Flapjack	3ep
 Flapjax	3P
-The Flapper	2foĊ
+The Flapper	2foĊƇ
 Flapper	3e
 Flappers	3Scer
 Flappers and Philosophers	3l
 Flapper Wives	3f
 Vagando no Meio do Nada|Flapping in the Middle of Nowhere	3fĄ
-Flappy	3gjġ
+Flappy	3gjġƉ
 Flaps	3ejk
+Flap Your Wings	3Ɓ
 Flare	2JflvĄĚ
 Flare Path	3l
 Perseguidas na Escuridão|Flareup	3fĂđ
+Flareup	3ƞ
 Flare-Up Sal	3f
-The Flash	1gjsċġ
-Flash	1MefvĀăđĚ
+The Flash	1gjsċġƉƌ
+Flash	1MefvĀăđĚƃ
 Flash and Bones	3lě
 Flash e Dash|Flash and Dash	3Sr
 Flash and the Firecat	3fĂċ
 Flash Art	3J
-Flashback	1SfgjlrtāăĄąćĊċČĚ
 The Flash Back	3f
-Flashback 2	3gjĜ
+Flashback	1SfgjlrtāăĄąćĊċČĚŽƀƉƊƌ
+Flashback 2	3gjĜƉƊ
 Flashback Memories 3D	3Ą
 Flashbacks	3l
 Flashbacks of a Fool	3fă
@@ -252,13 +258,14 @@ FlashForward	2lĚ
 Flashgal	3gj
 Flash Gordon	1SdegjprsćĊċďğġ
 Flash Gordon Conquers the Universe	3Sr
-Flash Gordon's Trip to Mars	3fsċď
+Flash Gordon's Trip to Mars	3fsċďƇ
 Flash Harry	3p
-Flash Hiders	3gjġ
+Flash Hiders	3gjġƉ
 Flash III: Deadly Nightshade	3fāċ
 The Flash II: Revenge of the Trickster	3fāċ
 The Flashing Blade	3Sr
 Flashing Fangs	3f
+Flashing Lights	3Ž
 Flashing Spurs	3fč
 Flashing Steeds	3f
 Flashing Swords! 1	3ę
@@ -270,6 +277,7 @@ The Flash in the Night	3f
 Flash! Kimengumi	3M
 The Flash Legs	3fĂ
 The Flashlight	3f
+Flash Light	3Ż
 Flash Love	3fĂ
 Flashman	3fsđ
 Flashman at the Charge	3l
@@ -281,25 +289,27 @@ A Flash of Green	3fĀ
 A Flash of Light	3f
 Flash of Two Worlds	3Ě
 Flashover	3fă
-Flash Party	3gj
+Flash Party	3gjƊ
 The Flash: Pilot	3fā
 Flashpoint	1SfgjrĀāĂăċđĜ
 Flash Point: Fire Rescue	3jk
+Flash Pose	3ſ
 Flash Traffic: City of Angels	3gj
 Flashwood	3f
 Flashy Funerals	3Ą
+A Flat	3ftĄ
 The Flat	2fĄĊ
 Flat	3Mv
-A Flat	3ftĄ
 Flat 211	3fĄ
 Flat 3A	3Ą
 Flatball	3Ą
+Flat Beat	3ż
 Flatbush	3Sr
 Flatbush Misdemeanors	3Sr
 Flat Chat	3Sr
 Flat Earthers: The Musical	3u
 Flat Earth News	3l
-Flat Eye	3gj
+Flat Eye	3gjƊ
 Flatfoot	2fĂćĊċ
 Flatfoot in Africa	3fĀĂĊċ
 Flatfoot in Egypt	2fĀĊċ
@@ -317,6 +327,7 @@ Flatland	2fsăĄďđ
 Flatlander	3l
 Flatland: The Movie	3f
 Flatlife	3f
+Flatline	3Ɓ
 Linha Mortal|Flatliners	2sđ
 Flatliners	2sĄ
 Flatmania	3Sd
@@ -326,17 +337,17 @@ Flat No.4B	3Ą
 Flat No. 9	3f
 Flat Number Three	3f
 Flatopia	3Sd
-FlatOut	2gjĜ
-Flat Out 2	2gjĜĞ
-FlatOut 3: Chaos & Destruction	3gjĞ
-FlatOut 4: Total Insanity	3gjĜĞ
-FlatOut: Head On	3gjĜĞ
-FlatOut Racing	3gjĞ
+FlatOut	2gjĜƉƊƋ
+Flat Out 2	2gjĜĞƊƋ
+FlatOut 3: Chaos & Destruction	3gjĞƊƋ
+FlatOut 4: Total Insanity	3gjĜĞƊƋ
+FlatOut: Head On	3gjĜĞƋ
+FlatOut Racing	3gjĞƋ
 FlatOut Stuntman	3gj
-FlatOut: Ultimate Carnage	2gjĜĞ
+FlatOut: Ultimate Carnage	2gjĜĞƊƋ
 The Flats	3fă
 The Flatshare	3Sr
-Flatspace	3gjĠ
+Flatspace	3gjĠƊƌ
 Flat Stanley	3l
 The Flatterer	3Sr
 Flatterland	3lĚ
@@ -362,15 +373,17 @@ Flavorful Origins	3Sr
 O Sabor do Grão|The Flavor of Corn	3fĀ
 Ochazuke no Aji|The Flavor of Green Tea over Rice	3fā
 Flavor Of Happiness	3ă
-Flavor of Life	3Sr
+Flavor of Life	3SrŽ
 Flavor of Love	3SrĔ
 Flavor of Love Girls: Charm School	3SrĔ
 Flavors	2PfăĎ
-O Sabor da Juventude|Flavors of Youth	3fĄ
+O Sabor da Juventude|Flavors of Youth	3fĄƈ
 Flavour It's Yours	3Sr
 Flavours from Fjällbacka	3l
 The Flaw	2fđ
-Flawless	2fāăĄĊ
+Flawless	2fāăĄĊž
+Flaws	3ž
+Flaws and All	3Ť
 Flaws in the Glass	3l
 Flawsome	3Sr
 The Flax	3l
@@ -388,7 +401,7 @@ Flayn	3v
 Flayrah	3J
 FLCL	2df
 FLCL Alternative	3Sad
-FLCL Progressive	3Sadf
+FLCL Progressive	3Sadfƈ
 FLCL, season 1	3Sadf
 The Flea	3l
 Flea	3v
@@ -401,7 +414,7 @@ Flea-Bitten!	3Sd
 The Flea Circus	3f
 A Flea in Her Ear	3fl
 Com a Pedra no Sapato|A Flea in Her Ear	3fĂĊď
-Fleak	3f
+Fleak	3fƈ
 Flea Man	3SrĔ
 Flea Market Flip	3SrĔ
 Uma Pulga na balança|A Flea on the Scales	3fĊ
@@ -417,14 +430,14 @@ Fled Bricrenn	3l
 Fledge	3v
 Fledgling	3lęĚ
 The Fledgling Demon Lord's Starter Shop	3M
-Flee - A Fuga|Flee	2f
+Flee - A Fuga|Flee	2fƈ
 Fleeing by night	3fă
 Fleeing Earth|Terre en fuite	3lĚ
 Fleeing from Evil to God	3Ā
 Fleeing the Trap	3fĂċ
 Fleem	3e
-Fleet Command	3gj
-Fleet Defender	3gj
+Fleet Command	3gjƊ
+Fleet Defender	3gjƊ
 Flee the Facility	3gj
 A fleeting encounter	3f
 Fleeting Lies	3Sr
@@ -432,8 +445,8 @@ Fleeting Loves	3fĂ
 A Fleeting Moment in My Country	3l
 Fleet of Time	3fĄ
 Fleet of Worlds	3lĚ
-The Fleet's In	2fĊ
-The Fleet Street Phantom	3gj
+The Fleet's In	2fĊƇ
+The Fleet Street Phantom	3gjƌ
 The Fleet That Came to Stay	3f
 Fleetwing	3f
 Fleetwood	3l
@@ -458,10 +471,10 @@ Flemming og Kvik	3f
 Flen flyys	3l
 Flensborg Avis	3J
 Flensburger Tageblatt	3J
-Flesh	2Sflr
 The Flesh	3fāĊ
+Flesh	2SflrƇ
 Flesh & Blood|Flesh and Blood	2ċČ
-Flesh and Blood|Flesh & Blood	1SjklrĄě
+Flesh and Blood|Flesh & Blood	1SjklrĄěƇ
 The Flesh and Blood Show	3ftĂ
 Flesh and Bone	2Sfrā
 Flesh and Bones	3Sr
@@ -473,7 +486,7 @@ Flesh and Fuel|Du fioul dans les artères	3f
 Flesh and Fury	3f
 Carne y arena|Flesh and Sand	3fĄ
 Flesh and Spirit	3fq
-Flesh and the Devil	2fď
+Flesh and the Devil	2fďƇ
 The Flesh and the Fiends	3ft
 Flesh and the Spur	3fč
 A Grande Ilusão|La Grande Illusion|Flesh and the Woman|Fool Me Once	2l
@@ -483,7 +496,7 @@ The Flesh Commands	3f
 Flesheater	3ftĀ
 The Flesh Eaters	3fst
 Flesh Eating Mothers	3fĀ
-Flesh Feast	2fgjtĂ
+Flesh Feast	2fgjtĂƊ
 Flesh for Frankenstein	2fsĂď
 Flesh for the Beast	3ftă
 Flesh freaks	3ă
@@ -528,11 +541,14 @@ Fleurs de sang	3fă
 Fleurs des lettres	3J
 Fleur Wolfs	3p
 Flevit super illam	3q
+Flexaa	3Ɓ
+Flexicution	3Ɓ
 Flexing with Monty	3ftĄ
 Flexipop Magazine	3J
 Flex Is Kings	3fĄ
+Flex Like Ouu	3Ɓ
 Flex Mentallo	3pĥ
-Flexo	3e
+Flexo	3eƑ
 Flex & Shanice	3SrĔ
 Flex X Cop	3Srĕ
 Flibbix	3jk
@@ -542,6 +558,7 @@ Flick	2ftvă
 Flicka	2fă
 Flicka 2	3fĄ
 Flicka: Country Pride	3fĄ
+Flicka Da Wrist	3Ɓ
 Flicka i kasern	3fĊ
 Flickan från Auschwitz	3fă
 Flickan fran byn	3fĀ
@@ -564,15 +581,16 @@ The Flickering Torch Mystery	3l
 A Flickering Truth	3fĄ
 Flickers	3Sr
 Flick Flack	3Sr
-Flick Golf!	3gją
-Flick Home Run!	3gją
-Flick NBA Basketball	3gją
-Flick of the Wrist	2ģ
+Flick Golf!	3gjąƋ
+Flick Home Run!	3gjąƋ
+Flick NBA Basketball	3gjąƋ
+Flick of the Switch	3ƃ
+Flick of the Wrist	2ģŻƃ
 Flick Ohmsford	3p
 Flicks	3f
 Flick's Chicks	3fĄĎ
-Flick Soccer!	3gją
-Flicky	3gjġ
+Flick Soccer!	3gjąƋ
+Flicky	3gjġƊ
 Flics	3Sr
 Flics de choc	3fĀ
 Flics panic	3fĀĊ
@@ -585,12 +603,13 @@ Fliers of the Open Skies	3fĂ
 Les mouches|The Flies	2l
 Flies	2flđĚ
 The Flies and the Honey Pot	3l
-Flight	1SlorăĄċČđ
 The Flight	2fĂČ
+Flight	1SlorăĄċČđ
 Reis 222|Flight 222	3fĀ
 Flight 29 Down	2Sr
 Flight 404	3fđ
 Flight 501	3jk
+Flight 505	3Ÿ
 Flight 555	3fĄĊ
 Flight 6	3f
 Flight 666	3ftĄ
@@ -613,20 +632,20 @@ Flight Attendant School	3Sr
 Flight Attendant #1	3p
 Flight Attendant #2	3p
 Flight Attendant #3	3p
-Niko na Terra do Pai Natal|The Flight Before Christmas	2fĈ
+Niko na Terra do Pai Natal|The Flight Before Christmas	2fĈƈ
 The Flight Before Christmas	3fĈ
 Flight Behavior	3l
-Flight Command	3f
+Flight Command	3fƇ
 The Flight Commander	3fČ
 Flight Commander 2	3gj
-Flight Control	3gjąĜ
+Flight Control	3gjąĜƊ
 Flight Crew	2fĄċ
 Flight Deck	3gj
 Flight During Atlantic Ocean	3fĀ
-Flight for Freedom	3f
-Flight from Ashiya	3f
+Flight for Freedom	3fƇ
+Flight from Ashiya	3fƇ
 Flight from Death	3f
-Fugindo ao Destino|Flight from Destiny	3f
+Fugindo ao Destino|Flight from Destiny	3fƇ
 Flight from Folly	3f
 Flight From Glory	3f
 The Flight from Love	3f
@@ -637,7 +656,7 @@ Flight from Singapore	3f
 The Flight from the Enchanter	3l
 Flight from the Millions	3f
 Flight from the USSR	3l
-FlightGear	2gj
+FlightGear	2gjƊ
 Flight International	2J
 Die Flucht in die Nacht|The Flight in the Night	3f
 The Flight in the Night	3fĀČ
@@ -645,9 +664,9 @@ Flight into Camden	3l
 Flight into Danger	3f
 Flight Into Darkness	3l
 Der Flug in den Tod|The Flight into Death	3f
-Descanso na Fuga para o Egito|Rest on the Flight into Egypt|The Flight into Egypt|Madonna with Partridges	1q
-A fuga para o Egito|The Flight into Egypt	3q
 Fuga para o Egito|Landscape with the Flight into Egypt|The Flight into Egypt|Rest on the Flight into Egypt	1q
+A fuga para o Egito|The Flight into Egypt	3q
+Descanso na Fuga para o Egito|Rest on the Flight into Egypt|The Flight into Egypt|Madonna with Partridges	1q
 The Flight into Egypt	3q
 Flight into Hell	3Ā
 The Flight into Marriage	3f
@@ -668,12 +687,13 @@ Flight of Fancy	3fă
 Flight of Fury	2făċđ
 The Flight of Gradlon Mawr	3q
 The flight of Icarus	3l
-Flight of Light	3gjĜĞ
+Flight of Icarus	2ƃ
+Flight of Light	3gjĜĞƉƊƋ
 A fuga de Mr. McKinley|The Flight of Mr. McKinley	3fsĂ
 A Flight of Pigeons	3l
 The Flight of Socrates	3fĊ
 Flight of the Albatross	3ā
-Flight of the Amazon Queen	3gją
+Flight of the Amazon Queen	3gjąƌ
 Flight of the Aquanaut	3fā
 Flight of the Bee	3fāă
 Flight of the Butterflies	3fĄ
@@ -689,18 +709,19 @@ The Flight of the Eisenstein	3Ě
 The Flight of the Goeben	3jk
 Flight of the Golden Fly	3ĄĊ
 The Flight of the Gossamer Condor	3f
+Flight of the Hawk	3ƍ
 The Flight of the Horse	3Ě
 Flight of the Ibis	3fāċ
-Flight of the Icarus	3gj
+Flight of the Icarus	3gjƊ
 The Flight of the Innocent	3fāđ
-Flight of the Intruder	2fgjlāċČďġ
+Flight of the Intruder	2fgjlāċČďġƉ
 The Flight of the King	3f
 Flight of the Living Dead: Outbreak on a Plane|Flight of the Living Dead	3ftă
 Flight of the Lost Balloon	3fs
 Flight of the Navigator	2s
 Flight of the Nighthawks	3lę
+The Flight of the Phoenix	2flċďƇ
 Flight of the Phoenix	2făċ
-The Flight of the Phoenix	2flċď
 Flight of the Red Balloon	3fă
 Flight of the Red Tail	3fă
 Flight of the Refugees	3Ą
@@ -731,24 +752,24 @@ Flight to Forever	3lĚ
 The Flight to France|Le Chemin de France	2l
 Flight to Fury	3f
 Flight to Hong Kong	3f
-Flight to Mars	3fs
+Flight to Mars	3fsƇ
 Flight to Nowhere	3f
 Flight to Opar	3lę
 Flight to Rhythm	3Sr
 Flight to Tangier	3fċ
-Flight to the Moon	3f
+Flight to the Moon	3fƈ
 Flight To You	3Sr
-Flight Unlimited	3gj
-Flight Unlimited II	3gj
-Flight Unlimited III	3gj
+Flight Unlimited	3gjƊ
+Flight Unlimited II	3gjƊ
+Flight Unlimited III	3gjƊ
 Flight without End	3l
 Flight World War II	3fĄċČ
 Flik	3ep
-Flikken	2SgjrĒ
+Flikken	2SgjrĒƊ
 Flikken Maastricht	3SrĒ
 Flikken Rotterdam	3Sr
 Flim	3e
-Flimbo's Quest	3gj
+Flimbo's Quest	3gjƌ
 Flimflam	2efpĄĊ
 The Flim-Flam Man	3fĊ
 Flimmer	3fĄĊ
@@ -756,8 +777,8 @@ Flinch	3NSr
 The Flinders News	3J
 Fling	3fă
 Fling in the Ring	3fĊ
-FlingSmash	3gj
-Flink	3gjġ
+FlingSmash	3gjƉ
+Flink	3gjġƌ
 Flinke Pinke	3jk
 Flink pike	3Ą
 Flins	3v
@@ -766,9 +787,9 @@ Flint charm	3o
 Flintesønnerne	3f
 Flint Fireforge	3e
 Flint Gordon|Flint Gordon, Jr.	3p
-Mac Mônei|Flintheart Glomgold	3e
-Flinthook	3gjĜ
-Flintlock: The Siege of Dawn	3gjĜĠ
+Mac Mônei|Flintheart Glomgold|Pãoduro mac mônei	2eƔ
+Flinthook	3gjĜƉƊƌ
+Flintlock: The Siege of Dawn	3gjĜĠƊ
 Flint Lockwood	3e
 Flintloque	3jk
 Flint Marko	3p
@@ -779,16 +800,16 @@ The Flintstone Comedy Show	3Sd
 A Flintstone Family Christmas	3fĈ
 The Flintstone Kids	3Sd
 The Flintstone Primetime Specials	3f
-The Flintstones	1gjĊġ
-The Flintstones: Bedrock Bowling	3gjĜĞ
-The Flintstones: Big Trouble in Bedrock	3gj
-The Flintstones: Burgertime in Bedrock	3gj
+The Flintstones	1gjĊġƉƌ
+The Flintstones: Bedrock Bowling	3gjĜĞƊƋ
+The Flintstones: Big Trouble in Bedrock	3gjƉƌ
+The Flintstones: Burgertime in Bedrock	3gjƉ
 A Flintstones Christmas Carol	3fĈ
 Os Flintstones em Viva Rock Vegas|The Flintstones in Viva Rock Vegas	2făĎ
 Flintstones Jetsons: Timewarp	3gj
 The Flintstones: Jogging Fever	3f
 The Flintstones: Little Big League	3f
-The Flintstones' New Neighbors	3f
+The Flintstones' New Neighbors	3fƈ
 The Flintstones: On the Rocks	3f
 The Flint Street Nativity	3Ĉ
 Flint The Time of Detetive|Flint the Time Detective	3Sad
@@ -802,17 +823,17 @@ Flipante Noa	3Sr
 Flip Chasely	3e
 Flip-Flap	3M
 Flip Flappers	3Sad
-Flip & Flop	3gj
+Flip & Flop	3gjƌ
 Flip In Summer	3Sr
 Flip It Like Disick	3SrĔ
-Flip Jackson	3p
+Flip Jackson	3pƜ
 Flip Marteau	3e
 Flip Maze	3gj
 Flip Men	3SrĔ
 Flipnic: Ultimate Pinball	3gjĜ
 Flipnote Studio	3gj
-Flipnote Studio 3D	3gj
-Flipon	3gj
+Flipnote Studio 3D	3gjƉ
+Flipon	3gjƊ
 Flip or Flop	3SrĔ
 Flip or Flop Atlanta	3Sr
 Flip or Flop Follow-Up	3Sr
@@ -822,13 +843,13 @@ Flip or Flop Texas	3Sr
 Flip or Flop Vegas	3SrĔ
 Flipos	3Sd
 Flipotte	3f
-Flip Out!	3gj
-Flipped	2SfrĄđ
+Flip Out!	3gjƊ
+Flipped	2SfrĄđƍ
 Flipped in My Youth	3Sr
 Flipped Off	3SrĔ
-Flipper	2Sefprā
+Flipper	2SefprāƇ
 Flipper and Lopaka	3Sd
-Flipper Critters	3gj
+Flipper Critters	3gjƉ
 Flipper Pinball	3gj
 Flipper's New Adventure	3f
 Flipping 101 w/ Tarek El Moussa	3SrĔ
@@ -836,21 +857,23 @@ Will e Gus: O Dobro ou Nada|Flipping Bangers	3SrĔ
 Flipping Out	3fă
 Flipping Vegas	3SrĔ
 Flippy	3p
+Flip Reverse	3Ɓ
 Flips and Flops	3f
-Flipside	2JSfgjr
-Flip's Twisted World	3gj
+Flipside	2JSfgjrƁ
+Flip's Twisted World	3gjƉƌ
+Flip That	3ƀ
 Flip That House	3SrĔ
 Flip the Frog	3eć
 Flip This House	3SrĔ
 Flip van Hamel	3p
-Flip Wars	3gj
+Flip Wars	3gjƉ
 The Flip Wilson Show	3Sr
-Flirt	1fĀāăĊě
 The Flirt	2fĊ
+Flirt	1fĀāăĊě
 The Flirt and the Bandit	3f
 Flirtation	3fl
 Flirtation In Spring	3f
-Flirtation Walk	2f
+Flirtation Walk	2fƇ
 Flirtatious Farmer	3p
 Flirtboat	3gj
 Flirting	2fā
@@ -865,7 +888,7 @@ Flirting with Anthony	3fă
 Flirting with Danger	2făđ
 Flirting with Death	3f
 Flirting with Disaster	2fāĊ
-Flirting with Fate	2fĊ
+Flirting with Fate	2fĊƇ
 Flirting with Forty	3fĈ
 Flirting with Love	3f
 Flirt Milk	3Sr
@@ -898,12 +921,12 @@ Floating Dragon	3lę
 The Floating Feather	3q
 The Floating Generation	3Sr
 Floating in My Mother's Palm	3l
-Floating Island	3l
 The Floating Island	3l
+Floating Island	3l
 The Floating Landscape	3fă
 Floating Life	3fā
 The Floating Lives	3fĄ
-Floating Material	3gj
+Floating Material	3gjƊ
 Melancia Azeda|Floating Melon	3f
 Floating on Fire	3Ą
 The Floating Opera	3l
@@ -915,15 +938,16 @@ Ukigusa|Floating Weeds	2fĂ
 Floating Weeds Diary	3Ċ
 The Floating Zombie	3Ě
 Float Like a Butterfly	3fĄ
+Float On	3Ž
 Floatpoint	3gj
 Float Your Boat	3Ą
 FloboPuyo	3gj
 Floch	3Ă
 Floch Forster	3e
-The Flock	2fgjăĆđ
-Flock!	2gjĜ
-Flock Around	3gj
-Flockers	3gją
+The Flock	2fgjăĆđƊ
+Flock!	2gjĜƊƌ
+Flock Around	3gjƊ
+Flockers	3gjąƊ
 Flocking	3fĄ
 Um Rebanho em Sintra|A Flock In Sintra	3q
 Flockland Island Crisis	3gj
@@ -938,19 +962,19 @@ Flodder	2SfrĀĊ
 Flodder 3	3fāĊ
 Flodders in America	3fāĊ
 Flodo Span	3ĥ
-Os Flofos: Viagem no Tempo|Extinct	2f
+Os Flofos: Viagem no Tempo|Extinct	2fƈ
 Floga	3e
 Flog It!	3SrĔ
 Flogsta Heaven	3Ą
-Floigan Bros.	3gj
+Floigan Bros.	3gjƌ
 Fløjteløs	3fă
 Fløjtespilleren	3fĊ
 Flo Kimble	3e
 Floksmenn	3l
 Flonne	3ev
-Flood	1fgjlăďĚ
-The Flood	1floqāĄđě
+The Flood	1floqāĄđěž
 Le déluge|The Flood	3q
+Flood	1fgjlăďĚƌ
 The Flood at Port Marly	3q
 Floodgate Keeper	3v
 Floodgates	3f
@@ -961,12 +985,14 @@ Flooding at Port-Marly	3q
 The Flooding of Jinshan Temple	3Sd
 Flood in Paris	3q
 The Flood invades my spirit	3l
-Floodland	2gjlę
+Floodland	2gjlęƊ
 Floodlights	3f
 Flood Magazine	3J
 Flood of Fire	3l
 The Flood of Saint-Cloud	3q
+Floods	3ż
 Floods of Fear	3fđ
+Floods of Tears	3ż
 Flood Streets	3Ą
 Flood Tide	2Sfr
 Floodtide of Fate|Mennesket og maktene	3l
@@ -974,18 +1000,18 @@ The Flood: Who Will Save Our Children?	3fā
 Floogals	3Sr
 The Floor|The Floor, à la conquête du sol	2Sr
 Floor 13	3gj
-Floor 13: Deep State	3gj
+Floor 13: Deep State	3gjƊƌ
 Floor 17	3făđ
 The Floor Above	3f
-Floorball League	3gj
-The Floor Below	3f
+Floorball League	3gjƊƋ
+The Floor Below	3fƇ
 The Floor Burns	3f
 The Floor – Csak egy maradhat	3Sr
 Floored	3fă
 Floored by Love	3fă
 Floor Faber	3Sr
 Floor Games	3l
-The Floor Is Jelly	3gj
+The Floor Is Jelly	3gjƊ
 Floor Is Lava	3NSr
 Floor Manager	3p
 The Floor - Ne rimarrà solo uno	3Sr
@@ -1069,9 +1095,9 @@ Flora indica	3l
 Flora Italica	3l
 Flora Jamaicensis	3l
 Flora Javae	3l
-Floral Flowlove	3gjĜ
+Floral Flowlove	3gjĜƊ
 The Floral Fortune-teller	3l
-Floralia	3gj
+Floralia	3gjƊ
 Flora Libycae Specimen	3l
 Floral Magician Mary Bell	3Sad
 Flora Lusitanica	3l
@@ -1132,16 +1158,17 @@ Flor de azúcar|Sugar Fields	3fĄ
 Flor de caña	3f
 Flor de durazno	3Ă
 Flor de lago	3f
+Flor de Lis	3Ų
 Flordelis - Basta uma Palavra para Mudar	3bfă
 Flordeliza	2SfrĀ
-Flor de Lótus|Flower Drum Song	2fĎď
+Flor de Lótus|Flower Drum Song	2fĎďƇ
 A Flor de Pedra|The Stone Flower	3l
 A flor de piel	3SrĖ
 Flor de piolas	3fĊ
 Flor do Caribe	3hr
 Flor do Desejo|Flower of Desire	3bfĀ
 Flor do Mar	3Sr
-A Flor do Pântano|Tammy and the Bachelor	3fĊĎ
+A Flor do Pântano|Tammy and the Bachelor	3fĊĎƇ
 Flore	3fĄ
 Floréal	3J
 Floreana	3Ą
@@ -1161,7 +1188,7 @@ Flore Générale de l'Indo-Chine	3l
 Florelle	3p
 Florenc 13,30	3fĊ
 Florença dos séculos XV e XVI|Florence of the Cinquecento and Quattrocento	3q
-Florence	2SgjrvĄ
+Florence	2SgjrvĄƉƊƌ
 Florence 3 ans	3p
 Florence and the Uffizi Gallery 3D/4K	3fĄ
 Florence Cartman	3e
@@ -1176,7 +1203,7 @@ Florence Nightingale	3f
 Florence of Arabia	3l
 Florencia en el Amazonas	3o
 Florencia Fazzarino Santillán	3p
-Florensia	3gj
+Florensia	3gjƊ
 The Florentine	3fā
 Florentine	2SfrĊ
 Historia general de las cosas de la Nueva España|Florentine Codex	2l
@@ -1187,6 +1214,7 @@ Florentine Rousseau	3p
 Florentine's Diary	3Ą
 Florentino y el diablo	3ăď
 Flore portugaise	3l
+Flores	3ſƃ
 Flores de Aço|Steel Magnolias	2ā
 Flores de luna	3fă
 Flores del Valle	3fĊ
@@ -1194,7 +1222,8 @@ Flores de otro mundo	3fāă
 Flores de septiembre	3fă
 Flores de Xangai|Flowers of Shanghai	2fā
 As flores do Mal|Les Fleurs du mal	1l
-Flores do Pó|Blossoms in the Dust	2f
+Flores do Pó|Blossoms in the Dust	2fƇ
+Flores en la orilla	3Ƃ
 Flores historiarum|Chronica	3l
 Flores Mirandesas	3l
 Flores negras	3ăđ
@@ -1212,7 +1241,7 @@ A Floresta de Jonathas|Jonathas' Forest	3bfĄ
 A Floresta em Pontaubert|The Forest at Pontaubert	3q
 Floresta é o nome do mundo|The Word for World Is Forest	2lĚ
 A Floresta Feliz	3bfă
-A floresta mágica|The Living Forest	3f
+A floresta mágica|The Living Forest	3fƈ
 A Floresta Sombria|The Dark Forest	2lĚ
 Floresta tropical com macacos|Tropical Forest with Monkeys	3q
 Floresta virgem ao pôr do sol|Virgin forest with sunset	3q
@@ -1225,12 +1254,12 @@ Sueño Florianópolis|Florianópolis Dream	3fĄĊ
 Florian Reiss	3e
 Floria Tosca	3fĀď
 Floribama Shore|MTV Floribama Shore	3Ĕ
-Floribella	2ghjor
+Floribella	2ghjorƊ
 Floribella, un amor de verdad|Floribella	3SrĖ
 Floricienta	2SrĖ
 Florida Administrative Register	3J
 Florida City	3fă
-A Florida Enchantment	3fĊ
+A Florida Enchantment	3fĊƇ
 Florida Evans	3p
 Florida Keys Keynoter	3J
 Florida Man	3NSr
@@ -1255,7 +1284,7 @@ Floris e Brancaflor|Floris and Blancheflour	2l
 Florisando	3l
 Florisel de Niquea	3l
 The Florist	3fċ
-Florist Shop	3gj
+Florist Shop	3gjƉ
 Floris van Wickenrode	3p
 Floris von Rosemund	3Sr
 Floris Wolfs	3p
@@ -1287,27 +1316,27 @@ Flossie & the Fox	3l
 Floss McPhee	3p
 Flotel Europa	3fĄ
 Flöte Mascarail	3e
-Flotilla	3gj
-Flotsam	2gjlĄ
+Flotilla	3gjƊ
+Flotsam	2gjlĄƊ
 Flotsam and Jetsam	3f
 Flottare med färg	3f
 Flotte Bursche	3o
 The Flounder	3l
 Flounder	3e
 Floundering	3fāĊ
-Flour Babies	3l
-Flourish	3fă
+Flour Babies	3lƍ
 The Flourish	3fĄ
+Flourish	3fă
 Flourished Peony	3Sr
 Flóvents saga	3l
-Straume|Flow	1f
-flOw	1JPfgjĄĆĜ
+Straume|Flow	1fƈ
+flOw	1JPfgjĄĆĜƊ
 Flo Wagenaar	3p
 Flow Blue de Matteru	3M
 flow chart language	3P
 Flowcode	3P
-Flower	2efgjĄą
 The Flower	2ĄĊ
+Flower	2efgjĄążŽžƊƌ
 A Flower Above The Clouds	3f
 Flower and Asura	3M
 Flower and Snake	2fĂă
@@ -1368,9 +1397,9 @@ Flower Knight Girl	3gj
 The Flower of Aleppo	3fĄ
 The Flower of Doom	3f
 Flower of Eden	3M
-Flower of Evil	2SfrĒ
-The Flower of Evil	2fă
 A Flower of Evil	3ft
+The Flower of Evil	2fă
+Flower of Evil	2SfrĒ
 The Flower of Faith	3f
 The Flower of Hawaii	2fĊ
 Flower of Life	3M
@@ -1397,6 +1426,8 @@ Flower Picking Diary	3f
 Flower portrait	3q
 Flowerpot	3lv
 Flower Pot Men	3Sr
+Flower Power	3žƀ
+Flower Rock	3ƀ
 Flowers	2JSfrĄ
 Flowers and Binding	3Sr
 Flowers and Birds	3Ă
@@ -1419,8 +1450,9 @@ Flowers from Nice	3f
 Flowers from the Moon and Other Lunacies	3ę
 Flowers from the Mount of Olives|Õlimäe õied	3Ą
 Flower Shoes	3fĂ
-The Flower Shop	3gją
+The Flower Shop	3gjąƊƌ
 Flower Shop Mysteries	3ć
+Flower Shower	3žƀ
 Flowers in a blue vase	3q
 Cravos e clematis em vaso de cristal|Flowers in a Crystal Vase	3q
 Flowers in a Glass Vase	3q
@@ -1452,10 +1484,12 @@ Flowers on the Snow	3Sr
 Flowers Over the Country	3f
 Flower still life with a watch	3q
 Flower Story	3Srĕ
-Flower, Sun, and Rain	3gjĜ
+Flower, Sun, and Rain	3gjĜƉƌ
 Flowers Wither	3Sr
 The Flower Thief	3f
-The Flower with Seven Colors	3f
+Flower Way	3ƀ
+Flower, Wind and You	3ƀ
+The Flower with Seven Colors	3fƈ
 The Flower with the Petals of Steel	3fĂđ
 Flower Woman	3Ă
 The Flower Woman of Potsdam Square	3fĊ
@@ -1469,17 +1503,20 @@ Flowing	3ftđ
 Flowing Gold	3f
 Flowing Home	3f
 Flow Java	3P
+Flow Joe	3Ɓ
 Flow-Matic	3P
 Flow My Tears, the Policeman Said	2lĚ
+Flow Natural	3Ƃ
+Flow On	3Ɓ
 Flow: Urban Dance Uprising	3gjĜ
 Floyd	3p
 Floyd Collins	3u
-Floyd Farnsworth	3e
+Floyd Farnsworth	3eƑ
 Floyd Gerhardt	3p
 Floyd Lawson	3p
 Floyd Leech	3ev
 Floyd Norman: An Animated Life	3Ą
-Floyd of the Jungle	3gj
+Floyd of the Jungle	3gjƌ
 Floyd O'Toole	3ep
 Floyd the Droid	3gj
 Gamgi|The Flu	2fstĄ
@@ -1503,7 +1540,7 @@ The Fluffy Club	3Sr
 Fluffy Flier	3e
 Fluffy, Fluffy Cinnamoroll	3M
 Fluffy Gardens	3Sd
-Fluffy Horde	3gj
+Fluffy Horde	3gjƉƊ
 The Fluffy Movie	3fĄĊ
 Fluffy Pants Doofenshmirtz	3e
 Flügel edition	3l
@@ -1512,22 +1549,22 @@ The Future of Emily|Flügel und Fesseln	3fĀ
 Flugsport	3J
 Flugstaffel Meinecke	3Sr
 Flugten	3f
-Fluid	3gjĜ
+Fluid	3gjĜƁ
 Fluide Glacial	3J
-Fluid Football	3gją
-Fluidity	3gj
-Fluidity: Spin Cycle	3gj
+Fluid Football	3gjąƋ
+Fluidity	3gjƉ
+Fluidity: Spin Cycle	3gjƉ
 Fluke	1eflāăĊ
 Flukt	3fĄ
 Flukten fra Dakar	3f
 Flukten over grensen|The Crossing	3fċČď
 The Flumps	3Sr
 Flunked	3Sră
-Flunkerne: Kaos og Kalypso	3gj
-Flunkerne: Superskurke	3gj
+Flunkerne: Kaos og Kalypso	3gjƊ
+Flunkerne: Superskurke	3gjƊ
 Flunkey	3e
 Yankee-kun to Megane-chan|Flunk Punk Rumble	3M
-Flunky	3gj
+Flunky	3gjƌ
 Koshiben Ganbare|Flunky, Work Hard	3f
 Fluorite	3v
 Flurb	3J
@@ -1535,7 +1572,7 @@ Flurris	3v
 Flus	3Sr
 Flush	3fĂĊ
 Flushed	2SfrāĊ
-Flushed Away	3gjĜ
+Flushed Away	3gjĜƉƌ
 Flushing Meadows	3f
 Fluss	3e
 A Fera e a Flecha|The Flute and the Arrow	3f
@@ -1545,6 +1582,7 @@ Fluteman	3Ā
 Flutemaster	3Sd
 Fluten	3Ą
 The flute player	3q
+The Flute Song	3Ɓ
 Flutter	3fĄ
 Flutterina	3ep
 Fluttering Hearts	3f
@@ -1552,58 +1590,61 @@ Flutura në kabinen time	3fĀ
 Flux Construct I	3v
 Flux Construct II	3v
 Flux Construct III	3v
-Flux Family Secrets	3gj
-Flux Family Secrets: The Rabbit Hole	3gj
-Flux Family Secrets: The Ripple Effect	3gj
+Flux Family Secrets	3gjƊ
+Flux Family Secrets: The Rabbit Hole	3gjƊ
+Flux Family Secrets: The Ripple Effect	3gjƊ
 Flux Gourmet	3f
 Fluxus Hair Tainer	3ă
 Fluxx	3jk
 F. L. Věk	3Slr
-A Mosca|The Fly	1ďđ
-The Fly	1JloćďĚ
 A Légy|The Fly	3f
-Fly!	2fgjĂĥ
 A Fly	3ă
-Flyable Heart	3gj
+A Mosca|The Fly	1ďđ
+The Fly	1JloćďĚżƃƇ
+Fly!	2fgjĂĥťŽžƀƁƊ
+Flyable Heart	3gjƊ
 The fly and me	3fă
 The Fly and the Ant	3l
 Fabulas de Esopo/A Mosca sobre a Carreta|The Fly and the Draught-Mule	3l
 The Fly and the Travelers	3l
-Fly Away	2fĄĊ
+Fly Away	2fĄĊƁ
 Fly-Away Baby	3f
-Fly Away Home	2fāĄď
+Fly Away from Here	3Ž
+Fly Away Home	2fāĄďƍ
 Fly Away, Young Man!	3fĊ
 Fly, Bird, Fly!	3fĂĊ
 Flyboard Guy	3p
 Fly-Boy	3gj
-Flyboys	2făċČ
 The Flyboys	3făċ
+Flyboys	2făċČ
 Flyboys: A True Story of Courage	3l
-Fly-by-Night	1SflrāĄđę
+Fly-By	3ƀ
+Fly-by-Night	1SflrāĄđęŻ
 The Fly Cop	3f
 Fly, Daddy, Fly	2Mfă
 Fly, Dakota, Fly!	3Ą
-FLYER	3J
 The Flyer	3ă
+FLYER	3J
 Flyer Fox	3gj
 The Flyer from Goerz	3fČ
 Flyers Post Game Live	3Sr
-FlyFF	2gj
-Fly Fighter	3gj
+FlyFF	2gjƊ
+Fly Fighter	3gjƌ
 The Fly-fisher's Entomology	3l
+Fly from the Inside	3Ž
 Fly Fu	3gj
 Flyg-Bom	3fĊ
 Fly Girls	2SrĄĔ
 Flygniva 450	3đ
 The Fly God	3f
-Fly Guy	3gj
+Fly Guy	3gjƊ
 Fly Harder	3gj
-Fly High	3ă
+Fly High	3ăŽƀ
 Fly High Butterfly	3Srĕ
 Fly High Run Far	3fā
-Flyhunter Origins	3gj
+Flyhunter Origins	3gjƊƌ
 The Fly II	2stăđ
-Fly! II	3gj
+Fly! II	3gjƊ
 The Flyin' Cowboy	3f
 Fly In Fly Out	3Ą
 Flying	2JfĀ
@@ -1617,8 +1658,8 @@ Flying By	3f
 Flying Cadets	3f
 The Flying Camel	3fāĊ
 The Flying Car	3fċ
-Flying Carpet	3jkq
 The Flying Carpet	3l
+Flying Carpet	3jkq
 Flying Casanovas	3fă
 The Flying Cat	3f
 The Flying Cestmír	3Sr
@@ -1627,18 +1668,18 @@ The Flying Circus	3fĄĊ
 Flying Circus	3gjk
 The Flying Circus of Physics	3l
 The Flying Classroom	2flăĊ
-Flying Colors	2fuĄċď
+Flying Colors	2fuĄċďƇ
 Flying Colours	3l
 Flying: Confessions of a Free Woman	3fă
 Flying Copper	3q
-Flying Corps	3gj
+Flying Corps	3gjƊ
 Flying Cows	3f
 Flying Cucco	3v
 Flying Dagger	3fā
 Flying Daggers	3Sr
 Flying Days	3fČ
 The Flying Demon	3q
-The Flying Deuces	2fĊ
+The Flying Deuces	2fĊƇ
 The Flying Devils	3fĀď
 Flying Devils	3f
 Flying Disc Man from Mars	3fs
@@ -1647,15 +1688,15 @@ The Flying Doctors	3Sr
 Flying Doctors	3Sr
 The Flying Doctors of East Africa	3f
 The Flying Dogtor	3Sd
-Flying Down to Rio	2fĎ
-Flying Dragon	3gjĝġ
+Flying Down to Rio	2fĎƇ
+Flying Dragon	3gjĝġƉ
 Flying Dragon, Dancing Phoenix	3ĄĊ
-Flying Dragon: The Secret Scroll	3gjĝġ
+Flying Dragon: The Secret Scroll	3gjĝġƉ
+O Fantasma do Holandês Voador|Flying Dutchman	3e
 The Flying Dutchman	2fjkāăĊđ
 Der fliegende Holländer|The Flying Dutchman	3o
-O Fantasma do Holandês Voador|Flying Dutchman	3e
 Flying Elephants	3f
-The Flying Farm	3gj
+The Flying Farm	3gjƊ
 Flying Feathers	3gj
 The Flying Fifty-Five	3f
 Flying Fifty-Five	3f
@@ -1672,8 +1713,9 @@ Flying Fox in a Freedom Tree	3fĀā
 The Flying Fox in the Snowy Mountains	3fċ
 The Flying Fox of Snowy Mountain	2SfrĂ
 Flying from Justice	3f
-The Flying Gauchito	3f
 Gauchinho Voador|The Flying Gauchito	3e
+The Flying Gauchito	3f
+Flying Get	3ž
 Flying Giants	3ă
 Flying G-Men	3f
 Flying Gold	3f
@@ -1682,24 +1724,26 @@ Flying Guillotine 2	3Ăċ
 Flying Guy	3fĄ
 Flying Hamster	3gjąĜ
 Flying Heavy Metal	3Sr
-Flying Hero	2gjġ
-Flying Heroes	3gj
+Flying Hero	2gjġƉ
+Flying Heroes	3gjƊ
 Flying High	2Sfruċ
+Flying High Again	3ƃ
 Flying Home	3fĄ
 Flying Hoofs	3f
 The Flying Horseman	3f
 Flying Hostess	3f
 A Casa Voadora|The Flying House	3Sad
+Flying Humanoid	3Ƅ
 The Flying Il Ji-mae	3Ă
 The Flying Inn	3lĚ
 The Flying Irishman	3f
 The Flying Jalopy	3f
 A Flying Jatt	3fĄ
 Flying kites	3q
-Flying Leathernecks	2fċČ
+Flying Leathernecks	2fċČƇ
 Flying Lessons	3fĄ
 The Flying Liftboy	3fāď
-The Flying Machine	3fĄ
+The Flying Machine	3fĄƈ
 A máquina voadora|The Flying Machine	3l
 Flying Machines Against Mr. Motor Car	3āď
 The Flying Mail	3fċ
@@ -1717,17 +1761,17 @@ The Flying Nun	3Scr
 Flying over Everest	3fă
 Flying Over Grass	3fċ
 Flying Over Sunset	3u
-Flying Padre	2f
+Flying Padre	2fƅ
 The Flying Passion	3Sr
 Flying Pat	3f
 Flying penguins	3f
-Flying Phantom Ship	3Sadf
+Flying Phantom Ship	3Sadfƈ
 Flying Prince	3fċ
 Flying Rhino Junior High	3Sd
 Flying Romeos	3f
 Flying Rooster	3v
 The Flying Sailor	3f
-The Flying Saucer	3fs
+The Flying Saucer	3fsƇ
 Flying Saucer Daffy	3fĊ
 The Flying Saucer Mystery	3l
 Flying Saucers	3gj
@@ -1738,9 +1782,10 @@ The Flying Scotsman	2fă
 Flying Scotsman	3p
 Flying Scotsman with Robson Green	3Ą
 The Flying Serpent	3ft
-Flying Shark	3gjĜġ
+Flying Shark	3gjĜġƉƊ
 The Flying Ship	3f
 Flying Ship	3l
+Flying Smurf	3Ɵ
 Motýlí čas|The Flying Sneaker	3ā
 Flying Solo	3l
 The Flying Sorcerers	3lĚ
@@ -1758,22 +1803,22 @@ Flying the Foam and Some Fancy Diving	3f
 Flying Through the Moment	3Ě
 Flying Tiger 3	3Sr
 Flying Tiger II	3Sr
-Flying Tigers	2fjkċČ
-Flying Tigers: Shadows Over China	3gj
+Flying Tigers	2fjkċČƇ
+Flying Tigers: Shadows Over China	3gjƊ
 Flying Tire	3fĄď
-The Flying Torpedo	3fs
+The Flying Torpedo	3fsƇ
 The Flying Trunk	2l
 The Flying Twins	3f
 The Flying U Ranch	3f
 Virus Devastador|Flying Virus	3bfstă
 The Flying Wardrobe	3fĊ
-Flying Warriors	3gjġ
+Flying Warriors	3gjġƉ
 Flying Wild	3f
 Flying Wild Alaska	3Sr
 Die fliegende Windmühle|The Flying Windmill	3fsĀ
 Flying Witch	2M
 Flying with Music	3f
-Flying Without Wings	3fĂ
+Flying Without Wings	3fĂż
 A Fly in the Ashes	3fĄ
 A Fly in the Pink	3Ă
 The Fly in the Soup	3l
@@ -1781,46 +1826,53 @@ Flyin' Thru	3f
 Fly, Kite Fly	3Ą
 Flyktdjur	3f
 Flykten till Östermalm	3Sr
+Fly Like a Bird	3Ž
+Fly Like an Eagle	3Ż
 Fly Low	3ā
 Fly Me	2flĂ
 FlyMe2theMoon	3gją
 Fly Me Away	3fĊ
 Fly Me to Polaris	3fā
-Fly Me to the Moon	2f
 Tonikaku Kawaii|Fly Me to the Moon	2M
-Os Mosconautas no Mundo da Lua|Fly Me to the Moon	3fă
+Fly Me to the Moon	2f
+Os Mosconautas no Mundo da Lua|Fly Me to the Moon	3făƈ
 Fly Me To The Saitama	3fĄĊď
 Fly Molo	3p
 Fly My Kite	3fĊ
-Fly'n	3gj
+Fly'n	3gjƊ
 Flynn	3fā
 Flynn Carsen	3p
 Flynn Jones	3p
 Flynn Saunders	3p
 Flynn Scifo	3ev
-Flynn: Son of Crimson	3gjĜ
+Flynn: Son of Crimson	3gjĜƉƊƌ
 Flynn the Human Being	3e
 Flynt	3e
 Fly On	3f
+Fly on the Wall	2Ž
+Fly on the Wings of Love	2Ž
 Flypaper	2fāĄĊ
 FlyPast	3J
 Fly Penguin	3fă
 Fly Phil	3p
+Fly, Robin, Fly	3Ż
 Fly Rocket Fly	3Ą
 The Fly Room	3Ą
 Fly So Far	3f
 Fly Speed	3gjĜ
 Fly Tales	3Sd
 Flyte	3lę
+Flyte Tyme	3Ɓ
 Fly the Jumper	3Sr
 The Flyting of Dunbar and Kennedie	3l
+Fly Together	3Ɓ
 Flyvende farmor	3fă
 Flyvere i natten	3Ą
 Flyway of Life	3Sr
 Flywheel	3fă
-Fly with Me	3Sru
+Fly with Me	2SruŽž
 Fly with the Crane	3fĄ
 Fly With The Gold	3fĄ
 Fly With Yaya	3Sr
-Flywrench	3gj
+Flywrench	3gjƊ
 Fl. Zapadnoi Sib.	3l

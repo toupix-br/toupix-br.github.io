@@ -1,14 +1,19 @@
+Ryś	2Ȅ
+Ryša	3Ȅ
 Rysa Walker	3W
 Rysbai Abdykadyrov	3m
 Rysbai Hismetovitch Gabdiev	3hm
 Rysbek Jumabayev	3m
-Rysbek Konyrov	3EF
+Rysbek Konyrov	3EFǬ
 Rysen John	3EĪ
-Ryshiem Henderson	3EF
+Ryshiem Henderson	3EFǬ
+Ryška	3Ȅ
 Ryskee	3m
 Ryskeldi Artykbaev	3EF
 Ryski Darma Busta	3cy
+Ryško	3Ȅ
 Ryss Anna Olsson	3m
+Ryssdal	3Ȇ
 Ryssens de Lauw|Joseph Martin Ryssens de Lauw	3pr
 Ryszard Ablewski	3ES
 Ryszard Adamiak	3c
@@ -83,7 +88,7 @@ Ryszard Czerwiński	3EU
 Ryszard Częstochowski	3W
 Ryszard Dadlez	3c
 Ryszard Damrosz	3hm
-Ryszard Danecki	3W
+Ryszard Danecki	3Wǵ
 Ryszard Dawidowicz	3E
 Ryszard de Jaxa Małachowski|Ricardo de Jaxa Malachowski	3r
 Ryszard Dembiński	3a
@@ -193,7 +198,7 @@ Ryszard Kaczor	3s
 Ryszard Kaczyński	3EV
 Ryszard Kaja	3p
 Ryszard Kalinowski	3EF
-Ryszard Kapuściński	2W
+Ryszard Kapuściński	2Wǵ
 Ryszard Karalus	3EF
 Ryszard Karczykowski	3Om
 Ryszard Karłowicz	3r
@@ -220,7 +225,7 @@ Ryszard Konkolewski	3E
 Ryszard Konwiński	3E
 Ryszard Kopijasz	3Eī
 Ryszard Kopijczuk	3E
-Ryszard Kornacki	3W
+Ryszard Kornacki	3Wǵ
 Ryszard Kornijów	3c
 Ryszard Kosiński	3EW
 Ryszard Kotala	3EV
@@ -236,7 +241,7 @@ Ryszard Krawiarz	3EF
 Ryszard Kreyser	3W
 Ryszard Kruk	3EV
 Ryszard Krupa	3EF
-Ryszard Krynicki	3W
+Ryszard Krynicki	3Wǵ
 Ryszard Kryza	3c
 Ryszard Krzyminiewski	3c
 Ryszard Krzysztof Borówka	3c
@@ -296,7 +301,7 @@ Ryszard Michalski	2EWě
 Ryszard Mienicki	3ě
 Ryszard Miernik	3Ws
 Ryszard Miętkiewski	3cy
-Ryszard Milczewski Bruno	3W
+Ryszard Milczewski Bruno	3Wǵ
 Ryszard Milewski	3CEF
 Ryszard Minkiewicz	3Om
 Ryszard Misiak	3EU
@@ -345,7 +350,7 @@ Ryszard Per	3EF
 Ryszard Peryt	3ahm
 Ryszard Petek	3EU
 Ryszard Petru	3ě
-Ryszard Piec	3CEF
+Ryszard Piec	3CEFǮ
 Ryszard Piekarski	3a
 Ryszard Pietruski	3a
 Ryszard Pikulski	3a
@@ -411,7 +416,7 @@ Ryszard Sielicki	3m
 Ryszard Sierszulski	3EV
 Ryszard Siwecki	3cy
 Ryszard Siwek	3c
-Ryszard Siwiec	2f
+Ryszard Siwiec	2fǽ
 Ryszard Skarbiński	3E
 Ryszard Skibiński	3m
 Ryszard Skowronek	3Eī
@@ -471,7 +476,7 @@ Ryszard Tadeusiewicz	3c
 Ryszard Taedling	3W
 Ryszard Tanaś	3c
 Ryszard Tarasewicz	3Om
-Ryszard Tarasiewicz	3CEF
+Ryszard Tarasiewicz	3CEFǯ
 Ryszard Terlecki	3ě
 Ryszard Tomaszewski	3E
 Ryszard Tomczyk	2EUWpě
@@ -501,7 +506,7 @@ Ryszard Wieczorek	2CEFKĬ
 Ryszard Wierzbicki	3cy
 Ryszard Wiese	3E
 Ryszard Wilson	3Ĕ
-Ryszard Wincenty Berwiński	3W
+Ryszard Wincenty Berwiński	3Wǵ
 Ryszard Winiarski	3ps
 Ryszard Wiśniewski	3EFf
 Ryszard Witke	3E
@@ -537,3 +542,4 @@ Ryszard Zub	3E
 Ryszard Żugaj	3EN
 Ryszard Żukowski	3E
 Ryszard Żuromski	3a
+Ryszka	3Ȅ

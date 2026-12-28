@@ -32,22 +32,23 @@ Lago de Toules|Lac des Toules|Toules	3L
 Universidade de Toulon|University of Toulon|Toulon	3U
 Toulon Cathedral|Toulon	3Bg
 Toulon	3cenƇƛ
-SC Toulon-Le Las|Toulon-Le Las	3Ot
+SC Toulon-Le Las|Toulon-Le Las	3Otǀ
 Toulon-sur-Allier	3ceĮ
 Toulon-sur-Arroux	3ceĮ
 Rio Touloubre|Touloubre	3r
 Toulouges	3ceĮ
 Toulourenc	3r
-Toulouse Football Club|Toulouse FC|Toulouse	1Ot
+Toulouse Football Club|Toulouse FC|Toulouse	1Otǀ
 Universidade de Toulouse|University of Toulouse|Toulouse	2U
 Catedral de Toulouse|Toulouse Cathedral|Toulouse	2Bg
 Museu de Toulouse|Muséum de Toulouse|Toulouse	2Bu
-Toulouse FC|Toulouse	3Ot
+Toulouse FC|Toulouse	3Otǀ
 Université Toulouse-I-Capitole|Toulouse Capitole University|Toulouse Capitole	2U
-Toulouse Fontaines Club	3Ot
+Toulouse Fontaines Club	3Otǀ
 Universidade Paul Sabatier|Toulouse III - Paul Sabatier University|Paul Sabatier|Toulouse III - Paul Sabatier	2U
 Universidade de Toulouse-Le-Mirail|University Toulouse - Jean Jaurès|Toulouse-Le-Mirail	2U
-Toulouse Rodéo FC|Toulouse Rodéo	3Ot
+Toulouse Métropole FC	3ǀ
+Toulouse Rodéo FC|Toulouse Rodéo	3Otǀ
 Toulouse School of Economics	2U
 Toulouse Tech	3U
 Toulovcova rozhledna	3T
@@ -428,9 +429,9 @@ Tour romane de Puissalicon	3T
 Tour romane d'Escales	3T
 A Torre Redonda|Tour Ronde	3m
 tour royale	3T
-Tours Football Club|Tours FC|Tours	2O
-Catedral de Tours|Tours Cathedral|Tours	2Bg
 Université de Tours|Tours University|Tours	3U
+Tours Football Club|Tours FC|Tours	2Oǀ
+Catedral de Tours|Tours Cathedral|Tours	2Bg
 Tour Saint-Antoine	3BT
 Tour Saint-Éloi, Nevers	3T
 Tour Saint-Fiacre	3BT
@@ -454,6 +455,7 @@ Tours de Levallois	3ABT
 Tours de Merle	3Bk
 Tour Sequana	3ABT
 Tour Sequoia	3ABT
+Tours F.C.	3ǀ
 Tour Shape	2ABT
 Tour Signal	3AT
 Tour Silex 2	3ABT
@@ -483,9 +485,9 @@ Tour Vauban	3BT
 Tour Vauban du Port-en-Bessin-Huppain	3T
 Tourves	3ceĮ
 Tourville|French cruiser Tourville	3N
+French cruiser Tourville|Tourville	3N
 French frigate Tourville|Tourville	3N
 French ship Tourville|Tourville	3N
-French cruiser Tourville|Tourville	3N
 Tourville-la-Rivière	3ceĮ
 Tourville-sur-Arques	3ceĮ
 Tourville-sur-Odon	3ceĮ

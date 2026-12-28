@@ -1,5 +1,5 @@
-Pari Island|Pulau Pari|Pari	3i
 Rio Pari|Pari River|Pari	3R
+Pari Island|Pulau Pari|Pari	3i
 Paria River|Paria	3r
 Pariacaca	3m
 Pariaguán	3cs
@@ -56,7 +56,7 @@ Pariquera Açu	3c
 Paris FC|Paris	2O
 Paris	1MNnĖŨƇƑƚƛƞƤƱ
 Universidade Paris-Est-Créteil-Val-de-Marne|Paris 12 University|Paris-Est-Créteil-Val-de-Marne|Paris 12	2U
-Paris 13 Atletico	3Ot
+Paris 13 Atletico	3Otǀ
 Universidade Paris 1 Panthéon-Sorbonne|University of Paris 1 Pantheon-Sorbonne|Paris 1 Panthéon-Sorbonne	1U
 Université Paris 8|Paris 8 University|Paris 8	2U
 Paris Aéroport	3M
@@ -68,7 +68,7 @@ Université de Paris V|Paris Descartes University|Paris Descartes	2U
 universidade Paris-Diderot|Paris Diderot University|Paris-Diderot	2U
 Île Pariseau|Pariseau	3i
 Pariser Bridge|Pariser	3o
-Paris Foot Gay	3Ot
+Paris Foot Gay	3Otǀ
 Templo de Paris|Paris France Temple	3Bg
 Paris Gibson Square Museum of Art	3Bu
 Mount Parish|Parish	3m
@@ -186,14 +186,15 @@ Paris Lumieres University|Paris Lumieres	3U
 Parismina River|Parismina	3r
 Paris Mountain	3m
 Universidade de Paris X - Nanterre|Paris Nanterre University|Paris X - Nanterre|Paris Nanterre	2U
+Paris-Neuilly	3ǀ
 Observatório de Paris|Paris Observatory, PSL University|Paris Observatory, PSL	1U
 Paris Peak	3m
 Universidade Paris-Saclay|Paris-Saclay University|Paris-Saclay	1U
 Paris Saint-Germain Féminine	2t
-Paris So Cœur	3Ot
+Paris So Cœur	3Otǀ
 Universidade de Paris-Sorbonne|Paris-Sorbonne University - Paris IV|Paris-Sorbonne	2U
 Universidade Paris-Sorbonne-Abu-Dhabi|Paris-Sorbonne University Abu Dhabi|Paris-Sorbonne-Abu-Dhabi	3U
-Paris Star	3Ot
+Paris Star	3Otǀ
 Universidade Paris-Sul|University of Paris-Sud|Paris-Sul	2U
 Parista	3acŪ
 Paristan Lake|Paristan	3L

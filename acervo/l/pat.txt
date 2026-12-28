@@ -44,8 +44,8 @@ Patarrá	3c
 Pataskala	3cnƇ
 Patasos	3r
 Patate River|Cutuchi River|Patate|Cutuchi	3r
-Pataua River|Pataua	3r
 Ilha Patauá|Patauá	3I
+Pataua River|Pataua	3r
 Pataudi	3acĿ
 Pataugas	3M
 Patawag	3acŪ
@@ -124,9 +124,9 @@ Pathein University|Pathein	3U
 Pathein	3ac
 Pathein Cultural Museum|Pathein Cultural	3u
 Pathé Netherlands	3M
-HMS Pathfinder|Pathfinder	3N
 FC Malaga City New York|Pathfinder FC|Malaga City New York|Pathfinder	3t
 USS Pathfinder|Pathfinder	3N
+HMS Pathfinder|Pathfinder	3N
 Pathibara	3m
 Pathimoonnu Kannara Bridge|Pathimoonnu Kannara	3o
 Pathio	3acſ
@@ -142,8 +142,8 @@ Pathum Thani F.C.|Pathum Thani	3t
 Pathum Thani	3acſ
 Pathum Wan	3ac
 Pathumwan Institute of Technology	3U
-Pati River|Pati	3R
 Rio Pati|Pati	3R
+Pati River|Pati	3R
 Pati	3ac
 Rio Patía|Patía River|Patía	2r
 Patía	3cs
@@ -204,9 +204,9 @@ Patones	3ceī
 Patong	3acŪſ
 Patons Country Narrow Gauge Railway	3Bu
 Pato-o	3acŪ
-Patos Island|Patos	2i
-Rio dos Patos|Dos Patos River|Patos|Dos Patos	2R
 Ilha dos Patos|Patos	2I
+Rio dos Patos|Dos Patos River|Patos|Dos Patos	2R
+Patos Island|Patos	2i
 Patos	3ce
 Patos Fshat	3ce
 Patosil	3cnŜ
@@ -253,9 +253,9 @@ Patrída	3ceĵ
 Patrie	3N
 Museu do Patrimônio de Lahaina|Lahaina Heritage Museum|Patrimônio de Lahaina|Lahaina Heritage	3Bu
 Patrington	3ceİ
+USS Patriot|Patriot	3N
 HMS Patriot|Patriot	3N
 MV Patriot|Patriot	3N
-USS Patriot|Patriot	3N
 HMCS Patriot|Patriot	3N
 Patriotas de Córdoba	3t
 Patriotas Fútbol Club|Boyacá Patriotas	2tĀ
@@ -271,9 +271,9 @@ USS LST-955|USS Patroclus|LST-955|Patroclus	3N
 SS Patroclus|Patroclus	3N
 Pátroha	3ceĻ
 Patroklos	2i
-HMS Patrol|Patrol	3N
-USS Patrol|Patrol	3N
 USCGC Patrol|Patrol	3N
+USS Patrol|Patrol	3N
+HMS Patrol|Patrol	3N
 HMS Patroller|Patroller	3N
 USS Patrol No. 10|Patrol No. 10	3N
 USS Patrol No. 11|Patrol No. 11	3N
@@ -285,8 +285,9 @@ USS Patrol No. 7|Patrol No. 7	3N
 USS Patrol No. 8|Patrol No. 8	3N
 Patrol torpedo boat PT-305	3N
 Patrón	3M
-Patronage Olier	3Ot
+Patronage Olier	3Otǀ
 Patronage Sainte-Anne	3t
+Patronages du Bordelais	3ǀ
 USS Patroon|Patroon	3N
 Patroon Island Bridge|Patroon Island	3o
 Patru Frați	3ceŰ
@@ -324,10 +325,10 @@ Patten	3cnƇ
 Pattensen castle|Pattensen	3k
 Pattensen	3ceĤ
 Patteriol	3m
-Patterson Peak|Patterson	3m
 Rio Patterson|Patterson River|Patterson	3r
-USS Patterson|Patterson	2N
 Mount Patterson|Patterson	3m
+USS Patterson|Patterson	2N
+Patterson Peak|Patterson	3m
 Patterson Island|Patterson	3i
 Patterson	3cnƇƓƟ
 Patterson Covered Bridge No. 112	3o
@@ -370,8 +371,8 @@ Pātūr	3acĿ
 Paturau River|Paturau	3r
 Patutahi River|Patutahi	3r
 Patuto	3acŪ
-Patuxent River|Patuxent	2r
 USS Patuxent|Patuxent	3N
+Patuxent River|Patuxent	2r
 Patuxent River Naval Air Museum|Patuxent River Naval Air	3u
 Patvinsuo National Park|Patvinsuo	2BP
 Patxi's Chicago Pizza	3M

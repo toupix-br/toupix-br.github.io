@@ -12,7 +12,7 @@ Antainambalana River|Antainambalana	3r
 Antajave	3m
 Antakotako	3cfŕ
 Antakya Atatürk Stadium|Antakya Atatürk	3E
-Antakyaspor	3t
+Antakyaspor	3tǁ
 Antalaha	3cf
 Estádio de Antália|New Antalya Stadium|Antália|New Antalya	2E
 River Glass|Glass|An t-Allt Grànnda|Abhainn Ghlais	2r
@@ -24,8 +24,12 @@ Antalya Atatürk Stadium|Antalya Atatürk	3E
 Antalya Belek University|Antalya Belek	3U
 Antalya Bilim University|Antalya Bilim	3U
 Antalya Clock Tower	3BT
+Antalya Köy Hizmetlerispor	3ǁ
 Antalya Mosque	2BT
+Antalya Ormanspor	3ǁ
+Antalyaspor U21	3ǁ
 Antalya Toy Museum|Antalya Toy	3Bu
+Antalya Yolspor	3ǁ
 Anta Mantay	3m
 Anta Maqana	3m
 Universidade de Antananarivo|University of Antananarivo|Antananarivo	2U
@@ -50,15 +54,15 @@ Antarctica National Museum|Antarctica National	3Bu
 Estádio Antônio Alonso|Estádio Antarctica Paulista|Antônio Alonso|Antarctica Paulista	3E
 MV Antarctic Dream|Antarctic Dream	3N
 Antarcticfjellet	3m
+NRP Pero de Alenquer|Antares	3N
 Antares	3ABNT
 SS Antares|Antares	3N
 USS Antares|Antares	3N
-NRP Pero de Alenquer|Antares	3N
 Observatório Astronômico Antares|Antares Astronomical Observatory	3Bu
 Antaroot	3m
+Ilha das Antas|Antas	3I
 Estádio das Antas|Antas	2E
 Antas River|Antas	3r
-Ilha das Antas|Antas	3I
 Antas	3ceī
 Ahnd|Ant Atoll	2i
 Antau	3ceĊ
@@ -72,8 +76,8 @@ Antela FC|Antela	3Otă
 Antelao	2m
 Mount Antell|Antell	3m
 Antella	3ceīł
-HMS Antelope|Antelope	2N
 Ilha de Antelope|Antelope Island|Antelope	3i
+HMS Antelope|Antelope	2N
 Antelope Peak|Antelope	3m
 Antelope	2NcnƇƓ
 USS Antelope|Antelope	3N
@@ -136,7 +140,7 @@ ANTI-	2M
 Antia Palace|Antia	3k
 Anti-Aircraft Museum|Anti-Aircraft	3Bu
 An t-Iasgair	3i
-FC Antibes|Antibes	2Ot
+FC Antibes|Antibes	2Otǀ
 Antibes Cathedral|Antibes	3Bg
 Antibes	3r
 Antica Cancelleria	3k
@@ -298,8 +302,8 @@ Antlers	3cnƇƭ
 Universidade de Antofagasta|University of Antofagasta|Antofagasta	3U
 Antofagasta de la Sierra	2cmsĉ
 Antofalla	2v
-Lake Antoine|Antoine	3L
 Mount Antoine|Antoine	3m
+Lake Antoine|Antoine	3L
 Antoine de Saint-Exupery Museum|Antoine de Saint-Exupery	3Bu
 Antoine Neyrot the Blessed Church|Antoine Neyrot the Blessed	3g
 Antoinette	3N

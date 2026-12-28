@@ -14,8 +14,8 @@ Marc Laforêt	3mĨ
 Marc Laforge	3E
 Marc Laho	3Om
 Marc Laidlaw	3W
-Marc Laird	3EF
-Marc Lais	3EF
+Marc Laird	3EFǙ
+Marc Lais	3EFǣ
 Marc Lalonde	3Wm
 Marc Lamacchia	3EĮ
 Marc Lamborelle	3EF
@@ -25,7 +25,7 @@ Marc Lammers	3E
 Marc Lamole	3a
 Marc Lamont Hill	3W
 Marc Lamothe	3E
-Marc Lamti	3EF
+Marc Lamti	3EFǣǪ
 Marc Lamunière	3W
 Marc Landry Babo	3EF
 Marc Lang	3EX
@@ -40,7 +40,7 @@ Marc Larimer	3E
 Marc Laroche	3W
 Marc Larumbe	3E
 Marc Lassus	3W
-Marc Latupeirissa	3EF
+Marc Latupeirissa	3EFǩ
 Marc Laudelout	3W
 Marc Lauenstein	3E
 Marc Laurendeau	3a
@@ -52,14 +52,14 @@ Marc Lauwrys	3ad
 Marc Lavoie	3Eě
 Marc Lavoine	2am
 Marc Lavry	32hm
-Marc Lawrence	1ad
+Marc Lawrence	1adǶ
 Marc Lazar	3ě
 Marc Lazzaro	3EN
 Marc Le	1E
 Marc Leach	3EFU
 Marc Le Bot	3W
 Marc Leboucher	3r
-Marc Leclerc	3Wap
+Marc Leclerc	3Wapǵ
 Marc LeCocq	3E
 Marc Le Coultre	3ps
 Marc Ledoux	3E
@@ -83,11 +83,11 @@ Marc Lemieux	3ES
 Marc Lemonier	3W
 Marc Leonard	1EF
 Marc Leprévost	3Wa
-Marc Lerandy	3CEF
+Marc Lerandy	3CEFǢǣ
 Marc Leriche	3s
 Marc Le Roux	3cy
 Marc Lesage	3ě
-Marc Lescarbot	3QWě
+Marc Lescarbot	3QWěǵ
 Marc Leuenberger	3E
 Marc Lévêque	3W
 Marc Levers	3E
@@ -95,11 +95,11 @@ Marc Levin	3dmě
 Marc Levine	3ct
 Marc Levinson	3W
 Marc Levoy	3c
-Marc Lévy	2CEFWagr
+Marc Lévy	2CEFWagrǢ
 Marclew	3E
 Marc Lewon	3m
 Marc L'Huillier	3E
-Marc Libbra	3EF
+Marc Libbra	3EFǢ
 Marc Lieb	3EP
 Marc Liebens	3W
 Marc Liebeskind	3mu
@@ -117,7 +117,7 @@ Marc Lits	3f
 Marc Liyanage	3EK
 Marc Lizier	3m
 Marc Llari	3EX
-Marc Llinares	3EF
+Marc Llinares	3EFǦ
 Marc Lloyd Williams	1EF
 Marc Lobet	3d
 Marc Lobliner	3EW
@@ -125,7 +125,8 @@ Marc Locatelli	3EaĬ
 Marc Lock	3E
 Marc Logan	3EĪ
 Marc London	3a
-Marc Lorenz	3EF
+Marc Lorenz	3EFǣ
+Marc Lottering	3ǳ
 Marc Lotz	3EĬ
 Marc Louboutin	3W
 Marc Louis Arlaud	3p

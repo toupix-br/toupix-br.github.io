@@ -71,10 +71,10 @@ Torat Hamelekh	3l
 Tora! Tora! Tora!	2Ă
 Torat Shmuel	3l
 Toraware no Mi no Ue|Captive Hearts	3M
-Toraware no Palm	3gją
+Toraware no Palm	3gjąƉ
 Toray Bandha Ghorar Dim	3l
 Tora Yoshida	3ep
-Tora Ziyal	3p
+Tora Ziyal	3pƜ
 Torbaaz	3f
 Tor Bade Pran Kande	3ă
 Torbellino	3SrĖ
@@ -90,20 +90,21 @@ Torchbearer	3Ą
 Torches & Pitchforks	3jk
 The torch in my ear	3l
 Torchio mistico	3q
-Torchlight	2fgjĀ
-Torchlight II	2gjĜĠ
-Torchlight III	3gjĜĠ
-Torchlight: Infinite	3gjąĠ
+Torchlight	2fgjĀƊ
+Torchlight II	2gjĜĠƉƊ
+Torchlight III	3gjĜĠƉƊ
+Torchlight: Infinite	3gjąĠƊ
 Torchlight Mobile	3gją
 Torchlight to Valhalla	3l
 Torch of Freedom	3lĚ
 The Torch of Honor	3lĚ
-Torch Singer	3f
-Torch Song	2f
+Torch Singer	3fƇ
+Torch Song	2fƇ
 Torch Song Trilogy	2flĀ
 Le Flambeau, les aventuriers de Chupacabra|The Torch, the Adventurers of Chupacabra	3Sr
 Torchwood: Children of Earth	3Sr
 Torchwood Declassified	3Sr
+Torchwood Institute	3Ɯ
 Torchwood: Miracle Day	3Sr
 Torchy Blane in Chinatown	3fĊ
 Torchy Blane in Panama	3fĊ
@@ -111,7 +112,7 @@ Torchy Blane... Playing with Dynamite	3f
 Torchy Gets Her Man	3f
 Torchy Runs for Mayor	3fĊ
 Torchy the Battery Boy	3Sr
-TORCS	2gjĞ
+TORCS	2gjĞƊƋ
 Tordenskjold gaar i Land	3f
 Tordenskjold & Kold	3fĄĊ
 Tordyveln flyger i skymningen	3l
@@ -121,13 +122,13 @@ To read only children's books...	3l
 The Toreador	3u
 Toreadors from Vasyukivka	3l
 To Redeem an Oath	3f
-Toree 3D	3gj
+Toree 3D	3gjƉƊƌ
 To Reign in Hell	3ę
-Toren	2gjvĄ
+Toren	2gjvĄƊƌ
 Toren C	3Sr
 Torenhoog en mijlenbreed	3Ě
 To Repel Boarders	3l
-Torero!	3fgj
+Torero!|El toro cabeño	3fgjƂƊƋ
 Toreros	3fă
 Tore tanzt|Nothing Bad Can Happen	3fĄ
 To Retire	3Sr
@@ -137,9 +138,9 @@ Torgal	3v
 Torgau	3jk
 Tori and Lokita	3f
 Toribari, Bata Ra Sapanaharu	3l
-Toribash	3gjĝ
+Toribash	3gjĝƉƊ
 Tori Black Is Pretty Filthy	3fă
-Torico	3gj
+Torico	3gjƌ
 Tori & Dean: Cabin Fever	3Sr
 Tori & Dean: Home Sweet Hollywood	3SrĔ
 Tori & Dean: sTORIbook Weddings	3SrĔ
@@ -155,21 +156,22 @@ Torikago Syndrome	3M
 Toriki: The Castaway Island|Toriki	3jk
 Toriko	2e
 Toriko 3D: Kaimaku Gourmet Adventure!!	3Ą
-Toriko: Battle Monsters!	3gj
-Toriko: Gourmet Mega Battle!	3gj
+Toriko: Battle Monsters!	3gjƉ
+Toriko: Gourmet Mega Battle!	3gjƉ
 Toriko no Hime ~Inma no Chouritsu~	3gj
 Torikon!!! triple complex	3M
 Tori Koro	3M
 Toriko: Survival Battle!	3gjĜ
 Toriko: Survival Battle! 2	3gjĜ
-Toriko Ultimate Survival	3gj
+Toriko Ultimate Survival	3gjƉ
 Toril	3fĄđ
 TorilMUD	3gj
 Tori Morgan	3p
-Torino 2006	3gjĜ
+Torino 2006	3gjĜƊƋ
 Torino Boys	3fāĊ
 A torinói ló|The Turin Horse	2fĄ
-Torin's Passage	3gj
+Tori no Uta	3Ž
+Torin's Passage	3gjƊƌ
 Torio Tanokin	3e
 Toripan	3M
 To Rise Again at a Decent Hour	3l
@@ -181,18 +183,18 @@ Toritsu Mizusho!	3M
 Memories Denied|Torjutut muistot	3ă
 Torkaman	3fĂđ
 The Torkelsons	3Scr
-Tork: Prehistoric Punk	3gj
+Tork: Prehistoric Punk	3gjƊƌ
 Torleif Andersson	3p
 Tormali	3v
-Torment	1fjkltĀĂĄďę
+Torment	1fjkltĀĂĄďęƇƍ
 Tormenta de pasiones	3SrĖ
 Tormenta en el paraíso	2SrĖ
 Tormenta iminente|Approaching Thunder Storm	3q
 Tormented	2ftăĄ
 Atormentados|Tormented	3ft
 Tormented Soul|Tempestad en el alma	3f
-Tormented Souls	3gjĆĜ
-Tormented Souls 2	3gjĆĜğ
+Tormented Souls	3gjĆĜƉƊ
+Tormented Souls 2	3gjĆĜğƉƊ
 Tormentero	3fĄ
 Tormenti	3fĄĊ
 Tormenting and Sweet Dream	3f
@@ -205,38 +207,42 @@ The Tormentors	3fĂ
 Torments de pasiones	3Sr
 The Torments of Love	3l
 Torments of the Night	3f
-Torment: Tides of Numenera	3gjĜĠ
-Tormentum	3gją
+Torment: Tides of Numenera	3gjĜĠƊ
+Tormentum	3gjąƊ
 Tormide rand	3o
 Tormod	3v
-Torn	1SfgjrĄđĚĜĠ
+Torn	1SfgjrĄđĚĜĠŹžƊƌ
+Torna da me	3Ɓ
 Tornado Alley	3l
 Tornado Chasers	3Ĕ
 Tornado Girl	3M
 Tornado Glory	3fă
 A Tornado in the Saddle	3f
-Tornado Jockey	3gj
+Tornado Jockey	3gjƊ
 Tornado Low Level	3gj
 Tornado Mania!	3gj
-Tornado Outbreak	3gjĜ
+Tornado of Souls	3ż
+Tornado Outbreak	3gjĜƉƊ
 Tornado Over Kansas	3q
 Tornado: The Last Blood	3fĀċČ
 Tornado Valley	3ă
 Tornado Vermelho|Red Tornado	3eĥ
 Tornado Vermelho original|Red Tornado	3pĥ
 A Tornallom	3fă
+Torn and Frayed	3ƃ
 Torn Apart	2Sfrě
 Tornare	3fđ
 Tornarem	3f
-Torn Away	3gj
+Torn Away	3gjƊƌ
 Torn Boots	3f
 The Torn Children	3Sfr
-Cortina Rasgada|Torn Curtain	2đ
+Cortina Rasgada|Torn Curtain	2đƇ
 The Torndal Cousins	3ĂĊ
-Torneko no Daibōken: Fushigi no Dungeon	3gjĠġ
+Torneko no Daibōken: Fushigi no Dungeon	3gjĠġƉ
 Torneko Taloon	3v
-Torneko: The Last Hope	3gjĜĠ
+Torneko: The Last Hope	3gjĜĠƉ
 Torneo notturno	3o
+Tornerò	3Ž
 Torn from the Flag	3fă
 Torn Hearts	3f
 O Torniquete|La morsa	3l
@@ -254,8 +260,9 @@ Ladrón que roba a ladrón|To Rob a Thief	3făĊ
 Toró de Miolo	3Srĉ
 Toroi	3e
 Toro Inoue	3v
-Toro! Let's Party!|Toro to Morimori	3gjĜ
+Toro! Let's Party!|Toro to Morimori	3gjĜƌ
 Toro Loco Sangriento	3fĄĊċ
+Toro mecánico	3ƃ
 To Rome with Love	2ScrĄĊ
 Toronto	3e
 The Toronto Daily Telegraph	3J
@@ -271,7 +278,7 @@ Toro Pink	3Ă
 Tororo	3e
 Toros, amor y gloria	3f
 Toro's Friend Network	3gjĜ
-Toro to Kyujitsu	3gjĜ
+Toro to Kyujitsu	3gjĜƌ
 Toro to Tabisuru	3Srĕ
 Toro to Tabisuru The Movie	3ă
 Torowisko	3ă
@@ -281,12 +288,12 @@ Torpedo Boat	3f
 Torpedo Bombers	3fĀČ
 Torpedo Fire	3gj
 Torpedo...Los!	3q
-Torpedo Run	3fČ
+Torpedo Run	3fČƇ
 Torpedo Squadron 8	3f
 Torquato Tasso	3lo
 Torque	2fpăċđĥ
 Torquemada	3l
-Torque Quest	3gj
+Torque Quest	3gjƊ
 Torquil Travers	3p
 Torrance Rises	3f
 Torranee Ni Nee Krai Krong	3Sr
@@ -295,8 +302,8 @@ Torre Bela	3fĂ
 Torre & Cavallo - Scacco!	3J
 A Torre da Andorinha|The Tower of the Swallow	2lę
 Torre das Donzelas|Maidens' Tower	3fĄ
-Torre de Babel	3hr
 O torre de Babel|The Tower of Babel	3q
+Torre de Babel	3hr
 A torre de Babylonia|The Tower of Babylon	3l
 A torre do elefante|The Tower of the Elephant	3lę
 Torre Eiffel|The Eiffel Tower	3q
@@ -310,21 +317,21 @@ A Torre Negra: Lobos de Calla|The Dark Tower V: Wolves of the Calla	2lėęĚ
 A Torre Negra: Mago e Vidro|The Dark Tower IV: Wizard and Glass	2lėęĚ
 A Torre Negra: O Pistoleiro|The Dark Tower: The Gunslinger	2lė
 A Torre Negra: O Vento pela Fechadura|The Dark Tower: The Wind Through the Keyhole	2lėęĚ
-Torrent	2Sfrvď
 The Torrent	2fĄ
+Torrent	2SfrvďƇ
 Torrente, un torbellino de pasiones|Torrente	3SrĖ
 Torrente	3gj
 Torrente 2: Misión en Marbella	3făĄ
 Torrente 3: El protector	3fă
-Torrente 3: The Protector	3gjĜ
+Torrente 3: The Protector	3gjĜƊ
 Torrente 4: Lethal Crisis	3fĄĊ
 Torrente 5: Operación Eurovegas	3fĄĊ
 Torrente for President	3fĊċ
 Torrente, the dumb arm of the law	2fāĄĊċđ
 Torrent of Desire	3f
 Torrents	3f
-Torrents of Spring	2flĀā
 The Torrents of Spring	3l
+Torrents of Spring	2flĀā
 Torrents of Steel	3fČ
 Torrepartida	3fČ
 Torres	3jk
@@ -349,7 +356,7 @@ Tortall and Other Lands	3ę
 Tortellini Western	3Sd
 The Tortellis	3Scr
 Tortilla Flaps	3f
-Tortilla Flat	2flĊ
+Tortilla Flat	2flĊƇ
 Tortilla Heaven	3fă
 Tortilla Soup	3făĎ
 Tortilla y cinema	3fāĊ
@@ -362,7 +369,8 @@ Tortoise in Love	3fĄĎ
 Tortoise Ninja	3e
 The Tortoise Trainer	2q
 Tortoise Wins by a Hare	3f
-Tortuga: Two Treasures	3gj
+Tortuga: Two Treasures	3gjƊƌ
+Tortuous Convolvulus	3Ɵ
 Tortura d'Alma	3Sr
 Tortura em Guantanamo|Guantanamero	3fă
 Tortura nadziei	3f
@@ -372,8 +380,8 @@ Torture by Hope|La Torture par l’espérance	3l
 The Torture Camp on Paradise Street	3l
 Torture Chamber	3ftĄ
 The Torture Club	3M
-Tortured	3făđ
 The Tortured	3ftĄ
+Tortured	3făđ
 A Tortured Heart	3f
 Tortured Soul	3f
 O Jardim dos Suplícios|The Torture Garden	2l
@@ -399,11 +407,11 @@ Tōru Miyamae	3e
 Torune Aburame	3e
 Toru Oikawa	3e
 To Russia	3l
-Torus Trooper	3gj
+Torus Trooper	3gjƊ
 Tōru Takase	3e
 Toru Usuyama	3e
 Toruviel	3pv
-Torvak the Warrior	3gj
+Torvak the Warrior	3gjƌ
 Torvaldo e Dorliska	3o
 Torvet	3Sr
 Torvill and Dean's Dancing on Ice	3SrĔ

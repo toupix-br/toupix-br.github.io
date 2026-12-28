@@ -8,18 +8,18 @@ Georgeta Craciun	3ES
 Georgeta Damian	2ES
 Georgeta Diniș-Vârtic	3E
 George Tadman	3EF
-George Taft	3EF
+George Taft	3EFǥ
 Georgeta Gabor	3EG
 Georgeta Gazibara	3Eī
 George Taggart	3CEF
 George Tahdooahnippah	3EU
 Georgeta Hurmuzachi	3EG
 George Tairraz|Georges Tairraz	3E
-George Tait	3EF
+George Tait	3EFǥ
 George Taka	3a
 George Takahashi	1am
-George Takano	3E
-George Takei	1Wm
+George Takano	3Eǰ
+George Takei	1WmǶ
 George Takimoto	3ĳ
 Georgeta Lăcusta	3E
 George Talaz	3W
@@ -33,7 +33,7 @@ Georgeta Năpăruş	3p
 George Tănase	3m
 George Tandy, Jr.	3m
 George Tanev	3EP
-George Tanner	3EF
+George Tanner	3EFǏǥ
 George Tansing	3E
 George Tansley	3EĬ
 Georgeta Petrea-Lazăr	3Eī
@@ -43,8 +43,8 @@ Georgeta Popescu	3E
 George Tapscott	3E
 George Tarantini	3C
 George Tarasovic	3EĪ
-George Taratsides	3EF
-George Țărnea	3W
+George Taratsides	3EFǬ
+George Țărnea	3Wǵ
 George Tarrant	3E
 Georgeta Soare	3ES
 Georgeta Stoleriu	3Om
@@ -117,11 +117,11 @@ George Thomas Doo	3p
 George Thomas Gahan	3EU
 George Thomas Hine	3r
 George Thomas Jackson	1W
-George Thomas Lanigan	3W
+George Thomas Lanigan	3Wǵ
 George Thomas Light	3mr
 George Thomas Moore	1Wcy
 George T. Morgan|George Thomas Morgan	1s
-George Thomason	3EF
+George Thomason	3EFǥ
 George Thomas Robinson	1r
 George Thomas Rope	3cp
 George Thomas Rudd	3cy
@@ -132,12 +132,12 @@ George Thomas Stokes	3ě
 George Thomas Taylor	1p
 George Thomas Tilden	3r
 George Thomas White Patrick	3f
-George Thompson	1CEFKQgĞĪ
+George Thompson	1CEFKQgĞĪǙ
 George Thompson Hobbs	3pr
 George Thoms	3Ec
 George Thomson	1EFcmpryĔ
-George Thorne	2EFOamĭ
-George Thornewell	3EF
+George Thorne	2EFOamĭǯ
+George Thornewell	3EFǥ
 George Thornhill	3E
 George Thornton	2EĪ
 George Thorogood	2EmuĒĮķ
@@ -159,20 +159,20 @@ George Ticknor Curtis	3Wě
 George Tidy	3EFg
 George Tielens	3p
 George Tiffin	3W
-George Tiger	3EF
-George Tiller	3Ĕ
+George Tiger	3EFǬ
+George Tiller	3Ĕǽ
 George Tillman|George Tillman, Jr.	3d
 George Tilsley	3E
 George Tilton	3c
 George Timberlake	3EĪ
 George Timiș	3EF
 George Timmins	3EF
-George Timotheou	3EF
+George Timotheou	3EFǬ
 George Tindall	3Wě
 George Tinker	3W
 George Tinning|George Campbell Tinning	3p
 George Tinsley	3EK
-George Tintle	3EFg
+George Tintle	3EFgǬ
 George Tintor	3ES
 George Tinworth	3s
 George Tiong	3cy
@@ -184,14 +184,14 @@ George Kingston|George T. Kingston	3c
 George T. Kirck	3hm
 George T. Knight	3E
 George T. Miller|George Trumbull Miller	1d
-George Tobias	1a
+George Tobias	1aǶ
 George Tobin	2EmpĪ
 George Tobolowsky	3s
 George Tod	3EFr
 George Todd	1E
 George T. Odom	3a
 George Tofan	3W
-George Tokoro	3Wamķ
+George Tokoro	3Wamķǳ
 George Tole	3r
 George Toley	3ET
 George Tolhurst	3m
@@ -206,12 +206,12 @@ George Tompkins	3m
 George Toogood Smith	3m
 George Tooke	3W
 George Tooker	3p
-George Toone	3EFg
+George Toone	3EFgǥ
 George Tooth	3EF
 George Topham Forrest|G. Topham Forrest	3r
-George Topîrceanu	3WĴ
+George Topîrceanu	3WĴǵ
 George Topping	3E
-George Tor	3EF
+George Tor	3EFǪ
 George Torchinava	3E
 George Torode	3W
 George Torrance	3EFm
@@ -219,7 +219,7 @@ George Torricelli	3r
 George Tory	3E
 George Totari	3m
 George Totten Smith	3W
-George Touliatos	3a
+George Touliatos	3aǶ
 George Towne	3p
 George Towns	3ES
 George Townsend	2EFWĮ
@@ -234,7 +234,7 @@ George Tranter	3EF
 George Trapp	3EKc
 George Traut Austin	3cy
 George Trautman	3EKĮ
-George Travers	3EF
+George Travers	3EFǏǚ
 George Traynor	3Eī
 George Treacher	3r
 George Treadway	3EĮ
@@ -263,7 +263,7 @@ George Tsamis	3EĮ
 George T. Santmyers	3r
 George Tsiamis	3cy
 George Tsiklauri	3E
-George Tsimbidaros-Fteris	3W
+George Tsimbidaros-Fteris	3Wǵ
 George T. Simon	1WmĀ
 George Tsisetski	3Wad
 George Tsivadze	3ET
@@ -272,6 +272,7 @@ George Tsontakis	3hm
 George Tsoumis	3c
 George Tsutakawa	3ps
 George Tsypin	3rs
+Georgette	3Ȍ
 Georgette Agnew	3W
 Georgette Agutte	3ps
 Georgette Ancajima	3cy
@@ -283,7 +284,7 @@ Georgette Blaquière	3W
 Georgette Bréjan-Silver	3Om
 Georgette Camart	3m
 Georgette Camille	3W
-Georgette Cárdenas	3r
+Georgette Cárdenas	3rǴ
 Georgette Chen	3p
 Georgette Cohan	3a
 Georgette Coste-Venitien	3EK
@@ -291,7 +292,7 @@ Georgette COTTIN-EUZIO|Georgette Cottin-Euziol	3r
 Georgette Dee	3Wam
 Georgette Délibrias	3cl
 Georgette Delmarès	3a
-Georgette de Montenay	3W
+Georgette de Montenay	3WǵǼ
 Georgette D. Kanmogne	3cy
 Georgette Duarte	3E
 Georgette Dupouy	3p
@@ -306,7 +307,7 @@ Georgette Gagneux	3Eī
 Georgette Galtier	3E
 Georgette Guilbaud	3p
 Georgette Hagedoorn	3am
-Georgette Harvey	3am
+Georgette Harvey	3amǷ
 Georgette Herbos	3E
 Georgette Heyer	2W
 Georgette Jean	3E
@@ -314,7 +315,7 @@ Georgette Jeanniot	3EN
 Georgette Kokoczynski	3am
 Georgette Lacroix	3W
 Georgette Lamoureux	3a
-Georgette Leblanc	2OWam
+Georgette Leblanc	2OWamǵ
 Georgette Lemaire	3m
 Georgette Lenoir	3E
 Georgette Méliès	3Oam
@@ -341,7 +342,7 @@ Georgette Sorelle	3a
 Georgette Thiollière-Miller	3E
 Georgette Tissier	3a
 Georgette Tsinguirides	3n
-Georgette Vallejo	3W
+Georgette Vallejo	3Wǵ
 Georgette Vandyck	3E
 Georgette Vidor	3ĳ
 Georgette Vincent	3EĮ
@@ -357,7 +358,7 @@ George Tully	2ErĪ
 George Tunnell	3mĀĨ
 George Tunstal Redmayne	3r
 George Turalysov	3p
-George Turberville	3W
+George Turberville	3WǵǼ
 George Turbeville	3EĮ
 George Turley	3EF
 George Turnbull	2EFfg
@@ -365,7 +366,7 @@ George, II Turner|George Turner	1p
 George Turner	1EFWcrěĬ
 George Turner Orton	3Ĕ
 George Turnour	3ě
-George Tutoveanu	3W
+George Tutoveanu	3Wǵ
 George Tuttle	3EĪ
 George Tutunjian	3m
 George Tutuska	3mħ
@@ -377,5 +378,5 @@ George T. Yang	1m
 George Tybout Purves	3W
 George Tyler	1E
 George Tyndale	3m
-George Tyne	3ad
+George Tyne	3adǶ
 George Tyson|George E. Tyson	2E

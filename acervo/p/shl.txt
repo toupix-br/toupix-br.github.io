@@ -1,5 +1,8 @@
 Şəhla İbrahimova	3cl
 S.H. Leeder	3W
+Shleifer	3ǿ
+Shlemkevych	3Ȅ
+Shlemov	3Ȅ
 Shleu-Shleu	3m
 Shlishiyat Gesher Hayarkon	3m
 Shlock Rock	36m
@@ -22,7 +25,7 @@ Shlomi Berg	3m
 Shlomi Bertonov	3a
 Shlomi Bracha	3mķ
 Shlomi Codish	3Ĕ
-Shlomi Dahan	3EF
+Shlomi Dahan	3EFǜ
 Shlomi Danino	3EF
 Shlomi Dolev	3c
 Shlomi Dora	3CEF
@@ -34,7 +37,7 @@ Shlomi Goldenberg	3m
 Shlomi Haimy	3EĬ
 Shlomi Hanuka	3EF
 Shlomi Harush	3EK
-Shlomi Haski	3W
+Shlomi Haski	3Wǵ
 Shlomi Hatuka	3Wm
 Shlomi Hoffman	3m
 Shlomi Ifrah	3a
@@ -54,11 +57,12 @@ Shlomit Averbuch	3s
 Shlomit Bauman	3s
 Shlomit Baytelman	3Wa
 Shlomit Butbul	3m
-Shlomit Cohen-Assif	3W
+Shlomit Cohen-Assif	3Wǵ
 Shlomit Haber-Schaim	3ps
 Shlomit Hagoel	3Wa
 Shlomith F. Flaum	3W
 Shlomit Levi	3m
+Shlomit Malka	3Ǵ
 Shlomit Mandel	3a
 Shlomit Miron	3W
 Shlomit Naim-Naor	3W
@@ -70,7 +74,7 @@ Shlomo|SK Shlomo	3m
 Shlomo Abas	3W
 Shlomo Aharoni	3E
 Shlomo Alexander	3c
-Shlomo Alkabetz|Shlomo Halevi Alkabetz	3W
+Shlomo Alkabetz|Shlomo Halevi Alkabetz	3Wǵ
 Shlomo Argamon	3c
 Shlomo Ariel	3mě
 Shlomo Aronson	3rě
@@ -111,6 +115,7 @@ Shlomo Eisenbach	3m
 Shlomo Eliraz	3ps
 Shlomo Elyashiv	3W
 Shlomo Ephraim Luntschitz	3W
+Shlomo Erez Helbrans	3ǹ
 Shlomo Even-Shoshan	3W
 Shlomo Finkelstein	3ENmu
 Shlomo Gaisin	3m
@@ -119,6 +124,7 @@ Shlomo Giterman	3EX
 Shlomo Glick	3m
 Shlomo Glickstein	3ET
 Shlomo Goldberg	3a
+Shlomo Goren	3ǽ
 Shlomo Graber	3Wp
 Shlomo Grodzensky	3W
 Shlomo Gronich	3mĨ
@@ -136,7 +142,7 @@ Shlomo Itzkovitch	3p
 Shlomo Jacob Gelbman	3W
 Shlomo Kadoory	3p
 Shlomo Kalish	3ě
-Shlomo Kalo	3Wfm
+Shlomo Kalo	3Wfmǵ
 Shlomo Katz	2mps
 Shlomo Kirt|Shlomo Kirat	3EF
 Shlomo Kook	3W
@@ -144,7 +150,7 @@ Shlomo Koren	3ps
 Shlomo Kramer	3Ğ
 Shlomo Kraus	3W
 Shlomo Kuba	3EN
-Shlomo Lahat	3ĝ
+Shlomo Lahat	3ĝǽ
 Shlomo Laufer	3W
 Shlomo Lavi	3W
 Shlomo Lazmy	3E
@@ -181,10 +187,11 @@ Shlomo Poliakov	3CEF
 Salomon Rawitz|Shlomo Ravitz	3m
 Shlomo Rechnitz	3m
 Shlomo Reichenstein	3W
+Shlomo Riskin	3ǹ
 Shlomo Rotenberg	3W
 Shlomo Rubin|Solomon Rubin	3Wf
 Shlomo Sadan	3a
-Schlomo Sand|Shlomo Sand	2ě
+Schlomo Sand|Shlomo Sand	2ěǽ
 Shlomo Scharf	3CEF
 Shlomo Schwartz	3p
 Shlomo Schwartzberg	3s
@@ -207,7 +214,7 @@ Shlomo Strelitz	3ct
 Shlomo Suriano	3d
 Shlomo Swirski	3W
 Shlomo Tamir	3W
-Shlomo Tanny	3W
+Shlomo Tanny	3Wǵ
 Shlomo Tarshish	3a
 Shlomo Tikochinski	3ě
 Shlomo Tzemah	3EF
@@ -236,3 +243,4 @@ Solomon Bastomski|Shloyme Bastomski	3W
 Shloyme Frank	3W
 Shloymeh Gilberṭ	3W
 Shloyme Prizament	3Wam
+Shlychkov	3Ȅ

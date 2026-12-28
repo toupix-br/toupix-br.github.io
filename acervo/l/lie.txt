@@ -27,9 +27,9 @@ Liebfrauenmünster	3Bg
 Liebfrauenmünster Donauwörth	3g
 Liebiada	3r
 Liebieghaus	3Bu
+Museu Liebig|Liebig Museum|Liebig	3Bu
 Mount Liebig|Liebig	3m
 Liebig Peak|Liebig	3m
-Museu Liebig|Liebig Museum|Liebig	3Bu
 Liebitz	3i
 Liebknecht Bridge|Liebknecht	3Bo
 Liebling	3ceŰ
@@ -37,10 +37,10 @@ Lieboch	3ceĊ
 Liebochbach	3r
 Isla Liebres|Liebres	3i
 Liebstadt	3ceĤ
-Castelo de Liechtenstein|Liechtenstein Castle|Liechtenstein	2Bku
-Universidade de Liechtenstein|University of Liechtenstein|Liechtenstein	2U
-Museu de Liechtenstein|Liechtenstein Museum|Liechtenstein	2Bu
 Palácio Liechtenstein|Gartenpalais Liechtenstein|Liechtenstein	3Bku
+Universidade de Liechtenstein|University of Liechtenstein|Liechtenstein	2U
+Castelo de Liechtenstein|Liechtenstein Castle|Liechtenstein	2Bku
+Museu de Liechtenstein|Liechtenstein Museum|Liechtenstein	2Bu
 Liechtenstein Palace|Liechtenstein	2Bk
 Seleção Liechtensteiniense de Futebol|Liechtenstein men's national football team	1t
 Museu Nacional de Liechtenstein|Liechtenstein National Museum|Nacional de Liechtenstein|Liechtenstein National	2Bu
@@ -81,7 +81,7 @@ MV Liemba|Liemba	3N
 Liempde	3ceţ
 Liên Chiểu	3acƋ
 Lien De	3acƋ
-Football Club Lienden|FC Lienden|Lienden	3Ot
+Football Club Lienden|FC Lienden|Lienden	3Otǁ
 Lienden	3ceţ
 Liendo	3ceī
 Lienen	3ceĤ
@@ -154,8 +154,8 @@ Liesvesi	3L
 Lies Visserbrug	3o
 Castelo de Lietava|Lietava Castle|Lietava	3Bk
 Lietava	3r
-Lieto Church|Lieto	3Bg
 Monte Lieto|Lieto	3m
+Lieto Church|Lieto	3Bg
 Lieto	3ce
 Liétor	3ceī
 Liettinen	3i

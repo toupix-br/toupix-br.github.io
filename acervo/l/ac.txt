@@ -77,9 +77,10 @@ Academica Soccer Club|Academica SC	3t
 The Academic Bookstore	3M
 Académic Club Rangers	3t
 Académico/83	3t
-Académico Viseu Futebol Club|Académico de Viseu FC|Académico de Viseu	2Ot
+Académico Viseu Futebol Club|Académico de Viseu FC|Académico de Viseu	2Otǁ
 Académico do Aeroporto do Sal|Académico do Aeroporto	3t
-Académico Futebol Clube|Académico F.C.	3Ot
+Académico Futebol Clube|Académico F.C.	3Otǁ
+Academico Mogadouro	3ǁ
 Académico Sal Rei	3t
 Académicos de Guadalajara	3t
 Academic Pashin	3N
@@ -128,8 +129,8 @@ Academy of the State Customs Committee	3U
 Academy of Vocational Studies Šabac	3U
 Academy of West Ham United F.C.|Academy of West Ham United	3Otā
 Academy SC	3Ot
-Parque Nacional de Acadia|Acadia National Park|Acadia	1BP
 Universidade Acadia|Acadia University|Acadia	2U
+Parque Nacional de Acadia|Acadia National Park|Acadia	1BP
 Acadia Lake|Acadia	3L
 Acadia	3N
 Acadian|Acadian vehicles	3M
@@ -139,7 +140,7 @@ Acahuasco	3cnŜ
 Acahuizotla	3cnŜ
 Açailândia Futebol Clube	3bt
 Ilha Açaituba|Açaituba	3I
-Athletic Club Ajaccien|A.C. Ajaccio	1O
+Athletic Club Ajaccien|A.C. Ajaccio	1Oǀ
 Acajete	3cnŜ
 Acajutiba	3c
 Acajutla F.C.|Acajutla	3t
@@ -152,7 +153,7 @@ Acalpican de Morelos	3cnŜ
 Acamarachi	2mv
 Acámbaro	3cnŜ
 Acambay	3cnŜ
-AC Amboise|Amboise	3Ot
+AC Amboise|Amboise	3Otǀ
 Acamilpa	3cnŜ
 Acamixtla	3cnŜ
 Acanceh	3cnŜ
@@ -175,9 +176,9 @@ Acapulco Institute of Technology	3U
 Acapulco Jet	3N
 Acará	3c
 Ilha Acarabu|Ilha Acarab|Acarabu|Acarab	3Ii
+Ilha Acaraí|Acaraí	3Ii
 Acarai River|Acarai	3R
 Rio Acaraí|Camamu River|Acaraí|Camamu	3R
-Ilha Acaraí|Acaraí	3Ii
 Rio Acará-Mirim|Acará-Mirim River|Acará-Mirim	3R
 Açude Acarape do Meio|Acarape do Meio Dam	3L
 Ilha Acarapereira|Acarapereira	3I
@@ -192,8 +193,9 @@ Acarí	3csũ
 Acarigua River|Acarigua	3r
 Lago Acarituba|Acarituba	3L
 Acarlar	3acƃ
-Athlétic Club Arles-Avignon|AC Arles|Arles	2O
+Athlétic Club Arles-Avignon|AC Arles|Arles	2Oǀ
 Acarospora Peak|Acarospora	3m
+A.C. Arrentela	3ǁ
 Acas	3cesũŰ
 A Casa do Mel	3u
 HMS Acasta|Acasta	2N
@@ -246,7 +248,7 @@ Accademia italiana	3U
 Accademia Tadini	3Bu
 Accadia	3ceł
 A.C. Calenzano	3Ă
-Athlétic Club Cambrésien|AC Cambrai|Cambrai	3Ot
+Athlétic Club Cambrésien|AC Cambrai|Cambrai	3Otǀ
 A.C. Cantù G.S. San Paolo	3OtĂ
 AC Capaco|Capaco	3t
 Carpi F. C. 1909|A.C. Carpi	1OĂ
@@ -286,7 +288,7 @@ Accrington Football Club|Accrington F.C.|Accrington	2t
 SS Accrington|Accrington	3N
 Accrington	3ceİ
 Accrington Stanley Football Club|Accrington Stanley F.C.|Accrington Stanley	2Oā
-Atlético Clube de Cucujães|AC Cucujães|Cucujães	3Ot
+Atlético Clube de Cucujães|AC Cucujães|Cucujães	3Otǁ
 Accumer See	3L
 Accumoli	3ceł
 A.C. Cuneo 1905 Olmo	3OtĂ
@@ -298,10 +300,10 @@ A.C.D. Città di Vittoria	3OtĂ
 ACD Ciudad de Cáceres	3ă
 A.C.D. Cormonese	3OtĂ
 A.C.D. Guidonia Montecelio	3OtĂ
-Associação Cultural e Desportiva Potiguar|ACD Potiguar	3bt
+Associação Cultural e Desportiva Potiguar|ACD Potiguar	3btǂ
 A.C.D. Pro Dronero	3OtĂ
 A.C.D. Rivoli	3OtĂ
-ACDR Lamelas	3Ot
+ACDR Lamelas	3Otǁ
 ACD San Marcial	3Otă
 A.C.D. Torgiano	3OtĂ
 Associazione Calcio Nuova Valdagno|A.C.D. Trissino-Valdagno	3OtĂ
@@ -452,8 +454,8 @@ Achik	3r
 Achikulak	3ceŲ
 Achill|Achill Island	2i
 Achillbeg	3im
-HMS Achille|Achille	3N
 French ship Achille|Achille	3N
+HMS Achille|Achille	3N
 Achille	3N
 Achilleas	3N
 Achilleas Ayiou Theraponta	3Ot
@@ -461,14 +463,14 @@ Achilleas Farsalon F.C.|Achilleas Farsalon	3Ot
 Achilleas Neokaisareia F.C.|Achilleas Neokaisareia	3Ot
 Achilleion	2Bku
 MS Achille Lauro|Achille Lauro	2N
-HMS Achilles|Achilles	2N
-Mount Achilles|Achilles	2m
 USS LST-455|USS Achilles|LST-455|Achilles	3N
+Mount Achilles|Achilles	2m
+HMS Achilles|Achilles	2N
 Achilles Peak|Achilles	3m
 Achilles	3N
 Achilles F.C.|Achilles	3ā
 Achilles 1894	3t
-Achilles '29	3Ot
+Achilles '29	3Otǁ
 Achilles Veen	3t
 Achim	3ceĤ
 Achi Monastery	3Bg
@@ -574,7 +576,7 @@ Associazione Calcio Lumezzane|A.C. Lumezzane	2OtĂ
 AC Majapahit|Majapahit	3t
 AC Mamura|Mamura	3t
 A.C. Marano A.S.D.	3OtĂ
-Atlético Clube Marinhense|A.C. Marinhense	3Ot
+Atlético Clube Marinhense|A.C. Marinhense	3Otǁ
 Rio Acmariu|Acmariu River|Acmariu	3r
 Acmariu wooden church in Alba Iulia	3g
 A.C. Martina|A.S. Martina Franca 1947	3OtĂ
@@ -594,7 +596,7 @@ A.C. Montagnana	3OtĂ
 A.C. Monteriggioni A.S.D.	3OtĂ
 A.C. Monza	1OĂ
 A.C. Moore	3M
-A.C. Mouzon	3Ot
+A.C. Mouzon	3Otǀ
 Athletic Club Nagano Parceiro|AC Nagano Parceiro|Nagano Parceiro	2t
 ACN Muara Badak	3t
 Acoapa	3cnŜ
@@ -752,9 +754,9 @@ Action Jackson	3M
 Action Man	3M
 Actipan	3cnŜ
 Actipan de Morelos	3cnŜ
+USCGC Active|Active	3N
 HMS Active|Active	1N
 Active	3N
-USCGC Active|Active	3N
 USS Active|Active	3N
 Active Body Control	3M
 Activekammen	3m
@@ -832,8 +834,9 @@ Cachoeira Acutumã|Acutumã	3BC
 Acuvue	3M
 Acuy Island|Acuy	3i
 ACV Ashmore Guardian	3N
+AC Vert-Pré	3ǀ
 AC Viktoria Vienna|Viktoria Vienna	3Ot
-Atlético Clube de Vila Meã|AC Vila Meã|Vila Meã	3Ot
+Atlético Clube de Vila Meã|AC Vila Meã|Vila Meã	3Otǁ
 Società Sportiva Virtus|A.C. Virtus	2O
 ACV Ocean Protector	3N
 Acworth	3cnƇ

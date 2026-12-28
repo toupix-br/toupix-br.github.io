@@ -1,5 +1,5 @@
 Va	3fĄ
-VA-11 HALL-A	3gjąĜ
+VA-11 HALL-A	3gjąĜƉƊ
 Vaa Arugil Vaa	3ftā
 Vaachalam	3fā
 Vaada	3fă
@@ -101,11 +101,11 @@ Vacaciones	3f
 Vacaciones de terror	3ftĀ
 Vamos Todos a Acapulco|Vacaciones en Acapulco	3Sfr
 Vacaciones para Ivette	3fĊ
-Tiny Heroes|Vacak, az erdő hőse	2fgją
+Tiny Heroes|Vacak, az erdő hőse	2fgjąƈ
 Vacances forcées	3Ċ
 Vacances portugaises|Portuguese Vacation	3f
-Vacancy	2ă
 The Vacancy	3fĀĊ
+Vacancy	2ă
 Vacancy 2: The First Cut	3ftă
 Vacanţa Mare	3Sr
 The Vacant Lot	3Sr
@@ -123,8 +123,8 @@ Vacanze sulla Costa Smeralda	3fĊ
 Vacanze sulla neve	3fāĊ
 Vacarme	3f
 Vacas	3fāČ
-Vacation	1SrăĄĊĕ
 The Vacation	3ĂĊ
+Vacation	1SrăĄĊĕ
 Vacation Days	3f
 The Vacationers|Suvitajad	3Ċ
 Vacation Friends	3fĊ
@@ -132,16 +132,16 @@ Vacation Friends 2	3fĊ
 Vacation from Love	3fĊ
 Vacation from Marriage	3fĊ
 Vacation from Yourself	3fĊ
-Vacation Gone Awry	3gj
+Vacation Gone Awry	3gjƊ
 Vacation in Argentina	3fĊ
 Vacation in Hell	3ā
-Vacation in Prostokvashino	3f
+Vacation in Prostokvashino	3fƈ
 Vacation in Reno	3fĊ
 Vacationland	3fă
 Vacation of Love	3Sr
 Vacation on the Black Sea	3fĊ
 Vacation Playhouse	3Sr
-Vacation Simulator	3gjĜ
+Vacation Simulator	3gjĜƊ
 Vacations in Acapulco	3fĊ
 Vacations in Aegina	3Ċ
 Vacations in Majorca	3fĊ
@@ -150,6 +150,7 @@ Vacations of Terror 2	3āđ
 Vacation with Derek	3f
 Vă caută un taur	3Ě
 The Vaccine War	3f
+Vacci piano	3Ɓ
 Vachan	3f
 Vachanam	3fĀ
 Vachanamrut	3l
@@ -217,17 +218,17 @@ Vafa	3Sr
 Vafaatheri Kehiveriya	3fĄ
 Vaffelhjarte	3Sr
 O Vaftistikos	3l
-The Vagabond	2fĂĊ
-Vagabond	1JSrāĄĒ
-A Vagabond	3l
 O Andarilho|Vagabond	3l
+The Vagabond	2fĂĊ
+A Vagabond	3l
+Vagabond	1JSrāĄĒ
 Vagabond Blacksmiths	3f
 The Vagabond Cub	3f
 Vagabonderne på Bakkegården	3f
-The Vagabond King	2foď
+The Vagabond King	2foďƇ
 Vagabond Lady	3f
 Vagabond Loafers	3fĊ
-The Vagabond Lover	3f
+The Vagabond Lover	3fƇ
 Vagabond Luck	3f
 The Vagabond Prince	3f
 The Vagabond Queen	3fĊ
@@ -244,7 +245,7 @@ Vaga-lume|Firefly	2efpvĥ
 Våganavisa	3J
 Vagando no Meio do Nada|Flapping in the Middle of Nowhere	3fĄ
 Vagant	3J
-Vagante	3gj
+Vagante	3gjƉƊƌ
 O vagão de terceira classe|The Third-Class Carriage	3q
 Vagas de Fogo	3ę
 Vagas para Moças de Fino Trato	3bfā
@@ -265,9 +266,9 @@ Vagn Skærbæk	3p
 The Vagrant	3fāĊ
 Vagrant	3p
 Vagrant Bus	3fā
-Vagrant Hearts	3gjĠ
-Vagrant Hearts 2	3gj
-Vagrant Hearts Zero	3gjĠ
+Vagrant Hearts	3gjĠƊƌ
+Vagrant Hearts 2	3gjƊ
+Vagrant Hearts Zero	3gjĠƊƌ
 Vagrant Story	2gjĠ
 Vagrich and the Black Square	3fĄ
 Vagt Ved Havet	3f
@@ -307,13 +308,14 @@ Vaimaye Vellum	3fā
 Substitute Wife|Vaimoke	3fĎ
 Vaimonsa mies	3Sr
 Vai na Fé	3hr
+Vaina loca	3Ƃ
 Väinämöinen's Play	3q
 Vaincre à Olympie	3f
 Vaincre ou mourir	3fċ
 VainDream	3gj
 Vain Dream II	3gjĠ
 Vain elämää	3SrĔ
-Vainglory	2gją
+Vainglory	2gjąƊ
 Vain laulajapoikia	3fĊ
 The Vain Little Mouse	3l
 Vain neljä kertaa	3f
@@ -336,6 +338,7 @@ Vaira Maalai	3f
 Vairam: Fight for Justice	3fă
 Vaira Nenjam	3fĂ
 Vairas	3J
+Vai rebola	3ſ
 Vairumati	3q
 Vairumati tei oa	3q
 Vaisakham	3f
@@ -346,11 +349,13 @@ Vaisey, Sheriff of Nottingham	3p
 Vaishakada Dinagalu	3ā
 Vaishali ki Nagarvadhu	3l
 Vaishnavee	3Ą
+Vai Sonhando!	3ƍ
 Vai Ter Troco	3bfĊ
 Vaitheeswaran	3fă
 Vai Trabalhar, Vagabundo	3fĂĊ
 Vai Trabalhar, Vagabundo II|Go to Work, Vagabond II	3bfāĊ
 Vai, Vai Virgem Pela Segunda Vez|Go, Go, Second Time Virgin	3f
+Vai Vendo	3ſ
 Is It Easy to Be Young?|Vai viegli būt jaunam?	3fĀ
 Vajadziga soliste	3fĀĊ
 Vaja-Pshavela	3l
@@ -420,8 +425,8 @@ The Valdemar Legacy	3ftĄ
 Valdes Jul - Skovens Vogter	3Sr
 Valdez Is Coming	3fĂčď
 Valdi	3v
-Val d'Isère Skiing and Snowboarding	3gj
-Valdis Story: Abyssal City	3gj
+Val d'Isère Skiing and Snowboarding	3gjƋ
+Valdis Story: Abyssal City	3gjƊ
 Valdo Obruchev	3p
 Valdora	3jk
 Valdres	3J
@@ -429,7 +434,7 @@ Vale Abraão|Abraham's Valley	2fā
 Valea Mutã	3Sr
 Vale a Pena Ver de Novo	3hr
 O Vale das Abelhas|The Valley of the Bees	3f
-O Vale das Bonecas|Valley of the Dolls	2f
+O Vale das Bonecas|Valley of the Dolls	2fƇ
 Vale de Dedham|The Vale of Dedham|Dedham Vale	3q
 Vale de Gauja|The Gauja Valley	3q
 A Valediction: Forbidding Mourning	3l
@@ -456,6 +461,7 @@ Valene Ewing	3p
 Vale Night	3bf
 Valenka	3p
 Valente Quintero	3fĂ
+Valenti	3Žƀ
 Valentijn	3fă
 Valentín	2făĊ
 Valentina Allegra de Fontaine	3p
@@ -466,22 +472,23 @@ Valentina's Mother	3ă
 Valentina's Tango	3făđ
 Valentina… The Virgin Wife	3fĂĊ
 Valentina Vostok	3pĥ
-Valentine	1SflprtvăĄċ
+Valentine	1SflprtvăĄċơ
 Valentine and Orson	3l
 A Valentine Carol	3f
 Valentine d'Aubigny	3o
 Valentine de Milan	3o
 Valentine de Villefort	3p
+Valentine Fighter	3ƀ
 A Valentine for You	3fāă
 The Valentine Girl	3f
-Valentine Panic	3gj
+Valentine Panic	3gjƊ
 Valentine Park	3Sr
 Valentine Pontifex	3lĚ
 Valentine Rescuing Sylvia from Proteus	3q
 Valentine Road	3fĄ
 Valentine's Banksy	3q
 A Valentine's Date	3f
-Valentine's Day	1ScrĄĊ
+Valentine's Day	1ScrĄĊž
 Valentine's Night	2fĄ
 Valentine Wiggin	3p
 Valentinian Exposition	3l
@@ -490,7 +497,7 @@ Valentin Nebout	3p
 Valentino, Be Your Own Hero Or Villain	3fĊ
 Valentino, o Grande Sedutor	3f
 Valentino Returns	3Ā
-Valentino Rossi: The Game	3gjĜĞ
+Valentino Rossi: The Game	3gjĜĞƊƋ
 Valentino, the Argentine	3SrĖ
 Valentino: The Last Emperor	3fă
 Valentin the Good	3fĊ
@@ -543,7 +550,7 @@ Valerius	3l
 Valeriy	3v
 Valery Chkalov	2f
 O Vale Sangrento|Frontier Badmen	3f
-The Vale: Shadow of the Crown	3gjĜ
+The Vale: Shadow of the Crown	3gjĜƊƌ
 La Doublure|The Valet	2făĊ
 The Valet	3f
 Valet	3p
@@ -555,38 +562,39 @@ Valeurs Actuelles	3J
 The Valeyard	3p
 Val Falvey, TD	3Scr
 Valfångare	3f
-Valfaris	3gjĜ
+Valfaris	3gjĜƉƊ
 Valgaav	3e
 Valgaften|Election Night	3f
 Válgame Dios!	3SrĖ
 Val Garcia	3p
+Valged ööd	3ž
 Valge laev	3fĂ
-Valgrave: Immortal Plains	3gjĠ
+Valgrave: Immortal Plains	3gjĠƊ
 Valgus Koordis	2flď
-Valhalla	2fgjĄďđ
-Valhalla and the Fortress of Eve	3gj
-Valhalla and the Lord of Infinity	3gj
-Valhalla: Before the War	3gj
-Valhalla Hills	3gjąĜ
+Valhalla	2fgjĄďđƈƌ
+Valhalla and the Fortress of Eve	3gjƊƌ
+Valhalla and the Lord of Infinity	3gjƌ
+Valhalla: Before the War	3gjƌ
+Valhalla Hills	3gjąĜƊ
 Valhalla Knights	3gjĜĠ
 Valhalla Knights 2	3gjĜĠ
 Valhalla Knights 3	3gjĜĠ
-Valhalla Knights: Eldar Saga	3gjĠ
+Valhalla Knights: Eldar Saga	3gjĠƉ
 The Valhalla Murders	3Sr
 Valhalla Rising	2flăĄċě
 Valhallen	3e
 Valhallian the Black Iron	3M
-Valheim	2gjĜ
-Valiant	2f
-The Valiant	2flČ
+Valheim	2gjĜƉ
+The Valiant	2flČƇ
+Valiant	2fƈƜ
 Valiant: A Modern Tale of Faerie	3lę
 Valiant Beyond	3J
 The Valiant Girl White Rose	3f
 Valiant Hearts	3f
-Valiant Hearts: Coming Home	3gjąĜ
-Valiant Hearts: The Great War	2gjąĜ
+Valiant Hearts: Coming Home	3gjąĜƉƊƌ
+Valiant Hearts: The Great War	2gjąĜƉƊ
 The Valiant Hombre	3fč
-Valiant Is the Word for Carrie	3f
+Valiant Is the Word for Carrie	3fƇ
 Valiant Lady	3Sr
 O Alfaiate Valente|The Valiant Little Tailor	2l
 The Valiant Must Fall	3M
@@ -609,18 +617,18 @@ Choose Order|Vali kord	3fă
 Vali Lucifer	3e
 Valimai	3fċđ
 Valió la Pena	3SrĖ
-Valis|Valis: The Fantasm Soldier	2gjlĚġ
+Valis|Valis: The Fantasm Soldier	2gjlĚġƉƊƌ
 A valise do professor|Strange Weather in Tokyo	3l
-Valis II	3gjġ
-Valis III	3gjġ
-Valis IV	3gj
-Valis X	3gj
+Valis II	3gjġƉƊƌ
+Valis III	3gjġƉƊƌ
+Valis IV	3gjƌ
+Valis X	3gjƊ
 Valitut Palat	3J
 Valium	3p
 Valiyangadi	3Ą
 Valiyaperunnal	3fĄ
 Valiyavan	3fĄċ
-Valka Haddock	3ep
+Valka Haddock	3epƐ
 Valkana	3e
 Valkanizater	3āĊ
 Valka's Bewilderbeast	3ep
@@ -635,24 +643,24 @@ The White Reindeer|Valkoinen peura	3ftĄ
 Valkoisen neilikan velho	3đ
 Välkommen till Köping	3Sr
 Valkyr	3M
-Valkyria: Azure Revolution	3gjĜĠ
-Valkyria Chronicles	2gjĜĠ
-Valkyria Chronicles 4	2gjĜĠ
+Valkyria: Azure Revolution	3gjĜĠƊ
+Valkyria Chronicles	2gjĜĠƉƊ
+Valkyria Chronicles 4	2gjĜĠƉƊ
 Valkyria Chronicles II	3gjĜ
 Valkyria Chronicles III	3gjĜĠ
-Valkyrie	1epqvăČ
+Valkyrie	1epqvăČƆ
 Valkyrie 17	3gj
 Valkyrie Anatomia: The Origin	3gjąĠ
-Valkyrie Complex	3gj
+Valkyrie Complex	3gjƊ
 Valkyrie Crusade	3gją
-Valkyrie Drive: Bhikkhuni	3gj
+Valkyrie Drive: Bhikkhuni	3gjƊƌ
 Valkyrie Drive: Mermaid	3Sad
-Valkyrie Elysium	3gjĜĠ
+Valkyrie Elysium	3gjĜĠƊ
 Valkyrie Limited	3ă
 Valkyrien	3Sr
 Valkyrie Profile	3gjąĜ
 Valkyrie Profile 2: Silmeria	3gjĜĠ
-Valkyrie Profile: Covenant of the Plume	3gjĜĠ
+Valkyrie Profile: Covenant of the Plume	3gjĜĠƉ
 Valkyrie Profile: Lenneth	3gjąĜĠ
 Valla	3v
 Vallace, o L'eroe scozzese	3o
@@ -685,7 +693,7 @@ Valle Romita Polyptych	3q
 Valle salvaje	3NSr
 Valletta Living History	3fĄ
 The Valley	1SfgjrĂăĄĔ
-Valley	3gjĄ
+Valley	3gjĄƉƊ
 The Valley Below	3fĄ
 Quinta do vale|Valley Farm	3q
 The Valley Feud	3f
@@ -697,7 +705,7 @@ The Valley of Amazement	3l
 Valley of Angels	3ă
 Valley of Bones	3fĄ
 The Valley of Death	3fč
-The Valley of Decision	2fl
+The Valley of Decision	2flƇ
 The Valley of Doubt	3f
 Valley of Dreams	3l
 Valley of Eagles	3f
@@ -706,12 +714,12 @@ The Valley of Fear	2flďě
 Valley of Fire	3fč
 Valley of Flowers	3fă
 The Valley of Ghosts	2flě
-The Valley of Gwangi	2fstč
+The Valley of Gwangi	2fstčƇ
 The Valley of Hate	3f
 Valley of Hearts	3Sr
 The Valley of Hell	3fč
-Valley of Hunted Men	3fč
 The Valley of Hunted Men	3fč
+Valley of Hunted Men	3fč
 The Valley of Kashmir	3l
 The Valley of Les Puits-Noir	3q
 The Valley of Lost Hope	3f
@@ -726,8 +734,8 @@ Valley of Song	3f
 Valley of Stars	3Ą
 The Valley of Stone	3fā
 Valley Of Strength	3Ą
-Valley of Tears	3Sr
 The Valley of Tears	3fĄ
+Valley of Tears	3Sr
 Valley of the Boom	3Sr
 The Valley of the Creuse, Sunset	3q
 Valley of the Dancing Widows	3fĂĊ
@@ -736,10 +744,10 @@ Valley of the Dolls	3Sr
 Valley of the Dragons	3fsď
 Valley of the Fangs	3Ă
 Valley of the Four Winds	3jk
-The Valley of the Giants	3f
+The Valley of the Giants	3fƇ
 Valley of the Giants	3f
 Valley of the Gods	3fĄ
-Valley of the Kings	3fgj
+Valley of the Kings	3fgjƇ
 Valley of the Lawless	3fč
 Valley of the Loue	3q
 Valley of the Mammoths	3jk
@@ -757,8 +765,8 @@ Valley of the T-Rex	3f
 Valley of the Vikings	3jk
 Valley of the Wicked	3Ăċ
 The Valley of the Wind	3l
-Valley of the Wolves|Kurtlar Vadisi	2Sr
 The Valley of the Wolves	3l
+Valley of the Wolves|Kurtlar Vadisi	2Sr
 Valley of the Wolves: Ambush|Kurtlar Vadisi Pusu	2Sr
 Valley of the Wolves: Gladio	3făċ
 Valley of the Wolves: Homeland	3fĄċ
@@ -778,9 +786,9 @@ The Valleys	3SrĔ
 Valleys Between	3gją
 The Valley Train	3Ā
 Valley Uprising	3Ą
-The Valley-Westside War	3l
+The Valley-Westside War	3lƍ
 The Valley Where Time Stood Still	3ę
-A Valley Without Wind	3gj
+A Valley Without Wind	3gjƊƌ
 Valli	3fā
 Vallibria	3J
 Valliddari Vayasu Padahare	3f
@@ -811,8 +819,9 @@ Valor da Vida	3Sr
 The Valorgue Baker	3fĊ
 Valorie Vapor	3v
 Valori plastici	3J
-Valor Mortis	3gjĜ
+Valor Mortis	3gjĜƊ
 Válótársak	3Sr
+Valotte	3ƃ
 The Valour and the Horror	3Sr
 Való Világ	2SrĔ
 Valparaíso mi amor	3f
@@ -823,18 +832,18 @@ Val Pollard	3p
 Vals	3Ą
 A Valsa de Paris|La Valse de Paris	3f
 A Valsa do Champanhe|Champagne Waltz	3f
-A Valsa do Imperador|The Emperor Waltz	2f
+A Valsa do Imperador|The Emperor Waltz	2fƇ
 A Valsa do Pódio	3bfĄ
 A Valsa dos Adeuses|The Farewell Waltz	2l
 Valsa para Bruno Stein	3bf
-Vals im Bashir|Waltz with Bashir	2f
+Vals im Bashir|Waltz with Bashir	2fƈ
 Valsi mtatsmindaze	3f
 Valsis mūža garumā	3ā
 Vals Spel	3SrĔ
 Valstiečių laikraštis	3J
 Valstybė	3J
 Valter	3v
-Valthirian Arc: Hero School Story	3gjĠ
+Valthirian Arc: Hero School Story	3gjĠƉƊƌ
 Valtiel	3v
 Valtome	3v
 Valtor	3ep
@@ -857,27 +866,31 @@ Valya Harkonnen	3p
 Valzer	2fă
 Vamanapuram Bus Route	3fă
 Vamban	3Ā
-Vambrace: Cold Soul	3gjĜĠ
+Vambrace: Cold Soul	3gjĜĠƉƊƌ
 Vambu Sandai	3fă
 Vamik and Azra	3l
 Vamirio	3e
 Vamizi Cradle of Coral	3Ą
 Duty Free Marriage|Vámmentes házasság	3fĎ
 Vam-Mi	3p
+Vámonos	3Ƃ
+Vamos	3Ƃ
+Vamos a bailar	3Ƃ
+Vamos a la Discoteca	3ż
 Vamos al Cine	3Sr
 Vamos a matar, compañeros|Compañeros	2fĂĊč
-Vamos Aquecer o Sol	3l
+Vamos Aquecer o Sol	3lƍ
 Vamos a soñar por el amor	3fĂĊ
 Vamos Brincar com a Turma da Mônica	3Srĉ
 Vamos com Calma	3bf
-Vamos Dançar?|Shall We Dance	2fĎ
+Vamos Dançar?|Shall We Dance	2fĎƇ
 Vamos Juan	3Sr
 Vamos juntos	3SrĖ
 Vamos Lá!	3M
 Vamos por la parejita	3fĊ
 Vamos Ser Tiras|Let's Be Cops	2fĄĊċ
-Vamp	2JMfhrĀĊ
 The Vamp	2fuČ
+Vamp	2JMfhrĀĊ
 Vampariah	3Ą
 Vampeerz	3M
 Vampidol Tagiru	3M
@@ -887,22 +900,22 @@ Vampir	3Mf
 Vampir, 1906	3J
 The Vampira Show	3Sr
 Vampiras Lésbicas|Vampyros Lesbos	2ftĂ
-Vampirates: Dead Deep|Vampirates	3ę
+Vampirates: Dead Deep|Vampirates	3ęƍ
 Vampirates: Blood Captain	3l
 Vampirates: Demons of the Ocean	3l
 Vampirates: Tide of Terror	3l
 Vampir - Cuadecuc	3ftĂ
-Vampirdzhija Vjedogonia	3gj
-Amor e Dor|Vampire	2q
+Vampirdzhija Vjedogonia	3gjƊ
 The Vampire	1fltā
-Vampire Academy	2Slrę
+Amor e Dor|Vampire	2q
+Vampire Academy	2Slręƍ
 Academia de Vampiros: Irmãs de Sangue|Vampire Academy: Blood Sisters	2fĄċď
 The Vampire and the Ballerina	3ft
 Vampire Ang Daddy Ko	3Sr
 The Vampire Armand	3l
 Vampire Assassin	3ftăċđ
 Vampire at Midnight	3fĀ
-The Vampire Bat	3ft
+The Vampire Bat	3ftƇ
 Vampire Bats	3ft
 Vampire Blood Trilogy	3ę
 Vampire Blues	3fā
@@ -926,11 +939,11 @@ Vampire: Dark Influences	3jk
 Vampire: Darkstalkers Collection	3gjĜĝ
 Vampire Destiny Trilogy	3ę
 Vampire Detective	3Srĕ
-The Vampire Diaries	1gję
+The Vampire Diaries	1gjęƊƍ
 Dark Reunion|The Vampire Diaries: Dark Reunion	3lę
-The Awakening|The Vampire Diaries: The Awakening	1SflrtĀāăĊďđĒę
-The Fury|The Vampire Diaries: The Fury	1fgjlstĀĂĄĊďđęĞ
-The Struggle|The Vampire Diaries: The Struggle	2flďę
+The Awakening|The Vampire Diaries: The Awakening	1SflrtĀāăĊďđĒęƇ
+The Fury|The Vampire Diaries: The Fury	1fgjlstĀĂĄĊďđęĞƋ
+The Struggle|The Vampire Diaries: The Struggle	2flďęƇ
 Vampire Diary	3ftă
 The Vampire Dies in No Time	3M
 Vampire Dog	3fĄ
@@ -947,12 +960,12 @@ Vampire Girl vs. Frankenstein Girl	3ftă
 The Vampire Happening	3ftĂĊ
 Vampire Heaven	3Srĕ
 Vampire High	3Sr
-Vampire Holmes	3Sadgją
+Vampire Holmes	3Sadgjąƌ
 Vampire Hookers	3ftĂ
 Vampire Hunter 2: Darkstalkers' Revenge	3gjĜ
-Vampire Hunter D	2SadfgjlstĆęĜ
+Vampire Hunter D	2SadfgjlstĆęĜƈ
 Night Warriors: Darkstalkers' Revenge|Vampire Hunter: Darkstalkers' Revenge	3Sadfgj
-Vampire Hunter D: Bloodlust	2Sadft
+Vampire Hunter D: Bloodlust	2Sadftƈ
 Vampire Hunter D: Raiser of Gales	3ęĚ
 Vampire Hunter D: Undead Island	3ęĚ
 Vampire Idol	3Srĕ
@@ -981,30 +994,31 @@ The Vampire of Düsseldorf	3fđ
 Vampire of the Desert	3f
 A Vampire Out of Work	3f
 The Vampire Partner	3Ā
+Vampire Party	3Ɗ
 Vampire Patient	3p
 Vampire: Prelude	3gją
-The Vampire Prince	3lę
+The Vampire Prince	3lęƍ
 The Vampire Princess	3f
 Vampire Princess Miyu	3MSad
 Vampire Prosecutor	2Srĕ
 Vampire Punk	3p
-Vampire Rain	3gjĆĜ
+Vampire Rain	3gjĆĜƊ
 The Vampire Returns	3Sr
 Vampire Rites Trilogy	3ę
+The Vampires	3M
 Vampiros de John Carpenter|Vampires	2ftāċčďđ
 Vampires	2fltĀĄę
-The Vampires	3M
 Vampires Anonymous	3făĊ
 Vampiresas 1930	3f
-The Vampire's Assistant	3l
+The Vampire's Assistant	3lƍ
 Darkstalkers 3|Vampire Savior	3gjĜĝ
 Vampire Savior	3M
 Vampire Savior 2: The Lord of Vampire	3gjĜ
 The Vampire's Coffin	3ft
 Vampires Dawn: Deceit of Heretics	3gjĠ
-Vampires Dawn II: Ancient Blood	3gjĠ
-Vampires Dawn III: The Crimson Realm	3gjĠ
-Vampires Dawn: Reign of Blood	3gjĠ
+Vampires Dawn II: Ancient Blood	3gjĠƊ
+Vampires Dawn III: The Crimson Realm	3gjĠƊ
+Vampires Dawn: Reign of Blood	3gjĠƊ
 The Vampires: Dead Man's Escape	3f
 Vampire Season Monster Defense	3gją
 Vampire Secrets	3f
@@ -1013,7 +1027,7 @@ The Vampire's Ghost	3f
 Vampire #1	3p
 Vampire #2	3p
 The Vampires: Hypnotic Eyes	3f
-Vampires in Havana	3ft
+Vampires in Havana	3ftƈ
 As Irmãs Vampiras|Vampire Sisters	3fĄĊ
 As Irmãs Vampiras 2: O Amor Floresce|Vampire Sisters 2: Bats in the Belly	3fĄĊ
 Vampire's Kiss	2Ċ
@@ -1039,17 +1053,18 @@ The Vampire's Trail	3f
 Vampire Survivors	2gjĜĠ
 Vampires vs. the Bronx	3ft
 Vampires vs. Zombies	3ftăď
+Vampires Will Never Hurt You	3Ž
 The Vampire Tapestry	3lę
 Vampire: The Eternal Struggle	3jk
-Vampire: The Masquerade – Bloodhunt	3gjĜ
-Vampire: The Masquerade - Bloodlines	2gj
-Vampire: The Masquerade - Bloodlines 2	3gjĜĠ
-Vampire: The Masquerade – Night Road	3gj
-Vampire: The Masquerade – Out for Blood	3gj
-Vampire: The Masquerade – Redemption	3gjĠ
-Vampire: The Masquerade – Swansong	3gjĜĠ
-Darkstalkers: The Night Warriors|Vampire: The Night Warriors	3gjĜ
-Vampire Therapist	3gj
+Vampire: The Masquerade – Bloodhunt	3gjĜƊ
+Vampire: The Masquerade - Bloodlines	2gjƊ
+Vampire: The Masquerade - Bloodlines 2	3gjĜĠƊ
+Vampire: The Masquerade – Night Road	3gjƊ
+Vampire: The Masquerade – Out for Blood	3gjƊ
+Vampire: The Masquerade – Redemption	3gjĠƊ
+Vampire: The Masquerade – Swansong	3gjĜĠƉƊƌ
+Darkstalkers: The Night Warriors|Vampire: The Night Warriors	3gjĜƊ
+Vampire Therapist	3gjƊ
 Vampire Village	3gj
 Vampire Vixens	3fă
 Vampire Vs. Vampire	3fĀĊċ
@@ -1074,13 +1089,13 @@ Vamps	3fĄĊ
 Vampster	3J
 Vamp U	3fĄĊ
 Vampus	3J
-Vampyr	2fgjltďĜĠ
+Vampyr	2fgjltďĜĠƉƊ
 The Vampyr: A Soap Opera	3o
 Vampyre	3jk
 Vampyre Nation	3Ą
 Vampyres	3ftĂ
-A Vampyre Story	3gj
-A Vampyre Story: Year One	3gj
+A Vampyre Story	3gjƊƌ
+A Vampyre Story: Year One	3gjƊƌ
 Vamsam	3fĄ
 Vamsanikokkadu	3fā
 Vamsa Vilakku	3fĀ
@@ -1116,12 +1131,12 @@ Vanamala	3f
 Vanambadi	3Sfr
 Old Man and the Moose|Vanamees ja põder	3ă
 Vana mees tahab koju	3ā
-Old Man Cartoon Movie|Vanamehe film	3f
+Old Man Cartoon Movie|Vanamehe film	3fƈ
 Vanamehe multikas	3Sr
 Vana Mohini	3f
 Vanangaan	3f
 Vanangamudi	3fĄ
-Vanapagan sulast kauplemas	3f
+Vanapagan sulast kauplemas	3fƈ
 Vana Parva	2l
 Vanaprastham	3fā
 Vanaraja Karzan	3fċ
@@ -1135,15 +1150,15 @@ Vanbračna putovanja	3fĀĊ
 Van Buren	3gj
 Vance Duke	3p
 Vanchana	3f
-Vancouver 2010	3gjąĜ
+Vancouver 2010	3gjąĜƊƋ
 The Vancouver Asahi	3fĄ
 Vancouver Sun	2J
 Van Cuyp tot Dou	3q
 Vanda	3o
 Vandae Maatharam	3fĄ
 Vandal	3fĄ
-Vandal Hearts	3gjĜĠ
-Vandal Hearts: Flames of Judgment	3gjĠ
+Vandal Hearts	3gjĜĠƊ
+Vandal Hearts: Flames of Judgment	3gjĠƊ
 Vandal Hearts II	3gjĜĠ
 Vandal Savage	2epĥ
 Vandals of the Void	3lĚ
@@ -1157,6 +1172,7 @@ Vande Mataram	1flĀ
 Vande Matharam	3ċ
 Van den vos Reynaerde	3l
 Vanden Winter ende vanden Somer	3l
+Van de oude dame en de muis	3ƍ
 Vander	3v
 Vander Decken IX	3e
 Vanderley Mathias	3p
@@ -1171,7 +1187,7 @@ Vandhale Magarasi	3fĂ
 Vandi	3fĄċ
 Vandichakkaram	3f
 Vandicholai Chinraasu	3fāċ
-Van Diemen's Land	3ftă
+Van Diemen's Land	3ftăƃ
 Vandikkaran Magan	3fĂ
 Vandikkari	3Ă
 Vandiny trampoty	3fĊ
@@ -1186,10 +1202,10 @@ Vändtia	3jk
 Vandyke	3gj
 Van Dyke and Company	3Sr
 The Van Dyke Show	3Scr
-Vane	2gjvĜ
+Vane	2gjvĜƊƌ
 Vanechka	3fă
 Vaneé	3p
-Vanellope von Schweetz	3e
+Vanellope von Schweetz	3eƏ
 As Irmãs Vane|The Vane Sisters	3l
 Vanessa A.	3v
 Vanessa Abrams	3p
@@ -1197,7 +1213,7 @@ Vanessa Aldiss	3e
 Vanessa Baxter	3p
 Vanessa Bloome	3ep
 Vanessa Damphousse	3p
-Vanessa Doofenshmirtz	3ep
+Vanessa Doofenshmirtz	3epƔ
 Vanessa Enoteca	3e
 Vanessa Fisk	3ep
 Vanessa Gold	3p
@@ -1221,7 +1237,7 @@ Vangelo secondo Maria	3fď
 Van Gelt Family's butler	3ep
 Van Gelt Family's housemaid	3ep
 Van geluk gesproken|Count Your Blessings	3fĀ
-Vangers	3gjąĞĠ
+Vangers	3gjąĞĠƊƋƌ
 Van Gewest Tot Gewest	3Sr
 Vanglaini	3J
 Van God los	3Sr
@@ -1231,16 +1247,16 @@ Van Gogh: Darkness Into Light	3f
 Van Gogh In Love	3f
 Van Goghs	3fĄ
 A Cadeira de Van Gogh com Cachimbo|Van Gogh's Chair	2q
-Vanguard	1JSfgjlrċĚġ
 The Vanguard	3fă
+Vanguard	1JSfgjlrċĚġ
 Vanguard Bandits	3gjĜĠ
 Vanguardia Liberal	3J
 Vanguard II	3gj
 The Vanguard of Venus	3Ě
-Vanguard Princess	3gjĝ
-Vanguard: Saga of Heroes	3gj
+Vanguard Princess	3gjĝƊ
+Vanguard: Saga of Heroes	3gjƊ
 Vang vir my ’n droom	3Ă
-Van Helsing	1SgjrăċđĜğ
+Van Helsing	1SgjrăċđĜğƉƊ
 Van Helsing: The London Assignment	3ft
 Vanhempi veli	3Sr
 Vani	3ef
@@ -1253,8 +1269,10 @@ Vanilla Essence	3M
 Vanilla Fiction	3M
 Vanilla H	3ev
 The Vanilla Ice Project	3SrĔ
+Vanilla Salt	3Ƅ
 Vanilla Sky	1să
 Vanilla the Rabbit	3ev
+Vanilla Twilight	3ž
 Vanille	3Ċ
 Vanille Fraise	3fĀĊ
 Vanina	3f
@@ -1282,11 +1300,11 @@ Vanished Planet	3jk
 The Vanished President	3fĊ
 A Vanished World	3f
 Vanisher	3p
-The Vanishing	2gjĄďđ
 Spoorloos|The Vanishing	2Slrďđ
+The Vanishing	2gjĄďđ
 Vanishing	3fďđ
-Vanishing Act	3fĀ
 The Vanishing Act	3fĄ
+Vanishing Act	3fĀ
 The Vanishing Act of Esme Lennox	3l
 Vanishing Acts	3l
 The Vanishing American	2fč
@@ -1303,7 +1321,7 @@ The Vanishing Legion	3f
 The Vanishing Man	3ā
 Vanishing Men	3f
 Vanishing Millions	3f
-The Vanishing of Ethan Carter	2gjĜ
+The Vanishing of Ethan Carter	2gjĜƉƊ
 The Vanishing of Pato	3fĄ
 The Vanishing of Sidney Hall	2fĄ
 The Vanishing of S.S. Willie	3f
@@ -1312,14 +1330,14 @@ Vanishing on 7th Street	2ftĄ
 The Vanishing Outpost	3fč
 The Vanishing Pioneer	3fč
 Vanishing Planet	3Ą
-Vanishing Point	1fgjāĂĄċđĜĞ
 The Vanishing Point	3făđ
 Ponto de Fuga|Vanishing Point	3Ā
-The Vanishing Prairie	3f
+Vanishing Point	1fgjāĂĄċđĜĞƋ
+The Vanishing Prairie	3fƇ
 The Vanishing Private	3fs
 The Vanishing Rider	3fč
 The Vanishing Riders	3fč
-The Vanishing Shadow	3fs
+The Vanishing Shadow	3fsƇ
 The Vanishing Soldier	3f
 Vanishing Son	3Sr
 The Vanishing Spring Light	3Ą
@@ -1343,20 +1361,21 @@ Vanities	3Sr
 Vanities, A New Musical	3u
 Vanity	1fqĄĊ
 Vanity Dies Hard	3l
-Vanity Fair	1SflrăĎď
+Vanity Fair	1SflrăĎďƇ
 Vanity Fair Confidential	3Sr
-Vanity Fair : The Pursuit	3gjĠ
+Vanity Fair : The Pursuit	3gjĠƊ
 The Vanity Girl	3l
 Vanity Lair	3SrĔ
 Vanity League	3M
 The Vanity of Human Wishes	3l
 The Vanity Pool	3f
 The Vanity Serum	3făđ
+Vanity Smurf	3Ɵ
 Vanity's Price	3f
 Vanity Street	3f
-Vaniusha and The Giant	3f
-Vaniusha and The Space Pirate	3f
-Vaniusha The Newcomer	3f
+Vaniusha and The Giant	3fƈ
+Vaniusha and The Space Pirate	3fƈ
+Vaniusha The Newcomer	3fƈ
 Vanjagan	3făđ
 Vanjagar Ulagam	3fĄ
 Vanjam	3f
@@ -1395,14 +1414,14 @@ Vánocní príbeh	3fĈĊ
 Van Oekel's Discohoek	3Sr
 The van Paemel Family	3fĀ
 Van Pires	3Sr
-Vanquish	2fgjċđĜğ
+Vanquish	2fgjċđĜğƊ
 The Vanquished	3fč
 Vanquished	3f
 Vansh	3fāċ
 Vanshaj	3Sr
 Van Speijk	3SrĒ
 Vantage	3v
-Vantage Master	3gjĠ
+Vantage Master	3gjĠƊ
 Vantage Point	2ăċđ
 Vantha Rajavathaan Varuven	3fĄ
 Van Troff's Cylinder	3lĚ
@@ -1413,7 +1432,7 @@ Van Van - Empezó la fiesta!	3ă
 Van Wayne	3pĥ
 Van Wilder: Freshman Year	3făĊ
 Van Wilder: The Rise of Taj	3fă
-Vanya and Crocodile	3f
+Vanya and Crocodile	3fƈ
 Vanya and Sonia and Masha and Spike	3l
 Vanya Hargreeves	3p
 Vanyam	3Ą
@@ -1432,9 +1451,9 @@ Vape Wave	3fĄ
 Vápnfirðinga saga	3l
 Os Vapores da Noite	3q
 Vaporetto 13	3ě
-Vapors	3f
+Vapors	3fƁ
 Vapor Trail: Hyper Offence Formation	3gj
-Vaporum	3gjĜĠ
+Vaporum	3gjĜĠƉƊ
 Vaqaye'e Ettefaqiye	3J
 Vaqif	3o
 Vaquero	3fĄ
@@ -1481,7 +1500,7 @@ Varavu Nalla Uravu	3fĀā
 Varaždin Epistle	3l
 Vardaan	3fĂ
 Varda by Agnès	3fĄ
-Vardan	3gj
+Vardan	3gjƌ
 Vardananq	3l
 Vardar	3J
 Vardar, 1929 - 1930	3J
@@ -1520,10 +1539,10 @@ Varg Veum – I mørket er alle ulver grå	3fĄďđ
 Varg Veum – Sleeping Beauty	3făďđ
 Varg Veum – The Consorts of Death	3Ąď
 Varg Veum: Woman in the Fridge	3făďđ
-The Shadow|Vari	1JSfgjlqrĄċġ
+The Shadow|Vari	1JSfgjlqrĄċġƉƊ
 Varia	3p
 Variable Assembly Language	3P
-Variable Barricade	3gjĜ
+Variable Barricade	3gjĜƉ
 Variable Geo	3Sadf
 The Variable Man	3l
 The Variable Man and Other Stories	3lĚ
@@ -1556,7 +1575,7 @@ Varieties on Parade	3f
 Variety	1fĀĂ
 Variety 7	3Sr
 Variety: Actors on Actors	3Sr
-Variety Girl	3f
+Variety Girl	3fƇ
 Variety Hour	3f
 Variety Is the Spice of Life	3f
 Variety Jubilee	3f
@@ -1573,7 +1592,7 @@ Variola vera	3fĀ
 The Varioni Brothers	3l
 Vários Círculos|Several Circles	3q
 The Various	3ę
-Various Daylife	3gjąĜĠ
+Various Daylife	3gjąĜĠƉƊ
 Various Flowers	3f
 The Various Haunts of Men	3l
 Various Positions	3ă
@@ -1627,8 +1646,8 @@ Varsham	2făĄċ
 Varshangal Poyathariyathe	3Ā
 Varshava'21	3SrĒ
 Varshita!	3Sr
-Varsity	3f
 The Varsity	3J
+Varsity	3f
 Varsity Blood	3ftĄ
 Varsity Blues	2fā
 Varsity Dance Boy #1	3p
@@ -1733,7 +1752,7 @@ Vase with Zinnias and Geraniums	3q
 VasFMC	3gj
 Vash	2fptđ
 Vasha	3fă
-Vashe zdorove!	3f
+Vashe zdorove!	3fƈ
 Vash Level 2	3f
 Vash the Stampede	3e
 Vashti	3q
@@ -1755,7 +1774,7 @@ Vasiliy Stalin	3f
 Vasil Nikolov	3p
 Vasily Alibabaevich	3p
 Vasily Karpov	3p
-Vasilyok	3f
+Vasilyok	3fƈ
 Vasily Petrovych Goloborodko	3p
 Vasily Sarikakis	3p
 Vasily Shibanov	3l
@@ -1793,7 +1812,7 @@ Västernorrlands Allehanda	3J
 Mais vasto que impérios e mais lento|Vaster Than Empires and More Slow	3lĚ
 Västerviks-Tidningen	3J
 The Vaster Wilds	3l
-The Vast Fields of Ordinary	3l
+The Vast Fields of Ordinary	3lƍ
 Vasthuhara	3fā
 Västkustens hjältar	3f
 The Vast of Night	2fĄđ
@@ -1821,7 +1840,7 @@ Vatan newspaper	3J
 Vatan ve Namık Kemal	3f
 Vatanym Tatarstan	3J
 Vatathukkul Chadhuram	3fĂ
-Vatazhok	3f
+Vatazhok	3fƈ
 Vate	3J
 Vatel	2fă
 Vaterland	3q
@@ -1851,13 +1870,15 @@ Vaticinia de summis pontificibus	3l
 Vaticinium Lehninense	3l
 Vatista	3v
 Saga Vatnsdœla|Vatnsdæla saga	3l
+Vato	3Ž
 Vatre ivanjske	3Sr
 Vatsalyam	3fā
 Vattam	3ċ
 Vattaram	3fă
 Vatten	3Ą
+Vattene amore	3Ɓ
 Vatthikuchi	3fĄ
-Vattroller X	3gjĠ
+Vattroller X	3gjĠƉ
 Vaucluse Matin	3J
 Vaucochard et fils Ier	3o
 Vaudhey Mee	3Sr
@@ -1867,7 +1888,7 @@ Vaugand	3Sr
 Vaughan Williams: A Symphonic Portrait	3Ā
 Vaughn	3e
 Vauhdin Maailma	3jk
-Way Down|The Vault	2fđ
+Way Down|The Vault	2fđŻƃ
 The Vault	1SflrtăĄđě
 Vault	3fĄ
 Vault Boy	3v
@@ -1883,6 +1904,8 @@ The Vaults of Yoh-Vombis	3l
 Vauraddeancho Ixtt	3J
 Vaurien	3fĄ
 Vautrin the Thief	3fď
+A Vava Inouva	3Ż
+Va Va Voom	3ž
 Vavien	3fă
 Va, vis et deviens|Live and Become	2fă
 Va voir maman, papa travaille	3fĂĊ
@@ -1893,7 +1916,7 @@ Vaxine	3gj
 VAX Macro	3P
 Vaxxed	3fĄ
 Vaxxed II: The People's Truth	3fĄ
-Vay	3gjąĠġ
+Vay	3gjąĠġƊƌ
 Vaya	3fĄ
 Vaya con Dios	3făĊ
 Vayal	3fĀ

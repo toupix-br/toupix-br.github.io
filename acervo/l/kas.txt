@@ -10,8 +10,8 @@ Kasaga Dake	3m
 Kasagala Museum|Kasagala	3Bu
 Mount Kasagata|Kasagata	3m
 Rio Cassal|Kasagh River|Cassal|Kasagh	2r
-Japanese cruiser Kasagi|Kasagi	3N
 Japanese aircraft carrier Kasagi|Kasagi	3N
+Japanese cruiser Kasagi|Kasagi	3N
 Mount Kasagi|Kasagi	3m
 Kasagiyama	3m
 Rio Cassai|Kasai River|Cassai|Kasai	1r
@@ -106,9 +106,9 @@ Kashihara-shi	3acń
 Japanese cruiser Kashii|Kashii	3N
 Kashii Kamome Bridge|Kashii Kamome	3Bo
 Kashiko Island|Kashiko	3i
-Estádio Kashima|Kashima Soccer Stadium|Kashima|Kashima Soccer	2E
-Japanese cruiser Kashima|Kashima	3N
 Kashima|Japanese battleship Kashima	2Naciń
+Japanese cruiser Kashima|Kashima	3N
+Estádio Kashima|Kashima Soccer Stadium|Kashima|Kashima Soccer	2E
 Kashima Bridge|Kashima	3o
 Kashima Maru	3N
 Kashima-shi	3acń
@@ -197,8 +197,8 @@ Kaskakulan Ostrov	3i
 Kaskanyogan	3r
 Kaskarspitze	3m
 Kaskasatjåkka	3m
-Kaskaskia River|Kaskaskia	2r
 USS Kaskaskia|Kaskaskia	3N
+Kaskaskia River|Kaskaskia	2r
 Kaskawulsh River|Kaskawulsh	3r
 Kaskawulsh Mountain|Kaskawulsh	3m
 Kaskelen	3r
@@ -215,6 +215,7 @@ Kasmarka	3r
 Kasımbey Bridge|Kasımbey	3o
 Lago Kasmere|Kasmere Lake|Kasmere	3L
 Kasımlar	3acƃ
+Kasımpaşa Spor Kulübü|Kasımpaşa S.K.	2ǁ
 Lake Käsmu|Käsmu	3L
 Käsmu Maritime Museum|Käsmu Maritime	3u
 Käsnäsenjärvi	3L
@@ -285,7 +286,7 @@ Kastamonu Clock Tower	3T
 Kastamonu Ethnography Museum|Kastamonu Ethnography	3Bu
 Kastamonu Gazi Stadium|Kastamonu Gazi	3E
 Kastamonu Governor's Office	3Bu
-Kastamonuspor	3t
+Kastamonuspor	3tǁ
 Kastamonuspor 1966	3t
 Kastanaeva	3m
 Kastaniés	3ceĵ

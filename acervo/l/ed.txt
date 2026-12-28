@@ -30,8 +30,8 @@ Mount Eddy|Eddy	3m
 Eddy Island|Eddy	3i
 Eddy Merckx	3M
 Eddystone	2NcinƇƯ
-Eddystone Rocks	3i
 Rochedos Eddystone|Eddystone Rocks	3m
+Eddystone Rocks	3i
 Eddyville	3cnƇƙƞ
 Ede	2cefr
 Edéa	3cf
@@ -92,7 +92,7 @@ Eden Valley Railway	3u
 Eden Water	3r
 Eder	2r
 Edera Sport Club	3Ă
-FC Ederbergland|Ederbergland	3Ot
+FC Ederbergland|Ederbergland	3Otǀ
 Ederbes	3r
 Ederheim	3ceĤ
 Eder-Kopf	3m
@@ -141,8 +141,8 @@ Edge Hill University|Edge Hill	3U
 Edgehill Mountain|Edgehill	3m
 Edge Hill	3cċ
 Edgeley Park	2E
-Edgell Island|Edgell	3i
 Monte Edgell|Mount Edgell|Edgell	3m
+Edgell Island|Edgell	3i
 Edgemar	3u
 Edgemere	3cnƇơƫ
 Edgemere Street Bridge|Edgemere Street	3o
@@ -245,7 +245,7 @@ Edin's Hall Broch	3BT
 Edion Peace Wing Hiroshima	3E
 Edirne Museum|Edirne	3Bu
 Edirne 25 Kasım Stadium|Edirne 25 Kasım	3E
-Edirnespor	3t
+Edirnespor	3tǁ
 Edis	3M
 Edise Castle|Edise	3Bk
 Edisford Bridge|Edisford	3o
@@ -347,6 +347,7 @@ Edøy Church|Edøy	3Bg
 Edøya	3i
 Mount Edred|Edred	3m
 Edremit	3acƃ
+Edremit Belediyespor	3ǁ
 Castelo Edrington|Edrington	3Bk
 EDRO III	3N
 Edrom Church|Edrom	3g
@@ -359,7 +360,7 @@ Edsbyns IF FF	3Ot
 Ed's Easy Diner	3M
 Edsel	2M
 Edsholms Castle|Edsholms	3k
-ÉDS Montluçon	3Ot
+ÉDS Montluçon	3Otǀ
 USS Edson|Edson	3BNu
 Edson River|Edson	3r
 Edson	3cnĖ

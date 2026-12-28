@@ -8,10 +8,10 @@ Rochedos Opaka|Opaka Rocks	3i
 Opak Besar Island|Pulau Opak Besar|Opak Besar	3i
 Opak Besar Timur Island|Opak Besar Timur	3i
 Opak Kecil Island|Pulau Opak Kecil|Opak Kecil	3i
+USS Opal|Opal	3N
 Opal Peak|Opal	3m
 HMS Opal|Opal	3N
 Ópal	3N
-USS Opal|Opal	3N
 O Palácio Donnersmarck em Nakło Śląskie|Palace of Donnersmarck family in Nakło Śląskie	3Bk
 Opalchenie Peak|Opalchenie	3m
 Opal Cone	3m
@@ -65,7 +65,7 @@ Opelbrücke	3o
 Opelika	3cnƇ
 Opel-Museum Herne	3u
 Opelousas	3cnƇ
-SC Opel Rüsselsheim|Opel Rüsselsheim	3Ot
+SC Opel Rüsselsheim|Opel Rüsselsheim	3Otǀ
 Lac Opémisca|Opémisca	3L
 The Open University|The Open	2U
 Open-air Ethnographic Museum|Open-air Ethnographic	3Bu
@@ -135,8 +135,8 @@ Opera di San Giovanni	3Bk
 Operafjellet	3m
 Ópera Margrave|Margravial Opera House	2Bu
 Operário Atlético Clube	3bt
-Operário Esporte Clube	3bt
-Operário Ferroviário Esporte Clube	2bt
+Operário Esporte Clube	3btǂ
+Operário Ferroviário Esporte Clube	2btǃ
 Operário Futebol Clube	2bt
 Operário Futebol Clube Ltda.|Operário Futebol Clube	3bt
 Opera Tower	3ABT
@@ -253,8 +253,8 @@ Oppkuven Peak|Oppkuven	3m
 Oppmannasjön	3L
 Oppo Find X2	3M
 Opponitz	3ceĊ
-HMS Opportune|Opportune	3N
 USS Opportune|Opportune	3N
+HMS Opportune|Opportune	3N
 Oppsal Church|Oppsal	3Bg
 Oppsalfjellet	3m
 Oppsjøen	3L

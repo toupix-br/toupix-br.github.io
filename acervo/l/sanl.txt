@@ -34,22 +34,22 @@ San Lesmes	3N
 San Leucio del Sannio-Cavuoti	3ceł
 Sanli Bridge|Sanli	3o
 San Liberale	3ceł
-San Liberatore	3g
 Monte San Liberatore|San Liberatore	3m
+San Liberatore	3g
 Sanlibo	3acŪ
 San Liborio	3Bg
-San Lino Church|San Lino	3Bg
 Igreja de São Lino|San Lino|São Lino	3g
+San Lino Church|San Lino	3Bg
 San Lio	3Bg
 San Llorente	3ceī
 San Lodovico	3g
 San Lorentzo church, Ondategi	3g
 San Lorenzello	3ceł
 Monte San Lorenzo|San Lorenzo	2m
-San Lorenzo Island|San Lorenzo	3i
-Igreja de San Lorenzo|San Lorenzo, Venice|San Lorenzo	3Bg
-Mount San Lorenzo|San Lorenzo	3m
 Ponte San Lorenzo|San Lorenzo	3Bo
+Igreja de San Lorenzo|San Lorenzo, Venice|San Lorenzo	3Bg
+San Lorenzo Island|San Lorenzo	3i
+Mount San Lorenzo|San Lorenzo	3m
 San Lorenzo River|San Lorenzo	3r
 San Lorenzo	1aegnğĶŜŢŨũŪƇƓ
 San Lorenzo Church|San Lorenzo	3g
@@ -204,8 +204,8 @@ San Luqueño	3cnŜ
 Şanlıurfa 11 Nisan Stadium|Şanlıurfa 11 Nisan	3E
 Şanlıurfa Archaeological Museum|Şanlıurfa Archaeological	3Bu
 Museu de Arqueologia e Mosaicos de Şanlıurfa|Şanlıurfa Archaeology and Mosaic Museum|Arqueologia e Mosaicos de Şanlıurfa|Şanlıurfa Archaeology and Mosaic	3Bu
-Şanlıurfa Belediyespor	3t
-Şanlıurfaspor	2t
+Şanlıurfa Belediyespor	3tǁ
+Şanlıurfaspor	2tǁ
 Şanlıurfa Watch Tower	3T
 Sanluri	3ceł
 San Lussorio	3Bgu

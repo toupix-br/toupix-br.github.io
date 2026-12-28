@@ -23,7 +23,7 @@ Praça da Catedral, Milão|Domplatz, Mailand	3q
 A Praça de São Marcos em Veneza|The Piazza San Marco in Venice	3q
 Praça em Argenteuil|Square in Argenteuil	3q
 A Praça É Nossa	3Shr
-Praça Mii StreetPass|StreetPass Mii Plaza	3gjĠ
+Praça Mii StreetPass|StreetPass Mii Plaza	3gjĠƉ
 Praça Paris	3fĄ
 Praça Potsdam, Berlim|Potsdamer Platz	3q
 Praça Saens Peña	3bfă
@@ -80,7 +80,7 @@ Pradeshika Varthakal	3fĀ
 Pradhama Drishtiya Kuttakkar	3f
 Pradhan	3f
 Pradhanmantri	3Sr
-The P'Radikus Conflict	3gjġ
+The P'Radikus Conflict	3gjġƉ
 O Prado Bower|The Bower Meadow	3q
 O prado de Bezhin|Bezhin Meadow	2f
 Prado Florido|Blossoming Meadow	3q
@@ -96,10 +96,12 @@ Præsidenten	3f
 Præsten fra helvede	3Sr
 Præsten i Vejlby	2fď
 Praetorian	3l
-Praetorians	2gj
+Praetorians	2gjƊ
 Praetorius	3fĊď
-Praey for the Gods	3gjĜ
-Pra frente, Brasil	3fĀ
+Praey for the Gods	3gjĜƊƌ
+Pra Falar de Você	3ſ
+Pra Frente	3ſ
+Pra frente, Brasil	3fĀŻ
 P'rá frente Exército de Deus|The Emperor's Naked Army Marches On	3fĀ
 Praga nascente da Libussa e Primislao	3o
 Pragativadi	3J
@@ -108,7 +110,7 @@ Prager Oberpostamts-Zeitung	3J
 Prager Presse	3J
 Prager Tagblatt	3J
 Prager Zeitung	3J
-Pragmata	2gjĜ
+Pragmata	2gjĜƉƊƌ
 Pragmateia	3l
 The Pragmatic Entente	3l
 Prague	2fāăĄ
@@ -209,6 +211,7 @@ Praloigi Meiriraktagi	3l
 Pramani	3Ą
 Prameelarjuneeyam	3f
 Only Beautiful Things to Look At|Pramen	3f
+Pra Me Refazer	3ſ
 Prameya	3J
 Pramface	3Scr
 Pranaam	3fĄċ
@@ -242,8 +245,8 @@ Prání k narozeninám	3fĊ
 Přání k narozeninám: Křtiny	3Ċ
 Pran Jaye Par Shaan Na Jaye	3fă
 Pran Jaye Par Vachan Na Jaye	3fĂ
-Prank	2ftăĄĊ
 A Prank	3l
+Prank	2ftăĄĊ
 Prank Academy	3Sr
 Prank Encounters	3NSr
 Prankenstein	3Sr
@@ -255,12 +258,12 @@ Pranks	3f
 Pranks of Love	3q
 Prankstar	3Ą
 PrankStars	3SrĔ
-The Prankster	3f
 Galhofeiro|Prankster	3epĥ
+The Prankster	3f
 Prankster of Girl's High School	3Ă
 The Pranksters	3l
-Pranksterz: Off Your Boss	3gj
-Prank TV	3gj
+Pranksterz: Off Your Boss	3gjƊƌ
+Prank TV	3gjƊƌ
 Pran of Albania	3l
 Pransakha Vivekananda	3l
 Prantik	3Jl
@@ -362,6 +365,7 @@ Praveen Jayaramaraju	3p
 Pravegeya	3fĄ
 Právník	3J
 Právo	3J
+Pra Você	3ſ
 Pra Você Gostar de Mim|andres vidal garcia monge	3bf
 Právo lidu	3J
 Právo na minulosť	3fĀČ
@@ -372,7 +376,7 @@ Pravo stanje stvari	3f
 Pravosudiye Mitropolichye	3l
 Prawaas	3f
 Prawattisat Kotmai Thai	3l
-Prawf Clwyd	3gj
+Prawf Clwyd	3gjƊ
 Prawo i pięść	3fď
 The Praxis	3Ě
 Praxis Bülowbogen	3Sr
@@ -380,13 +384,13 @@ Praxis Dr. Hasenbein	3fāĊ
 Praxis Gemeindepädagogik	3J
 Praxis mit Meerblick	3Sr
 Praxitèle	3o
-Pray	3ftă
+Pray	2ftăžƁƄ
 Prayanam	2fĂă
 Prayashchit	3fĂ
 Pray Away	3f
 La prière|The Prayer	2fĄ
-The Prayer	3l
-Prayer	3l
+The Prayer	3lż
+Prayer	3lŽ
 Prayer beads	3ftă
 Prayer before birth	3l
 A Prayer Before Dawn	2fĄ
@@ -406,6 +410,7 @@ Prayer of a Girl	3Ă
 Prece de Manassés|Prayer of Manasseh	2l
 Prayer of Nabonidus|4QPrNab	3l
 Prayer of Solomon	3l
+Prayer of the Refugee	3Ž
 Prayer of the Rollerboys	3fsāċ
 Prayer on a terrace in Bou-Saada	3q
 Prayer On The Cross	3ă
@@ -420,11 +425,15 @@ Prayer to Isis	3q
 Pray for Death	3fĀ
 Pray for Diamonds	3Ą
 Pray for Japan	3fĄ
+Pray for Me	3žƁ
 Pray for Morning	3ă
 Pray for Rain	3Ą
+Pray for Spanish Eyes	3ŷ
 Pray for Us	3f
 Prayikkara Pappan	3ā
+Praying	3ž
 Praying for Armageddon	3f
+Praying for Time	3ż
 Praying Heros	3ă
 Praying Mantis	3f
 The Praying Mantises	3lě
@@ -437,8 +446,10 @@ Pray & Prey	3Sr
 Pray Speak What Has Happened	3Srĕ
 Pray Tell	3p
 Reze Para o Diabo Voltar Ao Inferno|Pray the Devil Back to Hell	3fă
+Pray to God	3ž
 Pray TV	3fĀ
 Pray Until Something Happens	3fă
+Pray You Catch Me	3Ť
 Praza Pública|praza.gal	3J
 Prázdniny	3Sr
 Prázdniny pro psa	3fĊ

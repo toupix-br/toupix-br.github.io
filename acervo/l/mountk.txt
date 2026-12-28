@@ -54,8 +54,8 @@ Mount Kanyudo|Kanyudo	3m
 Monte Kapalatmada|Mount Kapalatmada|Kapalatmada	3m
 Mount Kapaz|Kapaz	2m
 Mount Kaplan|Kaplan	2m
-Mount Kaputar National Park|Kaputar National Park|Mount Kaputar	3BP
 Mount Kaputar|Kaputar	3m
+Mount Kaputar National Park|Kaputar National Park|Mount Kaputar	3BP
 Monte Kapudzhukh|Mount Kaputjugh|Kapudzhukh|Kaputjugh	2m
 Mount Karacak|Karacak	3m
 Mount Karadağ|Karadağ	3m
@@ -83,8 +83,8 @@ Mount Kasumizawa|Kasumizawa	3m
 Mount Kataishi|Kataishi	3m
 Mount Katamuki|Katamuki	3m
 Mount Kathleen|Kathleen	3m
-Mount Katmai|Katmai	2mv
 USS Mount Katmai|Mount Katmai	3N
+Mount Katmai|Katmai	2mv
 Mount Katsu|Katsu	3m
 Mount Katsufrakis|Katsufrakis	3m
 Mount Katsuma|Katsuma	3m

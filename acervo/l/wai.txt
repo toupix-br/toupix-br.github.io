@@ -9,8 +9,8 @@ Waiariki River|Waiariki	3r
 Waiaruhe River|Waiaruhe	3r
 Waiatiu Falls|Waiatiu	3C
 Waiatoto River|Waiatoto	3r
-Waiau River|Waiau	2r
 Lake Waiau|Waiau	3L
+Waiau River|Waiau	2r
 Waiau Falls|Waiau	3C
 Waiaua River|Waiaua	3r
 Waiau Toa / Clarence River|Waiau Toa / Clarence	3r
@@ -68,11 +68,11 @@ Lago Waikareiti|Lake Waikareiti|Waikareiti	3L
 Lake Waikaremoana|Waikaremoana	2L
 Waikaretāheke River|Waikaretāheke	3r
 Waikari River|Waikari	3r
-Waikato River|Waikato	1r
 Universidade de Waikato|University of Waikato|Waikato	2U
-Waikato Stadium|Waikato	2E
 Museu de Waikato|Waikato Museum|Waikato	3Bu
 SS Waikato|Waikato	3N
+Waikato River|Waikato	1r
+Waikato Stadium|Waikato	2E
 Waikato Falls|Waikato	3C
 Waikato United Football Club|Waikato United	3t
 Waikawa River|Waikawa	3r
@@ -193,8 +193,8 @@ Waischenfeld	3ceĤ
 Waisen Bridge|Waisen	3o
 Waishuang Creek	3r
 Wäiski	3N
-Waita River|Waita	3r
 Mount Waita|Waita	3m
+Waita River|Waita	3r
 Waitabit Peak|Waitabit	3m
 Waitahaia River|Waitahaia	3r
 Waitahanui River|Waitahanui	3r

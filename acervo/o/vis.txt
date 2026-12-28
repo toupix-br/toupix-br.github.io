@@ -2,7 +2,7 @@ Visaal	3Sr
 Visa de censure n°X	3fĂ
 Visa Dubai Da	3Āċ
 Visa for Avalon	3l
-Visage	2fgjvăĆĜ
+Visage	2fgjvăĆĜƊ
 Visagem	3bf
 Visages, villages|Faces Places	2fĄ
 Vis e Rāmin|Vis and Rāmin	2l
@@ -25,9 +25,9 @@ Visa USA	3fĀ
 Vis a vis	2Sr
 Vis a vis: El Oasis	3SrĒ
 Viscen	3v
-Viscera Cleanup Detail	3gj
-Viscera Cleanup Detail: Santa's Rampage	3gj
-Viscera Cleanup Detail: Shadow Warrior	3gją
+Viscera Cleanup Detail	3gjƊ
+Viscera Cleanup Detail: Santa's Rampage	3gjƊ
+Viscera Cleanup Detail: Shadow Warrior	3gjąƊ
 Visceral: Between the Ropes of Madness	3fĄ
 Baralho Visconti-Sforza|Visconti-Sforza tarot	3jk
 The Viscount	3f
@@ -38,6 +38,7 @@ Viscous	3v
 The Vise	3Sr
 Vi seiler	3f
 Vise le cœur	3Sr
+Više nisam tvoja	3Ž
 Visenna	3p
 Vise od igre	3Sr
 Viserys II Targaryen	3p
@@ -96,11 +97,12 @@ Visio Godeschalci	3l
 Visio Karoli Grossi	3l
 Visio Karoli Magni	3l
 Visio monachi de Eynsham	3l
-Vision	1JSfgjlrĄĕ
+Vision	1JSfgjlrĄĕƁƎ
 The Vision	3lě
 The Visionaries	3f
 Visionaries	3fă
 The Visionary	3q
+Visionary Dream	3Ž
 The Vision Beautiful	3f
 The Vision of Zacharias in the Temple|Visione di Zaccaria nel tempio	3q
 Visioneers	3făĊ
@@ -161,7 +163,7 @@ Visions of Eight	3fĂ
 Visões da Europa|Visions of Europe	3fă
 Visions of Gerard	3l
 Visions of Light	3fā
-Visions of Mana	3gjĜĠ
+Visions of Mana	3gjĜĠƊ
 Visions of Murder	3f
 The visions of Simone Machard	3l
 Visions of Sugar Plums	3ě
@@ -179,13 +181,13 @@ Visio Wettini	3l
 Visi prieš vieną	3fĀ
 Vísir	3J
 Vísir.is	3J
-A Visita|The Visit	2Ąďđ
+A Visita|The Visit	2ĄďđƇ
 The Visit	1SclqruāăĄČ
 A Visit	3lĄ
 Visit	3fĄ
 Visita à granja|Visit to the Farm	3q
-Visitação|Visitation|Visitation of Carmignano|The Visitation	1q
 A Visitação|The Visitation|Triptych	2q
+Visitação|Visitation|Visitation of Carmignano|The Visitation	1q
 A Visitação com São Nicolau e Santo António Abade|Visitation	3q
 Uma Visita de Alcibíades	3lĘ
 The Visit: An Alien Encounter	3fĄ
@@ -212,7 +214,7 @@ Visiting the Groom	3f
 Visit Me in a Dream	3fā
 The Visit of the Royal Physician	3lo
 Visit of the three angels to Abraham	3q
-The Visitor	1SfgjlorstuĂăĄĚ
+The Visitor	1SfgjlorstuĂăĄĚƌ
 Visitor	2fvĄđĚ
 The Visitor from the Future	2SfrsĊē
 A Visitor from the Living	3fā
@@ -231,9 +233,10 @@ The Visitors' List and Guide	3J
 Visitors of the Night	3fāđ
 Visitors on the Icy Mountain	3fo
 A Visitor to a Museum	3fstĀā
+Vi sitter i Ventrilo och spelar DotA	2Ž
 Visit to a Chief's Son	3fĂ
 A Visit to a Mine	3l
-Visit to a Small Planet	3fs
+Visit to a Small Planet	3fsƇ
 A visit to Denmark	3fĂ
 Visit to Godenholm	3l
 Visit to Grandmother	3q
@@ -248,7 +251,7 @@ A Visit to the Seaside	3f
 Viðskiptablaðið	3J
 Viskningar och rop|Cries and Whispers	1Ă
 Visla Magazine	3J
-Vislor Turlough	3p
+Vislor Turlough	3pƜ
 Vismayam	3āĄ
 Vismayathumbathu	3făď
 Visões de Madredeus	3fĄ
@@ -257,7 +260,9 @@ Visoška kronika	3l
 Vi spillopper	3fĂĊ
 Visquiz	3Sr
 Visramiani	3l
+Vissen smelten niet	3ƍ
 Visst katten har djuren själ!	3l
+Vista al mar	3Ƃ
 Vista da Penha de França|View of Penha de França	3q
 Vista da ponte de Grenelle|Le Pont de Grenelle	3q
 Vista da Ponte de Sèvres|View of the Bridge of Sevres by Henri Rousseau	3q
@@ -292,9 +297,10 @@ VBScript|Visual Basic Script	2P
 The Visual Bible: Acts	3fā
 The Visual Bible: Matthew	3fā
 Visual DialogScript	3P
+Visual Dreams	3ƀ
 Visual Logic	3P
 Visual Objects	3P
-Visual Pinball	3gj
+Visual Pinball	3gjƊ
 Visual Prison	3Sad
 Visual Prolog	3P
 Visual T#	3P
@@ -311,3 +317,4 @@ Viswasahityavijnanakosam	3l
 Viswasam	3fĄ
 Viswasapoorvam Mansoor	3fĄ
 Viswa vikhyatharaya payyanmar	3fĄĊ
+Viszlát nyár	3ž

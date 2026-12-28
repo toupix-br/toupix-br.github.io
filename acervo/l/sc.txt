@@ -1,9 +1,10 @@
-SC 04 Schwabach|04 Schwabach	3Ot
+SC 04 Schwabach|04 Schwabach	3Otǀ
 SC 07 Bad Neuenahr|07 Bad Neuenahr	3t
-SC 08 Bamberg|08 Bamberg	3Ot
+SC 08 Bamberg|08 Bamberg	3Otǀ
 USS SC-1012|SC-1012	3N
 SC 1900 Magdeburg|1900 Magdeburg	3t
-SC 1903 Weimar|1903 Weimar	3Ot
+SC 1903 Weimar|1903 Weimar	3Otǀ
+SC 1910 Halberstadt	3ǀ
 USS SC-20|SC-20	3N
 SC-21	3N
 USS SC-24|SC-24	3N
@@ -28,10 +29,10 @@ USS SC-632|SC-632	3N
 USS SC-636|SC-636	3N
 USS SC-694|SC-694	3N
 USS Scabbardfish|Scabbardfish	3N
-SC Abbeville|Abbeville	3Ot
+SC Abbeville|Abbeville	3Otǀ
 Mount Scabby|Scabby	3m
 S.C. Adelaide	3t
-SC Adler Pankow|Adler Pankow	3Ot
+SC Adler Pankow|Adler Pankow	3Otǀ
 SCAD Museum of Art	3Bu
 Scaër	3ceĮ
 Scăeşti	3ceŰ
@@ -48,7 +49,7 @@ Scala Coeli	3ceł
 Scala Gigante	3M
 Monte Scalambra|Scalambra	3m
 Scalan	3U
-Sport Clube Alba|SC Alba	3Ot
+Sport Clube Alba|SC Alba	3Otǁ
 Scalby	3ceİ
 Scaldasole	3ceł
 Scalea	3ceł
@@ -75,9 +76,9 @@ Scalpay, Outer Hebrides|Scalpay	2i
 Scalpay Bridge|Scalpay	3o
 The Scalpel	3ABT
 Scaltenigo	3ceł
-SC Altenkessel|Altenkessel	3Ot
+SC Altenkessel|Altenkessel	3Otǀ
 Scamander	3r
-SC Amersfoort|Amersfoort	3Ot
+SC Amersfoort|Amersfoort	3Otǁ
 Scammonden Bridge|Scammonden	3o
 USS Scamp|Scamp	3N
 Scampitella	3ceł
@@ -101,7 +102,7 @@ Scandinavian Tower	3AT
 Scandolara Ravara	3ceł
 Scandolara Ripa d'Oglio	3ceł
 Scandriglia	3ceł
-Sport Clube Angrense|S.C. Angrense	3Ot
+Sport Clube Angrense|S.C. Angrense	3Otǁ
 USS Scania|Scania	3N
 Scania-Vabis	3M
 Sıçan Islet	3i
@@ -123,7 +124,7 @@ SCA Östrand|IMO 9087362	3N
 Scapa Flow Museum|Scapa Flow	3Bu
 Scapegoat Mountain|Scapegoat	3m
 Scapino	3M
-SC Apolda|Apolda	3Ot
+SC Apolda|Apolda	3Otǀ
 Scapoli	3ceł
 Scappoose	3cnƇƮ
 Scar Peak|Scar	3m
@@ -192,54 +193,57 @@ Scawby	3ceİ
 Scaw'd Law	3m
 Scawfell Island|Scawfell	3i
 SC Bacău|Bacău	3Ot
-SC Baden-Baden|Baden-Baden	3Ot
-SC Bajuwaren München|Bajuwaren München	3Ot
-Sporting Club Bastiais|SC Bastia|Bastia	1O
-Sport Clube Beira-Mar|S.C. Beira-Mar	2O
-SC Bel Abbès|Bel Abbès	3Ot
+SC Baden-Baden|Baden-Baden	3Otǀ
+SC Bajuwaren München|Bajuwaren München	3Otǀ
+Sporting Club Bastiais|SC Bastia|Bastia	1Oǀ
+Sport Clube Beira-Mar|S.C. Beira-Mar	2Oǁ
+SC Bel Abbès|Bel Abbès	3Otǀ
 SC Beregvidek Berehove|Beregvidek Berehove	3Ot
-SC Berliner Amateure|Berliner Amateure	3Ot
+SC Berliner Amateure|Berliner Amateure	3Otǀ
 SC Bettembourg|Bettembourg	3Ot
 SC Bettembourg Féminine|Bettembourg Féminine	3t
 SC Bonifika|Bonifika	3Ot
-SC Borea Dresden|Borea Dresden	3Ot
-SC Borussia Friedrichsfelde|Borussia Friedrichsfelde	3Ot
-Sporting Clube de Braga|S.C. Braga	1Ot
+SC Borea Dresden|Borea Dresden	3Otǀ
+SC Borussia Friedrichsfelde|Borussia Friedrichsfelde	3Otǀ
+SC Borussia Lindenthal-Hohenlind	3ǀ
+Sporting Clube de Braga|S.C. Braga	1Otǁ
 Futebol Feminino do Sporting Clube de Braga|S.C. Braga	3t
 Futebol de Praia do Sporting Clube de Braga|S.C. Braga	3t
-Sporting Clube de Braga B|S.C. Braga B	3Ot
+Sporting Clube de Braga B|S.C. Braga B	3Otǁ
 SC Bregenz|SC Schwarz-Weiß Bregenz|Bregenz|Schwarz-Weiß Bregenz	2Ot
-SC Brühl|Brühl	3Ot
+SC Brühl|Brühl	3Otǀ
 SC Buitenveldert|Buitenveldert	3t
 SC Bümpliz 78|Bümpliz 78	3Ot
 SC Buochs|Buochs	3Ot
 SC Burgdorf|Burgdorf	3Ot
-Sporting Clube de Bustelo|SC Bustelo|Bustelo	3Ot
-SCB Viktoria Köln	3Ot
-Sportclub Cambuur|SC Cambuur|Cambuur	2O
-Sporting Clube Campomaiorense|S.C. Campomaiorense	2Ot
+Sporting Clube de Bustelo|SC Bustelo|Bustelo	3Otǁ
+SCB Viktoria Köln	3Otǀ
+Sportclub Cambuur|SC Cambuur|Cambuur	2Oǁ
+Sporting Clube Campomaiorense|S.C. Campomaiorense	2Otǁ
 S.C. Caronnese	3OtĂ
-SC Caudry|Caudry	3Ot
+SC Caudry|Caudry	3Otǀ
+SCC Berlin	3ǀ
 SC Cham|Cham	3Ot
 Sporting Club Cilu|SC Cilu|Cilu	3t
 Chabab Mohammédia|SCC Mohammédia	2t
-Sporting Clube de Coimbrões|S.C. Coimbrões	3Ot
+Sporting Clube de Coimbrões|S.C. Coimbrões	3Otǁ
 SC Columbia Floridsdorf|Columbia Floridsdorf	3Ot
 SC Comet 1912 Stettin|Comet 1912 Stettin	3t
-SC Comet Kiel|Comet Kiel	3Ot
-SC Concordia Hamburg|SC Concordia von 1907|Concordia Hamburg|Concordia von 1907	3Ot
-SC Condor Hamburg|Condor Hamburg	3Ot
-Sporting Clube da Covilhã|S.C. Covilhã	2Ot
+SC Comet Kiel|Comet Kiel	3Otǀ
+SC Concordia Hamburg|SC Concordia von 1907|Concordia Hamburg|Concordia von 1907	3Otǀ
+SC Condor Hamburg|Condor Hamburg	3Otǀ
+Sport Club Corinthians Paulista|S.C. Corinthians Paulista	1ǃ
+Sporting Clube da Covilhã|S.C. Covilhã	2Otǁ
 S.C. Damash Gilan	3t
 SCD Durango	3Otă
 Hyderabad FC|SC Delhi|Hyderabad|Delhi	2t
 SCD Independiente	2Otă
 SC Dnipro-1|Dnipro-1	2t
 SC Dornach|Dornach	3Ot
-SC Douai|Douai	3Ot
-Sport Clube Os Dragões Sandinenses|S.C. Dragões Sandinenses	3Ot
-SC Draguignan|Draguignan	3Ot
-SC Drente|Drente	3Ot
+SC Douai|Douai	3Otǀ
+Sport Clube Os Dragões Sandinenses|S.C. Dragões Sandinenses	3Otǁ
+SC Draguignan|Draguignan	3Otǀ
+SC Drente|Drente	3Otǁ
 SC Düdingen|Düdingen	3Ot
 SC Dynamo Sloviansk|Dynamo Sloviansk	3Ot
 S Ceará|USS Amberjack|Amberjack	3N
@@ -249,7 +253,8 @@ SC Eendracht Aalst|Eendracht Aalst	3Ot
 SC Egedal|Egedal	3t
 Sceic el Ab	3i
 SC Einheit Dresden|Einheit Dresden	3t
-SC Eintracht Hamm|Eintracht Hamm	3Ot
+SC Eintracht Freising	3ǀ
+SC Eintracht Hamm|Eintracht Hamm	3Otǀ
 SC Eisenstadt|Eisenstadt	3Ot
 SC Ell	3Ot
 SC Emma|Emma	3t
@@ -270,29 +275,30 @@ SC Erebuni Dilijan|Impuls FC Dilijan|Erebuni Dilijan	2t
 Scerne	3ceł
 Scerni	3ceł
 Monte Scerrè|Scerrè	3m
-Sporting Clube de Esmoriz|S.C. Esmoriz	3Ot
-Sporting Clube de Espinho|S.C. Espinho	3Ot
+Sporting Clube de Esmoriz|S.C. Esmoriz	3Otǁ
+Sporting Clube de Espinho|S.C. Espinho	3Otǁ
 SC-ESV Parndorf 1919	3Ot
 Scey-sur-Saône-et-Saint-Albin	3ceĮ
 S.C. Faetano	2Ot
-Sporting Clube Farense|S.C. Farense	2O
+Sporting Clube Farense|S.C. Farense	2Oǁ
 SC Feyenoord|Feyenoord	3t
-Sporting Club Fivois|SC Fives|Fives	2Ot
-SC Fortuna Köln|Fortuna Köln	2O
+Sporting Club Fivois|SC Fives|Fives	2Otǀ
+SC Fortuna Köln|Fortuna Köln	2Oǀ
 S.C.F. Quarnero	3Ot
-Sport Clube de Freamunde|S.C. Freamunde	2Ot
-Sport-Club Freiburg|SC Freiburg|Freiburg	1O
+Sport Clube de Freamunde|S.C. Freamunde	2Otǁ
+Sport-Club Freiburg|SC Freiburg|Freiburg	1Oǀ
 SC Freiburg II|Freiburg II	3t
 SC Fürstenfeld|Fürstenfeld	3Ot
-SC Gatow|Gatow	3Ot
-SC Geislingen|Geislingen	3Ot
-SC Genemuiden|Genemuiden	3Ot
-Fußball Verein Germania von 1899 Bremen|SC Germania 1899 Bremen|Germania 1899 Bremen	3Ot
-Sport-Club Germania Hamburg|SC Germania Hamburg|Germania Hamburg	3Ot
+SC Gatow|Gatow	3Otǀ
+SC Geislingen|Geislingen	3Otǀ
+SC Genemuiden|Genemuiden	3Otǁ
+Fußball Verein Germania von 1899 Bremen|SC Germania 1899 Bremen|Germania 1899 Bremen	3Otǀ
+Sport-Club Germania Hamburg|SC Germania Hamburg|Germania Hamburg	3Otǀ
 SC Goldau|Goldau	3Ot
 SC Graudenz|Graudenz	3t
-SCH	3Ot
+SCH	3Otǁ
 Sch-216	3N
+SCH '44	3ǁ
 Scha	3r
 Schaafbach	3r
 Schaafheim	3ceĤ
@@ -376,8 +382,8 @@ Schalfkogel	2m
 Schalihorn	3m
 Schalkau	3ceĤ
 Schalke	3m
-Fußball-Club Gelsenkirchen-Schalke 04|Schalke 04	1Ot
-FC Schalke 04 II|Schalke 04 II	3Ot
+Fußball-Club Gelsenkirchen-Schalke 04|Schalke 04	1Otǀ
+FC Schalke 04 II|Schalke 04 II	3Otǀ
 Schalkenmehrener Maar	3L
 Schalkhaar	3ceţ
 Schalksburg	2k
@@ -400,7 +406,7 @@ Schängel	3N
 Schänis	3ceĚ
 Mount Schank|Schank	3m
 Schanov	3r
-SC Hansa 1898 Bremen|Hansa 1898 Bremen	3Ot
+SC Hansa 1898 Bremen|Hansa 1898 Bremen	3Otǀ
 Schanzberg	3m
 Schänzchen	3T
 Schanze Adolfseck	3k
@@ -450,7 +456,7 @@ Scharnstein	3ceĊ
 Scharrebiersluis	3o
 Scharsee	3L
 Scharteberg	3mv
-SC Hartenfels Torgau 04|Hartenfels Torgau 04	3Ot
+SC Hartenfels Torgau 04|Hartenfels Torgau 04	3Otǀ
 Scharzfels Castle|Burg Scharzfels|Scharzfels	3Bk
 Schashagen	3ceĤ
 Schastlivyy	3N
@@ -475,7 +481,7 @@ Schauenberg Castle|Schauenberg	3Bkm
 Schauenburg	3Bk
 Schauenburg Castle|Schauenburg	3Bk
 Schauenburg Castle, Switzerland	3Bk
-SC Hauenstein|Hauenstein	3OcetĤ
+SC Hauenstein|Hauenstein	3OcetĤǀ
 Schaufelspitze	3m
 Schaufling	3ceĤ
 Schauinsland	2m
@@ -490,7 +496,7 @@ Schaunberg Castle Ruins|Burgruine Schaunberg	3Bk
 Schauplatz Eisenbahn	3u
 Schauraum: comic + cartoon	3u
 Schauwerk Sindelfingen	3u
-Sporting club hazebrouckois|SC Hazebrouck|Hazebrouck	3Ot
+Sporting club hazebrouckois|SC Hazebrouck|Hazebrouck	3Otǀ
 Scheaffino	3m
 Schebek Palace|Schebek	3Bk
 Schebenyu	3r
@@ -508,7 +514,7 @@ Scheepjes	3M
 Scheepswerf Meerman, Arnemuiden	3u
 Scheepvaartmuseum Baasrode	3u
 Scheer	3ceĤ
-SC Heerenveen|Heerenveen	1Ot
+SC Heerenveen|Heerenveen	1Otǁ
 SC Heerenveen Vrouwen|Heerenveen Vrouwen	3t
 Scheer & Foppen	3M
 Scheeßel	3ceĤ
@@ -583,7 +589,7 @@ Schellschlicht	3m
 Schelluinen	3ceţ
 Schelmenburg	3k
 Schelmentoren	3BT
-SC Helmondia|Helmondia	3Ot
+SC Helmondia|Helmondia	3Otǁ
 Schelpenmuseum Paal 14	3Bu
 Scheltkema-Nijenstein	3k
 Scheluwbrug	3o
@@ -624,7 +630,7 @@ Scherbedina	3r
 Scherengrundbach	3r
 Schererville	3cnƇ
 Scherfbach	3r
-SC Herford|Herford	3Ot
+SC Herford|Herford	3Otǀ
 Mount Scherger|Scherger	3m
 Scheringa Museum of Realist Art	3Bu
 Scherkonde	3r
@@ -637,6 +643,7 @@ Schermerspitze	3m
 Schermützelsee	3L
 Schernberg	3ceĤ
 Schernerskopf	3m
+S.C. Hérouville	3ǀ
 Scherpenberg Castle|Scherpenberg	3k
 Scherpenisse	3ceţ
 Scherpenzeel	3ceţ
@@ -648,7 +655,7 @@ Scherzach	3r
 Scherzberg	3m
 Scherzligen Reformed Church|Scherzligen Reformed	3g
 Schesaplana	2m
-SC Hessen Dreieich|Hessen Dreieich	3Ot
+SC Hessen Dreieich|Hessen Dreieich	3Otǀ
 Scheßlitz	3ceĤ
 Schetenkopf	3m
 Schetinka	3r
@@ -684,7 +691,7 @@ Schiebecksbach	3r
 Schiebrug	3o
 HMS Schiedam|Schiedam	3N
 Schiedam	3e
-Schiedamse Voetbal Vereniging	3Ot
+Schiedamse Voetbal Vereniging	3Otǁ
 Schiedberg Castle|Schiedberg	3Bk
 Schiedeck	3m
 Schieder-Schwalenberg	3ceĤ
@@ -703,8 +710,8 @@ Schieren	3ce
 Schierenbeke	3r
 Schierensee	3L
 Schierling	3ceĤ
-Schiermonnikoog	1ceţ
 Schiermonnikoog National Park|Nationaal Park Schiermonnikoog|Schiermonnikoog	2BP
+Schiermonnikoog	1ceţ
 Schiers	3ceĚ
 Schierstein Bridge|Schierstein	3Bo
 Schiervelde Stadion	3E
@@ -777,7 +784,7 @@ Schilt	3m
 Schiltach	3cerĤ
 Schiltberg	3ceĤ
 Schilthorn	2Nm
-SC Schiltigheim|Schiltigheim	3Ot
+SC Schiltigheim|Schiltigheim	3Otǀ
 Schiltigheim	3ceĮ
 Mount Schimansky|Schimansky	3m
 Schimatári	3ceĵ
@@ -993,8 +1000,8 @@ Schloss Baldeney	3Bk
 Schloss Bärnegg|Burg Bärnegg	3Bk
 Schloss Beichlingen	3Bk
 Schloss Belvedere	3Bk
-Schlossberg	1km
 Schlossberg Castle|Schlossberg|Burg Schlossberg	3Bk
+Schlossberg	1km
 Schloss Berge	3Bk
 Schloßbergmuseum Chemnitz	3u
 Schlossberg Tower	3BT
@@ -1519,8 +1526,8 @@ Schnappenberg	3m
 Schnapsbrücke	3o
 Schnarrenberg	3m
 Schnathorster Berg	3m
-Schnauder	3r
 Ilha Schnauders|Schnauder Island|Schnauders|Schnauder	3i
+Schnauder	3r
 Schnebelhorn	3m
 Schneckchen	3T
 Schneckenlohe	3ceĤ
@@ -1645,7 +1652,7 @@ Schönausteg	3o
 Schönbach	2cerĊĤ
 Schönbeck-Mühle, Maria-Anzbach	3u
 Schönberg	2cemĤ
-FC Schönberg 95|Schönberg 95	3Ot
+FC Schönberg 95|Schönberg 95	3Otǀ
 Schönberg im Stubaital	3ceĊ
 Schönberg Tower	3BT
 Schönbichler Horn	3m
@@ -1667,7 +1674,7 @@ Schondorf am Ammersee	3ceĤ
 Schondra	3cerĤ
 Schönebeck	3ceĤ
 Schönebecker Aue	3r
-Schönebecker SC 1861	3Ot
+Schönebecker SC 1861	3Otǀ
 Schöneberg	3Nm
 Schöneberg-Museum	3u
 Schöneburg	3k
@@ -2109,9 +2116,9 @@ Schwarzwasser	2r
 Schwarzwasserbach	3r
 Schwarzwasserbrücke	3o
 Schwarzwasserstelz	3Bk
-Schwarz-Weiß Alstaden	3Ot
+Schwarz-Weiß Alstaden	3Otǀ
 Schwarz-Weiß Bregenz	3Ot
-Schwarz-Weiß Essen	2Ot
+Schwarz-Weiß Essen	2Otǀ
 Schwatka Lake|Schwatka	3L
 SC Schwaz|Schwaz	3Ot
 Schwaz	3ceĊ
@@ -2138,8 +2145,8 @@ Schweikert	3m
 Schweina	3cerĤ
 Schweinbach	3ceĊ
 Schweinbarther Berg	3m
-Schweinberg	3m
 Schweinberg castle|Burg Schweinberg|Schweinberg	3k
+Schweinberg	3m
 Schweinehirtenturm	3T
 Schweinemuseum	3u
 Schweinfurt	3ceĤ
@@ -2179,8 +2186,8 @@ Schweppenburg	3Bk
 Schweppermannsburg	3k
 Schweppes Australia	3M
 Mount Schwerdtfeger|Schwerdtfeger	3m
-castelo de Schwerin|Schwerin Castle|Schwerin	2Bu
 Lake Schwerin|Schwerin	2L
+castelo de Schwerin|Schwerin Castle|Schwerin	2Bu
 Schwerin Cathedral|Schwerin	2Bg
 Schwerin	3N
 Schweriner See	3L
@@ -2223,8 +2230,8 @@ Sciara	3ceł
 Sciarborasca	3ceł
 Sciaves	3ceł
 Scicli	3ceł
-SC Idar-Oberstein|Idar-Oberstein	3Ot
-Sporting Clube Ideal|S.C. Ideal	3Ot
+SC Idar-Oberstein|Idar-Oberstein	3Otǀ
+Sporting Clube Ideal|S.C. Ideal	3Otǁ
 Scido	3ceł
 Scie	3r
 Museu da Ciência|Science Museum|Ciência|Science	1u
@@ -2270,7 +2277,7 @@ HMS Scimitar|Scimitar	3N
 Ścinawa Niemodlińska|Ścinawa Niedmodlińska	3r
 Ścinawka Średnia Castle|Ścinawka Średnia	3Bk
 Monte Scindarella|Scindarella	3m
-Sport Club Internacional|S.C. Internacional	1bt
+Sport Club Internacional|S.C. Internacional	1btǃ
 Sciolze	3ceł
 Scionzier	3ceĮ
 Sciora Dadent	3m
@@ -2282,11 +2289,11 @@ Sciotodale	3cnƇƬ
 Sciotoville Bridge|Sciotoville	3Bo
 Sciphone	3M
 HMS Scipio|Scipio	3N
-Scipion	3N
 French ship Scipion|Scipion	3N
+Scipion	3N
 Scipione Castle|Scipione	3Bk
-Scirè|RN Scirè	3N
 Italian submarine Scirè|Scirè	3N
+Scirè|RN Scirè	3N
 Scirocco|RN Scirocco	3N
 Scisciano	3ceł
 Scissors	3cnƇƲ
@@ -2296,47 +2303,51 @@ SciTrek	3u
 Scituate	3cnƇƠ
 Sciuta Tower	3BT
 SC Jiul Petroșani|FC Jiul Petroșani|Jiul Petroșani	3Ot
-SC Jülich|Jülich	3Ot
+SC Jülich|Jülich	3Otǀ
 SC Kakhovka|Kakhovka	3Ot
 Kiyovu Sports Association|S.C. Kiyovu Sports	3t
 SC Klinge Seckach|Klinge Seckach	3t
-SC Komet Berlin|Komet Berlin	3Ot
-SC Konstanz-Wollmatingen|Konstanz-Wollmatingen	3Ot
+SC Koblenz 1900/02	3ǀ
+SC Komet Berlin|Komet Berlin	3Otǀ
+SC Konstanz-Wollmatingen|Konstanz-Wollmatingen	3Otǀ
 Sport Club Kriens|SC Kriens|Kriens	2Ot
 SC Kundl|Kundl	3Ot
-S.C. La Bastidienne	3Ot
+S.C. La Bastidienne	3Otǀ
 Sclafani Bagni	3ceł
-Sporting Clube de Lamego|SC Lamego	3Ot
+Sporting Clube de Lamego|SC Lamego	3Otǁ
 Sclayn bridge|Sclayn	3o
 Scleddau	3ceİ
-SC Leipzig|Leipzig	3Ot
+SC Leipzig|Leipzig	3Otǀ
 Estádio de Sclessin|Stade Maurice Dufrasne|Sclessin	2E
-Sport Clube Lusitânia|S.C. Lusitânia	3Ot
+Sport Clube Lusitânia|S.C. Lusitânia	3Otǁ
 SC Maasstad Tediro|Maasstad Tediro	3t
 SCMaglev and Railway Park	3Bu
-SC Malesherbes|Malesherbes	3Ot
+SC Malesherbes|Malesherbes	3Otǀ
 SC Mannsdorf|Mannsdorf	3Ot
-Sport Clube Maria da Fonte|SC Maria da Fonte|Maria da Fonte	3Ot
-Sport Clube Marítimo|S.C. Marítimo	3Ot
-Sporting Clube da Mêda|SC Mêda|Mêda	3Ot
-Sport Clube Melgacense|SC Melgacense|Melgacense	3Ot
+Sport Clube Maria da Fonte|SC Maria da Fonte|Maria da Fonte	3Otǁ
+Sport Clube Marítimo|S.C. Marítimo	3Otǁ
+SC Marnaval	3ǀ
+Sporting Clube da Mêda|SC Mêda|Mêda	3Otǁ
+Sport Clube Melgacense|SC Melgacense|Melgacense	3Otǁ
 SC Mer Negro|Mer Negro	3Ā
-Sport Clube Mineiro Aljustrelense|S.C. Mineiro Aljustrelense	3Ot
-Sport Clube de Mirandela|SC Mirandela|Mirandela	3Ot
+Sport Clube Mineiro Aljustrelense|S.C. Mineiro Aljustrelense	3Otǁ
+Sport Clube de Mirandela|SC Mirandela|Mirandela	3Otǁ
 SC Moknine|Moknine	3t
 SCM Oran	3t
+S.C. Morlaix	3ǀ
 SCM Petrotub Roman	3Ot
 SCM Râmnicu Vâlcea	3Ot
-SC München von 1906|München von 1906	3Ot
-SC Münster 08|Münster 08	3Ot
+SC München von 1906|München von 1906	3Otǀ
+SC Münster 08|Münster 08	3Otǀ
 SC Nairi Yerevan|Nairi Yerevan	3t
 S.C. Nampula	3t
-SC Naumburg|Naumburg	3Ot
+SC Naumburg|Naumburg	3Otǀ
 SC Ne Drehu|Ne Drehu	3t
-SC Neukirchen|Neukirchen	3Ot
+SC Neukirchen|Neukirchen	3Otǀ
 SC Neusiedl am See 1919|Neusiedl am See 1919	3Ot
 Scoarţa	3ceŰ
 Scoat Fell	3m
+SC Oberhavel Velten	3ǀ
 Scobey	3cnƇ
 Ščobík	3m
 Scobinţi	3ceŰ
@@ -2357,8 +2368,8 @@ Scola Levantina	3Bu
 Scola Tower	3BT
 Scole	3ceİ
 Scoleta dei calegheri	3Bk
-Sporting Clube Olhanense|S.C. Olhanense	2O
-Sporting Clube Olhanense 1912|SC Olhanense 1912|Olhanense 1912	3Ot
+Sporting Clube Olhanense|S.C. Olhanense	2Oǁ
+Sporting Clube Olhanense 1912|SC Olhanense 1912|Olhanense 1912	3Otǁ
 SC Olkom Melitopol|Olkom Melitopol	3Ot
 Scoltenna	3r
 Scolt Head Island|Scolt Head	3i
@@ -2375,7 +2386,7 @@ SCOPA FC|SCOPA	3t
 Scopa	3ceł
 Scope	3M
 Scopello	3ceł
-SC Opel Rüsselsheim|Opel Rüsselsheim	3Ot
+SC Opel Rüsselsheim|Opel Rüsselsheim	3Otǀ
 Scopi	2m
 Scoppito	3ceł
 Scorbé-Clairvaux	3ceĮ
@@ -2466,6 +2477,7 @@ Galeria Nacional de Arte Moderna da Escócia|Scottish National Gallery of Modern
 Scottish National Portrait Gallery	2Bu
 Scottish Rite Masonic Museum & Library	3u
 Scottish Vintage Bus Museum|Scottish Vintage Bus	3u
+Scottish Wanderers Football Club	3ǃ
 Scott Joplin House State Historic Site	3Bu
 Scott Kelly Island|Scott Kelly	3i
 Scott Lake	3cnƇƖ
@@ -2501,18 +2513,20 @@ Scout Island|Scout	3i
 USS Scout|Scout	3N
 Scout Key	3i
 Mount Scowden|Scowden	3m
-SC Paderborn 07|Paderborn 07	1O
+SC Paderborn 07|Paderborn 07	1Oǀ
 SC Paderborn 07 II|Paderborn 07 II	3t
+SC Parchim	3ǀ
 SC Partizan-Teleoptik|Partizan-Teleoptik	3E
-Sport Clube Penalva do Castelo|SC Penalva do Castelo|Penalva do Castelo	3Ot
-SC Pfullendorf|Pfullendorf	3Ot
-Sporting Clube Pinheiro de Loures|S.C. Pinheiro de Loures	3Ot
+Sport Clube Penalva do Castelo|SC Penalva do Castelo|Penalva do Castelo	3Otǁ
+S.C. Penalva do Castelo	3ǁ
+SC Pfullendorf|Pfullendorf	3Otǀ
+Sporting Clube Pinheiro de Loures|S.C. Pinheiro de Loures	3Otǁ
 SC Poltava|Poltava	3Ot
-Sporting Clube de Pombal|SC Pombal	3Ot
+Sporting Clube de Pombal|SC Pombal	3Otǁ
 SC Popești-Leordeni|Popești-Leordeni	3Ot
 Sport Clube dos Portos de Bissau|SC Portos de Bissau|Portos de Bissau	3t
-Sport Clube Praiense|S.C. Praiense	3Ot
-Sportclub Preußen 1906 e.V. Münster|SC Preußen Münster|Preußen Münster	2O
+Sport Clube Praiense|S.C. Praiense	3Otǁ
+Sportclub Preußen 1906 e.V. Münster|SC Preußen Münster|Preußen Münster	2Oǀ
 SC Preußen Stettin|Preußen Stettin	3t
 SC Prometei Dniprodzerzhynsk|Prometei Dniprodzerzhynsk	3t
 Scrabo Tower	3BT
@@ -2520,10 +2534,10 @@ Castelo de Scrabster|Scrabster Castle|Scrabster	3k
 SC Radotín|Radotín	3Ot
 SCR Altach	3t
 Universidade de Scranton|University of Scranton|Scranton	3U
-USS Scranton|Scranton	3N
 Lago Scranton|Lake Scranton|Scranton	3L
+USS Scranton|Scranton	3N
 Scranton	3cnƇ
-SC Rapid Köln|Rapid Köln	3Ot
+SC Rapid Köln|Rapid Köln	3Otǀ
 Scratchgravel Hills	3m
 Ravenna Calcio|S.C. Ravenna Sport	2OtĂ
 Screamer Mountain|Screamer	3m
@@ -2531,7 +2545,7 @@ Scream Pubs	3M
 SC Red Star Penzing|Red Star Penzing	3Ot
 Scree Peak|Scree	3m
 ScreenX	3M
-Sport Clube da Régua|SC Régua	3Ot
+Sport Clube da Régua|SC Régua	3Otǁ
 SC Requena|Requena	3Otă
 USS Screven|Screven	3N
 Screwfix	3M
@@ -2545,7 +2559,7 @@ Scrivellano Castle|Scrivellano	3k
 Scrivia	2r
 USS Scroggins|Scroggins	3N
 Scrosoppi FC|Scrosoppi	3t
-SC Rot-Weiß Oberhausen-Rhld. 1904|Rot-Weiß Oberhausen|Rot-Weiß Oberhausen-Rhld. 1904	2O
+SC Rot-Weiß Oberhausen-Rhld. 1904|Rot-Weiß Oberhausen|Rot-Weiß Oberhausen-Rhld. 1904	2Oǀ
 Cappella degli Scrovegni|Scrovegni Chapel	2Bgu
 Ilha Scrub|Scrub Island|Scrub	2i
 Scrub Island|Scrub	3i
@@ -2553,33 +2567,33 @@ Scruggs, Vandervoort and Barney	3M
 SC Rusj Uzhorod|Rusj Uzhorod	3t
 SCSA Eagles	3t
 SC Sagamihara|Sagamihara	2t
-Sport Comércio e Salgueiros|S.C. Salgueiros	2Ot
-Sport Clube Salgueiros 08|SC Salgueiros 08|Salgueiros 08	3Ot
-Sporting Clube São João de Ver|SC São João de Ver|São João de Ver	3Ot
-SC Sélestat|Sélestat	3Ot
-SC Selongey|Selongey	3Ot
+Sport Comércio e Salgueiros|S.C. Salgueiros	2Otǁ
+Sport Clube Salgueiros 08|SC Salgueiros 08|Salgueiros 08	3Otǁ
+Sporting Clube São João de Ver|SC São João de Ver|São João de Ver	3Otǁ
+SC Sélestat|Sélestat	3Otǀ
+SC Selongey|Selongey	3Otǀ
 SC Silvolde|Silvolde	3t
 SC Skify Lviv|Skify Lviv	3Ot
-SC Sonnborn 07|Sonnborn 07	3Ot
+SC Sonnborn 07|Sonnborn 07	3Otǀ
 SC Spartak Lviv|Spartak Lviv	3t
-SC Sperber Hamburg|Sperber Hamburg	3Ot
+SC Sperber Hamburg|Sperber Hamburg	3Otǀ
 SCS Randjiet Boys|Randjiet Boys	3t
-SC Staaken|Staaken	3Ot
+SC Staaken|Staaken	3Otǀ
 SC Steinfort|Steinfort	3Ot
 SCSV Takdier Boys	3t
-SC Sylvia Ebersdorf|Sylvia Ebersdorf	3Ot
-SC Tasmania 1900 Berlin|Tasmania 1900 Berlin	2Ot
+SC Sylvia Ebersdorf|Sylvia Ebersdorf	3Otǀ
+SC Tasmania 1900 Berlin|Tasmania 1900 Berlin	2Otǀ
 SC Tavriya Simferopol|Tavriya Simferopol	2t
 Telstar|SC Telstar	2O
-SC Teutonia Berlin|Teutonia Berlin	3Ot
+SC Teutonia Berlin|Teutonia Berlin	3Otǀ
 Sct. George III|Fregatten Sct. Georg III	3N
-SC 't Gooi|'t Gooi	3Ot
+SC 't Gooi|'t Gooi	3Otǁ
 SC Ticha Varna|Ticha Varna	3Ot
-SC Tinqueux|Tinqueux	3Ot
+SC Tinqueux|Tinqueux	3Otǀ
 Sct. Nicolai Church|Sct. Nicolai	3g
 SC Toronto|Toronto	3t
 SC Torrevieja CF|Torrevieja CF	3ă
-SC Toulon-Le Las|Toulon-Le Las	3Ot
+SC Toulon-Le Las|Toulon-Le Las	3Otǀ
 SC Turbine Erfurt|Turbine Erfurt	3t
 Scudamore Field	3E
 Scudder Mountain|Scudder	3m
@@ -2590,8 +2604,8 @@ Scudder's American Museum|Scudder's American	3u
 Monte Scuderi|Scuderi	3m
 Scuderie del Quirinale	3Bu
 Scud Rock	3i
-Scugog River|Scugog	3r
 Lake Scugog|Scugog	3L
+Scugog River|Scugog	3r
 Sculia	3ceŰ
 Scullin Monolith	3m
 Sculpey	3M
@@ -2618,8 +2632,8 @@ Sculpture Space	3u
 Sculpture symposium in Hořice	3Bu
 Scum Lake|Scum	3L
 Scundu	3ceŰ
-SC Union 03 Altona|Union 03 Altona	3Ot
-SC Union 06 Berlin|Union 06 Berlin	3Ot
+SC Union 03 Altona|Union 03 Altona	3Otǀ
+SC Union 06 Berlin|Union 06 Berlin	3Otǀ
 South Carolina United Bantams|SC United Bantams|United Bantams	3t
 Scunthorpe	3ce
 Scunthorpe United Football Club|Scunthorpe United F.C.|Scunthorpe United	2Oā
@@ -2647,29 +2661,30 @@ Scurtu Mare	3ceŰ
 Scurzolengo	3ceł
 Scutelnici	3ceŰ
 SC Utexafrica|Utexafrica	3t
-Sport Clube União Torreense|S.C.U. Torreense	2O
-Sport Clube Valenciano|S.C. Valenciano	3Ot
+Sport Clube União Torreense|S.C.U. Torreense	2Oǁ
+SC Vahr-Blockdiek	3ǀ
+Sport Clube Valenciano|S.C. Valenciano	3Otǁ
 SCV Bintang Lair	3t
-BV Veendam|SC Veendam|Veendam	2Ot
+BV Veendam|SC Veendam|Veendam	2Otǁ
 SC Veltheim|Veltheim	3Ot
-SC Verl|Verl	2Ot
-Sport Clube Vianense|SC Vianense|Vianense	3Ot
-SC Victoria Hamburg|Victoria Hamburg	3Ot
-SC Viktoria 06 Griesheim|Viktoria 06 Griesheim	3Ot
-SC Viktoria Köln|Viktoria Köln	3Ot
-Sport Clube Vila Real|SC Vila Real|Vila Real	3Ot
+SC Verl|Verl	2Otǀ
+Sport Clube Vianense|SC Vianense|Vianense	3Otǁ
+SC Victoria Hamburg|Victoria Hamburg	3Otǀ
+SC Viktoria 06 Griesheim|Viktoria 06 Griesheim	3Otǀ
+SC Viktoria Köln|Viktoria Köln	3Otǀ
+Sport Clube Vila Real|SC Vila Real|Vila Real	3Otǁ
 SC Vilkhivtsi|Vilkhivtsi	3Ot
 Villa Sports Club|SC Villa|Villa	2t
 SC Vladislav Varna|Vladislav Varna	3Ot
 SC Vorwärts Breslau|Vorwärts Breslau	3t
-SC Vorwärts-Wacker 04|Vorwärts-Wacker 04	3Ot
+SC Vorwärts-Wacker 04|Vorwärts-Wacker 04	3Otǀ
 SC Wacker Wien|Wacker Wien	3Ot
 SC Waterloo Region|Waterloo Region	3t
-SC Weismain-Obermain|Weismain-Obermain	3Ot
+SC Weismain-Obermain|Weismain-Obermain	3Otǀ
 SC Weiz|Weiz	3Ot
-SC Westend 1901|Westend 1901	3Ot
-Westfalia Herne|SC Westfalia Herne	3Ot
-SC Wiedenbrück 2000|SC Wiedenbrück|Wiedenbrück 2000|Wiedenbrück	3Ot
+SC Westend 1901|Westend 1901	3Otǀ
+Westfalia Herne|SC Westfalia Herne	3Otǀ
+SC Wiedenbrück 2000|SC Wiedenbrück|Wiedenbrück 2000|Wiedenbrück	3Otǀ
 SC Wiener Neustadt|Wiener Neustadt	2Ot
 SC Woezik|Woezik	3t
 SC Xaverov|Xaverov	3Ot

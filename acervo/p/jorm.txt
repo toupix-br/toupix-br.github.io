@@ -93,16 +93,16 @@ Jorma Markus	3E
 Jorma Mattila	3p
 Jorma Metsävainio	3am
 Jorma Mukala	3r
-Jorman Aguilar	3EF
+Jorman Aguilar	3EFǫ
 Jorman Álvarez	3EG
 Jorma Napola	3W
 Jorma Nenonen	3W
 Jorma Nortimo	3ad
-Jorman Sánchez	3EF
+Jorman Sánchez	3EFǫ
 Jorma Ojaharju	3EUW
 Jorma Ojanaho	3E
 Jorma Ollikainen	3W
-Jorma Ollila	2ě
+Jorma Ollila	2ěǽ
 Jorma Paananen	3E
 Jorma Paavilainen	3EX
 Jorma Pakkanen	3W
@@ -140,7 +140,7 @@ Jorma Sippola	3E
 Jorma Soveri	3cy
 Jorma Styng	3mu
 Jorma Suokko	3E
-Jorma Taccone	2adm
+Jorma Taccone	2admǶ
 Jorma Taipale	3EU
 Jorma Taitto	3E
 Jorma Tapio	3m
@@ -167,3 +167,4 @@ Jorma Weneskoski	3m
 Jorma Ylitalo	3EĬ
 Jorma Ylönen	3m
 Jor Meloyan	3d
+Jörmundur	3Ȍ

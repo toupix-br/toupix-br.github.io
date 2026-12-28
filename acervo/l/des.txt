@@ -46,8 +46,8 @@ Ilha Desecheo|Desecheo Island|Desecheo	2i
 Lake Deseda|Deseda	3L
 Parque Nacional Desembarco del Granma|Desembarco del Granma National Park|Desembarco del Granma	2BP
 Desenberg	3mv
-Pico do Desengano|Pico de Desengano|Desengano	3m
 Ilha do Desengano|Desengano	3I
+Pico do Desengano|Pico de Desengano|Desengano	3m
 Museu do Desenho de Arquitetura|Museum for Architectural Drawing|Desenho de Arquitetura	3Bu
 Desenka	2r
 Desenzano del Garda	3ceł
@@ -171,7 +171,7 @@ USS Desire|Desire	3N
 Désix	3r
 Desjatimetrovyj	3m
 De sjungande stenarna	3u
-DESK	3Ot
+DESK	3Otǁ
 Deskáti	3ceĵ
 Deskford Church|Deskford	3g
 Deskle	3ce
@@ -236,8 +236,10 @@ jaciment de Sant Martí de les Tombetes|Despoblat de les Tombetes	3k
 4 de Abril Futebol Clube do Cuando Cubango|FC Desportivo 4 de Abril|Desportivo 4 de Abril	3t
 Desportivo da EKA	3t
 Desportivo da Praia	3t
+Desportivo de Castelo Branco	3ǁ
 Clube Desportivo de Guadalupe|Desportivo de Guadalupe	3t
-Desportivo de Monção	3Ot
+Desportivo de Leça do Balio	3ǁ
+Desportivo de Monção	3Otǁ
 Clube Desportivo de Nacala|Desportivo de Nacala	3t
 Desportivo Estância Baixo	3t
 Desportivo Marítimo	3t

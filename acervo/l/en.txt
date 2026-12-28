@@ -19,7 +19,8 @@ Enarotali	3acļ
 Enathu Bridge|Enathu	3Bo
 Enathu Bailey bridge|Enathu Bailey	3Bo
 ENAV	3BT
-En avant Guingamp|En Avant de Guingamp	1O
+En Avant	3ǀ
+En avant Guingamp|En Avant de Guingamp	1Oǀ
 ENAZ Agia Zoni Limassol	3Ot
 Enbacka	3ceŶ
 EN Bolama	3t
@@ -153,8 +154,8 @@ Endrinal	3ceī
 USS Endurance|Endurance	3N
 Endust	3M
 Endwell	3cnƇƫ
-HMS Endymion|Endymion	2N
 USS LST-513|USS Endymion|LST-513|Endymion	3N
+HMS Endymion|Endymion	2N
 Endyyu	3r
 Enealtok	3i
 Enear	3i
@@ -189,7 +190,7 @@ Energhetic Dubăsari	3Ot
 Energia Circular Sport Clube	3bt
 Energie Sport FC|Energie FC|Energie Sport|Energie	3t
 Energie	3N
-Fußball-Club Energie Cottbus|FC Energie Cottbus|Energie Cottbus	1O
+Fußball-Club Energie Cottbus|FC Energie Cottbus|Energie Cottbus	1Oǀ
 Energie-Museum Berlin	3Bu
 EnergieSüdwest observation tower	3T
 Energimuseet	3u
@@ -244,8 +245,8 @@ EnForma Santa Cruz	3tĀ
 HMS Engadine|Engadine	3N
 Mount Engadine|Engadine	3m
 Engadine Museum|Engadine	3u
-Engageante	3N
 French frigate Engageante|Engageante	3N
+Engageante	3N
 Rio Engano|Engano River	3R
 Engano River	3R
 Engaru Archaeological Center	3u
@@ -446,7 +447,7 @@ Enigan	3i
 The Enigma Cipher Center	3Bu
 Enigma Peak	3m
 Enijärvi	3L
-FC Enikon Augsburg|Enikon Augsburg	3Ot
+FC Enikon Augsburg|Enikon Augsburg	3Otǀ
 Enilive	3M
 Enilok	3i
 Eninaitok	3i
@@ -596,9 +597,9 @@ ENS Al-Qadeer	3N
 ENS Al-Qahhar	3N
 ENS Anwar El Sadat	3N
 Ensay	3i
-Enschedese Boys	3Ot
+Enschedese Boys	3Otǁ
 Enschot	3ceţ
-FC Ensdorf|Ensdorf	3Ot
+FC Ensdorf|Ensdorf	3Otǀ
 Ensdorf	3ceĤ
 Praia da Enseada|Enseada Beach	2p
 Praia Enseada da Baleia|Enseada da Baleia	3p
@@ -640,15 +641,20 @@ USS Entemedor|Entemedor	3N
 Entenbühl	3m
 Entensee	3L
 Entente FC|Entente	3t
+Entente Bagneaux-Fontainebleau-Nemours	3ǀ
 Entente Boulet Rouge	3t
+Entente Charnay et Mâcon Football 71	3ǀ
 Entente de Collo	3t
-Entente Feignies Aulnoye FC|Entente Feignies Aulnoye	3Ot
+Entente Feignies Aulnoye FC|Entente Feignies Aulnoye	3Otǀ
 Entente Football Club|Forces Armées	3t
-Entente Nord Lozère	3Ot
-Entente Sportive de Wasquehal|E.S. Wasquehal	3Ot
-Entente sportive municipale de Gonfreville l'Orcher|ESM Gonfreville	3Ot
-Entente Sportive Viry-Châtillon|ES Viry-Châtillon	3Ot
-L'Entente Sannois Saint-Gratien|Entente SSG	2Ot
+Entente Melun-Fontainebleau 77	3ǀ
+Entente Nord Lozère	3Otǀ
+Entente Perrier Vergèze	3ǀ
+Entente Saint-Pierraise	3ǀ
+Entente Sportive de Wasquehal|E.S. Wasquehal	3Otǀ
+Entente sportive municipale de Gonfreville l'Orcher|ESM Gonfreville	3Otǀ
+Entente Sportive Viry-Châtillon|ES Viry-Châtillon	3Otǀ
+L'Entente Sannois Saint-Gratien|Entente SSG	2Otǀ
 ENTENT Sportif de Sour El Ghozlane	3t
 Entergy Tower	3ABT
 ENTER Museum	3u
@@ -705,7 +711,7 @@ French ship Entreprenant|Entreprenant	3N
 Isla Entre Ríos|Entre Ríos	3i
 Palácio Entre Rios|Entre Rios	3k
 Entre Ríos	3csē
-Entrerriense Futebol Clube	3bt
+Entrerriense Futebol Clube	3btǃ
 Entrerríos	3csğ
 entretela|interfacing	3M
 Palácio de Entretenimento|Amusement Palace|Entretenimento|Amusement	2Bk

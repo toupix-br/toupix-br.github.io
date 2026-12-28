@@ -10,7 +10,7 @@ Mary Abigail Dodge	3W
 Mary Abigail Roe	3W
 Mary A. Brinkman	3W
 Marya Carter	3a
-Marya Chéliga-Loevy	3W
+Marya Chéliga-Loevy	3Wǵ
 Mary Achenbach	3p
 Mary Acheson	3p
 Marya Cohn	3ad
@@ -50,11 +50,11 @@ Mary Aiken	3ě
 Mary Aiken Littauer	3Wc
 Marya Imbro	3a
 Mary Ainge De Vere	3W
-Mary Ainslee	3a
+Mary Ainslee	3aǷ
 Mary Aitchison	3E
-Mary Ajami	3W
+Mary Ajami	3Wǵ
 Marya Kamenskaya	3W
-Marya Kasterska	3W
+Marya Kasterska	3Wǵ
 Mary A. Kidder	3Wm
 Mary Akin	3a
 Mary Akinyemi	3Eī
@@ -68,15 +68,15 @@ Mary Alberg	3cl
 Mary Jemima Albert|Mary Albert	3WĴ
 Mary Albert-Frileux	3W
 Mary Albertson|Mary Ann Albertson	3cly
-Mary Alcock	3W
-Mary Alden	2a
-Mary Alden Hopkins	3W
-Mary Aldis	3Wclt
+Mary Alcock	3Wǵ
+Mary Alden	2aǷ
+Mary Alden Hopkins	3Wǵ
+Mary Aldis	3Wcltǵ
 Mary A. Legere	3ĝ
 Mary Alessi	3m
 Miss Mary Alexander Park|Mary Alexander Park	3p
 Mary Alexandra Eastlake|Mary Alexandra Bell Eastlake	3p
-Mary Alice	1a
+Mary Alice	1aǷ
 Mary Alice Blair	3Ĕ
 Mary Alice Coffroth	3cly
 Mary Alice Downie	3W
@@ -93,7 +93,7 @@ Mary Alice Monroe	3W
 Mary Alice Rich	3m
 Mary Alice Seymour	3Wm
 Mary Alice Tieche Smith	3W
-Mary Alice Vignola|M.A. Vignola	3EFj
+Mary Alice Vignola|M.A. Vignola	3EFjǬ
 Mary Alice Willcox	3cly
 Mary Alicia Owen	3WěĴ
 Marya Lilien	3r
@@ -108,8 +108,9 @@ Mary Almond	3cl
 Mary Almy	3r
 Mary Alsop King Waddington	3W
 Mary Altha Nims	3p
-Mary Álvarez	1EFj
+Mary Álvarez	1EFjǫ
 Maryalyce Jeremiah	3W
+Maryam	3Ȍ
 Maryama	3m
 Maryam Abdellatif	3ES
 Maryam Abdulelah	3Eī
@@ -118,7 +119,7 @@ Maryam Achak	3E
 Mary A MacKinnon	3W
 Maryam Ahmadi	3EWī
 Maryam Akhondy	3m
-Maryam al-Attar	3W
+Maryam al-Attar	3Wǵ
 Maryam al-Baghdadi	3W
 Maryam Al Balooshi	3W
 Maryam Al-Dhanhani	3E
@@ -136,24 +137,24 @@ Marya Mannes	3W
 Marya Martin	3m
 Maryam Arzouqi	3E
 Maryam Aydamirova	3a
-Maryam Azmoon	3CEFj
+Maryam Azmoon	3CEFjǬ
 Maryam Bahralolomi	3d
 Maryam Basir	3a
 Maryam Behroozian	3cly
 Maryam Bishārāt	3E
 Maryam B Lustberg	3Ĕ
-Maryam Booth	3ae
+Maryam Booth	3aeǴ
 Maryam Boubani	3a
 Maryam Bravo	3a
 Mary-Ambre Moluh	3EN
-Maryam Bukar Hassan	3Wm
+Maryam Bukar Hassan	3Wmǵ
 Mary Ambur|Mary Amdur	3cl
 Maryam Burakayeva	3W
 Maryam Butt	3E
 Marya McLaughlin	3W
 Maryam d'Abo	2ad
 Maryam Dauda	3EK
-Maryame Atiq	3EFj
+Maryame Atiq	3EFjǦǪ
 Maryam Ebrahimi	3dm
 Maryam Ebrahimvand	3d
 Maryame El Moutamid	3cl
@@ -162,7 +163,7 @@ Maryam Elisha	3e
 Maryam Ellouke	3Eī
 Maryam Faghihimani	3W
 Maryam Faisal	3E
-Maryam Farman Farmaian	3W
+Maryam Farman Farmaian	3Wǽ
 Maryam Garba	3E
 Maryam Ghasemnejad	3a
 Maryam Goormaghtigh	3d
@@ -172,20 +173,20 @@ Maryam Hashemi	3Edp
 Maryam Hassan	3a
 Maryam Hassani	3E
 Maryam Hassouni	3Wa
-Maryam Haydari	3W
+Maryam Haydari	3Wǵ
 Maryam Hazhirvand	3a
 Maryam Hekmatara	3cly
 Maryam Henein	3d
 Maryam Heydarzadeh	3Wm
-Maryam Hooleh	3W
+Maryam Hooleh	3Wǵ
 Maryam Hosseini	3W
 Maryam Hosseinian	3W
 Maryam I. Daneshvar	3cy
 Mary A. Miller	1W
-Maryam Irandoost	3CEFj
+Maryam Irandoost	3CEFjǬ
 Maryam Islanbekova	3E
 Maryam Ixtiyorova	3a
-Maryam Jafari Aazarmaani	3Wm
+Maryam Jafari Aazarmaani	3Wmǵ
 Maryam Jahangiri	3W
 Maryam Jalaliyeh	3EĬ
 Maryam Jameelah	3W
@@ -196,7 +197,7 @@ Maryam Kassim	3Ĕ
 Maryam Kavyani	3a
 Maryam Kazemi	3Eaī
 Maryam Keshavarz	3d
-Maryam Khakimzhanova	3W
+Maryam Khakimzhanova	3Wǵ
 Maryam Khodarahmi	3ad
 Maryam Khoshsokhan-Mozaffar	3cy
 Maryam Madjidi	3W
@@ -222,9 +223,9 @@ Maryam Myika Day	3Wad
 Maryam Naderifar	3cy
 Maryam Najd	3p
 Maryam Namazie	2W
-Maryam Nami	3EFgj
+Maryam Nami	3EFgjǬ
 Maryam Nemazee	3W
-Maryam Noor	3a
+Maryam Noor	3aǴ
 Maryam Norouzi	3Eī
 Mary Amoateng	3EK
 Maryam Omar	3E
@@ -234,7 +235,7 @@ Maryam Palizban	3Wa
 Maryam Payandeh	3cy
 Maryam Pirband	3d
 Mary Amponsah	3EFj
-Maryam Rahimi	3EFj
+Maryam Rahimi	3EFjǬ
 Märyäm Raxmanqolova	3m
 Maryam Rouhparvar	3m
 Maryam Saadat	3a
@@ -244,7 +245,7 @@ Maryam Saeidi	3ES
 Maryam Saemi-Komsari	3cy
 Maryam Safarova	3E
 Maryam SafiKhani	3a
-Maryam Salama	3W
+Maryam Salama	3Wǵ
 Maryam Saleh	3am
 Maryam Salour	3s
 Maryam Samet	3E
@@ -259,7 +260,7 @@ Maryam Shirzad	3a
 Maryam Solgi	3E
 Maryam Soltani	3a
 Maryam Soltanova	3hm
-Maryam Sullivan	3W
+Maryam Sullivan	3Wǵ
 Maryam Sultanovna Isaeva	3W
 Maryam Supraba	3a
 Maryam Talebi	3E
@@ -286,7 +287,7 @@ Maryan Ainsworth	3WĔě
 Maryana Ivanishyn	3EFj
 Maryana Kozyreva	3Wp
 Maryana Lysenko	3Ĕ
-Maryana Marrash	2W
+Maryana Marrash	2Wǵ
 Maryana Naumova	3E
 Maryana Polteva	3a
 Maryana Ro	3am
@@ -296,8 +297,8 @@ Maryana Viarbitskaya	3E
 Maryana Yakovlevna Fideleva	3d
 Maryan Bakalarczyk	3EF
 Maryan Belenky	3W
-Maryan Borkowski	3EF
-Mary Anderson	1WacĴ
+Maryan Borkowski	3EFǢ
+Mary Anderson	1WacĴǷǽ
 Mary Anderson Marshall	1Ĕ
 Mary Andersson	1EFWj
 Mary Berkeley|Mary Andray Berkeley	3Eī
@@ -310,9 +311,9 @@ Mary Angel	1m
 Mary Angela Dickens	3W
 Maryan Hary	3EĬ
 Maryan Hyzner	3E
-Mary Anita Loos|Mary Loos	3Wa
+Mary Anita Loos|Mary Loos	3WaǷ
 Mary Anjelay Pelaez	3E
-Maryan Marresch	3EF
+Maryan Marresch	3EFǢ
 Maryan Marushchak	3EFg
 Maryan Mysyk	3EF
 Mary Anna Barbey	3Wě
@@ -331,11 +332,11 @@ Mary Ann Ashford	3W
 Mary Ann Atwood|Mary Anne Atwood	3W
 Mary Ann Augustin	3cl
 MaryAnn Baenninger	3ě
-Mary Ann Baker	1W
+Mary Ann Baker	1Wǵ
 Mary Ann Bell	1e
 Mary Ann Bickerdyke	3Ĕ
 Mary Ann Booth	3cly
-Mary Ann Browne	3W
+Mary Ann Browne	3Wǵ
 Mary Ann Brown Patten	3E
 Mary Ann Burnett	3Wcly
 Mary Ann Caws	3ě
@@ -368,7 +369,7 @@ Mary Anne ° Cust	3W
 Mary Anne de Boisblanc	3p
 Mary Anne Driscoll	3mĀĨ
 Mary Ann Edwards	1a
-Mary Anne Emmet	3W
+Mary Anne Emmet	3Wǵ
 Mary Anne Everett Green	3Wě
 Mary-Anne Fahey	3a
 Mary Ann E. Feist	3cly
@@ -399,11 +400,11 @@ Mary Anne Mohanraj	3W
 Mary-Anne Monckton	3EG
 Mary-Anne Musonda	3E
 Mary Anne O'Connor	3EKW
-Mary-Anne Poole	3EFj
+Mary-Anne Poole	3EFjǬ
 Mary Anner	3a
 Mary Anne Raywid	3W
 Mary Anne Rogers	1cy
-Mary Anne Sadlier	3W
+Mary Anne Sadlier	3Wǵ
 Mary Anne Schimmelpenninck	3W
 Mary Anne Schweitzer	3E
 Mary-anne Scott	3WĴ
@@ -424,7 +425,7 @@ Mary-Anne Williams	3cl
 Maryanne Wolf	3cyě
 Mary Ann Yates|Mary Anne Yates	3a
 Marianne Zéhil|Maryanne Zéhil	3d
-Mary-Ann Ezenagu	3EFj
+Mary-Ann Ezenagu	3EFjǪ
 Mary Ann Faulkner Thomson	3Wm
 Mary Ann Feldman	3W
 Mary Ann Fisher	3d
@@ -434,7 +435,7 @@ Mary Ann Gomes	1EX
 Mary Ann Greene	3W
 Mary Ann Hanway	3W
 Mary Ann Hardy	3p
-Mary Ann Harris Gay	3W
+Mary Ann Harris Gay	3Wǵ
 Mary Ann Hawkins	3ES
 Mary Ann Hayward	3Eĭ
 Mary Ann H. Dodd	3W
@@ -445,7 +446,7 @@ Mary Ann Horton	3c
 Mary Ann Hutton	3W
 Mary Annie Sloane	3p
 Mary Anning	1cy
-Mary Ann Jackson	1ar
+Mary Ann Jackson	1arǷ
 Mary Ann Joyce-Walter	3m
 Maryann Karinch	3W
 Maryann Kelechukwu	3EV
@@ -457,13 +458,13 @@ Mary Ann Knight	3Wp
 Mary Ann Lee	1n
 Mary Ann Leight Harris	3E
 Mary Ann Lyth	3W
-Mary Ann Maitland	3W
+Mary Ann Maitland	3Wǵ
 Mary Ann Mantell	3cy
 Mary Ann Martin	1W
 Mary Ann McCall	3mĀ
 Mary Ann McSweeney	3m
 MaryAnn Mihychuk	3cl
-Mary Ann Mobley	2am
+Mary Ann Mobley	2amǴǷ
 Mary Ann Murphy	1a
 Mary Ann Nagel	3m
 Mary Ann Neeley	3Wě
@@ -476,7 +477,7 @@ Mary Ann Ottinger	3cy
 Mary Ann Pascal	1a
 Mary Ann Paton	3Om
 Mary Ann Pedrosa	3bp
-Maryann Plunkett	3am
+Maryann Plunkett	3amǷ
 Mary Ann Radcliffe	3W
 Mary Ann Redmond	3m
 Maryann Richardson	3E
@@ -510,23 +511,23 @@ Maryan Pyrozhok	3mp
 Maryan Ribas	3p
 Mary Ansell	3Wa
 Maryan Shunevich	3m
-Maryan Shved	3EF
-Maryan Synakowski	3EF
+Maryan Shved	3EFǠ
+Maryan Synakowski	3EFǢ
 Maryanthe Malliaris	3clt
 Mary Antin	2W
 Mary Antoinette Brown-Sherman	3W
 Mary Antoinette Doolittle	3W
 Mary Antoinette Rivero	3E
 Mary Antonia Wood	3s
-Maryan Wisnieski|Maryan Wisniewski	2EF
+Maryan Wisnieski|Maryan Wisniewski	2EFǢǮ
 Maryan Zakalnytskyy	3Eī
 Maryan Žurek	3ps
 Marya Obydenna	3W
 Mary Apick	3ad
 Mary Appleseth	3a
 Mary Aquinas Monaghan	3Ĕ
-Mary Archer	3cl
-Mary Arden	3a
+Mary Archer	3clǽ
+Mary Arden	3aǷ
 Mary A. Reardon	3p
 Mary Argo	3cl
 Mary A. Ripley	3W
@@ -537,12 +538,12 @@ Mary Arrigan	3W
 Mary Artemisia Lathbury	3W
 Mary Ashley	3p
 Mary Ashley Stevenson	3EK
-Mary Ashley Townsend	3W
+Mary Ashley Townsend	3Wǵ
 Mary Ashton	3a
 Mary Ashun	3W
 Mary Asiride	3ad
 Mary Astell	2Wf
-Mary Astor	1WĶ
+Mary Astor	1WĶǷ
 Mary A. Swift	3Wcl
 Maryati Affandi	3p
 Mary Atieno Ominde	3m
@@ -566,6 +567,6 @@ Mary Aylwin Cotton|Molly Cotton	3c
 Mary Ayubi	3d
 Mary Azarian	3WĴ
 Marya Zarif	3d
-Marya Zaturenska	3W
+Marya Zaturenska	3Wǵ
 Maryja Sinkewitsch|Marya Zinkevich	3a
 Mary Azrael	3W

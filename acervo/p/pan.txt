@@ -1,10 +1,18 @@
+Pană	3Ȅ
 Panachai Sriariyarungruang	3a
 Panachai Worasaktayanan	3E
 Panache Culture	3ā
 Panadda Ruangwut	3Dam
 Panadda Wongphudee	3a
-Panainos|Panaenus	3ps
+Panadero	3Ȃ
+Panainos|Panaenus	3psǻ
 Panaetius	3ct
+Panécio de Rodes|Panaetius	2Wǻ
+Panaetius of Leontini	3ǻ
+Panaev	3Ȅ
+Panafieu	3ȃ
+Panagaris	3ȁ
+Panaget	3ȃ
 Panagiota Antonopoulou	3E
 Panagiota Argyriou	3EFj
 Panagiota Argyropoulou	3E
@@ -99,7 +107,7 @@ Panagiotis Kalombratsos	3ES
 Panagiotis Kaloudis	3c
 Panagiotis Kambas	3E
 Panagiotis Kampouridis	3E
-Panagiótis Kanellópulos|Panagiotis Kanellopoulos	2Wfě
+Panagiótis Kanellópulos|Panagiotis Kanellopoulos	2Wfěǽ
 Panagiotis Kapodistrias	3Wad
 Panagiotis Karachalios	3EF
 Panagiotis Karanikolas	3EF
@@ -121,12 +129,12 @@ Panagiotis Keloglou	3EĬ
 Panagiotis Kermanidis	3EF
 Panagiotis Kharamis	3E
 Panagiotis Khatzistathis	3Eī
-Panagiotis Kikianis	3EF
+Panagiotis Kikianis	3EFǬ
 Panagiotis Koïberoglou	3EFg
 Panagiotis Kokontines	3m
 Panayiotis Kokoras|Panagiotis Kokoras	3m
 Panagiotis Kondylis	3Wf
-Panagiotis Kone	2EF
+Panagiotis Kone	2EFǯ
 Panagiotis Konstantinidis	3EF
 Panagiotis Konstantinopoulos	3EF
 Panagiotis Kontaxakis	3Eī
@@ -196,6 +204,7 @@ Panagiotis Petrakis	3am
 Panagiotis Petras	3EF
 Panagiotis Petroulakis	3Eī
 Panagiotis Pikilidis	3E
+Panagiotis Pikrammenos	2Ǻ
 Panagiótis Pipinélis	3W
 Panagiotis Plavoukos	3EF
 Panagiotis Polizoakis|Joti Polizoakis	3E
@@ -208,7 +217,7 @@ Panagiotis Psomiadis	3E
 Panagiotis Rafailidis	3m
 Panagiotis Rampavilas	3EF
 Panagiotis Retelas	3EVī
-Panagiotis Retsos	2EF
+Panagiotis Retsos	2EFǪǭ
 Panagiotis Rhodios	3W
 Panagiotis Roumeliotis	3EVě
 Panagiotis Salamalakis	3W
@@ -221,7 +230,7 @@ Panagiotis Skoufos	3EF
 Panagiotis Sofianopoulos	3EF
 Panagiotis Sophianopoulos	3Ĕ
 Panagiotis Sotiris	3Wf
-Panagiotis Soutsos	3W
+Panagiotis Soutsos	3Wǵ
 Panagiotis Spiliotopoulos	3ĝ
 Panagiotis Spyropoulos	3EF
 Panagiotis Spyrou	3E
@@ -232,14 +241,15 @@ Panagiotis Stroubakos	3Eī
 Panagiotis Stylianopoulos	3EF
 Panagiotis Symelidis	3EF
 Panagiotis Synodinos	3W
-Panagiotis Tachtsidis	2EF
+Panagiotis Tachtsidis	2EFǯ
 Panagiotis Tarinidis	3E
 Panayiotis Tetsis|Panagiotis Tetsis	3p
 Panagiotis Thanassoulis	3a
 Panagiotis Therianos	3EU
 Panagiotis Toundas	3m
 Panayotis Tournikiotis|Panagiotis Tournikiotis	3r
-Panagiotis Triadis	3EF
+Panagiotis Trempelas	3ǹ
+Panagiotis Triadis	3EFǣ
 Panagiotis Triantafyllou	3E
 Panagiotis Trisokkas	3EK
 Panagiotis Trivoulidas	3Eī
@@ -260,9 +270,9 @@ Panagiotis Vasilopoulos	3EK
 Panagiotis Ventouris	3EF
 Panagiotis Verdes	3c
 Panagiotis Vichos	3m
-Panagiotis Vlachodimos	3EF
+Panagiotis Vlachodimos	3EFǣ
 Panagiotis Vosniadis	3EFg
-Panagiotis Vouis	3EF
+Panagiotis Vouis	3EFǬ
 Panagiotis Voukelatos	3EĬ
 Panagiotis Xanthakos	3E
 Panagiotis Xoblios	3EF
@@ -284,10 +294,11 @@ Panah Huseyn	3ě
 Panahi Makulu	3W
 Panah Panahi	3d
 Panai	3m
-Panai Kongpraphan	3EF
+Panai Kongpraphan	3EFǬ
 Panaĭot Atanasov Gindev	3f
 Panaiotis	3m
-Panait Cerna	3Wf
+Panait	3Ȅ
+Panait Cerna	3Wfǵ
 Panait Ion|Ion Panait	3EF
 Panait I. Panait	3c
 Panait Istrati	2W
@@ -305,9 +316,10 @@ Panajotis Kucalas	3EF
 Panajotis Nikolau	3E
 Panajot Kirow|Panayot Kirov	3E
 Panajot Krstević Đinoski	3p
-Panajot Pano	2EF
+Panajot Pano	2EFǮ
 Panajot Papakostopulos	3Ĕ
 Panajot Plaku	3ĝ
+Panák	3Ȅ
 Panaka Jirasuttayaporn	3cy
 Panalee Varunwongse	3a
 Panam	3am
@@ -320,27 +332,34 @@ Panama Red	3m
 Panamarenko	3Wps
 Panameduthathil Thomas Cherian	3cy
 Panam Percy Paul	3m
+Panamuwa	3ǻ
+Panamuwa II	3ǻ
 Pan An-bang	3a
 P. Anandan	3c
 Pananmal Punjabi	3E
 Pan Anzi	3d
 Panapasa Balekana	3m
+Panarello	3Ǿ
 Panaretus	3f
+Panariello	3Ǿ
+Panarin	3Ȅ
 Panas Byjnyi	3m
 Panas Fedenko	3Wě
 Panashe Chigumadzi	3Wě
 Panashe Dube	3m
-Panashe Madanha	3EF
-Panashe Mutimbanyoka	3EF
+Panashe Madanha	3EFǪǬ
+Panashe Mutimbanyoka	3EFǪ
 Panashe Muzambe	3E
 Panas Karabinevych	3a
 Panas Kochura|Panas Kočura	3W
 Panas Myrnyi	2W
+Panasov	3Ȅ
 Panas Saksahanskyj|Panas Saksahansky	3Wad
 Panasuyo	3m
 Panas Yarmolenko	3p
 Panatda Komaratat	3a
-Panat Kittipanuwong	3EF
+Panat Kittipanuwong	3EFǬ
+Panatta	3Ǿ
 Panawan Sriwalosakul	3a
 Panawat Jantasila	3EF
 Panawat Prabsamornchai	3EF
@@ -360,6 +379,7 @@ Panayiotis Marangos	3EF
 Panayiotis Pafilis	3cy
 Panayiotis Panayiotou	3EF
 Panayiotis Pounnas	3EF
+Panayiotis Simopoulos	3Ǵ
 Panayiotis Spyrou	3EF
 Panayiotis Trigas	3cy
 Panayiotis Zavos	3cy
@@ -380,7 +400,9 @@ Panayotis Panagopoulos	3EX
 Panayotis Pascot	3Wa
 Panayótis Skouroliákos	3a
 Panayot Kenkov	3ad
-Panayot Panayotov	2EFadmpĒ
+Panayotov	3Ȅ
+Panayotova	3Ȅ
+Panayot Panayotov	2EFadmpĒǮ
 Panayot Pipkov	3ahm
 Panayot Rozov	3EF
 Panayot Slavchev	3mĨ
@@ -394,12 +416,15 @@ Pan Binlong	3a
 Pan Bouyoucas	3Wp
 Pancadinha	3ĳ
 Panca Heim	3cy
+Pancake	3ȁ
 The Pancakes	3m
 Pancal 15	3m
+Pance	3Ȅ
 Panče Georgievski	3CEF
 Panče Kumbev	3CEF
 Panče Pešev	3m
 Pance Pondaag	3m
+Panceri	3Ǿ
 Panče Ristevski	3EF
 Pancerne Rowery	3ċ
 Panče Stojanov	3CEF
@@ -424,13 +449,17 @@ Panchanan Roy Chowdhury	3W
 Panchanan Tarkaratna	3W
 Pan Chang-Jiang	3a
 Panchan Rina	3EU
-Pan Chaoran	3EF
+Pan Chaoran	3EFǬ
 Pan Chengbiao	3ct
 Pan Chengdong	3ct
 Pan Cheng-tsung	3E
 Pan Chengzhang	3ě
+Panchenko	3Ȅ
 Panchen Sonam Dragpa	3W
+Pancher	3ȃ
+Pancheri	3Ǿ
 Pancheti Koteswaram	3c
+Panchev	3Ȅ
 Panchi Bora	3a
 Pan Chieh Chen	3cy
 Pan Chieh-Kai	3EĮ
@@ -438,7 +467,9 @@ Pan Chien-hung	3E
 Pan Chih Fang	3EĮ
 Panchii Yamauchi	3EM
 Panchiko	3m
+Panchin	3Ȅ
 Pan Chin-Yu	3a
+Panchishko	3Ȅ
 Panchito Alba	3a
 Panchito Aranaz	3amĨ
 Panchito Cao	3m
@@ -465,7 +496,7 @@ Pancho Demmings	3a
 Pancho Dorev	3ě
 Pancho Fierro	3p
 Pancho Flores	3p
-Pancho Gonzales	2CF
+Pancho Gonzales	2CFǘǢ
 Pancho Guedes	3prs
 Pancho Guerra-García	3p
 Pancho Guerrero	3d
@@ -491,30 +522,41 @@ Pancho Vaskov	3Ĕ
 Pancho Villa	1EU
 Pancho Vladigerov	2hmĨ
 Pancho Walthall	3ET
-Panchu Arunachalam	3Wdm
+Panchu Arunachalam	3Wdmǵ
 Panchugopal Mallik	3W
 Panchu Gopal Mukhopadhyay	3W
 Panchulal Ghosh	3W
-Panchulo	3EF
+Panchulo	3EFǦ
 Pan Chung-wei	3EĮ
 Pan Chun-jung	3EĮ
+Panchyshyn	3Ȅ
+Panciu	3Ȅ
+Panckow	3ǿ
 Pancles of Tenos	3E
+Pancraç de Portvendres	3ǻ
 Pancrace Bessa	3cpy
 Pancrace ROYER|Joseph-Nicolas-Pancrace Royer	3hm
 Pancracio Celdrán	3W
-Pancrácio de Taormina|Pancras of Taormina	3ė
+Pancrácio de Taormina|Pancras of Taormina	3ėǻ
 Pancracio Loureiro d'Abbadia	3m
 Pancrácio Pfeiffer|Pankratius Pfeiffer	3f
+São Pancrácio|Pancras of Rome	2ǻ
 Pancras Otoo Papi	3EF
 Pancrates	2Wm
-Pancrates of Alexandria	3W
-Pancrates of Athens	3f
+Pancrates of Alexandria	3Wǻ
+Pancrates of Athens	3fǻ
 Pankratius Grueber|Pancratius Grueber	3ps
+Pancrazia	3Ȋ
+Pancrazio	3Ȋ
 Pancrazio Jacovetti da Calvi	3p
 Pancraz Koerle|Pancraz Körle	3p
 Pancraz Krüger|Pankraz Krüger	3W
+Pancu	3Ȅ
+Pănculescu	3Ȅ
 Pancy Chan	3a
 Pancy Lau	3m
+Pánczél	3Ȅ
+Pańczyk	3Ȅ
 Panda Bear	3muĨ
 Panda da Panda	3m
 Panda Dragon	3m
@@ -522,7 +564,7 @@ Panda Dub	3m
 Panda Eyes	3Dm
 Pan Daijing	3m
 Pandalam Balan	3m
-Pandalam Kerala Varma	3W
+Pandalam Kerala Varma	3Wǵ
 Pandalam Sudhakaran	3Wm
 Pan Dandan	3ES
 Pandara Valappil Madhusoodanan	3cly
@@ -530,29 +572,34 @@ Pandari Bai	3a
 Pan Dawei	3p
 Panday	3E
 Panda Yamada	3Wmĩ
+Pande	3ȁ
+Pandea	3Ȅ
 Pande Eftimov	3W
 Pan Dehui	3ct
 Pandelela Rinong	2EN
 Pandeli Koçi	3W
+Pandeli Majko	2Ǻ
 Pandelis Karayorgis	3mĀĨ
-Pandeli Sotiri	3W
+Pandeli Sotiri	3Wǵ
 Pandelis Papadopoulos	3ET
-Pandelis Prevelakis	3W
+Pandelis Prevelakis	3Wǵ
 Pandeli Xhaho	3EF
 Pandel Savic	3EĪ
 Pande Manojlov	3W
 Pandemonio	3m
 Pandemonium	3mċ
 Pande Petrovski	3Wĝ
+Pander	3ǿ
 P. Anderson Graham	1W
-Pandey Bechan Sharma	3W
+Pandey Bechan Sharma	3Wǵ
 Pandey Kapil	3W
 Pandharinathacharya Galagali	3W
 Pandharinath Sawant	3W
 Pandhi Nankanvi	3W
-Pandi	3Wa
+Pandi	3Waǵ
 Pandiá Calógeras	3ckěĳ
-Pandi Ahmad Lestaluhu	3EF
+Pandi Ahmad Lestaluhu	3EFǬ
+Pandiani	3ǾȂ
 Pandiarajan	3ad
 Pandiarajan Srinivasan	3cy
 Pandie James	3W
@@ -583,7 +630,7 @@ Pandit Maniram	3m
 Pandit Motiram	3m
 Pandit Narasimhalu Vadavati	3m
 Pandit Narayan Singh Giyani	3W
-Pandit Narendra Sharma	3Wm
+Pandit Narendra Sharma	3Wmǵ
 Pandit Niranjan Prasad	3m
 Pandi Toçe	3a
 Pandit Parameshwar Hegde	3m
@@ -597,18 +644,24 @@ Tejendra Majumdar|Pandit Tejendra Narayan Majumdar	3m
 Pandit Venkatesh Kumar	3m
 Pandius	3s
 Pandiyan	3a
-Pandiyan Ukkira Peruvaludhi	3W
+Pandiyan Ukkira Peruvaludhi	3Wǵ
 Pandji Pragiwaksono	3Wadm
+Pando	3Ȃ
 Pando Jankulovski	3EF
 Pando Kiselinchev	3s
 Pando Kolevski	3W
-Pandolfo Collenuccio	3Wě
+Pandolfa	3Ȋ
+Pandolfi	3Ǿ
+Pandolfini	3Ǿ
+Pandolfo	3Ȋ
+Pandolfo Collenuccio	3WěǵǼ
 Pandolfo Fancelli	3s
 Pandolfo Reschi	3p
 Pan Dongdong	3E
 Pando Pandov	3EK
 Pandora Boxx	3a
 Pandora Clifford	3a
+Pandora Gibson	3ǳ
 Pandora Nåtby	3E
 Pandora Nox	3Dm
 Pandora Pann	3c
@@ -616,15 +669,17 @@ Pandora Reinecke	3cly
 The Pandoras	3m
 Pandora's Box	36m
 Pando Sidov	3E
-Pandrósion	3clt
+Pandrósion	3cltǻ
 Pandu	3a
 Pandu Asmoro Galar	3E
+Pandukabhaya of Anuradhapura	3ǻ
 Pandu Kartawiguna	3Ğ
 Pandu Khade	3E
 Pandula Andagama	3Wě
-Panduleni Nekundi	3EF
+Panduleni Nekundi	3EFǪ
 Pandulf of Capua	3W
 Pandulf of Pisa	3Wě
+Pandur	3Ȅ
 Pandurangashram	3W
 Pandurang Bhangui	3W
 Pandurang Damodar Gune	3W
@@ -637,34 +692,48 @@ Pandurang Salgaonkar	3E
 Pandurang Shastri Athavale	3f
 Pandurang Vasudeo Sukhatme	3ct
 Pandu Sukarya	3Eī
+Panduvasdeva of Upatissa Nuwara	3ǻ
 Pandu Wiguna	3EK
 Pandu Winoto	3am
-Panécio de Rodes	2W
+Pandža	3Ȅ
+Paneb	3ǻ
 Panegírio	3f
+Panek	3Ȅ
 Panel Guerrier	3EF
+Panelo	3Ȃ
+Panera	3Ȃ
 Paner Baguga	3ET
 Panerselvam Yuvaaraj	3Eī
+Panet	3ȃ
 Panetoz	3m
+Panetta	3Ǿȁ
+Panetti	3Ǿ
+Panettiere	3Ǿ
 Pa Neumüller	3a
+Panezhda	3Ȅ
 Pan Fei	3E
 Pan Feihong	3ES
 Pan Fengxia	3a
 Pan Fengzhen	3E
+Panfil	3ǿ
+Panfilo	3Ȋȋ
 Panfilo Castaldi	3Ĕ
-Pânfilo de Alexandria|Pamphilus of Alexandria	3Ĕ
+Pânfilo de Alexandria|Pamphilus of Alexandria	3Ĕǻ
 Pânfilo de Carvalho	3ĳ
-Pânfilo de Cesareia|Pamphilus of Caesarea	2ė
+Pânfilo de Cesareia|Pamphilus of Caesarea	2ėǻ
 Pánfilo de Narváez	2Q
-Pánfilo Escobar	3CEF
+Pánfilo Escobar	3CEFǫ
 Panfilo Gentile	3Wě
 Panfilo Nuvolone	3p
-Panfilo Sassi	3W
+Panfilo Sassi	3WǵǼ
+Panfilow|Panfilov	3Ȅ
 A Pang	3a
-Pang	3m
+Pang	3mȅ
 PangaeaPanga	3Eīį
 Pangal Andrade	3E
 Pangambam Nilakomol Singh	3E
 Pan Gaoqin	3Eī
+Pangaro	3Ǿ
 Pang Bingxun	3ĝ
 Pang Chai-sip	3p
 Pang Cheh Chang	3E
@@ -675,11 +744,14 @@ Pang Chun-dok	3E
 Pang Chung	3E
 Pang Chun-ting	3m
 Pang Chuyuan	3E
+Pang De	3ǻ
+Pan Geng	2ǻ
 Pangeran Lantang	3a
 Pangeran Siahaan	3W
+Pangerc	3Ȅ
 Pang Eun-jin|Bang Eun-jin	3ad
-Pang Fengyue	3EFj
-Panggih Prio	3EFg
+Pang Fengyue	3EFjǬ
+Panggih Prio	3EFgǬ
 Pang Gwang-chol	3EF
 Pang Hanchen	3a
 Pang Hang Ying	3a
@@ -692,8 +764,10 @@ Pang Im	3W
 Pangiota Kourti	3EK
 Pangi Syarwi Chaniago	3c
 Pang Janice Cheung Ling	3a
+Pang Ji	3ǻ
 Pang Jiaying	3EN
 Pang Jin	3E
+Pang Juan	3ǻ
 An Pangjun	3fĝ
 Pang Jun	3p
 Pang Kam Chuen	3EF
@@ -702,22 +776,26 @@ Pang Kum-chol	3E
 Pangky Suwito	3a
 Pang Long	3m
 Pang Lotsāwa Lodro Tenpa	3W
+Pang Meng	3ǻ
 Pangnasith Phettikone	3EF
 Pango	3am
 Pan Gongkai	3p
+Pangonis	3Ȅ
 Pang Panpan	3EG
 Pang Qianyu	2E
 Pang Qing	2E
 Pang Qiong	3E
 Pang Qi-qing	3cy
+Pangrác	3Ȅ
 Pang Ryang	3cy
 Pang Sheng Jun	3EN
 Pang Siang Hock	3EF
 Pang Soo-won	3E
 PangSu	3į
 Pang Tao	3EX
+Pang Tong	2ǻ
 Pangtor Por.Lakboon	3EU
-Pang Tsz Kin	3EFg
+Pang Tsz Kin	3EFgǬ
 Pan Guang	3ě
 Pan Guangdan	3Wě
 Pan Guangwu	3W
@@ -734,7 +812,7 @@ Pang Yongying	3E
 Pang Yuet Mui	3E
 Pang Yunqi	3m
 Pang Zhenglin	3EK
-Pang Zhiquan	3EF
+Pang Zhiquan	3EFǬ
 Pang Zhonglu	3W
 Pan Hai-tian	3W
 Pan Halippa	3Wct
@@ -746,10 +824,15 @@ Pan Hong	3am
 Pan Honghai	3p
 Pan Huang	3cy
 Pan Hung-ming	3E
+Panhuysen	3Ȇ
 Pan Hwai-tzong	3c
+Pani	3ǲ
 Pania	3m
+Paniagua	3Ȃ
 Pānia Papa	3E
-Paniássis|Panyassis	2W
+Pania Rose	3Ǵ
+Paniássis|Panyassis	2Wǵǻ
+Pani Bottle	3ǲ
 Pani Bronya	3p
 Panic	3Dmċ
 Panican Whyasker	3m
@@ -769,6 +852,7 @@ The Panics	36m
 Panic Shack	3m
 Panic Smile	3ċ
 Panida Khamsri	3E
+Panier	3ǿ
 Pani Galewska	3m
 Pan Igari	3mĩ
 Panikk	3m
@@ -784,43 +868,50 @@ Panikos Krystallis	3CEF
 Panikos Papadopoulos	3EF
 Panikos Rimis	3E
 Panikulangara Antony Jose	3cy
+Panikvar	3Ȅ
 P. Anil	3d
+Panine|Panin	3Ȅ
 PANINARO 30	3mĨ
-Panin Boakye	3EF
-Pānini	1W
+Panin Boakye	3EFǪ
+Pānini	1Wǻ
 Panini Tennekoon	3r
 Paniny Mick	3p
 Panio Gianopoulos	3W
 Panipak Wongpattanakit	2E
-Paniphon Kerdyam	3EF
-Panipol Kerdyam	3CEF
+Paniphon Kerdyam	3EFǬ
+Panipol Kerdyam	3CEFǬ
 Panisara Yang	3am
 Panishee Mdudu	3m
 Panissara Phimpru	3a
-Panitan Budkaew	3a
+Panitan Budkaew	3aǴ
 Panita Tumwattana	3a
 Panitchaphon Teeraratsakul	3E
 Panithapu Nageswara Rao	3d
 Pani Tri	3EFj
+Panitz	3ǿ
+Panizo	3Ȃ
+Panizza	3Ǿ
 Paniz Zade	3a
+Panizzi	3Ǿ
 Panjabi By Nature	3m
 Panjabi MC	3Dm
 Panjal Unnikrishnan	3m
 Panje Mangesharaya	3W
 Panje Mangesh Rao	3W
-Pan Jia	3EF
+Pan Jia	3EFǬ
 Panji Ahmad Maulana	3E
 Pan Jiahua	3ě
-Pan Jiajun	3EF
+Pan Jiajun	3EFǬ
 Pan Jiamin	3E
 Pan Jianwei|Jian-Wei Pan	3cy
 Pan Jiazheng	3W
 Pan Jingli	3Om
 Pan Jingshu	3p
 Panji Saputra	3a
-Panji Utama	3W
+Panji Utama	3Wǵ
 Panji Zoni	3a
 Panju	3a
+Pan Jun	3ǻ
 Pan Junhua	3c
 Panka Dúl	3EK
 Pankae Phongarn	3E
@@ -836,7 +927,7 @@ Pankaj Dharmani	3E
 Pankaj Dheer	3ad
 Pankaj Dubey	3W
 Pankaj Ghemawat	3ě
-Pankaj Gupta	3CEF
+Pankaj Gupta	3CEFǬ
 Pankajini Bose	3W
 Pankaj Jain	3W
 Pankaj Jal	3m
@@ -853,11 +944,11 @@ Pankaj Kumar Rajak	3E
 Pankaj Manubhai Zaveri	3E
 Pankaj Mehta	3c
 Paṅkaj Miśra|Pankaj Mishra	2W
-Pankaj Moula	3EF
+Pankaj Moula	3EFǬ
 Pankaj Mullick	3m
 Pankaj Naram	3Ĕ
 Pankaj Parashar	3d
-Pankaj Rag	3Wcě
+Pankaj Rag	3Wcěǵ
 Pankaj Raj	3m
 Pankaj Rao	3E
 Pankaj Roy	3E
@@ -871,46 +962,60 @@ Pankaj Udhas	2m
 Pankaj Vashisht	3W
 Pankaj Zaveri	3E
 Panka Kovács	3a
+Pankanin	3Ȅ
 Panka Pelishek	3mĨ
+Pankau	3ǿȄ
 PanKe Shava	36m
+Pankevych	3Ȅ
+Pankey	3ȁ
 Pan Ke-yin	3ad
 Pan Kezhen	3c
 Pankhuri Awasthy	3a
 Pankhuri Gidwani	3a
+Pankiewicz	3Ȅ
+Pankin	3Ȅ
 Pankit Thakker	3a
-Panko	3m
+Pankivskyi	3Ȅ
+Panko	3mȄ
 Panko Anchev	3f
-Pankorn Atirattana	3EF
+Pankoke	3ǿ
+Pankorn Atirattana	3EFǬ
 Pan Kou-ang	3E
+Pankov	3Ȅ
 Pankow	36m
 Pankracije Barac	3EK
 Pankracij Gregorc	3W
 Pankratīĭ Sumarokov	3W
 Pankratios of Athens	3E
-Pankraz Labenwolf	3s
+Pankratov	3Ȅ
+Pankratz	3ǿ
+Pankraz Labenwolf	3sǼ
 Pankraz Müller	3p
 Pankraz Schuk	3W
 Pankraz Wagner	3s
 Pankrti	3mċ
+Panksepp	3Ȅ
 Pan Kuan	3c
 Pan Kuan-Han	3EK
 Pankun	3a
 Panky Trinidad	3m
 Pan Lang	3W
-Pan Lei	2EWd
+Pan Lei	2EWdǵ
 Pan Li	3Ecy
 Pan Li-Chi	3E
 Pan Li-chun	3E
-Pan Lina	3EFj
+Pan Lina	3EFjǬ
 Pan Lingling	3a
 Pan-Long Wu	3cy
 Pan Lusheng	3p
 Pan Lynx	3m
 Panmana Ramachandran Nair	3W
+Pan Maoming	3ǻ
 Pan Mei Chen	3m
 Panmela Castro	3p
 Pan Mengyang	3W
-Pan M. Vizirescu	3W
+Pan M. Vizirescu	3Wǵ
+Pann	3ǿ
 Panna Bartha	3ET
 Panna Cinka	3m
 Panna Csépe	3E
@@ -926,7 +1031,8 @@ Pannalal Ghosh	3m
 Pannalal Jain	3f
 Pannalal Patel	3WĴ
 Pan Nalin	3d
-Panna Naik	3W
+Pannam	3ȁ
+Panna Naik	3Wǵ
 Pannarai Pansiri	3C
 Pannarat Thanapolboonyaras	3Eĭ
 Panna Rittikrai	3ad
@@ -934,7 +1040,7 @@ Panna Simon	3a
 Panna Sinkó	3E
 Panna Szabó	3E
 Pannatat Prempree	3EF
-Pannathon Mungmai	3EF
+Pannathon Mungmai	3EFǬ
 Pannathon Prasitthiwet	3EF
 Panna Tiba	3E
 Panna Udvardy	3ET
@@ -942,30 +1048,32 @@ Panna Ugrai	3EN
 Panna Virágh	3a
 Pannawit Thongnuam	3E
 Pannel Egboh	3EĪ
-pannenkoek2012	3į
+Pannemaker	3ǿ
+pannenkoek2012	3įǲ
 Pann Hongswadhi	3E
 Pannie Kianzad	3EMU
+Panni Epres	3Ǵ
 Pannin Charnmanoon	3a
 Pannipa Tian	3cy
 Panni Puskás	3W
-Pannisseri Nanu Pillai	3W
+Pannisseri Nanu Pillai	3Wǵ
 Pånnivågn	3m
 Pannkaj Kattaria	3m
 Pannon Children's Choir	3m
 Pannonia Allstars Ska Orchestra	3mā
 Pannonica de Koenigswarter	3Wp
-Pannuccio dal Bagno Pisano	3W
+Pannuccio dal Bagno Pisano	3Wǵ
 Pannuru Sripathy	3p
 Panny Glowscki	3E
-Panny Nikas	3EF
+Panny Nikas	3EFǬ
 Pano Capéronis	3EN
 Panodorus of Alexandria	3Wě
 Pano Kondo	3p
 Panólbio|Panolbius	3W
 Panomkorn Pladchurnil	3ET
-Panomkorn Saisorn	3EF
+Panomkorn Saisorn	3EFǬ
 Panom Lagsanaprim	3EN
-Panomporn Puangmalai	3EF
+Panomporn Puangmalai	3EFǬ
 Panomroonglek Kratingdaenggym	3EU
 Panomrunglek Chor.Sawat	3EU
 Panomtuanlek Hapalang	3EU
@@ -977,7 +1085,7 @@ Panopticon	3m
 Pano Qirko	3EFg
 Panorea Ntala	3EK
 Panos Aravantinos	3p
-Panos Armenakas	3EF
+Panos Armenakas	3EFǬ
 Panos Charalambous	3p
 Panos Constantinou	3EFg
 Panos Deloukas	3cy
@@ -1000,7 +1108,7 @@ Panos Karan	3mĨ
 Pános Karavías	3W
 Panos Karavousanos	3a
 Panos Karkanevatos	3d
-Panos Karnezis	3W
+Panos Karnezis	3Wǵ
 Panos Katseris	3EF
 Panos Kiamos	3mĒ
 Panos Kontellis	3W
@@ -1020,7 +1128,7 @@ Panos N. Panagiōtounēs	3W
 Panos N. Tzelepēs	3Wr
 Panos Papadopoulos	3ae
 Panos Papadopulos	3a
-Panos Paparrigopoulos	3W
+Panos Paparrigopoulos	3Wǵ
 Panos Papasoglu	3ct
 Panos Polyviou	3EF
 Panos Prevedouros	3W
@@ -1037,19 +1145,20 @@ Panos Tzanetis	3m
 Panos Tzavellas	3m
 Panos Valavanis	3cě
 Pános Vláchos	3am
-Panot Wiriyakul	3EF
+Panot	3ȃ
+Panot Wiriyakul	3EFǬ
 Panou	3a
 Panov Boris Semenovich	3c
 Panov Ivan Stepanovich	3W
-Pan Painter	3p
-Pan Pan	3E
+Pan Painter	3pǻ
+Pan Pan	3Eǻ
 Panpaporn Sridurongtham	3a
 Panpayak Jitmuangnon	3EU
 Panpayak Sitchefboontham	3EU
 Pan Pfeiffer	3p
 Phuann Tshun-guan|Pan Phuann Tshun-guan	3p
 Pan Piano	3mĨ
-Pan Pierre Koulibaly	3EF
+Pan Pierre Koulibaly	3EFǪ
 Panpim Techatanachaipat	3a
 Pan Pingge	3f
 Pan Po-Ling	3W
@@ -1058,11 +1167,12 @@ Pan Qiang	3E
 Pan Qimiao	3E
 Pan Qingfu	3Ea
 Panraphee Raphiphan	3a
-Pansa Hemviboon	3EF
-Pansak Ketwattha	3CEF
+Pansa	3Ǿ
+Pansa Hemviboon	3EFǬ
+Pansak Ketwattha	3CEFǬ
 Pansakorn On-mo	3EF
-Pansa Meesatham	3CEFg
-Pansanttom Venkatesh	3EF
+Pansa Meesatham	3CEFgǬ
+Pansanttom Venkatesh	3EFǬ
 Pansa Suzuki	3W
 Pansa Vosbein	3a
 Pan Savyan	3m
@@ -1070,15 +1180,21 @@ Pansch Weiss	3mĀ
 Pansequito	3m
 Pan Shenghua	3E
 Pan Shiji	3m
+Panshin	3ȁ
 Pan Shin-yu	3EFj
 Pan Shiyun	3EN
-Pan Shu	3ě
+Pan Shu	3ěǻ
 Pansilu Deshan	3E
 Pan Simu	3p
+Pansino	3Ǿ
 Pansiri Sukhunee|Pansiri Sukunee	3EF
+Pansner	3ǿ
+Panso	3Ȅ
 Pan Solcan	3W
 Pan Song	3E
 Pan Sonic	3m
+Pansophius of Alexandria	3ǻ
+Pansowová	3Ȅ
 Pans Schomper	3WmuĀ
 Pan Suiming	3ě
 Pansy Chan	3E
@@ -1088,30 +1204,33 @@ Pansy E. Black	3W
 Pansy Napangardi	3p
 Pansy Stockton	3p
 Pansy Tsang	3a
-Pant	3m
+Pant	3mȄ
 Panta Astiazarán	3Ĕ
 Pan Tachibana	3W
 Pantach Kankham	3a
 Pantacles of Athens	3E
 Panta Džambazoski	3m
-Panteno|Pantaenus	2fė
+Panteno|Pantaenus	2fėǻ
 Pantagruel	3m
 Pantakan Kasemkulwirai	3EF
 Panta Koina	3ċ
+Pantaleão|Pantaleon	2ǻ
 Pantaleão da Silva Pessoa	3ĝĳ
+Pantaleo	3Ǿ
 Pantaleo Carabellese	3f
 Pantaleo Creti	3EF
-Pantaleo De Gennaro	3EF
+Pantaleo De Gennaro	3EFǝǤ
 Pantaleo Dell'Orco	3e
-Pantaleo Magurano	3EF
-Pantaleon	3p
-São Pantaleão de Nicomédia|Pantaleon	2Ĕ
+Pantaleo Magurano	3EFǤ
+Pantaleon	2pǻǿȊȋ
+São Pantaleão de Nicomédia|Pantaleon	2Ĕǻ
 Pantaleón Astiazarán	3Ĕ
 Pantaleón Barrera	3W
 Pantaléon Battu	3hm
 Pantaleón Calvo	3EF
 Pantaleon Candidus	3Wě
 Pantaléon Costa de Beauregard|Louis Marie Pantaleon Costa	3cy
+Pantaleone	3Ȋ
 Pantaleone da Confienza	3Ĕ
 Pantaleone Sergi	3W
 Pantaleon Giakoumis	3W
@@ -1123,10 +1242,11 @@ Pantaleón Moreno Gil	3W
 Pantaleón Rivarola	3f
 Pantaleon Roškovský	3m
 Pantaleon Rosmann	3ě
-Pantaleón Salvó	3EF
+Pantaleón Salvó	3EFǦ
 Pantaleon Szyndler	3p
 Pantaléon Thévenin	3W
 Pantaleón Valmonte	3ĝ
+Pantalon	3Ȅ
 Pantaloncina	3a
 Panta Mosleh	3ad
 Pantan Narongwet	3EU
@@ -1137,10 +1257,12 @@ Panta Rhei	3m
 Pantaros of Gela	3E
 Panta Srećković	3ě
 Panta Tutundžić	3c
+Pantauchus	3ǻ
 Pantayo	3ċ
 Pantazēs Kontomichēs	3W
 Pantazidis	3E
-Pantazi Ghica	3W
+Pantazi Ghica	3Wǵ
+Pantea	3Ȅ
 Pantea Bahram	3a
 Pante'a Bahrami	3d
 Pante'a Mehdinia	3a
@@ -1148,12 +1270,13 @@ Pantea Panahiha	3a
 Pantea Rahmani	3ps
 Pantea Sirous	3a
 Panteha Abareshi	3p
+Panteleimon	3ȉ
 Panteleimon Alexandrowitsch Krymow|Panteleymon Krymov	3a
 Panteleimon Beradze	3Q
 Panteleimon Chkhikvadze	3W
 Panteleymon Golosov|Panteleimon Golosov	3r
 Panteleimon Konstantinovich Kazarinov	3ě
-Panteleimon Kulish	2Wě
+Panteleimon Kulish	2Wěǵ
 Panteleĭmon Nikolaevich Lepeshinskiĭ	3W
 Panteleimon Petrenko	3W
 Panteleĭmon Petrovych Hudzenko	3ě
@@ -1165,6 +1288,7 @@ Panteleimon Vydynivskyi	3p
 Panteleius	3W
 Pantelej Zarev|Pantelej Sarew	3W
 Pantelēs Mēchanikos	3W
+Panteleyev	3Ȅ
 Panteley Grekov	3r
 Panteley Hranov	3a
 Panteley Kiselov	3ĝ
@@ -1173,6 +1297,7 @@ Panteleymon Chukomin	3p
 Panteleymon Moshkin	3c
 Panteleymon Nortsov	3Om
 Panteleymon Sazonov	3d
+Pantelie	3Ȅ
 Pantelimon Decuseară	3E
 Pantelis Antoniadis	3EF
 Pantelis A. Saliaris	3cy
@@ -1180,12 +1305,12 @@ Pantelis Boukalas	3W
 Pantelis Dimitriadis	3Wmķ
 Pantelis Ektoros	3E
 Pantelis Golitsis	3f
-Pantelis Hatzidiakos	3EF
+Pantelis Hatzidiakos	3EFǩǯ
 Pantelis Horn	3W
-Pantelis Kafes	2EF
+Pantelis Kafes	2EFǯ
 Pantelis Kaliotsos	3W
 Pantelis Kanarakis	3a
-Pantelis Kapetanos	2EF
+Pantelis Kapetanos	2EFǮ
 Pantelis Karasevdas	2EN
 Pantelis Konomis	3EF
 Pantelis Konstantinidis	3EF
@@ -1214,9 +1339,11 @@ Pantelis Voutouris	3W
 Pantelis Zervos	3a
 Pantelitsa Theodoulou	3E
 Panteón Rococó	3mā
+Panter	3Ȅ
 Pantera Rodríguez	3EU
 Panteras Negras	3m
-Pantera Sureña	3E
+Pantera Sureña	3Eǰ
+Pantermüller	3ǿ
 Panter North	3m
 Pantero Pantera	3W
 Pantha du Prince	3Dm
@@ -1226,43 +1353,53 @@ Panthaphon Prasanrachakit	3m
 Panthea Twitty	3ě
 Pantheist	3m
 Pantheon I	3m
-Panther	3W
+Panther	3Wȁ
 Panther Chan	3m
-Panther Painter	3p
+Panther Painter	3pǻ
 Panthers	3ċ
-Pantoides|Panthoides	3f
+Pantoides|Panthoides	3fǻ
 Pantho Kanai	3m
 Pan.Thy.Monium	3m
 Pan Tianshou	3pě
-Pantias	3s
+Pantias	3sǻ
 Pantico	3BE
 Pantila Win Pansirithanachote	3a
+Pantilie	3Ȅ
+Pantiș	3Ȅ
+Pantites	3ǻ
 Pantjiti Unkari McKenzie	3p
 Pant Maharaj Balekundrikar	3W
 Pan-To Barton Lui	3E
+Pantoja	3Ȃ
 Pantokraator	3m
 Pantokrator	3m
+Pantoliano	3Ǿ
 Pantonio	3p
+Pantović	3Ȅ
 Pantse Syrjä	3mu
 Pan Tu	3W
 Pantula Rama	3m
 Pantural	3ad
 The Panturas	3m
 Pantur Silaban	3c
+Panțuru	3Ȅ
 Pantxika Urruti	3m
-Pantxi Sirieix	3EF
+Pantxi Sirieix	3EFǢǯ
 Pantxix Bidart	3m
 Pantxoa Bergara	3Wmķ
 Pantxoa eta Peio	3m
 Pantxoa Karrere	3m
 Pantychrist	3ċ
+Pantz	3ǿ
 Pantzo Hirigarai	3W
 Pan Tzu-hui	3E
+Panu	3Ȅ
 Panu Aaltio	3m
-Panudech Maiwong	3EF
-Panudech Suabpeng	3EF
+Panudech Maiwong	3EFǬ
+Panudech Suabpeng	3EFǬ
 Panudet Wattanasuchat	3a
 Panuel Mkungo	3E
+Panufnik	3Ȅ
 Panuganti Lakshminarasimha Rao	3W
 Panuga Riou	3E
 Panu Hämäläinen	3EK
@@ -1283,43 +1420,44 @@ Panu Peltokangas	3EK
 Panuphol Pittayarat	3Eĭ
 Panu Pihkala	3Wcy
 Panupong Aramviroj	3EF
-Panupong Chimpook	3EF
+Panupong Chimpook	3EFǬ
 Panupong Hansuri	3EF
 Panupong Kingsang	3EF
-Panupong Phonsa	3EF
-Panupong Pijittham	3EFg
+Panupong Phonsa	3EFǬ
+Panupong Pijittham	3EFgǬ
 Panupong Puakpralab	3EF
 Panupong Rungsuree	3EF
 Panupong Sa-nguannam	3EF
 Panupong Thammachoti	3cy
 Panupong Thammachoti Charunrochana	3cy
 Panupong Wongpila	3EF
-Panupong Wongsa	3EF
+Panupong Wongsa	3EFǬ
 Panu Raatikainen	3f
 Panu Raipia	3Wa
 Panu Rajala	3W
 Panu Räty	3W
+Panuś	3Ȅ
 Panus Ariyamongkol	3E
 Panu Savolainen	3r
-Panushanth Kulenthiran	3EF
+Panushanth Kulenthiran	3EFǝ
 Panutach Rungjang	3EF
-Panutche Camará	3EF
+Panutche Camará	3EFǪ
 Panu Toivonen	3EFg
 Panu Tuomi	3W
 Panu Tuomikko	3a
 Panu Varstala	3m
 Panu Vauhkonen	3a
 Panu Vertio	3EK
-Panuwat Failai	3EF
-Panuwat Hengthaveephokasub	3EF
-Panuwat Janta	3EF
+Panuwat Failai	3EFǬ
+Panuwat Hengthaveephokasub	3EFǬ
+Panuwat Janta	3EFǬ
 Panuwat Kerdthongtavee	3a
-Panuwat Kongchan	3EF
+Panuwat Kongchan	3EFǬ
 Panuwat Meenapa	3EF
-Panuwat Premmaneenan	3a
+Panuwat Premmaneenan	3aǴ
 Panuwat Sopradit	3a
 Panuwat Sritongdee	3EF
-Panuwat Yimsa-ngar	3EF
+Panuwat Yimsa-ngar	3EFǬ
 Panward Hemmanee	3a
 Panwat Gimsrang	3Eī
 Pan Wei	3EK
@@ -1339,9 +1477,9 @@ Pan Xiangli	3W
 Pan Xiaojie	3E
 Pan Xiaoshuo	3c
 Pan Xiezi	3p
-Pan Ximing	3EF
+Pan Ximing	3EFǬ
 Panx Romana	3mċ
-Pan Xu	3W
+Pan Xu	3Wǻ
 Panya Clark Espinal	3s
 Panyāla Raṅganātharāvu	3W
 Panyam Datta Sharma	3W
@@ -1357,26 +1495,29 @@ Pan Yaung Chel	3m
 Panya Vijinthanasarn	3p
 Panyawat Nisangram	3EF
 Pan Yen-hsin	3EFj
-Pan Yi	3EFcy
+Pan Yi	3EFcyǬ
 Pan Yi-cheng	3E
 Pan Yi Jun	3a
 Pan Ying-Chu	3a
 Pan Yingqi	3m
 Pan Yizhi	3W
 Pan Yongzhou	3E
-Pan You	3Wě
+Pan You	3Wěǵ
 Pan Yu	3acy
 Pan Yuchen	3a
-Pan Yue	3Wě
+Pan Yue	3Wěǵǻ
 Pan Yueming	3a
 Pan Yufei	3E
 Pan, Yugang	3c
 Pan Yun-an	3mu
 Pan Yunhe	3c
 Pan Yuqing	3E
-Pany Varela	3EF
+Panyushkin	3Ȅ
+Pany Varela	3EFǧ
 Domenico Panzacchi|Panzacchi	3Om
-Pan Zecheng	3EF
+Octagón|Panzagón	3Eaǰ
+Panzano	3ǾȂ
+Pan Zecheng	3EFǬ
 Pan Zengying	3Wpě
 Panzer AG	3m
 Panzerballett	3m
@@ -1385,13 +1526,16 @@ Panzerfaust	3m
 Panzer Flower	3m
 Panzerpappa	3m
 Panzer X	35m
+Panzetta	3Ǿ
 Pan Zhanchun	3ĕ
+Pan Zhang	3ǻ
 Pan Zhanle	2E
 Pan Zhenli	3E
 Pan Zhenqi	3EK
 Pan Zhenyong	3p
 Pan Zhiheng	3W
 Pan Zhi Lin	3a
+Panzieri	3Ǿ
 Pan Zinian	3ft
 Pan Zongyan	3Wc
-Panzu Ernesto	3EF
+Panzu Ernesto	3EFǣǪ

@@ -11,18 +11,18 @@ Anunciação de Recanati|Recanati Annunciation	3q
 Recanati Polyptych	3q
 Recaptured Love	3f
 The Recapture of San Juan in Puerto Rico	3q
-Re Cation ～Melty Healing～	3gj
-Summer Carnival'92: Recca|Recca	3gjġ
+Re Cation ～Melty Healing～	3gjƊ
+Summer Carnival'92: Recca|Recca	3gjġƉ
 Recca	3e
 Recca Hanabishi	3ev
 Recce	3Sr
 Reccoa Londe	3ev
-Hands Up!|Ręce do góry|Hände hoch!	1fĀăĄĊČč
+Hands Up!|Ręce do góry|Hände hoch!	1fĀăĄĊČčŽƀƁƇ
 Receita pra Dois	3ĉ
 As Receitas Lá de Casa|Home Recipes	3Sr
 Received Payment	3f
 Received wisdom	3q
-Receiver	3gjğ
+Receiver	3gjğƊ
 The Recency Effect	3Ą
 Recensio Specierum Generis Pteridis	3l
 Saikin, Imōto no Yōsu ga Chotto Okaishiin ga|Recently, My Sister Is Unusual	3M
@@ -35,21 +35,21 @@ Recep İvedik 5	3fĄĊ
 Recep İvedik 6	3fĄĊ
 Recep İvedik 7	3fĊ
 Recep İvedik 8	3Ċ
-Reception	2fpĄđ
-The Reception	3fă
 A recepção|The Reception	3Ā
+The Reception	3fă
+Reception	2fpĄđ
 The Receptionist	2fpĄ
 Receptionist	2pv
 Receptionist Abby	3p
 Re Cervin	3M
 O Intervalo|The Recess	3f
-Recess: All Growed Down	3fĈ
+Recess: All Growed Down	3fĈƈ
 The Recess Ends	3fă
 Recessional	3l
 Recess: School's Out	2f
 Recess: Taking the Fifth Grade	3făĈ
 Recess Therapy	3Sr
-Recettear: An Item Shop's Tale	3gjĠ
+Recettear: An Item Shop's Tale	3gjĠƊ
 Rech	3J
 Recha pracy	3J
 Recherche	3J
@@ -96,11 +96,11 @@ Recitando o Corão|Kur’an Tilaveti / Reciting the Quran	3q
 Recitatif	3l
 Reck	3e
 Rec: Kimi ga Naita Hi	3M
-Reckless	1SfrĀāĄĈĊ
-Balarrasa|Reckless	3f
-The Reckless	3f
 Doida Demais|Reckless	3bfĀ
-The Reckless Age	3f
+The Reckless	3f
+Balarrasa|Reckless	3f
+Reckless	1SfrĀāĄĈĊƄƇ
+The Reckless Age	3fƇ
 Reckless Age	3fĊ
 Reckless Chances	3fċ
 Reckless Disregard	3fĀ
@@ -111,20 +111,21 @@ The Reckless Hour	3f
 Reckless Kelly	3fāĊč
 The Reckless Lady	3f
 Reckless Living	3fĊ
-The Reckless Moment	3f
+The Reckless Moment	3fƇ
 Reckless Roads	3f
 Reckless Romance	3fĊ
 A Reckless Romeo	3f
 Reckless Rufus	3gj
 Reckless Speed	3f
 The Reckless Way	3f
-Reckless Youth	2fĊ
-The Reckoners	3ę
+Reckless Youth	2fĊƇ
+Reckoner	3Ž
+The Reckoners	3ęƍ
 The Reckoner Trilogy	3ę
+A Reckoning	3fĄč
 The Reckoning	1SflrtăĄđ
 Acerto de Contas|The Reckoning	3l
 Reckoning	2NSlrĒ
-A Reckoning	3fĄč
 The Reckoning Day	3f
 A Reckoning for Boeing	3f
 Reckoning with Torture	3Ą
@@ -146,9 +147,10 @@ Reč naroda	3J
 Reco	3v
 The Recognition	3f
 Recognition of the Japanese Zero Fighter	3f
+Recognize	3Ɓ
 Recognize me	3Sr
-Recoil	2fgjāĄċ
 The Recoil	2f
+Recoil	2fgjāĄċƊ
 Recollection of Mortefontaine	3q
 Recollections of a Billiard-marker	3l
 Recollections of Pavlovsk	3f
@@ -168,8 +170,8 @@ Reconnaissance Across the Yangtze	3fČ
 The Reconquest	3fĄ
 Reconstrucción	3gją
 A Reconstructed Rebel	3f
-Reconstruction	2fă
 Anaparastasi|Reconstruction	3fĂ
+Reconstruction	2fă
 The Reconstruction of Asa Carter	3Ą
 The Reconstruction of William Zero	3fstĄ
 The Reconstructor	3l
@@ -182,8 +184,8 @@ Record 12	3ă
 Recordações da Casa dos Mortos|The House of the Dead	2l
 Recordações do Escrivão Isaías Caminha	3l
 The Record at Xiang King's Temple	3l
-Recordbreaker	3gj
 The Record Breaker	3fĄĊ
+Recordbreaker	3gjƋ
 Record Breakers	3SrĔ
 Record City	3fĂĊ
 Record Collector	3J
@@ -200,15 +202,15 @@ Record-Journal	3J
 Record Mirror	3J
 Record News Centro-Oeste	3ĉ
 The Record of a Fallen Vampire	3M
-Record of Agarest War	3gjąĜĠ
-Record of Agarest War 2	3gjĜĠ
-Record of Agarest War: Mariage	3gjĜ
-Record of Agarest War Zero	3gjąĜĠ
+Record of Agarest War	3gjąĜĠƉƊ
+Record of Agarest War 2	3gjĜĠƊ
+Record of Agarest War: Mariage	3gjĜƊ
+Record of Agarest War Zero	3gjąĜĠƊ
 Record of a Spaceborn Few	3lĚ
 Nagaya shinshiroku|The Record of a Tenement Gentleman	3f
 Record of Buddhist Kingdoms	3l
 A Record of Buddhist Practices Sent Home from the Southern Sea|Nánhǎi Jìguī Nèifǎ Zhuán	3l
-Record of Lodoss War	2SadfgjĠġ
+Record of Lodoss War	2SadfgjĠġƉ
 Record of Lodoss War: Advent of Cardice	3gjĠ
 Record of Lodoss War: Deedlit's Tale	3M
 Record of Lodoss War: The Demon of Flame	3M
@@ -235,13 +237,13 @@ Records of the Loyal and Incorruptible|Zhōngzhēn lù	3l
 Records of the Mirror of the Source|Zōng jìng lù	3l
 Records of the Unworldly and the Strange|Qingyilu	3l
 Record World	3J
-ReCore	3gj
+ReCore	3gjƊ
 Recount	2f
 The Recount of the Damages	3fĄ
 Recourse in Grace	3f
 El recurso del método|The Recourse to the Method	3fĂ
 Re:covered	3Sr
-Recovery	3fă
+Recovery	3făž
 Recovery Boys	3fĄ
 Recovery from Cults	3l
 Net-juu no Susume|Recovery of an MMO Junkie	3M
@@ -252,7 +254,7 @@ The Re-Creation of Brian Kent	3f
 Re:Creators	3Sad
 Recreo	3ĄĊ
 Recriação|Cloned: The Recreator Chronicles	3fsĄ
-Rec Room	3gjĜ
+Rec Room	3gjĜƊƋ
 The Recruit	2SfrăđĔ
 Recruit	2Srvĕ
 The Recruiter	2fă
@@ -260,7 +262,7 @@ Recruiting for Jihad	3Ą
 The Recruiting Officer	3lď
 The Recruiting Serjeant	3o
 Recruits	3Sr
-Recruit Simulation: Shuushoku Game	3gjġ
+Recruit Simulation: Shuushoku Game	3gjġƉ
 Recruits: Paramedics	3Sr
 Recruta Zero	3Sr
 Rectify	2Sr
@@ -274,6 +276,7 @@ Recuerdo de Amor	3Sr
 Recuerdo infantil	3l
 Recuerdos de Provincia	3l
 Recuerdos de un ángel	3fĊ
+Recuerdos de Ypacaraí	3Ŵ
 Mulher deitada nua|Recumbent Nude	3q
 Recuperando a mi Ex	3fĄ
 Recurrence	3fđ

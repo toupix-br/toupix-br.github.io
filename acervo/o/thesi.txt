@@ -40,6 +40,7 @@ The Sideshow	3f
 The Side Show of Life	3f
 The Sidewalks of Saturn	3fĀ
 The Sideways Light	3fĄ
+The Sidewinder Sleeps Tonite	3ż
 The Sidney Herald	3J
 The Siege	2SlrĄċČđ
 The Siege at Ruby Ridge	3f
@@ -75,9 +76,9 @@ The Siege of the Alcazar	3f
 The Siege of Trencher's Farm	3lě
 The Siege of Venice	3fāĊ
 The Siege of Vienna	3l
+La siesta|The Siesta	3qĂ
 A Siesta|The siesta	3q
 A sesta|The Siesta	3q
-La siesta|The Siesta	3qĂ
 The Sigh of the Moor	3q
 The Sight	2fltăę
 The Sighting	3ftĄ
@@ -85,7 +86,7 @@ The Sigma Protocol	3l
 The Sign	3Sr
 The Signal	2SflrsăĄđ
 O Sinal e o Ruído|The Signal and the Noise	3l
-The Signal From Tölva	3gjğ
+The Signal From Tölva	3gjğƊ
 The Signal Is Available	3Sr
 The Signal-Man	3l
 The Signal Tower	3f
@@ -104,7 +105,7 @@ The Sign of Four	2fď
 The Sign of the Cactus	3f
 O Signo da Cidade|The Sign of the City	3fă
 The Sign of the Claw	3f
-The Sign of the Cross	2fl
+The Sign of the Cross	2flƇ
 The Sign of the Malay	3f
 The Sign of the Ram	3f
 The Sign of the Rose	3f
@@ -132,7 +133,7 @@ The Silence of Joan	3fĄ
 The Silence of Marcos Tremmer	3f
 The Silence of Mark Rothko	3Ą
 The Silence of Mercy	3f
-The Silence of Murder	3ě
+The Silence of Murder	3ěƍ
 The Silence of Neto	3fā
 The Silence Of OM	3Ą
 The Silence of Others	3fĄ
@@ -148,14 +149,14 @@ The Silence of the Sea	3f
 The Silence of the Sirens	3l
 The Silence of the White City	3l
 The Silencer	3fāċ
-The Silencers	3f
+The Silencers	3fƇ
 The Silence's Echo	3fĄ
 The Silence Sellers	3f
 Os Silêncios do Palácio|The Silences of the Palace	3fā
 The Silence Within	3fā
 The Silencing	3fċđ
 The Silent Accuser	3f
-The Silent Age	3gją
+The Silent Age	3gjąƊ
 The Silent and the Damned	3lě
 O Anjo Silencioso|The Silent Angel	3l
 The Silent Angel	3f
@@ -163,13 +164,13 @@ The Silent Army	3fă
 The Silent Avenger	2fċ
 The Silent Baron	3f
 The Silent Barrier	3f
-The Silent Battle	2fđ
+The Silent Battle	2fđƇ
 The Silent Blade	3lę
 The Silent Book	3l
 The Silent Call	3f
 The Silent Child	2f
 The Silent Colony	3Ě
-The Silent Command	3f
+The Silent Command	3fƇ
 The Silent Cry	3l
 The Silent Duchess	3l
 The Silent Duel	3f
@@ -194,13 +195,13 @@ The Silent House	3l
 The Silent Hunt	3āĊċ
 The Silent Invaders	3l
 The Silent Invasion	3f
-The Silent Lady	3f
+The Silent Lady	3fƇ
 The Silent Land	3ę
 The Silent Lie	3f
 The Silent Love	3fĂ
 The Silent Lover	3f
 The Silent Majority	3fĂ
-The Silent Man	2flč
+The Silent Man	2flčżƇ
 The Silent Master	3f
 The Silent Men	3l
 The Silent Mill	3f
@@ -232,10 +233,10 @@ The Silent Village	3f
 The Silent Voice	3f
 The Silent Vow	3f
 The Silent War	2fĄČč
-The Silent Watcher	3f
+The Silent Watcher	3fƇ
 Yǎnǚ qíngxīn|The Silent Wife	3f
 The Silent Witness	2f
-The Silent Woman	3f
+The Silent Woman	3fƇ
 The Silent Worker	3J
 Le Monde du silence|The Silent World	2f
 The Silent World of Doctor and Patient	3l
@@ -262,9 +263,9 @@ The Silver Branch	3l
 The Silver Brumby	2Sdflāď
 The Silver Bullet	3fč
 The Silver Car	3f
-The Silver Case	3gjĜ
+The Silver Case	3gjĜƉƊƌ
 The Silver Chair	2Slrę
-The Silver Chalice	2flď
+The Silver Chalice	2flďƇ
 The Silver Chamber of Sorrows	3Sr
 O Abismo Prateado|The Silver Cliff	3fĄ
 The Silver Cord	3f
@@ -280,12 +281,13 @@ The Silver Fox	3f
 The Silver Goblet	3q
 The Silver Greyhound	2fđ
 The Silver Guardian	3JSad
-The Silver Horde	3f
+The Silver Horde	3fƇ
 The Silver Horn of Ala-Tau	3f
+The Silver Jaguar	3ƍ
 The Silver Key	2lĚ
 The Silver King	3fl
 The Silver Kiss	3l
-The Silver Lining	2SfgjrĊ
+The Silver Lining	2SfgjrĊƊƌ
 The Silver Man	3Sr
 The Silver Mask	3fĀ
 The Silver Metal Lover	3lĚ
@@ -338,36 +340,36 @@ The Simple Solution to Rubik's Cube	3l
 The Simple Things	3f
 The Simpleton	3l
 The Simple Truth	3l
-The Simpsons Arcade Game|The Simpsons	3gją
+The Simpsons Arcade Game|The Simpsons	3gjąƌ
 The Simpsons Arcade	3gj
-The Simpsons: Bart's House of Weirdness	3gj
-The Simpsons: Bart's Nightmare	3gjġ
-The Simpsons: Bart & the Beanstalk	3gj
-The Simpsons: Bart vs. the Juggernauts	3gj
-The Simpsons: Bart vs. the Space Mutants	2gjġ
-The Simpsons: Bart vs. the World	3gjġ
-The Simpsons Bowling	3gj
-The Simpsons: Cartoon Studio	3gj
+The Simpsons: Bart's House of Weirdness	3gjƌ
+The Simpsons: Bart's Nightmare	3gjġƉƌ
+The Simpsons: Bart & the Beanstalk	3gjƉƌ
+The Simpsons: Bart vs. the Juggernauts	3gjƉƌ
+The Simpsons: Bart vs. the Space Mutants	2gjġƉƌ
+The Simpsons: Bart vs. the World	3gjġƉƌ
+The Simpsons Bowling	3gjƋ
+The Simpsons: Cartoon Studio	3gjƊ
 The Simpsons Disney+ shorts	3ć
-The Simpsons Game	2Ĝ
-The Simpsons: Hit & Run	2Ĝ
+The Simpsons Game	2ĜƉƊƌ
+The Simpsons: Hit & Run	2ĜƉƊƌ
 The Simpsons: Itchy & Scratchy Land	3gj
 The Simpsons: Minutes to Meltdown	3gj
 Os Simpsons: o Filme|The Simpsons Movie	1f
-The Simpsons Road Rage	2gjĜĞ
+The Simpsons Road Rage	2gjĜĞƉƊƋ
 Curtas de The Simpsons|The Simpsons shorts	2ć
-The Simpsons Skateboarding	3gjĜ
+The Simpsons Skateboarding	3gjĜƉƋ
 The Simpsons: Tapped Out	2gj
 The Simpsons Trading Card Game	3jk
 Treehouse of Horror|The Simpsons’ Treehouse of Horror	2fć
-The Simpsons: Virtual Springfield	3gj
-The New Simpsons Movie|The Simpsons vs. the Future: The Movie	2f
-The Simpsons Wrestling	3gjĜ
-The Sims	1fĜ
-The Sims 2	1Ĝ
-The Sims 2: Apartment Pets	3gj
+The Simpsons: Virtual Springfield	3gjƊƌ
+The New Simpsons Movie|The Simpsons vs. the Future: The Movie	2fƈ
+The Simpsons Wrestling	3gjĜƋ
+The Sims	1fĜƉ
+The Sims 2	1ĜƉƊ
+The Sims 2: Apartment Pets	3gjƉ
 The Sims 2 Best of Business Collection	3gj
-The Sims 2: Castaway	2gjĜ
+The Sims 2: Castaway	2gjĜƉ
 The Sims 2: Celebrações!|The Sims 2: Celebration! Stuff	3gj
 The Sims 2: Diversão em Família|The Sims 2: Family Fun Stuff	3gj
 The Sims 2: Estilo Teen|The Sims 2: Teen Style Stuff	3gj
@@ -379,31 +381,31 @@ The Sims 2: Holiday Party Pack	3gj
 The Sims 2: IKEA Home Stuff	3gj
 The Sims 2: Mansion & Garden Stuff	3gj
 The Sims 2 Mobile	3gj
-The Sims 2 Pets	2gjĜ
+The Sims 2 Pets	2gjĜƉ
 The Sims 2: Ultimate Collection	3gj
-The Sims 3	1ąĜ
+The Sims 3	1ąĜƉƊ
 The Sims 3 Mobile|The Sims 3	3gją
 The Sims 3: 70s, 80s, & 90s Stuff	3gj
 The Sims 3: Ambitions Mobile|The Sims 3: Ambitions	3gją
 The Sims 3: Diesel|The Sims 3: Diesel Stuff	3gj
 Os Sims 3: A vida ao mais alto nível! Acessórios|The Sims 3: Fast Lane Stuff	3gj
-The Sims 3: High-End Loft Stuff|The Sims 3 Stuff packs	3gj
 Os Sims 3: Design High Tech|The Sims 3: High-End Loft Stuff	3gj
+The Sims 3: High-End Loft Stuff|The Sims 3 Stuff packs	3gj
 Os Sims 3: Katy Perry Doces Surprecas|The Sims 3: Katy Perry's Sweet Treats	3gj
 Os Sims 3: Suite de Luxo|The Sims 3: Master Suite Stuff	3gj
 Os Sims 3: Cinema Acessórios|The Sims 3: Movie Stuff	3gj
 The Sims 3: Outdoor Living Stuff	3gj
-The Sims 3: Pets	3gj
+The Sims 3: Pets	3gjƉ
 The Sims 3: Town Life|The Sims 3: Town Life Stuff	3gj
 The Sims 3: World Adventures Mobile	3gją
-Os Sims 4|The Sims 4	1Ĝ
+Os Sims 4|The Sims 4	1ĜƊ
 The Sims 4: Crystal Creations Stuff	3gj
 The Sims 4: Dine Out	3gj
 The Sims 4 Dream Home Decorator	3gj
 The Sims 4: Home Chef Hustle Stuff	3gj
 The Sims 4: Jungle Adventure	3gj
 The Sims 4: Laundry Day Stuff	3gj
-The Sims 4: Paixão à Vista|The Sims 4: Lovestruck	3gjĜ
+The Sims 4: Paixão à Vista|The Sims 4: Lovestruck	3gjĜƊ
 The Sims 4 My Wedding Stories	3gj
 The Sims 4: Nifty Knitting Stuff	3gj
 The Sims 4: Outdoor Retreat	3gj
@@ -416,22 +418,22 @@ The Sims 4: StrangerVille	3gj
 The Sims 4: Tiny Living Stuff	3gj
 The Sims 4: Vampires	3gj
 The Sims 4: Werewolves	3gj
-The Sims Bowling	3gją
-The Sims Bustin' Out	2gjĜ
-The Sims Carnival: Snap City	3gj
-The Sims: Histórias de Náufragos|The Sims Castaway Stories	3gj
-The Sims Complete Collection	3gj
+The Sims Bowling	3gjąƋ
+The Sims Bustin' Out	2gjĜƉƊ
+The Sims Carnival: Snap City	3gjƊ
+The Sims: Histórias de Náufragos|The Sims Castaway Stories	3gjƊ
+The Sims Complete Collection	3gjƊ
 The Sims Deluxe Edition	3gj
 The Sims DJ	3gją
 The Sims FreePlay	2gją
 The Sims: Full House	3gj
-The Sims: Histórias da Vida|The Sims Life Stories	2gj
-The Sims Medieval	2gjąĠ
+The Sims: Histórias da Vida|The Sims Life Stories	2gjƊ
+The Sims Medieval	2gjąĠƊƌ
 Os Sims Móveis|The Sims Mobile	3gją
-The Sims: O Bicho Vai Pegar|The Sims: Unleashed	2gj
-The Sims Online	2gjĠ
-The Sims Pet Stories	3gj
-The Sims Pool	3gją
+The Sims: O Bicho Vai Pegar|The Sims: Unleashed	2gjƊ
+The Sims Online	2gjĠƊ
+The Sims Pet Stories	3gjƊ
+The Sims Pool	3gjąƋ
 The Sims Social	3gj
 The Sims Spark'd	3SrĔ
 The Simulacra	3lĚ
@@ -441,7 +443,7 @@ The Sin	2fqăđ
 The Sinbad Show	3Scr
 The Sinbadventurers	3o
 The Sinclair's Mysteries	3l
-The Sin Flood	3f
+The Sin Flood	3fƇ
 The Sinful Bed	3fĀĂ
 The Sinful Border	3f
 The Sinful Dwarf	3ftĀĂ
@@ -474,7 +476,7 @@ The Singing Cowgirl	3fč
 The Singing Dervish	3o
 The Singing Detective	2SfrăĊ
 The Singing Estate	3Sr
-The Singing Fool	3f
+The Singing Fool	3fƇ
 The Singing Forest	3fă
 The Singing Hill	3fč
 The Singing Hotel	3fĊ
@@ -484,7 +486,7 @@ The Singing Kid	3f
 The Singing Killer	3fĂċ
 The Singing Lady	3Sr
 The Singing Marine	3f
-The Singing Nun	3f
+The Singing Nun	3fƇ
 The Singing Office	3Sr
 The Singing Outlaw	3f
 The Singing Revolution	3fă
@@ -505,7 +507,7 @@ The Singles 2nd Ward	3făĊ
 The Single Sin	3fĊ
 The Singles Project	3Sr
 The Singles Table	3Sr
-The Single Standard	3f
+The Single Standard	3fƇ
 The Singles Ward	2făćĊ
 The Single Tax	3J
 The Singleton	3Ą
@@ -524,8 +526,8 @@ The Sinister Eyes of Dr. Orloff	3ftĂ
 The Sinister Man	3fl
 The Sinister Pig	3l
 The Sinister Urge	3f
-The Sinking City	2gjĜ
-The Sinking City 2	3gjĆĜğ
+The Sinking City	2gjĜƉƊƌ
+The Sinking City 2	3gjĆĜğƉƊƌ
 The Sinking City - Capsule Odyssey	3fĄ
 The sinking of Sozopol	3fĄ
 The Sinking of the Bismarck	3l
@@ -541,10 +543,10 @@ The Sin of a Mother	3f
 The Sin of a Woman	3f
 The Sin of Beauty	3Ă
 The Sin of Being a Woman	3f
-The Sin of Harold Diddlebock	2fĊ
+The Sin of Harold Diddlebock	2fĊƇ
 The Sin of Helga Arndt	3f
 The Sin of Julia	3f
-O Pecado de Madelon Claudet|The Sin of Madelon Claudet	2f
+O Pecado de Madelon Claudet|The Sin of Madelon Claudet	2fƇ
 The Sin of Martha Queed	3f
 The Sin of Nora Moran	3f
 The Sin of Olga Brandt	3f
@@ -554,7 +556,7 @@ The Sins	3Sfr
 The Sin Ship	3f
 The Sins of Dorian Gray	3ftĀ
 The Sins of Ilsa	3fĀ
-The Sins of Rachel Cade	3f
+The Sins of Rachel Cade	3fƇ
 The Sins of Rosanne	3f
 The Sins of St. Anthony	3f
 The Sins of the Children	3f
@@ -568,8 +570,8 @@ The Sin That Was His	3f
 The Sin Woman	3f
 The Sion Sono	3Ą
 The Sirat Bridge	3ăċđ
-The Siren	2fluĄčđ
 A Sirena|The Siren	3q
+The Siren	2fluĄčđŽƇƈ
 The Siren Call	3f
 The Siren of Seville	3f
 As Sereias e Ulisses|The Sirens and Ulysses	2q
@@ -581,17 +583,17 @@ The Sirens Sang of Murder	3ě
 The Siren's Song	3f
 The Sirian Experiments	3lĚ
 Thesis on a Domestication	3fď
-The Sissy Duckling	3f
+The Sissy Duckling	3fƈ
 The Sister	3Sr
 The Sister Brothers	3făĊ
 The Sisterhood	2SfrtĀăċĔ
 The Sisterhood: Becoming Nuns	3SrĔ
 The Sisterhood of Night	3fĄ
-The Sisterhood of the Traveling Pants	2flăćď
+The Sisterhood of the Traveling Pants	2flăćďƍ
 The Sisterhood of the Traveling Pants 2	2făď
 The Sister-in-Law	3fĂ
 The Sister of the South	3lę
-The Sisters	1SdfqăĄČ
+The Sisters	1SdfqăĄČƇ
 As Irmãs|The Sisters	3l
 The Sisters and I	3f
 The Sisters Brothers	2flĄčď
@@ -609,7 +611,7 @@ The Sitting Duck	3fđ
 The Situation	3fă
 The Situation of Mehdi	3f
 The Situation Room	3Sr
-The Six Best Cellars	3fĊ
+The Six Best Cellars	3fĊƇ
 The Six Billion Dollar Man	3f
 The Six Devil Women	3fā
 The Six-Fifty	3f
@@ -631,7 +633,7 @@ The Sixth Child	3fď
 The Sixth Commandment	2Sfr
 The Sixth Continent	3fĄ
 The Sixth Day	3fĀ
-The Sixth Dimension	3gj
+The Sixth Dimension	3gjƊƌ
 The Sixth Element	3ă
 The Sixth Extinction	3l
 The Sixth Face of the Pentagon	3f

@@ -160,8 +160,8 @@ Pereprava	3r
 Perepravnaya	3ceŲ
 Perepusk	3r
 Pereputnaya	3r
-Praia do Perequê|Perequê's Beach|Perequê|Perequê's	2p
 Ilha do Perequê|Perequê	3I
+Praia do Perequê|Perequê's Beach|Perequê|Perequê's	2p
 Rio Perequê-Açu|Perequê-Áçu River|Perequê-Açu	3R
 Perequê-Açu Beach|Perequê-Açu	3p
 Pereruela	3ceī
@@ -195,16 +195,16 @@ Perevoznaya	3r
 Perevyanka	3r
 Pereyaslav	3N
 Pereyaslovskaya	3ceŲ
+Mount Perez|Perez	3m
 Isla Pérez|Pérez	3i
 Perez Peak|Perez	3m
-Mount Perez|Perez	3m
 Perez	2acisĉŪ
 Pérez Museu de Arte de Miami|Pérez Art Museum Miami	3Bu
 Pérez de Galeana	3cnŜ
 Perezville	3cnƇƲ
 Perf	3r
-Perfecto	3M
 USS Perfecto|Perfecto	3N
+Perfecto	3M
 Perfilovo	3ceŲ
 Perforce|Perforce P4	3M
 Perforce IMSL	3M
@@ -233,8 +233,8 @@ Perham	3cnƇƣ
 Perho Church|Perho	3g
 Perho	3ceĭ
 Perhonjoki	3r
-Pēria River|Pēria	3r
 Rio Periá|Periá River|Periá	3R
+Pēria River|Pēria	3r
 Periam	3ceŰ
 Periana	3ceī
 Peribán de Ramos	3cnŜ
@@ -260,7 +260,7 @@ Périgneux	3ceĮ
 Périgny	3ceĮ
 Catedral de Périgueux|Périgueux Cathedral|Périgueux	2Bg
 Périgueux	3ceĮ
-Périgueux Foot	3Ot
+Périgueux Foot	3Otǀ
 Perii Broșteni	3ceŰ
 Peril Peak|Peril	3m
 Perilla de Castro	3ceī
@@ -293,8 +293,8 @@ Perito Moreno	3csĉ
 Rio Peritoró|Peritoró River|Peritoró	3R
 Perivóli	3ceĵ
 Perivólia	3ceĢĵ
-HMS Periwinkle|Periwinkle	3N
 USS Periwinkle|USS Polaris|Periwinkle|Polaris	3N
+HMS Periwinkle|Periwinkle	3N
 Periyakulam	3acĿ
 Periyanayakkanpalaiyam	3acĿ
 Periyanegamam	3acĿ
@@ -434,7 +434,7 @@ Perperek Knoll	3m
 Perpetual Adoration Church, Budapest	3g
 Perpetual LOYAL|LawConnect	3N
 Perpignan Cathedral|Perpignan	3Bg
-Perpignan FC|Perpignan	3Ot
+Perpignan FC|Perpignan	3Otǀ
 Perquilauquén River|Perquilauquén	3r
 Perranarworthal	3ceİ
 Perranporth	3ceİ
@@ -464,8 +464,8 @@ Perros-Guirec	3ceĮ
 Perrott's Folly	3BT
 Perroy	3ceĚ
 Perrusson	3ceĮ
-Perry River|Perry	3r
 USS Perry|Perry	2N
+Perry River|Perry	3r
 Perry Island|Perry	3i
 Perry Bridge|Perry	3o
 Perry	1McnƇƖƙƢƫƬƭƳ
@@ -573,8 +573,8 @@ Persesi Siantar	3t
 Perses Sumedang	3t
 Persetala Tanah Laut	3t
 Perseta Tulungagung	3t
-HMS Perseus|Perseus	2N
 Mount Perseus|Perseus	3mv
+HMS Perseus|Perseus	2N
 Perseus Peak|Perseus	3m
 Perseus Crags	3m
 Mount Perseverance|Perseverance	3m
@@ -836,8 +836,8 @@ Catedral de Perúgia|Perugia Cathedral|Perúgia	2Bg
 Perugia Calcio|A.C. Perugia Calcio	1OĂ
 Perugorría	3csĉ
 Peru Harri museum|Peru Harri	3Bu
-Praia de Peruíbe|Peruíbe	3p
 Ilha de Peruíbe|Peruíbe	3I
+Praia de Peruíbe|Peruíbe	3p
 Peruíbe	3c
 Peruípe River|Peruípe	2R
 Perumal Peak|Perumal	3m

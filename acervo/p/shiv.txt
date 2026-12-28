@@ -1,10 +1,10 @@
 Shiv	3E
 Shiva	2am
 Shiva Ahmadi	3p
-Shiva Amini	3EFj
+Shiva Amini	3EFjǬ
 Shivaan Bardolia	3E
 Shivani Ghai|Shivaani Ghai	3a
-Shiva Arastouei	3W
+Shiva Arastouei	3Wǵ
 Shiva Ayyadurai	3c
 Shiva Balak Misra	3c
 Shivabalayogi	3W
@@ -38,12 +38,12 @@ Shivakant Shukla	3E
 Shiva Keshavan	3E
 Shiva Khonyagar	3a
 Shiva Khosromehr	3a
-Shivakotiacharya	3W
+Shivakotiacharya	3Wǵ
 Uma Shivakumar	3a
 Shiva Kumar BM	3E
 Shiva Kumar Rai	3W
 Shivalal	3p
-Shivaldo Singh	3EF
+Shivaldo Singh	3EFǬ
 Shivaleeka Oberoi	3a
 Shivali Bhammer	3m
 Shivalik Sharma	3E
@@ -54,6 +54,7 @@ Shivam Bhambri	3E
 Shivam Chaudhary	3E
 Shivam Chauhan	3E
 Shivam Dube	3E
+Shivam Firewala	3ǲ
 Shivam Khurana	3E
 Shivam Kumar	3E
 Shivam Malhotra	3E
@@ -69,11 +70,11 @@ Shivam Tiwari	3E
 Shiva Nageswara Rao	3d
 Shiva Naipaul	3W
 Shivananda	3m
-Shivanand Goswami	3W
+Shivanand Goswami	3Wǵ
 Shiva Narwal	3E
-Shivanee Ramlochan	3W
-Shiva Negar	3a
-Shivan Fumani	3W
+Shivanee Ramlochan	3Wǵ
+Shiva Negar	3aǴ
+Shivan Fumani	3Wǵ
 Shivangi Joshi	2a
 Shivangi Pathak	3E
 Shivangi Verma	3a
@@ -83,6 +84,7 @@ Shivani Bhai	3ad
 Shivani Bhatnagar	3W
 Shivani Gosain	3a
 Shivani Jha	3a
+Shivani Kapoor	3Ǵ
 Shivani Kataria	3EN
 Shivani Mehta	3E
 Shivani Nagaram	3a
@@ -96,11 +98,13 @@ Shivani Singh Tharu	3W
 Shivani Surve	3a
 Shivani Tanksale	3a
 Shivani Tomar	3a
-Shivani Toppo	3EFj
+Shivani Toppo	3EFjǬ
+Shivani Vasagam Wedanayake	3Ǵ
+Shivanku Bhatt	3Ǵ
 Shivank Vashisth	3E
-Shivan Pillay	3EF
+Shivan Pillay	3EFǬ
 Shivansh Kotia	3a
-Shiva N'Zigou	3EF
+Shiva N'Zigou	3EFǪ
 Shiva Pariyar	3m
 Shiva Rajkumar	2am
 Shivaram	3a
@@ -111,7 +115,7 @@ Shiva Reddy	3a
 Shivaree	3m
 Shiva Regmi	3d
 Shiva Rindani	3a
-Shiva Rose	3a
+Shiva Rose	3aǷ
 Shivarudra Balayogi	3W
 Shiva Shabani	3a
 Shiva Shankar	3am
@@ -119,9 +123,11 @@ Shiva's Headband	3m
 Shiva Shidapu	3m
 Shiva Shrestha	3EF
 Shiva Singh	3E
-Shiva Tafari Nagasawa	3EF
+Shivaskanda Satakarni	3ǻ
+Shiva Tafari Nagasawa	3EFǬ
 Shiva Thapa	2EU
 Shivathmika Rajashekar	3a
+Shivaune Field	3Ǵ
 Shivaun Plozza	3W
 Shiva Vashishat	3E
 Shivbhadrasinhji Gohil	3c
@@ -129,6 +135,7 @@ Shiv Chawrasia|Shiv Chowrasia	3Eĭ
 Shiv Chopra	3cy
 Shiv Darshan	3a
 Shiv Dayal Batish	3m
+Shively	3ȁ
 Shivendra Singh	3E
 Shivendra Singh Dungarpur	3d
 Shivering Spines	3m
@@ -144,12 +151,12 @@ Shiv I.S. Grewal	3c
 Shiv Jalota	3a
 Shiv Kapur	3Eĭ
 Shiv Khoiwal	3EK
-Shiv K. Kumar	3W
+Shiv K. Kumar	3Wǵ
 Shiv Kotecha	3W
 Shivko Zhelev	3Om
 Shri Shivkrapanand Swami|Shivkrupanand Swami	3W
 Shiv K. Singal	3cy
-Shiv Kumar Batalvi	3Wm
+Shiv Kumar Batalvi	3Wmǵ
 Shivkumar Bilagrami	3W
 Shivkumar Joshi	3W
 Shiv Kumar Sarin	3W
@@ -160,7 +167,7 @@ Shiv Kunal Verma	3Wdě
 Shivlal Dhaneshwar	3W
 Shivlal Yadav	3E
 Shivlinga Shivacharya	3Wf
-Shivmangal Singh Suman	3Wc
+Shivmangal Singh Suman	3Wcǵ
 Shiv Mehta	3W
 Shiv Mohan Singh	3cy
 Shivmurti	3W
@@ -182,7 +189,7 @@ Shiv Prasaad Singh	3W
 Shivprasad Dalpatram Pandit	3W
 Shiv Prasad Kosta	3c
 Shiv Prasad Mishra	3W
-Shivpujan Sahay	3W
+Shivpujan Sahay	3Wǵ
 Shivraj	3a
 Shiv Raj Kumar Chopra	3cyě
 Shiv Raj Singh	3cy

@@ -99,8 +99,8 @@ Iglesia de San Felipe	3g
 Iglesia de San Félix	3Bg
 Iglesia de San Francisco	2Bg
 Iglesia de San Francisco, Cuenca	3g
-Iglesia de San Francisco de Asís	3Bg
 Parroquia San Francisco de Asís|iglesia de San Francisco de Asís	3Bg
+Iglesia de San Francisco de Asís	3Bg
 Iglesia de San Froilán	3g
 Iglesia de San Gil Abad	3g
 Iglesia de San Hipólito	3Bg
@@ -178,8 +178,8 @@ Iglesia de Santa María Magdalena	3g
 Iglesia de Santa Marina	3BTg
 Iglesia de Santa Marina de Aguas Santas	3Bg
 Igreja de Santiago|Dominican Church and Convent of St. James in Sandomierz|Santiago|Iglesia de Santiago	1Bg
-Iglesia de Santiago	3Bg
 Igreja de Santiago de Agüero|Iglesia de Santiago|Santiago de Agüero	3g
+Iglesia de Santiago	3Bg
 Iglesia de Santiago Apóstol	3g
 Iglesia de Santiago, Cigales	3g
 Iglesia de Santiago de Mens	3Bg

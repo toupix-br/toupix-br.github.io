@@ -1,6 +1,6 @@
 Stefan Wachner	3a
 Stefan Wachtel	3W
-Stefan Wächter	3EFg
+Stefan Wächter	3EFgǣ
 Stefan Wackerbauer	3EP
 Stefan Wackström	3EĬ
 Stefan Wacław Rottermund	3Ĕ
@@ -14,7 +14,7 @@ Stefan Wallat	3ES
 Stefan Wallisch	3W
 Stefan Walz	3a
 Stefan Wanke	3cy
-Stefan Wannenwetsch	3CEF
+Stefan Wannenwetsch	3CEFǣ
 Stefan Waples	3E
 Stefan Warg	3E
 Stefan Warkalla	3E
@@ -50,13 +50,13 @@ Stefan Welsch	3m
 Stefan Welzk	3cf
 Stefan Wenk	3Eī
 Stefan Wenz	3EN
-Stefan Wenzel	3EFg
+Stefan Wenzel	3EFgǣ
 Stefan Wermelin	3m
 Stefan Werni	3mĀĩ
 Stefan Wesche	3EĪ
 Stefan Wesołowski	3mĔ
 Stefan Wess	3EK
-Stefan Wessels	3EFKg
+Stefan Wessels	3EFKgǓǣ
 Stefan Westenbroek	3E
 Stefan Westerwelle	3d
 Stefan Westrych	3r
@@ -84,7 +84,7 @@ Stefan Will	1mēĨ
 Stefan Willich	3hmĔ
 Stefan Willitsch	3c
 Stefan Wilson	1EP
-Stefan Wimmer	3EFWg
+Stefan Wimmer	3EFWgǣ
 Stefan Winde	3E
 Stefan Windscheif	3EV
 Stefan Winges	3W
@@ -103,9 +103,9 @@ Stefan Witold Alexandrowicz	3c
 Stefan Witold Matejko	3p
 Stefan Witschi	3a
 Stefan Wittwer	3E
-Stefan Witwicki	3W
+Stefan Witwicki	3Wǵ
 Stefan Władysław Piwowarczyk	3r
-Stefan Wöber	3EF
+Stefan Wöber	3EFǣ
 Stefan Wodoslawsky	3a
 Stefan Wogawa	3cě
 Stefan Wójcik	3EFK
@@ -121,7 +121,7 @@ Stefan Wolfschütz	3W
 Stefan Wolle	3ě
 Stefan Wolner	3d
 Stefan Wolpe	3m
-Stefan Wolski	3W
+Stefan Wolski	3Wǵ
 Stefan Wolter	3W
 Stefan Woltersdorff	3W
 Stefan Wong	1a

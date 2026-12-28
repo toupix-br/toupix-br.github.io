@@ -1,5 +1,5 @@
 Béla Bartók Unitarian Church|Béla Bartók Unitarian	3g
-SC Bel Abbès|Bel Abbès	3Ot
+SC Bel Abbès|Bel Abbès	3Otǀ
 Bela-Bela	3cf
 Bélabo	3cf
 Bélâbre	3ceĮ
@@ -191,7 +191,8 @@ Belebeyka	3r
 Běleč	3m
 Mount Belecz|Belecz	3m
 Beled	3ceĻ
-Belediye Bingölspor	3t
+Belediye Bingölspor	3tǁ
+Belediye Turhalspor	3ǁ
 Beledweyne	3cf
 Belegiš	3ceű
 Belek	3ac
@@ -211,6 +212,7 @@ Belén River|Belén	3r
 Belén	1acnsĉğĠŜŢŮƃƇƈƩ
 Beleña	3ceī
 Belén Atzitzimititlán	3cnŜ
+Belen Belediyespor	3ǁ
 Belén de Escobar	3csĉ
 Belén de los Andaquíes	3csğ
 Belén del Refugio	3cnŜ
@@ -240,10 +242,10 @@ Mount Beleyar|Beleyar	3m
 Beleyka	3r
 Belezma National Park|Belezma	2BP
 Belfair	3cnƇƵ
+USS Belfast|Belfast	3N
 HMS Belfast|Belfast	2Nu
 Belfast Castle|Belfast	2Bk
 Belfast River|Belfast	3r
-USS Belfast|Belfast	3N
 Belfast	2fnĖƇƍƯ
 Belfast Celtic F.C.|Belfast Celtic	2t
 Belfast Telegraph	3M
@@ -255,7 +257,7 @@ Mount Belford|Belford	3m
 Belford National Park|Belford	3BP
 Belford University|Belford	3U
 Belford	3cenİƇƨ
-Belford Roxo Futebol Clube	3bt
+Belford Roxo Futebol Clube	3btǃ
 Belfort Cathedral|Belfort	3Bg
 Belfort	3ce
 Belfort castle ruin	3Bk
@@ -439,11 +441,11 @@ Belköl	3acŋ
 Belkolodez'	3r
 Bel'kovskaya	3r
 Ilha Belkovsky|Belkovsky Island|Belkovsky	2i
+USS Bell|Bell	3N
 Bell Island|Bell	2i
 Rio Bell|Bell River|Bell	3r
 Bell Peak|Bell	3m
 Mount Bell|Bell	2m
-USS Bell|Bell	3N
 Bell River|Bell	3r
 Bell Mountain|Bell	2m
 Bell	2cemnvĤƇƓ
@@ -499,10 +501,10 @@ Bellbank Bridge|Bellbank	3o
 Bellbrook	3cnƇƬ
 Bellcaire d'Urgell	3ceī
 Bell Covered Bridge|Bell Covered	3o
+USS Belle|Belle	3N
 Belle	2cnrƇƤ
 Mount Belle|Belle	3m
 île Belle|Belle	3i
-USS Belle|Belle	3N
 Belleair	3cnƇƖ
 Belleair Beach	3cnƇƖ
 Belleair Bluffs	3cnƇƖ
@@ -538,9 +540,9 @@ USS Belle Grove|Belle Grove	3N
 Belle Harbor	3cnƇƫ
 Belle Haven	3cnƇƴ
 Belle-Isle|Belle Île	1NcinƇƖ
+USS Belle Isle|Belle Isle	3N
 HMS Belleisle|Belleisle	2N
 Belle Isle Castle|Belle Isle	3Bk
-USS Belle Isle|Belle Isle	3N
 Belle-Isle-en-Terre	3ceĮ
 USS Belle Italia|Belle Italia	3N
 Bellejour	3N
@@ -562,8 +564,8 @@ Bellerberg volcano|Bellerberg	3mv
 Bellerive	3cċ
 Bellerive-sur-Allier	3ceĮ
 Belle Rivière	3r
-HMS Bellerophon|Bellerophon	2N
 USS Bellerophon|Bellerophon	3N
+HMS Bellerophon|Bellerophon	2N
 Belle Rose	3cnƇƟƫ
 Bellerose Terrace	3cnƇƫ
 Museu de Belles Arts de Castelló|Belles Arts de Castelló	3Bu
@@ -611,9 +613,9 @@ Bellinge	3ceĥ
 Bellingen	3cċ
 Bellinger River|Bellinger	3r
 Bellinger River National Park|Bellinger River	3BP
+USS Bellingham|Bellingham	3N
 Bellingham Castle|Bellingham	3Bk
 Bellingham Bridge|Bellingham	3o
-USS Bellingham|Bellingham	3N
 Bellingham	2cenİƇƠ
 Bellingham Railway Museum|Bellingham Railway	3u
 Ilha Bellingshausen|Bellingshausen Island|Bellingshausen	2i
@@ -645,9 +647,9 @@ Bellocchi	3ceł
 Bell of National Taiwan University|Bell of National Taiwan	3T
 Bell of Time	3T
 Bello Fútbol Club|Atlético Bello	3tĀ
+USS Bellona|Bellona	3N
 Ilha Bellona|Bellona Island|Bellona	2i
 HMS Bellona|Bellona	2N
-USS Bellona|Bellona	3N
 Bellona	3Nceł
 Bellone	3N
 Bellon viaduct	3o
@@ -778,10 +780,10 @@ Bélmez de la Moraleda	3ceī
 Belmira	3csğ
 Belmond	3cnƇƙ
 Belmond Andean Explorer	3Bu
+USS Belmont|Belmont	3N
 Belmont University|Belmont	3U
 Belmont	1McenċĖİƇƓƥƦƫƯƴ
 Belmont Lake|Belmont	3L
-USS Belmont|Belmont	3N
 Belmont Castle|Belmont	3k
 Belmont Avenue Bridge in Philadelphia	3o
 Belmont Building	3ABT
@@ -838,7 +840,7 @@ USS Beloit|Beloit	3N
 Beloit	3cnƇƝ
 Praia Belo Jardim|Belo Jardim	3p
 Belo Jardim	3c
-Belo Jardim Futebol Clube	3bt
+Belo Jardim Futebol Clube	3btǂ
 Belo jezero	3L
 Belokamenka	3N
 Belokany	3acČ

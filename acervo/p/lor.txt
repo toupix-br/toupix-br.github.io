@@ -1,5 +1,5 @@
 Lor	3m
-Lora	3m
+Lora	3mǴȊ
 Lora Aborn Busck|Lora Aborn	3mĨ
 Lora Anne Criswell	3a
 Lora Aroyo	3cl
@@ -14,6 +14,7 @@ L'Orage	3m
 Lora Hays	3a
 Lora Hooper	3cy
 Lora Hristova	2E
+Loraine	3Ȋ
 Loraine Blumenthal	3d
 Loraine Despres	3W
 Loraine Dlamini	3E
@@ -29,7 +30,7 @@ Loraine Lorelie Catalan	3E
 Loraine Motti	3p
 Loraine Obler	3cy
 Loraine Slomp Giron	3w
-Loraine Vélez|Lorraine Vélez	3am
+Loraine Vélez|Lorraine Vélez	3amǷ
 Loraine Victor	3E
 Loraine Wyman	3m
 Loraine Yeatts	3cly
@@ -45,7 +46,7 @@ Lora La Mance	3W
 Lora Lazar	3W
 Lora L. Corum	3EP
 Lora Lee Ecobelli	3ad
-Lora Lee Gayer	3a
+Lora Lee Gayer	3aǷ
 Lora Lee Michel	3a
 Lora Leigh	3W
 Lora Logic	3m
@@ -75,11 +76,12 @@ Lorand Fenyves	3m
 Loránd Fráter	3m
 Loránd Friedrich	3r
 Lóránd Fülöp	3EF
-Lorand Gaspar	3WĔě
+Lorand Gaspar	3WĔěǵ
 Loran D. Gibson	3cy
 Lorand Gjoshi	3E
 Lóránd Hegyi	3W
 Loránd Horváth	3W
+Lorandi	3Ǿ
 Loránd Jendrassik	3cyĔ
 Loránd Jenő Péter	3hm
 Loránd Kesztyűs	3cy
@@ -165,6 +167,9 @@ Lora Woodhead	3s
 Lora Yakovleva	3EX
 Lora Zane	3a
 Lora Zombie	3p
+Lorbek	3Ȅ
+Lorber	3ǿȄ
+Lorberg	3ǿ
 Lorca Massine	3n
 Lorcan Cranitch	3a
 Lorcan Finnegan	3d
@@ -177,20 +182,23 @@ Lorcan Quinn	3EFĪ
 Lorcan Tucker	3E
 Lorca Spiti	3WĴ
 Lorca Van De Putte	3EFj
+Lorch	3ǿȁ
+Lörcher	3ǿ
 Lorcia Cooper	3am
-Lord	256m
+Lorck	3Ȇ
+Lord	256mȁ
 Lord Acton	2Wfě
-Lord Afrifa	3EF
+Lord Afrifa	3EFǪ
 Lord Ahriman	3mu
 Lord Albert Edward Wilfred Gleichen|Lord Edward Gleichen	3ĝ
 Lord Alexander Russell	3ĝ
-Alfred Douglas|Lord Alfred Douglas	1EFW
+Alfred Douglas|Lord Alfred Douglas	1EFWǵ
 Lordan Skenderovic	3m
 Lordan Zafranović	3d
 Lord Apex	3m
 Lord Aragorn de Vera	3EĮ
 Lorde Asriel|Lord Asriel	3Qc
-Lord Athol Layton	3EU
+Lord Athol Layton	3EUǰ
 Lord Beaconsfield Landry	3m
 Lord Beginner	3m
 Lord Belial	3m
@@ -198,11 +206,15 @@ Lord Bernard Gordon-Lennox	3E
 Lord Birkenhead|F. E. Smith, 1st Earl of Birkenhead	3W
 Lord Blakie	3m
 Lord Brynner	3m
-Lorde Byron|Lord Byron	1W
+Lord Buckley	3ǳ
+Lorde Byron|Lord Byron	1Wǵ
 Lord Byron	3EĮ
+Lord Changping	3ǻ
+Lord Changwen	3ǻ
 Charles Cavendish|Lord Charles Cavendish	2cftĝ
 Lord Charles Hervey	3E
 Lord Charles Russell	3E
+Lord Chunshen	3ǻ
 Lord Creator	3mā
 Lord David Cecil	3Wě
 Lord David Douglas-Hamilton	3EU
@@ -229,7 +241,7 @@ George Russell|Lord George Russell	1FmĀĝħĨ
 Lord Have Mercy	3Rm
 Lord Henry Loftus	3E
 Lord Henry Scott	3E
-Lord Humongous	3E
+Lord Humongous	3Eǰ
 Lord Huron	2m
 Lordi	15
 Lord Infamous	3Rm
@@ -237,7 +249,7 @@ Lording Barry	3WĚ
 Lord Intruder	3m
 Lord Invader	3m
 Lord Jamar	3Ram
-Lord James Blears	3ESa
+Lord James Blears	3ESaǰ
 Lord JKO	3Dm
 Lord John Roxton	3Q
 Lord John Sackville	3E
@@ -254,6 +266,7 @@ Lord Livingstone Ramsay	3r
 Lord Lombo	3W
 Lord Mantis	3m
 Lord Melody	3mĒ
+Lord Mengchang	3ǻ
 Lord Messam	3m
 Lord Michael Pratt	3ě
 Lord Mordred	3mu
@@ -263,12 +276,14 @@ Lord of War	3m
 Lord Otho FitzGerald	3m
 Lord Paper	3m
 Lord Peter Wimsey	3W
+Lord Pingyuan	3ǻ
 Lord Pretender	3m
 Lord Raptor	3m
 Lord Robert Bertie	3ĝ
 Lord Rockingham's XI	3mĀ
 Ronald Gower|Lord Ronald Gower	3Ws
 The Lords	36m
+Lords	3ȁ
 Lord Siva	3m
 Lords of Acid	3m
 Lords of Altamont	3mċ
@@ -291,9 +306,10 @@ Lord Vigo	35m
 Lord William Henry Cavendish-Bentinck|Lord William Bentinck	2Eĝ
 Lord Woodbine	3m
 Lord Worm	3mķ
+Lord Xinling	3ǻ
 Lordy Tugade	3EK
 Lordz of Brooklyn	3m
-Lord Zoltan	3E
+Lord Zoltan	3Eǰ
 Lorea Agirre	3Wcě
 Lorea Argarate	3clm
 Lorea Elso	3E
@@ -306,6 +322,7 @@ Lorea Intxausti	3a
 Lorea Iribar	3a
 Lorea Lyons	3ad
 Loreanne Kuhurima	3Eī
+Loreau	3ȃ
 Leonore Auerbach|Lore Auerbach	3W
 Lorea Zulaika	3m
 Lore Bader	3EĮ
@@ -316,6 +333,7 @@ Lore Binon	3m
 Lore Bronner	3a
 Lore Bruggeman	3E
 Lore Brunner	3am
+Loredan	3Ǿ
 Loredana|Loredana Zefi	3am
 Loredana Auletta	3E
 Loredana Bertè	23muĒ
@@ -352,13 +370,14 @@ Loredana Nicosia	3a
 Loredana Nusciak	3a
 Loredana Ohai	3E
 Loredana Pancotto	3s
-Loredana Pavone	3e
+Loredana Pavone	3eǴ
 Loredana Pera	3E
+Loredana Piazza	3Ǵ
 Loredana Romito	3a
 Loredana Rossi	3Eī
-Loredana Salanță	3a
+Loredana Salanță	3aǴ
 Loredana Sciolla	3ě
-Loredana Simioli	3a
+Loredana Simioli	3aǳ
 Loredana Simonetti	3Eī
 Loredana Siorpaes	3E
 Loredana Sist	3c
@@ -373,6 +392,7 @@ Loredan Popa	3E
 Lore Dejonckheere	3a
 Lore De Schepper	3EĬ
 Lore Dijkman	3a
+Loredo	3Ȃ
 Lore Doerr-Niessner	3Wps
 Lore Duwe	3Wam
 Loree Griffin Burns	3WcĴ
@@ -381,7 +401,7 @@ Loree Moore	3EK
 Loreen	1aķ
 Loreen Allphin	3cly
 Loreena McKennitt	2Ĩ
-Loreen Bender	3EFj
+Loreen Bender	3EFjǣ
 Loreen Hall	3E
 Loreen Ngwira	3E
 Loreen Rice Lucas	3W
@@ -404,8 +424,9 @@ Lore Heuerman|Lore Heuermann	3p
 Lore Hoffmann	3Emī
 Lore Hummel	3W
 Loreida Põder	3cly
-Loreintz Rosier	3EF
+Loreintz Rosier	3EFǢ
 Lore Jacobs	3EFj
+Lorek	3ǿ
 Lore Kegel	3p
 Lore König	3E
 Lore Krainer	3am
@@ -417,19 +438,22 @@ Lorelai Mosnegutu	3mĨ
 Lorela Kerciku	3m
 Lorela Manu	3Eī
 Lore Leher	3WĴ
+Lorelei	3ȇȊ
 Lorelei Bachman	3m
 Lorelei E. Patrick	3cy
 Loreleï Hellrigel	3E
-Lorelei King	3a
-Lorelei Lee	3E
+Lorelei King	3aǷ
+Lorelei Lee	3Eǰ
 Lorelei Lehwalder Norvell	3cy
-Lorelei Linklater	3a
+Lorelei Linklater	3aǷ
 Lorelei Marcell	3m
 Lorelei McBroom	3m
 Lorelei Shannon	3a
+Lóreley	3Ȍ
 Lorelie Mitchell	3cly
 Loreli Mancilla	3a
 Loré Lixenberg	3m
+Lorella	3Ȋ
 Lorella Bellato	3E
 Lorella Bernardoni	3EK
 Lorella Boccia	3n
@@ -440,6 +464,7 @@ Lorella De Luca	2a
 Lorella Jones	3cl
 Lorella Morlotti	3ad
 Lorella Pescerelli	3m
+Lorella Stefanelli	3Ǻ
 Lorella Zanardo	3W
 Lorelly Wilson	3cl
 Lore Lorentz	3Wam
@@ -447,10 +472,10 @@ Lorelou Desjardins	3W
 Lore Lujanbio  Etxeberria	3f
 Lore Martinez Axpe	3cl
 Lore Mosheim	3a
-Loren	2EUm
+Loren	2EUmȂ
 Lorena Abicht	3E
 Lorena Aires	3Eī
-Lorena Alonso	3EFj
+Lorena Alonso	3EFjǫ
 Lorena Álvarez	2Wam
 Lorena Amkie	3W
 Loren Aandahl	3W
@@ -458,13 +483,14 @@ Lorena Andrade Nunes	3cky
 Lorena Andrea	3a
 Lorena Arias	3ET
 Lorena Astudillo	3mě
-Loréna Azzaro	3EFj
+Lorena Ayala	3Ǵ
+Loréna Azzaro	3EFjǢ
 Lorena Balić	3EFj
 Lorena Baljak	3E
 Lorena Barth	3EFj
 Lorena Baumann	3EFj
 Lorena Beatriz Quiroga	3cy
-Lorena Bedoya	3EFj
+Lorena Bedoya	3EFjǫ
 Lorena Benítes	3E
 Lorena Benítez	3EFjĦ
 Lorena Berdún|Lorena Berdún Villegas	3Waě
@@ -476,7 +502,7 @@ Lorena Bianchetti	3a
 Lorena Blanco	3E
 Lorena Borges	3E
 Lorena Bosch	3a
-Lorena Bosmans	3CEFj
+Lorena Bosmans	3CEFjǫ
 Lorena Brandão	3ĳ
 Lorena Brandl	3E
 Lorena Briceño	3E
@@ -502,8 +528,8 @@ Lorena Conde	3Wa
 Lorena Corengia	3ES
 Lorena Corina Bezerra de Lima	3cy
 Lorena Corripio	3m
-Lorena Cortez	3EFj
-Loren Acton	2cĕ
+Lorena Cortez	3EFjǫ
+Loren Acton	2cĕǽ
 Loren Acuña	3a
 Lorena David	3d
 Lorena del Castillo	3a
@@ -520,8 +546,8 @@ Lorena Espinoza	3Eī
 Lorena Feijóo	3n
 Lorena Flores	3cly
 Lorena Fontana	3m
-Lorena Forteza	3a
-Lorena Franco	3Wa
+Lorena Forteza	3aǴ
+Lorena Franco	3WaǴ
 Lorena Freijeiro Alonso	3m
 Lorena Frigo	3E
 Lorena Gale	3Wa
@@ -532,12 +558,13 @@ Lorena García Gil	3E
 Lorena García-Hevia	3cly
 Lorena Gisela Ailán Choke	3cly
 Lorena Gómez Pérez	3am
-Lorena González	3EFj
-Lorena Graña	3EFj
+Lorena González	3EFjǨ
+Lorena Graña	3EFjǨ
 Lorena Graniewicz	3a
 Lorena Guado	3E
 Lorena Guréndez	3E
 Lorena Handschin	3a
+Lorena Hermida	3Ǵ
 Lorena Hernández García	3cl
 Lorena Herrera	3am
 Lorena Hickok	3W
@@ -576,7 +603,7 @@ Lorena Miranda	3E
 Lorena Molinos	3AEN
 Lorena Morsch	3E
 Lorena Muñoz	3d
-Lorena Navarro	3EFj
+Lorena Navarro	3EFjǦ
 Lorena Nave	3E
 Lorena Nogal	3n
 Lorena Nosić	3a
@@ -593,16 +620,18 @@ Lorena Pierce	3E
 Lorena Ponce de León	3r
 Lorena Queiroz	3İ
 Lorena Quiñones	3EG
+Lorena Rae	3Ǵ
 Lorena René	3am
+Lorena Rodrigues	3Ǵ
 Lorena Rodríguez	3E
 Lorena Rojas	2am
 Lorena Rojas Nucamendi	3ĕ
 Lorena Ros	3d
 Lorena Salazar Masso	3W
 Lorena Spoladore|Lorena Salvatini Spoladore	3ī
-Lorena Sánchez	3EFj
+Lorena Sánchez	3EFjǦ
 Lorena S. Beese	3cy
-Lorena Schuett	3a
+Lorena Schuett	3aǴ
 Lorena Shelley	3a
 Lorena Simpson	3D
 Lorena Šipić	3EV
@@ -611,7 +640,7 @@ Lorena Souto	3W
 Lorena Téllez	3E
 Lorena Tobar	3a
 Lorena Usle	3E
-Loren Avedon	3Ea
+Loren Avedon	3EaǶ
 Lorena Vega	3Wad
 Lorena Velázquez	3a
 Lorena Vera	3m
@@ -621,6 +650,7 @@ Lorena Villablanca	3p
 Lorena Villarreal	3d
 Lorena Vindel	3a
 Lorena Wiebes	3EĬ
+Lorena Xtravaganza	3Ǵ
 Lorena y Los Alebrijes	3m
 Lorena York	3a
 Lorena Zaffalon	3EN
@@ -631,6 +661,7 @@ Loren Babe	3EĮ
 Loren Bahls|Loren L. Bahls	3cy
 Loren Bain	3EĮ
 Loren Bouchard	2admĨ
+Lorenčak	3Ȅ
 Lorenc Antoni	3hm
 Loren Capelli	3W
 Loren Carpenter	3c
@@ -639,6 +670,8 @@ Lorenc Bejko	3c
 Loren C. Dunn	3EKWm
 Lorence G. Collins	3c
 Loren Chasse	3m
+Lorenci	3Ȅ
+Lorenčič	3Ȅ
 Lorencita Atencio	3p
 Lorenc Jügler	3c
 Lorenc Leskaj	3EF
@@ -648,9 +681,11 @@ Lorenco Metaj	3EF
 Loren Cordain	3cĔ
 Lorenco Šimić	3EF
 Lorenco Umling	3p
+Lorencová	3Ȅ
 Lorenco Vila	3EF
 Lorenc Pashja	3EF
 Lorenc Rama	3EX
+Loren Cristina Mai	3Ǵ
 Lorenc Shehaj	3EF
 Lorenc Trashi	3EF
 Lorenç Vorfi	3EF
@@ -658,7 +693,7 @@ Loren D	3Dm
 Lorenda Ramou	3mĨ
 Loren Dawson	3EĪ
 Loren D. Calaway	3ps
-Loren Dean	2a
+Loren Dean	2aǶ
 Loren D. Estleman	3W
 Loren D. Jones	3cy
 Loren Driscoll	3Oam
@@ -688,9 +723,9 @@ Loren Gabel	3E
 Loren Galler-Rabinowitz	3E
 Loren G. Brow	3EW
 Loren Gold	3m
-Loren Goodman	3W
+Loren Goodman	3Wǵ
 Loren Graham	3Wě
-Loren Gray	2m
+Loren Gray	2mǲ
 Loren Hibbs	3EĮ
 Loren Horsley	3ad
 Loren H. Rieseberg	3cy
@@ -710,13 +745,13 @@ Loren Lott	3a
 Loren L. Rand	3r
 Loren MacIver	3p
 Loren Madsen|Loren Wakefield Madsen	3s
-Loren Mahoney	3EFj
+Loren Mahoney	3EFjǬ
 Loren Maružin	3EF
 Loren Mazzacane Connors	3mu
 Loren McMurray	3m
 Loren Meyer	3EK
 Loren Milk	3W
-Loren Morón	2EF
+Loren Morón	2EFǦǮ
 Loren Mosher	3Ĕ
 Loren M. Smith	3cy
 Loren Munk	3p
@@ -736,7 +771,8 @@ Loren Roberts	3Eĭ
 Loren Ross	3EU
 Loren Rowney	3EĬ
 Loren Rush	3mĨ
-Loren Sánchez	3EF
+Lórens	3Ȍ
+Loren Sánchez	3EFǦ
 Lorens August Lindholm	3p
 Lorens Axel Fredrik Almfelt	3r
 Lorens Brolin	3m
@@ -744,7 +780,7 @@ Loren Schoenberg	3mĀ
 Loren Schweninger	3ě
 Lorens Fredrik Nordstedt	3m
 Lorens Gottman	3p
-Loren Shriver	2ĕ
+Loren Shriver	2ĕǽ
 Loren Singer	3W
 Lorensius Sabda	3EF
 Lorens Kristofer Stobée|Lorentz Kristoffer Stobée	3p
@@ -760,8 +796,12 @@ Loren Strickland	3EĪ
 Lorent Berisha	3m
 Loren Terveen	3c
 Lorent Idir	3m
+Lorentina	3Ȋ
 Lorentino d'Andrea	3p
+Lorentino d'Arezzo	3ǻ
 Loren Toews	3EĪ
+Lorentowicz	3Ȅ
+Lorents	3Ȅ
 Lorents Aage Nagelhus	3Wmp
 Lorents Arushanyan	3a
 Loren Tshuma	3E
@@ -770,17 +810,18 @@ Lorents Lorentsen	3ě
 Lorents Ola Aasvold	3EĬ
 Lorent Tolaj	3EF
 Lorent Wanson	3Wam
-Lorentz	3m
+Lorentz	3mǿ
 Lorentz Adelsten Nicolaysen	3p
 Lorentz Alfred Hedin	3W
 Lorentz Aspen	3mĨ
 Lorentz Thyholdt|Lorentz Bertius Thyholdt	3a
 Lorentz Bolin	3W
 Lorentz Diderich Klüwer	3ě
-Lorentz Dietrichson|Lorentz Henrik Segelcke Dietrichson	3Wfě
+Lorentz Dietrichson|Lorentz Henrik Segelcke Dietrichson	3Wfěǵ
 Lorentz Eichstadt|Laurentius Eichstadius	3ctyĔ
 Lorentz Eide	3E
 Lorentz Eldjarn	3cĔ
+Lorentzen	3ǿȆ
 Lorentz Fredrik Westman	3f
 Lorentz Gedde-Dahl	3r
 Lorentz Harboe Ree	3r
@@ -795,7 +836,7 @@ Lorentz Nitter	3Ĕ
 Lorentz N. Kvam	3W
 Lorentz Norberg	3p
 Lorentz Nybø	3W
-Lorentzos Mavilis	3EWX
+Lorentzos Mavilis	3EWXǵ
 Lorentz Reichwein	3ĝ
 Lorentz Runeberg	3m
 Lorentz & Sakarias	3m
@@ -808,19 +849,21 @@ Lorentz Teodor Konstantin Kuhlström	3ĝ
 Lorentz von Cöln	3p
 Lorentz Widmark	3Ĕ
 Lorentz Wolter	3p
-Loren Walcott Ray	3EF
+Loren Walcott Ray	3EFǫ
 Loren Waters	3d
 Loren Wiseman	3W
 Loren Woods	3EK
 Loren Wright	3EK
 Loren Wulfsohn	3EN
 Loreny Caetano	3ĳ
+Lorenza	3Ȋ
 Lorenza Alessandrini	3E
 Lorenza Arnetoli	3EK
 Lorenza Biella	3a
 Lorenza Borrani	3hm
 Lorenza Böttner	3p
 Lorenza Cobb	3EĮ
+Lorenza Cobián	3Ǵ
 Lorenza S. Colzato|Lorenza Colzato	3ě
 Lourença Nunes Correia|Lorenza Correa	3Oam
 Lorenz Adalbert Enzinger	3c
@@ -834,7 +877,7 @@ Lorenza Ghinelli	3Wa
 Lorenza Guerrieri	3a
 Lorenza Haynes	3W
 Lorenza Indovina	3ad
-Lorenza Izzo	2a
+Lorenza Izzo	2aǴ
 Lorenza Jachia	3ET
 Lorenza Jordan Cole	3mĨ
 Lorenza Lauria	3E
@@ -850,7 +893,7 @@ Lorenza O'Farrill	3E
 Lorenza Ponce	3m
 Lorenza Russo	3W
 Lorenza Saitta	3cl
-Lorenz Assignon	3EF
+Lorenz Assignon	3EFǢǪ
 Lorenza Strozzi	3W
 Lorenza Vigarani	3EN
 Lorenza Viola	3cl
@@ -876,16 +919,16 @@ Lorenz Claussen	3a
 Lorenz Conrad Peters	3Wm
 Lorenz Daccordo	3E
 Lorenz Dangel	3hmē
-Lorenz Diefenbach	3W
+Lorenz Diefenbach	3Wǵ
 Lorenz Dohmsen	3r
 Lorenz Duftschmid	3hm
 Lorenz Eismayer	3ES
 Lorenzen Wright	2EK
 Lorenz Estermann	3ps
-Lorenzo Lotti|Lorenzetto	3rs
+Lorenzo Lotti|Lorenzetto	3rsǼ
 Lorenz Fehenberger	3Om
 Lorenz Fink	3r
-Lorenz Fischer	3EFg
+Lorenz Fischer	3EFgǣ
 Lorenz von Crell|Lorenz Florenz Friedrich von Crell	3cĔ
 Lorenz Fougstedt	3p
 Lorenz Franz Biggen	3s
@@ -902,7 +945,8 @@ Lorenz Gösta Beutin	3ě
 Lorenz Grabovac	3EF
 Lorenz Greiner	3E
 Lorenz Grove	3s
-Lorenz-Günther Köstner	3CEF
+Lorenz-Günther	3Ȍ
+Lorenz-Günther Köstner	3CEFǣ
 Lorenz Haas	3f
 Lorenz Häberli	3m
 Laurentius Hagemann|Lorenz Hagemann	3f
@@ -920,19 +964,21 @@ Lorenz Heitzer	3W
 Lorenz Held	3E
 Lorenz Helmle	3p
 Lorenz Hiel	3Ĕ
-Lorenz Hilkes	3EF
+Lorenz Hilkes	3EFǓǣ
 Lorenz Hiltner	3cy
 Lorenz Hirn	3E
 Lorenz Höbarth	3EFg
 Lorenz Hochhuth	3a
 Lorenz Hoffnas	3p
-Lorenz Hollenbach	3EF
+Lorenz Hollenbach	3EFǣ
 Lorenz Homberg	3r
 Lorenz Hornung	3s
-Lorenz Horr	3EF
-Lorenz Huber	3EF
+Lorenz Horr	3EFǣ
+Lorenz Huber	3EFǣ
 Lorenz Hübner	3W
 Lorenz Humburg	3p
+Lorenzi	3Ǿ
+Lorenzini	3Ǿ
 Lorenzino da Fermo	3p
 Lorenzino de' Medici	3W
 Lorenz Jäger	3ě
@@ -946,11 +992,11 @@ Lorenz Kaim	3p
 Lorenz Karlitzek	3EV
 Lorenz Karsten	3ě
 Lorenz Kastner	3f
-Lorenz Keiser	3d
+Lorenz Keiser	3dǳ
 Lorenz Kellhuber	3mĨ
 Lorenz Kempf	3E
 Lorenz Kienzle	3E
-Lorenz Kindtner	3EF
+Lorenz Kindtner	3EFǬ
 Lorenz Klaholz	3E
 Lorenz Knauer	3Wd
 Lorenz Knieriem	3W
@@ -967,11 +1013,11 @@ Lorenz Lange	3Q
 Lorenz Langenegger	3W
 Lorenz Langermann	3W
 Lorenz Larkin	3EM
-Lorenz Lechler	3r
+Lorenz Lechler	3rǼ
 Lorenz Leisner	3p
 Lorenz Lemlin	3m
 Lorenz Lenherr	3E
-Lorenz Leopold Haschka	3W
+Lorenz Leopold Haschka	3Wǵ
 Lorenz Leskosek	3EF
 Lorenz Liechti	3EN
 Lorenz Lindelöf	3ct
@@ -998,19 +1044,19 @@ Lorenz Müller	3cpy
 Johann Lorenz Natter|Lorenz Natter	3Wcs
 Lorenz Nieberl	3E
 Lorenz Nikolai Achté	3Ohm
-Lorenzo	2ad
+Lorenzo	2adǾ
 Lorenzo Abraham	1a
 Lorenzo Abruñedo	3m
 Lorenzo Acquaviva	3a
-Lorenzo Adorni	3EF
-Lorenzo Aguado	3EF
+Lorenzo Adorni	3EFǤ
+Lorenzo Aguado	3EFǦ
 Lorenzo Agüesca	3p
 Lorenzo Aguirre Sánchez|Lorenzo Aguirre	3p
 Lorenzo Aillapán	3Wcě
 Lorenzo Alaimo	3EĬ
 Lorenzo Albaladejo Martínez	3Eī
 Lorenzo Alberti	3EK
-Lorenzo Albizua	3EF
+Lorenzo Albizua	3EFǦ
 Lorenzo Alcaraz Segura	3ct
 Lorenzo al Dino	3Dm
 Lorenzo Alessandri	3a
@@ -1028,22 +1074,22 @@ Lorenzo Álvarez Florentín	3m
 Lorenzo Alvary	3Om
 Lorenzo Alvisi	3c
 Lorenzo Amati	3E
-Lorenzo Amatucci	3EF
+Lorenzo Amatucci	3EFǤ
 Lorenzo Amaya	3E
 Lorenzo Ambrosin	3EK
-Lorenzo Amoruso	3EF
+Lorenzo Amoruso	3EFǤ
 Lorenzo Amurri	3Wm
 Lorenzo Anadón	3ě
-Lorenzo Andrenacci	3EFg
-Lorenzo Andreoli	3EF
-Lorenzo Anghelè	3EF
+Lorenzo Andrenacci	3EFgǤ
+Lorenzo Andreoli	3EFǤ
+Lorenzo Anghelè	3EFǤ
 Lorenzo Antonio	1mč
 Lorenzo Antonio Fernández	1W
 Lorenzo Aparicio	3p
 Lorenzo Apicella	3r
 Lorenzo Aragón	3EU
 Lorenzo Ardid Bernal	3Ĕ
-Lorenzo Ariaudo	2EF
+Lorenzo Ariaudo	2EFǒǤǭ
 Lorenzo A. Richards	3c
 Lorenzo Arnone Sipari	3cě
 Lorenzo Arruga	3Wm
@@ -1058,14 +1104,14 @@ Lorenzo Avagnina	3EĮ
 Lorenzo Avogadri	3EF
 Lorenzo Aymes	3E
 Lorenzo Bacci	3E
-Lorenzo Baglioni	3m
+Lorenzo Baglioni	3mǳ
 Lorenzo Baini	3m
 Lorenzo Balbi	3m
 Lorenzo Baldassarri	3EP
 Lorenzo Tiepolo|Lorenzo Baldissera Tiepolo	3p
 Lorenzo Baldisseri	2mĨ
 Lorenzo Balducci	3a
-Lorenzo Balestro	3EF
+Lorenzo Balestro	3EFǒǤ
 Lorenzo Baratter	3ě
 Lorenzo Barbagelata	3W
 Lorenzo Barbera	3ě
@@ -1073,18 +1119,18 @@ Lorenzo Barbero	3hm
 Lorenzo Barbirolli	3hm
 Lorenzo Barcelata	3am
 Lorenzo Barceló	3EĮ
-Lorenzo Bardini	3EFg
+Lorenzo Bardini	3EFgǤ
 Lorenzo Barili	3f
 Lorenzo Barillari	3E
-Lorenzo Barlassina	3EF
+Lorenzo Barlassina	3EFǗǤ
 Lorenzo Baroni	3EP
 Lorenzo Barotti	3Wě
-Lorenzo Barreto	3EF
+Lorenzo Barreto	3EFǨ
 Lorenzo Bartoli	3W
 Lorenzo Bartolini	2s
 Lorenzo Bartolomeo Ciarpi	3p
 Lorenzo Basso	3r
-Lorenzo Battaglia	3EF
+Lorenzo Battaglia	3EFǤ
 Lorenzo Battocchio	3EV
 Lorenzo Bauza	3EX
 Lorenzo Beard	3p
@@ -1099,8 +1145,8 @@ Lorenzo Bellotto	3p
 Lorenzo Beltrami	3E
 Lorenzo Benati	3Eī
 Lorenzo Benci	3W
-Lorenzo Benedetti	3EF
-Lorenzo Benito	3EF
+Lorenzo Benedetti	3EFǤ
+Lorenzo Benito	3EFǦ
 Lorenzo Berg	1s
 Lorenzo Bergonzoni	3p
 Lorenzo Bernal del Mercado	3ĝ
@@ -1108,21 +1154,21 @@ Lorenzo Bernard	1ES
 Lorenzo Bernardi	2E
 Lorenzo Bernardino Pinto	3r
 Lorenzo Bernardo Berlese	3cy
-Lorenzo Bernasconi	3EF
+Lorenzo Bernasconi	3EFǤ
 Lorenzo Bernini	3cf
 Lorenzo Bernucci	3EĬ
 Lorenzo Bersezio	3W
 Lorenzo Bertelli	3EP
-Lorenzo Bertini	3EFS
+Lorenzo Bertini	3EFSǤ
 Lorenzo Bertrand	3E
 Lorenzo Bettarini	3EK
-Lorenzo Bettini	3EF
+Lorenzo Bettini	3EFǗǝǤ
 Lorenzo Bezzi	3p
 Lorenzo Bianchi	3c
 Lorenzo Bianchi Hoesch	3m
-Lorenzo Bianchini	2EFdp
-Lorenzo Bianco	3EF
-Lorenzo Biliboc	3EF
+Lorenzo Bianchini	2EFdpǝǤ
+Lorenzo Bianco	3EFǤ
+Lorenzo Biliboc	3EFǤ
 Lorenzo Bilotti	3E
 Lorenzo Binago	3r
 Lorenzo Bini Smaghi	3ě
@@ -1134,14 +1180,14 @@ Lorenzo Bonifacio	3s
 Lorenzo Bontempelli	3EP
 Lorenzo Booker	3EĪ
 Lorenzo Borgogelli	3E
-Lorenzo Borri	3EF
+Lorenzo Borri	3EFǤ
 Lorenzo Borsini	3m
 Lorenzo Boschetti	3Er
 Lorenzo Bosisio	3EĬ
 Lorenzo Boturini Benaduci	3Wě
 Lorenzo Bozano	3E
 Lorenzo Branchetti	3a
-Lorenzo Bregno|Lorenzo Bregnot	3rs
+Lorenzo Bregno|Lorenzo Bregnot	3rsǼ
 Lorenzo Briganti	3E
 Lorenzo Brino	3a
 Lorenzo Bromell	3EĪ
@@ -1149,34 +1195,35 @@ Lorenzo Brown	1EK
 Lorenzo Brunelli	3m
 Lorenzo Bruni	3E
 Lorenzo Bucarelli	3EK
-Lorenzo Bucchi	3EFg
+Lorenzo Bucchi	3EFgǤ
 Lorenzo Buelna	3EĮ
-Lorenzo Buenaventura	3EFĥ
-Lorenzo Buffon	2CEFg
+Lorenzo Buenaventura	3EFĥǦ
+Lorenzo Buffon	2CEFgǑǗǤ
+Lorenzo Bugli	3Ǻ
 Lorenzo Bundy	3EĮ
-Lorenzo Burnet	3EF
+Lorenzo Burnet	3EFǜǩ
 Lorenzo Burns	3EĪ
-Lorenzo Burzigotti	3EF
+Lorenzo Burzigotti	3EFǤ
 Lorenzo Buscarini	3EF
 Lorenzo Busnardo	3EX
 Lorenzo Valentino Butti|Lorenzo Butti	3p
 Lorenzo Buzzi	3E
-Lorenzo Cabanas	3CEF
+Lorenzo Cabanas	3CEFǫ
 Lorenzo Cabrera	3EĮ
-Lorenzo Caccialanza	3EFag
+Lorenzo Caccialanza	3EFagǤ
 Lorenzo Cáceres	3cy
 Lorenzo Cadieux	3ě
 Lorenzo Cain	3EĮ
 Lorenzo Calafiore	3E
 Lorenzo Caldelli	3EV
-Lorenzo Callegari	3EF
-Lorenzo Calogero	3W
-Lorenzo Calonga	3EF
+Lorenzo Callegari	3EFǔǢǤ
+Lorenzo Calogero	3Wǵ
+Lorenzo Calonga	3EFǫ
 Lorenzo Calonico	3EV
-Lorenzo Camarena	3EF
+Lorenzo Camarena	3EFǫǬ
 Lorenzo Camerano	3cy
 Lorenzo Camilieri	3m
-Lorenzo Campaner	3EF
+Lorenzo Campaner	3EFǤ
 Lorenzo Campani	3m
 Lorenzo Campins y Ballester	3Ĕ
 Lorenzo Cancian	3E
@@ -1186,20 +1233,20 @@ Lorenzo da Lendinara|Lorenzo Canozzi	3ps
 Lorenzo Cantarello	3E
 Lorenzo Capelloni	3W
 Lorenzo Capicchioni	3EF
-Lorenzo Cappa	3EF
+Lorenzo Cappa	3EFǤ
 Lorenzo Caprile	3e
 Lorenzo Caputi	3E
 Lorenzo Cara Barrionuevo	3c
 Lorenzo Carboncini	3ES
 Lorenzo Carcaterra	3W
 Lorenzo Cardella	3W
-Lorenzo Carfora	3EF
-Lorenzo Carissoni	3EF
+Lorenzo Carfora	3EFǤ
+Lorenzo Carissoni	3EFǤ
 Lorenzo Carminati	3EĬ
 Lorenzo Caroprese	3EF
 Lorenzo Caroti	3EK
-Lorenzo Carotti	3EF
-Lorenzo Carrabs	3EFg
+Lorenzo Carotti	3EFǤ
+Lorenzo Carrabs	3EFgǨ
 Lorenzo Carraro	3EK
 Lorenzo Carrió Esteban|Lorenzo Carrió	3E
 Lorenzo Carter	1EĪ
@@ -1219,12 +1266,12 @@ Lorenzo Ceregato	3p
 Lorenzo Cervasio	3a
 Lorenzo Chafrion	3p
 Lorenzo Charles	1EK
-Lorenzo Checchi	3EF
+Lorenzo Checchi	3EFǤ
 Lorenzo Chiaraviglio	3r
 Lorenzo Chiavarini	3E
 Lorenzo Chiesa	3f
 Lorenzo Cicconi Massi	3d
-Lorenzo Cinque	3EF
+Lorenzo Cinque	3EFǝǤ
 Lorenzo Ciompi	3a
 Lorenzo Cittadini	3E
 Lorenzo Civallero	3Eī
@@ -1235,13 +1282,13 @@ Lorenzo Codarin	3EV
 Lorenzo Codutti	3EF
 Lorenzo Cohen	1Ĕě
 Lorenzo Coleman	3EK
-Lorenzo Collacchioni	3CEF
+Lorenzo Collacchioni	3CEFǤ
 Lorenzo Collado	3Wap
-Lorenzo Colli	3EF
+Lorenzo Colli	3EFǤ
 Lorenzo Colliva	3r
-Lorenzo Colombini	3EF
-Lorenzo Colombo	2EFP
-Lorenzo Colpo	3EF
+Lorenzo Colombini	3EFǤ
+Lorenzo Colombo	2EFPǤǮ
+Lorenzo Colpo	3EFǤ
 Lorenzo Coltellacci	3W
 Lorenzo Colturi	3E
 Lorenzo Comendich	3p
@@ -1251,35 +1298,35 @@ Lorenzo Conforti	3EĬ
 Lorenzo Cortesi	3s
 Lorenzo Cortesia	3EV
 Lorenzo Cortez	3EN
-Lorenzo Costa|Lorenzo Costa the Younger	1EWĬ
+Lorenzo Costa|Lorenzo Costa the Younger	1EWĬǵǼ
 Lorenzo Coullaut Valera	3s
 Lorenzo (Conte) Cozza	3s
 Lorenzo Crasso	3W
 Lorenzo Cresci	3p
 Lorenzo Crespi	3a
 Lorenzo Crico	3W
-Lorenzo Crisanto	3EFg
-Lorenzo Crisetig	2EF
+Lorenzo Crisanto	3EFgǝǤ
+Lorenzo Crisetig	2EFǗǤǯ
 Lorenzo Croce	3E
-Lorenzo Crocetti	3EF
+Lorenzo Crocetti	3EFǤ
 Lorenzo Cruz de Fuentes	3Wě
 Lorenzo Cugini	3EK
 Lorenzo Da Bagnomarino	3r
 Lorenzo da Bologna	3r
 Lorenzo D’Addario	3Eĝ
-Lorenzo da Firenze	3m
+Lorenzo da Firenze	3mǼ
 Lorenzo D'Agostini	3EF
-Lorenzo d'Alessandro	3p
+Lorenzo d'Alessandro	3pǼ
 Lorenzo Dallari	3W
 Lorenzo Dalle Piagge	3EĪ
 Lorenzo Dalmazzo	3ĝ
 Lorenzo Daniel	1Eī
-Lorenzo D'Anna	3CEF
-Lorenzo Da Ponte	2Wm
+Lorenzo D'Anna	3CEFǤ
+Lorenzo Da Ponte	2Wmǵ
 Lorenzo Dattilo	3E
-Lorenzo Davids	3EF
+Lorenzo Davids	3EFǩ
 Lorenzo Davis	1EĪ
-Lorenzo da Viterbo	3p
+Lorenzo da Viterbo	3pǼ
 Lorenzo de Aguirre	3p
 Lorenzo de Alemany	3W
 Lorenzo De Angelis	3a
@@ -1289,9 +1336,9 @@ Lorenzo de Benito y Endara	3W
 Lorenzo de Caro	3p
 Lorenzo De Castro	1m
 Lorenzo de' Ferrari	3p
-Lorenzo Degeri	3EF
+Lorenzo Degeri	3EFǗǤ
 Lorenzo degl'Innocenti	3ad
-Lorenzo De Grazia	3EF
+Lorenzo De Grazia	3EFǤ
 Lorenzo Deiana	3EĪ
 Lorenzo de la Hidalga	3r
 Lorenzo de la Rocha	3p
@@ -1300,18 +1347,18 @@ Lorenzo Del Boca	3ě
 Lorenzo Delgado	3EU
 Lorenzo Del Gatto	3E
 Lorenzo Della Fonte	3m
-Lorenzo Dellavalle	3EF
+Lorenzo Dellavalle	3EFǤ
 Lorenzo Delleani	3p
 Lorenzo Dellepiaggi	3EV
 Lorenzo dello Sciorina	3p
 Lorenzo del Moro	3p
 Lorenzo De Longhi	3EĬ
-Lorenzo del Pino Morales	3EF
-Lorenzo Del Pinto	1EF
-Lorenzo Del Prete	3EF
+Lorenzo del Pino Morales	3EFǛǦ
+Lorenzo Del Pinto	1EFǤ
+Lorenzo Del Prete	3EFǒǤ
 Lorenzo De Luca	1EWd
 Lorenzo de Lugo	3s
-Lourenço de Médici|Lorenzo de' Medici	1W
+Lourenço de Médici|Lorenzo de' Medici	1Wǵ
 Lorenzo de Monacis	3ě
 Lorenzo de Monteclaro	3am
 Lorenzo de Moor	3a
@@ -1320,8 +1367,8 @@ Lorenzo de Paolis	3m
 Lorenzo D'Ercole	3EK
 Lorenzo Deri	3EK
 Lorenzo de Rodas	3adp
-Lorenzo de Sepúlveda	3W
-Lorenzo De Silvestri	2EF
+Lorenzo de Sepúlveda	3Wǵ
+Lorenzo De Silvestri	2EFǝǤ
 Lorenzo de Soto	3p
 Lorenzo de Villavicencio	3W
 Lorenzo de Voltolina|Laurentius de Voltolina	3p
@@ -1330,16 +1377,16 @@ Lorenzo D. Harvey	1W
 Lorenzo Diamond	3EĪ
 Lorenzo Diaz	1ct
 Lorenzo di Benvenuto Volpaia	3cr
-Lorenzo di Bicci	3p
-Lorenzo Dickmann	3EF
-Lorenzo di Credi	2s
+Lorenzo di Bicci	3pǼ
+Lorenzo Dickmann	3EFǤ
+Lorenzo di Credi	2sǼ
 Lorenzo di Filippo Strozzi	3Wě
 Lorenzo di Giovanni d'Ambrogio	3s
-Lorenzo Di Livio	3EF
+Lorenzo Di Livio	3EFǝǤ
 Lorenzo Di Marcantonio	3EK
 Lorenzo Marrina|Lorenzo di Mariano	3s
 Lorenzo Dini	3Eī
-Lorenzo di Niccolò	3p
+Lorenzo di Niccolò	3pǼ
 Lorenzo di Niccolò di Martino	3p
 Lorenzo Di Silvestro	3EĬ
 Lorenzo di Tebaldo	3s
@@ -1347,15 +1394,15 @@ Lorenzo Di Vara	3EU
 Lorenzo Dobboletta	3EĮ
 Lorenzo Dobelli	3EP
 Lorenzo Domínguez Villar|Lorenzo Domínguez	3ps
-Lorenzo Donati	2EFmr
+Lorenzo Donati	2EFmrǤ
 Lorenzo Doni	3p
 Lorenzo Doss	3EĪ
 Lorenzo Doveri	3r
 Lorenzo Dow Young	3W
 Lorenzo Duncan	1EK
-Lorenzo Dupin	3EFg
+Lorenzo Dupin	3EFgǢ
 Lorenzo  Duran Coli	3W
-Lorenzo Ebecilio	2EF
+Lorenzo Ebecilio	2EFǜǩ
 Lorenzo Eduardo	1ad
 L. M. Elizaga|Lorenzo Elizaga	3E
 Lorenzo Ellero	3Ĕ
@@ -1367,30 +1414,30 @@ Lorenzo Esposito Fornasari	3m
 Lorenzo Evans	1EF
 Lorenzo Facchini	3EV
 Lorenzo Fago	3m
-Lorenzo Falco	3EF
+Lorenzo Falco	3EFǤ
 Lorenzo Faravelli	3EFĦ
 Lorenzo Fargas	3ET
-Lorenzo Farinelli	3EFg
-Lorenzo Fasolo	3p
+Lorenzo Farinelli	3EFgǤ
+Lorenzo Fasolo	3pǼ
 Lorenzo Favella	3W
 Lorenzo Favero	3p
 Lorenzo Fazzini	3cft
 Lorenzo Federici	3a
 Lorenzo Feliciati	3p
 Lorenzo Fellon	3EP
-Lorenzo Fernández	1CEF
+Lorenzo Fernández	1CEFǦǭǯ
 Lorenzo Fernández Carranza	3W
 Lorenzo Fernández de Salazar	3r
 Lorenzo Fernández Viana y Ugarte|Lorenzo Fernandez de Viana	3s
-Lorenzo Ferrante	3EF
-Lorenzo Ferrari	3EFPg
+Lorenzo Ferrante	3EFǤ
+Lorenzo Ferrari	3EFPgǤ
 Lorenzo Ferrer Maldonado	3Q
 Lorenzo Ferrero	3Wm
 Lorenzo Ferri	3ps
 Lorenzo Ferro	3adm
 Lorenzo Fertitta	3Ğ
 Lorenzo Filiasi	3m
-Lorenzo Filippini	3EF
+Lorenzo Filippini	3EFǝǤ
 Lorenzo Finn	3EĬ
 Lorenzo Fioramonti	3ě
 Lorenzo Fioroni	3m
@@ -1399,7 +1446,7 @@ Lorenzo Flennoy	3mĨ
 Lorenzo Fluxá	3EP
 Lorenzo Foà	3c
 Lorenzo Fonda	3d
-Lorenzo Soares Fonseca|Lorenzo Fonseca	3EF
+Lorenzo Soares Fonseca|Lorenzo Fonseca	3EFǩ
 Lorenzo Fontana	3ES
 Lorenzo Forestani	3ct
 Lorenzo Fortunato	3EĬ
@@ -1412,39 +1459,39 @@ Lorenzo Franci	3E
 Lorenzo Fratellini	3p
 Lorenzo Frechilla	3s
 Lorenzo Freeman	3EĪ
-Lorenzo Frison	3EF
+Lorenzo Frison	3EFǤ
 Lorenzo Frizzera	3muĀ
-Lorenzo Frutos	3EF
+Lorenzo Frutos	3EFǫ
 Lorenzo Fuller	3hm
 Lorenzo Fusconi	3W
 Lorenzo Gabanizza	3m
 Lorenzo Gabellini	3EP
 Lorenzo Gafà	3rs
 Lorenzo Gagli	3Eĭ
-Lorenzo Galassi	3EF
+Lorenzo Galassi	3EFǤ
 Lorenzo Galimberti	3EĬ
 Lorenzo Galíndez de Carvajal	3W
 Lorenzo Galli	3E
-Lorenzo Gallo	3EFcy
+Lorenzo Gallo	3EFcyǑǤ
 Lorenzo Gallosti	3EV
 Lorenzo Galossi	3EN
 Lorenzo Gambara	3W
 Lorenzo Garaventa	3s
 Lorenzo Garbieri	3p
 Lorenzo García Huerta	3W
-Lorenzo García Vega	3W
+Lorenzo García Vega	3Wǵ
 Lorenzo Gardella	3E
 Lorenzo Gargani	3EN
 Lorenzo Garza	3E
 Lorenzo Garzella	3d
-Lorenzo Gaslini	3EFg
+Lorenzo Gaslini	3EFgǑǝ
 Lorenzo Gasparo Balbi	3p
 Lorenzo Gasparrini	3f
 Lorenzo Gasperoni	3EF
 Lorenzo Gastaldi	3p
 Lorenzo Gatto	3m
-Lorenzo Gavioli	3EF
-Lorenzo Gazzari	3EF
+Lorenzo Gavioli	3EFǤ
+Lorenzo Gazzari	3EFǤ
 Lorenzo Gelati	3p
 Lorenzo Gemmi	3EV
 Lorenzo Gennari	3p
@@ -1452,36 +1499,36 @@ Lorenzo Gennero	3E
 Lorenzo Gergati	3EK
 Lorenzo Germani	3EĬ
 Lorenzo Germeno	3a
-Lorenzo Ghiberti	2Wpr
+Lorenzo Ghiberti	2WprǼ
 Lorenzo Ghielmi	3hm
 Lorenzo Ghiglieri	3s
 Lorenzo Ghiglini	3Ĕ
 Lorenzo Ghiselli	3EP
 Lorenzo Giacomini Tebalducci Malespini|Lorenzo Giacomini	3W
 Lorenzo Giacomo Bodini	3E
-Lorenzo Lucca|Lorenzo Giacomo Lucca	2EF
+Lorenzo Lucca|Lorenzo Giacomo Lucca	2EFǜǝ
 Lorenzo Giacomuzzi-Moore	3r
 Lorenzo Giampietri	3EV
 Lorenzo Giancaterino	3EK
 Lorenzo Gibelli	32m
-Lorenzo Gigli	3Ws
+Lorenzo Gigli	3Wsǵ
 Lorenzo Gigliotti	3W
 Lorenzo Gignous	3p
 Lorenzo Gilli	3EFĦ
 Lorenzo Ginestra	3EĬ
 Lorenzo Gioielli	3Wa
-Lorenzo Giubilato	3EF
+Lorenzo Giubilato	3EFǤ
 Lorenzo Giusso	3f
-Lorenzo Giustiniani|Lawrence Giustiniani	2f
+Lorenzo Giustiniani|Lawrence Giustiniani	2fǼ
 Lorenzo Giustino	3ET
 Lorenzo Gómez-Pardo|Lorenzo Gómez Pardo y Ensenyat	3cy
 Lorenzo Gómez Quintero	3W
 Llorenç Gomis Sanahuja|Lorenzo Gomis	3W
 Lorenzo Goñi	3p
-Lorenzo Gonnelli	3EF
-Lorenzo González	1EFmĦ
+Lorenzo Gonnelli	3EFǤ
+Lorenzo González	1EFmĦǙǦ
 Lorenzo González Agejas	3W
-Lorenzo Gordinho	3EF
+Lorenzo Gordinho	3EFǪ
 Lorenzo Gordin Yates	3cy
 Lorenzo Gordon	1EK
 Lorenzo Gori	3s
@@ -1492,32 +1539,33 @@ Lorenzo Gray	1EĮ
 Lorenzo Greene	3ě
 Lorenzo Greuter	3p
 Lorenzo Gritti	3E
-Lorenzo Grossi	3EF
+Lorenzo Grossi	3EFǤ
 Lorenzo Grottanelli	3Wp
 Lorenzo Guazzesi	3Wě
 Lorenzo Guerrini	3s
 Lorenzo Traversagni|Lorenzo Guglielmo Traversagni	3W
-Lorenzo Guzzo	3EF
-Lorenzo Hammarsköld	3Wě
+Lorenzo Guzzo	3EFǤ
+Lorenzo Hammarsköld	3Wěǵ
 Lorenzo Hampton	3EĪ
 Lorenzo Hengeller	3mĨ
-Lorenzo James Henrie|Lorenzo Henrie	2a
+Lorenzo James Henrie|Lorenzo Henrie	2aǶ
 Lorenzo Hernández Ocampo	3W
 Lorenzo Herrera	3m
 Lorenzo Hervás y Panduro	3W
 Lorenzo Hierrezuelo	3mu
 Lorenzo Hilliard	3ct
 Lorenzo Hoareau	3EF
-Lorenzo Hoffman	3EF
+Lorenzo Hoffman	3EFǩ
 Lorenzo Holzknecht	3E
-Lorenzo Homar	3EFp
+Lorenzo Homar	3EFpǦ
 Lorenzo Hunt	3EM
 Lorenzo Ianes	3Eī
-Lorenzo Ignacchiti	3EF
+Lorenzo Ignacchiti	3EFǤ
 Lorenzo Ignazio Thjulén	3W
 Lorenzo, II Quaglio|Lorenzo Quaglio the Younger	3p
 Lorenzo Infantino	3ě
 Lorenzo Ingram	3E
+Lorenzo Insigne	1ǯ
 Lorenzo I Quaglio|Lorenzo Quaglio	3pr
 Lorenzo Isern Ricart	3p
 Lorenzo Isnardi	3ě
@@ -1525,7 +1573,7 @@ Lorenzo IV Suárez de Figueroa y Córdoba	3ĝ
 Lorenzo Jerome	1EĪ
 Lorenzo Jesús Blanco Marín	3p
 Lorenzo J. Hatch	3p
-Lorenzo Juarros García	3EF
+Lorenzo Juarros García	3EFǦ
 Lorenzo Kamel	3fě
 Lorenz Oken	2WcfyĔ
 Lorenzo Kihlman	3r
@@ -1533,65 +1581,66 @@ Lorenzo Kom'boa Ervin	3W
 Lorenzo Labardi	3EV
 Lorenzo Laddaga	3cy
 Lorenzo Lai	3EF
-Lorenzo Lamas	2EPadm
+Lorenzo Lamas	2EPadmǶ
 Lorenzo Langstroth|L. L. Langstroth	2c
 Lorenzo Lanzi	3EP
 Lorenzo Larese Moretti	3ps
 Lorenzo Lastrucci	3cy
 Lorenzo Lauria	3E
-Lorenzo Laverone	3EF
+Lorenzo Laverone	3EFǤ
 Lorenzo Lavia	3a
 Lorenzo Lazzari	3EFī
 Lorenz Oldenberg	3cy
 Lorenzo Leal y Ramírez Arias	3W
 Lorenzo Lefebvre	3a
-Lorenzo Leonbruno	3pr
+Lorenzo Leonbruno	3prǼ
 Lorenzo Leporati	3W
-Lorenzo Libutti	3EF
+Lorenzo Libutti	3EFǤ
 Lorenzo Licalzi	3W
 Lorenzo Licitra	3m
 Lorenzo Lippi	2Wp
-Lorenzo Livello	3EF
+Lorenzo Livello	3EFǤ
 Lorenzo Lodi	3p
 Lorenzo Lodici	3EX
 Lorenzo Logatti	3m
 Lorenzo Loli	3p
-Lorenzo Lollo	3EF
+Lorenzo Lollo	3EFǤ
 Lorenzo Lombard	3cy
-Lorenzo Lonardi	3EF
-Lorenzo López	1EF
+Lorenzo Lonardi	3EFǤ
+Lorenzo López	1EFǫǬ
 Lorenzo López Balboa	3C
 Lorenzo López Sancho	3W
 Lorenzo Lorenzini	3ct
 Lorenzo Loris	3Wa
+Lorenzo Lotto	2Ǽ
 Lorenzo Lovato	3EK
-Lorenzo Lucchesi	3EF
+Lorenzo Lucchesi	3EFǤ
 Lorenzo Ludemann	3m
 Lorenzo Luengo	3W
 Lorenzo Luis Yanguas	3m
 Lorenzo Lunadei	3EF
 Lorenzo Lunar Cardedo	3W
-Lorenzo Luzzo	3p
+Lorenzo Luzzo|Morto da Feltre	3pǼ
 Lorenzo Lynch	3EĪ
 Lorenzo Lyons	3Wm
 Lorenzo Ma'afu	3E
 Lorenzo Maas	3E
-Lorenzo Maasland	3EF
+Lorenzo Maasland	3EFǩ
 Lorenzo Machado	3E
 Lorenzo Macrì	3a
 Lorenzo Maddem	3c
-Lorenzo Magalotti	3Wf
+Lorenzo Magalotti	3Wfǵ
 Lorenzo Magnani	3f
 Lorenzo Magnolia	3d
 Lorenzo Maitani	3prs
 Lorenzo Majnoni	3a
-Lorenzo Malagrida	3EF
+Lorenzo Malagrida	3EFǤ
 Lorenzo Malfatti	3Om
-Lorenzo Mambrini	3CEF
+Lorenzo Mambrini	3CEFǤ
 Lorenzo Mangiante	3EG
 Lorenzo Manta	3ET
-Lorenzo Marcantognini	3EF
-Lorenzo Marchionni	3EF
+Lorenzo Marcantognini	3EFǤ
+Lorenzo Marchionni	3EFǒǤ
 Lorenzo Marcolina	3hm
 Lorenzo Marenzi	3EĬ
 Lorenzo Maretti	3EV
@@ -1602,38 +1651,38 @@ Lorenzo Mariani	3EP
 Lorenzo Maria Weber	1s
 Lorenzo Marini	3W
 Lorenzo Marone	3W
-Lorenzo Marronaro	3EF
+Lorenzo Marronaro	3EFǝǤ
 Lorenzo Marroquín	3W
 Lorenzo Marsaglia	3EN
 Lorenzo Marsili	3Wf
 Lorenzo Martínez	1EVmu
 Lorenzo Martínez Gómez	1c
 Lorenzo Martini	3EWcyĔ
-Lorenzo Martín Roales	3EF
+Lorenzo Martín Roales	3EFǦ
 Lorenzo Marugo	3EN
-Lorenzo Mascheroni	2Wct
+Lorenzo Mascheroni	2Wctǵ
 Lorenzo Masciarelli	3EĬ
-Lorenzo Masetti	3EF
+Lorenzo Masetti	3EFǤ
 Lorenzo Massarotto	3E
 Lorenzo Masselli	3E
 Lorenzo Masucci	3p
 Lorenzo Mata|Lorenzo Mata-Real	3EK
 Lorenzo Materazzo	3m
-Lorenzo Mathiot	3EF
+Lorenzo Mathiot	3EFǪ
 Lorenzo Mattielli	3s
 Lorenzo Mattotti	3dp
 Lorenzo Mauldin	3EĪ
 Lorenzo Mazzoleni	3E
-Lorenzo Mazzucco	3EFg
+Lorenzo Mazzucco	3EFgǨ
 Lorenzo M. Boardman	3r
-Lorenzo Meazzi	3EF
+Lorenzo Meazzi	3EFǤ
 Lorenzo Medel	3mĨ
 Lorenzo Mediano	3WĔ
 Lorenzo Medici	3W
 Lorenzo Melchiorre	3EĪ
-Lorenzo Melgarejo	3EF
+Lorenzo Melgarejo	3EFǞǫǭ
 Lorenzo Meola	3EĮ
-Lorenzo Mercadante de Bretaña|Lorenzo Mercadante	3s
+Lorenzo Mercadante de Bretaña|Lorenzo Mercadante	3sǼ
 Lorenzo Merlini	3rs
 Lorenzo Merlino	3e
 Lorenzo Mérola	3W
@@ -1641,8 +1690,8 @@ Lorenzo Metalli	3p
 Lorenzo Meyer	1Wě
 Lorenzo Mezzotero	3EF
 Lorenzo Micheli	3mu
-Lorenzo Migliorelli	3EF
-Lorenzo Milani	3EFWp
+Lorenzo Migliorelli	3EFǤ
+Lorenzo Milani	3EFWpǤ
 Lorenzo Milans del Bosch y Mauri|Llorenç Milans del Bosch i Mauri	3ĝ
 Lorenzo Milesi	3EVĬ
 Lorenzo Millo Casas	3W
@@ -1650,33 +1699,34 @@ Lorenzo Minei	3m
 Lorenzo Minio-Paluello	3f
 Lorenzo Miniussi	3W
 Lorenzo Minoli	3a
-Lorenzo Minotti	2EF
-Lorenzo Modulo	3EF
+Lorenzo Minotti	2EFǤǭ
+Lorenzo Modulo	3EFǤ
 Lorenzo Molajoli	3hm
 Lorenzo Molinaro	3EK
 Lorenzo Molossi	3ě
+Lorenzo Monaco	2Ǽ
 Lorenzo Mondo	3W
 Lorenzo Mongiardino	3r
 Lorenzo Montatore	3W
 Lorenzo Montecalvo	3W
 Lorenzo Montero	3p
 Lorenzo Monti	3EF
-Lorenzo Montipò	3EFg
+Lorenzo Montipò	3EFgǤ
 Lorenzo Mora	3EN
 Lorenzo Morales	3m
-Lorenzo Morbelli	3EFg
-Lorenzo Morelli	3EF
-Lorenzo Moretti	3EF
-Lorenzo Morón Vizcaíno	3CEF
+Lorenzo Morbelli	3EFgǤ
+Lorenzo Morelli	3EFǤ
+Lorenzo Moretti	3EFǤ
+Lorenzo Morón Vizcaíno	3CEFǠǦ
 Lorenzo Mosca	3s
 Lorenzo Moschini	3E
-Lorenzo Mossini	3EF
+Lorenzo Mossini	3EFǤ
 Lorenzo Mújica	3W
 Lorenzo Mulitalo	3E
 Lorenzo Munari	3cy
 Lorenzo Murdock	3EĬ
 Lorenzo Music	3Wam
-Lorenzo Musto	3EF
+Lorenzo Musto	3EFǤ
 Lorenzo Muzio	3r
 Lorenzo Naidon	3Eī
 Lorenzo Nannoni	3EĔ
@@ -1685,8 +1735,8 @@ Lorenzo Neal	3EĪ
 Lorenzo Negrete	3am
 Lorenzo Nencini	3s
 Lorenzo Nespoli	3EĬ
-Lorenzo Netteb	3EF
-Lorenzo Niccolai	3EFg
+Lorenzo Netteb	3EFǩ
+Lorenzo Niccolai	3EFgǤ
 Lorenzo Nicolás Quintana y Llera	3W
 Lorenzo Nidiaci	3E
 Lorenzo Nielfa	3hm
@@ -1701,8 +1751,8 @@ Lorenzo Noviello	3EF
 Lorenzo Novo Mier	3W
 Lorenzo Ochoa Salas	3cě
 Lorenzo Offermann	3EF
-Lorenzo of Novara	3ė
-Lorenzo Oleario De Bellagente	3EF
+Lorenzo of Novara	3ėǻ
+Lorenzo Oleario De Bellagente	3EFǑǤ
 Lorenzo Oliván|José Antonio Lorenzo Oliván	3W
 Lorenzo Olivieri	3E
 Lorenzo Ondarra	3m
@@ -1713,42 +1763,42 @@ Lorenzo Orr	3EK
 Lorenzo Orsini	3E
 Lorenzo Ossola	3EF
 Lorenzo Ottoni	3Ws
-Lorenzo Pace	3EFs
-Lorenzo Pacheco Sánchez	3EF
+Lorenzo Pace	3EFsǬ
+Lorenzo Pacheco Sánchez	3EFǫ
 Lorenzo Pagans	3Omu
 Lorenzo Paissan	3Eī
 Lorenzo Palacios Quispe	3m
 Lorenzo Palmer Latimer	3p
-Lorenzo Palmisani	3EF
+Lorenzo Palmisani	3EFǤ
 Lorenzo Palomo	32hmĨ
 Lorenzo Pani	3E
 Lorenzo Panighini	3EV
 Lorenzo Panzini	3EK
-Lorenzo Paoli	3EF
-Lorenzo Paolucci	3EF
-Lorenzo Paradiso	3CEF
-Lorenzo Paramatti	3EF
-Lorenzo Parente	3E
+Lorenzo Paoli	3EFǤ
+Lorenzo Paolucci	3EFǤ
+Lorenzo Paradiso	3CEFǤ
+Lorenzo Paramatti	3EFǤ
+Lorenzo Parente	3Eǰ
 Lorenzo Pareschi	3ct
 Lorenzo Pareto	3Wc
 Lorenzo Parodi	3m
 Lorenzo Parra	3EU
 Lorenzo Pascale	3ps
-Lorenzo Pasciuti	3EF
+Lorenzo Pasciuti	3EFǤ
 Lorenzo Pasinelli	3p
-Lorenzo Pasqualini	3EF
+Lorenzo Pasqualini	3EFǤ
 Lorenzo Passerini	3hm
 Lorenzo Patanè	3a
 Lorenzo Patta	2Eī
 Lorenzo Pavia	3p
 Lorenzo Pavolini	3W
 Lorenzo Pazolini	3ĳ
-Lorenzo Pecchia	3EF
+Lorenzo Pecchia	3EFǤ
 Lorenzo Pedrotti	3a
 Lorenzo Pegoraro	3EP
 Lorenzo Peirano	3EVW
-Lorenzo Peli	3EF
-Lorenzo Pellegrini	2EF
+Lorenzo Peli	3EFǤ
+Lorenzo Pellegrini	2EFǯ
 Lorenzo Pellizzari	3W
 Lorenzo Peña	3f
 Lorenzo Penna	3EKhm
@@ -1757,7 +1807,7 @@ Lorenzo Peracino	3p
 Lorenzo Perazzolo	3EV
 Lorenzo Peretti	3p
 Lorenzo Peretti Junior	3p
-Lorenzo Pérez	1EF
+Lorenzo Pérez	1EFǠǦ
 Lorenzo Perez Escalona	3EN
 Lorenzo Pérez Martínez|Llorenç Pérez i Martínez	1f
 Lorenzo Pericás Ferrer	3p
@@ -1772,22 +1822,22 @@ Lorenzo Petrocca	3mu
 Lorenzo Piani	3am
 Lorenzo Piazza	3EV
 Lorenzo Piccin	3EK
-Lorenzo Piccoli	3EFg
+Lorenzo Piccoli	3EFgǤ
 Lorenzo Piccolo	3Wa
 Lorenzo Pignoria|Laurentius Pignorius	3cě
-Lorenzo Pignotti	3Wě
+Lorenzo Pignotti	3Wěǵ
 Lorenzo Pilat	3mĒ
-Lorenzo Pinamonte	3EF
+Lorenzo Pinamonte	3EFǤ
 Lorenzo Pincino	3r
-Lorenzo Pinzauti	3EF
-Lorenzo Piqué	3EF
+Lorenzo Pinzauti	3EFǤ
+Lorenzo Piqué	3EFǩ
 Lorenzo Piriz-Carbonell	3W
 Lorenzo Piroddi	3W
-Lorenzo Pirola	3EF
+Lorenzo Pirola	3EFǗǤ
 Lorenzo Pisano	3E
 Lorenzo Poggi	3c
-Lorenzo Poli	3EF
-Lorenzo Polvani	3EF
+Lorenzo Poli	3EFǝǤ
+Lorenzo Polvani	3EFǤ
 Lorenzo Pompa	3ps
 Lorenzo Pompeo	3W
 Lorenzo Ponza	3cy
@@ -1801,7 +1851,7 @@ Lorenzo Prendini	3cy
 Lorenzo Presas	3ct
 Lorenzo Prestamero	3c
 Lorenzo Previtali	3E
-Lorenzo Prisco	3EFg
+Lorenzo Prisco	3EFgǤ
 Lorenzo Provvedi	3E
 Lorenzo Puglisi	3p
 Lorenzo Puricelli	3E
@@ -1816,33 +1866,33 @@ Lorenzo Quinteros	3a
 Lorenzo Quirós	3p
 Lorenzo Raggi	3W
 Lorenzo Raimundo Parodi	3cy
-Lorenzo Rajot	3EF
+Lorenzo Rajot	3EFǢ
 Lorenzo Ramero	3ct
-Lorenzo Ramírez	1EF
+Lorenzo Ramírez	1EFǫǬ
 Lorenzo Ramírez de Prado	3W
 Lorenzo Ramírez Navarro	3W
-Lorenzo Ramos	1EF
-Lorenzo Ranelli	3EF
+Lorenzo Ramos	1EFǬ
+Lorenzo Ranelli	3EFǤ
 Lorenzo Ratti	3m
 Lorenzo Re	3c
 Lorenzo Regazzo	3Om
-Lorenzo Remedi	3EF
+Lorenzo Remedi	3EFǤ
 Lorenzo Renzi	3ad
 Lorenzo Respighi	3ct
 Lorenzo Revojera	3EW
-Lorenzo Reyes	3EF
+Lorenzo Reyes	3EFǠǫǬ
 Lorenzo Ricci	3Efī
 Lorenzo Ricciardi	3Wd
-Lorenzo Riccio	3EF
+Lorenzo Riccio	3EFǤ
 Lorenzo Richelmy	2a
 Lorenzo Rico	3E
 Lorenzo Ricque	3Eī
 Lorenzo Ridaura Gonsalvez	3s
 Lorenzo Riese	3Om
-Lorenzo Righi	3EF
-Lorenzo Rimkus	3EF
+Lorenzo Righi	3EFǗǤ
+Lorenzo Rimkus	3EFǩ
 Lorenzo Riva	3e
-Lorenzo Riveiro Oliveira	3EFg
+Lorenzo Riveiro Oliveira	3EFgǦ
 Lorenzo Robledo	3a
 Lorenzo Rodríguez	1r
 Lorenzo Rodríguez-Castellano	3W
@@ -1851,19 +1901,19 @@ Lorenzo Romano	3E
 Lorenzo Romar	3EK
 Lorenzo Rook	3cy
 Lorenzo Ros Costa	3r
-Lorenzo Rossetti	3EF
+Lorenzo Rossetti	3EFǑǤ
 Lorenzo Rossetto	3Eī
 Lorenzo Rossi	3EV
 Lorenzo Rota	3EcyĬ
 Lorenzo Rottoli	3ET
-Lorenzo Rubinacci	3CEF
+Lorenzo Rubinacci	3CEFǤ
 Lorenzo Ruffini	3EF
 Lorenzo Ruggi	3W
 Lorenzo Runeberg	3W
 Lorenzo Russo	3EF
 Lorenzo Rustici	3p
 Lorenzo Sabatucci	3Om
-Lorenzo Sabbatini	3p
+Lorenzo Sabbatini	3pǼ
 Lorenzo Saccaggi	3EK
 Lorenzo Sacchetti	3pr
 Lorenzo Saccomani	3Om
@@ -1886,15 +1936,15 @@ Lorenzo Santamaría	3m
 Lorenzo Sant'Ambrogio	3W
 Lorenzo Santi	3r
 Lorenzo Santolino	3EP
-Lorenzo Sanz	2EF
+Lorenzo Sanz	2EFǦ
 Lorenzo Sanz Durán	3EK
-Lorenzo Saporetti	3EF
+Lorenzo Saporetti	3EFǤ
 Lorenzo Sarti	3s
 Lorenzo Sassoli de Bianchi	3W
 Lorenzo Savadori	3EP
 Lorenzo Savioli	3Ĕ
 Lorenzo Scalise	3Eĭ
-Lorenzo Scarafoni	3CEF
+Lorenzo Scarafoni	3CEFǤ
 Lorenzo Scattorin	3a
 Lorenzo Schmid	3E
 Lorenzo Sciahbasi	3ET
@@ -1904,15 +1954,15 @@ Lorenzo Scipioni	3EF
 Lorenzo Scott	1p
 Lorenzo Scuda	3amu
 Lorenzo Scuderi	3EV
-Lourenço Scupoli|Lorenzo Scupoli	2Wf
+Lourenço Scupoli|Lorenzo Scupoli	2WfǼ
 Lorenzo Sears	3Wě
 Lorenzo Sebastiani	3E
 Lorenzo Semple Jr.	3W
 Lorenzo Senni	3m
-Lorenzo Serra Ferrer	2CEF
+Lorenzo Serra Ferrer	2CEFǠǦ
 Lorenzo Serres	3EĬ
-Lorenzo Sgarbi	3EF
-Lorenzo Sibilano	3EF
+Lorenzo Sgarbi	3EFǤ
+Lorenzo Sibilano	3EFǤ
 Lorenzo Siegerist	3r
 Lorenzo Sigaut	3ě
 Lorenzo Signorini	3m
@@ -1920,7 +1970,7 @@ Lorenzo Silva	1W
 Lorenzo Simonelli	3Eī
 Lorenzo Simonetti	3EF
 Lorenzo Sinchetto	3EĬ
-Lorenzo Sipi	3EF
+Lorenzo Sipi	3EFǬ
 Lorenzo Sitgreaves	3Qcy
 Lorenzo Smerilli	3EV
 Lorenzo Smith	1m
@@ -1929,89 +1979,89 @@ Lorenzo Snow	2W
 Lorenzo Snow Young	3r
 Lorenzo Somis	3mp
 Lorenzo Sommariva	3E
-Lorenzo Sonego	2F
+Lorenzo Sonego	2FǤ
 Lorenzo Sonognini	3m
-Lorenzo Sorrentino	3EF
+Lorenzo Sorrentino	3EFǤ
 Lorenzo Sosso	3W
-Lorenzo Sotomayor	2EFU
+Lorenzo Sotomayor	2EFUǫ
 Lorenzo Sousa Debarbieri	3Wě
 Lorenzo Sperotto	3EV
-Lorenzo Spirito Gualtieri	3Wp
+Lorenzo Spirito Gualtieri	3Wpǵ
 Lorenzo Squinobal	3E
-Lorenzo Squizzi	3CEFg
-Lorenzo Staelens	2CEF
-Lorenzo Staiti	3EF
+Lorenzo Squizzi	3CEFgǒǤ
+Lorenzo Staelens	2CEFǭ
+Lorenzo Staiti	3EFǤ
 Lorenzo Stanchina	3W
 Lorenzo Starita	3p
-Lorenzo Stovini	3EF
+Lorenzo Stovini	3EFǝǤ
 Lorenzo Styles	3EĪ
 Lorenzo Styles Jr.	3EĪ
 Lorenzo Suárez	3p
 Lorenzo Suárez Godoy	3mĨ
-Lorenzo Suber	3EF
+Lorenzo Suber	3EFǗǤ
 Lorenzo Suding	3EĬ
 Lorenzo Sundt	3c
 Lorenzo Suraci	3m
 Lorenzo Tacchella	3W
 Lorenzo Taddei	3E
 Lorenzo Taliaferro	3EĪ
-Lorenzo Tañada	3EFg
+Lorenzo Tañada	3EFgǬ
 Lorenzo Tancini	3p
 Lorenzo Tarquini	3E
-Lorenzo Tassi	3EF
+Lorenzo Tassi	3EFǗǤ
 Lorenzo Tedeschi	3EV
 Lorenzo Tedesco	3ES
-Lorenzo Tehau	3EF
+Lorenzo Tehau	3EFǢǯ
 Lorenzo Tenchini	3cĔě
 Lorenzo Tescaro	3EV
 Lorenzo Tettamanzi	3cy
 Lorenzo Thirouard-Samson	3EK
-Lorenzo Thomas	1EWĝĪ
+Lorenzo Thomas	1EWĝĪǵ
 Lorenzo Tinti	3p
 Lorenzo Tio	3mĀ
 Lorenzo Tio senior	3mĀ
 Lorenzo Tomatis	3c
 Lorenzo Tomei	3E
-Lorenzo Tonelli	3EF
+Lorenzo Tonelli	3EFǝǤǭ
 Lorenzo Tonetto	3E
-Lorenzo Torretta	3EF
-Lorenzo Torriani	3EFg
+Lorenzo Torretta	3EFǑǤ
+Lorenzo Torriani	3EFgǑǤ
 Lorenzo Tosi	3EV
-Lorenzo Tosto	3EF
+Lorenzo Tosto	3EFǤ
 Lorenzo Traverso	3W
 Lorenzo Trejo	3EU
 Lorenzo Trincheri	3EWf
 Lorenz Otto	3EF
-Lorenzo Tucker	3a
+Lorenzo Tucker	3aǶ
 Lorenzo Turchi-Floris	3hmĨ
 Lorenzo Uglietti	3EK
-Lorenzo Unanue	3EF
+Lorenzo Unanue	3EFǨ
 Lorenzo Ursella	3EĬ
 Lorenzo Vaccaro	3prs
-Lorenzo Valeau	3EF
+Lorenzo Valeau	3EFǤ
 Lorenzo Valentini	3E
-Lorenzo Valerio Bona	3EF
-Lorenzo Valla	1Wf
+Lorenzo Valerio Bona	3EFǒǤ
+Lorenzo Valla	1WfǼ
 Lorenzo Vallés	3p
 Lorenzo van der Hamen	3W
-Lorenzo van Kleef	3EF
+Lorenzo van Kleef	3EFǩ
 Lorenzo Varano	3cy
-Lorenzo Varela	3W
+Lorenzo Varela	3Wǵ
 Lorenzo Varoli	3EP
-Lorenzo Vasco	3EF
+Lorenzo Vasco	3EFǤ
 Lorenzo Vavassori	3a
-Lorenzo Vázquez de Segovia	3r
+Lorenzo Vázquez de Segovia	3rǼ
 Lorenzo V. Bertola	3cy
 Lorenzo Vecchi	3m
 Lorenzo Vecchiutti	3E
 Lorenzo Veglia	3EP
 Lorenzo Vela	3ps
-Lorenzo Vellutini	3CEFg
-Lorenzo Veneziano	3p
+Lorenzo Vellutini	3CEFgǤ
+Lorenzo Veneziano	3pǼ
 Lorenzo Venier	3W
 Lorenzo Ventavoli	3ESWaĞ
-Lorenzo Venturino	3EF
-Lorenzo Venuti	3EF
+Lorenzo Venturino	3EFǤ
+Lorenzo Venuti	3EFǤ
 Lorenzo Veracini	3ě
 Lorenzo Vergani	3Eī
 Lorenzo Vernense	3W
@@ -2023,18 +2073,18 @@ Lorenzo Vignolo	3d
 Lorenzo Vigo-Fazio	3W
 Lorenzo Villalonga|Llorenç Villalonga	3WĔ
 Lorenzo Villanueva	3EU
-Lorenzo Villanueva Irure	3EF
+Lorenzo Villanueva Irure	3EFǦ
 Lorenzo Villaseñor	3E
 Lorenzo Vintter	3ĝ
 Lorenzo Viotti	3hm
-Lorenzo Vismara	3EFN
+Lorenzo Vismara	3EFNǤ
 Lorenzo Vitria	3EU
 Lorenzo Vizzini	3Wm
 Lorenzo Ward	1EĪ
 Lorenzo Washington	3EĪ
 Lorenzo White	1EĪ
 Lorenzo Wiebers	3EF
-Lorenzo Williams	1EKĪ
+Lorenzo Williams	1EKĪǡ
 Lorenzo Woodrose	3m
 Lorenzo Wright	1Eī
 Lorenzo Yauwerissa	3c
@@ -2043,13 +2093,13 @@ Lorenzo Zane	3cy
 Lorenzo Zanella	3cy
 Lorenzo Zanetti	3EP
 Lorenzo Zanon	3EU
-Lorenzo Zaragoza|Llorenç Saragossa	3p
+Lorenzo Zaragoza|Llorenç Saragossa	3pǼ
 Lorenzo Zarate	3EĬ
 Lorenzo Zavateri	3m
 Lorenzo Zazzeri	3EN
 Lorenzo Zecchino	3m
 Lorenzo Zotti Pavlovic	3EK
-Lorenzo Zúñiga Ocaña	3EF
+Lorenzo Zúñiga Ocaña	3EFǦ
 Lorenzo Zurzolo	3a
 Lorenz Pauli	3WĴ
 Lorenz Peckenstein	3ě
@@ -2068,7 +2118,7 @@ Lorenz Regler	3EĪ
 Lorenz Reinhard Spitzenpfeil	3r
 Lorenz Rerup	3ě
 Lorenz Rhode	3m
-Lorenz Rhodoman|Lorenz Rhodomann	3Wě
+Lorenz Rhodoman|Lorenz Rhodomann	3WěǼ
 Lorenz Rhomberg	3c
 Lorenz Ritter	3p
 Lorenz Rohde	3hm
@@ -2111,7 +2161,7 @@ Lorenz Studer	3cy
 Lorenz Szladits	3EF
 Lorenz Tröbinger	3d
 Lorenz Van De Wynkele	3EĬ
-Lourens van, II Steenwinckel|Lorenz van Steenwinckel	3prs
+Lourens van, II Steenwinckel|Lorenz van Steenwinckel	3prsǼ
 Lorenz Vilhelm Hinrichsen|Lorenz V. Hinrichsen	3p
 Lorenz Vogel	3p
 Lorenz von Sandrart	3p
@@ -2161,15 +2211,17 @@ Loreta Gulotta	3E
 Loreta Kaqka - Lori|Loreta Kaçka	3m
 Loreta Kančytė	3E
 Loreta Levinskaitė	3hm
-Loreta Lulaj	3EFj
+Loreta Lulaj	3EFjǣ
 Loreta Memaj	3m
 Loretana de Libero|Loretana Libero	3ě
 Lore Tappe	3a
 Loreta Rogačiova	3EFj
 Loreta Zakarevičienė	3cl
+Lorete	3Ȃ
 Loreth Anne White	3W
+Loreto	3Ȋ
 Loreto Achaerandio	3E
-Loreto Aravena	3EFaj
+Loreto Aravena	3EFajǫ
 Loreto Araya-Ayala	3a
 Loreto Carbonell	3EK
 Loreto Cucchiarelli	3E
@@ -2179,7 +2231,7 @@ Loreto Garza	3EU
 Loreto Grande	3cy
 Loreto Lyon	3r
 Loreto Mattei	3Wě
-Loreto Mauleón	3a
+Loreto Mauleón	3aǴ
 Loreto Parás Súlit	3W
 Loreto Pasqualucci	3c
 Loreto Peralta	3a
@@ -2192,20 +2244,20 @@ Loreto Verrocchia	3s
 Loreto Vittori	3Wm
 Lore Trittner	3EN
 Loret Sadiku	3EF
-Loretta	3m
+Loretta	3mȋ
 Loretta Abbott	3a
 Loretta Ables Sayre	3amĀ
 Loretta Barcenas	3E
 Loretta Bayliss	3E
-Loretta Blake	3a
+Loretta Blake	3aǷ
 Loretta Bradley	3ě
 Loretta Braxton	3clt
 Loretta Cessor Manggrum	3hmĨ
 Loretta Chase	3W
 Loretta Chen	3a
 Loretta Claiborne	3E
-Loretta Clemens Tupper	3a
-Loretta Devine	2am
+Loretta Clemens Tupper	3aǷ
+Loretta Devine	2amǷ
 Loretta Di Franco	3Om
 Loretta di Lelio	3Om
 Loretta Di Pisa	3a
@@ -2220,7 +2272,7 @@ Loretta Harrop	3E
 Loretta Jafelice	3a
 Loretta J. Mester|Loretta Mester	3ě
 Loretta Kelley	3m
-Loretta King Hadler	3a
+Loretta King Hadler	3aǷ
 Loretta Lee	3m
 Loretta Lees	3ě
 Loretta Leonard Shaw	3W
@@ -2250,12 +2302,13 @@ Loretta Walsh	3a
 Loretta Walz	3d
 Loretta Wollenberg	3a
 Loretta Yang	3a
-Loretta Young	1Ķ
+Loretta Young	1ĶǷ
 Loretta Yu	3a
+Lorette	3ȃȊȌ
 Lorette Charpy	3EG
 Lorette Gallant	3m
 Laurence Nobécourt|Lorette Nobécourt	3W
-Loretto	3p
+Loretto	3pȊ
 Loretto Petrucci	3EĬ
 Loretto Rafanelli	3W
 Lore Vanden Berghe	3E
@@ -2267,14 +2320,14 @@ Lorez Alexandria	3mĀ
 Lore Zech	3cy
 Lore Zumeta Olaskoaga	3clt
 Lorg	3W
-Lorgio Álvarez	3CEF
-Lorgio Antelo	3EF
+Lorgio Álvarez	3CEFǫ
+Lorgio Antelo	3EFǫ
 Lorgio Vaca	3ps
 Lori	3m
 Lori Brown|Lori A. Brown	3r
 Lori A. Clarke	3cl
 Lori A. Freitag	3cl
-Lori Alan	2a
+Lori Alan	2aǷ
 Lori Allen	3Wcl
 Lori Alter	3a
 Lori Alvord	3Ĕ
@@ -2288,7 +2341,7 @@ Lorian Hemingway	3W
 Lori-Ann Matte	3E
 Lori-Ann Muenzer	3EĬ
 Lori Ann Mundt	3EV
-Loriano Cipriani	3EF
+Loriano Cipriani	3EFǒǤ
 Loriano Macchiavelli	3W
 Lori Armstrong	3W
 Lori Atsedes	3Eĭ
@@ -2297,7 +2350,7 @@ Lori Balmer	3m
 Lori Bara	3ad
 Lori Barbero	3m
 Lori Barth	3m
-Lori Beth Denberg	3a
+Lori Beth Denberg	3aǷ
 Lori Beth Robinson	3cy
 Lori Bettison-Varga	3cl
 Lori Borgman	3W
@@ -2305,12 +2358,12 @@ Lori Bowden	3E
 Lori Brotto	3ě
 Lori Bryant-Woolridge	3W
 Lori Burton	3mĒ
-Lori Cardille	3a
+Lori Cardille	3aǷ
 Lori Carson	3m
 Lori Castillo	3Eĭ
-Lori Chalupny	3EFj
+Lori Chalupny	3EFjǬ
 Lori Clarke	3EK
-Lorico	3BE
+Lorico	3BEǈ
 Lori Copeland	3W
 Lori Cramer	3E
 Lori Cullen	3mĀ
@@ -2339,8 +2392,9 @@ Lori Evans Taylor	3ad
 Lori Forsythe	3EV
 Lori Foster	3W
 Lori Freedman	3m
-Lori Fullington	3E
+Lori Fullington	3Eǰ
 Lori Fung	3E
+Loriga	3Ȃ
 Lori Garbacz	3Eĭ
 Lori G. Beaman	3c
 Lori Gear McBride	3EK
@@ -2357,13 +2411,14 @@ Lori Handeland	3W
 Lori Harfenist	3W
 Lori Harrigan	3E
 Lori Hartwell	3W
+Lori Harvey	3Ǵ
 Lori Hatch	3EN
 Lori Healey	3r
 Lörihen	35m
-Lori Henry	3EFj
+Lori Henry	3EFjǬ
 Lori Hersberger	3ps
-Lori Heuring	3a
-Lori Hoey	3EFj
+Lori Heuring	3aǷ
+Lori Hoey	3EFjǥ
 Lori Inbal|Inbal Lori	3a
 Lori Jakiela	3W
 Lori-Jane Powell	3E
@@ -2372,6 +2427,7 @@ Lori Johns	3EP
 Lorik Ademi	3EF
 Lori Kay	3s
 Lorik Boshnjaku	3EF
+Lorik Cana	2ǔǝǢ
 Lorik Emini	3EF
 Lori Kerans	3EK
 Lori Kido Lopez	3W
@@ -2390,15 +2446,15 @@ Lori Leux	3am
 Lori Lewis	3Om
 Lori L. Holt	3ě
 Lori Lieberman	3muĒĨ
-Lori Lindsey	3EFj
+Lori Lindsey	3EFjǬ
 Lori Linstruth	3Wmu
 Lori Lite	3WĴ
-Lori Lively	3a
+Lori Lively	3aǷ
 Lori L. Lake	3W
 Lori Locust	3EĪ
 Lori Lorenzen	3am
 Lori!Lori!	3ċ
-Lori Loughlin	2a
+Lori Loughlin	2aǷ
 Lori L. Pollock	3cl
 Lori Ludwig	3W
 Lori-Lynn Leach	3E
@@ -2407,15 +2463,16 @@ Lori Mai	3mĀ
 Lori Malépart-Traversy	3d
 Lori March	3a
 Lori Marino	3ě
-Lori Martin	3a
+Lori Martin	3aǷ
 Lori McCreary	3cl
 Lori McKenna	3muĒ
 Lori McNeil	2ET
 Lori Melien	3EN
+Lorimer	3ȁ
 Lorimer Denis	3Wcě
 Lorimer Dods	3Ĕ
 Lorimer Fison	3cě
-Lorimer Johnston	3ad
+Lorimer Johnston	3adǶ
 Lorimer, Norma Octavia	3W
 Lorimer Rich	3r
 Lorimer Shenher	3W
@@ -2437,6 +2494,7 @@ Lorin Avădanei	3EF
 Lorina Zelger	3E
 Lorîn Berzincî	3m
 Lorin Blodget	3c
+Lőrinc	3Ȅ
 Lőrinc Barabás	3mĀ
 Lőrinc Baranyai	3p
 Lőrinc Bedekovich	3r
@@ -2451,10 +2509,10 @@ Lőrinc Jankovich	3E
 Lőrinc Kesztler	3m
 Lőrinc Kósa	3Om
 Lőrinc Kovai	3W
-Lőrinc Orczy	3Wĝ
+Lőrinc Orczy	3Wĝǵ
 Lőrinc Popovics	3s
 Lőrinc Siklódy	3s
-Lőrinc Szabó	2W
+Lőrinc Szabó	2Wǵ
 Lőrinc Szamovolszky	3W
 Lorinc Szegedi	3W
 Lőrinc Szirony-Kiss	3E
@@ -2463,24 +2521,27 @@ Lőrinc Tóth	3W
 Lőrinc Tritz	3EF
 Lőrinc Umling	3p
 Lőrinc Vajdakamarási	3W
+Lőrincz	3Ȅ
+Lőrinczi	3Ȅ
 Lőrinc Zofahl	3r
 Lőrinczy Lajos	3W
 Lorinda Bence	3E
 Lorinda Cherry	3EPcl
 Lorinda Munson Bryant	3WĴ
-Lorinda Panther	3EFj
+Lorinda Panther	3EFjǬ
 Lorinda Perry	3ě
 Lorinda Roland	3s
 Lorin Dixon	3EK
-Lorin Dreyfuss	3a
+Lorin Dreyfuss	3aǶ
 Lorine Chebet	3EV
 Lorine Pruette|Lorine Livingston Pruette	3ě
-Lori Nelson	2a
+Lori Nelson	2aǴǷ
 Lori Nelson Spielman	3W
-Lorine Niedecker	3W
+Lorine Niedecker	3Wǵ
 Lori Nero	3EK
 Lorine Schild	3E
 Lorin F. Wheelwright	3Wm
+Loring	3ȁȂ
 Loring Coes Jr.	3c
 Loring Danforth	3c
 Loring Mandel	3W
@@ -2495,8 +2556,8 @@ Lorin Ives Nevling	3cy
 Lorin Levee	3m
 Lorin Low Dame	3cy
 Lorin Maazel	2m
-Lorin Morgan-Richards	3WcfměĴ
-Lorinne Vozoff	3a
+Lorin Morgan-Richards	3WcfměĴǵ
+Lorinne Vozoff	3aǷ
 Lori Norwood	3s
 Lorin Raker	3a
 Lorin Roser	3m
@@ -2510,38 +2571,38 @@ Lorinza Harrington	3EK
 Lori Olson-Johns	3E
 Lori Orgen	3E
 Lori Ostlund	3W
-Loriot	2Wad
+Loriot	2Wadȃ
 Lori Peek	3ě
 Lori Peters	3mħ
-Lori Petty	2adp
+Lori Petty	2adpǷ
 Lori Polster	3C
 Lori Rader-Day	3W
 Lori Radke	3EK
 Lori Randi	3a
 Lori Roach	3EĬ
 Lori Roberts	3E
-Lori Robinson	3ĝ
-Lori Rom	3a
+Lori Robinson	3ĝǽ
+Lori Rom	3aǷ
 Lori Roy	3W
-Lori S.	3m
+Lori S.	3mȊ
 Loris Abate	3e
 Loris Afarah	3E
 Lori Saint-Martin	3W
-Lori Sandri	2C
+Lori Sandri	2CǊǟǯ
 Lorisa Oorzhak	3E
-Loris Arnaud	3EF
-Lori Saunders	3a
+Loris Arnaud	3EFǔǢ
+Lori Saunders	3aǷ
 Loris Azzaro	3e
-Loris Bacchetti	3EF
+Loris Bacchetti	3EFǤ
 Loris Barbiero	3EK
 Loris Baz	3EPa
 Loris Bazzocchi	3Wa
 Loris Benelli	3EK
-Loris Benito	2EF
+Loris Benito	2EFǞ
 Loris Bianchi	3EN
 Loris Bicocchi	3EP
-Loris Boni	3CEF
-Loris Borgioli	3EFg
+Loris Boni	3CEFǝǤ
+Loris Borgioli	3EFgǤ
 Loris Braun	3E
 Loris Brogno	3EF
 Loris Campana	3EĬ
@@ -2552,10 +2613,10 @@ Loris Chavanette	3W
 Lori Schick	3E
 Lori Schiller	3W
 Loris Cresson	3EP
-Loris Damonte	3EF
-Loris Del Nevo	3EF
-Loris Desti	3EF
-Loris Dominissini	3CEF
+Loris Damonte	3EFǤ
+Loris Del Nevo	3EFǒǤ
+Loris Desti	3EFǤ
+Loris Dominissini	3CEFǤ
 Loris Donei	3E
 Lori Selby	3E
 Loris Facci	3EN
@@ -2573,17 +2634,17 @@ Loris Hezemans	3EP
 Loris Holland	3m
 Loris Husic	3EF
 Lori Sims	3mĨ
-Lori Singer	2am
+Lori Singer	2amǷ
 Lori Sippel	3E
 Loris J. Bononi	3Wcy
 Loris Kalashyan	3EXf
-Loris Karius	2g
+Loris Karius	2gǣ
 Loris Kubeng	3a
 Loris Leneman	3E
 Loris Loddi	3a
 Loris Loizides	3a
 Loris Lombardo	3m
-Loris Lonardi	3EF
+Loris Lonardi	3EFǤ
 Loris Macci	3r
 Loris Malaguzzi	3ě
 Loris Manià	3EV
@@ -2591,26 +2652,26 @@ Loris Margaritis	3mĨ
 Loris Marty	3E
 Loris Mazzetti	3Wd
 Loris Mettler	3EF
-Loris Mignatti	3EF
-Loris Mora	3EF
-Loris Mouyokolo	3EF
+Loris Mignatti	3EFǤ
+Loris Mora	3EFǤ
+Loris Mouyokolo	3EFǢ
 Loris Mularoni	3E
-Loris Néry	3EF
-Loris Nkolo	3EF
+Loris Néry	3EFǢ
+Loris Nkolo	3EFǪ
 Loris Ohannes Chobanian	3hmu
 Loris Onida	3EF
-Loris Palazzo	3EF
+Loris Palazzo	3EFǤ
 Loris Paoli	3EĬ
 Loris Paoluzzi	3Eī
 Loris Pasquali	3p
 Lori Spee	3m
 Loris Pellaz	3Eī
 Loris Pimazzoni	3E
-Loris Pradella	3EF
+Loris Pradella	3EFǤ
 Loris Prattes	3EP
 Loris Premuda	3Ĕě
 Loris Reggiani	3EP
-Loris Reina	3EF
+Loris Reina	3EFǢ
 Loris Revelli	3E
 Loris Roggia	3EP
 Loris Rouiller	3EĬ
@@ -2629,7 +2690,7 @@ Loris Tinelli	3EF
 Loris Tjeknavorian	3hm
 Loris Tolot	3E
 Loris Tonella	3Eī
-Loris Tortori	3EF
+Loris Tortori	3EFǤ
 Lori Strong	3E
 Loris Uberti	3E
 Lori Sutton	3a
@@ -2642,7 +2703,7 @@ Loris Zanatta	3ě
 Loris Zanchi	3a
 Loris Zanotti	3EFĬ
 Loris Zarantonello	3E
-Loris Zonta	3EF
+Loris Zonta	3EFǤ
 Lori Tan Chinn	3a
 Lori Townsend	3E
 Lori Toye	3W
@@ -2655,16 +2716,18 @@ Lori Watson	3m
 Lori Wells	3a
 Lori Wick	3W
 Lori Wilde	3W
-Lori Williams	3EKa
+Lori Williams	3EKaǷ
 Lori Yates	3Wmu
 Lor-K	3p
+Lorkiewicz	3Ȅ
 Lorle Herdey-von Savageri	3r
 L'Or Mbongo	3m
+Lormier	3ȃ
 L'Or Mputu	3EK
 Lorn	3m
-Lorna	3m
+Lorna	3mȇ
 Lorna Anderson	3m
-Lorna Beers	3WĴ
+Lorna Beers	3WĴǵ
 Lorna Bennett	3mā
 Lorna Billanes	3W
 Lorna Bingham	3a
@@ -2678,14 +2741,15 @@ Lorna Brown	3am
 Lorna Byrne	3W
 Lorna Casselton	3cy
 Lorna Cepeda	3a
+Lorna Chávez	3Ǵ
 Lorna Chow	3a
 Lorna Clarke	3E
 Lorna Cooke deVaron	3hm
 Lorna Cordeiro	3amĀ
 Lorna Cornell	3ET
 Lorna Courtney	3am
-Lorna Crozier	3W
-Lorna Dee Cervantes	3W
+Lorna Crozier	3Wǵ
+Lorna Dee Cervantes	3Wǵ
 Lorna Dewaraja	3ě
 Lorna Doom	3mu
 Lorna Doorman	3EN
@@ -2702,9 +2766,9 @@ Lorna Frampton	3EN
 Lorna French	3W
 Lorna Gayle	3a
 Lorna Geddes	3n
-Lorna Goodison	3W
+Lorna Goodison	3Wǵ
 Lorna Graves	3p
-Lorna Gray	3a
+Lorna Gray	3aǷ
 Lorna Griffin	3E
 Lorna Hardwick	3ě
 Lorna Haywood	3Om
@@ -2729,7 +2793,7 @@ Lorna Lee	3Eī
 Lorna Lesley	3a
 Lorna Lewis	3Wa
 Lorna Lucas	3E
-Lorna Luft	2Wam
+Lorna Luft	2WamǷ
 Lorna Mackenzie	3E
 Lorna Mainwaring	3EG
 Lorna Maitland	3a
@@ -2747,13 +2811,14 @@ Lorna Milne	3W
 Lorna M. Medwell	3cly
 Lorna Moon	3W
 Lorna Norris	3ES
-Lorna Nyarinda	3EFj
-Lorna Patterson	3am
+Lorna Nyarinda	3EFjǪ
+Lorna Patterson	3amǷ
 Lorna Pegram	3W
 Lorna P. Frankel	3cy
-Lorna Raver	3a
+Lorna Raver	3aǷ
 Lorna Rettig	3E
 Lorna Reynolds	3W
+Lorna Rose Treen	3ǳ
 Lorna Sage	3W
 Lorna Sasseville	3E
 Lorna Schultz Nicholson	3WĴ
@@ -2762,7 +2827,7 @@ Lorna Smith Benjamin	3ě
 Lorna Stucki	3m
 Lorna Suafoa	3E
 Lorna Swain	3clt
-Lorna Thayer	3a
+Lorna Thayer	3aǷ
 Lorna Thomas	3E
 Lorna Tolentino	3a
 Lorna Tonks	3EN
@@ -2776,7 +2841,7 @@ Lorna Volare	3a
 Lorna Want	3a
 Lorna Ward	3E
 Lorna Washington	3ı
-Lorna Watson	3a
+Lorna Watson	3aǳ
 Lorna Webb	3EĬ
 Lorna Westbrook	3a
 Lorna Wighton	3E
@@ -2785,6 +2850,7 @@ Lorna Wing	2Ĕ
 Lorna Woodroffe	3ET
 Lorna Yabsley	3a
 Lorna zu Solms	3a
+Lorne	3ȇ
 Lorne Abony	3ET
 Lorne Anderson	3E
 Lorne Atkinson	3EĬ
@@ -2806,7 +2872,7 @@ Lorne Cousin	3m
 Lorne Davies	3E
 Lorne Davis	3E
 Lorne De Pape	3E
-Lorne Donaldson	3CEF
+Lorne Donaldson	3CEFǬ
 Lorne Duguid	3E
 Lorne Elias	3c
 Lorne Elliott	3Wam
@@ -2827,7 +2893,7 @@ Lorne Loomer	3ES
 Lorne MacFadyen	3a
 Lorne Main	3ET
 Lorne McKean	3s
-Lorne Michaels	2Wad
+Lorne Michaels	2WadǶ
 Lorne Molleken	3E
 Lorne Munroe	3m
 Lorne Parkin	3E
@@ -2849,15 +2915,17 @@ Lorne Wigginton	3EN
 Lorn Macdonald	3a
 lornoar	3m
 Lorns Skjemstad	3EW
+Lornts Mørkved	3ǳ
 Loro	3W
-Loro Boriçi	3CEF
+Loro Boriçi	3CEFǝ
 Loro Kovaçi	3a
 Loro's	3m
 Lorose Keller	3Wap
 Lorougnon Christ Remi	3EF
 Lorougnon Doukouo	3EF
+Lorphelin	3ȃ
 Lorrae Desmond	3am
-Lorraine	3m
+Lorraine	3mȌ
 Lorraine Adams	3W
 Lorraine Aragon	3c
 Lorraine Ashbourne	3a
@@ -2870,13 +2938,13 @@ Lorraine Baumann	3E
 Lorraine Bayly	3a
 Lorraine Bénic	3p
 Lorraine Besser-Jones	3f
-Lorraine Bethel	3W
+Lorraine Bethel	3Wǵ
 Lorraine Borg	3EĮ
 Lorraine Borman	3cl
 Lorraine Botha	3W
 Lorraine Bowen	3m
 Lorraine Bowles	3E
-Lorraine Bracco	2d
+Lorraine Bracco	2dǷ
 Lorraine Bridges	3Om
 Lorraine Bruce	3a
 Lorraine Bunton	3EĮ
@@ -2906,6 +2974,7 @@ Lorraine De Selle	3a
 Lorraine Desmarais	3mĀĒĨ
 Lorraine Diotte	3Wm
 Lorraine Dodd	3ENī
+Lorraine Downes	2Ǵ
 Lorraine Dufour	3d
 Lorraine Dunn	3Eī
 Lorraine Eason	3a
@@ -2918,7 +2987,7 @@ Lorraine Farris	3a
 Lorraine Feather	3mĀ
 Lorraine Fenton	2E
 Lorraine Fernandes	3E
-Lorraine Figgins|Lorraine Fitzhugh	3EFj
+Lorraine Figgins|Lorraine Fitzhugh	3EFjǬ
 Lorraine Fisher	3EĮ
 Lorraine Fontana	3W
 Lorraine Foster	3clt
@@ -2928,29 +2997,29 @@ Lorraine Friedman	3cly
 Lorraine Frost	3a
 Lorraine Gamman	3ě
 Lorraine Garland	3m
-Lorraine Gary	2a
+Lorraine Gary	2aǷ
 Lorraine Geller	3mĀĨ
 Lorraine Gomes de Aguiar	3AE
 Lorraine Graves	3n
 Lorraine Gray	3d
 Lorraine Guillermo	3ET
 Lorraine Hanlon	3E
-Lorraine Hansberry	2W
+Lorraine Hansberry	2Wǽ
 Lorraine Hanson	3EFj
 Lorraine Harry	3E
 Lorraine Heath	3WĴ
 Lorraine Hill	3E
 Lorraine Huber	3E
-Lorraine Huling	3WaĴ
-Lorraine Hunt	3EFj
+Lorraine Huling	3WaĴǷ
+Lorraine Hunt	3EFjǥ
 Lorraine Hunt Lieberson	3Om
 Lorraine Hyde	3E
-Lorraine Jossob	3EFj
+Lorraine Jossob	3EFjǪ
 Lorraine Keane	3a
 Lorraine Kember	3W
 Lorraine Kenton	3E
 Lorraine Klaasen	3m
-Lorraine Krueger	3a
+Lorraine Krueger	3aǷ
 Lorraine Kuhler	3E
 Lorraine Kutcher	3E
 Lorraine Lambert	3E
@@ -2970,14 +3039,14 @@ Lorraine McNamara	3E
 Lorraine Mepham	3c
 Lorraine Mercer	3p
 Lorraine Methot	3E
-Lorraine Miller	3a
+Lorraine Miller	3aǷ
 Lorraine Moller	3E
 Lorraine Murray	3W
 Lorraine Newman	3a
 Lorraine Nicholl	3EN
-Lorraine Nicholson	3ad
+Lorraine Nicholson	3adǷ
 Lorraine Orman	3WĴ
-Lorraine Pascale	3o
+Lorraine Pascale	3oǴ
 Lorraine Pearson	3m
 Lorraine Phiri	3E
 Lorraine Pilkington	3a
@@ -3006,8 +3075,8 @@ Lorraine Stefani	3cl
 Lorraine St. George Tucker|Tui St. George Tucker	3hm
 Lorraine Stubbs	3E
 Lorraine Tan	3m
-Lorraine Taylor	3EFj
-Lorraine Toussaint	2a
+Lorraine Taylor	3EFjǬ
+Lorraine Toussaint	2aǷ
 Lorraine Tyler	3cyě
 Lorraine Ugen	3E
 Lorraine Vaillancourt	3hmĨ
@@ -3017,7 +3086,7 @@ Lorraine Ziff	3a
 Lorrainville	3m
 Lorran Alves da Cruz Ramos	3cky
 Lorran David Ferreira Costa	3BE
-Lorran de Oliveira Quintanilha	3BE
+Lorran de Oliveira Quintanilha	3BEǈ
 Lorrane Ferreira	3N
 Lorrayna Marys da Silva	3EV
 Lorrayne Costa	3AE
@@ -3026,12 +3095,12 @@ Lorrenzo Manzin	3EĬ
 Lorrenzo Wade	3EK
 Lorreta Rocha	3EK
 Lorretta Chow	3a
-Lorri Bagley	3a
+Lorri Bagley	3aǴǷ
 Lorri Bauman	3EK
 Lorrie Collins	3am
 Lorrie Cranor	3cl
 Lorrie Dunington-Grubb	3r
-Lorrie Fair|Lorrie Fair-Allen	3EFj
+Lorrie Fair|Lorrie Fair-Allen	3EFjǬǯ
 Lorrie Goulet	3ps
 Lorrie Jean-Louis	3W
 Lorrie Moore	2W
@@ -3050,27 +3119,29 @@ Lorry Ayers	3a
 Lorry Gloeckner	3E
 Lorry Knudsen	3E
 Lorryn Bass	3ES
-Lorry Nkolo	3EF
+Lorry Nkolo	3EFǪ
 Lorry Thomsen	3EF
 Lorser Feitelson	3p
 Lors Jouin	3m
 Lors Timirbiev	3E
 Lortac	3Wd
+Lortie	3ȃ
 Lor Tok	3a
 Lorus Johnson Milne	3cy
 Lorus Pratt	3p
 Lo Rwa Kaf	3m
+Lory	3ȃ
 Lory Anderson	3a
-Bonnie Bianco|Lory Bianco	3am
+Bonnie Bianco|Lory Bianco	3amǷ
 Lory Blanchard	3E
-Lory Del Santo	3ad
+Lory Del Santo	3adǴ
 Lory de Narp	3W
 Lory Laroy	3EĬ
 Lory Meagher	3E
 Lory Money	3m
 Loryn Brantz	3W
 Loryn Brazier	3p
-Loryn Locklin	3a
+Loryn Locklin	3aǷ
 Loryn Nounay	3a
 Loryn Phiri	3E
 Lorys Bourelly	3EN

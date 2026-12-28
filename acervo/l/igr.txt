@@ -591,8 +591,8 @@ Igreja de São Sérgio e São Baco|Little Hagia Sophia|São Sérgio e São Baco	
 Igreja de São Simeão Estilita|Church of Saint Simeon Stylites|São Simeão Estilita	2Bg
 Igreja de São Sulpício|Church of Saint-Sulpice|São Sulpício	2Bg
 Igreja de São Tadeu|St Thaddeus Church, Ddmashen|São Tadeu	3Bg
-Igreja de São Tiago|Church of St. James|São Tiago|Church of St James, Biddenham	2Bg
 Igreja Paroquial de Santiago|Paroquial de Santiago|Igreja de São Tiago|São Tiago	3g
+Igreja de São Tiago|Church of St. James|São Tiago|Church of St James, Biddenham	2Bg
 Igreja de São Tiago de Cangas|Church of Santiago de Cangas|São Tiago de Cangas	3g
 Igreja de Sao Tiago de Hera|São Tiago de Hera	3g
 Igreja de São Tiago de Silvalde|Church of São Tiago de Silvalde|São Tiago de Silvalde	3g
@@ -904,4 +904,4 @@ Igrim	3ceŲ
 Igriș	3ceŰ
 Igrivy	3i
 Igrovets	3m
-IGR Remscheid	3Ot
+IGR Remscheid	3Otǀ

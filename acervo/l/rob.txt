@@ -36,8 +36,8 @@ Robella	3ceł
 Lac Roberge|Roberge	3L
 Robersonville	3cnƇƦ
 Ilha Robert|Robert Island|Robert	2i
-Robert Island|Robert	3i
 Lac Robert|Robert	3L
+Robert Island|Robert	3i
 Robert	3N
 H-E-B Park|Robert and Janet Vackar Stadium|Robert and Janet Vackar	3E
 USS Robert A. Owens|Robert A. Owens	3N
@@ -58,8 +58,8 @@ Robert Dyas	3M
 Robert E. Howard Museum|Robert E. Howard	3Bu
 USS Robert E. Lee|Robert E. Lee	3N
 Robert E. Lee Memorial Bridge|Robert E. Lee Memorial	3o
-USS Robert E. Peary|Robert E. Peary	3N
 SS Robert E. Peary|Robert E. Peary	3N
+USS Robert E. Peary|Robert E. Peary	3N
 USS Robert E. Simanek|Robert E. Simanek	3N
 USS Robert F. Keller|Robert F. Keller	3N
 Robert F. Kennedy Bridge|Robert F. Kennedy	2Bo
@@ -101,9 +101,9 @@ Roberto's Taco Shop	3M
 Robert Parker Coffin Bridge|Robert Parker Coffin	3o
 SS Robert Rowan|Robert Rowan	3N
 Robert Russa Moton Museum|Robert Russa Moton	3u
+Mount Roberts|Roberts	2m
 HMS Roberts|Roberts	3N
 Roberts Peak|Roberts	3m
-Mount Roberts|Roberts	2m
 USS Roberts|Roberts	3N
 Roberts	3cnƇƶ
 Robert Samut Hall	3Bg
@@ -125,10 +125,10 @@ Roberts Islet	3i
 Robert Smail's Printing Works	3Bu
 USS Robert Smith|Robert Smith	3N
 Ilha Robertson|Robertson Island|Robertson	3i
-Robertson Island|Robertson	3i
 Mount Robertson|Robertson	2m
-Robertson River|Robertson	3r
 Lac Robertson|Robertson	3L
+Robertson Island|Robertson	3i
+Robertson River|Robertson	3r
 Robertson Mountain|Robertson	3m
 Robertson Bridge|Robertson	3o
 Robertson	3cfċƍ
@@ -159,8 +159,8 @@ Robgill Tower	3Bk
 Lago de Robièi|Lago di Robièi|Robièi|di Robièi	3L
 Mount Robie Reid|Robie Reid	3m
 Robilante	3ceł
-Robin Peak|Robin	3m
 SS Robin|Robin	3N
+Robin Peak|Robin	3m
 USS Robin|Robin	3N
 Skilled Park|Robina Stadium|Robina	3E
 Robin Avenue Bridge|Robin Avenue	3o
@@ -174,9 +174,9 @@ Robin Rocks	3i
 Robins	3cnƇƙ
 Robins Air Force Base	3cnƇƗ
 Robin's Nest	3m
+Mount Robinson|Robinson	2m
 Robinson Peak|Robinson	3m
 USS Robinson|Robinson	3N
-Mount Robinson|Robinson	2m
 Robinson River|Robinson	3r
 Robinson	2cmnƇƛƲ
 Robinson 77	3ABT

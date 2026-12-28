@@ -65,6 +65,7 @@ Pharaoh's Island|Pharaoh's	3i
 Pharcadon	3Bk
 Pharco FC|Pharco	3t
 Phare de la méditerranée	3BT
+Phare Petit-Canal	3ǀ
 Pharihā	3acĿ
 Pharilapcha	3m
 Pharmácia Popular	3Bu
@@ -125,6 +126,7 @@ Phen	3acſ
 USS Phenakite|Phenakite	3N
 Phénix	3N
 Phenix City	3cnƇ
+Phénix féminin Cavaillon	3ǀ
 Pherzawl	3acĿ
 Phetchabun F.C.|Phetchabun	3t
 Phetchabun	3ac
@@ -142,8 +144,8 @@ Phichit	3acſ
 Phichit United FC|Phichit United	3t
 Phichunchäni	3m
 Phikion Mt.	3m
-USS Philadelphia|Philadelphia	2N
 C Barroso|USS Philadelphia|Philadelphia	3N
+USS Philadelphia|Philadelphia	2N
 Philadelphia University|Philadelphia	3U
 Philadelphia Museum|Philadelphia	3u
 Philadelphia	2ƥƫ
@@ -220,8 +222,8 @@ Phillaur	3acĿ
 Phillies	3M
 Phillimore Island|Phillimore	3i
 Ilha Phillip|Phillip Island|Phillip	2i
-Phillip Island|Phillip	2ciċ
 HMAS Phillip|Phillip	3N
+Phillip Island|Phillip	2ciċ
 Phillip	3cċ
 Phillip Burton Federal Building	3ABT
 Lac Phillipe|Phillipe	3L
@@ -229,9 +231,9 @@ Phillip Island Bridge|Phillip Island	3Bo
 MV Phillip Pendal|Phillip Pendal	3N
 Phillipps Peak|Phillipps	3m
 Mount Phillips|Phillips	2m
+USS Phillips|Phillips	3N
 Phillips River|Phillips	3r
 Phillips University|Phillips	3U
-USS Phillips|Phillips	3N
 Phillips	3cnƇƶ
 Phillips 66	2M
 Phillipsburg	3cnƇƝƨ
@@ -259,8 +261,8 @@ Phimai	3acſ
 Phimai national museum|Phimai national	3Bu
 Ilhas Phi Phi|Phi Phi Islands|Phi Phi	2i
 Phiphidi Falls|Phiphidi	3C
-Phipps Peak|Phipps	3m
 HMS Phipps|Phipps	3N
+Phipps Peak|Phipps	3m
 Phippsburg	3cnƇ
 Phippsfjellet	3m
 Phippsøya	2i
@@ -283,8 +285,8 @@ Phnom Dei	3m
 Phnom Kmoch	3m
 Phnom Kong Rei	3m
 Phnom Krom	2m
-Phnom Kulen	2m
 Parque nacional Phnom Kulen|Phnom Kulen National Park|Phnom Kulen	2BP
+Phnom Kulen	2m
 Phnom Malai	3m
 Phnom Penh Crown Football Club|Phnom Penh Crown F.C.|Phnom Penh Crown	2t
 Phnom Penh Institute of Technology	3U
@@ -308,19 +310,19 @@ Phố Châu	3acƋ
 Pho Chhu	3r
 MS Phocine|Phocine	3N
 Pho Duc	3acƋ
-HMS Phoebe|Phoebe	2N
 Mount Phoebe|Phoebe	3m
 USS Phoebe|Phoebe	3N
+HMS Phoebe|Phoebe	2N
 Phoebe A. Hearst Museum of Anthropology	3Bu
 Phoenicia University|Phoenicia	3U
 Ilhas Fénix|Phoenix Islands|Fénix|Phoenix	1i
-Phoenix FC|Phoenix Rising FC|Phoenix|Phoenix Rising	2t
 USS Phoenix|Phoenix	3N
-Phoenix Island|Phoenix	3i
+MT Phoenix|Phoenix	3N
 HMS Phoenix|Phoenix	1N
+Phoenix FC|Phoenix Rising FC|Phoenix|Phoenix Rising	2t
+Phoenix Island|Phoenix	3i
 Phoenix Peak|Phoenix	3m
 Phoenix	1MNƛƫƮ
-MT Phoenix|Phoenix	3N
 Phoenix Arizona Temple	3Bg
 Phoenix Art Museum|Phoenix Art	3Bu
 Phoenix Baia Mare	3Ot
@@ -359,7 +361,7 @@ Phong Phú Hà Nam W.F.C.	3t
 Phôngsali	3acŌ
 Phong Thổ	3acƋ
 Phönix	3N
-Phönix Bellheim|FC Phönix Bellheim	3Ot
+Phönix Bellheim|FC Phönix Bellheim	3Otǀ
 Phon Na Kaeo	3acſ
 Phonola	3M
 Phon Phisai	3acſ

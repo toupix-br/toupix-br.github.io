@@ -35,7 +35,7 @@ Dalat University|Dalat	3U
 Dalay	3acř
 Dalbandin	3acū
 Dalbeattie	3ceİ
-Dalbeattie Star F.C.|Dalbeattie Star	3Otā
+Dalbeattie Star F.C.|Dalbeattie Star	3Otāǁ
 Dalbobron	3Bo
 Dalboșeț	3ceŰ
 Dalby	3ceċŶ
@@ -50,10 +50,10 @@ Dalcus	3i
 Dalda	3M
 Dalden Tower	3Tk
 Daldykan	3r
+Mount Dale|Dale	3m
 Dale River|Dale	3r
 USS Dale|Dale	2N
 Dale Church|Dale	2Bg
-Mount Dale|Dale	3m
 Dale Castle|Dale	3Bk
 Dale	2cenİŤƇƜƯ
 Dalečín Castle|Dalečín	3Bk
@@ -101,14 +101,14 @@ Dalhem	3ceď
 Dalhem IF	3Ot
 Dalherda Kuppe	3m
 Dalh-Mad	3N
+Mount Dalhousie|Dalhousie	3m
 Universidade de Dalhousie|Dalhousie University|Dalhousie	2U
 Castelo Dalhousie|Dalhousie Castle|Dalhousie	3Bk
 Dalhousie Mountain|Dalhousie	3m
-Mount Dalhousie|Dalhousie	3m
 Dalhousie	3acĿ
 Dalhousie AC	3t
-Dalian University|Dalian	3U
 Chinese destroyer Dalian|Dalian	3N
+Dalian University|Dalian	3U
 Daliana	3N
 Dalian Boyang F.C.|Dalian Boyang	3t
 Dalian Catholic Church|Dalian Catholic	3Bg
@@ -217,8 +217,8 @@ Dallol Bosso	3r
 Lac d'Allos|d'Allos	3L
 Dallwitz Nunatak	3m
 Dally Castle|Dally	3Bk
-Dalma	2i
 Monte d'Alma|d'Alma	3m
+Dalma	2i
 Île d'Alma|d'Alma	3i
 Dalmacija	3N
 Dalmacio Vélez Sársfield	3csĉ
@@ -267,9 +267,9 @@ Dalquharran Castle|Dalquharran	3Bk
 Dalry	3ceİ
 NRP Afonso de Albuquerque|HMS Dalrymple|Dalrymple	3N
 Dalrymple|Mount Dalrymple	3cemİ
-Dalrymple National Park|Dalrymple	3BP
 Mount Dalrymple|Dalrymple	3m
 Lake Dalrymple|Dalrymple	3L
+Dalrymple National Park|Dalrymple	3BP
 Dalry Thistle F.C.|Dalry Thistle	3Ot
 Dalsbruk Church|Dalsbruk	3g
 Dalsbygda Church|Dalsbygda	3Bg
@@ -324,9 +324,9 @@ Dalwangan	3acŪ
 Dalwigker Warte	3T
 Dalwood House	3u
 Dalworthington Gardens	3cnƇƲ
+Mount Daly|Daly	3m
 Daly River|Daly	3r
 USS Daly|Daly	3N
-Mount Daly|Daly	3m
 Daly Castle|Daly	3k
 Dalya	3r
 Dalyan	3acƃ

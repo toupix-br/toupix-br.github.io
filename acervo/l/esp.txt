@@ -58,7 +58,7 @@ Esparreguera	3ceī
 Espartinas	3ceī
 Esparto	3cnƇƓ
 Esparza	3c
-ES Paulhan-Pézenas	3Ot
+ES Paulhan-Pézenas	3Otǀ
 Espe	3r
 Espedalen fjellkirke	3g
 Espedalsvatnet	3L
@@ -80,7 +80,7 @@ Espenhain	3ceĤ
 Espenschied Nunatak	3m
 Espera Feliz	3c
 Esperalvillo	3cĦ
-Esperança Futebol Clube	3bt
+Esperança Futebol Clube	3btǃ
 Esperança Real FC do Congo	3t
 Esperance River|Esperance	3r
 Espérance F.C.|Espérance	3t
@@ -89,7 +89,7 @@ Esperance	3cnċƇƵ
 Espérance FC du 5ème Arrondissement	3t
 Espérance Guider	3t
 Esperance Sportive de Zarzis|ES Zarzis	2t
-Espérance Sportive Troyes Aube Champagne|ES Troyes AC	1O
+Espérance Sportive Troyes Aube Champagne|ES Troyes AC	1Oǀ
 Espérance Trébuchet	3cf
 Esperantina	3c
 Esperantinópolis	3c
@@ -112,6 +112,7 @@ Espidezh Castle|Espidezh	3k
 HMS Espiegle|Espiegle	3N
 Espiègle	3N
 Espiel	3ceī
+ES Piennes	3ǀ
 Pico Espigüete|Espigüete	3m
 Espinal	3cnsŜ
 Espinazo del Diablo	3m
@@ -182,85 +183,114 @@ Castelo de Esporão|Castle of Esporão|Esporão	3Bk
 Esporlatu	3ceł
 Esporles	3ceī
 Esporões	3ceŭ
-River Esporte Clube|Esporte Clube	3bt
-Esporte Clube 14 de Julho	3bt
+River Esporte Clube|Esporte Clube	3btǂ
+Esporte Clube 14 de Julho	3btǃ
 Esporte Clube 21 de Abril	3bt
-Esporte Clube Água Santa	3bt
+Esporte Clube Água Santa	3btǃ
 Esporte Clube Água Verde	3bt
 Esporte Clube Alexandria	3bt
 Esporte Clube Anchieta	3bt
 Esporte Clube Aquidauana	3bt
 Esporte Clube ASA da Amazônia	3bt
 Esporte Clube Atlético Batistense	3bt
-Esporte Clube Atlético Carioca	3bt
-Esporte Clube Bahia	2bt
+Esporte Clube Atlético Carioca	3btǃ
+Esporte Clube Avenida	3ǃ
+Esporte Clube Bahia	2btǂ
 equipe de futebol feminino do Esporte Clube Bahia|Esporte Clube Bahia	3t
+Esporte Clube Barroso	3ǂ
 Esporte Clube Biguaçu	3bt
 Esporte Clube Campo Grande	3bt
-Esporte Clube Cascatinha	3bt
-Esporte Clube Comercial	3bt
-Esporte Clube Corinthians	3bt
+Esporte Clube Cascatinha	3btǃ
+Esporte Clube Comercial	3btǃ
+Esporte Clube Corinthians	3btǃ
 Esporte Clube Corinthians de Bataguassu	3bt
 Esporte Clube Corinthians de Votorantim	3bt
-Esporte Clube Corintians	3bt
-Esporte Clube Cruzeiro	2bt
-Esporte Clube Democrata	3bt
+Esporte Clube Corintians	3btǃ
+Esporte Clube Cruzeiro	2btǃ
+Esporte Clube Democrata	3btǃ
+Esporte Clube de Patos	3ǂ
 Esporte Clube Dom Pedro	3bt
+Esporte Clube Espigão	3ǂ
 Esporte Clube Estrela	3bt
 Esporte Clube Estrela de Março	3bt
 Esporte Clube Falcão	3bt
-Esporte Clube Ferro Carril	3bt
-Esporte Clube Flamengo	3bt
+Esporte Clube Ferro Carril	3btǃ
+Esporte Clube Flamengo	3btǂ
+Esporte Clube Flamengo Paraibano	3ǂ
 Esporte Clube Gazeta	3bt
 Esporte Clube Golfinho	3bt
 Esporte Clube Guanabara	3bt
 Esporte Clube Guarani	3bt
 Esporte Clube Guarany Alagoano|Murici Sport Clube	3bt
 Esporte Clube Hepacaré	3bt
-Esporte Clube Igrejinha	3bt
+Esporte Clube Igrejinha	3btǃ
 Esporte Clube Iguaçu	3bt
-Esporte Clube Internacional	3bt
+Esporte Clube Internacional	3btǃ
+Esporte Clube Internacional de Lages	3ǃ
+Esporte Clube Ipitanga Bahia|Esporte Clube Ipitanga da Bahia	3ǂ
 Esporte Clube Itaúna	3bt
-Esporte Clube Jacuipense	3bt
+Esporte Clube Jacuipense	3btǂ
 Esporte Clube Jardim	3bt
-Esporte Clube Juventude	2bt
+Esporte Clube Juventude	2btǃ
 Esporte Clube Lageado	3bt
-Esporte Clube Lemense	3bt
+Esporte Clube Lemense	3btǃ
 Esporte Clube Limoeiro	3bt
-Esporte Clube Maceió	3bt
-Esporte Clube Maricá|Maricá Sports Club	3bt
-Esporte Clube Marinho	3bt
+Esporte Clube Macapá	3ǂ
+Esporte Clube Maceió	3btǂ
+Esporte Clube Mamoré	3ǃ
+Esporte Clube Maricá|Maricá Sports Club	3btǃ
+Esporte Clube Marinho	3btǃ
+Esporte Clube Metropol	3ǃ
 Esporte Clube Miguel Couto	3bt
 Esporte Clube Milan	3bt
-Esporte Clube Miranorte	3bt
-Esporte Clube Mogiana	3bt
-Esporte Clube Mundo Novo	3bt
+Esporte Clube Miranorte	3btǂ
+Esporte Clube Mogiana	3btǃ
+Esporte Clube Mundo Novo	3btǃ
 Esporte Clube Nacional	3bt
-Esporte Clube Noroeste	3bt
+Esporte Clube Noroeste	3btǃ
+Esporte Clube Nova Cidade	3ǃ
+Esporte Clube Novo Hamburgo	2ǃ
 Esporte Clube Olímpia|Olímpia Esporte Clube	3t
-Esporte Clube Palmeirense	3bt
+Esporte Clube Osasco	3ǃ
+Esporte Clube Palmeirense	3btǃ
+Esporte Clube Paraguaçuense	3ǃ
+Esporte Clube Passo Fundo	3ǃ
+Esporte Clube Pau Grande	3ǃ
+Esporte Clube Pinheiros	3ǃ
+Esporte Clube Poções	3ǂ
+Esporte Clube Primavera	3ǃ
 Esporte Clube Produtos Cachoeira	3bt
+Esporte Clube Propriá	3ǂ
+Esporte Clube Próspera	3ǃ
 Esporte Clube Quirinópolis	3bt
 Esporte Clube Real de Brasília	3bt
-Esporte Clube Recreativo Ferroviário	3bt
+Esporte Clube Recreativo Ferroviário	3btǃ
 Esporte Clube Renascença	3bt
+Esporte Clube Resende	3ǃ
 Esporte Clube Ribeiro Junqueira	3bt
 Esporte Clube Rio Branco	3bt
 Esporte Clube Rio Pardo	3bt
-Esporte Clube Rio São Paulo	3bt
+Esporte Clube Rio São Paulo	3btǃ
 Esporte Clube Santarém	3bt
-Esporte Clube Santo André	2bt
+Esporte Clube Santo André	2btǃ
+Esporte Clube São Bento	2ǃ
 Esporte Clube São Bernardo	3bt
 Esporte Clube São João da Barra	3bt
-Esporte Clube São José	2bt
+Esporte Clube São José	2btǃ
 Associação Desportiva Jaguariúna|Esporte Clube São Judas Tadeu	3bt
-Esporte Clube Taquaral	3bt
-Esporte Clube Tarumã	3bt
+Esporte Clube São Luiz	3ǃ
+Esporte Clube Siderúrgica	3ǃ
+Esporte Clube Taquaral	3btǃ
+Esporte Clube Tarumã	3btǂ
+Esporte Clube Taubaté	3ǃ
+Esporte Clube Tigres do Brasil	3ǃ
 Esporte Clube Tupy	3bt
 Esporte Clube Uruguaiana	3bt
+Esporte Clube Viana	3ǂ
 Esporte Clube Vila São Luiz	3bt
-Esporte Clube Vitória|E.C. Vitória	2bt
-Esporte Clube Ypiranga	3bt
+Esporte Clube Vitória|E.C. Vitória	2btǂ
+Esporte Clube XV de Novembro	2ǃ
+Esporte Clube Ypiranga	3btǂ
 Palácio dos Esportes|Esportes	3Bk
 Esposende	3ce
 Espot	3ceī
@@ -270,6 +300,6 @@ Espresso Grecia	3N
 Espressolab	3M
 Espresso Vivace	3M
 Esprit	3N
-Esprof Atlético de Futebol e Clube	3bt
+Esprof Atlético de Futebol e Clube	3btǃ
 Espronceda	3ceī
 Espy	3cnƇƯ

@@ -1,21 +1,21 @@
 Giovanni Abagnale	3ES
-Giovanni Abate	3EF
+Giovanni Abate	3EFǤ
 Giovanni Abath	3a
 Giovanni Acario	3p
 Giovanni Acci	3p
 Giovanni Acciai	3hm
-Giovanni Acerboni	3EF
+Giovanni Acerboni	3EFǤ
 Giovanni Achenza	3E
 Giovanni Acquaviva	3Wp
 Giovanni Adorni	3W
 Giovanni Afflacio	3Ĕ
 Giovanni Agamennone	3c
 Giovanni Agnelli	2EPĞ
-Giovanni Agostino Abate	3ctě
+Giovanni Agostino Abate	3ctěǼ
 Giovanni Agostino Caccia	3W
 Giovanni Agostino Cassana	3p
 Giovanni Agostino Cucchi	3f
-Giovanni Agostino da Lodi	3p
+Giovanni Agostino da Lodi	3pǼ
 Giovanni Agostino De Cosmi	3f
 Giovanni Agostino della Lengueglia	3Wě
 Giovanni Agostino Gradenigo	3ě
@@ -24,17 +24,17 @@ Giovanni Agostino Pollinari	3W
 Giovanni Agostino Ratti	3p
 Giovanni Agresti	3W
 Giovanni Agucchi	3p
-Giovanni Aguilar	3EF
+Giovanni Aguilar	3EFǬ
 Giovanni Agusta	3Ğ
 Giovanni Agusto	3EK
 Giovanni Aicardi	3r
 Giovanni Airoldi	3W
 Giovanni Ajmone Cat	3Q
 Giovanni Alamia	3am
-Giovanni Albera	3EF
+Giovanni Albera	3EFǒǤ
 Giovanni Alberghetti	3s
+Giovanni, II Alberti|Giovanni Alberti	3pǼ
 Giovanni Alberti	3EPct
-Giovanni, II Alberti|Giovanni Alberti	3p
 Giovanni Alberto Chaves-Portilla	3cy
 Giovanni Alberto Colombo	3cf
 Giovanni Alberto Lorandi	3m
@@ -48,9 +48,9 @@ Giovanni Alemanno	3s
 Giovanni Aleotti	3EĬ
 Giovanni Alessandro Brambilla	3Ĕ
 Giovanni Alessandro Majocchi	3c
-Giovanni Alfaro	3EF
+Giovanni Alfaro	3EFǫ
 Giovanni Alfonso Borelli	2WctĔ
-Giovanni Alfredo Cesareo	3W
+Giovanni Alfredo Cesareo	3Wǵ
 Giovanni Aliprandi	3a
 Giovanni Allevi	3hmĒĨ
 Giovanni Alleyne	3EF
@@ -58,22 +58,22 @@ Giovanni Alloatti	3EP
 Giovanni Aloi	3EP
 Giovanni Altieri	3p
 Giovanni Alvarez	1EU
-Giovanni Alvise Toscani	3W
+Giovanni Alvise Toscani	3Wǵ
 Giovanni Amato	3m
 Giovanni Ambrogio Bertrandi	3Ĕ
 Giovanni Ambrogio Besozzi|Ambrogio Besozzi	3p
 Giovanni Ambrogio Bevilacqua	3p
 Giovanni Ambrogio Biffi	3W
-Giovanni Ambrogio de Predis	3p
-Giovanni Ambrogio Figino	3p
+Giovanni Ambrogio de Predis	3pǼ
+Giovanni Ambrogio Figino	3pǼ
 Giovanni Ambrogio Maggiore	3s
 Giovanni Ambrogio Marini	3W
 Giovanni Ambrogio Mazenta	3crtě
 Giovanni Ameglio	3ĝ
 Giovanni Amelino-Camelia	3c
-Giovanni Amendola	2f
+Giovanni Amendola	2fǽ
 Giovanni Amighetti	3mĨ
-Giovanni Ammanato|Giovanni Antonio Amato	3p
+Giovanni Ammanato|Giovanni Antonio Amato	3pǼ
 Giovanni Amori	3cy
 Giovanni Anapoli	3EP
 Giovanni Anastasi	3Wpr
@@ -82,7 +82,7 @@ Giovanni Andolfati	3a
 Giovanni Andrea Ansaldo	3p
 Giovanni Andrea Barotti	3Wě
 Giovanni Andrea Bertanza	3p
-Andrea Bianchi|Giovanni Andrea Bianchi|Andrei Feher	2EFcdpry
+Andrea Bianchi|Giovanni Andrea Bianchi|Andrei Feher	2EFcdpryǝǤ
 Giovanni Andrea Biscaino	3p
 Giovanni Andrea Bontempi	3OWhm
 Giovanni Andrea Casella	3p
@@ -92,7 +92,7 @@ Giovanni Andrea Cornia	3ě
 Giovanni Darif|Giovanni Andrea Darif	3p
 Giovanni Andrea de' Ferrari	3p
 Giovanni Andrea Della Croce	3Ĕ
-Giovanni Andrea dell'Anguillara	3W
+Giovanni Andrea dell'Anguillara	3WǵǼ
 Giovanni Andrea De Magistris	3p
 Giovanni Andrea Fioroni	32m
 Giovanni Andrea Galletti	3OWm
@@ -104,7 +104,7 @@ Giovanni Andrea Lorenzani	3W
 Giovanni Andrea Magliuolo	3p
 Giovanni Andrea Maurizio	3W
 Giovanni Andrea Mones	3pr
-Giovanni Andrea Moniglia	3WmĔ
+Giovanni Andrea Moniglia	3WmĔǵ
 Giovanni Andrea Pauletti	3ě
 Giovanni Andrea Piola	3p
 Giovanni Andrea Podestà	3p
@@ -112,7 +112,7 @@ Giovanni Andrea Rovetti	3W
 Scartazzini|Giovanni Andrea Scartazzini	3W
 Giovanni Andrea Serrao	3ě
 Giovanni Andrea Sirani	3p
-Giovanni Andrea Spinola	3W
+Giovanni Andrea Spinola	3Wǵ
 Giovanni Andrea Vinacci	3W
 Giovanni and the Hired Guns	3m
 Giovanni Anfossi	3mĨ
@@ -126,13 +126,13 @@ Giovanni Angelo Canini	3cpě
 Giovanni Angelo Cesaris|Angelo Cesaris	3ct
 Giovan Angelo Criscuolo|Giovanni Angelo Criscuolo	3p
 Giovanni Angelo d'Amato	3p
-Giovanni Angelo d'Antonio	3p
+Giovanni Angelo d'Antonio	3pǼ
 Giovanni Angelo Del Maino	3s
 Giovanni Angelo Finali	3s
-Giovanni Angelo Montorsoli	3rs
+Giovanni Angelo Montorsoli	3rsǼ
 Giovanni Angelo Spagnolio	3f
 Giovanni Angelo Testagrossa	3m
-Giovanni Animuccia	3hm
+Giovanni Animuccia	3hmǼ
 Giovanni Anni	3E
 Giovanni Ansaldo	3Wr
 Giovanni Ansani	3Om
@@ -144,7 +144,7 @@ Giovanni Antonelli	3ctě
 Giovanni Antoniano	3W
 Giovanni Antonini	3hm
 Giovanni Antonio Agostini	3ps
-Giovanni Antonio Amadeo	2rs
+Giovanni Antonio Amadeo	2rsǼ
 Giovanni Antonio a Marca	3ě
 Giovanni Antonio Antolini	3r
 Giovanni Antonio Aprile	3s
@@ -155,7 +155,7 @@ Giovanni Antonio Bertoli	3m
 Giovanni Antonio Bianchi	3W
 Giovanni Antonio Bianchini	3r
 Giovanni Antonio Biasio	3r
-Giovanni Antonio Boltraffio	2p
+Giovanni Antonio Boltraffio	2pǼ
 Giovanni Antonio Boretti	3hm
 Giovanni Antonio Borrelli	3ct
 Giovanni Antonio Brocco	3s
@@ -173,7 +173,7 @@ Giovanni Antonio Ciaschi	3c
 Giovanni Antonio Cirullo	3m
 Giovanni Antonio Cucchi	3pr
 Giovanni Antonio Cybei	3s
-Giovanni Antonio da Brescia	3p
+Giovanni Antonio da Brescia	3pǼ
 Giovanni Antonio da Lucoli	3s
 Giovanni Antonio da Meschio	3p
 Giovanni Antonio Dario	3rs
@@ -187,11 +187,11 @@ Giovanni Antonio de Pieri	3p
 Giovanni Antonio De Rossi|Giovan Antonio de' Rossi	3rs
 Giovanni Antonio d', the Younger Amato|Giovanni Antonio di Amato the younger	3p
 Giovanni Antonio di Mayo	3m
-Giovanni Antonio Dosio	3rs
+Giovanni Antonio Dosio	3rsǼ
 Giovanni Emanueli|Giovanni Antonio Emanueli	3ps
 Giovanni Antonio Faldoni	3p
 Giovanni Antonio Farina	3ė
-Giovanni Antonio Fasolo	3p
+Giovanni Antonio Fasolo	3pǼ
 Giovanni Antonio Fenice	3W
 Giovanni Antonio Fineo	3W
 Giovanni Antonio Flaminio	3W
@@ -208,16 +208,16 @@ Giovanni Antonio Grossi	3m
 Antonio Guardi|Giovanni Antonio Guardi	3p
 Giovanni Antonio Guido	1m
 Giovanni Antonio Labus	3s
-Giovanni Antonio Lappoli	3p
+Giovanni Antonio Lappoli	3pǼ
 Giovanni Antonio Laveglia	3p
 Giovanni Antonio Lazzari	3p
 Antonio Lecchi|Giovanni Antonio Lecchi	3ct
 Giovanni Antonio Lelli	3p
 Giovanni Antonio Leoni	3m
 Giovanni Antonio Licinio	3p
-Giovanni Antonio Licinio da Pordenone II|Giovanni Antonio Licinio the younger	3p
+Giovanni Antonio Licinio da Pordenone II|Giovanni Antonio Licinio the younger	3pǼ
 Giovanni Antonio Lurago	3r
-Giovanni Antonio Magini	2cft
+Giovanni Antonio Magini	2cftǼ
 Giovanni Antonio Mari|Giovanni Antonio Maro	1ps
 Giovanni Antonio Mazzuoli	3s
 Giovanni Antonio Medrano	3r
@@ -249,14 +249,14 @@ Giovanni Antonio Rigatti	3m
 Giovanni-Antonio Rizzi-Zanoni|Giovanni Antonio Rizzi Zannoni	3ct
 Giovanni Antonio Rocca	3ct
 Giovanni Antonio Roffeni	3ct
-Giovanni Antonio Rusconi	3pr
+Giovanni Antonio Rusconi	3prǼ
 Giovanni Antonio Santarelli	3s
 Giovanni Antonio Sanz	3s
 Giovanni Scalfarotto|Giovanni Antonio Scalfurotto	3r
 Giovanni Antonio Scaramuccia	3p
 Giovanni Antonio Scopoli	2cyĔ
 Giovanni Antonio Sevalle	3r
-Giovanni Antonio Sogliani	3p
+Giovanni Antonio Sogliani	3pǼ
 Giovanni Antonio Speranza	3m
 Giovanni Antonio Stuardi	3s
 Giovanni Antonio Summonte	3ě
@@ -269,12 +269,12 @@ Giannantonio Veneroni|Giovanni Antonio Veneroni	3r
 Giovanni Antonio Viperano	3W
 Giovanni Antonio Viscardi	3r
 Giovanni Antonio Volpe	3W
-Giovanni Antonio Volpi	3W
+Giovanni Antonio Volpi	3Wǵ
 Giovanni Antonio Zaddei	3p
 Giovanni Antonucci	3Wě
-Giovanni Antorri	3EF
+Giovanni Antorri	3EFǤ
 Giovanni Anzaldo	3a
-Giovanni Aparecido Adriano dos Santos	3BEg
+Giovanni Aparecido Adriano dos Santos	3BEgǌ
 Giovanni Aperlo	3c
 Giovanni Apollonio	3p
 Giovanni Aragona	3cy
@@ -283,24 +283,24 @@ Giovanni Arce	3a
 Giovanni Archeoli	3Wa
 Giovanni Arcioni	3W
 Giovanni Arcolani	3fĔ
-Giovanni Ardemagni	3EF
-Giovanni Ardizzi	3EF
+Giovanni Ardemagni	3EFǤ
+Giovanni Ardizzi	3EFǗǤ
 Giovanni Arduino	2c
 Giovanni Argenterio	3Ĕ
 Giovanni Argenti	3r
 Giovanni Argoli	3W
-Giovanni Arioli	3CEF
+Giovanni Arioli	3CEFǤ
 Giovanni Armonio	3Wm
 Giovanni Arnaud	3p
-Giovanni Arosio	3EF
+Giovanni Arosio	3EFǤ
 Giovanni Arpino	2W
-Giovanni Arrighi	2ě
+Giovanni Arrighi	2ěǽ
 Giovanni Arrivabene	3ě
-Giovanni Maria Artusi|Giovanni Artusi	3m
+Giovanni Maria Artusi|Giovanni Artusi	3mǼ
 Giovanni Artusi|Giovanni Artusi Canale	3s
 Giovanni Arvaneh	3am
 Giovanni Asabigie	3EF
-Giovanni Asnicar	3EF
+Giovanni Asnicar	3EFǤ
 Giovanni Astarita	3c
 Giovanni Astegiano	3E
 Giovanni Astengo	3r
@@ -311,11 +311,11 @@ Giovanni Attilio Arnolfini	3W
 Giovanni Attilio Fugazza	3r
 Giovanni Atzeni	3E
 Giovanni Aubin de Moraes	3AE
-Giovanni Aurelio Augurello	3W
+Giovanni Aurelio Augurello	3WǵǼ
 João Aurispa|Giovanni Aurispa	3ě
 Giovanni Avena	3EV
 Giovanni Avogadri	3s
 Giovanni Avondo	3p
-Giovanni Azzini	3EF
+Giovanni Azzini	3EFǤ
 Giovanni Azzolini|Giovanni Bernardino Azzolini	3ps
 Giovanni Azzurri	3r

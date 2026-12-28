@@ -114,8 +114,8 @@ Cheerwine	3M
 Cheeseburger in Paradise	3M
 The Cheesecake Factory	2M
 Cheese Lane Shot Tower	3T
-Cheeseman Island|Cheeseman	3i
 Mount Cheeseman|Cheeseman	3m
+Cheeseman Island|Cheeseman	3i
 Cheesman Island|Cheesman	3i
 Cheetah F.C.|Cheetah	3t
 Cheetos	2M
@@ -143,9 +143,9 @@ Chegon	3r
 Cheguda	3r
 Chegutu	3cf
 Chegutu Pirates F.C.|Chegutu Pirates	3t
+USS Chehalis|Chehalis	3N
 Chehalis River|Chehalis	3r
 Chehalis Lake|Chehalis	3L
-USS Chehalis|Chehalis	3N
 Chehalis	3cnƇƵ
 Mount Chehelcheshmeh|Chehelcheshmeh	3m
 Chehel Dar Castle|Chehel Dar	3Bk
@@ -198,11 +198,12 @@ Chelak	3ac
 Chēlakara	3acĿ
 Chè-lâm Presbyterian Church in Taiwan	3g
 Lake Chelan|Chelan	2L
-Chelan River|Chelan	3r
 MV Chelan|Chelan	3N
+Chelan River|Chelan	3r
 Chelan	3cnƇƵ
 USS LST-542|USS Chelan County|LST-542|Chelan County	3N
 Igreja de Chelas|Chelas	3g
+Chelas Futebol Clube	3ǁ
 Chelavara Falls|Chelavara	3BC
 Ilhas Chelbacheb|Rock Islands|Chelbacheb|Rock	2i
 Chelbas	3r
@@ -246,8 +247,8 @@ Chełmno	3ceŬ
 Chełmo Hill	3m
 Chelmokhta	3r
 Chelmos-Vouraikos National Park|Chelmos-Vouraikos	3BP
-Chelmsford Cathedral|Chelmsford	2Bg
 HMS Chelmsford|Chelmsford	3N
+Chelmsford Cathedral|Chelmsford	2Bg
 Chelmsford	3enƇ
 Chelmsford City Football Club|Chelmsford City F.C.|Chelmsford City	2Otā
 Chełm Śląski	3ceŬ
@@ -313,6 +314,7 @@ Chemelil Sugar Football Club|Chemelil Sugar F.C.|Chemelil Sugar	3t
 Chemelki	3r
 Chéméré	3ceĮ
 Chemerivtsi	3ceƅ
+Chemie Schwarzheide	3ǀ
 Chemik Bydgoszcz	3Ot
 Chemillé-Melay	3ceĮ
 Chemin de Fer à vapeur des Trois Valleés	3Bu
@@ -335,7 +337,7 @@ Chemkostdzhnya	3r
 Chemlon Stadion	3E
 Chemmumiahpet	3acĿ
 Chemnitz	2r
-Chemnitzer Fußball-Club|Chemnitzer FC|Chemnitzer	2O
+Chemnitzer Fußball-Club|Chemnitzer FC|Chemnitzer	2Oǀ
 Chemnitzer BC	3t
 Chemnitz Hilbersdorf Hp railway stop	3Bu
 Chemnitz University of Technology|Technische Universität Chemnitz	3U
@@ -350,13 +352,13 @@ Chemsora	3r
 Chemtou Museum|Chemtou	3Bu
 Chemtou church|Chemtou	3g
 Chemulga	3r
-Rio Chemung|Chemung River|Chemung	3r
 USS Chemung|Chemung	3N
+Rio Chemung|Chemung River|Chemung	3r
 Chemurda	3r
 Chena River|Chena	3r
+SS Chenab|Chenab	3N
 Rio Chenab|Chenab River|Chenab	1r
 Chenab Bridge|Chenab	2Bo
-SS Chenab|Chenab	3N
 Chenab Nagar	3acū
 Chenail Ecarté	3r
 Chenal Castle|Chenal	3Bk
@@ -389,8 +391,8 @@ Chengde Bridge|Chengde	3o
 Chengde	2aĞ
 Chengde Mountain Resort Museum|Chengde Bishushanzhuang Bowuyuan|Chengde Mountain Resort	3u
 Chengdong	3acĞ
-Chengdu Museum|Chengdu	3Bu
 Chinese destroyer Chengdu|Chengdu	3N
+Chengdu Museum|Chengdu	3Bu
 Chengdu University|Chengdu	3U
 Chengdu Art Museum|Chengdu Art	3u
 Chengdu Blades Football Club|Chengdu Tiancheng F.C.|Chengdu Tiancheng	3t
@@ -542,10 +544,10 @@ Chepo	3cŨ
 Cheposh	3r
 Cheprak	3r
 Chepsi	3r
+HMS Chepstow|Chepstow	3N
 Castelo de Chepstow|Chepstow Castle|Chepstow	2Bk
 Chepstow Museum|Chepstow	3Bu
 Chepstow	3ceuİ
-HMS Chepstow|Chepstow	3N
 Chepstow Railway Bridge|Chepstow Railway	3Bo
 Chepstow Town F.C.|Chepstow Town	3Ot
 Cheptainville	3ceĮ
@@ -765,9 +767,9 @@ Chernyshkovskiy	3ceŲ
 Chernytskiy	3BC
 Chërnyy Island|Chërnyy	3i
 Chërnyy Atig	3r
+USS Cherokee|Cherokee	3N
 Cherokee Falls|Cherokee	3BC
 Cherokee Lake|Cherokee	3L
-USS Cherokee|Cherokee	3N
 Cherokee	2cnƇƐƙƦƭ
 Cherokee Heritage Center	3u
 Cherokee National History Museum|Cherokee National History	3u
@@ -930,14 +932,14 @@ Chessy	3ceĮ
 USS Chestatee|Chestatee	3N
 Cheste	3ceī
 Chestenberg	3m
+USS Chester|Chester	3N
+Universidade de Chester|University of Chester|Chester	2U
+Mount Chester|Chester	3m
+HMS Chester|Chester	2N
+Castelo de Chester|Chester Castle|Chester	3Bk
 Catedral de Chester|Chester Cathedral|Chester	2Bg
 Chester Football Club|Chester F.C.|Chester	2Otā
-Universidade de Chester|University of Chester|Chester	2U
-Castelo de Chester|Chester Castle|Chester	3Bk
-USS Chester|Chester	3N
-HMS Chester|Chester	2N
 Chester River|Chester	3r
-Mount Chester|Chester	3m
 Chester Bridge|Chester	3Bo
 Chester Lake|Chester	3L
 Chester	1nĖƇƓƗƛơƨƫư
@@ -950,9 +952,9 @@ Chester Burn viaduct	3Bo
 Chester Center	3cnƇƕ
 Chester City Football Club|Chester City F.C.|Chester City	2t
 Chester Cone	3m
+SS Chesterfield|Chesterfield	3N
 Chesterfield Football Club|Chesterfield F.C.|Chesterfield	2Oā
 Chesterfield Islands|Chesterfield	2i
-SS Chesterfield|Chesterfield	3N
 Chesterfield	2cenƇƜƠưƴ
 USS LST-551|USS Chesterfield County|LST-551|Chesterfield County	3N
 Chesterfield Court House	3cnƇƴ
@@ -978,8 +980,8 @@ Torre de Chesterton|Chesterton Tower	3BT
 Chestertown	3cnƇơ
 Chesterville	3cnƇ
 Chestka	3r
-Chestnut Mountain|Chestnut	3m
 USS Chestnut|Chestnut	3N
+Chestnut Mountain|Chestnut	3m
 Chestnut Ridge	3cnƇƫ
 Chestnut Street Bridge|Chestnut Street	3Bo
 Che Sui Khor Pagoda	3T
@@ -1038,8 +1040,8 @@ Cheval	3cnƇƖ
 Cheval-Blanc mountain|Cheval-Blanc	3m
 Cheval-Blanc	3ceĮ
 USS Chevalier|Chevalier	3N
-Chevalier Paul	3N
 French destroyer Chevalier Paul|Chevalier Paul	3N
+Chevalier Paul	3N
 Chevanceaux	3ceĮ
 Chevannes	3ceĮ
 Cheveley Castle|Cheveley	3k
@@ -1054,10 +1056,10 @@ Chevillon	3ceĮ
 Chevillon-sur-Huillard	3ceĮ
 Chevilly	3ceĚĮ
 Chevilly-Larue	3ceĮ
-Cheviot Lake|Cheviot	3L
-HMS Cheviot|Cheviot	3N
-Cheviot Mountain|Cheviot	3m
 SS Cheviot|Cheviot	3N
+HMS Cheviot|Cheviot	3N
+Cheviot Lake|Cheviot	3L
+Cheviot Mountain|Cheviot	3m
 Cheviot	3cnƇƬ
 Cheviot Hills Military Academy	3U
 Chevosh	3r
@@ -1073,8 +1075,8 @@ Chevrières	3ceĮ
 Lac Chevrillon|Chevrillon	3L
 Chevrolet China	3M
 Chevrolet Performance	3M
-Chevron|Chevron Corporation	1M
 HMS Chevron|Chevron	3N
+Chevron|Chevron Corporation	1M
 Chevron Island|Chevron	3i
 Chevron Mountain|Chevron	3m
 Market Center|Chevron Tower	3ABT
@@ -1084,8 +1086,8 @@ Chevy Chase	3cnƇơ
 Chevy Chase Heights	3cnƇƯ
 Chevy Chase Village	3cnƇơ
 Chevyu	3r
-River Chew|Chew	3r
 USS Chew|Chew	3N
+River Chew|Chew	3r
 USS Chewaucan|Chewaucan	3N
 Lake Chew Bahir|Chew Bahir	2L
 Chewelah	3cnƇƵ
@@ -1097,9 +1099,9 @@ Chex	3M
 Chexbres	3ceĚ
 Chex Mix	3M
 Cheybekkol	3L
+USS Cheyenne|Cheyenne	3N
 Rio Cheyenne|Cheyenne River|Cheyenne	2r
 Cheyenne Mountain|Cheyenne	2m
-USS Cheyenne|Cheyenne	3N
 Cheyenne	3Ƈƭ
 Cheyenne Depot Museum|Cheyenne Depot	3Bu
 Cheyenne Frontier Days Old West Museum|Cheyenne Frontier Days Old West	3u

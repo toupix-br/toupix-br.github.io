@@ -6,8 +6,8 @@ Dorade	3N
 Dora di Bardonecchia	3r
 Dora di Valgrisenche|Doire de Valgrisenche	3r
 Dora di Verney|Doire de Verney	3r
-USS Dorado|Dorado	3N
 USCGC Dorado|Dorado	3N
+USS Dorado|Dorado	3N
 Dorado	3c
 Club Social y Deportivo Dorados de Sinaloa|Dorados de Sinaloa	2t
 Dorados de Sinaloa Premier	3t
@@ -28,9 +28,9 @@ Dorben Polytechnic	3U
 Dorcen	3M
 Dorcheh Pīāz	3acŁ
 Dorches	3r
+USS Dorchester|Dorchester	3N
 Dorchester Bridge|Dorchester	3Bo
 Dorchester Castle|Dorchester	3Bk
-USS Dorchester|Dorchester	3N
 Dorchester	3cenĖİ
 Dorchester Abbey	3g
 Dorchester Abbey Museum|Dorchester Abbey	3u
@@ -39,20 +39,20 @@ Dorchester Sports F.C.|Dorchester Sports	3Ot
 Dorchester Town F.C.|Dorchester Town	3Otā
 Dordinakkan	3m
 Dordives	3ceĮ
-Rio Dordogne|Dordogne	1r
 SS Dordogne|Dordogne	3N
+Rio Dordogne|Dordogne	1r
 Dordogne Viaduct	3o
 FC Dordoi-Plaza|Dordoi-Plaza	3t
-FC Dordrecht|Dordrecht	2O
+FC Dordrecht|Dordrecht	2Oǁ
 Dordrecht	3fƍ
 Dordrechts Museum|Dordrechts	3Bu
 Dordrechtse Football Club	3t
 Dordt University|Dordt	3U
 Dordtsche Kil	2r
-Rio Dore|Dore	2r
-Doré Lake|Doré	3L
 River Dore|Dore	3r
 Lake Doré|Doré	3L
+Rio Dore|Dore	2r
+Doré Lake|Doré	3L
 Lac d'Orédon|d'Orédon	3L
 Doreen Tower	3ABT
 Dore Holm	3i
@@ -60,7 +60,7 @@ Doren	3ceĊ
 Dorena Bridge|Dorena	3o
 Dorenbachviadukt	3Bo
 Dörenberg	3m
-Dorense Futebol Clube	3bt
+Dorense Futebol Clube	3btǂ
 Dörentrup	3ceĤ
 Dore Numa College	3U
 Dores do Indaiá	3c
@@ -165,9 +165,9 @@ Dormelletto	3ceł
 Dormero Hotels	3M
 Dormettingen	3ceĤ
 Catedral da Dormição|Dormition Cathedral|Dormição|Dormition	2Bg
+The Dormition Cathedral|The Dormition	3Bg
 Dormition Church|Dormition	2Bg
 Dormition Cathedral|Dormition	2BTg
-The Dormition Cathedral|The Dormition	3Bg
 Dormition Cathedral, Halych	3g
 Dormition Cathedral in Balta	3Bg
 Dormition Cathedral, Kem	3g
@@ -196,8 +196,8 @@ Dormitz	3ceĤ
 Dormont	3cnƇƯ
 Dormy Inn	3M
 River Dorn|Dorn	3r
-Rio Dorna|Dorna River|Dorna	3r
 Ponte de Dorna|Dorna	3Bo
+Rio Dorna|Dorna River|Dorna	3r
 Dorna-Arini	3ceŰ
 Dorna Cândrenilor	3ceŰ
 SC Dornach|Dornach	3Ot
@@ -224,8 +224,8 @@ Dornheimer Weg bridge|Dornheimer Weg	3o
 Museu Dornier|Dornier Museum Friedrichshafen|Dornier	3Bu
 Dornmühlenbach	3r
 Dorno	3ceł
-Dornoch Cathedral|Dornoch	3Bg
 Castelo de Dornoch|Dornoch Castle|Dornoch	3Bk
+Dornoch Cathedral|Dornoch	3Bg
 Dornoch	3ceİ
 Dornoch Firth Bridge|Dornoch Firth	3Bo
 Dornröschenbrücke	3o
@@ -265,14 +265,14 @@ Doroslovo	3ceű
 FC Dorostol 2003|Dorostol 2003	3Ot
 Dorotea Church|Dorotea	3g
 Dorotea	3ceŶ
-Dorothea	3N
 USS Dorothea|Dorothea	3N
+Dorothea	3N
 USS Dorothea L. Dix|Dorothea L. Dix	3N
 Dorothea Weber	3N
 Dorothee Island|Dorothee	3i
 Lake Dorothy|Dorothy	3L
-Dorothy Falls|Dorothy	3C
 USS Dorothy|Dorothy	3N
+Dorothy Falls|Dorothy	3C
 Dorothy Perkins	3M
 Dorousa Ankistriou	3i
 Dorovatitsa	3r
@@ -343,9 +343,12 @@ Dörtdivan	3acƃ
 Dortenbach	3r
 Dortmund	2N
 Dortmunder Hansa	3M
+Dortmunder SC 1895	3ǀ
 Dortmund University of Applied Sciences and Arts|Fachhochschule Dortmund	3U
 Dortsedor River|Dortsedor	3r
 Dörtyol	3acƃ
+Dörtyol Belediyespor	3ǁ
+Dörtyol Gençlerbirliği	3ǁ
 Doruchów	3ceŬ
 Dorūd	3ac
 Doruklu	3acƃ

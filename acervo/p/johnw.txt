@@ -23,7 +23,7 @@ John M. Wahr|John Wahr	3c
 John Wai	3E
 John Waight	3E
 John Waiko|John Dademo Waiko	3Wcě
-John Wain	2W
+John Wain	2Wǵ
 John Waines	3cy
 John Wainwright	2ESWmp
 John Wainwright Evans	3c
@@ -42,14 +42,14 @@ John W. Aldridge	3W
 John W. Alexander, Jr.	3EKct
 John Walford	3E
 John Walkenbach	3Wc
-John Walker	1EFGSWacdmpuyĔěĪīĬ
+John Walker	1EFGSWacdmpuyĔěĪīĬǐ
 John Walker Baily	3c
 John Walker Stather	3c
 John Walkington	3E
 John Wall	2SWfmpĔ
 John Wallace	1EKSWhmpsĪ
 John Wallace Baird	3ě
-John Wallace Crawford	3W
+John Wallace Crawford	3Wǵ
 John Wallace Hutchinson	3Wm
 John Wallace Tucker	3p
 John Wallbanks	3EF
@@ -68,10 +68,10 @@ John Walsh	2EWacdpyĪĮ
 John Walshe	3E
 John Walter	1Ep
 John Walter Bratton	3am
-J. Walter Christie|John Walter Christie	3c
+J. Walter Christie|John Walter Christie	3cǽ
 John Walter Clark	1c
 John Walter Cross	3Wr
-John Walter Fletcher	3EF
+John Walter Fletcher	3EFǬ
 John Walter Gregory	1Qc
 John Walter Guerrier Lund	3cy
 John Walter Jones	1W
@@ -81,7 +81,7 @@ John Walters	2ESWm
 John Walter Stephan|John Stephan	1p
 John Walter Thomson	3cy
 John Walter Wayland	3ě
-John Walton	1EFWacmyĪ
+John Walton	1EFWacmyĪǏ
 John Walton, Baron Walton of Detchant	3cy
 John Walton Capstick	3c
 John Walton Spencer	3W
@@ -99,9 +99,9 @@ John W. Anson	3a
 John Warburton	3EFa
 John Warburton Sagar	3E
 John Warby	3Q
-John Ward|John William Ward	1CEFWacgmpyěħĪĮ
 John, I Ward|John Ward	1p
 Johnny Ward|John Ward	1EWaĪ
+John Ward|John William Ward	1CEFWacgmpyěħĪĮ
 John Ward Dean	1W
 John Ward Dunsmore	3p
 John Warden	3E
@@ -116,25 +116,25 @@ John Warfield Huddle	3cy
 John Warham	3cy
 John Warhurst	3Eī
 John Waring	3E
-John Wark	2EF
+John Wark	2EFǐǯ
 John Warkup Swift	3p
 John Warkworth	3W
 John Warlow	3E
 John Warnaby	3a
 John Warne	3m
-John Warner	2CEFWac
+John Warner	2CEFWacǽ
 John Warner Barber	3ě
 John Warner Norton	3p
-John Warner Smith	3W
-John Warnock	2ctĞ
+John Warner Smith	3Wǵ
+John Warnock	2ctĞǽ
 John Waromi	3Wa
 John Warr	3E
 John Warrack	3Wm
-John Warren|Johnny Warren	1CEFKWacmĀĔĪ
-John Warren, 3rd Baron de Tabley	3Wcy
+John Warren|Johnny Warren	1CEFKWacmĀĔĪǬǯ
+John Warren, 3rd Baron de Tabley	3Wcyǵ
 John Warren Aldrich	3cy
 John Warren Butterfield	3Ğ
-John Warrington	3EF
+John Warrington	3EFǬ
 John Warrington Hatton	3m
 John Warrington Wood	3s
 John Wartique	3EP
@@ -147,12 +147,12 @@ John Washington Baird	3EX
 John Washington Love	3p
 John Wassow	3E
 John Wastall	3E
-John Wastell	3r
+John Wastell	3rǼ
 John Waterhouse	3chm
 John Waterhouse Daniel	3Ĕ
 John Waterlow	3cyĔ
 John Watermann	3m
-John Waters	2Wads
+John Waters	2WadsǶ
 John Russell Waters|John Waters	3am
 John James Waterston|John Waterston	3c
 John Waterstradt	3cy
@@ -160,11 +160,11 @@ John Wathan	3EĮ
 John Watkins	2EWr
 John Watkins Chapman	3p
 John Watkinson	3c
-John Watkiss|Johnny Watkiss	3CEFp
+John Watkiss|Johnny Watkiss	3CEFpǬ
 John Watmuff	3E
 John Watney	3W
 John Watrous	3c
-John Watson|John Marshall Watson	1CFUWdfpĪĬĭ
+John Watson|John Marshall Watson	1CFUWdfpĪĬĭǚ
 John W. Foster|John Watson Foster	1W
 Sir John Watson Gordon|John Watson Gordon	3p
 John Watson McCrindle	3Wě
@@ -202,7 +202,7 @@ John W. Boyer	3ě
 John W. Bricker	3EĮ
 John W. Brown	1cy
 John W. Brunius	3adr
-John W. Bubbles	3am
+John W. Bubbles	3amǶ
 John W. Burbidge	3f
 John Werner Cahn|John W. Cahn	3c
 John W. Campbell	1Wc
@@ -239,7 +239,7 @@ John Weatherby	3E
 John Weathers	3cmyħ
 John Weatherstone	3E
 John Weaver	2Whms
-John Webb	2EFSmrīĮ
+John Webb	2EFSmrīĮǐ
 John Webb Dillon|John Webb Dillion	3a
 John Webber	3QmpĀĩ
 John Webb Jr.	3mu
@@ -255,7 +255,7 @@ John Wedderburn	3Wc
 John Wedgwood|Sir John Wedgwood, 2nd Baronet	3E
 John Weeks	2prě
 John Weeks Moore	3Wm
-John Weever	3W
+John Weever	3Wǵ
 John Wegner	3Om
 John Wehner	3EĮ
 John Wehrle|John O. Wehrle	3s
@@ -293,7 +293,7 @@ John Wells Foster	3c
 John Wells James	3p
 John Wells-Thorpe	3r
 John Wellwood	3W
-John Welsh	2CEFacyĪ
+John Welsh	2CEFacyĪǐ
 John Welsh Dulles	3W
 John Welsman	3m
 John Welter	3E
@@ -305,8 +305,8 @@ John Wendell Holmes	3ě
 John Wendell Mitchell	3W
 John Wendler	3E
 John Wendling	3EĪ
-John Wenger	3p
 Johannes Wenger|John Wenger	3W
+John Wenger	3p
 John Wengraf	3a
 John Wenk	3Eī
 John Wenlock Rollins	3s
@@ -320,11 +320,11 @@ Johnny Werhas|John Werhas	3EKĮ
 John Werket	3E
 John Wermer	3ct
 John Werry	3Ĕ
-John Wesley	1Wafmpuķ
+John Wesley	1WafmpuķǶ
 John Wesley Beebe	3W
 John Wesley Blassingame	3ě
 John Wesley Brien	3Ĕ
-John Carroll|John Wesley Carroll	1EFKWacpě
+John Carroll|John Wesley Carroll	1EFKWacpěǶ
 John Wesley Cromwell	3ě
 John Wesley De Kay	3W
 John Wesley Delva	3W
@@ -351,7 +351,7 @@ John Wesley Paradise	3p
 John Wesley Powell	2QWcy
 John Wesley Raley	3W
 John Wesley Ryles	3m
-John Wesley Shipp	2a
+John Wesley Shipp	2aǶ
 John Wesley Woodward	3m
 John Wesley Work III	3m
 John Wesley Work, Jr.	3m
@@ -379,14 +379,14 @@ John Westley	3Wacy
 John Weston	2EFW
 John Weston Brooke	3Q
 John Wes Townley	3EP
-John West Sinclair	3a
+John West Sinclair	3aǶ
 John W. Wells|John West Wells	3cy
-John Westwood	3EF
+John Westwood	3EFǚ
 John Westwyk	3ct
 John Wetteland	3EĮ
 John Wettervik	3a
 John Wetton	2Wmuķ
-John Wetzel	3EKĪ
+John Wetzel	3EKĪǡ
 John Wexley	3Wa
 John Weyhing	3EĮ
 John Weyland	3W
@@ -449,17 +449,17 @@ John Whishaw	3W
 John Whiston	3c
 John Whitaker	2EGmě
 John Whitaker Hulke|John Hulke	3WcyĔ
-John Whitbourn	3EFWg
+John Whitbourn	3EFWgǚ
 John Whitby	3m
 John Whitby Allen	3s
 John Whitchurch Bennett	3cy
-John White	1EFKSWacmpryĔĨĪ
+John White	1EFKSWacmpryĔĨĪǬǼ
 John White Abbott	3pĔ
 John White Alexander	1p
 John White Chadwick	3W
 John Whitefield Kendrick	3ě
 John Whiteford	3ET
-John Whitehead	2EFQWcgmyěĮ
+John Whitehead	2EFQWcgmyěĮǐ
 John Whitehead Walton	3p
 John Whitehouse	3EF
 John Whitehurst	3cf
@@ -476,7 +476,7 @@ John Whiting|John W. M. Whiting	3Wacě
 John Whitlinger	3ET
 John Whitman	3W
 John Whitmore	2EPSWr
-John Whitney	2EFacdmu
+John Whitney	2EFacdmuǏ
 John Whitney Hall	3ě
 John Whitney Walter	3ě
 John Whitridge Williams	3Ĕ
@@ -486,7 +486,7 @@ John Whittemore	3Eī
 John Whittemore Gowen	3cy
 John Whittier Treat	3W
 John Whittington	3EW
-John Whittle	3EF
+John Whittle	3EFǏ
 John Whitty	3E
 John Whitworth	3Wm
 John W. Hollister	3EĪ
@@ -510,7 +510,7 @@ John Wickström	3EĬ
 John Widdas	3p
 John Widdess	3cy
 John Wiegand Eckfeldt	3cyĔ
-John Wieners	3W
+John Wieners	3Wǵ
 John Wiens	3cy
 John Wierth	3p
 John Wiese	3m
@@ -553,7 +553,7 @@ John Wilkes Poundley	3r
 John Wilkie	2EF
 John Wilkin	3E
 John Wilkins	2EKcp
-John Wilkinson|John Lawton Wilkinson	1EFWcgmu
+John Wilkinson|John Lawton Wilkinson	1EFWcgmuǬ
 John Wilkinson Taylor	3f
 John Wilks	3W
 John Willaert	3a
@@ -593,7 +593,7 @@ John William Cousin	3W
 John William Cunliffe	3W
 John William Darbourne|John Darbourne	3r
 John William Dawson	3Wcy
-John William De Forest	3Wě
+John William De Forest	3Wěǵ
 John William de Jong Schouwenburg	3W
 John William Douglas	1cy
 John William Draper	2Wcfyě
@@ -620,7 +620,7 @@ John William Griffith	3cry
 John William Hall	1cy
 John William Hamilton	1W
 John William Harmston	3mĨ
-John Harris|John William Harris	1CEFPWcfptěĪīĭĮ
+John Harris|John William Harris	1CEFPWcfptěĪīĭĮǕǚǥǵ
 John William Harris	1c
 John William Harshberger	3Qcyě
 John William Helton	3ct
@@ -660,8 +660,8 @@ John William Ogilvie Bennett	3Q
 John William Orth	3p
 John Polidori|John William Polidori	2WĔ
 John William Roberts	1cy
-John Williams|John Burr Williams	1CEFKMPWachmuĀĔěĨĪīĮ
-Johnny Williams|John Williams	1EFUmĀĨĪ
+Johnny Williams|John Williams	1EFUmĀĨĪǥǫ
+John Williams|John Burr Williams	1CEFKMPWachmuĀĔěĨĪīĮǵ
 John Sherman Williams|John Williams	3EK
 John William Salter	3cpy
 John Williams Andrews	3W
@@ -674,7 +674,7 @@ John Williams Gunnison	3Q
 John William Simpson	3r
 John Williams Mellor	3ě
 John William Smith	1W
-John Williamson	1EFKQWcmptuyĒěĨ
+John Williamson	1EFKQWcmptuyĒěĨǏ
 John Williamson Legge	3c
 John Williamson Palmer	3W
 John Springthorpe|John William Springthorpe	3Ĕ
@@ -707,20 +707,20 @@ John William Yerbury	3cy
 John William Yolton	3fě
 John Willie Chester	3E
 John Willie Parker	1EF
-John Willie Sutcliffe	3CEFg
+John Willie Sutcliffe	3CEFgǏǥ
 John Willingham	3Wc
 John Willis	2EKcdm
 John Willis Good	3s
 John Wills	3Wr
 John Willsteed	3m
 John Willy Hansen	1E
-John Wilmar Pérez	3EF
-John Wilmot	2W
+John Wilmar Pérez	3EFǫǯ
+John Wilmot|John Wilmot, 2nd Earl of Rochester	2Wǵ
 John Wilms	3W
-John Wilschut	3EF
+John Wilschut	3EFǩ
 John Wilsey	3W
 John Wilshere	3E
-John Wilson|John Woodrow Wilson	1EFKOPWcdfhmprstyĔěħīĬĭĮĴ
+John Wilson|John Woodrow Wilson	1EFKOPWcdfhmprstyĔěħīĬĭĮĴǬǵ
 John Wilson Jr.|John Wilson	1ě
 John Wilson, 2nd Baron Moran	3W
 John Wilson Anderson	1p
@@ -747,7 +747,9 @@ John Winfield	3EF
 John Wing	3r
 John Wingate	3W
 John Wingate Thornton	3ě
+John Wingate Weeks|John W. Weeks	3ǽ
 John Wingfield	3EP
+John Wing, Jr.	3ǳ
 John Winiarz	3m
 John Winkin	3EĮ
 John Winneke	3E
@@ -768,7 +770,7 @@ John Wipp	3Wp
 John Wirth	3ě
 John W. Irvine	3ES
 John Wisden	3E
-John Wisdom	3fě
+John Wisdom	3fěǽ
 John Wise	2EW
 John Wiseman	3ě
 John Wishart	3ctĔ
@@ -776,7 +778,7 @@ John Wisker	3EX
 John W. Ismay	3cy
 John Wiswell	3W
 John Witcher	3ĝ
-John Witherspoon	3Wa
+John Witherspoon	3WaǶ
 John Witherspoon Scott	3W
 John Witkowski	3EĪ
 John Witmer	3Em
@@ -848,9 +850,9 @@ John Wolley	3Qcy
 John W. Olmsted	3ě
 John W. Olsen	3Qcě
 John Wolstenholme	3E
-John Wolter	3EFm
+John Wolter	3EFmǩ
 John Wolters	3Em
-John Wolyniec	3CEF
+John Wolyniec	3CEFǬ
 John Womack	3ě
 John Wombacher	3EĪ
 John Wonnacott	3p
@@ -858,13 +860,13 @@ John Woo	2adm
 John Norris Wood|John Wood	3a
 John, the elder Wood|John Wood	3r
 John Wood, the Younger|John Wood	3r
-John Wood	1CEFPQWacmptĔěĪĮ
+John Wood	1CEFPQWacmptĔěĪĮǏǙ
 John Woodall	3EFcĔ
 John Woodburn	3EFĬ
 John Woodcock	3EĪĬ
 John Woodcock Graves	3Wm
 John Wood Dodge	3p
-John Wooden	2W
+John Wooden	2Wǽ
 John Woodford	3E
 John Woodham Dunn	3W
 John Woodhouse	2Wcm
@@ -879,7 +881,7 @@ John Woods	1CEFcftěĮ
 John Duke|John Woods Duke	2EmĨ
 John Wood Sweet	3ě
 John Woodvine	3a
-John Woodward	2EFcyĔ
+John Woodward	2EFcyĔǖ
 John Woody Papworth	3r
 John Woof	3Eĭ
 John Wooldridge	3m
@@ -929,9 +931,9 @@ John W. Phelps	3ĝ
 John W. Pilley|John Pilley	3cy
 John W. Pratt	3ct
 John W. Priest|J.W. Priest	3r
-John Wrathall	3EF
+John Wrathall	3EFǬ
 John Wrathall Bull	3c
-John Wray	3Wa
+John Wray	3WaǶ
 John Wray Snow	3p
 John W. Reed	3cy
 John Reid|John W. Reid Jr.	1DEFWXcdmryĔĝĪĭ
@@ -990,13 +992,13 @@ John W. Wright	1cy
 John Wyatt	2EWĮ
 John Wyatt Durham	3cy
 John Wyatt-Smith	3cy
-John Wycliffe	1Wf
+John Wycliffe	1WfǼ
 John Wycliffe Lowes Forster	3p
 John Wycliffe Musinguzi	3W
 John Wydareny	3E
 John Wyhonic	3EĪ
 John Wykeham Archer	3Wp
-John Wylie	2EFSamu
+John Wylie	2EFSamuǥ
 John Wyllie	3EF
 John Wyman	3a
 John Wymer	3Ecyě

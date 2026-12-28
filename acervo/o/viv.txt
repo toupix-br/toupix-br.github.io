@@ -6,9 +6,9 @@ Viva Belarus	3fĄ
 Viva Buddy	3f
 Viva Cabaret	3Sr
 Viva Cangaceiro	3fĂč
-Viva Carmen|Carmen, l'oiseau rebelle	3f
+Viva Carmen|Carmen, l'oiseau rebelle	3fƈ
 Vivace Again	3ă
-Vivacious Lady	3f
+Vivacious Lady	3fƇ
 Viva Cisco Kid	3f
 Viva Cruiser	3gj
 Viva Cuba	3făĊ
@@ -18,7 +18,7 @@ Viva el lunes	3Sr
 ¡Viva el novio!	3āĊ
 ¡Viva el Sueño!	3SrĔ
 Viva Europa!	3fă
-Viva Football	3gjĜ
+Viva Football	3gjĜƊƋ
 Viva Forever	3u
 Viva Freedom!	3fČ
 Viva Frida	3l
@@ -44,7 +44,7 @@ Viva la Pepa	2SrĀĊĖ
 ¡Viva la República!	3fă
 Viva la rivista!	3fĊ
 Viva Las Nowhere	3fă
-Viva Las Vegas|Meet Me in Las Vegas	2fĎ
+Viva Las Vegas|Meet Me in Las Vegas	2fĎƃƇ
 Viva Laughlin	3Sr
 Viva La Vida	3f
 Natureza morta: viva a vida|Viva la Vida, Watermelons	3q
@@ -64,9 +64,9 @@ Viva! MTV	3ĉ
 ¡Vivan los niños!	3SrĖ
 VIVANT	3Srĕ
 Viva Piñata	2Sgjr
-Viva Piñata: Party Animals	3gj
-Viva Piñata: Pocket Paradise	3gj
-Viva Piñata: Trouble in Paradise	3gj
+Viva Piñata: Party Animals	3gjƊ
+Viva Piñata: Pocket Paradise	3gjƉ
+Viva Piñata: Trouble in Paradise	3gjƊ
 Viva Pitágoras|PythagoraSwitch	3Srĕ
 Viva Prima	3Ą
 Vivaramana Aalu	3fă
@@ -82,15 +82,15 @@ Viva S Club	3Sr
 Vivát, Benyovszky!	3Sr
 Viva Tonal--The Dance Age	3ă
 Viva Topo!	3jk
-Vivat Slovakia	3gj
+Vivat Slovakia	3gjƊƌ
 Viva Valdez	3Scr
 Viva Variety	3Sr
 Viva Verdi!	3f
-Viva Villa!	2fl
+Viva Villa!	2flƇ
 Viva Villaveien!	3ĀĊ
 Viva Voz|Speaker Phone	3bfăĊ
 Viva Zalata	3fĂĊ
-Viva Zapata!	2jkČč
+Viva Zapata!	2jkČčƇ
 Viva Zapatero!	3fă
 Vivbruligita	3l
 Vive|Breathe	2fĄ
@@ -105,7 +105,7 @@ Vive L'Amour	3fā
 Vive la sociale!	3fĀĊ
 Vive la vie	3făĊ
 Vive L'Empereur	3q
-Vive le Roi	3gją
+Vive le Roi	3gjąƊ
 Vive les femmes!	3fĀĊ
 Vive les Jacques	3Ă
 Vive les vacances	3fĊ
@@ -121,7 +121,7 @@ Viver é fácil com os olhos fechados|Living Is Easy with Eyes Closed	2fĄ
 To Live in Peace|Vivere in pace	3f
 Viver e Morrer em Los Angeles|To Live and Die in L.A.	2ċďđ
 Vivere non è un gioco da ragazzi	3Sr
-Viver é o Que Importa|Rome Adventure	3fĎ
+Viver é o Que Importa|Rome Adventure	3fĎƇ
 Viver Mal|Living Bad	3f
 The Vivero Letter	3fāċ
 Viver Sonhando|Texas, Brooklyn and Heaven	3fĎ
@@ -142,6 +142,7 @@ Vivian Norbury	3p
 Vivian Sarantinou	3p
 Vivian Wright	3p
 Vivid Army	3gj
+Vivid Colors	3ż
 Vividred Operation	3Sad
 ViVid Strike!	3Sad
 Vivi e lascia vivere	3Sr
@@ -175,12 +176,15 @@ Vivir por ti|Vivir sin ti	3SrĖ
 Vivir un instante	3f
 Vivir un poco	3SrĖ
 The Vivisector	3l
-Vivisector: Beast Within	3gjğ
+Vivisector: Beast Within	3gjğƊ
 Vivi Viravento	3Sdĉ
 Vivlos	3ev
 Viv Newton	3p
-Vivo	2f
+Vivo	2fƈ
+Vivo come fossi l'ultimo	3Ɓ
+Vivo Por Ella|Vivo per lei	3ż
 Vivo por Elena	3SrĖ
+Vivrant Thing	3Ɓ
 Vivre!	3ă
 Vivre ensemble	3fĂ
 Vivre libre ou mourir	3f

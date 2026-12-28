@@ -54,9 +54,9 @@ Temenica	3r
 Temenitsa	3L
 Temenka	3r
 Temenuga Island|Temenuga	3i
+French ship Téméraire|Téméraire	3N
 HMS Temeraire|Temeraire	2N
 Téméraire	2N
-French ship Téméraire|Téméraire	3N
 Spanish destroyer Temerario|Temerario	3N
 Temerario	3N
 Temerin	3ceű
@@ -132,10 +132,10 @@ Tempelhof	3N
 MT Tempera|Tempera	3N
 Temperance River|Temperance	3r
 Temperance	3cnƇƢ
+USS Tempest|Tempest	3N
 HMS Tempest|Tempest	3N
 Tempest Peak|Tempest	3m
 Tempest Mountain|Tempest	3m
-USS Tempest|Tempest	3N
 Tempête Football Club	3t
 Tempietto de Bramante|Tempietto	2Bg
 Tempietto Barbaro	3g
@@ -158,9 +158,9 @@ Rio Tempisque|Tempisque River|Tempisque	2r
 HMS Templar|Templar	3N
 Templar Chapelle in Metz	3Bg
 Igreja Templária|Temple Church, London|Templária	2Bg
-Universidade Temple|Temple University|Temple	2U
 Torre do Templo|Temple	2Bk
 Mount Temple|Temple	2m
+Universidade Temple|Temple University|Temple	2U
 Temple Building	3ABT
 Temple Butte	3m
 Temple Church	3Bg

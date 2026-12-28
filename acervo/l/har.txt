@@ -137,15 +137,15 @@ Harbour View Football Club|Harbour View F.C.|Harbour View	2t
 castelo de Harburg|Harburg Castle|Harburg	3Bku
 Harburg	2Bcek
 Harburger Eisenbahnbrücke	3o
-Harburger SC	3Ot
-Harburger TB 1865	3Ot
+Harburger SC	3Otǀ
+Harburger TB 1865	3Otǀ
 Harbury	3ceİ
 Harbutowice	3ceŬ
 Hårby	3ceĥ
 Harcerskie Muzeum Etnograficzne	3u
+USS Harcourt|Harcourt	3N
 Mount Harcourt|Harcourt	3m
 Harcourt Island|Harcourt	3i
-USS Harcourt|Harcourt	3N
 Harcourt Butler Technical University|Harcourt Butler Technical	3U
 Harcourt Road Flyover	3o
 FC Hard|Hard	3Ot
@@ -184,9 +184,9 @@ USS Hardhead|Hardhead	3N
 Hardheim	3ceĤ
 Hardiman Peak|Hardiman	3m
 Hardin	3cnƇƛ
+USS Harding|Harding	3N
 Mount Harding|Harding	3m
 Harding River|Harding	3r
-USS Harding|Harding	3N
 Harding University|Harding	3U
 Harding Mountain|Harding	3m
 Harding	3cfƍ
@@ -223,8 +223,8 @@ Hardwicke Island|Hardwicke	3i
 Hardwicke A.F.C.|Hardwicke	3ā
 Hardwick Hall	3Bu
 Hardwick Village	3ceİ
-HMS Hardy|Hardy	2N
 Mount Hardy|Hardy	3m
+HMS Hardy|Hardy	2N
 Hardy Bridge|Hardy	3o
 Hardy	3M
 Hardy Rocks	3i
@@ -387,8 +387,8 @@ Harkins Theaters	3M
 Harklaid	3i
 Harkmark Church|Harkmark	3Bg
 Härkmerifjärden	3L
-Mount Harkness|Harkness	3m
 USS Harkness|Harkness	3N
+Mount Harkness|Harkness	3m
 Harkness Tower	3BT
 Harkortberg	3m
 Harkortsee	3L
@@ -475,8 +475,8 @@ Har Mikhya	3m
 Harmil	2i
 Harmo Museum|Harmo	3u
 Harmod	3acř
-The Harmon	3ABT
 USS Harmon|Harmon	3N
+The Harmon	3ABT
 Harmonia Mundi Belgium|Harmonia Mundi	2M
 Rio Harmonia|Harmonia River	3R
 Harmonikamuseum Trossingen	3u
@@ -538,9 +538,9 @@ Harpe Bridge|Harpe	3o
 Har Pelekh	3m
 Harpenden	3ceİ
 Harpenden Town F.C.|Harpenden Town	3Ot
+Mount Harper|Harper	2m
 Harper Peak|Harper	3m
 Harper River|Harper	3r
-Mount Harper|Harper	2m
 Harper	2McfnƇƝƲ
 Harper Adams University|Harper Adams	3U
 Harper House	3u
@@ -552,7 +552,7 @@ Harpersville	3cnƇƐ
 Harper Woods	3cnƇƢ
 Har Pittulim	3m
 Harplinge	3ceŶ
-Harp Okulu S.K.	3t
+Harp Okulu S.K.	3tǁ
 Harpole	3ceİ
 Harpon	3N
 Har Poreach	3m
@@ -605,10 +605,10 @@ Harrington	3cnċƇ
 Harrington Covered Bridge|Harrington Covered	3o
 Harrington Park	3cnƇƨ
 Harrington Sound	3L
+USS Harris|Harris	3N
 Harris Peak|Harris	3m
 Lake Harris|Harris	3L
 Harris Museum|Harris	3Bu
-USS Harris|Harris	3N
 Harris Mountain|Harris	3m
 Harris Bridge|Harris	3o
 Harris	3cnƇƣ
@@ -623,11 +623,11 @@ Harris & Frank	3M
 Harris Hill	3cnƇƫ
 Harrislee	3ceĤ
 Harrismith	3cfƍ
+USS Harrison|Harrison	3N
+Mount Harrison|Harrison	3m
 Lago Harrison|Harrison Lake|Harrison	3L
 Harrison River|Harrison	3r
-USS Harrison|Harrison	3N
 Harrison Peak|Harrison	3m
-Mount Harrison|Harrison	3m
 Harrison Soccer Club|Harrison F.C.|Harrison	3t
 Harrison Island|Harrison	3i
 Harrison	1acnŪƇƑƢƧƬƱƶ
@@ -667,8 +667,8 @@ Harrow Peaks	3m
 Harrsele dämningsområde	3L
 Harrsjøen	3L
 Harrström Stone Bridge|Harrström Stone	3o
-Harry Island|Harry	3i
 Harry|Mount Harry	3m
+Harry Island|Harry	3i
 Harry Avery's Castle|Harry Avery's	3Bk
 Harry Corry	3M
 USS Harry E. Hubbard|Harry E. Hubbard	3N
@@ -731,11 +731,11 @@ Harstine Island|Harstine	3i
 Harston	3ceİ
 Harsum	3ceĤ
 Har Sumaq	3m
+USS Hart|Hart	3N
+Mount Hart|Hart	3m
 Hermitage Amsterdam|H'Art Museum|H'Art	2Bu
 Hart Island|Hart	2i
 Hart Mountain|Hart	3m
-Mount Hart|Hart	3m
-USS Hart|Hart	3N
 HMS Hart|Hart	3N
 Hart River|Hart	3r
 Lake Hart|Hart	3L
@@ -755,7 +755,7 @@ Hartebrugkerk	3g
 Hårteigen	2m
 Hartenberg	3Bk
 Hartenburg	3k
-SC Hartenfels Torgau 04|Hartenfels Torgau 04	3Ot
+SC Hartenfels Torgau 04|Hartenfels Torgau 04	3Otǀ
 Hartenholm	3ceĤ
 Hartenštajn Castle|Hartenštajn	3k
 Hartenstein Castle|Burg Hartenstein|Hartenstein	3Bk
@@ -807,8 +807,8 @@ FC Hartlepool|Hartlepool	3t
 Hartlepool	3ce
 Hartlepool Art Gallery	3u
 Hartlepool United Football Club|Hartlepool United F.C.|Hartlepool United	2Oā
-Hartley Castle|Hartley	3Bk
 USS Hartley|Hartley	3BNu
+Hartley Castle|Hartley	3Bk
 Hartley	2cenİƇƓƙ
 Hartley's	3M
 Hartley Wintney F.C.|Hartley Wintney	3Ot
@@ -880,10 +880,10 @@ Haruyan	3acļ
 Haružanka	3r
 Harva	3i
 Harvaluoto	3i
-Universidade Harvard|Harvard University|Harvard	1U
-Mount Harvard|Harvard	3m
-Harvard Bridge|Harvard	3Bo
 USS Harvard|Harvard	3N
+Mount Harvard|Harvard	3m
+Universidade Harvard|Harvard University|Harvard	1U
+Harvard Bridge|Harvard	3Bo
 Harvard	3cnƇƛƠ
 Museus de Arte de Harvard|Harvard Art Museums	2Bu
 Harvard Division of Continuing Education	3U
@@ -903,9 +903,9 @@ HMS Harvester|Harvester	3N
 Harvester Restaurants	3M
 USS Harvest Moon|Harvest Moon	3N
 Harvest Queen	3N
+Mount Harvey|Harvey	3m
 Harvey Peak|Harvey	3m
 Harvey River|Harvey	3r
-Mount Harvey|Harvey	3m
 Harvey Island|Harvey	3i
 Lake Harvey|Harvey	3L
 Harvey	2cnċƇƢ

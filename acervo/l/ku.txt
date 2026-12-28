@@ -213,11 +213,11 @@ Kuçovë	3ce
 Küçük Çatırlıq	3r
 Lake Küçükçekmece|Küçükçekmece	2L
 Küçükçekmece Bridge|Küçükçekmece	3Bo
-Küçükçekmece SK	3t
+Küçükçekmece SK	3tǁ
 Küçükdere	3acƃ
-Küçük Kaymaklı Türk S.K.	3t
+Küçük Kaymaklı Türk S.K.	3tǁ
 Küçükkendirci	3acƃ
-Küçükköyspor	3t
+Küçükköyspor	3tǁ
 Küçükkumla	3acƃ
 Küçükkuyu	3acƃ
 Rio Küçük Menderes|Küçük Menderes River|Küçük Menderes	2r
@@ -317,8 +317,8 @@ FC Kufstein|Kufstein	3Ot
 Kufstein	3ceĊ
 Kufstein Fortress|Festung Kufstein	2Bku
 Kuftiga	3r
-Kuga	3r
 Japanese escort ship Kuga|Kuga	3N
+Kuga	3r
 Mount Kugami|Kugami	3m
 Kuganak	3r
 Kuganar	3r
@@ -404,8 +404,8 @@ Kuhmo	3ceĭ
 Kuhmoinen	3ceĭ
 Kuhmo Visitor Centre Petola	3u
 Kuhmühlenteichbrücke	3o
-Kuhn Island|Kuhn	3i
 Ilha Kuhn|Kuhn Island|Kuhn	3i
+Kuhn Island|Kuhn	3i
 Kühndorf	3ceĤ
 Kuhnenkopf	3m
 Kuhn Nunatak	3m
@@ -569,10 +569,10 @@ Kukuyka	3r
 Kukyu	3r
 Kukyuvozh	3r
 Kul'	3r
+Pasha's Tower|Kula	3T
 Kula volcano|Kula	3mv
 Kula	2BPacemnrđűƃƇƘ
 Kula Lake|Kula	3L
-Pasha's Tower|Kula	3T
 Kula Castle|Kula	3k
 Kulachi	3acū
 Kulagash	3r
@@ -704,8 +704,8 @@ Kulpin	3ceű
 Kulpin Museum complex	3u
 Kulpmont	3cnƇƯ
 Kulpsville	3cnƇƯ
-Kulshan	3N
 MV Kulshan|Kulshan	3N
+Kulshan	3N
 Külsheim	3ceĤ
 Kulsi River|Kulsi	3r
 Kulsim	3r
@@ -788,10 +788,10 @@ Kulynychi	3ceƅ
 Kulyogan	2r
 Kulyumbe	3r
 Kum	3m
-Rio Kuma|Kuma|Kuma River	2r
 Japanese cruiser Kuma|Kuma	3N
-Kuma	3acrļ
+Rio Kuma|Kuma|Kuma River	2r
 Mount Kuma|Kuma	3m
+Kuma	3acrļ
 Kumabe Clan Yakata	3k
 Kumagai Morikazu Tsukechi Museum of Art	3u
 Kumagaya	3a
@@ -1063,9 +1063,9 @@ Kungsbron	3Bo
 Kungshamn	3ceŶ
 Kungshamns IF	3Ot
 Kungshatt	3i
-Kungsholm	3N
 MS Kungsholm|Kungsholm	3N
 SS Noordam|SS Kungsholm|Noordam|Kungsholm	3N
+Kungsholm	3N
 Kungsholmen	2i
 Kungsholmen Church|Kungsholmen	3Bg
 Kungsholms baptist Church|Kungsholms baptist	3g
@@ -1115,8 +1115,8 @@ Kunitz covered bridge|Kunitz covered	3o
 Kuniyoshi Castle|Kuniyoshi	3Bk
 Kunizakari Sake no Bunkakan Museum|Kunizakari Sake no Bunkakan	3u
 Kunjah	3ac
-Kunka	3m
 Uma Kunka	3m
+Kunka	3m
 Kunkayuq	3m
 Kun Khalifat FC|Kun Khalifat	3t
 Kunki	3r
@@ -1127,9 +1127,9 @@ Kunkush Punta	3m
 Kunkus Yantaq	3m
 Chinese landing ship Kunlun Shan|Kunlun Shan	3N
 Kunmadaras	3ceĻ
+Chinese destroyer Kunming|Kunming	3N
 Kunming Lake|Kunming	2L
 Kunming Museum|Kunming	3Bu
-Chinese destroyer Kunming|Kunming	3N
 Kunming University|Kunming	3U
 Kunming City F.C.|Kunming City	3t
 Kunming Ruilong F.C.|Kunming Ruilong	3t
@@ -1452,8 +1452,8 @@ Kupusina	3ceű
 Kupwāra	3acĿ
 Kupyrka	3r
 Kuqa	3acĞ
-Rio Kura|Kura River|Kura	1r
 Ilha Kura|Kura Island|Kura	2i
+Rio Kura|Kura River|Kura	1r
 Kura	2cfiš
 Kurabo Memorial Hall	3u
 Kurach	3r
@@ -1474,8 +1474,8 @@ Kurakhovo	3ceƅ
 Kuralaid	3i
 Kuralak	3r
 Kurali	3i
-Mount Kurama|Kurama	2m
 Japanese battlecruiser Kurama|Kurama	3N
+Mount Kurama|Kurama	2m
 Kuramae Bridge|Kuramae	3o
 Kuraman Island|Kuraman	3i
 Kuramathi	3i
@@ -1715,8 +1715,8 @@ Kurokuma Falls|Kurokuma	3BC
 Kurolanyogan	3r
 Kuroma	3r
 Mount Kuromi|Kuromi	3m
-Kuro Mori	3m
 Mount Kuromori|Kuromori	3m
+Kuro Mori	3m
 Kuromsha	3r
 Kurön	3i
 Kuronoseto Bridge|Kuronoseto	3o
@@ -1775,6 +1775,7 @@ Kurşunlu Waterfall	3BC
 Kurt	3r
 Kurta	3r
 Kurtalan	3acƃ
+Kurtalanspor	3ǁ
 Kurtamak	3r
 Kurtamysh	3cerŲ
 Kurtashtau	3m
@@ -1796,7 +1797,7 @@ Kurt-Schumacher-Brücke	3o
 Kurt Tucholsky Literature Museum|Kurt Tucholsky Literaturmuseum|Kurt Tucholsky Literature	3Bu
 Kurtuk	3r
 SS Kurtuluş|Kurtuluş	3N
-Kurtuluş SK	3t
+Kurtuluş SK	3tǁ
 Kürtün	3acƃ
 Kurt Vonnegut Museum and Library	3u
 Kurt-Wabbel-Stadion	3E
@@ -1804,9 +1805,9 @@ Kurtymka	3r
 Kurtyuga	3r
 Kurtzebarri	3m
 Kurtz's Mill Covered Bridge|Kurtz's Mill Covered	3o
+HMAS Kuru|Kuru	3N
 Kuru River|Kuru	3r
 Kuru Church|Kuru	3g
-HMAS Kuru|Kuru	3N
 Kuru	3ceĭ
 Kurub	3m
 Kurubrang River|Kurubrang	3r
@@ -1892,7 +1893,7 @@ Kusa	3cerŲ
 Accra Inter Allies|Kusaal	3t
 Kusada	3cfš
 Kuşadası Clock Tower	3BT
-Kuşadasıspor	3t
+Kuşadasıspor	3tǁ
 Kusagaki	3N
 Kusagazy	3r
 Kusak	3ceŲ
@@ -2056,6 +2057,7 @@ Kütahya Archaeology Museum|Kütahya Arkeoloji Müzesi|Kütahya Archaeology	3Bu
 Kütahya Clock Tower	3T
 Kütahya Dumlupınar University|Kütahya Dumlupınar	3U
 Kütahya Health Sciences University|Kütahya Health Sciences	3U
+Kütahya Termikspor	3ǁ
 Kutai National Park|Kutai	2BP
 Kutai Kartanegara Bridge|Kutai Kartanegara	3Bo
 Kutaisi	3a

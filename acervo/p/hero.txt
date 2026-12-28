@@ -1,25 +1,34 @@
 Hero	2mį
 A Hero A Fake	3mċ
 Hero Alom	3a
+Hero Alopecius	3ǻ
 Hero Angeles	3ad
 Hero Bando	3EU
 Hero Bautista	3a
 Hero Brinkman	3W
 Herobust	3Dm
-Herondas|Herodas	2W
-Herodes Ático|Herodes Atticus	2f
-Herodes Falsk	3admĒ
+Herodes Antipas|Herod Antipas	1ǻ
+Herodes Arquelau|Herod Archelaus	2ǻ
+Herondas|Herodas	2Wǵǻ
+Herodes	3Ȅ
+Herodes Agripa I|Agrippa I	2ǻ
+Herodes Agripa II|Agrippa II	2ǻ
+Herodes Ático|Herodes Atticus	2fǻ
+Herodes de Cálcis|Herod of Chalcis	2ǻ
+Herodes Falsk	3admĒǳ
+Herodes Filipe|Herod II	2ǻ
 Herodes, Jr.	3E
-Herodiano|Herodian	2Wě
-Herodião de Antioquia|Herodion of Antioch	3ė
-Herodião de Patras|Herodion of Patras	3ė
-Herodicus	3Ĕě
+Herodes, o Grande|Herod the Great	1ǻ
+Herodiano|Herodian	2Wěǻ
+Herodião de Antioquia|Herodion of Antioch	3ėǻ
+Herodião de Patras|Herodion of Patras	3ėǻ
+Herodicus	3Ĕěǻ
 Herodicus of Babylon	3W
 Herodicus of Cnidus	3W
 Herodicus of Leontinoi	3W
 Hero Dietrich Hillerns|Hero Diedrich Hillerns	3r
 Herodorus	3W
-Herodorus of Heraclea	3Wě
+Herodorus of Heraclea	3Wěǻ
 Herodorus of Megara	3E
 Hérodote de Thébes|Herodotus of Thebes	3EP
 Heródoto Barbeiro	3wĲ
@@ -37,9 +46,9 @@ Heroes and Villains	3ċ
 Héroes del Silencio	26
 Heroes & Zeros	3m
 Hero fan Yntema	3W
-Hero Fiennes Tiffin	2a
+Hero Fiennes Tiffin	2aǴ
 Herófila|Herophile	3W
-Herófilo|Herophilos	2Ĕ
+Herófilo|Herophilos	2Ĕǻ
 Herófilo Azambuja	3ĳ
 Hero Galama	3W
 Heroid Gjoshi	3EF
@@ -51,9 +60,10 @@ Herojabez Kato	3EK
 Hero JaeJoong|Kim Jae-joong	2WaĒķ
 Hero Kanu	3EĪ
 Heroki Kobayashi	3a
+Herold	3ǿ
 Herold Belger	3W
 Herold G. Kristensen	3p
-Hérold Goulon	3EF
+Hérold Goulon	3EFǢ
 Herold Israel	3d
 Herold Jansson	3EG
 Herold Kraus	3Om
@@ -63,21 +73,22 @@ Herold Truffer	3E
 Herold Wolfbrandt	3EF
 Herol Graham	3EU
 Herolind Nishevci	3E
-Herolind Shala	2EF
+Herolind Shala	2EFǮǯ
 Heroll Salihi	3EF
 Herol Marjak	3EN
 Herol Riiberg	3EF
 Herólv Andreassen	3m
+Heromenes	3ǻ
 Hero Muller	3a
-Heron	2BEWct
+Heron	2BEWctȁ
 Heron Azevedo	3EĪ
 Heron Campbell	3E
 Heron Carvic	3Wa
-Heron de Alexandria|Hero of Alexandria	1ct
+Heron de Alexandria|Hero of Alexandria	1ctǻ
 Heron Domingues	3Ĳ
 Herón Huerta	3cy
 Heron of Alexandria	3E
-Heron of Athens	3ě
+Heron of Athens	3ěǻ
 Heron of Ephesus	3W
 Herón Pérez Martínez	3W
 Heron Preston	3e
@@ -88,7 +99,12 @@ Herophilus	3s
 Herophon	3s
 Heroshini Komali	3a
 Hero Sibersma	3W
+Eros de Antioquia|Heros II.	3ǻ
+Heróstrato|Herostratus	2ǻ
+Herostratus of Naucratis	3ǻ
 Heros von Borcke	3W
 Hero Tai	3a
+Héroux	3ȃ
 HerO_V_	3į
+Herovanu	3Ȅ
 Hero Yuen	3a

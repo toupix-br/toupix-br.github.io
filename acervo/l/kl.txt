@@ -55,10 +55,10 @@ Klakkur	3m
 USS Klakring|Klakring	3N
 Klaksvík	3ce
 Klaksvíkar Ítróttarfelag II	3t
-Rio Klamath|Klamath River|Klamath	2r
 USS Klamath|Klamath	3N
-Klamath	3N
+Rio Klamath|Klamath River|Klamath	2r
 USCGC Klamath|Klamath	3N
+Klamath	3N
 Klamath Falls	3cnƇ
 Klamath River Bridge|Klamath River	3o
 Klämmingen	3L
@@ -493,9 +493,9 @@ Klíčava water reservoir	3L
 Klichaw	3ceĕ
 Klichen Island|Klichen	3i
 Klichka	3ceŲ
+USS Klickitat|Klickitat	3N
 Klickitat River|Klickitat	3r
 MV Klickitat|Klickitat	3N
-USS Klickitat|Klickitat	3N
 Klickitat Creek Bridge|Klickitat Creek	3o
 Kliczków Castle|Kliczków	3Bk
 Klieken	3ceĤ
@@ -644,9 +644,9 @@ Klompenmakerij Zaanse Schans	3u
 Klompenmuseum	3u
 Kloncing	3acļ
 K. Londerzeel S.K.	3Ot
+USS Klondike|Klondike	3N
 Rio Klondike|Klondike River|Klondike	2r
 Klondike Peak|Klondike	3m
-USS Klondike|Klondike	3N
 Klondike bar	3M
 Klonhtoug	3acŘ
 Klonowa	3ceŬ

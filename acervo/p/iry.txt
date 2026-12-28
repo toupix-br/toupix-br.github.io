@@ -1,7 +1,7 @@
 Irya Gmeyner	3m
 Iryan Fandi	3EF
 Il-yeon|Iryeon	3Wě
-Iry-Hor	2ę
+Iry-Hor	2ęǻ
 Iry LeJeune	3m
 Iryna Abielskaja	3Ĕ
 Iryna Adamenko	3cl
@@ -11,8 +11,8 @@ Iryna Allakhverdiyeva|Iryna Allakhverdiieva	3ě
 Iryna Amshennikova	3EN
 Iryna Andriyivna Tymchenko	3cly
 Iryna Babetskaya	3E
-Iryna Bahdanovič	3W
-Iryna Bakovetska	3W
+Iryna Bahdanovič	3Wǵ
+Iryna Bakovetska	3Wǵ
 Iryna Balashova	3EN
 Iryna Bardakova	3a
 Iryna Bazyleuskaya	3ES
@@ -78,13 +78,13 @@ Irina Margolina|Iryna Jevhenivna Marholina	3ě
 Iryna Kadziukova	3p
 Iryna Kalachova	3ě
 Iryna Kalenyk	3p
-Iryna Kalynets	3WĴ
+Iryna Kalynets	3WĴǵ
 Iryna Kaptelowa|Irina Kaptelova	3a
 Iryna Karpova	3E
 Iryna Karpynets	3p
 Iryna Kazeeva	3CEFj
 Iryna Kazulina	3cl
-Iryna Khadarenka	3W
+Iryna Khadarenka	3Wǵ
 Iryna Khanunik-Rambalskaya	3a
 Iryna Khariv	3E
 Iryna Khliustava	3Eī
@@ -166,7 +166,7 @@ Iryna Podolska	3EFj
 Iryna Poida	3EN
 Iryna Popenko	3p
 Iryna Popova	3EĬ
-Iryna Potanina	3WĴ
+Iryna Potanina	3WĴǵ
 Iryna Prasiantsova	3E
 Iryna Pukha	3Eī
 Iryna Riabchun	3mĨ
@@ -180,7 +180,7 @@ Iryna Savka	3W
 Iryna Sazhynska	3W
 Iryna Schdanowitsch|Irina Zhdanovich	3a
 Iryna Sekachova	3E
-Iryna Senyk	3W
+Iryna Senyk	3Wǵ
 Iryna Shatynska-Mytsyk	3WĴ
 Iryna Shchetnik	3E
 Iryna Shchukla	3E
@@ -191,7 +191,7 @@ Iryna Shukhevych	3p
 Iryna Shundrovska	3EFj
 Iryna Shust-Nazarchuk	3m
 Iryna Shutska	3E
-Iryna Shuvalova	3W
+Iryna Shuvalova	3Wǵ
 Iryna Shvaydak	3m
 Iryna Shvets	3m
 Iryna Shybanova	3E
@@ -205,10 +205,10 @@ Iryna Sklyarenko	3Eī
 Iryna Slyusar|Irina Slyusar	3Eī
 Iryna Somawa	3Eī
 Iryna Somer	3W
-Iryna Soponaru	3a
+Iryna Soponaru	3aǳ
 Iryna Sotska	3EN
 Iryna Spirydonova	3cl
-Iryna Starovoyt	3W
+Iryna Starovoyt	3Wǵ
 Iryna Stelmakh	3E
 Iryna Steschenko|Iryna Steshenko	3a
 Iryna Sukhlenko	3clm
@@ -222,7 +222,7 @@ Iryna Terekh	3r
 Iryna Tereschtschenko|Irina Tereshchenko	3a
 Iryna Tretiakova	3E
 Iryna Trushkina	3EV
-Iryna Tsilyk	2Wd
+Iryna Tsilyk	2Wdǵ
 Iryna Tsyasyul	3EN
 Iryna Tsyrkevich	3E
 Iryna Ustymenko	3EN
@@ -234,7 +234,7 @@ Iryna Venzhyk	3W
 Iryna Verbitska	3p
 Iryna Viktorivna Bohachevska	3f
 Iryna Viktorivna Ivlyeva	3cl
-Iryna Vikyrchak|Iryna Vikyrčak	3W
+Iryna Vikyrchak|Iryna Vikyrčak	3Wǵ
 Iryna Vilde	2W
 Iryna Vilinska	3m
 Iryna Voloshyna	3a
@@ -244,7 +244,7 @@ Iryna Yakivna Pavlenko	3cl
 Iryna Yanovych	3EĬ
 Iryna Yarosh	3ES
 Iryna Yatchenko	2Eī
-Iryna Yevsa	3W
+Iryna Yevsa	3Wǵ
 Iryna Zadayanna	3n
 Iryna Zahladko	3W
 Irina Zaretska|Iryna Zaretska	3E
@@ -252,8 +252,9 @@ Iryna Zelenenka	3W
 Iryna Zenyuk	3EX
 Iryna Zhuk	3Eī
 Iryna Zhukova	3EV
+Iryna Zhuravska	3Ǵ
 Iryna Zhychuk	3p
-Iryna Zhylenko	3WĴ
+Iryna Zhylenko	3WĴǵ
 Iryna Zinkovska	3Wm
 Iryna Zolotarevych	3W
 Iryna Zvarych	3CEFgj

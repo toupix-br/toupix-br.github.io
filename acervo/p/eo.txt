@@ -1,14 +1,18 @@
 EO	3m
 EO2	3m
+Eobald	3Ȍ
 Eobard Thawne	3c
 E. O. Brown	1EĪ
 Eochaidh Ó hÉoghusa	3W
 Eochaidh Ua Floinn	3W
+Eochaid Mugmedon	3ǻ
 Eochaid ua Flannacáin	3W
 Haude de Trémazan|Eodez of Tremazan	3ė
+Þeódóra	3Ȍ
 E. O. Excell	3Whm
 E.O. Fallis	3r
 E. O. Fuhrmann	3a
+Eógan mac Néill	3ǻ
 Eogene Ewe	3E
 Eoghain Ó Cianáin	3m
 Eoghan an Mhéirín Mac Cárthaigh	3W
@@ -39,10 +43,10 @@ Eoghan Ó hAnluain	3W
 Eoghan Ó Neachtain	3W
 Eoghan O'Neill	3mu
 Eoghan Ó Riain	3W
-Eoghan Ó Tuairisc	3W
+Eoghan Ó Tuairisc	3Wǵ
 Eoghan Quigg	3m
 Eoghan Ruadh Mac an Bhaird	3W
-Eoghan Rua Ó Súilleabháin	3W
+Eoghan Rua Ó Súilleabháin	3Wǵ
 Eoghan Stokes	3EF
 Eoghn Julian-Tivoli	3E
 Eoh Won Jin	3EM
@@ -66,12 +70,12 @@ Eoin Farrell	3E
 Eoin Foley	3E
 Eoin Griffin	3E
 Eoin Hand	3CEF
-Eoin Jess	3EF
+Eoin Jess	3EFǯ
 Eoin Kelly	2E
 Eoin Kenny	3EF
 Eoin Larkin	3E
 Eoin Liston	3E
-Eoin Macken	2ad
+Eoin Macken	2adǴ
 Eoin MacNeill	2Wě
 Eoin MacWhite	3cě
 Eoin McCarthy	3a
@@ -100,7 +104,7 @@ Eoin Ó Beaglaoich	3m
 Eoin O’Brien	3Eac
 Eoin Ó Broin	3m
 Eoin O'Connor	3E
-Eoin O'Duffy	3ĝ
+Eoin O'Duffy	3ĝǽ
 Eoin Ó Gnímh	3W
 Eoin O'Keeffe	3m
 Eoin O'Mahony	3E
@@ -120,9 +124,10 @@ Eoin Wearen	3CEF
 Eo Jae-sik	3E
 E. O. James	1cě
 Eo Java Yoneyama	3EK
-Eo Jeong-won	3EF
+Eo Jeong-won	3EFǬ
 Eo Joon-seo	3EĮ
 Eolika	3m
+Eolo	3Ȋ
 Éolo Maia	3r
 Eolo Parodi	3Ĕ
 Eolo Pons	3p
@@ -136,25 +141,27 @@ Eom Hyeon Jeong	3a
 Eom Hye-won	3E
 Eom Hyo-won	3E
 Eom In-yeong	3EĬ
+Eom Jeong-Pil	3ǳ
 Eom Jeong-Yuk	3EĮ
 Eom Ji-man	3a
 Eom Jin-han	3E
-Eom Ji-sung	2EF
+Eom Ji-sung	2EFǬǮ
+Eom Ji-yoon	3ǳ
 Eom Mi-young	3E
 Eom Par-yong	3Eī
 Eom Pyeong-jae	3EĮ
 Eom Se-ung	3amĒ
-Eom Seung-min	3EF
+Eom Seung-min	3EFǬ
 Eom Su-yeon	3E
 Eom Tae Kook	3a
 Eom Tae-sup	3EĮ
 Eom Tae-yong	3EĮ
 Eom To-mi	3mĀ
 Eom Won-tae	3W
-Eom Ye-hoon	3EFg
-Eom Yong-soo	3m
+Eom Ye-hoon	3EFgǬ
+Eom Yong-soo	3mǳ
 Eom Yoo-sin	3a
-Eon	3m
+Eon|Eon of Axum	3mǻ
 Eona Aitken	3cly
 Éon d'Arles	3ė
 Eon Densworth	3E
@@ -167,7 +174,9 @@ E. Oosterhuis|Ekko Oosterhuis	3c
 Eorl Crabtree	3E
 E. Orlykov	3p
 Eorpwald of East Anglia	3ė
+Eörsi	3Ȅ
 Eörs Szathmáry	3cy
+Eőry	3Ȅ
 EOS	3mĐ
 E. Oscar Thalinger	3p
 E. O. Schwagerl	3r
@@ -177,6 +186,7 @@ EoT	3m
 EOTO	3m
 E. Otten	3cy
 E. Otto Osswald|Ernst Otto Osswald	3r
+Eötvös	3Ȅ
 Eowudong|Uhwudong	2Wfp
 Éowyn	2E
 Eowyn Ivey	3W

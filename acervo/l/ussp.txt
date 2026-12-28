@@ -138,8 +138,8 @@ USS Pharris|Pharris	3N
 USS P.H. Burnett|P.H. Burnett	3N
 USS Phelps|Phelps	3N
 USS Phenakite|Phenakite	3N
-USS Philadelphia|Philadelphia	2N
 C Barroso|USS Philadelphia|Philadelphia	3N
+USS Philadelphia|Philadelphia	2N
 USS Philip|Philip	3N
 USS Philippi|Philippi	3N
 USS Philippine Sea|Philippine Sea	2N

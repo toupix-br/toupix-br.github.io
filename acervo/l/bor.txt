@@ -45,8 +45,8 @@ Borawli	2mv
 Borax Lake|Borax	3L
 Borax Museum|Borax	3u
 Borāzjān	3ac
-Castelo de Borba|Castle of Borba|Borba	3Bk
 Ilha do Borba|Borba	3I
+Castelo de Borba|Castle of Borba|Borba	3Bk
 Borba	3ceŭ
 Borbach	3r
 Borbach Chantry	3g
@@ -137,12 +137,12 @@ Bore Church|Bore	3Bg
 Bore	3Nceł
 Böre Castle|Böre	3k
 Borea|RN Borea	3N
-SC Borea Dresden|Borea Dresden	3Ot
+SC Borea Dresden|Borea Dresden	3Otǀ
 Borealis	3N
+USS Boreas|Boreas	3N
 Mount Boreas|Boreas	3m
 HMS Boreas|Boreas	2N
 Boreas Peak|Boreas	3m
-USS Boreas|Boreas	3N
 Boreas Soya	3N
 FK Borec|Borec	3Ot
 Boreč	3m
@@ -199,8 +199,8 @@ Borgentrick tower	3T
 Börger	2cenĤţƇƲ
 Börgerende-Rethwisch	3ceĤ
 Mount Borgeson|Borgeson	3m
-Borgestad church|Borgestad	3Bg
 MS Borgestad|Borgestad	3N
+Borgestad church|Borgestad	3Bg
 Borgetto	3ceł
 Borgforsälven	3r
 Borgharen	3ceţ
@@ -228,9 +228,9 @@ Borgio	3ceł
 Borgloon	3ceď
 Børglum Abbey	3Bu
 Borgmann Tower	3T
-Borgne	3crĺ
 Lago Borgne|Lake Borgne|Borgne	3L
-Borgo FC|Borgo	3Ot
+Borgne	3crĺ
+Borgo FC|Borgo	3Otǀ
 Borgø	2ceiĮł
 Borgo a Buggiano	3ceł
 Borgo a Mozzano	3ceł
@@ -358,8 +358,8 @@ Borkum	1NceiĤ
 Bork Vikingehavn	3Bu
 Borkwalde	3ceĤ
 Borl Castle|Borl	3Bk
-Borla	3r
 Monte Borla|Borla	3m
+Borla	3r
 Borlachmuseum	3u
 Bor Lake	3L
 Mount Borland|Borland	3m
@@ -396,9 +396,9 @@ Borneo F.C. Samarinda	2t
 Borneo Tarakan University|Borneo Tarakan	3U
 Borne Sulinowo	3ceŬ
 Bornheim	3ceĤ
+HDMS Bornholm|Bornholm	3N
 Bornholm	1N
 Bornholm Museum|Bornholm	3Bu
-HDMS Bornholm|Bornholm	3N
 Bornholm Art Museum|Bornholm Art	3Bu
 Bornholm Automobilmuseum Aakirkeby	3Bu
 Bornholm Railway Museum|Bornholm Railway	3Bu
@@ -414,6 +414,7 @@ Bornos Reservoir	3L
 Estádio Aziz Kocaoğlu de Bornova|Bornova Stadium|Aziz Kocaoğlu de Bornova|Bornova	3E
 Bornova river|Bornova	3r
 Bornova	3acƃ
+Bornova Football Club	3ǁ
 Bornova Hitab Spor	3t
 Bornrif	3N
 Bornscheider Bach	3r
@@ -570,6 +571,7 @@ Borso del Grappa	3ceł
 Borsodi	3M
 Borsodnádasd	3ceĻ
 Boršov Castle|Boršov	3k
+Borspor	3ǁ
 Borssele	3ceţ
 Börßum	3ceĤ
 Borstahusens BK	3Ot
@@ -608,15 +610,15 @@ USS Borum|Borum	3N
 Borup	3ceĥ
 Borusseum	3Bu
 SS Borussia|Borussia	3N
-Borussia Bocholt	3Ot
+Borussia Bocholt	3Otǀ
 Ballspiel-Verein Borussia 1909 e. V. Dortmund II|Borussia Dortmund II	2t
-Borussia Dortmund Youth Academy	3Ot
-Borussia Freialdenhoven	3Ot
-SC Borussia Friedrichsfelde|Borussia Friedrichsfelde	3Ot
-Borussia Fulda	3Ot
-Borussia Verein für Leibesübungen 1900 Mönchengladbach e. V.|Borussia Mönchengladbach	1Ot
+Borussia Dortmund Youth Academy	3Otǀ
+Borussia Freialdenhoven	3Otǀ
+SC Borussia Friedrichsfelde|Borussia Friedrichsfelde	3Otǀ
+Borussia Fulda	3Otǀ
+Borussia Verein für Leibesübungen 1900 Mönchengladbach e. V.|Borussia Mönchengladbach	1Otǀ
 Borussia Mönchengladbach II	3t
-Borussia Neunkirchen	2Ot
+Borussia Neunkirchen	2Otǀ
 Borussia-Park|ista-Borussia-Park	2E
 Borutta	3ceł
 Borůvka observation tower	3T

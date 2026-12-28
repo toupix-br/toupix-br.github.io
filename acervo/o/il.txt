@@ -1,10 +1,10 @@
 I.L	3M
-IL-2 Sturmovik	2gj
-IL-2 Sturmovik: Battle of Stalingrad	3gj
-IL-2 Sturmovik: Birds of Prey	3gjĜ
-IL-2 Sturmovik: Cliffs of Dover	3gj
-IL-2 Sturmovik: Forgotten Battles	3gj
-IL-2 Sturmovik: Great Battles	3gj
+IL-2 Sturmovik	2gjƊ
+IL-2 Sturmovik: Battle of Stalingrad	3gjƊ
+IL-2 Sturmovik: Birds of Prey	3gjĜƉƊ
+IL-2 Sturmovik: Cliffs of Dover	3gjƊ
+IL-2 Sturmovik: Forgotten Battles	3gjƊ
+IL-2 Sturmovik: Great Battles	3gjƊ
 Il 7 e l'8	3făĊ
 Il '98	3Sr
 Ila	3p
@@ -34,7 +34,7 @@ I Lampsi	3Sr
 Ilampuyal	3fă
 Ilana	3p
 Ilana Rostovic	3ep
-Ilana Verdansky	3p
+Ilana Verdansky	3pƝ
 Ilan Bodnar	3p
 The I-Land	3NSr
 I-LAND	3Ĕ
@@ -58,6 +58,7 @@ Ilayaraja	3fĄ
 Ilaya Thalaimurai	3fĂ
 Ilayaval Gayathri	3Sr
 As I Lay Dying	2flĄď
+I Lay My Love on You	3ŽƂ
 Ilayum Mullum	3ā
 Il bacio	3o
 Il bacio della Nixe	3o
@@ -291,9 +292,12 @@ Il disertore svizzero	3o
 Il divino Boemo	3o
 Il Divo	2fă
 Il divorzio persiano	3o
+Il doc 3	3ƁƂ
+Il doc 5	3Ɓ
+Il doc 6	3Ɓ
 Il dolce rumore della vita	3fā
 Il domestico	3fĂĊ
-Il dominatore dei sette mari|Seven Seas to Calais	3f
+Il dominatore dei sette mari|Seven Seas to Calais	3fƇ
 Il domino nero	3o
 Ildong Jangyuga	3l
 Il dottor Antonio	3lo
@@ -312,13 +316,16 @@ Il duello	3o
 Ile Alayo	3Sr
 Ileana	3p
 Ileana Simziana	3l
+I Learned from the Best	3ż
 I Learned It from Father	3fĊ
 I Learned That in Paris	3fĊ
 I Leave My Heart In Lebanon	3fĄċ
 I Led Three Lives	3Sr
 I Left My Heart in Sorsogon	3Sr
 I Left My Shoes in Istanbul	3Ą
+I Left My Wallet in El Segundo	3Ɓ
 Ilegalët	3fĂ
+Ile lat?	3Ɓ
 I, Leonardo	3fĄ
 I, Leonardo: A Journey of the Mind	3fĀ
 I leoni di Pietroburgo	3f
@@ -349,6 +356,7 @@ Il fantasma di Corleone	3fă
 Il fare politica	3fă
 Il Farnace	3o
 Il fascino della violenza	3f
+Il fattaccio del vicolo del Moro	3Ɓ
 Il Fatto Quotidiano	3J
 Il fauno	3f
 Il Fauno di marmo	3Sr
@@ -383,7 +391,7 @@ Il finto pazzo per amore	3o
 Il finto sordo	3o
 Il finto Stanislao	3o
 Il Fiore	3lo
-Arabian Nights|Il fiore delle Mille e una notte	1fgjkĀĂăĊď
+Arabian Nights|Il fiore delle Mille e una notte	1fgjkĀĂăĊďƊƌ
 Il fiore sotto gli occhi	3fĊ
 Il Fischietto	3J
 Il fiume ha sempre ragione	3fĄ
@@ -443,6 +451,7 @@ Il giorno	3Jl
 Il giorno + bello	3făĊ
 Il Giorno dei Ragazzi	3J
 Il giorno della Shoah	3fĄ
+Il giorno del ringraziamento	3Ɓ
 Il giorno di San Sebastiano	3fā
 Il giorno in più	3fĄ
 Il giorno più bello	2fĄĊ
@@ -487,16 +496,16 @@ Ilha das Flores|Isle of Flowers	3f
 A Ilha de Bergman|Bergman Island	3fă
 Ilha de Ferro	3Srĉ
 A Ilha de Frankenstein|Frankenstein Island	3ftĀ
-A Ilha de Giovanni|Giovanni's Island	3Sadf
+A Ilha de Giovanni|Giovanni's Island	3Sadfƈ
 A Ilha do Adeus|Islands in the Stream	3fĂ
 A Ilha do Amor	3Ā
-Ilha do Club Penguin|Club Penguin Island	3gją
+Ilha do Club Penguin|Club Penguin Island	3gjąƊ
 A Ilha do Desejo|The Firm: Total Body - Complete Aerobic Weight Training	3bfĂ
 A Ilha do Rei Lagarto|Island of the Lizard King	3lę
 A Ilha dos Amores	3fĀ
 Ilha dos Amores|Island of Love	3Sqr
-Ilha dos Cães|Isle of Dogs	2fs
 A Ilha dos Cães	3fĄċ
+Ilha dos Cães|Isle of Dogs	2fsƈ
 Ilhados com a Sogra	3Sr
 Ilha dos Delfins Azuis|Island of the Blue Dolphins	3fď
 Ilha dos Desafios|Total Drama Island	2Sd
@@ -511,13 +520,15 @@ A Ilha do Terrível Rapaterra	3bfă
 A Ilha do Tesouro|Treasure Island	1Sadl
 Ilha do Tesouro|Treasure Island	2Ċď
 A Ilha McCinsey|McCinsey's Island	3fāĊ
-A Ilha Misteriosa|Mysterious Island	2Sfrsċď
+A Ilha Misteriosa|Mysterious Island	2SfrsċďƇ
 Ilham Magazine	3J
 A Ilha Pequena|The Little Island	3f
+A Ilha Perdida	3ƍ
 Ilhaq	3f
 As Ilhas Encantadas|Enchanted Isles	3f
 Ilhas no Céu|Islands in the Sky	3lĚ
 O Ilhéu de Contenda|The Island of Contenda	3fā
+Il Hurts	3Ɓ
 Ilia	3pv
 The Iliac Crest|La cresta de Ilión	3l
 An Iliad	3l
@@ -529,20 +540,26 @@ Ilias Kanatis	3p
 Ilias Latina	3l
 I liceali	3Sr
 Iligos	3f
+I Like	3Ž
 I Like Bats	3fĀ
 I Liked Kissing Women	3f
 I Like Dong Suh	3Srĕ
 I Like Girls	3fĄ
+I Like How It Feels	3ž
 I Like It Here	3l
 I Like It just the Way It is Now	3Ā
 I Like It Like That	3fāĊ
+I Like It Loud	3Ž
 I Like It That Way	3f
 I Like Killing Flies	3fă
+I Like Me Better	3ž
 I Like Mike	2fuĎď
 I Like Mountain Music	3f
 I Like Movies	3f
 I Like Only You	3fĊ
 I Like the Girls Who Do!	3fĂ
+I Like the Way She Do It	3ŽƁ
+I Like to Move It	2ż
 I Like to Play Games	3fā
 I Like to Play Games Too	3fā
 I like to see it lap the Miles —	3l
@@ -570,13 +587,13 @@ I Live	3l
 I Live Again	3f
 I Live Alone	3SrĔĕ
 I Live as I Please	3fĊ
-I-Lived	3fĄ
+I-Lived	3fĄž
 I Lived with You	3fĎ
 I Live for Love	3f
 I Live Here Now	3ftđ
 Ikimono no Kiroku|I Live in Fear	2f
 I Live in Grosvenor Square	3fČĎ
-I Live My Life	3fĊ
+I Live My Life	3fĊƇ
 I Live on Danger	3fđ
 I Live with Models	3Scr
 I Live Without Incident	3Srĕ
@@ -587,13 +604,14 @@ The Iliza Shlesinger Sketch Show	3NSr
 Iliza Shlesinger: Unveiled	3fĄ
 Iliza Shlesinger: War Paint	3fĄ
 Iljimae	2Srĕ
+Il jouait du piano debout	3ƃ
 Il-Kantilena	3l
 Ilk Ask	2SfrăĊ
 Ilkeät sisarpuolet	3l
 Il Kedivé	3o
 Il killer	3Sr
 Ilkka	3J
-Ill	2MgjĆĜ
+Ill	2MgjĆĜƊ
 Il ladro di bambini|The Stolen Children	2fā
 Il lago dei folletti	3o
 Il lago delle fate	3o
@@ -609,9 +627,15 @@ Illari	3ev
 Illarikam	3f
 Il Lavoro	3J
 Illayarajavin Rasigai	3Ă
+I'll Be	3Ɓ
 I'll Be Alone After Midnight	3fĊ
+I'll Be Alright Without You	3ƃ
+I'll Be Around	3Ɓ
+I'll Be Back	2ůžƀ
 I'Ll Be Deceived	3Ă
+I'll Bee Dat!	3Ɓ
 I'll Be Going Now	3fāĊ
+I'll Be Gone	3ž
 I'll Be Gone in June	3f
 I'll Be Gone in the Dark	3Slr
 I'll Be Good, Old Man!	3fĂĊ
@@ -620,30 +644,38 @@ Ill Behaviour	3Sr
 I'll be here in an hour...	3Sr
 I'll be here in sunshine and in shadow	3l
 I'll Be Home for Christmas	2fāĄĈĊ
+I'll Be Home on Christmas Day	3ů
+I'll Be in the Sky	3Ɓ
 I'll Believe You	3fă
+I'll Be Lovin' U Long Time	3ŽƁ
 I'll Be Next Door for Christmas	3fĄĈĊ
 I'll Be Right Over	3fĊ
 I'll Be Right There	3f
-I'll Be Seeing You	2fĈ
+I'll Be Seeing You	2fĈƇ
 I'll Bet	3Sr
-I'll Be There	2făĄĊ
+I'll Be There	2făĄĊƀ
 I'll Be Watching	3f
 I'll Be Yours	3fĎď
+I'll Be Your Shelter	3ƃ
 I'll Be Your Slave	3M
-Illbleed	3gjĆ
+Illbleed	3gjĆƌ
 I'll Bury You Tomorrow	3ftă
 I'll Call You	3fă
 I'll Carry You in My Arms	2fĊ
+I'll Cast a Shadow	3Ž
 I'll CKBC	3Sad
 I'll Come Home to You	3Ģ
 I'll Come Too	3fĄĊ
-I'll Cry Tomorrow	2fl
+I'll Cry for You	3ƃ
+I'll Cry Instead	2ƃ
+I'll Cry Tomorrow	2flƇ
 Somente Sabia Matar|I'll Die for Vengeance	3f
+I'll Do 4 U	3Ɓ
 I'll Do Anything	3fā
 Illeana	3p
 The Illearth War	3lę
 Ille et Galeron	3l
-Illégal	2fĂĄ
+Illégal	2fĂĄŽƇ
 The Illegal	3l
 Illegal Alien	2loĚ
 Illegal Aliens	2făĚ
@@ -675,7 +707,7 @@ I'll Follow My Husband	3Ă
 I'll Follow You Down	3fsĄ
 I'll Force You to Live	3Ă
 I'll Get Back to Kandara	3f
-I'll Get By	3fĎ
+I'll Get By	3fĎƇ
 I'll Get Him Yet	3f
 I'll Get This	3Sr
 I'll Get You for This	3fl
@@ -685,11 +717,12 @@ I'll Give a Million	2fĊ
 I'll Give It My All... Tomorrow	3MĄď
 I'll Give My Life	3f
 I'll Give You Everything	3Srĕ
-I'll Give You The Sun	3l
+I'll Give You The Sun	3lƍ
 I'll Go to Bed at Noon	3l
 I'll Go to the Minister	3fĊ
 Ill Gotten Gains	3fā
 I'll Go Where You Go	3fĄ
+I'll Hold You in My Heart	3ů
 The Illiac Passion	3fď
 Il Liberatore	3J
 Il libro nero	3lĚ
@@ -710,12 +743,13 @@ Illinois State Journal	3J
 Illinois State Register	3J
 Illiterate	2fĄ
 I'll Just Live in Bando	3Ą
+I'll Keep It with Mine	3ƃ
 I'll Kill Him and Return Alone	3fč
 I'll Leave It All Behind Me	3fāĊ
 I'll Love You Always	3f
 The Ill-Made Knight	3lę
 I'll Make You Happy|Boldoggá teszlek	2fāĊ
-Ill Manors	3fĄ
+Ill Manors	3fĄƁ
 The Ill-Married	3fĊ
 The Ill-Matched Couple	3q
 Ill-Matched Lovers	3q
@@ -723,37 +757,51 @@ O Casamento Desigual|Ill-Matched Marriage	3q
 ILLMATIC ENVELOPE	3gj
 Ill Met by Moonlight	2flČď
 Encontro em Lankhmar|Ill Met in Lankhmar	3lę
+Ill Mind of Hopsin 8	3Ɓ
 The Illmoor Chronicles	3ę
 I'll Name the Murderer	3f
 Illness or Modern Women	3l
+I'll Never Break Your Heart	3ż
 I'll Never Die Alone	3ăđ
 I'll Never Forget That Night	3fĊ
 I'll Never Forget What's'isname	3f
 I'll Never Forget You	3f
 I'll Never Heil Again	3fĊ
+I'll Never Let You Go	3ů
+I'll Never Love Again	2ž
 I'll Never Love Anyone Anymore	3Srĕ
+I'll Never Stop	3Ž
 Ill Noise	3Ą
 Illnott	3v
+I'll Remember	2ż
 I'll Remember April	2fāĊ
 I'll Say Goodbye	3Ă
 I'll Say She Is	3u
 I'll Say So	3fĊ
 Ill Seen Ill Said	3l
 I'll See You at Lake Constance	3fĊ
-I'll See You in My Dreams	2ftĄ
+I'll See You in My Dreams	2ftĄƃƇ
 I'll Sell My Skin Dearly	3f
-I'll Show You!	3făĎ
+I'll Show You!	3făĎž
 I'll Show You the Town	3fĊ
 I'll Sing No More	3fĊ
-I'll Sleep When I'm Dead	2făĄ
+I'll Sleep When I'm Dead	2făĄżƃ
+I'll Smile, Even if it Hurts	3ƀ
+I'll Stand by You	2żƃ
 Ill Starred Babbie	3f
 I'll Stay with You	3fĎ
+I'll Stick Around	3ż
 I'll Stick to You	3fĊ
+I'll Still Kill	3Ž
+I'll Still Love You	3ƃ
+I'll Supply the Love	3Żƃ
+I'll Take Her	3Ɓ
 I'll Take Her Like a Father	3fĂĊ
 I'll Take Manhattan	3Slr
 I'll Take My Chances	3fĄ
 I'll Take Romance	3fĊ
 I'll Take Sweden	3fĊ
+I'll Take the Rain	3Ž
 I’ll Take Your Dead	3Ą
 I'll Take Your Questions Now	3l
 I'll Take You There	3l
@@ -766,7 +814,7 @@ Illuga saga Gríðarfóstra	3l
 Il lumacone	3fĂĊ
 Illuminae	3l
 Illuminata	3fāăĎ
-Illuminati	3jk
+Illuminati	3jkŷż
 Illuminati: New World Order	3jk
 The Illumination	3fĂ
 Illumination	2fĂă
@@ -784,13 +832,13 @@ Il lupo dei mari|Legend of the Sea Wolf	3fĂ
 Il lupo della frontiera	3f
 Il lupo e l'agnello	3fĀĊ
 Illusia	3gjąĠ
-Illusion|Ilusia	1SfruĂăĄ
+Illusion|Ilusia	1SfruĂăĄŽƀ
 Os Amantes Passageiros|Illusion	3f
 The Illusion	2flĂ
 Illusion and Truth	3Sr
 Illusionary Paradise	3Ą
-Illusion: A Tale of the Mind	3gjĜ
-The Illusionauts	3fsĄċ
+Illusion: A Tale of the Mind	3gjĜƊƌ
+The Illusionauts	3fsĄċƈ
 Illusion City	3gjĠ
 Illusione	3f
 Illusion in a Minor Key	3f
@@ -802,11 +850,12 @@ The Illusion of an Everlasting Summer	3f
 Illusion of Blood	3f
 The Illusion of Control	3f
 Illusion of Fear	3făđ
-Illusion of Gaia	2gjĠġ
+Illusion of Gaia	2gjĠġƉ
 Illusion of Love	3f
 Illusions	1fgjlĀāę
 Illusions fantasmagoriques|The Famous Box Trick	3f
 Extraordinary Illusions|Illusions funambulesques	3f
+Illusions in G Major	3ƃ
 Illusions & Mirrors	3fĄ
 Illusions perdues	2l
 Illusive Man	3v
@@ -824,9 +873,9 @@ The Illustrated Family Doctor	3ă
 Illustrated Flora of the Pacific States	3l
 Illustrated Life Rhodesia	3J
 The Illustrated London News	2J
-The Illustrated Man	2flsďĚ
+The Illustrated Man	2flsďĚƇ
 Illustrated man	3fā
-The Illustrated Mum	3l
+The Illustrated Mum	3lƍ
 The Illustrated Police News	3J
 Illustrated Sporting and Dramatic News	3J
 Illustrated Sutra of Cause and Effect	3q
@@ -866,6 +915,7 @@ Illustrirte Zeitung	3J
 I'll Wait for You	3fĀČ
 I'll Wait On You Hand And Foot	3ă
 I'll Walk Beside You	3f
+I'll Whip Ya Head Boy	3ŽƁ
 Ill Wind	3fă
 I'll Write Your Name in the Sand	3fĂ
 Illya	3ev
@@ -890,6 +940,7 @@ Il Mago per forza	3fĊ
 Il malato immaginario|Hypochondriac	2foĀĂĊ
 Il maldicente	3o
 Il Male	3J
+Il male che mi fai	3Ɓ
 Il malloppo	3fĊ
 Il Malmantile racquistato	3l
 Il mammo	3Scr
@@ -950,8 +1001,10 @@ Il migliore dei mondi	3Ċ
 Il minestrone	3fĀĊ
 Il ministero dell'amore	3Ċ
 Il ministro	3fĄĊ
+Il mio amico	3Ɓ
 Il mio amico Benito	3fĊ
 Il mio corpo con rabbia	3Ă
+Il mio dawg	3Ɓ
 Il mio domani	3fĄ
 Il mio nome è Carlo	3f
 Il mio nome è Nessuno|My Name is Nobody	2fĂĊ
@@ -1021,16 +1074,18 @@ I lock my door upon myself	3q
 Ilo Ilo	2fĄ
 Iloinen Linnanmäki	3fĊ
 I Lombardi alla prima crociata	3o
-Ilomilo	3gj
+Ilomilo	3gjƊ
 Ilona	3f
 Ilona Arrives with the Rain	3fā
 The Ilona Massey Show	3Sr
 Ilona und Kurti	3fāĊ
 I Look in People’s Windows	3Ĥ
-J'ai perdu mon corps|I Lost My Body	2fĄ
+I Look to You	3Ž
+J'ai perdu mon corps|I Lost My Body	2fĄƈ
 I Lost My Heart in Heidelberg	3f
 I lost my heart in Lima	3f
 I Lost My Heart on a Bus	3fĊ
+I Lost My Little Girl	3żƃ
 I Lost My Mom	3f
 Ilovaisk 2014. Batalyon Donbas	3fĄċ
 I Love	2SflrĀ
@@ -1046,6 +1101,7 @@ I Love a Soldier	3f
 I Love Bachata	3fĄ
 I Love Bacon!	3l
 I Love Beijing	3fă
+I Love Belarus	3ž
 I Love Betty La Fea	3Sr
 I Love Boosters	3fsĊ
 Baheb el cima|I Love Cinema	3fă
@@ -1069,6 +1125,8 @@ I Love Hong Kong 2012	3fĄĎ
 I Love Hong Kong 2013	3fĄĊ
 I Love Hyun Jung	3Srĕ
 I Love India	3fā
+I Love It	3Ɓ
+I Love It Loud	3ƃ
 I Love Jenni	3SrĔ
 I Love Jinny	3Sr
 I Love Katamari	3gją
@@ -1083,9 +1141,9 @@ I Love Mama	3JĂ
 I love... Marco Ferreri	3fĄ
 I Love Maria	3fsĀ
 I Love Me	2SadfĄđ
-I Love Melvin	3f
+I Love Melvin	3fƇ
 I Love Miami	3făĊ
-I Love Money	3SrĔ
+I Love Money	3SrĔƁ
 I Love Mummy	3Sr
 I Love My Country	3Sr
 I Love My Dad	3fĊ
@@ -1094,7 +1152,7 @@ I Love My Family	3Sr
 I Love My India	3ă
 Uma Certa Forma de Amar|I Love My Wife	3fĂĊ
 I Love My Wife	3u
-I Love New York	2SfrĄĎĔ
+I Love New York	2SfrĄĎĔŷŻ
 I Love New York 2	3SrĔ
 I Love N.Y.	3fĀ
 I Love Only You	3Ă
@@ -1105,9 +1163,11 @@ I love Périgord	3f
 I Love Peru	3f
 I Love Pinochet	3fă
 I Love Police	3Sr
+I Love Rock 'n Roll	2Ż
 I Love Sarah Jane	3ft
+I Love Saturday	3ż
 I Love Schauenstein	3Ą
-I Love Softball	3gjġ
+I Love Softball	3gjġƉƋ
 I Love Strawberries	3gj
 I Love That Crazy Little Thing	3fĄĎ
 I Love That for You	3Sr
@@ -1138,19 +1198,19 @@ I love Vienna	3fāĊ
 I Love Violetta	3Sr
 I Love Wolffy	3fĄ
 I Love Wolffy 2	3Ą
-I Love You|I Love You, Man	1SadfgjrĀāĂăĄĎĕ
+I Love You|I Love You, Man	1SadfgjrĀāĂăĄĎĕžƃƇ
 Eu Te Amo|I Love You	2fĀ
 I love you 2	3Sr
 I Love You - A Divorce Comedy	3ĄĊ
-I Love You Again	3fĎ
-I Love You, Alice B. Toklas	3fĎ
+I Love You Again	3fĎƇ
+I Love You, Alice B. Toklas	3fĎƇ
 I Love You All|Je vous aime	3fĀ
 I love you Anne	3ă
 I Love You, Apple, I Love You, Orange	3fĄ
 I Love You Baby	2SfrăĎđ
 I Love You Because	3u
 I Love You, Beth Cooper	2flăď
-I Love You, Colonel Sanders!	3gj
+I Love You, Colonel Sanders!	3gjƊ
 I Love You Da	3fă
 I Love You, Daddy	3fĄ
 I Love You, Don't Cry	3Srĕ
@@ -1171,6 +1231,7 @@ I love you love me love	3fā
 I Love You, Maria	3fā
 I Love You Masbro	3fĄ
 I Love You, Me Too	3fă
+I Love You Mi Vida	3Ž
 I Love You, Mom	3Sr
 I Love You Mum	3fă
 I Love You, My Enemy	3Srĕ
@@ -1183,6 +1244,7 @@ I Love You Phillip Morris	2făĄċĎ
 Eu Te Amo Renato|I Love You Renato	3bfĄ
 Ani Ohev Otach Rosa|I Love You Rosa	3fĂ
 I Love Your Rich Bed	3fāĊĎ
+I Love Your Smile	3ż
 I Love Your Work	3fă
 I Love You Silly	3Sr
 I Love You Since 1892	3Sr
@@ -1216,6 +1278,7 @@ Il Paride	3o
 Il parlatore eterno	3o
 Il Parnaso confuso	3o
 Il parrucchiere della reggenza	3o
+Il passo	3Ɓ
 Il pastor fido	2floď
 Il patriarca	3Sr
 Il patto Mussolini	3l
@@ -1258,6 +1321,7 @@ Il più grande pasticcere, season 1	3Ĕ
 Il più grande pasticcere, season 2	3Ĕ
 Il più infedel tra gli amanti	3o
 Il pleut dans la maison	3fĊ
+Il pleut de l'or	3ž
 Il pleut toujours ou c'est mouille	3Ă
 Il pleuvait des oiseaux	3l
 Il podestà di Burgos	3o
@@ -1302,6 +1366,7 @@ Il Progresso Italo-Americano	3J
 Il proscritto	2o
 Il provinciale	3fĂĊ
 Il Pugnale	3J
+Il Pulcino Pio	3ž
 Il puntiglio	3o
 Il Pupazzetto	3J
 Il Puttino	3l
@@ -1340,6 +1405,7 @@ Il richiamo del ghiacciaio	3f
 Il Richiamo nella tempesta	3f
 Il rinnegato	3o
 Il risveglio di un gigante	3fĄ
+Il ritmo delle cose	3Ɓ
 Il ritorno del Monnezza	3făĊ
 Il ritorno di Astrea	3o
 Il ritorno di Casanova	3f
@@ -1425,7 +1491,7 @@ Il signore a doppio petto	3fĊ
 Il signor Fagotto	3o
 Il signor Max|Mister Max	3fĊ
 Il Signor Quindicipalle	3fāĊ
-Il signor Rossi cerca la felicità|Mr. Rossi Looks for Happiness	3fs
+Il signor Rossi cerca la felicità|Mr. Rossi Looks for Happiness	3fsƈ
 Il silenzio dell'acqua	3Sr
 Il siluramento dell'Oceania	3f
 Il sindacalista	3fĂĊ
@@ -1460,6 +1526,7 @@ Ils se marièrent et eurent beaucoup d'enfants|Happily Ever After	3făĊ
 Ils sont grands ces petits	3fĂĊ
 Ils sont partout	3fĄĊ
 Il successo	3fĊ
+Il suffira d'un signe	3ƃ
 Il suonatore di sassofono	3o
 Il suo nome è Donna Rosa	3fĊ
 Il supermercato	3Scr
@@ -1481,6 +1548,7 @@ Il Telegrafo	3J
 Il tempio e la giudea	3o
 Il templario	3o
 Il Tempo	3J
+Il tempo cura	3Ɓ
 Il tenente dei carabinieri	3fĀĊ
 Il tenore sconfitto	3o
 Il terrorista	3f
@@ -1531,9 +1599,11 @@ Il trionfo di Davide	3o
 Il trono e la seggiola	3f
 Il tuffo	3fā
 Il tunnel della libertà	3Sr
+Il tuo nome	3Ɓ
 Il turno	3fĀĊ
 Il tutore burlato	3o
 I, Lucifer	3l
+I Luh Ya Papi	3žƁ
 Ilulu	3e
 Iluminados	3f
 Iluminismo alemão|Answering the Question: What Is Enlightenment?	2l
@@ -1550,8 +1620,10 @@ A ilustre casa de Ramires	3l
 O Ilustre Gaudissart|L'illustre Gaudissart	3l
 Ilustrowana Republika	3J
 Ilustrowany Kurier Codzienny	3J
+I Luv It	3ƀ
 I Luv My India	3Sr
 I Luv NY	3Sr
+Ilva	3Ɓ
 Il Valdarno da Firenze al mare	3l
 Il va pleuvoir sur Conakry	3fă
 Il vecchio avaro	3o
@@ -1589,12 +1661,13 @@ Il volto di un'altra	3ĄĊ
 Il vortice	3o
 Il vostro super agente Flit	3f
 Il voto	3fĊ
+ILY	3ž
 Ilya	3e
-Ilya and The Robber	3fgj
+Ilya and The Robber	3fgjƈƊ
 Ilyad	3gj
 Il y a longtemps que je t'aime	3fĂ
 Ilya Muromets	2f
-Ilya Muromets and Highwayman Nightingale	3f
+Ilya Muromets and Highwayman Nightingale	3fƈ
 Ilyana	3v
 Ilya Rozanov	3p
 Ilyás	3l

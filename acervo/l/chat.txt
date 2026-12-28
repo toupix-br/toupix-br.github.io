@@ -960,8 +960,8 @@ Château de la Servairie	3k
 Château de la Sône	3k
 Château de la Souche	3k
 Château de Lasserre	3Bk
-Château de Lastours	3Bk
 Castelo de Lastours|Château de Lastours|Lastours	3Bk
+Château de Lastours	3Bk
 Château de La Taillée	3k
 Château de la Touanne	3k
 Château de Latoue	3Bk
@@ -2279,11 +2279,11 @@ Chateraise	3M
 Chater House	3ABT
 Chatfield Island|Chatfield	3i
 Chatfield	3cnƇƣ
+USS Chatham|Chatham	3N
 Ilha Chatham|Chatham Island|Chatham	2i
 HMS Chatham|Chatham	2N
 Chatham Island|Chatham	2i
 Chatham University|Chatham	3U
-USS Chatham|Chatham	3N
 Chatham	2cenƇƛƠƨƫƴ
 Chatham Historic Dockyard	3u
 Chatham Marconi Maritime Center	3u
@@ -2327,8 +2327,8 @@ Rio Chattahoochee|Chattahoochee River|Chattahoochee	2r
 Chattahoochee	3cnƇƖ
 Chattahoochee Hills	3cnƇƗ
 Chattahoochee Nature Center	3u
-Chattanooga FC|Chattanooga	3t
 USS Chattanooga|Chattanooga	2N
+Chattanooga FC|Chattanooga	3t
 Chattanooga	3Ƈ
 Chattanooga Red Wolves Soccer Club|Chattanooga Red Wolves SC	3t
 Chattanooga Valley	3cnƇƗ

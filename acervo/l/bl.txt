@@ -14,22 +14,22 @@ Blacé	3ceĮű
 Blachina Bridge|Blachina	3o
 Mount Blachnitzky|Blachnitzky	3m
 Blachownia	3ceŬ
+USS Black|Black	3N
+Black Museum|The Crime Museum|Black|The Crime	3Bu
+Lago Crno|Black Lake|Crno|Black	2L
+Ilha Black|Black Island|Black	3i
 Rio Negro|Negro|Black River|Black	1crs
 Lago Karakul|Karakul|Black Lake|Black	2L
 Black River|Black	1cnrƇƫ
 Igreja Negra|Black Church|Negra|Black	2Bg
-Lago Crno|Black Lake|Crno|Black	2L
 Black Desert|Black	3d
 Black Mountain|Black	1cmnƇƦ
 Black Lake|Black	2L
 Black Peak|Black	2m
-Ilha Black|Black Island|Black	3i
-Black Museum|The Crime Museum|Black|The Crime	3Bu
 Mount Black|Black	3m
 Black Island|Black	2i
 monte Black|Mount Back|Black|Back	3m
 Black Volcano|Black	3m
-USS Black|Black	3N
 Castelo Black|Black Castle of Moulin|Black	3Bk
 Black Bridge|Black	3o
 Black Abbey	3Bg
@@ -57,11 +57,11 @@ Black Boys Bridge|Black Boys	3o
 Blackbraes National Park|Blackbraes	3BP
 Blackbrook Reservoir	3L
 Blackbuck National Park|Blackbuck	2BP
+Gardline Locater|HMS Blackburn|Blackburn	3N
 Monte Blackburn|Mount Blackburn|Blackburn	2mv
 Blackburn Cathedral|Blackburn	3Bg
 Mount Blackburn|Blackburn	3m
 Blackburn River|Blackburn	3r
-Gardline Locater|HMS Blackburn|Blackburn	3N
 Blackburn	2ce
 Blackburn Museum and Art Gallery	3Bu
 Blackburn Nunatak	3m
@@ -141,10 +141,10 @@ Black Gap Bridge|Black Gap	3o
 Blackhall Manor	3Bk
 Blackhall Railway Viaduct	3Bo
 USCGC Blackhaw|Blackhaw	3N
+USS Black Hawk|Black Hawk	3N
 Black Hawk Bridge|Black Hawk	3Bo
 Blackhawk Museum|Blackhawk	3Bu
 Blackhawk	2McnƇƓ
-USS Black Hawk|Black Hawk	3N
 Black Hawk Museum and Lodge	3u
 Black Hawk State Historic Site	3Bu
 Montanha Blackhead|Blackhead	3m
@@ -242,7 +242,7 @@ Blacksmith Museum in Kropa	3Bu
 Blacks Point Museum|Blacks Point	3u
 Blackstairs Mountain|Blackstairs	3m
 Football Club Black Stars Basel|Black Stars Basel	3Ot
-Black Stockings FC|Black Stockings	3t
+Black Stockings FC|Black Stockings	3tǁ
 Blackstone River|Blackstone	3r
 Blackstone Lake|Blackstone	3L
 The Blackstone	3ABT
@@ -344,7 +344,7 @@ Fortaleza de Blagaj|Blagaj Fortress	3Bk
 Blagdon	3ceİ
 Rio Blăgești|Blăgești River|Blăgești	3r
 Blăgeşti	3ceŰ
-Blagnac FC|Blagnac	3Ot
+Blagnac FC|Blagnac	3Otǀ
 Blagnac	3ceĮ
 Blagny	3ceĮ
 Blagodarnyy	3ceŲ
@@ -386,11 +386,11 @@ Blainville	3cn
 Blainville-Crevon	3ceĮ
 Blainville-sur-Mer	3ceĮ
 Blainville-sur-Orne	3ceĮ
+USS Blair|Blair	3N
 Castelo Blair|Blair Castle|Blair	2Bk
 Blair Peak|Blair	3m
 Mount Blair|Blair	3m
 Blair Mountain|Blair	3m
-USS Blair|Blair	3N
 Blair Bridge|Blair	3Bo
 Blair	3cnƇƧƶ
 Blair Athol	3cċ
@@ -429,8 +429,8 @@ Blake Fell	3m
 USS Blakeley|Blakeley	3N
 Blakeley Island|Blakeley	3i
 Blakeley Raise	3m
-Blakely Island|Blakely	3i
 USS Blakely|Blakely	3N
+Blakely Island|Blakely	3i
 Blakely	3cnƇƗƯ
 Capela Blakeney|Blakeney Chapel	3Bg
 Blake Nunataks	3m
@@ -454,10 +454,10 @@ Blamont	3ceĮ
 Rio Blana|Blana River|Blana	3r
 Blånabbane Nunataks	3m
 Lac Blanc|Blanc	2L
+Spanish frigate Reina Blanca|Blanca	3N
 Pico Blanca|Blanca Peak|Blanca	2m
 Blanca Lake|Blanca	3L
 Isla Blanca|Blanca	3i
-Spanish frigate Reina Blanca|Blanca	3N
 Blanca	3ceī
 Blanca Espuma	3cnŜ
 Blancafort	3ceīĮ
@@ -483,7 +483,7 @@ Blanche Rock	3i
 Blanchester	3cnƇƬ
 Blanchet Island|Blanchet	3i
 Blancmange Hill	3m
-Blanc-Mesnil Sport Football	3Ot
+Blanc-Mesnil Sport Football	3Otǀ
 Blanco River|Blanco	3r
 Lago Blanco|Blanco	3L
 Blanco	3LcnƇƲ
@@ -635,18 +635,18 @@ Blaustein Building	3ABT
 Blauvelt	3cnƇƫ
 Blauwbrug	2Bo
 Blauwehoofdbrug	3o
-Blau-Weiß Brühl	3Ot
-Blau-Weiß Hohen Neuendorf	3Ot
+Blau-Weiß Brühl	3Otǀ
+Blau-Weiß Hohen Neuendorf	3Otǀ
 FC Blau-Weiß Linz|Blau-Weiß Linz	2O
-Blau-Weiß Lohne	3Ot
-Blau-Weiss Wiehre Freiburg	3Ot
+Blau-Weiß Lohne	3Otǀ
+Blau-Weiss Wiehre Freiburg	3Otǀ
 Blauwe Klap	3o
 Blauwe Toren	3BTk
 Blauwezandbrug	3o
 Blauw Geel '38	3t
 Blauwnet	3M
-Blauw-Wit Amsterdam	2Ot
-Blauw-Wit Beursbengels	3Ot
+Blauw-Wit Amsterdam	2Otǁ
+Blauw-Wit Beursbengels	3Otǁ
 Blauzac	3ceĮ
 Blava	3r
 Rio Blavet|Blavet	2r
@@ -818,7 +818,7 @@ Blia	3N
 Mount Blick|Blick	3m
 Blickling Hall	3Bu
 Blicks River|Blicks	3r
-FC Blida|Blida	3Ot
+FC Blida|Blida	3Otǀ
 Blida 2 University|Blida 2	3U
 Rio Blidăreasa|Blidăreasa River|Blidăreasa	3r
 Blidegg Castle|Blidegg	3Bk
@@ -867,8 +867,8 @@ Blinov Island|Blinov	3i
 Blinsung	3acŪ
 Blinzhul	3r
 Blisadona	3m
-Bliss Island|Bliss	3i
 Bliss|IMO 1011513	3N
+Bliss Island|Bliss	3i
 Bliss Corner	3cnƇƠ
 Blissfield	3cnƇƢ
 Bliss Institute	3Bu
@@ -944,7 +944,7 @@ Bloemfontein	2N
 MV Bloemfontein Castle|MV Bloemfontein|Bloemfontein Castle	3N
 Bloemfontein Celtic Football Club|Bloemfontein Celtic F.C.|Bloemfontein Celtic	2t
 Bloemhof	3cfƍ
-Blois Foot 41|Blois Football 41	3Ot
+Blois Foot 41|Blois Football 41	3Otǀ
 Blois Saint-Martin Church|Blois Saint-Martin	3g
 Blois-Vienne Church|Blois-Vienne	3Bg
 Rio Bloju|Bloju River|Bloju	3r
@@ -1024,11 +1024,11 @@ Błotnica	3r
 Błotnica Strzelecka Palace|Błotnica Strzelecka	3Bk
 Blotzheim	3ceĮ
 Lac Blouin|Blouin	3L
-Bloukrans Bridge|Bloukrans	3Bo
 Rio Bloukrans|Bloukrans River|Bloukrans	3r
+Bloukrans Bridge|Bloukrans	3Bo
 Bloukrans River|Bloukrans	3r
-Blount Island|Blount	3i
 USS Blount|Blount	3N
+Blount Island|Blount	3i
 Blountstown	3cnƇƖ
 Blountsville	3cnƇƐ
 Blountville	3cnƇƱ
@@ -1064,9 +1064,9 @@ Bludov	3ceģ
 Bludovský Hrad	3Bk
 Bludwine	3M
 Bludynia	3r
+USS Blue|Blue	3N
 Blue Lake|Blue	1LcnƇƓ
 Blue Bridge|Blue	2Bo
-USS Blue|Blue	3N
 Blue River|Blue	2r
 Blue Mountain|Blue	2m
 Mount Blue|Blue	3m
@@ -1235,11 +1235,12 @@ Blumberg	3ceĤ
 Blumberger Mühle	3u
 Blümcke Knoll	3m
 Blumenauer Bridge|Blumenauer	3o
+Blumenau Esporte Clube	3ǃ
 Blumenstein Castle|Blumenstein	3Bk
 Blumenstein Museum|Blumenstein	3u
 Blumenstein	3ceĚ
 Blumenthal Church|Blumenthal	3g
-Blumenthaler SV	3Ot
+Blumenthaler SV	3Otǀ
 Blumenthal Observation Tower	3BT
 Blumine Island / Ōruawairua	3i
 Blundell Peak|Blundell	3m

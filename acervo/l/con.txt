@@ -11,8 +11,8 @@ Conanicut Island|Conanicut	3i
 Conant Creek Pegram Truss Railroad Bridge|Conant Creek Pegram Truss Railroad	3Bo
 Conard Peak|Conard	3m
 Conaree FC|Conaree	3t
-Conasauga River|Conasauga	3r
 USS Conasauga|Conasauga	3N
+Conasauga River|Conasauga	3r
 Conashaugh Lakes	3cnƇƯ
 Conatira	3m
 Conavalla	3m
@@ -50,8 +50,8 @@ Rio Conceição|Conceição River	2R
 Conceição River	3R
 Igreja da Conceição Velha|Church of Nossa Senhora da Conceição Velha|Conceição Velha	3Bg
 Concentración 5 de Febrero	3cnŜ
-Universidade de Concepción|University of Concepción|Concepción	1U
 Catedral de Concepción|Cathedral of the Most Holy Conception|Concepción	2Bg
+Universidade de Concepción|University of Concepción|Concepción	1U
 Concepción	1NamnvĉēğĠĶŜũ
 Concepción Lake|Concepción	3L
 Concepción Bank	3m
@@ -112,25 +112,26 @@ Conchucos	3csũ
 Concieria Nishi-Shinjuku Tower's West	3AT
 Con Co	3ceił
 Concón National	3tĀ
+USS Concord|Concord	3N
 Concord River|Concord	3r
 Concord Peak|Concord	3m
 HMS Concord|Concord	3N
-USS Concord|Concord	3N
 Concord	1NĖƇƐƢƫƴƶ
 Concord Museum|Concord	3Bu
 Concord Falls|Concord	3BC
 Concord University|Concord	3U
 MS Concorde II|Concorde II	3N
 Universidade Concórdia|Concordia University|Concórdia	2U
+Concórdia Atlético Clube	3ǃ
 FC Concordia Audentes Tallinn|Concordia Audentes Tallinn	3Ot
 FC Concordia Basel|Concordia Basel	2Ot
 Concordia Bridge	3Bo
-Concordia Britz	3Ot
+Concordia Britz	3Otǀ
 Concordia College Fort Wayne	3U
 Concordia College New York	3U
 Concórdia Corporate	3AT
 Concórdia Futebol Clube	3bt
-SC Concordia Hamburg|SC Concordia von 1907|Concordia Hamburg|Concordia von 1907	3Ot
+SC Concordia Hamburg|SC Concordia von 1907|Concordia Hamburg|Concordia von 1907	3Otǀ
 Concordia Knurów	3Ot
 Concordia Piotrków Trybunalski	3Ot
 Concordia Sagittaria	3ceł
@@ -147,7 +148,7 @@ Concordia University Portland	3U
 Concordia University St. Paul	3U
 Concordia University Texas	3U
 Concordia University Wisconsin	3U
-FC Concordia Wilhelmsruh|Concordia Wilhelmsruh	3Ot
+FC Concordia Wilhelmsruh|Concordia Wilhelmsruh	3Otǀ
 Concordienbrücke	3o
 Concordiese national archeological museum|Concordiese national archeological	3u
 Concord Oval	3E
@@ -192,7 +193,7 @@ Palácio da Independência|Palácio dos Condes de Almada|Condes de Almada	3Bk
 Condes de Argillo Palace|Condes de Argillo	3Bk
 Palácio dos Condes de Castro Guimarães|Condes de Castro Guimarães Palace|Condes de Castro Guimarães	3Bk
 Palácio dos Condes de Farrobo|Palace of the Counts of Farrobo|Condes de Farrobo	3Bk
-Condé sports	3Ot
+Condé sports	3Otǀ
 Condé-sur-Huisne	3ceĮ
 Condé-sur-l'Escaut	3ceĮ
 Condé-sur-Noireau	3ceĮ
@@ -214,7 +215,7 @@ Condon	3cnƇƮƱ
 Condorcacha	3m
 Condorcet	3N
 Condorelli	3M
-SC Condor Hamburg|Condor Hamburg	3Ot
+SC Condor Hamburg|Condor Hamburg	3Otǀ
 Condorhuachana	3m
 Condor Huayin	3m
 Condori	3m
@@ -251,8 +252,8 @@ Conejos Peak|Conejos	3m
 Conejos River|Conejos	3r
 Conejos	3cnŜƇƔ
 Conel	3acŪ
-Conemaugh River|Conemaugh	3r
 USS Conemaugh|Conemaugh	3N
+Conemaugh River|Conemaugh	3r
 Conemaugh	3cnƇƯ
 Cone Mountain	3m
 Cone Nunatak	3m
@@ -260,8 +261,8 @@ Monte Conero|Conero	3m
 Cone Rock	3i
 Conerow	3k
 Conesa	3ceī
-Conestoga River|Conestoga	3r
 USS Conestoga|Conestoga	3N
+Conestoga River|Conestoga	3r
 Conestoga	3NcnƇƯ
 Conestogo River|Conestogo	3r
 Conestogo Lake|Conestogo	3L
@@ -283,7 +284,7 @@ Confederation	3N
 Confederation Building	3ABT
 Confederation Centre Art Gallery	3u
 Confey	3ceĽ
-Confiança Esporte Clube	3bt
+Confiança Esporte Clube	3btǂ
 Confiance	3N
 HMS Confiance|Confiance	3N
 USCGC Confidence|Confidence	3N
@@ -372,8 +373,8 @@ Conical Rock	3i
 Conic Hill	3m
 Cónico	3m
 Conie	3r
-Coni'Fer	3Bu
 USCGC Conifer|Conifer	3N
+Coni'Fer	3Bu
 Conigliera	3i
 Conil CF	3Otă
 Conil de la Frontera	3ceī
@@ -418,10 +419,10 @@ Connaux	3ceĮ
 Conneaut	3cnƇƬ
 Conneaut Creek	3r
 Conneaut Lakeshore	3cnƇƯ
-Rio Connecticut|Connecticut River|Connecticut	2r
-Universidade de Connecticut|University of Connecticut|Connecticut	2U
 USS Connecticut|Connecticut	2N
+Universidade de Connecticut|University of Connecticut|Connecticut	2U
 AC Connecticut|Connecticut	3t
+Rio Connecticut|Connecticut River|Connecticut	2r
 Connecticut Bicentennials	3t
 Connecticut Eastern Railroad Museum|Connecticut Eastern Railroad	3u
 Connecticut Financial Center	3ABT
@@ -446,8 +447,8 @@ MV Connemara|Connemara	3N
 SS Connemara|Connemara	3N
 Connemara Heritage and History Centre	3u
 Connemara Railway	3u
-Monte Conner|Mount Conner|Conner	3m
 USS Conner|Conner	3N
+Monte Conner|Mount Conner|Conner	3m
 Conner	3acŪ
 Conner Prairie	3Bu
 Connerré	3ceĮ
@@ -668,8 +669,8 @@ Continente Modelo	3M
 Contini Bonacossi collection	3Bu
 Continium	3Bu
 Contla	3cnŜ
-Contoocook River|Contoocook	3r
 USS Contoocook|Contoocook	3N
+Contoocook River|Contoocook	3r
 Contoocook	3cnƇ
 Contoocook Railroad Bridge|Contoocook Railroad	3Bo
 Ponte dos Contos|Contos	3o
@@ -789,12 +790,12 @@ Conversion of Saint Paul parish church|Conversion of Saint Paul parish	3g
 Convict Lake|Convict	3L
 HMS Convolvulus|Convolvulus	3N
 Convoy	3cenĽƇƬ
+USS Conway|Conway	3N
+Mount Conway|Conway	3m
 Conway River|Conway	3r
 Conway National Park|Conway	3BP
-USS Conway|Conway	3N
 Conway Island|Conway	3i
 Conway Peak|Conway	3m
-Mount Conway|Conway	3m
 HMS Conway|Conway	3N
 Conway Bridge|Conway	3o
 Conway	2cnƇƖƠƯ

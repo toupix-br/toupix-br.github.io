@@ -11,20 +11,20 @@ Carlo Pallavicino	3hm
 Carlo Palucci	3p
 Carlo Panati	3s
 Carlo Panella	3W
-Carlo Paoletti	3EF
+Carlo Paoletti	3EFǝǤ
 Carlo Paolo Agazzi	3p
 Carlo Papetti	3cy
 Carlo Parisi	3EVW
 Carlo Parisini	3m
 Carlo Parlati	3s
 Carlo Parmeggiani	3ps
-Carlo Parola	2CEF
+Carlo Parola|don panini	2CEFǝǤǭ
 Carlo Parri	3Wp
 Carlo Pasquali|Carlo Pascale	3ě
 Carlo Pascale D'Illonza	3p
 Carlo Pascarella	3mĨ
 Carlo Pasceri	3m
-Carlo Pascucci	3CEF
+Carlo Pascucci	3CEFǤ
 Carlo Pasquini	3W
 Carlo Passerini	3cy
 Carlo Passigli	3p
@@ -35,14 +35,14 @@ Carlo Pastrana	3E
 Carlo Patrignani	3p
 Carlo Pavese	3m
 Carlo Pavesi	2E
-Carlo Payer	3EF
+Carlo Payer	3EFǒǗǤ
 Carlo Pedenovi	3ps
 Carlo Pedersoli Jr.	3EM
 Carlo Pedini	3m
 Carlo Pedrazzini	3EP
 Carlo Pedretti	3ě
 Carlo Pedrotti	32hm
-Carlo Pelagatti	3EF
+Carlo Pelagatti	3EFǤ
 Carlo Pelanda	3fě
 Carlo Pellegrini	2p
 Carlo Peller	3p
@@ -51,7 +51,7 @@ Carlo Penna	3p
 Carlo Pennacchietti	3p
 Carlo Pennisi	3mu
 Carlos Penuti|Carlo Penuti	3p
-Carlo Pepoli	3W
+Carlo Pepoli	3Wǵ
 Carlo Perasso	3W
 Carlo Peretti	3E
 Carlo Perindani	3p
@@ -61,7 +61,7 @@ Carlo Perlasca	3r
 Carlo Perogalli	3r
 Carlo Peroni	3hm
 Carlo Perrier	3c
-Carlo Perrone	3CEF
+Carlo Perrone	3CEFǝǤ
 Carlo Perugini	3EPr
 Carlo Pes	3muĀ
 Carlo Pesarini	3cy
@@ -70,7 +70,7 @@ Carl O. Petersen	3Q
 Carlo Petitti di Roreto	3ĝ
 Carlo Petra di Caccuri	3ĝ
 Carlo Petrangeli	3a
-Carlo Petrini	2CEFWcyě
+Carlo Petrini	2CEFWcyěǑǝǤ
 Carlo Petrocchi	3cy
 Carlo Philips	3W
 Carlo Piacenza	3p
@@ -78,11 +78,11 @@ Carlo Piaggia	3Q
 Carlo Piaggio	3r
 Carlo Pianta	3u
 Carlo Piantoni	3W
-Carlo Pianzola	3EF
-Carlo Piazza	3EF
-Carlo Piccardi	3EFW
+Carlo Pianzola	3EFǤ
+Carlo Piazza	3EFǤ
+Carlo Piccardi	3EFWǑǤ
 Carlo Piccio	3EN
-Carlo Piccioni	3EF
+Carlo Piccioni	3EFǤ
 Carlo Piccoli	3EN
 Carlo Pierangeli	3am
 Carlo Pierotti	3W
@@ -95,15 +95,15 @@ Carlo Pignatelli	3e
 Carlo Pignatiello	3EF
 Carlo Pileri	3W
 Carlo Pinelli	3m
-Carlo Pinsoglio	2EFg
+Carlo Pinsoglio	2EFgǒǤ
 Carlo Pinzani	3E
 Carlo Pirola	3hm
 Carlo Pisacane	3aě
-Carlo Pischianz	3EF
-Carlo Pistarino	3a
+Carlo Pischianz	3EFǤ
+Carlo Pistarino	3aǳ
 Carlo Piterà	3p
 Carlo Piticco	3E
-Carlo Pittaluga	3EF
+Carlo Pittaluga	3EFǤ
 Carlo Pittara	3p
 Carlo Pittore	3p
 Carlo Pizzi	3ps
@@ -111,7 +111,7 @@ Carlo Pizzichini	3ps
 Carlo Placci	3W
 Carlo Podestà	3m
 Carlo Podrecca	3Wě
-Carlo Poerio	3W
+Carlo Poerio	3Wǵ
 Carlo Polidori	3cy
 Carlo Polli	3EF
 Carlo Pollonera	3p
@@ -119,11 +119,11 @@ Carlo Poma	3Ĕ
 Carlo Pontani	3r
 Carlo Ponte	3E
 Carlo Ponti	2adhm
-Carlo Pontiggia	3EF
+Carlo Pontiggia	3EFǤ
 Carlo Porlezza	3EF
 Carlo Porro	3ĝ
-Carlo Porta	2W
-Carlo Portelli	3p
+Carlo Porta	2Wǵ
+Carlo Portelli	3pǼ
 Carlo Porto	3ı
 Carlo Porzio	3EĬ
 Carl Oppenheimer	3cyĔ
@@ -138,5 +138,5 @@ Carlo Prinoth	3E
 Carlo Promis	3crě
 Carlo Prosperi	3m
 Carlo Pucci	3ct
-Carlo Pulvirenti	3EF
+Carlo Pulvirenti	3EFǤ
 Carlo Pusterla	3EPĬ

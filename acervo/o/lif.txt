@@ -1,8 +1,8 @@
 Li fatti de Spagna	3l
-Life	1MSelrāăĄĊċđĒĕ
-Ren sheng|Life	3fĀā
 Hayat|Life	2JfĄ
-The Life	1SfruăĄ
+Life	1MSelrāăĄĊċđĒĕůŽƃ
+Ren sheng|Life	3fĀā
+The Life	1SfruăĄƁ
 Life 101	3fā
 Life, Above All	3fĄ
 Ha'khayyim Al Pi Agfa|Life According to Agfa	3fā
@@ -39,6 +39,7 @@ Life and Death of a Spanish Town	3l
 The Life and Death of Colonel Blimp	2fČ
 Life and Death of Harriett Frean	3l
 The Life and Death of Jack Straw	3l
+Life and Death of Kenneth Glöckler	3Ɓ
 The Life and Death of Mr Badman	3l
 The Life and Death of Peter Sellers	2f
 The Life and Death of Philip Knight	3ā
@@ -71,7 +72,7 @@ Life and Passion of Christ	3f
 Life and Passion of the Christ	2f
 Life and Philosophy of Swami Vivekananda	3l
 Life... and Stuff	3Scr
-The Life and Suffering of Sir Brante	3gjĠ
+The Life and Suffering of Sir Brante	3gjĠƊ
 Life and the Land	3Sr
 Life and Times	3Sr
 The Life and Times of Allen Ginsberg	3ā
@@ -96,8 +97,8 @@ The Life and Works of Christopher Dock	3l
 The Life and Works of Richard Wagner	3f
 The Life and Works of Verdi	3f
 Life, Animated	3fĄ
-The Life Apart	3fď
 A Life Apart	3fā
+The Life Apart	3fď
 The Life Aquatic with Steve Zissou	2ăĊ
 Life Art	3Sr
 Life as a BlackMan	3jk
@@ -121,8 +122,8 @@ The Life Before Her Eyes	2făđ
 Life Before Man	3l
 The Life Before This	3fā
 The Life Before Us	2l
-Life Begins	3Sfr
 A Life Begins	3fĄ
+Life Begins	3Sfr
 Life Begins Anew	3f
 Life Begins at 17	3f
 Life Begins at 8:40	3u
@@ -130,7 +131,7 @@ Life Begins at Eight	3f
 Life Begins at Eight-Thirty	3f
 Life Begins at Forty	2Scfr
 Life Begins at Seventeen	3f
-Life Begins for Andy Hardy	3fĎ
+Life Begins for Andy Hardy	3fĎƇ
 Life Begins for Andy Panda	3f
 Life Begins in College	3fĊ
 Life Begins Today	2fĄĊ
@@ -144,7 +145,7 @@ Life Beyond Me	3fĄĊ
 Life Bites	3Sr
 Life Bites – Pillole di vita	3Scr
 Life Blood	3ftă
-Lifeboat	2ĄČď
+Lifeboat	2ĄČďƅƇ
 The Lifeboat	3Sr
 The Lifeboat is Taken through the Dunes	3q
 Lifeboat Luke	3Sd
@@ -177,7 +178,7 @@ Life Does Not Forgive	3f
 Life Doesn't Scare Me	3fāĊ
 Vizinho Amoroso|Life/Drawing	3făĎ
 Life During Wartime	2flăĚ
-Life Eater	3gj
+Life Eater	3gjƊ
 The Life Entity	3ĥ
 Life Eternal	3fĄĊď
 Life Express	2făĄċ
@@ -189,12 +190,13 @@ A Life for a Kiss	3f
 Zhizn za zhizn|A Life for a Life	2f
 A Life for a Life	3f
 Life for Beginners	3f
-Lifeforce	2SfgjrstĀďđġ
 A Life Force	3l
-Lifeforce Tenka	3gjĜğ
+Lifeforce	2SfgjrstĀďđġƉ
+Lifeforce Tenka	3gjĜğƊ
 A Life for Do	3f
 Life Form	2flsā
 Life for Real	3fĊ
+Life for Rent	3Ž
 Life for Ruth	3f
 Life for Sale	2flăĊ
 A Life for the Taking	3fā
@@ -202,12 +204,13 @@ A Life for the Tsar	3o
 Life Gamble	3fĂ
 Life, Games and Death of Lul Mazreku	3l
 As Life Goes By	3fă
-Life Goes On	2SfrăĄĊ
+Life Goes On	2SfrăĄĊƁ
 Das Leben geht weiter|Life Goes On	3fă
 Life Goes On 2018	3Ą
-Life Goes On: Done to Death	3gjĜ
+Life Goes On: Done to Death	3gjĜƉƊƌ
 Life Goes This Way	3f
 Life Goes to the Movies	3Ă
+Life Got Cold	3Ž
 The Lifeguard	2fĄ
 Lifeguard	3fĂ
 Lifeguard! Southern California	3SrĔ
@@ -226,11 +229,11 @@ A Vida em um Dia|Life in a Day	2fĄ
 Life in a Day	3fā
 Life in a Day 2020	3f
 Life In Additional Time	3Sr
-Life in Adventure	3gjąĠ
+Life in Adventure	3gjąĠƌ
 Vonarstræti|Life in a Fishbowl	3fĄ
 Life in a... Metro	3fă
 Life in a Year	3f
-Life in Bunker	3gj
+Life in Bunker	3gjƊ
 Life in Cold Blood	3Sr
 Life in Color	3Ą
 Life in Colour with David Attenborough	3Sr
@@ -253,6 +256,7 @@ Life Inside Out	3fĄ
 Life in Squares	3Sr
 Life In Stills	3fĄ
 A Life in Suitcases	3fă
+Life in Technicolor II	2ŨŽ
 A Life Interrupted	3f
 Life in the Abyss	3fă
 Life in the Air	3Sr
@@ -261,7 +265,8 @@ Life in the Citadel|Elu tsitadellis	3fČ
 Life in the Country	3f
 A Life in the Death of Joe Meek	3fă
 Life in the Doghouse	3fĄ
-Life in the Dorms	3gj
+Life in the Dorms	3gjƊƌ
+Life in the Fast Lane	3Ż
 Life in the Finnish Woods	3f
 Life in the Freezer	3Sr
 Life in the Raw	3fč
@@ -277,24 +282,27 @@ A Vida é um Circo, Charlie Brown|Life Is a Circus, Charlie Brown	3f
 Life Is a Dog	3fĊ
 A Vida É Sonho|Life is a Dream	1l
 Life Is a Dream|Das Leben ein Traum	2foĀ
+Life Is a Flower	3ż
 Life Is a Game	3fĊ
+Life Is a Highway	3żƃ
 Life is All You Get	3fāĊ
 Life Is a Long Quiet River	2SfrĀĊ
 Life Is a Miracle	2făĊČ
 Life is an Art	3Ąđ
+Life Is a Rollercoaster	3Ž
 Life is a Tough Period	3Sr
 Life Is a Trumpet	3fĄĊ
-A Vida É Bela|Life Is Beautiful	1ĀĊ
+A Vida É Bela|Life Is Beautiful	1ĀĊſ
 La vita è bella|Life Is Beautiful	3fĀĂ
 Life Is Beautiful	1SlrĀăĄĊĕ
 Life Is But a Dream	3f
 Life is but an empty dream	2fĂĄČ
-Life Is Cool	3f
+Life Is Cool	3fƈ
 Life Is Dead	3Ą
 Život je jinde|Life Is Elsewhere	2l
-Life is Feudal: Forest Village	3gj
-Life Is Feudal: MMO	3gjĠ
-Life is Feudal: Your Own	3gj
+Life is Feudal: Forest Village	3gjƊ
+Life Is Feudal: MMO	3gjĠƊƌ
+Life is Feudal: Your Own	3gjƊ
 Life is Fruity	3fĄ
 Life Is Full of Fun	3fă
 Life Is Hot in Cracktown	3fă
@@ -307,16 +315,16 @@ Life Isn't All Ha Ha Hee Hee	3Sr
 Life Isn't a Multiple Choice Test	3fā
 Life is on the lonely road	3Ă
 Life Is Ours	3f
-Life is Real	3ģ
+Life is Real	3ģƃ
 Life Is Real Only Then, When 'I Am'	3l
 Life Is Ruff	3f
 Life is Sacred	3fĄ
-Life Is Strange	2SfrĄąĜ
-Life Is Strange 2	2Ĝ
-Life Is Strange: Before the Storm	2ąĜ
-Life Is Strange: Double Exposure	3gjĜ
-Life Is Strange: Reunion	3gjĜ
-Life Is Strange: True Colors	2gjĜ
+Life Is Strange	2SfrĄąĜƊ
+Life Is Strange 2	2ĜƊƌ
+Life Is Strange: Before the Storm	2ąĜƊƌ
+Life Is Strange: Double Exposure	3gjĜƊ
+Life Is Strange: Reunion	3gjĜƊ
+Life Is Strange: True Colors	2gjĜƉƊƌ
 Life Is Sweet	2fāĊ
 Life Is Toff	3SrĔ
 Life Is Tough	3fĂĊ
@@ -333,20 +341,22 @@ Life Just Is	3fĄ
 Life Kills Me|La vida me mata	2fă
 Life Ki Toh Lag Gayi	3fĄ
 Life Laundry	3Sr
+Life Less Frightening	3Ž
 A Life Less Guarded	3ă
 Life Lessons	3Ċ
 Life Lessons with Uramichi Oniisan	3M
 A Life Less Ordinary	2fāĎ
-Lifeless Planet	3gjĜ
+Lifeless Planet	3gjĜƉƊƌ
 Life Like	3fĄđ
 A Life Like a Swamp	3Ă
-The Life Line	3fq
-Life-Line	1SfgjlprvāąđĚĜ
 A Life Line	3Ą
+The Life Line	3fqƇ
+Life-Line	1SfgjlprvāąđĚĜƊƌ
 The Life List	2fĊď
 A Life Lived	3fĄ
 Lifelong	3fĄ
 A Lifelong Journey	3Sr
+Life Looks Better in Spring	3ž
 The Life Lottery	3Ě
 Life, Love & Celluloid	3ā
 Life Love Death	3fĂ
@@ -394,7 +404,7 @@ The Life of Birds	3Sr
 Life of Black Tiger	3gjąĜ
 Life of Brutus	3l
 The Life of Buddha	3fă
-The Life of Budori Gusuko	3Sadf
+The Life of Budori Gusuko	3Sadfƈ
 The Life of Buffalo Bill	3f
 Life of Camillus	3l
 Life of Cato the Elder	3l
@@ -412,18 +422,19 @@ Life of Demetrius	3l
 Life of Demosthenes	3l
 Life of Dion	3l
 The Life of Edward II of England	3l
+The Life of Emile Zola	1Ƈ
 Life of Fabius Maximus	3l
 Life off grid	3Ą
 La vida de los peces|The Life of Fish	3fĄ
 Life of Galba	3l
 A Vida de Galileu|Life of Galileo	2l
-The Life of General Villa	3fċ
+The Life of General Villa	3fċƇ
 The Life of Genius Professor Yanagizawa	3M
 A Life of Grime	3SrĔ
 The Life of Guskō Budori	3lę
 The Life of Harry Dare	3ā
 The Life of Henry Brulard	3l
-A Life of Her Own	3f
+A Life of Her Own	3fƇ
 Life of Homer|Vita Homeri Herodotea	3l
 A Life of Hope	3Sr
 The Life of Hunger	3l
@@ -431,6 +442,7 @@ The Life of Ian Fleming	3l
 The Life of Insects	3l
 The Life of Jean-Marie	3Ą
 Life of Jesus	3l
+A Life of Jesus	3ƅ
 The Life of Jesus Christ	3fĀ
 The Life of Jesus Critically Examined	3l
 The Life of Jimmy Dolan	3f
@@ -459,13 +471,13 @@ Life of Mark Antony	3l
 The Life of Mesrop Mashtots	3l
 Life of Michelangelo	3Sr
 Life of monsieur de Molière	3l
-The Life of Moses	3f
+The Life of Moses	3fƇ
 The Life of Mr. Chabuduo	3l
 The Life of Muhammad	3Sr
 The Life of My Sister	3l
 The Life of Nancy	3l
-The Life of Napoleon	3f
 A Life of Napoleon	3l
+The Life of Napoleon	3f
 The Life of Na Woon-gyu	3f
 Life of Numa Pompilius	3l
 The Life of Oharu	2fď
@@ -517,7 +529,7 @@ The Life of the Jews in Palestine	3f
 The Life of the Lord Jesus Christ	3l
 The Life of the Mind in America	3l
 Life of Themistocles	3l
-Life of the Party	2fuĄĊ
+Life of the Party	2fuĄĊžƁ
 The Life of the Party	2fĊ
 O Rei da Festa|Life of the Party	3f
 Life of Theseus	3l
@@ -566,11 +578,14 @@ Life Risking Romance	3fĄĊ
 The Life Romance of Lloyd George	3l
 Life Saaraba Illegal	3Ą
 Life's a Beach	3ĄĊ
+Life's About to Get Good	3ž
 Life's a Breeze	3fĄĊ
 Life’s a Glitch	3Srē
+Life's a Long Song	3ƃ
 Life's an Itch	3ĄĎ
 Life Savers	3f
 Life's a Zoo	3Sr
+Life's Been Good	3ƃ
 Lifescape magazine	3J
 Life's Changing Tide	3f
 Life's Circus	3f
@@ -589,7 +604,7 @@ Life's Hard	3f
 Life's Hardy Men	3fĀď
 Life's Harmony	3f
 Life Show	3fă
-LifeSigns: Surgical Unit	3gj
+LifeSigns: Surgical Unit	3gjƉƌ
 LifeSiteNews	3J
 Life-Size	2fĂĊ
 Life-Size 2	3fĈ
@@ -606,7 +621,7 @@ Life Special Investigation Team	3Srĕ
 Life's Punchline	3Srĕ
 Life's Secret	3l
 Life's Shadows	2fĊ
-Life's Shop Window	3f
+Life's Shop Window	3fƇ
 Life's Speed Bump	3făĊ
 Life's Staircase	3f
 Life's Stream	3f
@@ -614,7 +629,7 @@ The Life Stage: Virtual House	3gj
 Life Starts Now	3f
 Lifestealer	3v
 Life Stinks	2fā
-Life's Too Short	3Scr
+Life's Too Short	3Scrƀ
 Lifestories	3Sfr
 Lifestories: Families in Crisis	3Sr
 Lifestories: The Lost Boys of Sudan	3ă
@@ -623,13 +638,15 @@ The Life Story of David Lloyd George	3fā
 Life Studies	3l
 Life Study	3fĂ
 Life's Twist	3f
-Life & Style	2JSjkră
+Life & Style	2JSjkrăƁ
 The Lifestyle	3fā
 The Lifestyles of Doves	3Ą
 Lifestyles of the Rich and Famous	3Ĕ
+Lifestyles of the Rich & Shameless	3Ɓ
 Lifestyle with Roy Ice	3Sr
 Life Support	2Sfr
 Life. Support. Music.	3fă
+Life's What You Make It	3Ž
 Life's Whirlpool	3f
 Life's Work	3Scr
 Faits des Romains|Li Fet des Romains	3l
@@ -658,11 +675,11 @@ Life Under Water	3f
 Life Unexpected	2Sr
 Life Unplugged	3Ą
 Life Upside Down	3f
-Life Weaver	2gjvĆ
+Life Weaver	2gjvĆƊ
 Life... What's the Point?	3Ą
 Life with an Idiot	2loāď
 Life with Archie	3J
-Life With A Slave: Teaching Feeling	3gj
+Life With A Slave: Teaching Feeling	3gjƊ
 Life with Blondie	3fĊď
 Life with Bonnie	3Sr
 Life with Boys	2Sr
@@ -671,7 +688,7 @@ Life with Cooper	3Sr
 Life with Daddy	3fĊ
 Life with Derek	3Sr
 Life with Elizabeth	3Scr
-Life with Father	2ScflrĊď
+Life with Father	2ScflrĊďƇ
 Life with Feathers	3f
 Life With Grandpa	3Sr
 Life with Henry	3fĊ
@@ -688,7 +705,7 @@ Life Without George	3Scr
 A Life Without Pain	3fă
 Duo ming jin|Life Without Principle	3fĄ
 Life Without Principle	3l
-Life Without Soul	3fstď
+Life Without Soul	3fstďƇ
 Life Without Taxes	3Ą
 Life Without Zoë	3f
 Life with Roger	3Scr
@@ -700,15 +717,15 @@ A Vida Que Desejas|The Life You Wanted	3Sr
 The Life Zone	3fĄđ
 Lifis	3v
 LiFO	3J
-Lift	2făđ
+Lift	2făđŽ
 Rapinado|Lifted	2fs
-Lifted	3fĄ
+Lifted	3fĄƀ
 The Lifted Veil	3fl
 Medo à Sombra|Lifting Shadows	3f
 Lift Kara De	3Sr
 Lift Kodla	3Ą
-Lift Me Up	3Ą
-Liftoff!	3jk
+Lift Me Up	2ĄżŽƁ
+Liftoff!	3jkŤž
 Lift Off with Ayshea	3Sr
 Lift-Ticket	3p
 Lift to Hell	3ftĄ

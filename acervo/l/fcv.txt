@@ -4,7 +4,8 @@ Fußball Club Vaduz|FC Vaduz|Vaduz	1O
 FC Vagharshapat|Vagharshapat	3t
 FC Vahonobudivnyk Kremenchuk|Vahonobudivnyk Kremenchuk	3Ot
 FC Vahonobudivnyk Stakhanov|Vahonobudivnyk Stakhanov	3Ot
-FC Vale Formoso|Vale Formoso	3Ot
+FC Vale Formoso|Vale Formoso	3Otǁ
+F.C. Valence	3ǀ
 FC Valga|Valga	3Ot
 FC Vallobín|Vallobín	3ă
 FC Van	2t
@@ -15,7 +16,7 @@ FC Văsieni|Văsieni	3Ot
 Fotbal Club Vaslui|FC Vaslui|Vaslui	2O
 FC VAST Mykolaiv|VAST Mykolaiv	3Ot
 FC Vastseliina|Vastseliina	3Ot
-FC Vaulx-en-Velin|Vaulx-en-Velin	3Ot
+FC Vaulx-en-Velin|Vaulx-en-Velin	3Otǀ
 FC Vaynakh Shali|Vaynakh Shali	3t
 FCV Dender EH|F.C. Verbroedering Dender Eendracht Hekelgem	2Ot
 FC Vedrich-97 Rechytsa|Vedrich-97 Rechytsa	3t
@@ -24,29 +25,32 @@ FC Veles Moscow|Veles Moscow	3Ot
 FC Veleten Hlukhiv|Veleten Hlukhiv	3Ot
 FC Velké Meziříčí|Velké Meziříčí	3Ot
 FC Velta Poltava|Velta Poltava	3Ot
-FC Vendenheim|Vendenheim	3Ot
+FC Vendenheim|Vendenheim	3Otǀ
 FC Veras Nesvizh|Veras Nesvizh	3t
 F.C. Verbano Calcio	3OtĂ
 PFC Vereya Stara Zagora|F.C. Vereya	2Ot
 FC Veris Chișinău|Veris Chișinău	2Ot
-FC Versailles|Versailles	3Ot
+FC Vermoim	3ǁ
+FC Versailles|Versailles	3Otǀ
 FC Vertikal Kalinkovichi|Vertikal Kalinkovichi	3Ot
 FC Vest Kaliningrad|Vest Kaliningrad	3t
 FC Vestsjælland|Vestsjælland	2t
 FC Veszprém|Veszprém	3Ot
 FC Vevey-Sports 05|Vevey-Sports 05	3Ot
+FC Veyle Saône	3ǀ
 FCV Farul Constanța	3Ot
 FC Vialies-2020|Vialies-2020	3Ot
 Fotbal Club Victoria Brănești|FC Victoria Brănești|Victoria Brănești	3Ot
 FC Vidnoye|Vidnoye	3Ot
+F.C. Vierzon	3ǀ
 FC Vihren Sandanski|Vihren Sandanski	2Ot
 FC Viikingit|Viikingit	3Ot
 FC Viikkarit|Viikkarit	3Ot
 Fotbal Club Viitorul Constanța|FC Viitorul Constanța|Viitorul Constanța	2O
 FC Vikings|Vikings	3t
-FC Viktoria 09 Urberach|Viktoria 09 Urberach	3Ot
-FC Viktoria 1889 Berlin|Viktoria 1889 Berlin	2Ot
-FC Viktoria Köln 1904|FC Viktoria Köln|Viktoria Köln 1904|Viktoria Köln	2Ot
+FC Viktoria 09 Urberach|Viktoria 09 Urberach	3Otǀ
+FC Viktoria 1889 Berlin|Viktoria 1889 Berlin	2Otǀ
+FC Viktoria Köln 1904|FC Viktoria Köln|Viktoria Köln 1904|Viktoria Köln	2Otǀ
 FC Viktoria Leipzig|Viktoria Leipzig	3t
 FC Viktoria Otrokovice|Viktoria Otrokovice	3Ot
 FC Viktoriya Mykolaivka|FC Viktoriya Sumy|Viktoriya Mykolaivka|Viktoriya Sumy	3Ot
@@ -58,7 +62,7 @@ FC Viljandi|Viljandi	3t
 Fútbol Club Villa Clara|FC Villa Clara|Villa Clara	3t
 FK Vilniaus Vytis|FC Vilniaus Vytis|Vilniaus Vytis	2Ot
 Football Club Vilnius|FC Vilnius|Vilnius	2t
-FC Vilshofen|Vilshofen	3Ot
+FC Vilshofen|Vilshofen	3Otǀ
 FC Vinnytsia|Vinnytsia	3Ot
 FC ViOn Zlaté Moravce|FC Zlaté Moravce|ViOn Zlaté Moravce|Zlaté Moravce	2O
 FC Vitbich-Dinamo-Energo Vitebsk|Vitbich-Dinamo-Energo Vitebsk	3t
@@ -68,9 +72,9 @@ FC Vítkovice|MFK Vítkovice|Vítkovice	2Ot
 F.C. Vitosha Bistritsa	3Ot
 FC Vityaz Krymsk|Vityaz Krymsk	3t
 FC Vityaz Podolsk|Vityaz Podolsk	3Ot
-Futebol Clube de Vizela|F.C. Vizela	2O
+Futebol Clube de Vizela|F.C. Vizela	2Oǁ
 FC Vodnyk Mykolaiv|Vodnyk Mykolaiv	3Ot
-FC Volendam|Volendam	2O
+FC Volendam|Volendam	2Oǁ
 FC Volga-d Ulyanovsk|Volga-d Ulyanovsk	3Ot
 FC Volga Nijni Novgorod|FC Volga Nizhny Novgorod|Volga Nijni Novgorod|Volga Nizhny Novgorod	2t
 FC Volgar Astracã|FC Volgar Astrakhan|Volgar Astracã|Volgar Astrakhan	2Ot

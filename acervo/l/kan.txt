@@ -79,11 +79,11 @@ Kanatlarci	3ceŖ
 Kanatsurube Castle|Kanatsurube	3k
 Kanava	3r
 Kanavino Bridge|Kanavino	3Bo
-Kanawa Island|Pulau Kanawa|Kanawa	3i
 Japanese escort ship Kanawa|Kanawa	3N
+Kanawa Island|Pulau Kanawa|Kanawa	3i
 Kanawajima	3i
-Rio Kanawha|Kanawha River|Kanawha	2r
 USS Kanawha|Kanawha	2N
+Rio Kanawha|Kanawha River|Kanawha	2r
 USS Kanawha II|Kanawha II	3N
 Kanay	3r
 Kanaya	3acń
@@ -204,9 +204,9 @@ Kandybulak	3r
 Kandy Clock Tower	3BT
 Kandyshla	3r
 Kandyz	3r
+USS Kane|Kane	3N
 Kane Island|Kane	3i
 Mount Kane|Kane	3m
-USS Kane|Kane	3N
 Kane Mountain|Kane	3m
 Kane	3cnƇƯ
 Kanebo	3M
@@ -242,11 +242,11 @@ Kangān	3acŁ
 Kangani	3cf
 Kanganpur	3acū
 Kāngar	3aĿ
+USS Kangaroo|Kangaroo	3N
 Kangaroo River|Kangaroo	3r
 HMS Kangaroo|Kangaroo	2N
 Kangaroo Mountain|Kangaroo	3m
 HMAS Kangaroo|Kangaroo	3N
-USS Kangaroo|Kangaroo	3N
 USCGC Kangaroo|Kangaroo	3N
 Kangaroo Creek Reservoir	3L
 Kangaroo Point Rovers FC|Kangaroo Point Rovers	3t
@@ -368,8 +368,8 @@ Kankaanpää Church|Kankaanpää	3g
 Kankaanpää	3ceĭ
 Kankai River|Kankai	3r
 Kankaistenjärvi	3L
-Rio Kankakee|Kankakee River|Kankakee	3r
 USS Kankakee|Kankakee	3N
+Rio Kankakee|Kankakee River|Kankakee	3r
 Kankakee	3cnƇ
 Kankaku Museum|Kankaku	3Bu
 Kankan	3cf
@@ -479,13 +479,13 @@ Kansai University of Welfare Sciences	3U
 Kansai Women's College	3U
 Kansanshi	3cf
 Kansanshi Dynamos F.C.|Kansanshi Dynamos	3t
-Universidade do Kansas|University of Kansas|Kansas	2U
-Rio Kansas|Kansas River|Kansas	2r
 USS Kansas|Kansas	3N
+Rio Kansas|Kansas River|Kansas	2r
+Universidade do Kansas|University of Kansas|Kansas	2U
 Kansas Aviation Museum|Kansas Aviation	3Bu
 Kansas Christian College	3U
-FC Kansas City|Kansas City	3t
 USS Kansas City|Kansas City	3N
+FC Kansas City|Kansas City	3t
 Kansas City University|Kansas City	3U
 Kansas City Museum|Kansas City	3Bu
 Kansas City Brass	3t

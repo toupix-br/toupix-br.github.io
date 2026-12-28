@@ -1,6 +1,6 @@
 FK Sasa|Sasa	3Ot
-Sasa River|Sasa	3r
 Mount Sasa|Sasa	3m
+Sasa River|Sasa	3r
 Sa‘sa‘	3acż
 Sasaguri	3acń
 Sasaima	3csğ
@@ -43,7 +43,7 @@ Sasebo City Museum Shimanose Art Center	3u
 Saseel Island|Pulau Saseel|Saseel	3i
 Saselbek	3r
 Saselky	3r
-Stade Athletique Spinalien Épinal|S.A.S. Épinal	3Ot
+Stade Athletique Spinalien Épinal|S.A.S. Épinal	3Otǀ
 SAS Good Hope	3N
 SaS group Tower	3ABT
 Sashes Island|Sashes	3i
@@ -56,16 +56,16 @@ Sasikul	3L
 Šašinci	3ceű
 SAS Isandlwana	3N
 Saska	3r
-Rio Saskatchewan|Saskatchewan River|Saskatchewan	1r
 Universidade de Saskatchewan|University of Saskatchewan|Saskatchewan	2U
-Mount Saskatchewan|Saskatchewan	3m
 HMCS Saskatchewan|Saskatchewan	3N
+Rio Saskatchewan|Saskatchewan River|Saskatchewan	1r
+Mount Saskatchewan|Saskatchewan	3m
 Saskatchewan Polytechnic	3U
 Saskatchewan Railway Museum|Saskatchewan Railway	3Bu
 Saskatchewan Science Centre	3u
 Saskatchewan Western Development Museum|Saskatchewan Western Development	3Bu
-Saskatoon Lake|Saskatoon	3L
 HMCS Saskatoon|Saskatoon	3N
+Saskatoon Lake|Saskatoon	3L
 Saskia van Uijlenburgbrug	3o
 Saskinja	3i
 Saski Palace in Kutno	3Bk
@@ -102,9 +102,9 @@ Sas Rigais	3m
 Sassa	3ceł
 Sassacci	3ceł
 USS Sassacus|Sassacus	3N
+USCGC Sassafras|Sassafras	3N
 Sassafras Mountain|Sassafras	3m
 Sassafras River|Sassafras	3r
-USCGC Sassafras|Sassafras	3N
 Sassai Castle|Sassai	3k
 Sassalb	3m
 Sassal Mason	3m

@@ -9,9 +9,10 @@ Itabashi Science and Education Hall	3u
 Itaberá	3c
 Itaberaí	3c
 Ilha Itaboca|Itaboca	3I
-Itaboraí Futebol Clube	3bt
-Itaboraí Profute Futebol Clube	3bt
+Itaboraí Futebol Clube	3btǃ
+Itaboraí Profute Futebol Clube	3btǃ
 Itabuki Palace|Itabuki	3Bk
+Itabuna Esporte Clube	3ǂ
 Rio Itacambiruçu|Itacambiruçu River|Itacambiruçu	3R
 Rio Itacanoeira|Itacanoeira River|Itacanoeira	3R
 Itacarambi River|Itacarambi	3R
@@ -23,12 +24,12 @@ Itachuna Rajbari	3k
 Praia de Itacimirim|Itacimirim beach|Itacimirim	3p
 Itacoatiara Futebol Clube	3t
 Ilha Itacoatiba|Itacoatiba	3I
-Rio Itacolomi|Itacolomi River|Itacolomi	3R
-Praia de Itacolomi|Itacolomi	3p
 Ilha Itacolomi|Itacolomi	3I
+Praia de Itacolomi|Itacolomi	3p
+Rio Itacolomi|Itacolomi River|Itacolomi	3R
 Itacorubi	3c
 Ilha Itacupim|Itacupim	3I
-Itacuruba Sport Club	3bt
+Itacuruba Sport Club	3btǂ
 Itacurubí de la Cordillera	3csŮ
 Itacurubí del Rosario	3csŮ
 Ilha de Itacuruçá|Itacuruçá	3i
@@ -38,8 +39,8 @@ Itagacaba River|Itagacaba	3R
 Itagi	3c
 Itagibá	3c
 Ilha Itaguaçu|Itaguaçu	3Ii
-Praia Itaguaçu|Itaguaçu	3p
 Praia de Itaguaçu|Itaguaçu	3p
+Praia Itaguaçu|Itaguaçu	3p
 Itaguaçu	3c
 Praia de Itaguaré|Itaguaré	3p
 Rio Itaguari|Itaguari River|Itaguari	3R
@@ -221,14 +222,14 @@ Praia de Itaorna|Itaorna	3p
 Itapaci	3c
 Ilha Itapacis|Itapacis	3I
 Itapagé	3c
-Itapajé Futebol Clube	3bt
+Itapajé Futebol Clube	3btǂ
 Itapalluni	3m
 Rio Itapanhaú|Itapanhaú River|Itapanhaú	3R
 Rio Itapará|Itapará River|Itapará	3R
 Itaparaná River|Itaparaná	3R
 Praia de Itaparica|Itaparica Beach	3p
 Itapé	3csŮ
-Itapeba Atlético Clube	3bt
+Itapeba Atlético Clube	3btǃ
 Praia de Itapebuçu|Itapebuçu	3p
 Rio Itapecerica|Itapecerica River|Itapecerica	3R
 Itapecerica	3c
@@ -240,6 +241,7 @@ Rio Itapemirim|Itapemirim River|Itapemirim	3R
 Itapemirim	3c
 Ilha Itapera|Itapera	3I
 Itaperuçu	3c
+Itaperuna Esporte Clube	3ǃ
 Itapeti River|Itapeti	3R
 Rio Itapetinga|Itapetininga River|Itapetinga|Itapetininga	3R
 Itapetinga	3c
@@ -251,6 +253,7 @@ Itapicuru	3c
 Itapicuru-Açu River|Itapicuru-Açu	3R
 Rio Itapicuru-Mirim|Itapicuru-Mirim River|Itapicuru-Mirim	3R
 Ilha Itapimerum|Itapimerum	3I
+Itapipoca Esporte Clube	3ǂ
 Itapira	3c
 Rio Itapirapuã|Itapirapuã River|Itapirapuã	3R
 Itapirapuã	3c
@@ -277,18 +280,18 @@ Praia do Itararé|Itararé Beach	3p
 Rio Itariri|Itariri River|Itariri	3R
 Itārsi	3acĿ
 Itas	3cfš
-Lago Itasca|Lake Itasca|Itasca	2L
 USS Itasca|Itasca	3N
 USCGC Itasca|Itasca	3N
+Lago Itasca|Lake Itasca|Itasca	2L
 Itasca	3cnƇƛƲ
 Lake Itasy|Itasy	3L
 Itasy Volcanic Field	3mv
 Itata River|Itata	2Rr
 Itata	3N
 Itatí	3cisĉ
-Parque Nacional do Itatiaia|Itatiaia National Park|Itatiaia	2BPu
 Ilha de Itatiaia|Itatiaia	3I
 Ilhas Itatiáia|Itatiáia	3I
+Parque Nacional do Itatiaia|Itatiaia National Park|Itatiaia	2BPu
 Itatiaia	3c
 Itatiba Esporte Clube	3bt
 Itatinga	3c
@@ -300,7 +303,7 @@ Ilha Itaubinha|Itaubinha	3I
 Nerópolis Esporte Clube|Itauçu Esporte Clube	3bt
 Itaú de Minas	3c
 Itaueira	3c
-Itaú Esporte Clube	3bt
+Itaú Esporte Clube	3btǃ
 Itauguá	3cs
 Itaúna River	3R
 Rio Itaúnas|Itaúnas River|Itaúnas	3R
@@ -424,7 +427,7 @@ Ittihad Khanyounis	3t
 Ittihad Khemisset	3t
 Ittihad Riadi Fkih Ben Salah	3t
 Ittihad Riadi Tanger|IR Tanger	2t
-İttihatspor	3t
+İttihatspor	3tǁ
 Ittireddu	3ceł
 Ittiri	3ceł
 ITT Kanpur|Indian Institute of Technology Kanpur	2U
@@ -435,7 +438,7 @@ USS Itty E|Itty E	3N
 Itu Aba|Taiping Island|Taiping	2i
 Ituaçu	3c
 Ituango	3csğ
-Ituano Futebol Clube	2bt
+Ituano Futebol Clube	2btǃ
 Ituberá	3c
 Ituchan Waterfall	3BC
 Itucumã River|Itucumã	3R
@@ -475,7 +478,7 @@ Ityugas	3r
 Itz	2r
 Itzamatitlán	3cnŜ
 Itzehoe	3ceĤ
-Itzehoer SV	3Ot
+Itzehoer SV	3Otǀ
 Itzelberger See	3L
 Itzer	3cfœ
 Itzespitze	3m

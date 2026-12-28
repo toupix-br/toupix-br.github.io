@@ -120,6 +120,7 @@ FK Chirchiq|Chirchiq	3t
 FK Chlumec nad Cidlinou|Chlumec nad Cidlinou	3Ot
 FK Chmel Blšany|Chmel Blšany	2Ot
 FK Čierny Brod|Čierny Brod	3Ot
+FK Clausen	3ǀ
 FK Crvena Stijena|Crvena Stijena	3Ot
 FK Crvena Zemlja|Crvena Zemlja	3Ot
 Estrela Vermelha de Belgrado|FK Crvena zvezda|Crvena zvezda	1Ot
@@ -452,7 +453,7 @@ FK Pěnčín-Turnov|Pěnčín-Turnov	3Ot
 FK Perparimi|Perparimi	3Ot
 FK Petnjica|Petnjica	3Ot
 FK Petrovec|Petrovec	3Ot
-FK Pirmasens|Pirmasens	2Ot
+FK Pirmasens|Pirmasens	2Otǀ
 FK Pitu Guli|Pitu Guli	3Ot
 FK Plačkovica|Plačkovica	3Ot
 FK Plavi Dunav|Plavi Dunav	3Ot

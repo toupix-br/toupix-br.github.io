@@ -18,7 +18,7 @@ André Valmy	3a
 André Valtier	3Wam
 André van Aert	3EĬ
 André Vanasse	3W
-André van Benthem	3EF
+André van Benthem	3EFǩ
 André van Buiten	3EN
 André Vandekerkhove	3EU
 André van den Berg	3E
@@ -30,7 +30,7 @@ André van der Braak	3f
 André Vanderdonckt	3EĬ
 André van der Hoek	3c
 André Vanderlei	3EF
-André van der Leij	3EF
+André van der Leij	3EFǩ
 André van der Linden	3s
 André van der Louw	3W
 André van der Merwe	3hmĔ
@@ -45,11 +45,11 @@ André Vandewalle	3ě
 André van de Werve de Vorsselaer	3E
 André Vandeweyer	2CEFg
 Andre van de Wijdeven	3s
-André van Duin	3am
+André van Duin	3amǳ
 André van Duren	3d
 André Van Eeghem	3p
 André van Geldorp	3mu
-André van Gerven	3EF
+André van Gerven	3EFǩ
 André van Gyseghem	3a
 André Van Herpe	3EF
 André Van In	3d
@@ -65,7 +65,7 @@ André van Staden	3E
 André Vansteenberghe	3Ĕ
 André van Stigt	3r
 Andre van Troost	3E
-André van Tuinen	3EF
+André van Tuinen	3EFǩ
 André Van Vierst	3EĬ
 André van Vliet	3hmĨ
 André Vaquier	3ě
@@ -75,7 +75,7 @@ André Varennes	3a
 André Vasal	3s
 André Vásáry	3m
 André Vasco	3ı
-Andre Vasquez	3EFm
+Andre Vasquez	3EFmǫ
 André Vauchez	3ě
 André Vauthier-Galle	3s
 André Vautier	3p
@@ -85,8 +85,8 @@ Andre V. Bochkov	3cy
 André Veilleux	3E
 André Veinstein	3af
 André Velghe	3W
-André Velter	3W
-André Venceslau Valentim Macanga|André Macanga	2CEF
+André Velter	3Wǵ
+André Venceslau Valentim Macanga|André Macanga	2CEFǪǯ
 André Venter	3E
 André Ventre	3pr
 Andre Ventura Sousa	3EX
@@ -98,7 +98,7 @@ André Vercruysse	3EĬ
 André Verdaine	3E
 André Verdan	3f
 André Verdeil	3E
-André Verdet	3Wps
+André Verdet	3Wpsǵ
 André Verdet-Kléber	3d
 André Vergauwen	3hm
 André Verger	3E
@@ -117,7 +117,7 @@ André Versini	3ad
 André Versluijs	3mĩ
 André Verstraeten	3p
 Andre Vetters	3a
-André Viana	3EF
+André Viana	3EFǧ
 André Vianco	3d
 André Vianna	3m
 André Viapiana	3BE
@@ -130,16 +130,16 @@ André Vida	3WmĀ
 André Vidal de Araújo	3ĳ
 André Vidal de Negreiros	3ĝ
 André Vidart	3E
-André Vidigal	3EF
+André Vidigal	3EFǧǪ
 André Andrade Vieira|André Vieira	3BE
-André Vieira	3BEF
+André Vieira	3BEFǧ
 André Viger	3Eī
 André Vignoles	3p
 André Vigud	3p
 Andre Vilaire Chery	3W
-André Vilas Boas	3EF
+André Vilas Boas	3EFǞǧ
 André Villa	3EP
-André Villas-Boas	2CP
+André Villas-Boas	2CPǧ
 André Villebœuf	3p
 André Villéger	3mĀ
 André Villeneuve	3m
@@ -147,7 +147,7 @@ André Villers	3W
 André Villiers	3acy
 André Villon	3ı
 André Vinas	3W
-André Vincent	1r
+André Vincent	1rǳ
 André Vincent Becquerel	3s
 André Vincent Vieillard	3p
 André Vingt-Trois	2W
@@ -162,7 +162,7 @@ André Vlayen	3EĬ
 André Vlerick	3ě
 Andre Vltchek	3Wf
 André Voigt	3EK
-André Voisembert	3EF
+André Voisembert	3EFǢ
 André Voisin	2EWXcpy
 Andre Volsteedt	3E
 André Theo Aart Volten|André Volten	3ps

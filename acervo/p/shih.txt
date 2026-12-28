@@ -1,5 +1,5 @@
 Shih	3m
-Shihāb al-Dīn al-Khafājī	3W
+Shihāb al-Dīn al-Khafājī	3Wǵ
 Shihāb al-Dīn ibn al-Khalūf	3W
 Shahab al-Din Yahya ibn Habash Suhrawardi|Shihab al-Din Suhrawardi	2Wf
 Shihab Al Harbi	3EF
@@ -7,10 +7,10 @@ Chihab al-Umari|Shihab al-Umari	3ě
 Shihab Fayez	3EN
 Shihab Ghanem	3W
 Shihab Houna Murad	3E
-Shihab Razzaq Farhan	3EF
+Shihab Razzaq Farhan	3EFǬ
 Shihab Shaheen	3d
 Shihabuddin Nadvi	3W
-Shihabuddin Poythumkadavu	3W
+Shihabuddin Poythumkadavu	3Wǵ
 Shihad	3m
 Shiḥādah Khūrī	3W
 Shi Hairong	3EV
@@ -34,6 +34,7 @@ Shiḥātah Hārūn	3W
 Shiha Zikir	3am
 Shih-Chang Kang	3cy
 Shih-Chang Lee	3c
+Shih Chao Hwei	3ǹ
 Shih Chao Tung	3EĮ
 Shih Cheng-xuan	3a
 Shih Chen-yang	3s
@@ -87,7 +88,7 @@ Shih Ming-cheng	3Wp
 Shih Ming-hsiung	3W
 Shih Ming-shuai	3a
 Shih-Nien Chen	3EK
-Shiho	2WamĀ
+Shiho	2WamĀȈ
 Shiho Akita	3ET
 Shiho Arai	3cy
 Shihō Arata	3a
@@ -112,7 +113,7 @@ Shiho Itō	3a
 Shiho Iwata	3a
 Shiho Kagehara	3W
 Shiho Kakizawa	3E
-Shiho Kaneda	2EFj
+Shiho Kaneda	2EFjǬ
 Shiho Kaneko	3EV
 Shiho Katō	3a
 Shiho Kawaragi	3a
@@ -120,7 +121,7 @@ Shiho Kikuchi	3a
 Shiho Kobayakawa	3E
 Shiho Kobayashi	3a
 Shihoko Hagino	3a
-Shiho Kohata	2EFj
+Shiho Kohata	2EFjǬǭ
 Shihoko Hirata	3m
 Shihoko Iino	3mĨ
 Shihoko Ishii	3clt
@@ -143,6 +144,7 @@ Shiho Miyabara	3am
 Shiho Mizune	3a
 Shiho Mizushima	3W
 Shiho Moriyasu	3a
+Shiho Mukōyama	3Ǵ
 Shiho Murata	3EĮ
 Shiho Nagoshi	3a
 Shiho Nakaji	3EG
@@ -151,18 +153,19 @@ Shiho Nakashima	3E
 Shiho Nakatani	3a
 Shiho Nanba	3am
 Shiho Natsuki	3W
-Shiho Ng	3a
+Shiho Ng	3aǻ
 Shi-Hong Jiang	3cy
-Shi Hongjun	3EF
+Shi Hongjun	3EFǬ
 Shiho Niiyama	3a
 Shiho Nishioka	3E
 Shiho Ochi	3Wm
-Shiho Ogawa	2EFj
+Shiho Ogawa	2EFjǬǮ
 Shiho Ōkoshi	3a
-Shiho Onodera	2EFgj
+Shiho Onodera	2EFgjǬ
 Shiho Otsuka	3E
 Shiho Oyama	3Eĭ
-Shihori	3Wam
+Shihori	3WamȈ
+Shihori Hananoe	3Ǵ
 Shihori Kanjiya	3a
 Shihori Niwa	3a
 Shihori Ōi	3E
@@ -170,8 +173,8 @@ Shihori Oikawa	3E
 Shiho Sakai	3EN
 Shiho Sakanishi	3W
 Shiho Sasaki	3a
-Shiho Shigemoto	3EFj
-Shiho Shimoyamada	3EFj
+Shiho Shigemoto	3EFjǬ
+Shiho Shimoyamada	3EFjǬ
 Shiho Suzuki	3am
 Shiho Tachibana	3a
 Shiho Takagi	3EK
@@ -180,15 +183,16 @@ Shiho Takechi	3Eaī
 Shiho Tanaka	3E
 Shiho Tanimura	3W
 Shiho Terada	3m
-Shiho Tomari	2EFj
+Shiho Tomari	2EFjǬǮ
 Shiho Toyonaga	3Eĭ
-Shiho Tsubaki	3E
+Shiho Tsubaki	3Eǰ
 Shiho Tsujioka	3ET
 Shiho Usui	3a
 Shiho Utaka	3a
 Shiho Wakabayashi	3am
 Shiho Wakaki	3a
 Shiho Yagi	3Dm
+Shiho Yano	3Ǵ
 Shiho Yoshimura	3E
 Shih Pei-Chun	3E
 Shih Pei-yi	3E
@@ -201,9 +205,10 @@ Shih Ta-hsiung	3W
 Shih-Tsai Yang	3cy
 Shih-Tung Tsai	3c
 Shih Tzu-Chien	3EĮ
-Shi Hu	3p
+Shi Hu	3pǻ
+Shi Huan	3ǻ
 Shihua Shen	3a
-Shi Hui	3ad
+Shi Hui	3adǻ
 Shi Huoying	3E
 Shih-Wei Chen	3mĨ
 Shih-Wei Huang	3amĨ

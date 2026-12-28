@@ -2,7 +2,7 @@ FC FSA Voronezh|FSA Voronezh	3t
 FSC Bukovyna Chernivtsi	3Ot
 FSC Dziatlava	3Ot
 FS Charles de Gaulle|Charles de Gaulle	1N
-FSC Lohfelden	3Ot
+FSC Lohfelden	3Otǀ
 FSC Mariupol	3Ot
 FSC Rybinsk	3t
 FSC Żuk|Żuk	2M
@@ -29,32 +29,34 @@ FSRU Independence	3N
 F.S. Sestrese Calcio 1919	3OtĂ
 FST Cinemas	3M
 F Street Bridge|F Street	3o
-FSV 08 Bietigheim-Bissingen	3Ot
-FSV 1926 Fernwald	3Ot
-FSV 63 Luckenwalde	3Ot
-FSV Barleben	3Ot
-FSV Bayreuth	3Ot
-FSV Bentwisch	3Ot
-FSV Bergshausen	3Ot
-Berolina Stralau|FSV Berolina Stralau	3Ot
-FSV Braunfels	3Ot
-FSV Budissa Bautzen	3Ot
-FSV Cottbus 99|Lok Cottbus	3Ot
-FSV Erlangen-Bruck	3Ot
-Fußballsportverein Frankfurt 1899|FSV Frankfurt	2O
+FSV 08 Bietigheim-Bissingen	3Otǀ
+FSV 1926 Fernwald	3Otǀ
+FSV 63 Luckenwalde	3Otǀ
+FSV Babelsberg 74	3ǀ
+FSV Barleben	3Otǀ
+FSV Bayreuth	3Otǀ
+FSV Bentwisch	3Otǀ
+FSV Bergshausen	3Otǀ
+Berolina Stralau|FSV Berolina Stralau	3Otǀ
+FSV Braunfels	3Otǀ
+FSV Budissa Bautzen	3Otǀ
+FSV Cottbus 99|Lok Cottbus	3Otǀ
+FSV Erlangen-Bruck	3Otǀ
+Fußballsportverein Frankfurt 1899|FSV Frankfurt	2Oǀ
 FSV Frankfurt II	3t
-FSV Glückauf Brieske-Senftenberg	3Ot
+FSV Glückauf Brieske-Senftenberg	3Otǀ
 FSV Gütersloh 2009	3t
+FSV Hansa 07 Berlin	3ǀ
 FSV Hessen Wetzlar	3t
-FSV Hollenbach	3Ot
-FSV Lokomotive Dresden	3t
-FSV Oggersheim	3Ot
-FSV Optik Rathenow	3Ot
-FSV Ronneburg	3Ot
-FSV Salmrohr	3Ot
-FSV Union Fürstenwalde	3Ot
-FSV Velten	3Ot
-FSV Wacker 03 Gotha	3Ot
-FSV Wacker 90 Nordhausen	3Ot
+FSV Hollenbach	3Otǀ
+FSV Lokomotive Dresden	3tǀ
+FSV Oggersheim	3Otǀ
+FSV Optik Rathenow	3Otǀ
+FSV Ronneburg	3Otǀ
+FSV Salmrohr	3Otǀ
+FSV Union Fürstenwalde	3Otǀ
+FSV Velten	3Otǀ
+FSV Wacker 03 Gotha	3Otǀ
+FSV Wacker 90 Nordhausen	3Otǀ
 FSV Witten	3t
-FSV Zwickau	2O
+FSV Zwickau	2Oǀ

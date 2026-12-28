@@ -29,8 +29,8 @@ Church of Saint Andrew in Slonim	3Bg
 Church of Saint Andrew in Ujazd	3g
 Church of Saint Andrew, Liverpool	3g
 church of saint Angelo in Perugia	3Bg
-Church of Saint Anne	1Bg
 Igreja de Santana|Church of Saint Anne|Church of St. Anne, Talaulim	3Bg
+Church of Saint Anne	1Bg
 Church of Saint Anne, Aldeneik	3g
 Church of Saint Anne in Boží Dar	3g
 Church of Saint Anne in Dziaržynsk	3g
@@ -51,8 +51,8 @@ Church of Saint Anthony in Talačyn	3Bg
 Church of Saint Anthony, Losiach	3g
 Church of Saint Anthony, Lviv	3g
 Igreja de Santo António de Lisboa|Church of Saint Anthony of Lisbon|Santo António de Lisboa	3Bg
-Church of Saint Anthony of Padua	3Bg
 igreja de Santo António de Pádua|church of Saint Anthony of Padua|Santo António de Pádua	3Bg
+Church of Saint Anthony of Padua	3Bg
 Church of Saint Anthony of Padua in Arad	3g
 Church of Saint Anthony of Padua, Košice	3Bg
 Church of Saint Anthony of the Germans	3Bg
@@ -113,8 +113,8 @@ Church of Saint Demetrius in Parcewo	3g
 Church of Saint Demetrius Sarmaşık	3g
 Church of Saint-Didier, Asfeld	3g
 Church of Saint Dionysius the Areopagite	3g
-Igreja de Santo Domingo|Church of Saint Dominic|Santo Domingo	3Bg
 Church of Saint Dominic|Chiesa di San Domenico	3Bg
+Igreja de Santo Domingo|Church of Saint Dominic|Santo Domingo	3Bg
 Church of Saint Dominic in Aukštadvaris	3g
 Church of Saint Dominic in Pinsk	3g
 Church of Saint Dominic, Palėvenė	3g
@@ -155,8 +155,8 @@ Church of Saint Francis Xavier	3g
 Church of Saint-François-des-Cordeliers	3Bg
 Church of Saint Friderik of Hallum	3g
 Church of Saint Frinci	3Bg
-Church of Saint Fructuosus	3Bg
 Igreja de São Frutuoso|Church of Saint Fructuosus|São Frutuoso	3g
+Church of Saint Fructuosus	3Bg
 Church of Saint Fructuosus d'Aramunt	3g
 Sant Fruitós|Church of Saint Fructuosus of Aransís	3g
 Church of Saint Fructuosus of Llo	3g
@@ -207,8 +207,8 @@ Church of Saint James, Beroun	3g
 Church of Saint James in Kutná Hora	3g
 Church of Saint James in Stodůlky	3g
 Church of Saint James the Elder	3g
-Church of Saint James the Great	2Bg
 Igreja Matriz de Estômbar|Church of Saint James the Great|Matriz de Estômbar	3g
+Church of Saint James the Great	2Bg
 Church of Saint James the Greater	1Bg
 Igreja de São João de Caen|Church of Saint-Jean de Caen|São João de Caen	3Bg
 Igreja de São João de Montierneuf|Church of Saint-Jean de Montierneuf|São João de Montierneuf	3Bg
@@ -520,8 +520,8 @@ Church of San Adrián de Vadoluengo	3g
 Church of San Agustín	3g
 Church of San Agustín, Lima	3Bg
 Church of San Agustín, Pamplona	3g
-Church of San Andrés	2Bg
 The church of San Andrés	3g
+Church of San Andrés	2Bg
 Church of San Andrés, Añastro	3g
 Church of San Andrés, Anguiano	3g
 Church of San Andrés Apóstol	3Bg
@@ -603,10 +603,10 @@ Church of San José	3Bg
 Church of San José de la Montaña, Bilbao	3g
 church of San Juan	3Bg
 Church of San Juan Apóstol y Evangelista	3Bg
-Igreja de San Juan|Church of St John the Baptist|San Juan|Church of San Juan Bautista	3Bg
-Church of San Juan Bautista	2Bg
 Igreja de São João Batista de Salarzón|church of San Juan Bautista|São João Batista de Salarzón	3g
+Igreja de San Juan|Church of St John the Baptist|San Juan|Church of San Juan Bautista	3Bg
 Igreja de San Juan Bautista|Church of San Juan Bautista|San Juan Bautista	3g
+Church of San Juan Bautista	2Bg
 Church of San Juan Bautista, Alegia	3g
 Church of San Juan Bautista, Anoeta	3g
 Church of San Juan Bautista, Arico	3g
@@ -840,8 +840,8 @@ Church of Santa María la Real, Olite	3g
 Church of Santa María la Real, Zarautz	3g
 Church of Santa María, Los Arcos	3g
 Church of Santa María Magdalena	3Bg
-Church of Santa Maria Maggiore	3g
 Igreja de Santa Maria Maggiore|church of Santa Maria Maggiore|Santa Maria Maggiore	3g
+Church of Santa Maria Maggiore	3g
 Church of Santa María, Mundaka	3g
 Church of Santa María, Ondárroa	3g
 Church of Santa Maria, Peniscola	3g
@@ -951,8 +951,8 @@ Igreja de Alvaredo|Church of São Martinho|Alvaredo	3Bg
 Igreja de São Martinho de Cedofeita|Church of São Martinho de Cedofeita|São Martinho de Cedofeita	3Bg
 Igreja de São Miguel do Castelo|Church of São Miguel do Castelo|São Miguel do Castelo	3Bg
 Igreja de São Pedro de Rubiães|Church of São Pedro de Rubiães|São Pedro de Rubiães	3g
-Igreja da Trofa|Church of São Salvador	3Bg
 Igreja de Bravães|Church of São Salvador|Bravães	3g
+Igreja da Trofa|Church of São Salvador	3Bg
 Igreja de Paderne|Church of São Salvador de Paderne|Paderne	3Bg
 Igreja de São Tiago de Silvalde|Church of São Tiago de Silvalde|São Tiago de Silvalde	3g
 Igreja de São Vicente|Church of São Vicente|São Vicente	3g
@@ -1274,8 +1274,8 @@ Church of St. John the Evangelist	2g
 Church of St. John the Theologian	3g
 Church of St. John the Warrior	3Bg
 Church of St. Josaphat in Lublin	3g
-Church of St. Joseph	2Bg
 San Giuseppe ai Prati|church of St. Joseph	3g
+Church of St. Joseph	2Bg
 Church of St. Joseph-Catholic	3g
 Church of St. Joseph, Karvys	3g
 Church of St. Joseph, Kėdainiai	3g
@@ -1323,8 +1323,8 @@ Church of St. Limin in Thuret	3g
 Church of St. Louis of the French	3Bg
 Church of St. Lovre	3g
 Church of St. Lucia	2g
-Church of St. Lucy	3g
 Igreja de Santa Lúcia|Church of St Lucy|Santa Lúcia	3g
+Church of St. Lucy	3g
 Church of St Luke and St Andrew, Priston	3g
 Church of St Luke, Liverpool|St Lukes, Berry Street, Liverpool	3Bg
 Church of St. Maccabees Brothers in Lady	3g
@@ -1360,9 +1360,9 @@ Church of St Martin, North Perrott	3g
 Church of St Martin, Salisbury	3Bg
 Church of St. Martin the Confessor	3Bg
 Church of St Martin, Vrbové	3g
-Church of St. Mary	1Bg
-Igreja de Maria|Church of St Mary	3g
 Igreja de Santa Maria a Virgem|Church of St Mary|Santa Maria a Virgem|Church of St Mary the Virgin, Salford	1g
+Igreja de Maria|Church of St Mary	3g
+Church of St. Mary	1Bg
 Nossa Senhora de Willesden|Church of St Mary	3g
 Church of St Mary, Abbas and Templecombe	3g
 Church of St Mary, Addington	3g

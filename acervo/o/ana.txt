@@ -17,22 +17,22 @@ Anaavaranam	3fĂ
 An Abandoned Team	3f
 An Abandoned Woman	3Ă
 Anábase|Anabasis	1l
-Anabel	2SfrtvĄĉ
+Anabel	2SfrtvĄĉƖ
 Anabelle Hancock	3p
 An Absolutely Remarkable Thing	3lĚ
-An Abundance of Katherines	3l
+An Abundance of Katherines	3lƍ
 Ana by Day	3fĄ
 An Academic Question	3l
 A Nação	3J
 An Acceptable Loss	3fĄ
-An Acceptable Time	3Ě
+An Acceptable Time	3Ěƍ
 An Accidental Man	3l
 An Account of Corsica	3l
 Anacharsis or Athletics	3l
 An Ache in Every Stake	3fĊ
-Anachronism	3jk
 The Anachronism	3o
-Anachronox	2gjĠ
+Anachronism	3jk
+Anachronox	2gjĠƊ
 Anackire	3ę
 Anacleto: Agente secreto	3fĄĊċď
 Anacleto Morones	3o
@@ -49,10 +49,10 @@ An Acquired Taste	3Ą
 Anacréon	2o
 Anacreon, Bacchus and Eros	3q
 Anacréon chez Polycrate	3o
-Anacreon: Reconstruction 4021	3gj
+Anacreon: Reconstruction 4021	3gjƊ
 Anacreontea	3l
 An Acrobat’s Lament	3l
-The Anacrusis	3gjğ
+The Anacrusis	3gjğƊ
 An Action Hero	3f
 An Act of Conscience	3fā
 An Act of Murder	3f
@@ -107,6 +107,7 @@ An Affair of the Follies	3f
 An Affair of the Skin	3f
 An Affair of Three Nations	3f
 An Affair to Die For	3fĄđ
+An Affair to Remember	2Ƈ
 An Affair - Two Sisters	3Ą
 An African Election	3fĄ
 An African Kraal	3o
@@ -132,8 +133,8 @@ A nagy füzet|The Notebook	2fĄď
 A nagy ho-ho-horgász	3Sd
 A nagyrozsdási eset	3fĊ
 Anahat	3fă
-Anaheim Girl's Love Story	3gj
-Anahit	2Jfl
+Anaheim Girl's Love Story	3gjƊ
+Anahit	2Jflƈ
 Anahy de las Misiones	3bfā
 Um Natal Nigeriano|A Naija Christmas	3fĈĊ
 A Nail Clipper Romance	3fĄ
@@ -152,7 +153,7 @@ Anaïs La Valette	3v
 Anais Watterson	3ep
 Anaitasuna	3J
 Anaiya Vilakku	3fĂ
-Anak	3fă
+Anak	3făŻ
 Anak Ajaib	2Sfrăē
 Anak Ambar	3ft
 Anak-Anak Borobudur	3fă
@@ -191,7 +192,7 @@ Anak Sekolahan	3Ą
 Anak Setan	3ă
 Anak Wayang	3Ĕ
 Anak Yatim	3fĂ
-An Alabaster Box	3f
+An Alabaster Box	3fƇ
 An Alarm to Awaken the Age	3l
 Analar ve Anneler	3Sr
 An Alaskan Journey with Reindeer	3l
@@ -208,12 +209,12 @@ Anales de Tlatelolco	3l
 Anal Haq	3l
 An Alibi for Death	3f
 An Alien Affair	3Ě
-An Alien Enemy	3f
+An Alien Enemy	3fƇ
 Análise do Caráter|Character Analysis	3l
 O Analista de Taras Deliciosas	3bfĀ
 Analitik	3P
 Anal Kaatru	3fĀ
-An All Dogs Christmas Carol	2fĈ
+An All Dogs Christmas Carol	2fĈƈ
 An Allegory of Fortune	3q
 An Allegory of Intemperance	3q
 Alegoria da pintura|An Allegory of Painting	3q
@@ -232,21 +233,24 @@ The Analog Anthology 2	3Ě
 Analog Days	3fă
 Analog Human	3Ą
 Analogic	3gj
+The Analog Kid	3ƃ
 Analog Science Fiction and Fact	2J
 Analog's Expanding Universe	3Ě
 Analog's Lighter Side	3Ě
 Analog Squad	3NSr
 Analog's War and Peace	3Ě
 Analog Trip	3Sr
-Analogue: A Hate Story	3gj
+Analogue	3Ž
+Analogue: A Hate Story	3gjƊ
 Analog: Writers' Choice	3Ě
 Analog: Writers' Choice, Volume II	3Ě
 An Alpine Idyll	3l
 The Anal Retentive Chef	3p
-An Alt Girl for Skoof	3gją
-Ana Lucia Cortez	3p
+An Alt Girl for Skoof	3gjąƊ
+Ana Lucia Cortez	2pƝ
 Ana lu'lu	3Sr
 Analyn Santos	3p
+Analyse	3Ž
 Analyse des Familles de Plantes	3l
 Analyse Financière	3J
 L'analyse des échecs|Analysis of the game of chess	3l
@@ -279,7 +283,7 @@ An American Affair	2fāă
 An American Beauty	3o
 An American Carol	3făĈĊď
 An American Christmas Carol	3fĈ
-An American Citizen	2fĎ
+An American Citizen	2fĎƇ
 An American Crime	2fă
 An American Daughter	3f
 An American Dream	3fo
@@ -293,6 +297,7 @@ An American Haunting	2ftă
 An American Hippie in Israel	3fĂ
 An American in Canada	3Sr
 An American in Madras	3fĄ
+An American in Paris	1Ƈ
 An American in Prague	3ā
 An American in Rome	2fĊ
 An American in Salzburg	3f
@@ -307,14 +312,15 @@ An American Portrait	3Sr
 An American Rhapsody	2fă
 An American Romance	3f
 An American Summer	3fāĊ
-An American Tail	2fgjĜ
-An American Tail: Fievel Goes West	2fgjġ
-An American Tail: Fievel's Gold Rush	3gj
-An American Tragedy	2flouď
+An American Tail	2fgjĜƈ
+An American Tail: Fievel Goes West	2fgjġƈƉƌ
+An American Tail: Fievel's Gold Rush	3gjƉƌ
+An American Tragedy	2flouďƇ
+An American Trilogy	3Ż
 An American Triptych	3o
 Um Lobisomem Americano em Londres|An American Werewolf in London	2Ċ
 Um Lobisomem Americano em Paris|An American Werewolf in Paris	2fāĊ
-An American Widow	3fĊ
+An American Widow	3fĊƇ
 Anametrisi	3fĀđ
 Anamika	1JSfrĂăĄď
 Anamika Khatri	3ep
@@ -395,7 +401,7 @@ Anansi	3ă
 Os Filhos de Anansi|Anansi Boys	2lę
 Anansi Boys	3Sr
 An Answer from Heaven	3ā
-Ananta	3gjąĜĠ
+Ananta	3gjąĜĠƊ
 Ananta Bhalobasha	3fāċ
 Anantana Avantara	3fĀĊ
 Anantaram	3fĀ
@@ -435,7 +441,7 @@ An Arab Woman Speaks	3l
 Anarâš aavis	3J
 Anarbala	3ft
 An Arcadian Maid	2f
-Anarch	3gjğ
+Anarch	3gjğƊ
 Anarchism	3l
 Anarquismo e Outros Ensaios|Anarchism and Other Essays	3l
 O Anarquismo: Da doutrina à ação|Anarchism: From Theory to Practice	3l
@@ -449,24 +455,24 @@ Enciclopédia Anárquica|The Anarchist Encyclopedia	3l
 Anarchist from Colony	3fĄ
 The Anarchistic Colossus	3Ě
 Os Anarquistas|The Anarchists	3fĄ
-Anarchists	3făċ
 Die Anarchisten|The Anarchists	3l
 The Anarchists	3l
+Anarchists	3făċ
 The Anarchists in the Russian Revolution	3l
 The Anarchist's Wife	3fă
 Anarcho-Syndicalist Review	3J
-Anarchy	2fgjlĀ
 The Anarchy	3l
+Anarchy	2fgjlĀ
 Anarchy: A Journal of Desire Armed	3J
 Anarchy Girls	3fĄ
 Anarchy in Japansuke	3fā
 Anarchy in the UKR	3l
-Anarchy Online	2gj
-Anarchy Reigns	3gjĜ
-Anarchy: Rush Hour	3gjĜĞ
+Anarchy Online	2gjƊ
+Anarchy Reigns	3gjĜƊ
+Anarchy: Rush Hour	3gjĜĞƊƋ
 Anarquia, Estado e Utopia|Anarchy, State, and Utopia	2l
 Anarchy TV	3fā
-Anarcute	3gj
+Anarcute	3gjƉƊ
 An Ardent Heart	3fl
 An Argentine in New York	3fāĊ
 Anargharāghava	3l
@@ -504,11 +510,12 @@ Ana si hotul	3Ā
 Ana Sözü	3J
 An Assault of Justice	3f
 An Assisted Elopement	2f
+Ana's Song	3ż
 Anastácia, a Mulher sem Destino	3hr
 Anastácio	3bf
 Anastasha	3ā
-Anastasia	1Selpruvăď
 Duios Anastasia trecea|Anastasia	3fĂ
+Anastasia	1SelpruvăďƇ
 Anastasia Club	3M
 Anastasia Dualla	3p
 Anastasia Hoshin	3e
@@ -530,13 +537,16 @@ Uma História Desagradável|A Nasty Story	2l
 Anasuya	3făđ
 Anasuyamma Gari Alludu	3fĀ
 Anaswaram	3fā
+Anataboshi	3Ž
 Anata e	3fĄ
 Anatahan	2f
+Anata Nashi de wa Ikite Yukenai	3Ž
 Anatane: Saving the Children of Okura	3Sd
 Anata ni Kika Setai Uta ga Arunda	3M
-Anata ni Koi Suru Ren'ai Recette	3gj
+Anata ni Koi Suru Ren'ai Recette	3gjƊ
 Anata no Imōto	3M
 Anata no Jinsei Ohakobishimasu!	3Srĕ
+Anata no Kokoro ni	3Ƅ
 Anata no koto wa sorehodo	3M
 Anata no Tonari ni Dareka Iru	3Srĕ
 Anata o Otoko ni Shite Ageru!	3gj
@@ -565,7 +575,7 @@ Anatolian Leopard	3f
 Anatoly Knyazev	3p
 Anatomia|Anatomy	2ftăđ
 Anatomia da Destrutividade Humana|The Anatomy of Human Destructiveness	3l
-Anatomia de um Crime|Anatomy of a Murder	2ď
+Anatomia de um Crime|Anatomy of a Murder	2ďƇ
 Anatomía de un Dandy	3f
 The Anatomy of a Moment|Anatomía de un instante	3Sr
 Anatomia do Crime	3Srĉ
@@ -577,7 +587,7 @@ Anatomie d'une chute|Anatomy of a Fall	1đ
 Anatomie d'un rapport	3fĂ
 Anatomie zivota	3Sr
 Anatomija Raschysmu	3f
-Anatomy	3gjĆ
+Anatomy	3gjĆƊƌ
 Anatomy 2	3ftăđ
 Anatomy and Physiology of Animals	3l
 The Anatomy Class	3ă

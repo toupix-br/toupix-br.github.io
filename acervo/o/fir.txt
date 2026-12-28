@@ -12,18 +12,18 @@ Firda Folkeblad	3J
 Firdanytt	3J
 Firdaposten	3J
 Firda Tidend	3J
-Fire	1JMSgjlruĀĂăĄċęĚ
 Ogon|Fire	2fċ
+Fire	1JMSgjlruĀĂăĄċęĚżŽžƁƄ
 The Fire	2flăĄě
 The Fire Alarm	3f
 Fire and Ashes	3f
 Fire and Blood	3fā
-Fire and Darkness	3gj
-Fire and Forget	3gjĞ
+Fire and Darkness	3gjƊ
+Fire and Forget	3gjĞƋ
 Fire and Fury: Inside the Trump White House|Fire and Fury	2l
 Fire and Hemlock	3lęĚ
-Fire and Ice	1fgjklĀăċęġ
 Le combat dans l'île|Fire and Ice	3f
+Fire and Ice	1fgjklĀăċęġƈƌ
 Fire and Ice: The Dragon Chronicles	3f
 Fire and Night	3lo
 Fire and Nothing	3ā
@@ -40,13 +40,13 @@ Fire Area	3l
 Firearms News	3J
 Fire at My Heart	3fă
 The Fire at Ross's Farm	3l
-Fuocoammare|Fire at Sea	2fĄ
 Fire at Sea|Dødsangstens Maskespil	3f
+Fuocoammare|Fire at Sea	2fĄ
 Fire at the Mines	3f
 Fire Away	3gj
 Fireback	3fĀċ
-The Fireball	2f
-Fireball	1MSadfgjăċġ
+The Fireball	2fƇ
+Fireball	1MSadfgjăċġŻžƁ
 Fireball 500	3fĊċ
 Fireball Forward	3Ă
 Fireball Fun for All	3Sr
@@ -64,7 +64,7 @@ The Firebird Rocket	3ě
 Fire Birds	2fgjlāĄċđ
 The Firebird's Dance	3fā
 Firebite	3Sr
-Fire Blade	3gjĜ
+Fire Blade	3gjĜƉƊƌ
 Fire & Blood	2lę
 Fire Blue Blade	3Sr
 FIRE BOYS	3Srĕ
@@ -76,14 +76,14 @@ Firebrand Trevison	3fč
 Firebreak	3f
 Firebreather	3f
 The Fire Bride	3f
-The Fire Brigade	3f
+The Fire Brigade	3fƇ
 Fire-Brigade: The Battle for Kiev - 1943	3gj
 Fire Bringer	3ę
 Firebuds	3Sd
 Firebug	3gjĥ
-Firebugs	3gjĜĞ
+Firebugs	3gjĜĞƋ
 Fire, Burn!	3lě
-Fireburst	3gjĞ
+Fireburst	3gjĞƊƋ
 Fire By Nite	3Sr
 The Fire Cat	3f
 Os Incendiários|The Firechasers	3fĂċ
@@ -96,20 +96,20 @@ Fire Country	2Sr
 The Fire Coward	3f
 Firecracker	2fpăđ
 Firecrackers	2ScflrĄ
-Firecreek	2făč
+Firecreek	2făčƇ
 Firecrosser	3fĄČ
 Fired	2ftĄ
 Fire Dance	3Sr
 Fire Dancer	3fă
 The Fire Dancer	3f
-Fire Department 2	3gj
-Fire Department 3	3gj
+Fire Department 2	3gjƊ
+Fire Department 3	3gjƊ
 Fire Department, how can I help you?	3f
 The Fire Detective	3f
 Fire de tort	3l
 The Fire Devil	3f
 Fired on Mars	3Sd
-Fire Down Below	2ċđ
+Fire Down Below	2ċđƇ
 Fire Dragon	3fāċ
 The Fire Dragon Chronicles	3fă
 Fire Dreamer	3ę
@@ -120,29 +120,29 @@ Fire-Eater	2efā
 The Fire-Eaters	3l
 Fire Emblem|Fire Emblem: The Blazing Blade	2Mgj
 Fire Emblem: Ankoku no Miko	3gj
-Fire Emblem: Awakening	2gjĠ
+Fire Emblem: Awakening	2gjĠƉ
 Fire Emblem Cipher	3jk
-Fire Emblem Echoes: Shadows of Valentia	3gjĠ
+Fire Emblem Echoes: Shadows of Valentia	3gjĠƉ
 Fire Emblem Engage	3gjĠ
-Fire Emblem Fates: Birthright	3gj
-Fire Emblem Fates: Conquest	3gj
-Fire Emblem: Fortune's Weave	3gjĠ
-Fire Emblem Gaiden	2MgjĠġ
-Fire Emblem: Genealogy of the Holy War	3gjĠġ
+Fire Emblem Fates: Birthright	3gjƉ
+Fire Emblem Fates: Conquest	3gjƉ
+Fire Emblem: Fortune's Weave	3gjĠƉ
+Fire Emblem Gaiden	2MgjĠġƉ
+Fire Emblem: Genealogy of the Holy War	3gjĠġƉ
 Fire Emblem Heroes	2gjąĠ
-Fire Emblem: Mystery of the Emblem	2SadgjĠġ
-Fire Emblem: New Mystery of the Emblem	3gjĠ
-Fire Emblem: Path of Radiance	3gjĠ
-Fire Emblem: Radiant Dawn	2gjĠ
-Fire Emblem: Shadow Dragon	3gjĠ
+Fire Emblem: Mystery of the Emblem	2SadgjĠġƉ
+Fire Emblem: New Mystery of the Emblem	3gjĠƉ
+Fire Emblem: Path of Radiance	3gjĠƉ
+Fire Emblem: Radiant Dawn	2gjĠƉ
+Fire Emblem: Shadow Dragon	3gjĠƉ
 Fire Emblem Shadows	3gją
-Fire Emblem: The Binding Blade	3gjĠ
-Fire Emblem: The Sacred Stones	3gjĠ
-Fire Emblem: Thracia 776	3gjĠġ
+Fire Emblem: The Binding Blade	3gjĠƉ
+Fire Emblem: The Sacred Stones	3gjĠƉ
+Fire Emblem: Thracia 776	3gjĠġƉ
 Fire Emblem: Three Houses	2gjĠ
 Fire Emblem: Trading Card Game	3jk
-Fire Emblem Warriors	3gj
-Fire Emblem Warriors: Three Hopes	3gjĠ
+Fire Emblem Warriors	3gjƉ
+Fire Emblem Warriors: Three Hopes	3gjĠƉ
 Fire Engine Ray	3Sd
 The Fire Engine That Disappeared	3fāđ
 The Fire Eternal	3ę
@@ -150,9 +150,9 @@ Fireface	3l
 Fire Fade	3fĄ
 The Fire-Fairy	3l
 The Firefall	3f
-Firefall	3gjğ
+Firefall	3gjğƊ
 Fire Festival	3fĀ
-Firefight	2fgjlăđ
+Firefight	2fgjlăđƊ
 Firefighter	2fgjp
 Firefighter! Daigo of Fire Company M	3M
 Firefighter Daigo: Rescuer in Orange	3M
@@ -162,7 +162,8 @@ Sobanggwan|Firefighters	3fċ
 Fire Fighters	3f
 Firefighters 2: Heroic Mission	3fĀĊ
 Fire Fire Desire	3Ą
-Fireflies	1SflrăĄ
+Fire Flame	3Ɓ
+Fireflies	1SflrăĄŹ
 The Fireflies Are Gone	3fĄ
 Fireflies at El Mozote	3Č
 Fireflies in the Garden	2fă
@@ -170,16 +171,16 @@ Fireflies in the North	3fĀ
 Fireflies in the Sun	3f
 Fireflies: Parth Aur Jugnu	3Sr
 Fireflies: River of Light	3ă
-Fireflight	3e
+Fireflight	3eƞ
 The Fire Flingers	3f
+The Firefly|La luciérnaga	1foăĄďƇ
 Firefly	1fgjlpvĂă
-The Firefly|La luciérnaga	1foăĄď
 Vaga-lume|Firefly	2efpvĥ
 Firefly dreams	3ă
 Firefly Lane	3Sr
 The Firefly of France	3f
 The Firefly of Tough Luck	3fč
-Firefly Online	3gjąĠ
+Firefly Online	3gjąĠƊ
 Firefly Summer	3l
 Firefly Tales The Musical	3u
 Firefly: The Game	3jk
@@ -196,16 +197,16 @@ Fire From Below	3fă
 Fire from the Heartland	3fĄ
 The Fire From Within	3l
 Firegate	3ftĄ
-Firegirl: Hack 'n Splash Rescue DX	3gj
+Firegirl: Hack 'n Splash Rescue DX	3gjƊƌ
 The Fire Gospel	3l
 A Fire Has Been Arranged	3fĊ
-FireHawk	2fgjāċġ
+FireHawk	2fgjāċġƉ
 Fire Hawk: Thexder - The Second Contact	3gj
 Firehead	3fsāċ
-Fireheart	3fĊ
+Fireheart	3fĊƈ
 Fireheart: The Legend of Tadas Blinda|Tadas Blinda. Pradžia	3fĄ
 Fireheart Tiger	3ę
-Firehouse	2SfrĀĊ
+Firehouse	2SfrĀĊƃ
 Firehouse Dog	3fă
 Firehouse Tales	3Sd
 Firehouse USA: Boston	3SrĔ
@@ -231,37 +232,40 @@ Fire in the Night	2fĀĄċ
 Fire in the Oil Depot at San Marcuola	3q
 Fire in the Opera House	3f
 Fire in the San Marcuola Oil Depot	3q
-Fire in the Sky	2fsāđ
 A Fire in the Sky	3fs
+Fire in the Sky	2fsāđ
 Fire in the Steppe	2l
 The Fire In The Stone	3Ā
 Fire in the Straw	3f
 A Fire in the Sun	3lĚ
 Fire in the Thatch	3ě
+The Fire in Your Eyes	3Ž
 Fire Island	2SfrĎď
+Fire/Jericho	3ż
 The Fire Jugglers	3f
 Fire Keeper	3ăĄĊ
-Firekeeper's Daughter	3l
+Firekeeper's Daughter	3lƍ
 The Fire Kimono	3ě
 Fire King	3gjĠ
 Fire Lad	3ĥ
 Fire Leon	3Srĕ
-Firelight	2sāđ
+Firelight	2sāđƇ
 Fire Lily|Tuliliilia	3Ąđ
 Fire Line Hunting	3ć
-Firelord	2gjlę
+Firelord	2gjlęƌ
 Fire Maidens from Outer Space	3fs
 The Fireman	2fl
-Fireman	2SfprĄđĕ
+Fireman	2SfprĄđĕƁ
 O Bombeiro Sam|Fireman Sam	1Sd
-Fireman Sam	2SegjrĞ
+Fireman Sam	2SegjrĞƋ
 Fireman Sam: Alien Alert! The Movie	3fĄ
 Fireman Sam in Action	3ā
-Fireman Save My Child	2fĊ
+Fireman Save My Child	2fĊƇ
 Hoří, má panenko|The Fireman's Ball	2fĊ
 The Fireman's Ball	3Ă
-The Firemen	3gjġ
-The Firemen 2: Pete & Danny	3gjĜ
+Fire Meet Gasoline	3ž
+The Firemen	3gjġƉƌ
+The Firemen 2: Pete & Danny	3gjĜƌ
 The Firemen of Viggiù	3f
 The Firemen's Ball	3f
 Fire Me...Please	3SrĔ
@@ -279,9 +283,10 @@ The Fire of Rice Sheaves	3l
 The Fire of Tandra	3fĀ
 Fire of Waters	3f
 Fire One	3gj
+Fire on Fire	3ž
 Fire on the Amazon	2fāċď
 Fire on the Marmara|Fuego sobre el Marmara	3Ą
-Fire on the Mountain	2flāĚ
+Fire on the Mountain	2flāĚƃ
 Fire on the Plain	3fđ
 The Fire on the Snow	3l
 Fire Over England	2flď
@@ -289,21 +294,21 @@ Fire Over Rome	3f
 Fire Over the Sea	3f
 The Fire Patrol	3f
 Fire Pattern	3l
-Firepower	2fgjsĀāĂċđ
+Firepower	2fgjsĀāĂċđƊ
 Fire Prevention News	3J
 The Fire Prince	3o
 Fireproof	2fă
-Fire Pro Wrestling	3gj
-Fire Pro Wrestling 2	3gj
-Fire Pro Wrestling 2nd Bout	3gj
-Fire ProWrestling 3: Legend Bout	3gj
-Fire Pro Wrestling Combination Tag	3gj
+Fire Pro Wrestling	3gjƉƊƋ
+Fire Pro Wrestling 2	3gjƉƋ
+Fire Pro Wrestling 2nd Bout	3gjƋ
+Fire ProWrestling 3: Legend Bout	3gjƉƋ
+Fire Pro Wrestling Combination Tag	3gjƋ
 Fire Pro Wrestling D	3gj
-Fire Pro Wrestling G	3gjĜ
+Fire Pro Wrestling G	3gjĜƋ
 Fire Pro Wrestling: Iron Slam '96	3gj
 Fire Pro Wrestling Returns	3gjĜĝ
-Fire Pro Wrestling S: 6 Men Scramble	3gj
-Fire Pro Wrestling World	3gjĜĝ
+Fire Pro Wrestling S: 6 Men Scramble	3gjƋ
+Fire Pro Wrestling World	3gjĜĝƊ
 Firequake	3fsĄ
 Fire Quest	3Sgjr
 The Fire-Raiser	3Sr
@@ -317,12 +322,12 @@ Fire Sale	3fĂĊ
 Fire Sea	3lę
 Fire Season	3Ě
 Fire Serpent	3fst
-Fire Shark	3gjĜġ
+Fire Shark	3gjĜġƉƊ
 The Fire Ship	3f
 Fire Shut Up in My Bones	3o
 Fireside Theater	3Sr
 Fires of Azeroth	3lęĚ
-The Fires of Conscience	3f
+The Fires of Conscience	3fƇ
 Fires of Eden	3l
 Fires of Faith	3f
 Fires of Fate	3f
@@ -330,7 +335,7 @@ The Fires of Heaven	3lę
 Fires of Innocence	3f
 Fires of Kuwait	3f
 The Fires of Merlin	3ę
-Fires of Rebellion	3f
+Fires of Rebellion	3fƇ
 Fogos da Primavera|The Fires of Spring	3l
 Fires of St. John	3l
 Fires of Winter	3l
@@ -340,26 +345,27 @@ Fire sonata	3l
 Fire Song	2fĄę
 Nobi|Fires on the Plain	3fČď
 Fires on the Plain	2flĄď
+Fire Squad	3Ɓ
 Fire's Share	3fĂ
 Firestar's Quest	3lę
 A Incendiária|Firestarter	2lęĚ
-Firestarter	2gjsċďđğ
+Firestarter	2gjsċďđğƀƊ
 Firestarter: Rekindled	3Sr
 Firestarter: The Story of Bangarra	3Ą
 Fire & Steel	3jk
 Firestorm	1SadfĀāĄċđĚ
 Nuclear|Firestorm	2ep
 FIRESTORM: LAST STAND AT YELLOWSTONE	3ă
-Firestorm: ThunderHawk 2	3gjĜ
-Firestriker	3gjġ
+Firestorm: ThunderHawk 2	3gjĜƊ
+Firestriker	3gjġƉ
 Fire Study	3ę
 Fires Were Started	3f
-Fires Within	3fā
 Fogos Interiores|The Fires Within	3lĚ
+Fires Within	3fā
 Fire Talker	3fă
-FireTeam	3gj
+FireTeam	3gjƊ
 Fireteam 2200	3gj
-Fireteam Rogue	3gjġ
+Fireteam Rogue	3gjġƉƌ
 A Fire There	3f
 The Fire Thief	3lę
 Firethorn	3ę
@@ -369,35 +375,38 @@ Firetrack	3gj
 Firetrap	2fgjăċ
 The Firetrap	3f
 Fire Tripper	3M
-Fire Truck	3gjĞ
+Fire Truck	3gjĞƋ
 Fire Twister	3fsĄ
+Fire Under My Feet	3ž
 Fire under the Skin	3fĀ
 Fire Under the Snow	3ă
-Fire: Ungh’s Quest	3gj
+Fire: Ungh’s Quest	3gjƉƊƌ
 Fire Up	3Sr
 A Fire Upon the Deep	2lĚ
 Firewalker	2Ċċ
 Firewall	2făċ
 Firewall Ultra	3gjĜğ
 Firewall: Zero Hour	3gjĜğ
-Firewatch	2gjlĚĜ
+Firewatch	2gjlĚĜƉƊ
 Firewater|Tulivesi	3fāđ
 Fire, Water, and Brass Pipes	2f
+Fire Water Burn	3ż
 The Fire When It Comes	3ęĚ
 O que arde|Fire Will Come	2fĄ
 Firewing	3lę
-Fire with Fire	2fĄċ
 Fogo com Fogo|Fire with Fire	3fĀ
+Fire with Fire	2fĄċ
+A Fire Within	3Ě
 Le feu follet|The Fire Within	2f
 The Fire Within	3ę
-A Fire Within	3Ě
 Il fuoco che ti porti dentro|The Fire Within You	3fĊ
 Fire Wolf Pup	3e
+Fire Woman	3ƃ
 Fire Woman: Matoi-gumi	3gj
-Firework	3gjq
+Firework	3gjqƊƌ
 The Firework-Maker's Daughter	3lo
 A Estranheza de Amar|Fireworks	3f
-Fireworks	1SfrāĄĊđĕ
+Fireworks	1SfrāĄĊđĕżƁ
 Fireworks and Darkness	3ęě
 Fireworks, Ferris Wheels and Love	3āĎ
 Fireworks: Nine Profane Pieces	3l
@@ -406,9 +415,10 @@ Fireworks of the City	3Ă
 Umi no hanabi|Fireworks over the Sea	3f
 The Fireworks Wednesday	3fă
 The Fireworks Woman	3fĂ
-Firezone	3gj
+Fire Your Manager	3Ɓ
+Firezone	3gjƊ
 Firildak Family	3fĄ
-The Firing Line	3f
+The Firing Line	3fƇ
 Firing Line With Margaret Hoover|Firing Line	3Sr
 Firingoti	3fā
 The Firing Squad	3fā
@@ -417,7 +427,7 @@ Firkle	3e
 A Firma|The Firm	2Srďđ
 The Firm	2SlrăĔě
 Firmafesten	3fĂ
-Firmament	3gjĜ
+Firmament	3gjĜƊƌ
 The Firmament of the Pleiades	2Slrĕ
 As Firm As A Stone	3fĀ
 Firm Friends	3Sr
@@ -430,9 +440,9 @@ The Firm's Secret	3J
 A Ilha do Desejo|The Firm: Total Body - Complete Aerobic Weight Training	3bfĂ
 Firmus Piett	3p
 F.I.R No. 339/07/06	3f
-Firo and Klawd	3gjĜ
+Firo and Klawd	3gjĜƊƌ
 The First	2SruĔ
-First	3JĀ
+First	3JĀŽ
 The First 100 Years	3f
 The First 48	3SrĔ
 The First 48: Missing Persons	3SrĔ
@@ -444,7 +454,7 @@ The First Adventure	3f
 First Affair	3fĀ
 The First After God	3făČ
 First a Girl	3f
-First Aid	2Selr
+First Aid	2Selrƞ
 First Aiders	3f
 The First Amendment	3făĊ
 First Among Equals	3Sr
@@ -459,16 +469,16 @@ Primeira apologia de Justino Mártir|First Apology of Justin Martyr	3l
 First Appearances	3Sr
 The First Assignment	3fĄ
 The First Attempt	3o
-The First Auto	3f
+The First Auto	3fƇ
 The First Baby	3fĊ
 The First Bad Man	3f
 first bailiff	3p
 First Ball	3fĎ
 The First Basket	3ă
-First Battalion	3gjğĠ
+First Battalion	3gjğĠƊ
 A Primeira Coisa Bela|The First Beautiful Thing	3fĄĊ
 First Bell	3ā
-The First Berserker: Khazan	3gjĜĠ
+The First Berserker: Khazan	3gjĜĠƊ
 First Blood	1ċČ
 I Samuel|First Book of Samuel	1l
 First Born	1SflrĀăĄđęĚĥ
@@ -499,6 +509,7 @@ First Comes Courage	3fČ
 First Communion	3q
 The First Condition	3Ą
 First Contact	1SfjklrĀĚ
+primeiro contato|first contact fiction	3Ɯ
 First Contract	3Ě
 First Cornet Streshniov	3f
 The First Council of Queen Victoria	3q
@@ -507,6 +518,8 @@ First Cow - A Primeira Vaca da América|First Cow	2fĄ
 First Criminal Brigade	3f
 The First Cry	3fă
 First Cut	3Sr
+The First Cut Is the Deepest	2ƃ
+First Date	3Ž
 First Dates	1SrĔ
 First Dates Suomi	3SrĔ
 First Date the Musical	3u
@@ -517,7 +530,9 @@ First Day	3Sr
 First Day First Show	3f
 First Day High	3ă
 The First Day of Freedom	3fČ
+The First Day of Love	3Ż
 The First Day of My Life	3f
+First Day of My Life	3Ž
 The First Day of Spring	3fĊ
 Le premier jour du reste de ta vie|The First Day of the Rest of Your Life	3făĊ
 The First Day of the Twentieth Year	3fĀ
@@ -530,14 +545,15 @@ The First Death of Joana	3bf
 First Debut	3l
 The First Degree	3f
 First Degree	3Sr
-The First Descendant	3gjĜğĠ
+The First Descendant	3gjĜğĠƊ
 First Descent	3fă
 The First Distiller	3l
 Primeiro Doutor|First Doctor	3p
 First Dog	3f
 ...First Do No Harm	3f
+First/Dreams Come True	3ƀ
 The First Eagle	3l
-First Eagles: The Great War 1918	3gj
+First Eagles: The Great War 1918	3gjƊ
 The First Easter Rabbit	3Ĉ
 The First Echelon	3fČ
 The First Eden	3Sr
@@ -588,8 +604,10 @@ The First Hundred Years	3Sfr
 The First Immortal	3l
 First Impressions	2Scru
 First Ink	3fă
+First in Line	3ů
 The First Intimate Contact	3Sflrā
 The First Issue	3Ą
+First It Giveth	3Ž
 First Judge	3p
 first juror	3p
 First Kid	3fāĊ
@@ -607,7 +625,7 @@ The First Lad	3fĊ
 First Ladies: Influence & Image	3Sr
 The First Lady	2SfrĄ
 Primera dama|The First Lady	2SrĖ
-First Lady|The First Lady	2Sfprĕ
+First Lady|The First Lady	2SfprĕƇ
 The First Lady Brendon	3l
 First Lady Michelle Obama	3q
 First Lady of the Revolution	3fĄ
@@ -616,19 +634,19 @@ First Landing	3Ě
 The First Lap	3fĄ
 First Law	3lĚ
 The First Law	3f
-The First Legion	3f
+The First Legion	3fƇ
 First Lensman	3lĚ
 First Lesson	3f
 First Letter First	3Sr
 First Life	3Sr
 First Life of Saint Francis|Vita Beati Francisci	3l
-First Light	2flĄČĚě
+First Light	2flĄČĚěƍ
 Firstlight Noya	3v
 First Light of Dawn	3fă
 The First Line	3fĄ
 First Line	3Sr
 O Primeiro Amor|First Love	2hlr
-First Love	1SflrāĂăĄĊċĎĕ
+First Love	1SflrāĂăĄĊċĎĕżžƀƇ
 Erste Liebe|First Love	3fĂď
 First Love Hatsukoi|First Love	3NSrĕ
 The First Love	3fāď
@@ -646,7 +664,7 @@ The First Love Series	3Ą
 First Love Sisters	3M
 First love unlimited	3fāĎ
 First Love was Born to Fail	3Ā
-First Man	2SrĄďĕ
+First Man	2SrĄďĕž
 Le Premier Homme|The First Man	2l
 The First Man	3fĄ
 The First Man in Rome	3l
@@ -672,7 +690,7 @@ First Movers	3fĄ
 The First Mrs. Fraser	3f
 The First Murder	3fĂ
 First National	3Sr
-The First Night	2flĎ
+The First Night	2flĎż
 First Night	2SfrĄ
 First Night Nerves	3fĄ
 The First Night of My Life	3fāĊ
@@ -688,6 +706,7 @@ O primeiro de maio de 1851|The First of May 1851	3q
 Primeiro dos Caídos|First of the Fallen	3pĥ
 Por Um Ideal|The First of the Few	3f
 First of the Summer Wine	3Scr
+First of the Year	3ž
 First Olympians	3fă
 The First Olympics: Athens 1896	3Sfr
 The First Omen	2ft
@@ -700,10 +719,12 @@ The First Order	3Sd
 First Oscar	3fČ
 First Outlook	3Sr
 First Over Germany	3gj
+First Pain	3Ƅ
 The first passengers	3Ă
 First Performance	3Sr
 First Person	3Sr
 First Person Plural	3l
+First Person Shooter	3Ɓ
 First Person Singular	3l
 The First Phantom	3e
 Primeira Filípica|First Philippic	3l
@@ -718,7 +739,7 @@ The First President of Japan	3M
 First Prize for the Cello	3f
 The First Protector	3Ě
 The First Purge	2Ąċđ
-First Queen	3gjĠġ
+First Queen	3gjĠġƉƊ
 The first Queen	3u
 The First Rains of Spring	3fĄ
 First Rani	3p
@@ -737,7 +758,7 @@ First Romance	3Sr
 First Round Down	3fĄĊ
 First Row Features	3Sr
 The First Rule	3lě
-First Samurai	3gjąġ
+First Samurai	3gjąġƉƊƌ
 The First Season	3fĀ
 Cinta Pertama, Kedua & Ketiga|First, Second & Third Love	3f
 The First Semester	3āĊ
@@ -747,16 +768,20 @@ First Shift	3fċ
 First Shot	2fāđ
 The First Shot	3SrĄ
 First Signature for Ra'na	3Ą
+Big Bang|First Single Album	2SfgjrĀăĊċŽƀƁƊ
 The First Slam Dunk	2Sadf
 First Snow	1fqăĈČđ
-The First Snow	3Ă
+The First Snow	3Ăƀ
 First Snowfall	3fĄ
 The First Snow of Winter	3fĈ
 Primeiras Neves de Francesco Filippini|First Snows	3q
 First Sorrow	3l
 First Spaceship on Venus|Der schweigende Stern	2fsď
-First Squad	2f
+First Squad	2fƈ
 The First Stage of Love	3M
+The First Step: Chapter One	3ƀ
+The First Step: Chapter Three	3ƀ
+The First Step: Chapter Two	3ƀ
 First Steps	3fĀ
 First Steps, after Millet	3q
 First Steps with the Mr. Men	3gj
@@ -773,7 +798,7 @@ First Target	3f
 The First Teacher	2flď
 The First Team	3Scr
 Primeiro diretório telefónico da Cidade de México|First telephone directory of Mexico City	3l
-The First Templar	3gj
+The First Templar	3gjƊƌ
 A Primeira Tentação de Cristo|The First Temptation of Christ	3bfĉ
 First Test	3ę
 The First Texan	3fč
@@ -784,9 +809,9 @@ First Things	3J
 First Things First	3Slr
 First thug	3p
 Primeira Vez|First Time	2fĄ
-The First Time	1fĀāĄĊ
+The First Time	1fĀāĄĊŹ
 Love at First Hiccup|The First Time	3fă
-First Time	3SrĀ
+First Time	3SrĀžƁ
 First Time Around	3ă
 The First Time - Bedingungslose Liebe	3fĄ
 First Time Felon	3fā
@@ -795,13 +820,13 @@ First Time Married	3f
 The First Time on the Grass	3fĂ
 First Time Out	3Scr
 First Timers	3fĄđ
-Os Voluntários|First to Fight	3fČ
+Os Voluntários|First to Fight	3fČƇ
 First to Fight	3Ě
 First to print	3Ą
 First Touch Soccer	3gją
 First to verdens ende|Først til verdens ende	3Sr
-The First Traveling Saleslady	3fč
-The First Tree	3gjĜ
+The First Traveling Saleslady	3fčƇ
+The First Tree	3gjĜƉƊƌ
 The First Trolleybus	3f
 First Tuesday	3Sr
 The First Turn-On!	3fĀĊ
@@ -831,6 +856,7 @@ First Years	3Sr
 First-Year Student	3f
 First You Close Your Eyes	3fĄ
 First, You Cry	3f
+Firth of Fifth	3Żƃ
 The Fir-Tree	2l
 Firuza	3o
 Firuze	3p

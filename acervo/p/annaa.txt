@@ -13,7 +13,7 @@ Anna Accensi	3ES
 Anna Acton	3a
 Anna Adam	1p
 Anna Adamczewska	3E
-Anna Adamis	3W
+Anna Adamis	3Wǵ
 Anna Adamovich	3a
 Anna Adamowicz	3W
 Anna Adams	1W
@@ -23,7 +23,7 @@ Anna Admiraal	3a
 Anna Adriana Everdina Henrietta Ampt	3W
 Anna Adrianou	3Wa
 Anna Aedma	3EU
-Anna Aehling	3EFj
+Anna Aehling	3EFjǣ
 Anna Afanasyeva	3EV
 Anna af Forselles-Schybergson	3p
 Anna A. Filatenko	3cly
@@ -33,7 +33,7 @@ Anna Aglatova	3Om
 Anna Agnarsdóttir	3ě
 Anna Agnes Witsen	3m
 Anna Agrafioti	3E
-Anna Aguilar-Amat	3W
+Anna Aguilar-Amat	3Wǵ
 Anna Aguilera Gassol	3p
 Anna A. Gurina	3cy
 Anna Agustí i Bassa	3ě
@@ -64,7 +64,7 @@ Anna Albek	3E
 Anna Albertano	3W
 Anna Brons|Anna Albertina Brons	3p
 Anna Albinus	3W
-Anna Altschuk|Anna Alchuk	3Wp
+Anna Altschuk|Anna Alchuk	3Wpǵ
 Anna Alcott Pratt	3W
 Anna Borgqvist|Anna Aldrin-Borgqvist	3E
 Anna Aleeva-Stecker	3a
@@ -135,6 +135,7 @@ Anna Andrejevna Gorbushina	3cy
 Anna Andrejewna Gorschkowa|Anna Gorshkova	3a
 Anna Andrejewna Kolomizewa|Anna Kolomiytseva	3a
 Anna Andrejewna Slju	3a
+Anna Andres	1Ǵ
 Anna Andreu	3m
 Anna Andreussi	3E
 Anna Andreyeva	3E
@@ -145,23 +146,23 @@ Anna Andrzejewska	3EX
 Anna and the Barbies	3m
 Anna Anfinogentova	3ě
 Anna Angelica Allegrini	3p
-Anna Angelina Wolfers	3a
+Anna Angelina Wolfers	3aǴ
 Anna Angelopoulos	3W
 Anna Angelova	3E
 Anna Angyal	3W
-Anna Anka	2a
+Anna Anka	2aǴ
 Anna Ankudinova	3E
 Anna Anokhina	3E
 Anna A. Novick	3W
 Anna Anthropy	3Wě
 Anna Antkiewicz	3cl
 Anna Antoinetta Gyllenborg	3W
-Anna Antoinette Weber-van Bosse|Anna Weber-van Bosse	2cly
+Anna Antoinette Weber-van Bosse|Anna Weber-van Bosse	2clyǽ
 Anna Antonenko-Lukonina	3a
 Anna Antonicheva	3n
 Anna Antonova	3EFgj
-Anna Antonovska	3W
-Anna Anvegård	2EFj
+Anna Antonovska	3Wǵ
+Anna Anvegård	2EFjǮ
 Anna Aparicio Catala	3WĴ
 Anna Apostolaki	3c
 Anna Apostolakis	3a
@@ -223,7 +224,8 @@ Anna Auředníčková	3W
 Anna Austen Lefroy|Anna Austen	3W
 Anna Autran	3w
 Anna Auvinen	3EFj
-Anna Auziņa	3Wp
+Anna Auziņa	3Wpǵ
+Anna Avakjanová	3Ǵ
 Anna Avanzini	3EG
 Anna Avdeyeva	3Eī
 Anna Avenirova	3cl
