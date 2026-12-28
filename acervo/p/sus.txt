@@ -1,12 +1,12 @@
 SUS4	3mđ
-Susa	3ȇ
+Susa	3Ȅ
 Susa Bobke	3E
 Susagna Molgosa	3a
 Susakifumio	3m
 Susal Thewjan de Silva	3EX
 Susa Meyer	3am
 Su. Samuthiram	3W
-Susan	3mȏ
+Susan	3mȌ
 Susana|Shushanik|Susanna	2mėǻ
 Susana Abaitua	3a
 Susana Abdulmajid	3a
@@ -55,7 +55,7 @@ Susana Carro Fernández	3f
 Susana Castellanos De Zubiría	3W
 Susana Cella	3W
 Susan Aceron	3a
-Susana Chávez	3Wěǵ
+Susana Chávez	3Wě
 Susana Chavez-Silverman	3W
 Susan Ackerman	3cy
 Susana Clement	3Eī
@@ -75,7 +75,7 @@ Susana Dans	3a
 Susan Addison	3m
 Susana Decibe	3ě
 Susana de la Puente	3ě
-Susana de Noronha	3Wcěǵ
+Susana de Noronha	3Wcě
 Susana de Roma|Saint Susanna	3ėǻ
 Susana de Sousa Dias	3d
 Susana Diazayas	3aǴ
@@ -113,7 +113,7 @@ Susana García Fuertes	3r
 Susana Gaspar	3Om
 Susana Germade	3m
 Suana Gertopán|Susana Gertopán	3W
-Susana Giménez	2aǴ
+Susana Giménez	2a
 Susana Giqueaux	3W
 Susana Gisbert Grifo	3W
 Susan Aglukark	3m
@@ -254,7 +254,7 @@ Susana Rodríguez Gacio	3EĔ
 Susana Rodríguez González	3EV
 Susana Rojas	3ETa
 Susana Romano Sued	3W
-Susana Romero	3EaǴ
+Susana Romero	3Ea
 Susana Roselló	3s
 Susana Rossberg	3d
 Susana Rostagnol	3cě
@@ -325,7 +325,7 @@ Susan Bae	3o
 Susan Bailey	1Ĕ
 Susan Baker	1an
 Susan Baker Empson	3clt
-Susan Banda	3EFjǪǯ
+Susan Banda	3EFjǪ
 Susan Bandecchi	3ET
 Susan Band Horwitz	3cly
 Susan Banh	3cl
@@ -342,7 +342,7 @@ Susan Batson	3WaǷ
 Susan Batten	3a
 Susan Battye	3W
 Susan Baur	3Wě
-Susan Bay	3adǴǷ
+Susan Bay	3adǷ
 Susan Bayly	3cě
 Susan B. Butts	3cl
 Susan B. Colley	3cly
@@ -532,8 +532,6 @@ Susan de Boer	3W
 Susan Deer Cloud	3W
 Susan DeFreitas	3W
 Susan Delano McKelvey	3clyě
-Susan Mayer|Susan Delfino	2EǴ
-Susan Dell	3Ǵ
 Susan del Perú	3m
 Susan DeMattei	3EĬ
 Susan Denberg	3a
@@ -542,7 +540,7 @@ Susan Dennard	3Wcly
 Susan Devlin	3E
 Susan Devoy	3E
 Susan Dew Hoff	3Ĕ
-Susan Dey	2aǴǷ
+Susan Dey	2aǷ
 Susan D. Gillespie	3cě
 Susan D. Greenbaum	3c
 Susan D. Healy	3cly
@@ -598,7 +596,7 @@ Susan Egan	2amǷ
 Susan Egelstaff	3E
 Susan Egoavil	3EV
 Susan E. Halbert	3cy
-Susan E. Hinton|S. E. Hinton	2WaĴǷ
+Susan E. Hinton|S. E. Hinton	2WaĴ
 Susan Einbinder	3ě
 Susan Eisenbach	3cl
 Susan Eisenberg	3aǷ
@@ -757,7 +755,7 @@ Susan Hawthorne	3Wǵ
 Sue Hay-Carr|Susan Hay	3E
 Susan Hayhurst	3Ĕ
 Susan Haynes	3m
-Susan Hayward	1ĶǴ
+Susan Hayward	1Ķ
 Susan H. Brawley	3cly
 Sue Hearnshaw|Susan Hearnshaw	3E
 Susan Hefuna	3s
@@ -766,7 +764,7 @@ Susan Helper	3W
 Susan Hemingway	3a
 Susan Hendl	3n
 Susan Hendrik van Sitteren	3r
-Susan Henning	3aǴ
+Susan Henning	3a
 Susan Henry	1cy
 Susan Herbert	1p
 Susan Hermiller	3clt
@@ -782,7 +780,7 @@ Susan H. Marshall	1clt
 Susan H. McDaniel	3Ĕě
 Susan Hockey	3cl
 Susan Hockfield	3cy
-Susan Hoecke	3aǴ
+Susan Hoecke	3a
 Susan Hogan	3aě
 Susan Holbrook	3W
 Susan Holloway Scott	3W
@@ -798,7 +796,6 @@ Susan Howatch	3W
 Susan Howe	3Wǵ
 Susan Howson	3cltě
 Susan H. Rodger	3cl
-Susan Hsu	3Ǵ
 Susan Huang	1m
 Susan Hubbard	3W
 Susan Huber	3a
@@ -1024,6 +1021,7 @@ Susan Mathies	3Eī
 Susan Matsui	3WmĴ
 Susan Maughan	3m
 Susan Maxman	3r
+Susan Mayer	2E
 Susan May Pratt	3aǷ
 Susan M. Boyer	3W
 Susan M. Boyetchko	3cly
@@ -1118,7 +1116,7 @@ Susan Musgrave	3WĴǵ
 Susan Muskee	3Wa
 Susan Muwonge	3EP
 Susan Myra Kingsbury	3ě
-Susanna	3ȍȏ
+Susanna	3ȊȌ
 Susanna Abramovna Rozanova	3cl
 Susanna Acheampong	3cy
 Susanna Adams Winn	3p
@@ -1202,13 +1200,12 @@ Susanna Fournier	3Wa
 Susanna Gaboyan	3EX
 Susanna Gartmayer	3m
 Susanna Georgievskaya	3WĴ
-Susanna Ginesta Coll	3ǲ
 Susanna Grann	3W
 Susanna Gregory	3Wcly
 Susanna Gross	3EW
-Susannah	3Ȋ
+Susannah	3ȇ
 Susanna Haavisto	3am
-Susanna Hall	3WĔǵ
+Susanna Hall	3WĔ
 Susanna Hanan	3m
 Susanna Hansen	3EFj
 Susanna Happonen	3W
@@ -1284,7 +1281,7 @@ Susannah Spurgeon	3W
 Susannah Stacey	3W
 Susannah Townsend	3E
 Susanna Huckstep	3Ǵ
-Susanna Hunt	3amǴ
+Susanna Hunt	3am
 Susannah Valentine Aldrich	3W
 Susannah Waters	3OWm
 Susannah Willard Johnson	3Wě
@@ -1324,7 +1321,7 @@ Susanna Kylä-Kause	3E
 Susanna Lau	3ǲ
 Susanna Laurila	3EĬ
 Susanna Lee	3ET
-Susanna Lehtinen	3EFjǭ
+Susanna Lehtinen	3EFj
 Susanna Leinonen	3n
 Susanna Lindberg	3f
 Susanna Lindeborg	3m
@@ -1336,7 +1333,7 @@ Susanna Lo	3d
 Susanna Lomheim Solem	3W
 Susanna López-Legentil	3cly
 Susanna Louise Patteson	3W
-Susan Nalugwa Kiguli	3Wǵ
+Susan Nalugwa Kiguli	3W
 Susanna Lundin	3W
 Susanna Mälkki	2m
 Susan Namangale	3EX
@@ -1358,7 +1355,7 @@ Susanna Mkrtchyan	3p
 Susanna Moncayo	3Om
 Susanna Montgomery, Countess of Eglinton	3W
 Susanna Moodie	3WpĴǵ
-Susanna Moore	3WaǴ
+Susanna Moore	3Wa
 Susanna Mountfort	3a
 Susanna Nerantzi	3m
 Susanna Nevala	3E
@@ -1422,7 +1419,6 @@ Susanna Schwager	3W
 Susanna S. Epp	3clt
 Susanna Shanklin Browne	3W
 Susanna Siegel	3f
-Susanna Silvander-Rosti	3ǲ
 Susanna Simon	3a
 Súsanna Skylv Sørensen	3ESī
 Susanna Snellman	3a
@@ -1497,7 +1493,7 @@ Susanne Andersen	3EĬ
 Susanne Antonetta	3Wǵ
 Susanne A. Schneider	3Ĕ
 Susanne Astrup Madsen	3E
-Susanne Augustesen	3CEFjǮ
+Susanne Augustesen	3CEFj
 Susanne Ayoub	3W
 Susanne Bach	3W
 Susanne Bandemer	3W
@@ -1534,7 +1530,7 @@ Susanne Birkmeyer	3n
 Susanne Bisovsky	3ep
 Susanne Biundo-Stephan	3cl
 Susanne Bjarneborg	3EFj
-Susanne Blakeslee	2amǳǷ
+Susanne Blakeslee	2amǷ
 Susanne Blech	3m
 Susanne Blumenthal	3hm
 Susanne Bobzien	3f
@@ -1623,7 +1619,7 @@ Susanne Faschon	3W
 Susanne Felicitas Wolf	3W
 Susanne Fellner	3E
 Susanne Fengler	3Wcl
-Susanne Feust-Göthe	3Oamǳ
+Susanne Feust-Göthe	3Oam
 Susanne Finken	3WĴ
 Susanne Fink-Koch	3E
 Susanne Fischer	3W
@@ -1715,7 +1711,7 @@ Susanne Hoss	3a
 Susanne H. Osterling	3E
 Susanne Hou	3m
 Susanne Huber	3a
-Susanne Hueber	3aǴ
+Susanne Hueber	3a
 Susanne Hunger|Susanne King-Jones	3cly
 Susanne Husemann	3p
 Susanne Hüttemeister	3cl
@@ -1858,7 +1854,7 @@ Susanne M. Hoffmann	3Wcl
 Susanne Michel	3a
 Susanne Miller	3ě
 Susanne Mischke	3WaĴ
-Susanne Moberg	3EFjǮ
+Susanne Moberg	3EFj
 Susanne Möbuß	3f
 Susanne Moebus	3cly
 Susanne Moll	3E
@@ -2032,7 +2028,6 @@ Susanne Theel	3E
 Susanne Theil	3a
 Susanne Themlitz	3ps
 Susanne Thienel	3ES
-Susanne Thörngren	3Ǵ
 Susanne Thorson	3a
 Susanne Tremper	3am
 Susanne Trögele	3EFjǣ
@@ -2078,10 +2073,10 @@ Susanne Wenzel	3E
 Susanne Werner	3EFjǣ
 Susanne Wess	3W
 Susanne Westerlund	3m
-Susanne Westford	3aǳ
+Susanne Westford	3a
 Susanne Wetteskog	3E
 Susanne Wetzel	3cl
-Susanne Widl	3aǴ
+Susanne Widl	3a
 Susanne Wiebe	3e
 Susanne Wiedmer	3cl
 Susanne Wigene	3E
@@ -2131,7 +2126,6 @@ Susann Rosemann	3c
 Susann Schimk	3d
 Susann Singer	3E
 Susann Sitzler	3W
-Susann Stoss	3Ǵ
 Susann Sundkvist	3Eī
 Susann Thiede	3a
 Susann Toni Wagner	3a
@@ -2192,7 +2186,7 @@ Susan Pickett	3m
 Susan Pinker	3ě
 Susan Pitt	3EN
 Susan Piver	3W
-Susan Player	3aǴ
+Susan Player	3a
 Susan Playfair	3W
 Susan Pleydell	3W
 Susan Point	3s
@@ -2240,7 +2234,7 @@ Susan Roaf	3W
 Susan RoAne	3W
 Susan Roberts	1ENOm
 Susan Robinson Fruchtl	3EK
-Susan Roces	3aǳ
+Susan Roces	3a
 Susan Rogers Cooper	1W
 Susan Rojcewicz	3EK
 Susan Rollinson	3ET
@@ -2258,7 +2252,7 @@ Susan Ruttan	3aǷ
 Susan Ruusunen	3W
 Susan Wolf|Susan R. Wolf	1f
 Susan Sackett	3W
-Susan Saint James	2aǴǷ
+Susan Saint James	2aǷ
 Susan Sallis	3W
 Susan Salms-Moss	3m
 Susan Sameh	3a
@@ -2282,7 +2276,7 @@ Susan Scott	1Edī
 Susan Scutti	3W
 Susan Seaforth Hayes	3a
 Susan Seestrom	3cl
-Susan Seidelman	2adǷ
+Susan Seidelman	2ad
 Susan Seipel	3E
 Susan Seitz	3E
 Susan Sellers	3W
@@ -2326,7 +2320,7 @@ Susan Sloan	3EN
 Susan Sloane	3ET
 Susan Small	3E
 Susan Smalley	3Ĕ
-Susan Smit	3WǴ
+Susan Smit	3W
 Susan Smith	1ENSW
 Susan Smith-Walsh	3Eī
 Susan Smythies	3W
@@ -2425,7 +2419,7 @@ Susan Tuttle	3ES
 Susan Twist	3a
 Susanty Manuhutu	3rǴ
 Susan Tyrrell	2aǷ
-Susanu	3ȇ
+Susanu	3Ȅ
 Susan Ulrich	1E
 Susan Ursitti	3a
 Susan Ustin	3cly
@@ -2512,7 +2506,7 @@ Susa Saukko	3amĨ
 Susa Walter	3p
 Susaye Greene	3m
 Susa Young Gates	3Wě
-Suschenko	3ȇ
+Suschenko	3Ȅ
 Suschinsky Peter	3cy
 Suschinsky Peter Petrovich	3c
 Suse Broyde	3cly
@@ -2533,7 +2527,7 @@ Suse Pfeilstücker	3W
 Suse Preisser	3n
 Suseri Ota	3m
 Suse Schmidt-Eschke	3p
-Susette	3ȏ
+Susette	3Ȍ
 Suzette Gontard|Susette Gontard	3W
 Susette Harriet Lloyd|Susette Harriet Smith	3W
 Susette Hauptmann	3mp
@@ -2566,7 +2560,6 @@ Sushanto Mojumder	3W
 Sushanto Tripura	3EF
 Sushant Saxena	3E
 Sushant Singh	3a
-Sushant Singh Rajput	2Ǵ
 Su Shao-lien	3W
 Sucharat Manaying|Sushar Manaying	3a
 Susheela Burford	3c
@@ -2597,7 +2590,7 @@ Sushila Yawalkar	3ps
 Sushil Bhattacharya	3CEFǬ
 Sushil Bose	3E
 Sushil Chandra Srivastava	3cy
-Sushil Chhetri	3aǴ
+Sushil Chhetri	3a
 Sushil Jajodia	3c
 Sushil Jana	3W
 Sushil Kapoor	3E
@@ -2628,13 +2621,13 @@ Sushil Uzir	3E
 Sushin Shyam	3mē
 Sushi Ramen Riku	3ǲ
 Sushital Ray Chowdhary	3W
-Sushko	3ȇ
+Sushko	3Ȅ
 Sushma Ahuja|Sushmaa Roshan Ahuja	3Wd
 Sushma Deshpande	3a
 Sushma Devi	3Eī
 Sushma Jansari	3ě
 Sushma Joshi	3W
-Sushma Karki	3aǴ
+Sushma Karki	3a
 Sushma K. Rao	3a
 Sushma Nair	3a
 Sushma Raj	3a
@@ -2660,7 +2653,6 @@ Sushmita Nepal	3E
 Sushmita Pawar	3E
 Sushmita Rai	3EU
 Sushmita Ruj	3cl
-Sushmita Sen	1Ǵ
 Sushmit Ghosh	3d
 Sushmitha Bhat	3a
 Sushmitha Singha Roy	3Eī
@@ -2673,11 +2665,11 @@ Su-Shu Huang	3c
 Su Shulin	3c
 Su Shun	3EFǬ
 Su Shun Lai	3a
-Su Shunqin	3Wěǵ
+Su Shunqin	3Wě
 Su Shunyuan	3W
 Su Shuyang	3W
 Sushy	3m
-Susi	3ȇ
+Susi	3Ȅ
 Susi Aeberhard	3Wm
 Susi Alvarado	3W
 Susianna Kentikian	2EUa
@@ -2727,7 +2719,6 @@ Susie Ibarra	3mĀ
 Susie Jaeger	3ET
 Susie Kang	3amĒ
 Susie King Taylor|Susie Taylor	3W
-Susi El	3Ǵ
 Susie Laska	3E
 Susie Lewis	3a
 Susie Marcroft	3s
@@ -2837,15 +2828,15 @@ Suska Berger	3EK
 Suske Henderickx	3m
 Susku Ekim Kaya	3ad
 Suslaidy Girat	3Eī
-Susloparov	3ȇ
-Suslov	3ȇ
-Șușman	3ȇ
+Susloparov	3Ȅ
+Suslov	3Ȅ
+Șușman	3Ȅ
 Susman Kiselgof	3Wcě
 Susmann Galant	3Ĕ
-Šušmelj	3ȇ
+Šušmelj	3Ȅ
 Susmesh Chandroth	3Wd
 Susmita Bagchi	3W
-Susmita Basu Majumdar	3Wǵ
+Susmita Basu Majumdar	3W
 Susmita Bose	3cl
 Susmita Chatterjee	3a
 Susmita Das	3m
@@ -2853,7 +2844,7 @@ Susmita Rath	3W
 Susmit Bose	3m
 Susmitha Prabhakaran	3a
 Susmit Sen	3m
-Sušnik	3ȇ
+Sušnik	3Ȅ
 Süsən Məcidova	3a
 Suso33	3p
 Suso Bahamonde	3W
@@ -2872,10 +2863,10 @@ Suso León	3s
 Su Soley	3m
 Suso Lista	3W
 Suso López Gaioso	3W
-Suso Moinhos	3Wǵ
+Suso Moinhos	3W
 Suso Moure	3EFǦ
 Suso Mourelo	3W
-Su Song	2WcfrtyĔǵ
+Su Song	2WcfrtyĔ
 Suso Pensado	3W
 Suso Reixach	3m
 Suso Saiz	3m
@@ -2886,15 +2877,14 @@ Suspekt	3m
 Susperia	2m
 Suspiria Franklyn	3amķ
 Suspyre	3m
-Süß	3Ȃ
+Süß	3ǿ
 Sussa Lavonen	3W
-Sussan	3Ȋ
 Sussan Deyhim	3admn
 Sussanne Khan	3e
 Sussan Nourshargh	3cl
 Sussan Taunton	3a
 Susse Budde	3a
-Süßemilch	3Ȃ
+Süßemilch	3ǿ
 Susse Wold	3am
 Sus S. Hardjono	3W
 Sussi Bech	3W
@@ -2907,31 +2897,31 @@ Sussie Weinold	3d
 Süsskind Raschkow	3W
 Süßkind von Trimberg	3Wmǵ
 Sus Slaets	3a
-Sussman	3Ȃ
-Süßmann	3Ȃ
+Sussman	3ǿ
+Süßmann	3ǿ
 Süßmann Muntner	3Ĕě
-Süßmilch	3Ȃ
-Süssmuth	2Ȃ
+Süßmilch	3ǿ
+Süssmuth	2ǿ
 Sussumu Hirata	3ĳ
 Sussy	3m
 Sussy Vargas Alvarado	3p
-Šuštar	3ȇ
+Šuštar	3Ȅ
 Suste Bonnén	3s
-Šuster	3ȇ
+Šuster	3Ȅ
 Suster Bertken	3WmǵǼ
-Süsterhenn	3Ȃ
-Šušterič	3ȇ
-Šušteršič	3ȇ
-César La Paglia|The Sustitute	3EFĦǘǯ
-Šustr	3Ȃ
+Süsterhenn	3ǿ
+Šušterič	3Ȅ
+Šušteršič	3Ȅ
+César La Paglia|The Sustitute	3EFĦǘ
+Šustr	3ǿ
 Sustraia	36m
 Sustrai Colina	3Wm
-Sustris	3Ȃȉ
+Sustris	3ǿȆ
 Su Su Bobien	3m
 Susuca Mak	3a
 Susugu Yoshida	3W
 Susumi Hosoya	3ES
-Susumu	3ȋ
+Susumu	3Ȉ
 Susumu Abe	3W
 Susumu Aikawa	3EĮ
 Susumu Aizawa	3EĮ
@@ -2954,7 +2944,7 @@ Susumu Hani	3d
 Susumu Hara	3Eī
 Susumu Hayashi	3ct
 Susumu Hirano	3E
-Susumu Hirasawa	3muĒĨķȀ
+Susumu Hirasawa	3muĒĨķ
 Susumu Hiromoto	3p
 Susumu Honma	3a
 Susumu Hoshina	3EĪ
@@ -3094,7 +3084,7 @@ Susy Cassinova	3EFjǫ
 Susy Clemens	3W
 Susy del Carril	3a
 Susy Delgado	3Wǵ
-Susy Del Giudice	3aǳ
+Susy Del Giudice	3a
 Susy Delmas	3EK
 Susy de Pompert	3m
 Susy Derqui	3a
@@ -3104,7 +3094,7 @@ Susy Dorn	3WmĴ
 Susy Elisabeth Maync	3W
 Susy Freitas	3qwĲ
 Susy Fuentes Bazán	3cly
-Susy Kane	3amǳ
+Susy Kane	3am
 Susy Kent	3a
 Susy Laude	3ad
 Susy Leiva	3am

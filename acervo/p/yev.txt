@@ -18,8 +18,8 @@ Yevdokiia Holoborodko	3cl
 Yevdokiia Makarivna Bohach	3p
 Yevdokiia Mykhailivna Sliusar	3s
 Yevdokiia Usykova	3p
-Yevdokimov	3ȇ
-Yevdokiya	3Ȍ
+Yevdokimov	3Ȅ
+Yevdokiya	3ȉ
 Yevdokiya Bakunina	3p
 Yevdokiya Bobrovska	3a
 Yevdokiya Butovskaya	3cl
@@ -35,10 +35,10 @@ Yevdokiya Nagrodskaya	3W
 Yevdokiya Ozhina	3o
 Jewdokija Dmitrijewna Turtschaninowa|Yevdokiya Turchaninova	3a
 Yevdokiya Vasilyeva	3Eī
-Yevdokymenko	3ȇ
-Yevdokymov	3ȇ
+Yevdokymenko	3Ȅ
+Yevdokymov	3Ȅ
 Yevenko Viktor Ivanovich	3p
-Yevets	3ȇ
+Yevets	3Ȅ
 Yevfimiy Vasilyevich Putyatin	3Q
 Yevfimy Malov	3c
 Yevfimy Setsinsky	3cě
@@ -69,8 +69,8 @@ Yevgenia Pobedimova	3cly
 Yevgenia Polyakova|Yevgeniya Polyakova	2E
 Yevgenia Savranska	3ET
 Yevgenia Schwartz	3cl
-Yevgeni Balyaikin	3EFǯ
-Yevgeni Bashkirov	3EFǯ
+Yevgeni Balyaikin	3EF
+Yevgeni Bashkirov	3EF
 Yevgeni Bauer	2dp
 Yevgeni Bazarov	3Ĕ
 Yevgeni Belashov	3EF
@@ -117,7 +117,7 @@ Yevgeni Fofanov	3E
 Yevgeni Fokin	3CEFg
 Jewgeni Fridman|Yevgeni Fridman	3ad
 Yevgeni Frolov	3EF
-Yevgeni Gapon	3EFǭ
+Yevgeni Gapon	3EF
 Yevgeni Garagulya	3EFg
 Yevgeni Garanin	3E
 Yevgeni Gavrilov	3EF
@@ -145,10 +145,10 @@ Yevgenii Mykhailenko	3EU
 Yevgeni Ivanov-Barkov	3d
 Yevgeny Ivanovsky|Yevgeni Ivanovski	3ĝ
 Yevgeni Izvekov	3EF
-Yevgeni Kabayev	3EFǮ
+Yevgeni Kabayev	3EF
 Yevgeni Kachan	3EF
 Yevgeni Kalabushkin	3E
-Yevgeni Kaleshin	3CEFǭ
+Yevgeni Kaleshin	3CEF
 Yevgeni Kalinin	3EFg
 Yevgeni Kaloshin	3EF
 Yevgeni Karelov	3d
@@ -159,8 +159,8 @@ Yevgeni Kashentsev	3EF
 Yevgeni Kashnikov	3E
 Yevgeni Kasyanenko	3EF
 Yevgeni Kazadayev	3EF
-Jevgeni Harin|Yevgeni Kharin	3EFǯ
-Yevgeni Kharlachyov	3CEFǯ
+Jevgeni Harin|Yevgeni Kharin	3EF
+Yevgeni Kharlachyov	3CEF
 Yevgeni Kharlanov	3CEF
 Yevgeni Khlebodarov	3EF
 Yevgeni Khokhlov	3EF
@@ -185,7 +185,7 @@ Yevgeni Korolkov	3EG
 Yevgeni Korotayev	3EF
 Yevgeni Korovin	3cy
 Yevgeni Koval	3EF
-Yevgeni Kozlov	3EFǮ
+Yevgeni Kozlov	3EF
 Yevgeni Kranatov	3EFg
 Yevgeni Krivonogov	3E
 Yevgeni Krutov	3EF
@@ -199,7 +199,7 @@ Yevgeni Kurdus	3EF
 Yevgeni Kuritsyn	3EF
 Yevgeni Kuveko	3E
 Yevgeni Kuzka	3EF
-Yevgeni Kuznetsov	2CEFǯ
+Yevgeni Kuznetsov	2CEF
 Yevgeni Landyrev	3CEF
 Yevgeni Latyshonok	3EFg
 Yevgeni Lebedev	3Ea
@@ -208,7 +208,7 @@ Yevgeni Lisovets	3E
 Yevgeni Livshits	3a
 Yevgeni Loiferman	3E
 Yevgeni Losev	3CEF
-Yevgeni Lutsenko	3EFǮ
+Yevgeni Lutsenko	3EF
 Yevgeni Lyamtsev	3EF
 Yevgeni Lymansky	3E
 Yevgeni Lyubimov	3E
@@ -221,7 +221,7 @@ Yevgeni Malofeyev	3EFg
 Yevgeni Malov	3EF
 Yevgeni Margoulis	3EF
 Yevgeni Marichev	3EF
-Yevgeni Markov	3EFǮ
+Yevgeni Markov	3EF
 Yevgeni Martyanov	3CEF
 Yevgeni Maslov	3CEF
 Yevgeni Matrakhov	3EF
@@ -267,7 +267,7 @@ Yevgeni Pavlov	3E
 Yevgeni Pchelintsev	3EF
 Yevgeni Perevertailo	3CEF
 Yevgeni Perov	3a
-Yevgeni Pesegov	3EFǯ
+Yevgeni Pesegov	3EF
 Yevgeni Pesikov	3EF
 Yevgeni Petrikov	3E
 Yevgeni Petrov	3E
@@ -314,7 +314,7 @@ Yevgeni Shiffers	3Wdf
 Yevgeni Shipitsin	3EF
 Yevgeni Shipovskiy	3EF
 Yevgeni Shkilov	3CEF
-Yevgeni Shlyakov	3EFǭ
+Yevgeni Shlyakov	3EF
 Yevgeni Shneider	3d
 Yevgeni Shpedt	3EF
 Yevgeni Shurko	3CEF
@@ -344,7 +344,7 @@ Yevgeni Sychenko	3E
 Yevgeni Sysoyev	3E
 Yevgeni Tarakanov	3EF
 Yevgeni Taranov	3E
-Yevgeniy Tarasov|Yevgeni Tarasov	3EFǬǮ
+Yevgeniy Tarasov|Yevgeni Tarasov	3EFǬ
 Yevgeni Tarasov	3E
 Yevgeni Tatarinov	3EF
 Yevgeni Titov	3EF
@@ -360,13 +360,13 @@ Yevgeni Ukolov	3EF
 Yevgeni Urbansky	3a
 Yevgeni Ushakov	3EF
 Yevgeni Ushkov	3E
-Yevgeni Varlamov	3CEFǭ
+Yevgeni Varlamov	3CEF
 Yevgeni Vasilyevich Chernyshov|Yevgeny Chernyshyov	3E
 Yevgeni Vasilyevich Frolov	3EU
 Yevgeni Viktorovich Alekseyev	3EF
 Yevgeni Viktorovich Karev	3EF
 Yevgeni Vladimirovich Korolyov	3EF
-Yevgeni Vladislavovich Osipov	3EFǭ
+Yevgeni Vladislavovich Osipov	3EF
 Yevgeni Volkov	3E
 Yevgeni Volokhin	3E
 Yevgeniya Abelyuk	3cl
@@ -387,7 +387,7 @@ Yevgeniya Dmitriyeva	3a
 Yevgeniya Dodina|Evgenia Dodina	3a
 Yevgeniya Dolinyuk	3W
 Yevgeniya Frolova	3W
-Yevgeniy Ageev	3Wǵ
+Yevgeniy Ageev	3W
 Jewgenija Konstantinowna Gluschenko|Yevgeniya Glushenko	3a
 Evgeniia Golovina|Yevgeniya Golovina	3E
 Yevgeniya Golovnya	3d
@@ -410,7 +410,6 @@ Yevgeniya Kuzmina	3E
 Eugenia Kuznetsova|Yevgeniya Kuznetsova	3EGWcl
 Yevgeniya Kuznetsova	3E
 Yevgeniya Lamonova	3E
-Jewgenija Wassiljewna Lapowa|Yevgeniya Lapova	3aǴ
 Yevgeniya Latkina	3E
 Yevgeniy Aldonin|Evgeni Aldonin	2CEFǯ
 Yevgeniy Aleksandrovich Derzhinsky	3cy
@@ -505,7 +504,7 @@ Yevgeniy Ilyich Kachanov	3cy
 Yevgeniy Ivanenko|Jaŭhien Ivanienka	3EFg
 Yevgeniy Ivkovich	3Wa
 Yevgeniy Karpov	3Eī
-Yevgeniy Klopotskiy	3EFǭ
+Yevgeniy Klopotskiy	3EF
 Yevgeniy Kochnev	3EFǬ
 Yevgeniy Koreshkov	3E
 Yevgeniy Korotovskiy	3Eī
@@ -554,7 +553,7 @@ Yevgeniy Ryzhkov	3EN
 Yevgeniy Semenchuk	3EF
 Yevgeniy Sharlat	3m
 Yevgeniy Sharmin	3Eī
-Yevgeniy Shevchenko	3EFǮ
+Yevgeniy Shevchenko	3EF
 Yevgeniy Shidlovskiy	3EF
 Yevgeniy Shubin	3Eī
 Yevgeniy Skyba	3EF
@@ -571,7 +570,7 @@ Yevgeniy Yakovlev	3EĬ
 Yevgeniy Yarovenko|Yevhen Yarovenko	3CEFǬǭ
 Yevgeniy Yefimov	3EFǬ
 Yevgeniy Yegorov	3E
-Yevgeniy Yelezarenko	3EFǯ
+Yevgeniy Yelezarenko	3EF
 Yevgeniy Yevstigneyev	2a
 Yevgeniy Yevsyukov	3Eī
 Yevgeniy Yudchits	3EF
@@ -603,7 +602,7 @@ Yevgen Murzin	3EK
 Yevgen Pavlovich Kopylov	3cy
 Yevgen Rogachov	3EF
 Yevgen Shvydkyi	3EF
-Jewgeni|Yevgeny	3Ȍ
+Jewgeni|Yevgeny	3ȉ
 Yevgeny Abakumov	3cy
 Yevgeny Ablin	3p
 Yevgeny Abrosimov	3EF
@@ -664,7 +663,7 @@ Yevgeny Ben	1W
 Yevgeny Berdnikov	3c
 Yevgeny Berezovsky	3E
 Yevgeny Berun	3EF
-Yevgeny Beryozkin	3EFǯ
+Yevgeny Beryozkin	3EF
 Yevgeny Bezruchenko	3EN
 Yevgeny Blazheyevsky	3W
 Yevgeny Bliznyak	3c
@@ -742,7 +741,7 @@ Yevgeny Fomin	3EFm
 Yevgeny Fominov	3p
 Yevgeny Frolov	3EF
 Ievguêni Fiódorov|Yevgeny Fyodorov	3c
-Yevgeny Fyodorov	2EQWacmrēǵ
+Yevgeny Fyodorov	2EQWacmrē
 Yevgeny Gabrilovich	3WmĨ
 Yevgeny Galunov	3p
 Yevgeny Ganelin	3a
@@ -811,7 +810,7 @@ Yevgeny Kamenkovich	3W
 Yevgeny Kaminsky	3W
 Yevgeny Karatygin	3W
 Yevgeny Karelskikh	3a
-Yevgeny Karlov	3Wǵ
+Yevgeny Karlov	3W
 Yevgeny Karus	3c
 Yevgeny Kashin	3EF
 Yevgeny Kasimov	3Wǵ
@@ -912,7 +911,7 @@ Yevgeny Lavrentyev	3ad
 Yevgeny Lazarev	3W
 Yevgeny Ledin	3c
 Yevgeny Lemeshonok	3a
-Yevgeny Leonov	1aǳ
+Yevgeny Leonov	1a
 Yevgeny Leonov-Gladyshev	3ad
 Yevgeny Lepkovsky	3a
 Yevgeny Lesin	3Wǵ
@@ -1031,11 +1030,11 @@ Yevgeny Platokhin	3a
 Yevgeny Poleyev	3E
 Yevgeny Polyakov	3c
 Yevgeny Pomazan	3EFg
-Yevgeny Ponasenkov	3Wmǲ
+Yevgeny Ponasenkov	3Wm
 Yevgeny Popov	2EWac
 Yevgeny Posadskov	3E
 Eugène Pospolitaki|Yevgeny Pospolitaki	3p
-Yevgeny Postnikov	3EFǬǭ
+Yevgeny Postnikov	3EFǬ
 Yevgeny Primakov|Evgeny Primakov	2ěǽ
 Yevgeny Prokhin	3E
 Yevgeny Pronin	3am
@@ -1078,11 +1077,11 @@ Yevgeny Samsonov	3EFSg
 Yevgeny Sanarov	3E
 Yevgeny Satanovsky	3ě
 Yevgeny Savchenko	3ě
-Yevgeny Savin	3EFǮǲ
+Yevgeny Savin	3EFǮ
 Yevgeny Savitsky	3W
 Yevgeny Sbitnev	3c
 Yevgeny Schepin	3ct
-Yevgeny Sedov	3Ecǳ
+Yevgeny Sedov	3Ec
 Yevgeny Selivanov	3c
 Yevgeny Semyonkin	3c
 Yevgeny Semyonov	3E
@@ -1151,7 +1150,7 @@ Yevgeny Stepanovich Bogoslovsky	3c
 Yevgeny Stepanovich Kobytev	3p
 Yevgeny Stikhin	3mē
 Yevgeny Stompelev	3hm
-Yevgeny Strelkov	3Wpǵ
+Yevgeny Strelkov	3Wp
 Yevgeny Stychkin	3ad
 Yevgeny Sudbin	3mĨ
 Yevgeny Sukhov	3Wc
@@ -1229,7 +1228,7 @@ Yevgeny Voronin	3EFcy
 Yevgeny Voronkov	3E
 Yevgeny Voropay	3E
 Yevgeny Vorozheykin	3ct
-Yevgeny Voskresensky	3Eaǳ
+Yevgeny Voskresensky	3Ea
 Yevgeny Voynovskiy	3c
 Yevgeny Voyshvillo	3p
 Yevgeny V. Stepanov	3W
@@ -1315,7 +1314,7 @@ Yevguéni Logvinenko	3EF
 Yevgueni Mavrodiev|Evgeny V. Mavrodiev	3cy
 Yevgueni Písarev|Evgeny Pisarev	3E
 Yevgueni Pogorelov	3E
-Yevgueni Saburov	3Wěǵ
+Yevgueni Saburov	3Wě
 Evgenii Somov|Yevgueni Somov	3EN
 Yevguéniya Matvéyeva	3E
 Yevguéniya Osipenko	3E
@@ -1331,7 +1330,7 @@ Yevhen Arkhypenko	3W
 Yevhen Arzhanov	3Eī
 Yevhen Babsky	3cy
 Yevhen Bal	3W
-Yevhen Banada	3EFǯ
+Yevhen Banada	3EF
 Ievgenii Barabanov|Yevhen Barabanov	3EU
 Eugeniusz Barwiński|Yevhen Barvinskyi	3ě
 Yevhen Baryshnikov	3CEF
@@ -1339,14 +1338,14 @@ Yevhen Bersheda	3ě
 Yevhen Bezkorovainyi	3W
 Yevhen Bohonosiuk|Yevhen Bogonosiuk	3EG
 Yevhen Bohdanov	3EX
-Yevhen Bokhashvili	3EFǮ
+Yevhen Bokhashvili	3EF
 Jewhen Bondarenko|Yevhen Bondarenko	3a
 Yevhen Borodiyevych	3W
 Yevhen Borovyk	3CEFg
 Yevhen Braslavets	3E
-Yevhen Bredun	3EFǯ
+Yevhen Bredun	3EF
 Yevhen Bryunchuhin	3d
-Yevhen Budnik	3EFǮǯ
+Yevhen Budnik	3EF
 Yevhen Buinenko	3E
 Yevhen Buket	3Wě
 Yevhen Bulanchyk	3Eī
@@ -1356,7 +1355,7 @@ Yevhen Buslovych	3E
 Yevhen Chahovets	3EF
 Yevhen Charskyi	3p
 Yevhen Cheberko	3EFǭ
-Yevhen Cheberyachko	3EFǭ
+Yevhen Cheberyachko	3EF
 Yevhen Chelombitko	3E
 Yevhen Chepurnenko	3EF
 Yevhen Cherednichenko	3m
@@ -1366,11 +1365,11 @@ Yevhen Cherniak	3W
 Yevhen Cherpakov	3EF
 Yevhen Chervinskyy	3r
 Yevhen Chervonenko	3EP
-Yevhen Chumak	3EFǯ
+Yevhen Chumak	3EF
 Yevhen Deineko	3EFg
 Yevhen Derhunov	3m
 Yevhen Dobrovolskyi	3EF
-Yevhen Drahunov	3EFǭ
+Yevhen Drahunov	3EF
 Yevhen Dudar	3W
 Yevhen Dyban	3c
 Ievhen Dzyndra|Yevhen Dzyndra	3s
@@ -1435,7 +1434,7 @@ Yevhenii Makarenko	3EF
 Yevhenii Osiievskyi	3c
 Yevhenii Pysarenko	3EF
 Yevhenii Valenko	3EF
-Yevhenii Yanovych	3aǳ
+Yevhenii Yanovych	3a
 Yevheni Ratushny	3E
 Yevhen Isayenko	3EF
 Yevhen Ivankiv	3W
@@ -1507,7 +1506,7 @@ Yevhen Kontsevich	3W
 Yevhen Kopyl	3EFg
 Yevhen Kornytskyi	3m
 Yevhen Korokhov	3EF
-Jewhen Koschowyj|Yevhen Koshovyi	3amuǳ
+Jewhen Koschowyj|Yevhen Koshovyi	3amu
 Yevhen Kostiantynovych Yevseyev	3EF
 Yevhen Kostyuk	3EF
 Yevhen Kotelnykov	3CEF
@@ -1538,7 +1537,7 @@ Yevhen Liesnoi	3d
 Yevhen Lozynskyi	3CEF
 Yevhen Lukiianets	3c
 Yevhen Lunyo	3ě
-Yevhen Lutsenko	3CEFǯ
+Yevhen Lutsenko	3CEF
 Yevhen Lysyk	3p
 Yevhen Lysytsyn	3EF
 Ievgen Makiienko|Yevhen Makiyenko	3E
@@ -1554,7 +1553,7 @@ Yevhen Matvyeyev|Yevhen Matvieiev	3p
 Yevhen Matviyenko	3d
 Yevhen Meshkovskyi	3ĝ
 Yevhen Mohil	3EF
-Yevhen Morozenko	3CEFǯ
+Yevhen Morozenko	3CEF
 Yevhen Mostovyk	3į
 Yevhen Murashov	3EF
 Yevhen Mykhailov	3EN
@@ -1567,14 +1566,14 @@ Yevhen Nemtinov	3EF
 Yevhen Neplyakh	3EF
 Yevhen Nikitin	3Eī
 Yevhen Nisonovych Levin	3p
-Yevhen Novak	3CEFǭ
+Yevhen Novak	3CEF
 Yevhen Nykyforovych	3ct
 Yevhen Nyshchuk	3a
 Yevhen Obedinsky	3E
 Yevhen Odyntsov	3EF
 Yevhen Ohir	3m
 Evhen Oleśnyćkyj|Yevhen Olesnytskyi	3Wě
-Yevhen Opanasenko	3EFǭ
+Yevhen Opanasenko	3EF
 Yevhen Orlov	3E
 Yevhen Oskarovych Paton|Yevhen Paton	2cǽ
 Yevhen Ozarkevych	3Ĕ
@@ -1588,7 +1587,7 @@ Yevhen Pashyn	3a
 Yevhen Pasich	3EF
 Yevhen Past	3CEFg
 Yevhen Pastukh	3E
-Yevhen Pavlov	3EFǮ
+Yevhen Pavlov	3EF
 Yevhen Pavlovych Polonskyi	3p
 Yevhen Pavlyuk	3EF
 Yevhen Petrenko	3ě
@@ -1598,7 +1597,7 @@ Yevhen Pilyuhin	3p
 Yevhen Pisotskyi	3CEF
 Yevhen Pluzhnyk	3Wǵ
 Yevhen Plyuta	3E
-Yevhen Pokhlebayev	3CEFǯ
+Yevhen Pokhlebayev	3CEF
 Jewhen Ponomarenko|Yevhen Ponomarenko	3a
 Yevhen Prodanov	3EF
 Yevhen Prokopenko	3EF
@@ -1622,7 +1621,7 @@ Yevhen Semenov	3p
 Yevhen Serdiuk	3EFr
 Yevhen Shafranskyi	3W
 Yevhen Shakh	3a
-Yevhen Shakhov	3CEFǯ
+Yevhen Shakhov	3CEF
 Yevhen Sharapov	3EX
 Yevhen Shevchenko	3EF
 Yevhen Shmakov	3EF
@@ -1632,7 +1631,7 @@ Yevhen Shyryayev	3CEFgǬ
 Yevhen Sinchukov	3a
 Yevhen Skomorokh	3ES
 Yevhen Smirnov	3W
-Yevhen Smyrnov	3EFǯ
+Yevhen Smyrnov	3EF
 Yevhen Smyrnyi	3EF
 Yevhen Solunskiy	3E
 Yevhen Sonin	3EF
@@ -1651,9 +1650,9 @@ Yevhen Taller	3dǲ
 Yevhen Tarasenko	3CEF
 Yevhen Titarenko	3d
 Yevhen Tkachenko	3a
-Yevhen Tkachuk	3CEFǭ
+Yevhen Tkachuk	3CEF
 Yevhen Troyanovskyi	3EF
-Yevhen Tsymbalyuk	3EFǭ
+Yevhen Tsymbalyuk	3EF
 Yevhen Turula	3hm
 Yevhen Tymchenko	3E
 Yevhen Udin	3p
@@ -1664,14 +1663,14 @@ Yevhen Volodymyrovych Metsher	3ě
 Yevhen Vynohradov	3Eī
 Yevhen Yakovlev	3E
 Yevhen-Yaroslav Kurylo	3a
-Yevhen Yefremov	3EFǭ
+Yevhen Yefremov	3EF
 Yevhen Yehorov	3cp
 Yevhen Yeliseyev	3EF
 Yevhen Yemayev	3EF
 Yevhen Yenin	3m
 Yevhen Yesaulov	3E
 Yevhen Yevhenovych Shakhov	3CEFǯ
-Yevhen Yevsieiv	3EFǭ
+Yevhen Yevsieiv	3EF
 Yevhen Yudenkov	3EG
 Yevhen Yukhnytsya	3W
 Yevhen Yulianovych Perfetskyi	3ě
@@ -1684,34 +1683,34 @@ Yevhen Zaychenko	3EF
 Yevhen Zhabyak	3EF
 Yevhen Zhuk	3E
 Yevhen Zozuliak	3W
-Yevhen Zubeyko	3EFǭ
+Yevhen Zubeyko	3EF
 Yevhen Zvonok	3EU
 Yevhen Zyukov	3Eī
 Yevi	3W
 Yevkhym Andriyashivsky	3m
 Yevmen Ivanovych Marykivsky	3hm
-Yevmenov	3ȇ
-Yevreinov	3ȇ
-Yevsei	3Ȍ
-Yevseichev	3ȇ
+Yevmenov	3Ȅ
+Yevreinov	3Ȅ
+Yevsei	3ȉ
+Yevseichev	3Ȅ
 Yevsevii Mandychesvky	32hm
 Yevsevii Vaks	3EF
-Yevseyev	3ȇ
+Yevseyev	3Ȅ
 Yevsey Gurvich	3ě
 Yevsey Yevseyev	3Wmē
-Yevsieiev	3ȇ
-Yevsikov	3ȇ
+Yevsieiev	3Ȅ
+Yevsikov	3Ȅ
 Yevstafy Dementyev	3Ĕ
 Yevstafy Fyodorov-Chmykhov	3W
 Yevstafy Kolnoochenko	3c
 Yevstakhii Kryzhanivskyi	3c
 Yevstati Bournaski	3W
-Yevstifeyev	3ȇ
-Yevstigneyev	3ȇ
-Yevstigneyeva	3ȇ
+Yevstifeyev	3Ȅ
+Yevstigneyev	3Ȅ
+Yevstigneyeva	3Ȅ
 Yevstigney Fomin	3m
-Yevsyukov	3ȇ
-Yevsyunin	3ȇ
+Yevsyukov	3Ȅ
+Yevsyunin	3Ȅ
 Yevtikhy Karpov	3W
-Yevtushenko|Ievtushenko	3ȇ
-Yevtushok	3ȇ
+Yevtushenko|Ievtushenko	3Ȅ
+Yevtushok	3Ȅ

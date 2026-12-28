@@ -1,5 +1,5 @@
 Hab	3ę
-Haba	3ęǻȃ
+Haba	3ęǻȀ
 Habab	3ct
 Hababah	3Wmǵ
 Habacuc Antonio De Rosario	3W
@@ -7,7 +7,7 @@ Habacuque|Habakkuk	2ėǻ
 H. A. Baker	1W
 Habakkuk Baldonado	3EĪ
 Habakuk	2mā
-Habanec	3ȇ
+Habanec	3Ȅ
 Habanot Nechama	3mĐ
 Habarakadage Perera	3E
 H. A. Barkman	3p
@@ -15,37 +15,37 @@ Habart Wittlinger	3E
 Habash al-Hasib al-Marwazi	2ct
 Habatame Tatsuya	3E
 Habba Khatun	3WǵǼ
-Habbar ibn al-Aswad	3Wǵ
-Habbel	3Ȃ
+Habbar ibn al-Aswad	3W
+Habbel	3ǿ
 Habben Michael	3aǴ
 Habbie Simpson	3m
 Habbo Gerhard Lolling	3cr
 Habbo Knoch	3ě
 Ḥabbubah Ḥaddad	3W
-Habe	3ȇ
+Habe	3Ȅ
 Habeas Corpus	3mċ
 Habeeb Ahmed	3E
 Habeeba Hussain Habeeb	3W
 Habeeb Salloum	3W
 Habeebur Rahman Bijli	3W
 Habe Haberling	3EP
-Habel	3Ȃ
-Habeler	3Ȃ
+Habel	3ǿ
+Habeler	3ǿ
 Habel Kevin Siegers	3EFǬ
 Habel of Kaipetta	3W
 Habel Satya	3EFǬ
 Haben	3m
-Haber	3Ȃ
-Haberer	3Ȃ
-Haberkorn	3Ȃ
-Haberler	3Ȃ
-Häberli	3Ȃ
-H. A. Berlin|Heather Berlin	3cyȂ
-Habermann	3Ȃ
-Haberstumpf	3Ȃ
-Haberzettl	3Ȃ
+Haber	3ǿ
+Haberer	3ǿ
+Haberkorn	3ǿ
+Haberler	3ǿ
+Häberli	3ǿ
+H. A. Berlin|Heather Berlin	3cyǿ
+Habermann	3ǿ
+Haberstumpf	3ǿ
+Haberzettl	3ǿ
 Habes Mubarak	3EFǬ
-Habets	3ȉ
+Habets	3Ȇ
 Habib	3m
 Habiba	3a
 Habiba Ahmed	3E
@@ -104,7 +104,7 @@ Habib Ayyoub	3W
 Habib Azar	3d
 Habiba Zehi Ben Romdhane	3Ĕ
 Habib Bâ	3CEF
-Habib Baldé	3EFǢǭ
+Habib Baldé	3EFǢ
 Habib Bamogo	3EFǢǪǮ
 Habib Bayramov	3m
 Habib Bektaş	3Wct
@@ -137,7 +137,7 @@ Habib Davanloo	3Ĕ
 Habib Dehghani	3EFgǬ
 Habib Dehghan Nasab	3a
 Habib de las Salas	3E
-Habib Dembélé	3Waǵ
+Habib Dembélé	3Wa
 Habib Diallo|Mouhamadou Diallo	2EFǮ
 Habib Diarra	2EFǢǪǯ
 Habib Draoua	3CEFǢǪ
@@ -155,7 +155,7 @@ Habib Estéfano	3Wǵ
 Habib Fadaei	3W
 Habib Faisal	3d
 Habib Far Abbasi	3EFg
-Habib Fardan	3EFǬǯ
+Habib Fardan	3EFǬ
 Habib Fatahi	3E
 Habib Fatako	3m
 Habib Faye	3m
@@ -188,17 +188,17 @@ Habib Kavosh	3d
 Habib Kavuma	3EFǪ
 Habib Kayaleh	3m
 Habib Kazdaghli	3ě
-Habib Keita	3EFǪǮǯ
-Habib Khabiri	3EFǬǭ
+Habib Keita	3EFǪ
+Habib Khabiri	3EFǬ
 Habib Khan	3E
 Habib Kheder	3E
 Ḥabīb Khūrī	3W
-Habib Koité	2mȀ
+Habib Koité	2m
 Habib Ladjevardi	3ě
 Habib Lakhal	3E
 Habib Levy	3ě
 Habib Maïga	3EFǪǯ
-Habib Majri	3CEFǪǯ
+Habib Majri	3CEFǪ
 Habib Mangal	3Ĕě
 Habib Mazini	3WěĴ
 Habib Meftah Bouchehri	3m
@@ -273,7 +273,7 @@ Habibullah Bahar Chowdhury	3W
 Habibullah Nazarov	3Wǵ
 Habibullah Rafi	3W
 Habibullah Siddiqui	3ě
-Habibullah Siraji	3Wǵ
+Habibullah Siraji	3W
 Habibullah Zara Swand Shinwari	3W
 Habibulla Shakhtakhtinski	3c
 Habibur Rahman	2EWĔ
@@ -281,7 +281,7 @@ Habiburrahman El Shirazy	3Wad
 Habibur Rahman Kandhalvi	3W
 Habibur Rahman Sohag	3EF
 Habibur Rahman Sohan	3E
-Habibur Rahman Usmani	3Wǵ
+Habibur Rahman Usmani	3W
 Habibur Rehman	3Ead
 Habibur Rehman Mondal	3EF
 Habib Uzun	3EF
@@ -299,10 +299,10 @@ Habib Zabalawi	3W
 Habib Zannad	3W
 Habib Zarbaliyev	3c
 Habib Zare	3cy
-Habič	3ȇ
-Habich	3Ȃ
-Habicher	3Ȃ
-Habicht	3Ȃ
+Habič	3Ȅ
+Habich	3ǿ
+Habicher	3ǿ
+Habicht	3ǿ
 Habichuela	3mu
 Habiel Lutfillah	3a
 Ha Bik Chuen	3ps
@@ -313,18 +313,18 @@ Habil Qurbanov	3c
 Habiluim	36m
 Habil Yenici	3a
 Habin	3mĒǴ
-Habington	3Ȅ
+Habington	3ȁ
 Habip Aydoğdu	3p
 Habis al-Abadi	3a
 Habis Huseen	3a
 Habitam Alemu	3Eī
-Habjan	3ȇ
-Habjanič	3ȇ
-Hablák	3ȇ
+Habjan	3Ȅ
+Habjanič	3Ȅ
+Hablák	3Ȅ
 Hablan por la Espalda	3mċ
 Hablot Knight Browne	3p
 Habon Ahmed	3Eī
-Haboush Saleh	3EFǬǯ
+Haboush Saleh	3EFǬ
 Habraão	3BE
 Habreas	3ǻ
 H. A. Brendekilde	3p
@@ -333,7 +333,7 @@ Habró	3p
 Habron	3ǻ
 Habsah Buang	3a
 Habsah Hassan	3Wm
-Habšuda	3ȇ
+Habšuda	3Ȅ
 Habtamu Assefa	3Eī
 Habtamu Bekele	3Eī
 Habtamu Fikadu	3Eī

@@ -1,4 +1,4 @@
-i.n.g	3mȄȏ
+i.n.g	3mȁȌ
 Inga Abel	3am
 Inga Ābele	3Wǵ
 Inga Åberg	3Oam
@@ -36,7 +36,7 @@ Inga Braune	3p
 Inga Bremer	3d
 Inga Brink	3am
 Inga-Brita Castrén	3W
-Ingabritt	3ȏ
+Ingabritt	3Ȍ
 Inga-Britt Fredholm	3W
 Inga-Britt Lorentzon	3E
 Inga-Britt Söderberg	3Ǵ
@@ -270,7 +270,7 @@ Inga Skottsberg	3cly
 Inga Šl̨ubovska	3Om
 Inga Söderbaum	3E
 Inga Söderlind	3Eī
-Ingason	3ȉ
+Ingason	3Ȇ
 Inga Sparre Dahl	3a
 Ingå Spelmansgille	3m
 Inga Stasiulionytė	3Eī
@@ -309,12 +309,12 @@ Inga Wolfram	3Wd
 Inga Zagrodzka-Dobija	3E
 Ingazio Bardea	3Wě
 Inga Žolude	3WĴ
-Ingberg	3ȏ
+Ingberg	3Ȍ
 Ingbert Koppermann	3EK
 Ingbert Michelsen	3m
 Ing-Britt Stiber	3Om
 Ing Chang-ki	3E
-Ingdís	3ȏ
+Ingdís	3Ȍ
 Inge Aanstoot	3p
 Inge Aarhaug	3m
 Inge Aarseth	3c
@@ -326,7 +326,7 @@ Inge Andler-Laurenz	3s
 Inge André Olsen	3EF
 Inge Appelt	3a
 Inge Auerbacher	3Wcl
-Inge Bäck	3pȉ
+Inge Bäck	3pȆ
 Inge Bak	3W
 Inge Bartlog	3ES
 Inge Bartsch	3a
@@ -364,14 +364,14 @@ Inge Blum	3s
 Inge Bödding	3Eī
 Inge Bolder	3EFjǩ
 Inge Borde-Klein	3Wm
-Ingeborg	2mǿ
+Ingeborg	2m
 Ingeborga Dapkunaite	2a
 Ingeborg Adleff	3a
 Ingeborg Ahner-Siese	3ps
 Ingeborg Åkerman	3p
 Ingeborga Levite	3W
 Ingeborg Allihn	3m
-Ingeborg Anders-Datter Grytten|Ingeborg Grytten	3Wǵ
+Ingeborg Anders-Datter Grytten|Ingeborg Grytten	3W
 INGEBORG Andresen-Bödewaldt|Ingeborg Andresen	3W
 Ingeborg Ansing	3a
 Ingeborg Arlt	3W
@@ -575,7 +575,7 @@ Ingeborg Schleiss David	3a
 Ingeborg Schmitz	3EN
 Ingeborg Schnack	3clt
 Ingeborg Schober	3W
-Ingeborg Schöner	3aǴ
+Ingeborg Schöner	3a
 Ingeborg Schöpf	3Om
 Ingeborg Schübeler Gillebo	3Om
 Ingeborg Schumacher	3a
@@ -588,12 +588,11 @@ Ingeborg Senneset	3W
 Ingeborg Seynsche	3clt
 Ingeborg Sjöberg	3a
 Ingeborg Sjöqvist	3E
-Ingeborg Skeel	3ǹ
 Ingeborg Skov	3a
 Ingeborg Solar	3E
 Ingeborg Solbrekken	3W
 Ingeborg Sølvberg	3cl
-Ingeborg Sørensen	3EǴ
+Ingeborg Sørensen	3E
 Ingeborg Spangsfeldt	3a
 Ingeborg Spengelin	3r
 Ingeborg Stadelmann	3W
@@ -670,7 +669,7 @@ Inge Brandenburg	3am
 Inge Bratteteig	3EFg
 Inge Bremnes	3m
 Ingebret Haaland	3m
-Ingebretsen	3ȉ
+Ingebretsen	3Ȇ
 Inge Brigt Aarbakke	3EP
 Ingebrigt Bjørnstad	3E
 Ingebrigt Christian Holm	3Ĕ
@@ -681,7 +680,7 @@ Ingebrigt Johansson	3ct
 Ingebrigt Severin Hagen	3cyĔ
 Ingebrigt Steen Jensen	3W
 Ingebrigt Steinkjer	3E
-Inge Brück	3amǾ
+Inge Brück	3am
 Inge Bryderup	3cl
 Inge Bryhni	3c
 Inge Buck	3W
@@ -734,7 +733,7 @@ Ingegärd Fredin	3EN
 Ingegärd Linder	3p
 Ingegärd Töpel	3EN
 Inge Genefke	3Ĕ
-Ingegerd	3ȏ
+Ingegerd	3Ȍ
 Ingegerda da Suécia	2ė
 Ingegerd Snis|Ingegerd Ågren	3r
 Ingegerd Åkerlund	3a
@@ -840,8 +839,8 @@ Inge Krupp	3W
 Inge Kudisiim	3ps
 Inge Küpper	3cl
 Inge Kure	3E
-Ingel	3Ȃȇ
-Ingela	3ȏ
+Ingel	3ǿȄ
+Ingela	3Ȍ
 Inge Laabs	3EK
 Ingela Andersson	3E
 Ingela Blomberg	3r
@@ -869,7 +868,7 @@ Inge Latz	3Wm
 Inge Lehmann	2cl
 Inge Leurs	3E
 Ingel Fallstedt	3s
-Ingelfinger	3Ȃ
+Ingelfinger	3ǿ
 Ingelf Sten	3mĀ
 Inge Lieckfeldt	3E
 Inge Lievaart	3W
@@ -897,7 +896,7 @@ Ingelore Lohse	3Eī
 Inge Lorentzon	3E
 Ingelore Stoll|Inge Stoll	3EP
 Ingel Õunmaa	3EN
-Ingelow	3ȉ
+Ingelow	3Ȇ
 Inge Ludvigsen	3CEF
 Ingė Lukšaitė	3ě
 Inge Lundeby	3Eī
@@ -985,7 +984,7 @@ Ingemar Ragnemalm	3c
 Ingemar Raukola	3a
 Ingemar Rogefeldt	3m
 Ingemar Salebrant	3p
-Inge Marschall	3aǴ
+Inge Marschall	3a
 Ingemar Selander	3E
 Ingemar Sixtensson	3E
 Ingemar Sjögren	3p
@@ -994,7 +993,7 @@ Ingemar Stenmark	2E
 Ingemar Stjerndahl	3m
 Ingemar Sunesson	3p
 Ingemar Svensson	3ESs
-Ingemar Teever	3EFǮ
+Ingemar Teever	3EF
 Ingemar Thillberg	3EF
 Ingemar Tingström	3p
 Ingemar Tunander	3W
@@ -1022,12 +1021,12 @@ Inge Molendijk	3EV
 Inge Moossen	3Wa
 Inge M. Thürkauf	3a
 Inge Müller	3WĴǵ
-Ingemund	3ȏ
+Ingemund	3Ȍ
 Ingemund Berulvson	3s
 Ingemund Gullvåg	3f
 Inge Mundt	3ES
 Ingemund T. Askeland	3Eī
-Ingen Ryūki|Ingen	3Wpǵ
+Ingen Ryūki|Ingen	3Wp
 Ingen	3a
 Inge Natterer	3E
 Inge Niedek	3c
@@ -1036,14 +1035,14 @@ Inge Nielsen	3c
 Inge Nilsen	3EF
 Inge Nilsson	3E
 Inge Nissen	3EK
-Ingenrieth	3Ȃ
+Ingenrieth	3ǿ
 In Genryō	3p
-Ingensiep	3Ȃ
+Ingensiep	3ǿ
 Ingenting	26mċČ
 The Ingenues	3mĀ
 Ingenuin Lechleitner	3s
 Ingenuin Molitor	3m
-Ingenuino	3ȍ
+Ingenuino	3Ȋ
 Ingenuinus	3ė
 Ingénuo|Ingenuus	2Ęǻ
 Inge Ott	3W
@@ -1081,7 +1080,7 @@ Inger Axö	3am
 Inger Bang Lund	3mĨ
 Inger Beate Larsen	3cl
 Inger Bentzon	3W
-Inger Berggren	2amrǾ
+Inger Berggren	2amr
 Inger Bergitte Sæverud	3p
 Inger Bille	3E
 Inger Björkbom	3E
@@ -1136,7 +1135,7 @@ Inger Holter	3Eī
 Inger Hovman	3a
 Inger Husted	3Eī
 Inger Huuva-Utsi|Inger Utsi	3W
-Ingerid	3ȏ
+Ingerid	3Ȍ
 Ingerid Askevold	3d
 Ingerid Dahl	3p
 Ingerid Kahrs Bergh	3a
@@ -1252,7 +1251,7 @@ Inger Skote	3W
 Inger Smærup Sørensen	3W
 Inger Smits	3E
 Inger Södergren	3mĨ
-Ingersoll	3Ȅ
+Ingersoll	3ȁ
 Ingersoll Arnold	3E
 Ingersoll Lockwood	3W
 Inger Staubo	3cly
@@ -1262,7 +1261,7 @@ Inger Støjberg	2W
 Inger Sundberg	3a
 Inger Sundh	3a
 Inger Sverdrup	3p
-Inger Taube	3aǴ
+Inger Taube	3a
 Ingert Bjuggren	3a
 Inger Teien	3am
 Ingert Hoffman	3m
@@ -1301,7 +1300,7 @@ Inge Sofie Skovbo	3a
 Inge Søkilde Pedersen	3cy
 Inge Solbrig-Combrinck|Inge Solbrig	3a
 Inge Sørensen	2EN
-Ingesson	3ȉ
+Ingesson	3Ȇ
 Inge Stangvik	3m
 Inge Stauss	3am
 Ingested	3m
@@ -1324,7 +1323,7 @@ Ingetraut Dahlberg	3f
 Inge Troch	3clt
 Inge Ugarte Gartziandia	3ES
 Inge Ulrik Gundersen	3m
-Ingevald	3ȏ
+Ingevald	3Ȍ
 Inge Valen	3CEF
 Inge van Calkar	3mu
 Inge van Caspel	3E
@@ -1351,7 +1350,7 @@ Inge Wolffberg	3am
 Inge Wolfram	3p
 Inge Wulff	3p
 Inge Wunderlich	3p
-Ingey	3ȏ
+Ingey	3Ȍ
 Inge Ziegler	3EFjǣ
 Ingfah Ketkham	3a
 Ing Fraser	3EG
@@ -1361,21 +1360,21 @@ Inggard Lereim	3Ĕ
 Inggit Pudji Astuti	3cly
 Inggrid Widjanarko	3a
 Ingg T. Law	3cy
-Ingham	3Ȅ
-Ingheiður	3ȏ
+Ingham	3ȁ
+Ingheiður	3Ȍ
 Inghilda Tapio	3W
 Inghild Karlsen	3s
-Inghildur	3ȏ
+Inghildur	3Ȍ
 Inghilfredi	3Wǵ
 Inghill Johansen	3W
-Ingi	3ȏ
+Ingi	3Ȍ
 Ingi Bauer	3m
-Ingiberg	3ȏ
-Ingibergur	3ȏ
-Ingibert	3ȏ
+Ingiberg	3Ȍ
+Ingibergur	3Ȍ
+Ingibert	3Ȍ
 Ingi Bjarni Skúlason	3m
-Ingibjartur	3ȏ
-Ingibjörg	3ȏ
+Ingibjartur	3Ȍ
+Ingibjörg	3Ȍ
 Ingibjorg Azima Gudlaugsdottir	3m
 Ingibjörg Egilsdóttir	3Ǵ
 Ingibjørg Hansen	3m
@@ -1385,57 +1384,57 @@ Ingibjörg Hjartardóttir	3W
 Ingibjörg Jakobsdóttir	3EK
 Ingibjörg Jónsdóttir	3ENp
 Ingibjörg Þorbergs	3Wm
-Ingibjörg Sigurðardóttir	3EFjǭ
+Ingibjörg Sigurðardóttir	3EFj
 Ingibjörg Stefánsdóttir	3am
 Ingibjörg Stein Bjarnason	3p
-Ingibjörn	3ȏ
+Ingibjörn	3Ȍ
 Ingi Björn Albertsson	3CEF
-Ingibjört	3ȏ
-Ingiborg	3ȏ
+Ingibjört	3Ȍ
+Ingiborg	3Ȍ
 Ingierd Gunnarsdotter	3m
-Ingifinna	3ȏ
-Ingifríður	3ȏ
-Ingigerður	3ȏ
+Ingifinna	3Ȍ
+Ingifríður	3Ȍ
+Ingigerður	3Ȍ
 Ingi Hansen	3EF
-Ingi Højsted	3EFǖǯ
+Ingi Højsted	3EFǖ
 Ingi Jónsson	3EN
 Ingi Killing	3m
-Ingilaug	3ȏ
+Ingilaug	3Ȍ
 Ingild Janda-Busl	3W
-Ingileif	3ȏ
-Ingileifur	3ȏ
-Ingilín	3ȏ
+Ingileif	3Ȍ
+Ingileifur	3Ȍ
+Ingilín	3Ȍ
 İngiliz Kemal	3W
 İngiliz Mustafa	3ct
-Ingimagn	3ȏ
-Ingimar	3ȏ
+Ingimagn	3Ȍ
+Ingimar	3Ȍ
 Ingimar Erlendur Sigurðsson	3W
 Ingimar Eydal	3m
-Ingimaría	3ȏ
+Ingimaría	3Ȍ
 Ingimar Oddsson	3W
 Ingimar Óskarsson	3cy
-Ingimunda	3ȏ
+Ingimunda	3Ȍ
 Ingimundur Ingimundarson	3E
 Ingimundur Níels Óskarsson	3EF
 Ingimundur Þorsteinsson	3Q
 Inginio Dieni	3cy
 Ingi Olsen	3E
-Ingiþór	3ȏ
+Ingiþór	3Ȍ
 Ingi Þorsteinsson|Ingi Thorsteinsson	3E
 Ingi Randver Jóhannsson	3EX
 Ingi Rasmussen	3EF
-Ingiríður	3ȏ
-Ingirós	3ȏ
-Ingisól	3ȏ
+Ingiríður	3Ȍ
+Ingirós	3Ȍ
+Ingisól	3Ȍ
 Ingi T. Lárusson	3m
-Ingivaldur	3ȏ
-Ingiveig	3ȏ
-Ingjald	3ȏ
+Ingivaldur	3Ȍ
+Ingiveig	3Ȍ
+Ingjald	3Ȍ
 Ingjald Geirmundarson	3W
 Ingjald Haaland	3a
 Ingjald Nissen	3fě
 Ingjald Reichborn-Kjennerud	3W
-Ingjaldur	3ȏ
+Ingjaldur	3Ȍ
 Ingjerd Egeberg	3a
 Ingjerd Hansen Juvik	3WĴ
 Ingjerd Helén	3m
@@ -1449,14 +1448,14 @@ Ingkarat Damrongsakkul	3a
 Ingkär Birimzhanova	3cl
 Ingkar Dyussebay	3ET
 Ingke Brodersen	3W
-Ingle	3Ȅ
-Ingleman	3Ȅ
+Ingle	3ȁ
+Ingleman	3ȁ
 Ingle Martin	3EĪ
 Inglês de Sousa	3Ĳĳ
-Inglese	3ȁ
+Inglese	3Ǿ
 Ingleton Liburd	3E
 Inglewood Parkin	3E
-Inglis	3Ȅ
+Inglis	3ȁ
 Inglis Fletcher	3W
 Inglis Gundry	3m
 Inglis Hernández	3EFjǫǬ
@@ -1481,7 +1480,7 @@ Ing-Margret Lackne	3a
 Ingmar Heller	3mĀĩ
 Ingmar Heytze	3Wǵ
 Ingmar Hoerr	3cyĔ
-Ingmarie	3ȏ
+Ingmarie	3Ȍ
 Ing-Marie Carlsson	3a
 Ing-Marie Eriksson	3W
 Ing-Marie Holmberg	3EFj
@@ -1519,7 +1518,7 @@ Ingmar Sjöholm	3r
 Ingmar Skoog	3Ĕ
 Ingmar Skrinjar	3a
 Ingmārs Līdaka	3cy
-Ingmar Stadelmann	3aǳ
+Ingmar Stadelmann	3a
 Ingmar Süberkrüb	3m
 Ingmar Svedberg	3W
 Ingmārs Zemzaris	3m
@@ -1539,10 +1538,10 @@ Ingo Ahmels	3mĀĨ
 Ingo Ahrens	3E
 Ingo Albrecht	3a
 Ingo Althöfer	3ct
-Ingo Anderbrügge	3CEFĪǜǣǯ
+Ingo Anderbrügge	3CEFĪǜǣ
 Ingo Andratschke	3p
 Ingoapele Madingoane	3W
-Ingo Appelt	3Eamǳ
+Ingo Appelt	3Eam
 Ingo Arnold	3p
 Ingo Aulbach	3EFǣ
 Ingo Autenrieth	3cy
@@ -1594,7 +1593,7 @@ Ingo Geffers	3E
 Ingo Gerstl	3EP
 Ingo Giezendanner	3p
 Ingo Glass	3s
-Ingoglia	3ȁ
+Ingoglia	3Ǿ
 Ingo Goritzki	3mĨ
 Ingo Grabowsky	3m
 Ingo Graf	3m
@@ -1609,14 +1608,14 @@ Ingo Harden	3W
 Ingo Hasselbach	3Wa
 Ingo Heidbrink	3ě
 Ingo Hermanns	3EFǣ
-Ingo Hertzsch	3EFǣǭ
+Ingo Hertzsch	3EFǣ
 Ingo Hessel	3ě
 Ingo Hoffmann	2A
 Ingo Hofmann	3c
 Ingo Höricht	3m
 Ingo Horst	3E
 Ingo Hülsmann	3a
-Ingo Insterburg	3Wampǳ
+Ingo Insterburg	3Wamp
 Ingo Iserhardt	3EP
 Ingo J. Biermann	3d
 Ingo Kantorek	3a
@@ -1644,7 +1643,7 @@ Ingola	3m
 Ingo Langberg	3a
 Ingo Langhans	3W
 Ingo Langner	3W
-Ingold	3ȂȄ
+Ingold	3ǿȁ
 Ingold Platzer	3a
 Ingo Lege	3a
 Ingo Lehmann	3cy
@@ -1674,7 +1673,7 @@ Ingolf Kristiansen	3ES
 Ingolf Kühn	3cy
 Ingolf Kuntze	3a
 Ingolf Lindau	3c
-Ingolf Lück	3amǳ
+Ingolf Lück	3am
 Ingolf Max	3ft
 Ingolf Mork	3E
 Ingolf Olsen	3EFmu
@@ -1691,13 +1690,13 @@ Ingolf Schanche	3a
 Ingolf Schelhorn	3p
 Ingolf Schjøtt	3m
 Ingolf Schneider	3EFǣ
-Ingólfsdóttir	3ȉ
+Ingólfsdóttir	3Ȇ
 Ingolf Segercrantz	3E
-Ingólfsson	3ȉ
+Ingólfsson	3Ȇ
 Ingolf Steffan-Dewenter	3cy
 Ingolf Turban	3m
 Ingolf U. Dalferth	3Wf
-Ingólfur	3ȏ
+Ingólfur	3Ȍ
 Ingólfur Björn Sigurðsson	3a
 Ingólfur Elíasson	3E
 Ingólfur Guðbrandsson	3m
@@ -1709,7 +1708,7 @@ Ingólfur Sigurðsson	3EF
 Ingolf Volker Hertel	3c
 Ingolf Wiegert	3E
 Ingolf Wunder	3mĨ
-Ingolič	3ȇ
+Ingolič	3Ȅ
 Ingo Lieb	3ct
 Ingo Ludwig Frenzel	3mē
 Ingolv Haaland	3mĨ
@@ -1745,7 +1744,6 @@ Ingo Nussbaumer	3p
 In Good Faith	3m
 Ingó og Veðurguðirnir	3m
 Ingo ohne Flamingo	3m
-Ingo Oschmann	3ǳ
 Ingo Osterloh	3a
 Ingo Peirits	3E
 Ingo Peschel	3c
@@ -1757,10 +1755,10 @@ Ingo Pickenäcker	3EFǣ
 Ingo Pini	3c
 Ingo Pohlmann	3m
 Ingo Politz	3m
-Ingo Porges	3EFǣǯ
+Ingo Porges	3EFǣ
 Ingo Potrykus	3cy
-Ingþór	3ȏ
-Ingo Rademacher	3aǴ
+Ingþór	3Ȍ
+Ingo Rademacher	3a
 Ingor Ante Ailu Gaup	3am
 Ingo Rasper	3d
 Ingo Rduch	3E
@@ -1832,11 +1830,10 @@ Ingo York	3m
 Ingo Zechner	3fě
 Ingo Zimmermann	3W
 Ingo Züchner	3E
-Ingpen	3Ȅ
-Ingraham	3Ȋ
+Ingpen	3ȁ
 Ingraham Ebenezer Bill	3W
 Ingra Lyberato	3İ
-Ingram	3Ȃ
+Ingram	3ǿ
 Ingra Manecke	3Eī
 Ingram Capper	3E
 Ingram Crockett	3Wǵ
@@ -1844,8 +1841,8 @@ Ingram Hartinger	3W
 Ingram Hill	3m
 Ingram Marshall	3m
 Ingram Olkin	3ct
-Ingrand	3Ȇ
-Ingrassia	3ȁ
+Ingrand	3ȃ
+Ingrassia	3Ǿ
 Ingratax	3m
 Edward Ingress Bell|Ingress Bell	3r
 INGRET	3m
@@ -1859,7 +1856,6 @@ Ingrida Armonaitė-Galinienė	3m
 Ingrid Aarsland	3a
 Ingrida Bartaševičienė	3E
 Ingrīda Bergvalde-Ose	3EK
-Ingrid Aceitón Hormazabal	3Ǵ
 Ingrīda Circene	3Ĕ
 Ingrid Adam	1E
 Ingrid af Schultén	3W
@@ -1873,8 +1869,8 @@ Ingrid Albrecht	3f
 Ingrid Aliaga	3EX
 Ingrid Allen	1Ĕ
 Ingrid Almqvist	3Eamp
-Ingrida Mikelionyt	3aǴ
-Ingrid Andersen	1Wǵ
+Ingrida Mikelionyt	3a
+Ingrid Andersen	1W
 Ingrid Andersson	1EW
 Ingrid Andréa Gulbrandsen	3E
 Ingrid Andreassen	3EFj
@@ -1940,7 +1936,7 @@ Ingrid Berntsen	3E
 Ingrid Berthinussen	3cly
 Ingrid Berzau	3a
 Íngrid Betancourt	2W
-Ingrid Bethke	3aǴ
+Ingrid Bethke	3a
 Ingrid Bilardie	3WĴ
 Ingrid Bisu	3a
 Ingrid Bjoner|Ingrid Kristine Bjoner	3OmĒ
@@ -1954,7 +1950,7 @@ Ingrid Bolsø Berdal	2am
 Ingrid Book	3p
 Ingrid Borthen	3a
 Ingrid Boström	3a
-Ingrid Boulting	3aǴ
+Ingrid Boulting	3a
 Ingrid Bourgoin	3a
 Ingrid Boyeldieu	3EFjǢ
 Ingrid Brandstetter	3p
@@ -2092,7 +2088,6 @@ Ingrid Gfölner	3E
 Ingrid Giæver	3a
 Ingrid Gibbels	3s
 Ingrid Gilcher-Holtey	3ě
-Ingrid Gjessing Linhave	3ǳ
 Ingrid Gjoni	3m
 Ingrid Godon	3WĴ
 Ingrid Goetz	3r
@@ -2299,7 +2294,7 @@ Ingrid Marie Rivera	3Ǵ
 Ingrid Marie Spord	3EFj
 Ingrid Marie Treborg	3W
 Ingrid Marsoner	3mĨ
-Ingrid Martz|Ingrid Martinez	3aǴ
+Ingrid Martz|Ingrid Martinez	3a
 Ingrid Martínez Asturias	3E
 Ingrid Mason	1a
 Ingrid Matthews	3m
@@ -2321,7 +2316,7 @@ Ingrid Mierzwiak	3EV
 Ingrid Mirbach	3a
 Ingrid Mittenzwei	3ě
 Ingrid Moe	3EĬ
-Ingrid Moe Wold	3EFjǭ
+Ingrid Moe Wold	3EFj
 Ingrid Mol	3s
 Ingrid Möller	3W
 Ingrid Møller Dyggve	3r
@@ -2463,7 +2458,7 @@ Ingrid Schaffner	3ě
 Ingrid Schaub	3cly
 Ingrid Scheffer	3Ĕ
 Ingrid Schilk	3EV
-Ingrid Schjelderup	3EFjǯ
+Ingrid Schjelderup	3EFj
 Ingrid Schjølberg	3cl
 Ingrid Schmidt	1ENǴ
 Ingrid Schmithüsen	3m
@@ -2575,7 +2570,7 @@ Ingrid Verbauwhede	3cl
 Ingrid Verbruggen	3Eī
 Ingrid Verhelst	3W
 Ingrid Vetlesen	3Om
-Ingrid Vidal	3EFjǫǮ
+Ingrid Vidal	3EFjǫ
 Ingrid Vikman	3E
 Ingrid Visser	2EVcly
 Ingrid Vojčináková	3ET
@@ -2594,7 +2589,7 @@ Ingrid Wallström	3a
 Ingrid Weaver	3W
 Ingrid Weckert	3W
 Ingrid Wehmonen	3Eī
-Ingrid Wells	3EFjǬǯ
+Ingrid Wells	3EFjǬ
 Ingrid Wendl	3EW
 Ingrid Wendt	3W
 Ingrid Wenkel	3p
@@ -2615,7 +2610,6 @@ Ingrid Wolff	3E
 Ingrid Wullenweber	3p
 Ingrid Yahocza Narváez Solis|Ingrid Yahoska Narvaez	3Eī
 Ingrid Ydén-Sandgren	3W
-Ingrid Yrivarren	3Ǵ
 Ingrid Z. Aanestad	3W
 Ingrid Zámečníková	3p
 Ingrid Zetterlund-Persson	3W
@@ -2632,12 +2626,12 @@ Ingrith Deyrup-Olsen	3cly
 Ingrith Y. Mejía-Fontecha	3cy
 Ingrit Kala	3E
 Ingrit Valencia	3EU
-Ingrún	3ȏ
+Ingrún	3Ȍ
 Ingrun Fussenegger	3hm
 Ingrun Helgard Möckel	3Ǵ
 Ingryd	3BEj
 Ingryd Avancini	3EFj
-Ings	3Ȅ
+Ings	3ȁ
 Ing S. Law	3cy
 Ingtraud Görland	3f
 Inguar, o Viajado	3Q
@@ -2656,7 +2650,7 @@ Ingun Brechan	3ES
 Ingun Christensen	3WmĴǵ
 Ingund Mewes	3a
 Ingun Montgomery	3ě
-Ingunn	3ȏ
+Ingunn	3Ȍ
 Ingunn Aamodt	3WĴ
 Ingunn Beate Øyen	3a
 Ingunn Bjørgo	3m
@@ -2691,7 +2685,7 @@ Ingus Šlampe	3EF
 Ingus Ulmanis	3m
 Ingus Veips	3EĬ
 Inguva Kartikeya Sarma	3c
-Ingvald	3ȏ
+Ingvald	3Ȍ
 Ingvald August Engelbrechtsen	3p
 Ingvald Bjerke	3EU
 Ingvald Cranner	3m
@@ -2711,8 +2705,8 @@ Ingvald Serenius	3r
 Ingvald Suphammer	3r
 Ingvald Svinsaas	3W
 Ingvald Undset	3c
-Ingvaldur	3ȏ
-Ingvar	3ȉȏ
+Ingvaldur	3Ȍ
+Ingvar	3ȆȌ
 Ingvar Åkersten	3EK
 Ingvar Ambjørnsen	2WĴ
 Ingvar Andersson	3Waě
@@ -2803,9 +2797,9 @@ Ingvar Rydell	2EFǮ
 Ingvar Sandberg	3EF
 Ingvar Sandström	3E
 Ingvar Skogsberg	3d
-Ingvar Stadheim	3CEFǯ
+Ingvar Stadheim	3CEF
 Ingvar Stenström	3f
-Ingvar Svahn	3EFǯ
+Ingvar Svahn	3EF
 Ingvar Svanberg	3Wcy
 Ingvar Svennilson	3ě
 Ingvar Svensson	3CEFcy
@@ -2822,8 +2816,8 @@ Ingvar Ygeman	3W
 Ingvar Zachrisson	3p
 Ingve Bøe	3EF
 Ingveig Håkonsen	3EP
-Ingveldur	3ȏ
-Ingvi	3ȏ
+Ingveldur	3Ȍ
+Ingvi	3Ȍ
 Ingvild Aas	3E
 Ingvild Almås	3ě
 Ingvild Bakkerud	3E
@@ -2832,7 +2826,7 @@ Ingvild Birkhan	3f
 Ingvild Bjerkeland	3W
 Ingvild Brattekleiv	3EĬ
 Ingvild Burkey	3W
-Ingvild Engesland	3EǴ
+Ingvild Engesland	3E
 Ingvild Farstad	3E
 Ingvild Flottorp	3m
 Ingvild Flugstad Østberg	2E
@@ -2844,7 +2838,7 @@ Ingvild Holm	3a
 Ingvild Holthe Bygdnes	3a
 Ingvild Holvik	3W
 Ingvild H. Rishøi	3W
-Ingvild Isaksen	3EFjǒǯ
+Ingvild Isaksen	3EFjǒ
 Ingvild Kåshagen	3Eī
 Ingvild Koksvik	3m
 Ingvild Larsen	3Eī
@@ -2885,7 +2879,7 @@ Ingvor Milles	3p
 Ingvor Wennberg	3a
 Ingward Ullrich	3m
 Ingwer Paulsen	3p
-Ingwersen	3Ȃ
+Ingwersen	3ǿ
 Ingy Abdelraouf	3ES
 Ingy Alaa	3We
 Ingy El-Shamy	3EV

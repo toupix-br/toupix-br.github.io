@@ -11,7 +11,7 @@ Jean Daigle	3Wap
 Jean Ailleboust|Jean d'Ailleboust	3Ĕ
 Jean d'Aillon	3W
 Jean Daive	3Wǵ
-Jean d'Alary	3Wǵ
+Jean d'Alary	3W
 Jean Dalby Clift	3W
 Jean d'Alheim	3p
 Jean Dalibard	3c
@@ -129,8 +129,8 @@ Jean d'Auton	3WěǵǼ
 Jean Dautremay	3Wa
 Jean Dauven	3E
 Jean Davanne	3EFǢ
-Jean David	1Wpȍ
-Jean-David Beauguel	3EFǢǮ
+Jean David	1WpȊ
+Jean-David Beauguel	3EFǢ
 Jean-David Bernard	3ES
 Jean-David Blanc	3Ğ
 Jean David Bouché	3cy
@@ -191,7 +191,7 @@ Jean de Bruges	3m
 Jean de Brunhoff	2WĴ
 Jean Debruynne	3W
 Jean Debucourt	3a
-Jean Debuf	3EFǢǰ
+Jean Debuf	3EFǢ
 Jean De Busschere	3EĬ
 Jean de Bussières	3Wě
 Jean de Caldain	3Wp
@@ -285,7 +285,7 @@ Jean de Kergorlay	3c
 Jean de Kerlecq	3W
 Jean de Kuyper	3E
 Jean Dekyndt	3m
-Jeandel	3Ȇ
+Jeandel	3ȃ
 Jean de La Brète	3W
 Jean Delabroy	3W
 Jean de La Bruyère	1Wf
@@ -413,7 +413,7 @@ Jean de Néthy	3W
 Jean de Neuflize	3E
 Jean Deneumoulin	3pr
 Jean Deninx	3a
-Jean Denis	1pȍ
+Jean Denis	1pȊ
 Jean-Denis-Antoine Caucannier	3p
 Jean-Denis Armand	3EĬ
 Jean-Denis Attiret	3p
@@ -440,7 +440,7 @@ Jean Dénis Wanga	3EFǪ
 Jean Denizot	3ad
 Jean-Paul-François de Noailles|Jean de Noailles	3c
 Jean de Nogaret de La Valette	3ĝ
-Jean de Nostredame	3WěǵǼ
+Jean de Nostredame	3WěǼ
 Jean den Rooijen	3p
 Jean-Denys Boussart	3W
 Jean-Denys Choulet	3EK
@@ -554,7 +554,7 @@ Jean Des Urlis	3a
 Jean des Vallières	3Wd
 Jean Desvignes	3EP
 Jean Désy	3WĔ
-Jeandet	3Ȇ
+Jeandet	3ȃ
 Jean de Thévenot	2Q
 Jean de Thoiry	3s
 Jean de Tillière	3E
@@ -571,7 +571,7 @@ Jean Devaivre	3d
 Jean Devalde	3a
 Jean Devanny	3W
 Jean Devaux	3Ĕ
-Jean de Vauzelles	3Wǵ
+Jean de Vauzelles	3W
 Jean de Vayrac	3Wě
 Jean de Venette	3Wě
 Jean Devergnies|Raymond Devergnies	3EU
@@ -615,7 +615,7 @@ Jean-Dieudonné Biog	3EK
 Jean Dieuzaide	3p
 Jean Dif	3W
 Jean Diffre	3p
-Jean Dika-Dika	3EFǛǪǭ
+Jean Dika-Dika	3EFǛǪ
 Jean Dikoto Mandengue	3m
 Jean Dimitrijevic	3r
 Jean-Dimmy Jéoboam	3EF
@@ -640,7 +640,7 @@ Jean Domenger	3EFǢ
 Jean Domercq	3E
 Jean Dometti	3p
 Jean-Dominic Leduc	3Wa
-Jean-Dominique	3ȍ
+Jean-Dominique	3Ȋ
 Jean Dominique Aubiné	3ps
 Jean-Dominique Burton	3d
 Jean-Dominique Cassini, conde de Cassini|Jean-Dominique, comte de Cassini	2c
@@ -748,8 +748,8 @@ Jean Ducher	3E
 Jean Duchesne	3W
 Jean Duchesne-Fournet	3Q
 Jean Ducos de La Haille	3ET
-Jean Ducret	3EFǢǯ
-Jean d'Udine	3Wmǵ
+Jean Ducret	3EFǢ
+Jean d'Udine	3Wm
 Jean Dufaux	3W
 Jean Dufay	3ct
 Jean Dufour	3cy
@@ -761,7 +761,7 @@ Jean Dugain	3Q
 Jean Dugoulon	3s
 Jean Duhamel	3W
 Jean Duhau	3E
-Jean Dujardin	1děĶǳ
+Jean Dujardin	1děĶ
 Jean Dulac	3ps
 Jean Dullers	3EF
 Jean Du Luc	3W

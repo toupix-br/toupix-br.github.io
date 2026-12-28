@@ -23,12 +23,12 @@ A. Fahlweid	3W
 Afaina de Jong	3r
 Afa Ismail	3Eī
 Afalean Lu	3a
-Afamado	3ȅ
+Afamado	3Ȃ
 Afam Akram	3EF
 A.F. Amaral	3E
-Afan	3ȁ
+Afan	3Ǿ
 Afan ab Alun	3W
-Afanasi	3ȏ
+Afanasi	3Ȍ
 Afanasi Fet|Afanasy Fet	2Wmǵ
 Afanasiĭ Andreevich Akhrem	3c
 Afanasiĭ Borisovich Petrishchev	3W
@@ -49,17 +49,17 @@ Afanasiy Lobysevich	3W
 Afanasiy Lomakovych	3ct
 Afanasiy Petrov	3a
 Afanasiy Yarushevich	3ě
-Afanasjeu|Afanasyev	3ȇ
+Afanasjeu|Afanasyev	3Ȅ
 Afanassi Jefremowitsch Kulikow|Afanasy Kulikov	3p
 Afanassij Petrowitsch Munchalow|Afanasy Munkhalov	3p
 Afanassi Sewastjanowitsch Below	3a
-Afanasy	3Ȍ
+Afanasy	3ȉ
 Afanasy Amatov	3m
 Afanasy Antipin	3WĴ
 Afanasy Beloborodov	3ǽ
 Afanasy Chupin	3m
 Afanasy Dyakonov	3c
-Afanasyew	3ȇ
+Afanasyew	3Ȅ
 Afanasy Grammatikopulo	3EF
 Afanasy Grigor’yev|Afanasy Grigoriev	3r
 Afanasy Kaverznev	3c
@@ -106,14 +106,14 @@ AF Brady	3W
 A.F. Cross	3W
 Afdal al-Din Khunaji|Afdal al-Din al-Khunaji	3WfĔ
 Afdal al-Din Kashani	3Wfǵ
-Afdhal al-Din abu Hamid Kermani	3WfĔěǵ
-Afdhal Yusman	3aǲǴ
-Afdhere Jama	3Wdǵ
+Afdhal al-Din abu Hamid Kermani	3WfĔě
+Afdhal Yusman	3a
+Afdhere Jama	3Wd
 Afdlin Shauki	3adm
-Afea Sedare	3aǳ
+Afea Sedare	3a
 Afeeq Iqmal	3EFǬ
 Afeez Abiodun	3a
-Afeez Aremu	3EFǪǯ
+Afeez Aremu	3EFǪ
 Afeez Awakan	3EF
 Afeez Eniola	3a
 Afeez Nosiru	3EF
@@ -129,7 +129,7 @@ Afel Bocoum	3m
 Afelee Valoa	3EF
 Afeleke Pelenise	3E
 Afelia	3m
-Afeltowicz	3ȇ
+Afeltowicz	3Ȅ
 Afemata Tunumafono Apelu Aiavao	3W
 Afemo Omilami	3a
 Afendi Jahri	3m
@@ -168,9 +168,9 @@ Affan Yatman	3r
 Affan Yousuf	3E
 Affecter	3p
 Affe Forsman	3mħ
-Affeld	3Ȃ
-Affeldt	3Ȃ
-Affelmann	3Ȃ
+Affeld	3ǿ
+Affeldt	3ǿ
+Affelmann	3ǿ
 Affendey Zainon	3m
 Affendi Buang	3ĝ
 Affendy Akup	3EF
@@ -189,7 +189,7 @@ Affion Crockett	3RamǶ
 Afflicted	35m
 Affo Érassa	2EFǪǯ
 Affo Love	3m
-Affolter	3Ȃ
+Affolter	3ǿ
 Affonceka	3a
 Affonsinho	3mĉĸ
 Affonso Antonyuk	3ck
@@ -209,10 +209,10 @@ Affonso Romano de Sant'Anna	3Ĳ
 Affonso Segretto|Affonso Segreto	3d
 Affonso Solano	3w
 Affonso Uchoa	3d
-Afford	3Ȅ
-Affortunata	3ȍ
+Afford	3ȁ
+Affortunata	3Ȋ
 Affou Kéïta	3m
-Affré	3Ȇ
+Affré	3ȃ
 Afgansyah Reza|Afgan	3am
 Afgan Askerov	3W
 Afgan Aslanov	3ct
@@ -225,7 +225,7 @@ AFI	2ċ
 Afia Charles	3Eī
 Afia Mala	3m
 Afia Nathaniel	3Wd
-Afia Schwarzenegger	3aǳ
+Afia Schwarzenegger	3a
 Afiat Yuris Wirawan	3E
 Afida Turner	3mķ
 Afi Davis Harrington	3clt
@@ -233,8 +233,8 @@ Afiea Nusrat Barsha	3a
 A. Fielding	3W
 Afieq Shazwan	3amķ
 Afiera Riana	3a
-Afif	3Ȍ
-Afifa	3Ȋ
+Afif	3ȉ
+Afifa	3ȇ
 Afifa al-Hisni	3W
 Afifa Al Shartouni	3W
 Afif Abd al-Rahman	3W
@@ -244,7 +244,7 @@ Afifah Ifah'nda	3a
 Afifah Nasir	3a
 Afifa Karam	3W
 Afifa Laibi	3p
-Afif al-Din al-Tilimsani	3Wǵ
+Afif al-Din al-Tilimsani	3W
 Afifa Syahira	3a
 Afif Asyraf	3EFǬ
 Afif Bahardin	3Ĕ
@@ -257,7 +257,6 @@ Afife Jale	2a
 Afif Hossain	3E
 Afifi	3Wc
 Afifi al-Akiti	3W
-Afifi Alaouie	3Ǵ
 Afif Jebali	3EFǪ
 Afif Muhammad	3W
 Afif Radwan	3m
@@ -275,7 +274,7 @@ Afindi Yati Tuah	3EF
 Afínia Gemina Bibiana|Afinia Gemina Baebiana	3ǻ
 Afinogen Antonovich	3ě
 Afinogen Kuzmin	3W
-Afinogenov	3ȇ
+Afinogenov	3Ȅ
 Afi Oubaibra	3m
 Afiq Durrani Mohd Fahmi	3cy
 Afiq Fitri	3EF
@@ -293,7 +292,7 @@ Afiyah Cornwall	3EFj
 Afiyah Matthias	3EFgj
 Afiya Shehrbano Zia	3Wě
 Afize Yusuf-qızı	3m
-Afke	3ȏ
+Afke	3Ȍ
 Afke Heslinga	3E
 Afke Hylkema	3E
 Afke Kuipers	3E
@@ -323,14 +322,14 @@ Afnan Fouad	3a
 Afnān Qāsim	3W
 A. F. N. Everett	3r
 A.F. Norris	3r
-Afo Dodoo	3CEFǪǭ
+Afo Dodoo	3CEFǪ
 A.F. Odut	3E
-Afolabi	3Ȅ
+Afolabi	3ȁ
 Afolabi Fasogbon	3E
 Afolabi Julius	3EF
 Afolabi Obafemi	3EF
 A. Follett Osler	3c
-Afonin	3ȇ
+Afonin	3Ȅ
 Afonso Guimarães da Silva|Afonsinho	3ğǍǯ
 Afonsinhos do Condado	3m
 Afonso Abel de Campos	3EFǞǪ
@@ -375,7 +374,7 @@ Afonso de Castelo Branco	3W
 Afonso de Castro Rebelo	3ĳ
 Afonso de Dornelas	3Wc
 Afonso de Freitas	3EFǧ
-Afonso de Ligório|Alphonsus Maria de Liguori	2Wmǵ
+Afonso de Ligório|Alphonsus Maria de Liguori	2Wm
 Afonso de Magalhães de Almeida Fernandes	3ĝ
 Afonso de Melo	3W
 Afonso de Paiva	3QǼ
@@ -395,7 +394,7 @@ Afonso Fernandes	3ĳ
 Afonso Fernandes Cebolhilha	3Wm
 Afonso Fernández Cubel	3Wm
 Afonso Ferraz	3Eī
-Afonso Figueiredo	3EFǧǭ
+Afonso Figueiredo	3EFǧ
 Afonso Florence	3ěĳ
 Afonso Garcia Prado	3ĳ
 Afonso Ghizzo	3ĳ
@@ -406,7 +405,7 @@ Afonso Guerreiro	3EV
 Afonso Guilhermino Wanderley Júnior	3ĳ
 Afonso Henriques	1W
 Afonso Henriques Manta Andrade Paes	3r
-Afonso II de Aragão|Alfonso II of Aragon	2Wmǵ
+Afonso II de Aragão|Alfonso II of Aragon	2Wm
 Afonso Jesus	3E
 Afonso Lopes de Baião	3Wm
 Afonso Lopes Vieira	3Wǵ
@@ -414,7 +413,7 @@ Afonso López	3E
 Afonso Luís Marques	3qw
 Afonso Maló	3a
 Afonso Manoel Borges	3ĳ
-Afonso Paulo Martins da Agra|Afonso Martins	3EFǞǧǯ
+Afonso Paulo Martins da Agra|Afonso Martins	3EFǞǧ
 Afonso Mendez de Besteiros	3Wm
 Afonso Moreira	3EFǧ
 Afonso Nigro	3mıķ
@@ -438,22 +437,22 @@ Afonso Schmidt	3qĲ
 Afonso Silva	3EKĬ
 Afonso Soares	3Ĳ
 Afonso Soarez Sarraça	3Wm
-Afonso Sousa	3EFǧǯ
+Afonso Sousa	3EFǧ
 Afonso Spaniol	3ĳ
 Afonso Stuart	3aı
-Afonso Taira	3EFǧǯ
+Afonso Taira	3EFǧ
 Afonso Taveira	3a
 Afonso Vázquez-Monxardín	3ě
 Afonso Vidal	3EF
-Afonso X de Leão e Castela|Alfonso X of Castile and Leon	1Wcměǵ
+Afonso X de Leão e Castela|Alfonso X of Castile and Leon	1Wcmě
 A FOOL	3Wě
 A Forest of Stars	3m
 Afouène Gharbi	3CEFǪ
 Afowiri Fondzenyuy	3E
 Afoxé Loni	3m
 A.F. Porter	3cy
-Afra	3mȊȍȏ
-Afra al-Udhriyya	3Wǵ
+Afra	3mȇȊȌ
+Afra al-Udhriyya	3W
 Afraates|Aphrahat	2Wėǻ
 Afra Atiq	3Wǵ
 Afra Bianchin	3r
@@ -490,10 +489,10 @@ Afrânio Pessoa	3bp
 Afrânio Riul	3BEǈ
 Afrânio Rodrigues da Cunha	3ĳ
 Afrânio Salgado Lages	3ĳ
-Afran Ismayilov	3EFǯ
+Afran Ismayilov	3EF
 A. Frank Glahn	3W
 A. Frank Martin	1m
-Afran Nisho	3aǴ
+Afran Nisho	3a
 Afra Saraçoğlu	2aǴ
 Afrasiab Badalbeyli	3Whm
 Afra Sophia Tully	3a
@@ -534,7 +533,7 @@ Africa Tsoai	3a
 Africa Unite	3mā
 África Zamorano	3EN
 África Zavala	3aǴ
-Afric Simone	2mǾ
+Afric Simone	2m
 Afridun Amu	3E
 Afridza Munandar	3EP
 Afrigue|Afrig	3ǻ
@@ -554,13 +553,13 @@ Afrim Bilali	3EK
 Afrim Kuçi	3EF
 Afrim Latifi	3E
 Afrim Muciqi	3m
-Afrim Taku	3EFǭǯ
+Afrim Taku	3EF
 Afrim Tole	3EF
 Afrim Tovërlani	3CEF
 Afrin Shikha Raisa	3a
 Afrirampo	3mĀċ
 Afrísio Vieira Lima	3ĳ
-Afritsch	3Ȃ
+Afritsch	3ǿ
 Afriyandi	3EFǬ
 Afriyie Acquah	2EFǪǯ
 Afrizal Anoda	3a
@@ -575,14 +574,14 @@ Afro-Cuban All Stars	3m
 Afro-Cubans	3m
 Afro De Pietri	3EFǤ
 Afrodeutsche	3m
-Afrodisio	3ȍ
+Afrodisio	3Ȋ
 Afrodisio Aparicio Aparicio	3E
 Afrodísio Xavier Camargo|Xavier Camargo	3BEğ
 Afrodita Aleksieva	3c
 Afrodita Androne	3a
 Afrodita Kirijakovska	3a
 Afrodita Saliihi|Afrodita Salihi	3CEFj
-Afro-dite	2mȍ
+Afro-dite	2mȊ
 Afrodité Dimanopulu	3a
 Afrodite Kyranakou|Afrodite Zegers	3E
 Afroditi Frida	3m
@@ -631,7 +630,7 @@ Afsaneh Salari	3d
 Afsaneh Shabannejad	3W
 Afsaneh Sheiji	3E
 Afsar Amed	3Wǵ
-Afsar Asadi	3Waǵ
+Afsar Asadi	3Wa
 Afsar Javanshirov	3m
 Afsar Madad Naqvi	3ps
 Afsar Maudoodi	3WĔǵ
@@ -639,17 +638,17 @@ Afsar Minhas	3W
 Afsar Nawaz	3E
 Afsar Sadiqov	3c
 Afsar Shahidi	3m
-Afşar Timuçin	3Wfǵ
+Afşar Timuçin	3Wf
 Afsar Zazai	3E
 Afshan Ahmed	3m
-Afshan Azad	2aǲǴ
+Afshan Azad	2aǴ
 Afshan D’souza-Lodhi	3W
 Afshan Gadimbeyova	3cl
 Afshan Qureshi	3a
 Afshin	2mĒĝ
 Afshin Biabangard	3E
 Afshin Chavoshi	3EFǬ
-Afshin Ellian	3Wfǵ
+Afshin Ellian	3Wf
 Afshin Esmaeilzadeh	3EFǬ
 Afshin Feiz	3e
 Afshin Firouzi	3a
@@ -700,12 +699,12 @@ Aftab Shamshudeen	3E
 Aftab Shivdasani	2a
 Aftabuddin Alam	3E
 Aftah	3ǻ
-Aftandil Hajiyev	3CEFǭ
+Aftandil Hajiyev	3CEF
 Aftandil Israfilov	3m
 Aftandil Ksantopulos	3E
 Aftandil Ələkbərzadə	3c
-Aftene	3ȇ
-Aftenie	3ȇ
+Aftene	3Ȅ
+Aftenie	3Ȅ
 After	3m
 After 7	3m
 After All	3m
@@ -747,7 +746,7 @@ Aftônio|Aphthonius of Antioch	3ǻ
 Afton McKeith	3ad
 Afton Smith	3Wa
 Afton Williamson	3aǷ
-Afua Cooper	3Wěǵ
+Afua Cooper	3Wě
 Afu Agbaria	3Ĕ
 Afua Hirsch	3W
 Afua Richardson	3Wmp
@@ -759,7 +758,7 @@ Afu Ofeina	3E
 Afu-Ra	3Rm
 Afure Adah	3Eī
 Afuru Sakata	3W
-Afushta'i Natanzi	3Wěǵ
+Afushta'i Natanzi	3Wě
 Afusic	3m
 Afusipa Taumoepeau	3E
 Afu Teng	3m
@@ -782,7 +781,7 @@ Afzal Hossain	3a
 Afzal Khan	2CEFaĝǳ
 Afzal Khan Khattak	3Wěǵ
 Afzal Masood	3E
-Afzalov	3ȇ
+Afzalov	3Ȅ
 Afzal Qasim	3EF
 Afzal Rafiqov	3a
 Afzal Shah Zarifzade	3c
@@ -795,4 +794,4 @@ Afzal Tauseef	3W
 Afzal Yusuf	3m
 A. F. Zamaleev	3fě
 Afzan A. Rahman	3a
-Afzelius	3ȉ
+Afzelius	3Ȇ

@@ -1,17 +1,17 @@
-Rogač	3ȇ
+Rogač	3Ȅ
 Rogaciano Leite	3qwĲ
 Rogaia Mustafa Abusharaf	3cě
 Rogail Joseph	3E
-Rogala	3ȇ
-Rogalski	3ȇ
-Rogan	3Ȅ
+Rogala	3Ȅ
+Rogalski	3Ȅ
+Rogan	3ȁ
 Rogan Clarke	3ES
-Roganin	3ȇ
-Roganov	3ȇ
+Roganin	3Ȅ
+Roganov	3Ȅ
 Rogan Ravenhill	3EF
 Rogan Reid	3E
 Rogan Whitenails	3W
-Rogar	3ȇ
+Rogar	3Ȅ
 Roga-Roga	3m
 Rogash	3m
 Rogatian	3ė
@@ -21,10 +21,10 @@ Rogatien Vachon	3E
 Rōga Tokiyoshi	3E
 Rogaye Kabiri	3Wǵ
 Rogê	3m
-Rogeard	3Ȇ
-Rogefeldt	3ȉ
+Rogeard	3ȃ
+Rogefeldt	3Ȇ
 Rogê Ferreira	3ĳ
-Rogel	3ȂȄȆȇ
+Rogel	3ǿȁȃȄ
 Rogel Alpher	3Wm
 Rogelia León	3Wǵ
 Rogelia Romo	3E
@@ -53,13 +53,13 @@ Rogelio Buendía Abreu	3W
 Rogelio Calzón Alonso	3EFǦ
 Rogelio Caridad Pita	3ĝ
 Rogelio Castañeda, Jr.	3EU
-Rogelio Chávez	3EFǫǬǭ
+Rogelio Chávez	3EFǫǬ
 Rogelio Chirino	3E
 Rogelio Civeira	3W
 Rogelio Cortéz Pineda|Rogelio Cortéz	3EF
 Rogelio Crespo	3EĮ
 Rogelio Cuello	3EFĦ
-Rogelio Egusquiza|Rogelio de Egusquiza	3pǳ
+Rogelio Egusquiza|Rogelio de Egusquiza	3p
 Rogelio de Inchaurrandieta	3c
 Rogelio de la Fuente	3Ĕ
 Rogelio de la Rosa	3a
@@ -154,8 +154,8 @@ Rogelio Weatherbee	3E
 Rogelio Yrurtia	3ps
 Rogeli Rigau i Poch	3m
 Rogeli Suriol i Juvé	3m
-Rogelj	3ȇ
-Rogelja	3ȇ
+Rogelj	3Ȅ
+Rogelja	3Ȅ
 Rogel Mari Sese	3c
 Rogel Nachum	3Eī
 Rogel Samuel	3qw
@@ -167,7 +167,7 @@ Rogena	3a
 Rogener Pavinski	3m
 Rogen Ladon	3EU
 Rogen Ro	3ǻ
-Roger	2BEįȂȄȏ
+Roger	2BEįǿȁȌ
 Roger Aa Djupvik	3E
 Roger Aandalen	3E
 Roger Aaron Brown	1aǶ
@@ -208,7 +208,7 @@ Roger Aindow	3EF
 Roger Åkerström	3E
 Roger A. Lalich	3ĝ
 Roger Alan Wade	3m
-Roger Albertsen	3CEFǯ
+Roger Albertsen	3CEF
 Roger Albin	3hm
 Roger Albinyana i Saigí	3ě
 Roger Alborough	3a
@@ -243,7 +243,7 @@ Roger-André Halique	3W
 Roger Andrew Taylor|Roger Taylor	1Wmħ
 Roger Andrieux	3d
 Roger Angel	1c
-Roger Angell	3Wǵ
+Roger Angell	3W
 Roger Anger	3prs
 Roger Antoine	1EK
 Roger Apéry	3ctǽ
@@ -278,7 +278,7 @@ Roger Atkinson Pryor	3ĝ
 Roger Aubert	3ě
 Roger Auboin	3ě
 Roger Auguste Brylinski	3W
-Roger Auguste Dumas	3Whmēǵ
+Roger Auguste Dumas	3Whmē
 Roger Aujame	3r
 Roger Avary	2d
 Roger Avermaete	3W
@@ -312,7 +312,7 @@ Roger G. Barker|Roger Barker	3ě
 Roger Barlow	3EU
 Roger Barnils	3EFǦ
 Roger Barrow	3ES
-Roger Bart	2amǶȀ
+Roger Bart	2amǶ
 Roger Barthe	3W
 Roger Barton	3EF
 Roger Bartra	3Wcě
@@ -363,9 +363,9 @@ Roger Berkowitz	3f
 Roger Bernadina	3EĮ
 Roger Bernard	1EUW
 Roger Bernardico	3EFgǨ
-Roger-Bernard III, Count of Foix	3Wmǵ
+Roger-Bernard III, Count of Foix	3Wm
 Roger Bernardin	3W
-Roger Bernardo|Roger de Oliveira Bernardo	1ġǌǯ
+Roger Bernardo|Roger de Oliveira Bernardo	1ġǌ
 Roger Bernat	3W
 Roger Bernhardt	3EĪ
 Roger Berrio	3E
@@ -388,7 +388,7 @@ Roger Bignon	3E
 Roger Bingham	3cy
 Roger Binny	3E
 Roger Birkman	3ě
-Roger Birnbaum	3aĞǶ
+Roger Birnbaum	3aĞ
 Roger Birnstingl	3m
 Roger Birrer	3EN
 Roger Bischoff	3ps
@@ -432,7 +432,7 @@ Roger Boggasch	3hm
 Roger Bohnenblust	3p
 Roger Boisrond	3a
 Roger Bolders	3a
-Roger Boli	3EFǢǪǮ
+Roger Boli	3EFǢǪ
 Roger Bolingbroke	3c
 Roger Bolliger	3EĬ
 Roger Boltshauser	3r
@@ -542,7 +542,7 @@ Roger Camacho	3EK
 Roger Camille	1W
 Roger Campbell	1E
 Roger Camuzet	3EP
-Roger Cañas	3EFǫǯ
+Roger Cañas	3EFǫ
 Roger Candy	3m
 Roger Cantin	3Wadp
 Roger Cantrell	3EU
@@ -564,7 +564,7 @@ Roger Carré	3EFǢ
 Roger Carroll	3Dam
 Roger Carter|Roger W. Carter	1EFPctĪ
 Roger Cartín	3E
-Roger Carvalho	1aġĢǎǭ
+Roger Carvalho	1aġĢǎ
 Roger Casal Fernàndez	3E
 Roger Casamajor	3am
 Roger Casement	2Wǵ
@@ -616,7 +616,7 @@ Roger Cicero	2amĀ
 Roger Cicero Mac-Kinney	3W
 Roger C. Kendrick	3cy
 Roger C. Kormendi	3ě
-Roger Claessen	3CEFǮ
+Roger Claessen	3CEF
 Roger Claeys	3CEF
 Roger Clark	1EPaī
 Roger Clarke	1E
@@ -655,7 +655,7 @@ Roger Connah	3r
 Roger Connell	3EF
 Roger Connor	3EĮ
 Roger Connors	3W
-Roger Converse	3aǴ
+Roger Converse	3a
 Roger Cook	1Wm
 Roger Cooreman	3EĬ
 Roger Coorens	3a
@@ -663,7 +663,7 @@ Roger Copeland	3d
 Roger Coppens	3EĬ
 Roger Coquand	3E
 Roger Corless	3f
-Roger Corman	2WadĞǶ
+Roger Corman	2WadĞ
 Roger Cormier	3E
 Roger Cornaille	3W
 Roger Cornforth	3EN
@@ -688,7 +688,7 @@ Roger Cowley	3c
 Roger Cox	3E
 Roger Crab	3W
 Roger Craig	1EacĪĮ
-Roger Craig Smith	1amħǳ
+Roger Craig Smith	1amħ
 Roger Craig Vogel	3m
 Roger Crawford	3ET
 Roger Creager	3mĨ
@@ -754,7 +754,7 @@ Roger David Nussbaum	3ct
 Roger David Servais	3ps
 Roger Davidson	3EFǖ
 Roger David Spencer	1cy
-Roger Davies	1CEFacmǥǮ
+Roger Davies	1CEFacmǥ
 Roger Davis	1EaĪ
 Roger Dawson	3Dhm
 Roger D. Bull	3cy
@@ -779,7 +779,6 @@ Roger Decock	3EĬ
 Roger De Coninck	3EĬ
 Roger De Corte	3EĬ
 Roger De Coster	3EP
-Roger De Courcey	3ǳ
 Roger de Damas d'Antigny|Roger de Damas	3ĝ
 Roger Dee	3W
 Roger de Flor	3m
@@ -940,7 +939,7 @@ Roger E. Myers	3m
 Roger Enever	3EP
 Roger Engel	3cy
 Roger Engh	3EF
-Roger Eno	3mĒĨǿ
+Roger Eno	3mĒĨ
 Roger Epple	3hm
 Roger Erb	3c
 Roger Erell	3r
@@ -981,14 +980,14 @@ Roger Fellous	3d
 Roger Féral	3W
 Roger Ferdinand	1W
 Roger Ferlet	3Wc
-Roger Fernandes	3EFǧǪǮ
+Roger Fernandes	3EFǧǪ
 Roger Fernay	3W
 Roger Ferrero	3p
 Roger Ferrien	3E
 Roger Ferris	3m
 Roger Ferry	3EX
 Roger Festa	3c
-Roger Feutmba	3EFǪǯ
+Roger Feutmba	3EFǪ
 Roger Feutz	3EF
 Roger Fieldhouse	3ě
 Roger Fieuw	3W
@@ -1153,7 +1152,7 @@ Roger Graham Shivas	3cy
 Roger Grand	3ě
 Roger Grant	1EĪ
 Roger Grasset	3m
-Roger Grava	3EFǢǮ
+Roger Grava	3EFǢ
 Roger Gray	1Ea
 Roger Green	1EW
 Roger Greenawalt	3m
@@ -1197,7 +1196,7 @@ Roger Gunn	3Dm
 Roger Gunnarsson	3m
 Roger Gurley	3CEF
 Roger Gurski	3Eī
-Roger Gustafsson	3CEFsǭ
+Roger Gustafsson	3CEFs
 Roger Gustavsson	3EF
 Roger Gutiérrez	1EU
 Roger Guttinguer	3hm
@@ -1261,7 +1260,7 @@ Roger Hendrix	3cy
 Roger Henrichsen	3mĨ
 Roger-Henri Expert	3r
 Roger-Henri Jacquart	3W
-Roger Henrotay	3EFǯ
+Roger Henrotay	3EF
 Roger Hentz	3p
 Roger Herbst	3a
 Roger Herman	1p
@@ -1283,7 +1282,7 @@ Roger Hippertchen	3E
 Roger Hitoto	3EFǢǪ
 Roger Hjelmstadstuen	3E
 Roger Hobbs	3W
-Roger Hodgson	2muĨķǿȀ
+Roger Hodgson	2muĨķ
 Roger Hoggett	3E
 Roger Holéczy	3E
 Roger Holegård	3m
@@ -1320,7 +1319,7 @@ Roger Hunt	2EFǮ
 Roger Huraux|Roger Hureaux	3EĬ
 Roger Hutchinson	3W
 Roger Hverven	3E
-Roger Hynd	3CEFǭ
+Roger Hynd	3CEF
 Rogéria Bolsonaro	3ĳ
 Rogéria Gomes	3w
 Rogéria Inês Rosa Lara	3cky
@@ -1339,7 +1338,7 @@ Roger Ingpen	3W
 Roger Ingram	3mĀ
 Rogério	3BEĢǎǒǭ
 Rogerio Abreu	3s
-Rogerio Alves dos Santos	3BEǮ
+Rogerio Alves dos Santos	3BE
 Rogério Amaral	3p
 Rogério Andrade	3ĳ
 Rogério Andrade Barbosa	3w
@@ -1375,7 +1374,7 @@ Rogério Chequer	3ĳ
 Rogerio Cherobim	3AE
 Rogério Clementino	3AE
 Rogério Colaço	3c
-Rogério Conceição do Rosário	3BEǟǮ
+Rogério Conceição do Rosário	3BEǟ
 Rogério Contreiras Simões	3EFgǞǧ
 Rogério Corrêa de Oliveira|Rogério Corrêa	2Cǟǭ
 Rogério Correia	3ĳ
@@ -1406,12 +1405,12 @@ Rogério Fernandes	3AEFKǧ
 Rogério Fernandes da Silva|Rogerio Fernandes	3AEV
 Rogério Ferreira	3AEV
 Rogério Ferreira de Oliveira	3cy
-Rogério Fidélis Régis	3ĠġǍǞǭ
+Rogério Fidélis Régis	3ĠġǍǞ
 Rogério Fonseca da Silva	3BEģǎǟ
 Rogério Forcolen	3Ĳ
 Rogério Fróes	3ı
 Rogério Frugardi|Rogerius	3Ĕ
-Rogério Márcio Botelho|Rogério Gaúcho	3BEģǊǮ
+Rogério Márcio Botelho|Rogério Gaúcho	3BEģǊ
 Rogério Gonçalves	3CEFǧ
 Rogério Gonçalves Martins	3BE
 Rogério Gribel	3cy
@@ -1426,12 +1425,12 @@ Rogério Lins	3ĳ
 Rogério Lintz Leite Medeiros Nogueira	3AEV
 Rogério Lisboa	3ĳ
 Rogério Lobo	3AEU
-Rogério Lourenço	3CğǈǋǍǭ
-Rogério Luiz da Silva	3BEǮ
+Rogério Lourenço	3CğǈǋǍ
+Rogério Luiz da Silva	3BE
 Rogério Manjate	3WĴ
 Rogério Márcico	3ı
 Rogério Marinho	3Ĳĳ
-Rogério Matias	3EFǧǭ
+Rogério Matias	3EFǧ
 Rogério Meneghini	3cky
 Rogério Menezes	3W
 Rogério Micale	3Cg
@@ -1446,14 +1445,14 @@ Rogério Morosini Borba	3ĳ
 Rogério Morro da Cruz	3ĳ
 Rogério Nogueira	3Pĳ
 Rogério Nunes	3Ĳ
-Rogério Oliveira da Costa	3BCEǮ
+Rogério Oliveira da Costa	3BCE
 Rogério Paes de Farias Corrêa	3BEǊ
 Rogério Paulo	3a
 Rogerio Paulo Felisberto Brito	3EFǧ
 Rogério Pecora Neto	3ĳ
 Rogerio Pereira	3BE
 Rogerio Pereira Bastos	3cy
-Rogério Pinheiro|Rogério Pinheiro dos Santos	3ĢǈǌǍǎǭ
+Rogério Pinheiro|Rogério Pinheiro dos Santos	3ĢǈǌǍǎ
 Rogério Pipi	3EFǎǞǧ
 Rogerio Prateat	3BE
 Rogério Ratner	3w
@@ -1525,7 +1524,7 @@ Roger Joseph Manning Jr.	3muĨķ
 Roger Joslyn	3EF
 Roger Joubert	3amĨ
 Roger Jouet	3Wě
-Roger Jouve	3EFǢǯ
+Roger Jouve	3EFǢ
 Roger Jouy	3ES
 Roger J. Phillips	1c
 Roger J. Sippl	3Wc
@@ -1580,7 +1579,7 @@ Roger Kintopf	3m
 Roger Kirby	3EWĔǰ
 Roger Kirkpatrick	3EF
 Roger Kish	3E
-Roger Kitter	3amǳ
+Roger Kitter	3am
 Roger Kjendalen	3E
 Roger Kleier	3m
 Roger K. Lewis	1r
@@ -1669,7 +1668,7 @@ Roger Le Bras	3E
 Roger LeClerc	3EĪ
 Roger Lecomte	3c
 Roger Lécureux	3W
-Roger Lee	1EFrǭ
+Roger Lee	1EFr
 Roger Lee Berger	3Wct
 Roger Lee Hall	1m
 Roger Lee Hayden	3EP
@@ -1776,7 +1775,7 @@ Roger Lumont	3a
 Roger Lundgren	3W
 Roger Lundin	3Ccy
 Roger Luque	3EĮ
-Roger Lutz	3CEFǣǭ
+Roger Lutz	3CEFǣ
 Roger Lyndon	3ct
 Roger Lytollis	3W
 Roger MacBride	3WĴ
@@ -1836,7 +1835,7 @@ Roger Martinelli	3Eī
 Roger Martínez|el petero martinez	1EFǫǮ
 Roger Martínez Santamaría	3EFǦ
 Roger Martin Fiedler	3c
-Roger Marx	3WȆ
+Roger Marx	3Wȃ
 Roger Marye	3EĬ
 Roger Mas	3m
 Roger Mason	1EcmuēĮ
@@ -1868,7 +1867,7 @@ Roger McDonald	3EFWǵ
 Roger McDowell	3EĮ
 Roger McGee	3a
 Roger McGough	3Wmǵ
-Roger McGuinn	2muķǾ
+Roger McGuinn	2muķ
 Roger McHardy	3E
 Roger McIntyre	3E
 Roger McKenzie	3Wm
@@ -2050,7 +2049,7 @@ Roger Orengo	3EFǢ
 Roger Oriol	3Eī
 Roger Orlik	3W
 Roger Osborne	3EFW
-Rogerová	3ȇ
+Rogerová	3Ȅ
 Roger Owen	1Eě
 Roger Padilla Rodríguez	3a
 Roger Padrós	3mĨ
@@ -2181,7 +2180,7 @@ Roger Puig Davi	3E
 Roger Pusey	3m
 Roger Pyttel	3EN
 Roger Quemener	3E
-Roger Quenolle	3CEFǔǢǮ
+Roger Quenolle	3CEFǔǢ
 Roger Queugnet	3EĬ
 Roger Quigley	3m
 Roger Quilter	3m
@@ -2231,7 +2230,7 @@ Roger Richebé	3d
 Roger Ricort	3CEFǢ
 Roger Ridley	3m
 Roger Rieder	3E
-Roger Riera	3EFǦǭ
+Roger Riera	3EFǦ
 Roger Ries	3EF
 Roger Riffard	3a
 Roger Rigollet	3c
@@ -2242,7 +2241,7 @@ Roger Rioland	3EĬ
 Roger Riordan	3W
 Roger Riou	3W
 Roger Ripol Fortuny	3E
-Roger Risholt	3CEFǯ
+Roger Risholt	3CEF
 Roger Rivas	3mā
 Roger Rivière	3EĬ
 Roger Roberts	1EN
@@ -2260,9 +2259,9 @@ Roger Roebben	3EF
 Roger Roemer	3p
 Roger Roger	1hmĨ
 Roger Rogerson	3W
-Roger Rojas	3EFǫǮ
+Roger Rojas	3EFǫ
 Roger Rojas Ulo	3ě
-Roger Rolhion	3CEFǢǮ
+Roger Rolhion	3CEFǢ
 Roger Romanowicz	3EFǬ
 Roger Rondeaux	3EĬ
 Roger Rönnberg	3E
@@ -2297,7 +2296,7 @@ Roger Ruskin Spear	3m
 Roger Ruud	3E
 Roger Ruzek	3EĪ
 Roger Ryan	1E
-Rogers	2mċȊ
+Rogers	2mċ
 Roger Sabin	3ě
 Roger Sablonier	3ě
 Roger Sacheverell Coke	3mĨ
@@ -2357,7 +2356,7 @@ Roger Schütz|Frère Roger	2ǹ
 Roger Sciberras	3a
 Roger Scott	1Dm
 Roger Scott Craig	1mĨ
-Roger Scotti	3EFǢǮǯ
+Roger Scotti	3EFǢ
 Rogers Covey-Crump	3Om
 Roger Scruton	2ǽ
 Roger S. Dring	3cy
@@ -2433,7 +2432,7 @@ Rogers Ochaki Torach	3EFǪ
 Roger Soler	3Eī
 Rogers Olipa	3E
 Roger Somville	3p
-Rogerson	3Ȅ
+Rogerson	3ȁ
 Roger Souchère	3r
 Roger Souvereyns	3o
 Roger Souza	1ad
@@ -2477,7 +2476,7 @@ Roger Storm	3a
 Roger Strebel	3EĬ
 Roger Strickland	3EK
 Roger Strøm	3E
-Roger Suárez	3EFǫǮ
+Roger Suárez	3EFǫ
 Roger Sumich	3EĬ
 Roger Summers	3c
 Roger Suraud	3p
@@ -2523,7 +2522,7 @@ Roger Theisen	3E
 Roger Thévenot	3EFǢ
 Roger Thomas	1EFĪ
 Roger-Thomas Calmel	3f
-Roger Thompson	1EFǬǭ
+Roger Thompson	1EFǬ
 Roger Thorpe	3mĀ
 Roger Thorstensson	3Eī
 Roger Thull	3EĬ
@@ -2546,7 +2545,7 @@ Roger Tomlin	3c
 Roger Tonge	3a
 Roger Took	3W
 Roger Toothaker	3Ĕ
-Roger Torres	1EFǫǯ
+Roger Torres	1EFǫ
 Roger Torrey	3a
 Roger Tory Peterson	3cpy
 Roger Toulouse	3Wp
@@ -2570,7 +2569,7 @@ Roger Triviaux	3E
 Roger Troisfontaines	3f
 Roger Troisième	3EFǢ
 Roger Trott	3E
-Roger Troutman	3mǿ
+Roger Troutman	3m
 Roger Trudeau	3E
 Roger Tschudin	3EF
 Roger Tsien|Roger Y. Tsien	1cyǽ
@@ -2620,7 +2619,7 @@ Roger Varnay	3Wm
 Roger Vaultier	3W
 Roger Veeser	3Eī
 Roger Vekemans	3ě
-Roger Velasco	3aǴ
+Roger Velasco	3a
 Roger Vella	3E
 Roger Verbeke	3EĬ
 Roger Verbrugghe	3p
@@ -2691,7 +2690,7 @@ Roger Ware Brockett|Roger W. Brockett	3ct
 Roger Warie	3r
 Roger Warren	1E
 Roger Wartell	3cy
-Roger Waters	1WdruĒħĨǵ
+Roger Waters	1WdruĒħĨ
 Roger Watkins	3ad
 Roger Watson	1Ecy
 Roger Wattenhofer	3c
@@ -2798,9 +2797,9 @@ Roger Zweifel	3E
 Rogét Chahayed	3WmĨ
 Roget Romain	3m
 Rog Ferrary	3W
-Rogg	3ȉ
+Rogg	3Ȇ
 Rogga Johansson	3m
-Rogge	3Ȃ
+Rogge	3ǿ
 Roggel	3ċ
 Roggerio Nyakossi	3EF
 Roggero Musmeci Ferrari Bravo	3W
@@ -2810,7 +2809,7 @@ Roghayeh Amiri	3EK
 Roghayeh Shamsi Gushki	3cy
 Rogheyeh Chehreh-Azad	3a
 Rogi André	3p
-Rogier	3ȏ
+Rogier	3Ȍ
 Rogier Baris	3am
 Rogier Benschop	3EFǩ
 Rogier Blink	3ES
@@ -2824,9 +2823,9 @@ Rogier Jongejans	3EP
 Rogier Komproe	3a
 Rogier Koordes	3EFǩ
 Rogier Krohne	3EFǩ
-Rogier Meijer	3CEFǩǯ
+Rogier Meijer	3CEFǩ
 Rogier Michael	3hm
-Rogier Molhoek	3CEFǩǯ
+Rogier Molhoek	3CEFǩ
 Rogier Oosterbaan	3E
 Rogier Pathie	3hm
 Rogier Pelgrim	3m
@@ -2850,35 +2849,35 @@ Rogier Verkroost	3W
 Rogier Wassen	3ET
 Rogier Windhorst	3c
 Rogier Wissink	3EFǩ
-Roginsky	3ȇ
+Roginsky	3Ȅ
 Rogisvaldo João dos Santos	3BE
 Rogi Wieg	3Wmpǵ
-Rögn	3ȏ
-Rognlien	3ȉ
-Rognoni	3ȁ
+Rögn	3Ȍ
+Rognlien	3Ȇ
+Rognoni	3Ǿ
 Rögnvald Kali Kolsson	3Wė
-Rögnvaldur	3ȏ
+Rögnvaldur	3Ȍ
 Rögnvaldur D. Ingthorsson	3Ef
 Rögnvaldur Sigurjónsson|Rögnvaldur Karl Sigurjónsson	3mĨ
 Rögnvaldur Ólafsson	3r
-Rögnvar	3ȏ
-Rogojinaru	3ȇ
-Rogovanov	3ȇ
-Rogowski	3ȇ
-Rogoz	3ȇ
-Rogoza	3ȇ
-Rogozhin	3ȇ
-Rogozhkin	3ȇ
-Rogozin	3ȇ
-Rogoziński	3ȇ
-Rogozny	3ȇ
+Rögnvar	3Ȍ
+Rogojinaru	3Ȅ
+Rogovanov	3Ȅ
+Rogowski	3Ȅ
+Rogoz	3Ȅ
+Rogoza	3Ȅ
+Rogozhin	3Ȅ
+Rogozhkin	3Ȅ
+Rogozin	3Ȅ
+Rogoziński	3Ȅ
+Rogozny	3Ȅ
 Rog Phillips	3W
 Rogue Male	3m
 Rogue Traders	3m
 Rogue Wave	3m
-Roguy Méyé	3EFǪǮ
+Roguy Méyé	3EFǪ
 Rógvi á Rógvu	3m
-Rógvi Baldvinsson	3EFǯ
+Rógvi Baldvinsson	3EF
 Rógvi Dal Christiansen	3E
 Rógvi Egilstoft	3EFX
 Rógvi Holm	3EF

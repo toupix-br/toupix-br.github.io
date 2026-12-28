@@ -1,4 +1,4 @@
-Antoine	3dmķȏ
+Antoine	3dmķȌ
 Antoine Abang	3EU
 Antoine Abate	3EĬ
 Antoine Abel	3Wǵ
@@ -44,7 +44,7 @@ Antoine Antignac	3Wm
 Antoine Arjakovsky	3ě
 Antoine Arlaud	3s
 Antoine Arnaldi	3EĬ
-Antoine Arnauld	2Wcftǵ
+Antoine Arnauld	2Wcft
 Antoine Assaf	3Wf
 Antoine-Athanase Royer-Collard	3Ĕ
 Antoine Auberson	3m
@@ -77,7 +77,7 @@ Antoine Banier	3W
 Antoine Banville	3m
 Antoine Barbe	3m
 Antoine Barbier	3p
-Antoine Baroan	3EFǢǪǮ
+Antoine Baroan	3EFǢǪ
 Antoine Barral	3W
 Antoine Barraud	3d
 Antoine Guillemot|Antoine Barthélemy Jean Guillemot	3cy
@@ -176,7 +176,7 @@ Antoine Bournonville	3an
 Antoine Bourseiller	3Wad
 Antoine Bouscatel	3m
 Antoine Boussombo	3Eī
-Antoine Boute	3Wfǵ
+Antoine Boute	3Wf
 Antoine Boutet	3d
 Antoine Bouvier	3E
 Antoine Bouzonnet-Stella	3p
@@ -208,14 +208,13 @@ Antoine Bullant	3m
 Antoine Burban	3E
 Antoine Burke	3Eī
 Antoine Burns	3EĪ
-Antoine Buron	3EFǢǯ
+Antoine Buron	3EFǢ
 Antoine Busnois	22WmǵǼ
 Antoine Bussy	3c
 Antoine Cabaton	3cě
 Antoine Caillot	3W
 Antoine Calbet	3p
 Antoine Caldwell	3EĪ
-Juju Fitcats|Antoine camiré	3ǲ
 Antoine Candelas	3m
 Antoine Capelle	3p
 Antoine Carcano	3c
@@ -356,7 +355,7 @@ Antoine de la Calmette|Antoine de Bosc de la Calmette	3pr
 Antoine de Bujadoux	3d
 Antoine de Carrion-Nizas	3W
 Antoine de Caunes	2ad
-Antoine de Chandieu|Antoine de la Roche Chandieu	3WǵǼ
+Antoine de Chandieu|Antoine de la Roche Chandieu	3WǼ
 Antoine de Chézy	2crt
 Antoine Decours|André Decours	3ES
 Antoine de Courtin	3W
@@ -408,14 +407,14 @@ Antoine de Margerie	3p
 Antoine de Maximy	3d
 Antoine de Meaux	3Wd
 Antoine Demoitié	3EĬ
-Antoine de Montchrestien	2Wěǵ
+Antoine de Montchrestien	2Wě
 Antoine Dénériaz	2E
 Antoine de Nervèze	3W
 Antoine-Denis Chaudet	3ps
 Antoine de Padoue Rahajarizafy	3Wf
 Antoine Depage	3WĔ
 Antoine Deparcieux	3ct
-Antoine de Paris	3Wsǵ
+Antoine de Paris	3Ws
 Antoine de Pas de Feuquières	3W
 Antoine de Pluvinel	3E
 Antoine de Ponnat	3W
@@ -447,7 +446,7 @@ Destutt de Tracy|Antoine Destutt de Tracy	2Wě
 Antoine de Succa|Antonio de Succa	3p
 Antoine Deval	3r
 Antoine Devanne	3EĬ
-Antoine Devaux	3EFǢǯ
+Antoine Devaux	3EFǢ
 Pierre Devaux|Antoine Devaux	2EWsī
 Antoine de Vial	3W
 Antoine de Ville	3W
@@ -540,7 +539,7 @@ Antoine Faivre	3Wě
 Antoine Fargeaud	3c
 Antoine Fauré	3EĬ
 Antoine Favel	3W
-Antoine Favre|Antonius Faber	3Wmǵ
+Antoine Favre|Antonius Faber	3Wm
 Antoine Favre-Salomon	3c
 Antoine Fel	3Om
 Antoine Félix, the younger Boisselier|Antoine-Félix Boisselier	3p
@@ -720,7 +719,7 @@ Antoine Hénaut	3m
 Antoine Hennion	3ě
 Antoine Henri Becquerel	1cǽ
 Antoine Henri Bertrand	3s
-Antoine-Henri de Bérault-Bercastel	3Wěǵ
+Antoine-Henri de Bérault-Bercastel	3Wě
 Antoine-Henri Jomini	2Wěĝ
 Antoine Herlem	3EN
 Antoine Héroët	3WǵǼ
@@ -728,7 +727,7 @@ Antoine Héron de Villefosse	3c
 Antoine Hertrich	3EFǢ
 Antoine Hervé	3mĀĨ
 Antoine Hervier	3m
-Antoine Hey	3CEFǣǯ
+Antoine Hey	3CEFǣ
 Antoine Hidrio	3EM
 Antoine-Hilaire-Henri Périé|Hilaire Périé	3p
 Antoine-Hippolyte Cros	3WĔ
@@ -768,7 +767,7 @@ Antoine Jaoude	3M
 Antoine Jaquier	3W
 Antoine J. A. van der Wyk	3c
 Antoine Jay	1Wě
-Antoine-Jean	3ȍ
+Antoine-Jean	3Ȋ
 Antoine Jean Auguste Durosnel	3ĝ
 Antoine Jean Bail	3p
 Antoine Jean-Baptiste	1EFǢ
@@ -813,7 +812,7 @@ Antoine-Joseph Salamon	3s
 Antoine Joseph Santerre	3ĝ
 Antoine Joseph van Rasbourgh|Antoine Van Rasbourgh	3s
 Antoine Joubert	3EK
-Antoine Joujou	3EFǢǮ
+Antoine Joujou	3EFǢ
 Antoine Jourdan	3E
 Antoine Joux	3ct
 Antoine-Julien Alizard	3p
@@ -829,7 +828,7 @@ Antoine Kerbaj	3a
 Antoine Kiakouama	3Eī
 Antoine Kina	3E
 Antoine Koffi	3E
-Antoine Kohn	3CEFǮ
+Antoine Kohn	3CEF
 Antoine Kombouaré	2CEFǭ
 Antoine Krafft	3r
 Antoine Kuszowski	3EFǢ
@@ -1148,7 +1147,7 @@ Antoine Quatresoux de Parctelaine	3W
 Antoine Queyriaux	3W
 Antoine Quinquet	3c
 Antoine Raad	3W
-Antoine Rabillard	3EFǢǮ
+Antoine Rabillard	3EFǢ
 Antoine Raeymaeckers	3E
 Antoine Raguenet	3r
 Antoine Raimbault	3d
@@ -1193,7 +1192,7 @@ Antoine Roblot	3Wa
 Antoine Rodriguez	1EFǢǦ
 Antoine Roegiers	3p
 Antoine Roger	1E
-Antoine-Roger Bolamba	3Wǵ
+Antoine-Roger Bolamba	3W
 Antoine Roger Henri Allou	3p
 Antoine Rohal	3s
 Antoine Roine	3EFǢ
@@ -1310,10 +1309,10 @@ Antoine Trivino	3EFǢ
 Antoine Trouvéon	3p
 Antoine Truchon	3E
 Antoine Tshitungu Kongolo	3W
-Antoinetta	3ȏ
+Antoinetta	3Ȍ
 Antoinetta Angelidi	3dr
 Antoinetta Rutters	3m
-Antoinette	3Rmȍȏ
+Antoinette	3RmȊȌ
 Antoinette Abbott	3a
 Antoinette Alberdingk Thijm	3m
 Antoinette Asselineau	3p
@@ -1434,7 +1433,7 @@ Antoinette Soulas	3W
 Antoinette Spolar	3a
 Antoinette Sterling	3Om
 Antoinette Tassaert	3p
-Antoinette Taus	3amǴ
+Antoinette Taus	3am
 Antoinette Taylor	3cl
 Antoinette-Thérèse Des Houlières	3Wǵ
 Antoinette Tidjani Alou	3W
@@ -1469,7 +1468,7 @@ Antoine Valois-Fortier	2E
 Antoine Vanackère	3EU
 Antoine Vandenberghe	3a
 Antoine Van den Kerckhove	3s
-Antoine van der Linden	3EFǩǭ
+Antoine van der Linden	3EFǩ
 Antoine van Halder	3p
 Antoine van Hammee	3p
 Antoine Van Kolen	3E
@@ -1484,7 +1483,6 @@ Antoine Verbeke	3r
 Antoine Verbij	3f
 Antoine Verdu	3E
 Antoon Vergote|Antoine Vergote	3ě
-Antoine Vermeil	3ǹ
 Antoine Vermette	3E
 Antoine Vestier	3p
 Antoine Vézina	3a
@@ -1502,11 +1500,11 @@ Antoine Villedieu	3EMU
 Antoine Villermin	3W
 Antoine Villiers-Moriamé	3c
 Antoine Villoutreix	3Wm
-Antoine-Vincent Arnault	2Wǵ
+Antoine-Vincent Arnault	2W
 Antoine Viquerat	3EN
 Antoine Vitallis	3W
 Antoine Viterale	3EFǢǤ
-Antoine Vitez	3Waǵ
+Antoine Vitez	3Wa
 Antoine Vitkine	3d
 Antoine Vivenel	3r
 Antoine Viviani	3d

@@ -134,7 +134,7 @@ Li︠u︡bov Vasyliv-Bazi︠u︡k	3W
 Liubov Viduta	3W
 Liubov Yakir	3EX
 Liubov Yaskevich	3E
-Liubovych	3ȇ
+Liubovych	3Ȅ
 Liubov Zabashta	3Wǵ
 Liubov Zadorózhnaya|Lyubov Zadorozhnaya	3EĬ
 Liubov Zhvanko	3ě
@@ -262,7 +262,7 @@ Liudas Mažylis	3c
 Liudas Mikalauskas	3Om
 Liudas Mockūnas	3mĀ
 Liudas Ruginis	3s
-Liudas Rumbutis	3CEFǭ
+Liudas Rumbutis	3CEF
 Liudas Stukas	3m
 Liudas Truikys	3p
 Liudas Vailionis	3cy
@@ -286,7 +286,7 @@ Liu Dihuai	3E
 Liu Dingguo	3ǻ
 Liu Dingshuo	3E
 Liu Dizhi	3ǻ
-Liudkevych	3ȇ
+Liudkevych	3Ȅ
 Liudmila A. Nazarova	3clt
 Liudmila Bakonina	3E
 Liudmila Barauskienė	3cy
@@ -459,7 +459,7 @@ Liu Fameng	3E
 Liu Fan	3ǻ
 Liu Fan Frances	3E
 Liu Fang	2Eamīǻ
-Liu Fangping	3Wpǵ
+Liu Fangping	3Wp
 Liu Fangyi	3E
 Liu Fangzhou	3ET
 Liufau Sonoma	3c
@@ -488,7 +488,7 @@ Liu Gaolian	3c
 Liu Gaoyang	3E
 Liu Gong	2ǻ
 Liu Gongchuo	3W
-Liu Gongquan	3Wǵ
+Liu Gongquan	3W
 Liu Guanchu	3EX
 Liu Guandao	3p
 Liu Guangbiao	3EĮ
@@ -519,7 +519,7 @@ Liu Guozheng	3E
 Liu Guyan	3W
 Liu Haichao	3E
 Liu Haidong	3EFǬ
-Liu Haiguang	3EFǬǮ
+Liu Haiguang	3EFǬ
 Liu Haikuan	3a
 Liu Hailan	3a
 Liu Haili	3Eī
@@ -575,8 +575,8 @@ Liu Huasheng	3E
 Liu Hui	2Ectǻ
 Liu Huiting	3EFjǬ
 Liu Huixia	3EN
-Liu Hun	3Wǵǻ
-Liu Ji	2EFWcfpěǬǵǻ
+Liu Hun	3Wǻ
+Liu Ji	2EFWcfpěǬǻ
 Liu Jia	3Eaǻ
 Liu Jiacen	3EK
 Liu Jiahui	3EFǬ
@@ -584,7 +584,7 @@ Liu Jiajia	3a
 Liu Jia-Kai	3mu
 Liu Jiakun	3Wr
 Liu Jiale	3EF
-Liu Jian|Jian Liu	2EFSdǬǯ
+Liu Jian|Jian Liu	2EFSdǬ
 Liu Jianan	3p
 Liu Jiande	3ǻ
 Liu Jiang	3adǻ
@@ -615,7 +615,7 @@ Liu Jieyu	3E
 Liu Ji-Hong	3EĮ
 Liu Jinchao	3ES
 Liu Jincheng	3EF
-Liu Jindong	3EFǬǭ
+Liu Jindong	3EFǬ
 Liu Jinfeng	3E
 Liu Jing	1EFNSadpīǬǻ
 Liu Jingnan	3c
@@ -639,7 +639,7 @@ Liu Jiyou	3p
 Liu Jizeng	3EK
 Liu Ju	3ǻ
 Liu Juan	1ǻ
-Liu Jue|Jue Liu	3Wpǵ
+Liu Jue	3Wp
 Liu Jun	1EFKagpǬ
 Liu Jung-Hua	3EĮ
 Liu Junhong	3E
@@ -668,7 +668,7 @@ Liu Keng Ku	3p
 Liu Keng-shin	3EĮ
 Liu Keyi	3Wm
 Liu Kezhuang	3Wǵ
-Liukin	3ȇ
+Liukin	3Ȅ
 Liu Kuang-Heng	3E
 Liu Kuang-Shan	3EK
 Liu Kuan-ting	3a
@@ -824,7 +824,7 @@ Liu Ruoyu	3ě
 Liu Ruozai	3p
 Liu Ruozhuang	3c
 Liu Ruping	3a
-Liu Rushi	3Wpǵ
+Liu Rushi	3Wp
 Liu Ruyi	3ǻ
 Liu Ruzao	3W
 Liu Sa	3EFjǬ
@@ -835,7 +835,7 @@ Liû Seu-Hî	3mĒ
 Liu Shahe	3Wǵ
 Liu Shang-ku	3ET
 Liu Shangkun	3EFǬ
-Liu Shanshan	3EFjǬǭ
+Liu Shanshan	3EFjǬ
 Liu Shao	2Wǵǻ
 Liu Shaoguang	3cy
 Liu Shaojun	3cy
@@ -896,7 +896,7 @@ Liu Sitong	3Ea
 Liu Siwan	3W
 Liu Siyu	3ET
 Liu Sola	3Wm
-Liu Song	1EWǵ
+Liu Song	1EW
 Liu Songbo	3E
 Liu Songnian	3p
 Liu Songsheng	3EFǬ
@@ -911,7 +911,7 @@ Liu Ta-Chung	3ě
 Liu Tai	3ǻ
 Liu Taifeng	3d
 Liu Taigong	3ǻ
-Liu Taizhen	3Wǵ
+Liu Taizhen	3W
 Liu Tang	3W
 Liu Tao	3EFaǬǻ
 Liūtas Grinius	3W
@@ -924,7 +924,7 @@ Liutauras Navickas	3Om
 Liutaveras Grabauskas	3p
 Liu Te	3a
 Liu Teng	3EFǬ
-Liutgart	3ȏ
+Liutgart	3Ȍ
 Liu Thai Ker	3r
 Tian Liu|Liu Tian	3Ecy
 Liu Tianchi	3a
@@ -937,16 +937,16 @@ Liu Tianyue	3a
 Liu Tianzuo	3a
 Liu Tielei	3a
 Liu Tieshan	3m
-Liutikas	3ȇ
+Liutikas	3Ȅ
 Liú Tik-lū	3p
 Liu Tingbiao	3W
 Liu Tingting	2EGS
 Liu Tingyu	3a
 Liu Tiren	3p
-Liutiuk	3ȇ
+Liutiuk	3Ȅ
 Liu Tong	2EWaǴ
 Liu Tonghua	3cly
-Liutprando	3ȍ
+Liutprando	3Ȋ
 Liutprando de Cremona|Liutprand of Cremona	2Wě
 Liu Ts'an-yang	3W
 Liu Ts'ui-jung	3ě
@@ -955,7 +955,7 @@ Liu Tsz-Ling	3E
 Liu Tuakli	3EG
 Liu Tun	3ǻ
 Liutwin	3W
-Liutyi	3ȇ
+Liutyi	3Ȅ
 Liu Tzu-hsin	3E
 Liuvan Herrera Carpio	3W
 Liu Wai-hung	3ad
@@ -1001,7 +1001,7 @@ Liu Xi	2Eaǻ
 Liu Xia	2EWpǵǻ
 Liu Xiaging	3E
 Liu Xiajun	3Eī
-Liu Xian	3Wǵǻ
+Liu Xian	3Wǻ
 Liu Xianbin	3ESW
 Liu Xianfei	3p
 Liu Xiang	2EFNWcfĚěĝǬǵǻ
@@ -1053,7 +1053,7 @@ Liu Xiaozu	3W
 Liu Xie	3W
 Liu Xiening	3amĒ
 Liu Xigu	3ě
-Liu Xijun	3Wǵǻ
+Liu Xijun	3Wǻ
 Liu Xikui	3a
 Liu Xilin	3W
 Liu Xin	2EcfmtěĬǻ
@@ -1076,12 +1076,12 @@ Liu Xiurong	3a
 Liu Xiuruo	3ǻ
 Liu Xiu-Wen	3a
 Liu Xiuye	3ǻ
-Liu Xiyi	3Wǵ
+Liu Xiyi	3W
 Liu Xiyuan	3a
 Liu Xizai	3W
 Liu Xizhong	3ě
 Liu Xu	1Wcěǻ
-Liu Xuan|Emperor Gengshi of Han	2EamǴǻ
+Liu Xuan|Emperor Gengshi of Han	2Eamǻ
 Liu Xuanchen	3EFǬ
 Liu Xuan Cheng	3a
 Liu Xuandou	3m
@@ -1100,7 +1100,7 @@ Liu Yadong	3E
 Liu Yaju	3E
 Liu Yali	3EFjǬ
 Liu Yaming	3p
-Liu Yan	1EWXaclěĭǵǻ
+Liu Yan	1EWXaclěĭǻ
 Liu Yanan	2EVīĬ
 Liu Yandong	2clǽ
 Liu Yanfei	3E
@@ -1123,7 +1123,7 @@ Liu Ya-ting	3E
 Liu Yaxin	3EN
 Liu Yazhou	3W
 Liu Yazi	3Wǵ
-Liu Ye	2Wamǵǻ
+Liu Ye	2Wamǻ
 Liu Yejing	3cy
 Liu Yen-Chiu	3E
 Liu Yen Tao	3p
@@ -1135,7 +1135,7 @@ Liu Yichao	3EFǬ
 Liu Yichi	3E
 Liu Yi-Chuan	3EĮ
 Liu Yichun	3r
-Liu Yifei	1mǴǷ
+Liu Yifei	1mǷ
 Liu Yifu	3ǻ
 Liu Yigong	3ǻ
 Liu Yiheng	3EFǬ
@@ -1147,8 +1147,8 @@ Liu Yilin	3EĬ
 Liu Yi-Ling	3E
 Liu Yiman	3c
 Liu Yiming	2EWĔ
-Liu Yin	2ENWǵǻ
-Liu Ying	2EFWjmĬǬǭǻ
+Liu Yin	2ENWǻ
+Liu Ying	2EFWjmĬǬǻ
 Liu Yingchen	3EFǬ
 Liu Yinghao	3E
 Liu Yinghui	3Eī
@@ -1173,7 +1173,7 @@ Liú Yīyī	3E
 Liu Yiyuan	3p
 Liu Yizhen	3ǻ
 Liu Yizheng	3ě
-Liu Yizhi	3Wǵ
+Liu Yizhi	3W
 Liu Yong	2EWpǵǻ
 Liu Yongji	3W
 Liu Yongshen	3E
@@ -1182,7 +1182,7 @@ Liu Yongzhi	3p
 Liu You	3ǻ
 Liu Youcheng	3c
 Liu Youqiao	3cy
-Liu Youqiu	3Wǵ
+Liu Youqiu	3W
 Liu Youyi	3c
 Liu Yu	1EFNWcmpǬǻ
 Liu Yuan	2EUmĮǻ
@@ -1270,7 +1270,7 @@ Liu Zhibing	3a
 Liu Zhicai	3CEFǬ
 Liu Zhicheng	3EF
 Liu Zhiheng	3E
-Liu Zhiji	3Wěǵ
+Liu Zhiji	3Wě
 Liu Zhiming	2EFWĔīǬ
 Liu Zhiwei	3E
 Liu Zhixia	3W
@@ -1284,7 +1284,7 @@ Liu Zhongmin	3c
 Liu Zhongqing	3E
 Liu Zhongsheng	3E
 Liu Zhongwei	3ě
-Liu Zhongyong	3Wǵ
+Liu Zhongyong	3W
 Zhou Liu|Liu Zhou	3Wfě
 Liu Zhoucheng	3am
 Liu Zhou Linchao	3EF

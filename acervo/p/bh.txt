@@ -24,7 +24,6 @@ Bhabendramohan Ray Chaudhury	3Wm
 Bhabendramohan Saha	3E
 Bhabendra Nath Saikia	3Wd
 B.C. Sanyal|Bhabesh Chandra Sanyal	3ps
-Danielle Bregoli|Bhad Bhabie	2Rǲ
 Bəhaəddin Amoli	3c
 Bhadrabahu	3Wfǻ
 Bhadran	3d
@@ -40,8 +39,8 @@ Bhagath Manuel	3a
 Bhagath Varma	3E
 Bhagat Kanwar Ram	3Wǵ
 Kush Bhagat|Bhagat Kush	3EX
-Bhagat Parmanand	3Wǵ
-Bhagat Pipa	3Wǵ
+Bhagat Parmanand	3W
+Bhagat Pipa	3W
 Bhagat Puran Singh	3W
 Bhagat Singh Thind	3W
 Bhagat Sunder	3W
@@ -97,7 +96,7 @@ Bhagyashree Thipsay	3EX
 Bhagyashri Borse	3a
 Bhai	3Wǵ
 Bhai Bala	3ė
-Bhai Baldeep Singh	3Wmǵ
+Bhai Baldeep Singh	3Wm
 Baichung Bhutia|Bhaichung Bhutia	2CEFǮ
 Bhai Gaitonde	3mħ
 Bhai Gulab Das	3W
@@ -115,7 +114,7 @@ Bhai Randhir Singh	3W
 Bhairava Kavi	3W
 Bhairav Aryal	3W
 Bhairav Bahadur Thapa	3W
-Bhairavi Goswami	3aǴ
+Bhairavi Goswami	3a
 Bhairavi Raichura	3a
 Bhairav Prasad Gupta	3W
 Bhai Vir Singh	3Wǵ
@@ -191,7 +190,7 @@ Bhanubong Bongcheewin	3cy
 Bhanu Chander	3ad
 Bhanudatta Misra	3Wǵ
 Bhanu Gupta	3m
-Bhanujeet Sudan	3aǴ
+Bhanujeet Sudan	3a
 Bhanuji Rao	3W
 Bhanu Kale	3W
 Bhanu Kapil	3Wǵ
@@ -284,7 +283,7 @@ Bharat Kapoor	3ad
 Bharat Kaul	3a
 Bharat K.C. Patel	3cy
 Bharat Khanna	3E
-Bharat Khawas	3EFǮ
+Bharat Khawas	3EF
 Bharat Kundra	3a
 Bharat Majhi	3W
 Bharat Mehta	3o
@@ -364,7 +363,7 @@ Bhaskar Sunkara	3W
 Bhaskar Yadram	3E
 Bhaswar Bandyopadhyay	3a
 Bhaswar Chattopadhyay|Bhaswar Chatterjee	3a
-Bhaswati Basu	3Wapǵ
+Bhaswati Basu	3Wap
 Bhaswati Chakraborty	3m
 Uma Bhatt	3W
 Bhattadeva	3Wǵ
@@ -386,7 +385,7 @@ Bhavabhūti	2Wǵ
 Bhavadhaarini	3m
 Bhavakadevi	3Wǵ
 Bhavamishra	3Ĕ
-Bhavana	2aǴ
+Bhavana	2a
 Bhavana Balakrishnan	3m
 Bhavana Balsavar	3a
 Bhavanaben Ajabaji Chaudhary	3E
@@ -474,7 +473,7 @@ Bheu Januário	3EFǪ
 BHF	3ċ
 B. H. Fairchild	3Wǵ
 B. H. Friedman	3W
-Bhi Bhiman	3Wmuķǵ
+Bhi Bhiman	3Wmuķ
 Bhiguraj Pathania	3E
 Bhikari Bal	3m
 Bhikhan Lal Atreya	3f
@@ -507,7 +506,7 @@ Bhim Sharki	3E
 Bhim Singh	3E
 Bhim Singh II of Kota	3E
 Bhinda Jatt	3m
-Bhintuna Joshi	3aǴ
+Bhintuna Joshi	3a
 Bhinyo Panijpan	3cy
 Bhisadej Rajani	3W
 Bhisa Suansri	3am
@@ -567,7 +566,7 @@ Bhoomika Kalam	3W
 Bhoomi Shetty	3a
 Bhoomi Trivedi	3m
 Bhoopal Reddy	3W
-Bhoothath Alvar	3Wǵǻ
+Bhoothath Alvar	3Wǻ
 Bhopal Stiffs	3ċ
 Bhupinder Singh Thakur|Bhopinder Singh	3ĝ
 B Howard	1m
@@ -603,7 +602,7 @@ Bhuban Mohan Das	3W
 Bhuban Mohan Ghosh	3W
 Bhuban Mohan Sarkar	3W
 B. Hubbard|Bennett Hubbard	3p
-Bhuchung D. Sonam	3Wǵ
+Bhuchung D. Sonam	3W
 Bhudeb Sen	3W
 Bhudev Mukhopadhyay	3Wě
 Bhudhar Chandra Gangopadhyay	3W
@@ -617,12 +616,12 @@ Bhumaka	3ǻ
 Bhumchanok Kamkla	3EF
 Bhumendra Guha	3W
 Bhumi Baghel	3E
-Bhumibol Adulyadej	1EWmpĀǺǽ
+Bhumibol Adulyadej	1EWmpĀǽ
 Bhumika Arora	3Ǵ
 Bhumika Chawla	2a
 Bhumika Devi Khumukcham	3EFjǬ
 Bhumika Giri	3m
-Bhumika Gurung	3aǴ
+Bhumika Gurung	3a
 Bhumika Shrestha	3aǴ
 Bhumintr Saingam	3a
 Bhumi Pednekar	2a
@@ -657,7 +656,7 @@ Bhupen Mahapatra	3W
 Bhupesh Singh Hada	3E
 Bhupinder Gujjar	3Eǰ
 Bhupinder Kaur Preet	3W
-Bhupinder Singh	2EWamuěǵ
+Bhupinder Singh	2EWamuě
 Bhupinder Singh de Patiala|Bhupinder Singh of Patiala	3E
 Bhupinder Singh Sandhu	3W
 Bhupi Sherchan	3Wǵ
@@ -686,7 +685,7 @@ Bhuvanachandra	3Wm
 Bhuvana Ramabhadran	3cl
 Bhuvan Arora	3a
 Bhuvana Srinivasan	3cl
-Bhuvan Bam	3amǳ
+Bhuvan Bam	3am
 Bhuvanesh Nallapati|Bhuvanesh Nallapati R	3EX
 Bhuvaneshwari Kumari	3E
 Bhuvaneswari	3a
@@ -697,5 +696,5 @@ Bhuvneshwar Kumar	2E
 Bhuwan Chand	3a
 Bhuwan Dhungana	3Wǵ
 Bhuwan Karki	3E
-Bhuwan K.C.	3aǴ
+Bhuwan K.C.	3a
 B Hylton	3EFjǥǬ

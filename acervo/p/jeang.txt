@@ -61,7 +61,7 @@ Jean Gallacier	3r
 Jean Galland	2Wap
 Jean Galle	3EK
 Jean Gallet	3E
-Jean Gallice	3CEFǢǯ
+Jean Gallice	3CEFǢ
 Jean Galli de Bibiena	3W
 Jean Gallier	3ct
 Jean Gallois	3cmt
@@ -74,7 +74,7 @@ Jean Ganeval	3ĝ
 Joan Ganhaire|Jean Ganiayre	3WĔ
 Jean Garaialde	3Eĭ
 Jean Garby	3EĬ
-Jean Garcia	1aǳ
+Jean Garcia	1a
 Jean Gardahaut	3E
 Jean Gardien	3p
 Jean Gardy	3d
@@ -90,7 +90,7 @@ Jean Garrett	3dı
 Jean Garrigue	3W
 Jean Garrigues	3ě
 Jean Garry Rubin	3EF
-Jean Gascon	3Waǵ
+Jean Gascon	3Wa
 Jean Gascou	3ě
 Jean-Gaspard Deburau	2a
 Jean Gaspard de Vence	3Ě
@@ -129,7 +129,7 @@ Jean Gavot	3W
 Jean Gavril	3m
 Jean Gayon	3f
 Jean Gazo	3W
-Jean Gebser	3Wfěǵ
+Jean Gebser	3Wfě
 Jean Gedeon	3n
 Jean-Gédéon Lombard	3Ğ
 Jan Geefs|Jean Geefs	3s
@@ -148,7 +148,7 @@ Jean Geoffroy	3hmħ
 Jean Geoffroy Conrath	3r
 Jean Geoffroy Schweighaeuser|Johann Gottfried Schweighäuser	3c
 Jean George Christian Coclers	3p
-Jean-Georges	3ȍ
+Jean-Georges	3Ȋ
 Jean Georges Baer|Jean Baer	3cy
 Jean-Georges Berdot	3p
 Jean-Georges Branche	3EP
@@ -190,7 +190,7 @@ Jean Gergely	3m
 Jean Gerin	3p
 Jean Germain	3W
 Jean-Germain Drouais	3p
-Jean Gerson	2WfǵǼ
+Jean Gerson	2WfǼ
 Jean Gery	3Q
 Jean Ghesquière	3cy
 Jean Ghislain Joseph Mayer	3p
@@ -199,7 +199,7 @@ Jean Gibelin	3W
 Jean Gibson	3s
 Jean Gielemans	3W
 Jean Gigoux	3p
-Jean Gilbert	1EWmēǵ
+Jean Gilbert	1EWmē
 Jean Gilbert Bayaram	3EFǪ
 Jean-Gilbert Birebent	3E
 Jean-Gilbert Durval	3W
@@ -249,7 +249,7 @@ Jean Glaudé	3a
 Jean Gledhill	3W
 Jean Glénisson	3ě
 Jean Glibert	3ps
-Jean Glover	3Wmǵ
+Jean Glover	3Wm
 Jean Gobet	3a
 Jean Godard	2Wads
 Jean Godeaux	3ě
@@ -322,7 +322,7 @@ Jean Grémion	3Wad
 Jean Grenet	3Ĕ
 Jean Grenier	3Wf
 Jean Gretener	3EP
-Jean Grey	2clĔǴ
+Jean Grey	3clĔ
 Jean Grieder	3EF
 Jean Grigny	3p
 Jean Grigoryan	3p
@@ -340,7 +340,7 @@ Jean Grothe	3p
 Jean Grou	3W
 Jean Groussin	3EĬ
 Jean Gruault	3Wa
-Jean Grumellon	3EFǢǮ
+Jean Grumellon	3EFǢ
 Jean Guéguen	3EĬ
 Jean Guéhenno	2Wfǽ
 Jean Guenot	3W
@@ -383,7 +383,7 @@ Jean Guillaume Rosier|Jan-Willem Rosier	3p
 Jean-Guillaume Van Leempoel	3Ĕ
 Jean Guillen	3EK
 Jean Guillot	3EFcyǢ
-Jean Guillou	2EGWmĨǵ
+Jean Guillou	2EGWmĨ
 Jean Guinard	3p
 Jean Guiraud	3ě
 Jean Guitry	3a
@@ -396,13 +396,13 @@ Jean-Gustave Courcelle-Seneuil	3ě
 Jean Gustave Schoup	3W
 Jean-Gustave Taraval	3p
 Jean Gutweniger	3EG
-Jean-Guy	3ȍ
+Jean-Guy	3Ȋ
 Jean-Guy Akpa Akpro	3EFǢǪ
 Jean-Guy Astresses	3EFgǢ
 Jean-Guy Bouchard	3a
 Jean-Guy Brunet	3E
 Jean-Guy Canu	3cy
-Jean-Guy Fechner	3amħǳ
+Jean-Guy Fechner	3amħ
 Jean-Guy Gautier	3Eī
 Jean-Guy Gendron	3E
 Jean-Guy Gratton	3E
@@ -412,7 +412,7 @@ Jean-Guy Morissette	3E
 Jean Guynier	3p
 Jean-Guy Noël	3Wd
 Jean Guyon	3c
-Jean Guyot	3WmǵǼ
+Jean Guyot	3WmǼ
 Jean-Guy Pilon	3Wǵ
 Jean-Guy Poitras	3E
 Jean-Guy Proulx	3m
@@ -420,6 +420,6 @@ Jean-Guy Roy	3W
 Jean-Guy Soumy	3Wct
 Jean-Guy Talbot	3E
 Jean-Guy Trudel	3E
-Jean-Guy Wallemme	3CEFǢǭ
+Jean-Guy Wallemme	3CEFǢ
 Jean-Guy White	3s
 Jean Gysel	3E

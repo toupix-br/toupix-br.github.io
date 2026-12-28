@@ -1,15 +1,15 @@
 Marcu Beza	3Wǵ
 Marcu Biancarelli	3Wǵ
-Marcuccia	3ȍ
+Marcuccia	3Ȋ
 Marcu Gabinschi	3c
-Mărculescu	3ȇ
+Mărculescu	3Ȅ
 Marculino Ninte	3EFǧǪ
 Marculus of Thamugadi	3ǻ
 Marc Unterberger	3C
 Marc Unternährer	3m
 Marc Urselli	3m
 Marcos|Marcus	2mpĘ
-Marcus	3WȂȄȆȉȏ
+Marcus	3WǿȁȃȆȌ
 Markus Abeles|Marcus Abeles	3Ĕ
 Marcus Aburius	3ǻ
 Marcus Accioly	3qw
@@ -70,7 +70,7 @@ Marcus Antistius	3ǻ
 Marcus Antistius Labeo	2Wǻ
 Marcus Antius Crescens Calpurnianus	3ǻ
 Marcus Antonius|Marcus Antonius Orator	2ǻ
-Marcus Antonius Antimachus|Marco Antonio Antimaco	3Wǵ
+Marcus Antonius Antimachus|Marco Antonio Antimaco	3W
 Marco Antônio Antilo|Marcus Antonius Antyllus	2ǻ
 Marcus Antonius Coccius Sabellicus	3Wě
 Marco António Crético|Marcus Antonius Creticus	2ǻ
@@ -78,7 +78,7 @@ Marcus Antonius Gnipho	3Wǵǻ
 Marcus Antonius Hiberus	3ǻ
 Marcus Antonius Polemo I	3ǻ
 Marco Antônio Primo|Marcus Antonius Primus	3ǻ
-Marcus Antonsson	3EFǮ
+Marcus Antonsson	3EF
 Marcus Aper	3ǻ
 Marco Apuleio|Marcus Appuleius	3ǻ
 Marco Áquila Juliano|Marcus Aquila Julianus	3ǻ
@@ -141,7 +141,7 @@ Marcus Baugh	3EĪ
 Marcus Baumann	3cy
 Marcus Baur	3E
 Marcus Baylor	3mĀ
-Marcus Bean	3EFǯ
+Marcus Bean	3EF
 Marcus Beck	3Ĕ
 Marcus Becker	1E
 Marcus Behmer	3p
@@ -154,8 +154,8 @@ Marcus Bent	2EFǥǮ
 Marcus Bentley	3a
 Marcus Berehulak	3E
 Marcus Berg	1mǮ
-Marcus Berggren	3Wmǳ
-Marcus Bergholtz	3EFǯ
+Marcus Berggren	3Wm
+Marcus Bergholtz	3EF
 Marcus Bergman	3E
 Marcus Bergwall	3E
 Marcus Berkmann	3W
@@ -207,7 +207,7 @@ Marcus Brigstocke	3aǳ
 Marcus Brimage	3EM
 Marcus Brody	3cě
 Marcus Brown	1EKĪ
-Marcus Browne	3EFUǯ
+Marcus Browne	3EFU
 Marcus Browning	3EF
 Marcus Bruce Christian	1Wě
 Marcus Bruggen	3c
@@ -226,7 +226,7 @@ Marcus Burk	3EK
 Marcus Burley	3EĪ
 Marcus Burman	3EF
 Marcus R. Burrowes|Marcus Burrowes	3r
-Marcus Butler	1EFmǴ
+Marcus Butler	1EFm
 Marcus Cabais	3amĒ
 Marcus Caecilius Cornutus	3ǻ
 Marco Cecílio Metelo|Marcus Caecilius Metellus	3ǻ
@@ -306,7 +306,7 @@ Marcus Cooney	3Wa
 Marcus Cooper	1EĪ
 Marcus Walz|Marcus Cooper Walz	2EW
 Marco Cornélio Cetego|Marcus Cornelius Cethegus	3ǻ
-Marco Cornélio Frontão|Marcus Cornelius Fronto	2Wfǵǻ
+Marco Cornélio Frontão|Marcus Cornelius Fronto	2Wfǻ
 Marco Cornélio Maluginense|Marcus Cornelius Maluginensis	2ǻ
 Marcus Cornelius Scipio Maluginensis	3ǻ
 Marcus Cornish	3s
@@ -362,7 +362,7 @@ Marcus di Giuseppe	1BE
 Marcus Dillistone	3d
 Marcus Dimanche	3EFǬ
 Marcus Dinanga	3EF
-Marcus Plínio Diniz Paixão|Marcus Diniz	3BEǭ
+Marcus Plínio Diniz Paixão|Marcus Diniz	3BE
 Marcus Dinwiddie	3E
 Marcus Di Rollo	3E
 Marcus Dixon	3EĪ
@@ -381,7 +381,7 @@ Marcus Duillius	3ǻ
 Marcus Dunstan	3Wad
 Marcus Dupree	3EĪǰ
 Marcus du Sautoy	2Wct
-Marcuse	3Ȃ
+Marcuse	3ǿ
 Marcus Easley	3EĪ
 Marcus Eaton	3mu
 Marcus Ebdon	3EF
@@ -662,10 +662,10 @@ Marcus José de Azevedo Falcão	3cy
 Marcus Joseph	1EF
 Marcus Joseph Wright	1Wě
 Marcus J. Ranum	3c
-Marcus Julien	1EFǮ
+Marcus Julien	1EF
 Marcus Julius Alexander	1ǻ
 Marco Júlio Vestino Ático|Marcus Julius Vestinus Atticus	3ǻ
-Marco Júnio Bruto|Marcus Junius Brutus	1Wfǵǻ
+Marco Júnio Bruto|Marcus Junius Brutus	1Wfǻ
 Marcus Junius Brutus	3ěǻ
 Marco Júnio Bruto, o Velho|Marcus Junius Brutus the Elder	3ǻ
 Marcus Junius Nypsus	3ct
@@ -726,7 +726,7 @@ Marcus Lam	3E
 Marco Lampônio|Marcus Lamponius	3ǻ
 Marcus Landau	3W
 Marcus Landry	3EKǡ
-Marcus Lantz	3CEFǯ
+Marcus Lantz	3CEF
 Marcus Larson	3p
 Marcus Lattimore	3EĪ
 Marcus Lauesen	3Wǵ
@@ -757,7 +757,7 @@ Marcus Licinius Lucullus	3ǻ
 Marcus Licinius Privatus	3ǻ
 Marcus Lima Silva	1BE
 Marcus Linday	3EF
-Marcus Lindberg	3CEFǭ
+Marcus Lindberg	3CEF
 Marcus Lindblom	3E
 Marcus Lindeen	3Wd
 Marcus Litborn	3E
@@ -768,7 +768,7 @@ Marco Lívio Druso Cláudio|Marcus Livius Drusus Claudianus	3ǻ
 Marco Lívio Salinador|Marcus Livius Salinator	3ǻ
 Marcus Ljungqvist	3EĬ
 Marcus Lloyd	1W
-Marcus Lo	3aǴ
+Marcus Lo	3a
 Marcus Loader	3E
 Marcus Loane	3W
 Marcus Lodovicus Antonius Clifford	3p
@@ -823,7 +823,7 @@ Marcus Marvell	3E
 Marcus Masceranhas	3EFǬ
 Marcus Mason	1EKĪ
 Marcus Massalami	3m
-Marcus Mathisen	3EFǭ
+Marcus Mathisen	3EF
 Marcus Mattioli	3N
 Marcus Maxey	3EĪ
 Marcus Maxwell	3EĪ
@@ -836,7 +836,7 @@ Marcus McCoy	3EF
 Marcus McElhenney	3ES
 Marcus McGhee	3EM
 Marcus McGraw	3EĪ
-Marcus McGuane	3EFǖǥǯ
+Marcus McGuane	3EFǖǥ
 Marcus McKethan	3EĪ
 Marcus McLaurin	3Wp
 Marcus McLaurine	3m
@@ -879,7 +879,7 @@ Marcus Modigs	3E
 Marcus Modius Asiaticus	3Ĕ
 Marcus Mokaké	3EFǢǪ
 Marcus Molinari	3BE
-Marcus Mølvadgaard	3EFǮ
+Marcus Mølvadgaard	3EF
 Marcus Monk	3EKĪ
 Marcus Monroe	3a
 Marcus Monsen	3E
@@ -898,7 +898,7 @@ Marcus Munatius Sulla Cerialis	3ǻ
 Marcus Munatius Sulla Urbanus	3ǻ
 Marcus Mundus	3a
 Marcus Murphy	1EFĪ
-Marcus Musurus	3WfǵǼ
+Marcus Musurus	3WfǼ
 Marcus Nash	2EaĪ
 Marcus Neal Jr.	3EĪ
 Marcus Neuert	3m
@@ -935,12 +935,12 @@ Marcus Oliphant|Mark Oliphant	2cǽ
 Marcus Oliveira	1EU
 Marcus Oliver	1EKĪ
 Marcus Olofsson	3EF
-Marcus Olsson	2EFadǮ
+Marcus Olsson	2EFad
 Marcus Orelias	3RWadm
 Marcus O'Riordan	3E
 Marcus Orlob	3E
 Marcus Ormea	3p
-Marcus Ornellas	3ıǴ
+Marcus Ornellas	3ı
 Marcus Oskarsson	3E
 Marcus Ostberg	3a
 Marcus Österdahl	3m
@@ -997,7 +997,7 @@ Marco Pláucio Hipseu|Marcus Plautius Hypsaeus	3ǻ
 Marcus Plautius Lycon	3p
 Marco Pláucio Silvano|Marcus Plautius Silvanus	3ǻ
 Marcus Plautius Silvanus	3ǻ
-Marcus Pode	3EFǯ
+Marcus Pode	3EF
 Marco Petélio Libão|Marcus Poetelius Libo	3ǻ
 Marcus Poettler	3W
 Marcus Pollard	3EKĪ
@@ -1026,7 +1026,7 @@ Marcus Printup	3mĀ
 Marco Publício Maleolo|Marcus Publicius Malleolus	3ǻ
 Marcus Pupienus Africanus	3ǻ
 Marcus Pupienus Maximus	3ǻ
-Marcus Pürk	3EFǯ
+Marcus Pürk	3EF
 Marco Quintílio Varrão|Marcus Quinctilius Varus	3ǻ
 Marcus Quinn	3EĪ
 Marcus Quint	3cy
@@ -1140,7 +1140,7 @@ Marcus Seius	3ǻ
 Marcus Sellius Honoratus	3ǻ
 Marcus Semien	3EĮ
 Marco Semprônio Tuditano|Marcus Sempronius Tuditanus	3ǻ
-Marcussen	3Ȃȉ
+Marcussen	3ǿȆ
 Marcus Sendlinger	3p
 Marcus Senften	3EF
 Marcus Seoige	3a
@@ -1177,7 +1177,7 @@ Marcus Söderlund	3d
 Marcus Solberg	3EF
 Marcus Sommerfeld	3E
 Marcus Sörensen	3E
-Marcus Sorg	3CEFǣǮ
+Marcus Sorg	3CEFǣ
 Marcus Spears	3EĪ
 Marcus Spears Jr.	3EK
 Marcus Spriggs	3EĪ
@@ -1193,7 +1193,7 @@ Marcus Stenberg	3EG
 Marcus Stephen	1EǺ
 Marcus Stergiopoulos	3EFǬ
 Marcus Sternberg	3d
-Marcus Stewart	1CEFǮ
+Marcus Stewart	1CEF
 Marcus St Hilaire	3E
 Marcus Stiglegger	3m
 Marcus Stock	3E
@@ -1232,7 +1232,6 @@ Marcus Thrane	3W
 Marcus Thuram	2Ǯ
 Marcus Thuresson	3E
 Marcus Timmons	3EK
-Marcus Tisdale	3ǳ
 Marco Tício|Marcus Titius	3ǻ
 Marco Tício Lústrico Brutiano|Marcus Titius Lustricus Bruttianus	3ǻ
 Marcus Titus	3EN
@@ -1253,7 +1252,7 @@ Marcus Trier	3c
 Marcus Trufant	3EĪ
 Marcus Tubbs	3EĪ
 Marcus Tucker	3EĪ
-Marcus Tudgay	3EFǮ
+Marcus Tudgay	3EF
 Marcus Túlio Tanaka	1ǭ
 Marcus Tullius Cicero	3ǻ
 Marco Túlio Decula|Marcus Tullius Decula	3ǻ
@@ -1313,11 +1312,11 @@ Marcus Vigellius	3f
 Marcus Viks	3ES
 Marcus Vinicius	3BEğǌ
 Marco Vinício|Marcus Vinicius	3ǻ
-Marcus Vinicius Almeida de Matos	3BEǯ
+Marcus Vinicius Almeida de Matos	3BE
 Marcus Vinícius Batista dos Santos	3BE
 Marcus Vinicius Brandão	3cy
 Marcus Vinícius Caetano Pestana da Silva	3ĳ
-Marcus Vinícius Cesário	3Ġǭ
+Marcus Vinícius Cesário	3Ġ
 Marcus Vinicius da Cruz Alves Nóbrega	3BEǈǍ
 Marcus Vinicius de Morais	2ǟǯ
 Marcus Vinícius de Vasconcelos Ferreira	3ĳ
@@ -1344,7 +1343,7 @@ Marcus von Niebuhr	3ě
 Marcus von Regensburg	3W
 Marcus Vorre	3E
 Marcus V. Scherrer	3cky
-Marcus Vulson de la Colombière	3Wěǵ
+Marcus Vulson de la Colombière	3Wě
 Marcus Wadsak	3c
 Marcus Wagner-Lapierre	3Dm
 Marcus Walden	3EĮ
@@ -1423,5 +1422,5 @@ Marcus Zupanac	3E
 Marc-Uwe Kling	3WadmĴǳ
 Marc Uwizeye	3amĒ
 Marc Uyttendaele	3W
-Marcuzzi	3ȁ
-Marcuzzo	3ȁ
+Marcuzzi	3Ǿ
+Marcuzzo	3Ǿ

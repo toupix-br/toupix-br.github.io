@@ -1,5 +1,5 @@
 Frites Modern	3ċ
-Frith	3Ȅ
+Frith	3ȁ
 Fritha Goodey	3a
 Frith Banbury	3a
 Frithegod	3Wǵ
@@ -61,7 +61,7 @@ Frithjof Prydz	3ET
 Frithjof Rodi	3f
 Frithjof Rüde	3a
 Frithjof Sælen	3EGW
-Frithjof Schuon	2Wpǵǹǽ
+Frithjof Schuon	2Wpǵǽ
 Frithjof Schwerdt	3E
 Frithjof Seeberg	3EF
 Frithjof Seidel	3EN
@@ -100,12 +100,12 @@ Fritjof Fredriksen	3E
 Fritjof Gyllenborg	3p
 Fritjof Hazelius	3W
 Fritjof Hellberg	3a
-Fritjof Hillén	3EFǭ
+Fritjof Hillén	3EF
 Fritjof Karnani	3Wc
 Fritjof Kjellberg	3mĨ
 Fritjof Lindström	3r
 Fritjof Loen	3E
-Frits	3ȏ
+Frits	3Ȍ
 Frits Abrahams	3W
 Frits Agterberg	3c
 Frits Ahlstrøm	3EFW
@@ -146,7 +146,7 @@ Frits Doop	3E
 Frits Eijken	3ES
 Frits Ekkel	3W
 F. A. Eschauzier|Frits Eschauzier	3r
-Frits Flinkevleugel	3EFǩǭ
+Frits Flinkevleugel	3EFǩ
 Frits Floor	3E
 Frits Fontein	3c
 Frits Fronz	3ad
@@ -231,7 +231,7 @@ Frits Sieger	3s
 Frits Sins	3E
 Frits Sissing	3am
 Frits Smol	3E
-Frits Soetekouw	3CEFǜǩǭ
+Frits Soetekouw	3CEFǜǩ
 Frits Spies	3s
 Frits Spits	3Dm
 Frits Staal	3f
@@ -275,10 +275,10 @@ Frits Wip	3E
 Frits Wols	3WĴ
 Frits Zernike	1ctǽ
 Fritte Friberg	3a
-Frittelli	3ȁ
+Frittelli	3Ǿ
 Frittenbude	3m
 F. Ritter Shumway	3E
-Frittoli	3ȁ
+Frittoli	3Ǿ
 Fritz Aagesen	3Wǵ
 Fritz Aanes	3E
 Fritz Abplanalp	3s
@@ -314,7 +314,7 @@ Fritz Amsler	3W
 Fritz Amstein	3W
 Fritz Amundsen	3EF
 Fritz Anders	1cy
-Fritz Andersen	1WmĨǵ
+Fritz Andersen	1WmĨ
 Fritz André	1EFǭ
 Fritz Andreas Schubert	3p
 Fritz Anger	3EĬ
@@ -356,7 +356,7 @@ Fritz Bahrdt	3E
 Fritz Ballin	3W
 Fritz Bally	3Ğ
 Fritz Balmer	3E
-Fritz Balogh	3EFǣǮ
+Fritz Balogh	3EFǣ
 Fritz Balthaus	3s
 Fritz Balthes	3r
 Fritz Baltruweit	3mu
@@ -387,9 +387,9 @@ Fritz B. Busch	3W
 Fritz Bebbo|Fritz Beblo	3pr
 Fritz Bechtold	3E
 Fritz Beck	3c
-Fritz Becker	1EFrsǣǮ
+Fritz Becker	1EFrsǣ
 Fritz Beckert	3pě
-Fritz Beckmann	3aěǳ
+Fritz Beckmann	3aě
 Fritz Beer	3W
 Fritz Beermann	3r
 Fritz Behn	3s
@@ -504,7 +504,7 @@ Fritz Brosin	3E
 Fritz Broßmer	3W
 Fritz Brotzen	3cy
 Fritz Brucker	3hmĨ
-Fritz Brügel	3Wěǵ
+Fritz Brügel	3Wě
 Fritz Brühl	3W
 Fritz Brukner	3W
 Fritz Brun	3hmĨ
@@ -590,7 +590,7 @@ Fritz de Beer	3E
 Fritz de Brouckère	3p
 Fritz Decho	3a
 Fritz Dechommes	3W
-Fritz Deike	3EFǣǯ
+Fritz Deike	3EFǣ
 Fritz Deinhard	3m
 Fritz Delius	3a
 Fritz Denner	3E
@@ -678,7 +678,7 @@ Fritz Eickeltrath	3E
 Friedrich Eiden|Fritz Eiden	3c
 Fritz Eisenöe	3EG
 Fritz E. Kühn	3c
-Fritzel	3Ȃ
+Fritzel	3ǿ
 Fritz Eller	3r
 Fritz E. Maeder	3d
 Fritz Émeran	3EFǢǪ
@@ -759,7 +759,7 @@ Fritz Fliegel	3EĬ
 Fritz Flinte	3p
 Fritz Foerster	3c
 Fritz Fontus	3W
-Fritz Förderer	3EFǣǮ
+Fritz Förderer	3EFǣ
 Fritz Föttinger	3Wp
 Fritz Francken	3W
 Fritz Frank	1cy
@@ -885,7 +885,6 @@ Fritz Grieb	3a
 Fritz Griebel	3p
 Fritz Griesser	3Eī
 Fritz Gripe	3r
-Fritz Grobe	3ǲ
 Fritz G. Rohde	3ps
 Fritz Grösche	3CEFǣ
 Fritz Groß	3W
@@ -901,7 +900,7 @@ Fritz Grunewald	3ct
 Fritz Grünzweig	3W
 Fritz Grüssi	3EF
 Fritz G. Schadt	3a
-Fritz Gschweidl	3CEFǮ
+Fritz Gschweidl	3CEF
 Fritz Gugelmeier	3W
 Fritz Gunst	3E
 Fritz Günther	1c
@@ -1104,8 +1103,8 @@ Fritzi Loew|Fritzi Löw	3p
 Fritzi Löwy	3EN
 Fritzi Massary	3Oam
 Fritzi Metznerová	3E
-Fritz Imhoff	3Oamǳ
-Fritzinger	3Ȃ
+Fritz Imhoff	3Oam
+Fritzinger	3ǿ
 Fritz Inthaler	3EĬ
 Fritzi Raubitschek	3emĨ
 Fritzi Ridgeway	3aǷ
@@ -1195,7 +1194,7 @@ Fritz Kauffmann	3hmĔĨ
 Fritz Kaufmann	2Edfr
 Fritz Kausek	3p
 Fritz Kautsky	3cpy
-Fritz Kehl	3CEFǭ
+Fritz Kehl	3CEF
 Fritz Kehrer	3E
 Fritz Keller	3EFrǢǮ
 Fritz Kempe	3pě
@@ -1337,7 +1336,7 @@ Fritz Kurt Kneubühl	3c
 Fritz Kütemeyer	3ET
 Fritz Kutscher|Friedrich Kutscher	3cy
 Fritz Kutz	3EFǣ
-Fritzl	3Ȃ
+Fritzl	3ǿ
 Fritz Laband	2EFǣ
 Fritz Lach	3p
 Fritz Lacina	3Eī
@@ -1346,7 +1345,7 @@ Fritz Lambert	3W
 Fritz Lampl	3W
 Fritz Landertinger	3E
 Fritz Landgren	3EFg
-Fritz Lang	1WapǶ
+Fritz Lang	1Wap
 Fritz Lange	2EFcpĔǣ
 Fritz Langner	3CEFǣ
 Fritz Lanz	3EF
@@ -1365,7 +1364,7 @@ Fritz Lee	1E
 Friedrich Lehmann|Fritz Lehmann	3EFr
 Fritz Lehmann	32ahm
 Fritz Lehner	3Wd
-Fritz Leiber	2WaǵǶ
+Fritz Leiber	2Waǵ
 Fritz Leiber senior|Fritz Leiber	3aǶ
 Fritz Leibundgut	3E
 Fritz Leist	3f
@@ -1471,7 +1470,6 @@ Fritz McIntyre	3m
 Fritz Mechlenburg	3hmĨ
 Fritz Medicus	3f
 Fritz Mehnert	3p
-Fritz Meinecke	3ǲ
 Fritz Meisel	3p
 Fritz Meisnitzer	3W
 Fritz Meister	3a
@@ -1515,7 +1513,7 @@ Fritz Moosleitner	3c
 Fritz Moravec	3EQW
 Fritz Mordechai Kaufmann	3Wm
 Fritz Morel	3m
-Fritz Morf	3EFǭ
+Fritz Morf	3EF
 Friedrich Morgenschweis|Fritz Morgenschweis	3Wm
 Fritz Morgenthaler	3pĔ
 Fritz Moselage	3s
@@ -1593,7 +1591,7 @@ Fritz Oesterlen	3ct
 Fritz Ohlwärter	3E
 Fritz Oliven|Rideamus	3Wǵ
 Fritz Ollendorff	3Om
-Fritzon	3ȉ
+Fritzon	3Ȇ
 Fritz Oppliger	3cy
 Fritz Oser	3ě
 Fritz Oskar Brogren	3m
@@ -1669,7 +1667,7 @@ Fritz Popp	3CEFWǣ
 Fritz Poppenberg	3ad
 Fritz Popper	3r
 Fritz Posselt|Bedřich Posselt	3E
-Fritz Pott	3CEFǣǭ
+Fritz Pott	3CEFǣ
 Fritz Prause	3E
 Fritz Pregl	1cĔǽ
 Fritz Preiss	3p
@@ -1729,7 +1727,7 @@ Fritz Rémond Jr.|Fritz Rémond	3ad
 Fritz Rémond senior	3Oam
 Fritz René Allemann	3W
 Fritz-René Vanderpyl	3W
-Fritz Retter	3EFǣǯ
+Fritz Retter	3EFǣ
 Fritz Reusing	3p
 Fritz Reuter	2Wchmpǵ
 Fritz R. Glunk	3W
@@ -1811,7 +1809,7 @@ Fritz Sauer	3E
 Fritz Sauerstein	3p
 Fritz Sauter	3c
 Fritz S. Brennecke	3EĪ
-Fritzsch	3Ȃ
+Fritzsch	3ǿ
 Fritz Schaarschmidt	3r
 Fritz Schade	3a
 Fritz Schaefler	3p
@@ -1829,7 +1827,7 @@ Fritz Schäuffele	3Wa
 Fritz Schaumann	3ě
 Fritz Schaumburg	3Eī
 Fritz Schawaller	3W
-Fritzsche	3Ȃ
+Fritzsche	3ǿ
 Fritz Schediwy	3a
 Fritz Schedl	3E
 Fritz Schedler	3m
@@ -1900,7 +1898,7 @@ Fritz Schullerus	3p
 Fritz Schultze	3fě
 Fritz Schultz-Grunow	3c
 Fritz Schultz-Merzdorf	3W
-Fritz Schulz	2EFWacdmsyĔěǣǳ
+Fritz Schulz	2EFWacdmsyĔěǣ
 Fritz Schulze	3ps
 Fritz Schulz-Reichel	3amĀĒēĨ
 Fritz. Schumacher	3Wr
@@ -2163,7 +2161,7 @@ Fritz von Lossberg	3ĝ
 Fritz von Miller	1s
 Fritz von Niederhäusern	3r
 Fritz von Oheimb	3cy
-Fritz von Opel	2EPWcǵǽ
+Fritz von Opel	2EPWcǽ
 Fritz von Ostini	3W
 Fritz von Runte	3Dm
 Fritz von Schwerin	3p

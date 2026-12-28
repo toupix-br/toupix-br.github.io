@@ -56,13 +56,13 @@ Kyaw Htet Zaw	3a
 Kyaw Htin	3ĝ
 Kyaw Htoo	3EFǬ
 Kyaw Khing Win	3EFǬ
-Kyaw Ko Ko	3EFǬǮ
+Kyaw Ko Ko	3EFǬ
 Kyaw Kyaw Bo	3a
 Kyaw Kyaw Htwe	3EV
 Kyaw Kyaw Naing	3m
 Kyaw Min Oo	3EFǬ
 Kyaw Min Than	3E
-Kyaw Min Yu	3Wǵ
+Kyaw Min Yu	3W
 Kyaw Myint	3Ĕ
 Kyaw Myint Tun	3EFgǬ
 Kyaw Myo Hlaing	3EĬ
@@ -78,14 +78,14 @@ Kyaw Win Maung	3cy
 Kyaw Ye Aung	3a
 Kyaw Yin	3E
 Kyaw Zaw	3ĝ
-Kyaw Zayar Win	3EFǬǯ
+Kyaw Zayar Win	3EFǬ
 Kyaw Zin	3EN
 Kyaw Zin Htet	3EFgǬ
 Kyaw Zin Lin	3E
 Kyaw Zin Lwin	3EFǬ
 Kyaw Zin Phyo	3EFgǬ
 Kyaw Zin Soe	3EF
-Kybalchych	3ȇ
+Kybalchych	3Ȅ
 Kybalchych Turvont Benediktovich	3c
 Ky Baldwin	3am
 Kybba	3Dm
@@ -102,13 +102,13 @@ Ky Discala	3a
 Kydon Karlopoulos	3EF
 Kydran Jenkins	3EĪ
 Kydrivs Lipof	3p
-Kydryński	3ȇ
+Kydryński	3Ȅ
 Ky Duyen	3a
 Kye A'Hern	3EĬ
 kyeahoo	3į
 Kye Allums	3EK
 Kye Annand	3E
-Kyebich	3ȇ
+Kyebich	3Ȅ
 Bumzu|Kye Bum Zu	3m
 Kyedae	3ǲ
 Kyeema Doyle	3ES
@@ -124,7 +124,7 @@ Kyell Gold	3W
 Kyel Reid	3EF
 Kye Meechan	3d
 Kye Oates	3E
-Gyeon|Kyeon	3Ȉ
+Gyeon|Kyeon	3ȅ
 Kyeong-ha	3m
 An Kyeong-hyeon	3EĮ
 Kyeong In-seon	3a
@@ -150,7 +150,7 @@ Kyhl Alexander Austin	3cy
 Kyhlem Progella|Khylem Progella	3EV
 Ky Hollenbeck	3EMU
 Ky Hurst	3ENS
-Kyiashko	3ȇ
+Kyiashko	3Ȅ
 Kyi Aye	3WĔǵ
 Kyi Hla Han	3Eĭ
 Kyi Kyi Htay	3am
@@ -174,7 +174,7 @@ Ky Laffoon	3Eĭ
 Kyla Garcia	3a
 Kyla Graham	3E
 Kyla Greenbaum	3mĨ
-Kylah Day	3aǴ
+Kylah Day	3a
 Kylähullut	35m
 Kyla Inquig	3EFj
 Kyla Josifovic	3E
@@ -196,11 +196,11 @@ Kyla Ross	2E
 Kyla Scanlon	3Wǲ
 Kylas Chunder Dutt	3W
 Kyla Ward	3W
-Kylberg	3ȉ
-Kyle	3RamȄȏ
+Kylberg	3Ȇ
+Kyle	3RamȁȌ
 Kyle Abbott	2EWmĮ
 Kyle Abeysinghe	3EN
-Kyle A. Carrozza	3mǳ
+Kyle A. Carrozza	3m
 Kyle Acker	3EĪ
 Kyle Adams	1EFĪǬ
 Kyle Adnam	3EK
@@ -301,7 +301,7 @@ Kyle Caskey	3EĪ
 Kyle Castlin	3EK
 Kyle Catlett	3a
 Kyle Cave	3cy
-Kyle Cease	3aǳǶ
+Kyle Cease	3aǶ
 Kyle Cerminara	3E
 Kyle Chalmers	2E
 Kyle Chandler	2aǶ
@@ -381,13 +381,13 @@ Kyle Dranginis	3EK
 Kyle Driscoll	3EĮ
 Kyle Dudley	3EP
 Kyle Dugger	3EĪ
-Kyle Duncan	1EFǬǭ
+Kyle Duncan	1EFǬ
 Kyle Dunkley	3E
 Kyle Dunnigan	3aǳ
 Kylee	3amķ
 Kyle Eastmond	3E
 Kyle Eastwood	2amuĀē
-Kyle Ebecilio	3EFǖǩǯ
+Kyle Ebecilio	3EFǖǩ
 Kylee Bertrand	3EFj
 Kylee Botterman	3EG
 Kyle Echarri	3am
@@ -396,7 +396,7 @@ Kylee Cochran	3aǷ
 Kyle Edison Mok	3m
 Kyle Edward Ball	3d
 Kyle Edward Finnegan	3EĮ
-Kyle Edwards	1EFWǥǮ
+Kyle Edwards	1EFWǥ
 Kyle Efford	3EĪ
 Kyle Egan	3EF
 Kylee Lahners	3EĮ
@@ -491,7 +491,7 @@ Kyle Hendricks	3EĮ
 Kyle Henry	1d
 Kyle Hergel	3EĪ
 Kyle Herring	3E
-Kyle Hiebert	3EFǬǭ
+Kyle Hiebert	3EFǬ
 Kyle Higashioka	3EĮ
 Kyle Higgins	3Wd
 Kyle Hill	1EKǲ
@@ -521,7 +521,7 @@ Kyle Hunter	1E
 Kyle Hurst	3EF
 Kyle Hurt	3EĮ
 Kyle Husslein	3EK
-Kyle Hutton	3EFǯ
+Kyle Hutton	3EF
 Kyle Hyland	3EFǬ
 Kyle Ihn	3EFgǬ
 Kyle Isbel	3EĮ
@@ -589,7 +589,6 @@ Kyle Krpata	3EFgǬ
 Kyle Kubitza	3EĮ
 Kyle Kuka	3EX
 Kyle Kukkonen	3E
-Kyle Kulinski	3ǲ
 Kyle Kullenkampff	3cy
 Kyle Kumaran	3EP
 Kyle Kuric	3EK
@@ -614,8 +613,8 @@ Kyle Lehning	3m
 Kyle Letheren	3EFg
 Kyle Lewis	1EaĮ
 Kyle Li	1a
-Kyle Lightbourne	3CEFǮ
-Kyle Linahan	3amǴ
+Kyle Lightbourne	3CEF
+Kyle Linahan	3am
 Kyle Lloyd	1EĮ
 Kyle Lobstein	3EĮ
 Kyle Lockrow	3EP
@@ -646,7 +645,7 @@ Kyle MacLeod	3EFǬ
 Kyle MacWherter	3EĪ
 Kyle Macy	3EKǡ
 Kyle Magee	3E
-Kyle Magennis	3EFǯ
+Kyle Magennis	3EF
 Kyle Mallers	3EK
 Kyle Mangas	3EK
 Kyle Manscuk	3EFǬ
@@ -676,10 +675,10 @@ Kyle McClean	3EF
 Kyle McClellan	3EĮ
 Kyle McClelland	3EF
 Kyle McCord	3EFĪǬ
-Kyle McCulloch	3aǶ
+Kyle McCulloch	3a
 Kyle McDonough	3E
 Kyle McDuffie	3Eī
-Kyle McFadzean	3EFǥǭ
+Kyle McFadzean	3EFǥ
 Kyle McGowin	3EĮ
 Kyle McGrath	3EĮ
 Kyle McIndoe	3E
@@ -720,7 +719,7 @@ Kyle Munro	3EF
 Kyle Muntz	3W
 Kyle Murphy	1EFĪĬǬ
 Kyle Murray	1E
-Kyle Nakazawa	3EFǬǯ
+Kyle Nakazawa	3EFǬ
 Kyle Nasta	3EFgǬ
 Kyle Naughton	2EFǥ
 Kyle N. Burks	3cy
@@ -781,7 +780,7 @@ Kyle Plott	3EP
 Kyle Polak	3CEFgǬ
 Kyle Pontifex	3E
 Kyle Poole	3mĀħ
-Kyle Porter	3CEFǬǭǮ
+Kyle Porter	3CEFǬ
 Kyle Powys Whyte|Kyle Whyte	3f
 Kyle Prandi	3E
 Kyle Prater	3EĪ
@@ -792,7 +791,6 @@ Kyle Purcell	3d
 Kyle Queiro	3EĪ
 Kyle Quincey	3E
 Kyle Quinlan	3E
-Kyler	3Ȋ
 Kyle Rademeyer	3Eī
 Kyle Randall	3EK
 Kyle Rankin	3adǶ
@@ -822,11 +820,11 @@ Kyler Fackrell	3EĪ
 Kyler Fedko	3EĮ
 Kyler Fisher	3EĪ
 Kyler Gordon	3EĪ
-Kyle Riabko	3Wamķǵ
+Kyle Riabko	3Wamķ
 Kyle Richards	2aǷ
 Kyle Richardson	1EKNĪ
 Kyle Richh	3Rm
-Kyle Rideout	3admǳ
+Kyle Rideout	3adm
 Kyler Jukes	3E
 Kyler Kasper	3EĪ
 Kyler Kerbyson	3EĪ
@@ -842,7 +840,7 @@ Kyle Rooker	3EĪ
 Kyle Ross	1E
 Kyle Rossiter	3E
 Kyle Rote	3EĪ
-Kyle Rote, Jr.	3CEFǬǮ
+Kyle Rote, Jr.	3CEFǬ
 Kyle Roussel	3m
 Kyle Rowe	3E
 Kyle Rowley	3EKĪ
@@ -869,7 +867,7 @@ Kyle Schmid	2a
 Kyle Schneider	1E
 Kyle Schoonbee	3ES
 Kyle Schwarber	3E
-Kyle Scott	1EFǕǥǬǯ
+Kyle Scott	1EFǕǥǬ
 Kyle Seager	3EĮ
 Kyle Searles	3a
 Kyle Secor	3WadǶ
@@ -965,7 +963,7 @@ Kyle Vander Kuyp	3Eī
 Kyle Van Noy	3EĪ
 Kyle Vantrease	3EĪ
 Kyle Vashkulat	3E
-Kyle Vassell	3EFǮ
+Kyle Vassell	3EF
 Kyle Venter	3EFǬ
 Kyle Veris	3EFǬ
 Kyle Verreynne	3E
@@ -1051,18 +1049,17 @@ Kylie Bax	3Ǵ
 Kylie Belling	3a
 Kylie Bilchev	3ET
 Kylie Bisutti	3Ǵ
-Kylie Bivens	3EFjǬǭ
+Kylie Bivens	3EFjǬ
 Kylie Booth	3E
 Kylie Brant	3W
 Kylie Bunbury	2a
-Kylie Cantrall	3amǲǷ
+Kylie Cantrall	3amǷ
 Kylie Chan	3W
-Kylie Cheng	3Ǵ
 Kylie Cockburn	3EFj
 Kylie Collins	3ET
 Kylie Coolwell	3Wa
 Kylie Cronk	3E
-Kylie Davies	3EFjǭ
+Kylie Davies	3EFj
 Kylie Deberg	3EV
 Kylie Dickson	3EG
 Kylie Dowling	3E
@@ -1087,7 +1084,7 @@ Kylie Hutson	3Eī
 Kylie Jackson	3E
 Kylie Jameson	3E
 Kylie Jefferson	3an
-Kylie Jenner	1eǲǴ
+Kylie Jenner	1e
 Kylie Koenig	3E
 Kylie Lambert	3Eī
 Kylie Ledbrook	3EFjǬ
@@ -1104,7 +1101,7 @@ Kylie Moore-Gilbert	3W
 Kylie Morgan	3m
 Kylie Munyard	3cly
 Kylie Murphy	3EFj
-Kylie Strom|Kylie Nadaner	3EFjǬǭ
+Kylie Strom|Kylie Nadaner	3EFjǬ
 Kylie Neira	3Eī
 Kylie Neuschaeferová	3EV
 Kylie Nolan	3EFj
@@ -1131,12 +1128,11 @@ Kylie Sparks	3a
 Kylie Stone	3EG
 Kylie Sturgess	3W
 Kylie Tennant	3Wě
-Kylie Travis	3aǴ
+Kylie Travis	3a
 Kylie Treadwell	3E
 Kylie V	3m
 Kylie Verzosa	3aǴ
 Kylie Walker	3Eĭ
-Kylie Wang	3ǲǳ
 Kylie Waterreus	3EĬ
 Kylie Watson	3a
 Kylie Welker	3E
@@ -1146,11 +1142,11 @@ Kylie Whitehead	3E
 Kylie Wong	3a
 Kyline Alcantara	3a
 Kylin Hill	3EĪ
-Kylla Sjoman	3EFjǬǯ
+Kylla Sjoman	3EFjǬ
 Kylle Hogart	3a
 Kyllenios Painter	3p
 Kylle Svanlund	3p
-Kyllian Antonio	3EFǢǭ
+Kyllian Antonio	3EFǢ
 Kyllian Levéel	3EĬ
 Kyllian Ringuet	3E
 Kyllian Villeminot	3E
@@ -1181,7 +1177,7 @@ Kym Anderson	3ě
 Ky-Mani Marley	3a
 Kymani Nedd	3EF
 Kymani Nelson	3EF
-Kymantas	3ȇ
+Kymantas	3Ȅ
 Kymany Houinsou	3EK
 Kymberly Herrin	3a
 Kymberly Newberry	3a
@@ -1198,7 +1194,6 @@ Kym Gyngell	3amǳ
 Kym Hampton	3EK
 Kym Hodgeman	3E
 Kym Howe	3Eī
-Kym Illman	3ǲ
 Kym Ireland	3E
 Kym Karath	3aǴǷ
 Kym Kinnear	3E
@@ -1206,7 +1201,7 @@ Kym Koster	3E
 Kym Lardner	3WĴ
 Kym Lomas|Kym Marsh	3am
 Kym Mazelle	3m
-Kymmell	3ȉ
+Kymmell	3Ȇ
 Kym Ng	3a
 Kymo One	3p
 Kymora Johnson	3EK
@@ -1234,8 +1229,8 @@ Kynan Maley	3E
 Kynan Robinson	3m
 Kyna Pereira	3EN
 K Y Narayanaswamy	3Wǵ
-Kynast	3Ȃ
-Kynaston	3Ȅ
+Kynast	3ǿ
+Kynaston	3ȁ
 Kynaston Reeves	3a
 Kynaston Studd	3E
 Kynda Gray	3m
@@ -1245,37 +1240,37 @@ Kyndall Dykes	3EK
 Kyndra de St. Aubin	3EFj
 Kyndra Rotunda	3W
 Kyndra Sanchez	3a
-Kyne	3ctȄ
+Kyne	3ctȁ
 Kyng	35m
 Kyngstonn Viliamu-Asa	3EĪ
 Kynpham Sing Nongkynrih	3W
 Kynsailang Khongsit	3EF
-Kyo	2Wmķǵ
+Kyo	2Wmķ
 Kyō Aikawa	3W
 Kyo Aizawa	3W
 Kyōakukyōjindan	3ċ
 Kyobe Jonah	3EU
 Kyoco	3m
-Kyōda	3ȃ
+Kyōda	3Ȁ
 Kyō Furuta	3E
 Kyō Fushimi	3W
 Kyoga Nakamura	2EFǬǯ
-Kyōgo	3ȋ
+Kyōgo	3Ȉ
 Kyogo Furuhashi	2EFǮ
 Kyōgo Imoto	3EĬ
 Kyogo Kawaguchi	3m
 Kyōgoku Kiyō	3W
 Kyogo Okano	3E
 Kyohaku	3W
-Kyō Hanaki	3aǳ
-KYOHEI	3Wamķȋ
+Kyō Hanaki	3a
+KYOHEI	3WamķȈ
 Kyohei Arata	3E
 Kyōhei Chida	3a
 Kyōhei Fujimura	3d
 Kyohei Fujito	3E
 Kyōhei Hayashi	3EU
 Kyōhei Higa	3a
-Kyohei Horikawa	3EFǬǮ
+Kyohei Horikawa	3EFǬ
 Kyohei Hosoya	3Eī
 Kyohei Inukai	3p
 Kyōhei Ishiguro	3d
@@ -1344,7 +1339,7 @@ Kyo Hirakazu	3mǲ
 Kyōho Naitō	3p
 Kyo Hosoi	3EF
 Kyohsuke Ohkawara	3cy
-Kyōichi	3ȋ
+Kyōichi	3Ȉ
 Kyōichi Arimitsu	3c
 Kyoichi Fujita	3e
 Kyōichi Imura	3W
@@ -1382,7 +1377,7 @@ Kyoichi Tanaka	3cy
 Kyōichi Yamaoka	3d
 Kyo Itachi	3m
 Kyō Iwasaki	3a
-Kyōji	3ȋ
+Kyōji	3Ȉ
 Kyōji Amako	3a
 Kyōji Aoyama	3a
 Kyoji Fujiwara	3cy
@@ -1413,7 +1408,7 @@ Kyōji Shimomura	3a
 Kyoji Shinohara	3EU
 Kyōji Shirai	3W
 Kyōji Suga	3E
-Kyōji Sugi	3amǳ
+Kyōji Sugi	3am
 Kyōji Tajime	3c
 Kyōji Takano	3E
 Kyoji Takubo	3p
@@ -1431,7 +1426,7 @@ Kyōka	3a
 Kyoka Abe	3mǴ
 Kyōka Akeno	3a
 Kyōka Fujisawa	3Ǵ
-Kyoka Goshima	3EFjǬǭ
+Kyoka Goshima	3EFjǬ
 Kyōka Ichiki	3m
 Kyōka Idesawa	3E
 Kyoka Ishikawa	3EFǬ
@@ -1453,7 +1448,6 @@ Kyoka Tada	3m
 Kyōka Takeda	3a
 Kyoka Tsutsumi	3E
 Kyōka Yamaguchi	3a
-Kyoka Yamamoto	3Ǵ
 Kyōkei Ōmoto	3m
 Kyōkichi Tanaka	3p
 Kyō Kiwa	3W
@@ -1481,7 +1475,7 @@ Kyōko Endō	3Wam
 Kyōko Fujii	3a
 Kyōko Fujikawa	3Ǵ
 Kyōko Fujinami	3a
-Kyōko Fukada	2amǴ
+Kyōko Fukada	2am
 Kyoko Funahashi	3c
 Kyōko Gotō	3am
 Kyōko Hagi	3m
@@ -1490,7 +1484,7 @@ Kyoko Hamaguchi	2EK
 Kyōko Hamano	3WĴ
 Kyōko Hamura	3a
 Kyōko Hara	3W
-Kyōko Hasegawa	3aǴ
+Kyōko Hasegawa	3a
 Kyōko Hasumi	3W
 Kyoko Hayashi	3W
 Kyōko Hikami	3Wa
@@ -1601,7 +1595,7 @@ Kyoko Seo|Seo Kyoko	3EG
 Kyōko Shikata	3m
 Kyōko Shima	3W
 Kyōko Shimazaki	3E
-Kyōko Shindō	3aǲǴ
+Kyōko Shindō	3a
 Kyōko Shinkai	3p
 Kyōko Shino	3W
 Kyōko Shinobazu	3a
@@ -1747,14 +1741,14 @@ Kyösti Urponen	3ě
 Kyösti Väntänen	3a
 Kyösti Virta	3W
 Kyösti Wilkuna	3W
-KYO-SUKE	3aȋ
+KYO-SUKE	3aȈ
 Kyosuke Aihara	3a
 Kyōsuke Chinai	3p
 Kyosuke Fujie	3E
 Kyosuke Fujimaki	3m
 Kyosuke Fujiyama	3EFǬ
 Kyosuke Goto	3EFǬǭ
-Kyousuke Hamao|Kyōsuke Hamao	3amǴ
+Kyousuke Hamao|Kyōsuke Hamao	3am
 Kyōsuke Hanao	3Eī
 Kyōsuke Harukawa	3a
 Kyosuke Hashimoto	3EFǬ
@@ -1774,7 +1768,7 @@ Kyosuke Kamiyama	3EFǬ
 Kyosuke Kaneko	3EĮ
 Kyōsuke Kanzaki	3W
 Kyōsuke Kawano	3W
-Kyōsuke Kindaichi	3Wdǵ
+Kyōsuke Kindaichi	3Wd
 Kyōsuke Kitayama	3a
 Kyōsuke Koizumi	3m
 Kyōsuke Kokubun	3E
@@ -1843,7 +1837,7 @@ Kyōtarō Namiki	3Wd
 Kyōtarō Nishimura	3W
 Kyotaro Sogabe	3E
 Kyotaro Yamakoshi	2EFǬǭ
-Kyota Sakakibara	3EFǬǮ
+Kyota Sakakibara	3EFǬ
 Kyota Sugimoto	3c
 Kyota Tokiwa	3EFǬǯ
 Kyoto Jazz Massive	3DmĀ
@@ -1861,7 +1855,7 @@ Kyoung-Shin Choi	3cl
 Kyoung Soon Park	3d
 Kyousei Tsukui	3am
 kyousuke	3į
-Kyowaan Hoshi	3EFǬǭ
+Kyowaan Hoshi	3EFǬ
 Kyowhey	3a
 Kyōya Fujikami	3m
 Kyoya Hayakawa	3EFǬ
@@ -1896,8 +1890,8 @@ Kypros Damianou	3EF
 Kypros Nicolaides	3Ĕ
 Kypros Onisiforou	3EFg
 Ky Quan Than	3Ĕ
-Kyra	3ȏ
-Kyra Carusa	3EFjǬǮ
+Kyra	3Ȍ
+Kyra Carusa	3EFjǬ
 Kyra Christmas	3E
 Kyra Condie	3E
 Kyra Constantine	3Eī
@@ -1908,7 +1902,6 @@ Kyra Dickinson	3EFgj
 Kyra Dossa	3E
 Kyra Downton	3E
 Kyra Dupont Troubetzkoy	3W
-Debi Dutta|Kyra Dutt	3aǴ
 Kyra Edwards	3ES
 Kyra E. Hicks	3Wě
 Kyra Elzy	3EK
@@ -1934,7 +1927,7 @@ Kyra Markham	3apǷ
 Kyra Meulenberg	3E
 Kyra Mladeck	3a
 Kyra Montes	3CEFjǬ
-Kyran	3Ȋ
+Kyran	3ȇ
 Kyran Bracken	3E
 Kyran Bungaroo	3E
 Kyra Nichols	3n
@@ -1977,7 +1970,6 @@ Kyrell Lisbie	3EFǥ
 Kyrell Malcolm	3EF
 Kyrell Valentine Choi	3mĒ
 Kyrell Wilson	3EF
-Kyren	3Ȋ
 Kyrenee	3m
 Kyren Lacy	3EĪ
 Kyren Paris	3E
@@ -2026,7 +2018,7 @@ Kyriakos Griveas	3EN
 Kyriakos I. Diakogiannēs	3W
 Kyriakos Ioannou	2Eī
 Kyriakos Iosifidis	3E
-Kiriakos Karataidids|Kyriakos Karataidis	3EFǭ
+Kiriakos Karataidids|Kyriakos Karataidis	3EF
 Kyriakos Katsimanis	3f
 Kyriakos Katzourakis	3Wp
 Kyriakos Kivrakidis	3EF
@@ -2050,7 +2042,7 @@ Kyriakos Pierrakakis	3c
 Kyriakos Plēsēs	3W
 Kyriakos Pontikeas	3E
 Kyriakos Salis	3a
-Kyriakos Savvidis	3EFǯ
+Kyriakos Savvidis	3EF
 Kyriakos Sfetsas	32mĨ
 Kyriakos Skettos	3EĬ
 Kyriakos Tamvakis	3c
@@ -2065,7 +2057,7 @@ Kyri Ambrus	3m
 Kyriana Kratter	3a
 Kyrian Jacquet	3ET
 Kyrian Nwabueze	3EFǪǬ
-Kyrian Nwoko	3EFǪǮ
+Kyrian Nwoko	3EFǪ
 Kyric McGowan	3EĪ
 Kyrie Eleison	3m
 Kyrie Kristmanson	3mĀ
@@ -2089,7 +2081,6 @@ Kyrix	3į
 Kyrle Bellew	3a
 Ky Robinson	3Eī
 Ky Rodwell	3E
-Kyron	3Ȋ
 Kyron Brown	3EĪ
 Kyron Cartwright	3EK
 Kyron Drones	3EĪ
@@ -2124,11 +2115,11 @@ Kyrre Thalberg	3W
 Kyrshan Lyngshing	3EFǬ
 Kyr Shyian	3ě
 Kyrtis MacKenzie	3EF
-Kyrychenko	3ȇ
-Kyrychok	3ȇ
+Kyrychenko	3Ȅ
+Kyrychok	3Ȅ
 Kyrydon Petro	3ě
 Kyryl Bielobrov	3E
-Kyrylenko	3ȇ
+Kyrylenko	3Ȅ
 Kyryll Nesterenko	3E
 Kyryl Natyazhko	3EK
 Kyrylo Azarov	3E
@@ -2145,8 +2136,8 @@ Kyrylo Davydov	3EF
 Kyrylo Demidov	3EF
 Kyrylo Denysov	3EF
 Kyrylo Dihtyar	3EF
-Kyrylo Doroshenko	3CEFǯ
-Kyrylo Dryshlyuk	3EFǯ
+Kyrylo Doroshenko	3CEF
+Kyrylo Dryshlyuk	3EF
 Kyrylo Ermoshenko	3EF
 Kyrylo Fesenko	2EK
 Kyrylo Fesyun	3EFg
@@ -2158,8 +2149,7 @@ Kyrylo Hvozdyk	3p
 Kirill Ivanov|Kyrylo Ivanov	3E
 Kyrylo Khovayko	3EF
 Kyrylo Kostenko	3EF
-Chiril Covalciuc|Kyrylo Kovalchuk	3EFǯ
-Kyrylo Kovalets	3EFǯ
+Kyrylo Kovalets	3EF
 Kyrylo Kozlov	3EF
 Kyrylo Kryvoborodenko	3EF
 Kyrylo Kurashkevych	3W
@@ -2178,7 +2168,7 @@ Kyrylo Mieshkov	3E
 Kyrylo Mykhalevych	3c
 Kyrylo Myzgin	3c
 Kyrylo Nesterenko	3CEF
-Kyrylo Petrov	3EFǭ
+Kyrylo Petrov	3EF
 Kyrylo Poida	3EN
 Kyrylo Polishchuk	3W
 Kyrylo Pospyeyev	3EĬ
@@ -2190,14 +2180,14 @@ Kyrylo Seletskyi	3W
 Kyrylo Senko|Kirill Senko	3EF
 Kyrylo Shevchenko	3ě
 Kyrylo Siheyev	3EF
-Kyrylo Silich	3CEFǯ
+Kyrylo Silich	3CEF
 Kyrylo Starodubov	3c
-Kyrylo Stavrovetsky	3Wfǵ
+Kyrylo Stavrovetsky	3Wf
 Kyrylo Stepanets	3W
 Kyrylo Stetsenko	3hm
 Kyrylo Studynskyi	3W
 Kyrylo Suslov	3EF
-Kyrylo Sydorenko	3CEFǭ
+Kyrylo Sydorenko	3CEF
 Kyrylo Synelnikov	3c
 Kyrylo Tkachenko	3f
 Kyrylo Topolya	3W
@@ -2210,21 +2200,21 @@ Kyrylo Yanitskyi	3EF
 Kyrylo Zhovnir	3E
 Kysaiah Pickett	3E
 Kysa Johnson	3p
-Kysel	3ȇ
-Kysela	3ȇ
-Kyselka	3ȇ
-Kyselý	3ȇ
-Kyser	3Ȅ
+Kysel	3Ȅ
+Kysela	3Ȅ
+Kyselka	3Ȅ
+Kyselý	3Ȅ
+Kyser	3ȁ
 Kysha Sylla	3EFjǢ
 Kyshawn George	3EK
 Kyshoen Jarrett	3EĪ
 Kyshona Knight	3E
 Kysia Hekster	3W
-Kysil	3ȇ
-Kysilevska	3ȇ
-Kysilevskyi	3ȇ
+Kysil	3Ȅ
+Kysilevska	3Ȅ
+Kysilevskyi	3Ȅ
 Ky Siriki	3s
-Kyslytsia	3ȇ
+Kyslytsia	3Ȅ
 Ky Smith	3E
 Kyson	3m
 Kyson Brown	3EĪ
@@ -2237,9 +2227,9 @@ Kyteman	3hm
 Kytes	3m
 Kyt Jimenez	3EK
 Kytra Hunter	3EG
-Kytsai	3ȇ
+Kytsai	3Ȅ
 Kyt Selaidopoulos	3EFǬ
-Kyu	3mȃ
+Kyu	3mȀ
 Kyuanghae Kang	3m
 Kyūbee Kiyomizu	3s
 Kyûbei Minoura	3cy
@@ -2273,7 +2263,7 @@ Kyūjin Yamamoto	3p
 Kyūjitsu Kachō	3mĩ
 Kyuka Lilymjok	3W
 Kyū Kari	3W
-Kyukichi	3ȋ
+Kyukichi	3Ȉ
 K. Kishida|Kyukichi Kishida	3cy
 Kyū Kimura	3EU
 Kyūkin Susukida	3Wǵ
@@ -2284,7 +2274,7 @@ Kyumbe Munguti	3Eī
 Kyumin	3m
 Kyu Mogami	3Eǰ
 Kyu-Myung Chung	3c
-Kyung	3ȏ
+Kyung	3Ȍ
 Kyung-Ae Kim	3r
 Kyungah Ham	3p
 Kyung Byung Yoon	3c
@@ -2336,7 +2326,7 @@ Kyusaku Doi	3cy
 Kyūsaku Hara	3W
 Kyusaku Ogino	3Ĕ
 Kyūsaku Shimada	3amĩ
-Kyū Sazanka	3aǳ
+Kyū Sazanka	3a
 Kyūsei Ninja Ranmaru	3Eǰ
 Kyūshi Tatsuno	3W
 Kyūshūumi Kiyoshi	3E
@@ -2368,8 +2358,8 @@ Kyūzō Kawabe	3a
 Kyūzō Kobayashi	3W
 Kyuzo Mifune	3E
 Kyūzō Sasayama	3W
-Kyva	3ȇ
-Kyveliuk	3ȇ
+Kyva	3Ȅ
+Kyveliuk	3Ȅ
 Kyven Gadson	3EM
 Kyvon Davenport	3EK
 Kyvon Leidsman	3EFǩ
@@ -2382,4 +2372,4 @@ Kyyngg	3Rm
 Ky Young Park	3cly
 Kyyria	3m
 Kyzir White	3EĪ
-Kyzlink	3ȇ
+Kyzlink	3Ȅ

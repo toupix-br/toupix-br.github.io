@@ -1,9 +1,9 @@
-Mikl	3mȇ
-Miklas	3ȇ
-Miklaszewski|Miklashevsky	3ȇ
-Miklavčič	3ȇ
-Miklavec	3ȇ
-Miklavič	3ȇ
+Mikl	3mȄ
+Miklas	3Ȅ
+Miklaszewski|Miklashevsky	3Ȅ
+Miklavčič	3Ȅ
+Miklavec	3Ȅ
+Miklavič	3Ȅ
 Miklavž Grabnar	3cy
 Miklavž Komelj	3Wǵ
 Miklavž Ocepek	3f
@@ -13,12 +13,12 @@ Mikławš Cyž	3W
 Mikławš Hajna	3Whm
 Mikławš Kral	3m
 Mikławš Zarjenk	3W
-Mikler	3ȇ
-Mikli	3ȇ
-Miklič	3ȇ
-Miklík	3ȇ
+Mikler	3Ȅ
+Mikli	3Ȅ
+Miklič	3Ȅ
+Miklík	3Ȅ
 Mikl Mayer	3W
-Mikloš	3ȇ
+Mikloš	3Ȅ
 Miklós Ábrahám	3m
 Zvi Miklos Adler|Miklós Adler	3p
 Miklós Ágoston	3r
@@ -31,7 +31,7 @@ Miklós Ambrus	2E
 Miklós Angyel	3W
 Miklós Apáti	3Wfǵ
 Miklós Asztalos	3Wě
-Miklós Bács	3aǳ
+Miklós Bács	3a
 Miklós Bálint	3EScy
 Miklós Balla	3Waǵ
 Miklós Balogh	3EFcy
@@ -61,7 +61,7 @@ Miklós Bercsényi	3ĝ
 Miklós Berend	3Ĕ
 Miklos Bérès	3CEF
 Miklós Berzsenyi-Janosits	3r
-Miklós Bethlen	3Waǵ
+Miklós Bethlen	3Wa
 Miklós Blum	3EF
 Miklós Bodánszky	3c
 Mikloș Bodoczi|Miklós Bodoczy	3E
@@ -125,7 +125,7 @@ Miklós Farkas	3ct
 Miklós Farkashazy	3p
 Miklós Fazekas	3Er
 Miklós Fehér	2EFcǞǮ
-Miklós Fekete	3EFpǮ
+Miklós Fekete	3EFp
 Miklós Feleky	3a
 Miklós Felkai	3mu
 Miklós Fenyő	3mĒĨ
@@ -139,7 +139,7 @@ Miklós Frank	3Ĕ
 Miklós Frech	3cy
 Miklós Führer	3r
 Miklós Fülöp	3W
-Miklós Gaál	3EFpǭ
+Miklós Gaál	3EFp
 Miklós Gaál de Gyula	3ĝ
 Miklós Gábor	3acy
 Miklós Gábori	3cě
@@ -199,12 +199,12 @@ Miklós Horthy	1ǽ
 Miklós Horváth	2ctĔě
 Miklós Hosszú	3ct
 Miklós Hubay	3W
-Miklós H. Vecsei	3Waǵ
-Miklósi	3ȇ
-Miklošič	3ȇ
+Miklós H. Vecsei	3Wa
+Miklósi	3Ȅ
+Miklošič	3Ȅ
 Miklós Ignác Sas	3m
 Miklós Illyés	3E
-Miklós Istvánffy	3WěǵǼ
+Miklós Istvánffy	3WěǼ
 Miklós Ivanich	3m
 Miklós Izsó	3as
 Miklós Jakobovits	3Wp
@@ -224,7 +224,7 @@ Miklós Kalocsay	3a
 Miklós Kampis	3r
 Miklós Kapácsy	3a
 Miklós Káplár	3p
-Miklós Kaposy	3Wǳ
+Miklós Kaposy	3W
 Miklós Káposztás	3EX
 Miklós Karai	3E
 Miklós Kárpáti	3Ĕ
@@ -238,7 +238,7 @@ Miklós Király	3Om
 Miklós Kispéter	3f
 Miklós Kiss	3EF
 Miklós Kitl	3EF
-Mikloško	3ȇ
+Mikloško	3Ȅ
 Miklós Kocsár	3hmē
 Miklós Kocsis	3E
 Miklós Kollár	3EN
@@ -405,10 +405,10 @@ Miklos Suba	3p
 Miklós Sugár	3hm
 Miklós Surányi	3W
 Miklós Szabados	3E
-Miklós Szabó	1EFKOWchmpěǵ
+Miklós Szabó	1EFKOWchmpě
 Miklós Szakáts	3a
 Miklós Szalai	3fě
-Miklós Szalay	3CEFmǯ
+Miklós Szalay	3CEFm
 Miklós Szántó	3ě
 Miklós Szebeny	3ES
 Miklós Szedő	3OmĔ
@@ -490,4 +490,4 @@ Miklós Zoltán Baji	3ps
 Miklós Zrínyi	3EUc
 Miklós Zsámboki	3m
 Miklós Zsombor Makoldi	3c
-Miklyaev	3ȇ
+Miklyaev	3Ȅ

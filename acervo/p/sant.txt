@@ -16,22 +16,22 @@ Santa Cacilda	3ė
 Santa Cagina	3ė
 Santa Calamanda	3ǻ
 Santa Camarão	3EUa
-Santacana	3ȅ
+Santacana	3Ȃ
 Santa Catarina da Suécia|Catherine of Vadstena	2fėǼ
 Santa Cecília|Saint Cecilia	1mǻ
 Santa Chattopadhyay	3Wp
 Santa Clementina	3ėǻ
-Santacroce	3ȁ
+Santacroce	3Ǿ
 Santa Cruz	26mĀ
-Santadas Kathiababa|Tarakishore Choudhury	3Wfǵ
+Santadas Kathiababa	3Wf
 Santa della Pietà	3m
 Santa Didžus	3a
-Santa Dimopulos	3mǴ
+Santa Dimopulos	3m
 Sant'Adiutore	3ė
 Santa Doroteia|Dorothea of Caesarea	2ėǻ
 Santa Dreimane	3EK
 Santa Efigénia	3ė
-Santaella	3ȅ
+Santaella	3Ȃ
 Santa Escolástica|Scholastica	2ė
 Santa Esmeralda	2m
 Santa Fabíola|Saint Fabiola	3Ĕėǻ
@@ -43,14 +43,14 @@ Santa Felicissima	3ėǻ
 Santaferia	3m
 Santa Filomena|Philomena	2ǻ
 Santaflow	3m
-Santagata	3ȁ
+Santagata	3Ǿ
 Santa Generosa	3ėǻ
 Santa Genoveva|Genevieve of Paris	2ėǻ
 Santa Germana Cousin|Saint Germaine	3ė
-Santagertrudis	3ȅ
-Santagiuliana	3ȁ
+Santagertrudis	3Ȃ
+Santagiuliana	3Ǿ
 Santa Glicéria|Saint Glyceria	3ėǻ
-Santagostino	3ȁ
+Santagostino	3Ǿ
 Santa Grania	3ė
 Santa Guglielmina	3ė
 Sánta György	3W
@@ -65,7 +65,7 @@ Santaji Jagnade	3m
 Santa Julita|Saint Julitta	3ėǻ
 Santa Julita e São Ciro	2ė
 Santa Kennera	3ė
-Santa Khurai	3Wǵ
+Santa Khurai	3W
 Santa Kumar Limboo	3EF
 santa leticia|Saint Leticia	3ė
 Santa Lichareva	3EFj
@@ -76,11 +76,11 @@ Santa Marchesini	3Om
 Santa Margarida da Escócia|Saint Margaret of Scotland	2ė
 Santa Margarida de Antioquia|Margaret the Virgin	2Wǻ
 Santa Margarida de Cortona|Margaret of Cortona	2ė
-Santamaria	3EFmǞǧȁ
-Santamarina	3ȅ
+Santamaria	3EFmǞǧǾ
+Santamarina	3Ȃ
 Santa Marta|Martha	2ė
 Santa Matronilla	3ė
-Santambrogio	3ȁ
+Santambrogio	3Ǿ
 San Tam Chi	3E
 Santa Mónica|Monica of Hippo	2ǻ
 Santa Montefiore	3W
@@ -93,12 +93,12 @@ Santana Gomes	3ĳ
 Santana Hopper	3EĪ
 Santana Lopez	3Em
 Santana Moss	3EĪī
-Santander	3ȅ
+Santander	3Ȃ
 Santander Ospina	3EFǫ
-Santandrea	3mȁ
+Santandrea	3mǾ
 Sant Andreu Jazz Band	3mĀ
-Santángel	3ȅ
-Santangelo	3ȁ
+Santángel	3Ȃ
+Santangelo	3Ǿ
 Santa Nino|Saint Nino	2ǻ
 Sant'Anna Dionísio	3Wf
 Sant'Anna Gomes	3h
@@ -117,7 +117,7 @@ Santa Oda|Saint Oda	3ė
 Santa Okockytė	3EK
 Santa Ono	3cy
 Santa Pakenytė	3E
-Santapaola	3ȁ
+Santapaola	3Ǿ
 Santa Paula Barbada	3ė
 Santa Petronila|Saint Petronilla	2ėǻ
 Santa Pompeia|Saint Pompeia	3ė
@@ -131,7 +131,7 @@ Santa Raíssa|Saint Rais	3ėǻ
 Santar Aksar	3Wǵ
 Śāntarakṣita	2Wf
 Santa Ratniece	3m
-Santarelli	3ȁ
+Santarelli	3Ǿ
 Santa Reparata|Saint Reparata	3ėǻ
 Santa Rita de Cássia|Rita of Cascia	2fǼ
 Santarita Sakkascia	3m
@@ -141,7 +141,7 @@ Santarō Sakigake	3a
 Santa Rosália|Saint Rosalia	2ė
 Santarō Tsuji	3a
 Santarō Urashima	3a
-Santarsiero	3ȁ
+Santarsiero	3Ǿ
 Santa Sabina|Saint Sabina	3ėǻ
 Santa Salut	3m
 Santa Sanija Vuškāne	3EFj
@@ -173,8 +173,8 @@ SANTAWORLDVIEW	3m
 Santa Yamagishi	3d
 Santaye	3m
 Sant Baljit Singh	3fr
-Sant Banka	3Wǵ
-Sante	3ȍ
+Sant Banka	3W
+Sante	3Ȋ
 Sante Agelli	3W
 Sante Aguilar	3m
 Sante Ancherani	3EFǝǤ
@@ -193,20 +193,20 @@ Sante Creara	3p
 Sante Crepaldi	3EFǤ
 Sante De Sanctis	3Ĕě
 Sante di Apollonio	3p
-Santee	3Ȅ
+Santee	3ȁ
 Sante Ferrato	3EĬ
 Sante Ferrini	3Wǵ
 Sante Fossato	3EĬ
 Sante Gaiardoni	2EĬ
 Sante Geminiani	3EP
-Šantel	3ȇ
+Šantel	3Ȅ
 Sante Lancerio	3W
 Sante Legnani	3p
 Sante Les Amis	3m
-Santelia	3ȁ
-Santelices	3ȅ
-Šantelj	3ȇ
-Santelli	3ȁ
+Santelia	3Ǿ
+Santelices	3Ȃ
+Šantelj	3Ȅ
+Santelli	3Ǿ
 Sante Lombardo	3rsǼ
 Santel Phin	3W
 Santé Marcuzzi	3ES
@@ -215,7 +215,7 @@ Sante Marsili	3E
 Sante Mattson	3c
 Sant'Emiliano	3ė
 Sante Monachesi	3ps
-Santen	3Ȃ
+Santen	3ǿ
 Sante Naldini	3hm
 Sante Notarnicola	3Wǵ
 Sante Nucci	3p
@@ -227,8 +227,8 @@ Sante Pesci	3m
 Sante Piatti	3p
 Sante Pinardi	3f
 Sant'Equizio diacono	3ė
-Santer	3ȂȆ
-Santeramo	3ȁ
+Santer	3ǿȃ
+Santeramo	3Ǿ
 Sante Ranucci	3EĬ
 Santeri Ahlgrén	3am
 Santeri Ahola	3EF
@@ -236,12 +236,12 @@ Santeri Airola	3E
 Santeri Alatalo	3E
 Santeri Alkio	3W
 Santeri Grönberg	3W
-Santeri Haarala	3EFǯ
+Santeri Haarala	3EF
 Santeri Hartikainen	3E
 Santeri Hatakka	3E
 Santeri Heiskanen	3E
 Santeri Helinheimo Mäntylä	3a
-Santeri Hostikka	3EFǭ
+Santeri Hostikka	3EF
 Santeri Huovila	3E
 Santeri Immonen	3E
 Santeri Ivalo	3Wě
@@ -282,7 +282,7 @@ Santeri Suistio	3E
 Santeri Sulku	3E
 Santeri Tasa	3E
 Santeri Tukia	3E
-Santeri Väänänen	3EFǯ
+Santeri Väänänen	3EF
 Santeri Vahtonen	3a
 Santeri Välimaa	3EV
 Santeri Virtanen	3E
@@ -292,8 +292,8 @@ Sante Scaldaferri	3bpı
 Sante Scarcia	3E
 Santesh	3m
 Sante Spigarelli	3E
-Santesson	3ȉ
-Santesteban	3ȅ
+Santesson	3Ȇ
+Santesteban	3Ȃ
 Sant Eudald	3ǻ
 Sante Vallar	3p
 Sante Vallini	3m
@@ -337,13 +337,13 @@ Santhosh Kumar Tamilarasan	3Eī
 Santhosh Mada	3d
 Santhosh Nampy	3cy
 Santhosh Narayanan	3m
-Santhosh Pandit	3Wadmǲ
+Santhosh Pandit	3Wadm
 Santhosh Prathap	3a
 Santhosh Varma	3W
 Santhosh Venky	3m
 Santhush Gunathilake	3E
 Santhy Balachandran	3a
-Santi	3mȁȎ
+Santi	3mǾȋ
 Santi Abad	3EK
 Santi Acosta	3d
 Santia Deck	3EĪ
@@ -397,7 +397,7 @@ Santiago Àngel Saura i Mascaró	3Wc
 Santiago Antonaya	3EFǦ
 Santiago Antúnez de Mayolo	3ct
 Santiago Antúnez de Mayolo Rynning	3ě
-Santiago Aragón	3EFĤǦǯ
+Santiago Aragón	3EFĤǦ
 Santiago Aragón García	3EFǦ
 Santiago Arata	3E
 Santiago Arce	3EFǫ
@@ -417,7 +417,7 @@ Santiago Arrillaga	3m
 Santiago Artemis	3e
 Santiago Artese	3E
 Santiago Artigas	3a
-Santiago Arzamendia	3EFǫǮ
+Santiago Arzamendia	3EFǫ
 Santiago Ascacibar	2EFĦǘǯ
 Santiago Auserón	3WmuĀķ
 Santiago Autino	3EFĦ
@@ -434,7 +434,7 @@ Santiago Balcells i Gorina	3r
 Santiago Bañeras i Goday	3m
 Santiago Baños	3CEFǫǬ
 Santiago Barán	3EFǨ
-Santiago Barboza	3EFǨǮ
+Santiago Barboza	3EFǨ
 Santiago Baronetto	3E
 Santiago Barragán	3EP
 Santiago Barranco	3EĬ
@@ -495,11 +495,11 @@ Santiago Cárdenas	3p
 Santiago Cardona	3EFǫ
 Santiago Carlos Espel	3W
 Santiago Carlos Oves	3ad
-Santiago Carpintero	3EFǦǯ
+Santiago Carpintero	3EFǦ
 Santiago Carpio	3a
 Santiago Carrasco	3EFǫǬ
 Santiago Carreira	3cy
-Santiago Carrera	3EFǨǭ
+Santiago Carrera	3EFǨ
 Santiago Carreras	3E
 Santiago Carrillo Solares|Santiago Carrillo	2W
 Santiago Carro y García|Santiago Carro García	3Ĕ
@@ -508,7 +508,7 @@ Santiago Carty	3EFǫ
 Santiago Casal Cao	3EFǦ
 Santiago Casanova i Giner	3c
 Santiago Casas i Duarte	3c
-Santiago Cáseres	3EFĦǯ
+Santiago Cáseres	3EFĦ
 Santiago Casero	3Wf
 Santiago Casilla	3EĮ
 Santiago Casillas	3muķ
@@ -551,7 +551,7 @@ Santiago Coronado	3EFǨ
 Santiago Coronel	3EF
 Santiago Correa	3EFǨ
 Santiago Cortegoso	3Wa
-Santiago Cortés|Santiago Cortéz	3EFmǫǭ
+Santiago Cortés|Santiago Cortéz	3EFmǫ
 Santiago Cortés Sarmiento	3cpy
 Santiago Costa	1EFpsǨ
 Santiago Craig	1W
@@ -612,9 +612,9 @@ Santiago Durango	3mu
 Santiago E. Barabino	3c
 Santiago Echandi Ercila	3Wě
 Santiago Echavarría	3EFǫ
-Santiago Echeverria	3EFĦǭ
+Santiago Echeverria	3EFĦ
 Santiago Elordi	3W
-Santiago Eneme	3EFǪǯ
+Santiago Eneme	3EFǪ
 Santiago Escallier	3E
 Santiago Escobar	3CEFǫ
 Santiago Escuti Orregio	3W
@@ -694,7 +694,7 @@ Santiago Gómez	1EFĦǫ
 Santiago Gomez Cora	3E
 Santiago Gómez Cou	3a
 Santiago Gómez Tato	3W
-Santiago González	1EFTĦǨǮ
+Santiago González	1EFTĦǨ
 Santiago González Bonorino	3E
 Santiago González Encinas	3Ĕ
 Santiago González Escudero	3f
@@ -721,9 +721,9 @@ Santiago Herrero	3EP
 Santiago Hezze	3EFĦǯ
 Santiago Hidalgo	3EFĦ
 Santiago Hirsig	3EFĦ
-Santiago Homenchenko	3EFǨǯ
+Santiago Homenchenko	3EFǨ
 Santiago Hondo	3EFǦǪ
-Santiago Hoyos	3EFĦǭ
+Santiago Hoyos	3EFĦ
 Santiago Hualpa-Vega	3cy
 Santiago Huerta Fernández	3r
 Santiago Ibáñez Nacher	3EK
@@ -859,7 +859,7 @@ Santiago Michal	1EF
 Santiago Micolta	3EFǫ
 Santiago Miguélez Sánchez	3EFǦ
 Santiago Milano	3EF
-Santiago Mina	3EFǦǭ
+Santiago Mina	3EFǦ
 Santiago Minella	3EFĦ
 Santiago Mingo|Santi Ramos pingo	3EFĦǘ
 Santiago Mirabent	3amč
@@ -879,33 +879,33 @@ Santiago Montiel	3EFĦ
 Santiago Montiel Álvarez	3EFǫǬ
 Santiago Montoto de Sedas	3Wě
 Santiago Montoya-Molina	3cy
-Santiago Montoya Muñoz	3EFǈǫǯ
-Santiago Morales	2EFǫǬǯ
+Santiago Montoya Muñoz	3EFǈǫ
+Santiago Morales	2EFǫǬ
 Santiago, the elder Morán|Santiago Morán	3p
 Santiago Morán Cisneros	3p
 Santiago Morandi	3EFgǨ
-Santiago Moreno	1EFīǫǯ
+Santiago Moreno	1EFīǫ
 Santiago Moreno Tello	3ě
-Santiago Morero	3EFĦǭ
+Santiago Morero	3EFĦ
 Santiago Mosquera	3EFǫ
 Santiago Mostajo Gutiérrez	3EĬ
 Santiago Mostajo Trigo	3E
 Santiago Motorizado	3m
 Santiago Moure	3a
-Santiago Mouriño	3EFǨǭ
+Santiago Mouriño	3EFǨ
 Santiago Moya	3EF
 Santiago Moyano	3EFĦ
 Santiago Mundí i Giró	3ct
 Santiago Munévar	3a
 Santiago Muñez	3EFǫǬ
 Santiago Muñiz	3ES
-Santiago Muñoz	1EFǫǬǮ
+Santiago Muñoz	1EFǫǬ
 Santiago Mutis	3W
 Santiago Nagüel	3EFĦ
 Santiago Narváez Vidal	3Ǡ
 Santiago Navajas	3Wf
 Santiago Navarro	3EK
-Santiago Naveda	3EFǫǬǯ
+Santiago Naveda	3EFǫǬ
 Santiago Niño Becerra	3Wě
 Santiago Niño-Maldonado	3cy
 Santiago Noé Ramírez Acosta	3EFǫǬ
@@ -927,7 +927,7 @@ Santiago Ontañón	3Wadp
 Santiago Ordóñez	3EĬ
 Santiago Orduna	3EV
 Santiago Orgaz	3EFǛǦ
-Santiago Ormeño	3EFǫǬǮ
+Santiago Ormeño	3EFǫǬ
 Santiago Ornia Menéndez	3EFǦ
 Santiago Ortiz Nuñez	3cy
 Santiago Ortuño Orquín	3E
@@ -969,7 +969,7 @@ Santiago Pesquera Blanco	3E
 Santiago Pezzuto	3E
 Santiago Phelan	3E
 Santiago Pi	3E
-Santiago Pierotti	3EFĦǮ
+Santiago Pierotti	3EFĦ
 Santiago Pina de Rubies	3c
 Santiago Pino	3EFǨ
 Santiago Pi Suñer	3WĔ
@@ -997,7 +997,7 @@ Santiago Ramón y Cajal	1WcĔǽ
 Santiago Ramos	1a
 Santiago Ramos Plaza	3W
 Santiago Ramos Reynoso	3EP
-Santiago Ramundo	3aǴ
+Santiago Ramundo	3a
 Santiago Raón	3r
 Santiago Raymonda	3EFĦǨ
 Santiago Rebagliati	3EFǫ
@@ -1019,7 +1019,7 @@ Santiago Rivera	3EFǫǬ
 Santiago Rivero	3a
 Santiago Roa	3EFǫ
 Santiago Rodas	3EFgǫ
-Santiago Rodríguez Molina|Santiago Rodríguez	3EFǨǮǯ
+Santiago Rodríguez Molina|Santiago Rodríguez	3EFǨ
 Santiago Rodriguez	1EFamĦĨ
 Santiago Rodríguez Bonome	3s
 Santiago Rodríguez Herrero	3r
@@ -1031,7 +1031,7 @@ Santiago Roel Melo	3W
 Santiago Rojas	3EFgmǫ
 Santiago Rollano	3EF
 Santiago Romay	3a
-Santiago Romero	1EFǨǯ
+Santiago Romero	1EFǨ
 Santiago Ron	1cy
 Santiago Roncagliolo	3W
 Santiago Roque	3E
@@ -1047,7 +1047,7 @@ Santiago Rusiñol|Santiago Rusiñol i Prats	2Wpǵ
 Santiago Sagaste	3E
 Santiago Saint-Upery	3E
 Santiago Saitta	3m
-Santiago Salazar	3CDEFmǫǭ
+Santiago Salazar	3CDEFmǫ
 Santiago Salcedo	2EFǘǫǮ
 Santiago Salegi Arakistain	3E
 Santiago Salfate	3CEFǫ
@@ -1082,7 +1082,7 @@ Santiago Schnell	3cy
 Santiago Scotto	3EFǨ
 Santiago Sebastián	1W
 Santiago Segovia	3EFĦ
-Santiago Segura	2WadǴ
+Santiago Segura	2Wad
 Santiago Segura Munguía	3W
 Santiago Semprún	3W
 Santiago Septet	3m
@@ -1090,16 +1090,16 @@ Santiago Sequeiros	3W
 Santiago Serra	3EF
 Santiago Sierra	2Ems
 Santiago Sierra Méndez	3W
-Santiago Silva	1EFcyĠǨǮ
-Santiago Silva Gerez	3EFǨǮ
+Santiago Silva	1EFcyĠǨ
+Santiago Silva Gerez	3EFǨ
 Santiago Silvera	3EFǫ
 Santiago Silvestre Domingo	3cy
-Santiago Simón	1EFĦǘǮ
+Santiago Simón	1EFĦǘ
 Santiago Sinclair	3ĝ
 Santiago Sobrequés i Vidal	3ě
 Santiago Socino	3E
 Santiago Solari	2CEFĤĦǗǘǯ
-Santiago Sosa	3EFĦǯ
+Santiago Sosa	3EFĦ
 Santiago Soto	3EFĦ
 Santiago Spencer Wilde	3W
 Santiago Stagnaro	3p
@@ -1126,12 +1126,12 @@ Santiago Torres	1Ea
 Santiago Torrigiani	3E
 Santiago Tossi	3EFĦ
 Santiago Trancón	3W
-Santiago Tréllez	3EFğǫǮ
+Santiago Tréllez	3EFğǫ
 Santiago Tricánico	3W
 Santiago Trigos	3EFǫǬ
 Santiago Trompeta	3E
 Santiago Trouet	3EK
-Santiago Tupper	3aǴ
+Santiago Tupper	3a
 Santiago Úbeda	3EFĦ
 Santiago Uceda	3c
 Santiago Udaeta	3Er
@@ -1141,7 +1141,7 @@ Santiago Uranga	3p
 Santiago Urquiaga	2CEFǦ
 Santiago Urrialde	3a
 Santiago Urrutia	3EP
-Santiago Urtizberea	3CEFǦǮ
+Santiago Urtizberea	3CEFǦ
 Santiago Uterga Labiano	3E
 Santiago Vaca Guzmán	3W
 Santiago Vaca Narvaja	3a
@@ -1153,7 +1153,7 @@ Santiago Vaquera-Vásquez	3W
 Santiago Varese Nafá	3EF
 Santiago Vargas	3s
 Santiago Vaulet	3EK
-Santiago Vázquez	3aǳ
+Santiago Vázquez	3a
 Santiago Vega	3EF
 Santiago Velasco Llanos	3m
 Santiago Velázquez	3W
@@ -1173,10 +1173,10 @@ Santiago Vidal Casaretto	3EK
 Santiago Vidarte	3W
 Santiago Vidaurri	3ĝ
 Santiago Videla	3E
-Santiago Viera	3EFǨǯ
+Santiago Viera	3EFǨ
 Santiago Vilanova Tané|Santiago Vilanova	3W
 Santiago Vilaseca	3E
-Santiago Villafañe	3EFĤĦǘǭ
+Santiago Villafañe	3EFĤĦǘ
 Santiago Villar González	3EFǦ
 Santiago Villarreal	3EFĦ
 Santiago Vinardell	3W
@@ -1190,10 +1190,10 @@ Santiago Zamarreño	3W
 Santiago Zambrano	3E
 Santiago Zannou	3d
 Santiago Zaragoza-Caballero	3cy
-Santiago Zenteno	3aǴ
+Santiago Zenteno	3a
 Santiago Ziesmer	3a
 Santiago Zubicoa	3E
-Santiago Zurbriggen	3EFĦǭ
+Santiago Zurbriggen	3EFĦ
 Santi Aldama	3EK
 Santi Anil Kumar	3W
 Santiano	3m
@@ -1207,7 +1207,7 @@ Santi Borrell Giró	3W
 Santi Buglioni	3sǼ
 Santi Buscema	3r
 Santi Carda i Torner	3E
-Santi Castillejo	3CEFǦǮ
+Santi Castillejo	3CEFǦ
 Santi Celli	3m
 Santi Chaiyaphuak	3EFǬ
 Santichat Singsin	3EFǬ
@@ -1241,9 +1241,9 @@ Santi Lampón	3EFǦ
 Santi Latora	3m
 Santi Leksukhum	3cě
 Santi Leoné	3W
-Santillán	3ȅ
+Santillán	3Ȃ
 Carlos Alonso González|Santillana	1EFĤǦǮ
-Santilli	3ȁ
+Santilli	3Ǿ
 Santi Lo Giudice	3Wf
 Santi López	3E
 Santi Lunphe	3m
@@ -1258,7 +1258,7 @@ Santi Mohapatra	3W
 Santi Moix	3ps
 Santi Monreal	3a
 Santi Muratori	3ě
-Santina	3ȍ
+Santina	3Ȋ
 Santina Maria Schrader	3a
 Santina M. Levey	3W
 Santi Narayana	3W
@@ -1295,7 +1295,7 @@ Santino Quaranta	3EFǬ
 Santino Ramos	3d
 Santino Rice	3ae
 Santino Rocchetti	3m
-Santino Rosales	3EFǴ
+Santino Rosales	3EF
 Santino Rost	3EV
 Santino Solari	3rs
 Santino Spinelli	3m
@@ -1314,7 +1314,7 @@ Santipap Yaemsaen	3EFǬ
 Santipharp Chan-ngom	3EF
 Santi Piella i Casellas	3EP
 Santi Pirrone	3EX
-Santippe	3ȍ
+Santippe	3Ȋ
 Santi Prego	3a
 Santo Prunati|Santi Prunati	3p
 Santi Puglisi	3EK
@@ -1326,15 +1326,15 @@ Santiram Das	3W
 Santi Ram Ghosh	3cy
 Santi Ricart	3a
 Santi Riera i Subirachs	3m
-Santi Rodríguez	3aǳ
+Santi Rodríguez	3a
 Santi Rubio	3m
-Santi Sans	3aǳ
+Santi Sans	3a
 Santi Santamaria	3Wo
 Santi Sardi	3a
 Sant Ismael màrtir	3ǻ
 Santisouk Inthavong	3EN
 Santi Sprugnoli	3E
-Santisteban	3ȅ
+Santisteban	3Ȃ
 Santi Subirana	3ps
 Santisuk Promsiri	3a
 Santí Surós Forns|Santi Surós i Forns	3p
@@ -1355,11 +1355,11 @@ Santi Villa	3EFǦ
 Santi Watthana	3cy
 Santi Wibowo	3E
 Santi Xayyasith	3cy
-Santiyán	3ȅ
+Santiyán	3Ȃ
 Santi Zubieta	3CEFǛǦ
 Santjie Steyn	3E
 Sant Kumar	3Eī
-Santner	3Ȃ
+Santner	3ǿ
 Sant Nirmala	3Wǵ
 Santo Acácio|Agathius|Achatius of Armenia	2ėǻ
 Santo Adolfo	3ė
@@ -1382,7 +1382,7 @@ Santo Biasatti	3W
 Santo Calì	3Wǵ
 Santo California|I Santo California	3m
 Santo Cilauro	3Wam
-Santocildes	3ȅ
+Santocildes	3Ȃ
 Santo Condorelli	3EN
 Santo D'Angelo	3EFǤ
 Santo Edisto|Edistus	3ėǻ
@@ -1411,7 +1411,7 @@ Santo Jeger	3Ĕ
 Santo & Johnny	3m
 Santōka Taneda	3Wǵ
 Santokh Dhaliwal	3W
-Santokh Singh	3EFǬǭ
+Santokh Singh	3EFǬ
 Kavi Santokh Singh|Santokh Singh	3Wě
 Santokh Singh Anand	3Ĕ
 Santokh Singh Dhir	3Wǵ
@@ -1428,7 +1428,7 @@ Santo Mangano	3E
 Santo Manzanillo	3EĮ
 Sant Omer	3m
 Santo Monti	3ě
-Santonastaso	3ȁ
+Santonastaso	3Ǿ
 Santoni	3EFǤ
 S. Antonidas	3E
 Santo Niente	36m
@@ -1440,25 +1440,25 @@ S. Antonius Budi Ariantho	3E
 Santo Nono|Saint Nonnus	3ėǻ
 Santo Onofre|Saint Onuphrius	2ǻ
 Santoo Shrestha	3E
-Santopadre	3ȁ
+Santopadre	3Ǿ
 Santo Panario	3p
 Santo Pecora	3mĀ
 Santo Perrotta	3EFǤ
 Santo Piazzese	3Wcy
 Sant'Orante	3ė
-Santori	3ȁ
+Santori	3Ǿ
 Santo Rinaldi	3p
-Santorio	3ȁ
+Santorio	3Ǿ
 Santorio Santorio	2cyĔ
-Santoro	3ȍ
+Santoro	3Ȋ
 Santo Roger	3E
 Santo Rossi	3EK
 Santorre Derossi Di Santa Rosa	3E
-Santos	3Dmȁȍ
+Santos	3DmǾȊ
 Santo Saccomanno	3s
 Santos Agustín García Larragueta|Santos García Larragueta	3ě
 Santos Alcocer Bádenas	3d
-Santos Amador	3CEFǫǭ
+Santos Amador	3CEFǫ
 Santos Amaro	3EĮ
 Santos Andrade	3ĳ
 Santos Ángel de Ochandátegui|Santos Angel Otxandategi	3r
@@ -1604,14 +1604,14 @@ Santos Rodulfo Cortés	3W
 Santos Rojo	3cy
 Santos Rubio	3mu
 Santos Ruiz Bermúdez	3EĬ
-Santoss	3ȇ
+Santoss	3Ȅ
 Santos San Cristóbal	3Wp
 Santos Santana	3m
 Santos Sebastião	3E
 Santos Singh	1cy
-Santostefano	3ȁ
+Santostefano	3Ǿ
 Santo Stephens	3EĪ
-Santosuosso	3ȁ
+Santosuosso	3Ǿ
 Santos Urdinarán	2EFǨǮ
 Santos Zingale	3p
 Santos Zunzunegui|Santos Zunzunegi Díez	3W
@@ -1621,20 +1621,20 @@ Santo Tomaino	3p
 Santo Trafficante	3m
 San Toun	3p
 Santo Varni	3s
-Santoyo	3ȅ
+Santoyo	3Ȃ
 Santoz	3m
 Santo Zago	3p
 Santo Zanin	3ġ
 Sant Prasad Gautam	3cy
 Santra	33m
-Santrač	3ȇ
+Santrač	3Ȅ
 Sant Ram Mandal	3W
 Sant Ram Udasi	3Wǵ
 Santram Varma	3d
 Santrinos Raphaël	3m
 Sant Riwari	3ė
 Santrra Oxyd	3m
-Santry	3Ȅ
+Santry	3ȁ
 Sant Sandhu	3W
 Sant Singh Amar	3W
 Sant Singh Sekhon	3W
@@ -1661,12 +1661,12 @@ Santtu Puukka	3W
 Santtu Raitala	3E
 Santtu Vehkomäki	3EĪ
 Santu Casanova	3Wǵ
-Santucci	3ȁ
+Santucci	3Ǿ
 Santu Mukherjee	3a
 Santurî Ethem Bey	3m
 Santu Singh	3EF
 Santxa Otxoa Ozaetakoa	3m
 Santy Dorim	3m
 Santy Hulst	3EFǩ
-Santy Ngom	3EFǢǪǮ
+Santy Ngom	3EFǢǪ
 Santy Runyon	3m

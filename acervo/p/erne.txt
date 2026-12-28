@@ -4,18 +4,18 @@ Ernee 't Hooft	3pr
 Ern Elder	3E
 E.R. Nele|Renee Nele	3s
 Ern Elliott	3E
-Ernemann	3Ȃ
+Ernemann	3ǿ
 Ernemann Sander	3ps
-Erner	3Ȃ
+Erner	3ǿ
 Erner Hübsch	3a
-Ernes	3ȏ
-Ernesaks	3ȇ
+Ernes	3Ȍ
+Ernesaks	3Ȅ
 Ernesd Tulkarean	3m
 Erne Seder	3Wa
 Ernes Merck	3EP
 Ernes Sarykhalilov	3d
 Ernes Sedko	3EFǬ
-Ernest	3mĒȂȄȆȇȉȏ
+Ernest	3mĒǿȁȃȄȆȌ
 Ernest Abason	3ct
 Ernest A. Batchelder	3r
 Ernest Abbeyquaye	3d
@@ -42,7 +42,7 @@ Ernest Adriaensen	3mu
 Ernest Afiesimama	3c
 Ernest A. Fitzgerald	3W
 Ernesta Grisi	3Omn
-Ernest Agyiri	3EFǪǯ
+Ernest Agyiri	3EFǪ
 Ernest Ailred Worms	3c
 Ernest Feydeau|Ernest-Aimé Feydeau	3Wcǵ
 Ernest A. Lachner	3cy
@@ -93,7 +93,7 @@ Ernest Ansorge|Nag Ansorge	3d
 Ernest Anthony Kehr	3W
 Ernest Anthony Lowe	3ě
 Ernest-Antony Guillaume	3p
-Ernest Antwi	3EFǪǮǯ
+Ernest Antwi	3EFǪ
 Ernesta Oltremonti	3p
 Ernest Apers	3r
 Ernest Appau	3EF
@@ -272,7 +272,7 @@ Ernest Bradshaw	3EF
 Ernest Bramah	3W
 Ernest Bramley	3EF
 Ernest Breeze	3EF
-Ernest Breiter	3Wǵ
+Ernest Breiter	3W
 Ernest Brément	3cy
 Ernest Brengier	3m
 Ernest Breton	3Wcpě
@@ -561,7 +561,7 @@ Ernest Dye	3EĪ
 Ernest Dynes	3E
 Ernest Earl Lockhart	3cy
 Ernest Ebbage	3E
-Ernest Ebongue	3EFǪǮǯ
+Ernest Ebongue	3EFǪ
 Ernest Eckhardt	3E
 Ernest Ecuyer	3EĬ
 Ernest Eddy	3E
@@ -632,7 +632,7 @@ Ernest Fazekas	3a
 Ernest F. Coe	3cry
 Ernest Fear	3E
 Ernest Feltgen	3cyĔ
-Ernest Fenollosa	3Wfǵǽ
+Ernest Fenollosa	3Wfǽ
 Ernest Fernando	1E
 Ernest Ferny	3a
 Ernest Ferroul	3Ĕ
@@ -755,7 +755,7 @@ Ernest Grant	1EĪ
 Ernest Graves	3a
 Ernest Graves, Jr.	3ĝ
 Ernest Graves, Sr.	3EĝĪĮ
-Ernest Gravier	3EFǢǭ
+Ernest Gravier	3EFǢ
 Ernest Greathead	3E
 Ernest Greene	3E
 Ernest Greenfield	3c
@@ -869,7 +869,7 @@ Ernest Hodkin	3EF
 Ernest Hofstetter	3E
 Ernest Hogan	3m
 Ernest Holderness	3Eĭ
-Ernest Holmes	3EWfǹ
+Ernest Holmes	3EWf
 Ernest Holmes Sr.	3c
 Ernest Holt	3E
 Ernie Hood|Ernest Hood	3mu
@@ -898,13 +898,13 @@ Ernest Hutton	3E
 Ernest Volwiler|Ernest H. Volwiler	3cy
 Ernest H. Wiegand	3c
 Ernest Hyman	3EF
-Ernesti	3Ȃ
+Ernesti	3ǿ
 Ernest Ibàñez Neach	3p
 Ernest Ibbitson	3E
 Ernesto II, Duque de Saxe-Coburgo-Gota|Ernest II, Duke of Saxe-Coburg and Gotha	2mpĝ
 Ernesto II de Saxe-Gota-Altenburgo|Ernest II, Duke of Saxe-Gotha-Altenburg	2f
 Ernest Ikwanga	3mu
-Ernestina	3Ȏ
+Ernestina	3ȋ
 Ernestina Abambila	3EFjǪǯ
 Ernestina Akuetteh	3E
 Ernestina A. López	3W
@@ -931,7 +931,7 @@ Ernestina Prola	3EP
 Ernestina Shinova	3a
 Ernestina Sodi	3W
 Ernestina Sucre Tapia	3W
-Ernestine	3ȍȏ
+Ernestine	3ȊȌ
 Ernestine Anderson	23mĀ
 Ernestine Barrier	3aǷ
 Ernestine Bayer	3ES
@@ -963,7 +963,7 @@ Ernestine Lechner-Oosterman	3p
 Ernestine Lorand	3Wm
 Ernestine Losting	3mĨ
 Ernestine Mbakou	3W
-Ernestine McClendon	3Waǳ
+Ernestine McClendon	3Wa
 Ernestine Mills	3W
 Ernestine Münchheim	3a
 Ernestine Myers	3a
@@ -1046,7 +1046,7 @@ Ernest Joseph Bailly	3p
 Ernest Joseph Cagnolatti	3mĀ
 Ernest Joseph Dennen	3W
 Ernest Joseph Louis Bazin	3c
-Ernest Jouhy	3Wǵ
+Ernest Jouhy	3W
 Ernest Jouin	3W
 Ernest Joy	3aǶ
 Ernest Joyce	3Q
@@ -1152,7 +1152,7 @@ Ernest Leese	3E
 Ernest Lee Thomas	1a
 Ernest Lefevre	3m
 Ernest Le Gay Brereton	3c
-Ernest Legouvé	2Wfǵ
+Ernest Legouvé	2Wf
 Ernest Legrand	3ps
 Ernest Le Guerranic|Ernest Le Guerrannic	3r
 Ernest Lehman	3Wd
@@ -1196,7 +1196,7 @@ Ernest Loney	3E
 Ernest Longstaffe	3m
 Ernest Looch	3E
 Ernest Lough	3m
-Ernesto Luís de Hesse|Ernest Louis, Grand Duke of Hesse and by Rhine	2Wmĝǵ
+Ernesto Luís de Hesse|Ernest Louis, Grand Duke of Hesse and by Rhine	2Wmĝ
 Ernesto Luís de Hesse-Darmstadt|Ernest Louis, Landgrave of Hesse-Darmstadt	2Wm
 Ernest Louis Pichio|Louis-Ernest Pichio	3p
 Ernest Lovecký	3W
@@ -1214,7 +1214,7 @@ Ernest MacIntyre	3W
 Ernest MacMillan	32hmĨ
 Ernest Maddox	3W
 Ernest Maes	3hm
-Ernest Maftei	3Waǵ
+Ernest Maftei	3Wa
 Ernest Maindron	3ě
 Ernest Mainwaring	3a
 Ernest Majo	3hm
@@ -1286,7 +1286,7 @@ Ernest Menault	3Wcy
 Ernest Mengel	3EF
 Ernest Mercier	3Ğ
 Ernest Merlin	3EĬ
-Ernie Merrick|Ernest Merrick	3CEFǬǭ
+Ernie Merrick|Ernest Merrick	3CEFǬ
 Ernest Merritt	3c
 E. Mervyn Taylor|Ernest Mervyn Taylor	3p
 Ernest Messikomer	3EK
@@ -1316,7 +1316,7 @@ Ernest Montellier	3m
 Ernest Montusès	3W
 Ernest Moodie	3EĬ
 Ernest Moore	1p
-Ernest Moreau de Melen	3EFǭ
+Ernest Moreau de Melen	3EF
 Ernest Morel	3Wm
 Ernest Morenon	3s
 Ernest Morgan	1pr
@@ -1326,7 +1326,7 @@ Ernest Mosny	3cy
 Ernest Mothle	3mĀĩ
 Ernest Mottard	3EĬ
 Ernest Mottier	3E
-Ernest Moutoussamy	3Wǵ
+Ernest Moutoussamy	3W
 Ernest M. Shull	3cy
 Ernest Mtawali	3EFǪ
 Ernest Muçi	2EFǮ
@@ -1383,7 +1383,7 @@ Ernest Nungaray	3EFǫǬ
 Ernest Nunge	3EFǢ
 Ernest Nyssens	3Ĕ
 Ernest Nzigamasabo	3EK
-Ernesto	3ȍȏ
+Ernesto	3ȊȌ
 Ernesto A. Amatiaga	3W
 Ernesto Abbate	3m
 Ernesto Acher	3admr
@@ -1409,13 +1409,13 @@ Ernesto Aloia	3W
 Ernesto Alonso	1ad
 Ernesto Alterio	2a
 Ernesto Alvarado Reyes	3cy
-Ernesto Álvarez	1EFĦǫǯ
+Ernesto Álvarez	1EFĦǫ
 Ernesto Alves de Oliveira	3Ĳĳ
-Ernesto Amantegui Phumipha|Ernesto Amantegui	3EFǦǬǭ
+Ernesto Amantegui Phumipha|Ernesto Amantegui	3EFǦǬ
 Ernesto Ambrosini	3Eī
 Ernesto Anaya Ottone	3W
 Ernesto Andrea De Biasio	3W
-Ernesto Aparicio	2EFĮǦǫǮ
+Ernesto Aparicio	2EFĮǦǫ
 Ernesto Apuzzo	3EFǝǤ
 Ernesto Arakaki	3CEFǫ
 Ernesto Aramburú Menchaca	3r
@@ -1452,8 +1452,7 @@ Ernesto Bazzaro	3s
 Ernesto Becucci	3m
 Ernesto Belis	3EFĦǭ
 Ernesto Bellandi	3p
-Ernesto Belloni	3aǳ
-Ernesto Benedettini	3Ǻ
+Ernesto Belloni	3a
 Ernest Obeng	3E
 Ernesto Benjumea	3a
 Ernesto Bensa	3p
@@ -1489,7 +1488,7 @@ Ernesto Borel	3EFǒǤ
 Ernesto Bosch	3ě
 Ernesto Breda	3Ğ
 Ernest O'Brien	3E
-Ernesto Brown	1EFĦǯ
+Ernesto Brown	1EFĦ
 Ernesto Brunetta	3Wfě
 Ernesto Brunhoso	3EFǧ
 Ernesto Buenrostro	3pr
@@ -1531,7 +1530,7 @@ Ernesto Casnati	3c
 Ernesto Castano	2EFǒǤǭ
 Ernesto Castelli	3E
 Ernesto Castillo	1Wǵ
-Ernesto Castro	1Wfǲ
+Ernesto Castro	1Wf
 Ernesto Cavallini	3m
 Ernesto Cavour|Ernesto Enrique  Cavour Aramayo	3cm
 Ernesto Ceirano	3EP
@@ -1573,7 +1572,7 @@ Ernesto C. Turla	3W
 Ernesto Cucchiaroni	3CEFĦǑǘ
 Ernesto da Conceição Soares	3EFgǧǪ
 Ernesto D'Alessio|Ernesto Dalesio	3am
-Ernesto Dalgas	3Wfǵ
+Ernesto Dalgas	3Wf
 Ernesto Damiani	3c
 Ernesto da Peña|Ernesto de la Peña	3W
 Ernesto Daquanno	3W
@@ -1608,9 +1607,9 @@ Ernesto Diaz	1ET
 Ernesto Díaz Espinoza	3d
 Ernesto Di Cicco	3m
 Ernesto Diniz do Amaral	3m
-Ernesto Djédjé	3Wmuǵ
+Ernesto Djédjé	3Wmu
 Ernesto do Canto	3ě
-Ernesto Domínguez	3EFǦǮ
+Ernesto Domínguez	3EFǦ
 Ernesto Dominici	3Om
 Ernest O'Donnell	3a
 Ernesto Dorneles	3ĳ
@@ -1618,7 +1617,7 @@ Ernesto Drago	3c
 Ernesto Drangosch	3mĨ
 Ernesto Duarte	3m
 Ernesto Duarte Machado da Silva	3BEğǍ
-Ernesto Duchini	3CEFĦǭ
+Ernesto Duchini	3CEFĦ
 Ernesto Dudok	3EFǨ
 Ernesto Durón	3EN
 Ernesto Ekaizer	3W
@@ -1648,7 +1647,7 @@ Ernesto Ferreira Condeixa	3p
 Ernesto Ferreira França	3ĳ
 Ernesto Ferrero	3W
 Ernesto Ferro	3a
-Ernesto Fígoli	3CEFǨǮ
+Ernesto Fígoli	3CEFǨ
 Ernesto Figueiredo	3EFǞǧǮ
 Ernesto Figueroa	3EU
 Ernesto Filardi	3W
@@ -1707,11 +1706,11 @@ Ernesto Godoy	3a
 Ernesto Gómez	1EFǦ
 Ernesto Gómez Cruz	1a
 Ernesto Gómez Gallardo Argüelles	3r
-Ernesto Gómez Gómez	1EFǦǯ
+Ernesto Gómez Gómez	1EFǦ
 Ernesto Gómez Muñoz	1EFǦ
 Ernesto Gomez Sanchez	1EF
 Ernesto Gonçalves	3W
-Ernesto Goñi	3EFǨǭ
+Ernesto Goñi	3EFǨ
 Ernesto González	1EFUǫǬ
 Ernesto González Barnert	3W
 Ernesto Gradella Neto	3ĳ
@@ -1795,7 +1794,7 @@ Ernesto Lariosa	3W
 Ernesto Laroche	3Wp
 Ernesto Laura	1ct
 Ernest Olayo	3E
-Ernesto Lazzatti	3CEFĦǘǯ
+Ernesto Lazzatti	3CEFĦǘ
 Ernesto L. Castro	1W
 Ernest Oldmeadow	3W
 Ernesto Lecuona	2amēĨ
@@ -1839,7 +1838,7 @@ Ernesto María	1EF
 Ernesto Maria Cocca	3c
 Ernesto Mariani	3c
 Ernesto Maria Pasquali	3d
-Ernesto Maria Ponte	3aǳ
+Ernesto Maria Ponte	3a
 Ernesto Mario Barreda	3W
 Ernesto Marquina Narro	3hm
 Ernesto Marsiaj	3ĳ
@@ -1853,7 +1852,7 @@ Ernesto Mascheroni	2CEFǗǤǨ
 Ernesto Maserati	3EPĞ
 Ernesto Masi	3Wě
 Ernesto Massimo Verardi	3mu
-Ernesto Mastrángelo	3CEFĦǮ
+Ernesto Mastrángelo	3CEFĦ
 Ernesto Matozzi	3EFĦ
 Ernesto Mattiuzzi	3p
 Ernesto Mauri	3cy
@@ -1960,7 +1959,7 @@ Ernesto Piccolo	3ı
 Ernesto Pieri	3EFĦ
 Ernesto Piga Carbone	3a
 Ernesto Pilotti	3EV
-Ernesto Pimentel	3amǳ
+Ernesto Pimentel	3am
 Ernesto Pinto-Bazurco	3Ĕ
 Ernesto Pires	3WmĂ
 Ernesto Pirovano	3r
@@ -2082,7 +2081,7 @@ Ernesto Soeiro	3EFǧ
 Ernesto Solitario	3s
 Ernesto Soneira	3p
 Ernesto Sosa	3CEFǫǬ
-Ernesto Sota	3EFǫǬǮ
+Ernesto Sota	3EFǫǬ
 Ernesto Soto	3EP
 Ernesto Soto Avendaño	3s
 Ernesto Sprega	3p
@@ -2105,11 +2104,11 @@ Ernesto Tesdorpf	3p
 Ernesto Ting	3W
 Ernesto Tkachuk	3EK
 Ernesto Toledo	3EFĦ
-Ernesto Tomasi	3CEFǒǝǤǯ
+Ernesto Tomasi	3CEFǒǝǤ
 Ernesto Tomasini	3am
 Ernesto Torchia	3EV
 Ernesto Torrealba	3W
-Ernesto Torregrossa	3EFǤǫǮ
+Ernesto Torregrossa	3EFǤǫ
 Ernesto Torres	1EWī
 Ernesto Treccani	3Wps
 Ernesto Treves	3E
@@ -2124,7 +2123,7 @@ Ernesto Vallejo	3m
 Ernesto Valls Sanmartín	3p
 Ernesto Valverde	2CĥǦǮ
 Ernesto van Dal	3mĨ
-Ernesto Vargas	3EFǨǯ
+Ernesto Vargas	3EFǨ
 Ernesto Varona	3E
 Ernesto Vaser	3ad
 Ernesto Vazquez	3EFTǫǬ
@@ -2155,7 +2154,7 @@ Ernesto Vitolo	3m
 Ernesto Vítor Wagner	3m
 Ernesto Vogt	3f
 Ernesto Volkening	3W
-Ernesto Walker	1EFǫǬǯ
+Ernesto Walker	1EFǫǬ
 Ernesto Weber	1p
 Ernesto Weil	3cy
 Ernesto William De Luca	3c
@@ -2307,13 +2306,13 @@ Ernest Roussel	3W
 Ernest Rowe	3ET
 Ernest Rowland	3E
 Ernest Rowley	3E
-Ernest Roze	3Wcyǵ
+Ernest Roze	3Wcy
 Ernest R. Schockaert	3cy
 Ernest Rubondo	3c
 Ernest Rudel	3c
 Ernest Rupin	3Ecyě
 Ernest Rutherford	1ǽ
-Ernest Ružič	3Wǵ
+Ernest Ružič	3W
 Ernest Sachs	3Ĕ
 Ernest Sackville Turner	3W
 Émile Sadzawska|Ernest Sadzawka	3ES
@@ -2446,7 +2445,7 @@ Ernests Zēbolds	3EĬ
 Ernests Zīverts	3p
 Ernest T	1p
 Ernest Tandy	3E
-Ernest Tapai|Ernie Tapai	3EFǬǯ
+Ernest Tapai|Ernie Tapai	3EFǬ
 Ernest Tassart	3E
 Ernest Taylor	1E
 Ernest T. Campbell	1W
@@ -2495,7 +2494,7 @@ Ernest Trova	3ps
 Ernest Trow Carter	3m
 Ernest Truex	3aǶ
 Ernest Trumpp	3W
-Ernest Tsosie III	3aǳ
+Ernest Tsosie III	3a
 Ernest Tubb	2am
 Ernest Turner	1EF
 Ernest Tursunov	3Wǵ
@@ -2507,10 +2506,10 @@ Ernest Untermann	3cy
 Ernest Upham	3E
 Ernest Urdăreanu	3EP
 Ernest Urtasun	3ě
-Ernestus	3Ȃȉ
+Ernestus	3ǿȆ
 Ernestus Hettenbach	3cĔ
 Ernestus Weinrauch	3hm
-Ernest Vaast	3CEFǢǯ
+Ernest Vaast	3CEFǢ
 Ernest Vajda	3Wa
 Ernest Van den Broeck	3cy
 Ernest Van den Driessche	3p
@@ -2581,7 +2580,7 @@ Ernest Watson	1EĪ
 Ernest Watson Vredenburg	3cy
 Ernest Webb	3Eī
 Ernest Weber	1CEFhmī
-Ernest Webnje Nfor	3EFǪǮ
+Ernest Webnje Nfor	3EFǪ
 Ernest Weinrib	3W
 Ernest Weiss	3E
 Ernest Weissmann	3r
@@ -2659,7 +2658,7 @@ Ernest Yélémou	3EFǪ
 Ernestyna Bielska	3Eī
 Ernestyna Winnicka	3a
 Ernest York	3EF
-Ernest Yust	3CEFǯ
+Ernest Yust	3CEF
 Ernest Zabkay	3E
 Ernest Zawada	3p
 Ernest Zega	3a

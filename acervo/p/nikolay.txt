@@ -1,9 +1,9 @@
-Nikolay	3Ȍ
+Nikolay	3ȉ
 Nikolay Abashev	3c
 Nikolay Abashin	3W
 Nikolay Abdulatov	3c
 Nikolay Aberda	3p
-Nikolay Abramov	2CEFWcpěǭǵ
+Nikolay Abramov	2CEFWcpěǵ
 Nikolay Alexandrovich Abramov|Nikolay Abramov	3EF
 Nikolay Abramovich	3Wǵ
 Nikolay Abrosimov	3EF
@@ -42,7 +42,7 @@ Nikolay Alekseyevich Bobrinski	3cy
 Nikolay Alekseyevich Moshchanskiy	3c
 Nikolay Alekseyevsky	3c
 Nikolay Aleutsky	3c
-Nikolay Lvov|Nikolay Alexandrovich Lvov	2Wacmrěǵ
+Nikolay Lvov|Nikolay Alexandrovich Lvov	2Wacmrě
 Nikolay Alexandrovich Palczewsky	3cy
 Nikolay Alexandrovich Tsurikov	3W
 Nikolay Alexandrovich Vinokurov	3c
@@ -75,7 +75,7 @@ Nikolay Anuchin	3c
 Nikolay Apalikov	2EV
 Nikolay Aparin	3a
 Nikolay Aprilov	3a
-Nikolay Arabov	3CEFǭ
+Nikolay Arabov	3CEF
 Nikolay Arakcheev	3CEF
 Nikolay Argunov	3p
 Nikolay Arinchin	3cy
@@ -84,7 +84,7 @@ Nikolay Arkadievich Andreevskiy	3c
 Nikolay Arkhangelsky	3ct
 Nikolay Artamonov	3ĝ
 Nikolay Artleben	3r
-Nikolay Artsybashev	3Wǵ
+Nikolay Artsybashev	3W
 Nikolay Astafyev	2Wcps
 Nikolay Astapkovich	3E
 Nikolay Atanasov	3EWī
@@ -100,12 +100,12 @@ Nikolay Ayzman	3a
 Nikolay Azaryan	3W
 Nikolay Azbelev	3ct
 Nikolay Babenko	3a
-Nikolay Baboglu	3Wǵ
+Nikolay Baboglu	3W
 Nikolay Bader	3c
 Nikolay Badyev	3a
 Nikolay Bakeyev	3c
 Nikolai Bakhmetev|Nikolay Bakhmetev	3hm
-Nikolay Bakhtin	3EWXǵ
+Nikolay Bakhtin	3EWX
 Nikolay Bakulin	3EX
 Nikolay Balandin	3ES
 Nikolay Balashov	3EFc
@@ -333,7 +333,7 @@ Nikolai Dmitriev|Nikolay Dmitriyev	3r
 Nikolaj Dmitrievič Dmitriev|Nikolay Dmitriyev	3hmĨ
 Nikolay Dmitriyev	3Wct
 Nikolay Dmitriyevich Yushuk	3Ĕ
-Nikolay Dobrolyubov	2Wfǵ
+Nikolay Dobrolyubov	2Wf
 Nikolay Dokuchayev|Nikolay Dokuchaev	3r
 Nikolay Dolbilin	3ct
 Nikolay Dolgopolov	3W
@@ -387,8 +387,8 @@ Nikolay Erdenko	3m
 Nikolay Eremeev	3p
 Nikolay Eremeyevich Struysky	3Wǵ
 Nikolay Erugin	3ct
-Nikolayev	3ȇ
-Nikolayeva	3ȇ
+Nikolayev	3Ȅ
+Nikolayeva	3Ȅ
 Nikolay Evdokimov|Mykola Yevdokymov	3c
 Nikolay Evseev	3CEF
 Nikolay Faleyev	3a
@@ -497,7 +497,7 @@ Nikolay Gubin	3hm
 Nikolay Gudskov	3cě
 Nikolay Gudtsov	3c
 Nikolay Gulbinsky	3W
-Nikolay Gulyayev	3CEFǯ
+Nikolay Gulyayev	3CEF
 Nikolai Gumilev|Nikolay Gumilev	2QWǵǽ
 Nikolay Gunderov	3Wa
 Nikolay Gurko-Romeyko	3c
@@ -615,7 +615,7 @@ Nikolay Kazansky	3c
 Nikolay Kazantsev	3W
 Nikolay Kedrov, Jr.	3m
 Nikolay Kedrov, Sr.	3Om
-Nikolay Kelin	3WĔǵ
+Nikolay Kelin	3WĔ
 Nikolay Kerimov	3Eī
 Nikolay Ketcher	3W
 Nikolay Keydan	3Eī
@@ -714,7 +714,7 @@ Nikolay Kostaryov	3W
 Nikolay Kostenko	3c
 Nikolay Kostichkin	3E
 Nikolay Kostin	3W
-Nikolay Kostov	3CEFǯ
+Nikolay Kostov	3CEF
 Nikolay Kostromskoy	3a
 Nikolay Kostrov	3c
 Nikolay Kostylev	3E
@@ -879,7 +879,7 @@ Nikolay Maletin	3c
 Nikolay Malevich	3c
 Nikolay Malinin	2Wc
 Nikolay Malinovsky	3Ĕ
-Nikolay Malyshev	3Wcǵ
+Nikolay Malyshev	3Wc
 Nikolay Mamiof	3E
 Nikolay Mamonov	3E
 Nikolay Mamontov	3p
@@ -893,7 +893,7 @@ Nikolay Marincheshki	3E
 Nikolay Marinov	2EFcǰ
 Nikolay Markarov	3s
 Nikolay Markin	3cp
-Nikolay Markov	2EFWrěīǬǭ
+Nikolay Markov	2EFWrěīǬ
 Nikolay Martemyanovich Pronin	3cy
 Nikolay Marton	3a
 Nikolay Martsenko	3EP
@@ -1059,7 +1059,7 @@ Nikolay Nuzhdin	3cy
 Nikolay Nyagolov	3p
 Nikolay Obolensky	3r
 Nikolay Obolonsky	3Ĕ
-Nikolay Obolskiy	3EFǮ
+Nikolay Obolskiy	3EF
 Nicholas Sergeevich Obraztsov|Nikolay Obraztsov	3cy
 Nikolay Obukhovich	3dp
 Nikolay Obyedkov	3EFǬ
@@ -1297,7 +1297,7 @@ Nikolay Rzhevsky	3W
 Nikolay Sadyukov	3p
 Nikolay Safronov	3ES
 Nikolay Sagarda	3ě
-Nikolay Şagdıroğlu Kuular	3Wǵ
+Nikolay Şagdıroğlu Kuular	3W
 Nikolay Sakharov	3c
 Nikolay Saksonov	3E
 Nikolay Salamov	3a
@@ -1356,7 +1356,7 @@ Nikolay Shadlun	3c
 Nikolay Shahmagonov	3W
 Nikolay Shakhovskoy	3W
 Nikolay Shamin	3a
-Nikolay Shamsutdinov	3Wǵ
+Nikolay Shamsutdinov	3W
 Nikolay Shanin	3ct
 Nikolay Shapiro	3cy
 Nikolay Sharoshkin	3c
@@ -1368,7 +1368,7 @@ Nikolay Shchegolev	3n
 Nikolay Shchegolkov	3Om
 Nikolay Shcherban	3W
 Nikolay Shchukin	2Wm
-Nikolay Shelebi	3Wǵ
+Nikolay Shelebi	3W
 Nikolay Shelenkov	3E
 Nikolay Sheptulin	3d
 Nikolay Sherbina	3Wǵ
@@ -1438,7 +1438,7 @@ Nikolay Smaga	3Eī
 Nikolay Smirnov	2CEFc
 Nikolay Smolev	3EF
 Nikolay Smolich	3a
-Nikolay Smolnikov|Nikolai Smolnikov	3CEFǮ
+Nikolay Smolnikov|Nikolai Smolnikov	3CEF
 Nikolay Smolsky	3cy
 Nikolay Sobolev	3Wcmǲ
 Nikolay Sobol'shchikov-Samarin	3a
@@ -1780,7 +1780,7 @@ Nikolay Zlatev	3EF
 Nikolay Zograf	3cyě
 Nikolay Zolotaryov	3W
 Nikolai Zolotnitsky|Nikolay Zolotnitsky	3W
-Nikolay Zolotov	3EFǭ
+Nikolay Zolotov	3EF
 Nikolay Zontikov	3c
 Nikolay Zubarev	3c
 Nikolay Zubkovsky	3n

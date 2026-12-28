@@ -1,10 +1,10 @@
-Róna	3ȇ
+Róna	3Ȅ
 Rona Aizouk	3EFj
 Rona Altrows	3W
 Rona Anderson	3a
 Rona Anggreani	3m
-Rona Barrett	3WaǷ
-Ron Abbott	3EFǭ
+Rona Barrett	3Wa
+Ron Abbott	3EF
 Ron Abegglen	3EK
 Rona Bekerman	3am
 Rona Bubuteishvili	3W
@@ -53,7 +53,7 @@ Ronald A. Englund	3cy
 Ronald Agénor	2ET
 Ronald Heifetz|Ronald A. Heifetz	3m
 Ronald A. Hites	3cy
-Ronald Åhman	3EFǭ
+Ronald Åhman	3EF
 Ronald Aitken	3CEF
 Ronalda Jones	3a
 Ronald A. Katz	3c
@@ -87,7 +87,7 @@ Ronaldão|Ronaldo Rodrigues de Jesus	2Cğģǟ
 Ronald A. Ochoa	3cy
 Ronald Parise|Ronald A. Parise	3ĕ
 Ronalda Pierce	3EK
-Ronald Arana	3CEFǫǭ
+Ronald Arana	3CEFǫ
 Ronald Araújo	2ǐ
 Ronald Araya	3EĬ
 Ronald Ardoin	3E
@@ -117,7 +117,7 @@ Ronald Bannerman	3E
 Ronald Barak	3EG
 Ronald Barcellos	3BE
 Ronald Barnes|Ronald Barnes, 3rd Baron Gorell	2Tm
-Ronald Baroni|Ronald Pablo Baroni	3CEFĦǞǫǮ
+Ronald Baroni|Ronald Pablo Baroni	3CEFĦǞǫ
 Ronald Barrera	3EU
 Ronald Bass	3Wa
 Ronald Bassett	3W
@@ -191,7 +191,7 @@ Ronald Brown	1Ect
 Ronald Bruce Campbell	1E
 Ronald Bruner, Jr.	3mħ
 Ronald Brunlees McKerrow	3W
-Ronald Brunmayr	3CEFǮ
+Ronald Brunmayr	3CEF
 Ronald Bruno	1c
 Ronald Bryan	1E
 Ronald Bryers	3E
@@ -226,7 +226,7 @@ Ronald C. Cohen	1c
 Ronald C. Davidson	3c
 Ronald Cecil Gates	3Wě
 Ronald Center	3mĨ
-Ronald Cerritos	3EFǫǮ
+Ronald Cerritos	3EFǫ
 Ronald Chammah	3d
 Ronald Champang	3EFǫ
 Ronald Charles Newman	3c
@@ -433,7 +433,7 @@ Ronald Gamboa	3EF
 Ronald Gan Ledesma	3a
 Ronald Garan Jr.|Ronald J. Garan	2ĕ
 Ronald Garcés	3EFgǫ
-Ronald García	1EFǫǯ
+Ronald García	1EFǫ
 Ronald Gardiner	3EF
 Ronald Gasparic	3W
 Ronald Gašparík	3E
@@ -556,7 +556,7 @@ Ronald Humpston	3EFg
 Ronald Hunt	3E
 Ronald Hunte	3E
 Ronald Hunter	1a
-Ronald Huth	3EFǐǫǭ
+Ronald Huth	3EFǐǫ
 Ronald Hutton	3ě
 Ronald Ian Currie	3cy
 Ronald Ian Lewis-Smith	3cy
@@ -583,7 +583,7 @@ Ronald Janssen	3cy
 Ronald J. Brachman	3cě
 Ronald J. Clarke	1cě
 Ronald Jeans	3W
-Ronald Jenkees	3RmĨǲ
+Ronald Jenkees	3RmĨ
 Ronald Jensen	1Ecft
 Ronald Jenyns	3E
 Ronald J. Glasser	3WĔ
@@ -615,7 +615,7 @@ Ronald Justiniano	3C
 Ronald J Watkins	3W
 Ronald J. Williams	1c
 Ronald J. Wonnacott	3ctě
-Ronald Kampamba	3EFǪǮ
+Ronald Kampamba	3EFǪ
 Ronald K. Anderson	1m
 Ronald Kantowski	3c
 Ronald Kaplan	3c
@@ -629,7 +629,7 @@ Ronald Keeble	3EĬ
 Ronald Kelly	1W
 Ronald Kent Jr.	3E
 Ronald Kessler	3W
-Ronald Ketjijere	3EFǪǯ
+Ronald Ketjijere	3EFǪ
 Ronald K. Goldman	3ET
 Ronald K. Hoeflin	3f
 Ronald King	1E
@@ -657,7 +657,7 @@ Ronald K. P. D’souza	3cy
 Ronald K. Pickerill	3c
 Ronald Kraus	3W
 Ronald Krauss	3d
-Ronald Kreer	3EFǣǭ
+Ronald Kreer	3EFǣ
 Ronald Krüger	3E
 Ronald K. Siegel	3Wcy
 Ronald Kuba	3EĬ
@@ -676,7 +676,7 @@ Ronald Lam	3Ea
 Ronald Lancaster	3c
 Ronald Landa	3muķ
 Ronald Langevin	3ě
-Ronald Langón	3EFǨǮ
+Ronald Langón	3EFǨ
 Ronald Lanzoni	3Eī
 Ronald LaPread	3mu
 Ronald Larocque	3a
@@ -750,7 +750,7 @@ Ronald Maitland	3E
 Ronald Malfi	3Wm
 Ronald Mallett	3c
 Ronald March	3EK
-Rónald Marín	3EFǫǭ
+Rónald Marín	3EFǫ
 Ronald Mark Evans|Ronald M. Evans	1cyǽ
 Ronald Martin	1EFĪǪ
 Ronald Martin Alonso	1m
@@ -759,7 +759,7 @@ Ronald Martin Foster|R. M. Foster	1ct
 Ronald Martin Wilson	1r
 Ronald Masin	3m
 Ronald Mason	1W
-Rónald Matarrita	2EFǫǴ
+Rónald Matarrita	2EFǫ
 Ronald Mather	3E
 Ronald Mauduit	3E
 Ronald Maul	3EFǣ
@@ -811,7 +811,7 @@ Ronald Sega|Ronald M. Sega	3ĕǽ
 Ronald M. Sherin	3W
 Ronald M. Sundelin	3c
 Ronald M. Taganashi	3E
-Ronald Mukiibi	3EFǪǭ
+Ronald Mukiibi	3EFǪ
 Ronald Mulder	2E
 Ronald Muldrow	3muĀ
 Ronald Murdoch	3E
@@ -841,9 +841,8 @@ Ronaldo	3Ǌ
 Ronaldo Lumungo Afonso|Ronaldo Afonso	3EFǪ
 Ronaldo Ali Mohamed	3E
 Ronaldo Alperin	3cy
-Ronaldo Alves|Ronaldo Luiz Alves	3Ǌǟǭ
+Ronaldo Alves|Ronaldo Luiz Alves	3Ǌǟ
 Ronaldo Andía	3EFǫ
-Ronaldo Angelim	3ǭ
 Ronaldo Aparecido Viana	3BE
 Ronaldo Araya	3EFǫ
 Ronaldo Ariza	3EFǫ
@@ -869,10 +868,10 @@ Ronaldo Capixaba	3BEǉ
 Ronaldo Carletto	3ĳ
 Ronaldo Carvalho	3AET
 Ronaldo Cezar Coelho	3ĳ
-Ronaldo Cezar Soares dos Santos	3BEǭ
+Ronaldo Cezar Soares dos Santos	3BE
 Ronaldo Ciambroni	3ı
-Ronaldo Cisneros	3EFǫǬǮ
-Ronaldo Conceição	3Ǌǭ
+Ronaldo Cisneros	3EFǫǬ
+Ronaldo Conceição	3Ǌ
 Ronaldo Córdoba	3EFǫ
 Ronaldo Corrêa	3m
 Ronaldo Correia de Brito	3Ĕ
@@ -923,7 +922,7 @@ Ronaldo Lima|Ronaldo Lima Duarte Lopes	3EFǩ
 Ronaldo Lomeli	3EFǬ
 Ronaldo Lopes	3ĳ
 Ronaldo Lora	3EF
-Ronaldo Lucena	3EFǫǯ
+Ronaldo Lucena	3EFǫ
 Ronaldo Luiz	3BEĢǈǟ
 Ronaldo Lupo	3m
 Ronaldo Maarman	3EF
@@ -938,7 +937,7 @@ Ronaldo Menéndez	3W
 Ronaldo Meosido	3EF
 Ronaldo Miranda	32Ĩ
 Ronaldo Monteiro	3EFǫ
-Ronaldo Moraes da Silva|Ronaldo Morais Silva	3BEĠģǉǊǭ
+Ronaldo Moraes da Silva|Ronaldo Morais Silva	3BEĠģǉǊ
 Ronaldo Mourão	3ckĳ
 Ronaldo Mulitalo	3E
 Ronaldo Nájera	3EF
@@ -947,14 +946,14 @@ Ronaldo Nogueira	3ĳ
 Ronaldo Nunes	3d
 Ronaldo Oliveira	3EF
 Ronald Oosting	3cy
-Ronaldo Peña	3EFǫǮ
+Ronaldo Peña	3EFǫ
 Ronaldo Perim	3ĳ
 Ronald Ophuis	3p
 Ronaldo Pineda	3EFǬ
 Ronaldo Poletti	3w
 Ronaldo Pompeu da Silva	3BEǝ
 Ronaldo Porto Macedo Jr.	3f
-Ronaldo Prieto	3EFǫǬǭ
+Ronaldo Prieto	3EFǫǬ
 Ronald Oranza	3EĬ
 Ronaldo R. de Oliveira-Filho	3cky
 Ronaldo Resedá	3nıĲ
@@ -983,11 +982,10 @@ Ronald Ottewill	3c
 Ronald Otti	3EFǪ
 Ronald Ouellet	3E
 Ronald Outridge	3E
-Ronaldo Valdez	3ǳ
 Ronaldo Vanin	3BE
 Ronaldo Vargas	3AES
 Ronaldo Vasconcellos	3ĳ
-Ronaldo Vásquez	3EFǫǯ
+Ronaldo Vásquez	3EFǫ
 Ronaldo Veitía Valdivié	3E
 Ronald Overveld	3EX
 Ronaldo Vieira	3BEFǥǪǯ
@@ -1089,7 +1087,7 @@ Ronald Ridout	3W
 Ronald Rietveld	3r
 Ronald Ringsrud	3W
 Ronald Rios	3ı
-Ronald Rivero	3CEFǫǭ
+Ronald Rivero	3CEFǫ
 Ronald Rivest|Ron Rivest	2ctĞǽ
 Ronald Rivlin	3ct
 Ronald Roberts	1EKN
@@ -1185,7 +1183,7 @@ Ronald Skirth	3W
 Ronald Sluys	3cy
 Ronald Smelser	3ě
 Ronald Smink	3ǳ
-Ronald Snijders	3WmĀǳ
+Ronald Snijders	3WmĀ
 Ronald Sobowale	3EF
 Ronald Sölkner	3m
 Ronald Solomon	3ct
@@ -1193,7 +1191,7 @@ Ronald Sørensen	3ě
 Ronald Sotto	3a
 Ronalds Ozoliņš	3E
 Ronald Speirs	2Eǽ
-Ronald Spelbos	3CEFǜǩǭ
+Ronald Spelbos	3CEFǜǩ
 Ronald Spence	3E
 Ronald Spliesgardt	3EĬ
 Ronald Spores	3cě
@@ -1282,7 +1280,7 @@ Ronald Unger	3EFg
 Ron Unsworth|Ronald Unsworth	3Eī
 Ronald Unterberger	3d
 Ronald Urick	3E
-Ronaldus	3ȏ
+Ronaldus	3Ȍ
 Ronaldus Shamask	3er
 Ronald Uviedo	3E
 Ronald Vale	3cy
@@ -1304,7 +1302,7 @@ Ronald Vargas	2EFǫǯ
 Ronald V. Book	3ct
 Ronald V. Clarke	1ě
 Ronald Veal	3EĪ
-Ronald Venetiaan	2WcǵǺ
+Ronald Venetiaan	2WcǺ
 Ronald Ventura	3ps
 Ronald Verch	3E
 Ronald Vere Tooley	3W
@@ -1392,7 +1390,7 @@ Ronald Zollman	3hm
 Ronald Zoodsma	3EV
 Ronald Zothanzama	3EFǬ
 Ronald Zubar	2EFǢǭ
-Rona-Lee Shim'on	3aǴ
+Rona-Lee Shim'on	3a
 Rona Lentinck	3WĴ
 Ron Alexander	1E
 Ronal Huaccha	3EFǫ
@@ -1400,7 +1398,7 @@ Ronali Amatya	3Ǵ
 Rona Lightfoot	3m
 Rona Lipaz-Michael	3a
 Ron Allan	1E
-Ron Allen	1EFWĮǭǵ
+Ron Allen	1EFWĮǵ
 Ronal Longa	3Eī
 Ron Allum	3c
 Ron Almog	3mħ
@@ -1420,7 +1418,7 @@ Rona Morison	3a
 Ron Amundson	3f
 Rona Munro	3W
 Rona Murray	3Wǵ
-Ronan	3Ȅ
+Ronan	3ȁ
 Ronan Allain	3cy
 Ronan an Deroff	3W
 Ronan An Henaff	3W
@@ -1454,7 +1452,7 @@ Ronan Darcy	3EF
 Ronan Day-Lewis	3d
 Ronan Deazley	3W
 Ronan De Meyer	3EĬ
-Ronander	3ȉ
+Ronander	3Ȇ
 Ron Andersen	1E
 Ron Anderson	1EKmu
 Ron and Nama	3m
@@ -1469,7 +1467,7 @@ Rona Newton-John	3Ǵ
 Rónán Fallon	3E
 Ronan Fanning	3ě
 Ronan Farrow	2Wa
-Ronan Finn	3EFǯ
+Ronan Finn	3EF
 Ronan Floch	3E
 Ronan Foley	3E
 Ronan Gallagher	3E
@@ -1539,7 +1537,7 @@ Ronan Olier	3p
 Ronan O'Mahony	3E
 Ronan O'Neill	3E
 Ronan O'Rahilly	3d
-Rónán Ó Snodaigh	3Wmǵ
+Rónán Ó Snodaigh	3Wm
 Ronan O'Toole	3E
 Ronan Pak	3a
 Ronan Pallier	3Eī
@@ -1605,7 +1603,7 @@ Ron Aspery	3mĀ
 Ron Aspinall	3E
 Ron Asselstine	3E
 Ron Assouline	3d
-Rónaszéki	3ȇ
+Rónaszéki	3Ȅ
 Rona Tamir	3d
 Ron Atanasio	3EFǬ
 Ron Atapattu	3EP
@@ -1621,6 +1619,6 @@ Ron Auchettl	3E
 Ronaux	3EN
 Ron Avery	3E
 Rona Woodgyer	3EK
-Rónay	3ȇ
+Rónay	3Ȅ
 Ronayne Marsh-Brown	3EF
 Ronayne O’Mahony	3E

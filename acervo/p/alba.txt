@@ -29,13 +29,13 @@ Alba Castellanos	3Wam
 Alba Castelló	3ǲ
 Alba Castillo	3a
 Alba Cerrato	3EFjǦ
-Albacete	3ȅ
-Albach	3Ȃ
+Albacete	3Ȃ
+Albach	3ǿ
 A L Bacharach|Alfred Bacharach	3cm
 Albachir Mouctar	3EN
 Alba Chrétien-Vaguet	3Om
-Alba Cid	3Wǵ
-Albacini	3ȁ
+Alba Cid	3W
+Albacini	3Ǿ
 Alba Clemente	3a
 Alba Cros	3ad
 Albaçus binte Munquide|Al-Basus	3Wǵ
@@ -50,7 +50,7 @@ Alba Dedeu	3W
 Alba De Evan Freijedo	3W
 Alba del Castillo	3m
 Alba Delgado	3Ǵ
-Alba de Lomas Busquets	3EXǲ
+Alba de Lomas Busquets	3EX
 Alba De Silvestro	3E
 Al-Badi' al-Asturlabi|Badi' al-Asturlabi	3WcfĔǵ
 Alba Díaz	3cy
@@ -99,8 +99,8 @@ Al Bairre	3m
 Al Baisi	3EĪ
 Alba Juncosa Ciurana	3E
 Al Baker	1EKĪĮ
-Albaladejo	3ȅ
-Al-Baladhuri	2Wěǵ
+Albaladejo	3Ȃ
+Al-Baladhuri	2Wě
 Al Balding	3Eĭ
 Albald of Toul	3ė
 Al Baldwin	3EĪī
@@ -133,7 +133,7 @@ Alba Morena	3Wm
 Alba Moreno	3ǲ
 Alba Mujica	3a
 Alba Muñoz	3Wd
-Alban	3Ȃ
+Alban	3ǿ
 Albana Barrocas	3m
 Albana Fuentes	3am
 Alban Ajdini	3EF
@@ -151,7 +151,7 @@ Alban Berg	1WmĨ
 Alban Berson	3W
 Alban Bizhyti	3EF
 Alban Bouvier	3f
-Alban Bunjaku	3EFǥǯ
+Alban Bunjaku	3EFǥ
 Alban Bushi	3CEFǮ
 Alban Butler	3W
 Alban Caroe	3r
@@ -168,9 +168,9 @@ Alban Delija	3EĬ
 Alban de Villeneuve-Bargemon	3ě
 Al Bandiero	3a
 Alban Dorrinton	3E
-Alban Dragusha	3CEFǭ
+Alban Dragusha	3CEF
 Alban Duvivier	3E
-Albane	3ȍ
+Albane	3Ȋ
 Albane Carrère	3m
 Albane Dordain	3Eī
 Albane Dubois	3E
@@ -180,8 +180,8 @@ Albane Gellé	3W
 Alban Elezi Cannaferina	3E
 Albane Linÿer	3W
 Albanella Chávez	3Wě
-Albanese	3ȁ
-Albanesi	3ȁ
+Albanese	3Ǿ
+Albanesi	3Ǿ
 Albane Valenzuela	3Eĭ
 Albane Vilarino	3cky
 Alban Faust	3m
@@ -196,13 +196,13 @@ Alban Goodier	3W
 Alban Gregory Widgery	3f
 Alban Guillaumet	3cy
 Alban Guillemois	3d
-Alhassan Bangura|Al Bangura	3EFǪǯ
+Alhassan Bangura|Al Bangura	3EFǪ
 Alban Haas	3W
 Alban Harrison	3EFǥ
 Alban Hill	3c
 Alban Hoxha	2EFg
 Alban Hysa	3CEF
-Albani	3ȁȂ
+Albani	3Ǿǿ
 Albanian Armed Forces Band	3m
 Albanis Beaumont	3prě
 Alban Ivanov	3aǳ
@@ -229,21 +229,20 @@ Al-Bannani	3W
 Alban Nikolai Herbst	3W
 Alban Nimani	3p
 Alban N. Stewart	3cy
-Al Bano|Albano Carrisi	2aĒȍȎ
-Albano Narciso Pereira|Albano	3EFǞǧǮ
+Al Bano|Albano Carrisi	2aĒȊȋ
+Albano Narciso Pereira|Albano	3EFǞǧ
 Albano Albanese	3Eī
-Albano Aleksi	3EFǯ
+Albano Aleksi	3EF
 Albano Baldan	3W
 Albano Becica	3EFĦ
 Albano Belino	3c
 Albano Biondi	3W
 Albano Bizzarri	2EFgĤĦǝ
-Albano Bogdo	3aǳ
+Albano Bogdo	3a
 Albano Bufalini	3a
 Albano Canazza	3EFǤ
 Albano Caushaj	3EF
 Albano da Inglaterra|Saint Alban	2ǻ
-Albano Dante Fachin	3ǲ
 Albano de Sousa Osório	3ĳ
 Albano Dias Martins	3W
 Alban von Mainz|Alban of Mainz	3ėǻ
@@ -259,8 +258,8 @@ Albano Olivetti	3ET
 Albano Paulo	3CEFǧ
 Albano Pera	3E
 Albano Reis	3ĳ
-Al Bano & Romina Power	2mǾǿ
-Alban Orsini	3Wcǳ
+Al Bano & Romina Power	2m
+Alban Orsini	3Wc
 Albano Seguri	3ps
 Albano Sehn Neto	3BE
 Albano Sorbelli	3ě
@@ -287,7 +286,7 @@ Alban Schachleiter	3m
 Alban Shabani	3EF
 Alban Shillova	3EF
 Alban Skënderaj	3m
-Albański	3ȇ
+Albański	3Ȅ
 Alban Spitz	3Wp
 Alban Stolz	3W
 Alban Sulejmani	3EF
@@ -325,18 +324,18 @@ Alba Quezada	3Ǵ
 Alba Quintanilla	3mĨ
 Alba Quintas Garciandia	3W
 Al-Bara'a Baazeem	3EFǬ
-Albarado	3ȅ
+Albarado	3Ȃ
 Alba Raquel Barros	3aǷ
-Albareda	3ȅ
+Albareda	3Ȃ
 Alba Redondo	3EFjǦǯ
 Alba Regina	3Oam
 Alba Reig	3mč
-Albarello	3ȁ
+Albarello	3Ǿ
 Alba Reyes	3Ǵ
 Alba Rey Garcia	3ET
 Alba Ribas|Alba Ribas Benaiges	2a
 Alba Riera Roura	3EĬ
-Alba Rigazzi	3aǴ
+Alba Rigazzi	3a
 Al Barillari	3EĮ
 Alba Riquelme	3Ǵ
 A. L. Barker	3EWĮ
@@ -344,7 +343,7 @@ Al Barkow	3Eĭ
 Al Barks	3EĮ
 al-Barmāwī	3W
 Al Barnes	3EĪ
-Alba Roballo	3Wǵ
+Alba Roballo	3W
 Alba Rodríguez	3a
 Alba Rohrwacher	2a
 Alba Rojo Cama	3clst
@@ -355,13 +354,13 @@ Albà Rosell i Llongueras	3W
 Alba Roversi	3a
 Alba Rozas Arceo	3W
 Al Barr	3mķ
-Albarracín	3ȅ
-Albarrán	3ȅ
+Albarracín	3Ȃ
+Albarrán	3Ȃ
 Al Barrow	3mu
 Al Barry	1EĪ
 Albarta ten Oever	3p
 Alba Ruiz	3EFjǦ
-Albás	3ȅȆ
+Albás	3Ȃȃ
 Alba Sabaté i Villagrasa	3W
 Alba Sabina	3W
 Alba Sàez	3a
@@ -373,7 +372,7 @@ Alba Schwartz	3W
 Alba Segura Golferichs	3E
 Al Bashang	3EĮ
 Al Bashid Muhammed	3E
-Albasini	3ȁ
+Albasini	3Ǿ
 Alba Sola	3a
 Alba Sotorra i Clua	3d
 Alba Spugnini	3E
@@ -390,7 +389,7 @@ Albatrosh	3mĀ
 Albatros Rexhaj	3W
 An Albatross	3m
 Albatross	36m
-Albats	3ȇ
+Albats	3Ȅ
 Al-Battani	2ct
 Al Bauer	3EĮ
 Alba Valdez	3wĲ
@@ -400,7 +399,7 @@ Alba Vázquez	3EN
 Alba Vázquez Carpentier	3d
 Alba Ventura	3mĨ
 Alba Vergés|Alba Vergés i Bosch	3ě
-Albavičius	3ȇ
+Albavičius	3Ȅ
 Alba Vinuesa	3E
 Alba Xandri Suets	3E
 Al Baxter	3Er

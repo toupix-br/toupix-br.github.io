@@ -47,7 +47,7 @@ Israel Belkind	3ě
 Israel Ben Dror	3EF
 Israel ben Hayyim	3W
 Israel ben Joseph Halevi Caslari	3W
-Israel ben Moses Najara	3Wǵ
+Israel ben Moses Najara	3W
 Israel Berama	3W
 Israel Bergman	3c
 Israel Berlin	3ě
@@ -57,7 +57,7 @@ Israel Biderman	3a
 Israel Binyamin Levner	3WĴ
 Israel Blake Cantero	3CEFǫ
 Israel B. Melchior	3W
-Israel Boatwright	3EFǫǭ
+Israel Boatwright	3EFǫ
 Israel Borisovich Gusman|Israel Gusman	3hm
 Israel Borovich	3c
 Israel Brandmann	3hm
@@ -86,7 +86,7 @@ Israel Chiriboga	3EG
 Israel Citkowitz	3m
 Israel Cohen	2EFW
 Israel Cole	3EU
-Israel Coll	3EFĦǯ
+Israel Coll	3EFĦ
 Israel Conradus|Israel Conradi	3c
 Israel Contreras	3EUa
 Israel Cooper	3m
@@ -120,7 +120,7 @@ Israel Dostrovsky	3c
 Israel Dov Frumkin|Israel Dow Frumkin	3W
 Israël du Limousin	3ė
 Israel Dushman	3Wmǵ
-Israele	3ȍ
+Israele	3Ȋ
 Israel Edelson	3hm
 Israel Efros	3W
 Israel Efroykin	3W
@@ -156,7 +156,7 @@ Israel Gershoni	3ě
 Israel Getzler	3Wě
 Israel Globus	3EKN
 Israel Gohberg	3ct
-Israel Goichberg	3Wǵ
+Israel Goichberg	3W
 Israel Goldfarb	3m
 Israel González	3EKU
 Israel Gorguet	3ES
@@ -177,7 +177,7 @@ Israel Halperin	3ct
 Israel Hands	3Ě
 Israel Hansburg	3hm
 Israel Hanukoglu	3cy
-Israel Har	3Wǵ
+Israel Har	3W
 Israel Héctor Perez	3EU
 Israel Hedenius	3Ĕ
 Israel Helfman	3W
@@ -251,13 +251,13 @@ Israel Lotan	3r
 Israel Lovy	3m
 Israel Lozano	3Om
 Israel Lugo	3d
-Israel Luna	3EFdǫǬǯ
+Israel Luna	3EFdǫǬ
 Israel Lund	3p
 Israel Lyon Chaikoff	3cy
 Israel Lyons	3cty
 Israel Madaye	3E
 Israël Mano	3E
-Israel Martínez	3EFǫǬǯ
+Israel Martínez	3EFǫǬ
 Israel Martínez Prieto	3C
 Israel Matos Gil	3ET
 Israel Matseke Zulu	3a
@@ -320,7 +320,7 @@ Israel Poblete	3EFǫ
 Israel Portnoy	3mu
 Israel Pourel	3m
 Israel Primo	3s
-Israel Puerto	3EFǠǦǭ
+Israel Puerto	3EFǠǦ
 Israel Putnam	3ĝ
 Israël Querido	3W
 Israel Quick	3p
@@ -378,7 +378,7 @@ Israel Soares de Paiva	3ĳ
 Israel Solano-Zavaleta	3cy
 Israel Sosna	3m
 Israel Spach	3Ĕ
-Israelsson	3ȉ
+Israelsson	3Ȇ
 Israel Stanley	3EĪ
 Israel Suero	3EFǦ
 Israel Tal	2ǽ
@@ -424,7 +424,7 @@ Israel Yuval	3ě
 Israel Zaliouk	3m
 Israel Zamir	3W
 Israel Zamosz	3Wctǵ
-Israel Zangwill	2Wǳǵǽ
+Israel Zangwill	2Wǵǽ
 Israel Zarchi	3W
 Israel Zarzosa	3a
 Israel Zelitch	3cy
@@ -436,7 +436,7 @@ Israel Zmora	3W
 Israel Zohar	3m
 Israel Zviti	3EF
 Israel Zwi Kanner	3W
-Israfeel Kohistani	3EFǯ
+Israfeel Kohistani	3EF
 İsrafil Abbaslı	3c
 Israfil Ashurly	3E
 İsrafil Köse	3a
@@ -452,7 +452,7 @@ Israil Gurung	3EFǬ
 Israil Kasumow	3E
 Israil Madrimov	3EU
 I. S. Ramachandran	3a
-Israpilov	3ȇ
+Israpilov	3Ȅ
 Israpil Sagaipov	3E
 Israr Ahmad	3c
 Israr Ahmed	2Efǽ
@@ -467,8 +467,7 @@ Isra Yuksel	3EN
 I.S. Reshetova	3cly
 Isroel Shmulson	3r
 Isroil Ismoilov	3c
-Isro Kalis Rubeda	3ǳ
 Isrrael C. Gómez	3cy
 Isrufan Doromae	3EF
-Ísrún	3ȏ
+Ísrún	3Ȍ
 Isrun Engelhardt	3ě

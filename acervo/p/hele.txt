@@ -1,6 +1,5 @@
-Hele	3Ȋ
 Hélé Béji	3W
-Heleen	3ȏ
+Heleen	3Ȍ
 Heleena Kullas	3Eī
 Heleena Lönnroth	3W
 Heleen Andriessen	3mĨ
@@ -15,7 +14,7 @@ Heleen Fermon	3cy
 Heleen Hage	3EĬ
 Heleen Hesselink	3EV
 Heleen Hummelen	3a
-Heleen Jaques	3EFjǭ
+Heleen Jaques	3EFj
 Heleen Levano	3s
 Heleen Mees	3Wě
 Heleen Nauwelaers	3EK
@@ -46,8 +45,8 @@ Hele-Mai Mängel	3m
 Hele-Mall Pajumägi	3E
 Helema Williams	3E
 Helem Nejse	3ā
-Helen	2Wamȉȏ
-Helena	2Wmǻȏ
+Helen	2WamȆȌ
+Helena	2WmǻȌ
 Helena Åberg	3EN
 Helena Abreu	3p
 Helena Achmatowiczowa	3m
@@ -91,7 +90,7 @@ Helena Bachelay Gomes	3p
 Helena Bagué Vilà	3am
 Helena Balcerek	3Eī
 Helena Balsemão	3İ
-Helena Barbagelata	3dǴ
+Helena Barbagelata	3d
 Helena Barlow	3a
 Heléna Barócsi	3Eī
 Helena Barquilla	3Ǵ
@@ -174,7 +173,7 @@ Helena Carlsson	3EFj
 Helena Carreiras	3ě
 Helena Carrión	3a
 Helena Carroll	3a
-Helena Carter	1aǴǷ
+Helena Carter	1aǷ
 Helena Carvalhão Buescu	3W
 Helena Carvalho	1E
 Helena Casas	3EmĬ
@@ -184,7 +183,7 @@ Helena Cavallier	3a
 Héléna Cazaute	3EV
 Helena Cehak-Holubowiczowa	3c
 Helēna Celmiņa	3W
-Helena Cepryńska	3Wǵ
+Helena Cepryńska	3W
 Helena Čermáková	3a
 Helena Černohorská	3W
 Helena Ceysingerówna	3W
@@ -205,11 +204,11 @@ Helena Cidade Moura	3W
 Helen A. Clarke	1Wm
 Helena Coleman	3Wǵ
 Helena Collier Garrick	3a
-Helena Concannon	3Wěǵ
+Helena Concannon	3Wě
 Helena Corbellini	3Wǵ
 Helena Cortesina	3ad
 Helena Cosano	3W
-Helena Santos e Costa|Helena Costa	3CEFjǧǮ
+Helena Santos e Costa|Helena Costa	3CEFjǧ
 Helena Costa	1Ǵ
 Helen Acquroff	3m
 Helena Creus i Esteve	3W
@@ -317,7 +316,6 @@ Helena Fliśnik	3E
 Helena Fonseca	3w
 Helena Forsberg	3p
 Helena Forti	3Om
-Hélène Fourment|Helena Fourment	3Ǵ
 Helena Francati	3ET
 Helena Frank	1W
 Hélène Frankowska|Helena Frankowska	3clt
@@ -685,7 +683,7 @@ Helena Nogueira	3d
 Helena Noguerra	2Wam
 Helena Norberg-Hodge	2Wd
 Helena Nordheim	3EG
-Helena Norowicz	3aǴ
+Helena Norowicz	3a
 Helena Notkonen	3a
 Hélène Antoniadis-Bibicou|Helen Antoniadis-Bibicou	3ě
 Helena Nyblom	3WpĴǵ
@@ -711,7 +709,7 @@ Helena Österlund	3Wǵ
 Helena Oszast	3EK
 Helena Ottawowa	3mĨ
 Helena Pajović	3E
-Helena Paparizou	2aǴ
+Helena Paparizou	2a
 Helena Papée-Bożyk	3p
 Helena Parente Cunha	3qw
 Helena Parrow	3hm
@@ -754,8 +752,8 @@ Helena Quist Kristensen	3a
 Helena Railo	3EK
 Helena Rakoczy	2EG
 Elena Rakowska|Helena Rakowska	3Om
-Helena Ramos	1wİǴ
-Helena Ranaldi	3İǴ
+Helena Ramos	1wİ
+Helena Ranaldi	3İ
 Helena Randáková	3E
 Helen A. Randall	3cy
 Helena Rängman	3a
@@ -788,7 +786,7 @@ Helena Roerich	2QWfǽ
 Helena Rögnerová	3ě
 Helena Röhr	3W
 Helena Roj-Kozłowska	3W
-Helena Rojo	2aǴ
+Helena Rojo	2a
 Helena Rolandowa	3a
 Helena Romanelli	3AE
 Helena Romanova	3a
@@ -825,7 +823,7 @@ Helena Salo	3m
 Helena Salonius	3Oam
 Helena Samara	3İ
 Helena Sampaio	3jī
-Helena Sanders	3Wǵ
+Helena Sanders	3W
 Helena Sandsmark	3c
 Helena Sandström Cruz	3Wa
 Helena Sangirardi	3wĲ
@@ -928,7 +926,6 @@ Helena Thornqvist	3a
 Helen Atkinson	3cl
 Helen Atkinson-Wood	3ǳ
 Helena Tlaskalova-Hogenova	3cy
-Helena Toftling	3Ǵ
 Helena Tokarz	3cly
 Helena Tomaszek-Plewa	3hm
 Helena Tornero	3W
@@ -952,7 +949,7 @@ Helen Au	3m
 Helen Augur	3ě
 Hélène Hamburger|Helen Augusta Hamburger	3p
 Helena Uhlik-Horvat	3p
-Helena Unierzyska	3psǴ
+Helena Unierzyska	3ps
 Helena Us	3cly
 Helena Uszyńska-Prawecka	3a
 Helena Uusitalo	3Eī
@@ -973,7 +970,7 @@ Helena Vieira	3Oam
 Helena Vierikko	3a
 Helena Vilander	3E
 Helena Vildová	3ET
-Helena Villar Janeiro	3WĴǵ
+Helena Villar Janeiro	3WĴ
 Helena Villar Ortega	3W
 Hélèna Villovitch	3d
 Helena Viñes	3ě
@@ -1319,7 +1316,7 @@ Hélène Apéria-Meurling	3W
 Hélène Arié	3a
 Helen Earle Sellers	3W
 Helene Arnau	3p
-Helene Arpels	3eǴ
+Helene Arpels	3e
 Helen Eastman	3cly
 Helene Aubert	3E
 Helene Auensen	3ET
@@ -1944,7 +1941,7 @@ Hélène Schwaller	3a
 Helene Schwarz	3a
 Helen Escobedo	3ps
 Helene Sedlmayer|Helene Sedlmayr	3Ǵ
-Hélène Ségara	2mĒȀ
+Hélène Ségara	2mĒ
 Hélène Seguin	3W
 Helene Semb	3E
 Hélène Sertznig	3EFcjly
@@ -2107,7 +2104,7 @@ Helen Firth	3cyĔ
 Helen Fitch Parker	3W
 Helen FitzGerald	3W
 Helen F. James|Helen James	1cly
-Helen Flanagan	3aǴ
+Helen Flanagan	3a
 Helen Flanders Dunbar	3Ĕ
 Helen Fleming	3ES
 Helen Fletcher	3ET
@@ -2140,7 +2137,7 @@ Helen Fry	3Wpě
 Helen F. Tucker	3cy
 Helen Gahagan Douglas	2aǷ
 Helen Galashan	3E
-Helen Gallagher	2amǷ
+Helen Gallagher	2am
 Helen Galloway McNicoll|Helen McNicoll	3p
 Helen Galtung	3E
 Helen Gamboa	3am
@@ -2242,7 +2239,7 @@ Helen Hessel	3p
 Helen Hester Colvill	3W
 Helen H. Gardener	3W
 Helen Hicks	3Eĭ
-Helen Hild	3EǰǴ
+Helen Hild	3Eǰ
 Helen Hilderley	3Eī
 Helen Hill	1dm
 Helen Hindpere	3Wǵ
@@ -2417,7 +2414,7 @@ Helen Lenskyj	3ě
 Helen Lesnick	3ad
 Helen Lessore	3p
 Helen Lester	3WĴ
-Helen Levitov Sobell	3Wǵ
+Helen Levitov Sobell	3W
 Helen Levitt	2d
 Helen Lewis	1EW
 Helen Li	1ad
@@ -2554,7 +2551,6 @@ Helen M. Martin	1cl
 Helen M. Moore	1W
 Helen Modern	3a
 Helen Moewaka Barnes	3ě
-Helen Moller	3Ǵ
 Helen Moloney	3p
 Helen Monks	3a
 Helen Montiel Cáceres	3EX
@@ -2596,7 +2592,6 @@ Helen Nicoll	3WĴ
 Helen Nielsen	1W
 Helen Nilsson	3EFj
 Helen Niña Tappan Loeblich	3cly
-Helen Nishikawa	3ǳ
 Helen Nissenbaum	3f
 Helen Nkwocha	3CEFj
 Helen Noble	3a
@@ -2784,7 +2779,7 @@ Helen Sedgwick	3Wcl
 Helen Seed	3EFjǥ
 Helen Serafinowicz	3W
 Helen Sewell	3WĴ
-Helen Shapiro	2amĀǾ
+Helen Shapiro	2amĀ
 Helen Sharman	2clĕ
 Helen Sharp	3p
 Helen Sharpe	3E
@@ -2863,7 +2858,7 @@ Helen Sword	3W
 Helen Szamuely	3ě
 Helen Taft Manning	3ě
 Helen Taggart Clark	3Wǵ
-Helen Talbot	3aǴǷ
+Helen Talbot	3aǷ
 Helen Tamy Kreuzer	3Eĭ
 Helen Tanger	3ES
 Helen Tanner Brodt	3p
@@ -2893,7 +2888,7 @@ Helen Torr	3p
 Helen Townsend	3E
 Helen Tracy	3a
 Helen Tran	3cl
-Helen Traubel	3OWamǷ
+Helen Traubel	3OWam
 Helen Tredway Graham	3cy
 Helen Tretbar	3W
 Helen Trevillion	3m
@@ -2905,7 +2900,7 @@ Helen Tunnicliff Catterall	3W
 Helen Twelvetrees	3aǷ
 Helen Tworkov	3W
 Helen Uhlschmid	3W
-Helen Ukaonu	3EFjǪǭ
+Helen Ukaonu	3EFjǪ
 Helen Umaña	3W
 Helen Upperton	3Eī
 Helenus Albertus Mellink	3p
@@ -2936,7 +2931,7 @@ Helen Verhoeven	3p
 Helen Verran	3ě
 Helen Vickroy Austin	3W
 Helen Victoria Lagadu	3Eĭ
-Helén Vikstvedt	3aǳ
+Helén Vikstvedt	3a
 Helen Vinson	3aǷ
 Helen Vita	3am
 Helen Vogt	3mķ
@@ -2964,7 +2959,7 @@ Helen Walulik	3EĮ
 Helen Wan	3W
 Helen Wang	1a
 Helen Wantling	3E
-Helen Ward	1EFjmĀĔǖǮ
+Helen Ward	1EFjmĀĔǖ
 Helen Wardlaw	3E
 Helen Ware	3amǷ
 Helen Watanabe-O'Kelly	3ě
@@ -2983,7 +2978,7 @@ Helen Wells	3W
 Helen Wendler Deane	3cly
 Helen Westcott	3aǷ
 Helen Westerman	3EĮ
-Helen West Heller	3Wpsǵ
+Helen West Heller	3Wps
 Helen Westley	3aǷ
 Helen Weston	3E
 Helen Wheels	3m
@@ -2995,7 +2990,7 @@ Helen Wickstead	3c
 Helen Wiehen	3p
 Helen Willetts	3Ec
 Helen Williams	1EǴ
-Helen Wills Moody|Helen Wills	2Wǵ
+Helen Wills Moody|Helen Wills	2W
 Helen Wily	3clt
 Helen Wing	3W
 Helen Winslow Durkee	3p
@@ -3040,6 +3035,6 @@ Heleri Saarik	3d
 Helerson	3BE
 Helery Hälvin	3E
 Hele Savin	3c
-Helešic	3ȇ
+Helešic	3Ȅ
 Hele Siimon	3cl
 Heletje Van Staden	3EĬ

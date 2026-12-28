@@ -1,4 +1,4 @@
-Ta-ku	2DWmĩȋ
+Ta-ku	2DWmĩȈ
 Taku Akahoshi	2EFgǬ
 Takuaki Tsunemoto	3d
 Taku Anami	3E
@@ -35,7 +35,7 @@ Takuho Yoshizu	3Eī
 Takuichi Koike	3EĮ
 Takuichi Nakao	3EĮ
 Takuichi Takeshima	3ě
-Taku Ikawa	3EFǬǯ
+Taku Ikawa	3EFǬ
 Taku Inafuku	3EFǬ
 Takui Nakajima	3m
 Taku Inoguchi	3E
@@ -45,7 +45,7 @@ Taku Ito	3EFǬ
 Taku Iwasa	3Eǰ
 Taku Iwasaki	3m
 Taku Izumi	3m
-Takuji	3ȋ
+Takuji	3Ȉ
 Takuji Aoki	3a
 Takuji Fukae	3a
 Takuji Furumi	3Wadm
@@ -96,7 +96,7 @@ Taku Kitahara	3m
 Taku Kocho	3EĮ
 Taku Komai	3cy
 Taku Lee	3EĪ
-Takuma	3amȋ
+Takuma	3amȈ
 Takuma Abe	2EFǬǮ
 Takuma Achira	3EĮ
 Takuma Aoki	3EP
@@ -116,13 +116,12 @@ Takuma Gōno	3a
 Takuma Goto	3EFǬ
 Takuma Hamasaki	2EFǬǭ
 Takuma Harada	3a
-Takuma Hashino	3EFǬǭ
+Takuma Hashino	3EFǬ
 Takuma Hayashi	3E
 Takuma Hidaka	2EFǬǭ
 Takuma Hiraoka	3a
 Takuma Hori	3E
 Takuma Horii	3W
-Takuma I	3ǲ
 Takuma Inoue	3EU
 Takuma Isawa	3a
 Takuma Ishibashi	3EF
@@ -153,7 +152,7 @@ Takuma Nagao	3a
 Takuma Nagatsuka	3a
 Takuma Nagayoshi	2EFǬǯ
 Takuma Nakagawa	3EĮ
-Takuma Nakajima	3EFǬǭ
+Takuma Nakajima	3EFǬ
 Takuma Narahashi	3EFgǬ
 Takuma Nishimura	2EFǬǮ
 Takuma Nishino	3E
@@ -162,7 +161,7 @@ Takuma Niwa	3E
 Takuma Noguchi	3a
 Takuma Obayashi	3E
 Takuma Ogino	3E
-Takuma Oka	3EFǬǮ
+Takuma Oka	3EFǬ
 Takuma Okazaki	3W
 Takuma Ominami	2EFǬǭ
 Takuma Otake	3EFǬ
@@ -263,7 +262,7 @@ Takumi Ishii	3E
 Takumi Ishimoto	3E
 Takumi Ishitobi	3W
 Takumi Ishizaki	3EK
-Takumi Ito	2EFǬǯ
+Takumi Ito	2EFǬ
 Takumi Iwasaki	3mĨ
 Takumi Kagawa	3a
 Takumi Kajisha	3EĮ
@@ -275,7 +274,7 @@ Takumi Kasahara	3a
 Takumi Katahira	3EP
 Takumi Katai	3EFǬ
 Takumi Kato	3EFǬ
-Takumi Kawamura	3EFǬǭ
+Takumi Kawamura	3EFǬ
 Takumi Kazune	3a
 Taku Miki	3Wǵ
 Takumi Kikuchi	3mu
@@ -358,11 +357,11 @@ Takumi Onodera	3a
 Takumi Onoshima	3E
 Takumi Ōshima	3EĮ
 Takumi Otomo	3EĮ
-Takumi Ozawa	3EFWmĨǬǮ
+Takumi Ozawa	3EFWmĨǬ
 Takumi Saeki	3a
-Takumi Saitoh|Takumi Saito	3admǴ
-Takumi Saito	2EFKīǰ
-Takumi Sakai	3EFǬǭǯ
+Takumi Saitoh|Takumi Saito	3adm
+Takumi Saito	2EFKī
+Takumi Sakai	3EFǬ
 Takumi Sakamoto	3EĮ
 Takumi Sakurai	3Eǰ
 Takumi Sameshima	3a
@@ -373,7 +372,7 @@ Takumi Seto	3EFǬ
 Takumi Shibano	3W
 Takumi Shiigi	3EĮ
 Takumi Shima	2EFǬǮ
-Takumi Shimada	3EFǬǮ
+Takumi Shimada	3EFǬ
 Takumi Shimohira	2EFǬǭ
 Takumi Shinotō	3EFǬ
 Takumi Simon	3EK
@@ -386,7 +385,6 @@ Takumi Sugiura	3E
 Takumi Sugiyama	3E
 Takumi Taguchi	3f
 Takumi Takahashi	3EP
-Takumi Tōgū	3ǲ
 Takumi Tomizawa	3EFǬ
 Takumi Tsuchida	3a
 Takumi Tsuchiya	3EFaǬ
@@ -399,7 +397,7 @@ Takumi Uesato	2EFǬǮ
 Takumi Usui	3W
 Takumi Wada	2EFǬǭ
 Takumi Wakasa	3W
-Takumi Wakaya	3EFǬǯ
+Takumi Wakaya	3EFǬ
 Takumi Watanabe	2EFaǬǯ
 Takumi Yamada	2EFǬǭ
 Takumi Yamagata	3a
@@ -418,7 +416,7 @@ Takumi Yoshino	3W
 Takumi Yoshizawa	3E
 Taku Morinaga	3EFǬ
 Taku Morishige	3mu
-Takumu	3ȋ
+Takumu	3Ȉ
 Takumu Asano	3a
 Takumu Fujinuma	2EFǬǮ
 Takumu Furuya	3Eī
@@ -437,7 +435,7 @@ Takunda Mafika	3m
 Takun J	3m
 Takunori Miyashita	3m
 Takunosuke Funakawa	3EFǬǮ
-Takuo	3ȋ
+Takuo	3Ȉ
 Takuo Aoyama	3f
 Takuo Endō	3W
 Takuo Higashiji	3cy
@@ -461,7 +459,7 @@ Taku Ozeki	3m
 Takura Tendayi|Takura	3m
 Takura Izumi	3Wc
 Takura Tela	3E
-Takuro	3WmuĨȋ
+Takuro	3WmuĨȈ
 Takurō Atsuki	3a
 Takuro Ezaki	3EFǬ
 Takuro Fujii	3EN
@@ -471,7 +469,7 @@ Takuro Hoki	3E
 Takuro Ishida	3E
 Takurō Ishii	3EĮ
 Takurō Itō	2EKcyĮ
-Takuro Iwai	3EFǬǯ
+Takuro Iwai	3EFǬ
 Takuro Kakefuda	3Ǵ
 Takuro Kaneko	3EFǬǯ
 Takurō Kanki	3W
@@ -528,7 +526,7 @@ Takurō Yanagi	3E
 Takuro Yoneya	3E
 Takuro Yoshida	3Wam
 Takuro Yoshikane	3m
-Takuro Yoshioka	3EFǬǯ
+Takuro Yoshioka	3EFǬ
 Takuru Suto	3E
 Taku Ryūsei	3EK
 Takusai Eigyoku	3p
@@ -538,7 +536,6 @@ Taku Sasaki	3E
 Taku Satō	3EK
 Takushi Chikakane	3W
 Takushi Hariya	3W
-Izawa Takushi|Takushi Izawa	3ǲ
 Takushi Kouchi	3EĮ
 Taku Shimohata	3W
 Takushi Nakai	3W
@@ -554,7 +551,7 @@ Taku Takagi	3W
 Taku Takahashi	3Dm
 Taku Takeuchi	2E
 Taku Taniguchi	3EN
-Takuto	3mȋ
+Takuto	3mȈ
 Takuto Dōjō	3a
 Takuto Fujisawa	3EĮ
 Takuto Fukai	3E
@@ -608,7 +605,7 @@ TAKUWA	3m
 Taku Wada	3E
 Taku Watanabe	2EFadǬǭ
 Takuya	3m
-Takuya Abe	3EFcyǬǭ
+Takuya Abe	3EFcyǬ
 Takuya Akaguma	3EFǬ
 Takuya Akiyama	2EFaǬǭ
 Takuya Amida	3Ǵ
@@ -694,7 +691,7 @@ Takuya Kawata	3W
 Takuya Kida	2EFǬǯ
 Takuya Kikō	3EĮ
 Takuya Kikuchi	3a
-Takuya Kimura	2EamĮǴ
+Takuya Kimura	2EamĮ
 Takuya Kinoshita	3EĮ
 Takuya Kirimoto	3a
 Takuya Kiryū	3E
@@ -759,7 +756,7 @@ Takuya Mochizuki	3EĮ
 Takuya Morimoto	3EW
 Takuya Muguruma	2EFUǬǯ
 Takuya Muraoka	3EFǬǭ
-Takuya Murayama	3EFǬǯ
+Takuya Murayama	3EFǬ
 Takuya Muro	2EFgǬ
 Takuya Nagao	3a
 Takuya Nagaoka	3a
@@ -776,7 +773,7 @@ Takuya Nihei	3a
 Takuya Niijima	3E
 Takuya Nishimura	3am
 Takuya Nishitani	3EP
-Takuya Nogami	3EFǬǯ
+Takuya Nogami	3EFǬ
 Takuya Nozawa	2EFǬǯ
 Takuya Obata	3E
 Takuya Odaka	3EĮ
@@ -798,7 +795,7 @@ Takuya Otaki	3EPmĨ
 Takuya Sakamoto	3EĮ
 Takuya Sakurai	3a
 Takuya Sasagaki	3EFǬǮ
-Takuya Sato	1EFKadĮǬǯ
+Takuya Sato	1EFKadĮǬ
 Takuya Seguchi	3EFgǬ
 Takuya Seike	3EĪ
 Takuya Senda	3W
@@ -880,7 +877,7 @@ Takuya Yuki	3a
 Takuyō Obara	3W
 Taku Yoshioka	3EFmǬ
 Taku Youngblood	3EK
-Takuzō	3ȋ
+Takuzō	3Ȉ
 Takuzo Aida	3c
 Takuzō Kadono	3a
 Takuzō Kamiyama	3a

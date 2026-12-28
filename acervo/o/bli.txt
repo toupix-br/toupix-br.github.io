@@ -1,14 +1,14 @@
 Blic	2J
 Blick	2JSr
 Blick am Abend	3J
-Blick Blick	3Ɔ
+Blick Blick	3Ɓ
 BLICK.de	3J
 Blickling homilies	3l
 Blick nach Rechts	3J
 Bligh	3Sr
 Blight	3ĥ
-Blightbound	3gjĠƏ
-Blighted	3gjĜĠƎƏ
+Blightbound	3gjĠƊ
+Blighted	3gjĜĠƉƊ
 Blighty	3f
 Blikk	3J
 Blik op de Weg	3Sr
@@ -17,22 +17,22 @@ Blimp: The Flying Adventures	3gj
 Blimpy	3e
 Blimunda	3o
 Los girasoles ciegos|The Blind	3făď
-Blind	1SfrăĄĒĕƀ
+Blind	1SfrăĄĒĕ
 The Blind	2flo
-Blind Adventure	3fƌ
-The Blind Adventure	3fƌ
+Blind Adventure	3f
+The Blind Adventure	3f
 Blind Al	3p
 Blind Alarm	3f
-Blind Alibi	3fƌ
-Blind Alley	2flĚƌ
-Blind Alleys	3fƌ
+Blind Alibi	3f
+Blind Alley	2flĚƇ
+Blind Alleys	3f
 Blind Ambition	3Sfră
 The Blind Ants	3fď
 The Blind Assassin	2l
 Blindati	3Sr
 The Blind Banker	2f
 The Blind Barber	3lě
-A Blind Bargain	2fstƌ
+A Blind Bargain	2fstƇ
 The Blind Bargain	3o
 Mōjū|Blind Beast	3făď
 Blind Beast	3l
@@ -56,8 +56,8 @@ Blind Dating	3făĎ
 Blind Desire	3f
 Blind Detective	3fĄ
 Blinded	2Sfrāă
-Blinded by Rainbows	3źƈ
-Blinded by the Light	2fĄŽƈ
+Blinded by Rainbows	3Ÿƃ
+Blinded by the Light	2fĄŻƃ
 Blinded By The Lights	2flĄďě
 The Blinded Samson	3q
 Blindekuh	3f
@@ -69,31 +69,31 @@ Blind Fist of Bruce	3fĀĂĊċ
 Blind Flight	3fă
 The Blind Fly	3f
 The Blindflyers	3fă
-Blindfold	2fĎƌ
+Blindfold	2fĎƇ
 Blindfold: Acts of Obsession	3f
 blindfold checkers	3jk
-Blindfolded	3fƌ
+Blindfolded	3f
 Blindfolded Eyes	3fĂ
-Blindfold Me	3Ɔ
+Blindfold Me	3Ɓ
 Blind Folly	3fĊ
 Fúria Cega|Blind Fury	2fĀċđ
 Blindgangers	3fĂ
 The Blind Geometer	3Ě
 The Blind Girl	2oq
 The Blind Girl of Castel-Cuillé	3o
-The Blind Goddess	3fƌ
+The Blind Goddess	3f
 Blind Goddess	3SrĒ
 A Blind Gril and Two Foxes	3Ā
 The blind guitarist	3q
 Blind Guys	3fă
 Blind Hate	3fā
 Blind Hawk	3Ąđ
-Blind Hearts	3fƌ
+Blind Hearts	3f
 Blind Heat	3făđ
 Blind Hookey	3jk
 Blind Horizon	3făđ
 The Blind Hurdy-Gurdy Player	3q
-Blind Husbands	2fƌ
+Blind Husbands	2fƇ
 The Blinding Knife	3l
 The Blinding of Samson	3q
 The Blinding of Truth by Falsehood	3l
@@ -108,12 +108,12 @@ Blind Justice	1SfrĀāčđ
 Blind kind	3f
 Blind Lake	3lĚ
 A Parábola dos Cegos|The Blind Leading the Blind	2q
-A Blind Legend	3gjąƏƑ
-Blind Love	2flăĄƅ
+A Blind Legend	3gjąƊƌ
+Blind Love	2flăĄƀ
 Slepe lásky|Blind Loves	3fă
 Blindly in Love	3fĄ
 Blind Makker	3fĂ
-Blindman	2fĀĂĄđžƈ
+Blindman	2fĀĂĄđƃ
 The Blind Man	3Jq
 The Blind Man and the Whelp	3l
 The Blind Man at the Pool of Siloam	3q
@@ -123,9 +123,9 @@ Blind Man's Bluff	2SfqrĂ
 O Jogo da Cabra-Cega|Blindman's Buff	3ě
 Cabra-cega|Blind Man's Buff	2bfqă
 Blind-Man's Buff	3q
-Blind Man's Eyes	3fƌ
+Blind Man's Eyes	3f
 Blind Man's Holiday	3f
-Blind Man's Luck	3fƌ
+Blind Man's Luck	3f
 Blind Massage	3fĄ
 Blind Men	3Sr
 The Blind Menace	3f
@@ -135,10 +135,10 @@ Blind Musician	3fď
 The Blind Musician	3l
 Ensaio sobre a Cegueira|Blindness	2fĚ
 Blindness	2SfrāĄđ
-Blindness of Devotion	3fƌ
-The Blindness of Divorce	3fƌ
+Blindness of Devotion	3f
+The Blindness of Divorce	3fƇ
 The Blindness of Fortune	3f
-The Blindness of Love	3fƌ
+The Blindness of Love	3f
 The Blindness of Virtue	3f
 Blind Obsession	3făđ
 O Cego de Jericó|The Blind of Jericho	3q
@@ -165,7 +165,7 @@ Blindsighted	3l
 Blindsker: Saga Bubba Morthens	3ă
 The Blind Soldier	3o
 Doudege Wénkel|Blind Spot	3fĄ
-Blindspot	1fĀăĄċđƌ
+Blindspot	1fĀăĄċđ
 The Blind Spot	2fĄđĚ
 Blindspot Berlin	3Sr
 Blindspotting	2SfrĄ
@@ -187,19 +187,19 @@ Blind Voices	3lĚ
 The Blind Watchmaker	3f
 Blind Waters	3ft
 Blind Willie	3ė
-Blind Willow, Sleeping Woman	3flƍ
+Blind Willow, Sleeping Woman	3flƈ
 Blind Wives	3f
 Blind Woman	3p
 The Blind Woman of Sorrento	2fl
 Blind Woman's Curse	3fĂ
 Blind Youth	3f
-Bling	3fĄƍ
-Bling Bling	2SfrăĊƆ
+Bling	3fĄƈ
+Bling Bling	2SfrăĊƁ
 Bling Empire	3NSrĔ
 The Bling Lagosians	3fĄ
 The Bling Ring	2ĄĊ
 Blink	2efjkpā
-Blink Blink	3Ɔ
+Blink Blink	3Ɓ
 Blinker	2efā
 Blinker en de blixvaten	3fă
 Blinker en het Bagbag-juweel	3făċ
@@ -210,52 +210,52 @@ Blinkity Blank	3f
 Blink of an Eye	2fā
 A Blink of the Screen	3ęĚ
 Blink Twice	2fċđ
-Blinky	2fpčƌ
-Blinky Bill|Blinky Bill the Movie	2efpĄĊƍ
-Blinky Bill's White Christmas	3fĈƍ
+Blinky	2fpč
+Blinky Bill|Blinky Bill the Movie	2efpĄĊƈ
+Blinky Bill's White Christmas	3fĈƈ
 Blinky's Fun Club	3Sr
 BlinkyTM	3fst
 Blinq	3Sr
-Blinx 2: Masters of Time and Space	3gjƏƑ
-Blinx: The Time Sweeper	3gjƏƑ
+Blinx 2: Masters of Time and Space	3gjƊƌ
+Blinx: The Time Sweeper	3gjƊƌ
 Blippi	3Sr
 Blippi e as Profissões|Blippi's Job Show	3Sd
 Blippi Wonders	3Sd
-Blippo+	3gjƎƏ
+Blippo+	3gjƉƊ
 Blips	3Sr
 Bliskie spotkania z wesolym diablem	3fĀ
-BLISS	1PSefgjloprstĀāăĄĊďđſƏ
+BLISS	1PSefgjloprstĀāăĄĊďđŽƊ
 The Blissful Accidental Death	3Ą
 Sud sanaeha|Blissfully Yours	3fă
-Bliss Island	3gjƏ
+Bliss Island	3gjƊ
 The Bliss of Mrs. Blossom	3fĊ
-The Blister Exists	3ſ
+The Blister Exists	3Ž
 Blistering	3J
 The Blithedale Romance	3lę
 Uma Mulher do Outro Mundo|Blithe Spirit	3fĎď
 Blithe Spirit	2flĊď
 Blitz	1JMefgjuĄċđ
-Blitz 1941	3gjƏ
+Blitz 1941	3gjƊ
 Blitz3D	3P
-Blitz! Action Football	3gjƐ
+Blitz! Action Football	3gjƋ
 Blitz Attack: The Andrea Hines Story	3ă
 Blitzball	3gj
 Blitz Brigade	3gjąğ
-Blitzkreig Bop	2Ž
-Blitzkrieg	2gjkƏ
-Blitzkrieg 2	3gjƏ
-Blitzkrieg 2: Fall Of The Reich	3gjƏ
-Blitzkrieg 2: Liberation	3gjƏ
-Blitzkrieg 3	3gjƏ
+Blitzkreig Bop	2Ż
+Blitzkrieg	2gjkƊ
+Blitzkrieg 2	3gjƊ
+Blitzkrieg 2: Fall Of The Reich	3gjƊ
+Blitzkrieg 2: Liberation	3gjƊ
+Blitzkrieg 3	3gjƊ
 Blitzkrieg at the Ardennes	3gj
 Blitzkrieg May 1940	3gj
 Blitzkrieg Module System	3jk
 Blitzmädels an die Front	3fČ
 BlitzMax	3P
 Blitzø	3e
-Blitz: The League	3gjĜƎƏƐ
-Blitz: The League II	3gjĜƏƐ
-Blitzwing	3Ƥ
+Blitz: The League	3gjĜƉƊƋ
+Blitz: The League II	3gjĜƊƋ
+Blitzwing	3ƞ
 Blitz Wolf	3f
 Blizhniy Boy: The Ultimate Fighter	3făċ
 Blizkata dalechina	3Ā

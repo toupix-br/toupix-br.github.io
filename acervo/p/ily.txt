@@ -4,7 +4,7 @@ Ilya Abelev	3E
 Ilia Solomonovich Abelman|Ilya Abelman	3c
 Il'ya Abramovič Vin'ar	3a
 Ilya Abrikosov	3c
-Ilya Agapov	3EFǭ
+Ilya Agapov	3EF
 Ilya A. Gavrilov-Zimin	3cy
 Ilya Akhmetov	3E
 Ilya Aksyonov	3d
@@ -40,7 +40,7 @@ Ilya Belyayev	3W
 Ilya Ber	3f
 Ilya Berdnikov	3ě
 Ilya Berestennikov	3E
-Ilya Berezark	3Wǵ
+Ilya Berezark	3W
 Ilya Berezhnykh	3Q
 Ilya Berezin	3cě
 Ilya Berkovsky|Ilya Berkovski	3EF
@@ -99,7 +99,7 @@ Ilya Chulak	3CEF
 Ilya Chyort	3Wmķ
 Ilya Danshin	3p
 Ilya Darevsky	3cy
-Ilya Datunashvili|Ilia Datunashvili	3CEFǮ
+Ilya Datunashvili|Ilia Datunashvili	3CEF
 Ilya Davidenok	3EĬ
 Ilya Davydov	3E
 Ilya Del	1a
@@ -156,7 +156,7 @@ Ilya Fyodorovich Tyumenev	3Wmp
 Ilya Gabarayev	3m
 Ilya Gabay	3Wǵ
 Ilya Galkin	3ě
-Ilya Gaponov	3EFpǯ
+Ilya Gaponov	3EFp
 Ilya Gelfgat	3c
 Ilya Korobkov|Ilya Georgievich Korobkov	3c
 Ilya Gerdt	3EF
@@ -198,7 +198,7 @@ Ilya Gruzinov	3cy
 Ilya Gruznov	3EF
 Ilya Guchmazov	3EF
 Ilya Gudiyev	3E
-Ilya Gultyayev|Ilya Gultyaev	3EFǭ
+Ilya Gultyayev|Ilya Gultyaev	3EF
 Ilya Gulyakov	3E
 Ilya Gurevich	3EX
 Ilya Gurin	3d
@@ -210,7 +210,7 @@ Ilya Gutman	3d
 Ilyagu Urilov	3W
 Ilya G. Voznesensky	3cy
 Ilya Halpérine-Kaminsky	3W
-Ilya Halyuza	3EFǯ
+Ilya Halyuza	3EF
 Ilya Ignatov	3WĔ
 Il'ya Igorevich Lyubechanskii	3cy
 Ilya Ilf	2W
@@ -313,7 +313,7 @@ Ilya Krivykh	3EK
 Ilya Kruglov	3E
 Ilya Krupnik	3W
 Ilya Kubyshkin	3EF
-Ilya Kukharchuk	3EFǯ
+Ilya Kukharchuk	3EF
 Ilya Kukulin	3W
 Ilya Kukuy	3c
 Ilya Kuleshin	3EF
@@ -329,7 +329,7 @@ Ilya Kuzmichyov	3EF
 Ilya Kuzmin	3m
 Ilya Kuznetsov	3n
 Ilya Kvochko	3E
-Ilya Lagutenko	3Wampuķǵ
+Ilya Lagutenko	3Wampuķ
 Ilya Lantratov	3EFg
 Ilya Lapshin	3E
 Ilya Larushyn	3E
@@ -386,7 +386,7 @@ Ilya Mialeshchyk	3E
 Ilya Mikhailov	3EF
 Ilya Mikhailovich Rassolov	3Wc
 Ilya Mikhalchik	3EP
-Ilya Mikhalyov	3EFǮ
+Ilya Mikhalyov	3EF
 Ilya Mikhaylov	3EF
 Ilya Mikheyev	3E
 Ilya Mikliaev	3EX
@@ -495,7 +495,7 @@ Ilya Rumyantsev	3E
 Ilja Rutberg|Ilya Rutberg	3a
 Ilya Rutskiy|Iĺja Rucki	3EF
 Ilya Rybinski	3E
-Ilyas	3Ȍ
+Ilyas	3ȉ
 Ilyas Abbadi	3EU
 İlyas Abdürrahman	3W
 Ilyas Abil	3EFǬ
@@ -514,7 +514,7 @@ Ilya Salmanzadeh	3mĨ
 Ilya Salov	3W
 Ilyas Amirseitov	3EFǬ
 Ilya Samokhin	3C
-Ilya Samoshnikov	3EFǭ
+Ilya Samoshnikov	3EF
 Ilya Samsonov	3E
 Ilyās Anīs Khūrī	3W
 Ilyas Ansah	3EFǣ
@@ -544,7 +544,7 @@ Ilya Scheps	3mĨ
 Ilyas Cherchar	3EFǪ
 Ilya Schkolnik	3m
 Ilya Schor	3p
-Ilyas Chouaref	3EFǢǪǮ
+Ilyas Chouaref	3EFǢǪ
 İlyas Demir	3E
 Ilyas Efendiyev	3W
 Ilya Segal	3ě
@@ -579,9 +579,9 @@ Ilya Sharipov	3EK
 Ilya Shatrov	3hm
 Ilya Shatunovsky	3W
 Ilya Shcherbinin	3a
-Ilyashenko	3ȇ
+Ilyashenko	3Ȅ
 Ilya Shesterkov	3EF
-Ilyashevich	3ȇ
+Ilyashevich	3Ȅ
 Ilya Shevtsov	3E
 Ilyas Hidaoui	3EFǪ
 Ilya Shifman	3ě
@@ -608,7 +608,7 @@ Ilya Silchukov	3Om
 Ilyas Ilhar	3EFǬ
 Ilya Simanovsky	3c
 Ilyas Jaris	3W
-İlyas Kahraman	3EFǯ
+İlyas Kahraman	3EF
 Ilyas Kamalov	3Whm
 İlyas Karagöz	3W
 Ilyas Kashmiri	3a
@@ -628,7 +628,7 @@ Ilya Slepov	3E
 Ilya Slonim	3s
 Ilya Slovesnik	3am
 Ilyas Magomedsultanov	3E
-Ilyas Malayev	3Wmǵ
+Ilyas Malayev	3Wm
 Ilyas Massuh	3W
 Ilya Smirin	2EX
 Ilya Smirnov	3E
@@ -677,7 +677,7 @@ Ilya Stogov	3W
 Ilya Strashun	3Ĕ
 Ilya Strebulaev	3ě
 Ilyas Trenz	3CEFǣ
-İlyas Tüfekçi	3CEFǮ
+İlyas Tüfekçi	3CEF
 Ilya Stupel	3hm
 Il'ya Sudakov	3a
 Ilya Sukhoruchenko	3EFg
@@ -732,7 +732,6 @@ Ilya Vainshtein	3r
 Ilya Vakhaniya	3EF
 Ilya Vakhrushev	3EF
 Ilya Valeryevich Enushchenko	3cy
-Ilya Varlamov	2ǲ
 Ilya Varshavsky	3W
 Ilya Vasilevich	3EF
 Ilya Vasilevsky	3W
@@ -788,7 +787,7 @@ Ilya Zhakanov	3Wm
 Ilya Zhbanov	3EF
 Ilya Zhdanov	3E
 Ilya Zhernakov	3W
-Ilya Zhigulyov	3EFǯ
+Ilya Zhigulyov	3EF
 Ilya Zhilin	3EV
 Ilya Zhitomirskiy	3c
 Ilya Zimin	3E
@@ -805,29 +804,29 @@ Ilya Zuyev	3EF
 Ilya Zverev	3W
 Ilye Figler	3EX
 Il-yeon|Iryeon	3Wě
-Ilyés	3ȇ
+Ilyés	3Ȅ
 Ilyes Chaïbi	3EFǢ
-Ilyes Chetti	3EFǪǭ
-Ilyes Djadel	3aǳ
+Ilyes Chetti	3EFǪ
+Ilyes Djadel	3a
 Ilyes Hamache	3EFǢ
-Ilyes Housni	3EFǢǪǮ
+Ilyes Housni	3EFǢǪ
 Ilyes Kourbia	3EFǪ
 Ilyes Moutaoukkil	3a
 Ilyes Najim	3EFǢ
 Ilyes Sidhoum	3EFǪ
 Ilyes Yaiche	3EFǪ
 Ilyes Ziani	3EFǪ
-Ilyich	3Ȏ
+Ilyich	3ȋ
 Ilyich Beglaryan	3W
 Ilyich Rivas	3hm
-Ilyinsky	3ȇ
+Ilyinsky	3Ȅ
 Ily Márkus-Szoyer	3Om
 Il-Yong Choi	3E
 Ilyon Woo	3W
 Ilyos Ergashev	3Ĕ
-Ilyos Zeytulayev	3CEFǒǬǮ
+Ilyos Zeytulayev	3CEFǒǬ
 The ILYs	3m
 Ilys Cheng	3p
-Ilyukhin	3ȇ
-Ilyuschenko	3ȇ
-Iljuschin|Ilyushin	3ȇ
+Ilyukhin	3Ȅ
+Ilyuschenko	3Ȅ
+Iljuschin|Ilyushin	3Ȅ

@@ -1,5 +1,4 @@
 TAY	3mǻ
-Taya	3Ȋ
 Taya Bonicos	3e
 Tayab Raza	3E
 Tayabun Nisha	3Eī
@@ -8,7 +7,7 @@ Taya Efremoff	3AEX
 Taya Fujimori	3a
 Taya Hanson	3EK
 Taya Kyle	3W
-Tayama	3ȃ
+Tayama	3Ȁ
 Taya Marquis	3m
 Tayamika Chang'anamuno	3EN
 Tayana Dantas	3İ
@@ -26,7 +25,7 @@ Tayarisha Poe	3d
 Taya Rogers	3a
 Taya Smith	3m
 Taya Straton	3a
-Taya Valkyrie	3EǰǴ
+Taya Valkyrie	3Eǰ
 Tayavek Gallizzi	3EK
 Tayawat Nomrawee	3EF
 Tayayasu Ōno	3a
@@ -106,7 +105,7 @@ Tayfun Taner	3EF
 Tayfun Türkmen	3EF
 Tayfun Uzbay	3cy
 Tayfun Yanar	3EF
-Tayfur Bingöl	3EFǯ
+Tayfur Bingöl	3EF
 Tayfur Emre Yılmaz	3EF
 Tayfur Havutçu	2CEFǣǯ
 Tayfur Əliyev	3EU
@@ -169,7 +168,7 @@ Taylan Susam	3m
 Taylan Taylancı	3EK
 Taylan Uzunoğlu	3EF
 Tayla O'Brien	3EFjǬ
-Tayla Pereira dos Santos	3BEjǭ
+Tayla Pereira dos Santos	3BEj
 Tayla Peres	3ĳ
 Tayla Predebon	3E
 Taylar Hender	3a
@@ -178,7 +177,7 @@ Tayla Stahl	3E
 Tayla Thorn	3E
 Tayla Vlaeminck	3E
 Tayleb Willis	3Eī
-Taylen Biggs	3aǲǴ
+Taylen Biggs	3aǴ
 Taylen Green	3EĪ
 Taylen Kinney	3EK
 Tayler Adams	3E
@@ -262,7 +261,7 @@ Taylor Chorney	3E
 Taylor Christopulos	3EG
 Taylor Clark	1EF
 Taylor Clarke	1EĮ
-Taylor Cole	1EaĮǴǷ
+Taylor Cole	1EaĮǷ
 Taylor Combe	3cě
 Taylor Comeau	3EFjǬ
 Taylor Coppenrath	3EK
@@ -278,8 +277,8 @@ Taylor Cuzick	3EP
 Taylor Dakers	3E
 Taylor Davies	1E
 Taylor Davila	3EFǬ
-Taylor Davis	1EmsĮǲ
-Taylor Dayne	2aĒǷ
+Taylor Davis	1EmsĮ
+Taylor Dayne	2aĒ
 Taylor Dean	1E
 Taylor Dearden	3adǷ
 Taylor Decker	3EĪ
@@ -313,7 +312,7 @@ Taylor Firth	3E
 Taylor Flatman	3E
 Taylor Flavell	3E
 Taylor Fletcher	3E
-Taylor Kornieck|Taylor Flint	3EFjǬǯ
+Taylor Kornieck|Taylor Flint	3EFjǬ
 Taylor Foran	3EF
 Taylor Forbes	3E
 Taylor Frankie Paul	3ǲ
@@ -343,7 +342,7 @@ Taylor Gough	3EF
 Taylor Grace	1m
 Taylor Graham	1EFǬ
 Taylor Graves	3a
-Taylor Gray	1EFPSaǴǶ
+Taylor Gray	1EFPSaǶ
 Taylor Green	1EĮ
 Taylor Gregory	1EV
 Taylor Grey	3m
@@ -377,7 +376,7 @@ Taylor Hickman	3cy
 Taylor Hicks	2m
 Taylor Hickson	3a
 Taylor Hill	1EīĮ
-Taylor Hinds	3EFjǖǥǯ
+Taylor Hinds	3EFjǖǥ
 Taylor Hine	3E
 Taylor Ho Bynum	3mĀ
 Taylor Hollingsworth	3m
@@ -403,13 +402,13 @@ Taylor Jenkins Reid	3W
 Taylor Jensen	1ES
 Taylor Johns	3EK
 Taylor John Smith	1a
-Taylor Johnson	1ETȄ
+Taylor Johnson	1ETȁ
 Taylor John Williams	1m
 Taylor Jones	1EĮ
 Taylor Jordan	1EĮ
 Taylor Jungmann	3EĮ
 Taylor Kelly	1EĪ
-Taylor Kemp	3EFǬǭ
+Taylor Kemp	3EFǬ
 Taylor King	1EK
 Taylor Kinney	2aǶ
 Taylor Kitsch	2EaǴ
@@ -420,7 +419,7 @@ Taylor Kraemer	3m
 Taylor Lamb	3EĪ
 Taylor Lapilus	3EM
 Taylor Larson	3m
-Taylor Lautner	1mǴ
+Taylor Lautner	1m
 Taylor Lawrence	1E
 Taylor Leach	3EFjǬ
 Taylor Lee	1W
@@ -490,7 +489,7 @@ Taylor Moton	3EĪ
 Taylor Motter	3EĮ
 Taylor Mouser	3EĪ
 Taylor Mueller	3EFǬ
-Taylor Muhl	3mǴ
+Taylor Muhl	3m
 Taylor Negron	2apǶ
 Taylor Nelson	1EV
 Taylor N. Frierson	3cy
@@ -498,7 +497,7 @@ Taylor Ng	3ET
 Taylor Nichols	3a
 Taylor-Nicole Overton	3Eī
 Taylor Olson	3Wad
-Taylor Ortega	3aǳǷ
+Taylor Ortega	3aǷ
 Taylor Ortlepp	3EK
 Taylor Otremba	3E
 Taylor Otto	1EFjǬ
@@ -537,7 +536,7 @@ Taylor Richards	3EFǥ
 Taylor Richardson	1ad
 Taylor Ritzel	3ES
 Taylor Rivera	3a
-Taylor Roberts	1aǴǷ
+Taylor Roberts	1aǷ
 Taylor Robertson	1EĪ
 Taylor Rochestie	3EK
 Taylor Roe	3E
@@ -545,7 +544,7 @@ Taylor Rogers	1E
 Taylor Rooney	3E
 Taylor Rowan	3EĪ
 Taylor Ruck	3EN
-Taylor Russell	1adǴ
+Taylor Russell	1ad
 Taylor Russolino	3EĪ
 Taylor Saghabi	3EFǬ
 Taylor Sandbothe	3EV
@@ -563,16 +562,16 @@ Taylor Seymour	3EF
 Taylor Shafer	3EĮ
 Taylor Sheldon	3EĬ
 Taylor Shell	3EFjǬ
-Taylor Sheridan	2adǶ
+Taylor Sheridan	2ad
 Taylor Shiffrin	3E
 Taylor Shumaker	3E
 Taylor Silverholt	3EF
 Taylor Simpson	3EV
 Taylor Sloat	3EĪ
-Taylor Smith	1EFKWjĭǬǭ
+Taylor Smith	1EFKWjĭǬ
 Taylor Soule	3EK
 Taylor Spivey	3E
-Taylor Spreitler	2amǴǷ
+Taylor Spreitler	2amǷ
 Taylor Stallworth	3EĪ
 Taylor Stanley	1n
 Taylor Steele	3Ed
@@ -634,7 +633,6 @@ Taylor Williams	1EĮ
 Taylor Williamson	3ǳ
 Taylor Wilson	1c
 Taylor Wily	3EMa
-Taylor Winterstein	3ǲ
 Taylor Wong	1d
 Taylor Wood	1EFjǬ
 Taylor Woods	3E
@@ -644,11 +642,11 @@ Taylor Wray	3E
 Taylor Wright-Sanson	3EĬ
 Taylor Wurtz	3EK
 Taylor York	3mu
-Taylor Zakhar Perez	2aǴǶ
+Taylor Zakhar Perez	2aǶ
 Taylor Zaudtke	3a
 Taylor Zdrojewski	3EFj
 Taylor Ziemer	3EFjǣǬ
-Taylour Paige	2aǴ
+Taylour Paige	2a
 Taylour Stevens	3E
 Tayma' Abu Yaman	3E
 Taymara Oropesa	3E
@@ -671,14 +669,14 @@ Tayna	3m
 Tayná Barboza Ferrari	3cy
 Tayna Lawrence	2E
 Taynara Conti	3AE
-Taynara Wolf	3aǴ
+Taynara Wolf	3a
 Tayna V. Lavoie	3a
 Tayne Harvey	3E
 Taynna Cardoso	3AEU
 Tayo Adaramola	3EF
 Tayo Adenaike	3p
 Tayo Awosusi-Onutor	3Wm
-Tayo Edun	3EFǥǯ
+Tayo Edun	3EFǥ
 Tayo Fabuluje	3EĪ
 Tayo Nakahara	3m
 Tayon Fleet-Davis	3EĪ
@@ -702,14 +700,13 @@ Tayseer Arouri	3c
 Tayseer Atallah Al-Edinat	3W
 Tayseer Barakat	3Wp
 Tayseer Fahmy	3a
-Tayseer Najjar	3Wǵ
+Tayseer Najjar	3W
 Tayseer Nazmi	3W
 Tayse Farias	3ckly
 Tayshan Hayden-Smith	3EF
 Tayshaun Prince	2ǡ
-Tayshia Adams	3ǲ
-Taysin	3ȇ
-Taysir	3Ȍ
+Taysin	3Ȅ
+Taysir	3ȉ
 Taysir Idris	3a
 Taysir Nayfeh	3c
 Taysir N. Nashif	3W
@@ -718,7 +715,7 @@ Taysom Hill	3EĪ
 Tayssir Akla	3m
 Tayssir Sliti	3EN
 Tays Taylor	3m
-Tay - Tainara da Silva|Tainara de Souza da Silva	3BEjǭ
+Tay - Tainara da Silva|Tainara de Souza da Silva	3BEj
 Tay Teow Kiat	3hm
 Tayte Pears	3E
 Tayte Ryan	3EĬ
@@ -732,7 +729,7 @@ Tayva Patch	3aǷ
 Tayven Jackson	3EĪ
 Tayves Yosef Pelletier	3m
 Tayvion Robinson	3EĪ
-Tayvon Gray	3EFǬǭ
+Tayvon Gray	3EFǬ
 Tayvon Kitchen	3Eī
 Tay Walker	3m
 Taywan Taylor	3EĪ

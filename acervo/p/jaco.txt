@@ -1,8 +1,8 @@
 Jacó	3BEĳǟ
 Jaco Ahlers	3Eĭ
 Jaco Alberts	3E
-Jacob	3mȂȄȆȏ
-Jacoba	3Ȏȏ
+Jacob	3mǿȁȃȌ
+Jacoba	3ȋȌ
 Jacob Abraham|Jacob A. Abraham	1Wcs
 Jacob Aagaard	2EX
 Jacob Aaland	3W
@@ -18,7 +18,7 @@ Jacoba Bosscha	3p
 Jacob Abraham Zon	3p
 Jacoba Catharina Dorothea Hansen	3p
 Jacob A. Chan	1cy
-Jacob Achilles Mähly	3Wǵ
+Jacob Achilles Mähly	3W
 Jacob Acker	3p
 Jacob Acontius	3fǼ
 Jacob Adaktusson	3ET
@@ -145,7 +145,7 @@ Jacoba Wijnands	3EG
 Jakob Axel Gillberg|Jacob Axel Gillberg	3p
 Jacob Axel Josephson	3hm
 Jacob Axelsson Lindblom	3W
-Jacob Azafrani Beliti	3CEFǦǭ
+Jacob Azafrani Beliti	3CEFǦ
 Jacob-Baart de la Faille	3Wct
 Jacob Baart de la Faille II	3Ĕ
 Jacob Bach	3m
@@ -215,7 +215,7 @@ Jacob Berggren	3cy
 Jacob Berglund	3E
 Jacob Bergqvist	3W
 Jacob Bergsland	3E
-Jacob Bergström	3EFaǭ
+Jacob Bergström	3EFa
 Jacob Berkeley-Agyepong	3EF
 Jacob Bernaert	3p
 Jacob Bernard-Docker	3E
@@ -239,7 +239,7 @@ Jacob Bicker Raye	3W
 Jakob Bidermann|Jacob Bidermann	3Wfǵ
 Jacob b. Idi	3ǻ
 Jacob Bigeleisen	3c
-Jacob Bigelow	3WcyĔǵ
+Jacob Bigelow	3WcyĔ
 Jacob Bijster	3m
 Jacob Billing	3m
 Jacobus Biltius|Jacob Biltius	3p
@@ -267,7 +267,7 @@ Jacob Blight	3E
 Jacob Blixt Flaten	3EF
 Jacob Block	3p
 Jacob Blomqvist	3E
-Jacob Blyth	3EFǮ
+Jacob Blyth	3EF
 Jacob Bobart the Elder	3cy
 Jacob Bobart the Younger	3cy
 Jacob Bobenmoyer	3EĪ
@@ -323,7 +323,7 @@ Jacob Brigham	3EĮ
 Jacob Brito	3a
 Jacob Brodbeck	3c
 Jacob Brodovsky	3m
-Jacob Bronowski	2Wcftyěǵǽ
+Jacob Bronowski	2Wcftyěǽ
 Jacob Brown	1EFĝǮ
 Jacob Bruce	1cĝ
 Jacob Bruggink	3ps
@@ -340,7 +340,7 @@ Jacob Burak	3W
 Jacob Burck	3s
 Jacob Burckhardt	1fě
 Jacob Burney	3EĪ
-Jacob Burns	3EFǬǯ
+Jacob Burns	3EFǬ
 Jacob Burtschi	3EK
 Jacob Bush	3EĬ
 Jacob Bushue	3EFǬ
@@ -482,7 +482,7 @@ Jacob Daniel Krum	3n
 Jacob Danquah	3EFǣ
 Jacob Darwin Hamblin	3ě
 Jacob da Silva Solis-Cohen	3Ĕ
-Jacob Davenport	3EFǯ
+Jacob Davenport	3EF
 Jacob Davich	3a
 Jacob David Abramsky	3W
 Jacob David Henriques de la Fuente	3hm
@@ -495,7 +495,7 @@ Jacob de Backer	3pǼ
 Jacob de Boer	3c
 Jacob de Bondt|Jacobus Bontius	3cĔ
 Jacob Decar	3EĬ
-Jacob de Castro Sarmento	3WĔǵ
+Jacob de Castro Sarmento	3WĔ
 Jacob de Clerck	3W
 Jacob de Decker	3p
 Jacob de Formentrou	3p
@@ -568,7 +568,7 @@ Jacob Dudman	3ad
 Jacob Duehring	3EĬ
 Jacob Duffy	3E
 Jacob Dunnebier	3r
-Jacob Duran	3aǶ
+Jacob Duran	3a
 Jacob Durst	3p
 Jacob Duwall	3ĝ
 Jacob Duym	3Wěǵ
@@ -615,7 +615,7 @@ Jacob Engwall	3E
 Jacob Ennis	3p
 Jacob Ephraim Polzin	3r
 Jacob Epstein|Yakov Epshtein	2ps
-Jacober	3Ȃ
+Jacober	3ǿ
 Jacob Erftemeijer	3a
 Jacob Ericksson	3a
 Jacob Ericsson	3EFg
@@ -811,7 +811,7 @@ Jacob Gram Nielsen	3EĬ
 Jacob Grandison	3EK
 Jacob Gratton	3EF
 Jacob Graves	3r
-Jacob Greaves	3EFǥǭ
+Jacob Greaves	3EFǥ
 Jacob Green	1EcyĔĪ
 Jacob Greene	3EFǬ
 Jacob Gregersen	3EF
@@ -890,7 +890,6 @@ Jacob Hemphill	3mā
 Jacob Hendrik Geerlings	3Wp
 Jacob Hendrik Hoeufft	3Wǵ
 Jacob Hendrik Marinus Wilhelm	3r
-Jacob Hendrik Onderdewijngaart Canzius	3ǹ
 Jacob Hendrik Swijser	3p
 Jacob Hendrikus Bastiaan Spaanderman	3hm
 Jacob Hendrik van de Poll	3p
@@ -902,7 +901,6 @@ Jacob Henrik Mörk	3W
 Jacob Henrik Röngren	3p
 Jacob Henry	1E
 Jacob Henry Hall	1m
-Jacob Henry Schiff|Jacob Schiff	2ǹ
 Jacob H. Studer|Jacob Henry Studer	3cy
 Jacob Hen-Tov	3ě
 Jacob Hepp	3m
@@ -982,7 +980,7 @@ Jacob Hveding Asmundsen	3a
 Jacob Hvorup	3Eī
 Jacob Hyer	3EU
 Jacob Hyrns	3E
-Jacobi	3Ȃ
+Jacobi	3ǿ
 Jacobian Guillory	3EĪ
 Jacobi Boykins	3EK
 Jacobie Adriaanse	3E
@@ -1011,7 +1009,7 @@ Jacobine Tollefsen	3a
 Jacobine van den Hoek	3W
 Jacobine Veenhoven	3ES
 Jacobine Waaler	3W
-Jacobini	3ȁ
+Jacobini	3Ǿ
 Jacobino da Cobiato	3p
 Jacobin Yarro	3a
 Jacobin Yoma	3EU
@@ -1074,7 +1072,6 @@ Jacques Jongert|Jacob Jongert	3p
 Jacques Jonghelinck|Jacob Jonghelinck	3sǼ
 Jacob Jonia	3W
 Jacob Jørgensen	3dp
-Jacob Jørgsholm	3ǲ
 Jacob Josefson	3E
 Jacob Joseph	1CEFǬ
 Jacob-Joseph-Balthasar Martinn	3m
@@ -1211,7 +1208,7 @@ Jakob Lestschinsky|Jacob Lestschinsky	3Wě
 Jacob Leupold	3ct
 Jacobus Levecq|Jacob Levecq	3p
 Jacob Levie de Reeder	3mĨ
-Jacob Levin	3EFXǭ
+Jacob Levin	3EFX
 Jacob Levitan	3c
 Jacob Levitzki	3ct
 Jacob Levy	3Wě
@@ -1264,7 +1261,7 @@ Jacob Luitjens	3cy
 Jacob Lund	3m
 Jacob Lundell Noer	3E
 Jacob Lund Fisker	3c
-Jacob Lungi Sørensen|Jacob Sørensen	3EFǯ
+Jacob Lungi Sørensen|Jacob Sørensen	3EF
 Jacob Luning Prak	3Wě
 Jacob Lurie	3ct
 Jacob Lüroth	3ct
@@ -1276,7 +1273,7 @@ Jacob Maarten van Bemmelen	3cp
 Jacob MacDonald	3E
 Jacob MacIntyre	3EF
 Jacob Macznik	3p
-Jacob Maddox	3EFǕǥǯ
+Jacob Maddox	3EFǕǥ
 Jacob Madsen Vejle	3W
 Jacob Maentel	3p
 Jacob Magnus Hultgren	3p
@@ -1332,7 +1329,7 @@ Jacob Melanson	3E
 Jacob Melchior van Herck	3p
 Jacob von Melle|Jacob Melle	3Wě
 Jacob Melling	3EFǬ
-Jacob Mellis	3EFǕǥǯ
+Jacob Mellis	3EFǕǥ
 Jacob Melskens	3ET
 Jacob Melton	3EaĮ
 Jacob Mendelson	3ES
@@ -1351,7 +1348,7 @@ Jacob Meyer-Heine	3ps
 Jacob M. Gile	3r
 Jacob M. Held	3f
 Jacob Micallef	3EP
-Jakob Micyllus|Jacob Micyllus	3WǵǼ
+Jakob Micyllus|Jacob Micyllus	3WǼ
 Jacob Middendorp|Jakob Middendorp	3ě
 Jacob Middleton	3E
 Jacob Mikanowski	3W
@@ -1380,7 +1377,7 @@ Jacob Moleschott	2cfyĔ
 Jacob Moli	3CEF
 Jacob Monau	3Wǵ
 Jacob Monk	3EĪ
-Jacob Montes	3EFǬǯ
+Jacob Montes	3EFǬ
 Jacob Moon	3m
 Jacob Moran	3E
 Jacob Mörck	3p
@@ -1398,7 +1395,7 @@ Jacob Moverare	3E
 Jacob Mühlrad	3m
 Jacob Muir	3EFǬ
 Jacob Mulder	3E
-Jacob Mulee	3CEFǪǭ
+Jacob Mulee	3CEFǪ
 Jacob Mulenga	2EFǪǮ
 Jakob Müller|Jacob Müller	1CEFcmst
 Jacob Muller|Jacques Muller	1mpr
@@ -1407,7 +1404,7 @@ Jacob Munch Heiberg	3Ĕ
 Jacob Munk	3p
 Jacob Munz	3cy
 Jacob Murey	3EX
-Jacob Murillo	3EFǫǮǯ
+Jacob Murillo	3EFǫ
 Jacob Murphy	1EFǥ
 Jacob Murre|J.P. Murre	3ct
 Jacob Murrell	3EFǬ
@@ -1419,12 +1416,12 @@ Jacob Ndi	3EK
 Jacob Needleman	3Wf
 Jacob Neergaard	3ES
 Jacob Neestrup	3CEFǯ
-Jacob Nettey	3EFǪǭ
+Jacob Nettey	3EFǪ
 Jacob Neusner	3Wě
 Jacob Newton	3E
 Jacob Newton Cardozo	3ě
 Jacob Ngunzu	3Eī
-Jacob Ngwira	3EFǪǯ
+Jacob Ngwira	3EFǪ
 Jacob Niclas Ahlström	3hmĨ
 Jacob Nicolaas van Hall	3W
 Jacob Nicolai Møller	3f
@@ -1458,7 +1455,6 @@ Jacobo Arango	3cy
 Jacobo Barreiro	3m
 Jacobo Bergareche	3Wǵ
 Jacob Obermeyer	3c
-Jacob Obling Nygaard	3ǲ
 Jacobo Bolbochán	3EX
 Jacobo Borges	3dp
 Jacob Obrecht	2hmǼ
@@ -1518,10 +1514,10 @@ Jacobo Martín	3a
 Jacobo Martínez García	3EF
 Jacob Omondi	3EF
 Jacobo Montvelisky	3p
-Jacobo Morales	3Wadǵ
+Jacobo Morales	3Wad
 Jacobo Muchnick	3Wd
 Jacobo Muñoz Veiga	3Wf
-Jacob Ondrejka	3EFǮ
+Jacob Ondrejka	3EF
 Jacob Onsrud	3E
 Jacobo Odriozola	3EK
 Jacobo Ortega	3EFǦ
@@ -1545,7 +1541,7 @@ Jacobo Rivero	3W
 Jacob Ørn	3hmp
 Jacobo Rodríguez Pereira	3c
 Jacobo Romero	3r
-Jacob Ortmark	3EFǯ
+Jacob Ortmark	3EF
 Jacobo Rubalcaba	3hm
 Jacobo Ruíz del Castillo	3cy
 Jacob Ory	3c
@@ -1572,11 +1568,11 @@ Jacobo Vilariño Sobrado	3EFǦ
 Jacob Owen	1r
 Jacob Owens	3EĪ
 Jacobo Winograd	3a
-Jacobowitz	3Ȃ
+Jacobowitz	3ǿ
 Jacob O. Wobbrock	3c
-Jacobowski	3Ȃ
+Jacobowski	3ǿ
 Jacob Oxholm Schive	3p
-Jacobo Ynclán	3EFǛǦǯ
+Jacobo Ynclán	3EFǛǦ
 Jacobo Zabludovsky	3W
 Jacob Paap	3r
 Jacob Paix	3m
@@ -1758,7 +1754,7 @@ Jacob Ruby	3E
 Jacob Ruchti	3r
 Jacob Rupertus	3c
 Jacob Russ|Jakob Russ	3s
-Jacobs	3ȄȊ
+Jacobs	3ȁ
 Jacob Saar	3Wc
 Jacob Sabua	3EF
 Jacob Sachin	3E
@@ -1837,7 +1833,7 @@ Jacob Seidel	3f
 Jacob Seiff	3m
 Jacob Selmes	3E
 Jacob Semiatin	3p
-Jacobsen	3Ȃ
+Jacobsen	3ǿ
 Jacob Senleches	3mǼ
 Jacob Seth Fransson	3a
 Jacob Shaffelburg	2EFǬǮ
@@ -1879,13 +1875,13 @@ Jacob Snider	3c
 Jacob Snowman	3W
 Jacob Snyder	3r
 Jacob Söderqvist	3E
-Jacobsohn	3Ȃ
+Jacobsohn	3ǿ
 Jacob Soll	3ě
 Jacob Solomon Olschwang	3W
-Jacobson	3ȂȄȉ
+Jacobson	3ǿȁȆ
 Jacob Sonderling	3W
 Jacob Sönnerberg	3cy
-Jacob Sørensen	3EFīǯ
+Jacob Sørensen	3EFī
 Jacob Soto Araya	3ES
 Jacob Soulliere	3Om
 Sawyer Fulton|Jacob Southwick	3Eǰ
@@ -1902,7 +1898,7 @@ Jacob Spoonley	3EFgǬ
 Jacob Spornberg	3p
 Jacob Sprague	3E
 Jacob Sproul	3mu
-Jacobsson	3Ȃȉ
+Jacobsson	3ǿȆ
 Jacob Staël von Holstein	3rĝ
 Jacob Stallings	3EĮ
 Jacob Stamperius	3WĴ
@@ -1939,7 +1935,7 @@ Jacob Sutor	3E
 Jacob Svinggaard	3EF
 Jacob Swant	3s
 Jacob Sykes	3EĪ
-Jacobszoon	3ȉ
+Jacobszoon	3Ȇ
 Jacob Taanman	3p
 Jacob Taljaard	3E
 Jacob Talmon	2Wě
@@ -2008,7 +2004,7 @@ Jacob Une Larsson	3EFǭ
 Jacob Ungerer	3s
 Jaco Burger	3E
 J. A. Coburn	3am
-Jacobus	3mȂȉȏ
+Jacobus	3mǿȆȌ
 Jacobus Adrianus Maigret	3p
 Jacobus Albertus Bruwer	3c
 Jacobus Albertus Coldeweij	3m
@@ -2038,7 +2034,7 @@ Jacobus Cornelis Gaal|Jacobus Cornelius Gaal	3p
 Jacobus Cornelis van Apeldoorn	3m
 Jacobus Cornelis van Slee	3Wě
 Jacobus Cornelis Wyand Cossaar	3p
-Jacobus Craandijk|J. Craendijk	3Wǵ
+Jacobus Craandijk|J. Craendijk	3W
 Jacobus Daniël du Toit	3Wǵ
 Jacobus de Baen	3p
 Jacobus de Cessolis	3EXf
@@ -2104,7 +2100,7 @@ Jacobus Johannes Westendorp Boerma	3ě
 Jacobus Jonker	3Eī
 Jakob Josef Eeckhout|Jacobus Josephus Eeckhout	3ps
 Jacobus Josephus Putman	3W
-Jacobus Kantelaar	3Wǵ
+Jacobus Kantelaar	3W
 Jacobus Kaper	3cy
 Jacobus Kapteyn	2cǽ
 Jacobus Kloppenburg	3p
@@ -2455,7 +2451,7 @@ Jacob Wulff	3r
 Jacob Wysocki	3aǳ
 Jacob Xaver Vermoelen|Jacob Xavier Vermoelen	3p
 Jacob Xavery	3p
-Jacoby	3Ȃ
+Jacoby	3ǿ
 Jacob Yacouba	3p
 Jacob Yarabatioula Yarassoula	3ě
 Jacoby Brissett	3EĪ
@@ -2490,7 +2486,6 @@ Jacob Zwinger	3Ĕ
 Jaco Chen	3a
 Jaco Coetzee	3E
 Jaco de Bakker	3c
-Jaco de Bruyn	3Ǵ
 Jacó de Tsurtavi|Iakob Tsurtaveli	2W
 Jacodine van de Velde	3W
 Jaco du Plessis	3m
@@ -2521,7 +2516,7 @@ Jácome de Sousa Ribeiro	3m
 Jacomeno Barrett	3EFg
 Jacometto Veneziano	3pǼ
 Jacomijne Costers	3W
-Jacomina	3ȏ
+Jacomina	3Ȍ
 Jacomina Hondius	3p
 Jacomina Lodder	3cly
 Jacomina van den Berg	3EG
@@ -2531,17 +2526,17 @@ Jaco Nepgen	3E
 Jacone Puligo	3p
 JaConfetti	3m
 J. A. Cools	3W
-Jacopa	3ȍ
+Jacopa	3Ȋ
 Jaco Pastorius	2Ē
 Jacopino Consetti	3p
 Jacopino da Reggio	3p
 Jacopino da Tradate	3sǼ
 Jacopino del Conte	3pǼ
 Jacopino Scipioni	3ps
-Jacopo	3ȍ
+Jacopo	3Ȋ
 Jacopo Alesiani	3E
 Jacopo Alessandro Calvi	3p
-Jacopo Alighieri	3Wǵ
+Jacopo Alighieri	3W
 Giacomo Antonio Mannini|Jacopo Antonio Mannini	3p
 Jacopo Antonio Sanvitale	3W
 Jacopo Appiani	3s
@@ -2549,7 +2544,7 @@ Jacopo Avanzi|Jacopo d'Avanzi	3pǼ
 Jacopo Avanzo	3p
 Jacopo Baccarini	3p
 Jacopo Bacci	3EFǤ
-Jacopo Balanzoni	3EKǲ
+Jacopo Balanzoni	3EK
 Jacopo Balestri|Iacopo Balestri	3EFǤ
 Giacomo Bambini|Jacopo Bambini	3p
 Jacopo Barbello	3p
@@ -2622,7 +2617,7 @@ Jacopo della Lana	3W
 Jacopo della Pila	3s
 Jacopo della Quercia	2Ǽ
 Jacopo Desogus	3EFǤ
-Jacopo Dezi	3EFǝǤǯ
+Jacopo Dezi	3EFǝǤ
 Jacopo di Cione	3prsǼ
 Jacopo di Domenico Foschi	3p
 Jacopo di Giovanni di Francesco	3p
@@ -2634,15 +2629,15 @@ Jacopo di Paolo Marieschi|Jacopo Marieschi	3p
 Jacopo di Piero Guidi	3rs
 Jacopo Di Ronco	3E
 Jacopo Dondi dall'Orologio	3cftĔǼ
-Jacopo Durandi	3Wěǵ
+Jacopo Durandi	3Wě
 Jacopo Èt	3Wm
 Jacopo Fabris	3p
 Jacopo Facchin	3E
 Jacopo Fantini	3EV
 Jacopo Fanucchi	3EFǤ
-Jacopo Fazzini	3EFǤǯ
+Jacopo Fazzini	3EFǤ
 Jacopo Ferrari	3EV
-Jacopo Ferretti	3Wǵ
+Jacopo Ferretti	3W
 Jacopo Ferri	3EFǝǤ
 Iacopo Filiasi|Jacopo Filiasi	3cě
 Jacopo Filippo d' Argenta	3p
@@ -2703,7 +2698,7 @@ Jacopo Musso	3EN
 Giacomo Nani|Jacopo Nani	3p
 Jacopo Napoli	3m
 Jacopo Nardi	3Wě
-Jacopone da Todi	2Wmǵ
+Jacopone da Todi	2Wm
 Jacoponi	3EFǤ
 Jacopo Olmo Antinori	3a
 Jacopo Palma|Palma Vecchio	2Ǽ
@@ -2746,14 +2741,14 @@ Jacopo Scaccabarozzi	3EFǤ
 Jacopo Schettini Gherardini	3ě
 Jacopo Sciamanna	3EFǝǤ
 Jacopo Seghetti	3EFǤ
-Jacopo Segre	3EFǤǯ
+Jacopo Segre	3EFǤ
 Jacopo Siculo	3p
 Jacopo Sigoni	3Ĕ
 Jacopo Silva	3EFǤ
 Jacopo Simonetta	3cy
 Jacopo Sipari di Pescasseroli	3hm
 Jacopo Sol	3m
-Jacopo Soldani	3Wǵ
+Jacopo Soldani	3W
 Jacopo Spinolotto	3p
 Jacopo Stellini	3Wfǵ
 Jacopo Strada	3WcprǼ
@@ -2777,7 +2772,7 @@ Jacopo Vendrami	3EĬ
 Jacopo Venturiero	3a
 Jacopo Vignali	3p
 Jacopo Vigneri	3p
-Jacopo Vincenzo Foscarini	3Wǵ
+Jacopo Vincenzo Foscarini	3W
 Jacopo Vogogna	3EK
 Jacopo Zabarella	3ftǼ
 Jacopo Zabolino	3pǼ
@@ -2788,7 +2783,6 @@ Jacopo Zucchi	3pǼ
 Jacopo Zuliani	3E
 Jaco Pretorius	3E
 Jaco Reinach	3E
-Jacorey	3Ȋ
 Ja'Corey Brooks	3EĪ
 JaCorey Shepherd	3EĪ
 JaCorey Williams	3EK

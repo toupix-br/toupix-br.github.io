@@ -21,7 +21,7 @@ Phaedra Patrick	3W
 Phaedrig O'Brien|Phaedrig O'Brien, 17th Baron Inchiquin	3c
 Phaedros Barlas	3W
 Phaedrus	2fǻ
-Fedro|Phaedrus	1Wǵǻ
+Fedro|Phaedrus	1Wǻ
 Phaedrus of Pharsalus	3E
 Fedro, o Epicurista|Phaedrus the Epicurean	3fǻ
 Phaeleh	3Dm
@@ -98,7 +98,7 @@ Phạm Duy Tốn	3W
 Phạm Gia Hưng	3EFǬ
 Pham Hai Nam	3EFǬ
 Phạm Hải Yến	3EFjǬ
-Phạm Hàm Vũ	3Wǵ
+Phạm Hàm Vũ	3W
 Phạm Hầu	3Wp
 Phạm Hoài Nam	3ĝ
 Pham-Hoàng Hô	3cy
@@ -108,7 +108,7 @@ Phạm Hồng Minh	3a
 Phạm Hồng Nam	3E
 Pham Hong Phong	3p
 Pham Hong Son	3Ĕ
-Pham Hong Thai	3Wcyǵ
+Pham Hong Thai	3Wcy
 Pham Hong Thuy Van	3mǴ
 Pham Hung Dung	3EFǬ
 Phạm Hương	3Ǵ
@@ -116,13 +116,13 @@ Phạm Hữu Quang	3W
 Pham Huu Tiep	3ct
 Phạm Huyên	3d
 Phạm Huỳnh Hữu Tài	3a
-Phạm Huỳnh Tam Lang	3CEFǬǯ
+Phạm Huỳnh Tam Lang	3CEFǬ
 Phạm Huy Thông	3Wcě
 Phamie Gow	3mĨ
 P. Hamilton Myers	3W
 Phạm Đình Duy	3EFǬ
 Phạm Đình Hải	3EFgǬ
-Phạm Đình Hổ	3Wǵ
+Phạm Đình Hổ	3W
 Phạm Đình Khánh Đoan	3Eī
 Phạm Đình Thái Ngân	3m
 Phạm Đình Thi	3E
@@ -147,7 +147,7 @@ Phạm Ngọc Châm	3E
 Phạm Ngọc Khôi	3hm
 Pham Ngoc Lan	3ĝ
 Phạm Ngọc Tuấn	3p
-Pham Ngu Lao	3Wǵ
+Pham Ngu Lao	3W
 Phạm Nguyên Cẩn	3p
 Phạm Nguyễn Du	3ě
 Pham Nguyen Sa	3EFǬ
@@ -171,9 +171,9 @@ Pham Quynh	3W
 Phạm Quỳnh Anh	3EFajmǬ
 Phạm Quỳnh Giang	3Eī
 Pham Quynh Mai	3cy
-Phạm Quý Thích	3Wǵ
+Phạm Quý Thích	3W
 Phạm Sỹ Thu	3E
-Phạm Tất Đắc	3Wǵ
+Phạm Tất Đắc	3W
 Phạm Thái Hòa	3W
 Phạm Thận Duật	3ě
 Phạm Thanh Bảo	3EN
@@ -233,7 +233,7 @@ Pham Van Ky	3W
 Pham Van Lam	3Eī
 Phạm Văn Luân	3EFǬ
 Phạm Văn Phong	3EFǬ
-Pham Van Quyen	3EFǬǮ
+Pham Van Quyen	3EFǬ
 Phạm Văn Rạng	3EFg
 Phạm Văn Sau	3EĬ
 Phạm Văn Sơn	3ě
@@ -250,24 +250,24 @@ Phan Åge Haugård	3EĬ
 Phana Khlaeoplotthuk	3ĝ
 Phan An	3W
 Phan Đăng Di	3d
-Phan Anh	3aǴ
+Phan Anh	3a
 Phanapton	3ǲ
 Phanas of Messenia	3E
 Phanas of Pellene	3E
 Phanatik	3Rm
 Phan Bá Quyền	3EFǬ
-Phan Bich Thien	3Wǵ
-Phan Boi Chau	2Wěǵ
-Phan Châu Trinh	3Wǵ
+Phan Bich Thien	3W
+Phan Boi Chau	2Wě
+Phan Châu Trinh	3W
 Phandaj Khuhakaew	3E
 Phan Dinh Dieu	3ct
-Phan Đình Phùng|Phan Dinh Phung	3Wǵ
+Phan Đình Phùng|Phan Dinh Phung	3W
 Phan Du Học	3EFǬ
 Phan Duy Lam	3EFǬ
 Phanee de Pool	3m
 Fanes de Halicarnasso|Phanes	3ǻ
 Phanēs Moulios	3W
-Phaneuf	3Ȇ
+Phaneuf	3ȃ
 Phang Poh Meng	3E
 Phan Hiền Khánh	3a
 Phan Hữu Dong	3EN
@@ -277,7 +277,7 @@ Phan Huy Khảng	3E
 Phan Huy Lê	3ě
 Phan Huỳnh Điểu	3m
 Phan-huy-Ôn	3Wě
-Phan Huy Vịnh	3Wǵ
+Phan Huy Vịnh	3W
 Phanias	3W
 Phanibhushan Chattopadhyay	3W
 Phanibhushan Kavyalankar	3W
@@ -304,7 +304,7 @@ Phan Kế An	3p
 Phan Kế Bính	3W
 Phan Khac Khoan	3Eī
 Phankham Viphavanh	2Ǻ
-Phan Khôi	3Wǵ
+Phan Khôi	3W
 Phan Lê Isaac	3EFǪ
 Phan Lưu Thế Sơn	3EF
 Phan Mạnh Danh	3W
@@ -339,8 +339,8 @@ Phantasmagoria	3m
 PhantasticM	3m
 Phanthakan Artsombun	3EF
 Phanthamit Praphanth	3EF
-Phan Thanh Binh	3CEFīǬǮ
-Phan Thanh Gian	2Wfěǵ
+Phan Thanh Binh	3CEFīǬ
+Phan Thanh Gian	2Wfě
 Phan Thanh Giang	3EFǬ
 Phan Thanh Hai	3W
 Phan Thanh Hậu	3EFǬ
@@ -359,7 +359,7 @@ Phan Thị Mơ	3aǴ
 Phan Thi Vang-Anh	3Wǵ
 Phanthog	3E
 phan thogs	3m
-Phan Thúc Trực	3Wěǵ
+Phan Thúc Trực	3Wě
 Phantira Pipityakorn	3a
 Phantogram	3m
 Phantom	2mđ
@@ -405,7 +405,7 @@ Phan Văn Hiếu	3EFǬ
 Phan Văn Khải	2Ǻ
 Phan Văn Long	3EFǬ
 Fábio dos Santos|Phan Văn Santos	1BEgǈǬ
-Phan Van Tai Em	3EFǬǯ
+Phan Van Tai Em	3EFǬ
 Phan Văn Đức	3EFǬ
 Phan Vũ	3Wd
 Phan Wait Hong	3m
@@ -438,14 +438,14 @@ Farasmanes II, o Valente|Pharasmanes II of Iberia	2ǻ
 Farasmanes I|Pharasmanes I of Iberia	2ǻ
 Pharasman Ier d'Armaz	3ǻ
 Pharax	3ǻ
-The Pharcyde	2mȀ
+The Pharcyde	2m
 Phareelle Onoyan	3a
 Pharelle Akouan	3EU
 Pharell Hensel	3EFǣ
 Pharell Nash	3EFǜǩ
 Farnarses de Axetixata|Pharen I of Armenia	3ǻ
 Phares Oluoch Kanindo	3m
-Pharez	3Ȅ
+Pharez	3ȁ
 Pharez Whitted	3mĀ
 Pharfar	3amāħ
 Pharita	3m
@@ -464,7 +464,7 @@ Pharnacius	3ǻ
 Farnavaz I|Pharnavaz I of Iberia	1ǻ
 Pharnuches of Lycia	3ǻ
 Pharoahe Monch	3RmĒ
-Pharoah Sanders	2mĀĒǾ
+Pharoah Sanders	2mĀĒ
 Pharoh	3m
 Pharoh Cooper	3EĪ
 Pharos-Maler	3p
@@ -497,7 +497,7 @@ Phatcharanamon Nonthapha	3am
 Phatcharaphong Prathumma	3EF
 Phatcharasī Benčhamāt	3a
 Phatchatorn Thanawat	3a
-Phatchaya Phiansamoe	3aǴ
+Phatchaya Phiansamoe	3a
 Phat Crispy	3m
 Phatdarinh Prinyarak	3a
 Pha Terrell	3mĀ
@@ -521,7 +521,7 @@ Phattarapong Phengchaem	3EF
 Phattaratida Kaneshige	3E
 Phattaravadee Laosa	3a
 Phattaravee Prommanut	3cy
-Phatte Bahadur Singh	3Wǵ
+Phatte Bahadur Singh	3W
 Phatteman Rajbhandari	3m
 Phatthana Syvilay	3EF
 Phatthaphon Mingphonphichit	3d

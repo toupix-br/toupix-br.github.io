@@ -1,5 +1,5 @@
 Elin	3a
-Elina	2ȏ
+Elina	2Ȍ
 Elina Aarnisalo	3EK
 Elina Mahodivna Abakarov|Elina Abakarova	3pr
 Elina Abkarova	3a
@@ -165,7 +165,7 @@ Elina Saksa	3Eĭ
 Elina Sallinen	3W
 Elina Salo	2am
 Elina Salomäki	3EV
-Elina Samantray	3aǴ
+Elina Samantray	3a
 Elina Samoylova	3EFj
 Elina Shammi	3aǴ
 Elina Sheremey	3E
@@ -222,17 +222,17 @@ Elin Bergeås Kuutmann	3cl
 Elin Bergkvist	3EFj
 Elin Berglund	3E
 Elin Bergman	3m
-Elínbergur	3ȏ
-Elínbet	3ȏ
+Elínbergur	3Ȍ
+Elínbet	3Ȍ
 Elin Biermann Austad	3EFj
-Elínbjörg	3ȏ
+Elínbjörg	3Ȍ
 Elin Bjørg Højgaard	3W
-Elínbjört	3ȏ
+Elínbjört	3Ȍ
 Elin Blikra	3E
 Elin Blom	3mķ
 Elin Boardy	3W
 Elin Bonde	3W
-Elin Borg	3EFjmȏ
+Elin Borg	3EFjmȌ
 Elínborg Halldórsdóttir	3mp
 Elínborg Lárusdóttir	3W
 Elin Borglund	3Eī
@@ -258,7 +258,7 @@ El Indio	3E
 El indio Rómolo	3W
 Elindo Avastia	3am
 Elin Dølør	3Eī
-Eline	3ȏ
+Eline	3Ȍ
 Eline Arbo	3Wa
 Elín Ebba Gunnarsdóttir	3W
 Eline Bech	3a
@@ -321,7 +321,7 @@ Eline Torneus	3EFj
 Eli Netser	3WĴ
 Eline Van Casteren	3E
 Eline Vandersteen	3EG
-Eline van der Velden	3adǳ
+Eline van der Velden	3ad
 Eline van Gils	3a
 Eline Van Rooijen	3EĬ
 Eli N. Evans	3W
@@ -346,7 +346,7 @@ Elin Grimstad	3Wm
 Elin Grindemyr	3Ǵ
 Elin Grytting	3m
 Elin Gunnarsdotter Sandvik	3a
-Elíngunnur	3ȏ
+Elíngunnur	3Ȍ
 Elin Gustafsson	3p
 Elin Gustavsson	3EK
 Elin Haf	3W
@@ -356,11 +356,11 @@ Elin Hallagård	3E
 Elin Hallberg	3E
 Elin Halling	3p
 Elin Hansson	2EFWjĴ
-Elin Härkönen	3Eǲ
+Elin Härkönen	3E
 Elin Harlow	3E
 Elin Hartelius	3Eī
 Elin Haugland	3EN
-Elínheiður	3ȏ
+Elínheiður	3Ȍ
 Elin Henriksson	3E
 Elin Herrgård	3W
 Elin Hesjevik	3W
@@ -371,7 +371,7 @@ Elin Holmberg	3W
 Elin Holmlöv	3E
 Elin Hugoson	3a
 Elin Husebø	3W
-Elini Dimoutsos	3EFǯ
+Elini Dimoutsos	3EF
 Eli Nielsen	3EF
 Elin Isane	3Eī
 Eli Nissen	3a
@@ -417,12 +417,12 @@ Elin Marvik	3Eī
 Elin Mattsson	3E
 Elin Meek	3WĴ
 Elin Meijnen	3W
-Elín Metta Jensen	3EFjǮ
+Elín Metta Jensen	3EFj
 Elin Mohlin	3E
 Elin Molin	3p
 Elin Moraiti	3Eī
 Elin Mortensen	3W
-Elínmundur	3ȏ
+Elínmundur	3Ȍ
 Elin Munsterhjelm	3W
 Elin Myhrvold	3Eī
 Elin Näslund	3E
@@ -437,8 +437,8 @@ Elinoar Moav	3m
 Elin Odentia	3p
 Elin Ohlsson	3Eĭ
 Elin Olofsson	3W
-Elinór	3ȏ
-Elinóra	3ȏ
+Elinór	3Ȍ
+Elinóra	3Ȍ
 Elín Þóra Elíasdóttir	3E
 Elinor Aharon	3am
 Elinor Armer	3m
@@ -453,7 +453,7 @@ Elinor Crawley	3a
 Elinor Mary Darwin|Elinor Darwin	3p
 Elinor DeWire	3W
 Elinor Donahue	2aǷ
-Elinore	3Ȋȏ
+Elinore	3Ȍ
 Elinore Cowan Stone	3W
 Elinore Denniston	3W
 Elinor Eidt	3a
@@ -511,7 +511,7 @@ Elinor Ross	3Om
 Elinor Silfversparre	3a
 Elinor Sisulu	3WĴ
 Elinor Snowsill	3E
-Elinor Svensson	3mǳ
+Elinor Svensson	3m
 Elinor Sweetman	3W
 Elinor Tereg	3cly
 Elín Ortiz	3a
@@ -538,7 +538,7 @@ Elin Randli	3Eī
 Elin Reimer	3a
 Elin Rise	3W
 Elin Rombo	3Om
-Elínrós	3ȏ
+Elínrós	3Ȍ
 Elín Rósa Magnúsdóttir	3E
 Elin Rosseland	3mĀ
 Elin Rubensson	2EFjǯ
@@ -568,7 +568,7 @@ Elin Tober	3s
 El Intocable	3Eaǰ
 Elinton Sanchotene Andrade|Elinton Andrade	3gğǈǍǧ
 Elin Toona	3W
-Elin Topuzakov	3CEFǭ
+Elin Topuzakov	3CEF
 Elin Tveiten	3E
 Elin Väkevä	3EN
 Elin van Pelt	3E

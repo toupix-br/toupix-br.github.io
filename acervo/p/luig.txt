@@ -1,12 +1,12 @@
-Luiga	3ȇ
+Luiga	3Ȅ
 Luiga Gerbini|Luigia Gerbini	3OmĨ
-Luigas	3ȇ
-Luigend	3ȇ
+Luigas	3Ȅ
+Luigend	3Ȅ
 Luigi Giafferi|Luiggi Giafferi	3ĝ
 Luiggi Muchotrigo	3EFǫ
 Luiggy Llanos	3Eī
 Luigi 21 Plus	3mĒ
-Luigia	3ȍ
+Luigia	3Ȋ
 Luigia Abbadia	3Om
 Luigia Anti	3Om
 Luigi Abatangelo	3Wcě
@@ -160,7 +160,7 @@ Luigi Barbano	3EFǤ
 Luigi Barbaro	3Ĕ
 Luigi Barbasetti	3E
 Luigi Barberis	3EFĝǒǤ
-Luigi Barbesino	3CEFǤǯ
+Luigi Barbesino	3CEFǤ
 Luigi Barbieri	3EFgǑ
 Luigi Bardi	3p
 Luigi Baricelli	3ıĲ
@@ -232,7 +232,7 @@ Luigi Bielli	3EĬ
 Luigi Bienaimé	3s
 Luigi Biffi	3p
 Luigi Biggeri	3ě
-Luigi Bigi Pittorio	3Wǵ
+Luigi Bigi Pittorio	3W
 Luigi Bignami	3Wc
 Luigi Binda	3EFgǑǗǤ
 Luigi Biondi	3Wc
@@ -263,7 +263,7 @@ Luigi Bonelli	3W
 Luigi Boni	3p
 Luigi Boniforti	3W
 Luigi Bonino	3an
-Luigi Bonizzoni	3CEFǑǤǯ
+Luigi Bonizzoni	3CEFǑǤ
 Luigi Bonos	3a
 Luigi Borfico	3EFǤ
 Luigi Borghetti	3EĬ
@@ -302,7 +302,7 @@ Luigi Brotto	3EFgǤ
 Luigi Brugnatelli	3c
 Luigi Brugola	3EFǝǤ
 Luigi Bruins	3EFǩǯ
-Luigi Brunella	3CEFǒǝǤǭ
+Luigi Brunella	3CEFǒǝǤ
 Luigi Brunello	3p
 Luigi Brunetti	3EFǤ
 Luigi Bruschelli	3E
@@ -311,7 +311,7 @@ Luigi Bruzzano	3W
 Luigi Bugiardini	3EFǤ
 Luigi Buglioni	3EFǤ
 Luigi Buonavoglia	3W
-Luigi Burlando	3CEFǤǭ
+Luigi Burlando	3CEFǤ
 Luigi Busà	3E
 Luigi Busatti	3p
 Luigi Buscalioni	3cy
@@ -326,7 +326,7 @@ Luigi Caccia Dominioni	3r
 Luigi Cadorna	2ĝǽ
 Luigi Caffarelli	3CEFǝǤ
 Luigi Cagnazzo	3EK
-Luigi Cagni	3CEFǤǭ
+Luigi Cagni	3CEFǤ
 Luigi Cagnola	3r
 Luigi Cagnolaro	3cy
 Luigi Calamai	3s
@@ -413,7 +413,7 @@ Luigi Casola	3EĬ
 Luigi Cassani	3p
 Luigi Cassano	3EFǝǤ
 Luigi Cassar	3c
-Luigi Castagnola	3EFǤǯ
+Luigi Castagnola	3EFǤ
 Luigi Castaldo	3EFǤ
 Luigi Castelbarco	3EP
 Luigi Castellacci	3mu
@@ -455,7 +455,7 @@ Luigi Cherubini	2EFhmǤ
 Luigi Chiaffarelli	3Ĩ
 Luigi Chialiva	3p
 Luigi Chiarelli	3W
-Luigi Chiarini	3Wdǵ
+Luigi Chiarini	3Wd
 Luigi Chierchia	3ct
 Luigi Chierici	3W
 Luigi Chiesa	3a
@@ -548,7 +548,7 @@ Luigi Dal Pane	3W
 Luigi D'Amato	3Ĕ
 Luigi Dami	3W
 Luigi D'Amore	3c
-Luigi Danova	3CEFǒǤǭ
+Luigi Danova	3CEFǒǤ
 Luigi da Porto	3W
 Luigi Dario Felician	3W
 Luigi da Rios	3p
@@ -613,7 +613,7 @@ Luigi Dias	3E
 Luigi di Bella	3EFcyĔǤ
 Luigi Diberti	3a
 Luigi Di Biagio	2CEFǗǝǯ
-Luigi Di Capua	3aǳ
+Luigi Di Capua	3a
 Luigi Di Costanzo	3E
 Luigi Di Fabrizio	3s
 Luigi Di Fiore	3ad
@@ -630,7 +630,7 @@ Luigi Di Ruscio	3W
 Luigi di San Giusto	3W
 Luigi d'Isengard	3W
 Luigi Dodi	3EFrǤ
-Luigi Domeniconi	3aǳ
+Luigi Domeniconi	3a
 Luigi Dommarco	3W
 Luigi Donati	3c
 Luigi Donato	3p
@@ -698,11 +698,11 @@ Luigi Ferrara	3EP
 Luigi Ferrarese	3Ĕ
 Luigi Ferrari	2EFgpsǤ
 Luigi Ferrario	3rě
-Luigi Ferraris	3EFǯ
+Luigi Ferraris	3EF
 Luigi Ferrari Trecate	3hm
 Luigi Ferraro	3Ea
 Luigi Ferrazzi	3p
-Luigi Ferrero	3CEFgǒǗǤǮ
+Luigi Ferrero	3CEFgǒǗǤ
 Luigi Ferretti	3Wǵ
 Luigi Ferri	3f
 Luigi Ferro	3EFǤ
@@ -817,7 +817,7 @@ Luigi Gillarduzzi	3p
 Luigi Gioacchino Nebbia	3EFǤ
 Luigi Gioli	3p
 Luigi Giordani	3p
-Luigi Giorgi	3EFsǤǯ
+Luigi Giorgi	3EFsǤ
 Luigi Giorgio	1EP
 Luigi Giorgio Baldero	3p
 Luigi Giovanni Barbieri|Gino Barbieri	3p
@@ -859,7 +859,7 @@ Luigi Greppi	3EFǤ
 Luigi Griffanti	3EFgǗǤ
 Luigi Grossi	3Es
 Luigi Grosso	3d
-Luigi Grosu	3amǴ
+Luigi Grosu	3am
 Luigi Groto	3WamǵǼ
 Luigi Guacci	3s
 Luigi Gualco	3EFǤ
@@ -881,7 +881,7 @@ Luigi Gussalli	3c
 Luigi Hartman	3p
 Luigi Hernandez	1EF
 Luigi Hugues	3m
-Luigi Illica	2Wǵ
+Luigi Illica	2W
 Luigi Imparato	3EFgǑǤ
 Luigi Incisa Beccaria di Santo Stefano	3ĝ
 Luigi Incoronato	3W
@@ -1009,7 +1009,7 @@ Luigi Mantovani	3p
 Luigi Manueli	3EFǤ
 Luigi Manuelli	3cy
 Luigi Manzini	3Wp
-Luigi Manzoni	3Wmuǵ
+Luigi Manzoni	3Wmu
 Luigi Manzotti	3Wa
 Luigi Mapelli	3hm
 Luigi Marangoni	3rĔ
@@ -1053,7 +1053,7 @@ Luigi Martignon	3Wp
 Luigi Martinale	3mĀĨ
 Luigi Martinati	3p
 Luigi Martinelli	3EFǤ
-Luigi Martini	3EFǝǤǭ
+Luigi Martini	3EFǝǤ
 Luigi Marulla	3CEFǤ
 Luigi Mascalaito	3CEFǗǤ
 Luigi Mascherpa	3EFǤ
@@ -1073,7 +1073,7 @@ Luigi Maurizio Tedeschi	3m
 Luigi Mayer	3p
 Luigi Mazzone	3EW
 Luigi Mazzuchelli	3ĝ
-Luigi Medici	3Wǵ
+Luigi Medici	3W
 Luigi Medollo	3p
 Luigi Melandri	3p
 Luigi Melchiorre	3s
@@ -1123,7 +1123,7 @@ Luigi Molina	3EFǤ
 Luigi Molinis	3pr
 Luigi Molino	3EFhmǤ
 Luigi Moltrasio	3EFǝǤ
-Luigi Monardo Faccini	3Wdǵ
+Luigi Monardo Faccini	3Wd
 Luigi Mondelli	3AE
 Luigi Moneta	3a
 Luigi Monfardini	3p
@@ -1156,7 +1156,7 @@ Luigi Musina	3EU
 Luigi Mussini	3p
 Luigi Musso	2hm
 Luigi M. Venanzi	3c
-Luigina	3ȍ
+Luigina	3Ȋ
 Luigina Agostinelli	3AEK
 Luigina Bissoli	3EĬ
 Luigi Naddeo	3m
@@ -1182,7 +1182,7 @@ Luigi Nerici	3m
 Luigi Nicolais	3c
 Luigi Nicoletti	3W
 Luigi Nisticò	3E
-Luigino	3ȍ
+Luigino	3Ȋ
 Luigi Nobile	3EFǝǤ
 Luigino Bruni	3ě
 Luigino Cossu	3m
@@ -1319,7 +1319,7 @@ Luigi Piccioli	3mu
 Luigi Piccioni	3ě
 Luigi Pichler	3s
 Luigi Piergiovanni	3m
-Luigi Pieroni	3EFǮ
+Luigi Pieroni	3EF
 Luigi Piero Schettini	3m
 Luigi Pietracqua	3W
 Luigi Pietrobono	3f
@@ -1355,7 +1355,7 @@ Luigi Pogliani	3EĬ
 Luigi Polacchi	3W
 Luigi Polacco	3c
 Luigi Polentes	3EFǝǤ
-Luigi Poletti	3Wcrtǵ
+Luigi Poletti	3Wcrt
 Luigi Poli	3EFĝǤ
 Luigi Pollak	3EF
 Luigi Pompeo Pinelli	3W
@@ -1439,7 +1439,7 @@ Luigi Rodriguez	1p
 Luigi Rolando	3cyĔ
 Luigi Rolla	3c
 Luigi Rolland	3r
-Luigi Romanelli	3Whmǵ
+Luigi Romanelli	3Whm
 Luigi Romaniello	3mĨ
 Luigi Romano Borgnetto	3d
 Luigi Romersa	3W
@@ -1485,19 +1485,19 @@ Luigi Sacconi	3c
 Luigi Sagrati	3m
 Luigi Saidelli	3E
 Luigi Sailer	3W
-Luigi Sala	3EFǑǤǭ
+Luigi Sala	3EFǑǤ
 Luigi Salerno	3ě
 Luigi Salvadori	3ct
 Luigi Salvatore Fabbi	3BEĠ
 Luigi Salvatorelli	3ě
 Luigi Salvatori	3Wpr
-Luigi Salvini	3Wǵ
+Luigi Salvini	3W
 Luigi Samele	2EFǤ
 Luigi Samoggia	3p
 Luigi Sampietri	3p
 Luigi Sanfiorenzo	3mĨ
 Luigi Sangermano|Raffaelle Sangermano	3m
-Luigi San Nicolás	3EFǮ
+Luigi San Nicolás	3EF
 Luigi Sannino	3c
 Luigi Sanseverino	3CEFǝǤ
 Luigi Sante Da Rios	3ct
@@ -1637,7 +1637,7 @@ Luigi Taveri	2EP
 Luigi Taverna	3EP
 Luigi Tazzini	3p
 Luigi Teilemb	3ES
-Luigi Tenco	2amĒǾ
+Luigi Tenco	2amĒ
 Luigi Tentorio	3CEFǤ
 Luigi Tessarollo	3mu
 Luigi Testarmata	3E
@@ -1673,7 +1673,7 @@ Luigi Trevisan	3EFǤ
 Luigi Trezza	3r
 Luigi Trifogli	3s
 Luigi Trinchero	3rs
-Luigi Tripepi	3Wěǵ
+Luigi Tripepi	3Wě
 Luigi Trivellini	3EF
 Luigi Troiani	3Em
 Luigi Trussardi	3mĀĩ
@@ -1730,7 +1730,7 @@ Luigi Vinaccia	3EP
 Luigi Vinci	3hm
 Luigi Viola	3cr
 Luigi Visintainer	3EFǤ
-Luigi Vitale	3EFǝǤǮǯ
+Luigi Vitale	3EFǝǤ
 Luigi Vitto	3CEFǤ
 Luigi Vittorio Bertarelli	3EW
 Luigi Vittorio Lotesto	3p

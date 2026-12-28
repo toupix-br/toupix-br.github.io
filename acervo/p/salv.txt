@@ -2,7 +2,7 @@ Salva Arco	3EK
 Salva Ballesta	2CEFǛǠǦǮ
 Salva Barzellai	3m
 Salva Camps	3EK
-Salva Chamorro	3EFǦǮ
+Salva Chamorro	3EFǦ
 Salvacion Lim Higgins	3e
 Salva Dávila	3m
 Salva de la Cruz Pastor	3EFgǦ
@@ -91,8 +91,8 @@ Salvador Bru	3p
 Salvador Bueno Menéndez	3W
 Salvador Cabañas	2EF
 Salvador Cabeza	3ET
-Salvador Cabezas	3EFǫǮ
-Salvador Cabrera	3EFǫǬǭ
+Salvador Cabezas	3EFǫ
+Salvador Cabrera	3EFǫǬ
 Salvador Calderón	3cy
 Salvador Calderón y Arana	3cy
 Salvador Calvanese	3EFĦǒ
@@ -293,7 +293,7 @@ Salvador Hervàs Llàcer	3E
 Salvador Hidalgo	3EV
 Salvador Honrubia Manonelles	3EĬ
 Salvador Hormeu	3EFĥǦ
-Salvadori	3ȁ
+Salvadori	3Ǿ
 Salvador Iborra Mallol	3W
 Salvador Ichazo	3EFgǨ
 Salvador Imperatore	3c
@@ -335,7 +335,7 @@ Salvador Llorac i Santis	3ě
 Salvador Llort Choussy	3ps
 Salvador López Arnal	3ctě
 Salvador López Becerra	3W
-Salvador López Guijarro	3Wǵ
+Salvador López Guijarro	3W
 Salvador Lo Presti	3E
 Salvador Lotito	3a
 Salvador Lues	3E
@@ -353,7 +353,7 @@ Salvador Maria de Fàbregues	3W
 Salvador María del Carril	3ě
 Salvador María Granés	3W
 Salvador Mario	1W
-Salvador Mariona	3CEFǫǭ
+Salvador Mariona	3CEFǫ
 Salvador Mariscal	3EFǫǬ
 Salvador Márquez	3EFǫǬ
 Salvador Martínez Blasco	3p
@@ -470,7 +470,7 @@ Salvador Revert Alfaro	3EFǠǦ
 Salvador Revés Grau	3Wm
 Salvador Reyes|Salvador Reyes Monteón	3CEFǫǬǮ
 Salvador Reyes Figueroa|Salvador Reyes	3Wǵ
-Salvador Reyes Chávez	3EFǫǬǯ
+Salvador Reyes Chávez	3EFǫǬ
 Salvador Reynoso	3EFĦ
 Salvador Ribes	3EFǦ
 Salvador Ribes Diago	3EF
@@ -503,13 +503,13 @@ Salvador Sáinz	3Wadě
 Salarrué|Salvador Salazar Arrué	3Wpǵ
 Salvador Salguero	3CEFNǫǭ
 Salvador Salvador	1E
-Salvador Sánchez	1EFacdmĦǘǭ
+Salvador Sánchez	1EFacdmĦǘ
 Salvador Sánchez Barbudo	3p
 Salvador Sánchez Cerén	2Ǻ
 Salvador Sánchez II	1EU
 Salvador Sánchez Ponce	3EFǦ
 Salvador Sancho Iturmendi	3hm
-Salvador Sanfuentes	3Wěǵ
+Salvador Sanfuentes	3Wě
 Salvador Sanpere	3E
 Salvador Sanpere y Miquel	3Wě
 Salvador Santana	3mĨķ
@@ -584,7 +584,7 @@ Salvador Vergés i Cubí	3W
 Salvador Vicente Mormeneo	3E
 Salvador Victoria|Salvador Victoria Marz	1p
 Salvador Vidal	3am
-Salvador Videgain García	3amǴ
+Salvador Videgain García	3am
 Salvador Videgain Gómez	3am
 Salvador Vila	3Eī
 Salvador Vila Hernández	3W
@@ -607,20 +607,20 @@ Salvador Zerboni	3a
 Salvador Zimbaldi	3ĳ
 Salvador Zubirán	3Ĕ
 Salva du Béal	3W
-Salva Ferrer	3EFǦǭ
-Salva Iriarte	3CEFǦǯ
+Salva Ferrer	3EFǦ
+Salva Iriarte	3CEFǦ
 Salva Kiir Mayardit	1ĝǺ
 Sal Valentino	3mķ
 Salva Mbuyi	3EV
 Salvan Browne	3E
-Salvany	3ȅ
+Salvany	3Ȃ
 Salva Piera	3E
 Salva Reina	3aǳ
-Salvarezza	3ȁ
+Salvarezza	3Ǿ
 Salva Rodríguez	3W
 Salva Rubio	3Wě
 Salvat Etchart	3W
-Salvatierra	3ȅ
+Salvatierra	3Ȃ
 Salvat Monho	3W
 Salvato Cappelli	3W
 Salvator Angelo Spano	3W
@@ -784,7 +784,7 @@ Salvatore de Plano	3EP
 Salvatore De Renzi	3Ĕ
 Salvatore De Riso	3o
 Salvatore di Arischia	3s
-Salvatore di Bennardo	3Wǳ
+Salvatore di Bennardo	3W
 Salvatore Dibilio	3E
 Salvatore Di Dio	3Eī
 Salvatore Dierna	3r
@@ -802,7 +802,7 @@ Salvatore Elia	3EFǤ
 Salvatore Ellul	3r
 Salvatore Enrico Failla	3m
 Salvatore Epicoco	3E
-Salvatore Esposito	2CEFaǝǤǬǯ
+Salvatore Esposito	2CEFaǝǤǬ
 Salvatore Fabbrichesi	3a
 Salvatore Fabrizio	3m
 Salvatore Falbo Giangreco	3m
@@ -814,17 +814,17 @@ Salvatore Fergola	3p
 Salvatore Fernando Ramponi	3ad
 Salvatore Ferrari	3p
 Salvatore Ferraro	3EFmǑǗǤ
-Salvatore Ficarra	3adǳ
+Salvatore Ficarra	3ad
 Salvatore Fidomanzo	3EFǤ
 Salvatore Fighera	3m
 Salvatore Fisichella	3Om
 Salvatore Fiume	3Wprs
 Salvatore Fontana	3p
-Salvatore Foti	3EFǤǮ
+Salvatore Foti	3EFǤ
 Salvatore Francesco Romano	3Wf
 Salvatore Frangiamore	3p
 Salvatore Frega	32mĨ
-Salvatore Fresi	3EFǒǗǝǤǭ
+Salvatore Fresi	3EFǒǗǝǤ
 Salvatore Fucito	3m
 Salvatore Furia	3W
 Salvatore Fusco	3EFǤ
@@ -833,7 +833,7 @@ Salvatore Galletti	3Wp
 Salvatore Gallo	3EFpsǤ
 Salvatore Gallotti	3hm
 Salvatore Gambardella	3Wm
-Salvatore Gambino	3EFǜǣǯ
+Salvatore Gambino	3EFǜǣ
 Salvatore Ganacci	3Dm
 Salvatore Ganci	3c
 Salvatore Garau	2s
@@ -873,7 +873,7 @@ Salvatore Ladu	3E
 Salvatore La Ferla	3ĝ
 Salvatore Landolina	3a
 Salvatore Langella	3a
-Salvatore Lanna	3CEFǑǤǭ
+Salvatore Lanna	3CEFǑǤ
 Salvatore Lantieri	3E
 Salvatore Lanzafame	3EK
 Salvatore Lanzetti	3m
@@ -922,12 +922,12 @@ Salvatore Martinez	3W
 Salvatore Martini	3p
 Salvatore Martirano	3m
 Salvatore Martire	3EFǝǤ
-Salvatore Masiello	3EFǤǭ
+Salvatore Masiello	3EFǤ
 Salvatore Massonio	3Ĕě
 Salvatore Mastroieni	3E
 Salvatore Mastronunzio	3EFǤ
 Salvatore Matera	3EX
-Salvatore Matrecano	3CEFǝǤǭ
+Salvatore Matrecano	3CEFǝǤ
 Salvatore Mazza	3Wp
 Salvatore Mazzaferro	3EFǬ
 Salvatore Mazzarano	3EFǤ
@@ -1111,8 +1111,8 @@ Salvatore Zanghì	3E
 Salvatore Zofrea	3p
 Salvator Fabris	3E
 Salvator Gotta	3WĴ
-Salvatorica	3ȍ
-Salvatorina	3ȍ
+Salvatorica	3Ȋ
+Salvatorina	3Ȋ
 Salvator Issaurel	3Om
 Salvator Léonardi	3m
 Salvator Ntore	3cy
@@ -1128,11 +1128,11 @@ Salva Valero	3C
 Salve Austenå	3m
 Salve D'Esposito	3hm
 Salve H. Matheson	3ĝ
-Salver	3Ȃ
-Salvesen	3Ȅȉ
-Salveste	3ȇ
-Salvetti	3ȁ
-Salvi	3ȁ
+Salver	3ǿ
+Salvesen	3ȁȆ
+Salveste	3Ȅ
+Salvetti	3Ǿ
+Salvi	3Ǿ
 Salvi Almató i Rivera	3Ĕ
 Salviano|Salvian	2Wěǻ
 Salvi Arnabat	3m
@@ -1143,8 +1143,8 @@ Salvi Esquivel	3EFǣǦ
 Salvi Jiménez	3EU
 Salvijus Bercys	3EX
 Sal Villanueva	3m
-Salvina	3ȍ
-Salvini	3ȁ
+Salvina	3Ȋ
+Salvini	3Ǿ
 Salvinija Giedrimienė	3p
 Salvinija Jautakaitė	3hm
 Salvino Azzopardi	3f
@@ -1156,9 +1156,9 @@ Salvino Doni	3W
 Salvino Marinelli	3EF
 Salvino Salvini	3Wsǵ
 Salvinu Schembri	3CEF
-Salvio	3ȅȇ
+Salvio	3ȂȄ
 Salvio Lemos	3AE
-Salvioni	3ȁ
+Salvioni	3Ǿ
 Salvio Simeoli	3a
 Salvis Cielavs	3EV
 Sal Viscuso	3aǶ
@@ -1178,7 +1178,7 @@ Salvo Libassi	3a
 Salvo Monica	3s
 Salvon Ahmed	3EĪ
 Salvo Palazzolo	3W
-Salvör	3ȏ
+Salvör	3Ȍ
 Salvo Randone	3a
 Salvör Nordal	3f
 Salvo Ruiz	3m

@@ -4,7 +4,7 @@ Yasaburo Sugawara	3E
 Yasadipura I	3Wǵ
 Yasadipura II	3W
 Yasaka Hayashi	3cy
-Yasaki	3ȃ
+Yasaki	3Ȁ
 Yasaman Farmani	3EFjǬ
 Yasaman Farzan	3clt
 Yasaman Salmaki	3cy
@@ -20,7 +20,7 @@ Yasapalitha Nanayakkara	3W
 Yaşar	3m
 Yaşar Alemdaroğlu	3EF
 Yaşar Alpaslan	3EF
-Yaşar Alptekin	3aǴ
+Yaşar Alptekin	3a
 Yaşar Altıntaş	3EF
 Yaşar Aslan	3W
 Yaşar Babayev	3EF
@@ -72,7 +72,7 @@ Yaşar Seriner	3d
 Yaşar Sevim	3EK
 Yaşar Səfərov	3m
 Yasar Turgut Bilgin	3W
-Yaşar Vahabzadə	3CEFǯ
+Yaşar Vahabzadə	3CEF
 Yaşar Yağmur	3m
 Yaşar Yalçınpınar	3EF
 Yasary Castrodad	3EV
@@ -104,7 +104,7 @@ Yasemen Saylar	3EK
 Yasemin Adar|Yasemin Adar Yiğit	2E
 Yasemin Akat	3e
 Yasemin Alkaya	3ad
-Yasemin Allen	2aǴ
+Yasemin Allen	2a
 Yasemin Baradan	3Ǵ
 Yasemin Baysal	3m
 Yasemin Begüm Dalgalar|Begüm Dalgalar	3EK
@@ -132,7 +132,7 @@ Yasemin Hadivent	3a
 Yasemin Horasan	3EK
 Yasemin Kimyacıoğlu	3EK
 Yasemin Kozanoğlu	3aǴ
-Yasemin Mansoor	3mǴ
+Yasemin Mansoor	3m
 Yasemin Mori	3mķ
 Yasemin Özel	3EV
 Yasemin Öztürk	3a
@@ -153,7 +153,7 @@ Yasemi Samadura	3EK
 Yasen Antov	3W
 Yasen Atour|Yasen Zates Atour	3ad
 Yasen Borisov	3E
-Yasen Petrov	3CEFǯ
+Yasen Petrov	3CEF
 Yasen Radev	3EU
 Yasen Shevelev	3c
 Yaser Abdelaziz El Sayed	3Eī
@@ -172,14 +172,14 @@ Yaser Kasim	3EFǬǯ
 Yaser Muzmel	3EFǪ
 Yaser Rodríguez	3EK
 Yaser Sadeq	3E
-Yaser Salem Ali	3EFǬǮ
+Yaser Salem Ali	3EFǬ
 Yaser Salem Bagharab	3Eī
 Yaser Shigan	3EU
-Yaser Yıldız	3EFǮ
+Yaser Yıldız	3EF
 Yasevich Vasiliy Kosmich	3c
 Yasfaadh Habeeb	3EF
 Yas González	3e
-Yash	2aȊ
+Yash	2a
 Yasha	3mp
 Yasha Asley	3ct
 Yasha Jackson	3a
@@ -211,9 +211,9 @@ Yashaswini Singh Deswal	3E
 Yashavant Kanetkar	3c
 Yashaw Adem	3a
 Yashawant Dinkar Phadke	3Wě
-Yashchenko	3ȇ
+Yashchenko	3Ȅ
 Yash Chopra	2dĞ
-Yashchuk	3ȇ
+Yashchuk	3Ȅ
 Yash Daasguptaa	3a
 Yash Dayal	3E
 Yashdeep Siwach	3E
@@ -222,7 +222,7 @@ Yash Dubey	3E
 Ya Sheng-De	3E
 Yasheng Huang	3ě
 Yash Gardharia	3E
-Yash Gera	3aǴ
+Yash Gera	3a
 Yash Gupta	3E
 Yashica Dutt	3W
 Yashichiro Takahashi	3W
@@ -243,14 +243,14 @@ Yashiro Hirokata	3c
 Yashirō Kotake	3cy
 Yashiro no Ookimi	3W
 Yashiro Tōchino	3W
-Yashir Pinto	3EFǫǮ
+Yashir Pinto	3EFǫ
 Yash Kumarr|Yash jha	3a
 Yash Johar	3Ğ
-Yashkin	3ȇ
+Yashkin	3Ȅ
 Yash Kothari	3E
 Yash Kshirsagar	3E
 Yash Kumar	3Eam
-Yashma Gill	3aǴ
+Yashma Gill	3a
 Yashmina Shawki	3Wě
 Yash Mistry	3a
 Yashmith	3a
@@ -279,14 +279,14 @@ Yashpal Sharma	3Ea
 Yashpal Singh	3E
 Yash Pal Singh Pangtey	3cy
 Yashpal Singh Rathee	3cy
-Yash Pandit	3aǴ
+Yash Pandit	3a
 Yashpaul	3m
 Yash Paul Sharma	3cy
 Yashraj	3m
 Yashraj Kapil	3m
 Yashraj Mukhate	3m
 Yash Rathod	3E
-Yash Rohan	3aǴ
+Yash Rohan	3a
 Yash Sharma	3W
 Yash Singh	3Eī
 Yash Sinha	3a
@@ -320,11 +320,10 @@ Yasiel González	3EĮ
 Yasiel Puig	3EĮ
 Yasif Nəsirli	3W
 Yasi Hofer	3muķ
-Mos Def|Yasiin Bey	2aǶ
 Yasiin Joseph	3EK
 Yasim Murtaza	3E
 Yasim Youssif Al Nabhan	3EV
-Yasin	3mȏ
+Yasin	3mȌ
 Yasin Abu Bakr	3ǹ
 Yasin Aktay	3ě
 Yasin al-Ayyubi	3W
@@ -345,7 +344,7 @@ Yasin Bolat	3E
 Yasin Boynuince	3a
 Yasir Boz|Yasin Boz	3EF
 Yasin Budiab	3E
-Yasin Çakmak	3EFǭ
+Yasin Çakmak	3EF
 Yasin Çam	3a
 Yasin Çelik	3EF
 Yasincizade Abdülvehhab Efendi	3W
@@ -443,31 +442,31 @@ Yasir Kuduban	3EFī
 Yāsir Māliḥ	3W
 Yasir Mohammad	3E
 Yasir Muhammad Khan	3W
-Yasir Nadeem al Wajidi	3Wǲ
+Yasir Nadeem al Wajidi	3W
 Yasir Nawab	3c
-Yasir Nawaz	3adǴ
+Yasir Nawaz	3ad
 Yāsir Qaṭāmish	3Wǵ
 Yasir Raji	3EĪ
-Yasir Shah	3EaǴ
+Yasir Shah	3Ea
 Yasir Shiwazi	3Wǵ
 Yasir Yuhan'im	3ǻ
 Yasir Yuhasdiq	3ǻ
 Yasja Ligtelijn	3p
-Yaskiv	3ȇ
-Yasko	3ȇ
+Yaskiv	3Ȅ
+Yasko	3Ȅ
 Yaskovsky Pavel Pavlovich	3c
 Yas Kuno|Yasu Kuno	3cyĔ
 Yaşlı Amca	3m
 Yasmah-Adad	2ǻ
 Yasmani Acosta	3Eǰ
 Yasmani Copello	2Eī
-Yasmani Duk	3CEFǫǮ
+Yasmani Duk	3CEFǫ
 Yasmani Grandal	3EĮ
 Yasmani Martínez	3EĬ
 Yasmani Romero	3E
 Yasmani Stambader	3a
 Yasmani Tomás|Yasmany Tomás	3EĮ
-Yasmany López	3EFǫǯ
+Yasmany López	3EFǫ
 Yasmany Lugo	3E
 Yasmeen Afify	3E
 Yasmeen Al-Dabbagh	3E
@@ -491,11 +490,11 @@ Yasmel Abreu	3E
 Yasmiany Pedroso	3Eī
 Yasmien Kurdi	3am
 Yasmil Ramos	3E
-Yasmim Assis Ribeiro|Yasmim	3BEjĠǭ
+Yasmim Assis Ribeiro	3BEjĠ
 Yasmim Cardozo	3BEjǧǬ
 Yasmim Soares	3AE
-Yasmin	3Damȏ
-Yasmina	2mpȏ
+Yasmin	3DamȌ
+Yasmina	2mpȌ
 Yasmina Adi	3d
 Yasmina Akrari	3EV
 Yasmina Al Wakili	3a
@@ -543,17 +542,16 @@ Yasmin Bradi	3m
 Yasmin Brunet	3İ
 Yasmin Bunter	3EFj
 Yasmin Canli	3ad
-Yasmin Cheung	3Ǵ
 Yasmin Cosmann	3BEj
 Yasmin Crowther	3W
 Yasmin Cury	3AE
 Yasmin Daswani	3E
 Yasmin David	3p
 Yasmin Davies	3a
-Yasmin Deliz	3amǴ
+Yasmin Deliz	3am
 Yasmin Diamond	3a
 Yasmin Duursma	3E
-Yasmine	3amȏ
+Yasmine	3amȌ
 Yasmine Abbas	3r
 Yasmine Abderrahim	3EV
 Yasmine Akram	3a
@@ -575,7 +573,7 @@ Yasmine Bellal	3E
 Yasmine Belmadi	3ad
 Yasmine Benazzouk	3E
 Yasmine Benkiran	3d
-Yasmine Bleeth	2aǴǷ
+Yasmine Bleeth	2aǷ
 Yasmine Boufaroua	3EFjǢǪ
 Yasmine Bouregba	3E
 Yasmine Char	3W
@@ -601,7 +599,7 @@ Yasmine Helmi	3E
 Yasmine Jemai	3EFjǪ
 Yasmine Kabbaj	3ET
 Yasmine Kassari	3d
-Yasmine Khlat	3Wadǳ
+Yasmine Khlat	3Wad
 Yasmine Kimiko Yamada	3E
 Yasmine Kittles	3aǷ
 Yasmine K. Kasem	3s
@@ -630,7 +628,7 @@ Yasmine Sabri	3aǴ
 Yasmine Shariff|Yasmin Shariff	3r
 Yasmine Tikarouchine	3E
 Yasmine Wafi	3a
-Yasmine Wildblood	3aǴ
+Yasmine Wildblood	3a
 Yasmine Yahyaoui	3E
 Yasmine Yamajako	3m
 Yasmine Yamna Mekhloufi	3EK
@@ -678,11 +676,11 @@ Yasmin Miller	3Eī
 Yasmin Modassir	3cly
 Yasmin Mogahed	3W
 Yasmin Monet Prince	3a
-Yasmin Mrabet	3EFjǦǪǯ
+Yasmin Mrabet	3EFjǦǪ
 Yasmin Murphy	3a
-Yasmin Napper	3amǴ
+Yasmin Napper	3am
 Yasmin Nasr Elgewily	3E
-Yasmin Paige	3aǴ
+Yasmin Paige	3a
 Yasmin Pietsch	3EFjǣ
 Yasmin Ponnappa	3a
 Yasmin Raeis	3a
@@ -703,7 +701,7 @@ Yasmin Syed	3a
 Yasmin Tredell	3ES
 Yasmin Trostel	3EFj
 Yasmin Tuyakova	3EN
-Yasmin Valdés	3aǳǴ
+Yasmin Valdés	3a
 Yasmin Warsame	3aǴ
 Yasmin Wijnaldum	3Ǵ
 Yasmin Williams	3mu
@@ -724,7 +722,7 @@ Yasohachi Tsuchise	3W
 Yasoi Yasuda	3c
 Yasōji Kosumi	3E
 Yasokichi Konishiki	3E
-Yasokichi Soganoya	3aǳ
+Yasokichi Soganoya	3a
 Yasokichi Ueno	3E
 Yasō Kudō	3W
 Yason Corozo	3EFǫ
@@ -748,7 +746,6 @@ Yassar El Mehdi Makhlouf	3W
 Yasse Andronikov	3a
 Yassel Perdomo Naranjo	3EV
 Yassen Atanassov	3a
-YassEncore	3ǲ
 Yassen Gregorovich	3a
 Yasser Abdel Aziz Mustafa Hassan	3ě
 Yasser Abdel Rahman	3mē
@@ -761,7 +758,7 @@ Yasser Akra	3EFǬ
 Yasser al-Atta	3ĝ
 Yasser al-Azma	3a
 Yasser Al-Baadani	3EF
-Yasser al-Habib	2Wǹ
+Yasser al-Habib	2W
 Yasser Ali Maher	3a
 Yasser Al-Masri	3a
 Yasser Al-Mohammed	3EFǬ
@@ -777,7 +774,7 @@ Yasser Basuhai	3EF
 Yasser Berbache	3EFǪ
 Yasser Bouhessoune	3E
 Yasser Chávez	3EFgǫ
-Yasser Corona	3EFǫǬǯ
+Yasser Corona	3EFǫǬ
 Yasser Desai	3m
 Yasser El Hajj	3EK
 Yasser El Halaby	3E
@@ -805,8 +802,8 @@ Yasser Musanganya	3E
 Yasser Nazmi	3EFǬ
 Yasser Portuondo	3EV
 Yasser Quesada	3EX
-Yasser Radwan|Radwan Yasser	3EFǪǯ
-Yasser Rayyan	3EFǪǯ
+Yasser Radwan|Radwan Yasser	3EFǪ
+Yasser Rayyan	3EFǪ
 Yasser Rizk	3W
 Yasser Romero	3EV
 Yasser Sakr	3E
@@ -825,7 +822,7 @@ Yasser Usman	3W
 Yasse Tabuchi	3p
 Yasshmita Jadishkumar	3E
 Yassien Omar	3a
-Yassin	3mȌȏ
+Yassin	3mȉȌ
 Yassin Abd El-Ghafar	3Ĕ
 Yassin Abu Rawash	3a
 Yassin al-Haj Saleh	3W
@@ -833,14 +830,14 @@ Yassin Ayoub	3EFǩǪǯ
 Yassin Bakoush	3a
 Yassin Bandaogo	3Eī
 Yassin Barnawi	3EFǬ
-Yassin Belkhdim	3EFǢǪǯ
+Yassin Belkhdim	3EFǢǪ
 Yassin Ben Balla	3EFǢ
 Yassin Bouih	3Eī
 Yassin Boutemmani	3E
 Yassin Chadili	3EFǢ
 Yassin Daoussi	3EF
-Yassine	3Ȍȏ
-Yassine Abdellaoui	3EFǩǮǯ
+Yassine	3ȉȌ
+Yassine Abdellaoui	3EFǩ
 Yassine Aghaous	3E
 Yassine Ahajjam	3a
 Yassine Akkouche	3CEFǪ
@@ -858,7 +855,7 @@ Yassine Ben Gamra	3a
 Yassine Ben Hamed	3EFǢ
 Yassine Benhattab	3EFǢ
 Yassine Ben Nasser	3E
-Yassine Benrahou	3EFǢǪǯ
+Yassine Benrahou	3EFǢǪ
 Yassine Bensghir	3Eī
 Yassine Benzia	2EFǢǪǮ
 Yassine Bouabid	3EFǪ
@@ -910,11 +907,11 @@ Yassine Jaa	3E
 Yassine Jarmouni	3E
 Yassine Jebbour	3EFǢǭ
 Yassine Kechta	2EFǢǪǯ
-Yassine Khalifi	3EFǪǯ
+Yassine Khalifi	3EFǪ
 Yassine Kouraichi	3E
 Yassine Labhiri	3EFǪ
-Yassine Lakhal	3EFǪǮ
-Yassin El-Azzouzi	3EFǢǮ
+Yassine Lakhal	3EFǪ
+Yassin El-Azzouzi	3EFǢ
 Yassine Loghmari	3W
 Yassin ElShafei	3E
 Yassin El Tohamy	3mķ
@@ -934,7 +931,7 @@ Yassine Remch	3EF
 Yassine Saaoui	3E
 Yassine Sahli	3EFǪ
 Yassine Salah	3EF
-Yassine Salhi	3EFǪǯ
+Yassine Salhi	3EFǪ
 Yassine Sami	3E
 Yassine Tekfaoui	3EFǩ
 Yassine Trabelsi	3E
@@ -955,7 +952,7 @@ Yassin Mikari	3EFǪǯ
 Yassin Mohamed	3EFǢ
 Yassin Mohumed	3Eī
 Yassin Moslih	3EFǩ
-Yassin Moutaouakil	3EFǢǪǭ
+Yassin Moutaouakil	3EFǢǪ
 Yassin Musharbash	3W
 Yassin Nasser	3EFǩ
 Yassin Oukili	3EFǩǪ
@@ -967,7 +964,7 @@ Yassin Soubra	3E
 Yassin Tallal	3EFǦǪ
 Yassin Tallal Amiri	3EF
 Yassin Trabelsi	3a
-Yassi Pressman	3aǴ
+Yassi Pressman	3a
 Yassir	3m
 Yassir Abdul-Mohsen	3EFǬ
 Yassir Al-Taifi	3EFǬǭ
@@ -988,11 +985,11 @@ Yas Taalat	3m
 Yastika Bhatia	3E
 Yastin Cuevas	3EFǫ
 Yastin Jiménez	3EFjǫ
-Yastrebov	3ȇ
-Yastremska	3ȇ
-Yastrzemski	3Ȅ
+Yastrebov	3Ȅ
+Yastremska	3Ȅ
+Yastrzemski	3ȁ
 Yasu	3m
-Yasuaki	3ȋ
+Yasuaki	3Ȉ
 Aida Yasuaki|Yasuaki Aida	3ct
 Yasuaki Arai	3EK
 Yasuaki Deguchi	3ǹ
@@ -1050,8 +1047,8 @@ Yasue Maetake	3s
 Yasue Michi	3a
 Yasue Sato	3amǴ
 Yasue Yamamoto	3a
-Yasu Fujii	3Eǰ
-Yasufumi	3ȋ
+Yasu Fujii	3E
+Yasufumi	3Ȉ
 Yasufumi Fujimoto	3cy
 Yasufumi Fukuda	3m
 Yasufumi Hayashi	3a
@@ -1082,8 +1079,8 @@ Yasuha Kominami	3m
 Yasuha Matsumoto	3W
 Yasuha Matsuyuki	3E
 Yasuha Nakano	3EV
-Yasuhara	3ȃ
-Yasuharu	3ȋ
+Yasuhara	3Ȁ
+Yasuharu	3Ȉ
 Yasuharu Aoyama	3EĮ
 Yasuharu Chujo	3EN
 Yasuharu Fujiō	3EĮ
@@ -1110,7 +1107,7 @@ Yasuharu Tokuda	3c
 Yasuharu Ukai	3W
 Yasuharu Uryū	3E
 Yasuharu Yamaguchi	3m
-Yasuhide	3ȋ
+Yasuhide	3Ȉ
 Yasuhide Ihara	2EFǬǭ
 Yasuhide Ito	3hmĨ
 Yasuhide Iwamoto	3EĮ
@@ -1121,7 +1118,7 @@ Yasuhide Saeki	3W
 Yasuhide Utagawa	3p
 Yasuhide Watanabe Filho	3ĳ
 Yasuhide Yoshio	3a
-Yasuhiko	3ȋ
+Yasuhiko	3Ȉ
 Yasuhiko Abe	3EU
 Yasuhiko Akasaka	3Wamħ
 Yasuhiko Aoki	3m
@@ -1261,9 +1258,9 @@ Yasuhiro Iye	3c
 Yasuhiro Jinbo	3EK
 Yasuhiro Kai	3E
 Yasuhiro Kako	3EĮ
-Yasuhiro Kamata	3EFǬǯ
+Yasuhiro Kamata	3EFǬ
 Yasuhiro Kasamatsu	3m
-Yasuhiro Kato	3EFǬǯ
+Yasuhiro Kato	3EFǬ
 Yasuhiro Kawabata	3EĮ
 Yasuhiro Kawahara	3cy
 Yasuhiro Kawakami	3m
@@ -1344,7 +1341,7 @@ Yasuhiro Takato	3a
 Yasuhiro Takeda	3dfĞ
 Yasuhiro Takemoto	3d
 Yasuhiro Takeuchi	3Wa
-Yasuhiro Tanaka	2EFNaĮǬǮ
+Yasuhiro Tanaka	2EFNaĮǬ
 Yasuhiro Taniguchi	3c
 Yasuhiro Tobita	3f
 Yasuhiro Togai	3E
@@ -1361,7 +1358,7 @@ Yasuhiro Vandewalle	3EN
 Yasuhiro Wakamatsu	3a
 Yasuhiro Watanabe	3EFgǬ
 Yasuhiro Yamada	2EFcǬǭ
-Yasuhiro Yamagami	3Eǰ
+Yasuhiro Yamagami	3E
 Yasuhiro Yamakoshi	3EFǬ
 Yasuhiro Yamamoto	2EamĮ
 Yasuhiro Yamamura	2EFǬǭ
@@ -1374,7 +1371,7 @@ Yasuhiro Yoshimatsu	3d
 Yasuhiro Yoshiura	3d
 Yasuhiro Yotsumoto	3W
 Yasuhiro Yuki	3cm
-Yasuhisa	3ȋ
+Yasuhisa	3Ȉ
 Yasuhisa Abe	3Wcy
 Yasuhisa Baba	3m
 Yasuhisa Ebisawa	3W
@@ -1405,7 +1402,7 @@ Yasuhito Kikuchi	3d
 Yasuhito Mayano	3a
 Yasuhito Mori	3m
 Yasuhito Morishima	2EFǬǮ
-Yasuhito Namekawa	3EMǰ
+Yasuhito Namekawa	3EM
 Yasuhito Nitta	3E
 Yasuhito Ōchi	3a
 Yasuhito Osanai	3c
@@ -1417,7 +1414,7 @@ Yasuhito Tomita	3EFǬǯ
 Yasuhito Uchida	3EĮ
 Yasu Homma	3cy
 Yasuho Onishi	3cy
-Yasui	3ȃ
+Yasui	3Ȁ
 Yasuichi Ebina	3E
 Yasuichi Matsumoto	3E
 Yasuichi Momiyama	3cy
@@ -1436,7 +1433,7 @@ Yasui Shunchi	3E
 Yasui Shuntetsu	3E
 Yasui Shuntetsusenkaku	3E
 Yasui Sokken	3f
-Yasuji	3ȋ
+Yasuji	3Ȉ
 Yasuji Date	3EĮ
 Yasuji Hamagiwa	3EĮ
 Yasuji Hondo	3EĮ
@@ -1456,7 +1453,7 @@ Yasuji Ōhagi	3mu
 Yasuji Okamura	2ĝ
 Yasuji Oshima	3cy
 Yasuji Ōtsuka	3cf
-Yasujirō	3ȋ
+Yasujirō	3Ȉ
 Yasujiro Sakai	3E
 Yasujiro Shimazu	3d
 Yasujirō Suzuki	3EĮ
@@ -1474,16 +1471,16 @@ Yasuji Yamaguchi	3f
 Yasuju Funakoshi	3ě
 Yasukage Hinaka	3a
 Yasuka Matsuo	3a
-Yasuka Saito	3aǴ
+Yasuka Saito	3a
 Yasuka Sudō	3p
 Yasuka Suzuki	3m
 Yasukatsu Matsushima	3ě
 Yasukatsu Otsuki	3E
 Yasukatsu Shirai	3EĮ
-Yasukawa	3ȃ
+Yasukawa	3Ȁ
 Yasukawa Harusada	3p
 Yasukaze Motomiya	3a
-Yasukazu	3ȋ
+Yasukazu	3Ȉ
 Yasukazu Fujimori	3W
 Yasukazu Fukada	3f
 Yasukazu Ikari	3c
@@ -1500,7 +1497,7 @@ Yasuki Chiba	3d
 Yasukichi Murakami	3c
 Yasukichi Yamamoto	3EP
 Yasuki Fukushima	3W
-Yasuki Hashimoto	3EFǬǯ
+Yasuki Hashimoto	3EFǬ
 Yasuki Hayashi	3E
 Yasuki Ishidate	2EFǬǯ
 Yasuki Kanayama	3p
@@ -1508,7 +1505,7 @@ Yasuki Kimoto	2EFǬǯ
 Yasuki Nagai	3c
 Yasuki Uchida	3a
 Yasukiyo Umeno	3a
-Yasuko	3ȋ
+Yasuko	3Ȉ
 Yasuko Agawa	3amĀ
 Yasuko Anbiru	3W
 Yasuko Asagiri	3a
@@ -1602,10 +1599,10 @@ Yasukuni Ōshima	3EK
 Yasukuni Satō	3f
 Yasukuni Takahashi	3W
 Yasukuni Watanabe	3ES
-Yasuma	3ȃ
+Yasuma	3Ȁ
 Yasumaro Otomo	3W
 Yasumaru Asada	3W
-Yasumasa	3ȋ
+Yasumasa	3Ȉ
 Yasumasa Aida	3W
 Yasumasa Furo	3E
 Yasumasa Hane	3E
@@ -1620,7 +1617,7 @@ Yasumasa Kawasaki	3EFǬǭ
 Yasumasa Kitagawa	3m
 Yasumasa Kobiki	3E
 Yasumasa Konno	3d
-Yasumasa Makino	3EFǬǮ
+Yasumasa Makino	3EFǬ
 Yasumasa Manabe	3EĮ
 Yasumasa Morihiro	3EĮ
 Yasumasa Morimura	3ps
@@ -1644,9 +1641,9 @@ Yasumasa Tsujita	3E
 Yasumasa Yuasa	3E
 Yasumasu Nishino	3EN
 Yasuma Takada	3ě
-Yasumi	3ȃ
+Yasumi	3Ȁ
 Yasumi Atarashi	3W
-Yasumichi	3ȋ
+Yasumichi	3Ȉ
 Yasumichi Andō	3W
 Yasumichi Kushida	3a
 Yasumichi Mifune	3r
@@ -1682,7 +1679,7 @@ Yasunao Nakayama	3W
 Yasunao Sakai	3a
 Yasunao Tone	3m
 Yasunao Yoshida	3m
-Yasunari	3ȋ
+Yasunari	3Ȉ
 Yasunari Aizu	3W
 Yasunari Akiyama	3E
 Yasunari Fujibayashi	3aǴ
@@ -1707,7 +1704,7 @@ Yasunari Takeshima	3a
 Yasunari Tsunooka	3m
 Yasunaru Kawashima	3c
 Yasunnim	3W
-Yasunobu	3ȋ
+Yasunobu	3Ȉ
 Yasunobu Chiba	2EFǬǯ
 Yasunobu Inoue	3hm
 Yasunobu Iwata	3a
@@ -1727,7 +1724,7 @@ Yasunobu Sekikawa	3E
 Yasunobu Yanagisawa	3cy
 Yasunobu Yoshikai	3cy
 Yasunobu Yoshioka	3c
-Yasunori	3ȋ
+Yasunori	3Ȉ
 Yasunori Andō	3EĮ
 Yasunori Aoki	3EK
 Yasunori Arai	3mħ
@@ -1736,7 +1733,7 @@ Yasunori Danta	3a
 Yasunori Fujii	3cm
 Yasunori Hayashi	3cyĔ
 Yasunori Hayazaki	3m
-Yasunori Hibi	3EFǬǯ
+Yasunori Hibi	3EFǬ
 Yasunori Hoshimoto	3E
 Yasunori Ide	3d
 Yasunori Imamura	3mu
@@ -1785,7 +1782,7 @@ Yasunori Takami	3EĮ
 Yasunori Tanabe	3ES
 Yasunori Tateishi	3W
 Yasunori Terada	3d
-Yasunori Tsukao	3EFǬǯ
+Yasunori Tsukao	3EFǬ
 Yasunori Uchitomi	3Eī
 Yasunori Watanabe	3E
 Yasunori Yamada	3W
@@ -1874,7 +1871,7 @@ Yasuo Masuda	3W
 Yasuo Matsui	3r
 Yasuo Matsukawa	3Wd
 Yasuo Matsuyama	3c
-Yasuomi	3ȋ
+Yasuomi	3Ȉ
 Yasuomi Akimoto	3n
 Yasuomi Itō	3a
 Yasuo Mikami	3d
@@ -1978,7 +1975,7 @@ Yasurō Shiga	3a
 Yasuro Tomonaga	3ct
 Yasurō Yamana	3W
 Yasus Afari	3W
-Yasushi	3ȋ
+Yasushi	3Ȉ
 Yasushi Adachi	3EK
 Yasushi Akimoto	2Wdm
 Yasushi Akutagawa	3Whm
@@ -2024,8 +2021,8 @@ Yasushi Kasahara	3W
 Yasushi Kasai	3p
 Yasushi Kataoka	3r
 Yasushi Katō	3f
-Yasushi Kawakami	3CEFǬǯ
-Yasushi Kido	3EFǬǯ
+Yasushi Kawakami	3CEFǬ
+Yasushi Kido	3EFǬ
 Yasushi Kita	2EFǬǭ
 Yasushi Kitagawa	3W
 Yasushi Kiyoki	3c
@@ -2109,14 +2106,14 @@ Yasushi Yokoyama	3E
 Yasushi Yoneki	3m
 Yasushi Yoshida	2CEFǬǮ
 Yasushi Yoshimura	3W
-Yasusuke	3ȋ
+Yasusuke	3Ȉ
 Yasusuke Komiyama	3f
 Yasusuke Nishiyama	3cy
 Yasusuke Ōura	3f
-Yasutada	3ȃ
+Yasutada	3Ȁ
 Yasutada Noguchi	3Eī
 Yasutada Uemura	3c
-Yasutaka	3ȋ
+Yasutaka	3Ȉ
 Yasutaka Furusato	3EĮ
 Yasutaka Gomi	3EP
 Yasutaka Hattori	3EĮ
@@ -2168,7 +2165,7 @@ Yasutake Nagashita	3E
 Yasutake Torii	3d
 Yasutaki Inamori	3m
 Yasutane Enei	3EĮ
-Yasutarō	3ȋ
+Yasutarō	3Ȉ
 Yasutarō Danno	3f
 Yasutarō Egawa	3EĮ
 Yasutarō Fujio	3E
@@ -2179,15 +2176,15 @@ Yasutarō Sakagami	3E
 Yasutaro Satake	3cy
 Yasutarō Uematsu	3W
 Yasutaro Yendo	3cy
-Yasuto Fujita	3EFǬǯ
+Yasuto Fujita	3EFǬ
 Yasuto Hasegawa	3d
 Yasuto Hikosaka	3m
 Yasuto Honda	2Ǭǯ
 Yasuto Hoshiko	3EFgǬ
-Yasutoki	3ȋ
+Yasutoki	3Ȉ
 Yasuto Kosuda	3a
 Yasutomi Nishizuka	3cyĔ
-Yasutomo	3ȋ
+Yasutomo	3Ȉ
 Yasutomo Chikuma	3ad
 Yasutomo Kubo	3EĮ
 Yasutomo Nagai	3EP
@@ -2197,7 +2194,7 @@ Yasuto Ōnishi	3E
 Yasutora Sado	3E
 Yasuto Sasada	3p
 Yasuto Sekishima	3EM
-Yasutoshi	3ȋ
+Yasutoshi	3Ȉ
 Yasutoshi Kasuga	3E
 Yasutoshi Kita	3W
 Yasutoshi Miura	2CģǬǭǯ
@@ -2228,10 +2225,10 @@ Yasuyo Okamoto	3a
 Yasuyo Omoto	3n
 Yasuyo Onoe	3a
 Yasuyo Saitō	3Ǵ
-Yasuyoshi	3ȋ
+Yasuyoshi	3Ȉ
 Yasuyo Shiba	3a
 Yasuyoshi Gomi	3W
-Yasuyoshi Hamba	3EFǬǯ
+Yasuyoshi Hamba	3EFǬ
 Yasuyoshi Hara	3a
 Yasuyoshi Hashimoto	3EĮ
 Yasuyoshi Hayashi	3r
@@ -2248,7 +2245,7 @@ Yasuyo Tomita	3a
 Yasuyo Ushioda	3a
 Yasuyo Yamagishi	2EFjǬǭ
 Yasuyo Yamaki	3m
-Yasuyuki	3ȋ
+Yasuyuki	3Ȉ
 Yasuyuki Akaike	3EFgǬ
 Yasuyuki Asano	3EFǬ
 Yasuyuki Fujihara	3EĮ
@@ -2286,7 +2283,7 @@ Yasuyuki Konno	2Ǭ
 Yasuyuki Kubota	3d
 Yasuyuki Kusuda	3d
 Yasuyuki Kuwahara	2ǬǮ
-Yasuyuki Maekawa	3aǴ
+Yasuyuki Maekawa	3a
 Yasuyuki Matsui	3a
 Yasuyuki Minanosato	3E
 Yasuyuki Miyamoto	3cy

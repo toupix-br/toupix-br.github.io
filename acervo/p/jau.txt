@@ -1,15 +1,15 @@
 Jauan Jennings	3EĪ
 J. Auber	3cy
-Jaubert	3Ȇ
+Jaubert	3ȃ
 Jaubert Gaucelm	3p
 J. Aubrey Tyson	3W
-Jauch	3Ȃ
+Jauch	3ǿ
 Jau-Chyn Liao	3cy
 Jaudat Gilyazitdinov	3cě
-Jáudenes	3ȅ
-Jaudzems	3ȇ
-Jauer	3Ȃ
-Jauffret	3Ȇ
+Jáudenes	3Ȃ
+Jaudzems	3Ȅ
+Jauer	3ǿ
+Jauffret	3ȃ
 Jaufre de Pons	3Wm
 Jaufre de Tolosa	3Wm
 Jaufre Reforzat de Trets	3Wmǵ
@@ -59,12 +59,12 @@ Jaŭhien Vałošyn	3mā
 Jauhien Vorsin	3E
 Jauhien Zajcaw	3p
 Jau Huang	3Ğ
-Jaujard	3Ȇ
+Jaujard	3ȃ
 Jaula das Gostozudas	3mĄ
-Jaulmes	3Ȇ
+Jaulmes	3ȃ
 Jauma Mateu|Jaume Mateu	3a
-Jaumann	3Ȃ
-Jaume	3Ȇ
+Jaumann	3ǿ
+Jaume	3ȃ
 Jaume Agelet y Garriga|Jaume Agelet Garriga	3W
 Jaume Aiats i Abeyà	3mě
 Jaume Aiguadé Miró|Jaume Aiguader i Miró	3Ĕ
@@ -178,7 +178,7 @@ Jaume Clotet|Jaume Clotet i Planas	3ě
 Jaume Clotet i Fabrés	3W
 Jaume Collell i Bancells	3Wǵ
 Jaume Collet-Serra	2d
-Jaume Coll i Mariné	3Wfmǵ
+Jaume Coll i Mariné	3Wfm
 Jaume Comas	3EKa
 Jaume Comas i Guixera	3EFǦ
 Jaume Comellas|Jaume Comellas i Colldeforns	3W
@@ -195,7 +195,7 @@ Jaume Cristòfol Pons Alorda	3W
 Jaime Cruells|Jaume Cruells Folguera	3E
 Jaume Cuadrat Realp|Jaume Cuadrat	3W
 Jaume Cubells i Sanahuja	3s
-Jaume Cuéllar	3EFǦǮ
+Jaume Cuéllar	3EFǦ
 Jaume Curbet Boj	3EFǦ
 Jaume Curell i Sampera	3Ĕ
 Jacme de Agramont|Jaume d'Agramunt	3Ĕ
@@ -246,14 +246,14 @@ Jaume Garcia i Alsina	3EĔ
 Jaume Garcia Juan	3EFǦ
 Jaume Garriga	3EP
 Jaume Garrosset Gorgas	3E
-Jaume Gassull	3Wǵ
+Jaume Gassull	3W
 Jaume Gilabert Padreny	3W
 Jaume Gil Aluja	3ctě
 Jaume Giralt Casanova|Jaime Giralt	3ES
 Jaume Gómez i Puig	3W
 Jaume Gomis	3c
 Jaume Gort Farré	3s
-Jaume Grau	3EFWacdyǦǯ
+Jaume Grau	3EFWacdyǦ
 Jaume Grau Casas	3W
 Jaume Guardeño	3EĬ
 Jaume Gubianas i Jovés	3p
@@ -269,7 +269,7 @@ Jaume Illa i Cerdà	3m
 Jaume Isern i Colomer	3m
 Jaume Janer	3EĬ
 Jaume Jardí	3EFǦ
-Jaime Juan Falcó|Jaume Joan Falcó	3Wctǵ
+Jaime Juan Falcó|Jaume Joan Falcó	3Wct
 Jaume Joan Ferrer Sancho	3WĔ
 Jaume-Joan Lleys i Agramont|Jaime Juan Lleis	3hm
 Jaume Jordà	3ě
@@ -306,7 +306,7 @@ Jaume Massó i Torrents	3W
 Jaume Mateu	3pǼ
 Jaume Mateu i Martí	3Wǵ
 Jaume Maurici i Soler	3W
-Jaume Medina	3Wǵ
+Jaume Medina	3W
 Jaume Melendres i Inglès	3Wa
 Jaime Mercadé Queralt|Jaume Mercadé i Queralt	3p
 Jaume Mercader Miret	3Ws
@@ -411,7 +411,7 @@ Jaume Rovira	3EmĬ
 Jaume Rufí Pagès	3W
 Jaume Sabartés i Gual|Jaume Sabartés	3Wpsǵ
 Jaume Sabaté Mercadé	3CEFǠǦ
-Jaume Safont	3Wěǵ
+Jaume Safont	3Wě
 Jaime Sala|Jaume Sala i Moltó	3ě
 Jaume Salés i Sanjaume	3W
 Jaume Salom i Vidal|Jaime Salom Vidal	3WĔ
@@ -436,7 +436,7 @@ Jaume Sirisi i Escoda	3hm
 Jaume Sisa	3m
 Jaume Sisterna i Montcada	3W
 Jaume Siurana	3W
-Jaume Sobregrau	3EFĥǦǭ
+Jaume Sobregrau	3EFĥǦ
 Jaume Sobrequés i Callicó	3ě
 Jaume Solà	3r
 Jaume Sorolla	3EK
@@ -448,7 +448,7 @@ Jaume Subirà i Oliveras	3EP
 Jaume Subirana i Ortín	3W
 Jaume Sureda	3EĬ
 Jaume Tàpias i Boadas	3m
-Jaume Tió i Noè	3Wěǵ
+Jaume Tió i Noè	3Wě
 Jaume Tolosa Cardell	3ps
 Jaume Torras	3E
 Jaume Torras Planas	3EF
@@ -460,7 +460,7 @@ Jaume Tresserra Clapés	3r
 Jaume Ulled	3a
 Jaume Uriach i Lafita	3EFgĥǦ
 Jaume Valens Cardell	3EFgǦ
-Jaume Vallcorba i Plana|Jaume Vallcorba Plana	3Wǵ
+Jaume Vallcorba i Plana|Jaume Vallcorba Plana	3W
 Jaume Ventura i Tort	3m
 Jaume Vicens i Vives	3Wě
 Jaume Vidal	3hm
@@ -481,7 +481,7 @@ Jaume Xarau	3m
 Jaume Xifra	3p
 Jaume X. Soler	3cy
 Jauna Murmu	3Eī
-Jaundžeikars	3ȇ
+Jaundžeikars	3Ȅ
 Jaune Arc	3E
 Jaune Emma	3m
 Jaune Kimmel	3a
@@ -490,21 +490,21 @@ Jaune Quick-To-See Smith	3p
 Jaune toujours	3m
 Jaung-Geng Lin	3Ĕ
 Jaung Young-ming	3Wě
-Jaunius	3ȇ
+Jaunius	3Ȅ
 Jaunius Drusys	3E
 Jaunius Jasinevicius	3E
 Jaunius Juozaitis	3EF
 Jauns Mēness	3m
 Jaunutis Makariūnas	3r
-Jaunzeme	3ȇ
-Jaunzemis	3ȇ
-Jaunzems	3ȇ
+Jaunzeme	3Ȅ
+Jaunzemis	3Ȅ
+Jaunzems	3Ȅ
 J'aurais voulu…	3ċ
 Jauran	3p
-Jauregi	3ȅ
-Jáuregui	3ȅ
-Jaureguizar	3ȅ
-Jaurès	3Ȇ
+Jauregi	3Ȃ
+Jáuregui	3Ȃ
+Jaureguizar	3Ȃ
+Jaurès	3ȃ
 Jaurès Assoumou	3EFǪ
 Jaurés Lamarque Pons	3mĨ
 Jaures Ngombe	3EF
@@ -512,18 +512,18 @@ Jaurès Pacifico Cecconi	3ct
 Jauretxe apaiza	3W
 Jauría	3m
 Jaurim	36m
-Jaus	3Ȃ
+Jaus	3ǿ
 Gausbert de Puycibot|Jausbert de Puycibot	3Wm
 Jausèp Allain	3W
 Jausep Conòrd	3W
 Jaushua Sotirio	3EFǢǬ
-Jaušovec	3ȇ
-Jaussaud	3Ȇ
+Jaušovec	3Ȅ
+Jaussaud	3ȃ
 J. Austin Kerr	3cy
 Jautarkol	3W
 Jautì	3m
 Jautrīte Jukna	3cly
 Jautrīte Putniņa	3mĨ
-Jautz	3Ȃ
+Jautz	3ǿ
 Jauz	3DmĒ
 Jauza Fadhila Sugiarto	3E

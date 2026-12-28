@@ -116,7 +116,7 @@ Jan van Delft	3p
 Jan van den Abbeel	3p
 Jan van den Acker	3m
 Johannes van den Aveele|Jan van den Aveelen	3p
-Jan van den Berg	3EFǩǮ
+Jan van den Berg	3EFǩ
 Jan Van den Bergh	3EFp
 Jan van den Berghe	2Waǵ
 Jan Van den Bosch	3a
@@ -181,14 +181,14 @@ Jan van der Rassel	3E
 Jan Van der Roost	3hm
 Jan van der Schaaf	3a
 Jan van der Schoor	3p
-Jan van der Sluis	3EFǩǮ
+Jan van der Sluis	3EFǩ
 Jan Van Der Smissen	3p
 Jan van der Steen	3p
 Jan van der Stoep	3cfy
 Jan van der Straeten	3p
 Jan van der Vaardt|Jan van der Vaart	3p
 Jan van der Valk	3r
-Jan van der Veen	2EFWXpǩǵ
+Jan van der Veen	2EFWXpǩ
 Jan Van Der Veken	3Wf
 Jan van der Velden	3EFǩ
 Jan van de Venne|Jan van der Venne	3p
@@ -211,7 +211,7 @@ Jan van Dongen Jr.	3r
 Jan van Dooyeweerd	3E
 Jan van Dornicke	3pǼ
 Jan Van Dorp	3W
-Jan van Dort	3CEFǜǩǮ
+Jan van Dort	3CEFǜǩ
 Jan van Drecht	3EFgǜǩ
 Jan Vandrey	3E
 Jan van Druten	3ps
@@ -296,7 +296,7 @@ Jan van Hulten	3m
 Jan van Huysum	2p
 Jan van Ierland	3E
 Jan van IJzendoorn	3s
-Jan Vaník	3EFǮ
+Jan Vaník	3EF
 Jan van Imschoot	3p
 Jan van Ipenburg	3s
 Jan van Ispelen	3EU
@@ -328,7 +328,7 @@ Jan van Maarseveen	3c
 Jan van Mansdale	3s
 Jan van Mersbergen	3W
 Jan van Meunincxhoven	3p
-Jan van Mieris	3Wpǵ
+Jan van Mieris	3Wp
 Jan Van Mirlo	3Q
 Jan van Montfort	3s
 Jan van Munster	3ps
@@ -356,7 +356,7 @@ Jan van Paradijs	3c
 Jan van Pee	3p
 Jan van Prooyen	3ES
 Jan van Putten	3m
-Jan Van Puyenbroeck	3Wpǵ
+Jan Van Puyenbroeck	3Wp
 Jan van Raalte	3CEFǩ
 Jan van Ravenswaay	3p
 Jan van Ravesteyn	3p
@@ -370,7 +370,7 @@ Jan Vanriet	3Wpǵ
 J. van Rijckenborgh|Jan van Rijckenborgh	3W
 Joannes van Rijckevorsel|Jan van Rijckevorsel	3p
 Jan van Rijmsdyck|Jan van Rymsdyk	3p
-Jan van Roessel	3EFǩǮ
+Jan van Roessel	3EFǩ
 Jan Van Rompaey	3E
 Jan van Rooijen	3EFǩ
 Jan van Roome	3ps
@@ -380,10 +380,10 @@ Jan van Ruysbroeck	3rǼ
 Jan van Ryen	3QĚ
 Ján Vansa	3W
 Jan van Schaffelaar	3E
-Jan van Schijndel	3EFǩǯ
+Jan van Schijndel	3EFǩ
 Jan van Schoonhoven	3W
 Jan van Schuppen|Jan H. van Schuppen	3ct
-Jan van Scorel	2WmprǵǼ
+Jan van Scorel	2WmprǼ
 Jan van 's Gravenweert	3W
 Jan Vansina	3cě
 Jan van Somer	3p
@@ -458,7 +458,7 @@ Jan Vekart z Vřesovic	3ĝ
 Jan Vel	3m
 Jan Veleba	3Eī
 Jan Velíšek	3Wc
-Jan Velkoborský	3EFǭ
+Jan Velkoborský	3EF
 Jan Velte	3E
 Jan Velthuis	3p
 Ján Veme	3c
@@ -516,7 +516,7 @@ Jan Veselý	2FgmĨĬ
 Jan Vesterinen	3EFg
 J.B. Vesters|Jan Vesters	3W
 Jan Vetešník	3ES
-Jan Pieter Veth|Jan Veth	3Wpǵ
+Jan Pieter Veth|Jan Veth	3Wp
 Jan Větrovec	3E
 Jan Větrovský	3E
 Jan Vičar	32hm
@@ -567,7 +567,7 @@ Jan Vladislav	3Wǵ
 Jan Vlas	3a
 Jan Vlasák	3Wa
 Jan Vlasimsky	3m
-Ján Vlasko	3EFǯ
+Ján Vlasko	3EF
 Jan Vlastislav Plánek	3W
 Jan Vlček	2Ep
 Jan Vleminck	3W
@@ -627,8 +627,8 @@ Jan Vopat	2E
 Jan Vorel	3EF
 Jan Vorlíček	3W
 Jan Vorsterman|Johannes Vorstermans	3p
-Jan Vos	3CEFWǩǮǵ
-Jan Vošahlík	3EFǮ
+Jan Vos	3CEFWǩǵ
+Jan Vošahlík	3EF
 Jan Voskuil	3p
 Jan Voss	3EFpsǣ
 Jan Vostrčil	3a

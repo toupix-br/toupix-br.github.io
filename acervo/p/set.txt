@@ -13,7 +13,7 @@ Setareh Hosseini	3a
 Setareh Maleki	3a
 Setareh Pesyani	3a
 Setareki Bituniyata	3E
-Setareki Hughes	3EFǯ
+Setareki Hughes	3EF
 Setareki Tawake	3E
 Setariki Rakabula|Seteriki Rakabula	3E
 Seta Tuicuvu|Setariki Tuicuvu	3E
@@ -30,7 +30,7 @@ Setech	3ǻ
 Setefano Cakau	3E
 Setefano Funaki	3E
 Setefano Somoca	3E
-Setefilla	3Ȏ
+Setefilla	3ȋ
 Sete Gibernau	2EP
 Setema Gali	3EĪ
 Setembrino da Costa Alves	3BEgĠ
@@ -42,18 +42,18 @@ Setenay Özbek	3Wp
 Seteng Ayele	3Eī
 setenta discípulos|seventy disciples	2ė
 Setepenré	2ǻ
-Sete sábios do bosque de bambu|Seven Sages of the Bamboo Grove	2Wfǵ
+Sete sábios do bosque de bambu	2Wf
 Sete Saias	3m
 Sete Santos de Marraquexe|Seven Saints of Marrakesh	3ė
 Seteza Dastgir	3EFj
 Set Fire to Flames	3m
-Seth	2Wmęķȏ
+Seth	2WmęķȌ
 Seth Aaron Henderson	3e
 Seth Abderhalden	3E
-Seth Ablade	3CEFǪǯ
+Seth Ablade	3CEFǪ
 Seth Adams	3EĪ
 Seth Adkins	3a
-Seth Adonkor	3EFǢǪǭ
+Seth Adonkor	3EFǢǪ
 Seth Airam Vega	3EFǦ
 Sethalapathi Balasubramaniam	3m
 Seth Allen	3EK
@@ -100,7 +100,7 @@ Seth Casiple	3EFǬ
 Seth Cassell	3a
 Seth C. Bradford	3r
 Seth C'deBaca	3EFǬ
-Seth C. Hawkins	3Wcěǵ
+Seth C. Hawkins	3Wcě
 Seth Clabough	3W
 Seth C. Murray	3cy
 Seth Coleman	3EĪ
@@ -129,8 +129,8 @@ Setherial	3m
 Seth Etherton	3EĮ
 Seth Eugene Meek	3cy
 Seth Evans	3mĨ
-Seth Everman	3mǲǳ
-Seth Fedelin	3amǴ
+Seth Everman	3m
+Seth Fedelin	3am
 Seth Feroce	3E
 Seth Ferranti	3W
 Seth Ferry	3c
@@ -217,7 +217,7 @@ Seth Lucas	3EP
 Seth Lugo	3EĮ
 Seth Lundell	3cy
 Seth Lundy	3EK
-Seth MacFarlane	1WadmĞǳ
+Seth MacFarlane	1WadmĞ
 Seth Maness	3EĮ
 Seth Marder	3c
 Seth Margolis	3W
@@ -273,7 +273,7 @@ Seth Parusnath	3EF
 Seth Payne	3EĪ
 Seth Pepper	3EN
 Peribsen|Seth-Peribsen	2ęǻ
-Seth Peterson	3WaǵǶ
+Seth Peterson	3WaǶ
 Seth Petruzelli	3EMU
 Seth Pinsker	3d
 Seth Plum	3EFǕǥ
@@ -315,11 +315,11 @@ Seth Sidle	3EF
 Seth Sigsby	3EĮ
 Seth Silander	3c
 Seth Simmons	3EĮ
-Seth Sinovic	3EFǬǭ
+Seth Sinovic	3EFǬ
 Seth Small	3EĪ
-Seth Smith	2EaĪĮȄ
+Seth Smith	2EaĪĮȁ
 Seth Söderholm	3p
-Seth Stammler	3EFǬǭǯ
+Seth Stammler	3EFǬ
 Seth Staton Watkins	3m
 Seth Stein	3c
 Seth Stephens-Davidowitz	3fě
@@ -370,7 +370,7 @@ Seth Zvi Rosenfeld	3d
 Setia Khodaei	3EFj
 Setiawan Dalimartha	3Ĕ
 Setiawan Djody	3m
-Setién	3ȅ
+Setién	3Ȃ
 Seti Filo	3E
 Setigui Karamoko	3EFǢǪ
 Seti I	1ǻ
@@ -382,17 +382,17 @@ Sétimo Acindino|Septimius Acindynus	3ǻ
 Sétimo Antíoco|Septimius Antiochus	3ǻ
 Sétimo Doutor|Seventh Doctor	3c
 Sétimo Waquim	3ĳ
-Šetinc	3ȇ
+Šetinc	3Ȅ
 Set It Off	3m
-Setkowicz	3ȇ
+Setkowicz	3Ȅ
 Set Kurazyan	3W
-Šetkus	3ȇ
+Šetkus	3Ȅ
 Set Mattsson	3W
 Set Mo	3m
 Setnakht|Setnakhte	2ęǻ
-Seto	3ȃ
+Seto	3Ȁ
 Seto Car-wai	3EN
-Setoguchi	3ȃ
+Setoguchi	3Ȁ
 Seto Mulyadi	3ě
 Seton Airlie	3EF
 Setona Mizushiro	3W
@@ -406,7 +406,7 @@ Setonoumi Ryūshō	3E
 Seton Pringle	3Ĕ
 Seton Sobolewski	3EK
 Seto Nurdiantoro	3CEFǬ
-Seton-Watson	3Ȅ
+Seton-Watson	3ȁ
 Setora	3m
 Setora Takaboeva	3EFjǬ
 Set Osho	3Eī
@@ -425,7 +425,7 @@ Setsu Fukushima	3m
 Setsu Gotō	3m
 Setsui Kawakami	3p
 Setsu Ishiwa	3a
-Setsuji	3ȋ
+Setsuji	3Ȉ
 Setsujiro Kataoka	3EĮ
 Setsuji Satō	3a
 Setsuji Tanaka	3ES
@@ -508,7 +508,7 @@ Setsuo Tsukahara	3hm
 Setsuo Wakui	3a
 Setsuo Yamamoto	3m
 Setsuo Yazaki	3W
-Setsurō	3ȋ
+Setsurō	3Ȉ
 Setsurō Arai	3a
 Setsuro Ebashi	3cyĔ
 Setsurō Fukuda	3W
@@ -538,19 +538,19 @@ Settawat Yimyuan	3EF
 Settawut Wanthong	3EF
 Settawut Wongsai	3EFǬ
 Set Teitan	3mķ
-Settele	3Ȃ
+Settele	3ǿ
 Settembre	3m
-Setter	3Ȃ
-Setterlind	3ȉ
+Setter	3ǿ
+Setterlind	3Ȇ
 Setthaphong Sintuwongsanon	3EFǬ
 Setthawut Yordsuwan	3EĬ
 Set Things Right	35m
-Setti	3ȁ
+Setti	3Ǿ
 Setti Lakshminarasimham	3W
-Settimia	3ȍ
+Settimia	3Ȋ
 Settimia Caccini	3Oam
-Settimina	3ȍ
-Settimio	3ȍ
+Settimina	3Ȋ
+Settimio	3Ȋ
 Settimio Battaglia	3m
 Settimio Cipolla	3W
 Settimio Giampietri	3pr
@@ -558,14 +558,14 @@ Settimio Lucci	3CEFǝǤ
 Settimio Malvezzi	3Om
 Settimio Simonini	3EĬ
 Settimio Zimarino	3m
-Settimo	3ȍ
+Settimo	3Ȋ
 Settimo Gastaldi	3EFǒǤ
 Settimo Innocenti	3EĬ
 Settimo Termini	3c
 The Setting Son	3m
 Settle	3m
 Settlefish	3mċ
-Settnik	3Ȃ
+Settnik	3ǿ
 Settorae	3mđ
 Settoutah Ezzat	3m
 Settyslas Loutelamio	3EFǪ
@@ -577,4 +577,4 @@ Setu Tuilaepa	3E
 Setyana Mapasa	3E
 Setyo Budi Hartanto	3Eī
 Set Your Goals	3mċ
-Setzer	3Ȃ
+Setzer	3ǿ

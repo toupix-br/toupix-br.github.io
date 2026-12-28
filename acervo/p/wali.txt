@@ -1,11 +1,11 @@
 Wali	3cm
-Walia	3Ȅ
-Walī al-Dīn Yakan|Veliyyüddin Yeken	3Wǵ
+Walia	3ȁ
+Walī al-Dīn Yakan	3W
 Wäliäxmät Ğalimof	3a
 Wali Bahadur	3E
 Waliba ibn al-Hubab	3Wǵ
-Walicki	3ȇ
-Walid	3ȏ
+Walicki	3Ȅ
+Walid	3Ȍ
 Walid Abbas	3EFǬǭ
 Walid Abd al-Hayy	3W
 Walid Abdel Aziz	3EFgǪ
@@ -13,7 +13,7 @@ Walid Abdelkader	3EN
 Walid Abdel Maksoud	3E
 Walid Abdelwahab	3Eī
 Walid Abdul Mumuni	3EK
-Walid Abu Al-Sel	3EFǬǮ
+Walid Abu Al-Sel	3EFǬ
 Walid Abu Bakr	3W
 Walid Abu Shakra	3p
 Walid Afkir	3a
@@ -27,7 +27,7 @@ Walid Al-Alimi	3W
 Walid Alati	3EFǪ
 Walid Al-Atiyat	3a
 Walid al-Batawi	3E
-Walid Ali Osman	3EFǪǭ
+Walid Ali Osman	3EFǪ
 Walīd al-Khaṭīb	3W
 Walid al-Kubaisi	3Wd
 Walid Al-Madani	3EK
@@ -42,7 +42,7 @@ Walid Aouni	3a
 Walid Ardji|Oualid Ardji	3EFǪ
 Walid Athmani	3EFǪ
 Walid Atta	3EFǪǭ
-Walid Azaiez	3EFǪǭ
+Walid Azaiez	3EFǪ
 Walid Azaro	2EFǪǮ
 Walid Badi	3E
 Walid Badir	3CEFǯ
@@ -61,7 +61,7 @@ Walid Boughanmi	3E
 Walid Boulahya	3EV
 Walid Chattaoui	3CEFǪ
 Walid Cheddira	2EFǝǪǮ
-Walid Cherfa	3EFǢǪǭ
+Walid Cherfa	3EFǢǪ
 Walid Cherif	3EU
 Walid Chikhaoui	3EX
 Walid Dagajew	3m
@@ -74,7 +74,7 @@ Walid Doumiati	3EK
 Walid Ebeid	3p
 Walide Khyar	2E
 Walid El Boussiri	3Eī
-Walid El Karti	3EFǪǯ
+Walid El Karti	3EFǪ
 Wali Dewane	3Wǵ
 Walid Fawaz	3a
 Walid Fayed	3m
@@ -92,10 +92,10 @@ Walid Hassan	3EFǪǳ
 Walīd Hawdalī	3W
 Walid Helali	3ps
 Walid Hellal	3EFǪ
-Walid Hichri	3EFǪǭ
+Walid Hichri	3EFǪ
 Walid Ikhlassi	3W
-Walid Ismail	3EFǬǭ
-Walid Jahdali	3EFǬǭ
+Walid Ismail	3EFǬ
+Walid Jahdali	3EFǬ
 Walid Jallali	3ET
 Walid Jarmouni	3EFǢǪ
 Walid Kandel	3CEFǪ
@@ -111,8 +111,8 @@ Walid Lounis	3EFǬ
 Walid Madżdi Zajdan	3E
 Walid Mattar	3d
 Walid Mesloub	3EFǢǪǯ
-Walid Mhadeb El Khatroushi	3EFǪǯ
-Walid Mimoun	3Wmǵ
+Walid Mhadeb El Khatroushi	3EFǪ
+Walid Mimoun	3Wm
 Walid Mohamed	3E
 Walid Mohamed Hussain	3E
 Walid Nabhan	3W
@@ -125,20 +125,20 @@ Walid Qassab	3Wǵ
 Walid Qunbaz	3W
 Walid Regragui	2CEFǢǪǭ
 Walid Rezk	3E
-Walid Riachy	3aǴ
+Walid Riachy	3a
 Walid Ribah	3W
 Walid Saad	3m
-Walid Sabbar	3EFǯ
+Walid Sabbar	3EF
 Walid Sadek	3W
 Walid Saif	3Wǵ
-Walid Salah|Walid Salah Abdel Latif	3EFǪǮ
-Walid Salah El-Din	3EFǪǯ
+Walid Salah|Walid Salah Abdel Latif	3EFǪ
+Walid Salah El-Din	3EFǪ
 Walid Sedik Mohamed	3EU
 Walid Sekkour	3EFǣ
 Walid Shour	3EFǪǬ
 Walid Shurafa	3W
 Walid Smichet	3EU
-Walid Soliman	3EFWǪǯ
+Walid Soliman	3EFWǪ
 Walid Sultan Midani	3Ğ
 Walid Taher	3WĴ
 Walid Tayaa	3d
@@ -158,7 +158,7 @@ Wali Mohammadi	3W
 Wali Mohammed Wali	3Wǵ
 Wali Muhammad	3EF
 Waling Dykstra	3W
-Waliński	3ȇ
+Waliński	3Ȅ
 Wali Rainer	3EĪ
 Wali Razaqi	3a
 Wali Shah	3m
@@ -166,10 +166,10 @@ Walisinghe Harischandra	3W
 Walis Nokan	3Wǵ
 Walisson Moreira Farias Maia	3BEǟ
 Walisson Pequeno	3BE
-Waliszewski	3ȇ
+Waliszewski	3Ȅ
 Waliul Haq Rumi	3a
 Waliul Karim	3E
-Waliullah	3Ȍ
+Waliullah	3ȉ
 Wäliulla Mortazin	3a
 Waliu Ojetoye	3EFǪ
 Waliur Rahman	3W

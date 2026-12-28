@@ -1,18 +1,18 @@
-Barbachano	3ȅ
+Barbachano	3Ȃ
 Barbácio|Barbatio	3ǻ
-Barbad	3Wmǵ
+Barbad	3Wm
 Barbada de Barbades	3DEFmǬ
 Barbad Golshiri	3p
 Barbadirame	3p
 Barbados	3m
 Joe Walcott|Barbados Joe Walcott	3EU
 Bar Bahlul	3W
-Bārbale	3ȇ
+Bārbale	3Ȅ
 Barbale Ianvarashvili	3a
-Bārbals	3ȇ
+Bārbals	3Ȅ
 Barbana Dini	3m
-Barbăneagră	3ȇ
-Barbara	2WamĒǵȏ
+Barbăneagră	3Ȅ
+Barbara	2WamĒǵȌ
 Barbara A. Babcock	3cě
 Bárbara Abarca	3W
 Barbara Abart	3E
@@ -45,7 +45,6 @@ Barbara Albom	3EK
 Barbara Aleksi-Meskhishvili	3a
 Barbara Allason	3W
 Barbara Allen	1am
-Barbara Allen de Kwiatkowski	3Ǵ
 Barbara Allmaier	3E
 Barbara Allyne Bennet	3a
 Bárbara Almaraz	3EFjǫǬ
@@ -104,7 +103,7 @@ Barbara Baarsma	3ě
 Barbara Babcock	2aǷ
 Barbara Babilińska	3a
 Barbara Bacciottini	3EV
-Barbara Bach	2aǴǷ
+Barbara Bach	2aǷ
 Barbara Bacher	3E
 Barbara Bachlechner	3Eī
 Barbara Bączek	3E
@@ -113,7 +112,7 @@ Barbara Baert	3cl
 Barbara Bagócsi	3E
 Barbara Baier	3Ohm
 Barbara Bailey	1W
-Barbara Bain	2aǴǷ
+Barbara Bain	2aǷ
 Barbara Bajd	3cly
 Barbara Bakhmetev	3W
 Barbara Baldavin	3a
@@ -155,7 +154,7 @@ Barbara Bartos-Höppner	3WĴ
 Barbara Barungi	3ě
 Barbara Baryżewska	3a
 Barbara Bąska	3EV
-Barbara Bates	2aeĔǴǷ
+Barbara Bates	2aeĔǷ
 Barbara Bauer	3a
 Barbara Bawoł	3EV
 Barbara Baxley	3aǷ
@@ -232,7 +231,7 @@ Barbara Blatter	3EĬ
 Barbara Blaugdone	3W
 Barbara Bleisch	3f
 Barbara Block	3cy
-Barbara Bloemink	3aǷ
+Barbara Bloemink	3a
 Barbara Blomberg	2m
 Barbara Blüher	3p
 Barbara Bobak	3m
@@ -268,7 +267,7 @@ Barbara Bostock	3a
 Barbara Boswell	3W
 Barbara Bottner	3WaĴ
 Barbara Boucher Owens	3cl
-Barbara Bouchet	2aǴǷ
+Barbara Bouchet	2aǷ
 Barbara Bouley-Franchitti	3a
 Barbara Bourget	3n
 Barbara Boxer	2W
@@ -352,7 +351,7 @@ Barbara Butch	3Dam
 Barbara Buttinger-Förster	3ps
 Barbara Buttrick	3EU
 Barbara Byrne	3ES
-Barbara Cabrita	3aǴ
+Barbara Cabrita	3a
 Barbara Cadeddu	3cly
 Bárbara Caffarel	3ad
 Barbara Cage	3EG
@@ -401,9 +400,9 @@ Barbara Chachlewska	3E
 Barbara Chamberlin	3m
 Barbara Chan	1a
 Barbara M. Chapman|Barbara Chapman	3cl
-Barbara Chase-Riboud	3Wpsǵ
+Barbara Chase-Riboud	3Wps
 Barbara Cheeseborough	3Ǵ
-Barbara Chiappini	3aǴ
+Barbara Chiappini	3a
 Barbara Chichiarelli	3a
 Barbara Chilcott	3a
 Barbara Chittock	3E
@@ -446,7 +445,7 @@ Barbara Cook	1amǷ
 Barbara Cooney	3WĴ
 Barbara Cooper	1cls
 Barbara Corbett	3Eī
-Bárbara Corby	3Wǲ
+Bárbara Corby	3W
 Bárbara Cornudella	3E
 Bárbara Coronel	3a
 Barbara Corrado Pope	3W
@@ -531,7 +530,7 @@ Bárbara de Regil|Bárbara Regil	3a
 Barbara De Rossi	3a
 Barbara Dever	3Om
 Barbara DeWolfe	3cly
-Barbara Dex	2mȀ
+Barbara Dex	2m
 Barbara Diamond Goldin	3W
 Barbara Di Bartolo	3a
 Barbara di Castri	3W
@@ -542,7 +541,7 @@ Barbara Dickson	3amĒ
 Barbara Diethelm	3p
 Barbara Di Eugenio	3cl
 Bárbara Diez	3W
-Bárbara di Flaviano Díaz	3aǴ
+Bárbara di Flaviano Díaz	3a
 Barbara Diggens	3E
 Barbara Dillon	3WĴ
 Barbara Dimmick	3W
@@ -657,7 +656,7 @@ Barbara Feichtner	3E
 Barbara Feinman Todd	3W
 Barbara Feldbrugge	3Wa
 Barbara Feldmeyer	3cy
-Barbara Feldon	2aǴǷ
+Barbara Feldon	2aǷ
 Barbara Fenner	3a
 Barbara Ferm	3E
 Bárbara Fernandes Zaidan	3cy
@@ -829,7 +828,7 @@ Barbara Grier	3WĞ
 Barbara Griffin	3a
 Barbara Griffiths	3ET
 Barbara Grizzuti Harrison	3W
-Barbara Grocholska	3EWǵ
+Barbara Grocholska	3EW
 Barbara Gross	3EK
 Barbara Grosz|Barbara J. Grosz	3cl
 Barbara Gruber	3EĬ
@@ -892,7 +891,7 @@ Barbara Hartmann	3E
 Barbara Harvey	1ě
 Barbara Harwas-Napierała	3ě
 Barbara Harwerth	3EV
-Barbara Haščáková	3mǴ
+Barbara Haščáková	3m
 Barbara Haskell	3Wě
 Barbara Haupenthal	3EFjǣ
 Barbara Haveman	3Om
@@ -1159,7 +1158,7 @@ Barbara Knauf	3E
 Barbara Knoflach|Barbara Thaler-Knoflach	3cly
 Barbara Knox	3a
 Barbara Knudson	3aǷ
-Bárbara Koboldt	3İǴ
+Bárbara Koboldt	3İ
 Barbara Koc	3ě
 Barbara Kocan	3EV
 Barbara Kochan	3W
@@ -1251,7 +1250,7 @@ Barbara Lapajne	3a
 Barbara Larssen	3mĨ
 Barbara Lasinski	3cl
 Barbara Latham	3p
-Bárbara Latorre	3EFjǦǮ
+Bárbara Latorre	3EFjǦ
 Barbara Latos	3Eī
 Barbara Lauks	3a
 Barbara Laurent	1m
@@ -1287,7 +1286,7 @@ Barbara Levick	3Wcě
 Barbara Levinger	3Wa
 Barbara Levstik	3a
 Barbara Lewandowska	3WĴ
-Barbara Lewis	1mǾ
+Barbara Lewis	1m
 Barbara Lexa	3m
 Barbara Liebrich	3EĮ
 Barbar Ali Khan	3EU
@@ -1300,18 +1299,18 @@ Barbara Liskov	2c
 Barbara Lissarrague	3E
 Barbara Lister-Sink	3mĨ
 Barbara Lityńska	3Wa
-Barbara Livi	3aǴ
+Barbara Livi	3a
 Barbara Lizzet Sanchez	3a
 Barbara L. Kelly	1ě
 Barbara L. Langille	3cy
 Barbara Lluch	3a
 Barbara Locher	3m
-Barbara Loden	2adǴǷ
+Barbara Loden	2adǷ
 Barbara Lok	3m
 Bárbara Lombardo	3a
 Barbara Longhi	2p
 Barbara Lopes	3EFjǧ
-Bárbara López	1EaǴ
+Bárbara López	1Ea
 Barbara Lorenz-Allendorff	3cl
 Barbara Lorsheijd|Barbara Lorsheyd	3EFgjǩ
 Barbara Lory	3a
@@ -1377,7 +1376,7 @@ Bárbara María Hueva	3p
 Barbara Maria Kloos	3W
 Barbara Maria Messner	3a
 Barbara Maria Neu	3m
-Barbara Marianowska	3Wěǵ
+Barbara Marianowska	3Wě
 Barbara Patoleta|Barbara Maria Patoleta	3cly
 Barbara Maria Sierakowska	3W
 Barbara Maria Stępniewska-Janowska|Barbara Stępniewska-Janowska	3r
@@ -1435,7 +1434,7 @@ Barbara McIntire	3Eĭ
 Barbara McKee	3E
 Barbara McMahon	3W
 Barbara McMartin	3clt
-Barbara McNair	3amǴǷ
+Barbara McNair	3amǷ
 Barbara Mean	3E
 Barbara Mearns	3W
 Barbara Meck	3W
@@ -1562,7 +1561,7 @@ Barbara Newhall Follett	3W
 Barbara Newman	3ě
 Barbara Neymeyr	3f
 Barbara Nichol	3WĴ
-Barbara Nichols	3aǴǷ
+Barbara Nichols	3aǷ
 Barbara Nickel	3W
 Barbara Niedermaier	3EX
 Barbara Niedernhuber	3E
@@ -1628,7 +1627,6 @@ Barbara Pachl-Eberhart	3m
 Barbara Paciorek Paleta|Barbara Paciorek Kowalowka	3p
 Bárbara Padilla	3Om
 Barbara Pak	3E
-Bárbara Palacios|Bárbara Palacios Teyde	3Ǵ
 Barbara Pálos-Bognár	3E
 Barbara Paluch	3EK
 Barbara Palvin	2a
@@ -1638,7 +1636,7 @@ Bárbara Pardo	3E
 Barbara Park	1WĴ
 Barbara Parker	1EWī
 Barbara Parker-Mallowan	3c
-Barbara Parkins	2aǴ
+Barbara Parkins	2a
 Barbara Parritt	3m
 Barbara Pasquini	3cl
 Barbara Paterson	3s
@@ -1649,7 +1647,7 @@ Barbara Paulson	3clt
 Barbara Paulus	3ET
 Barbara Payne	3EĮ
 Barbara Payton	2WaǷ
-Bárbara Paz	3dıǴ
+Bárbara Paz	3dı
 Barbara Pearse	3cly
 Barbara Pec-Ślesicka	3a
 Barbara Peden	3E
@@ -1711,7 +1709,7 @@ Barbara Potter	3ET
 Barbara Pouwels	3a
 Barbara Poxhofer	3EFj
 Barbara Pozzobon	3EN
-Barbara Prakopenka	3aǴ
+Barbara Prakopenka	3a
 Barbara Prantl	3E
 Barbara Pratt	3p
 Barbara Pravi	2a
@@ -1746,7 +1744,7 @@ Barbara Raggl	3E
 Barbara Rakowska	3cly
 Barbara Ramsay Shaw	3cl
 Barbara Ramusack	3ě
-Barbara Randolph	3amǷ
+Barbara Randolph	3am
 Barbara Ransby	3Wě
 Barbara Ränsch-Trill	3f
 Barbara Rapp	3p
@@ -1770,7 +1768,7 @@ Barbara Reńska	3a
 Barbara Renz	3f
 Barbara Res	3W
 Barbara Reskin	3ě
-Bárbara Rey	3amǴ
+Bárbara Rey	3am
 Barbara Reys	3clt
 Barbara Rhoades	3aǷ
 Barbara Rias-Bucher	3W
@@ -1900,7 +1898,7 @@ Barbara Schock	3ad
 Barbara Schock-Werner	3r
 Barbara Scholkmann	3c
 Barbara Schöne	3am
-Barbara Schöneberger	3amǳ
+Barbara Schöneberger	3am
 Barbara Schönig	3r
 Barbara Schroth	3a
 Barbara Schulthess	3W
@@ -1927,7 +1925,7 @@ Barbara Seranella	3W
 Barbara Šerbec	3m
 Barbara Serdakowski	3W
 Barbara Serra	3EFj
-Barbarash	3ȇ
+Barbarash	3Ȅ
 Barbara Shalucha	3cly
 Barbara Shapiro	3W
 Barbara Sharanowski	3cy
@@ -1984,7 +1982,7 @@ Barbara Smolińska	3m
 Barbara Smucker	3WĴ
 Barbara Smuts	3cě
 Barbara Snell Dohrenwend	3ě
-Barbara Snellenburg	3aǴ
+Barbara Snellenburg	3a
 Barbara Śnieżek	3Wclt
 Barbara Snow	3cly
 Barbara Sobaszkiewicz	3ET
@@ -2012,17 +2010,15 @@ Barbara Stadlhuber	3m
 Barbara Stambolis	3ě
 Barbara Stančin	3E
 Barbara Stanek	3a
-Basia|Barbara Stanisława Trzetrzelewska	2mĀǿ
 Barbara Stanisławczyk	3W
 Barbara Stanley	1ě
 Barbara Stanosz	3ft
-Barbara Stanwyck	1WǴ
+Barbara Stanwyck	1W
 Barbara Stark	3EN
 Barbara Staudinger	3ě
 Barbara Stauffacher Solomon	3prs
 Barbara Stcherbatcheff	3W
 Barbara Steele	2a
-Barbara Steeman	3Ǵ
 Barbara Stefania Kossuth	3W
 Barbara Steiner	3ě
 Barbara Stelzl-Marx	3ě
@@ -2059,7 +2055,7 @@ Barbara Strohschein	3Wf
 Barbara Stromberger	3Wm
 Barbara Strozzi	2OWa
 Barbara Strzelecka	3m
-Barbara Stuart	1aǴǷ
+Barbara Stuart	1aǷ
 Barbara Stuffer	3E
 Barbara Stühlmeyer	3WhmĴ
 Barbara Suchner	3W
@@ -2067,7 +2063,7 @@ Barbara Sudnik-Wójcikowska	3cly
 Barbara Sudoł	3W
 Barbara Sue Carlsward	3cly
 Barbara Sukowa	2am
-Barbara Summers	3WǴ
+Barbara Summers	3W
 Barbara Sumner-Burstyn	3W
 Barbara Sundermann	3EK
 Barbara Sutton	3E
@@ -2101,7 +2097,7 @@ Barbara Tartaglia	3am
 Barbara Tatara	3Ǵ
 Barbara Tate	3Wp
 Barbara Taufar	3W
-Barbara Tausia	3DmǴ
+Barbara Tausia	3Dm
 Barbara Taylor	1Wě
 Barbara Taylor Bradford	2W
 Barbara Taylor Welander	3r
@@ -2143,7 +2139,7 @@ Barbara Toporska	3W
 Barbara Topsøe-Rothenborg	3ad
 Barbara Torelli	3W
 Barbara Torelli Benedetti	3W
-Bárbara Torres	1amǳ
+Bárbara Torres	1am
 Barbara Toruńczyk	3W
 Barbara Tóth	3Wě
 Barbara Townsend	3a
@@ -2155,7 +2151,7 @@ Barbara Tran	3W
 Barbara Trapido	3W
 Barbara Travis	3E
 Barbara Trent	3d
-Barbara Trentham	3adǴǷ
+Barbara Trentham	3adǷ
 Barbara Troger	3E
 Barbara Trojan	3m
 Barbara Trommer	3a
@@ -2268,7 +2264,7 @@ Barbara Welch	3E
 Barbara Weldens	3m
 Barbara Wendelken	3WĴ
 Barbara Wenta-Wojciechowska	3ES
-Barbara Werle	3amǷ
+Barbara Werle	3am
 Barbara Wersba	3WaĴ
 Barbara Wertheimer	3ě
 Barbara Westermann	3s
@@ -2353,7 +2349,7 @@ Barbara Zambrzycka-Sliwa	3s
 Barbara Zanetti	3m
 Barbara Zangerl	3E
 Barbara Zatler	3ad
-Barbara Zbrożyna	3Wpsǵ
+Barbara Zbrożyna	3Wps
 Barbara Zdzisińska	3cy
 Barbara Zechmeister	3Om
 Barbara Žefran	3a
@@ -2383,9 +2379,9 @@ Barbárfivérek	3m
 The Barbarian	3Eǰ
 Barbarian	3m
 The Barbarians	3m
-Barbarič	3ȇ
+Barbarič	3Ȅ
 Barbarigo|Ida Barbarigo	3p
-Barbarin	3ȅȆ
+Barbarin	3Ȃȃ
 Barbarina Brand	3Wǵ
 Barbarina Charlotte Grey|Barbarina Grey	3W
 Barbarito Díez	3hm
@@ -2400,7 +2396,7 @@ Bárbaro Garbey	3EĮ
 Bárbaro Morgan	3E
 Bárbaro Rivas	3p
 Barbaros Altuğ	3W
-Barbaros Barut	3EFǓǣǭ
+Barbaros Barut	3EFǓǣ
 Barbaros Binicioğlu	3a
 Barbaros Erdem	3EF
 Barbaros Erköse	3m
@@ -2410,32 +2406,32 @@ Barbarossa	3m
 Barbaros Şansal	3e
 Barbaros Sayilir	3EV
 Barbaros Yardım	3EF
-Barbaroux	3Ȇ
+Barbaroux	3ȃ
 Barbary Buffy	3Om
-Barbas	3ȅ
+Barbas	3Ȃ
 Barbasceminus	3ǻ
 Barbascura X	3Wǲ
-Barbasetti	3ȁ
-Barbashin	3ȇ
+Barbasetti	3Ǿ
+Barbashin	3Ȅ
 Barba'shmin	3ǻ
-Barbasiewicz	3ȇ
+Barbasiewicz	3Ȅ
 Barbas of Constantinople	3ǻ
 Barbatien de Ravenne	3ė
-Barbato	3ȁȍ
+Barbato	3ǾȊ
 Barbato Rometti	3EX
 Barbatos	3m
 Barbâtre	3p
 Barbatuques	3m
 Barbatus of Benevento	3ė
-Barbauld	3Ȇ
-Barbavara	3ȁ
-Barbaziano	3ȍ
+Barbauld	3ȃ
+Barbavara	3Ǿ
+Barbaziano	3Ȋ
 Barb Bellini	3EV
 Barb Bond	3E
 Barb Broen Ouellette	3EV
 Barb Bunkowsky	3Eĭ
-Barbe	3ȂȆ
-Barbeau	3Ȇ
+Barbe	3ǿȃ
+Barbeau	3ȃ
 Babette Cochois|Barbe Cochois	3Wan
 Barbecue Bob	3mu
 Barbe D'Ernecourt Saint-Balmon	3W
@@ -2445,7 +2441,7 @@ Barbee Boys	36m
 Barbe Edmée Chardon	3p
 Barbe Gendre	3W
 Barbeirinho do Jacarezinho	3m
-Bärbel	3ȏ
+Bärbel	3Ȍ
 Bärbel Balke	3W
 Bärbel Barzel	3clt
 Bärbel Bendiks	3ES
@@ -2473,7 +2469,7 @@ Bärbel Högner	3W
 Bärbel Höhn	3cltě
 Bärbel Hönisch	3cly
 Bärbel Inhelder	3ě
-Barbelivien	3Ȇ
+Barbelivien	3ȃ
 Bärbel Jung	3EFjǣ
 Bärbel Jungmeier	3EĬ
 Bärbel Kampmann	3W
@@ -2487,7 +2483,7 @@ Bärbel Köster	3E
 Bärbel Kösters Lucchitta	3cl
 Bärbel Kraemer	3W
 Bärbel Kuntsche	3p
-Barbella	3ȁ
+Barbella	3Ǿ
 Bärbel Löhnert	3Eī
 Bärbel Martin	3E
 Bärbel Mayer	3Eī
@@ -2528,19 +2524,19 @@ Bärbel Wohlleben	3EFjǣ
 Bärbel Wolfmeier	3W
 Barbe-Marguerite Henry	3a
 Barbe-Q-Barbies	3m
-Barber	3ȂȄ
-Barbera	3ȏ
-Barberán	3ȅ
+Barber	3ǿȁ
+Barbera	3Ȍ
+Barberán	3Ȃ
 Barbera Ragnoni|Suor Barbara Ragnoni	3pǼ
 Barbera van der Kaay	3am
 Barber Badger	3W
 The Barberettes	3m
-Barbero	3ȅ
+Barbero	3Ȃ
 Barbershop Harmony Society	3m
 Barber van de Pol	3W
-Barbet	3Ȇ
+Barbet	3ȃ
 Barbet Schroeder	2ad
-Barbetti	3ȁ
+Barbetti	3Ǿ
 Barb Fugate	3E
 Barb Galler-Smith	3W
 Barb Goffman	3W
@@ -2548,9 +2544,9 @@ Barb Gutzmer	3E
 Barb Heinz	3E
 Barb Hendee	3W
 Barb Honchak	3EM
-Barbiani	3ȁ
+Barbiani	3Ǿ
 Barbi Benton	3amǴǷ
-Barbič	3ȇ
+Barbič	3Ȅ
 Barbie	3m
 Barbie Almalbis	3m
 Barbie Bones	36m
@@ -2566,12 +2562,11 @@ Barbie Jamili	3EV
 Barbie Liu	3a
 Barbie Maan	3m
 Barbie Ng	3m
-Barbier	3Ȃ
+Barbier	3ǿ
 Barbieri	3EFǤ
-Barbiero	3ȁ
+Barbiero	3Ǿ
 Barbi Escobar	3m
 Barbie's Cradle	3m
-Barbie Simons	3Ǵ
 Barbie Smith	3E
 Barbie Steinhaus	3a
 Barbie the Welder	3s
@@ -2580,24 +2575,24 @@ Barbi Hayden	3Eaǰ
 Barbijaputa	3W
 Barbi Koprol	3E
 Barbi Marković	3W
-Barbin	3ȁ
+Barbin	3Ǿ
 Barbingant	3mǼ
-Barbini	3ȁ
+Barbini	3Ǿ
 Barbirotto	3BCEgĢ
 Barbi Schiller	3am
 Barbiturikills	3p
 Barb Jungr	3mĀ
 Barbka Lipovšek - Ščetinin	3E
-Bärbl	3ȏ
+Bärbl	3Ȍ
 Bärbl Bergmann	3d
 Barb Lockhart	3E
 Barb Morrison	3m
 Barb Moxness	3EWĭ
 Barb Mucha	3Eĭ
 Barbod Safaei-Mahroo	3cy
-Barbolini	3ȁ
-Barbón	3ȅ
-Barbora	3ȇ
+Barbolini	3Ǿ
+Barbón	3Ȃ
+Barbora	3Ȅ
 Barbora Antošová	3E
 Barbora Balážová	3E
 Barbora Bálková	3p
@@ -2739,11 +2734,11 @@ Barbora Váchová	3a
 Barbora Vaculíková	3Wm
 Barbora Valíková	3E
 Barbora Veselá	3Eī
-Barbora Votíková	3EFagjǲ
+Barbora Votíková	3EFagj
 Barbora Vránková	3E
 Barbora Wrzesiński	3EK
 Barbora Závadová	3EN
-Barbosa	3ȅ
+Barbosa	3Ȃ
 Barbosa Campos	3W
 Barbosa de Godois	3wĳ
 Barbosa Lessa	3mqw
@@ -2752,10 +2747,10 @@ Barbosa Lima Sobrinho	3ěĲĳ
 Barbosa Neto	3Ĳĳ
 Barbosa Romeo	3ĳ
 Barbosinha	3BEĳ
-Bărbosu	3ȇ
+Bărbosu	3Ȅ
 Barboura Morris	3aǷ
 Barbour Lathrop	3Q
-Barbra	3Ȋ
+Barbra	3ȇ
 Barbra Amesbury	3dm
 Barbra Banda	2EFUǪǮ
 Barbra & Bas	3m
@@ -2769,8 +2764,8 @@ Barbra Neski	3r
 Barbra Roylance Williams	3a
 Barbra Streisand	1WadĀĒĶ
 Barbrha Figueroa	3EFjǫǬ
-Bar Brimer	3EFaǴ
-Barbro	3ȏ
+Bar Brimer	3EFa
+Barbro	3Ȍ
 Barbro Ahonen	3E
 Barbro Alving	3W
 Barbro Andersson	3EN
@@ -2853,26 +2848,26 @@ Barb Ryman	3mu
 The Barbs	3ċ
 Barb Satake	3m
 Barb Spencer	3E
-Barbu	3Ȇ
-Barbu Brezianu	3Wǵ
+Barbu	3ȃ
+Barbu Brezianu	3W
 Barbu Cioculescu	3W
 Barbu Iscovescu	3p
-Barbul	3ȇ
+Barbul	3Ȅ
 Barbu Lăutaru	3m
 Barbu Lăzăreanu	3WěĴǵ
-Bărbulescu	3ȇ
+Bărbulescu	3Ȅ
 Barbu Nemțeanu	3Wǵ
-Barbu Paris Mumuleanu	3Wǵ
+Barbu Paris Mumuleanu	3W
 Barbu Rabii	3W
 Barbus Müller	3s
 Barbu Solacolu	3Wěǵ
 Barbu Ștefănescu Delavrancea	3Wǵ
 Barbu Theodorescu	3W
-Barbuti	3ȁ
+Barbuti	3Ǿ
 Barbu Vlădoianu	3ĝ
 Barbu Zaharescu	3ě
 Barb Whitehead	3Eĭ
 Barb Wire Dolls	3mċ
-Barby	3ȂȄ
+Barby	3ǿȁ
 Barby Asante	3Dm
 Barby Kelly	3m

@@ -24,8 +24,8 @@ Ohad Shahar	3a
 Ohad Shragai	3m
 Ohad Talmor	3mĀĨ
 Ohad Weinberg	3ET
-O'Hagan	3Ȅ
-Ohagen	3Ȃ
+O'Hagan	3ȁ
+Ohagen	3ǿ
 Oha Girl Chu! Chu! Chu!	3Đ
 Ohagirl Fuwawa	3m
 Oha Girl Maple	3Đ
@@ -33,13 +33,13 @@ Oh Ah Rang	3a
 Oh Ah-rin	3a
 Oh Ah-yeon	3a
 Oha Jesutekevwe	3EFǪ
-Ohakas	3ȇ
+Ohakas	3Ȅ
 Ōhaku Hōshihama	3W
 Ohala Halevi	3am
-Ōhama	3ȃ
+Ōhama	3Ȁ
 Ohama Kagetaka	3Ě
 OHAN	3m
-Ohana	3mȃ
+Ohana	3mȀ
 Ohan Durian	3hm
 Ohan Garo	3W
 Ohan Gikinian	3E
@@ -49,7 +49,7 @@ Ohannés Gurekian	3Er
 Ohannes Kâtipyan	3Ĕ
 Ohannes Tapyuli	3p
 O. Hansen	1E
-O'Hara	2ȃȄ
+O'Hara	2Ȁȁ
 Ohara Davies	3EU
 Ohara Keizan	3p
 Ōhara Kijū	3W
@@ -60,7 +60,7 @@ O'Hara's Playboys	3m
 Ohashi Sahei	3W
 Ōhashi Suiseki	3p
 Ohashi Trio	3mĨ
-Ōhata	3ȃ
+Ōhata	3Ȁ
 Oh! Ayatollah	3m
 O. H. Bailey	1p
 Oh Ban-suk	2EFǬǭ
@@ -73,9 +73,9 @@ Oh Byeol-cheol	3d
 Oh Byeongwoo	3E
 Oh Chae-yi	3m
 Oh Chang-hyeon	3EFǬ
-Oh Chang-hyun	3EFǬǭ
+Oh Chang-hyun	3EFǬ
 Oh Chang-kyung	3a
-Oh Chang-seok	3aǴ
+Oh Chang-seok	3a
 Oh Chang-sik	3EFǬ
 Oh Chan-sik	3EFǬ
 Oh Cheong-ja	3EV
@@ -92,25 +92,25 @@ Oh Dal-je	3p
 Oh Dal-nim	3Eī
 Oh Dal-su	3a
 Oh Ddog-yi	3EFǬ
-Ohde	3Ȃ
+Ohde	3ǿ
 Oh Do-hyun	3EFǬ
 Oh Dong-min	3a
 Oh Dong-uk	3EĮ
 Ohdra Malpica	3E
 Oh Du-cheol	3EĮ
-Ohe	3ȂȄȆ
+Ohe	3ǿȁȃ
 Ohemaa Mercy	3m
 Ohemaa Nyanin	3EK
-Õhemets	3ȇ
+Õhemets	3Ȅ
 Ohene	3Rm
 Oheneba Boachie-Adjei	3Ĕ
 Ohene Karikari	3E
-Ohene Kennedy	3EFǪǮ
+Ohene Kennedy	3EFǪ
 Ohenewa Akuffo	3E
 Ohenko Volodymyr Mykhailovych	3c
 O. Henry	1W
-O'Herlihy	3Ȅ
-Oh Eui-shik|Oh Eui-sik	3aǴ
+O'Herlihy	3ȁ
+Oh Eui-shik|Oh Eui-sik	3a
 Oh Eun Chan	3a
 Oh Eun-ho	3a
 Oh Eun-jin	3E
@@ -120,7 +120,7 @@ Oh Eun Su	3E
 Oh Eun-Sun	2EQ
 Oh Eun-young	3ĔǴ
 O. Heylen	3cy
-Ohga Tanaka	3aǴ
+Ohga Tanaka	3a
 OhGeesy	3Rm
 Oh Geon-woo	3a
 Oh Gi-bong	3EĮ
@@ -132,7 +132,7 @@ Oh Ha-Na	2E
 Oh Han-bin	3EFǬ
 Oh Ha-nee	3a
 Oh Han-ki	3W
-Oh Ha-young	2amĒǴ
+Oh Ha-young	2amĒ
 Oh Hee-joo	3EĮ
 Oh Hee-joon	3a
 Oh Hee-joong	3a
@@ -148,7 +148,7 @@ Oh Hyeon-kyeong	3a
 Oh Hyeon-soo	3a
 Oh Hye-ri	3E
 Oh Hye-soo	3a
-Oh Hye-won	3aǴ
+Oh Hye-won	3a
 Oh Hyo-Chul	3E
 Oh Hyo-geun	3EĮ
 Oh Hyon-ho	3E
@@ -173,10 +173,10 @@ Ohinode Takaaki	3E
 Oh In-pyo	3EFǬ
 Oh In-seong	3a
 OHIO101	3m
-Ohio Express	3mǾ
-Ohio Players	2mǾ
+Ohio Express	3m
+Ohio Players	2m
 Ohio State University Men's Glee Club	3m
-Ohira	3ȃ
+Ohira	3Ȁ
 Ōhira Kimata	3W
 Ōhira Mitsuyo	3W
 Ōhirayama Keishirō	3E
@@ -257,28 +257,28 @@ Oh Kyuchul	3E
 Oh Kyung-joo	3a
 Oh Kyu-taek	3EĮ
 Oh Kyu-won	3Wǵ
-OHL	3mȂȄ
+OHL	3mǿȁ
 Oh Land	3mnĒ
 Oh Laura	3m
-Ohle	3Ȃ
-Ohlendorf	3Ȃ
-Ohlenschläger	3Ȃ
-Ohler	3Ȃ
-Ohlhaussen	3Ȃ
-Ohlin	3ȉ
-Ohlmann	3Ȃ
-Öhlschläger	3Ȃ
-Ohlsen	3Ȃ
-Ohlson	3ȉ
+Ohle	3ǿ
+Ohlendorf	3ǿ
+Ohlenschläger	3ǿ
+Ohler	3ǿ
+Ohlhaussen	3ǿ
+Ohlin	3Ȇ
+Ohlmann	3ǿ
+Öhlschläger	3ǿ
+Ohlsen	3ǿ
+Ohlson	3Ȇ
 Ohlson har semester production	3m
-Ohlsson	3ȉ
-Ohly	3Ȃ
-Öhman	3ȉ
+Ohlsson	3Ȇ
+Ohly	3ǿ
+Öhman	3Ȇ
 Ohman Chehaibi	3CEFǪǮ
 Oh Man-Ho	3E
-Ohmann	3Ȃȉ
+Ohmann	3ǿȆ
 Oh Man-seok	3a
-Ohme	3Ȃ
+Ohme	3ǿ
 Ohmega Watts	3Rm
 Oh Mi-hee	3a
 Oh Mi-ja	3Eī
@@ -309,21 +309,21 @@ Oh Na-ra	3a
 OHNE90	3m
 ohnePixel	3įǲ
 Ohng Dong-gyun	3EFǬ
-Oh No|Ōno	3Rmȃ
+Oh No|Ōno	3RmȀ
 Ohno Bakufu	3p
 Oh No Oh My	3m
 Oh No Ono	3m
-Ohnsorge	3Ȃ
+Ohnsorge	3ǿ
 $oho Bani|Soho Bani	3m
 Oh-OK	3m
 Ōhō Konosuke|Naya Konosuke	3E
 Aholiab|Oholiab	2r
 Đỗ Hồng Nghi	3W
 Đỗ Hồng Quân	3m
-Ohonovskyi	3ȇ
+Ohonovskyi	3Ȅ
 O'Hooley & Tidow	3m
 Oho Ou	3a
-Ohorodnyk	3ȇ
+Ohorodnyk	3Ȅ
 Ohotaq Mikkigak	3s
 Ohoud Al Samer	3a
 Ohoulo Framelin	3EF
@@ -331,11 +331,11 @@ Oskar Howald|O. Howald	3c
 Oh Pep!	3m
 O.H. Placey	3r
 Ohq	3į
-Ohr	3Ȃ
+Ohr	3ǿ
 Ohra Kimishima	3E
 Ohrbooten	3mā
 Ohrenfeindt	3m
-Öhringen	3Ȃ
+Öhringen	3ǿ
 Oh Ro-ah	3a
 Oh Ryoong	3a
 Oh Sae-jong	3EF
@@ -355,7 +355,7 @@ Oh Sees|Osees	3m
 Oh Se-eun	3a
 Oh Se-hak	3EĮ
 Oh Se-hong	3a
-Sehun|Oh Se-hun	2aǴ
+Sehun|Oh Se-hun	2a
 Oh Se-hun	3EFǬ
 Oh Seh-wong	3EKm
 Oh Se-hyeon	3m
@@ -384,7 +384,7 @@ Oh Seung-hee	3mĒ
 Oh Seung-ho	3W
 Oh Seung-hoon	2EFagǬǴ
 Oh Seung-hwan	3EĮ
-Oh Seung-hyeon	3aǴ
+Oh Seung-hyeon	3a
 Oh Seung Jun	3EĮ
 Oh Seung-keun	3m
 Oh Seung-lip	3E
@@ -419,7 +419,7 @@ Oh Sung-won	3a
 Oh Sun-jin	3E
 Oh Sun-ok	3EV
 Oh Sun-woo	3EĮ
-Ohta	3ȃ
+Ohta	3Ȁ
 Oh Tae-geun	3EĮ
 Oh Tae-gon	3EĮ
 Oh Tae Ho	3m
@@ -437,16 +437,16 @@ Ohtrich	3f
 Oh Uh-taek	3cy
 O Hui-sun	3EFjǬ
 O-Hum	3m
-Đỗ Hùng Dũng	3EFǬǯ
-O'Hurley	3Ȅ
+Đỗ Hùng Dũng	3EFǬ
+O'Hurley	3ȁ
 Ohuro	3m
 Đỗ Huy Nhiệm	3W
-Ohvril	3ȇ
+Ohvril	3Ȅ
 Oh Won-bin	3am
 Oh Wonder	2m
 Oh Won-jong	3EFǬ
 Oh Won-seok	3EĮ
-Oh Woo-jin	3aǴ
+Oh Woo-jin	3a
 Oh Woo-ri	3ad
 Oh Ye-dam	3E
 Oh Ye-jin	2E
@@ -473,10 +473,10 @@ Oh Yoo Jin	3a
 Oh Yoo-kyung	3cy
 Oh Yoon	3EĮ
 Oh Yoo-na	3a
-Oh Yoon-ah	3aǴ
+Oh Yoon-ah	3a
 Oh Yoon-dong	3d
 Oh Yoon-hong	3a
-Oh Yoon-kyung	3EFVǬǯ
+Oh Yoon-kyung	3EFVǬ
 Oh Yoon-suk	3EĮ
 Oh Yoon-sung	3EĮ
 Oh Young-ki	3E

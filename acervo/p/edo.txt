@@ -1,8 +1,8 @@
-EDO	2įǲȅȍȏ
+EDO	2įǲȂȊȌ
 Edo Akemi	3m
 Edoarda Masi	3W
 Édouard Creuzé de Lesser|Édoard Creuzé	3E
-Edoardina	3ȍ
+Edoardina	3Ȋ
 Edoard Mielck	3r
 Edoardo Affini	3EĬ
 Edoardo Alaimo	3E
@@ -35,7 +35,7 @@ Edoardo Bonetto	3EĬ
 Edoardo Borghi	3m
 Edoardo Bortolotti	3EFǤ
 Edoardo Borzatti von Löwenstern	3cy
-Edoardo Bosio	3EFǮ
+Edoardo Bosio	3EF
 Edoardo Bove	2EFǤǯ
 Edoardo Bovolon	3EFǤ
 Edoardo Braiati	3EFǒǤ
@@ -56,7 +56,7 @@ Edoardo Caputo	3E
 Edoardo Casciano	3E
 Edoardo Catemario	3mu
 Edoardo Catinali	3EFǤ
-Edoardo Catto	3EFǤǮ
+Edoardo Catto	3EFǤ
 Edoardo Ceria	3EFǒǤ
 Edoardo Cerillo	3r
 Edoardo Chieppi	3EFǤ
@@ -159,7 +159,7 @@ Edoardo Manzoni	3EFǤ
 Edoardo Maragliano	3Ĕ
 Edoardo Marchionni	3p
 Edoardo Margheriti	3d
-Edoardo Mariani	3CEFǑǝǤǮ
+Edoardo Mariani	3CEFǑǝǤ
 Edoardo Martel	3cy
 Edoardo Martinori	3E
 Edoardo Mascheroni	3hm
@@ -243,7 +243,7 @@ Edoardo Severgnini	3EĬ
 Edoardo Sferrella	3aǴ
 Edoardo Signoretto	3ES
 Edoardo Siravo	3a
-Edoardo Soleri	3EFǝǤǮ
+Edoardo Soleri	3EFǝǤ
 Edoardo Sottini	3EFǤ
 Edoardo Stochino	3EN
 Edoardo Stoppacciaro	3a
@@ -267,7 +267,7 @@ Edoardo Valenti	3EFǝǤ
 Edoardo Velo	3a
 Edoardo Veneri	3EFǤ
 Edoardo Vera	3mĨ
-Edoardo Vergani	3EFǤǮ
+Edoardo Vergani	3EFǤ
 Edoardo Verzotti	3ES
 Edoardo Vesentini	3ct
 Edoardo Vianello	3amĒ
@@ -350,7 +350,6 @@ Edo Mörlin Visconti	3W
 Edo Mulahalilović	3m
 Edo Murić	3EK
 Edo Murtić	3p
-Edona James	3Ǵ
 Edona Kastrati	3EFjǤ
 Edona Krasniqi	3E
 Edona Kryeziu	3EFj
@@ -360,10 +359,10 @@ Edon do Amaral Neto|Edon Amaral Neto	3BCE
 Edona Reshitaj	3m
 Edon Åslund	3p
 Ed O'Neil	3EĪĮ
-Ed O'Neill	1EĪǳǶ
+Ed O'Neill	1EĪǶ
 Edo Neuhusius	3Wf
 E Dongchen	3Q
-Edon Hasani	3EFǯ
+Edon Hasani	3EF
 Edo Nicora	3EFǤ
 Edon Maxhuni	3EK
 Edon Molla|Edon Molic	3EKm
@@ -372,7 +371,7 @@ Edward Donnall Thomas|E. Donnall Thomas	2cĔǽ
 Edon Pruti	3EF
 Edon Rizvanolli	3a
 Edon Zhegrova	2EF
-Edo Ophof	3CEFǜǩǭ
+Edo Ophof	3CEFǜǩ
 Ed Opalewski	3EĪ
 Edo Parpaglioni	3W
 Edo Patregnani	3EFgǤ
@@ -412,7 +411,7 @@ E. Dot	3p
 Edot Baby|Edot Babyy	3Rm
 Edo Terglav	3E
 Ed Ott	3EĮ
-Édouard	3Ȇȍ
+Édouard	3ȃȊ
 Édouard Adam	1p
 Édouard Adenis	3W
 Edouard Adjanohoun	3cy
@@ -472,7 +471,7 @@ Edouard Bamporiki	3a
 Édouard Batiste	32m
 Édouard Baudry	3W
 Édouard Bauhain	3r
-Édouard Baumann	3EFǢǭ
+Édouard Baumann	3EFǢ
 Edouard Bauwens	3hm
 Édouard Beaudoin	3E
 Édouard Beaufils	3Wǵ
@@ -530,7 +529,7 @@ Edouard Bovy	3EF
 Édouard Buisine	3s
 Édouard Burdel	3W
 Louis Édouard Bureau|Édouard Bureau	3cyĔ
-Édouard Butin	3EFǢǮ
+Édouard Butin	3EFǢ
 Édouard Cabane	3p
 Édouard Cadol	3W
 Édouard Caillau	3a
@@ -588,7 +587,7 @@ Edouard-Léon Cortès|Édouard Cortès	3p
 Edouard Cotreuil	3Om
 Édouard Crémieux	3p
 Édouard Crevel	3r
-Édouard Crut	3EFǢǮ
+Édouard Crut	3EFǢ
 Édouard Cumenge	3c
 Édouard Cuyer	3p
 Édouard Dagnet	3r
@@ -621,7 +620,7 @@ Edouard De Bruyne|Edgard De Bruyne	3f
 Edouard de Jans	3p
 Édouard de Keyser	3WĴ
 Édouard Delabarre	3r
-Edouard de Laboulaye|Édouard René Lefèbvre de Laboulaye	2Wěǵ
+Edouard de Laboulaye|Édouard René Lefèbvre de Laboulaye	2Wě
 Paul-Édouard Delabrièrre|Édouard Delabrierre	3s
 Édouard Delalain	3W
 Édouard Delamare-Deboutteville	3c
@@ -695,7 +694,7 @@ Edouard Dubois	3Eĭ
 Édouard Dubufe|Edouard Louis Dubufe	3p
 Édouard Dubus	3Wǵ
 Édouard Duchâtelet	3r
-Édouard Ducoté	3Wǵ
+Édouard Ducoté	3W
 Édouard Ducret	3W
 Édouard Dufeu|Edouard-Jacques Dufeu	3p
 Édouard Dufournet	3E
@@ -710,8 +709,8 @@ Edouard Dunkler	3mĨ
 Édouard Duperroy	3EK
 Édouard Dupiré	3Eī
 Édouard Dupire-Rozan	3r
-Édouard Duplan	3EFǢǮ
-Edouard Duprey	3aǳ
+Édouard Duplan	3EFǢ
+Edouard Duprey	3a
 Édouard Duquet	3W
 Edouard Durussel	3s
 Édouard Duseigneur	3ĝ
@@ -801,7 +800,7 @@ Edouard Grethen	3E
 Edouard Grikurov	3hm
 Édouard Grimard	3Wcy
 Édouard Grimaux	3c
-Édouard Guerber	3Wǵ
+Édouard Guerber	3W
 Édouard Guiard	3r
 Édouard Guichard	3r
 Édouard Guillaume	1ě
@@ -880,7 +879,7 @@ Edouard Kabamba	3EFǪ
 Edouard Kaiser	3p
 Edouard Kann	3m
 Edouard Kapp	3cy
-Édouard Kargu	3EFǢǮ
+Édouard Kargu	3EFǢ
 Edward Keilig|Edouard Keilig	3r
 Édouard Kempf	3E
 Édouard Klabinski|Edward Klabiński	3EĬ
@@ -1002,7 +1001,7 @@ Edouard Meyer	1EPcy
 Edouard Michaux-Bellaire	3QWě
 Edouard Michel Ferdinand Hamman	3p
 Edouard Michel-Lançon	3p
-Édouard Michut	3EFǔǢǯ
+Édouard Michut	3EFǔǢ
 Edouard Mielche	3a
 Édouard Mignan	3m
 Edouard Millault	3m
@@ -1246,7 +1245,7 @@ Edouard Wah	3p
 Édouard Waldteufel	3W
 Édouard Wattelier	3EĬ
 Edouard Wattier	3p
-Édouard Wawrzyniak	3EFǢǯ
+Édouard Wawrzyniak	3EFǢ
 Edouard Weissandt	3p
 Édouard Wick	3EĬ
 Edouard Wicky	3EĬ
@@ -1264,7 +1263,7 @@ Edouard Wyss-Dunant	3Q
 Édouard Zarifian	3WĔ
 Édouard Zeckendorf	3ct
 Edouard Zelenine	3p
-Édouard-Zotique Massicotte	3Wěǵ
+Édouard-Zotique Massicotte	3Wě
 Édourd Burdzhalov	3ě
 Edouwe Appin	3Eī
 Edo van Belkom	3W

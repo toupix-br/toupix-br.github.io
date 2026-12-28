@@ -1,8 +1,8 @@
 Reg Abbott	3E
 Regain	3Dm
 Regal	3m
-Regalado	3ȅ
-Regali	3ȇ
+Regalado	3Ȃ
+Regali	3Ȅ
 Regaliano|Regalianus	2Ęǻ
 Reg Allen	3EFgǏ
 Regal Lily	36m
@@ -11,7 +11,7 @@ Regan Aliyah	3a
 Regan Booty	3EFǥ
 Regan Buckley	3EU
 Regan Burns	3aǶ
-Regan Charles-Cook	3EFǯ
+Regan Charles-Cook	3EF
 Regan Corrin	3Eī
 Reg Anderson	3EF
 Regan Forest	3W
@@ -39,7 +39,7 @@ Regan Potangaroa	3r
 Regan Rathwell	3EN
 Regan Riley	3EFǥ
 Regan Ryzuk	3mĨ
-Regan Slater	3EFǥǯ
+Regan Slater	3EFǥ
 Regan Smith	2EP
 Regan Steigleder	3EFjǬ
 Regan Sue	3E
@@ -58,9 +58,9 @@ Regardt Dreyer	3E
 Regardt van den Bergh	3ad
 Reg Armstrong	3EP
 Reg Arnold	3m
-Regattieri	3ȁ
+Regattieri	3Ǿ
 Reg Attwell	3EF
-Regaud	3Ȇ
+Regaud	3ȃ
 Reg Baines	3EF
 Reg Baker	3E
 Reg Balch	3cy
@@ -125,17 +125,17 @@ Regenbogen	3W
 Regen Cheung	3m
 Regene Lim	3a
 Regene Li Sun Ka	3a
-Regener	3Ȃ
+Regener	3ǿ
 Regener Pappik Busch	3Ā
 Regenia A. Perry	3ě
-Regensburger	3Ȃ
-Regent	3ȇ
+Regensburger	3ǿ
+Regent	3Ȅ
 Regent Alfred John Bidwell	3r
 Regent Cheung	3m
 Régent Lacoursière	3EN
 Regent Lam	3m
 Regents	3ċ
-Reger	3Ȃ
+Reger	3ǿ
 Reger Dowell	3EK
 Reg Evans	3a
 Regev Baruch	3mħ
@@ -166,7 +166,7 @@ Reg Garvin	3E
 Reg Gasnier	3E
 Reggery Gravenbeek	3d
 Regge vom Schulzenhof	3W
-Reggiani	3ȁ
+Reggiani	3Ǿ
 Reg Gibb	3E
 Reg Gibson	3E
 Reggie	3E
@@ -197,7 +197,7 @@ Reggie Bonnafon	3EĪ
 Reggie Bradshaw	3E
 Reggie Branch	3EĪ
 Reggie Brooks	3EĪ
-Reggie Brown	2EaĪǴ
+Reggie Brown	2EaĪ
 Reggie Bullock	2EK
 Reggie Burnette	3EĪ
 Reggie Bush	3EĪī
@@ -225,7 +225,7 @@ Reggie Crawford	3EĮ
 Reggie Cressbrook	3E
 Reggie Crist	3E
 Reggie Cross	3EK
-Reginald Davani|Reggie Davani	3EFǮ
+Reginald Davani|Reggie Davani	3EF
 Reggie Davis	3EĪ
 Reggie de Jong	3EN
 Reggie Doss	3EĪ
@@ -293,7 +293,7 @@ Reggie Kinlaw	3EĪ
 Reggie Knight	3E
 Reggie Knighton	3mu
 Reggie Lacefield	3EK
-Reggie Lambe	3EFǯ
+Reggie Lambe	3EF
 Reggie Langford Jr.	3EĪ
 Reggie Langhorne	3EĪ
 Reggie Lawrence	3EĪ
@@ -414,7 +414,7 @@ Reggie Workman	3mĀĒ
 Reggie Wyatt	3Eī
 Reggie Yates	3Dadm
 Reggie Young	3mu
-Reggiori	3ȁ
+Reggiori	3Ǿ
 Reggis Onwukamuche	3EK
 Reg Gleeson	3E
 Regg'Lyss	3mā
@@ -422,14 +422,13 @@ Reg Goldsworthy	3a
 Reg Goodacre	3EF
 Reg Goodes	3E
 Reg Gore	3EF
-Reg Gorman	3aǳ
+Reg Gorman	3a
 Reg Grant	3E
 Reg Gregory	3E
 Reg Gregson	3E
 Reg Gross	3E
 Reg Grundy	3W
 Reggy Gunn	3p
-Reggy Hasibuan	3ǳ
 Reggy Lawalata	3a
 Reggy Lines	3m
 Reggy Van De Putte	3E
@@ -446,7 +445,7 @@ Reg Harris	3E
 Reg Harrison	3CEFǥ
 Reg Hart	3E
 Reg Hayter	3W
-Reghecampf	3ȇ
+Reghecampf	3Ȅ
 Reg Hede	3E
 Reg Henderson	3E
 Reg Hickey	3E
@@ -454,7 +453,7 @@ Reg Higgins	3E
 Reg Hill	3EF
 Reghina Kuvatova	3E
 Reg Hindley|John Reginald Hindley	3E
-Reghini	3ȁ
+Reghini	3Ǿ
 Reg Holland	3EFǏ
 Reg Hollingworth	3EF
 Reg Hopkinson	3E
@@ -478,7 +477,7 @@ Regi Claire	3W
 Regiclécia Cândido	3Eī
 Regi Davis	3a
 Regidius Marion Clemens Kaczmarek	3cy
-Regidor	3ȅ
+Regidor	3Ȃ
 Regie Cabico	3Wǵ
 Regie Hamm	3m
 Regie Palabrica	3EU
@@ -503,7 +502,7 @@ Regimantas Miniotas	3EK
 Regimantas Ramonas	3ě
 Regimantas Tamošaitis	3W
 Regimo Diraja	3ĝ
-Regin	3ȏ
+Regin	3Ȍ
 Regina	2sķ
 Regina Aguilar Motta	3EK
 Regina Agyare	3cl
@@ -527,7 +526,7 @@ Régina Badet	3a
 Regina Baff	3aǷ
 Regina Baltutytė	3ES
 Regina Bańkowska-Pisarska	3cly
-Regina Baresi	3EFjǤǮ
+Regina Baresi	3EFjǤ
 Regina Bari-Nagy	3E
 Regina Bartholomäus	3EK
 Regina Barzilay	3cl
@@ -589,13 +588,12 @@ Regina Doman	3W
 Regina Do Santos	3amnİ
 Regina Dourado	3İ
 Regina Duarte	2dĳ
-Regina Dukai	3Ǵ
 Regina Dürig	3W
 Regina Echeverria	3wĲ
 Regina Elena Mesquita	3Om
 Regina Enker	3E
 Regina Oja|Regina Ermits	3E
-Regina Ernst	3aǴ
+Regina Ernst	3a
 Regina Esina	3Om
 Regīna Ezera	2Wǵ
 Regina Fechner	3cy
@@ -642,7 +640,6 @@ Regina Henscheid	3W
 Regina Hilber	3Wǵ
 Regina Hitzelberger	3Om
 Regina Hitzenberger	3cl
-Regina Hixt	3ǲ
 Regina Ho	3a
 Regina Höfer	3Eī
 Regina Holan	3EFjǬ
@@ -700,8 +697,8 @@ Regina Lange	3s
 Regina Launivuo	3am
 Regina Laval	3a
 Regina Lazareva	3m
-Réginald	3aȏ
-Reginalda	3ȍ
+Réginald	3aȌ
+Reginalda	3Ȋ
 Reginald Aldworth Daly	3cǽ
 Reginald Alec Martin	3W
 Reginald Alfonso Clemencia	3EFǩ
@@ -909,7 +906,7 @@ Reginald Haskins|Reginald Hinton Haskins	3cy
 Reginald Hathway	3E
 Reginald Hawson	3E
 Reginald Hawthorn Hooker|Reginald Hooker	3c
-Reginald Heber	3Wmǵ
+Reginald Heber	3Wm
 Reginald Heber Fitz	3Ĕ
 Reginald Heber Howe|Reginald Heber Howe, Jr.	3cy
 Reginald Henry Campbell	3p
@@ -1009,7 +1006,7 @@ Reginald New	3m
 Reginald Nooiter	3EF
 Reginald Northway	3E
 Reginaldo Andrade	3AEUĳ
-Reginaldo Antonio da Silva	3BEǯ
+Reginaldo Antonio da Silva	3BE
 Reginaldo Araújo	3BEğĢģǟ
 Reginaldo Bessa	3m
 Reginaldo Cachorrão	3EF
@@ -1022,7 +1019,7 @@ Reginaldo de Durham|Reginald of Durham	3W
 Reginaldo de Santana	3BE
 Reginaldo dos Santos	3AE
 Reginaldo Estevao	3BE
-Reginaldo Faife	3EFǪǮ
+Reginaldo Faife	3EFǪ
 Reginaldo Faria	3dmē
 Reginald of Canterbury	3W
 Reginaldo Fernandes de Oliveira	3ĳ
@@ -1206,7 +1203,7 @@ Regina Lorenz	3E
 Régina Louf	3W
 Regina Louise	3W
 Regina Loukotová	3r
-Regina Lund	3Wamǵ
+Regina Lund	3Wam
 Regina Lyaleykite	3a
 Regina Lynch-Hudson	3Wě
 Regina Machado	3ĉĸ
@@ -1276,7 +1273,7 @@ Regina Pällin	3cl
 Regina Palušná	3EK
 Regina Parra	3p
 Régina Patorni-Casadesus	3mĨ
-Regina Pavón	3aǴ
+Regina Pavón	3a
 Regina Pawuła-Piwowarczyk	3r
 Regina Pena	3bp
 Regina Pereira	3EFjǧ
@@ -1309,7 +1306,7 @@ Regina Raull	3p
 Regina Ray	3W
 Regina Rázlová	3ad
 Regina Razovová	3Wa
-Regīna Razuma	3anǴ
+Regīna Razuma	3an
 Regina Rebouças-Spieker	3cy
 Regina Řeháková	3m
 Regina Reim	3p
@@ -1391,8 +1388,8 @@ Regina Terbuc Roudi	3EV
 Regina Terruzzi	3W
 Regina Thoss	3m
 Regina Time	3E
-Regina Tiscareño	3amǴ
-Reginato	3ȁ
+Regina Tiscareño	3am
+Reginato	3Ǿ
 Regina Todorenko	2am
 Regina Torné	3admĀ
 Regina Tõško	3an
@@ -1444,10 +1441,10 @@ Regina Zinke	3EFjǣ
 Regina Zuckerberg	3a
 Regīna Žuka	3c
 Reginbald Perckmayr	3f
-Reginbaldur	3ȏ
-Reginbjörg	3ȏ
+Reginbaldur	3Ȍ
+Reginbjörg	3Ȍ
 Regin Dahl	3Wmǵ
-Regine	3ȏ
+Regine	3Ȍ
 Régine Abadia	3d
 Regine Adam	3ES
 Regine Adler|Regine Adler-Wessely	3W
@@ -1484,7 +1481,6 @@ Regine Dobberschütz	3m
 Régine Dreyfus	3W
 Regine Dura	3W
 Regine Eck	3cy
-Regine Emilie Mathisen	3ǲ
 Régine Fabri	3cly
 Regine Feigl	3cl
 Regine Felden-Hatheyer	3a
@@ -1591,7 +1587,7 @@ Regino Borobio	3r
 Regino Eladio Boti y Barreiro|Regino Boti	3Wpǵ
 Regino Boti	3ě
 Regino Cruz	3r
-Regino Delgado	3CEFǫǯ
+Regino Delgado	3CEFǫ
 Regino Garcia	3EcyĮ
 Regino Gómez Hernández	3EFǛǦ
 Regino Hernández	3E
@@ -1606,7 +1602,7 @@ Regino Ylanan	3EěīĮ
 Regino Zamora	3cy
 Regintrud	3ė
 Regin Vagadal	3E
-Régio Francisco Congo Zalata	3EFǪǭ
+Régio Francisco Congo Zalata	3EFǪ
 Johannes Müller von Königsberg|Regiomontanus	2WctǼ
 Regional Justice Center	3ċ
 Regi Penxten	3Dm
@@ -1629,7 +1625,7 @@ Régis Bonissent	3E
 Régis Bonnessée	3W
 Régis Bonvicino	3qw
 Régis Breysse	3s
-Régis Brouard	3CEFǢǯ
+Régis Brouard	3CEFǢ
 Régis Brun	3W
 Régis Brunet	3ET
 Régis Bruneton	3EFǢ
@@ -1659,8 +1655,8 @@ Régis Deparis	3p
 Régis Dericquebourg	3ě
 Régis Descott	3W
 Regis de Souza	3BE
-Régis de Trobriand	3Wǵ
-Régis Dorn	3EFǢǮ
+Régis de Trobriand	3W
+Régis Dorn	3EFǢ
 Régis Dubois	3Wd
 Régis Dubos	3a
 Régis Duprat	3m
@@ -1678,7 +1674,7 @@ Régis François Gignoux	3p
 Régis Fuchs	3E
 Régis Garrault	3EFǢ
 Régis Gayraud	3W
-Régis Genaux	3CEFǭ
+Régis Genaux	3CEF
 Régis Genté	3W
 Régis Ghesquière	3Eī
 Regis Ghezelbash	3d
@@ -1737,7 +1733,7 @@ Régis Pacheco	3Ĕĳ
 Régis Pasquier	3m
 Régis Passerieux	3W
 Régis Perray	3s
-Regis Philbin	2amĒǶ
+Regis Philbin	2amĒ
 Régis Pitbull	2ĠǈǟǮ
 Régis Porte	3a
 Régis Poulain	3m
@@ -1752,7 +1748,7 @@ Régis Ribeiro de Souza	3BEǎ
 Régis Roch	3CEFgǢ
 Régis Roinsard	3d
 Régis Rolland	3E
-Régis Rothenbühler	3CEFǭ
+Régis Rothenbühler	3CEF
 Régis Roy	3W
 Régis Royer	3a
 Régis Sahuc	3W
@@ -1778,7 +1774,7 @@ Regiswindis	3ė
 Regitze Barner	3W
 Regitze Estrup	3a
 Regitze Siggaard	3ES
-Regius	3Ȃ
+Regius	3ǿ
 Regi Van Acker	3CEF
 Reg Jenkins	3EF
 Reg Johnson	3EFcy
@@ -1804,8 +1800,8 @@ Reg Latta	3E
 Reg Lawson	3EFǏ
 Reg Leck	3EF
 Reg Ledwidge	3E
-Reglero	3ȅ
-Reg Lewis	3EFaǖǮǶ
+Reglero	3Ȃ
+Reg Lewis	3EFaǖǶ
 Reglindis Rauca	3Wa
 Reg Lindsay	3m
 Reg Livermore	3a
@@ -1830,16 +1826,16 @@ Reg Mountford	3CEFǥ
 Reg Mulavin	3E
 Reg Muller	3E
 Regna Darnell	3cě
-Regnander	3ȉ
+Regnander	3Ȇ
 Regnar Bentzen	3p
-Regnard	3aȆ
+Regnard	3aȃ
 Regnārs Vaivars	3a
 Regnaud le Queux	3W
-Regnault	3ENȆ
+Regnault	3ENȃ
 Régnault Sarasin	3p
 Reg Naylor	3E
-Regnell	3ȉ
-Regner	3Ȃ
+Regnell	3Ȇ
+Regner	3ǿ
 Regner Grasten	3d
 Regner Lynegaard	3p
 Regnerus Engelhard	3W
@@ -1847,7 +1843,7 @@ Regnerus Mansvelt	3Wf
 Reg Nettleship	3EF
 Reg Newton	3EFg
 Reg Nicholls	3Eī
-Regnier	3ȂȆ
+Regnier	3ǿȃ
 Regnier Arondeaux|Reinier Arondeaux	3s
 Reinier de Graaf|Regnier de Graaf	2WcryĔ
 Regnier Scarselli	3m
@@ -1856,11 +1852,11 @@ Reg Noble	3E
 Regnum Noricum	3m
 Regnvær	3m
 Rego Freitas	3ĳ
-Regolina	3ȍ
-Regolo	3ȍ
+Regolina	3Ȋ
+Regolo	3Ȋ
 Regolo Vecoli	3m
 Rego Melo	3ĳ
-Regonesi	3ȁ
+Regonesi	3Ǿ
 Regont Murati	3EFǬ
 Reg Osborne	3EFǪ
 Regő Szánthó	3EF
@@ -1868,7 +1864,7 @@ Rego Varsamaa	3EU
 Reg Owen	3hm
 Reg Owens	3EF
 Rego Wiklund	3m
-Reg Park	3EaǴ
+Reg Park	3Ea
 Reg Parker	3EF
 Reg Partridge	3E
 Reg Pearce	3EF
@@ -1941,14 +1937,14 @@ Reg Trigg	3E
 Reg Trotman	3EF
 Reg Turnell	3EF
 Reg Twite	3E
-Reguero	3ȅ
+Reguero	3Ȃ
 Regula Aebi	3E
 Regula Betschart	3E
 Regula Bochsler	3d
 Regula Dettwiler	3p
 Regula Egger	3Eī
 Regula Engel	3W
-Regula Esposito|Helga Schneider	3amǳ
+Regula Esposito	3am
 Regula Frei-Stolba	3ě
 Regula Gerber	3a
 Regula Grauwiller	3a
@@ -1981,8 +1977,8 @@ Régulo Rico	3m
 Regulus African	3ė
 Regurgitate	35m
 Regurgitator	3m
-Reguzzoni	3ȁ
-Reg Varney	3amĨǳ
+Reguzzoni	3Ǿ
+Reg Varney	3amĨ
 Reg Wade	3EF
 Reg Ward	3m
 Reg Warner	3EF

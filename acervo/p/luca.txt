@@ -34,8 +34,8 @@ Luca Anzilotti	3m
 Luca Aquino	3mĀ
 Luca Archibugi	3W
 Luca Arfaras	3EFĦ
-Luca Argentero	2aǴ
-Luca Ariatti	3EFǤǯ
+Luca Argentero	2a
+Luca Ariatti	3EFǤ
 Luca Armbruster	3EN
 Luca Arnaù	3W
 Luca Arzuffi	3m
@@ -81,7 +81,6 @@ Luca Battistelli	3EFVǤ
 Luca Baudo	3p
 Luca Bazzoli	3EF
 Luca Beatrice	3W
-Luca Beccari	3Ǻ
 Luca Beccaris	3E
 Luca Beccaro	3EV
 Luca Belardinelli	3EFǤ
@@ -121,7 +120,7 @@ Luca Birigozzi	3EFǝǤ
 Luca Bischeri	3EĮ
 Luca Bisogno	3EFgǤ
 Luca Bittante	3EFǤ
-Luca Bizzarri	3ahmǳ
+Luca Bizzarri	3ahm
 Luca Bizzocchi	3EF
 Luca Blasetti	3EK
 Luca Blondeau	3EFǩ
@@ -174,13 +173,13 @@ Luca Caioli	3W
 Luca Calapai	3EFǤ
 Luca Calderan	3EV
 Luca Caldirola	2EFǗǤ
-Luca Calvani	3aǴ
+Luca Calvani	3a
 Luca Cambiaso	2psǼ
 Luca Camilleri	3EF
 Luca Camilletti	3a
 Luca Campani	3EK
 Luca Campogrande	3EK
-Luca Canali	3Wǵ
+Luca Canali	3W
 Luca Cancellari	3W
 Luca Canonici	3Om
 Luca Cantagalli	3EV
@@ -201,7 +200,7 @@ Luca Casagrande	3hm
 Luca Castellazzi	2CEFgǗǤ
 Luca Castelluccia	3EK
 Luca Castelnuovo	3ET
-Luca Castiglia	3EFǒǤǯ
+Luca Castiglia	3EFǒǤ
 Luca Catellani	3EV
 Luca Cattaneo	3EFǤ
 Luca Cattapane	3p
@@ -221,7 +220,7 @@ Luca Celli	3EĬ
 Luca Censoni	3EF
 Luca Centi	3W
 Luca Centurione	3EFǤ
-Luca Ceppitelli	3EFǤǭ
+Luca Ceppitelli	3EFǤ
 Luca Cereda	3E
 Luca Cesana	3EK
 Luca Cesarini	3W
@@ -231,17 +230,17 @@ Luca Chiapello	3EV
 Luca Chiappino	3EFǤ
 Luca Chiaravalli	3m
 Luca Chierico	3EFǤ
-Luca Chikovani	3amǲ
+Luca Chikovani	3am
 Luca Chirico	3EĬ
 Luca Chiumento	3ES
-Lucaci	3ȇ
+Lucaci	3Ȅ
 Luca Ciamberlano	3p
 Luca Ciarrocca	3W
 Luca Cicolella	3W
 Luca Cigarini	2EFǝǠǤǯ
 Luca Ciotti	3c
 Luc Ackermann	3EP
-Luca Clemenza	3EFǒǤǯ
+Luca Clemenza	3EFǒǤ
 Luca Coati	3EĬ
 Luca Coccolo	3EFǤ
 Luca Cognigni	3EFǤ
@@ -266,7 +265,7 @@ Luca Cosi	3E
 Luca Costa	1E
 Luca Costabile	3EF
 Luca Covili	3EĬ
-Luca Crecco	3EFǝǤǯ
+Luca Crecco	3EFǝǤ
 Luca Crescenzi	3EFǤ
 Luca Cretti	3EĬ
 Luca Crippa	3p
@@ -337,7 +336,7 @@ Luca Di Felice	3EV
 Luca Di Fulvio	3WaĴ
 Luca Di Maggio	3EFǤ
 Luca Di Martino	3W
-Luca Di Matteo	1EFǤǯ
+Luca Di Matteo	1EFǤ
 Luca Dinulescu	3Wm
 Luca di Paolo da Matelica	3p
 Luca Di Pasquo	3E
@@ -433,7 +432,7 @@ Luca Gansser	3ps
 Luca Gargano	3mu
 Luca Garino	3EV
 Luca Garri	3EKV
-Luca Garritano	3EFǗǤǮ
+Luca Garritano	3EFǗǤ
 Luca Gasparini	3EdĬ
 Luca Gasparotto	3EFǬ
 Luca Gaurico	3ctǼ
@@ -475,7 +474,7 @@ Luca Gläser	3E
 Luca Gobbi	3EF
 Luca Goldoni	3W
 Luca Gorla	3mĨ
-Luca Gotti	3CEFǤǯ
+Luca Gotti	3CEFǤ
 Luca Gozzo	3EFǤ
 Luca Graf	3E
 Luca Granzotto	3W
@@ -490,7 +489,7 @@ Luca Guglielmi	3hm
 Luca Guidetti	3EFǤ
 Luca Hämmerle	3E
 Luca Hámori	3EU
-Luca Hänni	2auǴ
+Luca Hänni	2au
 Luca Harrington	3E
 Luca Harter	3EĬ
 Luca Hassler	3EF
@@ -538,10 +537,9 @@ Luca Jurman	3m
 Luca Kämmer	3a
 Luca Kellig	3EK
 Luca Kerber	3EFǣ
-Luca Kielhauser	3ǲ
 Luca Kieser	3W
-Luca Kilian	3EFǣǭ
-Luca Kjerrumgaard	3EFǮ
+Luca Kilian	3EFǣ
+Luca Kjerrumgaard	3EF
 Luca Klimowicz	3EFĦ
 Luca Kmet	3EF
 Luca Koleosho	2EFǤǬ
@@ -607,7 +605,7 @@ Luca Luongo	3d
 Luca Lupoli	3Om
 Luca Lurati	3EF
 Luca Lush	3Dm
-Luca Luzardi	3CEFǝǤǭ
+Luca Luzardi	3CEFǝǤ
 Luca Mack	3EFǣ
 Luca Madeo	3Eī
 Luca Madonia	3m
@@ -678,12 +676,11 @@ Luca Mattivi	3E
 Luca Mayr-Fälten	3EF
 Luca Mazzanti	3EĬ
 Luca Mazzieri	3d
-Luca Mazzitelli	3EFǝǤǭ
+Luca Mazzitelli	3EFǝǤ
 Luca Mazzone	3ENĬ
 Luca Mazzoni	3EFgǤ
 Luca Meazza	3EFǗǤ
-Luca Meirelles	3Ǯ
-Luca Meisl	3EFǭ
+Luca Meisl	3EF
 Luca Melucci	3a
 Luca Menke	3EFǣ
 Luca Menon	3EF
@@ -692,14 +689,14 @@ Luca Meregalli	3EFǑǤ
 Luca Merkel	3EK
 Luca Messi	3EU
 Luca Messori	3EFǤǩ
-Luca Mezzano	3CEFǗǤǭ
+Luca Mezzano	3CEFǗǤ
 Luca Micheletti	3Wa
 Luca Migliaccio	3ES
 Luca Migliorini	3ct
 Luca Mihai	3EF
 Luca Mihályfi	3m
 Luca Milani	3m
-Luca Zander|Luca-Milan Zander	3EFǣǭ
+Luca Zander|Luca-Milan Zander	3EFǣ
 Luca Milesi	3EFǤ
 Luca Minetti	3E
 Luca Miniero	3d
@@ -717,7 +714,7 @@ Luca Mondini	3EFgǗǝǤ
 Luca Monticelli	3EF
 Luca Montuori	3ĝ
 Luca Monverde	3p
-Luca Mora	3EFǤǯ
+Luca Mora	3EFǤ
 Luca Morelli	3EP
 Luca Moretti	2EV
 Luca Moretto	3r
@@ -737,20 +734,20 @@ Luca Münzenberger	3E
 Luca Munzinger	3E
 Luca Murabito	3E
 Luc Amyotte	3W
-Lucano|Lucan	1Wěǵǻȍ
+Lucano|Lucan	1WěǵǻȊ
 Luca Nagymihály	3ET
 Luca Nanni	3EF
 Luca Napoleone	3EF
 Luca Napolitano	3m
 Luca Nardi	3ET
 Luca Narr	3EF
-Luc-André Marcel	3Wmǵ
+Luc-André Marcel	3Wm
 Luc Andrié	3p
 Luc Andrieux	3a
 Luca Negosanti	3EU
 Luca Negri	3E
 Luca Netz	3EFǣǭ
-Lu Cangyong	3Wǵ
+Lu Cangyong	3W
 Luca Nichitean	3E
 Luca Niculescu	2Ǻ
 Luca Nissel	3EĬ
@@ -774,7 +771,7 @@ Luca Oddone	3cy
 Luca Olgiati	3E
 Luca Olivieri	3mu
 Luca Oneto	3EFǤ
-Luca Orellano	3EFĦǯ
+Luca Orellano	3EFĦ
 Luca Oriel	3a
 Luca Orlandi	3E
 Luca Orlando	3EFǤ
@@ -783,7 +780,7 @@ Luca Ortelli	3r
 Luca Ortino	3Wp
 Luca Ottaviani	3EP
 Luca Ottolino	3E
-Luca Oyen	3EFǯ
+Luca Oyen	3EF
 Luca Pacioli	1ctěǼ
 Luca Pacioni	3EĬ
 Luca Pagarini	3EFǝǤ
@@ -810,7 +807,7 @@ Luca Paudice	3EFǤ
 Luca Pavanello	3E
 Luca Pazourek	3EF
 Luca Pedersoli	3EP
-Luca Pellegrini	2EFNǝǤǭ
+Luca Pellegrini	2EFNǝǤ
 Luca Pellegrino	3cy
 Luca Penni	3pǼ
 Luca Peracino	3a
@@ -818,11 +815,11 @@ Luca Percassi	3EFǤ
 Luca Perciballi	3m
 Luca Pernici	3m
 Luca Perri	3c
-Luca Perrone	3Wǵ
+Luca Perrone	3W
 Luca Persiani	3EP
 Luca Pesando	3E
 Luca Petillo	3E
-Luca Petrasso	3EFǬǯ
+Luca Petrasso	3EFǬ
 Luca Petri	3EFǤ
 Luca Petrozzi	3E
 Luca Petrungaro	3EFǤ
@@ -857,7 +854,7 @@ Luca Poma	3W
 Luca Pompilio	3EFǤ
 Luca Pontigo	3EFǫ
 Luca Porro	3EV
-Luca Postiglione	3Wpǵ
+Luca Postiglione	3Wp
 Luca Pow	3ET
 Luc Appermont	3a
 Luca Prasse	3EF
@@ -893,7 +890,7 @@ Luc Arbogast	3m
 Luca Rea	3d
 Luca Regiardo	3EFĦ
 Luca Reichardt Ben Coker	3a
-Lucarelli	3ȁ
+Lucarelli	3Ǿ
 Luca Rényi	3EN
 Luca Reti	3s
 Luca Rettenbacher	3EP
@@ -906,7 +903,7 @@ Lucariello	3m
 Luca Riemma	3a
 Luca Righini	3EFǤ
 Luca Rigoni	3EFǤǯ
-Luca Rizzo	3EFǤǯ
+Luca Rizzo	3EFǤ
 Luca Rizzoli	3E
 Luca Rolli	3E
 Luca Roman	1E
@@ -927,17 +924,17 @@ Luca Ruffini	3EFǤ
 Luca Ruggero Jacovella	3m
 Luca Russelmann	3EV
 Lucas Wong|Lucas	1mĒ
-Lucas	3amȂȉȏ
+Lucas	3amǿȆȌ
 Lucas Abascia	3EFĦ
-Lucas Abraham	1EFĦǮ
+Lucas Abraham	1EFĦ
 Lucas Abrahão	3ĳ
 Lucas A. Buchanan	3cy
 Lucas Abud	3EFgĦ
 Luca Sacchi	3EN
 Luca Sacco	3p
-Lucas Acevedo|Lucas Javier Acevedo	3EFĦǭ
+Lucas Acevedo|Lucas Javier Acevedo	3EFĦ
 Lucas Achtschellinck	3p
-Lucas Acosta	3EFĦǯ
+Lucas Acosta	3EFĦ
 Lucas Adams	1a
 Lucas Adriaens	3p
 Lucas Agazzi	3EFǨ
@@ -946,7 +943,7 @@ Lucas Agustín Ferreira Zagas	3EFǨ
 Lucas Ahijado|Lucas Lefado	3EFǦ
 Luca Saiu	3c
 Lucas A. Kaminski	3cy
-Lucas Akins	3EFǮ
+Lucas Akins	3EF
 Luca Sala	3Eī
 Lucas Alamán|Lucas Alamán González	2Wcyě
 Lucas Alarcón	3EFǫ
@@ -954,7 +951,7 @@ Lucas Alario	2EFĦǮ
 Luca Salasnich	3c
 Lucas Alberdi	3ps
 Lucas Albert	1E
-Lucas Albertengo	3EFĦǮ
+Lucas Albertengo	3EFĦ
 Lucas Alberto Pereira da Silva	3BE
 Lucas Albornoz	3E
 Lucas Albrecht	3EFǣ
@@ -993,9 +990,8 @@ Lucas Anjos	3EFǧ
 Luca Sannino	3a
 Lucas Ansah-Peprah	3Eī
 Luca Santella	3E
-Luca Santolini	3Ǻ
 Lucas Antônio Monteiro de Barros	3ĳ
-Lucas Antônio Silva de Oliveira	3BEǎǯ
+Lucas Antônio Silva de Oliveira	3BEǎ
 Luca Santonocito	3EFǑǗǤ
 Lucas Antúnez	3EK
 Luca Sapio	3m
@@ -1014,7 +1010,7 @@ Lucas Arruda	3bp
 Luca Sartoretti	3EV
 Luca Sartori	3ESV
 Lucas Arzamendia	3EFĦǘ
-Lucas Assadi	3EFǫǮ
+Lucas Assadi	3EFǫ
 Luca Saudati	3EFǑǤ
 Lucas Auer	3EP
 Lucas Aurelio	3a
@@ -1022,10 +1018,10 @@ Luca Savazzi	3a
 Lucas Aveldaño	3EFĦ
 Lucas Avendaño	3EFǫ
 Lucas A. Vignale|Lucas Vignale	3d
-Lucas Ayala	3EFĦǫǬǯ
+Lucas Ayala	3EFĦǫǬ
 Lucas Ayarragaray	3ě
 Lucas Azevedo Vasconcellos	3cky
-Lucas Babin	3amǴ
+Lucas Babin	3am
 Lucas Bachelier	3E
 Lucas Bacmeister	2EměǼ
 Lucas Bahdi	3EU
@@ -1039,7 +1035,7 @@ Lucas Banegas	3EFĦ
 Lucas Baptista Duarte	3cy
 Lucas Barbosa	2ABE
 Lucas Barbosa de Almeida Silva	3ĳ
-Lucas Barcellos	3BEǍǮ
+Lucas Barcellos	3BEǍ
 Lucas Bárcena	3W
 Lucas Barker	3E
 Lucas Barrarijo	3EF
@@ -1048,7 +1044,7 @@ Lucas Barrera Oro	3E
 Lucas Barreto	3EFĳ
 Lucas Barrett	3c
 Lucas Barrios	2CEFġĦǬǮ
-Lucas Barros	3BEǎǭ
+Lucas Barros	3BEǎ
 Lucas Bartlett	3EFǬ
 Lucas Bassadone	3EF
 Lucas Basset	3E
@@ -1068,7 +1064,7 @@ Lucas Beneteau	3EĬ
 Lucas Beniermann	3C
 Lucas Bergström	2EFgǕ
 Lucas Bergvall	2EF
-Lucas Bernabe	3aǴ
+Lucas Bernabe	3a
 Lucas Bernadou	3EFǢ
 Lucas Bernard	1ě
 Lucas Bernardi	2CEFĦǯ
@@ -1079,15 +1075,15 @@ Lucas Bessire	3cd
 Lucas Bezerra de Mattos Brito	3cky
 Lucas Bianchi	3E
 Lucas Biglia	2ĦǑǝǯ
-Lucas Bijker	3EFǩǭ
+Lucas Bijker	3EFǩ
 Lucas Bini	3E
 Lucas Birnbaum	3E
 Luca Sbisa	3E
 Lucas Bjerregaard	3Eĭ
 Lucas Bjerre Rasmussen	3E
-Lucas Black	1aǴǶ
+Lucas Black	1aǶ
 Lucas Blakeley	3EP
-Lucas Blondel	3EFĦǭ
+Lucas Blondel	3EFĦ
 Lucas Bloodoff	3E
 Lucas Boada	3EĮ
 Lucas Bogado	3EĬ
@@ -1111,7 +1107,7 @@ Lucas Bove	3ĳ
 Lucas Boyé	2EFĦǘǮ
 Lucas Bracco	3EFĦ
 Lucas Bradley	1r
-Lucas Braga Ribeiro|Lucas Braga	3BEǮ
+Lucas Braga Ribeiro|Lucas Braga	3BE
 Lucas Braulio Areco	3Wmp
 Lucas Bravo	2aǴ
 Lucas Brennan	3EM
@@ -1132,7 +1128,7 @@ Lucas Brunnenkant	3EK
 Lucas Brunner	3EX
 Lucas Bryant	3aǶ
 Lucas Búa|Lucas Búa de Miguel	3E
-Lucas Buadés	3EFǢǯ
+Lucas Buadés	3EFǢ
 Lucas Buda	3AE
 Lucas Buelvas	3Ǵ
 Lucas Buit	3E
@@ -1147,7 +1143,6 @@ Lucas Caballero Calderón	3W
 Luca Scacchetti	3r
 Lucas Caires	3BE
 Lucas Calderón	3EFĦ
-Lucas Calegari	3ǭ
 Lucas Calil	3ĳ
 Lucas Calodat	3EFǢ
 Lucas Calviño	3EFgĦ
@@ -1155,7 +1150,7 @@ Lucas Cambresy	3E
 Lucas Camejo	3EF
 Lucas Camelo	3EFǢ
 Lucas Camilo	3BEǉ
-Lucas Camilo Hernández Perdomo|Lucas Hernández Perdomo	3EFǌǨǭ
+Lucas Camilo Hernández Perdomo|Lucas Hernández Perdomo	3EFǌǨ
 Lucas Cammareri	3E
 Lucas Campello-Gonçalves	3cky
 Lucas Campelo	3ĳ
@@ -1180,16 +1175,16 @@ Lucas Carrizo	3EFĦ
 Luca Scarsini	3E
 Lucas Carstensen	3EĬ
 Lucas Carvalho	1AEī
-Lucas Carvalho da Silva	3BEǍǭ
+Lucas Carvalho da Silva	3BEǍ
 Lucas Casey	3E
 Lucas Cashmore	3E
 Luca Scassa	3EP
 Lucas Castro	1EFĦ
-Lucas Castromán	3EFĦǘǝǮ
+Lucas Castromán	3EFĦǘǝ
 Lucas Castro Vilas	3EFǦ
 Lucas Catarina	3ET
 Lucas Catherine	1a
-Lucas Cavalcante Silva Afonso	3BEĢǭ
+Lucas Cavalcante Silva Afonso	3BEĢ
 Lucas Cavallini	2EFǬǮ
 Lucas Cazorla	3EFǦ
 Lucas Ceballos	2EFĦ
@@ -1204,7 +1199,7 @@ Lucas Chatonnier	3E
 Luca Schätti	3EĬ
 Luca Schaub	3a
 Lucas Cháves	3EFgĦ
-Lucas Chávez	3EFVǫǯ
+Lucas Chávez	3EFVǫ
 Luca Scheel	3EFjǣ
 Luca Schelfhout	3EF
 Luca Scheper	3E
@@ -1247,7 +1242,7 @@ Lucas Cormier	3E
 Lucas Cornejo	3EFĦ
 Lucas Cornelisz.|Lucas Cornelisz de Kock	3p
 Luca Scorrano	3cy
-Lucas Correa	3EFĦǝǯ
+Lucas Correa	3EFĦǝ
 Lucas Correia	3EF
 Lucas Corvée	3E
 Luca Scorziello	3m
@@ -1263,20 +1258,20 @@ Lucas Cranach, o Velho|Lucas Cranach the Elder	1Ǽ
 Lucas Créange	3E
 Lucas Crespi	3a
 Luca Scribani Rossi	3E
-Lucas Crispim	3ģǈǯ
+Lucas Crispim	3ģǈ
 Luca Scrollavezza	3EV
-Lucas Cruikshank	2aǲǳ
+Lucas Cruikshank	2a
 Lucas Cruz	1E
-Lucas Cueto	3EFǣǮ
+Lucas Cueto	3EFǣ
 Lucas Cuevas	3EFĦ
-Lucas Cunha	3BEǭ
+Lucas Cunha	3BE
 Lucas Custódio Lomba Rocha	3cy
-Lucas da Cruz Oliveira	3BEǭ
+Lucas da Cruz Oliveira	3BE
 Lucas Da Cunha	2Ǣǯ
 Lucas Damián Rodríguez	3EFĦ
 Lucas Daniel	1E
 Lucas Daniel Echenique	3EFĦ
-Lucas Wilchez|Lucas Daniel Wilchez	3EFĦǯ
+Lucas Wilchez|Lucas Daniel Wilchez	3EFĦ
 Lucas Dantas	3EF
 Lucas Da Silva	1Eī
 Lucas da Silva de Jesus|Lucas Silva	3BEğ
@@ -1285,7 +1280,7 @@ Lucas da Silva Ribeiro Campos	3BEǎ
 Lucas da Silva Rocha	3BE
 Lucas da Silva Torres	3cy
 Lucas da Silva Xavier	3BE
-Lucas Daubermann	3BEǭ
+Lucas Daubermann	3BE
 Lucas Dauge	3EĬ
 Lucas Daury	3EFǢ
 Lucas David	1ě
@@ -1293,7 +1288,7 @@ Lucas Dawson	3EF
 Lucas de Alexandria|Lukas of Alexandria	3E
 Lucas de Almeida Marrão	3p
 Lucas de Assis Silva Andrade	3cky
-Lucas Deaux	3EFǢǯ
+Lucas Deaux	3EFǢ
 Lucas Debargue	32mĨ
 Lucas Debes	3W
 Lucas De Bolle	3EF
@@ -1309,7 +1304,7 @@ Lucas Delangle	3d
 Lucas Del Bianco Faria	3cky
 Lucas Delgado	3EFĦ
 Lucas De Lima	1ĳ
-Lucas De Lima Tagliapietra	3BEǭ
+Lucas De Lima Tagliapietra	3BE
 Lucas Del Mouro	3cy
 Lucas del Olmo Alfonso	3W
 Lucas de Longa	3r
@@ -1345,8 +1340,8 @@ Lucas Díaz Parcero	3EFgǦ
 Lucas Didier	3E
 Lucas Dietens	3a
 Lucas Di Grazia	3EFgĦ
-Lucas Di Yorio	3EFĦǮ
-Lucas Domínguez	3EFcyǫǭ
+Lucas Di Yorio	3EFĦ
+Lucas Domínguez	3EFcyǫ
 Lucas Donat	3a
 Lucas Dorado	3m
 Lucas dos Santos	1EFīǫ
@@ -1394,11 +1389,11 @@ Luca Serio Bertolini	3m
 Lucas Espíndola	3EFĦ
 Lucas Espindola da Silva	3BE
 Lucas Espinoza	3ǳ
-Lucas Esquivel	3EFĦǟǭ
+Lucas Esquivel	3EFĦǟ
 Luca Sestak	3amĀĨ
 Lucas Perri|Lucas Estella Perri	2Ģ
 Lucas Estevan Soares	3ı
-Lucas Esteves	3ġǭ
+Lucas Esteves	3ġ
 Lucas Estrada	3Dm
 Luca Seta	3am
 Lucas Etter	3E
@@ -1411,8 +1406,7 @@ Lucas Fagin	3m
 Lucas Fagundes	3mu
 Lucas Faijdherbe	3EK
 Lucas Farias	3BEFĢĦ
-Lucas Fasson	3ǯ
-Lucas Favalli	3EFĦǯ
+Lucas Favalli	3EFĦ
 Lucas Fayard	3į
 Lucas Faydherbe	3rs
 Lucas F. Bacci	3cy
@@ -1468,13 +1462,13 @@ Lucas Gabriel Ribeiro Firmo	3BE
 Lucas Gabriel Silva	1EFĦ
 Lucas Gabrielsson	3EF
 Lucas Gaday	3EĬ
-Lucas Gafarot	3EFĦǦǯ
+Lucas Gafarot	3EFĦǦ
 Lucas Gage	3ǲ
 Lucas Galán	3EFĦ
 Lucas Galdino	3BEğ
 Lucas Gallardo	3EK
 Lucas Gallo	3d
-Lucas Galvão	3BEǯ
+Lucas Galvão	3BE
 Lucas Galvino	3a
 Lucas Gama Moreira	3BE
 Lucas Gamba	3EFĦ
@@ -1499,7 +1493,7 @@ Lucas Giraldo	3s
 Lucas Glover	3Eĭ
 Lucas Godoy	3EFĦ
 Lucas Goldenberg	3EK
-Lucas Gómez|Lucas Góme	1EFTUĦǫǮ
+Lucas Gómez|Lucas Góme	1EFTUĦǫ
 Lucas Gomes	1F
 Lucas Gomes da Silva	3BEǍǮ
 Lucas Gomes Fonseca Barreto	3EF
@@ -1574,12 +1568,12 @@ Lucas Horenbout|Lucas II Horenbout	3pǼ
 Lucas Hornos	3ı
 Lucas Hoyos	3EFgĦ
 Lucas Huckle	3EV
-Lucas Hufnagel	3EFǣǯ
+Lucas Hufnagel	3EFǣ
 Lucas Hüsgen	3W
 Luca Shytaj	3EXcy
 Luca Signorelli	2Ǽ
 Luca Sigrist	2E
-Luca Siligardi	3EFǗǤǯ
+Luca Siligardi	3EFǗǤ
 Luca Silvestrin	3EK
 Luca Simeoni	3EFǤ
 Luca Simoni	3Eī
@@ -1599,7 +1593,7 @@ Lucas Jagger	3Y
 Lucas Jakubczyk	3Eī
 Lucas James	1E
 Lucas James Byrne	3EK
-Lucas Janson|Lucas Pibe Janson	3EFaĦǘǮ
+Lucas Janson|Lucas Pibe Janson	3EFaĦǘ
 Lucas Janssen	3EĬ
 Lucas Janszoon Waghenaer	3Ǽ
 Lucas Jansz Sinck	3Wct
@@ -1627,7 +1621,7 @@ Lucas Kalala	3EF
 Lucas Kanieski	3AEN
 Lucas Karschau	3E
 Lucas Katsumi Rocha Hinoshita	3cy
-Lucas Kaufmann	3BEǮ
+Lucas Kaufmann	3BE
 Lucas Kawan	3BE
 Lucas Keijzer	3ES
 Lucas Kikoti	3EFǪ
@@ -1689,15 +1683,15 @@ Lucas Levy	3E
 Lucas Leyva	3d
 Lucas Lezcano	3EFĦ
 Lucas Liascovich	3EX
-Lucas Licht	3CEFĦǭ
+Lucas Licht	3CEFĦ
 Lucas Lilembo	3EV
 Lucas Lima	1Ǌǯ
 Lucas Lindholm	3m
-Lucas Lingman	3EFǯ
+Lucas Lingman	3EF
 Lucas Liß	3EĬ
 Lucas Lissens	3EF
 Lucas Llach	3W
-Lucas Lobos	3EFĦǫǬǯ
+Lucas Lobos	3EFĦǫǬ
 Lucas Lombard	3m
 Lucas Longoni	3EFĦ
 Lucas Loob Trygg	3E
@@ -1729,7 +1723,7 @@ Lucas Machuca	3EK
 Lucas Navarro|Lucas Macías Navarro	3m
 Lucas Macie	3p
 Lucas M. Macri|Lucas Macri	3c
-Lucas Macula	3BEǍǯ
+Lucas Macula	3BEǍ
 Lucas Madalóz	3AEV
 Lucas Magnin	3Wm
 Lucas Maguire	3E
@@ -1746,15 +1740,15 @@ Lucas Malvacini	3Ǵ
 Lucas Mancinelli	3EFĦ
 Lucas Maniema	3EK
 Lucas Manzano	3Wa
-Lucas Marcolini Dantas Bertucci	3BEǯ
-Lucas Marcos|Lucas Marcos Meireles	1BEǮ
+Lucas Marcolini Dantas Bertucci	3BE
+Lucas Marcos|Lucas Marcos Meireles	1BE
 Lucas Mareque	3EFĦǘǞ
 Lucas Marí	1EK
 Lucas Mariano	1AEK
 Lucas Marinho	3cky
-Lucas Mario Horvat	3EFĦǯ
+Lucas Mario Horvat	3EFĦ
 Lucas Maronnier	3EFǢ
-Lucas Marques	3ġǋǎǭ
+Lucas Marques	3ġǋǎ
 Lucas Marques da Silva	3BE
 Lucas Marques de Camargos	3cy
 Lucas Marques de Oliveira	3BE
@@ -1769,7 +1763,7 @@ Lucas Martínez Vegaso	3Q
 Lucas Martins	1AEM
 Lucas Martorell	3EFĦ
 Lucas Masciano	3m
-Lucas Masoero	3EFĦǭ
+Lucas Masoero	3EFĦ
 Lucas Massaccesi	3EF
 Lucas Massaro Garcia Gama	3EF
 Lucas Mata	3Eī
@@ -1793,7 +1787,7 @@ Lucas Medina	3EP
 Lucas Meek	3EFǬ
 Lucas Meersman	3p
 Lucas Meister	3E
-Lucas Melano	3EFǘǫǮ
+Lucas Melano	3EFǘǫ
 Lucas Menanteau	3EĬ
 Lucas Mendes	2FĢĲǬ
 Lucas Michel Mendes|Lucas Mendes	2ǟǬǭ
@@ -1803,11 +1797,11 @@ Lucas Mensa	3E
 Lucas Menz	3EFgǣǬ
 Lucas Mercuri	3E
 Lucas Méret	3E
-Lucas Merol|Lucas Merolla	3EFĦǭ
+Lucas Merol|Lucas Merolla	3EFĦ
 Lucas Mesones	3EFǨ
 Lucas Meza	3EFĦ
 Lucas Mezenga	3BE
-Lucas Michal	1EFǢǮ
+Lucas Michal	1EFǢ
 Lucas Michel	1BE
 Lucas Miedler	3ET
 Lucas Míguez	3s
@@ -1829,19 +1823,19 @@ Lucas Monzón	3EFĦǨ
 Lucas Moraes	3AEP
 Lucas Morais	3EF
 Lucas Morales	3EFǨ
-Lucas Morelatto	3BEǯ
+Lucas Morelatto	3BE
 Lucas Moripe	3EFǪ
 Lucas Moscariello	3E
 Lucas Mösch	3c
 Lukas Moser|Lucas Moser	3pǼ
 Lucas Moya	3EFĦ
 Lucas Msomba	3EU
-Lucas Mugni	3EFğĦǯ
+Lucas Mugni	3EFğĦ
 Lucas Mugnier	3E
 Lucas Mulazzi	3EFĦ
 Lucas Munk Billing	3a
 Lucas Musculus	3EFǣ
-Lucas Nahuel Rodríguez	3EFĦǭ
+Lucas Nahuel Rodríguez	3EFĦ
 Lucas Nanía	3EFĦ
 Lucas Naranjo	3EFĦ
 Lucas Nardi	3CEFĦ
@@ -1918,11 +1912,11 @@ Lucas Pantelis|Loukas Pantelis	3EFǬ
 Lucas Papaconstantinou	3EFgǬ
 Lucas Papademos|Loukas Papademos	1ěǺǽ
 Luca Sparandeo	3EFǤ
-Lucas Parodi	3EFĦǭ
+Lucas Parodi	3EFĦ
 Lucas Parra	3EFǦ
 Lucas Parsons	3Eĭ
 Lucas Passarelli	3BE
-Lucas Passerini	3EFĦǮ
+Lucas Passerini	3EFĦ
 Lucas Patanelli	3EFĦ
 Lucas Pater	3W
 Lucas Paterlini	3E
@@ -1971,8 +1965,7 @@ Lucas Piovi	3EFĦ
 Lucas Pirard	3EFg
 Lucas Pires Silva|Lucas Pires	3ģ
 Luca Spirito	3EV
-Lucas Piton	3ǭ
-Lucas Pittinari	3EFĦǭ
+Lucas Pittinari	3EFĦ
 Lucas Pitzer	3E
 Lucas Pizane	3m
 Luke Plapp|Lucas Plapp	2EĬ
@@ -1984,7 +1977,7 @@ Lucas Polese	3ĳ
 Lucas Poletto	3BEFĦǉ
 Lucas Poli	3BE
 Lucas Ponce	3E
-Lucas Porcar	3CEFǦǮ
+Lucas Porcar	3CEFǦ
 Luca Sportelli	3a
 Lucas Pos	3EFǬ
 Lucas Possignolo	3BEĢ
@@ -2000,7 +1993,7 @@ Lucas Pruzzo	3EFĦ
 Lucas Pugh	3EFĦǘ
 Lucas Puhl	3E
 Lucas Puig	3E
-Lucas Pusineri	3CEFĦǘǯ
+Lucas Pusineri	3CEFĦǘ
 Lucas Puyol	3EF
 Lucas Quevedo	3cky
 Lucas Quintana	3EFǫ
@@ -2016,7 +2009,7 @@ Lucas Ramon	1ǉ
 Lucas Ramos	1BEĳ
 Lucas Ramos Roggia|Lucas Roggia	3BEǊǑ
 Lucas Rangel	3EV
-Lucas Rangel Nunes Gonçalves	3BEǮǯ
+Lucas Rangel Nunes Gonçalves	3BE
 Lucas Rastello	3EFgǢ
 Lucas Raul Fernandez Piana	3cy
 Lucas Rawlings	3EFǬ
@@ -2031,9 +2024,9 @@ Lucas Renoir	3E
 Lucas Rey	3E
 Lucas Reyes	3EK
 Lucas Rian	3BE
-Lucas Ribamar|Ribamar	3ǈǎǟǮ
+Lucas Ribamar|Ribamar	3ǈǎǟ
 Lucas Ribeiro	1EFĳǨ
-Lucas Ribeiro Costa	1BEǮ
+Lucas Ribeiro Costa	1BE
 Lucas Ribeiro dos Santos	3BE
 Lucas Ribeiro Jarduli	3cy
 Lucas Richman	3hm
@@ -2045,13 +2038,13 @@ Lucas Rincón Romero Espinoza	3ĝ
 Lucas Ríos	3EFĦ
 Lucas Ríos Demalde	3r
 Lucas Rive	3o
-Lucas Robertone	3EFĦǯ
+Lucas Robertone	3EFĦ
 Lucas Roberto Pereira Gomes	3cky
 Lucas Rocrou	3EFǢ
 Lucas Rodrigo dos Santos	3cky
 Lucas Rodrigues	1BEF
 Lucas Rodrigues da Silva	3AEī
-Lucas Rodríguez	1EFĦǨǮǲǳ
+Lucas Rodríguez	1EFĦǨǲǳ
 Lucas Rodriguez Forti	3cy
 Lucas Rodríguez Pire	3c
 Lucas Rodríguez Trezza	3EFǨ
@@ -2060,7 +2053,7 @@ Lucas Rojo	3AEĮ
 Lucas Román	1EFǤ
 Lucas Romero	1EFĦǯ
 Lucas Ros	3E
-Lucas Rosa	1BEġǭ
+Lucas Rosa	1BEġ
 Lucas Röser	3EFǣ
 Lucas Rosier	3EF
 Lucas Rossi	3E
@@ -2079,7 +2072,7 @@ Lucas Sadesky	3E
 Lucas Sainz	3Emu
 Lucas Salas	3EFĦ
 Lucas Salatta	3N
-Lucas Salinas	3BEǮ
+Lucas Salinas	3BE
 Lucas Salles	3ı
 Lucas Samaras	3ps
 Lucas Sanabria	3EFǨ
@@ -2090,13 +2083,12 @@ Lucas Sanseviero	3EFǨ
 Lucas Santa Ana	3d
 Lucas Santamaria	3E
 Lucas Santos	1ı
-Lucas Santos da Silva	3BEǯ
+Lucas Santos da Silva	3BE
 Lucas Santos Siqueira	3BEǈ
 Lucas Sarasketa	3EF
-Lucas Sasha	3ǯ
 Lucas Savoye	3E
 Lucas S. Barrientos	3cy
-Lucas Scaglia	3EFĦǯ
+Lucas Scaglia	3EFĦ
 Lucas Schacht	3Ĕ
 Lucas Schädlich	3EĬ
 Lucas Schaefer	3W
@@ -2134,7 +2126,7 @@ Lucas Silva Melo	3BEĢ
 Lucas Silva Rodrigues	1BE
 Lucas Silveira	3uĨ
 Lucas Simões	3pr
-Lucas Simón	1EFĦǮ
+Lucas Simón	1EFĦ
 Lucas Simone	1EV
 Lucas Simonsson	3ǲ
 Lucas Sims	3EĮ
@@ -2151,7 +2143,7 @@ Lucas Sotero	3BEǟ
 Lucas Soto	3EFǫ
 Lucas Sotteau	3E
 Lucas Souto	3EF
-Lucas Souza	1BEFmĳǯ
+Lucas Souza	1BEFmĳ
 Lucas Spampinato	3W
 Lucas Spence	3EĮ
 Lucas Spencer	1E
@@ -2174,12 +2166,12 @@ Lucas Tanaka	1EK
 Luca Stancu	3EF
 Luca Stanga	3EFǤ
 Luca Stangl	3m
-Lucas Tao Kilmer Larsen	3įǲ
+Lucas Tao Kilmer Larsen	3į
 Lucas Tauzin	3E
 Lucas Tavares	3BEǭ
 Lucas Taverna	3EF
 Lucas Tavernier	3a
-Lucas Taylor	1BEdġǭ
+Lucas Taylor	1BEdġ
 Luca Stefani	3E
 Luca Steiner	3E
 Luca Steinfeldt	3EFǣ
@@ -2195,7 +2187,7 @@ Lucas Thiéfaine	3muħ
 Lucas Thiem	3a
 Lucas Thomaz Ribeiro	3AEV
 Lucas Thwala	2EFǪ
-Lucas Till	2aǴǶ
+Lucas Till	2aǶ
 Lucas Tischer	3AEK
 Lucas Tobias	1E
 Lucas Tocantins	3BEǟ
@@ -2215,7 +2207,7 @@ Lucas Towers	3EĬ
 Luca Strabucchi	3E
 Lucas Tramèr	3ES
 Lucas Trecarichi	3EFĦǠ
-Lucas Trejo	3EFĦǭ
+Lucas Trejo	3EFĦ
 Luca Stricagnoli	3mu
 Lucas Triviño	3EFĦ
 Luca Strizzolo	3EFǤ
@@ -2250,15 +2242,15 @@ Lucas Vargas	3BE
 Lucas Vásquez de Ayllón|Lucas Vázquez de Ayllón	3QǼ
 Lucas Veen	3E
 Lucas Velarte	3E
-Lucas Velasco	3amǴ
+Lucas Velasco	3am
 Lucas Velásquez	3EFaǫ
 Eugenio Lucas Velázquez|Lucas Velázquez	3p
 Lucas Veloso	3a
 Lucas Ven	3EK
 Lucas Vennegoor of Hesselink	3EFǩ
 Lucas Ventura Lopes	3BE
-Lucas Venuto	3BEǯ
-Lucas Vera	1EFĦǯ
+Lucas Venuto	3BE
+Lucas Vera	1EFĦ
 Lucas Vera Piris	3EFĦ
 Lucas Vergílio	3ĳ
 Lucas Veríssimo	2ĠǞǭ
@@ -2275,7 +2267,7 @@ Lucas Vieira Lima	3cy
 Lucas Vila	3E
 Lucas Vilar	3Eī
 Lucas Vilela	3cky
-Lucas Villalba	3EFĦǨǭ
+Lucas Villalba	3EFĦǨ
 Lucas Villarruel	3EFĦ
 Lucas Villela	3EF
 Lucas Vinicius Gonçalves Silva	2Ǯ
@@ -2305,9 +2297,8 @@ Lucas Williamson	3EK
 Lucas Willian	3BE
 Lucas Wingert	3BE
 Lucas Winnips	3W
-Lucas with Strangers	3ǲ
 Lucas Wolf	1EFPǣ
-Lucas Woudenberg	3EFǩǭ
+Lucas Woudenberg	3EFǩ
 Lucas Xavier	1EĪ
 Lucas Yan	1EF
 Lucas Yeomans	3EF
@@ -2345,7 +2336,7 @@ Luca Tauschmann	3EF
 Luca Tedeschi	3EFǤ
 Luca Tedeschini	3EK
 Luca Telese	3W
-Lucatelli	3ȁ
+Lucatelli	3Ǿ
 Luca Tencati	3EV
 Luca Tentoni	3W
 Luca Tesconi	3E
@@ -2393,14 +2384,14 @@ Luca Vajda	3E
 Luca Valdesi	3E
 Luca Valerio	3ctǼ
 Luca Valussi	3EK
-Luca Valzania	3EFǤǯ
+Luca Valzania	3EFǤ
 Luca Van Assche	3ET
 Luca Van Boven	3EĬ
 Luca Vanneschi	3m
 Luca Vanni	3ET
 Luca van Straaten	3E
 Luca Vasta	3am
-Luca Vecchi	3aǳ
+Luca Vecchi	3a
 Luca Vecchione	3r
 Luca Venantini	3a
 Luca Vencato	3EK
@@ -2416,9 +2407,9 @@ Luca Vernizzi	3p
 Luca Verrando	3EĬ
 Luca Vettori	3EV
 Luca Vidi	3E
-Luca Vido	3EFǤǮ
+Luca Vido	3EFǤ
 Luca Vierstraete	3EĬ
-Luca Vigiani	3CEFǤǯ
+Luca Vigiani	3CEFǤ
 Luca Viglialoro	3Wf
 Luca Vigna	3EFǤ
 Luca Vignali	3EFǤ
@@ -2454,7 +2445,7 @@ Luca Zanatta	3E
 Luca Zandonella	3E
 Luca Zanetti	3EFǤ
 Luca Zanforlin	3Wd
-Luca Zanimacchia	3EFǤǮ
+Luca Zanimacchia	3EFǤ
 Luca Zanon	3EFǤ
 Luca Zanotti	3EFgǤ
 Luca Zara	3E

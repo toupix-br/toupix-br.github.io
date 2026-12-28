@@ -1,20 +1,20 @@
 Shah	3m
-Shahab	3Ȍ
+Shahab	3ȉ
 Shahab Abbasi	3Wad
 Shahab Adeli	3EF
 Shahab Alam	3E
 Shahab al-Din al-Hijazi	3Wǵ
-Shahab al-Din Yahya ibn Habash Suhrawardi|Shihab al-Din Suhrawardi	2Wfǵ
+Shahab al-Din Yahya ibn Habash Suhrawardi|Shihab al-Din Suhrawardi	2Wf
 Shahab Asgari	3a
 Shahabaz Aman	3m
 Shahab Basharat	3E
 Shahab Dehghanian	3EF
-Shah Abdul Aziz Dehlavi	3Wǵ
+Shah Abdul Aziz Dehlavi	3W
 Shah Abdul Hannan	3ě
 Shah Abdul Karim	3Wm
 Shah Abdul Karim Bulri	3Wǵ
 Shah Abdul Latif Bhittai	3Wǵ
-Shah Abdur Rauf	3Wǵ
+Shah Abdur Rauf	3W
 Shahab Gordan	3EFgǬ
 Shahab Hossain	3E
 Shahab Hosseini	2adm
@@ -32,7 +32,6 @@ Shahab Torshizi	3Wǵ
 Shahabuddin	3W
 Shahabuddin Ahmed	2pǺ
 Shahabuddin Nagari	3Wǵ
-Shahabuddin Rathod	3ǳ
 Shah Abul Hasnat Mohammad Ismail	3W
 Shah Abu Nasr Nasaruddin Ahmed Hussain	3W
 Shahab Yampi	3EFǬ
@@ -62,7 +61,7 @@ Shah Akbar Danapuri	3ė
 Shahak Brenner	3a
 Shah Alam	3d
 Shah Alam Gorakhpuri	3W
-Sha Alam II|Shah Alam II	2Wǵ
+Sha Alam II|Shah Alam II	2W
 Shah Alimuzzaman	3W
 Shah-Ali Sarkhani	3a
 Shahamat Ali	3W
@@ -83,7 +82,7 @@ Shahar Amir	3EK
 Shahar Avnet	3e
 Shachar Piven|Shahar Bachtiar Piven	3EF
 Shahar Balilti	3EF
-Shaharbi Ebzeev	3Wmǵ
+Shaharbi Ebzeev	3Wm
 Shahar Biran	3ET
 Shahar Bram	3W
 Shahar Cohen	3m
@@ -94,7 +93,7 @@ Shahar Gordon	3EK
 Shahar Guttman	3mĀ
 Shahar Hadar	3W
 Shahar Hason	3amǳ
-Shahar Hauon	3aǴ
+Shahar Hauon	3a
 Shahar Hirsh	3EF
 Shahar Isaac	3a
 Shahar Kaminitz	3W
@@ -124,7 +123,7 @@ Shaharuddin Thamby	3a
 Shahar Yishai	3a
 Shahat Muhammad Anwar	3m
 Shah aun Ahmad qadri	3W
-Shah Azahar Abdullah Ahar	3EFǭ
+Shah Azahar Abdullah Ahar	3EF
 Shah Badakhshi	3Wǵ
 Shahbal Shabpareh	3m
 Shahbano Bilgrami	3W
@@ -142,10 +141,10 @@ Shahboz Yershin	3c
 Shahbudin Husin	3W
 Shahbulat Shamhalaev	3EMU
 Shah Chaman Gulati	3W
-Shahd	3Ȍ
+Shahd	3ȉ
 Shahd Abboud	3EK
 Shahd Alshammari	3W
-Shahdan Sulaiman	3EFǬǯ
+Shahdan Sulaiman	3EFǬ
 Shahd Ashraf	3Eī
 Shah Dauran	3m
 Shahd Barmada	3am
@@ -153,7 +152,7 @@ Shahdi Langroudi	3W
 Shahd Mohamed	3EĬ
 Shahd Mohamed Fouad Mohamed	3Eī
 Shahd Mostafa	3EN
-Shahdon Winchester	3EFǮ
+Shahdon Winchester	3EF
 Shahd Samer	3EN
 Shahd Samy Elhosseiny	3E
 Shahd Sedek	3E
@@ -193,11 +192,11 @@ Shaheen Sardar Ali	3W
 Shaheen Sheik	3m
 Shaheen Siddique	3a
 Shaheer McBride	3EĪ
-Shaheer Sheikh	3aǴ
+Shaheer Sheikh	3a
 ShÅ«hei Manabe|Shūhei Manabe	3Eī
 Shaheizy Sam	3a
 Shahe Keshishian	3hm
-Shahen	3Wměǵ
+Shahen	3Wmě
 Shahen Aslanyan	3p
 Shahenda Wafa	3EX
 Shahen Hacyan Saleryan	3c
@@ -229,7 +228,7 @@ Shah Hirul	3EF
 Shah Hussain	3WǵǼ
 Shah Hussain Shah	3E
 Shahib Masnawi	3EF
-Shahid	3aȌ
+Shahid	3aȉ
 Shahida Badsha	3ĝ
 Shahida Begum	3W
 Shahida Dilawar Shah	3W
@@ -260,7 +259,7 @@ Shahid Baig Mirza	3ĝ
 Shahid Balkhi	3Wǵ
 Shahid Bin Zeya	3cy
 Shahid Budgami	3W
-Shahid Buttar	3DWmǵ
+Shahid Buttar	3DWm
 Shahid Bwibo	3E
 Shahid Farooq	3cy
 Shahid Hussain	3E
@@ -271,7 +270,6 @@ Shahid Israr	3E
 Shahid Jameel	3cy
 Shahid Javed Burki	3ě
 Shahid Kabir	3Wǵ
-Shahid Kapoor	2Ǵ
 Shahid Khan	2aĞ
 Shahid Khaqan Abbasi	2Ǻ
 Shahid Mahboob	3E
@@ -336,7 +334,7 @@ Shahin and Sepehr	3m
 Shahin Assayesh	3W
 Shah Inat Rizvi	3Wǵ
 Shahin Attiya	3W
-Shahinaz	3amȌ
+Shahinaz	3amȉ
 Shahinaz Abdel Salam	3Wcl
 Shahinaz El-Naggar	3ě
 Shahin Babapur	3ad
@@ -379,7 +377,7 @@ Shahin Saghebi	3EFǬ
 Shahin Samadpoor	3d
 Shahin Sarkissian	3W
 Shahin Shafiei	3EFǬ
-Shahin Shahbazi	3Wmǵ
+Shahin Shahbazi	3Wm
 Shahin Shahniyarov	3EF
 Shahin Shirazi	3Wǵ
 Shahin Suroor	3EFǬ
@@ -399,17 +397,17 @@ Shahir Krishnarao Sable	3m
 Shahir Vitthal Umap	3W
 Shah Iskandar	3a
 Shahjahan Chowdhury	3d
-Xá Jahan I de Bhopal|Shah Jahan I of Bhopal	2Wǵ
+Xá Jahan I de Bhopal|Shah Jahan I of Bhopal	2W
 Shahjahan Khan	3E
 Shah Karamat Ali Jaunpuri	3W
 Shahkar Bineshpajooh	3m
 Shah Khyber	3EU
 Shah Kohli	3E
-Shahla	3Ȍ
-Shahla Aghapour	3Wpsǵ
+Shahla	3ȉ
+Shahla Aghapour	3Wps
 Shahla Arbabi	3p
 Shahla Azazi	3Wě
-Shahla Behrouzirad	3EamǴ
+Shahla Behrouzirad	3Eam
 Shahla Haeri	3c
 Shahla Kayyali	3W
 Shahla Lahiji	3W
@@ -440,7 +438,7 @@ Shahmir Sanni	3c
 Shahmirza Moradi	3m
 Shah Mohammad	3Wǵ
 Shah-Mohammad Qazvini	3WĔ
-Shah Mubarak Abroo	3Wǵ
+Shah Mubarak Abroo	3W
 Shah Muhammad Halim Atta	3W
 Shah Muhammad Hasanuzzaman	3c
 Shah Muhammad Nazrul Islam	3W
@@ -485,7 +483,7 @@ Shahnigar Khanim	3W
 Shah Niyaz Ahmad	3W
 Shahn Majid	3ct
 Shahnon Ahmad	3W
-Shahnoor	3aǴ
+Shahnoor	3a
 Shahnoza Kurbonova|Shakhnoza Kurbanova	3EFjǬ
 Shah Nyalchand	3E
 Shaho Andalibi	3m
@@ -499,7 +497,7 @@ Shahpour Zarnegar	3E
 Shahpur de Rayy|Shapur of Ray	3ǻ
 Shāh Qūlī|Şahkulu	3Wp
 Shah Ra	3a
-Shah Radhi Hazvee	3aǴ
+Shah Radhi Hazvee	3a
 Shahrad Nasajpour	3Eī
 Shahram Abdoli	3a
 Shahram Alidi	3d
@@ -588,7 +586,7 @@ Shahriyar Jamshidi	3m
 Shahriyar Kabir	3W
 Shahriyar Latifzadeh	3a
 Shahriyar Musayev	3m
-Shahriyar Rahimov	3EFǭǯ
+Shahriyar Rahimov	3EF
 Shahriyor Akhmedov	3EU
 Shahriyor Daminov	3E
 Shahriyor Jabborov	3EFǬ
@@ -599,7 +597,7 @@ Shahrizan bin Mat Saleh	3mu
 Shahrizan Ismail	3Ǭ
 Shahrnush Parsipur	2Wě
 Shahrokh	3mĒ
-Shahrokh Bayani	3EFǬǯ
+Shahrokh Bayani	3EFǬ
 Shahrokh Estakhri	3a
 Shahrokh Foroutanian	3a
 Shahrokh Ghiasi	3a
@@ -634,9 +632,9 @@ Shahrul Azhar Ture	3EFǬ
 Shahrul Igwan Samsudin	3EF
 Shahrul Nizam	3EF
 Shahrulnizam Mazlan	3EF
-Shahrulnizam Mustapa	3EFǬǯ
+Shahrulnizam Mustapa	3EFǬ
 Shahrulnizam Yusof	3E
-Shahrul Saad	3EFǬǭǯ
+Shahrul Saad	3EFǬ
 Shahrum Kashani	3m
 Shahrun Nabil	3E
 Shahrun Yusifova	3E
@@ -657,11 +655,11 @@ Shahsat Hujahmat	3EFǬ
 Shahsawar Khan	3m
 Shah Shahiran	3EF
 Shah Sharaf	3W
-Shah Shuja	3WǵǼ
+Shah Shuja	3WǼ
 Shah Siddiqi	3E
 Shah Slam	3mu
-Shah Syed Muhammad Nurbakhsh Qahistani	3WǵǼ
-Chahtahtinsky|Shahtakhtinski	3ȇ
+Shah Syed Muhammad Nurbakhsh Qahistani	3WǼ
+Chahtahtinsky|Shahtakhtinski	3Ȅ
 Sha Hu	3cy
 Shahul Hameed	3Em
 S. H. Hasbullah|Shahul Hasbullah	3W

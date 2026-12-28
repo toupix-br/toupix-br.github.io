@@ -1,5 +1,5 @@
 Koh	3Wm
-Koha	3ȇ
+Koha	3Ȅ
 Kōhachiro Miyata	3m
 Kōhachirō Takahashi	3ě
 Kohada Koheiji	3a
@@ -9,18 +9,18 @@ Kohaku	3E
 Kohaku Fujino	3W
 Kohaku Shida	3a
 Koha La Smart	3m
-Kőhalmi	3ȇ
-Kohama	3ȃ
-Kohan	3Ȅ
+Kőhalmi	3Ȅ
+Kohama	3Ȁ
+Kohan	3ȁ
 Kohana Arisaka	3aǴ
-Kohana Lam	3mǲ
+Kohana Lam	3m
 Kohane Sato	3E
 Kohane Ushioku	3EG
 Kōhan Kawauchi	3Wm
 Kohann	3m
 Ko Han-seung	3W
-Kohányi	3ȇ
-Kō Hara	3cȃ
+Kohányi	3Ȅ
+Kō Hara	3cȀ
 Koharik Gazarossian	3mĨ
 Koharik Schirinian|Koharik Şirinyan	3a
 Kohar Kevorkian	3p
@@ -33,7 +33,7 @@ Koharu Kusumi	2amǴ
 Koharu Maki	3EFjǬ
 Koharu Matsuri	3m
 Koharu Miyazawa	3am
-Koharuno	3ȃ
+Koharuno	3Ȁ
 Koharu Nogata	3a
 Koharu Sakai	3a
 Koharu Sugawara	3a
@@ -42,14 +42,14 @@ Koharu Tamai	3EFjǬ
 Koharu Terada	3EFjǬ
 Koharu Terauchi	3W
 Koharu Yonemoto	3E
-Koháry	3ȇ
+Koháry	3Ȅ
 Koháry János	3a
 Ko Hasegawa	3EFǬ
 Kō Hashimoto	3mu
 Kohath Baron	3EĬ
 Kohati Kisku	3EFj
 Kohatsu Rikō	3ct
-Kohava	3ȇ
+Kohava	3Ȅ
 Kohava Levy	3m
 Koh Bong-jo	3EFgǬ
 Koh Boon Hwee	3Ğ
@@ -61,7 +61,7 @@ Koh Chun-son	3Eī
 KOHD	3mu
 Koh Dong-su	3ǳ
 Ko Hee-jin	3EV
-Kőhegyi	3ȇ
+Kőhegyi	3Ȅ
 Kōhei Amada	3s
 Kōhei Andō	3d
 Kohei Aoki	3EK
@@ -112,7 +112,7 @@ Kohei Inumaru	3W
 Kōhei Irie	3a
 Kohei Isa	2EFǬǮ
 Kohei Ishigaki	3E
-Kōhei Itō	3EFǬǯ
+Kōhei Itō	3EFǬ
 Kohei Itoh	3c
 Kohei Japan	3mo
 Kohei Kameyama	3EG
@@ -154,7 +154,7 @@ Kōhei Masaki	3a
 Kōhei Mashiba	3a
 Kohei Masumoto	3EFǬ
 Kōhei Matsumiya	3m
-Kohei Matsumoto	2EFWaǬǭǮ
+Kohei Matsumoto	2EFWaǬǮ
 Kōhei Matsumura	3Eī
 Kōhei Matsuoka	3m
 Kohei Matsushita	2EFamǬǭ
@@ -204,7 +204,7 @@ Kōhei Ōtomo	3Wam
 Kōhei Ozawa	3Wam
 Kōhei Saita	3E
 Kohei Saito	3fě
-Kōhei Sasaki	3aǲ
+Kōhei Sasaki	3a
 Kohei Sato	2EMrǰ
 Kōhei Satomi	3E
 Kohei Sawada	3cy
@@ -227,13 +227,13 @@ Kohei Takayanagi	3EFǬǮ
 Kōhei Takeda	3a
 Kohei Takenaka Takano	3cy
 Kōhei Tamao	3c
-Kohei Tanabe	3EFǬǯ
+Kohei Tanabe	3EFǬ
 Kohei Tanaka	2EFacmyǬǯ
-Kohei Teramura	3EFǬǯ
+Kohei Teramura	3EFǬ
 Kōhei Terasaki	3EĬ
 Kohei Tezuka	2EFǬǯ
 Kōhei Toda	3m
-Kohei Tojo	3EFǬǯ
+Kohei Tojo	3EFǬ
 Kōhei Tokeshi	3E
 Kohei Tokita	2EFǬǯ
 Kohei Tomita	2EFǬǭ
@@ -254,7 +254,7 @@ Kohei Ueda	3EFǬǭ
 Kōhei Ueguchi	3a
 Kōhei Ueno	3m
 Kohei Usui	2EFǬǭ
-Kōhei Watanabe	2Wacyǲ
+Kōhei Watanabe	2Wacy
 Kohei Yamada	2EFmǬǯ
 Kohei Yamagiwa	3E
 Kōhei Yamaguchi	3Em
@@ -274,22 +274,22 @@ Kohei Yoshioka	3EFǬǯ
 Kōhei Yoshiwara	3a
 Kōhei Yuasa	3E
 Kōhei Yuki	3m
-Kohek	3ȇ
-Kohen	3Ȃ
+Kohek	3Ȅ
+Kohen	3ǿ
 Koh Eng Kian	3E
 Kohen Olischefski	3E
 Kohe Saho	3EFǬ
 Koh Eun-byeol	3E
 Kohey	3m
 Kōhey Tōgō	3m
-Kohfeldt	3Ȃ
+Kohfeldt	3ǿ
 Koh Flippin	3EK
 Koh Gabriel Kameda	3Wm
 Koh Gao	3a
 Koh Hock Seng	3E
 Kohib	3m
 Kohichi Amano	3EĮ
-Kohinata	3ȃ
+Kohinata	3Ȁ
 Koh In-bae	3a
 Kōhine Pōnika	3m
 Kohinoor Nordberg	3am
@@ -299,7 +299,7 @@ Kō Hiratori	3W
 Kohiro Fukumoto	3a
 Kō Hiroshima	3a
 Kō Hirota	3a
-Kohiruimaki	3ȃ
+Kohiruimaki	3Ȁ
 Kohitachi Yoshitarō	3E
 Kōhito Maekawa	3a
 Kō Hiura	3W
@@ -311,67 +311,67 @@ Kohji Matsumoto	3ct
 Kohji Moritsugu	3a
 Kohjiya	3m
 Koh Kitayama|Kō Kitayama	3r
-Köhl	3ȉ
-Kohlbauer	3Ȃ
-Kohlberg	3Ȃ
-Kohlbrenner	3Ȃ
+Köhl	3Ȇ
+Kohlbauer	3ǿ
+Kohlberg	3ǿ
+Kohlbrenner	3ǿ
 Kohl Drake	3EĮ
 Koh Leng Kang	3E
-Köhler-Schnura	3Ȃ
-Kohlgraf	3Ȃ
-Kohlhaase	3Ȃ
-Kohlhase	3Ȃ
+Köhler-Schnura	3ǿ
+Kohlgraf	3ǿ
+Kohlhaase	3ǿ
+Kohlhase	3ǿ
 Kohl Horton	3E
 Koh Lip Lin	3c
-Kohlisch	3Ȃ
+Kohlisch	3ǿ
 Kohllapse	3m
 Kohl Levao	3EĪ
-Kohlmann	3Ȃ
-Kohl Meyer	3EKȂ
-Kohlschreiber	3Ȃ
-Kohlschütter	3Ȃ
+Kohlmann	3ǿ
+Kohl Meyer	3EKǿ
+Kohlschreiber	3ǿ
+Kohlschütter	3ǿ
 Kohl Stewart	3EĮ
 Kohl Sudduth	3am
-Kohlund	3Ȃ
+Kohlund	3ǿ
 Kohly Miller	3EĮ
 Kohmi Hirose	3WmĨ
-Koh Myong-jin	3EFǬǯ
-Köhn	3Ȃ
+Koh Myong-jin	3EFǬ
+Köhn	3ǿ
 Koh Nakagawa	3E
 Koh Nakamura	3cy
 Koh Na-young	3m
 Kohndo	3m
-Kohner	3Ȃ
+Kohner	3ǿ
 Kohno Michisei	3p
-Kohnová	3ȇ
-Kohnstamm	3Ȃ
+Kohnová	3Ȅ
+Kohnstamm	3ǿ
 Ko Ho-gjong	3am
 Kōho Hiroshima	3p
 Ko Ho-jung	3m
-Kōhō Ken'nichi	3Wǵ
+Kōhō Ken'nichi	3W
 Ko Ho Long	3Eī
 Koho Mori-Newton	3p
 Kō Honekawa	3d
 Ko Hon Man	3a
-Kohont	3ȇ
-Kohorst	3Ȃ
+Kohont	3Ȅ
+Kohorst	3ǿ
 Kō Hosoda	3c
 Ko Hosokawa	3a
 Kōhō Uno	3hm
-Kohout	3ȇ
-Kohoutek	3ȇ
-Kohoutková	3ȇ
-Kohoutová	3ȇ
+Kohout	3Ȅ
+Kohoutek	3Ȅ
+Kohoutková	3Ȅ
+Kohoutová	3Ȅ
 Kohout plaší smrt	3mċ
 Ko Ho Wai	3a
 Kōho Yamamoto	3p
 Kōho Yamashita	3p
 Koh Poh Koon	3Ĕ
-Kohr	3Ȃ
-Kohring	3Ȃ
-Kohrmann	3ȂȄ
-Kohrs	3ȂȄȆ
-Kohrt	3ȂȄ
+Kohr	3ǿ
+Kohring	3ǿ
+Kohrmann	3ǿȁ
+Kohrs	3ǿȁȃ
+Kohrt	3ǿȁ
 Kohsaku Yamada	3cy
 Koh Sang-ji	3m
 Koh Se-kai	3ě
@@ -385,7 +385,7 @@ Kohske	3W
 Koh Suk-chang	3E
 Kohsuke Hirata	3E
 Kohsuke Tanabe	3a
-Koht	3ȇȉ
+Koht	3ȄȆ
 Kohta	3m
 Kohta Arakawa	3EP
 Kohta Murase	3c
@@ -398,9 +398,9 @@ Kohti Tuhoa	3m
 Koh Traoré	3EFǪ
 Kohu-63	3ċ
 Ko-Huan Lee	3cy
-Kohút	3ȇ
-Kohv	3ȇ
-Kohver	3ȇ
+Kohút	3Ȅ
+Kohv	3Ȅ
+Kohver	3Ȅ
 Kohwe	3a
 Ko Hye-in	3E
 Ko Hyeong-ryeol	3Wǵ

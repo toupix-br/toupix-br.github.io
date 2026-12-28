@@ -13,7 +13,7 @@ Darragh Joyce	3E
 Darragh Kenny	3E
 Darragh Leader	3E
 Darragh Leahy	3EF
-Darragh Lenihan	3EFǭǮ
+Darragh Lenihan	3EF
 Darragh Lyons	3E
 Darragh Maguire	3EF
 Darragh Markey	3EF
@@ -31,8 +31,7 @@ Darragh O'Mahony	3EĬ
 Darragh Ó Sé	3E
 Darragh Rabbitte	3E
 Darragh Ryan	3EF
-Darragon	3Ȇ
-Darrall	3Ȋ
+Darragon	3ȃ
 Darrall Imhoff	2ǡ
 Darrall Shelford	3E
 Darral Willis	3EK
@@ -45,7 +44,7 @@ Darran O'Sullivan	3E
 Darran Rowbotham	3EF
 Darran Smith	3mu
 Darran Thomson	3EF
-D'Arras	3Ȇ
+D'Arras	3ȃ
 Darrel Akerfelds	3EĮ
 Darrel Aschbacher	3EĪ
 Darrel Baldock	3E
@@ -64,7 +63,7 @@ Darrel Hopper	3EĪ
 Darrel J. McLeod	3W
 Darrel Johnson	3EK
 Darrel Knibbs	3E
-Darrell	3Ȅ
+Darrell	3ȁ
 Darrell A. Amyx	3c
 Darrell Abernethy	3cy
 Darrell Adams	3EĪ
@@ -104,7 +103,7 @@ Darrell Daniels	3EĪ
 Darrell Davis	3EĪ
 Darrell D. Baker	3Wc
 Darrell Dean Cunningham	3cy
-Darrell Dennis	3adǳ
+Darrell Dennis	3ad
 Darrell Dess	3EĪ
 Darrell D. Hall	3cy
 Darrell Dickey	3EĪ
@@ -126,7 +125,7 @@ Darrel Lewis	3EK
 Darrell Fancourt	3Om
 Darrell Faria	3aǳ
 Darrell Fetty	3a
-Darrell Figgis	3Wǵ
+Darrell Figgis	3W
 Darrell Fitton	3m
 Darrell Floyd	3EK
 Darrell Foss	3a
@@ -278,7 +277,6 @@ Darrel Sutton	3E
 Darrel Treece-Birch	3mĨ
 Darrel Waggoner	3cy
 Darrel Williams	3EĪ
-Darrel Wilson	3ǲ
 Darrel Young	3EĪ
 Darrem	3m
 Darrem Charles	3E
@@ -287,7 +285,7 @@ Darren	3am
 Darren Abdilla	3CEF
 Darren Abram	3E
 Darren A. Clark	3cy
-Darren Adams	3EFaǮ
+Darren Adams	3EFa
 Darren Adamson	3E
 Darren Adonis	3E
 Darren Aidenojie	3EK
@@ -319,7 +317,7 @@ Darren Barker	3EU
 Darren Barnard	3CEFǕ
 Darren Barnet	2a
 Darren Barnett	3EĪ
-Darren Barr	3EFǭ
+Darren Barr	3EF
 Darren Barrett	3mĀĨ
 Darren Barry	3E
 Darren Barton	3EP
@@ -370,7 +368,7 @@ Darren Burnett	3E
 Darren Burns	2E
 Darren Burridge	3Eǰ
 Darren Bush	3EĮ
-Darren Byfield	3CEFǮ
+Darren Byfield	3CEF
 Darren Byler	3cě
 Darren Cahill	2ET
 Darren Caldeira	3EFǬ
@@ -380,11 +378,11 @@ Darren Campion	3EFǥ
 Darren Cann	3EF
 Darren Capovilla	3E
 Darren Carlson	3E
-Darren Carr	3EFǳ
+Darren Carr	3EF
 Darren Carrington	3EĪ
 Darren Carson	3E
 Darren Carter	2EFaǥ
-Darren Caskey	3EFǚǥǯ
+Darren Caskey	3EFǚǥ
 Darren Cato	3E
 Darren Cave	3E
 Darren Chalmers	3E
@@ -420,7 +418,7 @@ Darren Crompton	3E
 Darren Cross	3m
 Darren Crowley	3E
 Darren Cullen	3p
-Darren Currie	3EFǯ
+Darren Currie	3EF
 Darren Curtis	3d
 Darren Cuthbertson	3E
 Darren Dalcher	3c
@@ -529,7 +527,7 @@ Darren Harriott	3ǳ
 Darren Harris	2EFK
 Darren Harry	3EĬ
 Darren Haydar	3E
-Darren Hayes	2Wǳǵ
+Darren Hayes	2W
 Darren Hayman	3m
 Darren Heesom	3EF
 Darren Helm	3E
@@ -610,7 +608,7 @@ Darren Lim	3a
 Darren Lockhart	3EF
 Darren Lockyer	3E
 Darren Lok	3EF
-Darren Lok Yee Deng	3EFǬǮ
+Darren Lok Yee Deng	3EFǬ
 Darren Long	3EĪ
 Darren Lough	3EF
 Darren Louttit	3E
@@ -624,7 +622,7 @@ Darren Mackie	3EF
 Darren Maddy	3E
 Darren Magee	3E
 Darren Main	3W
-Darren Mann	3aǴ
+Darren Mann	3a
 Darren Manning	3EP
 Darren Mansaram	3EF
 Darren Mapp	3E
@@ -646,7 +644,7 @@ Darren McFadden	3EĪ
 Darren McGavin	2adǶ
 Darren McGeouch	3EF
 Darren McGinnis	3m
-Darren McGregor	3EFǭ
+Darren McGregor	3EF
 Darren McHale	3E
 Darren McKenzie-Potter	3EĬ
 Darren McLaine	3E
@@ -710,7 +708,7 @@ Darren Patterson	3CEF
 Darren Pattinson	3E
 Darren Paul Fisher	3d
 Darren Payne	3E
-Darren Peacock	3EFǭ
+Darren Peacock	3EF
 Darren Pearce	3Dm
 Darren Peetoom	3E
 Darren Penhall	3E
@@ -728,7 +726,7 @@ Darren Poole	3EFǬ
 Darren Porter	3E
 Darren Potter	3EFǐǯ
 Darren Powell	3CEF
-Darren Pratley	3EFǥǯ
+Darren Pratley	3EFǥ
 Darren Press	3Wd
 Darren Price	3m
 Darren Purchese	3Wo
@@ -842,7 +840,7 @@ Darren Walker	3E
 Darren Waller	3EĪ
 Darren Walsh	2ETo
 Darren Wang	3a
-Darren Ward	2EFNgǥǭ
+Darren Ward	2EFNgǥ
 Darren Warham	3CEFǥ
 Darren Warren	3m
 Darren Wassall	3CEFǙ
@@ -878,20 +876,20 @@ Darren W. Stevens	3cy
 Darren Wynne	3EF
 Darren Wyse	3Eǰ
 Darren Yap	3a
-Darren Yapi	3EFǬǯ
+Darren Yapi	3EFǬ
 Darren Yapp	3E
 Darren Yewchyn	3EĪ
 Darren Young	2CEFaǬǰ
 Darren Zack	3E
 Darrett Adkins	3m
 Darrett B. Rutman	3ě
-Darri	3ȏ
+Darri	3Ȍ
 Darrian Beavers	3EĪ
 Darrian Dalcourt	3EĪ
 Darrian Douglas	3m
 Darrian Miller	3EĪ
 Darrian Robinson	3EX
-Darricau	3Ȇ
+Darricau	3ȃ
 Darrick Bollinger	3EN
 Darrick Brilz	3EĪ
 Darrick Brown	3EĪ
@@ -911,7 +909,7 @@ Darrien Doherty	3E
 Darrien Gordon	3EĪ
 Darrien Johnson	3EĪ
 Darrien Landsberg	3E
-Darrieussecq	3Ȇ
+Darrieussecq	3ȃ
 Darri Ingólfsson	3a
 Darrik James	3E
 Darril Araya	3EF
@@ -970,7 +968,6 @@ Darris Kilgour	3E
 Darris Love	3a
 Darris McCord	3EĪ
 Darris Nichols	3EK
-Darrius	3Ȋ
 Darrius Barnes	3EFǬ
 Darrius Blevins	3EĪ
 Darrius Bratton	3EĪ
@@ -1007,14 +1004,14 @@ Darrun Hilliard	3EK
 Darryal Wilson	3EĪ
 Darry Andrews	3clt
 Darry Beckwith	3EFĪǬ
-Darry Cowl	3admĨǳ
+Darry Cowl	3admĨ
 Darryl	3am
 Darryl Allan Levy|D. A. Levy	3Wǵ
 Darryl Anka	3Wd
 Darryl Ashmore	3EĪ
 Darryl Atkins	3EP
 Darryl A. Williams	3ĝ
-Darryl Bakola	3EFǢǯ
+Darryl Bakola	3EFǢ
 Darryl Bäly	3EFǩ
 Darryl Beale	3E
 Darryl Beardall	3Eī
@@ -1049,7 +1046,7 @@ Darryl DeLoach	3m
 Darryl D. Holm	3ct
 Darryl Drake	3EĪ
 Darryl D'Souza	3E
-Darryl Duffy	3EFǮ
+Darryl Duffy	3EF
 Darryl Duncan	3E
 Darryl Earl David	3W
 Darryl Edestrand	3E
@@ -1160,7 +1157,7 @@ Darryl Reynolds	3EK
 Darryl Rhoades	3mķ
 Darryl Richard	3EaĪ
 Darryl Roach	3EF
-Darryl Roberts	3EFĪǮ
+Darryl Roberts	3EFĪ
 Darryl Sage	3EP
 Darryl Sampson	3E
 Darryl Samson	3EFǬ

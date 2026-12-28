@@ -10,7 +10,7 @@ Louis Mader	3p
 Louis Madison	3mĀ
 Louis Maes	3E
 Louis Maeterlinck	3p
-Louis Mafouta	3EFǢǪǮ
+Louis Mafouta	3EFǢǪ
 Louis Magaud d'Aubusson	3cy
 Louis Magaziner	3r
 Louis Magee	3E
@@ -56,7 +56,7 @@ Louis Marcus	1d
 Louis Marcussen	3p
 Louis Marianne	1CEFǢ
 Louis Maria van der Maas	3s
-Louis-Marie	3ȍ
+Louis-Marie	3Ȋ
 Louis-Marie Anez	3r
 Louis Marie Aubert Du Petit-Thouars	2Qcy
 Louis-Marie-Augustin Aumont|Louis-Marie-Augustin d'Aumont	3ĝ
@@ -217,7 +217,7 @@ Louis Merck	3c
 Louis Merley	3s
 Louis Mermillod	3EĬ
 Louis Méroc	3c
-Louis Mesnier	3EFǢǯ
+Louis Mesnier	3EFǢ
 Louis Messemaeckers	3mĨ
 Louis-Messidor-Lebon Petitot|Louis Petitot	3s
 Louis Mestriaen	3EĬ
@@ -232,7 +232,7 @@ Louis M. Goldstein	3ě
 Louis Mhlanga	3muĀ
 Louis Michael Seidman	3f
 Louis Michaud	3Wm
-Louis Michel	1Ecȍ
+Louis Michel	1EcȊ
 Louis-Michel Boltz	3r
 Louis-Michel Cluzeau	3W
 Louis-Michel Colla	3Wa
@@ -304,7 +304,7 @@ Louis Moresi	3c
 Louis Morin	3Wcp
 Louis Morin de Saint-Victor	3cyĔ
 Louis Morison	3EF
-Louis Morissette	3aǳ
+Louis Morissette	3a
 Louis Moritz	1p
 Louis Moritz Speirs	3E
 Louis Moritz Trautmann	3Ğ
@@ -320,7 +320,7 @@ Louis Mottiat	3EĬ
 Louis Mouchet	3d
 Louis Mouchot|Louis Claude Mouchot	3p
 Louis Moullin	3p
-Louis Moult	3EFǥǮ
+Louis Moult	3EFǥ
 Louis Mouquet	3EFǢǧ
 Louis Moutier	3Wǵ
 Louis Moutin	3mĀħ
@@ -337,7 +337,7 @@ Louis Mullem	3Wm
 Louis Muller	1Emrs
 Louis Münkel	3W
 Louis Munroe Dennis	3c
-Louis Munteanu	3EFǮ
+Louis Munteanu	3EF
 Louis Muratet	3WĴ
 Louis Muraton	3p
 Louis Murphy	1EĪī

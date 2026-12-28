@@ -3,14 +3,14 @@ Vyachaslau Bortnik	3ě
 Vyachaslau Sharshunou	3c
 Vyachaslau Shved	3ě
 Vyachaslaw Holik	3EF
-Vyachaslaw Hryharaw	3CEFǯ
+Vyachaslaw Hryharaw	3CEF
 Vyachaslaw Shutsilin	3ě
 Vyachaslaw Yaraslawski	3EF
-VyachelavTyurin	3Wmǵ
+VyachelavTyurin	3Wm
 Vyacheslav Ablotia	3ad
 Vyacheslav Abrashin	3c
 Vyacheslav Adamczyk	3Wǵ
-Vyacheslav Afanasyev	3Wǵ
+Vyacheslav Afanasyev	3W
 Vyacheslav Afonin	3CEF
 Vyacheslav Aghabalyan	3Ĕ
 Vyacheslav Aiba	3hm
@@ -24,8 +24,8 @@ Vyacheslav Alekseev	3EFg
 Vyacheslav Alemasov	3c
 Vyacheslav Alfyorov	3Ĕ
 Vyacheslav Alypov	3E
-Vyacheslav Ambartsumyan	3CEFǮ
-Vyacheslav Amin	3CEFǬǭ
+Vyacheslav Ambartsumyan	3CEF
+Vyacheslav Amin	3CEFǬ
 Vyacheslav Amirkhanyan	3a
 Vyacheslav Andreev	3cs
 Vyacheslav Andreyuk	3CEF
@@ -96,7 +96,7 @@ Vyacheslav Chadov	3EF
 Vyacheslav Chanov	3CEFg
 Vyacheslav Chebanenko	3EX
 Vyacheslav Chechenev	3E
-Vyacheslav Checher	3CEFǭ
+Vyacheslav Checher	3CEF
 Vyacheslav Chekmaryov	3EFg
 Vyacheslav Chepurchenko	3a
 Vyacheslav Cherepanov	3c
@@ -105,7 +105,7 @@ Vyacheslav Chernyshov	3Ea
 Vyacheslav Chistyakov	3E
 Vyacheslav Chukanov	3E
 Vyacheslav Churikov	3EF
-Vyacheslav Churko	3EFǯ
+Vyacheslav Churko	3EF
 Vyacheslav Danilenko	3c
 Vyacheslav Danilin	3EF
 Vyacheslav Danilov	3p
@@ -122,7 +122,7 @@ Vyacheslav Deynega	3cy
 Vyacheslav Didrix	3ES
 Vyacheslav Didushenko	3E
 Vyacheslav Dmitriyenko	3EFg
-Vyacheslav Dmitriyev	3EFǭ
+Vyacheslav Dmitriyev	3EF
 Vyacheslav Dobrynin	3muēķ
 Vyacheslav Dolgachev	3W
 Vyacheslav Dolgikh	3cy
@@ -167,7 +167,7 @@ Vyacheslav Gavrilovich Karatygin	3m
 Vyacheslav Gayvoronsky	3mĀ
 Vyacheslav Genievich Rumynin	3c
 Vyacheslav Genrikhovich Mordkovich	3cy
-Vyacheslav Geraschenko	3CEFǯ
+Vyacheslav Geraschenko	3CEF
 Vyacheslav Gerasimov	3ap
 Vyacheslav German	3EĬ
 Vyacheslav Gerold	3E
@@ -192,7 +192,7 @@ Vyacheslav Grigoryan	3EFg
 Vyacheslav Grigoryev	3E
 Vyacheslav Grines	3ct
 Vyacheslav Grishechkin	3a
-Vyacheslav Grulyov	3EFǯ
+Vyacheslav Grulyov	3EF
 Vyacheslav Gryaznov	3mĨ
 Vyacheslav Gubzhev	3CEF
 Vyacheslav Gulin	3d
@@ -203,7 +203,7 @@ Vyacheslav Hleb	2EFǯ
 Vyacheslav Horbanenko	3EF
 Vyacheslav Horbyk	3ě
 Vyacheslav Hrinchenko	3Om
-Vyacheslav Hrozny	3CEFǯ
+Vyacheslav Hrozny	3CEF
 Vyacheslav Ignatyev	3c
 Vyacheslav I. Lebedev	3c
 Vyacheslav Ilyichyov	3c
@@ -215,7 +215,7 @@ Vyacheslav Ishersky	3EFg
 Vyacheslav Isupov	3EFg
 Viacheslav Ivanenko|Vyacheslav Ivanenko	2Eī
 Viacheslav Ivanov|Vyacheslav Ivanov	2EWfĬǵǽ
-Vyacheslav Ivanov	1EWacfěǵǽ
+Vyacheslav Ivanov	1EWacfěǽ
 Vyacheslav Nikolayevich Ivanov|Vyacheslav Ivanov	2ES
 Vyacheslav Ivanovich Kuvshinov	3c
 Vyacheslav Ivanovich Lebedev|Vyacheslav Lebedev	3ct
@@ -226,7 +226,7 @@ Vyacheslav Ivashkin	3Eī
 Vyacheslav Izhikov	3r
 Vyacheslav Jevtushenko	3CEF
 Vyacheslav Kabanov	3EN
-Vyacheslav Kalashnikov	3EFctǭ
+Vyacheslav Kalashnikov	3EFct
 Vyacheslav Kalinichenko	3Eī
 Vyacheslav Kalinin	3p
 Vyacheslav Kaminsky	3EFg
@@ -301,7 +301,7 @@ Vyacheslav Krasnobayev	3EF
 Vyacheslav Krendelev|Wýaçeslaw Krendelew	3CEFǬǯ
 Vyacheslav Krivulets	3EF
 Vyacheslav Krotkov	3EF
-Vyacheslav Krotov	3EFǮ
+Vyacheslav Krotov	3EF
 Vyacheslav Kruglik	3hm
 Vyacheslav Krykanov	3CEFg
 Vyacheslav Kubarev	3p
@@ -355,18 +355,18 @@ Vyacheslav Lunev	3EFg
 Vyacheslav Lupachev	3m
 Vyacheslav Lurie	3W
 Vyacheslav Lyakhovich	3c
-Vyacheslav Lychkin	3EFǯ
+Vyacheslav Lychkin	3EF
 Vyacheslav Lykho	3Eī
 Vyacheslav Lyogkiy	3CEF
 Vyacheslav Lypynsky|Vjačeslav Lypyns'kyj	3ě
 Vyacheslav Lyskov	3EF
-Vyacheslav Makarov	3amǳ
+Vyacheslav Makarov	3am
 Vyacheslav Maksakov	3ad
 Vyacheslav Maksimov	3E
 Vyacheslav Maksin	3p
 Viatcheslav Malafeyev|Vyacheslav Malafeev	2EFg
 Vyacheslav Malakeev	3EF
-Vyacheslav Malezhik	3Wmuķǵ
+Vyacheslav Malezhik	3Wmuķ
 Vyacheslav Malkov	3E
 Vyacheslav Malov	3E
 Vyacheslav Mamochkin	3E
@@ -476,7 +476,7 @@ Vyacheslav Pilikov	3E
 Vyacheslav Pimenov	3E
 Vyacheslav Pismennyy	3c
 Vyacheslav Plaksunov	3E
-Vyacheslav Podberyozkin	3EFǯ
+Vyacheslav Podberyozkin	3EF
 Vyacheslav Podlesniy	3E
 Vyacheslav Podvig	3a
 Vyacheslav Polikarkin	3E
@@ -541,7 +541,7 @@ Vyacheslav Semenovych Nescheretny	3Om
 Vyacheslav Semeoshin	3EF
 Vyacheslav Semiglazov	3EF
 Vyacheslav Semyonov	2CEFcmǮ
-Vyacheslav Serdyuk|Viacheslav Serdiuk	3EFǭ
+Vyacheslav Serdyuk|Viacheslav Serdiuk	3EF
 Vyacheslav Serdyukov	3EFǬ
 Vyacheslav Shabranskyy	3EU
 Vyacheslav Shabunin	3Eī
@@ -552,14 +552,14 @@ Vyacheslav Shalevich	3a
 Vyacheslav Shalygin	3W
 Vyacheslav Shamiryan	3a
 Vyacheslav Shardykin	3EF
-Vyacheslav Sharpar	3EFǯ
+Vyacheslav Sharpar	3EF
 Vyacheslav Shchepotkin	3W
 Vyacheslav Shcherbakov	3EU
 Vyacheslav Shchyolokov	3m
 Vyacheslav Shekhov	3EFg
 Vyacheslav Shelepnyov	3E
 Vyacheslav Shestakov	3f
-Vyacheslav Shevchenko	3EFǮ
+Vyacheslav Shevchenko	3EF
 Vyacheslav Shevchuk	2CEFǭ
 Vyacheslav Shilobreev	3d
 Vyacheslav Shipilo	3E
@@ -588,7 +588,7 @@ Vyacheslav Sokolov	3EFgī
 Vyacheslav Sokolovskiy	3E
 Vyacheslav Solodukhin	3E
 Vyacheslav Solokho	3CEFǬ
-Vyacheslav Solovyov	3CEFǮ
+Vyacheslav Solovyov	3CEF
 Vyacheslav Soltaganov	3ě
 Vyacheslav Somov	3a
 Vyacheslav Sorokin	3ad
@@ -619,14 +619,14 @@ Vyacheslav Sychev	3c
 Vyacheslav Tabachkov	3E
 Vyacheslav Tabolin	3c
 Vyacheslav Tanaev	3ct
-Vyacheslav Tankovskyi	3EFǯ
+Vyacheslav Tankovskyi	3EF
 Vyacheslav Taranov	3Eī
 Vâčaslaŭ Alâkseevìč Tarasaŭ|Vyacheslav Tarasov	3p
 Vyacheslav Tazov	3E
 Vyacheslav Tenishev	3ěĞ
 Vyacheslav Teplov	3a
 Vyacheslav Tereshchenko	3CEF
-Vyacheslav Terkulov	3Wmǵ
+Vyacheslav Terkulov	3Wm
 Vyacheslav Tikhonravov	3E
 Vyacheslav Timchenko	3E
 Vyacheslav Timoshin	3a
@@ -730,7 +730,7 @@ Vyacheslav Zvyagin	3CEFg
 Vyankatesh Asarkar	3m
 Vyankatesh Madgulkar	3W
 Vyanla Punsalan	3EX
-Vyan Sampson	3EFjǭ
+Vyan Sampson	3EFj
 Vyara Kovacheva	3a
 Vyara Salplieva-Staneva	3a
 Vyasa	1Wfǵ
@@ -738,31 +738,31 @@ Vyasa Michael Dodson	3mu
 Vyasanakere Prabhanjanacharya	3f
 Vyasarao Ninjura	3W
 Vyasaraya Ballal	3WĴ
-Vyasatirtha	3WǵǼ
+Vyasatirtha	3WǼ
 Vyasheslav Pashovkin	3EF
 Vyash Gobind	3E
 V. Yasnitskii	3cy
 Vyatcheslav Melnikov	3EF
-Viazmikine|Vyazmikin	3ȇ
+Viazmikine|Vyazmikin	3Ȅ
 Vybarr Cregan-Reid	3W
 Vybe Beatz	3mĨ
-Výborný	3ȇ
+Výborný	3Ȅ
 Vybrant Faya	3m
 Vybz Kartel	2D
-Vychuzhanin	3ȇ
+Vychuzhanin	3Ȅ
 Vyckos Ekondo	3m
-Vycpálek	3ȇ
+Vycpálek	3Ȅ
 Vyda Ragulskienė	3cl
-Vydarený	3ȇ
+Vydarený	3Ȅ
 Vydas Astas	3W
 Vydas Čekanavičius	3ct
 Vydas Dolinskas	3ě
 Vydmantas Ruzgys	3hm
 V.Y. Dolzhanski	3cy
 Vy Maria Dong|Vy Dong	3cl
-Vydra	3ȇ
+Vydra	3Ȅ
 Vydubickij Moisej	3W
-Vydūnas	2Wěǵǹǽ
+Vydūnas	2Wěǽ
 Vyera Linkyevich	3clĔ
 Vygandas Juodagalvis	3c
 Vygandas Laugalys	3c
@@ -779,7 +779,7 @@ Vygante Milasiute	3EX
 Vygintas Jankauskas	3c
 Vy Higginsen	3W
 Vyhovsky Alexander Grigoryevich	3s
-Vyhovskyi	3ȇ
+Vyhovskyi	3Ȅ
 Vy Huu Tran	3cy
 Vyjayanthi Chari	3clt
 Vyjayanthimala	2a
@@ -793,20 +793,19 @@ Vyktor L'vovych Klyn	3mĨ
 Vyktoryia Behalskaia	3p
 Vylar Kaftan	3W
 Vylet Pony	3m
-Vylius	3ȇ
+Vylius	3Ȅ
 Vyloppilli Sreedhara Menon	3Wǵ
-Vymazal	3ȇ
+Vymazal	3Ȅ
 V. Y. Mudimbe|Vumbi Yoka Mudimbé	3Wcfěǵ
-Vyna Maryana	3ǳ
-Vynar	3ȇ
+Vynar	3Ȅ
 Vyncint Smith	3EĪ
 Vyninka Arlow	3E
 Vyni Takahashi	3ı
-Vynnychenko	3ȇ
-Vynnychuk	3ȇ
-Vynnyk	3ȇ
-Vynnytskyi	3ȇ
-Vynohradov	3ȇ
+Vynnychenko	3Ȅ
+Vynnychuk	3Ȅ
+Vynnyk	3Ȅ
+Vynnytskyi	3Ȅ
+Vynohradov	3Ȅ
 The Vyo	3mā
 Vy Oanh	3m
 Vyoma Nandi	3a
@@ -821,27 +820,27 @@ Vyron Papadopoulos	3E
 Vyron Theodoropoulos	3W
 Vyshakh	3d
 Vyshak Vijay Kumar	3E
-Vyshebaba	3ȇ
-Vyshnevskyi	3ȇ
+Vyshebaba	3Ȅ
+Vyshnevskyi	3Ȅ
 Vyshonne Janusas	3EĪ
-Vyskočil	3ȇ
-Vyslynska	3ȇ
-Vyšniauskas	3ȇ
-Vysotskaya	3ȇ
+Vyskočil	3Ȅ
+Vyslynska	3Ȅ
+Vyšniauskas	3Ȅ
+Vysotskaya	3Ȅ
 Vysotsky Anatoly Lavrentievich	3p
 Vytas	3mĀē
 Vytas Brenner	3mu
-Vytas Gašpuitis	3EFǯ
+Vytas Gašpuitis	3EF
 Vytas Navickas	3ě
 Vytas Sabaliauskas	3W
 Vytautas Abaris	3hm
 Vytautas Alantas	3Wǵ
 Vytautas Aleksandras Butkus	3cy
-Vytautas Aleksandras Cinauskas	3Wǵ
+Vytautas Aleksandras Cinauskas	3W
 Vytautas Alfonsas Jonaitis	3cy
 Vytautas Andriulaitis	3EX
 Vytautas Andrius Graičiūnas	3ě
-Vytautas Andriuškevičius	3CEFǭ
+Vytautas Andriuškevičius	3CEF
 Vytautas Anužis	3a
 Vytautas Apanavičius	3EF
 Vytautas Aukščiūnas	3n
@@ -974,7 +973,7 @@ Vytautas Lesčinskas	3EK
 Vytautas Levandauskas	3r
 Vytautas Liutikas	3ct
 Vytautas Lukočius	3hm
-Vytautas Lukša	3EFǯ
+Vytautas Lukša	3EF
 Vytautas Lukšas	3r
 Vytautas Mačernis	3Wǵ
 Vytautas Mačiuika	3W
@@ -1094,7 +1093,7 @@ Vytenis Rimkus	3Wp
 Vytenis Rožukas	3W
 Vytenis Rudokas	3r
 Vytenis Vasyliūnas	3m
-Vytiahlovskyi	3ȇ
+Vytiahlovskyi	3Ȅ
 Vytis Čiubrinskas	3c
 Vytis Sliogeris	3EK
 Vytis Viliūnas	3ě
@@ -1102,10 +1101,10 @@ Vyto	3m
 Vyto Beleska	3m
 Vyto Kab	3EĪ
 Vyto Ruginis	3aǶ
-Vytvytska	3ȇ
-Vytvytskyi	3ȇ
+Vytvytska	3Ȅ
+Vytvytskyi	3Ȅ
 Vyugar Ragymov	3E
-Vyunov	3ȇ
+Vyunov	3Ȅ
 Vyvan Pham	3a
 Vyvian Pike	3E
 Vyvienne Long	3m

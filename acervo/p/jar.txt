@@ -1,23 +1,23 @@
 Jar	2m
-Jara	3ȅȏ
+Jara	3ȂȌ
 Jara Ackermann	3EFgj
 Jaraan Cornell	3EK
-Jaraba	3ȅ
-Jarabe de Palo	2mȀ
-Jarábek	3ȇ
+Jaraba	3Ȃ
+Jarabe de Palo	2m
+Jarábek	3Ȅ
 Jára Beneš	3hmē
-Jarabo	3ȅ
+Jarabo	3Ȃ
 Jara Cano-Maqueda	3cly
 Jarace Walker	3EK
-Jára Cimrman	2EWacfmpsǵǽ
-Jaracz	3ȇ
+Jára Cimrman	2EWacfmpsǽ
+Jaracz	3Ȅ
 Jarad van Schaik	3EFǬ
-Jarah Al Ateeqi	3EFǬǯ
+Jarah Al Ateeqi	3EFǬ
 Jarah Mariano	3Ǵ
 Jára Kohout	3Wa
 Jarálambos Fluskunis	3E
 Jara Liras	3hm
-Jaralla Al-Marri	3EFǬǮ
+Jaralla Al-Marri	3EFǬ
 Jaramar	3m
 Jaramar Villarreal-Rosas	3cy
 Jaramit Weffer	3E
@@ -30,7 +30,7 @@ Jaran Sathoengram	3Eī
 Jaran Stenvik	3E
 Jarantain Altantsetseg	3m
 Jaranthada Karnasuta	3cy
-Jaraquemada	3ȅ
+Jaraquemada	3Ȃ
 Jararaca & Ratinho	3m
 Jara Ribnikar	3Waǵ
 Jara Rubin Doyne	3EK
@@ -40,7 +40,7 @@ Jaraslaŭ Araškievič	3EF
 Jarasłau Iadkouski	3E
 Jaraš Mališeŭski	3m
 Jarasporn Bundasak	3EV
-Jaraszewicz	3ȇ
+Jaraszewicz	3Ȅ
 Jūratė Agota Čapaitė|JÅ«ratÄ— Agota ÄŒapaitÄ—	3n
 John Ashworth Ratcliffe|J. A. Ratcliffe	3c
 Jaratpong Suratsawatdi	3a
@@ -52,7 +52,7 @@ J. A. Raynes	3hm
 Jarbas Batista	3Cğ
 Jarbas Bela Karman	3r
 Jarbas de Lery Santos	3ĳ
-Jarbas Faustinho	3BCEǝǮ
+Jarbas Faustinho	3BCEǝ
 Jarbas Homem de Mello	3ı
 Jarbas Lima	3ĳ
 Jarbas Lopes	3s
@@ -67,14 +67,14 @@ Jarbi Álvarez	3EF
 Jarboe	3mķ
 Jarboli	3m
 Jar. B. Zyka	3W
-Jarc	3ȇ
+Jarc	3Ȅ
 Jarcha	3m
 J Archdale	3E
 J. Arch Getty	3Wě
 Joseph Archibald Browne|J. Archibald Browne	3p
 Jarchinio Antonia	3EFǩ
-Jarchow	3Ȃ
-Jarczyński	3ȇ
+Jarchow	3ǿ
+Jarczyński	3Ȅ
 Jarda Hypochondr	3m
 Jarda Krupicka|Jaroslav Krupička	3E
 Jarda Panuška	3m
@@ -97,9 +97,9 @@ Jardena Flückiger	3Om
 Jarden Eaton	3EN
 Jardeu Ribeiro	3EF
 Jardi van der Lee|Jardi Christiaan van der Lee	3EĬ
-Jardiel	3BEȅ
-Jardin	3Ȇ
-Jardine	3Ȅ
+Jardiel	3BEȂ
+Jardin	3ȃ
+Jardine	3ȁ
 Jardine Libaire	3W
 Jardinier	3EG
 Jard Samuelson	3m
@@ -108,9 +108,9 @@ Jard Struik	3a
 Jard van Nes	3Om
 Jareb Dauplaise	3aǶ
 Jare Brand	3m
-Jarec	3ȇ
-Jarecki	3mȇ
-Jared	3Ȋ
+Jarec	3Ȅ
+Jarecki	3mȄ
+Jared	3ȇ
 Jared Abbrederis	3EĪ
 Jared Abrahamson	3Ea
 Jared A. Grummer	3cy
@@ -253,7 +253,7 @@ Jared Irvan	3EP
 Jared Ivey	3EĪ
 Jared James Nichols	3m
 Jared Jarvis	3EVī
-Jared Jeffrey	3EFǬǯ
+Jared Jeffrey	3EFǬ
 Jared Jeffries	3EK
 Jared Jenkins	3EĪ
 Jared Jones	3EĮ
@@ -265,7 +265,7 @@ Jared Kaplan	3c
 Jared Keeso	3a
 Jared Kelley	3EĮ
 Jared Keyte	3EĪ
-Jared Khasa	3EFǢǪǮǯ
+Jared Khasa	3EFǢǪ
 Jared Kimbrough	3EK
 Jared Kirby	3E
 Jared Knight	3E
@@ -279,10 +279,9 @@ Jared Lawrence	3E
 Jared Lee Gosselin	3m
 Jared Lehr	3e
 Jared Leigh	3p
-Jared Leto	1dmpuĨĶķǴ
+Jared Leto	1dmpuĨĶķ
 Jared Lewis	3Eī
 Jared Lobdell	3W
-Jared Logan	3ǳ
 Jared London	3EF
 Jared Lorenzen	3EĪ
 Jared Lotz	3a
@@ -328,7 +327,6 @@ Jared N. Ross	3E
 Jared Odenbeck	3EFǬ
 Jared Odrick	3EaĪ
 Jared Oliva	3EĮ
-Jared Padalecki	2Ǵ
 Jared Page	3E
 Jared Palmer	3ET
 Jared Panchia	3E
@@ -388,7 +386,7 @@ Jared Spurgeon	3E
 Jared Staal	3E
 Jared Stegman	3EĪ
 Jared Stern	3Wd
-Jared Stroud	3EFǬǮǯ
+Jared Stroud	3EFǬ
 Jared Tallent	2Eī
 Jared Tanner	3ct
 Jared Taylor	2Efǽ
@@ -415,7 +413,7 @@ Jared Ward	3Eaī
 Jared Warner	3E
 Jared Warren	3m
 Jared Warth	3m
-Jared Watts	3EFǬǭǯ
+Jared Watts	3EFǬ
 Jared Wayne	3EĪ
 Jared W. Daniels	3Ĕ
 Jared Wells	3EĮ
@@ -460,7 +458,7 @@ Jarell Eddie	3EK
 Jarelle Reischel	3EK
 Jarell Martin	3EK
 Jarell Quansah	2EFǐǥ
-Jarema	3ȇ
+Jarema	3Ȅ
 Jarema Klich	3mu
 Jarema Maciszewski	3ě
 Jarema Piekutowski	3Wě
@@ -479,10 +477,10 @@ Jaren Kanak	3EĪ
 Jaren Kump	3EĪ
 Jaren Lewis	3EK
 Jaren Lewison	3a
-Jareño	3ȅ
+Jareño	3Ȃ
 Jaren Sina	3EK
 Jare Oguntibeju	3E
-Jareš	3ȇ
+Jareš	3Ȅ
 Jaret Anderson-Dolan	3E
 Jaret Holmes	3EĪ
 Jaret Llewellyn	3E
@@ -495,7 +493,7 @@ Jarett Park	3EFǬ
 Jaret Von Rosenberg	3EK
 Jaret Wright	3EĮ
 Jarfaiter	3m
-Järg	3ȇ
+Järg	3Ȅ
 Jargalsaikhan Ariunbold	3cy
 Jargalsaikhan Dambadarjaa	3W
 Jargalsaikhan Dashzeveg	3Wmķ
@@ -508,7 +506,7 @@ Jargalyn Erdenetülkhüür	3E
 Jargalyn Otgon	3E
 Jarg Geismar	3p
 Jarg Pataki	3a
-Jari	3ȏ
+Jari	3Ȍ
 Jari Aaltonen	3EF
 Jari Åhman	3CEF
 Jari Ahola	3a
@@ -526,7 +524,7 @@ Jari Ehrnrooth	3Wě
 Jari Elsilä	3W
 Jarien Moreland	3EĪ
 Jari-Erik Nurmi	3ě
-Jari Europaeus	3CEFǭ
+Jari Europaeus	3CEF
 Jarifa	3m
 Jarig Jelles	3f
 Jari Gomes	3w
@@ -559,7 +557,7 @@ Jari Huhtasalo	3m
 Jari Huttunen	3EPmu
 Jari Hyttinen	3E
 Jari Hyvärinen	3cy
-Jari Ilola	3EFǯ
+Jari Ilola	3EF
 Jari Isometsä	3E
 Jari Jaakkola	3E
 Jari Jääskeläinen	3E
@@ -641,7 +639,7 @@ Jari Neuvonen	3E
 Jaring Walta	3mp
 Jari Niemelä	3Ecy
 Jari Nieminen	3mu
-Jari Niinimäki	3EFǮ
+Jari Niinimäki	3EF
 Jari Nikkilä	3EF
 Jari Niska	3m
 Jari Nissinen	3a
@@ -706,7 +704,7 @@ Jari Salo	3am
 Jari Salonen	3W
 Jari Sara	3EF
 Jari Savolainen	3E
-Jari Schuurman	3EFǩǯ
+Jari Schuurman	3EFǩ
 Jari Sillanpää	2m
 Jari Simao de Oliveira Junior	3ĳ
 Jari Simola	3E
@@ -727,7 +725,7 @@ Jari Tuohinto	3E
 Jari Tuominen	3EV
 Jari Turunen	3c
 Jari Tyynelä	3E
-Járitz	3ȇ
+Járitz	3Ȅ
 Jarius Bondoc	3W
 Jarius Hayes	3EĪ
 Jarius Holmes	3EFǬ
@@ -737,9 +735,9 @@ Jarius Wynn	3EĪ
 Jari Uutela	3m
 Jari Vaattovaara	3E
 Jari Valo	3m
-Jari Vandeputte	3EFǮ
+Jari Vandeputte	3EF
 Jari Vanha	3m
-Jari Vanhala	3EFǮ
+Jari Vanhala	3EF
 Jari Vanttaja	3EK
 Jari Vastamäki	3E
 Jari Vekkilä	3EK
@@ -764,7 +762,7 @@ Jarji Pkhoveli	3W
 Jarjis Danho	3EM
 Jarka Kubsova	3W
 Jarka Pižla	3a
-Jarke	3Ȃ
+Jarke	3ǿ
 Jarkel Joiner	3EK
 Jarkko Aaltonen	3mu
 Jarkko Ahlbom	3EK
@@ -808,14 +806,14 @@ Jarkko Lahti	3a
 Jarkko Laiho	3E
 Jarkko Laine	3Wǵ
 Jarkko Laukia	3E
-Jarkko & Laura	2mǾ
+Jarkko & Laura	2m
 Jarkko Lehti	3m
 Jarkko Levonen	3E
 Jarkko Liutu	3s
 Jarkko Luiro	3EF
 Jarkko Määttä	3E
 Jarkko Malinen	3E
-Jarkko Martikainen	3Wmuǵ
+Jarkko Martikainen	3Wmu
 Jarkko Meriläinen	3E
 Jarkko Miettinen	3EPa
 Jarkko Mikkola	3Wa
@@ -863,20 +861,20 @@ Jarkko Vähäsarja	3EF
 Jarkko Värttö	3EF
 Jarkko Varvio	3E
 Jarkko Volanen	3W
-Jarkko Wiss	3CEFǯ
+Jarkko Wiss	3CEF
 Jarko Dvořák-Šumavský	3p
 Jarko Elen	3W
-Jarkowska	3ȇ
-Jarkowski	3ȇ
+Jarkowska	3Ȅ
+Jarkowski	3Ȅ
 Jarks	3m
 Jarl Aanestad	3m
 Jarl Ahrenberg	3W
 Jarl Alexander Løkkebergøen	3E
-Jarlan Barrera	3EFĠǫǯ
+Jarlan Barrera	3EFĠǫ
 Jarl Andersen	3c
 André Bjerke|Jarl André Bjerke	3EWXǵ
 Jarl Andrén	3EF
-Jarl André Storbæk	3CEFǭ
+Jarl André Storbæk	3CEF
 Jarl Andstén	3E
 Jarlath Carey	3E
 Jarlath Cloonan	3E
@@ -962,7 +960,7 @@ Jarl Hemmer	3Wǵ
 Jarl Henning Øverby	3E
 Jarl Henning Ulrichsen	3EX
 Jarl Hulldén	3E
-Järlik	3ȇ
+Järlik	3Ȅ
 Jarlin García	3E
 Jarl Inge Melberg	3ENĔ
 Jarl Inge Wærness	3c
@@ -979,16 +977,16 @@ Jarl Kulle	2Wad
 Jarl Lindblad	3a
 Jarl Louhija	3W
 Jarl Magnus Riiber	2E
-Jarl Malmgren	3EFǯ
+Jarl Malmgren	3EF
 Jarl Nyberg	3E
 Jarl Ohlson	3E
-Jarl Öhman	3CEFǮ
+Jarl Öhman	3CEF
 Jarl Omholt-Jensen	3E
 Jarl Pousar	3W
 Jarl Priel	3W
 Jarl Ricardo Babot	3W
 Jarl Salomein	3EĬ
-Jarlsberg	3ȉ
+Jarlsberg	3Ȇ
 Jarl Sjöblom	3W
 Jarl Sundqvist	3W
 Jarl Torske	3CEF
@@ -996,13 +994,13 @@ Jarl Ungern	3r
 Jarl Wahlström	3ĝ
 Jarl Waldemar Lindeberg	3ct
 Jarly Og Burns	3E
-Jarm	3ȇ
-Jarmakowski	3ȇ
+Jarm	3Ȅ
+Jarmakowski	3Ȅ
 Jarma Lewis	3aǷ
-Jarman	3Ȅ
+Jarman	3ȁ
 Jarmani Langlais	3EF
 Jarman Impey	3E
-Jarmann	3Ȃ
+Jarmann	3ǿ
 Jarmanpreet Singh	3E
 Jarmar Gulley	3EK
 Jarmar Julien	3EĪ
@@ -1097,12 +1095,12 @@ Jarmil Pelikán	3W
 Jarmil Pospíšil	3EF
 Jarmil Proněk	3EN
 Jarmo Aaltonen	3EF
-Jarmo Ahjupera	3EFǮ
+Jarmo Ahjupera	3EF
 Jarmo Ahonen	3c
 Jarmo Alatensiö	3EF
 Jarmo Alonen	3a
 Jarmo Berglöf	3EU
-Jarmoc	3ȇ
+Jarmoc	3Ȅ
 Jarmo Eerikäinen	3mĨ
 Jarmo Eronen	3E
 Jarmo Eskelinen	3EU
@@ -1154,7 +1152,7 @@ Jarmo Lehtonen	3EK
 Jarmo Leivo	3mħ
 Jarmo Lilius	3E
 Jarmo Lindberg	3ĝ
-Jarmoliński	3ȇ
+Jarmoliński	3Ȅ
 Jarmo Mäkelä	3Eī
 Jarmo Mäkilä	3ps
 Jarmo Mäkinen	3a
@@ -1209,27 +1207,27 @@ Jarmund Nasser	3ĳ
 Jarmund Øyen Kvernstuen	3EF
 Jarnail Ghumaan	3m
 Jarnail Singh	3CEFWǬ
-Járnbrá	3ȏ
+Járnbrá	3Ȍ
 Jarne Bervoets	3EP
 Jarne Duchateau	3Eī
-Järnefelt	3ȉ
+Järnefelt	3Ȇ
 Jarne Flies	3EF
 Jarne Heylen	3a
 Jarnéia Richard-Noel	3am
 Jarne Jürgens	3EK
 Jarne Lesuisse	3EK
 Jarnell Stokes	3EK
-Jarnés	3ȅ
+Jarnés	3Ȃ
 Jarnes Faust	3E
 Jarne Steuckers	3EF
-Jarne Teulings	3EFjǯ
+Jarne Teulings	3EFj
 Jarne Van De Paar	3EĬ
 Jarne Vrijsen	3EF
-Járngerður	3ȏ
+Járngerður	3Ȍ
 Jarni Amorgaste	3E
-Jarnik	3ȇ
+Jarnik	3Ȅ
 Jarni Koorman	3EFǩ
-Jarno	3ȏ
+Jarno	3Ȍ
 Jarno Aaltonen	3EF
 Jarno Auremaa	3EF
 Jarno Bachnitt	3EN
@@ -1278,7 +1276,7 @@ Jarno Müller	3EP
 Jarno Nikula	3EK
 Jarno Nissinen	3EK
 Jarno Opmeer	3EP
-Jarno Parikka	3EFǮ
+Jarno Parikka	3EF
 Jarno Paven	3E
 Jarno Peltonen	3E
 Jarno Pennanen	3W
@@ -1310,9 +1308,9 @@ Jarno Virkki	3E
 Jarno Westerman	3EFǩ
 Jarno Widar	3EĬ
 Jarno Willaert	3E
-Jarnuszkiewicz	3ȇ
+Jarnuszkiewicz	3Ȅ
 Jarobi White	3Rm
-Jaroch	3ȇ
+Jaroch	3Ȅ
 Jarod	3m
 Jarod Arroyo	3EN
 Jarod Biya	3Eī
@@ -1490,7 +1488,7 @@ Jaromír Mysliveček	3CEFcy
 Jaromír Navrátil	3EF
 Jaromír Nečas	3W
 Jaromír Nevlud	3E
-Jaromír Nohavica	3WmuĒǵȀ
+Jaromír Nohavica	3WmuĒǵ
 Jaromír Nohejl	3hm
 Jaromír Nosek	3am
 Jaromír Novlud	3E
@@ -1605,7 +1603,7 @@ Jaron Pierre Jr.	3EK
 JaRon Rush	3EK
 Jaron Schäfer	3EFǣ
 Jaron Siewert	3E
-Jaron Sorat	3aǲǴ
+Jaron Sorat	3a
 Jaron Tibbs	3EĪ
 Jaron Vicario	3EFǩ
 Jaron Vinet	3EF
@@ -1613,7 +1611,7 @@ Jaro Omar	3a
 Jaroonsak Somkong	3EF
 Jaro Procházka	3p
 Jaro Prohaska	3Om
-Jaros	3ȂȄȇ
+Jaros	3ǿȁȄ
 Jarosekas Quartet	3m
 Jaroš Griemiller	3W
 Jaroslau II de Vladimir|Yaroslav II of Vladimir	2Q
@@ -1795,7 +1793,7 @@ Jaroslav Čermák	3pr
 Jaroslav Cerman	3a
 Jaroslav Černigoj	3r
 Jaroslav Černil	3EF
-Jaroslav Černý	2EFcpsǯ
+Jaroslav Černý	2EFcps
 Jaroslav Červeňan	3EFg
 Jaroslav Cervenka	3m
 Jaroslav Červený	3EF
@@ -1816,7 +1814,7 @@ Jaroslav Chum	3E
 Jaroslav Chundela	3a
 Jaroslav Čihák	3ĝ
 Jaroslav Cihlář	3EĬ
-Jaroslav Císař	2EWcǵ
+Jaroslav Císař	2EWc
 Jaroslav Čížek	3EF
 Jaroslav Cuhra	3cr
 Jaroslav Cuhra mladší	3W
@@ -1966,7 +1964,7 @@ Jaroslav Hrabák	3cy
 Jaroslav Hrabal	3EF
 Jaroslav Hrbáček	3cy
 Jaroslav Hrbek	3W
-Jaroslav Hřebík	3CEFǮ
+Jaroslav Hřebík	3CEF
 Jaroslav Hromadník	3EF
 Jaroslav Hrstka	3p
 Jaroslav Hruška	3ps
@@ -2103,7 +2101,7 @@ Jaroslav Kopský	3E
 Jaroslav Kořán	3W
 Jaroslav Korbela	3E
 Jaroslav Kose	3ě
-Jaroslav Košnar	3EFǮ
+Jaroslav Košnar	3EF
 Jaroslav Kostelecký	3EP
 Jaroslav Kostelný	3EF
 Jaroslav Köstl	3C
@@ -2138,7 +2136,7 @@ Jaroslav Krček	32hm
 Jaroslav Krejčí	3ě
 Jaroslav Křenek	3W
 Jaroslav Krepčík	3ps
-Jaroslav Křička	32Whmǵ
+Jaroslav Křička	32Whm
 Jaroslav Kristek	3E
 Jaroslav Kristián Kubin	3ps
 Jaroslav Křivánek	3c
@@ -2242,7 +2240,7 @@ Jaroslav Melnik	3Wf
 Jaroslav Menšík	3r
 Jaroslav Michalička	3EF
 Jaroslav Michel	1EF
-Jaroslav Mihálik	3EFǯ
+Jaroslav Mihálik	3EF
 Jaroslav Mihule	3m
 Jaroslav Mikan	3Wm
 Jaroslav Mikloško	3EF
@@ -2404,13 +2402,13 @@ Jaroslav Řehulka	3Wp
 Jaroslav Rérych	3p
 Jaroslav Řezáč	3E
 Jaroslav Rezler	3s
-Jaroslav Rezník st.	3Wǵ
+Jaroslav Rezník st.	3W
 Jaroslav Řídký	32hm
 Jaroslav Riedl	3p
 Jaroslav Rijaček	3p
 Jaroslav Roh	3c
 Jaroslav Rojík	3EFg
-Jaroslav Róna	3Wapsǵ
+Jaroslav Róna	3Waps
 Jaroslav Ronek	3p
 Jaroslav Rošický	3EW
 Jaroslav Rössler	3pr
@@ -2451,7 +2449,7 @@ Jaroslav Sedlák	3EF
 Jaroslav Seifert	1Wǵ
 Jaroslav Sekera	3W
 Jaroslav Seník	3a
-Serpan|Jaroslav Serpan	3Wcpstyǵ
+Serpan|Jaroslav Serpan	3Wcpsty
 Jaroslav Šerých	3p
 Jaroslav Šesták	3c
 Jaroslav Šetelík	3p
@@ -2460,7 +2458,7 @@ Jaroslav Sháněl	3mĨ
 Jaroslav Siakeľ	3d
 Jaroslav Šidak	3ě
 Jaroslav Sieger	3E
-Jaroslav Šifer	3EFǭ
+Jaroslav Šifer	3EF
 Jaroslav Šilhavý	2CEFǭ
 Jaroslav Silvestravich Parhuta	3W
 Jaroslav Šíma	3E
@@ -2517,7 +2515,7 @@ Jaroslav Špindler	3EF
 Jaroslav Špinka	3EF
 Jaroslav Spirhanzl-Duriš	3Wp
 Jaroslav Špulák	3W
-Jaroslav Spurný	3Wǵ
+Jaroslav Spurný	3W
 Jaroslav Srba	3EF
 Jaroslav Štajnc	3Om
 Jaroslav Stančo	3E
@@ -2570,7 +2568,7 @@ Jaroslav Teplyi	3Wm
 Jaroslav Tesař	3EFg
 Jaroslav Tesárek	3EF
 Jaroslav Tetiva	3EK
-Jaroslav Timko	3EFǮ
+Jaroslav Timko	3EF
 Jaroslav Tomáš	1EV
 Jaroslav Tomášek	32m
 Jaroslav Tomek	3r
@@ -2600,7 +2598,7 @@ Jaroslav Vaculík	2mrsě
 Jaroslav Vágner	3CEF
 Jaroslav Vajda	3Wm
 Jaroslav Valečka	3ps
-Jaroslav Válek	3aǳ
+Jaroslav Válek	3a
 Jaroslav Valenta	3rě
 Jaroslav Valtr, Sr.	3EP
 Jaroslav Váňa	3E
@@ -2612,7 +2610,7 @@ Jaroslav Vašta	3p
 Jaroslav Vávra	3EFgp
 Jaroslav Vedral	3ĝ
 Jaroslav Veis	3Wa
-Jaroslav Vejvoda	3CEFWǮ
+Jaroslav Vejvoda	3CEFW
 Jaroslav Velda	3EG
 Jaroslav Velinský	3Wm
 Jaroslav Veltruský	3EF
@@ -2695,7 +2693,7 @@ Jaroslaw A. Korsunsky	3r
 Jarosław Ambroziak	3EF
 Jarosław Antoszczyk	3ad
 Jarosław Arabas	3c
-Jarosław Araszkiewicz	3CEFǯ
+Jarosław Araszkiewicz	3CEF
 Jarosława Różańska	3EV
 Jarosław Bagiński	3EFgǬ
 Jarosław Bako	3CEFg
@@ -2760,7 +2758,7 @@ Jarosław Felczykowski	3a
 Jarosław Fliciński	3p
 Jarosław Flis	3ě
 Jarosław Fliśnik	3EF
-Jarosław Fojut	3EFǭ
+Jarosław Fojut	3EF
 Jarosław Furgała	3s
 Jarosław Gajczuk-Zawadzki	3m
 Jarosław Gajewski	3a
@@ -2787,7 +2785,7 @@ Jarosław Hampel	3EP
 Jarosław Idzi	3E
 Jarosław Isajewicz|Yaroslav Isayevych	3ě
 Jarosław Iwaszkiewicz	2WĔǵ
-Jarosław Jach	3EFǠǭ
+Jarosław Jach	3EFǠ
 Jarosław Jagiełło	3fě
 Jarosław Jakimowicz	3a
 Jarosław Jakubowski	3W
@@ -2840,7 +2838,7 @@ Jarosław Krysiewicz	3EK
 Jarosław Krzak	3E
 Jarosław Krzyżanowski	3CEF
 Jarosław Książek	3ě
-Jarosław Kubicki	3EFǯ
+Jarosław Kubicki	3EF
 Jarosław Kuisz	3Wě
 Jarosław Kukowski	3p
 Jarosław Kukulski	3m
@@ -2878,7 +2876,7 @@ Jarosław Marczewski	3EU
 Jarosław Marek Rymkiewicz|Jarosław Rymkiewicz	3Wǵ
 Jarosław Marek Sobański	3ǳ
 Jarosław Margielski	3EF
-Jarosław Markiewicz	3Wpǵ
+Jarosław Markiewicz	3Wp
 Jarosław Marszewski	3d
 Jarosław Marycz	3EĬ
 Jarosław Marzec	3Eī
@@ -2904,7 +2902,7 @@ Jarosław Nadrzycki	3m
 Jarosław Nawrocki	3E
 Jarosław Neneman	3ě
 Jarosław Niewierowicz	3ě
-Jarosław Niezgoda	3EFǮ
+Jarosław Niezgoda	3EF
 Jarosław Nikodem	3ě
 Jarosław Nowicki	3EFS
 Jarosław Okunevs'kyj	3Ĕ
@@ -2922,7 +2920,7 @@ Jaroslaw Piasecki	3c
 Jarosław Piątkowski	3EF
 Jarosław Pieniążek	3a
 Jarosław Pietras	3cě
-Jarosław Pijarowski	3Wmǵ
+Jarosław Pijarowski	3Wm
 Jarosław Pilarski	3a
 Jarosław Pinkas	3Ĕ
 Jarosław Poliszuk	3E
@@ -3021,15 +3019,15 @@ Jarosław Zieliński	2WcměĨ
 Jarosław Żołnierczyk	3m
 Jarosław Źrałka	3c
 Jarosław Zyskowski	3EK
-Jarosz	3ȇ
-Jaroszewicz	3ȇ
-Jaroszyński	3ȇ
+Jarosz	3Ȅ
+Jaroszewicz	3Ȅ
+Jaroszyński	3Ȅ
 Jarot	3EFǬ
 Jaro Truntschka	3E
 Jaro von Tucholka	3W
 Jaro Zawislan	3CEFgǬ
 Jarppi Leppälä	3a
-Jarque	3ȅ
+Jarque	3Ȃ
 Jarques Lucio	3ĳ
 Jarquez Hunter	3EĪ
 Jarrad Anderson	3E
@@ -3102,21 +3100,20 @@ Jarred Seymour	3E
 Jarred Shaw	3EK
 Jarred Tinordi	3E
 Jarred Vanderbilt	3EK
-Jarrell	3Ȅ
+Jarrell	3ȁ
 Jarrell Brantley	3EK
 Jarrell Harrison	3EĪ
 Jarrell Huang	3am
 Jarrell Miller	3EU
 Jarrell Sale	3EF
 Jarrel Ong	3EF
-Jarren	3Ȋ
 Jarren Advincula	3EĮ
 Jarren Benton	3Rm
 Jarren Duran	3EĮ
 Jarren Garcia	3m
 Jarren Horton	3EĪ
 Jarren Williams	3EĪ
-Jarres	3Ȃ
+Jarres	3ǿ
 Jarretank	3m
 Jarret Brachman	3W
 Jarret Davis	3EF
@@ -3181,14 +3178,14 @@ Jarrid Williams	3EĪ
 Jarrid Wilson	3W
 Jarriel King	3EĪ
 Jarriett Buie	3EĪ
-Jarrín	3ȅ
+Jarrín	3Ȃ
 Jarrin Solomon	3Eī
 Jarrion Lawson	3Eī
 Jarris Margalli	3m
 Jarritt Sheel	3m
 Jarrius Jackson	3EK
 Jarrod Alexander	3mħ
-Jarrod Alonge	3mǲǳ
+Jarrod Alonge	3mǳ
 Jarrod Atkinson	3E
 Jarrod Bailey	3a
 Jarrod Bannister	3Eī
@@ -3256,7 +3253,7 @@ Jarrod Shaw	3EĪ
 Jarrod Shoemaker	3E
 Jarrod Silvester	3E
 Jarrod Skalde	3E
-Jarrod Smith	3EFǬǮ
+Jarrod Smith	3EFǬ
 Jarrod Spector	3a
 Jarrod Taylor	3E
 Jarrod Uthoff	3EK
@@ -3271,9 +3268,8 @@ Jarron Cumberland	3EK
 Jarron Gilbert	3EĪ
 Jarron Jones	3EĪ
 Jarron Vosburg	3a
-Jarþrúður	3ȏ
+Jarþrúður	3Ȍ
 Jarry	3a
-Jarryd	3Ȋ
 Jarryd Allen	3E
 Jarryd Baxter	3EN
 Jarryd Blair	3E
@@ -3300,55 +3296,55 @@ Jarryn Geary	3E
 Jarryn Skeete	3EK
 Jarry Singla	3mĨ
 Ja R-siam	3mǴ
-Järsk	3ȇ
+Järsk	3Ȅ
 Jars of Clay	3m
 J. Arthur Baird|James Arthur Baird	3EĪĮ
 J. Arthur Bohlig	3r
 J. Arthur Hill	1W
 J. Arthur Rank|J. Arthur Rank, 1st Baron Rank	3Ğ
 J. Arthur Seebach Jr.	3ct
-Jarts	3ȇ
+Jarts	3Ȅ
 Jartse Tuominen	3mu
 J.A. Rudsky	3cy
 Jarugu Narasimha Moorthy	3c
 Jarujin Nabhitabhata	3cy
-Jarulaitis	3ȇ
+Jarulaitis	3Ȅ
 Ja Rule	2aǶ
 Jarulla Väli	3W
 Jarulla Väliev	3W
-Jarún	3ȏ
+Jarún	3Ȍ
 Jarunee Sannok	3EV
 Jarunee Suksawat	3a
 Jarungjit Grudpan	3cy
 J. Arunkumar	3E
 Jarupong Kluaymaingam	3m
 Jarupong Sangpong	3EF
-Jaruševičius	3ȇ
+Jaruševičius	3Ȅ
 Jaruwan Chaiyarak	3EFj
 Jaruwan Jenjudkarn	3Eī
 Jaruwat Cheawaram	33am
 Jaruwat Saensuk	3ES
 Jaruwat Wisetsombat	3m
-Jaruzelski	3ȇ
-Järv	3ȇ
-Järva	3ȇ
-Järvalt	3ȇ
-Järvan	3ȇ
-Järve	3ȇ
-Järvekülg	3ȇ
-Järvela	3ȇ
-Järvelaid	3ȇ
-Järvelill	3ȇ
-Järveoja	3ȇ
+Jaruzelski	3Ȅ
+Järv	3Ȅ
+Järva	3Ȅ
+Järvalt	3Ȅ
+Järvan	3Ȅ
+Järve	3Ȅ
+Järvekülg	3Ȅ
+Järvela	3Ȅ
+Järvelaid	3Ȅ
+Järvelill	3Ȅ
+Järveoja	3Ȅ
 Jarveon Howard	3EĪ
 Jarveon Williams	3EĪ
-Järverand	3ȇ
-Järvesaar	3ȇ
+Järverand	3Ȅ
+Järvesaar	3Ȅ
 Jarves Aperau	3EF
-Järvi	3ȇ
-Järvik	3ȇ
+Järvi	3Ȅ
+Järvik	3Ȅ
 Jarvin Skeete	3EF
-Järvis	3ȇȊ
+Järvis	3Ȅ
 Jarvis Astaire	3EU
 Jarvis Basnight	3EK
 Jarvis Borum	3EĪ
@@ -3370,7 +3366,7 @@ Jarvis Hunt	3Erĭ
 Jarvis Jenkins	3EĪ
 Jarvis Johnson	3ǲ
 Jarvis Jones	3EĪ
-Jarvis Kenrick	3EFǮ
+Jarvis Kenrick	3EF
 Jarvis Landry	3EĪ
 Jarvis Lang	3EK
 Jarvis Leatherby	3m
@@ -3389,7 +3385,6 @@ Jarvis Walker	3EK
 Jarvis Williams	2EKĪ
 Jarvis Wu	3m
 Jarwo Kwat	3a
-Jaryd	3Ȋ
 Jaryd Cachia	3E
 Jaryd Clifford	3E
 Jaryd Jones-Smith	3EĪ
@@ -3398,8 +3393,8 @@ Jarýk Stejskal	3E
 Jaryna Dubowśka	3E
 Jary Oddział Zamknięty	36m
 Jary Tauber	3mu
-Jarząbkowski	3ȇ
-Jarzębski	3ȇ
-Jarzembowski	3ȇ
+Jarząbkowski	3Ȅ
+Jarzębski	3Ȅ
+Jarzembowski	3Ȅ
 Jarzinho Malanga	3EFǣ
 Jairzinho Pieter|Jarzinho Pieter	3EFgǩ

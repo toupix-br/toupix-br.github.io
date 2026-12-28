@@ -111,7 +111,7 @@ Gerda Leenards	3p
 Gerda Leopold	3dp
 Gerda Lepke	3p
 Gerda Lerner	2Wě
-Gerda Lewis	3ǲǴ
+Gerda Lewis	3Ǵ
 Gerda Lie Kaas	3a
 Gerda Lind	3Om
 Gerda Ljungstedt	3s
@@ -123,7 +123,7 @@ Gerd Alzen	3a
 Gerda Madsen	3a
 Gerda Madvig	3ps
 Gerda Marchand	3a
-Gerda Margaretha Jenssen	3pǴ
+Gerda Margaretha Jenssen	3p
 Gerda-Maria Jürgens	3a
 Gerda Maria Raschke	3p
 Gerda Maria Terno	3a
@@ -141,7 +141,6 @@ Gerda Müller	2EWaĴ
 Gerda Müller-Kesting	3p
 Gerda Munck	3E
 Gerda Mundt	3W
-Gerda Munsinger	3Ǵ
 Gerda Münster	3E
 Gerd Andersson	3a
 Gerda Nettesheim	3m
@@ -251,7 +250,7 @@ Gerda Zinn	3a
 Gerda Zorn	3W
 Gerd B. Achenbach	3Wf
 Gerd Bachmann	3E
-Gerd Backhaus	3EFǣǮ
+Gerd Backhaus	3EFǣ
 Gerd Bahr	3W
 Gerd Baltus	3am
 Gerd Barkman	3E
@@ -327,7 +326,7 @@ Gerd Dudek	3mĀ
 Gerd Dudenhöffer	3Wam
 Gerd Dührkop	3Eī
 Gerd Duwner	3a
-Gerde	3ȏ
+Gerde	3Ȍ
 Gerd Ebegård	3m
 Ger Deenen	3EFǩ
 Gerd Egger	3E
@@ -337,7 +336,7 @@ Gerd Eidam	3W
 Gerd Eiermann	3E
 Gerd Eilers	3W
 Gerd Eißing	3ct
-Gerdej	3ȇ
+Gerdej	3Ȅ
 Gerd Ekken-Gerdes	3amē
 Ger Dekker	3s
 Ger Dekkers	3p
@@ -453,7 +452,7 @@ Gerd Ihns	3EFǣ
 Gerdi Jacobs	3p
 Gerdi Keil	3Om
 Gerd Imbsweiler	3Wa
-Gerdina	3ȇȏ
+Gerdina	3ȄȌ
 Gerdis Acke-Sung	3s
 Gerdi Schjelderup	3a
 Gerd Jaburek	3Om
@@ -508,7 +507,7 @@ Gerd Konzag	3EKě
 Gerd Körber	3EP
 Gerd Koßmann	3EFǣ
 Gerd Köster	3Wam
-Gerd Kostmann	3EFǣǮ
+Gerd Kostmann	3EFǣ
 Gerd Köthe	3hm
 Gerd Kragl	3E
 Gerd Kröncke	3W
@@ -527,7 +526,7 @@ Gerd Larsen	3Enī
 Gerd Laßner	3ct
 Gerd Lauck	3EFǣ
 Gerd Laugesen	3W
-Gerd Leienbach	3amǳ
+Gerd Leienbach	3am
 Gerd Leipold	3cy
 Gerd Leo Kuck	3W
 Gerd Leonhard	3Wfm
@@ -645,13 +644,12 @@ Gerd Rosendahl	3E
 Gerd Rothschild	3p
 Gerd Rubenbauer	3m
 Gerd Ruch	3EP
-Gerd Rück	3ǳ
 Gerd Ruebenstrunk	3Wě
 Gerd R. Ueberschär	3ě
 Gerd Ruge	3W
 Gerd Runck	3W
 Gerd Rupprecht	3c
-Gerd Saborowski	3EFǣǮ
+Gerd Saborowski	3EFǣ
 Gerd Sachs	3EFgǣ
 Gerd Sackritz	3EFǣ
 Gerd Salbrechter	3E
@@ -795,7 +793,7 @@ Gerd Wiegel	3W
 Gerd Wiesemes	3EFǣ
 Gerd Wiik	3a
 Gerd Wilhelm Hörning	3EX
-Gerd Wimmer	3EFǭ
+Gerd Wimmer	3EF
 Gerd Winner	3ps
 Gerd Winter	3p
 Gerd Wirtz	3EFǣ
@@ -817,4 +815,4 @@ Gerd Zeise	3CEF
 Gerd Zenhäusern	3E
 Gerd Zewe	2CEFǣǭ
 Gerd Zikeli	3W
-Gerd Zimmermann	2EFrǣǭ
+Gerd Zimmermann	2EFrǣ

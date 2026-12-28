@@ -1,8 +1,8 @@
 SARI	3m
-Saria	3ȍ
+Saria	3Ȋ
 Saria al-Sawwas	3m
 Saria Al Sayegh	3EFj
-Sari Abacha	3EFǪǭ
+Sari Abacha	3EFǪ
 Sariah Ibarra	3E
 Sariah Paki	3E
 Sari Airola	3WĴ
@@ -18,7 +18,7 @@ Sari Ann Moilanen	3a
 Sari Anttonen	3E
 Sari Arambulo	3ad
 Sari Arponen	3Ĕ
-Sari Ashig	3WǵǼ
+Sari Ashig	3WǼ
 Sariä Zakirova	3ES
 Sári Barabás	3Oam
 Saribek Agamjan	3cy
@@ -52,7 +52,7 @@ Sarif Sikasta	3W
 Sariful Razz	3aǴ
 Sari Furuya	3E
 Şärif Xösäyenef	3W
-Sarig	3ȇ
+Sarig	3Ȅ
 Sarigama Viji	3a
 Sári Gencsy	3Oam
 Sári Gerlóczy	3p
@@ -71,7 +71,6 @@ Sari Holmström	3EFj
 Sari Hynninen	3Eī
 Sarii Ikegami	3Ǵ
 Sari Ivarson	3p
-Sarii Yoshizawa	3Ǵ
 Sari Jankelow	3n
 Sari Janssens	3E
 Sari Jokelin	3a
@@ -98,7 +97,7 @@ Sarika Sathsilpsupa	3a
 Sarika Singh	3p
 Sari Kato	3a
 Sari Kauria	3E
-Sari Kees	3EFjǭ
+Sari Kees	3EFj
 Sari Kobayashi	3a
 Sari Kokko	3E
 Sari Kommio	3E
@@ -128,7 +127,7 @@ Sarim Momin	3Wm
 Sari Mo	3E
 Sari Mohali	3cly
 Sari Multala	3E
-Sa Rina	3amȏ
+Sa Rina	3amȌ
 Sarina Avtandilyan	3hm
 Sarina Bolden	3EFjǬǯ
 Sarina Brewer	3s
@@ -137,7 +136,6 @@ Sarina Chanana	3a
 Sarina Clark	3E
 Sarina Cross	3m
 Sarina Donges	3W
-Sarina Esmailzadeh	3ǲ
 Sarina Farhadi	3a
 Sarina Ghaffari	3E
 Sarina Heeb	3EFj
@@ -173,7 +171,7 @@ Sarina Sakai	3EV
 Sarina Satomi	3E
 Sarina Singh	3W
 Sarina Suno	3m
-Sarina Suzuki	3amǴ
+Sarina Suzuki	3am
 Sarina Voorn	3am
 Sarina Wiegman	2CEFjǩǭǯ
 Sarinda Dassanayake	3E
@@ -184,7 +182,7 @@ Sari Negishi	3a
 Sarine Voltage	3mķ
 Saringkan Promsupa	3EFǬ
 Sarin Hayeedoloh	3EF
-Sari Nila	3aǴ
+Sari Nila	3a
 Sarin Ronnakiat	3a
 Sarinthip Siriwan	3a
 Sari Nusseibeh	3fǽ
@@ -243,7 +241,7 @@ Sári Tamás	3W
 Sarita Mittfoss	3EFj
 Sari Tanus	3Ĕ
 Sarita Padaki	3W
-Sarita Pérez de Tagle	3aǴ
+Sarita Pérez de Tagle	3a
 Sarita Phongsri	3E
 Sarit Arbel	3EK
 Sarita Reth	3aǴ

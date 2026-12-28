@@ -20,8 +20,8 @@ Xiafu Xuan	3W
 Xia Gang	3ad
 Xia Gao|Gao of Xia	2ǻ
 Xia Gui	2p
-Xiah JunSu|Kim Junsu	2amĒǴ
-Xiahou	3Ȉ
+Xiah JunSu|Kim Junsu	2amĒ
+Xiahou	3ȅ
 Xiahou Ba	3ǻ
 Xiahou Dun	2ĝǻ
 Xiahou Hui	3ǻ
@@ -34,7 +34,7 @@ Xiahou Wei	3ǻ
 Xiahou Xuan	3ǻ
 Xiahou Ying	3ǻ
 Xiahou Yuan	2ǻ
-Xiahou Zi	3Wǵ
+Xiahou Zi	3W
 Xia Huai|Huai of Xia	2ǻ
 Xia Huan	3ET
 Xi Aihua	3ES
@@ -63,8 +63,8 @@ Xia Meng	3a
 Xia Mianzun	3W
 Xia Ming	3p
 Xia Minghan	3Wǵ
-Xian	3įȈ
-Xiana Arias	3Wmǵ
+Xian	3įȅ
+Xiana Arias	3Wm
 Xiana Gómez-Díaz	3dm
 Xia Nai	3cě
 Xiana Lastra Pernas	3Wm
@@ -78,7 +78,7 @@ Xiandi Chua	3EN
 Xian Dixiong	3EF
 Xian Dongmei	2E
 Xian-Dong Yu	3cy
-Xian Emmers	3EFǯ
+Xian Emmers	3EF
 Xian-feng Chen	3cy
 Xianfeng Gu	3ct
 Xian-Fen Xiang	3cy
@@ -126,7 +126,7 @@ Xiang Kun Qin	3cy
 Xiang Lang	3ǻ
 Xiang Lanxin	3Wě
 Xiang-Le Zeng	3cy
-Xiang Li	3cyȈ
+Xiang Li	3cyȅ
 Xiang Liang	3ǻ
 Xiang-Liang Fang	3cy
 Xiang Lian-Huang	3a
@@ -169,7 +169,7 @@ Xiang Yan	3ǻ
 Xiang-Yang Lv	3cy
 Xiangyang Sun	3p
 Xiang Yanmei	3E
-Xiangyan Zhixian	3Wǵ
+Xiangyan Zhixian	3W
 Xiang Yao	3W
 Xiangyi An	3E
 Xiangyi Li	3c
@@ -197,7 +197,7 @@ Xianjin Yang|Yang Xian Jin	3cy
 Xianjiu Zeng	3Ĕ
 Xian Jun Loh	3c
 Xian-Kai Zhang	3cy
-Xian Lim	3amǴ
+Xian Lim	3am
 Xian Lin Guo	3cy
 Xianming Niu	3W
 Xian-Qi Li	3cy
@@ -255,18 +255,18 @@ Xiao Deqiang	3E
 Xiao Deyan	3W
 Xiao Di	3E
 Xiao-Di Liu	3cy
-Xiao Ding	3WǴ
+Xiao Ding	3W
 Xiaodong Chen	3c
 Xiao-Dong Cheng	3cy
 Xiao Dong Dong	3cy
 Xiao-Dong Li	3cy
-Xiao Dong Mei	3aǴ
+Xiao Dong Mei	3a
 Xiaodong Wang	3cy
 Xiao-Dong Xu	3cy
 Xiao-Dong Yang	3cy
 Xiaodong Zhang	3c
 Xiaodong Zou	3cl
-Xiao Fang	3Wǵ
+Xiao Fang	3W
 Xiao-Fang Deng	3cy
 Xiao-Fang He	3cy
 Xiao-Fan Wang	3cy
@@ -295,7 +295,7 @@ Xiaogang Ma	3c
 Xiao-Gang Wen	3c
 Xiao-Gang Yao	3cy
 Xiao Gongqin	3ě
-Xiao Gou	3Wěǵ
+Xiao Gou	3Wě
 Xiaoguang	3W
 Xiao Guangyan	3c
 Xiao Guanyin	3Wǵ
@@ -324,7 +324,7 @@ Xiao Hongyan	3E
 Xiao Hongyu	3E
 Xiao-Hong Zhang	3cy
 Xiao Hu	3W
-Xiao Hua	3Wĝǵ
+Xiao Hua	3Wĝ
 Xiao-Hua Dai	3cy
 Xiao-Hua Jin	3cy
 Xiao-Hua Wang	3cy
@@ -438,7 +438,7 @@ Xiao-Nan Sun	3cy
 Yan Xiaonan|Xiaonan Yan	3EM
 Xiao Nan Yu	3n
 Xiao-Ning Zhang	3cy
-Xiao Panpan	3Wmǲ
+Xiao Panpan	3Wm
 Xiao-Peng Jing	3cy
 Xiao-Peng Peng	3cy
 Xiaopeng Wang	3cy
@@ -485,7 +485,7 @@ Xiao Shuxian	32m
 Xiaosi	3W
 Xiao Si Guo	3cly
 Xiao Sihua	3ǻ
-Xiao Song	3Wǵ
+Xiao Song	3W
 Xiao-song Ge	3cy
 Xiao Sun	3a
 xiaOt	3į
@@ -523,12 +523,12 @@ Xiao Xiaoqiu	3s
 Xiao-Xiao Wang	3Ecy
 Xiao-Xia Tian	3cy
 Xiao-Xia Yu	3cy
-Xiao Xin	2Wǵǻ
+Xiao Xin	2Wǻ
 Xiaoxing Xi	3c
 Xiaoxin Yang	3E
 Xiaoxue	3W
 Wang Xiaoxue|Xiaoxue Wang	3EFjǬ
-Xiao Xun|Esther Huang	3ampǴ
+Xiao Xun	3amp
 Xiao-Ya Ma	3cy
 Xiao Yan	3a
 Xiao Yang	2acdmy
@@ -573,7 +573,7 @@ Xiao Yufeng	3EFǬ
 Xiao-Yu Guo	3cy
 Xiao-Yu Ji	3cy
 Xiao-yu Kong	3cy
-Xiao Yuncong	3Wpǵ
+Xiao Yuncong	3Wp
 Xiaoyun Sui	3cy
 Xiao Yuxuan	3W
 Xiao Yuyi	3EFjǬ
@@ -586,8 +586,8 @@ Xiao Zhang	3cy
 Xiao Zhao	3p
 Xiao Zhen	3EFgjǬ
 Xiao Zhenghua	3ET
-Xiao Zhi	3EFǬǮ
-Xiao Zhizhong	3Wǵ
+Xiao Zhi	3EFǬ
+Xiao Zhizhong	3W
 Xiao Zhong	3ct
 Xiao-Zhu Luo	3cy
 Xiao Ziliang	3W
@@ -604,7 +604,7 @@ Xia Shuwen	3p
 Xia Sining	3E
 Xia Siyu	3E
 Xia Suisheng	3Ĕ
-Xia Tian Luo	3aǴ
+Xia Tian Luo	3a
 Xia Tianxiang	3E
 Xia Vigor	3a
 Xia Wan	3Ecy
@@ -619,15 +619,15 @@ Xi Axing	3p
 Xia Xinyi	3EV
 Xia Xiushu	3W
 Xia Xuanze	3E
-Xiaxue	3aǲ
-Xia Yan	3Wdǵ
+Xiaxue	3a
+Xia Yan	3Wd
 Xia Ye	3EN
 Xia Yeliang	3ě
 Xia Yi	3m
 Xia Yong	3p
 Younan Xia|Xia Younan	3c
 Xia Yu	2Wacy
-Xia Yunyi	3Wǵ
+Xia Yunyi	3W
 Xia Yuting	3E
 Xia Yuyu	3Eī
 Xia Zhengnong	3W
@@ -654,7 +654,7 @@ Xico Bizerra	3qw
 Xico Chaves	3qw
 Xico Graziano	3wĳ
 Xico Sá	3w
-Xicotencatl I	3WǵǼ
+Xicotencatl I	3WǼ
 Xicu	3m
 Xicui Du	3cy
 Xicu Masó	3ad
@@ -663,7 +663,7 @@ Xidan Girl	3m
 Xiddigaha Geeska	3m
 Xidir Feqîr	3m
 Xidouer	3ĝ
-Che|Xie	25RmȈ
+Che|Xie	25Rmȅ
 Xie Ai	3ǻ
 Xie An	3ǻ
 Xie Ao	3W
@@ -705,9 +705,9 @@ Xie Hongyu	3EF
 Xie Hua	3WĴ
 Xie Hua'an	3cy
 Xie Huan	3p
-Xie Hui	3CEFǬǮǻ
+Xie Hui	3CEFǬǻ
 Xie Huilian	3Wǵǻ
-Xie Huilin	3EFjǬǭǯ
+Xie Huilin	3EFjǬ
 Xie Hun	3Wǻ
 Xie Jialin	3c
 Xie Jianhua	3E
@@ -715,7 +715,6 @@ Xie Jiarong	3c
 Xie Jiaxuan	3E
 Xie Jie	3ǻ
 Xie Jin	2adp
-Jin Xie|Xie Jin	3Wǵ
 Xie Jing	3E
 Xie Jinglan	3mp
 Xie Jingxian	3mĨ
@@ -807,10 +806,10 @@ Xie, Xuanjun	3c
 xiè xuě chóu	3W
 Xie Xuejin	3c
 Xie Xufeng	3EN
-Xie Yan	3Wdǵǻ
+Xie Yan	3Wdǻ
 Xie Yangchun	3E
 Xie Yanze	3ET
-Xie Yao|Yao Xie	3Wǵ
+Xie Yao	3W
 Xie Ye	3W
 Xie Yemei	3p
 Xie Yi	3Wclǻ
@@ -827,7 +826,7 @@ Xie Yue	3EV
 Xie Yufen	3EG
 Xie Yunshan	3a
 Xie Yunzhen	3cy
-Xie Yuxin	3CEFamǬǯ
+Xie Yuxin	3CEFamǬ
 Xie Yuyuan	3c
 Xie Yuzhang	3c
 Xie Zhan	3Wǻ
@@ -852,7 +851,7 @@ Xi Gang	3p
 Xign	3m
 XiGua	3į
 Xi Guan	3W
-Xi Gui	3Wǵ
+Xi Gui	3W
 Xihong Lin	3clt
 Xi Hongyan	3E
 XII Alfonso	3m
@@ -884,7 +883,7 @@ Ximan Zhang	3ě
 Xi-Mei Fan	3cy
 Xi Meijuan	3a
 Ximel Bladh	3EFj
-Ximen	3Ȉ
+Ximen	3ȅ
 Ximena Abarca	3am
 Ximena Adriasola	3W
 Ximena Aguilera	3Ĕ
@@ -896,7 +895,7 @@ Ximena Ayala	3a
 Ximena Bedregal|Ximena Bedregal Sáez	3Wr
 Ximena Bellido	3E
 Ximena Bohórquez	3Ĕ
-Ximena Capristo	3aǴ
+Ximena Capristo	3a
 Ximena Carias	3EN
 Ximena Carrera	3Wa
 Ximena Carrillo	3Ǵ
@@ -951,9 +950,9 @@ Ximena Vilar	3EN
 Ximena Zorrilla	3Eī
 Ximen Bao	3f
 Ximene Gomes	3EN
-Ximénez	3ȅ
+Ximénez	3Ȃ
 Xi Meng	3cy
-Ximeno	3ȅ
+Ximeno	3Ȃ
 Xi Mingze	2ě
 Ximin Li	3W
 Ximo Cerdà	3WcĴ
@@ -972,7 +971,7 @@ Ximun Haran	3Em
 Ximun Lucu	3E
 Xi Murong	3Wpǵ
 An Xin	3am
-X:IN	2mĐđȈ
+X:IN	2mĐđȅ
 Xina Hudson	3E
 Xi Nanhua|Nan Hua Xi	3ct
 Xi-Nan Wang	3cy
@@ -991,7 +990,7 @@ Xin Feng	3EFǬ
 Xin Fen Gao	3cy
 Xin Fengxia	3Oam
 Xinfeng Xu	3Eī
-XING	2mďđĹȈ
+XING	2mďđĹȅ
 Xing Aihua	3E
 Xing Ailan	3Eī
 Xing Aiying	3E
@@ -1155,7 +1154,7 @@ Xin-She Yang	3ct
 Xin Shi	3W
 Xin Sun	3cy
 Xin Tang Ma	3cy
-Xin Tipi	3Wǵ
+Xin Tipi	3W
 Xin Tong	3EN
 XinU	3Wm
 Xin Wang	2acy
@@ -1164,7 +1163,7 @@ Xin Wen	3p
 Xin Wenfang	3W
 Xinwen Zhu	3ct
 Xin Xia	3cy
-Xin Xianying	3Wǵǻ
+Xin Xianying	3Wǻ
 Xin Xin	3EN
 Xin-Xing Luo	3cy
 Xinxin Ji	3cy
@@ -1300,7 +1299,7 @@ Xi Qianhuang	3W
 Xi Qing	3m
 Xi Qu Wang	3cy
 Xiraldo de Beauvais	3W
-Xiran Jay Zhao	3Wǲ
+Xiran Jay Zhao	3W
 Xi-Ren Cao	3ct
 Xiri Andonegi	3ps
 Xi Ricuo	3Eī
@@ -1308,7 +1307,7 @@ Xiro Papas	3a
 Xisam Kamalof	3W
 Xisca Tous	3E
 Xisco	2CEFǠǦǮǯ
-Xisco Campos	3EFǦǭ
+Xisco Campos	3EFǦ
 Xisco Feijoó	3m
 Xisco Nadal	3EFǠǦ
 Francisco Pires|Xisco Pires	2EFgrǞǧ
@@ -1330,7 +1329,7 @@ Xitlali Santana	3E
 Xitlalitl Rodríguez Mendoza	3W
 Xitong Shizhu Houdi	3ǻ
 Xitsuh	3m
-Xiū	3Ȉ
+Xiū	3ȅ
 Xiu Cheng Cheng	3EV
 Xiu-Dan Wang	3cy
 Xiu Deshun	3EX
@@ -1355,7 +1354,7 @@ Xiulong Chen	3cy
 Xiu Mei Liu	3cy
 Xiu-Mei Lu	3cy
 Xiu-Mei Zhang	3cy
-Xiumin	2aǴ
+Xiumin	2a
 Xiuming Liu	3p
 Xiu-Min Li	3cy
 Xiu Qing	3a
@@ -1374,14 +1373,13 @@ Xiu-Zhen Wang	3cy
 Xiu Zongdi	3a
 XIV Dalai Lama	1ĵ
 XIV Dark Centuries	3m
-Xivixell	3ȅ
+Xivixell	3Ȃ
 Xi Wang	2achmyĨ
 Xiwen Cai	3cy
 Xiwu Gao	3cy
 Xi Wuyi	3ě
 XiX	3mĐ
 XIXA	3m
-Xixauxas	3ǲ
 Xixian Qu	3m
 Xi Xiaobo	3am
 Xi Xiaoheng	3Eī

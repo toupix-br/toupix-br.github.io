@@ -1,4 +1,4 @@
-Alič	3ȇ
+Alič	3Ȅ
 Alica	3ǻ
 Alica Frühwaldová	3W
 Ali Cağaloğlu	3a
@@ -11,7 +11,7 @@ Alí Calderón	3W
 Ali Caldwell	3m
 Alica Lengyelová	3E
 Ali Camara	3EF
-Ali Çamdalı	3CEFǣǯ
+Ali Çamdalı	3CEFǣ
 Ali Çamkerten	3m
 Alica Moravcikova	3EK
 Ali Campbell	1Emuā
@@ -48,7 +48,7 @@ Alica Valiulova	3a
 Alica Vojčíková-Gabzdilová	3p
 Alica Wertheimer-Baletić	3ě
 Ali Çayır	3EV
-Alice	2WamĒĨǿ
+Alice	2WamĒĨ
 ELRIS|Alice	2mĐđ
 Alice A. Andrews	3m
 Alice Abadam	3W
@@ -102,12 +102,11 @@ Alice Artzt	3mu
 Alice Arutkin	3E
 Alice Askew	3W
 Alice Assef	3İ
-Alice Atherton	3amǳ
+Alice Atherton	3am
 Alice Attie	3Wǵ
 Alice Au	3a
 Alice Ball|Alice Augusta Ball	2cǽ
 Alice Augusta Parmelee Morris	3W
-Alice Auma|Alice Auma Lakwena	3ǹ
 Alice Austen	3W
 Alice Lethbridge Avery|Alice Avery	3p
 Alice Aycock	3ps
@@ -231,7 +230,6 @@ Alice Brown Chittenden	3p
 Alice Brueggemann	3bp
 Alice B. Russell	1aǷ
 Alice B. Spayd	3W
-Alice Bühner	3Ǵ
 Alice Bunker Stockham	3WĔ
 Alice Burchard-Bélaváry	3p
 Alice Burdeu	3Ǵ
@@ -298,7 +296,7 @@ Alice C. Hughes|Alice Hughes	1cy
 Alice Cialfi	3E
 Alice Cibois	3cy
 Alice Claire Sylvie Bastide	3p
-Alice Clare MacDonell	3Wǵ
+Alice Clare MacDonell	3W
 Alice Clark|Alice Whitcomb Clark	1mě
 Alice Clarke	1E
 Alice Clary Earle Hyde	3Wp
@@ -349,7 +347,7 @@ Alice Dahl	3a
 Alice Dalgliesh	3WĴ
 Alice Dalsheimer	3Wǵ
 Alice Dalton Brown	3p
-Alice Da Luz	3aǴ
+Alice Da Luz	3a
 Alice D'Amato	2E
 Alice Damrosch	3E
 Alice Danciger	3p
@@ -370,7 +368,7 @@ Alice de Boer	3Ĕ
 Alice de Buhr	3mħ
 Alice Decaen	3W
 Alice DeCambra	3EĮ
-Alice de Carli	3dİǴ
+Alice de Carli	3dİ
 Alice Decaux	3Eī
 Alice de Chambrier	3Wǵ
 Alice Decker	3Ws
@@ -411,7 +409,7 @@ Alice Dinneen	3p
 Alice Diop	3d
 Alice Dixon	3E
 Alice D. Le Plongeon|Alice Dixon Le Plongeon	3Wcǵ
-Alice Dixson	3aǴ
+Alice Dixson	3a
 Alice Dolphin	3m
 Alice Dominici	3EN
 Alice Dona	3m
@@ -545,7 +543,6 @@ Alice Franco	1EN
 Alice Franz	1a
 Alice Fraser	3aǳ
 Alice Freeman	3ES
-Alice Fremming	3Ǵ
 Alice French	3W
 Alice Frey	3p
 Alice Friman	3W
@@ -610,7 +607,7 @@ Alice Greene	3ET
 Alice Grein	3W
 Alice Greinwald-Clarus	3p
 Alice Greppi	3EFjǤ
-Alice Griffiths	3EFjǮǯ
+Alice Griffiths	3EFj
 Alice Gruia	3ad
 Alice Grünfelder	3W
 Alice Gu	3d
@@ -680,7 +677,7 @@ Alice Hirson	3aǷ
 Alice Ho	3am
 Alice Hobbins Porter	3W
 Alice Hoffman	2WĴ
-Alice Hoffmann	3Wamǳ
+Alice Hoffmann	3Wam
 Alice Hogarth Nicholson	3p
 Alice Hohlmayer	3EĮ
 Alice Hollister	3aǷ
@@ -740,7 +737,7 @@ Alice Juban	3mĐ
 Alice Judit Balázs	3ě
 Alice Judson	3p
 Alice Julien-Laferrière	3m
-Alice Jun	1amǴ
+Alice Jun	1am
 Alice June Norma Opie|June Opie	3W
 Alice Jung	1EĬ
 Alice Kagami	3a
@@ -760,7 +757,7 @@ Alice Keitley	3EFj
 Alice Kell	3EFgj
 Alice Kellen	3W
 Alice Keller	3cě
-Alice Kelley	3aǴ
+Alice Kelley	3a
 Alice Kelly	1ǲ
 Alice Kemp-Welch	3W
 Alice Kennion	3Eĭ
@@ -866,7 +863,7 @@ Alice Lounsberry	3QWcly
 Alice Loveridge	3E
 Alice Lovett Carson	3W
 Alice Low	3WaĴ
-Alice Lowe	3Wadǳ
+Alice Lowe	3Wad
 Alice Loxton	3Wě
 Alice Lucas	1W
 Alice Ludes	3m
@@ -1062,7 +1059,7 @@ Alice Odiot	3d
 Alice of Dunk's Ferry	3ě
 Alice O'Fredericks	3ad
 Alice Ogando	3W
-Alice Ogebe	3EFjǪǮ
+Alice Ogebe	3EFjǪ
 Alice Olin Dows	3Wǵ
 Alice O'Loughlin	3E
 Alice O. Massingue	3cly
@@ -1088,7 +1085,7 @@ Alice Panikian	3Ǵ
 Alice Pantermüller	3WĴ
 Alice Papierski	3a
 Alice Papo	3EĬ
-Alice Parisi	3EFjǤǯ
+Alice Parisi	3EFjǤ
 Alice Parizeau	3W
 Alice Parker	1hm
 Alice Parkinson	3a
@@ -1116,7 +1113,7 @@ Alice Pennefather	3ET
 Alice Peralta	3m
 Alice Pereira	1AEM
 Alice Perrin	3W
-Alice Perry	1Wǵ
+Alice Perry	1W
 Alice Perry Johnson	1W
 Alice Pestana	3W
 Alice Petróczy	3a
@@ -1153,7 +1150,7 @@ Alice Powell	3EP
 Alice Preble DeHaas	3p
 Alice Priestley	3WĴ
 Alice Prill	3a
-Alice Prin	2amǴ
+Alice Prin	2am
 Alice Prodoehl	3cly
 Alice Prokešová	3ES
 Alice Prosser	3a
@@ -1301,7 +1298,7 @@ Alice Soares	3bp
 Alice Sofa	3m
 Alice Sola Kim	3W
 Alice Solscher	3Om
-Alice Sombath	3EFjǢǭ
+Alice Sombath	3EFjǢ
 Alice Sommer	3p
 Alice Söndergaard	3EFj
 Alice Sorenius	3p
@@ -1318,7 +1315,7 @@ Staffan Beckman|Alice Staffan Beckman	3W
 Alice Standish Allen	3cl
 Alice Stanton	3E
 Alice Starmore	3W
-Alice St Clair	3Waǵ
+Alice St Clair	3Wa
 Alice Stebbins Wells	3ě
 Alice Steinbach	3W
 Alice Sterling Honig	3ě
@@ -1329,7 +1326,7 @@ Alice Stewart Hill	1p
 Alice Stewart Ker	3Ĕ
 Alice Stewart Trillin	3W
 Alice Stoffel	3EN
-Alice Stone Blackwell	2Wǵ
+Alice Stone Blackwell	2W
 Alice Stopford Green	3Wě
 Alice Streatch	3m
 Alice Stuart	1m
@@ -1363,7 +1360,7 @@ Alice T Days	3d
 Alicetea	3ā
 Alice Teague-Neeld	3E
 Alice Teghil	3a
-Alice Tegnér	3WmĨǵ
+Alice Tegnér	3WmĨ
 Alice Teichova	3ě
 Alice Télot	3W
 Alice Temperley	3e
@@ -1406,7 +1403,7 @@ Alice Turco	3EV
 Alice Turner Curtis	1WĴ
 Alice Twemlow	3W
 Alice Tym	3ET
-Alice Tzeng	3aǴ
+Alice Tzeng	3a
 Alice Woods Ullman|Alice Ullman	3Wp
 Alice Umulinga	3EV
 Alice Underwood Fitch	3p
@@ -1457,7 +1454,7 @@ Alice Walton	3W
 Alice Wang	1d
 Alice Wan Hiu Ching	3m
 Alice Wanke	3p
-Alice Ward	1aǳ
+Alice Ward	1a
 Alice Washburn	3a
 Alice Waters	3W
 Alice Wegemund	3E
@@ -1489,7 +1486,7 @@ Alice Winn	3W
 Alice Winocour	2ad
 Alice Withrow	3cly
 Alice Wonder	3m
-Alice Wong	1ěǴ
+Alice Wong	1ě
 Alice Woodby McKane	3Ĕ
 Alice Woodroffe	3E
 Alice Woods	3EFjǥ
@@ -1533,7 +1530,7 @@ Ali Chouhad	3m
 Ali Choupani	3EFǬ
 Alí Chumacero	3Wǵ
 Ali Chusseinov	3EU
-Alicia	3įǴ
+Alicia	3į
 Alicia Aberley	3EN
 Alicia Adélaide Needham	3hmĨ
 Alicia Agneson	3amĀ
@@ -1571,7 +1568,7 @@ Alicia Aylies	3Ǵ
 Alicia Aymont	3a
 Alicia Azurdia	3m
 Alicia Baier	3Ĕ
-Alicia Banit	3aǴ
+Alicia Banit	3a
 Alicia Barberis	3W
 Alicia Bárcena Ibarra	3clyǽ
 Alicia Barker	3EFajǬ
@@ -1608,7 +1605,7 @@ Alicia Bozon	3EN
 Alicia Brandet	3am
 Alicia Brandt	3a
 Alicia Brännback	3E
-Alicia Bridges	3mǾ
+Alicia Bridges	3m
 Alicia Brown	3Eī
 Alicia Bruzzo	3a
 Alicia Burgert	3E
@@ -1687,7 +1684,7 @@ Alicia Endemann	3a
 Alicia Entel	3W
 Alicia Erian	3W
 Alicia Escardó	3W
-Alicia Escola	3mǴ
+Alicia Escola	3m
 Alicia Estévez	3cy
 Alicia E. Timm	3cy
 Alicia Eugenia Marticorena Garri	3cly
@@ -1696,11 +1693,11 @@ Alicia Eva	3E
 Alicia Fabbri	3E
 Alicia Fahr	3a
 Alícia Falcó	3a
-Alicia Faubel	3aǴ
+Alicia Faubel	3a
 Alicia Fenieux	3W
 Alicia Ferguson	3EFjǬ
 Alicia Fernández	2EGWě
-Alicia Fernández Rodríguez	3Wǵ
+Alicia Fernández Rodríguez	3W
 Alicia Flórez	3EK
 Alicia Fox|Vix Crow	2Eǰ
 Alicia Franck	3E
@@ -1751,7 +1748,7 @@ Alícia Hernández Martínez	3Eī
 Alicia Herrera	3E
 Alicia Herrero Liñana	3ET
 Alicia Hoffmann	3WclyĔ
-Alicia Holloway	3nǴ
+Alicia Holloway	3n
 Alicia Hollowell	3E
 Alicia Holzken	3EU
 Alicia Hoskin	3E
@@ -1820,7 +1817,7 @@ Alicia Martínez	3m
 Alicia Masriera González	3Ecl
 Alicia Mateus	3EN
 Alicia Maude	3E
-Alicia Mayer	3ǳǴ
+Alicia Mayer	3Ǵ
 Alicia McCarthy	3p
 Alicia McConnell	3E
 Alicia McCormack	3E
@@ -1851,7 +1848,7 @@ Alicia Morote	3m
 Alicia Morton	3a
 Alicia M. Soderberg	3cl
 Alicia Müller de Trelles	3W
-Alicia Muniz	3aǴ
+Alicia Muniz	3a
 Alicia Munnell	3ě
 Alicia Muñoz	3W
 Alicia Munte	3E
@@ -1977,7 +1974,7 @@ Alicia Warlick	3Eī
 Alicia Warrington	3mħ
 Alicia Wiencek Fiene	3p
 Alicia Wilson	3EFNj
-Alicia Witt	2dmĨǴǷ
+Alicia Witt	2dmĨǷ
 Alicia Yánez Cossío	3Wǵ
 Alicia Zaban	3EFj
 Alicia Zanca	3a
@@ -1992,7 +1989,7 @@ Alicija Zimnickaitė	3p
 Alicilio Pinto Silva Junior	2ǭ
 Ali Çimen	3W
 Alicio Garcitoral	3W
-Alicio Solalinde	3CEFǫǭ
+Alicio Solalinde	3CEFǫ
 Alicios Theluji	3mě
 Ali Çirpici	3cy
 Alicja Alwin-Kownacka	3cy
@@ -2002,7 +1999,7 @@ Alicja Barska	3a
 Alicja Bednarek	3EK
 Alicja Bełcikowska	3W
 Alicja Bienicewicz	3a
-Alicja Bobrowska	3aǴ
+Alicja Bobrowska	3a
 Alicja Boncol	3m
 Alicja Boniuszko	3an
 Alicja Borowska	3cly
@@ -2038,7 +2035,7 @@ Alicja Grzanka	3cl
 Alicja Habisiak-matczak	3p
 Alicja Helman	3W
 Alicja Hohermann	3p
-Alicja Iwańska	3Wfěǵ
+Alicja Iwańska	3Wfě
 Alicja Jachiewicz	3a
 Alicja Janczak	3EK
 Alicja Janosz	3m
@@ -2070,7 +2067,7 @@ Alicja Majewska	3mĀ
 Alicja Malawy	3EK
 Alicja Malinowska	3EV
 Alicja Maria Kosakowska	3cly
-Alicja Maria Kuberska	3Wǵ
+Alicja Maria Kuberska	3W
 Alicja Materek	3EFj
 Alicja Matusiakówna	3a
 Alicja Miguła	3EK
@@ -2171,10 +2168,10 @@ Ali Çobanoğlu	3EF
 Ali Cobby Eckermann	3W
 Ali Cobrin	3aǷ
 Ali Collins	1ET
-Aliçoni Ajni	3EFǬǯ
-Ali Cook	1aǳ
+Aliçoni Ajni	3EFǬ
+Ali Cook	1a
 Ali Coote	3EF
-Ali Crawford	3EFǯ
+Ali Crawford	3EF
 Ali Çukur	3EU
 Ali Curtis	1EFǬ
 Alicya Eyo	3ad

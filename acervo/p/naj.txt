@@ -44,13 +44,13 @@ Najan Ward	3a
 Naja Rosa	3m
 Najarra Townsend	3aǷ
 Naja Salto	3p
-Najat	3Ȍ
+Najat	3ȉ
 Najat Aâtabou	3m
 Najat Abdul Samad	3W
 Najat Al Dhaheri	3Wǵ
 Najat Ali	3a
 Najat Al Saghira|Nagat Elsaghira	3am
-Najat Badri	3EFjǪǯ
+Najat Badri	3EFjǪ
 Najat El Garaa	3Eī
 Najat El Hachmi	3W
 Najat El-Khairy	3p
@@ -69,8 +69,8 @@ Naja Vørs	3cy
 Najbolji hrvatski tamburaši	3m
 Najdanpürewijn Bajarchüü	3E
 Najdat Anzour	3d
-Najdovski	3ȇ
-Najdowski	3ȇ
+Najdovski	3Ȅ
+Najdowski	3Ȅ
 Najed Al-Otaibi	3EFjǬ
 Najee	3m
 Najeeba Hayat	3e
@@ -84,7 +84,7 @@ Najeebullah	3EĬ
 Najeebullah Anjum	3a
 Najeeb Ullah Khanb	3EF
 Najeeb Ullah Najmi	3EF
-Najeeb Yakubu	3EFǪǭ
+Najeeb Yakubu	3EFǪ
 Najee Glass	3EĪī
 Najee Goode	3EĪ
 Najee Harris	3EĪ
@@ -95,8 +95,8 @@ Najee Murray	3EĪ
 Najee Mustafaa	3EĪ
 NaJee Thompson	3EĪ
 Najee Toran	3EĪ
-Najeh	3Ȍ
-Najeh Braham	3CEFǪǮ
+Najeh	3ȉ
+Najeh Braham	3CEFǪ
 Najeh Davenport	3EĪ
 Najeh Humoud	3CEFǬ
 Najeh Rahim	3EF
@@ -135,7 +135,7 @@ Nagib Assrauy|Najib al-Israwi	3Ĳ
 Najiballah Zarimi	3EF
 Najiba Malikova	3a
 Najib Amhali	3ad
-Najib Ammari	3EFǢǪǯ
+Najib Ammari	3EFǢǪ
 Najib Asaddok	3W
 Najiba Sarah Bibani	3Wǵ
 Najiba Sbihi	3clt
@@ -156,7 +156,7 @@ Najib Mayel Heravi	3W
 Najib Melhi	3EFǪ
 Najib Mikati	2Ǻ
 Najib Mitri	3W
-Najib Naderi	3EFǭ
+Najib Naderi	3EF
 Najib Nassar	3W
 Najib Ouazzani	3Ĕ
 Najib Razak	1Ǻ
@@ -187,17 +187,17 @@ Najim Arshad	3m
 Naji Marshall	3EK
 Najimatdin Ansatboyev	3a
 Najim Haddouchi	3EFǩ
-Najim Haidary	3EFǩǭ
+Najim Haidary	3EFǩ
 Naji Mubarak	3Eī
 Najimul Hossain Roni	3Eī
 Naji Munawar	3W
-Najip Ali	3amǳ
+Najip Ali	3am
 Najip Valitov	3c
 Najir Husen	3a
 Naji Sabri	3W
 Naji Sayed	3E
 Naji Shamil	3a
-Naji Shushan	3EFǪǭ
+Naji Shushan	3EFǪ
 Naji Subhah	3W
 Naji Talib	3ĝ
 Najite Dede	3a
@@ -270,7 +270,6 @@ Najoua Riahi Ksontini	3W
 Najoua Zouhair	3a
 Najponk	3mĀĨ
 Naj Razi	3EF
-Naju Aoyama	3Ǵ
 Najua P. Ramlee	3a
 Na Ju-hwan	3EĮ
 Najuma Fletcher	3Eī
@@ -278,7 +277,7 @@ Na Jung-Deuk	3E
 Na Jung-sun	3EK
 Na Jung-woong	3ET
 Najvada George	3EK
-Najwa	3Ȍ
+Najwa	3ȉ
 Najwa Allen	3E
 Najwa Alwan	3a
 Najwa Awane	3ET

@@ -13,18 +13,18 @@ Hagai Tiomkin	3W
 Hagai Zamir	3E
 Hagal|Augis	3ǻ
 Hagalaz' Runedance	3m
-Hagalín	3ȏ
-Hagalund	3ȉ
-Hagaman	3Ȅ
-Hagami	3ȃ
+Hagalín	3Ȍ
+Hagalund	3Ȇ
+Hagaman	3ȁ
+Hagami	3Ȁ
 Haganá|Haganah	2Ğ
 Hagan Bayley	3cy
 Hagan Beggs	3a
 Hagane	3m
 Hagane Fujiwara	3m
 Hagan Evans	3E
-Hagar	3ȄȊ
-Hagara	3ȇ
+Hagar	3ȁȇ
+Hagara	3Ȅ
 Hagar Ahmed	3a
 Hagar Alembik Hazofe	3e
 Hagar Amer	3EK
@@ -60,22 +60,22 @@ Hagbarth Dahlmann	3E
 Hagbarth Martin Schytte-Berg|Hagbarth Schytte-Berg	3r
 Hagbart Solløs	3s
 Hagbart Steffens	3E
-Hagbarður	3ȏ
-Hagbert	3ȏ
+Hagbarður	3Ȍ
+Hagbert	3Ȍ
 Hagbert Meuller	3m
-Hage	3ȂȄȉ
-Hagedorn	3Ȃ
+Hage	3ǿȁȆ
+Hagedorn	3ǿ
 Hage Geingob	2Ǻ
-Hagel	3Ȃ
-Hagelberg	3Ȃ
-Hagelin	3ȉ
-Hagelstein	3Ȃ
-Hageman	3ȉ
-Hagemann	3Ȃ
-Hagemeister	3Ȃ
-Hagemeyer	3Ȃ
-Hagen	3Ȃȉȏ
-Hagenbach	3Ȃ
+Hagel	3ǿ
+Hagelberg	3ǿ
+Hagelin	3Ȇ
+Hagelstein	3ǿ
+Hageman	3Ȇ
+Hagemann	3ǿ
+Hagemeister	3ǿ
+Hagemeyer	3ǿ
+Hagen	3ǿȆȌ
+Hagenbach	3ǿ
 Hagen Bähr	3a
 Hagen Bernutz	3EĬ
 Hagen Biesantz	3c
@@ -122,7 +122,7 @@ Hagen Reeck	3CEFǣ
 Hagen Rether	3mĨ
 Hågen Rørmark	3m
 Hagen Rothe	3ES
-Hagens	3ȉ
+Hagens	3Ȇ
 Hagen Schmidt	3CEFǣ
 Hagen Schulte	3E
 Hagen Schulze	3ě
@@ -134,14 +134,14 @@ Hagen Stüdemann	3muĀ
 Hagen Troy	3m
 Hagen Wellschmidt	3EFǣ
 Hagen Wiel	3d
-Hager	3Ȃ
+Hager	3ǿ
 Hager Ali	3W
 Hager Al Sharnouby	3a
-Hagerty	3Ȅ
+Hagerty	3ȁ
 Hagesias von Syrakus|Hagesias of Syracuse	3Eǻ
 Ha Geun-chan	3W
 Hagfish	3m
-Hägg	3ȉ
+Hägg	3Ȇ
 Haggag Oddoul	3W
 Haggai Arad	3d
 Haggai Ben-Shammai	3ě
@@ -150,25 +150,25 @@ Haggai Chisom Ndubuisi	3EĪ
 Haggai Cohen-Milo	3m
 Haggai Erlich	3ě
 Haggai Fershtman	3m
-Haggart	3Ȅ
+Haggart	3ȁ
 Haggay Linik	3W
 Hagge Geigert	3a
 Haggis	3mċ
-Hägglund	3ȉ
+Hägglund	3Ȇ
 Haghtanak Shahumyan	3p
-Hagi	3ȃ
+Hagi	3Ȁ
 Hagi Bareket	3WĴ
 Hagibis	36m
 Hagie Ezu	3W
 Hagiga Mosby	3E
-Hagigat	3Ȍ
+Hagigat	3ȉ
 Həqiqət Rzayeva|Hagigat Rzayeva	3Oam
 Hagi Gligor	3EFǬ
-Hagihara	3ȃ
+Hagihara	3Ȁ
 Hagi Kenaan	3f
 Ha Gil-jong	3d
-Hagimoto	3ȃ
-Hagino	3ȃ
+Hagimoto	3Ȁ
+Hagino	3Ȁ
 Haginoya Torikane	3W
 Hagiotheodorites	3W
 Hagi Šein	3Ed
@@ -191,17 +191,17 @@ Hagit Shamli	3a
 Hagit Shatkay	3cl
 Hagit Yaso	3m
 Hagit Zubary	3ET
-Hagiwara Hiromichi	3Wfǵ
+Hagiwara Hiromichi	3Wf
 Hagiwara Sōko	3W
 Hagiwara Teisuke	3ct
 Hagle	3m
-Haglund	3ȉ
-Hagman	3ȉ
-Hagmann	3Ȃ
-Hagn	3Ȃ
+Haglund	3Ȇ
+Hagman	3Ȇ
+Hagmann	3ǿ
+Hagn	3ǿ
 Hagnão|Hagnon	3ǻ
-Hagnell	3ȉ
-Hagner	3Ȃ
+Hagnell	3Ȇ
+Hagner	3ǿ
 Hagnodorus	3ǻ
 Hagnodorus of Cyzicus	3E
 Hagnon of Peparethus	3Eī
@@ -233,9 +233,9 @@ Hagos Eyob	3Eī
 Hagos Gebrhiwet	2Eī
 Welay Berehe|Hagos Welay Berhe	3EĬ
 Hagoth	3Q
-Hagras	3Ȍ
+Hagras	3ȉ
 Hagumi Nishizawa	3m
-Hagumi Wada	3EFǬǮ
+Hagumi Wada	3EFǬ
 Hagumu Nakagawa	3EFǬ
 Hagura Katei	3ps
 Hagurohana Toji	3E

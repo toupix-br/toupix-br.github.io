@@ -1,7 +1,6 @@
 Abuaagla Abdalla	3EFǪ
 Abu Abdallah ibn Askar	3ě
 Abu 'Abd Allah Muhammad al-Shatibi	3Wm
-Ibn Tumart|Abu Abd Allah Muhammad ibn Tumart ibn Abd Allah al-Mahdi	2Wfǵ
 Abu 'Abd al-Rahman al-Sulami	3m
 Abu Abd al-Rahman al-Utbi	3W
 Abu Abdullah al-Sonbosi	3Wǵ
@@ -12,15 +11,15 @@ Abu 'Afak	3Wǵ
 Abu Ahmad al-Askari	3Wǵ
 Abū Aḥmad al-Ḥākim	3W
 Abu-Àhmad ibn Abi-Bakr	3W
-Abu Ahmad Monajjem|Yahya ibn al-Munajjim	3Wcǵ
+Abu Ahmad Monajjem	3Wc
 Abu Ahmed Faysal	3CEF
 Abuaihuda Ozon	3E
 Abu Alabás Anabati|Abu al-Abbas al-Nabati	3cy
 Abu al-Abbas Ahmad ibn Ammar al-Mahdawi	3m
-Abu al-Abbas Ahmed al-Darjini	3Wěǵ
+Abu al-Abbas Ahmed al-Darjini	3Wě
 Abu al-Abbas al-Azafi	3W
 Abu al-Abbas al-Jarawi	3Wǵ
-Abu al-Abbas al-Lawkari	3Wfǵ
+Abu al-Abbas al-Lawkari	3Wf
 Abu al-Abbas al-Sharishi	3W
 Abu al-Abbas as-Sabti	3Wf
 Abu al-Abbas ibn Ata	3Wǵ
@@ -30,7 +29,7 @@ Abu Al-Aîla	3EF
 Abu al-'Ala al-Majashi'i	3W
 Abu al-Arab	3Wěǵ
 Abu-Al-Asar Hafeez Jullundhri	3Wmǵ
-Abu al-Aswad al-Du'ali	2Wǵ
+Abu al-Aswad al-Du'ali	2W
 Abu Alataia|Abu-l-'Atahiya	2Wǵ
 Abu al-'Ayna	3Wǵ
 Abu al-Baqa al-Ahmadi	3W
@@ -51,7 +50,7 @@ Abu al-Faraj al-Yabrudi	3Ĕ
 Ibne Aljauzi|Abu al-Faraj ibn al-Jawzi	2Wfě
 Abu-al-Faraj Runi	3Wǵ
 Abu Al-Fath Al-Busti	3Wǵ
-Abu al-Fath al-Mutarrizi	3Wǵ
+Abu al-Fath al-Mutarrizi	3W
 Abu al-Fath Manuchihr Khan	3ĝ
 Abu al-Fida|Abulfeda	2Wcě
 Abu al-Futuh Nasr al-Lakhmi|Ibn Qalāqis	3Wǵ
@@ -70,7 +69,7 @@ Abu al-Hasan al-Shushtari	3Wǵ
 Abu al-Hasan al-Tabari	3cĔ
 Abu al-Hassan al-Amiri	3cft
 Abu al-Hassan al-Anbari	3W
-Abu al-Hassan al-Bakri	3Wǵ
+Abu al-Hassan al-Bakri	3W
 Abu al-Hassan al-Basrawi	3W
 Abu al-Hassan al-Batti	3W
 Abu al-Hassan al-Duraini	3W
@@ -81,7 +80,7 @@ Abu al-Hassan al-Salami	3W
 Abu al-Hassan Qajar	3Wǵ
 Abu al-Hayja Shahfiruz	3W
 Abu al-Hindi	3Wǵ
-Abu al-Husain al-Nuri	3Wǵ
+Abu al-Husain al-Nuri	3W
 Abu al-Husayn al-Basri|Abu'l Husayn al-Basri	3WĔ
 Abu al-Husayn al-Sadr	3W
 Abu al-Hussein al-Kharqi	3W
@@ -90,7 +89,7 @@ Abu Ali al-Haeri	3W
 Abu Ali al-Hasan al-Murrakushi	3Wct
 Abu Ali al-Hassan al-Yusi	3Wǵ
 Abu 'Ali al-Khaiyat|Yaḥyá ibn Ghālib Khayyāṭ	3c
-Abu Ali al-Marzuqi	3Wcǵ
+Abu Ali al-Marzuqi	3Wc
 Bal'ami|Abu Ali Bal'ami	3Wě
 Abu al-Ila Muhammad	3m
 Abu al-Jawa'iz al-Matamiri	3Wǵ
@@ -100,14 +99,14 @@ Abu al-Juwayriyah al-Abdi	3W
 Abu al-Khair al-Jundi	3W
 Abu al-Khair Najib	3W
 Abu al-Khayr al-Tabba'	3W
-Abu al-Lahm al-Ghifari	3Wǵ
+Abu al-Lahm al-Ghifari	3W
 Abu al-Layth al-Samarqandi	3Wc
 Abu al-Ma'ali al-Hadhiri	3Wǵ
 Abu al-Ma'ali al-Talawi	3W
 Abu al-Majd al-Isfahani	3W
 Abu al-Majd ibn Abi al-Hakam	3mĔ
 Abu al-Makarim	3Wě
-Abū al-Manhal	3Wcǵ
+Abū al-Manhal	3Wc
 Abu al-Mu'in al-Nasafi	3ě
 Abū al-Mukhashá	3W
 Abu al-Qasim al-Amidi	3Wmǵ
@@ -132,7 +131,7 @@ Abu al-Shamaqmaq	3Wǵ
 Abu al-Shis Muhammad	3Wǵ
 Abu al-Tahir Al-Baidhawi	3W
 Abū al-Ṭayyib ibn Ghalbūn	3m
-Abu al-Tufayl	3EWǵ
+Abu al-Tufayl	3EW
 Abū al-Wafā al-Ghunaymī Taftāzānī	3Wf
 Abū al-Wafā al-Marāghī	3W
 Abu al-Wafa' Buzjani	2ct
@@ -148,19 +147,19 @@ Abu Aune Abdal Malique ibne Iázide|Abu Awn Abd al-Malik ibn Yazid	3ĝ
 Abu Azaitar	3EM
 Abu Azzah Amr bin Abd Allah al-Jumahi	3Wǵ
 Abubacarr Kuyateh	3E
-Abubacarr Sedi Kinteh	3EFǪǭ
+Abubacarr Sedi Kinteh	3EFǪ
 Abubakar Abbas	3Eī
 Abu Bakar Abdullah	3W
 Abubakar Abdullahi	3EFǪ
 Abubakar Adam Ibrahim	3W
 Abubakar Adamu Mohamed	3EF
-Abubakar Aliyu Ibrahim	3EFǪǯ
-Abubakar Al-Mass	3EFǮ
+Abubakar Aliyu Ibrahim	3EFǪ
+Abubakar Al-Mass	3EF
 Abu Bakar Bah	3EFǪ
 Abubakar Balarabe	3EFǪ
 Abubakar Bashir Maishadda	3a
 Abubakar Bello	3cy
-Abubakar Bello-Osagie	3EFǈǊǘǪǯ
+Abubakar Bello-Osagie	3EFǈǊǘǪ
 Abu Bakar Chik	3W
 Abu Bakar Ellah	3a
 Abu Bakar Fadzim	3CEFǬ
@@ -215,16 +214,16 @@ Abubakir Ashurov	3EF
 Abubakir Bukanov	3E
 Abubakir Dzhuraev	3ct
 Abubakir Muydinov	3EFǬ
-Abubakirov	3ȇ
+Abubakirov	3Ȅ
 Abubakir Qairan	3W
 Abubakir Tehrani	3ě
 Abubakir Usmanov	3c
 Abu Bakkar	3E
-Abacar|Abu Bakr	1Wǵ
+Abacar|Abu Bakr	1W
 Abu Bakr	3cy
 Abu Bakr Abd El-Rahman chiheb El Din	3Wm
-Abubakr Al Abaidy	3EFǪǯ
-Abubakr Aladni	3Wǵ
+Abubakr Al Abaidy	3EFǪ
+Abubakr Aladni	3W
 Abu Bakr al-Asamm	3c
 Abu Bakr al-Hassar	3Wct
 Abubakr Ali	3a
@@ -234,12 +233,11 @@ Abu Bakr al-Maliki	3ě
 Abu Bakr al-Qirbi	3Ĕ
 Abu Bakr Al-Rabeeah	3W
 Abu Bakr al-Sajistani	3W
-Abu Bakr al-Shibli	3Wǵ
+Abu Bakr al-Shibli	3W
 Abu Bakr ash-Shatry	3m
 Abubakr Barry	3EFǪ
 Abubakr Ben Ishmael Salahuddin	3W
 Abu Bakr bin Abi Eissa	3ct
-As-Suli|Abu Bakr bin Yahya al-Suli	2EWXěǵ
 Abu Bakr Effendi	3W
 Abubakr Esfarayeni	3Ĕ
 Abu Bakr Ezzat	3a
@@ -272,7 +270,7 @@ Abuda|Adaílson Pereira Coelho	2ĠǈǮ
 Abu Daduev	3W
 Abu-Dàhbal al-Jumahí	3Wǵ
 Abu Danjuma	3Eī
-Abu Danladi	3EFǪǮ
+Abu Danladi	3EFǪ
 Abu Daramy-Swaray	3EĪ
 Abū Dāwūd	3c
 A bude hůř	3ċ
@@ -296,11 +294,11 @@ Abu Fazel Dousti	3cy
 Abu Firas al-Hamdani	2EWǵ
 Abu Firas al-Maynaqi	3W
 Abū firās alsuulamy	3Wǵ
-Abu Francis	1EFǪǯ
+Abu Francis	1EFǪ
 Abu Fuard	3E
 Abugaly Uzdenov	3Wm
 Abu Ghalib Al-Zorari	3ě
-Abu Haçane Amade ibne Maomé ibne Abdalá ibne Mudabir|Abu-l-Hàssan Àhmad ibn al-Mudàbbir	3Wǵ
+Abu Haçane Amade ibne Maomé ibne Abdalá ibne Mudabir|Abu-l-Hàssan Àhmad ibn al-Mudàbbir	3W
 Abu-Hafs Àhmad ibn Burd al-Àkbar	3W
 Abū Ḥafṣ al- Nasafī|Abu Hafs Omar al-Nasafi	3ě
 Abū Ḥafṣ al-shataranjī	3Wǵ
@@ -310,7 +308,7 @@ Abu Hafs Umar al-Suhrawardi	2f
 Abu Hajer al-Hadhrami	3Wm
 Abu Hamid al-Gharnati	2Wě
 Abu Hamza al-Qurashi	3m
-Abū Ḥanīfa Dīnawarī	2Wctyěǵ
+Abū Ḥanīfa Dīnawarī	2Wctyě
 Abu Hanifah	3W
 Abu Haniffa Hasan	3EFǬ
 Abu Haq Es Saheli|Abu Ishap Es-Saheli Altouwaidjin	3r
@@ -320,13 +318,13 @@ Abu Hassan Morad	3W
 Abu Hassan Othman	3W
 Abu Hassan Sham	3W
 Abu Hatim Ahmad ibn Hamdan al-Razi	3Wf
-Abu Hatime Assijistani|Abū Ḥātim Sahl ibn Muḥammad al-Sijistānī	3Wcǵ
+Abu Hatime Assijistani|Abū Ḥātim Sahl ibn Muḥammad al-Sijistānī	3Wc
 Abu Hayat Mahmud	3d
 Abu Hayya al-Numayri	3Wǵ
-Abu Hayyan al-Gharnati	3Wǵ
+Abu Hayyan al-Gharnati	3W
 Abū Hayyān al-Tawhīdī	2Wf
 Abu Hena Mohammad Razee Hassan	3ě
-Abu Hena Mustafa Kamal	3Wǵ
+Abu Hena Mustafa Kamal	3W
 Abu Hena Rony	3a
 Abu Hider	3E
 Abu Hilal	3a
@@ -343,7 +341,7 @@ Abu Isaque Alfazari|al-Fazārī	3ě
 Abu-Ishaq al-Ilbirí	3Wǵ
 Abu Ishaq al-Kubunani	3ctǼ
 Ibrahim ibn Hilāl Ṣābi|Abū Isḥāq al-Ṣābī	3Wěǵ
-Abu Ishaq al-Tha'labi	3Wěǵ
+Abu Ishaq al-Tha'labi	3Wě
 Abu Ishaq al-Ziyadi	3W
 Abū Ishāq Ibrāhīm al-Zarqālī	2c
 Abu Ishaq Kazeruni	3Wǵ
@@ -375,15 +373,15 @@ Abukar Mohamed	3EFǪ
 Abukar Yandiev	3EM
 Abu Kasim Adamu	3cy
 Abu Kawenja	3a
-Abukevičius	3ȇ
+Abukevičius	3Ȅ
 Abu Khaled	3E
 Abu Khalil Qabbani	3Wamǵ
-Abu Khirash al-Hudhali	3Wǵ
+Abu Khirash al-Hudhali	3W
 Abu Kigab	3EK
 Abu Komeh	3EFǪ
 Abu'l-Abbas Marwazi	3Wǵ
 Abulabbos Baxtiyor	3m
-Abuladze	3ȇ
+Abuladze	3Ȅ
 Abul Ahsan Chowdhury	3W
 Abul Ainain Shuaisha	3m
 Abulak	3ė
@@ -397,15 +395,15 @@ Abu-'L-Barakat ibn-Al-Anbari	3W
 Abul Bashar	3EW
 Abulcasis	2cfĔ
 Abu'l-Fadl al-Bal'ami	3c
-Abu-l-Fadl al-Harithí	3Wǵ
+Abu-l-Fadl al-Harithí	3W
 Abu'l-Fadl Harawi	3ct
-Abu 'l-Fadl ibn al-'Amid	3Wcǵ
+Abu 'l-Fadl ibn al-'Amid	3Wc
 Əbülfət Əliyev|Abulfat Aliyev	3Om
 Abulfat Cavadov	3c
 Abu l-Fath	3W
-Abu-l-Fat·h Alí ibn Muhàmmad	3Wǵ
+Abu-l-Fat·h Alí ibn Muhàmmad	3W
 Abu-'l-Fatḥ Ibn-Fāris Ibn-Abi-'l-Fawāris	3W
-Abu'l-Fath Khan Javanshir	3Wǵ
+Abu'l-Fath Khan Javanshir	3W
 Abulfat Palangov	3c
 Abulfat Vali	3a
 Abul Fauaris Maomé ibne Nácer Aldaulá|Abu'l-Fawaris Muhammad ibn Nasir al-Dawla	3ĝ
@@ -415,7 +413,7 @@ Abul Fazal Atwar Husain	3ě
 Abul Fazal Siddiqui	3W
 Abulfaz Babayev	3c
 Abulfaz Garayev	3Ĕ
-Abu'l-Fazl ibn Mubarak	2Wěǵ
+Abu'l-Fazl ibn Mubarak	2Wě
 Abul-Fazl Nabavi	3W
 Abulfaz Quliyev	3c
 Abul Fikri	3EFǬ
@@ -432,16 +430,16 @@ Abul Hasan Azami	3m
 Abu'l-Hasan Ghaffari|Mirza Abolhassan Khan Ghaffari	3p
 Abul Hasan ibn Musa ibn Arfa Ra'a|Abu'l Hasan ibn Arfa Ra'a	3Wcǵ
 Abu'l Hasan Mihyar al-Daylami	3Wǵ
-Abul Hasan Qutb Shah	3Wǵ
+Abul Hasan Qutb Shah	3W
 Abulhasan Rahmani	3ě
-Abulhasan Raji	3Wǵ
+Abulhasan Raji	3W
 Abul Hasan Siddiqi	3ct
 Abul Hasnat	3WĔ
 Abu-l-Hassan Rashid	3Wǵ
 Abulhassan Shamsabadi	3c
 Abul Hayat	3Wa
 Abul Hossain	3CEFĝ
-Abu'l-Huda as-Sayyadi	3Wǵ
+Abu'l-Huda as-Sayyadi	3W
 Abu l-Husayn Ahmad	3W
 Abul Hussain	3Wǵ
 Abul Hussam	3c
@@ -452,7 +450,7 @@ Abul Kalam	3E
 Abul Kalam Azad	1WĔ
 Abul Kalam kasmi	3W
 Abul Kalam Mohammed Zakaria	3Wc
-Abul Kalam Qasmi	3Wǵ
+Abul Kalam Qasmi	3W
 Abul Kalam Qasmi Shamsi	3Wě
 Abul Kalam Shamsuddin	3W
 Abul Kashem	3W
@@ -473,20 +471,20 @@ Abul Qasim Husayn ibn Ruh al-Nawbakhti	3W
 Abu-l-Qāsim ibn Fīrruh Shāṭibī	3m
 Abul Qasim ibn Mohammed al-Ghassani	3WcĔǼ
 Abul-Qassim Ordubadi	3W
-Abuls	3ȇ
+Abuls	3Ȅ
 Abu'l Tayyeb Tabari	3Wǵ
 Abulvose	3W
 Abu-l-Yusr Abidín	3W
-Abu Madyan	3Wǵ
+Abu Madyan	3W
 Abu Mahmood	3E
 Hamid Ibn-al-Chidr Abu-Mahmud al-Chudschandi|Abu-Mahmud Khujandi	2ct
 Abu Mançor Almaturidi|Abu Mansur al-Maturidi	2f
 Abu Mançor Maube Aljaualiqui|Abu Mansur al-Jawaliqi	3W
-Abu Mansur al-Baghdadi	2Wctěǵ
+Abu Mansur al-Baghdadi	2Wctě
 Abu-Mansur Daqiqi	2Wǵ
-Abu Maomé Haçane Alhamedani|Abū Muhammad al-Hasan al-Hamdānī	2Wcěǵ
+Abu Maomé Haçane Alhamedani|Abū Muhammad al-Hasan al-Hamdānī	2Wcě
 Abū Marwān Ḥayyān ibn Khalaf Ibn Ḥayyān	2ě
-Abu Mashal al-A’rabi	3Waǵ
+Abu Mashal al-A’rabi	3Wa
 Abu Ma'shar al-Balkhi	2cft
 Abu Ma'shar Najih Al-Madani|Abu Mashar Sindhi	3Wě
 Abu Md. Delwar Hossain	3W
@@ -497,49 +495,48 @@ Abu Mohammed al-Qasim al-Sijilmasi	3W
 Abu Mohammed Habibullah	3ě
 Abu Mohammed Salih	3W
 Abu Muça Alaxari|Abu Musa al-Ash'ari	2m
-Abu Muhammad al-Hasan al-Muhallabi	3Wǵ
+Abu Muhammad al-Hasan al-Muhallabi	3W
 Abu Muhammad al-Maqdisi	3W
-Abú Muhammad Ibn Man Ibn Sumadih	3Wǵ
+Abú Muhammad Ibn Man Ibn Sumadih	3W
 Abu Muhammad Qawwal	3m
 Abu Muqri Mohammed al-Battiwi	3Wc
 Abu Muslim al-Bahlani	3W
 Abumuslim Alikhanov	3EM
-Abu Muslim al-Isfahani	3Wcǵ
+Abu Muslim al-Isfahani	3Wc
 Abu Muslim Amaev	3E
 Abumuslim Bogatyryov	3EF
-Abumuslim Jafarov	3Wǵ
+Abumuslim Jafarov	3W
 Abu Mustafa	1E
-Abu Muzahim al-Khaqani	3Wǵ
+Abu Muzahim al-Khaqani	3W
 Abun	3W
 Abu Nacib Urmavi	3c
 Abu Naim al-Khadim	3EX
 Abu Naser	3E
 Abu Nasr al-Kalabadhi	3W
-Muhammad ibn Abd al-Jabbar al-Utbi|Abu Nasr al-Utbi	3Wěǵ
 Abu Nasr Farahi	3Wǵ
-Abu Nasr Farsi	3Wǵ
+Abu Nasr Farsi	3W
 Abu Nasr Mansur	2ct
 Abu Nasr Qubavi	3ě
 Abunasyr Serikov	3a
 Abundance Salaou	3EFǪ
 Abundâncio|Abundantius	3ĝǻ
-Abundio	3Ȏ
+Abundio	3ȋ
 Abundio Antonelli	3m
 Abúndio da Úmbria|Abundius of Umbria	3ǻ
 Abundio Martínez	3m
 Abundio Sagástegui Alva	3cy
-Abundius	3ėǻȏ
+Abundius	3ėǻȌ
 Abundius and Irenaeus	3ė
 Abôndio|Abundius of Como	3ėǻ
 Ab und Zu	3mĀ
 Abu Nechim	3E
 Abun Sungkar	3a
 Abu Nuaime de Ispaã|Abu Nu`aym	2ě
-Abu Nuaira Ataglibi|Abu-Nuwayra at-Taghlibí	3Wǵ
+Abu Nuaira Ataglibi|Abu-Nuwayra at-Taghlibí	3W
 Abu Nuaym al-Balhi	3m
 Abu Nukhayla al-Rajiz	3Wǵ
 Abu Nuwas	1Wǵ
-Abu Ogogo	3EFǖǭǯ
+Abu Ogogo	3EFǖ
 Abu Oweis	3ĝ
 Abu Qasim Abd al-Rahman al-Zajjaji	3c
 Abu Qays b. al-Aslat	3Wǵ
@@ -557,7 +554,7 @@ Abu Sa'd 'Abd al-Karim al-Samani	3ě
 Abu Sahl al-Farisi al-Nafusi	3W
 Abū Sahl al-Qūhī	2ct
 Abu Sahl al-Sa'luki	3W
-Abu Sahl 'Isa ibn Yahya al-Masihi	3WcfĔǵ
+Abu Sahl 'Isa ibn Yahya al-Masihi	3WcfĔ
 Abū-Sa'īd Abul-Khayr	2Wǵ
 Abu Sa'id al-Afif	3Ĕ
 Abu Sa'id Al-Janadi	3ě
@@ -565,7 +562,7 @@ Abu Sa'id al-Rustami	3W
 Abu-Said Eldarushev	3EF
 Abu Said Gorgani	3ct
 Abu said muhammad rumiy	3W
-Abū Ṣakhr al-Hudhalī	3Wǵ
+Abū Ṣakhr al-Hudhalī	3W
 Abu Salah Musa	3E
 Abu Salama	2c
 Abu Saleh	3W
@@ -592,15 +589,15 @@ Abu Shaeid	3EF
 Abu Shahed Emon	3d
 Abu-Shakur Balkhi	2Wǵ
 Abu-Shama al-Maqdissí	3Wě
-Abushenko	3ȇ
+Abushenko	3Ȅ
 Abu Shibl al-Burjumi	3W
 Abu Shu'ayb al-Soussi	3m
-Abu Shuja al-Rudhrawari|Abu Shudja Muhammad al-Rudhrawari	3Wcěǵ
+Abu Shuja al-Rudhrawari|Abu Shudja Muhammad al-Rudhrawari	3Wcě
 Abu Shura'ah al-Qaysi	3W
 Abus Magomedov	3EMa
 Abu Sofiane Draouci	3E
 Abusuapanin Judas	3aǳ
-Abu Sufiane ibne Alharite|Abu Sufyan ibn al-Harith	3Wǵ
+Abu Sufiane ibne Alharite|Abu Sufyan ibn al-Harith	3W
 Abu Sufian Shakil	3EX
 Abu Suhayb Al-Karami	3W
 Abu Sulayman al-Sijistani|Abu Sulayman Sijistani	3ft
@@ -615,7 +612,7 @@ Abu Tahir Marwazi	3f
 Abū Ṭāhir Ṭarsūsī, Muḥammad ibn Ḥasan	3W
 Abu Talib	33mu
 Abutalib Abilov	3c
-Abu Talibe ibne Abede Almotalibe|Abu Talib ibn ‘Abd al-Muttalib	2Wǵ
+Abu Talibe ibne Abede Almotalibe|Abu Talib ibn ‘Abd al-Muttalib	2W
 Abutalib Gafurov	3Wǵ
 Abutalip Safarghale uly Khaybullin	3W
 Abu Tamame|Abu Tammam	2Wǵ
@@ -629,7 +626,7 @@ A. Buttler	3s
 Abu Turab al-Zahiri	3Wǵ
 Abu-Turab Furqati	3Wǵ
 Abu Turab Ghaffari	3p
-Abu Ubaidá	2Wěǵ
+Abu Ubaidá	2Wě
 Abu Ubaid al-Qasim bin Salam	3c
 Abū 'Ubayd 'Abd Allāh al-Bakrī	2cyě
 Abu 'Ubayd al-Juzjani	3WĔ
@@ -658,7 +655,7 @@ A. Buydens|Albert Buydens	3EN
 Abuyeka Kubasu	3EF
 Abuy Nfubea	3W
 Abu Yusuf	2f
-Abu Zacarias Iáia|Mohammad Abu Zakariya Yahya	2Wǵ
+Abu Zacarias Iáia|Mohammad Abu Zakariya Yahya	2W
 Abu Zafar Obaidullah	3Wǵ
 Abuzaid Almuatasembelá	3E
 Abu Zaíde de Bactro	2crt

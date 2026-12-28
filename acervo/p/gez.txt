@@ -9,7 +9,7 @@ Géza Andrássy	3E
 Gejza Angyal|Géza Angyal	3p
 Géza Ankerl	3Wrě
 Géza Antal	3Ĕ
-Géza Apáthy	3Wǵ
+Géza Apáthy	3W
 Géza Arató	3Ĕ
 Géza Arday	3W
 Géza Árpád von Nahodyl Neményi	3W
@@ -27,7 +27,7 @@ Géza Baróti	3W
 Géza Barsy	3a
 Géza Bartoniek	3c
 Géza Bejek	3EG
-Gezabele	3ȍ
+Gezabele	3Ȋ
 Géza Bene	3p
 Géza Benedek	3Ĕ
 Géza Benkő	3a
@@ -40,7 +40,7 @@ Géza Blattner	3p
 Géza Boér	3W
 Géza Bognár	3c
 Géza Boldizsár	3CEFKg
-Géza Boncz	3Wǳ
+Géza Boncz	3W
 Géza Borka	3W
 Géza Bornemisza	3p
 Géza Boross	3ap
@@ -179,7 +179,7 @@ Géza Katinszky	3f
 Géza Kende	3Wp
 Géza Kenedi	3W
 Géza Képes	3WĞǵ
-Géza Kertész	3CEFǯ
+Géza Kertész	3CEF
 Géza Kézdi Nagy	3c
 Géza K. Havas	3W
 Géza Kiss	2ENWr
@@ -224,7 +224,7 @@ Géza Marossy	3a
 Géza Maróti	3rs
 Géza Marton	3hm
 Géza Mészáros	3p
-Géza Mészöly	2CEFpǭ
+Géza Mészöly	2CEFp
 Géza Mihalkovics	3Ĕ
 Géza Mihály Szőcs	3c
 Géza Mirkovszky	3pr
@@ -315,7 +315,7 @@ Géza Szilvay	3hm
 Géza Szily	3p
 Géza Sz. Kovács	3p
 Geza Szobel	3p
-Géza Szőcs|István Géza Szőcs	3Wǵ
+Géza Szőcs|István Géza Szőcs	3W
 Géza Szontágh	3p
 Géza Szűcs	3EF
 Géza Tabéry	3W
@@ -357,7 +357,7 @@ Géza Virághalmy	3c
 Géza Vlaszák	3EFg
 Géza Voinovich	3Wf
 Géza von Bolváry	2ad
-Géza von Cziffra	3Wadǵ
+Géza von Cziffra	3Wad
 Géza von Földessy	3a
 Géza von Radványi	2Wd
 Géza Vörös	3p
@@ -394,7 +394,6 @@ Gëzim Hyska	3EF
 Gëzim Kame	3a
 Gëzim Kasmi	3EF
 Gezim Krasniqi	3EF
-Gëzim Kruja	3ǳ
 Gëzim Lala	3CEF
 Gëzim Morina	3EK
 Gëzim Myshketa	3Om
@@ -405,7 +404,7 @@ Gezim Pepsi	3EF
 Gëzim Rudi	3a
 Gëzim Shalaj	3EF
 Gezim Voca	3EF
-Gezina	3ȏ
+Gezina	3Ȍ
 Gezina Sevensma-Themmen	3W
 Gezina van der Zwaag	3m
 Gezinus Hoven	3EĬ

@@ -8,9 +8,9 @@ Laza Lazić	3W
 Laz Alonso	2aǶ
 Laza Morgan	3Rmā
 Laza Nančić	3W
-Lažanský	3ȇ
+Lažanský	3Ȅ
 Lazão	3mā
-Lazar	2Wȇ
+Lazar	2WȄ
 Lazara González	3EV
 Lazar Agrian	3p
 Lazar Aizenpreisz	3EF
@@ -20,7 +20,7 @@ Lazar Angelov	3EKǴ
 Lazar Anić	3Eī
 Lazar Antsi-Polovsky	3d
 Lazar Arsenijević-Batalaka	3ě
-Lazar Arsić	3EFǯ
+Lazar Arsić	3EF
 Lazar Atlas	3W
 Laza Razanajatovo	3d
 Lazara Zayas	3E
@@ -42,14 +42,14 @@ Lazar Car	3cy
 Lazar Carević	3EF
 Lazăr Cârjan	3W
 Lazar Cherikover	3r
-Lazar Ćirković	3EFǭ
+Lazar Ćirković	3EF
 Lazar Ćirović	3EV
 Lazăr Comănescu	3ě
 Lazar Constantin Cojocar	3E
 Lazar Čordašić	3EF
 Lazar Cvetković	3EF
-Łazarczyk	3ȇ
-Lazard	3Ȇ
+Łazarczyk	3Ȅ
+Lazard	3ȃ
 Lazar Dobožanov	3E
 Lazar Dokić	3Ĕ
 Lazar Donkov	3p
@@ -58,13 +58,13 @@ Lazar Drljača	3Wp
 Lazăr Dubinovschi	3s
 Lazar Dubovac	3a
 Lazare Adingono	3EK
-Lăzăreanu	3ȇ
+Lăzăreanu	3Ȅ
 Lazare Augé	3f
 Lazare-Auguste Maquaire	3m
 Lazare Brault	3EĬ
 Lazare Bruandet	3p
-Lazare Carnot	1Wctĝǵ
-Lazare de Baïf	3WfǵǼ
+Lazare Carnot	1Wctĝ
+Lazare de Baïf	3WfǼ
 Lazăr Edeleanu	3c
 Lazare de Selve	3W
 Lazare Eloundou Assomo	3r
@@ -75,25 +75,25 @@ Lazare Hippolyte Carnot|Hippolyte Carnot	3ě
 Lazare-Hippolyte-Sadi Carnot	3W
 Lazare Hoche	2ĝ
 Lazare Iglesis	3d
-Łazarek	3ȇ
+Łazarek	3Ȅ
 Lazare Kaptué	3Ĕ
 Lazare Ki-Zerbo	3f
 Lazare Kupatadze	3EFg
 Lazare-Lévy	32mĨ
 Lazare Meerson	3d
 Lazare Minoungou	3a
-Lazarenko	3ȇ
+Lazarenko	3Ȅ
 Lazare Picault	3Q
 Lazare Rameau	3m
 Lazare Rivière	3Ĕ
 Lazare Sainéan|Lazăr Șăineanu	3WcěĴ
 Lazare Saminsky	3hm
-Lăzărescu	3ȇ
-Lazareva	3ȇ
+Lăzărescu	3Ȅ
+Lazareva	3Ȅ
 Lazare Venot	3EĬ
 Lazarevich Ginzburg	3c
 Lazar Volovick|Lazare Volovick	3p
-Lazarevskyi	3ȇ
+Lazarevskyi	3Ȅ
 Lazare Zambakhidze	3ct
 Lazar Felix Pinkus	3W
 Lazar Filipović	3E
@@ -113,7 +113,7 @@ Lazăr Iliescu	3W
 Lazarine Daniel	3W
 Lazarine de Manosque	3W
 Laza Ristovski	3m
-Lazariuc	3ȇ
+Lazariuc	3Ȅ
 Lazarius Levingston|Pep Levingston	3EĪ
 Lazar Ivić	3EF
 Lazar Jaramazovic	3E
@@ -127,8 +127,8 @@ Lazar Kanevski	3m
 Lazar Karelin	3W
 Lazar' Khidekel	3pr
 Lazar Khristov	3EF
-Łazarkiewicz	3ȇ
-Lazar Kojić	3EFǯ
+Łazarkiewicz	3Ȅ
+Lazar Kojić	3EF
 Lazar Kojović	3EK
 Lazar Komarčić	3W
 Lazar Komosar	3m
@@ -217,7 +217,7 @@ Lázaro Doglioni	3Ĕ
 Lázaro Estrada	3E
 Lázaro Faria	3d
 Lazaro Fernández	3E
-Lázaro Oliveira|Lázaro Fonseca Costa Oliveira	3CEFǪǯ
+Lázaro Oliveira|Lázaro Fonseca Costa Oliveira	3CEFǪ
 Lázaro Francisco	3W
 Lazaro Fundora	3EV
 Lázaro García	3m
@@ -250,7 +250,7 @@ Lázaro Ramos	3dq
 Lázaro Rashid Aguilar	3Eī
 Lázaro Recht	3ct
 Lázaro Reinoso	3E
-Lazar Đorđević	3EFǭ
+Lazar Đorđević	3EF
 Lázaro Rivas	3E
 Lázaro Rivero	3ES
 Lázaro Romero	3EFĦ
@@ -291,7 +291,7 @@ Lazaros Vizantiadis	3EX
 Lazaros Voreadis	3EK
 Lazarous Kambole	3EF
 Lazzaro Uzielli|Lazaro Uzielli	3mĨ
-Lazarov	3ȇ
+Lazarov	3Ȅ
 Lázaro Valdés	3mĨ
 Lazaro Valle	3EĮ
 Lazaro Valvasensi	3m
@@ -302,8 +302,8 @@ Lázaro Venturine DeOliveira	3BE
 Lázaro Villada	3EĬ
 Lázaro Vinícius	3EFǯ
 Lázaro Vinícius Alves Martins	3BE
-Lazarovych	3ȇ
-Lazarowicz	3ȇ
+Lazarovych	3Ȅ
+Lazarowicz	3Ȅ
 Lázaro Xixima	3cy
 Lázaro Yánez	3EFǫ
 Lázaro Zamora Jo	3W
@@ -312,7 +312,7 @@ Lazar Pajović	3EF
 Lazar Parashkevanov	3r
 Lazar Pârvu	3EF
 Lazar Pavić	3EF
-Lazar Pavlović	3EFǯ
+Lazar Pavlović	3EF
 Lazar Petković	3EFg
 Lázár Petrichevich-Horváth	3W
 Lazar Petrović	3EFĝ
@@ -323,7 +323,7 @@ Lazar Popovski	3E
 Lazar Poptraykov	3Wǵ
 Lazar Radojičić	3EF
 Lazar Radosavljević	3EK
-Lazar Radović	3EFǭ
+Lazar Radović	3EF
 Lazar Raičević	3EF
 Lazar Ran	3p
 Lazar Ranđelović	3EF
@@ -333,8 +333,8 @@ Lazar Remen	3Ĕ
 Lazarre Seymour Simckes	3W
 Lazar Reznikov	3f
 Lazar Ristovski	2Wadm
-Lazar Romanić	3EFǮ
-Lazar Rosić	3EFǭ
+Lazar Romanić	3EF
+Lazar Rosić	3EF
 Lazar Rusov	3ct
 Lazar Sajčić	3EF
 Lazar Sakan	3a
@@ -348,7 +348,7 @@ Lazar Shapiro	3WĴ
 Lazar Shorokhov	3c
 Lazar Shterenberg	3c
 Lazar Siterman	3cĔ
-Łazarski	3ȇ
+Łazarski	3Ȅ
 Lazar Spasić	3EK
 Lazar Stanišić	3EF
 Lazar Stefanović	3EFKǬ
@@ -364,12 +364,12 @@ Lázár Szentes	3CEFǮ
 Lazar Tanasijević	3EK
 Lazar Tasić	3CEF
 Lazar Tatić	3EFg
-Lazarte	3ȅ
+Lazarte	3Ȃ
 Lazar the Hilandarian	3crǼ
 Lazar Tomanović	3W
 Lazar Trunić	3EK
 Lazar Tufegdžić	3EF
-Lazarus	3mėǻȏ
+Lazarus	3mėǻȌ
 Lazarus Aaronson	3Wěǵ
 Lazarus A.D.	3m
 Lazarus Adler	3W
@@ -384,7 +384,7 @@ Lazarus Geiger	3Wf
 Lazarus Goldschmidt	3W
 Lazarus Gottlieb Lauffer	3s
 Lazarus H. Sargsyan	3r
-Lazarus Kaimbi	3EFǪǮ
+Lazarus Kaimbi	3EFǪ
 Lazarus Laku	3EFǪ
 Lazarus Mannheimer	3m
 Lazarus Maria Sanguinetti	3p
@@ -412,7 +412,7 @@ Lazar Vachkov	3EF
 Lazar Vankov	3c
 Lazar Vasić	3EK
 Lazar Velikovich	3c
-Lazar Veselinović	3EFǮ
+Lazar Veselinović	3EF
 Lazar Vidovic	3E
 Lazar Vozarević	3p
 Lazăr Vrabie	3a
@@ -424,7 +424,7 @@ Lazar Widman	3s
 Lazar Yazgur	3p
 Lazar Yudin	3d
 Lazar Zalkind	3EX
-Lazar Živanović	3WmpǴ
+Lazar Živanović	3Wmp
 Lazar Zlaticanin	3EF
 Lazar Zličić	3EF
 Łazarz Rock	3r
@@ -435,7 +435,7 @@ Lazcano Malo	3m
 Laz Chavez	3EĪ
 Laz-D	3Rm
 Laze	3m
-Lazebnikov	3ȇ
+Lazebnikov	3Ȅ
 Lazee	3m
 Laze Manaskovski	3a
 Lazerbeak	3m
@@ -452,22 +452,22 @@ Lazër Vlashi	3a
 Lazhar Benhacène	3EFǪ
 Lazhar Chemli	3Ĕ
 Lazhar Dhaoui	3m
-Lazhar Hadj Aïssa	3EFǪǯ
+Lazhar Hadj Aïssa	3EFǪ
 Lazhar Hakkar	3p
 Lazhari Labter	3W
 Lazhar Sebihi	3EFǪ
 Lazhar Yakoubi	3Eī
 Lazhar Zenad	3W
-Lazić	3ȇ
+Lazić	3Ȅ
 The Laziest Men on Mars	3m
 La Zimbabwe	3ā
-Laziz	3Ȍ
+Laziz	3ȉ
 Laziz Abduraimov	3EFǬ
 Laziz Adizov	3E
 Lazizbek Mirzaev	3EFǬ
 Lazizbek Mullojonov	3EU
 Laziz Yuldoshev	3E
-Lazkao Txiki	3Wmǵ
+Lazkao Txiki	3Wm
 Lazlo Bane	3m
 Lazló Révész|László László Révész	3p
 Lazlow Jones	3a
@@ -485,16 +485,16 @@ Lazo M. Kostić	3ě
 Lazo Monguş	3W
 Lazo Pivac	3ES
 Lazo Radošević	3ĝ
-Lazorkin	3ȇ
+Lazorkin	3Ȅ
 Lazo Vidović	3ĝ
 La Zowi	3mč
-Lazowski	3Ȅ
+Lazowski	3ȁ
 Lazrag Benfissa	3EFgǪ
 Lazuli	3m
 La Zurda	3m
-Lăzureanu	3ȇ
+Lăzureanu	3Ȅ
 Lazursky Volodymyr Fedorovych	3ě
-Lazutkin	3ȇ
+Lazutkin	3Ȅ
 Lazy	2mpį
 Lazy Bams	3m
 Lazy Bill Lucas	3mĨ
@@ -508,7 +508,7 @@ Lazy Rich	3Dm
 Lazy Square	3d
 Lazz	3m
 Lazza	3m
-Lazzaro	3mȍ
+Lazzaro	3mȊ
 Lazzaro Anticoli	3EU
 Lazzaro Baldi	3p
 Lazzaro Bastiani	3pǼ
@@ -525,7 +525,7 @@ Lazzaro Grimaldi	3p
 Lazzaro Luxardo	3p
 Lazzaro Mongiardini	3ct
 Lazzaro Morelli	3s
-Lazzaroni	3ȁ
+Lazzaroni	3Ǿ
 Lazzaro Oertli	3a
 Lazzaro Palazzi	3r
 Lazzaro Pantaleo Murassana	3W
@@ -535,11 +535,11 @@ Lazzaro Pisani	3p
 Lazzaro Soranzo	3W
 Lazzaro Spallanzani	2c
 Lazzaro Tavarone	3p
-Lazzarotto	3ȁ
+Lazzarotto	3Ǿ
 Lazzaro Vasari	3pǼ
-Lazzat	3Ȍ
+Lazzat	3ȉ
 Läzzat Arūova	3cl
 Lazzate Maralbayeva	3pr
 Lyazat Kungeybaeva|Lazzat Kungeibayeva	3EU
 Lazze Ohlyz	3m
-Lazzeri	3ȁ
+Lazzeri	3Ǿ

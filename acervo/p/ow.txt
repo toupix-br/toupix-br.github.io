@@ -1,10 +1,10 @@
-Ow	3Ȃ
-Owada	2ȃ
+Ow	3ǿ
+Owada	2Ȁ
 Ōwada Aira	3m
 Owain ap Llywelyn ab y Moel	3W
 Owain Arthur	3a
 Owain Arwel Hughes	3Whm
-Owain Cyfeiliog	3Wǵ
+Owain Cyfeiliog	3W
 Owain Dando	3E
 Owain Dolan-Gray	3E
 Owain Doull	2EĬ
@@ -24,7 +24,7 @@ Owain Rhys Davies	3a
 Owain Richards	3cy
 Owain Ruttan	3E
 Owain Taylor	3E
-Owain Tudur Jones	3EFǯ
+Owain Tudur Jones	3EF
 Owain Waed Da	3W
 Owain Warlow	3EF
 Owain Williams	3E
@@ -36,7 +36,7 @@ Owais Rehmani	3E
 Owais Shah	3E
 Owais Yaqoob	3EM
 Ōwakamatsu Yoshihiro	3E
-Ōwaki	3ȃ
+Ōwaki	3Ȁ
 Owal	3m
 Owamagbe Odighizuwa	3EĪ
 Owana Salazar	3m
@@ -46,7 +46,7 @@ Owari no Hamanushi	3m
 Ōwashi Hitoshi	3E
 Owas Ray Mwape	3d
 OWATA-P	3m
-Owe	3ȉȏ
+Owe	3ȆȌ
 Owe Adamson	3EĬ
 Owe Fischer-Breiholz	3Eī
 Owe Gustafson	3W
@@ -60,7 +60,7 @@ Owe Ljungdahl	3E
 Owell Brown	3ad
 Owe Lostad	3ES
 Owe Midner	3m
-Owen	2EmȄ
+Owen	2Emȁ
 Owen Aaronovitch	3a
 Owen Abrahams	3E
 Owen A. Gallagher|Owen Ambrose Gallagher	3EĮ
@@ -79,12 +79,12 @@ Owen Ashmore	3c
 Owen Astrachan|Owen Lovejoy Astrachan	3c
 Owen Badger	3E
 Owen Bailey	1EFp
-Owen Barfield	2Wfǵǽ
+Owen Barfield	2Wfǽ
 Owen Bates	3E
 Owen Beattie	3cě
 Owen Beck	2EFU
 Owen Bell	1EF
-Owen Benjamin	1aǳ
+Owen Benjamin	1a
 Owen Berkeley-Hill	3Ĕ
 Owen Bevan	3EF
 Owen Biddle|Owen Biddle, Jr.	3mr
@@ -135,7 +135,7 @@ Owen Cravens	3E
 Owen Crossman	3E
 Owen Crump	3d
 Owen Cunningham	3E
-Owen Da Gama	3CEFǪǮ
+Owen Da Gama	3CEFǪ
 Owen Dale	3EF
 Owen Dalziel	3p
 Owen Damm	3EFǬ
@@ -153,7 +153,7 @@ Owen Dodgson	3EFǥ
 Owen Dodson	3Wǵ
 Owen Dougherty	3EĪĮ
 Owen Dudley Edwards	3ě
-Owen Dunell	3EFǪǭ
+Owen Dunell	3EFǪ
 Owen Young|Owen D. Young	1Eěǽ
 Owen Eames	3EF
 Owen Edwards	1E
@@ -187,7 +187,7 @@ Owen Gallacher	3EF
 Owen Garmon	3a
 Owen Garratt	3m
 Owen Garriott|Owen K. Garriott	2ĕǽ
-Owen Garvan	3EFǯ
+Owen Garvan	3EF
 Owen Geleijn	3EĬ
 Owen Gene	3EFǢ
 Owen Gethin Jones	3Wǵ
@@ -225,7 +225,7 @@ Owen Hart	2E
 Owen Hatherley	3W
 Owen Headrick	3E
 Owen Heard	3Eī
-Owen Heary	3CEFǭ
+Owen Heary	3CEF
 Owen Heinecke	3EĪ
 Owen Hesketh	3EF
 Owen Hills	3E
@@ -246,7 +246,7 @@ Owen Jochmans	3EFg
 Owen John	1W
 Owen John Owen	1hm
 Owen Johnson	1EFWc
-Owen Jones	1EFWprěǏǲ
+Owen Jones	1EFWprěǏ
 Owen McCarty|Owen J T McCarty	3c
 Owen Kahn	3EĮ
 Owen Kaposa	3EF
@@ -317,7 +317,7 @@ Owen Michaels	3E
 Owen Miller	1EĮ
 Owen Mitchell	1E
 Owen Moffat	3EF
-Owen Money	3mǳ
+Owen Money	3m
 Owen Moore	1adǶ
 Owen Moran	3EU
 Owen Morgan	1EW
@@ -460,7 +460,7 @@ Owen Williams	1EFTWrǏǥ
 Owen Wilson	1W
 Owen Windsor	3EF
 Owen Wister	2W
-Owen Wolff	3EFǬǯ
+Owen Wolff	3EFǬ
 Owen Wong Nok Yin	3m
 Owen Wright	1ESamuĪ
 Owen Wynne	3E

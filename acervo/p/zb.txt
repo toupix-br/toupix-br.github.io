@@ -1,9 +1,9 @@
-Zbašnik	3ȇ
+Zbašnik	3Ȅ
 Zbeida Belhajamor	3a
 Zber	3p
-Z Berg	3muȂ
-Zbičajnik	3ȇ
-Zbieg	3ȇ
+Z Berg	3muǿ
+Zbičajnik	3Ȅ
+Zbieg	3Ȅ
 Zbignevas Ibelgauptas	3mĨ
 Zbigniew Abrahamowicz	3r
 Zbigniew Adam Kwiatkowski	3cy
@@ -65,7 +65,7 @@ Zbigniew Brochwicz-Lewiński	3r
 Zbigniew Bródka	2E
 Zbigniew Bruna	3hm
 Zbigniew Bryjak	3E
-Zbigniew Brzezinski	1acǶǽ
+Zbigniew Brzezinski	1acǽ
 Zbigniew Brzózka	3c
 Zbigniew Buczkowski	3a
 Zbigniew Bujarski	32mp
@@ -318,7 +318,7 @@ Zbigniew Krasniak	3EĬ
 Zbigniew Kraszewski	3m
 Zbigniew Krawczyk	3EF
 Zbigniew Krempf	3W
-Zbigniew Kresowaty	3Wpǵ
+Zbigniew Kresowaty	3Wp
 Zbigniew Król	3f
 Zbigniew Kruszelnicki	3r
 Zbigniew Kruszyński	3EFW
@@ -355,7 +355,7 @@ Zbigniew Laskowski	3Ĕ
 Zbigniew Lasocki	3mĨ
 Zbigniew Lech	3EP
 Zbigniew Leliwa-Sujkowski	3cy
-Zbigniew Lengren	3WdĴǵ
+Zbigniew Lengren	3WdĴ
 Zbigniew Lepczyk	3EF
 Zbigniew Leraczyk	3a
 Zbigniew Lesień	3a
@@ -413,7 +413,7 @@ Zbigniew Michałowski	3a
 Zbigniew Mikielewicz	3s
 Zbigniew Mikołajewski	3r
 Zbigniew Mikołajów	3EF
-Zbigniew Mikołejko	3Wfěǵ
+Zbigniew Mikołejko	3Wfě
 Zbigniew Milewski	3EFWǵ
 Zbigniew Miller	1EX
 Zbigniew Mirek	3cy
@@ -497,7 +497,7 @@ Zbigniew Popielski	3m
 Zbigniew Poprawski	3a
 Zbigniew Poręcki	3a
 Zbigniew Postawa	3c
-Zbigniew Preisner	22mȀ
+Zbigniew Preisner	22m
 Zbigniew Promiński	3m
 Zbigniew Pronaszko	3ps
 Zbigniew Prostak	3W
@@ -697,7 +697,7 @@ Zbigniew Wróbel	3c
 Zbigniew Wróblewski	3fm
 Zbigniew Wyciszkiewicz	3EF
 Zbigniew Żakiewicz	3W
-Zbigniew Zakrzewski	2EFUěǮ
+Zbigniew Zakrzewski	2EFUě
 Zbigniew Zaleski	3ě
 Zbigniew Zalewski	3W
 Zbigniew Załuski	3W
@@ -722,22 +722,22 @@ Zbigniew Żukowski	3EV
 Zbigniew Żupnik	3p
 Zbigniew Żurek	3EV
 Zbigniew Żyromski	3ě
-Żbikowski	3ȇ
-Zbinden	3Ȃ
-Žbirka	3ȇ
+Żbikowski	3Ȅ
+Zbinden	3ǿ
+Žbirka	3Ȅ
 Zbislav Peters	3E
-Žbogar	3ȇ
+Žbogar	3Ȅ
 Zbogom Brus Li	3mċ
-Žbona	3ȇ
-Žbontar	3ȇ
-Zboray	3ȇ
-Zborowski	3ȇ
+Žbona	3Ȅ
+Žbontar	3Ȅ
+Zboray	3Ȅ
+Zborowski	3Ȅ
 Zborshchik M. P.	3c
 Z. Boult	3E
 Z-BOYS	3mďđĹ
 Z Brewer	3WĴ
 Z. Broches	3W
-Zbruyev	3ȇ
+Zbruyev	3Ȅ
 Z.B.U.K.U	3m
 Zbuntowany Kaloryfer	3ċ
 Z.B. Wen	3cy
@@ -793,7 +793,7 @@ Zbyněk Novák	3E
 Zbyněk Novotný	3E
 Zbyněk Ollender	3EF
 Zbyněk Pánek	3E
-Zbyněk Pospěch	3EFǮ
+Zbyněk Pospěch	3EF
 Zbyněk Pospíšil	3EK
 Zbyněk Přecechtěl	32hmĨ
 Zbyněk Pulec	3E

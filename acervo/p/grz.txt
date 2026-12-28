@@ -1,5 +1,5 @@
-Grzędzielski	3ȇ
-Grzega	3ȇ
+Grzędzielski	3Ȅ
+Grzega	3Ȅ
 Grzegorz Adam Urbanowski	3E
 Grzegorz Andrzejczak	3ct
 Grzegorz Andziak	3E
@@ -12,7 +12,7 @@ Grzegorz Banasiak	3Ecy
 Grzegorz Banaszak	3ct
 Grzegorz Baran	3CEFP
 Grzegorz Bargiel	3E
-Grzegorz Bartczak	3CEFǭ
+Grzegorz Bartczak	3CEF
 Grzegorz Bartos	3W
 Grzegorz Bartosz	3cy
 Grzegorz Basiak	3Eī
@@ -38,7 +38,7 @@ Grzegorz Braun	2d
 Grzegorz Brejta	3E
 Grzegorz Bril	3E
 Grzegorz Brona	3c
-Grzegorz Bronowicki	3EFǭ
+Grzegorz Bronowicki	3EF
 Grzegorz Brudko	3mĀ
 Grzegorz Brudnik	3W
 Grzegorz Bryll	3ct
@@ -58,7 +58,7 @@ Grzegorz Chwiendacz	3EĬ
 Grzegorz Ciągardlak	3a
 Grzegorz Ciastek	3E
 Grzegorz Cichy	3E
-Grzegorz Ciechowski	3WmēĨķǵ
+Grzegorz Ciechowski	3WmēĨķ
 Grzegorz Ciembroniewicz	3E
 Grzegorz Cinkowski	3a
 Grzegorz Cwajg	3a
@@ -85,7 +85,7 @@ Grzegorz Ebel	3Eī
 Grzegorz Eberhardt	3Wd
 Grzegorz Eitel	3E
 Grzegorz Emanuel	3a
-Grzegorzewski	3ȇ
+Grzegorzewski	3Ȅ
 Grzegorz Falkowski	3a
 Grzegorz Fijałek	3EV
 Grzegorz Filipowski	3E
@@ -186,7 +186,7 @@ Grzegorz Kłopot	3EP
 Grzegorz Kmiecik	3CEF
 Grzegorz Kmita	3mu
 Grzegorz Knapp	3EP
-Grzegorz Knapski	3Wǵ
+Grzegorz Knapski	3W
 Grzegorz Kochanek	3EF
 Grzegorz Kociuba	3W
 Grzegorz Kokociński	3EV
@@ -206,7 +206,7 @@ Grzegorz Kotowicz	3E
 Grzegorz Kowalczyk	3a
 Grzegorz Kowalski	2CEFs
 Grzegorz Kozdrański	3E
-Grzegorz Kozera	3Wǵ
+Grzegorz Kozera	3W
 Grzegorz Kozłowski	3ě
 Grzegorz Krasiński	3Eī
 Grzegorz Krawców	3E
@@ -251,7 +251,7 @@ Grzegorz Lech	3CEF
 Grzegorz Ledzion	3Eī
 Grzegorz Lekki	3EF
 Grzegorz Lerka	3p
-Grzegorz Lewandowski	3CEFdǯ
+Grzegorz Lewandowski	3CEFd
 Grzegorz Lewicki	3ct
 Grzegorz Lewiński	3E
 Grzegorz Lindenberg	3ě
@@ -288,7 +288,7 @@ Grzegorz Mazurek	3ě
 Grzegorz Mędza	3m
 Grzegorz Mermer	3E
 Grzegorz Micuła	3c
-Grzegorz Mielcarski	3EFǞǮ
+Grzegorz Mielcarski	3EFǞ
 Grzegorz Mielczarek	3a
 Grzegorz Miernik	3ě
 Grzegorz Miętus	3E
@@ -347,7 +347,7 @@ Grzegorz Peksa	3E
 Grzegorz Pełczyński	3c
 Grzegorz Petrowicz	3ě
 Grzegorz Piątek	3rě
-Grzegorz Piechna	3EFǮ
+Grzegorz Piechna	3EF
 Grzegorz Piekarski	3E
 Grzegorz Pieńkowski	3c
 Grzegorz Pierczyński	3a
@@ -358,7 +358,7 @@ Grzegorz Pietrzyński	3c
 Grzegorz Pilarz	3EV
 Grzegorz Pilch	3EF
 Grzegorz Piotrowski	2cmtĀĨ
-Grzegorz Piramowicz	3Wfǵ
+Grzegorz Piramowicz	3Wf
 Grzegorz Piszczek	3mħ
 Grzegorz Piwowarski	3E
 Grzegorz Płonka	3Wm
@@ -426,7 +426,7 @@ Grzegorz Spychalski	3ě
 Grzegorz Spyra	3m
 Grzegorz Sroczyński	3W
 Grzegorz Stasiak	3a
-Grzegorz Stec	3Wpǵ
+Grzegorz Stec	3Wp
 Grzegorz Stellak	3ES
 Grzegorz Stelmaszewski	3a
 Grzegorz Stencel	3EFg
@@ -528,12 +528,12 @@ Grzegorz Zwolski	3E
 Grzegorz Zwykielski	3Ĕ
 Grzegorz Zydel	3m
 Grzegorz Żygoń	3m
-Grzelak	3ȇ
-Grzesiuk	3ȇ
-Grześkowiak	3ȇ
-Grzeszczak	3ȇ
-Grzimek	3Ȃ
-Grznár	3ȇ
-Grzyb	3ȇ
-Grzybowski	3ȇ
-Grzywacz	3ȇ
+Grzelak	3Ȅ
+Grzesiuk	3Ȅ
+Grześkowiak	3Ȅ
+Grzeszczak	3Ȅ
+Grzimek	3ǿ
+Grznár	3Ȅ
+Grzyb	3Ȅ
+Grzybowski	3Ȅ
+Grzywacz	3Ȅ

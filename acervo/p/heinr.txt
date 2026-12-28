@@ -1,6 +1,6 @@
 Hein Reijnders	3ps
-Heinrekur	3ȏ
-Heinrich	3mĝȄȆȇ
+Heinrekur	3Ȍ
+Heinrich	3mĝȁȃȄ
 Heinrich, 4th Prince of Hanau	3W
 Heinrich Aasamaa	3cy
 Heinrich Abel Seyffert	3p
@@ -273,7 +273,7 @@ Heinrich Borchert Lübsen	3Wct
 Heinrich Borcke	3E
 Heinrich Börnstein|Henry Boernstein	3Wa
 Heinrich Borriss	3cy
-Heinrich Bösenberg	3Wamǳ
+Heinrich Bösenberg	3Wam
 Heinrich Bosshard	3Wcm
 Heinrich Bötel	3Om
 Heinrich Botho Scheube	3cĔě
@@ -578,7 +578,7 @@ Heinric Heim	3EFǑ
 Heinrich Eingrieber	3p
 Heinrich Einhof	3c
 Heinrich Eisenach	3cy
-Heinrich Eisenbach	3aǳ
+Heinrich Eisenbach	3a
 Heinrich Elbogen	3E
 Heinrich Elchanan Steiner	3OWm
 Heinrich Elkamp	3mĨ
@@ -762,7 +762,7 @@ Heinrich George	1ad
 Heinrich Georg Erbshäuser	3o
 Heinrich Georg Friedrich Schröder|Heinrich G. F. Schröder	3ct
 Heinrich Georg Hüffer	3f
-Heinrich Georg Neuss	3Wmǵ
+Heinrich Georg Neuss	3Wm
 Heinrich Georg von Boguslawski|Georg Heinrich Boguslawski	3cty
 Heinrich Georg von Jannau	3W
 Heinrich Georg Winter	3cy
@@ -788,7 +788,7 @@ Heinrich Gieseke	3r
 Heinrich Gillis Görtz	3p
 Heinrich Girard	3Wc
 Heinrich Giskes	3a
-Heinrich Glarean	2WcfmtěǵǼ
+Heinrich Glarean	2WcfmtěǼ
 Heinrich Glas	3s
 Heinrich Glaser	3r
 Heinrich Gleichen-Russwurm	3W
@@ -797,7 +797,7 @@ Heinrich Glindemann	3cp
 Heinrich Glücksmann	3W
 Heinrich Göbel	2cr
 Heinrich Gobrecht	3c
-Heinrich, the elder Göding|Heinrich Göding	3Wpǵ
+Heinrich, the elder Göding|Heinrich Göding	3Wp
 Heinrich Goertz	3Wp
 Heinrich Goesch	3Wfr
 Heinrich Goetschmann	3s
@@ -852,7 +852,7 @@ Heinrich Schönfeldt|Heinrich Graf von Schönfeldt	3EP
 Heinrich Grans	3OWam
 Heinrich Grave	3cry
 Heinrich Grebe	3c
-Heinrich Greif	3Waǵ
+Heinrich Greif	3Wa
 Heinrich Grein	3W
 Heinrich Greinacher	3c
 Heinrich Grell	3ct
@@ -916,7 +916,7 @@ Heinrich Härke	3c
 Heinrich Harmjanz	3ě
 Heinrich Harms	3Ĕ
 Heinrich Harrer	2EQWcĭ
-Heinrich Harries	3Wmǵ
+Heinrich Harries	3Wm
 Heinrich Harry Deierling	3p
 Heinrich Hart	3Wǵ
 Heinrich Hartl	3cmĨ
@@ -1064,14 +1064,14 @@ Heinrich I.	1Wmǻ
 Heinrich Ihlert	3m
 Heinrich III. Erndel	3Ĕ
 Heinrich III. von Sax	3m
-Heinrich, II Keller|Heinrich Keller	3Wsǵ
+Heinrich, II Keller|Heinrich Keller	3Ws
 Heinrich Ilgenfritz	3p
 Heinrich Ilgenstein	3W
 Heinrich Immendorff	3c
 Heinrich Irenaeus Quincke|Heinrich Quincke	3Ĕ
 Heinrich Irmisch	3EFǣ
 Heinrich Isaac	12mǼ
-Heinrich Isaacks	3EFǪǮ
+Heinrich Isaacks	3EFǪ
 Heinrich Iselin|Heinrich Yselin	3s
 Heinrich Israel	3EX
 Heinrich Issel	3p
@@ -1090,7 +1090,7 @@ Heinrich Jäde	3W
 Heinrich Jaeckel	3p
 Heinrich Jaeger|Heinrich M. Jaeger	3c
 Heinrich Jakesch	3p
-Heinrich Jakob Fried	3Wpǵ
+Heinrich Jakob Fried	3Wp
 Heinrich Jakob Laspeyres|Jakob Heinrich Laspeyres	3cy
 Heinrich Jakob van Bashuysen	3W
 Heinrich Jalowetz	3hm
@@ -1229,7 +1229,7 @@ Heinrich Kionka	3cyĔ
 Heinrich Kipper	3W
 Heinrich Kipping	3fě
 Heinrich Kirchner	3cs
-Heinrich Kirschbaum	3Wǵ
+Heinrich Kirschbaum	3W
 Heinrich Klaasen	3E
 Heinrich Klapsia	3m
 Henry Kläui|Heinrich Kläui	3p
@@ -1400,7 +1400,7 @@ Heinrich Leopold Nickel	3c
 Heinrich Leopold Rohrmann	3m
 Heinrich Leopold Stiehler	3W
 Heinrich Leopold von Rosen	3r
-Heinrich Leopold Wagner	1Wǵ
+Heinrich Leopold Wagner	1W
 Heinrich Leo Weber	1W
 Heinrich Leppla	3r
 Heinrich Lersch	3Wpǵ
@@ -1591,7 +1591,7 @@ Heinrich Mückter	3cyĔ
 Heinrich Mühlenbruch	3hm
 Heinrich Mühlpfort	3W
 Heinrich Mulartz	3Ĕ
-Heinrich Müller	1CEFWcmpryĔĝĬǭǯ
+Heinrich Müller	1CEFWcmpryĔĝĬ
 Heinrich Müller-Erkelenz	3r
 Heinrich Müller-Wachenfeld	3p
 Heinrich Multscher	3s
@@ -1674,7 +1674,7 @@ Heinrich Otto Wieland	1cǽ
 Heinrich Overhage	3W
 Heinrich Overkotte	3r
 Heinrich O. Wörner	3r
-Heinrich Paal	3CEFīǯ
+Heinrich Paal	3CEFī
 Heinrich Pachl	3Wad
 Heinrich Pahner	3EG
 Heinrich Pannenberg	3m
@@ -1801,7 +1801,7 @@ Heinrich Rempel	3c
 Heinrich Remy	3c
 Heinrich Renard	3r
 Heinrich Repke	3p
-Heinrich Retschury	3CEFǭ
+Heinrich Retschury	3CEF
 Heinrich Rettig	2pr
 Heinrich Reventlow	3ĝ
 Heinrich R. Gruber	3Wp
@@ -1828,7 +1828,7 @@ Heinrich Rindfleisch	3Ĕ
 Heinrich Ringerink	3s
 Heinrich Rippler	3W
 Heinrich Rischtoff	3E
-Heinrich Riso	3EFǣǭ
+Heinrich Riso	3EFǣ
 Heinrich Ritter	3Wf
 Heinrich von Zeissberg|Heinrich Ritter von Zeissberg	3Wě
 Karl Heinrich Ritthausen|Heinrich Ritthausen	3cy
@@ -1896,7 +1896,7 @@ Heinrich Rust	3r
 Heinrich Ruster	3W
 Heinrich Rüter	3p
 Heinrich Ruzzo|Prince Heinrich Ruzzo Reuss of Plauen	3r
-Heinrichs	3Ȃ
+Heinrichs	3ǿ
 Heinrich Sabransky	3cyĔ
 Heinrich Sachs	2cpyĔ
 Heinrich Sack	3E
@@ -1969,10 +1969,10 @@ Heinrich Schlotermann	3p
 Heinrich Schlotter	3s
 Heinrich Schlusnus	3Om
 Heinrich Schlüter	3chm
-Heinrich Schmelka	3Wamǳ
+Heinrich Schmelka	3Wam
 Heinrich Schmid	3fr
 Heinrich Schmidinger	3f
-Heinrich Schmidt|Johann Heinrich Schmidt|Henrik Schmidt	1EFOWacfhmprsyǣǭ
+Heinrich Schmidt|Johann Heinrich Schmidt|Henrik Schmidt	1EFOWacfhmprsyǣ
 Heinrich Schmidt-Barrien	3W
 Heinrich Schmidtgal	3EFǣǬ
 Heinrich Schmidt-Pecht	3p
@@ -1995,7 +1995,7 @@ Heinrich Schödl	3p
 Heinrich Schoeneich	3Ĕ
 Heinrich Schomburgk	2EFTǣ
 Heinrich Schön	3r
-Heinrich Schönfeld	3CEFpǗǮ
+Heinrich Schönfeld	3CEFpǗ
 Heinrich Schönfelder	3W
 Heinrich Schönmann	3cy
 Heinrich, the elder Schön|Heinrich Schön the Elder	3r
@@ -2056,7 +2056,7 @@ Heinrich Seher	3E
 Heinrich Seidel	3Wǵ
 Heinrich Seilkopf	3c
 Heinrich Seitter	3cy
-Heinrichsen	3Ȃȉ
+Heinrichsen	3ǿȆ
 Heinrich Seufferheld	3p
 Heinrich Siebenhaar	3EG
 Heinrich Siebenthal	3W
@@ -2152,7 +2152,7 @@ Johann Heinrich Strack|Heinrich Strack	3r
 Heinrich Strack	3r
 Heinrich Strangmeier	3ě
 Heinrich Stranner	3hm
-Heinrich Strasser	3CEFǭ
+Heinrich Strasser	3CEF
 Heinrich Straßmann	3Ĕ
 Heinrich Stratmann	3cp
 Heinrich Straumer	3r
@@ -2201,7 +2201,7 @@ Heinrich Teubelius	3m
 Heinrich Teuscher|Henry Teuscher	3cry
 Heinrich Teweles	3Wa
 Heinrich Thalboth	3Wa
-Heinrich, the elder Vogtherr|Heinrich Vogtherr	3WpǵǼ
+Heinrich, the elder Vogtherr|Heinrich Vogtherr	3WpǼ
 Heinrich Theelen	3EFǣ
 Heinrich Theising	3r
 Heinrich Theißen	3C
@@ -2288,8 +2288,8 @@ Heinrich Viehoff	3W
 Heinrich Vierordt	3W
 Heinrich VII. Reuß zu Köstritz|Heinrich VII, Prince Reuss of Köstritz	3ĝ
 Heinrich Viktor von Segesser	3r
-Heinrich Vogel	2Wfmpǵ
-Heinrich Vogeler	2Waprǵ
+Heinrich Vogel	2Wfmp
+Heinrich Vogeler	2Wapr
 Heinrich Vogelsang	3Q
 Heinrich Vogl	3Oam
 Heinrich Vogt	3cĔ
@@ -2370,7 +2370,7 @@ Heinrich von Melk	3W
 Heinrich von Mendel-Steinfels	3W
 Heinrich von Minden	3p
 Heinrich von Mitis	3cy
-Heinrich von Morungen	3Wmǵ
+Heinrich von Morungen	3Wm
 Heinrich von Mügeln	3WmǵǼ
 Heinrich von München	3Wě
 Heinrich von Neustadt	3WĔ
@@ -2386,7 +2386,7 @@ Heinrich von Prittwitz und Gaffron	3ĝ
 Heinrich von Reder	3Wp
 Heinrich von Roos	3Ĕ
 Heinrich von Rosenberg	3E
-Heinrich von Rugge	3Wmǵ
+Heinrich von Rugge	3Wm
 Heinrich von Saar	3W
 Heinrich von Sahr	3hm
 Heinrich von Saint-Julien	3m
@@ -2400,7 +2400,7 @@ Heinrich von Srbik	3Wě
 Heinrich von Staden	3QWě
 Heinrich von St. Gallen	3W
 Heinrich von Stietencron	3ě
-Heinrich von Stretelingen	3Wmǵ
+Heinrich von Stretelingen	3Wm
 Heinrich von Sybel	2Wě
 Heinrich von Tenner	3E
 Heinrich von Tiesenhausen	3ě
@@ -2418,7 +2418,7 @@ Heinrich von Zur Mühlen	3W
 Heinrich Vorbruck	3p
 Heinrich Vormweg	3W
 Heinrich Vosberg	3p
-Heinrich Voß	3Wǵ
+Heinrich Voß	3W
 Heinrich Waderé	3s
 Heinrich Waentig	3ě
 Heinrich Wägenbaur	3p
@@ -2614,7 +2614,7 @@ Heinrich Zschokke	2Wě
 Heinrich Zubrod	3p
 Heinrich Zugmayer	3cy
 Heinrich Zurbriggen	3E
-Heinrici	3Ȃ
+Heinrici	3ǿ
 Hein Riess	3am
 Heinrigh Pieterse	3E
 Heinrihs Strods	3ě

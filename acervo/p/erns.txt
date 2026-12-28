@@ -28,7 +28,7 @@ Ernst A. Hauser|Ernst Alfred Hauser	3c
 Ernst A. Heiniger	3d
 Ernst Ahl	2cy
 Ernst Ahlbom	3a
-Ernst Aigner	3EFǭ
+Ernst Aigner	3EF
 Ernst-Ake Brunberg	3c
 Ernst Åkerbladh	3p
 Ernst Akramov	3Ĕ
@@ -117,7 +117,7 @@ Ernst August Eicker	3hm
 Ernst August Friedrich Klingemann	3W
 Ernst August Geitner	3cyĔ
 Ernst August Girschner	3cy
-Ernst August Hagen	3Wǵ
+Ernst August Hagen	3W
 Ernst August Hellmuth von Kiesenwetter	3cy
 Ernst August Hofmann	3cy
 Ernst August Hörning	3a
@@ -229,7 +229,7 @@ Ernst Benno Mutschler	3Wcy
 Ernst Bensch	3c
 Ernst Berg	1EPĔ
 Ernst Berge Drange	3ě
-Ernst Berger	2EFWcpĔȂ
+Ernst Berger	2EFWcpĔǿ
 Ernst Bergfeld	3W
 Ernst Berglund	3am
 Ernst Bergmann	3f
@@ -275,7 +275,7 @@ Ernst Blasius	3Ĕ
 Ernst Blass	3Wǵ
 Ernst Blessig	3Ĕ
 Ernst Bloch	1ǽ
-Ernst Blum	3EFǣǯ
+Ernst Blum	3EFǣ
 Ernst Bock	3W
 Ernst Bode	3r
 Ernst Bodenhoff	3W
@@ -429,7 +429,7 @@ Ernst Christoph Dressler	3Om
 Ernst-Christoph Foerster	3c
 Ernst Christoph Friederich von Düring	3ĝ
 Ernst Christoph Friedrich Knorre	3cmt
-Ernst Christoph Homburg	3Wmǵ
+Ernst Christoph Homburg	3Wm
 Ernst Christoph Schultz	3c
 Ernst Christoph von Manteuffel	3f
 Ernst Clausen	3W
@@ -498,7 +498,7 @@ Ernst Dibäy	3c
 Ernst Dickmanns	3c
 Ernst Didring	3W
 Ernst Dieffenbach	3QcyĔ
-Ernst Diehl	3CEFcǣǭ
+Ernst Diehl	3CEFcǣ
 Ernst Diesen	3a
 Ernst Dieter Lueg	3a
 Ernst Dieter Rossmann	3ě
@@ -513,7 +513,7 @@ Ernst Dircksen	3r
 Ernst Dittmer	3d
 Ernst Dittrich	3r
 Ernst Dobers	3cy
-Ernst Dohm	3Waǵ
+Ernst Dohm	3Wa
 Ernst Dokupil	3CEF
 Ernst Dölling	3p
 Ernst Dollwetzel	3am
@@ -521,7 +521,7 @@ Ernst Dönhoff|Ernest Denhoff	3ĝ
 Ernst Dorendorf	3r
 Ernst Döring	3m
 Ernst Dorn	3p
-Ernst Dospel	3EFǭ
+Ernst Dospel	3EF
 Ernst Dossmann	3r
 Ernst Dostal	3s
 Ernst Dotzauer	3ct
@@ -697,7 +697,7 @@ Ernst Flückiger	2EFW
 Ernst Flügel	3m
 Ernst Fock	3Wc
 Ernst Foreth	3EF
-Ernst Formes	3aǳ
+Ernst Formes	3a
 Ernst Förstemann	3Wě
 Ernst Förster|Ernst Joachim Förster	3Wp
 Ernst Føyn	3c
@@ -723,7 +723,7 @@ Ernst Freiesleben	3p
 Ernst Freiherr Stromer von Reichenbach	3cy
 Ernst Frey	3W
 Ernst Friborg Jensen	3ES
-Ernst Frick	3EFpǯ
+Ernst Frick	3EFp
 Ernst Fricke	3Eī
 Ernst Frickhinger	3cy
 Ernst Friedberger	3cyĔ
@@ -790,7 +790,7 @@ Ernst Fritz Fürbringer	3a
 Ernst Fritzmann	3Eī
 Ernst Frolich|Ernst Fröhlich	3p
 Ernst Frommhold	3p
-Ernst Fuchs	2EWcfmprsyĔĬǵǽ
+Ernst Fuchs	2EWcfmprsyĔĬǽ
 Ernst Fuchs-Schönbach	3hm
 Ernst Fürstenheim|Ernst Fuerstenheim	3Ĕ
 Ernst Fuhrimann	3EĬ
@@ -879,7 +879,7 @@ Ernst Gotthold Benjamin Pfundt	3m
 Ernst Gottlieb	3AET
 Ernst Gottlieb Baron	3m
 Ernst Gottlieb von Steudel	2WcyĔ
-Ernst Gottlieb Woltersdorf	3Wǵ
+Ernst Gottlieb Woltersdorf	3W
 Ernst Gottlob	3p
 Ernst Gottlob Bose	3WcyĔ
 Ernst Gottlob Orthmann	3Ĕ
@@ -1090,7 +1090,7 @@ Ernst Henke|Ernst Ludwig Theodor Henke	3fě
 Ernst Henneberg	3ĝ
 Ernst Henning|Ernst Johan Henning	3cy
 Ernst Henri	1W
-Ernst Henrici	3Wǵ
+Ernst Henrici	3W
 Ernst Henrik Svedelius	3Om
 Ernst Henry Krause	3c
 Ernst Henry Thode	3Eī
@@ -1194,7 +1194,7 @@ Ernst Hoyos	3E
 Ernst H. Richter	3W
 Ernst Huber	2Ep
 Ernst Hückstädt	3W
-Ernst Hufschmid	3CEFǯ
+Ernst Hufschmid	3CEF
 Ernst Hug	3E
 Ernst Hugo Fischer|Hugo Fischer	1fě
 Ernst Hugo Freiherr von Stenglin	3p
@@ -1214,7 +1214,7 @@ Ernst Illing	3Ĕ
 Ernst Immanuel Cohen Brandes	3ě
 Ernst Immanuel Müller	3ps
 Ernst Inden	3p
-Ernsting	3Ȃ
+Ernsting	3ǿ
 Ernst Insam	3p
 Ernst Iros	3W
 Ernst Irsigler	3r
@@ -1289,8 +1289,8 @@ Ernst Josef Fittkau	3cy
 Ernst Josef Lauscher	3Wadp
 Ernst Josef Lesser|Ernst Lesser	3cyĔ
 Ernst Josef von, Graf Uiberacker	3W
-Ernst Joseph Görlich	3Wěǵ
-Ernst Josephson	2Wpǵ
+Ernst Joseph Görlich	3Wě
+Ernst Josephson	2Wp
 Ernst Joseph Thelot	3p
 Ernst Joubert	3E
 Ernst Juch	3ps
@@ -1324,7 +1324,7 @@ Ernst Kaller	3m
 Ernst Kaltenbach	3EF
 Ernst Kaltenbrunner	1EFǽ
 Ernst Kaltofen	3s
-Ernst Kalwitzki	3EFǣǮ
+Ernst Kalwitzki	3EFǣ
 Ernst Kamnitzer	3W
 Ernst Kanter	3ĝ
 Ernst Kantorowicz	3ě
@@ -1435,7 +1435,7 @@ Ernst Kötter	3ct
 Ernst Kotz	3c
 Ernst Kovacic	3hm
 Ernst Kovács	3E
-Ernst Kozlicek	3EFǯ
+Ernst Kozlicek	3EF
 Ernst Kozub	3Om
 Ernst Krackowizer	3Ĕ
 Ernst Kramer	3Wrě
@@ -1449,7 +1449,7 @@ Ernst Krebs	3E
 Ernst Kredel	3W
 Ernst Kredel jun.	3W
 Ernst Kreetz	3s
-Ernst Kreidolf	3Wpǵ
+Ernst Kreidolf	3Wp
 Ernst Kreische	3W
 Ernst Krendlinger	3c
 Ernst Krenek	2Whm
@@ -1489,7 +1489,7 @@ Ernst Kunkel	3EFǣ
 Ernst Künnecke	3CEFǣ
 Ernst Kunsemüller	3hmĨ
 Ernst Kunwald	3hmĨ
-Ernst Künz	2EFchmtǭ
+Ernst Künz	2EFchmt
 Ernst Künzl	3c
 Ernst Küppers	3EN
 Ernst Kurth	3Cf
@@ -1583,7 +1583,7 @@ Ernst Lindelöf	3p
 Ernst Lindemann	3p
 Ernst Lindenbauer	3E
 Ernst Linder	2Eĝ
-Ernst Lindner	3CEFrǣǮ
+Ernst Lindner	3CEFrǣ
 Ernst Lindroth	3hm
 Ernst Lingelbach	3c
 Ernst Linko	3mĨ
@@ -1644,7 +1644,7 @@ Ernst Ludwig Plass	3p
 Ernst Ludwig Posselt	3ě
 Ernst Ludwig Rathlef	3ě
 Ernst Ludwig Riepenhausen	3p
-Ernst Ludwig Rochholz	3Wěǵ
+Ernst Ludwig Rochholz	3Wě
 Ernst Ludwig Schellenberg	3W
 Ernst-Ludwig Schwandner	3cr
 Ernő Schwimmer|Ernst Ludwig Schwimmer	3Ĕ
@@ -1673,7 +1673,7 @@ Ernst Mally	3f
 Ernst Malmberg	3Wp
 Ernst Malmström	3a
 Ernst Mangold	3cyĔ
-Ernst Mantel	3mǳ
+Ernst Mantel	3m
 Ernst Marboe	3W
 Ernst March	3s
 Ernst Marckwald	3ě
@@ -1715,7 +1715,7 @@ Ernst Meisel	3p
 Ernst Meissel	3ct
 Ernst Meissner	3ct
 Ernst Meister	2Wacfmpǵ
-Ernst Melchior	3CEFǮ
+Ernst Melchior	3CEF
 Ernst Melzer	3Wf
 Ernst Menne	3c
 Ernst Menzi	3c
@@ -1804,7 +1804,7 @@ Ernst Neisser	3Ĕ
 Ernst Neizvestny	2s
 Ernst Nepo	3p
 Ernst Netuka	3CEF
-Ernst Neubach	3Wdǵ
+Ernst Neubach	3Wd
 Ernst Neufert	3r
 Ernst Neumann	3p
 Ernst Neumann-Neander	3Wcp
@@ -1839,7 +1839,7 @@ Ernst Odert Reuter|Odert Reuter	3W
 Ernst Oertel	3p
 Ernst of Linsingen|Ernst von Linsingen	3ĝ
 Ernst O. Göbel	3c
-Ernst Ogris	3CEFǮ
+Ernst Ogris	3CEF
 Ernst Ohst	3p
 Ernst Olaf Brune	3m
 Ernst Olbrich	3p
@@ -1898,7 +1898,7 @@ Ernst Palmberger	3EP
 Ernst Palmén|Ernst Philip Palmén	3cy
 Ernst Pany	3EF
 Ernst Papanek	3ě
-Ernst Pasqué	3OWmǵ
+Ernst Pasqué	3OWm
 Ernst Pastenacy|Ernst Pastenaci	3m
 Ernst Pauer	32mĨ
 Ernst Paul	1p
@@ -2011,7 +2011,7 @@ Ernst Rappel	3ps
 Ernst Rasche	3s
 Ernst Raser	3EW
 Ernst Rau	3Es
-Ernst Raupach	3Wěǵ
+Ernst Raupach	3Wě
 Ernst Rauscher	3W
 Ernst Raydt	3EFgǣ
 Ernst Rebentisch	3Ĕ
@@ -2124,7 +2124,7 @@ Ernst Rüdin	3EcyĔě
 Ernst Rudolf	1EĬ
 Ernst Rudolf Froesch	3cy
 Ernst Rudolf Hildebrand	3r
-Ernst Rudolf Neubauer	3Wǵ
+Ernst Rudolf Neubauer	3W
 Ernst Rudolf Vogenauer	3p
 Ernst Rudolf von Trautvetter	2cy
 Ernst Rudolf Zaugg	3c
@@ -2241,7 +2241,7 @@ Ernst Schulte-Strathaus	3W
 Ernst Schultz	2Ecmt
 Ernst Schultze	3Wě
 Ernst Schulze	2Wcyěǵ
-Ernst Schumacher	3Wpǵ
+Ernst Schumacher	3Wp
 Ernst Schunke	3p
 Ernst Schur	3W
 Ernst Schurth	3p
@@ -2365,7 +2365,7 @@ Ernst Stille	3r
 Ernst Stimmel	3Wa
 Ernst Stizenberger	3WcyĔ
 Ernst Stöckl	3EX
-Ernst Stockmann	3Wǵ
+Ernst Stockmann	3W
 Ernst Stoffers	3r
 Ernst Stöhr	3Wmpǵ
 Ernst Stoiber	3hm
@@ -2640,7 +2640,7 @@ Ernst Waidele von Willingen	3W
 Ernst Waidelich	3p
 Ernst Walb	3ě
 Ernst Waldau	3a
-Ernst Waldbrunn	3Waǳ
+Ernst Waldbrunn	3Wa
 Ernst Waldemar Bauer	3c
 Ernst Walder	3a
 Ernst Waldinger	3W
@@ -2859,7 +2859,7 @@ Ernst Zinner	3c
 Ernst Zinsser	3r
 Ernst Zipfel	3W
 Ernst Zipperer	3p
-Ernst Zitelmann	3Wǵ
+Ernst Zitelmann	3W
 Ernst Zorin	3a
 Ernst Zorzotti	3EF
 Ernst Züllig	3E

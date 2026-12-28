@@ -29,7 +29,7 @@ Johann Georg Adalbert Hesselius	3W
 Johann Georg Adam	1m
 Johann Georg Agricola	3cy
 Johann Georg Ahle	3m
-Johann Georg Albini|Johann Georg Albinus	3Wmǵ
+Johann Georg Albini|Johann Georg Albinus	3Wm
 Johann Georg Albinus	3W
 Johann Georg Albrecht	3m
 Johann Georg Albrecht Höpfner	3WĔ
@@ -211,7 +211,7 @@ Johann Georg Kapfer	3s
 Johann Georg Keifflin	3m
 Johann Georg Keil	3W
 Johann Georg Kern	3s
-Johann Georg Kerner|Georg Kerner	3WĔǵ
+Johann Georg Kerner|Georg Kerner	3WĔ
 Johann Georg Keyßler	3Wcě
 Johann Georg Knappich	3p
 Johann Georg Knoll	3r
@@ -423,7 +423,7 @@ Johann Georg Zacheis	3p
 Johann Georg Zähndler	3p
 Johann Georg Zechner	3m
 Johann Georg Zell	3p
-Georges Zetter|Johann Georg Zetter	3Wǵ
+Georges Zetter|Johann Georg Zetter	3W
 Johann Georg Ziegler	3s
 Johann Georg Ziesenis	3p
 Johann Georg Ziesenis der Ältere	3p
@@ -531,7 +531,7 @@ Johann Gottfried Kneschke	3f
 Johann Gottfried Knöffler|Gottfried Knöffler	3s
 Johann Gottfried Köhler|Johann Gottfried Koehler	3ct
 Johann Gottfried Körner	3W
-Johann Gottfried Krause	3Wmǵ
+Johann Gottfried Krause	3Wm
 Johann Gottfried Krebs	3m
 Johann Gottfried Kumpf	3W
 Johann Gottfried Kuntsch	3mr
@@ -539,7 +539,7 @@ Johann Gottfried Lange	3r
 Johann Gottfried Langermann	3Ĕ
 Johann Gottfried Leonhardi	3cĔ
 Johann Gottfried Lohse	3r
-Johann Gottfried Ludwig Kosegarten	3Wěǵ
+Johann Gottfried Ludwig Kosegarten	3Wě
 Johann Gottfried Lukas Hagemeister	3Wa
 Johann Gottfried Martini	3p
 Johann Gottfried Melos	3W
@@ -607,7 +607,7 @@ Johann Gottfried Zunkel	3W
 Johann Gotthard Reinhold	3W
 Johann Gotthelf Böhmer	3W
 Johann Gotthelf Herzog	3W
-Johann Gotthelf Lindner	3Wfǵ
+Johann Gotthelf Lindner	3Wf
 Johann Gotthilf Jänichen	3m
 Johann Gotthilf Stritter	3ě
 Johann Gotthilf Vockerodt	3W
@@ -694,7 +694,7 @@ Johann Gottlieb Siegel	3W
 Johann Gottlieb Steeb	3Wc
 Johann Gottlieb Stegmann	3cft
 Johann Gottlieb Stemler	3WcyĔ
-Johann Gottlieb Stephanie|Gottlieb Stephanie	3Wamǵ
+Johann Gottlieb Stephanie|Gottlieb Stephanie	3Wam
 Johann Gottlieb Thill	3m
 Johann Gottlieb Tielke	3W
 Johann Gottlieb von Fabini	3Ĕ
@@ -702,7 +702,7 @@ Johann Gottlieb Waldin	3cft
 Johann Gottlieb Walter	3Ĕ
 Johann Gottlieb Wenig	3p
 Johann Gottlieb Wiedner	3m
-Johann Gottlieb Willamov	3Wǵ
+Johann Gottlieb Willamov	3W
 Johann Gottlieb Wolstein	3Ĕ
 Johann Gottlob Benjamin Pfeil	3W
 Johann Gottlob Bernstein	3Ĕ
@@ -776,7 +776,7 @@ Johann Grüwel	3W
 Johann Gryphiander	3W
 Johann Gualbert Raffalt	3p
 Johann Gualbert Reidinger	3W
-Jóhann Guðmundsson	3EFǯ
+Jóhann Guðmundsson	3EF
 Johann Gunert	3W
 Johann Gunetzrhainer	3r
 Johann Gungl	3hm

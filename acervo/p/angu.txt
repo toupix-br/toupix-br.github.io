@@ -1,11 +1,11 @@
-Anguela	3ȅ
+Anguela	3Ȃ
 Anguela Belous	3E
 Anguela Tsagayeva	3E
 Angueran Edjekpan	3EFǪ
 Angufi Mudasiri	3EF
-Anguiano	3ȅ
-Anguillara	3ȁ
-Anguita	3ȅ
+Anguiano	3Ȃ
+Anguillara	3Ǿ
+Anguita	3Ȃ
 Angula da Costa	3EFǪ
 Angula Shikongo	3E
 Angultimmarik Kreutzmann	3E
@@ -43,12 +43,11 @@ Angus Carmichael	3EF
 Angus Castle-Doughty	3a
 Angus Chan	3a
 Angus Charles Graham	3Wfě
-Angus Cheung	3Ǵ
 Angus Chisholm	3m
 Angus Chung	3E
 Angus Clark	3mu
 Angus Clarke	3E
-Angus Cloud	2aǴ
+Angus Cloud	2a
 Angus Cooper	3Eī
 Angus Cottrell	3E
 Angus Crichton	3E
@@ -74,7 +73,7 @@ Angus Edghill	3EN
 Angus Edmond	3EĬ
 Angus Ellis Taylor	3ct
 Angus Emmott	3cy
-Angus Eve	3CEFǯ
+Angus Eve	3CEF
 Angus Ewan Cameron	3c
 Angus Fairhurst	3ps
 Angus Finlay Hutton	3c
@@ -124,7 +123,7 @@ Angus Kernohan	3E
 Angus Kilkolly	3EFǬ
 Angus Kirkland	3E
 Angus Konstam	3Wě
-Angus Kuo	3amǴ
+Angus Kuo	3am
 Angus Lambie	3E
 Angus Lamond	3E
 Angus L. Bowmer	3a
@@ -134,7 +133,7 @@ Angus Lloyd	3Ee
 Angus Lovell	3E
 Angus Lyons	3EĬ
 Angus Mabey	3E
-Angus MacDonald	2EFmrǥǭ
+Angus MacDonald	2EFmrǥ
 Angus Macfadyen	2a
 Angus Macfarlane	3ě
 Angus MacFarlane-Grieve	3ESct
@@ -252,6 +251,5 @@ Angus Williams	3EĪ
 Angus Wilson	2W
 Angus Wright	3acyě
 Angus W. Thomson	3cy
-Angus Yam	3Ǵ
 Angus Yang	3a
 Angus Yeung	3a

@@ -1,6 +1,6 @@
 X10	3P
 X-12	3ep
-X-15	3fsƌ
+X-15	3fsƇ
 X-15 Alpha Mission	3gj
 X1 FLASH	3Ĕ
 X2	1egjpsăċĜ
@@ -8,15 +8,15 @@ X2000	3f
 X-23	3e
 X-24|Pantha	3pĥ
 X-25 javlja	3fđ
-X2: The Threat	3gjƏ
-X2: Wolverine's Revenge	3gjĜƎƏ
+X2: The Threat	3gjƊ
+X2: Wolverine's Revenge	3gjĜƉƊ
 X312 - Flight to Hell	3fĂ
 X360|XONE	3J
-X3: Reunion	3gjƏ
-X3: Terran Conflict	3gjƏ
+X3: Reunion	3gjƊ
+X3: Terran Conflict	3gjƊ
 X3 Trouble	3fĄ
 X-49	3e
-X4: Foundations	3gjƏ
+X4: Foundations	3gjƊ
 X500	3fĄ
 X64	3J
 linguagem de montagem x86|x86 assembly language	2P
@@ -24,7 +24,7 @@ Xabiertxo	3l
 Xabiroi	3J
 XACML	3P
 Xactika	3jk
-Xadrez com o Pequeno Fritz	3gjƏ
+Xadrez com o Pequeno Fritz	3gjƊ
 xadrez epistolar|correspondence chess	2jk
 Xadrez espacial|Raumschach	3jk
 xadrez hexagonal|hexagonal chess	2jk
@@ -32,12 +32,12 @@ xadrez para três jogadores|three-player chess	3jk
 xadrez tridimensional|three-dimensional chess	2jk
 Xagoroloi Bohudoor	3fā
 Xaihi	3v
-Xain'd Sleena	3gjƑ
+Xain'd Sleena	3gjƌ
 Xaizor	3v
 Xak I & II	3gjĠ
 Xak III: The Eternal Recurrence	3gjĠ
 Xak II: Rising of the Redmoon	3gjĠ
-Xak: The Art of Visual Stage	3gjĠġƎ
+Xak: The Art of Visual Stage	3gjĠġƉ
 Xak: The Tower of Gazzel	3gjĠ
 Xala	2flĂ
 Xal'atath	3v
@@ -50,30 +50,30 @@ Xa Lộ Không Đèn	3Ă
 Xalq qəzeti	3J
 Xam'd: Lost Memories	3Sad
 XANA	3eĄ
-Xanadu	2SgjruvĎĠŽƈƏ
-Xanadu Next	3gjĠƏ
+Xanadu	2SgjruvĎĠƃƊ
+Xanadu Next	3gjĠƊ
 Xanadu: The Marco Polo Musical	3u
 Xanagrams	3gj
 Xander	3pv
 Xander Cage	3p
 Xander Harris	3p
 Xandra	3v
-Xandra no Daibōken: Valkyrie to no Deai	3gjġƎƑ
+Xandra no Daibōken: Valkyrie to no Deai	3gjġƉƌ
 Xane	3v
 O Xangô de Baker Street|A Samba for Sherlock	2flăĊ
 Xanh mãi đồi trà	3ă
-Xanny	3ƀ
+Xanny	3ž
 Xanth	3ę
 Xanthe Canning	3p
 Xanthippe’s Daughters	3l
 Xanthippi Alevizou	3p
 Xanto: Novelucha libre	3l
 Xanxus	3e
-XAOC	3gjƏ
+XAOC	3gjƊ
 Xaphania	3p
 Xardas	3v
-Xardion	3gjġƎƑ
-Xargon	3gjƑ
+Xardion	3gjġƉƌ
+Xargon	3gjƌ
 Xarom	3gj
 Xaropinho	3p
 Xatax	3gj
@@ -94,43 +94,43 @@ XAZSA	3M
 XB-1	3J
 XBase++	3P
 XBasic	3P
-X: Beyond the Frontier	3gjƏ
-XBill	3gjąƏ
+X: Beyond the Frontier	3gjƊ
+XBill	3gjąƊ
 XBIZ	2J
 XBlade	3M
-X-Blades	3gjĜƏƑ
-X-Bladez: Inline Skater	3gjĜƐ
-XBlast	3gjƏ
-Xblaze Code: Embryo	3gjĜƏ
-Xblaze Lost: Memories	3gjĜƏ
+X-Blades	3gjĜƊƌ
+X-Bladez: Inline Skater	3gjĜƋ
+XBlast	3gjƊ
+Xblaze Code: Embryo	3gjĜƊ
+Xblaze Lost: Memories	3gjĜƊ
 XBLite	3P
 XBoard	3gj
 X-Bomber	3Srĕ
-Xbox Fitness	3gjƏ
+Xbox Fitness	3gjƊ
 Xbox Magazine Ufficiale	3J
-Xbox Music Mixer	3gjƏ
+Xbox Music Mixer	3gjƊ
 Xbox World	3J
 Xəbərçi	3Sr
 XC Programming Language|XC	3P
 XcalableMP	3P
 Xcalibur	3Sd
-XCar: Experimental Racing	3gjĞƏƐ
-X caso	3Ɔ
-XChange	2SfgjrsăĔƏ
-X-Change 2	3gjƏ
-X Change Alternative 2	3gjƏ
+XCar: Experimental Racing	3gjĞƊƋ
+X caso	3Ɓ
+XChange	2SfgjrsăĔƊ
+X-Change 2	3gjƊ
+X Change Alternative 2	3gjƊ
 X-COM	3gjk
-XCOM 2	2gjĜĠƎƏ
+XCOM 2	2gjĜĠƉƊ
 X-COM: Alliance	3gj
-X-COM: Apocalypse	3gjƏ
-XCOM: Chimera Squad	3gjƏ
-XCOM: Enemy Unknown	2gjąĜƏ
-XCOM: Enemy Within	3gjąĜĠƏ
-X-COM: Enforcer	3gjğƏ
-X-COM: Genesis	3gjƏ
-X-COM: Interceptor	3gjƏ
+X-COM: Apocalypse	3gjƊ
+XCOM: Chimera Squad	3gjƊ
+XCOM: Enemy Unknown	2gjąĜƊ
+XCOM: Enemy Within	3gjąĜĠƊ
+X-COM: Enforcer	3gjğƊ
+X-COM: Genesis	3gjƊ
+X-COM: Interceptor	3gjƊ
 X Company	3Sr
-X-COM: Terror from the Deep	3gjĜƏ
+X-COM: Terror from the Deep	3gjĜƊ
 Xconq	3gj
 XCore XS1	3P
 The X Creatures	3Sr
@@ -141,22 +141,22 @@ X-Cutioner	3e
 XCY	3P
 X-Day	2Mgj
 Xdeal	3fĄ
-XDefiant	2gjĜğƏ
+XDefiant	2gjĜğƊ
 X Dekho	3f
-XD: Love. Dance. Music	3gjƏ
+XD: Love. Dance. Music	3gjƊ
 XDR	3gjġ
 X Drake	3v
 X-DuckX	3Sd
 Xebat	3J
 Xeethra	3l
 Xehanort	3v
-Xel	3gjĜĠƎƏƑ
+Xel	3gjĜĠƉƊƌ
 Xellos	3ep
 Xélucha and Others	3lę
 Xemcel	3v
 Xemnas	3v
 Xena: Warrior Princess	2gjkĜ
-Xena: Warrior Princess - Death in Chains	3gjƏ
+Xena: Warrior Princess - Death in Chains	3gjƊ
 Xenia	2fĄ
 Xenia: Confessions of a Hauler	3fĄ
 Xenia Daily Gazette	3J
@@ -166,43 +166,43 @@ Xenien	3l
 Xennials	3f
 Xeno	3fgjs
 Xenoa	3fsăċ
-Xenoblade Chronicles 2	2gjĠƎ
-Xenoblade Chronicles 3	3gjĠƎ
-Xenoblade Chronicles 3D	3gjƎ
+Xenoblade Chronicles 2	2gjĠƉ
+Xenoblade Chronicles 3	3gjĠƉ
+Xenoblade Chronicles 3D	3gjƉ
 Xenoblade Chronicles 3: Future Redeemed	3gj
-Xenoblade Chronicles: Definitive Edition	3gjĠƎ
-Xenoblade Chronicles X	2gjĠƎ
-Xenoblade Genesis	3gjĠƎ
+Xenoblade Chronicles: Definitive Edition	3gjĠƉ
+Xenoblade Chronicles X	2gjĠƉ
+Xenoblade Genesis	3gjĠƉ
 Xenocide	2gjlĚ
-Xenocracy	3gjĜğƏ
-Xeno Crisis	3gjĜġƎƏ
+Xenocracy	3gjĜğƊ
+Xeno Crisis	3gjĜġƉƊ
 Xenogears	2gjĜĠ
-Xenogenesis	3fsƊ
+Xenogenesis	3fsƅ
 Xenomorph	3gjĠ
 Xenon	2MSegjrvĜ
 Xenon: 199X R	3M
 Xenon 2: Megablast	3gjġ
-Xenonauts	3gjƏ
-Xenonauts 2	3gjƏ
+Xenonauts	3gjƊ
+Xenonauts 2	3gjƊ
 Xenon: Mugen no Shitai	3gj
-Xenon Racer	3gjĜĞƎƏƐ
+Xenon Racer	3gjĜĞƉƊƋ
 Xenon Ranger	3gj
-Xenophage: Alien Bloodsport	3gjĝƏ
-Xenophobe	3gjġƎƑ
-Xenos	3MgjƑ
+Xenophage: Alien Bloodsport	3gjĝƊ
+Xenophobe	3gjġƉƌ
+Xenos	3Mgjƌ
 Xenosaga Episode I: Der Wille zur Macht|Xenosaga Episode I	3gjĜĠ
 Xenosaga Episode II	3gjĜĠ
 Xenosaga Episode III: Also Sprach Zarathustra|Xenosaga Episode III	3gjĜĠ
 Xenosaga Freaks	3gjĜ
-Xenosaga I & II	3gjĠƎ
+Xenosaga I & II	3gjĠƉ
 Xenosaga: Pied Piper	3gj
 Xenosaga: The Animation	3Sad
 Xenovia Quarta	3e
-Xeodrifter	3gjƎƏ
-Xeonjia	3gjąĠƏ
+Xeodrifter	3gjƉƊ
+Xeonjia	3gjąĠƊ
 Xeque-Mate|Lucky Number Slevin	2hrăċ
-Xerd no Densetsu	3gjƎ
-Xerd no Densetsu II	3gjƎ
+Xerd no Densetsu	3gjƉ
+Xerd no Densetsu II	3gjƉ
 Os Xeretas|The Snoopers	3bfă
 Xerife J.W. Pepper|Sheriff J.W. Pepper	3p
 Xerife Woody|Woody	3ep
@@ -213,14 +213,14 @@ Xerxes Break	3e
 Xerx Lugner	3e
 XE-TU	3Sr
 Xever Montes	3epv
-XEvil	3gjƏ
-Xevious	2gjġƎ
+XEvil	3gjƊ
+Xevious	2gjġƉ
 Xevious 3D/G	3gjĜ
 Xevious: Fardraut Saga	3gj
 Xevious Resurrection	3gjĜ
 Xexex	3gj
-Xexyz	3gjġƎ
-XF5700 Mantis	3gjƏ
+Xexyz	3gjġƉ
+XF5700 Mantis	3gjƊ
 The X Factor|Factor X	1SrĔ
 X Factor|X Factor Sverige	1JSrĉĚ
 X Factor Adria	3Sr
@@ -241,7 +241,7 @@ X Factor Malta	3Ĕ
 The X Factor Philippines	3Sr
 The X Factor SA	3Sr
 The X Factor, season 1	3Ĕ
-The X Factor Sing	3gjĜƏ
+The X Factor Sing	3gjĜƊ
 The X Factor Thailand	3Sr
 The X Factor, XSeer Al Najah	3Sr
 X-Faktor	3Sr
@@ -251,22 +251,22 @@ The X-Files	1sċ
 The X-Files Board Game	3jk
 The X-Files Collectible Card Game	3jk
 The X-Files: Deep State	3gją
-The X-Files Game	3gjĜƏ
+The X-Files Game	3gjĜƊ
 The X-Files: Goblins	3Ě
 The X-Files: I Want to Believe	2fsăċđ
 The X-Files: Resist or Serve	3gjĆĜ
 The X-Files, season 10	2Sr
 The X-Files Trivia Game	3jk
-The X-Files: Unrestricted Access	3gjĜƏ
+The X-Files: Unrestricted Access	3gjĜƊ
 Xfire	2J
-The X-Fools	3gjƏ
+The X-Fools	3gjƊ
 The X from Outer Space	3fĂ
 X Games 3D: The Movie	3ă
-X Games SnoCross	3gjąĞƐ
-X-GIRL	3gjƏ
-X Gon' Give It to Ya	3ſ
-X Gon' Give It to Ya Again	3Ɔ
-XGRA: Extreme G Racing Association	3gjĜĞƎƏƐ
+X Games SnoCross	3gjąĞƋ
+X-GIRL	3gjƊ
+X Gon' Give It to Ya	3Ž
+X Gon' Give It to Ya Again	3Ɓ
+XGRA: Extreme G Racing Association	3gjĜĞƉƊƋ
 X'Hal	3ĥ
 XHarbour	3P
 XHDRbZ	3Scr
@@ -274,10 +274,10 @@ Xi	3gjĜ
 Xia dao lian meng|The Adventurers	3fĄċ
 Xia dao zheng chuan	3ā
 Xiagu Danxin	3l
-Xiah	3gjƀƅ
+Xiah	3gjƀ
 Xiahou Yang Suanjing	3l
 Xialing	3p
-Xiama	3gjƏ
+Xiama	3gjƊ
 Xiandai Hanyu Guifan Cidian	3l
 Xiandai wenxue	3J
 Xianfo Qizong	3l
@@ -308,7 +308,7 @@ Xiaolan	3e
 Xiaolin Chronicles	3Sd
 Xiaolingtong Manyou Weilai	3Ě
 Xiaolin Guangji	3l
-Xiaolin Showdown	2gjĜƎƏƑ
+Xiaolin Showdown	2gjĜƉƊƌ
 Xiao Lon	3v
 Xiao Mei	3fĄ
 Small Section Prajñāpāramitā Sūtra|Xiaŏpĭn Bānruòbōluómì Jīng	3l
@@ -325,10 +325,10 @@ Xiao Yi Obtaining the Lanting Manuscript	3q
 Xiao Zhuang Epic	3Sr
 Xiaying Xianzong	3Sr
 Xica da Silva	2fhrĊ
-Xicatrice	3gjĜĠƎ
+Xicatrice	3gjĜĠƉ
 Xiccarph	3lę
 Cyclo|Xích lô	2fā
-Xico's Journey	3fƍ
+Xico's Journey	3fƈ
 Xicu'l toperu	3fāĊ
 The Xi Effect	3l
 Xie ji bian fang shu	3l
@@ -336,13 +336,13 @@ Xie Lian	3e
 Xigbar	3v
 Xi Hu Meng Xun	3l
 XIIa	3fĄĊ
-XIII	2fgjpĄĊĜğƎƏ
-XIII Century	3gjƏ
-XIII Century: Death or Glory	3gjƏ
+XIII	2fgjpĄĊĜğƉƊ
+XIII Century	3gjƊ
+XIII Century: Death or Glory	3gjƊ
 XIII: Le Complot	3jk
 XIII: The Conspiracy	3f
 XIII: The Series	3Sr
-XIIZEAL|XII Stag	3gjĜƏ
+XIIZEAL|XII Stag	3gjĜƊ
 Xijing Zaji	3l
 Xi Jinping: A Governança da China|The Governance of China	3l
 Xi Lian	3fā
@@ -363,7 +363,7 @@ Xingming guizhi	3l
 Xingqiu	3v
 Xingshi Yinyuan Zhuan	3l
 Xingsuzhai zaji	3l
-Xing: The Land Beyond	3gjĜƏƑ
+Xing: The Land Beyond	3gjĜƊƌ
 Xingu	3fĄ
 Xingu Cariri Caruaru Carioca	3bfĄ
 Xingxing	3e
@@ -405,7 +405,7 @@ Xishan Qin Kuang	3l
 Xi Shi	3o
 Xi Shih	3Sr
 X Isle	3lĚ
-X-It	3gjƏ
+X-It	3gjƊ
 An Xiushi	3p
 Xiu Xiu's Men	3Sr
 Xiu Xiu: The Sent Down Girl	3fā
@@ -417,73 +417,73 @@ Xiyou lu	3l
 Xi yu fan guo zhi	3l
 X Japan - Virtual Shock 001	3gj
 X-Kai	3M
-X-Kaliber 2097	3gjġƎƑ
-X-Kid	3ƀ
+X-Kaliber 2097	3gjġƉƌ
+X-Kid	3ž
 XL	3P
 The X-Large	3Ą
 X-Large	3fĄĎ
 The X-Life	3SrĔ
 XLNT	3P
-XLogical	3gjƏ
+XLogical	3gjƊ
 XLR8	3e
 XLR8R	3J
 XLTV	3Sr
 X-Man	2Sgjrĕġ
-X Marks the Spot	3fƌ
+X Marks the Spot	3f
 Xmas Story	3Ĉ
-X-Men	1agjsąċĜġƏ
+X-Men	1agjsąċĜġƊ
 X-Men: The Animated Series|X-Men	2Sd
 X-Men 2: Battle	3gj
 X-Men 2: Clone Wars	3gjġ
 X-Men '97	2Sd
 X-Men: Apocalipse|X-Men: Apocalypse	1sĄ
-X-Men: Children of the Atom	2gjĜĝƏ
+X-Men: Children of the Atom	2gjĜĝƊ
 X-Men: Dias de um Futuro Esquecido|X-Men: Days of Future Past	1sĄċďđ
-X-Men: Destiny	3gjĜƎƏ
+X-Men: Destiny	3gjĜƉƊ
 X-Men: First Class	1sĄċ
 X-Men: Gamesmaster's Legacy	3gj
 X-Men: God Loves, Man Kills	3l
 X-Men II: The Fall of the Mutants	3gjĠ
-X-Men Legends	3gjĜĠƎƏ
-X-Men Legends II: Rise of Apocalypse	3gjĜĠƎƏ
-X-Men: Madness in Murderworld	3gjƑ
+X-Men Legends	3gjĜĠƉƊ
+X-Men Legends II: Rise of Apocalypse	3gjĜĠƉƊ
+X-Men: Madness in Murderworld	3gjƌ
 X-Men Mangá|X-Men: The Manga	3M
-X-Men: Mojo World	3gjġƑ
-X-Men: Mutant Academy	3gjĜĝƎ
+X-Men: Mojo World	3gjġƌ
+X-Men: Mutant Academy	3gjĜĝƉ
 X-Men: Mutant Academy 2	3gjĜĝ
-X-Men: Mutant Apocalypse	3gjġƎƑ
-X-Men: Mutant Wars	3gjƎ
-X-Men: Next Dimension	3gjĜĝƎƏ
+X-Men: Mutant Apocalypse	3gjġƉƌ
+X-Men: Mutant Wars	3gjƉ
+X-Men: Next Dimension	3gjĜĝƉƊ
 X-Men Origens: Wolverine|X-Men Origins: Wolverine	1săċ
-X-Men Origins: Wolverine	3gjĜƎƏƑ
-X-Men: Reign of Apocalypse	3gjƎ
+X-Men Origins: Wolverine	3gjĜƉƊƌ
+X-Men: Reign of Apocalypse	3gjƉ
 X-Men #94	3J
 X-Men: The Last Stand	1săċ
 X-Men: The Last Stand - Mind Maze	3gj
-X-Men: The Official Game	3gjĜƎƏƑ
-X-Men: The Ravages of Apocalypse	3gjğƏ
+X-Men: The Official Game	3gjĜƉƊƌ
+X-Men: The Ravages of Apocalypse	3gjğƊ
 X-Men vs. Street Fighter	2gjĜĝ
-X-Men: Wolverine's Rage	3gjƎ
+X-Men: Wolverine's Rage	3gjƉ
 XML	1P
 XML Sapiens	3P
 XUL|XML User Interface Language	2v
-X-Morph: Defense	3gjĜƎƏ
-X-Moto	2gjƏƑ
-X Motor Racing	3gjƏƐ
-X Moves	3Ɔ
+X-Morph: Defense	3gjĜƉƊ
+X-Moto	2gjƊƌ
+X Motor Racing	3gjƊƋ
+X Moves	3Ɓ
 XMTC	3P
 X Multiply	3gj
-X My Heart	3ƀ
-XNA Racer	3gjĞƏƐ
+X My Heart	3ž
+XNA Racer	3gjĞƊƋ
 Xneen	3p
 X: Night of Vengeance	3fĄ
-X-Note	3gjƏƑ
-XO	3ěƆ
+X-Note	3gjƊƌ
+XO	3ěƁ
 Xoca	3fĄČ
 Xochicuicatl cuecuechtli	3o
 Xochitl	3e
 XOD	3P
-X Offender	3Ž
+X Offender	3Ż
 Xógum|Shōgun	2l
 Xojo	3P
 XO, Kitty	2NSr
@@ -493,7 +493,7 @@ Xombie	3Sd
 Xóm nước đen	3Sr
 Xone of Contention	3lęĚ
 Xonix	3gj
-Xonotic	2gjğƏ
+Xonotic	2gjğƊ
 Xonox	3gj
 X Operations	3gjğ
 XOR	3gj
@@ -502,28 +502,28 @@ Xornal	3J
 Xornal de Galicia	3J
 Xosha James	3p
 XOTcl	3P
-Xotic	3gjƏ
+Xotic	3gjƊ
 Xou da Xuxa	3Sr
 X-Out	3gj
 XOX Betsey Johnson	3SrĔ
-XOXO	3fĄƅ
+XOXO	3fĄƀ
 XOXO EXO	3SrĔĕ
-Xpand Rally	3gjƏƐ
-Xpand Rally Xtreme	3gjĞƏƐ
+Xpand Rally	3gjƊƋ
+Xpand Rally Xtreme	3gjĞƊƋ
 X-Paroni	3fĊ
 X-perimental	3Sr
-Xpert Eleven	3gjĠƐ
+Xpert Eleven	3gjĠƋ
 X-Perts	3gjġ
-XPilot	3gjƏ
+XPilot	3gjƊ
 Xpiose	3gj
 XPL	3P
 XPL0	3P
-X-Plane	2ąƏ
-X-Plane 11	3gjƏ
-X-Plane 12	3gjƏ
+X-Plane	2ąƊ
+X-Plane 11	3gjƊ
+X-Plane 12	3gjƊ
 X-Plane Airliner	3gją
 X-Play	3Sr
-Xplora1: Peter Gabriel's Secret World	3gjƏƑ
+Xplora1: Peter Gabriel's Secret World	3gjƊƌ
 XPM	3Sr
 X-PO	3v
 X-PO: 2089 Cyber Revolution	3gjĜ
@@ -546,36 +546,36 @@ The X-Rays	2fs
 X-Rays in obstetrics	3f
 X Ray- The Inner Image	3fĄ
 XRDS	3J
-X Rebirth	3gjƏ
-Xross Scramble	3gjƏ
+X Rebirth	3gjƊ
+Xross Scramble	3gjƊ
 The X's	3Sr
-XS	2egjğĥƏ
-XS Airboat Racing	3gjĜĞƐ
+XS	2egjğĥƊ
+XS Airboat Racing	3gjĜĞƋ
 XSB	3P
-X-Scape	2gjğƀ
+X-Scape	2gjğ
 Xscape: Still Kickin' It	3Sr
 X#	3P
 The X Show	3Sr
-X si volvemos	3Ƈ
-XS Junior League Football	3gjĜƐ
-XS Junior League Soccer	3gjĜƐ
+X si volvemos	3Ƃ
+XS Junior League Football	3gjĜƋ
+XS Junior League Soccer	3gjĜƋ
 XSkat	3gj
 X's & O's	3făĊ
 X-Squad	3gjĜ
 XS: The Worst Size	3făĊ
-Xsyon	3gjƏ
-XT4S1S	3Ƈ
+Xsyon	3gjƊ
+XT4S1S	3Ƃ
 The Xtacles	3ć
 XTC: This Is Pop	3Ą
 Xtend	3P
-X-Tension	3gjƏ
+X-Tension	3gjƊ
 X-Terminator	3gj
-X the Ball starring Mimo-Man	3gjƐ
+X the Ball starring Mimo-Man	3gjƋ
 Inimigo X|x the eliminator	3p
 X - The eXploited	3fĄđ
 X - The Last Moment	3fĄċ
 X, The Life and Times of Malcolm X	3o
-X: The Man with the X-Ray Eyes	2fstƌ
+X: The Man with the X-Ray Eyes	2fstƇ
 X: The Unheard Music	3fĀ
 X the Unknown	3fst
 Xtinction: Predator X	3Ą
@@ -585,12 +585,12 @@ X-tra Absurd	3Ċ
 Xtreme	3f
 Xtreme 4x4	3Ĕ
 X-Treme Close-Up	3fā
-X-treme Express	3gjĜĞƐ
-Xtreme Racing	3gjĞƐ
+X-treme Express	3gjĜĞƋ
+Xtreme Racing	3gjĞƋ
 Xtreme Rally	3gj
-Xtreme Sports	3gjƎƏƐ
+Xtreme Sports	3gjƉƊƋ
 Xtreme Trouble	3ă
-Xtreme Wheels	3gjƎ
+Xtreme Wheels	3gjƉ
 XtremPC	3J
 Xtrems	3ă
 X-Tris	3gj
@@ -598,22 +598,22 @@ Xtro	3fstĀ
 Xtro 3: Watch the Skies	3fstā
 Xtro II: The Second Encounter	3fstā
 Xu	3p
-Xuan Dou Zhi Wang	3gjĝƏ
+Xuan Dou Zhi Wang	3gjĝƊ
 On the Mysterious Matrix|Xuangang Lun	3l
 Xuân hạ thu đông rồi lại xuân	3Sr
 Xuanhe Bogutulu	3l
 Xuanhe Fengshi Gaoli Tujing	3l
 The Star Gauge|Xuánjī Tú	3l
-Xuānyuán Jiàn Wàizhuàn: Cāng Zhī Tāo	3gjĠƏ
+Xuānyuán Jiàn Wàizhuàn: Cāng Zhī Tāo	3gjĠƊ
 Xuan-Yuan Sword	3gj
-Xuan-Yuan Sword 3: The Scar of the Sky	3gjĠƏ
+Xuan-Yuan Sword 3: The Scar of the Sky	3gjĠƊ
 Xuan Yuan Sword Luminary	3Sad
 Xuan-Yuan Sword: Scar of Sky	3Sr
-Xuan-Yuan Sword: The Cloud of Han	3gjĠƏ
-Xuan-Yuan Sword: The Clouds Faraway	3gjĠƏ
-Xuan-Yuan Sword: The Gate of Firmament	3gjĠƏ
-Xuan-Yuan Sword V	3gjĠƏ
-Xuan-Yuan Sword VII	3gjĜĠƎƏ
+Xuan-Yuan Sword: The Cloud of Han	3gjĠƊ
+Xuan-Yuan Sword: The Clouds Faraway	3gjĠƊ
+Xuan-Yuan Sword: The Gate of Firmament	3gjĠƊ
+Xuan-Yuan Sword V	3gjĠƊ
+Xuan-Yuan Sword VII	3gjĜĠƉƊ
 Xuanzang	2fpĄ
 Xuanzang’s Translation of the Mahāyāna-samgraha|Shè Dàchéng Lùn Běn	3l
 Xuanzhenzi	3l
@@ -624,7 +624,7 @@ Xueiv	3fĀ
 Xue Wang	3e
 Xue Yang	3e
 Xueyi	3v
-X última vez	3Ƈ
+X última vez	3Ƃ
 Xunzi	3l
 Xuoi nguoc duong tran	3fă
 Black Cactus|Xương rồng đen	3ā
@@ -632,7 +632,7 @@ XUpdate	3P
 Xurzærin	3J
 Xu Shaoyong	3v
 Xuthal of the Dusk	3lę
-Wenwu|Xu Wenwu	3pƓ
+Wenwu|Xu Wenwu	3pƎ
 Xuxa	3Sr
 Xuxa Abracadabra	3fă
 Xuxa e o Tesouro da Cidade Perdida|Xuxa and the Lost City Treasure	3fă
@@ -661,24 +661,23 @@ XX: Beautiful Beast	3ā
 XX: Beautiful Hunter	3fā
 XX: Beautiful Prey	3ā
 XXI	3J
-XXL|XXLckci	2JfāăĊžƈ
+XXL|XXLckci	2JfāăĊƃ
 XXL-Double Extra Large	3ă
 XX Mission	3gj
-xx na Kanojo no Tsukurikata	3gjƏ
+xx na Kanojo no Tsukurikata	3gjƊ
 XX of the Dead	3gj
 XXS – Extra Extra Small	3Sr
-X X X	3ƀ
 ×××HOLiC|xxxHolic	2M
 XxxHolic	2Sfrďĕ
 xxxHolic: A Midsummer Night's Dream	3făď
-XXXO	3ƀ
+XXXO	3ž
 XX/XY	2fă
 XXY	2fă
 X+Y	1JMSdfrāĄ
 X+Y=0	3Ā
 XY anatomy of a boy	3fă
-Xyanide	3gjƏ
-Xyanide: Resurrection	3gjĜƏ
+Xyanide	3gjƊ
+Xyanide: Resurrection	3gjĜƊ
 Xyber 9: New Dawn	3Sd
 Xybots	3gj
 XY Chelsea	3fĄ
@@ -688,7 +687,7 @@ XY history	3Sr
 Xyler	3e
 Xyllomer	3gj
 Xylo Forbartz	3e
-X You	3ƀ
+X You	3ž
 Xyphoes Fantasy	3gj
 Xyphus	3gjĠ
 Xypna, Vasili!	3Ċ
@@ -696,6 +695,6 @@ Xyron	3gj
 The XYY Man	3Sr
 XYZ	2Sfră
 Xyzolog	3gj
-X-Zone	2SgjrġƎ
+X-Zone	2SgjrġƉ
 XZR	3gjĠ
 XZR II	3gjĠ

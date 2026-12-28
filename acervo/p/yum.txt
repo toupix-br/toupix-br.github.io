@@ -9,7 +9,7 @@ Yuma Edo	3EN
 Yu Maekawa	3acy
 Yuma Fujii	3EK
 Yuma Fujino	3E
-Yuma Fujita	3EFǬǯ
+Yuma Fujita	3EFǬ
 Yuma Fukumoto	3EĮ
 Yuma Funabashi	3EFǬ
 Yuma Grimm	3E
@@ -25,9 +25,9 @@ Yuma Imagawa	3EĮ
 Yuma Ishibashi	3EK
 Yuma Ishigaki	3a
 Yuma Kagiyama	2E
-Yuma Kamei	3aǲ
+Yuma Kamei	3a
 Yūma Kametani	3a
-Yuma Kato	3EFaǬǯ
+Yuma Kato	3EFaǬ
 Yuma Kawamori	3EFǬǮ
 Yūma Kawashima	3m
 Yū Maki	3W
@@ -63,7 +63,7 @@ Yuma Nakayama w/B.I.Shadow	3m
 Yu Man-gyun	3EK
 Yuma Nishimura	3EK
 Yuma Nishizawa	3Eī
-Yuman Jo	3EFǬǯ
+Yuman Jo	3EFǬ
 Yūma Noguchi	3EK
 Yūmao	3Wm
 Yuma Obata	3EFǬ
@@ -81,7 +81,7 @@ Yū Maruyama	3a
 Yūma Sanada	3a
 Yūma Sasano	3a
 Yuma Segev|Yoma Segev	3s
-Yumashev	3ȇ
+Yumashev	3Ȅ
 Yū Mashima	3a
 Yūma Sugimoto	3E
 Yuma Suwa	3EFǬ
@@ -95,7 +95,7 @@ Yuma Tongu	3EĮ
 Yūma Tonoshiro	3a
 Yūma Tsuboi	3E
 Yūma Tsugata	3s
-Yuma Tsujioka	3EFǬǭ
+Yuma Tsujioka	3EFǬ
 Yū Matsumoto	3E
 Yū Matsumura	3a
 Yū Matsunaga	3amĨ
@@ -148,9 +148,9 @@ Yu Mei-Wah	3a
 Yu Meiwen	3cl
 Yu Mei Xu	3cly
 Yumeji Matsufuji	3Om
-Yumeji Takehisa	3Wpǵ
+Yumeji Takehisa	3Wp
 Yumeji Tsukioka	3a
-Yumeka	3ȋ
+Yumeka	3Ȉ
 Yumeka Asō	3a
 Yumeka Chujo	3E
 Yume Kamada	3EK
@@ -167,7 +167,7 @@ Yumeki Kurosawa	3E
 Yume Kitagawa	3a
 Yume Kitamura	3Eī
 Yume Kitasei	3W
-Yumeki Yokoyama	3EFǬǮ
+Yumeki Yokoyama	3EFǬ
 Yumeki Yoshinaga	3EFǬ
 Yumeko Aizome	3a
 Yumeko Akiba	3EFjǬ
@@ -189,7 +189,7 @@ Yumemiru Adolescence	3mĐ
 Yume Miyamoto	3a
 Yume Mizusawa	3W
 Yume Moses	3EaīǴ
-Yume Nagasawa	3EFjǬǮ
+Yume Nagasawa	3EFjǬ
 Yumena Koizumi	3E
 Yumena Yanai	3aǴ
 Yumena Yokosuka	3m
@@ -197,7 +197,7 @@ Yu Menglong	2am
 Yu Menglun	3c
 Yumeng Xin	3ad
 Yu Mengyu	3E
-Yumeno	3ȃ
+Yumeno	3Ȁ
 Yumeno Kishimoto	3m
 Yumeno Kyūsaku	3Wǵ
 Yumeno Misato	3am
@@ -212,7 +212,7 @@ Yume Ōshio	3a
 Yumeru Akanezawa	3m
 Yume Saitō	3a
 Yume Sakanashi	3a
-Yume Shinjō	3amĨǴ
+Yume Shinjō	3amĨ
 Yume Shinohara	3a
 Yume Shintaku	3a
 Yume Suzuki	3clm
@@ -223,7 +223,7 @@ Yume Tsujidō	3W
 Yu.M. Frolov	3cy
 Yumi	3mǴ
 Yumi Adachi	2ENamǴ
-Yumia Fujisaki	3aǴ
+Yumia Fujisaki	3a
 Yumi Agawa	3a
 Yumi Aikawa	3Om
 Yūmi Akamatsu	3a
@@ -238,8 +238,7 @@ Yumi Azusa	3am
 Yumica	3m
 Yumi Charraut	3e
 Yumi Chung	3am
-Yumie	3ȋ
-Yumie Akimoto	3Ǵ
+Yumie	3Ȉ
 Yumie Funayama	3E
 Yumi Egami|Yumi Maruyama	3EV
 Yumi Egawa	3a
@@ -290,7 +289,7 @@ Yumi Kameyama	3a
 Yūmikan	3W
 Yumi Kanai	3a
 Yumika Noguchi	3E
-Yūmi Kasai	3mǴ
+Yūmi Kasai	3m
 Yumika Tajima	3a
 Yumi Katsura	3e
 Yumi Kawaguchi	3m
@@ -436,7 +435,7 @@ Yumi Maruyama	3Ǵ
 Yumi Matsuo	3W
 Yumi Matsuoka	3a
 Yumi Matsutani	3m
-Yumi Matsutoya	3mĒĨķǾ
+Yumi Matsutoya	3mĒĨķ
 Yumi Matsuzawa	3m
 Yumi Mitani	3a
 Yumi Miyakawa	3E
@@ -472,7 +471,7 @@ Shao Yu-ming|Yu-ming Shao	3ě
 Yu Mingshi	3W
 Yu Mingxin	3c
 Yu-Ming Yang	3EKcy
-Yu Mingzhen	3Wǵ
+Yu Mingzhen	3W
 Yumin Ha	3e
 Yu Min-hwa	3ET
 Yūmi Niwa	3EK
@@ -488,7 +487,7 @@ Yu Minzhong	3W
 Yumi Obe	2EFjǬǮ
 Yumi Ogura	3Eǰ
 Yumi Ohka	3Eamǰ
-Yumioka	3ȃ
+Yumioka	3Ȁ
 Yumi Okada	3m
 Yumi Okamura	3EK
 yumi okazawa	3WĴ
@@ -583,7 +582,7 @@ Yummie	3m
 Yummy	3Dm
 Yummy Bingham	3m
 The Yummy Fur	3m
-Yumna	3Ȍ
+Yumna	3ȉ
 Yumna Al-Eid	3W
 Yumna Kassab	3W
 Yumna Marwan	3ad
@@ -605,7 +604,7 @@ Yū Morita	3mĨ
 Yū Moriya	3a
 Yū Moriyama	3a
 Yū Moroboshi	3W
-Yumoto	3ȃ
+Yumoto	3Ȁ
 Yū Motosuna	3EĬ
 Yum Soemarsono	3c
 Yum-Tong Siu	3ct

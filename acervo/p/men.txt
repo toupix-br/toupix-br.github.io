@@ -32,7 +32,7 @@ Menachem Falek	3W
 Menachem Finkelstein	3ĝ
 Menachem Fisch	3f
 Menachem Friedman	3ě
-Menachem Froman	3Wǵ
+Menachem Froman	3W
 Menachem Goren	3c
 Menachem Gueffen	3p
 Menachem Gutman	3cy
@@ -44,7 +44,7 @@ Menachem Kipnis	3Wm
 Menachem Klein	3m
 Menachem Lemberger	3p
 Menachem Lewin	3c
-Menachem Lorberbaum	3Wěǵ
+Menachem Lorberbaum	3Wě
 Menachem Magidor	3ct
 Menachem Marcus	3W
 Menachem Meir	3m
@@ -88,9 +88,9 @@ Menaém ben Judá|Menahem ben Judah	3ǻ
 Menaf Osman	3W
 Menahan Street Band	3m
 Menahem Ben	3Wǵ
-Menahem ben Aaron ibn Zerah	3WǵǼ
+Menahem ben Aaron ibn Zerah	3WǼ
 Menahem ben Jacob of Worms	3m
-Menahem ben Saruq	3Wfǵ
+Menahem ben Saruq	3Wf
 Menahem Bensussan	3hmĨ
 Menahem Blondheim	3ě
 Menahem Breuer	3m
@@ -132,17 +132,17 @@ Menakshee Totah	3Eī
 Menalces of Elis	3E
 Menalces of Opus	3EU
 Menaldi Rasmin	3Ĕ
-Menaldo	3ȅ
+Menaldo	3Ȃ
 Menalippus	3rǻ
 Mena Loheni	3e
 Mena Massoud	2am
 Men Among Animals	3m
-Menandro|Menander	1Wsǵǻȍ
-Menander	2fǻȉ
+Menandro|Menander	1WsǵǻȊ
+Menander	2fǻȆ
 Menandro I|Menander I	2ǻ
 Menander of Ephesus	3ěǻ
 Menander of Thessaly	3E
-Menandro Protetor|Menander Protector	2Wěǵ
+Menandro Protetor|Menander Protector	2Wě
 Menandro Retor|Menander Rhetor	3ǻ
 Menandro Minahim	3Ĕĳ
 Menandro Rodrigues Fontes	3ĳ
@@ -154,18 +154,18 @@ Ménard|André Ménard	3ĝ
 Menas	3ǻ
 Mena Scatchard	3Eī
 Mena Schoenfeld	3ps
-Menaše	3ȇ
+Menaše	3Ȅ
 Menasha Skulnik	3a
 Menashe Amir	3W
 Menashe Duvshani	3W
-Menashe Halpern	3Wǵ
+Menashe Halpern	3W
 Menasheh Idafar	3EP
 Menasheh Salman Shahrabani	3W
 Menasheh Unger	3W
 Menashe Kadishman	3ps
 Menashe Levin	3W
 Menashe Lev-Ran	3hm
-Menashe Lustig	3WaǳǶ
+Menashe Lustig	3Wa
 Menashe Masiah	3EF
 Menashe Noy	3ad
 Menashe Oppenheim	3am
@@ -193,12 +193,12 @@ Mena Webb	3W
 Men Bingyue	3ĝ
 Mencaré|Menkare	2ęǻ
 Mence Dros-Canters	3ET
-Mencej	3ȇ
+Mencej	3Ȅ
 Menc Exner	3E
-Mench	3Ȃ
-Menchén	3ȅ
+Mench	3ǿ
+Menchén	3Ȃ
 Mencheper	3ǻ
-Menchov	3ȇ
+Menchov	3Ȅ
 Menchu Gal	3p
 Menchu Garcerán	3W
 Menchu Gutiérrez	3Wǵ
@@ -206,28 +206,28 @@ Menchukhawa Lodro Gyeltsen	3W
 Menchu Lamas	3p
 Menchu Lauchengco-Yulo	3m
 Menchu Quesada	3a
-Mencía	3ȅȎ
+Mencía	3Ȃȋ
 Mencía Calderón	3QǼ
 Mencía de Figueroa	3W
 Mencia Lucero	3m
 Menci Clement Crnčić	3p
-Mencin	3ȇ
-Mencinger	3ȇ
+Mencin	3Ȅ
+Mencinger	3Ȅ
 Mêncio|Mencius	1Wǻ
-Mencke	3Ȃ
-Mencken	3Ȃ
+Mencke	3ǿ
+Mencken	3ǿ
 Menco Hidayat	3ad
-Menconi	3ȁ
-Mencos	3ȅ
-Menczer	3ȇ
+Menconi	3Ǿ
+Mencos	3Ȃ
+Menczer	3Ȅ
 Mendaly Ries	3a
 Mendbayar Dagvadorj	3a
 Mendbayaryn Jantsankhorloo	3E
-Mende	3Ȃ
+Mende	3ǿ
 Mende Borjigin	3cy
 Mende Brown	3d
 Mendeed	3mċ
-Mendel	3Ȃ
+Mendel	3ǿ
 Mendel Balberyszski	3W
 Mendel D. Cohen	3c
 Mendel Elefant	3W
@@ -246,14 +246,14 @@ Mendel Rosenblum	3cĞ
 Mendel Roth	3m
 Mendel Sachs	3c
 Mendelson Joe	3mp
-Mendelssohn	3Ȅ
+Mendelssohn	3ȁ
 Mendel Sudarski	3W
 Mendel Szajnfeld	3W
-Mendeltsvaig	3ȇ
+Mendeltsvaig	3Ȅ
 Mendel Witzenhausen	3EFǩ
 Mendel Zinger	3W
 Mende Nazer	3W
-Mendenhall	3Ȅ
+Mendenhall	3ȁ
 Menderes Bağcı	3am
 Menderes Çenet|Çenet	3cy
 Menderes Saltık	3Eǰ
@@ -262,39 +262,39 @@ Menderes Utku	3a
 Ménder Garcia	3EFǫ
 Mendes Neto	3ĳ
 Mendes Ribeiro Filho	3ĳ
-Mendess	3ȇ
+Mendess	3Ȅ
 Mendes Tavares	3ĳ
 Mendes Thame	3ĳ
 Mendetz	3m
-Méndez	3DmĒȄ
+Méndez	3DmĒȁ
 Uma Mendez	3E
-Mendibil	3ȅ
-Mendicino	3ȁ
+Mendibil	3Ȃ
+Mendicino	3Ǿ
 Mendi Jerufi	3m
 Mendi Mengjiqi	32m
 Mendim Veizaj	3EX
 Meendinho|Mendinho	3Wmǵ
 Mendi Rodan	3hm
 Mendis Wickramasinghe	3cy
-Mendívil	3ȅ
-Mendler	3Ȃ
+Mendívil	3Ȃ
+Mendler	3ǿ
 Mendl Gorshman	3p
 Mendl Lifshits	3W
 Mendl Neugröschel	3W
-Mendo	3Ȏ
+Mendo	3ȋ
 Mendonça|António Mendonça	2FġģǉǪ
 Mendonça Filho	3ĳ
 Mendonça Neto	3ĳ
 Mendonça Prado	3ĳ
 Mend-Ooyo Gombojav	3Wǵ
 Mendo Ristovski	3EFǬ
-Mendrun	3ȇ
+Mendrun	3Ȅ
 Mendsaikhany Enkhsaikhan	3ě
 Menduh Kızılkula	3E
-Menduiña	3ȅ
+Menduiña	3Ȃ
 Mendup Bhutia	3E
 Mendu Rammohan Rao	3ct
-Mendy	3Ȇ
+Mendy	3ȃ
 Mendy Cahan	3a
 Mendy Fry	3EP
 Mendy López	3EĮ
@@ -315,27 +315,27 @@ Ménécratès	3Ws
 Menecrates of Elaea	3fě
 Menecrates of Olynthus	3ě
 Menecrates of Samos	3W
-Menecrates of Smyrna	3Wǵ
+Menecrates of Smyrna	3W
 Menecrates of Syracuse	3Ĕ
 Menekratis|Menecrates of Thebes	3s
 Menecrates of Tralles	3Ĕ
-Menêdemo|Menedemus	2fǻȍ
+Menêdemo|Menedemus	2fǻȊ
 Menedemo de Lâmpsaco|Menedemus the Cynic	3fěǻ
 Menédemo de Pirra|Menedemus of Pyrrha	3f
 Menedemus	3ǻ
 Menedemus of Elis	3E
 Meneer van Zanten	3m
 Menef Al-Dehani	3E
-Meneghello	3ȁ
-Meneghetti	3ȁ
-Meneghin	3ȁ
-Menegon	3ȁ
+Meneghello	3Ǿ
+Meneghetti	3Ǿ
+Meneghin	3Ǿ
+Menegon	3Ǿ
 Menegroth	3m
-Meneguzzi	3ȁ
-Meneguzzo	3ȁ
+Meneguzzi	3Ǿ
+Meneguzzo	3Ǿ
 Ménehould	3ė
 Menekşe Toprak	3W
-Menelao	3ȍ
+Menelao	3Ȋ
 Menelaos|Menelaus	3s
 Menelaos Charalampidis	3W
 Menelaos Chatzigeorgiou	3EK
@@ -371,14 +371,14 @@ Menelik Wossenachew	3m
 Menella Bute Smedley	3Wǵ
 Menemachus	3Ĕ
 Menemenlizade Mehmed Tahir	3W
-Menéndez	3ȅ
+Menéndez	3Ȃ
 Menene Gras Balaguer	3f
-Menenio	3ȍ
-MENEO	3mȍ
+Menenio	3Ȋ
+MENEO	3mȊ
 Meneptolemus of Apollonia	3E
 Menés	1ǻ
 Menesaechmus	3ǻ
-Meneses	3ȅ
+Meneses	3Ȃ
 Meneses Monroy	3Wf
 Meneses Paredes	3qw
 Menes of Pella	3ǻ
@@ -390,15 +390,15 @@ Menestrates	3Ws
 Menestratus	3Esǻ
 Ménestrel von Reims	3Wm
 Menet	3ǻ
-Ménétrier	3Ȇ
+Ménétrier	3ȃ
 MENEW	3m
 Menexenus	3fǻ
-Meney	3ȄȆ
+Meney	3ȁȃ
 Menez	3p
 Menezes Pimentel	3ĳ
 Menezes Y Morais	3qw
-Meng	3Ȃ
-Menga	3ȁ
+Meng	3ǿ
+Menga	3Ǿ
 Mengálvio Pedro Figueiró	2Cģǉǯ
 Men Gan Hong	3E
 Meng Anming	3cy
@@ -408,7 +408,7 @@ Menga Schooling	3E
 Meng Bing	3W
 Meng binyu	3W
 Meng Bo	3m
-Meng Chang	3Wǵǻ
+Meng Chang	3Wǻ
 Meng-Chao Tan	3cy
 Meng Chen	3cy
 Meng-Cheng Li	3cy
@@ -420,14 +420,14 @@ Meng Chu Liu	3EK
 Meng Da	3ǻ
 Meng Dapeng	3hm
 Meng-Di Li	3cy
-Menge	3Ȃ
+Menge	3ǿ
 Menge Chen	3cy
-Mengel	3Ȃ
-Mengelberg	3Ȃ
-Mengering	3Ȃ
+Mengel	3ǿ
+Mengelberg	3ǿ
+Mengering	3ǿ
 Truus Menger-Oversteegen|Menger-Oversteegen, Truus	3ps
 Meng'er Zhang	3a
-Menges	3Ȃ
+Menges	3ǿ
 Meng Fan	3a
 Meng Fanai	3E
 Meng Fan-An	3E
@@ -448,7 +448,7 @@ Meng Gun	3W
 Meng Guofen	3EN
 Meng Haoran	2Wǵ
 Meng Hetang	3a
-Menghia	3ȇ
+Menghia	3Ȅ
 Menghino	3ps
 Meng Honglian	3E
 Meng Hsien Cheng	3EĮ
@@ -459,7 +459,7 @@ Mengi Oorjak	3c
 Mengistsu Neway|Mengistu Neway	3ĝ
 Mengistu Assefa	3EFǪ
 Mengistu Lemma	3Wǵ
-Mengistu Worku	3CEFǪǮ
+Mengistu Worku	3CEFǪ
 Meng Jia	2am
 Meng Jianhao	3E
 Meng Jianmin	3r
@@ -477,7 +477,7 @@ Meng Keo Pichenda	3m
 Meng-Kiat Kuah	3cy
 Mengla Huang	3m
 Meng Lang	3EWĬǵ
-Mengler	3Ȃ
+Mengler	3ǿ
 Meng-Le Xie	3cy
 Meng Li	3cy
 Mengliboy Murodov	3W
@@ -495,14 +495,14 @@ Meng Mei Qi	3mĒ
 Meng-Meng Liang	3cly
 Mengmeng Liu	3cy
 Meng Mingkuan	3E
-Meng Mu	3Wfǵ
+Meng Mu	3Wf
 Meng Nan	3m
 Mengna Zhang	3cy
 Mengold of Huy	3ė
 Meng Ong	3d
-Mengoni	3ȁ
+Mengoni	3Ǿ
 Meng'ou Wang	3W
-Mengozzi	3ȁ
+Mengozzi	3Ǿ
 Meng Qiang	3E
 Meng Qianghua	3ET
 Meng Qianqian	3Eī
@@ -515,7 +515,7 @@ Meng Qingyun	3m
 Meng Qu	3cy
 Meng Ran	3ETm
 Meng-Ran Xing	3cy
-Mengs	3Ȃ
+Mengs	3ǿ
 Meng Sen	3ě
 Su Meng|Meng  Su	3mu
 Meng Suping	3E
@@ -534,7 +534,7 @@ Meng Weidong	3m
 Meng-Wei Gao	3EK
 Meng Weiqiang	3EĮ
 Meng Weng Wong	3c
-Li Mengwen|Mengwen Li	3EFjǬǭ
+Li Mengwen|Mengwen Li	3EFjǬ
 Meng Wu	3ĝ
 Meng Xianjuan	3E
 Meng Xianmin	3c
@@ -570,9 +570,9 @@ Meng Ziyi	3a
 Meng Zong	3ǻ
 Menhaj Huda	3d
 Menhanlal Atal	3Ĕ
-Meňhárt	3ȇ
+Meňhárt	3Ȅ
 Menhat Helmy	3p
-Meňhért	3ȇ
+Meňhért	3Ȅ
 Menhir	3m
 Men Hoffmann	3E
 Men Huifeng	3E
@@ -582,14 +582,14 @@ Menia Martinez	3m
 Meni Beger	3m
 Menica Rondelly	3Wmǵ
 Menic Efa	3E
-Menichelli	3ȁ
+Menichelli	3Ǿ
 Menie Grégoire	3W
 Ménie Muriel Dowie	3QW
 Menie Parkes	3W
 M.E. Nightingale	3cy
-Menigno	3ȍ
+Menigno	3Ȋ
 Menignos	3ė
-Menih	3ȇ
+Menih	3Ȅ
 Menik Gooneratne	3ad
 Menik Kurukulasuriya	3a
 Meni Koretski	3CEFg
@@ -597,13 +597,13 @@ Meni Levi	3EF
 Menil Mavraides	3EĪ
 Menil Velioski	3m
 Meni Malca	3ǳ
-Meni Mamtera	3aǳ
+Meni Mamtera	3a
 Menina da enxada	3Om
 Menina do Uchter Moor|Girl of the Uchter Moor	3ǻ
 Menina Fortunato	3ad
 Meninas Cantoras de Petrópolis	3m
 Meni Philip	3dm
-Menipo de Gadara|Menippus	2Wfǳǵǻ
+Menipo de Gadara|Menippus	2Wfǳǻ
 Menippus of Cos	3s
 Menippus of Pergamus	3ě
 Menisa Chumsaisakul	3aǴ
@@ -612,21 +612,21 @@ Menis Koumandareas	3W
 Ménito Ramos	3m
 Menjaud	3a
 MENJU	3m
-Menk	3Ȃ
+Menk	3ǿ
 Menkamin I	3ę
 Menka Shivdasani	3Wǵ
 Menkauhor|Menkauhor Kaiu	2ęǻ
 Miquerinos|Menkaure	2ǻ
-Menke	3Ȃ
+Menke	3ǿ
 Meynqe Qaṣ|Menke Katz	3Wǵ
-Menken	3Ȃ
-Menkes	3Ȃ
+Menken	3ǿ
+Menkes	3ǿ
 Menkheperre	2ęǻ
-Menkov	3ȇ
+Menkov	3Ȅ
 Menkov Pyotr	3W
 Men Lan Sheh	3cy
 Me N Ma Girls	3m
-Menna	3Ȍ
+Menna	3ȉ
 Menna Arafa	3a
 Menna Baines	3W
 Menna Elfyn	3Wǵ
@@ -651,9 +651,9 @@ Mennatalla Medhat	3E
 Menna van Praag	3W
 Menna Walid	3E
 Menn Bodson	3d
-Menne	3Ȃ
-Mennini	3ȁ
-Menno	3ȏ
+Menne	3ǿ
+Mennini	3Ǿ
+Menno	3Ȍ
 Menno Aden	3W
 Menno Baars	3p
 Menno Bakker	3m
@@ -710,9 +710,9 @@ Menno Willems	3EFǜǩ
 Menno Wolthuis	3hm
 Menny	3m
 Meno	3ǻ
-Menocal	3ȅ
+Menocal	3Ȃ
 Menodji Clarisse	3m
-Menodora	3ȍ
+Menodora	3Ȋ
 Menodorus	3s
 Menodorus of Athens	3Esǻ
 Ménodotos|Menodotus	3s
@@ -741,7 +741,7 @@ Menos Filintas	3W
 Menostanes	3ǻ
 Menota Tekah	3E
 Ménothy Cesar	3a
-Menotti	3ȁȍ
+Menotti	3ǾȊ
 Menotti Aristone	3E
 Menotti Avanzolini	3EFǤ
 Menotti Bugna	3EFǝǤ
@@ -760,18 +760,18 @@ Men Rauch	3Wa
 Men Rodriguiz Tenoiro	3Wm
 Mensadyk Garipov	3p
 Mensah Taylor	3EK
-Mensalder	3ȏ
+Mensalder	3Ȍ
 Men Sam An	3ĝ
 Mensan Tohouegnon	3EV
 Mensa Otabil	3W
-Mensch	3Ȃ
-Mense	3Ȃȉ
+Mensch	3ǿ
+Mense	3ǿȆ
 Mensen Ernst	3E
 Mense Reents	3m
-Menshikov	3ȇ
-Menshov	3ȇ
-Menšík	3ȇ
-Mensing	3Ȃ
+Menshikov	3Ȅ
+Menshov	3Ȅ
+Menšík	3Ȅ
+Mensing	3ǿ
 Mensje van Keulen	3WĴ
 Menso Alting	3ě
 Menso Folkerts	3Wctě
@@ -788,7 +788,7 @@ Mensur Dervišević	3p
 Mensur Dogan	3C
 Mensur Idrizi	3CEF
 Mensurius	3ǻ
-Mensur Kurtisi	3CEFǮ
+Mensur Kurtisi	3CEF
 Mensur Limani	3EF
 Mensur Mujdža	2CEF
 Mensur Peljto	3EU
@@ -798,7 +798,7 @@ Mensur Salkić	3m
 Mensur Seferović	3W
 Mensur Suljović	3E
 Menswear	3m
-Menszáros	3ȇ
+Menszáros	3Ȅ
 Mentai Kid	3Eǰ
 Mental As Anything	36m
 Mental Cruelty	3m
@@ -811,11 +811,11 @@ Mental Theo	3Dm
 Mentari	3a
 Mentari de Marelle	3a
 Mente Fuerte	3m
-Mentelin	3Ȇ
+Mentelin	3ȃ
 Menteroja	3m
 Menteşzade Abdürrahman Efendi	3W
 The Men They Couldn't Hang	3mċ
-Mentina	3ȍ
+Mentina	3Ȋ
 Mentissa	3m
 Mento Hevia	3m
 Mentona Moser	3W
@@ -823,11 +823,11 @@ Menton J. Matthews III	3m
 Menton Summer	3m
 Mentor	2Wc
 Mentor Bouniatian	3ě
-Mentore	3ȍ
+Mentore	3Ȋ
 Mentore Maggini	3c
 Mentore Maltoni	3s
 Mentor Huebner	3p
-Mentor Mazrekaj	3EFǯ
+Mentor Mazrekaj	3EF
 Mentor Miftari	3CEF
 Mentor of Rhodes	2ǻ
 Mentor Quku	3W
@@ -849,7 +849,7 @@ Mentuhotep VI	3ęǻ
 Mentxu Alkorta	3m
 Mentxu Arrieta	3a
 Mentxu Ramilo Araujo	3d
-Mentzel	3Ȃ
+Mentzel	3ǿ
 Mentz Schulerud	3W
 Menuas|Menua	2ǻ
 Menuchah Beckerman	3W
@@ -863,11 +863,11 @@ Menus Bedell	3E
 Menus of Megara	3Eī
 Menwar	3m
 Men Without Hats	26
-Menyahel Teshome|Minyahil Teshome	3EFǪǯ
+Menyahel Teshome|Minyahil Teshome	3EFǪ
 Menyailova, Natalia	3EFj
 Men Yang	3EFǬ
-Menyhárt	3ȇ
-Menyhért	3ȇ
+Menyhárt	3Ȅ
+Menyhért	3Ȅ
 Menyhért Cseh	3W
 Menyhért Domahidy	3W
 Menyhért Edelmann	3Ĕ
@@ -885,18 +885,18 @@ Menyhért Tamás	3W
 Menyhért Tóth	3ps
 Menyllus	3ǻ
 Meny Yaesh	3d
-Menz	3Ȃ
+Menz	3ǿ
 Menzano	3a
 Menzan Zuihō	3f
-Menzel	3Ȃ
+Menzel	3ǿ
 Menzel Mutzke	3mĀ
-Menzendorf	3Ȃ
+Menzendorf	3ǿ
 Menzi Chili	3EFǪ
 Menzi Dlamini	3Eī
-Menzies	3Ȅ
+Menzies	3ȁ
 Menzies Campbell	2E
 Menzie Yere	3E
-Menzi Masuku	3EFǪǯ
+Menzi Masuku	3EFǪ
 Menzi Mazwi	3EFǪ
 Menzi Ndwandwe	3EF
 The Menzingers	3mċ

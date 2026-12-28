@@ -1,11 +1,11 @@
-Heid	3Ȃȏ
+Heid	3ǿȌ
 Heida Mobeck	3mĀ
 Heidar Abbasi	3W
 Heidar Aegisson	3EF
-Heida Reed	2adǴ
+Heida Reed	2ad
 Heidar Shonjani	3EN
 Heiddwen Tomos	3W
-Heide	3Ȃȏ
+Heide	3ǿȌ
 Heide Ackermann	3a
 Heide Balzert	3cl
 Heide Berndt	3ě
@@ -15,7 +15,7 @@ Heide Boonen	3WĴ
 Heide Braukmüller	3W
 Heide Breitel	3d
 Heide Brenner	3Eī
-Heidecke	3Ȃ
+Heidecke	3ǿ
 Heide Dauphin	3E
 Heide Dobberkau	3s
 Heide Domanowski	3a
@@ -36,7 +36,7 @@ Heide Hinrichs	3p
 Heide Keller	3a
 Heide Kipp	3a
 Heide Konopatzki	3E
-Heidelberger	3Ȃ
+Heidelberger	3ǿ
 Heidelberg Painter	3p
 Heidelberg Sándor	3r
 Heidelinde Pfaffenbichler	3a
@@ -45,9 +45,9 @@ Heidelinde Weis	3Wam
 Heidelinde Xalter	3E
 Heid Elin Odland	3EN
 Heide Loebers	3E
-Heideloff	3Ȃ
+Heideloff	3ǿ
 Heidelore Fiedler	3cy
-Heidemann	3Ȃ
+Heidemann	3ǿ
 Heidemarie Bártová	3E
 Heidemarie Bennent-Vahle	3f
 Heidemarie Böwe	3Wa
@@ -84,16 +84,16 @@ Heidemarie Wycisk	3Eī
 Heide-Marlis Lautenschläger	3p
 Heide Mommsen	3c
 Heide Mühlfellner	3r
-Heiden	3Ȃ
+Heiden	3ǿ
 Heide Narnhofer	3cl
 Heiden Bedwell-Curtis	3E
-Heidenblut	3Ȃ
-Heidenreich	3ȂȄ
-Heidenstam	3ȉ
+Heidenblut	3ǿ
+Heidenreich	3ǿȁ
+Heidenstam	3Ȇ
 Heide Orth	3ET
 Heide Pils	3d
 Heide Pirklbauer-Voitl	3Wp
-Heider	3Ȃ
+Heider	3ǿ
 Heider Dias Sotero	3BEǟ
 Heideroosjes	3mċ
 Heiderose Fischer-Nagel	3WclyĴ
@@ -109,7 +109,7 @@ Heide Schröter	3E
 Heide Schütz	3W
 Heide Seyerling	3Eī
 Heide Simon	3a
-Heide Simonis	2Wěǵ
+Heide Simonis	2Wě
 Heide Solveig Göttner	3W
 Heidevolk	2m
 Heide Weichberger	3p
@@ -144,7 +144,6 @@ Heidi Attenberger	3ES
 Heidi Avellan	3W
 Heidi Baader-Nobs	3m
 Heidi Bachert	3m
-Heidi Baci	3Ǵ
 Heidi Baratta	3adp
 Heidi Bauer	3E
 Heidi Bauer-Bung	3mĨ
@@ -183,7 +182,6 @@ Heidi Coy	3E
 Heidi Curtis	3m
 Heidi Dahlsveen	3W
 Heidi Dalton	3EĬ
-Heidi D'Amelio	3ǲ
 Heidi De Grauwe	3a
 Heidi Dennis	3E
 Heidi Diethelm Gerber	3E
@@ -305,11 +303,11 @@ Heidi Klett	3Eī
 Heidi Kleven	3E
 Heidi Kling	3a
 Heidi Kloser	3E
-Heidi Klum	1WamĴǷ
+Heidi Klum	1WamĴ
 Heidi Knetsch	3W
 Heidi Knoblich	3W
 Heidi Koch	3EN
-Heidi Kollanen	3EFjǮ
+Heidi Kollanen	3EFj
 Heidi Kommerell	3mĨ
 Heidi Köngäs	3Wd
 Heidi Köpfer	3d
@@ -330,7 +328,6 @@ Heidi Kvelvane	3m
 Heidi Kyrö	3m
 Heidi Langauer	3p
 Heidi Lange	3EK
-Heidi Lau	3Ǵ
 Heidi Lee	3aem
 Heidi Lee Morgan	3Eaǰ
 Heidi Lehrer	3E
@@ -360,7 +357,6 @@ Heidi Lucas	3a
 Heidi Lüdi	3E
 Heidi Lynch	3a
 Heidi Lyng	3cl
-Heidi Lynne	3Ǵ
 Heidi Lynn Staples	3W
 Heidi MacDonald	3W
 Heidi Mahler	3am
@@ -391,7 +387,7 @@ Heidi Miller	3E
 Heidi Mittermaier	3E
 Heidi Mohr	2EFjǣǮ
 Heidi Moneymaker	3a
-Heidi Montag	2aemǴ
+Heidi Montag	2aem
 Heidi Moore-Seibold	3E
 Heidi Mortenson	3m
 Heidi Mount	3Ǵ
@@ -458,7 +454,7 @@ Heidi Rovanperä	3EV
 Heidi Ruth	3EFjǬ
 Heidi Ruud Ellingsen	3am
 Heidi Ryom	3n
-Heiðdís	3ȏ
+Heiðdís	3Ȍ
 Heidi Sævareid	3W
 Heidi Sager	3E
 Heidi Salminen	3Eī
@@ -478,7 +474,7 @@ Heidi Schüller	3EWĔī
 Heidi Schwegler	3s
 Heidi See	3Eī
 Heidi Sessner	3E
-Heidi Sevdal	3EFjǯ
+Heidi Sevdal	3EFj
 Heidi Shepherd	3am
 Heidi Shierholz	3ě
 Heidi Sill	3p
@@ -495,7 +491,7 @@ Heidi Stapel	3cy
 Heidi Steltzer	3cy
 Heidi Stober	3Om
 Heidi Støkker	3E
-Heidi Støre	3EFjǯ
+Heidi Støre	3EFj
 Heidi Striger	3E
 Heidi Stroh	3am
 Heidi Strompf	3E
@@ -524,7 +520,7 @@ Heidi Vand rasmussen	3Eī
 Heidi van Elderen	3W
 Heidi Van Horne	3ad
 Heidi Vater	3EFTjǣ
-Heidi Vaughn	3apǴ
+Heidi Vaughn	3ap
 Heidi Vien	3Eī
 Heidi Viljanen	3cy
 Heidi Vints	3EX
@@ -538,7 +534,6 @@ Heidi Wagner-Kerkhof	3s
 Heidi Wastweet	3s
 Heidi Wayment	3EK
 Heidi W. Durrow	3W
-Heidi Weber	3Ǵ
 Heidi Weigelt	3a
 Heidi Weisel	3e
 Heidi Weng	2Eī
@@ -560,16 +555,16 @@ Heidi Zimmer	3E
 Heidi Zimmermann	3E
 Heidi Züger	3a
 Heidi Zurbriggen	3E
-Heidler	3Ȃ
-Heidmann	3Ȃ
-Heidmets	3ȇ
+Heidler	3ǿ
+Heidmann	3ǿ
+Heidmets	3Ȅ
 Heidō Kashima	3W
 Heidor de Araujo Pereira	3BE
 Heido Selmet	3a
 Heido Vitsur	3ě
 Heidra	3m
-Heidrich	3Ȃ
-Heidrun	3ȏ
+Heidrich	3ǿ
+Heidrun	3Ȍ
 Heidrun Barth	3ES
 Heidrun Bartholomäus	3a
 Heidrun Bluhm	3r
@@ -602,9 +597,9 @@ Heidrun Schweda	3a
 Heidrun von Goessel	3am
 Heidrun Welskop	3a
 Heidrun Woltjen	3E
-Heidt	3Ȃ
-Heidtmann	3Ȃ
-Heiduczek	3Ȃȇ
+Heidt	3ǿ
+Heidtmann	3ǿ
+Heiduczek	3ǿȄ
 Heidulf Gerngross	3r
 Heidy Abreu	3E
 Heidy Bermúdez	3a

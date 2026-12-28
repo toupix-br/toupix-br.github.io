@@ -3,8 +3,8 @@ Mauri Ahtosalo	3W
 Mauri Akkanen	3W
 Mauri Alanne	3E
 Mauri Backman	3EU
-Mauric	3Ȇ
-Maurice	3cȊȏ
+Mauric	3ȃ
+Maurice	3cȇȌ
 Maurício I|Maurice	1ėĘ
 Maurice Abatam	3E
 Maurice Abeberry	3E
@@ -94,9 +94,9 @@ Maurice Balfourier	3ĝ
 Maurice Ballerstedt	3EĬ
 Maurice Balloche	3CEFǢ
 Maurice Bamford	3E
-Maurice Banach	3EFǜǣǮ
+Maurice Banach	3EFǜǣ
 Maurice Bandaman	3W
-Maurice Banide	3CEFǢǯ
+Maurice Banide	3CEFǢ
 Maurice Banks	3EĪ
 Maurice Baquet	3Eam
 Maurice Barat	3E
@@ -152,7 +152,7 @@ Maurice Beke	3E
 Maurice Bellan	3E
 Maurice Bellet	3f
 Maurice Bembridge	3Eĭ
-Maurice Benard	3aǴ
+Maurice Benard	3a
 Maurice Benet	3EĬ
 Maurice Benhaim	3EG
 Maurice Benhamou	3W
@@ -236,7 +236,7 @@ Maurice Bonnaerens	3hmĨ
 Maurice Bonneff	3W
 Maurice Bonnet	3Wc
 Maurice Bonney	3EĬ
-Maurice Bonvoisin|Mars	3pǳ
+Maurice Bonvoisin	3p
 Maurice Bony	3W
 Maurice Bordereau	3p
 Maurice Bordrez	3E
@@ -292,20 +292,20 @@ Maurice Brookhart|Maurice S. Brookhart	3c
 Maurice Brooks	3cy
 Maurice Broun	3cy
 Maurice Brown	1mĀ
-Maurice Browne	3EWaǵ
+Maurice Browne	3EWa
 Maurice Browne Kirby|Maurice Brown Kirby	3W
 Maurice Browning	3a
 Maurice Brownlie	3E
 Maurice Bruneau	3E
 Maurice Brunetaud	3E
-Maurice Brunner	3EFǯ
+Maurice Brunner	3EF
 Maurice Bucaille	2WcĔǽ
 Maurice Bucquet	3E
 Maurice Buffet	3p
 Maurice Buffière	3EK
 Maurice Büla	3EP
 Maurice Bulbulian	3d
-Maurice Bunyan	3CEFǮ
+Maurice Bunyan	3CEF
 Maurice Buret	3E
 Maurice Burton	3EWcyĬ
 Maurice Busby	3EĮ
@@ -445,7 +445,7 @@ Maurice Couette	3cǽ
 Maurice Coujard de Laplanche	3cy
 Maurice Courant	2Wp
 Maurice Courteau	3E
-Maurice Couyba	3Wmǵ
+Maurice Couyba	3Wm
 Maurice Cova	3EFǫ
 Maurice Čović	3EF
 Maurice Cowling	3ě
@@ -471,7 +471,7 @@ Maurice Cullen|Maurice Galbraith Cullen	3EUp
 Maurice Culot	3r
 Maurice Culpan	3W
 Maurice Curie	3c
-Maurice Curnonsky|Curnonsky	3Wǳ
+Maurice Curnonsky|Curnonsky	3W
 Maurice Curny	3r
 Maurice Curtis	1a
 Maurice Cury	3W
@@ -595,9 +595,9 @@ Maurice Devène	3E
 Maurice Devereaux	3d
 Maurice Devienne	3a
 Maurice Devignée	3r
-Maurice Deville	3EFpǣǯ
+Maurice Deville	3EFpǣ
 Maurice de Vilmorin|Auguste Louis Maurice Levêque de Vilmorin	3cy
-Maurice de Vlaminck	2Wǵ
+Maurice de Vlaminck	2W
 Maurice Devriès	3m
 Maurice De Waele	2EĬ
 Maurice de Waleffe	3W
@@ -621,7 +621,7 @@ Maurice Doke	3EĪ
 Maurice Domingue	3p
 Maurice Dommanget	3ě
 Maurice Dongier	3Ĕ
-Maurice Donnay|Charles Maurice Donnay	3Wǵ
+Maurice Donnay|Charles Maurice Donnay	3W
 Maurice Donneaud	3a
 Maurice Dorléac	3a
 Maurice Douard	3p
@@ -825,7 +825,7 @@ Maurice Gicquel	3E
 Maurice Gignoux	3c
 Maurice Gillen	3EĬ
 Maurice Gilliams	3Wǵ
-Maurice Gillis	3EFǮ
+Maurice Gillis	3EF
 Maurice Girard	3W
 Maurice Girardot	3EK
 Maurice Girodias	3Ğ
@@ -961,7 +961,7 @@ Maurice Hizette	3ps
 Maurice Hochepied	3EN
 Maurice Hocquette	3cy
 Maurice Hodanger	3r
-Maurice Höfgen	3Wěǲ
+Maurice Höfgen	3Wě
 Maurice Hofman	3EFǩ
 Maurice Holleaux	3c
 Maurice Holmes	3EP
@@ -993,7 +993,7 @@ Maurice Hurst II	3EĪ
 Maurice Hurt	3EĪ
 Maurice Hutton	3E
 Maurice H. Webster	3r
-Maurice II de Craon	3Wmǵ
+Maurice II de Craon	3Wm
 Maurice Ingenrieth	3E
 Maurice Isserman	3Wě
 Maurice Iwu	3cy
@@ -1018,7 +1018,7 @@ Maurice Jansegers	3s
 Maurice Jansen	3cy
 Maurice Janssen	3s
 Maurice J. Arnaud	3cy
-Maurice Jarre	1hmǿ
+Maurice Jarre	1hm
 Maurice Jaubert	32hm
 Maurice Javillier	3cy
 Maurice Jay	1Eam
@@ -1103,10 +1103,10 @@ Maurice Lagarde	3W
 Maurice Lagrenée	3a
 Maurice Lagueux	3f
 Maurice Laine	3EĬ
-Maurice Laisant	3Wǵ
+Maurice Laisant	3W
 Maurice Lakière	3CEFǢ
 Maurice Lalau	3Wp
-Maurice LaMarche	2amǳǶ
+Maurice LaMarche	2amǶ
 Maurice Prosper Lambert|Maurice Lambert	3s
 Maurice Lambert	3W
 Maurice Lamontagne	3Wě
@@ -1161,7 +1161,7 @@ Maurice Leleux	3EĬ
 Maurice Le Lièpvre	3p
 Maurice Leloir	3Wpě
 Maurice Lelubre	3c
-Maurice Lemaître	3Wdpǵ
+Maurice Lemaître	3Wdp
 Maurice Lemire	3W
 Maurice Lemoigne	3cy
 Maurice Lemoine	3W
@@ -1185,7 +1185,7 @@ Maurice Letulle	3Ĕ
 Maurice Léturgie	3EĬ
 Maurice Leudet	3W
 Maurice Leuvielle	3E
-Maurice Levaillant	3Wǵ
+Maurice Levaillant	3W
 Maurice Level	3W
 Maurice Lever	3Wě
 Maurice Levin	3e
@@ -1217,7 +1217,7 @@ Maurice Longbottom	3E
 Maurice Loton	3W
 Maurice Louca	3m
 Maurice Louis Bandeville	3EW
-Maurice-Louis Faure	3Wǵ
+Maurice-Louis Faure	3W
 Maurice Louis Monnot	3p
 Maurice Louis Tête	3p
 Maurice Loutreuil	3p
@@ -1258,7 +1258,7 @@ Maurice Maindron	3Wcy
 Maurice Maître	3d
 Maurice Malleret	3Wǵ
 Maurice Mallet	3c
-Maurice Malone	3EFǣǬǮ
+Maurice Malone	3EFǣǬ
 Maurice Malpas	2CEF
 Maurice Manasseh	3E
 Maurice Mandelbaum	3f
@@ -1367,7 +1367,7 @@ Maurice Moussally	3a
 Maurice Moutat	3EĬ
 Maurice Moynihan	3ě
 Maurice Müller	1EFǣ
-Maurice Multhaup	3EFǣǯ
+Maurice Multhaup	3EFǣ
 Maurice Munter	3EĬ
 Maurice Muret	3WĔ
 Maurice Murphy	1EWadm
@@ -1686,7 +1686,6 @@ Maurice Schmeil	3E
 Maurice Schmid	3cy
 Maurice Schmidt	1E
 Maurice Schmitt	3ĝ
-Maurice Schmitz	3ǲ
 Maurice Schnell	3p
 Maurice Schoemaker	3hm
 Maurice Schreurs	3EĬ
@@ -1749,7 +1748,7 @@ Maurice Stanley Friedman	3f
 Maurice Starr	3m
 Maurice Stasino	3r
 Maurice Steger	3hm
-Maurice Steijn	3CEFǩǯ
+Maurice Steijn	3CEFǩ
 Maurice Stern	3Oams
 Maurice Sterne	3ps
 Maurice Stewart Hague	3p
@@ -1766,7 +1765,7 @@ Maurice Suire	3W
 Maurice Sulpice	3E
 Maurice Summen	3am
 Maurice Sumray	3p
-Maurice Sunguti	3EFǪǮ
+Maurice Sunguti	3EFǪ
 Maurice Superville	3Q
 Maurice Sutton	3EK
 Maurice Swan	3EFg
@@ -1829,7 +1828,7 @@ Maurice Tremlett	3E
 Maurice Trogoff	3W
 Maurice Trouwborst	3d
 Maurice Trubert	3Wm
-Mauricette	3ȍ
+Mauricette	3Ȋ
 Mauricette Geller	3EG
 Maurice Tubiana	3cyĔ
 Maurice Tucker	3c
@@ -1991,12 +1990,12 @@ Mauricio Abularach	3a
 Mauricio Aceves	3EU
 Mauricio A. Cisternas	3cy
 Mauricio Acosta	3EFgǨǫ
-Mauricio Affonso	3EFǨǮ
+Mauricio Affonso	3EFǨ
 Mauricio Afonso	3EFǬ
 Mauricio Aguiar	3EK
 Mauricio Aguirre	3EFǫǬ
 Mauricio Alarcón	3EFǫ
-Mauricio Albornoz	3EFǯ
+Mauricio Albornoz	3EF
 Mauricio Alegre	3EFǫǬ
 Mauricio Alejo	3p
 Mauricio Alfaro	3CEFǫǮ
@@ -2008,7 +2007,7 @@ Mauricio Alvarado	3EW
 Mauricio Alvarenga	3CEFgǫ
 Mauricio Álvarez	3EFǫ
 Mauricio Alvarez-R	3cy
-Maurício Alves|Maurício Alves Peruchi	3BEǍǠǤǮ
+Maurício Alves|Maurício Alves Peruchi	3BEǍǠǤ
 Mauricio Amaro	3EFǨ
 Mauricio Annunziata	3mĨ
 Maurício Antônio	2ǭ
@@ -2024,7 +2023,7 @@ Mauricio Arrasco	3EFǫ
 Mauricio Arroyo	3EFǫ
 Mauricio Arteaga	3Eī
 Mauricio Asenjo	3EFĦ
-Mauricio Aspe	3aǴ
+Mauricio Aspe	3a
 Maurício Assolini	3BEgĠ
 Mauricio Atamaint	3E
 Mauricio Aubone	3EFĦǘ
@@ -2036,7 +2035,7 @@ Mauricio Aznar	3Wmǵ
 Mauricio Bacarisse	3Wǵ
 Maurício Bacelar	3ĳ
 Maurício Baia	3m
-Mauricio Baldivieso	3EFǫǮ
+Mauricio Baldivieso	3EFǫ
 Mauricio Barcelata	3a
 Mauricio Barrientos	3a
 Maurício Barros	3m
@@ -2076,11 +2075,11 @@ Mauricio Carrasco	3EFĦ
 Mauricio Carrera	3W
 Maurício Carrilho	3m
 Maurício Carvalho	3Ĕĳ
-Mauricio Casierra	3EFǫǭ
+Mauricio Casierra	3EFǫ
 Mauricio Casillas	3E
 Mauricio Castañeda	3EFǫǬ
 Mauricio Castillo	3CEFǫ
-Mauricio Castro	3EFǫǯ
+Mauricio Castro	3EFǫ
 Mauricio Cataldo	3EFǫ
 Maurício Cetra	3cky
 Maurício Chagas Bicalho	3ĳ
@@ -2089,18 +2088,18 @@ Mauricio Chalar|Edwin Chalar	3EFǫ
 Mauricio Cheda González|Mauricio Cheda	3EK
 Mauricio Chiaverano	3EP
 Mauricio Cid-Arcos	3cy
-Mauricio Cienfuegos	3CEFǫǯ
+Mauricio Cienfuegos	3CEFǫ
 Maurício Copertino	3BCEģǟ
 Mauricio Copete	3EFǫ
 Maurício Cordeiro|Mauricio Plenckauskas Cordeiro	3BE
 Mauricio Correa Da Luz	3BE
-Mauricio Cortés	3EFǫǮ
+Mauricio Cortés	3EFǫ
 Mauricio Corzo	3EK
 Mauricio Cravotto	3pr
 Mauricio Cruz Jiron	3CEFǫ
 Mauricio Cuéllar	3EF
 Mauricio Cuero	3EFǫ
-Mauricio Cuevas	3EFǬǭǯ
+Mauricio Cuevas	3EFǬ
 Mauricio da Cruz Forlani	3cy
 Mauricio Dayub	3Wa
 Maurício de Almeida Noronha	3cy
@@ -2119,7 +2118,7 @@ Mauricio de Maria y Campos	3ě
 Mauricio De Marino	3E
 Mauricio de Narváez	3EP
 Maurício de Oliveira	32mn
-Maurício de Oliveira Anastácio	3BEǉǊǎǬǮ
+Maurício de Oliveira Anastácio	3BEǉǊǎǬ
 Maurício de Saxe-Altenburg|Prince Moritz of Saxe-Altenburg	3ĝ
 Mauricio de Sousa	3bpwĲ
 Mauricio Destri	3aı
@@ -2144,7 +2143,7 @@ Maurício Dziedricki	3ĳ
 Mauricio Eça	3d
 Mauricio Echazú	3ET
 Maurício Einhorn	3mĊ
-Mauricio Electorat	3Wǵ
+Mauricio Electorat	3W
 Mauricio Ernesto González	3CEFǫ
 Maurício Eskudlark	3ĳ
 Mauricio Espósito	3a
@@ -2159,7 +2158,7 @@ Mauricio Fernandez Castillo	3EN
 Mauricio Fernando Scalco	3ĳ
 Mauricio Ferradas	3EFĦ
 Mauricio Figueiredo	3AE
-Mauricio Figueroa	3aǴ
+Mauricio Figueroa	3a
 Mauricio Figueroa Garza	3E
 Mauricio Fiol	3EN
 Mauricio Flores Kaperotxipi	3W
@@ -2210,9 +2209,9 @@ Mauricio Hadad	3ET
 Mauricio Hanuch	3EFĦǞ
 Mauricio Hassid Michael	3p
 Mauricio Hedman	3EK
-Mauricio Hénao	3aǴ
+Mauricio Hénao	3a
 Mauricio Hernández	3EFīǫǬ
-Mauricio Herrera	2EUWamǳ
+Mauricio Herrera	2EUWam
 Mauricio Hölzemann	3a
 Maurício Hostim Silva	3cy
 Mauricio Icaza	3E
@@ -2232,7 +2231,7 @@ Mauricio Johnson	3EK
 Maurício Joppert da Silva	3ĳ
 Maurício José Corrêa	3ĳ
 Mauricio José do Carmo Sendim	3p
-Mauricio-José Schwarz	3Wǲ
+Mauricio-José Schwarz	3W
 Mauricio Jubis	3Eī
 Mauricio Kagel	2dhm
 Mauricio Kartun	3W
@@ -2245,10 +2244,10 @@ Maurício Kubrusly	3Ĳ
 Mauricio Lagos	3CEFǫ
 Mauricio Lambiris	3EP
 Mauricio Lara	3EU
-Tabaré Silva|Mauricio Larriera	3CEFǠǨǭ
+Tabaré Silva|Mauricio Larriera	3CEFǠǨ
 Mauricio Larriera	3CEFǨ
 Mauricio Lasansky	3p
-Mauricio Lauzirika	3CEFǦǯ
+Mauricio Lauzirika	3CEFǦ
 Maurício Leal	3BE
 Mauricio Leandrino da Silva Filho	3BE
 Mauricio Lemos	2EFǨǭ
@@ -2274,13 +2273,13 @@ Mauricio Mafla	3EFgǫ
 Mauricio Magdaleno	3Wd
 Maurício Manfrini	3amı
 Maurício Manieri	3mĨ
-Mauricio Manzano	3CEFǫǭ
+Mauricio Manzano	3CEFǫ
 Mauricio Marcon	3ěĳ
 Mauricio Marin	3EK
 Mauricio Márquez	3EF
 Mauricio Martínez	2EFUagmĦīǨǯ
 Mauricio Martínez Zambrano	3W
-Mauricio Martín Romero	3CEFĦǭ
+Mauricio Martín Romero	3CEFĦ
 Mauricio Maslovski	3EFĦ
 Mauricio Mata	3EĬ
 Mauricio Matallana Pinilla	3EFǫ
@@ -2307,7 +2306,7 @@ Mauricio Molina Cardona	3W
 Mauricio Molina Delgado	3W
 Mauricio Montaner	3m
 Mauricio Montaño-Rendón	3cy
-Mauricio Montero	3CEFǫǭ
+Mauricio Montero	3CEFǫ
 Mauricio Montero-Astúa	3cy
 Mauricio Montes	3EFǫ
 Mauricio Monteserín Gómez	3ES
@@ -2332,7 +2331,7 @@ Mauricio Neveu	3EF
 Mauricio Newman	3E
 Mauricio Nicolas Fernández	3EFĦ
 Maurício Nogueira Lima	3bpr
-Mauricio Novoa	3amǴ
+Mauricio Novoa	3am
 Mauricio Núñez	3EFǫ
 Mauricio Ocampo	3ENcy
 Mauricio Ochmann Siordia|Mauricio Ochmann	2aǶ
@@ -2365,14 +2364,14 @@ Mauricio Pestana	3Ĳ
 Mauricio Pešutić	3a
 Maurício Picarelli	3Ĳ
 Mauricio Pilatowsky	3Wf
-Mauricio Pineda	2EFĦǘǝǬǭǯ
+Mauricio Pineda	2EFĦǘǝǬǭ
 Mauricio Pinilla	2EFǈǗǞǫǮ
 Mauricio Pinto	3BE
 Mauricio Pizzi	3BE
 Mauricio Pommê	3AET
-Mauricio Pozo	3CEFǫǭ
+Mauricio Pozo	3CEFǫ
 Mauricio Pozo Crespo	3ě
-Mauricio Prieto	3EFǨǭ
+Mauricio Prieto	3EFǨ
 Mauricio Prol	3EFĦ
 Mauricio Prudencio	3EN
 Mauricio Purto	3E
@@ -2382,7 +2381,7 @@ Mauricio Quintanilla Villalobos	3EFǫ
 Maurício Quintella Lessa	3ĳ
 Mauricio Quiroga	3EĬ
 Mauricio Ramiro Ambrosi	3m
-Mauricio Ramos	2BEFġĮǋǟǫǭǯ
+Mauricio Ramos	2BEFġĮǋǟǫǯ
 Maurício Rands	3ĳ
 Mauricio Redolés	3Wmǵ
 Mauricio Reggiardo	3E
@@ -2406,7 +2405,7 @@ Mauricio Rocha e Silva	3ckyĔ
 Mauricio Rodallega	3EFǫ
 Maurício Rodorigues Alves Domingues	2Ġǋǯ
 Mauricio Rodríguez Anza	3pr
-Mauricio Rojas	3CEFWěǫǯ
+Mauricio Rojas	3CEFWěǫ
 Mauricio Rojas Ortega	3EFǫ
 Mauricio Roldán	3EF
 Mauricio Romero Alvizu	3EFǫǬ
@@ -2433,7 +2432,7 @@ Mauricio Santa Cruz	3AE
 Mauricio Santa María Salamanca	3ě
 Maurício Saraiva	3Ĳ
 Mauricio Saravia	3p
-Mauricio Saucedo	3EFǫǯ
+Mauricio Saucedo	3EFǫ
 Mauricio Sebastián Akmentins	3cy
 Mauricio Segovia	3CEFǫ
 Mauricio Segura	3W
@@ -2453,7 +2452,7 @@ Mauricio Sotelo	3hm
 Mauricio Soto	3EFĦ
 Maurício Souza	3ABCE
 Mauricio Souza Crespo	3W
-Mauricio Sperduti	3EFĦǮ
+Mauricio Sperduti	3EFĦ
 Mauricio Suárez	3f
 Maurício Takashi Coutinho Watanabe	3cy
 Mauricio Talancón	3EFǫǬ
@@ -2464,7 +2463,7 @@ Mauricio Taricco	3EFĦǚǠ
 Mauricio Tepos-Ramírez	3cy
 Mauricio Tequida	3EĮ
 Mauricio Terrones	3c
-Mauricio Tévez	3EFĦǮ
+Mauricio Tévez	3EFĦ
 Maurício Tizumba	3m
 Mauricio Toni	3EFĦ
 Maurício Torres	3IcyĲ
@@ -2482,7 +2481,7 @@ Mauricio Valdivia	3Eī
 Mauricio Valencia	3Eī
 Maurício Valente de Almeida	3ps
 Mauricio Valentín Arias	3EFĦ
-Mauricio Valero	3Eǰ
+Mauricio Valero	3E
 Maurício Valladares	3DmĲ
 Mauricio Vallejo Marroquín	3W
 Mauricio Vallina	3mĨ
@@ -2511,14 +2510,14 @@ Mauricio Wright	3C
 Mauricio Yedro	3EFĦ
 Mauricio Zanette Mugnaini	3AEV
 Mauricio Zeilic	3W
-Mauricio Zenteno	3EFǫǭ
+Mauricio Zenteno	3EFǫ
 Mauricio Zunino	3ě
 Maurici Proeta	3f
 Maurici Romieu	3W
 Mauriciu Sekler	3a
 Maurici Valls Quer	3p
 Maurici Vilomara|Maurici Vilomara i Virgili	3p
-Maurides Roque Júnior|Maurides	3BEǊǮ
+Maurides Roque Júnior|Maurides	3BEǊ
 Maurie Annese	3a
 Maurie Barrett	3E
 Maurie Bartlett	3E
@@ -2590,8 +2589,8 @@ Mauri Kurppa	3EV
 Maurile de Saint-Michel	3W
 Mauri Leivo	3cy
 Mauri Leppänen	3EV
-Maurilia	3ȍ
-Maurílio|Maurilius	3BCEWėġǉȍ
+Maurilia	3Ȋ
+Maurílio|Maurilius	3BCEWėġǉȊ
 Maurilio Castillo	3E
 Maurílio da Silva Santos	3m
 Maurilio de Lannoy	3EF
@@ -2617,13 +2616,13 @@ Mauri Mines	3m
 Mauri Muurinen	3W
 Maurim Vieira de Souza	3EFǫ
 Mauri Myllymäki	3E
-Maurin	3Ȇ
+Maurin	3ȃ
 Maurin Bouvet	3E
 Maurin d'Agen	3ė
 Maurin de Pompigny	3W
 Maurine Chebor	3Eī
 Maurine Dallas Watkins	3W
-Maurine Dorneles Gonçalves|Maurine Dornelles Gonçalves	3BEjğģǯǴ
+Maurine Dorneles Gonçalves|Maurine Dornelles Gonçalves	3BEjğģ
 Maurine Hathaway	3W
 Maurine Kipchumba	3Eī
 Maurine Kroon	3E
@@ -2642,7 +2641,7 @@ Mauriño Mendoza	3EFgǫ
 Maurinus von Köln	3ė
 Mauri Nyberg-Noroma	3EG
 Maurio McCoy	3E
-Maurion	3Ȇ
+Maurion	3ȃ
 Mauri O. Sirkia	3EX
 Mauri Paasilinna	3W
 Mauri Paavilainen	3EF
@@ -2671,7 +2670,7 @@ Mauri Sumén	3am
 Maurita Murphy Mead	3m
 Maurita Reid	3EK
 Maurit Beeri	3Ĕ
-Mauritius	3Ȃȏ
+Mauritius	3ǿȌ
 Mauritius Aspros	3CEF
 Mauritius Johann Böhm	3cy
 Mauritius Knauer	3c
@@ -2683,10 +2682,10 @@ Mauritius of Apameia	3ėǻ
 Mauritius Pfeiffer	3s
 Mauritius Renninger	3c
 Mauritius Vavrinecz	3hm
-Mauritius Vogt	3Wcměǵ
+Mauritius Vogt	3Wcmě
 Mauritius Zehnder	3m
 Mauri Tommila	3r
-Maurits	3ȏ
+Maurits	3Ȍ
 Maurits Allessie	3cy
 Maurits Anton Brants	3cy
 Maurits Basse	3W
@@ -2761,7 +2760,7 @@ Maurits Wagenvoort	3W
 Maurits Wertheim	3W
 Maurits Withouck	3s
 Mauri Tuuri	3EF
-Mauritz	3Ȃȉȏ
+Mauritz	3ǿȆȌ
 Mauritz Åkerman	3am
 Mauritz Åkervall	3EF
 Mauritz Amundsen	3E
@@ -2904,7 +2903,7 @@ Maurizio Ceresoli	3EP
 Maurizio Checcucci	3E
 Maurizio Cheli	2ĕ
 Maurizio Ciampi	3hm
-Maurizio Ciaramitaro	3EFǤǯ
+Maurizio Ciaramitaro	3EFǤ
 Maurizio Ciccolella	3a
 Maurizio Clerici	3ES
 Maurizio Codispoti	3EFǤ
@@ -3009,11 +3008,11 @@ Maurizio Gucci	2e
 Maurizio Gueli	3a
 Maurizio Guido Paoletti	3cy
 Maurizio Iannelli	3W
-Maurizio Iorio	3EFǗǝǤǮ
+Maurizio Iorio	3EFǗǝǤ
 Maurizio Jacobacci	3CEF
 Maurizio Jurgens	3W
 Maurizio Lama	3mĨ
-Maurizio Lanzaro	3CEFǝǤǭ
+Maurizio Lanzaro	3CEFǝǤ
 Maurizio Lasi	3EK
 Maurizio Lastrico	3aǳ
 Maurizio Latelli	3EV
@@ -3133,7 +3132,6 @@ Maurizio Ramassotto	3EP
 Maurizio Randazzo	3E
 Maurizio Rapotec	3a
 Maurizio Rasio	3d
-Maurizio Rattini	3Ǻ
 Maurizio Rava	3p
 Maurizio Reggini	3EF
 Maurizio Restelli	3EFǝǤ
@@ -3189,9 +3187,9 @@ Maurizio Tomi	3EĬ
 Maurizio Torchio	3W
 Maurizio Tosi	3c
 Maurizio Tremul	3W
-Maurizio Trombetta	3CEFǤǯ
+Maurizio Trombetta	3CEFǤ
 Maurizio Trombini	3a
-Maurizio Turone	3EFǑǝǤǭ
+Maurizio Turone	3EFǑǝǤ
 Maurizio Valenzi	3p
 Maurizio Vandelli	3EmĬ
 Maurizio Varini	3EĬ

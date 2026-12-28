@@ -1,9 +1,9 @@
 Erhabor Emokpae	3ps
 Erhan Abir	3a
 Erhan Afyoncu	3ě
-Erhan Albayrak	3CEFǣǯ
+Erhan Albayrak	3CEFǣ
 Erhan Altan	3W
-Erhan Altın	3CEFǭ
+Erhan Altın	3CEF
 Erhan Arslan	3EFg
 Erhan Aslan	3EFg
 Erhan Aydın	3EF
@@ -11,7 +11,7 @@ Erhan Bakır	3E
 Erhan Balcı	3E
 Erhan Baytimur	3d
 Erhan Bener	3W
-Erhan-Can Kartal	3aǴ
+Erhan-Can Kartal	3a
 Erhan Çelenk	3EF
 Erhan Cihangiroğlu	3E
 Erhan Çinlar	3ct
@@ -26,7 +26,7 @@ Erhan Ernak	3EK
 Erhan Ertürk	3a
 Erhan Gökgücü	3Wa
 Erhan Güleryüz	3mķ
-Erhan Güven	3EFǭ
+Erhan Güven	3EF
 Erhan Güzel	3cnt
 Erhan Kara	3EF
 Erhan Karayer	3EF
@@ -41,9 +41,9 @@ Erhan Kurt	3EF
 Erhan Kuşkapan	3EFg
 Erhan Mašović	3EFǭ
 Erhan Namlı	3EF
-Erhan Önal	3EFǓǮ
+Erhan Önal	3EFǓ
 Erhan Öztepe	3c
-Erhan Şentürk	3EFǮ
+Erhan Şentürk	3EF
 Erhan Tabakoğlu	3Ĕ
 Erhan Ufak	3a
 Erhan Uyaroğlu	3EF
@@ -53,7 +53,7 @@ Erhan Yazıcıoğlu	3a
 Erhan Yetim	3EK
 Erhan Yıldırım	3EF
 Erhan Yılmaz	3EFǣ
-Erhard	3ȏ
+Erhard	3Ȍ
 Erhard Adolf Matthiessen	3ct
 Erhard Agricola	3W
 Erhard Ahlrichs	3W
@@ -66,7 +66,7 @@ Erhard Angermann	3p
 Erhard Apeltauer	3EK
 Erhard Asmus	3Wa
 Erhard Barg	3s
-Erhard Bauer	3EFǣǭ
+Erhard Bauer	3EFǣ
 Erhard Bauschke	3mĀ
 Erhard Blankenburg	3ě
 Erhard Bodenschatz	3m
@@ -205,12 +205,12 @@ Erhard Schulze	3E
 Erhard Schwandt	3W
 Erhard Schwerin	3EFgǣ
 Erhard Schwetzer	3p
-Erhardsen	3ȉ
+Erhardsen	3Ȇ
 Erhard Siedel	3Wa
 Erhardus Sperber|Erhard Sperber	3W
 Erhard Stocker	3W
 Erhard Süß	3EFǣ
-Erhardt	3Ȃȏ
+Erhardt	3ǿȌ
 Erhardt Bleyer	3Eī
 Erhardt Friedrich Wunderlich	3Wm
 Ehrhardt Gisske|Erhardt Gißke	3r
@@ -240,7 +240,7 @@ Erhard Wikfeldt	3m
 Erhard Wolfaardt	3E
 Erhard-Wolfram Platzeck	3f
 Erhard Wunderlich	2E
-Erhart	3Ȃȏ
+Erhart	3ǿȌ
 Erhart Ermatinger	3m
 Erhart Falkener	3s
 Erhart Graefe	3c
@@ -251,5 +251,5 @@ Erh Lin	3m
 E. R. Howe	3p
 Er-Hu Gao	3cy
 Erhun Obano	3EFǪ
-Erhun Obanor	3EFǪǭ
+Erhun Obanor	3EFǪ
 Erhun Oztumer	3EF

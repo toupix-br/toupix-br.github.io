@@ -17,12 +17,12 @@ Willy Alex Stamm	3r
 Willy Alfaro	3m
 Willy Alfredo	1W
 Willy Allamano	3W
-Willy Allemann	3EFǭ
+Willy Allemann	3EF
 Willy Ambaka	3E
-Willyams	3Ȅ
+Willyams	3ȁ
 Willyan Da Silva	3AEV
 Willyan da Silva Barbosa	3BE
-Willyan da Silva Rocha	3BEğǭ
+Willyan da Silva Rocha	3BEğ
 Willy Andreas	1ě
 Willy Andresen	3mĨ
 Willy Angerer	3E
@@ -54,7 +54,7 @@ Willy Basteyns	3a
 Willy Bastian	3c
 Willy Bauer	3EPs
 Willy Baum	3p
-Willy Baumgärtner	2CEFcǣǮ
+Willy Baumgärtner	2CEFcǣ
 Willy Baus	3s
 Willy Beçak	3cky
 Willy Becker	1p
@@ -64,7 +64,7 @@ Willy Belinfante-Sauerbier	3p
 Willy Belizer	3EV
 Willy Benda	3hm
 Willy Bendiksen	3mħ
-Willy Benítez	3aǳ
+Willy Benítez	3a
 Willy Benthien	3a
 Willy Benz	3c
 Willy Benz-Baenitz	3p
@@ -185,7 +185,7 @@ Willy de Rothschild|Mathilde Hannah von Rothschild	3m
 Willy de Sauter	3p
 Willy de Spens	3W
 Willy DeVille	23amu
-Willy de Vos	3EFǩǮ
+Willy de Vos	3EFǩ
 Willy Deweert	3W
 Willy Diedrich	3m
 Willy Dietrich	3a
@@ -197,7 +197,7 @@ Willy Druyts	3Eī
 Willy Duarte	3c
 Willy Dujardin	3Eī
 Willy Düker	3ct
-Willy Dullens	3EFǩǮ
+Willy Dullens	3EFǩ
 Willy Dumbo	3ǳ
 Willy Dumont	3W
 Willy Dupont	3E
@@ -243,7 +243,7 @@ Willy Flück	3EĬ
 Willy Focke	3m
 Willy Fondja	3EFǢ
 Willy Fornari	3C
-Willy Fossli	3EFǮ
+Willy Fossli	3EF
 Willy Franssen	3EĬ
 Willy Fränzl	3a
 Willy Franz Wirth	3p
@@ -502,7 +502,7 @@ Willy Manzi Kabera	3a
 Willy Marchal	3W
 Willy Maria Stucke	3p
 Willem Martens|Willy Martens	3p
-Willy Martin	1WamǴ
+Willy Martin	1Wam
 Willy Martin Olsen	3W
 Willy Martinussen|Willy M. Martinussen	3ě
 Willy Mason	1m
@@ -510,7 +510,7 @@ Willy Maß	3r
 Willy Mattes	3hmē
 Willy Maury	3am
 Willy Mayer-Gross	3Ĕ
-Willy McIntosh|Willie McIntosh	3aǴ
+Willy McIntosh|Willie McIntosh	3a
 Willy McKey	3Wǵ
 Willy Meerwald	3mĀ
 Willy Mehlmann	3EFǣ
@@ -673,7 +673,7 @@ Willy Roth|Willi Roth	3p
 Willy Rotich	3E
 Willy Rottmann	3EFǣ
 Willy Rovelli	3a
-Willy Roy	1CEFǣǬǮ
+Willy Roy	1CEFǣǬ
 Willy Rozenbaum	3Ĕ
 Willy Rozier	3ENad
 Willy R. Reichert	3W
@@ -778,7 +778,7 @@ Willy Steiner	3Ohm
 Willi Steinhof|Willy Steinhof	3EFīǣ
 Willy Steinkopf	3W
 Willy Stella	3a
-Willy Stephanus	3EFǪǯ
+Willy Stephanus	3EFǪ
 Willy Steputat	3W
 Willy Stettner	3Oam
 Willy Steuri	3E
@@ -827,7 +827,7 @@ Willy Trapp	3m
 Willy Trenk-Trebitsch	3am
 Willy Trepp	3EĬ
 Willy T. Ribbs	3EP
-Willy Tröger	3CEFǣǮ
+Willy Tröger	3CEFǣ
 Willy Trost	3E
 Willy Trumpp	3EF
 Willy Truye	3EĬ
@@ -857,7 +857,7 @@ Willy Vanderschueren	3W
 Willy Vandersteen	3Wp
 Willy van de Wiel	3E
 Willy Van Doorselaer	3W
-Willy van Hemert	3Wadmǳ
+Willy van Hemert	3Wadm
 Willy Van Hese	3Om
 Willy Vanheste	3EĬ
 Willy van Hille	3ě
@@ -891,7 +891,7 @@ Willy Vogt	3EF
 Willy Völker	3EFǣ
 Willy von Beckerath	3p
 Willy von Eschen	3E
-Willy von Känel	3EFǮ
+Willy von Känel	3EF
 Willy von Möllendorff	3hmĨ
 Willy Vorkastner	3Ĕ
 Willy Walb	3EP
@@ -906,14 +906,14 @@ Willy Weihrauch	3E
 Willy Weiner	3m
 Willy Weinrich	3EĬ
 Willy Weiss	3OWm
-Willy Wellens	3CEFǯ
+Willy Wellens	3CEF
 Willy Wenz	3p
 Willy Werner	1p
 Willy Werner van Roosbroeck	3c
 Willy Westra van Holthe	3EFǩ
 Willy Weyres	3r
 Willy Wicken	3EF
-Willy Wiedmann	3Wmpsǵ
+Willy Wiedmann	3Wmps
 Willy Wielek-Berg	3W
 Willy Wilhelm	1E
 Willy Wilianto	3d

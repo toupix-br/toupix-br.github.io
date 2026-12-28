@@ -1,18 +1,18 @@
 Cho	3m
-Park Choa|Choa	2amĒǴ
+Park Choa|Choa	2amĒ
 ChoA	3amĒ
 Cho Ah-in	3a
 Cho Ah-ra	3a
 Choaib Belhaj Salah	3EV
-Choate	3Ȅ
+Choate	3ȁ
 Cho Bak	3m
 Choba Kakhlik	3EFg
 Cho Ban	3d
-Chobaniuk	3ȇ
+Chobaniuk	3Ȅ
 Choban Mahammad	3W
-Chobanov	3ȇ
-Chobanu	3ȇ
-Chobataŭ	3ȇ
+Chobanov	3Ȅ
+Chobanu	3Ȅ
+Chobataŭ	3Ȅ
 Chobei Takeda	3Ğ
 Cho Beom-seok	3EFǬ
 Chobi	3W
@@ -50,10 +50,10 @@ Cho Chi-hun	3Wǵ
 Cho Chi-Hyo	3E
 Cho Chikun	3E
 Chochko Levi	3CEF
-Chochlowa|Khokhlova	3ȇ
+Chochlowa|Khokhlova	3Ȅ
 Chocho	3W
 Chōcho Kiritani	3a
-Chochol	3ȇ
+Chochol	3Ȅ
 Cho-Cho Lin	3a
 Chōchō Miyako	3a
 Cho Choong-hoon	3Ğ
@@ -63,11 +63,11 @@ Cho Chun	3a
 Cho Chung-kwon	3Wǵ
 Cho Chung-yun	3CEFǬ
 Choci	3Dm
-Chociszewski	3ȇ
+Chociszewski	3Ȅ
 Choclair	3m
 Choc'late Allen	3m
 ChocoBlanka	3į
-Chocolat	2amĐđǴ
+Chocolat	2amĐđ
 The Chocolate Dandies	3mĀ
 Chocolate Milk	3m
 Chocolate Myers	3E
@@ -85,19 +85,19 @@ Choc Stars	3m
 Cho Daehyeon	3E
 Cho Dae-hyun	3EĮ
 Cho Dae-seong	3E
-Chodakowski	3ȇ
-Chodan	3mħǲ
+Chodakowski	3Ȅ
+Chodan	3mħ
 Chodchoy 13 Riantower	3EU
 Chodchoy Sophonpanich	3E
 Cho Deok-Jin	3EU
 C. Hodgson Fowler|Charles Hodgson Fowler	3r
 Cho Dharman	3W
-Chodkiewicz	3ȇ
+Chodkiewicz	3Ȅ
 Chodognamuugiin Batbadral	3E
 Chó do Guri	3Wǵ
 Chōdō Hashimoto	3W
 Cho Dong-chan	3EĮ
-Cho Dong-geon	3EFǬǮ
+Cho Dong-geon	3EFǬ
 Cho Dong-hwa	3E
 Cho-dong-hyeon	3EĮ
 Cho Dong-hyun	3CEFǬ
@@ -108,7 +108,7 @@ Cho Do-yeon	3EĮ
 Chodruc-Duclos	3W
 Cho Duck-je	3CEFǬ
 Chodup Tsering Lama	3W
-Chodziński	3ȇ
+Chodziński	3Ȅ
 Choé	3p
 Choe A-ran	3a
 Choe Bobae	3a
@@ -196,9 +196,9 @@ Choe Sang-nyo	3ĝ
 Choe Seok-jeong	3Wct
 Choe Seonghwan	3Ĕ
 Choe Song-hui	3EN
-Choe Song-hyok	3EFǯ
+Choe Song-hyok	3EF
 Choe Su-jin|Choi Su-jin	3EFjǬ
-Ch'oe Sung-no	3Wǵ
+Ch'oe Sung-no	3W
 Choi Su-sung|Ch'oe Susŏng	3p
 Choe Thae-bok	3cǽ
 Cho Eun-bit	3a
@@ -210,7 +210,7 @@ Cho Eun-hwa	3m
 CHO Eun Hye	3E
 Cho Eun-ji	3E
 Cho Eun-jin	3EĮ
-Cho Eun-ju	3EFajǬǴ
+Cho Eun-ju	3EFajǬ
 Cho Eun-jung	3E
 Cho Eun-Ryung	3d
 Choe Un-sim	3E
@@ -236,8 +236,8 @@ Choe Yoon-seul	3a
 Choe Yun	3W
 Ch'oe Yun-ŭi	3c
 Choe Yu-ran	3a
-Choe Yu-ri	3EFjǬǮ
-Chōfu	3ȋ
+Choe Yu-ri	3EFjǬ
+Chōfu	3Ȉ
 Chōfū Kawaoka	3W
 Chōfu Kyan	3E
 Chōfū Nishide	3W
@@ -251,7 +251,7 @@ Chōgensai Eishō	3p
 Cho Geon-gyou	3EFǬ
 Gessho|Chō Gesshō	3p
 Cho Geun-hyeon	3d
-Choghtu Khong Tayiji	3Wĝǵ
+Choghtu Khong Tayiji	3Wĝ
 Chogi Kishaba	3E
 Chogo	3ǻ
 Chōgorō Kaionji	3W
@@ -333,9 +333,9 @@ Cho Hyun-soo	3EĮ
 Cho Hyun-suk	3E
 Cho Hyun-taek	3EFǬ
 Cho Hyun-wook	3Eī
-Cho Hyun-young	3amĒǴ
+Cho Hyun-young	3amĒ
 Choi Aei-young	3EK
-Choi Ah-jin	3aǴ
+Choi Ah-jin	3a
 Choi Ah-ra|Choi A-ra	3a
 Choi Ara	3aǴ
 Choi Bae-geun	3ě
@@ -372,7 +372,7 @@ Choi Byung-shik	3EK
 Choi Byung-so	3p
 Choi Byung-wook	3EĮ
 Choi Byung-yeon	3EĮ
-Choice	3RmȊ
+Choice	3Rm
 Choice37	3Dm
 Choi Chae-heung	3EĮ
 Choi Chang-gwon	32m
@@ -404,9 +404,9 @@ Choi Choong-ho	3ǳ
 Choi Choon-ok	3E
 Choi Chu-kyung	3C
 Choi Chul-kwon	3EK
-Choi Chul-soon	3EFǬǭ
+Choi Chul-soon	3EFǬ
 Choi Chul-won	3EFgǬ
-Choi Chul-woo	3EFǬǮ
+Choi Chul-woo	3EFǬ
 Choi Chung-il	3EU
 Choi Chung-min	3CEFǬǮ
 Choi Chung-seok	3E
@@ -480,7 +480,7 @@ Choi Gin Shing	3a
 Choi Gi-su	3EU
 Choigiviin Sangidorzh	3m
 Choi Gi-yun	3EFǬ
-Choi Go	3aǴ
+Choi Go	3a
 Choi Go-eun	3a
 Choi Gu-look	3EFǬ
 Choi Gwang-cheon	3EĮ
@@ -566,7 +566,7 @@ Choi Hyeon-su	3EFjǬ
 Choi Hye-Ra	3EN
 Choi Hye-seon	3Ǵ
 Choi Hye-sook	3E
-ChoiHyoBin	3įǲ
+ChoiHyoBin	3į
 Choi Hyo-eun	3a
 Choi Hyo-jin	3EFǬ
 Choi Hyo-jong	3ǳ
@@ -597,7 +597,7 @@ Choi Hyun-wook	3a
 Choi Hyun-woung	3EFǬ
 Choi Hyun-yeon	3EFǬ
 Choi Ihn-suk	3W
-Choi Ik-hyun	3Wcfǵ
+Choi Ik-hyun	3Wcf
 Choi Ik-hyung	3EFgǬ
 Choi Ik-jin	3EFǬ
 Choi Il-hwa	3a
@@ -627,7 +627,7 @@ Choi Jae Ho	2aǳ
 Choi Jae-hoon	2EWadĮ
 Choi Jae-hun	3EFǬ
 Choi Jae-hwan	3a
-Choi Jae Hyeok	3aǴ
+Choi Jae Hyeok	3a
 Choi Jae-hyeon	3EFǬ
 Choi Jae-hyun	3a
 Choi Jae-man	3m
@@ -687,7 +687,7 @@ Choi Jin-ho	2EFaĭĮǬ
 Choi Jin-hyuk	2am
 Choi Jin-ju	3E
 Choi Jin-Mi	3E
-Choi Jin-sil	2aǴ
+Choi Jin-sil	2a
 Jin Soo Choi|Choi Jin-soo	3EK
 Choi Jin-soo	3EFǬ
 Choi Jin-sung	3d
@@ -698,7 +698,7 @@ Choi Jisu	2amĒ
 Choi Ji-sung	3į
 Choi Ji-tae	3E
 Choi Ji-ung|Jiung	3am
-Choi Ji-woo	2aǴ
+Choi Ji-woo	2a
 Choi Ji-woong	3a
 Choi Ji-yeon	2EWa
 Choi Ji-yun	3E
@@ -708,7 +708,7 @@ Choi Jong-duk	3EFǬ
 Choi Jong-eun	3EĮ
 Choi Jongho	3amĒ
 Choi Jong-hoan	3EFǬ
-Choi Jong Hoon	3amĒǳ
+Choi Jong Hoon	3amĒ
 Choi Jong-hwan	3a
 Choi Jong-hyuk	3EFǬ
 Choi Jong-il	3Ğ
@@ -729,7 +729,7 @@ Choi Joon-won	3EĮ
 Choi Joon-Young	3a
 Choi Jum-hwan	3EU
 Jun Choi|Choi Jun	1EFǬ
-Choi Jung-han	3EFǬǮ
+Choi Jung-han	3EFǬ
 Choi Jung-hoon	3m
 Choi Jung-hui	3E
 Choi Jung Hwa	3E
@@ -740,7 +740,7 @@ Choi Jung-moon	3mĒ
 Choi Jung-sik	3E
 Choi Jung-sook	3E
 Choi Jung-won	2EFamǬ
-Choi Jung-woo	3aǴ
+Choi Jung-woo	3a
 Choi Jung-woon	3a
 Choi Jung-yoon	3a
 Choi Jun-ho	3EĮ
@@ -816,7 +816,7 @@ Choi Min-chang	3EĮ
 Choi Min-chul	3a
 Choi Min-geum	3a
 Choi Min-gu	3EĮ
-Choi Min-ho	2EVaĒǴ
+Choi Min-ho	2EVaĒ
 Choi Min-hwan	3amĒħ
 Choi Min-jae	3EĮ
 Choi Min-jeong	2E
@@ -864,7 +864,7 @@ Choi Myung-hoon	3E
 Choi Myung-hun	3EFǬ
 Choi Myung-ik	3W
 Choi Myung-jun	3Eī
-Choi Myung-kil	3Wfǵ
+Choi Myung-kil	3Wf
 Choi Myung-shik	3E
 Choi Myung-soo	3a
 Choi Myung-Yong	3EFǬ
@@ -880,12 +880,12 @@ Choi Na-yeon	3Eĭ
 Cho In-chol	3CEF
 Cho In-chul	3E
 Cho In-ho	3E
-Choinière	3Ȇ
+Choinière	3ȃ
 Cho In-jeong	3EFǬ
 Cho In-joo	3EU
 Choinoo Davaabond	3E
 Cho In-sin	3EĮ
-Choiński	3ȇ
+Choiński	3Ȅ
 Cho In-sun	3E
 Cho In-sung	3EĮ
 Choi Oh-baek	3EFǬ
@@ -916,7 +916,7 @@ Choirul Huda	3EFgǬ
 Choirun Nasirin	3EFǬ
 Choirunnisa	3E
 Choi Sam-hwan	3EV
-San|Choi San	26amįȈ
+San|Choi San	26amįȅ
 Choi San	3EFǬ
 Choi Sang-a	3a
 Choi Sang-duk	3EĮ
@@ -934,7 +934,7 @@ Choi Sang-yeop	3m
 Choi Se-beom	3E
 Choi Se-bin	3E
 Choi Se-chang	3EĮ
-Choiselat	3Ȇ
+Choiselat	3ȃ
 Choi Seo-hae	3W
 Choi Seo-in	3ǳ
 Choi Seok Gu	3a
@@ -966,7 +966,7 @@ Choi Seung-ho	2EFWadǬǵ
 Choi Seung-hoon	2EFaǬ
 Choi Seung-hwan	3EĮ
 Choi Seung-hyun	3m
-Choi Seung-in	3EFǬǮ
+Choi Seung-in	3EFǬ
 Choi Seung-ja	3Wǵ
 Choi Seung-joon	3m
 Choi Seung-jun	3EĮ
@@ -1008,7 +1008,7 @@ Choi Soo-yeon	3E
 Choi So Ri	3m
 Choi So-yoon	3aǴ
 Choi So-yul	3a
-Choi Su-bin	3EFVǬǮ
+Choi Su-bin	3EFVǬ
 Choi Su-hwan	3m
 Choi Su-im	3a
 Choi Su-ji	3E
@@ -1025,10 +1025,10 @@ Choi Sung-hoon	3EĮ
 Choi Sung-hwan	2EFmǬ
 Choi Sung-hyuk	3mǳ
 Choi Sung-hyun	3EFǬ
-Choi Sung Jae	3aǴ
+Choi Sung Jae	3a
 Choi Sung-jin	3m
 Choi Sung-joon	3a
-Choi Sung-keun	3EFǬǯ
+Choi Sung-keun	3EFǬ
 Choi Sung-kook	3a
 Choi Sung-kuk	2EFǬ
 Choi Sung-min	2EFamǬ
@@ -1072,7 +1072,7 @@ Choi Won-jong	3E
 Choi Won-joon	3EamĮ
 Choi Won-jun	3EĮ
 Choi Won-kwon	3CEFǬ
-Choi Won-myeong	3aǴ
+Choi Won-myeong	3a
 Choi Wonshik|Wonshik Choi	3c
 Choi Won-tae	3EĮ
 Choi Won-woo	3EFǬ
@@ -1101,7 +1101,7 @@ Choi Yee-eun	3Eī
 Choi Ye-hoon	3EFǬ
 Choi Ye-jin	3E
 Choi Ye-na	2amĒ
-Choi Yeo-jin	2aǴ
+Choi Yeo-jin	2a
 Choi Yeon-cheong	3a
 Choi Yeong-bae	3E
 Choi Yeong-do	3a
@@ -1181,7 +1181,7 @@ Choi Yu-na	3m
 Choi Yun-cheol	3EĮ
 Choi Yun-chil	3E
 Choi Yun-deok	3ĝ
-Choi Yung-keun	3EFǬǮ
+Choi Yung-keun	3EFǬ
 Choi Yun-hee	3Eī
 Choi Yun-hui	3EN
 Choi Yun-jung	3EN
@@ -1207,7 +1207,7 @@ Cho Jae-wan	3EFǬ
 Cho Jae-yong	3EFǬ
 Cho Jae-yung	3EĮ
 Cho Jea-ki	3E
-Chojecki	3ȇ
+Chojecki	3Ȅ
 Chöjé Döndrub Rinchen	3W
 Choje Lingpa	3W
 Cho Jeong-jin	3EĮ
@@ -1228,14 +1228,14 @@ Cho Jin-se	3ǳ
 Cho Jin-soo	3EFǬ
 Cho Jin-woong	3a
 Chōji Oka	3a
-Chōjirō	3ȋ
+Chōjirō	3Ȉ
 Chōjirō Nishida	3Eī
 Chojiro Tani	3E
 Chōji Sakuraki	3a
 Choji Taira	3E
 Chōji Yoshikawa	3W
-Chojna	3ȇ
-Chojnacki	3ȇ
+Chojna	3Ȅ
+Chojnacki	3Ȅ
 Cho Jong-gyu	3EĮ
 Cho Jong-hui	3E
 Cho Jong-Hwa	3EFǬ
@@ -1247,10 +1247,10 @@ Cho Joon-hyun	3EFǬ
 Cho Jung-hoon	3E
 Cho Jung-hun	3ě
 Cho Jung Hwan	3EU
-Cho Jung-hyun	3EFǬǮ
+Cho Jung-hyun	3EFǬ
 Cho Jung-myung	3E
 Cho Jung-rae	3ad
-Jo Jung-suk|Cho Jung-seok	2mǴ
+Jo Jung-suk|Cho Jung-seok	2m
 Cho Jung-su	3EĮ
 Cho Jung-tai	2Ǻ
 Cho Jung-won	3EĮ
@@ -1271,12 +1271,11 @@ Chokebore	3m
 Chokechai Charuensuk	3a
 Chokehold	3mċ
 Chokei Kishaba	3E
-Chōken	3ǹ
 Chōken Maruo	3W
 Choker	3m
 Choker Campbell	3m
 Chokesleeper	3mċČ
-Choketawee Promrut	3CEFǬǭ
+Choketawee Promrut	3CEFǬ
 Chokeules	3m
 Cho Keung-yeon	3CEFǬ
 Choke Yasuoka	3Eī
@@ -1292,7 +1291,7 @@ Choki Gyeltshen	3cy
 Cho Ki-hyang	3E
 Cho Kim-Byung	3E
 Choki Motobu	3E
-Chokina	3ȇ
+Chokina	3Ȅ
 Chokisai Eiryu	3p
 Chōkitsu Kurumatani	3W
 Choki Wangchuk	3EF
@@ -1300,7 +1299,7 @@ CHOKKAKU	3m
 Chokkalinga Bhagavathar	3a
 Choklap Nilsang	3EF
 Chokle Namgyel	3W
-Chokmorov	3ȇ
+Chokmorov	3Ȅ
 Iida Choko|Chōko Iida	3a
 Chōkō Ikuta	3W
 Chōko Kamoshita	3p
@@ -1332,7 +1331,7 @@ Cho Kun Yuan	3EĮ
 Chō Kuroyanagi	3W
 Cho Kwangjo	3Wf
 Cho Kwang-Rae	3CEFǬǯ
-Cho Kwi-jae	3CEFǬǭ
+Cho Kwi-jae	3CEFǬ
 Choky Andriano	3Ǵ
 Cho Kye-hyun	3EĮ
 Cho Kyeong-hwan	3EĮ
@@ -1364,20 +1363,20 @@ Chol Bom Sin	3E
 Cholby Martínez	3EFǫ
 Cholcheva Wongras	3Eĭ
 Chol-choon Kim	3ě
-Cholé	3Ȇ
-Cholenská	3ȇ
-Cholewa	3ȇ
+Cholé	3ȃ
+Cholenská	3Ȅ
+Cholewa	3Ȅ
 An Chol-Hyok	2EFǬ
 Cho-liang Lin	3m
 Cholik Syahmari	3a
 Cholil Mahmud	3m
-Cholín	3CEFǦǮ
+Cholín	3CEFǦ
 C. Holland	3E
-Chollet	3Ȇ
+Chollet	3ȃ
 Cholly Naranjo	3EĮ
 Chol Marial	3EK
 Cholmeley Austen-Leigh	3EW
-Cholmondeley-Pennell	3Ȅ
+Cholmondeley-Pennell	3ȁ
 Cholnatee Senson	3EF
 Cholo Berrocal	3mu
 Cholo Blanco	3EFǦ
@@ -1387,7 +1386,7 @@ Cholo Juvacho	3m
 Cholo Laurel	3d
 Cholomandinga	3mā
 Cholo Montironi	32hm
-Chołoniewski	3ȇ
+Chołoniewski	3Ȅ
 Cholo Valderrama	3m
 Chol Pak	3Eī
 Cholponbek Bazarbaev	3n
@@ -1400,7 +1399,7 @@ Choly Berreteaga	3o
 Choly Mur	3am
 Choman Hardi	3Wǵ
 Cho Man-hyeong	3EĮ
-Chombi	3amǴ
+Chombi	3am
 Chombo Silva	3m
 Chomchai Chatvilai	3a
 Chomden Rigpe Raldri	3W
@@ -1417,10 +1416,10 @@ Cho Min-hye	3m
 Cho Min-hyeok	3ET
 Cho Min-hyuck	3CEF
 Cho Min-jion	3EFǬ
-Cho Min-kook	3CEFǬǭ
+Cho Min-kook	3CEFǬ
 Cho Minkyong	3E
 Cho Min-kyu	3EFǬ
-Chomiński	3ȇ
+Chomiński	3Ȅ
 Cho Min-soo|Jo Min-su	3a
 Cho Min-suk	3EĮ
 Cho Min-sun	2E
@@ -1429,7 +1428,7 @@ Cho Min-woo	3EFǬ
 Cho Min Woong	3Om
 Cho Mi-nyeo	3a
 Miyeon|Cho Mi-yeon	2am
-Chomko	3ȇ
+Chomko	3Ȅ
 Chommanee Sor Taehiran	3EU
 Chommaphat Boonloet	3EF
 Hanashiro Chomo|Chōmo Hanashiro	3E
@@ -1441,7 +1440,7 @@ Chompoopuntip Temtanamongkol	3am
 Chompoo Sangpo	3EFǬ
 Chompoothip Jundakate	3ET
 Chom Singnoi	3E
-Chomsky	3ȇ
+Chomsky	3Ȅ
 Cho Mu-geun	3EĮ
 Cho Mun-chu	3EK
 Cho Myeong Jin	3a
@@ -1451,7 +1450,7 @@ Cho Myong-hui	3Wǵ
 Cho Myung-jun	3E
 Cho Myung-nam	3a
 Chon	3m
-Chona Madera	3Wǵ
+Chona Madera	3W
 Cho Nam-chul	3E
 Cho Nam-joo	3W
 Cho Nam-Kyu	3E
@@ -1467,7 +1466,7 @@ Chone Drakpa Shedrup|Drakpa Shedrub	3W
 Chone Figgins	3EĮ
 Chonei Hameagal|Honi Hameagal	3p
 Chone Szmeruk	3ě
-Chóng	3Ȉ
+Chóng	3ȅ
 Chon Gallegos	3EĪ
 An Chŏng-bok	3fě
 Chong BO Ma	3cy
@@ -1475,7 +1474,7 @@ Chongbong Band	3m
 Chong-Bum An	3ě
 Chong Chang-suk	3E
 Chong Chen	3cy
-Chong-chèng	3Ȉ
+Chong-chèng	3ȅ
 Chong Chi Tat	3ct
 Chong Chiu Sen	3m
 O Chong-chol	3EU
@@ -1497,8 +1496,8 @@ Chong Hyon-jong	3Wǵ
 Chŏng Hyŏn-ung	3p
 Chong-Hyun Ha|Ha Chonghyun	3p
 Chŏng In-bo	3Wě
-Chŏng Inhong	3Wcftǵ
-Chŏng Inji	3Wǵ
+Chŏng Inhong	3Wcft
+Chŏng Inji	3W
 Chong In Leong	3EFǬ
 Chong-kai Huang	3W
 Chong Ka-yan	3E
@@ -1546,13 +1545,13 @@ Chong-wŏn Yi	3ě
 Chong Wook Park	3cy
 Chǒngwù Xiānsheng	3W
 Chong Xian Hao	3E
-Chŏng Yag-yong|Jeong Yak-yong	3Wfǵ
+Chŏng Yag-yong|Jeong Yak-yong	3Wf
 Chong-Yang Li	3cy
 Chong Yee Fatt	3C
 Chong Yee Han	3E
 Chong Yee-Voon	3W
 Chŏng Yŏch'ang	3W
-Chong Yong-de	3CEFǬǯ
+Chong Yong-de	3CEFǬ
 Chong-Yun Li	3cy
 Chong-Zhou Zhang	3cy
 Chon Hye-yong	3m
@@ -1598,7 +1597,7 @@ Chow Un-Ju|Chon Un-ju	3E
 Chon Wachananon	3a
 Chon Wang	3E
 Chon Wolson	3Om
-Chony Fuentes	3aǴ
+Chony Fuentes	3a
 Chon Young-ae	3W
 Chony Wenpaserth	3EF
 Choo Chang-min	3d
@@ -1652,12 +1651,12 @@ Choo Young-woo	3a
 Chop Chop	3m
 Cho PD	3m
 Cho Pil-hyun	3EĮ
-Chopin	3Ȇ
+Chopin	3ȃ
 Cho Ping	3Eī
 Chopin Igari	3ǳ
 Chopin Tavares de Lima	3ĳ
 Chopise Hopongkyu	3E
-Choplin	3Ȇ
+Choplin	3ȃ
 Chopmaster J	3Rm
 Cho Po Tsien	3cy
 Choppa	3Rm
@@ -1673,15 +1672,15 @@ The Chopsticks	3m
 Chopstix	3m
 Chopy|Chopy Fatah	3amĒ
 Cho Pyeong-ho	3EĮ
-Chopyk	3ȇ
+Chopyk	3Ȅ
 Cho Pyone	3am
 Choqa Sultan Tekellu	3ĝ
-Choquehuanca	3ȅ
-Choquet	3Ȇ
+Choquehuanca	3Ȃ
+Choquet	3ȃ
 C. Horacio Canales	3Wa
 Cho Ramaswamy	3ad
-Chorąży	3ȇ
-Chorbadzhiyski	3ȇ
+Chorąży	3Ȅ
+Chorbadzhiyski	3Ȅ
 Chor Boogie	3p
 Chorche Romance	3W
 Chór Czejanda	3m
@@ -1699,24 +1698,24 @@ Chorfah Tor.Sangtiennoi	3EU
 Chor Haphalang	3EU
 Chor Hooi Yee	3E
 Corício de Gaza|Choricius of Gaza	3f
-Chorier	3Ȇ
+Chorier	3ȃ
 Chōrin Kawakita	3ct
 Chori Normurodov	3ct
 Cho Riyu	3E
 Chór Kameralny Musica Sacra|Musica Sacra: Warsaw-Praga Cathedral Choir	3m
 Chormaqan	3ĝ
 Chorng-Yuan Hwang	3c
-Chornii	3ȇ
-Chornohuz	3ȇ
-Chornokondratenko	3ȇ
-Chornovil	3ȇ
-Chornovol	3ȇ
-Chorny	3ȇ
+Chornii	3Ȅ
+Chornohuz	3Ȅ
+Chornokondratenko	3Ȅ
+Chornovil	3Ȅ
+Chornovol	3Ȅ
+Chorny	3Ȅ
 Chorny Kofe	35m
 Choro Mbenga	3CEFjǪ
-Choron	3Ȇ
-Chorosińska	3ȇ
-Chorosiński	3ȇ
+Choron	3ȃ
+Chorosińska	3Ȅ
+Chorosiński	3Ȅ
 Chorouk Chelouati	3a
 Chorpan Tarkan|Chorpan Tarkhan	3ĝ
 Chorshanbe Alovatov	3m
@@ -1727,7 +1726,7 @@ Chorus Paulinus	3m
 Chorus Sanctae Ceciliae	3m
 Chór vážskych muzikantov	3m
 Chorwai Lui	3EK
-Chorý	3ȇ
+Chorý	3Ȅ
 Chu Yuan|Chor Yuen	3ad
 Chosai Kiyomaru	3p
 Cho Sang-beom	3EFǬ
@@ -1761,13 +1760,13 @@ Cho Seon-jak	3Wǵ
 Cho Seon-yeon	3E
 Choses Sauvages	36m
 Cho Seungah	3E
-Cho Seung-hee|Jo Seung-hee	3amĒǴ
+Cho Seung-hee|Jo Seung-hee	3amĒ
 Cho Seung-hui	3aǳ
 Cho Seung-min	3E
 Cho Seung-soo	3EĮ
 Cho Seung-woo	3a
 Cho Sheng-ling	3E
-Cho Shik|Cho Sik	3Wfǵ
+Cho Shik|Cho Sik	3Wf
 Choshinada Denemon	3E
 Choshin Chibana	3E
 Chōshin Kabira	3WĴ
@@ -1828,7 +1827,7 @@ Chote Praepan	3W
 Cho Teranishi	3cy
 Chote Suvatti	3cy
 Chotika Mueanta	3EF
-Chotika Wongwilas	3aǴ
+Chotika Wongwilas	3a
 Choti Lamsam	3Ğ
 Chotima Yamee	3cy
 Chotinan Theerapapong|Chotinan Theerapatpong	3EFǬ
@@ -1842,7 +1841,7 @@ Os Chotos	3m
 Chot Reyes	3EK
 Chotu	3p
 Chotulal Narhari Rane	3am
-Cho U	3EȈ
+Cho U	3Eȅ
 Chouaib Bellaarouch	3EFǪ
 Chouaib Boulkaboul	3EF
 Chouaib Bouloudinat	3EU
@@ -1873,7 +1872,7 @@ Chou Heng-Yin	3a
 Chou Hsu-reng	3E
 Chou Huiying	3m
 Chou Hung-li	3E
-Chouinard	3Ȇ
+Chouinard	3ȃ
 Io Chou|Chou Io	3cy
 Cho Ui-seok	3d
 Chou Jifan	3c
@@ -1909,13 +1908,12 @@ Chou Sheng Hsun	3EĮ
 Chou Sinti	3EFǬ
 Chou Sufei	3a
 Chou Szu-Chi	3EĮ
-Chou Tai-ying	3CEFjǯ
+Chou Tai-ying	3CEFj
 Chou Tao	3E
 Chouti Bhaskar	3m
 Chou Tien-Chen	2E
 Chou Ting-shan	3W
 Chou Ting Ting	3E
-Tzuyu|Chou Tzuyu	2Ǵ
 Chou Wei-hang	3f
 Chou Wen-chung	32m
 Chou Yen-Nung	3EĮ
@@ -1925,14 +1923,14 @@ Chou Yi Syong	3s
 Chou Yu	3a
 Chou Yu-Ping	3E
 Zhao'ao Qiu|Chou Zhaoao	3W
-Chovan	3ȇ
-Chovanec	3ȇ
+Chovan	3Ȅ
+Chovanec	3Ȅ
 Chovanie Amatkarijo	3EFǩ
 Chovo	3m
 Chovrenko	3cy
 Chov Sotheara	3E
 Chovvakkaran Shahid	3E
-Chow	3Ȅ
+Chow	3ȁ
 Chōwa Kishimoto	3W
 Chowallur Krishnankutty	3Wam
 Chowang Drakpa	3W
@@ -1993,14 +1991,14 @@ Chow Shiu-hung	3EF
 Chow Siu Po	3Om
 Chow Siu Ying	3a
 Chow Tai Ming	3E
-Chow Tak Pong	3amǴ
+Chow Tak Pong	3am
 Chow Tin Hang	3mu
 Chow Tsun Man	3E
 Chow Tsz Ki	3E
 Chow Wan	3a
 Chow-Yang Lee	3cy
 Chow, Yiu Fai	3W
-Chow Yun-Fat	1mǴ
+Chow Yun-Fat	1m
 Chow Yun-fat filmography	3a
 Choya	3į
 Cho Yae-lee	3E
@@ -2023,7 +2021,7 @@ Choy Kai-Young	3EĮ
 Choy Kam Chiu	3p
 Choy Kam Shing	3E
 Choy Mow Thim	3EĬ
-Choynowski	3ȇ
+Choynowski	3Ȅ
 Cho Yo-han	3EĮ
 Cho Yong-beom	3EĮ
 Cho Yong-cheol	3EĮ
@@ -2043,7 +2041,7 @@ Cho Yoon-je	3ě
 Cho Yoon-jeong	3ET
 Cho Yoon-kyoung|Yoon-kyoung  Cho	3cl
 Cho Yoon-Kyung	3a
-Cho Yoon-ok	3CEFǬǮ
+Cho Yoon-ok	3CEFǬ
 Cho Yoon-seong	3EĮ
 Cho Yoon-woo	3a
 An Cho-young	3E

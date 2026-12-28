@@ -1,12 +1,12 @@
 Pål Aamodt	3EF
 Pál Ábel	3m
-Palac	3ȇ
+Palac	3Ȅ
 The Palace Guard	3m
 The Palace Guards	3m
 Pál Acél	3Wd
-Palacín	3ȅ
+Palacín	3Ȃ
 Paladej Srisuk	3cy
-Pălădescu	3ȇ
+Pălădescu	3Ȅ
 Paladin	3m
 Paladine Roye	3p
 The Paladins	3m
@@ -19,21 +19,21 @@ Palaemon	3ėǻ
 Palaephatus	2Wěǻ
 Palaephatus of Abydus	3ě
 Palaephatus of Athens	3W
-Palafox	3ȅ
+Palafox	3Ȃ
 P. Alagendra	3E
-Palagin	3mȇ
+Palagin	3mȄ
 Pál Agócsy	3cy
 Palagummi Padmaraju	3Wǵ
 Palagummi Sainath	3W
-Palágyi	3ȇ
-Palahniuk	3ȇ
+Palágyi	3Ȅ
+Palahniuk	3Ȅ
 Pa Laide	3E
 Palais Schaumburg	3m
 Pál Ajkay	3W
-Palak	3ȇ
+Palak	3Ȅ
 Palakala Seetharam Bhat	3W
 Palak Gulia	3E
-Palak Jain	3aǴ
+Palak Jain	3a
 Palakkad Sreeram	3m
 Palakkeezh Narayanan	3W
 Palak Kohli	3E
@@ -46,7 +46,7 @@ Palak Purswani	3a
 Palak Tiwari	3a
 Pål Alexander Kirkevold	3EF
 Pál Alföldy	3cy
-Palamarchuk	3ȇ
+Palamarchuk	3Ȅ
 Pál Ambrózy	3c
 Pål Amdam	3m
 Palamdorjiin Bayar	3EU
@@ -55,19 +55,19 @@ Palamedes, II Palamedesz|Palamedes Palamedesz II	3p
 Palamedes, I Palamedesz|Palamedes Palamedesz	3p
 Palamède Tronc de Codolet	3W
 Palamia Lilomaiava	3E
-Palamidessi	3ȁ
+Palamidessi	3Ǿ
 Palamo Kulene	3EF
 Luiz Bento Palamone|Palamone	3BEǎ
-Palana	3ȁ
+Palana	3Ǿ
 Pala Narayanan Nair	3Wǵ
 Pál Andai	3r
-Palander	3ȉ
+Palander	3Ȇ
 Pål Anders Stubsveen	3EF
 Pål Anders Ullevålseter	3EP
 Pål Andre Czwartek	3EF
 Pål André Helland	3CEFǯ
-Palandt	3Ȃ
-Pălăngeanu	3ȇ
+Palandt	3ǿ
+Pălăngeanu	3Ȅ
 Pål Angell-Hansen	3EF
 Pal Angelo Funk|Pál Funk	3e
 Pål Angelskår	3Wm
@@ -82,12 +82,12 @@ Pál Antal	3a
 Pál Antal Batta	3W
 Paul II Anton, Prince Esterházy|Pál Antal Esterházy	3m
 Paul III Anton, Prince Esterházy|Pál Antal Esterházy	3m
-Palanti	3ȁ
+Palanti	3Ǿ
 Pál Ányos	3Wǵ
 Pala Paul	3EF
 Palaphoom Kovapitukted	3ET
 Pál Arató	3m
-Palarea	3ȅ
+Palarea	3Ȃ
 Pål Arne Aam	3EF
 Pål Arne Fagernes	3EU
 Pål Arne Johansen	3CEF
@@ -104,25 +104,25 @@ Palash Nandy	3E
 Palash Sarkar	3ct
 Palash Sen	3am
 Pala Singh	3Eī
-Palasse	3Ȇ
-Palast	3Ȃ
-Pałasz	3ȇ
-Palaszczuk	3Ȅȇ
+Palasse	3ȃ
+Palast	3ǿ
+Pałasz	3Ȅ
+Palaszczuk	3ȁȄ
 Pala Thankam	3a
 Palatka Gypsy Band	3m
-Palatnik	3ȇ
-Palatu	3ȇ
+Palatnik	3Ȅ
+Palatu	3Ȅ
 Palauni Ma Sun	3EĪ
 Palaye Royale	2m
-Palazón	3ȅ
-Palazuelo	3ȅ
-Palazuelos	3ȅ
-Palazzani	3ȁ
+Palazón	3Ȃ
+Palazuelo	3Ȃ
+Palazuelos	3Ȃ
+Palazzani	3Ǿ
 palazzesi giacomo	3mu
-Palazzi	3ȁ
-Palazzo	3ȁ
-Palazzolo	3ȁ
-Palazzotto	3ȁ
+Palazzi	3Ǿ
+Palazzo	3Ǿ
+Palazzolo	3Ǿ
+Palazzotto	3Ǿ
 Pál Babos	3W
 Pál Bajka	3a
 Pál Bakó	3E
@@ -148,7 +148,7 @@ Pál Benedek	3Wc
 Pal Charles Benko|Pal Benko	2EX
 Pål Benum	3Eī
 Pál Beregszászi Nagy	3r
-Pál Berendi	3CEFǭ
+Pál Berendi	3CEF
 Pål Berger	3E
 Pál Berzeviczy	3W
 Pál Besztercei	3a
@@ -185,7 +185,7 @@ PAL chan	1EF
 Palchen Opo	3W
 Pål Christensen	3W
 Pål Christian Eggen	3a
-Palčič	3ȇ
+Palčič	3Ȅ
 Pál Cramer	3W
 Pál Csabay	3a
 Pál Csanádi	3Ĕ
@@ -198,7 +198,7 @@ Pál Csillag	3ct
 Pál Csokán	3Wc
 Pál Csomay	3W
 Pál Csonka	3cr
-Palcy	3Ȇ
+Palcy	3ȃ
 Pál Czeglédi	3W
 Pål Dahlstrøm	3E
 Pál Darabos	3Ĕ
@@ -213,20 +213,20 @@ Pál Dercsényi	3W
 Pál Derecskei	3W
 Pal Dhillon	3W
 Pál Dippold	3W
-Páldís	3ȏ
-Pál Doleschall	3Wcǵ
+Páldís	3Ȍ
+Pál Doleschall	3Wc
 Pál Domonkos	3ES
 Pál Dömötör	3W
 Pál Domszky	3ě
 Pál Dóra	3E
-Paldra	3ȇ
-Paldre	3ȇ
-Paldrok	3ȇ
+Paldra	3Ȅ
+Paldre	3Ȅ
+Paldrok	3Ȅ
 Pál Dudok	3W
 Pál Dunay	3E
 Paldy Bokila	3EFǩǪ
 Pale	3mķ
-Paleckis	3ȇ
+Paleckis	3Ȅ
 Paledusk	3m
 Pál Edvi Illés	3Wǵ
 Paleface	3m
@@ -239,7 +239,7 @@ Pål Eide	3E
 Pål Eide Skarlo	3E
 Pal Eirik Gundersen	3E
 Paleis van Boem	3m
-Palek	3ȇ
+Palek	3Ȅ
 Paleka	3mĀ
 Pål Ekeberg Schjerve	3EF
 Pál Elekes	3a
@@ -250,38 +250,38 @@ Palemón Huergo	3W
 Pál Engel	3ě
 Pål Enger	3EFp
 Palenke Soultribe	3m
-Palenzuela	3ȅ
+Palenzuela	3Ȃ
 Pale Olofsson	3a
-Paleologa	3ȁ
+Paleologa	3Ǿ
 Paleologos C. Candargy	3cy
 The Pale Pacific	3m
-Paler	3ȇ
+Paler	3Ȅ
 Pál Erdőss	3d
 Pál Érdy	3Om
 Pål Erik Glomsaas	3E
 Pål Erik Ulvestad	3EF
 Palerio di Telese	3ė
-Palermi	3ȁ
-Palermo Giangiacomi	3Wěǵ
+Palermi	3Ǿ
+Palermo Giangiacomi	3Wě
 Palermo Painter	3p
 Pál Erős	3a
 Pale Saints	3m
 Palesa Mokubung	3e
-Palesa Molefe	3WaǲǴ
+Palesa Molefe	3WaǴ
 Palesa Sekhonyana	3EV
-Pål Espen Kilstad	3aǳ
+Pål Espen Kilstad	3a
 Pål Espolin Johnson	3W
 Pál Esterházy	3m
 Palestinian	3Ğ
 Palestinian novelist	3W
 Palet	3m
-Paletta	3ȁ
+Paletta	3Ǿ
 Palette	3m
 Paletti	3m
 Pale Waves	3m
 The Pale White	3m
 P. Alexander Hulley	3cy
-Páley	3ȏ
+Páley	3Ȍ
 Pál Fabri	2W
 Pál Faigel	3W
 Pál Faragó	3EX
@@ -291,11 +291,11 @@ Pál Fejes	3ct
 Paul Fejos|Pál Fejős	3cdě
 Pál Feke	3a
 Pál Fekete	3Oam
-Pálffy	3ȇ
+Pálffy	3Ȅ
 Pálffy Olly	3a
-Pálfi	3ȇ
+Pálfi	3Ȅ
 Pál Ficsku	3W
-Pál Fischer	1EFǜǮ
+Pál Fischer	1EFǜ
 Pål Fjelde	3EF
 Pál Fodor	3ě
 Pál Földes	3cy
@@ -303,13 +303,13 @@ Pál Földi	3W
 Pál Forró	3W
 Pål Forsnes	3EF
 Pál Fráter	3W
-Palfreeman	3Ȅ
-Palfrey	3Ȅ
-Palfreyman	3Ȅ
+Palfreeman	3ȁ
+Palfrey	3ȁ
+Palfreyman	3ȁ
 Pal Fried	3p
-Pálfríður	3ȏ
+Pálfríður	3Ȍ
 Pál Fröhlich	3c
-Pálfy	3ȇ
+Pálfy	3Ȅ
 Pál Gaál	3EP
 Pál Gábor	1d
 Pál Gadó	3c
@@ -329,7 +329,7 @@ Palghat R. Raghu	3m
 Palghat R Ramprasad	3m
 Palghat Srirama Bhagavathar	3m
 Pal Ghotra	3EK
-Palgi	3ȇ
+Palgi	3Ȅ
 Pál Gilly-Goldberger	3EFg
 Pål Gitmark Eriksen	3W
 Pål Gjermundsen	3E
@@ -348,8 +348,8 @@ Pál Gulyás	3Wǵ
 Pål Gunnæs	3p
 Pål Gunnar Mikkelsplass	3E
 Pal Gurdaspuri	3W
-Palgut	3ȇ
-Palguta	3Ȅ
+Palgut	3Ȅ
+Palguta	3ȁ
 Pál Guttenberg	3W
 Pål Guttormsen	3E
 Pál Gyarmati	3E
@@ -363,7 +363,7 @@ Palhaço Pimentinha	3ı
 Palhaço Sorriso	3m
 Pál Hadházy	3cy
 Pål-Håkon Bjørtomt	3E
-Pálhanna	3ȏ
+Pálhanna	3Ȍ
 Pål Hansen	1E
 Pål Hanssen	3E
 Pål Håpnes	3CEF
@@ -377,7 +377,7 @@ Pál Havassy	3r
 Pal Hazuki	3a
 Pål H. Christiansen	3WĴ
 Pál Heim	3Ĕ
-Pálheiður	3ȏ
+Pálheiður	3Ȍ
 Pál Helmich	3EF
 Pål Hembre	3E
 Pál Hencsei	3c
@@ -388,7 +388,7 @@ Pál Hermann	1m
 Pál Hernádi	3EF
 Pál Hetényi	3a
 Pál Hidas	3c
-Pálhildur	3ȏ
+Pálhildur	3Ȍ
 Palhinha	3CğģǈǉǮ
 Pál Hoffman	3E
 Pál Hoitsy	3c
@@ -407,18 +407,18 @@ Pali Bhupinder Singh	3W
 Palibroda Nadiya	3cl
 Pál Ignotus	3Wě
 Paliha	3E
-Palii	3ȇ
-Paliiv	3ȇ
-Palij	3ȇ
-Palik	3ȇ
+Palii	3Ȅ
+Paliiv	3Ȅ
+Palij	3Ȅ
+Palik	3Ȅ
 Pali Khadim	3W
 Paliko Jimsheladze	3E
 Pali Kuke	3d
 Pali-Maja	3Wǵ
 Pali Meller	3r
 Pali Miska	3ě
-Pálín	3ȏ
-Palina	3amȏ
+Pálín	3Ȍ
+Palina	3amȌ
 Palina Aliaxandrava	3E
 Palina Arlovich	3EN
 Palina Glebova	3E
@@ -429,12 +429,12 @@ Palina Kaspiarovich	3E
 Palina Kastsiukavets	3EK
 Palina Piatrova	3E
 Polina Pivovarova|Palina Pivavarava	3EĬ
-Palina Rojinski	2DamǴ
+Palina Rojinski	2Dam
 Palina Sharenda-Panasiuk	3ě
 Palina Slancheuskaya	3E
 Palina Syrkina	3a
 Palina Talankova	3Eī
-Pálinkás	3ȇ
+Pálinkás	3Ȅ
 Pálinkás Tibor	3c
 Palin Naradasiri	3a
 Palion	3ǲ
@@ -449,15 +449,15 @@ Palita Padalipta	3W
 Palitchoke Ayanaputra	3m
 Palitha Kumara	3E
 Palitha Silva	3a
-Palitiel Zamoshchin	3Wǵ
+Palitiel Zamoshchin	3W
 Palito Ortega	3adm
 Palito Ortega Matute	3cd
-Paliukas	3ȇ
-Paliwoda	3Ȅ
+Paliukas	3Ȅ
+Paliwoda	3ȁ
 Paliz Khoshdel	3d
 Vincenzo Palizzolo Gravina|Palizzolo Gravina	3W
 Pål Jackman	3dmu
-Pål Jacobsen	3EFǮ
+Pål Jacobsen	3EF
 Pál Jákó	3a
 Pál Jakucs	3Wcy
 Pál Jámbor	3Wǵ
@@ -466,7 +466,7 @@ Pál Jancsó	3a
 Pål-Jan Stokke	3E
 Pál Járdányi	3m
 Pál Jászay	3ě
-Pál Jávor	2CEFampǮ
+Pál Jávor	2CEFamp
 Pál Jedlicska	3W
 Pål Jensen	1am
 Pál Joensen	2EN
@@ -479,7 +479,7 @@ Pål Jostad	3Eī
 Pál Juhász	3ě
 Pál Juhász-Nagy	3cy
 Pál Justus	3Wǵ
-Palka	2ȇ
+Palka	2Ȅ
 Pál Kadosa	3mēĨ
 Pál Káldi	3c
 Pál Kalmár	3m
@@ -502,17 +502,17 @@ Pál Kéri	3W
 Pál Kertész	3d
 Pál Keszler	3hmĔ
 Palk Hansaem	3W
-Palkin	3ȇ
+Palkin	3Ȅ
 Pál Király	3Ec
 Pál Királyhegyi	3Wǳ
 Pál Kiss	3ĝ
 Pál Kitaibel	2cy
 Pál Klenovits	3r
 Pál Klunzinger	3r
-Pál Kő	2sȇ
+Pál Kő	2sȄ
 Pál Kocsis	3a
 Pál Koczka	3EK
-Palkó Dárdai	3EFǣǯ
+Palkó Dárdai	3EFǣ
 Pál Kolbány|Paul Kolbáni	3WcyĔ
 Pál Kolozs	3W
 Pál Komáromy	3Om
@@ -521,7 +521,7 @@ Pál Koroda	3Wěǵ
 Pál Kótay	3rĔ
 Pál Köteles	3W
 Pál Kovács	2EWĔ
-Palkovič	3ȇ
+Palkovič	3Ȅ
 Pål Kristensen	3Em
 Pål Kristian Gulbrandsen	3E
 Pål Kristian Økland	3EF
@@ -538,8 +538,8 @@ Pál Kupán	3ct
 Palkuriki Somanatha	3Wǵ
 Pål Kvaløy	3m
 Palky	3m
-Páll	2ȂȄȇȏ
-Palla	3Wmȇ
+Páll	2ǿȁȄȌ
+Palla	3WmȄ
 Pallab Chatterjee	3cy
 Pallab Das	3E
 Pallab Das Gupta	3E
@@ -547,7 +547,7 @@ Pallab Kirtania	3am
 Palladam Sanjiva Rao	3m
 Pallada Olympovna Bogdanova-Belskaya	3W
 Palladas	2Wǵ
-Palladino	3ȁ
+Palladino	3Ǿ
 Palladium	3m
 Palladius	3Wǻ
 Palladius Iatrosophista	3Ĕ
@@ -556,42 +556,42 @@ Palladius of Auxerre	3ė
 Palladius of Saintes	3ė
 Palladiy	2c
 Palla Durgaiah	3W
-Pallady	3ȇ
+Pallady	3Ȅ
 Pallady Bogdanov	3m
-Pallag	3ȇ
+Pallag	3Ȅ
 Pál Lágler	3EF
 Pál Lakatos	3EU
 Pál Lakos	3EF
 Pallam Anfal	3E
 Pallamides di Bellindote|Pallamidesse di Bellindote del Perfetto	3W
 Pallance Dladla	3a
-Pallandt	3ȉ
-Pallarés	3ȅ
-Páll á Reynatúgvu	3EFǯ
+Pallandt	3Ȇ
+Pallarés	3Ȃ
+Páll á Reynatúgvu	3EF
 Páll Árpád	3W
 Pål Larsen	3EN
 Pallas	3mǻ
-Pallase	3ȇ
-Pallaske	3Ȃ
+Pallase	3Ȅ
+Pallaske	3ǿ
 Pallas Kunaiyi-Akpannah	3EK
-Pallasmaa	3ȇ
+Pallasmaa	3Ȅ
 Pallaso	3m
 Pallassana Vaithi Pattar Mayuranathan	3cy
 Palla Strozzi	3fǼ
 Pál László	1s
 Pallathadka Keshava Bhat	3cy
 Pallathu Raman	3W
-Pallauf	3Ȃ
+Pallauf	3ǿ
 Pallavi	3a
 Pallavi Aggarwal	3e
 Pallavi Aiyar	3W
 Pallavi Batra	3a
 Pallavi Chatterjee	3a
-Pallavicini	3ȁ
-Pallavicino	3ȁ
+Pallavicini	3Ǿ
+Pallavicino	3Ǿ
 Pallavi Dani	3clt
 Pallavi Dey	3a
-Pallavidino	3ȁ
+Pallavidino	3Ǿ
 Pallavi Fauzdar	3EP
 Pallavi Gowda	3a
 Pallavi G. Shah	3EX
@@ -600,7 +600,7 @@ Pallavi Gupta	3a
 Pallavi Jagtap	3E
 Pallavi Joshi	2a
 Pallavi Kaluvehalli	3E
-Pallavi Kulkarni	3aǴ
+Pallavi Kulkarni	3a
 Pallavi Patil	3a
 Pallavi Pradhan	3a
 Pallavi Purohit	3a
@@ -616,7 +616,7 @@ Pallavkumar Das	3E
 Pallavur Appu Marar	3m
 Pallav Vora	3E
 Páll Axel Vilbergsson	3EK
-Pál Lázár	3EFpǭ
+Pál Lázár	3EFp
 Pallbearer	3m
 Páll Bergþórsson	3c
 Páll Danielsen	3a
@@ -624,7 +624,7 @@ Páll Didriksen	3EF
 Palle Aarslev-Nielsen	3m
 Palle Åberg	3p
 Palle Berthelsen	3ĝ
-Palle Birch	3aǳ
+Palle Birch	3a
 Palle Brinck	3EF
 Palle Brunius	3a
 Palle Bruun	3EF
@@ -663,7 +663,7 @@ Palle Lykke Ravn	3Wa
 Palle Mikkelborg	3mĀ
 Palle Mørk	3s
 Pälle Näver	3Wǵ
-Pallenberg	3Ȃȉ
+Pallenberg	3ǿȆ
 Palle Nielsen	3EX
 Palle Pernevi	3s
 Palle Petersen	3EFW
@@ -673,14 +673,14 @@ Palle Rosenkrantz	3W
 Pallers	3m
 Palle Rydahl Drost	3r
 Palle Schultz	3E
-Pallesen	3ȉ
-Pallesi	3ȁ
+Pallesen	3Ȇ
+Pallesi	3Ǿ
 Palle Sigsgaard	3W
 Palle Skov Jensen	3Ğ
 Palle Sørensen	3EF
 Palle Suenson	3r
 Palle Svensson	3pě
-Pallete	3ȅȆ
+Pallete	3Ȃȃ
 Palle Thrane	3p
 Palle Tillisch	3ES
 Palle Torp	3mu
@@ -692,10 +692,10 @@ Páll Guðlaugsson	3CEFg
 Páll Guðmundsson	3ms
 Páll Holm Johannesen	3W
 Palli Augustinussen	3CEF
-Pallier	3Ȃ
+Pallier	3ǿ
 Palli Gudmundsson	3mħ
 Pál Lilik	3EF
-Pällin	3ȇ
+Pällin	3Ȅ
 Pál Lipták	2cprě
 Páll Ísólfsson	3hm
 Palliyara Sreedharan	3WĴ
@@ -705,17 +705,17 @@ Páll J. Nolsøe	3W
 Páll Joensen Müller	3EF
 Páll Jónsson	3W
 Pall Jonsson i Vidvik	3W
-Páll Klettskarð	3EFǮ
+Páll Klettskarð	3EF
 Páll Kolbeinsson	3EK
 Páll Melsteð	3ě
 Páll Mohr Joensen	3EF
-Pallo	3ȇ
+Pallo	3Ȅ
 Pál Löffler	3W
 Pål Løkkeberg	3ad
 Páll Ólafsson	3EFWǵ
 Pallop Pinmanee	3ĝ
-Pallotta	3ȁ
-Pallotti	3ȁ
+Pallotta	3Ǿ
+Pallotti	3Ǿ
 Pál Lovász	3W
 Pål Løytnantsdreng	3m
 Páll Pálsson	3a
@@ -731,8 +731,8 @@ Pål Lundin	3EFg
 Pallu Reddanna	3c
 Pál Luthár	3W
 Páll Vídalín	3W
-Pål Lydersen	3EFǖǭ
-Palm	3mȂȄȇȉ
+Pål Lydersen	3EFǖ
+Palm	3mǿȁȄȆ
 Pálma Baász-Szigeti	3p
 Pálma Balogh	3E
 Palma Calderoni	3m
@@ -768,28 +768,28 @@ Jacopo Palma|Palma Vecchio	2Ǽ
 Palma violets	3m
 Pál Mazalán	3c
 Palm Beach Pete	3ETǲ
-Palmberg	3Ȃ
+Palmberg	3ǿ
 Palmbomen	3Dm
 Pål McCarthy	3E
-Palmcrantz	3ȉ
-Palme	3Ȃ
+Palmcrantz	3Ȇ
+Palme	3ǿ
 Pál Medgyesi	3W
 Pál Medgyessy	3act
 Palmeira Cruz	3a
 Palmeirim Silva	3ı
 Pål Meistad	3E
-Palmen	3Ȃ
+Palmen	3ǿ
 Pálmenes Yarza	3W
 Palmenia Agudelo	3Eī
 Palmenia Pizarro	3m
-Palmer	3ȂȊ
+Palmer	3ǿ
 Palmer Bowman	3a
 Palmer Brown	3WĴ
 Palmer Cox	3WĴǵ
 Palmer Hayden	3p
 Palmer Hermundslie	3Ğ
 Palmer Hildebrand	3EĮ
-Palmerina	3ȍ
+Palmerina	3Ȋ
 Palmerinda Donato	3w
 Palmerino di Guido	3p
 Palmério Dória	3Ĳ
@@ -799,32 +799,32 @@ Palmer Luckey	2cĞ
 Palmer Marchi	3cy
 Palmer McAbee	3m
 Palmer Pyle	3EĪ
-Palmers	3ȉ
+Palmers	3Ȇ
 Palmer-Scallop Painter	3p
 Palmer Taylor	3E
-Palmer-Tomkinson	3Ȅ
+Palmer-Tomkinson	3ȁ
 Palmer Traulsen	3m
 Palmer Wapau	3E
 Palmer Williams	3EĪ
 Palmer Williams Jr.	3a
 Palmer Wilsie	3EĪ
 Pál Mészöly	3EF
-Pálmey	3ȏ
-Palmfelt	3ȉ
-Pálmfríður	3ȏ
-Palmgren	3ȉ
+Pálmey	3Ȍ
+Palmfelt	3Ȇ
+Pálmfríður	3Ȍ
+Palmgren	3Ȇ
 Palm Heinrich Ludwig von Boguslawski	3c
-Pálmi	3ȏ
-Palmiera	3ȍ
+Pálmi	3Ȍ
+Palmiera	3Ȋ
 Palmièri	3a
-Palmiero	3ȁ
+Palmiero	3Ǿ
 Pálmi Gestsson	3a
 Pálmi Gunnarsson	3mķ
 Pál Miháltz	3p
 Pál Mihály	3a
 Pál Mihály Régeni	3f
 Pálmi Hannesson	3c
-Palmina	3ȍ
+Palmina	3Ȋ
 Pál Mindszenti	3EFg
 Palminor Rodrigues Ferreira	3m
 Palmira Barbosa	3E
@@ -834,7 +834,7 @@ Palmira Brummett	3ě
 Palmira Correa	3p
 Palmira Cristina Marçal|Palmira Marçal	3AEK
 Pálmi Rafn Arinbjörnsson	3EF
-Pálmi Rafn Pálmason	3EFǯ
+Pálmi Rafn Pálmason	3EF
 Palmira González Boullosa	3W
 Palmira Jaquetti i Isant	3Wmǵ
 Palmira Loayza	3EFj
@@ -847,7 +847,7 @@ Palmira Várhegyi Lucas	3m
 Palmira Ventós Cullell	3W
 Palmire Mbu	3EK
 Palmirinha Onofre	3IĲ
-Palmiro	3ȍ
+Palmiro	3Ȋ
 Palmiro Di Dio	3CEFǝǤ
 Palmiro Lago	3ES
 Palmiro Luigi Pastorelli	3EFǑǤ
@@ -855,12 +855,12 @@ Palmiro Masciarelli	3EĬ
 Palmiro Salas	3CEF
 Palmiro Serafini	3E
 Palmiro Togliatti	2fǽ
-Palmisano	3ȁ
-Palmiste	3ȇ
+Palmisano	3Ǿ
+Palmiste	3Ȅ
 Palmistry	3m
 Palmiyeler	3m
 Pál Mizser	3p
-Palmlöf	3ȉ
+Palmlöf	3Ȇ
 Palmo Addario	3mu
 Palmolive	3mħ
 Pál Molnár	3W
@@ -868,13 +868,13 @@ Pál Molnár C.	3p
 Pál Móricz	3W
 Pål Mortensen	3E
 Pál Morvay	3W
-Palmquist	3ȉ
-Palmre	3ȇ
-Palmroth	3ȉ
+Palmquist	3Ȇ
+Palmre	3Ȅ
+Palmroth	3Ȇ
 Palms	3m
 Palm Springs	3m
-Palmstierna	3ȉ
-Palmstruch	3ȉ
+Palmstierna	3Ȇ
+Palmstruch	3Ȇ
 Pál Munkácsi	3a
 Palmy	3m
 Palmyra Briedienė-Navickaitė	3hm
@@ -901,12 +901,12 @@ Pål Nisja-Wilhelmsen	3W
 Pål Norheim	3W
 Pál Nyerges	3p
 Pål Nyrén	3c
-PALO!	3mȇ
+PALO!	3mȄ
 Paloalto	3m
 Pál Oberfrank	3a
 Paľo Bielik	3ad
 Paľo Bohuš	3W
-Palócz	3ȇ
+Palócz	3Ȅ
 Paľo Gejdoš	3W
 Pål Øian	3E
 Pål Øie	3d
@@ -921,7 +921,7 @@ Paloma Arranz	3E
 Paloma Baeza	3ad
 Paloma Berganza	3mĀ
 Paloma Bernardi	3İ
-Paloma Bloyd	3aǴ
+Paloma Bloyd	3a
 Paloma Bustamante	3EFj
 Paloma Cabrera Bonet	3c
 Paloma Calvo Varela	3W
@@ -929,7 +929,7 @@ Paloma Cantó	3cly
 Paloma Carrasco	3m
 Paloma Cela	3aǴ
 Paloma Chen	3Wǵ
-Palo Macho	3Wpǵ
+Palo Macho	3Wp
 Paloma Contreras	3a
 Paloma Coquant	3a
 Paloma Cortez	3a
@@ -942,7 +942,7 @@ Paloma Efron	3cmĀě
 Paloma Escola	3a
 Paloma Estrada Muñoz	3c
 Paloma Fabrykant	3W
-Paloma Fadón Salazar	3Wpǵ
+Paloma Fadón Salazar	3Wp
 Paloma Fagiano	3EFjĦ
 Paloma Faith	2anĀĒ
 Paloma Fernández Pérez|Paloma Fernández	3W
@@ -957,17 +957,17 @@ Paloma Goldsmith Weinreich	3ET
 Paloma Gómez Borrero	3W
 Paloma González Marcén	3c
 Paloma González Rubio	3W
-Paloma Guzman	3aǴ
+Paloma Guzman	3a
 Paloma Helena Fernandes Shimabukuro	3ckly
 paloma herrera	3n
 Paloma Hidalgo	3Wa
-Paloma Hurtado	3aǳ
+Paloma Hurtado	3a
 Paloma Jimenez	3Ǵ
 Paloma Jiménez Parejo	3p
 Paloma Ker	3a
 Paloma Kwiatkowski	3a
 Paloma Lago	3Ǵ
-Paloma Lázaro	3EFjǦǮ
+Paloma Lázaro	3EFjǦ
 Paloma Lokus	3m
 Paloma López	3Ǵ
 Paloma Maciel	3EFj
@@ -978,18 +978,18 @@ Paloma Marín	3a
 Paloma Márquez	3a
 Paloma Mas|Paloma Mas Martínez	3cly
 Paloma Matta	3a
-Paloma Moreno	3aǴ
+Paloma Moreno	3a
 Paloma Moritz	3d
 Paloma Moro	3EG
 Paloma Morphy	3m
 Paloma Mozo	3a
-Paloma Navares	3Wǵ
+Paloma Navares	3W
 Paloma Noceda	3E
 Paloma Nunes	3ĳ
 Paloma O'Shea	3mĨ
 Paloma Otero	3a
 Paloma Pagés	3a
-Paloma Palao|Paloma Palao Herrero	3Wǵ
+Paloma Palao|Paloma Palao Herrero	3W
 Paloma Paso Jardiel	3a
 Paloma Pedrero	3Wa
 Paloma Peláez	3p
@@ -997,9 +997,9 @@ Paloma Peñarrubia	3mē
 Paloma Petra	3a
 Paloma Picasso|Paloma Ruiz Picasso	2aep
 Paloma Poeta	3Ĳ
-Palomar	3ȅ
+Palomar	3Ȃ
 Paloma Rao	3a
-Palomares	3ȅ
+Palomares	3Ȃ
 Paloma Reyes de Sá	3awİ
 María Paloma Rodríguez Vázquez|Paloma Rodríguez	3W
 Paloma Rodríguez	3W
@@ -1030,22 +1030,22 @@ Paloma Zapata	3d
 Paloma Zermeño	3EFjǫǬ
 Paloma Zúñiga Cerda	3r
 Pál Ömböli	3a
-Palomero	3ȅ
+Palomero	3Ȃ
 Palomi Ghosh	3a
-Palomino	3ȅ
-Palomo	3ȁ
+Palomino	3Ȃ
+Palomo	3Ǿ
 Palomo Linares	3Ep
 Pal One	3m
 Palo Pandolfo	3Wm
-Pál Orosz	3CEFǯ
+Pál Orosz	3CEF
 A Palo Seko	3mċ
-Palotai	3ȇ
+Palotai	3Ȅ
 Palotai Csorba Ákos	3W
-Palotás	3ȇ
-Palov	3ȇ
-Palovčík	3ȇ
+Palotás	3Ȅ
+Palov	3Ȅ
+Palovčík	3Ȅ
 Pål Øverland	3a
-Palovič	3ȇ
+Palovič	3Ȅ
 Pál Pajzs	3E
 Pál Pálfalvi	3cy
 Pál Pálffy	3E
@@ -1093,7 +1093,7 @@ Pál Rozlozsnik	3cy
 Pál Rózsa	3cmt
 Pál Rubányi	3Ĕ
 Pál Rudnyánszky	3r
-Pálrún	3ȏ
+Pálrún	3Ȍ
 Pål Rustadstuen	3EF
 Pål Sætrang	3EF
 Pál Sáfár	3p
@@ -1132,7 +1132,7 @@ Pál Sohár	3c
 Pal Sokoli	3Wf
 Pál Solt	3E
 Pål Sommer-Erichson	3d
-Pál Somogyi	3Wǳǵ
+Pál Somogyi	3W
 Pál Somogyvári	3a
 Pál Sőni	3W
 Palsons Naibula	3EN
@@ -1141,13 +1141,13 @@ Pál Sós	3Ĕ
 Pål Søvik	3mħ
 Pál Spanyár	3cp
 Pål Spilling	3c
-Pålsson	3Ȅ
+Pålsson	3ȁ
 Pål Steffen Andresen	3EF
 Pål Steigan	3W
 Pál Steiner	3Ĕ
 Pål Stenmark	3cy
 Pål Stensholt	3EF
-Pål Strand	3EFǯ
+Pål Strand	3EF
 Pál Suhai	3W
 Pál Suján	3p
 Pál Sümegi	3cě
@@ -1189,7 +1189,7 @@ Pál Tanos	3W
 Pál Tar	3ě
 Pál Tarczy	3EFg
 Pál Tassy	3W
-Paltchik	3ȇ
+Paltchik	3Ȅ
 Pál Teleki	3CEFǮ
 Paltemio Barbetti	3EFǤ
 Pál Tenczer	3W
@@ -1208,29 +1208,29 @@ Pál Tóth-Szabó	3ě
 Pál Tóváry	3a
 Pål Trøan Aune	3E
 Pål Trulsen	3E
-Palts	3ȇ
+Palts	3Ȅ
 Pál Turán	2ctǽ
 Pál Turgonyi	3a
 Pál Tuska	3E
 Pål Tyldum	2E
 Pål Tyrom	3E
-PALU	3aȇ
-Palubinskas	3ȇ
-Paluch	2mȇ
-Palucha	3ȇ
-Pałucki	3ȇ
-Paludan	3ȉ
+PALU	3aȄ
+Palubinskas	3Ȅ
+Paluch	2mȄ
+Palucha	3Ȅ
+Pałucki	3Ȅ
+Paludan	3Ȇ
 Pal Udvary	3p
 Paluel-Marmont|Albert Paluel-Marmont	3WĴ
 Palunisa	3p
 Pál Urbán	3EF
-Palusalu	3ȇ
-Paluselli	3ȁ
-Paluszkiewicz	3ȇ
+Palusalu	3Ȅ
+Paluselli	3Ǿ
+Paluszkiewicz	3Ȅ
 Paluta Badunova	3W
 Pál Utcai Fiúk	36m
-Paluver	3ȇ
-Paluzzo	3ȍ
+Paluver	3Ȅ
+Paluzzo	3Ȋ
 Pál Vadász	3r
 Pál Vágó	3p
 Pál Vajda	3Wp
@@ -1269,12 +1269,12 @@ Pål Wessel	3c
 Pål Wilter Skedsmo	3W
 Palwinder Singh Cheema	3E
 Pál Wittmann	3m
-Paly	3ȇ
-Pałys	3ȇ
+Paly	3Ȅ
+Pałys	3Ȅ
 Pal Yun-Yiad	3E
 Pál Zászkaliczky	3W
 Pál Závada	3Wě
-Palzer	3Ȃ
+Palzer	3ǿ
 Pál Zilahi	3EF
 Pál Zilahy	3a
 Pál Zolnay	3ad

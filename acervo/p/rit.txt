@@ -1,6 +1,6 @@
 Rit	3mĒ
 The Rita	1m
-Rita	2ȏ
+Rita	2Ȍ
 Ritaa	3m
 Rita Abatzi	3m
 Rita Abrams	3Wm
@@ -33,7 +33,7 @@ Rita Asfour	3p
 Rita Assemany	3İ
 Rita Atik	3ET
 Rita Atkins	3EX
-Rita Avila	3WaǴ
+Rita Avila	3Wa
 Rita Awad	3W
 Rita Azevedo Gomes	3d
 Rita Bajkó	3EFj
@@ -51,7 +51,7 @@ Rita Behrend	3E
 Rita Békés	3a
 Rita Bell	1m
 Rita Bell López Vences	3W
-Rita Bendeck	3aǴ
+Rita Bendeck	3a
 Rita Ribeiro|Rita Benneditto	1aĉĸ
 Rita Benson LeBlanc	3E
 Rita Bentes de Oliveira Pinto	3ET
@@ -117,7 +117,7 @@ Rita Chikwelu	2EFjǪǯ
 Rita Chirian	3W
 Rita Chowdhury	3Wdǵ
 Rita Christen	3E
-Rita Christiani	3aǷ
+Rita Christiani	3a
 Rita Ciresi	3W
 Rita Cirio	3W
 Rita Clay Estrada	3W
@@ -128,7 +128,7 @@ Rita Colwell|Rita R. Colwell	3cy
 Rita Comisi	3m
 Rita Connolly	3m
 Rita Contino	3m
-Rita Coolidge	2apĒǷ
+Rita Coolidge	2apĒ
 Rita Corday	3aǷ
 Rita Corita	3am
 Rita Corral Aller	3W
@@ -176,7 +176,7 @@ Rita Dionne-Marsolais	3ě
 Rita Dmitrievna Balmina	3W
 Rita Dohány	3EFj
 Rita Dolgihh	3n
-Rita Dominic	2aǴ
+Rita Dominic	2a
 Rita Donagh	3p
 Rita Dove	2Wǵ
 Rita Drangsholt	3Om
@@ -260,7 +260,7 @@ Rita Greer	3Wp
 Rita Greig	3p
 Rita Grigorian	3EFjǬ
 Rita Grosse-Ruyken	3s
-Rita Guarino	3CEFjǤǮ
+Rita Guarino	3CEFjǤ
 Rita Guedes	3İ
 Rita Guerra	2m
 Rita Guerreiro	3cl
@@ -276,7 +276,7 @@ Rita Harradence	3cy
 Ritah Asiimwe	3E
 Rita Hatzmann	3ad
 Rita Hayek	3a
-Rita Hayworth	1mǴ
+Rita Hayworth	1m
 Rita Heigl	3EX
 Rita Hendes	3ES
 Rita Hendricks	3E
@@ -303,7 +303,7 @@ Rita Jacobson	3E
 Rita Jaeger	3Ǵ
 Rita Jarvis Drobný	3ET
 Rita Jasinská	3a
-Rita Jenrette|Princess Rita Boncompagni-Ludovisi, Princess of Piombino	3aǴǷ
+Rita Jenrette	3a
 Rita Jeptoo	3Eī
 Rita Jim	1a
 Rita Joe	1Wmǵ
@@ -441,7 +441,7 @@ Rita Montero	3am
 Rita Montes	3m
 Rita Moreira	3dm
 Rita Moreno	1mĶ
-Rita Mori	3EFǬǭ
+Rita Mori	3EFǬ
 Rita Morley	3a
 Rita Moss	3m
 Rita Mount	3p
@@ -464,17 +464,16 @@ Ritanna Armeni	3W
 Rita Nordsveen	3E
 Rita Nunes	3d
 Rita Nuñez Medina	3m
-Rita Nwadike	3EFjǪǯ
-Rita Nzelu	3aǴ
+Rita Nwadike	3EFjǪ
+Rita Nzelu	3a
 Rita Obižajeva	3Eī
 Rita Oehmen	3a
 Santa Rita de Cássia|Rita of Cascia	2fǼ
 Rita Ogene	3E
 Rita Öhquist	3W
 Rita Olivaes	3m
-Rita Ollári	3Ǵ
 Rita Omokha	3W
-Rita Ora	1WaǴ
+Rita Ora	1Wa
 Rita Oraá	3EV
 Rita Orji	3cl
 Rita Orlandi Malaspina	3Om
@@ -491,7 +490,7 @@ Rita Pavone	2amĒ
 Rita Payés	3mĀ
 Rita Pedrali	3EFjǤ
 Rita Pelusio	3a
-Rita Pereira	1aǴ
+Rita Pereira	1a
 Rita Peri	3EG
 Rita Petro	3W
 Rita Pfister	3Eī
@@ -587,7 +586,7 @@ Rita Shugart	3E
 Rita Shukrun	3a
 Rita Sild	3EK
 Rita Silva	1a
-Rita Simons	3amǴ
+Rita Simons	3am
 Rita Singh	1cly
 Rita Sivertsvik	3E
 Rita Skeeter	2W
@@ -625,7 +624,6 @@ Rita Thyagarajan	3m
 Rita Tigelaar	3EN
 Rita Todorova	3ES
 Rita Tornborg	3W
-Rita Tóth	3Ǵ
 Rita Tower	3EFjǬ
 Rita Trapanese	3E
 Rita Traut Kabeto	3W
@@ -655,7 +653,7 @@ Rita Vinciūnienė	3W
 Rita Vinieris	3e
 Rita Vishal	3ap
 Rita Vittadini	3EG
-Rita Volk	3aǴ
+Rita Volk	3a
 Rita von Gaudecker	3WĴ
 Rita von Hunty	3Haı
 Rita von Willebrand	3W
@@ -690,7 +688,7 @@ Rita Zipora	3m
 Rita Zohar	3aǷ
 Ritch Brinkley	3a
 Ritche Lago Bautista	3a
-Ritchie	3aķȄȊ
+Ritchie	3aķȁ
 Ritchie Adams	3m
 Ritchie Bayly	3CEF
 Ritchie Branagan	3EFg
@@ -710,8 +708,8 @@ Ritchie Hawtin|Richie Hawtin	2DmĒ
 Ritchie Humphreys	3EFǥ
 Ritchie Ismail	3mħ
 Ritchie Johnston	3EĬ
-Ritchie Jones	3EFǏǯ
-Ritchie Kitoko	3EFǪǯ
+Ritchie Jones	3EFǏ
+Ritchie Kitoko	3EFǪ
 Ritchie Kotschau	3EFǬ
 Ritchie Leong	3m
 Ritchie Makuma Mpasa	3EFǢ
@@ -774,9 +772,9 @@ Ritika Khatnani	3Ǵ
 Ritika Nayak	3a
 Ritika Shrotri|Ritika Shroti	3a
 Ritika Singh	2EMUa
-Rītiņš	3ȇ
+Rītiņš	3Ȅ
 Ritisak Pravan	3E
-Ritmeester	3ȉ
+Ritmeester	3Ȇ
 Ritmi i Rrugës	3m
 Ritmo Peligroso	3mċČ
 Ritmo Real	3m
@@ -790,17 +788,17 @@ Riton la Manivelle	3m
 Riton Liebman	3Wad
 Rito Ramón Aroche	3W
 Rito Romero	3Eaǰ
-Rito Selvaggi	3WhmĨǵ
+Rito Selvaggi	3WhmĨ
 Rito Valla	3s
 Rito Vega|Rito Vega Aviña	3cy
 Rit Rueangrit	3W
 Ritsaert ten Cate	3Was
-Ritschel	3Ȃ
-Ritscher	3Ȃ
+Ritschel	3ǿ
+Ritscher	3ǿ
 Ritschi	3m
 Ritske Numan	3m
-Ritson	3Ȅ
-Ritsu	3ȋ
+Ritson	3ȁ
+Ritsu	3Ȉ
 Ritsudo Kobayashi	3p
 Ritsue Kawakami	3p
 Ritsuen Uda	3W
@@ -812,7 +810,7 @@ Ritsuka Misaki	3W
 Ritsu Kamiya	3cy
 Ritsuki Nakayama	3E
 Ritsuki Ohigashi	3a
-Ritsuko	3ȋ
+Ritsuko	3Ȉ
 Ritsuko Abe	3m
 Ritsuko Akagi	3cl
 Ritsuko Akiyama	3W
@@ -839,7 +837,7 @@ Ritsuko Tanaka	3a
 Ritsuko Taneda	3m
 Ritsuko Tateyama	3Dm
 Ritsu Minazono	3W
-Ritsuo	3ȋ
+Ritsuo	3Ȉ
 Ritsuo Horimoto	3EĮ
 Ritsuo Nishida	3cy
 Ritsuo Ozaki	3EĮ
@@ -862,18 +860,18 @@ Ritta Boemm	3p
 Ritta Jacobson	3W
 Ritta Rubby Hartland	3m
 Rittche	3a
-Rittel	3Ȃ
-Rittershaus	3Ȃ
+Rittel	3ǿ
+Rittershaus	3ǿ
 Ritthanuphap Jintanakong	3EF
 Ritthichai Lookchaomaesaitong	3EU
 Ritthidet Phensawat	3EF
 Rittidet Wor. Wantawee	3EU
 Rittika Sen	3aǴ
-Rittinghaus	3Ȃ
-Rittinghausen	3Ȃ
+Rittinghaus	3ǿ
+Rittinghausen	3ǿ
 Rittiporn Wanchuen	3EFǬ
-Rittmann	3Ȃ
-Rittmeyer	3Ȃ
+Rittmann	3ǿ
+Rittmeyer	3ǿ
 Ritt Momney	3m
 Rittz	3Rm
 Ritu Agarwal	3cl
@@ -909,8 +907,8 @@ Ritu Rani	3EFjǬ
 Ritu Sarin	3d
 Ritu Sheoran	3E
 Ritu Shivpuri	3a
-Ritus Krjauklis	3EFǭ
-Ritu Varma	3aǴ
+Ritus Krjauklis	3EF
+Ritu Varma	3a
 Ritva Åberg	3a
 Ritva Ahonen	3am
 Ritva Arjava	3mĨ
@@ -960,7 +958,7 @@ Ritvars Celmins	3E
 Ritvars Dižkačs	3m
 Ritvars Gulbis	3E
 Ritvars Jansons	3ě
-Ritvars Rugins	3EFǭǯ
+Ritvars Rugins	3EF
 Ritvars Suharevs	3E
 Ritva Salonen	3EG
 Ritva Serimaa	3cl
@@ -970,7 +968,7 @@ Ritva Talvitie	3m
 Ritva Tikkanen	3cy
 Ritva Toivola	3WĴ
 Ritva Tuutti	3a
-Ritva Valkama	3adǳ
+Ritva Valkama	3ad
 Ritva Valtakoski	3a
 Ritva Vastamäki	3Ĕ
 Ritva Vepsä	3a
@@ -988,6 +986,6 @@ Ritwik Roy Chowdhury	3E
 Ritwik Sanyal	3m
 Ritza Brown	3a
 Ritz Azul	3aǴ
-Ritzel	3Ȃ
+Ritzel	3ǿ
 Ritzi Jacobi	3ps
 Ritzy Lee	3m

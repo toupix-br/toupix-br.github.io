@@ -24,10 +24,10 @@ Adolphe Chéruel|Pierre Adolphe Chéruel	3ě
 Pierre-Adolphe Dammouse	3s
 Pierre-Adolphe Huas	3p
 Pierre Adolphe Lesson	3Qcy
-Pierre Adolphe Piorry	3WĔǵ
+Pierre Adolphe Piorry	3WĔ
 Pierre Adolphe Valette	3p
 Pierre Adrian	1W
-Pierre-Adrien	3ȍ
+Pierre-Adrien	3Ȋ
 Pierre-Adrien Chabal-Dussurgey	3p
 Pierre-Adrien Charpy	3m
 Pierre-Adrien Dalpayrat	3s
@@ -54,8 +54,8 @@ Pierre-Aimé Touchard	3W
 Pierre Akendengué|Pierre-Claver Akendengué	3m
 Pierre Aknine	3a
 Pierre Akoka	3mĨ
-Pierre Akono	3EFǪǯ
-Pierre-Alain	3ȍ
+Pierre Akono	3EFǪ
+Pierre-Alain	3Ȋ
 Pierre-Alain Bertola	3r
 Pierre-Alain Biget	3hm
 Pierre-Alain Clerc	3am
@@ -89,7 +89,7 @@ Pierre Albers	3W
 Pierre-Albert Bégaud	3p
 Pierre Albert-Birot	3Wpsǵ
 Pierre Albert Castanet	3m
-Pierre-Albert Chapuisat	3CEFǭ
+Pierre-Albert Chapuisat	3CEF
 Pierre-Albert Clément	3W
 Pierre Albert Génolhac	3p
 Pierre Albertini	3E
@@ -99,7 +99,7 @@ Pierre Albrecht	3EK
 Pierre Alcover	3a
 Pierre Aleaume	3ct
 Pierre Alechinsky	2Wdps
-Pierre Alexandre	1cěȍ
+Pierre Alexandre	1cěȊ
 Pierre Alexandre Belladen	3p
 Pierre Bourson|Pierre-Alexandre Bourson	3WĔě
 Pierre-Alexandre Dut	3E
@@ -218,7 +218,7 @@ Pierre André Pourret	3cy
 Pierre A. Puissant|Pierre André Puissant	3cy
 Pierre-André Rieben	3W
 Pierre Andrès	1ps
-Pierre-André Schürmann	3CEFǯ
+Pierre-André Schürmann	3CEF
 Pierre André Senizergues	3E
 Pierre-André Taguieff	3Wfěǽ
 Pierre-André Touttain	3W
@@ -246,8 +246,8 @@ Pierre-Anne-Louis de Maton de La Varenne	3W
 Pierre Ansart	3Wfrě
 Pierre Ansay	3f
 Pierre Davantès l'aîné|Pierre Antesignan	3m
-Pierre-Antoine	3ȍ
-Pierre-Antoine-Augustin de Piis	3Wmǵ
+Pierre-Antoine	3Ȋ
+Pierre-Antoine-Augustin de Piis	3Wm
 Pierre Anton Verlinde|Pierre Antoine Augustin  Verlinde	3p
 Pierre-Antoine Badaroux	3m
 Pierre-Antoine Baele	3E
@@ -257,12 +257,12 @@ Pierre-Antoine Baudouin	3p
 Pierre-Antoine Chardel	3fě
 Pierre-Antoine Cluzeau	3p
 Pierre-Antoine Cousteau	3W
-Pierre-Antoine Damecour	3aǳ
+Pierre-Antoine Damecour	3a
 Pierre Antoine Delalande	3Qcpy
 Pierre-Antoine de La Place|Pierre Antoine La Place	3W
 Pierre-Antoine Demachy	3p
 Pierre-Antoine Devin	3E
-Pierre Dupont de l'Étang|Pierre Antoine Dupont	3Wĝǵ
+Pierre Dupont de l'Étang|Pierre Antoine Dupont	3Wĝ
 Antoine-Pierre-Ernest Bazin|Pierre-Antoine-Ernest Bazin	3Ĕ
 Pierre-Antoine Fabre	3ě
 Pierre-Antoine Favre	3cĔ
@@ -340,7 +340,7 @@ Pierre Atamian	3W
 Pierre-Athanase Chauvin	3p
 Pierre Athon	3a
 Pierre Attaignant|Pierre Attaingnant	3mǼ
-Pierre Aubameyang	3CEFǢǪǯ
+Pierre Aubameyang	3CEFǢǪ
 Pierre Aubé	3ě
 Pierre Aubenque	3f
 Pierre Aubergier	3c
@@ -348,14 +348,14 @@ Pierre Aubert	2mps
 Pierre Aubin	3cpy
 Pierre Aublé	3r
 Pierre Aubry	3Em
-Pierre Aucaigne	3aǳ
+Pierre Aucaigne	3a
 Pierre Audard	3W
 Pierre Audétat	3m
 Pierre Audi	3hm
 Pierre Audiat	3W
 Pierre Audibert	3Wct
 Pierre Augé	3o
-Pierre Auger	2Wacstyǵǽ
+Pierre Auger	2Wacstyǽ
 Pierre Augereau	2ĝ
 Augustin Bertin|Pierre Auguste Bertin	3c
 Pierre-Auguste Brunet-Houard	3p
@@ -369,7 +369,7 @@ Pierre Auguste Roques|Pierre Roques	3ĝ
 Pierre-Auguste Sarrus	3m
 Pierre-Auguste Vafflard	3p
 Pierre Auguste Victor Mutel	3cty
-Pierre-Augustin	3ȍ
+Pierre-Augustin	3Ȋ
 Pierre-Augustin Béclard	3WĔ
 Pierre-Augustin Berthemy	3ĝ
 Pierre Augustin Boissier de Sauvages	3cy
@@ -392,4 +392,4 @@ Pierre Autin-Grenier	3W
 Pierre Avenas	3Wc
 Pierre Ayot	3p
 Pierre Azalbert	3E
-Pierre Azéma	3Wǵ
+Pierre Azéma	3W

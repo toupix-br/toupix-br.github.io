@@ -1,4 +1,4 @@
-Hada	3ȃ
+Hada	3Ȁ
 Hadaa Sendoo	3Wǵ
 Ha Dabateer	3EU
 Hada Béjar	3a
@@ -8,7 +8,7 @@ Hadag Nahash	3m
 Ha Da-in	3a
 Hadairō Tetsu	3EM
 Hadaitullah	3W
-Hadalin	3ȇ
+Hadalin	3Ȅ
 Hada López	3WrĴ
 Hadama Bathily	3EFgǢ
 Hadamar von Laber|Hadamar III of Laber	3Wǵ
@@ -16,13 +16,13 @@ Hada Master	3p
 Hadamou Traoré	3EFǢ
 H. Adams Carter	1E
 Hadan Holligan	3EF
-Hadani	3ȃ
+Hadani	3Ȁ
 Hadara Lazar	3W
 Hadara Levin Areddy	3am
 Hadar Atari	3Om
 Hadar Barad	3EF
 Hadar Belin	3r
-Hădărean	3ȇ
+Hădărean	3Ȅ
 Hadar Fuchs	3EF
 Hadar Gad	3p
 Hadar Gagi Levi	3mu
@@ -71,11 +71,11 @@ Hadas Shadar	3Wr
 Hadass Ophrat	3s
 Hadass Pal-Yarden	3m
 Hadas Yaron	3a
-Hadaway	3Ȅ
+Hadaway	3ȁ
 Hadayatullah Hübsch	3W
 Ha Da-young	3a
-Hadcock	3Ȅ
-Hadda	3ȏ
+Hadcock	3ȁ
+Hadda	3Ȍ
 Hadda Brooks	3mĀĨ
 Haddad Alwi	3am
 Haddaf Al Ameri	3EFǬ
@@ -90,14 +90,14 @@ Haddon Mason	3a
 Haddon Sundblom	2p
 Haddou Chaib	3EF
 Haddou Jadour	3Eī
-Haddur	3ȏ
-Haddý	3ȏ
+Haddur	3Ȍ
+Haddý	3Ȍ
 Haddy Jallow	3a
 Haddy N'jie	3Wam
 Hadeel Alhodaif	3W
 Hadeel Mohammed Abdeen	3EN
 Hadef Saif	3EFǬ
-Hádek	3ȇ
+Hádek	3Ȅ
 Hadel Aboud	3E
 Hadelin Trinon	3a
 Hadelin Viellevoye	3EF
@@ -113,11 +113,11 @@ Hadesi Badelihan	3E
 Hade Vansen	3a
 Hadewijch de Antuérpia|Hadewijch	2Wmǵ
 Hadewych Minis	3am
-Hadfield	3Ȅ
+Hadfield	3ȁ
 Miriam (Marussia) Hadgadia|Hadgadya	3p
 Hadhari Djaffar	3E
-Hadi	3aȌ
-Hadia|Hādiyya	3Ȍ
+Hadi	3aȉ
+Hadia|Hādiyya	3ȉ
 Hadi Abbas	3CEFǬ
 Hadi Abdulaziz	3Eī
 Hadi Abdul Jabbar	3E
@@ -126,7 +126,7 @@ Hadia Bentaleb	3E
 Hadia Decharriere	3Wě
 Hadi Afshar Bakeshlo	3E
 Hadi Ahmadi	3Wad
-Hadi Ahmed	3CEFǬǯ
+Hadi Ahmed	3CEFǬ
 Hadia Hosny	3E
 Hadia Hussein	3W
 Hadi Al Abbas	3EFǬ
@@ -155,12 +155,12 @@ Hadibowo	3E
 Hadi Çaman	3a
 Hadi Chavami	3ě
 Hadi Choopan	2E
-Hadid	3Ȍ
+Hadid	3ȉ
 Hamed Dahane|Hadi Dahane	3EFǪǭǯ
 Hadi Dahruddin	3cy
 Hadidas	3W
 Hadi Dehghani	3EFǬ
-Hadidi	3Wěǵ
+Hadidi	3Wě
 Hadidjah	3a
 Hadidjatou Daïrou	3cly
 Hadi Eftekharzadeh	3a
@@ -169,7 +169,7 @@ Hadi El Bagoury	3d
 Hadier Borja	3EFǫ
 Hadi Eslami	3a
 Hadi Fayyad	3W
-Hadi Fayyadh	3EFǬǮ
+Hadi Fayyadh	3EFǬ
 Hadi Habibi	3E
 Hadi Habibinejad	3EFǬ
 Hadi Hamdoon	3E
@@ -182,7 +182,7 @@ Hadijah Nakanjako	3ad
 Hadijah Shahab	3a
 Nalongo Hadijah|Hadija Nalongo	3EFgjǪ
 Hadija Namale	3m
-Hadik	3ȇ
+Hadik	3Ȅ
 Hadi Ka-Koush	3am
 Hadi Karia Purwadaria	3c
 Hadi Kashif al-Ghita	3W
@@ -235,8 +235,8 @@ Hadi Rekabi	3EFǬ
 Hadi Rezaei	3EV
 Hadir Lazame	3E
 Hadir Mekhimar	3E
-Hadis	3Ȍ
-Hadi Sabzavari	3Wfǵ
+Hadis	3ȉ
+Hadi Sabzavari	3Wf
 Hadi Sacko	3EFǢǪ
 Hadi Saei	2E
 Hadisa Qurbonova	3Wǵ
@@ -314,7 +314,7 @@ Hadji Mberwa	3EFǪ
 Hadji Murat Muguev	3W
 Hadjira Sifouani	3Eī
 Hadji Scander	3Q
-Hadji-Umar Alborty	3Wǵ
+Hadji-Umar Alborty	3W
 Hadj Mahmoud|Mohamed Belhadj Mahmoud	3EFǪǯ
 Hadj Menouar	3m
 Hadj Merine	3C
@@ -324,7 +324,7 @@ Hadj Rahim	3a
 Hadj Sadok Bouziane	3CEFǪ
 Hadj Smaine Mohamed Seghir	3a
 Hadleigh Parkes	3E
-Hadley	3Ȅ
+Hadley	3ȁ
 Hadley Belle Miller	3a
 Hadley Berg	3ET
 Hadley Caliman	3mĀ
@@ -351,7 +351,7 @@ Hadley Wickham	3c
 Hadley Williams	3Ĕ
 Hadı Əliyev	3c
 Hadmar von Wieser	3W
-Hadım Hasan Pasha|Hadım Hasan Paşa	3Wǵ
+Hadım Hasan Pasha|Hadım Hasan Paşa	3W
 Hadım Şehabeddin Paşa	3W
 Hadım Süleyman Paşa	2W
 Hadmut Hindorf	3E
@@ -366,7 +366,7 @@ Ha Dong-kyun	3m
 Ha Dong-seon	3EFǬ
 Hadoram Shirihai	3Wcy
 Hadorbanim	3m
-Hadot	3Ȇ
+Hadot	3ȃ
 H. A. Douglas-Hamilton	3E
 Hadouken!	3m
 Hadouk Trio	3mĀ
@@ -374,16 +374,16 @@ Hadrah Daeng Ratu	3d
 Hadravi	3Wě
 Hadrawi	3Wǵ
 Hadı Rəcəbli	3c
-Hadreas	3Ȅ
+Hadreas	3ȁ
 H.A. Dreer	3cy
 Hadriaan van Nes	3ES
-Adriano|Hadrian|Adrianus	1Wahmǌǵȍ
+Adriano|Hadrian|Adrianus	1WahmǌǵȊ
 Hadrian Daicoviciu	3cě
 Hadrian Daude	3fě
 Hadrian Filip Tabęcki	3mĨ
 Hadrian Maria Netto	3Wa
 Hadrian Stiff	3E
-Hadrianus Junius	3WcyĔěǵǼ
+Hadrianus Junius	3WcyĔěǼ
 Hadrianus Marius	3W
 Hadrianus Sinaga	3Ĕ
 Hadrian W. Koch	3W
@@ -405,7 +405,7 @@ Ha Dung	3m
 Hadwig Hörner	3W
 Hadwig von Arx	3W
 Hadya Saeed	3a
-Hadybala	3BCEǯ
+Hadybala	3BCE
 Hady Camara	3EFǢ
 Hady El Gayar	3a
 Hady El-Kholosy	3E
@@ -413,7 +413,7 @@ Hady Ghandour	3EFǬ
 Hady Habib	3ET
 Hady Hasan Hammoody	3W
 Hady Khafaga	3a
-Hady Khashaba	3EFǪǯ
+Hady Khashaba	3EFǪ
 Hady Mirza	3m
 Hady Mouallem	3m
 Hady Pfeiffer	3E
@@ -422,5 +422,5 @@ Hady Shahin	3E
 Hady Tarek	3Dm
 Hadžem Hajdarević	3Wǵ
 Hadzhera Avidzba	3mĨ
-Hadži	3ȇ
+Hadži	3Ȅ
 Hadži Mustafa Bošnjak Muhlisi	3W

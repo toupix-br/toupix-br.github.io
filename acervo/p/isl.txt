@@ -3,14 +3,14 @@ Isla Blair	3am
 Isla Blake	3ES
 Isla Callister	3m
 Isla Cameron	3am
-Isla Correyro	3Wǵ
+Isla Correyro	3W
 Isla Craig	3m
 Isla Dawn	3Eǰ
 Isla Dewar	3W
 Isla Eckinger	3mĀĩ
-Isla Fisher	1WǴ
+Isla Fisher	1W
 Isla Grant	3m
-Islah Abdur-Rahman	3adǲ
+Islah Abdur-Rahman	3ad
 Isla Haddow-Flood	3W
 Islahuddin Siddique	3E
 Islaja	3m
@@ -18,7 +18,7 @@ Isla Johnston	3a
 Islak Köpek	3Ā
 Işıl Alaş	3E
 Işıl Alben	3EK
-Islam	3Ȍ
+Islam	3ȉ
 Islam Abazov	3E
 Islam Abbas	3EK
 Islam Abbasov	3E
@@ -54,7 +54,7 @@ Islam Borinca	3ě
 Islam Bozbayev	3E
 Islam Cana'an	3EF
 Islam Chahrour	3EFǪ
-Islam Chesnokov	3EFǬǯ
+Islam Chesnokov	3EFǬ
 Islam Chipsy	3m
 Islam Dobra	3ě
 Islam Dudaev	3E
@@ -67,7 +67,7 @@ Islam Elbeiti	3m
 Islam El-Shater	3EFǪ
 Islam El Shehaby	3E
 Islam Fathi	3EF
-Islam Feruz	3EFǕǪǮ
+Islam Feruz	3EFǕǪ
 Islam Gaber	3EF
 Islam Gainullin	3E
 Islam Gamal	3EFǪ
@@ -117,12 +117,12 @@ Islam Mohareb	3EFǪ
 Islam Murtazaev	3EU
 İslam Mustafayev	3c
 Islam Nasser	3EĬ
-Islamnur Abdulavov	3EFǮ
+Islamnur Abdulavov	3EF
 Islam Opiev	3E
 Islamoutdin Eldarouchev	3E
 Islam Qaribli	3c
 Islam Rakhimzhanov	3Wm
-Islam Ramadan	3EFĬǪǭ
+Islam Ramadan	3EFĬǪ
 Islam Roshdi	3EFǪ
 İslam Rzayev	3m
 Islam Saber	3EFǪ
@@ -152,7 +152,7 @@ Islam Yashuev	3E
 Islam Yevloyev	3E
 Islam Yunusov	3EFǬ
 Islam Zazai	3E
-Islamzhan Nasyrov	3EFǬǭ
+Islamzhan Nasyrov	3EFǬ
 Islam Zhilov	3EF
 Islan	3EF
 Island	3m
@@ -169,11 +169,11 @@ Island Styles	3mu
 Isla Norman-Bell	3E
 Islara Rodríguez	3EFjǬ
 Isla Rowntree	3EĬ
-Islas	3ȅ
+Islas	3Ȃ
 Isla Short	3E
 Isla St Clair	3m
 Isla Thomson	3E
-Íslaug	3ȏ
+Íslaug	3Ȍ
 Islay Lee	3ES
 Islay McOwan	3Eĭ
 Işılay Saygın	3r
@@ -182,8 +182,8 @@ Islay Watson	3E
 Işıl Bengi	3admĨ
 Işıl Dayoğlu	3a
 Isle Hessner	3s
-Ísleif	3ȏ
-Ísleifur	3ȏ
+Ísleif	3Ȍ
+Ísleifur	3Ȍ
 Ísleifur Friðriksson	3E
 Ísleifur Sesselíus Konráðsson	3p
 Islem Ben Chaabane	3EFjǢǪ
@@ -198,7 +198,7 @@ Isle of You	3m
 Isler F. Chinchilla	3cy
 Isles & Glaciers	3mČ
 Islet	3m
-Isley	3Ȅ
+Isley	3ȁ
 Isley-Jasper-Isley	3m
 Isleym	3m
 Işıl German	3m

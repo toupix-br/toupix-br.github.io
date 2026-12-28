@@ -60,7 +60,7 @@ Jean Baptista Dieussart|Jean Baptiste Dieussart	3s
 Jean Baptista von Schweitzer|Johann Baptist von Schweitzer	3Wǵ
 Jean Baptist Baison	3Wa
 Jan Baptist David|Jean-Baptist David	3ě
-Jean-Baptiste	3mȍ
+Jean-Baptiste	3mȊ
 Jean-Baptiste Abessolo	3W
 Jean-Baptiste Accolay	3hm
 Jean-Baptiste Achard	3p
@@ -92,7 +92,7 @@ Jean-Baptiste Anet	3m
 Jean-Baptiste-Ange Tissier|Ange Tissier	3p
 Jean-Baptiste Anoumon	3a
 Jean Baptiste Anthony	3p
-Jean-Baptiste-Antoine	3ȍ
+Jean-Baptiste-Antoine	3Ȋ
 Jean-Baptiste de Montyon|Jean Baptiste Antoine Auget de Montyon	3Wě
 Jean-Baptiste Antoine Blatin|Antoine Blatin	3Ĕ
 Jean-Baptiste Antoine Champeil	3s
@@ -189,7 +189,7 @@ Jean Baptiste Bonjour	3p
 Jean-Baptiste Bonnart	3p
 Jan Baptist Bonnecroy|Jean Baptiste Bonnecroy	3p
 Jean-Baptiste Boone	3W
-Jean-Baptiste Bordas	3CEFǢǯ
+Jean-Baptiste Bordas	3CEFǢ
 Jean Baptiste Borely	3p
 Jean-Baptiste Borthiri	3Wm
 Jean-Baptiste Bory de Saint-Vincent	2Qcyĝ
@@ -228,10 +228,10 @@ Jean-Baptiste Buterne	3m
 Jean Baptiste Buziau	3m
 Jean-Baptiste Cabaud	3W
 Jean-Baptiste Cadet de Beaupré	3s
-Jean-Baptiste Camberlyn d'Amougies|Jean-Baptiste Camberlyn	3Wǵ
+Jean-Baptiste Camberlyn d'Amougies|Jean-Baptiste Camberlyn	3W
 Jean-Baptiste-Camille de Canclaux|Jean Baptiste Camille Canclaux	3ĝ
 Jean-Baptiste Campenon	3ĝ
-Jean-Baptiste Caouette	3Wǵ
+Jean-Baptiste Caouette	3W
 Jean-Baptiste Capronnier	3p
 Jean-Baptiste Cardon	3m
 Jean-Baptiste Cardonne	3m
@@ -316,7 +316,7 @@ Jean-Baptiste Cros	3E
 Jean-Baptiste Croz	3E
 Jean Baptiste Cupis	3m
 Jean-Baptiste Cupis de Camargo	3m
-Johann Baptist Cysat|Jean-Baptiste Cysat	3Wctǵ
+Johann Baptist Cysat|Jean-Baptiste Cysat	3Wct
 Jean Baptiste Louis Georges Seroux d'Agincourt|Jean Baptiste d'Agincourt	3cě
 Jean-Baptiste Daguet	3EFgǢ
 Jean-Baptiste Dalès	3Wm
@@ -518,7 +518,6 @@ Jean-Baptiste Gastellu-Etchegorry	3Wǵ
 Jean-Baptiste Gastinne	3ě
 Jean-Baptiste Gaut	3Wǵ
 Jean Baptiste Gayot Dubuisson	3p
-Jean Baptiste Sylvere Gay|Jean Baptiste Gay, vicomte de Martignac	2Wmǵ
 Jean-Baptiste Gendarme	3W
 Jean Baptiste Genty	3p
 Jean-Baptiste Geoffroy	3m
@@ -758,12 +757,12 @@ Jean-Baptiste Mathieu	3ESm
 Jean-Baptiste Matho	3m
 Jean-Baptiste Mathon	3r
 Jean-Baptiste Maudet	3W
-Jean-Baptiste Maunier	2aǴ
+Jean-Baptiste Maunier	2a
 Jean-Baptiste Maurice	1p
 Jean-Baptiste-Maurice Quinault	3am
 Jean-Baptiste Mauzaisse	3p
 Jean-Baptiste Mazingue	3m
-Jean-Baptiste Mazoyer	3aǳ
+Jean-Baptiste Mazoyer	3a
 Jean-Baptiste Meilleur	3WĔ
 Jean Baptiste Mendizabal	3W
 Jean Baptiste Mendy	3EU
@@ -857,7 +856,7 @@ Jean-Baptiste Philippe Harou	3r
 Jean-Baptiste Phou	3Wa
 Jean-Baptiste Picaud	3s
 Jean-Baptiste Picquenard	3W
-Jean-Baptiste Pierazzi	3EFǢǯ
+Jean-Baptiste Pierazzi	3EFǢ
 Jean-Baptiste Pierné	3Om
 Jean Baptiste Pierre Coclers	3p
 Pierre Constant de Suzannet|Jean Baptiste Pierre Constant, Count of Suzannet	3ĝ
@@ -969,6 +968,7 @@ Jean Baptiste Soyer	3p
 Jean-Baptiste Stahl	3s
 Jean-Baptiste Stouf	3s
 Jean Baptiste STUCK	3m
+Jean Baptiste Sylvere Gay	2Wm
 Jean-Baptiste Tailhandier	3hm
 Jean-Baptiste Tandart	3p
 Jean-Baptiste Tanneron	3s
@@ -1076,12 +1076,12 @@ Jean Barrès	3E
 Jean Barreteau	3E
 Jean Barrett	3EWĪ
 Jean Barreyre	3W
-Jean Barrientos	3EFǨǯ
+Jean Barrientos	3EFǨ
 Jean Barrin	3W
 Jean Barriol	3c
 Jean Barrody	3r
 Jean Bart	3Wm
-Jean Bartel	3aǴǷ
+Jean Bartel	3aǷ
 Jean Bartet	3Om
 Jean Barthe	3E
 Jean Barthélemy	3r
@@ -1118,7 +1118,7 @@ Jean Batalla	3mĨ
 Jean Batigne	3mħ
 Jean Batista de Andrade Pereira|Jean Batista	3BE
 Jean Batiste Darroquy	3r
-Jean Batmale	3CEFǢǯ
+Jean Batmale	3CEFǢ
 Jean Battaille	3Wmp
 Jean Battlo	3W
 Jean Baubérot	3ě
@@ -1204,7 +1204,7 @@ Jean-Benjamin Houël	3p
 Jean Benner|Jean Benner-Fries	3p
 Jean-Beno	3W
 Jean Benoist	3cĔě
-Jean Benoît	3psȍ
+Jean Benoît	3psȊ
 Jean-Benoît Bost	3ct
 Jean Benoît Désiré Cochet	3c
 Jean-Benoît Dunckel	3m
@@ -1235,10 +1235,10 @@ Jean Berko Gleason	3ě
 Jean Berlie	3cě
 Jean Bernabé	3W
 Jean Fleury Bernard|Jean Bernard	3p
-Jean Bernard	1Wpȍ
-Jean Alfred Bernard|Jean Bernard	1WĔǵ
+Jean Bernard	1WpȊ
+Jean Alfred Bernard|Jean Bernard	1WĔ
 Jan Bernard|Jean  Bernard	1p
-Jean-Bernard Le Blanc|Jean-Bernard, abbé Le Blanc	3Wěǵ
+Jean-Bernard Le Blanc|Jean-Bernard, abbé Le Blanc	3Wě
 Jean-Bernard-Abraham Jacquemin	3r
 Jean Bernard Bongout	3E
 Jean-Bernard Bossu	3Q
@@ -1337,7 +1337,7 @@ Jean Bidaux	3EĪ
 Jean Bidegarray	3EFǢ
 Jean Bidot	3EĬ
 Jean Bienaise	3Ĕ
-Jean Biès	3Wfǵ
+Jean Biès	3Wf
 Jean Bikoko	3mu
 Jean Billeter	3W
 Jean Billiter	3c
@@ -1474,7 +1474,7 @@ Jean Boullanger|Jean Boulanger	3p
 Jean Boulbet	3Wcě
 Jean Boulège	3E
 Jean Boulenger	3ct
-Jean Bouli	3EFǪǯ
+Jean Bouli	3EFǪ
 Jean Boulier	3W
 Jean Boullet	3p
 Jean Boulnois	3W
@@ -1483,7 +1483,7 @@ Jean Bourbeau	3E
 Jean Bourbonnais	3d
 Jean Bourcier	3E
 Jean Bourdeau	3Wfě
-Jean Bourdeillette	3Wǵ
+Jean Bourdeillette	3W
 Jean Bourdette	3ě
 Jean Bourdichon	3pǼ
 Jean Bourdier	3W
@@ -1576,7 +1576,7 @@ Jean Bruller	2WĞ
 Jean Brumioul	3W
 Jean Brun	2EfĬ
 Jean Bruneau	3p
-Jean Brunet|Jean Jacques Brunet	3Wpǵ
+Jean Brunet|Jean Jacques Brunet	3Wp
 Jean Bruneval	3E
 Jean Brunhes	3Wcě
 Jean Brunier	3EĬ

@@ -1,21 +1,21 @@
 Ricca Allen	3a
 Ricca Rachim	3a
 Ricca Raveloson	3cy
-Riccarda	3ȍ
+Riccarda	3Ȋ
 Riccarda Casadei	3m
 Riccarda Gregor-Grieshaber	3p
 Riccarda Mazzotta	3EĬ
 Riccarda Richter	3a
 Riccarda Ruetz	3E
-Riccardi	3ȁ
-Riccardo	3ȁ
+Riccardi	3Ǿ
+Riccardo	3Ǿ
 Riccardo Abbrescia	3E
 Riccardo Adalgisio Marini	3ě
 Riccardo Agostini	3EP
 Riccardo Ajmone-Marsan	3EFgǒ
 Riccardo Alberto Villa	3EFǑǤ
 Riccardo Alderuccio	3W
-Riccardo Allegretti	3CEFǑǤǯ
+Riccardo Allegretti	3CEFǑǤ
 Riccardo Altieri	3ě
 Riccardo Antonelli	3EK
 Riccardo Assereto	3cy
@@ -59,7 +59,7 @@ Riccardo Boglione	3W
 Riccardo Bolpin	3EK
 Riccardo Bolzan	3EFǤ
 Riccardo Bonadio	3ET
-Riccardo Bonetto	3EFǒǝǤǭ
+Riccardo Bonetto	3EFǒǝǤ
 Riccardo Bonometti	3EFǤ
 Riccardo Bortolini	3EV
 Riccardo Boscolo Chio	3EFǤ
@@ -108,7 +108,7 @@ Riccardo Castagnedi|Riccardo Ricas Castagnedi	3p
 Riccardo Castagnone	3mĨ
 Riccardo Castellani	3W
 Riccardo Cattapan	3EK
-Riccardo Cazzola	3EFǤǯ
+Riccardo Cazzola	3EFǤ
 Riccardo Cenci	3EFǝǤ
 Riccardo Cerini	3EFǤ
 Riccardo Ceroni	3W
@@ -123,7 +123,7 @@ Riccardo Chiarini	3EĬ
 Riccardo Chicco	3ps
 Riccardo Ciervo	3EFǤ
 Riccardo Ciuccarelli	3EĬ
-Riccardo Cocciante	2mǾ
+Riccardo Cocciante	2m
 Riccardo Cocuzza	3EFǗǤ
 Riccardo Collodel	3EFǤ
 Riccardo Colombani	3EFǤ
@@ -191,7 +191,7 @@ Riccardo Filippelli	3E
 Riccardo Filippi	3EĬ
 Riccardo Fimognari	3EFǤ
 Riccardo Fissore	3EFǗǤ
-Riccardo Fogli	2mĒǿ
+Riccardo Fogli	2mĒ
 Riccardo Fois	3EK
 Riccardo Foppa	3E
 Riccardo Forconi	3EĬ
@@ -205,7 +205,7 @@ Riccardo Freda	2Wad
 Riccardo Frizza	3hm
 Riccardo Gabbiadini	3EF
 Riccardo Gabrielli R.	3d
-Riccardo Gagliolo	3EFǤǭ
+Riccardo Gagliolo	3EFǤ
 Riccardo Gagno	3EFgǤ
 Riccardo Gaiola	3EFǗǤ
 Riccardo Galeazzi Lisi	3Ĕ
@@ -242,7 +242,7 @@ Riccardo Guarneri	3p
 Riccardo Guasco	3p
 Riccardo Gusmaroli	3p
 Riccardo Idda	3EFǤ
-Riccardo Improta	3EFǤǮ
+Riccardo Improta	3EFǤ
 Riccardo Ingram	3EĮ
 Riccardo Innocenti	3EFǑǤ
 Riccardo Intonti	3E
@@ -276,7 +276,7 @@ Riccardo Malagoli	3EK
 Riccardo Malipiero|R. Malipiero	3mĨ
 Riccardo Mandolini	3a
 Riccardo Manfrin	3m
-Riccardo Maniero	3EFǒǤǮ
+Riccardo Maniero	3EFǒǤ
 Riccardo Mannelli	3p
 Riccardo Mannerini	3Wǵ
 Riccardo Manni	3cy
@@ -287,7 +287,7 @@ Riccardo Marasco	3m
 Riccardo Marchesini	3E
 Riccardo Marchi	3Wě
 Riccardo Marchiò	3ĝ
-Riccardo Marchizza	3EFǝǤǭ
+Riccardo Marchizza	3EFǝǤ
 Riccardo Maritozzi	3EFǤ
 Riccardo Martignago	3EFǤ
 Riccardo Martin	3Om
@@ -378,7 +378,7 @@ Riccardo Pera	3EP
 Riccardo Perego	3EK
 Riccardo Peroni	3a
 Riccardo Perotti	3m
-Riccardo Perpetuini	3EFǝǤǯ
+Riccardo Perpetuini	3EFǝǤ
 Riccardo Perucolo	3p
 Riccardo Petrella	3ě
 Riccardo Petrozzi	3a
@@ -438,7 +438,7 @@ Riccardo Sangiorgio	3EV
 Riccardo Santolamazza	3EK
 Riccardo Santovito	3EFǤ
 Riccardo Saponara	2EFǑǤǯ
-Riccardo Sardonè	3aǴ
+Riccardo Sardonè	3a
 Riccardo Sarfatti	3r
 Riccardo Sartori	3E
 Riccardo Sbertoli	3EV
@@ -460,10 +460,10 @@ Riccardo Serventi Longhi	3a
 Riccardo Sesani	3d
 Riccardo Sfondrini	3W
 Riccardo Simoneschi	3E
-Riccardo Simonetti	3aǲǴ
+Riccardo Simonetti	3a
 Riccardo Sinigallia	3m
 Riccardo Smith	3r
-Riccardo Sogliano	3EFǑǤǯ
+Riccardo Sogliano	3EFǑǤ
 Riccardo Sottil	3EFǤǮ
 Riccardo Spairani	3EV
 Riccardo Spaltro	3EFǤ
@@ -514,7 +514,7 @@ Riccardo Villari	3Ĕ
 Riccardo Virgili	3cy
 Riccardo Visconti	3EK
 Riccardo Zadra	3mĨ
-Riccardo Zampagna	3CEFǤǮ
+Riccardo Zampagna	3CEFǤ
 Riccardo Zancano	3p
 Riccardo Zandonai	2hm
 Riccardo Zanotti	3m
@@ -527,11 +527,11 @@ Riccardo Zoidl	3EĬ
 Ric Carrott	3a
 Ric Cartey	3m
 Ric Charlesworth	3EWĔ
-Ricchetti	3ȁ
-Ricchiuti	3ȁ
+Ricchetti	3Ǿ
+Ricchiuti	3Ǿ
 Ricci Albenda	3s
-Ricciarda	3ȍ
-Ricciardi	3ȁ
+Ricciarda	3Ȋ
+Ricciardi	3Ǿ
 Ricciardo di Nanni|Ser Ricciardo di Nanni	3p
 Ricciardo Meacci	3p
 Ricci DJ	3Dm
@@ -543,16 +543,16 @@ Ricci Hohlt	3am
 Ricci Luyties	3EV
 Ricci Mareno	3m
 Ricci Martin	3m
-Riccioni	3ȁ
-Ricciotti	3ȁȍ
+Riccioni	3Ǿ
+Ricciotti	3ǾȊ
 Ricciotti Greatti	3EFǤ
 Ricciotti Lazzero	3ě
-Ricciotto	3ȍ
+Ricciotto	3Ȋ
 Ricciotto Canudo	3Wǵ
 Ricci Riera	3m
-Ricci Rivero	3EKǴ
-Riccitelli	3ȁ
-Ricciulli	3ȁ
+Ricci Rivero	3EK
+Riccitelli	3Ǿ
+Ricciulli	3Ǿ
 Ricco	3p
 Riccobaldo of Ferrara	3ě
 Ricco Barrino	3m

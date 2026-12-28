@@ -33,7 +33,7 @@ Gerhard Andreas Schreiber	3W
 Gerhard Andrées	3p
 Gerhard Andres	1c
 Gerhard Anton Gramberg	3WĔ
-Gerhard Anton Halem	3Wǵ
+Gerhard Anton Halem	3W
 Gerhard Anton Hermann Gramberg	3W
 Gerhard Apel	3EFǣ
 Gerhard Arij Ludvig Munthe|Gerhard Morgenstjerne Munthe	3p
@@ -157,7 +157,7 @@ Gerhard Branstner	3Wǵ
 Gerhard Braun	3m
 Gerhard Braunitzer	3cy
 Gerhard Brause	3Wr
-Gerhard Breitenberger	3EFǭ
+Gerhard Breitenberger	3EF
 Gerhard Breitenstein	3EFǣ
 Gerhard Breitling	3c
 Gerhard Brembach	3E
@@ -706,7 +706,7 @@ Gerhard Klein	1dr
 Gerhard Kleindienst	3r
 Gerhard Kleiner	3c
 Gerhard Klemm	3m
-Gerhard Kleppinger	3CEFǜǣǭ
+Gerhard Kleppinger	3CEFǜǣ
 Gerhard Klerck	3E
 Gerhard Klimeck	3c
 Gerhard Klingenberg	3Wad
@@ -742,7 +742,7 @@ Gerhard Konopa	3p
 Gerhard Konzack	3a
 Gerhard Konzelmann	3W
 Gerhard Köpf	3W
-Gerhard Körner	3CEFǣǯ
+Gerhard Körner	3CEFǣ
 Gerhard Korschewski	3ES
 Gerhard Kosel	3r
 Gerhard Kowalewski	3Wct
@@ -788,7 +788,7 @@ Gerhard Lagaly	3c
 Gerhard Lagrange	3hm
 Gerhard Lahr	3Wp
 Gerhard Lamers	3p
-Gerhard Lampersberg	3Wmǵ
+Gerhard Lampersberg	3Wm
 Gerhard Lamprecht	3Wd
 Gerhard Landberg	3m
 Gerhard Landgraf	3r
@@ -838,7 +838,7 @@ Gerhard L. Prinsloo	3cy
 Gerhard Luchterhandt	3m
 Gerhard Lüders|Gerhart Lüders	3c
 Gerhard Lundqvist	3hm
-Gerhard Lusenti	3CEFǮ
+Gerhard Lusenti	3CEF
 Gerhard Lustig	3ct
 Gerhard Luther	3Eī
 Gerhard Lutz	3c
@@ -1017,12 +1017,12 @@ Gerhard Podskalsky	3ě
 Gerhard Polacek	3a
 Gerhard Polland	3EFǣ
 Gerhard Pollheide	3W
-Gerhard Polt	3Wadmǳ
+Gerhard Polt	3Wadm
 Gerhard Polz	3EFǣ
 Gerhard Pommeranz-Liedtke	3Wp
 Gerhard Pomykaj	3ě
 Gerhard Poppei	3c
-Gerhard Poschner	3EFǜǣǯ
+Gerhard Poschner	3EFǜǣ
 Gerhard Postel	3cy
 Gerhard Potma	3E
 Gerhard Potuznik	3m
@@ -1040,7 +1040,7 @@ Gerhard Pridöhl	3W
 Gerhard Priesemann	3W
 Gerhard Prinzing	3E
 Gerhard Proeseler	3cy
-Gerhard Progni	3EFǯ
+Gerhard Progni	3EF
 Gerhard Prohaska	3EN
 Gerhard Prokop	3CEFgǣ
 Gerhard Prudlo	3EFǣ
@@ -1128,7 +1128,7 @@ Gerhard Rudolph	3EFcyǣ
 Gerhard Ruf	3W
 Gerhard Rüger	3EĬ
 Gerhard Ruhenstroth-Bauer	3cy
-Gerhard Rühm	3WamĨǵ
+Gerhard Rühm	3WamĨ
 Gerhard Ruiss	3Wam
 Gerhard Rummel	3E
 Gerhard R. W. Frank	3cy
@@ -1237,13 +1237,13 @@ Gerhard Seibold	3E
 Gerhard Seifried	3W
 Gerhard Seiler	3ě
 Gerhard Seitz	3m
-Gerhardsen	3ȉ
+Gerhardsen	3Ȇ
 Gerhard Senft	3ě
 Gerhard Settelmeyer	3EFǣ
 Gerhard Seyfried	3W
 Gerhard Siebel	3W
 Gerhard Siebholz	3mē
-Gerhard Siedl	3EFǓǣǮ
+Gerhard Siedl	3EFǓǣ
 Gerhard Sieg	3EP
 Gerhard Siegel	3Om
 Gerhard Siegmann	3r
@@ -1389,7 +1389,7 @@ Gerhard Unger	3Oam
 Gerhard Unterkofler	3E
 Gerhard Unterluggauer	3E
 Gerhard Urain	3E
-Gerhardus	3ȏ
+Gerhardus	3Ȍ
 G.B. Broekema|Gerhardus Berend Broekema	3r
 Gerhardus du Pon	3p
 Gerhardus Fourie	3E
@@ -1625,6 +1625,6 @@ Gerhild Weber	3a
 Ger Hoeijmakers	3mu
 Gerhoh de Reichersberg|Gerhoh of Reichersberg	3W
 Gerhoh (Ordensname) Steigenberger	3ě
-Gerhold	3Ȃ
+Gerhold	3ǿ
 Gerhold K. Becker	3f
 Ger Houlahan	3E

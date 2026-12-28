@@ -1,10 +1,10 @@
-Nicolas	3BEgȅȏ
-Nicolasa	3Ȏ
+Nicolas	3BEgȂȌ
+Nicolasa	3ȋ
 Nicola Sa'ada Nakhla	3m
 Nicolasa Añón Paz	3W
 Nicola Sabatino	3m
 Nicola Sabbatini	3Wpr
-Nicolas Abdat	3EFǣǭ
+Nicolas Abdat	3EFǣ
 Nicolas Abel	3EĪ
 Nicola Sabini	3m
 Nicolás Abot	3EFĦ
@@ -75,7 +75,7 @@ Nicola Sambo	3EFgǤ
 Nicolas Ambreville	3am
 Nicolás Amerise	3EFĦ
 Nicolas Amiouni	3EP
-Nicolás Amodio	3EFǝǨǯ
+Nicolás Amodio	3EFǝǨ
 Nicolasa Montt	3Wǵ
 Nicola Samorì	3ps
 Nicolas Ancion	3WĴǵ
@@ -99,7 +99,7 @@ Nicolás Angelotti	3EFgĦ
 Nicolas Anne du Bois de Beauchesne	3p
 Nicolas Changarnier|Nicolas Anne Théodule Changarnier	3ĝ
 Nicolas Anot	3EV
-Nicolas Ansell	3EFǬǭ
+Nicolas Ansell	3EFǬ
 Nicola Sansone	2EFǠǣǤǮ
 Nicola Santamaria	3W
 Nicolas Anthonioz	3E
@@ -241,7 +241,7 @@ Nicolás Becerra	3ET
 Nicolas Bech	3cy
 Nicolas Bechtel	3a
 Nicolas Becker	1m
-Nicolas Bedos	3Wadǳ
+Nicolas Bedos	3Wad
 Nicolas Beer	3EP
 Nicolas Behr	3qw
 Nicolas Belin	3p
@@ -252,7 +252,7 @@ Nicolas Belvito	3EFǢ
 Nicolas Bemberg	3Ǵ
 Nicolas Benamou	3d
 Nicolás Raúl Benavídez|Nicolás Benavidez	3EFĦ
-Nicolás Benedetti	3EFǫǯ
+Nicolás Benedetti	3EFǫ
 Nicolás Benegas	3EFĦǘ
 Nicolas Beney	3EFg
 Nicolas Benezet	3EFǢǯ
@@ -288,7 +288,7 @@ Nicolas Beudou	3E
 Nicolas Beuglet	3W
 Nicolas Beyls	3E
 Nicolas Bézy	3E
-Nicolás Bianchi Arce	3EFĦǭ
+Nicolás Bianchi Arce	3EFĦ
 Nicolas Bidau	3s
 Nicolas Bienvenu	3a
 Nicolas Biese	3f
@@ -299,7 +299,7 @@ Nicolas Petit-Biquet|Nicolas Biquet	3EU
 Nicolas Birkenstock	3d
 Nicolas Birtz	3EF
 Nicolas Blanchard	3E
-Nicolás Blandi	3EFĦǉǘǤǮ
+Nicolás Blandi	3EFĦǉǘǤ
 Nicolas Blasset	3rs
 Nicolas Blies	3dm
 Nicolas Blondel	3E
@@ -396,7 +396,7 @@ Nicolas Buitrago	3a
 Nicolás Burdisso	2ĦǗǝ
 Nicolas Burel	3EV
 Nicolás Burgos	3E
-Nicolas Bürgy	3EFǭ
+Nicolas Bürgy	3EF
 Nicolas Burq	3ct
 Nicolas Burtin	3E
 Nicolas Buysse	3Wa
@@ -421,7 +421,7 @@ Nicolas Campion	3EFǢ
 Nicolás Campisi	3EF
 Nicolás Campos	3EF
 Nicolas Camusat|Nicholas Camusat	3ě
-Nicolás Canales	3EFǫǮ
+Nicolás Canales	3EFǫ
 Nicolás Canavessio	3EFĦ
 Nicolas Canot	3m
 Nicolas Canteloup	3ǳ
@@ -437,7 +437,7 @@ Nicolas Capron	3m
 Nicolas Caraux	3EFgǢ
 Nicola Scardicchio	3hm
 Nicolás Cardona	3EFǬ
-Nicolas Careca	3BEǉǮ
+Nicolas Careca	3BEǉ
 Nicolas Carmona	3E
 Sadi Carnot|Nicolas Carnot	1ct
 Nicolás Caro	3EFĦ
@@ -457,7 +457,7 @@ Nicolás Casimiro	3m
 Nicolás Castaño	3cy
 Nicolas Castelnovo	3ES
 Nicolás Castillo	1EFǫǮ
-Nicolás Castro	1EFdĦǯ
+Nicolás Castro	1EFdĦ
 Nicolás Castro Benítez	3E
 Nicolás Casullo	3Wf
 Nicolas Catherinot	3W
@@ -466,7 +466,7 @@ Nicola Scattolin	3EĬ
 Nicolas Cauwe	3c
 Nicolas Cavaillès	3W
 Nicolás Cavigliasso	3EP
-Nicolas Cazalé	2adǴ
+Nicolas Cazalé	2ad
 Nicolás Celis	3EFǫ
 Nicolas Celotti	3EFĦ
 Nicolas Cendo	3W
@@ -554,7 +554,7 @@ Nicolas Cloarec	3CEFǢ
 Nicolas Cochin	3p
 Nicolas Coeffeteau	3ě
 Nicolas Coffetier	3p
-Nicolás Colazo	3EFĦǘǯ
+Nicolás Colazo	3EFĦǘ
 Nicolas Coldstream|John Nicolas Coldstream	3cě
 Nicolas Colibert	3p
 Nicolas Colin	1WĔ
@@ -579,12 +579,12 @@ Nicolas Corbeil	3E
 Nicolás Cordero	3EFĦǨ
 Nicolas Cordier	3sǼ
 Nicolás Córdoba	3EG
-Nicolás Córdova	3CEFǫǯ
+Nicolás Córdova	3CEFǫ
 Nicolas Cornu	3ES
 Nicolás Coronado|Nicolás Coronado Dominguin	3aǴ
 Nicolás Coronel	3E
 Nicolás Correa	3EFpǨ
-Nicolás Crovetto|Nicolás Corvetto	3EFǫǭ
+Nicolás Crovetto|Nicolás Corvetto	3EFǫ
 Nicolas Costa	1AE
 Nicolas Coster	3aǶ
 Nicolás Cotignola	3EP
@@ -773,29 +773,29 @@ Nicolas Deyeux	3c
 Nicolas Dezède	3m
 Nicolas Dhuicq	3Ĕ
 Nicolas Diat	3W
-Nicolás Díaz	1EFĔǫǭ
+Nicolás Díaz	1EFĔǫ
 Nicolás Díaz Baffico	3EFǨ
-Nicolás Díaz de Benjumea	3Wǵ
+Nicolás Díaz de Benjumea	3W
 Nicolás Díaz Pérez	1Wě
 Nicolás Dibble	3EFǨ
 Nicolas Dickner	3W
 Nicolas-Didier Boguet	3p
 Nicolás Dieguez	3E
 Nicolas Dieterlé	3Wp
-Nicolas Dieuze	3EFǢǯ
-Nicolás Diez	3CEFĦǯ
+Nicolas Dieuze	3EFǢ
+Nicolás Diez	3CEFĦ
 Nicolás Díez Vielba	3s
 Nicolas Di Filippo	3EFǤ
 Nicolás Digiano	3EFĦ
 Nicolas Di Giugno	3EF
-Nicolas Diguiny	3EFǢǯ
+Nicolas Diguiny	3EFǢ
 Nicolas Dikoumé	3EFǪ
 Nicolas Dings	3ps
 Nicolas Dinkel|Nico Dinkel	3a
 Nicolas Di-Poï	3cy
 Nicolas Dipre	3pǼ
 Nicolas Djebaïli	3E
-Nicolás Domingo	3EFĦǘǯ
+Nicolás Domingo	3EFĦǘ
 Nicolás Domínguez	2EFĦǯ
 Nicolas Donnay	3W
 Nicolas d'Orbay	3r
@@ -830,7 +830,7 @@ Nicolas Dumont	2EĬ
 Nicolas Dumontheuil	3W
 Nicolas Dumoulin	3E
 Nicolas Dunn	3a
-Nicolas Dupuis	3CEFmǢǭ
+Nicolas Dupuis	3CEFmǢ
 Nicolas Dupuy|Nicolas-Philippe Dupuy	3p
 Nicolás Durán	3a
 Nicolas Durand	3Er
@@ -838,7 +838,7 @@ Nicolas Durand de Villegagnon|Nicolas Durand de Villegaignon	3QǼ
 Nicolas Durival|Nicolas Luton Durival	3ě
 Nicolas Dussauge	3EP
 Nicolas Dutot	3ě
-Nicolas Duvauchelle	2aǴ
+Nicolas Duvauchelle	2a
 Nicolas Duvoux	3ě
 Nicolás E. Bianco	3cy
 Nicolás Echevarría	3dmp
@@ -861,7 +861,7 @@ Nicolás el monje	3ė
 Nicolás Elordi	3E
 Nicolas Éloy	3Ĕ
 Nicola Selva	3EǺ
-Nicolás Emanuel Torres|Nicolás Torres	1EFĦǯ
+Nicolás Emanuel Torres|Nicolás Torres	1EFĦ
 Nicolás Emilfork	3mu
 Nicolas Engalicev	3EX
 Nicolas Engel	3EdĬ
@@ -879,21 +879,21 @@ Nicolas Esceth-N'Zi	3EFǢǪ
 Nicolas Escobar	3EFĦ
 Nicolás Esparza y Pérez|Nicolás Esparza	3p
 Nicolás Esquiú	3EFĦ
-Nicolás Medina Ríos|Nicolás Esteban Medina Ríos	3CEFǫǮ
+Nicolás Medina Ríos|Nicolás Esteban Medina Ríos	3CEFǫ
 Nicolás Estéfano Montalbán	3EFǦ
-Nicolás Estévanez Murphy|Nicolás Estévanez	3Wǵ
+Nicolás Estévanez Murphy|Nicolás Estévanez	3W
 Nicolás Estévez Martínez	3C
 Nicola Sesto	3EV
 Nicolas Etcheverry	3E
-Nicolas-Étienne Framery	3Wmǵ
+Nicolas-Étienne Framery	3Wm
 Nicola Settimo	3EP
 Nicolas Eugène Géruzez	3ě
-Nicolas-Eustache	3ȍ
+Nicolas-Eustache	3Ȋ
 Nicolas Eustache Maurin	3p
 Nicolas Evreïnoff|Nikolai Evreinov	3Wd
 Nicolás Eyzaguirre	3ě
 Nicolás Ezequiel Bauzá	3cy
-Nicolas Ezequiel Gorosito	3EFĦǭ
+Nicolas Ezequiel Gorosito	3EFĦ
 Nicolás Ezequiel Rotundo	3EFǨ
 Nicolas Fabiano	3EFǔǢ
 Nicolás Fabián Rodríguez	1EFgĦǘ
@@ -902,12 +902,12 @@ Beato Nicolás Factor|Nicolás Factor	3pǼ
 Nicolás Fagundez	3EFǨ
 Nicolás Falcó	3p
 Nicolás Falczuk	3EFĦ
-Nicolás Falero	3EFǨǮ
+Nicolás Falero	3EFǨ
 Nicolas Fallet	3W
 Nicolás Fantinato	3a
 Nicolas Faret	3Wǵ
 Nicolas Fargues	3W
-Nicolas Farina	3EFǢǯ
+Nicolas Farina	3EFǢ
 Nicolas Farine	3hmĨ
 Nicolas Farkas	3d
 Nicolás Fasolino	3ě
@@ -922,17 +922,17 @@ Nicolás F. Brignone	3cy
 Nicolás Federico López|Nicolás López	1EFǝǨǮ
 Nicolás Spolli|Nicolás Federico Spolli	2EFĦǝǭ
 Nicolás Fedor|Miku	2EFǠǫǮ
-Nicolas Feldhahn	3EFǣǯ
+Nicolas Feldhahn	3EFǣ
 Nicolas Félix Escalier	3pr
 Nicolas Felizola	3e
 Nicolás Femia	3EFĦ
 Nicolas Fernandes	3EFǢ
-Roberto Nicolás Fernández|Nicolás Fernández	1EFǨǯ
-Nicolás Fernández	1EFĦǨǫǭ
+Roberto Nicolás Fernández|Nicolás Fernández	1EFǨ
+Nicolás Fernández	1EFĦǨǫ
 Nicolás Fernández Arias	3m
 Nicolás Fernández de la Oliva	3s
-Nicolás Fernández de Moratín	3Wǳǵ
-Nicolás Fernández Mercau	3EFĦǯ
+Nicolás Fernández de Moratín	3Wǵ
+Nicolás Fernández Mercau	3EFĦ
 Nicolás Fernández Miranda	1E
 Nicolás Fernando Suárez	3EFĦ
 Nicolás Ferreira	1EF
@@ -963,7 +963,7 @@ Nicolas Flener	3W
 Nicolas Fleuriau Chateau	3EFǬ
 Nicolas Fleury	3Em
 Nicolas Floc'h	3s
-Nicolas Florentin	3EFǢǯ
+Nicolas Florentin	3EFǢ
 Nicolas Focq	3c
 Nicolas Folmer	3mĀ
 Nicolás Fonseca	3EFǤǨ
@@ -1001,8 +1001,8 @@ Nicolas Freeling	3W
 Nicolás Fregues	3a
 Nicolás Frei	3a
 Nicolas Freidrich Heinrich Cevat	3p
-Nicolás Freire	3EFġĦǭ
-Nicolás Freitas	3EFǊǨǯ
+Nicolás Freire	3EFġĦ
+Nicolás Freitas	3EFǊǨ
 Nicolas Frémery	3s
 Nicolas Frénicle	3W
 Nicolas Fréret	3ě
@@ -1011,7 +1011,7 @@ Nicolás Frías	3a
 Nicolas Fritsch	3EĬ
 Nicolas Frize	3m
 Nicolas Froment	3pǼ
-Nicolás Frutos	3CEFĦǮ
+Nicolás Frutos	3CEFĦ
 Nicolas F. Shi	3p
 Nicolás Fuchs	3EP
 Nicolás Fuentes	3CEFǫ
@@ -1024,7 +1024,7 @@ Nicolaus Fuss|Nicolas Fuss	3ct
 Nicolas Gabion	3a
 Nicolas-Gabriel Ansiaux	3Ĕ
 Nicolas-Gabriel Clerc, dit Le Clerc|Nicolas Gabriel Le Clerc	3WĔě
-Nicolás Sánchez|Nicolás Gabriel Sánchez	1CEFĦǘǭ
+Nicolás Sánchez|Nicolás Gabriel Sánchez	1CEFĦǘ
 Nicolas Lormeau|Nicolas Gage	3a
 Nicolas Gage, 8th Viscount Gage	3p
 Nicolás Gaitán|nisola gaitani	2EFĦǘǛǞǯ
@@ -1089,7 +1089,7 @@ Nicolas Gilles	3p
 Nicolas Gillet	3EFǢǭ
 Nicolas Gilliard	3EN
 Nicolas Gilsoul	3E
-Nicolás Giménez	2EFĦǫǬǯ
+Nicolás Giménez	2EFĦǫǬ
 Nicolás Giovagnoli	3EFĦ
 Nicolás Giraldo	3EFǫ
 Nicolas Girard	3EFǢ
@@ -1126,7 +1126,7 @@ Nicolás González Iglesias	2EFǦǯ
 Nicolás González Martínez	1W
 Nicolás González Paredes	3p
 Nicolás González Ruiz	1W
-Nicolás Gorobsov	3EFĦǭ
+Nicolás Gorobsov	3EFĦ
 Nicolas Görtler	3EFǣ
 Nicolas Gosse	3p
 Nicolas Gougenot	3W
@@ -1134,7 +1134,7 @@ Nicolas Gouïn Dufief	3W
 Nicolas Goulas	3W
 Nicolas Goulet	3r
 Nicolas Goupillet	3hm
-Nicolas Goussé	3EFǢǮ
+Nicolas Goussé	3EFǢ
 Nicolas Goyard	3E
 Nicolás Granada	3W
 Nicolás Granados Raimundo	3s
@@ -1163,7 +1163,7 @@ Nicolás Guagnini	3p
 Nicolas Guéguen	3ě
 Nicolas Guénet	3p
 Nicolas Guérin d'Estriché	3W
-Nicolás Guerra	3EFǫǮ
+Nicolás Guerra	3EFǫ
 Nicolás Guerschberg	3mĀĨ
 Nicolas Gueudeville	3Wě
 Nicolás Guevara	3EFĦ
@@ -1187,7 +1187,7 @@ Nicolas-Guy Kunz	3E
 Nicolas-Guy Turbide	3EN
 Nicolás Guzmán Bustamante	3p
 Nicolas Gygax	3E
-Nicolas Haas	3EFmēǯ
+Nicolas Haas	3EFmē
 Nicolas Hague	3E
 Nicolas Hald Willumsen	3EF
 Nicolas Hallé	3cy
@@ -1216,7 +1216,7 @@ Nicolas Henri Jeaurat de Bertry	3p
 Nicolas Henri Joseph, Chevalier de Fassin|Nicolas Henri Joseph de Fassin	3p
 Nicolas Herdt	3d
 Nicolas Herman	1a
-Nicolás Hernández	1EFĦǮ
+Nicolás Hernández	1EFĦ
 Nicolás Hernández Rodríguez	1EFǫ
 Nicolas Herpin	3ě
 Nicolás Herranz	3EFĦ
@@ -1250,12 +1250,12 @@ Nicolas Huguet	3E
 Nicola Shulman	3WǴ
 Nicolas Hulot	2QWcdy
 Nicolas Humbert	3Wdp
-Nicolas Hunziker	3EFǮ
+Nicolas Hunziker	3EF
 Nicolas Husson	3Ec
 Nicolas Huyghebaert	3ě
 Nicolas Huys	3Eī
 Nicolas Huysman	3CEFǢ
-Nicolás Ibáñez	3EFĦǛǫǬǮ
+Nicolás Ibáñez	3EFĦǛǫǬ
 Nicolás Ibarburu	3mu
 Nicola Siciliano	3m
 Nicolas Idier	3Wc
@@ -1295,7 +1295,7 @@ Nicolas Jamin|Nico Jamin	3EP
 Nicolas Jammet	3Ğ
 Nicolás Janev	3W
 Nicolas Jann	3EFǣ
-Nicolas Janvier	3EFĬǢǯ
+Nicolas Janvier	3EFĬǢ
 Nicolas Jaoul	3c
 Nicolas Japikse	3ě
 Nicolas Jara	3EFĦ
@@ -1370,7 +1370,7 @@ Nicolas Kenji	3E
 Nicolas Keppens	3d
 Nicolas Ker	3am
 Nicolas Kess	3EĬ
-Nicolas Kettel	3EFǮ
+Nicolas Kettel	3EF
 Nicolas Khandar	3EĪ
 Nicolás Kicker	3ET
 Nicolas Kiesa	2a
@@ -1398,7 +1398,7 @@ Nicolás Kozlovsky	3EF
 Nicolas Krakowski	3E
 Nicolas Kraska	3E
 Nicolas Krassik	3m
-Nicolas Krassó	3Wǵ
+Nicolas Krassó	3W
 Nicola Skrastin	3E
 Nicolas Krauze	3hm
 Nicolas Kremer	3EĬ
@@ -1530,7 +1530,7 @@ Nicolas Loir|Nicolas-Pierre Loir	3p
 Nicolas Loison	3EFǢ
 Nicolas Lombaerts	2CEFǭ
 Nicolás Lombardo	3CEFĦǘǝ
-Nicolas Lopez	1EFadĦǲ
+Nicolas Lopez	1EFadĦ
 Nicolás López Araújo	3EFǨ
 Nicolás López Loera	3W
 Nicolás López Macri	3EFĦ
@@ -1554,12 +1554,12 @@ Nicolás Lynch Gamero	3Wě
 Nicolás Machado	3EFǨ
 Nicolas Macias	3E
 Nicolas Macrozonaris	3Eī
-Nicolas Madsen	3EFǯ
+Nicolas Madsen	3EF
 Nicolás Maduro Guerra	3ě
 Nicolas Maeyens	3EF
 Nicolas Magain	3cy
 Nicolás Magno	3EFĦ
-Nicolas Mahler	3Wpǵ
+Nicolas Mahler	3Wp
 Nicolas Mahudel|Nicholas Mahudel	3cĔě
 Nicolas Maikes	3a
 Nicolas Majerus	3ES
@@ -1574,7 +1574,7 @@ Nicolás Mancilla	3EFǫ
 Nicolas Mann	3E
 Nicolas Marais	3a
 Nicolas Maranda	3m
-Nicolas Marazzi	3EFǯ
+Nicolas Marazzi	3EF
 Nicolas Marceau	3ě
 Nicolas Marchant	3cy
 Nicolás Marcipar	3EFĦ
@@ -1607,7 +1607,7 @@ Nicolas Martin	1EWmǵ
 Nicolas Martinek	3EF
 Nicolas Martinetti	3EFǢ
 Alejandro Nicolás Martínez Ramos|Nicolás Martínez	3CEFǫ
-Nicolás Martínez	1EFcgyĦǯ
+Nicolás Martínez	1EFcgyĦ
 Nicolás Martínez Ortiz de Zárate|Nikolas Martínez Ortiz de Zarate	3p
 Nicolás Martínez Román	1cy
 Nicolas-Martin Petit	3Q
@@ -1639,7 +1639,7 @@ Nicolas Mayer	2EKs
 Nicolás Mayorca	3m
 Nicolás Mazzarino	3EK
 Nicolás Mazzina	3EFĦǘ
-Nicolás Mazzola	3EFĦǮ
+Nicolás Mazzola	3EFĦ
 Nicolás Meaurio	3EFĦ
 Nicolas-Médard Audinot	3Wam
 Nicolás Medina	3EFĦǯ
@@ -1650,7 +1650,7 @@ Nicolas Meister	3EFT
 Nicolas Meitinger	3Eĭ
 Nicolás Mejía	3ET
 Nicolas Mejri	3EF
-Nicolás Melamed Ribaudo	3EFǦǯ
+Nicolás Melamed Ribaudo	3EFǦ
 Nicolas Melcher	3EĪ
 Nicolas Meloche	3E
 Nicolas Menchikoff	3c
@@ -1667,9 +1667,8 @@ Nicolas Metairie	3EP
 Nicolas Metge	3E
 Nicolas Métru	3m
 Nicolas Meunier	3EĬ
-Nicolas Meyrieux	3ǲ
 Nicolás Meza	3EFǫ
-Nicolás Mezquida	3EFǨǮ
+Nicolás Mezquida	3EFǨ
 Joseph Michaux|Nicolas Michaux	3EF
 Nicolas Michaux	3m
 Nicolas Michel	1EW
@@ -1680,9 +1679,9 @@ Nicolas Mignard	3p
 Nicolas Mihovilovic Rajcevic	3W
 Nicolas Milan	1EP
 Nicolas Milanovic	3EFǬ
-Nicolás Milesi	3EFĬǟǨǯ
+Nicolás Milesi	3EFĬǟǨ
 Nicolas Miletitch	3d
-Nicolás Millán	3EFǫǮ
+Nicolás Millán	3EFǫ
 Nicolás Millet	3E
 Nikolay Milioti|Nicolas Millioti	3p
 Nicolas Millot	3m
@@ -1739,7 +1738,7 @@ Nicolas Mouret	3E
 Nicolas Moutton	3ES
 Nicolás Múgica	3p
 Nicolas Müller	1E
-Nicolás Muñoz	1EFǫǮ
+Nicolás Muñoz	1EFǫ
 Nicolás Muñoz Avia	3d
 Nicolás Muñoz Cerisola	3W
 Nicolás Murcia	3EFǫ
@@ -1779,7 +1778,7 @@ Nicolas Nova	3Wcě
 Nicolás Novello	3CEFĦǘ
 Nicolas Noxon	3d
 Nicolás Numair	3Eī
-Nicolás Núñez	3CEFǨǫǯ
+Nicolás Núñez	3CEFǨǫ
 Nicolas Nuvan	3ǲ
 Nicolás Nynkeu	3EFǪ
 Nicolas Obas	3EFǣ
@@ -1792,7 +1791,7 @@ Nicolás Olivera Moreira	3EFǨ
 Nicolás Olmedo	3EFĦ
 Nicolás Onetti	3ad
 Nicolas Onuțu	3E
-Nicolás Orellana	3EFǫǮ
+Nicolás Orellana	3EFǫ
 Nicola Sornaga	3d
 Nicolás Oróz	3EFĦ
 Nicolás Orrego	3EF
@@ -1842,13 +1841,13 @@ Nicolas Party	3p
 Nicolás Paso y Delgado	3W
 Nicolás Pasquet	3hm
 Nicolás Pasquini	3EFĦ
-Nicola Spassov|Nikola Spasov	3CEFǮ
+Nicola Spassov|Nikola Spasov	3CEF
 Nicolás Paterno	3EFĦ
 Nicolás Patiño Sosa	3ĝ
 Nicolas Paugam	3m
 Nicolas Paulnsteiner	3E
 Nicolás Pauls	3am
-Nicolás Pavlovich	3CEFĦǮ
+Nicolás Pavlovich	3CEFĦ
 Nicolas Pavrette	3EK
 Nicolas Payen	3hmǼ
 Nicolas Pays	3EFǢ
@@ -1861,7 +1860,7 @@ Nicolás Peláez	3cy
 Nicolás Pelaitay	3EFĦ
 Nicolás Pelegrin	3cy
 Nicolas Peñafiel	3cy
-Nicolás Peñailillo	3CEFǫǯ
+Nicolás Peñailillo	3CEFǫ
 Nicola Spence	3cly
 Nicolas Penner	3EF
 Nicolas Penneteau	2EFgǢ
@@ -1931,7 +1930,7 @@ Nicolás Pizarro	3EFĦ
 Nicolas Planque	3ES
 Nicolas Platter	3EFgǬ
 Nicolas Plazy	3E
-Nicolas Plestan	3EFǢǭ
+Nicolas Plestan	3EFǢ
 Nicolas Pletschette	3W
 Nicolás Poblete	3a
 Nicolas Podpovitny	3ES
@@ -1960,7 +1959,7 @@ Nicolás Previtali	3EFĦ
 Nicolas Prévost	3EpĪ
 Nicolas Pribag	3EF
 Nicolas Priet	3EFǢ
-Nicolás Prieto	3EFǨǯ
+Nicolás Prieto	3EFǨ
 Nicolas Prodhomme	3EĬ
 Nicolas Prost	3EP
 Nicolas P. Rougier	3cy
@@ -1987,7 +1986,7 @@ Nicolas Rabaeus	3m
 Nicolás Rabal	3Wě
 Nicolas Rabet	3cy
 Nicolas Rabon	3p
-Nicolas Rabuel	3CEFǢǭ
+Nicolas Rabuel	3CEFǢ
 Nicolas Racot de Grandval	3Wahm
 Nicolas Raemy	3E
 Nicolas Raffault	3E
@@ -1997,12 +1996,12 @@ Nicolas Raggi	3s
 Nicolas Ragni	3ad
 Nicolas Ragonneau	3W
 Nicolás Raguso	3EFǨ
-Nicolas Schiaffarino Raimondi|Nicolás Raimondi	3EFǉǨǮ
+Nicolas Schiaffarino Raimondi|Nicolás Raimondi	3EFǉǨ
 Nicolás Rajcevich	3EN
 Nicolas Rajsel	3EFǔ
 Nicolas Rambaud	3n
 Nicolas Rambourg	3r
-Nicolás Ramírez|Edgar Nicolás Ramírez	1EFǫǬǭǯ
+Nicolás Ramírez|Edgar Nicolás Ramírez	1EFǫǬ
 Nicolás Ramírez Aguilera	3EFǫ
 Nicolás Ramírez de Losada	3W
 Nicolás Ramos	1EFǨ
@@ -2034,7 +2033,7 @@ Nicolas Renard	3s
 Nicolas Renaux	3hm
 Nicolas Renavand	3ET
 Nicolas-René Jollain	3p
-Nicolás Reniero	3EFĦǮ
+Nicolás Reniero	3EFĦ
 Nicolás Renz	3E
 Nicolas Repac	3mu
 Nicolás Repetto	3aĔ
@@ -2129,13 +2128,13 @@ Nicolas Sachy	3EFgǢ
 Nicolás Sáenz	3EĬ
 Nicolás Sáez de Elola	3Q
 Nicolas Sahnoun	3EFǢ
-Nicolas Saint-Ruf	3EFǢǭ
+Nicolas Saint-Ruf	3EFǢ
 Nicolás Sainz	3EFĦ
 Nicolás Salas	3W
 Nicolás Salinas	3Eī
 Nicolás Salmerón y Alonso|Nicolás Salmerón	2Wf
 Nicolás Salzillo	3s
-Nicolas Samayoa	3EFǫǭ
+Nicolas Samayoa	3EFǫ
 Nicolas Samssonow	3cy
 Nicolas Samuel Lietzau-Schreiber|Nicolas Samuel Lietzau	3Wm
 Nicolás Sánchez-Albornoz y Aboín	3Wě
@@ -2163,7 +2162,7 @@ Nicolas Schencker	3Wp
 Nicolás Schenone	3EFǨ
 Nicolás Schiappacasse	2EFǛǨǮ
 Nicolás Schiavi	3EFĦ
-Nicolas Schindelholz	3EFǭ
+Nicolas Schindelholz	3EF
 Nicolas Schindler	3E
 Nicolas Schmid	3EFg
 Nicolas Schmit-Noesen	3r
@@ -2195,7 +2194,7 @@ Nicolás Servetto	3EFĦ
 Nicolás Sesma	3W
 Nicolás Sessa	3EFǣ
 Nicolas Sessler	3Ĭ
-Nicolas Seube	3CEFǢǭǯ
+Nicolas Seube	3CEFǢ
 Nicolas Sicard	3p
 Nicolas Siedl	3E
 Nicolas Signac	3m
@@ -2234,7 +2233,7 @@ Nicolas Stacey	3EW
 Nicolas Stanislas Chaâles Des Étangs	3cy
 Nicolas Stati	3EP
 Nicolás St DJ	3Dm
-Nicolás Stefanelli	3EFoĦǮ
+Nicolás Stefanelli	3EFoĦ
 Nicolas Steffen-Pierret	3Wr
 Nicolas Steil	3d
 Nicolas Steiner	3ad
@@ -2264,7 +2263,7 @@ Nicolás Suazo	3CEFǫ
 Nicolás Suescún	3Wǵ
 Nicolas Šumský	3EF
 Nicolas Surovy	3a
-Nicolas Swaim|Nicholas Swaim	3CEFǬǭ
+Nicolas Swaim|Nicholas Swaim	3CEFǬ
 Nicolas Szerszen	3EV
 Nicolás Taboada Fernándezz|Nicolás Taboada Fernández	3Wěǵ
 Nicolás Taboada y Leal|Nicolás Taboada Leal	3Ĕ
@@ -2361,7 +2360,7 @@ Nicola Streeten	3W
 Nicolás Trejo	3CEFǫǬ
 Nicolás Tripichio	3EFĦ
 Nicolas Tripoteau	3EX
-Nicolas Trokart	3Wǵ
+Nicolas Trokart	3W
 Nicolás Trosset	3EP
 Nicolas Truit	3p
 Nicola Stuart-Hill	3ad
@@ -2419,14 +2418,14 @@ Nicolas Vatin	3ě
 Nicolas Vatomanga	3mĀ
 Nicolas Vaude	3a
 Nicolas Vauquelin des Yveteaux	3Wǵ
-Nicolás Vázquez	3amǳ
+Nicolás Vázquez	3am
 Nicolás Vazzoler	3EF
-Nicolás Vélez	3EFĦǮ
+Nicolás Vélez	3EFĦ
 Nicolás Vélez de Guevara	3W
 Nicolás Véliz	3EFĦ
 Nicolas Venette	3Ĕ
 Nicolas Verdan	3W
-Nicolas Verdier	3EFǢǮ
+Nicolas Verdier	3EFǢ
 Nicolas Vereecken	3EĬ
 Nicolás Vergallo	3E
 Nicolas Vergara Garcia	3EĬ
@@ -2459,7 +2458,7 @@ Nicolás Villamil|Servando Nicolás Villamil	3EFgĦ
 Nicolas Villareal|Nicanor Villareal	3EG
 Nicolás Villarroel	3EFǫ
 Nicolas Vinokourov	3EĬ
-Nicolas Viola	3EFǤǯ
+Nicolas Viola	3EFǤ
 Nicolas Visser	3EĪ
 Nicolas Vitiello	3am
 Nicolás Vivaldo	3EFĦ
@@ -2469,10 +2468,10 @@ Nicolas Vivlakis	3m
 Nicolas Vlavianos	3s
 Nicolas Vleeshouwers	3E
 Nicolas Vleughels	3p
-Nicolas Vogel	3aǳ
+Nicolas Vogel	3a
 Nicolas Vogondy	3EĬ
 Nicolas Volcyr de Serrouville	3Wě
-Nicolas Vouilloz	3EFPĬǭ
+Nicolas Vouilloz	3EFPĬ
 Nicolas Voulgaris	3Ĕ
 Nicolas Vuillermot	3EĬ
 Nicolás Vuyovich	3EP
@@ -2525,12 +2524,12 @@ Nicolás Zabala	3hm
 Nicolas Zafra	3ě
 Nicolás Zaortiga|Nicolás Zahortiga	3p
 Nicolas Zaïre	3EFǢ
-Nicolás Zalazar	3EFĦǭ
+Nicolás Zalazar	3EFĦ
 Nicolas Zamora	3ǹ
 Nicolas Zdichynec	3EF
 Nicolás Zedán	3EF
 Nicolás Zerba	3EV
-Nicolas Zinzendorf|Nicolaus Zinzendorf	2Wmǵ
+Nicolas Zinzendorf|Nicolaus Zinzendorf	2Wm
 Nicolas Zoll	3E
 Nicolas Zourabichvili	3m
 Nicolás Zurmendi	3ET

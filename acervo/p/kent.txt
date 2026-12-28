@@ -1,4 +1,4 @@
-Kent	26ķȊȏ
+Kent	26ķȇȌ
 Kenta	2EMamuķǴ
 Kenta Abe	3EĮ
 Kenta Adaniya	3EK
@@ -51,13 +51,13 @@ Kenta Iemura	3E
 Kenta Imamiya	3EĮ
 Kenta Imanishi	3a
 Kenta Inake	3EĬ
-Kenta Inoue	3EFǬǯ
+Kenta Inoue	3EFǬ
 Ken Taira	3a
 Kenta Ishida	3EĮ
 Kenta Ishii	2EFgǬ
 Kenta Ishikawa	3EFSǬ
-Kenta Itakura	3EFǬǭ
-Kenta Ito	3EFNǬǭ
+Kenta Itakura	3EFǬ
+Kenta Ito	3EFNǬ
 Kenta Itogi	3a
 Kenta Izuka	3a
 Ken Tajiri	3EFgǬ
@@ -74,7 +74,7 @@ Kenta Kasai	3EFǬǭ
 Ken Takaseki	3hm
 Kenta Katagiri	3a
 Kenta Kataoka	3mu
-Kenta Kato	3EFǬǯ
+Kenta Kato	3EFǬ
 Kenta Kawai	2CEFǬǮ
 Kenta Kawanaka	3EFǬǯ
 Kenta Kawasaki	3a
@@ -105,7 +105,7 @@ Kenta Kozono	3E
 Kenta Kubo	3EM
 Kenta Kura	3n
 Kenta Kurihara	3EĮ
-Kenta Kurishima	3EFǬǯ
+Kenta Kurishima	3EFǬ
 Kenta Kurose	3EĮ
 Kenta Kutsuna	3E
 Kentala	3m
@@ -130,13 +130,13 @@ Kenta Matsuyama	3EFǬ
 Kenta Mishima	3a
 Kenta Miyake	3a
 Kenta Miyasaka	3a
-Kenta Miyawaki	3EFǬǮ
+Kenta Miyawaki	3EFǬ
 Kenta Miyoshi	3ET
 Kenta Mizue	3a
 Kenta Mori	3EFǬ
 Kenta Morii	3EK
 Kenta Morimoto	3m
-Kenta Moroe	3EFǬǭ
+Kenta Moroe	3EFǬ
 Ken Tamplin	3m
 Kenta Mukuhara	2EFǬǭ
 Kenta Murakoshi	3EFǬ
@@ -150,7 +150,7 @@ Kenta Naito	3EFǬ
 Ken Tanaka	1EKam
 Kenta Nakagawa	3EU
 Kenta Nakajima	2EFVpǬ
-Kenta Nakamura	3EFǬǯ
+Kenta Nakamura	3EFǬ
 Kenta Nakanishi	3EĮ
 Kenta Nakasone	3E
 Kenta Nanbara	3EU
@@ -159,7 +159,7 @@ Kent Andersen	3W
 Kent Anderson	2EWĪĮ
 Kent Andersson	2EFPWac
 Kent André Dahl	3E
-Kenta Nemoto	3EFǬǭ
+Kenta Nemoto	3EFǬ
 Kentan Facey	3EK
 Ken Tanigawa	3E
 Kenta Niki	3E
@@ -172,7 +172,7 @@ Kenta Nishizawa	3EFǬǯ
 Kenta Nitta	3a
 Kenta Nobe	3a
 Ken Tansho	3Eī
-Kenta Numajiri	3EFǬǮ
+Kenta Numajiri	3EFǬ
 Kenta Oishi	3EFgǬ
 Kenta Okuma	3EFaǬ
 Kenta Onuma	3EĮ
@@ -238,7 +238,7 @@ Kentarō Kazama	3a
 Kentarō Kihara	3mĀĨ
 Kentaro Kikuchi	3mĨ
 Kentarō Kishi	3ad
-Kentarō Kobayashi	3EWaǳ
+Kentarō Kobayashi	3EWa
 Kentarō Kobuchi	3Wm
 Kentaro Kodama	3E
 Kentarō Komori	3W
@@ -257,7 +257,7 @@ Kentarō Mikashima	3W
 Kentaro Minagawa	3E
 Kentarō Minowa	3a
 Kentarō Mitsumori	3nǴ
-Kentarō Miyagi	3aǴ
+Kentarō Miyagi	3a
 Kentaro Miyawaki	3E
 Kentarō Miyazawa	3EĮ
 Kentarō Mizuki	3a
@@ -290,7 +290,7 @@ Kentaro Otani	3d
 Kentarō Ōtsuka	3E
 Kentaro Ozaki	3EFǬ
 Kentarō Sadamune	3E
-Kentaro Sakaguchi	3aǴ
+Kentaro Sakaguchi	3a
 Kentaro Sakai	2EFaǬǯ
 Kentarō Sakamoto	3E
 Kentaro Sato	2EFchmīǬǯ
@@ -330,7 +330,7 @@ Kentarou Asami	3a
 Kentarou Chuuman	3C
 Kentarō Uemura	3E
 Kentarō Ueno	3E
-Kentarou Kanesaki	3amǴ
+Kentarou Kanesaki	3am
 Kentaro Uramoto	2EFǬǯ
 Kentaro Usuda	3Eī
 Kentarō Usui	3E
@@ -341,7 +341,7 @@ Kentarô Yamagishi	3d
 Kentarō Yamaguchi	3EK
 Kentarō Yamamoto	3E
 Kentarō Yamazaki	3ar
-Kentaro Yano|Yano Kentarō	3EFctǬǯ
+Kentaro Yano|Yano Kentarō	3EFctǬ
 Kentarō Yasui	2EWaĮ
 Kentaro Yoshida	2EFǬǮ
 Kentaro Yoshinaga	3EĮ
@@ -354,7 +354,7 @@ Kenta Sasano	3a
 Kenta Satake	3EĮ
 Kenta Satō	3a
 Kenta Satoi	3a
-Kenta Sawada	3EFǬǯ
+Kenta Sawada	3EFǬ
 Kenta Sekimoto	3E
 Kenta Shigemura	3E
 Kenta Shimamura	3EP
@@ -385,7 +385,7 @@ Kenta Togawa	2EFǬǭ
 Kenta Tokuda	3E
 Kenta Tokunan	3E
 Kenta Tokushige	2EFgǬ
-Kenta Toyota	3amǴ
+Kenta Toyota	3am
 Kenta Tsugami	3mĀ
 Kenta Tsujii	3E
 Kenta Tsukada	3a
@@ -409,9 +409,9 @@ Kenta Yamaguchi	3Eǳ
 Kenta Yamaji	3E
 Kenta Yamanaka	3a
 Kenta Yamashita	3EP
-Kenta Yamazaki	3EFĮǬǯ
-Kenta Yanagida	3EFǬǭ
-Ken Taylor	1EFWfmĩĪǙǭ
+Kenta Yamazaki	3EFĮǬ
+Kenta Yanagida	3EFǬ
+Ken Taylor	1EFWfmĩĪǙ
 Kenta Yoshikawa	2EFǬǭ
 Kenta Zaima	3a
 Kent Babb	3E
@@ -553,7 +553,7 @@ Kent Inge Kristiansen	3E
 Kentin Jivek	3Wm
 Kentin Mahé	2E
 Ken Tipton	3adǶ
-Kenti Robles	3EFjǫǬǭ
+Kenti Robles	3EFjǫǬ
 Ken Tisa	3p
 Kent (Gillström) Isaacs	3m
 Kent Itō|Kento Itō	3am
@@ -565,7 +565,7 @@ Kent Johanssen	3E
 Kent Johansson	3E
 Kent Johnson	3Ef
 Kent Jones	2ERdmĭ
-Kent Jönsson	3EFǭ
+Kent Jönsson	3EF
 Kent Jordan	3m
 Kent Jude Bernard	3a
 Kent-Kaarel Vene	3EK
@@ -596,7 +596,7 @@ Kent Lybing	3EF
 Kent Mackenzie	3d
 Kent Main	3EĬ
 Kent Manderville	3E
-Kentmann	3Ȃ
+Kentmann	3ǿ
 Kent Martinussen	3r
 Kent Massey	3E
 Kent Masters King	3aǷ
@@ -613,7 +613,7 @@ Kent Monkman	3dp
 Kent Moran	3ad
 Kent Nagano	3hm
 Kent Nelson	3EWcĔ
-Kentner	3Ȃ
+Kentner	3ǿ
 Kent Nerburn	3W
 Kent Newbury	3hm
 Kent Nielsen	2CEFǭ
@@ -621,7 +621,7 @@ Kent Nilsson	3E
 Kent Nix	3EĪ
 Kent Nolan	3a
 Kent Norberg	3Em
-Kento	2Damȋ
+Kento	2DamȈ
 Kento Abe	3EĮ
 Kento Akama	3EK
 Kento Akatsuka	3EĮ
@@ -642,7 +642,7 @@ Kento Fukuda	2EFǬǭ
 Ken Togame	3EĮ
 Kento Godai	3m
 Kento Hama	3a
-Kento Hamasaki	3EFǬǯ
+Kento Hamasaki	3EFǬ
 Kento Handa	3am
 Kento Haneda	3EFǬ
 Kento Harada	3a
@@ -680,7 +680,7 @@ Kento Kumabara	3EĮ
 Ken Tokunaga	3m
 Kentoku Noborio	2EFǬǭ
 Ken Tokura	2EFǬǮ
-Kento Kuri	3EFǬǭ
+Kento Kuri	3EFǬ
 Kento Kusumi	3a
 Ken Toler	3EĪ
 Kent-Olle Johansson	3E
@@ -699,9 +699,9 @@ Kento Miyahara	3Eǰ
 Kento Miyaura	3EV
 Kento Mizusawa	3a
 Kento Momota	3E
-Kenton	3Ȅ
+Kenton	3ȁ
 Kento Nagao	3am
-Kento Nagasaki	3EFǬǯ
+Kento Nagasaki	3EFǬ
 Kento Nagayama	3a
 Kento Nakai	3E
 Kento Nakajima	3am
@@ -719,7 +719,7 @@ Kenton Hall	3Wam
 Kenton Harper	3ĝ
 Kento Nishijima	3a
 Kento Nishioka	3EF
-Kento Nishiya	3EFǬǯ
+Kento Nishiya	3EFǬ
 Kenton Jernigan	3E
 Kenton Keith	3EĪ
 Kenton Lee Chambers	3cy
@@ -728,7 +728,7 @@ Kenton Richardson	3EFǥ
 Kenton Smith	3E
 Kenton Stewart Wall Campbell	3cy
 Kento Omiya	3EP
-Kento Ono	3aǴ
+Kento Ono	3a
 Kento Onodera	3EFĮǬǯ
 Kento Ōtsu	3Eī
 Ken Topalian	3E
@@ -812,7 +812,7 @@ Kent R. Weeks	3cě
 Kent Ryan	3EĪ
 Kent Salfi	3E
 Kent Scholz	3EFǣ
-Ken Tshizanga Matsumoto	3EFǬǮ
+Ken Tshizanga Matsumoto	3EFǬ
 Kent Simpson	3E
 Kent Sjöman	3a
 Kent Skovsager	3ES
@@ -877,4 +877,4 @@ Kent Worcester	3muě
 KENTY-GROSS	3m
 KenTyla	3m
 Ken Tyrrell	2EP
-Kentzler	3Ȃ
+Kentzler	3ǿ

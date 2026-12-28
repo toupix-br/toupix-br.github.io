@@ -73,7 +73,7 @@ John Hall-Jones	3Ĕě
 John Halloran	3a
 John Hallowell	3EĪ
 John Hallows	3EF
-John Halls	3EFǖǭ
+John Halls	3EFǖ
 John Hall Sage	3Wcy
 John Hall-Stevenson	3W
 John Hall Thorpe|Hall Thorpe	3p
@@ -91,11 +91,11 @@ John Hamber	3E
 John Hambidge|Jack Hambidge	3E
 John Hamblin	3a
 John Hambrick	3a
-John Hamburg	3WadǶ
+John Hamburg	3Wad
 John Hamel	3EFǬ
 John Hamel Elgood	3cy
 John Hamer	3EF
-John Hamill	3EaĮǴ
+John Hamill	3EaĮ
 John Hamilton	1EFQacdmpyǦ
 John Baker|John Hamilton Baker	1EFWacmpyěĨĪīĮ
 John Hamilton Bowie	3c
@@ -180,7 +180,7 @@ John Harland	3E
 John Harland Bryant	3Ĕ
 John Harlan Kim	3a
 John Harle	3m
-John Harley	3CEFWǨǯ
+John Harley	3CEFWǨ
 John Harley Weston	3m
 John Harlin	3E
 John Harllee	3W
@@ -202,7 +202,7 @@ John Harrington	2EKĪ
 John Harrington Bland	3a
 John Harriott	3c
 John, II Harris|John Harris	1p
-John Harris|John William Harris	1CEFPWcfptěĪīĭĮǕǚǥǭǵ
+John Harris|John William Harris	1CEFPWcfptěĪīĭĮǕǚǥǵ
 John, the elder Harris|John Harris	3p
 John Harris Andrews	3r
 John Harris Burland	3W
@@ -224,7 +224,7 @@ John H. Williams|John Harry Williams	1cdĞ
 John Harsanyi	2ěǽ
 John Harshman	3Wcy
 John Harston	3EF
-John Hart	13EFPWamuĀĮǵǶ
+John Hart	13EFPWamuĀĮǶ
 John Harte	3cy
 John Hart Evans	3E
 John Hartford	3mu
@@ -314,7 +314,7 @@ John Hawley Edwards	3EFǥ
 John Haworth	3CEF
 John Hawthorne	3f
 John Hawtrey	3EFgǥ
-John Hay	2CEFWcděǵ
+John Hay	2CEFWcdě
 John Hay Beith	3Wě
 John Hayden	3EP
 John Haydn Davies	3hm
@@ -322,7 +322,7 @@ John Hayes|John Michael Hayes	1EFQTacdpěĮǬ
 John Haygarth	2EĔ
 John Hayls	3p
 John Hayman Packer	3a
-John Newton|John Haymes Newton	2EWacmtǴǶ
+John Newton|John Haymes Newton	2EWacmtǶ
 John Hay Munro	3W
 John Haynes	3E
 John Haynes Brown	3cy
@@ -413,7 +413,7 @@ John Hegley	3Wmǳǵ
 John Hegre	3mu
 John H. Eicher	3c
 John Heidemann	3c
-John Heijning	3EFǩǭ
+John Heijning	3EFǩ
 John Heil	3f
 John Heileman	3EĮ
 John Heilemann	3W
@@ -437,7 +437,7 @@ John Hellström	3Ĕ
 John Helmer	3Em
 John Helston	3EW
 John Helstone	3m
-John Helt	3EFǯ
+John Helt	3EF
 John Helton	3E
 John Helwig	3EĪ
 John Hembel	3E
@@ -531,7 +531,7 @@ John Henry Gurney Jr.	3cy
 John Henry Gurney Sr.	3cy
 John Henry Haaren	3ě
 John Henry Hakewill	3r
-Juan Enrique Hayes|John Henry Hayes	3EFĦǮ
+Juan Enrique Hayes|John Henry Hayes	3EFĦ
 John Henry Haynes	3cě
 Henry Henshall|John Henry Henshall	3p
 John Henry Hill	1mp
@@ -577,7 +577,7 @@ John Henry Mole|John Mole	3p
 John Henry Morgan	1f
 John Henry Muirhead	3f
 John Henry Murphy Sr.|John H. Murphy Sr.	3W
-John Henry Newman	1Wfmėǵ
+John Henry Newman	1Wfmė
 John Henry Nicholson	3W
 John Henry Niemeyer	3p
 John Henry Norrison Camidge	3m
@@ -625,7 +625,7 @@ John Henry Wynne	3E
 John Henshall	3EFcy
 John Henshaw	3a
 John Hensley	2aǶ
-John Henson	2EKaǳ
+John Henson	2EKa
 John Henton	3a
 John Henwood	3Eī
 John Hepworth	3W
@@ -729,7 +729,7 @@ John H. H. Phipps	3E
 John H. Hubbell	3c
 John H. Huddilston	3c
 John H. Humphrey	3cy
-John Hyatt|John Hiatt	2mpsuĒĨǾǿ
+John Hyatt|John Hiatt	2mpsuĒĨ
 John Hibbard	3EĮ
 John Hibbert	3E
 John Hibbs	3E
@@ -761,7 +761,7 @@ John Hildebrand|John G. Hildebrand	3cy
 John Hildrop	3W
 John Hiles	3m
 John Hilke	3a
-John Hill	1CEFPQWachmpuyĪĮǬǭǰ
+John Hill	1CEFPQWachmpuyĪĮǬǰ
 John Hillaby	3QW
 John Hilland	3E
 John Hill Burton	3Wě
@@ -801,7 +801,7 @@ John Hippisley	3a
 John Hipwell	3Er
 John Hiram Haycock	3r
 John Hirons	3EF
-John Hirsch	3EWdǵ
+John Hirsch	3EWd
 John Hirst	3ě
 John Hitchens	3p
 John Hitchman	3Ĕ
@@ -846,7 +846,7 @@ John Hobart Caunter	3W
 John Hobbs	2EcyĮ
 John Grey Hoben|John Hoben	3ES
 John Hoberman	3ě
-John Hobhouse, 1st Baron Broughton	3Wǵ
+John Hobhouse, 1st Baron Broughton	3W
 John Hobson Matthews	3ě
 John Hock	3EsĪ
 John Hoctor	3EĪ
@@ -857,7 +857,7 @@ John Hodges Benwell	3p
 John Hodgins	3E
 John Hodgkins	3E
 John Hodgkinson	2EFam
-John Hodgman	3WaǳǶ
+John Hodgman	3Waǳ
 John Hodgon	3cy
 John Hodgson	2EFag
 John Hodgson Campbell	3p
@@ -891,7 +891,7 @@ John Holifield	3EĪ
 John Holladay	3ET
 John Holladay Latanè	3ě
 John II Holland|John Holland	3p
-John Holland	1EFKWagmpĪīĮǡǭ
+John Holland	1EFKWagmpĪīĮǡ
 John Holland Baker	3W
 John Hollander	3WĴǵ
 John Holland Rose	3ě
@@ -1024,7 +1024,7 @@ John Houghton	2EFWcǬǽ
 John Houlding	3ES
 John Houling	3W
 John Houlston	3cy
-John Hou Sæter	3EFǬǯ
+John Hou Sæter	3EFǬ
 John House	3W
 John Houseman	2EWadĮĶǶ
 John Houser	3ES
@@ -1141,7 +1141,7 @@ John Hufnagel	3EĪ
 John Hugentobler	3EĬ
 John Hugh Bradbury	3cy
 J. Hugh Edwards|John Hugh Edwards	1W
-John Hughes|John P. Hughes	1CEFWacdfmprsuyĞĪǐǬǭǮǵǶ
+John Hughes|John P. Hughes	1CEFWacdfmprsuyĞĪǐǬǵ
 John Hughes Bennett	1Ĕ
 John Hughes Cochran	3W
 John Hughes Morris	1W

@@ -1,6 +1,6 @@
-Ruf	3ȍȏ
-Rufa	3Ȏ
-Rufaida	3Ȍ
+Ruf	3ȊȌ
+Rufa	3ȋ
+Rufaida	3ȉ
 Rufaida Umar Ibrahim	3W
 Rufai Mohammed	3EFǪ
 Rufa Mae Quinto	3ǳ
@@ -13,7 +13,7 @@ Rüfat Ahmadzada	3W
 Rufat Akhundov	3am
 Rüfat Asadov	3ad
 Rufat Balakishiyev	3EF
-Rufat Dadaşov	3EFǮ
+Rufat Dadaşov	3EF
 Rufat Hasanov	3d
 Rufat Ismayil	3e
 Rufat Ismayilov	3E
@@ -22,41 +22,41 @@ Rüfat Mehdiyev	3m
 Rufat Ramazanov	3m
 Rufat Riskiyev	3EU
 Rüfat Şabanov	3d
-Rufo|Ruf d'Avignon	3Wėǻȍ
+Rufo|Ruf d'Avignon	3WėǻȊ
 Rufe Clarke	3EĮ
 Rufe Davis	3a
 Rufe DeWitz	3EĪ
 Rufe Gentry	3EĮ
 Ru-Feng Cao	3cy
-Rufer	3Ȃ
-Ruff	3mȂȆ
+Rufer	3ǿ
+Ruff	3mǿȃ
 Ruffa Gutierrez	3aǴ
 Ruff and Smooth	3m
-Ruffato	3ȁ
+Ruffato	3Ǿ
 Ruffedge	3m
 Ruff Endz	3m
-Ruffer	3ȂȄȆ
+Ruffer	3ǿȁȃ
 Ruffians	3m
-Ruffilla	3ȍ
+Ruffilla	3Ȋ
 Ruffillus of Forlimpopoli	3ė
 Rufillus|Ruffilus	3p
-Ruffina	3ȍ
+Ruffina	3Ȋ
 Ruffin Castus Massa|Ruffino Massa	3W
 Ruffin Hamilton	3EKĪ
-Ruffini	3ȁ
+Ruffini	3Ǿ
 Ruffin McNeill	3EĪ
-Ruffinoni	3ȁ
+Ruffinoni	3Ǿ
 Ruff Kid	3m
 Ruffneck	3m
-Ruffo	3ȁ
+Ruffo	3Ǿ
 Ruffus	3m
 Ruffy Landayan	3a
 Ruffy Silverstein	3Eǰ
 Rufia	3a
-Rufián	3ȅ
+Rufián	3Ȃ
 Ruf Ignatyev	3cě
-Rufilla	3ȍ
-Rufina	3ėǻȎ
+Rufilla	3Ȋ
+Rufina	3ėǻȋ
 Rufina Ayupova	3E
 Rufina Azkue	3W
 Rufina Campuzano Banegas	3r
@@ -80,7 +80,7 @@ Rufin Mbou Mikima	3d
 Rufin MC	3m
 Rufin Molomadan	3E
 Rufin Morozowicz	3a
-Rufino|Rufinus	2ǻȅȍȎ
+Rufino|Rufinus	2ǻȂȊȋ
 Rufino Almeida	3m
 Rufino Arrola	3m
 Rufin Oba	3EF
@@ -100,7 +100,7 @@ Rufino Díaz	3EĮ
 Rufino Eneias Gustavo Galvão	3ĳ
 Rufino Espada Vega	3W
 Rufin of Assisi	3W
-Rufino Gama	3EFǮ
+Rufino Gama	3EF
 Rufino Hernández	3E
 Rufino Inglés	3a
 Rufino Iraola	3W
@@ -115,7 +115,7 @@ Rufino Requejo	3EFǦ
 Rufino Rodríguez de la Torre	3E
 Rufino Sagredo Arnáiz	3cy
 Rufino Santos-Bibiano	3cy
-Rufino Segovia del Burgo	3EFǛǦǮ
+Rufino Segovia del Burgo	3EFǛǦ
 Rufino Selva Guerrero	3ě
 Rufino Sotolongo	3EFǫ
 Rufino Tamayo	2ps
@@ -138,7 +138,7 @@ Rufius Synesius Hadirianus	3ǻ
 Rufo Criado	3p
 Rufo de Éfeso|Rufus of Ephesus	3Wǻ
 Rufo de Tebas|Rufus of Thebes	3ė
-Rufo Emiliano Verga	3EFǑǝǤǭ
+Rufo Emiliano Verga	3EFǑǝǤ
 Rufo Gamazo|Rufo Gamazo Rico	3W
 Rufo Ganuza	3EW
 Rufo Garrido	3m
@@ -156,7 +156,7 @@ Rüfət Hüseynov	3EU
 Rüfət Mir-Qasımov	3c
 Rüfət Quliyev	3CEF
 Rufulla Abdullayev	3c
-Rufus	2WamėǻǾǿȇ
+Rufus	2WamėǻȄ
 Rufus Akinyele	3ě
 Rufus Alexander	3EĪ
 Rufus Baker	3EĮ
@@ -248,10 +248,10 @@ Rufus Steele	3W
 Rufus Stokes	3c
 Rufus T. Firefly	3m
 Rufus Thibodeaux	3m
-Rufus Thomas	2DamǾ
+Rufus Thomas	2Dam
 Rufus Tiger Taylor	3m
 Rufus Turner	3E
-Rufus Wainwright	2aĨǶ
+Rufus Wainwright	2aĨ
 Rufus Waller	33m
 Rufus Wilmot Griswold	2Wǵ
 Rufus Wright	3ap

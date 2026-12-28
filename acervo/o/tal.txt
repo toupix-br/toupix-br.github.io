@@ -15,12 +15,12 @@ Talang	3SrĔ
 Talanka Nandini Parinayamu	3l
 Talaq	3f
 Talár	3J
-Talas	3pƢ
+Talas	3p
 Talash	3f
 Talashe Haq	3f
 O Talassa	3J
 Tala'vision	3f
-Talaxian|Talaxiano	3Ƣ
+Talaxian|Talaxiano	3Ɯ
 Talaye Sorkh|Crimson Gold	3fă
 Talay Luang	3Sr
 The Seawave|Talay Prae	3Sr
@@ -28,7 +28,7 @@ Talbis Iblis	3l
 Talbot	3v
 Talbot Breech	3ep
 Talbott Winger	3v
-O Tal Casal	3Ƅ
+O Tal Casal	3ſ
 Tal Chayim	3l
 Tal como somos	3SrĖ
 Tal Cual	3J
@@ -53,14 +53,14 @@ Um Conto de Decamerão|A Tale from the Decameron	3q
 Talegaver til børn	3Srć
 Taleh	3făđ
 Tale in the Darkness	3fă
-A Tale in the Desert	3gjƏ
+A Tale in the Desert	3gjƊ
 Ta lendab mesipuu poole	3l
 The Talent	3fĄ
-talent	2SflrĔƍ
+talent	2SflrĔƈ
 Talent 09	3SrĔ
 Talentadong Pinoy	3SrĔ
 The Talented Mr. Ripley	1lăďđě
-A Talent for Loving	3fĊƌ
+A Talent for Loving	3fĊ
 A Talent for Murder	2fđ
 Talent for the Game	3fāĊ
 A Talent for War	3lĚě
@@ -85,11 +85,11 @@ Talents, Incorporated	3Ě
 Talent Suomi	3Sr
 Talenttyven	3ĄĊ
 A Tale of 2 Cities	3Sr
-A Tale of 2 Citiez	3Ɔ
+A Tale of 2 Citiez	3Ɓ
 Tale of a Dog	3fĊ
 Tale of a Forest	3fĄ
 The Tale of Aftab	3l
-Tale of a Hero	3gjƏƑ
+Tale of a Hero	3gjƊƌ
 Tale of a Lake	3fĄ
 A Tale of a Loud Drum	3fĀČ
 A Lenda de Uma Quinta Senhorial|The Tale of a Manor	3l
@@ -108,13 +108,13 @@ Tale of a Vampire	3f
 A Tale of a Wolf	3Ą
 The Tale of Balen	3l
 The Tale of Benjamin Bunny	3l
-The Tale of Bistun	3gjĜƎƏƑ
+The Tale of Bistun	3gjĜƉƊƌ
 Tale of Boris and Gleb	3l
 The Tale of Chloe	3l
 A Tale of Christmas	3Ĉ
 The Tale of Chunhyang	3f
 Tale of Cinema	3fă
-The Tale of Despereaux	2fgjlƍƎƏ
+The Tale of Despereaux	2fgjlƈƉƊ
 The Tale of Dongchoon	3ā
 The Tale of Eliminating Bandits	3l
 Tale of Ersh Ershovich	3l
@@ -126,7 +126,7 @@ The tale of first love	3Ă
 A Tale of Five Balloons	3l
 A Tale of Five Cities	3f
 O Romance de Genji|The Tale of Genji	1l
-The Tale of Genji	2MSadfuƍ
+The Tale of Genji	2MSadfuƈ
 The Tale of Ginger and Pickles	3l
 Tale of Gióng the Saint	3fĂ
 Tale of Gudam	3l
@@ -137,13 +137,13 @@ The Tale of How	3fă
 The Tale of Huai Yin	3o
 The Tale of Huo Xiaoyu	3l
 Conto da Campanha de Igor|The Tale of Igor's Campaign	1l
-Tale of Immortal	3gjĠƏ
+Tale of Immortal	3gjĠƊ
 The Tale of Iya	3fĄ
 The Tale of Janghwa and Hongryeon	3Srĕ
 The Tale of Januarie	3o
 The Tale of Jemima Puddle-Duck	3l
 A Tale of Jerusalem	3l
-The Tale of John and Mary	3fƍ
+The Tale of John and Mary	3fƈ
 The Tale of Johnny Town-Mouse	3l
 The Tale of Kieu	3fď
 The Tale of King Crab	3f
@@ -205,11 +205,11 @@ Conto do Príncipe Condenado|Tale of the doomed prince	3l
 The Tale of the Fisherman and the Fish	2l
 The Tale of the Flopsy Bunnies	3l
 A Tale of the Forest Giant	3f
-The Tale of the Fox	3fƍ
+The Tale of the Fox	3fƈ
 The Tale of the Frog and the Golden Orb	3ď
 Tale of the Goat	3l
 The Tale of the Golden Bell	3l
-The Tale of the Golden Cockerel	2flƍ
+The Tale of the Golden Cockerel	2flƈ
 Heike Monogatari|The Tale of the Heike	2l
 The Tale of the Hoodie	3l
 Tale of the Indian Kingdom	3l
@@ -226,7 +226,7 @@ Tale of the Nine Tailed	2Sr
 Tale of the Nine Tailed 1938	3Srĕ
 Tale of the Nisan Shaman	3l
 The tale of the ogre	3l
-The Tale of the Old Echo	3fƍ
+The Tale of the Old Echo	3fƈ
 The Tale of the Outcasts	3M
 Tale of the Pipa	3l
 The Tale of the Princes of Vladimir	3l
@@ -263,43 +263,43 @@ Um Conto de Mil Estrelas|A Tale of Thousand Stars	3Sr
 Tale of Three Cities	3fĄČ
 A Tale of Three Sisters	3fĄ
 The Tale of Tiffany Lust	3fĀ
-The Tale of Tillie's Dragon	3fƍ
+The Tale of Tillie's Dragon	3fƈ
 A Tale of Time City	3lę
 The Tale of Timmy Tiptoes	3l
 The Tale of Tom Kitten	3l
 The tale of Tsar Berendey	3l
-The Tale of Tsar Saltan	2floďƍ
+The Tale of Tsar Saltan	2floďƈ
 A Tale of Two	3Ą
 The Tale of Two Bad Mice	3l
 Conto de Dois Irmãos|Tale of Two Brothers	2l
 A Tale of Two Castes	3Sr
 Um Conto de Duas Cidades|A Tale of Two Cities	1l
-A Tale of Two Cities	1Sfloruďƌ
+A Tale of Two Cities	1SfloruďƇ
 A Tale of Two Coreys	3f
 A Tale of Two Guns	3fč
-A Tale of Two Kingdoms	3gjƏƑ
+A Tale of Two Kingdoms	3gjƊƌ
 A Tale of Two Kitchens	3fĄ
 A Tale of Two Kitties	3f
 The Tale of Two Lovers	3l
 Tale of Two Mice	3f
-A Tale of Two Mozzies	3fƍ
+A Tale of Two Mozzies	3fƈ
 A Tale of Two Sisters	2ftă
 Tale of Two Sisters	3fĀ
 A Tale of Two Villages	3f
-A Tale of Two Worlds	3fƌ
+A Tale of Two Worlds	3fƇ
 A Tale of Ululu's Wonderful Forest	3fă
 Conto de Inverno|A Tale of Winter	2fā
 Tale of Woe	3l
 Tale of Woe and Misfortune	3l
-Tale of Wuxia	3gjĜĠƏƑ
-Tale of Wuxia: The Pre-Sequel	3gjƏ
+Tale of Wuxia	3gjĜĠƊƌ
+Tale of Wuxia: The Pre-Sequel	3gjƊ
 The Tale of Yangban|Yangbanjeon	3l
 A Tale of Ylang Ylang	3Sr
 The Tale of Zatoichi	3f
 The Tale of Zatoichi Continues	3f
 Taleq Sena'e	3fĄĊ
 Contos Iranianos|Tales	3fĄ
-Tales	2SgjlrƏƑ
+Tales	2SgjlrƊƌ
 Tales about Italy	3l
 Tales at the Corner	3Ĕ
 Tales Before The Verses Were Revealed	3Sr
@@ -307,7 +307,7 @@ Tales Beyond Time	3lęĚ
 Tales for All	3ć
 Tales from Alagaësia	3ę
 Tales from Beyond	2Sfrtă
-Contos de Terramar|Tales from Earthsea	2Sadƍ
+Contos de Terramar|Tales from Earthsea	2Sadƈ
 Tales from Earthsea	3lę
 Tales from Europe	3Sr
 Tales From Fat Tulip's Garden	3Sr
@@ -316,7 +316,7 @@ Tales from Heaven	3gj
 Tales from Hungarian History	3Sr
 Tales from Jabba's Palace	3lĚ
 Tales from Mauritius	3l
-Tales from Off-Peak City Vol. 1	3gjƏƑ
+Tales from Off-Peak City Vol. 1	3gjƊƌ
 Tales from Outer Suburbia	3Sd
 Tales from Planet Earth	3lĚ
 Tales from Pleasure Beach	3Sr
@@ -325,11 +325,11 @@ The Tales from Sanctuary City	3f
 Tales from Shakspeare	2l
 Tales from Silver Lands	3l
 Tales from Soho	3Sr
-Tales from Space: About a Blob	3gjĜƑ
-Tales from Space: Mutant Blobs Attack	3gjĜƎƏƑ
+Tales from Space: About a Blob	3gjĜƌ
+Tales from Space: Mutant Blobs Attack	3gjĜƉƊƌ
 Tales from Te Papa	3Sr
 Tales from the Arabic	3l
-Tales from the Borderlands	2gjąĜƎƏƑ
+Tales from the Borderlands	2gjąĜƉƊƌ
 Tales from the Crapper	3fă
 Tales from the Crypt	2ftĂ
 Tales from the Crypt: Demon Knight|Demon Knight	2ftā
@@ -353,7 +353,7 @@ Tales from the Lakeside|Lengemesék	3Ą
 Tales from the Land of Ovens	3fă
 Tales from the Leather Nun	3J
 Tales from the Loop	2Sr
-Tales from the Magic Garden	3fĊƍ
+Tales from the Magic Garden	3fĊƈ
 Tales from the Mos Eisley Cantina	3Ě
 Tales from the Neverending Story	3Sr
 Tales from the New Republic	3Ě
@@ -389,16 +389,16 @@ Tales of Amadou Koumba	3l
 Tales of an Ancient Empire	3fĄ
 Tales of an Island	3ăĊ
 The Tales of an Old Drunkard	3l
-Tales of Aravorn: Seasons of the Wolf	3gjąƎƏ
-Tales of Arise	2gjĜƏ
+Tales of Aravorn: Seasons of the Wolf	3gjąƉƊ
+Tales of Arise	2gjĜƊ
 Tales of Asteria	3gją
 Tales of a Traveller	3l
 Tales of a Young Scamp	3fĊ
 Tales of Bazaar	3ā
 The Tales of Beatrix Potter	3fĂ
 The Tales of Beedle the Bard	1lę
-Tales of Berseria	2gjĜĠƏ
-Tales of Berseria Remastered	3gjĜĠƎƏ
+Tales of Berseria	2gjĜĠƊ
+Tales of Berseria Remastered	3gjĜĠƉƊ
 Tales of Bliss and Heresy	3f
 The Tales of Bolek and Lolek	3Sd
 Tales of Breaker	3gj
@@ -412,34 +412,34 @@ Tales of Day and Night	3l
 Tales of Deltora	3lę
 Tales of Destiny	3gjĜĠ
 Tales of Destiny 2	3gjĜĠ
-Tales of Djungarian Hamster	3gjƎ
+Tales of Djungarian Hamster	3gjƉ
 Tales of Dunk and Egg	2ę
 The Tales of Effendi	3Sr
 Os contos do Alferes Stål|The Tales of Ensign Stål	3l
 The Tales of Ensign Stål	3f
 The Tales of Ensign Steel	3Čď
 Tales of Eternia	3gjĜĠ
-Tales of Eternia Online	3gjƏ
-Tales of Eternia Remastered	3gjĜĠƎƏ
+Tales of Eternia Online	3gjƊ
+Tales of Eternia Remastered	3gjĜĠƉƊ
 Tales of Eternia: The Animation	3Sad
 Tales of Exorcism	3Sd
-Tales of Fandom Vol.1	3gjĜƑ
-Tales of Fandom Vol.2	3gjĜƑ
+Tales of Fandom Vol.1	3gjĜƌ
+Tales of Fandom Vol.2	3gjĜƌ
 Tales of Frankenstein	3fst
 Tales of Galicia|Opowieści galicyjskie	3l
-Tales of Graces	3gjĜĠƎ
+Tales of Graces	3gjĜĠƉ
 Tales of Halloween	3ftĄ
-Tales of Hearts	3gjąĜĠƎ
+Tales of Hearts	3gjąĜĠƉ
 Contos dos Deuses Pastores|Tales of Herding Gods	3Sd
 The Tales of Hermann	3f
 The Tales of Hoffmann	2fď
 Les contes d'Hoffmann|The Tales of Hoffmann	3o
 Tales of Hoffmann|Hoffmanns Erzählungen	3f
 Tales of Hulan River	3l
-Tales of Innocence	3gjĜĠƎ
+Tales of Innocence	3gjĜĠƉ
 Ise monogatari|The Tales of Ise	2l
 Tales of Joujouka	3l
-Tales of Kenzera: Zau	3gjĜƎƏƑ
+Tales of Kenzera: Zau	3gjĜƉƊƌ
 Tales of Kish	3fā
 Tales of Known Space	3lĚ
 Tales of Larceny	3Ă
@@ -449,16 +449,16 @@ As Mulherzinhas|Tales of Little Women	2Sad
 Tales of Love Madness and Death	3l
 Tales of Luminaria	3gją
 Tales of Magic and Mystery	3J
-Tales of Maj'Eyal	3gjƏ
+Tales of Maj'Eyal	3gjƊ
 The Tales of Majid	3Sr
 Tales of Majipoor	3ę
 Tales of Malamud	3o
-Seis Destinos|Tales of Manhattan	2fĊƌ
+Seis Destinos|Tales of Manhattan	2fĊƇ
 Tales of Manuvu	3u
 Tales of Melpomene	3l
 Tales of Metropolis	3Sd
 Tales of Mobile	3gj
-Tales of Monkey Island	2gjąĜƎƏ
+Tales of Monkey Island	2gjąĜƉƊ
 Contos da Chuva e da Lua|Tales of Moonlight and Rain	2l
 The Tales of my Mother Goose	2l
 Tales of Mystery	2SfrĄđ
@@ -471,37 +471,37 @@ Crônica de um Amor Louco|Tales of Ordinary Madness	3l
 Tales of Ordinary Madness	2fĀ
 The Tales of Para Handy	3Scr
 Tales of Paris|Les Parisiennes	3fĊ
-Tales of Phantasia	2gjąĜĠġƎ
-Tales of Phantasia: Narikiri Dungeon	3gjĠƎ
+Tales of Phantasia	2gjąĜĠġƉ
+Tales of Phantasia: Narikiri Dungeon	3gjĠƉ
 Tales of Phantasia: Narikiri Dungeon X	3gjĜĠ
 Tales of Phantasia: The Animation	3Sadf
-Tales of Pirates	3gjƏ
+Tales of Pirates	3gjƊ
 Tales of Pirx the Pilot	3lĚ
 Tales of Poe	3fĄ
 Tales of Power	3l
 Tales of Princess Mimia	3M
 Tales of Rajastan	3l
 Tales of Rebirth	3gjĜĠ
-Tales of Robin Hood	3fƌ
+Tales of Robin Hood	3f
 Tales of Science and Sorcery	3ęĚ
-Tales of Seikyu	3gjĠƏƑ
+Tales of Seikyu	3gjĠƊƌ
 Tales of Sherwood Forest	3Sr
 Tales of Soldiers and Civilians	3l
 Tales of Space and Time	3lęĚ
-Tales of Symphonia	2MgjĜƎƏ
+Tales of Symphonia	2MgjĜƉƊ
 Tales of Symphonia Chronicles	3gjĜĠ
-Tales of Symphonia Remastered	3gjĜĠƎƏ
+Tales of Symphonia Remastered	3gjĜĠƉƊ
 Tales of Symphonia: The Animation	3Srĕ
 Tales of Tactics	3gj
 Tales of Tang	3l
 Tales of Tappi the Viking	3Sr
 Tales of Tatonka	3Sd
 Tales of Ten Worlds	3lĚ
-Muralhas do Pavor|Tales of Terror	2ftďƌ
+Muralhas do Pavor|Tales of Terror	2ftďƇ
 O Enigma do Trem Perdido|The Lost Special|Tales of Terror and Mystery	2lě
 Tales of the 77th Bengal Lancers	3Sr
-Tales of the Abyss	2SadgjĜĠƎ
-Tales of the Abyss Reprise	3gjĜĠƎƏ
+Tales of the Abyss	2SadgjĜĠƉ
+Tales of the Abyss Reprise	3gjĜĠƉƊ
 Tales of the Alhambra	2flĊ
 Tales of the Arabian Nights	3gjk
 Tales of the Black Widowers	3l
@@ -528,8 +528,8 @@ Tales of the Jungle	3l
 Tales of The Kama Sutra 2: Monsoon	3fă
 Tales of the Kingdom	3M
 Tales of the Lockdown	3Sr
-Tales of the Neon Sea	3gjąĜĠƎƏ
-Tales of the Night	2flĄƍ
+Tales of the Neon Sea	3gjąĜĠƉƊ
+Tales of the Night	2flĄƈ
 Tales of the Otori	3ę
 Tales of the Quintana Roo	3ę
 Tales of the Rays	3gjąĠ
@@ -539,7 +539,7 @@ Tales of the South Seas	3Sr
 Tales of the Stinking Military Service	3fāĊČď
 Tales of the Supernatural	3ftĄ
 Tales of the TARDIS	3Sr
-Tales of the Tempest	3gjĠƎ
+Tales of the Tempest	3gjĠƉ
 Tales of the Tendo Family	3M
 Tales of the Texas Rangers	3Sr
 Tales of the Third Dimension	3Ā
@@ -554,13 +554,13 @@ Tales of the Werewolf Clan	3l
 Tales of the Wizard of Oz	3Sd
 Tales of the World: Dice Adventure	3gj
 Tales of the World: Material Dungeon	3gjĠ
-Tales of the World: Narikiri Dungeon 2	3gjĠƎ
-Tales of the World: Narikiri Dungeon 3	3gjĠƎ
+Tales of the World: Narikiri Dungeon 2	3gjĠƉ
+Tales of the World: Narikiri Dungeon 3	3gjĠƉ
 Tales of the World: Radiant Mythology	3gjĜĠ
 Tales of the World: Radiant Mythology 2	3gjĜĠ
 Tales of the World: Radiant Mythology 3	3gjĜĠ
-Tales of the World: Reve Unitia	3gjƎ
-Tales of the World: Summoner's Lineage	3gjĠƎ
+Tales of the World: Reve Unitia	3gjƉ
+Tales of the World: Summoner's Lineage	3gjĠƉ
 Tales of the World: Tactics Union	3gjąĠ
 Tales of Three Hemispheres	3lę
 Tales of Three Planets	3lĚ
@@ -570,8 +570,8 @@ Tales of Two People	3l
 Tales of Two Who Dreamt	3fĄ
 Tales of Unease	3Sr
 Tales of Unrest	3l
-Tales of Vesperia	2gjĜĠƎƏ
-Tales of Vesperia: The First Strike	3Sadfƍ
+Tales of Vesperia	2gjĜĠƉƊ
+Tales of Vesperia: The First Strike	3Sadfƈ
 Tales of VS	3gjĜ
 Tales of Wahrheit	3gjĠ
 Tales of Walled Village	3Sr
@@ -580,16 +580,16 @@ Tales of Wells Fargo	3Sr
 Tales of Wonder	3J
 Tales of Xillia	3gjĜĠ
 Tales of Xillia 2	3gjĜĠ
-Tales of Xillia Remastered	3gjĜĠƎƏ
-Tales of Zestiria	2gjĜĠƏ
+Tales of Xillia Remastered	3gjĜĠƉƊ
+Tales of Zestiria	2gjĜĠƊ
 Tales of Zestiria the X	3Sad
-TaleSpin	2gjġƎƑ
-TalesRunner	3gjĞƏƐ
+TaleSpin	2gjġƉƌ
+TalesRunner	3gjĞƊƋ
 Tales that witness madness	3ftĂ
 Tales Time	3Sr
 Talestri	3o
 Tales up	3gją
-Talesweaver	3gjƏ
+Talesweaver	3gjƊ
 Tale Taalasmaa	3p
 Talfaza Jaya	3făĊ
 Talgach	3l
@@ -623,10 +623,10 @@ Talíře nad Velkým Malíkovem	3fsĂĊ
 Talis and the Thousand Tasks	3Sd
 Talishskiy Vestnik	3J
 The Talisman	2Slrėę
-Talisman|Talisman: Prologue	1fgjktvĀāąĠƏ
+Talisman|Talisman: Prologue	1fgjktvĀāąĠƊ
 Talisman City	3jk
-Talisman: Digital Edition	3gjąĜƎƏ
-Talismania	3gjƏ
+Talisman: Digital Edition	3gjąĜƉƊ
+Talismania	3gjƊ
 Talisman of Death	3ę
 The Talisman of Power	3lę
 The Talisman Ring	3l
@@ -634,14 +634,13 @@ The Talismans of Shannara	3lę
 Talisman The Adventure	3jk
 Talitá Kum	3ă
 Tali'Zorah	3v
-Talk	2JfāſƀƆ
+Talk	2JfāŽžƁ
 Talk2	3Sr
 Talk About	3Sr
-Talk About a Lady	3fƌ
+Talk About a Lady	3f
 Talk About a Stranger	3f
 Talk About Jacqueline	3fĎ
-Talk About Me	3Ɔ
-Talk About Our Love	3ſ
+Talk About Me	3Ɓ
 Talkartoons	3ć
 Talkative Man	3l
 Talk Back and You're Dead	3fĄċ
@@ -651,14 +650,14 @@ Talk Correspondent 25 O'Clock	3Srĕ
 Talk Dirty	3fă
 Talk Dirty to Me	3fć
 Talk Dirty to Me Part III	3fĀ
-The Talker	3fƌ
+The Talker	3f
 TALKERS magazine	3J
 Talkhis al-Adilla	3l
 Talkhis al-Mustadrak	3l
 Talkhiyaan	3Sr
 Talkie Toaster	3p
 Talk im Hangar-7	3Sr
-Talkin' 2 Myself	3ſ
+Talkin' 2 Myself	3Ž
 Talk in Berlin	3Sr
 Talkin' 'Bout Your Generation	3Sr
 Talkin' Dirty After Dark	3fāĊ
@@ -669,7 +668,7 @@ Talking Angela	3gją
 Talking Architect	3fĄ
 Talking Back at Thunder	3Ą
 Talking Bad	3Sr
-Talking Body	3ƀ
+Talking Body	3ž
 Talking Bones	3Sr
 The Talking Brain	3Ě
 Talking Caftan	3ď
@@ -693,8 +692,8 @@ Talking Marriage with Ryan Bailey	3Sr
 Talking Money	3Ą
 Talking Movies	3Sr
 The Talking Muse	3ă
-Talking / Once Again	3Ɔ
-Talking Out of Turn	3ƈ
+Talking / Once Again	3Ɓ
+Talking Out of Turn	3ƃ
 The Talking Parcel	3l
 Um Filme Falado|A Talking Picture	3făĊ
 Talking Pictures	3Sr
@@ -717,62 +716,59 @@ Talking Tom	3e
 Talking Tom and Friends|Talking Tom & Friends	3Sd
 Talking Tom & Friends Minis	3Sd
 Talking Tom Heroes: Agora Super|Talking Tom Heroes: Suddenly Super	3Sd
-Talking to Myself	3ƀ
+Talking to Myself	3ž
 Talking to Strange Men	3ě
 Talking to Strangers	3l
-Talking to the Moon	3ƀ
+Talking to the Moon	3ž
 Talking Tyrannosaurus Ted	3p
-Talking Walls	3gjƏ
+Talking Walls	3gjƊ
 Talking with Dog	3ă
-Talkin' John Birch Paranoid Blues	3ž
-Talkin' to Me	3ſ
 Talki z resztą	3Sr
 Talk like whales	3fā
 Talkman	3gjĜ
-Talk Me Down	3ƀ
+Talk Me Down	3ž
 Talk of a Million	3fĊ
 Talk of Angels	3fāČ
-The Talk of Hollywood	3fĊƌ
+The Talk of Hollywood	3fĊ
 Talk of the Devil	3f
-The Talk of the Town	2flƌ
-Talk of the Town	2SfrāĊſ
+The Talk of the Town	2flƇ
+Talk of the Town	2SfrāĊ
 Talk of the Town Tora-san	3fĂĊ
 Talk op Platt	3Sr
 Talk or Walk	3Sr
 Talk Radio	2flĀ
-Talk Saxy	3ƅ
+Talk Saxy	3ƀ
 Talk show	3făĊ
 Talk Show Host	3p
-Talk Shows on Mute	3ſ
 Talkshow with Spike Feresten	3Sr
 Talks on Futilism	3fă
 Talk Straight: The World of Rural Queers	3fă
 Talks with TGM	3fĄ
-Talk Talk	3lƅ
-Talk Talk Talk	2MSfrăĊƀ
-Talk That	3ƀƅ
-Talk That Talk	2ƀƆ
+Talk Talk	3lƀ
+Talk Talk Talk	2MSfrăĊ
+Talk That	3ƀ
+Talk That Talk	2žƁ
 Hable con ella|Talk to Her	1ă
 Fala Comigo|Talk to Me	3fĄ
-Talk to Me	1SrĀăđżƈ
+Talk to Me	1SrĀăđźƃ
 Talk to me sisters!	3fā
 Talk to My Back	3M
-Talk Tonight	3ƈ
-Talk to Talk	3gjƏ
+Talk Tonight	3ƃ
+Talk to Talk	3gjƊ
 Talk to the Animals	3Sr
 Talk TV	3Sr
-Talk Up	3Ɔ
+Talk Up	3Ɓ
 Talk with Dmitry Medvedev	3Sr
 Tallafornia	3Ĕ
 Tallahassee 7000	3Sr
 Tallahassee Democrat	3J
-Tallahassee Lassie	3ƈ
+Tallahassee Lassie	3ƃ
 Talla Keyali	3p
 Tallapaka Pada Sahityam	3l
 Tall as the Baobab Tree	3Ą
 The Tall Blond Man with One Black Shoe	2fĂĊ
 TallBoyz	3Sr
-Alto, Moreno e Simpático|Tall, Dark and Handsome	3fĊƌ
+Alto, Moreno e Simpático|Tall, Dark and Handsome	3fĊ
 Tall Dork Dancer	3p
 The Tallest Tree in Our Forest	3fĂ
 Tal Levine	3p
@@ -787,13 +783,13 @@ Talli Kodukula Anubandham	3fĀ
 Tallinna Teataja	3J
 Tallinn, I'm Famous	3Sr
 Darkness in Tallinn|Tallinn pimeduses	3fā
-Tall in the Saddle	3fčƌ
+Tall in the Saddle	3fčƇ
 Tall in the Trap	3f
 Talli Tandrulu	3fā
 The Tall Man	2SfrĄđ
 Tall Man	3p
-Tall Man Riding	3fčƌ
-The Tall Men	2fčƌ
+Tall Man Riding	3fč
+The Tall Men	2fčƇ
 Tall-nut	3v
 Tallo	3v
 A Vela de Sebo|The Tallow Candle	2l
@@ -801,9 +797,9 @@ Tall Shadows of the Wind	3Ă
 Tallship Chronicles	3Sr
 Tallstar's Revenge	3ę
 Uma Pedra no Bolso|Tall Stories	3Ā
-Tall Story	3fĎƌ
-The Tall Stranger	3fčďƌ
-The Tall T	2fčƌ
+Tall Story	3fĎ
+The Tall Stranger	3fčď
+The Tall T	2fčƇ
 Tall Tale	3fāč
 Tall Tales	3Ą
 Tall tales in faces	3f
@@ -811,8 +807,8 @@ Tall Tales & Legends	3Sr
 Tall Tales & Murder	3Sr
 Tall Tales: Now You Are, Now You're Gone	3Ą
 The Tall Tales of Jim Bridger	3Sr
-The Tall Target	3fƌ
-The Tall Texan	3fčƌ
+The Tall Target	3fƇ
+The Tall Texan	3fč
 Tall, Thin and a Big Liar!	3ĀĊ
 Tall Timber	3f
 Tall Timbers	3f
@@ -835,11 +831,11 @@ Talon	2epvĥ
 Talon Labarthe	3e
 Talon of the Silver Hawk	3lę
 Talons of the Eagle	3bfā
-Talos	3pƢ
-The Talos Principle	2gjąĜƎƏ
-The Talos Principle 2	3gjĜƏ
-The Talos Principle 3	3gjĜƏ
-The Talos Principle VR	3gjƏƑ
+Talos	3p
+The Talos Principle	2gjąĜƉƊ
+The Talos Principle 2	3gjĜƊ
+The Talos Principle 3	3gjĜƊ
+The Talos Principle VR	3gjƊƌ
 Talouselämä	3J
 Taloussanomat	3J
 Taloustaito	3J
@@ -855,9 +851,9 @@ Taltos	2lę
 Taluva	3jk
 Talvar	2JfĄđ
 Where the Heart Is|Talve	1SflrāăĄĊĎď
-Tal Vez, Quizá	3Ƈ
+Tal Vez, Quizá	3Ƃ
 Talvez uma História de Amor	3fĄĎ
 Talvisota|The Winter War	2gjČď
-Talvisota: Icy Hell	3gjƏ
+Talvisota: Icy Hell	3gjƊ
 Talwarwala	3f
 Talzin	3ep

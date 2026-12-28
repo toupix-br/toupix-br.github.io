@@ -1,4 +1,4 @@
-Sami	2Wpǵȇȏ
+Sami	2WpǵȄȌ
 Sâmia	3BEajmǳ
 Sâmia Abreu	3İ
 Samia Adam	3EFjǪ
@@ -58,7 +58,7 @@ Sami al-Hajj	3W
 Sami Al-Hasani	3EFǬ
 Sami Al-Hashash	3EFǬǭ
 Sami Al-Hassawi	3EFgǬ
-Sami Al-Husaini	3EFǬǮ
+Sami Al-Husaini	3EFǬ
 Sâmia Lima	3AE
 Samia Little Elk	3a
 Sami Al-Jaber	2CEFǮ
@@ -83,7 +83,7 @@ Samian	3am
 Sami Anbar	3EFǬ
 Sami Angawi	3r
 Sami Anttila	3E
-Samia Orosemane	3aǳ
+Samia Orosemane	3a
 Samia Rhaiem	3a
 Samia Roushdy	3a
 Samia Said Chowdhory	3aǴ
@@ -108,7 +108,7 @@ Sami Bayraktar	3EF
 Sami Beigi	3m
 Sami Belgroun	3E
 Sami Belkorchia	3EFǢ
-Sami Ben Amar	3EFǢǮ
+Sami Ben Amar	3EFǢ
 Sami Ben Gharbia	3W
 Sami Berat Marçalı	3W
 Sami Berdugo	3W
@@ -136,7 +136,6 @@ Sami Driss	3EK
 Sami Droubi	3Wf
 Sami Eddaou	3EFǪ
 Samie Detzer	3a
-Samie Elishi	3ǲ
 Sami Eerola	3EK
 Sami Efendi|İsmail Hakkı Sami Efendi	3W
 Sami ElAdl	3a
@@ -152,7 +151,7 @@ Sami Elopuro	3E
 Sami Elovaara	3EU
 Sami El Salamouni	3W
 Sami El-Sayed	3E
-Sami El-Sheshini	3EFǪǭ
+Sami El-Sheshini	3EFǪ
 Sami El Sidawi	3m
 Samie Parker	3EĪī
 Sami Fagerström Erfan	3a
@@ -179,7 +178,7 @@ Sami Güçlü	3ě
 Sami Guediri	3EFǬ
 Samigue Eman	3EK
 Samigulla Kalimullin	3p
-Samigullin	3ȇ
+Samigullin	3Ȅ
 Sämi Gutknecht	3E
 Samiha Abdel Rahm	3W
 Sami Haapakoski	3E
@@ -224,7 +223,7 @@ Sami Hlel	3EFgǪ
 Samih Moudallal	3E
 Sami Holappa	3E
 Sami Hopponen	3m
-Sâmih Rifat|Samih Rıfat	3Wrǵ
+Sâmih Rifat|Samih Rıfat	3Wr
 Samih Samara	3W
 Samih Shabib	3W
 Sameeh Tbeileh|Samih Tubaila	3r
@@ -237,7 +236,7 @@ Sami Hynninen	3m
 Sami Hyypiä	2C
 Sami Ibrahim Haddad	3WĔ
 Sami Ikävalko	3EK
-Samiilenko	3ȇ
+Samiilenko	3Ȅ
 Samiilo Vasyliovych Velychko	3ě
 Samiilo Yashnyi	3m
 Sami Islami	3W
@@ -319,7 +318,7 @@ Sami Larabi	3EFǢǪ
 Sami Lazmi	3m
 Şamil Barief	3a
 Şamil Bikçurin	3W
-Şamil Çinaz	3EFǣǯ
+Şamil Çinaz	3EFǣ
 Şamil Dəmirçiyev	3a
 Samile Bermannelli	3Ǵ
 Sami Lehtinen	3Emu
@@ -362,7 +361,7 @@ Sami Lukkarinen	3p
 Samim	3Dm
 Sami Maghawiri	3a
 Sāmī Mahdī	3Wǵ
-Sami Mahlio	3EFǯ
+Sami Mahlio	3EF
 Sami Makarem	3Wǵ
 Sami Mansei	3Wǵ
 Sami Mansour	3EK
@@ -399,7 +398,6 @@ Sami Mustonen	3E
 Sami Mutanen	3E
 Samim Yağız	3EF
 Sami Myllys	3d
-Samin	3Ȋ
 Samina Ahmad	3a
 Samina Ali	3W
 Samina Awan	3a
@@ -407,7 +405,7 @@ Samina Baig	3E
 Samin Abedkhojasteh	3E
 Samina Chowdhury	3m
 Sami Naïr	3fě
-Samina König	3amǲ
+Samina König	3am
 Samina Luthfa	3a
 Samina Peerzada	3ad
 Samina Quraeshi	3W
@@ -437,7 +435,7 @@ Sami Niku	3E
 Samin Nosrat	3Wo
 Sami Norrbacka	3mu
 Sami Nouri	3e
-Saminu Abdullahi	3EFǪǯ
+Saminu Abdullahi	3EFǪ
 Sami Nummela	3mħ
 Sami Nuutinen	3E
 Samin Uygun	3EF
@@ -472,8 +470,8 @@ Sami Piiparinen	3m
 Sami Pirkola	3mu
 Sami Pitkämö	3hmĀķ
 Sami Puruskainen	3E
-Samir	3dğȏ
-Samira	3mȏ
+Samir	3dğȌ
+Samira	3mȌ
 Samira Abbassy	3p
 Samira Abd El Azim Saadalla	3E
 Samira Abdel Aziz	3a
@@ -497,7 +495,7 @@ Samira Azzam	3W
 Samira Badran	3d
 Samira Banks	3ǳ
 Samira Baroudi	3a
-Samir Abbasov|Samir Abasov	3CEFǭ
+Samir Abbasov|Samir Abasov	3CEF
 Samir Abbar	3CEFǪ
 Samir Abbassi	3E
 Samir Abbès	3EFǢ
@@ -566,13 +564,13 @@ Samira Kitman	3p
 Samira Koller	3E
 Samira Koppikar	3m
 Samira Lachhab	3a
-Samir Alakbarov	3CEFǮ
+Samir Alakbarov	3CEF
 Samir al asfoury	3a
 Samīr al-Barghūthī	3W
 Samir Alhafith	3Q
 Samir Al-Hilo	3W
 Samir Alic	3ǳ
-Samir Aliyev	3CEFǮ
+Samir Aliyev	3CEF
 Samir Jundi|Samir Al-Jundi	3W
 Samir Alla	3EFǢ
 Samir Alliche	3EFǪ
@@ -620,7 +618,7 @@ Samir Arzú	3EFǫ
 Samira Sahraoui	3EFajǣ
 Samira Saïd	2a
 Sami Räsänen	3EF
-Samira Saraya	3Wadmǵ
+Samira Saraya	3Wadm
 Samira Sawadogo	3a
 Samira Saygılı|Samire Saygılı	3m
 Samira Sayyah	3a
@@ -638,7 +636,7 @@ Samira Vera-Cruz	3d
 Samira Wiley	2aǴǷ
 Samira Winter	3m
 Samir Ayadi	3Wa
-Samir Ayass	3EFǬǯ
+Samir Ayass	3EFǬ
 Samira Zargari	3E
 Samir Azzimani	3E
 Samir Badr	3EFgǞǬ
@@ -653,14 +651,14 @@ Samir Barać	3E
 Samir Barris	3m
 Samir Bayramov	3EF
 Samir Bazzi	3m
-Samir Bekrić	3EFǯ
+Samir Bekrić	3EF
 Samir Belamri	3EFgǢ
 Samir Belkheïr	3EFǪ
 Samir Bellahcene	3E
 Samir Belloumou	3EFǢ
-Samir Beloufa	3CEFǑǢǪǭ
+Samir Beloufa	3CEFǑǢǪ
 Samir Ben	3EP
-Samir Benamar	3EFǣǪǯ
+Samir Benamar	3EFǣǪ
 Samir Benazzouz	3EU
 Samir Benchenaf	3E
 Samir Benfarès	3Eī
@@ -670,14 +668,14 @@ Samir Ben Messaoud	3EF
 Samir Benmeziane	3EFǢ
 Samir Ben Sallam	3EFǩ
 Samir Bentayeb	3EFǪ
-Samir Bertin D´Avesnes	3EFǢǪǮ
+Samir Bertin D´Avesnes	3EFǢǪ
 Samir Bestene	3ĳ
 Samir Bhamra	3Wa
 Samir Böhringer	3m
 Samir Boitard	3a
 Samir Bouchireb	3E
 Samir Bouchlaghem	3EN
-Samir Boughanem	3EFǪǯ
+Samir Boughanem	3EFǪ
 Samir Bouguerra	3E
 Samir Bouheraoua	3E
 Samir Bourenane	3CEFǪ
@@ -685,7 +683,7 @@ Samir Bourouina	3EFǢ
 Samir Bousenine	3EF
 Samir Bouzar	3EFǢ
 Samir Brahimi	3EU
-Samir Carruthers	3EFǯ
+Samir Carruthers	3EF
 Samir Cecílio	3ĳ
 Samir Ćeramida	3mu
 Samir Chakrabarti	3E
@@ -710,9 +708,9 @@ Samir Djouder	3EFǪ
 Samir D. Mathur	3c
 Samir Doughty	3EK
 Samir Duenez	3EĮ
-Samir Duro	3EFǯ
+Samir Duro	3EF
 Sami Rebez	3E
-Sami Reichenbach	3aǴ
+Sami Reichenbach	3a
 Sami Rekik	3m
 Samir El Gaaouiri	3EFǩ
 Samir El Hakim	3a
@@ -729,7 +727,7 @@ Sami Repo	3E
 Samir Ezzat	3a
 Samir Fardjallah	3E
 Samir Fazlagić	3EF
-Samir Fazli	3EFǮ
+Samir Fazli	3EF
 Samir Ferchichi	3CEFǣǪ
 Samir Frangieh	3W
 Samir Fuchs	3a
@@ -782,7 +780,7 @@ Samir K. Abdullah	3cy
 Samir Kaçayev	3s
 Samir Kadhim Hassan	3CEFǬ
 Samir Kamoun	3a
-Samir Kamouna	3EFǪǭ
+Samir Kamouna	3EFǪ
 Samir Karabašić	3E
 Samir Karahasanovic	3EF
 Samir Karahoda	3d
@@ -814,10 +812,10 @@ Samir Loutfi El-Sayed	3EV
 Samir Maalouf	3a
 Samir Maarouf	3EF
 Samir Maharramli	3EF
-Samir Malcuit	3EFǢǮ
+Samir Malcuit	3EFǢ
 Samir Mallal	3d
 Samir Mammadov	3EU
-Samir Masimov	3EFǮ
+Samir Masimov	3EF
 Samir Mastiev	3E
 Samir Mehanović	3d
 Samir Mehmeti	3EF
@@ -836,7 +834,7 @@ Samir Moussaoui	3Eī
 Samir Mujagić	3m
 Samir Mujanovic	3EK
 Samir Mujumdar	3E
-Samir Muratović	3EFǯ
+Samir Muratović	3EF
 Samir Musayev	3EF
 Samir Mustafa Fil	3W
 Samir Mutawalli	3E
@@ -857,7 +855,7 @@ Samir Ouidar	3EF
 Samirō Yunoki	3W
 Samir Pinjo	3EF
 Samir Qasimi	3W
-Samir Qotb	3EFǪǯ
+Samir Qotb	3EFǪ
 Samir Qulamov	3a
 Samir Radovac	3EF
 Samir Radwan	3ě
@@ -871,7 +869,7 @@ Samir Rifai	2Ǻ
 Samir Rostom	3a
 Samir Roychoudhury	3Wǵ
 Sameer Sabih|Samir Sabih	3W
-Samir Sabry	3EFamǪǯ
+Samir Sabry	3EFamǪ
 Samir Sadaoui	3m
 Samir Sahiti	3CEF
 Samir Said	3EFgǬ
@@ -888,7 +886,7 @@ Samir Seif	3Wd
 Samir Selešković	3EK
 Samir Seliminski	3CEF
 Samir Sellami	3EV
-Samir Sellimi	3CEFǪǯ
+Samir Sellimi	3CEFǪ
 Samir Sestan	3m
 Samir Sfeir	3m
 Samir Shaker	3CEFǬǭ
@@ -900,7 +898,7 @@ Samir Shrestha	3mu
 Samir Shukry	3m
 Samir Si Hadj Mohand	3EFǪ
 Samir Singh	3Eǰ
-Samir Soni|Sameer Soni	3adǴ
+Samir Soni|Sameer Soni	3ad
 Samir Srour	3m
 Samir Subash Naik	3CEFǬ
 Samir Tabaković	3CEF
@@ -909,7 +907,7 @@ Samir Tamanag	3EF
 Samir Tannús	3ĳ
 Samir Taylor	3EFǫ
 Samir Tewari	3d
-Samir Toplak	3CEFǭ
+Samir Toplak	3CEF
 Samir Toumi	3Wm
 Samir Ubilla|André Ubilla	3amp
 Samir Ujkani	2EFg
@@ -932,7 +930,7 @@ Samir Yazbek	3Wam
 Sami Ryhänen	3E
 Samir Yusifov	3EF
 Samir Zamfir	3EF
-Samir Zaoui	3CEFǪǭ
+Samir Zaoui	3CEFǪ
 Samir Zargarov	3EF
 Samir Zarif	3m
 Samir Zazou	3CEFǪ
@@ -967,7 +965,7 @@ Sami Sarjula	3a
 Sami Satılmış	3EF
 Sami Sauiluma	3E
 Sami Savolainen	3m
-Sämisch	3Ȃ
+Sämisch	3ǿ
 Sami Şekeroğlu	3d
 Sami Seliö	3EP
 Sam Isemonger	3E
@@ -1002,7 +1000,7 @@ Sami Souissi	3E
 Sami Suominen	3c
 Samita Bangargi	3aǴ
 Sami Tahasoni	3a
-Sami Tajeddine	3EFǪǭ
+Sami Tajeddine	3EFǪ
 Sami Tamminen	3E
 Sami Taoufik	3EP
 Sami Tapani Korhonen	3e
@@ -1077,7 +1075,7 @@ Samiyah Hassan Nour	3Eī
 Samiya Imad Farooqui	3E
 Samiyam	3m
 Samiya Mehrez	3W
-Samiya Mumtaz	3aǴ
+Samiya Mumtaz	3a
 Samiya Pindra	3EK
 Samiya Rafiq	3E
 Sâmiye Cahid Morkaya	3EP

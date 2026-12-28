@@ -64,7 +64,7 @@ Xabier Elosegi	3W
 Xabier Erkizia|Xabi Erkizia	3m
 Xabier Erostarbe	3E
 Xabier Erro	3E
-Xabier Eskurza	3CEFĥǠǦǯ
+Xabier Eskurza	3CEFĥǠǦ
 Xabier Etxabe	3W
 Xabier Etxaniz Erle	3W
 Xabier Etxaniz Rojo	3W
@@ -204,7 +204,7 @@ Xacio Rodríguez Baño	3d
 Xacobe Casal	3W
 Xacobe Martínez Antelo	3mĩ
 Xacobe Medina Dacasa	3Wfm
-Xadas	3EFǞǧǯ
+Xadas	3EFǞǧ
 Xädiçä Qazıyıva	3a
 Xadicha Aminova	3a
 Xahria Santiago	3Eī
@@ -223,7 +223,7 @@ Xaime Requeixo	3W
 Xaime Toxo	3W
 Xairo Rial	3EFǦ
 Xaivian Lee	3EK
-Xá Jahan I de Bhopal|Shah Jahan I of Bhopal	2Wǵ
+Xá Jahan I de Bhopal|Shah Jahan I of Bhopal	2W
 Xäkimcan Xalikov	3W
 Xalam	3m
 Xalbador	3Wm
@@ -245,7 +245,7 @@ Xälil Sälimef	3m
 Xälilsä Şirmän	3W
 Xälimä Bulatova-Tereğolova	3m
 Chalima Schairowna Iskanderowa|Xälimä İskändäreva	3a
-Xälim Cälälef	3WaĴǵ
+Xälim Cälälef	3WaĴ
 Xälim Niğmätullin	3E
 Xaliq Bahadır	3W
 Xaliq Mərdanov	3EF
@@ -253,7 +253,7 @@ Xalisə Qarı	3W
 Xalmurat Saparov	3W
 Xalsier Kitsune	3W
 Xaltanli Tagi	3m
-Xamares	3ȅ
+Xamares	3Ȃ
 Xamdam Sobirov	3m
 Xamis Muradov	3ad
 Xämit Äcimef	3a
@@ -267,7 +267,7 @@ Xana Abreu	3m
 Xana Blue	3m
 Xanadu	3m
 Xänäfi Bädiği	3W
-Xana Lavey	3mǲ
+Xana Lavey	3m
 Xanali Tolish	3Wǵ
 Xanana Gusmão	1WǺ
 Xan Arias	3W
@@ -278,13 +278,13 @@ Xan Campos	3mĨ
 Xan Cassavetes|Alexandra Cassavetes	3ad
 Xan Cejudo	3a
 Xan Crees	3EĬ
-Xan da Coba|Juan de la Coba Gómez	3Wcǵ
+Xan da Coba|Juan de la Coba Gómez	3Wc
 Xandão	3uāĢǍǞǟǭ
 Xan das Bolas	3a
 Xandee	3m
 Xande Figueiredo	3ĉĸ
 Xan de Masma	3W
-Xander	2mȂȏ
+Xander	2mǿȌ
 Xander Ann Heng Ho	3Eī
 Xander Bailey	3Wad
 Xander Berkeley	2aǶ
@@ -327,7 +327,7 @@ Xander Vercammen	3E
 Xander Vereecken	3E
 Xander Vermeulen	3EK
 Xander Zayas	3EU
-Xande Silva	3EFǧǮ
+Xande Silva	3EFǧ
 Xande Tamietti	3mħ
 Xande Valois	3ı
 Xan de Waard	3E
@@ -394,7 +394,7 @@ Chan Pancharut|Xan Pancharatana	3E
 Xan Phillips	3Wǵ
 Xan Pla Zubiri	3W
 Xantal Giné	3E
-Xanten	3Ȃ
+Xanten	3ǿ
 Xanthe Adams	3ET
 Xanthea Dewez	3E
 Xanthe A. Shirley	3cy
@@ -442,7 +442,7 @@ Xaquín Lorenzo|Xaquín Lorenzo Fernández	3Wcě
 Xaquín Xesteira Losada	3m
 Xará	3m
 Xara Eich	3EKa
-Xarafadim Harune Juveini|Sharaf al-Din Harun Juvayni	3Wǵ
+Xarafadim Harune Juveini|Sharaf al-Din Harun Juvayni	3W
 Xareedo Ismaaciil Duniyo	3am
 Xaria Dotson	3a
 Xarim Aresté	3Wm
@@ -477,8 +477,8 @@ Xavean Virgo	3EF
 Xaveer de Geijter|Xaveer De Geyter	3r
 Xavello Druiventak	3EF
 Xaven The Kopala Queen	3m
-Xaver	3mȏ
-Xavera	3ȏ
+Xaver	3mȌ
+Xavera	3Ȍ
 Xaver Affentranger	3E
 Xaver Antonín Falk	3f
 Xaver Arnold	3s
@@ -536,8 +536,8 @@ Xaver Wiederkehr	3W
 Xaver Wilhelmy	3c
 Xaver Zembrod	3EFǣ
 Xaves	3BEǌ
-Xavi Aguado|Xavier Aguado	3EFǦǭ
-Xavi Andorrà	3EFǮ
+Xavi Aguado|Xavier Aguado	3EFǦ
+Xavi Andorrà	3EF
 Xavi Annunziata	3CEFǦ
 Xavian Sorey	3EĪ
 Xavian Stapleton	3EK
@@ -575,7 +575,6 @@ Xavier Anchetti	3E
 Xavier Antich	3Wf
 Xavier Antón i Bofill	3EWī
 Xavier Antonio Cruz Wong	3EFgǫ
-Xaviera Putri	3ǲ
 Xaviera Ramrattansing	3m
 Xavier Arbós Marín	3W
 Xavier Areny	3E
@@ -599,7 +598,7 @@ Xavier A. Vázquez	3cy
 Xavier Avery	3EĮ
 Xavier Avila	3ET
 Xavier Bacacorzo	3W
-Xavier Báez	3EFǫǬǯ
+Xavier Báez	3EFǫǬ
 Xavier Bamert	3E
 Xavier Barachet	2E
 Xavier Barbier de Montault	3Wcě
@@ -724,7 +723,7 @@ Xavier Chaplin	3EĪ
 Xavier Charles	1m
 Xavier-Charles Letier	3E
 Xavier Chauveau	3E
-Xavier Chavalerin	3EFǢǯ
+Xavier Chavalerin	3EFǢ
 Xavier Chavari	3W
 Xavier Chen	1EFa
 Xavier Chevrier	3E
@@ -798,7 +797,7 @@ Xavier de Guillebon	3a
 Xavier de Hauteclocque	3W
 Xavier de Ravignan|Xavier de La Croix de Ravignan	3W
 Xavier Delalande	3E
-Xavier de Langlais	3Wpǵ
+Xavier de Langlais	3Wp
 Xavier Delannay	3cy
 Xavier Delarue	3EK
 Xavier de Lauzanne	3d
@@ -835,7 +834,7 @@ Xavier Díaz i Pons	3EFǠǦ
 Xavier Diaz-Latorre	3hmu
 Xavier Dietlin	3EF
 Xavier Diez i Rodríguez	3Wě
-Dirceu Xavier Francisco|Xavier Dirceu	3Ǎǯ
+Dirceu Xavier Francisco|Xavier Dirceu	3Ǎ
 Xavier Diskeuve	3d
 Xavier Dobrzański	3cy
 Xavier Doherty	3E
@@ -861,7 +860,7 @@ Xavier Durringer	3Wd
 Xavier Duursma	3E
 Xavier Duvet	3p
 Xavier Dziekoński	3EFg
-Xavière	3ȍ
+Xavière	3Ȋ
 Xavière de Leka|Xavière Marie Colonna de Leca	3a
 Xavier Edwards	1EĮ
 Xavière Gauthier	3W
@@ -873,7 +872,7 @@ Xavier Enderica	3Eī
 Xavier Engrand	3E
 Xavier Enrique Torres	1a
 Xavier Eritja i Ciuró	3ě
-Xavier Escaich i Ferrer	3EFĥǦǮ
+Xavier Escaich i Ferrer	3EFĥǦ
 Xavier Escribà Pascual	3p
 Xavier Escudé	3E
 Xavier Esnault	3dmu
@@ -925,7 +924,7 @@ Xavier Galmiche	3W
 Xavier Garbajosa	3E
 Javier Garcés|Xavier Garcés Ruiz	3s
 Xavier García Gadea|Xavier García	3E
-Xavier García	1EFaǫǭ
+Xavier García	1EFaǫ
 Xavier Garcia i Pujades	3W
 Xavier Garcia i Soler	3W
 Louis-Xavier Gargan|Xavier Gargan	3c
@@ -941,7 +940,7 @@ Xavier Gibson	3EK
 Xavier Gicquel	3p
 Xavier Gies	3EFg
 Xavier Gigandet	3E
-Xavier Gil	1EFǭ
+Xavier Gil	1EF
 Xavier Gil i Pujol	3ě
 Xavier Gilliam	3EĪ
 Xavier Gillot	3Ĕ
@@ -964,7 +963,7 @@ Xavier Grall	3Wǵ
 Xavier Grande Sánchez|Xavi Grande	3EFǦ
 Xavier Grasset|Xavier Grasset i Foraster	3Wa
 Xavier Grau	3p
-Xavier Gravelaine	3CEFaǔǢǮ
+Xavier Gravelaine	3CEFaǔǢ
 Xavier Grenier-Talavera	3E
 Xavier Griffin	3EĪ
 Xavier Grimble	3EĪ
@@ -990,7 +989,7 @@ Xavier Henry	1EKǡ
 Xavier Herbert	1W
 Xavier Hernandez	1EĮ
 Xavier Hidalgo	3W
-Xavier Hochstrasser	3CEFǯ
+Xavier Hochstrasser	3CEF
 Xavier Hommaire de Hell	3Qc
 Xavier Horan	3a
 Xavier Horcajo|Javier Horcajo	3ě
@@ -1028,7 +1027,7 @@ Xavier Kennedy	1EFgǬ
 Xavier Kerrisk	3E
 Xavier Koenig	3Eo
 Xavier Koller	3d
-Xavier Kouassi	3EFǪǯ
+Xavier Kouassi	3EFǪ
 Xavier Krebs	3p
 Xavier Kuhn	3E
 Xavier Kurten	3r
@@ -1132,8 +1131,8 @@ Xavier Melgarejo i Draper	3ě
 Xavier Mellery	3p
 Xavier Mendik	3d
 Xavier Mérand	3m
-Xavier Mercier	3EFǢǯ
-Xavier Méride	3EFǢǭ
+Xavier Mercier	3EFǢ
+Xavier Méride	3EFǢ
 Xavier Mérit	3cy
 Xavier Mertz	3EQ
 Xavier Mignot	3E
@@ -1157,12 +1156,12 @@ Xavier Montoto	3EFǦ
 Xavier Montrouzier	3Qcy
 Xavier Montsalvatge	3m
 Xavier Moon	3EK
-Xavier Moré	3EFǦǯ
+Xavier Moré	3EFǦ
 Xavier Moreau	3W
 Xavier Moreno	1E
 Xavier Moret i Ros	3W
 Xavier Morgades i Vallès	3m
-Xavier Moro|Xavier Moro León	3EFǢǦǯ
+Xavier Moro|Xavier Moro León	3EFǢǦ
 Xavier Mortimer	3a
 Xavier Mous	3EFgǩ
 Xavier Moyano	3mu
@@ -1223,7 +1222,7 @@ Xavier Pavie	3f
 Xavier Pelegrí	3EFǦ
 Xavier Péméja	3E
 Xavier Penin	3W
-Xavier Pentecôte	3EFǢǮ
+Xavier Pentecôte	3EFǢ
 Xavier Percy	1a
 Xavier Pérez	1EFgĬǢ
 Xavier Pérez Gil	1E
@@ -1304,7 +1303,7 @@ Xavier Robic	3a
 Xavier Robilliard	3Eī
 Xavier Robinson	1EĪ
 Xavier Roca Ferrer	3W
-Xavier Roca Mateo	3EFĥǠǦǭ
+Xavier Roca Mateo	3EFĥǠǦ
 Xavier Rocas Gutiérrez	3c
 Xavier Rodon i Morera	3m
 Xavier Rodrigues Fidalgo	3W
@@ -1412,7 +1411,7 @@ Xavier Toubes	3s
 Xavier Treacy	3E
 Xavier Trenchs	3E
 Xavier Trias	3Ĕ
-Xavier Tricot	3Wpǵ
+Xavier Tricot	3Wp
 Xavier Truss	3EĪ
 Xavier Turon	3cy
 Xavier Turull i Creixell	3m
@@ -1436,7 +1435,7 @@ Xavier Verdy	3E
 Xavier Vernetta	3W
 Xavier Veyrat	3W
 Xavier Videau	3E
-Xavier Vieira	3EFǯ
+Xavier Vieira	3EF
 Xavier Vijay Kumar	3EFǬ
 Xavier Vila Gazquez	3EX
 Xavier Vilalta	3r
@@ -1460,7 +1459,7 @@ Xavier Wauters	3EF
 Xavier Weaver	3EĪ
 Xavier Williams	1EĪ
 Xavier Willison	3E
-Austin Creed|Xavier Woods	2Eǰǲ
+Austin Creed|Xavier Woods	2Eǰ
 Xavier Woods	3EĪ
 Xavier Woodson-Luster	3EĪ
 Xavier Worthy	3EĪī
@@ -1495,7 +1494,7 @@ Xavi Lubbe	3E
 Xavi Metralla	3Dm
 Xavi Mira	3a
 Xavi Mo-Ajok	3Eī
-Xavi Molina	3EFǦǭ
+Xavi Molina	3EFǦ
 Xavi Morató	3Wa
 Xavi Moreno	3EFǦǫ
 Xavi Moya	3EU
@@ -1506,7 +1505,7 @@ Xavi Pleguezuelo	3EFǦ
 Xavi Pons	3EFǦ
 Xavi Puebla	3d
 Xavi Puig	3W
-Xavi Quintillà	3EFĥǦǭ
+Xavi Quintillà	3EFĥǦ
 Xavi Rabaseda	3EK
 Xavi Rey	3EK
 Xavi Road	3mu
@@ -1547,7 +1546,7 @@ Xäyrulla Abdullin	3c
 Xayrulla Hamidov	3Wǵ
 Xäyrulla Mortazin	3ct
 Xaysa Anousone	3Eī
-Xäy Sabitof	3Wǵ
+Xäy Sabitof	3W
 Xaysana Chitvilaphon	3EF
 Xaysavath Souvanhnasok	3EF
 Xazangul	3W

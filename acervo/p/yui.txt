@@ -1,4 +1,4 @@
-Yui	2WauĒķȃ
+Yui	2WauĒķȀ
 Yuia|Yuya	2ęǻ
 Yui Akagami	3a
 Yui Akamatsu	3Ǵ
@@ -7,13 +7,13 @@ Yui Akino	3Ǵ
 Yui Akiyoshi	3a
 Yui Annaka	3m
 Yui Aoya	3aǴ
-Yui Aragaki	2amǴ
+Yui Aragaki	2am
 Yui Ariga	3a
 Yui Asahi	3E
 Yui Asaka	3am
 Yui Asō	3a
 Yui-Bun Chu	3d
-Yūichi	3Ǵȋ
+Yūichi	3ǴȈ
 Yuichi Abe	2EFdmǬ
 Yūichi Adachi	3EĮ
 Yuichi Akasaka	3E
@@ -110,7 +110,7 @@ Yūichi Mikami	3a
 Yūichi Mishima	3W
 Yuichi Mizutani	2EFgǬ
 Yūichi Mori	3Wp
-Yuichi Morimoto	3EFǬǯ
+Yuichi Morimoto	3EFǬ
 Yuichi Motai	3ct
 Yūichi Nagai	3m
 Yūichi Nagashima	3a
@@ -141,7 +141,7 @@ Yūichi Ono	3cy
 Yūichi Onuma	3d
 Yūichi Ōtake	3s
 Yūichi Oyake	3a
-Yūichirō	3ȋ
+Yūichirō	3Ȉ
 Yūichirō Aida	3a
 Yuichiro Ando	3pě
 Yūichirō Anzai	3c
@@ -167,7 +167,7 @@ Yūichirō Miura	3E
 Yūichirō Morishita	3EK
 Yuichiro Mukae	3EĮ
 Yuichiro Nagai	2ǬǮ
-Yuichiro Nagashima	3EMUaǰ
+Yuichiro Nagashima	3EMUa
 Yūichirō Naka	3a
 Yūichirō Nakanishi	3mĨ
 Yūichirō Nakano	3W
@@ -214,7 +214,7 @@ Yūichi Shinpo	3W
 Yūichi Shiokawa	3cy
 Yūichi Shiraishi	3E
 Yuichi Shoda	3ě
-Yuichi Sonoda	3EFǬǮ
+Yuichi Sonoda	3EFǬ
 Yūichi Sunakawa	3f
 Yūichi Suzuki	3E
 Yūichi Suzumoto	3W
@@ -240,7 +240,7 @@ Yūichi Uchida	3a
 Yūichi Ueda	3a
 Yūichi Umegaki	3EU
 Yūichi Wakabayashi	3mĨ
-Yuichi Watanabe	3EMĪǰ
+Yuichi Watanabe	3EMĪ
 Yūichi Yabe	3EĮ
 Yūichi Yaegashi	3m
 Yuichi Yamaguchi	3Wcy
@@ -262,13 +262,13 @@ Yūi Fujiyama	3a
 Yui Fukuda	3Eī
 Yui Fukuo	3a
 Yui Fukuoka	3EN
-Yui Fukuta	3EFjǬǯ
+Yui Fukuta	3EFjǬ
 Yuiga	3Eaǰ
 Yuiga Danzuka	3d
 Yu Igarashi	3E
 Yuigot	3m
 Yui Gotō	3a
-Yui Hamamoto	3EǴ
+Yui Hamamoto	3E
 Yui Hanada	3EK
 Yui Hasegawa	2EFǬǯ
 Yui Hashimoto	3Ea
@@ -280,7 +280,7 @@ Yui Hiwatashi	3a
 Yui Hizuki	3m
 Yui Hori	3m
 Yui Horie	2amĒ
-Yui Ichikawa	3aǴ
+Yui Ichikawa	3a
 Yūiichirō Okizaki	3a
 Yui Iizuka	3a
 Yui Ikeda	3m
@@ -297,7 +297,7 @@ Yui Iwanaga	3a
 Yui Iwata	3a
 Yū Iiyoshi	3a
 Yu Iizuka	3EMǰ
-Yuika	3amȋ
+Yuika	3amȈ
 Yuika Ayabe	3a
 Yuika Iwanaga	3EU
 Yui Kakazu	3EK
@@ -309,7 +309,7 @@ Yuika Motokariya	3am
 Yui Kanari	3a
 Yui Kanbara	3Eǰ
 Yui Kanchiku	3a
-Yui Kanno	3ǲǴ
+Yui Kanno	3Ǵ
 Yui Kano	3a
 YuiKaori	3m
 Yuika Shima	3am
@@ -325,14 +325,14 @@ Yui Kitade	3a
 Yui Kitama	3EK
 Yui Kitamura	3a
 Yui Kiyohara	3d
-Yuiko	3Wmȋ
+Yuiko	3WmȈ
 Yui Kobayashi	3am
 Yūi Kodama	3amǴ
-Yui Koike	3aǴ
-Yuiko Inoue	3EFjǬǯ
+Yui Koike	3a
+Yuiko Inoue	3EFjǬ
 Yuiko Kan	3a
 Yuiko Kariya	3a
-Yuiko Koga	3aǴ
+Yuiko Koga	3a
 Yuiko Konishi	3am
 Yuiko Konno	2EFjǬǯ
 Yui Komazuka	3a
@@ -344,7 +344,6 @@ Yui Kosugi	3m
 Yuiko Tatsumi	3a
 Yuiko Tsubokura	3m
 Yuiko Uehara	3p
-Yui Kudō	3Ǵ
 Yū Ikura	3Wa
 Yui Kurokawa	3a
 Yui Kusanagi	3EK
@@ -363,14 +362,13 @@ Yui Matsuo	3E
 Yui Matsushita	3a
 Yui Matsuura	3a
 Yui Matsuyama	3a
-Yui Minami	3Ǵ
 Yui Minemura	3Ǵ
 Yui Mishima	3m
 Yui Miura	3a
 Yui Miya	3a
 Yui Miyauchi	3E
 Yui Miyazaki	3a
-Yui Mizuno	3amķǴ
+Yui Mizuno	3amķ
 Yui Moegi	3a
 Yui Morishita	3mĨ
 Yui Murata	3ad
@@ -384,7 +382,6 @@ Yui Nakajō	3a
 Yui Nakamizo	3E
 Yui Nakamura	3a
 Yuina Kaneko	3E
-Yui Nakazaki	3Ǵ
 Yui Nakazawa	3a
 Yuina Kee	3m
 Yuina Kuroshima	3aǴ
@@ -393,10 +390,10 @@ Yuina Miura	3E
 Yuina Nagai	3EK
 Yui Nara	3m
 Yui Narumi	3a
-Yui Narumiya	3EFjǬǯ
+Yui Narumiya	3EFjǬ
 Yuina Sakai	3a
 Yuina Sugiura	3EK
-Yui Natsukawa	3aǴ
+Yui Natsukawa	3a
 Yui Natsuki	3am
 Yuina Udagawa	3E
 Yuina Yamada	3a
@@ -412,14 +409,14 @@ Yuinishio	3m
 Yui Nishiwaki	3m
 Yuin Kon	3E
 Yū Inoue	3Wm
-Yu In-soo	3EFǬǯ
+Yu In-soo	3EFǬ
 Yuio	3Wp
 Yui Ogawa	3a
 Yui Ogura	3amĒ
 Yui Oguri	3Ǵ
 Yui Ohashi	2EN
 Yui Ohba	3m
-Yui Okada	3aǴ
+Yui Okada	3a
 Yu Iokawa	3cy
 Yui Ōkuma	3EK
 Yui Ōta	3a
@@ -437,7 +434,6 @@ Yui Sakai	3E
 Yui Sakakibara	3amĒķ
 Yui Sakamoto	3E
 Yui  Sakano	3E
-Yui Sakurai	3Ǵ
 Yui Sano	3E
 Yū Isechi	3a
 Yū Ishibashi	3a
@@ -463,7 +459,6 @@ Yui Takagi	3EN
 Yui Takahashi	2Eacyī
 Yui Takano	3EFǬ
 Yui Takazawa	3a
-Yui Takuma	3Ǵ
 Yui Tanaka	3EFǬ
 Yui Tanizaki	3W
 Yui Tanōe	3a
@@ -475,7 +470,7 @@ Yuito Haruta	3EK
 Yui Toita	3a
 Yui Tokita	3W
 Yui Tokiumi	3W
-Yui Tokiwa	3mǲ
+Yui Tokiwa	3m
 Yuito Mae	3EĮ
 Yuito Mori	3EĮ
 Yuito Moriwaki	3EU

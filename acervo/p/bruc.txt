@@ -1,11 +1,11 @@
 Bru-C	3m
-Bručan	3ȇ
-Brucato	3ȁ
-Bruce	3Ȅȏ
+Bručan	3Ȅ
+Brucato	3Ǿ
+Bruce	3ȁȌ
 Bruce A. Bailey	1ě
 Bruce Abbey	3E
 Bruce Abbott	2aǶ
-Bruce Abdoulaye	3CEFǢǪǭ
+Bruce Abdoulaye	3CEFǢǪ
 Bruce Abel	3Om
 Bruce Abernethy	2EP
 Bruce A. Block	3Wd
@@ -228,7 +228,7 @@ Bruce Chadwick	3ě
 Bruce C. Hafen	3W
 Bruce Chalmers	3c
 Bruce Chambers	3EĪ
-Bruce Channel	3mķǾ
+Bruce Channel	3mķ
 Bruce Chapman	3ě
 Bruce C. Heezen|Bruce Charles Heezen	3c
 Bruce Chase	3m
@@ -590,7 +590,7 @@ Bruce Hood	3ě
 Bruce Hopkins	2ESa
 Bruce Hopper	3cy
 Bruce Horak	3ap
-Bruce Hornsby	2mķǿ
+Bruce Hornsby	2mķ
 Bruce Houghton	3c
 Bruce House	3ES
 Bruce Houston	3E
@@ -649,8 +649,8 @@ Bruce Judson	3W
 Bruce J. Welton	3cy
 Bruce J. West	3ct
 Bruce K. Alexander	1ě
-Bruce Kamau	3EFǪǬǯ
-Bruce Kangwa	3EFǪǯ
+Bruce Kamau	3EFǪǬ
+Bruce Kangwa	3EFǪ
 Bruce Kanno	3EK
 Bruce Kapferer	3cě
 Bruce Kaphan	3mu
@@ -791,7 +791,7 @@ Bruce Major	3E
 Bruce Makkink	3E
 Bruce Makovah	3E
 Bruce M. Allender	3cy
-Bruce Malmuth	3adǶ
+Bruce Malmuth	3ad
 Bruce Malouf	3E
 Bruce Mamando	3E
 Bruce Mandeville	3E
@@ -852,7 +852,7 @@ Bruce McRae	3a
 Bruce McTavish	3EU
 Bruce Meade	3E
 Bruce Medd	3EG
-Bruce Melodie	3mǲ
+Bruce Melodie	3m
 Bruce Meredith	3E
 Bruce Merritt	3E
 Bruce Mesner	3EĪ
@@ -888,7 +888,7 @@ Bruce Muirhead	3ě
 Bruce Mulherin	3E
 Bruce Munslow	3W
 Bruce Murray	1CEFěǬǮ
-Bruce Musakanya	3EFǪǯ
+Bruce Musakanya	3EFǪ
 Bruce Mwape	3C
 Bruce Myers	3a
 Bruce Myles	3ad
@@ -943,9 +943,9 @@ Bruce Payne	2a
 Bruce P. Baugus	3f
 Bruce Peake	3E
 Bruce Pearson	3hm
-Bruce Pecheur	3aǴ
+Bruce Pecheur	3a
 Bruce Peever	3Eī
-Bruce Penhall	3EPaǶ
+Bruce Penhall	3EPa
 Bruce Peninsula	3m
 Bruce Pennington	3p
 Bruce Pennycook	3m
@@ -1051,7 +1051,7 @@ Bruce Sandford	3E
 Bruce Sandilands	3Eī
 Bruce Sansom	3n
 Bruce Sarafian	3EĬ
-Bruce Savage	3CEFǬǭ
+Bruce Savage	3CEFǬ
 Bruce Wilder Saville|Bruce Saville	3s
 Bruce Sayers	3c
 Bruce Saylor	3m
@@ -1097,7 +1097,7 @@ Bruce Spence	2a
 Bruce Spencer	1m
 Bruce Spiegelman	3cy
 Bruce Spraggins	3EK
-Bruce Springsteen	1aduĒĨķǶ
+Bruce Springsteen	1aduĒĨķ
 Bruce Squires	3m
 Bruce Stapleton	3EP
 Bruce Starkey	3E
@@ -1166,7 +1166,7 @@ Bruce Van Sant	3W
 Bruce Vaughan	3Eĭ
 Bruce Vawser	3E
 Bruce Vawter	3W
-Bruce Vilanch	3WaǶ
+Bruce Vilanch	3Wa
 Bruce Voeller	3cy
 Bruce Vogt	3mĨ
 Bruce Von Hoff	3EĮ
@@ -1208,7 +1208,7 @@ Bruce Wilkerson	3EĪ
 Bruce Wilkinson	3W
 Bruce Williams	1EW
 Bruce Williamson	33m
-Bruce Willis	1Wmǿ
+Bruce Willis	1Wm
 Bruce Wilshire	3f
 Bruce Wilson	1CEFǬǭ
 Bruce Winstein	3c
@@ -1237,18 +1237,18 @@ Bruce Zabriski	3Eĭ
 Bruce Zawalsky	3W
 Bruce Zimmerman	3W
 Bruce Zimmermann	3EĮ
-Bruch	3Ȃ
+Bruch	3ǿ
 Bruchbude	3m
-Brücher	3Ȃ
-Bruchhagen	3Ȃ
-Bruchmann	3Ȃ
-Bruck	3Ȃ
+Brücher	3ǿ
+Bruchhagen	3ǿ
+Bruchmann	3ǿ
+Bruck	3ǿ
 Bruck Dawit	3m
-Brücke	3Ȃ
-Brücken	3Ȃ
-Bruckenthal	3Ȃ
-Brucker	3ȂȄ
-Bruckert	3Ȃ
-Brückler	3Ȃ
-Bruckmann	3Ȃ
+Brücke	3ǿ
+Brücken	3ǿ
+Bruckenthal	3ǿ
+Brucker	3ǿȁ
+Bruckert	3ǿ
+Brückler	3ǿ
+Bruckmann	3ǿ
 BRUCKNER2024	3m

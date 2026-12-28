@@ -12,7 +12,7 @@ Niklas á Líðarenda	3EF
 Niklas Almqvist	3mu
 Niklas Alozie	3EF
 Niklas Anderberg	3Wp
-Niklas Andersen	3EFǣǭ
+Niklas Andersen	3EFǣ
 Niklas Andersson	2Eam
 Niklas Andresen	3E
 Niklas Anger	3E
@@ -57,7 +57,7 @@ Niklas Bruhn	3a
 Niklas Buchholz	3Eī
 Niklas Carson Mattsson	3m
 Niklas Castelle	3EFǣ
-Niklas Castro	3ǫǮ
+Niklas Castro	3ǫ
 Niklas Cervinka	3Eī
 Niklas Colliander	3E
 Niklas Czarnecki	3E
@@ -105,13 +105,13 @@ Niklas Fuglestad	3EF
 Niklas Gällstedt	3E
 Niklas Garst	3E
 Niklas Geske	3EK
-Niklas Geyrhofer	3EFǭ
+Niklas Geyrhofer	3EF
 Niklas Göran	3s
 Niklas Granström	3EP
 Niklas Grönberg	3am
 Niklas Grönlund	3E
-Niklas Gudmundsson	3EFǯ
-Niklas Gunnarsson	3EFǭ
+Niklas Gudmundsson	3EF
+Niklas Gunnarsson	3EF
 Niklas Gustav	3EĪ
 Niklas Gustavsson	3EĬ
 Niklas Hagel	3E
@@ -125,7 +125,7 @@ Niklas Harris	3E
 Niklas Härstedt	3a
 Niklas Hartmann	3EFgǣ
 Niklas Hartweg	3E
-Niklas Hauptmann	3EFǣǯ
+Niklas Hauptmann	3EFǣ
 Niklas Hede	3E
 Niklas Hedl	2EFg
 Niklas Heeger	3EF
@@ -256,7 +256,7 @@ Niklas Nordgren	3E
 Niklas Nørgaard Møller	3Eĭ
 Niklas Nykyri	3E
 Niklas Nylund	3muħ
-Niklas Ødegård	3EFǯ
+Niklas Ødegård	3EF
 Niklas Olausson	3E
 Niklas Olovson	3m
 Niklas Olsson	3EF
@@ -311,7 +311,7 @@ Niklas Schenander	3s
 Niklas Schiöler	3W
 Niklas Schlegel	3E
 Niklas Schmid	3E
-Niklas Schmidt	3EFǣǯ
+Niklas Schmidt	3EFǣ
 Niklas Schneider	3EF
 Niklas Schneidermann	3mu
 Niklas Schüler	3EK
@@ -323,7 +323,7 @@ Niklas Simonsen	3E
 Niklas Sirén	3E
 Niklas Sivelöv	3mĨ
 Niklas Sjökvist	3E
-Niklas Skoog	3EFǮ
+Niklas Skoog	3EF
 Niklas Söderberg	3EFW
 Niklas Stålvind	3m
 Niklas Stark	2EFǣǭǯ
@@ -351,13 +351,13 @@ Niklas Svensson	3E
 Niklas Swider	3EFǣ
 Niklas Szerencsi	3EF
 Niklas Tarnat	3EFǣ
-Niklas Tarvajärvi	3CEFǮ
+Niklas Tarvajärvi	3CEF
 Niklas Tasky	3EFǣ
-Niklas Tauer	3EFǣǯ
+Niklas Tauer	3EFǣ
 Niklas Teichgräber	3EFǣ
 Niklas Tengberg	3ě
 Niklas Theiß	3E
-Niklas Thor	3EFǯ
+Niklas Thor	3EF
 Niklas Tikkinen	3E
 Niklas Tilley Solhaug	3EF
 Niklas Treutle	3E
@@ -366,14 +366,13 @@ Niklas Uftring	3E
 Niklas Uhl	3EV
 Niklas Ulenhart	3W
 Niklas Unger Nilsen	3E
-Niklas van Lipzig	3ǳ
 Niklas Varelmann	3EFǣ
 Niklas Varisto	3mu
 Niklas Vesterlund	3EF
 Niklas Virtanen	3EF
 Niklas Volk	3E
 Niklas von Oelreich	3f
-Niklaus von Wyle|Niklas von Wyle	3WpǵǼ
+Niklaus von Wyle|Niklas von Wyle	3WpǼ
 Niklas Voss	3Eī
 Niklas Wahlberg	3cy
 Niklas Walentin	3m
@@ -424,7 +423,7 @@ Niklaus Herport	3p
 Niklaus Knubel	3E
 Niklaus Kury	3s
 Niklaus Lenherr	3s
-Niklaus Manuel	3WpǵǼ
+Niklaus Manuel	3WpǼ
 Niklaus Manuel Güdel	3p
 Niklaus Meienberg	3Wdě
 Niklaus Pfyffer	3p
@@ -453,10 +452,10 @@ Nicolaas Strunke|Niklāvs Strunke	3p
 Niklavs Treimanis	3EF
 Nik Lentz	3EM
 Nik Lewis	3EĪ
-Niklewska	3ȇ
+Niklewska	3Ȅ
 Nik Linder	3ENW
 Niklo Dailly	3EF
 Nik Lorbek	3EF
 Niklot Klüßendorf	3Wě
 Niklovens Fransaint	3W
-Niklus	3ȇ
+Niklus	3Ȅ

@@ -1,11 +1,10 @@
-Georgy	3Ȍ
+Georgy	3ȉ
 Georgy Abramov	3m
 Georgy Adamovich	3Wǵ
 Georgy Adelson-Velsky	3ctǽ
 Georgy Afanasyev	3c
 Georgy Agzamov	3EX
 Georgy Akimov	3c
-Georgiy Alburov|Georgy Alburov	3ǲ
 Georgy Aleksandrov	3Wfěǽ
 Georgy Aleksandrovich Anufriev	3cy
 Georgy Alekseevich Dzidzaria	3ě
@@ -65,7 +64,7 @@ Georgy Brim	3p
 Georgy Brusilov	3Q
 Georgy Brusset	3d
 Georgy Bryantsev	3W
-Georgy Bulatov	3Wǵ
+Georgy Bulatov	3W
 Georgy Burdzhalov	3a
 Georgy Busarov	3E
 Georgy Butikov	3c
@@ -88,7 +87,7 @@ Georgy Dambayev	3c
 Georgy Davydov	3m
 Georgi Debets|Georgy Debets	3cyě
 Georgy de Davydov	3E
-Heorhij Delijew|Georgy Deliev	3Wadmprǳǵ
+Heorhij Delijew|Georgy Deliev	3Wadmpr
 Georgy Demeter	3c
 Georgy Demidov	3Wc
 Georgy Dergachyov	3c
@@ -112,8 +111,8 @@ Georgy Dulov	3m
 Georgy Dyomin	3EF
 Guiorgui Dzhindzhelashvili|Georgy Dzhindzhelashvili	3E
 Georgy Dzhura	3ě
-Georgy Dzugayev	3Wǵ
-Georgy Efremov	3Wǵ
+Georgy Dzugayev	3W
+Georgy Efremov	3W
 Georgy Elchaninov	3W
 Georgy Erfilov	3CEF
 Georgy Eshko	3EFUg
@@ -133,7 +132,7 @@ Georgy Frumenkov	3ě
 Georgy Fyodorov	3c
 Georgy. Gabashvili|Gigo Gabashvili	3p
 Georgy Gabrichevsky	3cyĔ
-Georgy Gabulov	3EFǯ
+Georgy Gabulov	3EF
 Georgy Gagloev	3EM
 Georgy Gambaro	3E
 Georgy Garmashov	3EF
@@ -145,9 +144,9 @@ Georgy Georgyants	3n
 Georgy Gerasimov	3r
 Georgy Geshev	3EX
 Georgy Gladkov	3c
-Georgy Glazkov	3CEFǮ
+Georgy Glazkov	3CEF
 Georgy Glinoyetskiy	3a
-Georgy Gogichayev	3EFǯ
+Georgy Gogichayev	3EF
 Georgy Gogol-Yanovskiy	3cy
 Georgy Golitsyn	3c
 Georgy Golts	3r
@@ -157,7 +156,7 @@ Georgy Gorodenko	3EFg
 Georgy Gorshkov	3c
 Georgy Goryushko	3am
 Georgy Gradov	3r
-Georgy Grammatikopulo	3CEFǮ
+Georgy Grammatikopulo	3CEF
 Georgy Graubin	3W
 Georgy Grebenkov|Georgi Grebenkov	3EFG
 Georgi Grechko|Georgy Grechko	2Wĕ
@@ -187,7 +186,6 @@ Georgy Kalitov	3p
 Georgy Kamenev	3c
 Georgy Kanareykin	3E
 Georgy Karaev	3W
-Georgy Kardava	3ǲ
 Georgy Karginov	3EF
 Georgy Karlov	3p
 Georgij Karlovic Kreyer|Georgy Karlovich Kreyer	3cy
@@ -281,7 +279,7 @@ Georgy Logvinovich	3c
 Georgy Lopashov	3c
 Georgy Lopato	3c
 Georgy Lozgachev	3W
-Georgy Lytkin	3Wěǵ
+Georgy Lytkin	3Wě
 Georgy Lyubarsky	3cfy
 Georgij Magaril-Iljaev|Georgy Magaril-Ilyaev	3ct
 Georgy Maikapar	3c
@@ -457,7 +455,7 @@ Georgy Surkov	3ES
 Georgy Suvorov	3ct
 Georgy Svarichevsky	3r
 Georgi Swetlani|Georgy Svetlani	3am
-Georgy Sviridov	2EUWmēĨǵ
+Georgy Sviridov	2EUWmēĨ
 Georgy Sviridyuk	3c
 Georgy Sysoev	3r
 Georgy Sysolyatin	3p
@@ -480,7 +478,7 @@ Georgy Toporkov	3EF
 Georgy Tovstonogov	3ad
 Georgy Tretyakov	3a
 Georgy Tsagolov	3ě
-Georgy Tumanov	3Wǵ
+Georgy Tumanov	3W
 Georgy Tumanyan	3c
 Georgii Tushkan|Georgy Tushkan	3W
 Georgy Ushakov	3QW
@@ -521,7 +519,7 @@ Georgy Yakubovsky	3W
 Georgy Yakulov	3p
 Georgy Yakutovich|Heorhii Yakutovych	3p
 Georgy Yaropolskiy	3W
-Georgy Yefimov	3Wcǵ
+Georgy Yefimov	3Wc
 Georgy Yefremov	3W
 Georgy Yefrush	3W
 Georgy Yeger	3c
@@ -548,7 +546,7 @@ Georgy Zhbanov	3EK
 Georgy Zhemchuzhin	3hm
 Georgy Zhemchuzhny	3a
 Georgy Zheryakov	3m
-Georgiy Zhukov|Georgy Zhukov	3EFǬǯ
+Georgiy Zhukov|Georgy Zhukov	3EFǬ
 Georgy Zhukov	3m
 Gueorgui Jukov|Georgy Zhukov	1ĝǽ
 Georgy Zimin	3W

@@ -7,13 +7,13 @@ Alar Abram	3E
 Alara Kalama	3f
 Alara Lökbaş	3E
 Alar Alve	3EF
-Alara Şehitler	3EFjǓǣǯ
+Alara Şehitler	3EFjǓǣ
 Alara Turan	3a
 Al Arbour	3E
 Al-Arbuli	3c
-Alarcia	3ȅ
-Alarcos	3ȅ
-Alard	3Ȃ
+Alarcia	3Ȃ
+Alarcos	3Ȃ
+Alard	3ǿ
 Alarda Mol	3E
 Alard Basson	3EN
 Alard Claeissins	3p
@@ -25,8 +25,8 @@ Alardus Aemstelredamus|Alardus of Amsterdam	3f
 Alard von Kittlitz	3W
 Alar Eiche	3E
 Alar Haak	3Oam
-Alari	3ȇ
-Alaric	3ȏ
+Alari	3Ȅ
+Alaric	3Ȍ
 Alaric Alexander Watts	3Wǵ
 Alaric Alfred Watts	3W
 Alaric Basson	3EN
@@ -39,7 +39,7 @@ Alarich Weiss	3c
 Alarico I|Alaric I	1ǻ
 Alaric Jackson	3EĪ
 Alaric Jans	3m
-Alarico	3ȍȎ
+Alarico	3Ȋȋ
 Alarico Abib	3ĳ
 Alarico Corrêa Leite	3s
 Alarico da Silveira	3Ĳ
@@ -50,10 +50,10 @@ Alarico Ribeiro	3qw
 Alarico Salaroli	3a
 Alaric Saltzman	3E
 Alaric Tay	3ad
-Alarie	3Ȇ
+Alarie	3ȃ
 Alari Janson	3W
-Al-Ariji	3Wǵ
-Alarik	3ȏ
+Al-Ariji	3W
+Alarik	3Ȍ
 Alarik Axel Tawaststjerna	3r
 Alarik Behm	3cy
 Alarik Böök	3ap
@@ -65,7 +65,7 @@ Alarik Uggla	3Ohm
 Alarik Valamo	3mħ
 Alari Lell	3EF
 Alari Lindmäe	3E
-Alario	3ȅ
+Alario	3Ȃ
 Alari Piispea	3mu
 Alari Põldoja	3Om
 Alari Remmelg	3E
@@ -97,4 +97,4 @@ Alarum	3m
 Alar Varrak	3EK
 Alar Veraksitš	3cy
 Alar Viitmaa	3E
-Alary	3Ȇ
+Alary	3ȃ

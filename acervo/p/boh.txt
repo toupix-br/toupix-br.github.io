@@ -1,7 +1,7 @@
-BOH	3mĩȇ
-Boháč	3ȇ
-Bohachuk	3ȇ
-Boháčová	3ȇ
+BOH	3mĩȄ
+Boháč	3Ȅ
+Bohachuk	3Ȅ
+Boháčová	3Ȅ
 Bo Hagan	3EĪĮ
 Bo-Hagard Peterson	3cy
 Bo Haglund	3p
@@ -12,26 +12,26 @@ Bo Halskov Stage	3E
 Bo Hamburger	2EĬ
 Bo Hammarberg	3E
 Bohan Dixon	3EF
-Bohanec	3ȇ
+Bohanec	3Ȅ
 Bohang Moeko	3a
 Bo Han Jiao	3cy
 Bo Hanley	3EĪ
 Bohan Phoenix	3m
-Bo Hansen	1EFaǮ
+Bo Hansen	1EFa
 Bo Hanson	3ES
-Bo Hansson	2dmuǾ
+Bo Hansson	2dmu
 Bo Hao	3cy
 Bo-Hao Chen	3EĮ
 Bo-Hao Lin	3EK
-Bohar	3ȇ
+Bohar	3Ȅ
 Bo Hardegree	3EĪ
 Bo Harder	3EF
 Bo Harringer	3d
 Bo Harris	1EĪ
 Bo Hart	3EĮ
 Bo Harwood	3m
-Bohatsch	3Ȃ
-Bohdan	3ȇ
+Bohatsch	3ǿ
+Bohdan	3Ȅ
 Bohdan Adamczak	3W
 Bohdana Deriy	3W
 Bohdana Durda	3Wmp
@@ -81,7 +81,7 @@ Bohdan Borkovskyi	3E
 Bohdan Borkowski	3m
 Bohdan Borovskyi	3EF
 Bohdan Borowski	3p
-Bohdan Boychuk	3EFǮ
+Bohdan Boychuk	3EF
 Bohdan Bozemsky	3p
 Bohdan Breszel	3W
 Bohdan Budnyi	3c
@@ -156,7 +156,7 @@ Bohdan Hubski	3ctě
 Bohdan Hulewicz	3W
 Bohdan Husak	3EF
 Bohdan Ihor Antonych	3Wǵ
-Bohdaniuk	3ȇ
+Bohdaniuk	3Ȅ
 Bohdan Ivanchenko	3EF
 Bohdan-Ivan Horodyskyy	3E
 Bohdan Ivanonkiv	3m
@@ -165,7 +165,7 @@ Bohdan Jałowiecki	3W
 Bohdan Janusz	3cě
 Bohdan Jarmołowicz	3hmĨ
 Bohdan Jaworskyj	3E
-Bohdan Jelínek	3Wǵ
+Bohdan Jelínek	3W
 Bohdan Jezierski	3r
 Bohdan Jur-Fokczyński	3r
 Bohdan Kallmünzer	3ESĔ
@@ -244,20 +244,20 @@ Bogdan Makuts|Bohdan Makuts	3EG
 Bohdan Małachowski	3W
 Bohdan Marconi	3p
 Bohdan Markovych	3ct
-Bohdan Masztaler	3CEFǯ
+Bohdan Masztaler	3CEF
 Bohdan Matselyukh	3Wcy
 Bohdan Mazenko	3EV
 Bohdan Mazurek	3m
 Bohdan Mel'nychenko	3EFg
 Bohdan Melnychuk	3W
-Bohdan Melnyk	3EFǯ
+Bohdan Melnyk	3EF
 Bohdan Michalski	3f
 Bohdan Mikolášek	3m
 Bohdan Mikuć	3a
 Bohdan Mochurad	3hm
 Bohdan Mykhaylychenko	2EFǭ
 Bohdan Myronets	3EU
-Bohdan Myshenko	3EFǯ
+Bohdan Myshenko	3EF
 Bohdan Mytsyk	3EF
 Bohdan Nedilsky	3CEFǬ
 Bohdan Neureutter	3Ĕ
@@ -270,8 +270,8 @@ Bohdan Oroshkevych	3EF
 Bohdan Orynchak	3EF
 Bohdan Osadchuk	3a
 Bohdan Osadczuk|Bohdan Osadchuk	3ě
-Bohdanov	3ȇ
-Bohdanovych	3ȇ
+Bohdanov	3Ȅ
+Bohdanovych	3Ȅ
 Bohdan Paczowski	3Wr
 Bohdan Paczyński	3c
 Bohdan Palice	3hmĨ
@@ -371,7 +371,7 @@ Bohdan Vakhnianyn	3hm
 Bogdan Vandiak|Bohdan Vandiak	3p
 Bohdan Veklyak	3EF
 Bohdan Vesolovskyi	3Wm
-Bohdan Viunnyk|Bohdan Vyunnyk	3EFǮ
+Bohdan Viunnyk|Bohdan Vyunnyk	3EF
 Bohdan Volianskyi	3cy
 Bohdan von Suchocki	3p
 Bohdan Vorobets	3EX
@@ -406,50 +406,50 @@ Bohdan-Zynovii Antkiv	3hm
 Bohdar Kyrchiv	3W
 Bo Heart	3m
 Bo Hederström	3a
-Bo Hegland	3EFǯ
+Bo Hegland	3EF
 Bo Heiden	3EK
 Bo Heinebäck	3W
 Bo Hejlskov Elvén	3ě
 Bo Helleberg	3ES
 Bo Hellman	3c
 The Bohemes	3m
-Bohemia	3RWmǵ
+Bohemia	3RWm
 Bohemian	3m
 Bohemian Betyars	3m
 Bohemia Suburbana	3m
 Bohémond Barrillot	3EĬ
 Bo Henrik Breigan	3Eī
-Bo Henriksen	3CEFǮ
+Bo Henriksen	3CEF
 Bo Henriksson	3EF
 Bo Hermansson	3d
 Boh Foi Toch	3m
 The Bohicas	36m
 Bo Hickey	3EĪ
-Bohinc	3ȇ
-Bohinjec	3ȇ
-Bohl	3ȂȄ
-Bohle	3Ȃ
-Bohlen	3Ȃ
-Böhler	3Ȃ
-Böhling	3Ȃ
-Bohlke	3ȂȄ
-Bohlmann	3Ȃ
+Bohinc	3Ȅ
+Bohinjec	3Ȅ
+Bohl	3ǿȁ
+Bohle	3ǿ
+Bohlen	3ǿ
+Böhler	3ǿ
+Böhling	3ǿ
+Bohlke	3ǿȁ
+Bohlmann	3ǿ
 Bohloul Alijani	3Wc
-Bohm	3ȉ
-Böhmer	3Ȃ
-Bohn	3Ȃȉ
-Bohndorff	3Ȃ
-Bohne	3Ȃ
-Bohnenkamp	3Ȃȉ
-Bohnenstengel	3Ȃ
-Bohner	3ȂȄ
-Bohnhoff	3Ȃ
-Böhning	3ȂȄ
-Böhning-Gaese	3Ȃ
-Böhnke	3Ȃ
-Böhnlein	3Ȃ
-Bohnstedt	3Ȃ
-Bohny	3Ȃ
+Bohm	3Ȇ
+Böhmer	3ǿ
+Bohn	3ǿȆ
+Bohndorff	3ǿ
+Bohne	3ǿ
+Bohnenkamp	3ǿȆ
+Bohnenstengel	3ǿ
+Bohner	3ǿȁ
+Bohnhoff	3ǿ
+Böhning	3ǿȁ
+Böhning-Gaese	3ǿ
+Böhnke	3ǿ
+Böhnlein	3ǿ
+Bohnstedt	3ǿ
+Bohny	3ǿ
 Bo Hoag	3Eĭ
 Bohodar Kotorovych	3hm
 Bo Hodge	3ET
@@ -459,26 +459,26 @@ Bo Hollebosch	3E
 Bo Holmlund	3s
 Bo Holmström	3ET
 Bo Holten	3Whmē
-Bohomol	3ȇ
-Bohomolets	3ȇ
+Bohomol	3Ȅ
+Bohomolets	3Ȅ
 Bo Hopkins	2aǶ
 Bohor Hallegua|B. Hallegua	3EX
-Bohorič	3ȇ
+Bohorič	3Ȅ
 Bo Hörnelius	3a
 Bo Horvat	2E
 Bohos Afeyan	3m
-Bohosiewicz	3ȇ
+Bohosiewicz	3Ȅ
 Bohoto Yeptho	3E
 Bohouš Josef	3am
-Bohr	3Ȃ
+Bohr	3ǿ
 Bohren & der Club of Gore	3mĀ
-Bohrer	3Ȃ
-Bohringer	3Ȃ
-Bohrmann	3Ȃ
-Böhrnsen	3Ȃ
+Bohrer	3ǿ
+Bohringer	3ǿ
+Bohrmann	3ǿ
+Böhrnsen	3ǿ
 Boh Runga	3m
 Böhse Onkelz	2mċ
-Bohte	3ȇ
+Bohte	3Ȅ
 Bo Huang	1cy
 Bo Huldt	3ě
 Bo Hultén	3p
@@ -710,7 +710,7 @@ Bohumil Vávra	3a
 Bohumil Vavroušek	3W
 Bohumil Vejvoda	3m
 Bohumil Vendler	32hm
-Bohumil Veselý	3EFǯ
+Bohumil Veselý	3EF
 Bohumil Vít Tajovský	3W
 Bohumil Vlasák	3Wě
 Bohumil Vlček	3ps
@@ -775,15 +775,15 @@ Bohumír Stehlík	3mĨ
 Bohumír Váchal	32mĨ
 Bohumír Zeman	3E
 Bohumír Zháňal	3Eī
-Bohun	3ȇ
-Bohuniczky	3ȇ
+Bohun	3Ȅ
+Bohuniczky	3Ȅ
 Bohunka Šrámková	3E
 Bohun Lynch	3W
-Bohus	3ȇ
+Bohus	3Ȅ
 Bohuš Beneš	3W
 Bohuš Bodacz	3W
 Bohuš Čížek	3p
-Bohush	3ȇ
+Bohush	3Ȅ
 Bohuš Hampl	3cy
 Bohuš Heran	3m
 Bohuš Hradil	3a
@@ -917,7 +917,7 @@ Bohuslav Stočes	3c
 Bohuslav Štofan	3E
 Bohuslav Šubr	3E
 Bohuslav Svoboda	3Ĕ
-Bohuslav Tablic	3Wěǵ
+Bohuslav Tablic	3Wě
 Bohuslav Taraba	32Wmp
 Bohuslav Trojan	3W
 Bohuslav Tvrdý	32Whm
@@ -936,10 +936,10 @@ Bohuš Stejskal	3Wa
 Bohuš Tomsa	3f
 Bo Huston	3W
 Bohuš Víger	3EF
-Bohusz	3ȇ
+Bohusz	3Ȅ
 Bohuš Zakopal	3a
 Bohuš Zoubek	3m
-Bohutska	3ȇ
-Bohutskyi	3ȇ
+Bohutska	3Ȅ
+Bohutskyi	3Ȅ
 Bohyeon Kim	3EK
 Bo Hyllander	3p

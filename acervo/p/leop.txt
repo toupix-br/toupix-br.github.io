@@ -33,7 +33,7 @@ Leo Pavlík	3EP
 Leo Pecover	3EFǥ
 Leo Peelen	2EĬ
 Leo-Pekka Tähti	3E
-Léo Pelé	3Ǎǭ
+Léo Pelé	3Ǎ
 Leo Pellegrino	3m
 Leo Penn	2a
 Leo Pentti	3a
@@ -48,7 +48,7 @@ Leo Pestelli	3W
 Leo Peters	3Wě
 Leo Petersen	3a
 Léo Petit	3muĀ
-Léo Pétrot	3EFǢǭ
+Léo Pétrot	3EFǢ
 Leo Petrović	3ě
 Leo Pettersson	3Es
 Leo Peukert	3ad
@@ -79,8 +79,8 @@ Leo Pochhammer|Leo August Pochhammer	3cft
 Leo Podolsky	3mĨ
 Leo Poeten	3p
 Leo Polak	3f
-Leopold	3ȉȍ
-Leopolda	3ȍ
+Leopold	3ȆȊ
+Leopolda	3Ȋ
 Leopold Abaffy	3Wǵ
 Leopold Abialy	3EF
 Leopold Ackermann	3cě
@@ -269,7 +269,7 @@ Leopold Dirtl	3EP
 Leopold Dobbrick	3cy
 Leopold Döhner	3cy
 Leopold Doljak	3hm
-Leopold Dominik Kronenberg	3Wǵ
+Leopold Dominik Kronenberg	3W
 Leopold Dor	3c
 Léopold Dries	3EF
 Leopold Drucker	3CEF
@@ -307,7 +307,6 @@ Leopold Fabricius	3W
 Leopold Facco	3EFg
 Leopold Fare	3p
 Léopold Favre	3Wě
-Leopold Fechtner	3ǳ
 Leopold Federmair	3W
 Leopold Feigenbutz	3W
 Leopold Feldmann	3W
@@ -365,7 +364,7 @@ Léopold Georges Crouzat	3ps
 Leopold George Wickham Legg|L. G. Wickham Legg	3ě
 Leopold Gerlach	3W
 Léopold Gernaey	3EFg
-Leopold Gernhardt	3CEFǯ
+Leopold Gernhardt	3CEF
 Leopold Gf. von Sternberg|Leopold von Sternberg	3ĝ
 Leopold Gheri	3Wp
 Leopold Giebisch	3EF
@@ -393,7 +392,7 @@ Leopold Grimme	3EF
 Leopold Grozelier	3p
 Leopold Gruber	3EW
 Leopold Grün	3d
-Leopold Grundwald	3CEFǮ
+Leopold Grundwald	3CEF
 Leopold Grützmacher	3m
 Léopold Guillaume Gillekens	3Qcy
 Leopold Günther	1m
@@ -428,7 +427,7 @@ Leopold Henzl	3EF
 Leopold von Anhalt|Leopold, Hereditary Prince of Anhalt	3ǽ
 Leopold Herenčić	3E
 Leopold Hermann von Boyen	3ĝ
-Léopold Hervieux	3Wǵ
+Léopold Hervieux	3W
 Leopold Heuberger	3s
 Leopold Heuvelmans	3EĬ
 Leopold Heyrovský	3cy
@@ -703,18 +702,18 @@ Leopold Neeme	3EU
 Léopold Nègre	3Ĕ
 Leopold Neistyfter	3W
 Leopold Nestmann	3c
-Leopold Neubauer	3CEFǮ
+Leopold Neubauer	3CEF
 Leopold Neuhauser	3m
 Leopold Neuhold	3f
 Leopold Neumer	3EFǮ
 Leopold Niemirowski	3p
-Leopold Nitsch	3CEFǮ
+Leopold Nitsch	3CEF
 Léopold Nkurikiye	3EFǪ
 Léopold Noppius	3s
 Léopold Nord & Vous	3m
 Leopold Novak	3EF
 Leopold Nowak	3a
-Leopoldo	3ȍ
+Leopoldo	3Ȋ
 Leopoldo Abadía	3Wě
 Leopoldo Acosta	3Eī
 Leopoldo Afrânio Bastos do Amaral	3ĳ
@@ -847,7 +846,7 @@ Leopoldo Hoeschl	3ĳ
 Leopoldo Horst	3cky
 Leopoldo Igarza	3mu
 Leopoldo J. Alvarez	3cy
-Leopoldo Jiménez	3CEFǫǯ
+Leopoldo Jiménez	3CEFǫ
 Leopoldo José Bartolomé	3Wc
 Leopoldo Knoedt	3w
 Leopold Okulicki	2ǽ
@@ -1114,7 +1113,7 @@ Léopold Servole	3E
 Leopold Sever	3W
 Leopold Seyffert	3p
 Léopold Simoneau	3Om
-Léopold Simons	3Wadpǵ
+Léopold Simons	3Wadp
 Leopold Simony	3r
 Leopold Siținski	3Ĕ
 Leopold Skulski	3cǽ
@@ -1138,7 +1137,7 @@ Léopold Standaert	3E
 Leopold Stanislaus Blotnitzki	3r
 Leopold Stanisław Kronenberg	3Ğ
 Léopold Stapleaux	3W
-Leopold Šťastný	3CEFǭ
+Leopold Šťastný	3CEF
 Leopold Stein	3W
 Leopold Steinbach	3EU
 Leopold Steiner	3pě
@@ -1235,7 +1234,7 @@ Leopold von Rauch	3ĝ
 Leopold von Sacher-Masoch	1Wě
 Leopold von Schlözer	3W
 Leopold von Schrenck|Peter Leopold von Schrenck	3Qcyě
-Leopold von Schroeder	3Wcěǵ
+Leopold von Schroeder	3Wcě
 Leopold von Sonnleithner	3W
 Leopold von Ubisch	3cy
 Leopold von Verschuer	3a
@@ -1259,7 +1258,7 @@ Leopold Welleba	3mps
 Leopold Weninger	3hm
 Leopold Wenzel	3hm
 Leopold Westen	3p
-Leopold Wharton	3adǶ
+Leopold Wharton	3ad
 Leopold Widlizka	3p
 Leopold Wiel	3r
 Leopold Wiener	3s

@@ -1,9 +1,9 @@
 Yahachi Sugisaki	3s
-Yahagi	3ȃ
+Yahagi	3Ȁ
 Yahaira Aguirre	3E
-Yahaira Plasencia	3mǴ
+Yahaira Plasencia	3m
 Yahan Gotō	3W
-Yahata	3ȃ
+Yahata	3Ȁ
 Yahatanishiki Hideo	3E
 Yahatano Heihachirō	3E
 Yahatayama Sadakichi	3E
@@ -43,7 +43,7 @@ Yahia Fofana	2EFgǢǪ
 Yahia Gregni	3E
 Yahia Guidoum	3Ĕ
 Yahia Hussein Abu Tabikh	3E
-Yahia Kébé	3EFǪǮ
+Yahia Kébé	3EFǪ
 Yahia Khiter	3EFǪ
 Yahia Lababidi	3m
 Yahia Mufarrih	3E
@@ -60,7 +60,7 @@ Yahiko Mishima	3EīĮ
 Yahima Ramirez	3E
 Yahima Torres	3a
 Yahir	3amč
-Yahiro	3ȃ
+Yahiro	3Ȁ
 Yahiro Aozora	3a
 Yahiro Kazama	2CaǬǯ
 Yahiro Tomohiro	3m
@@ -86,7 +86,7 @@ Yahor Salabutau	3EN
 Yahor Sharamkou	3EG
 Yahor Shchalkanau	3EN
 Yahor Varapayeu	3E
-Yahor Zubovich	3EFǮ
+Yahor Zubovich	3EF
 Ya Ho Wha 13	3m
 Yahpp	3m
 Yahritza y su Esencia	3m
@@ -101,7 +101,7 @@ Ya-Hui Gao	3cy
 Ya-Hui Zhao	3cy
 Yahumara Neyra	3Eī
 Yahvé Prieto Rodríguez	3EFǦ
-Yahya	3Ȍ
+Yahya	3ȉ
 Yahya Abdul-Mateen II	2arǶ
 Yahya Adl	3Ĕ
 Yahya Ahmad	3EĬ
@@ -122,7 +122,7 @@ Yahya Al-Qarni	3EFǬ
 Yahya al-Qattan	3ě
 Yaḥyá al-Samāwī	3W
 Yahya Al-Shehri	2EFǬǯ
-Yahya al-Shirvani al-Bakubi	3WfǵǼ
+Yahya al-Shirvani al-Bakubi	3WfǼ
 Yahya Alwan	3CEFǬ
 Yahya Al-Witry	3W
 Yahya al-Yazidi	3Wcmǵ
@@ -153,9 +153,9 @@ Yahya de Antioquia|Yahya of Antioch	2Ĕě
 Yahya Defterdar	3W
 Yahya Dhabiani	3EFǬ
 Yahya Dowlatabadi	3Wǵ
-Yahya Efendi	3Wǵ
+Yahya Efendi	3W
 Yahya Ekhou	3W
-Yahya El Hindi	3EFǬǯ
+Yahya El Hindi	3EFǬ
 Yahya El Mashad	3c
 Yahya Elnawasany	3E
 Yahya Gaier	3a
@@ -178,7 +178,6 @@ Yahya ibn Abi Kathir	3c
 Yaḥyā ibn Abī Manṣūr	3ct
 Yahya ibn Adi	3Wf
 Yaḥyá ibn al-Ḥusayn Ibn al-Qāsim	3ě
-Abu Ahmad Monajjem|Yahya ibn al-Munajjim	3Wcǵ
 Abu 'Ali al-Khaiyat|Yaḥyá ibn Ghālib Khayyāṭ	3c
 Yaḥyā Ibn-Ḥakam al-Ġazāl	3Wǵ
 Yaḥyá ibn Ḥamzah	3c
@@ -187,7 +186,7 @@ Yahya ibn Jarir	3WfĔ
 Yahya Ibn Khaldun	3ě
 Yahya ibn Mahmud al-Wasiti	3p
 Yaḥyá ibn Muḥammad Shāwī	3c
-Yahya ibn Sa'dun	3Wcmǵ
+Yahya ibn Sa'dun	3Wcm
 Iáia ibne Salama Alcalbi|Yahya ibn Salama al-Kalbi	3ĝ
 Yahya ibn Umar al-Lamtuni	3ĝ
 Yahya ibn Yahya al-Ghassani	3c
@@ -204,7 +203,7 @@ Yahya Kabi	3EFǬ
 Yahya Kalley	3EF
 Yahya Karimov	3c
 Yaḥyá Kāẓim al-Sulṭānī	3W
-Yahya Kemal Beyatlı	2Wǵ
+Yahya Kemal Beyatlı	2W
 Yahya Khan	1Eĝ
 Yahya Khormi	3EFǬ
 Yahya Kılıç	3d
@@ -212,7 +211,7 @@ Yahya Kurtkaya	3W
 Yahya Mahayni	3a
 Yaḥyá Maḥmūd Bin Junaid	3W
 Yahya Manneh	3C
-Yahya Mardanshahi	3mǴ
+Yahya Mardanshahi	3m
 Yahya Merchant	3r
 Yahya Michot	3W
 Yahya Mir Alam	3W

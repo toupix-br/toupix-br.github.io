@@ -1,10 +1,10 @@
-Borg	3ȏ
+Borg	3Ȍ
 Borgar Haug	3E
 Borgar Hauglid	3p
 Borgar Velta	3EF
-Borgato	3ȁ
-Borgdís	3ȏ
-Børge	2ȅȉȏ
+Borgato	3Ǿ
+Borgdís	3Ȍ
+Børge	2ȂȆȌ
 Børge Andersen	3EX
 Børge Andreassen	3E
 Børge Angell-Petersen	3Eī
@@ -36,7 +36,7 @@ Børge Hernes	3EF
 Børge Holm	3EU
 Børge Høst	3d
 Børge Hougaard	3ES
-Børge Houmann	3Wǵ
+Børge Houmann	3W
 Børge Hovedskou	3ps
 Børge Hylle	3EF
 Børge Ishøy	3s
@@ -49,10 +49,10 @@ Børge Kaas Andersen	3ES
 Børge Krogh	3EU
 Börge Krüger	3a
 Børge Larsen	3Eī
-Borgelt	3Ȃ
+Borgelt	3ǿ
 Børge Lund	3E
 Børge Madsen	3W
-Börgemann	3Ȃ
+Börgemann	3ǿ
 Børge Mathiesen	3EFǛ
 Børge Minerth	3EG
 Børge Moi Nilsen	3C
@@ -71,7 +71,7 @@ Børge Petersen-Øverleir	3mu
 Børge Pettersen	3EĬ
 Börge Pettersson	3cy
 Børge Poscholan Kofod	3cy
-Börger	3Ȃ
+Börger	3ǿ
 Børge Raahauge Nielsen	3ES
 Børge Ralov	3n
 Børge Rammeskow	3r
@@ -81,28 +81,28 @@ Børge Riisbrigh	3f
 Børge Ring	3Wdm
 Børge Roger Henrichsen	3mĨ
 Børge Rømma	3m
-Borgers	3ȂȆȉ
-Borgersen	3ȉ
+Borgers	3ǿȃȆ
+Borgersen	3Ȇ
 Borger Thomas	3EFg
 Børge Saxil Nielsen	3EĬ
 Borges de Barros	3ı
 Borges de Medeiros	3ĳ
-Borgese	3ȁ
+Borgese	3Ǿ
 Børge Skogvoll	3EF
 Børge Skråmestø	3W
 Børge Skrydstrup	3E
 Børge Sørensen-Sornum	3p
 Børge Søvik	3E
 Børge Stuckenberg	3p
-Børge Thorlacius	3Wcěǵ
+Børge Thorlacius	3Wcě
 Børge Thorup	3EF
 Børge Wagner	3hm
-Borggreve	3Ȃ
+Borggreve	3ǿ
 Borghese di Piero Borghese	3p
 Borghesia	3mċ
-Borghetti	3ȁ
+Borghetti	3Ǿ
 Borghetto	3EFǤ
-Borghi	3ȁ
+Borghi	3Ǿ
 Borghild Aasen	3E
 Borghild Arnér	3m
 Borghild Arnesen	3p
@@ -119,21 +119,21 @@ Borghild Ouren	3E
 Borghild Røed Lærum	3p
 Borghild Rud	3p
 Borghild Synnæs	3r
-Borghildur	3ȏ
+Borghildur	3Ȍ
 Borgie Hermida	3EK
-Borgioli	3ȁ
-Borgmann	3Ȃ
+Borgioli	3Ǿ
+Borgmann	3ǿ
 Borgne	3m
-Borgný	3ȏ
+Borgný	3Ȍ
 Borgny Dam-Nielsen	3W
 Borgny Hammer	3a
-Borgognone	3ȁ
-Borgognoni	3ȁ
-Borgþór	3ȏ
-Borgþóra	3ȏ
-Borgowiec	3ȇ
-Borgrún	3ȏ
-Borgström	3ȉ
-Borgudd	3ȉ
-Borguet	3Ȇ
+Borgognone	3Ǿ
+Borgognoni	3Ǿ
+Borgþór	3Ȍ
+Borgþóra	3Ȍ
+Borgowiec	3Ȅ
+Borgrún	3Ȍ
+Borgström	3Ȇ
+Borgudd	3Ȇ
+Borguet	3ȃ
 Borgwall Skaugen	3d

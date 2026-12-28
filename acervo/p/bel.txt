@@ -30,17 +30,17 @@ Béla Bacsó	3Wf
 Bela Badea	3EX
 Béla Bajnok	3s
 Béla Bakacsi	3m
-Béla Bakkay	3Wǵ
+Béla Bakkay	3W
 Béla Bakó	3EFg
 Béla Bakos	3r
 Béla Bakosi	3Eī
 Béla Balás	3W
 Béla Balassa	3EFěǽ
 Béla Balázs	2Wcdfměǵ
-Béla Bálint	3WaĔǵ
+Béla Bálint	3WaĔ
 Béla Balla	3p
 Béla Balog	3p
-Béla Balogh	2EFWacděǭ
+Béla Balogh	2EFWacdě
 Béla Bamberger	3ě
 Béla Bán	3p
 Béla Bánáti	3r
@@ -72,7 +72,7 @@ Béla Belicza	3E
 Béla Béll	1c
 Béla Benczúr	3r
 Béla Benedikty	3W
-Béla Bercsényi	3Waǵ
+Béla Bercsényi	3Wa
 Béla Berentz	3EP
 Bela Berger	3EX
 Béla Berki	3m
@@ -86,7 +86,7 @@ Béla Bobory	3EF
 Béla Bódi	3ct
 Bela Bodnar	3Ecy
 Béla Bodó	3EWī
-Béla Bodonyi	3CEFaǮ
+Béla Bodonyi	3CEFa
 Béla Bodor	3W
 Béla Bohus	3Ĕ
 Béla Bojta	3EX
@@ -210,7 +210,7 @@ Béla Füredi	3a
 Béla Gaál	3Wadǵ
 Béla Gábor	1EF
 Béla Gabor Lenz	3a
-Béla Gádor	3Wǳ
+Béla Gádor	3W
 Béla Gados	3a
 Béla Gál	3CEF
 Béla Galgóczy	3cy
@@ -275,7 +275,7 @@ Belahy Bezabh	3E
 Bélaïd Aït Ali	3W
 Belaid El Akkaf	3Wmē
 Belaïd Hamidi	3EFǪ
-Béla Illés	2EFWǯ
+Béla Illés	2EFW
 Béla Imecs	3W
 Béla Imets	3W
 Bela Imre	3E
@@ -289,7 +289,7 @@ Béla Iván	1c
 Béla Ivanovszky	3EF
 Béla Iványi	3Ĕě
 Béla Iványi Grünwald	3p
-Belaj	3ȇ
+Belaj	3Ȅ
 Béla Jáki	3a
 Béla Jámbor	3cy
 Béla Jancsó	3WpĔ
@@ -314,7 +314,7 @@ Béla Juhos	3f
 Béla Julesz	3cyě
 Béla Just	3W
 Béla Juszkó	3Wp
-Belak	3ȇ
+Belak	3Ȅ
 Béla Kádár	3pě
 Béla Kálló	3a
 Béla Kállói	3CEF
@@ -356,7 +356,7 @@ Béla Köllő	3a
 Béla Kölönte	3ě
 Béla Kolos Mangold	3e
 Béla Komjádi	3E
-Béla Kondor	3Wpǵ
+Béla Kondor	3Wp
 Béla Konrád	1p
 Béla Kontuly	3p
 Béla Köpeczi	3ě
@@ -382,7 +382,7 @@ Béla Kuhárszki	3EFǮ
 Béla Kulcsár	3p
 Béla Kuthy Krimszky	3a
 Be'lal	3E
-Belal Abduldaim	3EFǬǭ
+Belal Abduldaim	3EFǬ
 Belal Abu Saman	3E
 Belal Ahmed	3d
 Béla Lajta	3r
@@ -396,7 +396,7 @@ Belal Attia	3EFǪ
 Béla Lattmann	3muĩ
 Béla Laufer	3EG
 Béla Lázár	3W
-Belal Chowdhury	3Wǵ
+Belal Chowdhury	3W
 Béla Lederer	3ě
 Belal Enaba	3E
 Béla Lénárd	3a
@@ -440,7 +440,7 @@ Béla Maresch	3a
 Béla Mária	1WĔ
 Béla Máriás	3Wmpǵ
 Béla Máriássy	3ě
-Béla Markó	1Wǵ
+Béla Markó	1W
 Béla Markup	3s
 Béla Maróti	3EF
 Béla Marschalkó	3r
@@ -487,7 +487,7 @@ Béláné Sásdy-Schack|Sásdy-Schack, Béláné	3W
 Béla Neufeld	3WĔě
 Béla Neÿ	3r
 Bel'ange Epako	3EFǪ
-Belanger	3Ȅ
+Belanger	3ȁ
 Belan Khamchiev	3ě
 Béla Nógrádi	3W
 Béla Noszál	3c
@@ -542,7 +542,7 @@ Béla Pozsár	3cy
 Béla Purjesz	3Ĕ
 Béla Pusztai	3Wa
 Béla Quartet	3m
-Belar	3ȇ
+Belar	3Ȅ
 Béla Rácz	3EFm
 Béla Radics	3m
 Béla Radnai	3s
@@ -552,8 +552,8 @@ Běla Raichlová	3W
 Béla Rajki	3EN
 Béla Rákosi	3Ĕ
 Béla Rapos	3EFg
-Belardi|Balardi	3ȁ
-Belardina	3ȍ
+Belardi|Balardi	3Ǿ
+Belardina	3Ȋ
 Béla Rebró	3CEF
 Béla Reinbold	3cyĔ
 Béla Reinitz	3m
@@ -601,9 +601,9 @@ Béla Schäffer|Adalbert Schäffer	3p
 Béla Scheffler	3r
 Béla Schmidt	1Ĕ
 Béla Schwalm	3E
-Belasco	3ȅ
+Belasco	3Ȃ
 Béla Sebe	3cy
-Béla Sebestyén	3CEFǯ
+Béla Sebestyén	3CEF
 Bela Šefer	3EF
 Béla Serestély	3W
 Bela Shende	3am
@@ -692,8 +692,8 @@ Béla Turpinszky	3Oam
 Béla Uhlyárik	3W
 Béla Uitz	3p
 Béla Ujvári	3W
-Beļaunieks	3ȇ
-Belaunzarán	3ȅ
+Beļaunieks	3Ȅ
+Belaunzarán	3Ȃ
 Béla Vágó	3adě
 Béla Vajda	3Wd
 Béla Váli	3W
@@ -715,7 +715,7 @@ Béla Virág	3EF
 Béla Viskolcz	3c
 Béla Vizkelety	3p
 Béla Vizvári	3ct
-Béla Volentik	3CEFǯ
+Béla Volentik	3CEF
 Béla von Brandenstein	3f
 Béla von Darányi	3E
 Béla von Kehrling	3EFTǭ
@@ -730,7 +730,7 @@ Béla Weisz	3d
 Béla Weress	3W
 Bela Winkens	3a
 Béla Würtzler	3m
-Belay	3Ȇ
+Belay	3ȃ
 Belay Assefa	3Eī
 Belay Defabachew	3cy
 Belayneh Densamo	3Eī
@@ -756,10 +756,10 @@ Bel Borba	3bps
 Belbury Poly	3m
 Belcampo	3WĔ
 Bel Canto	3m
-Belcastro	3ȁ
-Bełch	3ȇ
-Belcher	3ȂȄ
-Belchier	3Ȅ
+Belcastro	3Ǿ
+Bełch	3Ȅ
+Belcher	3ǿȁ
+Belchier	3ȁ
 Belchior Camuanga	3E
 Belchior da Fonseca	3p
 Belchior de Matos	3p
@@ -769,15 +769,15 @@ Belchior Paulo	3p
 Belchior Pinheiro de Oliveira	3ĳ
 Belchior Tekateka	3m
 Belcho Goranov	3E
-Belčič	3ȇ
+Belčič	3Ȅ
 Belçim Bilgin	3a
-Belda	3ȅ
+Belda	3Ȃ
 Beldam Painter	3pǻ
 Beldemónio	3W
 Belden Bullock	3m
 Belden Hill	3EĮ
-Beldi	3ȇ
-Beldie	3ȇ
+Beldi	3Ȅ
+Beldie	3Ȅ
 Beldina Nyadwe	3m
 Beldina Odenyo Onassis	3m
 Beldine Odemba	3C
@@ -785,11 +785,11 @@ Belding Hibbard Scribner	3cĔ
 Beldon Leonard	3hm
 Beldo Rywllon Abreu Ferreira	3cky
 Belduchi Gawaszeliszwili	3E
-Belea	3ȇ
+Belea	3Ȅ
 Bele Bachem	3Wp
-Belec	3ȇ
+Belec	3Ȅ
 Béle Fappani	3E
-Belei	3ȇ
+Belei	3Ȅ
 Belek Soltonoev	3Wěǵ
 Belem Guerrero	3EĬ
 Belem Rodríguez Mora	3m
@@ -815,7 +815,7 @@ Belén Caccia	3a
 Belén Carmona	3W
 Belén Casetta	3E
 Belén Castro	3cltě
-Belén Chavanne	3aǴ
+Belén Chavanne	3a
 Belén Constenla	3a
 Belén Cruz	3EFajǫǬ
 Belén Cuesta	2a
@@ -825,7 +825,7 @@ Belén Diaz	3EN
 Belén Dreik	3m
 Belén Écija	3a
 Belén Esteban	3a
-Belén Fabra	3aǴ
+Belén Fabra	3a
 Belén Feliú	3W
 Belén Fernández	3E
 Belén Fernández Hernández	3W
@@ -833,7 +833,6 @@ Belén Franch Gras	3cl
 Belén Fritzsche	3Eī
 Belén Funes	3d
 Belén Gache	3W
-Belen Galarraga	3Ǵ
 Belén García	3EP
 Belén Garijo	3Ĕ
 Belen Gettwart	3E
@@ -841,11 +840,11 @@ Belén Gómez Navarro	3r
 Belén Gómez Pardo	3cy
 Belén González	3s
 Belén Gopegui	3W
-Belenguer	3ȅ
+Belenguer	3Ȃ
 Belén Huarte Nagore	3W
 Belén Iglesias	3E
 Belen Kock-Marchena	3W
-Belenky	3ȇ
+Belenky	3Ȅ
 Belén Lobo	3n
 Belén López	3EaĬ
 Belén López Peiró	3W
@@ -870,7 +869,7 @@ Belén Recio	3E
 Belén Riquelme	3adm
 Belén Rodríguez	2EaǴ
 Belén Rodríguez González	3s
-Belén Rueda	2aǴ
+Belén Rueda	2a
 Belen Sánchez	3Eps
 Belén Sánchez Picorelli	3E
 Belén Scalella	3am
@@ -881,28 +880,28 @@ Belén Taborda	3EFjĦǤ
 Belen Thomas	3m
 Belen Urutxurtu	3ms
 Belén van den Broek	3E
-Beler	3Ȃ
+Beler	3ǿ
 Beles Adam	3a
 Belesys	3ǻ
 Belete Assefa	3Eī
-Beletsky	3ȇ
-Beleuță	3ȇ
-Belēvičs	3ȇ
+Beletsky	3Ȅ
+Beleuță	3Ȅ
+Belēvičs	3Ȅ
 Bele Višnje	3m
 Bele vrane	3m
-Beleznai	3ȇ
+Beleznai	3Ȅ
 Belfast Food	3m
 Belfegore	3m
-Belford	3Ȅ
+Belford	3ȁ
 Belford Hendricks	3hmĨ
 Belford Lawson, Jr.	3EĪ
 Belford West	3EĪ
-Belforti	3ȁ
+Belforti	3Ǿ
 Belfu Benian	3a
 Belgacem Bouguenna	3m
 Belgacem Filah	3E
 Belgacem Gammougui	3E
-Belger	3Ȃ
+Belger	3ǿ
 Belgheis Soleimani	3W
 Belgian Asociality	3mċ
 Bélgica|Belgium	1Ğ
@@ -930,38 +929,38 @@ Belhe Zaimoğlu	3a
 Belial	3m
 Beliana	3OmpĨ
 Belibni	2ǻ
-Belič	3ȇ
-Beličič	3ȇ
-Belicza	3ȇ
-Beliczey	3ȇ
+Belič	3Ȅ
+Beličič	3Ȅ
+Belicza	3Ȅ
+Beliczey	3Ȅ
 Believe Munongo	3EFǢ
 Believer	3m
-Beligan	3ȇ
+Beligan	3Ȅ
 Beliğ Beler	3ET
 Beligh Ismail|Beliğ İsmail	3W
 Beligh Mehmed Emin	3W
 Beligto Tsynguyev	3E
 Belik Galanov	3EU
-Belikov	3ȇ
-Belikova	3ȇ
+Belikov	3Ȅ
+Belikova	3Ȅ
 Belikto Tsyrempilov	3E
-Belilde	3ȍ
+Belilde	3Ȋ
 Beli Lukaj	3EF
 Belime	3m
 Belin	3ps
-Belina	3mėȍ
+Belina	3mėȊ
 Belina Larica	3E
 Belina Nasra Mohamed-Ali	3a
 Belina von Krosigk	3cl
 Belinda Peregrín|Belinda	2ačķ
-Belinda	3ȏ
+Belinda	3Ȍ
 Belinda Alexandra	3W
 Belinda Allison	3EĬ
 Belinda Archer	3EG
 Belinda Balaski	3aǷ
 Belinda Barasa	3EV
 Belinda Baudin	3E
-Belinda Bauer	3WaněǴǷ
+Belinda Bauer	3WaněǷ
 Belinda Bedekovic	3m
 Belinda Bellville	3e
 Belinda Binkley	3E
@@ -1035,7 +1034,7 @@ Belinda Okoth	3EK
 Belinda Olsson	3W
 Belinda Owino	3a
 Belinda Owusu	3a
-Belinda Panelo	3aǴ
+Belinda Panelo	3a
 Belinda Pellow	3cly
 Belinda Phillips	3EN
 Belinda Potts	3Ǵ
@@ -1075,7 +1074,7 @@ Belini Meurer	3ĳ
 Belio	3p
 Bélisaire Ledain	3ě
 Belisa Mang	3m
-Belisaria	3ȍ
+Belisaria	3Ȋ
 Belisa Ribeiro	3Ĳ
 Belisario Acquaviva	3W
 Belisario Agulla	3E
@@ -1113,12 +1112,12 @@ Belita Moreno	3aǷ
 Belita Palma	3m
 Belita Woods	3m
 Belivaldo Chagas Silva	3ĳ
-Béliveau	3Ȇ
+Béliveau	3ȃ
 Beliz Başkır	3EV
 Belize Pombal	3İ
 Beliz Güçbilmez	3W
-Beljakow|Belyakov	3ȇ
-Belk	3ȂȄȆȇ
+Beljakow|Belyakov	3Ȅ
+Belk	3ǿȁȃȄ
 The Belka	3mċ
 Belka Beleva	3a
 Belkacem Babaci	3Wě
@@ -1134,13 +1133,13 @@ Belkaïd Belahouel	3EFǪ
 Belkassem ben Sedira	3W
 Belka Tobis	3m
 Bel Kaufman	2W
-Belke	3Ȃ
+Belke	3ǿ
 Belketre	3m
-Belkevich|Belkevich/Belkevych	3ȇ
-Belkevičius	3ȇ
+Belkevich|Belkevich/Belkevych	3Ȅ
+Belkevičius	3Ȅ
 Belkheir Hammouti	3c
 Belkhir Mounir	3E
-Belkin	3ȇ
+Belkin	3Ȅ
 Belkis Aquino	3EK
 Belkis Concepción	3m
 Belkis Cuza Malé	3Wp
@@ -1149,7 +1148,7 @@ Belkis Martínez	3E
 Belkis Milanés	3Eī
 Belkis Rodríguez	3ET
 Belkiss Adrover Feliz de Cibrán	3s
-Belková	3ȇ
+Belková	3Ȅ
 Bel Kowarick	3İ
 Belkıs Akkale	3am
 Belkıs Aran	3m
@@ -1162,8 +1161,8 @@ Belkıs Zehra Kaya	3E
 Bel Kutner	3İ
 Belkys Larcher de Tejeda	3W
 Belkys Mota	3EN
-Bell	3mȂ
-Bella	2EFamĒǒǤǴȅȍ
+Bell	3mǿ
+Bella	2EFamĒǒǤȂȊ
 Bella Abramowna Subbotowskaja|Bella Subbotovskaya	3clt
 Bella A. Burnasheva	3cl
 Bella Agossou	3a
@@ -1174,7 +1173,6 @@ Bella Alten	3Om
 Bella Alubo	3m
 Bella Andersson	3EFj
 Bella Andre	3W
-Bella Ariel	3Ǵ
 Bella Armstrong	3E
 Bella Astillah	3am
 Bella Awa Gassama	3a
@@ -1196,11 +1194,11 @@ Bella Bixby	3EFgjǬ
 Bella Bordy	3an
 Bella Bruck	3a
 Bella Brzel	3ps
-Bella Burge	3amǳ
+Bella Burge	3am
 Bella Camero	3İ
 Bella Campos	3İ
 Bella Carmelo	3ĳ
-Bellach	3Ȃ
+Bellach	3ǿ
 Bella Cheng	3a
 Bella Clara Ventura	3W
 Bella Cortez	3a
@@ -1224,7 +1222,7 @@ Bella Fanale	3E
 Bella Tabak Feldman|Bella Feldman	3s
 Bella Ferraro	3m
 Bella & Filippa	3m
-Bellaflor	3ȅ
+Bellaflor	3Ȃ
 Bella Flores	3a
 Bella French Swisher	3W
 Bella Freud	3e
@@ -1254,16 +1252,15 @@ Bella James	3E
 Bella Japoshvili	3cy
 Bella Jarrett	3Wa
 Bella Jasper	3Om
-Bellak	3ȇ
+Bellak	3Ȅ
 Bella Kalyada	3Om
 Bellakath	3mč
 Bella Kay	3m
 Bella Kenworthy	3ES
 Bella Keshk	3a
-Bella Khann	3ǲ
 Bella Klyuyeva	3W
 Bella Kőszegi	3p
-Bella Kuku Tanesia	3aǲ
+Bella Kuku Tanesia	3a
 Bella Lam	3a
 Bella La Rosa	3Ǵ
 Bella Li	3W
@@ -1288,18 +1285,18 @@ Bellamkonda Venkateswarlu	3s
 Bella Morte	3mċ
 BELLA Murekatete	3EK
 Bella Murphy	3a
-Bellamy	3ĚȄ
+Bellamy	3Ěȁ
 Bellamy Bach	3W
 The Bellamy Brothers	3m
 Bellamy Young	2amǷ
 Bella Nagy	3a
 Bella Nazari	3am
-Bellandi	3ȁ
+Bellandi	3Ǿ
 Bellando Belandi	3r
 Bella Neri	3a
 Bella Neuspiel	3a
-Bellange	3Ȇ
-Bellanger	3Ȇ
+Bellange	3ȃ
+Bellanger	3ȃ
 Bella Nogueira	3m
 Bellan Roos	3a
 Bella Nusueva	3E
@@ -1328,7 +1325,7 @@ Bella Santiago	3m
 Bella Saphira	3a
 Bella Sember	3EFjǬ
 Bella S. Galil	3cly
-Bella Shepard	3aǴ
+Bella Shepard	3a
 Bella Shmurda	3m
 Bella Shofie	3a
 Bella Shteinbuk	3mĨ
@@ -1347,7 +1344,6 @@ Bella Szwarcman-Czarnota	3f
 Bella Tanai	3a
 Bélla Tassi	3a
 Bella Taylor Smith	3m
-Bella Thorne	1Ǵ
 Bellatrix Serra	3aİ
 Bella Tsoneva	3a
 Bella Ulanovskai︠a︡	3W
@@ -1358,7 +1354,6 @@ Bella Vogel	3E
 Bella Wagner	3Wm
 Bella Wajnberg	3a
 Bella Waldritter	3Oam
-Bella Wei	3Ǵ
 Bella Weitzner	3c
 Bella Wu	3a
 Bella Ysmael	3Ǵ
@@ -1371,7 +1366,7 @@ Bell Biv DeVoe	3m
 Bell, Book & Candle	3m
 Bellchambers	3E
 Bell Clavelli de Oliveras	3W
-Belle	3mĒȂȄȆ
+Belle	3mĒǿȁȃ
 Belle 9ice	3Wam
 Belle Adair	3a
 Belle Amie	3m
@@ -1391,12 +1386,11 @@ Belle Burden	3W
 Belle Caldwell Culbertson	3W
 Belle C. Greene	3W
 Belle Chen	3mĨ
-Belle Cheung	3Ǵ
 Belle Chrystall	3a
 Belle Chuo	3aǴ
 Belle Cole	3Om
 Bellecour	3a
-Bellecourt	3Ȇ
+Bellecourt	3ȃ
 Belle Cramer	3p
 Belle Damodara Shenoy	3cy
 Belle Daube	3a
@@ -1407,10 +1401,10 @@ Belle De Z	3m
 Belle du Berry	3am
 Belle Elmore	3a
 Belle Epoque	3m
-Bellefeuille	3Ȇ
+Bellefeuille	3ȃ
 Bellefire	3m
 The Belle Game	3m
-Bellegarde	3Ȇ
+Bellegarde	3ȃ
 Belle Gold	3a
 Belle Gonzalez	3m
 Belle Gordon	3EU
@@ -1418,7 +1412,7 @@ Belle Grand Fille	3m
 Belle Harpster Hartness	3W
 Belle Highwalking	3W
 Belle Hunt Shortridge	3W
-Bellei	3ȁ
+Bellei	3Ǿ
 Belle Kellogg Towne	3W
 Belle Kendrick Abbott	3W
 Belle Kinney Scholz	3s
@@ -1426,27 +1420,27 @@ Belle K. Maniates	3W
 Belle Kreilssamner	3a
 Bell Elliott Palmer	3W
 Belle L. Pettigrew	3W
-Bellem	3Ȃ
-Bellemare	3Ȇ
-Belle Mariano	3amǴ
-Bellemer	3Ȃ
+Bellem	3ǿ
+Bellemare	3ȃ
+Belle Mariano	3am
+Bellemer	3ǿ
 Belle Mitchell	3aǷ
-Bellemo	3ȁ
+Bellemo	3Ǿ
 Belle Monappa Hegde	3Ĕ
 Belle Montrose	3aǷ
 Belle Moore	3EN
 Belle Moses	3W
 Belle Moskowitz	3a
-Bellenger	3Ȇ
+Bellenger	3ȃ
 Belle Pérez	3mĒ
 Bellepop	3m
-Beller	3Ȃ
+Beller	3ǿ
 Bellerby Lowerison	3c
 Belle R. Harrison	3W
-Belleri	3ȁ
-Bellermann	3Ȃ
+Belleri	3Ǿ
+Bellermann	3ǿ
 Belle Robertson	3Eĭ
-Bellerofonte Castaldi	3Wmǵ
+Bellerofonte Castaldi	3Wm
 Bellerophon Painter	3pǻ
 Bellerose	3a
 Belles	3m
@@ -1457,11 +1451,11 @@ Belle Sisoski	3m
 The Belle Stars	3m
 Belle Stewart	3m
 Belle Story	3a
-Bellet	3Ȇ
+Bellet	3ȃ
 Belle Theng	3a
 Belle Thompson	3ET
 Belle Thorne	3am
-Bellett	3Ȅ
+Bellett	3ȁ
 Belletti|Juliano Belletti	2CĲǍǠǭ
 Belle Turnbull	3W
 Belle van Bree	3Wp
@@ -1476,45 +1470,45 @@ Bell Gardens	3m
 Bell Hedqvist	3a
 bell hooks	1Wfǽ
 Bellia E. Emoi	3cly
-Bellido	3ȅ
+Bellido	3Ȃ
 Bellikoth Raghunath Shenoy	3ě
 Belli Lalitha	3m
 Bellina Logan	3aǷ
-Bellincioni	3ȁ
-Belling	3Ȃ
-Bellinger	3Ȃ
-Bellingham	3Ȅ
+Bellincioni	3Ǿ
+Belling	3ǿ
+Bellinger	3ǿ
+Bellingham	3ȁ
 Bellingham Graham	3E
-Bellinghausen	3Ȃ
-Bellini|Hilderaldo Bellini	2mĂĢȀ
+Bellinghausen	3ǿ
+Bellini|Hilderaldo Bellini	2mĂĢ
 Bellino Bellini	3p
-Bellis	3ȏ
-Bellisario	3ȁ
+Bellis	3Ȍ
+Bellisario	3Ǿ
 Bellis Kullman	3cy
-Belliveau	3Ȇ
+Belliveau	3ȃ
 Bell I. Wiley	3ě
-Bellizzi	3ȁ
+Bellizzi	3Ǿ
 Bellky Arizala	3Ǵ
 Bell Lau	3a
-Bellmann	3Ȃ
-Bellmer	3Ȃ
+Bellmann	3ǿ
+Bellmer	3ǿ
 Bell M. Shimada	3cy
 Bell Ngasri	3a
 Bell Niphada	3am
 Bell Nuntita	3Dam
-Bello	3ȁȅȍ
+Bello	3ǾȂȊ
 Bello Babatunde Martins	3EF
 Bello Bako Dambatta	3c
-Bellocchi	3ȁ
-Bellocq	3Ȇ
+Bellocchi	3Ǿ
+Bellocq	3ȃ
 Bellod	3EFǦ
-Bellodi	3ȁ
+Bellodi	3Ǿ
 Bello Figo	3Emǲ
 Bello Lukman	3EF
-Bellomo	3ȁ
+Bellomo	3Ǿ
 Bello Musa Kofarmata	3EFǪ
-Bellon	3Ȃȅ
-Belloni	3ȁ
+Bellon	3ǿȂ
+Belloni	3Ǿ
 Bellonie Chantre	3QWc
 Bello Parga	3ĳ
 Bellor	3p
@@ -1522,16 +1516,16 @@ Bello Razaq	3EFǪ
 Bell Orchestre	3m
 Bellore Sangala	3EN
 Bellor Minigwo Yator	3E
-Bellos	3ȂȄȅȆ
+Bellos	3ǿȁȂȃ
 Bello Sisqo	3m
 Bello Snyder	3EK
-Belloto	3ȅ
-Bellotti	3ȁ
-Bellotto	3ȁ
-Belloubet	3Ȇ
-Bellovics	3ȇ
+Belloto	3Ȃ
+Bellotti	3Ǿ
+Bellotto	3Ǿ
+Belloubet	3ȃ
+Bellovics	3Ȅ
 Bellowhead	3m
-Bellows	3mȄ
+Bellows	3mȁ
 The Bellrays	3m
 Bellring Shoujo Heart	3m
 The Bells	36m
@@ -1540,13 +1534,13 @@ Bells Larsen	3WmĴ
 BellSouth	3Ğ
 Bell & Spurling	3W
 Bell Taylor	1Ĕ
-Bellucci	3Ȅ
+Bellucci	3ȁ
 Belluri Srinivasamurthy	3W
-Belluš	3ȇ
-Belluschi	3ȁ
-Bellusci	3ȁ
-Bellver	3ȅ
-Bellvís	3ȅ
+Belluš	3Ȅ
+Belluschi	3Ǿ
+Bellusci	3Ǿ
+Bellver	3Ȃ
+Bellvís	3Ȃ
 Bell Witch	3m
 Bell X1	3m
 Belly	3m
@@ -1588,59 +1582,59 @@ Belmiro Ribeiro de Morais e Silva	3ĳ
 Belmiro Silva	3EĬ
 belmonde Z	3m
 Belmond Nsumbu Dituabanza	3EF
-Belmondo	3Wmȁ
+Belmondo	3WmǾ
 Belmont	3mċČ
 Belmont Cameli	2a
-Belmonte	3bpȁȄ
-Belmontet	3Ȇ
+Belmonte	3bpǾȁ
+Belmontet	3ȃ
 Bel Mooney	3W
 Belmore Browne	3Qp
-Belnos	3Ȇ
-Bel Nunes	3BEjǴ
-Beloborodov	3ȇ
-Beloborodova	3ȇ
-Beloescu	3ȇ
+Belnos	3ȃ
+Bel Nunes	3BEj
+Beloborodov	3Ȅ
+Beloborodova	3Ȅ
+Beloescu	3Ȅ
 Belo Felix	3m
-Beloglazov	3ȇ
-Bělohoubek	3ȇ
-Bělohradský	3ȇ
+Beloglazov	3Ȅ
+Bělohoubek	3Ȅ
+Bělohradský	3Ȅ
 Belo Kapolka	3EW
-Belokhvostikov	3ȇ
-Belokon	3ȇ
-Belokrylov	3ȇ
-Belokurov	3ȇ
+Belokhvostikov	3Ȅ
+Belokon	3Ȅ
+Belokrylov	3Ȅ
+Belokurov	3Ȅ
 Bel Olid	3Wǵ
 Belo Malaga	3CEF
 Bélone Moreira	3E
-Belonozhkin	3ȇ
+Belonozhkin	3Ȅ
 Belony Dumas	3EFǢ
 Belöp	3m
-Belopavlovič	3ȇ
+Belopavlovič	3Ȅ
 Belo Platno	3m
 Belo Polla	3c
-Beloqui	3ȅ
+Beloqui	3Ȃ
 Belo Redondo	3W
-Belorgey	3Ȇ
+Belorgey	3ȃ
 Belo Rohál	3W
-Beloselskaya	3ȇ
+Beloselskaya	3Ȅ
 Beloslava	3m
 Beloslava Dimitrova	3Wǵ
 Beloslava Krasteva	3EX
 Beloslav Manolov	3E
 Beloslav Riečan	3cmt
-Belotti	3ȁ
+Belotti	3Ǿ
 Belouis Some	3mķ
-Belous	3ȇ
-Belousova	3ȇ
+Belous	3Ȅ
+Belousova	3Ȅ
 Beloved	3mċ
-The Beloved	3mȀ
+The Beloved	3m
 Beloved Enemy	3m
 Belô Velloso	3ĉĸ
-Below	35mȂ
+Below	35mǿ
 Beloya Collin	3p
 Belo Zero	3Rm
-Belozersky	3ȇ
-Belozyorov	3ȇ
+Belozersky	3Ȅ
+Belozyorov	3Ȅ
 Belphoebe	3E
 Bel Powley	2a
 Bel Pozueta	3ě
@@ -1649,10 +1643,10 @@ Balqis al-Mulhim|Belques Melhem	3Wǵ
 Bel-Robertson	3W
 Belsazar Hacquet	3EcyĔ
 Bel Schenk	3W
-Belser	3Ȃ
-Belskaya	3ȇ
-Belsky	3ȇ
-Belson	3Ȅ
+Belser	3ǿ
+Belskaya	3Ȅ
+Belsky	3Ȅ
+Belson	3ȁ
 Belsti Dessalegn	3EF
 Belsy	3m
 Belsy Laza	3E
@@ -1662,23 +1656,23 @@ Beltain Schmid	3E
 Beltelecom	3Ğ
 Bel Tempo	3m
 Belterra	3BE
-Belting	3Ȃ
+Belting	3ǿ
 Belton Cobb	3W
 Belton Johnson	3EĪ
 Belton Richard	3m
 Belton Sutherland	3mu
 Belton Youngblood Cooper	3W
 Beltoon	3m
-Bełtowski	3ȇ
-Beltram	3ȇ
+Bełtowski	3Ȅ
+Beltram	3Ȅ
 Beltrame Feragut	3hm
 Beltramelli Yoshiko Fausta	3m
-Beltrami	3ȁ
-Beltramini	3ȁ
-Beltramo	3ȍ
-Beltrán	3Ȏ
+Beltrami	3Ǿ
+Beltramini	3Ǿ
+Beltramo	3Ȋ
+Beltrán	3ȋ
 Beltrán Arbeleche	3r
-Beltrand	3Ȇ
+Beltrand	3ȃ
 Beltrán de Albuquerque	3E
 Beltrán de Cetina	3Q
 Beltrán de La Cueva|Beltrán de la Cueva, 1st Duke of Alburquerque	3ĝ
@@ -1688,13 +1682,13 @@ Beltrán Ortega	3E
 Beltrán Pagola	3mĨ
 Beltrán Pérez	3EĮ
 Beltrán Skármeta Boisier	3W
-Beltre	3ȅ
-Beltsov	3ȇ
+Beltre	3Ȃ
+Beltsov	3Ȅ
 Beltuner	3Ā
 Beltus Nonleh	3E
 Beltyukova Svetlana	3cl
-Beltz	3Ȃ
-Beltzer	3Ȃ
+Beltz	3ǿ
+Beltzer	3ǿ
 Beluga	3ǲ
 Belu Lucius	3aǲǳ
 Belur Ravi	3E
@@ -1704,28 +1698,28 @@ Belu Simion Fainaru	3s
 Beluš Jungić	3m
 Belus Prajoux	3ET
 Belus Smawley	3EK
-Belux Bukasa Kasongo	3EFǪǭǯ
+Belux Bukasa Kasongo	3EFǪ
 Belu Zilber	3ě
 Belva Davis	3W
 Belva Gaertner	3m
 Belva Plain	3Wě
-Belvaux	3Ȇ
+Belvaux	3ȃ
 Belve Bean	3EĮ
 Belvedere	3mċ
 Belville Robert Pepper	3am
 Belvina Mouyamba	3E
-Bely	3ȇ
-Belyaeva	3ȇ
+Bely	3Ȅ
+Belyaeva	3Ȅ
 Belyaev, Nikolai Alekseevich	3EU
-Belyankin	3ȇ
+Belyankin	3Ȅ
 Belyay Bekyashev	3EF
-Belyayev	3ȇ
+Belyayev	3Ȅ
 Bely Basarte	3m
-Belyea	3Ȇ
-Belykh	3ȇ
+Belyea	3ȃ
+Belykh	3Ȅ
 Belyse Ininahazwe	3CEFjǪ
-Belz	3Ȃ
+Belz	3ǿ
 Bel Zaballa	3W
 Belzebubs	3m
-Belzer	3Ȃ
+Belzer	3ǿ
 Bel Zimmerman	3EV

@@ -1,8 +1,8 @@
-G.NA	2amĒǴȏ
+G.NA	2amĒǴȌ
 Gnac	3m
 G Nachiyar	3clĔ
-Gnädig	3Ȃ
-Gnadl	3Ȃ
+Gnädig	3ǿ
+Gnadl	3ǿ
 Gneu|Gnaeus	3p
 Cneu Afrânio Dexter|Gnaeus Afranius Dexter	3ǻ
 Cneu Árrio Áugure|Gnaeus Arrius Augur	3ǻ
@@ -26,7 +26,7 @@ Gnaeus Cornelius Lentulus	3ǻ
 Cneu Cornélio Lêntulo Áugure|Gnaeus Cornelius Lentulus Augur	3ǻ
 Cneu Cornélio Lêntulo Clodiano|Gnaeus Cornelius Lentulus Clodianus	3ǻ
 Gnaeus Cornelius Lentulus Clodianus	3ǻ
-Cneu Cornélio Lêntulo Getúlico|Gnaeus Cornelius Lentulus Gaetulicus	3Wǵǻ
+Cneu Cornélio Lêntulo Getúlico|Gnaeus Cornelius Lentulus Gaetulicus	3Wǻ
 Gnaeus Cornelius Lentulus Gaetulicus	3ǻ
 Gnaeus Cornelius Merula	3ǻ
 Gnaeus Cornelius Pulcher	3ǻ
@@ -34,7 +34,7 @@ Cneu Cornélio Cipião Asina|Gnaeus Cornelius Scipio Asina	2ǻ
 Cneu Cornélio Cipião Calvo|Gnaeus Cornelius Scipio Calvus	2ǻ
 Cneu Cornélio Cipião Híspalo|Gnaeus Cornelius Scipio Hispallus	3ǻ
 Gnaeus Cornelius Scipio Hispanus	3ǻ
-Domício Afer|Gnaeus Domitius Afer	3Wǵǻ
+Domício Afer|Gnaeus Domitius Afer	3Wǻ
 Cneu Domício Enobarbo|Gnaeus Domitius Ahenobarbus	2ǻ
 Cneu Domício Ahenobarbo|Gnaeus Domitius Ahenobarbus	3ǻ
 Gnaeus Domitius Ahenobarbus	3ǻ
@@ -62,7 +62,7 @@ Cneu Mânlio Vulsão|Gnaeus Manlius Vulso	2ǻ
 Gnaeus Marcius	3E
 Caio Márcio Coriolano|Gnaeus Marcius Coriolanus	2ǻ
 Gnaeus Matius	3Wǵ
-Cneu Névio|Gnaeus Naevius	2Wǵǻ
+Cneu Névio|Gnaeus Naevius	2Wǻ
 Cneu Octávio|Gnaeus Octavius	2ǻ
 Cneu Otávio|Gnaeus Octavius	3ǻ
 Gnaeus Octavius	3ǻ
@@ -95,7 +95,7 @@ Gnags	36m
 Gnahoré Jimmy	3m
 Gnama Akaté	3EFǪ
 Gnamien Nehemie N'Goran	3Eī
-Gnamuš	3ȇ
+Gnamuš	3Ȅ
 Gnanakoothan	3Wǵ
 Gnanananda Giri	3f
 Gnanananda Kavi	3Wǵ
@@ -105,7 +105,7 @@ Gnanaselvan Melvinselvan	3cy
 Gnaneshwara Rao	3E
 Gnangoro Bouare Samake	3EFǦ
 Gnani Sankaran	3W
-Gnant	3Ȃ
+Gnant	3ǿ
 G. Naresh Patwari	3c
 Gnarkill	3mċ
 Gnarls Barkley	2m
@@ -117,8 +117,8 @@ Gnassingbé Eyadéma|Étienne Gnassingbé Eyadéma	2Ǻ
 Gnathaena	3ǻ
 Gnathon of Dipaea	3EU
 Gnato Gbala	3EFǪ
-Gnatowski	3ȇ
-Gnatyshin	3ȇ
+Gnatowski	3Ȅ
+Gnatyshin	3Ȅ
 Gnawa Diffusion	3māċ
 Gnawi	3m
 Gnaw Their Tongues	3m
@@ -129,29 +129,29 @@ G. N. Caswell	3E
 Gəncəli Gənciyev	3c
 GND	3Đ
 G. N. Devy	3Wcě
-Gnecco	3ȅ
-Gneco	3ȁ
-Gneist	3Ȃ
-Gneisti	3ȏ
+Gnecco	3Ȃ
+Gneco	3Ǿ
+Gneist	3ǿ
+Gneisti	3Ȍ
 Gnel Grigoryan	3ě
 Gnel Medzhlumyan	3E
 Gnelo|Gnel of Armenia	3ǻ
-Gneo	3ȍ
+Gneo	3Ȋ
 Gneomar Ernst von Natzmer	3W
 Gneshwar Naveen	3E
 Gnesippus	3Wǵ
-Gnestadius	3ȉ
+Gnestadius	3Ȇ
 Gnesta-Kalle	3m
-Gnevushev	3ȇ
-Gnevyshev	3ȇ
-Gnezda	3ȇ
+Gnevushev	3Ȅ
+Gnevyshev	3Ȅ
+Gnezda	3Ȅ
 G.N. Georgano	3ě
 G. N. Glasoe	3c
 G.N. Gudkova	3cly
 G.N. Hariharan	3cy
 Gnidrolog	3m
-Gniewkowska	3ȇ
-Gniewosz	3ȇ
+Gniewkowska	3Ȅ
+Gniewosz	3Ȅ
 Gnile duše	3ċ
 Gnima Faye	3Eī
 Gnima Touré	3Eī
@@ -164,7 +164,7 @@ GNL Zamba	3am
 G. N. Malviya	3Ĕ
 Gnohere Krizo	3EFǪ
 Gnohere Sery	3EU
-Gnoiński	3ȇ
+Gnoiński	3Ȅ
 gnom	3m
 Gnome	3m
 Gnonnas Pedro	3m
@@ -182,8 +182,8 @@ G. N. R. Kumaravelan	3d
 G.N. Sahasrabudhe	3W
 G.N. Saibaba	3W
 Gnučči	3m
-Gnúpur	3ȏ
+Gnúpur	3Ȍ
 G. N. Uspenskai︠a︡	3r
 George Neville Watson|G. N. Watson	3ct
-Gnýr	3ȏ
+Gnýr	3Ȍ
 GNZ48	3mĐ

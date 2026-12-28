@@ -1,4 +1,4 @@
-Antoñín	2EFǦǮȍȎ
+Antoñín	2EFǦȊȋ
 Antonina Iwanowna Abarinowa|Antonina Abarinova	3Oam
 Antonina Adamowska-Szumowska	3mĨ
 Antonina Alberti	3Wf
@@ -211,7 +211,7 @@ Antonín Baudyš	3c
 Antonín Baum	3cr
 Antonín Bayer	3hmp
 Antonín Bebr	3W
-Antonín Bečvář	3Wcǵ
+Antonín Bečvář	3Wc
 Antonín Bednář	3hm
 Antonín Belada	3r
 Antonín Belcredi	3ĝ
@@ -313,7 +313,7 @@ Antonin Durand	3r
 Antonín Dušek	3E
 Antonin Dusserre	3W
 Antonín Dvořák	12EFWhmprĨ
-Antonine	3ȍ
+Antonine	3Ȋ
 Antonine Coullet	3Wǵ
 Antoni Negre i Villavecchia	3ě
 Antonín Ehrenberger	3E
@@ -336,7 +336,7 @@ Antonín F. Hanzal	3p
 Antonín Fiala	3c
 Antonín Fila	3p
 Antonín Fink	3W
-Antonín Fivébr	3CEFpǯ
+Antonín Fivébr	3CEFp
 Antonín Fleischer	3WcyĔ
 Antonin Foerster	3mĨ
 Antonin Fontaine	3EP
@@ -383,7 +383,7 @@ Antonín Heveroch	3Ĕ
 Antonin Heythum	3r
 Antonín Hloušek	3s
 Antonín Hnízdo	3W
-Antoninho Fernandes|Antoninho	3Cģǯ
+Antoninho Fernandes|Antoninho	3Cģ
 Antoninho	3BE
 Antonín Holeček	3EF
 Antoninho Lopes	3Ĳ
@@ -410,7 +410,7 @@ Anton Hübner|Antonín Hübner	3Wpě
 Antonín Hudeček	3p
 Antonín Hugo Bradáč	3W
 Antonín Hušek	3EF
-Antonini	3ȁ
+Antonini	3Ǿ
 Antoni Nicolau	3hm
 Antoni Nicolau i Adrover	3E
 Antonini Čulina	3EF
@@ -423,7 +423,7 @@ Antonin Ivanovich Fetisov	3ct
 Antonín Ivanský	3s
 Antonín Jakl	32m
 Antonín Jančařík	3Ect
-Antonín Janda	3EFǮ
+Antonín Janda	3EF
 Antonín Jan Jungmann	3Ĕ
 Antonín Vokoun|Antonín Jan Václav Vokoun	3m
 Antonín Jaroslav Beck	3W
@@ -615,21 +615,21 @@ Antonín Novotný	2EWXacd
 Antonín Nový	3s
 Antonín Nýdrle	3c
 Antonín Nykl	3s
-Antonino|Antoninus	3fmǻȍ
+Antonino|Antoninus	3fmǻȊ
 Antonino Abate	3W
 Antonino Amico	3Wě
 Antonino Anile	3WfĔǵ
 Antonino Arconte	3W
-Antonino Asta	3CEFǝǤǯ
+Antonino Asta	3CEFǝǤ
 Antonino Augusto Ferrari	3ĳ
 Antonino Baños	3Eī
 Antonio Baptista|Antonino Baptista	3EWaĬ
 Antonino Barges	3m
-Antonino Barillà	3EFǤǯ
+Antonino Barillà	3EFǤ
 Antonino Barraco	3EFǤ
 Antonino Basile	3Wě
 Antonino Battaglia	3r
-Antonino Bernardini	3CEFǝǤǯ
+Antonino Bernardini	3CEFǝǤ
 Antonino Berrettaro	3s
 Antonino Bertolotti	3Wě
 Antonino Biffi|Antonio Biffi	3hm
@@ -699,7 +699,7 @@ Antonino Iuorio	3a
 Antonino Jastin García López	3EFǦ
 Antonino Jonathan Luzzi	3a
 Antonino José de Miranda Falcão	3Ĳ
-Antonino La Gumina	3EFǤǮ
+Antonino La Gumina	3EFǤ
 Antonino Lamberti	3W
 Antonino Lenio	3Wǵ
 Antonino Leto	3p
@@ -737,7 +737,7 @@ Antonino Procida	3m
 Antonino Profeta	3EFǤ
 Antonino Pullia	3c
 Antonino Pulvirenti	3Ğ
-Antonino Ragusa	3EFǤǮ
+Antonino Ragusa	3EFǤ
 Antonino Recca	3c
 Antonino Repaci	3Wě
 Antonino Riccardo Luciani	3m
@@ -785,7 +785,7 @@ Antonin Perbosc	3Wǵ
 Antonin Peretjatko	3d
 Antonín Perič	3EĬ
 Antonin Périvier	3W
-Antonín Perner	3EFǯ
+Antonín Perner	3EF
 Antonín Petrák	3Eǰ
 Antonín Petrof	3Ğ
 Antonín Petzold	32hm
@@ -851,7 +851,7 @@ Antonin Rouzier	3EV
 Antonín Rozsypal	3c
 Antonín Rückl	3c
 Antonín Rükl	3Wc
-Antonín Růsek	3EFǮ
+Antonín Růsek	3EF
 Antonín Růžička	2Ecpy
 Antonín Rybka	3EP
 Antonín Rýdl	3a
@@ -1009,7 +1009,7 @@ Antonin Wysocki	3p
 Antonín Zacpal	3a
 Antonín Žalský	3Eī
 Antonin Zaninović	3m
-Antonín Zápotocký	2Wǵ
+Antonín Zápotocký	2W
 Antonín Závodný	3m
 Antonín Zefyrin Maloch	3Wě
 Antonín Zelenka	3d

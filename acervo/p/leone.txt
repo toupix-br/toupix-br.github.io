@@ -49,9 +49,9 @@ Leonela Gruezo	3E
 Leonel Alexander Menacho López	3W
 Leonel Alman	3EFǫ
 Leonel Almeida	3m
-Leonel Altobelli	3EFĦǮ
+Leonel Altobelli	3EFĦ
 Leonel Álvarez	2CEFĦǯ
-Leonel Alves	3EFǯ
+Leonel Alves	3EF
 Leone Lane	3aǷ
 Leonela Sánchez	3EU
 Leonel Ateba	3EF
@@ -77,7 +77,7 @@ Leonel Cárdenas	3E
 Leonel Carrión	3EĮ
 Leonel Conde	3EFgǨ
 Leonel Contrera	3EFgĦ
-Leonel Contreras	3CEFǫǭ
+Leonel Contreras	3CEFǫ
 Leonel Coutinho	3EĬ
 Leonel Cubas	3EF
 Leonel Cunha Guerra	3EFǧ
@@ -89,7 +89,7 @@ Leonel de Esquerda	3ĳ
 Leonel de los Santos	3EU
 Leonel Demelchori	3EFĦ
 Leonel d'Este|Leonello d'Este, Marquis of Ferrara	2fǼ
-Leonel Di Plácido	3EFĦǭ
+Leonel Di Plácido	3EFĦ
 Leonel Duarte	3EFǫ
 Leonel Duarte Neves	3Wc
 Leonel Durán	3s
@@ -106,17 +106,17 @@ Leonel Flores	3EFĦ
 Leonel Franca	3w
 Leonel Fransezze	3a
 Leonel Gabriel	3EN
-Leonel Galeano	3EFĦǭ
-Leonel Gancedo	3CEFĦǘǯ
+Leonel Galeano	3EFĦ
+Leonel Gancedo	3CEFĦǘ
 Leonel García	3mĒ
 Leonel Góngora	3p
 Leonel González	3EFĦ
 Leonel González Chavarría	3p
 Leonel Guevara	3EFǫ
 Leonel Gutiérrez Tamayo	3ps
-Leonel Hernández	3CEFǫǮ
+Leonel Hernández	3CEFǫ
 Leonel Herrera Rojas	3CEFǫ
-Leonel Herrera Silva	3CEFǫǭ
+Leonel Herrera Silva	3CEFǫ
 Leon Eliachar	3wĲ
 Leon Eliasz	3m
 Leo Nelissen	3Wmu
@@ -124,7 +124,7 @@ Leone Livi	3W
 Leon Elizanburu	3Wm
 Leonel Jules	3p
 Leonel Júlio	3ĳ
-Leonel Justiniano	3EFǫǯ
+Leonel Justiniano	3EFǫ
 Leonel Kaplan	3m
 Leonel Kaz	3Ĳ
 Leonella Nasi	3p
@@ -159,22 +159,22 @@ Leonel Martiniano de Alencar|Leonel Martiniano de Alencar, Baron of Alencar	3ĳ
 Leonel Matonse	3EN
 Leonel Mena	3CEFǫ
 Leonel Miguel	3EF
-Leonel Miranda	3EFĦĬǯ
+Leonel Miranda	3EFĦĬ
 Leonel Montano	3EF
 Leonel Montoya	3EFǫ
-Leonel Morales	3EFmĨǫǭ
+Leonel Morales	3EFmĨǫ
 Leonel Moreira	2EFgǫ
-Leonel Mosevich	3EFĦǭ
+Leonel Mosevich	3EFĦ
 Leonel Müller	3EF
 Leonel Munder	3EV
 Leonel Navarrete	3EFǫǬ
 Leonel Nazareno	3EFgǫ
 Leonel Neto de Lima Vieira	3ĝ
 Leonel Noriega	3EFǫ
-Leonel Núñez	3EFĦǮ
+Leonel Núñez	3EFĦ
 Leone Lodi	3ps
 Leonel Ojala	3E
-Leonel Olímpio	3BEǯ
+Leonel Olímpio	3BE
 Leonel Olmedo	3EFǫǬ
 Leonel Oviedo	3E
 Leonel Palma Dajui	3EĬ
@@ -191,7 +191,7 @@ Leonel Pernía	3EPǘ
 Leonel Picco	3EFĦ
 Leonel Pierce	3EFĦ
 Leonel Pietkiewicz	3EFĦ
-Leonel Pilipauskas	3EFǛǨǭ
+Leonel Pilipauskas	3EFǛǨ
 Leonel Pontes	3CEFǧ
 Leonel Power	3mǼ
 Leonel Prieto	3EF
@@ -201,7 +201,7 @@ Leonel Quintero	3EĬ
 Leonel Radde	3ĳ
 Leonel Ramírez	3EF
 Leonel Rêgo	3ES
-Leonel Reyes	3CEFǫǯ
+Leonel Reyes	3CEFǫ
 Leonel Ríos	3EFĦ
 Leonel Rivas	3EFĦ
 Leonel Rocca	3EĬ
@@ -233,7 +233,7 @@ Leonel Urbina	3EFǫǬ
 Leonel Vangioni	2EFĦ
 Leonel Vega	3EFĦ
 Leonel Vieira	3d
-Leonel Vielma	3CEFǫǯ
+Leonel Vielma	3CEFǫ
 Leonel Viera	3r
 Leonel Wamba	3EFǪ
 Leonel Wilfredo Ruíz	3E
@@ -261,11 +261,11 @@ Leone N Farrell	3cly
 Leon Engelman	3WmĨ
 Leon Engelsberg	3p
 Leon Engler	3W
-Leonenko	3ȇ
+Leonenko	3Ȅ
 Léone-Noëlle Meyer	3Ĕ
 Léone Nogarède	3a
 Leone Ogniben	3c
-Leone Orsini	3Wǵ
+Leone Orsini	3W
 Leone Paci	3Om
 Leone Pancaldi	3pr
 Leone Pandolfi	3s
@@ -282,7 +282,7 @@ Léon-Ernest Drivier	3ps
 Léon-Ernest Halkin	3ě
 Leone Ross	3W
 León Errázuriz	3dp
-Leon Errol	3aǳ
+Leon Errol	3a
 Leon E. Salomon	3ĝ
 Leone Savoja	3r
 Leone Sbrana	3W
@@ -302,7 +302,7 @@ Leone Traverso	3W
 Leonetta Bentivoglio	3W
 Leonetta Cecchi Pieraccini	3p
 Leonetta Marcotulli	3EPs
-Leonetto	3ȍ
+Leonetto	3Ȋ
 Leonetto Cappiello	3ps
 Leonetto Spagnoli	3EFǤ
 Leonetto Tintori	3ps

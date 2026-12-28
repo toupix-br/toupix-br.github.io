@@ -1,10 +1,10 @@
-Lew	3mȊȏ
-Lewak	3ȇ
-Lewald	3Ȃ
+Lew	3mȌ
+Lewak	3Ȅ
+Lewald	3ǿ
 Lewan Abaschidse|Levan Abashidze	3a
 Lew Anderson	3am
-Lewandowska	3ȇ
-Lewandowsky	3Ȃ
+Lewandowska	3Ȅ
+Lewandowsky	3ǿ
 Lew Andreas	3EĮ
 Lewan Gogricziani	3E
 Lewan Guledani	3EU
@@ -49,11 +49,11 @@ Lew Dockstader	3m
 Lew Douglas	3hm
 Lew Drill	3EĮ
 Lew Dudin	3W
-Leweke	3Ȃ
+Leweke	3ǿ
 Lew Elder	3EĬ
 Lewellys Franklin Barker	3Ĕ
-Lewentz	3Ȃ
-Lewes	3Ȅ
+Lewentz	3ǿ
+Lewes	3ȁ
 Lewes Roberts	3Wě
 Lew Evans	2E
 Lew M. Fields|Lew Fields	3aǶ
@@ -81,28 +81,28 @@ L.E. White	1m
 Lew Hohmann	3d
 Lew Holder	3EĪ
 Lew Hook	3E
-Lewicki	3ȇ
-Lewie Coyle	3EFǥǭ
+Lewicki	3Ȅ
+Lewie Coyle	3EFǥ
 Lewie Hardage	3EĪ
 Lewie Steinberg	3m
-Lewin	3Ȃȏ
+Lewin	3ǿȌ
 Lewin Bassingthwaighte	3p
 Lewin Bentham Bowring	3W
 Lewin Blum	3EF
 Lewin Díaz	3EĮ
 Lewin Doll	3E
 Lewin Fitzhamon	3ad
-Lewin Nyatanga	3EFǭ
+Lewin Nyatanga	3EF
 Lewin Sharp	3r
-Lewinski	3ȇ
+Lewinski	3Ȅ
 Lewi Pethrus	3Wm
-Lewis	2mĮȊ
+Lewis	2mĮȇ
 Lewis ab Edward	3W
 Lewis Abernathy	3ad
 Lewis A. Coser	3ě
 Lewis Adolphus Bernays	3Wcy
 Lewis A. H. Caldwell	3W
-Lewis Alessandra	3EFǮ
+Lewis Alessandra	3EF
 Lewis Alfred Eady	3m
 Lewis Allan	1EF
 Lewis Allen	1Ed
@@ -188,7 +188,7 @@ Lewis Burras	3EN
 Lewis Burton	3ET
 Lewis Bush	3EĪ
 Lewis Butroid	3EF
-Lewis Buxton	3EFǭ
+Lewis Buxton	3EF
 Lewis Buzbee	3W
 Lewis B. Woodruff	3cy
 Lewis Caerleon	3cftĔ
@@ -294,7 +294,7 @@ Elliott Chaze|Lewis Elliott Chaze	3W
 Lewis Ellsworth Akeley	3c
 Lewis Elton	3c
 Lewis Emanuel	1EF
-Lewis Enoh	3EFǪǮ
+Lewis Enoh	3EFǪ
 Lewis Ernest Stephen Barker	3ĝ
 Lewis Este Mills	3W
 Lewis Evans	1Wcmt
@@ -328,7 +328,7 @@ Lewis George Janes	3ě
 Lewis Germaine	3E
 Lewis Geter	3EK
 Lewis Gibbens	3EF
-Lewis Gibson	3EFǥǭ
+Lewis Gibson	3EFǥ
 Lewis Gilbert	1EPWadĪ
 Lewis Gill	3m
 Lewis Gjaltema	3EF
@@ -360,7 +360,7 @@ Lewis Hall Babbitt	3cy
 Lewis Hamilton	1FP
 Lewis Hammerson	3Ğ
 Lewis Hampton	3EĮ
-Lewis Hancox	3Waǲǳ
+Lewis Hancox	3Waǳ
 Lewis Hanford Tiffany	3cy
 Lewis Hanke	3ě
 Lewis Hardcastle	3EF
@@ -410,7 +410,7 @@ Lewis Hornby	3EF
 Lewis Horner	3EF
 Lewis Hough	3W
 Lewis Howard Latimer	2c
-Lewis Howley	3Eǰ
+Lewis Howley	3E
 Lewis Hubert Lasseter	3Q
 Lewis Hudson	3E
 Lewis Hugh Cooper	1hm
@@ -495,7 +495,7 @@ Lewis MacDougall	3a
 Lewis Macha	3EFǪ
 Lewis Machin	3W
 Lewis MacKenzie	3ĝ
-Lewis Macleod	2EFaǯ
+Lewis Macleod	2EFa
 Lewis Mansell	3EF
 Lewis Marshall	1E
 Lewis Martin	1EFaǶ
@@ -503,7 +503,7 @@ Lewis Martineé	3m
 Lewis Mayo	3EF
 Lewis McCann	3EF
 Lewis McGibbon	3E
-Lewis McGugan	3EFǯ
+Lewis McGugan	3EF
 Lewis McIntosh	3E
 Lewis McKinney	3EF
 Lewis McLear	3CEF
@@ -520,7 +520,7 @@ Lewis M. Feldstein	3ě
 Lewis M. Haupt	3c
 Lewis Milestone	2ad
 Lewis Miley	2EFǥǯ
-Lewis Miller	1EFcmpǬǭ
+Lewis Miller	1EFcmpǬ
 Lewis Mills	2EKĬ
 Lewis Milne	3EF
 Lewis M. Isaacs	3m
@@ -542,7 +542,7 @@ Lewis Mumford	2Wfrěǽ
 Lewis Murphy	1E
 Lewis Nash	3mĀħ
 Lewis N. Derrick	3cy
-Lewis Neal	3EFĪǯ
+Lewis Neal	3EFĪ
 Lewis Neilson	3EF
 Lewis Newnham	3E
 Lewis Newton	3EĪ
@@ -554,10 +554,10 @@ Lewis Niven	3E
 Lewis Nkosi	3Wm
 Lewis Nockalls Cottingham	3Wr
 Lewis Nordan	3W
-Lewis O'Brien	3EFǥǯ
+Lewis O'Brien	3EFǥ
 Lewis Ochoa	3EFǫ
 Lewis OfMan	3m
-Lewisohn	3Ȃ
+Lewisohn	3ǿ
 Lewis Oliva	3EĬ
 Lewis Orford	3EF
 Lewis Ormond	3E
@@ -652,8 +652,7 @@ Lewis Smith	1EFaĮǶ
 Lewis Solomon	3r
 Lewis Southworth	3m
 Lewis Sumpter Owings|Lewis S. Owings	3Ĕ
-Lewis Spears	3ǲ
-Lewis Spence	3EFWěǵ
+Lewis Spence	3EFWě
 Lewis Spratlan	32hm
 Lewis Stadler	3cy
 Lewis Stanton Palen	3W
@@ -669,7 +668,7 @@ Lewis Sullivan	3EK
 Lewis Sylvester	3EU
 Lewis Sylvester Hopkins	3cy
 Lewis Symonds	3E
-Lewis Tan	2aǴ
+Lewis Tan	2a
 Lewis Taylor	1Emu
 Lewis T. Cannon	3r
 Lewis Teague	3dpr
@@ -687,7 +686,7 @@ Lewis Tillman	3EĪ
 L. T. Ives|Lewis T. Ives	3p
 Lewis T. Nielsen	1cy
 Lewis Toshney	3EF
-Lewis Travis	3EFǥǭ
+Lewis Travis	3EFǥ
 Lewis Trebing	3E
 Lewis Trickett	3EF
 Lewis Trimmer	3EF
@@ -747,7 +746,7 @@ Lew Kelly	3aǶ
 Lew Kirton	3mħ
 Lew Konstantinowitsch Stepanow	3a
 Lew Kowarski	3ac
-Lewkowicz	3ȇ
+Lewkowicz	3Ȅ
 Lew Krausse, Jr.	3EĮ
 Lew Krausse, Sr.	3EĮ
 Lew Kulidshanow|Lev Kulidzhanov	2ad
@@ -838,7 +837,7 @@ Lewwis Spence	3EF
 Lew Woodroffe	3EFǙǥ
 Lew Worsham	3E
 Lew Wyld	3EĬ
-Lewy	3ȇ
+Lewy	3Ȅ
 Lew Yih Wey	3EN
 Lewys Daron	3W
 Lewys Dwnn	3W

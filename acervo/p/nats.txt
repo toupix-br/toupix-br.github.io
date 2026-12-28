@@ -13,7 +13,7 @@ Nat Sciver-Brunt	3E
 Nat S. Finney	3W
 Nats Getty	3e
 Nat Shapiro	3m
-Natsha Taechamongkalapiwat	3aǴ
+Natsha Taechamongkalapiwat	3a
 Nat-Sidi Diallo	3EK
 Nat Silcock, Jr.	3E
 Nat Silcock, Sr.	3E
@@ -24,8 +24,8 @@ Nat Sternberg	3cy
 Nat Story	3m
 Nat Strong	3EĮ
 Nat Stuckey	3m
-Natsu	3ȋ
-Natsu Ando	3aǳ
+Natsu	3Ȉ
+Natsu Ando	3a
 Natsu Anno	3a
 Natsu Asaba	3W
 Natsu Ayuhara	3EV
@@ -43,7 +43,7 @@ Natsue Yoshimura	3am
 Natsuha Inoue	3a
 Natsuha Matsumoto	3E
 Natsu Hayato	3am
-Natsuhiko	3ȋ
+Natsuhiko	3Ȉ
 Natsuhiko Kyogoku	3Wa
 Natsuhiko Sakimura	3c
 Natsuhiko Watanabe	3EFǬ
@@ -57,17 +57,17 @@ Natsuho Miyazako	3a
 Natsuho Murata	3m
 Natsuho Shida	3a
 Natsuho Yamaguchi	3a
-Natsui	3ȃ
+Natsui	3Ȁ
 Natsuiro Matsuri	3am
 Natsu Itō	3a
-Natsuka	3ȃ
+Natsuka	3Ȁ
 Natsuka Hano	3a
 Natsu Kai	3m
 Natsuka Kusano	3d
 Natsuka Ogawa	3a
 Natsuka Sawaya	3E
 Natsu Katō	3a
-Natsukawa	3ȃ
+Natsukawa	3Ȁ
 Natsu Kawatsuri	3EV
 Natsuki	2am
 Natsuki Ai	3am
@@ -102,7 +102,7 @@ Natsuki Kaitō	3E
 Natsuki Kamata	3a
 Natsuki Kanno	3a
 Natsuki Kasa	3a
-Natsuki Katō	3aǴ
+Natsuki Katō	3a
 Natsuki Kawabata	3EV
 Natsuki Kawabe	3a
 Natsuki Kawamura	3Ǵ
@@ -110,7 +110,7 @@ Natsuki Kawanishi	3m
 Natsuki Kibe	3E
 Natsuki Kido	3m
 Natsuki Kisaragi	3m
-Natsuki Kishikawa	3EFjǬǭǯ
+Natsuki Kishikawa	3EFjǬ
 Natsuki Kita	3W
 Natsuki Kitakata	3a
 Natsuki Kizu	3W
@@ -127,7 +127,7 @@ Natsuki Kyōdō	3p
 Natsuki Majikina	3a
 Natsuki Mamiya	3W
 Natsuki Matsuzaki	3a
-Natsuki Mieda	3aǴ
+Natsuki Mieda	3a
 Natsuki Miwa	3a
 Natsuki Miyamoto	3E
 Natsuki Mizobuchi	3E
@@ -185,9 +185,9 @@ Natsuki Yoda	3a
 Natsuki Yoshihara	3a
 Natsuki Yoshimi	3EFjǬ
 Natsuki Yoshimoto	3ET
-Natsuki Yufu	3ǲǴ
+Natsuki Yufu	3Ǵ
 Natsuki Yūma	3a
-Natsuko	2amǴȋ
+Natsuko	2amǴȈ
 Natsuko Abe	3Ea
 Natsuko Akiyama	3a
 Natsuko Aso	3am
@@ -249,7 +249,7 @@ Natsuko Yokosawa	3a
 Natsuko Yoshikai	3W
 Natsumaru Abe	3WĴ
 Natsu Matsumiya	3a
-Natsume	3amsħȋ
+Natsume	3amsħȈ
 Natsume Akatsuki	3W
 Natsume Iwasa	3a
 Natsume Kingetsu	3EFǬ
@@ -257,8 +257,8 @@ Mito Natsume|Natsume Mito	3am
 Natsume Sano	3a
 Natsume Soseki	1Wǵ
 Natsume Yokozeki	3EU
-Natsumi	2aǲǴȋ
-Natsumi Abe	2amǴ
+Natsumi	3aǲȈ
+Natsumi Abe	2am
 Natsumi Abe & Maimi Yajima	3m
 Natsumi Aizawa	3E
 Natsumi Akazaki	3mĨ
@@ -378,11 +378,11 @@ Natsu Miyashita	3W
 Natsumi Yoshioka	3ENa
 Natsu Motoishi	3EFǬ
 Natsumy Millones	3EFj
-Natsuna Watanabe	3aǴ
+Natsuna Watanabe	3a
 Natsune Inui	3a
 Natsu Nishida	3Eǰ
 Natsuno Kurami	3EV
-Natsuo	3aȋ
+Natsuo	3aȈ
 Natsuo Ariake	3W
 Natsuo Ataka	3W
 Natsuo Gin'iro	3W
@@ -398,7 +398,6 @@ Natsuo Tōdō	3W
 Natsuo Tokuhiro	3a
 Natsu Ōtsuki	3m
 Natsuo Yamazaki	3EĮ
-Natsupoi	3Ǵ
 Natsurang Homchantara	3cly
 Natsuru Tsuzuki	3a
 Natsu Saito	3E
@@ -413,7 +412,6 @@ Natsu Suginami	3Ǵ
 Natsu Takemura	3a
 Natsu Tōdō	3m
 Natsu Tomogiri	3W
-Natsu Tosaki	3Ǵ
 Natsuya Mitsuyoshi	3W
 Natsuya Semikawa	3W
 Natsuyo Atarashi	3a
@@ -424,4 +422,4 @@ Natsu Yorita	3a
 Natsu Yoshida	3EĮ
 Natsuyoshi Nanasegawa	3W
 Natsuyuki Nakanishi	3ps
-Nat's What I Reckon	3Wmħǳ
+Nat's What I Reckon	3Wmħ

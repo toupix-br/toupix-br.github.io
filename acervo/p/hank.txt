@@ -1,5 +1,5 @@
-Hank	3mȊ
-Hanka	3ȇ
+Hank	3mȇ
+Hanka	3Ȅ
 Hank Aaron	2E
 Hanka Bielicka	2am
 Hanka G	3mĀ
@@ -16,7 +16,7 @@ Hanka Mučková	3E
 Hank Anderson	3EK
 Han Kang	1ǵ
 Hanka Nowobielska	3W
-Hanka Ordonówna	3Wamǵ
+Hanka Ordonówna	3Wam
 Hanka Pachale	3EV
 Hanka Paldum	3mĒ
 Hanka Petzold	3mĨ
@@ -77,7 +77,7 @@ Hank DeBerry	3EĮ
 Hank DeVito	3muĒ
 Hank DeZonie	3EK
 Hank Duncan	3mĀĨ
-Hanke	3Ȃȏ
+Hanke	3ǿȌ
 Hanke Brothers	3m
 Hanke Bruins Slot	2E
 Hanke de Kort	3E
@@ -88,7 +88,7 @@ Hanken Parelius Astrup	3W
 Han Kerckhoffs	3a
 Hank Erickson	3EĮ
 Hank Evans	3EK
-Hankevych	3ȇ
+Hankevych	3Ȅ
 Hank Finkel	3EKǡ
 Hank Fischer	3EĮ
 Hank Flamingo	3m
@@ -109,7 +109,7 @@ Hank Goodman	3EĪ
 Hank Gornicki	3EĮ
 Hank Gowdy	3EĮ
 Hank Grampp	3EĮ
-Hank Green	2Wcmǲǳ
+Hank Green	2Wcmǲ
 Hank Greenberg	3EĮ
 Hank Gremminger	3EĪ
 Hank Griffin	3EUĮ
@@ -130,9 +130,9 @@ Hank Hulvey	3EĮ
 Han Ki-bum	3EK
 Han Ki-joo	3EĮ
 Hank Ilesic	3EĪ
-Hankin	3Ȅ
+Hankin	3ȁ
 Hank Irvine	3ET
-Han Ki-woong	3aǴ
+Han Ki-woong	3a
 Hankiz Omar	3a
 Hank Izquierdo	3EĮ
 Hank Johnson	3EĮ
@@ -158,7 +158,7 @@ Hank Lith	3r
 Hank Locklin	3mĒ
 Hank Luisetti	3EK
 Hank Majeski	3EĮ
-Hank Mann	2adǳǶ
+Hank Mann	2adǶ
 Hank Marino	3E
 Hank Marr	3mĨ
 Hank Marvin	2muĒĨ
@@ -172,7 +172,7 @@ Hank Miklos	3EĮ
 Hank Miller	3EĮ
 Hank Mills	3m
 Hank Mizell	3muķ
-Hank Mobley	2mĀĒǾ
+Hank Mobley	2mĀĒ
 Hank Monis	3m
 Hank Monteith	3E
 Hank Morgan	3EK
@@ -183,7 +183,7 @@ Hank Norberg	3EĪ
 Hank Norton	3E
 Hank Nova	3m
 Hank Nowak	3E
-Hankó	3ȇ
+Hankó	3Ȅ
 Hankó Béla|Béla Hankó	3cy
 Hank O'Day	3EĮ
 Hankō Fukuda	3p
@@ -291,11 +291,11 @@ Hank Williams III	3mu
 Hank Winston	3EĮ
 Hank Worden	2aǶ
 Hank Workman	3EĮ
-Hank Wu	3DamǴ
+Hank Wu	3Dam
 Hank Wyse	3EĮ
 Han Kyeong Hwa	3a
 Han Kyoo Hee	3a
-Han Kyo-won	3EFǬǮ
+Han Kyo-won	3EFǬ
 Han Kyu-chul	3EN
 Han Kyu-hyun	3EĮ
 Han Kyung-bin	3EĮ

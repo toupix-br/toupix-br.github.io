@@ -1,9 +1,9 @@
-Ila	3mȇ
+Ila	3mȄ
 Ila Alu	3E
 Ila Arab Mehta	3W
 Ila Arun	2am
 Ila Auto	3m
-Ilabaca	3ȅ
+Ilabaca	3Ȃ
 Ila Basu	3m
 Ila Bêka	3dr
 Ila Bhate	3a
@@ -62,7 +62,7 @@ Ilana Avital	3am
 Ilana Awiel	3W
 Ilana Belmaker	3Ĕ
 Ilana Berger	3ET
-Ilana Berkovitz	3aeǴ
+Ilana Berkovitz	3ae
 Ilana Bernstein	3W
 Ilana Casoy	3w
 Ilana David Glaz	3EX
@@ -115,18 +115,18 @@ Ilana Vaĭsman	3W
 Ilan Averbuch	3s
 Ilana Vered	3mĨ
 Ilana Weiser-Senesh	3W
-Ilana Yur'eva	3aǴ
+Ilana Yur'eva	3a
 Ilana Zeffren	3W
 Ilana Zimhony	3Wp
 Ilan Bacha	3EFǢ
-Ilan Bakhar	3EFǭ
+Ilan Bakhar	3EF
 Ilan Bank	3cy
 Ilan Baruch	3p
 Ilan Bercovitch	3W
 Ilan Berkowitz	3EK
 Ilan Biran	3ĝ
 Ilan Boaron	3EF
-Ilan Boccara	3EFǜǢǩǯ
+Ilan Boccara	3EFǜǢǩ
 Ilan Brenman	3wě
 Ilan Chester	3mĨ
 Ilan Chet	3cy
@@ -170,11 +170,10 @@ Ilanit Gershon	3am
 Ilanit Levi-Sade	3aǴ
 Ilan Jourdren	3EFgǢ
 Ilan Kabiljo	3m
-Ilan Kebbal	3EFǢǪǯ
+Ilan Kebbal	3EFǢǪ
 Ilan Kidron	3m
 Iḷaṅkīran̲	3W
 Ilan Klipper	3d
-Ilan Kovach	3ǳ
 Ilan Larmet	3EĬ
 Ilan Lederer	3E
 Ilan Leibovitz	3am
@@ -190,7 +189,6 @@ Ilan Moskovitch	3d
 Ilan Nanikashvily	3EK
 Ilan Nov	3a
 Ilan Nuvokovitz	3m
-Ilano	3ǲ
 Ilano Silva Timas	3EFǩ
 Ilan Pappé	2ě
 Ilan Peled	3a
@@ -198,7 +196,7 @@ Ilan Pittier	3E
 Ilan Pivko	3r
 Ilan Ramon	2ǽ
 Ilan Rechtman	32mĨ
-Ilan Rozenfeld	3aǳ
+Ilan Rozenfeld	3a
 Ilan Rubin	3mħķ
 Ilan Sadeh	3c
 Ilan Sauter	3EF
@@ -242,7 +240,6 @@ Ilaria Brocchini	3fr
 Ilaria Broggini	3ES
 Ilaria Cacciamani	3E
 Ilaria Capitanelli	3EFjǤ
-Ilaria Caprioglio	3Ǵ
 Ilaria Capua	3cy
 Ilaria Cavo	3W
 Ilaria Ciofini	3cl
@@ -264,7 +261,7 @@ Ilaria Garzaro	3EV
 Ilaria Gaspari	3Wf
 Ilaria Ghisalberti	3E
 Ilaria Graziano	3m
-Ilari Äijälä	3EFǯ
+Ilari Äijälä	3EF
 Ilari Ainiala	3m
 Ilaria Kaeslin	3EG
 Ilaria Latini	3a
@@ -280,7 +277,7 @@ Ilaria Mauro	2EFjǤǮ
 Ilaria Mazzini	3cly
 Ilaria Mazzoleni	3r
 Ilaria Milazzo	3EK
-Ilarian	3ȇ
+Ilarian	3Ȅ
 Ilaria Nogaro	3E
 Ilaria Occhini	2a
 Ilaria Panzera	3EK
@@ -299,7 +296,7 @@ Ilaria Scarcella	3EN
 Ilaria Scattolo	3E
 Ilaria Sciorelli	3EN
 Ilaria Sommavilla	3E
-Ilaria Spada	3aǴ
+Ilaria Spada	3a
 Ilaria Spirito	3EV
 Ilaria Stagni	3a
 Ilaria Titone	3E
@@ -331,16 +328,16 @@ Ilari Melart	3E
 Ilari Metsola	3E
 Ilari Mettälä	3EF
 Ilari Moisala	3E
-Ilarina	3ȍ
+Ilarina	3Ȋ
 Ilari Nummi	3d
-Ilario	3Dmȍ
+Ilario	3DmȊ
 Ilario Aloe	3EFǗǤ
 Ilario Altobelli	3ct
 Ilario Bandini	3EP
 Ilario Calvo	3a
 Ilario Casarotti	3W
 Ilario Casolani|Ilario Casolano	3p
-Ilario Castagner	3CEFǤǮ
+Ilario Castagner	3CEFǤ
 Ilario Ciaurro	3ps
 Ilario Cozzi	3EFǗǤ
 Ilario da Viterbo	3p
@@ -396,12 +393,12 @@ Ilarja Zarka	3EFj
 Ilary Baraška	3W
 Ilary Larese De Pasqua	3E
 Ilaryon Ihnatsyenka	3cě
-Ilas Ærnigon	3Wǵ
+Ilas Ærnigon	3W
 Ilasaros	3ǻ
 Ila Schütz	3a
-Ilașcu	3ȇ
-Ilashchuk	3ȇ
-Ilasievici	3ȇ
+Ilașcu	3Ȅ
+Ilashchuk	3Ȅ
+Ilasievici	3Ȅ
 Ilâ S. Prokopov	3c
 Ila Teromaa	3EP
 Ila Timár	3a
@@ -432,12 +429,11 @@ Ilayda Icier	3EFgjǣ
 İlayda Merve Koçyiğit	3E
 İlayda Naz Gergef	3EV
 İlayda Uçak	3EV
-İlayda Yılmaz	3Ǵ
 İlayda Yüksel	3E
 Ilay Dolinski	3EK
-Ilay Elmkies	3EFǢǯ
+Ilay Elmkies	3EFǢ
 İlay Erkök	3a
-Ilay Feingold	3EFǭǯ
+Ilay Feingold	3EF
 Ilay Furman	3E
 Ilay Hagag	3EF
 Ilay Hayun	3E

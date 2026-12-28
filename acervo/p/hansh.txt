@@ -58,7 +58,7 @@ Hans Hamelau	3r
 Hans Hamers	3p
 Hans Hammer	2Wprs
 Hans Hammerschmid	3hmĀēĨ
-Hans von Hammerstein-Equord|Hans Hammerstein	3Wǵ
+Hans von Hammerstein-Equord|Hans Hammerstein	3W
 Hans Hammerstein-Gesmold	3ĝ
 Hans Hammond	3W
 Hans Hammond Rossbach	3ě
@@ -140,7 +140,7 @@ Hans Haussherr	3ě
 Hans Haußmann	3E
 Hans Hautsch	3c
 Hans Havemann	3Wcf
-Hanshaw	3Ȅ
+Hanshaw	3ȁ
 Hans Haym	3hm
 Hans H. Driessnack	3ES
 Hans Hebel	3s
@@ -175,14 +175,14 @@ Hans Heinemann	3EpĬ
 Hans Heinen	3p
 Hans-Heiner Bergmann	3cy
 Hans Heiniger	3CEF
-Hans Heinrich	1Wdȏ
+Hans Heinrich	1WdȌ
 Hans Heinrich Adam	1p
 Hans-Heinrich Bass	3ě
 Hans Heinrich Baumgarten	3Ğ
 Hans Heinrich Behrmann	3ě
 Hans Heinrich Brüning	3cě
 Hans Heinrich Brunner	3W
-Hans Heinrich Bürmann	3Wctǵ
+Hans Heinrich Bürmann	3Wct
 Hans Heinrich Cahmann	3m
 Hans Heinrich Denzler	3c
 Hansheinrich Dransmann	3hmē
@@ -346,7 +346,7 @@ Hans Henric Hallbäck	3W
 Hans Henrich Maschmann	3c
 Hans Henrich Schønberg	3a
 Hans Henrik Andersen	1c
-Hans Henrik Andreasen	3CEFǯ
+Hans Henrik Andreasen	3CEF
 Hans Henrik Bærentsen	3a
 Hans Henrik Cahman den yngre	3m
 Hans Henrik Clemensen	3a
@@ -376,7 +376,7 @@ Hans Henrik von Eickstedt	3ĝ
 Hans Henrik Wolder Schwensen	3p
 Hans Heps	3r
 Hans-Herbert Blumenthal	3EFǣ
-Hans Herbert Böhrs	3amǳ
+Hans Herbert Böhrs	3am
 Hans-Herbert Brintzinger	3c
 Hans Herbert Fiedler	3Oam
 Hans Herbert Grimm	3W
@@ -403,8 +403,8 @@ Hans Herlof Grelland	3cf
 Hans-Herman Gwinner	3E
 Hans Herman Henriksen	3EF
 Hans-Herman Lagercrantz	3p
-Hans Hermann	1mprȏ
-Hans Hermann Behr	2WcyĔǵ
+Hans Hermann	1mprȌ
+Hans Hermann Behr	2WcyĔ
 Hans-Hermann Bock	3ct
 Hans-Hermann Breuer	3r
 Hans-Hermann Briese	3W
@@ -506,7 +506,7 @@ Hans Hirthammer	3W
 Hans Hirtz	3pǼ
 Hans Hirvelaan	3Eī
 Han Shi'u Tshas	3W
-Han Shizhong	3Wǵ
+Han Shizhong	3W
 Hans H. Jaffé	3c
 Hans Hjalmar	3E
 Hans Hjelm	3E
@@ -518,7 +518,7 @@ Hans Hödl	3E
 Hans Hoeg	3Wm
 Hans Hoekman	3a
 Hans Hoes	3a
-Hans Hofer	2CEFWacǣǵ
+Hans Hofer	2CEFWacǣ
 Hans Johannes Hofer|Hans Höfer	3W
 Hans-Jörg Hofer|Hans Hofer	3d
 Hans Hoff	3WĔ
@@ -541,7 +541,7 @@ Hans Höhne	3EFǣ
 Hans Hohs	3EFǣ
 Hans Holbein, o Jovem|Hans Holbein the Younger	1pǼ
 Hans Holbein, o Velho|Hans Holbein the Elder	2Ǽ
-Hans Holck	3Wǵ
+Hans Holck	3W
 Hans Holdt	3EU
 Hans Holewa	3hmĨ
 Johannes Holl|Hans Holl	3r
@@ -555,7 +555,7 @@ Hans Høllsberg	3EF
 Hans Holm Bielfeldt	3W
 Hans Holmen	3ps
 Hans Holmér	3EWī
-Hans Holmqvist	3EFǮ
+Hans Holmqvist	3EF
 Hans Holt	3Wam
 Hans Holtedahl|Hans Gurstad Holtedahl	3c
 Hans Holtegaard	3a
@@ -605,7 +605,7 @@ Han Shuai	3d
 Hans Hubacher	3r
 Hans Huber	2EUhmĨ
 Hans Huber-Sulzemoos	3p
-Hans-Hubert	3ȏ
+Hans-Hubert	3Ȍ
 Hans-Hubert Borchert	3cy
 Hans Hubert Dietzsch|Hans Dietzsch-Sachsenhausen	3aps
 Hans Hubert Dreher	3r
@@ -621,7 +621,7 @@ Hans Hugenholtz jr.	3EP
 Hans Huggler-Wyss	3s
 Hans Hügi	3EF
 Hans Hug Kluber	3p
-Hans-Hugo	3ȏ
+Hans-Hugo	3Ȍ
 Hans-Hugo Hartmann	3EP
 Hans Hugo von Hoefl|Hans Hugo Hoefl	3r
 Hans Hugold Julius von Schwerin	3c

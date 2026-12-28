@@ -4,7 +4,7 @@ Per Aabel	3ad
 Per Aage Brandt	3Wamǵ
 Per A. Anonsen	3a
 Pera Atasheva	3a
-Pedro Abád|Per Abbat	3Wǵ
+Pedro Abád|Per Abbat	3W
 Per Abraham Roman	1cy
 Per Abramsen	3s
 Peradach Bunkame	3EF
@@ -39,14 +39,14 @@ Per-Åke Theander	3EF
 Per-Åke Westerlund	3W
 Perala Subrahmanyam	3Wd
 Per Aldeheim	3mu
-Perales	3ȅ
+Perales	3Ȃ
 Per Alf Brodal	3cyĔ
 Per Alpne	3m
 Per Alström	3cy
 Per-Alvar Magnusson	3EN
 Pera Milosavljević	3a
 Perampalam Kanagasabapathy	3ct
-Perán	3ȅ
+Perán	3Ȃ
 Per Andersberg	3hm
 Per-Anders Blomqvist	3EF
 Per-Anders Boquist	3WmĞ
@@ -115,10 +115,10 @@ Per Asle Rustad	3W
 Per Åslund	3E
 Per Asplin	3amĒĨ
 Pera Stefanović	3W
-Perat	3ȇ
-Pératé	3Ȇ
-Perathoner	3Ȃ
-Perato	3ȁ
+Perat	3Ȅ
+Pératé	3ȃ
+Perathoner	3ǿ
+Perato	3Ǿ
 Pera Todorović	3W
 Per Auchenberg	3EX
 Per August Dimberg	3p
@@ -139,9 +139,9 @@ Axel Nyström|Per Axel Nyström	3r
 Per Axel Rydberg	3cfy
 Per Axelsson	3E
 Faye Peraya Malisorn|Peraya Malisorn	3aǴ
-Peraza	3ȅ
-Perazzoli	3ȁ
-Perazzolo	3ȁ
+Peraza	3Ȃ
+Perazzoli	3Ǿ
+Perazzolo	3Ǿ
 Per Bach Nissen	3Om
 Per Bäckman	3E
 Per Bak	3c
@@ -205,20 +205,20 @@ Per Brandtzæg	3Ĕ
 Per Brant	3hm
 Per Bråten	3mĨ
 Per Braxenholm	3E
-Per Bredesen	3EFǑǝǮ
+Per Bredesen	3EFǑǝ
 Per Brinch Hansen	3c
 Per Brinck	3cy
 Per Brinkemo	3W
 Per Bristow	3a
 Per Brogeland	3CEF
 Per Broman	3p
-Per Bronken|Per Kain Bronken	3Wadǵ
+Per Bronken|Per Kain Bronken	3Wad
 Per Bruun	3m
 Per Buckhøj	3a
 Per Burell	3a
 Per Buvik	3W
 Per Bylund	3Wf
-Perc	3ȇ
+Perc	3Ȅ
 Perc3ption	3m
 Percance	3m
 Per Cappelen	3r
@@ -229,7 +229,7 @@ Per Carlqvist	3c
 Per Carlsén	3E
 Per Carlson	3c
 Per Carlsson	3E
-Percassi	3ȁ
+Percassi	3Ǿ
 Perc Bushby	3E
 Perce Blackborow	3Q
 Perce Dempsey Tabler|P. Dempsey Tabler	3aǶ
@@ -249,16 +249,16 @@ Perceval Doria	3Wm
 Perceval Gibbon	3W
 Perceval Henery	3E
 Perceval Landon	3W
-Percevault	3Ȇ
+Percevault	3ȃ
 Perce Wilson	3EĪ
 Percewood's Onagram	3m
 Percey F. Smith	3ct
-Perch	3Ȅ
+Perch	3ȁ
 Perchanoush Msryan	3r
 Perch Boshnaghyan	3c
 Percheval van den Noquerstocque	3m
 Perch Fazlian	3a
-Perchin	3ȇ
+Perchin	3Ȅ
 Perch Karazyan	3Om
 Perc Horner	3E
 Perchouhi Partizpanjan-Barseghjan|Perchouhi Partizpanyan-Barseghyan	3W
@@ -280,11 +280,11 @@ Per Christian Værnes	3E
 Per Christian Wessel	3E
 Per Chr. Øiestad	3W
 Perch Sarkisyan	3d
-Perchtold	3Ȃ
+Perchtold	3ǿ
 Perch Tyurabyan	3m
 Perch Zeytuntsyan	3W
 Percibal Blades	3EK
-Perčič	3ȇ
+Perčič	3Ȅ
 Percie Charlton	3E
 Perci Garner	3EĪĮ
 Per Ciljan Skjelbred	2EFǯ
@@ -311,7 +311,7 @@ Percival Davis	3W
 Percival Davson	3ET
 Percival Deluce	3p
 Percival de Souza	3Ĳ
-Percivale	3Ȅ
+Percivale	3ȁ
 Percival Everett	2W
 Percival Ewens	3E
 Percival Fenwick	3Ĕ
@@ -387,7 +387,7 @@ Per Cornell	3c
 Percubaba	3m
 Per Cucheron	3E
 Percujove	3m
-Percy	3Ȋ
+Percy	3ȇ
 Percy Abercrombie	3E
 Percy Abeysekera	3E
 Percy Adams|Henry Percy Adams	1EFpr
@@ -767,7 +767,7 @@ Percy Mayfield	3m
 Percy McDonnell	3E
 Percy McNamara	3E
 Percy Mead	3E
-Percy Melmoth Walters	3EFǥǭ
+Percy Melmoth Walters	3EFǥ
 Percy Merriman	3m
 Percy Metcalfe	3s
 Percy Meza-Bravo	3m
@@ -796,7 +796,7 @@ Percy Nuñez	3cy
 Percy O. Clapp	3EĪ
 Percy Ogden	3E
 Percy Oldacre	3EF
-Percy Olivares	3CEFǍǫǯ
+Percy Olivares	3CEFǍǫ
 Percy Oliver	1EN
 Percy Oncken	3AEV
 Percy O'Reilly	3E
@@ -985,12 +985,12 @@ Per Ditlef Fredriksen	3c
 Per Djursvoll	3cy
 Per Dockson	3r
 Per Dohm	3E
-Perdomo	3ȅ
+Perdomo	3Ȃ
 Per Dreier	3hm
 Per Dunsö	3am
 Perdur Radhakantha Adiga	3cy
 Per Dybro Sørensen	3mu
-Perea	3ȅ
+Perea	3Ȃ
 Pere Abad	3W
 Pere Abella i Freixes	3hmĨ
 Pere Aguilar	3s
@@ -1087,7 +1087,7 @@ Pere Carbonell	3m
 Pedro Carbonell Huguet|Pere Carbonell Huguet	3s
 Pere Carreras	3EK
 Pere Casacuberta Camps	3Eī
-Pere Casaldàliga|Pedro Casaldáliga	3Wǵ
+Pere Casaldàliga|Pedro Casaldáliga	3W
 Pere Casas	3m
 Pere Casas Abarca	3ps
 Pere Caselles i Tarrats	3r
@@ -1128,7 +1128,7 @@ Pere Cubells	3m
 Pere Cuquet	3p
 Pere Cusell Estapé	3E
 Perec Willenberg	3p
-Pereda	3ȅ
+Pereda	3Ȃ
 Pere d'Abella	3W
 Pere Daguí	3f
 Pere d'Alcàntara Penya	3Wprǵ
@@ -1155,7 +1155,7 @@ Per Edvin Fälting	3EN
 Per-Edvin Persson	3cy
 Per-Edward Carlson	3EP
 Per-Edwin Wallén	3W
-Pérée	3Ȇ
+Pérée	3ȃ
 Pere Egbi	3a
 Pere Elias i Sindreu	3p
 Pere Elies i Busqueta	3W
@@ -1206,7 +1206,7 @@ Pere Gené	3mĀķ
 Pere Genové i Soler	3c
 Per Eggers	3a
 Pere Gibert	3EFgǦ
-Per Egil Ahlsen	3EFǯ
+Per Egil Ahlsen	3EF
 Per Egil Aske	3a
 Per Egil Flo	3EFǭ
 Per Egil Hegge	3W
@@ -1226,9 +1226,9 @@ Pere Gorgoll Noell	3W
 Pere Gost Sastre	3EFgǦ
 Peregoyo	3m
 Pere Gras i Bellvé	3W
-Pere Gratacós	3CEFĥǦǭ
-Peregrin	3ȏ
-Peregrina	3Ȏ
+Pere Gratacós	3CEFĥǦ
+Peregrin	3Ȍ
+Peregrina	3ȋ
 Peregrina of Rome	3ėǻ
 Peregrina Quintela Estévez	3clt
 Peregrin Beck	3p
@@ -1278,12 +1278,12 @@ Pereira Cão	3p
 Pereira da Silva	1qĲ
 Pereira de Moura|Francisco Pereira de Moura	3ě
 Pereira José de Fontes	3W
-Pereire	3Ȇ
+Pereire	3ȃ
 Per Erik Johansen|Per Eirik Johansen	3m
 Pere Istvancic	3m
 Per Fossum|Per Eivind Fossum	3E
 Pere Jacint Morlà	3W
-Perejaume	3Wpǵ
+Perejaume	3Wp
 Pere Joan Calvet	3m
 Pere-Joan Cardona i Iglesias	3Ĕ
 Pere Joan Girona i Trius	3W
@@ -1307,7 +1307,7 @@ Pere-Jordi Bassegoda i Musté	3r
 Pere Josep Matas i Bover	3m
 Pere Jou Francisco|Pere Jou i Francisco	3s
 Pere Karoba	3ES
-Perekhrest	3ȇ
+Perekhrest	3Ȅ
 Per Eklund	2EMP
 Pere Koniec	3d
 Perekop Ivanov	3m
@@ -1333,9 +1333,9 @@ Perel Rivan	3EU
 Per Elsdorf Christiansen	3p
 Per Elvestuen	3Wp
 Per Elvis Granberg	3mķ
-Pérely	3ȇ
-Perelygin	3ȇ
-Perelygina	3ȇ
+Pérely	3Ȅ
+Perelygin	3Ȅ
+Perelygina	3Ȅ
 Perema	3BE
 Pere Magriñà i Cavallé	3E
 Pere Mallorquí i Balagueró	3W
@@ -1364,7 +1364,7 @@ Pere Matalonga i Montoto	3W
 Pere Mates	3p
 Pere Mayol Borrell	3p
 Pere Mayor	3ě
-Peremees	3ȇ
+Peremees	3Ȅ
 Pere Menal i Brufal	3ct
 Pere Mercader	3mĨ
 Pere Mercader i Andreu	3m
@@ -1387,7 +1387,7 @@ Pere Moragues	3rsǼ
 Pere Morey Servera	3W
 Pere Muixí i Marcet	3m
 Pere Muñoz i Hernández	3ě
-Perémy	3ȇ
+Perémy	3Ȅ
 Pere Nadal i Tortajada	3E
 Pere Nanot Renart	3W
 Père Navarro-Rosinés	3cy
@@ -1395,17 +1395,17 @@ Per Enbom	3W
 Per Enflo	3cmtĨ
 Per Englund	3mp
 Per Engström	2Wp
-Perenič	3ȇ
+Perenič	3Ȅ
 Pere Nicolau	3pǼ
 Pere Nicolau Bover|Pere Nicolau i Bover	3r
 Pere Noguera	3s
 Pere Nogués Solé	3EP
 Per Enoksson	3m
 Pere Nolasc Bofill i Mascaró	3W
-Perens	3ȇ
+Perens	3Ȅ
 Pedro Nubiola Espinós|Pere Nubiola i Espinós	3Ĕ
 Pere Nunyes	3pǼ
-Perényi	3ȇ
+Perényi	3Ȅ
 Perényi Szabolcs	3EF
 Pere Ollé i Asencio	3EP
 Pere Oller	3s
@@ -1416,8 +1416,8 @@ Pere Orlandis i Despuig	3W
 Pere Orpí Ferrer	3W
 Pere Ortín	3Wd
 Pere Ortís Escuer	3W
-Perepadia	3ȇ
-Pere Palau i González de Quijano	3Wǵ
+Perepadia	3Ȅ
+Pere Palau i González de Quijano	3W
 Pere Pascual i de Sans	3c
 Pere Pasqual Ferreras i Escarràs	3m
 Pascual Pedro Moles|Pere-Pasqual Moles	3p
@@ -1456,7 +1456,7 @@ Pere Puntí i Terra	3s
 Pere Queralt i Fargas	3p
 Pere Queraltó Segarra	3W
 Pere Querol i Vinyals	3EFǦ
-Perera	3ȅ
+Perera	3Ȃ
 Pere Rabassa	3m
 Pere Rebassa Bisquerra	3m
 Pere Reig i Fiol	3W
@@ -1473,7 +1473,7 @@ Pere Riera	3W
 Pere Riera i Riquer	3W
 Pere Rigald	3f
 Pere Rigau i Poch	3hm
-Per-Erik	3ȏ
+Per-Erik	3Ȍ
 Pererik Åberg	3c
 Per Erik Austberg	3E
 Pererik Böklin	3p
@@ -1544,8 +1544,8 @@ Pere Serra i Gonzàlez	3m
 Pere Serrano	3m
 Pere Serra Pastor	3W
 Pere Serrat Portet	3r
-Pereshkolnik	3ȇ
-Peresild	3ȇ
+Pereshkolnik	3Ȅ
+Peresild	3Ȅ
 Père Six	3r
 Peres Jepchirchir	2E
 Pere Solà i Gussinyer	3W
@@ -1554,11 +1554,11 @@ Pere Solés|Pere Solés i Bahí	3WdĔ
 Pere Soto	3mu
 Pere Sotorra Ferré	3Om
 Per Espen Stoknes	3ě
-Peress	3Ȅȇ
+Peress	3ȁȄ
 Per Estenberg	3r
 Pere Suau Palou	3W
 Pere Sust Sagau	3EK
-Peret	2amuǾȇ
+Peret	2amuȄ
 Pere Taillant	3W
 Pierre Talrich|Pere Talrich	3Wǵ
 Pere Tàpias	3am
@@ -1576,7 +1576,7 @@ Pere Torrent	3s
 Pere Torroella	3Wǵ
 Pere Tresfort	3W
 Perets Miransḳi	3W
-Peretti	3ȁ
+Peretti	3Ǿ
 Pere Tumbas Hajo	3m
 Pere Tutusaus	3EP
 Pere Tuyet	3W
@@ -1593,7 +1593,7 @@ Fritz Naphtali|Peretz Naftali	3Wě
 Peretz Sandler	3hm
 Peretz Smolenskin	3W
 Peretz Weinreich	3p
-Pere Ubu	2mǾ
+Pere Ubu	2m
 Per Eugen Kristiansen	3Ec
 Pere Urgellès i Marquès	3ps
 Pere Vall	3p
@@ -1605,7 +1605,7 @@ Pere Ventayol Suau	3ě
 Pere Ventura	3a
 Pere Ventura i Virgili	3EFgǦ
 Pere Verdaguer i Juanola	3W
-Pereverzev	3ȇ
+Pereverzev	3Ȅ
 Pere Vicent Zabata i Grifolla	3W
 Pere Vidiella i Simó	3s
 Pere Vila	3m
@@ -1614,20 +1614,19 @@ Pere Villalba i Varneda	3W
 Pere Vinyoles i Vivet	3W
 Pere Viver Aymerich	3p
 Pedro Voltes|Pere Voltes i Bou	3Wě
-Perevoshchikov	3ȇ
-Perevoshchikova	3ȇ
-Perevozchenko	3ȇ
-Perevozchikov	3ȇ
-Perevozchikova	3ȇ
-Perevoznikov	3ȇ
+Perevoshchikov	3Ȅ
+Perevoshchikova	3Ȅ
+Perevozchenko	3Ȅ
+Perevozchikov	3Ȅ
+Perevozchikova	3Ȅ
+Perevoznikov	3Ȅ
 Per Ewert	3c
 Pere Wihongi	3m
 Pere Ynglada i Sallent	3p
-Pereyra	3ȅ
+Pereyra	3Ȃ
 Pere Ysàs	3ě
 Pere Ysern Alié|Pere Ysern i Alié	3p
 Père Yvon	3W
-Perez	3Ȋ
 Pereza	3m
 Pérez Celis	3ps
 Perez Hilton	2Wa
@@ -1666,7 +1665,7 @@ Per Ferskaug	3E
 Per Fett	3c
 Perfidious Words	3m
 Per Figved	3EF
-Perfilyev	3ȇ
+Perfilyev	3Ȅ
 Perfinn Hansen	3E
 Per Fischer	1p
 Per Fisker	3mħ
@@ -1688,7 +1687,7 @@ Per Franklin	3EM
 Per Frantzen	3EF
 Per-Frederik Cederbaum	3EP
 Per Frederiksen	3E
-Per Fredrik Åsly	3amķǲ
+Per Fredrik Åsly	3amķ
 Per Fredrik Glommé	3p
 Per Fredrik Kjølner	3m
 Per Fredriks	3p
@@ -1698,7 +1697,7 @@ Per Fredrik Wright	1EF
 Per Fresk	3E
 Per Freudenthal	3W
 Per Friberg	3r
-Per Frick	3EFǮ
+Per Frick	3EF
 Per Fridtjov Bonsaksen	3m
 Per Friman	3m
 Per Frimann	3EFǯ
@@ -1717,7 +1716,7 @@ Per Funch Jensen	3EFg
 Per Gade	3EF
 Per Gahrton	3ě
 Per Gammelgaard	3W
-Pergar	3ȇ
+Pergar	3Ȅ
 Per Garegg	3c
 Per Gavatin	3a
 Per Gavelius	3a
@@ -1726,7 +1725,7 @@ Per H. Gedda|Per Gedda	3E
 Per Geijer	3c
 Pergentino da Arezzo	3ǻ
 Pehr Georg Scheutz|Per Georg Scheutz	2c
-Perger	3Ȃ
+Perger	3ǿ
 Per Gerhard	1Wad
 Per Gerhard Ihlen	3cy
 Per Gessle	2uĒ
@@ -1738,9 +1737,9 @@ Per Gjemre	3p
 Per Gjersøe	3a
 Per G. Jonson|Per Gunnar Jonson	3Ed
 Per Glad	3W
-Pergler	3Ȃ
+Pergler	3ǿ
 Per G. Nyman	3Eĭ
-Pergolini	3ȁ
+Pergolini	3Ǿ
 Per Göransson|Pär Göransson	3p
 Per-Göran Ylander	3r
 Per Gørvell	3a
@@ -1826,7 +1825,7 @@ Per Heidenreich	3Eĭ
 Per Heine Sande	3EV
 Per Helge	3W
 Per Helge Moen	3p
-Per Helge Sørensen	3Wǳ
+Per Helge Sørensen	3W
 Per Heliasz	3EF
 Per Hellerud	3mu
 Per Hellgren	3m
@@ -1838,7 +1837,7 @@ Per Henricsson	3ET
 Per-Henrik Croona	3E
 Per Henrik Gusrud	3m
 Per Henrik Nilsson	3p
-Per Henriksen	3EFgǭ
+Per Henriksen	3EFg
 Per Henrik Stenstrøm	3W
 Per Henrik Wallin	3mĀĨ
 Per-Henry Richter	3W
@@ -1884,16 +1883,16 @@ Peria Jerry	3EĪ
 Periala	3ǻ
 Perial Ndengue	3EFjǪ
 Per I. Ananiassen	3W
-Periandro|Periander	2Wfǵǻ
+Periandro|Periander	2Wfǻ
 Periander	3Wǻ
 Periannan Senapathy	3c
 Perianne Jones	3E
-Perianu	3ȇ
+Perianu	3Ȅ
 Periasamy Rengaiyan	3cy
 Peri Baumeister	3a
 Peri Bevilaqua	3ĝ
 Peribsen|Seth-Peribsen	2ęǻ
-Perič|Perkin	3ȇ
+Perič|Perkin	3Ȅ
 Perica Bukić	3E
 Perica Cicijelj	3EFj
 Perica Dimitrijević	3E
@@ -1912,8 +1911,7 @@ Perica Stojanović	3mħ
 Perica Vlašić	3ES
 Perica Vukičević	3E
 Perica Zdravkovic	3m
-Peri Chang	3ǲ
-Pericle	3ȍ
+Pericle	3Ȋ
 Pericle Ducati	3c
 Pericle Fazzini	3ps
 Pericleitus	3mǻ
@@ -1942,7 +1940,7 @@ Pericles of Limyra	3ǻ
 Pericles of Lydia	3f
 Péricles Pacheco da Silva	3ĳ
 Périclès Pantazis	3p
-Péricles Santos Pereira|Péricles Pereira	3EFǪǭ
+Péricles Santos Pereira|Péricles Pereira	3EFǪ
 Péricles Prade	3wĲ
 Péricles Rodrigues do Nascimento	3ĳ
 Péricles S. do Rêgo|Péricles S. Rêgo	3cky
@@ -1953,7 +1951,7 @@ Péri Cochin	3Wa
 Perico el del Lunar	3mu
 Perico Fernández	3EU
 Perico Gómez	3a
-Pericoli	3ȁ
+Pericoli	3Ǿ
 Pericoma Okoye	3m
 Pericón de Cádiz	3m
 Perico Pastor i Bodmer	3p
@@ -1965,11 +1963,11 @@ Peride Celal	3W
 Peridis	3Wrě
 Per Idivuoma	3W
 Perieres of Chalcis	3Ě
-Periețeanu	3ȇ
+Periețeanu	3Ȅ
 Perigenes of Alexandria	3E
 Perigeo	3m
 Peri Gilpin	2a
-Périgord	3Ȇ
+Périgord	3ȃ
 Peri Han	3a
 Perihan Altındağ Sözeri	3am
 Perihan Çınar	3E
@@ -2021,23 +2019,22 @@ Perikl Stavrov	3W
 Miguel Ángel Alonso|Periko Alonso	1CEFĥǦǯ
 Perilo de Atenas|Perilaus	3cs
 Perilaus	3ǻ
-Perillán	3ȅ
-Perilli	3ȁ
-Perillo	3ȁ
+Perillán	3Ȃ
+Perilli	3Ǿ
+Perillo	3Ǿ
 Perilo Teixeira	3ĳ
 Peri Marošević	3EFǬ
-Périn	3Ȇ
+Périn	3ȃ
 Perina Lokure Nakang	3E
 Perin Chandra	3W
 Perin del Vaga|Perino del Vaga	2pǼ
 Perine Nenkampi Oltaruesh	3E
-Perinetti	3ȁ
+Perinetti	3Ǿ
 Perinetto da Benevento	3p
 Peri Neufeld	3EF
 Per-Inge Bengtsson	3E
 Per Inge Bjørlo	3ps
 Per Inge Jacobsen	3C
-Per Ingelsgard	3ǳ
 Per-Inge Rudström	3s
 Per Ingesman	3ě
 Per-Inge Tällberg	3E
@@ -2045,14 +2042,14 @@ Per Inge Torkelsen	3W
 Per-Inge Walfridson	3EP
 Per-Ingvar Brånemark	3cĔ
 Per Ingvar Haukeland	3f
-Perini	3ȁ
+Perini	3Ǿ
 Perin Jamsetjee Mistri	3r
 Périnne Moncrieff|Pérrine Moncrieff	3Wcy
 Perino	3EFǤ
 Perino Fiorentino	3m
 Peripoltas	3ǻ
 Peri Rosenfeld	3p
-Peris	3ėȅ
+Peris	3ėȂ
 Peri Sandria	3CEFǬ
 Periša Pešukić	3EF
 Peri Schwartz	3p
@@ -2062,12 +2059,12 @@ Peris Jerono	3Eī
 Peris Kamau	3cy
 Peris Pardede	3W
 Peris Persi	3c
-Périssé	3Ȇ
+Périssé	3ȃ
 Perissone Cambio	3mǼ
 Peri Suzan Özkum|Peri Suzan Günay	3Ĕ
 Peritan Bozdag	3EFj
 Peri Ubu	3m
-Perivaldo Lúcio Dantas|Perivaldo	3BEġĢǎǟǭ
+Perivaldo Lúcio Dantas|Perivaldo	3BEġĢǎǟ
 Perivan dos Santos	3EF
 Per Ivar Fornes	3EF
 Per Ivar Martinsen	3Wm
@@ -2089,7 +2086,7 @@ Periyasaamy Thooran	3Wmǵ
 Perizaad Zorabian	3a
 Perizat A. Esenbekova	3cy
 Perizoma Group	3p
-Perizonius	3ěȂ
+Perizonius	3ěǿ
 Per Jacob Liedbeck	3Ĕ
 Per Otnes|Per Jacob Otnes	3ě
 Per Jacobsen	2CEFW
@@ -2105,7 +2102,7 @@ Per Javette	3EFU
 Per Jemsby	3ET
 Per Jensen	1EF
 Per Jernberg	3m
-Per Joar Hansen	3CEFǯ
+Per Joar Hansen	3CEF
 Per Joel Berndtsson	3m
 Per Johan Carlsson	3m
 Per Johan Edvard Baeckstrom|Edvard Bäckström	3W
@@ -2134,8 +2131,8 @@ Per Jorsett	3E
 Per Josefsson	3p
 Per José Karlén	3W
 Per Josephson	3W
-Perjovschi	3ȇ
-Perju	3ȇ
+Perjovschi	3Ȅ
+Perju	3Ȅ
 Per Juhl	3E
 Per Juul	3m
 Per Juul Ulrich	3E
@@ -2153,18 +2150,17 @@ Per Karlsson|Per-Ola Karlsson	2EFKīǭ
 Per Kartvedt	3r
 Per Kasperi	3E
 Per Kauczki	3m
-Per Kaufeldt	3CEFǮ
+Per Kaufeldt	3CEF
 Per K. Bakken	3W
 Perkele	3m
 Per Kellin	3ĝ
 Per K. Eriksson	3E
 Per Keyser Frølich	3c
-Perkin	3Ȅ
+Perkin	3ȁ
 Per Kinde	3E
-Perkins	3Ȋ
 Perkins Harnly	3p
-Perkinson	3Ȅ
-Per Kirkeby	2Wcdprsǵ
+Perkinson	3ȁ
+Per Kirkeby	2Wcdprs
 Per Kjærgaard Nielsen	3E
 Per Kjellgren	3E
 Per Kjellin	3E
@@ -2174,18 +2170,18 @@ Per Kjeve	3a
 Per Kjølberg	3E
 Per Kleiva	3ps
 Per K. Løberg	3Wm
-Per Knudsen	2CEFrǭ
+Per Knudsen	2CEFr
 Per Knut Aaland	3E
 Per Knuts	3Eī
 Per Knutsen	3WĴ
 Per Knutzon	3ad
-Perko	3ȇ
+Perko	3Ȅ
 Per Kofstad	3c
 Per Köhler|Pehr Köhler	3p
 Per Kolstad	3mĀĨ
 Pērkons	36m
 Per Kornhall	3Wcy
-Perkowski	3ȇ
+Perkowski	3Ȅ
 Per Krafft|Per Krafft the Elder	3p
 Per, the younger Kraft|Per Krafft the Younger	3p
 Per Kramer	3ps
@@ -2207,13 +2203,13 @@ Per Kristian Skalstad	3hm
 Per Kristian Skulberg	3Ĕ
 Per Kristian Støbakk	3m
 Per Kristian Trollvik	3mķ
-Per Kristoffersen	3EFǮ
+Per Kristoffersen	3EF
 Per Krogh	3Eī
 Per Krohg	3ps
 Per Krøis Kjærsgaard	3Wm
 Per Krøldrup	2EFǭ
 Per Krusell	3ě
-Perks	3Ȅ
+Perks	3ȁ
 Per Kulling	3Ĕ
 Per Kvernberg	3E
 Per Kvist	3WamĴ
@@ -2226,7 +2222,7 @@ Perla Amanda Muñoz	3E
 Perla Assunção	3AE
 Perla Bárcenas	3E
 Perla Batalla	3m
-Perla Bautista	3aǳ
+Perla Bautista	3a
 Perla Beltrán	3Ǵ
 Perla Bjurenstedt	3mķ
 Perla Bustamante	3Eī
@@ -2281,8 +2277,8 @@ Perla Vatiero	3ǲǴ
 Perla Velázquez-Ríos	3cy
 Perla Wahnón Benarroch	3cl
 Perla Zúñiga	3DWm
-Perlea	3ȇ
-Perleberg	3Ȃ
+Perlea	3Ȅ
+Perleberg	3ǿ
 Perle Bouge	3ES
 Per Ledin	3E
 Per Leegaard	3E
@@ -2314,10 +2310,10 @@ Per Lindholm	3E
 Per Lindqvist	3am
 Per Lindström	3ct
 Per Lindvall	3mħ
-Per Line	3rȊȍ
+Per Line	3rȊ
 Per Linér	3p
 Perline Razafiarisoa	3m
-Perling	3ȇ
+Perling	3Ȅ
 Perli Pelzig	3ps
 Per Lisper	3r
 Perlita de Huelva	3m
@@ -2336,7 +2332,7 @@ Per Lönndahl	3a
 Per Lønning	3Wf
 Per Loraas	3EF
 Lothar Lindtner|Per Lothar Lindtner	3am
-Perlov	3ȇ
+Perlov	3Ȅ
 Per Lövfors	3EF
 Perls|Fritz Perls	2Ĕě
 Per Lund	3p
@@ -2353,7 +2349,6 @@ Per Lyngemark	3EĬ
 Per Lysander	3W
 Per Lysne	3p
 Per Maaranniitty	3W
-Permadi Arya	3ǲ
 Per Madsen	3EF
 Per Magne Aadnanes	3W
 Per Magne Eide	3E
@@ -2398,14 +2393,14 @@ Per Mattingsdal	3E
 Per Mattson	3ES
 Per Mattsson	3a
 Per Maurseth	3ě
-Perme	3ȇ
+Perme	3Ȅ
 Per Meinich	3ě
 Per Mertesacker	1Cǭ
 Per Michael Johansen	3c
 Per Midtstigen	3EmĒ
 Permi Jhooti	3EFj
 Per Mikkelsen	3EF
-Perminov	3ȇ
+Perminov	3Ȅ
 Per M. Koch	3f
 Per Moberg	3EĬ
 Per Mobrand	3E
@@ -2425,18 +2420,18 @@ Permpol Choey-Aroon	3d
 Per Müller	1m
 Per Müllertz	3EU
 Per Munkberg	3m
-Permyakov	3ȇ
+Permyakov	3Ȅ
 Per Myrberg	3am
 Perna Krick	3s
 Pernal Williams	3EF
 Pernåmästaren	3r
 Pernando Amezketarra	3Wm
 Per Naroskin	3Wě
-Perne	3ȇ
+Perne	3Ȅ
 Pernebe|Perneb	3ǻ
 Per Neble	3s
-Perneet Chauhan	3aǴ
-Pernell	3ĔȄ
+Perneet Chauhan	3a
+Pernell	3Ĕȁ
 Pernell Cooper	3E
 Pernell Davis	3EĪ
 Pernelle Carron	3E
@@ -2447,18 +2442,18 @@ Pernell Saturnino	3m
 Pernell Schultz	3EF
 Pernell Whitaker	2EU
 Pernessa C. Seele	3cy
-Pernet	3Ȇ
-Pernette	3Ȇ
+Pernet	3ȃ
+Pernette	3ȃ
 Pernette Cameron	3EX
 Pernette Chaponnière	3WĴ
 Pernette du Guillet	3WǵǼ
 Pernette Osinga	3E
-Pernety	3Ȇ
+Pernety	3ȃ
 Perng Fai-nan	3ě
-Pernhart	3ȇ
+Pernhart	3Ȅ
 Pernia Qureshi	3e
 Pernice Brothers	3m
-Per Nielsen	1EFmǭ
+Per Nielsen	1EFm
 Per Niila Stålka	3m
 Pernilla Allwin	3a
 Pernilla Andersson	3m
@@ -2496,7 +2491,7 @@ Pernilla Wahlgren	3amĒ
 Pernilla Wiberg	2E
 Pernilla Winberg	3E
 Pernilla Wittung-Stafshede	3cly
-Pernille	3ȏ
+Pernille	3Ȍ
 Pernille Aalund	3W
 Pernille Abd-El Dayem	3W
 Pernille Agerholm	3E
@@ -2567,7 +2562,7 @@ Per Nilsson	2EFGWmīĴǭ
 Per Nilsson Dahlberg	3m
 Per Nilsson-Öst	3s
 Per Nilsson-Tannér	3W
-Perniola	3ȁ
+Perniola	3Ǿ
 Per Nordahl	3E
 Per Nordan	3r
 Per Nordangård	3W
@@ -2579,7 +2574,7 @@ Per Nordström	3E
 Per Noreen	3E
 Per Nørgård	2mē
 Per Nørup-Hansen	3EĬ
-Pernoud	3Ȇ
+Pernoud	3ȃ
 Per Nygårds	3E
 Per Nyhaug	3mĀħ
 Per Nylin	3EN
@@ -2596,7 +2591,7 @@ Pero Blazevski	3EK
 Pero Bodroža	3p
 Pero Budak	3Waǵ
 Pero Cameron	3EK
-Peroci	3ȇ
+Peroci	3Ȅ
 Pero Čimbur	3W
 Pero Coelho de Sousa	3Q
 Pero da Covilhã	2QǼ
@@ -2636,7 +2631,7 @@ Pero Gotovac	3m
 Per Ögren	3E
 Pero Guillén de Segovia	3W
 Per Öhagen	3a
-Perohanych	3ȇ
+Perohanych	3Ȅ
 Per Ohlin	3c
 Per Ohlsson	3hm
 Per Öhman	3m
@@ -2684,7 +2679,7 @@ Perolina Usami	3am
 Péroline Ojardias	3E
 Pero LjubiÄ‡	3E
 Per Ollén	3Wm
-Per-Olof	3ȏ
+Per-Olof	3Ȍ
 Per-Olof Arvidsson	3E
 Per-Olof Åstrand	3cyĔ
 Per Olof Bernhard Wahlberg	3hm
@@ -2733,7 +2728,7 @@ Per Olof von Törne	3ě
 Per Olof Zachrisson	3p
 Pero Lopes de Sousa	3Q
 Pedro López de Ayala|Pero López de Ayala	3WěǵǼ
-Per-Olov	3ȏ
+Per-Olov	3Ȍ
 Per-Olov Andersson	3E
 Per-Olov Brasar	3E
 Per-Olov Danielsson	3E
@@ -2752,7 +2747,7 @@ Per-Olov Strand	3EF
 Per-Olov Zennström	3W
 Per Olsen	3EN
 Perols Gudmund Olsson	3m
-Per Olsson	3CEFǮ
+Per Olsson	3CEF
 Pero Luostarinen	3s
 Pero Mafaldo	3Wm
 Pero Mandić	3p
@@ -2765,7 +2760,7 @@ Pero Mićić	3W
 Pero Mihajlović	3EF
 Pero Miljković	3s
 Pero Mioč	3W
-Perona	3ȁȄȅ
+Perona	3ǾȁȂ
 Peronet Lamy	3p
 Per O. Nicolaisen	3Eī
 Per O. Nilsgård	3E
@@ -2776,7 +2771,7 @@ Peron Rios	3qw
 Pero Pais|Pedro Páez	2QW
 Pero Pavlovic	3W
 Pero Peic Tukuljac	3W
-Pero Pejić	3EFǮ
+Pero Pejić	3EF
 Pero Popović	3p
 Pero Radicic	3a
 Per Ørn	3EĬ
@@ -2786,7 +2781,7 @@ Per Oscar Andersen	1Eī
 Per Oscar Gustav Dahlberg	3ps
 Per-Oskar Persson|Per Oscar Persson	3c
 Per Oscarsson	2ad
-Perosi	3ȁ
+Perosi	3Ǿ
 Pero Simić	3Wě
 Pero Sisa	3m
 Pero Škerl	3a
@@ -2797,19 +2792,19 @@ Pero Slijepčević	3ě
 Per Österlund	3r
 Pero Stojancevic	3a
 Pero Stojkić	3EF
-Pérot	3Ȇ
+Pérot	3ȃ
 Perotá Chingó	3m
 Pero Tadić	3EU
 Perot de Garbalei	3W
 Perot de Vilanova i Perves	3W
 Pérotin	2m
 Per Ottesen	3EW
-Perotti	3ȁ
+Perotti	3Ǿ
 Per Otto Bersang Rasmussen	3a
 Per Otto Furuseth	3E
 Pero Tutman	3cy
-Peroutka	3ȇ
-Perov	3ȇ
+Peroutka	3Ȅ
+Perov	3Ȅ
 Pero Vaz de Caminha	2W
 Per-Ove Arkevall	3EF
 Per-Ove Kellgren	3mħ
@@ -2819,7 +2814,7 @@ Per-Ove Nilsson	3E
 Per Ove Persson	3cy
 Per Ovesen	3Eī
 Per-Ove Trollsås	3Eī
-Perovič	3ȇ
+Perovič	3Ȅ
 Pero Viviaez	3Wm
 Pero Vučica	3EK
 Per Owe Smiding	3Eī
@@ -2834,11 +2829,11 @@ Perozes I Cuxanxá|Peroz I Kushanshah	3ǻ
 Perozes II Cuxanxá|Peroz II Kushanshah	3ǻ
 Pero Zlatar	3W
 Pero Zubac	3W
-Per Pallesen	3adǳ
+Per Pallesen	3ad
 Per Palle Storm	3s
 Per Palmblad	3o
 Per Palmqvist	3m
-Perpar	3ȇ
+Perpar	3Ȅ
 Perparim Beqaj	3EF
 Përparim Daiu	3CEF
 Përparim Hetemaj	2EFǯ
@@ -2846,7 +2841,7 @@ Përparim Kabo	3f
 Përparim Kovaçi	3CEF
 Përparim Rama	3r
 Per Pedersen	2EFpĬ
-Perpelea	3ȇ
+Perpelea	3Ȅ
 Per Persson	2mpruķ
 Per Persson Menlös	3m
 Perpessicius	3Wǵ
@@ -2867,8 +2862,8 @@ Pertpétue Nshimirimana|Perpétue Nshimirimana	3W
 Perpetuous Dreamer	3m
 Perphias Malekano	3EF
 Per Pihl	3r
-Perpiñá	3ȅ
-Perpiñán	3ȅ
+Perpiñá	3Ȃ
+Perpiñán	3Ȃ
 Per Pinstrup-Andersen	3ě
 Per Planhammar	3W
 Per Platou	3m
@@ -2877,21 +2872,21 @@ Per Pondaven	3Wcy
 Per Poulsen	3EF
 Perquisite	3m
 Per Qvale	3W
-Perra de Satán	3Wǲ
+Perra de Satán	3W
 Per Ragnar	3Waǵ
 Per-Ragnar Bergkvist	3E
 Perran Kutman	3a
 Per Rasmussen	3ES
 Per Ratvik	3W
 Per Ravn Omdal	3EF
-Perreau	3Ȇ
-Perreault	3Ȇ
-Perreaux	3Ȇ
+Perreau	3ȃ
+Perreault	3ȃ
+Perreaux	3ȃ
 Perrée Raimond	3a
 Per Reidarson	3hm
-Perrelli	3ȁ
+Perrelli	3Ǿ
 Perrenoud	3cy
-Perrette	3ȍ
+Perrette	3Ȋ
 Perrette Pradier	3a
 Perrette Souplex	3a
 Perre van den Brink	3W
@@ -2899,22 +2894,22 @@ Per Rex Christensen	3c
 Perrey and Kingsley	3m
 Perrey Reeves	2aǷ
 Per Rhedin	3W
-Perri	3ȁ
+Perri	3Ǿ
 Perri 6	3ě
 Perri Cutten	3e
-Perrie	3ȍ
+Perrie	3Ȋ
 Perri Eason	3cy
 Perrie Edwards	2m
 Perrie Lai	3a
-Perrier	3aȆ
+Perrier	3aȃ
 Perrie Voss	3ad
 Perrig Quéméneur	3EĬ
 Perri Klass	3W
 Perri Lister	3am
-Perrín	3ȅ
+Perrín	3Ȃ
 Per Rinaldo	3mķǳ
 Perrin Buford	3EK
-Perrin d'Angicourt	3Wmǵ
+Perrin d'Angicourt	3Wm
 Perrine	3m
 Perrine Clair	3E
 Perrine Clauzel	3EĬ
@@ -2939,7 +2934,7 @@ Perrine Simon-Nahum	3ě
 Perrine Tripier	3W
 Perrin Jones	3Ĕ
 Perrin Manzer Allen	3m
-Perrino	3ȁ
+Perrino	3Ǿ
 Perrin Remiet	3p
 Perrion Winfrey	3EĪ
 Perri Peltz	3d
@@ -2953,34 +2948,34 @@ Perri Williams	3E
 Perro Aguayo	3Eǰ
 Perro Aguayo Jr.	3Eǰ
 Per Roald	3Wp
-Perrochet	3Ȇ
-Perro de Guerra Jr.	3Eǰ
+Perrochet	3ȃ
+Perro de Guerra Jr.	3E
 Per Röding	3p
 Per Rollum	3E
 Per Rom	3Epī
-Perroncito	3ȁ
-Perrone	3ȁ
-Perroni	3ȁ
+Perroncito	3Ǿ
+Perrone	3Ǿ
+Perroni	3Ǿ
 Per Rönnmark	3E
 Per Røntved	3EFǭ
 Per Rosell	3Eī
 Per Rosén	3c
 Perrosky	36m
 Perrot de Neele	3m
-Perrotta	3ȁ
-Perrottet	3Ȇ
+Perrotta	3Ǿ
+Perrottet	3ȃ
 Perrozompopo	3m
 Perr Schuurs	2EFǜǩ
 Perrucho	3E
-Perruchon	3Ȇ
+Perruchon	3ȃ
 Per Rud	3CEF
 Per Rudenstam	3r
 Per Runberg	3m
 Per Rundberg	3mĨ
 Per Runeson	3c
 Per Rune Wølner	3EF
-Perruzza	3ȁ
-Perry	3Ȋȏ
+Perruzza	3Ǿ
+Perry	3ȇȌ
 Perry Aaron Glick	3cy
 Perry Adair	3Eĭ
 Perry Adkisson|Perry L. Adkisson	3cy
@@ -3034,7 +3029,7 @@ Perry Doolittle	3EĬ
 Perry Maxwell|Perry Duke Maxwell	3r
 Perry Ellis	1EKe
 Perry Engle	3Ĕ
-Perry Farrell	3ESamuķǶ
+Perry Farrell	3ESamuķ
 Perry Fenwick	3a
 Perry Fewell	3EĪ
 Perry Filkins	3EM
@@ -3071,10 +3066,10 @@ Perry Johnson	1E
 Perry Jones	1ET
 Perry Jones III	1EK
 Perry Joseph Green	1f
-Perry-Keene	3Ȅ
+Perry-Keene	3ȁ
 Perry Kemp	3EĪ
 Perry Keyes	3m
-Perry King	1adǳ
+Perry King	1ad
 Perry Kitchen	3EFǬǯ
 Perry Kivolowitz	3c
 Perry Klein	1EĪ
@@ -3095,7 +3090,7 @@ Perry Malik	3E
 Perry Marshall	1E
 Perry Martin	1EFg
 Perry Martter	3E
-Perry Mattfeld	3aǴ
+Perry Mattfeld	3a
 Perry McCarty	3c
 Perry McGillivray	3EN
 Perry McGriff	3EĮ
@@ -3115,10 +3110,10 @@ Perry Murdock	3a
 Perry Mutapa	3EFǪ
 Perry Nesselaar	3EFǩ
 Perry Newberry	3a
-Perry Ng	3EFǬǭ
+Perry Ng	3EFǬ
 Perry N. Halkitis	3ě
 Perry Nisen	3cy
-Perry N. Vekroff	3adǶ
+Perry N. Vekroff	3ad
 Perry O. Crawford, Jr.	3c
 Perry Ogden	3d
 Perry Olsson	3E
@@ -3184,8 +3179,8 @@ Per Sæmund Bjørkum	3m
 Per Sætersdal	3ES
 Perseu de Cítio|Persaeus	3fǻ
 Persaios|Persaeus	3s
-Peršak	3ȇ
-Persakis	3ȇ
+Peršak	3Ȅ
+Persakis	3Ȅ
 Persa Koumoutsi	3W
 Per Samuelshaug	3E
 Per Sandahl Jørgensen	3EĬ
@@ -3207,8 +3202,8 @@ Per Saxvall	3E
 Per Schaanning	3a
 Per Scheel-Krüger	3a
 Per Schei	3c
-Perscheid	3Ȃ
-Perschke	3cyȂ
+Perscheid	3ǿ
+Perschke	3cyǿ
 Per Schlüter	3W
 Per Schönhult	3p
 Per Schreiner	3ě
@@ -3221,11 +3216,11 @@ Per se	3m
 Perseguição em Lyon|Persecution in Lyon	3ė
 Persefone	3m
 Persefoni Megalofonou	3cy
-Persekivi	3ȇ
-Persen	3ȉ
+Persekivi	3Ȅ
+Persen	3Ȇ
 Persenet	3ǻ
 Per S. Enger	3cy
-Perseo	3ȍ
+Perseo	3Ȋ
 Perseo Miranda	3mķ
 Persephone	3Emǰ
 Persephone Borrow	3cy
@@ -3244,16 +3239,16 @@ Perseus Painter	3p
 Perseverance Moleta	3a
 Perseverando José Rodrigues Ferreira	3ĳ
 Pers Hans Olsson	3m
-Pershin	3ȇ
-Pershing	3Ȅ
+Pershin	3Ȅ
+Pershing	3ȁ
 Persia Blue	3a
 Persiana Jones	3m
-Persiani	3ȁ
+Persiani	3Ǿ
 Persian Risk	35m
 Steph De Lander|Persia Pirotta	3Eǰ
 Persia White	3a
 Persia Woolley	3W
-Peršič	3ȇ
+Peršič	3Ȅ
 Persida Bancheva	3a
 Persi Diaconis	3ctǽ
 Per Siegbahn	3c
@@ -3265,17 +3260,16 @@ Persi Gurvich	3c
 Persi Iveland	3m
 Persimmon Blackbridge	3W
 Per Simon Edström	3W
-Peršin	3Ȇȇ
-Persing	3Ȃ
-Persio	3ȁ
+Peršin	3ȃȄ
+Persing	3ǿ
+Persio	3Ǿ
 Pérsio Arida	3ě
-Persis	3Ȋ
 Persis Bekkering	3W
 Persis Drell	3cl
 Persis Goodale Thurston Taylor	3p
 Persis Greely Anderson	3W
 Persis Karim	3Wdǵ
-Persis Khambatta	2aǴ
+Persis Khambatta	2a
 Persis Kirmse	3p
 Persis Oteng	3EFj
 Persis Robertson	3p
@@ -3290,14 +3284,14 @@ Per Skaflem	3W
 Per Skans	3hm
 Per Skareng	3mu
 Per Skau	3E
-Perske	3Ȃ
-Perski	3ȇ
+Perske	3ǿ
+Perski	3Ȅ
 Per Skift	3a
 Per Skjæret Strømhaug	3E
 Per Skjerwen Olsen	3EF
 Per Skjølsvik	3a
 Per Skogsberg	3s
-Per Skou	3EFǭ
+Per Skou	3EF
 Per Skovdal	3p
 Per Smed	3c
 Per Šmidl	3W
@@ -3310,23 +3304,23 @@ Per Sogstad	3W
 Per Søilen	3W
 Per Solemdal	3cy
 Per Solemslie	3r
-Peršolja	3ȇ
+Peršolja	3Ȅ
 Per Sommar	3p
-Person	3Ȃ
+Person	3ǿ
 Personal Best	3ċ
 Personality Crisis	3ċ
 personal life of Marcus Tullius Cicero	3W
 Personal Trainer	3m
 Per Sondén	3ě
-Persone	36mȁ
+Persone	36mǾ
 Per Sonerud	3dp
 Person Gobelinus	3ě
 Person L	3Č
 Per Sonniks	3p
-Persons	3Ȅ
+Persons	3ȁ
 Per Sønstabø	3EF
 Personz	36m
-Persoon	3ȉ
+Persoon	3Ȇ
 Per Sören Johansson	3EF
 Per Sørensen	3EP
 Per Spett	3E
@@ -3354,7 +3348,7 @@ Per Stridfeldt	3E
 Per Strömberg	3ě
 Per Stümer	3EK
 Per Stureson	3EP
-Persu	3ȇ
+Persu	3Ȅ
 Persuader	3m
 The Persuasions	3m
 Per Sundahl	3r
@@ -3388,11 +3382,11 @@ Pertev Mehmed Said Paşa	3Wm
 Pertev Naili Boratav	3W
 Pertev Öngüner	3EK
 Pertew Kirmasani	3W
-Perthel	3Ȃ
+Perthel	3ǿ
 Per Theodor Haugen	3a
-Perthes	3Ȃ
+Perthes	3ǿ
 Per Thielemann	3m
-Perth Nakhun Screaigh|Nakhun Screaigh	3aǲ
+Perth Nakhun Screaigh|Nakhun Screaigh	3a
 Per Thomas Hille	3E
 Per Thorén	3E
 Per Thorkildsen	3EĬ
@@ -3402,18 +3396,18 @@ Per Thorslund	3cy
 Per-Thorsten Hammarén	3a
 Per Thorvald Larsen	3W
 Per Thunarf	3mĨ
-Perti	3ȁ
+Perti	3Ǿ
 Per Tidemann	3EF
-Pertik	3ȇ
-Pertile	3ȁ
+Pertik	3Ȅ
+Pertile	3Ǿ
 Pertinax|Publius Helvius Pertinax	1ǻ
 Pertinax the Younger|Pertinax Caesar	3ǻ
 Pertinaz de Bizâncio|Pertinax of Byzantium	3ǻ
 Per Tinius Fremstad-Waldron	3Eī
 Per Tjernberg	3mħ
 Pert Kelton	3aǷ
-Pertl	3Ȃ
-Pertmann	3Ȃ
+Pertl	3ǿ
+Pertmann	3ǿ
 Pert Near Sandstone	3m
 Per Tofte	3a
 Per Tofte Nielsen	3a
@@ -3421,9 +3415,9 @@ Per Togner	3E
 Per T. Ohlsson	3W
 Per Tollesson|Pehr Tollesson	3W
 Per Torgeir Waage	3EF
-Pertot	3ȇ
+Pertot	3Ȅ
 Per Tro	3mu
-Pertsov	3ȇ
+Pertsov	3Ȅ
 Pertti Ahokas	3E
 Pertti Ahonen	3Eě
 Pertti Alaja	3CEFg
@@ -3575,17 +3569,17 @@ Perttu Saksa	3ds
 Perttu Salmi	3EK
 Perturbator	3m
 Perturbazione	3m
-Pertwee	3Ȅ
+Pertwee	3ȁ
 Peru Abarrategi	3Wm
 Peru Alfaro	3E
 Peru Cámara	3W
-Perucca	3ȁ
+Perucca	3Ǿ
 Peruchín	3mĨ
-Perucho Conde	3Wamǳ
-Perucho Figueredo	3Wmǵ
+Perucho Conde	3Wam
+Perucho Figueredo	3Wm
 Per Udd	3p
 Peru Galbete	3muĨ
-Perugini	3ȁ
+Perugini	3Ǿ
 Perugu Ramakrishna	3Wǵ
 Peru Larrañaga	3EF
 Per-Ulf Helander	3E
@@ -3602,7 +3596,7 @@ Perumal Subramanian	3E
 Perumbadavam Sreedharan	3W
 Perumbavoor G. Raveendranath	3m
 Perumparambath Anthaf	3E
-Perunchithiranar	3Wǵ
+Perunchithiranar	3W
 Perú Negro	3m
 Per Ung	3s
 Peru Nolaskoain	3EFǦ
@@ -3610,8 +3604,8 @@ Per-Uno Nilsson	3p
 Perunthevanar	3W
 Peru Rodríguez	3EFǦ
 Peru Ruiz	3EF
-Perušek	3ȇ
-Perut	3ȁ
+Perušek	3Ȅ
+Perut	3Ǿ
 Peruth Chemutai	2Eī
 Peruvanam Kuttan Marar	3m
 Peruwa	3ǻ
@@ -3619,15 +3613,15 @@ Peruz	3am
 Per Vadmand	3m
 Pervaiz Ahmed	3EF
 Pervaiz Kaleem	3d
-Pervak	3ȇ
+Pervak	3Ȅ
 Per Valla	3mu
-Pervanje	3ȇ
+Pervanje	3Ȅ
 Per van Loon	3EFǩ
 Pervaram Jagannatham	3W
 Per-Vari Kerloc'h	3W
-Per Verner Rønning	3CEFǭ
+Per Verner Rønning	3CEF
 Per Vers	3m
-Perversi	3ȁ
+Perversi	3Ǿ
 Pervertum	3m
 Per Vervik	3m
 Perverz	3m
@@ -3664,8 +3658,8 @@ Per Vogt	3W
 Per Voigt	3E
 Per Vollestad	3m
 Pehr von Afzelius|Per von Afzelius	3Ĕ
-Pervozvansky	3ȇ
-Pervushin	3ȇ
+Pervozvansky	3Ȅ
+Pervushin	3Ȅ
 Per Wadströmer	3p
 Per Wagenius	3p
 Per Wahlöö	2Wp

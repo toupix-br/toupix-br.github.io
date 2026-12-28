@@ -12,7 +12,7 @@ Raffael Behounek	3EF
 Raffael Benazzi	3s
 Raffael Chess	3EXǲ
 Raffael Corsini	3p
-Raffaele	3mȁ
+Raffaele	3mǾ
 Raffaele Abecco	3m
 Raffaele Adimari	3W
 Raffaele Albarini	3p
@@ -22,7 +22,7 @@ Raffaele Albertolli	3p
 Raffaele Alberto Ventura	3W
 Raffaele Alcibiade	3EFǒǤ
 Raffaele Aloisio	3p
-Raffaele Ametrano	3CEFǒǝǤǯ
+Raffaele Ametrano	3CEFǒǝǤ
 Raffaele Andreassi	3Wd
 Raffaele Andrea Viscuso	3m
 Raffaele Anguilla	3EFǤ
@@ -41,7 +41,7 @@ Raffaele Bastoni	3E
 Raffaele Belliazzi	3ps
 Raffaele Bendandi	3c
 Raffaele Bergamasco	3EU
-Raffaele Bianco	3EFǒǤǯ
+Raffaele Bianco	3EFǒǤ
 Raffaele Biancolino	3CEFǤ
 Raffaele Bondini	3a
 Raffaele Boschini	3p
@@ -86,7 +86,7 @@ Raffaele Ciferri	3cy
 Raffaele Contigiani	3pr
 Raffaele Corso	3cě
 Raffaele Coscia	3EFgǝǤ
-Raffaele Costantino	3CEFǝǤǯ
+Raffaele Costantino	3CEFǝǤ
 Raffaele Cotugno	3W
 Raffaele Crespi	3p
 Raffaele Cretaro	3EF
@@ -176,7 +176,7 @@ Raffaele Lucente	3Ĕ
 Raffaele Maccagnani	3p
 Raffaele Maddaluno	3E
 Raffaele Maffei|Raffaello Maffei	3Wě
-Raffaele Maiello	3EFdǝǤǯ
+Raffaele Maiello	3EFdǝǤ
 Raffaelle Mainella|Raffaele Mainella	3pr
 Raffaele Manardi	3E
 Raffaele Manari	3m
@@ -231,12 +231,12 @@ Raffaele Pierini	3CEFǤ
 Raffaele Pinto	3EP
 Raffaele Piras	3E
 Raffaele Piria	3cĔ
-Raffaele Pisu	3aǳ
+Raffaele Pisu	3a
 Raffaele Polani	3Om
 Raffaele Pontecorvo	3p
 Raffaele Pontremoli	3p
 Raffaele Postiglione	3p
-Raffaele Pucino	3EFǝǤǭ
+Raffaele Pucino	3EFǝǤ
 Raffaele Quaranta	3EFǤ
 Raffaele Quattrucci	3p
 Raffaele Rabbia	3p
@@ -253,10 +253,10 @@ Raffaele Rubini	3ct
 Raffaele Rubino	3EFǤ
 Raffaele Ruotolo	3EFǬ
 Raffaele Russo	3CEFǤ
-Raffaele Sacco	3Wmǵ
+Raffaele Sacco	3Wm
 Raffaele Sammarco	3W
 Raffaele Sannitz	3E
-Raffaele Sansone	3CEFǝǤǨǯ
+Raffaele Sansone	3CEFǝǤǨ
 Raffaele Santoli	3m
 Raffaele Scalese	3Om
 Raffaele Scalia	3p
@@ -294,10 +294,10 @@ Raffaele Viviani	3Wam
 Raffaele Zagaria	3mu
 Raffael Ganz	3W
 Raffael Gordzielik	3E
-Raffaelina	3ȍ
+Raffaelina	3Ȋ
 Raffael Korte	3EFǣ
 Raffaella Aleotti	3m
-Raffaella Baracchi	3aǴ
+Raffaella Baracchi	3a
 Raffaella Barbieri	3EFjǤ
 Raffaella Barker	3W
 Raffaella Battaglini	3W
@@ -326,7 +326,7 @@ Raffaella Laezza	3Wr
 Raffaella Lamera	3Eī
 Raffaella Lebboroni	3a
 Raffaella Lupinacci	3Om
-Raffaella Manieri	3EFjǤǭ
+Raffaella Manieri	3EFjǤ
 Raffaella Margutti	3c
 Raffaella Masciadri	3EK
 Rafaella Memo|Raffaella Memo	3ES
@@ -351,12 +351,12 @@ Raffaelle Bertucci	3p
 Raffaelle Gioavanetti	3p
 Raffaelle Rennella	3E
 Luigi Sangermano|Raffaelle Sangermano	3m
-Raffaelli	3ȁ
-Raffaellina	3ȍ
+Raffaelli	3Ǿ
+Raffaellina	3Ȋ
 Raffaellino da Reggio	3pǼ
 Raffaello dal Colle|Raffaellino del Colle	3pǼ
 Raffaellino del Garbo	3pǼ
-Raffaello	3ȍ
+Raffaello	3Ȋ
 Raffaello Alliegro	3Eī
 Raffaello Arcangelo Salimbeni	3s
 Raffaello Baldi	3ES
@@ -444,16 +444,16 @@ Raffael Tonello	3EFǤ
 Raffael Winkler	3cy
 Raffael Zimmermann	3E
 Raff ap Robert	3W
-Raffay	3ȇ
+Raffay	3Ȅ
 Raff Chanco	3m
 Raff Cirino	3EF
-Raffeiner	3Ȃ
-Raffensperger	3Ȃ
+Raffeiner	3ǿ
+Raffensperger	3ǿ
 Raffertie	3Dm
 Raffey Cassidy	2a
 Raffi	2WmĒǵ
 Raffi Adalyan	3mp
-Raffi Ahmad	3admĞķǲǳ
+Raffi Ahmad	3admĞķ
 Raffi Armenian	3hm
 Raffi Barsoumian	3a
 Raffi Besalyan	3mĨ
@@ -467,7 +467,7 @@ Raffi Kharajanyan	3mĨ
 Raffi Lavie	3Wp
 Raffi Liven	3E
 Raffi M. Nazikian|Raffi Nazikian	3c
-Raffin	3Ȇ
+Raffin	3ȃ
 Raffi Nagoorgani	3EF
 Raffi Petrosyan	3mĨ
 Raffi Qasabian	3Ĕ

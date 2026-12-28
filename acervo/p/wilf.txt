@@ -55,8 +55,6 @@ Wilf Mayer	3EF
 Wilf McGuinness	3CEFǏǥ
 Wilf Merritt	3EFg
 Wilf Nixon	3EFg
-Wilford	3Ȋ
-Wilford Brimley	1ǳ
 Wilford S. Conrow|Wilford Conrow	3p
 Wilford Fawcett	3EĞ
 Wilford Ketz	3Eī
@@ -73,8 +71,8 @@ Wilf Pearson	3E
 Wilf Perreault	3ps
 Wilf Phillips	3EF
 Wilf Plant	3EP
-Wil Francis	3Wmķǵ
-Wilfred	3ȏ
+Wil Francis	3Wmķ
+Wilfred	3Ȍ
 Wilfred Abse	3Ĕě
 Wilfred Adams	3E
 Wilfred Adey	3EF
@@ -207,7 +205,7 @@ Wilfred McDonough	3E
 Wilfred Middlebrooks	3mĀĩ
 Wilfred Milne	3EFT
 Wilfred M. McClay	3ě
-Wilfred Moke	3EFǢǪǯ
+Wilfred Moke	3EFǢǪ
 Wilfred Mugeyi	3CEFǪ
 Wilfred Mwalawanda	3E
 Wilfred Ndidi	2EFǯ
@@ -216,7 +214,7 @@ Wilfred Norman Edwards	3cy
 Wilfred Noy	3ad
 Wilfredo Alicdan	3p
 Wilfredo Almonte	3Eī
-Wilfredo Alvarado	3CEFǫǭ
+Wilfredo Alvarado	3CEFǫ
 Wilfredo Antonio Matamoros	3cy
 Wilfredo Arizábal Arriaga	3cy
 Wilfredo Barahona	3CEFǫ
@@ -328,7 +326,7 @@ Wilfred Tull	3Eī
 Wilfred van der Donk	3cy
 Wilfred van Leeuwen	3CEFǩ
 Wilfred van Soldt	3c
-Wilfred Velásquez	3EFǫǯ
+Wilfred Velásquez	3EFǫ
 Wilfred Voet	3ps
 Wilfred von Oven	3W
 Wilfred Walter	3a
@@ -349,7 +347,7 @@ Wilfrid Basil Mann	3c
 Wilfrid Beaudry	3m
 Wilfrid Bennett Lewis|Bennett Lewis	3c
 Wilfrid Boulineau	3Eī
-Wilfrid Brambell	3aǳ
+Wilfrid Brambell	3a
 Wilfrid Butt	3cy
 Wilfrid Caithness	3a
 Wilfrid Challemel	3W
@@ -366,7 +364,7 @@ Wilfrid Desan	3f
 Wilfrid Durry	3a
 Wilfrid Dyson Hambly	3c
 Wilfrid Edgecombe	3EWĔĭ
-Wilfrid Eggleston	3Wǵ
+Wilfrid Eggleston	3W
 Wilfride Piollet	3n
 Wilfrid Flood	3p
 Wilfrid Foster	3E
@@ -471,7 +469,7 @@ Wilfrid Wood	3s
 Wilfrid Worland	3r
 Wilfrid Young	3E
 Wilfrid Zogbaum	3ps
-Wilfried	3mķȂȏ
+Wilfried	3mķǿȌ
 Wilfried Achterfeld	3W
 Wilfried Adams	3W
 Wilfried Aepinus	3EFǣ
@@ -523,7 +521,7 @@ Wilfried de Jong	3Wad
 Wilfried Delbroek	3EF
 Wilfried Dickhoff	3W
 Wilfried Dietrich	2E
-Wilfried Domoraud	3EFǢǪǯ
+Wilfried Domoraud	3EFǢǪ
 Wilfried Dotzel	3d
 Wilfried Douala|Wilfried Nathan Doualla	3EFǤǪ
 Wilfried Dziallas	3a
@@ -610,7 +608,7 @@ Wilfried Kindermann	3EĔī
 Wilfried Kirschl	3p
 Wilfried K. Kovacsovics	3c
 Wilfried Klaus	3a
-Wilfried Klingbiel	3EFǣǮ
+Wilfried Klingbiel	3EFǣ
 Wilfried Klinge	3EFǣ
 Wilfried Klink	3s
 Wilfried Koch	3mps
@@ -665,7 +663,7 @@ Wilfried Morawetz	3cy
 Wilfried Mühlchen	3EFǣ
 Wilfried Müller	3c
 Wilfried Naegeli	3Ĕ
-Wilfried Nancy	3CEFǢǭ
+Wilfried Nancy	3CEFǢ
 Wilfried Ndollo Bille	3EFǪ
 Wilfried Nelissen	3EĬ
 Wilfried Neuschäfer	3EFǣ
@@ -789,10 +787,9 @@ Wilfried Wroost	3W
 Wilfried Wurth	3c
 Wilfried Yeguete|Will Yeguete	3EK
 Wilfried Zaha	2EFǏ
-Wilfried Zahibo	3EFǠǢǪǯ
+Wilfried Zahibo	3EFǠǢǪ
 Wilfried Zander	3EFaǣ
 Wilfried Ziegemeier	3r
-Wilfrith	3Ȋ
 Wilf Roberts	3p
 Wilf Rosenberg	3E
 Wilf Rostron	3EFǖ

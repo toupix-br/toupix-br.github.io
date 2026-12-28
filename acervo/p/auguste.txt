@@ -1,4 +1,4 @@
-Auguste	3ȂȄȆ
+Auguste	3ǿȁȃ
 Auguste-Acanthe Boudouresque	3Om
 Auguste Adami	3Oam
 Auguste Adib Pacha	3W
@@ -29,7 +29,7 @@ Auguste André Lançon	3ps
 Auguste Cahours|Auguste André Thomas Cahours	3c
 Augustė Andrijevskytė	3EF
 Auguste-Ange Bellet|Auguste-Émile Bellet	3p
-Auguste Angellier	3Wǵ
+Auguste Angellier	3W
 Auguste Anicet-Bourgeois	3W
 Auguste-Antoine Durandeau|Antoine-Auguste Durandeau	3p
 Auguste Antoine Fleury	3p
@@ -137,7 +137,7 @@ Auguste de Beaumont|Auguste Bouthillier de Beaumont	3p
 Auguste Boverio	3a
 Auguste Boyer	3Eĭ
 Auguste Braekevelt	3ps
-Johannes Heinrich August Ebrard|August Ebrard	3Wǵ
+Johannes Heinrich August Ebrard|August Ebrard	3W
 Auguste Bravais	2cty
 Auguste Bravard|Augusto Bravard	3cy
 Auguste Bréal	3Wp
@@ -198,7 +198,7 @@ Auguste-Charles Vivroux	3r
 Auguste Charlois	2c
 Auguste Charlotte von Kielmannsegge	3W
 Auguste Charpentier	3p
-Auguste Chastanet	3Wǵ
+Auguste Chastanet	3W
 Auguste Chatelain	3WĔ
 Auguste Chaudet	3r
 Auguste Chauveau|Jean-Baptiste Auguste Chauveau	3cy
@@ -247,13 +247,13 @@ Auguste Dael	3p
 Auguste Dandoy	3p
 Auguste Danne	3W
 Auguste Darzens|Auguste Georges Darzens	3c
-Auguste Daufresne de La Chevalerie	3Wǵ
+Auguste Daufresne de La Chevalerie	3W
 Auguste Daumain	3EĬ
 Auguste Daux	3Qc
 Auguste Davin	3s
 Jean François Auguste Bastard|Auguste de Bastard d'Estang	3c
 Auguste Debay	3WcyĔ
-Auguste de Belloy	3Wǵ
+Auguste de Belloy	3W
 Auguste de Bormans	3cy
 Auguste de Chabot	3E
 Auguste de Châtillon	3Wpsǵ
@@ -421,7 +421,7 @@ Auguste Gaud	3W
 Auguste Gaulin	3c
 Auguste Geffroy	3Wě
 Auguste Gendron	3p
-Auguste Genin	3Wcǵ
+Auguste Genin	3Wc
 Auguste Gentz|Aga Gentz	3p
 Auguste Gérard	1W
 Auguste Gérardin	3p
@@ -441,7 +441,7 @@ Auguste Goffin	3EP
 Auguste Goichon	3p
 August Egon Hablawetz	3Oam
 Auguste Gonnet	3c
-Auguste Götze	3OWamǵ
+Auguste Götze	3OWam
 Auguste Goy	3p
 Auguste Gras	3cy
 Auguste Grassi	3EU
@@ -477,7 +477,7 @@ Auguste Hilbert	3E
 Auguste Himly	3ě
 Auguste Hiolle	3p
 Hippolyte Auguste Marinoni|Auguste Hippolyte Marinoni	3c
-Auguste Hock	3Wǵ
+Auguste Hock	3W
 Auguste Hoefman	3ES
 Auguste Hohenschild	3m
 August E. Hohler	3W
@@ -524,7 +524,7 @@ Auguste Jehan	3W
 Auguste Joliet	3a
 Auguste Joltrois	3W
 Auguste Jordan	1CEFǢǯ
-Auguste-Joseph	3ȍ
+Auguste-Joseph	3Ȋ
 Alphonse Gratry|Auguste Joseph Alphonse Gratry	3Wf
 Auguste-Joseph Carrier	3p
 Auguste Joseph Clergé	3p
@@ -571,7 +571,7 @@ Auguste, the younger Boulard|Auguste Laurent Boulard	3p
 Auguste Lazar	3W
 Auguste Lebeau	3W
 Auguste Lebouys	3p
-Auguste Lebras	3Wǵ
+Auguste Lebras	3W
 Auguste Le Breton	3W
 Auguste Lecanu	3ě
 Auguste Lechner	3W
@@ -597,7 +597,7 @@ Auguste Lestourgie	3W
 Auguste Letenneur	3W
 Auguste Leuba	3c
 Auguste L'Eveillé	3Wm
-Auguste Leveque	3Wpsǵ
+Auguste Leveque	3Wps
 August Elfåker	3hm
 Auguste Liesch	3WĴ
 Auguste Liessens|August Liessens	3hm
@@ -747,7 +747,7 @@ Auguste Pavie	3Q
 Auguste Pawlowski	3W
 Auguste Pégurier	3p
 Auguste Pelet	3c
-Auguste Pelsmaeker	3CEFǭ
+Auguste Pelsmaeker	3CEF
 Auguste Pelzer	3Wf
 Auguste Penjon	3fě
 Auguste Pèquègnot	3p
@@ -902,7 +902,7 @@ Auguste Turrettini	3f
 Auguste Türrschmidt	3m
 Auguste Uëtz	3Oam
 Auguste Unertl	3W
-Auguste Vacquerie	3Wǵ
+Auguste Vacquerie	3W
 Auguste Valckenaere	3Whm
 Auguste Valensin	3Wf
 Auguste Valère	3p
@@ -949,7 +949,7 @@ Auguste Vimar	3ps
 Auguste Vincent	1mĨ
 Auguste-Vincent Iguel	3s
 Auguste Vinchon	3p
-Auguste Vinson	3WcyĔǵ
+Auguste Vinson	3WcyĔ
 Auguste Viquesnel	3QWc
 Auguste Virebent	3r
 Auguste Vitu	3W

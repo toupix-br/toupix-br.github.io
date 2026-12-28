@@ -54,7 +54,7 @@ Helga Deen	3W
 Helga Demmers	3p
 Helga Deprez	3Eī
 Helga Dernesch	3Om
-Helga Díaz	3aǴ
+Helga Díaz	3a
 Helga Diederichsen	3EN
 Helga Diekhoff	3W
 Helga Dietrich	3cly
@@ -244,7 +244,6 @@ Helga Philipp	3ps
 Helga Pichler	3E
 Helga Pilarczyk	3Om
 Helga Pilz	3p
-Helga Pirogova	3ǲ
 Helga Piur	3a
 Helga Plankensteiner	3m
 Helga Plantare	3W
@@ -292,7 +291,6 @@ Helga Schmidhuber	3p
 Helga Schmidt	3ENp
 Helga Schmidt-Thomsen	3r
 Helga Schneider	3W
-Regula Esposito|Helga Schneider	3amǳ
 Helga Schnierle	3r
 Helga Scholler	3p
 Helga Schubert	3W
@@ -358,7 +356,7 @@ Helga Ziaja	3am
 Helga Zimmermann	3EKN
 Helga Zöllner	3E
 Helga Zülch	3a
-Helge	3ȏ
+Helge	3Ȍ
 Helge Aafløy	3m
 Helge Abildhauge Thomsen	3cy
 Helge Abrahamsen	3r
@@ -414,7 +412,7 @@ Helge Bresling	3EF
 Helge Brilioth	3Om
 Helge Brinkeback	3EP
 Helge Bristulf	3r
-Helge Bronée	3EFǒǝǮ
+Helge Bronée	3EFǒǝ
 Helge Bruelheide	3cy
 Helge Bruun|Helge Gösta Bruun	3cy
 Helge Burggrabe	3m
@@ -430,7 +428,7 @@ Helge Drange	3c
 Helge E. Blix	3r
 Helge Edström	3p
 Helge Eftedal	3mu
-Helge Ekroth	3EFǮ
+Helge Ekroth	3EF
 Helge Engelbrecht	3m
 Helge Engelke	3mu
 Helge Eriksson	3m
@@ -506,11 +504,11 @@ Helge Johnsen	3W
 Helge Johnsson	3cy
 Helge Jonsson	3EF
 Helge Jordal	3am
-Helge Jørgensen	3EFǮ
+Helge Jørgensen	3EF
 Helge Jörns	3m
 Helge Jung	3hmĝ
 Helge Karch	3cy
-Helge Karlsen	3EFǭ
+Helge Karlsen	3EF
 Helge Karlsson	3a
 Helge Kautz	3Wm
 Helge Kihlberg	3a
@@ -528,7 +526,7 @@ Helge Kragh	3cě
 Helge Krog	3W
 Helge Kühnapfel	3s
 Helge Kuprella	3EK
-Helgeland	3ȉ
+Helgeland	3Ȇ
 Helgeland Kammerkor	3m
 Helge Lang	3a
 Helge Larsen	3cy
@@ -564,7 +562,7 @@ Helge Melbin	3E
 Helge Meuller	3E
 Helge Michael Breig	3p
 Helge Miettunen	3W
-Helgemo	3ȉ
+Helgemo	3Ȇ
 Helge Modén	3c
 Helge Monten	3p
 Helge Moxness	3EN
@@ -620,7 +618,7 @@ Helge Røed	3p
 Helge Røsjø	3ET
 Helge Rosvaenge	3OWacmǽ
 Helge Roundquist	3Wm
-Helgerud	3ȉ
+Helgerud	3Ȇ
 Helge Rungwald	3ad
 Helge Ruud	3E
 Helge Rykkja	3Wǵ
@@ -630,10 +628,10 @@ Helge Sandberg	3m
 Helge Sandvik	3EF
 Helge Scharff	3EF
 Helge Scheuer	3a
-Helge Schneider	2WadmĀĒĨǳ
+Helge Schneider	2WadmĀĒĨ
 Helge Schultzberg	3p
 Helge Schwarzer	3Eī
-Helgesen	3Ȅȉ
+Helgesen	3ȁȆ
 Helge Sidow	3a
 Helge Sivertsen	3Eěī
 Helge Sjögren	3E
@@ -647,7 +645,7 @@ Helge Söderblom	3a
 Helge Söderbom	3Eĝī
 Helge Sognli	3EF
 Helge Sørheim	3c
-Helgesson	3ȉ
+Helgesson	3Ȇ
 Helge S. Stein	3c
 Helge Stalsberg	3Ĕ
 Helge Stangnes	3W
@@ -705,7 +703,7 @@ Helge Zachrisson	3EF
 Helge Zandén	3p
 Helge Ziethen	3E
 Helge Zimdal	3r
-Helgi	3ȏ
+Helgi	3Ȍ
 Helgi and Finnbogi	3Q
 Helgi Annast	3a
 Helgi Arst	3c
@@ -713,7 +711,7 @@ Helgi Ásbjarnarson	3W
 Helgi Björnsson	3acm
 Helgi Breiner	3m
 Helgi Dam Ziska	3EX
-Helgi Daníelsson	3EFgǯ
+Helgi Daníelsson	3EFg
 Helgi Felixson	3d
 Helgi Fríðjónsson	3p
 Helgi Fródi Ingason	3EF
@@ -730,7 +728,7 @@ Helgi Jóhannsson	3EK
 Helgi Jónas Guðfinnsson	3EF
 Helgi Jónsson	3cmy
 Helgi Kaljuste	3ES
-Helgi Kolviðsson	3CEFǭ
+Helgi Kolviðsson	3CEF
 Helgi Kruusa	3ES
 Helgi magri	3Q
 Helgi Már Magnússon	3EK
@@ -749,7 +747,7 @@ Helgi Põllo	3ě
 Helgi Rafn Viggósson	3EK
 Helgi Sallo	3Oam
 Andreas Helgi Schmid|Helgi Schmid	3a
-Helgi Sigurðsson	3CEFpǮ
+Helgi Sigurðsson	3CEFp
 Helgi Sildever	3hm
 Helgi Skúlason	3a
 Helgi Sveinsson	3Eī
@@ -759,7 +757,7 @@ Helgi Tómasson	3nĔ
 Helgi Valdimarsson	3cy
 Helgi Valtýsson	3W
 Helgi Winther Olsen	3EĬ
-Helgo	3ȏ
+Helgo	3Ȍ
 Helgo Bran	3cy
 Helgo Liebig	3a
 Helgo Zettervall	3pr

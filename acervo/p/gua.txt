@@ -1,14 +1,14 @@
-Guacaneme	3ȅ
+Guacaneme	3Ȃ
 Guachupé	3m
 Guaco	3m
 Guacolda Antoine	3clt
 Guaçu Piteri	3ĳ
-Guadagnini	3ȁ
-Guadagnino	3ȁ
+Guadagnini	3Ǿ
+Guadagnino	3Ǿ
 Guadalcanal Diary	3m
 Guadaloupe Loma	3E
 Guadalquivir	3m
-Guadalupe	3ȅȍ
+Guadalupe	3ȂȊ
 Guadalupe Adorno	3E
 Guadalupe Alemán Lascurain	3W
 Guadalupe Álvarez Luchia	3m
@@ -33,7 +33,7 @@ Guadalupe Docampo	3ad
 Guadalupe Dueñas	3W
 Guadalupe Elizalde	3W
 Guadalupe Ezquerra	3Eī
-Guadalupe Farfán	3aǴ
+Guadalupe Farfán	3a
 Guadalupe Fernández Lacort	3E
 Guadalupe Flores Liera	3W
 Guadalupe Garcés Loyola	3EK
@@ -86,22 +86,22 @@ Guadalupe Urbina	3m
 Guadalupe Vázquez Formoso	3W
 Guadalupe Villalba	3E
 Guadalupe Virginia Nevárez Morillón	3cl
-Guadalupe Worbis	3CEFjǫǬǯ
+Guadalupe Worbis	3CEFjǫǬ
 Guadi Galego	3m
 Guadis se le moja la canoa Carrasco	3m
-Guafu Qing	3Wǵ
-Guagliardi	3ȁ
+Guafu Qing	3W
+Guagliardi	3Ǿ
 Guahaihoque	3m
 Guaicaipuro Lameda Montero	3ĝ
-Guaire Aidne mac Colmáin	3Wǵ
+Guaire Aidne mac Colmáin	3W
 Guaire Dall	3W
 Guajaja	3m
-Guajardo	3ȅ
-Guajira	3ȅ
-Gual	3ȅ
-Guala	3ȍ
-Gualberta	3ȍ
-Gualberto	3ȍ
+Guajardo	3Ȃ
+Guajira	3Ȃ
+Gual	3Ȃ
+Guala	3Ȋ
+Gualberta	3Ȋ
+Gualberto	3Ȋ
 Gualberto Alvino	3W
 Gualberto Bianco	3EFĦ
 Gualberto Campos	3EFǫ
@@ -115,18 +115,18 @@ Gualberto Ibarreto	3m
 Gualberto Jara	3CEFǫ
 Gualberto Luís da Silva Júnior	3BEġ
 Gualberto Mario Iannini	3c
-Gualberto Mojica	3CEFǫǯ
+Gualberto Mojica	3CEFǫ
 Gualberto Muggione	3EFĦ
 Gualberto Rocchi	3s
 Gualberto Ruaño	3c
 Gualberto Titta	3Wa
 Gualberto Villarroel López|Gualberto Villarroel	2ǽ
-Gualdi	3ȁ
+Gualdi	3Ǿ
 Gualdino do Carmo da Silva	3c
 Gualdino Mauro	3EFǪ
 Gualfardo of Verona	3ė
-Gualfredo	3ȍ
-Gualino	3ȁ
+Gualfredo	3Ȋ
+Gualino	3Ǿ
 Gualpertino da Coderta	3W
 Gualter Bilro	3EFǧ
 Gualtério de Châtillon|Walter of Châtillon	2Wǵ
@@ -141,11 +141,11 @@ Wouter Gysaerts|Gualterus Gysaerts	3p
 Gualther Furtado	3E
 Gualtherus Carel Jacob Vosmaer	3cy
 Gualtherus van Doeveren	3WcyĔ
-Gualtiera	3ȍ
-Gualtieri	3ȁ
+Gualtiera	3Ȋ
+Gualtieri	3Ǿ
 Gualtieri di San Lazzaro	3W
-Gualtierina	3ȍ
-Gualtiero	3ȁȍ
+Gualtierina	3Ȋ
+Gualtiero	3ǾȊ
 Gualtiero Belvederi	3W
 Gualtiero Bertelli	3m
 Gualtiero Bortolini	3E
@@ -176,7 +176,7 @@ Gualtiero Scola	3a
 Gualtiero Tumiati	3a
 Gualtyer Bosse	3Om
 Guama	3Wa
-Gu An	2pȈ
+Gu An	2pȅ
 Guana Batz	3mċ
 Guanaes Netto|Gontran Guanaes Netto	3bp
 Guan Amada	3W
@@ -193,11 +193,11 @@ Guan Daogao	3Wǵ
 Guan Daosheng	2Wpǵ
 Guan Dinghua	3c
 Guandulito	3m
-Guanella	3ȁ
+Guanella	3Ǿ
 Guanes Etxegarai	3ps
 Guan-Fang Chen	3cy
 Guan-fu Wu	3cy
-Guang	3Ȉ
+Guang	3ȅ
 Guan Ganzhen	3p
 Guang-Cai Shen	3cy
 Guangchi Tu	3c
@@ -283,7 +283,6 @@ Guan Pang	3cy
 Guan Panpan	3W
 Guan Ping	3Eǻ
 Guan Pinghu	3mp
-Guan Qi	3Ǵ
 Guanqiu Dian	3ǻ
 Guanqiu Jian	3ǻ
 Guanqun Yu	3Om
@@ -353,40 +352,40 @@ Guaraci Silveira	3ĳ
 Guaracy Duque Viriato Catão	3ĳ
 Guaracy Januzzi	3BEǌ
 Guaracy Silveira	3ĳ
-Guaragna	3ȁ
-Guardia	3ȅ
+Guaragna	3Ǿ
+Guardia	3Ȃ
 Guardian	25mďįĹ
 Guardian Angel	3m
 Guardianes Del Amor	3m
 Guardians 4	3m
-Guardigli	3ȁ
-Guardini	3ȁ
+Guardigli	3Ǿ
+Guardini	3Ǿ
 Guards	3m
 Guards Band	3m
 Guard Young	3EG
-Guarente	3ȁ
+Guarente	3Ǿ
 Guariento|Guariento di Arpo	3pǼ
-Guariglia	3ȁ
-Guarín	3ȅ
-Guarina	3ȍ
-Guarini	3ȁ
-Guarino	3ȍ
-Guarino de Verona|Guarino da Verona	2WfǵǼ
+Guariglia	3Ǿ
+Guarín	3Ȃ
+Guarina	3Ȋ
+Guarini	3Ǿ
+Guarino	3Ȋ
+Guarino de Verona|Guarino da Verona	2WfǼ
 Guarino Fernandes dos Santos	3ĳ
 Guarino Guarini	2cfrt
 Guarino Rinaldi Colli|Guarino R. Colli	3cky
 Guarionex Aquino	3m
-Guarisco	3ȁ
-Guarna	3ȁ
-Guarnaschelli	3ȁ
-Guarnido	3ȅ
-Guarnieri	3ȁ
+Guarisco	3Ǿ
+Guarna	3Ǿ
+Guarnaschelli	3Ǿ
+Guarnido	3Ȃ
+Guarnieri	3Ǿ
 Guarnieri I	3EFǤ
-Guarniero	3ȍ
-Guarro	3ȅ
-Guasch	3ȅ
+Guarniero	3Ȋ
+Guarro	3Ȃ
+Guasch	3Ȃ
 Guasco Ponziano	3ES
-Guastavino	3ȅ
+Guastavino	3Ȃ
 Guataçara Borba Carneiro	3ĳ
 Guayi	3m
 Guaynaa	3Rmč

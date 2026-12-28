@@ -5,11 +5,11 @@ Abdalaati Iguider	2Eī
 Abd al-Adhim Finjan	3Wǵ
 Abdala Faye	3s
 Abdala Fraxe	3ěĳ
-Abd-ul-Akhad-Khan|'Abd al-Ahad Khan	3Wǵ
+Abd-ul-Akhad-Khan|'Abd al-Ahad Khan	3W
 Abdalah El Masry	3E
 Abdalá Isam Mohyeldin	3E
 Abdal Al Al Hamamsi	3W
-Abd-al-Alim	3Ȍ
+Abd-al-Alim	3ȉ
 Abd al-Ali Mahdżub	3Eī
 Abd al-Alim Safi	3W
 Abdala Mameri	3w
@@ -45,14 +45,14 @@ Abd al-Aziz ibn Hamad Al Sheikh Mubarak	3W
 Abd al-Aziz ibn Umar al-Akkas	3W
 Abdelaziz Djerrad|Abd al-Aziz Jarad	2Ǻ
 Abd al-Aziz Nazmi	3WĔ
-Abd al-Aziz Sultan ibn Ubayd Allah Khan	3WǵǼ
+Abd al-Aziz Sultan ibn Ubayd Allah Khan	3WǼ
 Abd al-Aziz Ziari	3Ĕ
 Abd-al-Baqi Nahavandi	3Wěǵ
 Abd al-Baqi Nihavandi	3ě
-Abd al-Baqi Tabrizi	3Wǵ
+Abd al-Baqi Tabrizi	3W
 Abd al-Baqi Yazdi	3ĝ
 Abd al-Barr bin Al-Shinah	3W
-Abd-al-Bassir	3Ȍ
+Abd-al-Bassir	3ȉ
 Abdal Beg Talish	3ĝ
 Abdal Bela	3W
 Abd Al-Bir Al-Fayumi	3W
@@ -64,7 +64,7 @@ Abd al-Fattah ibn Mustafa al-Attar	3W
 Abd al-Fattah Qal'aji	3W
 Abd al-Ghafur Arzu	3Wǵ
 Abdul-Ghani AlKarmi|Abd al-Ghani al-Karmi	3W
-Abd al-Ghani al-Nabulsi	3Wcǵ
+Abd al-Ghani al-Nabulsi	3Wc
 Abd al-Ghani Qusti	3W
 Abd al-Ghani Salam|Abdul Ghani Salam	3W
 Abd al-Ghani Uraysi	3W
@@ -81,7 +81,7 @@ Abd al-Halim al-Lawand	3W
 Abdal Halim Hasan	3EFǪ
 Abd-al-Halim Nuwayra	3hm
 Abd al-Halim Qandil	3WĔ
-Abdul Hamid|'Abd al-Hamid	1EFQǺȌ
+Abdul Hamid|'Abd al-Hamid	1EFQǺȉ
 Abd al Ḥamid al-Abbadi	3W
 Abd al-Hamid al-Anshasi	3W
 Abdulhamid Dabaiba|Abd al-Hamid Al-Dabiba	2Ǻ
@@ -94,7 +94,7 @@ Abd al-Hamid ibn Abdullah al-Alusi	3W
 Abd al-Hamid Ibrahimi	3Wěǽ
 Abd al-Hamid Madkour	3Wc
 Abd al-Hamid Taqqash	3W
-'Abd al-Haqq al-Ishbili	3Wěǵ
+'Abd al-Haqq al-Ishbili	3Wě
 Abd al-Haqq al-Siqilli	3W
 Abd al-Haqq as-Senussi	3W
 Abd al-Haqq Haqqi al-'Adhami	3W
@@ -135,7 +135,7 @@ Abd al-Karim al-Razihi	3Wǵ
 Abd al-Karim al-Rifai	3c
 Abd al-Karim Bukhari	3Qě
 Abd al-Karim Husayn Sa'ud	3W
-Abd al-Karīm ibn Hawāzin Qushayri	2Wǵ
+Abd al-Karīm ibn Hawāzin Qushayri	2W
 Abd al-Karim Ibrahim Samak	3Wě
 Abd al-Karim Jawad	3W
 Abd al-Karim Kashmiri	3W
@@ -156,7 +156,7 @@ Abdalla Galal Mohamed Mostafa	3E
 Abdallah Abass	3a
 Abdallah Abbas Al-Iryani	3W
 Abdallah Abdel-Ati Al-Naggar	3W
-Abdallah Aberkane	3EFǩǭ
+Abdallah Aberkane	3EFǩ
 Abdallah Oumbadougou|Abdallah ag Oumbadougou	3mu
 Abdallah Aich	3EFǬ
 Abdalla Haji Shaibu	3EFǪ
@@ -164,14 +164,14 @@ Abdallah Akal|Abdallah El Akal	3a
 Abdallah Al Err	3EĬ
 Abdallah Al-Fakhouri	3EFgǬ
 Abedalá Algazuani|Abdallah al-Ghazwani	3W
-Abdallah Ali Mohamed	3EFǢǪǭ
+Abdallah Ali Mohamed	3EFǢǪ
 Abdallah Al-Khatib	3d
 Abdallah Al-Mnayyes	3EFǬ
 Abdallah AL-Nasser	3W
 Abdallah al-Qutbi	3f
 Abdallah Al Rassi	3Ĕ
 Abdallah Al Rowaished	3am
-Abdallah al-Tayyib	3Wǵ
+Abdallah al-Tayyib	3W
 Abdallah Al Tazi	3W
 Abdallah al-Tijani	3ě
 Abdallah al-Turkmani	3a
@@ -186,7 +186,6 @@ Abdallah Bah	3EFgǪ
 Abdallah Basit	3EFǝǪ
 Abdallah Belkhair	3m
 Abdallah Ben Abdel Mohsen At-Turki	3W
-Abd-Allah-Ben-Abderrahman Ebm Aalabar Alcodai|Ibn al-Abbar	3ǵ
 Abdallah Benanteur	3p
 Abdallah Ben Barek	3CEFǪ
 Abdallah Bencheikh	3EFǪ
@@ -203,7 +202,6 @@ Abdallah Bustani|Abdullah Al-Bustani	3W
 Abdallah Chahine	3mĨ
 Abdellah Charaii|Abdallah Charaii	3Eī
 Abdallah Daar	3Ĕ
-Abdallah da Arábia Saudita|Abdullah of Saudi Arabia	1Ǻ
 Abdallah Dagou	3EF
 Abdallah Deeb	3EFǬǯ
 Abdallah Said|Abdallah El Said	2EFǪǯ
@@ -211,7 +209,7 @@ Abdallah El-Toukhy	3W
 Abdallah Farghaly	3a
 Abdallah Gazi	3ES
 Abdallah Gning	3EFǪ
-Abdallah Gomaa	3EFǪǯ
+Abdallah Gomaa	3EFǪ
 Abdallah Guennoun	3Wěǵ
 Abdallah Guenoun	3EFǪ
 Abdallah Hachrouf	3W
@@ -224,20 +222,20 @@ Ibne Abas|Abd Allah ibn Abbas	2Wě
 Abd Allah ibn Abi Sufyan	3W
 Abd Allah ibn Ahmad Shabbat	3W
 Abd Allah ibn al-Harith ibn Qays	3W
-Abdallah ibn al-Zib'ara	3Wǵ
+Abdallah ibn al-Zib'ara	3W
 Abdullah ibn Al-Zubayr|Abd Allah ibn al-Zubayr	1E
 Abedalá ibne Amir|Abd Allah ibn Amir	3ĝ
 Abdullah ibn Amr ibn al-As|Abd Allah ibn Amr ibn al-As	2c
 Abdallah ibn Azzuz	3WĔ
-Abd Allah ibn Hammam al-Saluli	3Wǵ
+Abd Allah ibn Hammam al-Saluli	3W
 Abedalá ibne Masdali|Abd Allah ibn Mazdali	3ĝ
 Abd-Al·lah ibn Muhàmmad at-Taí	3Wc
-Abedalá ibne Raua|'Abd Allah ibn Rawahah	2Wǵ
+Abedalá ibne Raua|'Abd Allah ibn Rawahah	2W
 Abd Allah ibn Salama	3W
 Abd Allah ibn Salih Fawzan	3W
-Abdallahi Mahmoud	3EFǪǯ
+Abdallahi Mahmoud	3EFǪ
 Abdallah Imamo	3EFǢǪ
-Abdullah Jaber|Abdallah Jaber	3EFǭ
+Abdullah Jaber|Abdallah Jaber	3EF
 Abdallah Juma	3E
 Abdallah Kamal	3W
 Abdallah Kanfaoui	3Ĕ
@@ -269,7 +267,7 @@ Abdallah Musa	3EF
 Abdallah Naaman	3W
 Abdallah Nahly	3EĬ
 Abdallah Nasib	2EFǬ
-Abdallah N'dour	3EFǢǪǭ
+Abdallah N'dour	3EFǢǪ
 Abdallah Omar Mahamed	3Wa
 Abdallah Paziwapazi	3EU
 Abdallah Ragab	3EFǪ
@@ -281,7 +279,7 @@ Abdallah Salim Bawazir	3W
 Abdallah Samir Beka	3EFǪ
 Abdallah Schleifer	3W
 Abdallah Shahat	3EFǪ
-Abdallah Sharif	3EFǪǯ
+Abdallah Sharif	3EFǪ
 Abdallah Sidani	3E
 Abdallah Sima	2EFǪǮ
 Abdallah Stouky	3W
@@ -322,7 +320,7 @@ Abd al-Majid ibn Abdun	3Wǵ
 Abd al-Majid Shawqi Effendi	3W
 Abd al-Majif Lutfi	3W
 Abdelmalek Sellal|Abd al-Malek Selal	2Ǻ
-Abd Al Malik	3WdmĒǵ
+Abd Al Malik	3WdmĒ
 Abd al-Malik al-Awwad	3E
 Abd al-Malik ibn Abjar al-Kinani	3Ĕ
 Abd al-Malik ibn al-Siraj	3W
@@ -350,8 +348,8 @@ Abd al-Muhsin Salih	3Wcy
 Abd al-Mu'in Mallouhi	3Wǵ
 Abd Al Munim Al Gilyani	3Wǵ
 Abd al-Mun'im al-Jiliani|Abd al-Mun'im al-Jilyani	3WĔ
-Abdal Musa	3Wǵ
-Abd al-Mutalib|Abd al-Muttalib	2Wǵ
+Abdal Musa	3W
+Abd al-Mutalib|Abd al-Muttalib	2W
 Abd al-Muttalib al-Amin	3W
 Abd al-Muttalib al-Hilli	3W
 Abd Al Naser Hasan	3EFǬ
@@ -359,21 +357,21 @@ Abd al-Nasir Najjar	3W
 Abd al-Nasser Saleh	3W
 Abdalong of Marseilles	3ė
 Abdalônimo|Abdalonymus	3ǻ
-Abdalov	3ȇ
+Abdalov	3Ȅ
 Abd al-Qadir al-Adhami	3W
 Abd al-Qadir al-Aswad	3Wm
 Abede Alcadir Albaguedadi|Abd al-Qadir al-Baghdadi	3W
 Abd al-Qadir al-Hisni	3W
 Abd al-Qadir al-Khumayri	3EFǪ
-Abd al-Qadir al-Maraghi	3WmǵǼ
-Abd al-Qadir Qitt|Abd Al-Qadir Al-Qit	3Wǵ
+Abd al-Qadir al-Maraghi	3WmǼ
+Abd al-Qadir Qitt|Abd Al-Qadir Al-Qit	3W
 Abd al-Qadir al-Qudsi	3W
 Abd al-Qadir al-Tabari	3W
 Abdalqadir as-Sufi	2afǽ
 `Abd al-Qadir Bada'uni	3ě
 Abd al-Qadir Badawi	3a
 Abd al-Qadir Badran	3Wǵ
-Abd al-Qadir dan Tafa	3Wfěǵ
+Abd al-Qadir dan Tafa	3Wfě
 Abd al-Qadir Haddad	3W
 Abd al-Qadir Husriah	3ě
 Abdelkader Bensalah|Abd al-Qadir ibn Saleh	2WǺ
@@ -394,7 +392,7 @@ Abd al-Rahim ibn al-Husain al-'Iraqi	3W
 Abd al-Rahim Ibn al-Ukhuwah	3W
 Abd al-Raḥīm Kanwān	3W
 Abd al-Rahim Mansour	3Wm
-Abderramão|Abd al-Rahman	2Ȍ
+Abderramão|Abd al-Rahman	2ȉ
 Abd al-Rahman Abbad	3W
 Abd al-Rahman Abd al-Khaliq	3W
 Abd al-Rahman al-Abdaliyani	3c
@@ -412,8 +410,7 @@ Abd al-Rahman al-Malaq	3W
 Abd Al-Rahman al-Nuaimi	3ě
 Abd al-Rahman al-Qaradaghi	3W
 Abd al Rahman al-Qassar	3Wm
-Abd al-Rahman al-Shaghouri	3Wǵ
-Al Sufi|Abd al-Rahman al-Sufi	2Wctǵ
+Abd al-Rahman al-Shaghouri	3W
 Abd al-Rahman al-Tamanarti	3Wě
 Abd al-Rahman Al Umayr	3W
 Abd al-Rahman al-Yamani	3EFǬ
@@ -428,9 +425,9 @@ Abd al-Rahman ibn al-Hakam	3W
 Abd al-Raḥman ibn Ali al-Muraykhi	3Wa
 Abd al-Rahman ibn Ali Al-Sheikh Mubarak	3W
 Abd al-Rahman ibn Dirham	3W
-Abd al-Rahman ibn Hassan ibn Thabit	3Wǵ
+Abd al-Rahman ibn Hassan ibn Thabit	3W
 Abederramão ibne Hurmuz|Abd al-Rahman ibn Hurmuz	3m
-Abd al-Rahman ibn Isa al-Murshidi	3Wcǵ
+Abd al-Rahman ibn Isa al-Murshidi	3Wc
 Abd al-Rahman ibn Nu'aym	3ĝ
 Abdal Ramane ibne Rabiá|Abd al-Rahman ibn Rabi'a	3ĝ
 Abd al-Rahman ibn Rustum	3W
@@ -476,7 +473,7 @@ Abd al-Samad Khamenei	3W
 Abd al-Sattar al-Dihlawi	3W
 Abd al-Sattar al-Qaraqoli	3W
 Abd al-Sattār Nāṣir	3W
-Abd al-Shakur-i Ayat	3Wǵ
+Abd al-Shakur-i Ayat	3W
 Abd al-Vahhab	3p
 Abd al-Wadud Ahmad Shashi	3p
 Abd Al-Wahab Al-Refaie	3W
@@ -489,7 +486,7 @@ Abd al-Wahhab al-Shaykh Khalil	3W
 Abd Al-Wahhab bin Ibrahim Abu Solaiman	3ě
 Abd al-Wahhab ibn Muhammad al-Fayrooz	3W
 Abd al-Wahid  al-Khunaizi	3W
-Abd al-Wahid Ibn Ashir	3Wǵ
+Abd al-Wahid Ibn Ashir	3W
 Abd al Wahid Pallavicini	3Ĕ
 Abd al-Wasi Djabali	3Wǵ
 Abd‘amon	3ǻ

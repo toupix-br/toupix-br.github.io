@@ -15,7 +15,7 @@ Lucio Ambruzzi	3W
 Lucio Amelio	3a
 Lúcio Ampélio|Lucius Ampelius	3Wě
 Lucio Andrich	3ps
-Lúcio Aneu Cornuto|Lucius Annaeus Cornutus	2Wfǵǻ
+Lúcio Aneu Cornuto|Lucius Annaeus Cornutus	2Wfǻ
 Lucio Angelini	3W
 Lucio Angulo	3EK
 Lúcio Anício Galo|Lucius Anicius Gallus	3ǻ
@@ -39,7 +39,7 @@ Lucio Armijo	3E
 Lucio Arnáiz	3EFǦ
 Lucio A. Rojas	3d
 Lúcio Arrúncio Camilo Escriboniano|Lucius Arruntius Camillus Scribonianus	3ǻ
-Lúcio Arrúncio Estela|Lucius Arruntius Stella	3Wǵ
+Lúcio Arrúncio Estela|Lucius Arruntius Stella	3W
 Lúcio Arrúncio, o Jovem|Lucius Arruntius	3ǻ
 Lúcio Arrúncio, o Velho|Lucius Arruntius	3ě
 Lúcio Artório Casto|Lucius Artorius Castus	2ǻ
@@ -88,7 +88,7 @@ Lucio Caracciolo, Duke of Roccaromana|Lucio Caracciolo	3ĝ
 Lúcio Cardim	3mĉĸ
 Lúcio Cardoso	3qĲ
 Lucio Cargnel	3p
-Lúcio Carlos Cajueiro Souza	3BEġĢǉǯ
+Lúcio Carlos Cajueiro Souza	3BEġĢǉ
 Lúcio Cássio Longino|Lucius Cassius Longinus|Lucius Cassius Longinus Ravilla	2Wǻ
 Lucio Castro	3d
 Lúcio Catílio Severo Juliano Cláudio Regino|Lucius Catilius Severus	3ǻ
@@ -110,7 +110,7 @@ Lucio Ciotola	3aǳ
 Lucio Coco	3ě
 Lucio Colletti	3fǽ
 Lucio Comar	3p
-Lucio Compagnucci	3EFĦǯ
+Lucio Compagnucci	3EFĦ
 Lucio Consolo	3m
 Lúcio Cornélio Balbo|Lucius Cornelius Balbus the Younger	3ǻ
 Lúcio Cornélio Balbo Maior|Lucius Cornelius Balbus	3Wǻ
@@ -177,7 +177,7 @@ Lúcio Escribônio Libão|Lucius Scribonius Libo	2ěǻ
 Lucio España	3EFǫ
 Lucio Esposito	3EF
 Lúcio Estaio Murco|Lucius Staius Murcus	3ǻ
-Lúcio Estertínio Ávito|Lucius Stertinius Avitus	3Wǵ
+Lúcio Estertínio Ávito|Lucius Stertinius Avitus	3W
 Lucio Fabbri	3hm
 Lúcio Fábio Cilo|Lucius Fabius Cilo	3ǻ
 Lúcio Fábio Justo|Lucius Fabius Justus	3ǻ
@@ -190,9 +190,9 @@ Lucio Fedon	3W
 Lucio Fernandez	3am
 Lúcio Ferreira	3qw
 Lucio Figueirêdo	3AE
-Lucio Filomeno	3EFĦǗǮ
+Lucio Filomeno	3EFĦǗ
 Lucio Flauto	3aǳ
-Lucio Flávio	3CĢģǊǌǟǯ
+Lucio Flávio	3CĢģǊǌǟ
 Lúcio Flávio da Silva Oliva	3BE
 Lúcio Flávio Pinto	3Ĳ
 Lúcio Flávio Silva|Lucius Flavius Silva	3ǻ
@@ -312,7 +312,7 @@ Lúcio Munácio Planco|Lucius Munatius Plancus	2ǻ
 Lucio Muniz	3Wm
 Lucio Muñoz	3p
 Lúcio Nerácio Marcelo|Lucius Neratius Marcellus	3ǻ
-Lucioni	3ȁ
+Lucioni	3Ǿ
 Lucio Nobile	3EFǒǤ
 Lúcio Noeman	3s
 Lúcio Nónio Asprenas|Lucius Nonius Asprenas	3ǻ
@@ -401,7 +401,6 @@ Lúcio Tílio Cimbro|Tillius Cimber	3ǻ
 Lúcio Titínio Pansa Saco|Lucius Titinius Pansa Saccus	3ǻ
 Lucio Topatigh	3E
 Lucio Urtubia	3ǽ
-Lucious	3Ȋ
 Lucious Harris	3EK
 Lucious Jackson	3EK
 Lucious Selmon	3EĪ

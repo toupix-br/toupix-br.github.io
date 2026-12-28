@@ -6,10 +6,10 @@ Ed Galiani	3E
 Ed Galigher	3EĪ
 Ed Gallagher	3EĪĮ
 Edward Gallagher|Ed Gallagher	3am
-Ed Gama	3aǲǳ
+Ed Gama	3a
 Ed Gamble	3Eǳ
 Ed Gantner	3Eaǰ
-Edgar	3ȄȆȊȏ
+Edgar	3ȁȃȇȌ
 Edgar Aabye	2ENS
 Edgar Aalbertsen	3EFǩ
 Edgar Aavik	3s
@@ -35,7 +35,7 @@ Edgar Alexander Mearns	3cyĔ
 Edgar Alfonzo	3EĮ
 Edgar Allan Forbes	3W
 Edgar Allan García	1Wěǵ
-Edgar Allan Guzman	3aǴ
+Edgar Allan Guzman	3a
 Edgar Allan Howes	3s
 Edgar Allan Poe	1EĪ
 Edgar Allan Woolf	3Wm
@@ -47,12 +47,12 @@ Edgar Alonzo Josselyn	3r
 Edgar Altenburg	3cy
 Edgar Álvarez	1EFǝǫ
 Edgar Alvim	3cy
-Edgar López|Edgar Alvizures	1EFǫǬǮ
+Edgar López|Edgar Alvizures	1EFǫǬ
 Edgar Payne|Edgar Alwin Payne	3p
 Edgar Amador Zamora	3ě
 Edgar Amphlett	3E
 Edgar Shannon Anderson|Edgar Anderson	3cyǽ
-Edgar Andrade	3EFǫǬǯ
+Edgar Andrade	3EFǫǬ
 Edgar André	1EFǪ
 Edgar Andrew Collard	3ě
 Edgar Andrews	3c
@@ -74,7 +74,7 @@ Edgar Artunduaga	3W
 Edgaras Benkunskas	3Eī
 Edgaras Česnauskis	3EFǮǯ
 Edgar Ascher	3ct
-Edgaras Dubickas	3EFǯ
+Edgaras Dubickas	3EF
 Edgar Ashworth Underwood	3Ĕ
 Edgar A. Silinsh	3c
 Edgar A. Singer|Edgar A. Singer, Jr.	3f
@@ -179,7 +179,7 @@ Edgar Bonham-Carter	3E
 Edgar Bonjour	3ě
 Edgar Bonsak Schieldrop|Edgar B. Schieldrop	3ct
 Edgar Booth	3ǉǣ
-Edgar Borges	3EFWǨǯ
+Edgar Borges	3EFWǨ
 Edgar Bori	3Wam
 Edgar Borja	3E
 Edgard Bouillette|Edgar Bouillette	3p
@@ -247,7 +247,7 @@ Edgar Ceballos	3W
 Edgar C. Erickson	3ĝ
 Edgar Chacón	3EFǫ
 Edgar Chaczatrian	3E
-Edgar Chadwick	3CEFǐǥǯ
+Edgar Chadwick	3CEFǐǥ
 Edgar Chahine	3p
 Edgar Cháirez	3EM
 Edgar Chan	1a
@@ -289,7 +289,7 @@ Edgar C. Smith	1W
 Edgar Curto	3EĬ
 Edgar C. Whisenant	3W
 Edgar Cyril Robinson	3m
-Edgarda	3ȍ
+Edgarda	3Ȋ
 Edgar Dacqué	3Wcfy
 Edgarda Ferri	3W
 Edgar Dahl	3f
@@ -297,7 +297,7 @@ Edgard Allix	3ě
 Edgar Dall'Orso	3m
 Edgard Amorim	3ı
 Edgard Amping	3EF
-Edgar Daniel González	1CEFǫǯ
+Edgar Daniel González	1CEFǫ
 Edgar da Rocha Marques	3f
 Edgar Davey	3E
 Edgar David	1EĪ
@@ -332,7 +332,7 @@ Edgar Dearing	3a
 Edgar De Castro	1EX
 Edgar de Evia	3W
 Edgar de Gannes	3E
-Edgar Degas	1Wpsǵ
+Edgar Degas	1Wps
 Edgar de Glimes	3m
 Edgar de Inglaterra|Edgar of England	2ė
 Edgar de La Villestreux	3W
@@ -376,11 +376,11 @@ Edgard Naccache	3p
 Edgard Nandrasana	3EFǪ
 Edgard Navarro	3admēı
 Ed Gardner	3WaǶ
-Edgardo	3ȍ
-Edgardo Abdala	3CEFǫǯ
+Edgardo	3Ȋ
+Edgardo Abdala	3CEFǫ
 Edgardo Acuña	3mu
 Edgardo Adames	3E
-Edgardo Adinolfi	3CEFǨǭ
+Edgardo Adinolfi	3CEFǨ
 Edgardo Omar Albertó|Edgardo Albertó	3Wcy
 Edgardo Alejan	3Eī
 Edgardo Alfonzo	3EĮ
@@ -427,7 +427,6 @@ Edgardo Egaddi	3m
 Edgardo Enríquez	3Ĕ
 Edgardo Esteban	3W
 Edgardo Fariña	3EFǫ
-El General|Edgardo Franco	3mčȀ
 Edgardo Franzosini	3W
 Edgardo Fuentes	3CEFǫ
 Edgardo Fulgencio	3EK
@@ -545,7 +544,7 @@ Edgard Sorgeloos	3EĬ
 Edgar Tillyer|Edgar D. Tillyer	3ct
 Edgard Tytgat	3pĔ
 Edgar Dubrovsky	3W
-Édgar Dueñas	3EFǫǬǭ
+Édgar Dueñas	3EFǫǬ
 Edgar Dunbar	3E
 E. du Perron|Edgar du Perron	3Wǵ
 Edgar Duran	3EFǬ
@@ -568,7 +567,7 @@ Edgar Ehses	3p
 Edgar Elbakjan|Edgar Elbakyan	3a
 Edgar Elbakyan Junior	3a
 Edgar Elder	31E
-Edgar Elizalde	3EFǨǭ
+Edgar Elizalde	3EFǨ
 Edgar Elliot	3E
 Edgar Ende	3p
 Edgar Eriakha	3a
@@ -576,7 +575,7 @@ Edgar Ernst	1EFcgtǣ
 Edgar Erskine Hume	3ĝ
 Edgar Escalante	3EFǫ
 Edgar Esperança	3EFǪ
-Edgar Espíndola|Fabián Espíndola	3EFĦǘǮ
+Edgar Espíndola|Fabián Espíndola	3EFĦǘ
 Edgar Espinoza	3EFǬ
 Édgar Esquivel	3EFǫ
 Edgar Esteban Herrera-Collazos	3cy
@@ -590,7 +589,7 @@ Edgar Eyle	3m
 Edgar Facó	3ĝ
 Edgar Fahs Smith	3cě
 Edgar Fairchild	3mĨ
-Edgar Falch	3EFǭ
+Edgar Falch	3EF
 Edgar Farrell	3EĮ
 Edgar Faure	2W
 Edgar Fauver	3EĪ
@@ -649,7 +648,7 @@ Edgar Geissner	3ě
 Edgar George Andrews	3cy
 Edgar George Papworth|Edgar Papworth	3s
 Edgar George Papworth, Jr.	3s
-Edgar Gess	3CEFǣǮǯ
+Edgar Gess	3CEFǣ
 Edgar Gevaert	3p
 Edgar Gevorgyan	3E
 Edgar Giberne	3p
@@ -708,7 +707,7 @@ Edgar Henry Harper	3ct
 Edgar Henry Summerfield Bailey	3c
 Édgar Hernández	1EFgīǫǬ
 Édgar Hernández Cabrera	3EFgǫǬ
-Edgar Hernández Marcé	3EFǦǮ
+Edgar Hernández Marcé	3EFǦ
 Edgar Hernán González	3EFǫ
 Edgar Herrmann	3EP
 Edgar Hilsenrath	2Wǵ
@@ -739,7 +738,7 @@ Edgar Irving Huntington	3cy
 Edgar Istel	3Wm
 Edgar Itt	3Eī
 Edgar Iván Delgado	3aǴ
-Edgar Iván Pacheco	3EFǫǬǯ
+Edgar Iván Pacheco	3EFǫǬ
 Edgar Ivans	3ES
 Edgar Jadwin	3ĝ
 Edgar Jaffé	3ě
@@ -751,7 +750,7 @@ Edgar Jené	3p
 Edgar Jepson	3W
 Edgar Jérez	3EF
 Edgar Jerzy Pill	3p
-Edgar Jesus Pereira Oliveira Teixeira	3EFǧǯ
+Edgar Jesus Pereira Oliveira Teixeira	3EFǧ
 Edgar J. Goodspeed	3W
 Edgar Jiménez	1CEFǫ
 Edgar J. March	3Wě
@@ -778,7 +777,7 @@ Edgar Katzenstein	3ES
 Edgar Kaufmann|Edgar Kaufmann, Jr.	3dr
 Edgar Kausel	3c
 Edgar Keller	3adp
-Edgar Kennedy	1EUadǳǶ
+Edgar Kennedy	1EUadǶ
 Edgar Kesteloot	3c
 Edgar K. Geffroy	3Wa
 Edgar Khodzhikyan	3ad
@@ -848,7 +847,7 @@ Edgar Loué	3EFǪ
 Edgar Lubbock	3EF
 Edgar Luberenga	3EN
 Edgar Lucian Malvaney	3r
-Édgar Lugo	3EFǫǬǯ
+Édgar Lugo	3EFǫǬ
 Edgar Lungu	2Ǻ
 Edgar Lüscher	3c
 Edgar Lustgarten	3W
@@ -875,7 +874,7 @@ Edgar Manucharyan	2CEFǜǮ
 Edgar Marcelino	3EFǞǧ
 Edgar Mareuse	3cě
 Edgar Marie	1d
-Edgar Marín	3CEFǫǮ
+Edgar Marín	3CEFǫ
 Edgar Marquina	3cy
 Edgar Marsch	3W
 Edgar Marsden	3E
@@ -895,7 +894,7 @@ Edgar McInnis	3Wěǵ
 Edgar McNabb	3EĮ
 Edgar M. Cortright	3c
 Edgar Meddings	3E
-Edgar Mejía	3CEFǫǬǭ
+Edgar Mejía	3CEFǫǬ
 Edgar Mélik	3Wp
 Edgar Melo	3EFǫ
 Edgar Melville Ward	3p
@@ -956,7 +955,7 @@ Edgar Tezak|Edgar Neogy-Tezak	3p
 Edgar Neville	3Wdp
 Edgar Newham	3E
 Edgar Ngelela	3a
-Nicolás Ramírez|Edgar Nicolás Ramírez	1EFǫǬǭǯ
+Nicolás Ramírez|Edgar Nicolás Ramírez	1EFǫǬ
 Edgar Niecke	3c
 Edgar Nkosi White	3W
 Edgar Nobs	3EFǣ
@@ -984,7 +983,7 @@ Edgar Ortega-Gómez	3cy
 Edgar Ortenberg	3m
 Edgar Ospina	3CEFǫ
 Edgar Ott	3am
-Edgar Patrício de Carvalho Pacheco|Edgar Pacheco	3EFĤǞǧǮ
+Edgar Patrício de Carvalho Pacheco|Edgar Pacheco	3EFĤǞǧ
 Edgar Pacheco	3EFǧ
 Edgar Padilla	3EK
 Édgar Páez	3EFǫ
@@ -1058,7 +1057,7 @@ Edgar Richard Williams	1E
 Edgar Richter	3Om
 Edgar Ring	3cr
 Edgar Rivera	3Eī
-Edgar Robles	3CEFǫǯ
+Edgar Robles	3CEFǫ
 Edgar Rodríguez Carranza	3C
 Edgar Rolón	3CEFǫ
 Edgar Roquette-Pinto	3ckqwěĲ
@@ -1111,8 +1110,8 @@ Edgar Schein	3ě
 Edgar Schiferli	3E
 Edgar Schlubach	3pr
 Edgar Schmandt	3p
-Edgar Schmitt	3CEFǣǮ
-Edgar Schneider	1EFĲǓǣǮ
+Edgar Schmitt	3CEFǣ
+Edgar Schneider	1EFĲǓǣ
 Edgar Schoen	3Ĕ
 Edgar Schumacher	3W
 Edgar Schwank	3E
@@ -1131,7 +1130,7 @@ Edgar Selwyn	3d
 Edgars Eriņš	3Eī
 Edgar Sevikyan	3EFǯ
 Edgar Seymour	3E
-Edgars Gauračs	3EFǯ
+Edgars Gauračs	3EF
 Edgars Grabovskis	3m
 Edgars Gravitis	3E
 Edgars Gruzītis	3E
@@ -1169,7 +1168,7 @@ Edgar Snow	2W
 Edgar Soberón	3p
 Edgar Soberón Torchia	3Wa
 Edgar Solano	3EFǫǬ
-Edgar Solís	3EFǫǬǯ
+Edgar Solís	3EFǫǬ
 Edgar Solíz	3W
 Edgar Sosa	3EKU
 Edgars Ozoliņš	3a
@@ -1214,7 +1213,7 @@ Edgar Stubbs	3E
 Edgar Studholme	3E
 Edgars Uļeščenko	3E
 Edgars Ungurs	3EX
-Edgars Vardanjans	3EFǯ
+Edgars Vardanjans	3EF
 Edgars Vārdaunis	3p
 Edgars Vērdiņš	3EF
 Edgars Vimba	3cy
@@ -1247,7 +1246,7 @@ Edgar Torres	1EĬ
 Edgar Torronteras Garcia	3EP
 Edgar Towell	3E
 Edgar Tristram Thompson	3ě
-Edgar Tur	3EFǭ
+Edgar Tur	3EF
 Edgar Ulises Fuentes	3Eī
 Edgar Ullrich	3r
 Edgar Uriel Garduño Montes de Oca	3cy
@@ -1269,7 +1268,7 @@ Edgar Verdugo	3EĬ
 Edgar Vidale	3C
 Edgar Viguers Seeler	3cry
 Edgar Viies	3s
-Edgar Villamarín	3CEFǫǭ
+Edgar Villamarín	3CEFǫ
 Edgar Villchur	3c
 Édgar Villegas	3EFǫǬ
 Edgar Villegas Arce	3EFǫǬ
@@ -1321,7 +1320,7 @@ Edgar Wilson Nye	3W
 Edgar Wiltshire	3E
 Edgar Wind	3f
 Edgar Wingender	3cy
-Edgar Winter	2mĀĒĨǾ
+Edgar Winter	2mĀĒĨ
 The Edgar Winter Group	3m
 Edgar Wirt Bagnell	3p
 Edgar Wisniewski	3r
@@ -1344,7 +1343,7 @@ Edgar Yeremyan	3E
 Edgar Ynsfrán Doldán|Edgar Ynsfrán	3W
 Edgar-Yves	3aǳ
 Edgar Zachau	3p
-Édgar Zaldívar	3EFǫǬǯ
+Édgar Zaldívar	3EFǫǬ
 Edgar Zapata	3EFǫ
 Édgar Zaracho	3CEFǫ
 Edgar Zayas	3E
@@ -1361,7 +1360,7 @@ Ed Gataveckas	3E
 Ed Gaughan	3a
 Ed Gayda	3EK
 The Edge	2ēĨķ
-Edge	2EamįǶȄ
+Edge	2EamįǶȁ
 Edge e Christian|Edge and Christian	3Eǰ
 Ed Gebski	3p
 Edgecomb Lee Jones	3Eĭ
@@ -1376,7 +1375,7 @@ Edgend	3m
 Ed Genung	3a
 Edge of Dawn	3m
 Edge of Paradise	3m
-Edge of Sanity	2mȀ
+Edge of Sanity	2m
 Edge of Spirit	3ċ
 Ed George	1EĪ
 Eduard Gerdes|Ed Gerdes	3WpĴ

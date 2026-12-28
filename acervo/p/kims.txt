@@ -1,7 +1,7 @@
 Kim Saarinen	3E
 Kim Sae-byuk	3a
 Kim Saeng-min	3ǳ
-Kim Sae-rom	3EaǴ
+Kim Sae-rom	3Ea
 Kim Sae-ron	2a
 Kim Sa-eun	3am
 Kim Sagild	3mu
@@ -15,7 +15,7 @@ Kim Salomon|Kim Eskild Salomon	3Wě
 Kim Sam	1m
 Kim Sam-rak	3CEFǬ
 Kim Sam-seok	3E
-Kim Sam-soo	3EFǬǯ
+Kim Sam-soo	3EFǬ
 Kim Sam-sun	3cy
 Kim Samuelsson	3E
 Kim Sander	3EF
@@ -70,7 +70,7 @@ Kim Sang-su	3EĮ
 Kim Sang-tae	3EĮ
 Kim Sang-uk	3EFǬ
 Kim Sang-won	3EFǬ
-Kim Sang-woo	2EFVaǬǯ
+Kim Sang-woo	2EFVaǬ
 Kim Sang-wook	3E
 Kim Sang-yeob	3E
 Kim Sang-yeop	3EĮ
@@ -86,7 +86,7 @@ Kim Sarrazin	3E
 Kim Sa-ryang	3W
 Kim Sasabone	3m
 Kim Sa-seok	3EV
-Kim Satgat	3Wǵ
+Kim Satgat	3W
 Kim Savéus	3n
 Kim Sa-wol	3m
 Kim Sa-yong	3EU
@@ -152,7 +152,7 @@ Kim Seok-yoon	3d
 Kim Seo-kyung	3s
 Kim Seo-kyung & Kim Eun-sung	3s
 Kim Seol	3a
-Seolhyun|Kim Seolhyun	2amĒǴ
+Seolhyun|Kim Seolhyun	2amĒ
 Kim Seol-jin	3a
 Kim Seo-na	3E
 Kim Seong-dong	3W
@@ -196,7 +196,7 @@ Kim Seong-shik	3EaĮ
 Kim Seong-sik	3EFǬ
 Kim Seong-soo	3EFǬ
 Kim Seong-su	2Wadm
-Kim Sung-soo|Kim Seong-su	3EFaǬǴ
+Kim Sung-soo|Kim Seong-su	3EFaǬ
 Kim Seong-tae	2EamĮ
 Kim Seong-uk	3EĮ
 Kim Seong-woo	3EFǬ
@@ -225,12 +225,11 @@ Kim Seo-young	3E
 Kim Se-rong	3EK
 Kim Seryun	3W
 Kim Sesil	3E
-Kim Se-ui	3ǲ
-Kim Seul-ki	2EFaǬǳ
+Kim Seul-ki	2EFaǬ
 Kim Seung-beom	3EĮ
 Kim Seung-bin	3EFǬ
 Kim Seung-Chul	3į
-Kim Seung-dae	3EFǬǮ
+Kim Seung-dae	3EFǬ
 Kim Seung-Gu	2EWa
 Kim Seung-Gyu	2EFKgǬ
 Kim Seung-hak	3E
@@ -244,7 +243,7 @@ Kim Seung-hye	3EmĮ
 Kim Seung-hyeon	3a
 Kim Seung-hyuk	3Eĭ
 Kim Seung-hyun	2EFKĮǬ
-Kim Seung-il	2EFGĮǬǮ
+Kim Seung-il	2EFGĮǬ
 Kim Seung-jae	3E
 Kim Seung-jin	3Eamǳ
 Kim Seung-ju	3EFǬ
@@ -280,7 +279,7 @@ Kim Se-yun	3EFǬ
 Kim S. Falck-Jørgensen	3a
 Kim Sha-na	3a
 Kim Shannon	3a
-Kim Sharma	2aǴ
+Kim Sharma	2a
 Kim Shattuck	3muķ
 Kim Shaw	1aǷ
 Kim Shi-hoo	3a
@@ -294,7 +293,7 @@ Kim Shin-ji	3EFj
 Kimshin Myongsuk	3W
 Kim Shin-woo	3a
 Kim Shin-Wook	2EFǬǮ
-Kim Shin-young	2EFaǬǮǳ
+Kim Shin-young	2EFaǬǳ
 Kim Shuck	3W
 Kim Shushun	3E
 Kim Si-a	3a
@@ -347,20 +346,19 @@ Kim Småge	3WĴ
 Kim Smal	3EFjǩ
 Kim Small	3EN
 Kim Smiley	3e
-Kim Smith	1EaǴǷ
+Kim Smith	1EaǴ
 Kim So-dam	3EK
-Kim Söderlund	3Ǵ
 Kim So-dong	3d
 Kim Soepnel	3mĩ
-Kim So-eun	2EFajǴ
+Kim So-eun	2EFaj
 Kim Søgaard	3E
 Kim So-gjong	3a
-Sohee|Kim So-hee	2amĒǴ
+Sohee|Kim So-hee	2amĒ
 Kim So-hee	2EamĒǴ
 Kim So-hui	3E
 Kim So-hye	2amĒ
 Kim So Hyeong	3a
-Kim So-hyun	2aǴ
+Kim So-hyun	2a
 Kim So-i	3a
 Kim So-jin	3a
 Kim So-jung	3ETmĒ
@@ -374,7 +372,7 @@ Kim Sønderholm	3ad
 Kim Song	1Wam
 Kim Song-bok	3E
 Kim Song-chol	3EFǬ
-Kim Song-gi	3EFǬǭ
+Kim Song-gi	3EFǬ
 Kim Song-guk	3EU
 Kim Song Gun	3Ep
 Kim Song-hui	2EFjǬ
@@ -401,7 +399,7 @@ Kim Soo-hee	3am
 Kim Soo-hwa	3EĮ
 Kim Soo-Hwan	3Eį
 Kim Soo-hyuk	3E
-Kim Soo-hyun	2mǴ
+Kim Soo-hyun	2m
 Kim Soo-hyung	3a
 Kim Soo-in	3a
 Kim Soojang	3E
@@ -521,19 +519,19 @@ Kim Sung-hwan	3EFǬ
 Kim Sung-hye	3E
 Kim Sung-hyun	1EFamĮǬ
 Kim Sung-il	2EFWaǬ
-Kim Sung-jae	3EmĒĮǴ
+Kim Sung-jae	3EmĒĮ
 Kim Sung-Jin	3EĮ
 Kim Sung Jong	3W
 Kim Sung-joo	3EFamĒǬ
-Kim Sung-joon	3EFǬǯ
-Kim Young-keun|Kim Sung-ju	3EFǬǯ
+Kim Sung-joon	3EFǬ
+Kim Young-keun|Kim Sung-ju	3EFǬ
 Kim Sung-jun	2EFUǬ
 Kim Sung-keon	3EFǬ
 Kim Sung-Keun	3EĮ
 Kim Sung-ki	3EFKǬǳ
-Kim Sung-kil	3EFǬǯ
+Kim Sung-kil	3EFǬ
 Kim Sung-kon	3EFgǬ
-Sunggyu|Kim Sung-kyu	2amĒǴ
+Sunggyu|Kim Sung-kyu	2amĒ
 Kim Sung-kyu	3a
 Kim Sung-kyum	3a
 Kim Sung-kyun	3EFaǬ
@@ -566,7 +564,7 @@ Kim Sun-jin	3EĮ
 Kim Sun-joo	3E
 Kim Sun-kyu	3EFgĮǬ
 Kim Sunmi	3E
-Kim Sun-min	3EFWǬǯ
+Kim Sun-min	3EFWǬ
 Kim Sunna	3E
 Kim Sun-nam	3Em
 Kim Sun-ok	3E
@@ -577,7 +575,7 @@ Kim Sun-woong	3am
 Kim Sun-yong	3ET
 Kim Sun-young	3EVWa
 Kim Su-Ok	3E
-Kim Suominen	3CEFǯ
+Kim Suominen	3CEF
 Kim Suryung	3E
 Kim Sutor	3E
 Kim Su Wan	3EĮ

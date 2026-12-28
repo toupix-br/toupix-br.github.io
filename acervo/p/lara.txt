@@ -1,4 +1,4 @@
-Lara	2mȆȇȍȎȏ
+Lara	2mȃȄȊȋȌ
 Lara Mol|Lara	3m
 Lara Aimeri	3E
 Laraaji	3mĒ
@@ -16,7 +16,7 @@ Lara-B	3mķ
 Lara Baars	3Eī
 Lara Bahlawan	3EFj
 Lara Baladi	3s
-Lara Barbieri	3EFjǤǯ
+Lara Barbieri	3EFjǤ
 Lara Baumann	3E
 Lara Bazelon	3W
 Lara Beckmann	3a
@@ -52,7 +52,7 @@ Lara Colberg	3EĬ
 Lara Colturi	2E
 Lara Corrochano	3a
 Lara Cosima Henckel von Donnersmarck	3ǲ
-Lara Cox	3aǴ
+Lara Cox	3a
 Lara Crestanello	3EĬ
 Lara Croft	2EQc
 Lara Custance	3a
@@ -83,7 +83,6 @@ Lara Domínguez Araújo	3W
 Lara Dopazo Ruibal	3W
 Lara Downes	3mĨ
 Lara Dunkley	3E
-Lara Dutta	1Ǵ
 Lara Dykstra	3EV
 Lara Eckhardt	3E
 Lara Eckstein	3W
@@ -91,7 +90,7 @@ Lara Egeling	3E
 Lara Elayyan	3m
 Lara El Batt	3E
 Lara Elena Donnelly	3W
-Lara Ermer	3Wǳ
+Lara Ermer	3W
 Lara Ernster	3EV
 Lara Escauriza	3ET
 Lara Eschbach	3E
@@ -113,7 +112,7 @@ Lara Gillespie	3EĬ
 Lara Gómez	3Eī
 Lara Gonschorowski	3W
 Lara Gonzalez Duarte	3EK
-Lara González Oteiza	3EǴ
+Lara González Oteiza	3E
 Lara Goodall	3E
 Lara Goodison	3a
 Lara Grangeon	3EN
@@ -140,9 +139,9 @@ Laraine Day	2WaǷ
 Laraine Herring	3W
 Laraine Newman	2WaǳǷ
 Laraine Stephens	3OamǷ
-Lara-Isabelle Rentinck	2aǴ
+Lara-Isabelle Rentinck	2a
 Lara Ivanković	3cy
-Lara Ivanuša	3EFjǯ
+Lara Ivanuša	3EFj
 La Raíz	36m
 Lara Izagirre	3d
 Lara Jackson	3EN
@@ -169,7 +168,7 @@ Lara Koller	3a
 Lara Komar	3a
 Lara Krähemann	3EĬ
 Lara Kramer	3a
-Lara Krause	3mǴ
+Lara Krause	3m
 Lara Kretschmer	3EV
 Lára Kristín Pedersen	3EFj
 Lara Kruger	3Dm
@@ -207,7 +206,7 @@ Lara-Marie Schaefer	3EV
 Lara Maritz	3E
 Lara Markthaler	3E
 Lara Martelli	3m
-Lara Marti	3EFjǭ
+Lara Marti	3EFj
 Lara Martin	3EFjmǣ
 Lara Martorell	3a
 Lara Marx	3EG
@@ -272,7 +271,7 @@ Lara Pintassilgo	3EFjǧ
 Lara Piper	3as
 Lara Pouso	3a
 La Rappresentante di Lista	3m
-Lara Prašnikar	3EFjǮ
+Lara Prašnikar	3EFj
 Lara Preacco	3EN
 Lara Prescott	3W
 Lara Prior-Palmer	3E
@@ -342,7 +341,7 @@ Lara Thierstein	3E
 Lara Thomae	3E
 Lara Tiefenthaler	3ES
 Lara Tomassi	3a
-Lara Trautmann	3amǲ
+Lara Trautmann	3am
 Lara Tremouroux	3İ
 L.A. Rats	3m
 Lara Vadlau	3E
@@ -359,8 +358,7 @@ L. A. Ravi Varma	3fě
 Lara Vukasović	3EV
 Lara Wagner	3EV
 Lara Wall	3EFjǬ
-Lara Weller	3Ǵ
-Lara Wendel	3aǴ
+Lara Wendel	3a
 Lara Williams	3W
 Lara Williamson	3W
 Lara Wolf	3Eam

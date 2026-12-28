@@ -27,7 +27,7 @@ Humaira Zaheer	3a
 Humaitá	3BEǞ
 Huma Javeed	3E
 Huma Khan	3a
-Humal	3ȇ
+Humal	3Ȅ
 Humam Ibrahim	3m
 Huma Mir	3Wa
 Humam Tabrizi	3W
@@ -60,16 +60,16 @@ Human Tetris	3m
 Human Tornado	3Eǰ
 H.U.M.A.N.W.I.N.E.	3mċ
 Hu Maoyuan	3E
-Huma Qureshi	2WaǴ
-Humar	3ȇ
+Huma Qureshi	2Wa
+Humar	3Ȅ
 Huma Safdar	3a
 Humate	3m
 Hu Maxwell	3Wě
 Humayan Ahmed	3E
 Humayda bint al-Nu'man	3Wǵ
 Humayd al-Kashshiy	3c
-Humayd ibn Hurayth ibn Bahdal	3Wĝǵ
-Humayd ibn Malik al-Kinani	3Wǵ
+Humayd ibn Hurayth ibn Bahdal	3Wĝ
+Humayd ibn Malik al-Kinani	3W
 Humayd ibn Thawr	3W
 Hümay Fırıncıoğlu	3EV
 Hümay Güldağ	3a
@@ -77,7 +77,7 @@ Humay Huseynova	3o
 Humayoon Shams Khan	3a
 Humay Qədimova	3m
 Humayra Abedin	3Ĕ
-Humayun	1WǵǼ
+Humayun	1WǼ
 Humayun Abdulali	3cy
 Humayun Ahmed	2Wdm
 Humayun Ashraf	3a
@@ -101,11 +101,11 @@ Humban-Numena	3ǻ
 Humban-tahrah	3ǻ
 Hümbat Aliyev	3c
 Humbe	3m
-Humbeeck	3ȉ
+Humbeeck	3Ȇ
 Humberlito Borges	2ĢģǉǋǮ
 Humberly González	3ad
 Humberston Wright	3ad
-Humbert	3Ȃȍ
+Humbert	3ǿȊ
 Comte de Mailly-Chalon|Humbert Adrien, comte de Mailly-Chalon	3Q
 Humbert Albrizio	3s
 Humbert Allen Astredo	3a
@@ -130,7 +130,7 @@ Humberto Aidar	3ĳ
 Humberto Akabal	3Wǵ
 Humberto Albiñana	3EFĦ
 Humberto Almazán	3a
-Humberto Álvarez	3CEFmǫǯ
+Humberto Álvarez	3CEFmǫ
 Humberto Álvarez López	3cy
 Humberto Amaya Luzardo	3W
 Humberto André Redes Filho	3BEğǎ
@@ -184,7 +184,7 @@ Humberto Cárdenas Trigos	3ct
 Humberto Cardozo	3EFǨ
 Humberto Carrão	3ı
 Humberto Carrera	3EFǫǬ
-Humberto Carrillo	3Eǰ
+Humberto Carrillo	3E
 Humberto Castellanos	3EĮ
 Humberto Castelo Branco	2ĝĳ
 Humberto Castro	3p
@@ -221,7 +221,7 @@ Humberto de Araújo|Humberto de Araújo Benevenuto	3ğǋǌǎǯ
 Humberto de Azevedo Viana	3EF
 Humberto de Campos	3qĲĳ
 Humberto de Campos Veras	3wĲĳ
-Humberto de la Calle	3Wǵ
+Humberto de la Calle	3W
 Humberto de la Rosa	3a
 Humberto Delgado	2ĝ
 Humberto De Lucía	3mu
@@ -244,7 +244,7 @@ Humberto El-Jaick	3ĳ
 Humberto Espíndola	3bp
 Humberto Esquivel	3W
 Humberto Félix Berumen	3W
-Humberto Fernandes	3EFǞǧǭ
+Humberto Fernandes	3EFǞǧ
 Humberto Fernández-Morán	2cĔǽ
 Humberto Fierro	3Wǵ
 Humberto Flores	3E
@@ -284,7 +284,7 @@ Humberto I de Itália|Umberto I of Italy	1ĝ
 Humberto Ivaldi	3p
 Humberto Jacinto Pereira	3m
 Humberto Jaimes Sánchez	3p
-Humberto Jorge Rosa|Humberto Rosa	3CEFĦǒǝǯ
+Humberto Jorge Rosa|Humberto Rosa	3CEFĦǒǝ
 Humberto Juan Recanatini|Humberto Recanatini	3EFĦ
 Humberto Krujoski	3EP
 Humberto Lara	3Eī
@@ -341,7 +341,7 @@ Humberto Olivieri	3W
 Humberto Orsini	3W
 Humberto Ortega	3Wěĝǵ
 Humberto Ortiz	3Ca
-Humberto Osorio Botello	3EFǫǮ
+Humberto Osorio Botello	3EFǫ
 Humberto Ovelar	3CEFǫ
 Humberto Padrón	3d
 Humberto Parra	3EĬ
@@ -380,7 +380,7 @@ Humberto Rodríguez Silva	3m
 Humberto Romero Hernández	3CEFǫǬ
 Humberto Roque Villanueva	3ě
 Humberto Rosa	3p
-Humberto Saavedra	3EFǫǯ
+Humberto Saavedra	3EFǫ
 Humberto Salazar	3E
 Humberto Sales de Moura Ferreira	3ĳ
 Humberto Salvador	3W
@@ -430,7 +430,6 @@ Humberto Viscarra Monje	3m
 Humberto Viviani	3CEF
 Humberto Ward	3EFǫ
 Humberto Werneck	3wĲ
-Humberto Wilson Restovich	3Ǵ
 Humberto Zamudio	3EFgǫǬ
 Humberto Zarrilli	3WĴ
 Humberto Zavalaga	3Om
@@ -441,15 +440,15 @@ Humbert Torres i Barberà|Humbert Torres Barberà	3Ĕ
 Humbertus	3ė
 Humbert Walcher von Molthein	3r
 Humbert Wolfe	3Wǵ
-Humble	3ȉ
+Humble	3Ȇ
 The Humble Brothers	3m
 The Humblebums	3m
 Humble Gods	3ċ
 Humblesmith	33m
-Humblot	3Ȃ
-Humbrecht	3Ȃ
+Humblot	3ǿ
+Humbrecht	3ǿ
 Hümbət Hümbətov	3c
-Humby	3Ȅ
+Humby	3ȁ
 Humcrush	3Ā
 Hume Amelia Egerton|Amelia Egerton, Lady Hume	3cly
 Hume Cronyn	2WadǶ
@@ -459,9 +458,9 @@ Hu Mei	2Edp
 Hu Meiling	3a
 Hu Meilun	3a
 Hume Nisbet	3Wpǵ
-Humeniuk	3ȇ
+Humeniuk	3Ȅ
 Hume Parris	3E
-Humer	3Ȃ
+Humer	3ǿ
 Humera Arshad	3m
 Humera Masroor	3E
 Hümér Hültl	3cĔ
@@ -475,9 +474,9 @@ Humfrey Hunter	3W
 Humfrey Robertson Jordan	3W
 Humfry Payne	3cě
 Humhu	3a
-Húmi	3ȏ
+Húmi	3Ȍ
 Humiaki Huzita	3ct
-Humiecki	3ȇ
+Humiecki	3Ȅ
 Humiliation	3m
 Humilis of Bisignano	3ė
 Hu Ming	3Ep
@@ -490,28 +489,28 @@ Hu Mingyuan	3E
 Humira Saqib	3W
 Humitaka Sato	3c
 Hum Jayega	3a
-Humke	3ȂȄ
-Humm	3Ȃ
-Hummelberger	3Ȃ
-Hummell	3Ȃ
-Hummels	3Ȃ
-Hummelt	3Ȃ
-Hummer	3Ȃ
+Humke	3ǿȁ
+Humm	3ǿ
+Hummelberger	3ǿ
+Hummell	3ǿ
+Hummels	3ǿ
+Hummelt	3ǿ
+Hummer	3ǿ
 Hummer Zhang	3a
 Hummie Mann	3m
 Hummingbird	36m
 Humming Urban Stereo	3mĒ
-Hummler	3Ȃ
+Hummler	3ǿ
 Hümmət Hüseynov	3c
 Humood AlKhudher	3am
 Humood Sultan	3EFgǬ
 Hump Back	36m
-Humpe	3Ȃ
+Humpe	3ǿ
 Humpe & Humpe	3m
 The Humpers	3mċ
 Humphery Gabriel	3EK
-Humpherys	3Ȅ
-Humphrey	3mȄȏ
+Humpherys	3ȁ
+Humphrey	3mȁȌ
 Humphrey Anson	3mħ
 Humphrey Anthony Krolis	3EV
 Humphrey Baker	3ct
@@ -522,7 +521,7 @@ Humphrey Boardman	3ES
 Humphrey Bogart	1Wǽ
 Humphrey Burrington	3E
 Humphrey Burton	3Wdm
-Humphrey Campbell	3mȀ
+Humphrey Campbell	3m
 Humphrey Carpenter	2WměĴ
 Humphrey Carver	3r
 Humphrey Clucas	3m
@@ -562,7 +561,7 @@ Humphrey Maris	3c
 Humphrey Marshall	3ěĝ
 Humphrey McQueen	3Wě
 Humphrey Mieno	3EFǪ
-Humphrey Mijnals	3EFǩǭ
+Humphrey Mijnals	3EFǩ
 Humphrey Morrison Burkill	3cy
 Humphrey Nabimanya	3d
 Humphrey Ocean	3p
@@ -575,7 +574,7 @@ Humphrey Procter-Gregg	3Wm
 Humphrey Repton	3E
 Humphrey Ridley	3Ĕ
 Humphrey Rudge	3EFǩ
-Humphreys	3EȄ
+Humphreys	3Eȁ
 Humphrey Searle	3mē
 Humphrey Slater	3W
 Humphrey Southern	3W
@@ -591,10 +590,10 @@ Humphrey Warren	3ES
 Humphrey Wollrich	3W
 Humphrey Wyndham Cook	3EP
 Humphrey Yates	3E
-Humphries	3Ȅ
+Humphries	3ȁ
 Humphry Bowen	3cy
 Humphry Cobb	3E
-Humphry Davy	1Wcǵ
+Humphry Davy	1Wc
 Humphry Ditton	3cft
 Humphry Garratt	3E
 Humphry Greenwood	3cy
@@ -605,12 +604,12 @@ Humphry Osmond	3Ĕ
 Humphry Primatt	3W
 Humphry Repton	3cry
 Humphry Rolleston	3Ĕ
-Humphrys	3Ȅ
+Humphrys	3ȁ
 Humphry Sandwith	3WĔ
 Humphry Ward	3W
 Humphry William Woolrych	3W
 Humppa-Veikot	3m
 Humpy Bong	36m
-Humyanyuk	3ȇ
-Humza Arshad	3ǲǳ
+Humyanyuk	3Ȅ
+Humza Arshad	3ǳ
 Humza Ferozie	3E

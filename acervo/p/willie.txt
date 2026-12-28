@@ -1,4 +1,4 @@
-Willie	3ǈǮȏ
+Willie	3ǈȌ
 Willie Aames	2ad
 Willie Ackerman	3mħ
 Willie Adams	1EKWĪĮ
@@ -30,7 +30,7 @@ Willie Baker	1mu
 Willie Banks	2EFmĪīĮ
 Willie Basse	3m
 Willie Batenburg	3m
-Willie Bauld	3EFǮ
+Willie Bauld	3EF
 Willie Beamon	3EĪ
 Willie Beavers	3EĪ
 Willie Bee	3mu
@@ -91,7 +91,7 @@ Willie Callaghan	2EF
 Willie Cameron	1CEF
 Willie Campbell	1EFĭǙ
 Willie Cañate	3EĮ
-Willie Carlin	3EFǐǯ
+Willie Carlin	3EFǐ
 Willie Carne	3E
 Willie Carr	3EF
 Willie Carrick	3CEFgǏ
@@ -154,7 +154,7 @@ Willie Devine	3EF
 Willie de Wit	3EU
 Willie Dick	1E
 Willie Dixon	2EUĒ
-Willie Donachie	3CEFǙǭ
+Willie Donachie	3CEFǙ
 Willie Donald	1EF
 Willie Donaldson	3EFǬ
 Willie Donnelly	3EFgǐ
@@ -203,7 +203,7 @@ Willie Fears	3EĪ
 Willie Featherstone	3EU
 Willie Fennell	3a
 Willie Ferguson	3CEFǙ
-Willie Fernie	3CEFĭǮ
+Willie Fernie	3CEFĭ
 Willie Ferrell	3EĮ
 Willie Findlay	3EF
 Willie Finlay	3CEF
@@ -268,7 +268,7 @@ Willie Gray	1EĮ
 Willie Green	1EKPĪ
 Willie Greene	3EĮ
 Willie Griffin	3E
-Willie Groves	3EFǮ
+Willie Groves	3EF
 Willie Haines	3EF
 Willie Hale	3m
 Willie Hall	1CEFamħĨĪǚǥ
@@ -341,7 +341,7 @@ Willi Eichin	3EĬ
 Willie Imrie	3CEF
 Willie Intin	3E
 Willie Irvin	3EĪ
-Willie Irvine	2CEFǮ
+Willie Irvine	2CEF
 Willie Isa	3E
 Willie Iverson	3EK
 Willie Jackson	1EFKĪ
@@ -472,7 +472,7 @@ Willie McGill	3EĮ
 Willie McGinest	3EĪ
 Willie McGregor	3EF
 Willie McGuire	3CEF
-Willy McIntosh|Willie McIntosh	3aǴ
+Willy McIntosh|Willie McIntosh	3a
 Willie McIntosh	3EF
 Willie McIver	3EFgǚ
 Willie McKelton	3E
@@ -551,7 +551,7 @@ Willien Nedrebø	3W
 Williënne ter Beek	3EFjǩ
 Willie Nolan	3Eĭ
 Willie Norwood	2EKmĮ
-Willi Entenmann	3CEFǣǭ
+Willi Entenmann	3CEFǣ
 Willie O'Brien	3EF
 Willie O'Bryant	3EĮ
 Willie O'Connor	3E
@@ -569,7 +569,7 @@ Willie Osley	3EĪ
 Willie Otey Kay	3e
 Willie Ouchterlonie	3EF
 Willie Over	3E
-Willie Overtoom	3EFǩǪǯ
+Willie Overtoom	3EFǩǪ
 Willie Page	3EF
 Willie Pajeaud	3m
 Willie Palms	3EU
@@ -626,7 +626,7 @@ Willie Reale	3W
 Willie Redden	3EK
 Willie Redpath	3EF
 Willie Reed	3EK
-Willie Reid	1CEFĪǮ
+Willie Reid	1CEFĪ
 Willie Reilly	3EU
 Willie Revillamé	3ǳ
 Willie Richardson	1EĪ
@@ -739,7 +739,7 @@ Willie Tullis	3EĪ
 Willie Tupou	3E
 Willie Turner	1CEF
 Willie Turnesa	3Eĭ
-Willie Tyler	1aǳ
+Willie Tyler	1a
 Willie Zingani|Willie T. Zingani	3W
 Willi Eugster	3ě
 Willie Underhill	3EĮ
@@ -752,7 +752,7 @@ Willie Vassallo	3CEF
 Willie Veasley	3EK
 Willy Veenstra|Willie Veenstra	3EFǩ
 Willie Vieth	3hm
-Willi Evseev	3EFǣǬǯ
+Willi Evseev	3EFǣǬ
 Willie Waddell|William Waddell	2CEF
 Willie Wai	3a
 Willie Walker	1EFĪ
@@ -802,5 +802,5 @@ Willie Wyatt	3EĪ
 Willie Wynn	3EĮ
 Willie XO	3m
 Willie Yeadon	3ě
-Willie Young	1EFKĪĮǖǚǭ
+Willie Young	1EFKĪĮǖǚ
 Willie Zapalac|Bill Zapalac	3EĪ

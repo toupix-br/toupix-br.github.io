@@ -1,7 +1,7 @@
 Hori|Hor	2aęǻ
 Hor...	3ę
 Horácio|Horace	1Wf
-Horace	3ȍ
+Horace	3Ȋ
 Horace Albert Laffaye	3W
 Horace Alexander	3Wcy
 Horace Alexander Young	3m
@@ -25,7 +25,7 @@ Horace Baker	3EF
 Horace Barker	3cy
 Horace Barlow	3cy
 Horace Barnes	3EFǙ
-Horace Barnet	3EFǥǮ
+Horace Barnet	3EFǥ
 Horace Bates	3E
 Horace B. Carpenter	3ad
 Horace B. Davis	3ě
@@ -33,7 +33,7 @@ Horace Beevor Love	3p
 Horace Bell	3W
 Horace Belshaw	3ě
 Horace Belton	3EĪ
-Horace Bénédict Alfred Moquin-Tandon|Alfred Moquin-Tandon	3WcyĔǵ
+Horace Bénédict Alfred Moquin-Tandon|Alfred Moquin-Tandon	3WcyĔ
 Horace-Bénédict de Saussure	2Ecy
 Horace Bertin	3W
 Horace B. Fry	3W
@@ -99,7 +99,7 @@ Horace de Callias|Horace Joseph Emile de Callias	3p
 Horace Deighton	3E
 Horace de Rilliet	3WĔ
 Horace de Saussure	3p
-Horace de Vere Cole	3Wǳǵ
+Horace de Vere Cole	3W
 Horace de Viel-Castel	3Wě
 Horace Devitt Welsh	3p
 Horace Disston	3E
@@ -202,7 +202,7 @@ Horace Jenkins	3EKĮ
 Horace J. Knowles|Horace John Knowles	3Wp
 Horace, Sir Jones|Horace Jones	3pr
 Horace Jones	3EFĪ
-Horáček|Horáček / Horaček	3ȇ
+Horáček|Horáček / Horaček	3Ȅ
 Horace Kallen	3fě
 Horace Keats|Horace Stanley Keats	3hmĨ
 Horace Kephart	3W
@@ -265,10 +265,10 @@ Horace Ové	3adp
 Horace Owen Compton Beasley	3E
 Horace Owens	3EK
 Horace Panter	3Wmpu
-Horace Parlan	3mĀĨǾ
+Horace Parlan	3mĀĨ
 Horace Parnell Tuttle	2c
 Horace Pauleus Sannon	3ě
-Horace P. Biddle	3Wǵ
+Horace P. Biddle	3W
 Horace Peacock	3E
 Horace Pearson	3EF
 Horace Perkins	3EĪ
@@ -384,7 +384,7 @@ Horacio Allegue Lamas|Horacio Allegue	3ES
 Horacio Altuna	3p
 Horacio Álvarez Clementi	3E
 Horacio Álvarez-Mesa	3W
-Horacio Ameli	3EFĢĦǊǘǭ
+Horacio Ameli	3EFĢĦǊǘ
 Horacio Anzorena	3EFĦ
 Horacio Aragona	3m
 Horacio A. Rega Molina	3W
@@ -432,14 +432,14 @@ Horacio Castellanos Moya	3W
 Horacio Castillo	3W
 Horacio Cavallo	3W
 Horacio Cerutti Guldberg	3f
-Horacio Cervantes	3EFǫǬǭ
+Horacio Cervantes	3EFǫǬ
 Horacio Chiorazzo	3EFĦǫ
 Horacio Cunietti|Horacio Cicchetti	3E
 Horacio Cifuentes	3E
 Horacio Cisternas	3EF
 Horacio Clemente	3W
 Horacio Colombo	3EK
-Horacio Cordero|Horacio Cordero de Sosa	3CEFWpsĦǯ
+Horacio Cordero|Horacio Cordero de Sosa	3CEFWpsĦ
 Horácio Costa	3qw
 Horacio C. Rossi	3W
 Horacio Croxatto Avoni	3cy
@@ -548,7 +548,7 @@ Horacio Monti	3E
 Horacio Morales	3ě
 Horacio Muñoz	3EFǫǮ
 Horacio Nava	3Eī
-Horacio Neumann	3EFĦǯ
+Horacio Neumann	3EFĦ
 Horácio Nunes Pires	3w
 Horacio O'Connor	3a
 Horacio Oleaga	3W
@@ -561,7 +561,7 @@ Horacio Palma	3m
 Horacio Parent	3cy
 Horacio Parham	3EFǫ
 Horacio Peña	3Wa
-Horacio Peralta	3CEFğǨǮ
+Horacio Peralta	3CEFğǨ
 Horacio Perdomo	3EK
 Horacio Perez-España	3cy
 Horacio Peterson	3ad
@@ -590,7 +590,7 @@ Horacio Romero	3EFĦ
 Horacio Romo	3hm
 Horacio Roque Ramírez	3ě
 Horacio Saavedra	3hm
-Horacio Salaberry	3EFǨǫǭ
+Horacio Salaberry	3EFǨǫ
 Horacio Salas	3W
 Horacio Salgán	3hmĨ
 Horacio Salinas	3mu
@@ -601,7 +601,7 @@ Horacio San Martín	3E
 Horácio Schneider	3cky
 Horacio Seeber	3E
 Horacio Seguí	3EK
-Horacio Sequeira	3EFǨǮ
+Horacio Sequeira	3EFǨ
 Horácio Serapião de Carvalho	3qwĲ
 Horacio Serrano	3W
 Horacio Siburu	3E
@@ -637,14 +637,14 @@ Horacio Zeballos	2cy
 Horacy Safrin	3Wǵ
 Hórus Aha|Hor-Aha	1ęǻ
 Hōraisanjin Kikyō	3W
-Horak	3Ȃ
-Horała	3ȇ
-Horálek	3ȇ
+Horak	3ǿ
+Horała	3Ȅ
+Horálek	3Ȅ
 Horamenianchu	3p
 Horan	3mĒ
 Horang2	3į
-Horánszky	3ȇ
-Horányi	3ȇ
+Horánszky	3Ȅ
+Horányi	3Ȅ
 Horapolo|Horapollon	2Wfě
 Hora Sadat	3ǲ
 Horatia Augusta Latilla Freeman	3s
@@ -654,7 +654,7 @@ Horatio Balch Hackett	3W
 Horatio Ballantyne	3c
 Horatio Barber	3E
 Horatio B. Hackett	3ErĪ
-Horatio Brown	3Wěǵ
+Horatio Brown	3Wě
 Horatio Burt Williams	3cy
 Horatio Caro	3EX
 Horatio Scott Carslaw|Horatio Carslaw	3ct
@@ -733,62 +733,62 @@ Horatius Haeberle	3Wa
 Horatius Paulyn|Horatius Paulijn	3p
 Horazio Gaigher|Orazio Gaigher	3pĔ
 Horaz Krasnopolski	3f
-Horbachevskyi	3ȇ
+Horbachevskyi	3Ȅ
 Horbaef	3ǻ
-Horbatenko	3ȇ
-Horbatiuk	3ȇ
-Horbenko	3ȇ
-Horbunov	3ȇ
-Horcas	3mȅ
-Horcasitas	3ȅ
+Horbatenko	3Ȅ
+Horbatiuk	3Ȅ
+Horbenko	3Ȅ
+Horbunov	3Ȅ
+Horcas	3mȂ
+Horcasitas	3Ȃ
 Horch	3m
-Horčička	3ȇ
+Horčička	3Ȅ
 Hordak	3m
 Hord Boensch	3EĪ
-Horde	35mȀ
-Horden	3Ȅ
+Horde	35m
+Horden	3ȁ
 Horden Brova	3EV
 Marco Hordeônio Flaco|Hordeonius Flaccus	3ǻ
-Horder	3sȂ
-Hordern	3Ȅ
+Horder	3sǿ
+Hordern	3ȁ
 Hord Hardin	3Eĭ
-Hordieiev	3ȇ
-Hordii	3ȇ
-Hordiichuk	3ȇ
-Hordiienko	3ȇ
+Hordieiev	3Ȅ
+Hordii	3Ȅ
+Hordiichuk	3Ȅ
+Hordiienko	3Ȅ
 Hordiĭ Kindratovych Paliĭ	3c
-Hordijk	3ȉ
+Hordijk	3Ȇ
 Hordiy Starukh	3ms
-Hördler	3Ȃ
-Hordon	3ȇ
+Hördler	3ǿ
+Hordon	3Ȅ
 Hörd́ur Áskelsson	3hm
 Hördur Kristinsson	3cy
-Hordynskyi	3ȇ
+Hordynskyi	3Ȅ
 Horea Crishan	3m
 Horea Crisovan	3mķ
 Horea Cucerzan	3p
 Horea Olosutean	3cy
 Horea Paștina	3p
 Horea Popescu	3ad
-Horecký	3ȇ
-Horedt	3Ȃ
+Horecký	3Ȅ
+Horedt	3ǿ
 Horemakhet	3ǻ
 Horemheb	2ǻ
 Horemkhauef	3ǻ
 Horenus Tadesse	3EF
 Horeya Farghaly	3a
-Horgen	3Ȃ
+Horgen	3ǿ
 Horgh	3mħ
 Hori7on	3mďđĹ
-Horia	3ȇ
-Horia Agarici	3Wǵ
+Horia	3Ȅ
+Horia Agarici	3W
 Horia Andreescu	3hm
 Horia Aramă	3Wǵ
 Horia Bădescu	3W
 Horia Bernea	3pr
 Horia Bonciu|H. Bonciu	3Wǵ
 Horia Brenciu	3m
-Horia Căciulescu	3aǳ
+Horia Căciulescu	3a
 Horia Carp	3W
 Horia Colibășanu	3E
 Horia Creangă	3r
@@ -804,7 +804,7 @@ Horia Gârbea	3WĴǵ
 Hori Ahipene	3a
 Horia Hulubei	3c
 Horia Igiroșanu	3d
-Horiaiinov	3ȇ
+Horiaiinov	3Ȅ
 Horia Iliesu	3E
 Horia Ispaș	3E
 Horia Liman	3W
@@ -828,43 +828,43 @@ Horia Toboc	3Eī
 Horia-Traian Chirigut	3EP
 Horia Zilieru	3W
 Hori Bakusui	3W
-Horibata	3ȃ
-Horibe	3ȃ
-Horie	3ȃ
+Horibata	3Ȁ
+Horibe	3Ȁ
+Horie	3Ȁ
 Horie Kuwajirō	3c
 Horie Naoshi	3s
-Horigome	3ȃ
-Horiguchi	3ȃ
+Horigome	3Ȁ
+Horiguchi	3Ȁ
 Horiguchi Daigaku	3Wǵ
 Horiguchi Kumaichi	3W
 Hori Hiroko	3EP
-Hor II.	2ęǻȃ
+Hor II.	2ęǻȀ
 Hor III	3ęǻ
-Horiike	3ȃ
+Horiike	3Ȁ
 Horii Kōha	3p
 Hori Jasuo	3W
 Hori Kasiwa	3m
-Horikawa	3Wǵȃ
+Horikawa	3WǵȀ
 Horikawa Hideo	3cy
 Horikawa Yasuichi	3cy
 Hori Keizan	3f
 Horiki Katsutomi	3p
-Horikiri	3ȃ
+Horikiri	3Ȁ
 Horikiri Zenbee	3ě
 Hor Il	3EĮ
 Horim	3m
 Fukuōji Hōrin|Hōrin Fukuōji	3p
 H. Orin Halvorson	3cy
-Horinka	3ȇ
+Horinka	3Ȅ
 Hōrin Matsuhisa	3s
-Horinouchi	3ȃ
-Horio	3ȃ
+Horinouchi	3Ȁ
+Horio	3Ȁ
 Horio Seishi	3WĴ
 Horiraa	3ǻ
 Horisawa Chikayasu	3W
 Hori Shaw	3m
 H. Orishejolomi Thomas	3Ĕ
-Horishnyi	3ȇ
+Horishnyi	3Ȅ
 Horisont	3m
 Jürgen Höritzsch|Höritzsch	3p
 Horiuchi Ryōhei	3WĞ
@@ -874,15 +874,15 @@ Horiya Affak	3EFjǪ
 Horizon Ignited	3m
 Horizont	3m
 Horkestar	3m
-Horkheimer	3Ȃ
+Horkheimer	3ǿ
 Horkýže Slíže	3mċ
-Hörl	3Ȃ
-Horlacher	3Ȃ
-Horlaville	3Ȇ
-Hörlein	3Ȃ
+Hörl	3ǿ
+Horlacher	3ǿ
+Horlaville	3ȃ
+Hörlein	3ǿ
 Horlen Klinger	3EFǫ
-Horler	3Ȅ
-Hörmann	3Ȃ
+Horler	3ȁ
+Hörmann	3ǿ
 Hormasji Kanga	3E
 Hormasji Vajifdar	3E
 Hormazd Narielwalla	3e
@@ -893,7 +893,7 @@ Hormisda II|Hormizd II	2ǻ
 Hormisda II Cuxanxá|Hormizd II Kushanshah	3ǻ
 Hormisda III da Pérsia|Hormizd III	2ǻ
 Papa Hormisdas|Hormisdas	1Wė
-Hormisdas	3Ȏ
+Hormisdas	3ȋ
 Hormonally Yours	3mĨ
 The Hormonauts	3mċ
 Hormoz Farhat	3m
@@ -903,61 +903,61 @@ Hormoz Sirati	3a
 Hormusji N. Cama	3W
 Hormuzd Rassam	2cě
 Hormuz Kéy	3d
-Horn	3mȏ
+Horn	3mȌ
 Horna	3m
-Hornaday	3Ȅ
-Hornak	3ȇ
+Hornaday	3ȁ
+Hornak	3Ȅ
 Hornakht	3ǻ
-Hornberger	3Ȃ
-Hornbostel	3Ȃ
-Hornbuckle	3Ȅ
-Hornburg	3Ȃ
-Hornby	3Ȅ
-Horne	3Ȅ
-Horneck	3Ȃ
-Horneffer	3Ȃ
-Hornemann	3Ȃ
-Horner	3ȂȄ
-Hornery	3Ȅ
-Hornes	3Ȃ
+Hornberger	3ǿ
+Hornbostel	3ǿ
+Hornbuckle	3ȁ
+Hornburg	3ǿ
+Hornby	3ȁ
+Horne	3ȁ
+Horneck	3ǿ
+Horneffer	3ǿ
+Hornemann	3ǿ
+Horner	3ǿȁ
+Hornery	3ȁ
+Hornes	3ǿ
 The Horne Section	3m
 Hornet La Frappe	3m
 The Hornettes	3m
 Horng Jye Su	3cy
 Horng Shin-Jeng	3E
 Horng-Tzer Yau	3ct
-Horni	3ȇ
-Horníček	3ȇ
-Hornich	3Ȃ
-Hornick	3Ȃ
-Hornig	3ȂȄȆ
-Hörnigk	3Ȃ
-Hornik	3ȂȄȆȇ
-Horniman	3Ȅ
-Hörning	3Ȃȉ
-Hörnle	3Ȃ
-Hörnlein	3Ȃ
-Hornos	3ȅ
-Hornostai	3ȇ
-Hornowski	3ȇ
-Hornsby	3Ȅ
+Horni	3Ȅ
+Horníček	3Ȅ
+Hornich	3ǿ
+Hornick	3ǿ
+Hornig	3ǿȁȃ
+Hörnigk	3ǿ
+Hornik	3ǿȁȃȄ
+Horniman	3ȁ
+Hörning	3ǿȆ
+Hörnle	3ǿ
+Hörnlein	3ǿ
+Hornos	3Ȃ
+Hornostai	3Ȅ
+Hornowski	3Ȅ
+Hornsby	3ȁ
 Hornsby Howell	3EĪ
-Hornschuch	3Ȃ
-Hornschuh	3Ȃ
-Hornstein	3Ȃ
-Hornsteiner	3Ȃ
+Hornschuch	3ǿ
+Hornschuh	3ǿ
+Hornstein	3ǿ
+Hornsteiner	3ǿ
 Hornswoggle	2E
-Hornung	3Ȃ
+Hornung	3ǿ
 The Horny Horns	3m
-Horobchuk	3ȇ
-Horobets	3ȇ
-Horodecki	3ȇ
-Horodetskyi	3ȇ
-Horodisch	3ȉ
-Horodniceanu	3ȇ
-Horodovenko	3ȇ
-Horodyski	3ȇ
-Horodyskyi	3ȇ
+Horobchuk	3Ȅ
+Horobets	3Ȅ
+Horodecki	3Ȅ
+Horodetskyi	3Ȅ
+Horodisch	3Ȇ
+Horodniceanu	3Ȅ
+Horodovenko	3Ȅ
+Horodyski	3Ȅ
+Horodyskyi	3Ȅ
 Hor Ogannesian|Hor Ohannesian	3E
 Hōrō Izumi	3W
 Horomona Horo	3m
@@ -966,15 +966,15 @@ Horóscopos de Durango	3m
 Horo Sugiyama	3W
 Horourrê	3Qǻ
 Horoush Khalili	3m
-Horowitz	3Ȃ
-Horowski	3Ȃ
+Horowitz	3ǿ
+Horowski	3ǿ
 Horozhenko Anna	3W
 Horpyna	3m
 Horpyna Vatchenko	3ě
-Horpynych	3ȇ
-Hörr	3Ȃ
+Horpynych	3Ȅ
+Hörr	3ǿ
 Horrendous	3m
-Horrent	3Ȇ
+Horrent	3ȃ
 Horre Zeiger	3hm
 The Horrible Crowes	36m
 Horrie Bannister	3E
@@ -1009,14 +1009,14 @@ Horrie Watt	3E
 Horrie Webster	3E
 Horrie Weeks	3E
 Horrie White	3E
-Horrocks	3Ȅ
+Horrocks	3ȁ
 Horror Dance Squad	3m
 HorrorPops	3m
 The Horrors	2ċ
-Horsch	3Ȃ
-Hörschelmann	3Ȃ
+Horsch	3ǿ
+Hörschelmann	3ǿ
 Hors Contrôle	3m
-Horscroft	3Ȅ
+Horscroft	3ȁ
 An Horse	3m
 Horse Feathers	3m
 HorsegiirL	3Dm
@@ -1027,14 +1027,14 @@ Horse Jumper of Love	3m
 Horse McDonald	3m
 Horsepower Productions	3m
 Horse the Band	3m
-Horsey	3EȄ
+Horsey	3Eȁ
 Horsey Browne	3E
 Horsiesius	3ǻ
-Horská	3ȇ
-Horský	3ȇ
-Horskyi	3ȇ
+Horská	3Ȅ
+Horský	3Ȅ
+Horskyi	3Ȅ
 Horslips	3m
-Horst	3Ȃȉ
+Horst	3ǿȆ
 Horst Abraham	1EFǣ
 Horst A. Bruder	3W
 Horst Adam	1W
@@ -1057,7 +1057,7 @@ Horst Arndt	3ES
 Horst Artur Alfred rrgang|Horst Irrgang	3m
 Horst Aschermann	3s
 Horst Aspöck	3cy
-Horst Assmy	3EFǣǮ
+Horst Assmy	3EFǣ
 Horst Astroth	3Eī
 Horst Auer	3rs
 Horst Aurich	3EĬ
@@ -1180,7 +1180,7 @@ Horst Deinert	3W
 Horst de Marées	3p
 Horst Dempwolff	3m
 Horst Deußing	3EFǣ
-Horst-Dieter	3ȏ
+Horst-Dieter	3Ȍ
 Horst-Dieter Berking	3EFǣ
 Horst Dieter Engelke	3E
 Horst-Dieter Försterling	3c
@@ -1251,7 +1251,7 @@ Horst Felbermayr	3EP
 Horst Felbermayr, Jr.	3EP
 Horst Feldmann	3c
 Horst Felix Felbermayr	3EP
-Horst Feuerstein	3aǳ
+Horst Feuerstein	3a
 Horst Fink	3ES
 Horst Fischer	1mrĀĔ
 Horst Fleck	3a
@@ -1358,7 +1358,7 @@ Horst Hawemann	3Wa
 Horst Hayer	3EFǣ
 Horst H. Baumann	3r
 Horst Heckelsmüller	3E
-Horst Heese	3CEFǣǮ
+Horst Heese	3CEFǣ
 Horst Heilmann	3pě
 Horst Hein	3E
 Horst Heinsmann	3EFǣ
@@ -1367,7 +1367,7 @@ Horst Heitzenröther	3W
 Horst Held	3E
 Horst Heldt	3EFǣǯ
 Horst Helle	3ě
-Horst-Helmut	3ȏ
+Horst-Helmut	3Ȍ
 Horst Hennig	3cĔ
 Horst Hensel	3W
 Horst-Herbert Krause	3Wm
@@ -1591,10 +1591,10 @@ Horst Mager	3Wcy
 Horst Mahnke	3W
 Horst Mahseli	3CEF
 Horst Maluck	3EN
-Horstman	3Ȃ
+Horstman	3ǿ
 Horst Mandl	3E
 Horst Manfred Adloff	3ad
-Horst Mann	3EīȂ
+Horst Mann	3Eīǿ
 Horst Manz	3a
 Horst Maria Merz	3WamĨ
 Horst Marquardt	3m
@@ -1621,7 +1621,7 @@ Horst Menge	3EFǣ
 Horst Mentzel	3a
 Horst Menzel	3m
 Horst Meurer	3EF
-Horst Meyer	1EFScǣȂ
+Horst Meyer	1EFScǣǿ
 Horst Meyer-Selb	3mĨ
 Horst Michael Neutze	3a
 Horst-Michael Schaffer	3mĀ
@@ -1648,7 +1648,7 @@ Horst Nägele	3Wf
 Horst Naumann	3amp
 Horst Neef	3EFǣ
 Horst Neißer	3W
-Horst Nemec	3EFǮ
+Horst Nemec	3EF
 Horst Neubert	3W
 Horst Neumann	3EFhmǣ
 Horst Nickel	3E
@@ -1852,7 +1852,7 @@ Horst Stark	3a
 Horst Statkus	3W
 Horst Staudacher	3EĬ
 Horst Staude	3EFgǣ
-Horst Steffen	3CEFǣǯ
+Horst Steffen	3CEFǣ
 Horst Steiger	3EF
 Horst Stein	3EKhm
 Horst Steinmann	3ě
@@ -1968,7 +1968,7 @@ Horst Witterstein	3EU
 Horst Wittich	3m
 Horst Wittstadt	3s
 Horst Witzler	3CEFǣ
-Horst Wohlers	3CEFǣǭ
+Horst Wohlers	3CEFǣ
 Horst Wolf	1EKOm
 Horst Wolfgang Böhme	3c
 Wolfgang Schmidt|Wolfgang M. Schmidt|Horst Wolfgang Schmidt	1EFKWcmpstyěīǣ
@@ -1987,7 +1987,7 @@ Horst Ziethen	3a
 Horst Zimmermann	3EFǣ
 Horst Zingraf	3EFgǣ
 Horst Zuse	3c
-Hort	3ȂȄ
+Hort	3ǿȁ
 Horta Inta-A Na Man	3ĝǺ
 Hortalin Zadi	3EF
 Hortário|Hortar	3ǻ
@@ -1995,7 +1995,7 @@ Hortasios	3s
 Horta Sivly Aliba	3E
 Horta Van Hoye	3EG
 Hortavie Mpondo	3a
-Hortega	3ȅ
+Hortega	3Ȃ
 Hortence Sarmaat	3m
 Vanessa Mballa Atangana|Hortence Vanessa Mballa Atangana	3E
 Hortência Marcari	2IǱ
@@ -2051,7 +2051,7 @@ Hortense Serristori	3W
 Hortense Ullrich	3W
 Hortense von Gelmini	3Whmp
 Hortense Wild	3m
-Hortênsia	3WmȎ
+Hortênsia	3Wmȋ
 Hortensia Acevedo	3W
 Hortensia Antommarchi	3W
 Hortensia Arnaud	3a
@@ -2081,9 +2081,9 @@ Hortensio Vidaurreta|Hortensio Vidaurreta García	3EĬ
 Hortenzia Meleg	3a
 Hortenzia Szrnka	3E
 Hortenzij Bartucevic	3W
-Horter	3Ȃ
-Horthy	3ȇ
-Hortobágyi	3ȇ
+Horter	3ǿ
+Horthy	3Ȅ
+Hortobágyi	3Ȅ
 Horton Barker	3m
 Horton Claridge Allison	3mĨ
 Horton Foote	2Wa
@@ -2094,8 +2094,8 @@ Hortsang Jigme	3W
 Hortto Kaalo	3m
 Hortus Animae	3m
 Hortus Musicus	3m
-Hortzschansky	3Ȃ
-Hörður	3ȏ
+Hortzschansky	3ǿ
+Hörður	3Ȍ
 HörÐur Ágústsson	3p
 Hörður Árnason	3EF
 Hørður Askham	3EF
@@ -2117,16 +2117,16 @@ Horus Briseño	3EN
 Crocodilo|Horus Crocodile	2Eęǻ
 Horus Engels	3p
 Hórus Sá	3ęǻ
-Horvat	3Ȃ
-Horvath	3Ȃ
+Horvat	3ǿ
+Horvath	3ǿ
 Horváth Ottó	3a
-Horváthová	3ȇ
-Horwath	3Ȃ
+Horváthová	3Ȅ
+Horwath	3ǿ
 Horwedja	3ǻ
 Horymír Netuka	3EU
 Horymír Sekera	3E
 Horymír Zelenka	3Wp
-Horyn	3ȇ
+Horyn	3Ȅ
 Horytnica	36m
 Horyu Goseda	3p
 Hōryū Kazuo	3E

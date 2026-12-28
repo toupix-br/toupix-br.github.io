@@ -1,4 +1,4 @@
-Guy	3mȄȊȍȏ
+Guy	3mȁȇȊȌ
 Guy2Bezbar	3EFmǢ
 Guy Abeille	3ě
 Guy Abend	3EF
@@ -39,7 +39,7 @@ Guy Anstruther Knox Marshall	3cy
 Guy Anthony De Marco	3Wm
 Guy Antoine Diandy	3EĬ
 Guy Anton Carlander	3r
-Gu Yanwu	2Wcfěǵ
+Gu Yanwu	2Wcfě
 Gu Yaoyao	3E
 Guy A. Ramanantsoa	3cy
 Guy Arcizet	3Ĕ
@@ -52,7 +52,7 @@ Guy Arnoux	3p
 Guy Arsenault	3Wp
 Guyart des Moulins	3W
 Guy Artman	3EK
-Gu Yasha	3EFjǬǯ
+Gu Yasha	3EFjǬ
 Guy A. Sims	3W
 Guy Audenaert	3hm
 Guy Auffray	3E
@@ -248,7 +248,6 @@ Guy Chester Crampton	3cy
 Guy C. Shortridge|Guy Chester Shortridge	3cy
 Guy Chevalier	3E
 Guy Chouinard	3E
-Guy Christensen	3ǲ
 Guy Christian Collet	3Qc
 Guy Cimino	3a
 Guy Clair	3Wp
@@ -258,7 +257,7 @@ Guy Clarence Theodore Rixon	3ES
 Guy Clark	1m
 Guy Clarkson	3E
 Guy Claud	3EĬ
-Guy-Claude	3ȍ
+Guy-Claude	3Ȋ
 Guy-Claude Burger	3cm
 Guy-Claude Luypaerts	3hm
 Guy-Claude Mouny	3W
@@ -285,7 +284,7 @@ Guy Coombs	3ad
 Guy Cooper	1ETĮ
 Guy Coppois	3cy
 Guy Coq	3f
-Guy Coquille	3WǵǼ
+Guy Coquille	3WǼ
 Guy Corneau	3W
 Guy Cornély	3W
 Guy Cosmo	3EP
@@ -312,12 +311,12 @@ Guy Wiggins|Guy C. Wiggins	3p
 Guy Dahan	3EF
 Guy Daignault	3E
 Guy Daly	3E
-Guy d'Amiens|Gui d'Amiens	3Wǵ
+Guy d'Amiens|Gui d'Amiens	3W
 Guy Dangain	3m
 Guy Daniel-Lamazière	3EP
 Guy-Daniel Tremblay	3a
 Guy d'Arcangues	3W
-Guy Dardenne	3EFǯ
+Guy Dardenne	3EF
 Guy d'Armen	3W
 Guy Darol	3W
 Guy Darrell	3m
@@ -429,7 +428,7 @@ Guy Dollman	3cy
 Guy Dossche	3m
 Guy Dotan	3EK
 Guy D. Penny	3EĪ
-Guy Drake	3mǳ
+Guy Drake	3m
 Guy Drouet	3EP
 Guy Drut	2Eī
 Guy Dubois	3EW
@@ -477,14 +476,14 @@ Gu Yelu	3a
 Guy Emschwiller	3c
 Guy Endore	3W
 Guy Epaud	3EĬ
-Guyer	3Ȅ
+Guyer	3ȁ
 Guy Erez	3m
 Guy Eric Dano	3EF
 Guy Eric Onjalalaina	3cy
 Guy E. Thwaites	3E
 Guy Étienne	1W
 Guyett	3E
-Guyette Lyr	3Wǳ
+Guyette Lyr	3W
 Guy Evans	1m
 Guy Evéquoz	3E
 Guy Evers	3E
@@ -504,7 +503,7 @@ Guy Ferrer	3ps
 Guy Ferrier	3CEFǢ
 Guy Ferris Maynard	3p
 Guy Ferron	3a
-Guy Feutchine	3CEFǪǮǯ
+Guy Feutchine	3CEFǪ
 Guy Finley	3fm
 Guy Fithen	3a
 Guy Flanagan	3a
@@ -575,7 +574,7 @@ Guy Gilchrist	3WmĴ
 Guy Gilles	3d
 Guy Gilpatric	3W
 Guy Gingras	3m
-Guy Gnabouyou	3EFǢǮ
+Guy Gnabouyou	3EFǢ
 Guy Godin	3a
 Guy Goffette	3Wǵ
 Guy Goldstein	3mp
@@ -598,7 +597,7 @@ Guy Grimbert	3EĬ
 Guy Gross	3dmē
 Guy Grossi	3o
 Guy Grossmith	3E
-Guy Grosso	3aǳ
+Guy Grosso	3a
 Guy Grundy	3E
 Guy G. Teugels	3cy
 Guy Gugliotta	3W
@@ -653,7 +652,7 @@ Guy Hill	1Eī
 Guy Hind	3E
 Guy Hirsch	3ct
 Guy Hitner	3a
-Guy Hochman	3aǳ
+Guy Hochman	3a
 Guy Hocquenghem	3Wfǽ
 Guy Hoff	3p
 Guy Hoffman	3EmĮ
@@ -748,7 +747,7 @@ Guy Lagache	3Wad
 Guy Lagneau	3r
 Guy Lago	3E
 Guy Lagorce	3EWī
-Guylaine	3ȍ
+Guylaine	3Ȋ
 Guylaine Berger	3EN
 Guylaine Bernier	3ES
 Guylaine Cloutier	3EN
@@ -762,7 +761,7 @@ Guylaine Lanctôt	3WĔ
 Guylaine Marchand	3ES
 Guylaine Maroist	3d
 Guylaine Massoutre	3W
-Guylaine St-Onge	3aǴ
+Guylaine St-Onge	3a
 Guylaine Tanguay	3m
 Guylaine Tremblay	3a
 Guylain Mbemba	3EK
@@ -832,7 +831,7 @@ Guy Le Rumeur	3W
 Guy Lesire	3a
 Guy Lessertisseur	3ad
 Guy Leveque	3E
-Guy Lévesque	3dǳ
+Guy Lévesque	3d
 Guy Lévis Mano	3Wǵ
 Guy Levy	3CEFm
 Guy Lewis	1EKĪ
@@ -934,7 +933,7 @@ Guy May	1W
 Guy Mazeline	3W
 Guy Mazig	3mķ
 Guy Mazzoni	3EXĔ
-Guy Mbenza	3EFǮ
+Guy Mbenza	3EF
 Guy M’Bongo	3EK
 Guy McCoy Tormé	36m
 Guy McDonough	3mķ
@@ -946,7 +945,7 @@ Guy McPherson	3Wcy
 Guy Méano	3EFǢ
 Guy Meauxsoone	3Ed
 Guy Mees	3p
-Guy Melamed	3EFǮ
+Guy Melamed	3EF
 Guy Melville	3ES
 Guy Ménard	3Wěǵ
 Guy Menga	3W
@@ -959,7 +958,7 @@ Guy Meyer	1E
 Guy Meynieu	3EFǢ
 Guy Mezger	3EMU
 Guy Michel	1a
-Guy-Michel Landel	3EFǪǯ
+Guy-Michel Landel	3EFǪ
 Guy Michelmore	3m
 Guy-Michel Nisas	3CEFǢ
 Guy Michels	3p
@@ -975,7 +974,7 @@ Guy Mintus	3mĨ
 Guy Miron|Gai Miron	3ě
 Guy Miserque	3E
 Guy Mishpati	3EF
-Guy Mitchell	1EKamĒǶ
+Guy Mitchell	1EKamĒ
 Guy Mizrahi	3EF
 Guy M. Narbonne	3cy
 Guy Modeste	3EFǢ
@@ -1002,7 +1001,7 @@ Guy Morton, Jr.	3EĮ
 Guy Moshe	3d
 Guy Mossman	3d
 Guy Mountfort	3cy
-Guy Moussi	3EFǢǪǯ
+Guy Moussi	3EFǢǪ
 Guy Murdock	3EĪ
 Guy Musser	3cy
 Guy Mutton	3m
@@ -1147,7 +1146,7 @@ Guy Potter	3a
 Guy Poulet	3EN
 Guy Povey	3EP
 Guy Prather	3EĪ
-Guy Pratt	2Wamuǳ
+Guy Pratt	2Wamu
 Guy Prendergast	3E
 Guy Preston	3E
 Guy Prévost	3mħ
@@ -1172,7 +1171,7 @@ Guy Reiss	3c
 Guy Remmers	3aǴ
 Guy Rénard	3E
 Guy Renaudin	3EĬ
-Guy-René	3ȍ
+Guy-René	3Ȋ
 Guy René Babault	3EQc
 Guy-René Doumayrou	3Wr
 Guy Renne	3ps
@@ -1207,13 +1206,13 @@ Guy Roels	3p
 Guy-Roger Duvert	3Wdm
 Guy Roger Eschmann	3EF
 Guy Roger Mouanda	3s
-Guy Roger Nzamba	3EFǪǮ
-Guy-Roger Nzeng	3EFǪǭ
+Guy Roger Nzamba	3EFǪ
+Guy-Roger Nzeng	3EFǪ
 Guy-Roland Kpene	3EFǪ
 Guy Roland Ndy Assembe	2EFgǢǪ
 Guy Rolfe	3a
 Guy Rombouts	3p
-Joseph Guy Ropartz|Guy Ropartz	3Whmǵ
+Joseph Guy Ropartz|Guy Ropartz	3Whm
 Guy Rose	1p
 Guy Rosolato	3Ĕ
 Guy Rossat	3EFgǢ
@@ -1265,7 +1264,7 @@ Guy Segbaya	3EU
 Guy Seideman	3a
 Guy Selnik	3a
 Guy Selvester	3p
-Guy Sénac	3EFǢǭ
+Guy Sénac	3EFǢ
 Guy Seradour	3p
 Guy Serge Yameogo	3EF
 Guy Serra	3c
@@ -1316,7 +1315,7 @@ Guy Starik	3E
 Guy Stas	3Eī
 Guy Stener	3E
 Guy Stéphan	1CEFǢǮ
-Guy Stéphane Essame	3EFǪǯ
+Guy Stéphane Essame	3EFǪ
 Guy Stephenson	3EĪ
 Guy Stern	3W
 Guy Stevens	3m
@@ -1336,7 +1335,7 @@ Guy Tachard	3ct
 Guy Tapé	3EFǪ
 Guy Tarade	3W
 Guy Tavernier	3c
-Guy Tchingoma	3EFǪǯ
+Guy Tchingoma	3EFǪ
 Guy Teafatiller	3EĪ
 Guy Teague	3a
 Guy Terjanian	3ct
@@ -1442,7 +1441,7 @@ Guy Weisweiller	3EP
 Guy Weitz	3m
 Guy Welton	3E
 Guy West	3EX
-Guy Wetmore Carryl	3Wǵ
+Guy Wetmore Carryl	3W
 Guy Wharton	3EF
 Guy Whatley	3m
 Guy Whimper	3EĪ
@@ -1455,7 +1454,7 @@ Guy Wildenstein	3E
 Guy Wilkerson	3a
 Guy Wilks	3EP
 Guy Willatt	3E
-Guy Williams	1EKWaĝǳǴǶ
+Guy Williams	1EKWaĝǳǶ
 Guy Williamson	3EĪ
 Guy Wilson	1Ea
 Guy Wilthew	3p

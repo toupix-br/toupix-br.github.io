@@ -40,26 +40,26 @@ Ghadir Ghrouf	3Eī
 Ghadir Golkarian	3W
 Ghadir Mounib	3ad
 Ghaem Eslamikhah	3EFǬ
-Ghaem Magham Farahani|Abol-Qasem Qa'em-Maqam	3Wǵ
+Ghaem Magham Farahani	3W
 Ghafer Shahzad	3Wr
-Ghaffār	3Ȍ
+Ghaffār	3ȉ
 Ghaffar Farzadi	3ct
 Ghaffar Kazmi	3E
 Ghaffar Khan	3E
 Ghaffor Mirzo	3W
 Ghafoer Luckan	3E
 Ghafoor Butt	3E
-Ghafour Jahani	3CEFǬǮ
+Ghafour Jahani	3CEFǬ
 Ghafu Qaĭyrbekov	3W
 Ghagge Nazir Khan	3m
-Ghaida	3Ȍ
+Ghaida	3ȉ
 Ghaida Farisya	3m
 Ghaida Nurul Ghaniyu	3E
 Ghailene Chaalali	2EFǪǯ
 Ghailene Khattali	3E
 Ghairati	3Wm
 Ghaĭratiĭ	3W
-Ghaith	3Ȍ
+Ghaith	3ȉ
 Ghaith Abdul-Ahad	3W
 Ghaith Abdul-Ghani	3EFǬ
 Ghaith Al-Madadha	3EF
@@ -104,7 +104,7 @@ Ghamam Hamadani	3Wǵ
 Ghamanda Ram	3Eī
 Ghamar Ariyan	3W
 Ghamar Mahmoud	3W
-Ghana Ali	3aǴ
+Ghana Ali	3a
 Ghanaian Stallion	3Dm
 Ghanam Krishna Iyer	3m
 Ghanam Mohamed	3EF
@@ -118,7 +118,7 @@ Ghanashyam Nayak	3a
 Ghanashyam Sahu	3W
 Ghandi Kassenu	3EFǪ
 Ghandikota Brahmajirao	3W
-Ghanem	3Ȍ
+Ghanem	3ȉ
 Ghanem Ahmed	3EF
 Ghanem Al-Saleh	3a
 Ghanem Al Sulaiti	3W
@@ -134,7 +134,7 @@ Ghanem Zrelly|Ghanem Zrelli	3a
 Ghang Hao Wei	3EĮ
 Ghania Amzal	3Eī
 Ghania Ayadi	3EFjǪ
-Ghani Abdul Assar|Abdul Ghani Assar	3EFǮǯ
+Ghani Abdul Assar|Abdul Ghani Assar	3EF
 Ghania Hammadou	3W
 Ghani Ahmmed Nigam	3EF
 Ghania Malhis	3W
@@ -186,7 +186,7 @@ G. Harry Stine	3W
 Ghars al-Din ibn al-Naqib	3Wct
 Gharungwa Lhai Gyeltsen	3W
 Gharzai Khwakhuzhi	3W
-Ghasem	3Ȍ
+Ghasem	3ȉ
 Ghasem Afshar	3m
 Ghasem Al-Mallaq	3a
 Ghasem Dehnavi	3EFǬ
@@ -262,14 +262,14 @@ Ghayasuddin Siddiqui	3W
 Ghayas Zahid	3EFǯ
 Ghayath Almadhoun	3Wǵ
 Ghayda M. Alattar	3EX
-Ghaylan	3Ȍ
+Ghaylan	3ȉ
 G. Hayward	3E
 Ghayyur Akhtar	3a
 Ghazaal Al-MacDashi	3W
 Ghaz Abu Bakar	3d
 Ghazal	3m
-Ghazala|Ġazāla	3Ȍ
-Ghazala al-Haruriyya	3Wǵ
+Ghazala|Ġazāla	3ȉ
+Ghazala al-Haruriyya	3W
 Ghazala Butt	3a
 Ghazalah Alaqouri	3E
 Ghazala Javed	3m
@@ -307,9 +307,9 @@ Ghazar Mirzoyan	3p
 Ghazaros Aghayan	3Wm
 Ghazaros Saryan	32m
 Lázaro de Parpi|Ghazar Parpetsi	2ě
-Ghazar Sebastatsi	3Wǵ
+Ghazar Sebastatsi	3W
 Ghazaryan Vahan	3Ĕė
-Ghazi	3Ȍ
+Ghazi	3ȉ
 Ghazi Abdel Baki	3m
 Ghazi Abdel-Qadir	3W
 Ghazi Abderrazzak	3EFǪ
@@ -364,20 +364,20 @@ Ghea Dahliana Oktarin	3m
 Ghea D'Syawal	3a
 Ghea Indrawari	3mĊ
 Ghea Youbi	3m
-Gheba	3ȇ
+Gheba	3Ȅ
 Ghebrezgiabhier Kibrom	3Eī
 Ghéczy Zoltán Gergely	3EF
 Ghédalia Tazartès	3mē
 Ghedi Lönnberg	3a
-Ghedin	3ȁ
-Ghedini	3ȁ
+Ghedin	3Ǿ
+Ghedini	3Ǿ
 Ghee Bowman	3W
 Gheerkin de Hondt	3mǼ
 G. Heimen	3cy
 Gerhard H. Eisbacher|G. H. Eisbacher	3c
-Ghelli	3ȁ
+Ghelli	3Ǿ
 Ghelman Lazăr	3p
-Ghelmegeanu	3ȇ
+Ghelmegeanu	3Ȅ
 G. H. Emmerich|Georg Heinrich Emmerich	3W
 Ghemon	3mǳ
 Ghenadie Ciobanu	3mĨ
@@ -400,7 +400,7 @@ Ghenady Meirson	3mĨ
 Ghennadii Solomon	3E
 G. Henry Wouters	3ě
 Gheorge Titu	3E
-Gheorghe	3ȇ
+Gheorghe	3Ȅ
 Gheorghe Achitei	3Wf
 Gheorghe A. Cuza	3W
 Gheorghe Adamescu	3Wěǵ
@@ -420,7 +420,7 @@ Gheorghe Antohi	3E
 Gheorghe Anton	3EF
 Gheorghe A. Polizu	3Ĕ
 Gheorghe Apostu	3p
-Gheorghe Asachi	2Wprěǵ
+Gheorghe Asachi	2Wprě
 Gheorghe Atanasiu	3c
 Gheorghe Axinia	3EF
 Gheorghe Azap	3W
@@ -445,7 +445,7 @@ Gheorghe Berdar	3E
 Gheorghe Bezviconi	3ě
 Gheorghe Biță	3CEF
 Gheorghe Bogdan-Duică	3W
-Gheorghe Boghiu	3EFǮ
+Gheorghe Boghiu	3EF
 Gheorghe Boldeanu	3m
 Gheorghe Boroi	3Eī
 Gheorghe Brăescu	3W
@@ -492,7 +492,7 @@ Gheorghe Codrea	3EF
 Gheorghe Coldea	3cy
 Gheorghe Coman	3s
 Gheorghe Condovici	3EG
-Gheorghe Constantin	3CEFgǮ
+Gheorghe Constantin	3CEFg
 Gheorghe Constantinescu	3EF
 Gheorghe Constantinide	3EK
 Gheorghe Corduneanu	3E
@@ -535,7 +535,7 @@ Gheorghe Dungu	3CEFg
 Gheorghe E. Cojocaru	3ě
 Gheorghe Eminescu	3Wě
 Gheorghe Enache	3E
-Gheorghe Ene	2CEFWīǮ
+Gheorghe Ene	2CEFWī
 Gheorghe Enescu	3f
 Gheorghe Epurescu	3E
 Gheorghe Erizanu	3W
@@ -570,7 +570,7 @@ Gheorghe Gondiu	3EF
 Gheorghe Goran	3E
 Gheorghe Gornea	3EFg
 Gheorghe Gradin	3W
-Gheorghe Grâu	3Waǵ
+Gheorghe Grâu	3Wa
 Gheorghe Grigorescu	3p
 Gheorghe Grigurcu	3W
 Gheorghe Groza	3s
@@ -644,7 +644,7 @@ Gheorghe Mirea	3E
 Gheorghe Mititelu	3EX
 Gheorghe Mocanu	3p
 Gheorghe Moldoveanu	3ES
-Gheorghe Mulțescu	3CEFǯ
+Gheorghe Mulțescu	3CEF
 Gheorghe Munteanu	3p
 Gheorghe Munteanu-Murgoci|Georg Murgoci	3c
 Gheorghe Mureșan	2a
@@ -669,7 +669,7 @@ Gheorghe Ola	3CEF
 Gheorghe Olteanu	3E
 Gheorghe Onea	3W
 Gheorghe Oros	3ES
-Gheorghe Ovseanicov	3EFǮ
+Gheorghe Ovseanicov	3EF
 Gheorghe Pahonțu	3CEF
 Gheorghe Palade	3ě
 Gheorghe Paladi	3Ĕ
@@ -695,8 +695,8 @@ Gheorghe Pop	3E
 Gheorghe Popa	3c
 Gheorghe Popa-Lisseanu	3ě
 Gheorghe Popescu	2EFĥīǚ
-Gheorghe Popescu I	3CEFǮ
-Gheorghe Popovici|George Popovici	2EWapěǵ
+Gheorghe Popescu I	3CEF
+Gheorghe Popovici|George Popovici	2EWapě
 Gheorghe Postică	3cě
 Gheorghe Postolache	3cy
 Gheorghe Postovanu	3ps
@@ -742,12 +742,12 @@ Gheorghe Stanel	3Eī
 Gheorghe Ștefan	3E
 Gheorghe Stoiciu	3E
 Gheorghe Storin	3a
-Gheorghe Stratulat	3EFǯ
+Gheorghe Stratulat	3EF
 Gheorghe Suciu	3EĬ
 Gheorghe Surdu	3p
 Gheorghe Ţarălungă	3E
 Gheorghe Tașcă	3ě
-Gheorghe Tătaru	3EFǮ
+Gheorghe Tătaru	3EF
 Gheorghe Tattarescu	3p
 Gheorghe Tăutu	3W
 Gheorghe Tecuci	3c
@@ -769,7 +769,7 @@ Gheorghe Turcu	3d
 Gheorghe Turda	3m
 Gheorghe Ucenescu	3m
 Gheorghe Udubașa	3c
-Gheorghe Urschi	3adǳ
+Gheorghe Urschi	3ad
 Gheorghe Ursu	3Wǵ
 Gheorghe Váczi	3EF
 Gheorghe Vancu	3hm
@@ -791,25 +791,25 @@ Gheorghe Voinea	3ĝ
 Gheorghe Volcovinschi	3c
 Gheorghe Vrănceanu	3ct
 Gheorghe Vrăneanțu	3p
-Gheorghe Zamfir	2Whpǵ
+Gheorghe Zamfir	2Whp
 Gheorghe Zamfirescu	3Eī
 Gheorghe Zane	3ě
 Gheorghe Zapan	3ct
 Gheorghe Zarioiu	3W
 Gheorghe Zimbresteanu	3Eī
 Gheorghi Agadjanean	3d
-Gheorghian	3ȇ
+Gheorghian	3Ȅ
 Gheorghi Arnaoudov	3m
-Gheorghiță	3ȇ
+Gheorghiță	3Ȅ
 Gheorghița Bolovan	3EK
 Gheorghița Munteanu	3ES
 Gheorghiță Ștefan	3E
 Gheorghiță Vlad	3ĝ
-Gheorghiu	3ȇ
+Gheorghiu	3Ȅ
 Gheraldine Quijada	3EV
-Gherarda	3ȍ
+Gherarda	3Ȋ
 Gherardello da Firenze	3mǼ
-Gherardini	3ȁ
+Gherardini	3Ǿ
 Gherardo Bevilacqua-Aldobrandini	3W
 Gherardo Bonetto	3EK
 Gherardo Bosio	3r
@@ -837,11 +837,11 @@ Gherase Dendrino	3hm
 Ghérasim Luca	3Wǵ
 Gherasim Safirin	3m
 G Herbo	3Rm
-Gherea	3ȇ
-Gherghel	3ȇ
+Gherea	3Ȅ
+Gherghel	3Ȅ
 Gherland McDonald	3EFǫ
-Gherman	3ȇ
-Ghermănescu	3ȇ
+Gherman	3Ȅ
+Ghermănescu	3Ȅ
 Gherman Titov	1Wcĝǽ
 Gherome Ejercito	3EK
 G. Herrera Corral|Gerardo Herrera Corral	3c
@@ -850,7 +850,7 @@ Ghetto Brothers	3m
 Ghetto Mafia	3m
 Ghettosocks	3m
 Ghetto Swingers	3mĀ
-Ghettovi	3mǲ
+Ghettovi	3m
 Ghetts	3m
 Ghevond Erets	3ǻ
 Ghevond Komuni	3W
@@ -860,7 +860,7 @@ Gheysika Adombire Agambila	3Wě
 Ghezaal Enayat	3m
 Gheza Vida|Géza Vida	3s
 Ghezo Grifoli	3W
-Ghezzi	3ȁ
+Ghezzi	3Ǿ
 Ghfran Almouhamad	3Eī
 G.H. Franz	3W
 G.H.F. Valk	3r
@@ -871,29 +871,29 @@ G.H. Hartgerink	3r
 G.H. Hat	3mĒ
 Ghia Nodia	3f
 Ghian Wright	3m
-Ghiață	3ȇ
+Ghiață	3Ȅ
 Ghiath Jeraatli	3r
 Ghiath Tayfour	3EU
-Ghiba	3ȇ
+Ghiba	3Ȅ
 Ghibli	3m
 Ghib Ojisan	3muǲ
 Ghibran Vaibodha	3hm
-Ghibu	3ȇ
+Ghibu	3Ȅ
 Ghicci Mittino	3EU
-Ghidău	3ȇ
+Ghidău	3Ȅ
 Ghidewon Abay Asmerom	3ct
-Ghidini	3ȁ
+Ghidini	3Ǿ
 Ghifari Anandaffa Prihardika	3E
 Ghifari Vaiz Adhitya	3EF
-Ghiglione	3ȁ
-Ghigo	3ȍ
+Ghiglione	3Ǿ
+Ghigo	3Ȋ
 Ghigo Agosti	3mĒ
 Ghigo De Chiara	3Wd
 Ghigo Masino	3a
 Ghigo Renzulli	3m
 Ghigo Tommasi	3p
 Ghijsbert Theunisz. van Vianen	3r
-Ghilardi	3ȁ
+Ghilardi	3Ǿ
 Ghilemdar Ramazanov	3Wǵ
 Ghilene Joseph	3EFj
 Ghiles Benchaâbane	3EFǪ
@@ -902,22 +902,22 @@ Ghilherme Lobo	3ı
 Ghillar Michael Anderson	3c
 Ghillean Tolmie Prance|Ghillean Prance	3cy
 Ghillie Basan	3W
-Ghimpu	3ȇ
+Ghimpu	3Ȅ
 Ghina Bou Hamdan	3m
 Ghina Salsabila	3a
-Ghindă	3ȇ
-Ghinea	3ȇ
-Ghinescu	3ȇ
-Ghino	3ȍ
+Ghindă	3Ȅ
+Ghinea	3Ȅ
+Ghinescu	3Ȅ
+Ghino	3Ȋ
 Ghinolfo Dattari	32m
 Ghino Venturi	3r
 Ghinwa Suleiman	3am
 Ghinzu	3m
-Ghioane	3ȇ
-Ghionea	3ȇ
-Ghioroaie	3ȇ
-Ghiotto	3ȁ
-Ghirardelli	3ȁ
+Ghioane	3Ȅ
+Ghionea	3Ȅ
+Ghioroaie	3Ȅ
+Ghiotto	3Ǿ
+Ghirardelli	3Ǿ
 Ghirmai Efrem	3EN
 Ghirmay Ghebreslassie	2Eī
 Ghiron Francesco Villa	3ĝ
@@ -936,7 +936,7 @@ Ghislain Delaunois	3E
 Ghislain de Marsily	3c
 Ghislain Deslandes	3f
 Ghislain Dussart	3p
-Ghislaine	3ȏ
+Ghislaine	3Ȍ
 Ghislaine Arabian	3o
 Ghislaine Barnay	3Eī
 Ghislaine Baron	3CEFjǢ
@@ -949,7 +949,7 @@ Ghislaine Demonceau	3m
 Ghislaine De Pauw	3Eī
 Ghislaine de Polignac	3e
 Ghislaine D'Hollander	3Eī
-Ghislaine Dommanget	3aǳ
+Ghislaine Dommanget	3a
 Ghislaine Dunant	3W
 Ghislaine Gaussin	3W
 Ghislaine Herbéra	3W
@@ -994,9 +994,9 @@ Ghislain Vroyelinck	3p
 Ghislain Wauthelet	3W
 Ghislain Zulémaro	3CEFǢ
 Ghislenus Scheppers	3W
-Ghislieri	3ȁ
+Ghislieri	3Ǿ
 Ghisselle Alvarado	3cy
-Ghita	3ȏ
+Ghita	3Ȍ
 Ghita Barck	3W
 Ghita Beltman	3EĬ
 Ghita Ben Abdessalam	3m
@@ -1007,9 +1007,9 @@ Ghita Lahmamssi	3m
 Ghita Lehrmann	3a
 Ghiță Licu	3E
 Ghita Nørby	2ad
-Ghițescu	3ȇ
+Ghițescu	3Ȅ
 Ghitta Caiserman-Roth	3p
-Ghiuță	3ȇ
+Ghiuță	3Ȅ
 Ghiya Mtairek	3EFjǬ
 Ghiyāth al-Dīn Manṣūr Dashtakī Shīrāzī	3fǼ
 Ghiyath al-Din Naqqash	3p
@@ -1108,7 +1108,7 @@ Gholamreza Khan Arkawazi	3Wǵ
 Gholam Reza Minbashian	3m
 Gholamreza Mohammadi	3E
 Gholamreza Nejati	3Wě
-Gholamreza Nikkhah	3aǳ
+Gholamreza Nikkhah	3a
 Gholamreza Niknam	3cy
 Gholam Reza Pahlavi	3ĝǽ
 Gholam-Reza Pourmand	3c
@@ -1177,7 +1177,7 @@ Ghost of Tom Joad	3m
 Ghost Orchard	3m
 Ghostorm	3m
 Ghostpoet	3mķ
-Ghost Rider	3DEPmǲ
+Ghost Rider	3DEPm
 Ghosts	3m
 Ghosts and Vodka	3m
 Ghost Style	3m
@@ -1192,12 +1192,12 @@ Ghoul	3m
 Ghoul Patrol	3m
 Ghoultown	3m
 Ghoulunatics	3m
-Ghousi Shah	3Wǵ
-Ghoutia Karchouni	3EFjǢǪǯ
+Ghousi Shah	3W
+Ghoutia Karchouni	3EFjǢǪ
 Ghouti Loukili	3CEFǪ
 G.H. Overbeck	3m
 G. Howard Hilder	3p
-G. Howell Baker	3Wpǵ
+G. Howell Baker	3Wp
 Ghozali Muharam Siregar	3EFǬ
 Gh. Pârnuță	3ě
 G. H. Rothe|Gatja Helgart Rothe	3p
@@ -1215,10 +1215,10 @@ G. Hufschmitt	3cy
 Ghughun Thakhnagia	3W
 Ghukas Chubaryan	3s
 Ghukas Inchichyan	3ě
-Ghukas Poghosyan	3EFǯ
+Ghukas Poghosyan	3EF
 Ghukas Sirunyan	3WĴǵ
 Ghukas Vanandetci	3f
-Ghulam	3pȌ
+Ghulam	3pȉ
 Ghulam Abbas	2EWmīĴǵ
 Ghulam Abbas Baloch	3EF
 Ghulam Ahmad Faroghi	3Wǵ
@@ -1261,7 +1261,7 @@ Ghulam Mohammad	3E
 Ghulam Mohammad Lalzad Baloch	3W
 Ghulam Mohammed	3m
 Ghulam Mohammed Khan	3E
-Gulam Sheikh|Ghulam Mohammed Sheikh	3Wpǵ
+Gulam Sheikh|Ghulam Mohammed Sheikh	3Wp
 Ghulam Mohiuddin	3a
 Ghulam Moinuddin Khanji	3E
 Ghulam Mudassar	3E
@@ -1274,7 +1274,7 @@ Ghulam Murtaza	2Ec
 Ghulam Murtaza Khan	3p
 Ghulam Murtaza Khan Jatoi	3ě
 Ghulam Mustafa Bashir	3E
-Ghulam Mustafa Khan	3Wfmǵ
+Ghulam Mustafa Khan	3Wfm
 Ghulam Mustafa Tabassum	3Wmǵ
 Ghulam Nabi Atash	3W
 Ghulam Nabi Firaq	3Wǵ
@@ -1319,7 +1319,7 @@ Ghulom Alijew	3c
 Ghuloyan Liparit	3c
 GHUM	3m
 Ghumar Makarov	3p
-Ghyczy	3ȇ
+Ghyczy	3Ȅ
 Ghyd-Kermeliss-Holly Olonghot	3E
 Ghymes	36m
 Ghyslain Bertholon	3s

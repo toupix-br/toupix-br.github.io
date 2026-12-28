@@ -17,7 +17,7 @@ Max Salvamoser	3cy
 Max Salzberg	3W
 Max Salzmann	3r
 Max Samosvat	3m
-Max Samper	3CEFǢǯ
+Max Samper	3CEFǢ
 Max Samst	3a
 Max Samter	3cyĔ
 Max Samuel	1c
@@ -67,7 +67,7 @@ Max Schimmelpfennig	3a
 Max Schipper	3am
 Max Schirmer	3r
 Max Schirnhofer	3E
-Max Schirschin	3CEFǣǭ
+Max Schirschin	3CEFǣ
 Max Schlager	3ps
 Max Schlee	3E
 Max Schlesinger	3Wcy
@@ -81,7 +81,7 @@ Max Schmalzl	3p
 Max Schmdit	3EF
 Max Schmechel	3r
 Max Schmelcher	3s
-Max Schmeling	2EamǶ
+Max Schmeling	2Eam
 Max Schmerler	3W
 Max Schmid	2EFSWǣ
 Max Schmidle	3E
@@ -94,7 +94,7 @@ Max Schnabel	3pr
 Max Schnapp	3W
 Max Schneck	3r
 Max Schneckenburger	3Wǵ
-Max Schneider|Maxmilian Schneider|MAX	1EFachmpyǴǶ
+Max Schneider|Maxmilian Schneider	1EFachmpy
 Max Schneidewin	3f
 Max Schneidt	3p
 Max Schnettler	3EN
@@ -330,7 +330,7 @@ Max Sutherland	3E
 Max Sutter	3EF
 Max Švabinský	2p
 Max Švagrovský	3E
-Max Svensson	2EFmǦǯ
+Max Svensson	2EFmǦ
 Max Swabedissen	3E
 Max Syrbe	3c
 Max Syring	3Eī

@@ -22,10 +22,10 @@ Felip Cortiella	3Wǵ
 Felip Curtoys i Valls	3W
 Felip Dalmases i Gil	3W
 Dalmau IV de Rocabertí|Felip Dalmau I de Rocabertí	3W
-Felip de Malla	3WǵǼ
+Felip de Malla	3WǼ
 Felip de Saleta i Cruxent	3W
 Felip de Valenza	3Wm
-Felipe|Flavius Philippus	3ǻȅ
+Felipe|Flavius Philippus	3ǻȂ
 Felipe Abarzuza	3p
 Felipe Abas Aranda	3p
 Felipe Abib	3ı
@@ -38,7 +38,7 @@ Felipe Airton Bandeṛ	3AEV
 Felipe Airton Banderò	3AEV
 Felipe Alaiz|Felipe Alaiz de Pablo	3W
 Felipe Alberdi	3EĬ
-Felipe Alcaraz	3Wǵ
+Felipe Alcaraz	3W
 Felipe Aldana	3Wǵ
 Felipe Alexandre Januário Gomes	3BEg
 Felipe Alfau	3Wǵ
@@ -54,12 +54,12 @@ Felipe Alva Alva	3W
 Felipe Alvarado	3EFǫ
 Felipe Álvarez	1EFam
 Felipe Alvear	3E
-Felipe Alves|Felipe Alves de Lima	1gĢǮ
+Felipe Alves|Felipe Alves de Lima	1gĢ
 Felipe Alves de Lima	3EF
 Felipe Alves de Oliveira	3ck
 Felipe Alves de Souza	3BEǈ
 Felipe Amaral	3BE
-Felipe Amorim	3Ǎǯ
+Felipe Amorim	3Ǎ
 Felipe Anderson	1Ǟǯ
 Felipe Andrade	3BE
 Felipe Andreoli	3mĲ
@@ -72,7 +72,7 @@ Felipe Arantes	3Mĳ
 Felipe Araruna	3BEĢ
 Felipe Araya	3CEFǫ
 Felipe Archuleta	3p
-Felipe Arcila	3aǴ
+Felipe Arcila	3a
 Felipe Arcos Pérez	3E
 Felipe Arcuri	3mĩ
 Felipe Argel	3CEFǫ
@@ -91,9 +91,9 @@ Felipe Augusto Correia Monteiro	3cky
 Felipe Augusto de Almeida Monteiro	2ĠǛǞǭ
 Felipe Augusto Santana|Felipe Santana	2ǈǌǜ
 Felipe Avello	3ǳ
-Felipe Avenatti	3EFǨǮ
+Felipe Avenatti	3EFǨ
 Felipe Ávila	3EFǫ
-Felipe Azevedo	3ģǟǮ
+Felipe Azevedo	3ģǟ
 Felipe Báez	3EFǫ
 Felipe Baloy	2EFǉǟǭ
 Felipe Baltasar	3hm
@@ -104,7 +104,7 @@ Felipe Barandiaran Mujika	3a
 Felipe Barcellos	3ĳ
 Felipe Bardi	3ī
 Felipe Barrenechea	3EF
-Felipe Barreto da Silva|Felipinho	3BEǊǟǮ
+Felipe Barreto da Silva|Felipinho	3BEǊǟ
 Felipe Barrichello Bartz	3EP
 Felipe Barrientos	3E
 Felipe Barrientos Mena	3EFǫ
@@ -162,13 +162,13 @@ Felipe Camiroaga	3a
 Felipe Camozzato	3ĳ
 Felipe Campa	3EU
 Felipe Campanholi Martins|Felipe Martins	3ǯ
-Felipe Campos	3EFǫǭ
+Felipe Campos	3EFǫ
 Felipe Campos-Cerda	3cy
 Felipe Campos Torres	3BEǎ
 Felipe Campuzano	3mĨ
 Felipe Canavessi	3EFǨ
-Felipe Carballo	3EFǨǯ
-Felipe Carbonell	3aǳ
+Felipe Carballo	3EFǨ
+Felipe Carbonell	3a
 Felipe Cardeña	3p
 Felipe Cárdenas	3ES
 Felipe Cardona N	3cy
@@ -177,7 +177,7 @@ Felipe Carías	3EFǫ
 Felipe Carone	3ı
 Felipe Carreras	3ĳ
 Felipe Carsi	3a
-Felipe Carvalho	1BEǨǭ
+Felipe Carvalho	1BEǨ
 Felipe Castañeda	3EFgǫǬ
 Felipe Castanhari	3IĲ
 Felipe Castilho	3w
@@ -197,8 +197,8 @@ Felipe C. Montefeltro	3cky
 Felipe Coelho	3ĉĸ
 Felipe Cohen	1s
 Felipe Colares	3AEM
-Felipe Colombo	3amķǴ
-Felipe Conceição	3CǎǮ
+Felipe Colombo	3amķ
+Felipe Conceição	3Cǎ
 Felipe Contepomi	3EĔ
 Felipe Contreras	3a
 Felipe Cordeiro	3m
@@ -259,9 +259,9 @@ Felipe de Sabater	3ĝ
 Felipe de Sagastizábal	3EFĦ
 Felipe de Salcedo	3Q
 Felipe de Silva	1p
-Felipe de Sousa Silva	3BEǮ
+Felipe de Sousa Silva	3BE
 Felipe de Souza	1AE
-Felipe de Souza Campos	3BEǯ
+Felipe de Souza Campos	3BE
 Felipe de Souza Macena	3BE
 Felipe de Zúñiga y Ontiveros	3c
 Felipe Dias da Silva	3BEğ
@@ -307,7 +307,7 @@ Felipe Farah	3a
 Felipe Farinós y Tortosa	3s
 Felipe Faúndez González	3EFǫ
 Felipe F. Curcio	3cky
-Felipe Felicio	3BEǮ
+Felipe Felicio	3BE
 Felipe Félix	1Ǯ
 Felipe Fernandes	3EĪ
 Felipe Fernández	1EK
@@ -320,7 +320,7 @@ Felipe Ferreira Campos	3cky
 Felipe Ferreira de Moraes Honório	3BE
 Felipe Ferreiro	3W
 Felipe Ferrer	3EFǦ
-Felipe Flores	3EFĤǫǮ
+Felipe Flores	3EFĤǫ
 Felipe Flores Quijada	3CEFǫ
 Felipe Folgosi	3wıĲ
 Felipe Fraga	3AE
@@ -329,7 +329,7 @@ Felipe Francisco Barbosa	3cy
 Felipe Francisco Macedo	3BE
 Felipe Franco	1AE
 Felipe Freitas	3ĳ
-Felipe Fritz	1EFǫǮ
+Felipe Fritz	1EFǫ
 Felipe Fuentes García	3W
 Felipe Gabuco	3EU
 Felipe Gaete	3EF
@@ -371,7 +371,7 @@ Felipe Guillén y Carabantes	3W
 Felipe Guimarães	3AEP
 Felipe Guimarães Alves	3Ǯ
 Felipe Guindo	3W
-Felipe Guréndez	3EFǦǯ
+Felipe Guréndez	3EFǦ
 Felipe Gurgel Coutinho	3ĳ
 Felipe Gutiérrez	1CEFǊǠǫǯ
 Felipe Gutiérrez-Pérez	3cy
@@ -404,12 +404,12 @@ Felipe Izquierdo	3adm
 Felipe Jaramillo	3EFǫ
 Felipe Jiménez	1E
 Felipe Joffily	3d
-Felipe Jonatan|Felipe Jonatan Rocha Andrade	3BEǭ
+Felipe Jonatan|Felipe Jonatan Rocha Andrade	3BE
 Felipe Jorge Bibí	3BEğ
 Felipe Maestro|Felipe Jorge Loureiro	3CğġǈǌǍǯ
 Felipe Jorge Pais Pais	3cě
-Felipe Jorge Rodríguez	1EFǨǯ
-Felipe Pettinato|Felipe Juan Pettinato	3aǴ
+Felipe Jorge Rodríguez	1EFǨ
+Felipe Pettinato|Felipe Juan Pettinato	3a
 Felipe Juaristi	3Wǵ
 Felipe Julius	1Dmqw
 Felipe Kannenberg	3ı
@@ -452,10 +452,10 @@ Felipe López-Pacheco de la Cueva	3ĝ
 Felipe Lorda|Felip Lorda	3W
 Felipe Lorenzon	3Eī
 Felipe Lourenço da Silva	3AEV
-Felipe Loyola	3EFǫǭǯ
+Felipe Loyola	3EFǫ
 Felipe L. Pinheiro	3cy
 Felipe Lucas	1ĳ
-Felipe Luciano	1WaǵǶ
+Felipe Luciano	1Wa
 Felipe L. Urquieta	3cm
 Felipe Macedo	3AE
 Felipe Mac Gregor	3f
@@ -467,7 +467,7 @@ Felipe Maillo Salgado	3Wě
 Felipe Mallía	3E
 Felipe Maluhy	3AEP
 Felipe Mamão	3BE
-Felipe Manoel Gonçalves	3BEǟǠǯ
+Felipe Manoel Gonçalves	3BEǟǠ
 Felipe Maqueda Díaz	3EFǦ
 Felipe María Rogier	3hm
 Felipe Marino	3EFĦǬ
@@ -494,7 +494,7 @@ Felipe Melo	2ğǉ
 Felipe Mendes de Oliveira	3ěĳ
 Felipe Mendez	3cy
 Felipe Mendoza Guerrero	3W
-Felipe Menezes Jácomo|Felipe Menezes	3BEġǎǞǟǯ
+Felipe Menezes Jácomo|Felipe Menezes	3BEġǎǞǟ
 Felipe Merlini	3E
 Felipe Mesones	3CEFĦǘǠ
 Felipe Mesones Bayona	3EFǫ
@@ -511,7 +511,7 @@ Felipe Molina Verdejo	3W
 Felipe Montemayor	3EĮ
 Felipe Montes	3Wǵ
 Felipe Montoya	3E
-Felipe Mora	3CEFǫǮ
+Felipe Mora	3CEFǫ
 Felipe Moraga	3EFǫ
 Felipe Morais	3BE
 Felipe Morales Nieto	3s
@@ -603,7 +603,7 @@ Felipe Pinheiro	3ı
 Felipe Pinilla	3CEFǫ
 Felipe Pinzón Sánchez	3EX
 Felipe Pirela	3m
-Felipe Pires	3ĳǮ
+Felipe Pires	3ĳ
 Felipe Pizarro	3EĬ
 Felipe Plasquel	3a
 Felipe Plaza Kutzbach	3m
@@ -647,7 +647,7 @@ Felipe Rodríguez-Gentile	3EFĦ
 Felipe Rojas	3CEFǫ
 Felipe Romero	1EU
 Felipe Romito	3m
-Felipe Roque	3ıǴ
+Felipe Roque	3ı
 Felipe Rosas	3EFǫǬǯ
 Felipe Rose	1m
 Felipe Roxas	3p
@@ -658,7 +658,7 @@ Felipe Ruiz Martín	1Wě
 Felipe Ruvalcaba	3EFǫǬǮ
 Felipe Ryan	1BE
 Felipe Sá	3BE
-Felipe Saad	3ǎǭ
+Felipe Saad	3ǎ
 Felipe Saavedra	3EFǫ
 Felipe Sáez Carrillo	3EFǦ
 Felipe Sá Fortes Leite	3cky
@@ -673,7 +673,7 @@ Filippo Salvadore Gilii|Felipe Salvador Gilij	3ě
 Felipe Sampaio	3Ĕĳ
 Felipe San Agustín	3m
 Felipe Sánchez	1EFrĦǘ
-Felipe Sanchón	3EFĥǦǯ
+Felipe Sanchón	3EFĥǦ
 Felipe Santa Cruz Serradourada	3ĳ
 Felipe Santana	3ĳ
 Felipe S. Gutiérrez|Felipe Santiago Gutiérrez	1p
@@ -691,7 +691,7 @@ Felipe Senillosa	3ct
 Felipe Sérvulo	3W
 Felipe Severo	3ı
 Felipe Sevilla del Río	3W
-Felipe Seymour	3EFǈǋǫǯ
+Felipe Seymour	3EFǈǋǫ
 Felipe Sholl	3d
 Felipe Sierra	3EĮ
 Felipe Sifuentes	3EFǫǬ
@@ -718,14 +718,14 @@ Felipe Taboada	3p
 Felipe Taddei	3AEK
 Felipe Taglianut	3ES
 Felipe Tapia	3EN
-Felipe Tavares	3BEǭ
+Felipe Tavares	3BE
 Felipe Teixidor	3W
 Felipe Tejera	3W
 Felipe Teresa	1BE
-Felipe Titto	3ıǴ
+Felipe Titto	3ı
 Felipe Tontini da Silveira	3BEǉ
 Felipe Toro	3mu
-Féli Petra Delacauw|Féli Delacauw	3EFjǯ
+Féli Petra Delacauw|Féli Delacauw	3EFj
 Felipe Trevizan Martins	3ǟǭ
 Felipe Trigo	3WĔ
 Felipe Trigo y Seco de Herrera	3r
@@ -760,7 +760,6 @@ Felipe Viel	3a
 Felipe Villagrán	3EFǫ
 Felipe Villalba	3EFǫ
 Felipe Villanueva	3a
-Filipe VI da Espanha|Felipe VI of Spain	1Ǻ
 Felipe Vivallo	3cky
 Felipe Vivancos	3Eī
 Felipe Vizeu	2ğǮ
@@ -777,7 +776,7 @@ Felipe Zang	3BE
 Felipe Zanol	3AEP
 Felipe Zelaieta	3Wm
 Felipe Zenobio	3EF
-Felipe Zetter	3CEFǫǬǭ
+Felipe Zetter	3CEFǫǬ
 Felip Ferrer i Vert	3c
 Felip Fulló	3s
 Felip Gomes	3EFǬ
@@ -799,11 +798,11 @@ Felip Ortiz	3CEFgĥǦ
 Felip Parellada	3hm
 Felip Parellada Mata	3hm
 Felippe Borges	3EF
-Felippe Cardoso	3BEǮ
+Felippe Cardoso	3BE
 Felippe Cioffi	3m
 Felippe Ximenes	3BEĢǍ
 Felip Pirozzini i Martí	3Wǵ
-Felippo	3ȁ
+Felippo	3Ǿ
 Felip Pujol	3hm
 Felip Sánchez Babot	3ENĔ
 José Felipe Teixidor Latorre|Felip Teixidor i Latorre	3hm

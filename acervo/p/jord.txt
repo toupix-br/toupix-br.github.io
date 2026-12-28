@@ -1,11 +1,11 @@
-Jord	3ȏ
-Jorda	3ȄȆ
+Jord	3Ȍ
+Jorda	3ȁȃ
 Jordaan Brown	3EF
 Jordair Jett	3EK
-Jordal	3ȉ
+Jordal	3Ȇ
 Jordã Lima Rodrigues	3BE
-Jordan	2FmȂȅȆȇȏ
-Jordana	3DmȅȊ
+Jordan	2FmǿȂȃȄȌ
+Jordana	3DmȂȇ
 Jordan Aaron Hall	1a
 Jordan Abdull	3E
 Jordana Beatty	3a
@@ -29,16 +29,16 @@ Jordan Akins	3EĪ
 Jordana Lai	3a
 Jordana Lajoie	3a
 Jordan Alan	1ad
-Jordan Alexander	1aǴ
+Jordan Alexander	1a
 Jordan Alexandra	1a
 Jordan Allan	1EF
-Jordan Allen	1EFǬǮǯ
+Jordan Allen	1EFǬ
 Jordan Allen-Dutton	3a
 Jordan Alonge	3EF
 Jordan Amavi	2EFǢǪ
 Jordana Mendelson	3ě
 Jordan Amissah	3EFǣ
-Jordana Morais	3ǲǴ
+Jordana Morais	3Ǵ
 Jordan Amoros	3E
 Jordan A. Mulder	3cy
 Jordan Anderson	1EP
@@ -51,7 +51,7 @@ Jordan Arnolin	3EFǧ
 Jordana Spiro	2adǷ
 Jordana Taylor	3am
 Jordan Atkins	3E
-Jordan Attah Kadiri	3EFǪǮ
+Jordan Attah Kadiri	3EFǪ
 Jordan Augier	3EN
 Jordan Avissey	3EĪ
 Jordan Ayew	2ǢǮ
@@ -76,7 +76,7 @@ Jordan Battle	3EĪ
 Jordan Bauth	3E
 Jordan Bayehe	3EK
 Jordan Bayne	3ad
-Jordan B. Cooper	1Wǲ
+Jordan B. Cooper	1W
 Jordan Beaulieu	3E
 Jordan Beck	3EĪĮ
 Jordan Becker	1EFǬ
@@ -160,7 +160,7 @@ Jordan Carlos	1ǳ
 Jordan Caroline	1EK
 Jordan Caron	3E
 Jordan Carrell	3EĪ
-Jordán Carrillo	3EFǫǬǯ
+Jordán Carrillo	3EFǫǬ
 Jordan Carroll	3E
 Jordan Carstens	3EĪ
 Jordan Carver	3aǴ
@@ -192,7 +192,7 @@ Jordan Cintrón	3EK
 Jordan-Claire Green	3aǷ
 Jordan Claire Robbins	3a
 Jordan Clark	1EFajĪǥǬ
-Jordan Clarke	1EFaīǭǶ
+Jordan Clarke	1EFaīǶ
 Jordan Clearwater	3Eǰ
 Jordan Clement	1EF
 Jordan Clendenning	3E
@@ -208,7 +208,7 @@ Jordan Connerton	3EF
 Jordan Connor	3a
 Jordan Conroy	3EF
 Jordan Cook	1EF
-Jordan Cooper	1WaǶ
+Jordan Cooper	1Wa
 Jordan Corey	3m
 Jordan Cornfield	3E
 Jordan Corteggiani	3EV
@@ -217,7 +217,7 @@ Jordančo Stojmenovski	3EF
 Jordan Coulson	3a
 Jordan Coulter	3Ǵ
 Jordan Courtney-Perkins	3EFǬ
-Jordan Cousins	3EFǮ
+Jordan Cousins	3EF
 Jordan Cowan	3E
 Jordan Cox	2ET
 Jordan Crandall	3W
@@ -291,7 +291,7 @@ Jordan Ellenberg	3ct
 Jordan Elliott	3EĪ
 Jordan Els	3EF
 Jordan Elsass	3a
-Jordan Elsey	3EFǬǭ
+Jordan Elsey	3EFǬ
 Jordan Emaviwe	3EF
 Jordane Nicolle	3E
 Jordan Erčević	3p
@@ -301,11 +301,11 @@ Jordan Espinosa	3EM
 Jordan Evans	1EFmĪǬ
 Jordan Ewert	3EV
 Jordan Faison	3EKĪ
-Jordan Fantosme	3Wěǵ
+Jordan Fantosme	3Wě
 Jordan Faria	3EFǬ
 Jordan Farquharson	3EF
 Jordan Farr	3EFgǬ
-Jordan Faucher	3EFǪǮ
+Jordan Faucher	3EFǪ
 Jordan Fauqué	3EFǢ
 Jordan Fee	3EK
 Jordan Feliz	3m
@@ -317,7 +317,7 @@ Jordan Fisher	2EKam
 Jordan Fishman	3E
 Jordan Fitzpatrick	3EF
 Jordan Fliegel	3EK
-Jordan Flores	3EFǯ
+Jordan Flores	3EF
 Jordan Flovie	3E
 Jordan Floyd	3EK
 Jordan Foisy	3Wǳ
@@ -376,7 +376,7 @@ Jordan Gospodinov	3a
 Jordan Gough	3EF
 Jordan Grabuloski-Grabul|Jordan Grabuloski	3s
 Jordan Grafman	3ě
-Jordan Graham	1EFǥǮ
+Jordan Graham	1EFǥ
 Jordan Grant	1E
 Jordan Grantz	3EFǬ
 Jordan Gray	1Emīǳ
@@ -400,7 +400,7 @@ Jordan Gysberts	3E
 Jordan Habets	3EĬ
 Jordan Hadaway	3C
 Jordan Hadfield	3EF
-Jordan Haj	3Wamǵ
+Jordan Haj	3Wam
 Jordan Hall	1EKWĪ
 Jordan Hallam	3EF
 Jordan Halsman	3EF
@@ -410,10 +410,9 @@ Jordan Hand	3E
 Jordan Harper	3W
 Jordan Harris	1EK
 Jordan Harrison	1EFKWǬ
-Jordan Harrod	3ǲ
 Jordan Hart	3E
 Jordan Hartney	3EN
-Jordan Harvey	1EFǬǭ
+Jordan Harvey	1EFǬ
 Jordan Hasay	3Eī
 Jordan Hasquet	3EK
 Jordan Hastings	3mħ
@@ -445,7 +444,7 @@ Jordan Holt	3CEFǥ
 Jordan Hooper	3EK
 Jordan Hoover	3E
 Jordan Horston	3EK
-Jordan Houghton	3EFǥǭ
+Jordan Houghton	3EFǥ
 Jordan Houlden	3E
 Jordan Houston	3EF
 Jordan Houtby	3E
@@ -457,7 +456,7 @@ Jordan Howe	3Eī
 Jordan Hubbard	3ac
 Jordan Hudson	3EĪ
 Jordan Hughes	1EFǬ
-Jordan Hugill	3EFǮ
+Jordan Hugill	3EF
 Jordan Hulls	3EK
 Jordan Hulme	3EF
 Jordan Hunt	3EK
@@ -548,7 +547,7 @@ Jordan Lafond	3mu
 Jordan Lage	3a
 Jordan Lam	3EFǬ
 Jordan Lane	3E
-Jordan Lane Price	3aǴ
+Jordan Lane Price	3a
 Jordan Langs	3EĪ
 Jordan Larmour	3E
 Jordan Larson	2E
@@ -563,9 +562,9 @@ Jordan Lay	3E
 Jordan Leasure	3EĮ
 Jordan Leavitt	3EM
 Jordan Lebon	3EĬ
-Jordan Leborgne	3EFǢǯ
+Jordan Leborgne	3EFǢ
 Jordan Lee	1EFKT
-Jordan Lefort	3EFǢǭ
+Jordan Lefort	3EFǢ
 Jordan Leggett	3EĪ
 Jordan Lenac	3E
 Jordan Lennerton	3EĮ
@@ -621,7 +620,7 @@ Jordan Mancino	3mħ
 Jordan Mang-osan	3p
 Jordan Manihera	3E
 Jordan Mann	3Eī
-Jordan Marié	1EFǢǯ
+Jordan Marié	1EFǢ
 Jordan Marshall	1EFĪ
 Jordan Martel	3E
 Jordan Martin	1E
@@ -646,7 +645,7 @@ Jordan McCrary	3EFǬ
 Jordan McCray	3EĪ
 Jordan McCreadie	3EP
 Jordan McFadden	3EĪ
-Jordan McGhee	3EFǭ
+Jordan McGhee	3EF
 Jordan McGrath	3Eī
 Jordan McGregor	3EF
 Jordan McGrotty	3EF
@@ -702,7 +701,7 @@ Jordan Murdoch	3E
 Jordan Murphy	1EFKa
 Jordan Murray	1EFĪ
 Jordan Murrell	3EFǬ
-Jordan Mustoe	3EFǥǭ
+Jordan Mustoe	3EFǥ
 Jordanna Bartlett	3EK
 Jordan Nagai	3aǶ
 Jordanna Phillips	3EFj
@@ -714,14 +713,14 @@ Jordanne Scott	3EV
 Jordanne Whiley	3ET
 Jordan Ngatai	3EK
 Jordann Hickey	3E
-Jordan Nichols	3aǴ
+Jordan Nichols	3a
 Jordan Nicholson	3EF
 Jordan Vestering|Jordan Nicolas Vestering	3EF
 Jordan Niebrugge	3Eĭ
 Jordan Nikolov	3EF
 Jordan Nikolov Velčev	3W
 Jordann Jones	3EĬ
-Jordan Nkololo	3EFǢǪǮǯ
+Jordan Nkololo	3EFǢǪ
 Jordan Nobbs	2EFjǖǥǯ
 Jordan Nobles	3m
 Jordan Nolan	3E
@@ -753,7 +752,7 @@ Jordan Olivar	3EĪ
 Jordan Oliver	1EMǰ
 Jordan Olowofela	3E
 Jordan Olsen	3E
-Jordan Omar	1aǴ
+Jordan Omar	1a
 Jordano Martinelli	3ı
 Jordan Omogbehin|Omos	2EKǰ
 Jordan Onojaife	3E
@@ -795,7 +794,7 @@ Jordan Perruzza	3EFǬ
 Jordan Perryman	3EĪ
 Jordan Petaia	3E
 Jordan Peters	3E
-Jordan Peterson	1Wěǲ
+Jordan Peterson	1Wě
 Jordan Peter Wolf	1cy
 Jordan Petrov	3EF
 Jordan Philipsky	3EF
@@ -834,7 +833,7 @@ Jordan Raney	3EN
 Jordan Rankin	3E
 Jordan Rapana	3E
 Jordan Rapp	3E
-Jordan Raskopoulos	3amǲǳ
+Jordan Raskopoulos	3amǳ
 Jordan Ray	1E
 Jordan Raycroft	3m
 Jordan Reaves	3E
@@ -845,7 +844,7 @@ Jordan Renson	3EF
 Jordan Renzo	3a
 Jordan Reyne	3m
 Jordan Reynolds	3a
-Jordan Rezabala	3EFǫǯ
+Jordan Rezabala	3EFǫ
 Jordan Rhodes	2EFaǮ
 Jordan Riber	3Wd
 Jordan Richard	1EK
@@ -876,11 +875,11 @@ Jordan Routledge	3a
 Jordan Rowley	3E
 Jordan Roy	1m
 Jordan Rubin	3d
-Jordan Rudess	2mǿȀ
+Jordan Rudess	2m
 Jordan Russell	1E
 Jordan Russolillo	3EFǬ
 The Jordans	3m
-Jordans	3Ȃȉ
+Jordans	3ǿȆ
 Jordan Sabourin	3EK
 Jordan Sakho	3EK
 Jordan Saling	3EFǬ
@@ -923,12 +922,12 @@ Jordan Shimmell	3EU
 Jordan Shipley	3EFĪ
 Jordan Shipp	3EĪ
 Jordan Sibert	3EK
-Jordan Sierra	3EFǫǭ
+Jordan Sierra	3EFǫ
 Jordan Sigalet	3E
 Jordan Sigismeau	3E
 Jordan Silk	3E
 Jordan Silkowitz	3EFjǬ
-Jordan Silva	1EFǫǬǭ
+Jordan Silva	1EFǫǬ
 Jordan Simmons	3EĪ
 Jordan Simon	1W
 Jordan Simonov	3a
@@ -943,7 +942,7 @@ Jordan Slew	3EF
 Jordan Sloan	3EN
 Jordan Smelker	3E
 Jordan Smiler	3E
-Jordan Smith	1EFMSWgmĪĭĮǥǫǭ
+Jordan Smith	1EFMSWgmĪĭĮǥǫ
 Jordan Smith Jr.	1EK
 Jordan Smotherman	3E
 Jordan Smylie	3EFǬ
@@ -962,8 +961,8 @@ Jordan Steen	3E
 Jordan Steffens	3E
 Jordan Stempleman	3W
 Jordan Stephens	3EamĮ
-Jordan Stevens	3EFĪǥǯ
-Jordan Stewart	1EFǥǭ
+Jordan Stevens	3EFĪǥ
+Jordan Stewart	1EFǥ
 Jordan Stolz	2E
 Jordan Stone	3EFǬ
 Jordan Storey	3EFǥ
@@ -987,13 +986,13 @@ Jordan Tata	3EĮ
 Jordan Taufua	3E
 Jordan Taupert	3E
 Jordan Taylor	1EKPĪ
-Jordan Tell	3EFǢǮ
+Jordan Tell	3EFǢ
 Jordan Terrasse	3Eī
 Jordan Terrell	3EĪ
 Jordan Teze	2EFǪǭ
 Jordan Theodore	1EK
 Jordan Thomas	1EFWcĪ
-Jordan Thompson	1EFTUVjĪǏǬǯ
+Jordan Thompson	1EFTUVjĪǏǬ
 Jordan Thorniley	3EFǥ
 Jordan Tice	3mu
 Jordan Tiegs	3EĮ
@@ -1009,7 +1008,7 @@ Jordan Trainor	3E
 Jordan Travis	3EĪ
 Jordan Tresson	3EP
 Jordan Tripp	3EĪ
-Jordan Trovillion	3aǴǷ
+Jordan Trovillion	3aǷ
 Jordan Tucker	3EK
 Jordan Tunnicliffe	3EF
 Jordan Turnbull	3EF
@@ -1030,13 +1029,13 @@ Jordan Valeriote	3m
 Jordán Vallmajo	3E
 Jordan Valtchev	3ES
 Jordan Vandenberg	3EKĪ
-Jordan van der Gaag	3EFǩǯ
+Jordan van der Gaag	3EFǩ
 Jordan Vandermade	3Eī
 Jordan Vanderstoep	3ES
 Jordan Veasy	3EĪ
 Jordan Verdone	3E
 Jordan Veretout	2EFǝǢǯ
-Jordan Ver Hoeve	3aǴ
+Jordan Ver Hoeve	3a
 Jordan Viars	3EĮ
 Jordan Viculin	3m
 Jordan Vogt-Roberts	3ad
@@ -1117,24 +1116,24 @@ Jordão Diogo	3EFǧ
 Jordão Manuel Quizembe	3W
 Jordao Pattinama	3EFǩ
 Jordávio Ramos	3ĳ
-Jordé	3WȂ
-Jorden	3ȂȄ
+Jordé	3Wǿ
+Jorden	3ǿȁ
 Jorden Edmonds	3EĪ
 Jorden Merrilees	3EN
 Jorden Myrie	3a
 An Jordens	3a
-Jordens	3Ȃ
+Jordens	3ǿ
 Jorden Sandover-Best	3E
 Jordens Peters	3EFǩ
 Jorden van Foreest	2E
 Jordhy Thompson	3EFǫ
-Jordi	3ȏ
+Jordi	3Ȍ
 Jordi Abella Pons	3c
 Jordi Adroer Iglesias	3r
 Jordi Adroher Mas	3E
 Jordi Agustí	3cy
 Jordi-Agustí Piqué i Collado	3cm
-Jordi Aláez	3EFǯ
+Jordi Aláez	3EF
 Jordi Albareda i Bach	3mĨ
 Jordi Albertí i Oriol|Jordi Albertí	3Wě
 Jordi Alcaraz|Jordi Alcaraz Tarradas	3ps
@@ -1192,7 +1191,7 @@ Jordi Bayona	3Wd
 Jordi Bayona Sivila	3E
 Jordi Bazan	3EF
 Jordi Belin	3EF
-Jordi Benet	3EFǯ
+Jordi Benet	3EF
 Jordi Berenguer	3EĬ
 Jordi Bernàcer i Valdés	3hm
 Jordi Bernet	3E
@@ -1288,7 +1287,7 @@ Jordi Colomer	3E
 Jordi Comas	3cy
 Jordi Comellas	3m
 Jordi Condal i Casas	3W
-Jordi Condom Aulí	3CEFĥǦǯ
+Jordi Condom Aulí	3CEFĥǦ
 Jordi Córdoba García	3r
 Jordi Cornudella i Martorell	3Wǵ
 Jordi Corominas	3E
@@ -1304,7 +1303,7 @@ Jordi Cuadras Avellana	3EXr
 Jordi Curós Ventura|Jordi Curós i Ventura	3p
 Jordi Cussà	3Waǵ
 Jordi Dalmau	3EPe
-Jordi Dauder	3Waǵ
+Jordi Dauder	3Wa
 Jordi Dausà i Mascort	3W
 Jordi de Bolós Capdevila	3c
 Jordi de Déu	3rsǼ
@@ -1335,12 +1334,12 @@ Jordie McTavish	3EK
 Jordi Enjuanes-Mas	3W
 Jòrdi Escartin	3W
 Jordi Escobar	3EFǦ
-Jordi Escura	3CEFǭ
+Jordi Escura	3CEF
 Jordi Estadella	3a
 Jordi Estefa	3cy
 Jordi Esteva	3Wad
 Jordie van der Laan	3EFǩ
-Jordi Évole	3Wadǳ
+Jordi Évole	3Wad
 Jordi Fàbregas i Canadell	3m
 Jordi Fabregat	3CEFǦ
 Jordi Farjas i Darnés	3p
@@ -1449,7 +1448,7 @@ Jordi López	3CEFĤĥĬǠǦǯ
 Jordi LP	3am
 Jordi Magem Badals	3EX
 Jordi Magraner	3cy
-Jorge Maíz Chacón|Jordi Maíz Chacón	3Wěǵ
+Jorge Maíz Chacón|Jordi Maíz Chacón	3Wě
 Jordi Malela	3EFǪ
 Jordi Maluquer de Motes i Bernet	3ě
 Jordi Maluquer i Bonet	3W
@@ -1475,10 +1474,10 @@ Jordi Mas i López	3W
 Jordi Masip López|Jordi Masip	2EFgĥǦ
 Jordi Masnou i Margarit	3CEFǦ
 Jordi Masó	3WmĨ
-Jordi Masó Ribas	3EFĥǦǭ
+Jordi Masó Ribas	3EFĥǦ
 Jordi Masquef Creus|Jordi Masquef	3EFǦ
 Jordi Mata i Viadiu|Jordi Mata Viadiu	3W
-Jordi Matamala	3EFǦǯ
+Jordi Matamala	3EFǦ
 Jordi Matas Grau	3E
 Jordi Mayoral	3EWī
 Jordi Mboula	3EFǦ
@@ -1524,7 +1523,7 @@ Jordi Nogués	3E
 Jordi Nopca	3W
 Jordin Poland	3EP
 Jordin Soracá	3EFǫ
-Jordin Sparks	2aĒǴǷ
+Jordin Sparks	2aĒ
 Jordin Tootoo	3E
 Jordi Nuñez	3E
 Jordi Núñez i Pallarola	3m
@@ -1538,7 +1537,7 @@ Jordi Oró i Puig	3m
 Jordi Ortega	3EFǦ
 Jordi Ortiz	3W
 Jordi Osei-Tutu	3EFǖǥ
-Jordi Pablo Ripollés	3EFǛǠǦǯ
+Jordi Pablo Ripollés	3EFǛǠǦ
 Jordi Pagans i Monsalvatje	3p
 Jordi Palau Ballester	3m
 Jordi Palés Garcia	3E
@@ -1584,7 +1583,7 @@ Jordi Pujol	2Ĕ
 Jordi Pujola	3W
 Jordi Puntí	3W
 Jorge Quer Fontané|Jordi Quer	3ES
-Jordi Quintillà	3EFǦǯ
+Jordi Quintillà	3EFǦ
 Jordi Rabassa Massons	3ě
 Jordi Raich	3W
 Jordi Ramisa Martínez|Jordi Ramisa	3r
@@ -1622,7 +1621,7 @@ Jordi Royo	3W
 Jordi Rubio	3EFǭ
 Jordi Rubio i Nuñez	3EĬ
 Jordi Ruiz Jordán	3EK
-Jordis	3Ȃ
+Jordis	3ǿ
 Jordi Sabater	3E
 Jordi Sabater Pi	3cyě
 Jordi Sabatés	3mĀĨ
@@ -1661,14 +1660,14 @@ Jordi Solé i Camardons	3W
 Jordi Solé i Comas	3W
 Jordi Soler	3EKW
 Jordi Solé Tura	3W
-Jordison	3Ȅ
+Jordison	3ȁ
 Jördis Richter	3a
 Jordis Steinegger	3EN
 Jördis Tielsch	3m
 Jördis Triebel	3a
 Jordis Unga	3mķ
 Jordi Swibel	3EF
-Jordi Tarrés	3EFPǦǮ
+Jordi Tarrés	3EFPǦ
 Jordi Teixidor	3p
 Jordi Teixidor i Martínez	3W
 Jordi Tejel	3ě
@@ -1698,7 +1697,7 @@ Jordi Van Dingenen	3EĬ
 Jordi van Elburg	3E
 Jordi van Gelderen	3EFǩ
 Jordi van Kerkhof	3EFǩ
-Jordi Vanlerberghe	3EFǭ
+Jordi Vanlerberghe	3EF
 Jordi van Stappershoef	3EFgǩ
 Jordi Vàzquez i Mir	3W
 Jordi Vendrell	3m
@@ -1707,7 +1706,7 @@ Jordi Viader i Riera	3W
 Jordi Vidal	3a
 Jordi Vidal Martín Rojas	3EFǦ
 Jordi Vidal Reynés	3Wě
-Jordi Vila	3acyǳ
+Jordi Vila	3acy
 Jordi Vila-Abadal i Vilaplana	3W
 Jordi Viladoms	3EP
 Jordi Vila i Fernández	3am
@@ -1726,7 +1725,7 @@ Jordi Villacampa i Vines	3WaĴ
 Jordi Villacorta i Garcia	3E
 Jordi Vintró i Rigall	3Wc
 Jordi Vinyals	3CEFĥǠǦ
-Jordi Virallonga i Eguren	3Wǵ
+Jordi Virallonga i Eguren	3W
 Jordi Voltas i Nadal	3W
 Jordi Warlop	3EĬ
 Jordi Warners	3Dm
@@ -1761,7 +1760,7 @@ Jord Ruijgrok	3EFgǩ
 Jords	3m
 Jordu Schell	3s
 Jord van Weeren	3E
-Jordy	3mȀȏ
+Jordy	3mȌ
 Jordy Alcívar	2EFǫǯ
 Jordy and the Dixies	3ċČ
 Jordy Anglés	3E
@@ -1772,20 +1771,20 @@ Jordy Beernaert	3E
 Jordy Bellerive	3E
 Jordy Birch	3mķ
 Jordy Bouts	3EĬ
-Jordy Brouwer	3EFǐǜǩǮ
-Jordy Bruijn	3EFǩǯ
+Jordy Brouwer	3EFǐǜǩ
+Jordy Bruijn	3EFǩ
 Jordy Buijs	2EFǩǯ
 Jordy Caicedo	2EFǫǮ
 Jordy Candia	3EFǫ
 Jordy Cathoir	3EF
 Jordy Clasie	2EFǯ
 Jordy Contreras	3EF
-Jordy Croux	3EFǭ
+Jordy Croux	3EF
 Jordy Dazz	3Dm
 Jordy de Beer	3EFǩ
 Jordy Deckers	3EFgǜǩ
 Jordy de Kat	3EFǩ
-Jordy Delem	3EFǢǯ
+Jordy Delem	3EFǢ
 Jordy de Wijs	3EFǩ
 Jordy Douglas	3E
 Jordy Evans	3EFǫ
@@ -1813,7 +1812,7 @@ Jordymone9	3m
 Jordy Monroy	3EFǫ
 Jordy Mont-Reynaud	3EX
 Jordy Murray	3E
-Jordyn	3Ȋ
+Jordyn	3ȇ
 Jordyn Adams	3EĪĮ
 Jordyn Allen	3E
 Jordyn Barratt	3Eī
@@ -1862,7 +1861,7 @@ Jordy Stil	3E
 Jordy ter Borgh	3EFǩ
 Jordy Thomassen	3EFǩ
 Jordy Tshimanga	3EK
-Jordy Tulleners	3aǴ
+Jordy Tulleners	3a
 Jordy Tutuarima	3EFǩ
 Jordy Vadamootoo	3EU
 Jordy van de Corput	3EFgǩ

@@ -4,10 +4,10 @@ Khaaliqa Nimji	3E
 Khaba	2ęǻ
 Khababash	3ęǻ
 Khá Bảnh	3ǲ
-Khabarov	3ȇ
+Khabarov	3Ȅ
 Khabat Aref	3W
 Khabawsokar	3ǻ
-Khabbab	3Ȍ
+Khabbab	3ȉ
 Xäbib|Khabib	3mǲ
 Khabiba Karakbaevna Elebekova	3a
 Khabib Aliyev	3W
@@ -19,14 +19,14 @@ Khabib Syukron	3EFǬ
 Khabibulla Amirkhanov	3c
 Khabibulla Ibragimov	3Wm
 Khabibulla Nizamov	3Ea
-Khabibullin	3ȇ
+Khabibullin	3Ȅ
 Khabibullo Abdussamatov|Khabibullo Abdusamatov	3c
 Khabibullo Ergashev	3EG
 Khabibullo Kholjuraev	3W
 Khabil Biktashev	3E
 Khabirat Kafidipe	3a
 Khabir Galimov	3Om
-Khabirov	3ȇ
+Khabirov	3Ȅ
 Khabonina Qubeka	3am
 Khabo Zondo	3CEFǪ
 Khabu Katsiev	3W
@@ -39,7 +39,7 @@ Khachatour Yesayan|Khachatur Yesayan	3p
 Khachatrian Gevorg	3c
 Khachatur Abovyan|Khachatur Abovian	2Wǵ
 Khachatur Abrahamyan	3a
-Khachatur Avagyants	3WĔǵ
+Khachatur Avagyants	3WĔ
 Khachatur Avetisyan	3m
 Khachatur Azizyan	3p
 Khachatur Bezirjyan	3c
@@ -58,7 +58,7 @@ Khachatur Malumian	3ė
 Khachatur of Taron	3Wmǵ
 Khachatur Pilikyan	3pr
 Khachatur Serobyan	3c
-Khachatur Tokhatetsi	3Wǵ
+Khachatur Tokhatetsi	3W
 Khachatur Vardparonyan	3p
 Khachenik Anetsi	3rs
 Khachik Abrahamyan	3p
@@ -75,7 +75,7 @@ Khachik Mirijanyan	3s
 Khachik Momjyan	3fě
 Khachik Nazaretyan	3a
 Khachik  Poghosyan	3W
-Khachik Safaryan	3Wcǵ
+Khachik Safaryan	3Wc
 Khachik Samuelyan	3ě
 Khachik Shirakyan	3m
 Khachim Karmokov	3ě
@@ -97,14 +97,14 @@ Khaddash ibn Zuhayr	3W
 Khaddi Sagnia	3Eī
 Khadeeja	3a
 Khadeen Carrington	3EK
-Khadeen Ellis	3aǲ
+Khadeen Ellis	3a
 Khadem Hossain Khan	3m
-Khader	3Ȍ
+Khader	3ȉ
 Khader Abu-Seif	3W
 Khader Al-Ahmad	3ct
 Khader Baqlah	3EN
 Khader Bashir	3m
-Khader Yousef	3EFǯ
+Khader Yousef	3EF
 Khadevis Robinson	3E
 Khadfi Mohhamed Rharsalla	3EFǦǪ
 Khadga Jeet Baral Magar	3m
@@ -128,7 +128,7 @@ Khadi Don	3aǳ
 Khadidra Debesette	3EFj
 Khadi Fall	3W
 Khadiga Riad	3p
-Khadija	3ȍ
+Khadija	3Ȋ
 Khadija Abbasova	3m
 Khadija Abbouda	3E
 Khadija Abdalla Bajaber	3Wǵ
@@ -224,7 +224,7 @@ Khadis Ibragimov	3E
 Khadja Nin	2m
 Khadjimurat Akkaiev|Khadzhimurat Akkayev	3E
 Khadjou Sambe	3ES
-Khadkevich	3ȇ
+Khadkevich	3Ȅ
 Khadra Daahir Cige	3m
 Khadra Sufi	3e
 Khadr Beydoun	3a
@@ -246,7 +246,7 @@ Khady Seck	3E
 Khady Sylla	2Wd
 Khady Thiam	3a
 Khady Yacine Ngom	3EK
-Khadzhiev	3ȇ
+Khadzhiev	3Ȅ
 Khadzhi-Murad Alikhanov	3p
 Khadzhi Murad Donogo	3ě
 Khadzhimurad Gadzhiyev	3E
@@ -258,11 +258,11 @@ Khaemhese	3r
 Khaemuaset|Khaemweset	2ǻ
 Khaemwaset E|Khaemwaset	3ǻ
 Khaemwaset	3ǻ
-Khafizov	3ȇ
+Khafizov	3Ȅ
 Quéfren|Khafra	1ǻ
 Khagan Ahmad	3EX
 Khagani Ismayil	3W
-Khagani Mammadov	3CEFǮ
+Khagani Mammadov	3CEF
 Khagendra Lamichhane	3a
 Khagendranath Basu	3W
 Khagendranath Chattopadhyay	3W
@@ -277,7 +277,7 @@ Khageswar Datta Baruah	3c
 Khageswar Mohapatra	3W
 Khahisa Mhlanga	3Eī
 Khai Bahar	3am
-Khaibar Amani	3EFǣǮ
+Khaibar Amani	3EFǣ
 Khaibar Omar	3E
 Khai Brisco	3EFǬ
 Khaid	33m
@@ -310,7 +310,7 @@ Khairat Al-Saleh	3p
 Khairatkhaan Shonku	3E
 Khaireddin Koca	3W
 Khaireya Ahmed	3a
-Khairi	3Ȍ
+Khairi	3ȉ
 Khairia Abu Laban	3a
 Khairia Boubtan	3W
 Khairi al-Hindawi	3Wǵ
@@ -342,7 +342,7 @@ Khairuddin Mohamed Yusof	3Ĕ
 Khairuddin Razali|Mohd. Khairuddin Aman Razali	3W
 Khairul Akmal Rokisham	3EF
 Khairul Alam Sabuj	3Wam
-Khairul Amri	3EFǬǮ
+Khairul Amri	3EFǬ
 Khairul Amri Salehuddin	3EFgǬ
 Khairul Anam Shakil	3m
 Khairul Annuar Abdul Kadir	3E
@@ -379,7 +379,7 @@ Khairul Ramadhan Zauwawi	3EFǬ
 Khairul Ridzwan Othman	3EFǬ
 Khairul Thaqif	3EFg
 Khairun Haled Masrom	3EFǬ
-Khairunnisa	3Ȍ
+Khairunnisa	3ȉ
 Khair-un-Nissa Jaffery	3W
 Khairuzzaman	3E
 Khairy Abdul-Azeez	3W
@@ -401,19 +401,19 @@ Khakhyab Dorje	3W
 Khakii	3m
 Khaki Khorasani	3W
 Hakim|Khakim	3am
-Khakim Fuzailov	3CEFǬǭ
+Khakim Fuzailov	3CEFǬ
 Khaki Roberts	3E
-Khakishev	3ȇ
+Khakishev	3Ȅ
 Khaladdin Ibrahimli	3ě
 Khaladdin Musayev	3c
-Khaladovich	3ȇ
-Khalaf	3Ȍ
-Khalaf al-Ahmar	3Wmǵ
+Khaladovich	3Ȅ
+Khalaf	3ȉ
+Khalaf al-Ahmar	3Wm
 Khalaf Al-Baqaawi	3EFǬ
 Khalaf Al Harbi	3W
 Khalaf Al-Hosani	3EFǬ
 Khalaf Ali Alkhalaf	3Wǵ
-Khalaf Al-Salamah	3EFǬǮ
+Khalaf Al-Salamah	3EFǬ
 Khalaf bin Hisyam	3m
 Khalaf ibn Abd al-Aziz al-Qabtawri	3W
 Khalai'f Naskam	3EFǬ
@@ -437,7 +437,7 @@ Khaldun S. al-Husry|Khaldun Sati Husry	3W
 Khald Youssef Shurrab	3EF
 Khaleb McRae	3E
 Cheb Khaled|Khaled	2Ā
-Khaled	3Ȍ
+Khaled	3ȉ
 Khaleda Adib Chowdhury	3Wǵ
 Khaleda Aktar Kolpona	3a
 Khaled Abd Al Kudos	3EFǬ
@@ -491,7 +491,7 @@ Khaled Al Gubaie	3EFǬ
 Khaled Al-Hage	3EFǬ
 Khaled Al-Hamdhi	3EFǬ
 Khaled Al-Hanaai	3EF
-Khaled Al-Hazaa	3EFǬǯ
+Khaled Al-Hazaa	3EFǬ
 Khaled Ali Matar	3EFǬ
 Khaled Aljaramani	3m
 Khaled Al-Kaabi	3E
@@ -537,9 +537,9 @@ Khaled Al-Showaie	3EFǬ
 Khaled Al Siddiq	3d
 Khaled Al-Sumairi	3EFǬ
 Khaled Al-Zaaq	3c
-Khaled Al Zaher	3EFǬǯ
+Khaled Al Zaher	3EFǬ
 Khaled Al Zakiba	3EFǬ
-Khaled Al-Zylaeei	3EFǬǯ
+Khaled Al-Zylaeei	3EFǬ
 Khaled Amador	3EF
 Khaled Amber	3EFǬ
 Khaled Ameen	3a
@@ -547,7 +547,7 @@ Khaled Anam	3a
 Khaled Anwar	3a
 Khaled Awad	3W
 Khaled Awagi	3EFǬ
-Khaled Ayari	3EFǪǮ
+Khaled Ayari	3EFǪ
 Khaled Azab	3Wc
 Khaled Azaiez	3CEFgǪ
 Khaled Azerkan	3Eī
@@ -559,7 +559,7 @@ Khaled Baleid	3EF
 Khaled Ballan	3EFǬ
 Khaled Barkat	3adm
 Khaled Barsaoui	3d
-Khaled Ba Wazir	3EFǬǯ
+Khaled Ba Wazir	3EFǬ
 Khaled Belaïd	3EV
 Khaled Belal	3W
 Khaled Benaissa	3ad
@@ -614,10 +614,10 @@ Khaled Falah	3EU
 Khaled Farhan al-Bekheet	3Eī
 Khaled Ferhati	3EFǪ
 Khaled Fouad Allam	3ě
-Khaled Freak	3cǲ
-Khaled Gahwji	3EFǬǯ
+Khaled Freak	3c
+Khaled Gahwji	3EFǬ
 Khaled Galal	3CEFǪ
-Khaled Gasmi	3EFǪǯ
+Khaled Gasmi	3EFǪ
 Khaled Ghaloum	3Eī
 Khaled Gharsellaoui	3EFǪ
 Khaled Ghezzawi	3EN
@@ -644,11 +644,11 @@ Khaled Houcine	3E
 Khaled Houissa	3a
 Khaled Hroub	3W
 Khaled Hussain	3Eī
-Khaled Hussein	3EFǪǯ
-Khaled Ibrahim	3EFǬǭ
+Khaled Hussein	3EFǪ
+Khaled Ibrahim	3EFǬ
 Khaled Ibrahim Jouma	3Eī
 Khaled Jahrami	3E
-Khaled Jalal	3EFǬǯ
+Khaled Jalal	3EFǬ
 Khaled Jarrar	3d
 Khaled J. Saleh	3Ĕ
 Khaled Juma	3WĴǵ
@@ -669,19 +669,19 @@ Khaled Khalifa Al-Shammari	3E
 Khaled Khamis	3EFǬ
 Khaled Khamis Obaid	3EFǬ
 Khaled Khan	3EFa
-Khaled Kharroubi	3EFǢǯ
+Khaled Kharroubi	3EFǢ
 Khaled Khiari	3EFǪ
 Khaled Khoja	3Ĕ
 Khaled Khouri	3a
-Khaled Korbi	3EFǪǯ
+Khaled Korbi	3EFǪ
 Khaled Kourdoghli	3EFǬ
 Khaled Ksouri	3a
 Khaled Laâmeche	3EFǪ
 Khaled Labib	3E
 Khaled Lasram	3p
-Khaled Lemmouchia	3EFǢǪǯ
+Khaled Lemmouchia	3EFǢǪ
 Khaled Louma	3m
-Khaled Lounici	3CEFǪǮ
+Khaled Lounici	3CEFǪ
 Khaled Maghzaoui	3EFgǪ
 Khaled Mahadin	3W
 Khaled Mahdi	3EF
@@ -705,8 +705,8 @@ Khaled Meddah	3E
 Khaled Melliti	3EFǪ
 Khaled Mesfin	3EF
 Khaled Miled	3Wp
-Khaled Mobayed	3EFǬǭ
-Khaled Mohammed	3EFǬǯ
+Khaled Mobayed	3EFǬ
+Khaled Mohammed	3EFǬ
 Khaled Mohammed Bekhit	3EK
 Khaled Mohssen	3EFǣǬ
 Khaled Montaser	3Ĕ
@@ -739,12 +739,12 @@ Khaled Saeed al-Subaie	3Eī
 Khaled Said	3cy
 Khaled Saïdi	3EFǪ
 Khaled Saleh	3EFaǬ
-Khaled Salem	3EFǮ
+Khaled Salem	3EF
 Khaled Sanchou	3EV
 Khaled Sarhan	3a
 Khaled Selim	3adm
 Khaled Serwash	3EFǬ
-Khaled Shafiei	3EFǬǭ
+Khaled Shafiei	3EFǬ
 Khaled Shah	3E
 Khaled Shamarikh	3EFǬ
 Khaled Sharahili	3EFǬ
@@ -781,7 +781,7 @@ Khaleel Aziz	3p
 Khaleel Chishty	3c
 Khaleel Mamoon	3Wǵ
 Khaleel-Ur-Rehman Azmi	3Wǵ
-Khaleem Hyland	3EFǯ
+Khaleem Hyland	3EF
 Khalefa Ahmed Mohamed	3EFǪ
 Khalekdad Chowdhury	3Wǵ
 Khaleke Hudson	3EĪ
@@ -816,8 +816,8 @@ Khalid Abdel-Hadi	3Ǵ
 Khalid Abdulla Al-Bloushi	3EF
 Khalid Abdulla Alshammari	3E
 Khalid Abdullah	3EĪ
-Khalid Abdulrahman	3Wamǵ
-Khalid Abdulraouf	3EFǬǯ
+Khalid Abdulrahman	3Wam
+Khalid Abdulraouf	3EFǬ
 Khalida Boufedeche	3Ĕ
 Khalida Brohi	3W
 Khalid Abu Ali	3W
@@ -843,18 +843,18 @@ Khalid Ajab	3EFǬ
 Khalid Akhtar	3EW
 Khalid Albaih	3W
 Khalid Al-Bloushi|Khalid Al-Balochi	3EFgǬ
-Khalid Al-Braiki	3EFǬǭ
+Khalid Al-Braiki	3EFǬ
 Khalid Albudoor	3W
 Khālid al-Dawsarī	3EFǬ
 Khalid Al-Estashi	3Eī
-Khalid Al-Faisal|Khalid bin Faisal Al Saud	3Wǵ
+Khalid Al-Faisal|Khalid bin Faisal Al Saud	3W
 Khalid al-Faraj	3Wě
 Khalid Al Farraj	3a
 Khalid Al-Ghamdi	3EFǬ
 Khalid Al-Ghannam	3EFǬ
 Khalid Al-Ghwinem	3EFǬ
 Khalid Al-Hajaji	3EF
-Khalid Al-Hajri	3EFǬǮ
+Khalid Al-Hajri	3EFǬ
 Khalid Al-Hamadi	3E
 Khalid Alharban	3a
 Khalid Al-Harbi	3E
@@ -883,7 +883,7 @@ Khalid Al-Muntashiri	3EFǬ
 Khalid Al-Nafisi	3a
 Khalid Al-Obaid	3a
 Khalid Al Qassimi	3EP
-Khalid Al-Rashaid	3EFǬǯ
+Khalid Al-Rashaid	3EFǬ
 Khalid Alrfaei	3a
 Khalid Al Romaihi	3EFǬ
 Khalid Al Rowai	3a
@@ -893,13 +893,13 @@ Khalid Al-Shenaif	3EFǬ
 Khalid Al Siyabi	3E
 Khalid Al-Subaie	3EFǬ
 Khalid al-Suwaidi	3EP
-Khalid Al-Temawi	3EFǬǯ
+Khalid Al-Temawi	3EFǬ
 Khalid Alterch	3a
 Khalid Alvi	3EW
 Khalid Amaghdour	3E
 Khalida Mamanova	3cl
 Khalid Amine	3W
-Khalida Popal	3CEFjǭ
+Khalida Popal	3CEFj
 Khalida Riyasat	3a
 Khalida Safarova	3p
 Khalida Shchegoleyeva	3E
@@ -907,7 +907,7 @@ Khalid Asiri	3EF
 Khalid Askri	3EFgǪ
 Khalid Assar	3E
 Khalida Toumi	2ǽ
-Khalid Aucho	3EFǪǯ
+Khalid Aucho	3EFǪ
 Khalida Zahir	3Ĕ
 Khalid Aziz	3E
 Khalid Baba	3EN
@@ -949,7 +949,7 @@ Khalid El Aamri	3Eī
 Khalid El-Amin	3EKǡ
 Khalid El-Bied	3EF
 Khalid El Boumlili	3Eī
-Khalid El Ebrahim|Khalid Hajeyah	3EFǬǭ
+Khalid El Ebrahim|Khalid Hajeyah	3EFǬ
 Khalid El Ghafouli	3EF
 Khalid El Hirech	3EFǪ
 Khalid El Ouahabi	3EFǪ
@@ -978,10 +978,10 @@ Khalid Hussain Qasmi	3W
 Khalid I. Babaa	3W
 Khalid Ibadulla	3E
 Khâlid-i Baghdâdî	3Wǵ
-Khalid ibn al-Walid	1Wǵ
+Khalid ibn al-Walid	1W
 Khalid ibn Ja'far	3W
 Khalid ibn Urfuta	3ĝ
-Khalid ibn Yazid	3WcfĔǵ
+Khalid ibn Yazid	3WcfĔ
 Khalid ibn Yazid al-Baghdadi	3W
 Khalid Icario	3W
 Khalid Idrissi Zougari	3Eī
@@ -993,11 +993,11 @@ Khalid Izri	3m
 Khalid Jaberti	3EFǪǬ
 Khalid Jafri	3W
 Khalid Jamaï	3W
-Khalid Jamil	3CEFǬǯ
+Khalid Jamil	3CEFǬ
 Khalid J. Baig	3cy
 Khalid Jolit	3EFǪ
 Khalid Kaabi	3EFǬ
-Khalid Kadyrov	3EFǮ
+Khalid Kadyrov	3EF
 Khalid Kail	3E
 Khalid Kaki	3Wp
 Khalid Kamal Yaseen	3Eī
@@ -1010,7 +1010,7 @@ Khalid Khallaayoune	3cy
 Khalid Khan	2E
 Khalid Khannouchi	3Eī
 Khalid Kishtainy	3W
-Khalid Labied	3EFǪǯ
+Khalid Labied	3EFǪ
 Khalid Lachheb	3E
 Khalid Latif	3E
 Khalid Lebhij	3EFǪ
@@ -1022,7 +1022,7 @@ Khalid Mahmood Asi	3W
 Khalid Mahmood Mithu	3dp
 Khalid Mahmoud	3a
 Khalid Mahmud	3Wǵ
-Khalid Mahmud Arif	3Wĝǵ
+Khalid Mahmud Arif	3Wĝ
 Khalid Majzoub	3a
 Khalid Mansour	3a
 Khalid Masood Khan	3W
@@ -1042,7 +1042,7 @@ Khalid Mubarak	3EF
 Khalid Muftah	3EFǬǮ
 Khālid Muḥammad Khālid	3W
 Khalid Murtazaliev	3EM
-Khalid Mushir	3EFǬǭ
+Khalid Mushir	3EFǬ
 Khalid Mutakabbir	3EK
 Khalid Nasrallah	3W
 Khalid Nizami	3amǳ
@@ -1052,7 +1052,7 @@ Khalid Qahhat Metwasi	3E
 Khalid Qureshi	3E
 Khalid Raad	3ě
 Khalid Radhy	3EFgǬ
-Khalid Raghib	3EFǪǮ
+Khalid Raghib	3EFǪ
 Khalid Rahilou	3EU
 Khalid Reeves	3EKǡ
 Khalid Rizvi Amrohvi	3W
@@ -1062,12 +1062,12 @@ Khalid Saifullah Rahmani	3W
 Khalid Saleh al-Ghailani	3Eī
 Khalid Salim El Abed	3EFǩ
 Khalid Salim Muhammad	3W
-Khalid Salleh	3Wadǵ
-Khalid Salman	3EFǬǯ
+Khalid Salleh	3Wad
+Khalid Salman	3EFǬ
 Khalid Sami	3a
 Khalid Saqer	3a
 Khalid Sbai	3EF
-Khalid Sebil Lashkari	3EFǬǭ
+Khalid Sebil Lashkari	3EFǬ
 Khalid Sekkat	3EFǪ
 Khalid Serroukh	3EFǪ
 Khalid Shahdan	3EFǬ
@@ -1100,7 +1100,7 @@ Khalid Ziyada	3Wě
 Khalid Zoubaa	3Eī
 Khalifa Ababacar	3EFgǪǬ
 Khalifa Ababacar Sarr	3E
-Khalifa Abdul Hakim	3Wfǵ
+Khalifa Abdul Hakim	3Wf
 Khalifa Abdullah	3EFǬ
 Khalifa Abdur Rehman	3E
 Khalifa al-Arifi	3a
@@ -1116,7 +1116,7 @@ Khalifa Al Mutaiwei	3EP
 Khalifa Al-Qaidi	3EFǬ
 Khalifa Alqattan	3s
 Khalifa Al-Saadi	3EF
-Khalifa Ayil Al-Naufli	3EFǬǭ
+Khalifa Ayil Al-Naufli	3EFǬ
 Khalifa Bahrouni	3Eī
 Khalifa Hafter|Khalifa Belqasim Haftar	2ǽ
 Khalifa Ben Nasseur	3E
@@ -1138,13 +1138,13 @@ Khalifah Al-Shahyari	3EFǬ
 Khalīfah Fākhirī	3W
 Khalifah Hassan Qassim	3W
 Khalifah Masrahi	3EF
-Khalifah Mubarak	3EFǬǭ
+Khalifah Mubarak	3EFǬ
 Khalifah Mustafa	3W
 Khalifah Takbali	3W
 Khalīfah Waqayyān	3W
 Khalifa ibn Khayyat	3Wě
 Khalifa Ibrahim	3EFǬ
-Khalifa Jabbie	3EFǪǯ
+Khalifa Jabbie	3EFǪ
 Khalifa Karouane	3E
 Khalif Akbar	3EK
 Khalifa Khamis	3E
@@ -1154,28 +1154,28 @@ Khalifa Magda	3E
 Khalifa Natour	3a
 Khalifa Nazir	3a
 Khalifa Salman	3EF
-Khalifa Sankaré	3EFǪǭ
+Khalifa Sankaré	3EFǪ
 Khalifa St. Fort	3Eī
-Khalifa Sultan	3Wcǵ
+Khalifa Sultan	3Wc
 Khalifa Youmé	3E
 Khalif Barnes	3EĪ
 Khalif Battle	3EK
 Khalif Diouf	3E
 Khalifeh Kaykhusraw Emami	3Wǵ
 Khalif Farah Hayir	3W
-Khalifman	3ȇ
+Khalifman	3Ȅ
 Khalif Mitchell	3EĪ
 Khalif Wyatt	3EK
 Khalig Gafarov	3EF
 Khaligraph Jones	3m
 Khalik Allah	3d
 Khalik Shakirovich Zaimov	3m
-Khalil	3RmȌ
+Khalil	3Rmȉ
 Khalil Abdel-Karim	3W
 Khalil Abduljanan	3EĬ
 Khalil Abou Obeid	3mķ
 Khalil Abu Diab	3W
-Khalilah Ali	3aǷ
+Khalilah Ali	3a
 Khalilah Brooks	3a
 Khalilah Joi	3a
 Khalil Ahmad	3EK
@@ -1192,7 +1192,7 @@ Khalil Al-Hanahneh	3E
 Khalil al-Hindawi	3W
 Khalil Alio	3W
 Khalīl al-Khālidī	3W
-Khalil Allawi	3EFǬǭ
+Khalil Allawi	3EFǬ
 Khalīl al-Miqdād	3W
 Khalil al-Muradi	3ě
 Khalil Aloulou	3p
@@ -1214,7 +1214,7 @@ Khalil Azmi	3EFgǪ
 Khalil Azmi al-'Ani	3W
 Khalil Bader	3EFǬ
 Khalil Balakrishna	3mĀ
-Khalil Bani Attiah	3EFǬǭ
+Khalil Bani Attiah	3EFǬ
 Khalil Barkouti	3E
 Khalil Barlybayev	3ě
 Khalil Barnes	3EĪ
@@ -1244,11 +1244,11 @@ Khalil El-Sayed	3E
 Khalil El-Yamani	3EK
 Khalil Everage	3a
 Khalil Farah	3Wm
-Khalil Fayad	3EFǢǯ
+Khalil Fayad	3EFǢ
 Khalil Fong	33am
 Khalil Georr	3Wf
 Khalil Ghanem	3W
-Khalil Ghanim	3EFǬǭ
+Khalil Ghanim	3EFǬ
 Khalil Ghazal	3am
 Khalil Gibran|Kahlil Gibran	1Wfpǽ
 Khalil Gouia	3W
@@ -1266,7 +1266,7 @@ Khalili	3W
 Khalil ibn Ahmad al-Saddiqi	3W
 Khalīl ibn Isḥāq al-Jundī	3W
 Khalīl ibn Shāhīn	3W
-Khalil Ibrahim	2EFWcpǬǯ
+Khalil Ibrahim	2EFWcpǬ
 Khalil Ibrahim Al-Zayani	3CEFǬ
 Khalil Ibrahim Al-Zobaee	3W
 Khalili Khalif	3EF
@@ -1354,12 +1354,12 @@ Khalim Bourchaev	3W
 Khalimonova Khristina Oleksandrivna	3m
 Khalipha Cele	3E
 Khaliq Spicer	3EK
-Khalique Ibrahim Khalique	3Wǵ
+Khalique Ibrahim Khalique	3W
 Khaliquzzaman Elias	3W
 Khalis Azmi	3W
 Khalisha Farah	3a
 Khāliṣ Jalabī Kanjū	3W
-Khalis Merah	3EFǢǭ
+Khalis Merah	3EFǢ
 Khalit Fatikhov	3a
 Khaliun Boldbaatar	3E
 Khallad al-Qahtani	3m
@@ -1374,10 +1374,10 @@ Khaltar Bilegjargal	3m
 Khaltaryn Damdin	3d
 Khaltmaagiin Battulga	2EǺ
 Khal Torabully	3Wǵ
-Khalturin	3ȇ
+Khalturin	3Ȅ
 Kha Ly	3EFaǪ
-Khaly Thiam	3EFǪǯ
-Khama Billiat	3EFǮǯ
+Khaly Thiam	3EFǪ
+Khama Billiat	3EF
 Khamakha Hyderabadi	3Wǵ
 Khamani Griffin	3aǶ
 Khaman Maluach	3EK
@@ -1386,7 +1386,7 @@ Khamari Brooks	3EĪ
 Khama Worthy	3EM
 Khambieng Khamiar	3E
 Khamduna Timergalieva	3hm
-Khamees Saad Mubarak	3EFǬǮ
+Khamees Saad Mubarak	3EFǬ
 Khamerernebti II|Khamerernebty II	2ǻ
 Khamerernebty I	2ǻ
 Khamerman znyshchuye virusy	3m
@@ -1408,7 +1408,7 @@ Khamis Al-Hammadi	3EF
 Khamis Al-Mansoori	3EF
 Khamis al-Outeibi	3Eī
 Khamis Al-Subhi	3E
-Khamis Al-Zahrani	3EFǬǯ
+Khamis Al-Zahrani	3EFǬ
 Khamis Bashir	3E
 Khamis Digol	3EFǢǪ
 Khamis Eid Rafe Thani	3EFǬ
@@ -1433,10 +1433,10 @@ Khampane Douangvilay	3EF
 Khamparia Akshat	3EX
 Khamphanh	3E
 Khamphanh Sonthanalay	3EF
-Khampheng Sayavutthi	3EFǮ
+Khampheng Sayavutthi	3EF
 Khamphone Sengdala	3cly
 Khamphoumy Hanvilay	3EF
-Khamrayeva	3ȇ
+Khamrayeva	3Ȅ
 Khamsavath Vilayphone	3E
 Khamseua Bounheuang	3E
 Khamsing	3E
@@ -1485,7 +1485,7 @@ Khanbika Khanum	3Wǵ
 Khan Bonfils	3a
 Khan Chittenden	3a
 Khandadash Madatov	3Eī
-Khandaev	3ȇ
+Khandaev	3Ȅ
 Khandakar Fazle Rabbi	3ě
 Khandakar Muhammad Illyas	3W
 Khandaker Abdullah Jahangir	3W
@@ -1507,7 +1507,7 @@ Khandu Wangchuk|Lyonpo Khandu Wangchuk	2Ǻ
 Khane Kheytin-Weinstein	3W
 Khane Levin	3Wǵ
 Khan FM	3ǲ
-Khả Ngân	3aǴ
+Khả Ngân	3a
 Khangchenné	3W
 Khangembam Mangi Singh	3m
 Khan Ghazi Kabuli	3W
@@ -1522,7 +1522,7 @@ Khánh Hiền	3a
 Khánh Huyền	3a
 Khánh Linh	3m
 Khanh Ly	3m
-Khánh Ngọc	3amǴ
+Khánh Ngọc	3am
 Khánh Phong	3ǻ
 Khánh Phương	3m
 Khả Như	3a
@@ -1550,21 +1550,21 @@ Khan Manuel	1mu
 Khan Mastana	3am
 Khan Mohammad	1E
 Khan Mohammad Ibrahim	1E
-Khan Mohammad Moinuddin	3Wǵ
+Khan Mohammad Moinuddin	3W
 Khan Muttaqi Nadeem	3Wǵ
 Khan Nadir	3Eī
 Khanna Omarkhali	3W
 Khan Nasrullah Totakhail	3E
 Khanngoen Nuanual	3m
-Khano Smith	3CEFǯ
+Khano Smith	3CEF
 Khan Roshan Khan	3ě
 Khanrutai Pakdee	3Eī
 Khansaa Alshiha	3ě
 Khansa Athaya	3a
-Khansa Batma	3amǴ
+Khansa Batma	3am
 Khan Sarwar Murshid	3W
 Khan Shushinski	3am
-Khan Sir	3Wǲ
+Khan Sir	3W
 Khan Tehsil	3m
 Khantrast	3m
 Khant Zaw Hein	3cy
@@ -1574,7 +1574,7 @@ Khanya Cotani	3E
 Khanya Dilima	3E
 Khanya Mkangisa	3a
 Khany Hamdaoui	3a
-Khanyi Mbau	3aǴ
+Khanyi Mbau	3a
 Khanyisa	3mĒ
 Khanyisa Mayo	3EFǪ
 Khanyisile Mbongwa	3ě
@@ -1600,8 +1600,8 @@ Kharalambos Potamianos|Charalampos Potamianos	3E
 K. Haran	3d
 Kharavela	3ǻ
 Kharbashikhu	3ǻ
-Kharboucha	3Wmǵ
-Kharchenko	3ȇ
+Kharboucha	3Wm
+Kharchenko	3Ȅ
 Khardo Zopa Gyatso	3W
 Khare Basnet	3CEF
 Kharesma Ravichandran	3m
@@ -1615,15 +1615,15 @@ Kharilaos Giannakas	3E
 Khari Lee	3EĪ
 Khari Long	3EĪ
 Kharim Abdul Ayeh	3EF
-Kharin	3ȇ
+Kharin	3Ȅ
 Khari Samuel	3EĪ
 Kharisma Tantri Herlina	3E
 Kharis Ralph	3E
-Khari Stephenson	3EFǯ
+Khari Stephenson	3EF
 Kharis Yunichev	3EN
 Kharis Yusupov	3E
-Khariton	3Ȍ
-Chariton|Khariton	3ȇ
+Khariton	3ȉ
+Chariton|Khariton	3Ȅ
 Khariton Agrba	3EU
 Khariton Chavichvily	3W
 Khariton Chebotaryov	3W
@@ -1635,17 +1635,17 @@ Kharittha Sungsaopath	3a
 Khari Wendell McClelland	3m
 Khari Willis	3EĪ
 Khari Wynn	3mu
-Kharkevych	3ȇ
+Kharkevych	3Ȅ
 Kharkhüügiin Bilgüünsaikhan	3EU
 Kharkhüügiin Enkh-Amar	3EU
-Kharlamov	3ȇ
+Kharlamov	3Ȅ
 Kharlampi Savaneli	3hm
 Kharlampiy Kostandi	3p
-Kharlov	3ȇ
+Kharlov	3Ȅ
 Kharlton Belmar	3EFǬ
 Kharma|Kia Stevens	2Eaǰ
 Karma Shedrup Tshering|Kharma Shedrup Tshering	3EF
-Kharms	3ȇ
+Kharms	3Ȅ
 Kharoll-Ann Souffrant	3W
 Kharon Isaev	3p
 Khar Ra	3a
@@ -1659,7 +1659,7 @@ Khary Pierre	3E
 Khary Stockton	3CEFǬ
 Kharyton Berman	3W
 Kharyton Dovhaliuk	3Wc
-Kharytonenko	3ȇ
+Kharytonenko	3Ȅ
 Kharyton Lebid-Yurchyk	3ě
 Khary Wilder	3EĪ
 KHAS	3m
@@ -1677,7 +1677,7 @@ Khasan Bidzhiev	3a
 Khasanbi Taov	3E
 Khasanboy Rakhimov	3E
 Khasan Dzhunidov	3EF
-Khasan Israilov	3Wǵ
+Khasan Israilov	3W
 Khasan Khaliev	3EMU
 Khasan Khalmurzaev	2E
 Khasan Khatsukov	3EF
@@ -1688,7 +1688,7 @@ Khasan Majlimov	3E
 Khasan Mamtov	3CEF
 Khasan Meavahd	3cy
 Khasan Nazar	3Wǵ
-Khasanov	3ȇ
+Khasanov	3Ȅ
 Khasan Turkayev	3c
 Khasay Hasanli	3E
 Khasbaataryn Mergen	3W
@@ -1719,23 +1719,22 @@ Khas-Magomed Gilagayev	3EF
 Khas-Magomed Hadjimuradov	3m
 Khasnor Johan	3ě
 Khaspek	3W
-Khassa Camara	3EFǢǪǯ
+Khassa Camara	3EFǢǪ
 Khassan Baiev	3EWĔ
 Khassaraporn Suta	3E
 Khassimirou Diop	3EFǪ
 Khasta Bayramali	3W
 Khasta Qasim	3Wfmǵ
 Khastyn Jamgan	3EU
-Khasyanova	3ȇ
+Khasyanova	3Ȅ
 Khatai Tabrizi	3W
 Khatanbaatar Magsarjav	3ĝ
-Khatchatour Ketcharetsi	3Wǵ
+Khatchatour Ketcharetsi	3W
 Khatchatour Stepanian	3EV
 Khatchig Der Ghougasian	3W
 Khatchig Mouradian	3W
 Khatchik Vartanov	3E
 Khate Castillo	3EK
-Khaterah Parwani	3ǹ
 Khatere Emadzade	3cly
 Khatereh Asadi|Khatereh Assadi	3a
 Khatereh Hatami	3a
@@ -1743,7 +1742,7 @@ Khatereh Parvaneh	3m
 Khaterinne Medina	3E
 Khathia Bâ	3E
 Khatia Buniatishvili|Jatia Buniatishvili	2mĨ
-Khatia Tchkonia	3EFjǮ
+Khatia Tchkonia	3EFj
 Khatib al-Islam Sadrnejad	3c
 Khaṭīb al-Tamartāshī	3W
 Khaṭīb Badlah	3W
@@ -1776,7 +1775,7 @@ Khatuna Ochiauri	3r
 Khatuna Samnidze	3ě
 Khatuna Skhirtladze	3Ǵ
 Khatuna Tskhadadze	3W
-Khatuntsev	3ȇ
+Khatuntsev	3Ȅ
 Khaty Azian	3a
 Khauserra Aanu	3ę
 Khauv Sieng Veng	3E
@@ -1784,8 +1783,8 @@ Khava Iosifovna Kris	3c
 Khavas-Bautin Mulaev	3E
 Khavazh Aushev	3EF
 Khavazhi Khatsigov	3EU
-Khavn De La Cruz	3WadmĨǵ
-Khavronina	3ȇ
+Khavn De La Cruz	3WadmĨ
+Khavronina	3Ȅ
 Khavtgai Namsrai	3c
 Khawaja Adil Maqbool	3E
 Khawaja Akmal	3a
@@ -1797,7 +1796,7 @@ Khawaja Khuda Bakhsh Multani	3W
 Khawaja Khurshid Anwar	3dm
 Khawaja Muhammad Taqi	3E
 Khawaja Nafay	3E
-Khawaja Noor Muhammad Maharvi	3Wǵ
+Khawaja Noor Muhammad Maharvi	3W
 Khawaja Pervez	3Wmǵ
 Khawaja Riaz Ahmed	3C
 Khawaja Shahudin	3W
@@ -1837,7 +1836,7 @@ Khaydar Alkhanov	3CEF
 Khaydarov Nodir Kadirovich	3c
 Khayele Grober	3Wa
 Khayelihle Shozi	3EFǪ
-Khayem Gildin	3Wǵ
+Khayem Gildin	3W
 Khayim Beyder	3Wǵ
 Khayitjon Alimova	3E
 Khaylan Kearse-Thomas	3EĪ
@@ -1856,7 +1855,6 @@ Khayri Hammad	3W
 Khayri Ramadan	3W
 Khayrisyah Kemal	3aǴ
 Khayriyah Saqqaf	3W
-Khay Sett Thwin	3Ǵ
 Khaythama ibn Sulayman al-Atrabulsi	3Wě
 Khayyam Mirzazade	3m
 Khayyam Mustafazadeh	3OamĀ
@@ -1865,8 +1863,8 @@ Khayyam Sarhadi	3a
 Khayyum	3a
 Khazaal Rahim	3EFǬ
 Khaz'al al-Ka'bi	3f
-Khazal Al-Majidi	3Wcǵ
-Khazanov	3ȇ
+Khazal Al-Majidi	3Wc
+Khazanov	3Ȅ
 Khazan Singh	3W
 Khazar Babazada	3EX
 Khazar Isayev	3E
@@ -1875,12 +1873,12 @@ Khazar Massoumi	3a
 Khazar Vardapetyan	3f
 Khazayi	3Wm
 Khazbi Dzabolov	3W
-Khazbi Kaloyev	3Wǵ
+Khazbi Kaloyev	3W
 Khaz-Bulat Askar-Sarydzha	3s
 Khazbulat Khamkhoyev	3EFg
 Khazhbikar Bokov	3c
 Khazia Hislop	3EG
-Khazin	3ȇ
+Khazin	3Ȅ
 Khazna Bouresly	3W
 Khazret Ashinov	3W
 Khazret Dyshekov	3CEF
@@ -1899,7 +1897,7 @@ Khedrub Shakya Lhawang	3W
 Kheengz	3am
 Kheeston Randall	3EĪ
 Khefil Osseni	3EĪ
-Chegai|Khegai	3ȇ
+Chegai|Khegai	3Ȅ
 Kheibullin Ishmorat Nazir uly	3ě
 K. Heino|Karl Heino	3W
 Kheira-Chaimaa Yahiaoui	3E
@@ -1913,7 +1911,7 @@ Kheira Sadat	3Eī
 Kheireddine Boukhiar	3EFǪ
 Kheireddine Boussouf	3EFgǪ
 Kheireddine Kherris	3CEFǪ
-Kheïreddine Madoui|Kheirredine Madoui	3CEFǪǯ
+Kheïreddine Madoui|Kheirredine Madoui	3CEFǪ
 Kheireddine Rechrouche	3EFǪ
 Kheireddine Selama	3EFǪ
 Kheireddine Toual	3EF
@@ -1921,7 +1919,7 @@ Kheireddine Zarabi	3EFǪ
 Kheiredine Merzougi	3EFǪ
 Kheir El-Din Obeid	3Eī
 Kheirollah Tafreshi Azad	3a
-Kheiron	3adǳ
+Kheiron	3ad
 Khek Khemrin	3EFǬ
 Khela Fana Thwala	3EU
 Khelaram Chakrabarty	3W
@@ -1931,22 +1929,21 @@ Khelifa Bakha	3EFǪ
 Khelifa Bannani	3EFǪ
 Khelifa Belkacem	3m
 Khelifa Benmessaoud	3EFǪ
-Khelifi Ahmed	3Wmǵ
+Khelifi Ahmed	3Wm
 Khelil Haddad	3EĬ
 Khelil Lagha	3EX
 Khellaf Rebbas	3cy
-Khellven	3ǭ
 Khemachart Sukto	3EF
 Khema Elizabeth	3EN
 Khémaïes Ben Ismaïl	3EFǪ
 Khemais Jelassi	3E
 Khemais Khablachi	3EFǪ
-Khemais Labidi	3CEFǪǯ
+Khemais Labidi	3CEFǪ
 Khemais Refai	3EU
 Khemaïs Tarnane	3m
 K. Hemalata	3Ĕ
 Khemani Roberts	3Eī
-Khemanit Jamikorn	3amǴ
+Khemanit Jamikorn	3am
 Khemarak Sereymun	3m
 Khem Birch	3EK
 Khemchand Prakash	3mē
@@ -1963,7 +1960,7 @@ Khem Singh Gill	3cy
 Khem Singh Grewal	3cy
 Khem Son	3EĬ
 Khemtang Paite	3EFǬ
-Khemupsorn Sirisukha	3aǴ
+Khemupsorn Sirisukha	3a
 Khem Veasna	3d
 khenchen palden sherab	3Wf
 Khendjer	2ęǻ
@@ -1974,7 +1971,7 @@ Khenemetneferhedjet I	2ǻ
 Khenemetneferhedjet II	3ǻ
 Khenemetneferhedjet III	3ǻ
 Khengar III of Kutch	3W
-Khenkin	3ȇ
+Khenkin	3Ȅ
 Khen Lampert	3fě
 Khenout	3ǻ
 Khenpo Jigme Puntsok	3W
@@ -2004,12 +2001,12 @@ Khetag Dzobelov	3E
 Khetag Gazyumov	2E
 Khetag Khadartsev	3EF
 Khetag Khinchagov	3E
-Khetag Khosonov	3EFǯ
+Khetag Khosonov	3EF
 Khetag Khugaev	3E
 Khetag Kochiyev	3EF
 Khetag Pliev	3E
 Khetag Tsabolov	3E
-Khetam Abuawad	3EamǴ
+Khetam Abuawad	3Eam
 Kheta Ram	3Eī
 Kheti V	3ę
 Kheti VI|Nebkaure Khety	2ęǻ
@@ -2052,18 +2049,18 @@ Khigh Dhiegh	3a
 Khijir Hayat Khan	3Wad
 Khikar Barsegyan	3ě
 Khikmatillokh Turaev	3E
-Khikmat Khashimov	3EFǬǯ
+Khikmat Khashimov	3EFǬ
 Khilkhil Kazi	3m
 Khilola Ortikboeva	3E
 Khil Raj Regmi	2Ǻ
-Khim Borey	3EFǬǮ
+Khim Borey	3EFǬ
 Khimi Abnen	3E
 Khim Iglupas	3ET
 Khimo Gumatay	3m
 Khim Samon	3E
 Khin Aung Myint	3ĝ
 Khin Aye	3E
-Khinchin	3ȇ
+Khinchin	3Ȅ
 Khine Hnin Wai	3am
 Khine Mon Mon Kyaw	3cy
 Khine Thin Kyi	3a
@@ -2074,7 +2071,7 @@ Khin Khin Gyi	3Ĕ
 Khin Khin Htoo	3W
 Khin Khin Htwe	3Eī
 Khin Khin Nu	3a
-Khin Lay Nwe	3aǴ
+Khin Lay Nwe	3a
 Khin Marlar Tun	3EFjǬ
 Khin Mar Myint	3cy
 Khin Mar Yi	3cy
@@ -2116,7 +2113,7 @@ Khir Rahman	3Wadm
 Khiru Soeun	3EU
 Khirye Tyler	3m
 Khiry Robinson	3EĪ
-Khiry Shelton	3EFǬǮ
+Khiry Shelton	3EFǬ
 Khisa Khin	3Ǵ
 Khishigbaatar Bayasgalan	3EX
 Khishigbatyn Erdenet-Od	3E
@@ -2142,25 +2139,25 @@ Khizer Hayat	3E
 Khizmet Abdullin	3Wǵ
 Khizra Rasheed	3E
 Hizri Amirkhanov|Khizri Amirkhanov	3cě
-Khizriev	3ȇ
-Khlebnikov	3ȇ
+Khizriev	3Ȅ
+Khlebnikov	3Ȅ
 Khleif Ayyat	3E
 Khleo Thomas	3Ram
-Khlestov	3ȇ
-Khlevnyuk	3ȇ
+Khlestov	3Ȅ
+Khlevnyuk	3Ȅ
 Khlid Qayyum	3E
 Khloe Chu	3m
-Khloé Kardashian	1WaeǴǷ
+Khloé Kardashian	1Wae
 Khlood Al-Mualla	3Wǵ
-Khlynov	3ȇ
+Khlynov	3Ȅ
 Khlyst	3m
-Khlystov	3ȇ
-Khmeletskyj	3ȇ
-Khmelnytskyi	3ȇ
+Khlystov	3Ȅ
+Khmeletskyj	3Ȅ
+Khmelnytskyi	3Ȅ
 Khmelnytskyi Oleksandr Anatoliyovych	3p
-Khmil	3ȇ
+Khmil	3Ȅ
 Khmori House	3EĪ
-Khmylev	3ȇ
+Khmylev	3Ȅ
 Khnata Bennouna	3W
 Khnko Aper	3WĴ
 Khnumhotep I	3ǻ
@@ -2184,19 +2181,19 @@ Khodadad Jalali	3d
 Khodadad Mirza Farman Farmaian	3ě
 Khodadad Rezakhani	3ě
 Khoda Dad Zahir	3C
-Khodchenko	3ȇ
+Khodchenko	3Ȅ
 Khodeja Khatun	3W
 Khoder Hadi	3W
 Khoder Kaddour	3EFǬ
 Khodi	33amĀ
 Khodidas Parmar	3p
 Khodor Alaywan	3E
-Khodotov	3ȇ
+Khodotov	3Ȅ
 Khodr Alama	3m
 Khodr Bechara	3E
 Khodr Salame	3EFǬ
-Khodus	3ȇ
-Khodynsky	3ȇ
+Khodus	3Ȅ
+Khodynsky	3Ȅ
 Hojadurdý Narlyýew|Khodzha Durdy Narliyev	3ad
 Khodzhakuli Narliev	3ad
 Khoe Trima Nio	3W
@@ -2219,42 +2216,42 @@ Khojamquli Bek Balkhi	3c
 Khojawahid Zahedi	3E
 Khojiakbar Alijonov	3EFǬ
 Khoji Kafir	3W
-Khojimat Erkinov	3EFǬǯ
+Khojimat Erkinov	3EFǬ
 Kho Khiem Bing	3p
 Khokh Khugaev	3E
-Chochlowa|Khokhlova	3ȇ
+Chochlowa|Khokhlova	3Ȅ
 Khokok Roniarto	3EFǬ
 Khold	2m
 Kholebeatz	3m
 Liang Ie Kho|Kho Liang Ie	3s
 Kholida Dadaboeva	3EFjǬ
 Kholidi Asadil Alam	3a
-Kholikov	3ȇ
-Kholina	3ȇ
-Kholkin	3ȇ
+Kholikov	3Ȅ
+Kholina	3Ȅ
+Kholkin	3Ȅ
 Kholmurod Nazarov	3EF
 Kholod Ahmed	3E
 Kholod Saghir	3W
-Kholosa Biyana	3CEFjǪǯ
+Kholosa Biyana	3CEFjǪ
 Kholoud Hussain	3E
-Kholov	3ȇ
+Kholov	3Ȅ
 Kholova Fotima	3E
-Kholstov	3ȇ
-Khoma	3mȇ
+Kholstov	3Ȅ
+Khoma	3mȄ
 Khomad Suharto	3EFǬ
 Khomaidi	3EFǬ
 Khoma Semenenko	3m
-Khomenko	3ȇ
+Khomenko	3Ȅ
 KhoMha	3m
 Khomkrit Treewimon	3ad
 Khom Ratanakmony	3E
 Khomthuan Khanthanu	3W
-Khomutov	3ȇ
-Khomyak	3ȇ
-Khomyakov	3ȇ
-Khomyakova	3ȇ
-Khomych	3ȇ
-Khomyshyn	3ȇ
+Khomutov	3Ȅ
+Khomyak	3Ȅ
+Khomyakov	3Ȅ
+Khomyakova	3Ȅ
+Khomych	3Ȅ
+Khomyshyn	3Ȅ
 Khondakar Ashraf Hossain	3Wǵ
 Khondaker Hasibul Kabir	3r
 Khondokar Sirajul Haque|Khondaker Sirajul Huq	3W
@@ -2264,7 +2261,7 @@ Khondokar Faruk Ahmed	3m
 Khonekeo Vongmaneechanh	3EF
 Khonesavanh Keonuchanh	3EF
 Khonesavanh Sihavong	3EF
-Khòng	3Ȉ
+Khòng	3ȅ
 Khongkapan Saengsuriya	3a
 Khổng Minh Gia Bảo	3EFǬ
 Khổng Mỹ Phượng	3E
@@ -2308,7 +2305,7 @@ Khoren Mikayelian	3mu
 Khoren Oganesyan|Khoren Oganesian	2CEFǯ
 Khoren Papoyan	3E
 Khoren Pogosyan	3c
-Khoren Stepane	3Wǵ
+Khoren Stepane	3W
 Khoren Ter-Harutyun	3ps
 Khori Bennett	3EF
 Khori Dastoor	3Om
@@ -2321,8 +2318,8 @@ Khorlooghiyn Munkhbayar	3cy
 Khorloogiin Bayanmönkh	3E
 Khorloogiin Urtnassan	3Om
 Khorm Farid	3d
-Khorolets	3ȇ
-Khorosh	3ȇ
+Khorolets	3Ȅ
+Khorosh	3Ȅ
 Khors	3m
 Khorshed Alam	3ě
 Khorta	3m
@@ -2333,10 +2330,9 @@ Khoshbakht Yusifzadeh	3c
 Khoshi Mahtab	3m
 Khoshnur Alamgir	3Wǵ
 Khosi Mokhesi	3EN
-Khosi Ngema	3amǴ
+Khosi Ngema	3am
 Kho Sin-Kie	3ET
 Khosit Phetpradab	3E
-Khosi Twala	3ǲǴ
 Khosiyat Qosimova	3cl
 Kho Sock Ling	3m
 Khosravy Mahdi	3c
@@ -2383,9 +2379,9 @@ Khosrow Shojazadeh	3ad
 Khosrow Sinai	3dm
 Cosroes-Izdegerdes|Khosrow-Yazdegerd	3ǻ
 Kho Taichi	3Eĭ
-Khotan Fernández	3aǴ
+Khotan Fernández	3a
 Khotin	3m
-Khotkevych	3ȇ
+Khotkevych	3Ȅ
 Khoto Sesinyi	3EFǪ
 Khotsa Namsaraev	3W
 Khotso Malope	3EF
@@ -2402,7 +2398,7 @@ Khouloud Mansy	3E
 Khouloud Mefteh	3EK
 Khouloud Ournani	3EFjǪ
 Khouma Babacar	2EFǪǮ
-Khoun Laboravy	3EFǬǮ
+Khoun Laboravy	3EFǬ
 Khounsombath Phommaxay	3EF
 Khoury Diagne	3Eī
 Khoussein Ismailov	3E
@@ -2412,12 +2408,12 @@ Khozy Rizal	3d
 Kh. Pėrlėė	3W
 KH-R	3m
 Khrabrina Khrabrova	3EG
-Khramov	3ȇ
-Khramtsov	3ȇ
-Khrapko	3ȇ
-Khraplyvyi	3ȇ
+Khramov	3Ȅ
+Khramtsov	3Ȅ
+Khrapko	3Ȅ
+Khraplyvyi	3Ȅ
 Khreem Smith	3EĪ
-Khrenov	3ȇ
+Khrenov	3Ȅ
 Khrielie-ü Kire	3Ĕ
 Khrievitso Kense	3E
 Khrisanf Khersonsky	3W
@@ -2429,7 +2425,7 @@ Khriska Peycheva	3EN
 Khrisna Mukti	3am
 Khris Riddick-Tynes	3m
 Khristapor Tapaltsyan	3W
-Khristenko	3ȇ
+Khristenko	3Ȅ
 Khristian Boyd	3EĪ
 Khristian Curtis	3EĮ
 Khristian Ivanov	3EG
@@ -2454,7 +2450,7 @@ Khristo Dabovski	3c
 Khristo Daskalov	3cy
 Khristodoulos Katsinioridis	3E
 Khristo Etropolski	3E
-Khristofor	3Ȍ
+Khristofor	3ȉ
 Khristofor Georgiyevich Shaposhnikov	3cy
 Khristoforos Karolou	3E
 Khristofor Petrosyants	3EF
@@ -2476,7 +2472,7 @@ Hristo Markov|Khristo Markov	2EFī
 Khristo Plachkov	3E
 Khristo Poshtakov	3W
 Khristo P. Todorov	3f
-Khristo Radevski	3WĴǵ
+Khristo Radevski	3WĴ
 Khristos Bonas	3E
 Khristos Garefis|Christos Garefis	3EN
 Khristo Shopov	3E
@@ -2496,20 +2492,19 @@ Khristo Vodenicharov	3E
 Khristo Zhelev	3ES
 Khris Vaughn	3EĪ
 Khrome	3m
-Khromykh	3ȇ
+Khromykh	3Ȅ
 Khrua In Khong	3p
-Khrulyov	3ȇ
-Khrushchyov	3ȇ
+Khrulyov	3Ȅ
+Khrushchyov	3Ȅ
 Khrys	3clt
 Khrysantho de Avelar Muniz	3ĳ
 Khrysis	3Rm
 Khryss Adalia	3d
 Khrystofor Baranovsky	3ĳ
-Khrystych	3ȇ
+Khrystych	3Ȅ
 Khrystyna Alchevska	3Wǵ
 Khrystyna Bereza	3E
 Khrystyna Bodnarchuk	3p
-Khrystyna Cherneha	3Ǵ
 Khrystyna Daletska	3Om
 Khrystyna Deylyk	3a
 Khrystyna Diezhkina	3EV
@@ -2540,7 +2535,7 @@ Khrystyna Vozniak	3ET
 Khrystyna Yudkina	3Eī
 Khrystyna-Zoryana Demko	3E
 Khrystyne Haje	3aǷ
-Khrzhanovsky	3ȇ
+Khrzhanovsky	3Ȅ
 Khsar Gassiev	3p
 K. H. Scheer	3W
 K. H. Türk|K.H. Tuerk	3ps
@@ -2551,8 +2546,8 @@ Khuất Hữu Long	3EFǬ
 Khuất Phương Anh	3E
 Khuất Thị Hào	3E
 Khuất Văn Khang	3EFǬ
-Khubov	3ȇ
-Khúc|Qu	3Ȉ
+Khubov	3Ȅ
+Khúc|Qu	3ȅ
 Khuc Lieu Chau	3E
 Khuda Bakhsh	3EFě
 Khudaberdy Khaliqnazarov	3Wě
@@ -2563,14 +2558,14 @@ Khuda Muyaba	3EFǪ
 Khudhir Zalata	3E
 Khudhor Ali	3EF
 Khudiram Das	3W
-Khudobin	3ȇ
+Khudobin	3Ȅ
 Khudoyarov dinasty	3p
 Khudoynazar Asozoda	3c
 Khudoyor Yusufbekov	3cy
 Khudu Mammadov	3c
-Khudyakov	3ȇ
+Khudyakov	3Ȅ
 Khudyakov Yury Fedorovich	3r
-Khuen	3ȇ
+Khuen	3Ȅ
 Khuensit Suwanwatthaki	3a
 Khufukhaf I	3ǻ
 Khui	3ęǻ
@@ -2620,7 +2615,7 @@ Khunu Lama Tenzin Gyaltsen	3W
 Khun Wichitmatra	3Wdm
 Khunying Thongtip Ratanarat	3cl
 Khunying Yai Damrongthammasan	3W
-Khương	3Ȉ
+Khương	3ȅ
 Khương Hữu Dụng	3W
 Khương Mễ	3d
 Khương Ngọc	3am
@@ -2633,7 +2628,7 @@ Khuraman Gasimova	3Om
 Khuraman Ismayilova	3W
 Khurelbaatar Khash Erdene	3E
 Khürelbaataryn Enkhtuya	3E
-Khurelbaataryn Tsend-Ayush	3EFǯ
+Khurelbaataryn Tsend-Ayush	3EF
 Khürelkhüügiin Bolortuyaa	3E
 Ukhnaagiin Khürelsükh|Khurelsukh Ukhnaa	2Ǻ
 Khurgulek Kongar	3a
@@ -2657,7 +2652,7 @@ Khurshed Beknazarov	3EF
 Khurshed Hasanov	3EU
 Khurshed Kakhorov	3EM
 Khurshed Karimov	3c
-Khurshed Makhmudov	3CEFǬǯ
+Khurshed Makhmudov	3CEFǬ
 Khurshed Mustafoev	3a
 Khurshed Rakhimov	3EFǬ
 Khursheed Ahmad	3m
@@ -2694,7 +2689,7 @@ Khursid Giyosov	3EFǬ
 Xösäyen Ğizzätullin|Khusain Gizatullin	3cy
 Khusain Kudashev	3a
 Khusan Baimetov	3EFǬ
-Khusayin Norchaev	3EFǬǮ
+Khusayin Norchaev	3EFǬ
 Khusein Askhabov	3E
 Khusein Khaliev	3EMU
 Khusen Andrukhayev	3Wǵ
@@ -2702,7 +2697,7 @@ Khusen Khalmurzaev	3E
 Khuseyn Baysangurov	3EU
 Khuseyn Mukhtarov	3Om
 Khuseyn Nurmatov	3EF
-Khuseynov	3ȇ
+Khuseynov	3Ȅ
 Khuseyn Tovkuev	3a
 Khushali Kumar	3ae
 Khushal Khan Gunsamundra	3m
@@ -2721,7 +2716,7 @@ Khushbu Thakkar	3a
 Khushdil Khan	3ĝ
 Khushdil Shah	3E
 Khu Sherab Tsöndrü	3W
-Khushhal Khan	3amǴ
+Khushhal Khan	3am
 Khushi Bharadwaj	3a
 Khushi Dubey	3a
 Khushi Hajare	3a
@@ -2747,14 +2742,14 @@ Khusnul Yuli	3EFǬ
 Khusrau Mirza	3ĝ
 Khusrau Shah Kokultash	3ĝ
 Khusravkhon Rakhimov	3EU
-Khusrav Toirov	3EFǬǯ
+Khusrav Toirov	3EFǬ
 Khusugtun	3m
 Khuta Berulava	3W
 Chuta Dschopua|Khuta Dzhopua	3a
 Khuta Gagua	3Wǵ
 Khutha Mchunu	3E
 Khut?hemet...	3ę
-Khutsiev	3ȇ
+Khutsiev	3Ȅ
 Khutulun	2E
 Khuwaiter Al-Dhaheri	3EN
 Khuwaled Al-Harthi	3E
@@ -2773,8 +2768,8 @@ Khvicha Kvaratskhelia	1Ǯǯ
 Khvicha Maghlakelidze	3mu
 Khvicha Supatashvili	3EX
 Khvicha Tsopurashvili	3E
-Khvostenko	3ȇ
-Khvostov	3ȇ
+Khvostenko	3Ȅ
+Khvostov	3Ȅ
 Khvostova Taisia Vyacheslavivna	3a
 Khvtiso Gogochuri	3Qf
 Khvtiso Imerlishvili	3W
@@ -2782,7 +2777,7 @@ Khvtiso Mindodauri	3W
 Khwairakpam Bishwamittra	3d
 Khwairakpam Chaoba	3W
 Khwaja Abdul Hamied	3Ğ
-Khwaja Abdullah Ansari	2Wǵ
+Khwaja Abdullah Ansari	2W
 Khwaja Ahmad Abbas	2Wd
 Khwaja Ahsanullah	3W
 Khwaja ‛Ali	3p
@@ -2831,7 +2826,7 @@ Khyenrab Norbu	3WcĔ
 Khyenrab Yonten Gyatso	3W
 Khyentse Norbu	2Wad
 Khyiris Tonga	3EĪ
-Khylchuk	3ȇ
+Khylchuk	3Ȅ
 Khyle Marshall	3EK
 Kyhlem Progella|Khylem Progella	3EV
 Khylin Rhambo	3a
@@ -2843,10 +2838,10 @@ Khyril Muhymeen	3EFǬ
 Khyri Thomas	3EK
 Khyri Thornton	3EĪ
 Khyrunnisa A.	3WĴ
-Khytriak	3ȇ
+Khytriak	3Ȅ
 Khyungpo Lhepa Shyönnu Sönam	3W
 Khyungpo Neljor	3W
 Khyungtsangpa Yeshe Lama	3W
 Khyva St. Albans	3a
-Khyzyr Appayev	3EFǯ
+Khyzyr Appayev	3EF
 K.H. Zubair Umar al-Jailani	3c

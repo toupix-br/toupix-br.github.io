@@ -1,6 +1,6 @@
 David Eade	3ES
 David Eadie	3E
-Davide Adorni	3EFǤǭ
+Davide Adorni	3EFǤ
 David Eady	3d
 Davide Agazzi	3EFǤ
 Davide Ageno	3mu
@@ -20,7 +20,7 @@ Davide Antonio Fossati	3p
 Davide Anzaghi	3mĨ
 Davide Appollonio	3EĬ
 David Apter|David E. Apter	3ě
-David Earl	1amĨǳ
+David Earl	1amĨ
 David Earle Johnson	3m
 David Earl Mattern	3hm
 David Early	3a
@@ -38,7 +38,7 @@ David Eaton	2EFGhm
 Davide Badano	3cy
 Davide Bagnacani	3EFgǝǤ
 Davide Baiardo	3EN
-Davide Baiocco	3EFǒǤǯ
+Davide Baiocco	3EFǒǤ
 Davide Bais	3EĬ
 Davide Baldaccini	3EĬ
 Davide Balestrero	3EFǤ
@@ -51,7 +51,7 @@ Davide Barba	3Ĕ
 Davide Barbieri	3m
 David E. Barclay	3Wě
 Davide Barilli	3W
-Davide Bariti	3EFǝǤǯ
+Davide Bariti	3EFǝǤ
 Davide Barletti	3d
 David E. Barrett	3ct
 Davide Bartesaghi	3EFǤǭ
@@ -76,7 +76,7 @@ Davide Bertolotti	3Wěǵ
 Davide Bertolucci	3EFǤ
 Davide Bertoncini	3EFǤ
 Davide Besso	3ct
-Davide Bettella	3EFǗǤǭ
+Davide Bettella	3EFǗǤ
 Davide Bianchetti	3E
 Davide Bianchi	3EFKǤ
 Davide Bieri	3E
@@ -126,7 +126,7 @@ Davide Calabria	2EFǤ
 Davide Calandra	3s
 Davide Calgaro	3a
 Davide Calì	3WĴ
-Davide Callà	3CEFǯ
+Davide Callà	3CEF
 Davide Camarrone	3W
 Davide Campana	3E
 Davide Campi	3p
@@ -238,7 +238,7 @@ Davide Di Francesco	3EFǤ
 Davide Di Franco	3cy
 Davide Di Gennaro	2EFǑǝǤǮǯ
 Davide Dileo	3Wm
-Davide Di Molfetta	3EFǑǤǮ
+Davide Di Molfetta	3EFǑǤ
 Davide Dionigi	3CEFǑǝǤ
 Davide Di Pasquale	3EFǤ
 Davide Di Quinzio	3EFǤ
@@ -270,7 +270,7 @@ David Edward Hughes	1cm
 David Edward Jackson	1Q
 David Edward Johnson|David Johnson	1CEFǐǙǥǮ
 David E. Pritchard|David Edward Pritchard	3c
-David Edwards	1EFKSTacdmuĪĬĭǯǶ
+David Edwards	1EFKSTacdmuĪĬĭǯ
 David Edward Serella	3EF
 David Edwin Coombe	3cy
 David Edwin Harrell	3ě
@@ -298,7 +298,7 @@ David Efimovich Zagoskin	3p
 David Efird	3f
 Davide Fiscon	3EV
 David E. Folsom	3Q
-Davide Fontolan	3CEFǗǤǯ
+Davide Fontolan	3CEFǗǤ
 Davide Fore	3EP
 Davide Formisano	3m
 Davide Formolo	2EĬ
@@ -317,7 +317,7 @@ David Egan	3EFmķǬ
 Davide Garbolino	3a
 Davide Gardini	3EV
 Davide Garruti	3EK
-Davide Gavazzi	3EFǑǤǯ
+Davide Gavazzi	3EFǑǤ
 David Egbo	3EFǪ
 David Eger	3Eĭ
 David Egerton	3E
@@ -472,7 +472,7 @@ Davide Malacarne	3EĬ
 Davide Maldi	3d
 Davide Manarelli	3EFǤ
 Davide Manassero	3EV
-Davide Mandelli	3EFǤǭ
+Davide Mandelli	3EFǤ
 Davide Mandorlini	3EFǤ
 Davide Manenti	3E
 Davide Mansi	3EFǤ
@@ -487,7 +487,7 @@ Davide Marchini	3CEFǤ
 Davide Marengo	3d
 Davide Marfella	3EFgǤ
 Davide Maria Bonacina Paglia	3E
-Davide Mariani	3EFǯ
+Davide Mariani	3EF
 Davide Maria Regazzoni	3W
 Davide Marotta	3a
 Davide Marotti	3EX
@@ -550,9 +550,9 @@ Davide Moretti	3EFKǤ
 Davide Moretto	3EFǦ
 Davide Morganti	3W
 Davide Morgese	3EV
-Davide Moro	3EFǤǯ
+Davide Moro	3EFǤ
 Davide Morosinotto	3W
-Davide Moscardelli	3EFǤǮ
+Davide Moscardelli	3EFǤ
 Davide Mosconi	3m
 Davide Motaran	3E
 David Empringham	3EP
@@ -626,7 +626,7 @@ Davide Pisani	3cy
 Davide Pizzoli	3EP
 Davide Plebani	3EĬ
 Davide Popșa	3EFǤ
-Davide Possanzini	3CEFǤǮ
+Davide Possanzini	3CEFǤ
 David E. Postle	3r
 David E. Potter	3Ğ
 David Eppstein	3ct
@@ -723,7 +723,7 @@ Davide Sciuto	3W
 David Escobar	3WĴ
 David Escobar-Prieto	3cy
 David Escors	3cy
-Davidescu	3ȇ
+Davidescu	3Ȅ
 David Esdaille	3EF
 David Sellers|David E. Sellers	3r
 Davide Seminara	3EFǤ
@@ -735,7 +735,7 @@ Davide Sibilia	3EFǤ
 Davide Silvestri	3EaĬ
 David Esimbekov	3EFǬ
 Davide Simoncelli	3E
-Davide Simoncini	3EFǭ
+Davide Simoncini	3EF
 Davide Simonetta	3m
 Davide Simon Mazzoli	3W
 Davide Sinigaglia	3EFǗǤ
@@ -748,7 +748,7 @@ David Espinoza Torrico	3ě
 David Esquer	3EĮ
 Davide Squillace	3Dm
 David Essenhigh	3E
-David Essex	3amķǾ
+David Essex	3amķ
 David Essig	3m
 David Estal Herrero	3r
 David Estañol i Martells	3m
@@ -761,10 +761,10 @@ David Esteva	3EFǫ
 Davide Stirpe	3EP
 David M. Estlund|David Estlund	3f
 David Estoppey	3p
-David Estrada	3EFUǫǬǮ
+David Estrada	3EFUǫǬ
 David E. Stuart	1Wcě
 Davide Stucchi	3s
-Davide Succi	3EFǑǤǮ
+Davide Succi	3EFǑǤ
 Davide Summaria	3m
 David E. Sweet	3c
 Davide Tagliapetra	3m
@@ -797,7 +797,7 @@ Davide Tortella	3EĬ
 Davide Tortorella	3W
 Davide Tovo	3EV
 David E. Trilling	3c
-Davide Tucci	3aǴ
+Davide Tucci	3a
 David Etxebarria	3EĬ
 Davide Ubaldi	3cy
 Davide Uccellari	3E
@@ -838,10 +838,10 @@ David Ewemade	3EF
 David Ewert	3W
 David E. Weston	3c
 David E. Willard	3cy
-David Williams|David E. Williams	1CEFWcfgmrtuĀĔĚěĪĬǬǴ
+David Williams|David E. Williams	1CEFWcfgmrtuĀĔĚěĪĬǬ
 David Ewing Duncan	3W
 Davide Xamin	3EFǤ
-Davide Xausa	3EFǬǮ
+Davide Xausa	3EFǬ
 David Exner	3s
 David Eyges	3mĀ
 David Eyres	3CEF
@@ -854,7 +854,7 @@ Davide Zappacosta	2EFǕǝǤǭ
 Davide Zappella	3EFǤ
 David Ezeh	3EF
 Davide Zilli	3m
-Davide Zoboli	3EFǤǭ
+Davide Zoboli	3EFǤ
 Davide Zomer	3EFgǤ
 Mehmet Okonsar|David Ezra Okonşar	3mĨ
 David Ezra Stein	3W

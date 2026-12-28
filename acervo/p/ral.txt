@@ -3,7 +3,7 @@ Ralana	3Ddm
 R. Alan King	1W
 Ralcy Husted Bell	3Ĕ
 Ral Donner	3m
-Ralea	3ȇ
+Ralea	3Ȅ
 Rale Cajic	3m
 R. Alec Knight	3cy
 Raleek Brown	3EĪ
@@ -30,7 +30,7 @@ Ralek Gracie	3AEM
 Ralekoti Mokhahlane	3EFǪ
 Rale Micic	3mĀ
 Ralen Goforth	3EĪ
-Ralé Rašić	3CEFǬǭ
+Ralé Rašić	3CEFǬ
 R. A. Lewcock	3r
 Ralf	3ą
 Ralf Ackermann	3EF
@@ -183,7 +183,7 @@ Ralf H. Anken	3cy
 Ralf Hantschke	3E
 Ralf Harolde	3a
 Ralf Haub	3EFǣ
-Ralf Hauptmann	3EFǣǭ
+Ralf Hauptmann	3EFǣ
 Ralf H. Dorweiler	3W
 Ralf Heck	3EF
 Ralf Heckmann	3cy
@@ -234,7 +234,6 @@ Ralf J. Spatzier	3ct
 Ralf Junkerjürgen	3W
 Ralf-Jürgen Lehmann	3p
 Ralf Jurszo	3p
-Ralf Kabelka	3ǳ
 Ralf Kage	3EF
 Ralf Kaldenhoff	3cy
 Ralf Kapschack	3ě
@@ -304,7 +303,7 @@ Ralf Lindermann	3a
 Ralf Lisch	3f
 Ralf Littke	3c
 Ralf Little	3EFa
-Ralf Loose	3CEFǜǣǭ
+Ralf Loose	3CEFǜǣ
 Ralf Lübke	3Eī
 Ralf Ludwig	3c
 Ralf Lyding	3E
@@ -322,7 +321,7 @@ Ralf Metzler	3c
 Ralf Meutgens	3EWĬ
 Ralf Meyer	3W
 Ralf Mielke	3m
-Ralf Minge	3CEFǣǮ
+Ralf Minge	3CEFǣ
 Ralf Moebius|Rolf Moebius	3a
 Ralf Moeller	2ENa
 Ralf Mojsiejenko	3EĪ
@@ -356,7 +355,7 @@ Ralf Patrick Häusle	3E
 Ralf Paulsen	3m
 Ralf P. Brandes	3cy
 Ralf Pedersen	3EF
-Ralf Peter	3EFmǣȏ
+Ralf Peter	3EFmǣȌ
 Ralf-Peter Brinkmann	3mĨ
 Ralf-Peter Fuchs	3m
 Ralf-Peter Hemmann	3EG
@@ -374,7 +373,7 @@ Ralf Popken	3Ohm
 Ralf Pretzsch	3EFǣ
 Ralf Quabeck	3EFǣ
 Ralf Quest	3EFǣ
-Ralf-Rainer	3ȏ
+Ralf-Rainer	3Ȍ
 Ralf-Rainer Hübner	3mĀħ
 Ralf-Rainer Odenwald	3p
 Ralf-Rainer Rygulla	3W
@@ -421,13 +420,13 @@ Ralf Schenk	3W
 Ralf Scherbaum	3EFgǣ
 Ralf Schermuly	3am
 Ralf Scherrer	3p
-Ralf Schlatter	3Wǳ
+Ralf Schlatter	3W
 Ralf Schlösser	3EFaǣ
 Ralf Schmerberg	3d
 Ralf Schmid	3hmĀĨ
 Ralf Schmidt	3EFĬǣ
 Ralf Schmitt	3EFǣ
-Ralf Schmitz	3Wamǳ
+Ralf Schmitz	3Wam
 Ralf Schneider	2EFǣ
 Ralf Schoene	3EX
 Ralf Schreiner	3E
@@ -445,11 +444,10 @@ Ralfs Džeriņš	3EF
 Ralf Seeger	3Ea
 Ralf Seifert	3E
 Ralfs Eilands	3m
-Ralf Senkel	3ǳ
 Ralf Seppelt	3ct
-Ralf Seuntjens	3EFǩǮ
+Ralf Seuntjens	3EFǩ
 Ralfs Grīnbergs	3E
-Ralf Sievers	3CEFǣǯ
+Ralf Sievers	3CEFǣ
 Ralfs Jansons	3EK
 Ralf Sjöberg	3EF
 Ralf Socher	3E
@@ -473,7 +471,7 @@ Ralf Stieg	3E
 Ralf Stoecker	3f
 Ralf Stöhr	3c
 Ralf Strackbein	3W
-Ralf Sträßer	3CEFǣǮ
+Ralf Sträßer	3CEFǣ
 Ralf Streuf	3m
 Ralf Strogies	3EFǣ
 Ralf Sturm	3EFǣ
@@ -510,7 +508,7 @@ Ralf Wadephul	3mĨ
 Ralf Wagner	3EFěǣ
 Ralf Waldmann	3EP
 Ralf Waldner	3m
-Ralf Weber	3EFǣǯ
+Ralf Weber	3EFǣ
 Ralf Wegner	3a
 Ralf Weikert	3hm
 Ralf Wengenmayr	3mēĨ
@@ -538,7 +536,6 @@ Ralf Zils	3EFǣ
 Ralf Zimmermann	3EFǣ
 Ralf Zumdick	3CEFgǣ
 Ralf Zwitser	3E
-Ralina Arabova	3Ǵ
 Ralina Doshkova	3EV
 Rali Nanda	3a
 Raline Shah	3a
@@ -548,7 +545,7 @@ Ralitsa Angelova	3m
 Ralitsa Dimitrova	3d
 Ralitsa Galeva	3E
 Ralitsa Gencheva	3E
-Ralitsa Ivanova	3EǴ
+Ralitsa Ivanova	3E
 Ralitsa Kovacheva-Bezhan	3a
 Ralitsa Mileva	3EG
 Ralitsa Mircheva	3E
@@ -573,7 +570,7 @@ Rallou Karatza	3a
 Rally Tissera	3E
 Ralna English	3m
 Ra Lotsawa Dorje Drag	3W
-Ralph	3mȏ
+Ralph	3mȌ
 Ralph Abercrombie	3E
 Hon. Ralph Abercromby|Ralph Abercromby	3c
 Ralph John Abercromby|Ralph Abercromby	2ĝ
@@ -595,7 +592,7 @@ Ralph Alan Cohen	1W
 Ralph Albert Blakelock	3p
 Ralph Alderson	3E
 Ralph Alessi	3mĀ
-Ralph A. Lewin	3Wcyǵ
+Ralph A. Lewin	3Wcy
 Ralph Alexander Neumüller	3mu
 Ralph Alger Bagnold	3Qc
 Ralph Allen	1EFWp
@@ -624,7 +621,7 @@ Ralph Archbold	3a
 Ralph Arliss	3a
 Ralph Arlyck	3d
 Ralph Arnold	1Wcp
-Ralph Arthur Roberts	1Wadmēǳ
+Ralph Arthur Roberts	1Wadmē
 Ralph A. Sawyer	3c
 Ralph Augustus Benson	3E
 Ralph Augustus Roberts	3ct
@@ -654,7 +651,7 @@ Ralph Baruch	3Ğ
 Ralph Bass	3mĀ
 Ralph Batchelor	3cy
 Ralph Bates	3Wa
-Ralph Bathurst	3WĔǵ
+Ralph Bathurst	3WĔ
 Ralph Baum	3d
 Ralph B. Bencker	3r
 Ralph B. D'Agostino Sr.	3ct
@@ -709,7 +706,7 @@ Ralph Boulton	3EF
 Ralph Bowen	3mĀ
 Ralph Bowman	3E
 Ralph Branca	3EaĮ
-Ralph Brand	3CEFǙǮ
+Ralph Brand	3CEFǙ
 Ralph Brett	3EF
 Ralph Brewster	3Wm
 Ralph Breyer|Ralph Theodore Breyer	3EN
@@ -783,7 +780,7 @@ Ralph Chesnauskas	3EĪ
 Ralph Chesse	3aps
 Ralph Cheyney	3W
 Ralph Christensen	3W
-Ralph Chubb	3Wpǵ
+Ralph Chubb	3Wp
 Ralph Churchfield	3EK
 Ralph Churton	3W
 Ralph Cindrich	3EĪ
@@ -903,7 +900,7 @@ Ralph E. DeCamp	3p
 Ralph E. Droms	3c
 Ralph Edward Brooks	3cy
 Ralph Edward Dodge	3W
-Ralph Edwards	1EaĮǶ
+Ralph Edwards	1EaĮ
 Ralph Egidy	3ĝ
 Ralph Gomory|Ralph E. Gomory	3ct
 Ralph E. Haines Jr.	3ĝ
@@ -1186,7 +1183,7 @@ Ralph J. Totten|Ralph James Totten	3p
 Ralph James Wickel	3ET
 Ralph Jarvis	3EĪ
 Ralph J. Boettner	3ad
-Ralph Jean-Louis	3CEFǪǯ
+Ralph Jean-Louis	3CEFǪ
 Ralph Jecha	3EĪ
 Ralph Jefferson|Ralph Tennyson Jefferson	3EĮ
 Ralph Jessen	3ě
@@ -1439,7 +1436,7 @@ Ralph N. Baldwin	3E
 Ralph Neas	3W
 Ralph Neely	3EĪ
 Ralph Neininger	3ct
-Ralph Nelson	1EadĪǶ
+Ralph Nelson	1EadĪ
 Ralph Nelson Elliott	3ěǽ
 Ralph Neubert	3mĨ
 Ralph Neuhäuser	3c
@@ -1527,7 +1524,7 @@ Ralph Porter	3s
 Ralph Pratt	31E
 Ralph Prendergast	3EF
 Raphael Mozes Prins|Ralph Prins	3ap
-Ralph Priso	3EFǬǯ
+Ralph Priso	3EFǬ
 Ralph Probst	3EFǣ
 Ralph Prosper	3a
 Ralph Prouton	3EF
@@ -1593,7 +1590,6 @@ Ralph Ruffell	3EFg
 Ralph Rumney	3p
 Ralph Rute|Ralph Ruthe	3m
 Ralph Ruthstrom	3EĪ
-Ralph Sadler	3ǹ
 Ralph Sählbrandt	3a
 Ralph Salaway	3W
 Ralph Salerno	3W
@@ -1684,7 +1680,7 @@ Ralph Stanley	1m
 Ralph Stanley II	1mu
 Ralph Starr	3Eī
 Ralph Staten	3EĪ
-Ralph Staub	3EWadĪǶ
+Ralph Staub	3EWadĪ
 Ralph Stayner Lillie	3cfy
 Ralph Steele Boggs	3W
 Ralph Steiner	3d
@@ -1755,7 +1751,7 @@ Ralph Todd	1p
 Ralph Todd Kellogg	3cy
 Ralph Tomlinson	3W
 Ralph Toohy	3E
-Ralph Towner	2muĀĒĨǾ
+Ralph Towner	2muĀĒĨ
 Ralph Townsend	3E
 Ralph T. Pastore	3c
 Ralph Tresvant	3mĒ
@@ -1791,7 +1787,7 @@ Ralph Vos	3EFgǩ
 Ralph Voss	3E
 Ralph Votapek	3mĨ
 Ralph Votrian	3a
-Ralph Waite	2adǳǶ
+Ralph Waite	2adǶ
 Ralph Wakley	3E
 Ralph Waldo Emerson	1W
 Ralph Waldo Emerson Jones	3EĮ
@@ -1891,7 +1887,7 @@ Raluca Agrigoroaie	3E
 Raluca Andreea Olaru	3E
 Raluca Anghelina	3E
 Raluca Antonescu	3W
-Raluca Aprodu	3aǴ
+Raluca Aprodu	3a
 Raluca Babaligea	3E
 Raluca Băcăoanu	3E
 Raluca Ciocârlan	3m
@@ -1927,4 +1923,4 @@ Ralv Milberg	3m
 Ralya Toncheva	3Om
 Raly Barrionuevo	3m
 Ralycia	3m
-Ralys	3ȇ
+Ralys	3Ȅ

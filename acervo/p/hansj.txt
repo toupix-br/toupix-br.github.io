@@ -43,7 +43,7 @@ Hans Jaeger	2Wfǽ
 Hans Jaenisch	3p
 Hans Jagenburg	3Eī
 Hans Jäger	3EFW
-Hans Jakob	1CEFgěǓǣȏ
+Hans Jakob	1CEFgěǓǣȌ
 Hansjakob Bertschinger	3EF
 Hans Jakob Dünz	3r
 Hans Jakob Dünz I|Hans Jakob Dünz	3p
@@ -79,7 +79,7 @@ Hans Jakob von Auerswald|Hans von Auerswald	3ĝ
 Hans Weidemann|Hans Jakob Weidemann	3Wdp
 Hans Jakob Wörner	3c
 Hans Jaksch	3r
-Hans Jákup Glerfoss	3Wpǵ
+Hans Jákup Glerfoss	3Wp
 Hans Jaladara	3p
 Hans Jamnig	3Ea
 Hans, II Jamnitzer|Hans Jamnitzer II	3s
@@ -136,7 +136,7 @@ Hans Mueh|Hans J. Mueh	3EFcǬ
 Hans-J. Müller	3s
 Hans J. Müller-Eberhard	3cyĔ
 Hans J. Nissen	3c
-Hans-Joachim	3ȏ
+Hans-Joachim	3Ȍ
 Hans-Joachim Abel	3CEFǣ
 Hans Joachim Albrecht	3Ws
 Hans Joachim Alpers	3W
@@ -236,7 +236,7 @@ Hans-Joachim Heft	3E
 Hans-Joachim Hegewald	3am
 Hans Joachim Heinrich Brockmüller	3cy
 Hans Joachim Heinrichs	3m
-Hans-Joachim Heist	3aǳ
+Hans-Joachim Heist	3a
 Hans-Joachim Hennig	3p
 Hans-Joachim Herberts	3p
 Hans-Joachim Herrmann	3Wcy
@@ -432,7 +432,7 @@ Hans-Joachim Wolfram	3a
 Hans-Joachim Wolle	3a
 Hans-Joachim Wrede	3EF
 Hans-Joachim Wunderlich	3hmē
-Hans-Joachim Zeidler	3Wpǵ
+Hans-Joachim Zeidler	3Wp
 Hans-Joachim Zenk	3Eī
 Hans-Joachim Zillmer	3W
 Hans Joachim Zingel	3m
@@ -442,7 +442,7 @@ Hans Joas	3fě
 Hans Joby	3a
 Hans Jochem	3r
 Hansjochem Autrum	3cy
-Hans-Jochen	3ȏ
+Hans-Jochen	3Ȍ
 Hans Jochen Genthe	3W
 Hans-Jochen Kleineidam	3ě
 Hans-Jochen Markmann	3ě
@@ -482,7 +482,7 @@ Hans Jordaens|Hans IV Jordaens	3p
 Hans, III Jordaens|Hans Jordaens III	3p
 Hans Jordan	1mĝǽ
 Hans Jordi	3EF
-Hans Jörg	1EFǓǣȏ
+Hans Jörg	1EFǓǣȌ
 Hansjörg Aemisegger	3EĬ
 Hansjörg Albrecht	3hm
 Hans Jörg Altherr	3r
@@ -504,7 +504,7 @@ Hansjörg Brägger	3cy
 Hansjörg Bräumer	3W
 Hans-Jörg Brückner	3EFǣ
 Hans-Jörg Butt	2EFgǞǣ
-Hans-Jörg Criens	3EFǣǮ
+Hans-Jörg Criens	3EFǣ
 Hans Jörg Dirschmid	3ct
 Hansjörg Döpp	3EK
 Hans-Jörg Dost	3W
@@ -608,7 +608,7 @@ Hansjörg Raffl	3E
 Hansjörg Reichel	3E
 Hans-Jörg Reiffen	3ct
 Hans-Jörg Reuter	3E
-Hans-Jörg Rheinberger	3Wcyǵ
+Hans-Jörg Rheinberger	3Wcy
 Hansjörg Riehm	3Ĕ
 Hansjörg Salmony	3f
 Hans Jörg Sandkühler	3f
@@ -642,11 +642,11 @@ Hansjörg Wirz	3Eī
 Hans-Jörg Wohlfromm	3W
 Hansjörg Wöhrle	3o
 Hansjörg Zauner	3W
-Hans-Jörn	3ȏ
+Hans-Jörn	3Ȍ
 Hans-Jörn Brandenburg	3m
 Hans Jørn Fogh Olsen	3c
 Hans Jorritsma	3E
-Hans-Josef	3ȏ
+Hans-Josef	3Ȍ
 Hans-Josef Ackermann	3EF
 Hans-Josef Allelein	3c
 Hans-Josef Altenbach	3c
@@ -698,7 +698,7 @@ Hans Jungjohann	3r
 Hans Jüngst	3c
 Hans Junkermann	3a
 Hans Jüptner von Jonstorff	3c
-Hans-Jürgen	3ȏ
+Hans-Jürgen	3Ȍ
 Hans-Jürgen Abt	3EP
 Hans-Jürgen Albrecht	3EFǣ
 Hans Jürgen Alf	3a
@@ -751,7 +751,7 @@ Hans Jürgen Diehl	3p
 Hans-Jürgen Dittberner	3am
 Hans-Jürgen Dittfeld	3Wc
 Hans-Jürgen Dollheiser	3E
-Hans-Jürgen Döring	3Wǵ
+Hans-Jürgen Döring	3W
 Hans-Jürgen Dörner	2CEFǣǭ
 Hans-Jürgen Döscher	3dě
 Hansjürgen Doss	3r
@@ -773,7 +773,7 @@ Hans-Jürgen Fröhlich	3W
 Hans-Jürgen Fromm	3E
 Hansjürgen Gartner	3p
 Hans-Jürgen Gaudeck	3Wp
-Hans-Jürgen Gede	3CEFǣǯ
+Hans-Jürgen Gede	3CEFǣ
 Hans Jürgen Geerdts	3W
 Hans-Jürgen Gerhardt	3Eī
 Hans-Jürgen Gerung	3mu
@@ -898,7 +898,7 @@ Hans-Jürgen Riediger	3EFǣǯ
 Hans-Jürgen Riemenschneider	3E
 Hans-Jürgen Ries	3E
 Hans-Jürgen Riese	3E
-Hans-Jürgen Ripp	3EFǣǭ
+Hans-Jürgen Ripp	3EFǣ
 Hans Jürgen Rösler	3c
 Hans-Jürgen Rückborn	3Eī
 Hans-Jürgen Ruppert	3W
@@ -950,7 +950,7 @@ Hans-Jürgen Voigtländer	3EU
 Hans-Jürgen von Arnim	2ǽ
 Hans-Jürgen von Blumenthal	3ǽ
 Hans-Jürgen von Bose	3Wm
-Hans Jürgen von der Wense	3Wmǵ
+Hans Jürgen von der Wense	3Wm
 Hans-Jürgen Vorsatz	3s
 Hans-Jürgen Wäckerle	3EF
 Hans-Jürgen Wallbrecht	3ES
@@ -966,7 +966,7 @@ Hansjürgen Wille	3Whm
 Hans-Jürgen Wirth	3ě
 Hans-Jürgen Wittfoht	3EFǣ
 Hans Jürgen Witthöft	3W
-Hans-Jürgen Wittkamp	3EFǣǮ
+Hans-Jürgen Wittkamp	3EFǣ
 Hans-Jürgen Wloka	3EFǣ
 Hans-Jürgen Wolf	3a
 Hans-Jürgen Ziegler	3Eī

@@ -1,21 +1,21 @@
-Krzaczkowski	3ȇ
-Krząkała	3ȇ
-Kržan	3ȇ
-Krzanowski	3ȇ
-Krzeczkowski	3ȇ
-Krzemieniewska	3ȇ
-Krzemiński	3ȇ
+Krzaczkowski	3Ȅ
+Krząkała	3Ȅ
+Kržan	3Ȅ
+Krzanowski	3Ȅ
+Krzeczkowski	3Ȅ
+Krzemieniewska	3Ȅ
+Krzemiński	3Ȅ
 Krzesimir Dębski	3hmē
-Krzesiński	3ȇ
+Krzesiński	3Ȅ
 Krzesisława Dubielówna	3a
 Krzesława Maliszewska-Mazurkiewicz	3p
-Krzewicki	3ȇ
-Kržišnik	3ȇ
-Krzyczkowski	3ȇ
-Krzykała	3ȇ
+Krzewicki	3Ȅ
+Kržišnik	3Ȅ
+Krzyczkowski	3Ȅ
+Krzykała	3Ȅ
 Krzysia Górniak	3fmu
-Krzyształowicz	3ȇ
-Krzysztof Adamczyk	3CEFǮ
+Krzyształowicz	3Ȅ
+Krzysztof Adamczyk	3CEF
 Krzysztof Adamowicz	3Ĕ
 Krzysztof Aleksander Janczak	3m
 Krzysztof Andrzejak	3Eī
@@ -24,7 +24,7 @@ Krzysztof Andrzej Pirozynski	3cy
 Krzysztof Antas	3E
 Krzysztof Antkowiak	3a
 Krzysztof Antosik	3EV
-Crestofle d'Artischau Arciszewski|Krzysztof Arciszewski	3Wĝǵ
+Crestofle d'Artischau Arciszewski|Krzysztof Arciszewski	3Wĝ
 Krzysztof Arciszewski	3m
 Krzysztof Arndt	3EF
 Krzysztof Augustin	3p
@@ -115,7 +115,7 @@ Krzysztof Cander	3p
 Krzysztof Cegielski	3EP
 Krzysztof Cezary Buszman	3Wǵ
 Krzysztof Chamiec	3a
-Krzysztof Charamsa	2Wǵ
+Krzysztof Charamsa	2W
 Krzysztof Chełmiński	3ct
 Krzysztof Chmielewski	3EN
 Krzysztof Chodorowski	3a
@@ -151,10 +151,10 @@ Krzysztof Czeczot	3a
 Krzysztof Czerwiński	3hm
 Krzysztof Czubaszek	3ě
 Krzysztof Czupryński	3c
-Krzysztof Czyzewski	3Wafǵ
+Krzysztof Czyzewski	3Waf
 Krzysztof Dąbrowski	3c
 Krzysztof Danielewicz	3EF
-Krzysztof Daukszewicz	3Wmuǵ
+Krzysztof Daukszewicz	3Wmu
 Krzysztof Der	1EK
 Krzysztof Derdowski	3W
 Krzysztof Deszczyński	3a
@@ -198,7 +198,7 @@ Krzysztof Fedorowicz	3W
 Krzysztof Felczak	3EV
 Krzysztof Feliks Nawrocki	3W
 Krzysztof Ferens	3E
-Krzysztof Feusette	3Wǵ
+Krzysztof Feusette	3W
 Krzysztof Fiałkowski	3c
 Krzysztof Fibor	3EV
 Krzysztof Fiedukiewicz	3m
@@ -353,7 +353,6 @@ Krzysztof Kamil Baczyński	2Wǵ
 Krzysztof Kamiński	2EFag
 Krzysztof Kaniecki	3Eī
 Krzysztof Karasek	3Wǵ
-Krzysztof Karoń	3ǲ
 Krzysztof Karpiński	3EF
 Krzysztof Karwat	3Wǵ
 Krzysztof Karwowski	3Wǵ
@@ -380,7 +379,7 @@ Krzysztof Kiwerski	3d
 Krzysztof Klabon	3mǼ
 Krzysztof Klempka	3EF
 Krzysztof Klenczon	3m
-Krzysztof Kleszcz	3Wǵ
+Krzysztof Kleszcz	3W
 Krzysztof Klimczyk	3EK
 Krzysztof Klonek	3E
 Krzysztof Klonowicz	3Eī
@@ -415,7 +414,7 @@ Krzysztof Konecki	3ě
 Krzysztof Koniusz	3E
 Krzysztof Konon	3EF
 Krzysztof Konopacki	3E
-Krzysztof Konopelski	3Wǵ
+Krzysztof Konopelski	3W
 Krzysztof Kopczyński	3Wd
 Krzysztof Kopka	3Wa
 Krzysztof Korona	3c
@@ -483,7 +482,7 @@ Krzysztof Kwiatkowski	3EPa
 Krzysztof Kwinta	3ET
 Krzysztof Łabuzek	3cy
 Krzysztof Lachert	3r
-Krzysztof Łągiewka	3EFǭ
+Krzysztof Łągiewka	3EF
 Krzysztof Łakomik	3a
 Krzysztof Łanda	3Ĕ
 Krzysztof Lang	3ad
@@ -606,7 +605,7 @@ Krzysztof Niedziółka	3Eī
 Krzysztof Niedzwiecki	3m
 Krzysztof Niemczyk	3Wp
 Krzysztof Niemirowicz-Szczytt	3ĝ
-Krzysztof Niemirycz	3Wǵ
+Krzysztof Niemirycz	3W
 Krzysztof Niesiołowski	3a
 Krzysztof Niewiadomski	3E
 Krzysztof Niewrzęda	3Wǵ
@@ -614,7 +613,7 @@ Krzysztof Niklas	3E
 Krzysztof Nitsch	3s
 Krzysztof Nosko	3EF
 Krzysztof Nowacki	3EP
-Krzysztof Nowak	3EFctǟǯ
+Krzysztof Nowak	3EFctǟ
 Krzysztof Nowakowski	3a
 Krzysztof Nowak-Tyszowiecki	3d
 Krzysztof Nowicki	3W
@@ -635,7 +634,7 @@ Krzysztof Oleszkin	3mu
 Krzysztof Oliwa	3E
 Krzysztof Oloś	3m
 Krzysztof Olszewski	3EV
-Krzysztof Opaliński	3Wǵ
+Krzysztof Opaliński	3W
 Krzysztof Opawski	3ě
 Krzysztof Oppenheim	3E
 Krzysztof Orzechowski	3a
@@ -643,7 +642,7 @@ Krzysztof Oset	3m
 Krzysztof Ostasiuk	3m
 Krzysztof Ostaszewski	3ct
 Christoph Ostorodt|Krzysztof Ostorodt	3W
-Krzysztof Ostrowski	3EFmķǭǯ
+Krzysztof Ostrowski	3EFmķ
 Krzysztof Osuch	3c
 Krzysztof Pachucki	3c
 Krzysztof Paczos	3f
@@ -673,7 +672,7 @@ Krzysztof Penderecki	1hm
 Krzysztof Perwanger	3ps
 Krzysztof Piasecki	3cmt
 Krzysztof Piątek	2EFǮ
-Krzysztof Pieczyński	3Waǵ
+Krzysztof Pieczyński	3Wa
 Krzysztof Piekarski	3W
 Krzysztof Pielowski	3E
 Krzysztof Pierwieniecki	3EU
@@ -812,7 +811,7 @@ Krzysztof Sokalski	3EF
 Krzysztof Sokołowski	3Emķ
 Krzysztof Soliński	3W
 Krzysztof Sosna	3E
-Krzysztof Soszynski	3EMaǰ
+Krzysztof Soszynski	3EMa
 Krzysztof Sowinski	3d
 Krzysztof Spałek	3cy
 Krzysztof Spalik	3cy
@@ -1027,9 +1026,9 @@ Krzysztof Zwoliński	3Eī
 Krzysztof Zych	3a
 Krzysztof Żyłka	3E
 Krzysztof Żyngiel	3p
-Krzywicki	3ȇ
-Krzywkowska	3ȇ
-Krzyżagórski	3ȇ
-Krzyzanowski	3ȇ
-Krzyżewski	3ȇ
-Krzyżowski	3ȇ
+Krzywicki	3Ȅ
+Krzywkowska	3Ȅ
+Krzyżagórski	3Ȅ
+Krzyzanowski	3Ȅ
+Krzyżewski	3Ȅ
+Krzyżowski	3Ȅ

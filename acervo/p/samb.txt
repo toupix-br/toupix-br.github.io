@@ -1,6 +1,6 @@
 Samba Adama	3E
 Sam Babcock	3EĪ
-Samba Camara	3EFǢǭ
+Samba Camara	3EFǢ
 Sam Bachman	3EĮ
 Samba Ciré	3Eī
 Sam Backo	3E
@@ -9,9 +9,9 @@ Samba Daly Fall|Samba Fall	3EK
 Sam Baddeley	3EF
 Samba Dia	3EK
 Samba Diakité	3EFǢǪǯ
-Samba Diallo	3EFǪǯ
+Samba Diallo	3EFǪ
 Samba Diatara	3EFǪ
-Samba Diawara	3CEFǢǪǭ
+Samba Diawara	3CEFǢǪ
 Samba Dièye	3E
 Samba Diong	3E
 Samba Diouldé Thiam	3ct
@@ -41,7 +41,7 @@ Sam Ball	3EdĪ
 Sambal Oelek	3Wpr
 Sam Balter	2EKa
 Samba Mapangala	3m
-Sambandar	3Wǵ
+Sambandar	3W
 Samba N'Diaye	3EFǢǪ
 Samba Thiago Ndiaye|Samba Ndiaye	3EK
 Samba Niang	3EK
@@ -122,17 +122,17 @@ Sam Bewley	3EĬ
 Sam B. Girgus	3W
 Sambhaji	2W
 Sambhaji Sasane	3a
-Sambhavana Sheth	3aǲǴ
+Sambhavana Sheth	3a
 Sambhav Jain	3a
 Sam B. Holt	3EK
 Sambhujeet Baskota	3Wm
 Sambhu Nath De	3c
 Sambhu Pan	3E
 Sambhu Saha	3E
-Sambiagio	3ȁ
+Sambiagio	3Ǿ
 Sambiao Basanung	3EN
 Sam Bick	3EFǬ
-Sambiéni	3aǳ
+Sambiéni	3a
 Sam Billings	3EF
 Sam Bimbo	3am
 Sambinha	3EFǪ
@@ -161,20 +161,20 @@ Sam Boardman|Samuel Boardman	3EĬ
 Sam Boardman-Jacobs	3W
 Sam Bobo	3m
 Sam Bobrick	3Wm
-Sambo Choji	3EFǪǯ
+Sambo Choji	3EFǪ
 Sambo Daju	3c
 Samoedjo Hoerip|Samboedjo Hoerip	3ET
 Sam Boehm	3EV
 Sam Bogaerts	3Wa
 Sam Bohne	3EĮ
-Sambolec	3ȇ
+Sambolec	3Ȅ
 Sam Bolton	3E
 Sambomaster	3mċ
-Sambon	3Ȇ
+Sambon	3ȃ
 Sam Bone	3EFǥ
 Sam Boon	3E
 Sam Booth	3CEFg
-Sambora	3Ȅ
+Sambora	3ȁ
 Sambor Czarnota	3a
 Sambor Dudziński	3am
 Sam Borenstein	3p
@@ -187,7 +187,7 @@ Sam Bough|Samuel Bough	3p
 Sam Bould	3a
 Sam Boulmetis, Sr.	3E
 Sam Bourcier	3ě
-Sambou Sissoko	3EFǢǪǭ
+Sambou Sissoko	3EFǢǪ
 Sambou Soumano	3EFǪ
 Sambou Traoré	3EK
 Sambou Yatabaré	2EFǢǪǯ
@@ -215,7 +215,6 @@ Sam Bremner	3E
 Sam Brenegan	3EĮ
 Sam Brenner	3EĪ
 Sam Brereton	3Eī
-Sam Breton	3ǳ
 Sam Briddon	3EF
 Sam Brill	3EFǬ
 Sam Brittain	3E
@@ -227,7 +226,7 @@ Sam Brodie	3am
 Sam Brody	3d
 Sam Brooks	3EW
 Sam Broomhall	3E
-Sam Brown	1EFWamuĀĒĮķǬǿ
+Sam Brown	1EFWamuĀĒĮķǬ
 Sam Brownback	2W
 Sam Browne	3cmĝ
 Sam Brown III	1m
@@ -236,7 +235,6 @@ Sam Brunelle	3EK
 Sam Brunelli	3EĪ
 Sam Bryceland	3CEF
 Sam B. Taylor	1EĮ
-Sambucha	3ǲ
 Sam Buckingham	3m
 Sam Buckley	3E
 Sambucuccio d'Alando	3ĝ
@@ -265,4 +263,4 @@ Sambuugiin Dashdulam	3E
 Sambuugiin Oyuuntsetseg	3E
 Sam Byers	3W
 Sam Byram	2EFǥǭ
-Sam Byrne	3EFpǏǮ
+Sam Byrne	3EFpǏ

@@ -1,5 +1,5 @@
 Jan Zaanen	3c
-Jan Żabczyc	3Wǵ
+Jan Żabczyc	3W
 Jan Ząbczyński	3EF
 Jan Zabeil	3d
 Jan Ząbik	3EP
@@ -46,7 +46,7 @@ Jan Załuska	3Ĕ
 Jan Žamboch	3Wmu
 Ján Žambokréty	3W
 Ján Zambor	3W
-Jan Žambůrek	3EFǯ
+Jan Žambůrek	3EF
 Jan Zamojski	3W
 Jan Zamorski	3c
 Jan Zamoyski	3pĝ
@@ -58,7 +58,7 @@ Jan Zaor	3r
 Jan Zaorski	3Ĕ
 Jan Zapletal	2Ecp
 Jan Zapolski	3r
-Ján Zápotoka	3EFǯ
+Ján Zápotoka	3EF
 Jan Zaprudnik	3Wě
 Jan Żardecki	3a
 Jan Zarycki	3E
@@ -102,7 +102,7 @@ Jan Zeevaart	3cy
 Jan Zegalski	3m
 Jan Zeh	3c
 Jan Zehrfeld	3muĀ
-Janžekovič	3ȇ
+Janžekovič	3Ȅ
 Jan Żelazny	3c
 Ján Zelenčík	3E
 Jan Zelenka	3Wps
@@ -120,7 +120,7 @@ Ján Zemko	3Om
 Jan Žemlík	3EF
 Janzen Jackson	3EĪ
 Janzen Tsang	3a
-Janzer	3Ȃ
+Janzer	3ǿ
 Jan Zerndt	3cy
 Jan Zert	3m
 Jan ze Słupcy	3W
@@ -130,7 +130,7 @@ Jan Zeyer	3Wcrě
 Jan Ziarnko	3p
 Janzi Band	3m
 Jan Žibrat	3E
-Janžič	3ȇ
+Janžič	3Ȅ
 Jan Zídek	3EFK
 Jan Zídka	3r
 Jan Ziehli	3E
@@ -144,7 +144,7 @@ Jan Zigmund	3Ĕ
 Ján Zigmundík	3W
 Jan Zijderlaan	3Eī
 Ján Zimmer	3mĨ
-Jan Zimmermann	2CEFVWgǣǲ
+Jan Zimmermann	2CEFVWgǣ
 Jan Ziobro	3E
 Jan Ziółkowski	3EFW
 Jan Ziomek	3c
@@ -156,7 +156,7 @@ Jan Žižka	3mħ
 Janž Janez Kržič	3EV
 Jan z Jasiennej	3m
 Jan z Jičína	3f
-Jan z Kijan	3Wǵ
+Jan z Kijan	3W
 Jan z Koszyczek	3W
 Ján Zlocha	3EFǭ
 Jan Złomańczuk	3EF
@@ -183,7 +183,7 @@ Jan Zoutman	3CEFǩ
 Ján Zozul'ak	3f
 Jan z Příbrami	3W
 Jan z Rabstejna	3W
-Jan Zrzavý	3Wacpyǵ
+Jan Zrzavý	3Wacpy
 Janž Schweiger	3W
 Jan z Szadka	3W
 Jan z Toszka	3f
@@ -209,7 +209,7 @@ Jan Zwaan	3E
 Jan Zwart	3m
 Jan Zwartkruis	3CEFǩǭ
 Jan Zweyer	3W
-Jan Zwicky	3Wfmǵ
+Jan Zwicky	3Wfm
 Jan Zwiers	3EFǩ
 Jan Zwischenbrugger	3EF
 Jan z Wiślicy|Joannis Vislicensis	3WǵǼ

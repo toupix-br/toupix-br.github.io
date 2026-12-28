@@ -16,13 +16,13 @@ Mamad Haghighat	3d
 Mama Diabaté	3m
 Mama Diawara	3EK
 Mamadi Baldé	3EFǪ
-Mamadi Berthe	3EFǢǪǮ
+Mamadi Berthe	3EFǢǪ
 Mamadi Camará	3EFǪ
 Mamadi Diakite	3EK
 Mamadi Diané	3EK
 Mamadi Doumbouya	2Ǻ
 Mamadi Indoka	3d
-Mamadi Kaba	3EFǪǭ
+Mamadi Kaba	3EFǪ
 Mamadi Nana	3a
 Mama Diop	3EFjǢǪ
 Mamadi Sangare	3EFǪ
@@ -32,8 +32,8 @@ Mamadi Souaré	3CEFǪ
 Mamado	3a
 MAMADOL	3mĐđ
 Mamadou Adama Diallo	3EFǪ
-Mamadou Alimou Diallo	3EFǪǭ
-Mamadou Aliou Kéïta	3EFǪǮ
+Mamadou Alimou Diallo	3EFǪ
+Mamadou Aliou Kéïta	3EFǪ
 Mamadou Amir	3E
 Mamadou Ba	3EFgěǪ
 Mamadouba Bangoura	3EF
@@ -54,18 +54,18 @@ Mamadou Cellou Diallo	3EF
 Mamadou Chérif Dia	3Eī
 Mamadou Cisse	3EN
 Mamadou Cissokho	3EFǪ
-Mamadou Coulibaly	2EFǢǪǮǯ
-Mamadou Danfa	3EFǪǯ
-Mamadou Danso	3CEFǪǭ
+Mamadou Coulibaly	2EFǢǪ
+Mamadou Danfa	3EFǪ
+Mamadou Danso	3CEFǪ
 Mamadou Dansoko	3EFǪ
 Mamadou Dia	2cdyěǽ
-Mamadou Diabang	3EFǪǮ
+Mamadou Diabang	3EFǪ
 Mamadou Diabaté	3m
 Mamadou Diagna Ndiaye	3E
 Mamadou Diagne	3EFǪ
 Mamadou Diagne Latyr	3EF
-Mamadou Diakhon	3EFǢǮ
-Mamadou Diakité	3EFKǢǪǯ
+Mamadou Diakhon	3EFǢ
+Mamadou Diakité	3EFKǢǪ
 Mamadou Diallo	1EFīǪǮ
 Mamadou Diambang	3EU
 Mamadou Diarra	2EFKǪ
@@ -80,14 +80,14 @@ Mamadou Diop Gaye	3EK
 Mamadou Diouf	2EFKmāěǪ
 Mamadou Djikiné	3EFǪ
 Mamadou Djim Kola	3d
-Mamadou Doucouré	3EFǔǢǭ
-Mamadou Doumbia	2EFmuǪǭ
+Mamadou Doucouré	3EFǔǢ
+Mamadou Doumbia	2EFmuǪ
 Mamadou Drame	3EU
 Mamadou El Bechir Gologo	3W
 Mamadou El Fadel Barry	3EF
-Mamadou Fall|Mamadou Mbacke	2EFǪǭǯ
+Mamadou Fall|Mamadou Mbacke	2EFǪ
 Mamadou Fall Sarr	3Eī
-Mamadou Faye	3EFKǢǪǯ
+Mamadou Faye	3EFKǢǪ
 Mamadou Fofana	2EFǢǪǭ
 Mamadou Gassama	3E
 Mamadou Gning	3EF
@@ -96,9 +96,9 @@ Mamadou Guisse	3EK
 Mamadou Idrissa Wade	3EFǪ
 Mamadou Jalloh	3EFg
 Mamadou Jobe	3EF
-Mamadou Kaly Sène	3EFǪǮ
+Mamadou Kaly Sène	3EFǪ
 Mamadou Kamissoko	3EFǢ
-Mamadou Kane	3EFǪǬǯ
+Mamadou Kane	3EFǪǬ
 Mamadou Kanouté	3EF
 Mamadou Kansaye	3EFǪ
 Mamadou Kanteh Danjo	3EFǦ
@@ -109,7 +109,7 @@ Mamadou Kiari Liman-Tinguiri	3ě
 Mamadou Koita	3EF
 Mamadou Konate	3EFǪ
 Mamadou Kondo	3EFǪ
-Mamadou Koné	2EFǪǮ
+Mamadou Koné	2EFǪ
 Mamadou Konte	3m
 Mamadou Koulibaly	3ě
 Mamadou Kouyaté	3EFǪ
@@ -118,8 +118,8 @@ Mamadou Loum|Mamadou N'Diaye	2EFǪǯ
 Mamadou Mahmoud N'Dongo	3W
 Mamadou Maiga	3EFǪ
 Mamadou Mariem Diallo	3EFǪ
-Mamadou Mbaye	3EFǪǭ
-Mamadou Mbodj	3EFǪǭ
+Mamadou Mbaye	3EFǪ
+Mamadou Mbodj	3EFǪ
 Mamadou Mboup	3ct
 Mamadou M. Diallo	3EFǪ
 Mamadou N'Diaye	1EFKUǢǪ
@@ -156,26 +156,26 @@ Mamadou Soumare	3EN
 Mamadou Sow	3Eĝ
 Mamadou Sy	3EKĪ
 Mamadou Sylla	2EFǦǪ
-Mamadou Sylla Diallo	3EFĥǦǪǮ
-Mamadou Tall	3EFǪǭ
+Mamadou Sylla Diallo	3EFĥǦǪ
+Mamadou Tall	3EFǪ
 Mamadou Tandja	2Ǻ
 Mamadou Tew	3EFǪ
-Mamadou Thiam	3EFUǢǪǮ
+Mamadou Thiam	3EFUǢǪ
 Mamadou Thierno Barry	3EFǪ
-Mamadou Thug	3aǳ
-Mamadou Tounkara	3EFǝǢǪǮ
+Mamadou Thug	3a
+Mamadou Tounkara	3EFǝǢǪ
 Mamadou Touré	3d
 Mamadou Touré Thiam	3EF
 Mamadou Traoré	2EFfǪ
-Mamadou Wague	3EFǢǭ
+Mamadou Wague	3EFǢ
 Mamadou Zaré	3CEFǪ
 Mamadou Zerbo	3a
-Mamadou Zongo	3CEFǪǮ
+Mamadou Zongo	3CEFǪ
 Mamad Puteh	3Ĕ
 Mamadsho Ilolov	3ct
-Mamadu Candé	3EFǧǪǭ
+Mamadu Candé	3EFǧǪ
 Mamadu Ture Kuruma	3Ǻǽ
-Mamady Bangré	3EFǢǪǯ
+Mamady Bangré	3EFǢǪ
 Mamady Cissé	3EFǪ
 Mamady Diambou	3EFǪ
 Mamady Dianga	3EFǪ
@@ -187,12 +187,12 @@ Mamady Sidibé	3EFdǪǮ
 Mamady Youla	3ěǺ
 Mamadzhan Ismailov	3E
 Mamadzhan Mukhitdinov	3EX
-Mamãe Gansa|Mother Goose	2Wǵ
+Mamãe Gansa	2W
 Mamaengaroa Kerr-Bell	3a
 Mama Foupouagnigni	3ct
 Mama Gassama	3Eī
 Mamah Diabaté	3m
-Mama Hengky	3amǳ
+Mama Hengky	3am
 Ma Mahood	3p
 Mamaidev	3f
 M. A. Majed	3Ĕ
@@ -207,7 +207,7 @@ Mamak Puteh	3ǳ
 Mamalarky	3m
 M. A. Malek	3ĝ
 M. Amalia Scataglini	3cly
-Mămăligă	3ȇ
+Mămăligă	3Ȅ
 Mama Lion	3m
 Mama Marjas	3m
 Mamam Cherif Touré|Chérif Touré Mamam	2EFǪǯ
@@ -216,7 +216,7 @@ Mama Moluh	3Eī
 MAMAMOO	2Ā
 Mama Moussa Diaw	3WĔ
 Maman	3EFǬ
-Maman Abdurahman	3EFǬǭ
+Maman Abdurahman	3EFǬ
 Maman Amina Dione	3E
 Mamanbiy Jumabaev	3mĀ
 Maman Bolingo	3a
@@ -237,14 +237,14 @@ M. A. Mansoor	3W
 Maman S. Tawie	3W
 Maman Suherman	3W
 Maman Suryaman	3E
-Mamante	3ȍ
+Mamante	3Ȋ
 Maman Teacher's Pet	3m
 Maman Youssoufou	3EFǪ
 Mama Ohandja	3m
 Mama Ouattara	3EFǪ
 Mama Parmanand	3W
 Mamare Touno	3W
-MamaRika	3mĀǴ
+MamaRika	3mĀ
 Mamari Stephens	3W
 Mamarizo Nurmurodov	3ě
 Mamar Kassey	3m
@@ -260,8 +260,8 @@ Mama's Boys	3m
 Mama's Broke	3m
 Mama's Jasje	3m
 Mamas Ramachandran	3d
-Mamat	3Ȃ
-Mamata Banerjee	2Wpǵ
+Mamat	3ǿ
+Mamata Banerjee	2Wp
 Mamata Dash	3W
 Mamata Kanojia	3E
 Mamat Alkatiri	3ǳ
@@ -275,7 +275,7 @@ Mamathi Chari	3a
 MA Matin	3E
 Mamat Khalid	3ad
 Mamatkul Arabov	3d
-Mamatov	3ȇ
+Mamatov	3Ȅ
 Mamatqul Ikramovich Ikramov	3cy
 Mama Uka	3mǳ
 Mamá Vudú	3m
@@ -291,7 +291,7 @@ Mambet Aliyev	3W
 Mambet Asanbaev	3a
 Mambet Koigeldiev	3ě
 Mambet Mamakeyev	3Ĕ
-Mambetov	3ȇ
+Mambetov	3Ȅ
 Mambillikalathil Govind Kumar Menon	3cǽ
 Mambo Compañeros	3Ā
 Mambo Kurt	3WmĔ
@@ -303,14 +303,14 @@ Mambrú	3m
 Mambwene Mana|Mana Mamuwene	3EFǪǯ
 Mamby Koita	3EFǪ
 Mamby Sidibé	3W
-Mamchenko	3ȇ
-Mamchur	3ȇ
-Mamchych	3ȇ
+Mamchenko	3Ȅ
+Mamchur	3Ȅ
+Mamchych	3Ȅ
 Mamdapaka Kamakavi	3W
 Mamdooh Abdus-Sattar	3W
 Mamdooh Al-Doseri	3EĬ
 Mamdooh El-Attar	3ES
-Mamdouh	3Ȍ
+Mamdouh	3ȉ
 Mamdouh Abbas Al Saleh	3a
 Mamdouh Abdel-Alim	3a
 Mamdouh Abdelrehim	3EV
@@ -321,7 +321,7 @@ Mamdouh bin Abdul Rahman Al Saud|Mamdouh bin Abdul-Rahman ibn Saud Al-Saud	3EFǬ
 Mamdouh bin Saud bin Abdulaziz Al Saud	3EF
 Mamdouh Damaty	3cě
 Mamdouh Elssbiay	3E
-Mamdouh Farag	3Eǰ
+Mamdouh Farag	3E
 Mamdouh Kashlan	3p
 Mamdouh Khayat	3EP
 Mamdouh Salem Bajajh	3a
@@ -331,7 +331,7 @@ Mam Drammeh	3EFjǪ
 Mamdūḥ Ḥamādah	3d
 Mamdūḥ Khasārah	3W
 Mamdum Seldum	3E
-Mame	3Ȇ
+Mame	3ȃ
 Mamé Adjei	3Ǵ
 Mame Alassane Niang	3EFǪ
 Mame Awa Ndao	3E
@@ -374,7 +374,7 @@ Mame Ibra Touré	3EF
 Mame Khan	3m
 Mameli	3m
 Mameli Viani	3EFǤ
-Mamello Makhabane	3EFjǪǯ
+Mamello Makhabane	3EFjǪ
 Mamello Nthimo	3E
 Mamelo Gaitanopoulos	3mĀ
 Mame-Marie Sy|Mame-Marie Sy-Diop	3EK
@@ -384,7 +384,7 @@ Mame Mor Faye	3EFǪ
 Mame Mor Ndiaye	3EFǤǪ
 Mamen Camacho	3a
 Mamen Celarain	3E
-Mame N'Diaye	3EFǪǯ
+Mame N'Diaye	3EFǪ
 Mame Ndoumbé	3a
 Mame Ndoumbé Diop	3a
 Mamen Duch	3a
@@ -392,7 +392,7 @@ Mamen Etxaniz	3E
 Mamen García	3amĨ
 Ma Menglu	3EĬ
 Ma Meng-Wei	3a
-Mame Niang	3EFǪǮ
+Mame Niang	3EFǪ
 Mamen Rodrigo	3mu
 Mamen Sánchez	3WĴ
 Mamen Sanz	3Ǵ
@@ -407,14 +407,14 @@ Mamertas Karklelis	3a
 Mamertino|Claudius Mamertinus	3W
 Mamertinus of Auxerre	3ėǻ
 Mamert Nieciuński	3Ĕ
-Mamerto	3ȍ
+Mamerto	3Ȋ
 Mamerto Hilario	3W
 Mamerto Menapace	3W
 Mamerto Segui Arecharala	3p
 Mamerto Seguí Arechavala	3p
 Mamertus	3ėǻ
-Mamert Wikszemski	3Wǵ
-Mamés	3Ȏ
+Mamert Wikszemski	3W
+Mamés	3ȋ
 Mame Saher Thioune	3EFǪ
 Mames Babegenush	3m
 Mame Seck Mbacké	3Wǵ
@@ -476,7 +476,7 @@ Mamie Rallins	3Eī
 Mamie Smith	2ahmĨ
 Mamie Sylva	3EFjǪ
 Mamie Till	3W
-Mamie Van Doren	2amǴǷ
+Mamie Van Doren	2amǷ
 Mamie Withers Wintermote	3p
 Mamiffer	3m
 Mami Fujioka	3am
@@ -490,7 +490,6 @@ Mami Hara	3Ǵ
 Mami Hashimoto	3am
 Mami Hatanaka	3m
 Mami Higashiyama	3a
-Mami Hiramatsu	3Ǵ
 Mami Horikoshi	3a
 Mami Hoshino	3a
 Mami Hosokawa	3E
@@ -503,7 +502,6 @@ Mami Itamoto	3n
 Mami Itō	3EUa
 Mamija Midori	3W
 Mami Kadotani	3a
-Mamika Maeda	3Ǵ
 Mami Kameoka	3a
 Mami Kamura	3a
 Mami Kanazawa	3EFjǬ
@@ -518,7 +516,7 @@ Mami Kingetsu	3am
 Mami Kitajima	3a
 Mami Kitamura	3Eǰ
 Mami Kiwada	3m
-Mamiko	3ȋ
+Mamiko	3Ȉ
 Mamiko Asō	3a
 Mami Kodera	3a
 Mamiko Funakoshi	3am
@@ -554,7 +552,7 @@ Mamiko Tayama	3am
 Mamiko Toyoda	3E
 Mamiko Watanabe	3m
 Mami Koyama	3EKa
-Mamiko Yamashita	3aǴ
+Mamiko Yamashita	3a
 Mamik Singh	3a
 Mami Kudo	3Eī
 Mami Kumagai	3a
@@ -563,17 +561,17 @@ Mami Kurasato	3Ǵ
 Mami Kuroiwa	3m
 Mami Kurosaka	3a
 Mamilian of Palermo	3ėǻ
-Mamilio	3ȍ
+Mamilio	3Ȋ
 Mamilla Shailaja Priya	3a
-Mamillo	3ȍ
+Mamillo	3Ȋ
 Mami Maeda	3a
 Mami Matsuyama	3aǴ
 Mami Misaki	3a
 Mami Miura	3EV
 Mami Miyake	3m
 Mami Miyoshi	3m
-Mami Muraoka	3EFjǬǮ
-M. Amin	3adȇ
+Mami Muraoka	3EFjǬ
+M. Amin	3adȄ
 Mamina	3a
 Mamina Badji	3EF
 M. Amin Abdullah	3f
@@ -641,7 +639,7 @@ Mami Varte	3m
 Mami Watanabe	3Wm
 Mami Watta	3a
 Mamix	3ǲ
-Mamiya	3ȃ
+Mamiya	3Ȁ
 Mami Yaezawa	3a
 Mami Yahiro	3a
 Mami Yamada	3EKW
@@ -717,23 +715,23 @@ Mammad Yaqubov	3ct
 Mammal	3m
 Mammal Hands	3mĀ
 The Mammals	3m
-Mammana|Mamman	3ȁ
-Mamman Jiya Vatsa	3Wĝǵ
+Mammana|Mamman	3Ǿ
+Mamman Jiya Vatsa	3Wĝ
 Mamman Makama	3E
 Mamman Mohammed	3Ĕ
 Mamman Sani	3m
-Mammarella	3ȁ
+Mammarella	3Ǿ
 Mammata Bhatta	3W
-Mämmedaly Garadanow	3EFǬǮ
+Mämmedaly Garadanow	3EFǬ
 Mammed Said Ordubadi	3W
 Mammen Chandy	3Ĕ
 Mammen Koshy	3cy
 Mämmetweli Kemine	3Wǵ
 Mammie Duchesne-Vauvert	3W
 Mammito Eunice	3ǳ
-Mammola	3ȍ
-Mammoliti	3ȁ
-Mammootty	2aǴ
+Mammola	3Ȋ
+Mammoliti	3Ǿ
+Mammootty	2a
 Mammoth WVH|Mammoth	36m
 Mammoth Mammoth	3m
 Mammoth Penguins	3m
@@ -749,18 +747,18 @@ Mamo	3m
 Mamo Clark	3aǷ
 Mamodaly Ashikhoussen	3E
 Mamodibe Ramodibe	3a
-Mamojka	3ȇ
+Mamojka	3Ȅ
 Mamokete Lechela	3Eī
 Mamokgethi Phakeng	3clt
-Mamoli	3Ȃ
+Mamoli	3ǿ
 Mamoni Raisom Goswami	2Wǵ
 Ma Mon Luk	3o
 Mamono Mamo	3m
-Mamonov	3ȇ
+Mamonov	3Ȅ
 Mamont Dalskiy	3a
-Mamontov	3ȇ
-Mamontovas	3ȇ
-Mamood Amadu	3EFǪǮ
+Mamontov	3Ȅ
+Mamontovas	3Ȅ
+Mamood Amadu	3EFǪ
 Mamoon al-Farkh	3a
 Mamoon Moosa Khan	3EF
 Mamoon Qashoa	3EF
@@ -802,7 +800,7 @@ Mamoru Kawai	3a
 Mamoru Kida	3E
 Mamoru Kikuta	3W
 Mamoru Kishida	3EĮ
-Mamoru Kishimoto	3EFǬǭ
+Mamoru Kishimoto	3EFǬ
 Mamoru Kitamura	3a
 Mamoru Kō	3m
 Mamoru Kubo	3Ep
@@ -868,7 +866,7 @@ Mamoru Yokoyama	3EU
 Mamoru Yoshikawa	3E
 Mamoru Yoshinaga	3E
 Mamoru Zaitsu	3EĮ
-Mamos	3ȇ
+Mamos	3Ȅ
 Mamosta Ali Saadi Khamin	3W
 Mamo Tessema	3s
 Mamoud Oshie	3EF
@@ -880,13 +878,13 @@ Mamoudou Diarra	3EK
 Mamoudou Hanne	3Eī
 Mamoudou Ibra Kane	3W
 Mamoudou Kaba	3EFǪ
-Mamoudou Karamoko	3EFǢǮ
+Mamoudou Karamoko	3EFǢ
 Mamoudou Mara	3EFǪ
 Mamoudou Meité	3E
 Mamoudou Nagnalen Barry	3Wě
 Mamoudou Sy	3EK
 Mamoudou Touré	3ě
-Mamouka Tavaqalachvili|Mamuka Tavakalashvili	3Wpǵ
+Mamouka Tavaqalachvili|Mamuka Tavakalashvili	3Wp
 Mamoun Al-Bunni	3d
 Mamoun Al Rifai	3a
 Mamounata Nikiéma	3d
@@ -898,17 +896,17 @@ Mamoun Sakkal	3r
 Mamour Ndiaye	3EFǪ
 Mamou Sidibé	3m
 Mamoutou Camara	3m
-Mamoutou Coulibaly	3EFǪǭ
+Mamoutou Coulibaly	3EFǪ
 Mamoutou Danfaga	3EFǪ
 Mamoutou Diarra	3EK
-Mamoutou N'Diaye	3EFǪǯ
+Mamoutou N'Diaye	3EFǪ
 Mamo Wolde	2Eī
 Mampassi Benjamen	3ct
 Mamphela Ramphele	2WcĔě
 Mampho Brescia	3a
 'Mamphono Khaketla	3clt
 Mampi	33m
-Mamrie Hart	3Waǲ
+Mamrie Hart	3Wa
 Mam Smith	3Ea
 Mams Taylor	3m
 Mamsyraty Temyrbolat	3Wǵ
@@ -944,7 +942,7 @@ Mamuka Jugeli	3EF
 Mamuka Kherkheulidze	3W
 Mamuka Khundadze	3CEF
 Mamuka Kikaleischwili|Mamuka Kikaleishvili	3ad
-Mamuka Kobakhidze	3EFǭ
+Mamuka Kobakhidze	3EF
 Mamuka Kurdghelashvili	3E
 Mamuka Lomidze	3EF
 Mamuka Loria	3a
@@ -957,7 +955,7 @@ Mamuka Pantsulaia	3CEF
 Mamuka Rusia	3CEF
 Mamuka Sulakvelidze	3W
 Mamuka Toronjadze	3EF
-Mamuka Tsereteli	3EFǭ
+Mamuka Tsereteli	3EF
 Mamuka Zaalishvili	3r
 Mamukkoya	3aǳ
 Mamulanar	3W
@@ -979,7 +977,7 @@ Mamut Dibağ	3W
 Mamute Mbonga	3E
 Mamut Refatov	3Wm
 Mamut Saine	3EF
-Mamykin	3ȇ
+Mamykin	3Ȅ
 Mamy Nandrianina Andrianomenjanahary	3cy
 Mamy Ndiaye	3EFjǪ
 Mamy Ralaivita	3m

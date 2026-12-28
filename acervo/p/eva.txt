@@ -1,4 +1,4 @@
-Eva	2Ȍȍ
+Eva	2ȉȊ
 Eva Abrams	3a
 Eva Abyberg	3p
 Eva Acke	3p
@@ -35,7 +35,7 @@ Eva Alikaj	3a
 Eva Alina Hočevar	3E
 Eva Alkula	3m
 Eva Allen Alberti	3W
-Éva Allice	3EFjǢǪǭ
+Éva Allice	3EFjǢǪ
 Éva Almási	3EFagj
 Eva Almassy	3W
 Éva Almássy Albert	3a
@@ -126,7 +126,7 @@ Eva Barro García	3W
 Eva Bartels	3a
 Eva Barthelmes	3EĬ
 Eva Bartok	2a
-Eva Bartoňová	3EFjǯ
+Eva Bartoňová	3EFj
 Eva Bártová	3E
 Éva Bata	3a
 Éva Bátori	3Om
@@ -242,7 +242,7 @@ Eva Brag	3W
 Eva Brandowska-Turska|Ewa Bandrowska-Turska	3Om
 Eva Brandsma	3W
 Eva Brann	3c
-Eva Braun	1mǴ
+Eva Braun	3m
 Eva Breiner	3cly
 Eva Bremer-Myntti	3p
 Eva Brenner	3r
@@ -300,7 +300,7 @@ Eva Castellanoz	3W
 Eva Castillo	1m
 Eva Castiñeira Loureiro	3m
 Eva Castro Fernández	1EĬ
-Eva Cavalli|Eva Maria Düringer Cavalli	3eǴ
+Eva Cavalli|Eva Maria Düringer Cavalli	3e
 Eva Craig Graves Doughty|Eva C. Doughty	3W
 Eva C.D. Stewart	3cy
 Eva Cedeño	3EUa
@@ -309,9 +309,8 @@ Eva Ceja	3ad
 Eva Cela	3Ea
 Eva Celada	3W
 Eva Celbová	3EV
-Eva Celia	33amĀǴ
+Eva Celia	33amĀ
 Eva Cerbu	3p
-Eva Čerešňáková	3Ǵ
 Eva Černe	3m
 Eva Černošová	3W
 Eva Čeřovská	3a
@@ -335,7 +334,7 @@ Eva Christina Zeller	3W
 Eva Christlieb	3ad
 Eva Chuda	3E
 Eva Činčerová	3p
-Éva Circé-Côté	3Wǵ
+Éva Circé-Côté	3W
 Eva Čížkovská	3a
 Eva Clare	3mĨ
 Eva Clayton	3p
@@ -369,7 +368,7 @@ Eva Čujanová	3c
 Evacustes A. Phipson|Edward Arthur Evacustes Phipson	3p
 Eva C Winkler	3f
 Eva Cyba	3ě
-Eva Czemerys	3aǴ
+Eva Czemerys	3a
 Éva Czifra	3W
 Éva Czipri	3W
 Eva Daeleman	3Dm
@@ -397,7 +396,7 @@ Eva Dawes	3Eī
 Eva de Boer	3a
 Éva Debreceni	3W
 Eva de Carvalho Chipenda	3Wě
-Eva De Dominici	3amǴ
+Eva De Dominici	3am
 Eva Dedova	3a
 Eva de Goede	2E
 Eva Dehm-Hasselwander	3W
@@ -429,11 +428,11 @@ Eva Dillner	3W
 Eva Dimas	3Eī
 Eva Dimitrova	3E
 Éva Dinnyés	3s
-Evadne	3mȍ
+Evadne	3mȊ
 Evadne Baker	3a
 Evadne D'Oliveira	3W
 Evadne Price	3Wa
-Éva Dobár	3ENǴ
+Éva Dobár	3EN
 Eva Dobell	3Wǵ
 Éva Dobos	3W
 Éva Dögei	3a
@@ -442,7 +441,7 @@ Eva Dolan	3W
 Eva Dolar Bahovec	3f
 Eva Doležalová	3ě
 Eva Dollinger	3E
-Éva Dombrády	3aǴ
+Éva Dombrády	3a
 Eva Donaldson	3E
 Eva Donde	3EN
 Eva Dongé	3a
@@ -464,7 +463,7 @@ Eva Ebner	3a
 Eva Egeskjold	3r
 Éva Ehrlich	3ě
 Eva Eikhout	3ǲ
-Eva Eiselt	3aǳ
+Eva Eiselt	3a
 Eva Eisenhauer	3r
 Eva Eisenlohr	3ps
 Eva Eisler	3rs
@@ -652,7 +651,7 @@ Evagoras Hadjifrangiskou	3EFg
 Evagoras II	3ǻ
 Euagoras of Elis|Evagoras of Elis	3E
 Evagoras of Sparta	3E
-Evagoras Pallikarides	3Wǵ
+Evagoras Pallikarides	3W
 Evagoras Papasavvas	3EP
 Eva Gorčicová	3a
 Eva Gordon-Simpson	3EP
@@ -660,14 +659,12 @@ Eva Gore-Booth	3Wǵ
 Eva Gosciejewicz	3a
 Eva Gothlin	3ě
 Eva Gottwein	3cy
-Eva Gouel	3Ǵ
 Eva Graf	3E
 Eva Gram Schjoldager	3a
 Éva Gránitz	3E
-Eva Grant	1Ǵ
 Eva Gray	1Ea
 Eva Grebel	3cl
-Eva Green	1mǴ
+Eva Green	1m
 Eva Greene Fuller	3W
 Eva Greenslit Anderson	3ě
 Eva Grenouilloux	3E
@@ -844,7 +841,7 @@ Eva Hüster	3a
 Eva Ibbotson	2WcyĴ
 Eva Iglesias Miguéns	3am
 Éva Igó	3a
-Éva Ihász-Kovács	3Wǵ
+Éva Ihász-Kovács	3W
 Éva Illés	3cl
 Eva Illoinen	3W
 Eva Illouz	2Wě
@@ -856,7 +853,7 @@ Eva Ingersoll Wakefield	3W
 Eva Ingman	3p
 Eva Ingolf	3m
 Evains Wêche	3W
-Eva Ionesco	2adǴ
+Eva Ionesco	2ad
 Evair Aparecido Paulino	2BCEġĢǈǌǟǮ
 Evair de Melo	3ĳ
 Eva Irmanová	3ě
@@ -1102,7 +1099,7 @@ Eva Laurenssen	3am
 Eva Lazar	3p
 Eva Lazzaro	3ad
 Evalcidas of Elis	3E
-Eðvald	3ȏ
+Eðvald	3Ȍ
 Eevald Äärma|Evald Äärma	3Eī
 Evald Aav	2hm
 Evald Aavik	3a
@@ -1152,7 +1149,7 @@ Evald Mikson	3EFg
 Evald Möls	3c
 Evald Mustel	3c
 Evald Nõmm	3E
-Evaldo	3ȍ
+Evaldo	3Ȋ
 Evaldo Amaral	3ĳ
 Evaldo Cabral de Mello	3wěĳ
 Evaldo Cavalcanti da Cruz	3ĳ
@@ -1193,7 +1190,7 @@ Evald Smitt	3EF
 Ēvalds Mugurēvičs	3cě
 Evald Sonefors	3m
 Evalds Silins	3hm
-Eðvaldsson	3ȉ
+Eðvaldsson	3Ȇ
 Evald Stenhammar	3c
 Ēvalds Valters	3Wa
 Ēvalds Vilks	3W
@@ -1296,7 +1293,7 @@ Eva Logar	3E
 Eva L. Ogden	3W
 Eva Lohmann	3Wr
 Eva Lombard	3Ĕ
-Eva Longoria	1dǴ
+Eva Longoria	1d
 Eva Lootz	3s
 Eva Lopez	1m
 Eva López Barrio	3Wcl
@@ -1317,7 +1314,7 @@ Eva Louise Stackelberg	3m
 Eva Matilda Åström|Eva Löwstädt-Åström	3p
 Eva Lozovskaya	3cl
 Eva Lubbers	3Eī
-Eva Luca Klemmt	3aǴ
+Eva Luca Klemmt	3a
 Eva Luginger	3m
 Eva Lukáčová	3W
 Éva Lukács	3a
@@ -1332,7 +1329,6 @@ Eva Lundsager	3p
 Eva Lustigová	3W
 Eva Lutz	3EeĬ
 Eva Lyberten	3a
-Evalyn	3Ȋ
 Evalyn Bostock	3a
 Eva Lynch	3E
 Eva Lynd	3a
@@ -1379,7 +1375,7 @@ Eva Margareta Frölich	3W
 Eva Margarethe Borchert-Schweinfurth	3p
 Eva Margot	3p
 Eva Margrét Kristjánsdóttir	3EK
-Eva Maria	1mȏ
+Eva Maria	1mȌ
 Eva-Maria Admiral	3a
 Eva-Maria Aichner|Eva-Maria Shata-Aichner	3a
 Eva Maria Alida de Jonge|Marie de Jonge	3p
@@ -1574,7 +1570,6 @@ Eva Michalski	3EV
 Éva Miklósfalvy	3EN
 Eva Mikulášková	3EK
 Eva Miláčková	3a
-Eva Milic	3Ǵ
 Eva Millberg	3a
 Eva Milyutina	3a
 Eva Minárčiková	3E
@@ -1636,7 +1631,7 @@ Eva Müthel	3Wd
 Eva Mylott	3Om
 Eva Myrdal	3c
 Eva Myrtelle Fling|Eva Myrtelle Fling Roush	3cly
-Evan	3mȏ
+Evan	3mȌ
 Evan A. Baker	3m
 Evan Abraham	3CEF
 Evan Adams	3Wa
@@ -1660,7 +1655,7 @@ Eva Nässén	3m
 Evan Atar Adaha	3Ĕ
 Eva Natus-Šalamounová	3p
 Evan Austin	3EN
-Eva Navarro	3EFjǦǮ
+Eva Navarro	3EFjǦ
 Eva Navarro Quijano|Eva Navarro	3p
 Eva Naydenova	3m
 Evan Bailey	3EN
@@ -1740,7 +1735,7 @@ Evan Craft	3m
 Evan Cranley	3m
 Evan Crawford	3EĮ
 Evan Crenshaw	3EĪ
-Evan Crooks	3aǴǶ
+Evan Crooks	3aǶ
 Evan Currie	3W
 Evan Dahm	3W
 Evan Dando	3muķ
@@ -1753,7 +1748,7 @@ Evan Demoulas	3EP
 Evan Dempsey	3EĮ
 E. Van den Bossche	3EP
 Evan DePaul	3E
-Evandro|Evander	2fġǌǞǟǮǯǻȍ
+Evandro|Evander	2fġǌǞǟǯǻȊ
 Evander	3Ǯ
 Evander Bradley McGilvary	3f
 Evander Holyfield	2EWa
@@ -1770,13 +1765,12 @@ Evander Yarangga	3EF
 Evan Dickens	3EĪ
 Evan Dietrich-Smith	3EĪ
 Evandilson Avelar	3AE
-Evan Dimas Darmono	3EFǬǯ
+Evan Dimas Darmono	3EFǬ
 Evando	3BCEģǍ
 Evan Dorkin	3Wp
 Evan Douglis	3r
 Evan Drachman	3m
-Evandro Carlos Escardalete|Evandro	3BEǮ
-Evandro Adauto da Silva	3BEǟǮ
+Evandro Adauto da Silva	3BEǟ
 Evandro Affonso Ferreira	3w
 Evandro Agazzi	3Wf
 Evandro Amorim Barbosa	3AEX
@@ -1789,6 +1783,7 @@ Evandro Berlesi	3adwı
 Evandro Brandão	3EFǏǞǪ
 Evandro Caiaffa Esquivel	3ĳ
 Evandro Carlos de Andrade	3Ĳ
+Evandro Carlos Escardalete	3BE
 Evandro Carlos Jardim	3bps
 Evandro Chagas	3ckĔ
 Evandro das Neves Carreira	3ĳ
@@ -1863,7 +1858,7 @@ Evan Fraser	3W
 Evan Friss	3W
 Evan Funke	3o
 Evan Furness	3ET
-Evang	3ȉ
+Evang	3Ȇ
 Evan Gamble	3a
 Evan Gattis	3EĮ
 Evan Geiselman	3ES
@@ -1896,7 +1891,7 @@ Evangelia Tsagka	3EN
 Evangelia Tsoukala	3cy
 Evangelia Tzampazi	3EN
 Evangelia Valsama	3a
-Evangelina	3ȍ
+Evangelina	3Ȋ
 Evangelina Gemma Alciati|Evangelina Alciati	3p
 Evangelina Alfano	3EFj
 Evangelina Anderson	3amǴ
@@ -1929,7 +1924,6 @@ Evangeline Bruce	3W
 Evangeline Dickson	3p
 Evangeline Florence	3Om
 Evangeline Gooch	3EFgj
-Evangeline Lilly	1Ǵ
 Evangeline Ling	3mpǴ
 Evangeline Lou	3m
 Evangeline Papageorge	3cy
@@ -1958,10 +1952,10 @@ Evangelista Santos	3MU
 Evangelista Schiano	3p
 Evangelista Siqueira	3ĳ
 Evangelista Torricelli	1ct
-Evangelisti	3ȁ
+Evangelisti	3Ǿ
 Evangelis Zappas|Evangelos Zappas	2Ĕ
 Evangella Sanders	3EV
-Evangelo	3ȍ
+Evangelo	3Ȋ
 Evangelos Anousakis:	3a
 Evangelos Antoniadis	3Wf
 Evangelos Asimakopoulos	3mu
@@ -1969,7 +1963,7 @@ Evangelos Averoff	3Wě
 Evangelos Bakolas	3Eī
 Evangelos Boudounis	32Whmu
 Evangelos Damaskos	2Eaī
-Evangelos Delakas	3EFǭ
+Evangelos Delakas	3EF
 Evangelos Depastas	3Eī
 Evangelos Doudesis	3E
 Evangelos Faeinos	3p
@@ -2074,7 +2068,7 @@ Evani Esperance	3EF
 Eva Niestrath-Berger	3s
 Eva Nikolaevna Lisina	3Wcly
 Eva Nikou	3E
-Evanildo Borges Barbosa Júnior	3BEġǭ
+Evanildo Borges Barbosa Júnior	3BEġ
 Eva Nill	3İ
 Evanílson|Evanílson Aparecido Ferreira	3clyǌǟ
 Francisco Evanilson de Lima Barbosa|Evanilson	2Ǎǯ
@@ -2082,7 +2076,7 @@ Eva Nilsson	3Wa
 Evânio da Silva	3AE
 Evan Isaac	3W
 Evani Soares da Silva	3AE
-Evanivaldo Castro Silva|Evanivaldo Castro	3BCEğǌǮ
+Evanivaldo Castro Silva|Evanivaldo Castro	3BCEğǌ
 Evan Jackson Leong	3d
 Evan Jager	3Eī
 Evan James	2EFWǬǵ
@@ -2104,7 +2098,7 @@ Evan J Peterson	3Wm
 Evan Justice	3EĮ
 Evan K	3m
 Evan Kail	3W
-Evan Karagias	3EaǰǴ
+Evan Karagias	3Eaǰ
 Evan Karakolis	3Eī
 Evan Kaufmann	3E
 Evan Keri Evans	3W
@@ -2133,7 +2127,7 @@ Evan Longoria	3EĮ
 Evan Louro	3EFgǬ
 Evan Lowenstein	3m
 Evan Luo	3a
-Evan Lurie	3amĀēĨǶ
+Evan Lurie	3amĀēĨ
 Evan Lyons	3E
 Evan Lysacek	2E
 Evan Ma	3am
@@ -2176,11 +2170,11 @@ Evan Mock	3EaǴǶ
 Evan Molingo Melo	3EF
 Evan Mooney	3EF
 Evan Moore	3EKĪ
-Evan Morgan, 2nd Viscount Tredegar	3Wǵ
+Evan Morgan, 2nd Viscount Tredegar	3W
 Evan Morris	3W
 Evan Mosey	3E
 Evan Murphy	3EĬ
-Evanna Lynch	2mǴ
+Evanna Lynch	2m
 Evan Nauth	3E
 Evan Ndicka	2EFǢǪǭ
 Evan Neal	3EĪ
@@ -2239,7 +2233,7 @@ Evan Patros	3EF
 Evan Pavis	3EĬ
 Evan P. Economo	3cy
 Evan Penny	3ps
-Evan Peters	2ǴǶ
+Evan Peters	2Ƕ
 Evan Pettersson	3EF
 Evan Phillips	3EĮ
 Evan Pilgrim	3EĪ
@@ -2326,7 +2320,7 @@ Evans Killeen	3EĮ
 Evans Kipkosgei Ruto	3Eī
 Evans Kiptum	3Eī
 Evan Skolnick	3W
-Evans Kondogbia	3EFǗǢǪǮ
+Evans Kondogbia	3EFǗǢǪ
 Evans Kosgei	3Eī
 Evan Skoug	3EĮ
 Evans Lewin	3W
@@ -2369,7 +2363,7 @@ Evans, Thomas Yakovlevich	3c
 Evan Stoflet	3E
 Evan Storm	3a
 Evan Strong	3E
-Evan Susser	3Wǳ
+Evan Susser	3W
 Evan Svoboda	3EĪ
 Evans Wadongo	3c
 Evans Wise	3EFǮǯ
@@ -2440,7 +2434,7 @@ Evany Jose Metzker	3Ĳ
 Eva Nykvist	3m
 Evan Yo	3m
 Evany Rosen	3Waǳ
-Eva Nyström	3EFjīǯ
+Eva Nyström	3EFjī
 Evan Zhu	3ET
 Evan Ziporyn	3hm
 Eva O	1muķ
@@ -2507,7 +2501,7 @@ Eva Pavlíková	3a
 Eva Pawlik	3Ea
 Eva Pawlo	3m
 Eva Pebay-Peyroula	3cly
-Eva Pedraza	3adǴ
+Eva Pedraza	3ad
 Eva Peggy Stensønes	3m
 Eva Pellicer	3cl
 Eva Pepelnak	3Eī
@@ -2564,7 +2558,6 @@ Eva Polak	3W
 Eva Poles	3Dm
 Eva Politeo	3E
 Eva Polna	3Wmǵ
-Eva Poloniova	3Ǵ
 Eva Pölzing	3m
 Eva Poncet	3d
 Eva Pons	3m
@@ -2599,7 +2592,7 @@ Eva Püssa	3a
 Eva Putnová	3E
 Eva Pužejová	3hm
 Eva Quante-Brandt	3ě
-Eðvar	3ȏ
+Eðvar	3Ȍ
 Eva Raaff	3W
 Eva Raboso	3p
 Éva Radics	3W
@@ -2653,11 +2646,11 @@ Eva Riera	3N
 Éva Riffet	3EN
 Eva Říhová	3E
 Eva Rinaldi	3a
-Evarine Katongo	3EFjǯ
+Evarine Katongo	3EFj
 Eva Ring	3E
 Eva Ringler	3cy
 Eva Rinne	3E
-Evarista	3ȍ
+Evarista	3Ȋ
 Evarist Adam Weber	3p
 Evarist Basiana i Arbiell	3p
 Evariste Gustave de Buck|Evarist De Buck	3p
@@ -2693,15 +2686,15 @@ Jean-Charles Warlomont|Évariste Warlomont	3cy
 Evarist Giné-Masdéu	3ct
 Evarist Móra|Evarist Móra i Rosselló	3p
 Evaristo Muñoz|Evarist Muñoz	3p
-Evaristo	3pȍȎ
+Evaristo	3pȊȋ
 Evaristo Acevedo Guerra|Evaristo Acevedo	3W
 Evaristo Antonio Mosquera	3ct
 Evaristo Avalos	3E
-Evaristo Barrera	3CEFĦǝǮ
+Evaristo Barrera	3CEFĦǝ
 Evaristo Barrio	3p
 Evaristo Barrios	3Wmu
 Evaristo Baschenis	3p
-Evaristo Beccalossi	3EFǯ
+Evaristo Beccalossi	3EF
 Evaristo Bellotti	3s
 Evaristo Blázquez	3EK
 Evaristo Boncinelli	3s
@@ -2714,7 +2707,7 @@ Evaristo Carriego	3Wǵ
 Evaristo Carvalho	2Ǻ
 Evaristo Ciria Sanz	3m
 Evaristo Conrado Engelberg	3ck
-Evaristo Coronado	3CEFǫǮ
+Evaristo Coronado	3CEFǫ
 Evaristo Correa Calderón	3Wě
 Evaristo da Veiga	3qĲĳ
 Evaristo De los Reyes Moreno	3m
@@ -2772,7 +2765,6 @@ Evarist Vallès i Rovira	3p
 Éva Risztov	2EN
 Eva Rittmeister	3amĔ
 Eva Ritvo	3W
-Eva Rivas	2Ǵ
 Asiimwe Evarlyne Buregyeya|Evarlyne Buregyeya Asiimwe	3ě
 Evar Maran	3a
 Evar Mendez	3Wǵ
@@ -2782,7 +2774,7 @@ Eva Robin's	3am
 Eva Rodansky	3E
 Eva Röder	3ap
 Eva Rodhe Lundquist	3W
-Eva Røyne|Eva Røine	3WaěǴ
+Eva Røyne|Eva Røine	3Waě
 Eva Rolečková	3W
 Eva Roman	1W
 Eva Romanová	3E
@@ -2849,7 +2841,6 @@ Eva Sandberg	3s
 Eva Sandersen	3E
 Éva Sándorné Sipos	3E
 Eva Sandvik Stugu	3mĨ
-Eva Sannum	3Ǵ
 Eva Sansome	3cy
 Eva Santamaría	3m
 Eva Santana	3W
@@ -2866,7 +2857,7 @@ Eva Saurova	3m
 Eva Sayer	3a
 Eva Schachner	3E
 Eva Schäfer	3a
-Eva Schatzer	3EFjǤǯ
+Eva Schatzer	3EFjǤ
 Eva Scheer	3W
 Eva Scherbarth	3W
 Eva Scheurer	3a
@@ -2942,7 +2933,7 @@ Eva Simonet	3a
 Eva Simons	2m
 Eva Sindichakis	3m
 Eva Sinelnikova	3a
-Evasio	3ėȍ
+Evasio	3ėȊ
 Evasio Bosso	3EFǤ
 Evasio Lampiano	3EP
 Evasio Montanella	3p
@@ -2968,7 +2959,6 @@ Eva Skomsø Svanøe	3W
 Eva Sládeková	3E
 Eva Slater	3p
 Eva Slavkovská	3ě
-Eva Slavova	3Ǵ
 Eva Sletto	3a
 Eva Šlosárová	3Ǵ
 Eva Šmáliková	3Om
@@ -3155,7 +3145,6 @@ Eva Unhjem Johansen	3E
 Eva Urbanová	3Om
 Eva Urevc	3E
 Eva Urthaler	3d
-Éva Vadász	3Ǵ
 Éva Vadnay	3a
 Eva Vaitl	3a
 Éva Vajk	3e
@@ -3193,7 +3182,7 @@ Eva Vázquez	3Eī
 Eva Vecsei	3r
 Eva Vedder	3ET
 Eva Vedel Jensen	3clt
-Eva Veiga	3Wǵ
+Eva Veiga	3W
 Eva Vejmělková	3Wa
 Eva Vejražková	3p
 Eva Vent	3p
@@ -3215,7 +3204,6 @@ Eva Vítečková	3EK
 Eva Vitija	3d
 Eva Vivar	3a
 Eva Vives	3d
-Eva Vlaardingerbroek	3ǲ
 Eva Vlami	3Wm
 Eva Vlasakova	3p
 Eva Vlasova	3m
@@ -3312,7 +3300,7 @@ Evá Zatkovič	3EV
 Eva Zažímalová	3cly
 Eva Zeidler	3Wa
 Eva Zeijlstra	3a
-Eva Zeikfalvy	3EFjǭ
+Eva Zeikfalvy	3EFj
 Eva Zeisel	3s
 Eva Zeller	3Wǵ
 Eva Zeltner	3Wě

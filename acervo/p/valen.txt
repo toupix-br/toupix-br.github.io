@@ -1,12 +1,12 @@
-Valen	3EFmǦȉ
+Valen	3EFmǦȆ
 Valena Valentina	3E
 Valence Gale	3W
 Valencia Grace	3m
 Valencia II	3E
 Valencia Instrumental Group	3m
 Valencia McFarland	3EK
-Valenciano	3ȅ
-Valenčič	3ȇ
+Valenciano	3Ȃ
+Valenčič	3Ȅ
 Valêncio Xavier	3w
 Valendinos Sofokleus	3ES
 Valene Ewing	3W
@@ -19,15 +19,15 @@ Valen Hsu	3am
 Valennia Göldi	3EFj
 Valente|Valens	1ǻ
 Valens	3ǻ
-Valens Acidalius	3WǵǼ
+Valens Acidalius	3WǼ
 Valensia Clarkson|Valensia	3m
-Valensise	3ȁ
+Valensise	3Ǿ
 Valens Ndayisenga	3EĬ
 Valens of Mursia	3ǻ
 Valente Tessalônico|Valens Thessalonicus	3ǻ
 Valens Vodušek	3hm
-Valent	3ȇ
-Valenta	3ȇ
+Valent	3Ȅ
+Valenta	3Ȅ
 Valentas Gaidelis	3c
 Valent Baci	3W
 Valenteano	3m
@@ -41,7 +41,7 @@ Valente Pierani	3EFĦ
 Valente Quintao	3cy
 Valente Rodriguez	3a
 Valentetti	3hm
-Valenti	3ȁ
+Valenti	3Ǿ
 Valentín Almirall|Valentí Almirall i Llozer	3W
 Valenti Angelo	3WĴ
 Valentí Bigordà Moragas	3W
@@ -54,14 +54,14 @@ Valentí Figueres	3d
 Valentí Font i Oller	3EFĥǦ
 Valentí Gómez-Oliver	3W
 Valentí Huch	3Eī
-Valentijn	3ȉȏ
+Valentijn	3ȆȌ
 Valentijn Bing	3p
 Valentijn de Heer	3W
 Valentijn de Hingh	3DmǴ
 Valentijn Dhaenens	3a
 Valentijn Edgar Van Uytvanck|Valentijn  Van Uytvanck	3p
 Valentijn Goethals	3mu
-Valentijn Hoogenkamp	3Wǵ
+Valentijn Hoogenkamp	3W
 Valentijn Klotz	3pr
 Valentijn Lietmeijer	3EK
 Valentijn Ouwens	3a
@@ -84,12 +84,12 @@ Valentí Montoliu	3p
 Valentí Moragas i Roger	3W
 Valentim Pavlinov	3c
 Valentim Sousa	3EF
-Valentin	2msȇȊȍȎȏ
-Valentyn|Valentin	3Ȍȏ
+Valentin	2msȄȇȊȋȌ
+Valentyn|Valentin	3ȉȌ
 Valentina Abrahamyan	3c
 Valentina Acava Mmaka|Valentina Acava	3W
 Valentina Acca	3a
-Valentina Acosta	3aǴ
+Valentina Acosta	3a
 Valentina Acosta Giraldo	3E
 Valentina Adamovna Yasnosh	3cy
 Valentina A. Kirpichnikova	3cy
@@ -171,7 +171,7 @@ Valentina Blinova	3n
 Valentina Blú	3m
 Valentina Bonariva	3Ǵ
 Valentina Bonfiglio	3EK
-Valentina Boni	3EFjǤǯ
+Valentina Boni	3EFjǤ
 Valentina Borisenko	3EX
 Valentina Borisova	3acl
 Valentina Borisova-Khromenko	3cl
@@ -223,7 +223,6 @@ Valentina Chernushova	3E
 Valentina Chico	3a
 Valentina Cho	3m
 Valentina Chumicheva	3E
-Valentina Cid	3Ǵ
 Valentina Cillara Rossi	3E
 Valentina Cioltan	3Eī
 Valentina Cipriani	3E
@@ -251,7 +250,7 @@ Josef Valentin Adamberger|Valentin Adamberger	3Oam
 Valentín Adamo	3EF
 Valentina Danilovna Cherni︠a︡k	3cl
 Valentina Davtyan	3a
-Valentina de Angelis	3aǴǷ
+Valentina de Angelis	3aǷ
 Valentina De Costanzo	3E
 Valentina Delion	3E
 Valentina De Luca	1EFjǤ
@@ -488,7 +487,7 @@ Valentin Alexeevich Mikhailov	3cy
 Valentin Alfredovich Franke	3c
 Valentina Liashenko	3Eī
 Valentina Libertsova	3Wǵ
-Valentina Limani	3EFjǣǯ
+Valentina Limani	3EFjǣ
 Valentin Alimpiyev	3E
 Valentina Linkova	3E
 Valentina Lisitsa	2dmĨ
@@ -574,7 +573,6 @@ Valentina Moscatt	3E
 Valentina Mozalevska	3p
 Valentin Amrhein	3cy
 Valentina Muhr	3a
-Valentina Muñoz	1ǲ
 Valentina Murrieta	3EFgjǫǬ
 Valentina Nafornita	3Om
 Valentin Ananikov	3c
@@ -645,7 +643,7 @@ Valentina Pazitova	3E
 Valentina Pedicini	3d
 Valentina Pedretti	3EFjǤ
 Valentina Peleggi	3m
-Valentina Pelinel	3aǴ
+Valentina Pelinel	3a
 Valentina Pellizzer	3W
 Valentina Peña	3EFj
 Valentina Pereyaslavec	3n
@@ -759,7 +757,7 @@ Valentina Schiavon	3E
 Valentina Schlee	3e
 Valentina Schumann	3cl
 Valentina Sderzhikova	3E
-Valentina Seabra	3aİǴ
+Valentina Seabra	3aİ
 Valentina Seliverstova	3E
 Valentina Semenjuk	3E
 Valentina Semenova	3ES
@@ -861,7 +859,7 @@ Valentina Tolkunova	2a
 Valentina Toro	3EWĴ
 Valentina Tóth	3amĨ
 Valentina Trapletti	3Eī
-Valentina Trespalacios	3Dmǲ
+Valentina Trespalacios	3Dm
 Valentina Troka	3EFj
 Valentina Tronel	2m
 Valentina Truppa	3E
@@ -880,7 +878,6 @@ Valentina Ustimovich	3a
 Valentina Vachnadze	3c
 Valentina Valente	3m
 Valentīna Vaļevska	3a
-Valentina Vapaux	3ǲ
 Valentina Vargas	2am
 Valentīna Varkēviča	3EV
 Valentina Vartui Karakhanian	3cl
@@ -895,7 +892,7 @@ Valentina Vernigorova	3E
 Valentina Vezzali	2E
 Valentina V. Fateryga	3cly
 Valentina Vicario	3a
-Valentina Vignali	3EKǴ
+Valentina Vignali	3EK
 Valentín Villafañe|Valentina Villa	3a
 Valentina Virlan	3ES
 Valentina Vitale	3ES
@@ -944,7 +941,7 @@ Valentina Zimina	3aǷ
 Valentina Zograf-Plaksina	3mĨ
 Valentina Zukhovitskaya	3a
 Valentin Babić	3EF
-Valentin Badea	3EFǮ
+Valentin Badea	3EF
 Valentin Bădoi	3CEF
 Valentin Badrak	3W
 Valentín Baeza	3EK
@@ -1085,7 +1082,7 @@ Valentin Chistyakov	3E
 Valentin Chuprov	3E
 Valentin Chureev	3EFǬ
 Valentin Cibel	3W
-Valentinčič	3ȇ
+Valentinčič	3Ȅ
 Valentín Cidón	3EFǦ
 Valentin Ciucă	3W
 Valentin Claireaux	3E
@@ -1169,7 +1166,7 @@ Valentine Ackland	3Wǵ
 Valentine Adler	3W
 Valentine Alaqui	3a
 Valentine Allorge	3cly
-Valentineanu	3ȇ
+Valentineanu	3Ȅ
 Valentine Arrieta	3Eī
 Valentine Atem	3EFǪ
 Valentine Avoh	3e
@@ -1202,7 +1199,7 @@ Valentine Delattre	3Wǲ
 Valentine de le Court	3W
 Valentine Delon	3Eĭ
 Valentine Derrey	3Eĭ
-Valentine de Saint-Point	3Wpǵ
+Valentine de Saint-Point	3Wp
 Valentine Dobrée	3Wp
 Valentin Eduard Becker	1hm
 Valentine Dumont	3EN
@@ -1257,7 +1254,6 @@ Valentine Mortreux	3EV
 Valentine Mott	3Ĕ
 Valentine Munezero	3EV
 Valentine Namio Sengebau	3Wǵ
-Valentine Nekesa	3Ǵ
 Valentine Nelson	3EF
 Valentine Ngaham	3EFǪ
 Valentine Nguele	3CEFjǪ
@@ -1267,7 +1263,7 @@ Valentine Nyiransengiyumva	3m
 Valentine Oberti	3d
 Valentine O'Connor	3E
 Valentine Odoh	3EF
-Valentine Ozornwafor	3EFǪǭ
+Valentine Ozornwafor	3EFǪ
 Valentine Palmer	3a
 Valentine Pasche	3W
 Valentine Pelka	3a
@@ -1345,7 +1341,7 @@ Valentin Ferstl	3EF
 Valentin Feshchenko	3ad
 Valentin Feurstein	3ĝ
 Valentin Feygin	3m
-Valentin Filatov	3EFWǭ
+Valentin Filatov	3EFW
 Valentin Filatyev	3Q
 Valentin Filyakin	3EF
 Valentin Fischer	1cy
@@ -1361,7 +1357,7 @@ Valentin Furdui	3CEF
 Valentín Fuster Carulla	3WĔ
 Valentin Fyodorov	3CEF
 Valentin Gadzhokov	3a
-Valentin Gaft	2Wamǵ
+Valentin Gaft	2Wam
 Valentin Galev	3EFg
 Valentin Gallmetzer	3s
 Valentin Galochkin	3s
@@ -1377,7 +1373,7 @@ Valentín Gauthier	3EF
 Valentin Gavrilov	3Eī
 Valentin Gayraud	3E
 Valentin Genchev|Valentin Guenchev	3E
-Valentin Gendrey	3EFǢǭ
+Valentin Gendrey	3EFǢ
 Valentin Georgievich Morozov	3W
 Valentin Gerasimenko	3ES
 Valentin Gerhardus	3m
@@ -1386,7 +1382,7 @@ Valentin Gerov	3mĀ
 Valentin Gershanok	3c
 Valentin Getzov	3E
 Valentin Geuck	3m
-Valentin Gheorghe	3EFǭ
+Valentin Gheorghe	3EF
 Valentin Gheorghiu	3mĨ
 Valentin Ghionea	3E
 Valentin Giani Necsulescu	3EF
@@ -1395,7 +1391,7 @@ Valentin Gidulyanov	3p
 Valentin Gigineishvili	3c
 Valentin Giraud Moine	3E
 Valentin Gitermann	3ě
-Valentin Gjokaj	3EFǭ
+Valentin Gjokaj	3EF
 Valentin Glushko	2WcĞǽ
 Valentin Gnahoua	3EĪ
 Valentín Goffin	3EF
@@ -1631,10 +1627,10 @@ Valentin Laptev	3m
 Valentín Larralde	3EFĦ
 Valentin Larrea	3mĨ
 Valentin Lässig	3EFǣ
-Valentin Lavigne	3EFǢǮ
+Valentin Lavigne	3EFǢ
 Valentin Lavillenie	3E
 Valentin Lavrov	3EUW
-Valentin Lazăr	3CEFǯ
+Valentin Lazăr	3CEF
 Valentin Lazarev	3E
 Valentin Lebedev	2Wĕ
 Valentin Lechner	3m
@@ -1754,7 +1750,7 @@ Valentin Naboth	3ctǼ
 Valentin Nagel	3p
 Valentin Napalkov	3ct
 Valentin Narezhniy	3Eī
-Valentin Năstase	3EFǭ
+Valentin Năstase	3EF
 Valentin Naydenko	3c
 Valentin Naydenov	3EF
 Valentin Naysh	3c
@@ -1774,7 +1770,7 @@ Valentin Nikolaevich Merkulov	3p
 Valentin Nikolaevich Petrov	3EF
 Valentin Nikolaevich Speranskiĭ	3f
 Valentin Nikolaïev	3cy
-Valentin Nikolayev	3CEFǮ
+Valentin Nikolayev	3CEF
 Valentin Nikolayevich Ostrovsky	3c
 Valentin Nikolov	3EF
 Valentin Nikulin	3a
@@ -1852,7 +1848,7 @@ Valentino Khan	3Dm
 Valentino Klos	3E
 Valentino Knowles	3EU
 Valentin Okorochkov	3CEF
-Valentino Lai	3EFǯ
+Valentino Lai	3EF
 Valentino Lanus	3am
 Valentino Lazaro	2EFǯ
 Valentin Olenik	3E
@@ -1871,7 +1867,7 @@ Valentino Mazzia	3Ĕ
 Valentino Mazzola	2EFǮ
 Valentino Meleddu	3EV
 Valentino Minoyetti	3E
-Valentino Müller	3EFǯ
+Valentino Müller	3EF
 Valentino Murataj	3EF
 Valentino Musetti	3a
 Valentin Onfroy	3ES
@@ -1885,7 +1881,7 @@ Valentino Persenda	3CEFǤ
 Valentino Peyrano	3W
 Valentino Pezzani	3r
 Valentino Piacentini	3E
-Valentino Picone	3adǳ
+Valentino Picone	3ad
 Valentino Pittoni	3W
 Valentino Pollam	3Wǵ
 Valentino Pugliese	3EF
@@ -1906,7 +1902,7 @@ Valentinos Kokkinos	3a
 Valentin Oskotsky	3W
 Valentino Soldani	3W
 Valentino Solmi	3p
-Valentinos Sielis	3EFǭ
+Valentinos Sielis	3EF
 Valentino Stepčić	3EF
 Valentinos Vlachos	3EF
 Valentin Otamanovsky	3ě
@@ -1926,7 +1922,7 @@ Valentino Vermeulen	3EFǩ
 Valentin Ovsyannikov	3c
 Valentino Vujinović	3EFǣ
 Valentino Worlitzsch	3m
-Valentino Yuel	3EFǪǯ
+Valentino Yuel	3EFǪ
 Valentino Zaetta	3E
 Valentino Zeichen	3Wǵ
 Valentino Zucchetti	3n
@@ -1941,7 +1937,7 @@ Valentín Parera	3a
 Valentin Paret-Peintre	3EĬ
 Valentin Parinov	3EN
 Valentin Parmon	3c
-Valentin Parnakh	3Wmǵ
+Valentin Parnakh	3Wm
 Valentin Pasqualini	3Wm
 Valentin Pastal	3EK
 Valentin Păunescu	3f
@@ -2045,7 +2041,7 @@ Valentin Roberge	3EFǢǭ
 Valentin Robu	3ES
 Valentín Roca Carbonell	3r
 Valentín Rocandio	3Eī
-Valentín Rodríguez	1EFKǨǭ
+Valentín Rodríguez	1EFKǨ
 Valentin Roeser	3m
 Valentín Roma	3W
 Valentin Romanenko	3E
@@ -2146,7 +2142,7 @@ Valentin Skibinsky	3CEF
 Valentin Skurlov	3p
 Valentin Slatnar Bôs	3E
 Valentin Slavikovski	3EU
-Valentīns Lobaņovs	3EFǭ
+Valentīns Lobaņovs	3EF
 Valentins Lukaševics	3W
 Valentīns Mazzālītis	3Eī
 Valentin Smirnitsky	3a
@@ -2174,7 +2170,7 @@ Valentīns Šteinbergs	3ě
 Valentin Stamov	3Wm
 Valentin Stanchev	3CEF
 Valentin Stănescu	3CEFg
-Valentin Stanič	3EWǵ
+Valentin Stanič	3EW
 Valentin Stankov	3EF
 Valentin Stansel	3ct
 Valentin Starchev	3s
@@ -2217,10 +2213,10 @@ Valentin Teplov	3p
 Valentin Teryaev	3cy
 Valentin Thau	3ct
 Valentin Thiébault	3E
-Valentin Thilo	3Wfmǵ
+Valentin Thilo	3Wfm
 Valentin Thurn	3d
 Valentin Ti︠a︡n	3W
-Valentin Țicu	3EFǭ
+Valentin Țicu	3EF
 Valentin Timaru	3m
 Valentin Toboc	3Eī
 Valentin Tobratov	3EF
@@ -2260,7 +2256,7 @@ Valentín Uriona	3EĬ
 Valentin Uritescu	3a
 Valentin Ursache	3E
 Valentin Uryupin	3hm
-Valentinus	3ǻȏ
+Valentinus	3ǻȌ
 Valentinus Lublinus	3W
 Valentinus Otho	3ctǼ
 Valentin Ustinov	3W
@@ -2301,7 +2297,7 @@ Valentin Villard	3m
 Valentín Villazán Castro|Valentín Villazán	3CEFǨ
 Valentin Vinnichenko	3EF
 Valentin Vinogradov	3acd
-Valentín Viola	3EFĦǞǮ
+Valentín Viola	3EFĦǞ
 Valentin V. Kuznetsov	3cy
 Valentin Vladimirov	3c
 Valentin Vladimirovich Semko	3c
@@ -2515,9 +2511,9 @@ Valentyn Makarov	3a
 Valentyn Mamutov	3c
 Valentyn Marchenko	3d
 Valentyn Morgun	3EF
-Valentyn Moroz	3Wěǵ
+Valentyn Moroz	3Wě
 Valentyn Moskalets	3c
-Valentyn Moskvyn	3EFǮ
+Valentyn Moskvyn	3EF
 Valentyn Oletsky	3E
 Valentyn Parkhomenko	3d
 Valentyn Partyka	3EN
@@ -2536,7 +2532,7 @@ Valentyn Serdiuk	3Ĕ
 Valentyn Shevchenko	3Eī
 Valentyn Silvestrov|Valentyn Sylvestrov	2amĨ
 Valentyn Simi︠a︡nt︠s︡ev	3s
-Valentyn Slyusar	3CEFǯ
+Valentyn Slyusar	3CEF
 Valentyn Smyntyna	3c
 Valentyn Sokolovskyi	3EWd
 Valentyn Symonenko	2ěǽ

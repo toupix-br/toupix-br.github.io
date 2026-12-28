@@ -20,14 +20,12 @@ Etalvia Cashin	3a
 Etamar Beglikter	3s
 Eta Máthé	3a
 Eta Mihemed	3W
-Etan	3Ȋ
 Etana	3mā
 Etana Padan	3cy
 Etan Ayalon	3c
 Etan Bloom	3Wa
 Etan Boritzer	3WĴ
 Etang Discher	3a
-Etania Mutoni	3ǲ
 Etani Hikari	3m
 Etanislao Arias Peña	3p
 Etannibi Alemika	3ě
@@ -43,10 +41,10 @@ Etbin Henrik Costa	3Wfě
 Etbin Kristan	3W
 Et Cetera	3m
 Etcetera Ejikeme	3m
-Etchebarne	3ȅ
-Etchegaray	3Eȅ
-Etchepare	3Ȇ
-Etcheverry	3Ȇ
+Etchebarne	3Ȃ
+Etchegaray	3EȂ
+Etchepare	3ȃ
+Etcheverry	3ȃ
 Etchika Choureau	3a
 Etchu Tabe	3EFǬ
 E. T. Cook	12m
@@ -54,20 +52,20 @@ Etdrick Bohannon	3EK
 Été 67	36m
 È˜tefan Miu	3CEF
 Edward Tegla Davies|E. Tegla Davies	3W
-Etëhem Bey Mollaj	3Wǵ
+Etëhem Bey Mollaj	3W
 Etëhem Haxhiademi	3W
 Etel Adnan	2Wfpǵǽ
 Etela Farkašová	3Wfǵ
 Etela Studeníková	3c
 Etel Balogh	3a
-Etelberto	3ȍȎ
+Etelberto	3Ȋȋ
 Etel Billig	3a
 Etelburga de Kent|Æthelburh of Kent	3ė
 Etel Csigaházy	3a
 Eteldreda de Ely	2ė
 Etele Baráth	3r
 Etele Szüts	3c
-Etelfleda	3ȍ
+Etelfleda	3Ȋ
 Etel Judik	3a
 Etelka Anna Leadlay	3cly
 Etelka Bálintffy	3W
@@ -98,7 +96,7 @@ Etel Kemény	3cl
 Etel Lángh	3a
 Etel Méry	3c
 Eté & Los Problems	3m
-Etelredo	3ȍ
+Etelredo	3Ȋ
 Etel Sanchez	3EN
 Etel Serfőzy	3a
 Etel Szilágyi	3a
@@ -108,7 +106,7 @@ Etelvina Amália de Siqueira	3qwĲ
 Etelvina Lopes de Almeida	3W
 Etelvina Maldonado	3m
 Etelvina Peña	3aps
-Etelvina Villanueva y Saavedra	3Wǵ
+Etelvina Villanueva y Saavedra	3W
 Etelvino Lins	3ĳ
 Etelvino Vázquez	3a
 Etelvino Vega	3ĝ
@@ -163,7 +161,7 @@ Eternal Reign	3m
 Eternal Solstice	3m
 Eternal Tango	36m
 Eternal Tapestry	3m
-Eternal Tears of Sorrow	2mȀ
+Eternal Tears of Sorrow	2m
 Eternal Triangle	3m
 Éterne d'Évreux	3ė
 Eterne Rima	3m
@@ -185,7 +183,7 @@ Etgar Keret	2Wadǵ
 Etha Fles	3Wp
 Ethal Fraser	3EFj
 Ethaline Cortelyou|Ethaline Hartge Cortelyou	3cl
-Ethan	3Wǵ
+Ethan	3W
 Ethan Adams	3E
 Ethan Aguigui	3E
 Ethan A. Hitchcock	3Wĝ
@@ -201,7 +199,7 @@ Ethan Ampadu	2EFǭǯ
 Ethan Amundsen-Day	3EF
 Ethan Apkakou	3EFǢ
 Ethan Ash	3m
-Ethane Azoulay|Ethan Azoulay	3EFǯ
+Ethane Azoulay|Ethan Azoulay	3EF
 Ethan Ball	3EĪ
 Ethan Bamber	3E
 Ethan Bandré	3EF
@@ -275,7 +273,7 @@ Ethan Dizon	3a
 Ethan Dobbelaere	3EFǬ
 Ethan Dobbins	3E
 Ethan Doherty	3E
-Ethan Dolan	3ǲǳ
+Ethan Dolan	3ǳ
 Ethan Downs	3EĪ
 Ethan Dreissigacker	3E
 Ethan Driskell	3EĪ
@@ -289,7 +287,7 @@ Ethan Ekk	3EN
 Ethan Embry	2aǶ
 Ethan Ennis	3EF
 Ethan Erhahon	3EF
-Ethan Erickson	3aǴ
+Ethan Erickson	3a
 Ethan Espinoza	3EF
 Ethan Esposito	3EK
 Ethan Evans	3EĪ
@@ -298,7 +296,7 @@ Ethan Eyles	3E
 Ethan Farmer	3m
 Ethan Faulkner	3EK
 Ethan Fernea	3EĪ
-Ethan Finlay	3EFǬǯ
+Ethan Finlay	3EFǬ
 Ethan Fisher	3E
 Ethan Fixell	3m
 Ethan Francois-Ravalier	3EF
@@ -348,7 +346,6 @@ Ethan Ingram	3EFǥ
 Ethan Ischer	3EP
 Ethan Iverson	3mĀĨ
 Ethan James	3E
-Ethan James Green	3Ǵ
 Ethan John	3EĪ
 Ethan Johns	3m
 Ethan Johnston	3EFǥ
@@ -367,7 +364,6 @@ Ethan Kelly	3Wǲ
 Ethan Kenning	3m
 Ethan Kilmer	3EĪ
 Ethan King	3E
-Ethan Klein	3ǳ
 Ethan Kleinberg	3W
 Ethan Kleinschmit	3EĮ
 Ethan Kohler	3EFǬ
@@ -462,7 +458,7 @@ Ethan Salas	3EĮ
 Ethan Sanchez	3EĪ
 Ethan Sanders	3E
 Ethan Sandler	3a
-Ethan Santos	3EFǭ
+Ethan Santos	3EF
 Ethan Scally	3EFǬ
 Ethan Schilte-Brown	3EF
 Ethan Siegel	3Wc
@@ -474,7 +470,7 @@ Ethan Spaulding	3d
 Ethan Staddon	3E
 Ethan Stangle	3EĪ
 Ethan Stanley	3E
-Ethan Stiefel	3anǶ
+Ethan Stiefel	3an
 Ethan Stoller	3m
 Ethan Strand	3E
 Ethan Strange	3E
@@ -489,7 +485,6 @@ Ethan Tovo	3EP
 Ethan Tracy	3Eĭ
 Ethan Vanacore-Decker	3EFǬ
 Ethan van Leeuwen	3E
-Ethan Van Sciver	3ǲ
 Ethan Vasko	3EĪ
 Ethan Vaz	3EX
 Ethan Ventosa	3EFǦ
@@ -510,7 +505,7 @@ Ethan Wesloski	3EĪ
 Ethan Westbrooks	3EĪ
 Ethan Westera	3E
 Ethan Wheatley	3EFǥ
-Ethan White	3EFǬǭ
+Ethan White	3EFǬ
 Ethan Wiley	3dm
 Ethan William Childress	3a
 Ethan Williams	3EFǥ
@@ -518,7 +513,6 @@ Ethan Wilson	3EĮ
 Ethan Wiltshire	3Eī
 Ethan Wolf	3EĪ
 Ethan Wragge	3EK
-Ethan Wu	3Ǵ
 Ethan Wyttenbach	3E
 Ethan Yates	3EG
 Ethany Mahoto	3EF
@@ -530,7 +524,7 @@ Ethar El-Katatney	3W
 Etha Richter	3ps
 E. Thayer Gaston	3ě
 Eth Clifford	3W
-Ethel	3ȏ
+Ethel	3Ȍ
 Ethel Adelaide Parker	3m
 Ethel Afamado	3Wmuǵ
 Ethel Agnes Bartlett	3mĨ
@@ -572,7 +566,6 @@ Ethel Bilbrough	3ě
 Ethel Black Kealing	3W
 Ethel Blanchard Collver	3p
 Ethel Bliss Platt	3ET
-Ethel Booba	3ǳ
 Ethel Borden	3a
 Ethel Boyce	3EmĨĮ
 Ethel B. Power	3W
@@ -619,8 +612,6 @@ Ethel de Fraine|Ethel Louise de Fraine	3cly
 Ethel Dench Puffer Howes	3ě
 Ethel Doherty	3W
 Ethel Dovey	3a
-Etheldred	3Ȋ
-Etheldreda	3Ȋ
 Etheldred B. Barry	3p
 Etheldred Benett	3cly
 Ethel Duffy Turner	3W
@@ -631,7 +622,7 @@ Ethel Ekpe	3a
 Ethel M. Elderton|Ethel Elderton	3clt
 Ethelene Crockett	3Ĕ
 Ethel Ennis	3m
-Ethel Ernistine Harper|Ethel Ernestine Harper	3aǴǷ
+Ethel Ernistine Harper|Ethel Ernestine Harper	3aǷ
 Ethel Ernst	3E
 Ethel Eshun	3m
 Ethel Evans	3p
@@ -667,7 +658,7 @@ Ethel Hallor	3a
 Ethel Hansa	3am
 Ethel Harrington	3Eī
 Ethel Hassell	3c
-Ethel Hatch	3pǴ
+Ethel Hatch	3p
 Ethel Haydon	3am
 Ethel Haythornthwaite	3W
 Ethel Helene Coen	3W
@@ -775,12 +766,11 @@ Ethel Raby	3E
 Ethel Raim	3m
 Ethel Raybould	3clt
 Ethel Ray Nance	3W
-Ethelreda	3Ȋ
 Ethelreda Leopold	3aǷ
 Ethelreda Lewis	3W
 Ethelred Sorzano	3E
 Ethelred Taunton	3W
-Ethel Reed	3pǴ
+Ethel Reed	3p
 Ethel Remey	3aǷ
 Ethel Reschke	3a
 Ethel R. Harraden	3mĨ
@@ -871,7 +861,7 @@ Ethereal	3m
 Ethereal in E	3m
 Ethereal Pandemonium	3m
 Éthère de Lyon	3ė
-Etheridge	3Ȅ
+Etheridge	3ȁ
 Etheridge Knight	3Wǵ
 Etherington	3E
 The Etherington Brothers	3W
@@ -884,13 +874,12 @@ Ethiéne Guerra	3cly
 Ethienne Reynecke	3E
 Ethie Sousa	3BE
 Ethilda Budgett-Meakin Herford	3Ĕ
-Ethington	3Ȅ
+Ethington	3ȁ
 Ethiopian Records	3m
 The Ethiopians	3mā
 Ethirajalu Govindarajalu	3cy
 Ethiran Kathiravan	3W
 Ethlemahu Sintayehu	3Eī
-Ethlie Ann Vare	3Ǵ
 Ethlyne Clair	3aǷ
 Ethlyn Tate	3Eī
 Ethlyn T. Clough	3W
@@ -903,7 +892,7 @@ Ethnic Cleansing	3ċ
 Ethnic Heritage Ensemble	3mĀ
 Ethnix	3m
 Ethnoworld	3m
-Ethofer	3Ȃ
+Ethofer	3ǿ
 E. Thomas Wood	1ě
 E. Thompson	1p
 Ethon Archer	3EF
@@ -931,22 +920,22 @@ Etibar Vəliyev	3W
 Eti Bitton	3m
 Etidal Osman	3W
 Eti Elboim	3W
-Étiemble	3Ȇ
+Étiemble	3ȃ
 Etiene Lapeire	3W
 Etien Levi	3m
-Étienne	2Wmsȏ
+Étienne	2WmsȌ
 Etienne Abelin	3hm
 Étienne Achille Demahis	3p
 Etienne Achille Réveil	3p
 Étienne Aignan	3Wǵ
 Etienne Aigner	3e
 Étienne Aiguesparse	3r
-Etienne Alain Djissikadie	3EFǪǯ
+Etienne Alain Djissikadie	3EFǪ
 Etienne Albert Eugène Joannon-Navier	3p
 Étienne Alexandre Bardin	3W
 Etienne Allaire	3W
 Etienne Allegrain	3p
-Etienne Amenyido	3EFǣǪǮ
+Etienne Amenyido	3EFǣǪ
 Etienne Anheim	3ě
 Étienne Ansault	3W
 Etienne Antheunis	3EĬ
@@ -973,7 +962,7 @@ Etienne Bagchus	3ps
 Étienne Bally	3E
 Étienne Balsan	3E
 Étienne Baluze	3ě
-Etienne Barbara	1EFǮ
+Etienne Barbara	1EF
 Étienne Bardon	3m
 Étienne Barilier	3W
 Étienne Barillier	3W
@@ -1001,7 +990,7 @@ Etienne Bernard Barrière	3m
 Étienne Billot	3Om
 Etienne Bimbenet	3f
 Étienne Binet	3W
-Etienne Bito'o	3EFǪǯ
+Etienne Bito'o	3EFǪ
 Etienne Bizamana	3Eī
 Étienne Blandin	3p
 Étienne Blon	3r
@@ -1047,7 +1036,7 @@ Etienne Camara	3EFǢ
 Etienne Cap	3m
 Étienne Capoue	2EFǢǯ
 Étienne Carasco	3EFǢ
-Étienne Carjat	2Wpǵ
+Étienne Carjat	2Wp
 Etienne Caron	3p
 Étienne Cartier	3fp
 Étienne Catta	3W
@@ -1109,7 +1098,7 @@ Etienne de Bonneuil	3r
 Étienne de Clave	3c
 Etienne Déconfin	3m
 Étienne de Courcelles	3ct
-Étienne de Crécy	3DmȀ
+Étienne de Crécy	3Dm
 Etienne Decrept	3Wp
 Étienne Decroux	2a
 Étienne de Flacourt	3Qcyě
@@ -1143,7 +1132,7 @@ Etienne De Ré	3Eī
 Étienne de Riche	3W
 Etienne Dermaut	3EK
 Etienne de Rocher	3m
-Étienne de Rouen	3Wěǵ
+Étienne de Rouen	3Wě
 Étienne-François de Sénovert|Etienne de Sénovert	3ě
 Étienne de Silhouette	3Wě
 Étienne Desmarteau	2Eī
@@ -1164,7 +1153,7 @@ Etienne Diemunsch	3E
 Étienne Dinet|Nasreddine Dinet	2Wp
 Étienne Dive	3c
 Étienne d'Obazine|Stephen of Obazine	3ė
-Étienne Dolet	2WǵǼ
+Étienne Dolet	2WǼ
 Étienne Dominique Olry	3c
 Étienne Dorfeuille	3EĬ
 Étienne Draber	3a
@@ -1231,7 +1220,6 @@ Etienne Gailly	3E
 Étienne Gajan	3Eī
 Étienne Galloy	3Wad
 Étienne Garcin	3Wǵ
-Etienne Gardé	3ǳ
 Étienne Garnier-Pagès|Étienne Joseph Louis Garnier-Pagès	3ě
 Étienne-Gaspard Robert	3c
 Étienne Gaudet	3p
@@ -1254,7 +1242,6 @@ Gnassingbé Eyadéma|Étienne Gnassingbé Eyadéma	2Ǻ
 Etienne Grandjean	3cmyĔ
 Etienne Green	1EFgǢǥ
 Étienne Grimod	3EĬ
-Étienne Grosclaude	3ǳ
 Étienne Guéreau	3mĨ
 Étienne Guibel	3E
 Auguste Etienne Guillaumot|Étienne Guillaumot	3W
@@ -1293,7 +1280,6 @@ Etienne-Jean-Franklin Dubois|Jean Étienne Franklin Dubois	3p
 Étienne-Joseph Floquet	3m
 Étienne Joseph Jules Bresson	3W
 Étienne Joumard	3EK
-Étienne Jouneau	3ǲ
 Étienne Jourdain	3E
 Étienne Jourdan	3Wm
 Étienne Jourde	3EFǢ
@@ -1442,7 +1428,7 @@ Etienne Oosthuizen	3E
 Étienne Parrocel	3p
 Étienne Pascal	1ct
 Étienne-Paschal Taché	3Ĕ
-Étienne Pasquier	2WměǵǼ
+Étienne Pasquier	2WměǼ
 Étienne Patte	3cyě
 Etienne-Paul-Emile-Marie Beynet	3ĝ
 Étienne Pavillon	3Wǵ
@@ -1483,7 +1469,7 @@ Etienne Raffort	3p
 Etienne Ramm	3cy
 Étienne Rebaudengo	3W
 Etienne Regnault	3p
-Etiënne Reijnen	3EFǩǭ
+Etiënne Reijnen	3EFǩ
 Étienne Renard	3m
 Etienne Rendu	3p
 Etienne Renkewitz	3E
@@ -1585,11 +1571,11 @@ Etienne Villequin	3p
 Étienne Willem	1Wp
 Étienne Wolff	3cy
 Étienne Yanou	3W
-Étienne Youte Kinkoue	3EFǢǪǭ
+Étienne Youte Kinkoue	3EFǢǪ
 Étienne Yver	3prs
 Etienne Zack	3p
 Etienne Zaman	3EF
-Etien Velikonja	3EFǮ
+Etien Velikonja	3EF
 Etie van Rees	3p
 Eti Haungatau	3E
 Etika	2ǲ
@@ -1598,7 +1584,7 @@ Etilmon J. Stark	3m
 Etilso Martínez	3EF
 Etimad Başkeçid	3W
 Etimani Maio	3EF
-Etim Ėmin	3Wǵ
+Etim Ėmin	3W
 Etim Esin	3EFǪ
 Etimoni Timuani	3EFīǭ
 Etinosa Erevbenagie	3EK
@@ -1612,12 +1598,12 @@ Etisha Das	3E
 Eti Tavares	3EFǪ
 Etiyé Dimma Poulsen	3s
 Etka Sever	3E
-Etkind	3ȇ
+Etkind	3Ȅ
 Etlar Lester Nielsen	3cy
 Etleva Shemai	3Om
 Étlio|Aethlius	3ě
 E. T. Mensah	3m
-Etna	3mȏ
+Etna	3mȌ
 Etna Estrems Fayos	3r
 Etna Kontrabande	3mā
 Etna Velarde	3Wp
@@ -1629,7 +1615,7 @@ Etno Engjujt	3m
 Etoiles	3ǲ
 ETOLUBOV	3m
 Eto Mori	3WĴ
-Eton	3Ȅ
+Eton	3ȁ
 Etonia Dogalau	3EF
 Etonia Nabuli	3E
 Etonia Waqa	3E
@@ -1661,7 +1647,7 @@ Etrit Berisha	2EFgǝ
 Etron Fou Leloublan	3m
 Etruscus	3W
 Etsaiak	3mċ
-Etsanyi Tukura	3ǲǴ
+Etsanyi Tukura	3Ǵ
 E.T.S. Appleyard	3c
 Etsion Nimrod	3d
 Etson Barros	3Eī
@@ -1670,13 +1656,13 @@ Etsubdink Legesse	3p
 Etsudo Fujisawa	3p
 Etsuhiro Takeichi	3Eĭ
 Etsu Inagaki Sugimoto	3W
-Etsuji	3ȋ
+Etsuji	3Ȉ
 Etsuji Azuma	3a
 Etsuji Fujita	3E
 Etsuji Ogawa	3m
 Etsuji Taniguchi	3EĮ
 Etsukichi Kunimiyama	3E
-Etsuko	3ȋ
+Etsuko	3Ȉ
 Etsuko Arai	3W
 Etsuko Bushika	3W
 Etsuko Gotō	3a
@@ -1775,7 +1761,7 @@ Etsuzō Furuta	3c
 Etsuzō Kawai	3W
 Etsuzō Matsuyama	3W
 Etsuzo Tsukada	3cy
-Etta	3mȊ
+Etta	3mȇ
 Etta Baker	3mu
 Etta Becker-Donner	3Qclě
 Etta Blaisdell McDonald	3W
@@ -1824,15 +1810,15 @@ Ettie Stewart Steele	3cl
 Etti Grotes	3am
 Etti Joutsen	3W
 Etti Kari	3am
-Ettinger	3Ȅȇ
+Ettinger	3ȁȄ
 Etti Plesch	3m
 Etti-Rosa Spirer	3r
-Ettl	3Ȃ
-Ettle	3Ȃ
-Ettling	3Ȃ
-Ettlinger	3Ȃ
+Ettl	3ǿ
+Ettle	3ǿ
+Ettling	3ǿ
+Ettlinger	3ǿ
 Oélilton Araújo dos Santos|Etto	3ǟ
-Ettora	3ȍ
+Ettora	3Ȋ
 Ettore Abbiati	3E
 Ettore Agazzani	3EFgǝǤ
 Ettore Allegra	3E
@@ -1947,7 +1933,7 @@ Ettore Diliberto	3m
 Ettore Donati	3CEFǤ
 Ettore Donini	3p
 Ettore Fabbro	3E
-Ettore Fabietti	3Wěǵ
+Ettore Fabietti	3Wě
 Ettore Fagiuoli	3r
 Ettore Falconieri	3m
 Ettore Farina	3EFǤ
@@ -1974,7 +1960,7 @@ Ettore Geri	3a
 Ettore Ghiglione	3EF
 Ettore Giannini	3ad
 Ettore Girardengo	3EFǑǤ
-Ettore Gliozzi	3EFǤǮ
+Ettore Gliozzi	3EFǤ
 Ettore Gotti Tedeschi	3ě
 Ettore Gracis	32hm
 Ettore Griffini	3EFǤ
@@ -2007,7 +1993,7 @@ Ettore Manni	3a
 Ettore Mannucci	3CEFǒǤ
 Ettore Manzolini	3ES
 Ettore Marangoni	3s
-Heitor Marcelino Domingues|Ettore Marcelino Dominguez	3ġǮ
+Heitor Marcelino Domingues|Ettore Marcelino Dominguez	3ġ
 Ettore Marchi	3EFǤ
 Ettore Marchiafava	3cyĔ
 Ettore Maria Fizzarotti	3d
@@ -2021,7 +2007,7 @@ Ettore Mazzanti	3a
 Ettore Mazzarri	3c
 Ettore Mazzoleni	3hm
 Ettore Meini	3EĬ
-Ettore Mendicino	3EFǝǤǮ
+Ettore Mendicino	3EFǝǤ
 Ettore Milano	3EĬ
 Ettore Minoretti	3W
 Ettore Mo	3W
@@ -2069,7 +2055,7 @@ Ettore Pozzoli	3mĨ
 Ettore Puricelli	2CEFǑǨǮ
 Ettore Recagni	3CEFǝǤ
 Ettore Regàlia	3cyě
-Ettore Reynaudi	3CEFǒǤǯ
+Ettore Reynaudi	3CEFǒǤ
 Ettore Rigotti	3muħ
 Ettore Rivolta	3E
 Ettore Roesler Franz	3p
@@ -2117,8 +2103,8 @@ Ettore Zapparoli	3Em
 Ettore Zini	3CEFgǤ
 Ettore Zoccoli	3f
 Ettore Zuccheri	3EK
-Ettori	3ȁ
-Ettorina	3ȍ
+Ettori	3Ǿ
+Ettorina	3Ȋ
 Ettorina Mazzucchelli	3n
 Ettrick William Creak	3c
 Ettson Ayón	3EFǫǬ
@@ -2153,7 +2139,7 @@ Etxahun Lekue	3Wm
 Etxi	3āċ
 Etya Zar	3W
 Etyen Mahçupyan	3Wě
-E-type	2WmēȀ
+E-type	2Wmē
 Etzaz Hussain	3EFǏǯ
 Etzel Cardeña	3ě
 Etzel Gysling	3cy

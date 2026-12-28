@@ -58,7 +58,7 @@ Miodrag Krčmarik	3a
 Miodrag Krivokapić	3CEFa
 Miodrag Krstić	3W
 Miodrag Krstović	3a
-Miodrag Kustudić	3EFǮ
+Miodrag Kustudić	3EF
 Miodrag Latinović	3EF
 Miodrag Lazarević	3a
 Miodrag Lazić	3WĔ
@@ -83,7 +83,7 @@ Miodrag Nagorni	3p
 Miodrag Nikolić	3EK
 Miodrag Novaković	3Wd
 Miodrag Ognjanović	3a
-Miodrag Pantelić	3CEFǮ
+Miodrag Pantelić	3CEF
 Miodrag Paunović	3EF
 Miodrag Pávlovitch|Miodrag Pavlović	3WĔǵ
 Miodrag Pejković	3a
@@ -103,7 +103,7 @@ Miodrag Radonjić	3a
 Miodrag Radovanović	3a
 Miodrag Radović	3CEF
 Miodrag Radulovacki	3cy
-Miodrag Radulović	3CEFǯ
+Miodrag Radulović	3CEF
 Miodrag Rajičić	3ě
 Miodrag Ranojević	3EF
 Miodrag Rogić	3p
@@ -162,13 +162,13 @@ Mioko Yamaguchi	3m
 Mio Kudō	3aǴ
 Mio Kuroiwa	3E
 Mio Kurosaki	3W
-Miola	3ȁ
+Miola	3Ǿ
 Miola Sitaj	3a
 Mioljub Denić	3EK
 Mio Marumoto	3E
 Mio Masuda	3a
 Mio Matsuda	3m
-Mio Minato	3aǴ
+Mio Minato	3a
 Miomira Dragićević	3am
 Miomir Dašić	3ě
 Miomir Denić	3p
@@ -184,7 +184,7 @@ Mio Miyatake	3a
 Mio Momono	3Eǰ
 Mio Morioka	3m
 Mio Mushika	3ET
-Mion	3mȆ
+Mion	3mȃ
 Miona Hori	3ǲǴ
 Mio Nakamura	3am
 Mio Nakata	3EV
@@ -211,13 +211,13 @@ Mio Ōkame	3a
 Mio Okamoto	3aǴ
 Mio Ōkawa	3a
 Mio Ōkouchi	3a
-Mio Otani	2CEFajǬǮǴ
+Mio Otani	2CEFajǬǮ
 Mio Pang Fei	3p
 Miorahasina Lorah	3aǲ
 Mior Ahmat Zaudi	3a
 Miora Razafindrakoto	3E
 Mior Dani	3EFǬ
-Miori	3ȁ
+Miori	3Ǿ
 Miori Ichikawa	3a
 Miori Inata	3W
 Miori Kuroki	3a
@@ -226,12 +226,12 @@ Miori Odagiri	3a
 Miori Ohkubo	3am
 Miori Ono	3EFjǬ
 Miori Shimosaka	3E
-Miori Takimoto	3amǴ
+Miori Takimoto	3am
 Mio Saeki	3m
 Mio Saitō	3W
 Mio Sakaguchi	3m
 Mio Sakamoto	3E
-Mio Sakuma	3aǲ
+Mio Sakuma	3a
 Mio Satō	3EV
 Mio Sawachi	3m
 Mio Shinozaki	3EK
@@ -240,23 +240,22 @@ Mio Shiraishi	3EKW
 Mio Shirakane	3E
 Miosotis Heredia	3E
 MioSoty	3am
-Christophe Miossec|Miossec	3Wamķǵ
+Christophe Miossec|Miossec	3Wamķ
 Mio Suemasa	3EĬ
 Mio Sugiyama	3a
 Mio Suzuki	3E
-Miot	3Ȇ
-Mio Takahashi	3aǴ
+Miot	3ȃ
+Mio Takahashi	3a
 Mio Takaki	3am
 Mio Takaoka	3EFjǬ
 Mio Takeuchi	3a
-Mio Tanabe	3Ǵ
 Miō Tanaka	3aǴ
 Mio Tetsudo	3a
 Miotisoa Rasendra	3ET
 Mio Tomano	3a
 Mio Tsumura	3E
 Mio Tsuneyasu	3EFǬ
-Miotto	3ȁ
+Miotto	3Ǿ
 Mio Uema	3a
 Mio Umeda	3a
 Miou-Miou	2am
@@ -269,6 +268,6 @@ Mio Yamanaka	3E
 Mio Yasuda	3a
 Mio Yasumoto	3m
 Mio Yoneda	3a
-Mio Yūki	3aǴ
+Mio Yūki	3a
 Miozän	3mċ
 Miozō Ichimura	3p

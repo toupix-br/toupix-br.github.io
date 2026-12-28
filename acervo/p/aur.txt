@@ -3,9 +3,9 @@ Aura Andreea Munteanu	3EG
 Aura Buzescu	3a
 Aura Carreira Moreno	3cly
 Aura Castro	3s
-Auracher	3Ȃ
+Auracher	3ǿ
 Aura Christi	3Wǵ
-Aura Cristina Geithner	3amǴ
+Aura Cristina Geithner	3am
 Aura Cristina Salazar	3EX
 Aura Cumes Simón	3Wcě
 Aura D'Angelo	3m
@@ -37,7 +37,7 @@ Aurand Harris	3W
 Aurang Zeb	3Eī
 Aurangzeb Baloch	3EF
 Aurania Rouverol	3W
-Aura Noir	2mȀ
+Aura Noir	2m
 Aura Nurmi	3W
 Aura Nyholm	3EFj
 Aura Páez	3E
@@ -54,8 +54,8 @@ Aura Timen	3Ĕ
 Aura Twarowska	3Omě
 Aura Urziceanu	3mĀ
 Aura Xilonen	3W
-Aurbach	3Ȃ
-Aurbacher	3Ȃ
+Aurbach	3ǿ
+Aurbacher	3ǿ
 Aure	3EFg
 Aurea Agostinho	3E
 Aurea Aguilar	3p
@@ -84,7 +84,7 @@ Aure Atika	2ad
 Aureel Vandendriessche|Aurèle Vandendriessche	3E
 Aurėja Beniušytė	3Eī
 Aurel	3Wad
-Aurela	3ȏ
+Aurela	3Ȍ
 Aurel Acasandrei	3p
 Aurél Ács	3r
 Aurel Aigner	3E
@@ -161,13 +161,13 @@ Aurel Giurumia	3a
 Aurel Gore	3m
 Aurél Gredinár	3WĔ
 Aurel Grigoraș	3hm
-Aurel Guga	3EFǮ
+Aurel Guga	3EF
 Aurel Gurghianu	3W
 Aurél Hajtó	3cě
 Aurel Hermansyah	3a
 Aurél Hofbauer	3W
 Aurélia Cota|Aurelia	2ǻ
-Aurelia	3ȍȏ
+Aurelia	3ȊȌ
 Aurelia Antonina	3ǻ
 Aurélia Arandi-Longpré	3a
 Aurelia Arkotxa	3Wǵ
@@ -219,14 +219,14 @@ Aurelia Molins	3Ĕ
 Aurèlia Muñoz Ventura	3s
 Aurelia Musto	3a
 Aureliano|Aurelian	1ǻ
-Aurelian	3ȇ
-Aureliana	3ȍ
+Aurelian	3Ȅ
+Aureliana	3Ȋ
 Aureliana Beltrami	3Om
 Aureliana Croce	3EFjǤ
 Aurelia Nais	3ǻ
 Aurelian Andreescu	3mr
 Aurelia Navarro Moreno	3p
-Aurelian Chițu	3EFǯ
+Aurelian Chițu	3EF
 Aurelian Ciuciulete	3EF
 Aurel Iancu	3ě
 Aurelian Dănilă	3W
@@ -360,7 +360,7 @@ Aurelie Groizeleau	3E
 Aurélie Halbwachs	3EĬ
 Aurélie Joly	3E
 Aurélie Jonary	3Eī
-Aurélie Kaci	3EFjǢǯ
+Aurélie Kaci	3EFjǢ
 Aurélie Kamga	3Eī
 Aurélie Konaté	3a
 Aurélie Lacour	3E
@@ -369,18 +369,18 @@ Aurélie Lévy	3W
 Aurélie Lierman|Aurélie Nyirabikali Lierman	3m
 Aurelie Luhaka	3E
 Aurélie Malaussena	3EG
-Aurélie matéo	3aǴ
+Aurélie matéo	3a
 Aurelie Moeremans	3a
 Aurélie Moisan	3E
 Aurélie Monvoisin	3E
 Aurélie Muller	3EN
-Aurélien	3ȍ
+Aurélien	3Ȋ
 Aurélien Abily	3E
 Aurélien Agnan	3EU
 Aurélien Alvarez	3ct
 Aurélie Naud	3EFjǢ
 Aurélien Azar	3E
-Aurélien Barrau	3Wcfǵ
+Aurélien Barrau	3Wcf
 Aurélien Béco	3E
 Aurélien Bekogo	3EFǪ
 Aurélien Bellanger	3EWa
@@ -392,12 +392,12 @@ Aurélien Bonneteau	3EĬ
 Aurélien Bouly	3m
 Aurélien Bozonet	3E
 Aurélien Callandret	3E
-Aurélien Capoue	3EFǢǯ
+Aurélien Capoue	3EFǢ
 Aurélien Champenois	3EĬ
 Aurélien Chaussade	3a
 Aurélien Chedjou	2EFǠǢǪǭ
 Aurélien Clerc	3EĬ
-Aurélien Collin	3EFǢǫǭ
+Aurélien Collin	3EFǢǫ
 Aurélien Cologni	3E
 Aurélien Comte	3EP
 Aurélien Costeplane	3EĬ
@@ -421,7 +421,7 @@ Aurélien Dunand-Pallaz	3E
 Aurelien Dunis	3EX
 Aurélien Duval	3EĬ
 Aurélie Nemours	3Wp
-Aurélien Faivre	3EFǢǭ
+Aurélien Faivre	3EFǢ
 Aurélien Fernandez	3W
 Aurélien Fornier	3E
 Aurélien Gabrielli	3a
@@ -444,12 +444,11 @@ Aurélien Manya	3W
 Aurélien Mazel	3EFǢ
 Aurélien Miralles	3cy
 Aurélien Molas	3W
-Aurélien Montaroup	3CEFǢǭ
+Aurélien Montaroup	3CEFǢ
 Aurélien Morandière	3E
 Aurélien Moulin	3EĬ
 Aurélien Nattes	3CEFǢ
-Aurelien Ng	3Ǵ
-Aurélien Ngeyitala	3EFǢǪǯ
+Aurélien Ngeyitala	3EFǢǪ
 Aurélien Nguiamba	3EFǢ
 Aurélien Norest	3EFǢ
 Aurélien Panis	3EP
@@ -540,7 +539,7 @@ Aurelina Medeiros	3ĳ
 Aurelino Costa	3Wǵ
 Aurelino Leal	3Ĳĳ
 Aurelino Paulino	3ĳ
-Aurelio	3ȍ
+Aurelio	3Ȋ
 Aurelio Acevedo-Rodríguez	3cy
 Aurelio Aguirre	3Wǵ
 Aurelio Alcón	3W
@@ -651,7 +650,7 @@ Aurelio León	3EFĥǦ
 Aurelio Leo Virisario	3EF
 Aurelio Lepre	3ě
 Aurelio Liotta	3ĝ
-Aurelio Lippo Brandolini	3WǵǼ
+Aurelio Lippo Brandolini	3WǼ
 Aurelio Lomi	3p
 Aurelio Lommi	3EFǤ
 Aurelio López	3EĮ
@@ -760,7 +759,7 @@ Aureliu Cornea	3Wa
 Aureliu Emil Săndulescu	3c
 Aureliu Manea	3Wa
 Aureli Urbański	3Wǵ
-Aurelius	3ĔȂ
+Aurelius	3Ĕǿ
 Aurelius Arcadius Charisius	3ǻ
 Aurelius Belei	3W
 Aurelius Efstratiadis	3W
@@ -773,7 +772,7 @@ Aurelius Opilius	3W
 Aurelius O. Revenaugh	3p
 Aurelius Polzer	3W
 Aurelius Sarapammon	3E
-Sexto Aurélio Vítor|Aurelius Victor	2Wěǵǻ
+Sexto Aurélio Vítor|Aurelius Victor	2Wěǻ
 Aureliu Weiss	3W
 Aureli Vila i Gómez	3m
 Aurel Jiquidi	3p
@@ -799,9 +798,9 @@ Aurel Manthei	3a
 Aurel Mărăcescu	3E
 Aurel Maria Baros	3W
 Aurel Marin	3W
-Aurel Mayori|Aurel Mayori Putri	3amǲ
+Aurel Mayori|Aurel Mayori Putri	3am
 Aurel Meinhold	3W
-Aurel Mertz	3aǳ
+Aurel Mertz	3a
 Aurel Mihale	3W
 Aurel Miheleș	3d
 Aurél Milloss	3n
@@ -882,7 +881,7 @@ Aurel Zehrer	3E
 Aurel Zimmermann	3p
 Auremir Evangelista|Auremir	3BEǈ
 Auren Halbert	3E
-Áureo	3Ȏ
+Áureo	3ȋ
 Áureo Ameno	3Ĳ
 Áureo Baqueiro	3m
 Aureo Bis Mas de Xaxars	3r
@@ -896,7 +895,7 @@ Aureo Lopes	3EF
 Áureo Rebolé Eguaras	3s
 Áureo Vidal Ramos	3ĳ
 Aure Sánchez	3a
-Aurescu	3ȇ
+Aurescu	3Ȅ
 Aure Séguier	3Wa
 Aureta Thomollari	3W
 Auretta Gay	3a
@@ -913,19 +912,18 @@ Aurica Rotaru	3m
 Auricélia Freitas de Assis	3ĳ
 Auricélio Neres Rodrigues	3BE
 Auricélio Soares dos Santos	3BE
-Aurich	3Ȃ
+Aurich	3ǿ
 Aurichu Pereira	3p
 Auricle Ensemble	3m
-Auri Dias Faustino	3ǟǭ
+Auri Dias Faustino	3ǟ
 Auriel Andrew	3Wm
 Auriel Bessemer	3p
 Aurielle Marie	3W
-Aurier	3Ȇ
+Aurier	3ȃ
 Aurieus Minton	3EĪ
 Aurieyall Scott	3Eī
-Aurifaber	3Ȃ
+Aurifaber	3ǿ
 Aurifex	3W
-Auri Kananen	3ǲ
 Aurilla Furber	3Wǵ
 Auri López	3Ǵ
 Aurimar Rocha	3ı
@@ -935,7 +933,7 @@ Aurimas Babkauskas	3a
 Aurimas Didžbalis	3E
 Aurimas Jasilionis	3EK
 Aurimas Kieža	3EK
-Aurimas Kučys	3EFǯ
+Aurimas Kučys	3EF
 Aurimas Lankas	3E
 Aurimas Majauskas	3EK
 Aurimas Pipiras	3į
@@ -951,7 +949,6 @@ Aurino Bonfim	3bp
 Aurino do Nascimento Valois	3ĳ
 Aurino Ferreira	3m
 Aurin Squire	3W
-Auriol	3Ȋ
 Auriol Dongmo	2E
 Auriol Guillaume	3EFǢ
 Auriol Lee	3a
@@ -972,7 +969,7 @@ Auron MacIntyre	3W
 Auron Miloti	3CEF
 Auron Tare	3ě
 Auroop Ratan Ganguly	3c
-AURORA	26ċĒĨȎ
+AURORA	26ċĒĨȋ
 Aurora Abásolo	3m
 Aurora Abatangelo	3E
 Aurora Alonso	3a
@@ -1001,7 +998,6 @@ Aurora Bosch	3n
 Aurora Bowie	3E
 Aurora Brăescu	3Om
 Aurora Bretón	3E
-Aurora Browne	3ǳ
 Aurora Brunet Farnós	3E
 Aurora Buades	3Om
 Aurora Cáceres	3W
@@ -1118,8 +1114,8 @@ Aurora Quattrocchi	3a
 Aurora Redondo	3a
 Aurora Reinhard	3s
 Aurora Rettore	3Om
-Aurora Reyes Flores	3Wpǵ
-Aurora Ribero	3amǴ
+Aurora Reyes Flores	3Wp
+Aurora Ribero	3am
 Aurora Roald	3a
 Aurora Robles	3Ǵ
 Aurora Robson	3s
@@ -1161,11 +1157,11 @@ Aurora Vidal Martínez	3W
 Aurora Villa	3ENĔī
 Aurora Villalobos	3Ǵ
 Aurora Villalobos Gómez	3r
-Aurora von Königsmarck|Maria Aurora von Königsmarck	2Waǵ
+Aurora von Königsmarck|Maria Aurora von Königsmarck	2Wa
 Aurora Walker	3a
 Aurora Y. Rocha-Sánchez	3cy
 Aurora Zantedeschi	3ET
-Aurore	3pȍ
+Aurore	3pȊ
 Aurore Alys	3a
 Aurore Asso	3EN
 Aurore Auteuil	3a
@@ -1177,7 +1173,7 @@ Aurore Broutin	3ad
 Aurore Cabanne	3E
 Aurore Cederberg	3a
 Aurore Chabrol	3a
-Aurore Clément	2aǴ
+Aurore Clément	2a
 Aurore Costa	3W
 Aurore de Lafond de Fénion	3p
 Aurore Delaigle	3clt
@@ -1233,7 +1229,7 @@ Auðr the Deep-Minded	3W
 Aurthohin	3m
 Aurtis Whitley	3EFǯ
 Aurum Oktavia Winata	3E
-Auðrún	3ȏ
+Auðrún	3Ȍ
 Aury Alby	3a
-Auryla	3ȇ
+Auryla	3Ȅ
 Aury Wallington	3W

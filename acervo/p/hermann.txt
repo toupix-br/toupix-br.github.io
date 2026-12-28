@@ -1,5 +1,5 @@
-Hermann|Hermann Kellner	3pǻȂ
-Hermanna	3ȏ
+Hermann|Hermann Kellner	3pǻǿ
+Hermanna	3Ȍ
 Hermann Aarflot	3E
 Hermann Abbestée	3ĝ
 Hermann Abeken	3W
@@ -463,7 +463,7 @@ Hermann Engelhardt	3csy
 Hermann Entholt	3W
 Hermann E. Ott	3c
 Hermann Epenstein	3Ĕ
-Hermann Eppenhoff	3CEFǣǮ
+Hermann Eppenhoff	3CEFǣ
 Hermann Erben	3Ĕ
 Hermann Erbe-Vogel	3p
 Hermann Erdlen	3hm
@@ -500,7 +500,7 @@ Hermann Fehling	3r
 Hermann Fehringer	3Eī
 Hermann Feierabend	3p
 Hermann Feiner	3Wam
-Hermann Felsner	3CEFǭ
+Hermann Felsner	3CEF
 Hermann Fenner-Behmer	3p
 Hermann Ferdinand Brammer	3p
 Hermann Ferdinand Hitzig	3ě
@@ -585,7 +585,7 @@ Hermann Friedrich von Schrenck	3p
 Hermann Friedrich Waesemann	3r
 Hermann Friedrich Wilhelm Hinrichs	3Wf
 Hermann Friedrich Wilhelm von Kameke	3ĝ
-Hermann Friese	2WpīǣǮ
+Hermann Friese	2Wpīǣ
 Hermann Friling	3p
 Hermann Frischbier	3W
 Hermann Fritsche	3ct
@@ -642,7 +642,7 @@ Hermann Gerhard Hertz	3c
 Hermann Gerhardt	3EF
 Hermann Gericke	3EN
 Hermann Gerisch	3Wcy
-Hermann Gerland	3CEFǣǭ
+Hermann Gerland	3CEFǣ
 Hermann Gerstmayer	3W
 Hermann Gerstner	3W
 Hermann Geyer	3pĝ
@@ -876,8 +876,8 @@ Hermann Hirschbach|Herrmann Hirschbach	3EXm
 Hermann Hirzel	3p
 Hermann Hochleitner	3EF
 Hermann Hoerlin	3Ec
-Hermann Höfer	2EFWǣǭ
-Hermann Hoffmann	2cfmyǳ
+Hermann Höfer	2EFWǣ
+Hermann Hoffmann	2cfmy
 Hermann Julius Hoffmann|Hermann Hoffmann	3p
 Hermann Höfle	3ĝ
 Hermann Hofmann	3Whm
@@ -943,10 +943,10 @@ Hermann Immermann	3Ĕ
 Hermanni Pihlajamäki	3E
 Hermanni Rask	3a
 Hermann Irving Schlesinger	3c
-Hermann Iseke	3Wǵ
+Hermann Iseke	3W
 Hermann Isenmann	3s
 Hermanni Vidman	3E
-Hermanni Vuorinen	3EFǮ
+Hermanni Vuorinen	3EF
 Hermann Jaakson	3ct
 Hermann Jacobi	3a
 Hermann Jacob Lasius	3W
@@ -1525,10 +1525,10 @@ Hermann of Altach	3ě
 Hermann of Fritzlar	3W
 Hermann zu Leiningen|Hermann of Leiningen	3EP
 Hermann O. Foersterling	3c
-Hermano de Reichenau|Hermann of Reichenau	2Wcmtǵ
+Hermano de Reichenau|Hermann of Reichenau	2Wcmt
 Herman Nohl	3f
 Hermann Ohlendorf	3E
-Hermann Ohlicher	3EFǣǯ
+Hermann Ohlicher	3EFǣ
 Hermann O. Lauterbach	3W
 Hermann Oldenberg	2ě
 Hermann Oncken	3ě
@@ -1680,7 +1680,7 @@ Hermann Reinhard	3cyĔ
 Hermann Reinhard Alker	3r
 Hermann Reinheimer	3cy
 Hermann Reinhold	3c
-Hermann Reinhold Pauli	3Wmǵ
+Hermann Reinhold Pauli	3Wm
 Hermann Reisz	3p
 Hermann Reitberger	3E
 Hermann Remmert	3cy
@@ -1752,7 +1752,7 @@ Hermann Rülander	3EFgǣ
 Hermann Rumpelt	3E
 Hermann Rumschöttel	3ĝ
 Hermann Rützler	3EP
-Hermanns	3Ȃ
+Hermanns	3ǿ
 Hermann Sabado	3a
 Hermann Sachse	3c
 Hermann Sagstätter	3p
@@ -1975,7 +1975,7 @@ Hermann Stephani	3hm
 Hermann Stern	3hmě
 Hermann Sternbach	3W
 Hermann Sternheim	3W
-Hermann Stessl	3CEFǯ
+Hermann Stessl	3CEF
 Hermann Stetter	3c
 Hermann Stetza	3a
 Hermann Steudle	3EF
@@ -1989,7 +1989,7 @@ Hermann Stiller	3r
 Hermann Stillmark	3cy
 Hermann Stitz	3cy
 Hermann Stock	3W
-Hermann Stöcker	3EFǣǮ
+Hermann Stöcker	3EFǣ
 Hermann Stockmann	3p
 Hermann Stodte	3W
 Hermann Stolberg-Wernigerode	3W
@@ -2026,7 +2026,7 @@ Hermann Tebily	3EFǢǪ
 Hermann Teistler	3W
 Hermann Temmel	3a
 Hermann Tempel	3W
-Hermann Tertsch	3Wcǳ
+Hermann Tertsch	3Wc
 Hermann Teske	3W
 Hermann Teuber	3EFpǣ
 Hermann Textor	3r
@@ -2093,10 +2093,10 @@ Hermann Ulrici	3Wf
 Hermann Umgelter	3p
 Hermann Umpfenbach	3ct
 Herman Núñez	3cy
-Herrmann Ungar|Hermann Ungar	3Wǵ
+Herrmann Ungar|Hermann Ungar	3W
 Hermann Urban	3cpy
 Hermann Urbanek	3W
-Hermannus	3ȏ
+Hermannus	3Ȍ
 Hermanus Adrianus Van Oosterzee|Hermannus Adrianus van Oosterzee	3p
 Hermannus Amya	3W
 Hermannus Angelkot jr.|Hermanus Angelkot junior	3Wcy
@@ -2286,7 +2286,7 @@ Hermann Weiss	2EWpě
 Hermann Weißauer	3EXc
 Hermann Weißenborn	2Ocmtě
 Hermann Welcker	3cĔě
-Hermann Weller	3Wǵ
+Hermann Weller	3W
 Hermann Welsch	3W
 Hermann Wendel	3Wě
 Hermann Wendland	3Wcy

@@ -1,11 +1,11 @@
 Shih	3m
 Shihāb al-Dīn al-Khafājī	3Wǵ
 Shihāb al-Dīn ibn al-Khalūf	3W
-Shahab al-Din Yahya ibn Habash Suhrawardi|Shihab al-Din Suhrawardi	2Wfǵ
+Shahab al-Din Yahya ibn Habash Suhrawardi|Shihab al-Din Suhrawardi	2Wf
 Shihab Al Harbi	3EF
 Chihab al-Umari|Shihab al-Umari	3ě
 Shihab Fayez	3EN
-Shihab Ghanem	3Wǵ
+Shihab Ghanem	3W
 Shihab Houna Murad	3E
 Shihab Razzaq Farhan	3EFǬ
 Shihab Shaheen	3d
@@ -24,7 +24,7 @@ Shi Hang	3EaĬ
 Shi-Hang Xu	3cy
 Shihan Hussaini	3a
 Shihan Mihiranga Bennet	3m
-Shi Hao	3EWǵ
+Shi Hao	3EW
 Shi-Hao Chang	3d
 Shi Haojun	3E
 Shi Haoran	3EN
@@ -88,7 +88,7 @@ Shih Ming-cheng	3Wp
 Shih Ming-hsiung	3W
 Shih Ming-shuai	3a
 Shih-Nien Chen	3EK
-Shiho	2WamĀǴȋ
+Shiho	2WamĀȈ
 Shiho Akita	3ET
 Shiho Arai	3cy
 Shihō Arata	3a
@@ -164,10 +164,9 @@ Shiho Ōkoshi	3a
 Shiho Onodera	2EFgjǬ
 Shiho Otsuka	3E
 Shiho Oyama	3Eĭ
-Shihori	3Wamȋ
+Shihori	3WamȈ
 Shihori Hananoe	3Ǵ
 Shihori Kanjiya	3a
-Shihori Matsui	3Ǵ
 Shihori Niwa	3a
 Shihori Ōi	3E
 Shihori Oikawa	3E
@@ -192,7 +191,6 @@ Shiho Usui	3a
 Shiho Utaka	3a
 Shiho Wakabayashi	3am
 Shiho Wakaki	3a
-Shiho Watanabe	3Ǵ
 Shiho Yagi	3Dm
 Shiho Yano	3Ǵ
 Shiho Yoshimura	3E

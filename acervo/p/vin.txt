@@ -1,8 +1,8 @@
 VIŅA	3m
 Vina Bovy	3Oam
-Vin Abrenica	3amǴ
+Vin Abrenica	3am
 Vina Candrawati	3p
-Vinaccia	3ȁ
+Vinaccia	3Ǿ
 Vinaccia family	3m
 Vina Chui	3a
 Vina Crnoja	3EFj
@@ -11,24 +11,24 @@ Vina Fan	3a
 Vina Ferina	3a
 VINAI	3m
 Vina Jie-Min Prasad	3W
-Viñales	3ȅ
-Viñals	3ȅ
+Viñales	3Ȃ
+Viñals	3Ȃ
 Viña Machado	3aǴ
 Vina Mazumdar	3ě
-Vina Morales	3amǳǴ
+Vina Morales	3am
 Vinand Nantulya	3Ĕ
 Vinapa	3W
 Vina Panduwinata	3am
-Vinarov	3ȇ
+Vinarov	3Ȅ
 Vin Arthur	3E
-Viñas	3ȅ
+Viñas	3Ȃ
 Vinaya Habosi	3E
 Vinayak Adinath Buwa	3W
 Vināyakamūrtti Civacāmi	3W
 Vinayakan	3a
 Vinayak Bhoir	3E
 Vinayakbuva Utturkar	3a
-Vinayak Damodar Savarkar	2Wfǵǽ
+Vinayak Damodar Savarkar	2Wfǽ
 Vinayak Gupta	3E
 Vinaya Khadpekar	3W
 Vinayak Janardan Karandikar	3W
@@ -78,7 +78,7 @@ Vinay Nadkarni	3a
 Vinaypal Buttar	3Wm
 Vinay Pathak	3a
 Vinay Prasad	3Ĕ
-Vinay Rai	3aǴ
+Vinay Rai	3a
 Vinay Rajkumar	3a
 Vinay Reddy	3W
 Vinay Rohrra	3a
@@ -94,8 +94,8 @@ Vin Barletta	3EP
 Vin Baston	3E
 Vin Batchelor	3E
 Vin Beasley	3EĬ
-Vinbjörg	3ȏ
-Vinborg	3ȉ
+Vinbjörg	3Ȍ
+Vinborg	3Ȇ
 Vin Bourke	3E
 Vin Brown	3E
 Vin Bruce	3mu
@@ -148,7 +148,7 @@ Vincas Vyčinas	3f
 Vincas Žilionis	3W
 Vincas Žilys	3ĝ
 Vin Catoggio	3E
-Vince	3ȏ
+Vince	3Ȍ
 Vince Abbott	3EĪ
 Vince Agnew	3EĪ
 Vince Albritton	3EĪ
@@ -232,7 +232,7 @@ Vince Duverge	3ǳ
 Vince Dwyer	3E
 Vince Eager	3mķ
 Vince Earl	3aǳ
-Vince Ebert	3Wacǳ
+Vince Ebert	3Wac
 Vince Ebo	3mĒ
 Vince Ector	3mħ
 Vince Edwards	2am
@@ -253,7 +253,7 @@ Vince Gamad	3a
 Vince Gavre	3EĪ
 Vince Gerits	3EĬ
 Vince Gibson	3EĪ
-Vince Gill	2amuĒķȀ
+Vince Gill	2amuĒķ
 Vince Gilligan	2d
 Vince Gino Dekker	3EFǜǩ
 Vince Giordano	3hmĀē
@@ -268,14 +268,14 @@ Vince Grella	2EFǬǯ
 Vince Griffiths	3E
 Vince Grimes	3EF
 Vince Grolmusz	3ě
-Vince Guaraldi	3mĀĊĒēĨǾ
+Vince Guaraldi	3mĀĊĒēĨ
 Vince Haley	3W
 Vince Hall	3EĪ
 Vince Hamilton	3E
 Vince Hanson	3EK
 Vince Harder	3m
 Vince Hawkins	3EU
-Vince Hayes	3CEFǏǥǭ
+Vince Hayes	3CEFǏǥ
 Vince Heflin	3EĪ
 Vince Heinrich	3E
 Vince Hende	3p
@@ -313,7 +313,7 @@ Vince Lawrence	3m
 Vince Leah	3W
 Vince Lee	3Ǵ
 Vince Legarza	3EK
-Vince Lia	3EFǬǯ
+Vince Lia	3EFǬ
 Vince Little	3EP
 Vince Lombardi	2EĪ
 Vince Lovegrove	3m
@@ -400,9 +400,9 @@ Vince Newsome	3EĪ
 Vincen García	3mĀ
 Vince Nguyen	3o
 Vincens Budde	3ĝ
-Vinçens Prennushi	3Wǵ
+Vinçens Prennushi	3W
 Vincens Strøm	3Wcy
-Vincent	1EWapĬȄ
+Vincent	1EWapĬȁ
 Vincent Abato	3m
 Vincent Abbadie	3Ĕ
 Vincent Aboubakar	2Ǯ
@@ -477,7 +477,7 @@ Vincent Bal	3d
 Vincent Balduin	3EFǣ
 Vincent Ball	3a
 Vincent Banet	3E
-Vincent Banic	3aǴ
+Vincent Banic	3a
 Vincent Banka	3EĬ
 Vincent Barbi	3a
 Vincent Bardet	3W
@@ -509,7 +509,7 @@ Vincent Berning	3f
 Vincent Berthet	3E
 Vincent Berthier de Lioncourt	3hm
 Vincent Bertrand	3p
-Vincent Bessat	3EFǢǯ
+Vincent Bessat	3EFǢ
 Vincent Bevan	3E
 Vincent Bevins	3W
 Vincent Bezecourt	3EFǢ
@@ -537,7 +537,7 @@ Vincent Bodet	3EĬ
 Vincent Boesen	3EFǣ
 Vincent Boillat	3cy
 Vincent Boily	3E
-Vincent Bolduc	3Waǳ
+Vincent Bolduc	3Wa
 Vincent Bonacci	3E
 Vincent Bones	3m
 Vincent Bontems	3f
@@ -791,7 +791,7 @@ Vincent Descombes Sevoie	3E
 Vincent Desharnais	3E
 Vincent Desiderio	3p
 Vincent Desjardins	3E
-Vincent Desmond	3Wǵ
+Vincent Desmond	3W
 Vincent Desportes	3ĝ
 Vincent de Swarte	3WpĴ
 Vincent Dethier	3cy
@@ -819,7 +819,7 @@ Vincent Dole	3cyĔ
 Vincent D'Onofrio	2WdmǶ
 Vincent Dorel	3EFgǢ
 Vincent Dougherty	3EĪ
-Vincent Doukantié	3CEFǢǪǯ
+Vincent Doukantié	3CEFǢǪ
 Vincent Doumeizel	3Wm
 Vincent Dowling	3a
 Vincent Dreyer	3E
@@ -979,7 +979,7 @@ Vincent Goris	3ES
 Vincent Gouttebarge	3EFǢǩ
 Vincent Graczyk	3EĬ
 Vincent Graeff	3a
-Vincent Gragnic	3EFǢǯ
+Vincent Gragnic	3EFǢ
 Vincent Grahl	3a
 Vincent G. Raney	3r
 Vincent Grashaw	3ad
@@ -1015,7 +1015,7 @@ Vincent Hancock	2E
 Vincent Handrey	3m
 Vincent Hanley	3Dm
 Vincent Hanna	1W
-Vincent Haquin	3Eaǰ
+Vincent Haquin	3Ea
 Vincent Harding	3Wě
 Vincent Harper	3EFWǥǪ
 Emanuel Vincent Harris|Vincent Harris	1r
@@ -1038,7 +1038,7 @@ Vincent Hildebrandt	3m
 Vincent Hložník	3ps
 Vincent Ho	3am
 Vincent Hogan	3W
-Vincent Hognon	3CEFǢǭ
+Vincent Hognon	3CEFǢ
 Vincent Holman	3a
 Vincent Holmes	3EK
 Vincent Hoppezak	3EĬ
@@ -1051,7 +1051,7 @@ Vincent Huang	1a
 Vincent Hugeux	3W
 Vincent Hughes	1EW
 Vincent Hugo Bendix	3c
-Vincent Hyspa	3Wamǵ
+Vincent Hyspa	3Wam
 Vincent Ialenti	3c
 Vincent Ibrahimović	3EF
 Vincent Icke	3c
@@ -1064,9 +1064,9 @@ Vincentio Reinieri	3ct
 Vincent Iorio	3E
 Vincentio Saviolo	3E
 Vincent Irizarry	3aǶ
-Vincențiu Babeș	3Wǵ
+Vincențiu Babeș	3W
 Vincentiu Grigorescu	3p
-Vincentius	3Wǻȏ
+Vincentius	3WǻȌ
 Vincentius Bertholusius	3m
 Vincentius Opsopoeus|Vincent Obsopoeus	3W
 Vincentius Polidori	3W
@@ -1128,7 +1128,7 @@ Vincent Kipruto	3Eī
 Vincent Kipsang Rono	3E
 Vincent Kipsos	3Eī
 Vincent Kittmann	3EK
-Vincent Kliesch	3Waǳ
+Vincent Kliesch	3Wa
 Vincent Klink	3Wam
 Vincent Klu Adjei	3EFǪ
 Vincent Klyn	3ESa
@@ -1169,10 +1169,9 @@ Vincent Lamberti	3c
 Vincent Lamy	3EFǬ
 Vincent Landais	3E
 Vincent Landel	3W
-Vincent Lange	3EVaǴ
+Vincent Lange	3EVa
 Vincent Langer	3E
 Vincent Lannoo	3d
-Vincent Lapierre	3ǲ
 Vincent Larderet	3mĨ
 Vincent Lardo	3W
 Vincent Laresca	3aǶ
@@ -1283,14 +1282,14 @@ Vincent Mannaert	3EF
 Vincent Manson	3c
 Vincent Manuba	3EFǣ
 Vincent Maraval	3aĞ
-Vincent Marcel	1EFǢǯ
-Vincent Marchetti	3EFǢǭ
+Vincent Marcel	1EFǢ
+Vincent Marchetti	3EFǢ
 Vincent Marcone	3d
-Vincent Margera	3aǶ
+Vincent Margera	3a
 Vincent Margueritte	3EK
 Vincent-Marie Bouvot	3m
 Vincent Mariette	3d
-Vincent-Marie Viénot de Vaublanc|Vincent-Marie Viénot, Count of Vaublanc	2Wěǵ
+Vincent-Marie Viénot de Vaublanc|Vincent-Marie Viénot, Count of Vaublanc	2Wě
 Vincent Marignan	3E
 Vincent Marks	3cy
 Vincent Marleau	3E
@@ -1370,7 +1369,7 @@ Vincent Muda	3ES
 Vincent Müller	1EFgĪǣ
 Vincent Mumo	3Eī
 Vincent Munier	3c
-Vincent Muratori	3EFǢǭ
+Vincent Muratori	3EFǢ
 Vincent Muselli	3Wǵ
 Vincent Mutale	3EFǪ
 Vincent M. Ward	1aǶ
@@ -1397,7 +1396,7 @@ Vincent Nicolas Raverat	3p
 Vincent Niessen	3m
 Vincent Nijman	3cy
 Vincent Nilsson	3mĀ
-Vincent Nogueira	3CEFǢǯ
+Vincent Nogueira	3CEFǢ
 Vincent Nolte	3W
 Vincent Nordon	3ad
 Vincent Norrman	3Eĭ
@@ -1423,7 +1422,7 @@ Vincent Omumbo	3EFǪ
 Vincent Ong	3mĨ
 Vincent Ongandzi	3EFgǪ
 Vincent Onos	3Eī
-Vincent Onovo	3EFǪǯ
+Vincent Onovo	3EFǪ
 Vincent Onyala	3E
 Vincent Orange	3ě
 Vicente, Orôncio e Vítor|Vincent, Orontius, and Victor	3ė
@@ -1448,10 +1447,10 @@ Vincent Pelletier	3E
 Vincent Pelluard	3EĬ
 Vincent Pelo	3E
 Vincent Pepi	3p
-Vincent Peranio	3aǶ
+Vincent Peranio	3a
 Vincent Pereira	1d
 Vincent Pérez	1ad
-Vincent Péricard	3EFǒǢǪǮ
+Vincent Péricard	3EFǒǢǪ
 Vincent Perrichot	3cy
 Vincent Perrier	3cy
 Vincent Perriot	3W
@@ -1557,7 +1556,7 @@ Vincent Rousseau	3Eī
 Vincent Roux	3Ep
 Vincent Royer	3m
 Vincent R. Stewart	1ĝ
-Vincent Rüfli	3EFǭ
+Vincent Rüfli	3EF
 Vincent Ruguga	3E
 Vincent Russen	3p
 Vincent Ryan	1EF
@@ -1572,7 +1571,7 @@ Vincent Salazard	3EĬ
 Vincent Sanford	3EK
 Vincent Sarich	3cyě
 Vincent Sarnelli	3EU
-Vincent Sasso	3EFǢǭ
+Vincent Sasso	3EFǢ
 Vincent Sattler	3EFǢ
 Vincent Sauer	3a
 Vincent Saurin	3ES
@@ -1608,7 +1607,7 @@ Vincents Hahn	3E
 Vincent Sheean	3W
 Vincent Shekleton	3EĪ
 Vincent Shen	3f
-Vincent Sherman	2adǶ
+Vincent Sherman	2ad
 Vincent Sheu	3E
 Vincent Shiwozuka|Vinsenti Shiwozuka	3ė
 Vincent Shomo	3EU
@@ -1616,7 +1615,7 @@ Vincent Sierro	2EFǯ
 Vincent Siew	3Ǻ
 Vincent Signorelli	3mħ
 Vincent Šikula	3Wǵ
-Vincent Simon	1EFǢǭ
+Vincent Simon	1EFǢ
 Vincent Simpson	3EK
 Vincents Lerche	3r
 Vincent Słomiński	3E
@@ -1725,7 +1724,7 @@ Vincent Vargas	3act
 Vincent Varinier	3a
 Vincent Vassallo	3EF
 Vincent Vaughan	3E
-Vincent Veillon	3aǳ
+Vincent Veillon	3a
 Vincent Velasquez	3EĮ
 Vincent Vella	3W
 Vincent Venera	3Wmp
@@ -1770,7 +1769,7 @@ Vincent Ward	1ENad
 Vincent Warnier	3m
 Vincent Watts	3W
 Vincent Weber	1p
-Vincent Weijl	3EFǐǩǯ
+Vincent Weijl	3EFǐǩ
 Vincent Weis	3E
 Vincent Weston	3EFS
 Vincent Wettergren	3a
@@ -1818,7 +1817,7 @@ Vincent Zigas	3Ĕ
 Vincent Zouaoui-Dandrieux	3Eī
 Vincent Zrzavý	3m
 Vincent zur Linden	3a
-Vincenza	3ȍ
+Vincenza	3Ȋ
 Vincenza Armani	3OWamsǵǼ
 Vincenza Benzi-Basteris	3p
 Vincenza Calì	3E
@@ -1847,7 +1846,7 @@ Vincenz Georg Kininger	3p
 Vincenz Hasak	3ě
 Vincenz Havlicek	3p
 Vincenz Hundhausen	3W
-Vincenzi	3ȁ
+Vincenzi	3Ǿ
 Vincenzina Ferni	3Om
 Vincenzina Ghirardi Fabiani	3W
 Vincenz Jacob Zuccalmaglio	3Wěǵ
@@ -1928,7 +1927,7 @@ Vincenzo Bertolini	3cy
 Vincenzo Bertolotto	3E
 Vincenzo Bettoni	3Om
 Vincenzo Biagi	3a
-Vincenzo Bianchini	3Wfpsǵ
+Vincenzo Bianchini	3Wfps
 Vincenzo Bianco	3EĬ
 Vincenzo Biava	3E
 Vincenzo Billi	3Whm
@@ -1965,7 +1964,7 @@ Vincenzo Calestani	3m
 Vincenzo Calvesi	3Om
 Vincenzo Calza	3W
 Vincenzo Calzaveglia	3Wf
-Vincenzo Camilleri	3EFǤǭ
+Vincenzo Camilleri	3EFǤ
 Vincenzo Cammaroto	3CEFǤ
 Vincenzo Campanari	3Wcǵ
 Vincenzo Campi	3prǼ
@@ -2021,7 +2020,7 @@ Vincenzo Cerulli	2c
 Vincenzo Chiabotto	3EFǤ
 Vincenzo Chialli	3p
 Vincenzo Chianese	3EFǤ
-Vincenzo Chiarenza	3CEFǒǝǤǭ
+Vincenzo Chiarenza	3CEFǒǝǤ
 Vincenzo Chiarugi	3Ĕ
 Vincenzo Chilone	3p
 Vincenzo Chiminello	3c
@@ -2060,7 +2059,7 @@ Vincenzo Corrado	3f
 Vincenzo Cosco	3EFǤ
 Vincenzo Cosentino	3d
 Vincenzo Costa	1EFǤ
-Vincenzo Costaguti	3Wǵ
+Vincenzo Costaguti	3W
 Vincenzo Costantino	3Wm
 Vincenzo Dandolo|Vincenzo, Count Dandolo	3WcĔ
 Vincenzo Crea	3a
@@ -2076,7 +2075,7 @@ Vincenzo dai Destri|Vincenzo dalle Destri	3p
 Vincenzo Dall'Osso	3EU
 Vincenzo dal Prato	3Om
 Vincenzo Damiano	3EFǝǤ
-Vincenzo D'Amico	3EFǝǤǯ
+Vincenzo D'Amico	3EFǝǤ
 Vincenzo Damini	3p
 Vincenzo Damista	3E
 Vincenzo D'Amore	3Ws
@@ -2250,7 +2249,7 @@ Vicenzo Guarana|Vincenzo Guarana	3p
 Vincenzo Guarna	3W
 Vincenzo Guarnaccia	3W
 Vincenzo Gueglio	3W
-Vincenzo Guerini	3CEFǤǯ
+Vincenzo Guerini	3CEFǤ
 Vincenzo Guerrazzi	3Wp
 Vincenzo Guidotti	3p
 Vincenzo Iacopino	3EFǤ
@@ -2377,7 +2376,7 @@ Vincenzo Migliorucci	3m
 Vincenzo Migotti	3EFǤ
 Vincenzo Milano	3E
 Vincenzo Milione	3p
-Vincenzo Millico	3EFǤǮ
+Vincenzo Millico	3EFǤ
 Vincenzo Minguzzi	3EFgǤ
 Vincenzo Miotti	3c
 Vincenzo Mirabella	3crě
@@ -2400,7 +2399,7 @@ Vincenzo Montenovesi	3Ĕ
 Vincenzo Monti	2Wǵ
 Vincenzo Montò	3EV
 Vincenzo Morani	3p
-Vincenzo Morello	3Wǵ
+Vincenzo Morello	3W
 Vincenzo Moretti	3EFǤ
 Vincenzo Mori	3EG
 Vincenzo Moscuzza	3m
@@ -2501,7 +2500,7 @@ Vincenzo Rasori	3p
 Vincenzo Ravera	3EFgǤ
 Vincenzo Regina	3W
 Vincenzo Reina	3ct
-Vincenzo Rennella	3EFǠǢǤǮ
+Vincenzo Rennella	3EFǠǢǤ
 Vincenzo Renzuto Iodice	3E
 Vincenzo Reschiglian	3Om
 Vincenzo Restuccia	3mħ
@@ -2554,7 +2553,7 @@ Vincenzo Scala	3p
 Vincenzo Scalera	3mĨ
 Vincenzo Scamozzi	2WrěǼ
 Vincenzo Scaramuzza	32mĨ
-Vincenzo Scarpetta	3Wadǳ
+Vincenzo Scarpetta	3Wad
 Vincenzo Schettini	3c
 Vincenzo Schiavio	3p
 Vincenzo Scibilia	3E
@@ -2703,7 +2702,7 @@ Vince Redd	3EKĪ
 Vince Rocco	3E
 Vince Rooi	3EĮ
 Vinceroy Nelson	3EF
-Vince Russo	3EWǰ
+Vince Russo	3EW
 Vince Scott	3EĪ
 Vince Sheehan	3E
 Vince Sherlock	3EĮ
@@ -2776,15 +2775,15 @@ Vinciane Millereau	3ad
 Vinciane Moeschler	3Wd
 Vinciane Pirenne-Delforge	3ě
 Vinciane Wertz	3EG
-Vinčić	3ȇ
+Vinčić	3Ȅ
 Vinci Corsi	3mw
 Vinci Montaner	3mķ
 Vincint	3m
 Vinci Vogue Anžlovar	3adm
-Vinck	3Ȃȉ
-Vincke	3Ȃȉ
-Vincken	3Ȃȉ
-Vincour	3ȇ
+Vinck	3ǿȆ
+Vincke	3ǿȆ
+Vincken	3ǿȆ
+Vincour	3Ȅ
 Vin Coutie	3E
 Vinc Pichel	3EM
 Vin Crowe	3E
@@ -2792,18 +2791,18 @@ Jazep Hermanovich|Vincuk Advažny	3Wǵ
 Vincy Aloshious	3a
 Vincy Barretto	3EF
 Vincy Chan	3mĒ
-Vincy Mok	3aǴ
+Vincy Mok	3a
 Vincy Quadros	3W
 Vincy So	3Wm
 Vincy Twomey	3E
-Vincze	3ȇ
+Vincze	3Ȅ
 Vincze Lucskai	3W
 Vincze von Borbás	3cy
 Vinda Karandikar	3Wǵ
 Vindata	3m
-Vindel	3ȅ
+Vindel	3Ȃ
 Vindemialis	3ė
-Vinderman	3ȇ
+Vinderman	3Ȅ
 Caio Júlio Víndice|Vindex	2ǻ
 Vindhuja Vikraman	3a
 Vindhya	3a
@@ -2814,17 +2813,16 @@ Vindicianus	3WĔǻ
 The Vindictives	3mċ
 Vin Diesel	1dĞ
 Vindika Chandrasiri	3E
-Vindiš	3ȇ
+Vindiš	3Ȅ
 Vindizio Nodari Pesenti	3ps
 Vin Doherty	3E
-Anatólio|Anatolius|Vindonius Anatolius	2Wǻȍ
+Anatólio|Anatolius|Vindonius Anatolius	2WǻȊ
 Vin Doolan	3E
 Vindsval	3m
 Vindsvept	3m
 Vindu Dara Singh	3a
 Vinduja Menon	3a
-Vindy Lee	3Ǵ
-Vinea	3ȇ
+Vinea	3Ȅ
 Vine Colby	3W
 Vine Cynthia Colby Foster	3Ĕ
 Vine Deloria Jr.	3Wfě
@@ -2861,12 +2859,12 @@ Vineet Soni	3cy
 Vineet Verma	3d
 Vinegar Joe	3m
 Vin English	3E
-Viñes	3ȅ
+Viñes	3Ȃ
 Vinesh Antani	3W
 Vinesh Phogat	2E
 Vinessa Antoine	3a
 Vinessa Ladiatry Lileka	3a
-Vinessa Shaw	2adǴǷ
+Vinessa Shaw	2adǷ
 Vinessa Vidotto	3a
 Viness Pillay	3c
 Vineta Bastian-Klinger	3W
@@ -2878,24 +2876,23 @@ Vineta Līce	3m
 Vineta Mayer	3E
 Vineta Pētersone	3EĬ
 Vineta Sareika	3m
-Vinette	3Ȋȍ
+Vinette	3Ȋ
 Vinette Ebrahim	3Wa
 Vinette Robinson	3a
 Vin Evans	3E
-Vinfredo	3ȍ
+Vinfredo	3Ȋ
 Vinfridus Czapiewski	3W
-Ving	3Ȋ
 Vin Garbutt	3m
 Vin Gardiner	3E
-Vingboons	3ȉ
+Vingboons	3Ȇ
 Ving Ching Chong	3cy
-Vingegaard	3ȉ
+Vingegaard	3Ȇ
 Vin Gerard	3Eǰ
 Vingie E. Roe	3W
-Vingissaar	3ȇ
+Vingissaar	3Ȅ
 Vin Gordon	3mā
 Ving Rhames	2Ƕ
-Vingtrinier	3Ȇ
+Vingtrinier	3ȃ
 Vingt Rosado	3ĳ
 Vinha de Souza	3EF
 Vĩnh An	3m
@@ -2914,7 +2911,7 @@ Vinia Mojica	3m
 Viniana Riwai	3EFj
 Vini Castello	3ĳ
 Vinich Chareonsiri	3E
-Vinicio	3ȍ
+Vinicio	3Ȋ
 Vinicio Adames	32dmĨ
 Vinicio Alvarado	3C
 Vinicio Angulo	3EFǫ
@@ -2926,7 +2923,7 @@ Vinicio Cartagena	3EFgǫ
 Vinicio Cocchieri	3Om
 Vinicio Colombo	3EFǑǤ
 Vinicio Diamanti	3a
-Vinicio Espinal	3CEFǫǯ
+Vinicio Espinal	3CEFǫ
 Vinicio Facca	3EFǤ
 Vinicio Franco	3m
 Vinicio Lazzarini	3EFǤ
@@ -2946,7 +2943,7 @@ Vinícios Delazeri	3AES
 Vinicio Sofia	3a
 Vinicio Tumiati	3EFǤ
 Vinicio Vecchi	3r
-Vinicio Verza	3EFǑǒǤǯ
+Vinicio Verza	3EFǑǒǤ
 Vinicio Vianello	3p
 Vinicio Viani	3CEFǝǤ
 Vinicio Villani	3ct
@@ -2976,7 +2973,7 @@ Vinicius Cansanção	3ĳ
 Vinícius Cantuária	3uĒ
 Vinicius Castro Souza	3cky
 Vinícius Coimbra	3d
-Vinícius Conceição da Silva	3BEǊǌǍǞǟǭ
+Vinícius Conceição da Silva	3BEǊǌǍǞǟ
 Vinicius Costa	3Ecy
 Vinícius Costa-Silva	3cy
 Vinicius Cozzolino	3ĳ
@@ -3003,10 +3000,10 @@ Vinicius dos Santos	3AEV
 Vinicius Duarte	3BEǉ
 Vinícius Elias Teixeira	3ǌ
 Vinicius Espindola	3cky
-Vinícius Eutrópio	3Cǯ
+Vinícius Eutrópio	3C
 Vinicius Evandro	3BE
 Vinícius Farah	3ĳ
-Vinícius Faria	3BEǯ
+Vinícius Faria	3BE
 Vinícius Farias Locatelli|Vinícius Locatelli	3EF
 Vinícius Ferreira de Souza	3BE
 Vinícius Ferreira Orlando	3BE
@@ -3018,7 +3015,7 @@ Vinicius Frasson	3BE
 Vinícius Freitas	3BEǋǝ
 Vinicius Galvão Leal	3BE
 Vinícius Garcia	3EF
-Vinícius Goes Barbosa de Souza	3BEǍǟǯ
+Vinícius Goes Barbosa de Souza	3BEǍǟ
 Vinícius Gomes	3EF
 Vinícius Guarapuava	3BE
 Vinicius Guedes	3BE
@@ -3036,7 +3033,7 @@ Vinicius Lazzer Poit	3ĳ
 Vinícius Leite	3BE
 Vinicius Leonel	3BE
 Vinicius Lira	3BE
-Vinícius Lopes	3BEǋǬǮǯ
+Vinícius Lopes	3BEǋǬ
 Vinícius Lopes Laurindo	3BEǋ
 Vinícius Lopes Righi	3BEğ
 Vinícius Louro	3ĳ
@@ -3044,11 +3041,11 @@ Vinícius Lummertz	3ĳ
 Vinícius Machado|Vinicius Zorin-Machado	3BEaı
 Vinicius Magalhães	3AE
 Vinícius Mainardi	3d
-Vinícius Manne	3ıǴ
+Vinícius Manne	3ı
 Vinicius Marques	3C
 Vinícius Marques de Carvalho	3ĳ
 Vinicius Marques Lopez	3cky
-Vinícius Matheus	3BEǯ
+Vinícius Matheus	3BE
 Vinicius Mello	3BE
 Vinicius Milani	3BE
 Vinicius Miller	3BE
@@ -3060,7 +3057,7 @@ Vinicius Munhoz	3C
 Vinícius Neves da Silva	3BE
 Vinícius Nogueira	3BE
 Vinicius Oliveira	3M
-Vinicius Oliveira Franco	3BEǯ
+Vinicius Oliveira Franco	3BE
 Vinícius Pacheco	3ğǉ
 Vinícius Paiva	3BE
 Vinicius Panini	3AE
@@ -3084,7 +3081,7 @@ Vinícius Rodrigues Almeida	3BEģǌ
 Vinicius Sakamoto	3E
 Vinícius Salvatori	3ı
 Vinícius Santos	3BEǋ
-Vinícius Santos Silva	3ġǟǮ
+Vinícius Santos Silva	3ġǟ
 Vinicius S. Ferreira	3cky
 Tartá|Vinícius Silva Soares	2ǟǯ
 Vinicius Silvestre da Costa	3BEgġ
@@ -3104,12 +3101,12 @@ Vinícius Xavier da Silva	3cky
 Vinicius Zani	3AEM
 Vinicius Zanocelo	3BE
 Vinicius Zanon	3EĪ
-Vini Dantas	3BEǮ
+Vini Dantas	3BE
 Vinidarius	3W
 Vinida Weng	3m
 Vinie Burrows	3a
 Vinie Daly	3am
-Viniegra	3ȅ
+Viniegra	3Ȃ
 Vinie Graffiti	3p
 Vini Flores	3BE
 Vinigi Grottanelli|Vinigi Lorenzo Grottanelli	3cě
@@ -3137,7 +3134,7 @@ Vinitha Koshy	3a
 Vinith Venkatesh	3EF
 Vinit Indulkar	3E
 Vinit Kakar	3a
-Vinit Rai	3EFǬǯ
+Vinit Rai	3EFǬ
 Vinit Wadkar	3E
 Vini Vishwa Lal	3a
 Vini Vitharana	3f
@@ -3145,25 +3142,25 @@ Vinizio Puccini	3EP
 Vinjamuri Anasuya Devi	3m
 Vinjamuri Veera Raghavacharyulu	3W
 Vinjamuri Venkata Lakshmi Narasimha Rao	3a
-Vinjar	3ȏ
+Vinjar	3Ȍ
 Vinjar Skogsholm	3E
 Vinjar Slåtten	3E
-Vink	3WmĨȂȉ
+Vink	3WmĨǿȆ
 Vinka	3m
 Vinka Jeričević	3EN
 Vinka Lucas	3e
 Vinka Sazdova	3Wě
-Vinke	3Ȃȉ
-Viņķele	3ȇ
-Viņķelis	3ȇ
-Vinken	3Ȃȉ
+Vinke	3ǿȆ
+Viņķele	3Ȅ
+Viņķelis	3Ȅ
+Vinken	3ǿȆ
 Vin Kenney	3E
 Vinkentij Makušev	3ě
 Vin Keough	3EĪ
 Vinko Antić	3W
 Vinko Begović	3CEF
 Vinko Beličič	3Wǵ
-Vinko Bitenc	3Wǵ
+Vinko Bitenc	3W
 Vinko Bogataj	3Ep
 Vinko Božič	3ě
 Vinko Brešan	3ad
@@ -3175,7 +3172,7 @@ Vinko Cajnko	3E
 Vinko Černic	3hm
 Vinko Coce	3m
 Vinko Colic	3EF
-Vinko Cuzzi	3EFǭ
+Vinko Cuzzi	3EF
 Vinko Cvjetković	3E
 Vinko Dolenc	3Ĕ
 Vinko Dvořák	3c
@@ -3184,7 +3181,7 @@ Vinko Galić	3s
 Vinko Galušić	3Eī
 Vinko Glanz	3r
 Vinko Globokar	3hm
-Vinko Golob	3EFǮ
+Vinko Golob	3EF
 Vinko Grdan	3p
 Vinko Grubisic	3W
 Vinko Hlebš	3p
@@ -3200,7 +3197,7 @@ Vinko Kraljević	3a
 Vinko Krek	3m
 Vinko Križaj	3E
 Vinko Lušić Matković	3s
-Vinko Marinović	3CEFǭ
+Vinko Marinović	3CEF
 Vinko Međimorec	3EF
 Vinko Mihanović	3a
 Vinko Močnik	3f
@@ -3228,7 +3225,7 @@ Vinko Šapina	3EFǣ
 Vinko Šepić	3W
 Vinko Šepić Čiškin	3W
 Vinko Šimek	3aǳ
-Vinko Soldo	3EFǭ
+Vinko Soldo	3EF
 Vinko Štefanac	3a
 Vinko Strgar	3cy
 Vinko Štrucl	32hm
@@ -3251,21 +3248,21 @@ Vinko Žganec	3m
 Vinko Žitnik	3W
 Vinko Zupan	3W
 Vinko Zwitter	3ě
-Vinkus	3ȇ
+Vinkus	3Ȅ
 Vin Lidgerwood	3E
 Vin Maguire	3E
 Vin Mazzaro	3EĮ
 Vin Moloney	3E
-Vin Moore	3adǶ
+Vin Moore	3ad
 Vin Morrissey	3E
 Vin Murria	3cl
-Vinn	3ȇ
+Vinn	3Ȅ
 Vinnakota Peddana	3W
 Vinnakota Ramanna Pantulu	3a
-Vinnal	3ȇ
+Vinnal	3Ȅ
 Vinnette Justine Carroll	3Wad
 Vinney Pugliese	3a
-Vinni	3mȇ
+Vinni	3mȄ
 Vinni Corrêa	3W
 Vinnie Amico	3mħ
 Vinnie Anderson	3E
@@ -3303,7 +3300,7 @@ Vinnie Leonard	3EF
 Vinnie Massaro	3Eǰ
 Vinnie Mele	3m
 Vinnie Miller	3EP
-Vinnie Moore	2CEFmǿȀ
+Vinnie Moore	2CEFm
 Vinnie Murphy	3E
 Vinnie Pasquantino	3E
 Vinnie Paul Abbott|Vinnie Paul	2ħ
@@ -3320,18 +3317,18 @@ Vinnie Sunseri	3EĪ
 Vinnie Tarantola	3EP
 Vinnie Vermeer	3EFǩ
 Vinnie Vincent	2mu
-Vinnie Vincent Invasion	25mǿ
+Vinnie Vincent Invasion	25m
 Vinnie Who	3m
 Vinnie Yablonski	3EĪ
 Vinnie Zummo	3mu
-Vinnika	3ȇ
-Vinnikava	3ȇ
-Vinnikov	3ȇ
+Vinnika	3Ȅ
+Vinnikava	3Ȅ
+Vinnikov	3Ȅ
 Vinni Lettieri	3E
 Vinning Mak	3E
 Vinni Skovgaard	3EU
 Vinni Triboulet	3EFǢǪ
-Vinný	3ȏ
+Vinný	3Ȍ
 Vinny Alvionita	3a
 Vinny Anthony II	3EĪ
 Vinny Appice	2mħ
@@ -3353,7 +3350,7 @@ Vinny Curran	3a
 Vinny Curry	3EĪ
 Vinny DeGennaro	3EU
 Vinny Del Negro	3EKǡ
-Vinny Dunn	3Eǰ
+Vinny Dunn	3E
 Vinny Faherty	3EF
 Vinny Finigan	3E
 Vinny Fountain	3E
@@ -3373,7 +3370,7 @@ Vinny Paz	3EU
 Vinny Perretta	3EĪ
 Vinny Perth	3CEF
 Vinny Rottino	3EĮ
-Vinny Samways	3EFǚǠǯ
+Vinny Samways	3EFǚǠ
 Vinny Saponari	3E
 Vinny Staples	3E
 Vinny Sullivan	3EF
@@ -3436,15 +3433,15 @@ Vinod Rughoonundun	3W
 Vinod Sagar	3a
 Vinod Scaria	3cy
 Vinod Sharma	3E
-Vinod Singh	3EaīǴ
+Vinod Singh	3Eaī
 Vinod Subramaniam	3c
 Vinod Sukumaran	3d
 Vinod Vijayan	3d
 Vinod Viplav	3W
-Vino G. Bastian	3aǴ
-Vinogradova	3ȇ
+Vino G. Bastian	3a
+Vinogradova	3Ȅ
 Vinoj Suranjaya de Silva Muthumuni|Vinoj Suranjaya	3Eī
-Viñolas	3ȅ
+Viñolas	3Ȃ
 Vinolia Mashego	3a
 Vinoo Balakrishnan	3E
 Vinoodh Matadin	3e
@@ -3460,7 +3457,7 @@ Vinoth Kumar	3EFǬ
 PS Vinothraj|Vinothraj P.S.	3d
 Vinoy Thomas	3W
 Vino Zhimomi	3E
-Vin Rana	3aǴ
+Vin Rana	3a
 Vin's	3mį
 Vin Sabbatucci	3E
 Vinsas Janušonis	3Ĕ
@@ -3476,13 +3473,13 @@ Vinson Chiu	3E
 Vinson Cole	3Om
 Vinson Cunningham	3W
 Vinson Knight	3W
-Vinsonneau	3Ȇ
+Vinsonneau	3ȃ
 Vinson Smith	3EĪ
 Vinson Valega	3m
 Vinsten	3m
 Vinston Painter	3EĪ
 Vin Suprynowicz	3DWm
-Vint	3mȇ
+Vint	3mȄ
 The Vintage Caravan	3m
 Vintage Crop	3ċ
 Vintage Violence	3m
@@ -3490,11 +3487,11 @@ Vintcent van der Bijl	3E
 Vint Cerf	2c
 Vinterland	3m
 Vinterriket	3m
-Vinters	3ȇ
+Vinters	3Ȅ
 Vintersea	3m
-Vintersorg	2mȀ
+Vintersorg	2m
 Vinti Idnani	3a
-Vintilă	3ȇ
+Vintilă	3Ȅ
 Vintilă C. A. Rosetti|Vintilă Rosetti	3W
 Vintilă Ciocâlteu	3WĔǵ
 Vintilă Corbul	3W
@@ -3510,17 +3507,17 @@ Vintilă Șiadbei	3c
 Vinton Beckett	3E
 Vinton Freedley	3a
 Vinton Hayworth	3aǶ
-Vintoniv	3ȇ
+Vintoniv	3Ȅ
 Vinton Nolland Surawi	3EK
 Vinton Rambo	3EĪī
 Vinton Thompson	3cy
-Vintró	3ȅ
-Vintskovskyi	3ȇ
+Vintró	3Ȃ
+Vintskovskyi	3Ȅ
 Vinu Abraham	3W
-Viñuales	3ȅ
+Viñuales	3Ȃ
 Vinu Chakravarthy	3a
 Vinuda Liyanage	3E
-Vinuesa	3ȅ
+Vinuesa	3Ȃ
 Vinu Mohan	3a
 Vinura Dulsara	3E
 Vinusha Devi	3a
@@ -3556,7 +3553,7 @@ Vinzenz Buff	3E
 Vinzenz Chiavacci	3W
 Vinzenz Cumini	3s
 Vinzenz de Pay	3r
-Vinzenz Dittrich	3CEFǭ
+Vinzenz Dittrich	3CEF
 Vinzenz Elsner	3W
 Vinzenz Erath	3W
 Vinzenz Eugen Tobisch	3ct

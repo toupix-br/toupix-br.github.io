@@ -4,7 +4,7 @@ Sopa Intasen	3Eī
 Sopak Suwan	3W
 Sopan	3W
 Sopapan Wirunmat	3Ǵ
-Šopar	3ȇ
+Šopar	3Ȅ
 Sopark Jantarit	3cy
 Sopater	3Ws
 Sópatro|Sopater	3ǻ
@@ -14,7 +14,7 @@ Sopater of Argos	3E
 Sopater of Paphos	3W
 Sope Aluko	3ad
 Sope Dirisu	3a
-Soper	3Ȅ
+Soper	3ȁ
 Sō Percussion	3m
 Sophaenetus	3Wǻ
 Sophak Keo	3E
@@ -22,7 +22,7 @@ Sophal Dimong	3EF
 Sophal Ear	3c
 Sopha Lieng	3cy
 Sophanes of Decelea	3ǻ
-Sophanías	3ȏ
+Sophanías	3Ȍ
 Sophan Sophiaan	3ad
 Sopha Saysana	3EF
 Sopha Sin	3cy
@@ -33,8 +33,8 @@ Sopheak Phouk	3Eī
 Sopheap Pich	3ps
 Sophe Lux	3m
 Soph Galustian	3Waǳ
-Sophia	2Wmėȏ
-Sophia Abrahão	3uĒİǴ
+Sophia	2WmėȌ
+Sophia Abrahão	3uĒİ
 Sophia Adams	3c
 Sophia Adolfina Adlersparre|Sofia Adlersparre	2p
 Sophia Agranovich	3mĨ
@@ -42,7 +42,7 @@ Sophia Ahrens	3Ǵ
 Sophia Akuchi Emmanuel	3E
 Sophia Albarakbah	3a
 Sophia Taylor Ali|Sophia Ali	2adǷ
-Sophia Aliberti|Sofia Aliberti	3amǴ
+Sophia Aliberti|Sofia Aliberti	3am
 Sophia Alice Callahan	3W
 Sophia Al Maria	3W
 Sophia Amalia Lau	3a
@@ -79,7 +79,7 @@ Sophia Bouderbane	3E
 Sophia Braeunlich	3W
 Sophie Brahe|Sophia Brahe	2clě
 Sophia Brandel	3m
-Sophia Braun	3EFjĦǬǭ
+Sophia Braun	3EFjĦǬ
 Sophia Briggs	3W
 Sophia Briscoe	3W
 Sophia Brommer	3Om
@@ -131,7 +131,7 @@ Sophia Ellis	3Ea
 Sophia Emma Magdalene Grieve	3W
 Sophia Emphietzi	3m
 Sophia Eris	3m
-Sophia Everest	3aǴ
+Sophia Everest	3a
 Sophia Ewaniuk	3a
 Sophia Fallah	3EV
 Sophia Fedyna	3m
@@ -199,7 +199,7 @@ Sophia Jawad	3a
 Sophia Jensen	3E
 Sophia Jex-Blake	2WĔ
 Sophia Junk	3Eī
-Sophia Kalkau	3Wsǵ
+Sophia Kalkau	3Ws
 Sophia Kangambega	3W
 Sophia Kapp	3W
 Sophia Karp	3a
@@ -237,11 +237,11 @@ Sophia Li	3a
 Sophia Liana	3am
 Sophia Lillis	2aǷ
 Sophia Lombardo	3a
-Sophia Loren	1WmǴ
+Sophia Loren	1Wm
 Sophia Louisa Robbins Little|Sophia Louise Little	3W
 Sophia Lovisa Charlotte Baden|Charlotte Baden	3W
 Sophia Lowenberg	3EFjǬ
-Sophia Lucia	3aǴ
+Sophia Lucia	3a
 Sophia Luwis	3ES
 Sophia Lyon Fahs	3W
 Sophia Madatova	3W
@@ -265,7 +265,7 @@ Sophia Michaelis	3E
 Sophia Mitri Schloss	3a
 Sophia Moestrup	3ě
 Sophia Mogilevskaya	3WĴ
-Sophia Montecarlo	3mǴ
+Sophia Montecarlo	3m
 Sophia Montgomery	3E
 Sophia Moreau	3f
 Sophia Morgan	3E
@@ -294,7 +294,7 @@ Sophia of Egypt	3ėǻ
 Sophia of Minden	3ǻ
 Sophia of Rome	3ėǻ
 Sophia Olivia Smith|Sophia Wilson	2EFjǬǮ
-Sophia Omidiji|Sophia Omotola Omidiji	3EFjǩǪǬǮ
+Sophia Omidiji|Sophia Omotola Omidiji	3EFjǩǪǬ
 Sophia Orne Johnson|S. O. Johnson	3W
 Sophia Osako	3Ǵ
 Sophia Oster	3m
@@ -317,7 +317,7 @@ Sophia Rogan	3Ǵ
 Sophia Romero	3W
 Sophia Romma	3W
 Sophia Ron Moriah	3W
-Sophia Rosa	3aİǴ
+Sophia Rosa	3aİ
 Sophia Rosenfeld	3ě
 Sophia Rosoff	3mĨ
 Sophia Saller	3E
@@ -358,7 +358,7 @@ Sophia Tayler Griswold	3W
 Sophia Tehiva	3E
 Sophia Thiel	3Eǲ
 Sophia Thiemann	3EFjǣ
-Sophia Thomalla	3aǴ
+Sophia Thomalla	3a
 Sophia Tolli	3e
 Sofia Tolstói|Sophia Tolstaya	2W
 Sophia Topali	3cly
@@ -397,7 +397,6 @@ Sophia Xenophontos	3W
 Sophia Yakushina	3Eī
 Sophia Yan	3mĨ
 Sophia Yin	3W
-Sophia Yin Qianye	3Ǵ
 Sophia Young	3EK
 Sophie Zaïkowska|Sophia Zaïkowska	3W
 Sophia Zitzmann	3E
@@ -405,7 +404,7 @@ Sophia Z. Lee	3ě
 Sophia Zwaan	3EĬ
 Sophida Jiratritarn	3Ǵ
 Sophi Dimitri	3a
-Sophie	2DǴȊ
+Sophie	2DǴȇ
 Sophie Abbatangelo	3E
 Sophie Abdullah	1W
 Sophie Abelson	3a
@@ -457,7 +456,7 @@ Sophie Arens	3W
 Sophie Armitstead	3E
 Sophie Armster	3W
 Sophie Arnim	3W
-Sophie Arnould	2OamǴ
+Sophie Arnould	2Oam
 Sophie Arnsburg	3p
 Sophie Arthuys	3a
 Sophie Artur	1a
@@ -723,7 +722,7 @@ Sophie Drolet	3C
 Sophie Drossaers	3a
 Sophie Duarte	3Eī
 Sophie Ducasse	3aǴ
-Sophie Duez	3aǴ
+Sophie Duez	3a
 Sophie Duker	3Wǳ
 Sophie Dumilâtre	3n
 Sophie Duniam	3a
@@ -744,7 +743,7 @@ Sophie Ekoué	3W
 Sophie Eleonore von Kortzfleisch	3W
 Sophie Eleonore Walther	3W
 Sophie El Goulli	3Wǵ
-Sophie Elise	3mǲǴ
+Sophie Elise	3mǲ
 Sophie Elise Hummrich	3a
 Sophie Elkan	3W
 Sophie Ellis-Bextor	2Ēķ
@@ -843,7 +842,7 @@ Sophie Hagman	3n
 Sophie Hahn	3Eī
 Sophie Weber|Sophie Haibel	1Om
 Sophie Halaby	3p
-Sophie Hall	1ǲǴ
+Sophie Hall	1Ǵ
 Sophie Halligner	3a
 Sophie Hamet	3a
 Sophie Hamilton	1E
@@ -898,12 +897,12 @@ Sophie Holland	3a
 Sophie Holst	3W
 Sophie Holyman	3E
 Sophie Hong	1e
-Sophie Hopkins	3aǴ
+Sophie Hopkins	3a
 Sophie Höppener	3a
 Sophie Horn	3Eĭ
 Sophie Hosking	3ES
 Sophie Houdart	3c
-Sophie Howard	1EFjǣǭǴ
+Sophie Howard	1EFjǣ
 Sophie Howell	3a
 Sophie Huber	3EN
 Sophie Hubert	1p
@@ -1082,7 +1081,7 @@ Sophie Marceau	1Wdm
 Sophie Margarethe Antonie Tischbein	3p
 Sophie Margaretta Almon Hensley	3W
 Sophie Marie Eudoxie Castagne	3Q
-Sophie-Marie Larrouy	3Waǲ
+Sophie-Marie Larrouy	3Wa
 Sophie Marie von Voß	3W
 Sophie Marois	3EG
 Sophie Marr	3EĬ
@@ -1099,7 +1098,7 @@ Sophie-Mayuko Vetter	3mĨ
 Sophie McCartney	3W
 Sophie McCulloch	3ES
 Sophie McDonald	3E
-Sophie McDonnell	3amǴ
+Sophie McDonnell	3am
 Sophie McGrouther	3E
 Sophie McIntyre	3E
 Sophie McKay	3E
@@ -1109,14 +1108,14 @@ Sophie McKinna	3Eī
 Sophie McLean	3EFjǥ
 Sophie McShera	3a
 Sophie Mefan	3a
-Sophie Meister	3aǴ
+Sophie Meister	3a
 Sophie Melbinger	3a
 Sophie Menke	3E
 Sophie Menter	32mĨ
 Sophie Mercken	3m
 Sophie Mereau	3Wǵ
 Sophie Mérigot	3E
-Sophie Merry	3adǴ
+Sophie Merry	3ad
 Sophie Merveilleux du Vignaux	3W
 Sophie Meyer	1p
 Sophie Mgcina	3am
@@ -1135,14 +1134,14 @@ Sophie Moleta	3m
 Sophie Molineux	3E
 Sophie Møller	3Wcly
 Sophie Moniotte	3E
-Sophie Monk	2mǴ
+Sophie Monk	2m
 Sophie Morel	3clt
 Sophie Moressée-Pichot	3E
 Sophie Morgan	1m
 Sophie Morgenstern	3Ĕ
 Sophie Morris	1E
 Sophie Moser	3am
-Sophie Moss	3Wǵ
+Sophie Moss	3W
 Sophie Moth	3E
 Sophie Motz-Kossowska	3cy
 Sophie Moulds	3Ǵ
@@ -1187,7 +1186,7 @@ Sophie Oksche	3ES
 Sophie Oluwole	2fǽ
 Sophie Ormond	3E
 Sophie O'Rourke	3EFjǥ
-Sophie Ørsted	3Wǵ
+Sophie Ørsted	3W
 Sophie Østergaard	3ESm
 Sophie O'Sullivan	3Eī
 Sophie Ousri	3ǲ
@@ -1221,7 +1220,7 @@ Sophie Pointurier	3W
 Sophie Polkamp	3E
 Sophie Pollono	3a
 Sophie Pondjiclis	3Om
-Sophie Porley	3aǴ
+Sophie Porley	3a
 Sophie Postolska	3s
 Sophie Power	3E
 Sophie Powers	3mķ
@@ -1440,7 +1439,7 @@ Sophie von Herget-Dittrich	3mĨ
 Sophie von Kessel	3a
 Sophie von Klingnau	3ǻ
 Sophie von Knorring	3Wp
-Sophie von Kühn	3Wǵ
+Sophie von Kühn	3W
 Sophie von Künsberg	3W
 Sophie von La Roche	2W
 Sophie von Lieven	3W
@@ -1518,7 +1517,7 @@ Sophilus	3W
 So Phim	3ĝ
 Sophina Brown	3a
 Sophina DeJesus	3EG
-Sophine Kevorkian	3EFjǴ
+Sophine Kevorkian	3EFj
 Sophio Sebiskveradze	3a
 Sophio Somkhishvili	3E
 Sophitia Alexandra	3E
@@ -1539,7 +1538,7 @@ Sophonias	3f
 Sophonias Christian Krag	3W
 Sophonias de Derichs	3p
 Sophonias Päminger	3m
-Sofonisba|Sophonisba	2ǻȍ
+Sofonisba|Sophonisba	2ǻȊ
 Sophonisba Angusciola Peale Sellers	3cpy
 Sophonisba Breckinridge|Sophonisba Preston Breckinridge	3Wěǽ
 Sopho Nizharadze	2a
@@ -1555,7 +1554,7 @@ Sophronius S. Landt	3W
 Sophron of Ambracia	3E
 Sophrony|Sophrony Sakharov	3p
 Sophronyme Loudier	3W
-Sophus	3ȏ
+Sophus	3Ȍ
 Sophus Andersen	3m
 Sophus Andreas Christensen	3ct
 Sophus August Vilhelm Stein	3Ĕ
@@ -1633,7 +1632,7 @@ Sopita Muadsub	3cy
 Sopita Tanasan	2E
 Sopitnapa Choompanee	3a
 So Plush	3mĐ
-Sopoćko	3ȇ
+Sopoćko	3Ȅ
 Sopo FaKaua	3EF
 Sopolemalama Filipe Tohi	3ps
 Sopolis	3p
@@ -1641,15 +1640,15 @@ Sopolis of Macedon	3ǻ
 Sopon Sukdapisit	3d
 Soponwit Rakyart	3EF
 Sopo Shatirishvili	3Eī
-Sopp	3Ȃȉ
+Sopp	3ǿȆ
 Soppadhandi Yashasri	3E
 Soppgirobygget	3m
 Sopranal	3m
-Soprani	3ȁ
+Soprani	3Ǿ
 Soprom Mgaloblishvili	3Wǵ
-Șoproni	3ȇ
+Șoproni	3Ȅ
 Sõpruse Puiestee	3m
-Șoptelea	3ȇ
+Șoptelea	3Ȅ
 Sopubek Begaliev	3ě
 Sopuruchukwu Onyemaechi	3EFǪǮ
 Sopwith Camel	3m

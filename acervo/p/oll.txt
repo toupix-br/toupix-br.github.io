@@ -1,4 +1,4 @@
-Oll	3ȇȏ
+Oll	3ȄȌ
 Ollabelle	3m
 Ollā-g Abrāb	3W
 Ollamh Clanricarde	3W
@@ -6,12 +6,12 @@ Ollamh Connachta	3W
 Ollamh Síol Muireadaigh	3W
 Olla Mourad	3ET
 Ollan Cassell	3Eī
-Olla Ramlan	3aǴ
+Olla Ramlan	3a
 Ollars-Erik Landberg	3a
 Olla Svensson	3p
 Olla Teräsvuori	3W
 Olla Vogala	3m
-Olle	2Ȃȅȇȏ
+Olle	2ǿȂȄȌ
 Olle Åberg	3E
 Olle Adamsson	3Eī
 Olle Adolphson	3mĒ
@@ -90,7 +90,7 @@ Olle Forsell Schefvert	3E
 Olle Gällmo	3m
 Öllegård Arbin	3p
 Öllegård Wellton	3a
-Ollegario	3ȍ
+Ollegario	3Ȋ
 Olle Gasslander	3ě
 Olle Gewalt	3E
 Olle Gill	3p
@@ -213,7 +213,7 @@ Olle Petrusson	3E
 Olle Petterson	3p
 Olle Pettersson	2EPaěī
 Olle Poutiainen	3E
-Oller	3ȅ
+Oller	3Ȃ
 Olle Rhönnstad	3p
 Olle Rimfors	3E
 Olle Ringdahl	3EF
@@ -252,7 +252,7 @@ Olle Svanlund	3p
 Olle Svedberg	3Wr
 Olle Svenning	3W
 Olle Svensson	3W
-Olleta	3ȅ
+Olleta	3Ȃ
 Olle Tandberg	3EU
 Olle Teimert	3a
 Olle Thalén	3m
@@ -409,7 +409,7 @@ Ollie Olson	3E
 Ollie O'Mara	3EĮ
 Ollie O'Neill	3EF
 Ollie O'Toole	3a
-Ollie Palmer	3EFǥǮ
+Ollie Palmer	3EFǥ
 Ollie Payne	3E
 Ollie Pearce	3EFǥ
 Ollie Phillips	3E
@@ -516,7 +516,7 @@ Olli Julkunen	3E
 Olli Juolevi	3E
 Olli Juurinen	3W
 Olli Juvonen	3EĬ
-Ollik	3ȇ
+Ollik	3Ȅ
 Olli Käenniemi	3Eī
 Olli-Kalle Heimo	3a
 Olli Kanervisto	3E
@@ -685,10 +685,10 @@ Olli Vilppola	3EF
 Olli Virtaperko	3m
 Olli Wermskog	3aǳ
 Olli Wuorinen	3Wǵ
-Ollmann	3Ȃ
+Ollmann	3ǿ
 Ollobergan Karimov	3EFǬ
 Ollo Kambou	3EF
-Olloqui	3ȅ
+Olloqui	3Ȃ
 Ollounder	3Wm
 Olltii	3m
 Ol. Luhovyĭ	3W
@@ -714,7 +714,6 @@ Olly James	3Dm
 Olly Kohn	3E
 Olly Komenda-Soentgerath	3W
 Olly Lancashire	3EFǥ
-Olly Mann	3ǳ
 Olly Morgan	3E
 Olly Moss	3Ğ
 Olly Newland	3W

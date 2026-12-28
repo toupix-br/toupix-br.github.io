@@ -52,7 +52,7 @@ Mirzabek Kadyrovich Mirzabekov	3Wa
 Mirzabek Xolmedov	3am
 Mirza Berbic	3EK
 Mirza Bjhalava	3EF
-Mirza Bozorg Qa'em-Maqam	3Wǵ
+Mirza Bozorg Qa'em-Maqam	3W
 Mirza Bukhari	3ě
 Mirza Bulić	3EK
 Mirza Ćatović	3EFǣ
@@ -62,7 +62,7 @@ Mirza Davydov	3W
 Mirzadeh Eshghi	3Wǵ
 Mirza Delimeđac	3EF
 Mirza Dinnayi	3W
-Mirzad Mehanović	3EFǯ
+Mirzad Mehanović	3EF
 Mirza Durakovic	3EF
 Mirza Džomba	2E
 Mirza Ebdilqadire Paweyi	3W
@@ -99,7 +99,7 @@ Mirza Hasanović	3EF
 Mirza Hasan Qatil	3W
 Mirza Hasan xan Salmasi	3W
 Mirza Hashem Eshkevari	3Wf
-Mirza Hasib Gudsi	3Wǵ
+Mirza Hasib Gudsi	3W
 Mirza Heybat Axundzada	3W
 Mirzahid Farmonov	3E
 Mir Zahid Harawi	3W
@@ -107,12 +107,12 @@ Mirza Hossein-Qoli	3m
 Mirza Huskic	3m
 Mirza Ibrahimov|Mirzə İbrahimov	2W
 Mirza Idrizović	3d
-Mirza Ismail Javanshir	3Wǵ
+Mirza Ismail Javanshir	3W
 Mirza Ismayil Gasir	3Wǵ
 Mirza Jafar Khamenei	3Wǵ
 Mirza Jalal Yusifzade	3Wǵ
 Mirza Jamal Javanshir	3c
-Mirzajan Madatov	3Wǵ
+Mirzajan Madatov	3W
 Mirza Jatić	3EF
 Mirza Jelečak	3CEF
 Mirzajon Baykeyev	3s
@@ -133,7 +133,7 @@ Mirza Lagumdžija	3EV
 Mirza Lutfulla Seyda	3W
 Mirza Mahammad Akhundzadeh	3W
 Mirza Mahammad Musavvir	3Wǵ
-Mirza Mahammad Tagi Qumri	3Wǵ
+Mirza Mahammad Tagi Qumri	3W
 Mirza Mahdi Elahi Qomshehei	3Wfǵ
 Mirza Mahmud Khan Hakim ol-Molk	3Ĕ
 Mirza Mammadgulu Tabib	3Wǵ
@@ -148,13 +148,13 @@ Mirza Mehdi Garmarudi	3W
 Mirza Mehdi Khan Astarabadi	3Wě
 Mirza Mehdi Naji	3Wǵ
 Mirza-Mehdi Shaghaghi	3r
-Mirza Mehdi Shukuhi	3Wǵ
+Mirza Mehdi Shukuhi	3W
 Mirza Merlani	3EFg
 Mirza Mešić	3EF
 Mirza Mohammad Davari Shirazi	3Wǵ
-Mirza Mohammad Hussein Seifi Qazvini	3Wǵ
+Mirza Mohammad Hussein Seifi Qazvini	3W
 Mirza Mohammad Khan Sinaki Lavasani	3W
-Mirza Mohammad Reza Kalhor	3Wǵ
+Mirza Mohammad Reza Kalhor	3W
 Mirza Mohammed Athar	3W
 Mirza Mohammed Baig	3E
 Mirza Mohbali xan Yekani	3W
@@ -162,8 +162,8 @@ Mirza Mohsen Ta'sir Tabrizi	3Wǵ
 Mirza Mohsun Khayali	3W
 Mirza Muhammad Aghazadeh Khorasani	3W
 Mirza Muhammad Amin Shahristani	3W
-Mirza Muhammad Haidar Dughlat	2WěǵǼ
-Mirza Muhammad Ismail	3Wǵ
+Mirza Muhammad Haidar Dughlat	2WěǼ
+Mirza Muhammad Ismail	3W
 Mirza Muhammad Kamil Dehlavi	3WĔ
 Mirza Muhammad Rafi Sauda	3Wǵ
 mirza Muhammad Sedehi	3W
@@ -192,16 +192,16 @@ Mirza Rizvanović	3EF
 Mirza Sadig Latifov	3WĔǵ
 Mirza Sadıq Fani	3W
 Mirza Salaamat Ali Dabeer	3Wǵ
-Mirza Saleh Tabrizi	3Wǵ
+Mirza Saleh Tabrizi	3W
 Mirza Salimbek Ibn Muhammad Rahim	3Wěǵ
-Mirza Salman Jaberi	3WĝǵǼ
+Mirza Salman Jaberi	3WĝǼ
 Mirza Sarajlija	3EK
 Mirza Šarić	3E
 Mirza Sattar	3m
 Mirza Selimović	3EFgm
 Mirza Shafi Vazeh	2Wǵ
 Mirza Shah Husayn|Mirza Shah Hossein	3rĝǼ
-Mirza Shahi	3aǳ
+Mirza Shahi	3a
 Shahzad Mirza|Mirza Shahzad	3EX
 Mirza Skenderagić	3Wd
 Mirza Skhulukhia	3E
@@ -211,7 +211,7 @@ Mirza Tahir Ahmad	3W
 Mirza Tahir Baig	3E
 Mirza Tanović	3a
 Mirza Vali bay Baharli	3W
-Mirza Varešanović	3CEFǭ
+Mirza Varešanović	3CEF
 Mirza Waheed	3W
 Mirza Xurram	3W
 Mirza Yahya Modarres Isfahani	3W
@@ -238,16 +238,16 @@ Mirzəli Abbasov	3a
 Mirzəli Hüseynzadə	3W
 Mirzəli Murquzov	3c
 Mirzə Ələkbər oğlu Allahverdiyev	3c
-Mirzə Ələsgər Növrəs	3Wǵ
-Mirzə Məhəmməd Katib	3Wǵ
+Mirzə Ələsgər Növrəs	3W
+Mirzə Məhəmməd Katib	3W
 Mirzə Mövsümzadə	3c
 Mirzə Mustafayev	3ad
-Mirzə Nəsrulla bəy Didə	3Wǵ
+Mirzə Nəsrulla bəy Didə	3W
 Mirzo	3W
 Mirzo Abdukarim Tanburiy	3m
 Mirzoamin Safarov	3E
 Mirzobek Raxmatov	3E
-Mirzoev	3ȇ
+Mirzoev	3Ȅ
 Mirzoeva Maria Moiseevna	3mĨ
 Mirzoev, son of Arzu Irza	3CEF
 Mirzo Ḣasani Sulton	3c

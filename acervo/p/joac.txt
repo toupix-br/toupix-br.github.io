@@ -1,12 +1,12 @@
 Joacaz de Israel|Jehoahaz	2ǻ
 Jo Achermann	3s
 São Joaquim|Joachim	2ė
-Joachim	3WȂ
+Joachim	3Wǿ
 Joachim, 4th Prince Murat	3ĝ
 Joachim Aberlin	3Wm
 Joachim a Burck	3mǼ
 Joachim Adis	3cy
-Joachim Adukor	3EFǪǯ
+Joachim Adukor	3EFǪ
 Joachim Aeschlimann	3a
 Joachim Agne	3ES
 Joachim Ahlemann	3W
@@ -51,7 +51,7 @@ Joachim Barckhausen	3W
 Joachim Barrande	2cy
 Joachim Bartholomae	3ě
 Joachim Bartholomäus Meyer	3Wm
-Joachim Bäse	3EFǣǭ
+Joachim Bäse	3EFǣ
 Joachim Bauer	3cyĔ
 Joachim Beccau	3Wǵ
 Joachim Bechtle-Bechtinger	3W
@@ -70,7 +70,7 @@ Joachim Betke	3W
 Joachim Betz	3cy
 Joachim Beuckelaer	2pǼ
 Joachim B Hansen	1Eĭ
-Joachim Bielski	3WěǵǼ
+Joachim Bielski	3WěǼ
 Joachim Bilsing	3EFǣ
 Joachim Birger Nilsen	3EX
 Joachim Birkholtz	3m
@@ -215,7 +215,7 @@ Joachim Ecknig	3E
 Joachim Ehlers	3ě
 Joachim Ehrig	3ES
 Joachim Eichhorn	3EFmǣ
-Joachim Eickmayer	3EFǢǯ
+Joachim Eickmayer	3EFǢ
 Joachim Eigenherr	3Eī
 Joachim Eilers	3EĬ
 Joachim Ekanga-Ehawa	3EK
@@ -240,7 +240,7 @@ Joachim Feldmeier	3p
 Joachim Fellenberg	3EFǣ
 Joachim Feller	3W
 Joachim Ferdinand Richardt|Ferdinand Richardt	3p
-Joachim Fernandez	1EFǑǢǪǯ
+Joachim Fernandez	1EFǑǢǪ
 Joachim Fernau	3Wp
 Joachim Fest	2Wdě
 Joachim Fickert	3C
@@ -261,7 +261,7 @@ Joachim Frederik Ramus	3crt
 Joachim Frich	3p
 Joachim Friedenthal	3W
 Joachim Friedmann	3W
-Joachim Friedrich	1WěĴȏ
+Joachim Friedrich	1WěĴȌ
 Joachim Friedrich Bolten	3cyĔ
 Joachim Friedrich Feller	3W
 Joachim Friedrich Gotthelf Zezschwitz	3ĝ
@@ -574,7 +574,7 @@ Joachim Le Botmel	3p
 Joachim Lebreton	3W
 Joachim Lederer	3W
 Joachim Legrand	3ě
-Joachim Lehmann	3EFWpǣǵ
+Joachim Lehmann	3EFWpǣ
 Joachim Lehnhoff	3W
 Joachim Leilich	3f
 Joachim Leitert	3EP
@@ -598,7 +598,7 @@ Joachim Lindseth	3E
 Joachim Lingner	3cy
 Joachim Linnemann	3EK
 Joachim Liquevet	3p
-Joachim Loewenstam	3Wǵ
+Joachim Loewenstam	3W
 Joachim Lorenz Evers	3W
 Joachim Lösch	3m
 Joachim Loth	3EFǣ
@@ -673,7 +673,7 @@ Joachim Mrugowsky	3cyĔǽ
 Joachim Müller	1CEFǣ
 Joachim Müller-Jung	3cy
 Joachim Müncheberg	3Eī
-Joachim Mununga	3CEFǮ
+Joachim Mununga	3CEF
 Joachim Mynsinger von Frundeck	3W
 Joachim Nagel	3ě
 Joachim Näther	3r
@@ -722,7 +722,7 @@ Joachim Pape	3a
 Joachim Parapatits	3EF
 Joachim Parbo	3EĬ
 Joachim Pastor	3m
-Joachim Pastorius	3WĔěǵ
+Joachim Pastorius	3WĔě
 Joachim Patinir	2Ǽ
 Joachim Paul Assböck	3a
 Joachim Perinet	3Waǵ
@@ -823,7 +823,7 @@ Joachim Röschenbleck	3cy
 Joachim Rosenmüller	3ct
 Joachim Rosenow	3ct
 Joachim Rother	3EN
-Joachim Rothmann	3EFǮ
+Joachim Rothmann	3EF
 Joachim Rücker	3ě
 Joachim Rückert	3ě
 Joachim Rüdiger Goltz	3ĝ
@@ -907,7 +907,7 @@ Joachim Siwek	3EF
 Joachim Siwert	3p
 Joachim Śliwa	3c
 Joachim Sohn	3Wd
-Joachim Soltvedt	3EFǯ
+Joachim Soltvedt	3EF
 Joachim Sommer Nielsen	3E
 Joachim Son-Forget|Eva Son-Forget	3cmy
 Joachim Sørum	3EF
@@ -997,10 +997,10 @@ Joachim Ulric Voyer	3m
 Joachimus Handschucher	3s
 Joachim Ussing	3mĩ
 Joachim Utech	3s
-Joachim Vadianus|Joachim Vadian	3WĔěǵǼ
+Joachim Vadianus|Joachim Vadian	3WĔěǼ
 Joachim Valentin	1f
 Joachim van Bulgerin	3r
-Joachim Van Damme	3EFǭ
+Joachim Van Damme	3EF
 Joachim van den Hove	3m
 Joachim van der Vlugt	3p
 Joachim Vanreyten	3EĬ
@@ -1105,7 +1105,7 @@ Joachim Zschocke	3a
 Joachim Zünder	3W
 Joaci Góes	3ĳ
 Joacil de Brito Pereira	3ĳ
-Joacim	3ȏ
+Joacim	3Ȍ
 Joacim Cans	2mķ
 Joacim Dubbelman	3m
 Joacim Eriksson	3E

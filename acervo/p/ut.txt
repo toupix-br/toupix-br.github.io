@@ -1,5 +1,5 @@
 Ut	3mċ
-Uta	2mĚǴȇȋ
+Uta	2mĚǴȄȈ
 Uta Abe	2E
 Uta Albanese	3E
 Uta Barth	3p
@@ -29,11 +29,11 @@ Uta Frith	2cyě
 Uta Fritze|Uta Fritze-von Alvensleben	3cl
 Uta Frommater	3EN
 Uta Gaidys	3cl
-Utagawa	3ȃ
+Utagawa	3Ȁ
 Utagawa Fusatane	3p
 Hirokage|Utagawa Hirokage	3p
 Utagawa Hiromaru	3p
-Hiroshige|Utagawa Hiroshige	1pȋ
+Hiroshige|Utagawa Hiroshige	1pȈ
 Hiroshige II|Utagawa Hiroshige II	3p
 Utagawa Hiroshige IV	3p
 Utagawa Hirotsune	3p
@@ -121,7 +121,7 @@ Utagawa Toyohide	3p
 Utagawa Toyohiro	3p
 Utagawa Toyokiyo	3p
 Utagawa Toyokuni|Utagawa Toyokuni I	2p
-Toyokuni|Utagawa Toyokuni II	3pȋ
+Toyokuni|Utagawa Toyokuni II	3pȈ
 Utagawa Toyokuni the 7th	3p
 Utagawa Toyomaru	3p
 Utagawa Toyonobu	3p
@@ -144,7 +144,7 @@ Utagawa Yoshijo	3p
 Utagawa Yoshikage	3p
 Utagawa Yoshikata	3p
 Utagawa Yoshikatsu	3p
-Yoshikazu|Utagawa Yoshikazu	3pȋ
+Yoshikazu|Utagawa Yoshikazu	3pȈ
 Utagawa Yoshikiri	3p
 Utagawa Yoshikiyo	3p
 Utagawa Yoshimaru	3p
@@ -191,7 +191,7 @@ Uta Hagen	2aǷ
 Uta Hallant	3a
 Uta Hassler	3r
 Uta Hauthal	3Wm
-Utah Phillips	3WmuǵȀ
+Utah Phillips	3Wmuǵ
 Utah Saints	3m
 Utaibito Hane	3m
 Uta Ibrahimi	3E
@@ -200,14 +200,14 @@ Utaiwan Kaensing	3EV
 Uta Izumi	3a
 Uta Jacobs	3s
 U T'ak	3f
-Utaka	3ȃ
+Utaka	3Ȁ
 Uta von Kardorff|Uta Kardorff	3Wr
 Uta Kargel	3a
 Uta Kawase	3a
 Uta Kienemann-Zaradic	3a
 Uta Kijima	3a
 Uta Klein	3ě
-Utako	3ȋ
+Utako	3Ȉ
 Uta Kobayashi	3EN
 Uta Köbernick	3am
 Utako Hagoromo	3m
@@ -217,7 +217,7 @@ Utako Hozumi	3Eǰ
 Utako Imai	3a
 Utako Kobayashi	3E
 Utako Kurosu	3cy
-Utako Kyo	3aǳ
+Utako Kyo	3a
 Uta Kolano	3Wd
 Utako Matsushima	3m
 Utako Mitsuya	3a
@@ -265,7 +265,7 @@ Uta Pippig	3Eī
 Uta Poreceanu	3EG
 Uta Prelle	3a
 Uta Priew	3Om
-Uta Przyboś	3Wpǵ
+Uta Przyboś	3Wp
 Uta Raasch	3e
 Uta Rachov	3a
 Uta Ranke-Heinemann	3W
@@ -428,11 +428,11 @@ Ute Radespiel	3cly
 Ute Remus	3Wa
 Ute Richter	3Eī
 Ute Ritterfeld	3cl
-Utermöhlen	3Ȃ
+Utermöhlen	3ǿ
 Ute Roessner	3cy
 Ute Rohrbeck	3a
 Ute Rührold	3E
-Ute Sander	3aǴ
+Ute Sander	3a
 Ute Schaeffer	3ě
 Ute Schäfer	3E
 Ute Schall	3W
@@ -454,7 +454,7 @@ Ute Selbig	3Om
 Ute Skorupski	3ES
 Ute Späte	3EX
 Ute Spering-Fischer	3m
-Uteß	3Ȃ
+Uteß	3ǿ
 Ute Starke	3EG
 Ute Steffens	3s
 Ute Steindorf	3ES
@@ -486,7 +486,7 @@ Ute Zehlen	3a
 Ute Zimmer	3cl
 Ute Zobeley	3ES
 UTFO	3m
-Uth	3Ȃ
+Uth	3ǿ
 Uthai Boonmoh	3C
 Uthai Keolaaid	3m
 Utha Likumahuwa	3m
@@ -501,14 +501,14 @@ uThermal	3į
 U Thet Win	3p
 U. Thiele	3cy
 Uthis Haemamool	3W
-Uthman	3Ȍ
+Uthman	3ȉ
 Uthman al-Haya'i al-Jalili	3W
 Uthman al-Mawsili	3W
 Uthman bin Ali Zayla'i	3W
-Usman dan Fodio|Uthman Dan Fodio	2Wfǵ
+Usman dan Fodio|Uthman Dan Fodio	2Wf
 Uthman ibn Bishr|'Uthman ibn 'Abdallah ibn Bishr	3Wě
 Uthman ibn Abi al-As	3ĝ
-Uthman ibn al-Huwayrith	3Wǵ
+Uthman ibn al-Huwayrith	3W
 'Uthman ibn Hayyan al-Murri	3ĝ
 Uthman ibn Husayn al-Warraq	3p
 Uthman ibn Sayyar	3W
@@ -537,7 +537,7 @@ Utkarsh Kale	3E
 Utkarsh Patel	3E
 Utkarsh Sharma	3a
 Utkarsh Singh	3E
-Utkin	3ȇ
+Utkin	3Ȅ
 Utkirbek Haydarov	2EU
 Utkirbek Juraev	3E
 Utkirbek Kakhorov	3a
@@ -557,8 +557,8 @@ Utku Tanrıvere	3W
 Utku Uluşahin	3E
 Utku Ünal	3mĀ
 Utku Varlık	3p
-Utku Yuvakuran	3EFǯ
-Ütő	3ȇ
+Utku Yuvakuran	3EF
+Ütő	3Ȅ
 Utollo Teshikai	3m
 Utomo Haridwinanto	3m
 Uton Dowe	3E
@@ -584,33 +584,32 @@ Utpal K. Banerjee	3W
 Utpal Kumar Basu	3Wǵ
 Utpal Smart	3cy
 Utpal S. Tatu	3cy
-Utrera	3ȅ
+Utrera	3Ȃ
 Utrich Farzah	3a
 Utricia Ogle	3m
 Utro	3m
-Utroša	3ȇ
+Utroša	3Ȅ
 Utry Attila	3W
-Ütsaig	3ȇ
+Ütsaig	3Ȅ
 Utsa Patnaik	3ě
-Utsav Chakraborty	3ǲ
 Utsav Lal	3mĨ
 Utsav Mishra	3E
 Utsav Pankaj Madan	3E
 Utsav Rakshit	3E
-Utsch	3Ȃ
+Utsch	3ǿ
 Ütsiotsõ	3m
 Utsubo Kubota	3Wǵ
 Utsubo Yū	3m
 Utsugi Jinbo	3cy
-Utsumi	3ȃ
+Utsumi	3Ȁ
 Utsunomiya Saburō	3c
 Utsunomiya Yasuaki	3cy
 Utsunomiya Yoritsuna	3Wǵ
 Utsu-P	3Dmu
 Utsu Sensei	3ǲ
 Utsuwa Kamikura	3W
-Utt	3Ȃȇ
-Utta	3ȃ
+Utt	3ǿȄ
+Utta	3Ȁ
 Utta Danella	3W
 Utta Isop	3f
 Utta Keppler	3W
@@ -618,7 +617,7 @@ Uttam Akash	3d
 Uttam Bandu Tupe	3W
 Uttam Chandarana	3E
 Uttamchand Khimchand Sheth	3cy
-Uttam Kamble	3Wǵ
+Uttam Kamble	3W
 Uttam Kumar Banik	3EF
 Uttam Kumar Pradhan	3W
 Uttam Kunwar	3W
@@ -641,17 +640,17 @@ Uttej	3a
 Utthara Nayar	3cly
 Utthara Unni	3ad
 Utti Hietala	3E
-Utting	3Ȅ
-Uttini	3ȁ
+Utting	3ȁ
+Uttini	3Ǿ
 Utto Kornmüller	3m
 Utto Lang	3m
 Utt Panichkul	3aǴ
 Utukuri Lakshmi Kanthamma	3W
-Utuste	3ȇ
+Utuste	3Ȅ
 Utut Adianto	3EX
 Utuy Tatang Sontani	3W
-Utvenko	3ȇ
-Utz	3Ȃ
+Utvenko	3Ȅ
+Utz	3ǿ
 Utz Aichinger	3E
 Utz Anhalt	3Wě
 Utz Baitinger	3c
@@ -662,7 +661,7 @@ Utz Eckstein	3W
 Utz Elsässer	3a
 Utz Fischer	3cy
 Utz-Hellmuth Felcht	3c
-Utız İmäni	3Wǵ
+Utız İmäni	3W
 Utz Jeggle	3ě
 Utz Kampmann	3ps
 Utz Rachowski	3W

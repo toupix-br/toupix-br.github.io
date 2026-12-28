@@ -4,7 +4,7 @@ Jean Jacoby	3p
 Jean Jacod	3ct
 Jean Jacquart	3ě
 Jean Jacques Bortolai|Jean Jacques	3m
-Jean Jacques	1acȍ
+Jean Jacques	1acȊ
 Jean-Jacques Acquevillo	3E
 Jean-Jacques Aeschlimann	3E
 Jean-Jacques Alban de Lesgallery	3p
@@ -43,20 +43,20 @@ Jean-Jacques Bestieu	3p
 Jean-Jacques Birgé	3dm
 Jean-Jacques Blanpain	3c
 Jean-Jacques Blassière	3ct
-Jean-Jacques Boisard	3Wǵ
+Jean-Jacques Boisard	3W
 Jean-Jacques Boissard	3WcǵǼ
 Jean-Jacques Boisson	3E
 Jean Jacques Boissy	3EK
 Jean-Jacques Borrut	3p
 Jean-Jacques Bouchard	3W
-Jean-Jacques Bougouhi	3EFǪǮ
+Jean-Jacques Bougouhi	3EFǪ
 Jean-Jacques Boulo	3Om
 Jean-Jacques Bourassé	3Wcyě
 Jean-Jacques Boussemart	3Eī
 Jean Jacques Bret	3ct
 Jean-Jacques Bricaire	3W
 Jean-Jacques Brochier	3W
-Jean Brunet|Jean Jacques Brunet	3Wpǵ
+Jean Brunet|Jean Jacques Brunet	3Wp
 Jean-Jacques Bruno	3EP
 Jean Jacques Buff	3E
 Jean-Jacques Burlamaqui	3f
@@ -222,9 +222,9 @@ Jean-Jacques Languepin	3Qd
 Jean Jacques Latour	3r
 Jean-Jacques Laubry	3m
 Jean-Jacques Lazare	3cy
-Jean-Jacques Lebel	3Wdpǵ
+Jean-Jacques Lebel	3Wdp
 Jean-Jacques Lecot	3a
-Jean-Jacques Lefranc de Pompignan|Jean-Jacques Lefranc, Marquis de Pompignan	3Wǵ
+Jean-Jacques Lefranc de Pompignan|Jean-Jacques Lefranc, Marquis de Pompignan	3W
 Jean-Jacques Lefrère	3W
 Jean-Jacques Lemêtre	3hm
 Jean-Jacques Lénient	3E
@@ -250,7 +250,7 @@ Jean-Jacques Mel	3m
 Jean-Jacques Mélair	3s
 Jean-Jacques Menier	3cy
 Jean-Jacques Milteau	3mĀ
-Jean-Jacques Missé-Missé	3EFǞǪǮ
+Jean-Jacques Missé-Missé	3EFǞǪ
 Jean-Jacques Moine	3EN
 Jean Jacques Moll	3r
 Jean-Jacques Monanteuil	3p
@@ -269,7 +269,7 @@ Jean-Jacques Muyembe-Tamfum	3cy
 Jean-Jacques Nattiez	3f
 Jean-Jacques Naudet	3p
 Jean-Jacques Naudo	3E
-Jean-Jacques N'Domba	3EFǪǯ
+Jean-Jacques N'Domba	3EFǪ
 Jean-Jacques Nguyen	3W
 Jean Jacques Nicolas Huot	3cy
 Jean-Jacques Nkouloukidi	3E
@@ -392,7 +392,7 @@ Jean Jannel	3p
 Jean Jannoray	3c
 Jean Léon Jansem|Jean Jansem	3ps
 Jean Janssen	3CEFgǩ
-Jean Janssens|Bernard Janssens	2EFaĬǮ
+Jean Janssens|Bernard Janssens	2EFaĬ
 Jean Japart	3mǼ
 Jean Jaques de Choziba	3ė
 Jean Jaques Henri Mion	3m
@@ -423,7 +423,7 @@ Jean Joachim Cornaglia	3s
 Jean Jobez	3E
 Jean-Joël Barbier	3WmĨ
 Jean-Joël Duhot	3fm
-Jean-Joël Perrier-Doumbé	3EFǢǪǭ
+Jean-Joël Perrier-Doumbé	3EFǢǪ
 Jean Joffre	3a
 Jean Johanson	3s
 Jean Johansson Wristel	3m
@@ -442,7 +442,7 @@ Jean-Jo Roux	3hm
 J.-J. Gagnier|Jean-Josaphat Gagnier	3hmĨ
 Jean-José Cuenca	3EFǢ
 Jean-José Frappa	3W
-Jean-Joseph	3ȍ
+Jean-Joseph	3Ȋ
 Jean-Joseph Ader	3Wě
 Jean Joseph Amable Humbert	3ĝ
 Jean-Joseph Ange d'Hautpoul	3ĝ
@@ -475,7 +475,7 @@ Jean Joseph Despagnet	3E
 Jean Joseph Paul Augustin|Jean-Joseph Dessolles	2ĝ
 Anatole Marquet de Vasselot|Jean Joseph de Vasselot	3s
 Jean Joseph Dumons	3p
-Jean Joseph Dussault	3Wǵ
+Jean Joseph Dussault	3W
 Jean Joseph Émile Létiévant	3Ĕ
 Jean Joseph Enders	3p
 Jean-Joseph Espercieux	3s
@@ -586,10 +586,10 @@ Jean Linden|Jean Jules Linden	3QWcy
 Jean Jules Pasteels	3cy
 Jean-Jules Richard	3W
 Jules Salmson|Jean-Jules Salmson	3s
-Jean Jules Sepp Mvondo	3EFǪǭ
-Jean-Jules Verdenal	3WĔǵ
+Jean Jules Sepp Mvondo	3EFǪ
+Jean-Jules Verdenal	3WĔ
 Jean Jülich	3a
-Jean Julien	1pȍ
+Jean Julien	1pȊ
 Jean-Julien Barbé	3ě
 Jean-Julien Bourgault	3s
 Jean-Julien Chervier	3d

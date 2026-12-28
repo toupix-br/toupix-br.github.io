@@ -10,7 +10,7 @@ Amed Davy Sylla	3EFǢǪ
 Amédé Ardoin	3m
 Amadé Barth|Amédé Barth	3p
 Amédé Breaux	3m
-Amédée	3ȍ
+Amédée	3Ȋ
 Amédée Achard|Louis Amédée Achard	3W
 Amédée Alléon	3cy
 Amédée Artus	32hm
@@ -47,7 +47,7 @@ Amedee Coppey	3cy
 Amedee Cortier	3p
 Amédée Coutance	3cy
 Amédée Cozic	3W
-Amédée de Pastoret|Amédée-David de Pastoret	3Wǵ
+Amédée de Pastoret|Amédée-David de Pastoret	3W
 Amédée de Beauplan	3WmpĨ
 Amédée de Boret	3p
 Amédée de Bourmont	3ě
@@ -161,7 +161,7 @@ Amedej Vetrih	3EF
 Amed Elna	3E
 Amé Demeuldre	3c
 Amé de Montgesoie	3W
-Amedeo	3aǳȍ
+Amedeo	3aǳȊ
 Amedeo Agostini	3ct
 Amedeo Albertini	3r
 Amadeo Amadei|Amedeo Amadei	3hmpĨ
@@ -229,7 +229,7 @@ Amedeo Letizia	3ad
 Amedeo Lissi	3EFǤ
 Amedeo Luccichenti	3r
 Amedeo Maiuri	3cě
-Amedeo Mangone	3CEFǑǝǤǭ
+Amedeo Mangone	3CEFǑǝǤ
 Amedeo Marchi	3EG
 Amedeo Mecozzi	3ĝ
 Amedeo Minghi	3mĒ
@@ -263,7 +263,7 @@ Amedeo Tommasi	3mĀēĨ
 Amedeo Trilli	3a
 Amedeo Trivisonno	3p
 Amedeo Ugolini	3W
-Amedeo Varese	3EFǑǤǯ
+Amedeo Varese	3EFǑǤ
 Amedeo Vella	3hm
 Amedeo Zambon	3m
 Amedeo Zini	3EP
@@ -284,7 +284,6 @@ Ameed Sawafta	3EF
 Ameeksha Dilchand	3Ǵ
 Amee-Leigh Murphy Crowe	3E
 Ameel Mauroof	3E
-Ameen	3Ȋ
 Ameena Begum	3W
 Ameenah Gurib-Fakim	1clyǺǽ
 Ameenah Kaplan	3ad
@@ -301,13 +300,12 @@ Ameen Saleem	3m
 Ameen Tanksley	3EK
 Ameen-ud-Din bin Mohamed Ibrahim	3E
 Ameen Zakkar	3E
-Ameer	3Ȋ
 Ameera Abualsamh	3EFjǬ
 Ameera al-Mudhi	3W
 Ameer Abdullah	3EĪ
 Ameerah	3m
 Ameerah Bello	3E
-Ameerah Falzon-ojo	3aǴ
+Ameerah Falzon-ojo	3a
 Ameera Khan	3Ǵ
 Ameer Ali	3ě
 Ameer Bux Shar	3W
@@ -336,7 +334,6 @@ Ameerul Asyraf	3a
 Ameer Vann	3Rm
 Ameer Vayalar	3E
 Ameer Webb	3Eī
-Ameesha Patel	2Ǵ
 Ameeshenraj Chandaran	3E
 Amee Slam	3W
 Ameeta	3a
@@ -362,14 +359,14 @@ Amei Wallach	3Wd
 Ameko Kaeruda	3W
 Ameko Kodama	3W
 Ame Kujirai	3W
-Amel	3ȍ
+Amel	3Ȋ
 Amela Einat	3W
 Amela Fetahović	3EFj
 Amel Ait Ahmed	3E
 Amela Kršo	3EFj
 Amel Alouane	3a
 Amel Alvi	3Dm
-Amelang	3Ȃ
+Amelang	3ǿ
 Amela Šehović	3m
 Amela Terzić	3Eī
 Amel Avdic	3E
@@ -397,7 +394,7 @@ Amel Dehby	3EU
 Amel Džuzdanović	3EF
 Amèle El Mahdi	3W
 Amelesagoras of Chalcedon	3ě
-Améleté Abalo	3CEFǪǮ
+Améleté Abalo	3CEFǪ
 Amel Farah	3W
 Amel Hammiche	3E
 Amel Hamrouni	3m
@@ -584,7 +581,7 @@ Amelia Ochandiano	3a
 Amelia of Girona	3ėǻ
 Amelia Okoli	3Eī
 Amelia Opie	3Wǵ
-Amelia Osborne|Amelia Osborne, Marchioness of Carmarthen	3Wǵ
+Amelia Osborne	3W
 Amelia Paszun	3ET
 Amelia Patti	3Om
 Amelia Pawlikowska	3EK
@@ -601,7 +598,6 @@ Amelia Pinga	3Eī
 Amelia Pinto	3Om
 Amelia Pittock	3E
 Amelia Podetti	3Wf
-Amy Pond|Amelia Pond	2Ǵ
 Amelia Portero	3EV
 Amelia Quintanal Martínez-Conde	3C
 Amelia Quirk	3E
@@ -684,10 +680,10 @@ Amelia Wood	3E
 Amelia Worthington Williams	3ě
 Amelia Wu	3W
 Amelia Yeomans	3Ĕ
-Amelia Załuska	3Wmpǵ
+Amelia Załuska	3Wmp
 Amélia Zemma	3EFjǢǪ
 Ameli, Duchess of Oldenburg	3p
-Amelie	3mȏ
+Amelie	3mȌ
 Amelie Albrecht	3ǳ
 Amélie André-Gedalge	3m
 Amélie Antoine	3W
@@ -789,7 +785,6 @@ Amélie Legallois	3n
 Louise Amélie Legrand de Saint-Aubin|Amélie Legrand de Saint-Aubin	3p
 Amélie Lengweiler	3EV
 Amélie Lenormant	3W
-Amelie Lens	3Ǵ
 Amélie Léonie Fayolle	3p
 Amélie Lerma	3a
 Amélie-les-crayons	3m
@@ -814,7 +809,6 @@ Amelie Nörgaard	3a
 Amélie Nothomb	1W
 Amélie Oudéa-Castéra	3ET
 Amelie Panda	3a
-Amélie Parayre	3Ǵ
 Amélie Perrin	3Eī
 Amélie Perronnet	3Wm
 Amélie Picard	3W
@@ -860,7 +854,7 @@ Amélie Simier	3r
 Amélie Siona Ernst	3Wam
 Amélie Šmejkalová	3ET
 Amelie Solja	3E
-Amelie-Sophie	3ȏ
+Amelie-Sophie	3Ȍ
 Amelie-Sophie Lederer	3Eī
 Amelie Stoll	3E
 Amelie Strothoff	3EV
@@ -892,10 +886,10 @@ Amelija Uce-Nikolov	3E
 Ameli Koloska	3Eī
 Amelina	3am
 Ameline Douarre	3E
-Ameling	3Ȃ
+Ameling	3ǿ
 Amelinha	3ĉ
 Amelinha Teles	3Ĳ
-Amelink	3ȉ
+Amelink	3Ȇ
 Amelio Cayres	3ĳ
 Amélio da Toscana|Amelius	2Wfǻ
 Amelio Gambini	3EFǤ
@@ -929,24 +923,24 @@ A'Me Lorain	3m
 Amel Rebiha	3E
 Amel Rolenga	3EFǪ
 Amel Rustemoski	3EF
-Amels	3Ȃ
+Amels	3ǿ
 Amel Safta	3Waǵ
 Amel Salah	3EFj
 Amel Senan	3a
 Amel Smaoui	3a
 Amel Tuka	2Eī
-Amelung	3Ȃ
+Amelung	3ǿ
 Amely Bölte	3W
 Amely Spötzl	3s
 Amel Zen	3m
 Amemen	3m
-Amemiya	3mķȃ
-Amen	2mċȂ
+Amemiya	3mķȀ
+Amen	2mċǿ
 AmenA	3m
-Amenábar	3ȅ
+Amenábar	3Ȃ
 Amena Caqusau	3E
 Amenaghawon Osaretin Melvin	3EG
-Amena Gul	3aǴ
+Amena Gul	3a
 Amenah Pangandaman	3ě
 Amena Karimyan	3cl
 Amena Khan	3eǴ
@@ -956,9 +950,9 @@ Amena Mohsin	3W
 Amenan Koffi	3E
 Amena Pinit	3a
 AmenBand	3Ā
-Amend	3Ȃ
-Amende	3Ȃ
-Amendola	3ȁȄ
+Amend	3ǿ
+Amende	3ǿ
+Amendola	3Ǿȁ
 Amen Dunes	3m
 Ameneh Bahrami	3W
 Amenemés II|Amenemhat II	2ęǻ
@@ -974,7 +968,7 @@ Amenemhet Surer	3ǻ
 Amenemnesu|Amenemnisu	2ęǻ
 Amenemope	2Węǻ
 Amenemopet	3ǻ
-Amengual	3ȅ
+Amengual	3Ȃ
 Amen-herkhepeshef|Amun-her-khepeshef	3ǻ
 Amenherkhepshef	3ǻ
 Amen-hotep|Amenhotep, son of Hapu	2rĔǻ
@@ -997,21 +991,21 @@ Amenmessés|Amenmesse	2ęǻ
 Amenmose	2ǻ
 Amenmose, Son of Pendjerty	3ǻ
 Amen Ogbongbemiga	3EĪ
-Amenomiya	3ȃ
+Amenomiya	3Ȁ
 Amenomori Hōshū	3f
 Amenoni Nasilasila	3E
 Ame no Parade	3m
 Amenophis	2rsǻ
 Amenra	3m
 Amen Santo	3Ea
-Ament	3Ȃ
+Ament	3ǿ
 The Amenta	3m
 Amentes	3Ĕ
 Amen Thompson	3EK
-Amenze Aighewi	3EFjǪǮ
+Amenze Aighewi	3EFjǪ
 Ame Ogbomo	3E
 Amé Pictet	3c
-Amer	3ȂȌ
+Amer	3ǿȉ
 Amer Abdel Maksoud	3EFǪ
 Amer Abdullah Al-Ani	3W
 Amer Abdulrahman	2EFǬǯ
@@ -1022,7 +1016,7 @@ Amerado	3m
 Amer Al Ali	3a
 Amer Al-Amer	3EF
 Amer Al Dossari	3EFgǬ
-Amer Al-Fadhel	3EFǬǭ
+Amer Al-Fadhel	3EFǬ
 Amer Ali	3EFǬ
 Amer Al Kaabi	3EFgǬ
 Amer Al-Khuffash	3m
@@ -1033,14 +1027,14 @@ Amer Ammouri	3m
 Ameran Bitsadze	3EM
 Amer Azahar	3EFǬ
 Amer Aziz	3Ĕ
-Amerbach	3Ȃ
+Amerbach	3ǿ
 Amer Bekić	3EF
 Amer Belakhdar	3EFǪ
 Amer Čanković	3m
 Amer Chaikhouni	3W
-Amer Deeb	3EFǬǯ
+Amer Deeb	3EFǬ
 Amer Delić	3ET
-Amer Didic	3EFǬǭ
+Amer Didic	3EFǬ
 Amer Duka	3EF
 Amer Dupovac	3EF
 Amer Durmic	3EF
@@ -1061,7 +1055,7 @@ Amer Hlehel	3Wa
 Amer Hrustanović	3E
 Ameri	3p
 Amerias	3ǻ
-America	3ȊȎ
+America	3ȇȋ
 América Alonso	3a
 América Barrio	3a
 América Bermúdez	3W
@@ -1117,7 +1111,7 @@ América Valenzuela	3W
 America Vera Zavala	3W
 America W. Robinson	3m
 America Young	3adǷ
-Américo	2mčȎ
+Américo	2mčȋ
 Américo Acosta Machado	3a
 Americo Albonico	3EFĦ
 Américo Astete	3E
@@ -1208,8 +1202,8 @@ Américo Vespúcio|Amerigo Vespucci	1W
 Américo Vespúcio dos Reis	3ĳ
 Americus Featherman	3cy
 Americus V. Rice	3ĝ
-Amerie	2WaǴǷ
-Amerigo	3ȍ
+Amerie	2WaǷ
+Amerigo	3Ȋ
 Amerigo Alberani	3ad
 Amerigo Bartoli	3Wp
 Amerigo Bedetti	3EFǗǤ
@@ -1234,7 +1228,7 @@ Amerigo Severini	3EĬ
 Amerigo Tot	3aps
 Amerigo Verardi	3m
 Amerino Cagnoni	3p
-Amerio	3ȁ
+Amerio	3Ǿ
 Amerio Chiara	3E
 Amer Iqbal	3c
 Ameristus	3ctǻ
@@ -1258,19 +1252,19 @@ Amer Mohamed	3EFgǪ
 Amer Mohammad Rashid	3ĝ
 Amer Mohammed	3EFa
 Amer Mounib	3am
-Amer Mubarak	3EFǬǯ
+Amer Mubarak	3EFǬ
 Amer Munawer bin Yusoff	3m
 Amer Mushraf	3EFǬ
 Amer Naow	3ET
 Amernis Nokshiqi	3a
 Amer Omar Bazuhair	3EFǬ
 Amer Ordagić	3EF
-Amer Osmanagić	3EFǯ
+Amer Osmanagić	3EF
 A. Merritt|Abraham Grace Merritt	2W
-Amer Said Al-Shatri	3EFǬǯ
+Amer Said Al-Shatri	3EFǬ
 Amer Salman	3EF
 Amer Šašivarević	3EFǣ
-Ameršek	3ȇ
+Ameršek	3Ȅ
 Amer Serageldin	3E
 Amer Shafi|Amer Shafia	2EFgǬ
 Amer Shomali	3d
@@ -1284,16 +1278,16 @@ Amery Smith	3mħ
 Ameryst Alston	3EK
 Amer Zahr	3ǳ
 Amer Zayyan	3am
-Ames	3ȄȆ
+Ames	3ȁȃ
 The Ames Brothers|Ames Brothers	3m
-Amescua	3ȅ
-Ameseder	3Ȃ
+Amescua	3Ȃ
+Ameseder	3ǿ
 Ames Hellicar	3E
 Amesinas of Barce	3E
 Amesoeurs	3mċ
 Ame Son	3m
 Amestigon	3m
-Amestoy	3ȅ
+Amestoy	3Ȃ
 Amestris	2ǻ
 Ames Van Wart	3s
 Amet	3m
@@ -1303,11 +1297,10 @@ Ameth Fall	3EFǪ
 Ameth Male	3mu
 Ameth Ramírez	3EFǫ
 Amethu called Ahmose	3ǻ
-Amethyst	3Ȋ
 Amethyst Bradley Ralani	3EFǪ
 Amethystium	3m
 Amethyst Loscocco	3W
-Ametistov	3ȇ
+Ametistov	3Ȅ
 Amet Kalafatov	3p
 Amet-Khan Magomedov	3ad
 Amet Korça	3EFǬ
@@ -1330,7 +1323,7 @@ Ameur Hachemi	3p
 Ame Votoniu	3EF
 Amewu	3m
 Amewu Mensah	3Eclī
-Amey	3Ȅ
+Amey	3ȁ
 Ameyalli Jessel	3E
 Ameya Vaidyanathan	3EP
 Ameylia Saad Wu	3m
@@ -1339,8 +1332,8 @@ Amey Pandya	3a
 Amey Ranawade	3EF
 A. Meyrat	3cy
 Amey Wagh	3a
-Amez	3ȅ
-Amezcua	3ȅ
+Amez	3Ȃ
+Amezcua	3Ȃ
 Ameze Miyabe	3EV
 Ameziane Ferhani	3Wě
 Amezō	3c

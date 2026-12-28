@@ -2,7 +2,7 @@ Ago Aaloe	3c
 Ago Aava	3E
 Ago Anderson	3a
 Agobardo|Agobard	3ė
-Agócs	3ȇ
+Agócs	3Ȅ
 Ago Elbing	3EU
 Ago-Endrik Kerge	3adn
 Agó Franzetti	3a
@@ -10,10 +10,10 @@ Agoha	3m
 Ago Kalde	3EV
 Ago Kerge	3r
 Ago Markvardt	3E
-Agombar	3Ȅ
+Agombar	3ȁ
 Agon Beqiri	3EF
-Agoncillo	3ȅ
-Agon Elezi	3EFǯ
+Agoncillo	3Ȃ
+Agon Elezi	3EF
 Agoney Hernández	3m
 Agon Fehmiu	3EK
 Agon Hamza	3Wf
@@ -23,7 +23,7 @@ Agonizer	35m
 Agon Mehmeti	3EFǮ
 Agon Mucolli	3EF
 Agonoize	3m
-Agon Sadiku	3EFǮ
+Agon Sadiku	3EF
 Agony	35m
 The Agony Scene	3mċ
 Agó Páez Vilaró	3ps
@@ -41,11 +41,11 @@ Agop Terzan	3c
 Ago Püve	3m
 Agorácrito|Agoracritus	2sǻ
 Agora Fidelio	3m
-Agoraphobic Nosebleed	3mȀ
-Agorasztó	3ȇ
+Agoraphobic Nosebleed	3m
+Agorasztó	3Ȅ
 Agoratus	3ǻ
 Ago Rebane	3E
-Agori	3ȇ
+Agori	3Ȅ
 Agoria	3Dm
 Agoritsa Mpakodēmu	3W
 Agoro Anduru	3W
@@ -62,10 +62,10 @@ Ago Soots	3a
 Agost Egervary|Ágost Egerváry Potemkin	3ap
 Ágost Elek Canzi|Auguste Alexis Canzi	3p
 Ágost Emil Gerstenberger	3r
-Ágost Greguss	3Wfǵ
+Ágost Greguss	3Wf
 Ágost Heller	3ctě
 Ágost Hortobágyi	3W
-Agosti	3ȁ
+Agosti	3Ǿ
 Agostina Belli	2a
 Agostina B. Sassone	3cly
 Agostina Burani	3EK
@@ -83,7 +83,7 @@ Agostinho Albano da Silveira Pinto	3Ĕě
 Agostinho Alves Ramos	3ĳ
 Agostinho António do Souto	3Ĕ
 Agostinho Batista de Freitas	3bp
-Agostinho Cá	3EFǧǯ
+Agostinho Cá	3EFǧ
 Agostinho Caetano	3EFǞǧ
 Agostinho Calmet|Antoine Augustin Calmet	3ě
 Agostinho Campos Neto	3ĳ
@@ -93,12 +93,12 @@ Agostinho Célio Andrade Patrus	3ĳ
 Agostinho Cesar Valente	3ĳ
 Agostinho C. Nascimento-Pereira	3ck
 Agostinho da Piedade	3s
-Agostinho da Silva	3Wfǵ
+Agostinho da Silva	3Wf
 Agostinho da Silva Araujo	3EF
 Agostinho da Silva Neves	3ĳ
 Agostinho de Campos	3W
 Agostinho de Cantuária|Augustine of Canterbury	2W
-Agostinho de Hipona|Augustine of Hippo	1Wfėěǵǻ
+Agostinho de Hipona|Augustine of Hippo	1Wfėěǻ
 Agostinho de Jesus|José de Jesus	3s
 Agostinho de Jesus e Sousa	3W
 Agostinho dos Santos	3EFĉĸ
@@ -120,12 +120,12 @@ Agostinho Mondlane	3ě
 Agostinho Monteiro	3ĳ
 Agostinho Navicha	3E
 Agostinho Neto	1W
-Agostinho Oliveira	3CEFǧǭ
+Agostinho Oliveira	3CEFǧ
 Agostinho Patrus	3ĳ
 Agostinho Ricca	3r
 Agostinho Sampaio de Sá	3AE
 Agostinho Santos	3p
-Agostinho Soares	3EFǪǭ
+Agostinho Soares	3EFǪ
 Agostinho Teixeira	3BE
 Agostinho Vieira d'Areia	3W
 Agostinho Zeola	3ǝ
@@ -151,7 +151,7 @@ Agostino Barbieri	3Wps
 Agostino Barelli	3r
 Agostino Bassi	2cy
 Agostino Beaziano	3Wǵ
-Agostino Beccari	3Wfmǵ
+Agostino Beccari	3Wfm
 Agostino Bellandi	3EĬ
 Agostino Beltrano	3p
 Agostino Bendinelli	3m
@@ -233,7 +233,7 @@ Agostino Falconi	3W
 Agostino Fantastici	3r
 Agostino Fantini	3W
 Agostino Fapanni	3ě
-Agostino Favoriti	3Wǵ
+Agostino Favoriti	3W
 Agostino Feoli	3c
 Agostino Ferrari	3p
 Agostino Ferrarini	3s
@@ -311,7 +311,7 @@ Agostino Perini	3Wc
 Agostino Peruzzi	3W
 Agostino Petitti Bagliani di Roreto	3ĝ
 Agostino Pieri	3E
-Agostino Piovene	3Wǵ
+Agostino Piovene	3W
 Agostino Poli	3m
 Agostino Prosperi	3EP
 Agostino Puppo	3E
@@ -336,13 +336,13 @@ Agostino Santagostino	3p
 Agostino Saraceni	3W
 Agostino Scaglioni	3EFgǤ
 Agostino Schiaffino	3Wěǵ
-Agostino Scilla	3Wcfpyǵ
+Agostino Scilla	3Wcfpy
 Agostino Serena	3r
 Agostino Silva	3rs
 Agostino Sommariva	3E
 Agostino Spina	3EFĦ
 Agostino Staccoli	3W
-Agostino Stampa	3Wǵ
+Agostino Stampa	3W
 Agostino Steffani	2hm
 Agostino Steuco	3WfǼ
 Agostino Storace	3s
@@ -386,7 +386,7 @@ Agoston Acs	3p
 Ágoston Garamvölgyi	3EFg
 Ágoston Hirschler	3Ĕ
 Ágoston Hodács	3W
-Agostoni	3ȁ
+Agostoni	3Ǿ
 Ágoston Karvasy	3ě
 Ágoston Kenéz	3a
 Ágoston Kiss	3EFg
@@ -417,7 +417,7 @@ Agostoni	3ȁ
 Ágost Zichy	3Q
 Ágota Bajtay Horváth	3Om
 Ágota Bauer	3EFj
-Ágota Dimén	3aǳ
+Ágota Dimén	3a
 Ágota Kapui	3W
 Ágota Kovácsné Grampsch	3E
 Ágota Kováts	3cl
@@ -433,10 +433,9 @@ Agostoni	3ȁ
 Ágota Tompos Opra	3p
 Ágota Tóth	3Ecl
 Ágota Utasi	3E
-Ágota Varga	3Ǵ
 Aagot Christie Løken|Ågot Christie	3Ĕ
 Ågot Gjems Selmer|Aagot Gjems Selmer	3WaĴ
-Agot Isidro	3amǳ
+Agot Isidro	3am
 Agot Makeer	3EK
 Ågot Sendstad	3a
 Ago Vilo	3c

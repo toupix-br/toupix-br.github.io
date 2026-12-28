@@ -15,7 +15,6 @@ Anat Beger	3s
 Anat Berko	3cl
 Anat Betzer Shapira|Anat Betzer	3ps
 Anat Biletzki	3f
-Anat Biran Frost	3Ǵ
 Anat Blumenfeld	3cy
 Anat Bremler-Barr	3cl
 Anat Calo-Lavron	3W
@@ -28,7 +27,6 @@ Anat Damon	3m
 Anat Dovrat Ben-Ezra	3W
 Anat Draigor	3EK
 Anat Einhar	3W
-Ana Teixeira	3Ǵ
 Ana Tejada	3EFjǦ
 Ana Teles	3EFjǧ
 Anat Elimelech	3aǴ
@@ -74,7 +72,7 @@ Anathi Qolo	3E
 Anath Krishna Deb	3W
 Anathnath Basu	2Wm
 Anatholy Arutunoff	3EP
-Anathon	3ȏ
+Anathon	3Ȍ
 Anathon Aall	2fěǽ
 Anathon Bjørn	3c
 Ana Thu Nguyen	3a
@@ -126,7 +124,7 @@ Anatol Brusiewicz	3Wǵ
 Anatol Brzoza	3ě
 Anatol Buchholtz	3s
 Anatol Byely	3ě
-Anatol Cheptine	3EFǯ
+Anatol Cheptine	3EF
 Anatol Chiriac	3m
 Anatol Chirinciuc	3EFg
 Anatol Ciocanu	3W
@@ -141,7 +139,7 @@ Anatol Durbală	3a
 Anatoĺ Dziarkač	3Wǵ
 Anatol Dzyalendzik	3WĔ
 Anatole	3m
-Anatole Abang	3EFǪǮ
+Anatole Abang	3EFǪ
 Anatole Abragam	2cǽ
 Anatole Ak	3p
 Anatole Albert Nebout	3Q
@@ -170,8 +168,8 @@ Anatole de Baudot	3Wr
 Anatole de Bodinat	3a
 Anatole de Charmasse	3ě
 Anatole Delassus	3E
-Anatole de Montaiglon	3Wǵ
-Anatole de Montesquiou-Fezensac	3Wĝǵ
+Anatole de Montaiglon	3W
+Anatole de Montesquiou-Fezensac	3Wĝ
 Anatole de Ségur	3W
 Anatole Devarenne	3Wp
 Anatole Devosge	3p
@@ -209,7 +207,7 @@ Anatole Leroy-Beaulieu|Henri Jean Baptiste Anatole Leroy-Beaulieu	3Wě
 Anatole Lewitsky	3cě
 Anatole Liebermann	3m
 Anatole Lionnet	3Wm
-Anatole Litvak	2WadǶ
+Anatole Litvak	2Wad
 Anatole Mallet	3c
 Anatole Marchal	3W
 Anatole Marquet de Vasselot|Jean Joseph de Vasselot	3s
@@ -281,7 +279,7 @@ Anatoli Berezovoy|Anatoly Berezovoy	2ĕ
 Anatoli Biloshitsky	3m
 Anatoli Blagonravov	3cǽ
 Anatoli Blik	3EK
-Anatoli Bogdanov	2CEFǬǯ
+Anatoli Bogdanov	2CEFǬ
 Anat'oli Boisa	3EK
 Anatoli Bondarenko	3E
 Anatoli Boukreev	2EQW
@@ -294,7 +292,7 @@ Anatoli Chistyakov	3E
 Anatoli Chukhno|Anatolii Chukhno	3ě
 Anatoli Dalidovitš	3EN
 Anatoli Danko	3E
-Anatoli Davydov	3CEFǭ
+Anatoli Davydov	3CEF
 Anatoli Demin	3E
 Anatoliy Dimarov|Anatoli Dimarov	3W
 Anatoli Dmitrijewitsch Smiranin|Anatoly Smiranin	3a
@@ -303,10 +301,10 @@ Anatoli Dubinin	3E
 Anatoli  Dubyna	3hm
 Anatoli Dunaev	3ES
 Anatolie Alexandru Triboi	3p
-Anatolie Ansimov	3Wǵ
+Anatolie Ansimov	3W
 Anatolie Boeștean	3EF
 Anatolie Corovai	3E
-Anatolie Doroș	3EFǮ
+Anatolie Doroș	3EF
 Anatolie Grigoryan	3p
 Anatolie Guidea	3E
 Anatoli Eiramdschan|Anatoly Eiramdzhan	3Wadm
@@ -331,7 +329,7 @@ Anatoli Fomenko|Anatoly Fomenko	2Wctǽ
 Anatoli Galushko	3cy
 Anatoli Garšnek	3m
 Anatoli Geleskul	3Wǵ
-Anatoli Gerk	3EFǮ
+Anatoli Gerk	3EF
 Anatoli Golyshev	3E
 Anatoli Gorodov	3E
 Anatoli Gospodinov	3EFg
@@ -386,7 +384,7 @@ Anatolii Fedorovych Kuzmenko	3p
 Anatolii Fedorovych Samus	3s
 Anatoliĭ Fedoseev	3Wc
 Anatolii Franchuk	3ě
-Anatoliĭ Gavrilovich Kovalev	3Wǵ
+Anatoliĭ Gavrilovich Kovalev	3W
 Anatolii Goldberg	3ct
 Anatolii Hai	3W
 Anatolii Haidenko	3m
@@ -606,7 +604,7 @@ Anatolij Norow	3CEF
 Anatolij Pavlovič Kostylev	3c
 Anatolij Petrovič Rogov	3W
 Anatolij Pietrow|Anatoly Petrov	3dp
-Anatolij Piskoweć	3CEFǯ
+Anatolij Piskoweć	3CEF
 Anatolij Pyłypczuk	3CEF
 Anatolij Reduszko	3CEF
 Anatolij Romaniuk	3E
@@ -651,7 +649,7 @@ Anatoli L. Kaplan|Anatoli Kaplan	3ps
 Anatoli Karanovich	3d
 Anatoli Kartashov	3ĕ
 Anatoli Kartayev	3E
-Anatoli Katrich	3EFǯ
+Anatoli Katrich	3EF
 Anatoli Kertoake	3CEF
 Anatoli Khanbekyan	3E
 Anatoli Khozyainov	3E
@@ -720,7 +718,7 @@ Anatoli Morozov	3CEF
 Anatoli Moshik	3E
 Anatoli Muratov	3EU
 Anatoli Muravyov	3EF
-Anatoliy Mushchinka|Anatoli Muschinka	3EFǣǯ
+Anatoliy Mushchinka|Anatoli Muschinka	3EFǣ
 Anatoli Naida	3E
 Anatoli Nankov	3CEFǯ
 Anatoli Naumov	3E
@@ -736,7 +734,7 @@ Anatoli Nikolayevich Bulgakov	3CEF
 Anatoli Nikolayevich Semyonov	3CEF
 Anatoli Nikontsev	3E
 Anatoli Novožilov	3EF
-Anatólio|Anatolius|Vindonius Anatolius	2Wǻȍ
+Anatólio|Anatolius|Vindonius Anatolius	2WǻȊ
 Anatólio de Constantinopla|Anatolius of Constantinople	2ǻ
 Anatólio de Laodiceia|Anatolius of Laodicea	2cftǻ
 Anatólio Falé	3m
@@ -761,9 +759,9 @@ Anatoli Piskunov	3CEF
 Anatoli Pissarenko|Anatoly Pisarenko	3E
 Anatoli Podtšekajev	3r
 Anatoli Polivoda	3EK
-Anatoli Polosin	3CEFǭ
-Anatoli Ponomarev	3EFǮ
-Anatoli Porkhunov	3CEFǭ
+Anatoli Polosin	3CEF
+Anatoli Ponomarev	3EF
+Anatoli Porkhunov	3CEF
 Anatoli Portnov	3EF
 Anatoli Prudnikov	3ct
 Anatoli Pulyayev	3EF
@@ -819,7 +817,7 @@ Anatoli Tarasov	3E
 Anatoli Tebloyev	3EF
 Anatoli Terpitski	3a
 Anatoly Tishchenko|Anatoli Tishchenko	3E
-Anatoli Todorov	3EFǯ
+Anatoli Todorov	3EF
 Anatoli Togridou	3cy
 Anatoli Tonov	3EF
 Anatolius	3ǻ
@@ -855,7 +853,7 @@ Anatoliy Anisimov	3Eī
 Anatoliy Aryukov	3Eī
 Anatoliy Avdeyev	3E
 Anatoly Avdievsky|Anatoliy Avdiyevsky	3hm
-Anatoliy Azarenkov	3CEFǮ
+Anatoliy Azarenkov	3CEF
 Anatoliy Babenko	3c
 Anatoliy Babych	3c
 Anatoliy Banishevskiy|Anatoly Banishevsky	2CEFǮ
@@ -865,8 +863,8 @@ Anatoliy Baskakov	3ct
 Anatoliy Belozertsev	3W
 Anatoliy Berezin	3m
 Anatoliy Bezdelov	3Eī
-Anatoliy Bezsmertnyi	3CEFǭ
-Anatoliy Bik	3Wǵ
+Anatoliy Bezsmertnyi	3CEF
+Anatoliy Bik	3W
 Anatoliy Bobrovskyi	3a
 Anatoliy Boldyrev	3c
 Anatolyj Brusylowskyj|Anatoliy Brusylowskiy	3Wp
@@ -882,7 +880,7 @@ Anatoliy Cherkov	3a
 Anatoliy Danshin	3Om
 Anatoliy Daron	3c
 Anatoliy Demyanenko	2CEFǭǯ
-Anatoliy Didenko	3CEFǮ
+Anatoliy Didenko	3CEF
 Anatoliy Dimov	3E
 Anatoliy Dnistrovyi	3W
 Anatoliy Doroshenko	3CEF
@@ -941,7 +939,7 @@ Anatoliy Krokhmalyuk	3Eī
 Anatoliy Kroshchenko	3CEF
 Anatoliy Kryvolap	3p
 Anatoliy Kudrytskyi	3ě
-Anatoliy Kuksov	3CEFǯ
+Anatoliy Kuksov	3CEF
 Anatoliy Kuleshov	3hm
 Anatoliy Kuryan	3Eī
 Anatoliy Kutsev	3CEF
@@ -985,10 +983,10 @@ Anatoliy Nikolaevich Savchenko	3cy
 Anatoliy Nikolaevitsj Sobolev	3ě
 Anatoliy Nikolayevich Ostashcenko	3cy
 Anatoliy Novikov	3E
-Anatoliy Nuriyev	3EFǮ
+Anatoliy Nuriyev	3EF
 Anatoliy Obukhov	3a
 Anatoliy Opanasovych Omelchuk	3c
-Anatoliy Oprya	3CEFǯ
+Anatoliy Oprya	3CEF
 Anatoliy Ovsiienko	3W
 Anatoliy Pakhtusov	3EĬ
 Anatoliy Pappe	3m
@@ -1028,7 +1026,7 @@ Anatoliy Seryohin	3CEF
 Anatoliy Shakun	3CEF
 Anatoliy Shalaev	3hm
 Anatoliy Shatalov	3s
-Anatoliy Shepel	3CEFǮ
+Anatoliy Shepel	3CEF
 Anatoliy Shiyan	3W
 Anatoliy Shmotov	3c
 Anatoliy Shulzhenko	3CEF
@@ -1106,7 +1104,7 @@ Anatoli Zarembovkskiï	3a
 Anatoli Zavyalov	3EF
 Anatoli Zhogol	3E
 Anatoli Zimin	3EF
-Anatoli Zinchenko	3CEFǯ
+Anatoli Zinchenko	3CEF
 Anatoĺ Janoŭski	3EF
 Anatoĺ Jarmolič	3EF
 Anatol Joukowsky	3n
@@ -1126,7 +1124,7 @@ Anatol Krakowiecki	3W
 Anatol Krzyżanowski	3W
 Anatol Kudravets	3W
 Anatol Kulyashow	3ĝ
-Anatol Kuncevič	3Wǵ
+Anatol Kuncevič	3W
 Anatol Kurdydyk	3WĴǵ
 Anatoĺ Lapunoŭ	3hm
 Anatol Laŭkovič	3f
@@ -1213,7 +1211,7 @@ Anatoly Akkuzin	3E
 Anatoly A. Kotlobay	3cy
 Anatoly Aksakov	3ě
 Anatoly Albul	3E
-Anatoly Aleksandrov	2EWcmĝǵ
+Anatoly Aleksandrov	2EWcmĝ
 Anatoly Aleksandrovich	3m
 Anatoly Alekseyev	2Wacpt
 Anatoly Aleshin	3m
@@ -1502,7 +1500,7 @@ Anatoly Kasheida	3Wǵ
 Anatoly Kasheparov	3m
 Anatoly Kashirov	3EK
 Anatoly Kashker	3a
-Anatoly Kashpirovsky	2EUĔǲ
+Anatoly Kashpirovsky	2EUĔ
 Anatoly Kasprzhak	3c
 Anatoly Kavalerovo	3f
 Anatoly Kavkayev	3E
@@ -1644,7 +1642,7 @@ Anatoly Lomatschenko	3E
 Anatoly Lomov	3c
 Anatoly Lopatin	3Wm
 Anatoly Lukashenko	3EF
-Anatoly Lukyanov	2Wcǵ
+Anatoly Lukyanov	2Wc
 Anatoly Lukyanovich	3EF
 Anatoly Lunin	3CEF
 Anatoly Lupinos	3Wǵ
@@ -1775,7 +1773,7 @@ Anatoly Pavlovich Cherkasov	3W
 Anatoly Pavlovich Gonyany	3E
 Anatoly Pavlovich Shikman	3Wě
 Anatoly Pazenko	3a
-Anatoly Pepelyayev	3Wĝǵǽ
+Anatoly Pepelyayev	3Wĝǽ
 Anatoly Perov	3EU
 Anatoly Pervozvansky	3c
 Anatoly Petritsky	3d

@@ -1,5 +1,5 @@
-Jans	3Ȃȉȏ
-Janša	3ȇ
+Jans	3ǿȆȌ
+Janša	3Ȅ
 Jans Aasman	3cě
 Ján Sabol	3EF
 Jan Šabršula	3W
@@ -109,7 +109,7 @@ Jan Schlegel	3mĩ
 Jan Schleiss	3E
 Jan Schlögl	3cy
 Jan Schmid	2EWap
-Jan Schmidt	1EFWcdsǣǳ
+Jan Schmidt	1EFWcdsǣ
 Jan Schmidt-Garre	3d
 Jan Schmoranz	3r
 Jan Schneeweis	32WhmĨ
@@ -126,7 +126,7 @@ Jan Scholtz	3d
 Jan Schomburg	3Wd
 Jan Schönherr	3f
 Jan Schoonhoven|Jan Schoonhoven jr.	3ps
-Jan Schöppner	3EFǣǯ
+Jan Schöppner	3EFǣ
 Jan Schotanus	3W
 Jan Schotel	3r
 Jan Schou	3a
@@ -167,7 +167,7 @@ Jan Ścisło	3p
 Jan Ščotka	3E
 Jans Croon	3E
 Jans der Enikel	3Wěǵ
-Janse	3ȉ
+Janse	3Ȇ
 Janse Bagge Bend	3m
 Jan Šebánek	3r
 Jan-Sebastiaan Degeyter	3m
@@ -223,7 +223,7 @@ Jansen Čapar	3p
 Ján Seneš	3c
 Jansen Fernandes Medeiros	3cky
 Jan Senft	3mu
-Jansen José Moreira	3BEĠǈǮ
+Jansen José Moreira	3BEĠǈ
 Jansen & Kowalski	3m
 Jansen Miller	3EFǬ
 Jansen Panettiere	2apǶ
@@ -234,7 +234,7 @@ Jan Senuś	3EF
 Jansen Wilson	3EF
 Jan Šépka	3r
 Jan Sepp	3cy
-Janser	3Ȃ
+Janser	3ǿ
 Jan Seraets|Jan Seratin	3p
 Janser Barreto	3ı
 Jan Seredyka	3ě
@@ -279,7 +279,7 @@ Jan Siemons	3EĬ
 Jan Sierhuis	3p
 Jan Siestrzyński	3Ĕ
 Jan Sievers	3EFmǣ
-Jan Siewert	3CEFǣǯ
+Jan Siewert	3CEFǣ
 Jan Sigurd	3WmĨ
 Jan Sigurd Ervik	3EF
 Jan Sikkes	3W
@@ -346,7 +346,7 @@ Jan Siwiński	3W
 Jan Six|Jan Six I	3W
 Jan Sixt z Lerchenfelsu	3m
 Jan Six van Chandelier	3Wǵ
-Jansje	3ȏ
+Jansje	3Ȍ
 Jansje Gretha Schuiringa	3cl
 Jan Sjöblom	3mĨ
 Jan Sjödin	3a
@@ -391,7 +391,7 @@ Jan Skubiszewski	3m
 Jan Skudlarek	3Wf
 Jan Skuin	3s
 Jan Škvrňák	3ě
-Jansky	3mȇ
+Jansky	3mȄ
 Jan Skyva	3cy
 Jan Slabák	3hm
 Jan Slabyhoudek	3m
@@ -405,7 +405,7 @@ Jan Šlapák	3cy
 Jan Slapeta	3cy
 Jan Slavíček	3EpĬ
 Jan Slavík	2Wcrě
-Jan Slavomír Tomíček	3Wěǵ
+Jan Slavomír Tomíček	3Wě
 Jan Sławianowski	3c
 Jan Šlechta	3f
 Jan Ślęk	3hm
@@ -438,7 +438,7 @@ Jan Smeekens	2E
 Jan Smees	3p
 Jan Smeets	3EWXm
 Jan Smejkal	3EX
-Jan Smeken	3Wmǵ
+Jan Smeken	3Wm
 Jan Smeltekop	3p
 Jan Smeltzing|Johannes Smeltzing	3s
 Jan Smet	3W
@@ -487,7 +487,7 @@ Jan Sobczak	3W
 Jan Sobczyk	3c
 Jan Sobczyński	3p
 Jan Sobieszczański	3EX
-Jan Sobociński	3EFǭ
+Jan Sobociński	3EF
 Jan Sobol	3EF
 Jan Sobota	3s
 Jan Sobotka	3Wctě
@@ -523,14 +523,14 @@ Ján Šoltýs	3EF
 Jan Somers	3m
 Jan Sommer	3EĬ
 Jan Sommerschuh	3Eī
-Janson	3Ȃ
+Janson	3ǿ
 Jan Søndergaard	3r
-Jansone	3ȇ
+Jansone	3Ȅ
 Janson Junk	3EĮ
 Jan Sønksen	3EF
 Jan Sonnergaard	3W
 Jan Sopko	3EF
-Jan Sørensen	3CEFǜǮ
+Jan Sørensen	3CEFǜ
 Jan Sosniok	3a
 Jan Sosnowski	3cy
 Jan Šotkovský	3W
@@ -545,7 +545,7 @@ Jan Sovák	3p
 Jan Sowa	3ě
 Jan Spaan	3p
 Jan Špaček	3cdyǲǳ
-Jan Spacil	3Wpǵ
+Jan Spacil	3Wp
 Jan Spálený	3mĨ
 Jan Špan	3EK
 Jan Spanjaert	3p
@@ -588,10 +588,10 @@ Jan Srnec	3ě
 Jan Środoń	3c
 Jan Sroka	3EF
 Jan Šrůtek	3W
-Janssen	3ȉ
-Janssens	3Ȃȉ
+Janssen	3Ȇ
+Janssens	3ǿȆ
 Janssens Frans|Frans Janssens	3s
-Jansson	3ȉ
+Jansson	3Ȇ
 Jan Staaf	3Eī
 Jan Stach|Jan Vaclav Stach	3cy
 Jan Stachniuk	3f
@@ -631,7 +631,7 @@ Jan Stapelfeldt	3a
 Ján Starší	3E
 Jan Starý	2EFcĔ
 Jan Dzierzbicki-Starza|Jan Starża-Dzierżbicki	3p
-Jan Starzewski	3Wǵ
+Jan Starzewski	3W
 Jan Franciszek Stasiewicz|Jan Stasiewicz	3Ĕ
 Jan Staško	3EF
 Jan Šťastný	3am
@@ -675,7 +675,7 @@ Ján Steinhübel	3ě
 Jan Steinhuber	3EF
 Jan Stejfa	3Eī
 Jan Stejskal	2CEFcgě
-Jan Steklík	3Wpǵ
+Jan Steklík	3Wp
 Jan Stelcar Zeletavsky	3W
 Jan Steler	3Er
 Ján Stempel	3r
@@ -781,7 +781,7 @@ Jan Strzałkowski	3E
 Jan Strzelczyk	3EV
 Jan Strzelecki	3ě
 Jan Strzeszewski	3r
-Jan Studnicka	3CEFǮǳ
+Jan Studnicka	3CEF
 Jan Stuivinga	3r
 Jan Stulen	3hm
 Jan Štundl	3cy
@@ -831,7 +831,7 @@ Jan Švábeník	3cy
 Jan Švadlenka	3EFs
 Jans van Baarsen	3s
 Jan Švandrlík	3EK
-Jan Švankmajer	2Wdpsǵ
+Jan Švankmajer	2Wdps
 Ján Švantner	3W
 Jan Svärd	3W
 Jan Svarrer	3W
@@ -875,7 +875,6 @@ Jan Świdziński	3fp
 Jan Święch	3c
 Jan Świerkowski	3c
 Jan Swinnen	3EF
-Jan Świtała	3ǲ
 Jan Świtkowski	3EN
 Jansy Aguirre	3EFj
 Jan Sychra	3E

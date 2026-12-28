@@ -35,7 +35,7 @@ Pierre-Daniel Nguinda	3EFǢǪ
 Pierre Daninos	2Wǳ
 Pierre Danny	1a
 Pierre Danos	3E
-Pierre Dansereau|Pierre Mackay Dansereau	3Wcyǵ
+Pierre Dansereau|Pierre Mackay Dansereau	3Wcy
 Pierre Danzelle	3CEFǢ
 Pierre Darbos	3E
 Pierre D'Archambeau	3m
@@ -83,7 +83,7 @@ Pierre de Bocosel de Chastelard	3Wǵ
 Pierre de Boisdeffre	3W
 Pierre de Boissat	3Wǵ
 Pierre de Bologne	3W
-Pierre de Bouchaud	3Wǵ
+Pierre de Bouchaud	3W
 Pierre de Boulogne	3E
 Pierre de Brantôme|Pierre de Bourdeille, seigneur de Brantôme	2Wě
 Pierre de Brach	3W
@@ -353,7 +353,7 @@ Pierre Dewailly	3EĬ
 Pierre de Wet	3ad
 Pierre Dewin	3EN
 Pierre de Windt	3Eī
-Pierre De Wit	3EFcyǣǯ
+Pierre De Wit	3EFcyǣ
 Pierre Dézarnaulds	3Ĕ
 Pierre de Zurich	3W
 Pierre Dhainaut	3Wǵ
@@ -407,7 +407,7 @@ Pierre d'Osma|Peter of Osma	3ė
 Pierre Dospital|Peio Dospital	3E
 Pierre Dosséna	3EFǢ
 Pierre Doucet	3r
-Pierre Douglas	1Wamǳ
+Pierre Douglas	1Wam
 Pierre Doukan	3hm
 Pierre Dourlens	3a
 Pierre Doury	3m
@@ -419,7 +419,7 @@ Pierre Drahonet	3p
 Pierre Drancourt	3EĬ
 Pierre Draps	3Ğ
 Pierre Drauth	3m
-Pierre Dréossi	3CEFǔǢǭ
+Pierre Dréossi	3CEFǔǢ
 Pierre Dreuillon	3a
 Pierre Driessen	3EFǩ
 Pierre Drieu La Rochelle	2W
@@ -435,7 +435,7 @@ Pierre du Bois de Dunilac	3ě
 Pierre du Bourguet	3c
 Pierre Dubreuil	3p
 Pierre Duc	3ps
-Pierre Ducasse	3EFrǢǯ
+Pierre Ducasse	3EFrǢ
 Pierre Duchâtel|Pierre Du Chastel	3W
 Pierre Duchaussois	3Q
 Pierre Duchesne	3W
@@ -443,7 +443,7 @@ Pierre Duclos	3E
 Pierre Duclou	3p
 Pierre du Colombier	3W
 Pierre Ducrey	3cě
-Pierre Ducrocq	3EFaǔǢǭ
+Pierre Ducrocq	3EFaǔǢ
 Pierre Ducrozet	3W
 Pierre Duculot	3d
 Pierre Dudan	3Wam
@@ -455,7 +455,7 @@ Pierre Dugac	3Wct
 Pierre Dugowson	3d
 Pierre Dugua de Mons|Pierre Dugua, Sieur de Mons	3Q
 Pierre Du Guernier	3p
-Pierre Duhart	3CEFǢǨǮ
+Pierre Duhart	3CEFǢǨ
 Pierre Duhem	2cftěǽ
 Pierre Duhour	3W
 Pierre Dulin	3p
@@ -475,7 +475,7 @@ Pierre Duny Petre	3W
 Pierre Duplay	3W
 Pierre Duplessy-Michel	3r
 Pierre Dupont	2EWchmpyĝǵ
-Pierre Dupont de l'Étang|Pierre Antoine Dupont	3Wĝǵ
+Pierre Dupont de l'Étang|Pierre Antoine Dupont	3Wĝ
 Pierre Dupouey	3d
 Pierre Dupouy	3E
 Pierre Duprat	3E
@@ -497,4 +497,4 @@ Pierre Duval	3OmĔ
 Pierre Duval Le Camus	3p
 Pierre Duviols	3ě
 Pierre Dux	3a
-Pierre Dwomoh	3EFǯ
+Pierre Dwomoh	3EF

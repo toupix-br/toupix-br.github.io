@@ -9,7 +9,7 @@ Ko Jae-wook	3CEFǬ
 Ko Jang-hyuk	3EĮ
 Ko Janssens	3EU
 Kojaque	3m
-Kojc	3ȇ
+Kojc	3Ȅ
 Kojek	3m
 Ko Jeong-Ho	3E
 Ko Jeong-il	3a
@@ -17,7 +17,7 @@ Ko Jeong-min	3a
 Ko Jeongran	3E
 Ko Jeong-sik	3EĮ
 Ko Jeong-Woon	2CEFǬǯ
-Kojey Radical	3Wmǵ
+Kojey Radical	3Wm
 Koji	3am
 Koji Abe	2Wm
 Koji Akiyama	3Ea
@@ -34,7 +34,7 @@ Kōji Asakura	3a
 Kōji Asami	3cy
 Koji Asano	3m
 Kōji Asaoka	3W
-Koji Asato	3EFǬǯ
+Koji Asato	3EFǬ
 Kōji Bōnishi	3EaĮ
 Koji Buenaflor	3EK
 Kōji Chiba	3W
@@ -146,7 +146,7 @@ Kōji Kakuta	3E
 Kōji Kamada	3m
 Kōji Kamiya	3r
 Koji Kamoji	3ps
-Koji Kanagawa	3EFǬǮ
+Koji Kanagawa	3EFǬ
 Kōji Kanayama	3EĮ
 Kōji Kanegae	3Eī
 Kōji Kanemitsu	3EĮ
@@ -155,7 +155,7 @@ Koji Kasamatsu	3m
 Kōji Kashima	3W
 Koji Kataoka	2EFǬǯ
 Kōji Katō	3ENa
-Koji Kawada	3EFǬǯ
+Koji Kawada	3EFǬ
 Kōji Kawai	3EFmǬ
 Kōji Kawakami	3a
 Kōji Kawamata	3W
@@ -264,7 +264,7 @@ Koji Nakahara	3EFgǬ
 Koji Nakai	3cy
 Koji Nakajima	2EFĭǬǯ
 Kōji Nakakita	3ě
-Kouji Nakamoto|Kōji Nakamoto	3Eamuǲǳ
+Kouji Nakamoto|Kōji Nakamoto	3Eamuǳ
 Koji Nakamura	2EWacfmuyĮ
 Koji Nakanishi	3c
 Kōji Nakano	2DEWafm
@@ -334,7 +334,7 @@ Kōji Ōtsuka	2EcpĮ
 Kōji Ōuchi	3m
 Kōji Ōwaki	3EĮ
 Kōji Ozaka	3W
-Kojirō	3EUȋ
+Kojirō	3EUȈ
 Kojiro Akagi	3p
 Kōjirō Fujichika	3E
 Kōjirō Fujihara	3m
@@ -401,7 +401,7 @@ Koji Sakurama	3E
 Kōji Sasagawa	3a
 Koji Sasakawa	3cy
 Koji Sasaki	2EFĮǬǮ
-Koji Sato	2EFPUaǬǭ
+Koji Sato	2EFPUaǬ
 Koji Sawai	3d
 Koji Seita	3EF
 Koji Seki	2EFaǬǮ
@@ -444,7 +444,7 @@ Kōji Takamizawa	3EĮ
 Koji Takamoto	3EFǬ
 Koji Takano	3EFǬǭ
 Kōji Takata	3Wm
-Koji Takeda	2EFMaǬǮ
+Koji Takeda	2EFMaǬ
 Koji Takei	3E
 Kōji Takekiyo	3EĮ
 Kōji Takeshita	3EĮ
@@ -493,7 +493,7 @@ Kōji Tsuruta	3am
 Kōji Uchida	3EĮ
 Kōji Uchiumi	3a
 Kōji Uchizono	3Ĕ
-Koji Uehara	3EaĮǲ
+Koji Uehara	3EaĮ
 Kōji Uenishi	3a
 Kōji Ueno	2WmĨĩ
 Kōji Uezu	3E
@@ -502,7 +502,7 @@ Kōji Uno	3Wa
 Kōji Unoki	3a
 Kōji Uo	3c
 Kōji Uruki	3a
-Kouji Wada|Kōji Wada	2EmȀ
+Kouji Wada|Kōji Wada	2Em
 Kōji Wada	3Ea
 Kōji Wakabayashi	3a
 Kōji Wakaichi	3W
@@ -517,7 +517,7 @@ Kōji Yada	3a
 Koji Yagi	3r
 Kōji Yakusho	2a
 Koji Yamada	2EFmrĩĭĮǬ
-Koji Yamaguchi	2EFmĮǬǭ
+Koji Yamaguchi	2EFmĮǬ
 Kōji Yamakawa	3EĮ
 Kōji Yamamoto	1EKVWadmĮ
 Koji Yamamura	3d
@@ -545,7 +545,7 @@ Kōji Yoneyama	3EĪ
 Ko Ji-yong	3mĒ
 Kōji Yoshida	2EMUW
 Kōji Yoshii	3EĬ
-Koji Yoshikawa	3EFdǬǭ
+Koji Yoshikawa	3EFdǬ
 Kōji Yoshimoto	3EMU
 Koji Yoshimura	2EFǬǯ
 Kōji Yoshinaga	3E
@@ -594,4 +594,4 @@ Kojun Kanda	3cy
 Kōju Takeda	3Eǰ
 Kōju Tanaki	3W
 Koju Tsukamoto	3ES
-Koju Yoshio	3EFǬǯ
+Koju Yoshio	3EFǬ

@@ -1,7 +1,7 @@
 The Juans	3m
 Juan Saá	3ĝ
 Juan Saavedra	3EFǫ
-Juan Sabas	3CEFǛǠǦǮ
+Juan Sabas	3CEFǛǠǦ
 Juan Sabbagh	3r
 Juan Sabia	3EFĦ
 Juan Saborit	3E
@@ -38,14 +38,14 @@ Juan Sánchez de Castro	3p
 Juan Sánchez de San Román	3p
 Juan Sánchez García	1EĬ
 Juan Sánchez Gorio	3hm
-Juan Sánchez Miño	3EFĦǋǘǯ
+Juan Sánchez Miño	3EFĦǋǘ
 Juan Sánchez-Navarro y Peón	3f
 Juan Sánchez Pedrosa	3E
 Juan Sánchez Peláez	3W
-Juan Sánchez Purata	3EFǫǬǭ
+Juan Sánchez Purata	3EFǫǬ
 Juan Sánchez Reciente	3Wct
 Juan Sánchez Romero	1EFǠǦǮ
-Juan Sánchez Sotelo	3EFĦǮ
+Juan Sánchez Sotelo	3EFĦ
 Juan Sánchez-Tejerina Serrano	3W
 Juan Sánchez Trujillo	3m
 Juan Sancho	3E
@@ -57,7 +57,7 @@ Juan Sanmartín y Senra	3s
 Juan Sans	3E
 Juan Sans Alsina	3EFĥǦ
 Juan Sansano Benisa	3W
-Juan Santa Cruz Pachacuti	3Wěǵ
+Juan Santa Cruz Pachacuti	3Wě
 Juan Santamaría	3Dm
 Juan Santana	3EĮ
 Juan Santiago	1EFUcǨ
@@ -75,7 +75,7 @@ Juan Sanz del Poyo	3p
 Juan Sanz Xaviola	3ps
 Juan Sanz y Barutell|Juan Sanz y de Barutell	3Wě
 Juan Sanz Zorita	3a
-Juan Manuel Sara|Juan Sara	1CEFĦǮ
+Juan Manuel Sara|Juan Sara	1CEFĦ
 Juan Saraco	3mu
 Juan Sarcione	3Wam
 Juan Sardá|Joan Sardà i Dexeus	3ě
@@ -113,13 +113,13 @@ Juan Sebastian Mesa	3d
 Juan Sebastián Molano	3EĬ
 Juan Sebastián Moreno	1cy
 Juan Sebastián Morgado	3EX
-Juan Quintero Fletcher|Juan Sebastian Quintero	3EFǫǭ
+Juan Quintero Fletcher|Juan Sebastian Quintero	3EFǫ
 Juan Sebastián Quintero|Juan Sebastián Quintero Becaria	3a
 Juan Sebastián Rodríguez|Juan Sebastián Rodríguez López	1EFǫ
 Juan Sebastían Sánchez	1EFǬ
 Juan Sebastián Serrano	3EFǦ
 Juan Sebastián Verón	2Ǖ
-Juan Sebastián Villate	3EFgǫǴ
+Juan Sebastián Villate	3EFgǫ
 Juan Sebastián Villota	3EFǫ
 Juan-Sebastian Vivanco	3ET
 Juan Sebastián Zeballos	3EF
@@ -151,7 +151,7 @@ Juan Serrano Gutiérrez	3E
 Juan Serrano Oteiza	3W
 Juan Serra Vilaró|Joan Serra i Vilaró	3cě
 Juan Severino Somoza	3E
-Juan Sforza	3EFĦǯ
+Juan Sforza	3EFĦ
 Juan S. Guse	3W
 Juansher Chkareuli	3c
 Juan Sheridan	3E
@@ -165,7 +165,7 @@ Juan Sigala	3EFǫǬ
 Juan Silloniz Achabal	3EĬ
 Juan Ramón Silva|Juan Silva	1CEFǨǮ
 Juan Silva	1EFĦǫ
-Juan Silvano Diaz Perez	3EWXǵ
+Juan Silvano Diaz Perez	3EWX
 Juan Silvano Ferreyra	3EFĦ
 Juan Silvano Godoi	3Wě
 Juan Silveira dos Santos|Juan	2BCEğǊǝǭ
@@ -224,5 +224,5 @@ Juan Subirá	3mĨ
 Juan Suby	3EĮ
 Juan Suescún	3EFǫ
 Juan Sun	1cy
-Juan Surraco	3EFǨǯ
+Juan Surraco	3EFǨ
 Juan Sznitowski	3EN

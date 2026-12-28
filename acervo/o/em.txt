@@ -61,9 +61,9 @@ The Embarkation for Cythera	3q
 The Embarkation of the Queen of Sheba	3q
 An Embarrasing Proposal	3q
 Embarrassing Bodies	3Sr
-Embarrassing Moments	2fĊƌ
+Embarrassing Moments	2fĊ
 Embarrassment	3e
-The Embarrassment of Riches	3fĊƌ
+The Embarrassment of Riches	3fĊ
 The Embassy	3Sr
 Embassy	2SfrĂ
 An Embassy from the East-India Company	3l
@@ -76,7 +76,7 @@ Embedded In Baghdad	3ă
 Embedded Visual Basic	3P
 The Embedding	3lĚ
 Embeds	3Sr
-Ember	1fgjvĄąđĠƎƏ
+Ember	1fgjvĄąđĠƉƊ
 The Man Under the Bridge|Ember a híd alatt	3f
 Emberatoriet meem|Empire M	3fĂ
 Ember Flicker Flame	3e
@@ -84,25 +84,25 @@ An Ember in the Ashes	3lę
 Ember Lumen	3ep
 Emberlynn Pinkle	3e
 The Embers	3f
-Embers	2MflsĀĄƌ
+Embers	2MflsĀĄ
 Embers of War	3l
 Ember Spirit	3v
-Emberstoria	3gjąĠƏ
-Ember Sword	3gjƏ
+Emberstoria	3gjąĠƊ
+Ember Sword	3gjƊ
 The Embezzler	3f
 The Embezzlers	3lu
 Embiran	3fĄċ
 Emblas hemlighet	3Sr
 Emblema e dikurshme	3fĂ
-Emblem of Gundam	3gjƎ
+Emblem of Gundam	3gjƉ
 Emblem Saga	3gjĜ
 Encarnação do Demônio|Embodiment of Evil	3ftă
-The Embodiment of Scarlet Devil|Touhou Koumakyou ~ The Embodiment of Scarlet Devil	2gjƏ
+The Embodiment of Scarlet Devil|Touhou Koumakyou ~ The Embodiment of Scarlet Devil	2gjƊ
 Embody the Homicide	3Ą
-Embola Bola	3ŷ
+Embola Bola	3ŵ
 The embrace|Die Umarmung	3q
 Embrace	3fĄ
-Embraceable You	3fƌ
+Embraceable You	3f
 Embrace Again	3f
 Embrace Life	3Ą
 Embrace Me	3ă
@@ -126,7 +126,7 @@ Embrujo de amor	3fĂ
 Embrujo en Cerros Blancos	3f
 Embry	3v
 Embry Call	3p
-Embryo	2MfgjstĂƈ
+Embryo	2MfgjstĂƃ
 Embryo - A Journey of Music and Peace	3Ą
 The Embryo Hunts in Secret	3f
 Embun	2Sfr
@@ -137,7 +137,7 @@ Em Busca da Felicidade	3Sr
 Em Busca de Iara	3bfĄ
 Em Busca de Zoe|Saving Zoë	3fĄ
 Em Busca do Cálice Sagrado|The Chalice of Blood	3fČ
-Em Busca do Coração da Harmonia|Quest for a Heart	3fƍ
+Em Busca do Coração da Harmonia|Quest for a Heart	3fƈ
 Em Busca do Coração de David|Searching for David's Heart	3f
 Em Busca do Destino|You and Me	3fĂ
 Em Busca do Dragão|George and the Dragon	3fă
@@ -146,7 +146,7 @@ Em Busca dos Deuses|In Search of Gods	3Sd
 Em Busca do Susexo	3bfĂ
 Em Busca do Vale Encantado|The Land Before Time	1Sdf
 E=mc²	3făđ
-Em Cada Sonho um Amor|Follow That Dream	2fƌ
+Em Cada Sonho um Amor|Follow That Dream	2fƇ
 Em Câmara Lenta	3Ą
 Em carne viva	3ě
 Em Casa Para o Natal|Home for Christmas	3fĄ
@@ -157,7 +157,6 @@ Em construção|En construcción	3fă
 Em Defesa da Fé|Alleged	3Ą
 Em Defesa de Jacob|Defending Jacob	2Sr
 Em dic Sara	3fā
-Emeis Forame to Himona Anixiatika|Emis Forame To Himona Anixiatika	3ž
 Emeis ki emeis	3Sr
 Emeka	3l
 Emel	3J
@@ -167,15 +166,15 @@ EM Embalming	3ftā
 Emerald	2JPSr
 O Atlas Esmeralda|The Emerald Atlas	3lę
 Emerald City	2SfrĀĊ
-Emerald City Confidential	3gjƏƑ
+Emerald City Confidential	3gjƊƌ
 The Emerald City of Oz	3lę
 The Emerald Diamond	3fă
-Emerald Dragon	3gjĠġƎ
+Emerald Dragon	3gjĠġƉ
 Emerald Empress	3ĥ
 Emerald Falls	3f
 Emerald Green|Smaragdgrün	2flĄďĚ
 Emerald Hill - The Little Nyonya Story	3Sr
-Emeraldia	3gjĜƎ
+Emeraldia	3gjĜƉ
 The Emerald Isle	3o
 Emerald Isle	3gj
 The Emerald Jungle	3f
@@ -186,7 +185,7 @@ Emerald Point N.A.S.	3Sr
 The Emerald Route	3l
 Esmeraldas|Emeralds	3Sr
 Emerald Soup	3Sr
-Emerald Sword	3ž
+Emerald Sword	3ż
 Emerald Tablets of Thoth the Atlantean	3l
 The Emerald Wand of Oz	3ę
 Emerce	3J
@@ -197,42 +196,40 @@ The Emergence Of First Love	3Sr
 The Emergence of Modern Turkey	3l
 Emergência Radioativa|Radioactive Emergency	3NSrĉ
 Emergencias. Unidad de vida	3Sr
-Emergency!	1Sfrăđſ
-EMERGENCY 20	3gjƏ
-Emergency 2012: The Quest for Peace	3gjƏ
-Emergency 2013	3gjƏ
-Emergency 2014	3gjƏ
-Emergency 2016	3gjƏ
-Emergency 2017	3gjąƏ
-Emergency 2: The Ultimate Fight for Life	3gjƏ
-Emergency 3: Mission Life	3gjƏ
+Emergency!	1SfrăđŽ
+EMERGENCY 20	3gjƊ
+Emergency 2012: The Quest for Peace	3gjƊ
+Emergency 2013	3gjƊ
+Emergency 2014	3gjƊ
+Emergency 2016	3gjƊ
+Emergency 2017	3gjąƊ
+Emergency 2: The Ultimate Fight for Life	3gjƊ
+Emergency 3: Mission Life	3gjƊ
 Emergency +4	3Sr
-Emergency 4: Global Fighters for Life	3gjƏ
-Emergency 5	3gjƏ
+Emergency 4: Global Fighters for Life	3gjƊ
+Emergency 5	3gjƊ
 Emergency Act 19	3făĊ
 Emergency Animal Rescue	3Sr
-Emergency Call	2Sfrċđƌ
-Emergency Call Ambulance	3gjĞƐ
+Emergency Call	2Sfrċđ
+Emergency Call Ambulance	3gjĞƋ
 Emergency Call: A Murder Mystery	3fĄ
-Emergency Contact	3ƒ
+Emergency Contact	3ƍ
 Emergency Couple|Emergency Man and Woman	2Srĕ
 Bisang seoneon|Emergency Declaration	3fċđ
 Emergency Department Doctors	3Sr
 Emergency Exit	2fĀĊ
 Emergency Federal Register	3J
-Emergency: Fighters for Life	3gjƏ
-Emergency Fire Response	3gjƏ
+Emergency: Fighters for Life	3gjƊ
+Emergency Fire Response	3gjƊ
 Emergency Helicopter Medics	3Sr
-Emergency Heroes	3gjĞƎƐ
-Emergency Hospital	3fƌ
+Emergency Heroes	3gjĞƉƋ
+Emergency Hospital	3f
 Emergency Interrogation Room	3Srĕ
 Emergency Kisses	3fĀ
 Emergency Landing	3f
-Emergency Mayhem	3gjĞƎƐ
-emergency medical hologram	3Ƣ
+Emergency Mayhem	3gjĞƉƋ
 Emergency Nurse	3J
-Emergency on Planet Earth	3ž
-Emergency Police	3gjƏ
+Emergency Police	3gjƊ
 Emergency Police Lady	3Ā
 Emergency Response Guidebook	3l
 Emergency Room Kid	3p
@@ -240,11 +237,11 @@ Emergency Room: Life + Death at VGH	3Sr
 Emergency Room Nurse	3p
 Emergency Situation	3fĊ
 Emergency Skin	3Ě
-Emergency Squad	2fĂċƌ
+Emergency Squad	2fĂċ
 Emergency Vets	3SrĔ
 Emergency Ward	3f
 Emergency-Ward 10	3Sr
-Emergency Wedding	3fĊƌ
+Emergency Wedding	3fĊ
 Emergency with Angela Griffin	3Sr
 Emerging	2MfĀ
 Emerging Infectious Diseases	3J
@@ -257,7 +254,7 @@ Emery Tales	3Ą
 Emesis Blue	3f
 Emet	3e
 Em Família|In the Family	2fhrĂ
-Em Frente Marche!|Doughboys	3fĊƌ
+Em Frente Marche!|Doughboys	3fĊƇ
 Emhyr var Emreis	3pv
 Emi abi no hajimari to hajimari	3Ą
 Emi Akezawa	3e
@@ -284,13 +281,13 @@ Emiko Niwa	3e
 Emiko Queen	2pĥ
 Emiko Takanashi	3e
 Emil	2fvĀ
-Emil and the Detectives|Emil und die Detektive	1flăĊďěƌ
+Emil and the Detectives|Emil und die Detektive	1flăĊďě
 Emil und die Detektive|Emil and the Detectives	3fĊď
 Emil and the Piglet|Emil och griseknoen	3fĀāĂĊď
 Emil and the three twins	3l
 Emil's Mischiefs|Emīla nedarbi	3f
-Emil Blonsky	3pƓ
-Emil Chronicle Online	3gjƏ
+Emil Blonsky	3pƎ
+Emil Chronicle Online	3gjƊ
 Émile	2eflpă
 Émile Bernard	3q
 Emile Elman	3e
@@ -322,7 +319,7 @@ Emilia's Friends	3ā
 Émilie	2opv
 Emilie Agreste	3p
 Emilie Högquist	3f
-Emilie Jolie	3fuƍ
+Emilie Jolie	3fuƈ
 Emilie Muller	3f
 Émilie Nelligan	3p
 Emilienne	3fĂ
@@ -330,7 +327,7 @@ Emily. Queen of the Press|Emīlija. Latvijas preses karaliene	3Sr
 Michel aus Lönneberga|Emil i Lönneberga	3Sr
 Emil i Lönneberga	3fĀāĂď
 Emilio Barzini	3p
-Emilio Butragueño Fútbol	3gjƐ
+Emilio Butragueño Fútbol	3gjƋ
 Emilio Delgado	3p
 Emilio Largo	3p
 Emilio Ravenna	3p
@@ -360,8 +357,8 @@ Emily Gilmore	3p
 Emily Grace	3p
 Emily Harris	3p
 Emily Himesaka	3e
-Emily Is Away	3gjƏ
-Emily is Away Too	3gjƏ
+Emily Is Away	3gjƊ
+Emily is Away Too	3gjƊ
 Emily Kaldwin	3v
 Emily Kirk	3p
 Emily Leduc	3ep
@@ -381,22 +378,22 @@ Emily's Quest	3l
 Emily's Reasons Why Not	3Scr
 Emily Stewart	3epv
 Emily Sullivan	3p
-Emily Sweeney	3pƗ
+Emily Sweeney	3pƒ
 Emily's Wonder Lab	3NSr
 Emily the Criminal	2fđ
 Emily Thorne	3p
 Emily to Maria	3Srĕ
 Emily Valentine	3p
 Emily Waltham	3p
-Emily Wants to Play	3gjĆƏ
-Emily Wants to Play Too	3gjĆĜƏ
+Emily Wants to Play	3gjĆƊ
+Emily Wants to Play Too	3gjĆĜƊ
 Emily Watson	3ep
 Emily Windsnap	3lę
 Emily Young	3p
 Emi Namba	3ev
 Emine	3fĂ
 Eminence Hill	3fĄ
-The Eminence in Shadow: Lost Echoes	3Sadfƍ
+The Eminence in Shadow: Lost Echoes	3Sadfƈ
 The Eminence in Shadow: Master of Garden	3gj
 Eminent Domain	3fā
 Eminescu versus Eminem	3făĊ
@@ -411,15 +408,15 @@ Emisia continuă	3Ā
 The Emissary	2SfrĀđ
 Emissary	3Ě
 An Emissary of No Return	3fĀ
-Emit	3gjĜġƎƑ
+Emit	3gjĜġƉƌ
 Emitaï	3fĂ
 EMI-Thavanai Murai Vazhkai	3Sr
 EMI: The Inside Story	3Ą
 Emiti Bi Heipare	3Ą
 Emiti Bi Prema Hue	3fĄ
 Emlyn Hughes Arcade Quiz	3gj
-Emlyn Hughes International Soccer	3gjƐ
-Emma	1JMSelorvăĄĊĎđƌ
+Emlyn Hughes International Soccer	3gjƋ
+Emma	1JMSelorvăĄĊĎđƇ
 Emma Approved	3Sr
 Emma Brooker	3p
 Emma Brookner	3p
@@ -440,7 +437,7 @@ Emma Gilbert	3p
 Emma Goldman: The Anarchist Guest	3fă
 Emma Goodall	3p
 Emma Gusman	3e
-Emma Hamilton	3fƌ
+Emma Hamilton	3f
 Emma Hollis	3p
 Emma in Winter	3ę
 Emma Jackson	3p
@@ -455,7 +452,7 @@ Emma Nelson	3p
 Emmanuel	3v
 Emmanuel Joseph Sieyès	3q
 Emmanuel Lazare	3v
-Emmanuelle	1gjlpĀāĂćďƑ
+Emmanuelle	1gjlpĀāĂćďƌ
 Emmanuelle l'antivierge|Emmanuelle 2	2fĀāĂ
 Emmanuelle 4	2fĀ
 Emmanuelle 5	2fĀ
@@ -521,7 +518,7 @@ Emmett Honeycutt	3p
 Emmett's Mark	3făđ
 Emmett Stone	3Ā
 Emmi Lukkari	3p
-Emmitt Smith Football	3gjġƎƐ
+Emmitt Smith Football	3gjġƉƋ
 Emmlette	3v
 Emmtan-Magan	3fă
 Em muốn làm người nổi tiếng	3ă
@@ -529,7 +526,7 @@ Emm wie Meikel	3Sr
 Emmy	2fgjpĊ
 Emmy Altava	3ev
 An Emmy for Megan	3Sr
-Emmy of Stork's Nest	3fƌ
+Emmy of Stork's Nest	3fƇ
 E. M. Newman Travelogues	3ć
 Em Nome da Lei	3bfĄđ
 Em Nome da Razão	3bfĂ
@@ -539,18 +536,18 @@ Emoções Sexuais de um Jegue|Emoções Sexuais de um Jegu	3bfĀ
 Emo Gurram Egaravachu	3fĄ
 Emoh Ruo	3fĀĊ
 Emojiland	3u
-The Emoji Movie	2fsƍ
+The Emoji Movie	2fsƈ
 Emojination	3Sr
 The Emoji Story	3f
 Emojito!	3jk
 EMOL	3J
 Emori	3p
-Emor Shalom	3Ž
+Emor Shalom	3Ż
 E' morta	3o
 Emory Erickson	3p
 The Emory Wheel	3J
 EMO the Musical	3fĄ
-E-Motion	2fgjŽƎ
+E-Motion	2fgjŻƉ
 Emotional Arithmetic	3fă
 Emotional Atyachar	3Sr
 Emotional Backgammon	3fă
@@ -559,7 +556,7 @@ Emotional Documentary Unknown	3Srĕ
 Emotional Feelings	3Ā
 Emotional First Aid	3l
 The Emotion Machine	3l
-Emotions	3Ɔ
+Emotions	3Ɓ
 Empaná de pino	3ă
 Em Paris|Inside Paris	3fă
 Em Parte Incerta|Gone Girl	2l
@@ -577,7 +574,7 @@ The Emperor and I	3Sr
 The Emperor and the Assassin	2fā
 The Emperor and the Golem	3fĊď
 The emperor and the minister	3fĀĊ
-Emperor: Battle for Dune	2gjƏ
+Emperor: Battle for Dune	2gjƊ
 Emperor Blackgate	3ĥ
 Emperor Charles	3f
 Emperor Charles V as a child	3q
@@ -586,7 +583,7 @@ Emperor Holidays	3fĄ
 The Emperor in August	3fĄČď
 Emperor Jahangir Embraces Shah Abbas	3q
 Emperor Jahangir Triumphing Over Poverty	3q
-The Emperor Jones	2foďƌ
+The Emperor Jones	2foďƇ
 Emperor Kangxi	3Sr
 Emperor Maciste	3f
 Emperor Mage	3lę
@@ -613,7 +610,7 @@ Kejsarn av Portugallien|The Emperor of Portugallia	3l
 The Emperor of Portugallia	3fď
 The Emperor of Romance	3fā
 Emperor of the Bronx	3Āċ
-Emperor of the Fading Suns	3gjƏ
+Emperor of the Fading Suns	3gjƊ
 The Emperor of the Moon	3l
 Emperor of the North Pole	2fĂċď
 Emperor of the Sea	2Srĕ
@@ -621,9 +618,9 @@ Emperor of the Underworld	3fāċ
 Emperor of Upheaval	3ā
 Emperor Oh Jak-doo	3āċ
 The Emperor Returns	3jk
-Emperor: Rise of the Middle Kingdom	2gjƏ
+Emperor: Rise of the Middle Kingdom	2gjƊ
 Emperor's Ball	3f
-The Emperor's Candlesticks	2fďƌ
+The Emperor's Candlesticks	2fďƇ
 The Emperor's Children	3l
 O Clube do Imperador|The Emperor’s Club	2fă
 The Emperor's Code	3l
@@ -638,16 +635,16 @@ Emperors & Me	3Sr
 P'rá frente Exército de Deus|The Emperor's Naked Army Marches On	3fĀ
 A Roupa Nova do Rei|The Emperor's New Clothes	1l
 The Emperor's New Clothes	1foĀāăĄĊď
-Emperor's New Clothes	3ƀ
+Emperor's New Clothes	3ž
 The Emperor's Newest Clothes	3Sr
-The Emperor's New Groove	1gjĜƎƏƑ
-The Emperor's Nightingale	3fƍ
+The Emperor's New Groove	1gjĜƉƊƌ
+The Emperor's Nightingale	3fƈ
 Emperors of the Twilight	3Ě
 The Emperor's Old Clothes	3f
-The Emperor's Plague	3lĚƒ
+The Emperor's Plague	3lĚƍ
 The Emperor's Riddles	3lě
 Emperors SaGa	3gj
-Segredo do Imperador|The Emperor's Secret	3fƍ
+Segredo do Imperador|The Emperor's Secret	3fƈ
 The Emperor's Shadow	3fā
 The Emperor's Snuff-Box	3lě
 The Emperor's Soul	3lę
@@ -659,27 +656,25 @@ Emperor Titus granting rights to Rome	3q
 Emperor Tomato Ketchup	3fĂ
 The Emperor Trojan's Goat's Ears	3l
 Emperor vs Sarat Chandra	3fď
-A Valsa do Imperador|The Emperor Waltz	2fƌ
+A Valsa do Imperador|The Emperor Waltz	2fƇ
 The Emperor Waltz	3f
 Emperor Zarkon	3e
 Zurg|Emperor Zurg	3p
-Emphasis|Emphasis/Who Wants to Live Forever	3ſ
 Bíblia Enfatizada|Emphasized Bible	3l
 The Emphatic Diaglott|Emphatic Diaglott	3l
 Emphyrio	3lĚ
 Empini	3Sr
-Empire|Viften	1fgjlĀăĖĚſƀƌƏ
+Empire|Viften	1fgjlĀăĖĚžƇƊ
 The Empire|L'Empire	2SfrsĒĕ
-Empire Ants	3ƀ
 Empire Builder	3jk
-Empire Builders	3fčƌ
+Empire Builders	3fč
 Empire City	3f
-Empire City: 1931	3gjġƎ
+Empire City: 1931	3gjġƉ
 An Empire Crumbles	3l
-Empire Deluxe	3gjƏ
-Empire Earth	2Ə
-Empire Earth II	2gjƏ
-Empire Earth III	2gjƏ
+Empire Deluxe	3gjƊ
+Empire Earth	2Ɗ
+Empire Earth II	2gjƊ
+Empire Earth III	2gjƊ
 Empire Earth Mobile	3gj
 Empire Falls	3Slr
 The Empire Fights Back	3gj
@@ -710,7 +705,7 @@ Empire of Gold	3Srĕ
 Empire of Grass	3ę
 Empire of Illusion	3l
 Empire of Ivory	3lę
-The Empire of Karn	3gjƑ
+The Empire of Karn	3gjƌ
 Império da Luz|Empire of Light	2f
 Empire of Lust	3fĄ
 The Empire of Night	3fĊ
@@ -719,12 +714,12 @@ Ai no Bōrei|Empire of Passion	2ftĀĂ
 The Empire of Shame	3Ą
 The Empire of Silence	3f
 Empire of Silver	2flă
-Empire of Sin	3gjĜĠƎƏ
-Empire of Sports	3gjĠƏ
+Empire of Sin	3gjĜĠƉƊ
+Empire of Sports	3gjĠƊ
 The Empire of the Angels|L'Empire des anges	3lĚ
-Empire of the Ants|Les Fourmis	1fgjlstĀĂďĚĜƏ
+Empire of the Ants|Les Fourmis	1fgjlstĀĂďĚĜƊ
 Empire of the Atom	3lĚ
-Empire of the Clouds	2ƀ
+Empire of the Clouds	2ž
 Empire of the Dark	3f
 Empire of the East series	3ę
 Empire of the Moghul	3l
@@ -742,25 +737,25 @@ Empire of Wild	3ęě
 Empire Records	2fā
 Empire Road	3Sr
 Empires & Allies	2gją
-Empires Apart	3gjƏ
+Empires Apart	3gjƊ
 Empire's Children	3Sr
-Empires: Dawn of the Modern World	3gjƏ
+Empires: Dawn of the Modern World	3gjƊ
 Empires in Arms	3jk
-Empire Soccer 94	3gjƐ
+Empire Soccer 94	3gjƋ
 Empires of Sand	3l
 Empires of the Deep	3fĄ
 Empires of the Indus	3l
 Empires of the Middle Ages	3jk
-Empires of the Undergrowth	3gjƏ
+Empires of the Undergrowth	3gjƊ
 Empires & Puzzles	3gj
 Empire Square	3Sr
 Empire Star	3lĚ
-Empire State	2fgjĀĄđƏ
+Empire State	2fgjĀĄđƊ
 Empire State Building Murders	3f
-Star Wars: The Empire Strikes Back|The Empire Strikes Back	2gjġƎƑ
+Star Wars: The Empire Strikes Back|The Empire Strikes Back	2gjġƉƌ
 The Empire Strikes Back	3lĚ
-Empire: Total War	2Ə
-Empire: Total War: The Warpath Campaign	3gjƏ
+Empire: Total War	2Ɗ
+Empire: Total War: The Warpath Campaign	3gjƊ
 Empire Trilogy	3ę
 Empire under Attack	3Sr
 Empire V	2flď
@@ -773,8 +768,8 @@ Employed Favorite	3ă
 The Employee	2fvĊ
 Employee of the Month	1făĊĎ
 The Employees	3lĚ
-Employees' Entrance	3fƌ
-Employees Only	3fƌ
+Employees' Entrance	3fƇ
+Employees Only	3f
 The Employer	3fĄđ
 O Empregado e o Patrão|The Employer and the Employee	3f
 El Empleo|The Employment	3f
@@ -786,14 +781,14 @@ Emporium	3J
 Emporte-moi|Set Me Free	3fā
 Empreintes	3Sr
 A Imperatriz|The Empress	2Sr
-The Empress	2Sfrĕƌ
+The Empress	2Sfrĕ
 Empress	2lpĀĥ
 The Empress and I	3fĊ
 The Empress and the Hussar|A királyné huszárja	3f
 An Empress and the Warriors	3fă
 Empress Bianca	3l
 Empress Cheonchu	3Srĕ
-Empress Chung	3fƍ
+Empress Chung	3fƈ
 The Empress Dowager	2fĀĂ
 Empress Dowager	3p
 Empress, Emperor down Jiangnan	3Sr
@@ -811,7 +806,7 @@ Empress of Mijak	3ę
 The Empress of Morocco	3l
 The Empress of Salt and Fortune	3lę
 The Empress of the Dynasty	3Sr
-Empress of the Racnoss	3pƢ
+Empress of the Racnoss	3pƜ
 Empress of the World	3l
 Empress Orchid	3l
 Empress Reborn	3Sr
@@ -823,7 +818,7 @@ Empress Wu Tse-Tien	3f
 Emprunt	3jk
 Empties	3făĊ
 Emptiness Is Form	3fĄ
-Empty|Tühirand	2Scfrăďƀ
+Empty|Tühirand	2Scfrăď
 The Empty Beach	3Āďě
 Empty Blue	3ă
 The Empty Bottle	3o
@@ -831,24 +826,24 @@ Empty Bottles	3lě
 The Empty Box and Zeroth Maria	3ě
 Empty cans	3fĄđ
 La noia|The Empty Canvas	3f
-The Empty Chair	3ƀ
+The Empty Chair	3ž
 Empty Cities of the Full Moon	3Ě
 The Empty Classroom	3bfĄ
-The Empty Cradle	3fƌ
+The Empty Cradle	3f
 Empty Cradle	3f
 Empty Days	3fā
 Empty Desert	3Ą
 An Empty Dream	3f
 The Empty Drum	3l
 Empty Eyes	2fă
-Empty Garden	3ƈ
+Empty Garden	3ƃ
 The empty glass	3q
 The Empty Gun	3f
 The Empty Hands	3fĄ
-Empty Hands	3fƌ
+Empty Hands	3fƇ
 The Empty Hearse	3f
-Empty Heart	3đź
-Empty Hearts	3flƌ
+Empty Heart	3đŸ
+Empty Hearts	3fl
 Empty Holsters	3fč
 The Empty Home	3fĄ
 The Empty House	3f
@@ -859,28 +854,26 @@ Empty Nest	2Scfră
 Empty Nets	3f
 The Empty Pillow	3f
 Empty Places	3f
-Empty Pockets	3fƌ
+Empty Pockets	3f
 Empty Quarter	3fĀ
 Empty Room	3fă
 The Empty Saddle	3f
-Empty Saddles	3fčƌ
+Empty Saddles	3fč
 Empty Sky	3fĄ
 Empty Socks	3fĈ
 The Empty Space	3l
-Empty Spaces	3Ž
+Empty Spaces	3Ż
 The Empty Star	3f
 The Empty Table	3Ā
-Empty Threat	3ƀ
 The Empty Throne	3l
-Empty Walls	3ſ
+Empty Walls	3Ž
 The Empty Water Keg	3f
 Empty World	3l
-Empulse	3gjĜğƏ
-Empurra, Empurra	3ƃ
+Empulse	3gjĜğƊ
 The Empusium	3l
-Empyrean	3gjĠƏƑ
+Empyrean	3gjĠƊƌ
 The Empyrean Tunes	3Sr
-Empyrion - Galactic Survival	3gjƏƑ
+Empyrion - Galactic Survival	3gjƊƌ
 Em qualquer lugar e sempre|Engaeyum Eppothum	3fĄ
 Em Questão	3ĉ
 EMR	3făđ
@@ -894,7 +887,7 @@ Em Ritmo de Fuga|Baby Driver	1Ą
 Emrouz|Today	3fĄ
 Em Segredo|In Secret	2fĄďđ
 Em Seus Passos o Que Faria Jesus?|In His Steps	3l
-Em Território Inimigo|In Enemy Country	3fċƌ
+Em Território Inimigo|In Enemy Country	3fċ
 Em Thúy	3q
 Em Ti Regozija-te|In Thee Rejoiceth	3q
 Em Tradução:Henrique IV|Henry IV	3l

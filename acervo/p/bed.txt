@@ -1,4 +1,4 @@
-Beda|Bede	1Wmėěǵȍȏ
+Beda|Bede	1WmėěǵȊȌ
 Beda Allemann	3W
 Beda Aschenbrenner	3W
 Bedabrata Pain	3d
@@ -9,14 +9,14 @@ Beda Hefti	3r
 Beda Higgins	3W
 Beda Klee	3E
 Beda Kobler	3E
-Béda Lak	3aǳ
+Béda Lak	3a
 Beda Leirvaag	3EN
 Beda Leon Sieber	3E
 Beda Löberg	3p
 Beda Mayr	3W
 Beda Menzel	3ě
 Beda mit palme	3m
-Bedam Shah Warsi	3Wǵ
+Bedam Shah Warsi	3W
 Beda M. Stadler	3cy
 Beda Muck	3hm
 Beda Närhi	3p
@@ -24,7 +24,7 @@ Bedangadas Mohanty	3c
 Bedan Karoki	3Eī
 Beda Piringer	3W
 Beda Plank	3Wm
-Bédard	3Ȇ
+Bédard	3ȃ
 Beda Regaus	3W
 Bedar Mnagrio	3W
 Beda Romano	3W
@@ -37,44 +37,44 @@ Bedatu Hirpa	3E
 Beda Weber	3Wǵ
 Beda Weinmann	3p
 Bed & Breakfast	3m
-Beddington	3Ȅ
-Beddow	3Ȅ
+Beddington	3ȁ
+Beddow	3ȁ
 Beddy Rays	3ċ
-Bede	3ȇ
+Bede	3Ȅ
 Bede Amarachi Osuji	3EFǪ
-Bedeau	3Ȇ
+Bedeau	3ȃ
 Bede Camm	3W
 Bede Durbidge	3ES
 Bede Frost	3W
 Bede Goff	3E
 Bede Griffiths	3W
 Bede Jarrett	3ě
-Bedel	3Ȇ
+Bedel	3ȃ
 Bedel Boseli	3W
 Bedel Dogoui	3E
 Bedelia Du Maurier	3Ĕ
 Bede Liu	3c
-Bedell	3ȂȄ
+Bedell	3ǿȁ
 Bedel Moyimbouabeka	3EF
 Bede McCauley	3E
 Bède Modeste Ganafé Mofédog-na	3Ddm
 Bedemon	35m
 Bede Morea	3E
 Bede Morris	3cy
-Bedene	3ȇ
-Bedenk	3ȇ
+Bedene	3Ȅ
+Bedenk	3Ȅ
 Beder Jussupowa|Beder Yusupova	3a
-Bederson	3Ȅ
+Bederson	3ȁ
 Bede Theodoric Goadby	3cy
 Bedeu	3uĉĸ
-Bedford	3Ȅ
+Bedford	3ȁ
 Bedford Brown	3Ĕ
 Bedford Jezzard	3CEFǥǮ
 Bedford Pierce	3Ĕ
 Bedford Pim	3Q
 Bedhab Banarasi	3W
 Bedhead	3m
-Bedia	3ȅ
+Bedia	3Ȃ
 Bedia Akarsu	3Wf
 Bedia Akartürk	3m
 Bedia Ceylan Güzelce	3W
@@ -84,7 +84,7 @@ Bediako Asare	3W
 Bedia Muvahhit	3a
 Bediang Mpon Rodrigue|Rodrigue Bediang Mpon	3EV
 Bedi Beugré	3EK
-Bedi Buval	3EFǢǮ
+Bedi Buval	3EFǢ
 Bediha Gün	3E
 Bediha Tacyıldız	3EU
 Bediha Tunadağı	3E
@@ -92,8 +92,8 @@ Bedi Ibrahim	3p
 Bedii Yazıcı	3EFg
 Bedija Begovska	3a
 Bed In	3m
-Bedingfeld	3Ȅ
-Bedingfield	3Ȅ
+Bedingfeld	3ȁ
+Bedingfield	3ȁ
 Bedi Pipa	3W
 Bedir Bedir	3a
 Bedirhan Bülbül	3EV
@@ -104,16 +104,16 @@ Bedirxan Epozdemir	3W
 Bedita Larrakoetxea	3W
 Bedivere	2W
 Bediz Koz	3r
-Bedjanič	3ȇ
-Bednář	2ȂȄȇ
-Bednarczuk	3ȇ
-Bednarek	3Ȃȇ
-Bednarik	3Ȃȇ
-Bednářová	3ȇ
-Bednarz	3Ȃȇ
+Bedjanič	3Ȅ
+Bednář	2ǿȁȄ
+Bednarczuk	3Ȅ
+Bednarek	3ǿȄ
+Bednarik	3ǿȄ
+Bednářová	3Ȅ
+Bednarz	3ǿȄ
 Bednidhi Poudel	3m
-Bednorz	3Ȃ
-Bedő	3ȇ
+Bednorz	3ǿ
+Bedő	3Ȅ
 Bedo Aeddren	3W
 Bedo Brwynllys	3W
 Bedoes 2115	3m
@@ -124,7 +124,7 @@ Bedouin	3Dm
 Bedouine	3m
 Bedouin Soundclash	3mā
 B. E. Doxat-Pratt	3dr
-Bedoya	3ȅ
+Bedoya	3Ȃ
 Bedreddin el-Haseni	3W
 Bedrettin Selvi	3cy
 Bedrettin Tebrizi	3r
@@ -281,7 +281,7 @@ Bedri Dedja	3W
 Bedri Emra	3p
 Bedri Gencer	3ě
 Bedri Greca	3EF
-Bedri Gürsoy	3EFǮ
+Bedri Gürsoy	3EF
 Bedri Hoxha	3W
 Bedri Karafakıoğlu	3c
 Bedri Myftari	3W
@@ -301,7 +301,7 @@ Bedrockk	3m
 Bedroom	3m
 Bedroom Eyes	3m
 The Bedroom Philosopher	3m
-Bedros Atamian|Petros Adamian	3Wapǵ
+Bedros Atamian|Petros Adamian	3Wap
 Bedros Baltazar	3a
 Bedros Bedrosian	3Eī
 Bedros Hadjian	3W
@@ -317,12 +317,12 @@ Bedros Sirabyan	3p
 Bedros Tourian|Petros Duryan	2Waǵ
 Bedros Zaroyan	3W
 Bedsenté Gomis	3EFǪ
-Bedser	3Ȅ
-Bedsole	3Ȅ
+Bedser	3ȁ
+Bedsole	3ȁ
 Bedu	3aě
 Bé Dubbe	3mĀĨ
 Bedük	3m
-Beduschi	3ȁ
+Beduschi	3Ǿ
 Bedwetters	3mċ
 B. Edwin Wilson	1ĝ
 Bedwyr Lewis Jones	3W

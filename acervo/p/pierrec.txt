@@ -6,7 +6,7 @@ Pierre Cacault	3p
 Pierre Cachan	3cy
 Pierre Cadéac	3mǼ
 Pierre Cahuc	3ě
-Pierre Cahuzac	3CEFǢǯ
+Pierre Cahuzac	3CEFǢ
 Pierre Caille	3ps
 Pierre Caillet	3EW
 Pierre, I Lassurance|Pierre Cailleteau	3r
@@ -90,7 +90,7 @@ Pierre Cayol	3p
 Pierre Cazals	3E
 Pierre Cazaux	3EĬ
 Pierre Caze	3W
-Pierre-Cédric	3ȍ
+Pierre-Cédric	3Ȋ
 Pierre-Cédric Labrie	3E
 Pierre-Célestin Nihorimbere	3Eī
 Pierre-Célestin Roux-Lavergne	3f
@@ -126,7 +126,7 @@ Pierre Champion	3EěĬ
 Pierre Chan	1Ĕ
 Pierre Chancel	3EP
 Pierre Chanlaine	3W
-Pierre Chanoux	3EWcyǵ
+Pierre Chanoux	3EWcy
 Pierre Chanut	3f
 Pierre Chapalain	3E
 Pierre Chapelle	3p
@@ -141,8 +141,8 @@ Pierre Chardon	3W
 Pierre Chareau	3r
 Pierre Charette	3E
 Pierre Charial	3m
-Pierre Charland	3Wǵ
-Pierre Charles	1EUǺȍ
+Pierre Charland	3W
+Pierre Charles	1EUǺȊ
 Pierre-Charles Alexandre Louis	3Ĕ
 Pierre-Charles Baquoy	3p
 Pierre-Charles Boudot	3E
@@ -194,11 +194,11 @@ Pierre Chastang	3ě
 Pierre Chastelain	3W
 Pierre Chastellain	3m
 Pierre Chastenay	3c
-Pierre Chatagny	3aǴ
+Pierre Chatagny	3a
 Pierre Chatillon	3Wmǵ
 Pierre Chatton	3hm
 Pierre Chaulet	3Ĕ
-Pierre-Chaumont Liadières	3Wǵ
+Pierre-Chaumont Liadières	3W
 Pierre Chaunu	3ě
 Pierre Chavagné	3W
 Pierre Chavot	3Wě
@@ -250,7 +250,7 @@ Pierre Clarel	3a
 Pierre Claret	3E
 Pierre Claret de Fleurieu	3Ğ
 Pierre Clastres	2cfǽ
-Pierre-Claude	3ȍ
+Pierre-Claude	3Ȋ
 Pierre-Claude Convers	3r
 Pierre-Claude de Maurey d'Orville	3W
 Pierre-Claude Fontenay	3ě
@@ -262,7 +262,7 @@ Pierre-Claude Giansily	3W
 Pierre-Claude Nivelle de La Chaussée	3Wa
 Pierre Claude Pajol|Claude Pierre Pajol	3ĝ
 Pierre Claude Rougeot	3cy
-Pierre-Claude-Victor Boiste	3Wǵ
+Pierre-Claude-Victor Boiste	3W
 Pierre Clause	3EP
 Pierre Clavé	3E
 Pierre Claveau	3a
@@ -310,7 +310,7 @@ Pierre Collot	3Wpr
 Pierre Collura	3E
 Pierre Colmez	3ct
 Pierre Colnard	3Eī
-Pierre Colomb	3Wǵ
+Pierre Colomb	3W
 Pierre Colombier	3d
 Pièrre Colombo	3hm
 Pierre Colonna	3E
@@ -344,7 +344,7 @@ Pierre Corbineau	3r
 Pierre Coré	3WdĴ
 Pierre Corini	3EĬ
 Pierre Cormon	3WĴ
-Pierre Corneille	1Wǵ
+Pierre Corneille	1W
 Pierre-Corneille Blessebois	3W
 Pierre Corneille Van Geel	3cpy
 Pierre Cornu	3p
@@ -413,7 +413,7 @@ Pierre Cressoy	3a
 Pierre Creton	3d
 Pierre Crignon	3W
 Pierre Crinon	3E
-Pierre Croce	3ǲǳ
+Pierre Croce	3ǲ
 Pierre Crozat	3r
 Pierre Cruzatte	3Q
 Pierre Cullaz	3muĀ

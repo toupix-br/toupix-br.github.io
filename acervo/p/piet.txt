@@ -1,9 +1,9 @@
-Pięta	3ȇ
+Pięta	3Ȅ
 Piet Aandewiel	3EĬ
 Pieta Brown	3m
 Pieta Greaves	3c
 Piet A.J. Bakker	3cy
-Piętak	3ȇ
+Piętak	3Ȅ
 Piet Allegaert	3EĬ
 Piet Apol	3Wpr
 Pietari	3m
@@ -19,7 +19,7 @@ Pietari Koskinen	3d
 Pietari Makkonen|Peter Makkonen	3Wǵ
 Pietari Mansikka	3Wǵ
 Pietari Päivärinta	3W
-Pietaris	3ȇ
+Pietaris	3Ȅ
 Pietari Skyttä	3Ec
 Pietari Ticklén	3W
 Petter Wäänänen|Pietari Väänänen	3W
@@ -32,7 +32,7 @@ Piet Baete	3W
 Piet Bakers	3EFǩ
 Piet Bakker	3EWĴ
 Piet Balfoort	3a
-Piet Bambergen	3aǳ
+Piet Bambergen	3a
 Piet Bannenberg	3EN
 Piet Baumgartner	3d
 Piet Beekman	3EF
@@ -114,7 +114,7 @@ Piet de Vries	3EFrǩ
 Piet de Wet|Pieter Daniel de Wet	3ĝ
 Piet de Wit	3EĬ
 Piet de Wolf	3CEFWgǩ
-Piet de Zoete	3CEFǩǯ
+Piet de Zoete	3CEFǩ
 Piet de Zwarte	3E
 Piet Dickentman	3EĬ
 Piet Dieleman	3ps
@@ -135,7 +135,7 @@ Piet Ekel	3a
 Piet Elling	3r
 Piet Emmer	3ě
 Piet Engelen	3EF
-Pieter	3ȇ
+Pieter	3Ȅ
 Pieter Achtschellinck	3p
 Pieter Adams	1r
 Pieter Adolfse de Zeeuw	3r
@@ -194,7 +194,7 @@ Pieter Bliek|Pieter Blieck	3p
 Pieter Blommeveen|Peter Blomevenna	3W
 Pieter Blondé	3cy
 Pieter Boddaert	2WcyĔ
-Pieter Boddaert jr.	3Wǵ
+Pieter Boddaert jr.	3W
 Peter Boel|Pieter Boel	3p
 Pieter Boeles	3Wě
 Pieter Boelmans ter Spill	3EFǩ
@@ -433,7 +433,7 @@ Pieter Heerema	3ES
 Pieter Heerma	3E
 Pieter Heertjes|Pieter Martinus Heertjes	3c
 Pieter Heessels	3a
-Pieter Helbert Damsté	3ESWǵ
+Pieter Helbert Damsté	3ESW
 Pieter Hellendaal	3m
 Pieter Hendrik Cornelisse	3p
 Pieter Hendrik Hermanus Tholen	3p
@@ -462,7 +462,7 @@ Pieter Hoevenaar	3p
 Pieter Hofman	3p
 Pieter I Hofman|Pieter Hofman	3p
 Pieter Hogenbirk	3p
-Pieter Hogerbeets	3WĔǵ
+Pieter Hogerbeets	3WĔ
 Pieter, le vieux Holsteyn|Pieter Holsteijn	3p
 Pieter Holstein	3p
 Pieter Holsteyn II	3p
@@ -532,7 +532,7 @@ Pieter Jan van Winter	3Wě
 Pieter Jan Verstraete	3W
 Pieter Janzen	3r
 Pieter J.D. Winter	3cy
-Pieter Jelles Troelstra	2Wǵ
+Pieter Jelles Troelstra	2W
 Pieter Jennes	3p
 Pieter Johannes Alexander Wagemans	3p
 Pieter Johannes Godefroy	3Ĕ
@@ -599,7 +599,7 @@ Pieter Legouch	3p
 Pieter Lehrer	3CEF
 Pieter, le jeune Mulier|Pieter Mulier	3p
 Pieter Leonard Delfos	3p
-Pieter Leonard van de Kasteele	3Wǵ
+Pieter Leonard van de Kasteele	3W
 Pieter le Sage	3p
 Pieter Lisaert	3p
 Pieter Lisaert IV	3p
@@ -654,12 +654,12 @@ Pieter Naudé	3m
 Pieter Nauta	3s
 Pieter Neefs, o Jovem|Pieter Neefs the Younger	3p
 Peeter Neeffs|Pieter Neefs the Elder	3p
-Pieternella	3ȏ
+Pieternella	3Ȍ
 Pieternel Pouwels	3a
-Pieter Nicolaas van Eyck	3Wfǵ
+Pieter Nicolaas van Eyck	3Wf
 Pieter Nicolaas van Kampen	3cy
 Pieter Nieuwint	3W
-Pieter Nieuwland	3Wctǵ
+Pieter Nieuwland	3Wct
 Pieter Nolpe	3p
 Pieter Noorwits	3r
 Pieter Nooten	3mĨ
@@ -720,7 +720,7 @@ Pieter Rottie	3p
 Pieter Rozema	3r
 Pieter Rudolph Kleijn	3p
 Pieter Rumaropen	3EFǬ
-Pieters	3ȉ
+Pieters	3Ȇ
 Pieter Scheemaeckers	3s
 Pieter Schelte Heerema	3Ğ
 Pieter Schim	3W
@@ -732,11 +732,11 @@ Pieter Schothorst	3EP
 Pieter Schoubroeck	3pǼ
 Pieter Schrassert Bert	3EFǩ
 Pieter Schroevers	3cy
-Pieterse	3ȉ
+Pieterse	3Ȇ
 Pieter Willem Sebes|Pieter Sebes	3p
 Pieter Seelaar	3E
 Pieter Seest	3s
-Pietersen	3ȉ
+Pietersen	3Ȇ
 Pieter Serrien	3ě
 Pieter Serry	3EĬ
 Pieter Serwouters	3p
@@ -749,7 +749,7 @@ Pieter Snayers|Peter Snayers	2p
 Peeter Snyers|Pieter Snyers	3p
 Pieter Soeters	3ET
 Pieter Sohl	3ps
-Pieterson	3ȉ
+Pieterson	3Ȇ
 Pieter Soutman	3p
 Pieter Spierinckx	3p
 Pieter Stalpaert	3p
@@ -816,7 +816,7 @@ Pieter van Cuyck	3Wpě
 Pieter van Dam	3EG
 Pieter van de Cuylen	3p
 Pieter van den Bos|Pieter van den Bosch	3Ep
-Pieter Van Den Bosch	3CEFpǯ
+Pieter Van Den Bosch	3CEFp
 Pieter van den Broeck	3p
 Pieter van den Broecke	3Q
 Pieter van den Hoogenband	2E
@@ -969,7 +969,7 @@ Pieter Zeeman	1cǽ
 Pieter Zijlstra	3p
 Piet Esser	3s
 Piet F.M. Verdonschot	3cy
-Piet Fransen	3EFǩǯ
+Piet Fransen	3EFǩ
 Piet Fuchs	3Dadm
 Piet George Klootwijk	3m
 Piet Gerbrandy	3Wǵ
@@ -1048,7 +1048,7 @@ Piet Kee	32m
 Piet Keizer	2EFmu
 Piet Ketting	3hmĨ
 Piet Keur	3EFǩ
-Pietkiewicz	3ȇ
+Pietkiewicz	3Ȅ
 Piet Killaars	3s
 Piet Kingma	3hm
 Piet Kivit	3E
@@ -1066,14 +1066,14 @@ Piet Kok	3p
 Piet Kooiman	3EFǩ
 Piet Kooyman	3EĬ
 Piet Kouwenhoven	3ps
-Pietkov	3ȇ
+Pietkov	3Ȅ
 Piet Kowcz	3EFǩ
 Piet Kraak	3CEFgǩ
 Piet Kramer	3prs
 Piet Krause	3E
 Piet Kroon	3EXd
 Piet Kruger	3E
-Piet Kruiver	3EFǩǮ
+Piet Kruiver	3EFǩ
 Piet Kuijs	3EĬ
 Piet Kuiper	3cyĔ
 Piet Kuiters	3m
@@ -1114,9 +1114,9 @@ Pierre Ollivier|Piet Ollevier	3E
 Piet Olofsen	3Eī
 Piet Ooms	3EN
 Piet Oosterveld	3Qcy
-Piet Ouderland	3CEFKĮǜǩǭ
+Piet Ouderland	3CEFKĮǜǩ
 Piet Oudolf	3r
-Piętowski	3ȇ
+Piętowski	3Ȅ
 Piet Paaltjens	3Wǵ
 Piet Pagau	3a
 Piet Pala	3EFǩ
@@ -1135,7 +1135,7 @@ Piet Post	3m
 Piet Pretorius	3E
 Piet Punt	3EFǩǭ
 Piet Quekel	3p
-Pietra	3ȁȍ
+Pietra	3ǾȊ
 Pietra Brettkelly	3d
 Piet Raemdonck	3p
 Pietra Ferrari	3Ǵ
@@ -1143,23 +1143,23 @@ Pietra Gay	3EK
 Piet Raijmakers	3E
 Pietra Jukoski	3EV
 Pietra Montecorvino	3am
-Pietrangeli	3ȁ
+Pietrangeli	3Ǿ
 Pietrangelo Buttafuoco	3W
 Pietrangelo Gregorio	3c
 Pietra Quintela	3a
 Pietra Rivoli	3AETě
-Pietraru	3ȇ
-Pietrasanta	3ȁ
-Pietrasik	3ȇ
-Pietraszak	3ȇ
-Pietraszek	3ȇ
+Pietraru	3Ȅ
+Pietrasanta	3Ǿ
+Pietrasik	3Ȅ
+Pietraszak	3Ȅ
+Pietraszek	3Ȅ
 Pietra Tordin	3EFjǬ
 Pie Traynor	3EĮ
 Piet Regenspurg	3p
 Piet Rentmeester	3EĬ
 Piet Retief	2Qĝ
 Piet Reynders	3W
-Pietri	3ȁȅȆ
+Pietri	3ǾȂȃ
 Piet Ridder	3E
 Piet Riethoven	3s
 Piet Rietman	3ě
@@ -1247,7 +1247,7 @@ Pietro Antonio Magatti	3p
 Pietro Antonio Martini	3p
 Pietro Antonio Michelotti	3ct
 Pietro Antonio Michiel	3cy
-Pietro Antonio Novelli	3Wpǵ
+Pietro Antonio Novelli	3Wp
 Antonio Pazzi|Pietro Antonio Pazzi	3p
 Pierantonio Rustico|Pietro Antonio Rustico	3f
 Pietro Antonio Sasso	3p
@@ -1288,7 +1288,7 @@ Pietro Bacchini	3EFǤ
 Pietro Baccolo	3EFǤ
 Pietro Badoglio	1ĝ
 Pietro Bagatti Valsecchi	3p
-Pietro Bagnoli	3Wǵ
+Pietro Bagnoli	3W
 Pietro Bainville	3p
 Pietro Bairo	3Ĕ
 Pietro Baisi	3EFǤ
@@ -1424,7 +1424,7 @@ Pietro Bugiani	3ps
 Pietro Bugli	3Ĕ
 Pietro Buratti	3Wǵ
 Pietro Burgatti	3ct
-Pietro Buscaglia	3EFǑǝǤǯ
+Pietro Buscaglia	3EFǑǝǤ
 Pietro Bussolin	3Wc
 Pietro Bussolo	3s
 Pietro Buzano	3ct
@@ -1503,9 +1503,9 @@ Pietro Cavallo	3ě
 Pietro Cavaro	3p
 Pietro Cavoti	3p
 Pietro Ceccarelli	2Eas
-Pietro Ceccaroni	3EFǤǭ
+Pietro Ceccaroni	3EFǤ
 Pietro Ceretti	3f
-Pietro Cerone	3Whmǵ
+Pietro Cerone	3Whm
 Pietro Cesare Larghi	3Wǵ
 Pietro Cesari	3EFǤ
 Pietro Checchia	3r
@@ -1550,13 +1550,13 @@ Pietro Comuzzo	3EFǤ
 Pietro Condorelli	3m
 Pietro Configliachi	3c
 Pietro Confortini	3p
-Pietro Consagra	3Wpsǵ
+Pietro Consagra	3Wps
 Pietro Conti da Cilavegna|Pietro Conti	3c
 Pietro Corelli	3W
 Pietro Corsini	3ĝ
 Pietro Cortelezzi	3p
 Pietro Corvaja	3ct
-Pietro Cossa	3Wǵ
+Pietro Cossa	3W
 Pietro Cossali	3ct
 Pietro Costa	1s
 Pietro Cremona	3s
@@ -1602,7 +1602,7 @@ Pietro de' Crescenzi	3Wcfy
 Pietro de Fossis	3m
 Pietro Degano	3EFǑǤ
 Pietro De Giorgio	1CEFǝǤ
-Pietro degli Angeli	3WǵǼ
+Pietro degli Angeli	3WǼ
 Pietro degli Ingannati	3p
 Pietro dei Faitinelli	3Wǵ
 Pietro Deiro	3m
@@ -1616,7 +1616,7 @@ Pietro Delitala	3WǵǼ
 Pietro Della Valle	2QWmp
 Pietro della Vecchia	3p
 Pietro Della Vedova	3rs
-Pier della Vigna|Pietro della Vigna	3Wǵ
+Pier della Vigna|Pietro della Vigna	3W
 Pietro Delle Piane	3a
 Pietro Delli Guanti	3EP
 Pietro del Massaio	3p
@@ -1711,7 +1711,7 @@ Pietro Felter	3Q
 Pietro Fenoglio	3r
 Pietro Ferrabini	3p
 Pietro Ferrabosco	3prǼ
-Pietro Ferrari	2EFWgĬǝǤǳ
+Pietro Ferrari	2EFWgĬǝǤ
 Pietro Ferrario	3mĨ
 Pietro Ferraris	2EFǗǝǤǮ
 Pietro Ferraro	3EFPǤ
@@ -1772,7 +1772,6 @@ Pietro Galletto	3W
 Pietro Galli	3EFgsǤ
 Pietro Gallinari	3p
 Pietro Galter	3p
-Pietro Gambacorta	3ǹ
 Pietro Gandini	3a
 Pietro Gandolfi	3EPW
 Pietro Garinei	3Wam
@@ -1790,7 +1789,7 @@ Pietro Geranzani	3p
 Pietro Gerardo Jansen	3W
 Pietro Gerbore	3W
 Pietro Germi	2ad
-Pietro Ghedin	3CEFǝǤǭ
+Pietro Ghedin	3CEFǝǤ
 Pietro Ghersi	3EP
 Pietro Ghetti	3EFsǤ
 Pietro Ghilarducci	3W
@@ -1844,7 +1843,7 @@ Pietro Griffo	3c
 Pietro Grignani	3r
 Pietro Grocco	3Ĕ
 Pietro Grossi	3Wcm
-Pietro Grosso	3EFǑǝǤǭ
+Pietro Grosso	3EFǑǝǤ
 Pietro Gualdi|Pietro Gualdi Lodrini	3p
 Pietro Maria Guarienti|Pietro Guarienti	3p
 Pietro Guarnerio	3s
@@ -1858,7 +1857,7 @@ Pietro Holl	3r
 Pietro I	1ė
 Pietro Iacopo Di Gennaro|Pietro Jacopo De Jennaro	3m
 Pietro Iannuzzi	3EK
-Pietro Iemmello	3EFǤǮ
+Pietro Iemmello	3EFǤ
 Pietro Ignazio Barucchi	3f
 Pietro Ingrao	2W
 Pietro Iotti	3W
@@ -1874,7 +1873,7 @@ Pietro Laboccetta	3W
 Pietro Labriola	3mĨ
 Pietro Labruzzi	3p
 Pietro Lamo	3Wp
-Pietro Lana	3EFǑǤǮ
+Pietro Lana	3EFǑǤ
 Pietro Lanciani	3hmr
 Pietro Landi	3EFgǤ
 Pietro Lanfranchi	3E
@@ -1892,7 +1891,7 @@ Pietro Lazzarini	3s
 Pietro Leo	1ě
 Pietro Leonardi	3cy
 Pietro Leonardo Gianelli|Peter Leonhard Gianelli	3s
-Pietro Leone	3CEFǤǯ
+Pietro Leone	3CEFǤ
 Pietro Leone Bombelli	3p
 Pietro Leone Casella	3Wě
 Pietro Leoni	3Wf
@@ -1943,7 +1942,7 @@ Pietro Marchelli	3r
 Pietro Marchese	3s
 Pietro Marchesini	3p
 Pietro Marchetti	3sĔ
-Pietro Marchi	3cyȁ
+Pietro Marchi	3cyǾ
 Pietro Marchioretto	3p
 Pietro Marchitelli	3m
 Pietro Marescalchi	3pǼ
@@ -1987,7 +1986,7 @@ Pietro Mazzola	3cy
 Pietro Mazzone	3m
 Pietro Mazzucchelli	3c
 Pietro Medagli	3cy
-Piet Romeijn	3EFǩǭ
+Piet Romeijn	3EFǩ
 Pietro Melandri	3p
 Pietro Melani	3hm
 Pietro Melchiorre Ferrari	3p
@@ -2002,7 +2001,7 @@ Pietro Mezzara	3s
 Pietro Mianiti	3hm
 Pietro Micheli	3p
 Pietro Michesi	3EFǤ
-Pietro Michiele	3Wǵ
+Pietro Michiele	3W
 Pietro Michis	3p
 Pietro Migali	3m
 Pietro Miglio	3EFgǗǤ
@@ -2038,7 +2037,7 @@ Pietro Mugna	3Wě
 Pietro Mura	3W
 Pietro Musone	3EmĬ
 Pietro Musumeci	3ĝ
-Pietroń	3ȇ
+Pietroń	3Ȅ
 Pietro Nachini	3m
 Pietro Nanin	3p
 Pietro Napoli Signorelli	3W
@@ -2072,7 +2071,7 @@ Pietro Orsolino	3r
 Pietro Osenga	3EFǤ
 Pietro Ottoboni	2W
 Piet Roovers	3p
-Pietro Pacciani	3Wǵ
+Pietro Pacciani	3W
 Pietro Pace	3m
 Pietro Pacilli	3s
 Pietro Pagello	3WĔǵ
@@ -2266,7 +2265,7 @@ Pietro Ronchi	3p
 Pietro Rondoni	3ET
 Pietro Ronzelli	3p
 Pietro Rosa	1cr
-Pietro Rosati	3Wǵ
+Pietro Rosati	3W
 Pietro Roscitano	3W
 Pietro Roselli	3pĝ
 Pietro Rosselli	3rs
@@ -2296,7 +2295,7 @@ Pietro Sammartini	3m
 Pietro Sampietro	3mĨ
 Pietro Sandei	3E
 Pietro Sanguinetti	3cy
-Pietrosanti	3ȁ
+Pietrosanti	3Ǿ
 Pietro Santi Bambocci	3p
 Pietro Santi Bartoli	3p
 Pietro Santin	3CEFǤ
@@ -2363,7 +2362,7 @@ Pietro Spica Marcataio	3c
 Pietro Spiggia	3W
 Pietro Spinato	3EFǤ
 Pietro Spinazzi	3W
-Pietro Spino	3Wěǵ
+Pietro Spino	3Wě
 Pietro Spinosa	3EFǤ
 Pietro Spirito	3W
 Pietro Sportillo	3EFǤ
@@ -2429,7 +2428,7 @@ Pietro Uberti	3p
 Pietro Ugolini	3EKĬ
 Pietro Ulivi	3p
 Pietro Umberto	3ES
-Piero Umiliani|Pietro Umiliani	3mēǾ
+Piero Umiliani|Pietro Umiliani	3mē
 Pietro Urbani	3m
 Pietro Urbano	3p
 Pietro Vaccaro Matonti	3W
@@ -2438,7 +2437,7 @@ Pietro Valente	3r
 Pietro Valentini	3p
 Pietro Valenzano	3EFǗǝǤ
 Pietro Valnegro	3r
-Pietro Valpreda	3Wǵ
+Pietro Valpreda	3W
 Pietro Valsecchi	3a
 Pietro Vanni	3ps
 Pietro Vannini	3p
@@ -2486,16 +2485,16 @@ Pietro Zucchinetti	3EFgǤ
 Pietro Zucconi	3EĬ
 Pietro Zuliani	3c
 Pietro Zullino	3W
-Pietru Caxaro	3WfǵǼ
-Pietruccia	3ȍ
+Pietru Caxaro	3WfǼ
+Pietruccia	3Ȋ
 Pietruccio Montalbetti	3Wm
 Piet Ruimers	3Eī
 Pietru Pawl Saydon	3Wǹ
-Pietrušeŭski	3ȇ
-Pietrzyński	3ȇ
+Pietrušeŭski	3Ȅ
+Pietrzyński	3Ȅ
 Piet Salomons	3E
 Piets Althuis	3s
-Pietsch	3Ȃ
+Pietsch	3ǿ
 Piet Schalkwijk	3c
 Piet Schenkenberg van Mierop	3p
 Piet Schoenmakers	3ps
@@ -2579,7 +2578,7 @@ Piet van der Horst	3EĬ
 Piet van der Horst jr.	3EĬ
 Piet van der Houwen	3EXct
 Piet van der Kruk	3EWī
-Piet van der Kuil	3EFǜǩǮ
+Piet van der Kuil	3EFǜǩ
 Piet van der Lans	3EĬ
 P. van der Maaden|Piet van der Maaden	3p
 Piet Van der Meer	3cy
@@ -2626,7 +2625,7 @@ Piet van Nieuwenhuyzen	3E
 Piet van Oudenallen	3EFǩ
 Piet van Overbeek	3EFǩ
 Piet Van Putten	3a
-Piet van Reenen	3EFǜǩǮ
+Piet van Reenen	3EFǜǩ
 Piet van Rooij	3EFǩ
 Piet van Roon	3EĬ
 Piet van Rooyen	3W

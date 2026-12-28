@@ -1,5 +1,5 @@
-Barna	3ȇ
-Barnaba	3ȍ
+Barna	3Ȅ
+Barnaba	3Ȋ
 Barnaba Cigala Casero	3Wǵ
 Barnaba Classic	3m
 Bernabé de Módena|Barnaba da Modena	3pǼ
@@ -10,7 +10,7 @@ Barnaba Oriani	2ct
 Barnaba Panizza	3r
 Barnaba Pecco	3W
 Barna Bardocz	3s
-Barnabé|Barnabas	1pėǻȆ
+Barnabé|Barnabas	1pėǻȃ
 Barnabas Aggerh	3Eī
 Barnabás Antal	3W
 Barnabás Bakos	3m
@@ -63,7 +63,7 @@ Barnabas Mwesiga	3EFǪ
 Barnabás Nagy	3EF
 Barnabas Nawangwe	3Wr
 Barnabás Peák	3EĬ
-Barnabás Rácz	3EFǭ
+Barnabás Rácz	3EF
 Barnabás Réti	3a
 Barnabás Rohonyi	3a
 Barnabas Rutto	3E
@@ -74,11 +74,11 @@ Barnabas Sobor	3EF
 Barnabás Steinmetz	3E
 Barnabás Szabó Sipos	3a
 Barnabás Szőllős	3E
-Barnabás Sztipánovics	3CEFǮ
+Barnabás Sztipánovics	3CEF
 Barnabás Timon	3a
 Barnabás Tornyi	3CEF
 Barnabás Tóth	3EFad
-Barnabás Trunkó	3Wǳ
+Barnabás Trunkó	3W
 Barnabás Varga	2EFǮ
 Barnabás Vári	3EF
 Barnabás Vas	3EĬ
@@ -92,7 +92,7 @@ Barnabé Brisson	3WcftǼ
 Barnabé Couilloud	3E
 Barnabé Delarze	3ES
 Barnabé Farmian Durosoy	3W
-Barnabe Googe	3WǵǼ
+Barnabe Googe	3WǼ
 Barnabé Guimard|Gilles-Barnabé Guimard	3r
 Barnabe Jolicoeur	3Eī
 Barnabé Laye	3WĔ
@@ -125,10 +125,10 @@ Barnaby Rogerson	3ě
 Barnaby Ruhe	3p
 Barnaby Thompson	3d
 Barnaby Williams	3EFǥ
-Barnacle	3Ȅ
+Barnacle	3ȁ
 Barnacle Boi	3Dm
 Barna Csányi	3E
-Barnadas	3ȅ
+Barnadas	3Ȃ
 Barna da Siena	3pǼ
 Barna Deák	3p
 Barna Dobos	3C
@@ -156,36 +156,36 @@ Barna Papucsek	3EF
 Barna Pély	3m
 Barna Putics	3E
 Barna Radványi	3ǳ
-Barnard	3Ȅ
+Barnard	3ȁ
 Barnard D. Burks	3cy
 Barnard Gregory	3a
 Robert Hughes|Barnard Hughes	1EFNWamĪǶ
-Barnardiston	3Ȅ
+Barnardiston	3ȁ
 Barnard Smith	3ct
 Barna Saha	3cl
 Barna Sipkay	3W
 Barna Szénássy	3ct
 Barna Tóth	3EF
-Barnatt	3Ȅ
-Barnaud	3Ȇ
+Barnatt	3ȁ
+Barnaud	3ȃ
 Barna von Sartory	3rs
 Barna-Zsolt Akacsos	3E
-Barnbrook	3Ȅ
-Barndt	3Ȃ
+Barnbrook	3ȁ
+Barndt	3ǿ
 Barne Pernot	3EF
-Barner	3Ȃ
+Barner	3ǿ
 Barner Hyldegaard Andersen	3W
-Barnert	3Ȃ
-Barnes	3Ȃ
+Barnert	3ǿ
+Barnes	3ǿ
 Barnes Milam	3EĪ
 Barnes Murphy	3E
-Barnes Osei	3EFǪǯ
+Barnes Osei	3EFǪ
 Barnes Wallis	2cǽ
-Barnet	3Ȅ
+Barnet	3ȁ
 Barnet Kellman	3ad
 Barnet Licht	3hm
 Barnet Phillips	3Wc
-Barnett	3Ȅ
+Barnett	3ȁ
 Barnette Miller	3W
 Barnett Freedman	3p
 Barnett Newman	2s
@@ -195,7 +195,7 @@ Barnett Samuel Marks	3p
 Barnett Slepian	3Ĕ
 Barnett Stross	3Ĕ
 Barnet Woolf	3cy
-Barney	3ȄȊ
+Barney	3ȁȇ
 Barney Aaron	3EU
 Barney Ales	3m
 Barney Allen	3EF
@@ -344,14 +344,14 @@ Barney Winder	3E
 Barney Wolfe	3EĮ
 Barney Wood	3E
 Barney Zeitz	3ps
-Barnfather	3Ȅ
-Barnhart	3Ȅ
-Barni	3Ȅ
+Barnfather	3ȁ
+Barnhart	3ȁ
+Barni	3ȁ
 Barni Ahmed Qaasim	3d
-Barnick	3Ȃ
-Barnickel	3Ȃ
+Barnick	3ǿ
+Barnickel	3ǿ
 Barnie Boonzaaier	3E
-Barnier	3Ȇ
+Barnier	3ȃ
 Barni Hamar	3m
 Barnim Regalica	3Wě
 Barnim von Zeuner	3ĝ
@@ -365,12 +365,12 @@ Barnor Bright Egir	3EFǪ
 Barns	3p
 Barns Courtney	3m
 Barnsley Albert	3EN
-Barnstorf	3Ȃ
+Barnstorf	3ǿ
 Barnstorm	36m
 Barnt	3m
 Barn the Spoon	3W
 Barnum Brown	2cy
 Barnwell R. Legge	3ĝ
-Barnych	3ȇ
+Barnych	3Ȅ
 Barny Du Plessis	3E
 Barny Murphy	3amu

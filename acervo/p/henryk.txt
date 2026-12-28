@@ -28,7 +28,7 @@ Henryk Antczak	3EV
 Henryk Antoni Stattler	3s
 Henry Kapkiai	3Eī
 Henry Kaplan	3dĔ
-Henryk Apostel	3CEFǯ
+Henryk Apostel	3CEF
 Henry Kapteyn	3c
 Henryk Arctowski	2Qc
 Henry Karjalainen	3E
@@ -53,8 +53,8 @@ Henry Kayll	3E
 Henryka Żelska	3Om
 Henryk Bąk	3ad
 Henryk Balbierz	3cy
-Henryk Balk	3Wǵ
-Henryk Bałuszyński	3CEFǮ
+Henryk Balk	3W
+Henryk Bałuszyński	3CEF
 Henryk Baran	2CEFWm
 Henryk Baranowski	3ap
 Henryk Barczyński|Henoch Barczyński	3p
@@ -67,7 +67,7 @@ Henryk Batowski	3ě
 Henryk Beck	3WĔ
 Henryk Bednarski	3Eě
 Henryk Bem	3EPc
-Henryk Bereska	3Wǵ
+Henryk Bereska	3W
 Henryk Bereza	3W
 Henryk Berlewi	3p
 Henryk Beyer	3EK
@@ -193,7 +193,7 @@ Henry Kenny	1E
 Henry Keppel	3W
 Henry Kernan	3ad
 Henry Kerr	3E
-Henry Kessler	3EFĮǬǭ
+Henry Kessler	3EFĮǬ
 Henry Kett	3W
 Henry Kettlewell	3E
 Henry Keupper	3EĮ
@@ -281,7 +281,7 @@ Henryk Henrykowski	3m
 Henryk Herbstreit	3EF
 Henryk Herdzin	3Oam
 Henryk Herszfinkiel	3c
-Henryk Hewelt	3Wsǵ
+Henryk Hewelt	3Ws
 Henryk Higier	3Ĕ
 Henryk Hilarowicz	3Ĕ
 Henryk Hirszel	3p
@@ -310,7 +310,7 @@ Henry Killigrew	3W
 Henry Killilea	3EĮ
 Henry Kimball Hadley	3hm
 Henry Kimbro	3EĮ
-Henry King	1WadhmǵǶ
+Henry King	1Wadhm
 Henry Kingham	3EF
 Henry Kingi	3a
 Henry Kingsbury	3mĨ
@@ -328,15 +328,14 @@ Henry Kirke White	3Wǵ
 Henry Kirkwood	3Ep
 Henry Kirui	3Eī
 Henry Kirwa	3Eī
-Henry Kisekka	3EFǪǮ
+Henry Kisekka	3EFǪ
 Henry Kissinger	1W
 Henry Kistemaeckers	3W
 Henry Kitchell Webster	3W
 Henryk Ittar	3r
-Henrique IV, o Justo|Henryk IV Probus, Duke of Wrocław	2Wǵ
 Henryk Iwaniec	3ctǽ
 Henryk Iwaniszewski	3c
-Henryk Jabłoński	2Wěǵ
+Henryk Jabłoński	2Wě
 Henryk Jachimowski	3W
 Henryk Jackowski-Nostitz	3p
 Henryk Jagodziński	3ES
@@ -352,7 +351,7 @@ Henryk Jarczyk	3Ĕ
 Henryk Jarecki	3hm
 Henryk Jarosz	3EKr
 Henry Jarzynski|Henryk Jarzyński	3m
-Henryk Jasiczek	3Wǵ
+Henryk Jasiczek	3W
 Henryk Jaskuła	3EQ
 Henryk Jastrzembski	3p
 Henryk Jaszczewski	3r
@@ -481,7 +480,7 @@ Henryk Machajewski	3cě
 Henryk Machalica	3a
 Henryk Machalski	3c
 Henryk Maciąg	3Eī
-Henryk Maculewicz	3CEFǭ
+Henryk Maculewicz	3CEF
 Henryk Mądrawski	3p
 Henryk Magnuski	3c
 Henryk Majcherek	3a
@@ -502,7 +501,7 @@ Henryk Marconi|Enrico Marconi	3r
 Henryk Marek	1E
 Henryk Marian Rek	3E
 Henryk Marszałek	3c
-Henryk Martyna	3EFǮ
+Henryk Martyna	3EF
 Henryk Maruszczyk	3a
 Henryk Marx	3n
 Henryk Maurycy Sandig	3r
@@ -512,7 +511,7 @@ Henryk Meisel	3cy
 Henryk Melcer-Szczawiński	3hmĨ
 Henryk Mercik	3r
 Henryk Merczyng	3cě
-Henryk Merzbach	3Wǵ
+Henryk Merzbach	3W
 Henryk Michalewski	3ct
 Henryk Michał Kamieński	3fě
 Henryk Mikolasch	3p
@@ -742,7 +741,7 @@ Henryk Szamota	3E
 Henryk Szapiel	3EX
 Henryk Szaro	3d
 Henryk Szarski	3cy
-Henryk Szczepański	3CEFǯ
+Henryk Szczepański	3CEF
 Henryk Szczurzyński	3EFg
 Henryk Szczygliński	3p
 Henryk Szelęgiewicz	3cy
@@ -801,7 +800,7 @@ Henryk Wardach	3EK
 Henryk Wars	3hmēĨ
 Henryk Wasiak	3EU
 Henryk Wasilewski	3Eī
-Henryk Wawrowski	3EFǭ
+Henryk Wawrowski	3EF
 Henryk Wereszycki	3ě
 Henryk Wernic	3W
 Henryk Weyssenhoff	3p
@@ -845,7 +844,7 @@ Henryk Zaremba	3r
 Henryk Żarski	3W
 Henryk Zasławski	3W
 Henryk Zatyka	3EU
-Henryk Zbierzchowski	3Wǵ
+Henryk Zbierzchowski	3W
 Henryk Zegadlo	3ps
 Henryk Zięba	3s
 Henryk Zielazek	3E

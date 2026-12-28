@@ -24,7 +24,7 @@ Hans van Coninxloo	3p
 Hans van Dalsum|Johannes van Dalsum	3ET
 Hans van de Bovenkamp	3rs
 Hans Vandecandelaere	3W
-Hans van de Haar	3CEFǩǮ
+Hans van de Haar	3CEFǩ
 Hans Vandekerckhove	3p
 Hans van den Ban	3s
 Hans van den Berg	3a
@@ -43,7 +43,7 @@ Hans van der Grinten	3W
 Hans van der Ham	3ps
 Hans van der Heide	3m
 Hans van der Heijde	3W
-Hans van der Hoek	3EFǩǭ
+Hans van der Hoek	3EFǩ
 Hans van der Horst	3Wp
 Hans van der Kop	3W
 Hans van der Laan|Dom van der Laan	3r
@@ -134,7 +134,7 @@ Hans Venneker	3EFgǩ
 Hans Vent	3p
 Hans Verbeek	3cr
 Hans Vercauter	3d
-Hans Verèl	3CEFǩǭ
+Hans Verèl	3CEFǩ
 Hans Vergoed	3E
 Hans Verhagen	3EFWdpǩǵ
 Hans Verhagen de Stomme	3p
@@ -155,7 +155,7 @@ Hans Vetter	3EX
 Hans Victor Clausen	3ě
 Hans Victor von Unruh	3r
 Hans Vietzke	3Wd
-Hans Viggo Jensen|Viggo Jensen	3CEFĬǮ
+Hans Viggo Jensen|Viggo Jensen	3CEFĬ
 Hans Westergaard|Hans Viggo Westergaard	3p
 Hans Viksten	3Wps
 Hans Viktor Larsson	3m
@@ -248,7 +248,7 @@ Hans von Haberer	3Ĕ
 Hans von Haebler	3W
 Hans von Haeften	3ĝ
 Hans von Halban	3c
-Hans von Hammerstein-Equord|Hans Hammerstein	3Wǵ
+Hans von Hammerstein-Equord|Hans Hammerstein	3W
 Hans von Hayek	3p
 Hans von Hebra|Hans Hebra	3Ĕ
 Hans von Held	3W
@@ -312,7 +312,6 @@ Hans von Rudolphi	3m
 Hans von Salmuth	2ǽ
 Hans von Saltzwedel	3W
 Hans von Savoyen	3rs
-Hans von Schack	3ǹ
 Hans von Scheel	3ě
 Hans von Schenitz	3r
 Hans von Schoenebeck	3c
@@ -341,7 +340,7 @@ Hans Von Waltheym	3W
 Hans Joachim von Wartenberg|Hans von Wartenberg	3c
 Hans von Weber|Hans Weber	1W
 Hans von Wodtke	3E
-Hans von Wolzogen	3Wmǵ
+Hans von Wolzogen	3Wm
 Hans von Worms	3s
 Hans von Zedlitz	3a
 Hans von Zwiedineck-Südenhorst	3ě

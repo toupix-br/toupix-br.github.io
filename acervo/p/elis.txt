@@ -1,6 +1,6 @@
-Elis	3ȏ
+Elis	3Ȍ
 Elisa Toffoli|Elisa	2Ē
-Elisa	2ķǴȎȏ
+Elisa	3ķȋȌ
 Elisa Aaltola	3f
 Élisa Adam-Boisgontier	3W
 Elisa Agbaglah	3a
@@ -42,7 +42,7 @@ Elisabel Delgado	3E
 Elisa Beni	3W
 Elisa Berg	3a
 Elisa Bertino	3cl
-Elisabet	3ȏ
+Elisabet	3Ȍ
 Elisabeta Abrudeanu	3EG
 Elisabeta Anghel	3Eī
 Elisabeta Bǎbeanu	3E
@@ -99,8 +99,8 @@ Elisabet Gelabert Echániz	3a
 Elisabet Gunnarsdottir	3CEFj
 Elisabet Gustafson	3E
 Elisabet Gustafsson	3d
-Elisabeth	2ȂȊȍȏ
-Elisabetha	3ȏ
+Elisabeth	2ǿȇȊȌ
+Elisabetha	3Ȍ
 Elisabeth Aanje	3W
 Elisabeth Aasen	3ě
 Elisabeth Abegg	2ě
@@ -217,7 +217,7 @@ Elisabeth Bodenmüller	3W
 Elisabeth Boer	3ě
 Elisabeth Böhm	3ar
 Elisabeth Boisen	3m
-Elisabeth Bol-Smit	3Wpǵ
+Elisabeth Bol-Smit	3Wp
 Elisabeth Bonetsmüller	3Eī
 Elisabeth Borchardt	3W
 Elisabeth Borchers	3WĴǵ
@@ -260,7 +260,7 @@ Elisabeth Büchle	3W
 Elisabeth Büchsel	3p
 Elisabeth Buck	3W
 Élisabeth Buffet	3a
-Elisabeth Bungeneers	3aǴ
+Elisabeth Bungeneers	3a
 Elisabeth Bunge-Wargau	3p
 Elisabeth Bürde	3Om
 Élisabeth Burnod	3W
@@ -422,10 +422,10 @@ Elisabeth Engstler	3m
 Elisabeth Epp	3a
 Elisabeth Epstein	3p
 Élisabeth Ercy	3a
-Elisabeth Erdmann-Macke	3WpǴ
+Elisabeth Erdmann-Macke	3Wp
 Elisabeth Erikson	3Oam
 Elisabeth Erm	3Ǵ
-Elisabet Hermodsson	3Wmǵ
+Elisabet Hermodsson	3Wm
 Bep Rietveld|Elisabeth Eskes-Rietveld	3p
 Elisabeth Esterl	3Eĭ
 Elisabeth Ettlinger	3c
@@ -813,7 +813,7 @@ Elisabeth Lord	3m
 Elisabeth Lothon	3p
 Élisabeth-Louise Vigée-Le Brun|Élisabeth Vigée Le Brun	1W
 Elisabeth Lovisa Schneijtz	3n
-Elisabeth Lucie Baeten	3aǳ
+Elisabeth Lucie Baeten	3a
 Elisabeth Lüderitz	3p
 Elisabeth Lukas	1Wě
 Elisabeth Lund Engebretsen	3cě
@@ -1153,7 +1153,7 @@ Elisabeth Soffé	3W
 Élisabeth Soligny	3n
 Élisabeth Sonrel	3p
 Elisabeth Sønstevold	3m
-Élisabeth-Sophie Chéron	2Wmpǵ
+Élisabeth-Sophie Chéron	2Wmp
 Elisabeth Sophie Dabelstein	3E
 Elisabeth Sørdal	3W
 Elisabeth Specht	3W
@@ -1267,7 +1267,7 @@ Elisabeth Vinkeles	3p
 Elisabeth Vitouch	3am
 Élisabeth Vogler	3d
 Elisabeth Voigt	3p
-Elisabeth Volkmann	3amǳ
+Elisabeth Volkmann	3am
 Elisabeth von Adlerflycht	3p
 Élisabeth Vonarburg	3Wǵ
 Elisabeth von Aspern-Buchmeier	3W
@@ -1416,7 +1416,7 @@ Elisabet Stavenow-Hidemark	3W
 Elisabet Stienstra	3s
 Elisabet Strid	3Oam
 Elisabet Svane	3W
-Elisabetta	3ȍ
+Elisabetta	3Ȋ
 Elisabetta Artuso	3Eī
 Elisabetta Balia	3a
 Elisabetta Barbato	3Om
@@ -1446,7 +1446,7 @@ Elisabetta Dessy	3ENǴ
 Elisabetta Durelli	3EG
 Elisabetta Erba	3cly
 Elisabetta Fanton	3EĬ
-Elisabetta Fantone	3WapǴ
+Elisabetta Fantone	3Wap
 Elisabetta Ferracini	3a
 Elisabetta Fiorentini	3W
 Elisabetta Fiorillo	3Om
@@ -1476,7 +1476,7 @@ Elisabetta Mijno	3E
 Elisabetta Moro	3EK
 Elisabetta Mosconi Contarini	3W
 Elisabetta Oddone	3OWm
-Elisabetta Oliviero	3EFjǤǭ
+Elisabetta Oliviero	3EFjǤ
 Elisabetta Pacella	3E
 Elisabetta Pandimiglio	3Wd
 Elisabetta Pasini	3EK
@@ -1511,14 +1511,14 @@ Elisabetta Stefanini	3E
 Elisabetta Strickland	3clt
 Elisabetta Tassinari	3EK
 Elisabetta Terabust	3n
-Elisabetta Tona	3EFjǤǭ
+Elisabetta Tona	3EFjǤ
 Elisabetta Torlasco	3a
 Elisabetta Trebbiani	3W
 Elisabetta Vandi	3E
 Elisabetta Vernier	3W
 Elisabetta Vezzani	3am
 Elisabetta Viarengo Miniotti	3p
-Elisabetta Vignotto	3EFjǤǮ
+Elisabetta Vignotto	3EFjǤ
 Elisabetta Virgili	3a
 Elisabetta Viviani	3amp
 Elisabetta Wu	3a
@@ -1529,7 +1529,7 @@ Elisabet van Randenborgh	3W
 Elisabet Wentz-Janacek	3m
 Elisa Beuger	3a
 Elisa Beuter	3Wa
-Eli Sabiá	3ģǟǭ
+Eli Sabiá	3ģǟ
 Elisa Biagini	3Wǵ
 Élisa Blanc	3o
 Elisa Blanchi	3E
@@ -1557,7 +1557,7 @@ Elisa Cabello	3EG
 Elisa Caffont	3E
 Elisa Calsi	3EG
 Elisa Camahort	3W
-Elisa Camporese	3EFjǤǯ
+Elisa Camporese	3EFjǤ
 Elisa Canepa	3E
 Elisa Capdevila	3p
 Elisa Carareto	3w
@@ -1614,7 +1614,7 @@ Elisa de Lamartine	3Wps
 Elisa Delaye-Fuchs	3m
 Elisa del Estal Mateu|Eli del Estal	3EFjǦ
 Elisa Del Genio	3a
-Elisa De Marco	3Wǲ
+Elisa De Marco	3W
 Elisa de Ménerville	3W
 Élisa de Mirbel	3W
 Elisa de Paiva Curado	3W
@@ -1717,7 +1717,6 @@ Elisa Ikonen	3EFj
 Elisa Innocenti	3E
 Elisa Iorio	3EG
 Elisaios Giannidis	3ct
-Elisa Isoardi	3Ǵ
 Elisa Izaurralde	3cy
 Elisa Järvelä	3m
 Elisa Järvi	3mĨ
@@ -1809,7 +1808,7 @@ Elisa Montés	3a
 Elisa Montessori	3p
 Élisa Morin	3W
 Elisa Mörzinger	3E
-Elisa Mouliaá	3aǴ
+Elisa Mouliaá	3a
 Elisa M. Petenatti	3cly
 Elisa Mújica	3Wǵ
 Elisa Müller	3EFjǣ
@@ -1952,7 +1951,7 @@ Elisa Tartler	3E
 Elisa Tasca	3Ǵ
 Elisa Tavárez	3m
 Elisa Templari	3EK
-Elisa Tenaud	3aǴ
+Elisa Tenaud	3a
 Elisa Thiemann	3a
 Elisa Tigerholm	3ps
 Elisa Togut	3EV
@@ -2011,7 +2010,7 @@ Elisavet Spathari	3c
 Elisavet Teltsidou	3E
 Elisavet Terpou	3E
 Elizabeth Zachariadou|Elisavet Zachariadou	3ě
-Elísa Viðarsdóttir	3EFjǭ
+Elísa Viðarsdóttir	3EFj
 Elisa Victoria	3W
 Elisa Villa	3cy
 Elisa Villebrun	3W
@@ -2051,7 +2050,7 @@ Elis Carlsson	3ps
 Eli Scarpati	3m
 Eliscer Elliott	3Wp
 Eli Schenkel	3E
-Elischer	3Ȃȇ
+Elischer	3ǿȄ
 Elis Chiewitz	3mp
 Eli Shaynfeld|Eli Schonfeld	3f
 Eli's Chosen Six	3Ā
@@ -2061,8 +2060,8 @@ Eli Scott	3EK
 Elis Dafydd	3W
 Elis Doksani	3EF
 Elis Duncker	3Om
-Elise	3ȏ
-Elisea	3ȍ
+Elise	3Ȍ
+Elisea	3Ȋ
 Elise Addis	3EFjǬ
 Elise Afetse	3EK
 Elise Ahonen	3E
@@ -2147,12 +2146,12 @@ Elise De Vliegher	3a
 Elise d'Hont	3s
 Elise Dosenheimer	3W
 Élise Duboquet	3E
-Élisée	3ȍ
+Élisée	3Ȋ
 Elisèe Assui	3EK
 Elise Eberle	3a
 Elisée Bouny	3cy
 Elisée Cavaillon	3p
-Elise Ecklund	3mǲ
+Elise Ecklund	3m
 Élisée Domercq	3E
 Elise Egseth	3E
 Elise Einarsdotter	3mĀĨ
@@ -2213,11 +2212,11 @@ Elise Hofmann	3cly
 Elise Holst	3a
 Elise Hoomans	3ad
 Elise Huffer	3E
-Elise Hughes	3EFjǮ
+Elise Hughes	3EFj
 Elise Huillery	3ě
 Elise Hunziker	3p
 Elise Hwasser	3a
-Elisei	3ȁ
+Elisei	3Ǿ
 Elis Eiler	3EFj
 Elise Ingvarsson	3W
 Elise Ippolito	3p
@@ -2236,7 +2235,6 @@ Elis Ekholm	3EF
 Elise Kibler	3a
 Elise Konstantin-Hansen	3Wp
 Elise Kosegarten	3p
-Elise Kreuzberger	3Ǵ
 Elise Krieghoff	3EFjǬ
 Elise Krings	3m
 Elise Krinitz	3W
@@ -2244,7 +2242,7 @@ Elise Kristine Kjørboe Lund	3W
 Elise Kutscherra DeNys	3Om
 Elise Lamb	3ad
 Elise Langenoja	3a
-Élise Larnicol	3aǳ
+Élise Larnicol	3a
 Elise Lasser	3Eī
 Elise Last	3W
 Élise Laurillard-Fallot	3W
@@ -2291,7 +2289,7 @@ Elise Mercur	3r
 Elise Metsanurk	3a
 Elise Miller-Hooks	3cl
 Élise Moisson-Desroches	3p
-Élise Moreau	3Wǵ
+Élise Moreau	3W
 Elise Muller	3Wm
 Elise Næss Olsen	3EN
 Elisenda Fábregas	3mĨ
@@ -2311,7 +2309,7 @@ Elise Neal	2aǷ
 Elise Nees von Esenbeck	3p
 Elise Ng	3E
 Elise Norwood	3E
-Eliseo	3ȍ
+Eliseo	3Ȋ
 Eliseo Alberto	3Wǵ
 Eliseo Alonso	3W
 Eliseo Álvarez	3EFWdǨǭ
@@ -2325,7 +2323,7 @@ Eliseo Bayo	3W
 Eliseo Bertolasi	3cd
 Eliseo Bordoni Posse	3W
 Eliseo Branca	3E
-Eliseo Brown	3EFĦǮ
+Eliseo Brown	3EFĦ
 Elise O'Byrne-White	3E
 Eliseo Calenzio	3Wǵ
 Eliseo Cantón	3Ĕ
@@ -2350,7 +2348,7 @@ Eliseo Gutiérrez	3a
 Eliseo Herrera	3m
 Eliseo Herrero	3a
 Eliseo H. Fernández Vidal	3cy
-Eliseo Insfrán	3CEFǫǮ
+Eliseo Insfrán	3CEFǫ
 Eliseo Izquierdo	3W
 Eliseo J. Pérez-Stable	3c
 Eliseo Lodi	3EFǤ
@@ -2373,7 +2371,7 @@ Eliseo Payán	3ĝ
 Eliseo Pinedo López	3m
 Eliseo Pontremoli	3W
 Eliseo Prado	2CEFĦǘǮ
-Eliseo Quintanilla	3EFǫǯ
+Eliseo Quintanilla	3EFǫ
 Eliseo Rivero	3EFǨǭ
 Élise Orliac	3p
 Eliseo Roberto Colón Zayas	3c
@@ -2477,7 +2475,7 @@ Elise Trouw	3mĀ
 Élise Trynkler	3Eī
 Élise Turcotte	3WĴǵ
 Eliseu|Elisha	1EFėǝǞǭ
-Eliseu Antônio Vinagre Ferreira de Godoy|Elizeu Antônio Ferreira Vinagre Godoy	3BEģǟǭ
+Eliseu Antônio Vinagre Ferreira de Godoy|Elizeu Antônio Ferreira Vinagre Godoy	3BEģǟ
 Eliseu Carbó i Parals	3mĨ
 Eliseu Cassamá	3EFǪ
 Eliseu de Sousa Martins	3ĳ
@@ -2564,7 +2562,6 @@ Elisha C. Dick	3Ĕ
 Elisha Collier	3c
 Elisha Cook, Jr.	2aǶ
 Elisha Cooper	3WĴ
-Elisha Cuthbert	1Ǵ
 Elisha Ezra	3E
 Elisha Franklin Paxton	3ĝ
 Elisha Gallaudet	3s
@@ -2721,7 +2718,7 @@ Eliška Sonntagová	3EFj
 Eliška Šormová	3cy
 Eliška Soukupová	3a
 Eliška Staňková	3Eī
-Eliska Sursova	3aǴ
+Eliska Sursova	3a
 Eliška Švikruhová	3E
 Eliška Ticháčková	3ET
 Eliška Tomová	3clt
@@ -2763,7 +2760,7 @@ Elis Nova	3m
 Eli Snyder	3d
 Eli Snyman	3E
 Eli Sødal Rokstad	3W
-Elisofon	3Ȅ
+Elisofon	3ȁ
 Eliso Kakabadze	3EX
 Elis Olof Asklöv	3m
 Eli Sol Vallersnes	3W
@@ -2802,7 +2799,7 @@ Elissa Huber	3Om
 Elissa J. Chesler	3cy
 Elissa Knight	3aǷ
 Elissa Landi	3WaǷ
-Élissalde	3Ȇ
+Élissalde	3ȃ
 Elissa L. Newport	3ě
 Elissa Mailänder Koslov	3c
 Elissa Mäkiniemi	2r
@@ -2820,7 +2817,7 @@ Elissa Wundersitz	3EĬ
 Elis Schenson	3c
 Elisse Boyd	3m
 Elis Segerlund	3p
-Elisse Joson	3amǴ
+Elisse Joson	3am
 Elis Selin	3W
 Elis Sella	3am
 Elis Sidenbladh	3c
@@ -2832,7 +2829,7 @@ Elis Strömgren	3c
 Elis Suryani	3W
 Elis Svärd	3Eĭ
 Elis Svensson	3p
-Eliste	3ȇ
+Eliste	3Ȅ
 Eli Steele	3Wd
 Eli Steen	3a
 Eli Stok	3f
@@ -2840,7 +2837,7 @@ Eli Storbekken	3m
 Elis Torhall	3E
 Eli Stowers	3EĪ
 Eli Strand	3EĪ
-Elistvere	3ȇ
+Elistvere	3Ȅ
 Eli Suarez	3m
 Eli Sudbrack	3bp
 Eli Sukunda	3E

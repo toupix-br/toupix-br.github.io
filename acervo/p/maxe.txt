@@ -3,9 +3,9 @@ Max Eastley	3m
 Max Eastman	2Wǵ
 Max Eaves	3E
 Max Eberhardt	3E
-Max Eberl	3EFǓǣǭ
+Max Eberl	3EFǓǣ
 Max Ebersberger	3p
-Max Ebong	3EFǯ
+Max Ebong	3EF
 Max E. Chacana	3cy
 Max Eckard	3a
 Max Eckert-Greifendorff	3c
@@ -25,7 +25,7 @@ Max Eglan|Max Eglau	3p
 Max Egon Thiel	3cy
 Max Eham	3hm
 Max E. H. Grütter	3cy
-Max Ehmer	3EFǣǯ
+Max Ehmer	3EFǣ
 Max Ehrhardt	3r
 Max Ehrich	3amǶ
 Max Ehrlich	3Wad
@@ -92,7 +92,7 @@ Maxence Danet-Fauvel	3aǴ
 Maxence Derrien	3EFǢ
 Maxence Dussère	3mē
 Maxence Fermine	3W
-Maxence Flachez	3CEFǢǭ
+Maxence Flachez	3CEFǢ
 Maxence Forcellini	3cy
 Maxence Gérard	3cy
 Maxence Giboudot	3Eĭ
@@ -114,7 +114,7 @@ Maxence Pécatte	3Eī
 Maxence Perrin	3a
 Maxence Prévot	3EFgǢ
 Maxence Renoud	3EF
-Maxence Rivera	3EFǢǯ
+Maxence Rivera	3EFǢ
 Maxence Tual	3a
 Maxence Van der Meersch	3W
 Maxence Voiseux	3d
@@ -133,7 +133,7 @@ Max Engelke	3a
 Max Engman	3ě
 Maxen Hook	3EĪ
 Maxen Kapo	3EFǢ
-Maxent	3ȍ
+Maxent	3Ȋ
 Maxentia of Beauvais	3ė
 Magêncio|Maxentius	1Ęǻ
 Maxentius of Aquileia	3W
@@ -144,7 +144,7 @@ Max Erich Nicola	1p
 Max Eriksen	3Eī
 Maxim Maksimovich Erlanger|Max Erlanger	3m
 Max Ermers	3Wr
-Max Ernst	1WsĔǵ
+Max Ernst	1WsĔ
 Max Ernst Haefeli	3r
 Max Ernst Mayer	3f
 Max Ernst Peukert	3cy
@@ -171,7 +171,6 @@ Max Euwe	1EWctǽ
 Max Evans	1EW
 Max Ewald	3E
 Max Ewing	3Wm
-Maxey	3Ȋ
 Maxey Holmes	3EF
 Max Eyth	3Wǵ
 Maxey Whitehead	3a

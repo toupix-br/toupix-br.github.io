@@ -9,24 +9,24 @@ A Model Life	3SrĔ
 A Modern Affair	3fāĎ
 A Modern Ananias	3f
 A Modern Casanova	3f
-A Modern Cinderella	3fƌ
+A Modern Cinderella	3f
 A Modern Coed	3f
 A Modern Dubarry	3f
 A Modern Enoch Arden	3f
-A Modern Hero	3fƌ
+A Modern Hero	3f
 A Modern Highwayman	3f
-A Modern Magdalen	3fƌ
+A Modern Magdalen	3f
 A Modern Man	3fĄ
 A Modern Marriage	3f
 A Modern Monte Cristo	3f
-A Modern Musketeer	3fƌ
+A Modern Musketeer	3fƇ
 A Modern Olympia	3q
 A Modern Rip	3f
-A Modern Salome	3fďƌ
+A Modern Salome	3fď
 A Modern Sherlock	3f
 A Modern Snare	3f
 A Modern Story	3f
-A Modern Thelma	3fƌ
+A Modern Thelma	3f
 A Modern Twain Story: The Prince and the Pauper|The Prince and the Pauper: The Movie	3făĊď
 A Modern Utopia	3l
 A Modern Yakuza: The Code of the Lawless	3ċ
@@ -43,12 +43,12 @@ Sovereign Ritual of Amoghapāśa|Amoghapāśakalparāja Sūtra	3l
 A mohácsi vész	3făĊ
 A Mohawk's Way	3f
 A Moira de Silves	3o
-Amok	1efgjlpĀāĄďƏ
+Amok	1efgjlpĀāĄďƊ
 A Móka	3J
 Amoklauf	3ftā
 Amokrane	3p
 Amolação Interrompida|Interrupted Whetting	3q
-Amoled	3ƅ
+Amoled	3ƀ
 Amoli	3f
 A Moment	3fā
 A Momentary Shooting Star	3Ą
@@ -68,7 +68,7 @@ A Moment of True Feeling	3l
 A Moment of Weakness	3fĀ
 Nae Meori Sogui Jiugae|A Moment to Remember	2fă
 A Mom for Christmas	3fĈ
-Amo Milano	3Ɔ
+Amo Milano	3Ɓ
 Amon	3ep
 Amona	3e
 A Monadologia|Monadology	2l
@@ -88,11 +88,11 @@ Among Others	3lęĚ
 Among Ravens	3fĄ
 Amongst Friends	3fā
 Amongst the Shadows	3Ą
-Amongst the Waves	3żƀ
+Amongst the Waves	3ź
 Among the Barons	3lĚ
 Among the Believers	3fĄ
-Among the Betrayed	3lĚƒ
-Among the Brave	3lĚƒ
+Among the Betrayed	3lĚƍ
+Among the Brave	3lĚƍ
 Among the Cinders	3fĀ
 Among the Clouds	3fă
 Among the Daughters	3l
@@ -101,30 +101,30 @@ Among the Dust of Thieves	3fĄ
 Among the Elves	3fā
 Among the Enemy	3lĚ
 Among the Fellow Countrymen	3āĊ
-Among the Free	3lĚƒ
+Among the Free	3lĚƍ
 Among the Great Apes with Michelle Yeoh	3fă
-Among the Heavens	3gjƏ
-Among the Hidden	3lĚƒ
-Among the Impostors	3lĚƒ
-Among the Irish Fisher Folk	3fƌ
-Among the Living	2ftĄƌ
-Among the Missing	3fƌ
+Among the Heavens	3gjƊ
+Among the Hidden	3lĚƍ
+Among the Impostors	3lĚƍ
+Among the Irish Fisher Folk	3f
+Among the Living	2ftĄ
+Among the Missing	3f
 Among the Mourners	3f
 Among the Sheets	3fă
 Among the Sierra Nevada, California	3q
-Among the Sleep	2gjĆĜƎƏƑ
-Among the Walking Dead	3Ɔ
+Among the Sleep	2gjĆĜƉƊƌ
+Among the Walking Dead	3Ɓ
 Among the Waves in the Sky	3Ą
 Among Those Present	3f
-Among Trees	3gjƏ
-Among Us	1SdfĄĜƎ
+Among Trees	3gjƊ
+Among Us	1SdfĄĜƉ
 Among Us 2	3gj
-Among Us 3D: VR	3gjĜƏ
-Among Us Story: On Guard	3gjąƎƏ
+Among Us 3D: VR	3gjĜƊ
+Among Us Story: On Guard	3gjąƉƊ
 Among Vultures	2fč
 Among Wolves	2fĀĄč
 A Monkey in Winter	3l
-A Monkey's Tale	3fƍ
+A Monkey's Tale	3fƈ
 A Monk's Voice	3ă
 A Monk With a Beguine	3q
 Amo non amo	3fĂ
@@ -133,11 +133,11 @@ A Monster and a Half	3fĊ
 A Monster at Christmas	3ę
 Sete Minutos Depois da Meia-Noite|A Monster Calls	2flĄďę
 A Monster Christmas	3Ĉ
-Um monstro em Paris|A Monster in Paris	2fƍ
+Um monstro em Paris|A Monster in Paris	2fƈ
 A Monster In The Swamp	3ă
-A Monster Like Me	2ƀ
+A Monster Like Me	2ž
 A Monsterous Holiday	3Ą
-A Monster's Expedition	3gjąĜƎƏ
+A Monster's Expedition	3gjąĜƉƊ
 Amon Sur	3ĥ
 A Montanha da Coragem|Courage Mountain	3fāď
 A Montanha do Medo|Dread Mountain	3lę
@@ -163,14 +163,12 @@ Amor Aeternus	3o
 Amor a la Catalán	3SrĖ
 Amor a la española	3fĎ
 Amor a la medida	3fā
-Amor a la mexicana	3ž
 A Moral Conjugal	3fĄ
 Amor a mares	3ĄĊ
 Amor amargo	3SrĖ
-Amor a medias	3ſ
 Amor a mil	3SrĖ
-Amor Amor	2SfrĄƃ
-Amor, amor, amor	3ƀƇ
+Amor Amor	2SfrĄ
+Amor, amor, amor	3Ƃ
 Amor and Psyche	2q
 Amor animal	3Sr
 O Amor aos Vinte Anos|Love at Twenty	2fĊ
@@ -190,14 +188,13 @@ Amor, Casamentos e Outros Desastres|Love, Weddings & Other Disasters	3f
 Amor cautivo	3SrĖ
 Amor & Cia	3fāĊ
 Amorcito corazón	3SrĖ
-Amor Clandestino	3Ƈ
+Amor Clandestino	3Ƃ
 Amor.com	3bfĄ
 Amor com Amor Se Paga	3hr
-Amor completo	3Ƈ
+Amor completo	3Ƃ
 Amor comprado	3Sr
 Amor contadino	3o
 Amor da Árvore Divina|Love of the Divine Tree	3Sr
-Amor D'Água Fresca	3ž
 Amor da Minha Vida|Benefits with Friends	3Srĉ
 O Amor das Três Laranjas|The Love for Three Oranges	3o
 O Amor Dá Trabalho	3bfĊ
@@ -206,7 +203,7 @@ Amor de Abril	3SrĖ
 Amor de Barrio	3SrĖ
 Amor de Carnaval	3SrĖ
 O Amor de Catarina|The Love of Catarina	3bfĄ
-Amor de Chocolate	3Ƅ
+Amor de Chocolate	3ſ
 Amor de hombre	3fāĊ
 Amor de la calle	3f
 Amor del bueno	3SrĖ
@@ -227,7 +224,7 @@ Amor dividido	3SrĖ
 Amor do norte	3f
 O Amor do Soldado	3Ę
 Amor d'un ombra e gelosia d'un'aura	3o
-Amore 1	3Ɔ
+Amore 1	3Ɓ
 Amore 14	3făĎ
 Amore a dispetto	3o
 Amore aguzza l'ingegno	3o
@@ -239,18 +236,18 @@ Amor e Anarquia|Love and Anarchy	2fĀĂ
 Amore a prima vista	3fāĊ
 Amore a suon di tamburo	3o
 Amore a suo tempo	3o
-Amor e Beijos|Love and Kisses	3fĊƌ
+Amor e Beijos|Love and Kisses	3fĊ
 Amore carne	3Ą
 O Amor É Cego|Shallow Hal	2ăĎ
-Amor... e Cervejas|What! No Beer?	3fƌ
+Amor... e Cervejas|What! No Beer?	3f
 Amore che vieni	3fă
 Amore con la S maiuscola	3făĊ
 Amore contadino	3o
 Amore da Senno	3o
 Amor e Dedinhos de Pé|Love and Tiny Toes	3fāď
-Amore di contrabbando	3Ƈ
+Amore di contrabbando	3Ƃ
 Amore di principe	3f
-Amore disonesto	3Ɔ
+Amore disonesto	3Ɓ
 Amor e Dor|Vampire	2q
 Amor e dover	3o
 Amore e chiacchiere|Love and Chatter	3fĊ
@@ -283,7 +280,7 @@ O Amor é Lindo ... Porque Sim!	3fĄ
 Amore liquido	3fă
 Amor e medo	3l
 Amor em Fuga|Love on the Run	2fĂ
-Amore Mio	2SrĄĊĕƇ
+Amore Mio	2SrĄĊĕƂ
 Amor em Macau|Love In Macau	3fă
 Amor em Quatro Atos	3Srĉ
 Amor em Sampa	3bfĄ
@@ -347,7 +344,7 @@ Amor fatal	3f
 Amor fatale	3o
 Amor Fati	3Srĕ
 A Morgadinha dos Canaviais	2Sflrď
-Amor Gitano	2SrĖŤſƇ
+Amor Gitano	2SrĖŤŽƂ
 Amor hoi!	3fĎ
 Amor holt sich nasse Füße	3ĂĊ
 Amori elementari	3fĄĊ
@@ -360,7 +357,7 @@ Amorina	3f
 Um Amor Inevitável|When Harry Met Sally	1fĀĈĊĎ
 Amor ingegnoso	3o
 Amori pericolosi	3fĊ
-Amori stupidi	3Ɔ
+Amori stupidi	3Ɓ
 Amor i telefonen	3fĊ
 Amor latino	3SrĖ
 Amor letra por letra	3făĊ
@@ -369,16 +366,16 @@ Amor Líquido|Liquid Love	3l
 Amor Livre|L'eau a la bouche	3fĊ
 Amor Maior	3Sr
 Amor Maldito	3bfĀ
-Amor Mal Resolvido	3Ƅ
+Amor Mal Resolvido	3ſ
 O Amor Mata|Doppelganger	3ftāĊ
 Amor, Mentiras y video	3Sr
 Amor mío	2ScrĖ
-Amor Mío, ¿Qué Me Has Hecho?	3Ƈ
+Amor Mío, ¿Qué Me Has Hecho?	3Ƃ
 Amor Mío Yo Te Amo	3Sr
-A Mormon Maid	3fƌ
+A Mormon Maid	3fƇ
 Amor muto	3o
 O Amor Natural	2flāď
-A Morning Alarm	3fƌ
+A Morning Alarm	3f
 A Morning Bath	3f
 A Morning of a Landed Proprietor	3l
 A Morning of Six Weeks	3f
@@ -393,8 +390,8 @@ A Moroccan Affair	3fĊ
 Amorosa presenza	3o
 As Amorosas|The Amorous Ones	3f
 Amorosa visione	3l
-Amorous	3gjƏ
-The Amorous Adventures of Moll Flanders|Moll Flanders	3fĊƌ
+Amorous	3gjƊ
+The Amorous Adventures of Moll Flanders|Moll Flanders	3fĊƇ
 The Amorous Corporal	3fĊ
 The Amorous Flea	3u
 The Amorous Headmaster	3fĂĊď
@@ -403,7 +400,7 @@ The Amorous Judge	3o
 The Amorous Lotus Pan	2fāď
 The Amorous Milkman	3ĂĊ
 The Amorous Prawn	3fĊ
-Amorous Professor Cherry	3gjƏ
+Amorous Professor Cherry	3gjƊ
 Amorous Woman	3ā
 An Amorous Woman of Tang Dynasty	3Āċ
 Amor para Três	3bfĎ
@@ -413,10 +410,10 @@ Amor perdido	3f
 Amor Perfeito	3hr
 Amor, Plástico e Barulho|Love, Plastic and Noise	3bfĄ
 Amor Possível|Possible Love	2f
-Amor prohibido	2SfrďĖž
-Amor Puro	3Ƈ
-Amor Quédate	3Ƈ
-Amor Que Não Sai	3Ƅ
+Amor prohibido	2SfrďĖż
+Amor Puro	3Ƃ
+Amor Quédate	3Ƃ
+Amor Que Não Sai	3ſ
 Amor real	2Sr
 Amor rende sagace	3o
 Amor sacro e amor profano|Sacred and Profane Love	2q
@@ -459,22 +456,22 @@ A Morte de Luís XIV|The Death of Louis XIV	3fĄ
 A Morte de Ofélia	3Ę
 A Morte de Robin Hood|The Death of Robin Hood	2fďđ
 A Morte de Sócrates|The Death of Socrates	1q
-A Morte de uma Ilusão|A Medal for Benny	3fƌ
+A Morte de uma Ilusão|A Medal for Benny	3fƇ
 A Morte de um Apicultor	3l
 A morte do caixeiro viajante|Death of a Salesman	1l
-A Morte do Superman|The Death of Superman	3fƍ
+A Morte do Superman|The Death of Superman	3fƈ
 A Morte e a Morte de Quincas Berro d'Água|The Two Deaths of Quincas Wateryell	3lě
 A Morte e o Lenhador|The Old Man and Death	3l
 A morte e o senador|Death and the Senator	3lĚ
-A Morte Espreita os Heróis|The Quick and the Dead	3fČƌ
+A Morte Espreita os Heróis|The Quick and the Dead	3fČ
 A Morte Eterna|Death's End	2lĚ
 A Morte jogando xadrez|Death playing chess	2q
 A Morte no Calvário	3Ę
 A Morte Transparente|Runnin' After Love	3bf
-A Mortician's Tale	3gjąƏƑ
+A Mortician's Tale	3gjąƊƌ
 A Mort la mort!	3ā
 A mort l'arbitre	3fĀ
-Amor Toda Hora	3Ƅ
+Amor Toda Hora	3ſ
 Amor Traiçoeiro|Deceitful Love	3Sr
 Amor tra le vendemmie	3o
 Amor tutto vince	3o
@@ -523,10 +520,10 @@ A Mother	3Ą
 A Mother Apart	3f
 A Mother Betrayed	3Ą
 A Mother Brings Her Son to be Shot	3fĄ
-A Mother of Men	3fƌ
+A Mother of Men	3f
 A Mother Returns	3f
 A Mother's Atonement	3f
-A Mother's Confession	3fƌ
+A Mother's Confession	3f
 A Mother's Devotion	3f
 A Mother's Dream	3ă
 A Mother's Duty	3q
@@ -538,7 +535,7 @@ A Mother's Prayer	3f
 A Mother's Rage	3f
 A Mother's Reckoning	3l
 A Mother's Requiem	3o
-A Mother's Secret	3fƌ
+A Mother's Secret	3f
 A Mother's Sin	3f
 A Mother’s Son	3Sr
 A Mother's Story	3fĄ
@@ -575,7 +572,7 @@ A Mouthful of Sky	3Sr
 A Mouthful of Tongues	3Ě
 A Moveable Feast	2l
 A Move of a White Queen	3fĂ
-A Movie	3fƌ
+A Movie	3f
 A Movie and Breakfast	3fĂ
-A movie of eggs	3fƍ
+A movie of eggs	3fƈ
 A Movie with Catherine Deneuve	3fĄĊ

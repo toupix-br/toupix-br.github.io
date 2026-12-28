@@ -1,8 +1,8 @@
 The Take	3ċ
-Take	3mȃ
+Take	3mȀ
 Take 5	3m
 Take a Daytrip	3m
-Takeaki	3ȋ
+Takeaki	3Ȉ
 Takeaki Amezawa	3EĬ
 Takeaki Ayabe	3EĬ
 Takeaki Daimon	3W
@@ -24,9 +24,9 @@ Takeaki Yamazaki	3EĮ
 Takeaki Yoshida	3a
 Takeaki Yuhara	3EFgǬ
 Takeatsu Nashimoto	3a
-Takeba	3ȃ
-Takebayashi	3ȃ
-Takebe	3ȃ
+Takeba	3Ȁ
+Takebayashi	3Ȁ
+Takebe	3Ȁ
 Takebe Ayatari	3Wpǵ
 Takebe Itaru	3cy
 Takebe Katahiro	3ct
@@ -43,7 +43,7 @@ Takeda Kenzō	3cft
 Takeda Nobukado	3p
 Takeda Shingen	3ct
 Takeda Tomohiro	3W
-Takefumi	3ȋ
+Takefumi	3Ȉ
 Takefumi Aida	3Wr
 Takefumi Amano	3EĮ
 Takefumi Anryo	3Eī
@@ -56,7 +56,7 @@ Takefumi Miyamoto	3EĮ
 Takefumi Nojima	3W
 Takefumi Otani	3EFǬ
 Takefumi Sakata	3EU
-Takefumi Sasaki	3EFǬǮ
+Takefumi Sasaki	3EFǬ
 Takefumi Toda	3f
 Takefumi Tokoro	3f
 Takefumi Toma	2EFǬǭ
@@ -64,15 +64,14 @@ Takefumi Tsutsui	3d
 Takefumi Yumihara	3a
 Takefusa Kubo	2ǯ
 Takegorō Ebina	3E
-Takehana	3ȃ
-Takehara	3ȃ
+Takehana	3Ȁ
+Takehara	3Ȁ
 Takehara Pistol	3am
 Takehara Shunchōsai	3p
 Takehara Shunsensai	3p
-Takeharu	3ȋ
+Takeharu	3Ȉ
 Takeharu Asō	3E
 Takeharu Hayakawa	3m
-Takeharu Higashiwada	3Ǵ
 Takeharu Ishimoto	3muĨ
 Takeharu Katagiri	3W
 Takeharu Katō	3EĮ
@@ -85,8 +84,8 @@ Takehide Maeda	3EP
 Takehide Nakatani	2E
 Takehide Nishio	3E
 Takehide Satō	3EĮ
-Takehiko	3ȋ
-Takehiko Aoki	3EFǬǯ
+Takehiko	3Ȉ
+Takehiko Aoki	3EFǬ
 Takehiko Bessho	3EĮ
 Takehiko Chibana	3EK
 Takehiko Daikoku	3f
@@ -154,7 +153,7 @@ Takehiko Yagi	3c
 Takehiko Yamazaki	3a
 Takehiko Yanagi	3E
 Takehiko Yoshimura	3ě
-Takehiro	3ȋ
+Takehiro	3Ȉ
 Takehiro Arihara	3W
 Takehiro Deki	3Eī
 Takehiro Donoue	3EĮ
@@ -172,7 +171,7 @@ Takehiro Irokawa	3W
 Takehiro Ishii	3EĮ
 Takehiro Ishikawa	3EĪĮ
 Takehiro Itō	3d
-Takehiro Iwagiri	3EFǬǯ
+Takehiro Iwagiri	3EFǬ
 Takehiro Jizōdō	3a
 Takehiro Kanakubo	3E
 Takehiro Kanata	3mķ
@@ -193,7 +192,7 @@ Takehiro Kubo	3ES
 Takehiro Miura	3E
 Takehiro Mizutani	3EĬ
 Takehiro Morita	3a
-Takehiro Murahama	3EMUǰ
+Takehiro Murahama	3EMU
 Takehiro Murata	3a
 Takehiro Murozono	3a
 Takehiro Nakajima	3Wdm
@@ -215,7 +214,7 @@ Takehiro Urao	3a
 Takehiro Watanabe	3E
 Takehiro Yamamoto	3EP
 Takehiro Yamamura	3Edǰ
-Takehisa	3ȃȋ
+Takehisa	3ȀȈ
 Takehisa Fukumoto	3W
 Takehisa Hirose	3a
 Takehisa Honda	3m
@@ -258,9 +257,9 @@ Takeichirō Hirai	3m
 Takeichi Takei	3cy
 Takeichi Tsugawa	3W
 Take Ionescu	2W
-Takeishi	3ȃ
+Takeishi	3Ȁ
 Take It Easy Hospital	3m
-Takeji	3ȋ
+Takeji	3Ȉ
 Takeji Asano	3p
 Takeji Asasaka	3E
 Takeji Fujishima|Fujishima Takeji	3p
@@ -269,7 +268,7 @@ Takeji Hiratsuka	3W
 Takeji Miyake	3W
 Takeji Nakano	3EĮ
 Takeji Nara	3ĝ
-Takejirō	3ȋ
+Takejirō	3Ȉ
 Takejirō Hayashi	3p
 Takejirō Katō	3EU
 Takejirō Kikkawa	3a
@@ -289,12 +288,12 @@ Takeki Nakamura	3a
 Takeki Osatake	3ě
 Takeki Ōwada	3W
 Takeki Shōnaka	3EK
-Takeko	3ȋ
+Takeko	3Ȉ
 Takeko Aragaki	3EK
 Takeko Hagimoto	3W
 Takeko Kujō	3W
 Takeko Okita	3W
-Takekoshi	3ȃ
+Takekoshi	3Ȁ
 Takekoshi Yosaburō	3ě
 Takekuni Hirayoshi	3m
 Takekuni Ikeda	3r
@@ -309,14 +308,14 @@ Takemachi	3W
 Takema Fukatsu	3cy
 Takemaru Abiko	3W
 Takemaru Wakaki	3E
-Takemasa	3ȃ
+Takemasa	3Ȁ
 Takemasa Miyake	3m
 Takemasa Okuyama	3E
 Takemasa Osada	3cy
 Takema Takatō	3W
 Takematsu Okada|Okada Takematsu	3c
 Takematsu Shindō	3s
-Takemi	3aǴȃ
+Takemi	3aǴȀ
 Takemichi Nakano	3E
 Takemi Fujii	3a
 Takemi Hirohara	3m
@@ -341,17 +340,17 @@ Takemiya Masaki	3E
 Takemoto Gidayū	3Wm
 Takemoto Sadayama	3EĮ
 Takemune Ogawa	3EV
-Takemura	3ȃ
+Takemura	3Ȁ
 Takemura Kakusō	3W
 Takemura Shinji	3mĩ
 Takemura Shōrei	3p
-Takenaga	3ȃ
+Takenaga	3Ȁ
 Takena Nagao	3d
 Taken by Cars	3m
 Taken by Trees	3m
 Taken Days	3mċČ
 Takenibeia Toromon	3E
-Takeno	3ȃ
+Takeno	3Ȁ
 Takénobu	3m
 Takenobu Igarashi	3s
 Takenobu Mitsuyoshi	3am
@@ -361,7 +360,7 @@ Takenobu Watanabe	3Wr
 Takenobu Yoshitarō	3c
 Takenokado Ikadai	3W
 Takenoko	3W
-Takenori	3ȋ
+Takenori	3Ȉ
 Takenori Akagi	3EK
 Takenori Andō	3r
 Takenori Daita	3EĮ
@@ -374,7 +373,7 @@ Takenori Higuma	3W
 Takenori Hiraishi	3Eĭ
 Takenori Imura	3E
 Takenori Inoki	3ě
-Takenori Ito	3EMaǰ
+Takenori Ito	3EMa
 Takenori Kaneko	3a
 Takenori Kawagoe	3EFǬ
 Takenori Kumekawa	3EK
@@ -399,7 +398,7 @@ Takenosuke Sakakura	3r
 Takenosuke Tatsui	3r
 Takenouchi Magohachi	3p
 Takenouchi Tanzō	3ct
-Takeo	3mħȋ
+Takeo	3mħȈ
 Takeo Abe	3m
 Takeo Adachi	3p
 Takeo Akuta	3EĮ
@@ -422,7 +421,7 @@ Takeo Harada	2CEFǬǯ
 Takeo Hatae	3r
 Takeo Hatanaka	3c
 Takeo Hattori	3EĮ
-Takeo Hayanami	3Eǰ
+Takeo Hayanami	3E
 Takeo Hayashi	3c
 Takeo Higuchi	3c
 Takeo Hiradōri	3p
@@ -440,7 +439,7 @@ Takeo Ishii	3EmĮ
 Takeo Isobe	3EĮ
 Takeo Ito	2Eacmy
 Takeo Iwasaki	3f
-Takeoka	3ȃ
+Takeoka	3Ȁ
 Takeo Kajiwara	3E
 Takeo Kakunaga	3cy
 Takeo Kamachi	3E
@@ -557,7 +556,7 @@ Takeo Yoshimoto	3EU
 Takeo Yoshinari	3EĮ
 Takeo Yoshizawa	3EĮ
 Takera Narita	3s
-Takerō	3ȋ
+Takerō	3Ȉ
 Takero Doi	3ě
 Takerō Kitano	3EU
 Takerō Kominami	3W
@@ -565,7 +564,7 @@ Takero Okajima	3EĮ
 Takerō Sekijima	3m
 Takerō Terasaki	3EĬ
 Takerō Yamabe	3c
-Takeru	2EUmȋ
+Takeru	2EUmȈ
 Takeru Akazawa	3c
 Takeru Amano	3p
 Takeru Amine Kataise	3E
@@ -624,7 +623,7 @@ Takeru Yoshizawa	3E
 Takeru Yuzuki	3ET
 Takesaburo Bando	3a
 Takesada Matsutani	3ps
-Takesaki	3ȃ
+Takesaki	3Ȁ
 Takēs Chr. Antōniou	3W
 Takēs Chr. Tsonidēs	3Wě
 Takesha Meshé Kizart	3Om
@@ -638,7 +637,7 @@ Takeshi Akiyama	2EaĪĮ
 Takeshi Amemiya	3ě
 Takeshi Andō	3EKs
 Takeshi A. Ohsawa	3cy
-Takeshi Aoi	3EFǬǭ
+Takeshi Aoi	3EFǬ
 Takeshi Aoki	2WǬǯ
 Takeshi Aono	3EaĮ
 Takeshi Arai	3EĮ
@@ -689,8 +688,8 @@ Takeshi Hayakawa	3act
 Takeshi Hayama	3m
 Takeshi Hayase	3EPĮ
 Takeshi Hayashi	3ap
-Takeshi Hayashino	3aǴ
-Takeshi Hibi	3EFǬǯ
+Takeshi Hayashino	3a
+Takeshi Hibi	3EFǬ
 Takeshi Hibino	3EĮ
 Takeshi Hidaka	2EmĮ
 Takeshi Higashide	3E
@@ -718,12 +717,12 @@ Takeshi Ikuta	3W
 Takeshi Inomata	3cmĀě
 Takeshi Inoue	2EFMUamǬǯ
 Takeshi Irokawa	3a
-Takeshi Iseki	3EFǬǯ
+Takeshi Iseki	3EFǬ
 Takeshi Ishihara	3W
 Takeshi Ishii	3EUcy
 Takeshi Ishikawa	3a
 Takeshi Isozaki	3Wm
-Takeshi Ito	2EFaěĮǬǭ
+Takeshi Ito	2EFaěĮǬ
 Takeshi Itoh	3m
 Takeshi Iwabuchi	3a
 Takeshi Iwamoto	3E
@@ -791,7 +790,7 @@ Takeshi Kusao	3am
 Takeshi Kuwabara	3a
 Takeshi Kuwahara	2EFǬǯ
 Takeshi Kuwata	3EĮ
-Takeshima	3ȃ
+Takeshima	3Ȁ
 Takeshi Mabuchi	3E
 Takeshi Maeda	3acy
 Takeshi Maekawa	3a
@@ -888,7 +887,7 @@ Takeshi Ogura	3a
 Takeshi Ohbayashi	3am
 Takeshi Ōhigashi	3E
 Takeshi Ōi	3hm
-Takeshi Ōiso	3Eǰ
+Takeshi Ōiso	3E
 Takeshi Ōjitani	3E
 Takeshi Oka	3c
 Takeshi Okada	2CǬǭ
@@ -907,11 +906,11 @@ Takeshi Ōta	3EmĮ
 Takeshi Oyamada	3E
 Takeshi Ozaki	3m
 Takeshi Rikio	3Eǰ
-Takeshirō	3ȋ
+Takeshirō	3Ȉ
 Takeshirō Kanokogi	3p
 Takeshirō Nakamura	3p
 Takeshi Sainen	3p
-Takeshi Saito	2EFcgtǬǮ
+Takeshi Saito	2EFcgtǬ
 Takeshi Sakai	3E
 Takeshi Sakamoto	3a
 Takeshi Sakon	3fě
@@ -946,7 +945,7 @@ Takeshi Shōsei	3E
 Takeshi Shudo	3W
 Takeshi So	3Eī
 Takeshi Sone	3d
-Takeshi Suda	3EFǬǯ
+Takeshi Suda	3EFǬ
 Takeshi Sudo	3a
 Takeshi Sugai	3c
 Takeshi Sugawara	3a
@@ -1046,7 +1045,7 @@ Takesi Watanabe	3ct
 Takēs Natsoulēs	3Wa
 Take Sone	3c
 Takēs Spetsiōtēs	3Wd
-Takesure Chinyama	3EFǪǮ
+Takesure Chinyama	3EFǪ
 Takesure Chiragwi	3C
 Takesure Zamar Ncube	3m
 Taketane Soma	3cy
@@ -1073,7 +1072,7 @@ Taketora	3a
 Taketora Anzai	3EĮ
 Taketora Morita	3a
 Taketo Satō	3d
-Taketoshi	3ȋ
+Taketoshi	3Ȉ
 Taketoshi Fujii	3m
 Taketoshi Gotoh	3EĮ
 Taketoshi Hibiya	3c
@@ -1089,7 +1088,7 @@ Taketoshi Yoshihara	3EĮ
 Taketo Tanaka	3a
 Taketsugu Iijima	3c
 Taketsugu Saruwatari	3Eī
-Taketsuru	3ȃ
+Taketsuru	3Ȁ
 Takeuchi Junko|Junko Takeuchi	2a
 Takeuchi Keishū	3p
 Takeuchi Kyūichi	3s
@@ -1098,8 +1097,8 @@ Seihō Takeuchi|Takeuchi Seihō	3p
 Takeuchi Shigeyo	3Ĕ
 Takeuchi Tachō	3p
 Take Uketa	3am
-Takewaka	3ȃ
-Takewaki	3ȃ
+Takewaka	3Ȁ
+Takewaki	3Ȁ
 Takeya Hiroshi	3Ĕ
 Takeya Mizugaki	3EMU
 Takeya Nakamura	3EaĮ
@@ -1109,7 +1108,7 @@ Takeyasu Hirono	3EM
 Takeyasu Kimura	3ě
 Takeyasu Nankumo	3a
 Take Yokouchi	3m
-Takeyoshi	3ȋ
+Takeyoshi	3Ȉ
 Takeyoshi Kiori	3EĮ
 Takeyoshi Komatsu	3a
 Takeyo Shimura	3W
@@ -1119,7 +1118,7 @@ Takeyoshi Omino	3EĮ
 Takeyoshi Tanaka	3r
 Takeyoshi Tochimoto	3cy
 Takeyo Tsukamoto	3c
-Takeyuki	3ȋ
+Takeyuki	3Ȉ
 Takeyuki Akagi	3EU
 Takeyuki Funado	3a
 Takeyuki Hida	3ct
@@ -1132,8 +1131,8 @@ Takeyuki Suzuki	3EaĮ
 Takeyuki Tanaka	3W
 Takeyuki Yoshikawa	3EFgǬ
 Takeyuki Yue	3am
-Takezawa	3ȃ
-Takezō	3ȋ
+Takezawa	3Ȁ
+Takezō	3Ȉ
 Takezō Ayanobori	3E
 Takezō Kaneko	3f
 Takezō Koike	3a

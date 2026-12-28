@@ -34,7 +34,7 @@ Saicho	2f
 Saichon Konjen	3Eī
 Sai Chun Tang	3cy
 Saicy Aguila	3a
-Said	3mĚȏ
+Said	3mĚȌ
 Saida Abouba	3W
 Saïda Akherraze	3EFjǢ
 Saïda Akil	3m
@@ -68,12 +68,12 @@ Saïd Aghassaiy	3dm
 Saida Gunba	2Eī
 Saida Hagi-Dirie Herzi	3W
 Saidah Belo-Osagie	3aǳ
-Saidah Jules	3aǴ
+Saidah Jules	3a
 Saidah Kamarudin	3aǴ
 Said Ahmad	3W
 Said Ahmed El-Ashry	3EU
 Said Ahmed Mohamed	3W
-Said Ahmed Said	3EFǤǪǮ
+Said Ahmed Said	3EFǤǪ
 Said Ahmed Shah	3E
 Saïda Hossini	3cy
 Saida Imanzadeh	3Wě
@@ -106,11 +106,11 @@ Said Al-Khatry	3E
 Saïd Allik	3CEFǪ
 Said Al Muzayin	3Wǵ
 Said Al Rahbi	3EĬ
-Said Al-Ruzaiqi	3EFǬǮ
+Said Al-Ruzaiqi	3EFǬ
 Said Al-Shiemy	3d
 Said Al-Sobakhi	3EF
 Saïd Amadis	3a
-Saïd Amara	3CEFǢǪǮ
+Saïd Amara	3CEFǢǪ
 Saida Menebhi	3Wǵǽ
 Saida Meneses	3Eī
 Said Ameri	3Eī
@@ -134,7 +134,7 @@ Saidash Mongush	3m
 Said Ashour	3Wc
 Saidasror Gulyamov	3c
 Sa’id as-Sawakin	3E
-Saidat Adegoke	3EFjǑǪǮ
+Saidat Adegoke	3EFjǑǪ
 Saïda Tekaya	3cly
 Saidati Kemigisha	3E
 Saidat Onanuga	3E
@@ -150,7 +150,7 @@ Saida Zunnunova	3W
 Säidä Zıyatdineva	3W
 Said az-Zahiri	3W
 Said Baduev	3Wǵ
-Saïd Bakari	3EFǢǪǯ
+Saïd Bakari	3EFǢǪ
 Said Bakkati	3EFǩ
 Said Baqiri	3Wmǵ
 Said Bayazid	3EFǬ
@@ -173,18 +173,18 @@ Saïd Benzemouri	3EF
 Saïd Berioui	3Eī
 Said Bey	3aǳ
 Saidbey Arsanov	3W
-Said bin Ahmad Al Busaidi	3Wǵ
+Said bin Ahmad Al Busaidi	3W
 Sa'id bin Ali bin Wahf Al-Qahtani	3W
 Sajdkhusejn Bitsirajev|Said Bitsirayev	3p
 Saïd Bogota	3a
 Saïd Bouamama	3ě
 Saïd Bouchouk	3EFǪ
 Saïd Boumazoughe	3am
-Saïd Boutahar	3EFǩǯ
+Saïd Boutahar	3EFǩ
 Saïd Boutajine	3W
 Saïd Boutaleb	3EFǪ
 Saidboy Sherboyev	3c
-Said Brahimi	3CEFǢǪǮ
+Said Brahimi	3CEFǢǪ
 Said Brahmi	3EFǪ
 Said Chakhkiyev	3Wǵ
 Said Chaku	3EU
@@ -203,7 +203,6 @@ Said Diabate	3EFǪ
 Said Dimayev	3hm
 Said Dowara	3Eī
 Said Durrah	3ǳ
-Saide	3Ȋ
 Saíde Buranadim Muaquique Atirmidi	3f
 Said Effendi	3m
 Saïdeh Pakravan	3W
@@ -234,9 +233,9 @@ Said Fazlagić	3EF
 Said Felício Ferreira	3ĳ
 Saïd Ferguène	3EFǪ
 Saïd Ferrad	3EFǢ
-Said Fettah	3EFǪǯ
+Said Fettah	3EFǪ
 Said Gabari|Seid Gebarî	3m
-Said Gabiev	3Wǵ
+Said Gabiev	3W
 Said Gafar Salih	3E
 Said Gafurov	3ě
 Said Gamidow	3E
@@ -305,7 +304,7 @@ Saidjamshid Jafarov	3EU
 Said Jedidi	3W
 Said Karimov	3cy
 Said Karimulla Khalili	3E
-Said Karmi	3Wǵ
+Said Karmi	3W
 Said Kelana	3a
 Said Khallaf	3d
 Said Khamis	3EFǪ
@@ -354,7 +353,7 @@ Said Mustafov	3E
 Said Mutabar	3E
 Said Muti	3muĒķ
 Said Nachid	3W
-Saïd Naciri	3adǳǶ
+Saïd Naciri	3adǶ
 Said Najafzade	3Eī
 Said Najati Sidki	3ckt
 Said Nasrallah	3EFgǬ
@@ -365,7 +364,7 @@ Said Nursî	2fǽ
 Saido Berahino	2EFǥǪǮ
 Saido Kurbanow|Saido Kurbanov	3ad
 SaiDorSi	3ǲ
-Saïdou Abatcha	3aǳ
+Saïdou Abatcha	3a
 Said Ouali	3EU
 Saidou Alioum	3EFǪ
 Saidou Bah	3EF
@@ -381,10 +380,10 @@ Saïdou Panandétiguiri	3EFǪ
 Saïdou Rouamba	3EĬ
 Saidou Sandaogo	3EFǪ
 Saïdou Sanfo	3EĬ
-Saïdou Simporé	3EFǪǭ
+Saïdou Simporé	3EFǪ
 Saïdou Sow	3EFǢǪǭ
 Saïdou Touré	3EF
-Saidov	3ȇ
+Saidov	3Ȅ
 Said Oveissi	3a
 Said Paulo Arges	3BCEǍ
 Said Peralta	3EFǫ
@@ -395,7 +394,7 @@ Said R. Al Shajibi	3cy
 Said Regragui	3Eī
 Said Reza Chavoshi	3Eī
 Sa’id Rijahi	3E
-Said Rokbi	3EFǪǮ
+Said Rokbi	3EFǪ
 Said Rouani	3EF
 Saidrum	3m
 Said Rustamov	3hm
@@ -438,7 +437,7 @@ Said the Whale	3m
 Saïd Tichiti	3m
 Saidt Mustafá	3EFgǫ
 Said Toual	3EFgǪ
-Saidu Adeshina	3EFǪǮ
+Saidu Adeshina	3EFǪ
 Saidu Ayodele Balogun	3ĝ
 Saidu Bah Kamara	3EFǪ
 Sa'idu Faru	3Wm
@@ -470,7 +469,7 @@ Saied Reza Ameli	3ě
 Saiee Manjrekar	3a
 Saiefeddine Ayari	3EU
 Saien Dilnoor Noorpuri	3W
-Saier	3Ȃ
+Saier	3ǿ
 Saif Adam	3m
 Saif Ahmad	3E
 Saif Aissaoui	3EK
@@ -493,7 +492,7 @@ Saif Bhatti	3W
 Saif bin Futtais	3E
 Saif Darwish	3EF
 Saifdine Chlaghmo	3EFǪ
-Saife Alami Bazza	3EFǦǯ
+Saife Alami Bazza	3EFǦ
 Saifeddine Bouhra	3EFǪ
 Saifeddine Helal	3m
 Saifeddine Kahlaoui	3EF
@@ -504,10 +503,10 @@ Saifeddine Trabelsi	3E
 Saifedean Ammous	3ě
 Saifedine Alekma	3E
 Saife Hassan	3ad
-Saif Eldin Ali Idris Farah|Saifeldin Masawi	3EFǪǯ
+Saif Eldin Ali Idris Farah|Saifeldin Masawi	3EFǪ
 Saif Elkoumy	3EM
 Saif Farghani	3Wǵ
-Saïf Ghezal	3CEFǪǭ
+Saïf Ghezal	3CEFǪ
 Saif Hassan	3E
 Saif Haydar	3EF
 Saif Hussain	3EFǬ
@@ -515,7 +514,7 @@ Saifi Chaudhry	3E
 Saif-i Sarai	3WǵǼ
 Saif Kerawala	3EFgǬ
 Saif Khalfan	3EFǬ
-Saif Khan	3aǴ
+Saif Khan	3a
 Saif Lazar	3EF
 Saif Mahmud	3E
 Saif Mohammed Al Bishr	3EFǬ
@@ -528,9 +527,9 @@ Saif Palanpuri	3W
 Saif Popov	3EFǬ
 Saif Rajab	3EF
 Saif Rashed	3EFgǬ
-Saif Rashid	3EFǬǮ
+Saif Rashid	3EFǬ
 Saif Saaeed Shaheen	2Eī
-Saif Salman	3EFǬǯ
+Saif Salman	3EFǬ
 Saif Samejo	3m
 Saif Suleiman	3EF
 Saifu	3d
@@ -546,7 +545,7 @@ Saiful Apek	3amǳ
 Saiful Azam Kashem	3d
 Saiful Azli bin Abdul Rahman	3E
 Saiful Bahri	3hm
-Saiful Bari Titu	3CEFǯ
+Saiful Bari Titu	3CEF
 Saiful bin Omar	3c
 Saif Ul Haque	3r
 Saiful Iskandar	3EF
@@ -559,7 +558,7 @@ Saifullah Akbar	3EF
 Saifullah Bangash	3E
 Saifullah Khan	3E
 Saifullah Mahmud Dulal	3W
-Saifullin	3ȇ
+Saifullin	3Ȅ
 Saiful Nizam Miswan	3EF
 Saiful Ridzuan Abdul Hamid	3a
 Saiful Ridzuwan Selamat	3EFǬ
@@ -575,21 +574,20 @@ Saige Ka'aha'aina-Torres	3EV
 Saigenji	3m
 Saige Ryan Campbell	3a
 Saignier	3EĬ
-SAIGO	3EUȃ
+SAIGO	3EUȀ
 Saigō Kazuyoshi	3E
 Saigon	3Rm
 Saigon Blue Rain	3m
 Saigon Kick	35m
 Saïguid Gadjiev|Saygid Gadzhiev	3E
-Sai Gundewar	3Ǵ
 Saigū no Nyōgo	3Wmǵ
 Saigusa Untai	3p
 Sai Gwa-Pau	3a
 Saigyō	2Wǵ
 Saihachirō Ono	3W
 Sai-Hong Dong	3cy
-Saihou Gassama	3EFǪǯ
-Saihou Jagne	3EFǪǮ
+Saihou Gassama	3EFǪ
+Saihou Jagne	3EFǪ
 Saihou Sarr	3EFǪ
 Sai Hsai Mao	3m
 Sai Htee Saing	3m
@@ -610,7 +608,7 @@ Saija Varjus	3m
 Sai Jayalakshmy Jayaram	3ET
 Saiji	3Wm
 Saiji Yakumo	3d
-Saijō	3ȃ
+Saijō	3Ȁ
 Saiju Kurup	3a
 Saiju Sreedharan	3d
 Saiju Titus	3E
@@ -636,7 +634,7 @@ Sai Kham Leik	3mĔ
 Saikhan Doldaev	3E
 Saikhan Shabikhanov	3E
 Saikhom Mirabai Chanu|Mirabai Chanu	2E
-Saiki	3mȃ
+Saiki	3mȀ
 Saiki Izumi	3EFǬ
 Saiki Masuda	3a
 Saiki Niino	3E
@@ -681,8 +679,8 @@ Saila Saari	3E
 Saila Seppo	3W
 Saila Susiluoto	3Wǵ
 Sailcat	3m
-Saile	3Ȃ
-Săileanu	3ȇ
+Saile	3ǿ
+Săileanu	3Ȅ
 Sailedra Dwivedi	3W
 Sailendra Narayana Ghosal	3W
 Sailendranath Dey	3p
@@ -691,9 +689,9 @@ Sailendranath Sircar	3W
 Sailendra Samantray	3a
 Sailen Ghosh	3WĴ
 Sailen Manna	3CEFǬǭ
-Sailer	3Ȃ
+Sailer	3ǿ
 Sailesh Dutt	3E
-Sailesh Gulabani	3aǴ
+Sailesh Gulabani	3a
 Sailesh Kolanu	3d
 Sailesh Kumar Bandopadhyay	3W
 Sailesh Sami	3EF
@@ -705,7 +703,7 @@ Saili Rane	3E
 Saille	3m
 Sai Lokur	3a
 Sailom Adi	3EU
-Sailor	3mȄ
+Sailor	3mȁ
 Sailor Art Thomas	3Eǰ
 Sailor Brinkley Cook	3Ǵ
 Sailor Brown	3CEFǙ
@@ -789,7 +787,7 @@ Saim Karakale	3a
 Saim Koca	3E
 Saim Kokona	3d
 Saimon	3BEǉ
-Saïmon Bouabré	3EFǢǯ
+Saïmon Bouabré	3EFǢ
 Saimondy	3Wm
 Saimone Taumoepeau	3E
 Saimone Vuatalevu	3m
@@ -820,7 +818,7 @@ Saindad Sand	3W
 Saindhavi	3m
 Sainey Jawo	3EV
 Sainey Njie	3EFǪ
-Sainey Nyassi	3EFǪǯ
+Sainey Nyassi	3EFǪ
 Sainey Sambou	3EFǪ
 Sainey Sanyang	3EFǪ
 Sainey Sissohore	3EFjǪ
@@ -832,12 +830,12 @@ Saini KM	3W
 Saini Lemamea	3E
 Sainimili Naivalu	3E
 Sainjargalyn Nyam-Ochir	2E
-Sainkho Namtchylak	3Wmǵ
+Sainkho Namtchylak	3Wm
 Sainkhuu Yura	3EFg
 Sainoj	3m
 Sa In-sang	3EĮ
-Sainsbury	3Ȅ
-Sainsère	3Ȇ
+Sainsbury	3ȁ
+Sainsère	3ȃ
 Saint	25mėįǲ
 Adalar|Saint Adolar	3ė
 Saint Aemilianus	3Ĕė
@@ -904,7 +902,6 @@ Saint Benjamin the Deacon and Martyr	3ėǻ
 Saint Berach	3ė
 Saint Berardo	3ė
 Saint Bernulf	3ė
-Bertoldo da Calábria|Saint Bertold	3ėǹ
 Bertulfo de Bobbio|Saint Bertulf of Bobbio	3ė
 Saint Bessus	3ėǻ
 Santa Bibiana|Saint Bibiana	3ǻ
@@ -1063,7 +1060,7 @@ Saint Fursey	3ė
 Saint Galene of Corinth	3ė
 São Galo|Saint Gall	2Wmė
 Saint Gallicanus	3ėǻ
-Saint-Gaudens	3Ȇ
+Saint-Gaudens	3ȃ
 Saint Gemolus	3ė
 Saint Genou	3ė
 Saint Gens	3ė
@@ -1120,7 +1117,7 @@ Saint Jhn	3Rm
 Saint John from Tourkolekas	3ė
 Saint John Honeywood	3W
 Saint-John Perse	1W
-Saint-Joseph Gadji-Celi|Gadji Celi	3EFmǪǯ
+Saint-Joseph Gadji-Celi|Gadji Celi	3EFmǪ
 Saint Josse	3ė
 São Judicael|Saint Judicael	3ė
 Santa Julita|Saint Julitta	3ėǻ
@@ -1133,7 +1130,7 @@ Saint Khairemon	3ė
 Saint Kinède	3ė
 Santo Kizito|Saint Kizito	3ė
 Saint Koppschuss	3ċ
-Saint-Lary	3Ȇ
+Saint-Lary	3ȃ
 Saint Lea	3ėǻ
 Saint Lee	3m
 Saint Leila	3ė
@@ -1183,13 +1180,13 @@ São Maurício|Saint Maurice	2ėǻ
 Saint Maurus|Maurus Remensis	3ǻ
 Saint Maxentia	3ė
 Saint-Maxime	3ė
-Saint-Maximin	3Ȇ
+Saint-Maximin	3ȃ
 Saint Médan	3ė
 Saint Médéric	3ė
 São Mercúrio|Saint Mercurius	2ėǻ
 Saint Mirin	3ė
 Saint Mitre	3ėǻ
-Saint-Mleux	3Ȇ
+Saint-Mleux	3ȃ
 Saint Modoald	3ė
 Saint Momble	3ė
 Saint Monitor	3ė
@@ -1233,7 +1230,7 @@ São Fanúrio|Saint Phanourios	3ė
 Saint Philon of Carpasia	3ǻ
 Saint Phnx	3m
 Saint Piatus	3ėǻ
-Saint-Pierre	3Ȇ
+Saint-Pierre	3ȃ
 São Pirmino|Saint Pirmin	3Wė
 Saint-Pol-Roux	2Wǵ
 Santa Pompeia|Saint Pompeia	3ė
@@ -1266,10 +1263,10 @@ Saint Roman of Nepi	3ė
 Santa Rosália|Saint Rosalia	2ė
 Saint Rubin	3ė
 Saint Rufinien	3ė
-The Saints	2mċǾ
+The Saints	2mċ
 Santa Sabina|Saint Sabina	3ėǻ
 Saint Sabinus	3ėǻ
-Saint-Saëns	3Ȇ
+Saint-Saëns	3ȃ
 Saint Saffold	3EKĪ
 Saint Sané	3ė
 Santa Sara Kali|Saint Sarah	2ėǻ
@@ -1347,7 +1344,7 @@ Saint Victor of Piacenza	3ė
 Saint Vigor	3ė
 Saint Vincent	3muķ
 Vincent de Digne|Saint Vincent of Digne	3ėǻ
-Saint Vitus	2mǿ
+Saint Vitus	2m
 Saint Vulbas	3ė
 Saint Vulfric	3ė
 Saint Vulgan	3ė
@@ -1358,13 +1355,13 @@ Saint Yon	3ė
 Saint Yousab El Abah	3Wė
 Déaddé Saint-Yves|Saint-Yves	3W
 Saint-Yves, l'Aîné|Saint-Yves	3p
-Saint-Yves	3Ȇ
+Saint-Yves	3ȃ
 Saint-Yves Bax	3m
 Saint Zoilus	3ėǻ
 Sainudeen Pattazhy	3cy
 Sainville	3a
 Sainyū Ichikawa	3a
-Sainz	3ȅ
+Sainz	3Ȃ
 Sain Zahoor	3m
 Saioa Agirre	3E
 Saioa Alkaiza	3Wm
@@ -1379,7 +1376,7 @@ Saioa Mitxelena Irazoki	3Wm
 Saioa Sancho	3E
 Saio Mokili	3CEFgǪ
 Sai On	3f
-Saionji	3ǲȃ
+Saionji	3ǲȀ
 Saionji Kintsune	3Wǵ
 Saionji Saneuji	3Wǵ
 Saionji Shōshi	3Wǵ
@@ -1443,7 +1440,7 @@ Sairusi Ravudi	3E
 Sairy Colón	3E
 Sai Sachdev	3EFǥ
 Sai Saici	3E
-Sai Sai Kham Leng	3amǴ
+Sai Sai Kham Leng	3am
 Sai Samhitha Chamarthi	3ET
 Saisamorn Lumyong	3cy
 Sai Sanjay	3EP
@@ -1459,11 +1456,11 @@ Saisu Minoru	3E
 Saiswaroopa Iyer	3W
 Saisyu Kusanagi	3E
 An Saita	3EV
-Saita	3ȃ
+Saita	3Ȁ
 Sai Takahashi	3mĀ
 Sait Akpınar	3c
-Sai Taku	3Wfǵ
-Sait Altınordu	3CEFǭ
+Sai Taku	3Wf
+Sait Altınordu	3CEF
 Sait Altun	3am
 Saitama Saishūheiki	3m
 Sai Tamhankar	3a
@@ -1510,14 +1507,14 @@ Saitō Setsudō	3f
 Saitō Shūho	3p
 Saitō Tokugen	3W
 Saitō Tsunemasa	3cy
-Saitov	3ȇ
+Saitov	3Ȅ
 Saitō Yakurō	3E
 Sait Özdemir	3EF
 Sait Selahattin Cihanoğlu	3EF
-Saitta	3ȁ
+Saitta	3Ǿ
 Sait Tlaxcalteco	3EF
 Sait Uçar	3m
-Saiu	3ȇ
+Saiu	3Ȅ
 Sai Uttejitha Rao Chukka	3E
 Sai van Wermeskerken	3EFǩǬ
 Sai'vion Jones	3EĪ
@@ -1539,6 +1536,6 @@ Saiyud Kerdphol	3ĝ
 Sài yuè jīn	3a
 Sai Yukino	3W
 Saiyuud Diwong	3W
-Saiz	3ȅ
-Saizescu	3ȇ
+Saiz	3Ȃ
+Saizescu	3Ȅ
 Saizo Saito	2gǬ

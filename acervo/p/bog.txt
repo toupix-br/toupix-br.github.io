@@ -1,32 +1,32 @@
-Boga	3ȇȏ
+Boga	3ȄȌ
 Bo Gabriel de Montgomery|Bo Gabriel Montgomery	3ě
-Bogachov	3ȇ
-Bogachyova	3ȇ
-Bogacki	3ȇ
-Bogado	3ȅ
-Bogaert	3ȉ
-Bogaerts	3ȉ
+Bogachov	3Ȅ
+Bogachyova	3Ȅ
+Bogacki	3Ȅ
+Bogado	3Ȃ
+Bogaert	3Ȇ
+Bogaerts	3Ȇ
 Bogalay Tint Aung	3dm
 Bogaletch Gebre	2cl
 Bo G. Andersson	1as
-Bogányi	3ȇ
+Bogányi	3Ȅ
 Bo Gao	3p
 Bo Gao Huang	3cy
-Bogár	3ȇ
-Bogarde	3Ȅȉ
-Bogárdi	3ȇ
+Bogár	3Ȅ
+Bogarde	3ȁȆ
+Bogárdi	3Ȅ
 Bogardus Snowden Cairns	3ĝ
 Bogart Co.	3m
-Bogataj	3ȇ
-Bogatec	3ȇ
-Bogatenko	3ȇ
-Bogatkin	3ȇ
-Bogatyrets	3ȇ
-Bogatyryov	3ȇ
-Bogatzky	3Ȃ
+Bogataj	3Ȅ
+Bogatec	3Ȅ
+Bogatenko	3Ȅ
+Bogatkin	3Ȅ
+Bogatyrets	3Ȅ
+Bogatyryov	3Ȅ
+Bogatzky	3ǿ
 Bô Gaultier de Kermoal	3a
-Bogdal	3Ȃȇ
-Bogdán	2ȇ
+Bogdal	3ǿȄ
+Bogdán	2Ȅ
 Bogdana Anisova|Bogdana Anisowa	3EV
 Bogdana Bratuž	3a
 Bogdana Carpenter	3W
@@ -45,7 +45,7 @@ Bogdan-Alexandru Stănescu	3W
 Bogdana Ligęza-Drwal	3s
 Bogdana Lukashevich	3E
 Bogdan Amaru	3W
-Bogdan Andone	3CEFǮ
+Bogdan Andone	3CEF
 Bogdan Anfinogenov	3m
 Bogdan Antonov Kuzmanov	3cy
 Bogdana Petrova	3m
@@ -112,7 +112,7 @@ Bogdan-Călin Enescu	3ct
 Bogdan Căuș	3W
 Bogdan Celichowski	3r
 Bogdan Chazan	3ě
-Bogdanchikov	3ȇ
+Bogdanchikov	3Ȅ
 Bogdan Chipirliu	3EF
 Bogdan Choczewski	3ct
 Bogdan Chorążuk	3Wmpǵ
@@ -155,7 +155,7 @@ Bogdan Doleżych	3cy
 Bogdan Dolha	3EF
 Bogdan Donenko	3E
 Bogdan Doroftei	3E
-Bogdan Dotchev	3EFǮ
+Bogdan Dotchev	3EF
 Bogdan Dowlasz	32m
 Bogdan Drăgoi	3ě
 Bogdan Dragus	3m
@@ -294,7 +294,7 @@ Bogdan Łazarkiewicz	3Ĕ
 Bogdan Lecyk	3EK
 Bogdan Leonte	3E
 Bogdan Lipski	3Eī
-Bogdan Lisevskiy	3ǲǳ
+Bogdan Lisevskiy	3ǳ
 Bogdan Lobodrov	3EFg
 Bogdan Lobonț	2CEFgǜǝ
 Bogdan Loebl	3Waǵ
@@ -335,7 +335,7 @@ Bogdan Mihăilescu	3E
 Bogdan Mihai Simion	3m
 Bogdan Mikhailovich Boyko	3W
 Bogdan Miklusz	3W
-Bogdan Milić	3EFǮ
+Bogdan Milić	3EF
 Bogdan Miličić	3EF
 Bogdan Milojevic	3a
 Bogdan Milošević	3EF
@@ -349,9 +349,9 @@ Bogdan Misiak	3EU
 Bogdan Miśkowiak	3Ĕ
 Bogdan Mitache	3EF
 Bogdan Mitov	3W
-Bogdan Mitrea	3EFǭ
+Bogdan Mitrea	3EF
 Bogdan Mizerski	3m
-Bogdan Mladenović	3EFǯ
+Bogdan Mladenović	3EF
 Bogdan Moga	3EFg
 Bogdan Morawski	3E
 Bogdan Moroșan	3E
@@ -383,21 +383,21 @@ Bogdan Onisimowicz	3m
 Bogdan Onuț	3EF
 Bogdan Oprea	3EF
 Bogdan Oreščanin	3ĝ
-Bogdanos	3ȇ
+Bogdanos	3Ȅ
 Bogdan Ostromęcki	3Wǵ
 Bogdan Oteliță	3EF
 Bogdanova Tetiana Ivanivna	3cly
 Bogdan Ovesyanin	3W
-Bogdanović	3ȇ
+Bogdanović	3Ȅ
 Bogdan Ovsyannikov	3EFg
-Bogdanowski	3ȇ
+Bogdanowski	3Ȅ
 Bogdan Palosz	3c
 Bogdan Pamuła	3EK
 Bogdan Vasile Panait|Bogdan Panait	3EF
 Bogdan Papierz	3E
 Bogdan Paprocki	3Om
 Bogdan Patelka	3Eī
-Bogdan Pătrașcu	3CEFǯ
+Bogdan Pătrașcu	3CEF
 Bogdan Pătruț	3c
 Bogdan Pavel	3ET
 Bogdan Pavlović	3p
@@ -414,7 +414,7 @@ Bogdan Pirc	3EF
 Bogdan Pirnau	3a
 Bogdan Pishchalnikov	3Eī
 Bogdan Pisz	3EF
-Bogdan Planić	3EFǭ
+Bogdan Planić	3EF
 Bogdan Podlesnik	3EX
 Bogdan Pogačnik	3Wa
 Bogdan Poniatowski	3ES
@@ -517,7 +517,7 @@ Bogdan Teodorescu	3W
 Bogdan Tereszczyński	3EF
 Bogdan Țîrdea	3ě
 Bogdan Tirnanić	3a
-Bogdan Țîru	3EFǭ
+Bogdan Țîru	3EF
 Bogdan Titla	3p
 Bogdan Titomir	33Dam
 Bogdan Todorov	3Wcp
@@ -544,8 +544,8 @@ Bogdan Uritescu	3a
 Bogdan Vandiak|Bohdan Vandiak	3p
 Bogdan Vashchenko	3EF
 Bogdan Vasile	3EF
-Bogdan Vaštšuk	3EFǯ
-Bogdan Vătăjelu	3EFǭ
+Bogdan Vaštšuk	3EF
+Bogdan Vătăjelu	3EF
 Bogdan Verdyan	3W
 Bogdan Vidojković	3Eī
 Bogdan Vidov	3EF
@@ -591,33 +591,33 @@ Bogdan Żurawski	3c
 Bogdan Żurowski	3EF
 Bogdan Zwijacz	3E
 Bogd Cã|Bogd Khan	2W
-Bogdís	3ȏ
+Bogdís	3Ȍ
 Boge Berg	3s
 Bo Geens	3EFg
-Bogensberger	3Ȃ
-Bogenschütz	3Ȃ
+Bogensberger	3ǿ
+Bogenschütz	3ǿ
 Bo Gentili	3W
 Bo Gentry	3m
-Böger	3Ȃ
+Böger	3ǿ
 Bo G. Erikson	3W
 Bo Gerle	3c
-Bogey	3ȏ
-Bugo|Bogga	3amȏ
+Bogey	3Ȍ
+Bugo|Bogga	3amȌ
 Bogga Bergström	3p
 Bogger Mushanga	3Eī
 Boggie	2m
-Boggiero	3ȁ
+Boggiero	3Ǿ
 The Boggs	3m
 Bo G Hall	1W
-Boghian	3ȇ
-Boghildur	3ȏ
+Boghian	3Ȅ
+Boghildur	3Ȍ
 Boghos Abajian	3hmĨ
 Boghos Ananian	3ě
 Boghos Bedros XI. Emanuelian	3f
 Boghos Gelalian	3mĨ
 Boghos Nubar	3Ğ
 Boghuma Kabisen Titanji	3cl
-Bogi	3mȏ
+Bogi	3mȌ
 Bogia Horska	3a
 Bogi Bonev	3m
 Bogić Bogićević	3CEFg
@@ -631,10 +631,10 @@ Bo Giertz	3W
 Bogi Gregersen	3EF
 Bogi Hammer	3E
 Bogi Hansen	3Wc
-Bogi Løkin	3EFǯ
+Bogi Løkin	3EF
 Bogi Olsen	3ES
 Bogi Petersen	3EF
-Bogislaus	3ȏ
+Bogislaus	3Ȍ
 Bogislav Konrad Krüger-Hansen	3Ĕ
 Bogislav Løffler	3s
 Bogislav Marković	3W
@@ -671,8 +671,8 @@ Boglarka Vida	3EFj
 Boglárka Weisz	3ě
 Boglár Tamás	3a
 Bogle	3m
-Bogler	3Ȃ
-Bogman	3ȉ
+Bogler	3ǿ
+Bogman	3Ȇ
 Bogna Bartosz	3Om
 Bogna Burska	3Wp
 Bogna Gniazdowska	3p
@@ -684,23 +684,23 @@ Bogna Kozera-Radomska	3ps
 Bogna Lewtak-Baczyńska	3mp
 Bogna Otto-Węgrzyn	3p
 Bogna Pogorzelska-Stronczak	3Ĕ
-Bognár	3ȇ
+Bognár	3Ȅ
 Bogna Sobiech	3E
 Bogna Sokorska	3Om
 Bogna Sworowska	3Ǵ
-Bogner	3Ȃ
+Bogner	3ǿ
 Bognessan Arsène Yé	3Ĕ
 Bo G. Nilsson	3W
 Bogoboj Atanacković	3Wǵ
-Bogoev	3ȇ
+Bogoev	3Ȅ
 Bogo Flander	3W
 Bogo Grafenauer	3ě
 Bogoi͡a Sapundzhiev	3r
 Bogo Jan	3E
 Bo Goldman	2W
-Bogolea	3ȇ
+Bogolea	3Ȅ
 Bogo Leskovic	3hm
-Bogolioubov|Bogolyubov	3ȇ
+Bogolioubov|Bogolyubov	3Ȅ
 Bogoljub Boba Jovanović	3p
 Bogoljub Dinić	3a
 Bogoljub Ilić	3ĝ
@@ -714,8 +714,8 @@ Bogoljub Stanković	3ct
 Bogoljub Sterijovski	3cy
 Bogolo Kenewendo	3ě
 Bogolyub Alexich	3c
-Bogomaz	3ȇ
-Bogomazov	3ȇ
+Bogomaz	3Ȅ
+Bogomazov	3Ȅ
 Bogomil	3W
 Bogomila Doljak Klarič|Bogomila Doljak	3s
 Bogomil Andreev	3a
@@ -759,8 +759,8 @@ Bogomir Veras	3a
 Bo-Göran Edling	3m
 Bo-Göran Ohlsson	3EF
 Bo Göranzon	3ct
-Bogorodsky	3ȇ
-Bogos	3ȇ
+Bogorodsky	3Ȅ
+Bogos	3Ȅ
 Bogosava Nikšić	3a
 Bogosav M. Soldatović	3cy
 Bogosav Perić	3E
@@ -768,18 +768,18 @@ Bogosav Vojinović	3p
 Bogosav Živković	3ps
 Boğos Çalgıcıoğlu	3a
 Bogoslav Malinowski	3E
-Bogoslavsky	3ȇ
+Bogoslavsky	3Ȅ
 Bogoslav Šulek	3Wcy
 Bogo Šramel	3E
 Bogo Teplý	3ě
-Bogović	3ȇ
-Bogoyavlensky	3ȇ
+Bogović	3Ȅ
+Bogoyavlensky	3Ȅ
 Bogoya Yurukov	3cy
 Bo Grahn	3Eī
 Bo Granath	3EP
 Bo Grandien	3W
 Bo Gräslund	3c
-Bogrea	3ȇ
+Bogrea	3Ȅ
 Bo Green Jensen	1W
 Bo Grefberg	3r
 Bo Grönquist	3r
@@ -790,7 +790,7 @@ Bo G. Sundström	3cy
 Bogucharski	3Wě
 Boguchwała Bramińska	3p
 Bogudes|Bogud	2ǻ
-Boguet	3Ȇ
+Boguet	3ȃ
 Bogumiła Bielas	3E
 Bogumiła Boba	3Ĕ
 Bogumiła Burda	3ě
@@ -859,14 +859,14 @@ Bogumir Doležal	3CEFNĬ
 Bogumir Eichler	3cy
 Bo Gunge	3m
 Bo Gunnar Liedberg	3c
-Bogunov	3ȇ
-Bogus	3ȇ
+Bogunov	3Ȅ
+Bogus	3Ȅ
 Bogus Ben Covington	3m
 Bogusflow	3m
-Boguski	3ȇ
+Boguski	3Ȅ
 Boguslav Kazimir Maskevich	3W
 Boguslav Kurlovich|Boguslav S. Kurlovich	3cy
-Boguslavsky	3ȇ
+Boguslavsky	3Ȅ
 Bogusława Czajecka	3cl
 Bogusława Czosnowska	3a
 Bogusława Czuprynówna	3a
@@ -905,7 +905,7 @@ Bogusław Butrymowicz	3Wǵ
 Bogusław Choina	3Ĕ
 Bogusław Choiński	3Wp
 Bogusław Chorąży	3c
-Bogusław Chrabota	3Wmǵ
+Bogusław Chrabota	3Wm
 Bogusław Cygan	3CEF
 Bogusław Cygler	3ě
 Bogusław Cyniak	3E
@@ -946,7 +946,7 @@ Bogusław Karbownicki	3EK
 Bogusław Kawecki	3EF
 Bogusław Kędzia	3c
 Bogusław Kędzierski	3p
-Bogusław Kierc	3Waǵ
+Bogusław Kierc	3Wa
 Boguslaw Klimczuk	3hmĀĨ
 Bogusław Klozik	3E
 Bogusław Kmiecik	3Eī
@@ -1005,7 +1005,7 @@ Bogusław Schäffer|Bogusław Schaeffer	3WmpĨ
 Bogusław Semotiuk	3a
 Bogusław Siwko	3a
 Bogusław Skawina	3m
-Bogusławski	3ȇ
+Bogusławski	3Ȅ
 Bogusław Skiba	3EF
 Bogusław Sobczuk	3a
 Bogusław Sobol	3W
@@ -1016,7 +1016,7 @@ Bogusław Stokowski	3a
 Bogusław Sujkowski	3W
 Bogusław Sygulski	3EX
 Bogusław Szpiech	3Eī
-Bogusław Szul-Skjöldkrona	3Wǵ
+Bogusław Szul-Skjöldkrona	3W
 Boguslaw Szwacz	3ps
 Bogusław Tadeusz Kopka	3ě
 Bogusław Tracz	3ě
@@ -1026,7 +1026,7 @@ Bogusław Wódka	3mĨ
 Bogusław Wolniak	3E
 Bogusław Wolniewicz	3f
 Bogusław Wołoszański	3ě
-Bogusław Wróblewski	3Wǵ
+Bogusław Wróblewski	3W
 Bogusław Wyparło	3EFg
 Bogusław Wyrobek	3m
 Bogusław Zieliński	3ě
@@ -1038,12 +1038,12 @@ Bo Gustafson	3r
 Bo Gustafsson	3Eěī
 Bo-Gustaf Westberg-Gren	3p
 Bo Gustavsson	3W
-Bogusz	3ȇ
+Bogusz	3Ȅ
 Bogusz Bilewski	3a
 Bogusz Paradowski	3E
 Bogusz Piliczewski	3EX
 Bogusz Rutkiewicz	3m
 Bogusz Salwiński	3s
-Boguță	3ȇ
+Boguță	3Ȅ
 Bogy	3EFǪ
-Bogza	3ȇ
+Bogza	3Ȅ

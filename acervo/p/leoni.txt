@@ -1,4 +1,4 @@
-Leoni	3ĩȁȏ
+Leoni	3ĩǾȌ
 Leonia Chmielnik	3s
 Leonia Gradstein	3W
 Leonią Nadelman|Leonia Janecka	3p
@@ -8,11 +8,11 @@ Leonia Wildowa|Leonia Wild	3mĨ
 Leoni Balzer	3E
 León Ibarra	3cy
 Léonice Huet	3E
-Léonicène	3Ȇ
-Leoniceno	3ȁ
+Léonicène	3ȃ
+Leoniceno	3Ǿ
 Leon Ichaso	3Wd
-Leonid|Leonid Berman	3pȊȏ
-Leonida	3ȇȍ
+Leonid|Leonid Berman	3pȇȌ
+Leonida	3ȄȊ
 Leonida Ardigò	3EFǤ
 Leonida Balanovskaya	3m
 Leonid Abalkin	2ěǽ
@@ -35,7 +35,7 @@ Leonida Gichevska	3E
 Leonid Agranovich	3Wad
 Leonid Agutin	3WmuĀāĊķǵ
 Leonida Kasaya	3EV
-Leonid Akulinin	3EFǮ
+Leonid Akulinin	3EF
 Leonida Lari	3Wǵ
 Leonid Alayev	3cě
 Leonid Aleksandrov	32Wm
@@ -110,7 +110,7 @@ Leonidas Drosis	3s
 Leônidas Fávero Neto	3ĳ
 Leonidas Ferreira de Paulo Junior	3BEĠǉǞǟ
 Leonidas Filippidis	3W
-Leonidas Flores	3EFǫǮ
+Leonidas Flores	3EFǫ
 Leónidas Flórez Álvarez	3W
 Leónidas Gambartes	3p
 Leonidas Giannelos	3EF
@@ -163,7 +163,7 @@ Leonidas Papadopoulos	3p
 Leonidas Papas	3E
 Leonidas Paraskevopoulos	3ĝ
 Leonidas Pelekanakis	3E
-Leonidas Pereira Neto	3BEǮ
+Leonidas Pereira Neto	3BE
 Leonidas Ph. Leonidou	3W
 Leónidas Plaza	3ĝ
 Leonidas Popp	3ĝ
@@ -183,7 +183,7 @@ Leonidas Samochowiec	3cy
 Leonidas Sebastian Novoa|Sebastian Novoa	3EĬ
 Leonidas Skoutaris	3EK
 Leonidas Smolents	3ĝ
-Leonidas Soares Damasceno	3BEǯ
+Leonidas Soares Damasceno	3BE
 Leonidas Stergiou	2EFǭ
 Leonid Astapov	3E
 Léonidas Tsacas	3cy
@@ -241,7 +241,7 @@ Leonid Belokrys	3cy
 Leonid Belousov	3W
 Leonid Belov	3EF
 Leonid Belozorovich	3ad
-Leonid Belsky	3Wǵ
+Leonid Belsky	3W
 Leonid Bely	3m
 Leonid Belyayev	3c
 Leonid Berdichevsky	3d
@@ -371,7 +371,7 @@ Leonid Dvorkin	3c
 Leonid Dyachkov	3a
 Leonid Dyadyuchenko	3W
 Leonid Dyakonov	3W
-Leonid Dyakov	3Wǵ
+Leonid Dyakov	3W
 Leonid Dzekonski	3E
 Leonid Eberg	3r
 Léonide Bourges|Pauline Elisa Léonide Bourges	3p
@@ -484,7 +484,7 @@ Leonid Guzik	3CEF
 Leonidha	3p
 Leonidha Çuri	3CEF
 Leonid Haidamaka	3m
-Leonid Haidarzhy	3CEFǭ
+Leonid Haidarzhy	3CEF
 Leonid Hakobyan	3ě
 Leonid Hambro	3mĨ
 Leonid Hlibov	3Wǵ
@@ -618,7 +618,7 @@ Leonid Korolyov	3E
 Leonid Koronov	3a
 Leonid Korytov	3c
 Leonid Korzhenevskyi	3m
-Leonid Koshelev	3EFǬǯ
+Leonid Koshelev	3EFǬ
 Leonid Kostariv	3ě
 Leonid Kostritsa	3m
 Leonid Kostylev	3EU
@@ -804,7 +804,7 @@ Leonid Mykolayovych Markovskyi	3c
 Leonid Mykytenko	3Eī
 Leonid Myshlyayev	3c
 Leonid Naumov	3ě
-Leonid Nazarenko	3CEFǮ
+Leonid Nazarenko	3CEF
 Leonid Nechayev	3d
 Leonid Nechiporuk	3m
 Leonid Nemenov	3c
@@ -837,14 +837,14 @@ Leonid Osipov	3E
 Leonid Osokin	3a
 Leonid Ossipowitsch Utjossow	2ahmĀ
 Leonid Ostrouszko	3CEFǬ
-Leonidov	3ȇ
+Leonidov	3Ȅ
 Leonid Pakhomov	3CEF
 Leonid Panchenko	3c
 Leonid Panteleymonov	3EF
 Leonid Papara	3p
 Leonid Paperno	3c
 Leonid Parašin	3E
-Leonid Parfyonov	3Waěǲ
+Leonid Parfyonov	3Waě
 Leonid Parkhomenko	3a
 Leonid Partigul	3d
 Leonid Pashkovsky	3am
@@ -1094,7 +1094,7 @@ Leonid Stepanovich Barkhudarov	3c
 Leonid Stepanovich Kossman	3c
 Leonid Stepanyuk	3c
 Leonid Stezhensky	3r
-Leonid Stolovich	3Wfǵ
+Leonid Stolovich	3Wf
 Leonid Storch	3W
 Leonid Stromtsov	3c
 Leonid Stukachyov	3r
@@ -1123,13 +1123,13 @@ Leonid Teleshev	3Wm
 Leonid Teliga	3QW
 Leonid Teplinsky	3r
 Leonid Teplyakov	3hm
-Leonid Terechowytsch	3Wǵ
+Leonid Terechowytsch	3W
 Leonid Tikhomirov	3p
 Leonid Timofejevič Brausevič	3W
 Leonid Timofeyevskiy	3c
 Leonid Timtsunik	3a
 Leonid Tiškov|Leonid Tishkov	3pĔ
-Leonid Tkachenko	3CEFpǯ
+Leonid Tkachenko	3CEFp
 Leonid Todorovski	3EK
 Leonid Topchiev	3a
 Leonid Topchiy	3Wǵ
@@ -1173,7 +1173,7 @@ Leonid Vaysberg	3c
 Leonid Vayshlya	3p
 Leonid Velichkovsky	3m
 Leonid Verbytskyi	3m
-Leonid Vernyhora	3Wǵ
+Leonid Vernyhora	3W
 Leanid Viarshinin|Leonid Vershinin	3Eī
 Leonid Veynberg	3ě
 Leonid Weizler|Leonid Veytsler	3a
@@ -1192,7 +1192,7 @@ Leonid Vladimirovich Kaabak	3cy
 Leonid Vladimirovich Kharitonov	3a
 Leonid Vladimirovich Voronin	3cy
 Leonid Volevich	3ct
-Leonid Volkov	2EWXcdǲ
+Leonid Volkov	2EWXcd
 Leonid Volodarskiy	3Wa
 Leonid Volodko	3c
 Leonid Volodymyrovych Pohorilyĭ	3c
@@ -1333,7 +1333,7 @@ Leonie Gysel	3em
 Leonie Haagmans	3EFjǩ
 Leonie Hahn	3Wa
 Léonie Halévy	3s
-Leonie Hanne	3ǲǴ
+Leonie Hanne	3ǲ
 Leonie Harm	3Ecyĭ
 Leonie Hartbrich	3E
 Leonie Haubrich	3W
@@ -1428,9 +1428,9 @@ Leonie Schöler	3ě
 Leonie Schütter	3EK
 Leonie Schwermann	3cy
 Leonie Schwertmann	3EV
-Léonie Simaga	3aǳ
+Léonie Simaga	3a
 Leonie Spehr	3Eī
-Leonie Stade	3dǴ
+Leonie Stade	3d
 Leonie Stöhr	3EFjǣ
 Leonie Swann	3W
 Leonie Taliansky	3a
@@ -1470,7 +1470,7 @@ Leoni Kreyenfeld	3EK
 Leoni Kristin Oeffinger	3am
 Leonila Steblovska	3p
 Leonila Vázquez-García	3cly
-Leonilda	3ȍ
+Leonilda	3Ȋ
 Leonilda Gabbi	3Om
 Leonilda Giusti	3ET
 Leonilda González	3p
@@ -1484,12 +1484,12 @@ Leonilson	3p
 Leo Nilsson	3mĨ
 Leoni Mendonça	3ĳ
 Leonin	2m
-Leonina	3ȍ
+Leonina	3Ȋ
 Leon Indenbaum	3s
 Leonino da Zara	3EPW
 Leonino Di Ramos Caiado	3ĳ
 Leonín Pineda	3EFgǫǬ
-Leonio	3ȍ
+Leonio	3Ȋ
 Leon-Iosif Grapini	3W
 Leon Iosifovich Maseev	3EX
 Leonio Tirelli	3EFǤ

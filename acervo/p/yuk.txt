@@ -1,4 +1,4 @@
-Yuk	3Ȉ
+Yuk	3ȅ
 Yuka	1Eamǰ
 Yuka Abe	3E
 Yuka Adachi	3a
@@ -15,7 +15,6 @@ Yuka Anzai	3EFjǬ
 Yuka Anzako	3ě
 Yūka Aoki	3a
 Yuka Aoyama	3EK
-Yūka Aragaki	3Ǵ
 Yūka Asami	3a
 Yuka Ayaki	3a
 Yūka Baba	3a
@@ -55,9 +54,9 @@ Yuka Hirano	3EFjǬ
 Yuka Hirasawa	3a
 Yuka Hirata	3a
 Yuka Hiratsuka	3Ǵ
-Yuka Honda	2EFajmǬǮ
+Yuka Honda	2EFajmǬ
 Yuka Hori	3Eī
-Yuka Horigome	3mǴ
+Yuka Horigome	3m
 Yuka Hoshaku	3a
 Yuka Hoshino	3a
 Yuka Hosoki	3ET
@@ -88,7 +87,6 @@ Yuka Kado	2EFjǬǯ
 Yuka Kagami	3E
 Yūka Kageyama	3a
 Yuka Kagiyama	3m
-Yuka Kam	3Ǵ
 Yuka Kamebuchi	33am
 Yuka Kamino	3E
 Yuka Kanade	3cy
@@ -114,7 +112,7 @@ Yuka Kishida	3EFǬ
 Yuka Kitamura	3m
 Yuka Kitsui	3E
 Yuka Kiyama	3E
-Yukako	3ȋ
+Yukako	3Ȉ
 Yuka Kobayashi	2EWamĬ
 Yukako Hata	3E
 Yukako Hayami	3a
@@ -124,7 +122,6 @@ Yuka Koide	3a
 Yukako Kabei	3W
 Yukako Kawai	2E
 Yukako Kiuchi	3a
-Yukako Komasa	3Ǵ
 Yukako Komatsu	3W
 Yukako Kukuri	3a
 Yukako Kuroki	3m
@@ -133,7 +130,7 @@ Yukako Mino	3a
 Yuka Komori	3EFjǬ
 Yuka Konan	3am
 Yuka Kono	3Ea
-Yuka Kosaka	3aǴ
+Yuka Kosaka	3a
 Yuka Kosuge	3EK
 Yūka Kotorii	3a
 Yukako Tsuchiya	3E
@@ -173,12 +170,12 @@ Yūka Misaki	3a
 Yuka Misawa	3E
 Yuka Mitadera	3E
 Yuka Mitsumori	3Eī
-Yuka Mitsuya	3Eǰ
+Yuka Mitsuya	3E
 Yū Kamiwaki	3a
 Yū Kamiya	3W
 Yuka Miyazaki	2EFjǬǭ
 Yuka Mizukoshi	3m
-Yuka Mizuno	3aǴ
+Yuka Mizuno	3a
 Yuka Mizusawa	3Ǵ
 Yuka Momiki	2EFjǬǮ
 Yū Kamonomiya	3a
@@ -234,12 +231,11 @@ Yuka Nukui	3a
 Yūka Numa	3a
 Yuka Oda	3E
 Yuka Ogamino	3Ǵ
-Yuka Ogino	3Ǵ
 Yūka Ogura	3a
 Yuka Oguri	3a
 Yūka Ōhashi	3Ǵ
 Yuka Ojima	3a
-Yuka Okamoto	3EFajǬǯ
+Yuka Okamoto	3EFajǬ
 Yūka Ōkawa	3a
 Yuka Ōkusa	3a
 Yūka Okutomi	3E
@@ -267,12 +263,11 @@ Yukari Asada	3E
 Yukari Asai	3Wa
 Yukari Emi	3a
 Yukari Fresh	3m
-Yukari Fujima	3Ǵ
 Yukari Fujishima	3m
 Yukari Fujiu	3m
 Yukari Fukui	3a
 Yukari Gotō	3a
-Yukari Haruma	3aǴ
+Yukari Haruma	3a
 Yukari Hasegawa	3mu
 Yukari Hashimoto	3m
 Yukari Hashitani	3a
@@ -284,7 +279,7 @@ Yukari Hirayama	3a
 Yukari Hishizu	3a
 Yukari Hiura	3W
 Yukari Honma	3E
-Yukari Hosokawa	3Eǰ
+Yukari Hosokawa	3E
 Yukari Hozumi	3a
 Yukari Inoue	2amĨ
 Yukari Ishida	3a
@@ -335,7 +330,6 @@ Yukari Morita	3EFagjǬ
 Yukari Murata	3E
 Yukari Nabe	3EM
 Yukari Nakagome	3EĬ
-Yukari Nakai	3Ǵ
 Yukari Nakajima	3a
 Yukari Nakamura	3Ea
 Yukari Nakano	3E
@@ -348,7 +342,7 @@ Yukari Oda	3Ǵ
 Yukari Ōhata	3a
 Yukari Ohno	3E
 Yukari Okazaki	3E
-Yukari Ōmori	3Eǰ
+Yukari Ōmori	3E
 Yukari Ōnishi	33m
 Yukari Ōno	3a
 Yukari Onoe	3a
@@ -366,7 +360,6 @@ Yukari Shiina	3W
 Yukari Shimada	3a
 Yukari Shimotsuki	3a
 Yukari Shin	3a
-Yukari Shirai	3Ǵ
 Yukari Suzuki	2afmǴ
 Yukari Tachibana	3a
 Yukari Takayabu	3c
@@ -405,7 +398,6 @@ Yuka Sawada	3EFVjǬ
 Yuka Sekiguchi	3d
 Yuka Sekikawa	3a
 Yuka Senga	33m
-Yūka Senō	3ǲ
 Yūka Setō	3E
 Yuka Shibano	3E
 Yuka Shiina	3Eǰ
@@ -420,7 +412,6 @@ Yuka Shiratori	3a
 Yuka Sone	3a
 Yūka Sugai	3a
 Yūka Sugisaki	3a
-Yūka Sugisawa	3Ǵ
 Yu Katagiri	3EĬ
 Yuka Takada	3m
 Yuka Takagi	3a
@@ -462,7 +453,7 @@ Yuka Umemura	3E
 Yuka Utsunomiya	3cy
 Yu Kau Wai	3E
 Yūka Uyama	3E
-Yukawa	3ȃ
+Yukawa	3Ȁ
 Yukawa Chikamaro	3p
 Yū Kawada	3a
 Yūka Wakabayashi	3a
@@ -492,7 +483,7 @@ Yuka Yoshino	3EFajǬ
 Yuka Yoshisako	3E
 Yuka Yuki	3a
 Yū Kazūchi	3a
-Yuke	3mȃ
+Yuke	3mȀ
 Yuke Elvandari	3a
 Yu Ke-Hsin	3a
 Yu Keimin	3E
@@ -508,7 +499,7 @@ Yuke Zhu	3cy
 Yukhanan Khaimovich Shaulov	3c
 Yukhim Aleksandrovich Bogdanov	3hm
 Yukhim Kramer	3c
-Yukhnovskyi	3ȇ
+Yukhnovskyi	3Ȅ
 Yuk Hui	3cf
 Jefim Iossifowitsch Beresin|Yukhym Berezin	3adǳ
 Yukhym Butovskyi	3m
@@ -525,8 +516,8 @@ Yukhym Patlazhan	3ě
 Yukhym Petrovych Buzhenko	3cy
 Yukhym Shkolnykov	3CEF
 Yuki Isoya|Yuki	3m
-Yu~ki	1EUamĒĩĮǴȃ
-Yuki Abe	2CmǬǭǮǯǴ
+Yu~ki	1EUamĒĩĮǴȀ
+Yuki Abe	2CmǬǭǮǯ
 Yuki Aida	3EFaǬ
 Yūki Aima	3W
 Yūki Aimoto	3a
@@ -578,7 +569,7 @@ Yuki Baba	2EMa
 Yūki Banba	3EFǬ
 Yū Kibayashi	3EK
 Yuki Beppu	3EUa
-Yukichi	3amȋ
+Yukichi	3amȈ
 Yukichi Amano	3WĴ
 Yuki Chiba	3am
 Yuki Chihana	3m
@@ -602,11 +593,11 @@ Yūkichi Yamamatsu	3W
 Yūkichi Yamazato	3m
 Yukicotoco	3m
 Yuki Dōsaka	3a
-Yukie	3Ǵȋ
+Yukie	3ǴȈ
 Yukie Arata	3EN
 Yukie Azuma	3a
 Yuki Ebihara	3Eī
-Yukie Chiri	3Wǵ
+Yukie Chiri	3W
 Yuki Edo	3W
 Yukie Doi	3EK
 Yūki Egarashi	3EĮ
@@ -621,7 +612,7 @@ Yukie Itō	3a
 Yukie Iwaki	3n
 Yukie Kagawa	3am
 Yukie Kawakami	3m
-Yukie Kawamura	3aǴ
+Yukie Kawamura	3a
 Yukie Kawanami	3m
 Yukie Kobayashi	3Wm
 Yukie Koga	3E
@@ -663,20 +654,20 @@ Yukifumi Shibasaki	3p
 Yukifumi Yamamoto	3E
 Yuki Funada	3a
 Yuki Furihata	3E
-Yuki Furukawa|Furukawa Yuki	3EaĮǴ
+Yuki Furukawa|Furukawa Yuki	3EaĮ
 Yuki Fushimi	2EFjǬǭ
 Yūki Futami	3a
 Yūki Go	3E
-Yuki Goto	3mǲǴ
+Yuki Goto	3m
 Yuki Habuki	3E
 Yuki Hada	3E
-Yuki Hamaguchi	3EFǬǮ
+Yuki Hamaguchi	3EFǬ
 Yuki Hamamoto	3EP
 Yuki Hamano	2EFaǬǭ
 Yuki Hanai	3m
 Yuki Hanasaki	3Eī
-Yuki Handa	3EFǬǯ
-Yuki Hara	3EFmǬǯ
+Yuki Handa	3EFǬ
+Yuki Hara	3EFmǬ
 Yūki Harata	3E
 Yuki Haruhara	3m
 Yukiharu Isoya	3EĪ
@@ -716,7 +707,7 @@ Yūki Higashide	3m
 Yūki Higashijima	3a
 Yuki Higuchi	3EVa
 Yukihi Hakata	3W
-Yukihiko	3ȋ
+Yukihiko	3Ȉ
 Yukihiko Haida	3m
 Yukihiko Hanatani	3W
 Yukihiko Hirano	3cy
@@ -745,15 +736,12 @@ Yukihiko Watanabe	3EFǬ
 Yukihiko Yamaoki	3EĮ
 Yukihiko Yasuda	3p
 Yūki Hino	3E
-Yuki Hioki	3Ǵ
 Yūki Hirai	3a
 Yūki Hirano	3Ea
 Yūki Hirao	3m
-Yukihira Risa	3Ǵ
 Yuki Hirashita	3EK
 Yuki Hirata	3a
-Yuki Hirayama	3Ǵ
-Yukihiro	3mħķȋ
+Yukihiro	3mħķȈ
 Yukihiro Abe	3Eǰ
 Yukihiro Aoba	2EFǬǭ
 Yukihiro Atsumi	3m
@@ -765,7 +753,7 @@ Yukihiro Fukutomi	3Dm
 Yukihiro Hane	3EP
 Yukihiro Hashimoto	3E
 Yukihiro Ikeda	3EmĮ
-Yukihiro Imaizumi	3EFǬǮ
+Yukihiro Imaizumi	3EFǬ
 Yukihiro Ino	3a
 Yukihiro Issō	3m
 Yukihiro Iwata	3E
@@ -831,14 +819,14 @@ Yukihito Sano	3f
 Yukihito Takizawa	3m
 Yukihito Tamakuma	3EU
 Yukihito Tanikado	3a
-Yuki Hiyama	3EFǬǮ
+Yuki Hiyama	3EFǬ
 Yūki Hiyane	3E
 Yūki Hiyori	3a
 Yukiho Hara	3EV
 Yukiho Izumi	3E
 Yukiho Kayama	3a
 Yuki Honda	2EFmǬǭ
-Yuki Honjō	3aǴ
+Yuki Honjō	3a
 Yūki Hori	3am
 Yuki Horie	3a
 Yuki Horigome	2EFǬǯ
@@ -894,7 +882,6 @@ Yūki Iwamatsu	3a
 Yūki Iwami	3EĮ
 Yuki Iwamoto	3a
 Yūki Iwasa	3a
-Yuki Iwashita	3Ǵ
 Yuki Iwata	3ad
 Yūki Izawa	3a
 Yuki Izumi	3EĮ
@@ -912,7 +899,7 @@ Yuki Jō	1Wm
 YUKI JOLLY ROGER	3m
 Yuki Jōno	3a
 Yuki Joseph Nakajima	3Eī
-Yukika	3ȋ
+Yukika	3Ȉ
 Yuki Kadokura	3m
 Yuki Kadono	3E
 Yuki Kagawa	2EFǬǭ
@@ -921,7 +908,7 @@ Yuki Kaida	3a
 Yukika Ishihara	3m
 Yūki Kaji	2a
 Yūki Kajita	3a
-Yuki Kajiura	2EFWmēĨǬǵ
+Yuki Kajiura	2EFWmēĨǬ
 Yuki Kakita	2EFǬǮ
 Yūki Kakiuchi	3hm
 Yūki Kamada	3E
@@ -939,16 +926,16 @@ Yuki Kanno	3m
 Yūki Kaon	3a
 Yuki Karakawa	3EĮ
 Yūki Kashima	3m
-Yuki Kashiwagi	3amǲǴ
+Yuki Kashiwagi	3amǲ
 Yuki Kataoka	3EFǬ
 Yuki Katase	3a
 Yuki Katayama	3a
 Yukika Teramoto	3a
-Yuki Kato	2EFKagīǬǴ
+Yuki Kato	2EFKagīǬ
 Yuki Katsura	3p
 Yuki Katsuragi	3EVamķ
 Yuki Kawabata	3EmĮ
-Yuki Kawabe	3EFamǬǭǴ
+Yuki Kawabe	3EFamǬǭ
 Yuki Kawai	3EV
 Yuki Kawakami	3EFǬ
 Yūki Kawakubo	3a
@@ -972,7 +959,7 @@ Yuki Kikuchi	3EK
 Yuki Kikukawa	3E
 Yuki Kikumoto	3EFǬǭ
 Yūki Kimisawa	3a
-Yuki Kimura	2EWamǲ
+Yuki Kimura	2EWam
 Yūki Kinoshita	3d
 Yuki Kishi	3am
 Yuki Kishida	32mĨ
@@ -1023,7 +1010,7 @@ Yukiko Inoue	3a
 Yukiko Inui	2EN
 Yukiko Ishiguro	3W
 Yukiko Itō	3n
-Yukiko Iwai	3amǴ
+Yukiko Iwai	3am
 Yukiko Iwasaki	3Om
 Yuki Koizumi	3cy
 Yukiko Kada	3ě
@@ -1031,7 +1018,7 @@ Yukiko Kaneko	3cy
 Yukiko Kashihara	3E
 Yukiko Kashiwagi	3am
 Yukiko Katō	3Wa
-Yukiko Kawabe	3aǴ
+Yukiko Kawabe	3a
 Yukiko Kawamorita	3E
 Yukiko Kawasaki	3E
 Yukiko Kawase	3m
@@ -1087,7 +1074,7 @@ Yukiko Noji	3m
 Yukiko Nomura	3m
 Yukiko Ogawa	3acl
 Yukiko Okabe	3E
-Yukiko Okada	2amĨǴ
+Yukiko Okada	2amĨ
 Yukiko Okamoto	3Ea
 Yukiko Okamura	3m
 Yukiko Oki	3a
@@ -1133,7 +1120,7 @@ Yuki Kotera	3EFǬǯ
 Yukiko Todoroki	3a
 Yukiko Tōkai	3Ǵ
 Yukiko Tomoe	3Eǰ
-Yukiko Tsubaki	3aǴ
+Yukiko Tsubaki	3a
 Yukiko Tsukuba	3a
 Yukiko Uchida	3EV
 Yukiko Ueno	3EFgjǬ
@@ -1153,7 +1140,7 @@ Yukiko Yoshida	3E
 Yukiko Yoshino	3a
 Yuki Kristina Chiang	3ET
 Yuki Kubo	2Ea
-Yūki Kubota	3aǴ
+Yūki Kubota	3a
 Yuki Kudara	3Wm
 Yūki Kudō	3a
 Yūki Kumagai	3ad
@@ -1165,7 +1152,7 @@ Yūki Kuramasu	3a
 Yuki Kurashima	3mĨ
 Yuki Kurata	3a
 Yūki Kurei	3m
-Yuki Kurihara	3EFįǬǭ
+Yuki Kurihara	3EFįǬ
 Yuki Kurita	3W
 Yuki Kuriyama	3EFǬǯ
 Yuki Kuroda	2am
@@ -1177,7 +1164,7 @@ Yūki Kuwahara	3a
 Yuki Kyōi	3a
 Yūki Kyōka	3a
 Yuki Law	3am
-Yu Kil-chun	2Wǵ
+Yu Kil-chun	2W
 Yuki-Lin	3a
 Yuki Lo	3m
 Yuki Maeda	3m
@@ -1189,7 +1176,7 @@ Yūki Mao	3a
 Yuki Maori	3a
 Yuki Maraini	3m
 Yukimaru Sugiyama	3cy
-Yukimasa	3ȋ
+Yukimasa	3Ȉ
 Yukimasa Ida	3p
 Yukimasa Kishino	3a
 Yukimasa Matsuo	3EĮ
@@ -1223,7 +1210,7 @@ Yūki Matsuzaki	3a
 Yuki Matsuzawa	3amĨ
 Yuki Mawatari	3EN
 Yūki Meguro	3am
-Yukimi	3ȋ
+Yukimi	3Ȉ
 Yukimi Chada	3E
 Yukimi Doi	3d
 Yukimi Fujimoto	3m
@@ -1266,13 +1253,13 @@ Yuki Miyamoto	3f
 Yuki Miyauchi	3EFǬ
 Yuki Miyazaki	3EĮǰ
 Yūki Miyazato	3E
-Yuki Miyazawa	2CEFKǬǭ
+Yuki Miyazawa	2CEFKǬ
 Yuki Miyoshi	3a
 Yuki Mizuhara	2am
 Yuki Mizuna	3a
 Yūki Mizuno	2EaĮ
 Yuki Mizusawa	3m
-Yuki Mizutani	2EFjǬǯ
+Yuki Mizutani	2EFjǬ
 Yuki Mochizuki	3ET
 Yuki Momoka	3a
 Yuki Mori	2Em
@@ -1291,14 +1278,14 @@ Yuki Motobuchi	3E
 Yūki Motoya	3EM
 Yuki Motoyoshi	3EFǬ
 Yūki Muguruma	3a
-Yu Kimura	2EFUǬǮȃ
+Yu Kimura	2EFUǬǮȀ
 Yuki Murakami	2EamĀĨĮ
 Yuki Muramatsu	3EFgǬ
 Yūki Murano	3a
 Yūki Murata	3EKa
 Yukimushi Sugano	3WĴ
-Yūki Mutō	2Ǭǭǯ
-Yukina	3ȋ
+Yūki Mutō	2Ǭǯ
+Yukina	3Ȉ
 Yukina Aoyama	3a
 Yukina Fujimori	3am
 Yukina Funato	3E
@@ -1341,7 +1328,6 @@ Yukina Kurisu	3a
 Yuki Nambá	3a
 Yukina Mebuki	3a
 Yūki Namioka	3E
-Yukina Mizuki	3Ǵ
 Yuki Naoi	3E
 Yukina Ōta	3E
 Yuki Nara	3m
@@ -1392,7 +1378,7 @@ Yukino Amira	3a
 Yukino Arase	3a
 Yukino Asai	3a
 Yukino Awatsu	3EK
-Yukinobu	3ȋ
+Yukinobu	3Ȉ
 Yukinobu Ike	3E
 Yukinobu Inoue	3EĮ
 Yukinobu Kagiya	3W
@@ -1432,7 +1418,7 @@ Yūki Nonaka	3EU
 Yukino Nakai	3E
 Yukino Nakajima	3mĨ
 Yukino Otani	3Eī
-Yukinori	3ȋ
+Yukinori	3Ȉ
 Yukinori Andō	3EĮ
 Yukinori Hirota	3cy
 Yukinori Igarashi	3EĮ
@@ -1505,14 +1491,13 @@ Yukio Haruyama	3W
 Yuki Ohashi	2EFamĒǬǮ
 Yūki Ōhata	3E
 Yukio Hatoyama	1Ǻ
-Yukio Hattori	3Ǵ
 Yukio Hayakawa	3c
 Yukio Higashida	3E
 Yukio Hirabaru	3E
 Yukio Hirose	3c
 Yukio Horikita	3a
 Yukio Iida	3EĮ
-Yukio Iketani	3EGǰ
+Yukio Iketani	3EG
 Yukio Imaizumi	3EĮ
 Imamura Yūkio|Yūkio Imamura	3p
 Yukio Imanaka	3m
@@ -1543,7 +1528,7 @@ Yuki Okaniwa	3EFǬǯ
 Yūki Okano	3EM
 Yukio Kasaya	2E
 Yukio Katsumata	3EU
-Yukio Kawabe	3EMǰ
+Yukio Kawabe	3EM
 Yukio Kawada	3EĮ
 Yukio Kawai	3W
 Yukio Kawamata	3a
@@ -1575,7 +1560,7 @@ Yukio Matsuo	3W
 Yūki Ōmichi	3E
 Yukio Mimura	3Ect
 Yuki Ōminami	3ap
-Yukio Mishima	1adǴǵ
+Yukio Mishima	1adǵ
 Yukio Mita	3E
 Yukio Miya	3mħ
 Yukio Miyachi	3m
@@ -1635,11 +1620,11 @@ Yukio Sakurai	3c
 Yukio Sasaki	3EWmĮ
 Yūki Ōsato	2Eam
 Yukio Satomi	3E
-Yuki Osawa	3EFǬǭ
+Yuki Osawa	3EFǬ
 Yukio Segawa	3EU
 Yukio Shimabara	3EĮ
 Yukio Shimada	3EĮ
-Yukio Shimbara	3EFǬǯ
+Yukio Shimbara	3EFǬ
 Yukio Shimogori	3cy
 Yukio Shimomura	2CgǬ
 Yuki Oshitani	3EFǬǮ
@@ -1701,7 +1686,7 @@ Yukisaburō Watanabe	3e
 Yuki Saga	3m
 Yūki Sagara	3a
 Yuki Saita	3EFgjǬ
-Yuki Saito	2EWadmĒĮǵǿ
+Yuki Saito	2EWadmĒĮ
 Yuki Sakaeda	3EĮ
 Yuki Sakai	2EFjǬǭ
 Yuki Sakakihara	3a
@@ -1718,8 +1703,8 @@ Yūki Saotome	3a
 Yuki Sasahara	3E
 Yūki Sasaki	2EKMVm
 Yuki Sasō	3a
-Yuki Sato|Jin Sato	1EFKWamīǬǯǰǴ
-Yuki Sato Mcfarlane	3EKǴ
+Yuki Sato|Jin Sato	1EFKWamīǬǯǰ
+Yuki Sato Mcfarlane	3EK
 Yukisato Nemoto	3EĮ
 Yuki Satoshi	3E
 Yuki Sawa	3WǴ
@@ -1727,14 +1712,14 @@ Yuki Sawamukai	3E
 Yūki Seguchi	3m
 Yuki Sekido	3a
 Yuki Sekiguchi	3m
-Yuki Seno	3EFjǬǯ
+Yuki Seno	3EFjǬ
 Yūki Shasendō	3W
-Yuki Shibagaki	3EFǬǯ
+Yuki Shibagaki	3EFǬ
 Yuki Shibamoto	3a
 Yuki Shibata	3EF
 Yuki Shichijo	3EĮ
 Yūki Shichinohe	3E
-Yukishige	3ȋ
+Yukishige	3Ȉ
 Yukishige Iemura	3a
 Yukishige Ito	3c
 Yukishige Kondo	3cy
@@ -1789,7 +1774,7 @@ Yūki Takada	3aǴ
 Yukitaka Fukita	3E
 Yūki Takagi	3a
 Yuki Takahara	3a
-Yuki Takahashi	1EFPĮǬǯǲ
+Yuki Takahashi	1EFPĮǬ
 Yuki Takahata	3a
 Yuki Takahira	3E
 Yukitaka Kanetsuki	3m
@@ -1816,7 +1801,7 @@ Yuki Tamamiya	3a
 Yuki Tamura	2EFamrǬǮ
 Yuki Tanabe	3E
 Yuki Tanada	3ad
-Yuki Tanaka	1EFVaěǬǭǰǴ
+Yuki Tanaka	1EFVaěǬǰǴ
 Yuki Tanigawa	3EFǬ
 Yūki Taniguchi	3a
 Yuki Tanii	3a
@@ -1844,13 +1829,13 @@ Yūki Tokitō	3a
 Yūki Tokiwa	3a
 Yūki Tokunaga	3m
 Yūki Tokura	3a
-Yuki Toma	3EFǬǭ
+Yuki Toma	3EFǬ
 Yuki Tominaga	3a
 Yūki Tomizawa	3a
 Yukitomo Tochino	3a
-Yūki Tomotsune	3aǴ
+Yūki Tomotsune	3a
 Yūki Tomoyama	3a
-Yukito Murakami	3EFǬǮ
+Yukito Murakami	3EFǬ
 Yukito Muraki	3Eī
 Yukito Nishii	3a
 Yuki Tono	3m
@@ -1859,7 +1844,7 @@ Yukitora Keiji	3Ǵ
 Yūki Torigoe	3a
 Yuki Torii	3e
 Yukito Saika	3a
-Yukitoshi	3ȋ
+Yukitoshi	3Ȉ
 Yukitoshi Hori	3a
 Yukitoshi Itō	2EFǬǭ
 Yukitoshi Kikuchi	3a
@@ -1886,10 +1871,10 @@ Yukitsura Matsumoto	3EĮ
 Yūki Tsurumoto	3EĮ
 Yūki Tsuruta	3m
 Yūki Tsutsumi	3EĮ
-Yuki Uchida	3EamǴ
+Yuki Uchida	3Eam
 Yuki Uchiyama	2EFGaǬǭ
 Yuki Udagawa	3EĮ
-Yuki Ueda	3EFaǬǯ
+Yuki Ueda	3EFaǬ
 Yuki Uekusa	2EFgǬ
 Yūki Ueta	3EK
 Yuki Ujihara	3E
@@ -1903,12 +1888,12 @@ Yūki Urushiyama	3a
 Yuki Usaki	3a
 Yuki Usami	3Ǵ
 Yūki Ushijima	3a
-Yuki Wada	3EFǬǭ
+Yuki Wada	3EFǬ
 Yūki Wakai	3am
 Yuki Watanabe	1EKaĮ
 Yuki Watari	3EFjǬ
 Yuki Watase	3a
-Yukiya	3mȋ
+Yukiya	3mȈ
 Yukiya Akatsuki	3W
 Yukiya Arashiro	2EĬ
 Yukiya Ayakawa	3a
@@ -1918,15 +1903,15 @@ Yukiya Hayashi	3a
 Yukiya Ikegawa	3a
 Yukiya Itō	3EĮ
 Yuki Yajima	3a
-Yukiya Kajiwara	3EFǬǭ
+Yukiya Kajiwara	3EFǬ
 Yukiya Kitamura	3a
 Yūki Yaku	3W
 Yuki Yamabe	3a
 Yuki Yamada	2EFaǬ
 Yuki Yamagami	3E
 Yūki Yamagata	3a
-Yuki Yamaguchi	2EFKmīǬǯ
-Yuki Yamamoto	1EFPaīǬǯ
+Yuki Yamaguchi	2EFKmīǬ
+Yuki Yamamoto	1EFPaīǬ
 Yuki Yamamura	3EFǬǮ
 Yuki Yamanaka	3a
 Yūki Yamanoi	3a
@@ -1936,7 +1921,7 @@ Yūki Yamasaki	3Eī
 Yūki Yamashita	3EKm
 Yūki Yamato	3d
 Yukiya Matsui	3a
-Yuki Yamauchi	3EFmuǬǭ
+Yuki Yamauchi	3EFmuǬ
 Yuki Yamazaki	2EFīǬǯ
 Yukiya Mitsuta	3cy
 Yukiya Murasaki	3W
@@ -1982,9 +1967,9 @@ Yukiyo Mine	3E
 Yūki Yonai	3a
 Yukiyo Nakamura	3mĨ
 Yukiyo Sakagami	3EFjǬ
-Yukiyoshi	3mȋ
+Yukiyoshi	3mȈ
 Yukiyoshi Aoki	3EN
-Yuki Yoshida	2EFaĮǬǭ
+Yuki Yoshida	2EFaĮǬ
 Yuki Yoshidome	3E
 Yuki Yoshihara	3EFǬ
 Yuki Yoshii	3a
@@ -2008,7 +1993,7 @@ Yuki Yukie	3a
 Yuki Yumeno	3m
 Yuki Yusa	3c
 Yuk Jidam	3m
-Yuk Jun-seo	3aǲ
+Yuk Jun-seo	3a
 Yukka	3m
 Yukke	3mĩ
 Yukkie B	3m
@@ -2085,20 +2070,18 @@ Yuko Hosoki	3ET
 Yūko Ibuki	3cy
 Yūko Ichinose	3m
 Yūko Iida	3a
-Yūko Ikeda	3Ǵ
 Yūko Ikeya	3am
 Yūko Imai	3Em
 Yuko Imamura	3E
 Yuko Inose	3EFjǬ
 Yuko Inoue	3am
 Yūko Iori	3Wa
-Yūko Isaka	3Ǵ
 Yūko Ishibashi	3m
 Yūko Ishida	3m
 Yuko Ishikawa	3Em
 Yūko Iso	3m
 Yuko Isozaki	3E
-Yuko Ito	3aǴ
+Yuko Ito	3a
 Yūko Iwata	3Eī
 Yūko Izumi	3a
 Yūko Kada	3a
@@ -2138,7 +2121,7 @@ Yūko Kitagō	3EFjǬ
 Yuko Kitai	3E
 Yūko Kitamura	3am
 Yūko Kobashi	3a
-Yuko Kobayashi	2EKamĀǴ
+Yuko Kobayashi	2EKamĀ
 Yūko Kohara	3W
 Yuko Koike	3E
 Yūko Koishikawa	3a
@@ -2213,7 +2196,7 @@ Yūko Natsukawa	3a
 Yūko Natsuyoshi	3a
 Yukon De Leeuw	3E
 Yū Kondō	3EN
-Yukon Erica	3Eǰ
+Yukon Erica	3E
 Yuko Nesaki	3E
 Yukon Huang	3ě
 Yūko Nihei	3a
@@ -2242,7 +2225,7 @@ Yuko Onari	3r
 Yūko Onda	3W
 Yūko Ōno	3a
 Yūko Onose	3a
-YUko Oshima	3amǴ
+YUko Oshima	3am
 Yūko Ōsuga	3a
 Yuko Ota	3cy
 Yuko Otaka	3E
@@ -2257,7 +2240,6 @@ Yūko Saitō	3ar
 Yū Kōsaka	3m
 Yūko Sakakibara	3Ǵ
 Yūko Sakurai	3ap
-Yūko Sanami	3Ǵ
 Yuko Sano	3EV
 Yuuko Sanpei|Yūko Sanpei	3a
 Yūko Sanuki	3m
@@ -2302,7 +2284,7 @@ Yuko Takeda	3a
 Yūko Takehara	3m
 Yūko Takenaka	3W
 Yūko Takeuchi	2a
-Yuko Takeyama	3EFjǬǭ
+Yuko Takeyama	3EFjǬ
 Yūko Tanaka	2Wahmn
 Yuko Taniguchi	3Wǵ
 Yūko Tatsushima	3p
@@ -2372,7 +2354,7 @@ Yüksel Öztan	3r
 Yüksel Pazarkaya	3W
 Yüksel Şanlı	3E
 Yuksel Saricicek|Yüksel Sarıçiçek	3E
-Yuksel Sariyar	3CEFǯ
+Yuksel Sariyar	3CEF
 Yüksel Şenol	3EF
 Yüksel Şişman	3EF
 Yüksel Sivrikaya	3EF

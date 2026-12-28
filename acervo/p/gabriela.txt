@@ -1,4 +1,4 @@
-Gabriela	3mȏ
+Gabriela	3mȌ
 Gabriela A Arciniegas	3W
 Gabriela Aberastury	3p
 Gabriela Abigail	3m
@@ -28,7 +28,7 @@ Gabriela Andrada	3a
 Gabriela Andrukonis	3Eī
 Gabriela Angaut	3E
 Gabriela Annija Andersone	3EFj
-Gabriela Antonia García Segura|Gabriela García	3CEFjǫǮǯ
+Gabriela Antonia García Segura|Gabriela García	3CEFjǫ
 Gabriela Antova	3EX
 Gabriela Antunes	3W
 Gabriela Arancibia	3a
@@ -159,7 +159,7 @@ Gabriela De Lemos Crespo	3EFj
 Gabriela Delgado	3cy
 Gabriela de Matos	3r
 Gabriela Demeterová	3m
-Gabriela Desangles	3aǴ
+Gabriela Desangles	3a
 Gabriela de Sousa	3AE
 Gabriela Dias	3AE
 Gabriela Díaz Alatriste	3hm
@@ -176,7 +176,7 @@ Gabriela Dubská	3p
 Gabriela Duca	3ET
 Gabriela Ducháčková	3E
 Gabriela Dudeková	3ě
-Gabriela Durlo	3İǴ
+Gabriela Durlo	3İ
 Gabriela Dzuríková	3a
 Gabriela E. Farias-Quilpidor	3cy
 Gabriela Eibenová	3Om
@@ -247,7 +247,7 @@ Gabriela Haja	3E
 Gabriela Hanuláková	3Eī
 Gabriela Hassel	3aǴ
 Gabriela Hebling	3m
-Gabriela Heclová	3aǲ
+Gabriela Heclová	3a
 Gabriela Hegedüs	3a
 Gabriela Heredia Abarca|Gabriela Heredia	3cly
 Gabriela Hermélyová	3mĀ
@@ -350,9 +350,9 @@ Gabriel Allende Gil de Biedma	3r
 Gabriel Allende Maíz	3r
 Gabriel Allier	3hm
 Gabriel Fernando Almeida|Gabriel Almeida	1BE
-Gabriel Almirón	3Waǳ
+Gabriel Almirón	3Wa
 Gabriela Lněničková	3EX
-Gabriel Alomar|Gabriel Alomar i Villalonga	3WĴǵ
+Gabriel Alomar|Gabriel Alomar i Villalonga	3WĴ
 Gabriel Alomar Esteve	3r
 Gabriel Alonso	1CEFĤǦǭ
 Gabriel Alonso de Herrera	3Wcy
@@ -364,9 +364,9 @@ Gabriel Altamirano	3EN
 Gabriel Altemark-Vanneryr	3EF
 Gabriel A. Lugo-García	3cy
 Gabriel Álvarez	1E
-Gabriel Álvarez de Toledo	3Wfěǵ
+Gabriel Álvarez de Toledo	3Wfě
 Gabriel Alves	1BEaıǴ
-Gabriel Álvez	3EFǨǮ
+Gabriel Álvez	3EFǨ
 Gabriela L. Villanueva-Gomila	3cy
 Gabriel Alw	3ad
 Gabriel Alziar	3cy
@@ -392,7 +392,7 @@ Gabriela Masaříková	3E
 Gabriela Masłowska	3ě
 Gabriela Massuh	3W
 Gabriel Amat	3pr
-Gabriel Amato	3EFĦǉǘǠǮ
+Gabriel Amato	3EFĦǉǘǠ
 Gabriela Matoušková	3EFj
 Gabriela Matuszek	3Wǵ
 Gabriel Amavizca	3EĪ
@@ -418,7 +418,7 @@ Gabriela Montero	2mĨ
 Gabriela Moreira	3Ĳ
 Gabriela Moreschi	3AE
 Gabriel Amoretti	3p
-Gabriela Moreyra	3İǴ
+Gabriela Moreyra	3İ
 Gabriela Morska	3a
 Gabriela Mosca	3ET
 Gabriela Mosqueira	3ES
@@ -444,7 +444,7 @@ Gabriel Andstén	3r
 Gabriela Negreanu	3W
 Gabriel Angelina Laeman	3m
 Gabriel-Ángel Rodríguez Millán	3f
-Gabriel Angulo	3aǴ
+Gabriel Angulo	3a
 Gabriela Nicacio	3AE
 Gabriela Nicholls	3cy
 Gabriela Nicola	3EK
@@ -487,7 +487,7 @@ Gabriela Pandrea	3EK
 Gabriela Pantůčková	3ET
 Gabriela Parra-Olea	3cy
 Gabriela Partyšová	3a
-Gabriela Patricia Chávez	3EFjĦǭ
+Gabriela Patricia Chávez	3EFjĦ
 Gabriela Paun	3ET
 Gabriela Paz	3ET
 Gabriela Pazmiño	3a
@@ -528,7 +528,7 @@ Gabriela Rachidi	3m
 Gabriela Radice	3W
 Gabriel Aragón	3m
 Gabriel Aranda	3EFĦ
-Gabriel Araújo Carvalho	3BEǋǭ
+Gabriel Araújo Carvalho	3BEǋ
 Gabriel Araya	3EN
 Gabriel Arbós	3d
 Gabriel Arbouin	3W
@@ -549,7 +549,7 @@ Gabriela Ricca	3EFgjĦ
 Gabriela Richardson	3m
 Gabriel Aristide Passot	3p
 Gabriela Rivera	3ET
-Gabriela Rivero	3amĒǴ
+Gabriela Rivero	3amĒ
 Gabriela Riveros Elizondo	3W
 Gabriel A.R. Melo	3cky
 Gabriel Arminjon	3W
@@ -605,7 +605,6 @@ Gabriela Scholtes	3Eī
 Gabriela Schöwe	3E
 Gabriela Sedláková	3Eī
 Gabriela Senra	3İ
-Gabriela Serpa	3Ǵ
 Gabriela Signori	3ě
 Gabriela Silvana Aguirre	3E
 Gabriela Silvia Beju	3s
@@ -667,7 +666,6 @@ Gabriela Vănoagă	3EG
 Gabriela Vaquer	3EFjǬ
 Gabriela Vařeková	3ES
 Gabriela Vargas	3EX
-Gabriela Vasileva	3Ǵ
 Gabriela Velasco	3a
 Gabriela Velasco Andreu	3ET
 Gabriela Velásquez	3a
@@ -704,7 +702,7 @@ Gabriela Yordanova	3m
 Gabriela Yumi	3AE
 Gabriela Zabavníková	3E
 Gabriela Záborszky	3W
-Gabriel Azaïs	3Wěǵ
+Gabriel Azaïs	3Wě
 Gabriela Zamišková	3E
 Gabriela Zamora	3a
 Gabriela Zapolska	2Wa

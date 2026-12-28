@@ -1,14 +1,14 @@
-Cornacchia	3ȁ
-Cornacchini	3ȁ
-Cornago	3ȅ
+Cornacchia	3Ǿ
+Cornacchini	3Ǿ
+Cornago	3Ȃ
 Cornald Maas	3W
 Cornal Hendricks	3E
-Cornall	3Ȅ
+Cornall	3ȁ
 Cornamusa	3m
-Cornășeanu	3ȇ
+Cornășeanu	3Ȅ
 Cornbread	3p
 Cornbugs	3m
-Corneanu	3ȇ
+Corneanu	3Ȅ
 Corne Basson	3E
 Corne Bodenstein	3E
 Corné Bornman	3E
@@ -20,7 +20,7 @@ Corneel De Ceulaer	3CEF
 Corneel De Coster	3EĬ
 Corneel Leegenhoek	3p
 Corneel Mertens	3m
-Corneel Seys	3EFǭ
+Corneel Seys	3EF
 Corneel van Kuyck	3W
 Corne Erasmus	3E
 Corné Fourie	3E
@@ -50,7 +50,7 @@ Corneille Trumelet	3ě
 Corneille Van Clève	3s
 Corneille Wellens	3E
 Corneil Lionel	3Eī
-Cornejo	3ȅ
+Cornejo	3Ȃ
 Cornejo Rodolfo	3E
 Corné Klijn	3Dm
 Corné Krige	3E
@@ -62,7 +62,7 @@ Cornel Bosoi	3m
 Cornel Brahaș	3W
 Cornel Bretscher	3E
 Cornel Bücken	3EĬ
-Cornel Buta	3EFǭ
+Cornel Buta	3EF
 Cornel Călugăreanu	3EK
 Cornel Cernea	3EFg
 Cornel Chin-Sue	3EF
@@ -91,7 +91,7 @@ Cornel Gheorghe	3E
 Cornel Gheti	3EF
 Cornel Hațegan	3c
 Cornélia Africana|Cornelia	2Wǻ
-Cornelia	2ėǻȍȏ
+Cornelia	2ėǻȊȌ
 Cornélia Cinila|Cornelia	2ǻ
 Cor Aalten|Cornelia Aalten	3E
 Cornelia Achenbach	3W
@@ -176,7 +176,7 @@ Cornelia Foss	3p
 Cornelia Frances	3a
 Cornelia Frances Jefferson	3m
 Cornelia Franz	3W
-Conny Froboess|Cornelia Froboess	2amǾ
+Conny Froboess|Cornelia Froboess	2am
 Cornelia Frölich	3E
 Cornelia Funke	2W
 Cornelia Gaskins Harcum	3c
@@ -243,7 +243,7 @@ Ellis Cordelia Knight|Cornelia Knight	3W
 Cornelia Kocsis Josan	3p
 Cornelia Köndgen	3a
 Cornelia Koppetsch	3ě
-Cornelia Kramer	3EFjǮ
+Cornelia Kramer	3EFj
 Cornelia Kraske	3e
 Cornelia Krause	3cy
 Cornelia Kuhnert	3W
@@ -306,7 +306,7 @@ Cornelia Parker	3s
 Cornelia Pavlovici	3a
 Cornelia Peels	3EFjǩ
 Cornelia Pfohl	3E
-Cornelia Phillips Spencer	3Wěǵ
+Cornelia Phillips Spencer	3Wě
 Cornelia Pillat	3W
 Cornelia Pohl	3EFjǣ
 Cornelia Polit	3EN
@@ -344,7 +344,7 @@ Cornelia Schröder-Auerbach	3m
 Cornelia Schulz	3s
 Cornelia Seebacher	3E
 Cornelia Serrurier	3W
-Cornelia Sharpe	3aǴǷ
+Cornelia Sharpe	3aǷ
 Cornelia Sideri	3E
 Cornelia și Lupu Rednic	3m
 Cornelia Simon-Bach	3p
@@ -413,9 +413,9 @@ Cornelia Wusowski	3W
 Cornelia Wyngaarden	3s
 Cornelia Zambeccari	3W
 Cornelia Zanger	3ě
-Cornélie	3ȍ
+Cornélie	3Ȋ
 Cornelie Booth	3Wm
-Cornélie Caroline van Asch van Wijck|C.C. van Asch van Wijck	3sǴ
+Cornélie Caroline van Asch van Wijck|C.C. van Asch van Wijck	3s
 Cornélie Falcon	3Om
 Cornélie Huygens	3W
 Cornélie Jenny van de Velde	3p
@@ -428,7 +428,7 @@ Cornel-Ilie Șerban	3E
 Cornelio A. Bota-Sierra	3cy
 Cornélio a Lápide|Cornelius a Lapide	3W
 Cornelio August Doelter y Cisterich|Cornelio Doelter	3c
-Cornelio, Cardinal Bentivoglio|Cornelio Bentivoglio	3Wǵ
+Cornelio, Cardinal Bentivoglio|Cornelio Bentivoglio	3W
 Kornelije Budinić|Cornelio Budinis	3r
 Cornelio Cantera	3Wcy
 Cornelio Cuevas	3EFǫǬ
@@ -445,7 +445,7 @@ Cornelio Hilado	3W
 Cornélio Lupo|Cornelius Lupus	3ǻ
 Cornelio Malvasia	3cĝ
 Cornelio Marchetto	3EFǒǤ
-Cornélio Nepos|Cornelius Nepos	1Wěǵǻ
+Cornélio Nepos|Cornelius Nepos	1Wěǻ
 Cornelio Padilla	3EĬ
 Cornélio Pena|Cornélio Penna	3bpw
 Cornélio Pereira de Magalhães	3ĳ
@@ -648,7 +648,7 @@ Cornelis Immig	3m
 Cornelis Jacobsz. Delff	3p
 Cornelis Jacobus Brill	3r
 Cor Gorter|Cornelis Jacobus Gorter	3c
-Cornelis Jacobus Langenhoven	3Wǵ
+Cornelis Jacobus Langenhoven	3W
 Cornelis Jacobus Snijders	3ĝ
 Cornelis Jacobus Swierstra	3cy
 Cornelis Jacobus Warners	3c
@@ -695,9 +695,9 @@ Kees Kalkman|Cornelis Kalkman	3cy
 Cornelis Kasje	3W
 Cornelis Keesman	3r
 Cornelis Kemp|Cornelius Kempius	3ě
-Cornelis Ketel	3WprsǵǼ
+Cornelis Ketel	3WprsǼ
 Cornelis Kick	3p
-Cornelis Kiliaan	3WěǵǼ
+Cornelis Kiliaan	3WěǼ
 Cornelis Kimmel	3p
 Cornelis Koekkoek	3p
 Cornelis Kolm	3EU
@@ -773,8 +773,8 @@ Cornelis Schenk	3a
 Cornelis Schrevel	3Ĕ
 Cornelis Schut	3p
 Cornelis Schuyt	3mǼ
-Cornelisse	3ȉ
-Cornelissen	3ȉ
+Cornelisse	3Ȇ
+Cornelissen	3Ȇ
 Cornelis Sibe	3Eī
 Cornelis Simon Meijer	3ct
 Cornelis Slob	3r
@@ -862,7 +862,7 @@ Cornelis Vermeyen	3p
 Anne Cornelis Veth|Cornelis Veth	3W
 Cornelis Volpartsz	3p
 Cornelis Vreedenburgh	3p
-Cornelis Vreeswijk	3WamuǵǾǿ
+Cornelis Vreeswijk	3Wamuǵ
 Cornelis Weber	3E
 Cornelis Wegener Sleeswijk	3r
 Cornelis Wehlburg	3cy
@@ -920,7 +920,7 @@ Corneliu Riegler	3EK
 Corneliu Robe	3EFǯ
 Corneliu Rusu	3E
 Papa Cornélio|Cornelius	1ėǻ
-Cornelius	2DWcmǻȀȏ
+Cornelius	2DWcmǻȌ
 Cornelius Adler	3EK
 Cornelius Alfred Moloney	3cy
 Cornelius Alvetanus Arnsrodius	3f
@@ -1027,12 +1027,12 @@ Cornelius Høyer|Cornelius Hoeyer	3cpy
 Cornelius Hogan	3CEF
 Cornelius Hubertus Carolus Grinwis	3ct
 Cornelius Hudson	3EK
-Cornelius Huggins	3CEFǭ
+Cornelius Huggins	3CEF
 Cornelius Hurlbut Jr.	3c
 Cornelius Ingram	3EKĪ
 Cornelius Jackson	3EK
 Cornelius Jacobsen May	3Q
-Cornelius Jakhelln	3Wmuķǵ
+Cornelius Jakhelln	3Wmuķ
 Cornelius Jansenius|Cornelius Jansen	3W
 Cornelius Jansen Walter Winter	3p
 Cornelius-Jean-Joseph Tuerlinckx	3hm
@@ -1123,7 +1123,7 @@ Cornelius Smith junior|Cornelius Smith Jr.	3a
 Cornelius Sol	3r
 Cornelius Spermon|Kees Spermon	3p
 Cornelius Stanton	3m
-Cornelius Stewart	3EFǮǯ
+Cornelius Stewart	3EF
 Cornelius Suhr	3p
 Cornelius Sulla Felix	3ǻ
 Cornelius Swartwout	3c
@@ -1180,7 +1180,7 @@ Corneliu Tamaș	3W
 Corneliu Vadim Tudor	3Wěǵ
 Corneliu Vasilescu	3p
 Cornel Judels	3W
-Cornell	3ĀȄ
+Cornell	3Āȁ
 Cornell Armstrong	3EĪ
 Cornell Borchers	2a
 Cornell Brockington	3EĪ
@@ -1232,7 +1232,7 @@ Cornel Orza	3EFǬ
 Cornel Oțelea	3Eĝ
 Cornel Palade	3a
 Cornel Patrichi	3an
-Cornel Pavlovici	3EFǮ
+Cornel Pavlovici	3EF
 Cornel Pelmuș	3E
 Cornel Penu	3E
 Cornel Piper	3E
@@ -1277,32 +1277,32 @@ Cornered	3ċ
 Cornershop	3m
 Cornerstone	36m
 Corné Steenkamp	3E
-Cornet	3Ȇ
-Cornett	3Ȃ
+Cornet	3ȃ
+Cornett	3ǿ
 Corné van Kessel	3EĬ
 Corne Van Stuijvenberg	3E
-Cornewall	3Ȅ
+Cornewall	3ȁ
 Corné Weilbach	3E
 Corney Schlegel	3EK
 Corney Swanepoel	3EN
-Cornfeld	3Ȃ
-Cornford	3Ȅ
+Cornfeld	3ǿ
+Cornford	3ȁ
 Corn Griffin	3EU
 CORN HEAD	3mā
 Corniel Els	3E
 Cor Niessen	3m
 Cornificia	3Wǵǻ
 Quinto Cornifício|Quintus Cornificius|Cornificius	3Wǵǻ
-Corniglioni	3ȁ
-Cornilescu	3ȇ
-Cornilliet	3Ȇ
-Cornish	3Ȅ
+Corniglioni	3Ǿ
+Cornilescu	3Ȅ
+Cornilliet	3ȃ
+Cornish	3ȁ
 Corn Mo	3mķ
 Corno	3p
-Cornut-Gentille	3Ȇ
-Cornwall	3Ȅ
-Cornwallis	3Ȅ
-Cornwell	3Ȅ
+Cornut-Gentille	3ȃ
+Cornwall	3ȁ
+Cornwallis	3ȁ
+Cornwell	3ȁ
 Corny Collins	3am
 Corny Littmann	3EFamǣ
 Corny Ostermann	3mĀ

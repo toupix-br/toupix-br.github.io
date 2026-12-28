@@ -1,11 +1,11 @@
 Taka	3am
-Takaaki	3ȋ
+Takaaki	3Ȉ
 Takaaki Aihara	3a
 Takaaki Asai	3m
 Takaaki Enoki	3a
 Takaaki Fujii	3cy
 Takaaki Fujioka	3m
-Takaaki Fujisada	3EFǬǯ
+Takaaki Fujisada	3EFǬ
 Takaaki Hachisuka	3W
 Takaaki Hamaguchi	3E
 Takaaki Hayashi	3E
@@ -43,7 +43,7 @@ Takaaki Mitarai	3EK
 Takaaki Morinaka	3W
 Takaaki Nakagami	3EP
 Takaaki Nakahashi	3m
-Takaaki Nakamura	3EFUǬǮ
+Takaaki Nakamura	3EFUǬ
 Takaaki Nakazuru	3E
 Takaaki Nishikawa	3mĀ
 Takaaki Nomi	3a
@@ -82,18 +82,18 @@ Taka Atsugi	3d
 Takaatsu Kinoshita	3mu
 Takabatake Gorō	3c
 Takabatake Shigebu	3W
-Takabayashi	3ȃ
+Takabayashi	3Ȁ
 Takabayashi Ginji	3a
 Takabayashi Kenzo	3Ĕ
 Taka Boom	3m
 Taka Borja	3EF
 Takabva Mawaya	3EFg
-Takáč	3ȇ
-Takách	3ȇ
+Takáč	3Ȅ
+Takách	3Ȅ
 Takacha	3mā
 Takachiho Nobumaro	3cy
-Takachika	3ȋ
-Takács	3ȇ
+Takachika	3Ȉ
+Takács	3Ȅ
 Takada Enjō	3p
 Takada Giichirō	3WĔ
 Takada Keiho	3p
@@ -106,7 +106,7 @@ Takae Ohnishi	3m
 Takae Okamura	3a
 Takae Terasawa	3EĮ
 Takae Yamamoto	3a
-Takafumi	3ȋ
+Takafumi	3Ȉ
 Takafumi Akahoshi	2EFǬǯ
 Takafumi Asano	3EK
 Takafumi Fujita	32m
@@ -119,7 +119,7 @@ Takafumi Honda	3am
 Takafumi Hori	2CEFǬǯ
 Takafumi Imai	3a
 Takafumi Isomura	3ě
-Takafumi Itō	3EMǰ
+Takafumi Itō	3EM
 Takafumi Iwasaki	3mu
 Takafumi Kanazawa	3EFǬǭ
 Takafumi Kawabata	3EWm
@@ -172,7 +172,7 @@ Takafumi Yoshimoto	2CEFǬǭ
 Takafusa Itagaki	3E
 Takafusa Nakamura	3ě
 Takafusa Satō	3W
-Takagaki	3ȃ
+Takagaki	3Ȁ
 Taka Gangué|Taka N'Gangué	3Eī
 Takagawa Bunsen	3p
 Takagenji Satoshi	3E
@@ -182,11 +182,11 @@ Takagi & Ketra	3m
 Takagi Koichi	3W
 Takagi Masakatsu|Masakatsu Takagi	3mĨ
 Takagi Sadatake	3p
-Takagishi	3ȃ
+Takagishi	3Ȁ
 Yojiro Takahagi|Takahagi Yojiro	2Ǭǯ
-Takahara	3ȃ
+Takahara	3Ȁ
 Takahara Onogi	3r
-Takaharu	3ȋ
+Takaharu	3Ȉ
 Takaharu Furukawa	2E
 Takaharu Hashikawa	3m
 Takaharu Hattori	3cy
@@ -203,7 +203,6 @@ Takaharu Nakai	3E
 Takaharu Nakajima	3E
 Takaharu Nishimi	3r
 Takaharu Nishino	2EFǬǭ
-Takaharu Ōi	3ǲ
 Takaharu Okuma	3d
 Takaharu Otsuka	3c
 Takaharu Ozaki	3d
@@ -232,11 +231,11 @@ Takahashi Shizuo	3cy
 Takahashi, Toshiya	3W
 Takahashi Unosuke	3ct
 Takahashi Untei	3p
-Takahashi Yoshihiko|Yoshihiko Takahashi	3EaĮǲ
+Takahashi Yoshihiko	3EaĮ
 Takahashi Yoshitoki	3c
 Takahashi Yūichi	3p
 Takahashi Yuseki	3E
-Takahide	3ȋ
+Takahide	3Ȉ
 Takahide Adachi	3a
 Takahide Akimoto	3a
 Takahide Arai	3EĮ
@@ -255,7 +254,7 @@ Takahide Umebachi	2EFǬǯ
 Takahide Yamamoto	3hm
 Takahide Yasuda	3m
 Taka Higashino	3EP
-Takahiko	3ȋ
+Takahiko	3Ȉ
 Takahiko Aikawa	3m
 Takahiko Akiyama	3d
 Takahiko Beppu	3EĮ
@@ -291,11 +290,11 @@ Takahiko Yamahori	3E
 Takahiko Yamamura	3Eī
 Takahiko Yamanouchi	3c
 Takahiko Yanagisawa	3ar
-Takahira	3ȃ
+Takahira	3Ȁ
 Takahira Yamaguchi	3c
 Takahiro	3Wam
 Takahiro Abe	3Em
-Takahiro Akimoto	3EFǬǯ
+Takahiro Akimoto	3EFǬ
 Takahiro Andō	3am
 Takahiro Anno	3EW
 Takahiro Ao	3EU
@@ -328,7 +327,7 @@ Takahiro Futagawa	2CǬǯ
 Takahiro Gyōten	3a
 Takahiro Hamada	3a
 Takahiro Haruta	3EĪ
-Takahiro Hatakeda	3EFǬǭ
+Takahiro Hatakeda	3EFǬ
 Takahiro Hattori	3Eī
 Takahiro Hayano	3E
 Takahiro Hayashi	3E
@@ -337,7 +336,7 @@ Takahiro Hiraga	3m
 Takahiro Hirai	3a
 Takahiro Hirano	3a
 Takahiro Hiraoka	3Wm
-Takahiro Hōjō	3amǲ
+Takahiro Hōjō	3am
 Takahiro Horie	3EFdǬ
 Takahiro Hoshino	3mĨ
 Takahiro Hosokawa	3E
@@ -353,7 +352,7 @@ Takahiro Imakubo	3C
 Takahiro Imamura	3ad
 Takahiro Imanami	3EĮ
 Takahiro Inafuku	3mĨ
-Takahiro Inoue	3EFǬǭ
+Takahiro Inoue	3EFǬ
 Takahiro Irino	3EĮ
 Takahiro Ishihara	3Ed
 Takahiro Ishii	3a
@@ -371,7 +370,7 @@ Takahiro Kamijō	3EĮ
 Takahiro Kamiya	3cy
 Takahiro Kanamori	3EĮ
 Takahiro Kaneko	2EmĮ
-Takahiro Kanemitsu	3EFǬǭ
+Takahiro Kanemitsu	3EFǬ
 Takahiro Kanzaki	3m
 Takahiro Kasahara	3E
 Takahiro Katō	2EamĮ
@@ -380,7 +379,7 @@ Takahiro Kauchi	3m
 Takahiro Kawachi	3a
 Takahiro Kawaguchi	3a
 Takahiro Kawai	3ct
-Takahiro Kawaji	3EFǬǭ
+Takahiro Kawaji	3EFǬ
 Takahiro Kawamura	2EFǘǬǯ
 Takahiro Kawasaki	3EĮ
 Takahiro Kawashima	3m
@@ -517,7 +516,7 @@ Takahiro Sumi	3a
 Takahiro Sunada	3Eī
 Takahiro Suwa	3Eǰ
 Takahiro Suzuki	2EFWaĮǬ
-Takahiro Taguchi	3CEFǬǭ
+Takahiro Taguchi	3CEFǬ
 Takahiro Takagi	2EFgǬ
 Takahiro Takeishi	3EFǬ
 Takahiro Takeyasu	3E
@@ -525,7 +524,7 @@ Takahiro Tamura	2EWa
 Takahiro Tanaka	2EFcĮǬǭ
 Takahiro Tanio	3EFǬǮ
 Takahiro Tanzō	3E
-Takahiro Tasaki	3EFǬǭ
+Takahiro Tasaki	3EFǬ
 Takahiro Terachi	3ET
 Takahiro Terao	3a
 Takahiro Terui	3E
@@ -550,9 +549,9 @@ Takahiro Wada	3E
 Takahiro Watanabe	2EmĮ
 Takahiro Yagame	3cy
 Takahiro Yamada	2GUmĩīķǬǯ
-Takahiro Yamaguchi	2EFWǬǭǲ
+Takahiro Yamaguchi	2EFWǬǭ
 Takahiro Yamakawa	3E
-Takahiro Yamamoto	2EFUVaǬǭ
+Takahiro Yamamoto	2EFUVaǬ
 Takahiro Yamanaka	3m
 Takahiro Yamanishi	2EFǬǭ
 Takahiro Yamanoi	3c
@@ -574,7 +573,7 @@ Takahiro Yoshimizu	3a
 Takahiro Yoshimura	3EK
 Takahiro Yoshino	3a
 Takahiro Yumoto	3a
-Takahisa	3ȋ
+Takahisa	3Ȉ
 Takahisa Fujimoto	3EĮ
 Takahisa Fujinami	3EP
 Takahisa Furukawa	3p
@@ -583,7 +582,7 @@ Takahisa Han'ya	3c
 Takahisa Hayakawa	3EĮ
 Takahisa Hoshiba	3EĮ
 Takahisa Igarashi	3W
-Takahisa Iwamura	3EFǬǮ
+Takahisa Iwamura	3EFǬ
 Takahisa Kitahara	3EFǬǯ
 Takahisa Maeyama	3a
 Takahisa Masuda	3EUam
@@ -602,7 +601,7 @@ Takahisa Suzuki	3EĮ
 Takahisa Tanaka	3W
 Takahisa Ueno	3EĮ
 Takahisa Yoshida	3Eī
-Takahito	3ȋ
+Takahito	3Ȉ
 Takahito Abe	3m
 Takahito Chiba	2EFǬǭ
 Takahito Eguchi	3mĨ
@@ -638,16 +637,16 @@ Takahito Takemaru	3E
 Takahito Takeyama	3E
 Takaho Kojima	3E
 Takaho Watayō	3c
-Takai	3ȃ
-Takaichi	3ȃ
+Takai	3Ȁ
+Takaichi	3Ȁ
 Takaichi Yamada	3W
 Takai Kitō	3W
 Takai Kozan	3p
 Takai Makisi	3E
 Taka Isawa	3W
-Takaishi	3ȃ
+Takaishi	3Ȁ
 Ta'Kaiya Blaney	3am
-Takaji	3ȋ
+Takaji	3Ȉ
 Takaji Matsui	3cy
 Takaji Mori	2CǬǯ
 Takaji Nishizawa	3Wǵ
@@ -656,11 +655,11 @@ Takaji Takebayashi	3EN
 Takaji Tsuda	3r
 Takaji Wakita	3Ĕ
 Takaji Young Yen	3E
-Takajō	3ȃ
+Takajō	3Ȁ
 Takajo Mitsuhashi	3Wǵ
 Takakane Hashimoto	3EĮ
 Takaka Saito|Takako Saito	3ps
-Takakazu	3ȋ
+Takakazu	3Ȉ
 Takakazu Hara	3a
 Takakazu Horiuchi	3W
 Takakazu Mozume	3W
@@ -671,12 +670,12 @@ Takakazu Shimauchi	3ct
 Takakazu Yumoto	3cy
 Takakeishō Mitsonobu|Takakeishō Takanobu	3E
 Takakento Terutora	3E
-Takaki	3ȋ
+Takaki	3Ȉ
 Takaki Fukumitsu	2EFǬǮ
 Takaki Horigome	3Wmķ
 Takaki Ishida	3EKa
 Takaki Iwato	3E
-Takaki Kanda	3EFǬǮ
+Takaki Kanda	3EFǬ
 Takaki Kanehiro	3Ĕ
 Takaki Koyama	3EV
 Taka Kikukawa	3p
@@ -689,8 +688,8 @@ Takaki Ose	3EF
 Takaki Ōtomari	3a
 Taka Kishida	3W
 Takaki Shigemitsu	3EFǬǭ
-Takaki Soga	3EFǬǯ
-Takaki Soya	3EMǲ
+Takaki Soga	3EFǬ
+Takaki Soya	3EM
 Takaki Tomozawa	3EFǬǭ
 Takaki Uda	3a
 Takakiyo Nakazawa	3c
@@ -775,7 +774,7 @@ Takako Shinnozuka	3a
 Takako Shinoda	3cly
 Takako Shinohara	3EV
 Takako Shirai	3EVm
-Takako Sugiyama	3EFjǬǮ
+Takako Sugiyama	3EFjǬ
 Takako Takahashi	3WmĨ
 Takako Takako	3Q
 Takako Takamura	3E
@@ -802,14 +801,14 @@ Takako Yazaki	3E
 Takako Yazawa	3W
 Takako Yokomura	3r
 Takako Yumishima	3m
-Takaku	3ȃ
+Takaku	3Ȁ
 Takaku Aigai	3p
 Takaku Fuke	3EMǰ
 Takakuni Sueyoshi	3f
-Takakura	3ȃ
+Takakura	3Ȁ
 Takakura Teru|Teru Takakura	3W
 Takaku Ryūko	3p
-Takakuwa	3ȃ
+Takakuwa	3Ȁ
 Takalani Mazhamba	3EF
 Takalani Ndlovu	3EU
 Takale Tuna	3E
@@ -820,7 +819,7 @@ Takamaro Shigaraki	3Wf
 Takamaru Nigawa	3W
 Takamaru Sasaki	3Wa
 Takamaru Seko	3a
-Takamasa	3ȋ
+Takamasa	3Ȉ
 Takamasa Abiko	3EFǬǮ
 Takamasa Anai	3E
 Takamasa Aoki|Aoki Takamasa	3m
@@ -856,11 +855,11 @@ Takamasa Watanabe	2EFǬǯ
 Takamasa Yamanaka	3m
 Takamasa Yamazaki	3EFǬǭ
 Takamasa Yoshizaka	3r
-Takamatsu	3ȃ
+Takamatsu	3Ȁ
 Takamatsu Ryoūn	3Ĕ
 Takamatsu Toyokichi	3c
 Takamatsu Yoshie	3W
-Takami	3ȋ
+Takami	3Ȉ
 Takami Akai	3dĞ
 Takami Asano	3muķ
 Takamichi Fujiwara	3EK
@@ -893,7 +892,7 @@ Takami Sakurai	3a
 Takamisato Katsuyoshi	3E
 Takamisugi Takakatsu	3E
 Takami Takeuchi	3EK
-Takamitsu	3ȋ
+Takamitsu	3Ȉ
 Takamitsu Azuma	3r
 Takamitsu Fukuchi	3a
 Takamitsu Fukushima	3EĮ
@@ -924,25 +923,25 @@ Takamiyama Daigorō	3E
 Takamiyama Sogoro	3E
 Takamiyama Torinosuke	3E
 Takami Yoshimoto	3a
-Takamori	3ȃȋ
+Takamori	3ȀȈ
 Takamori Kentetsu	3W
-Takamoto	3ȃ
+Takamoto	3Ȁ
 Takamoto Katsuta	3EP
 Takam Tallam	3E
 Takamune Kuriki	3p
 Takamune Negishi	3mĩ
-Takamura	3ȃ
+Takamura	3Ȁ
 Takamura Kodama	3p
 Takamura Kōun	3s
 Takamura Mukuo	3d
 Takamura Tōru	3W
-Takamure Itsue	3Wěǵ
+Takamure Itsue	3Wě
 Takanaga Kido	3E
 Takana Miyamoto	3mĀĨ
-Takanao	3ȋ
+Takanao	3Ȉ
 Takanao Fujii	3c
 Takanao Sato	3E
-Takanari Endo	3EFǬǯ
+Takanari Endo	3EFǬ
 Takanari Hayamizu	3EĮ
 Takanari Murakami	3EĪ
 Takanari Suefuji	3C
@@ -954,8 +953,8 @@ Takane Lui	3m
 Takane Mozume	3W
 Takane no Nadeshiko	3m
 Takani Megumi	3Ĕ
-Takanishi	3ȃ
-Takanobu	3ȋ
+Takanishi	3Ȁ
+Takanobu	3Ȉ
 Takanobu Honda	3m
 Takanobu Horikawa	3E
 Takanobu Hozumi	3a
@@ -965,7 +964,7 @@ Takanobu Kitano	3cy
 Takanobu Kobayashi	3W
 Takanobu Kominato	3EFǬ
 Takanobu Komiyama	2EFǬǭ
-Takanobu Kondo	3EFǬǯ
+Takanobu Kondo	3EFǬ
 Takanobu Masuda	3mĨ
 Takanobu Matsuoka	3EĮ
 Takanobu Minami	3E
@@ -992,7 +991,7 @@ Takanohana Takeya	3E
 Takanoiwa Yoshimori	3E
 Takanomine Akihiko	3E
 Takanonami Sadahiro	3E
-Takanori	3ȋ
+Takanori	3Ȉ
 Takanori Aki	3Ğ
 Takanori Aoki	3E
 Takanori Arisawa	3mēĨ
@@ -1009,14 +1008,14 @@ Takanori Hamachika	3a
 Takanori Hamada	3E
 Takanori Hamaguchi	3W
 Takanori Hatakeyama	3EUa
-Takanori Hatano	3EFǬǯ
+Takanori Hatano	3EFǬ
 Takanori Higuchi	3a
 Takanori Hiura	3m
 Takanori Hoshi	3EĮ
 Takanori Hoshino	3a
 Takanori Ichikawa	3Eī
 Takanori Ichimura	3E
-Takanori Ikeda	3EFǬǮ
+Takanori Ikeda	3EFǬ
 Takanori Ishii	3CE
 Takanori Ishikawa	3cy
 Takanori Itakura	3m
@@ -1089,7 +1088,7 @@ Takanoyama Saburo	3E
 Takanoyama Shuntaro	3E
 Takano Yuzan	3W
 Takanyi Garanganga	3ET
-Takao	3ȃȋ
+Takao	3ȀȈ
 Takao Akama	3c
 Takao Andō	3Ĕ
 Takao Asakura	3EĪ
@@ -1120,8 +1119,8 @@ Takao Ikariya	3c
 Takao Inoue	3EaĮ
 Takao Ise	3EĮ
 Takao Ishii	3Ea
-Takao Ishikawa	3EFǬǭ
-Takao Ishima	3EFǬǯ
+Takao Ishikawa	3EFǬ
+Takao Ishima	3EFǬ
 Takao Ishizawa	3Eī
 Takao Isokawa	3E
 Takao Itino	3cy
@@ -1211,7 +1210,7 @@ Takao Ōmori	3Eǰ
 Takao Ono	3r
 Takao Orii	2CEFǬ
 Takao Ōsaki	3EĮ
-Takao Ōsawa	3amǴ
+Takao Ōsawa	3am
 Takao Ōshima	3W
 Takao Ōyama	3a
 Takao Oyamada	3EĮ
@@ -1269,8 +1268,8 @@ Takao Yotsuji	3d
 Takao Zaizen	3EĮ
 Takao Zushi	3a
 Taka Perry	3m
-Takara	3mȃ
-Takarada	3ȃ
+Takara	3mȀ
+Takarada	3Ȁ
 Takarafuji Daisuke	3E
 Takara Fujimoto	3m
 Takaragawa Ishigorō	3E
@@ -1284,13 +1283,13 @@ Takara Suda	3E
 Takara Tsujigaki	3E
 Takari Hickle	3EĪ
 Takariya Napaltjarri	3p
-Takaró	3ȇ
+Takaró	3Ȅ
 TAKAROT	3m
 Takar Paja	3E
 Takaryu Naoya	3E
 Takasago Uragoro	3E
 Takasahi Ishiguro	3E
-Takasaki	3ȃ
+Takasaki	3Ȁ
 Takasaki Fumihiko	3c
 Takasaki Masakaze	3W
 Takase Baisei	3W
@@ -1330,7 +1329,7 @@ Takashi Asano	3amĩ
 Takashi Asuka	3W
 Takashi Atōda	3W
 Takashi Ayano	3a
-Takashi Azuma	3EFMǬǭ
+Takashi Azuma	3EFMǬ
 Taka Shibata	3Eī
 Takashi Chinen	3EG
 Takashi Chino	3W
@@ -1390,7 +1389,7 @@ Takashi Hayasaka	3W
 Takashi Hayashi	3EĮ
 Takashi Hayashikawa	3mĨ
 Takashi Hayashita	3c
-Takashi Hazama	3EFǬǯ
+Takashi Hazama	3EFǬ
 Takashi Hibiki	3c
 Takashi Hida	3EĮ
 Takashi Hidai	3E
@@ -1503,7 +1502,7 @@ Takashi Kato	3Ec
 Takashi Kawaguchi	3EV
 Takashi Kawai	2EacĮ
 Takashi Kawamoto	3f
-Takashi Kawamura	3EFWǬǮ
+Takashi Kawamura	3EFWǬ
 Takashi Kawanishi	2Ǭǯ
 Takashi Kawano	3EFǬǭ
 Takashi Kawasaki	3EĮ
@@ -1554,8 +1553,8 @@ Takashi Kusaka	3EĮ
 Takashi Kusakawa	3W
 Takashi Kushida	3E
 Takashi Kuwahara	2CEFǬǯ
-An Takashima	3aǴ
-Takashi Maeda	2EFgĮǬǭ
+An Takashima	3a
+Takashi Maeda	2EFgĮǬ
 Takashi Maejima	3a
 Takashi Maema	3EĮ
 Takashima Gensatsu	3W
@@ -1593,7 +1592,7 @@ Takashi Miyagawa	3cy
 Takashi Miyahira	3E
 Takashi Miyajima	3ě
 Takashi Miyake	3E
-Takashi Miyamoto	3EFǬǯ
+Takashi Miyamoto	3EFǬ
 Takashi Miyanari	3EFǬ
 Takashi Miyasaka	3mħ
 Takashi Miyata	3Wcy
@@ -1604,7 +1603,7 @@ Takashi Mizuhashi	3m
 Takashi Mizuno	2EFcĮǬǮ
 Takashi Mizunuma	2CaǬǯ
 Takashi Mizutani	3EĮ
-Takashi Mori	3EFǬǯ
+Takashi Mori	3EFǬ
 Takashi Morieda	3W
 Takashi Morimoto	3Wm
 Takashi Morio	3mĨ
@@ -1619,7 +1618,7 @@ Takashi Muramatsu	3W
 Takashi Murauchi	3aǴ
 Takashi Murayama	3ES
 Takashi Mutō	3EĮ
-Takashina	3ȃ
+Takashina	3Ȁ
 Takashi Nagai	3EWĔ
 Takashi Nagano	2Wdmĩ
 Takashi Nagao	3E
@@ -1673,7 +1672,7 @@ Takashi Nokuo	3r
 Takashi Nomura	2Eadǰ
 Takashi Nonomura	3E
 Takashi Numazawa	3mħ
-Takashio	3ȃ
+Takashio	3Ȁ
 Takashi Obara	32mĨ
 Takashi Ochi	3m
 Takashi Oda	3cmy
@@ -1711,7 +1710,7 @@ Takashi Ōmama	3m
 Takashi Ōmori	3m
 Takashi Ōmura	3EĮ
 Takashi Onishi	2CEFǬǭ
-Takashi Ono	2EFUcmtǬǯ
+Takashi Ono	2EFUcmtǬ
 Takashi Onogi	3EĮ
 Takashi Onozuka	3a
 Takashi Osanai	3EĮ
@@ -1740,7 +1739,7 @@ Takashi Sambonsuge	2EFǬǭ
 Takashi Sanada	3ET
 Takashi Sasagawa	3EĮ
 Takashi Sasaki	2Eamħǰ
-Takashi Sasano	3EFaǬǮ
+Takashi Sasano	3EFaǬ
 Takashi Sato	1EFMacmyĨǬǰ
 Takashi Satomi	3a
 Takashi Sawa	3acy
@@ -1768,8 +1767,8 @@ Takashi Shirôzu	3cy
 Takashi Shōda	3r
 Takashi Shoji	2CEFWmǬǯ
 Takashi Soeda	3EFcǬǯ
-Takashi Soejima	3EFǬǯ
-Takashi Sorimachi	3amǴ
+Takashi Soejima	3EFǬ
+Takashi Sorimachi	3am
 Takashi Sotohara	3p
 Takashi Suda	3c
 Takashi Sudô	3a
@@ -1824,7 +1823,7 @@ Takashi Tsuburai	3E
 Takashi Tsuchida	3c
 Takashi Tsuda	3a
 Takashi Tsuji	3E
-Takashi Tsukamoto	3amǴ
+Takashi Tsukamoto	3am
 Takashi Tsukinoki	3d
 Takashi Tsukiura	3cy
 Takashi Tsumura	3a
@@ -1840,7 +1839,7 @@ Takashi Uemoto	3EĮ
 Takashi Uemura	2CEFWǬǮ
 Takashi Ueno	3EĮ
 Takashi Uezumiya	3a
-Takashi Ujiie	3EFǬǯ
+Takashi Ujiie	3EFǬ
 Takashi Ujita	3d
 Ukaji Takashi|Takashi Ukaji	3a
 Takashi Umeda	2EFhmǬǯ
@@ -1879,7 +1878,7 @@ Takashi Yamashita	3EFW
 Takashi Yamauchi	3p
 Takashi Yamazaki	3dmĨ
 Takashi Yanagimoto	3cy
-Takashi Yanase	3WmĴǵ
+Takashi Yanase	3WmĴ
 Takashi Yano	3EWĮ
 Takashi Yasuda	3a
 Takashi Yōfu	3mu
@@ -1900,10 +1899,10 @@ Takashi Yūki	1a
 Takasi Tokioka	3cy
 Takasi Tuyama	3cy
 Takasi Yamazaki	3cy
-Takasu	3ȃ
+Takasu	3Ȁ
 Takasue Ito	3E
-Takasugi	3ȃ
-Takasuke	3ȋ
+Takasugi	3Ȁ
+Takasuke	3Ȉ
 Takasuke Gotō	3EFǗǬ
 Takasuke Kida	3mħĨ
 Takasuke Kume	3EM
@@ -1915,13 +1914,13 @@ Takataka Inōe	3a
 Taka Takao	3a
 Takata Masahiro	3d
 Takata Mashiho	3m
-Takatani	3ȃ
+Takatani	3Ȁ
 Takatarō Kataoka	3a
 Takatarō Kigi	3W
 Takatarō Kimura	3fě
 Takata Shin'ichi|Shin'ichi Takata	32hm
 Takateru Ifukube	3W
-Takatō	3ȋ
+Takatō	3Ȉ
 Takato Enokida	3a
 Takato Gohō	3a
 Takato Hara	3EK
@@ -1949,7 +1948,7 @@ Takatōriki Tadashige	3Eǰ
 Takatori Wakanari	3p
 Takato Saito	3EK
 Takato Sasano	3a
-Takatoshi	3ȋ
+Takatoshi	3Ȉ
 Takatoshi Abe	3Eī
 Takatoshi Akutagawa	3p
 Takatoshi Chiba	3m
@@ -1963,7 +1962,7 @@ Takatoshi Kaneko	3a
 Takatoshi Kishikawa	3EĮ
 Takatoshi Kurose	3E
 Takato Shimada	3m
-Takatoshi Matsumoto	2EFMǬǭǰ
+Takatoshi Matsumoto	2EFMǬǭ
 Takatoshi Mitsui|Mitsui Takatoshi	3Ğ
 Takatoshi Mori	3EN
 Takatoshi Nakatani	3cy
@@ -1978,12 +1977,12 @@ Takatoshi Ueno	3cy
 Takato Suzuki	3Eī
 Takato Takeuchi	3EFǬ
 Takato Toguchi	3EU
-Takato Yamamoto	3EFpǜǬǯ
+Takato Yamamoto	3EFpǜǬ
 Takato Yonemitsu	3a
 Takato Yonemoto	3a
 Takatoyo Yamaguchi	3E
-Takatsu	3ȃ
-Takatsugu	3ȋ
+Takatsu	3Ȁ
+Takatsugu	3Ȉ
 Takatsugu Awazu	3a
 Takatsugu Chikamatsu	3a
 Takatsugu Hashiguchi	3E
@@ -1996,15 +1995,15 @@ Takatsugu Toguchi	3EĮ
 Takatsugu Tsumabuki	33Wm
 Takatsugu Uda	3E
 Takatsugu Wakabayashi	3m
-Takatsukasa	3ȃ
+Takatsukasa	3Ȁ
 Takatsukasa Fuyuhira	3W
 Takatsukasa Mototada	3W
 Takatsukasa Toshimichi	3m
 Takatsura Andō	3f
-Takauji	3ȋ
+Takauji	3Ȉ
 Takau Lutua	3E
 Taka Wakamatso	3E
-Takaya	3ȃ
+Takaya	3Ȁ
 Takaya Aoyagi	3a
 Takaya Eguchi	3n
 Takaya Hama	3WĴ
@@ -2024,17 +2023,17 @@ Takaya Kobayashi	3EĮ
 Takaya Kuroda	3a
 Takaya Kuroishi	3EFǬ
 Takaya Kurokawa	2EFgǬ
-Takayama	3ȃ
+Takayama	3Ȁ
 Takayama Chogyū	3Wf
 Takayama Seiichi	3W
 Takaya Matsutani	3a
-Takaya Mitsuka	3Eīǲ
+Takaya Mitsuka	3Eī
 Takaya Miyadera	3a
 Takaya Miyano	3a
 Takaya Mizutani	3d
 Takaya Monji	3E
 Takayan	3m
-Takayanagi	3ȃ
+Takayanagi	3Ȁ
 Takaya Nakamura	3EFgǬ
 Takaya Numata	3EFǬ
 Takaya Oishi	2EFgǬ
@@ -2077,7 +2076,7 @@ Takaya Yamaguchi	3a
 Takaya Yamauchi	3am
 Takaya Yasue	3EN
 Takaya Yoshinare	3EFǬǯ
-Takayo	3ȋ
+Takayo	3Ȉ
 Takayo Agata	3r
 Takayo Fischer	3aǷ
 Takayo Hashi	3EM
@@ -2088,7 +2087,7 @@ Takayo Mimura	3a
 Takayo Ōkoshi	3m
 Takayo Ōtani	3a
 Takayo Ōyama	3am
-Takayoshi	3ȋ
+Takayoshi	3Ȉ
 Takayoshi Aida	3EU
 Takayoshi Amma	2CEFǬǯ
 Takayoshi Aoki	3f
@@ -2149,11 +2148,11 @@ Takayoshi Yasuda	3E
 Takayoshi Yoshioka	3Eī
 Taka Yoshiyuki	3p
 Takayo Siddle	3EK
-Takayuki	3ȋ
+Takayuki	3Ȉ
 Takayuki Abe	3EĬ
 Takayuki Aihara	3m
 Takayuki Akaike	3a
-Takayuki Akiyama	3EFǬǭ
+Takayuki Akiyama	3EFǬ
 Takayuki Ankō	3cy
 Takayuki Aoki	3EPcy
 Takayuki Arakaki	3EFǬǯ
@@ -2210,7 +2209,7 @@ Takayuki Ishizaki	3E
 Takayuki Isobe	3E
 Takayuki Ito	2EcměĨ
 Takayuki Iwai	3EmĮ
-Takayuki Iwakura	3EFǬǮ
+Takayuki Iwakura	3EFǬ
 Takayuki Iwao	3EĮ
 Takayuki Iwata	3cy
 Takayuki Kabuki	3E
@@ -2280,7 +2279,7 @@ Takayuki Mutō	2EFUǬ
 Takayuki Nagai	3EFǬ
 Takayuki Nagumo	3EĮ
 Takayuki Nakahara	2EFǬǮ
-Takayuki Nakamaru	3EFǬǯ
+Takayuki Nakamaru	3EFǬ
 Takayuki Nakamichi	3E
 Takayuki Nakamura	3m
 Takayuki Nakanishi	3c
@@ -2350,12 +2349,12 @@ Takayuki Takuma	3ad
 Takayuki Taniguchi	3E
 Takayuki Tanii	3Eī
 Takayuki Tashiro	3EV
-Takayuki Tateishi	3EFǬǯ
+Takayuki Tateishi	3EFǬ
 Takayuki Tazawa	3m
 Takayuki Terauchi	3EĮ
 Takayuki Tobiishi	3EFgǬ
 Takayuki Tonegawa	3m
-Takayuki Toyomitsu	3EFǬǯ
+Takayuki Toyomitsu	3EFǬ
 Takayuki Tsubaki	3a
 Takayuki Tsukada	3EĮ
 Takayuki Ueki	3Eǰ

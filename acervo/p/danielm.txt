@@ -72,7 +72,7 @@ Daniel Malvino	3AE
 Daniel Mameri	3AE
 Daniel Mammana	3EFĦǘ
 Daniel Man	3EFps
-Daniel Mananta	3aǴ
+Daniel Mananta	3a
 Daniel Manche	3aǶ
 Daniel Mancílla	3EFǫ
 Daniel Mancinelli	3EP
@@ -142,7 +142,7 @@ Daniel Martens	3EF
 Daniel Marthin	3E
 Daniel Martí	3Eī
 Daniel Martí i Varela	3EFǦ
-Daniel Martin|Dan Martin	1EFKNacĬǠǦǮ
+Daniel Martin|Dan Martin	1EFKNacĬǠǦ
 Daniel Martinange	3W
 Daniel Martinazzo	3E
 Daniel Martin Diaz	1p
@@ -194,8 +194,8 @@ Daniel Mathias Německý	3cmy
 Daniel Mathy	3CEFg
 Daniel Matousek	3m
 Daniel Matsau	3EFǪ
-Daniel Matsunaga	3BEıǬǯǴ
-Daniel Matsuzaka	3EFǬǭ
+Daniel Matsunaga	3BEıǬǴ
+Daniel Matsuzaka	3EFǬ
 Daniel Mattar	3m
 Daniel Matter	3c
 Daniel Matthias Heinrich Mohr	3cy
@@ -231,9 +231,9 @@ Daniel McAlister	3E
 Daniel McAlpine	3cy
 Daniel McArthur	3CEFg
 Daniel M. Casali	3cky
-Daniel McBreen	3EFǮ
+Daniel McBreen	3EF
 Daniel McBride	3ES
-Daniel McCallum	3Wrĝǵ
+Daniel McCallum	3Wrĝ
 Daniel McCartan	3E
 Daniel W. McCarthy|Daniel McCarthy	3m
 Daniel McConnell	3EĬ
@@ -250,7 +250,7 @@ Daniel McFarlan Moore	3c
 Daniel McGillivray Brown	3c
 Daniel McGrath	3EĮ
 Daniel McKay	3EF
-Daniel McKeague	3adǳ
+Daniel McKeague	3ad
 Daniel McKellar	3EF
 Daniel McKelvie	3E
 Daniel McKenna	3EP
@@ -286,7 +286,7 @@ Daniel Meier	2EFm
 Daniel Meijel	3CEF
 Daniel Meissner|Daniel Meisner	3Wǵ
 Daniel Mejía	3Ǵ
-Daniel Mejías	3EFǯ
+Daniel Mejías	3EF
 Daniel Mejía-Vargas	3cy
 Daniel Mekbib	3E
 Daniel Melanderhjelm	3ct
@@ -305,7 +305,7 @@ Daniel Menasce	3c
 Daniel Menche	3m
 Daniel Mendaille	3a
 Daniel Mendelsohn	3W
-Daniel Freire Mendes|Daniel Mendes	3BEǎǮ
+Daniel Freire Mendes|Daniel Mendes	3BEǎ
 Daniel Méndez	3EFǫǬ
 Daniel Mendez Aranda	3cy
 Daniel Alejandro Méndez Noreña|Daniel Méndez Noreña	3EĬ
@@ -417,7 +417,7 @@ Daniel M. Lavery	3W
 Daniel M. Lewin|Daniel Lewin	2ctĞ
 Daniel M. Neuman	3W
 Daniel Moar	3E
-Daniel Mobaeck	3EFǭ
+Daniel Mobaeck	3EF
 Daniel Mock	3EG
 Daniel Model	3E
 Daniel Mòdol	3r
@@ -432,7 +432,7 @@ Daniel Mohr	3p
 Daniel Moilanen	3mħ
 Daniel Moirand	3W
 Daniel Moisés Calero Salazar	3EFǫ
-Daniel Mojsov	3EFǭ
+Daniel Mojsov	3EF
 Daniel Moldovan	3EX
 Daniel Molina	3E
 Daniel Molina Orta	3EFǦ
@@ -442,7 +442,7 @@ Daniel Möller	3W
 Daniel Monard	3E
 Daniel Monardes	3EFǫ
 Daniel Moncada	3a
-Daniel Moncharé	3EFǪǭ
+Daniel Moncharé	3EFǪ
 Daniel Mongiardo	3Ĕ
 Daniel Mongrain	3muķ
 Daniel Monks	3a
@@ -484,7 +484,6 @@ Daniel Morgan Barringer|Daniel Barringer	3c
 Daniel Morgenroth	3a
 Daniel Moricz	3EĬ
 Daniel Morillo Prats	3E
-Daniel Morin	3ǳ
 Daniel Morisho	3E
 Daniel Moriz Lehr	3ps
 Daniel Mornet	3Wě
@@ -539,7 +538,7 @@ Daniel Mukete	3E
 Daniel Mukoko Samba	3ě
 Daniel Mulino	3ě
 Daniel Mullback	3mħ
-Daniel Mullen	3EFǬǭ
+Daniel Mullen	3EFǬ
 Daniel Müller	1EW
 Daniel Muller-Schott	3m
 Daniel Mullings	3EK

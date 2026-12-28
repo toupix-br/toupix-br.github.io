@@ -42,7 +42,7 @@ John Baily|John Bailey	3W
 J. B. McElfatrick|John Bailey McElfatrick	3r
 John Bailey Shelton	3cě
 John Baillie	3W
-John Bain	2CEFacyįǥǲ
+John Bain	2CEFacyįǥ
 John Bainbridge	2EFWcĔ
 John Baines	2EFctě
 John Bain Mackay	3cy
@@ -67,7 +67,7 @@ John Baldoni	3W
 John Baldwin|John Baldwin, Sr.	2EUm
 John Baldwin Buckstone	3Wa
 John Baldwyn	3m
-John Bale	3EWěĮǵǼ
+John Bale	3EWěĮǼ
 John Balfanz	3E
 John Balfour-Browne	3cy
 John Balguy	3f
@@ -132,7 +132,7 @@ John Baptist Zerbini	3m
 John Baragrey	3a
 John bar Aphtonia	3Wm
 John Baras	3ct
-John Baraza	3EFǪǮ
+John Baraza	3EFǪ
 John Barbata	3mħ
 John Barber	21EKWcp
 John Barbirolli	22m
@@ -174,7 +174,7 @@ John Barnhill	3EK
 John Barnie	3W
 John Barnsdale	3EF
 John Barnum	3Eĭ
-John Barnwell	3CEFǖǯ
+John Barnwell	3CEFǖ
 John Baron	3WĔ
 John Baross	3cy
 John bar Penkaye	3W
@@ -196,10 +196,10 @@ John Barrow|Miles Barron	2CEFQWctyěǥ
 John Barrow Jr.	3W
 John Barrowman	2WamĴǶ
 John Barr Stevenson	3cy
-John Barry	1ETWhmpǾǿ
+John Barry	1ETWhmp
 John Barrymore	2WǶ
 John Barry-Murphy	3E
-John Nusum|John Barry Nusum	3CEFǬǮ
+John Nusum|John Barry Nusum	3CEFǬ
 The John Barry Seven	3m
 Sir John Barry Wood|John Barry Wood	3E
 John Barsha	3EĪĮ
@@ -225,7 +225,7 @@ John Barton Wolgamot	3W
 John Bartram	2EWcyī
 John Bascom	3Wfě
 John Bascom Wolfe	3ě
-John Basedow	3WǴ
+John Basedow	3W
 John Baselmans	3Ws
 John Bashaija Kazoora	3W
 John Bashford	3E
@@ -278,7 +278,7 @@ John Baverstock Knight	3p
 John Bavicchi	3m
 John Bawtree	3E
 John Baxter	1EFQWcdry
-John Baxter Mather	3Wpǵ
+John Baxter Mather	3Wp
 John Bay	3a
 John Bayley	2EWhm
 John Bayliss	3W
@@ -430,7 +430,7 @@ John Benetti	3E
 John Benfield	3a
 John Benham	3Eī
 John Benison	3E
-John Benitez	3Damǿ
+John Benitez	3Dam
 John Benjamin Charles Dore	3Q
 John Benjamin Dancer	3c
 John Benjamin Firth	3W
@@ -453,7 +453,7 @@ John Benson Wilbur	3c
 John Bensusan-Butt	3p
 John Benteen	3W
 John Bentham	3EF
-John Bentley	1CEFSWacmtuǯ
+John Bentley	1CEFSWacmtu
 John Bentley Stringer	3c
 John Benton	3EF
 John Beradino	3EaĮǶ
@@ -505,7 +505,7 @@ John Bernhardt Smith	3cy
 John Bernström|Jan Storm	3acy
 John Berridge	3Wm
 John Berrien Lindsley	3ě
-John Berry	1EFacdmpuyǶ
+John Berry	1EFacdmpuy
 John Berry Clacy|John Clacy	3r
 John Berry Haycraft	3cyĔ
 John Berryman	2WĔǵ
@@ -522,7 +522,7 @@ John Besford	3EN
 John Besh	3o
 John Bessant	3E
 John Besseling	3E
-John Best	2CEFKǐǬǭ
+John Best	2CEFKǐǬ
 John Bestall	3E
 John Beston	3f
 John Beswicke	3r
@@ -660,7 +660,7 @@ John Bitter	3hm
 John Bitting Smith Norton	3cy
 John B. Iverson	3cy
 John Björk	3EF
-John Björkengren	3EFǯ
+John Björkengren	3EF
 John Bjørnstad	3ES
 John B.J. Wells	3cy
 John B. Kelly, Jr.	3ES
@@ -816,7 +816,7 @@ John Böie	3EKhm
 John Boileau	3c
 John Boys|John Bois	2EWě
 John Boit	3Q
-John Bok	3Wǵ
+John Bok	3W
 John Bolam	3p
 John Boland	3Wcd
 John Boldeman	3c
@@ -832,11 +832,11 @@ John Bolton	2Ea
 John Bonamego	3EĪ
 John Bonar	3W
 John Boncore	3a
-John Bond	2CEFcĪǭ
+John Bond	2CEFcĪ
 John Bond Francisco|J. Bond Francisco	3mp
 John Bond Pearce	3r
 John Bonds	3EKĪ
-John Bone	3EFǭ
+John Bone	3EF
 John Bonello	3CEFgǰ
 John Bonett	3EF
 John Bonham	2Em
@@ -1000,7 +1000,7 @@ John Brady Kiesling	3Wcě
 John Bragg	3E
 John Braham	3Om
 John Braheny	3m
-John Brahm	3WadǶ
+John Brahm	3Wad
 J. Braid|John Braid	3E
 John Brailsford|John Brailsford the elder|John Brailsford the younger	3Ws
 John Brain	3E
@@ -1071,7 +1071,7 @@ John Bremner	3Q
 John Brennan	2EĪī
 John Brenneman	3E
 John Brenner	3Eī
-John Brent	3Wacǵ
+John Brent	3Wac
 John Brierton|John Brereton	3Qě
 John Brereton	3E
 John Bretland Farmer	3cy
@@ -1130,7 +1130,7 @@ John Broadbridge	3E
 John B. Robbins	3cy
 John Bröcheler	3Om
 John Brock	3EFgĮ
-John Brockbank	3EFǥǮ
+John Brockbank	3EFǥ
 John Brockington	3EĪ
 John Brocklebank	3E
 John Brocklehurst	3EFǏ
@@ -1140,7 +1140,7 @@ John Broda	3E
 John Broderick	3Wd
 John Broderip	3m
 John Brodhead Beck	3Ĕ
-John Brodie	2EFĪĭǕǥǮ
+John Brodie	2EFĪĭǕǥ
 John Brodie Gilroy	3m
 John Brodrick	3ĝ
 John Brogan	3CEF
@@ -1194,7 +1194,7 @@ John Brudair	3C
 John Bruges	3E
 John Bruhin	3EĪ
 John Brumpton	3a
-John Brungot	3aǳ
+John Brungot	3a
 John Brunious	3mĀ
 John Brunious Sr.	3mĀĨ
 John Brunner	2W
@@ -1243,7 +1243,7 @@ John Buckingham	2Ecm
 John Buckland Wright	3pr
 John Buckle Barlee	3ES
 John Buckler	2arě
-John Buckley	1EFmsĮǥǯ
+John Buckley	1EFmsĮǥ
 John Buckley Bradbury	3c
 John Bucknall	3E
 John Bucknell	3E
@@ -1306,7 +1306,7 @@ John Burges	3Ĕ
 John Burgess	1Eamě
 John Burgess Calkin	3W
 John Burgmeier	3a
-John Burgon	3Wǵ
+John Burgon	3W
 John Burgos	3EĮ
 John Burgoyne	2Wĝ
 John Burgum	3p
@@ -1344,7 +1344,7 @@ John Burrough	2ESĪ
 John Burroughs	2Wc
 John Burrowes	3E
 John Burrows	3EĮ
-John Williams|John Burr Williams	1CEFKMPWachmuĀĔěĨĪīĮǵǾǿȀ
+John Williams|John Burr Williams	1CEFKMPWachmuĀĔěĨĪīĮǵ
 John Burt	2EF
 John Burton	1EFPWafĔĭ
 John Stratford Burton|John Burton	3ě
@@ -1394,13 +1394,13 @@ John Byer	3E
 John Byers	3r
 John Byle	3p
 John Bylsma	3EĬ
-John Byner	3aǳ
+John Byner	3a
 John Byng	3W
 John Byng-Hall	3Ĕ
 John Bynum	3EK
 John Byrne	1EFWpĴǮ
 John Byrne Cooke	3Wam
 John Byrom	2EFNWcǵ
-John Byron	2QWǵ
+John Byron	2QW
 John Byrum	3d
 John Bytheway	3W

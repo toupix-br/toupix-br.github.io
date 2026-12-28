@@ -1,5 +1,5 @@
-Helm	3ȂȄ
-Helma	3pȏ
+Helm	3ǿȁ
+Helma	3pȌ
 Helma Autenrieth	3mĨ
 Helma Veerbek-Cardauns|Helma Cardauns	3W
 Helma Cremers	3W
@@ -15,7 +15,7 @@ Helma Knorscheidt	3Eī
 Helma Lehmann	3ES
 Helmalia Putri	3a
 Helma Neppérus	3ES
-Helmanis	3ȇ
+Helmanis	3Ȅ
 Helman Mkhalele	3EFǪǯ
 Helma Notte	3Eī
 Helman Palije	3EU
@@ -44,12 +44,12 @@ Helma Seitz	3a
 Helma van Lierop-Debrauwer	3WĴ
 Helma van Rens	3s
 Helma Wennemers	3cl
-Helmbrecht	3Ȃ
-Helme	3ȇ
+Helmbrecht	3ǿ
+Helme	3Ȅ
 Helme Heine	3WdsĴ
 H. E. L. Mellersh	3W
 Helme Panjang	3CEF
-Helmer	3Ȃȏ
+Helmer	3ǿȌ
 Helmer Adler	3d
 Helmer Alexandersson	3m
 Helmer Andersson	3EF
@@ -109,7 +109,7 @@ Helmettes	3mċ
 Helmfried Riecker	3EP
 Helmfried von Lüttichau	3a
 Helm Glöckler	31E
-Helmholtz	3Ȃ
+Helmholtz	3ǿ
 Helmi Auvinen	3W
 Helmi Betlem	3Om
 Helmi Biese	3p
@@ -124,7 +124,7 @@ Helmi Eltouni	3p
 Helmien Rambaldo	3E
 Helmi Fazli Md Halim	3m
 Helmi Frilander	3m
-Helmig	3ȉ
+Helmig	3Ȇ
 Helmi Gulin	3W
 Helmig van der Vegt	3mĨ
 Helmi Halomo	3EFj
@@ -153,10 +153,10 @@ Helmi Mäkeläinen	3Wm
 Helmi Mareich	3a
 Helmi Mattson	3W
 Helmi Moustafa	3EF
-Helmina	3ȏ
+Helmina	3Ȍ
 Helmina Thun	3p
 Helminauha	3m
-Helmina von Chézy	3Wǵ
+Helmina von Chézy	3W
 Helmi Ohlhagen	3p
 Helmi Pekkola	3W
 Helmi Perkaus	3EFj
@@ -184,22 +184,22 @@ Helmi Vill	3m
 Helmi Võsamäe	3cly
 Helmi Vuorimaa	3E
 Helm Jooste	3W
-Helmke	3Ȃ
+Helmke	3ǿ
 Helmoed-Römer Heitman	3W
 Helmo Kindermann	3a
 Helmold	2ě
 Helmold Glaedenstedt	3f
 Helmo Niine	3c
 Helmon Solomon	3a
-Helmont	3ȉ
-Helmre	3ȇ
-Helms	3Ȅ
+Helmont	3Ȇ
+Helmre	3Ȅ
+Helms	3ȁ
 Helms Alee	3m
-Helmsdorf	3Ȃ
+Helmsdorf	3ǿ
 Helm Spencer	3E
 Helm Stierlin	3WĔě
 Helmtraut Arzinger-Jonasch	3Ĕ
-Helmudt	3ȉ
+Helmudt	3Ȇ
 Helmut A. Abt|Helmut Abt	3c
 Helmut Achatz	3EFǣ
 Helmut Ackermann	3ps
@@ -535,7 +535,7 @@ Helmut Günzler	3c
 Helmut Gutiérrez	1CEFǫ
 Helmut G. Walther	3ě
 Helmut Gwozdz	3Eī
-Helmuth	3ȏ
+Helmuth	3Ȍ
 Helmut Haberkamm	3W
 Helmuth Aberle	3EF
 Helmut Hable	3ps
@@ -636,7 +636,7 @@ Helmut Hinberg	3EFǣ
 Helmut Hinghofer-Szalkay	3cyĔ
 Helmut Hinrichs	3W
 Helmut Hirner	3EV
-Helmut Hirsch	2Wcěǵ
+Helmut Hirsch	2Wcě
 Helmuth Johannes Ludwig von Moltke|Helmuth von Moltke the Younger	2ĝ
 Helmuth Johannsen	3CEFǣ
 Helmut Kahl|Helmuth Kahl	3E
@@ -855,7 +855,7 @@ Helmut Koch	32chmt
 Helmut Köck	3E
 Helmut Koester	3ě
 Helmut Kofler	3CEFǬ
-Helmut Köglberger	3CEFǮ
+Helmut Köglberger	3CEF
 Helmut Kohl	1ě
 Helmut Kohlenberger	3f
 Helmut Köhler	3c
@@ -1279,7 +1279,7 @@ Helmut Schmieder	3E
 Helmut Schmitz	3EFǣ
 Helmut Schmitzberger	3hm
 Helmut Schmuck	3Eī
-Helmut Schneider	1CEFcfǓǣǭ
+Helmut Schneider	1CEFcfǓǣ
 Helmut Schneller	3W
 Helmut Schnitter	3ě
 Helmut Schober	3ps
@@ -1354,7 +1354,7 @@ Helmut Stefan Milletich	3W
 Helmut Stegemann	3r
 Helmut Steger	3hm
 Helmut Steiger	3E
-Helmut Stein	3EFǣǮ
+Helmut Stein	3EFǣ
 Helmut Steinbach	3hm
 Helmut Steindorf	3p
 Helmut Steiner	3cy
@@ -1498,7 +1498,7 @@ Helmut Windisch	3W
 Helmut Windl	3c
 Helmut Winkelmann	3a
 Helmut Winkler	3c
-Helmut Winklhofer	3EFǓǣǯ
+Helmut Winklhofer	3EFǓǣ
 Helmut Winschermann	3hm
 Helmut Winter	3m
 Helmut Wipfler	3EP

@@ -16,11 +16,11 @@ Tao Deng	3cy
 Tao Dian	3a
 Tao Dong	3cy
 Tao Ehrlich	3m
-Taofeek Ismaheel	3EFǪǮ
+Taofeek Ismaheel	3EFǪ
 Taofeek Owonikoko	3Ĕ
 Tao Feifei	3a
-Taofifénua	3Ȇ
-Taofiq Jibril	3EFǮ
+Taofifénua	3ȃ
+Taofiq Jibril	3EF
 Tao Fuyin	3W
 Tao Geoghegan Hart	2EĬ
 Tao Gey-Emparan	3E
@@ -69,7 +69,7 @@ Tao Okamoto	2adǴ
 Tao Pan	3cy
 Tao Paradowski	3EF
 Tao Peng	3cy
-Tao Porchon-Lynch	3aǴ
+Tao Porchon-Lynch	3a
 Tao Pusin	3am
 Tao Qi	3cy
 Tao Qian	3ǻ
@@ -83,7 +83,7 @@ Taori Watanabe	3W
 Tao Rodríguez-Seeger	3m
 Tao Runai	3W
 Tao Ruspoli	3admǶ
-Taos	3ȇ
+Taos	3Ȅ
 Taos Amrouche	2Wmǵ
 Taosheng Huang	3c
 Tao Shiyan	3c
@@ -115,7 +115,7 @@ Taoufik Chobba	3EU
 Taoufik Djemail	3E
 Taoufik El Ayeb	3Wa
 Taoufik Grira	3W
-Taoufik Hicheri	3EFǪǭ
+Taoufik Hicheri	3EFǪ
 Taoufik Hosni	3E
 Taoufik Ijroten	3EFǪ
 Taoufik Jebali	3Wa
@@ -162,5 +162,5 @@ Tao Zhang	2cy
 Tao Zheng	3EN
 Tao Zhinan	3E
 Tao Zhou	3W
-Tao Zhu	3Wǵ
+Tao Zhu	3W
 Tao Zongyi	3ě

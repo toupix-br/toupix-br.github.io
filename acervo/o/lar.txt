@@ -10,10 +10,10 @@ La Rabouilleuse	3l
 Lara Brooks	3p
 O Político Charmoso|La Race des seigneurs	3fĂď
 L'Arachel	3v
-Lara Croft and the Guardian of Light	2gjąĜğƏƑ
-Lara Croft and the Temple of Osiris	3gjĜƎƏƑ
-Lara Croft Go	2gjąĜƏ
-Lara Croft: Relic Run	3gjąƑ
+Lara Croft and the Guardian of Light	2gjąĜğƊƌ
+Lara Croft and the Temple of Osiris	3gjĜƉƊƌ
+Lara Croft Go	2gjąĜƊ
+Lara Croft: Relic Run	3gjąƌ
 Lara Croft: Tomb Raider	1săċ
 La ràdio folla	3fĀĊ
 La ragazza che sapeva troppo|The Girl Who Knew Too Much	2ftĊđ
@@ -45,11 +45,11 @@ La raison du plus fou	3fĂ
 Lara Lor-Van	3epĥ
 La Rambla	3J
 La rambla de les floristes	3l
-Laramie	2Sfrčƌ
-Laramie Mountains	3fčƌ
+Laramie	2Sfrč
+Laramie Mountains	3fč
 Laramie Peak	3q
 The Laramie Project	2fl
-The Laramie Trail	3fƌ
+The Laramie Trail	3f
 La Rançon d'une alliance	3fĂ
 Laranja da China	3f
 Laranja Mecânica|A Clockwork Orange	1lċđ
@@ -80,12 +80,11 @@ L'arbre mort	3Ā
 L'arbre sous la mer	3fĀ
 Larcade Dragneel	3ev
 L'Arcadia in Brenta	3o
-L'arca di Noè	3Ž
 Larcei	3v
 L'Arc-en-Ciel	3f
-Larceny	2făĄđƊƌ
-Larceny, Inc.	3fĈĊƌ
-Larceny in Her Heart	3fƌ
+Larceny	2făĄđƅƇ
+Larceny, Inc.	3fĈĊ
+Larceny in Her Heart	3f
 Larceny on the Air	3f
 Larceny with Music	3f
 L'Arche	3J
@@ -132,8 +131,8 @@ La regina di Saba|The Queen of Sheba	3fo
 La Región	3J
 La Région Centrale	3fĂ
 LaRegione	3J
-The Untamed|La región salvaje	2ftĄčƌ
-La Reina	3Ż
+The Untamed|La región salvaje	2ftĄčƇ
+La Reina	3Ź
 La reina anónima	3fāĊ
 La reina de Franklin	3SrĖ
 La reina del convento	3Ċ
@@ -185,8 +184,8 @@ La Résidence Ylang Ylang	3f
 La residencia	3ft
 La resistencia	2flę
 Lares Japoneses: Seus Jardins e Arredores|Japanese Homes and Their Surroundings	3l
-La respuesta	3qƀƇ
-The Restoration|La restauración	2fĊƌ
+La respuesta	3qƂ
+The Restoration|La restauración	2fĊ
 L'aretinp	3o
 La Réussite	3q
 Lágrimas|La Revancha	3SrĖ
@@ -258,8 +257,8 @@ Largo desolato	3l
 Largo dos Remédios, 1862	3q
 Largo LaGrande	3v
 Largo Winch	2Sfrăćċďđ
-Largo Winch: Commando Sar	3gjĜƑ
-Largo Winch: Empire Under Threat	3gjĜƎƏ
+Largo Winch: Commando Sar	3gjĜƌ
+Largo Winch: Empire Under Threat	3gjĜƉƊ
 Largo Winch II	2fĄċďđ
 L'Argus	3J
 L'Arianna	3o
@@ -294,8 +293,8 @@ The Lark	2flăČđ
 The Larkins	3Scr
 The Lark in the Snare	3l
 Larki Punjaban	3fă
-Larklight	3lƒ
-Larklight trilogy	3ƒ
+Larklight	3lƍ
+Larklight trilogy	3ƍ
 Lark Rise	3l
 Lark Rise to Candleford	3Sr
 Larks on a String	2fāĊ
@@ -325,7 +324,7 @@ La roccia incantata	3f
 La Rochelle Harbour	3q
 La Roma del popolo	3J
 La romanziera e l'uomo nero	3o
-La Rompe Corazones	3Ƈ
+La Rompe Corazones	3Ƃ
 La ronca de oro	3SrĖ
 La Ronda	3J
 La Ronda de los Dientes Blancos	3f
@@ -340,7 +339,7 @@ La rosa bianca e la rosa rossa	3o
 La rosa blanca	3l
 La rosa de Guadalupe	3Sr
 La rosa del azafrán	3l
-La Rosa di Bagdad	3fƍ
+La Rosa di Bagdad	3fƈ
 La rosa di Fortunio	3f
 La rosales	3fĀ
 LaRose	3l
@@ -375,7 +374,7 @@ L'arpa meravigliosa	3o
 LARP: Love, Trolls and Other Quests	3fĊ
 Larppi	3Sr
 L.A.R.R.	3ăĊ
-Heartbreak|L'arrache-cœur	2fĂſƌ
+Heartbreak|L'arrache-cœur	2fĂŽ
 Larrin	3p
 L'Arriviste	3f
 L'arrivo del signor zio	3o
@@ -402,7 +401,7 @@ Larry Da Vinci	3v
 Larry Dexter, Reporter	3lě
 Larry Fleinhardt	3p
 Larry Foulke	3v
-Larry Fowler	3pƗ
+Larry Fowler	3pƒ
 Larry Houdini	3p
 Larry Kramer in Love and Anger	3Ą
 Larry Laffer	3v
@@ -410,7 +409,7 @@ Larry Lance	3pĥ
 Larrymania	3Sr
 Larry O'Neill	3f
 Larry Quinn	3p
-Larry Ragland's 4x4 Challenge	3gjĞƏƐ
+Larry Ragland's 4x4 Challenge	3gjĞƊƋ
 Larry Sanders	3p
 The Larry Sanders Show	2Sr
 Larry Sawyer	3p
@@ -467,15 +466,15 @@ La rumba	3fĀ
 La rumbera	3f
 La Run	3fĄ
 La rusa	3fĀđ
-L.A. Rush	3gjĜĞƏƐ
+L.A. Rush	3gjĜĞƊƋ
 La russalka	3o
 La Russie Illustrée	3J
 La ruta	3Srv
 La ruta blanca	3SrĖ
 Laruto	3v
 Larva	2Sdfst
-The Larva Island Movie	3fƍ
-Larva Mortus	3gjƏ
+The Larva Island Movie	3fƈ
+Larva Mortus	3gjƊ
 A Larva to Love	3ă
 Larvell Jones	3p
 Larven	3fĄ

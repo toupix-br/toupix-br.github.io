@@ -1,5 +1,5 @@
-LIN	3mȏ
-Li Na	1WamĒĬȎ
+LIN	3mȌ
+Li Na	1WamĒĬȋ
 Lina Abarbanell	3Oam
 Lina AbiRafeh	3W
 Lina Agostini	3W
@@ -56,7 +56,7 @@ Lina Bonde	3W
 Lina Bonello Porro	3Om
 Lina Boqvist	3Eĭ
 Lina Boudreu	3m
-Lina Boussaha	3EFjǢǪǯ
+Lina Boussaha	3EFjǢǪ
 Lina Božović Marković	3m
 Lina Bradford	3Dam
 Lina Braknytė	3a
@@ -112,7 +112,7 @@ Lina Eriksson	3ms
 Lina Erkelius	3W
 Lina Erpenstein	3E
 Lina Eržen	3E
-Lina Esco	3adǴǷ
+Lina Esco	3adǷ
 Lina Eugenia Barrios Escobar	3c
 Lina Eve	3p
 Lina Falk	3EK
@@ -199,7 +199,7 @@ Lina Kalutskaya	3Eī
 Lina Kasdagli	3W
 Lina Keller	3a
 Lina Khalifeh	3E
-Lina Khelif	3EFjǢǪǯ
+Lina Khelif	3EFjǢǪ
 Lina Khellal	3E
 Lina Khiyara	3EN
 Lina Khoury	3Wd
@@ -294,7 +294,7 @@ Lee Nam-su|Li Nam-So	3E
 Lina Munte	3a
 Lina Murr Nehme	3Wě
 Līna Mūze	3E
-Li Nan	2EKȅ
+Li Nan	2EKȂ
 Li Nana	3E
 Lina Nakano	3m
 Lina Nakazawa	3EK
@@ -363,11 +363,11 @@ Linards Tauns	3Wǵ
 Linards Zēmelis	3E
 Lina Rehov	3EFj
 Lina Renna	3a
-Linares	3ȅ
+Linares	3Ȃ
 Linares Cardozo	3Wfm
 Lenar Fattakhov|Linar Fättaxof	3EF
-Linar Ğilmullin	3EFǭ
-Linari	3ȇ
+Linar Ğilmullin	3EF
+Linari	3Ȅ
 Lina Richarte i Corretgé|Lina Richarte	3m
 Lina Riedl	3E
 Lina Rifai	3cy
@@ -388,7 +388,7 @@ Lina Roth	3WĴ
 Lina Roxa	3a
 Lina Rozbih	3W
 Linar Sälimullin	3E
-Linar Şäyexef	3Wǵ
+Linar Şäyexef	3W
 Linar Sharifullin	3EF
 Linar Shigapov	3E
 Linar Şihapof	3E
@@ -441,7 +441,7 @@ Lina Sotis	3W
 Lina Soualem	3ad
 Linas Pečiūra	3mu
 Lina Spies	3Wǵ
-Linas Pilibaitis	3EFǯ
+Linas Pilibaitis	3EF
 Linas Rumšas	3EĬ
 Linas Ryškus	3a
 Linas Šalkus	3EK
@@ -491,7 +491,6 @@ Lina Undrum Mariussen	3W
 Lin Aung Khit	3aǴ
 Lina Valerianovna Bleze-Manizer	3s
 Lina Valutkevičienė-Kaminskaitė	3hm
-Lina Van de Mars	3Ǵ
 Lina Vassiljevna Vassiljeva	3cy
 Lina Vedastine Malthe	3a
 Lina Vianden	3EFjǣ
@@ -532,7 +531,7 @@ Lina Zulauf	3W
 Lina Zutaute	3WĴ
 Lin Bai	3Wcyǵ
 Lin Bend	3E
-Línberg	3ȏ
+Línberg	3Ȍ
 Lin Biao	3W
 Lin Bih-jaw	3W
 Lin Bing-chao	3ET
@@ -540,7 +539,7 @@ Lin Bing-Sheng	3EK
 Lin Bing-Wei	3E
 Lin Bingxiong	3c
 Lin Biviano	3m
-Línbjörg	3ȏ
+Línbjörg	3Ȍ
 Lin Blakley	3a
 Lin Bo	1E
 Lin-Bo Jia	3cy
@@ -553,7 +552,7 @@ Lin Carter	1W
 Linc Blakely	3EĮ
 Linc Chamberland	3muĀ
 Linc Darner	3EK
-Lincecum	3Ȅ
+Lincecum	3ȁ
 Lince Dorado	3Eǰ
 Lin Cenholt|Lin Ea Cenholt	3E
 Lin Chang-Lun	3EF
@@ -644,8 +643,8 @@ Lin Chun-Yi	3EV
 Lin Chun-yu	3Eī
 Lin Chunze	3W
 Linc Johnson	3E
-Linck	3Ȃ
-Linckelmann	3Ȃ
+Linck	3ǿ
+Linckelmann	3ǿ
 Lin Clugston	3E
 Linc Milliman	3m
 Lin Codega	3W
@@ -694,7 +693,7 @@ Lincoln Kienholz	3EĪ
 Lincoln Kilpatrick	3a
 Lincoln Kilpatrick, Jr.	3a
 Lincoln Kirstein	3Wǵ
-Lincoln Lambert	3aǴ
+Lincoln Lambert	3a
 Lincoln LaPaz	3c
 Lincoln Lewis	3a
 Lincoln Maazel	3a
@@ -748,8 +747,8 @@ Lincoln Younes	3a
 Lincoln Zvasiya	3EFǪ
 Lincom	3Ġǟ
 Lincon Muteta	3s
-Lind	3Ȃȉȏ
-Linda	2ȍȏ
+Lind	3ǿȆȌ
+Linda	2ȊȌ
 Linda Abriola	3cl
 Linda Achberger	3W
 Linda Adams	1m
@@ -849,7 +848,6 @@ Linda Bilda	3s
 Linda Bilmes	3ě
 Linda Birnbaum	3cy
 Linda Bisson	3cy
-Linda Black	1Ǵ
 Linda Blackall	3cy
 Linda Blake	1E
 Linda Blanchet	3Wa
@@ -877,7 +875,7 @@ Linda Boyden	3W
 Linda S. Braidwood|Linda Braidwood	3cě
 Linda Brambilla	3Om
 Linda Brasil	3ĳ
-Linda Brava|Linda Lampenius	2WaĀķǴ
+Linda Brava	2WaĀķ
 Linda Brenneman	3EĬ
 Linda Brent	3aǷ
 Linda Bresonik	2EFjǔǣ
@@ -897,7 +895,7 @@ Linda Burgess	3EKW
 Linda Burnley	3E
 Linda Burzotta Nilson	3W
 Linda Büsscher	3EV
-Linda Buthelezi	3EFǪǯ
+Linda Buthelezi	3EFǪ
 Linda Byrne	3E
 Linda Cadario	3E
 Linda Caicedo	2EFǫǮ
@@ -1021,7 +1019,7 @@ Linda Doucett	3a
 Linda Douglas	1Ea
 Linda Down	3Eī
 Linda Doyle	3cl
-Linda Dubbeldeman	3aǴ
+Linda Dubbeldeman	3a
 Linda Dudek	3EFj
 Linda Duits	3W
 Linda Edengren	3E
@@ -1031,7 +1029,7 @@ Linda Efler	3E
 Linda Eglīte	3EK
 Linda Eide	3W
 Linda Eisenstein	3Wm
-Linda Ejiofor	3aǴ
+Linda Ejiofor	3a
 Linda Elder	3ě
 Linda Ellen Sugiyama	3cl
 Linda Ellerbee	3WaĴ
@@ -1044,7 +1042,7 @@ Linda Emond	2aǷ
 Linda Entz	3W
 Linda Ercoli	3am
 Linda Ericsson	3Eĭ
-Linda Eshun	3EFjǪǭ
+Linda Eshun	3EFjǪ
 Linda E. Smith	1a
 Linda Estelle	3m
 Linda Esther Gray	1Om
@@ -1053,7 +1051,7 @@ Linda Evangelista	2a
 Linda Evans	1EWa
 Linda E. Watson	1cly
 Linda Faber	3EN
-Linda Fagerström	3EFjǯ
+Linda Fagerström	3EFj
 Linda Fäh	3mǴ
 Linda Fahrni	3E
 Linda Fairstein	3W
@@ -1129,7 +1127,7 @@ Linda Gojak	3clt
 Linda Göldner	3E
 Linda Good	3m
 Linda Goode Bryant	3d
-Linda Goodman	3Wǵ
+Linda Goodman	3W
 Linda Goodnight	3W
 Linda Goranson	3a
 Linda Gordon	1Eě
@@ -1146,7 +1144,7 @@ Linda Granfield	3W
 Linda Grant	1W
 Linda Grant DePauw	3ě
 Linda Grapci-Kotori	3cy
-Linda Gray	1aǴǷ
+Linda Gray	1aǷ
 Linda Gray Sexton	3W
 Linda Green	1W
 Linda Greenlaw	3EW
@@ -1171,7 +1169,7 @@ Linda Halimi|Lindita Halimi	2ķ
 Linda Halland	3cy
 Linda Hallin	3EFj
 Linda Hambäck	3d
-Linda Hamilton	1CEFjǬǭ
+Linda Hamilton	1CEFjǬ
 Linda Hanel	3EN
 Linda Hanley	3EV
 Linda Hansson	3E
@@ -1179,7 +1177,7 @@ Linda Harasim	3W
 Linda Hardy	2aǴ
 Linda Hargreaves	3a
 Linda Hargrove	3m
-Linda Harrison	1EaǴǷ
+Linda Harrison	1EaǷ
 Linda Hart	3am
 Linda Hartley-Clark	3a
 Linda Hashim	3a
@@ -1209,7 +1207,7 @@ Linda Hirshman	3fě
 Lindah Lepou	3e
 Linda Hodes	3n
 Linda Hoffman	3a
-Linda Hogan	3WǴǵ
+Linda Hogan	3Wǵ
 Linda Holeman	3W
 Linda Holland	3cly
 Linda Holly	3a
@@ -1235,7 +1233,7 @@ Linda Hunter	1E
 Lin Dai	3a
 Lin Dai-An	3EĮ
 Lindai Boogerman	3a
-Linda Ikeji	3WǴ
+Linda Ikeji	3W
 Linda in Arcadia	3cly
 Linda Indergand	3EĬ
 Linda Ingham	3p
@@ -1243,7 +1241,7 @@ Linda Kouvaras|Linda Ioanna Kouvaras	3mĨ
 Linda Itunu	3E
 Linda Ivany	3cy
 Linda Ivimey	3s
-Lin Daiyu	3Wǵ
+Lin Daiyu	3W
 Linda Jaanson	3E
 Linda Jackson	1EeĬ
 Linda Jahre Wium	3m
@@ -1358,7 +1356,7 @@ Linda Lawson	3amǷ
 Linda Lazareva	3a
 Linda L. Barnes	3cě
 Linda L. Clark	1cy
-Linda Lê	1WǴ
+Linda Lê	1W
 Linda Lear	3Wě
 Linda Leavell	3W
 Linda Le Bon	3E
@@ -1373,7 +1371,7 @@ Linda Leimane	3m
 Linda Leine	3mĨ
 Linda Leith	3W
 Linda Leopold	1W
-Linda Lepomme	3amǿ
+Linda Lepomme	3am
 Linda Leppänen	3E
 Linda Lercari	3W
 Linda Leverton	3E
@@ -1385,7 +1383,6 @@ Linda Lim	3cy
 Linda Lin	1a
 The Linda Lindas	36mċČ
 Linda Lindeberg	3p
-Linda Lindorff	3Ǵ
 Linda Lindqvist	3EFj
 Linda Lindsay	3E
 Linda Lipnack Kuehl	3W
@@ -1458,7 +1455,7 @@ Linda Mazri	3E
 Linda M. Bingle	3W
 Linda M. Brzustowicz	3cy
 Linda McCarriston	3W
-Linda McCartney	2dmĒĨķǾȀ
+Linda McCartney	2dmĒĨķ
 Linda McCauley	3cl
 Linda McCullough Thew	3W
 Linda McCurry	3E
@@ -1490,7 +1487,7 @@ Linda M. Haines	3cl
 Linda M. Hunt	3c
 Linda Michielsen	3E
 Linda Mienzer	3E
-Linda Miles	3EKǰ
+Linda Miles	3EK
 Linda Miller	1ESaǷ
 Linda Milo	3Eī
 Linda Mirabal	3am
@@ -1549,7 +1546,6 @@ Lindani Ndwandwe	3Eĭ
 Lindani Nkosi	3a
 Linda Nirin	3a
 Linda Nishio	3p
-Linda Nobat	3Ǵ
 Linda Nochlin	2ě
 Linda Nöjd	3EFj
 Linda Nolan	3Wam
@@ -1593,7 +1589,6 @@ Linda Page	3EK
 Linda Pagli	3cl
 Linda Pagrode	3EK
 Linda Palle	3E
-Linda Palma	3Ǵ
 Linda Pani	3aǴ
 Linda Papadopoulos	3ě
 Linda Park	1aǷ
@@ -1638,7 +1633,7 @@ Linda Pritchard	3m
 Linda Proud	3W
 Linda Puppendahl	3ET
 Linda Purl	3amǷ
-Lindar	3ȏ
+Lindar	3Ȍ
 Linda Radford	3E
 Linda Rae Jurgens	3a
 Linda Räisänen	3EFj
@@ -1671,7 +1666,7 @@ Linda Rocco	3m
 Linda Rode	3W
 Linda Rogers	1WĴ
 Linda Rombouts	3EĬ
-Linda Ronstadt	1auĒķǷ
+Linda Ronstadt	1auĒķ
 Linda, Roos & Jessica	3m
 Linda Rosenkranz	3W
 Linda Rosenstock	3Ĕ
@@ -1729,7 +1724,7 @@ Linda S. Ford	3cy
 Linda Shannon	3E
 Linda Shapiro	3cl
 Linda Sharrock	3mĀ
-Linda Shayne	3admǷ
+Linda Shayne	3adm
 Linda Shear	3m
 Linda Shearman	3E
 Linda Sheffield	3clt
@@ -1738,7 +1733,7 @@ Linda Sheskey	3E
 Linda S. Hirst	3cl
 Linda Siegel	3ETě
 Linda Sikhakhane	3m
-Linda Sillitoe	3Wěǵ
+Linda Sillitoe	3Wě
 Linda Silva	1a
 Linda Simon	1W
 Linda Singer	3a
@@ -1831,18 +1826,18 @@ Linda Trueb	3cy
 Linda Tsen	3m
 Linda Tuāfale Tanoa’i	3Dm
 Linda Tubin	3am
-Linda Tucceri Cimini	3EFjǤǭ
+Linda Tucceri Cimini	3EFjǤ
 Linda Tuero	3ET
 Linda Turbett	3m
 Linda Tuschek	3EFj
 Linda Tuvås	3a
 Linda Ty Casper	3W
-Lindauer	3Ȃ
+Lindauer	3ǿ
 Linda Ullmark	3EFjǬ
-Linda Ulvaeus	3WamĴǿ
+Linda Ulvaeus	3WamĴ
 Lindaura Anzoátegui Campero	3Wǵ
 Linda Uttley	3E
-Lindav	3ȇ
+Lindav	3Ȅ
 Linda Vagana	3E
 Linda Vaher	3a
 Linda Valadas	3a
@@ -1858,9 +1853,8 @@ Linda van Oosten	3E
 Linda Van Tulden	3d
 Linda Varg	3m
 Linda Västrik	3d
-Linda Vaughn	3Ǵ
 Linda Vera	1am
-Linda Veras	3aǴ
+Linda Veras	3a
 Linda Verde	3E
 Linda Verdouw	3E
 Linda Verebes	3a
@@ -1886,7 +1880,7 @@ Linda Waggoner	3Wě
 Linda Waimarie Nikora	3ě
 Linda Wairimu Gathu	3Wa
 Linda Wallem	3a
-Linda Wang	1aǴǷ
+Linda Wang	1aǷ
 Linda Ware	3aǷ
 Linda Warren	1W
 Linda Waterfall	3m
@@ -1904,7 +1898,7 @@ Linda Wibe Larsen	3EĬ
 Linda Wiklund	3a
 Linda Wild	3ET
 Linda William	1mǴ
-Linda Williams	1mǿ
+Linda Williams	1m
 Linda Williamson	3W
 Linda Wilscam	3WaĴ
 Linda Winstead Jones	3W
@@ -1916,7 +1910,7 @@ Linda Womack	3m
 Linda Wong	1amĒ
 Linda Wong Valle	3W
 Linda Woodaman Ostrander	3m
-Linda Woolverton	2WaǷ
+Linda Woolverton	2Wa
 Lin Dawson	3EĪ
 Linda Wynston	3E
 Linda Yablonsky	3W
@@ -1930,7 +1924,7 @@ Linda Yueh	3ě
 Linda Zanetti	3EĬ
 Linda Zerilli	3f
 Linda Zetchiri	3E
-Linda Zilliacus	3aǴ
+Linda Zilliacus	3a
 Linda Zimány	3Ǵ
 Linda Zingerle	3E
 Linda Zinke	3EĬ
@@ -1938,21 +1932,21 @@ Linda Zisquit	3Wǵ
 Linda Zoghby	3Om
 Linda Zsíros	3a
 Linda Züblin	3Eī
-LINDBERG	3mȂȏ
+LINDBERG	3mǿȌ
 Lindberg Aziz Cury	3ĳ
 Lindbergh Farias	3ĳ
-Lindblad	3ȉ
-Lindblom	3ȉ
-Lindboe	3ȉ
-Linde	3Ȃȏ
+Lindblad	3Ȇ
+Lindblom	3Ȇ
+Lindboe	3Ȇ
+Linde	3ǿȌ
 Linde Beer	3W
 Linde Bischof	3p
 Linde Ergo	3s
 Linde Faas	3W
 Linde Fulda	3a
-Lindegaard	3ȉ
-Lindegger	3Ȃ
-Lindegren	3ȉ
+Lindegaard	3Ȇ
+Lindegger	3ǿ
+Lindegren	3Ȇ
 Linde Hagerup	3W
 Linde Hervent	3EV
 Linde Klinckowström-von Rosen	3E
@@ -1961,20 +1955,20 @@ Lindel Frater	3Eī
 Lindel Hodge	3Eī
 Lin Delija	3p
 Mikko Lindström|Linde Lindström	2muķ
-Lindell	3Ȅ
+Lindell	3ȁ
 Lindell Holmes	3EU
 Lindell Wigginton	3EK
-Lindelöf	3ȉ
+Lindelöf	3Ȇ
 Lindelwa Gwala	3E
-Lindeman	3Ȃȉ
+Lindeman	3ǿȆ
 Lindemann	2EFǓǣ
 Lindembergue Cardoso	3m
 Linde Merckpoel	3a
 Linde Moriau	3cy
-Linden	3ȂȄȉ
+Linden	3ǿȁȆ
 Linden Ashby	2EadǶ
-Lindenbaum	3Ȃ
-Lindenberg	3Ȃ
+Lindenbaum	3ǿ
+Lindenberg	3ǿ
 Lindenbergh Francisco da Silva	3BEǌ
 Linden Chiles	3aǶ
 Linden Dalecki	3WĴ
@@ -1986,7 +1980,7 @@ Linde Nijland	3m
 Linden Jones	3EF
 Linden Joseph	3E
 Linden King	3EĪ
-Lindenlaub	3Ȃ
+Lindenlaub	3ǿ
 Linden Lundstrom	3hm
 Linden MacIntyre	3W
 Linden Porco	3a
@@ -2000,11 +1994,11 @@ Linden Vey	3E
 Linden Wiesman	3E
 Linden Wilkinson	3a
 Linde Prelog	3Wam
-Lindepuu	3ȇ
-Linder	3Ȃ
-Linderborg	3ȉ
+Lindepuu	3Ȅ
+Linder	3ǿ
+Linderborg	3Ȇ
 Lin Der-Chang	3E
-Linderoth	3ȉ
+Linderoth	3Ȇ
 Linde Rotta	3W
 Linder Sterling	3m
 Linde Salber	3p
@@ -2021,12 +2015,12 @@ Linde Verbeek	3ES
 Linde von Keyserlingk	3W
 Linde Waber	3p
 Lindford Gillitt	3EĬ
-Lindfors	3ȉ
-Lindhagen	3ȉ
+Lindfors	3Ȇ
+Lindhagen	3Ȇ
 Lindha Kallerdahl	3mĀ
-Lindhart	3Ȃ
-Lindholm	3ȉ
-Lindholz	3Ȃ
+Lindhart	3ǿ
+Lindholm	3Ȇ
+Lindholz	3ǿ
 Lin Di	1mps
 Lindi Cistia Prabha	3Ǵ
 Lindie Roux	3Eī
@@ -2034,24 +2028,24 @@ Lindigo	3m
 Lindinalva Maria Correia	3BEj
 Lin Ding	3W
 Lindi Ortega	3m
-Líndís	3ȏ
+Líndís	3Ȍ
 Lindi Schroeder	3EN
-Lindisfarne	3mǾ
-Lindita Ahmeti	3Wǵ
+Lindisfarne	3m
+Lindita Ahmeti	3W
 Lindita Arapi	3Wǵ
 Lindita Idrizi	3Ǵ
 Lindita Kodra	3E
 Lindita Theodhori	3m
 Lindiwe Chibi	3a
-Lindiwe Mabuza	3Wǵ
+Lindiwe Mabuza	3W
 Lindiwe Magwede	3EFgjǪ
 Lindiwe Ndlovu	3a
 Lindiwe Nkutha	3W
 Lindiwe Sidali	3Ĕ
 Lindka Cierach	3e
-Lindkvist	3ȉ
-Lindl	3Ȃ
-Lindley	3ȄȊ
+Lindkvist	3Ȇ
+Lindl	3ǿ
+Lindley	3ȁ
 Lindley Bothwell	3E
 Lindley Darden	3f
 Lindley Evans	3mĨ
@@ -2062,11 +2056,11 @@ Lindley Murray	3W
 Lindley Naismith	3r
 Lindley Williams Hubbell	3W
 Lindley Winslow	3cl
-Lindmaa	3ȇ
-Lindmäe	3ȇ
-Lindman	3ȉ
-Lindner	3Ȃ
-Lindo	3ȅȍ
+Lindmaa	3Ȅ
+Lindmäe	3Ȅ
+Lindman	3Ȇ
+Lindner	3ǿ
+Lindo	3ȂȊ
 Lindo Bacon	3cy
 Lindo Duvall	3Dm
 Lindokuhle Mbatha	3EFǪ
@@ -2074,7 +2068,7 @@ Lindokuhle Mkhwanazi	3EFǪ
 Lindokuhle Mtshali	3EF
 Lindokuhle Sibankulu	3EK
 Lindolf Bell	3w
-Lindolfo	3BEȎ
+Lindolfo	3BEȋ
 Lindolfo Acosta	3EFǫ
 Lindolfo Collor	3Ĳĳ
 Lindolfo Delgado	3EU
@@ -2089,7 +2083,6 @@ Lindomar Ferreira de Oliveira	3Ǯ
 Lindomar Garçon	3ĳ
 Lindo Mfeka	3EFǪ
 Lindo Mkhonta	3EF
-Lindon	3Ȋ
 Lindon Berisha	3m
 Lindon Crow	3EĪ
 Lindon Emërllahu	3EF
@@ -2103,22 +2096,21 @@ Lindon Meikle	3EFǥ
 Lindon Selahi	3EFǯ
 Lindon Victor	2E
 Lindon Wallace Bates Jr.	3W
-Lindorm	3ȉȏ
+Lindorm	3ȆȌ
 Lindorm Liljefors	3Wp
 Lindoro Hernández	3ĝ
 Lindor Serrurier	3cy
-Lindquist	3ȉ
+Lindquist	3Ȇ
 Lindri Juni Widjayanti	3EX
 Lindrit Kamberi	3EF
-Lindroos	3ȉ
-Lindroth	3ȉ
-Lindsay	3mȄȏ
+Lindroos	3Ȇ
+Lindroth	3Ȇ
+Lindsay	3mȁȌ
 Lindsay Adler	3W
-Lindsay Agnew	3EFjǬǮ
+Lindsay Agnew	3EFjǬ
 Lindsay Alcock	3E
 Lindsay Allason-Jones	3c
 Lindsay Allen	3EK
-Lindsay Amer	3ǲ
 Lindsay Anderson	2Ead
 Lindsay Andretta	3a
 Lindsay and Sidney Greenbush	3a
@@ -2252,7 +2244,7 @@ Lindsay James Townsend	3E
 Lindsay Japal	3Ǵ
 Lindsay Jenkins	3W
 Lindsay Jennerich	3ES
-Lindsay Johnson	3EFjǐǥǭ
+Lindsay Johnson	3EFjǐǥ
 Lindsay Johnston	3E
 Lindsay Jones	3adm
 Lindsay Karamoh	3a
@@ -2273,7 +2265,7 @@ Lindsay L. Cooper	3mĀ
 Lindsay LeBlanc	3cl
 Lindsay Lee-Waters	3ET
 Lindsay Lindley	3E
-Lindsay Lohan	1ķǴ
+Lindsay Lohan	1ķ
 Lindsay Lou	3m
 Lindsay Mac	3m
 Lindsay Maine	3E
@@ -2366,7 +2358,7 @@ Lindsay Sutton	3Eī
 Lindsay Tait	3EK
 Lindsay Tarpley	3EFjǬǮ
 Lindsay Tasman Ride	3mĔ
-Lindsay Taylor	3EFKjǬǮ
+Lindsay Taylor	3EFKjǬ
 Lindsay Thomas	2Em
 Lindsay Thorn	3E
 Lindsay Thorngren	3E
@@ -2382,7 +2374,7 @@ Lindsay van Zundert	3E
 Lindsay Varty	3E
 Lindsay Vickery	3m
 Lindsay Volpin	3E
-Lindsay Wagner	2aǴǷ
+Lindsay Wagner	2aǷ
 Lindsay Walters	3EFj
 Lindsay Warkentin	3E
 Lindsay Webb	3ǳ
@@ -2402,10 +2394,9 @@ Lindsay Young	3cy
 Lindsay Zanno	3cy
 Lindsay Zir	3a
 Lindsay Zoladz	3W
-Lindsay Zou	3ǲ
-Lindsay Zullo	3EFjǮ
+Lindsay Zullo	3EFj
 Lindsay Zwaan	3a
-Lindsey	3ȏ
+Lindsey	3Ȍ
 Lindsey Abudei	3mķ
 Lindsey Alley	3a
 Lindsey Anderson	3Eī
@@ -2465,7 +2456,7 @@ Lindsey Keizerweerd	3EFjǩ
 Lindsey Kelk	3W
 Lindsey Kent	3E
 Lindsey Kozelsky	3EN
-Lindsey Kraft	3aǴǷ
+Lindsey Kraft	3aǷ
 Lindsey Lamar	3EĪī
 Lindsey Larson	3EV
 Lindsey Leavitt	3W
@@ -2499,8 +2490,8 @@ Lindsey Sparks	3EV
 Lindsey Sporrer	3a
 Lindsey Stagg	3a
 Lindsey Stevens	3E
-Lindsey Stirling	2mǲ
-Lindsey Stoddart	3aǴ
+Lindsey Stirling	2m
+Lindsey Stoddart	3a
 Lindsey Thomas	3EFjǢ
 Lindsey Van	3E
 Lindsey Vander Weide	3EV
@@ -2521,20 +2512,20 @@ Lindsey Zurbrugg	3EK
 Lindsie M. Mccabe	3cy
 Lindsi Jennings	3EFjǬ
 Lindsi Lisonbee Cutshall	3EFjǬ
-Lindskog	3ȉ
+Lindskog	3Ȇ
 Lindsley Register	3ad
-Lindstedt	3ȉ
+Lindstedt	3Ȇ
 Lindstrøm	3Dm
 Lindstrøm & Prins Thomas	3m
 Lindswell|Lindswell Kwok	3E
-Lindt	3Ȃ
+Lindt	3ǿ
 Lin  Duanniang	3W
 Linduarte Noronha	3d
 Lindukuhle Gora	3E
-Lindup	3Ȅ
+Lindup	3ȁ
 Lin Duryan	3m
-Lindvet	3ȇ
-Lindy	3ȏ
+Lindvet	3Ȅ
+Lindy	3Ȍ
 Lindy A. Orthia	3cy
 Lindy Ave	3E
 Lindy Berry	3EĪ
@@ -2583,11 +2574,11 @@ Lindy Vivas	3EV
 Lindy Vopnfjörð	3m
 Lindy Waters III	3EK
 Lindy W. Cayzer	3Qcly
-Lindy West	3Wǳ
+Lindy West	3W
 Lindy Woodhead	3W
 Lindzay Chan	3a
 Lindze Letherman	3aǷ
-Line	3mĒȏ
+Line	3mĒȌ
 Linea 77	3m
 Linea Aspera	3m
 Line Aas Sandnes	3E
@@ -2648,16 +2639,16 @@ Line Hindhede	3E
 Line Holm Nielsen	3W
 Line Holter	3EFj
 Line Horntveth	3mĀ
-Líneik	3ȏ
+Líneik	3Ȍ
 Line Jahr	3E
 Line Jansrud	3Ĕ
-Line Jensen	3CEFNjǭ
+Line Jensen	3CEFNj
 Line Johansen	3E
 Line Jørgensen	3E
 Line Kalstrup Schulz	3Eī
 Lineke Breukel	3W
 Lineke Majolee	3EG
-Lineker	3Ȅ
+Lineker	3ȁ
 Lineke Rijxman	3a
 Lineker Machado	3EFǬ
 Lineker Mbesuma	3EFǪ
@@ -2699,8 +2690,8 @@ Line Renée Jensen	3Eī
 Line Renslebråten	3WĴ
 Line Rochefort	3cy
 Line Røddik Hansen	3EFjǭ
-Linert	3Ȃ
-Lines	3Ȅ
+Linert	3ǿ
+Lines	3ȁ
 Line Saustrup Kristensen	3EFj
 Line Severinsen	3W
 Line Skak	3E
@@ -2711,15 +2702,15 @@ Line Svarstad	3Eī
 Linet	3m
 Linet Arasa	3E
 Lineth Beerensteyn	2EFjǩǮ
-Lineth Cedeño	3EFjǫǮ
+Lineth Cedeño	3EFjǫ
 Lineth Chepkurui	3Eī
 Linet Masai	2Eī
 Linet Masiro Munyali	33am
 Line Toft Hansen	3Eĭ
 Linet Şaul	3Om
-Linetsky	3ȇ
-Linetskyi	3ȇ
-Linetta	3ȍ
+Linetsky	3Ȅ
+Linetskyi	3Ȅ
+Linetta	3Ȋ
 Linetta Wilson	3E
 Linette Beaumont	3a
 Linette Hofmann	3EFjǣ
@@ -2739,7 +2730,7 @@ Line Viken	3E
 Lin Evola	3p
 Line Werngreen	3E
 Line & Willy	3m
-Líney	3ȏ
+Líney	3Ȍ
 Line Zilgien	3m
 LIN Fan	3E
 Lin Fang-an	3ET
@@ -2761,13 +2752,13 @@ Linford Christie	2E
 Linford Rees	3Ĕ
 Lin Foxhall	3c
 Lin Fu-Ti	3d
-Ling	2ǻȈȉ
-Lang|Ling	2ȄȇȈȉȊ
-Linga	3aȇ
+Ling	2ǻȅȆ
+Lang|Ling	2ȁȄȅȆ
+Linga	3aȄ
 Olivier Nzuzi|Linga	3EFǪ
 Li Ngai Hoi	3EFǬ
 Li Ling-Ai|Ling-Ai Li	3Wam
-Bavon Tshibuabua|Lingala	3EFǪǮ
+Bavon Tshibuabua|Lingala	3EFǪ
 Li Nga Lam	3a
 Lingamiau	3W
 Lingam Suryanarayana	3Ĕ
@@ -2786,7 +2777,6 @@ Ling Cangzhou	3W
 Ling Cao	3ǻ
 Líng Chè	3W
 Ling Chen	3Wcy
-Ling Cheng	3ǲ
 Ling Chen Mei	3W
 Ling Chi Man	3d
 Ling-Chuan Huang	3EK
@@ -2794,12 +2784,12 @@ Ling Cong	3EFǬ
 Ling Daoyang	3EK
 Ling-Da Zeng	3cy
 Ling-De Xie	3cy
-Lingdi|Emperor Ling of Han	2Wǵǻ
+Lingdi|Emperor Ling of Han	2Wǻ
 Lingdian	3m
 Ling Dong	3cy
-Linge	3Ȃ
-Lingenberg	3Ȃ
-Lingenfelter	3Ȃ
+Linge	3ǿ
+Lingenberg	3ǿ
+Lingenfelter	3ǿ
 Lin Geng	3W
 Lin Gengbai	3W
 Lin Gengxin	3a
@@ -2809,20 +2799,20 @@ Ling-Fei Peng	3cy
 Ling Feng	3acmy
 Lingfeng Ye	3W
 Ling Fupeng	3p
-Lingg	3Ȃ
+Lingg	3ǿ
 Lingga Lie	3E
 Lingguan	3a
 Ling Guang	3EK
 Ling-Hong Liao	3cy
 Ling-Hsueh Tang	3a
-Ling Hu	3cyȈ
+Ling Hu	3cyȅ
 Linghuai|Empress Linghuai	3ǻ
 Ling Huamaní-Valderrama	3cy
-Linghu Chu	3Wǵ
-Linghu Defen	3Wěǵ
+Linghu Chu	3W
+Linghu Defen	3Wě
 Linghu Huan	3W
 Ling-Hui Lin	3Om
-Linghu Tao	3Wěǵ
+Linghu Tao	3Wě
 Linghu Ting	3W
 Linghu Yu	3ǻ
 Ling Jian	3p
@@ -2839,7 +2829,7 @@ Ling Ling	3a
 Ling Ling Agustin	3E
 Ling-Ling Chen	3cy
 Ling Ling Huang	3Wm
-Lingling Kwong	3aǴ
+Lingling Kwong	3a
 Ling-Ling Lee	3cy
 Ling-Ling Liu	3cy
 Ling Liong Sik	2Ĕ
@@ -2850,7 +2840,7 @@ Ling Lu	3W
 Ling Lung Kuo Huang	3cly
 Ling Ma	3W
 Ling Man Lung	3a
-Lingmann	3Ȃ
+Lingmann	3ǿ
 Ling Meishi	3a
 Ling Meng	3cy
 Ling Mengchu	3W
@@ -2927,8 +2917,8 @@ Lin Han	1EĮ
 Lin Hang	3EĮ
 Lin Han Liu	1cy
 Lin Hanying	3EV
-Linhard	3Ȃ
-Linhart	3Ȃȇ
+Linhard	3ǿ
+Linhart	3ǿȄ
 Linh Chi	3p
 Linh Dan Pham	2ad
 Linh Dinh	3Wǵ
@@ -2941,7 +2931,7 @@ Linh Hoang Nguyen	3cy
 Linh Huệ	3a
 Linh Huyền	3a
 Lin Hierse	3W
-Línhildur	3ȏ
+Línhildur	3Ȍ
 Linh-Lan Dao	3W
 Linh Nga	3adm
 Linh Nguyen	3c
@@ -2990,18 +2980,18 @@ Lin Hung-Yu	3EĮ
 Lin Hung Yuan	3EĮ
 Lin Huo-wang	3f
 Lin Hwai-min	3W
-Lin I	1cȏ
+Lin I	1cȌ
 Linia	3m
 Li Nian	3a
 Lini De Vries	3W
-Liniers	3WpȅȆ
+Liniers	3WpȂȃ
 Lini Evans	3m
 Liniker	3aı
 Liniker e os Caramelows	3m
 Li Nina	1E
 Li Ning	2EFcyĮǬ
-Lininger	3Ȃ
-Liniņš	3ȇ
+Lininger	3ǿ
+Liniņš	3Ȅ
 Linious  McGee	3Ğ
 Liniques Theron	3ET
 Lini Söhnchen	3E
@@ -3032,7 +3022,7 @@ Lin Jing-jie	3d
 Lin Jingxi	3W
 Lin Jinhong	3p
 Lin Jinyi	3m
-Linji Yixuan	2Wfǵ
+Linji Yixuan	2Wf
 Lin Jong	3E
 Linjong Boonnakarin	3m
 Lin-J Shell	3EĪ
@@ -3068,14 +3058,14 @@ Capitão Link Hogthrob|Link Hogthrob	3ĕ
 Lin King	1W
 Lin King Wan	3E
 Link Jarrett	3EĮ
-LinkMichel	3mǳ
+LinkMichel	3m
 Link Neal	3Wamǲ
 Linkoban	3m
 Lin Ko Chien	3EĮ
 Linkon Cure	3EĪ
 Linkon Dey	3E
 Linköping University Male Voice Choir	3m
-Linkov	3ȇ
+Linkov	3Ȅ
 Lin Ko-wei	3a
 LinksTheSun	3ǲ
 Lin Kuan Chung	3EĮ
@@ -3135,7 +3125,7 @@ Lin Ma	3cly
 Lin Man-Chiu	3W
 Lin Man-hsu	3EN
 Lin Man-ting	3EFj
-Lin-Manuel Miranda	2RWadmǶ
+Lin-Manuel Miranda	2RWadm
 Lin May	1ps
 Lin McCarthy	3a
 Lin McLean	3E
@@ -3166,30 +3156,30 @@ Lin Mo-jing	3Ǵ
 Lin Mosei	3f
 Lin Moyu	3a
 Lin Mun-lee	3W
-Linn	3ȅȏ
-Lin Na	3Eīȇ
+Linn	3ȂȌ
+Lin Na	3EīȄ
 Linn Aakre	3E
 Lin Na-Dou	3a
-Linnae	3ȍȏ
+Linnae	3ȊȌ
 Linnae Harper	3EK
 Linn A. Forrest	3r
 Lin-Na Huang	3cy
 Lin Naili	3E
 Lin Nakanishi	3E
-Linnamäe	3ȇ
-Linnamägi	3ȇ
+Linnamäe	3Ȅ
+Linnamägi	3Ȅ
 Lin Nan	3m
 Linn Andersen	3Ǵ
 Linn Andrea Fuglseth	3m
 Linn Andresen	3E
-Linnap	3ȇ
+Linnap	3Ȅ
 Linnar Looris	3n
 Linnar Priimägi	3Wǵ
 Linnart Mäll	3ě
 Linnar Viik	3cě
-Linnas	3ȇ
+Linnas	3Ȅ
 Linna Sim Siu Lan	3a
-Linnat	3ȇ
+Linnat	3Ȅ
 Linna Vogel Irelan	3Wp
 Linn Berggren	3Wm
 Linn Bjornland	3a
@@ -3200,7 +3190,6 @@ Linn Boyd Porter	3W
 Linn Bülow	3a
 Linn Christine Madsen	3EN
 Linn da Quebrada	3ı
-Linnea Aaltonen	3Ǵ
 Linnéa Åberg	3EFj
 Linnea Adelbertsson	3E
 Linnéa Ågren	3EFj
@@ -3244,7 +3233,7 @@ Linnea Kuusela	3EV
 Linnea Larsdotter Mikkelä	3a
 Linnea Leino	3a
 Linnea Lenny Jansson	3m
-Linnea Liljegärd	3EFjǮ
+Linnea Liljegärd	3EFj
 David Lindstrom|Linnéa Lindström	3ESa
 Linnéa Lund	3p
 Linnéa Malmqvist	3ET
@@ -3262,7 +3251,7 @@ Linnea Pettersson	3E
 Linnéa Pettersson Dove	3E
 Linnea Piponius	3p
 Linnea Prambrant	3EFj
-Linnea Quigley	2amuǴǷ
+Linnea Quigley	2amuǷ
 Linnea Quinones	3EFgjǫǬ
 Linnea Regnander	3Ǵ
 Linnéa Roxeheim	3d
@@ -3282,12 +3271,12 @@ Linnea Wallsten	3E
 Linnea Weidemann	3E
 Linnea Wennberg	3EFj
 Linn Ehrner	3a
-Linnell	3Ȅ
-Linnemann	3Ȃ
-Linnert	3Ȃ
+Linnell	3ȁ
+Linnemann	3ǿ
+Linnert	3ǿ
 Linnet Busutil	3cy
-Linneweber	3Ȃ
-Linney	3Ȅ
+Linneweber	3ǿ
+Linney	3ȁ
 Linn Farrish	3E
 Linn Fernström	3p
 Linn F. Groeneveld	3cly
@@ -3325,7 +3314,7 @@ Linn Nilsson	3Eī
 Linn Nygård	3m
 Linn Nyrønning	3EFj
 Linn Nystadnes	3am
-Linno	3ȇ
+Linno	3Ȅ
 Linn Oeymo	3a
 Linn Oppegaard	3Eī
 Linn Persson	2E
@@ -3348,8 +3337,8 @@ Linn Svahn	3E
 Linn Torp	3EĬ
 Linn T. Sunne	3WĴ
 Linn Ullmann	2Wa
-Linnus	3ȇ
-Linnuse	3ȇ
+Linnus	3Ȅ
+Linnuse	3Ȅ
 Linn van Aanholt	3ES
 Linn Vickius	3EFj
 Linn Wågberg	3m
@@ -3370,7 +3359,7 @@ Lino Arce	3EFĦ
 Lino Arriagada	3EĬ
 Lino Átila	3m
 Lino Babboni	3EFǤ
-Lino Banfi	2Waǳ
+Lino Banfi	2Wa
 Lino Barañao	3c
 Lino Battiston	3m
 Lino Begnini	3EFǤ
@@ -3397,7 +3386,7 @@ Lino Carenzio	3a
 Lino Carletto	3EĬ
 Lino Carrel	3m
 Lino Casimiro Iborra	3p
-Lino Cason	3EFǒǤǯ
+Lino Cason	3EFǒǤ
 Lino Cassani	3ě
 Lino Cauchi	3mĀ
 Lino Cauzzo	3EFǒǤ
@@ -3477,7 +3466,7 @@ Lino Martínez Villafínez	3p
 Lino Martins da Silva	3w
 Lino Martone	3a
 Lino Martschini	3E
-Lino Marzorati	3EFǑǤǭ
+Lino Marzorati	3EFǑǤ
 Lino Matías Picado Franco	3W
 Lino Miccichè	3ě
 Lino Monchieri	3W
@@ -3542,11 +3531,11 @@ Lino Vaccari	3cy
 Lino Vairetti	3m
 Lino Vandoorne	3E
 Lino Veljak	3f
-Lino Ventura	2Eǰ
+Lino Ventura	2E
 Lino Versace	3m
 Lino Villa	3EFǒǤ
 Lino Wirag	3W
-Linowski	3ȇ
+Linowski	3Ȅ
 Linoy Ashram	2E
 Linoy Rogers	3EFj
 Lino Zani	3EW
@@ -3593,8 +3582,8 @@ Lin Schwarz	3EK
 Linsdall Richardson	3c
 Lins de Vasconcelos	3ĳ
 Linse Kessler	3a
-Linsenmann	3Ȃ
-Linser	3Ȃ
+Linsenmann	3ǿ
+Linser	3ǿ
 Linsey Alexander	3mu
 Linsey Berardi	3a
 Linsey Corbin	3E
@@ -3616,7 +3605,7 @@ Linshan Zhao	3d
 Lin Shaozhou	3Eī
 Lin Shaye	2aǷ
 Lin Shen	3acy
-Lin Sheng	3EWǵ
+Lin Sheng	3EW
 Lin Sheng-Hsien	3E
 Lin Sheng Kai	3EĮ
 Lin Sheng-shih	3m
@@ -3641,12 +3630,12 @@ Lin Sin-Rong	3E
 Lin Sitong	3E
 Lin Siyi	3am
 Lin Sizhuang	3EN
-Linsler	3Ȃ
+Linsler	3ǿ
 Linsley Thorpe	3E
 Lins Lima de Britto|Lins Lima de Brito	2ǉ
 Linsly R. Williams|Linsly Rudd Williams	3Ĕ
 Lin Song-en	3E
-Linssen	3ȉ
+Linssen	3Ȇ
 Lin Sternal	3d
 Lin Storti	3EĮ
 Lin Su-hua	3E
@@ -3667,8 +3656,8 @@ Lin Tinggui	3p
 Lin Ting-Ru	3E
 Lin Tingting	3E
 Lin Tin-yi	3m
-Lintner	3Ȃ
-Linton	3ȄȊ
+Lintner	3ǿ
+Linton	3ȁ
 Linton Besser	3d
 Linton Brown	3EF
 Linton Buchanan	3E
@@ -3677,9 +3666,9 @@ Linton Freeman	3ě
 Linton Garner	3mĀĨ
 Lintong Mulia Sitorus	3W
 Linton Johnson	3EKǡ
-Linton Kwesi Johnson	2WmĒǵǿ
+Linton Kwesi Johnson	2WmĒǵ
 Linton Lewis	3E
-Linton Maina	3EFǣǯ
+Linton Maina	3EFǣ
 Linton Osborne	3m
 Linton Park	3p
 Linton Satterthwaite	3c
@@ -3689,9 +3678,9 @@ Linton Vassell	3EM
 Linton Wells II	3W
 Linton Winder	3cy
 Lin Tran Thy My	3E
-Lints	3ȇ
+Lints	3Ȅ
 Lin Tsai-pei	3a
-Lintsevsky	3ȇ
+Lintsevsky	3Ȅ
 Lin Tsung-Nan	3EĮ
 Lin Tsung Wei	3EĮ
 Lin Tsung-yi	3Ĕ
@@ -3704,7 +3693,7 @@ Lin Tzu-hui	3E
 Lin Tzu-Wei	3EKĮ
 Lin Tzu-yao	3E
 Lin Tzu-yu	3EĮ
-Linuccia	3ȍ
+Linuccia	3Ȋ
 Linuccia Saba	3p
 Linus	3DWm
 Papa Lino|Linus	1Ėǻ
@@ -3754,7 +3743,7 @@ Linus Gerdemann	2EĬ
 Linus Gokusing	3cy
 Linus Gulldén	3E
 Linus Güther	3EFǣ
-Linus Hallenius	3EFǮ
+Linus Hallenius	3EF
 Linus Hallström	3a
 Linus Hauser	3W
 Linus Heidegger	3E
@@ -3935,7 +3924,7 @@ Lin Wen Yi	3a
 Lin Wen-yu	3EV
 Lin Wenyue	3W
 Lin Wenzheng	3p
-Linwood	3Ȅ
+Linwood	3ȁ
 Linwood Barclay	3W
 Linwood Boomer	3adǶ
 Linwood Pendleton	3ě
@@ -3944,7 +3933,7 @@ Lin Woon Fui	3E
 Lin Wu	1cl
 Lin Wu Chen-Wei	3EĮ
 Linx	3m
-Linxe	3Ȇ
+Linxe	3ȃ
 Lin Xi	3Wmpǵ
 Linxian Ding	3cy
 Lin Xiang	3EFgǬ
@@ -3963,9 +3952,9 @@ Lin Xinyi	3a
 Lin Xinyu	3ES
 Lin XinYuan	3m
 Lin Xiusui	3WĴ
-Lin Xiyi	3Wpǵ
+Lin Xiyi	3Wp
 Lin Xiyu|Xi Yu Lin	3E
-Lin Xu	1Wǵ
+Lin Xu	1W
 Lin Xue	3p
 Lin Xueda	3p
 Lin Ya-han	3EFjǬ
@@ -4052,7 +4041,7 @@ Lin Yung-hsi	3EG
 Lin Yung Hsiang	3EĮ
 Lin Yung Kun	3EĮ
 Lin Yun-ju	3E
-Lin Yu-pin	3aǴ
+Lin Yu-pin	3a
 Lin Yuping	3EFjǬ
 Lin Yu-shan	3p
 Lin Yusheng	3f
@@ -4064,10 +4053,10 @@ Lin Yu Ya	3E
 Lin Yu-Yun	3a
 Lin Zaixing	3s
 Lin Zao	3W
-Linzbach	3Ȃ
-Linzbichler	3Ȃ
+Linzbach	3ǿ
+Linzbichler	3ǿ
 Lin Ze Bin	3EĮ
-Linzer	3Ȃ
+Linzer	3ǿ
 Lin Ze-xi	3a
 Linzey Cocker	3a
 Lin Zhang	1cly

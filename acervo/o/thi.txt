@@ -16,40 +16,40 @@ The Thick of It	2Sr
 Thick Skinned	3fĀ
 The Thick-Walled Room	3f
 Vor|The Thief	2fā
-The Thief	1SflrĄĊęĚƌƒ
-Thief	1SrvĜƑ
+The Thief	1SflrĄĊęĚƇƍ
+Thief	1SrvĜƌ
 The Thief Akikazu Inoue	3M
 A Thief and a Gentleman Too	3ĀĊ
 Thief and a poet	3fā
 The Thief and His Master|De Gaudeif un sien Meester	3l
 The Thief and His Mother	3l
 Thief and Police	3Sr
-The Thief and the Cobbler	2fƍ
+The Thief and the Cobbler	2fƈ
 O Ladrão e o Cão de casa|The Thief and the Housedog	3l
 The Thief and the Imbecile	3fĄĊ
 Thief Arthur	3v
 A Thief Catcher	2f
-Thief: Deadly Shadows	2gjğƏ
+Thief: Deadly Shadows	2gjğƊ
 Thief Girl	3v
 A Thief Has Arrived	2fĊ
 The Thief, His Wife and the Canoe	3Sr
-Thief II: The Metal Age|Thief II	2ğƏ
+Thief II: The Metal Age|Thief II	2ğƊ
 The Thief in Black	3ċ
-A Thief in Paradise	2fĊƌ
-A Thief in the Dark	3fƌ
+A Thief in Paradise	2fĊ
+A Thief in the Dark	3f
 A Thief in the Night	2fĂćđ
 O Senhor dos Ladrões|The Thief Lord	3făď
-The Thief Lord	3ęƒ
+The Thief Lord	3ęƍ
 The Thief of Always	3lę
-The Thief of Bagdad	2lƌ
+The Thief of Bagdad	2lƇ
 The Thief of Baghdad	3fĂ
 Thief of Baghdad	3SrĊ
 The Thief of Damascus	3f
-Thief of Damascus	3fƌ
+Thief of Damascus	3f
 The Thief of Dolls	3fĀ
 The Thief of Falling Stars	3f
 Ladrão de Corações|Thief of Hearts	3fĀ
-Thief of Hearts	3Ź
+Thief of Hearts	3ŷ
 Thief of Honour	3Sr
 Le voleur|The Thief of Paris	2Jfl
 Thief of the Mind	3fĄ
@@ -58,21 +58,21 @@ Thief of Thieves: Season One	3gj
 The Thief of Tibidabo	3fĊ
 The Thief of Time	3ā
 Thief of Time	2l
-The Thief of Venice	3fƌ
+The Thief of Venice	3f
 Thief or Angel	3f
 Thief River Falls Run	3Ě
 The Thief's Daughter	3Srĕ
 A Thief's Daughter	3fĄ
-Thief Simulator	3gjƎƏ
-Thief Simulator 2	3gjĜƎƏ
+Thief Simulator	3gjƉƊ
+Thief Simulator 2	3gjĜƉƊ
 The Thief's Journal	3l
 Thief – Someday You Will Pay	3ftĄ
-Thief's Theme	3Ɔ
+Thief's Theme	3Ɓ
 The Thief's Wife	3f
 Thief Takers	3Sr
-Thief: The Dark Project	2ğƏƑ
-Thief: The Dark Project Remastered	3gjĜƎƏ
-Thief VR: Legacy of Shadow	3gjĜƏƑ
+Thief: The Dark Project	2ğƊƌ
+Thief: The Dark Project Remastered	3gjĜƉƊ
+Thief VR: Legacy of Shadow	3gjĜƊƌ
 The Thief Who Came to Dinner	3fĂĊ
 Thierry Henry: My France, My Euros	3Ą
 Thierry la Fronde	3Sr
@@ -89,20 +89,19 @@ The Thieves and the Donkey	3l
 Thieves are everywhere	3fĄ
 Thieves by Law	3fĄ
 Thieves' Carnival	3l
-Thieves Fall Out	3fĊƌ
-Thieves' Gold	3fčƌ
-Thieves' Highway	3fƌ
+Thieves Fall Out	3fĊ
+Thieves' Gold	3fčƇ
+Thieves' Highway	3fƇ
 Thieves in KG2	3fă
 Thieves in Love	3Ă
 Thieves in the Night	3l
-Thieves in the Temple	3ž
 Thieves Like Us	2ScflrĂďě
 Thieves of Baghdad	3l
 Thieves of Blood	3ę
-The Thieves of Color Paints	3fƍ
+The Thieves of Color Paints	3fƈ
 Thieves of Fortune	3fĀċ
 Thieves of Innocence	3fă
-The Thieves of Ostia	3ƒ
+The Thieves of Ostia	3ƍ
 Thieves of the Wood	3NSr
 Thieves on Strike	3f
 Thieves Quartet	3fāđ
@@ -127,7 +126,7 @@ Thi Mai	3fĄĊ
 Thi Mai Yoshimura	3e
 Thimblerig	3p
 Thimble Summer	3l
-Thimbleweed Park	3gjąĜƎƏƑ
+Thimbleweed Park	3gjąĜƉƊƌ
 Thimingalam	3fĀ
 Thimios Screws Up	3Ċ
 Thimiru	3făċ
@@ -144,7 +143,7 @@ The Thin Blue Lie	3fă
 The Thin Blue Line	2ScfrĀ
 Thin Blue Line|Tunna blå linjen	3Sr
 The Thin Blue Lines	3Ą
-The Thing	1JSgjrāċďđĚĜğƏ
+The Thing	1JSgjrāċďđĚĜğƊ
 A Coisa|The Thing|The Stuff	2fstĀĄď
 Thing 1	3p
 Thing 2	3p
@@ -159,23 +158,21 @@ ThingamaBob	3Sr
 The Thing Around Your Neck	3l
 The Thing Below	3ftă
 The Thing Called Love	2fāĎ
-A Thing Called Love	3Ž
 Thing Explainer	3l
-Thing for You	3ƀ
-The Thing from Another World	2sďƌ
+The Thing from Another World	2sďƇ
 The Thing from—Outside	3Ě
 Thing I Don't Get	3fĄ
-The Thing I Like	3ž
+The Thing I Like	3ż
 The Thing in the Crypt	3lę
 The Thing in the Moonlight	3l
 A Thing of Beauty	3Ě
 A Thing of Magic	3Ą
 A Thing of State	3l
-Thing on a Spring	3gjƑ
+Thing on a Spring	3gjƌ
 The Thing on the Doorstep	2lĚ
 A Coisa no Telhado|The Thing on the Roof	3l
 The Thin Green Line	3fă
-The Thing: Remastered	3gjĆĜğƎƏ
+The Thing: Remastered	3gjĆĜğƉƊ
 The Things	3lĚ
 Things	2ftĀā
 Things Are Getting Better Already	3fĊ
@@ -190,7 +187,7 @@ Things Could Be Worse	3l
 Things Fall Apart	2Slr
 Things from Another World	3fĄĊ
 Things Happen at Night	3f
-Things Have Changed	3Ɔ
+Things Have Changed	3Ɓ
 Things Heard & Seen|Things Heard and Seen	2ft
 Things Hoped For	3Ě
 Things I didn't throw out|Rzeczy, których nie wyrzuciłem	3l
@@ -202,14 +199,14 @@ Things Never Said	3fĄ
 As Coisas da Vida|The Things of Life	2fĂď
 The Things of Love|Las cosas del querer	3fĀ
 The Things of Love: Part 2	3fā
-Things on Wheels	3gjĞƏƐ
+Things on Wheels	3gjĞƊƋ
 Things Seen	3l
 Things That Are	3Ě
 Things That Hang from Trees	3fă
 Things That Make Living Worthwhile	3făĊ
 Things that Sadden My Wife	3fā
-Things That U Do	3ſ
-The Things That U Do	3Ɔ
+Things That U Do	3Ž
+The Things That U Do	3Ɓ
 The Things They Carried	3l
 The Things They Left Behind	3lė
 Things to Come	2fĂĄĊď
@@ -217,32 +214,31 @@ Things to Do Before You're 30	3fă
 Things to Do in Denver When You're Dead	2fāĊċ
 Things unspoken	3f
 Things We Do for Love	2SfrĄĊ
-The Things We Do for Love	3Ž
+The Things We Do for Love	3Ż
 Things We Lost in the Fire	2fă
 Things We Never Got Over	3Sr
 The Things We Never Say	3l
-Things We Said Today	2ƈ
+Things We Said Today	2ƃ
 Things western	3l
 The Things We've Seen	3Ą
 Things Will Be Different	3fđ
-Things Wives Tell	3fƌ
+Things Wives Tell	3f
 The Things You Kill	3f
 Things You Should Have Done	3Sr
-The Thing That Couldn't Die	3ftƌ
+The Thing That Couldn't Die	3ft
 The Thing That Hurts	3f
-The Thing We Love	3fƌ
+The Thing We Love	3f
 The Thing with Feathers	3fď
 The Thing with Two Heads	3fstĂĊ
 Thingyan Moe	3fĀ
 The Thing You Love Most	3ăĊ
-Thin Ice	1ScfgjklrāĄĊĎƌ
-The Thin Ice	3Žƈ
-Think	2lĚŽƈ
+Thin Ice	1ScfgjklrāĄĊĎƇ
+The Thin Ice	3Żƃ
+Think	2lĚƃ
 Thinkabout	3Sr
-Think About It	3ƀ
-Think About The Way	3ž
-Think About Us	3ƀ
-Think About You	3ƀƈ
+Think About The Way	3ż
+Think About Us	3ž
+Think About You	3ƃ
 Think Again, Junpei	3Ą
 Thinkalaazhcha Nalla Divasam	3fĀ
 Thinkalazhcha Nishchayam	3f
@@ -259,24 +255,23 @@ The Thinker: Portrait of Louis N. Kenton	3q
 Thinkers Magazine	3J
 Thinkers Newspaper	3J
 Thinkers of the New Left	3l
-Think Fast, Mr. Moto	3fƌ
-Think for Yourself	2ƈ
+Think Fast, Mr. Moto	3fƇ
+Think for Yourself	2ƃ
 Think Global, Act Rural	3fĄ
-Think I'm in Love	3ƈ
-Thinkin Bout You	3ƀ
+Think I'm in Love	3ƃ
+Thinkin Bout You	3ž
 Thinking	3l
-Thinking About You	2ůſƀ
+Thinking About You	3ůž
 Thinking Allowed	3Sr
-Thinking 'Bout You	3ƀ
 Rápido e Devagar - Duas Formas de Pensar|Thinking, Fast and Slow	2l
 The Thinking Game	3f
 Thinking in Pictures	3l
 Thinking like a Mountain	3Ą
-Thinking of You	3žƆ
+Thinking of You	3Ɓ
 Thinking Strategically	3l
 The Thinking Woman's Guide to Real Magic	3ę
-Thinkin' Things	3gjƏ
-Think It Over	3fƈ
+Thinkin' Things	3gjƊ
+Think It Over	3fƃ
 Think Like a Cat	3Sr
 Think Like a Dinosaur	3lęĚ
 O Teu Melhor Amigo|Think Like a Dog	3fĊ
@@ -287,28 +282,27 @@ Think of a Number	2flđě
 Think of Lampedusa	3l
 Pon tu pensamiento en mí|Think of Me	3fā
 Think of Me First as a Person	3fă
-Think of Me / No More Tears	3ſ
-Think of You	3ž
+Think of You	3ż
 Thinks ...	3l
 Think Tank	2SfrăĊ
-ThinkTanks	3gjğƏ
+ThinkTanks	3gjğƊ
 Think Tank with Steve Adubato	3Sr
-Think Twice	3Sgjrž
+Think Twice	3Sgjrż
 Al Khevel Daq|The Thin Line	3f
 The Thin Line	3ě
 A Thin Line	3Sr
 A Thin Line Between Love and Hate	3fāĎ
-The Thin Man	2SlrćĊďěƌ
+The Thin Man	2SlrćĊďěƇ
 Thin Man	3v
-The Thin Man Goes Home	2fĊƌ
+The Thin Man Goes Home	2fĊƇ
 The Thin Match Man	3fă
 Maldição do Cigano|Thinner	2lė
 Thinner	2ftāď
 The Thinning	3fsĄ
 The Thinning: New World Order	3fĄ
 The Thin Pink Line	3fā
-The Thin Red Line	1jklČďƌ
-The Thin Silence	3gjƏƑ
+The Thin Red Line	1jklČď
+The Thin Silence	3gjƊƌ
 Thin Silver Thread	3l
 Thintervention with Jackie Warner	3SrĔ
 The Thin Yellow Line	3fĄ
@@ -329,7 +323,7 @@ Thiranthidu Seese	3Ąđ
 Thirayum Theeravum	3f
 The Third	3Ě
 Terceiro viajante africano|Third African traveling	3l
-The Third Alarm	3fƌ
+The Third Alarm	3f
 The Third Alibi	3đ
 Third and Indiana	3l
 The Third Argument	3l
@@ -351,14 +345,14 @@ Third Coast	3J
 The Third Confession	3f
 Third Contact	3fĄđ
 The Third Courier	3gj
-The Third Day	2SfrăČđƌ
-The Third Degree	2fƌ
+The Third Day	2SfrăČđ
+The Third Degree	2f
 Third Degree Burn	3fĀ
 Third Dimensional Murder	3fĊ
-Terceiro Doutor|Third Doctor	2pƢ
-The Third Eye	2SfrtăđĒƌ
+Terceiro Doutor|Third Doctor	2pƜ
+The Third Eye	2SfrtăđĒ
 Third Eye	2SfrtĄ
-Third Finger, Left Hand	3fĎƌ
+Third Finger, Left Hand	3fĎƇ
 The Third Finger offered to a King	3M
 The Third Flare	3fČ
 Third Floor	2Sfră
@@ -383,13 +377,13 @@ The Third Jihad	3fă
 The Third Jungle Book	3l
 The Third Key	3ftĀ
 The Third Kingdom	3l
-The Third Kiss	3fƌ
+The Third Kiss	3f
 The third lady	3ě
 The Third Lie	3l
 The Third Life of Grange Copeland	3l
 The Third Magic	3ę
 The Third Man	1đ
-Third Man on the Mountain	3fďƌ
+Third Man on the Mountain	3fď
 Third Man Out	3f
 The Third Marriage	3Srĕ
 The Third Master's Sword|The Sword of the Third Young Master	3l
@@ -420,7 +414,7 @@ The Third Planet	3fā
 The Third Policeman	3lě
 The Third Prince	3fĀ
 Third Rail	3Sr
-Third Rate Romance	3ƈ
+Third Rate Romance	3ƃ
 Third Reich	3gj
 Third Reich/Great Pacific War series	3jk
 The Third Reich in Colour	3Sr
@@ -436,7 +430,7 @@ The Third Side of the River	3fĄ
 The Third Solution	3fĀđ
 The Third Squadron	3fĊČ
 Third Star	2fĄ
-Third Stone from the Sun	3ƈ
+Third Stone from the Sun	3ƃ
 The Third String	3fĊ
 A Third Testament	3Sr
 The Third Thief	3Ă
@@ -490,10 +484,10 @@ Thirsty God	3Ě
 Thirsty Land	3f
 Thirsty Mermaids	3l
 The Thirsty Pigeon	3l
-Thirsty Suitors	3gjĜĠƎƏƑ
+Thirsty Suitors	3gjĜĠƉƊƌ
 Trinadtsat|The Thirteen	2fČ
 Histoire des Treize|The Thirteen	3l
-Thirteen	2SfprĂăŽƈ
+Thirteen	2SfprĂăƃ
 Thirteen 59	3fČ
 Thirteen Against Fate	3Sr
 Thirteen at Dinner	2f
@@ -510,9 +504,9 @@ Thirteen Days	2lăČď
 Thirteen Days of Love	3f
 Thirteen Emperors Scroll	3q
 Thirteen for Luck!	3l
-13 Fantasmas|Thirteen Ghosts|13 Ghosts	2ăƌ
+13 Fantasmas|Thirteen Ghosts|13 Ghosts	2ăƇ
 The Thirteen Hallows	3ę
-Thirteen Hours by Air	3fƌ
+Thirteen Hours by Air	3fƇ
 Thirteen in Gaza	3f
 Thirteen Lives	2fċ
 Thirteen Moons	3l
@@ -520,23 +514,23 @@ The Thirteen of Steel	3f
 Thirteen or So Minutes	3ă
 Thirteen Princess Trees	3fă
 The Thirteen Problems	2l
-Thirteen Reasons Why	2lƒ
+Thirteen Reasons Why	2lƍ
 Thirteen Revisited	3Sr
 Thirteen Steps Down	3Sr
 Treze Passos para o Mentalismo|Thirteen Steps To Mentalism	3l
 ThirTEEN Terrors	3Sr
 Thirteenth	3l
 Thirteenth Aunt	3p
-The Thirteenth Chair	2fƌ
+The Thirteenth Chair	2f
 The Thirteenth Child	3o
 Thirteenth City	3lĚ
-The Thirteenth Commandment	3fƌ
-Décima terceira Doutora|Thirteenth Doctor	2pƢ
-The Thirteenth Flight	3fƍ
+The Thirteenth Commandment	3fƇ
+Décima terceira Doutora|Thirteenth Doctor	2pƜ
+The Thirteenth Flight	3fƈ
 The Thirteenth Floor	2sďđ
-The Thirteenth Guest	3fƌ
-The Thirteenth Hour	3fƌ
-The Thirteenth Juror	3fƌ
+The Thirteenth Guest	3f
+The Thirteenth Hour	3f
+The Thirteenth Juror	3f
 The Thirteenth Man	3fď
 The Thirteenth Night	3l
 The Thirteenth Pearl	3l
@@ -544,20 +538,20 @@ The Thirteenth Son of the King of Erin	3l
 The Thirteenth Tale	3f
 The Thirteenth Year	3f
 Thirteen Under One Hat	3fĊ
-Thirteen Women	3fƌ
+Thirteen Women	3fƇ
 Thirteen Years of Dust	3Sr
 The Thirtieth Piece of Silver	3f
 Thirty	2făĄ
 Thirty Acres	3l
-Thirty A Week	3fƌ
+Thirty A Week	3f
 Thirty But Seventeen|Still 17	2Srĕ
 Thirty Cases of Major Zeman	3SrĒ
 Thirty Coffins Island	3Sr
-Thirty-Day Princess	3fĎƌ
-Thirty Days	2JSfrĊƌ
+Thirty-Day Princess	3fĎ
+Thirty Days	2JSfrĊƇ
 The Thirty-First of February	3ę
 Thirty-Five Something	3făĊ
-Thirty Flights of Loving	3gjƏƑ
+Thirty Flights of Loving	3gjƊƌ
 Thirty Lies or So	3fă
 Thirty Maidens and Pythagoras	3fĂĊ
 The Thirty Million Dollar Rush	3fĀ
@@ -568,7 +562,7 @@ Thirty Nine Love Letters|39 cartas de amor	3f
 The Thirty-nine Steps	2lĂċďđě
 Thirty-one	3jk
 Thirty Seconds of Love	2fĊĎ
-Thirty Seconds Over Tokyo	2fČƌ
+Thirty Seconds Over Tokyo	2fČƇ
 Thirty Shekels for Hour	3Sr
 Thirty-six characters	3fĀ
 36 situations dramatiques|The Thirty-Six Dramatic Situations	3l
@@ -576,7 +570,7 @@ Trinta e Seis Estratagemas|Thirty-Six Stratagems	2l
 Thirtysomething	2Sr
 Thirty Souls	3fĄ
 Thirty Strange Stories	3Ě
-Thirty Three	2fĊž
+Thirty Three	2fĊż
 Thirty-Three Teeth	3ě
 Thirty Two Short Films About Glenn Gould	3fā
 Thirty Years Later	3f
@@ -645,23 +639,23 @@ Thiruvilaiyaadal Aarambam	3făĎ
 Thiruvilaiyadal Puranam	3l
 Thiruvilayadal	3f
 Thiruvonam	3fĂ
-This Above All	2flĂČďƌ
+This Above All	2flĂČďƇ
 This Acting Business	3fĊ
-This Afternoon	3Srƀ
+This Afternoon	3Srž
 Thisai Maariya Paravaigal	3fĂ
 This Ain't...	3ć
-This Ain't a Love Song	3žƈ
-This Ain't a Scene, It's an Arms Race	3ſ
+This Ain't a Love Song	3żƃ
+This Ain't a Scene, It's an Arms Race	3Ž
 This Ain’t California	3Ą
 This Alien Shore	3Ě
 This American Life	3Sr
-Terra Cruel|This Angry Age	3fƌ
+Terra Cruel|This Angry Age	3fƇ
 This Arab Is Queer	3l
 Thisaravi	3ă
 This Art Club Has a Problem!	3M
 This Beautiful City	2fuă
 This Beautiful Fantastic	3fĄĊ
-This Bed We Made	3gjĜƏƑ
+This Bed We Made	3gjĜƊƌ
 This Blinding Absence of Light	3l
 This Blows	3Sr
 This Body Works For Me	3Sr
@@ -669,8 +663,8 @@ This Book is Gay	3l
 This Book Is Not Good for You	3ě
 This Book Loves You	3l
 This Boy Is a Professional Wizard	3Sad
-This Boy's Fire	3ſ
-This Boy's Life	2Ƌ
+This Boy's Fire	3Ž
+This Boy's Life	2Ɔ
 This Boy Suffers from Crystallization	3SadĄ
 This Bridge Called My Back	3l
 This Can't Be Love	3f
@@ -683,7 +677,7 @@ This Changing World	3Sr
 This Charming Girl	3fă
 Der er en yndig mand|This Charming Man	3f
 This Charming Man	3l
-This Christmas	3făĈĊƀƅ
+This Christmas	3făĈĊƀ
 Perang Kota|This City is a Battlefield	3fď
 This City Is Empty	3l
 This City Is Ours	3Sr
@@ -691,78 +685,75 @@ This City Never Sleeps	3Sr
 This Close	3Sr
 This Closeness	3Ċ
 This Communication	3M
-This Could Be the Night	3fƌ
-This Could Be Us	3Ɔ
+This Could Be the Night	3f
+This Could Be Us	3Ɓ
 This Country	3Sr
 This Country Was Not Mine	3ă
-This Cowboy Song	3ž
 Dieses bescheuerte Herz|This Crazy Heart	3fĄĊď
 This Dangerous Balcony Door	3fĂ
 This Day	3J
 This Day All Gods Die	3Ě
-This Day and Age	3fƌ
+This Day and Age	3f
 This Day Tonight	3Sr
 This Delicate Film We've Made	3fă
 This Disaster: Live in London	3ă
 This Divided Island	3l
 This Divided State	3fă
 This Dust Was Once the Man	3l
-This Earth Is Mine	3fƌ
+This Earth Is Mine	3fƇ
 This Earth, My Brother	3l
 This England	2JSfr
 This Fantastic World	3Sr
-This Feeling	3ƀ
+This Feeling	3ž
 This Film Is Not Yet Rated	3fă
 This Filthy Earth	3ă
 This Filthy World	3fă
-This Fire	3ſƉ
+This Fire	3ŽƄ
 This First Love Is Fiction	3Srĕ
 This Fissured Land	3l
-This Flight Tonight	3Ž
 Este Tonto|This Fool	3Sr
 This Fortress World	3l
 This Freedom	3f
 This Game's Called Murder	3f
-This Girl	3ƀ
+This Girl	3ž
 This Girl is Bad Ass	3fĄĊ
 A Vida Secreta Desta Mulher|This Girl's Life	3fă
 This Green Hell	3fĊ
-This Guitar	3Žƈ
+This Guitar	3Żƃ
 This Gulf of Time and Stars	3Ě
-This Gun for Hire	2fāďđƌ
+This Gun for Hire	2fāďđƇ
 This Guy's in Love with U Mare!	3fĄ
 This Happy Breed	3f
-This Happy Feeling	3fĎƌ
+This Happy Feeling	3fĎƇ
 This Heartbeat	3Ā
-This Hero Stuff	3fčƌ
+This Hero Stuff	3fčƇ
 This Horrid Practice	3l
 This Hostel Life	3l
 This Hour Has 22 Minutes	3Sr
 This House	3fl
 This House Has People in It	3f
 This House Is Haunted	3l
-This House Is Not for Sale	3ƀ
 This House Possessed	3f
 This I Believe	3Sr
-THIS ILLUSION	3Ɖ
+THIS ILLUSION	3Ƅ
 This Immortal	3lĚ
-This I Promise You	3ſ
-This is	3Ż
+This I Promise You	3Ž
+This is	3Ź
 This Is 40	2fĄĎ
 This is 50 Wonder Mama	3fĄ
-This Is a Call	3ž
+This Is a Call	3ż
 This Is Africa	3J
 This Is a Gardening Show	3Sr
 This Is a Hijack	3fĂċ
 This is Alice	3Scr
 This Is a Life?	3f
-This Is America	2ĂƀƆ
+This Is America	2ĂžƁ
 Isto é América, Charlie Brown|This Is America, Charlie Brown	3Sd
 This is América Part 2	3f
 This Is a Wasteland	3fĄ
 This Is Christmas	3fĈĎ
 This is Chukpa	3Sd
-This Is Cinerama	3fƌ
+This Is Cinerama	3fƇ
 This Is Cinta	3fĄ
 This Is Circumstantial Evidence	3ă
 This is colombia HPTA!	3ċ
@@ -779,20 +770,20 @@ This Is England '88	3Sr
 This Is England '90	3Sr
 This Is Family	3Sr
 This is Finland	3l
-This is Football	3gjĜƐ
-This is Football 2	3gjĜƐ
-This Is Football 2002	3gjĜƐ
-This Is Football 2003	3gjĜƐ
-This is Football 2004	3gjĜƐ
-This Is Football 2005	3gjĜƐ
-This is Football Management	3gjĜƐ
-This Is For	3ƅ
+This is Football	3gjĜƋ
+This is Football 2	3gjĜƋ
+This Is Football 2002	3gjĜƋ
+This Is Football 2003	3gjĜƋ
+This is Football 2004	3gjĜƋ
+This Is Football 2005	3gjĜƋ
+This is Football Management	3gjĜƋ
+This Is For	3ƀ
 This Is Going to Hurt	3Slr
-This Is Gospel	3ƀ
-This Is Halloween	3Ĉž
+This Is Gospel	3ž
+This Is Halloween	3Ĉż
 This Is Happening	3Ą
-This is Heaven	3fƌ
-This Is Heavy Metal	3ƀ
+This is Heaven	3f
+This Is Heavy Metal	3ž
 This is Horosho	3Sr
 This Is Hot 97	3SrĔ
 This is How I Live	3fĀ
@@ -801,47 +792,45 @@ This Is How I Roll	3ĄĊ
 This Is How It Began	3ā
 This Is How It Goes	3f
 This is how they tell me the world ends	3l
-This Is How We Do	2ƀ
-This Is How We Do It	3ſ
+This Is How We Do	2ž
 This Is How You Die	3Ě
 This Is How You Lose Her	3l
 This Is How You Lose the Time War	3lęĚ
-This Is It	2Slrſ
+This Is It	2SlrŽ
 This Is Jayde: The One Hit Wonder	3fĄĊ
 This is Jinsy	3Scr
 This Is Just To Say	3l
-This is Korea	3fƌ
-This Island Earth	2flsĚƌ
+This is Korea	3f
+This Island Earth	2flsĚƇ
 This is Law	3făċ
 This Is Life	3f
 This is Life with Lisa Ling	3Sr
 This is Littleton	3Sr
-This Is Love	2Sfrăĕſƀƅƈ
+This Is Love	2Sfrăĕžƀƃ
 This Is Love, Isn't It	3ĂĊ
 This Is Måneskin	3Ą
 This Is Martin Bonner	3fĄ
-This Is Me	2fĄĎſƀ
+This Is Me	3fĄĎŽž
 This Is Me...Now: A Love Story	3f
 This Is Me Trying	3Ĥ
 This is Modern Art	3Sr
-This Is My Affair	3fƌ
-This is My America	3ƒ
+This Is My Affair	3f
+This is My America	3ƍ
 Bayan ko: Kapit sa patalim|This Is My Country	3fĀ
 This Is My Element	3ă
 This Is My Father	3fā
 This Is My House	3Sr
 This Is My Land	3Ą
 This is my Land... Hebron	3Ą
-This Is My Life	3fāſƀ
-Noite Sem Fim|This Is My Love	3fƌ
-This Is My Now	3ſ
+This Is My Life	3fāŽž
+Noite Sem Fim|This Is My Love	3f
 This Is My Street	3f
 This is my village	3fĂ
 This Is New Zealand	3fĂ
 This Is Nightlive	3Sr
 This Is Nollywood	3fă
 This Is Noriko	3Ā
-This Is Not	3ſ
+This Is Not	3Ž
 This is not a ball	3fĄ
 This is Not a Book	3l
 This Is Not a Comedy	3fĊ
@@ -860,16 +849,14 @@ This Is No Time for Romance	3f
 This is Not My Hat	3l
 This Is Not My Life	3Sr
 This Is Not Paradise	3fă
-This Is Not Real Love	3ſ
 Isto Não é a Suécia|This Is Not Sweden	3Sr
 This Is Not the Way Home	3lĚ
 This Is Not What I Expected	3fĄĎ
-This Isn't Everything You Are	3ƀ
 This Isn't Funny	3Ą
 This Isn't What It Looks Like	3ě
-This Is Our House	3Ż
+This Is Our House	3Ź
 This Is Our Land	3fĄ
-This Is Our Night	3ſ
+This Is Our Night	3Ž
 This is Our Youth	3l
 This is Paradise!	3l
 This Is Paris	3f
@@ -880,42 +867,36 @@ This Is Sanlitun	3fĄĊ
 This Is Show Business	3Sr
 This is Söderstadion	3fĄ
 This Is Spinal Tap	2Ċ
-This Is Such a Pity	3ſ
-Forja de Heróis|This Is the Army	2fĊČďƌ
+This Is Such a Pity	3Ž
+Forja de Heróis|This Is the Army	2fĊČďƇ
 This Is The Army	3u
 This Is The Beginning Of Love	3ā
 This is the End	2ĄĊ
 This is the GOAT!	3fĊ
-This Is the Last Time	3ſ
+This Is the Last Time	3Ž
 This Is the Law	3Sr
-This Is the Life	2SfrăĊſƌ
-This Is the Night	2fſƀƌ
+This Is the Life	2SfrăĊŽ
+This Is the Night	3fžƇ
 This is the Only Level	3gj
-This Is the Police	2gjĜƎƏƑ
-This Is the Police 2	3gjĜƎƏƑ
+This Is the Police	2gjĜƉƊƌ
+This Is the Police 2	3gjĜƉƊƌ
 This Is the Sea	3fā
-This Is the Time	3ƀ
-This Is the Way	3ž
 This Is the Way the World Ends	3Ě
-This Is The Way We Roll	3Ɔ
-This Is the World We Live In	3ſ
+This Is The Way We Roll	3Ɓ
 This Is The Year	3fĊ
-This is the Zodiac Speaking	3gjĜƏƑ
+This is the Zodiac Speaking	3gjĜƊƌ
 This Is th' Life	3f
 This is Tomas	3fĄ
 This Is Tom Jones	3Sr
-This Is Tomorrow	3ƈ
-This is Ummei	3ſ
+This Is Tomorrow	3ƃ
 This is Vegas	3gj
-This Is War	2ƀ
+This Is War	2ž
 This Is Water	3l
 This Is What Democracy Looks Like	3fă
-This Is What It Feels Like	3ƀ
+This Is What It Feels Like	3ž
 This Is What Love In Action Looks Like	3fĄ
 This Is What Winning Looks Like	3f
-This Is Where I Came In	3ſ
 Sete Dias sem Fim|This Is Where I Leave You	2fĄĊď
-This Is Why I'm Hot	3ſ
 This Is Why We Can't Have Nice Things	3Ĥ
 This Is Wonderland	3Sr
 This Is Your Chance	3Ċ
@@ -928,13 +909,13 @@ This Job's A Trip!	3SrĔ
 This Just In!	3Sdr
 This Just In with Max Kellerman	3Sr
 This Kid Is Ours	3fĂĊ
-This Kiss	3ăƀ
+This Kiss	3ăž
 This Lady Called Life	3f
 This Land	3Sr
 This Land Belongs to the Army	3fĄ
-Esta Terra É Minha|This Land Is Mine	2fČƌ
+Esta Terra É Minha|This Land Is Mine	2fČƇ
 This Land is Mine	3Sr
-This Land Is My Land	3gjƏ
+This Land Is My Land	3gjƊ
 This Law of Ours	3l
 This Life	2SfrĄČ
 This Life Is Yours	3f
@@ -944,13 +925,13 @@ This Little Love of Mine	3Ċ
 This Little Piggy	3ĄĊ
 This Little World	3l
 This'll Make You Whistle	3fu
-This Love	2žƀƉ
+This Love	2żžƄ
 This Love Affair	3Sr
 This Love Doesn't Have Long Beans	3Sr
 This Love of Mine	3Ā
-This Love of Ours	3fƌ
+This Love of Ours	3fƇ
 This Machine Kills Secrets	3l
-This Mad World	3fƌ
+This Mad World	3f
 Ce magnifique gâteau!|This Magnificent Cake!	3f
 This Man Belongs to Me	3f
 This Man Craig	3Sr
@@ -958,24 +939,24 @@ This Man Dawson	3SrĒ
 This Man in Paris	3f
 Este Homem É Perigoso|This Man Is Dangerous	3l
 This Man Is Dangerous	3f
-This Man Is Mine	2fĊƈƌ
+This Man Is Mine	2fĊƃ
 This Man Is News	3f
 Que la bête meure|This Man Must Die	2f
-This Man's Navy	3fČƌ
+This Man's Navy	3fČ
 This man stands alone	3Ă
 This Man... This Woman	3Sr
 This Man Will Make Me Mad	3fĊ
-This Marriage Business	3fĊƌ
-This Masquerade	3Ž
+This Marriage Business	3fĊ
+This Masquerade	3Ż
 This May Be the Last Time	3fĄ
 Guerra é Guerra|This Means War	2ĄċĎ
-This Means War!	3gjƀ
-This Mean War!	3gjƏ
+This Means War!	3gjž
+This Mean War!	3gjƊ
 This Mechanical Age	3f
 This Mechanical Place	3fĄ
 This Merry Day or Matiček's Wedding	3l
 This Merry Planet	3fsĂĊ
-This Modern Age	3fƌ
+This Modern Age	3fƇ
 This Monster Wants to Eat Me	3MSad
 This Month in Education	3J
 This Morning	3Sr
@@ -987,46 +968,45 @@ This Mountain Life	3fĄ
 This Movie Is Broken	3fĄĎ
 This Movie Sucks!	3Sr
 This Must Be the Place	2flĄĊ
-This Never Happened Before	3ſ
+This Never Happened Before	3Ž
 This Never Happened to the Other Fella	3Ą
 Esta Noite Encarnarei no Teu Cadáver|This Night I'll Possess Your Corpse	3ft
 This Night Is Still Ours	3făĊ
 This Old Cub	3ă
 This Old House	3Sr
-This One	3ƈ
+This One	3ƃ
 This One or None	3f
 This One's For The Ladies	3Ą
-This One's for You	2ƀ
+This One's for You	2ž
 This One Summer	3l
 This Other Eden	3fl
 This Passionate Land	3l
 This Perfect Day	3lĚ
-This Picture	3ſ
 This Place	3f
-This Place Is Empty	3ź
+This Place Is Empty	3Ÿ
 This Place Kills Me	3l
 This Place Rules	3f
 This Place We Call Our Home	3fĄ
 This Poison Will Remain	3lě
-This Pretty Face	3ƀ
+This Pretty Face	3ž
 This Pretty World	3fĊ
 This Prison Where I Live	3Ą
-This Property Is Condemned	2fƌ
+This Property Is Condemned	2fƇ
 Esta Chuva Nunca Vai Parar|This Rain Will Never Stop	3f
-This Rebel Breed	3fƌ
-This Reckless Age	3fĊƌ
+This Rebel Breed	3f
+This Reckless Age	3fĊ
 This Revolution	3fă
 this river	3fĄ
 This River Awakens	3l
 This Sandwich Has No Mayonnaise	3l
-This Side of Heaven	3fƌ
+This Side of Heaven	3f
 This Side of Her	3Ą
 This Side of Paradise	2l
 Deste Lado da Ressurreição|This Side of Resurrection	3fĄ
-This Side of The Law	3fƌ
+This Side of The Law	3f
 This Sitcom Is...Not to Be Repeated	3Sr
 This Solitude	3f
-This Song	3Žƈ
+This Song	3Żƃ
 This Sorry Scheme	3l
 This Space Between Us	3fā
 This Space for Rent	3Sr
@@ -1044,14 +1024,14 @@ This Suspicious Figure	3f
 Dites-lui que je l'aime|This Sweet Sickness	3fĀĂď
 This Sweet Sickness	3l
 This Tempting Madness	3f
-This & That	3ƅ
-This Thing Called Love	2fāĎƌ
+This & That	3ƀ
+This Thing Called Love	2fāĎ
 This Thing of Darkness	3l
 This Thing of Ours	3fă
 This Thriving Land	3Sr
-This Time	2fĄžſƀƈ
-This Time Around	2fĢž
-This Time for Keeps	2fĎƌ
+This Time	3fĄžƃ
+This Time Around	2fĢż
+This Time for Keeps	2fĎƇ
 This Time I'll Make You Rich	3fĂċ
 This Time Next Year	2SfrĔ
 This Time Tomorrow	2SfrĄ
@@ -1061,27 +1041,27 @@ The Thistle	3fā
 Thistle	3e
 Thistledown	3f
 Thistles	3q
-This Too Shall Pass	3fďƀ
+This Too Shall Pass	3fď
 This Tower of Ashes	3Ě
-This Town	3Srƀ
-This Train Don't Stop There Anymore	3ſ
+This Town	3Srž
+This Train Don't Stop There Anymore	3Ž
 This Train I Ride	3fĄ
 This Transformation	3l
 This Ugly yet Beautiful World	3Sad
-This Used to Be My Playground	2ž
+This Used to Be My Playground	2ż
 This Vast Land	3l
 This Very Christmas	3f
 This Very Moment	3fă
-This War of Mine	2gjąĜƏƑ
+This War of Mine	2gjąĜƊƌ
 This War of Mine: The Board Game	3jk
 This Was a Woman	3f
 This Was Paris	3f
 This Was Tomorrow	3Ą
-This Way	3Ɔ
-This Way Madness Lies	3gjĠƎƏ
+This Way	3Ɓ
+This Way Madness Lies	3gjĠƉƊ
 This Way of Life	3fă
 This Way Out	3f
-This Way Please	3fƌ
+This Way Please	3f
 This Way, That Way	3fĊ
 This Way Up	3Sfr
 This Week	3Sr
@@ -1093,15 +1073,14 @@ This Week in NASCAR	3Sr
 This Week in Palestine	3J
 This Week Live	3Sr
 This Week of Grace	3fĊ
-This Will Be	3Ž
 L'elisir d'amore|This Wine of Love	3f
-This Woman	3fƌ
-This Woman Is Dangerous	3fƌ
-This Woman Is Mine	3fċƌ
+This Woman	3f
+This Woman Is Dangerous	3fƇ
+This Woman Is Mine	3fċ
 This Woman Wants Her Right	3Ą
 This Won't Hurt a Bit	3ā
 This Won't Kill You	3l
-This World	3Srƀ
+This World	3Sr
 This World Alone	3Ą
 This World Can't Tear Me Down	3Sd
 This World Is Worth Fighting For	3M

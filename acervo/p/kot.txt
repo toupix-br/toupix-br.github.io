@@ -1,5 +1,5 @@
-Kot	3ȇ
-Kota	3Wamȋ
+Kot	3Ȅ
+Kota	3WamȈ
 Kota Akiyama	3EK
 Kōta Amana	3W
 Kota Amano	3EFǬǭ
@@ -12,7 +12,7 @@ Kōta Chiba	3EĮ
 Kō Tachibana	3a
 Ko Tae-gyu	3EFǬ
 Ko Tae Jin	3a
-Ko T'aemun	3Eǰ
+Ko T'aemun	3E
 Ko Tae-won	3EFǬ
 Kōta Fudauchi	3a
 Kōta Fuji	3a
@@ -61,12 +61,12 @@ Kōta Katsumura	3a
 Kōta Kawaguchi	3a
 Kōta Kawai	3EP
 Kota Kawano	3EFǬǮ
-Kota Kawase	3EFǬǭ
+Kota Kawase	3EFǬ
 Kōta Kawashima	3E
-Kotake	3ȃ
+Kotake	3Ȁ
 Kō Takeha	3W
 Kō Takeuchi	3a
-Kotaki	3ȃ
+Kotaki	3Ȁ
 Kota Kikuchi	3E
 Kotaki Mitsuru	3m
 Kōta Kinoshita	3E
@@ -97,7 +97,7 @@ Kota Morimura	2EFǬǯ
 Kōta Moriyama	3E
 Kōta Motohashi	3E
 Kotamraju Satyanarayana Sharma	3W
-Kota Muramatsu	3EFǬǯ
+Kota Muramatsu	3EFǬ
 Kota Murayama	3Eī
 Kōta Nagahara	3m
 Ko Tanaka	3m
@@ -106,7 +106,7 @@ Kōta Nakagawa	3EĮ
 Kōta Nakama	3E
 Kōta Nakamura	3E
 Kōta Nakata	3E
-Kota Nakayama	3EFǬǯ
+Kota Nakayama	3EFǬ
 Kōta Namikawa	3a
 Kota Neelima	3Wp
 Kōta Nemoto	3a
@@ -119,7 +119,7 @@ Kōta Nobuhara	3E
 Kota Nomura	3a
 Kōta Nonoguchi	3EK
 Kōta Nozomi	3W
-Kotański	3ȇ
+Kotański	3Ȅ
 Kōta Odakura	3EFǬ
 Kōta Ogawa	3Wm
 Kota Ogi	2EFgǬ
@@ -135,7 +135,7 @@ Kotao Tomozawa	3mpǴ
 Kōta Ōtsuji	3E
 Kōta Ōyabu	3E
 Kōta Ozawa	3E
-Kotar	3ȇ
+Kotar	3Ȅ
 Kotarō	3am
 Kōtarō Akagi	3E
 Kotaro Amemiya	3EF
@@ -164,7 +164,7 @@ Kōtarō Hirabayashi	3a
 Kōtarō Hirohata	3E
 Kōtarō Hisaoka	3EK
 Kotarō Hisui	3W
-Kōtarō Honda	3EFcǬǭǽ
+Kōtarō Honda	3EFcǬǽ
 Kotaro Horiuchi	3Wr
 Kōtarō Hoshino	3E
 Kōtarō Hosoki	3E
@@ -189,7 +189,7 @@ Kōtarō Kakimoto	3a
 Kōtarō Kamino	3cy
 Kōtarō Kanō	3E
 Kôtarô Karasawa	3cy
-Kotaro Kawasato	3EFǬǯ
+Kotaro Kawasato	3EFǬ
 Kōtarō Kishi	3am
 Kotaro Kiyomiya	3EĮ
 Kotaro Kiyooka	3E
@@ -198,7 +198,7 @@ Kōtarō Komori	3EĮ
 Kotaro Kondo	3Eī
 Kōtarō Kōno	3E
 Kōtarō Kubota	3Wm
-Kotaro Kume	3EFǬǭ
+Kotaro Kume	3EFǬ
 Kotaro Kurebayashi	3EĮ
 Kotaro Makino	3EFagǬ
 Kōtarō Matsumaru	3a
@@ -244,7 +244,7 @@ Kotaro Shimbara	3EP
 Kotaro Shimizu	3Eī
 Kōtarō Shimoda	3m
 Kotaro Shimomura	3c
-Kōtarō Shinohara	2EamīǴ
+Kōtarō Shinohara	2Eamī
 Kōtarō Shinpo	3c
 Kōtarō Sugie	3a
 Kōtarō Sunahara	3W
@@ -269,7 +269,7 @@ Kotarō Tomiyama	3c
 Kotaro Torii	3a
 Kōtarō Tsunekawa	3W
 Kotaro Uchikoshi	3W
-Kotaro Uchino	3EFǬǮ
+Kotaro Uchino	3EFǬ
 Kōtarō Ueda	3E
 Kotarō Ueoka	3E
 Kotaro Umeda	3EFǬ
@@ -281,7 +281,7 @@ Kotaro Yamamoto	3Wm
 Kotaro Yamasaki	3EWĮ
 Kōtarō Yamashiro	3EĮ
 Kotaro Yamazaki	2EFǬǮ
-Kotaro Yanagi	3aǴ
+Kotaro Yanagi	3a
 Kotaro Yatabe	3E
 Kōtarō Yatsurugi	3W
 Kotaro Yokota	3EĬ
@@ -321,14 +321,14 @@ Kota Tatsu	3E
 Kota Tawaratsumida	3EFǬ
 Kota Teramae	3EFǬǭ
 Kota the Friend	3m
-Kotatsu Kawakami	3EFǬǯ
-Kotatsu Kumakura	3EFǬǯ
+Kotatsu Kawakami	3EFǬ
+Kotatsu Kumakura	3EFǬ
 Kota Ueda	2EFǬǯ
 Kōta Ueguchi	3E
 Kōta Umanami	3a
 Kota Umeda	3Eǰ
 Kota Venkatachalam	3Wě
-Kota Wada	3EFǬǮ
+Kota Wada	3EFǬ
 Kōta Wakabayashi	3Eī
 Kota Washizu	3E
 Kota Watanabe	2EFǬǯ
@@ -350,34 +350,34 @@ Kotbong Yang	3a
 Kotchakon Nimakon	3a
 Kotchakorn Voraakhom	3r
 Kotchawan Chomchuen	3E
-Kotchenko	3ȇ
+Kotchenko	3Ȅ
 Kotcherlakota Rangadhama Rao	3c
 Kot Cho Wai	3EFǬ
 Kote Abkhazi	3ĝ
 Kote Camacho	3d
-Kotecki	3ȇ
+Kotecki	3Ȅ
 Kote Dauschwili|Kote Daushvili	3a
 Koteeswara Iyer	3m
-Kotegawa	3ȃ
-Kotegov	3ȇ
+Kotegawa	3Ȁ
+Kotegov	3Ȅ
 Kotei Blankson	3EFgǪ
 Kōtei Fukui	3p
 Kotei Kobayashi	3W
 Kote Jandieri	3W
 Kote Kavtaradze	3p
 Kote Kubaneishvili	3W
-Köteles	3ȇ
-Kotelkov	3ȇ
-Kotelnikov/Kotelnykov	3ȇ
+Köteles	3Ȅ
+Kotelkov	3Ȅ
+Kotelnikov/Kotelnykov	3Ȅ
 Kote Makharadze	3a
 Kote Mardschanischwili|Kote Marjanishvili	3ad
 Kote Meskhi	3Wa
 Kote Mikaberidze	3adp
 Koten Kimura	3a
-Kotenko	3ȇ
+Kotenko	3Ȅ
 Kote Potskhverashvili	32hmē
-Kotera	3ȃ
-Kotes	3ȇ
+Kotera	3Ȁ
+Kotes	3Ȅ
 Kote Surmava	3d
 Koteswar Rao	3E
 Koteto Ezkurra	3E
@@ -389,7 +389,7 @@ Kotetsu Nishikawa	3E
 Kotetsu Yamamoto	3Eǰ
 Kōtetsuyama Toyoya	3E
 Kote Tugushi	3EK
-Kotev	3ȇ
+Kotev	3Ȅ
 Kote Vakhtangishvili	3E
 KOTEZ	3m
 Kothainayaki Ammal	3W
@@ -401,37 +401,37 @@ Kothanda Ramaiah	3d
 Kothapalli Jayashankar	3W
 Kothareddy Prasad	3cy
 Kotha Satchidanda Murthy	3W
-Kothen	3Ȃ
-Kother	3Ȃ
-Kothgasser	3Ȃ
+Kothen	3ǿ
+Kother	3ǿ
+Kothgasser	3ǿ
 Kothuku Nanappan	3a
 K-Otic	3m
-Kotiev	3ȇ
+Kotiev	3Ȅ
 Kotikalapudi Seethamma	3W
 Kotikalapudi Venkatakrishnaiah	3W
 Kotikelapudi Kodandaramayya	3Wǵ
-Kotikow|Kotikov	3ȇ
+Kotikow|Kotikov	3Ȅ
 Ko Tin Lung	3a
 Kotipelto	35m
 Kotiteollisuus	25m
-Kotiuk	3ȇ
+Kotiuk	3Ȅ
 Koti Venkanaryudu	3W
-Kotkamets	3ȇ
-Kotkas	3ȇ
-Kotla	3ȇ
+Kotkamets	3Ȅ
+Kotkas	3Ȅ
+Kotla	3Ȅ
 Kotla Hanumantharao	3a
-Kotlán	3ȇ
-Kotlarczyk	3ȇ
-Kotlarz	3ȇ
-Kotliarevskyi	3ȇ
-Kotliar/Kotlyar	3ȇ
-Kotlov	3ȇ
-Kotlyar	3ȇ
-Kotlyarenko/Kotliarenko	3ȇ
+Kotlán	3Ȅ
+Kotlarczyk	3Ȅ
+Kotlarz	3Ȅ
+Kotliarevskyi	3Ȅ
+Kotliar/Kotlyar	3Ȅ
+Kotlov	3Ȅ
+Kotlyar	3Ȅ
+Kotlyarenko/Kotliarenko	3Ȅ
 Kotlyarevska Iryna	3W
-Kotlyarov	3ȇ
-Kotnik	3ȇ
-KOTO	2mȋ
+Kotlyarov	3Ȅ
+Kotnik	3Ȅ
+KOTO	2mȈ
 Koto Abe	3EFgǬ
 Kotoaki Asano	3W
 Kotoarashi Yoshifumi	3E
@@ -441,14 +441,14 @@ Kotoba Takatsuki	3W
 Kotobeppu Yōhei	3E
 Kō Tobita	3W
 Koto Bolofo	3d
-Kotobuki	3ȃ
+Kotobuki	3Ȁ
 Kotobuki Hananomoto	3a
 Kotobuki-kun	3mā
 Kotobuki Shiriagari	3a
 Kotō Bunjirō	3c
 Kotochitose Kosei	3E
 Kotodaigo Akimasa	3E
-Kotoe	3ȋ
+Kotoe	3Ȉ
 Kotoe Hatsui	3a
 Kotoeihō Hiroki	3E
 Kotoe Inoue	3EV
@@ -476,7 +476,7 @@ Kotokaze Kōki	3Em
 Kotoki Zayasu	3EV
 Kotoko	2Wam
 Koto Kobayashi	3EFgǬ
-Kotoko Hosaka	3aǴ
+Kotoko Hosaka	3a
 Kotoko Saeki	3W
 Kotoko Sasaki	3a
 Kotoko Suda	3a
@@ -489,7 +489,7 @@ Kotoku Sugioka	3W
 Kōtoku Tsuha	3m
 Kōtoku Unno	3W
 Kotokuzan Taro	3E
-Kotomi	3ȋ
+Kotomi	3Ȉ
 Kotomi Aihara	3a
 Kotomi Asakawa	3Ǵ
 Kotomi Fukano	3aǴ
@@ -508,7 +508,6 @@ Kotomi Ōsaki	3EV
 Kotomi Ōtsuka	3a
 Kotomisen Kōki	3E
 Kotomi Soramame	3m
-Kotomi Tachibana	3Ǵ
 Kotomi Takahata	3ETa
 Kotomi Takemori	3a
 Kotomi Taniguchi	3E
@@ -546,7 +545,7 @@ Ko Tong-hjon	3a
 Kotoni Ale	3E
 Kotonishiki Katsuhiro	3E
 Kotoni Staggs	3E
-Kotono	3mȋ
+Kotono	3mȈ
 Kotono Asanoha	3a
 Kotonofuji Muneyoshi	3E
 KOTONOHOUSE	3m
@@ -567,8 +566,8 @@ Kotonowaka Terumasa	3E
 Kotono Yamamoto	3am
 Kotoōshū Katsunori	3E
 Kotora Hatai	3cy
-Kotori	2EaǰǴȋ
-Kotori Kawashima	3mǴ
+Kotori	3EaǰȈ
+Kotori Kawashima	3m
 Kotori Koiwai	3Wam
 Kotoriko Kusama	3W
 Kotori Minami	3aǴ
@@ -576,7 +575,7 @@ Kotori Natsuha	3a
 Kotori Shigemoto	3a
 Kotori Sudō	3W
 Kotori Suzuki	3E
-Kotorowicz	3ȇ
+Kotorowicz	3Ȅ
 Kotoryū Hiroo	3E
 Koto Sakai	3ǲ
 Koto Shirakawa	3Ǵ
@@ -585,8 +584,8 @@ Kotoshōhō Yoshinari	3E
 Koto Takagi	3a
 Kototateyama Kaneshige	3E
 Kototsubaki Katsuyuki	3E
-Kotouč	3ȇ
-Kotowicz	3ȇ
+Kotouč	3Ȅ
+Kotowicz	3Ȅ
 Kotoya Tamaki	3W
 Kotoyo Komori	3a
 Kotoyūki Kazuyoshi	3E
@@ -595,7 +594,7 @@ Kotoyutaka Naoki	3E
 Kotozakura Masakatsu I	3E
 Kotozakura Masakatsu II	3E
 Kotpuli	3W
-Kotratschek	3Ȃ
+Kotratschek	3ǿ
 Kotringo	3m
 Kotryna Grigaitytė	3W
 Kotryna Juodzevičiūtė	3m
@@ -603,20 +602,20 @@ Kotryna Kulbytė	3C
 Kotryna Teterevkova	3EN
 Kotryna Vinciūtė	3m
 Kotryna Vitkūnaitė	3E
-Kots	3Ȃȉ
+Kots	3ǿȆ
 Kotscha Reist	3p
 Kotsegub Yuriy Mykolayovych	3W
-Kotsiuba	3ȇ
-Kotsiubailo	3ȇ
-Kotsiubynska	3ȇ
-Kotsiubynskyi	3ȇ
-Kotsovskyi	3ȇ
-Kotsur	3ȇ
+Kotsiuba	3Ȅ
+Kotsiubailo	3Ȅ
+Kotsiubynska	3Ȅ
+Kotsiubynskyi	3Ȅ
+Kotsovskyi	3Ȅ
+Kotsur	3Ȅ
 Kotsuru Shitaya	3m
-Kotsyk	3ȇ
-Kotsylovskyi	3ȇ
-Kott	3Ȃ
-Kotta	3ȇ
+Kotsyk	3Ȅ
+Kotsylovskyi	3Ȅ
+Kott	3ǿ
+Kotta	3Ȅ
 Kotta Bhavayya Chowdary	3W
 Kottage	3m
 Kottak	3mċ
@@ -634,25 +633,25 @@ Kottayam Nazeer	3a
 Kottayam Pushpanath	3W
 Kottayam Santha	3a
 Kottayathu Thampuran	3W
-Kotte	3Ȃ
-Kötter	3Ȃ
-Köttgen	3Ȃ
+Kotte	3ǿ
+Kötter	3ǿ
+Köttgen	3ǿ
 Kött Grá Pje	3m
 Köttgrottorna	3mċ
 Kotti Chave	3a
 Kotti Yun	3a
-Kottler	3Ȃ
-Kottmann	3Ȃ
-Kottmeier	3Ȃ
+Kottler	3ǿ
+Kottmann	3ǿ
+Kottmeier	3ǿ
 Kottonmouth Kings	3m
 Kotuku Ngawati	3EN
 Kōtuku Titihuia Nuttall	3W
-Kotula	3ȇ
-Kotvitsky	3ȇ
+Kotula	3Ȅ
+Kotvitsky	3Ȅ
 Kotya Mgebrov-Tchekan	3a
 Kotyhorochko	3E
-Kotyza	3ȇ
-Kotz	3Ȃ
-Kotze	3Ȃ
+Kotyza	3Ȅ
+Kotz	3ǿ
+Kotze	3ǿ
 KotZilla	3m
 Kotzreiz	3mċ

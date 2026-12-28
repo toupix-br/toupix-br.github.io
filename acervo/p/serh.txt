@@ -30,7 +30,7 @@ Serhat Çetin	3EK
 Serhat Çokgezen	3a
 Serhat Coşkun	3EV
 Serhat Deniz	3C
-Serhat Doğan	3aǳ
+Serhat Doğan	3a
 Serhat Durmuş	3m
 Serhat Gökmen	3Eǰ
 Serhat Güdül	3n
@@ -43,7 +43,7 @@ Serhat Kılıç	3am
 Serhat Koç	3EFǩ
 Serhat Köksal	3EFǩ
 Serhat Koruk	3EFǣ
-Serhat Kot	3EFǣǯ
+Serhat Kot	3EFǣ
 Serhat Nalbantoğlu	3a
 Serhat Özcan	3a
 Serhat Öztaşdelen	3EFg
@@ -98,7 +98,7 @@ Serhii Burka	3E
 Serhiĭ But	3W
 Serhii Byzov	3e
 Serhii Cherniak	3CEFm
-Serhiichuk	3ȇ
+Serhiichuk	3Ȅ
 Serhii Datsiuk	3f
 Serhii Detiuk	3a
 Serhii Diachenko	3cy
@@ -122,10 +122,10 @@ Serhii Honcharenko	3EF
 Serhii Hontar	3s
 Serhii Hromenko	3ě
 Serhii Hryshchuk	3EF
-Serhii Hubernachuk	3Wamǵ
+Serhii Hubernachuk	3Wam
 Serhii Humeniuk	3EV
 Serhii Humennyi	3ES
-Serhii Husiev	3CEFǮ
+Serhii Husiev	3CEF
 Serhiy Ilin|Serhii Iliin	3EF
 Serhij Iwanow|Serhii Ivanov	3ad
 Serhii Ivanov	2OWcmp
@@ -170,7 +170,7 @@ Serhii Makhno	3r
 Serhii Maksymenko|Serhiy Maksymenko	3ct
 Serhii Maksymovych Solodovnyk	3p
 Serhii Mamonov	3EFm
-Serhii Martyniuk	3Wǵ
+Serhii Martyniuk	3W
 Sergiy Matveyev|Serhii Matvieiev	3EĬ
 Serhii Mazlakh	3ě
 Serhiy Melashenko|Serhii Melashenko	3EFg
@@ -250,7 +250,7 @@ Serhii Volkov	3cm
 Serhiĭ Voskrekasenko	3W
 Serhii Vysotskyi	3cě
 Serhii Yakovlev	3c
-Serhii Yashchenko	3CEFǯ
+Serhii Yashchenko	3CEF
 Serhii Yefremov	3Wĝ
 Serhii Yemelianov	3E
 Serhii Yermilov	3c
@@ -262,8 +262,8 @@ Serhii Zhdanov	3m
 Serhii Zhukov	3m
 Serhii Zliuchyi	3W
 Serhij Artiomow	3EF
-Serhij Bałanczuk|Serhiy Balanchuk	3EFǭ
-Serhij Baškyrov|Serhiy Bashkyrov	3CEFǭǯ
+Serhij Bałanczuk|Serhiy Balanchuk	3EF
+Serhij Baškyrov|Serhiy Bashkyrov	3CEF
 Serhij Berko	3E
 Serhij Biłokoń	3EF
 Serhij Borysenko	3EP
@@ -333,7 +333,6 @@ Serhi Mostipaka	3E
 Serhi Nahirny	3E
 Serhi Rutenko	3E
 Serhi Servulia	3E
-Serhiy	3Ȋ
 Serhiy Adamchuk	3EMU
 Serhiy Advena	3EN
 Serhiy Akymenko	3EF
@@ -343,20 +342,20 @@ Serhiy Andronati	3c
 Serhiy Andrushko	3a
 Serhiy Antonov	3E
 Serhiy Artiukh	3EF
-Serhiy Atelkin	3EFǮ
+Serhiy Atelkin	3EF
 Serhiy Atlasiuk	3CEF
 Serhiy Bakun	3CEF
 Serhiy Barylko	3EF
 Serhiy Bashtan	3m
-Serhiy Basov	3EFǭ
+Serhiy Basov	3EF
 Serhiy Bazylyev	3ES
 Serhiy Bebeshko	3E
-Serhiy Bezhenar	3CEFǭ
+Serhiy Bezhenar	3CEF
 Serhiy Bilous	3EF
 Serhiy Bilozir	3EF
 Serhiy Blonskiy	3Eī
 Serhiy Boiko	3EFg
-Serhiy Bolbat	3EFǯ
+Serhiy Bolbat	3EF
 Serhiy Bondarchuk	3EF
 Serhiy Borysenko	3EF
 Serhiy Borzenko	3EF
@@ -366,7 +365,7 @@ Serhiy Breus	3EN
 Serhiy Bryzhan	3a
 Serhiy Budza	3Eī
 Serhiy Bukhalo	3ě
-Serhiy Buletsa	3EFǯ
+Serhiy Buletsa	3EF
 Serhiy Burko	3m
 Serhiy Burkovsky	3EF
 Serhiy But	3E
@@ -383,20 +382,20 @@ Serhiy Cherniy	3EF
 Serhiy Chernobai	3EFg
 Serhiy Chobotenko	3EF
 Serhiy Chopyk	3EF
-Serhiy Chuichenko	3EFǬǮ
+Serhiy Chuichenko	3EFǬ
 Serhiy Chukhrai|Sergei Chukhray	3E
 Serhiy Chykanov	3ES
 Serhiy Danchenko	3W
 Serhiy Danylchenko	3EU
-Serhiy Danylovskyi	3CEFǯ
-Serhiy Datsenko	3CEFǭ
-Serhiy Davydov	3EFǮ
+Serhiy Danylovskyi	3CEF
+Serhiy Datsenko	3CEF
+Serhiy Davydov	3EF
 Serhiy Dayshkov	3W
 Serhiy Demchenko	3EU
 Serhiy Demchuk	3EN
 Serhiy Demydyuk	3Eī
 Serhiy Dikhtiar	3CEF
-Serhiy Diryavka	3CEFǭ
+Serhiy Diryavka	3CEF
 Serhiy Dmytriyev	3EF
 Serhiy Dolhanskyi	3CEFg
 Serhiy Doronchenko	3EF
@@ -407,7 +406,7 @@ Serhiy Dyachenko	3WĔ
 Serhiy Dymchenko	3Eī
 Serhiy Dyomin	3m
 Serhiy Dzyndzyruk	3EU
-Serhiyenko	3ȇ
+Serhiyenko	3Ȅ
 Serhiy Fedorov	3CEF
 Serhiy Ferenchak	3EF
 Serhiy Fesenko	3EN
@@ -433,7 +432,7 @@ Serhiy Hubrynyuk	3E
 Serhiy Ichanskyi	3EF
 Sergej Ignatkov|Serhiy Ihnatkov	3EF
 Serhiy Ilychenko	3CEF
-Serhiy Kandaurov	3CEFǞǯ
+Serhiy Kandaurov	3CEFǞ
 Serhiy Karpenko	3CEF
 Serhiy Kernozhytskyi	3EF
 Serhiy Khaindrava	3E
@@ -445,7 +444,7 @@ Serhiy Kolisnyk	3m
 Serhiy Kolos	3Eī
 Serhiy Komisarenko	3cy
 Serhiy Kononchuk	3p
-Serhiy Konovalov	3CEFǯ
+Serhiy Konovalov	3CEF
 Serhiy Konyushenko	3CEF
 Serhiy Kopanayko	3E
 Serhiy Koridze	3EF
@@ -455,16 +454,16 @@ Serhiy Kostetskyi	3m
 Serhiy Kostyuk	3EF
 Serhiy Kot	3ě
 Serhiy Kots	3c
-Serhiy Kovalenko	3EFǒǮ
-Serhiy Kovalets	3CEFǯ
-Serhiy Kovalyov	3CEFǯ
+Serhiy Kovalenko	3EFǒ
+Serhiy Kovalets	3CEF
+Serhiy Kovalyov	3CEF
 Serhiy Kovhanko	3EU
 Serhiy Kozlov	3CEF
 Serhiy Kozmenko	3ě
 Serhiy Kozyr	3EF
 Sergey Krakovskiy|Serhiy Krakovskyi	3CEFg
 Serhiy Krasyuk	3EN
-Serhiy Kravchenko	3CEFǯ
+Serhiy Kravchenko	3CEF
 Serhiy Kravchuk	3E
 Serhiy Krukovets	3EF
 Serhiy Krulykovskyi	3CEF
@@ -472,12 +471,12 @@ Serhiy Krutsenko	3Wdmē
 Serhiy Kryvtsov	2EFǭ
 Serhiy Kucherenko	3EFa
 Serhiy Kulish	2E
-Serhiy Kulynych	3EFǭ
+Serhiy Kulynych	3EF
 Serhiy Kunitsyn	3ě
 Serhiy Kurta	3EF
 Serhiy Kushniryuk	3E
 Serhiy Kuzmynsky	3Dmķ
-Serhiy Kuznetsov	2CEFǮ
+Serhiy Kuznetsov	2CEF
 Serhiy Kyslenko	3EF
 Serhiy Laktionov	3CEF
 Serhiy Lapa	3EF
@@ -491,27 +490,27 @@ Serhiy Lohinov	3EF
 Serhiy Lvov	3p
 Serhiy Lyovochkin	3ě
 Serhiy Lysetsky	3d
-Serhiy Lyulka	3CEFǭ
+Serhiy Lyulka	3CEF
 Serhiy Maherovych	3EF
 Serhiy Maksymov	3c
-Serhiy Malyi	3EFǬǭ
+Serhiy Malyi	3EFǬ
 Serhiy Martyniuk	3Wm
 Serhiy Marusyn	3CEF
 Serhiy Mashtalir	3EF
-Serhiy Matyukhin	3CEFǭ
+Serhiy Matyukhin	3CEF
 Serhiy Mayboroda	3EF
 Serhiy Mazur	3CEF
 Serhiy Melinyshyn	3EF
 Serhiy Melnichenko	3EF
 Serhiy Melnychenko	3a
-Serhiy Melnyk	3EFǭ
-Serhiy Mizin	3CEFǯ
+Serhiy Melnyk	3EF
+Serhiy Mizin	3CEF
 Serhiy Moroz	3m
-Serhiy Morozov	3CEFǮ
+Serhiy Morozov	3CEF
 Serhiy Motuz	3EF
-Serhiy Myakushko	3EFǯ
+Serhiy Myakushko	3EF
 Serhiy Nadal	3ě
-Serhiy Nahornyak	3CEFǮ
+Serhiy Nahornyak	3CEF
 Serhiy Napolov	3EF
 Serhiy Nazarenko	2CEFǯ
 Serhiy Norenko	3Eī
@@ -533,22 +532,22 @@ Serhiy Palyukh	3EF
 Serhiy Panchenko	3CEF
 Serhiy Patula	3EF
 Serhiy Perkhun	3EFg
-Serhiy Petko	3EFǭ
+Serhiy Petko	3EF
 Serhiy Petranych	3CEF
-Serhiy Petrov	3EFǮ
+Serhiy Petrov	3EF
 Sergiy Pichugin|Serhiy Pichuhin	3E
 Serhiy Pitel	3EF
 Serhiy Pivnenko	3EF
 Serhiy Plachinda	3W
 Serhiy Podryhulya	3EF
-Serhiy Pohodin	3CEFǯ
+Serhiy Pohodin	3CEF
 Serhiy Pohorilyi	3EF
 Serhiy Pohorilyy	3EFg
 Serhiy Polevanchuk	3EF
 Serhiy Polianchuk	3EF
-Serhiy Politylo	3CEFǯ
+Serhiy Politylo	3CEF
 Serhiy Ponomarenko	3EF
-Serhiy Popov	3CEFǭ
+Serhiy Popov	3CEF
 Serhiy Potalov	3E
 Serhiy Poyarkov	3p
 Serhiy Predko	3EF
@@ -559,17 +558,17 @@ Serhiy Protsyuk	3CEF
 Serhiy Pruhlo	3Eī
 Serhiy Prychynenko	3EF
 Serhiy Prykhodko	3CEF
-Sergey Pritula|Serhiy Prytula	3aǳ
-Serhiy Pshenychnykh	3EFǭ
+Sergey Pritula|Serhiy Prytula	3a
+Serhiy Pshenychnykh	3EF
 Serhiy Puchkov	3CEF
-Serhiy Pylypchuk	3CEFǯ
+Serhiy Pylypchuk	3CEF
 Serhiy Ratsa	3EF
 Serhiy Redko	3Eī
 Serhiy Reheda	3Eī
 Serhiy Romanov	3EF
 Serhiy Romanyuk	3a
-Serhiy Rozhok	3EFǯ
-Serhiy Rudyka	3CEFǯ
+Serhiy Rozhok	3EF
+Serhiy Rudyka	3CEF
 Serhiy Rusyan	3EF
 Serhiy Ryabtsev	3EF
 Serhiy Rybalka	2EFǯ
@@ -582,24 +581,24 @@ Serhiy Sednev	3E
 Serhiy Seleznyov	3EF
 Serhiy Semenov	3E
 Serhiy Semenyuk	3EF
-Serhiy Serebrennikov	3CEFǯ
+Serhiy Serebrennikov	3CEF
 Serhiy Sernetskyi	3EF
-Serhiy Shapoval	3EFǯ
-Sergey Shcherbakov|Serhiy Shcherbakov	3CEFsǞǯ
+Serhiy Shapoval	3EF
+Sergey Shcherbakov|Serhiy Shcherbakov	3CEFsǞ
 Serhiy Shebek	3CEF
 Serhiy Shefir	3Ğ
 Serhiy Shelukhin	3W
-Serhiy Shestakov	3CEFǯ
-Serhiy Shevchuk	2EFĔǭǮǯ
+Serhiy Shestakov	3CEF
+Serhiy Shevchuk	2EFĔ
 Serhiy Shipovskiy|Sergey Shipovsky	3CEFg
 Serhiy Shkarlet	3ě
-Serhiy Shmatovalenko	3CEFǭ
+Serhiy Shmatovalenko	3CEF
 Serhiy Shott	3m
 Serhiy Shpak	3EF
 Serhiy Shubin	3EF
 Serhiy Shulha	3EV
 Serhiy Shvets	3EF
-Serhiy Shyshchenko	3CEFǮ
+Serhiy Shyshchenko	3CEF
 Serhiy Sibel	3a
 Serhiy Sibiryakov	3CEF
 Serhiy Silyuk	3EF
@@ -610,7 +609,7 @@ Serhiy Sitko	3c
 Serhiy Skachenko	2EFǮ
 Serhiy Smelyk	3E
 Serhiy Smorshchok	3c
-Serhiy Snytko	3CEFǯ
+Serhiy Snytko	3CEF
 Serhiy Soloviy	3m
 Serhiy Solovyov	3CEF
 Serhiy Starenkyi	3EF
@@ -622,7 +621,7 @@ Serhiy Surelo	3EF
 Serhiy Svetoslavsky	3p
 Serhiy Svystun	3CEF
 Serhiy Sydorchuk	2EFǯ
-Serhiy Symonenko	3CEFǭ
+Serhiy Symonenko	3CEF
 Serhiy Syniuk	3W
 Serhiy Syzyi	3EF
 Serhiy Syzykhin	3CEF
@@ -633,22 +632,22 @@ Serhiy Tatulian	3CEF
 Serhiy Teryokhin	3ě
 Serhiy Tihipko	2ěĞ
 Serhiy Timokhov	3E
-Serhiy Tkachenko	3CEFǯ
+Serhiy Tkachenko	3CEF
 Serhiy Tkachuk	3EFgǬ
 Serhiy Topchiy	3EF
 Serhiy Tovstoplet	3EN
-Serhiy Tretyak	3EFǭ
+Serhiy Tretyak	3EF
 Serhiy Trykosh	3EF
 Sergiy Tsoy|Serhiy Tsoy	3EF
 Serhiy Tsushko	3W
 Serhiy Tukach	3EF
-Serhiy Turyanskyi	3CEFǮ
+Serhiy Turyanskyi	3CEF
 Serhiy Umen	3CEFg
 Serhiy Ursulenko	3EF
 Serhiy Usakovskyy	3EF
 Serhiy Ustych	3ě
-Serhiy Vakulenko	3EFǭ
-Serhiy Valyayev	3CEFǯ
+Serhiy Vakulenko	3EF
+Serhiy Valyayev	3CEF
 Serhiy Varlamov	3E
 Serhiy Vasylyovych Shevchenko	3CEF
 Serhiy Velychko	3CEFg
@@ -661,15 +660,15 @@ Serhiy Yakovets	3EFg
 Serhiy Yakovych Shevchenko	3CEF
 Serhiy Yanenko	3Eī
 Serhiy Yarmolych	3EF
-Serhiy Yavorskyi	3EFǭ
-Serhiy Yesin	3CEFǯ
+Serhiy Yavorskyi	3EF
+Serhiy Yesin	3CEF
 Serhiy Yurchenko	3m
 Serhiy Yuriy	3ě
 Serhiy Zabolotny	3d
 Serhiy Zadorozhnyi	3CEF
 Serhiy Zahidulin	3EF
 Serhiy Zahynaylov	3EF
-Serhiy Zakarlyuka	3CEFǯ
+Serhiy Zakarlyuka	3CEF
 Serhiy Zayets	3CEF
 Serhiy Zaykov	3CEF
 Serhiy Zaytsev	3CEF

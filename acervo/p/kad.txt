@@ -1,10 +1,10 @@
 Kad	3m
-Kada	3ȃȇ
+Kada	3ȀȄ
 Kada Delić	3Eī
 Kada El Hadjari	3EFǪ
-Kadajas	3ȇ
-Kadak	3ȇ
-Kadakas	3ȇ
+Kadajas	3Ȅ
+Kadak	3Ȅ
+Kadakas	3Ȅ
 Kadakasseril Varghese George	3cy
 Kada Kechamli	3EFǪ
 Kadambari Deshpande	3cy
@@ -19,22 +19,22 @@ Khadan|Kadan	3ĝ
 Kada no Azumamaro	3W
 Kadan Young	3EFǥ
 Kadanz	3m
-Kádár	3ȇ
+Kádár	3Ȅ
 Kadar Brock	3p
 Ka'dar Hollman	3EĪ
-Kadari	3ȇ
-Kadarik	3ȇ
+Kadari	3Ȅ
+Kadarik	3Ȅ
 Kadarius Toney	3ERmĪ
 Kadaru Nagabhushanam	3ad
 Kadarusman	3cy
 Kadary Richmond	3EK
-Kádas	3ȇ
+Kádas	3Ȅ
 Kadashman-Enlil I	2ǻ
 Kadashman-Enlil II	3ǻ
 Kadashman-Harbe II	3ǻ
 Kadashman-Harbe II or Kara-hardash	3ǻ
 Kadashman-Turgu	3ǻ
-Kadastik	3ȇ
+Kadastik	3Ȅ
 Kadath	3m
 Kadathanat Madhavi Amma	3W
 Kadavanad Kuttikrishnan	3W
@@ -57,7 +57,7 @@ Kaddour M'Hamsadji	3Wǵ
 Kaddour Slimani	3Eī
 Kaddour Srarfi	3m
 Kaddy Jarju	3EFjǪ
-Kade	3ȇ
+Kade	3Ȅ
 Kade Anderson	3EĮ
 Kade Banks	3E
 Kade Bell	3EĪ
@@ -78,7 +78,7 @@ Kadeem Corbin	3EF
 Kadeem Dacres	3EFǬ
 Kadeem Edwards	3EĪ
 Kadeem Hardison	2a
-Kadeem Harris	3EFǯ
+Kadeem Harris	3EF
 Kadeem Jack	3EK
 Kadeem Latham	3EF
 Kadeem Pantophlet	3EFKǩ
@@ -94,12 +94,12 @@ Kade Harvey	3E
 Kadeisha Buchanan	2EFǬ
 Kadejah Bodden	3Ǵ
 Kadek Arel Priyatna	3EFǬ
-Kadek Devie	3aǴ
+Kadek Devie	3a
 Kadek Dimas Satria	3EF
 Kadek Gamantika	3E
 Kade Kolodjashnij	3E
 Kadek Raditya	3EFǬ
-Kadelburg	3Ȃ
+Kadelburg	3ǿ
 Kadel King	3EĪ
 Kadell Daniel	3EF
 Kadell Thomas	3EF
@@ -109,7 +109,7 @@ Kade Morris	3EĮ
 Kade Munday	3E
 Kaden Amaniampong	3EF
 Kaden Anderson	3EK
-Kaden Braithwaite	3EFǙǥǭ
+Kaden Braithwaite	3EFǙǥ
 Kadence Davenport	3EP
 Kaden Davis	3EĪ
 Kaden Elliss	3EĪ
@@ -130,35 +130,35 @@ Kaden Wetjen	3EĪ
 Kade Phillips	3EĪ
 Kade Pieper	3EĪ
 Kade Poki	3E
-Kader	3Ȍ
+Kader	3ȉ
 Kader Abdolah	2Wǵ
 Kader Abubakar	3EF
 Kader Aggag|Kader Aggad	3s
-Amadou Kader|Kader Amadou	3EFǪǭ
+Amadou Kader|Kader Amadou	3EFǪ
 Kader Asaad	3m
 Kader Ateş	3m
 Kader Attia	3s
 Kader Attias	3p
 Kader Ayd	3ad
 Kaderbad Ravindranath	3cy
-Kader Bamba	3EFǢǯ
+Kader Bamba	3EFǢ
 Kader Belarbi	3n
 Kader Bidimbou	3EFǪ
 Kader Boukhanef	3a
-Kader Camara	3EFǪǯ
+Kader Camara	3EFǪ
 Kader Chékhémani|Abdelkader Chékhémani	3Eī
 Kader Demir	3Wa
 Kader Dost	3Eī
 Kade Reed	3E
 Kader Fall	3EFKǪ
-Kader Firoud	3CEFǢǪǯ
+Kader Firoud	3CEFǢǪ
 Kadèr Gürbüz	3a
 Kader Güvenç	3Eī
 Kader Hançar	3EFj
 Kaderi Kibria	3m
 Kader İnal	3E
 Kader Japonais	3m
-Kader Keïta|Abdul Kader Keïta	2EFǢǪǯ
+Kader Keïta|Abdul Kader Keïta	2EFǢǪ
 Kader Kesek	3m
 Kader Khan	2a
 Kader Klouchi	3Eī
@@ -231,9 +231,8 @@ Kadidia Maiga	3EK
 Kadidia Nikiema	3Eī
 Kadidiatou Diani	2EFǢǮ
 Kadidiatou Jallow	3E
-Kadidja	3ȍ
+Kadidja	3Ȋ
 Kadidja Andersson	3EK
-Kadidjath Issotina	3ǳ
 Kadidjatou Amadou	3E
 Kadidja Wedekind	3Wa
 Kadie-Ann Dehaney	3E
@@ -247,7 +246,7 @@ Khadija Leclere|Kadija Leclere	3ad
 Kadijatu Kebbay	3Ǵ
 Kadi Kullerkann	3EV
 Kadi Liis Saar	3ET
-Kazem Al-Sahir|Kadim Al Sahir	2Wamǵ
+Kazem Al-Sahir|Kadim Al Sahir	2Wam
 Kadima Mungusso	3EFǪ
 Kadim Shibib	3EFgǬ
 Kadim Yaşar	3a
@@ -259,7 +258,7 @@ Kadin Semonza	3EĪ
 Kadin Shedrick	3EK
 Kadi Pajupuu	3c
 Kadi Poll	3m
-Kadir	3aȌȏ
+Kadir	3aȉȌ
 Kadir Akbulut	3CEF
 Kadir Arı	3EF
 Kadir Arslan	3EV
@@ -269,7 +268,7 @@ Kadir Balci	3ad
 Kadir Barría	3EFǫ
 Kadir Bayram	3EK
 Kadirbek Demezin	3a
-Kadir Bekmezci	3EFǯ
+Kadir Bekmezci	3EF
 Kadir Bilimlier	3EF
 Kadir Caidi	3EFǤ
 Kadir Çakır	3E
@@ -299,8 +298,8 @@ Kadir Kök	3a
 Kadir Mısıroğlu	3W
 Kadir Nelson	3WpĴ
 Kadir Okurer	3n
-Kadirov|Kadyrov	3ȇ
-Kadir Özcan	3CEFǭ
+Kadirov|Kadyrov	3Ȅ
+Kadir Özcan	3CEF
 Kadir Özmen	3E
 Kadir Polat	3E
 Kadir Rakhimovich Timergazin	3c
@@ -317,7 +316,7 @@ Kadir Yağız	3E
 Kadir Yahaya	3CEFǬ
 Kadir Yiğit Yancı	3EK
 Kadir Yurttadur	3EF
-Kadiš	3ȇ
+Kadiš	3Ȅ
 Kadisha Onalbayeva	3m
 Kadish Luz	3ě
 Kadish Silman	3Wǵ
@@ -328,24 +327,24 @@ Kadi Taniloo	3a
 Kaditha Ayu	3a
 Kadi Toom	3m
 Kadi Uibo	3m
-Kadiyala Ramachandra	3Wǵ
+Kadiyala Ramachandra	3W
 Kadiyala Venkateswara Rao	3c
 Kadiyalur Uruttirangannanar	3Wǵ
 Kadiyam Kavya	3Ĕ
 Kadja M. Gomes-Bezerra	3cy
-Kadlec	3ȇ
+Kadlec	3Ȅ
 Kad Merad	2Wadm
 Kadmi Cohen	3W
 Kadnay	3m
-Kadochnikov	3ȇ
+Kadochnikov	3Ȅ
 Kado Kostzer	3W
-Kadokura	3ȃ
-Kadono	3ȃ
+Kadokura	3Ȁ
+Kadono	3Ȁ
 Kador Ben-Salim	3a
 Kadou Mikaru	3m
 Kadour Naimi	3Wa
 Kadour Ziani	3EK
-Kadowaki	3ȃ
+Kadowaki	3Ȁ
 Kadō Yoshioka	3p
 Kadra Mohamed Dembil	3Eī
 Kadré Désiré Ouedraogo	3Ǻ
@@ -364,7 +363,7 @@ Kadri Çelebi	3m
 Kadri Dobreva	3EF
 Kadrie Oening	3W
 Kadri Gjata	3W
-Kadri Göktulga	3EFǮ
+Kadri Göktulga	3EF
 Kadri Gopalnath	3m
 Kadri Halimi	3W
 Kadri Hinrikus	3WaĴ
@@ -423,15 +422,15 @@ Kadriye Nurmambet	2m
 Kadriye Selimoğlu	3E
 Kadri Yıldırım	3Wc
 Kadron Boone	3EĪ
-Kadrov	3ȇ
+Kadrov	3Ȅ
 Kadrush Radogoshi	3Wǵ
 Kadry Nabeh El Sayed Abdel Khalik	3cy
-Kadú|Ricardo Martins de Araújo	2FgĠǉǞǟǪǭ
+Kadú|Ricardo Martins de Araújo	2FgĠǉǞǟǪ
 Kadubai Kharat	3m
 Kadu Barone	3EF
-Kadunc	3ȇ
+Kadunc	3Ȅ
 Kadu Ribeiro Durval	3BE
-Kadushkin	3ȇ
+Kadushkin	3Ȅ
 Kadu Sousa	3EF
 Kaduvakulam Antony	3a
 Kady Faulkner|Kady B. Faulkner	3p
@@ -458,7 +457,7 @@ Kady Zerbo	3a
 Kadızade Ahmed Şemseddin Efendi	3W
 Kadızade Mehmed Tahir Efendi	3W
 Kadzhayr Poladyan	3EF
-Kadziewicz	3ȇ
-Kądziołka	3ȇ
-Kadžiulis	3ȇ
+Kadziewicz	3Ȅ
+Kądziołka	3Ȅ
+Kadžiulis	3Ȅ
 Kadzuo Koidzumi	3cy

@@ -2,7 +2,7 @@ Jal	3Wm
 Jalaal Hartley	3ad
 Jalabala Vaidya	3a
 Jala Brat	2m
-Jalade	3ȇ
+Jalade	3Ȅ
 Jaladhar Chattopadhyay	3W
 Jaladhar Sen	3W
 Jaladhar Swain	3W
@@ -14,11 +14,11 @@ Jala Hashim	3a
 Jalaja	3a
 Jalaj Saxena	3E
 Jalakantapuram Ramaswamy Krishnamoorthy	3Ĕ
-Jalakas	3ȇ
-Jalal	3Ȍ
+Jalakas	3Ȅ
+Jalal	3ȉ
 Jalal Abbasov	3m
-Jalal Abdi	3EFǬǭ
-Jalal Abdulai	3EFǪǮ
+Jalal Abdi	3EFǬ
+Jalal Abdulai	3EFǪ
 Jalal Abdul-Rahman	3EFgǬ
 Jalal ad-Din Dorri	3d
 Jalaladdin Gasimov	3W
@@ -29,7 +29,7 @@ Jalal Agha Miri	3EK
 Jalal Ahmad	3r
 Jalal Akbari	3EFǬ
 Jalal al-Din al-Qazwini	3W
-Jalal al-Din Davani	3WfǵǼ
+Jalal al-Din Davani	3WfǼ
 Jalal al-Din Mirza	3ě
 Jalal al-Din Muhammad al-Isfahani	3cĔ
 Jalal al-Din Yazdi	3cěǼ
@@ -71,7 +71,7 @@ Jalal Huseynov	3EF
 Jalal Idjadi	3W
 Jalal Jalal Shokouhi	3W
 Jalal Jawhar Aziz	3W
-Jalal Kameli Mofrad	3EFǬǭ
+Jalal Kameli Mofrad	3EFǬ
 Jalal Keshmiri	3Eī
 Jalal Khan	3E
 Jalal Khawaldeh	3W
@@ -102,7 +102,7 @@ Jalal Tabatabaei	3a
 Jalal Tabib Shirazi	3W
 Jalal Tachtach	3EF
 Jalal Talabani	1Ǻ
-Jalal Talebi	3CEFǬǯ
+Jalal Talebi	3CEFǬ
 Jalal Tehrani	3W
 Jalal Toufic	3Wd
 Jalal-ud-Din	3E
@@ -118,7 +118,7 @@ Jalal-ud-Din Syed Rizvi	3E
 Jalaluddin Umri	3Wf
 Jalaludin Abdur Rahim	3f
 Jalaludin Trautmann	3d
-Jalal Unsizadeh	3Wǵ
+Jalal Unsizadeh	3W
 Jalal Zolfonun	3m
 Jala Makhzoumi	3r
 Jalan Crossland	3m
@@ -135,11 +135,11 @@ Jalan McClendon	3EĪ
 J. Alan Thomas	1aǶ
 Jalan West	3EK
 Jalarnie Seales	3E
-Jalasto	3ȇ
+Jalasto	3Ȅ
 Jalat Khan	2E
 Jala Uddin	3E
 J. A. Lawrence	1Wa
-Jalbert	3Ȇ
+Jalbert	3ȃ
 J. Albert Coetzee	3W
 J. Albert Hall	1a
 Jalda Rebling	3am
@@ -190,7 +190,7 @@ Jalel Duranti	3EĬ
 Jaleleddine Touati	3E
 J.A. Lelieveldt	3r
 Jalel Kadri	3C
-Jalen	3ȇȊ
+Jalen	3Ȅȇ
 Jalen Adams	3EK
 Jalen Adaway	3EK
 Jalen Beeks	3E
@@ -261,7 +261,7 @@ Jalen Moreno-Cropper	3EĪ
 Jalen Morton	3EĪ
 Jalen Myrick	3EĪ
 Jalen Nailor	3EĪ
-Jalen Neal	3EFǬǭ
+Jalen Neal	3EFǬ
 Jalen Nesbitt	3EK
 Jalen N’Gonda	3m
 Jalen Ortiz	3EĪ
@@ -270,7 +270,7 @@ Jalen Penrose	3EV
 Jalen Philpot	3EĪ
 Jalen Pickett	3EK
 Jalen Pitre	3EĪ
-Jalen Pokorn	3EFǯ
+Jalen Pokorn	3EF
 Jalen Ramsey	3Eī
 Jalen Ray	3EK
 Jalen Rayam	3EĪ
@@ -321,17 +321,17 @@ J. Alex Brinson	3a
 Alex Halderman|J. Alex Halderman	3c
 Jale Yasan	3p
 Jale Yılmabaşar	3p
-Þjálfi	3ȏ
+Þjálfi	3Ȍ
 Jalf Ibrahim Nayeh	3E
 J. Alfonso Toft|Alfonso Toft	3p
 J. Alfred Tanner	3m
-Jalg	3ȇ
+Jalg	3Ȅ
 Jalhana	3W
 Jali	3m
 Jaliba Kuyateh	3m
 Jalid Al-Hubaida	3E
 Jalid Al-Shamrani	3E
-Jaliens	3ȉ
+Jaliens	3Ȇ
 Jalie Tucker	3ě
 Jali Joutsen	3W
 Jalil	3m
@@ -357,7 +357,7 @@ Jalil Brown	3EĪ
 Jalil Carter	3EĪ
 Jalil Che Din	3CEFǬ
 Jalil Eftekhari	3EĬ
-Jalil Elías	3EFĦǬǯ
+Jalil Elías	3EFĦǬ
 Jalil Farjad	3a
 Jalil Farooq	3EĪ
 Jalil Hajizadeh	3cy
@@ -411,7 +411,7 @@ J. Allan Bosworth	3WĴ
 J. Allan Dunn	3QW
 J. Allan Garland	3cy
 J. Allan Soares	3E
-Jälle	3ȇ
+Jälle	3Ȅ
 Jalle Jungnell	3E
 Jallel Marrouche	3EĬ
 Jalle Lorensson	3m
@@ -423,13 +423,13 @@ Jalles Fontoura	3ĳ
 Jalles Machado de Siqueira	3ĳ
 Jalle Stoor	3E
 J. Alleweireldt	3Ĕ
-Jalloh	3ȄȆ
-Jallosics	3ȇ
+Jalloh	3ȁȃ
+Jallosics	3Ȅ
 Jalloul Ayed	3m
 Jalloul Azzouna	3W
 Jalloul Chaoua	3EFǪ
 Jalloul Dakdak	3W
-Jallow	3ȄȆ
+Jallow	3ȁȃ
 Jallu Honkonen	3Whmǵ
 Jallu Vuolle	3a
 J. Allyn Rosser	3W
@@ -472,7 +472,7 @@ J. Almeida|Jorge Almeida	1E
 Jal Minocher Mehta	3Ĕ
 Jalna Hamner	3Wě
 Jalo Ant-Wuorinen	3c
-Jałocha	3ȇ
+Jałocha	3Ȅ
 Jalo de Vries|Jan-Lodewijk de Vries	3E
 Jaloe Maat	3a
 Jalo Heikkinen	3W
@@ -483,7 +483,7 @@ Jalo Lesche	3a
 Jaloliddin Ahmadaliyev	3m
 Jaloliddin Jumaboev	3EF
 Jaloliddin Masharipov	2EFǬǯ
-Jalón	3ȅ
+Jalón	3Ȃ
 Jalon Calhoun	3EĪ
 Jalon Daniels	3EĪ
 Jalon Edwards-Cooper	3EĪ
@@ -495,9 +495,9 @@ Jalon Linton	3E
 Jalon Moore	3EK
 Jalonne White-Newsome	3cl
 Jalon Walker	3EĪ
-Jałoszyński	3ȇ
+Jałoszyński	3Ȅ
 Jalou Langeree	3E
-Jalovec	3ȇ
+Jalovec	3Ȅ
 Jalo Walamies	3m
 J. Alphonse Deveau	3W
 J. Alphonse Nicholson	3a
@@ -507,9 +507,9 @@ J.A. Lückhoff	3W
 Jalu Kurek	3EWǵ
 Jalusa Barcellos	3İĲ
 J Álvarez	1mč
-Jalvet	3ȇ
-Jalving	3ȉ
-Jalviste	3ȇ
+Jalvet	3Ȅ
+Jalving	3Ȇ
+Jalviste	3Ȅ
 Jalwandi	3EFǬ
 Jalwandi Jamal	3EF
 Jalymar Salomón	3a

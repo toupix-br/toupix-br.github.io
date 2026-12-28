@@ -13,20 +13,20 @@ Bia Feres	3AE
 Bia Ferreira	3Ā
 Bia Figueiredo|Ana Beatriz Figueiredo	3AE
 Biafra	3ĉĒĸ
-Biagetti	3ȁ
-Biaggi	3ȁ
-Biaggio	3ȍ
+Biagetti	3Ǿ
+Biaggi	3Ǿ
+Biaggio	3Ȋ
 Biaggio Chianese	3EU
 Biagia Marniti	3Wǵ
 Biagia Sambataro	3E
-Biagini	3ȁ
-Biagio	3ȍ
+Biagini	3Ǿ
+Biagio	3Ȋ
 Biagio Abrate	3ĝ
 Biagio Accolti-Gil	3r
 Biagio Antonacci	2m
 Biagio Barone	3a
 Biagio Bartalini	3cyĔ
-Biagio Bellotti	3Wmprsǵ
+Biagio Bellotti	3Wmprs
 Biagio Betti	3p
 Biagio Biagetti	3p
 Biagio Black	3p
@@ -35,7 +35,7 @@ Biagio Borrelli	3E
 Biagio Brancato	3ps
 Biagio Brugi	3ě
 Biagio Buonaccorsi	3ě
-Biagio Castelo	3aǴ
+Biagio Castelo	3a
 Biagio Catalano	3EFǤ
 Biagio Cavanna	3EĬ
 Biagio Cepollaro	3W
@@ -59,7 +59,7 @@ Biagio Gioacchino Miraglia	3WĔǵ
 Biagio Goggio	3EFǒǤ
 Biagio Grasso	3EFǤ
 Biagio Iacovelli	3Wa
-Biagio Izzo	3aǳ
+Biagio Izzo	3a
 Biagio Lodovico Teppati	3W
 Biagio Longo	3cy
 Biagio Manzoni	3p
@@ -73,7 +73,7 @@ Biagio Miniera	3p
 Biagio Miraglia	3Wǵ
 Biagio Morrone	3EFǤ
 Biagio Nazzaro	3EP
-Biagioni	3ȁ
+Biagioni	3Ǿ
 Biagio Ortoleva	3W
 Biagio Pace	3cě
 Biagio Pagano	3EFǤ
@@ -89,7 +89,7 @@ Biagio Rebecca	3p
 Biagio Rossetti	3rǼ
 Biagio Tomasi	3m
 Biagio Tralli	3EU
-Biagiotti	3ȁ
+Biagiotti	3Ǿ
 Biagio Zagarrio	3W
 Biagio Zoccola	3CEFǝǤ
 Bia Guedes	3d
@@ -97,30 +97,30 @@ Biagui Kamissoko	3EFǢǪ
 Biaina Geragousian	3EX
 Bia Kicis	3ĳ
 Bia Krieger	3Ē
-Biala|Janice Biala	3Wpȇ
-Białas	3mȂȇ
-Biale	3ȁȅ
-Białecki	3ȇ
-Białek	3Ȃȇ
+Biala|Janice Biala	3WpȄ
+Białas	3mǿȄ
+Biale	3ǾȂ
+Białecki	3Ȅ
+Białek	3ǿȄ
 Bia Lessa	3İ
-Bialik	3ȇ
-Białkowicz	3ȇ
-Białkowski	3ȇ
-Biallas	3Ȃ
-Białłozor	3ȇ
-Białobłocki	3ȇ
-Białobrzeska	3ȇ
-Białobrzeski	3ȇ
-Białoskórski	3ȇ
-Białous	3ȇ
-Biały	3ȇ
+Bialik	3Ȅ
+Białkowicz	3Ȅ
+Białkowski	3Ȅ
+Biallas	3ǿ
+Białłozor	3Ȅ
+Białobłocki	3Ȅ
+Białobrzeska	3Ȅ
+Białobrzeski	3Ȅ
+Białoskórski	3Ȅ
+Białous	3Ȅ
+Biały	3Ȅ
 Bialystocks	3m
 Biambaagiyn Tsogtbayar	3d
 Biambasuren Luvsandamdingiin	3r
 Bia Mendes	3ķ
 Bia Menezes	3BEj
 Bia Montez	3İ
-Byeon|Bian	3Ȉ
+Byeon|Bian	3ȅ
 Biana Duhamel	3Oam
 Biana Kovic	3m
 Biana Lager	3E
@@ -149,7 +149,7 @@ Bianca Atzei	3mĒ
 Bianca Baak	3Eī
 Bianca Baby	3e
 Bianca Bachmann	3a
-Bianca Bai	3aǴ
+Bianca Bai	3a
 Bianca Bakker	3E
 Bianca Bakke Westhoff	3E
 Bianca Balanescu	3EV
@@ -188,7 +188,7 @@ Bianca Botto	3ET
 Bianca Brad	3a
 Bianca Bradey	3a
 Bianca Brahmer Svendsen	3E
-Bianca Brandolini d’Adda	3aǴ
+Bianca Brandolini d’Adda	3a
 Bianca Bree	3aǷ
 Bianca Brösamle	3EFjǣ
 Bianca Buitendag	3ES
@@ -205,7 +205,7 @@ Bianca Casady	3mp
 Bianca Castanho	3İ
 Bianca Censori	3rǴ
 Bianca Chatfield	3E
-Bianca Chiminello	3aǴ
+Bianca Chiminello	3a
 Bianca Collins	3a
 Bianca Commichau-Lippisch	3p
 Bianca Comparato	3dİ
@@ -222,13 +222,12 @@ Bianca Del Balzo	3E
 Bianca Del Carretto	3E
 Bianca Della Corte	3a
 Bianca Della Porta	3E
-Bianca Del Rio	2aǳǶ
+Bianca Del Rio	2a
 Bianca de Médici	3m
 Bianca de Oliveira Lima	3AE
 Bianca Desai	3a
 Bianca de S. Rangel	3cky
 Bianca de Vera	3a
-Bianca Devins	3ǲ
 Bianca di Angelo	3E
 Bianca Dias	3E
 Bianca di Beaco	3E
@@ -256,7 +255,6 @@ Bianca Gallizia	3n
 Bianca Galvan	3a
 Bianca Garavelli	3W
 Bianca Garufi	3W
-Bianca Gascoigne	3Ǵ
 Bianca Geerdts	3E
 Bianca Gervais	3a
 Bianca Ghelber	3Eī
@@ -275,7 +273,6 @@ Bianca Halstead	3m
 Bianca Hammett	3E
 Bianca Havika	3ĔǴ
 Bianca Hein	3a
-Bianca Heinicke	3ǲ
 Bianca Hello	3a
 Bianca Helmig	3EK
 Bianca Hendrickse-Spendlove	3a
@@ -290,7 +287,7 @@ Bianca Ika	3Eī
 Bianca Ilich	3adǴ
 Bianca Ingrosso	3mǲ
 Bianca Iosivoni	3W
-Bianca Jagger	2aǴ
+Bianca Jagger	2a
 Bianca Jakobsson	3E
 Bianca Jankovska	3W
 Bianca Jhordão	3ķ
@@ -381,9 +378,9 @@ Bianca Raffaella	3p
 Bianca Rantala	3m
 Bianca Rantin	3cky
 Bianca Răzor	3Eī
-Biancardi	3ȁ
+Biancardi	3Ǿ
 Bianca Recanati	3EFjĦ
-Bianca Rech	3EFjǣǭ
+Bianca Rech	3EFjǣ
 Bianca Reddy	3E
 Bianca Regl	3p
 Bianca Reis	3AE
@@ -439,7 +436,6 @@ Bianca Tarozzi	3W
 Bianca Tchoubar	3cl
 Bianca Thomas	3EK
 Bianca Tiron	3E
-Bianca Tirsin	3Ǵ
 Bianca Toccafondi	3a
 Bianca Toeps	3W
 Bianca Tognocchi	3Om
@@ -447,7 +443,7 @@ Bianca Tragni	3W
 Bianca Trumpf	3E
 Bianca Turati	3ET
 Bianca Uhl	3EFjǣ
-Bianca Umali	3aǴ
+Bianca Umali	3a
 Bianca Urban	3EK
 Bianca Urbanke	3E
 Bianca Valenti	3ES
@@ -477,20 +473,20 @@ Bianca Wu	3mĒ
 Bianca Zass	3EV
 Bianca Zurrer	3E
 Bian Cheng	3a
-Bianchetti	3ȁ
-Bianchi	3ȅ
-Bianchin	3ȁ
-Bianchini	3Ȃ
-Bianciardi	3ȁ
-Bianciotti	3ȁ
+Bianchetti	3Ǿ
+Bianchi	3Ȃ
+Bianchin	3Ǿ
+Bianchini	3ǿ
+Bianciardi	3Ǿ
+Bianciotti	3Ǿ
 Bianco	3m
 Bianco Bianchi	3EĬ
 Bianco da Siena	3WǵǼ
 Bianco Manini	3d
-Bianconi	3ȁ
+Bianconi	3Ǿ
 Bianco Spartaco Gambini	3CĠġ
-Biancucchi	3ȁ
-Biancucci	3ȁ
+Biancucchi	3Ǿ
+Biancucci	3Ǿ
 Bian Depei	3Wc
 Biandra Nurully Minang	3E
 Bian Hongmin	3EV
@@ -529,14 +525,14 @@ Bian Lan	3EK
 Bian Li	3m
 Bian Liunian	3m
 Bianneider Tamayo	3EFǫ
-Biano	3ȁ
+Biano	3Ǿ
 Bianor	3BEWǵ
 Bian Oscar Rodríguez Galá	3m
 Bian Paul Šauperl	3EF
 Bian Qiong	3W
 Bian Que	3BEcĔǻ
 Bian Rong	3Wp
-Bian Shoumin	3Wpǵ
+Bian Shoumin	3Wp
 Bian Tongda	3Eī
 Bia Nunnes	3İ
 Bian Wenyou	3E
@@ -556,7 +552,7 @@ Biao Gao	3cy
 Biao Xu	3cy
 Biao Yu	3c
 Bia Park	3cy
-Biard	3Ȇ
+Biard	3ȃ
 B. I. Argunov	3ct
 Bia Santana	3İǴ
 Bia Sarasini	3W
@@ -566,11 +562,11 @@ Bias Boshell	3m
 Bias de Priene|Bias of Priene	2fǻ
 Biase Agnesino Faraco	3ĳ
 Bia Seidl	3İ
-Biasini	3ȁ
+Biasini	3Ǿ
 Bia Sion	3İ
 Bia Socek	3m
 Biassini Segura	3a
-Biassoni	3ȁ
-Biava	3ȁ
-Bia Vaz	3jğǯ
+Biassoni	3Ǿ
+Biava	3Ǿ
+Bia Vaz	3jğ
 Bia Villa-Chan	3mu

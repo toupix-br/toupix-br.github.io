@@ -28,14 +28,14 @@ Samudrala Ramanujacharya	3W
 Samudra Taylor	3a
 Samudravijaya	3ǻ
 Samuel Kim|Samuel	1RmĒ
-Samuel	1BmėǧǻȂȄȏ
+Samuel	1BmėǧǻǿȁȌ
 Samuela Anise	3E
-Sam DeWitt|Samuel Aaron DeWitt	3Wǵ
+Sam DeWitt|Samuel Aaron DeWitt	3W
 Samuel Aaron Romanelli	3Wǵ
 Samuel Abate|Samuel Abate Zeleke	3Eī
 Samuel Abbey-Ashie Quaye	3EFǪ
 Samuel Abbott Green	3cĔě
-Samuel Abel	3EFǮ
+Samuel Abel	3EF
 Samuel Abifade	3EFǣǪ
 Samuel Abiodun Saanumi	3EF
 Samuel Abiola Robinson	3a
@@ -67,13 +67,13 @@ Samuela Davetawalu	3E
 Samuel A. Shute|Samuel Addison Shute	3p
 Samuel Adegbenro	2EFǪ
 Samuela De Nardi	3EP
-Samuel Adeniran	3EFǬǮ
+Samuel Adeniran	3EFǬ
 Samuel A. Derieux	3W
 Samuel Adewunmi	3a
 Samuel Adjei	3EF
 Samuel Hans Adler|Samuel Adler	3hm
 Samuel Adler	3p
-Samuel Adrian	1EFǯ
+Samuel Adrian	1EF
 Samuel Adrianus van Lunteren|Saumel Adrianus van Lunteren	3r
 Samuela Drudru	3EF
 Samuel A. Elbert	3Ĕ
@@ -81,8 +81,8 @@ Samuel A. Eliot|Samuel Atkins Eliot	3ě
 Samuel Aerts	3EF
 Samuela Fainu	3E
 Samuel Afful	3EFǪ
-Samuel Afum	3EFǪǮ
-Samuel Agba	3EFǪǯ
+Samuel Afum	3EFǪ
+Samuel Agba	3EFǪ
 Samuel-Agop Uluçyan	3am
 Samuel Aguayo	3m
 Samuel Aguiar	3ES
@@ -91,11 +91,11 @@ Samuel Ahlgren	3a
 Samuel A. Ilori	3ct
 Samuel Aitken	3EF
 Samuel Ajala	3ct
-Samuel Ajayi	3EFǪǮ
+Samuel Ajayi	3EFǪ
 Samuel Ajibola	3a
 Samuel Ajl|Samuel J. Ajl	3c
 Sámuel Ajtay	3W
-Samuela Kautoga	3EFǭ
+Samuela Kautoga	3EF
 Samuel Akere	3EFǪ
 Samuel Akerly	3Ĕ
 Samuel Akeroyde	3m
@@ -143,7 +143,7 @@ Samuel Ammon	3s
 Samuel Amofa	3EFǪ
 Samuel Ampzing	3Wěǵ
 Samuel An	3am
-Samuela Nabenia	3EFǮ
+Samuela Nabenia	3EF
 Samuel Ancell	3W
 Samuel Andani González	3EF
 Samuel and Bella Spewack	3W
@@ -192,7 +192,7 @@ Samuel Arthur Saunder|Samuel Saunder	3ct
 Samuel Asabia	3ě
 Samuel Asagba	3cy
 Samuel Asahel Clarke	3Wě
-Samuel Asamoah	3EFǪǯ
+Samuel Asamoah	3EFǪ
 Samuel A. Santa Cruz-Padilla	3cy
 Samuel Asante	3EFǪ
 Samuel A. Santoro	3cy
@@ -331,7 +331,7 @@ Samuel Benchetrit	2Wad
 Samuel Benchimol	3ckyě
 Samuel Bendahan	3ě
 Samuel Benedict Arnold	3p
-Samuel Benedict Carpzov|Samuel Benedikt Carpzov	3Wǵ
+Samuel Benedict Carpzov|Samuel Benedikt Carpzov	3W
 Samuel Benedikt Lucca	3Ĕ
 Shemu’el Ben Ḥofni|Samuel ben Hofni	3W
 Samuel Beníquez	3m
@@ -448,7 +448,7 @@ Samuel Brolin	3EFg
 Samuel Brooke	3W
 Samuel Brookes	3CEF
 Samuel Brooks	3E
-Samuel Brotherton	3EFǬǭ
+Samuel Brotherton	3EFǬ
 Samuel Brown	1EcryĪ
 Samuel Browne	3EcyĔ
 Samuel Brubaker Hartman	3Ĕ
@@ -462,7 +462,7 @@ Samuel Buchwald	3p
 Samuel Buck	3p
 Samuel Budagov	3mu
 Samuel Bugge	3W
-Samuel Buisseret	3Wdpǲ
+Samuel Buisseret	3Wdp
 Samuel Bullock	3E
 Samuel Burdy	3W
 Samuel Buri	3p
@@ -530,7 +530,7 @@ Samuel Charle	3a
 Samuel Charles	1EĪ
 Samuel Charles Brees	3p
 Samuel Charles Brittingham	3r
-Samuel Charters	3Wmǵ
+Samuel Charters	3Wm
 Samuel Chatto	3s
 Samuel Chatwood Burton	3ps
 Samuel Chavleishvili	3m
@@ -635,9 +635,9 @@ Samuel Cruz	1EFīǧ
 Sámuel Csanádi	3W
 Sámuel Cseresnyés	3W
 Sámuel Csernátoni Vajda	3Wf
-Sámuel Csernyánszky	3Wǵ
+Sámuel Csernyánszky	3W
 Sámuel Csorba	3W
-Samuel Cuburu	3EFǫǬǯ
+Samuel Cuburu	3EFǫǬ
 Samuel Cueto	3m
 Samuel Culbert	3W
 Samuel Cummins	3ES
@@ -650,7 +650,7 @@ Samuel Ryan Curtis|Samuel Curtis	1ĝ
 Samuel Curtis Johnson, Sr.	3Ğ
 Samuel Cygler	3p
 Samuel Czambel	3W
-Samuel Dahl	3EFǝǞǭ
+Samuel Dahl	3EFǝǞ
 Samuel Daixel	3W
 Samuel Dakin	3E
 Samuel Dalce	3EF
@@ -676,7 +676,7 @@ Samuel D. Gross|Samuel David Gross	3Ĕ
 Samuel David Howard	1cy
 Samuel David Luzzatto	3Wfǵ
 Samuel David Roller	3Wm
-Samuel Davies	1Wmǵ
+Samuel Davies	1Wm
 Samuel Davis	1p
 Samuel Day	3EFǥ
 Shmuel Dayan|Samuel Dayan	3W
@@ -684,7 +684,7 @@ Samuel D. Burton	3EĪ
 Sámuel Deáki Filep	3Wa
 Samuel Deane	3W
 Samuel Dean Grimson	3m
-Samuel de Araújo Miranda	3BEǭ
+Samuel de Araújo Miranda	3BE
 Samuel de Assis	3IıĲ
 Samuel de Bona	3N
 Samuel DeButts	3Ĕ
@@ -705,7 +705,7 @@ Samuel de Lange sr.	3hmĨ
 Samuel Delany|Samuel R. Delany	2W
 Samuel Delbert Clark	3ě
 Samuel Delgado Serna	3EFǦ
-Samuel de los Reyes	3EFǦǭ
+Samuel de los Reyes	3EFǦ
 Samuel de los Santos Gener	3c
 Samuel de Marseille	3fĔ
 Samuel de Neardeia|Samuel of Nehardea	3ǻ
@@ -718,7 +718,7 @@ Samuel Deshayes	3W
 Samuel Desjardins	3EĔ
 Samuel Sorbière|Samuel de Sorbiere	3WfĔě
 Samuel Desport	3EK
-Samuel de Swaef	3Wǵ
+Samuel de Swaef	3W
 Sámuel Détsei	3W
 Samuel Devin Susanto	3EK
 Samuel de Vletter	3p
@@ -733,7 +733,7 @@ Samuel D. Gosling	3ě
 Samuel D. Gruber	3r
 Samuel D. Hunter	1W
 Samuel Diarra	3EFgǪ
-Samuel Di Carmine	3EFǤǮ
+Samuel Di Carmine	3EFǤ
 Samuel Dick	1E
 Samuel Dickenson	3cy
 Samuel Dickey Gordon	3W
@@ -794,7 +794,7 @@ Samuel Dushkin	3m
 Samuel Duvall	3E
 Samuel D. Waksal	3cy
 Samuel Dyga	3EV
-Samuele	3ȍ
+Samuele	3Ȋ
 Samuele Angori	3EFǤ
 Samuele Aprile	3EV
 Samuele Armando	3EV
@@ -818,7 +818,7 @@ Samuel Ebonine	3Eī
 Samuel Ebuka Obi	3EF
 Samuele Burgo	3E
 Samuele Buttarelli	3EP
-Samuele Campo	3EFǯ
+Samuele Campo	3EF
 Samuele Carella	3EFǣ
 Samuele Cavalieri	3EP
 Samuele Ceccarelli	3Eī
@@ -828,7 +828,7 @@ Samuel Eckert	3E
 Samuele Conti	3EĬ
 Samuele Corti	3EV
 Samuele Cottafava	3EV
-Samuele Dalla Bona	3EFǑǕǝǤǯ
+Samuele Dalla Bona	3EFǑǕǝǤ
 Samuele Damiani	3EFǤ
 Samuele da Tradate	3p
 Samuel Edel	3W
@@ -859,7 +859,7 @@ Samuel Eells	3f
 Samuele Francesco Tadini	3f
 Samuele Gabai	3p
 Samuel Egadu	3Eī
-Sir Samuel Egerton Brydges, 1st Bt.|Samuel Egerton Brydges	3Wǵ
+Sir Samuel Egerton Brydges, 1st Bt.|Samuel Egerton Brydges	3W
 Samuele Ghielmi	3cy
 Samuele Gobbi	3E
 Samuel E. Goldfarb	3m
@@ -875,7 +875,7 @@ Samuel Eilenberg	2ctǽ
 Samuele Inácio	3EFǤ
 Samuel Eisenmenger	3ctĔǼ
 Samuel Ekelund	3Eī
-Samuel Ekeme	3EFǪǭ
+Samuel Ekeme	3EFǪ
 Samuel E. Kiser	3W
 Samuel Ekpe Akpabot	3m
 Samuel Elers-Svensson	3a
@@ -885,7 +885,7 @@ Samuel-Élie Rocheblave	3W
 Samuel Elijah	3EFǪ
 Samuel Eliot	3Wě
 Samuel Eliot Morison	2Wěǽ
-Samuel Elisée Bridel-Brideri	3Wcyǵ
+Samuel Elisée Bridel-Brideri	3Wcy
 Samuel Elliott Perkins	3W
 Samuel Ellis	1E
 Samuel Elmgren	3p
@@ -910,8 +910,8 @@ Samuele Neglia	3EFǤ
 Samuel Engel	3Wě
 Samuel Enoch	3W
 Samuel Enurah	3ct
-Sámuel Enyedi	3WĔǵ
-Samuele Olivi	3EFǤǭ
+Sámuel Enyedi	3WĔ
+Samuele Olivi	3EFǤ
 Samuele Ortis	3E
 Samuele Pace	3E
 Samuele Pampana	3EN
@@ -949,22 +949,21 @@ Samuele Sestieri	3d
 Samuele Simoncini	3Om
 Samuele Sina	3EF
 Samuele Spalluto	3EFǤ
-Samuel Essende	3EFǢǪǮ
+Samuel Essende	3EFǢǪ
 Samuele Taddei	3E
 Samuel Ethor Ferreira Guedes	3EF
 Samuel E. Thorne	3ě
-Samuel Étienne	1ǲ
 Samuel Eto'o|sadsda	1CĤǕǦ
 Samuel Eugenio	3CEFǫ
 Samuel E Vázquez	3p
-Samuele Vignato	3BEǤǯ
+Samuele Vignato	3BEǤ
 Samuele Vita Zelman	3W
 Samuel Ewing	3E
 Samuel E. Wright	1amǶ
 Samuel Eyango-Dingo	3EK
 Samuel Eyres	3EF
 Samuele Zambelli	3EĬ
-Samuele Zannoni	3EFǯ
+Samuele Zannoni	3EF
 Samuel Ezeala	3E
 Samuele Zoccarato	3EĬ
 Samuel Faber	3Wě
@@ -1084,7 +1083,7 @@ Samuel Fröler	3a
 Samuel Frost Johnson	3p
 Samuel Frycke-Cunningham	3ES
 Samuel Fuchs	2VWf
-Samuel Fuller	2WadǴ
+Samuel Fuller	2Wad
 Samuel Fulton	3p
 Samuel Furer	3m
 Samuel Furter	3E
@@ -1098,7 +1097,7 @@ Samuel Galton	3c
 Samuel Gálvez	3E
 Samuel Gan	3W
 Samuel Ganes	3a
-Samuel García	1CEFīǢǭ
+Samuel García	1CEFīǢ
 Samuel García Garfias	3W
 Samuel García Sánchez	1EFǠǦ
 Samuel Gardiner	3W
@@ -1202,7 +1201,7 @@ Samuel Gránicher	3p
 Samuel Granowsky	3ps
 Samuel Grascome	3W
 Samuel Grass	3Ĕ
-Samuel Gray Ward	1Wǵ
+Samuel Gray Ward	1W
 Samuel Greef	3c
 Samuel Green	1EWī
 Samuel Greenberg	3Wǵ
@@ -1218,7 +1217,7 @@ Samuel Grodzensky	3p
 Samuel Groleau	3E
 Samuel Grolleau	3m
 Samuel Grosglik	3c
-Samuel Grosser	3Wměǵ
+Samuel Grosser	3Wmě
 Samuel Grubbe	3f
 Samuel Grün	3ps
 Samuel Grygar	3EF
@@ -1297,9 +1296,9 @@ Samuel Hazzledine Warren	3c
 Samuel H. Dearborn	3p
 Samuel Healey	3E
 Samuel Hearne	3QW
-Samuel Hedborn|Samuel Johan Hedborn	3Wǵ
+Samuel Hedborn|Samuel Johan Hedborn	3W
 Samuel Hedderley	3E
-Sámuel Hegedüs	3Wǵ
+Sámuel Hegedüs	3W
 Samuel Heikkinen	3E
 Samuel Heilman	3cě
 Samuel Heiman	3r
@@ -1318,7 +1317,7 @@ Samuel-Henri Berthoud|Samuel Henry Berthoud	3W
 Samuel Henri Englander	3hm
 Samuel Henri Mendes da Costa	3p
 Samuel Henriques	3p
-Samuel Henrique Silva Guimaraes	3BEǯ
+Samuel Henrique Silva Guimaraes	3BE
 Samuel Henriquet	3r
 Samuel Henry Alken	3p
 Samuel Henry Baker	1p
@@ -1351,7 +1350,7 @@ Samuel Hibbert	3cy
 Samuel Hibbert-Ware	3c
 Samuel Hicks	3EĪ
 Samuel Hickson	3EF
-Samuel Hieronymus Grimm	3Wpǵ
+Samuel Hieronymus Grimm	3Wp
 Samuel Hill	1EQpĬ
 Samuel Hill-Wood	3E
 Samuel Hind	3E
@@ -1364,7 +1363,7 @@ Samuel Hlavaj	3E
 Samuel Hlawe	3Eī
 Samuel H. Levine	3a
 Samuel Hloska	3c
-Samuel Hnanyine	3EFǢǮǯ
+Samuel Hnanyine	3EFǢ
 Samuel Hoadly	3W
 Samuel Hocevar|Sam Hocevar	3c
 Samuel Hodgetts	3EG
@@ -1448,7 +1447,7 @@ Samuel Imrek	3E
 Samueli Naulu	3E
 Samuel Inkoom	2EFǪ
 Samuel Ioka Ale Meleisea	3cy
-Samuel Iperusz. Wiselius	3Wěǵ
+Samuel Iperusz. Wiselius	3Wě
 Samuel Ipoua	3EFǗǢǪǮ
 Samuel I. Prime	3W
 Samuel Ireland	3W
@@ -1544,7 +1543,7 @@ Samuel John Egbert Jones	3p
 Samuel John Hazo	3W
 Samuel John Hodson	3p
 Samuel John Lamorna Birch|Lamorna Birch	3p
-Samuel Johnson	1EFWaměǏǪǭǯǵ
+Samuel Johnson	1EFWaměǏǪǵ
 samuel jonhson|Samuel Johnson	3f
 Samuel Johnson's health	3W
 Samuel Johnson Woolf	3p
@@ -1573,7 +1572,7 @@ Samuel Judah	3W
 Samuel Jukuri	3E
 Samuel Julies	3EFǪ
 Samuel Junior	1ĳ
-Samuel Jurkovič	3Wǵ
+Samuel Jurkovič	3W
 Samuel Juster	3r
 Samuel Justo	3EFǧ
 Samuel Kaasinen	3E
@@ -1679,7 +1678,7 @@ Samuel Kounev	3c
 Samuel Kováč	3EĬ
 Samuel Kováčik	3EF
 Sámuel Kováts	3W
-Samuel Kozlovsky	3EFǭ
+Samuel Kozlovsky	3EF
 Samuel Krachmalnick	3hm
 Samuel Kramer Suckley	3hm
 Samuel Krasniqi	3EF
@@ -1695,7 +1694,7 @@ Samuel Kuc	3EF
 Samuel Kuffour	2EFǜǝ
 Samuel Kujala	3a
 Samuel Kulczycki	3E
-Samuel Kumah|Ablade Kumah	3EFǪǯ
+Samuel Kumah|Ablade Kumah	3EFǪ
 Samuel Kummer	3m
 Samu Kupcsok|Samuel Kupčok	3cy
 Samuel Kure|Samuel Kure Adams	3Eī
@@ -1768,7 +1767,7 @@ Samuel Leonidas Simpson	3Wǵ
 Samuel Leopold Schenk|Leopold Schenk	3Ĕ
 Samuel Leopold von Schmettau	3W
 Samuel Leroux	3EĬ
-Samuel Leszczyński	3Wǵ
+Samuel Leszczyński	3W
 Samuel Letač	3p
 Samuel Levi Jones	3ps
 Samuel Levine	3E
@@ -1802,7 +1801,7 @@ Sámuel Literáti Nemes	3W
 Samuel Ljungblahd	33m
 Samuel L. Kountz	3Ĕ
 Samuel L. Leonard	1cy
-Samuel Llorca	3EFǦǭ
+Samuel Llorca	3EFǦ
 Samuel L. M. Barlow	3m
 Samuel L. McCall	3c
 Samuel L. Myers	3ě
@@ -1849,7 +1848,7 @@ Samuel Lucas	1EFmpǫ
 Samuel Lucero	3EFĦ
 Samuel Ludvigh	3W
 Ludwig Sello|Samuel Ludwig Sello	3r
-Samuel Luís Chapanga|Campira	3EFǪǭ
+Samuel Luís Chapanga|Campira	3EFǪ
 Samuel Luna López	3p
 Samuel Lunden	3r
 Samuel Lusale	3EF
@@ -1876,7 +1875,7 @@ Samuel Major Gardenhire	3W
 Samuel Maju Samehtini	3hm
 Samuel Makoanyane	3s
 Samuel Makover	3c
-Samuel Máľach-Petrovský	3Wǵ
+Samuel Máľach-Petrovský	3W
 Samuel Malafaia	3ĳ
 Samuel Malthouse	3E
 Samuel Mancini	3am
@@ -2064,7 +2063,7 @@ Samuel Mygind	3p
 Samuel Nacius	3EF
 Samuel Nadeau	3EK
 Sámuel Nádudvari	3W
-Samuel Naeranus	3Wǵ
+Samuel Naeranus	3W
 Samuel Nahl|Johann Samuel Nahl	3s
 Samuel Nakielski	3W
 Samuel Nathan Alexander|Samuel N. Alexander	1c
@@ -2102,7 +2101,7 @@ Samuel Niyonkuru	3EĬ
 Samuel Nkainfon Pefura	3W
 Samuel Nlend	3EFǪ
 Samuel N. Mitchell	1m
-Samuel Nnamani	3EFǪǮ
+Samuel Nnamani	3EFǪ
 Samuel Nnoshiri	3EFǪ
 Samuel Noah Kramer	2Wě
 Samuel Noireau-Dauriat	3EF
@@ -2126,8 +2125,8 @@ Samuel Obeng	3EFǪ
 Samuel Obinaya	3EF
 Samuel Oboh	3r
 Samuel Ocran	3EFǪ
-Samuel Odeoibo	3EFǪǮǯ
-Samuel Ödmann	3Wcyǵ
+Samuel Odeoibo	3EFǪ
+Samuel Ödmann	3Wcy
 Samuel O. Dyer	3m
 Samuel of Bulgaria	3ĝ
 Sam Offord|Samuel Offord	3EG
@@ -2135,7 +2134,7 @@ Samuel of Kalamoun	3ė
 Samuel of Kamrjadzor	3m
 Samuel Ofori	2EFaǪ
 Samuel O. Freedman	3cy
-Samuel of Speyer	3Wǵ
+Samuel of Speyer	3W
 Samuel of Waldebba	3ė
 Samuel O'Garro	3EK
 Samuel Ogazi	3Eī
@@ -2187,7 +2186,7 @@ Samuel Ovadiahu	3p
 Samuel Ovenshine	3ĝ
 Samuel Owen	1cp
 Samuel Owens	3r
-Samuel Owusu	3EFǪǯ
+Samuel Owusu	3EFǪ
 Samuel Paco Iglésias	3cy
 Samuel Page	2EFWagǶ
 Samuel Påhlsson	3E
@@ -2291,7 +2290,7 @@ Samuel Portugal	3gǟ
 Samuel Pountney Smith	3r
 Samuel Powel Griffitts	3Ĕ
 Samuel Powell	3E
-Samuel Pozzi	3WcĔěǵ
+Samuel Pozzi	3WcĔě
 Samuel Preiswerk	3Wm
 Sámuel Prepelitzay	3W
 Samuel Presbiter	3W
@@ -2330,7 +2329,7 @@ Sámuel Radó	3W
 Samuel Raffaeli	3W
 Samuel Rahbar	3cy
 Samuel Rahm	3p
-Samuel Rak-Sakyi	3EFǯ
+Samuel Rak-Sakyi	3EF
 Samuel Ralph Townshend Mayer	3W
 Samuel Ramey	2am
 Samuel Ramírez Moreno	1Ĕ
@@ -2368,7 +2367,7 @@ Samuel Rhoads	3r
 Samuel Rhodes	3hm
 Samuel Richard	1E
 Samuel Richard Brew Attoh-Ahum	3W
-Samuel Richard Davies	1EFǑǮ
+Samuel Richard Davies	1EFǑ
 Samuel Richards	3EN
 Samuel Slavson|Samuel Richard Slavson	3ě
 Samuel Richardson	1EW
@@ -2403,7 +2402,7 @@ Samuel Roos	3WcĔ
 Samuel Roper	3W
 Samuel Ros	3W
 Samuel Rosa	1u
-Samuel Rosa Gonçalves	3ǊǍǟǮ
+Samuel Rosa Gonçalves	3ǊǍǟ
 Samuel Rösch	3m
 Samuel Rösel	3Wp
 Samuel Rosen	3W
@@ -2412,7 +2411,7 @@ Samuel Rosenthal	3EX
 Samuel Rosewell	3W
 Samuel Ross	1eps
 Samuel Rossaeus	3W
-Samuel Roth	3Wǵ
+Samuel Roth	3W
 Samuel Rothbort	3p
 Samuel Rothenberg|Friedrich Samuel Rothenberg	3m
 Samuel Röthlisberger	3E
@@ -2427,7 +2426,7 @@ Samuel Rowlands	3Wǵ
 Samuel Rowley	3Wa
 Samuel Roy-Bois	3mp
 Samuel Rožnay	3W
-Samuel R. Quiñones	3Wǵ
+Samuel R. Quiñones	3W
 Samuel Ruben	1c
 Samuel Rubio Calzón	3m
 Samuel Rudder	3W
@@ -2466,8 +2465,8 @@ Samuel Sanders Teulon	3r
 Samuel Sandford	3a
 Samuel Sanford	32mĨ
 Samuel Sanford Shapiro	3ct
-Samuel San José Fernández	3CEFǦǭ
-Samuel Santos	1BEmǯ
+Samuel San José Fernández	3CEFǦ
+Samuel Santos	1BEm
 Samuel Sarfo	3EFǪ
 Samuel Sarkpa	3Eī
 Samuel Sarphati	3WĔ
@@ -2498,7 +2497,7 @@ Samuel Schmid	2Ǻ
 Samuel Schmidt	1E
 Samuel Schmitt	3W
 Samuel Schneider	1a
-Samuel Schoenbaum	3Wěǵ
+Samuel Schoenbaum	3Wě
 Samuel Schuffler|Samuel Shuffler	3ES
 Samuel Schuijer|Sam Schuyer	3hm
 Samuel Schultz	3EĬ
@@ -2518,7 +2517,7 @@ Samuel Seghers	3EN
 Samuel Seidel	3m
 Samuel Sekiguchi	3EK
 Samuel Seligsohn	3W
-Samuelsen	3ȉ
+Samuelsen	3Ȇ
 Samuel Sené	3hmĨ
 Samuel Senior Coronel	3Ĕ
 Samuel Sentini	3EFgǫ
@@ -2567,7 +2566,7 @@ Samuel Šigut	3EF
 Samuel Silalahi	3EF
 Samuel Silkin	3E
 Samuel Silva Gotay	3ě
-Samuel Silvera	3EFǬǯ
+Samuel Silvera	3EFǬ
 Samuel Sim	3m
 Samuel Simba Cherop	3Eī
 Samuel Simbo	3EU
@@ -2586,7 +2585,7 @@ Samuel S. Lall	3cy
 Samuel Sloan	3r
 Samuel Slocum	3c
 Samuel S. Losh	3m
-Samuel Slovák	3CEFǯ
+Samuel Slovák	3CEF
 Samuel Smiles	2WcfĔ
 Samuel Smith	1EFcǪ
 Samuel Smith Nicholas	1W
@@ -2606,7 +2605,7 @@ Samuelson Owono	3EFǪ
 Samuelsons	3m
 Samuel Soramies	3E
 Samuel Sörman	3EF
-Samuel Sosa	3EFǫǯ
+Samuel Sosa	3EFǫ
 Samuel S. Osgood|Samuel Stillman Osgood	3p
 Samuel Spewack	3W
 Samuel Spišák	3a
@@ -2619,7 +2618,7 @@ Samuel Stanhope Smith	3W
 Samuel Stanley	1m
 Samuel S. Taylor	1W
 Samuel Stearns	3cy
-Samuel Štefánik	3EFǯ
+Samuel Štefánik	3EF
 Samuel Štefan Osuský	3f
 Samuel Stehman Haldeman	3Wcy
 Samuel Steinherz	3ě
@@ -2692,7 +2691,7 @@ Samuel Tertius Galton	3c
 Samuel Tesfagabr	3EFǪ
 Sámuel Tessedik Jr	3W
 Samuel Tetrault	3E
-Samuel Tetteh	3EFǪǮ
+Samuel Tetteh	3EFǪ
 Samuel Teuber	3EFǫ
 Samuel T. Francis	1Wě
 Samuel Thayer	3W
@@ -2776,7 +2775,6 @@ Samuel Vanderlei da Silva	3BE
 Samuel Vanegas	3EFĥǫ
 Samuel Van Grinsven	3d
 Samuel van Hoogstraten	2Wpǵ
-Samuel van Huls	3ǳ
 Samuel Van Sweevelt	3EĬ
 Sámuel Váradi	3Ĕ
 Samuel Vargas	3EU
@@ -2901,7 +2899,7 @@ Sam Williamson|Samuel Williamson	3EFNǙǥ
 Samuel Williamson	3cpy
 Samuel Willows	3E
 Samuel Wilmot	3Ĕ
-Samuel Wilson	1EFǫǮ
+Samuel Wilson	1EFǫ
 Samuel Wilson Greasley	3EN
 Samuel Wilson Parr	3c
 Samuel Winkley Cole	3m
@@ -2922,7 +2920,7 @@ Samuel Woodworth	3Wǵ
 Samuel Wooster James	3cy
 Samuel Worcester Rowse|Samuel W. Rowse	3p
 Samuel Worth	3r
-Samuel Wowoah	3EFǪǮ
+Samuel Wowoah	3EFǪ
 Samuel W. Parker	1W
 Samuel Wright	1E
 Samuel Wright Sr.	3E
@@ -2935,11 +2933,11 @@ Samuel Xavier Brito|Samuel Xavier	3BEǌ
 Samuel Yates	3ct
 Samuel Yau Man Shing	3a
 Samuel Yaw	3EF
-Samuel Yeboah	3EFǪǮ
+Samuel Yeboah	3EFǪ
 Samuel Yemoh	3EFǪ
 Samuel Yepie Yepie	3EFǢ
 Samuel Yirga	3m
-Samuel Yohou	3EFǢǪǭ
+Samuel Yohou	3EFǢǪ
 Samuel Youn	3Om
 Samuel Young	1EF
 Samuel Zakutney	3EG
@@ -3122,18 +3120,18 @@ Samuli Virkkunen	3E
 Samuli Virtanen	3E
 Samuli Vuorisalo	3EP
 Samuli Woolston	3r
-Samulski	3ȇ
+Samulski	3Ȅ
 Samu Manoa	3E
 Samu Markkula	3E
 Samu Mikkonen	3E
 Samu Nagy	3Wcy
 Sam Underhill	3E
 Sam Underwood	3a
-Samungi	3ȇ
+Samungi	3Ȅ
 Samu Nieminen	3EF
 Samu Nyilas	3W
 Samu Nyström	3ě
-Samuolis	3ȇ
+Samuolis	3Ȅ
 Samu Pecz	3r
 Samu Perhonen	3E
 Samu-Petri Simo	3E
@@ -3154,7 +3152,7 @@ Sam Urzetta	3Eĭ
 Samu Salminen	3E
 Samus Aran	2Q
 Samu Sebesi	3W
-Samusenko	3ȇ
+Samusenko	3Ȅ
 Samus of Macedon	3Wǵ
 Samu Stern	3Ĕ
 Samu Suoraniemi	3EF
@@ -3170,7 +3168,7 @@ Samu Torsti	3E
 Samu Tuomaala	3E
 Samu Vainikainen	3E
 Samu Valelala	3E
-Samu Veress	3Wǵ
+Samu Veress	3W
 Samu Vilkman	3E
 Samu Volotinen	3EFg
 Samu Vunivalu	3E

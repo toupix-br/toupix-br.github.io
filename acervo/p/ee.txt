@@ -10,8 +10,8 @@ E. E. Cleveland	3W
 E. E. Clive	3a
 E. E. Cummings	1Wp
 Eeddspeaks	3ǲ
-Eede	3Ȅ
-Eedes	3Ȅ
+Eede	3ȁ
+Eedes	3ȁ
 Eedi Lelov	3cy
 Eedit Patrakka	3a
 Eedo Karrisoo	3Om
@@ -28,7 +28,7 @@ Eef Barzelay	3m
 Eef de Weerd	3p
 Eef Gerritsen	3E
 Eef Haaze	3E
-Eefje	3ȏ
+Eefje	3Ȍ
 Eefje Besselink	3E
 Eefje Boons	3Eī
 Eefje Bötjer	3EFjǣ
@@ -54,7 +54,7 @@ Eegyvudluk Pootoogook	3s
 EE Jump	3m
 Eeka Mäkynen	3m
 Eeke van Nes	3ES
-Eekhout	3ȉ
+Eekhout	3Ȇ
 Eeki Kuparinen	3EP
 Eeki Mantere	3Wamu
 Eekkoo	3Dm
@@ -68,7 +68,7 @@ Eelam Ratinam	3Wm
 Eelattu Poothanthevanar	3Wǵ
 E. Elavarasan	3CEFǬ
 Eelckje van Bouricius	3W
-Eelco	3ȏ
+Eelco	3Ȍ
 Eelko Alta|Eelco Alta	3c
 Eelco Bouma	3Eĭ
 Eelco Gelling	3mu
@@ -114,9 +114,9 @@ Eelis Uosikkinen	3E
 Eelis Uronen	3E
 Eeli Tolvanen	3E
 Eeli Yli-Mattila	3W
-Eeljärv	3ȇ
+Eeljärv	3Ȅ
 E. Elkan	3cy
-Eelke	3ȏ
+Eelke	3Ȍ
 Eelke de Jong	3W
 Eelke Jelles Eelkema	3p
 Eelke Kleijn	3Dm
@@ -129,10 +129,10 @@ Eelke Wiersma	3EX
 Eelkje Poppes	3W
 Eelkje Tuma	3W
 Eelko Napjus	3ě
-Eelma	3ȇ
-Eelmaa	3ȇ
-Eelmäe	3ȇ
-Eelmets	3ȇ
+Eelma	3Ȅ
+Eelmaa	3Ȅ
+Eelmäe	3Ȅ
+Eelmets	3Ȅ
 Eeltje Jelles Jellesma	3cy
 Eeltsje Hettinga	3W
 Eeltsje Hiddes Halbertsma	3WmĔǵ
@@ -193,21 +193,21 @@ Eemu Korpela	3a
 Eemu Myntti	3p
 E. E. Nechaev	3W
 Eeng Saptahadi	3a
-Eenhoorn	3ȉ
-Eenmaa	3ȇ
+Eenhoorn	3Ȇ
+Eenmaa	3Ȅ
 Eenoolooapik	3E
-Eenpalu	3ȇ
-Eensaar	3ȇ
-Eensalu	3ȇ
-Eentalu	3ȇ
+Eenpalu	3Ȅ
+Eensaar	3Ȅ
+Eensalu	3Ȅ
+Eentalu	3Ȅ
 Eenu Shree	3a
 EeOneGuy	3mǲ
 E. E. Parlby	3EĬ
 Eeppi Ursin	3mĨ
 E.E.P. Tisdall	3W
-Eerd	3ȉ
+Eerd	3Ȇ
 Eerde Beulakker	3EW
-Eerden	3ȉ
+Eerden	3Ȇ
 Eerdeng Mutu	3cy
 Eerde Schippers	3r
 E.E. Richardson	3WĴ
@@ -249,7 +249,7 @@ Eeri Raam	3EĬ
 Eeri Tammik	3ES
 Eeri Vahtra	3E
 Eerke U. Hamer	3E
-Eerme	3ȇ
+Eerme	3Ȅ
 Eero Aaltonen	3EK
 Eero Aarnio	2r
 Eero Ahava	3a
@@ -472,15 +472,15 @@ Eero Vuorjoki	3EFg
 EES	3m
 Eesha Karavade	3EX
 Eesha Khare	3c
-Isha Koppikar|Eesha Koppikhar	2aǴ
+Isha Koppikar|Eesha Koppikhar	2a
 Eesha Rebba	3a
 Eeshwar Nivas	3d
-Eesmaa	3ȇ
+Eesmaa	3Ȅ
 E. E. Smith|Edward Elmer Smith	1W
 E. E. Soderholtz	3s
 E. E. Speight	3cfě
-Eespere	3ȇ
-Eessaare	3ȇ
+Eespere	3Ȅ
+Eessaare	3Ȅ
 Eestbound	3m
 Eesti Energia	2Ğ
 Estonian Philharmonic Chamber Choir|Eesti Filharmoonia Kammerkoor	3m
@@ -524,7 +524,7 @@ Eetu Mäki	3E
 Eetu Mäkiniemi	3E
 Eetu Meriläinen	3E
 Eetu Mömmö	3EF
-Eetu Muinonen	3EFǯ
+Eetu Muinonen	3EF
 Eetu Murros	3r
 Eetu Niska	3E
 Eetu Nousiainen	3E
@@ -558,7 +558,7 @@ Eetu Uusikylä	3W
 Eetu Vahalahti	3E
 Eetu Vähäsöyrinki	3E
 Eetu Vento	3E
-Eetu Vertainen	3EFǯ
+Eetu Vertainen	3EF
 Eetu Viitala	3E
 Eetu-Ville Arkiomaa	3E
 Eeva-Aet Jänes	3p

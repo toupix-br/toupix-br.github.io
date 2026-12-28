@@ -1,7 +1,7 @@
 Ivan Gaal	3d
 Ivan Gabal	3ě
 Ivan Gábor	1EF
-Iván Gabrich	3EFĦǜǮ
+Iván Gabrich	3EFĦǜ
 Ivan Gadourek	3Wě
 Ivan Gadzhev	3W
 Ivan Gagarin	3W
@@ -107,12 +107,12 @@ Ivan Gluhodedov	3p
 Ivan Glukhtsjev	3C
 Ivan Glyvyi	3EF
 Ivan Gobozov	3c
-Ivan Gobry	3Wěǵ
+Ivan Gobry	3Wě
 Ivan Ivanovich Godlevsky|Ivan Godlevsky	3p
 Ivan Gogolev	3Wǵ
 Ivan Gogov	3EF
 Ivan Goi	3EP
-Ivan Golac	3CEFpsǙǭ
+Ivan Golac	3CEFpsǙ
 Ivan Goldschmidt	3d
 Ivan Golev	3W
 Ivan G. Olinsky	3p
@@ -120,7 +120,7 @@ Ivan Golovachyov	3E
 Ivan Golovine	3Wě
 Ivan Golovnykh	3c
 Ivan Golovnyov	3d
-Ivan Golts-Miller	3Wǵ
+Ivan Golts-Miller	3W
 Ivan Golub	3EUWě
 Ivan Golubev	3EX
 Ivan Golubkov	3E
@@ -140,7 +140,7 @@ Iván González Veiras	3EFǦ
 Ivan Good	3p
 Ivan Goodingham	3E
 Ivan Goran Kovačić	3Wǵ
-Ivan Goranov	3EFǯ
+Ivan Goranov	3EF
 Ivan-Goran Vitez	3ad
 Ivan Gorbachyov	3c
 Ivan Gorbunov	3Wa
@@ -165,13 +165,13 @@ Ivan Govedarov	3EF
 Ivan Grabovac	3EF
 Ivan Grabovskii	3p
 Iván Gracia	3E
-Ivan Graf	3EFǭ
+Ivan Graf	3EF
 Iván Gramajo	3EK
 Iván Granados	3EĮ
 Ivan Granchak	3ě
 Ivan Grandtner	3E
-Ivan Granec	3EFǯ
-Ivan Granitski	3Wǵ
+Ivan Granec	3EF
+Ivan Granitski	3W
 Ivan Grave	3ĝ
 Ivan Graziani	3mĒ
 Ivan Grbec	3m
@@ -205,7 +205,7 @@ Ivan Grozev	3W
 Ivan Grubišić	3ě
 Janez Gruden|Ivan Gruden	3W
 Iván Grünewald	3p
-Ivan Gruzinov	3Wǵ
+Ivan Gruzinov	3W
 Ivan Gryzunov	3m
 Ivan G Shaposhnikov	3c
 Ivan Gubanov	3cy
@@ -216,7 +216,7 @@ Ivan Gudelj	2CEFǯ
 Ivan Gudilin	3c
 Ivan Guéorgiïovitch Tchopeï	3W
 Ivan Guerrerio	3W
-Iván Guerrero|Mario Guerrero	3CEFdǫǭ
+Iván Guerrero|Mario Guerrero	3CEFdǫ
 Iván Guerrero Seoane	3EFǦ
 Ivan Guidea	3E
 Iván Guillauma	3EFǨ
@@ -237,6 +237,6 @@ Ivan Gutzmirtl	3EF
 Iván Guzmán de Rojas	3ct
 Ivan Guzow	3E
 Ivan G'Vera	3a
-Ivan Gvozdenović	3CEFǯ
+Ivan Gvozdenović	3CEF
 Ivan Gyngazov	3Om
 Iván Gyulai	3cy

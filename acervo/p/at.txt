@@ -2,7 +2,7 @@ at17	3m
 Ata Abdullayev	3EF
 Ata Abdulwahab	3W
 Ata Abu Rashta	3W
-Ataa Jaber	3EFǯ
+Ataa Jaber	3EF
 Ata' al-Khatib	3W
 Ata'allah al-Mudarris	3W
 Ata Amin	3Wm
@@ -16,16 +16,16 @@ Atabak Naderi	3a
 Atabak Peshyav	3ES
 Atabak Zarei	3EFǬ
 Atabala Səfərov	3a
-Atabari|Muhammad ibn Jarir al-Tabari	1Wfěǵ
+Atabari	1Wfě
 Atabay Ishanov	3c
 Atabek Azisbekov	3E
 Atabek Berdaly uulu	3CEFǬ
-Atabekova	3ȇ
+Atabekova	3Ȅ
 Ata Berk	3mĀħ
 Ataberk Aksu	3EK
 Ataberk Dadakdeniz	3EFg
 Ata Berk Mutlu	3a
-Atabey Çiçek	3EFǮ
+Atabey Çiçek	3EF
 Ata Bozacı	3ps
 Atabu	1EFdǪ
 Atacan Arseven	3a
@@ -94,9 +94,9 @@ Atakhama	3m
 Atakhan Pashayev	3cě
 Atakişiyev Fərid Ehtiram oğlu	3EF
 Ataklan	3m
-Atak Lual	3EFǪǯ
+Atak Lual	3EFǪ
 Atak Ngor	3d
-Atala	3ȍȎ
+Atala	3Ȋȋ
 Atala Beauchêne	3a
 Atala Kisfaludy	3Wǵ
 A. Talanov	3W
@@ -106,14 +106,14 @@ Atalarico|Athalaric	2W
 Atalarik Syach	3a
 Atala Schöck	3Om
 Atala Varcollier	3p
-Atalaya	3ȅ
+Atalaya	3Ȃ
 Atalay Babacan	3EF
 Atalay Demirci	3a
 Atalay Gemen	3EK
 Atalay Tasdiken	3d
 Atal Bihari Ghosh	3W
 Atal Bihari Panda	3Wa
-Atal Bihari Vajpayee	1WǵǺ
+Atal Bihari Vajpayee	1WǺ
 Atalena Loliha	3Eī
 Ataliba|Carlos Eduardo Soares	2ǌǎǟ
 Ataliba Figueiredo da Paz	3ĳ
@@ -128,16 +128,16 @@ Atallah Abu Ziyad	3W
 Atallah Al-Anazi	3E
 Atallah Mansour	3W
 At All Cost	3mċ
-Átalo|Attalus	2ǻȍ
+Átalo|Attalus	2ǻȊ
 Átalo I|Attalus I	2ǻ
 Átalo II de Pérgamo|Attalus II Philadelphus	2ǻ
 Átalo III|Attalus III	2ǻ
 Atalyja	3m
 Atamaita	3ǻ
 Ata Malifa	3E
-Ata Malique Juveini|Ata-Malik Juvayni	2Wěǵ
-Atamaniuk	3ȇ
-Atamanov	3ȇ
+Ata Malique Juveini|Ata-Malik Juvayni	2Wě
+Atamaniuk	3Ȅ
+Atamanov	3Ȅ
 Ata Mariota	3E
 Ata Matatumua	3E
 Atambelo VII|Attambelos VII of Characene	3ǻ
@@ -164,11 +164,11 @@ Atanas Atanasov	1CEFKapīĬ
 Atanas Badev	3m
 Atanas Baklarov	3p
 Atanas Bogoridi	3WĔ
-Atanas Bornosuzov	3CEFǯ
+Atanas Bornosuzov	3CEF
 Atanas Botev	3p
 Atanas Boyadzhiev	3m
 Atanas Chernev	3EF
-Atanas Chipilov	3EFǮ
+Atanas Chipilov	3EF
 Atanas Chochev	3Eī
 Atanas Dalchev	3Wǵ
 Atanas D. Atanasov	3Wě
@@ -180,14 +180,14 @@ Atanas Dushkov	3WĴ
 Atanas Dzhambazki	3CEF
 Atanase Belapeire	3W
 Atanase Sciotnic	3E
-Atanasescu	3ȇ
+Atanasescu	3Ȅ
 Atanas Fidanin	3EF
 Atanas Ganchev	3Wcy
 Atanas Ganev	3Wa
 Atanas Garabski	3EF
 Atanas Gardev	3m
 Atanas Georgiev	3Ed
-Atanas Gerov	3EFǭ
+Atanas Gerov	3EF
 Atanas Goleshevski	3EF
 Atanas Golomeev	3EK
 Atanas Guerchev	3E
@@ -207,7 +207,7 @@ Atanasije Stojković	3Wcft
 Atanas Iliev	3EF
 Atanas Trifonov Iliev|Atanas Iliev	3W
 Atanas Ilkov	3d
-Atanasio	3ȍȎ
+Atanasio	3Ȋȋ
 Atanasio Abellán	3C
 Atanasio Bello Montero	3hm
 Atanasio Bimbacci	3p
@@ -271,10 +271,10 @@ Atanas Nikolov	3EF
 Atanas Nikolovski	3E
 Atanas Nyagolov	3EF
 Atanas Ourkouzounov	3mu
-Atanasov	3ȇ
-Atanasovski	3ȇ
+Atanasov	3Ȅ
+Atanasovski	3Ȅ
 Atanas Parzhelov	3EF
-Atanas Pashev	3CEFǯ
+Atanas Pashev	3CEF
 Atanas Pashkulev	3EF
 Atanas Patchov	3p
 Atanas Pekanov	3ě
@@ -345,7 +345,7 @@ Atanu Kumar Pati	3cy
 Atanu Naskar	3cy
 Atão de Pistoia|Atto of Pistoia	3Wě
 Ataol Behramoğlu	3Wǵ
-Ataollah	3Ȍ
+Ataollah	3ȉ
 Ata'ollah Mohajerani	3W
 Ataollah Salmanian	3ad
 Ataollah Zahed	3ad
@@ -370,8 +370,8 @@ Atareta Maxwell	3m
 Atargatis	3m
 Atari Bigby	3EĪ
 Atari Blitzkrieg	3Rm
-The Ataris	2mċČȀ
-Atari Teenage Riot	2mȀ
+The Ataris	2mċČ
+Atari Teenage Riot	2m
 Atariya Nobutarō	3E
 Atar Mayner	33m
 Atarrhias	3ǻ
@@ -381,20 +381,20 @@ Ataru Adachi	3W
 Ataru Esaka	2EFǬǯ
 Ataru Kumakura	3EV
 Ataru Nakachi	3W
-Ataru Nakamura	3amĨǴ
+Ataru Nakamura	3amĨ
 Ataru Nishikawa	3E
 Ataru Oikawa	3d
 Ataru Sakata	3EK
 Ataru Sasaki	3Wf
 Ataru Sumiyoshi	3mu
 Ataru Yamaguchi	3E
-Atarvã|Atharvan	3Wfǵ
+Atarvã|Atharvan	3Wf
 Ata Safarpour	3Wa
 Ata Saka	3a
 Atasamalo	3ǻ
 Ata Sarajedini	3c
 Ata Serdarow	3Ĕ
-Atasha Muhlach	3aǴ
+Atasha Muhlach	3a
 Atash Khayyer	3a
 Atash Taghipour	3a
 Atasi Barua	3p
@@ -405,15 +405,15 @@ Ata Terzibaşı	3W
 Ata Tuncer	3W
 Ata Turab	3Wǵ
 Ataui Deng	3Ǵ
-Ataúlfo|Ataulf	2ǻȍȎ
+Ataúlfo|Ataulf	2ǻȊȋ
 Ataúlfo Argenta	32hmĨ
 Ataúlfo Lada Camblor	3m
 Ataúlfo Sánchez	3CEFgĦ
-Ata ul Haq Qasmi	3Wǵ
+Ata ul Haq Qasmi	3W
 Ataullah	3E
 Ataullah Behmanesh	3E
 Ataullah Bogdan Kopański	3ě
-Ataullah Guerra	3EFǮǯ
+Ataullah Guerra	3EF
 Ataullah Khan	3d
 Mehmed Ataullah Efendi|Ataullah Mehmed Efendi	3W
 Ataullah Rashidi	3r
@@ -425,10 +425,10 @@ Ataxia	2m
 Atay	3W
 Ataya Aliyeva	3a
 Atay Aktuğ	3EF
-Ata Yamrali	3EFǯ
+Ata Yamrali	3EF
 Atay Dzhumashev	3EFǬ
 Ataypapi	3m
-Ataz	3ȅ
+Ataz	3Ȃ
 ATB	2Dm
 Atban Klann	3m
 AT Beatz	3m
@@ -473,7 +473,7 @@ Atef Dkhili	3EFgǪ
 Atefe Amirahmadi	3cly
 Atefe Asadi	3Wǵ
 Atef Ebeid	2Ǻ
-Atefeh	3Ȍ
+Atefeh	3ȉ
 Atefeh Abedi	3E
 Atefeh Ahmadi	3E
 Atefeh Ezazi	3cy
@@ -513,20 +513,20 @@ Atek Soedharmo	3a
 Atelaw Bekele|Atelaw Yeshetela Bekele	3Eī
 Atelea Vea	3E
 aTelecine	3m
-Atelšek	3ȇ
+Atelšek	3Ȅ
 Atemi Oyungu	3m
 Atem Kuol Atem	3EK
-Atena	3ȍȏ
+Atena	3ȊȌ
 Atena Beauvoir Roveda	3cfkqwěĳ
 Atena Eshtiaghi	3m
 Atena Eslami‑Farouji	3cy
 Atena Farghadani	3p
-Atenagora	3ȍ
+Atenagora	3Ȋ
 Atenágoras de Atenas|Athenagoras of Athens	2Wėǻ
-Atenaide	3ȍ
+Atenaide	3Ȋ
 Atena Madadi	3E
 Atena Pashko	3Wǵ
-Atenas	3ȅ
+Atenas	3Ȃ
 Atenas Angelica Gutiérrez Guzman	3EV
 Atena Tofigh	3EFj
 Atene Caleffa	3EFǑǤ
@@ -536,13 +536,13 @@ Ateneu|Athenaeus	1Wmǻ
 A. Ten Eyck Brown	3r
 Ateng	3a
 Atènip	3Ĕ
-Atenodoro|Athenodoros Cordylion	3fǻȍ
+Atenodoro|Athenodoros Cordylion	3fǻȊ
 Atenodoro de Bizâncio|Athenodorus of Byzantium	3ǻ
 Atenodoro de Rodes|Athanadoros	3rsǻ
 Atenodoro de Solos|Athenodorus of Soli	3fǻ
 Atenodoro de Tarso|Athenodoros Cananites	3fěǻ
-Atenolfo	3ȍ
-Atenstädt	3Ȃ
+Atenolfo	3Ȋ
+Atenstädt	3ǿ
 Atep Rizal	3EFǬ
 Aterciopelados	3m
 A. Tereshchenko	3c
@@ -566,7 +566,7 @@ A. T. Fedoruk	3cy
 Atıf Kaptan	3a
 Atıf Yılmaz	3d
 Atıfzade Hüsameddin Efendi	3W
-Atger	3Ȇ
+Atger	3ȃ
 A. T. Greenblatt	3W
 Athairne Mac Eoghain	3W
 Athalante Legrand	3p
@@ -578,7 +578,7 @@ Athalie Manvoy	3a
 Athalie Palomo	3EFjǫǬ
 Athamas	3f
 Athanai	3m
-Athanase	3ȍ
+Athanase	3Ȋ
 Athanase Auger	3W
 Athanase Bopda	3W
 Athanase de Charette de La Contrie|Athanase-Charles-Marie Charette de la Contrie	3ĝ
@@ -594,10 +594,9 @@ Athanase Jean	3WĔ
 Athanase Joja	3ft
 Athanase Josué Coquerel	3W
 Athanase Laurent Charles Coquerel	3W
-Athanase Mvondo	3ǳ
 Athanase Oloko	3Eī
 Athanase Sartori	3E
-Athanase Vantchev de Thracy	3Wǵ
+Athanase Vantchev de Thracy	3W
 Athanas Gounov	3WfmĀ
 Athanasia Fakidi	3E
 Athanasia Kifokeri	3WĴ
@@ -679,7 +678,7 @@ Athanasios Papadopoulos-Kerameus	3ě
 Athanasios Papadoudis	3EF
 Athanasios Papageorgiou	3E
 Athanasios Papapanagiotou	3Ĕ
-Athanasios Papazoglou|Thanasis Papazoglou	3EFǮ
+Athanasios Papazoglou|Thanasis Papazoglou	3EF
 Athanasios Papoulis	3ct
 Athanasios Parios	3Wf
 Athanasios Petrakos	3ct
@@ -718,7 +717,7 @@ Athanasios Zafeiropoulos	3E
 Athanasios Zahos	3cy
 Athanasi Semenovich Rogowicz	3cy
 Athanasis Karanikolas	3EF
-Athanasiu	3ȇ
+Athanasiu	3Ȅ
 Athanasius Allanson	3ě
 A. Diedrich Wackerbarth|Athanasius Diedrich Wackerbarth	3c
 Athanasius I	3ė
@@ -729,7 +728,7 @@ Athanasius, Metropolitan of Moscow	3Wp
 Athanasius of Brest-Litovsk	3W
 Athanasius of Caesaraugusta	3ė
 Athanasius of Jerusalem	3ėǻ
-Athanasius of Qus	3Wǵ
+Athanasius of Qus	3W
 Athanasius Treweek	3ct
 Athanasiy de Paldo	3p
 Athanasiy Velyki	3ě
@@ -761,7 +760,7 @@ Athar Hamdani	3W
 Athar Laeeq	3E
 Athar Mahmood	3E
 Athar Nafees	3W
-Ather Shah Khan Jaidi|Athar Shah Khan	3Waǳǵ
+Ather Shah Khan Jaidi|Athar Shah Khan	3Waǵ
 Atharvaa Murali|Atharvaa	3a
 Atharva Ankolekar	3E
 Atharva Kale	3E
@@ -781,12 +780,12 @@ Atheer Abdullah Al-Nashmi	3W
 Atheer Adel	3a
 Atheist Rap	3mċ
 Athel Cornish-Bowden	3cy
-Athelstane	3Ȅ
+Athelstane	3ȁ
 Athelstan Jasper Blaxland|Jasper Blaxland	3Ĕ
 Athelstan Riley	3Wm
 Spilhaus|Athelstan Spilhaus	3Wc
 Ember Moon|Athena	3Eǰ
-Athena	2aĒȊȏ
+Athena	2aĒȇȌ
 Athena Andreadis|Athena	3m
 Athena Athanasiou	3c
 Athena/Bowdoin Workshop	3p
@@ -825,11 +824,10 @@ Athena Kugblenu	3ǳ
 Athena Lam	3cy
 Athena LaTocha	3p
 Athena Lee	3Emħ
-Athena Lee Pui Yung	3Ǵ
 Athena Lee Yen	3a
 Athena Linos	3Ĕ
 Athéna Locatelli	3E
-Athena Massey	3aǴǷ
+Athena Massey	3aǷ
 Athena Mohammadi	3EFj
 Athena Painter	3pǻ
 Athena Papadaki	3W
@@ -864,14 +862,14 @@ Athenodorus of Aegium	3E
 Athenodorus of Kleitor	3s
 Athenodorus of Teos	3m
 Athenogenes of Pedachtoë	3ǻ
-Athens	3Ȅ
-Ather	3Ȍ
+Athens	3ȁ
+Ather	3ȉ
 Athera	3mķ
 Atheradas of Laconia	3Eī
 Ather El Tahir	3EFǪ
 Ather Farouqui	3W
 Ather Habib	3a
-Atherton	3Ȅ
+Atherton	3ȁ
 Atherton Curtis	3W
 Atherton L. de Villiers	3cy
 Atherton Seidell	3c
@@ -934,7 +932,7 @@ Athirne	3Wǵ
 Athirson|Athirson Mazzoli e Oliveira	3CģĲǎ
 Athir Thomas	3EFǪ
 A. Thirumalai Muthusamy	3W
-Athis	3ȄȆ
+Athis	3ȁȃ
 Athit Berg	3EF
 Athit Louanglath	3EF
 Athit Poulard	3EĬ
@@ -997,7 +995,7 @@ A. Thomas Schomberg	3s
 Athoms Mbuma	3Wm
 Anton Erik Christian Thorenfeld|A. Thorenfeld	3Omp
 A Thorn for Every Heart	3mČ
-Athos	2Eȍ
+Athos	2EȊ
 Athos Abramo	3Ĳ
 Athos Artigiani	3EFǤ
 Athos Bandini	3CEFǢ
@@ -1048,8 +1046,8 @@ Athumani Mambosasa	3EFgǪ
 Athumani Miraji	3EFǪ
 Athuman Kabongo	3m
 A.Th. van Elmpt|Antonius Theodorus van Elmpt	3r
-Athy	3mǴ
-Ati	3ȏ
+Athy	3m
+Ati	3Ȍ
 Ati242	3m
 Ácia|Atia	2ǻ
 Atia Abawi	3W
@@ -1060,22 +1058,21 @@ Atiana Serge Oulon|Serge Oulon	3W
 Atiar Rahman	3E
 Atiba Allert	3E
 Atiba Bradley	3EĪ
-Atiba Harris	3EFǭ
+Atiba Harris	3EF
 Atiba Hutchinson	2EFǯ
 Atiba Jefferson	3E
 Atiba Lyons	3EK
 Atichai Phoemsap	3EU
-Atichart Chumnanon	3Ǵ
 Ático de Constantinopla|Archbishop Atticus of Constantinople	2ėǻ
 Ático Vilas-Boas da Mota	3wě
-Atieh	3Ȍ
+Atieh	3ȉ
 Atieh Ghobeyshavi	3a
 Atieh Masoumi	3a
 Atiek CB	3am
 Atieli Pakalani	3E
 Atieno Odhiambo|Elisha Stephen Atieno Odhiambo	3ě
-Atienza	3ȅ
-Atíes	3ȅ
+Atienza	3Ȃ
+Atíes	3Ȃ
 Atie Siegenbeek van Heukelom	3Wp
 Atie Voorbij	3EN
 Atif Afzal	3m
@@ -1086,7 +1083,7 @@ Atif Al-Iraqi	3Wf
 Atif Ashraf	3E
 Atif Aslam	2a
 Atif Attarwala	3E
-Atif Bashir	3EFǣǭ
+Atif Bashir	3EFǣ
 Atif Butt	3Eį
 Atifete Jahjaga	1Ǻ
 Atif Hussein	3a
@@ -1101,14 +1098,14 @@ Atif Muhammad Hussain	3E
 Atif Purivatra	3ě
 Atif Rauf	3E
 Atif Sheikh	3E
-Atif Tauqeer	3Wǵ
+Atif Tauqeer	3W
 Atif Waheed	3E
 Atif Zeynallı	3c
 Ati Graaumans	3EFǩ
 Atika bint Shuhda	3Wmǵ
-Atika bint Zayd	3Wǵ
+Atika bint Zayd	3W
 Atika Bouagaa	3EV
-Atikah	3Ȍ
+Atikah	3ȉ
 Atikah bint Yazid	3W
 Atikah Suhaime	3aǴ
 'Atika Wahbi al-Khazraji	3Wǵ
@@ -1117,7 +1114,7 @@ Atik Chihab	3EFǪ
 Ati Kepo	3EF
 Atik Hasan	3m
 Atiki Ally Atiki	3EK
-Atik Ismail	3CEFWǮ
+Atik Ismail	3CEFW
 Atik Jauhari	3E
 Atik Retnowati	3cy
 Atik Sinan	3r
@@ -1136,7 +1133,7 @@ Atila Iamarino	3cky
 Átila Jacomussi	3ĳ
 Atila Kasaš	3CEF
 Átila Lins	3ĳ
-Atilano	3Ȏ
+Atilano	3ȋ
 Atilano Contreras-Ramos	3cy
 Atilano Cruz Alvarado	3ė
 Atilano Franco	3a
@@ -1149,7 +1146,7 @@ Atilla Pakdemir|Atila Pekdemir	3a
 Atila Pesyani|Atila Pesiani	3a
 Atila Septar	3E
 Átilas Rodrigues de Sousa	3cy
-Atila Turan	3EFǞǢǭ
+Atila Turan	3EFǞǢ
 Atila Varga	3EFǒ
 Atília	3ǻ
 Atilia Haron	3a
@@ -1235,7 +1232,7 @@ Atilla Oener	3a
 Atilla Özcan	3CEF
 Atilla Özmen	3EFg
 Atilla Rasix	3W
-Atilla Saral	3aǴ
+Atilla Saral	3a
 Atilla Şendil	3a
 Atilla Şereftuğ	3hmĨ
 Atilla Taş	3am
@@ -1245,7 +1242,7 @@ Atilla Torma	3cy
 Atilla Yiğit	3a
 Atilla Yücel	3r
 Atilola Abdulsalam Tunde	3EFǪ
-Atim	3ȇ
+Atim	3Ȅ
 Atima Srivastava	3W
 Atima Thanaseniwat	3a
 Atimetus	3ǻ
@@ -1261,7 +1258,7 @@ Atindranath Basu Thakur	3W
 Atinna Nurkamila	3Eī
 Atinuke	3WĴ
 Atiporn Saeung	3cy
-Atiqah Hasiholan	3aǴ
+Atiqah Hasiholan	3a
 Atiq Ahmed|Atique Ahmed	3E
 Atiqa Izmayilova	3cl
 Atiqa Odho	3a
@@ -1326,22 +1323,22 @@ Atjong Tio Purwanto	3Eī
 ATK	3m
 Aťka Janoušková	3am
 Atkay Adzhamatov	3W
-Atkin	3ctȄ
+Atkin	3ctȁ
 Atkin Kaua	3EF
-Atkins	3ȄȊ
+Atkins	3ȁ
 Atkins Collins	3EĮ
 Atkins Lawrence	3a
 Atkinson	3Em
 Atkinson Grimshaw|John Atkinson Grimshaw	2p
 A. T. Kirsanov	3c
-Atkočaitis	3ȇ
-Atkočiūnas	3ȇ
+Atkočaitis	3Ȅ
+Atkočiūnas	3Ȅ
 Atko Kasumović	3EF
 Atko Väikmeri	3CEF
 Atko Viru	3EKcyĔ
 A. T. Krishnaswamy	3d
 ATL	3m
-Atla	3ȏ
+Atla	3Ȍ
 Atla Lund	3WĴ
 Atlan	3Dm
 Atland	3m
@@ -1352,7 +1349,7 @@ Atlanta Bliss	3m
 Atlanta Lolohea	3E
 Atlanta Nagendra	3d
 Atlanta Primus	3EFjǥ
-Atlanta Rhythm Section	3mǾ
+Atlanta Rhythm Section	3m
 Atlantean Kodex	35m
 Atlantic Ocean	3m
 Atlantic Popes	3m
@@ -1390,7 +1387,7 @@ Atle Brynestad	3Ğ
 Atle Burman	3W
 Atle den lille	3W
 Atle Douglas	3Eī
-Atlee	3dȄȊ
+Atlee	3dȁ
 Atlee B. Ayres|Atlee Ayres	3r
 Atlee Hammaker	3EKĮ
 Atlee Mahorn	3Eī
@@ -1452,14 +1449,14 @@ Atle Welander	3W
 Atley Calvert	3E
 Atley Donald	3EĮ
 Atılgan Gümüş	3a
-Atli	3ȏ
-Atli Barkarson	3EFǭ
+Atli	3Ȍ
+Atli Barkarson	3EF
 Atli Bjørn	3mĀ
-Atli Danielsen	3EFǯ
+Atli Danielsen	3EF
 Atli Einarsson	3EF
 Atli Eðvaldsson	3CEFǜǯ
 Atli Freyr Haraldsson Katrínarson|Atli Haraldsson	3EK
-Atli Gregersen	3EFǭ
+Atli Gregersen	3EF
 Atli Guðnason	3EF
 Atli Hansen	3m
 Atli Harðarson	3f
@@ -1503,14 +1500,14 @@ Atmaram Sarma	3W
 Atmasfera	3m
 Atmataka	3ǻ
 Atmen Kelif	3a
-Atmer	3Ȃ
+Atmer	3ǿ
 A.T. Middleton	3cy
 Atmi Kristiadewi	3p
 A.T.Mödell	3m
 Atmonadi	3a
 Atmos	3m
 Atmosfear	3m
-Atmosphere	36mȀ
+Atmosphere	36m
 Atmozfears	3Dm
 A. T. M. Shamsuddin	3W
 ATM Shamsuzzaman	3ad
@@ -1536,7 +1533,6 @@ Atoll	3m
 Atols	3m
 Atols Tapia	3W
 Atom	3cĀ
-Atom Araullo	3Ǵ
 Atom Egoyan	2ad
 Atom Ellis	3m
 Atomgods	3m
@@ -1549,7 +1545,7 @@ Atomic Fireballs	3mĀ
 Atomic Garden	3m
 Atomic Harmonik|Atomik Harmonik	3m
 Atomic Opera	3m
-Atomic Rooster	2mǾ
+Atomic Rooster	2m
 Atomic Swing	3m
 Atomic Tom	3m
 Atomi Gyokushi	3p
@@ -1564,7 +1560,7 @@ Atomová Mihule	3m
 Atom Shukugawa	3a
 Atomsko sklonište	3m
 Atom Smash	3m
-Atomu	3ȋ
+Atomu	3Ȉ
 Atomu Itō	3a
 Ato Mukhamedshanov	3a
 Atomu Mizuishi	3a
@@ -1588,12 +1584,12 @@ Atoosa Kasirzadeh	3f
 Ato Plodzicki-Faoagali	3EU
 Ato Quayson	3W
 Atora Hondō	3E
-Atori	3ȋ
+Atori	3Ȉ
 Atori Makoto	3ǲ
 Atori Ōta	3EĮ
 Atori Shigematsu	3a
 Atori Yasuda	3E
-Atos	3ȏ
+Atos	3Ȍ
 Atos Davini	3a
 Ato Sekyi-Otu	3Wf
 Atō Sengai	3p
@@ -1644,10 +1640,10 @@ Atro Leppänen	3E
 Atropates	2ǻ
 Atrophia Red Sun	3m
 Atrophy	3m
-Atroshenko	3ȇ
+Atroshenko	3Ȅ
 Atrox	2mċ
 A. Tryfiatis-Tripiaris	3EĬ
-Áts	3ȇ
+Áts	3Ȅ
 Atsada Homhual	3EF
 Atsadawut Changthong	3EF
 Atsadawut Luengsuntorn	3a
@@ -1670,7 +1666,7 @@ A.T. Simmons	3r
 Atsiri Thammachot	3W
 Ats Joorits	3a
 Ats Kiisa	3Eī
-Atsma	3Ȃ
+Atsma	3ǿ
 Atso Aho	3E
 Atso Almila	32hm
 Atso Askonen	3E
@@ -1680,11 +1676,11 @@ Ats Purje	2EF
 Ats Sillaste	3CEF
 A. T. S. Sissons	3c
 Ats Sõnajalg	3Eī
-Atsu	3mǲ
+Atsu	3m
 A. T. Sublett	3EĪ
 Atsugiri Jason	3Wa
 Atsuhide Koma	3Eǰ
-Atsuhiko	3ȋ
+Atsuhiko	3Ȉ
 Atsuhiko Ejiri	2CEFǬǯ
 Atsuhiko Gondai	3m
 Atsuhiko Irie	3W
@@ -1696,7 +1692,7 @@ Atsuhiko Nakatsubo	3m
 Atsuhiko Sakata	3EĮ
 Atsuhiko Tamura	3E
 Atsuhiko Yamada	3a
-Atsuhiro	3ȋ
+Atsuhiro	3Ȉ
 Atsuhiro Chihara	3EĮ
 Atsuhiro Habu	3E
 Atsuhiro Honda	3c
@@ -1722,11 +1718,11 @@ Atsuhito Kazuno	3EFǬ
 Atsuhito Kitani	3E
 Atsuhito Satō	3mu
 Atsuhito Wakasugi	3EĬ
-Atsuji	3ȋ
+Atsuji	3Ȉ
 Atsuji Miyahara	3E
 Atsujin	3W
 Atsukazu Kuwahara	3c
-Atsuki	3ȋ
+Atsuki	3Ȉ
 Atsuki Aikei	3m
 Atsuki Akiyoshi	3W
 Atsuki Aoyagi	3Eǰ
@@ -1748,7 +1744,7 @@ Atsuki Ōno	3E
 Atsuki Sameshima	3EFǬ
 Atsuki Satō	3d
 Atsuki Satsukawa	3EFǬ
-Atsuki Sawada	3EFǬǯ
+Atsuki Sawada	3EFǬ
 Atsuki Shimizu	3EFǬ
 Atsuki Sonoda	3EĮ
 Atsuki Taketomo	3m
@@ -1805,7 +1801,7 @@ Atsuko Kubota	3Wam
 Atsuko Kudō	3m
 Atsuko Kurusu	3a
 Atsuko Kyoto	3Ǵ
-Atsuko Maeda	2amǴ
+Atsuko Maeda	2am
 Atsuko Mine	3a
 Atsuko Mita	3a
 Atsuko Miura	3a
@@ -1864,7 +1860,7 @@ Atsuko Yoneyama	3a
 Atsuko Yuya	3a
 Atsumaru	3p
 Atsumasa Nakabayashi	3mu
-Atsumi	3aȃ
+Atsumi	3aȀ
 Atsumi Fukumoto	3ES
 Atsumi Hiraguri	3a
 Atsumi Ikuko	3W
@@ -1883,7 +1879,7 @@ Atsumu Nishikawa	3E
 Atsumu Ohmura	3c
 Atsumu Yamamoto	3p
 Atsuna Fok	3W
-Atsunobu	3ȋ
+Atsunobu	3Ȉ
 Atsunobu Hirao	3EK
 Atsunobu Kurokawa	3W
 Atsunobu Murase	3cy
@@ -1896,7 +1892,7 @@ Atsunori Inaba	3EĮ
 Atsunori Itō	3EĮ
 Atsunori Tomatsu	3W
 Atsu Nyamadi	3Eī
-Atsuo	3ȋ
+Atsuo	3Ȉ
 Atsuo Asami	3c
 Atsuo Fujimoto	3muĨ
 Atsuo Hasegawa	3a
@@ -1961,7 +1957,7 @@ Atsushi Fukuju	3a
 Atsushi Fukumoto	3EĮ
 Atsushi Funahashi	3d
 Atsushi Godai	3a
-Atsushi Goto	3EFaǬǯ
+Atsushi Goto	3EFaǬ
 Atsushi Hachisu	3W
 Atsushi Haga	3EFKǬ
 Atsushi Hara	3E
@@ -1970,7 +1966,7 @@ Atsushi Hasegawa	3mĩ
 Atsushi Hashimoto	3a
 Atsushi Hatta	3m
 Atsushi Higuchi	3E
-Atsushi Hirano	3EFǬǯ
+Atsushi Hirano	3EFǬ
 Atsushi Hirasawa	3m
 Atsushi Hiwasa	3E
 Atsushi Honma	3EĮ
@@ -2081,7 +2077,7 @@ Atsushi Mochizuki	3EcyĮ
 Atsushi Momose	3c
 Atsushi Mori	2EFWdǬ
 Atsushi Moriya	3E
-Atsushi Moriyama	3EFmǬǯ
+Atsushi Moriyama	3EFmǬ
 Atsushi Motoi	3C
 Atsushi Muroga	3d
 Atsushi Nabeta	3EFǬ
@@ -2138,7 +2134,7 @@ Atsushi Sanada	3d
 Atsushi Sasaki	3Ea
 Atsushi Sasatani	3EU
 Atsushi Sato	2EWmīǳ
-Atsushi Sawada	3Eǰ
+Atsushi Sawada	3E
 Atsushi Seike	3ě
 Atsushi Sekiguchi	3a
 Atsushi Sekimoto	3E
@@ -2200,7 +2196,7 @@ Atsushi Ugumori	3EĮ
 Atsushi Umebori	3m
 Atsushi Wada	3d
 Atsushi Wakabayashi	3d
-Atsushi Watanabe	2EPaǳ
+Atsushi Watanabe	2EPa
 Atsushi Yachida	3E
 Atsushi Yakushiji	3r
 Atsushi Yamada	3a
@@ -2228,7 +2224,7 @@ Atsushi Zaizen	3EFǬ
 Atsutada Otaka	32hm
 Atsutaka	3W
 Atsutaka Nakamura	2EFǬǮ
-Atsuto	3ȋ
+Atsuto	3Ȉ
 Atsuto Higashitani	3a
 Atsuto Iida	3E
 Atsuto Ninomiya	3W
@@ -2262,7 +2258,7 @@ Atsuyoshi Ōtake	3EĮ
 Atsuyuki Suzuki	3c
 Atsuyuki Tanaka	3a
 Atsız Karaduman	3a
-Ätt	3ȇ
+Ätt	3Ȅ
 Attach	3į
 Attachai Anantameak	3a
 Attachai Fairtex	3EU
@@ -2276,7 +2272,7 @@ Atta Elayyan	3EFcǬ
 Attaginus	3ǻ
 Atta Halilintar	3admǲ
 Attaher Mohamed El-Mahjoub	3E
-Attaingnant	3Ȇ
+Attaingnant	3ȃ
 Attakathi Dinesh	3a
 Atta Kouakou	3E
 Atta Kwami	3p
@@ -2288,7 +2284,7 @@ Attalio	3Ĕ
 Attallah Abu Al-Subh	3W
 Attallah Shabazz	3a
 Attallah Tamra	3EX
-Attalo	3ȍ
+Attalo	3Ȋ
 Attalos	3ǻ
 Attaloss	3m
 Attaluri Vijayalakshmi	3W
@@ -2305,10 +2301,10 @@ Attambelos IV	3ǻ
 Attambelos V	3ǻ
 Attambelos VI	3ǻ
 Atta Mohammad Hami	3W
-Attanasio	3ȁ
+Attanasio	3Ǿ
 Attanon Kunlawong	3EU
 Atta Palmstierna	3p
-Attaphol Buspakom	3CEFǬǯ
+Attaphol Buspakom	3CEFǬ
 Attaphol Phueamsubol	3EF
 Attaphon Kannoo	3EF
 Attapol Rithiwattanapong	3ET
@@ -2319,9 +2315,9 @@ Attapong Nooprom	3EFǬ
 Attapon Uea-aree	3E
 Attaporn Teemakorn	3a
 Attaque 77	2mċ
-Attar	3Ȇ
+Attar	3ȃ
 Attar de Nixapur|Attar of Nishapur	1Wfǵ
-Attardo	3ȁ
+Attardo	3Ǿ
 Attarius Norwood	3EK
 Attar Syah	3a
 Atta Shad	3Wǵ
@@ -2330,7 +2326,7 @@ Attaullah Khorram	3m
 Atta ur Rahman	3c
 Attavante degli Attavanti	3pǼ
 Attaviano	3W
-Atta Yaqub	3aǴ
+Atta Yaqub	3a
 Atta Yuichi	3a
 Atte Blom	3am
 Atte Brandt	3E
@@ -2357,7 +2353,7 @@ Atte Mäkinen	3E
 Atte Meretoja	3c
 Atte Miettinen	3E
 Atte Mustonen	3EP
-Attenhofer	3Ȃ
+Attenhofer	3ǿ
 Attentat	3mċ
 Attentat Rock	35m
 Attentat sonore	3ċ
@@ -2412,7 +2408,7 @@ The Attic	3m
 Cecília Ática|Attica	3ǻ
 Attica Locke	3W
 Atticianus	3s
-Attico	3ȍ
+Attico	3Ȋ
 Atticus	3Wm
 Atticus Bradua	3ǻ
 Atticus Browne	3E
@@ -2435,8 +2431,8 @@ Attie van der Walt	3m
 Attie van Heerden	3Eī
 Attif Soudi	3E
 Attik	3mĨ
-Attik Kargar	3Waǳ
-Attila	2mȍ
+Attik Kargar	3Wa
+Attila	2mȊ
 Attila Abonyi	3CEFǬǯ
 Attila Ábrahám	3E
 Attila Adám	3E
@@ -2561,7 +2557,7 @@ Attila Dolmány	3a
 Attila Dorn	3mķ
 Attila Dorogi	3EF
 Attila Dózsa	3EF
-Attila Dragóner	3EFǭ
+Attila Dragóner	3EF
 Attila Dreschler	3E
 Attila Duncsák	3p
 Attila Egyed	3a
@@ -2587,7 +2583,7 @@ Attila Ferenczfy-Kovács	3r
 Attila Feri	3E
 Attila Ferjáncz	3EP
 Attila Filip Pintér	3EF
-Attila Filkor	3EFǑǗǯ
+Attila Filkor	3EFǑǗ
 Attila Fiola	2EF
 Attila Fogarasy	3W
 Attila Forgács	3ě
@@ -2665,7 +2661,7 @@ Attila Katona	3EFW
 Attila Kékesi	3d
 Attila Kelemen	3EĔ
 Attila Kercsó	3W
-Attila Kerekes	3EFǭ
+Attila Kerekes	3EF
 Attila Keresztes	3Ea
 Attila Kertész	3hm
 Attila K Horváth	3c
@@ -2683,7 +2679,7 @@ Attila Korpás	3ET
 Attila Korsós	3EF
 Attila Kósa-Kiss	3c
 Attila Kőszeghy	3r
-Attila Kotányi	3Wfrǵ
+Attila Kotányi	3Wfr
 Attila Kovács	1EFNOcgmpĨī
 Attila Kozma	3Eaī
 Attila Krajcsi	3ě
@@ -2697,8 +2693,8 @@ Attila Kugler	3E
 Attila Kulcsár-Székely	3a
 Attila Kun	3CEF
 Attila Kustán Magyari	3W
-Attila Kuttor	3CEFǭ
-Attila Ladinszky	3EFǠǮ
+Attila Kuttor	3CEF
+Attila Ladinszky	3EFǠ
 Attila Lajos Bencsik	3W
 Attila Landauer	3c
 Attila László	2acmuĀě
@@ -2740,16 +2736,16 @@ Attila Miklós	3am
 Attila Miseta	3cy
 Attila Mispál	3Wd
 Attila Mizsér	3EW
-Attila Mocsi	3EFǭ
+Attila Mocsi	3EF
 Attila Mohácsi	3a
 Attila Mokos	3a
 Attila Molnár	2EFNcdy
-Attila Mong	3Wmǵ
+Attila Mong	3Wm
 Attila Monostori	3E
 Attila Mózes	3W
 Attila Mozsár	3cy
 Attila Muehl	3mu
-Attila Müller	3aǴ
+Attila Müller	3a
 Attila Murat Aydın	3Emp
 Attila Nádasi	3E
 Attila Nagy	2EWacst
@@ -2765,7 +2761,7 @@ Attila Onaran	3s
 Attila Orbán	2Eap
 Attila Orbók	3W
 Attila Ősi	3cy
-Attila Osváth	3EFǭǮ
+Attila Osváth	3EF
 Attila Özdemiroğlu	3m
 Attila Ozsváth	3E
 Attila Pacsay	3m
@@ -2784,7 +2780,7 @@ Attila Petheő	3a
 Attila Pethő	3ct
 Attila Petschauer	2E
 Attila Pinte	3EF
-Attila Pintér	2CEFsǭ
+Attila Pintér	2CEFs
 Attila Piroska	3EF
 Attila Plókai	3CEF
 Attila Podlussány	3cy
@@ -2815,7 +2811,7 @@ Attila Schneider	3EX
 Attila Sekerlioglu	3CEF
 Attila Serbán	3a
 Attila Serfőző	3Wp
-Attila Simon	2EFWěīǮ
+Attila Simon	2EFWěī
 Attila Simon-Székely	3ě
 Attila Solti	3E
 Attila Soó	3Wc
@@ -2860,7 +2856,7 @@ Attila the Hun	3m
 Attila the Stockbroker	3Wmǵ
 Attila Till	3d
 Attila Timár-Geng	3EK
-Attila Tököli	3CEFǮ
+Attila Tököli	3CEF
 Attila Tomaji	3W
 Attila Tompa	3a
 Attila Tösmagi	3E
@@ -2900,10 +2896,10 @@ Attila Zsolt Papp	3W
 Attila Zsolt Vaszi	3ct
 Attila Zubor	3EN
 Attilia Boschetti	3a
-Attiliana	3ȍ
+Attiliana	3Ȋ
 Attilia Radice	3n
 Attilia Vaglieri	3r
-Attilio	3ėȍ
+Attilio	3ėȊ
 Attilio Agrone	3s
 Attilio Albergoni	3W
 Attilio Alfieri	3p
@@ -3073,7 +3069,7 @@ Attilio Spazzi	3s
 Attilio Stefanori	3p
 Attilio Sudati	3EFǤ
 Attilio Tamaro	3ě
-Attilio Tesser	3CEFǝǤǭ
+Attilio Tesser	3CEFǝǤ
 Attilio Tissi	3E
 Attilio Tornetti	3EFǗǤ
 Attilio Torresani	3CEFǤ
@@ -3107,9 +3103,9 @@ Attiya Al-Qahtani	3Eī
 Attiya Dawood	3Wǵ
 Attiya Waris	3W
 Attlas	3Dm
-Attlesey	3Ȅ
-Atto	3ȍ
-Attolico	3ȁ
+Attlesey	3ȁ
+Atto	3Ȋ
+Attolico	3Ǿ
 Atto Melani	3OWm
 Atto Mensah	3CEFǩ
 Attomica	346m
@@ -3122,18 +3118,18 @@ Atto Vannucci	3ě
 Attracta Rewcastle	3E
 The Attractions	3m
 Attrell Cordes	3Rm
-Attridge	3Ȅ
-Attrill	3Ȅ
+Attridge	3ȁ
+Attrill	3ȁ
 Attrition	3m
 A.T. Tropova	3cly
-Attucks	3Ȅ
+Attucks	3ȁ
 at-Tufayl al-Ghanawí	3W
 Attus Navius	3ǻ
-Attwell	3Ȅ
+Attwell	3ȁ
 Attwenger	3m
-Attwood	3Ȅ
+Attwood	3ȁ
 Attwood Torrens	3E
-Attwooll	3Ȅ
+Attwooll	3ȁ
 Atty Duijn	3E
 Atty Eelkema	3CEFjǩ
 Atuat Akkitirq	3ad
@@ -3184,7 +3180,7 @@ Atul Kumar Rai	3W
 Atul Mehta	3E
 Atul Mohindra	3E
 Atul Parchure	3a
-Atulprasad Sen	3Wmǵ
+Atulprasad Sen	3Wm
 Atul Raghav	3E
 Atul Sachdeva	3E
 Atul Sharma	3m
@@ -3208,7 +3204,7 @@ Atunaisa Sokobale	3E
 Atunasia Vunivialu	3E
 Aturangi Putere	3EFǬ
 Atu Rosalina	3E
-Atusaye Nyondo	3EFǪǮ
+Atusaye Nyondo	3EFǪ
 Atus Goldoni	3W
 Atushe	3m
 Atuto Mercau Soria	3mu
@@ -3216,7 +3212,7 @@ Atuto Mercau Soria	3mu
 Atuy	3m
 Atu Zero	3aǳ
 At Vance	3m
-Atvara	2mǲ
+Atvara	2m
 Atvars Lakstīgala	3hm
 Atvars Tribuncovs	3E
 At Versaris	3m
@@ -3224,7 +3220,7 @@ At Viengkham	3EF
 At War	3m
 Atwar Bahjat	3W
 At War with Self	3m
-Atwood	3Ȅ
+Atwood	3ȁ
 Atxo Apellaniz	3E
 Atxu Amann|Atxu Amann y Alcocer	3r
 Atya Kapley	3cy
@@ -3234,17 +3230,17 @@ Aty Fathiyah	3a
 Aty.k	3m
 A'typisk	3m
 Atys	3ǻ
-Atys Panch	3mǳ
+Atys Panch	3m
 Atze Bosch	3W
 Atze Glanert	3d
 Atze Haijtsma	3Ws
-Atzei	3ȁ
+Atzei	3Ǿ
 Atze Kerkhof	3EP
-Atzerodt	3Ȃ
+Atzerodt	3ǿ
 Atzimba Casas	3EFjǫǬ
 Atzimba Landaverde	3E
 Atzmon D. Yaniv	3Wp
 Atzmus	3m
-Atzori	3ȁ
+Atzori	3Ǿ
 Ätztussis	3mċ
 Atzukak	3m

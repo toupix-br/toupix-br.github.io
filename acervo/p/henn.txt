@@ -1,4 +1,4 @@
-Henn	3Ȃȏ
+Henn	3ǿȌ
 Henn Aare	3am
 Henna Blomroos	3E
 Henna Butcher	3EFjǥ
@@ -56,12 +56,12 @@ Hennadiy Kovtun	3c
 Hennadiy Krasylnykov	3E
 Hennadiy Lyashenko	3m
 Gennadiy Litovchenko|Hennadiy Lytovchenko	2CEFǯ
-Hennadiy Medvedyev	3CEFǭ
+Hennadiy Medvedyev	3CEF
 Hennadiy Moroz	3EF
-Hennadiy Orbu	3CEFǯ
+Hennadiy Orbu	3CEF
 Hennadiy Pasich	3EF
 Hennadiy Popov	3c
-Hennadiy Popovych|Gennadiy Popovich	3CEFǮ
+Hennadiy Popovych|Gennadiy Popovich	3CEF
 Hennadiy Prykhodko	3CEF
 Hennadiy Skidan	3EF
 Hennadiy Sushko	3CEF
@@ -110,17 +110,17 @@ Henna Suominen	3E
 Henna Vänninen|Henna Tanskanen	3a
 Henna Tyynismaa	3cy
 Henna Uljua	3E
-Henneberg	3Ȃ
+Henneberg	3ǿ
 Henne Holstege	3cy
 Henneke Hagen	3d
 Henneke Lieverse	3EĬ
-Hennekens	3Ȃȉ
+Hennekens	3ǿȆ
 Henneke Stavenuiter	3E
 Hennell	3E
 Henn Elmet	3ES
 Hennely Jimenez	3a
 Hennen van Merchtenen	3W
-Hennequin	3Ȇ
+Hennequin	3ȃ
 Hennequin de Bruges|Jan Boudolf	3pǼ
 Henner Barthel	3W
 Henner Berzau	3Wm
@@ -141,15 +141,15 @@ Henner Sudfeld	3E
 Henner von Hesberg	3c
 Henner Weigand	3EK
 Henner Winckler	3ad
-Hennes Behrens	3EFǣǭ
-Hennes Bender	3aǳ
+Hennes Behrens	3EFǣ
+Hennes Bender	3a
 Hennes Junkermann	3EĬ
 Hennes Nissen	3EV
 Hennes Schmitz	3EFǣ
 The Hennessys	3m
 Hennes Weisweiler	2CEFǣǯ
 Henn Haberman	3cy
-Hennie	3ȏ
+Hennie	3Ȍ
 Hennie Ardesch	3EFgǩ
 Hennie Aucamp	3Wǵ
 Hennie Bekker	3Em
@@ -167,7 +167,7 @@ Hennie Dompeling	3E
 Hennie du Plessis	3Eĭ
 Hennie Ebbinge	3E
 Hennie Faber-Hondeveld	3EĬ
-Hennie Hollink	3CEFǩǮ
+Hennie Hollink	3CEFǩ
 Hennie Jacobs	3am
 Hennie Keetelaar	3E
 Hennie Kotze	3Eī
@@ -190,7 +190,7 @@ Hennie Quentemeijer	3EU
 Hennie Raché	3W
 Hennie Ramaekers	3hmĨ
 Hennie Rossouw	3f
-Hennies	3Ȃ
+Hennies	3ǿ
 Hennie Schaper	3EX
 Hennie Schouten	3m
 Hennie Sietsema	3E
@@ -208,10 +208,10 @@ Hennie van Rooyen-Vernooij	3EFgjǩ
 Hennie van Schaik	3EK
 Hennie van Zyl	3E
 Hennie Vink	3p
-Hennig	3Ȃ
+Hennig	3ǿ
 Henning Brand|Hennig Brand	2cĔ
-Henniger	3Ȃ
-Hennig-Wellsow	3Ȃ
+Henniger	3ǿ
+Hennig-Wellsow	3ǿ
 Henning Heidtrieder|Henni Heidtrider	3rs
 Henni Jüngst	3E
 Hennika Eggum Huuse	3am
@@ -221,8 +221,8 @@ Henni Lehmann	3p
 Henni-Liisa Stam	3a
 Henni Louise Mehner	3E
 Henni Malinen	3EFj
-Henni Nachtsheim|Hendrik Nachtsheim	3Wamǳ
-Henning	3Ȃȏ
+Henni Nachtsheim|Hendrik Nachtsheim	3Wam
+Henning	3ǿȌ
 Henning Adsersen	3cy
 Henning Ahrens	3W
 Henning Ahrensborg	3a
@@ -285,7 +285,7 @@ Henning Elting	3EFg
 Henning Engeln	3Wcy
 Henning Enoksen	3CEFǮ
 Henning Enqvist	3EP
-Henninger	3Ȃ
+Henninger	3ǿ
 Henninger Brewery|Henninger Bräu	3Ğ
 Henning Eriksen	3a
 Henning E. Siedentopf	3m
@@ -366,7 +366,7 @@ Henning Jensen Pennington	3f
 Henning John von Freyend	3p
 Henning Jørgensen	3ErĬ
 Henning Julin	3r
-Henning Junghans Thue	3Wǵ
+Henning Junghans Thue	3W
 Henning Kaarud	3EĬ
 Henning Kagermann	3c
 Henning Kallweit	3a
@@ -407,7 +407,7 @@ Henning Malmström	3p
 Henning Mankell	1WdmĴ
 Henning Marthinsen	3E
 Henning Martin Beier	3cy
-Henning Matriciani	3EFǣǭ
+Henning Matriciani	3EFǣ
 Henning May	3WmĨ
 Henning Melber	3ě
 Henning Mittendorf	3p
@@ -417,7 +417,7 @@ Henning Mortensen	3W
 Henning Mourier Lemche	3cy
 Henning Mühlleitner	3EN
 Henning Müller	3ETc
-Henning Munk Jensen	3EFǭ
+Henning Munk Jensen	3EF
 Henning Mützlitz	3W
 Henning Næss	3W
 Henning Neidhardt	3m
@@ -488,7 +488,7 @@ Henning Schulze	3E
 Henning Schulzrinne	3c
 Henning Sedlmeir	3mu
 Henning Segerros	3r
-Henningsen	3ȉ
+Henningsen	3Ȇ
 Henning Siemens	3E
 Henning Sieverts	3mĀ
 Henning Sinding-Larsen	3E
@@ -497,7 +497,7 @@ Henning Siverts	3c
 Henning Sjökvist	3E
 Henning Sjöström	3W
 Henning Skilbred	3E
-Henningsmoen	3ȉ
+Henningsmoen	3Ȇ
 Henning Solberg	2EP
 Henning Solvang	3m
 Henning Sommerro	3mĒĨ
@@ -513,7 +513,7 @@ Henning Stichtenoth	3ct
 Henning Strassburger	3p
 Henning Sundesson	3Eī
 Henning Sußebach	3W
-Henning Svensson	3CEFǭ
+Henning Svensson	3CEF
 Henning Thorsen	3E
 Henning Thulstrup	3p
 Henning Tillmann	3c
@@ -577,7 +577,7 @@ Henning Ziebritzki	3W
 Henning Zierock	3m
 Henning Zoz	3c
 Henni Purk	3m
-Hennique	3Ȇ
+Hennique	3ȃ
 Henni Rinkinen	3EFj
 Henni Wouda	3s
 Henni Zuël	3Eĭ
@@ -628,7 +628,7 @@ Hennu Kjisik	3r
 Henn Vallimäe	3Eī
 Henn Vilbaste	3cy
 Henn Voolaid	3c
-Henny	3Wmȏ
+Henny	3WmȌ
 Henny Åhlin	3W
 Henny Alma	3a
 Henny Astrup	3a

@@ -40,7 +40,7 @@ John MacFarlane Cliff	3Ĕ
 John MacGill	3E
 John MacGillivray	3Qcy
 John MacGregor	2EQWc
-John Machethe Muiruri|John Muiruri	3EFǪǯ
+John Machethe Muiruri|John Muiruri	3EFǪ
 John Machin	2ct
 John Machnik	3m
 John MacIlwaine	3E
@@ -59,7 +59,7 @@ John Mackay Wilson	3W
 John Macken	3W
 John MacKenna	3W
 John Alexander MacKenzie|John Mackenzie	3E
-John Mackenzie	2EFWdĔǮǵ
+John Mackenzie	2EFWdĔ
 John Mackenzie, 5th Earl of Cromartie	3c
 John Mackenzie Bacon	3c
 John Mackenzie, Lord MacLeod	3Wĝ
@@ -162,7 +162,7 @@ John Mahlon Marlin	3c
 John Mahnen	3E
 John Mahnken	3EKǡ
 John Mahon	2EFam
-John Mahoney	2CEFamǳǶ
+John Mahoney	2CEFamǶ
 John Mahony	3E
 John Maiben	3E
 John Maier	3p
@@ -368,7 +368,7 @@ John Martin Tracy	3p
 John Martinus	3a
 John Martin Vincent	1Wě
 John Martis	3EF
-John Martley	3Wǵ
+John Martley	3W
 John Marttila	3W
 John Martyn	2WcuyĒķ
 John Martyn Harlow	3Ĕ
@@ -426,7 +426,7 @@ John Matile	3E
 John Matkin	3EFǬ
 John Matlock	3EĪ
 John Matocha	3EĪ
-John Matshikiza	3Waǵ
+John Matshikiza	3Wa
 John Matsko	3EĪ
 John Matsudaira	3p
 John Matsuoka	3E
@@ -624,7 +624,7 @@ John McDonell	3E
 John McDonnell	3CEFS
 John McDonogh	3E
 John McDonough	3m
-John McDougall	2CEFWǵ
+John McDougall	2CEFW
 John McDowall	3EN
 John McDowell	2EFfĪǽ
 John McDowell Leavitt	3Wǵ
@@ -672,7 +672,7 @@ John McGlinn	3hmě
 John McGlone	3EĮ
 John McGlynn	2CEFa
 John McGough	3Emī
-John McGovern	2CEFaĪǯ
+John McGovern	2CEFaĪ
 John McGowan	3EF
 John McGrady	3Ec
 John McGrail	3E
@@ -883,7 +883,7 @@ John Melish	3ě
 John Mellanby	3cy
 John Mellberg	3EFǥ
 John Mellekas	3EĪ
-John Cougar Mellencamp|John Mellencamp	2admuĒķǶǿȀ
+John Cougar Mellencamp|John Mellencamp	2admuĒķ
 John Melligan	3EF
 John Melling	3E
 John Mellus	3EĪ
@@ -1034,7 +1034,7 @@ John Michael Meek	3Eǰ
 John Michael M. Galindon	3cy
 John Michael Miller	1Wě
 John Michael Millitz|Johann Michael Militz	3p
-John Michael Montgomery	3mȀ
+John Michael Montgomery	3m
 John Michael Montias	3ě
 John Michael Ogidi	3ĝ
 John Michael Ramsey	3c
@@ -1086,7 +1086,7 @@ John Mikloth Magoola Luwuliza-Kirunda	3Ĕ
 John Milbank	3Wf
 John Mildenhall	3QWǼ
 John Milem	3EĪ
-John Miles	2FWamuĀĮķǐǾ
+John Miles	2FWamuĀĮķǐ
 John Miles Foley	3cě
 John Miles junior	3mu
 John Milford	3a
@@ -1194,7 +1194,7 @@ John Mitchum	3aǶ
 John Mitsias	3E
 John Mitten	3CEF
 John Mitzel	3W
-John Mitzewich	3oǲ
+John Mitzewich	3o
 John Mix Stanley	3p
 John Mizerock	3EĮ
 John M. Jackson	1EaĪǶ
@@ -1378,7 +1378,7 @@ John Mortimer Agardh|Mortimer Agardh	3c
 John Mortimer Fox	3W
 John Mortimer Lydgate	3cy
 John Mortimer Murphy	3EW
-John Mortimore	3CEFǕǠǥǭ
+John Mortimore	3CEFǕǠǥ
 John Morton	1EKPWacmyěĪ
 John Edward Morton|John Morton	3cy
 John Morton Blum	3ě
@@ -1392,7 +1392,7 @@ John Mosher	3m
 John Moshoeu	3CEFǪǯ
 John Mosier	3EĪ
 John Mosley	3EĪ
-John Mosquera	3EFǘǫǮ
+John Mosquera	3EFǘǫ
 John Moss	2EWhm
 John Mossman	3s
 John Mossop	3E
@@ -1411,7 +1411,7 @@ John Moulson	3Om
 John Moultrie	3EWm
 John Mountney	3EF
 John Mourly Vold	3f
-John Mousinho	3CEFǯ
+John Mousinho	3CEF
 John Moutoussamy	3r
 John Mowat	3E
 John Mowbray	3E
@@ -1479,7 +1479,7 @@ John Mullane	3E
 John Mullard	3ES
 John Mullarkey	3W
 John Mullen	3EĮ
-John Müller	1EctǴ
+John Müller	1Ect
 John Mulligan	3EmĮ
 John Mullin	3EF
 John Mullins	3EF

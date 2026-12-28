@@ -1,23 +1,23 @@
 Stoa	3m
 Stoân Dukov|Stoyan Dukov	3Wdp
 Estobeu|Stobaeus	2Wǻ
-Stobart	3Ȅ
-Stober	3Ȃ
-Stobwasser	3Ȃ
-Štoček	3ȇ
-Stoch	3ȇ
+Stobart	3ȁ
+Stober	3ǿ
+Stobwasser	3ǿ
+Štoček	3Ȅ
+Stoch	3Ȅ
 Stochelo Rosenberg	3muĀ
-Stock	3ȂȄ
+Stock	3ǿȁ
 Stockard Channing	2aǷ
 Stockar McDougle	3EĪ
-Stocke	3ȂȄ
-Stöckel	3Ȃ
-Stocker	3ȂȄ
+Stocke	3ǿȁ
+Stöckel	3ǿ
+Stocker	3ǿȁ
 Stocker Fontelieu	3a
-Stockert	3Ȃ
-Stockfleth	3Ȃ
-Stockhaus	3Ȃ
-Stockhausen	3Ȃ
+Stockert	3ǿ
+Stockfleth	3ǿ
+Stockhaus	3ǿ
+Stockhausen	3ǿ
 Estocolmo|Stockholm	1Ğ
 Stockholm Lisboa Project	3m
 Stockholm Saxophone Quartet	3m
@@ -26,68 +26,68 @@ Stockholms Straussorkester	3m
 Stockholm Syndrome	3m
 Stockholm Voices	3Ā
 Stockholm Youth Symphony Orchestra	3m
-Stocki	3ȇ
-Stocking	3Ȅ
-Stöckl	3Ȃ
-Stöckler	3Ȃ
-Stockley	3Ȅ
-Stockman	3ȂȄȉ
-Stockmann	3Ȃ
-Stockmayer	3Ȃ
+Stocki	3Ȅ
+Stocking	3ȁ
+Stöckl	3ǿ
+Stöckler	3ǿ
+Stockley	3ȁ
+Stockman	3ǿȁȆ
+Stockmann	3ǿ
+Stockmayer	3ǿ
 Stockmihli Musikanten	3m
-Stocks	3Ȅ
-Stockschläder	3Ȃ
-Stockton	3ȄȊ
+Stocks	3ȁ
+Stockschläder	3ǿ
+Stockton	3ȁ
 Stockton B. Colt	3r
 Stockton Graves	3E
 Stockton Mulford	3p
 Stockton Rush	2Q
 Stockton's Wing	3m
-Stockwell	3Ȅ
+Stockwell	3ȁ
 Stoddard	3EĮ
 Stoddard King	3Wm
 Stoddart Campbell	3E
-Stodola	3ȇ
-Stodolsky	3ȇ
-Stoecker	3Ȃ
-Stoeder	3ȉ
-Stoerzinger	3Ȃ
+Stodola	3Ȅ
+Stodolsky	3Ȅ
+Stoecker	3ǿ
+Stoeder	3Ȇ
+Stoerzinger	3ǿ
 Stoessel Dourado	3ĳ
-Stoevesandt	3Ȃ
-Stofel	3Ȃ
-Stofer	3Ȃ
+Stoevesandt	3ǿ
+Stofel	3ǿ
+Stofer	3ǿ
 Stoffe	3a
-Stoffel	3Ȃ
+Stoffel	3ǿ
 Stoffel Bollu	3a
 Stoffel du Plessis	3EU
 Stoffel Petrus Bester	3cy
-Stoffels	3ȉ
+Stoffels	3Ȇ
 Stoffel Steyn	3EU
 Stoffel van Viegen	3m
 Stoffel Verlackt	3amuħ
 Stohead	3p
-Stohler	3Ȃ
-Stohlmann	3Ȃ
-Stöhr	3Ȃ
-Stohrer	3Ȃ
-Stoian	3ȇ
+Stohler	3ǿ
+Stohlmann	3ǿ
+Stöhr	3ǿ
+Stohrer	3ǿ
+Stoian	3Ȅ
 Stoi︠a︡n Dinkov	3Wp
 Stoïan Jelev	3EF
 Stoian Mladenov	3EF
-Stoianovici	3ȇ
-Stoiber	3Ȃ
-Stoica	3ȇ
+Stoianovici	3Ȅ
+Stoiber	3ǿ
+Stoica	3Ȅ
 Dumitrescu Stoica|Stoica Dumitrescu	3p
 Stoica Lascu	3ě
 Stoica Ludescu	3W
 Stoica Nicolaescu	3ě
-Stoitschkow|Stoichkov	3ȇ
-Stoika	3ȇ
+Stoitschkow|Stoichkov	3Ȅ
+Stoika	3Ȅ
 Stoika Hristova	3W
 Stoĭka Milanova	3m
 Stoil Georgiev	3EFs
-Stoiljković	3ȇ
-Stoilov	3ȇ
+Stoiljković	3Ȅ
+Stoilov	3Ȅ
 Stoil Palev	3EV
 Stoil Popov	3a
 Stoil Roshkev	3W
@@ -96,7 +96,7 @@ Stoil Stoilov	3ad
 Stoil Trankow	3C
 Stoimen Peev	3m
 Stoïne Minev	3EF
-Stoiński	3ȇ
+Stoiński	3Ȅ
 Stoits Gadev	3mĨ
 Stoitze Andreev	3Ecy
 Stojadin Rajković	3CEF
@@ -144,9 +144,9 @@ Stojan Moderc	3E
 Stojan Nenczew	3E
 Stojan Novaković	2Wě
 Stojan Osojnak	3CEF
-Stojanov	3ȇ
+Stojanov	3Ȅ
 Stoja Novaković	2m
-Stojanovski	3ȇ
+Stojanovski	3Ȅ
 Stojan Pelko	3f
 Stojan Petruševski	3E
 Stojan Pilipović	3EF
@@ -182,11 +182,11 @@ Stojan Wladkow	3Eī
 Stojan Zafred	3p
 Stojan Živadinović	3W
 Stojan Žugić	3ĝ
-Støjberg	3ȉ
-Stojić	3ȇ
-Stojilković	3ȇ
+Støjberg	3Ȇ
+Stojić	3Ȅ
+Stojilković	3Ȅ
 Stojka Cekova	3a
-Stojko	3ȇ
+Stojko	3Ȅ
 Stojko Drušković	3p
 Stojko Gagamov	3p
 Stojko Stojkov	3ě
@@ -194,33 +194,33 @@ Stojko Vranković	3EKǡ
 Stojmir Simjanoski	3W
 Stojna Kostovska	3a
 Stojna Vangelovska	3EK
-Stojowski	3ȇ
+Stojowski	3Ȅ
 Stojtscho Stojtschew	3c
 Stoju Darakczijew	3E
-Štok	3ȇ
-Stoka	3mȇ
+Štok	3Ȅ
+Stoka	3mȄ
 Stoke Doran	3E
 Stokeley Fulton	3EĪĮ
 Stokely Carmichael	2ǽ
 Stokely Hathaway	3Eǰ
 Stokely Mason	3EF
 Stokely Webster	3p
-Stokes	3Ȅ
-Stokkan	3ȉ
-Stokke	3ȉ
+Stokes	3ȁ
+Stokkan	3Ȇ
+Stokke	3Ȇ
 Stokkies Hanekom	3E
-Stoklasa	3ȇ
+Stoklasa	3Ȅ
 Stokley Williams	3mħ
-Stokłosa	3ȇ
-Stokowski	3ȇ
-Stokvis	3ȉ
-Stolar	3ȇ
-Stolarski	3ȇ
-Stolarz	3ȇ
+Stokłosa	3Ȅ
+Stokowski	3Ȅ
+Stokvis	3Ȇ
+Stolar	3Ȅ
+Stolarski	3Ȅ
+Stolarz	3Ȅ
 Stolas	3m
-Štolba	3ȇ
-Stolbov	3ȇ
-Štolc	3ȇ
+Štolba	3Ȅ
+Stolbov	3Ȅ
+Štolc	3Ȅ
 Stoldo di Gino Lorenzi|Stoldo Lorenzi	3psǼ
 Stole Dimitrievski	2EFgǠ
 Stole Janković	3d
@@ -228,29 +228,29 @@ STOLEN	3m
 Stolen Babies	3m
 The Stolen Sweets	3Ā
 Stole Popov	3d
-Štolfa	3ȇ
-Ștolică	3ȇ
+Štolfa	3Ȅ
+Ștolică	3Ȅ
 Stolin's master	3p
-Stolker	3ȉ
-Stoll	3Ȃ
-Stollenwerk	3Ȃ
-Stoller	3Ȃ
+Stolker	3Ȇ
+Stoll	3ǿ
+Stollenwerk	3ǿ
+Stoller	3ǿ
 Stoll Vaughan	3m
-Stollwerck	3Ȃ
+Stollwerck	3ǿ
 Stolmy Pimentel	3E
-Stolnicu	3ȇ
-Stolov	3ȇ
-Stolovich	3ȇ
-Stolp	3Ȃȉ
-Stolpe	3Ȃȉ
-Stoltenberg	3ȂȄ
-Stölter	3Ȃ
-Stolterfoht	3Ȃ
-Stölting	3Ȃ
-Stolyarenko	3ȇ
-Stolyarov	3ȇ
-Stolyarsky	3ȇ
-Stolz	3Ȃ
+Stolnicu	3Ȅ
+Stolov	3Ȅ
+Stolovich	3Ȅ
+Stolp	3ǿȆ
+Stolpe	3ǿȆ
+Stoltenberg	3ǿȁ
+Stölter	3ǿ
+Stolterfoht	3ǿ
+Stölting	3ǿ
+Stolyarenko	3Ȅ
+Stolyarov	3Ȅ
+Stolyarsky	3Ȅ
+Stolz	3ǿ
 Stolz, Ignaz d. Ä.	3p
 Stomach Book	3m
 The Stomachmouths	3m
@@ -300,9 +300,9 @@ Stoneground	3m
 Stone Hallquist	3EĪ
 Stonehawk	35m
 Stonehenge	3m
-Stonehouse	3Ȅ
+Stonehouse	3ȁ
 Stone Johnson	3EĪ
-Stoneking	3Ȅ
+Stoneking	3ȁ
 Stone Longue	3EFǢ
 Stone Love Movement	3m
 Stone Mambo	3EFǢǪ
@@ -323,7 +323,7 @@ Stone & Stone	3m
 Stone the Crows	3m
 Stonewall Jackson	1Wmuǵ
 Stonewall Noise Orchestra	35m
-Stoney	3mȊ
+Stoney	3m
 Stone Yang	3a
 Stoney Burke	3a
 Stoney Case	3EĪ
@@ -339,54 +339,54 @@ Stony Blyden	3amħ
 Stony Skunk	3mā
 Stooges Brass Band	3mĀ
 Stuart E. Hample|Stoo Hample	3WĴ
-Stookey	3Ȅ
+Stookey	3ȁ
 Stoomboot	3m
-Stoop	3ȉ
+Stoop	3Ȇ
 Stoopid Lou	3m
-Stoorvogel	3ȉ
-Stoové	3ȉ
-Stopa	3ȇ
-Stopar	3ȇ
+Stoorvogel	3Ȇ
+Stoové	3Ȇ
+Stopa	3Ȅ
+Stopar	3Ȅ
 Stopford Brooke	3W
 Stophira Sunzu|Stoppila Sunzu	2EFǪǭǯ
 Ianique dos Santos Tavares|Stopira	2EFǧǪǭ
 Stopirra	3EFǪ
-Stopka	3ȇ
-Stoppa	3ȁ
+Stopka	3Ȅ
+Stoppa	3Ǿ
 Stoppa Bostichi	3W
-Stoppani	3ȁ
-Stoppato	3ȁ
-Stoppel	3Ȃ
-Stopper	3Ȃ
+Stoppani	3Ǿ
+Stoppato	3Ǿ
+Stoppel	3ǿ
+Stopper	3ǿ
 Stoptime	3m
-Stor	3mȇ
-Storaas	3ȉ
-Storace	3ȅ
+Stor	3mȄ
+Storaas	3Ȇ
+Storace	3Ȃ
 Storai Naumann	3cy
-Storbæk	3ȉ
-Storbukås	3ȉ
-Storch	3Ȃȇ
+Storbæk	3Ȇ
+Storbukås	3Ȇ
+Storch	3ǿȄ
 Storch, Franz de Paula d. J.|Franz de Paula Storch	3cy
-Storck	3Ȃ
-Storcks	3Ȃ
-Storcksburg	3Ȃ
-Stordalen	3ȉ
+Storck	3ǿ
+Storcks	3ǿ
+Storcksburg	3ǿ
+Stordalen	3Ȇ
 Store P	3m
-Storer	3Ȃ
+Storer	3ǿ
 Storerkers Anna	3m
-Storesund	3ȉ
-Storey	3Ȅ
+Storesund	3Ȇ
+Storey	3ȁ
 Storey Jackson	3EĪ
-Štorga	3ȇ
+Štorga	3Ȅ
 Storia	3m
 Stories	36m
 Störk	3W
 Størk Avelsgaard Lien	3Eī
 Störkraft	3m
-Storl	3Ȃ
+Storl	3ǿ
 Storlok	3m
-Storløkken	3ȉ
-Storm	25RmĕįȂȄȉȏ
+Storløkken	3Ȇ
+Storm	25RmĕįǿȁȆȌ
 The Storm	36m
 Storm B. Martin	3cy
 Storm Bull	3mĨ
@@ -395,7 +395,7 @@ StoRMChaser	3Ā
 Storm Constantine	3W
 Storm Corrosion	3m
 Storm Davis	3EĮ
-Storm de Hirsch	3Wdǵ
+Storm de Hirsch	3Wd
 Storm de Smeth	3E
 Storm Duck	3EĪ
 Stormé DeLarverie	3am
@@ -415,7 +415,7 @@ Storm Johnson	3EĪ
 Storm Keating	3WeǴ
 Storm Klomhaus	3E
 Storm Large	3am
-Stormlord	3mȀ
+Stormlord	3m
 Storm Murphy	3EK
 Storm Norton	3EĪ
 A Storm of Light	3m
@@ -423,14 +423,14 @@ Storm Purvis	3E
 Storm Queen	3Dm
 Storm Reid	2aǷ
 Storm Roux	3EFǪǬǭ
-Storms	3ȉ
+Storms	3Ȇ
 Storm Saulter	3d
 Storm Seeker	35m
 Storm Strand-Kolbjørnsen	3EFg
 Storm & Stress	3m
 Storm the Sky	3m
 Storm Thorgerson	2d
-Stormur	3ȏ
+Stormur	3Ȍ
 Storm Uru	3ES
 Storm Warning	3Ā
 Storm Warren	3EK
@@ -441,27 +441,27 @@ Stormy Kendrick	3Eī
 Stormy Peters	3cl
 Stormy Six	3m
 Stormzy	2m
-Storni	3ȁ
+Storni	3Ǿ
 Stornoway	3m
-Stórólfur	3ȏ
-Storonsky	3ȇ
-Storozhenko	3ȇ
-Storozhev	3ȇ
-Storozheva	3ȇ
-Storozhuk	3ȇ
-Storpirštis	3ȇ
+Stórólfur	3Ȍ
+Storonsky	3Ȅ
+Storozhenko	3Ȅ
+Storozhev	3Ȅ
+Storozheva	3Ȅ
+Storozhuk	3Ȅ
+Storpirštis	3Ȅ
 S. Torriano Berry	3d
-Storrs	3Ȅ
+Storrs	3ȁ
 Storrs Olson|Storrs L. Olson	3cy
 Storrs McCall	3f
 Storry	3m
 Storry Walton	3d
-Storsveen	3ȉ
+Storsveen	3Ȇ
 Stórsveit Nix Noltes	3m
-Storti	3ȁ
+Storti	3Ǿ
 Storting|Stortinget	2Ğ
-Stortoni	3ȁ
-Story	3Ȅ
+Stortoni	3Ǿ
+Story	3ȁ
 The Story Changes	3ċ
 Story Landis|Story C. Landis	3cy
 Story of the Year	2ċ
@@ -473,38 +473,38 @@ Storytellers	3Ā
 Story Tweedie-Yates	3ET
 Story Untold	3mċČ
 Storyville	3m
-Storz	3Ȃ
-Stosch	3Ȃ
-Stoschek	3Ȃ
+Storz	3ǿ
+Stosch	3ǿ
+Stoschek	3ǿ
 Stosław Łaguna	3ě
-Stossdorf	3Ȃ
-Stößner	3Ȃ
-Støstad	3ȉ
-Stosur	3ȇ
-Stosz	3ȇ
-Stothart	3Ȅ
-Stotler	3Ȃ
+Stossdorf	3ǿ
+Stößner	3ǿ
+Støstad	3Ȇ
+Stosur	3Ȅ
+Stosz	3Ȅ
+Stothart	3ȁ
+Stotler	3ǿ
 Stoto	3m
-Stott	3Ȅ
-Stöttner	3Ȃ
-Stouffer	3Ȃ
-Stough	3Ȅ
+Stott	3ȁ
+Stöttner	3ǿ
+Stouffer	3ǿ
+Stough	3ȁ
 Stoupe the Enemy of Mankind	3Dm
-Stourton	3Ȅ
-Stoutjesdijk	3ȉ
+Stourton	3ȁ
+Stoutjesdijk	3Ȇ
 Stove God Cooks	3m
 Stove King	3mu
-Støvelbæk	3ȉ
+Støvelbæk	3Ȇ
 Stovepipe No. 1	3m
-Stover	3ȂȄ
+Stover	3ǿȁ
 Stover McIlwain	3EĮ
-Štoviček	3ȇ
+Štoviček	3Ȅ
 Stovokor	3Wm
-Stöwe	3Ȃ
+Stöwe	3ǿ
 Stowe Buntz	3E
 Stowell Kessler	3ě
-Stöwer	3Ȃ
-Stoyalov	3ȇ
+Stöwer	3ǿ
+Stoyalov	3Ȅ
 Stoyan Abrashev	3EF
 Stoyana Dragostinova	3m
 Stoyan Alexandrov	3ě
@@ -520,9 +520,9 @@ Stoyan Bogoev	3CEF
 Stoyan Borisov	3m
 Stoyan Budurov	3c
 Stoyan Christowe	3W
-Stoyan Daskalov	3Wǵ
+Stoyan Daskalov	3W
 Stoyan Denchev	3ě
-Stoyan Drinov	3Wǵ
+Stoyan Drinov	3W
 Stoyan Enev	3E
 Stoyan Georgiev	3EF
 Stoyan Georgiev Demirev	3EĬ
@@ -549,8 +549,8 @@ Stoyan Nedkov	3c
 Stoyan Nikolov	3EOm
 Stoyan Nikolov - Torlaka	3W
 Stoyan N. Karastoyanoff	3r
-Stoyan Ormandzhiev	3CEFǭ
-Stoyanov	3ȇ
+Stoyan Ormandzhiev	3CEF
+Stoyanov	3Ȅ
 Stoyan Petkov	3EU
 Stoyan Petrov	3EĬ
 Stoyan Pilichev	3EU
@@ -586,8 +586,8 @@ Stoyan Zagorchinov	3W
 Stoyan Zaimov	3W
 Stoyan Zdravkov	3EF
 Stoyan Zlatev	3E
-Stoychev	3ȇ
-Stoycho Atanasov	3EFǭ
+Stoychev	3Ȅ
+Stoycho Atanasov	3EF
 Stoycho Breskovski|Stoycho Vassilev Breskovski	3cy
 Stoycho Dragov	3CEFg
 Stoycho Karavelov	3c
@@ -597,7 +597,7 @@ Stoycho Mladenov, Jr.	3EF
 Stoycho Mladenov-Junior	3EF
 Stoycho Nedkov	3EF
 Stoycho Panchev	3c
-Stoycho Stoev	3CEFǮ
+Stoycho Stoev	3CEF
 Stoycho Stoilov	3EFǯ
 Stoycho Stoychev	3W
 Stoyka Krasteva	2EU
@@ -615,7 +615,7 @@ Stoyko Sakaliev	3EF
 Stoyko Stoykov	3r
 Stoyko Tonev	3W
 Stoyko Tsonov	3Eī
-Støylen	3ȉ
+Støylen	3Ȇ
 Stoyno Dobrev	3a
 Stoyu Nedyalkov	3EF
 Stoyu Shishkov	3W

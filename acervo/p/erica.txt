@@ -8,7 +8,7 @@ Erica Anderson	3Wdě
 Erica Andrews	3aǴ
 Erica Arana	3E
 Erica Armstrong Dunbar	3ě
-Erica Ash	3amǴǷ
+Erica Ash	3amǷ
 Erica Baker	3cl
 Erica Balqué	3ad
 Erica Banchi	3a
@@ -108,7 +108,7 @@ Erica Falbo	3EFjǤ
 Érica Farías	3EU
 Eric af Edholm	3Ĕ
 Erica Ferencik	3W
-Erica Fernandes	2aǴ
+Erica Fernandes	2a
 Erica Field	3ě
 Erica Fischbach	3E
 Erica Fischer	3W
@@ -137,7 +137,7 @@ Erica Groshen	3ě
 Erica Grow	3c
 Erica Grupe-Lörcher	3W
 Eric Agueh	3Eī
-Eric Agyemang	3EFǣǮ
+Eric Agyemang	3EFǣ
 Erica Hahn	3Ĕ
 Erica Halloway	3EFjǬ
 Erica Handley	3EV
@@ -156,8 +156,8 @@ Erica Hooker	3E
 Eric Ahouandjinou	3EĬ
 Erica Howe	3E
 Erica Huang	3a
-Erica Hubbard	3aǴǷ
-Eric Ahumada	3CEFǫǭ
+Erica Hubbard	3aǷ
+Eric Ahumada	3CEFǫ
 Erica Hunt	3W
 Erica iJi	3m
 Eric Aiken	3EU
@@ -278,7 +278,7 @@ Erica Musso	3EN
 Éric Anceau	3ě
 Eric Anders	1m
 Eric Anders Carlen	3ct
-Eric Andersen	1EmĒȀ
+Eric Andersen	1EmĒ
 Eric Anderson	1EFKaěǐ
 Eric Anderson Jr	1EK
 Eric Andersson	1EPm
@@ -308,7 +308,7 @@ Erica O'Keith	3a
 Erica Ollmann Saphire	3cy
 Erica Oomen	3EĬ
 Erica Oyama	3a
-Erica Packer	3mǴ
+Erica Packer	3m
 Erica Page	3a
 Erica Parcio	3E
 Eric Aparicio	3EFĦ
@@ -397,7 +397,7 @@ Eric Asomani	3EFǪ
 Erica Sorgi	3E
 Erica S. Perl	3W
 Erica Spindler	3Wp
-Éric Assadourian	3CEFǢǮǯ
+Éric Assadourian	3CEFǢ
 Éric Assati	3EFǢ
 Eric Assinder	3E
 Eric Assoua	3EĪ
@@ -431,14 +431,14 @@ Eric Auld	3p
 Eric Aumonier	3s
 Eric Austin	1EĪ
 Erica Vaal	3Wa
-Erica Van Briel	3aǴ
+Erica Van Briel	3a
 Erica van den Heuvel	3E
 Erica van Eeghen	3s
 Erica Verdegaal	3W
 Éric Averlant	3a
 Eric Avery	3mu
 Erica Vietti	3EV
-Eric Avila	3EFǫǬǭǯ
+Eric Avila	3EFǫǬ
 Erica von Kager	3p
 Erica von Kleist	3mĀ
 Erica von Moeller	3d
@@ -452,7 +452,6 @@ Erica Whyman	3a
 Erica Widell	3E
 Erica Wiebe	3E
 Eric A. Williams	1c
-Erica Williams Simon	3ǲ
 Erica Willis	3Eī
 Erica Wu	3E
 Erica Xia-Hou	3a

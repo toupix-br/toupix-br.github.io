@@ -24,8 +24,8 @@ Je Seong-tae|Je Sung-tae	3E
 Jesurun Rak-Sakyi	3EFǥ
 Jesurun Uchegbulam	3EFǪ
 Saturnino Jesus|Jesus	3CEFǪ
-Jesus	2Ȃȅȍ
-Jesusa	3Ȏ
+Jesus	2ǿȂȊ
+Jesusa	3ȋ
 Jesusa Alfau Galván de Solalinde|Jesusa Alfau de Solalinde	3Wp
 Jesus Aaron Soto	3EFgǫǬ
 Jesus A. Ballesteros	3cy
@@ -85,7 +85,7 @@ Jesús Aller Manrique	3W
 Jesús Alonso Berchen	3p
 Jesús Alonso Burgos	3W
 Jesús Alonso Cabello	3C
-Jesús Alonso Fernández	1EFĤǦǯ
+Jesús Alonso Fernández	1EFĤǦ
 Jesús Alou	3EĮ
 Jesus Altuna	3cyě
 Jesús Alturo i Perucho|Jesús Alturo	3ě
@@ -100,7 +100,7 @@ Jesús Álvarez Constantino	3W
 Jesús Álvarez Díaz	1W
 Jesús Álvaro García	1EFǦ
 Jesús Alviz	3W
-Jesús Alzamora	3Waǲ
+Jesús Alzamora	3Wa
 Jesús Amarilla	3EFgǫ
 Jesús Amaro Gamboa	3W
 Jesús Amaya	3Eĭ
@@ -118,7 +118,7 @@ Jesús Ángel Garrido Martínez	3ě
 Jesús Ángel López	1EF
 Jesús Ángel López Díaz	3EFgǦ
 Jesús Ángel Rojo Pinilla	3W
-Jesús Ángel Solana	3CEFĤǦǭ
+Jesús Ángel Solana	3CEFĤǦ
 Jesús Angoy	3CEFgĥǦ
 Jesús Ricardo Angulo|Jesús Angulo	3EFǫǬǯ
 Jesús Anta	3W
@@ -143,7 +143,7 @@ Jesús Arambarri Arregui	3EĬ
 Jesús Aramburu Olarán	3Ĕ
 Jesús Arana	3EK
 Jesús Arango Cano	3Wc
-Jesús Aranguren	3CEFǦǭ
+Jesús Aranguren	3CEFǦ
 Jesús Aranzabal	3EĬ
 Jesús Araya	3EFǫ
 Jesús Arellano	2EFWfǫǬ
@@ -159,7 +159,7 @@ Jesús Armando Ugalde-Gómez	3cy
 Jesús Armendáriz	3EF
 Jesús Arnal	3W
 Jesús Aroca y Ortega	3hm
-Jesusa Rodríguez	3Wadǵ
+Jesusa Rodríguez	3Wad
 Jesús A. Rodríguez-Arrieta	3cy
 Jesús Arozamena	3EĬ
 Jesús Arredondo	3E
@@ -170,7 +170,7 @@ Jesus Arrieta	3EFWǫ
 Jesús Arrúe Mora	3p
 Jesús Arturo Barajas López	3E
 Jesús Arturo Esparza	3E
-Jesús Arturo Paganoni	3EFǤǫǬǯ
+Jesús Arturo Paganoni	3EFǤǫǬ
 Jesús Aurelio Herrera López	3EFǦ
 Jesús Avila|Jesús Ávila de Grado	3cy
 Jesús Ayensa	3EFǦ
@@ -205,7 +205,7 @@ Jesús Bermúdez	2CEFgǫ
 Jesús Bermúdez Silva	3m
 Jesús Bernáldez	3EFǠǦ
 Jesús Bernal López	3EFǦ
-Jesús Berrocal	3EFǦǮ
+Jesús Berrocal	3EFǦ
 Jesús Berrocal-Rangel	3W
 Jesús Bienvenido Saucedo	3m
 Jesus Bizkarra	3EĬ
@@ -223,13 +223,13 @@ Jesus Bracamontes	3CEFǫǬ
 Jesús Brenes	3EFǛǦ
 Jesús Briceño	3EF
 Jesús Brígido	3EF
-Jesús Bueno	3EFǫǯ
+Jesús Bueno	3EFǫ
 Jesus Burgess	3Ě
 Jesús Bustamante	3Ec
 Jesus Caballero	3a
 Jesús Caballero Mellado	3c
 Jesús Cabeza	3EU
-Jesús Cabezón Alonso	3Wǵ
+Jesús Cabezón Alonso	3W
 Jesús Cabrera Balsa|Jesús Cabrera	3EN
 Jesús Cabrero	3EFagǦ
 Jesús Cacho	3EF
@@ -406,9 +406,9 @@ Jesús Emilio Ramírez	1c
 Jesús Enciso Viana	3W
 Jesús Enguita	3a
 Jesús Enrique Colombo	3E
-Jesús Enrique Guédez	3Wdǵ
+Jesús Enrique Guédez	3Wd
 Jesús Enrique Lossada	3W
-Jesús Enrique Velasco	3EFĤǦǭ
+Jesús Enrique Velasco	3EFĤǦ
 Jesús Enríquez	3EFUǬ
 Jesús Ernesto Hernández Maldonado	3cy
 Ernest Martínez Ferrando|Jesús Ernesto Martínez Ferrando	3ě
@@ -472,7 +472,7 @@ Jesús Galindo y Villa	3Wě
 Jesús Gallardo	2EFǫǬ
 Jesús Gallego Marquina	3ps
 Jesús Gallego Rodríguez	3p
-Jesús Galván Carrillo	3CEFǠǦǭ
+Jesús Galván Carrillo	3CEFǠǦ
 Jesús Gamarra	3cy
 Jesús Gámez	2EFǛǦǭ
 Jesús Garay	2CEFdĥǦǭǯ
@@ -490,7 +490,7 @@ Jesús García Marín	3W
 Jesús García Orcoyen	3EFǦ
 Jesús García Pitarch	3EFǠǦ
 Jesus Garcia Salcedo	3m
-Jesús García Sanjuán	3EFǠǦǯ
+Jesús García Sanjuán	3EFǠǦ
 Jesús García Tena	3CEFǒǦ
 Jesús Gardea	3W
 Jesús Garrido	3EV
@@ -509,7 +509,7 @@ Jesús Glaría	2EFǛǦǯ
 Jesús Glaría Yetano	3EFǦ
 Jesús Glück Sarasibar	3mĨ
 Jesús Golindano	3EĮ
-Jesús Gómez|Jesús Javier Gómez Mercado	1CEFaĪīǫǬǭǮ
+Jesús Gómez|Jesús Javier Gómez Mercado	1CEFaĪīǫǬ
 Jesús Gómez-Gardeñes	3c
 Jesús Gómez-Zurita	3cy
 Jésus Gonçalves	3qw
@@ -571,7 +571,7 @@ Jesus Hernan Velez	3cy
 Jesús Herrada	2EĬ
 Jesús Herrán Ceballos	3W
 Jesús Herrera	3E
-Jesús Herrera Alonso	3EFĤǦǮ
+Jesús Herrera Alonso	3EFĤǦ
 Jesús Herrera Jaime	3EV
 Jesús Herrero	3EFĬǦ
 Jesús Hidalgo Bermejo	3EFǦ
@@ -589,7 +589,7 @@ Jesús Iglesias	31E
 Jesus Iglesias Cortes	3EN
 Jesús Ignacio Ibáñez Loyo	3EĬ
 Jesús Ildefonso Díaz	3ct
-Jesús Imaz	3EFǦǮ
+Jesús Imaz	3EFǦ
 Jesús India	3EFǦ
 Jesús Infante Pérez de Pipaón	3ps
 Jesús Inostroza	3p
@@ -597,7 +597,7 @@ Jesús Iradier	3EKp
 Jesús Irisarri Castro	3r
 Jesús Isaac Ríos Loredo	3mu
 Jesús Isasi	3EĬ
-Jesús Isijara	3EFǫǬǯ
+Jesús Isijara	3EFǫǬ
 Jesús Israel Acevedo	3W
 Jesusita Vallejo	3p
 Jesús Iturralde Servín	3EFǫǬ
@@ -609,7 +609,7 @@ Jesús Izco|Jesús Izco Sevillano	3cy
 Jesús Izquierdo Carrillo	3EF
 Jesús Javier Corpas Mauleón	3ě
 Jesús Javier Ibeas Sarabia	3EFǦ
-Jesús Jiménez	1EFUǦǮ
+Jesús Jiménez	1EFUǦ
 Jesús Jiménez-Barbero	3c
 Jesús Jiménez Domínguez	3Wǵ
 Jesús J. López	1W
@@ -632,10 +632,10 @@ Jesus Lalaguna	3EFǦ
 Jesús Lalinde Abadía	3ě
 Jesús Lambida	3E
 Jesús Landa	3E
-Jesús Landáburu	3EFĥǛǦǯ
+Jesús Landáburu	3EFĥǛǦ
 Jesús Lara	3Wǵ
 Jesús Larralde|Jesús Larralde Berrio	3cy
-Jesús Larraza	3EFǦǮ
+Jesús Larraza	3EFǦ
 Jesús Lasterra González de Orduña|Jesús Lasterra	3p
 Jesús Lavalle	3EFǫ
 Jesús Lázaro	3EK
@@ -651,7 +651,7 @@ Jesús Liranzo	3EĮ
 Jesús Lisarri	3EĮ
 Jesús Liz	3c
 Jesús Lizano	3Wf
-The Jesus Lizard	2mȀ
+The Jesus Lizard	2m
 Jesús Lizaso	3s
 Jesús Llano	3EFK
 Jesús Lobato de Blas	3W
@@ -766,7 +766,7 @@ Jesus Mari Goñi Zabala	3ct
 Jesús Mari Ilundain	3EFǦ
 Jesús Mari Lazkano	3p
 Jesus Mari Mendizabal	3W
-Jesús Marimón	3EFǫǯ
+Jesús Marimón	3EFǫ
 Jesús Mario Castro	1EFǨ
 Jesus Mari Olaizola	3W
 Jesús-Mario Lozano	3d
@@ -801,27 +801,27 @@ Jesús Mauri Mur|Jesús Mauri	3p
 Jesús Mavárez	3cy
 Jesús M. de Miguel Rodríguez	3ě
 Jesús Medardo Idrobo	3cy
-Jesús Medina	2EFhmǫǯ
+Jesús Medina	2EFhmǫ
 Jesús Meliá Escrivá	3m
 Jesus Mellado	3cy
 Jesus Melliza	3EFǬ
 Jesús Mena	3EN
 Jesús Menchén Manzanares	3W
-Jesús Méndez	3EFĥĦĮǘǯ
+Jesús Méndez	3EFĥĦĮǘ
 Jesús Mendieta	3EFǫ
 Jesús Mendizábal	3EFǫǬ
-Jesús Mendoza|Jesús Mendoza Aguirre	3CEFǦǫǬǯ
+Jesús Mendoza|Jesús Mendoza Aguirre	3CEFǦǫǬ
 Jesús Mendoza Rivas	3EFgǫǬ
 Jesús Mercado	3EFǫǬ
 Jesús Mercado Rodríguez	3EFǫǬ
 Jesús Merchán	3EĮ
 Jesús Mesa	3E
 Jesús Mestre i Godes	3ě
-Jesús Meza	3EFaǫǯ
+Jesús Meza	3EFaǫ
 Jesús Miguel García	1EFgǫǬ
 Jesús Miguel Sáez Cazorla	3c
 Jesús Miguel Soto	3W
-Jesús Miguel Valentín Rodríguez	3EFǦǭ
+Jesús Miguel Valentín Rodríguez	3EFǦ
 Jesús Millán	3E
 Jesús Mirabal	3Eī
 Jesús Miralles	3EĮ
@@ -856,7 +856,7 @@ Jesús M. Toribio	3m
 Jesús Mula Martínez	3m
 Jesús Munárriz	3Wǵ
 Jesús Munguía	3EFǫ
-Jesús Muñoz Calonge	3CEFǛǦǯ
+Jesús Muñoz Calonge	3CEFǛǦ
 Jesus Munõz Crespo	3EFǞǧ
 Jesús Muñoz Fuente	3cy
 Jesús Muñoz Tébar	3r
@@ -864,11 +864,11 @@ Jesús Murillo	3EFǫ
 Jesús Muruais	3W
 Jesús Najera	3E
 Jesús Nanclares	3EĬ
-Jesús Narro Sancho	3EFĤǦǯ
+Jesús Narro Sancho	3EFĤǦ
 Jesús Navarro	3am
 Jesús Navas	1U
 Jesús Neira Rodríguez	3W
-Jesús Neyra	3EFamǫǴ
+Jesús Neyra	3EFamǫ
 Jesús Nieto	3a
 Jesús Noel Alzugaray	3EFǨ
 Jesus Nogueiras	3EX
@@ -908,7 +908,7 @@ Jesús Owono	2EFgǪ
 Jesús Oyarbide	3Eī
 Jesús Pabón	3Wě
 Jesús Pacheco	3W
-Jesús Padilla	3EFǫǬǯ
+Jesús Padilla	3EFǫǬ
 Jesús Padilla Gálvez	3Wft
 Jesús Padilla-Lepe	3cy
 Jesus Paesch	3EFǩ
@@ -957,7 +957,7 @@ Jesús Prado	3EFǫǬ
 Jesus Prados	3a
 Jesús Prados Arrarte	3Wě
 Jesús Preciado	3EF
-Jesús Pretell	3EFǫǯ
+Jesús Pretell	3EFǫ
 Jesús Prieto Valtueña	3cĔ
 Jesús Puente|Jesús Puente Alzaga	3a
 Jesús Puentes	3EFǫǬ
@@ -987,7 +987,7 @@ Jesús Ricardo Risatti	3E
 Jesús Rico	3EFǫǬ
 Jesús Riera	3cy
 Jesús Rios	3EĬ
-Jesús Rivas	2EFcyǫǬǭ
+Jesús Rivas	2EFcyǫǬ
 Jesús Roberto Chávez	3EFǫǬ
 Jesús Roca	3EFǫǬ
 Jesus Rodrigues	1ĳ
@@ -1007,7 +1007,7 @@ Jesús Rodríguez Penin	3EFǫ
 Jesús Rodríguez Picó	3m
 Jesús Rodríguez Rodríguez	1EĬ
 Jesús Rodríguez Souto	3E
-Jesús Rodríguez Tato	3CEFĥǦǮ
+Jesús Rodríguez Tato	3CEFĥǦ
 Jesús Rogel	3E
 Jesús Rojas	3EU
 Jesús Rojas Navarro	3EFǫ
@@ -1026,14 +1026,14 @@ Jesús Rosello	3ES
 Jesús Rosendo	3EĬ
 Jesús Rotellar	3hm
 Jesús Rubio	3EFǫǬ
-Jesús Rubio Gomez	3EFǯ
+Jesús Rubio Gomez	3EF
 Jesús Rubio Martín	3EFǦ
 Jesús Rueda	3EFǦǭ
 Jesús Rueda Azcuaga	3mĨ
 Jesus Ruiz	1EUd
 Jesús Ruvalcaba	3m
 Jesús Sabando	3cy
-Jesús Sagredo	3EFǫǭ
+Jesús Sagredo	3EFǫ
 Jesús Salas Barraza	3ĝ
 Jesús Sálate	3E
 Jesus Salazar	3EF
@@ -1046,7 +1046,7 @@ Jesús Samuel Chavarría	3EM
 Jesús Sánchez	1EUVīĮ
 Jesús Sánchez Adalid	3W
 Jesús Sánchez Gallego	3p
-Jesús Sánchez García	1EFǫǬǮ
+Jesús Sánchez García	1EFǫǬ
 Jesús Sánchez Japón	3EFǦ
 Jesus Sánchez López	1EFǦ
 Jesús Sánchez-Maroto Sánchez-Migallón	3EFǦ
@@ -1062,7 +1062,7 @@ Jesús Sarabia	3EĬ
 Jesús Savigne	3EV
 Jésus Schitini	3bp
 Jesús Seade	3ě
-Jesús Seba	3EFǠǦǮ
+Jesús Seba	3EFǠǦ
 Jesús Segovia	3EFǫǬ
 Jesús Selfa	3cy
 Jesús Selgas Cepero	3p
@@ -1080,7 +1080,7 @@ Jesús Silva Herzog Flores	3ě
 Jesús Silva-Herzog Márquez	3W
 Jesús Silvestre	3EU
 Jesús Simal Lozano	3c
-Jésus Sinisterra	3EFǫǭ
+Jésus Sinisterra	3EFǫ
 Jesus Skins	3m
 Jesús Soler	3p
 Jesús Soliño García	3E
@@ -1123,7 +1123,7 @@ Jesús Toscanini	3CEFǨ
 Jesús Toscano	3ES
 Jesus T. Peralta	3W
 Jesús Trelles	3CEFǫǬ
-Jesús Trindade	3EFǨǯ
+Jesús Trindade	3EFǨ
 Jésus Trindade Barreto	3ĳ
 Jesús Turiel	3CEFǦ
 Jesús Turró	3E
@@ -1153,8 +1153,8 @@ Jesús Vargas	2EFaĮǫ
 Jesús Varona	3EFǫ
 Jesús Vasallo	3m
 Jesús Vásquez	3am
-Jesus Vazquez	3EFǫǬǴ
-Jesús Vázquez Alcalde	3EFǦǭ
+Jesus Vazquez	3EFǫǬ
+Jesús Vázquez Alcalde	3EFǦ
 Jesús Vázquez Almuíña	3Ĕ
 Jesús Vázquez Gayoso	3W
 Jesús Vázquez Medina	3EĬ

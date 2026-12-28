@@ -1,7 +1,7 @@
 Mánfer de la Llera	3W
-Manford	3Ȅ
-Manfreð	3ȏ
-Manfreda	3ȇ
+Manford	3ȁ
+Manfreð	3Ȍ
+Manfreda	3Ȅ
 Manfred Abelein	3W
 Manfred A. Biondi	3c
 Manfred Ach	3W
@@ -53,7 +53,7 @@ Manfred Beer	3E
 Manfred Behrendt	3EFgǣ
 Manfred Beierl	3a
 Manfred Beilharz	3W
-Manfred Bender	3CEFǓǣǯ
+Manfred Bender	3CEFǓǣ
 Manfred Berg	1ě
 Manfred Berger	2EFmr
 Manfred Bergfeld	3EFǣ
@@ -81,7 +81,7 @@ Manfred Blumauer	3W
 Manfred Bluth	3p
 Manfred Bock	3EKī
 Manfred Bockelmann	3p
-Manfred Bockenfeld	3CEFǣǭ
+Manfred Bockenfeld	3CEFǣ
 Manfred Böckl	3W
 Manfred Boden	3W
 Manfred Boehm	3a
@@ -268,7 +268,7 @@ Manfred Gärtner	3EFǣ
 Manfred Gätjens	3hm
 Manfred G. Dinnes	3p
 Manfred Gebhardt	3W
-Manfred Geisler	3EFǣǭ
+Manfred Geisler	3EFǣ
 Manfred Geissler	3EP
 Manfred Gelpke	3ES
 Manfred George	1W
@@ -290,7 +290,7 @@ Manfred Glöckner	3EP
 Manfred Glowatzki	3m
 Manfred Gmeiner	3E
 Manfred Gnädinger	3Ws
-Manfred Gollner	3EFǭ
+Manfred Gollner	3EF
 Manfred Gollowitsch	3s
 Manfred Gombasch	3EF
 Manfred Görg	3c
@@ -342,7 +342,7 @@ Manfred Hansen	1EFǣ
 Manfred Harsdorff	3c
 Manfred Hauke	3W
 Manfred Hausleitner	3mĀ
-Manfred Hausmann	3EWǵ
+Manfred Hausmann	3EW
 Manfred Hauswirth	3c
 Manfred Hebenstreit	3p
 Manfred Heckmann	3p
@@ -418,15 +418,15 @@ Manfred Hürlimann	3p
 Manfred Husmann	3W
 Manfred Huss	3hmĨ
 Manfred Huth	3EFǣ
-Manfredi	3ȁȍ
+Manfredi	3ǾȊ
 Manfredi Albanese	3E
 Manfredi Aliquò	3a
 Manfredi Beninati	3ps
 Manfred I Lancia	3Wm
 Manfredi Lucibello	3d
-Manfredina	3ȍ
+Manfredina	3Ȋ
 Manfred Inger	3ap
-Manfredini	3ȁ
+Manfredini	3Ǿ
 Manfredi Nicoletti	3Wr
 Manfredino di Alberto	3p
 Manfredi Polverosi	3Oam
@@ -487,7 +487,7 @@ Manfred Kiese	3cy
 Manfred Kindel	3hm
 Manfred Kinder	3Eī
 Manfred Kindermann	3EV
-Manfredo da Sicília|Manfred, King of Sicily	2Wǵ
+Manfredo da Sicília|Manfred, King of Sicily	2W
 Manfred Kipp	3EFǣ
 Manfred Kirchgeorg	3ě
 Manfred Kirchheimer	3d
@@ -595,7 +595,7 @@ Manfred Lindemann-Frommel	3pr
 Manfred Lindinger	3Wc
 Manfred Lindner	2EFcmĀǓǣ
 Manfred Linz	3EFǣ
-Manfred Linzmaier	3CEFǯ
+Manfred Linzmaier	3CEF
 Manfred Liptow	3a
 Manfred Lischewski	3c
 Manfred Lohrengel	3s
@@ -717,7 +717,7 @@ Manfred Nimtz	3EX
 Manfred Nitsche	3p
 Manfred Noa	3ad
 Manfred Novotný	3E
-Manfredo	3ȍ
+Manfredo	3Ȋ
 Manfredo Alipala	3EU
 Manfredo Araújo de Oliveira	3f
 Manfredo A. Turcios-Casco	3cy
@@ -839,7 +839,7 @@ Manfred Reibestein	3EĬ
 Manfred Reichegger	3E
 Manfred Reichel	3cy
 Manfred Reichelt	3p
-Manfred Reichert	3EFǣǭ
+Manfred Reichert	3EFǣ
 Manfred Reichstein	3c
 Manfred Reifer	3ě
 Manfred Reimer	3ct
@@ -921,7 +921,7 @@ Manfred Schlosser	3c
 Manfred Schlüsselburg	3E
 Manfred Schlüter	3W
 Manfred Schmadtke	3EĬ
-Manfred Schmid	2CEFcǯ
+Manfred Schmid	2CEFc
 Manfred Schmidt	1OWacm
 Manfred Schmitt	3cy
 Manfred Schmitt-Fiebig	3r
@@ -943,7 +943,7 @@ Manfred Schreier	3m
 Manfred Schröbler	3EFgǣ
 Manfred Schröter	3Wf
 ManfreDu Schu|Manfred Schu	3p
-Manfred Schubert	2EWhmpĨǵ
+Manfred Schubert	2EWhmpĨ
 Manfred Schubert-Zsilavecz	3c
 Manfred Schuetz	3W
 Manfred Schüler	3Eě
@@ -959,7 +959,7 @@ Manfred Schuster	2EFagrǣ
 Manfred Schütz	3m
 Manfred Schütze	3EFǣ
 Manfred Schwabe	3a
-Manfred Schwabl	3EFǓǣǯ
+Manfred Schwabl	3EFǓǣ
 Manfred Schwalm	3EFǓǣ
 Manfred Schwartz	3mp
 Manfred Schwarz	3ě
@@ -1077,11 +1077,11 @@ Manfred Waack	3EFǣ
 Manfred Wachter	3EF
 Manfred Wacker	3EF
 Manfred Waffender	3Wd
-Manfred Wagner	1EFacprtǣǯ
+Manfred Wagner	1EFacprtǣ
 Manfred Wakolbinger	3s
 Manfred Waldenmair-Lackenbach	3W
 Manfred Wallat	3EFǣ
-Manfred Walter	1EFǣǭ
+Manfred Walter	1EFǣ
 Manfred Walther	3f
 Manfred Walz	3EFr
 Manfred Wankmüller	3W

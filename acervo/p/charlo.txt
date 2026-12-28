@@ -5,14 +5,14 @@ Charlot	3ESW
 Charlot Cabanis	3r
 Charlot Salwai	2Ǻ
 Charlot Strasser	3WĔ
-Charlott	3ȏ
-Charlotta	3ȏ
+Charlott	3Ȍ
+Charlotta	3Ȍ
 Charlotta Adlerová	3bp
 Charlotta Almlöf	3a
 Charlotta Arfwedson	3p
 Charlotta Askenbom	3a
 Christina Charlotta Ulrica Berger|Charlotta Berger	3Wǵ
-Charlotta Björck	3aǳ
+Charlotta Björck	3a
 Charlotta Burešová	3Wp
 Charlotta Cedercreutz	3p
 Charlotta Cederlöf	3W
@@ -156,7 +156,7 @@ Charlotte Belair	3E
 Charlotte Bellamy	3a
 Charlotte Bellmann	3a
 Charlotte Beradt	3W
-Charlotte Berend-Corinth	3WpǴ
+Charlotte Berend-Corinth	3Wp
 Charlotte Berg	1m
 Charlotte Berg Andersen	1EU
 Charlotte Berger	3m
@@ -166,12 +166,12 @@ Charlotte Berton	3EP
 Charlotte Berwald	3W
 Charlotte Besijn	3a
 Charlotte Besnard|Charlotte Dubray	3s
-Charlotte Best	3EaǴ
+Charlotte Best	3Ea
 Charlotte Bettendorf	3E
 Charlotte B. Herr	3WĴ
 Charlotte Bickersteth Ward	3W
 Charlotte Bickersteth Wheeler	3W
-Charlotte Bilbault	3EFjǢǯ
+Charlotte Bilbault	3EFjǢ
 Charlotte Bill	1m
 Charlotte Bingham	3EW
 Charlotte Birch-Pfeiffer	3Wa
@@ -250,9 +250,9 @@ Charlotte Camboulives	3E
 Charlotte Cameron	1W
 Charlotte Campbell	1m
 Charlotte Campion	3a
-Charlotte Caniggia	3ǲǴ
+Charlotte Caniggia	3Ǵ
 Charlotte Capers	3Wě
-Charlotte Cardin	3mĀǴ
+Charlotte Cardin	3mĀ
 Charlotte Carey	3E
 Charlotte Carmichael Stopes	3W
 Charlotte Caroline Richardson	1W
@@ -277,7 +277,6 @@ Charlotte Chatton	3a
 Charlotte Chauchet-Guilleré	3p
 Charlotte Chaumet|Charlotte Chaumet d'Ormoy	3W
 Charlotte Chavatipon	3ET
-Charlotte Cheung	3Ǵ
 Charlotte Mary Rose Cheverton|Charlotte Cheverton	3p
 Charlotte Chiffon	3Ě
 Charlotte Cholevová	3E
@@ -329,7 +328,6 @@ Charlotte Darodes	3E
 Charlotte Dauphin	3ad
 Charlotte Davies	1a
 Charlotte Davis Mooers	3cl
-Charlotte Dawson	3Ǵ
 Charlotte Day Wilson	3m
 Charlotte Dease	3W
 Charlotte De Bernier Taylor	3cy
@@ -551,7 +549,7 @@ Charlotte Hansen	1am
 Charlotte Hardcastle	3p
 Charlotte Harris	1mp
 Charlotte Harrison	1E
-Charlotte Hartmann	3aǴ
+Charlotte Hartmann	3a
 Charlotte Hartmann Lagerwall	3p
 Charlotte Hartmann-Soelle	3p
 Charlotte Häser	3Oam
@@ -629,7 +627,7 @@ Charlotte Jonen	3m
 Charlotte Jones	1Wap
 Charlotte Jordan	1a
 Charlotte Joséphine Sohier	3p
-Charlotte Jouvenel des Ursins	3Wǵ
+Charlotte Jouvenel des Ursins	3W
 Charlotte J. Sternberg	3p
 Charlotte Julian	1amp
 Charlotte Juul	3a
@@ -698,7 +696,7 @@ Charlotte Lanthaler	3p
 Charlotte Laurent	1a
 Charlotte Laurie	3Wcly
 Charlotte Laurier	3a
-Charlotte Lawrence	1amǴ
+Charlotte Lawrence	1am
 Charlotte Lawrenson	3p
 Charlotte Le Bon	2adǴ
 Charlotte Lederer	3E
@@ -716,7 +714,7 @@ Charlotte le Pelletier	3m
 Charlotte Leslie	1m
 Charlotte Leubuscher	3ě
 Charlotte Lewenhaupt	3p
-Charlotte Lewis	1EKaǴ
+Charlotte Lewis	1EKa
 Charlotte Leys	3EV
 Charlotte Liautier	3Eĭ
 Charlotte Lichtman	3E
@@ -789,7 +787,7 @@ Charlotte McAuliffe	3E
 Charlotte McCarthy	3W
 Charlotte McConaghy	3W
 Charlotte McDonagh	3a
-Charlotte McDonnell	3Wdmǲǳ
+Charlotte McDonnell	3Wdmǲ
 Charlotte McKenna	3E
 Charlotte McKinney	3aǴ
 Charlotte McLean	3EFjǬ
@@ -934,7 +932,7 @@ Charlotte Rabette	3W
 Charlotte Radcliffe	3EN
 Charlotte Radspieler	3a
 Charlotte Rae	2amǷ
-Charlotte Rampling	1mǴ
+Charlotte Rampling	1m
 Charlotte Randall	3W
 Charlotte Rathnov	3a
 Charlotte Raven	3W
@@ -979,7 +977,7 @@ Charlotte Sager	3s
 Charlotte Sainton-Dolby	3Om
 Charlotte Saint-Sans Levacher	3EFjǢ
 Charlotte Salomon	2Wp
-Charlotte Salt	3aǴ
+Charlotte Salt	3a
 Charlotte Samuels	3EN
 Charlotte Sanson	3d
 Charlotte Sarcander	3WĴ
@@ -1010,7 +1008,7 @@ Charlotte Selbekk	3E
 Charlotte Selina Bompas	3W
 Charlotte Serda|Charlott Serda	3Wa
 Charlotte Shane	3W
-Charlotte Sheffield	3aǴǷ
+Charlotte Sheffield	3aǴ
 Charlotte Shelby	3aǷ
 Charlotte Sider	3EV
 Charlotte Sieben	3a
@@ -1070,7 +1068,7 @@ Charlotte Thorstvedt	3acěǴ
 Charlotte Tidswell	3a
 Charlotte Tiedemann	3am
 Charlotte Timmers	3a
-Charlotte Tison	3EFjǭǯ
+Charlotte Tison	3EFj
 Charlotte Towle	3ě
 Charlotte Townsend-Gault	3W
 Charlotte Tremble	3EN
@@ -1106,7 +1104,7 @@ Charlotte Verity	3p
 Charlotte Versigny	3EP
 Charlotte Véry	3ap
 Charlotte Viall Wiser	3c
-Charlotte-Victoria	3ȏ
+Charlotte-Victoria	3Ȍ
 Charlotte Vignon	3p
 Charlotte Voake	3W
 Charlotte Voll	3EFgjǣ
@@ -1122,7 +1120,7 @@ Charlotte von Kalb	3W
 Charlotte von Kathen	3W
 Charlotte von Krogh	3p
 Charlotte von Lengefeld	3W
-Charlotte von Lieven	3ĝǹ
+Charlotte von Lieven	3ĝ
 Charlotte von Mahlsdorf	3Wmǽ
 Charlotte von Pazatka	3a
 Charlotte von Rumohr	3p
@@ -1153,7 +1151,7 @@ Charlotte Weitze	3W
 Charlotte Wells	3d
 Charlotte Wessels	2mķ
 Charlotte Westermann	3W
-Charlotte W. Hawes|Charlotte White Hawes	3Wmǵ
+Charlotte W. Hawes|Charlotte White Hawes	3Wm
 Charlotte Whitney	3W
 Charlotte Wiedemann	3W
 Charlotte Wiehe-Berény	3amn

@@ -1,5 +1,5 @@
-Roz	3ȅȆȇ
-Roza	3ȏ
+Roz	3ȂȃȄ
+Roza	3Ȍ
 Roza Abitova	3E
 Roza Abramovna Sirota	3W
 Róza Ádány	3Ĕ
@@ -25,7 +25,7 @@ Rosa Csillag|Róza Csillag	3Om
 Rozac Tanjung	3m
 Róża Czekańska-Heymanowa	3W
 Róza Czukrász	3W
-Rozada	3ȅ
+Rozada	3Ȃ
 Róża Data-Ptak|Róża Data	3ES
 Roza Dereje Bekele	3Eī
 Róza Déryné Széppataki	3OWam
@@ -77,7 +77,7 @@ Róża Kozakowska	3E
 Róża Kulicka	3cy
 Róza Laborfalvi	3a
 Roza Lallemand	3EX
-Rozalén	3WmuĒȅ
+Rozalén	3WmuĒȂ
 Rozália Acsádi	3W
 Rozália Bartos	3W
 Rozália Biró	3ě
@@ -108,7 +108,7 @@ Rozália Rekita	3a
 Rozalia Saulson	3W
 Rozalia Șoș	3E
 Rozalia Stepanova	3W
-Rozalia Sultangareeva	3Wǵ
+Rozalia Sultangareeva	3W
 Rozalia Szafraniec	3clt
 Rozália Szász	3W
 Rozalija Michaylovna Zanozina-Sjichina|Rozalia Zanozina-Shikhina	3E
@@ -123,7 +123,7 @@ Rozalija Škantar	3E
 Zalla Zarana|Rozalija Sršen	3aǷ
 Rozalija Taufferer	3W
 Rozalija Tilegenowa	3E
-Rozalina Şahievä	3Wpǵ
+Rozalina Şahievä	3Wp
 Rozalind MacPhail	3m
 Rozalin Penchev	3EV
 Roza Lipaić	3p
@@ -132,7 +132,7 @@ Rozaliya Kotovich	3a
 Rozaliya Nasretdinova	3EN
 Rozaliya Yelesheva	3cl
 Rozaliya Zelma	3d
-Rozalla	3mĒȀ
+Rozalla	3mĒ
 Rozalya Avetisyan	3E
 Rozalyn Anderson	3cy
 Roza Makagonova	3a
@@ -147,24 +147,23 @@ Róza Nagy	3ě
 Rozana Lee	3p
 Rozana Montiel	3r
 Rozana Radi	3am
-Rožanc	3ȇ
+Rožanc	3Ȅ
 Rozane M. Restello	3cy
 Caso Rozangela Justino|Rozangela Alves Justino	3ě
 Ro-Zangelo Daal	3EFǩ
 Roza Nikolova	3a
 Rozanna Gulakyan	3a
 Rozanna Purcell	3Ǵ
-Rozanne	3Ȋ
 Rozanne Gold	3o
 Rozanne Levine	3mĀ
 Rozanne Pollack	3E
 Rozanne Slik	3EĬ
 Rozanne Voorvelt	3E
-Rozanov	3ȇ
+Rozanov	3Ȅ
 Rozanov Nikolai Sergeevich	3Ĕ
 Róża Nowotarska	3p
 Roza Nozari	3W
-Różański	3ȇ
+Różański	3Ȅ
 Rōza Ogawa	3aǴ
 Roza Orynbasarova	3d
 Róża Ostrowska	3Wa
@@ -179,10 +178,9 @@ Roza Popova	3a
 Roza Qasım qızı Əsgərova	3cly
 Roza Rakhimovna Bektayeva	3Ĕ
 Roza Ratajczak	3EK
-Rozárie Haškovcová	3ǲ
 Roza Romm	3m
 Roza Rozenberg	3a
-Rosa Rymbajewa|Roza Rymbayeva	2amĀǴ
+Rosa Rymbajewa|Roza Rymbayeva	2amĀ
 Rosa Salikhova|Roza Salikhova	3EV
 Róża Schindler-Süss	3m
 Roza Schlesingerová	3a
@@ -219,8 +217,8 @@ Roz Crowley	3E
 Roz Denny	3W
 ROZE	3Đ
 Rozeane Ribeiro	3m
-Rozeanu	3ȇ
-Rozee	3Ȅ
+Rozeanu	3Ȅ
+Rozee	3ȁ
 Róże Europy	36m
 Rozel Hasanuzzaman	3E
 Rozella B. Smith	3cy
@@ -229,20 +227,20 @@ Rozel Le Gallais	3EPT
 Rozelle Gayle	3amĨ
 Rozelle Scheepers	3E
 Rozemarie Heggen	3mĀ
-Rozemarijn	3ȏ
+Rozemarijn	3Ȍ
 Rozemarijn Alderden	3E
 Rozemarijn Ammerlaan	3EĬ
 Rozemarijn Janssen	3E
-Rożen	3ȇ
+Rożen	3Ȅ
 Rozena Maart	3Wǵ
-Rozenblats	3ȇ
+Rozenblats	3Ȅ
 Rozencrantz	3m
-Rozenkwit	3Ȃ
+Rozenkwit	3ǿ
 Rozenn Illiano	3W
 Rozenn Milin	3ě
 Rozenn Talec	3Wm
-Rozentalis	3ȇ
-Rozentāls	3ȇ
+Rozentalis	3Ȅ
+Rozentāls	3Ȅ
 Roze Poze	36m
 Rozes	3m
 Rožė Sabaliauskienė	3W
@@ -251,21 +249,20 @@ Rozeta Feri	3a
 Rozeta Ferri	3a
 Rozet Hubeş	3a
 Rozetta Zhilina	3clt
-Rozette	3ȏ
-Różewicz	3ȇ
-Rozgonyi	3ȇ
+Rozette	3Ȍ
+Różewicz	3Ȅ
+Rozgonyi	3Ȅ
 Rozh	3m
 Roz Hammond	3ad
-Roz Hanby	3Ǵ
 Rozhat Shaswari	3EF
 Rozhden	3m
-Rozhdestvensky	3ȇ
-Rozhenko	3ȇ
-Roz Hernandez	3aǳ
-Rozhkov	3ȇ
-Rozhnov	3ȇ
+Rozhdestvensky	3Ȅ
+Rozhenko	3Ȅ
+Roz Hernandez	3a
+Rozhkov	3Ȅ
+Rozhnov	3Ȅ
 Roziä Mö'minevä	3ě
-Rožič	3ȇ
+Rožič	3Ȅ
 Rozi Csámpai	3p
 Rozie Curtis	3a
 Rozie Kelly	3W
@@ -276,14 +273,14 @@ Rozijane Santos Fernandes	3ckly
 Rozi Kostani	3a
 Rozi Lovas	3a
 Rozin|Meir Rozin	3p
-Rozina	3adȇ
+Rozina	3adȄ
 Rozina Ali	3Ĕ
 Rozina Cambos	3a
 Rozina Christopoulou	3m
 Rozina Pátkai	3mĀ
 Rozina Qureshi	3a
 Rozinor Razali	3d
-Roziņš	3ȇ
+Roziņš	3Ȅ
 Rozi Plain	3m
 Rozi Rejepow	3E
 Rozi  Székely	3a
@@ -294,37 +291,37 @@ Rozita Elenova	3a
 Rozita Ghaffari	3a
 Rozita Pálos	3W
 Rozita Sharafjahan	3ps
-Rozītis	3ȇ
+Rozītis	3Ȅ
 Roziya Ozod	3Wǵ
 Rozka Falešníková	3p
 Roz Kaveney	3Wǵ
 Roz Kelly	3aǷ
-Rožlapa	3ȇ
+Rožlapa	3Ȅ
 Rožle Bohinc	3E
 Rožle Krelj	3E
 Rožle Prezelj	3Eī
 Rozlyne Clarke	3m
 Rozlyn Khan	3aǴ
 Rozma Ghafouri	3EFj
-Rozman	3ȇ
+Rozman	3Ȅ
 Rozmarija Karuza	3E
 Rozmari Jorganxhi	3m
-Rožmarin	3ȇ
+Rožmarin	3Ȅ
 Roz-Mėri Starkova	3E
 Roz Nay	3W
-Rožnik	3ȇ
+Rožnik	3Ȅ
 Roz Nixon	3W
-Roznoveanu	3ȇ
+Roznoveanu	3Ȅ
 Rozonda Thomas	23am
-Rozorea	3ȇ
-Rozov	3ȇ
-Rozova	3ȇ
-Rozovsky	3ȇ
+Rozorea	3Ȅ
+Rozov	3Ȅ
+Rozova	3Ȅ
+Rozovsky	3Ȅ
 Roz Payne	3d
 Rozpor	3mċ
 Roz Razavi	3a
-Roz Ryan	3amǳǷ
-Rózsa	3ȇ
+Roz Ryan	3amǷ
+Rózsa	3Ȅ
 Rózsa Balogh	3a
 Rózsa Cseresnyés	3a
 Rózsa Dancs	3W
@@ -349,7 +346,7 @@ Rózsa Szilassy	3a
 Rózsa Tatár	3W
 Roz Savage	3E
 Rózsa Várady	3a
-Rózsavölgyi	3ȇ
+Rózsavölgyi	3Ȅ
 Roz Shafran	3ě
 Rózsi Ács	3a
 Rózsi Bacher	3p
@@ -382,16 +379,16 @@ Rozsi Varady	3m
 Rózsi Venetianer	3mĨ
 Rózsi Völcsey	3a
 Rózsi Walter	3Om
-Rozsnyay	3ȇ
+Rozsnyay	3Ȅ
 Roz Turnbull	3a
-Rozumkevych	3ȇ
+Rozumkevych	3Ȅ
 Rozwell Kid	3m
 Roz Witt	3a
-Różycki	3ȇ
+Różycki	3Ȅ
 Rozz	35m
 Rozzetta	3m
-Rozzi	3ȁ
+Rozzi	3Ǿ
 Rozzi Crane	3m
 Rozz Rezabek	3m
-Rozz Williams	3Wdmķǵ
+Rozz Williams	3Wdmķ
 Rozzzqween	3m

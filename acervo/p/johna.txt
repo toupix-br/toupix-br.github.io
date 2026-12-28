@@ -1,7 +1,7 @@
 John A. Adam	1ct
 John Aalberg	3E
 John A. Allison IV	3W
-John A. Alonzo	3adǶ
+John A. Alonzo	3ad
 John Aaron	1c
 John Aaron Bennett	1a
 John Aaron Rawlins	3ĝ
@@ -17,14 +17,14 @@ John Abbey	3a
 John Abbot	3Wcyǵ
 John Abbott	3Ea
 John Abbott King	3E
-John Abbotts	3EFǭ
+John Abbotts	3EF
 John Abe	3EFǬ
 John Abel	3r
 John Abele	3Ğ
 John Abell	32EOm
 John Abelson	3cy
 John Aber|John D. Aber	3cy
-John Abercrombie	2EWcfmuyĒĔǾǿ
+John Abercrombie	2EWcfmuyĒĔ
 John Abercromby, 5th Baron Abercromby	3cě
 John Abernethy	3cyĔ
 John Abi Chedid	3EV
@@ -49,7 +49,7 @@ John Abramson	3Ĕ
 John A. Brewin	3E
 John Abriani	3hm
 John Absolon	3p
-John Abthorpe	3EFǮ
+John Abthorpe	3EF
 John A. Buehrens	3W
 John A. Burton	3cy
 John A. Carpenter	3ě
@@ -60,7 +60,7 @@ John Achkar	3ǳ
 John Achterberg	3EFgǩ
 John A. Church	3c
 John Ackland	3E
-John Ackroyd	3EFǮ
+John Ackroyd	3EF
 John Ackworth	3W
 John A.Clausen	3ě
 John A. Clements|John Allen Clements	3Ĕ
@@ -101,7 +101,7 @@ John Adaskin	3hm
 John A. Davis	1admĞ
 John A. Day	3c
 John A. D. Cooper	3cy
-John Addenbrooke	3EFWĔǮ
+John Addenbrooke	3EFWĔ
 John Addington Symonds	2WĔěǵ
 John Addis	3W
 John Addison	2Wmē
@@ -196,7 +196,7 @@ John A. Kenney Sr.	3Ĕ
 John Åkerlund	3r
 John Akii-Bua	2Eī
 John A. Kimberly	3Ğ
-John Akinde	3EFǮ
+John Akinde	3EF
 John A. Knauss	3c
 John A. Knudsen	3p
 John Akomfrah	3d
@@ -310,7 +310,7 @@ John Alfred Fagerstrom	3cy
 John Alfred Faulkner	3ě
 John Alfred Gotch	3rě
 John Alfred Headlund	3r
-John Alfred Langford	3Wǵ
+John Alfred Langford	3W
 Jon Alfred Mjøen|John Alfred Mjøen	3cyĔ
 John Alfred Mohlte	3p
 John Alfred Nehrman	3p
@@ -338,7 +338,7 @@ John Allan Wyeth	3WpĔ
 John Allcot|John Charles Allcot	3p
 John Alldis	3hm
 John Allee	3m
-John Allen	1CEFKQWcmuĔěĪīĮǯ
+John Allen	1CEFKQWcmuĔěĪīĮ
 John Allen Ferguson	3m
 John Allen Gable	3Wě
 John Allen Giles	3ě
@@ -405,7 +405,7 @@ John MacColvin|John A. McColvin	3p
 John A. McDermid	3c
 John A. McDougall	3Ĕ
 John A. McLean	3cy
-John Amdisen	3EFǭ
+John Amdisen	3EF
 John A. Mead	3Ĕ
 John A. Menge	3cy
 John Amery	3W
@@ -441,7 +441,7 @@ John Anders Bjørkøy	3EF
 John Andersen	1EFrī
 John Anders Gaustad	3E
 John Anderskow	3p
-John Anderson|Johnny Anderson	1CEFPQWacdfgmpyĔěĪīĮǏǖǬǭǶ
+John Anderson|Johnny Anderson	1CEFPQWacdfgmpyĔěĪīĮǏǖǬǶ
 John Anderson, 1st Viscount Waverley	3ě
 John Anderson Palmer	3f
 John Anders Rise	3EF
@@ -659,7 +659,7 @@ John A. R. Scott	3EK
 Johann Georg Arsenius|John Arsenius	3p
 John Arter	3m
 John Arthur	1EFQUfǪ
-John Arthur Andrews	3Wcǵ
+John Arthur Andrews	3Wc
 J.A. Bartrum|John Arthur Bartrum	3c
 John Arthur Bayley	3W
 John Arthur Burnside	3r
@@ -764,7 +764,7 @@ Johnatan Cardoso	3BE
 Johnatan Mathis|Jonathan Mathis	3ES
 Johnatan Opoku Agyemang	3EFǩ
 John A. Tarduno	3c
-Johnathan|Johnathan Aparecido da Silva	3BEǟǮ
+Johnathan|Johnathan Aparecido da Silva	3BEǟ
 Johnathan Abram	3EĪ
 Johnathan Aitken	3E
 Johnathan Akinyemi	3E
@@ -815,12 +815,12 @@ Johnathan Wong	3Em
 John Athawes	3E
 John Athersuch	3cy
 John Atherton	3QWp
-Johnath Marlone Azevedo da Silva|Jonathan Marlone	3BEĠǈǋǍǟǯ
+Johnath Marlone Azevedo da Silva|Jonathan Marlone	3BEĠǈǋǍǟ
 John A. Thomson	3cy
 Johnathon Banks	3EU
 Johnathon Dolor Fankhauser	3cy
 Johnathon Jones	3EK
-Johnathon Schaech	2aǴǶ
+Johnathon Schaech	2aǶ
 John Atkins	2EFWĔĪĬǬ
 John Atkinson|John Atkinson II	1EFapěī
 John Atkinson-Clark	3E
@@ -838,7 +838,7 @@ John A. Tucker	3m
 John A. Tully	3ě
 John Atwell	3EP
 John Atwood	3EĪ
-John Atyeo	3EFǥǮ
+John Atyeo	3EFǥ
 John Aubrey	2Wcě
 John Audelay	3W
 John Audino	3EĪ

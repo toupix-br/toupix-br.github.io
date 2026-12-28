@@ -1,4 +1,4 @@
-Ryō	2admǲǴȃ
+Ryō	2admǲǴȀ
 Ryō Abe	3EK
 Ryo Adachi	2CEFǬǮ
 Ryō Agawa	3a
@@ -36,7 +36,7 @@ Ryo Endo	3EFWǬ
 Ryō Etō	3E
 Ryōe Tsukimura	3W
 Ryofu Karuma|Ryoff Karma	3am
-Ryo Fujii	3EFǬǯ
+Ryo Fujii	3EFǬ
 Ryo Fujimoto	3am
 Ryo Fujimura	3Wm
 Ryō Fujio	3Wm
@@ -44,12 +44,12 @@ Ryō Fujisaki	3mħ
 Ryo Fukawa	3Dam
 Ryo Fukuda	3EP
 Ryo Fukudome	2EFǬǮ
-Ryo Fukui	3mĀĨǾ
+Ryo Fukui	3mĀĨ
 Ryo Fukushima	3EFǬ
 Ryō Funazaki	3a
 Ryō Furuhata	3am
 Ryō Furuta	3E
-RYOGA	3EMȋ
+RYOGA	3EMȈ
 Ryōga Fujiwara	3EK
 Ryoga Funatsu	3a
 Ryoga Ishikawa	3am
@@ -61,16 +61,16 @@ Ryoga Masuda	3EFǬ
 Ryōga Matsumoto	3EU
 Ryoga Morimoto	3E
 Ryoga Nakanishi	3m
-Ryoga Sato	3EFǬǮ
+Ryoga Sato	3EFǬ
 Ryoga Sekihara	2EFǬǮ
 Ryōga Shigema	3E
-Ryoga Suzuki	3aǴ
+Ryoga Suzuki	3a
 Ryōga Tomiyama	3EĮ
 Ryōgen Nakauchi	3W
 Ryo Germain	2EFǬǮ
 Ryōgi Ōkouchi	3f
 Ryōgo Hirota	3ct
-Ryogo Kaburagi	3EFǬǮ
+Ryogo Kaburagi	3EFǬ
 Ryogo Kubo	3c
 Ryōgoku Kajinosuke	2E
 Ryōgoku Yūjirō	3E
@@ -100,7 +100,7 @@ Ryo Hatsuse	2EFǬ
 Ryō Hayakawa	3a
 Ryo Hayami	3a
 Ryō Hayashizaki	3EĮ
-Ryōhei	3muȋ
+Ryōhei	3muȈ
 Ryōhei Abe	3a
 Ryōhei Anai	3E
 Ryōhei Arahata	3mĨ
@@ -126,7 +126,7 @@ Ryōhei Isaka	3EĮ
 Ryōhei Isoda	3E
 Ryōhei Kakimoto	3E
 Ryōhei Kamimura	3W
-Ryohei Kamon	3EFǬǯ
+Ryohei Kamon	3EFǬ
 Ryohei Kanokogi	3E
 Ryōhei Kanzaki	3cy
 Ryōhei Kasai	3W
@@ -177,19 +177,19 @@ Ryōhei Shindō	3a
 Ryōhei Shioda	3W
 Ryōhei Shioguchi	3a
 Ryohei Shirasaki	2EFǬǮ
-Ryohei Suzuki	2CEFaǬǯ
+Ryohei Suzuki	2CEFaǬ
 Ryōhei Takahashi	3EUc
 Ryōhei Takasaki	3EFǬ
 Ryōhei Takenaka	3a
 Ryōhei Takita	3a
 Ryōhei Tamura	3EĮ
 Ryōhei Tanaka	3EĮ
-Ryohei Torigai	3EFǬǮ
+Ryohei Torigai	3EFǬ
 Ryōhei Tsukada	3m
 Ryōhei Uchida	3a
 Ryōhei Ueno	3d
 Ryohei Wakizaka	3EFǬ
-Ryohei Watanabe	3EFdǬǯ
+Ryohei Watanabe	3EFdǬ
 Ryōhei Yabunaka	3a
 Ryohei Yamamoto	33m
 Ryōhei Yamanaka	3E
@@ -224,7 +224,7 @@ Ryō Horikawa	3a
 Ryō Horikoshi	3a
 Ryō Hoshino	3W
 Ryo Hozumi	3EFǬǭ
-Ryōichi	3ȋ
+Ryōichi	3Ȉ
 Ryoichi Adachi	3EĮ
 Ryōichi Akamatsu	3Eī
 Ryoichi Arai	3cy
@@ -289,7 +289,7 @@ Ryōichi Taguchi	3EU
 Ryoichi Takahashi	3cy
 Ryōichi Takayanagi	3a
 Ryōichi Takeuchi	3a
-Ryōichi Tamagawa	3aǳ
+Ryōichi Tamagawa	3a
 Ryoichi Tamura	3EU
 Ryōichi Tanaka	3a
 Ryōichi Terashima	3m
@@ -303,7 +303,7 @@ Ryōichi Yamanaka	3E
 Ryōichi Yokota	3m
 Ryoichi Yoshida	3E
 Ryōichi Yoshiyama	3E
-Ryoi Fujiki	3EFǬǭ
+Ryoi Fujiki	3EFǬ
 Ryo Igarashi	3EFǬ
 Ryo Iida	2EFKSǬǯ
 Ryōi Kamei	3E
@@ -329,18 +329,18 @@ Ryō Iwasaki	3a
 Ryō Iwase	3a
 Ryō Iwata	3a
 Ryō Izawa	3n
-Ryoji	3Wmāȋ
+Ryoji	3WmāȈ
 Ryoji Abe	3E
 Ryoji Aikawa	3EĮ
 Ryōji Akagi	3am
 Ryōji Andō	3a
 Ryōji Arai	3EWĮĴ
-Ryoji Araki	3EFǬǭ
+Ryoji Araki	3EFǬ
 Ryōji Asabuki	3W
 Ryōji Asano	3mħ
 Ryōji Baba	3p
 Ryoji Fujiki	3E
-Ryoji Fujimori	3EFǬǯ
+Ryoji Fujimori	3EFǬ
 Ryōji Fukatani	3EĮ
 Ryoji Fukui	2EFǬǭ
 Ryoji Fukunaga	3EU
@@ -401,11 +401,11 @@ Ryoji Yamagishi	3c
 Ryoji Yamanaka	2EFǬǭ
 Ryoji Yamashita	3EFǬǭ
 Ryoji Yamazaki	3E
-Ryoji Yukutomo	3EFǬǯ
+Ryoji Yukutomo	3EFǬ
 Ryōjō Yamada	3s
 Ryōju Fukushiro	3mĀ
 Ryōju Okamura	3EĮ
-Ryōka	3ȋ
+Ryōka	3Ȉ
 Ryōka Aoi	3a
 Ryōka Chikazawa	3E
 Ryō Kadomatsu	3a
@@ -417,14 +417,13 @@ Ryōka Kazu	3a
 Ryō Kamiya	3į
 Ryō Kamomiya	3mĨ
 Ryō Kamon	3am
-Ryōkan	2Wǵ
+Ryōkan	2W
 Ryo Kanazawa	3EFǬǮ
 Ryō Kanehama	3E
 Ryōka Neya	3a
 Ryōka Nishinaga	3m
 Ryokan Kobayashi	3EĮ
 Ryōkan Koyanagi	3a
-Ryōka Orita	3ǲǴ
 Ryō Karato	3a
 Ryō Kase	3a
 Ryōka Shima	3a
@@ -447,8 +446,8 @@ Ryoka Yoshida	3a
 Ryō Kayutsuka	3E
 Ryōka Yuzuki	3a
 Ryoken Kawagishi	3Eĭ
-Ryōki	3ȋ
-Ryōkichi	3ȋ
+Ryōki	3Ȉ
+Ryōkichi	3Ȉ
 Ryokichi Inada	3Ĕ
 Ryokichi Minobe	3ě
 Ryōkichi Mukai	3s
@@ -466,7 +465,7 @@ Ryō Kikuchi	3a
 Ryōki Matsumoto	3m
 Ryoki Midoriyama	3n
 Ryōki Miyama	3a
-Ryō Kimura	3aǴ
+Ryō Kimura	3a
 Ryoki Nagae	3a
 Ryo Kiname	3E
 Ryo Kinami	3EĮ
@@ -479,11 +478,11 @@ Ryo Kitazono	3a
 Ryoki Tsutsui	3E
 Ryōki Yamaguchi	3m
 Ryō Kiyuna	3E
-Ryoko	2Eamǰȋ
+Ryoko	2EamǰȈ
 Ryōko Aikawa	3a
 Ryoko Amitani	3E
 Ryoko Aoki	3mp
-Ryōko Aoyagi	3amǴ
+Ryōko Aoyagi	3am
 Ryo Kobayashi	2EFaǬǭ
 Ryōko Chiba	3E
 Ryō Kodama	3m
@@ -523,7 +522,6 @@ Ryōko Maruyama	3mĨ
 Ryōko Masujima	3a
 Ryōko Matsui	3a
 Ryoko Matsumoto	3cy
-Ryōko Matsunaga	3Ǵ
 Ryōko Mima	3Ǵ
 Ryōko Minbu	3a
 Ryōko Mita	3W
@@ -559,7 +557,7 @@ Ryoko Sekiguchi	3Wǵ
 Ryōko Shibuya	3a
 Ryōko Shimizu	3a
 Ryōko Shindō	3W
-Ryoko Shinohara	3amȀ
+Ryoko Shinohara	3am
 Ryōko Shintani	3am
 Ryōko Shiozaki	3a
 Ryoko Shiraishi	3am
@@ -620,7 +618,7 @@ Ryokuyō Satō	3W
 Ryō Kuzuhara	3W
 Ryokyu Endo	3m
 Ryo'LEFTY'Miyata	3m
-Ryoma	3mǴȋ
+Ryoma	3mǴȈ
 Ryōma Abe	3a
 Ryoma Anraku	3E
 Ryoma Aoki	3Eī
@@ -643,7 +641,7 @@ Ryoma Ishii	3EFǬ
 Ryoma Ito	3EFǬ
 Ryō Majima	3a
 Ryōma Kaneko	3W
-Ryoma Kida	3EFǬǯ
+Ryoma Kida	3EFǬ
 Ryoma Kimata	3E
 Ryō Makimura	3W
 Ryoma Kita	3EFǬ
@@ -674,7 +672,7 @@ Ryōma Takamura	3a
 Ryoma Takayama	3a
 Ryōma Takemi	3a
 Ryoma Takeuchi	3a
-Ryōma Tamei	3aǴ
+Ryōma Tamei	3a
 Ryoma Tanaka	3E
 Ryōma Tokuda	3E
 Ryō Matsuda	2Eam
@@ -718,7 +716,6 @@ Ryō Mizuto	3a
 Ryō Mizutsuki	3Wm
 Ryō Mochizuki	3E
 Ryo Momoi	3EFǬ
-Ryo Mon	3Ǵ
 Ryo Monma	3m
 Ryō Mori	3a
 Ryō Morikawa	3cl
@@ -734,7 +731,7 @@ Ryō Naitō	3Wa
 Ryō Nakahara	3W
 Ryō Nakai	3EU
 Ryo Nakajima	3d
-Ryo Nakamura	2EFcyǬǭǯ
+Ryo Nakamura	2EFcyǬ
 Ryo Nakano	3EFǬ
 Ryo Narumi	3EK
 Ryō Narushima	3a
@@ -759,7 +756,7 @@ Ryo Nishikido	3am
 Ryō Nishimaru	3a
 Ryo Nishimura	2EWcdĮ
 Ryō Nishino	3a
-Ryo Nishio	3EFǬǯ
+Ryo Nishio	3EFǬ
 Ryo Nishitani	3EFaǬ
 Ryō Nishiyama	3a
 Ryō Nitta	3CW
@@ -774,7 +771,7 @@ Ryōnosuke Okuno	3cy
 Ryōnosuke Shimomura	3p
 Ryo Nurishi	2EFǬǭ
 Ryō Obara	3m
-Ryoo Chang-kil	3EFǬǭǮ
+Ryoo Chang-kil	3EFǬ
 Ryoo Choon-za	3E
 Ryō Oda	3cy
 Ryo Odajima	3EFǬǭ
@@ -786,7 +783,7 @@ Ryo Ohkubo	3m
 Ryo Oishi	2EFǬǭ
 Ryō Oka	3a
 Ryo Okatani	3EFǬ
-Ryo Okawara	3EFǬǭ
+Ryo Okawara	3EFǬ
 Ryo Okui	2EFǬǯ
 Ryo Okumoto	3mĨ
 Ryō Okuzawa	3EN
@@ -827,10 +824,10 @@ Ryosaku Nunoo	3p
 Ryōsaku Takayama	3p
 Ryo Sanogawa	3EĮ
 Ryō Sasaki	3EFmǬ
-Ryo Sato	2EFWaǬǯ
+Ryo Sato	2EFWaǬ
 Ryō Sayama	3a
 Ryo Segawa	3a
-Ryōsei	3ȋ
+Ryōsei	3Ȉ
 Ryōsei Aoki	3aǴ
 Ryōsei Fukuda	3f
 Ryosei Ito	3EFǬ
@@ -849,9 +846,9 @@ Ryo Senda	3EFǬ
 Ryosen Takami	3W
 Ryō Seto	3Dm
 Ryo Shibata	3E
-Ryo Shibuya	3EFǬǯ
+Ryo Shibuya	3EFǬ
 Ryo Shigaki	3CEFǬ
-Ryō Shihono	3aǴ
+Ryō Shihono	3a
 Ryo Shimazaki	3EFǬ
 Ryō Shimazu	3W
 Ryō Shimizu	3d
@@ -861,7 +858,7 @@ Ryō Shinmori	3E
 Ryō Shinoda	3a
 Ryo Shinohara	3E
 Ryo Shinzato	2EFǬǭ
-Ryo Shiohama	3EFǬǮ
+Ryo Shiohama	3EFǬ
 Ryōshi Osono	3W
 Ryō Shirai	3a
 Ryo Shirakome	3W
@@ -873,7 +870,7 @@ Ryo Song-hui	3E
 Ryō Sonoda	3mĨ
 Ryo Sugai	3E
 Ryō Sugisaki	3a
-Ryōsuke	3ȋ
+Ryōsuke	3Ȉ
 Ryōsuke Akizuki	3W
 Ryosuke Amo	2EFǬǭ
 Ryōsuke Asa	3mu
@@ -886,7 +883,7 @@ Ryōsuke Fujisawa	3EĮ
 Ryosuke Fujito	3E
 Ryosuke Fukamachi	3EĮ
 Ryōsuke Fukami	3a
-Ryosuke Fukazawa	3EFǬǯ
+Ryosuke Fukazawa	3EFǬ
 Ryōsuke Funahashi	3E
 Ryōsuke Haba	3a
 Ryōsuke Hakamaya	3EV
@@ -933,10 +930,10 @@ Ryōsuke Kanemoto	3a
 Ryosuke Kanemura	3E
 Ryōsuke Kanesaki	3d
 Ryōsuke Kanō	3W
-Ryosuke Kanzaki	3EFǬǭ
+Ryosuke Kanzaki	3EFǬ
 Ryōsuke Kataoka	3E
 Ryōsuke Katō	3a
-Ryosuke Kawaguchi	3EFǬǭ
+Ryosuke Kawaguchi	3EFǬ
 Ryōsuke Kawamura	3a
 Ryosuke Kawanabe	2EFǬǭ
 Ryosuke Kawano	2EFǬǮ
@@ -979,7 +976,7 @@ Ryosuke Nagasawa	3EFǬ
 Ryōsuke Nagata	3a
 Ryōsuke Nakamura	3d
 Ryosuke Nakanishi	3Em
-Ryosuke Nakashima	3EFǬǯ
+Ryosuke Nakashima	3EFǬ
 Ryosuke Nanjo	3EX
 Ryosuke Narita	3EFǬ
 Ryosuke Nemoto	2EFǬǮ
@@ -1002,7 +999,7 @@ Ryosuke Okuno	2CEFǬǭ
 Ryōsuke Ōnuki	3EĮ
 Ryōsuke Ōshima	3E
 Ryōsuke Ōtani	3a
-Ryosuke Otsuki	3EFǬǮ
+Ryosuke Otsuki	3EFǬ
 Ryōsuke Ozawa	3CEFǬ
 Ryosuke Sagawa	3EFgǬ
 Ryōsuke Saitō	3m
@@ -1022,11 +1019,11 @@ Ryosuke Shimizu	3E
 Ryōsuke Shimohata	3m
 Ryosuke Shindo	2EFǬǭ
 Ryosuke Shirahama	3EK
-Ryosuke Shirai	3EFǬǮ
+Ryosuke Shirai	3EFǬ
 Ryōsuke Shiramine	3W
 Ryōsuke Shōji	3EK
 Ryōsuke Shun'yō	3a
-Ryōsuke Sota	3aǴ
+Ryōsuke Sota	3a
 Ryosuke Suzuki	3a
 Ryosuke Tada	2EFǬǭ
 Ryōsuke Tajima	3a
@@ -1050,7 +1047,7 @@ Ryōsuke Yagami	3am
 Ryosuke Yagi	3EĮ
 Ryosuke Yajima	3m
 Ryosuke Yamada	2am
-Ryōsuke Yamamoto	3EaǴ
+Ryōsuke Yamamoto	3Ea
 Ryosuke Yamanaka	2EFǬǭǯ
 Ryōsuke Yatsugi	3E
 Ryōsuke Yatsuki	3W
@@ -1062,7 +1059,7 @@ Ryōta Akazawa	3a
 Ryota Aoki	2EFǬǭǯ
 Ryōta Aoyama	3a
 Ryota Arai	3EĮ
-Ryota Araki	3EFǬǭ
+Ryota Araki	3EFǬ
 Ryōta Arikawa	3a
 Ryota Arimitsu	2EFǬǮ
 Ryōta Asano	3E
@@ -1100,16 +1097,16 @@ Ryōta Honda	3a
 Ryota Horachi	3EP
 Ryota Ichihara	3EFǬ
 Ryota Igarashi	3EaĮ
-Ryota Iimuro	3EFǬǯ
+Ryota Iimuro	3EFǬ
 Ryota Imanari	3EĮ
 Ryota Inahashi	3E
-Ryota Inoue	2EFKgǬǭ
+Ryota Inoue	2EFKgǬ
 Ryota Ishibashi	3EĮ
 Ryōta Ishikawa	3EFǬ
 Ryota Ishioka	3EĮ
 Ryota Isobata	3E
 Ryota Isomura	2EFǬǯ
-Ryota Ito	2EFKĭĮǬǴ
+Ryota Ito	2EFKĭĮǬ
 Ryōta Itogawa	3E
 Ryota Iwabuchi	2EFǬǯ
 Ryōta Iwasaki	3a
@@ -1125,7 +1122,7 @@ Ryota Kaizo	3m
 Ryota Kajikawa	2EFǬǯ
 Ryō Takakura	3E
 Ryō Takamatsu	3E
-Ryota Kamihashi	3EFǬǭ
+Ryota Kamihashi	3EFǬ
 Ryota Kamino	3EFǬ
 Ryōta Kamiya	3EFaǬ
 Ryōta Kanai	3cy
@@ -1167,7 +1164,7 @@ Ryōta Koyama	3ad
 Ryota Kozuka	3m
 Ryota Kuboniwa	3EFǬ
 Ryōta Kuwahara	3a
-Ryota Kuwajima	3EFǬǮ
+Ryota Kuwajima	3EFǬ
 Ryota Maeda	3EFǬ
 Ryō Tamaki	3a
 Ryōta Masuda	3E
@@ -1213,13 +1210,13 @@ Ryota Noguchi	2EFǬǭ
 Ryōta Nomura	3E
 Ryota Ogiwara	3E
 Ryōta Ōhata	3E
-Ryota Oiwa	3EFǬǮ
+Ryota Oiwa	3EFǬ
 Ryota Okada	3EFǬǭ
 Ryōta Ōkubo	3m
 Ryōta Ōsaka	3a
 Ryōta Ōshima	2Ǭǯ
 Ryota Ozawa	3EFaǬ
-Ryotaro	3aȋ
+Ryotaro	3aȈ
 Ryōtarō Abe	3hm
 Ryōtarō Akashi	3a
 Ryotaro Akazawa	3a
@@ -1227,7 +1224,7 @@ Ryotaro Araki	2EFǬǯ
 Ryotaro Azuma	3Ĕ
 Ryōtarō Doi	3EĮ
 Ryōtarō Fujiwara	3EĮ
-Ryotaro Hiramatsu	3EFǬǭ
+Ryotaro Hiramatsu	3EFǬ
 Ryotaro Hironaga	2EFgǬ
 Ryōtarō Ide	3EĮ
 Ryotaro Ihara	3EMU
@@ -1250,7 +1247,7 @@ Ryōtarō Mori	3EĮ
 Ryōtarō Muramatsu	3d
 Ryōtarō Naka	3a
 Ryotaro Nakajima	3EFǬ
-Ryotaro Nakamura	3EFǬǯ
+Ryotaro Nakamura	3EFǬ
 Ryōtarō Nakano	3CEFǬ
 Ryōtarō Nishimura	3E
 Ryōtarō Ōkawa	3a
@@ -1291,7 +1288,7 @@ Ryōta Suemasu	3m
 Ryōta Sugawara	3E
 Ryōta Suginaga	3E
 Ryota Suzuki	2EFagīǬ
-Ryota Tagashira	3EFǬǭ
+Ryota Tagashira	3EFǬ
 Ryota Takada	3EFǬ
 Ryōta Takagi	3E
 Ryota Takahashi	2EFĪǬǯ
@@ -1304,7 +1301,7 @@ Ryota Tanabe	2EFǬǯ
 Ryōta Tanimura	3E
 Ryota Taohata	3E
 Ryo Tateishi	3EN
-Ryota Terauchi	3EFǬǮ
+Ryota Terauchi	3EFǬ
 Ryota Tomaru	3m
 Ryōta Tomogane	3ǲ
 Ryōta Tsuchiya	3a
@@ -1370,9 +1367,9 @@ Ryō Wakabayashi	3a
 Ryo Wakamiya	3a
 Ryō Wakui	3m
 Ryō Washimi	3a
-Ryo Watanabe	2EFcmĮǬǮ
+Ryo Watanabe	2EFcmĮǬ
 Ryō Watarai	3a
-Ryōya	3ȋ
+Ryōya	3Ȉ
 Ryoya Abe	3EFgǬ
 Ryō Yaginuma	3a
 Ryōya Ihara	3a
@@ -1384,7 +1381,7 @@ Ryoya Kimura	3EFgǬ
 Ryōya Kozaki	3E
 Ryoya Kurihara	3EĮ
 Ryō Yamada	3a
-Ryo Yamamoto	2EFīǬǭ
+Ryo Yamamoto	2EFīǬ
 Ryō Yamamura	3E
 Ryō Yamano	3EFǬ
 Ryo Yamashita	3EFǬǯ
@@ -1403,7 +1400,7 @@ Ryō Yasumura	3d
 Ryoya Tachibana	3EFǬ
 Ryōya Takahashi	3am
 Ryoya Tanaka	3Eǰ
-Ryoya Tanigushi|Ryoya Taniguchi	3EFǬǯ
+Ryoya Tanigushi|Ryoya Taniguchi	3EFǬ
 Ryōya Tsurumi	3EĮ
 Ryoya Ueda	3EFǬǭ
 Ryō Yawata	3a
@@ -1429,7 +1426,7 @@ Ryōyū Uchiyama	3c
 Ryō Yuzawa	3E
 Ryōzaburō Ueda	3EFaǬ
 Ryōzen	3Wpǵ
-Ryōzō	3ȋ
+Ryōzō	3Ȉ
 Ryōzō Gotō	3c
 Ryōzō Henmi	3mĨ
 Ryōzō Hiranuma	3EĮ

@@ -3,19 +3,19 @@ Rica Déus	3am
 Rica Diolan	3E
 Rica Erickson	3Wclyě
 Ricaldo Anderson	3E
-Ricaldoni	3ȁ
+Ricaldoni	3Ǿ
 Rica Leyona	3a
 Rica Maase	3EV
 Rica Maki	3m
-Rica Matsumoto|Rika Matsumoto	2amȀ
+Rica Matsumoto|Rika Matsumoto	2am
 Rican Da Menace	3Rm
 Ric and Gian	3m
 Ricangel de Leça	3EF
 Ricanstruction	3ċ
-Rica Peralejo	3amǳ
+Rica Peralejo	3am
 Rica Pereno	3m
-Ricard	3Ȇ
-Ricarda	3Ȏ
+Ricard	3ȃ
+Ricarda	3ȋ
 Ricarda Bauernfeind	3EĬ
 Ricarda Botzon	3Eī
 Ricarda Ciontos	3a
@@ -49,7 +49,7 @@ Ricard Artero	3EFǦ
 Ričardas Adamonis	3W
 Ričardas Bartkevičius	3p
 Ričardas Bartusevičius	3mu
-Ričardas Beniušis	3EFǮ
+Ričardas Beniušis	3EF
 Ričardas Biveinis	3m
 Ričardas Bukšaitis	3EF
 Ričardas Bukys	3ES
@@ -84,7 +84,7 @@ Ričardas Vaitkevičius	3ES
 Ričardas Zdančius	3CEF
 Ričardas Žitkus	3EX
 Ricarda Terschak	3WĴ
-Ricarda Walkling	3EFjǣǯ
+Ricarda Walkling	3EFjǣ
 Ricarda Wältken	3am
 Ricarda Winkelmann	3clt
 Ricarda Wyrwol	3s
@@ -115,7 +115,7 @@ Ricard de Vargas Golarons	3Wě
 Ricard Escolà i Sala	3EFǦ
 Ricard Estivill i de Llorach	3p
 Ricard Fargas	3EP
-Ricard Fernández	3EFǮ
+Ricard Fernández	3EF
 Ricard Fernàndez Villanueva	3W
 Ricard Ferrando	3EīĬ
 Ricard Ferrer i Juli	3p
@@ -133,7 +133,7 @@ Ricard Guinó Boix|Richard Guino	3ps
 Ricardia Bramley	3a
 Ricard Ibáñez	3Wcě
 Ricard Imbernon|Richard Imbernón	3CEF
-Ricardinho|Ricardo Garcia|Ricardo Cavalcante Mendes	2CFǟǧǭǮ
+Ricardinho|Ricardo Garcia|Ricardo Cavalcante Mendes	2CFǟǧǮ
 Ricardo Filipe da Silva Braga|Ricardinho	2EFǧ
 Ricardinho Andrade Alves	3BEǒ
 Ricardo Darío Blanco|Ricardinho Darío Blanco	3EFĦ
@@ -201,7 +201,7 @@ Ricardo Alberto Galleguillos Gonzalez	3cy
 Ricardo Alberto Medeiros Chaves|Ricardo Chaves	3CEFǧ
 Ricardo Alberto Ramírez	1EFĦ
 Ricardo Alberto Tau	3p
-Ricardo Albisbeascoechea Pertica	3CEFĦǯ
+Ricardo Albisbeascoechea Pertica	3CEFĦ
 Ricardo Alcántara	3Wě
 Ricardo Alcerro	3CEF
 Ricardo Aldabe	3EN
@@ -221,7 +221,7 @@ Ricardo Almeida	1Mįĳ
 Ricardo Almeida Ribeiro	1EFǧ
 Ricardo Alonso	1EFĦ
 Ricardo Alonso López	1EFǫǬ
-Ricardo Alós	3EFǠǦǮ
+Ricardo Alós	3EFǠǦ
 Ricardo Alós Sierra	3p
 Ricardo Altamirano	3EFĦǘǭ
 Ricardo Alvarado	3EFǫ
@@ -229,10 +229,10 @@ Ricardo Álvarez	1EFěĤǦǫǬ
 Ricardo Álvarez Barragán	3EU
 Ricardo Álvarez Casanova	3EFǫ
 Ricardo Álvarez Lobo	3EFĤǦ
-Ricardo Álvarez Puig	3EFǦǭ
+Ricardo Álvarez Puig	3EFǦ
 Ricardo Alventosa	3d
 Ricardo Alves|Ricardo Steinmetz Alves	1BE
-Ricardo Alves Coelho Silva|Ricardo Alves Coelho da Silva	3EFǧǯ
+Ricardo Alves Coelho Silva|Ricardo Alves Coelho da Silva	3EFǧ
 Ricardo Alves Fernandes	3BEǈ
 Ricardo Alves Júnior	1d
 Ricardo Alves Pereira	1ǟǮ
@@ -248,7 +248,7 @@ Ricardo Anderáos	3Ĳ
 Ricardo Andorinho	3EǞ
 Ricardo Andrade	3BEgm
 Ricardo André	1EFǞǧ
-Ricardo André de Pinho Sousa|Ricardo Sousa	3CEFǞǧǯ
+Ricardo André de Pinho Sousa|Ricardo Sousa	3CEFǞǧ
 Ricardo Andrés Aparicio	3EFǨ
 Ricardo Andrés Campos-Soto	3cy
 Ricardo Urzúa Rivera|Ricardo Andrés Urzúa Rivera	3E
@@ -310,12 +310,12 @@ Ricardo Bacelar	3hĨ
 Ricardo Bacha	3ĳ
 Ricardo Bada	3W
 Ricardo Báez	3E
-Ricardo Baeza Durán|Ricardo Baeza	3Wǵ
+Ricardo Baeza Durán|Ricardo Baeza	3W
 Ricardo Baeza Rodríguez	3ct
 Ricardo Baeza-Yates	3c
-Ricardo Bagadur	3EFǭ
+Ricardo Bagadur	3EF
 Ricardo Bahre	3r
-Ricardo Baiano|Ricardo Santos Lago	3Ģǯ
+Ricardo Baiano|Ricardo Santos Lago	3Ģ
 Ricardo Bak Gordon	3r
 Ricardo Balaca	3p
 Ricardo Balam Narváez	3cy
@@ -325,7 +325,7 @@ Ricardo Baldin	3Ǵ
 Ricardo Baleia Janota|Ricardo Janota	3EFgǞǧ
 Ricardo Ballestero	3mĨ
 Ricardo Bandeira	3dı
-Ricardo Bango	3CEFǠǦǯ
+Ricardo Bango	3CEFǠǦ
 Ricardo Bañuelos	3E
 Ricardo Baptista Leite	3Ĕ
 Ricardo Baranda	3a
@@ -360,7 +360,7 @@ Ricardo Belmonte-Lopes	3cky
 Ricardo Benasseni	3EĬ
 Ricardo Benavent Estivill	3hm
 Ricardo Benavent y Feliu	3Wm
-Ricardo Benjamín Salinas Pliego|Ricardo Salinas Pliego	3Ğǳ
+Ricardo Benjamín Salinas Pliego|Ricardo Salinas Pliego	3Ğ
 Ricardo Bent Wiliams	3EĮ
 Ricardo Bermejo	3EĬ
 Ricardo Berna	3gǍ
@@ -391,7 +391,7 @@ Ricardo Blat	3ı
 Ricardo Blei	3a
 Ricardo Blume	3ad
 Ricardo Boán y Callejas	3r
-Ricardo Bocanegra	3EFǫǬǯ
+Ricardo Bocanegra	3EFǫǬ
 Ricardo Bochini	2CEF
 Ricardo Bodenlle Corral	3W
 Ricardo Boettner	3c
@@ -400,7 +400,7 @@ Ricardo Boiadeiro	3BEǉ
 Ricardo Boizard	3W
 Ricardo Boléo	3W
 Ricardo Bonalume Neto	3Ĳ
-Ricardo Bonelli	3EFĦǮ
+Ricardo Bonelli	3EFĦ
 Ricardo Boneo	3ES
 Ricardo Bonilla	3a
 Ricardo Bonilla González	3ě
@@ -408,7 +408,7 @@ Ricardo Borrero Álvarez	3p
 Ricardo Botelho	3AEM
 Ricardo Bouças	3EFǧ
 Ricardo Boucher	3W
-Ricardo Souza Bóvio|Ricardo Bóvio	3BCEĠģǈǯ
+Ricardo Souza Bóvio|Ricardo Bóvio	3BCEĠģǈ
 Ricardo B. Pacifico	3cy
 Ricardo Bralo	3E
 Ricardo Brancal	3E
@@ -428,10 +428,10 @@ Ricardo Bross	3d
 Ricardo Brown	1EKU
 Ricardo Brugada y Panizo|Ricardo Brugada	3p
 Ricardo Brugnera	3cky
-Ricardo Bueno	3ġǉǌǮ
+Ricardo Bueno	3ġǉǌ
 Ricardo Bueno Fernández	3ě
 Ricardo Bueno Ituarte	3Ĕ
-Ricardo Buitrago	3EFǫǯ
+Ricardo Buitrago	3EFǫ
 Ricardo Burgos	3E
 Ricardo Burguete y Lana	3W
 Ricardo Busciglio	3EK
@@ -445,7 +445,7 @@ Ricardo Cabot	3E
 Ricardo Cabot Boix	3E
 Ricardo Cabrera	2EFǫ
 Ricardo Cabrera Martínez	3Wmǵ
-Ricardo Cadena	3CEFǫǬǭ
+Ricardo Cadena	3CEFǫǬ
 Ricardo Cadima	3EFǫ
 Ricardo Caldas	3EFǫ
 Ricardo Callado	3qwĲ
@@ -497,7 +497,7 @@ Ricardo Carrero	3EFǦ
 Ricardo Carriço	3am
 Ricardo Carugati	3CEFĦ
 Ricardo Caruncho	3W
-Ricardo Caruso Lombardi	3CEFĦǯ
+Ricardo Caruso Lombardi	3CEFĦ
 Ricardo Carvalho	1CWdĤ
 Ricardo Cassinelli	3m
 Ricardo Castagnino	3E
@@ -527,7 +527,7 @@ Ricardo Ceppas Archer	3ĳ
 Ricardo Ceratto	3m
 Ricardo Cerqueira	3BE
 Ricardo Cervera	3n
-Ricardo César Dantas da Silva	3BEǟǭ
+Ricardo César Dantas da Silva	3BEǟ
 Ricardo César Orta	3EU
 Ricardo Céspedes	3cy
 Ricardo Chacón	3E
@@ -542,8 +542,8 @@ Ricardo Charlín	3EFǦ
 Ricardo Charpentier	3EX
 Ricardo Charria Tobar	3W
 Ricardo Chavarín	3EFǫǬ
-Ricardo Chávez Soto|Ricardo Chávez	3EFǫǬǭ
-Ricardo Chávez	3aǴ
+Ricardo Chávez Soto|Ricardo Chávez	3EFǫǬ
+Ricardo Chávez	3a
 Ricardo Chávez Castañeda	3W
 Ricardo Cherini	3EFĦ
 Ricardo José Moutinho Chéu|Ricardo Chéu	3C
@@ -553,7 +553,7 @@ Ricardo Chilvers Sodjèdé	3EĬ
 Ricardo Chofa Moreno	3mu
 Ricardo Christiano Ribeiro	3ĳ
 Ricardo Christie	3ES
-Ricardo Ciciliano	3EFǫǯ
+Ricardo Ciciliano	3EFǫ
 Ricardo Cid Cañaveral	3W
 Ricardo Cierbide Martinena	3W
 Ricardo Cinalli	3p
@@ -617,7 +617,7 @@ Ricardo da Karol	3ĳ
 Ricardo Dalamaria	3AEĬ
 Ricardo Dal Farra	3m
 Ricardo Dalmau	3EK
-Ricardo Dal Moro	3aıǴ
+Ricardo Dal Moro	3aı
 Ricardo Daniel Flores	3r
 Ricardo Daniel Gutierrez	1EFǫǬ
 Ricardo Daniel Márquez	3EF
@@ -629,7 +629,7 @@ Ricardo da Silva Costa	3BE
 Ricardo da Silva Faria	3EF
 Ricardo Dávalos y Lissón	3W
 Ricardo David Montes	3Eī
-Ricardo David Páez|Ricardo Páez	3EFǘǫǯ
+Ricardo David Páez|Ricardo Páez	3EFǘǫ
 Ricardo Emanuel Dávila|Ricardo Dávila	3ad
 Ricardo de Aliaga	3m
 Ricardo de Andria|Richard of Andria	3ė
@@ -660,7 +660,7 @@ Ricardo de la Torriente	3p
 Ricardo de la Vega	3W
 Ricardo del Bufalo	3ǳ
 Ricardo de Lemos Fróes	3cky
-Ricardo Delgado	2EFUĬǧǫǭ
+Ricardo Delgado	2EFUĬǧǫ
 Ricardo D. Eliçabe	3Ĕ
 Ricardo de los Ríos	3p
 Ricardo del Real	3E
@@ -709,7 +709,7 @@ Ricardo do Pilar	3bp
 Ricardo Dorado Janeiro	3hm
 Ricardo Dort	3EP
 Ricardo dos Santos	1AEFSīǠǨ
-Ricardo dos Santos Nascimento|Ricardo Nascimento	3BEġǭ
+Ricardo dos Santos Nascimento|Ricardo Nascimento	3BEġ
 Ricardo Drubscky	3BCE
 Ricardo Duarte	3CEK
 Ricardo Duarte Rodrigues	3BEģ
@@ -749,11 +749,11 @@ Ricardo Espalter	3a
 Ricky Espinosa|Ricardo Espinosa	3Wm
 Ricardo Espinosa Osete	3a
 Ricardo Esteban Plaza	3W
-Ricardo Filipe dos Santos Esteves|Ricardo Esteves	3EFǞǧǯ
+Ricardo Filipe dos Santos Esteves|Ricardo Esteves	3EFǞǧ
 Ricardo Estrada	3EĮ
 Ricardo Estremera	3Eī
 Ricardo Fabini	3E
-Ricardo Faccio	3CEFǗǤǨǯ
+Ricardo Faccio	3CEFǗǤǨ
 Ricardo Falconi	3E
 Ricardo Falla-Sánchez	3cě
 Ricardo Farcaș	3EF
@@ -779,14 +779,14 @@ Ricardo Fernández Guardia	3W
 Ricardo Fernández Lapeyrade	3r
 Ricardo Fernández Otero	3EFǦ
 Ricardo Fernández Pérez	1EFǦ
-Ricardo Fernández Rue	3aǴ
+Ricardo Fernández Rue	3a
 Ricardo Fernández Vallespín	3r
 Ricardo Ferraço	3ĳ
 Ricardo Ferraz	3EU
 Ricardo Ferré Alemán	3Ĕ
 Ricardo Ferreira	1EFǑǧǬǭ
 Ricardo Ferreira Bento	3ck
-Ricardo Ferreira da Silva	3BEǌǟǭ
+Ricardo Ferreira da Silva	3BEǌǟ
 Ricardo Ferreira de Carvalho	3m
 Ricardo Ferreira Monteiro	3cky
 Ricardo Ferrero	3CEFgĥĦ
@@ -817,8 +817,8 @@ Ricardo Frade	3W
 Ricardo França	3BEǈǍǎ
 Ricardo Franch y Mira	3p
 Ricardo Francis	1p
-Ricardo Francisco Rojas	3CEFǫǭ
-Ricardo Franco	1adǴ
+Ricardo Francisco Rojas	3CEFǫ
+Ricardo Franco	1ad
 Ricardo Frantz	3bp
 Ricardo Frederico Rodrigues Antunes	3Cǯ
 Ricardo Freire	2EFmwĲǞǧ
@@ -864,7 +864,7 @@ Ricardo Garilleti	3cy
 Ricardo Garrido Llanos	3E
 Ricardo Gascón	3d
 Ricardo Gaspar	3ĳ
-Ricardo Gastón Díaz|Gastón Díaz	1EFĦǭ
+Ricardo Gastón Díaz|Gastón Díaz	1EFĦ
 Ricardo Gazzinelli	3cky
 Ricardo Gelpi	3Ĕ
 Ricardo Gianetti	3s
@@ -885,7 +885,7 @@ Ricardo Gomes da Silva	3EFǧ
 Ricardo Gomes de Mendonça	3E
 Ricardo Gomes Do Rego Junior	3AEV
 Ricardo Gomes Xavier|Ricardo Xavier	1BEǒ
-Ricardo Gómez	1EFadĦǬǴ
+Ricardo Gómez	1EFadĦǬ
 Ricardo Gómez Álvarez	1Wm
 Ricardo Gómez Campuzano	3p
 Ricardo Gómez Gil	1Wct
@@ -894,7 +894,7 @@ Ricardo Gomyde	3ĳ
 Ricardo Gonçalves Dias	3W
 Ricardo González|Ricardo González Fonseca	1CEFPSUagĭǫ
 Ricardo González Johnson|Ricardo González	1EN
-Ricardo González Alfonso	1Wǵ
+Ricardo González Alfonso	1W
 Ricardo González del Toro	3W
 Ricardo González-Muñoz	3cy
 Ricardo Gónzalez Reinoso	3CEFǫ
@@ -928,7 +928,7 @@ Ricardo Guevara	3EF
 Ricardo Guidi	3ĳ
 Ricardo Guilherme Dicke	3w
 Ricardo Guillén	3EK
-Ricardo Guimarães	3AEFīǧǪǯ
+Ricardo Guimarães	3AEFīǧǪ
 Ricardo Güiraldes	2Wǵ
 Ricardo Gullón	3Wǵ
 Ricardo Gurriarán	3W
@@ -1002,7 +1002,7 @@ Ricardo J. Haroun	3cy
 Ricardo Jiménez de Alba	3EFǫǬ
 Ricardo Jiménez Molina	3EFǫǬ
 Ricardo J. Malachowski Benavides	3r
-Ricardo Job Estêvão	3EFǪǯ
+Ricardo Job Estêvão	3EFǪ
 Ricardo Joel dos Santos Dias|Joel	3EFǧ
 Ricardo John	1EF
 Ricardo Jordan	1EĮ
@@ -1017,7 +1017,7 @@ Ricardo Jorge Murad	3ĳ
 Ricardo Jorge Navarro	3EF
 Ricardo Jorge Novo Nunes	3EFgǞǧ
 Ricardo Jorge Oliveira Valente	3EFǧ
-Ricardo Jorge Pires Gomes	3EFǪǮ
+Ricardo Jorge Pires Gomes	3EFǪ
 Ricardo Jorge Rodrigues Pessoa	3CEFǧ
 Ricardo Jorge Silva Araújo	3EFǧ
 Ricardo Jorge Silva Pinto Pereira|Joca	3EFǞǧ
@@ -1041,7 +1041,7 @@ Ricardo Junqueira	3d
 Ricardo Jurado	3E
 Ricardo Juste	3a
 Ricardo Kanji	3m
-Ricardo Katza	3EFǪǭ
+Ricardo Katza	3EFǪ
 Ricardo Kawada	3cky
 Ricardo Keim	3cy
 Ricardo Kergarabat	3EFĦ
@@ -1092,7 +1092,7 @@ Ricardo Leguizamón	3Ĕ
 Ricardo Leitão Pedro	3m
 Ricardo Lemvo	3m
 Ricardo León	1Wǵ
-Ricardo León Brito	3EFǦǯ
+Ricardo León Brito	3EFǦ
 Ricardo Lessa	3IwĲ
 Ricardo Levene	3ě
 Ricardo Levi	33m
@@ -1143,7 +1143,7 @@ Ricardo Luis Maldaner	3ĳ
 Ricardo Luiz	1BE
 Ricardo Luiz Chiabai	3r
 Ricardo Luna	3d
-Ricardo Lunari	3CEFĦǯ
+Ricardo Lunari	3CEFĦ
 Ricardo Lupiani	3W
 Ricardo Luría-Manzano	3cy
 Ricardo Luti	3cy
@@ -1170,9 +1170,9 @@ Ricardo Malerba	3hm
 Ricardo Maliandi	3Wf
 Ricardo Mammarella	3EFgǫ
 Ricardo Mañé	3ct
-Ricardo Mangas	3EFǞǧǭ
+Ricardo Mangas	3EFǞǧ
 Ricardo Mangue Obama Nfubea	2Ǻ
-Ricardo Mannetti	3CEFǪǯ
+Ricardo Mannetti	3CEFǪ
 Ricardo Manso	3a
 Ricardo Manuel Cardoso Martins	3EFǫ
 Ricardo Manuel da Silva Fernandes|Ricardo Manuel Fernandes	3EFǧ
@@ -1185,7 +1185,7 @@ Ricardo Margaleff	3a
 Ricardo Margarit Calvet	3EFSĥǦ
 Ricardo María Navarrete y Fos|Ricardo María Navarrete Fos	3p
 Ricardo Mariano Bijos Gomes	3Ǵ
-Ricardo Marín	3EFǫǬǮ
+Ricardo Marín	3EFǫǬ
 Ricardo Marinello	3m
 Ricardo Marinheiro	3EĬ
 Ricardo Marín i Llovet|Ricardo Marín Llovet	3p
@@ -1209,12 +1209,12 @@ Ricardo Martínez Quiroz	3EFgǫǬ
 Ricardo Martinez Rico	3ě
 Ricardo Martins	1EĬı
 Ricardo Martins Barbosa	3Ĳĳ
-Kadú|Ricardo Martins de Araújo	2FgĠǉǞǟǪǭ
+Kadú|Ricardo Martins de Araújo	2FgĠǉǞǟǪ
 Ricardo Martins Pereira	1BE
 Ricardo Martins Peres	3EFǧ
 Ricardo Massanet	3EV
 Ricardo Mathews	3EĪ
-Ricardo Matias Verón	3EFĦǯ
+Ricardo Matias Verón	3EFĦ
 Ricardo Matos	3EFPǧ
 Ricardo Matosinhos	3m
 Ricardo Maurício	3AE
@@ -1239,7 +1239,7 @@ Ricardo Menalda	3AE
 Ricardo Mendes	3BEĠ
 Ricardo Mendes Costa	3EFǞǧ
 Ricardo Mendieta	3EF
-Ricardo Mendiguren	3EFǦǮ
+Ricardo Mendiguren	3EFǦ
 Ricardo Mendoza	3aǳ
 Ricardo Menéndez	3E
 Ricardo Menéndez Salmón	3W
@@ -1250,7 +1250,7 @@ Ricardo Merlos	3E
 Ricardo Meruane	3ǳ
 Ricardo Mesa	3cy
 Ricardo Mestre	3EpĬ
-Ricardo Michel Vázquez	3EFǫǬǮ
+Ricardo Michel Vázquez	3EFǫǬ
 Ricardo Micieli Roim	3AEV
 Ricardo Mier	3EFǘǨ
 Ricardo Migliorisi	3pr
@@ -1300,7 +1300,7 @@ Ricardo Montserrat	3WĴ
 Ricardo Morais	3AEM
 Ricardo Morales	3ETm
 Ricardo M.O. Ramalho	3cy
-Ricardo Morán	2EFWadǳ
+Ricardo Morán	2EFWad
 Ricardo Moreira	3EFĦ
 Ricardo Morello	3EN
 Ricardo Morenas de Tejada	3c
@@ -1333,7 +1333,7 @@ Ricardo Nanita	3EĮ
 Ricardo Nanjari Román	3W
 Ricardo Naón	3EFĦ
 Ricardo Narciso Alonso	3cy
-Ricardo Nuno Queirós Nascimento|Ricardo Nascimento	3CEFǧǯ
+Ricardo Nuno Queirós Nascimento|Ricardo Nascimento	3CEFǧ
 Ricardo Navajas	3AEV
 Ricardo Navarrete	3ě
 Ricardo Navarro	3EFǫǬ
@@ -1348,12 +1348,12 @@ Ricardo Neves-Neves	3W
 Ricardo Nezinho	3ĳ
 Ricardo Nicolau	3ĳ
 Ricardo Nieto	3W
-Ricardo Nkosi	3EKamǴ
+Ricardo Nkosi	3EKam
 Ricardo Noblat	3Ĳ
-Ricardo Noir	3EFĥĦǘǮ
+Ricardo Noir	3EFĥĦǘ
 Ricardo Nolé	3m
 Ricardo N. Orfila	3cy
-Ricardo Nunes	3EFǧǪǭ
+Ricardo Nunes	3EFǧǪ
 Ricardo Núñez Lissarrague|Ricardo Núñez	3ad
 Ricardo Nuñez	3Wě
 Ricardo Nuno Oliveira da Rocha	3EFǧ
@@ -1387,7 +1387,7 @@ Ricardo Paganini	3E
 Ricardo Paiva	3C
 Ricardo Palacios	3ad
 Ricardo Pallares	3W
-Ricardo Palma	2EFWěĦǵ
+Ricardo Palma	2EFWěĦ
 Ricardo Palmás	3W
 Ricardo Palmerín	3m
 Ricardo Panay	3EU
@@ -1416,17 +1416,17 @@ Ricardo Penella Arias	3EFǠǦǭ
 Ricardo Pepe	3EFĦ
 Ricardo Pepi	2EFǮ
 Ricardo Peralta y Fabi	3ĕ
-Ricardo Perdomo	3CEFǘǨǯ
+Ricardo Perdomo	3CEFǘǨ
 Ricardo Pereira	1EFaǞǴ
 Ricardo Pereira Machado	3ĳ
 Ricardo Pereira Rodrigues da Costa	3cy
 Ricardo Perera	3mĨ
 Ricardo Peres	3CmĨ
 Ricardo Pereyra	3EFĦ
-Ricardo Pérez	1EFUĦǘǫǬǴ
+Ricardo Pérez	1EFUĦǘǫǬ
 Ricardo Pérez Alcala	3p
 Ricardo Pérez-de la Fuente	3cy
-Ricardo Pérez de Zabalza Goytre	3EFǛǦǯ
+Ricardo Pérez de Zabalza Goytre	3EFǛǦ
 Ricardo Pérez Godoy	3ĝǽ
 Ricardo Pérez-Marco	3ct
 Ricardo Pérez Montfort	3Wě
@@ -1436,7 +1436,7 @@ Ricardo Perini De Aviz	3AEV
 Ricardo Perrone	3E
 Ricardo Pesqueira	3E
 Ricardo Petraglia	3ı
-Ricardo Phillips	1EFǫǯ
+Ricardo Phillips	1EFǫ
 Ricardo Piccinini	3EFgǫ
 Ricardo Pichetta	3EĬ
 Ricardo Pierre	1EK
@@ -1485,7 +1485,7 @@ Ricardo Rada	3ĝ
 Ricardo Rafael de Oliveira Torres	3BEǊ
 Ricardo Rafael Sandoval	3EU
 Ricardo Ragendorfer	3W
-Ricardo Raimundo Nogueira	3Wǵ
+Ricardo Raimundo Nogueira	3W
 Ricardo Raineri	3ě
 Ricardo Ramina	3ckĔ
 Ricardo Ramírez-Chaparro	3cy
@@ -1512,7 +1512,7 @@ Ricardo Ribas	3Eī
 Ricardo Ribeiro	1Em
 Ricardo Ribeiro de Lima	3BE
 Ricardo Ribeiro do Espírito Santo Silva	3ETWěĭ
-Ricardo Ribeiro Fernandes	3EFǞǧǯ
+Ricardo Ribeiro Fernandes	3EFǞǧ
 Ricardo Ribeiro Rodrigues	1cy
 Ricardo Richon Brunet	3p
 Ricardo Richter	3a
@@ -1543,7 +1543,7 @@ Ricardo Rodríguez|Ricardo Rodríguez de la Vega	1CTmĮǦǰ
 Ricardo Rodríguez Álvarez	1EFĥǦ
 Ricardo Rodríguez Brey	3ps
 Ricardo Rodríguez-Estrella	3cy
-Ricardo Rodríguez Gil Carcedo	3EFǦǯ
+Ricardo Rodríguez Gil Carcedo	3EFǦ
 Ricardo Rodríguez Marengo	3CEFĦ
 Ricardo Rodríguez Palacios	3m
 Ricardo Rodríguez Saá	3Ĕ
@@ -1570,11 +1570,10 @@ Ricardo Rudy	3E
 Ricardo Ruiz	1am
 Ricardo Russo Siewert	3cy
 Ricardo Rusticucci	3E
-Ricardo Ryller	3ǯ
 Ricardo Sabadie	3Wm
 Ricardo Sáenz de la Paz	3EĮ
 Ricardo Saenz Hayes	3W
-Ricardo Salampessy	3CEFǬǭ
+Ricardo Salampessy	3CEFǬ
 Ricardo Salaro Neto	3ĳ
 Ricardo Salas	3E
 Ricardo Salazar	3EĬ
@@ -1588,7 +1587,7 @@ Ricardo Sanabria Acuña|Ricardo Sanabria	3CEFǫ
 Ricardo Sánchez Alarcón|Ricardo Sánchez	3E
 Ricardo Sánchez	1EFWmĮǫǬ
 Ricardo Sánchez Candelas	3W
-Ricardo Sánchez Madrigal	3Wǵ
+Ricardo Sánchez Madrigal	3W
 Ricardo Sánchez Martín	1c
 Ricardo Sánchez Oroza	3r
 Ricardo Sánchez Rivas	3W
@@ -1603,15 +1602,15 @@ Ricardo Santander	3m
 Ricardo Santander Batalla	3Ws
 Ricardo Santiago	1E
 Ricardo Santonja	3s
-Ricardo Santos	1Fĭǧǭ
+Ricardo Santos	1Fĭǧ
 Ricardo Sanz	3mp
 Ricardo Sanz García	3W
 Ricardo Sanzol Goñi	3CEFgǦ
 Ricardo Sá Pinto	2CEFǞǧǮ
-Ricardo Saprissa	3CEFTǦǫǭ
+Ricardo Saprissa	3CEFTǦǫ
 Ricardo Sardui	3EĬ
 Ricardo Saro	3p
-Ricardo Saúl Monreal	3EFǫǬǮ
+Ricardo Saúl Monreal	3EFǫǬ
 Ricardo Scheffler	3ES
 Ricardo Schlachter	3AET
 Ricardo Schnetzer	3ı
@@ -1629,7 +1628,7 @@ Ricardo Senn	3EĬ
 Ricardo Sepúlveda	3CEFǫ
 Ricardo Sepúlveda y Planter|Ricardo Sepúlveda	3W
 Ricardo Serafim	3AEV
-Ricardo Serna	3CEFWĥǠǦǭ
+Ricardo Serna	3CEFWĥǠǦ
 Ricardo Serrador Santés	3ĝ
 Ricardo Serrano	3CEĬ
 Ricardo Serrano Camisón	3Eī
@@ -1652,7 +1651,7 @@ Ricardo Skeete	3E
 Ricardo Skippers	3EFǪ
 Ricardo Smits	3EFǩ
 Ricardo Soares	3CEFǧ
-Ricardo Soares Florêncio	3BEģǈǋǎǟǭ
+Ricardo Soares Florêncio	3BEģǈǋǎǟ
 Ricardo Soares Pimenta	3cy
 Ricardo Solans	3a
 Ricardo Solari	3ě
@@ -1768,7 +1767,7 @@ Ricardo Valerdi	3c
 Ricardo Valero	3W
 Ricardo Valiente	3E
 Ricardo Valinotti	3EF
-Ricardo Valter da Costa	3BEǯ
+Ricardo Valter da Costa	3BE
 Ricardo van den Bos	3EU
 Ricardo van der Ende	3EP
 Ricardo van der Velde	3EĬ
@@ -1808,7 +1807,7 @@ Ricardo Vidal Rodríguez	3EP
 Ricardo Viegas	3EFǧ
 Ricardo Vieira	3mĨ
 Ricardo Viera	3EFpǨ
-Ricardo Vilana	3BEǯ
+Ricardo Vilana	3BE
 Ricardo Vilar	3BEgǟ
 Ricardo Vilas	3m
 Ricardo Vilca	3m
@@ -1821,7 +1820,7 @@ Ricardo Villagrán	3p
 Ricardo Villalba	3c
 Ricardo Villalba Rubio	3ĝ
 Ricardo Villalobos|Ricardo Villalobos Ortiz	3DEFmǫǬ
-Ricardo Villar	3BEFĦǯ
+Ricardo Villar	3BEFĦ
 Ricardo Villarán	3Wd
 Ricardo Villarraga	3EFǫ
 Ricardo Villarroel	3EK
@@ -1855,7 +1854,7 @@ Ricardo Yrarrázaval	3p
 Ricardo Zabell	3E
 Ricardo Zacarías	3EFǬ
 Ricardo Zamacois	3am
-Ricardo Zambelli	3ıǴ
+Ricardo Zambelli	3ı
 Ricardo Zamora	2CaĤĥ
 Ricardo Zamora de Grassa	3EFagǛǦ
 Ricardo Zampieri	3ĳ
@@ -1865,7 +1864,7 @@ Ricardo Zariquiey Cenarro	3Ecy
 Ricardo Zatelli	3EFĦǘ
 Ricardo Zegarra	3EFǫ
 Ricardo Zelarayán	3W
-Ricardo Zielinski	3CEFĦǯ
+Ricardo Zielinski	3CEFĦ
 Ricardo Zinn	3ě
 Ricardo Zirahuen Ortega	3cy
 Ricardo Zoco Lampreabe	3hm
@@ -1894,7 +1893,7 @@ Ricard Ruíz Garzón	3W
 Ricard Sala|Ricard Sala i Olivella	3s
 Ricard Sales	3a
 Ricard Salvat|Ricard Salvat i Ferré	3W
-Ricard Sánchez	3EFǦǭ
+Ricard Sánchez	3EFǦ
 Ricard Sanmartín Bargues	3Wǵ
 Ričards Birziņš	3E
 Ricards Bolotniks	3EU

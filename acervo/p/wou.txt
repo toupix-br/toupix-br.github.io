@@ -4,13 +4,13 @@ Wouly de Bie	3E
 The Wounded	3m
 The Wounded Tone	3m
 Woungly-Massaga	3W
-Wout	3ȏ
+Wout	3Ȍ
 Wout Alleman	3EĬ
 Wout Asselman	3EF
 Wout Bastiaens	3EF
 Wout Brama	2EFǩǯ
 Wout Bru	3o
-Wout Buitenweg	3EFǩǮ
+Wout Buitenweg	3EFǩ
 Wout Coomans	3EF
 Wout De Buyser	3EF
 Wout De Paepe	3EK
@@ -35,7 +35,7 @@ Wouter Brouwer	3E
 Wouter Bruneel	3a
 Wouter Brus	3Eī
 Wouter B. Teeuw|Wouter Teeuw	3c
-Wouter Burger	3EFǩǯ
+Wouter Burger	3EFǩ
 Wouter Claes	3E
 Wouter Colpaert	3cy
 Wouter Cool	3Wĝ
@@ -105,7 +105,7 @@ Wouter Lenaerts	3hmĨ
 Wouter Leten	3EĬ
 Wouter Lutkie	3W
 Wouter Macare	3mħ
-Wouter Marinus	3EFǩǯ
+Wouter Marinus	3EFǩ
 Wouter Marx	3E
 Wouter Mol|Woutherus Mol	3EpĬ
 Wouter Molenaar	3ct
@@ -120,13 +120,13 @@ Wouter Planteijdt	3mu
 Wouter Prins	3EFǩ
 Wouter Raeymaekers	3E
 Wouter Rosegaar	3EP
-Wouters	3ȉ
+Wouters	3Ȇ
 Wouter Sars	3E
 Wouter Scheelen	3EF
 Wouter Schievink	3Ĕ
 Wouter Schouten	3WĔ
 Wouter Schram|Wout Schram	3p
-Wouterse	3ȉ
+Wouterse	3Ȇ
 Wouter Segers	3EĬ
 Wouter Sidonius van Erp	3p
 Wouter Snoei	3m
@@ -136,12 +136,12 @@ Wouter Spoelman	3EX
 Wouter Stips	3p
 Wouter Sybrand van de Erve	3r
 Wouter Sybrandy	3EĬ
-Woutersz	3ȉ
+Woutersz	3Ȇ
 Wouter ten Haaf	3W
 Wouter Ter Maat	3EV
 Wouter Toledo	3E
 Wouter Toussaint	3EĬ
-Wouterus	3ȏ
+Wouterus	3Ȍ
 Wouterus de Nooy	3p
 Wouterus Verschuur	3p
 Wouter Vaes	3E
@@ -178,7 +178,7 @@ Wouter Verhelst	3EV
 Wouter Verhesen	3cy
 Wouter Verschuur|Wouter Verschuur jr.	3p
 Wouter Verstraaten	3EFǩ
-Wouter Vrancken	3CEFǯ
+Wouter Vrancken	3CEF
 Wouter Wessels	3m
 Wouter Weylandt	2EĬ
 Wouter Wildschut	3E
@@ -192,7 +192,7 @@ Wout Gooris	3mĀĨ
 Wout Heinen	3EFǩ
 Wouthera Hoolboom|Jolanda Hoolboom	3EK
 Wout Hoeboer	3p
-Wout Holverda	3EFǩǮ
+Wout Holverda	3EFǩ
 Wout-Jan van der Schans	3E
 Wout Kapers	3EF
 Wout Leemans	3EK
@@ -230,4 +230,4 @@ Wout Wijsmans	3EV
 Wout Wilgenburg	3s
 Wout Woltz	3W
 Wout Zijlstra	3E
-Wouwerman	3Ȃ
+Wouwerman	3ǿ

@@ -42,7 +42,7 @@ Karl Haldorsen	3p
 Karl Hall	1EF
 Karl Haller von Hallerstein|Carl Haller von Hallerstein	3cr
 Karl Hällström	3hm
-Karl Halvor Teigen	3Wěǵ
+Karl Halvor Teigen	3Wě
 Karlha Magliocco	3EU
 Karl Hamann	3c
 Karl Hammann	3E
@@ -175,7 +175,7 @@ Karl Heine-Borsum	3Wp
 Karl Heinl	3W
 Karl Heinlein	3CEF
 K. Heino|Karl Heino	3W
-Karl-Heinrich	3ȏ
+Karl-Heinrich	3Ȍ
 Karl Heinrich Aster	3W
 Karl Heinrich August Burow|Karl Heinrich Burow	3Ĕ
 Karl Heinrich August Rätzsch	3W
@@ -284,7 +284,7 @@ Karl Heinrich Wilhelm Pochhammer	3W
 Karl Heinrich Wilhelm Stockmeyer	3bps
 Karl Heinrich Wörner	3hm
 Karl Heinrik Melle	3Ĕ
-Karl Heinz	1rȏ
+Karl Heinz	1rȌ
 Karl Heinz Abshagen	3W
 Karl-Heinz Ach	3EFgǣ
 Karl-Heinz Adler	3ps
@@ -384,7 +384,7 @@ Karl-Heinz Edler	3EFǣ
 Karlheinz Effenberger	3p
 Karl-Heinz Egger	3E
 Karl-Heinz Emig	3CEFǣ
-Karl Heinzen	3Wǵ
+Karl Heinzen	3W
 Karl Heinz Engelin	3s
 Karl-Heinz Engert	3p
 Karl Heinz Englet	3E
@@ -432,7 +432,7 @@ Karl-Heinz Gottmann	3W
 Karl Heinz Götze	3W
 Karl-Heinz Graf	3EK
 Karl-Heinz Graf von Rothenburg	3W
-Karl-Heinz Granitza	3EFǣǮ
+Karl-Heinz Granitza	3EFǣ
 Karlheinz Greiner	3EFǣ
 Karl-Heinz Grewe	3a
 Karl-Heinz Grindler	3EF
@@ -663,7 +663,7 @@ Karl-Heinz Peter	3EĬ
 Karl-Heinz Peters	3a
 Karl-Heinz Petzinka	3r
 Karl Heinz Pfeffer	3ě
-Karlheinz Pflipsen	3EFǣǯ
+Karlheinz Pflipsen	3EFǣ
 Karl-Heinz Pick	3mĨ
 Karlheinz Pilcz	3p
 Karl-Heinz Podzielny	3EX
@@ -782,7 +782,7 @@ Karlheinz Tafel	3a
 Karl Heinz Taubert	3mĨ
 Karl-Heinz Tekath	3W
 Karl-Heinz Thiele	3c
-Karl-Heinz Thielen	3EFǣǮ
+Karl-Heinz Thielen	3EFǣ
 Karl-Heinz Thiemann	3Om
 Karl-Heinz Thomas	3Oam
 Karl-Heinz Thun	3E
@@ -864,7 +864,7 @@ Karl Hellgren	3a
 Karl Helling	3EX
 Karl Hellmer	3am
 Karl Helm	3Oafm
-Karl Helmerding|Carl Helmerding	3Waǳ
+Karl Helmerding|Carl Helmerding	3Wa
 Karl Helmersson	3E
 Karl Helmut Bayer	3r
 Karl Helmut Dammas	3Wm
@@ -1021,7 +1021,7 @@ Karl Hoff	3Wp
 Karl Hoffacker	3r
 Karl Hofferbert	3r
 Karl Höffkes	3d
-Karl Hoffman|Karl Hoffmann	3aǴ
+Karl Hoffman|Karl Hoffmann	3a
 Karl Hoffmann	1EFSWcfpryĔǣ
 Karl Hoffmeister	3W
 Karl Hofius	3c
@@ -1046,7 +1046,7 @@ Karl Holländer	3EX
 Karl Holleck-Weithmann	3Wp
 Karl Höller	32hmē
 Karl Holm	3W
-Karl Holmberg	3EFǯ
+Karl Holmberg	3EF
 Karl Holmström	3E
 Karl Holstein	3p
 Karl Holter	3Wa
@@ -1109,7 +1109,7 @@ Karl Hüller	3cry
 Karl Hüllweck	3W
 Karl Hult	3cy
 Karl Hultström	3s
-Karl Humenberger	3CEFǯ
+Karl Humenberger	3CEF
 Karl Hummel	2cmuy
 Karl Hupfer	3r
 Karl Hurm	3p

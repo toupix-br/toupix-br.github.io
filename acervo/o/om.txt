@@ -19,19 +19,19 @@ Omagh	3f
 O Mágico|The Illusionist	2f
 O Mágico de Oz|The Wizard of Oz	3Sd
 O Magnata	3bfă
-O Magnífico Matador|The Magnificent Matador	3fƌ
+O Magnífico Matador|The Magnificent Matador	3f
 O Mago|The Magus|The Magician	2Sdlę
-O Mago de Bagdad|The Wizard of Baghdad	3fĊƌ
+O Mago de Bagdad|The Wizard of Baghdad	3fĊ
 Omaha	3f
 Omaha Daily Bee	3J
 Omaha hold 'em	2jk
 Omaha Star	3J
-The Omaha Trail	3fčƌ
+The Omaha Trail	3fč
 Omaha World-Herald	3J
 O Maidens in Your Savage Season	3M
 O Maior|The One and Only	3fĀĂĊ
 O Maior Amor do Mundo|The Greatest Love of All	3fă
-O Maior Troféu	3Ƅ
+O Maior Troféu	3ſ
 O Maior Vendedor do Mundo|The Greatest Salesman in the World	3l
 Oma Irama Penasaran	3fĂ
 Omairi desu yo	3M
@@ -47,7 +47,7 @@ O Mal de Antíoco|Antiochus and Stratonice	3q
 Omale	3Ě
 Om Allah	3fĄ
 O'Malley	3p
-O'Malley of the Mounted	2fčƌ
+O'Malley of the Mounted	2fč
 O Mallige	3fā
 O mal menor|The Lesser Evil	3lę
 Omamamia	3fĄĊ
@@ -71,7 +71,7 @@ O Mapa dos Desejos|The Map of Longing	3Sr
 O mapa e o território|The Map and the Territory	3l
 Omar	2SfprĄđ
 Omar 2000	3fă
-Omar Ben Salaad	3ƥ
+Omar Ben Salaad	3Ɵ
 O Mar da Tranquilidade|The Silent Sea	2NSrĕ
 O Mar dos Sargaços|Wide Sargasso Sea	3fā
 Omar El-azrak	3Ą
@@ -86,7 +86,7 @@ O Marido Virgem	3bfĂĊ
 O Marinheiro que Perdeu as Graças do Mar|The Sailor Who Fell from Grace with the Sea	3l
 Omar Khaiyyam	3f
 Omar Khalid Gutaale	3v
-Omar Khayyam	3fƌ
+Omar Khayyam	3f
 Omar m'a tuer|Omar Killed Me	2fĄ
 O Marne em Chennevières|The Marne at Chennevières	3q
 O mar, o amor e a morte|Last Gleaming	3Ā
@@ -95,12 +95,12 @@ Omar & Salma	3fă
 Omar & Salma 2	3fă
 Omar & Salma 3	3fĄĊ
 Omar Shamshoon	3ep
-Omar Sharif on Bridge	3gjƏ
+Omar Sharif on Bridge	3gjƊ
 Omar's Journey	3fĀ
 Omar Sullivan	3p
-O Martelo de Thor|The Hammer of Thor	3lęƒ
+O Martelo de Thor|The Hammer of Thor	3lęƍ
 O Martelo de Vulcano	3bfă
-Omar the Tentmaker	3fƌ
+Omar the Tentmaker	3fƇ
 O Martírio de São Erasmo|The Martyrdom of Saint Erasmus	3q
 O Martírio de São Mateus|The Martyrdom of Saint Matthew	2q
 Omar White	3p
@@ -111,7 +111,7 @@ Oma Skat	3jk
 O Massacre de Paris|The Massacre at Paris	3l
 O Massacre de Quios|The Massacre at Chios	2q
 O massacre em Guernica|Guernica	3fĄČ
-O Matador|The Gunfighter	2fĄěƌ
+O Matador|The Gunfighter	2fĄěƇ
 O Matrimônio do Paraíso e o Inferno|The Marriage of Heaven and Hell	2l
 O-Matrix	3P
 Ōma Yamisaka	3e
@@ -120,7 +120,7 @@ Omba Mokomba	3Sr
 Ombattane Dikku	3f
 Om Bheem Bush	3f
 Ombline	3fĄ
-Hombre|ombre	2fjklčďƌ
+Hombre|ombre	2fjklčďƇ
 Ombre	3fĄ
 Ombre et lumière	3f
 Shadows and Light|Ombres et lumières	3f
@@ -134,13 +134,13 @@ Omdurman	3J
 O mea cella	3l
 O Mecanismo|The Mechanism	3NSrĉ
 Ome Cor	3Ċ
-O Médico e o Monstro|Dr. Jekyll and Mr. Hyde	2sďƌ
+O Médico e o Monstro|Dr. Jekyll and Mr. Hyde	2sďƇ
 O Medo|The Fear	3ftāđ
 O Medo à Liberdade|Escape from Freedom	2l
 O Medo em Si|Fear Itself	3fĄ
 O Medroso	3fĊ
 Omega 3	3Ą
-Omega Agent	3gjƏ
+Omega Agent	3gjƊ
 Omega Boost	3gjĜ
 The Omega Code	3fā
 The Omega Connection	3fĀĂ
@@ -148,22 +148,21 @@ Omega Cop	3fsāċ
 Omega Doom	3fsāċ
 The Omega Factor	3Sr
 Omega Fighter	3gj
-Omega Five	3gjƏ
+Omega Five	3gjƊ
 Omega Force One	3gj
 Omega Labyrinth	3gjĜ
-Omega Labyrinth Life	3gjĜƎƏ
+Omega Labyrinth Life	3gjĜƉƊ
 Omega Labyrinth Z	3gjĜ
 The Omega Man	2esĂċď
 Omega Minor	3l
-Omega molecule	3Ƣ
 Omega, Omega	3Ą
 The Omega Point	3Ě
 Omega Point	3Ě
-Omega Quintet	3gjĜĠƏ
+Omega Quintet	3gjĜĠƊ
 Omega Race	3gjġ
 Ômega Vermelho|Omega Red	3e
-The Omega Stone	3gjƏƑ
-Omega Strikers	3gjĜƏƐ
+The Omega Stone	3gjƊƌ
+Omega Strikers	3gjĜƊƋ
 Omega Supreme	3e
 Omega Syndrome	3fĀċ
 Omega: The Invisible Planet	3gjĠ
@@ -179,16 +178,16 @@ O Melhor Está por Vir|The Best Is Yet to Come	3fĄĊ
 O Melhor Lugar da Terra|The Great Seduction	3fĊ
 O Melhor Verão das Nossas Vidas|The Best Summer of Our Lives	3bf
 The Omen	2Ăăćđ
-Omen	1SflrtăđĚſƀ
+Omen	1SflrtăđĚŽž
 Omena putoaa...	3Ċď
 Omen III: The Final Conflict	2ftĀ
 O Menino|The Boy	3q
 O Menino Arco-Íris	3bf
 O menino azul|The Blue Boy	2q
 O Menino Biônico|Jetter Mars	3Sad
-O Menino da Porteira	2bfĂăƃ
+O Menino da Porteira	2bfĂă
 O menino e a lua|The Little Boy and the Moon	3l
-O Menino e a OnçaItaly|Zebra in the Kitchen	3fƌ
+O Menino e a OnçaItaly|Zebra in the Kitchen	3f
 O Menino e o Vento	3f
 O Menino Grapiúna	3l
 O Menino Maluquinho	2Sdlĉ
@@ -198,9 +197,9 @@ O Menino Que Matou Meus Pais|The Boy Who Killed My Parents	3f
 O menir de ouro	3l
 Omen IV: The Awakening	2ftā
 The Omen Machine	3lę
-Omen of Sorrow	3gjĜĝƎƏ
+Omen of Sorrow	3gjĜĝƉƊ
 O Mensageiro|The Postman|The Go-Between	2sĂċď
-Omensight	3gjĠƎƏ
+Omensight	3gjĠƉƊ
 O Mentalista|The Mentalist	1Ē
 Omenter	3e
 O Mentiroso	3bĀ
@@ -217,8 +216,8 @@ Omer Pacha	3Sr
 Omerpaša Latas	3l
 Omerta	2SfgjrĄđ
 Omerta 6/12	3fċď
-Omertà ~Chinmoku no Okite~	3gjƏ
-Omerta – City of Gangsters	3gjƏ
+Omertà ~Chinmoku no Okite~	3gjƊ
+Omerta – City of Gangsters	3gjƊ
 Ömer the Tourist	3f
 Ömer the Tourist in Germany	3fĊ
 Ömer the Tourist in Star Trek	3fsĂ
@@ -233,18 +232,17 @@ O Mestre e Margarida|The Master and Margarita	1Slr
 Ömet	3J
 OMeta	3P
 Om ett hjärta	3Sr
-O Meu Amigo é Ninja|Checkered Ninja	3fƍ
+O Meu Amigo é Ninja|Checkered Ninja	3fƈ
 O meu amigo Mike ao trabalho	3fă
-O Meu Amor	3ŷ
+O Meu Amor	3ŵ
 O Meu Caso|My Case	3fĀ
-O Meu Coração não Tem Cor	3ž
 O Meu Guarda-Costas|My Bodyguard	3fĀ
 O Meu Marido Dorme no Congelador|My Husband is Sleeping in the Freezer	3l
 O meu marido esta a negar	3f
 O Meu Pé de Laranja Lima	3hr
-O Meu Vizinho Totoro|My Neighbor Totoro	1Sadfƍ
+O Meu Vizinho Totoro|My Neighbor Totoro	1Sadfƈ
 Omfak	3v
-OMG	2făĎƀ
+OMG	2făĎž
 OMG 2 – Oh My God! 2	3f
 OMG, I'm a Robot!	3fĄĊċ
 OMG! Jedward's Dream Factory	3Sr
@@ -254,7 +252,7 @@ OMG! Oh My Girl	3f
 OMG – Oh My God!	3fĄ
 OMG... We're in a Horror Movie!!!	3Ą
 OMG, Your Honour	3Sr
-OMG-Z	3gjĜƎƏ
+OMG-Z	3gjĜƉƊ
 Omi	2epv
 Omiai Kekkon	3Srĕ
 Omicidio	3gją
@@ -263,10 +261,10 @@ Omicidio per appuntamento	3f
 Omicron	3fsĊ
 Omid	3ā
 The Omid Djalili Show	3Sr
-O mie	2ƀ
+O mie	2ž
 Ōmi Fudoki	3l
-Omikron: The Nomad Soul|The Nomad Soul	2gjĝğĠƏƑ
-O Milagre de Anne Sullivan|The Miracle Worker	2fƌ
+Omikron: The Nomad Soul|The Nomad Soul	2gjĝğĠƊƌ
+O Milagre de Anne Sullivan|The Miracle Worker	2fƇ
 O Milagre de Santa Luzia	3bfă
 O Milagre dos Pássaros	3lĘ
 Milagre: O Poder da Fé|O Milagre - O Poder da Fé	3bfĂ
@@ -274,9 +272,9 @@ O Milagre Segundo Salomé|The Miracle According to Salomé	3fă
 Omimangshito	3f
 Ōmime	3e
 Ōmi meisho zue	3l
-O Mimi San	3fƌ
+O Mimi San	3f
 O Minho	3J
-Ominous Horizons: A Paladin's Calling	3gjğƏƑ
+Ominous Horizons: A Paladin's Calling	3gjğƊƌ
 The Ominous Parallels	3l
 Omishi Magical Theater: Risky Safety	3M
 The Omission	3fĄ
@@ -332,11 +330,11 @@ Om Namah Shivay	2SrĄ
 Om Namo	3l
 Om Namo Venkatesaya	3fĄ
 Omni	2JĚĥ
-Omnibots	3Ƥ
-Omnibus	2JSgjqrƏ
+Omnibots	3ƞ
+Omnibus	2JSgjqrƊ
 Omnibus of Science Fiction	3Ě
 The Omnibus of Time	3Ě
-Omnicon	3Ƥ
+Omnicon	3ƞ
 Omnicron Conspiracy	3gj
 O mnie sie nie martw	3Sr
 Omniknight	3v
@@ -344,7 +342,7 @@ Omnilingual	3lĚ
 Omni Loop	3fs
 Omni-Man	3e
 OmniMark	3P
-Omni-Play Basketball	3gjƐ
+Omni-Play Basketball	3gjƋ
 Omni-Play Horse Racing	3gj
 Omnipotent Government	3l
 Omnipresent	3fĄ
@@ -355,9 +353,9 @@ The Prophet: Omniscient Reader|Omniscient Reader: The Prophecy	3f
 Omnivore	3Sr
 Omnivores|Omnívoros	3fĄđ
 An Omnivorous Family's Dilemma	3Ą
-Omno	3gjĜƎƏƑ
+Omno	3gjĜƉƊƌ
 Om Nom	3v
-Om Nom: Run	3gjƎ
+Om Nom: Run	3gjƉ
 Om Nom Stories	3Sr
 OMNSS	3ep
 Omochabako Kakumei	3M
@@ -367,19 +365,19 @@ Omo Elemosho	3fĄ
 Omo Ghetto	3fĄĊ
 Omo Ghetto: The Saga	3fĊċ
 Omoharu Nakanaka	3e
-Omoi	3eſ
-Omoide	3Ɔ
+Omoi	3e
+Omoide	3Ɓ
 Omoide Konpeitō	3M
-Omoide ni Kawaru Kimi: Memories Off	3gjąĜƏ
-Omoide no Marnie|When Marnie Was There	2Sadfƍ
+Omoide ni Kawaru Kimi: Memories Off	3gjąĜƊ
+Omoide no Marnie|When Marnie Was There	2Sadfƈ
 Omoide Shashin	3f
 Omoide Zukuri	3Srĕ
 Omoikkiri Detective Team Hardgumi	3Srĕ
 O Moinho|The Mill	3q
 O Moinho Vermelho|The Red Mill	3q
-Omoi no Kakera	3Sadfƍ
+Omoi no Kakera	3Sadfƈ
 Omoi, Omoware, Furi, Furare	2Mfď
-Omoi o Sasageru Otome no Melody	3gjƏ
+Omoi o Sasageru Otome no Melody	3gjƊ
 O moj Shqypni	3l
 Omokage	3f
 Omokage Genmai	3M
@@ -393,15 +391,15 @@ O monóculo vigilante de H. Matisse|The Watchful Poker Chip of H. Matisse	3l
 Omon Ra	3l
 O Monstro da Gruta|The Terror of Blue John Gap	3l
 O Monstro de Santa Teresa	3bfĂĊ
-O Monstro do Mar|The Beast from 20,000 Fathoms	2fstċďđƌ
-O Monstro do Raio Gama|The Gamma People	3fsƌ
+O Monstro do Mar|The Beast from 20,000 Fathoms	2fstċďđƇ
+O Monstro do Raio Gama|The Gamma People	3fs
 O Monstro em Mim|The Beast in Me	2NSr
 O Monstro Peludo	3l
 O Monstro Solitário e a Garota Cega|Beauty and the Beast Girl	3M
 O Monte dos Vendavais|Wuthering Heights	2fď
 Omoo-Omoo, the Shark God	3f
-O, more, more!	3fƍ
-Omori	2vĜĠƎƏ
+O, more, more!	3fƈ
+Omori	2vĜĠƉƊ
 Omoro Sōshi	3l
 O Morro dos Ventos Uivantes	3Sr
 Omorshongi	3f
@@ -425,7 +423,7 @@ Om Shakti	3fĀ
 Om Shanti	3fĄ
 Om Shanti Om	2SrtăĄĔ
 Om Shanti Shanti Shantihi	3f
-OMSI 2 - Der Omnibussimulator|OMSI Bus Simulator|OMSI 2: The Bus Simulator	2gjƏ
+OMSI 2 - Der Omnibussimulator|OMSI Bus Simulator|OMSI 2: The Bus Simulator	2gjƊ
 Om sju flickor	3fĂ
 Om Stig Petrés hemlighet	3Sr
 Om Tilla	3f
@@ -452,24 +450,23 @@ O Mundo de Quest|World of Quest	2Sd
 O Mundo de Sofia|Sophie's World	1flāăď
 O Mundo de Todd|ToddWorld	3Sr
 O mundo do caos|Special Deliverance	3Ě
-O Mundo do Circo|Circus World	2fƌ
+O Mundo do Circo|Circus World	2fƇ
 O mundo dos túmulos|Cemetery World	3lĚ
-O Mundo é Bão, Sebastião!	3ƃ
 O Mundo em Duas Voltas	3bfă
-O Mundo em Perigo|Them!	2fstċƌ
+O Mundo em Perigo|Them!	2fstċƇ
 O Mundo em Que Vivi	3l
 O Mundo Encantado de Richard Scarry|The Busy World of Richard Scarry	3Sd
 O Mundo Fantástico de Oz|Return to Oz	2ď
 O Mundo Mágico dos Trapalhões	3fĀ
 O Mundo Maravilhosamente Estranho de Gumball|The Wonderfully Weird World of Gumball	2Sd
-O Mundo Maravilhoso dos Irmãos Grimm|The Wonderful World of the Brothers Grimm	3fƌ
+O Mundo Maravilhoso dos Irmãos Grimm|The Wonderful World of the Brothers Grimm	3fƇ
 O Mundo Marciano|The Martian Chronicles	2lę
-O Mundo Não Pára|The World Changes	3fƌ
-O Mundo Perdido|The Lost World	2flsďĚƌ
+O Mundo Não Pára|The World Changes	3f
+O Mundo Perdido|The Lost World	2flsďĚƇ
 O Mundo por Philomena Cunk|Cunk on Earth	3Sr
 O Mundo por um Fio|World on a Wire	2Sfr
 O Mundo Redondo de Olie|Rolie Polie Olie	2Sd
-O Mundo Secreto de Arrietty|Arrietty	1Sadfƍ
+O Mundo Secreto de Arrietty|Arrietty	1Sadfƈ
 O Mundo Segundo Silvio Luiz	3bf
 Omur Fang	3e
 Ōmuro-ke	3M
@@ -478,4 +475,4 @@ Omur Fang	3e
 O músico maravilhoso|The Wonderful Musician	2l
 Omusubi	3Srĕ
 Omweso	3jk
-O, My Darling Clementine	3fƌ
+O, My Darling Clementine	3f

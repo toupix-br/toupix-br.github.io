@@ -5,60 +5,60 @@ Lieanid Chobataŭ	3p
 Lieanid Dudarenka	3p
 Lieanid Dziahilieŭ	3p
 Lieanid Mikalajevič Vazniačuk	3c
-Lieb	3Ȃ
-Liebaert	3ȉ
-Liebaug	3Ȃ
-Liebbald	3ȇ
+Lieb	3ǿ
+Liebaert	3Ȇ
+Liebaug	3ǿ
+Liebbald	3Ȅ
 Lieb Bester	3a
-Liebe	3Ȃ
-Liebeck	3Ȃ
+Liebe	3ǿ
+Liebeck	3ǿ
 Liebegott Otto Conrad Schulz	3W
-Liebel	3Ȃ
-Liebelt	3Ȃ
-Lieber	3Ȃ
-Lieberam	3Ȃ
-Liebergesell	3Ȃ
-Lieberherr	3Ȃ
-Lieberknecht	3Ȃ
-Lieberman	3Ȅ
-Liebermann	3Ȃ
-Liebers	3Ȃ
-Liebert	3Ȃ
-Liebertz	3Ȃ
+Liebel	3ǿ
+Liebelt	3ǿ
+Lieber	3ǿ
+Lieberam	3ǿ
+Liebergesell	3ǿ
+Lieberherr	3ǿ
+Lieberknecht	3ǿ
+Lieberman	3ȁ
+Liebermann	3ǿ
+Liebers	3ǿ
+Liebert	3ǿ
+Liebertz	3ǿ
 Liebetraut Rothert	3c
-Liebezeit	3Ȃ
-Liebhart	3Ȃ
-Liebherr	3Ȃ
+Liebezeit	3ǿ
+Liebhart	3ǿ
+Liebherr	3ǿ
 Liebhold	3m
-Liebing	3Ȃ
+Liebing	3ǿ
 Liebje Hoekendijk	3W
-Liebknecht	3Ȃ
-Liebl	3Ȃ
-Lieblein	3Ȃ
-Liebler	3Ȃ
-Liebmann	3Ȃ
-Liebold	3Ȃ
-Liebrecht	3Ȃȏ
+Liebknecht	3ǿ
+Liebl	3ǿ
+Lieblein	3ǿ
+Liebler	3ǿ
+Liebmann	3ǿ
+Liebold	3ǿ
+Liebrecht	3ǿȌ
 Liebrecht Vanbeckevoort	3mĨ
-Liebreich	3Ȃ
-Liebrich	3Ȃ
-Liebs	3Ȃ
-Liebsch	3Ȃ
-Liechtenhan	3Ȃ
-Liechtenstein	3Ȃ
-Lieckfeldt	3Ȃ
+Liebreich	3ǿ
+Liebrich	3ǿ
+Liebs	3ǿ
+Liebsch	3ǿ
+Liechtenhan	3ǿ
+Liechtenstein	3ǿ
+Lieckfeldt	3ǿ
 Lié de Micy	3ė
-Lieder	3Ȃ
+Lieder	3ǿ
 Liederjan	3m
 Liedfett	3m
 Lie Djiang Nio	3Eī
 Liedson	2ğǟǧ
-Liedtke	3Ȃ
+Liedtke	3ǿ
 Liefde Schoemaker	3Eī
-Liefrinck	3ȉ
+Liefrinck	3Ȇ
 Lief Vleugels	3W
 Liege Lord	35m
-Lieģis	3ȇ
+Lieģis	3Ȅ
 Lie in Ruins	3m
 Lieja Tunks|Lieja Tunks-Koeman	3Eī
 Liejiaomi	3ǻ
@@ -88,7 +88,7 @@ Lieke te Winkel	3m
 Lieke van den Akker	3a
 Lieke van den Broek	3am
 Lieke van der Linden	3E
-Lieke van Lexmond	3aǴ
+Lieke van Lexmond	3a
 Lieke van Wijk	3E
 Lieke Veld	3Dm
 Lieke Verouden	3EN
@@ -101,7 +101,7 @@ Lieko English	3Ǵ
 Lie Kylborn	3E
 Liel Abada	2EFǮǯ
 Liel Admon	3W
-Lielais	3ȇ
+Lielais	3Ȅ
 Liel Danir	3aǴ
 Liel Kolet	3am
 Liella!	3m
@@ -121,9 +121,9 @@ Liem Tjeng Kiang	3E
 LieN	3m
 Liénard de Lachieze	3p
 Lienard Sarcon	3EU
-Lienas	3ȅ
+Lienas	3Ȃ
 Liena Šmukste	3a
-Lienau	3Ȃ
+Lienau	3ǿ
 Lien Bergé-Farwick	3e
 Liên Bỉnh Phát	3a
 Lien Braem	3EF
@@ -131,7 +131,7 @@ Lien Chen-Ling	3E
 Lien Ching Chiu	3cy
 Lien De Graeve	3a
 Lien Deyers	3a
-Liendo	3ȅ
+Liendo	3Ȃ
 Liene Bondare	3E
 Liene Fimbauere	3E
 Liene Greifāne	3m
@@ -144,8 +144,8 @@ Lieneke Pries	3E
 Lieneke van den Heuvel	3E
 Liene Laviņa	3d
 Liene Lutere	3ES
-Lienemann	3Ȃ
-Lienen	3Ȃ
+Lienemann	3ǿ
+Lienen	3ǿ
 Liene Priede	3EK
 Lienert Cosemans	3EV
 Liene Sastapa	3ES
@@ -156,10 +156,10 @@ Liene Teixeira Eiten	3ckly
 Liene Vāciete	3CEFj
 Li En-fei	3E
 Lien Gisolf	3Eī
-Lienhard	3Ȃ
+Lienhard	3ǿ
 Lienhard Brunner	3a
 Lienhard Nunnenpeck	3Wm
-Lienhardt	3Ȃ
+Lienhardt	3ǿ
 Lienhardt Baumhauer	3s
 Lienhard von Monkiewitsch	3p
 Lienhard Wawrzyn	3Wd
@@ -189,19 +189,19 @@ Li-En Yang	3cy
 Lien Yi-chi	3d
 Lien Yu-hui	3ET
 Lie On Moy	3W
-Liepa	3ȇ
+Liepa	3Ȅ
 Liepa Rūce	3W
-Liepert	3Ȃ
-Liepiņa	3ȇ
+Liepert	3ǿ
+Liepiņa	3Ȅ
 Lieping Chen	3cy
-Liepiņš	3ȇ
+Liepiņš	3Ȅ
 Liepmann Fraenckel	3p
 The Liep Nio	3W
 Lie Poo Djian	3E
 Liep-Tjauw Tan	3ET
-Li Er	3WȂ
-Lie Reposposa	3amǳ
-Liermann	3Ȃ
+Li Er	3Wǿ
+Lie Reposposa	3am
+Liermann	3ǿ
 Liermi	3EĬ
 Lierni Altuna Ugarte	3Wm
 Lierni Azkargorta	3W
@@ -225,7 +225,7 @@ Liesbet Bollaerts	3E
 Liesbet De Vocht	3EĬ
 Liesbet Dill	3W
 Liesbet Dreesen	3EN
-Liesbeth	3ȏ
+Liesbeth	3Ȍ
 Liesbeth Abbenes	3s
 Liesbeth Beeks	3E
 Liesbeth Bik	3p
@@ -272,7 +272,7 @@ Liesbet Vindevoghel	3EV
 Lies Bonnier	3EN
 Lies Cillekens-Cox	3W
 Lies de Wind	3a
-Liese	3Ȃȏ
+Liese	3ǿȌ
 Liese Fleuron	3am
 Liese Kianek	3E
 Liesel Albrecht-Fastenrath	3W
@@ -357,7 +357,7 @@ Liesje Schreuders	3W
 Lieske Carleer	3EFjǩ
 Lies Ketterer	3Ws
 Lies Koning	3E
-Liesl	3ȏ
+Liesl	3Ȍ
 Liesl Ahlers	3ad
 Liesl Bareuther	3p
 Liesl du Toit	3m
@@ -368,7 +368,7 @@ Liesl Herbst	3ET
 Liesl Ischia	3EN
 Liesl Janson	3cly
 Liesl Jobson	3Wmǵ
-Liesl Karlstadt	3amǳ
+Liesl Karlstadt	3am
 Liesl Kolbisen	3EN
 Liesl Löwinger	3amǳ
 Liesl Seewald	3E
@@ -400,9 +400,9 @@ Lie Tek Tjeng	3W
 Liet-Kynes	3cy
 Liette Remon	3m
 Liette Vasseur	3cly
-Lietz	3Ȃ
-Lietzau	3Ȃ
-Lietzmann	3Ȃ
+Lietz	3ǿ
+Lietzau	3ǿ
+Lietzmann	3ǿ
 Lieŭ Holub	3d
 Lieŭ Liejtman	3p
 Liễu Nghị	3ǻ
@@ -414,7 +414,7 @@ Lieutenant Green	3ĕ
 Lieutenant Pigeon	3m
 Lieutenant Stitchie	3m
 Lieuw Boonstra	3E
-Lieuwe	3ȏ
+Lieuwe	3Ȍ
 Lieuwe de Boer	3E
 Lieuwe Dirk Boonstra	3cy
 Lieuwe Pietersen	3W
@@ -424,9 +424,8 @@ Lieuwe van Gogh	3p
 Lieuwe Visser	3Om
 Lieuwe Westra	2EĬ
 Lieux Dressler	3a
-Liev	3Ȋ
-Lievaart	3ȉ
-Lieve	3ȏ
+Lievaart	3Ȇ
+Lieve	3Ȍ
 Lieve Baeten	3WĴ
 Lieve De Pelsmaeker	3s
 Lieve Desmet	3W
@@ -451,7 +450,7 @@ Lieven Malfait	3EĬ
 Lieven Poutsma	3r
 Lieven Rens	3W
 Lieven-Robrecht Colardyn	3Wps
-Lievens	3ȉ
+Lievens	3Ȇ
 Lieven Scheerlinck	3m
 Lieven Tavernier	3Wm
 Liévin van der Schelden|Lieven van der Schelden	3p
@@ -473,7 +472,7 @@ Lieve van Vliet	3EFjǩ
 Lieve Vercauteren	3a
 Lieve Verschuir|Lieve Verschuier	3ps
 Lieve Vroegindeweij	3EFjǩ
-Liévin	3ȍ
+Liévin	3Ȋ
 Liévin-Bonaventure Proyart	3Wě
 Liévin De Winne	3p
 Liévin d'Ydewalle	3ps
@@ -481,8 +480,8 @@ Liévin François Vermote	3p
 Liévin Lerno	3EĬ
 Liévin Rosseels	3r
 Liévin van Brecht	3W
-Lievore	3ȁ
-Lièvremont	3Ȇ
+Lievore	3Ǿ
+Lièvremont	3ȃ
 Liev Schreiber	1WdǶ
 Liev Tolstói|Leo Tolstoy	1fĴǵ
 Liev Tuk	3m

@@ -1,5 +1,5 @@
-Kan	23WmĒķȀȈ
-Kana	2māȃ
+Kan	23WmĒķȅ
+Kana	2māȀ
 Kana Abe	3E
 Kana Adachi	3m
 Kana Akatsuki	3W
@@ -17,7 +17,7 @@ Kana-Boon	36m
 Kanabun Katō	3W
 Kana Bunke	3m
 Ka-nacht[...]	3ǻ
-Kanada	2fǻȃ
+Kanada	2fǻȀ
 Kana Daishidō	3a
 Kanadam Peddana	3W
 Kanadasan Prabakaran	3EF
@@ -29,7 +29,7 @@ Kanade Furuya	3Eī
 Kanade Fuuga	3a
 Kanade Kio	3a
 Kanade Koshino	3a
-KANADE MiMi	3mǲ
+KANADE MiMi	3m
 Kanade Momoko	3m
 Kanade Nakashima	3a
 Kanaderiya Hashiguchi	3m
@@ -38,7 +38,7 @@ Kanade Satō	3mħ
 Kanade Shizuki	3a
 Kanade Tsukiji	3m
 Kanade Tsutsui	3a
-Kanae	3mȋ
+Kanae	3mȈ
 Kanae Abe	3a
 Kanae Akamine	3a
 Kanae Aoki	3E
@@ -48,7 +48,7 @@ Kanae Chūman	3EĮ
 Kanae Fujii	3EK
 Kanae Haneishi	3EFjǬ
 Kanae Hasebe	3a
-Kanae Hayashi	3EFajǬǭ
+Kanae Hayashi	3EFajǬ
 Kanae Higashi	3d
 Kanae Hirohashi	3a
 Kanae Hisami	3ET
@@ -90,11 +90,10 @@ Kanae Wada	3m
 Kanae Yagi	3E
 Kanae Yamabe	2E
 Kanae Yamamoto	3p
-Kanae Yoshii	3amǴ
+Kanae Yoshii	3am
 Kanae Yoshimaru	3EV
 Kanae Yoshitomi	3a
 Kana Fujieda	3a
-Kana Fujita	3Ǵ
 Kana Fujiwara	3EFjǬ
 Kana Fumizuki	3a
 Kanagaraj Balakrishnan	3ET
@@ -115,7 +114,7 @@ Kana Hayase	3a
 Kana Hibikino	3W
 Kana Hirano	3a
 Kana Hiromi	3a
-Kana Hōjō	3amǴ
+Kana Hōjō	3am
 Kana Honda	3a
 Kana Hosoya	3E
 Kana Ichikawa	3Eī
@@ -134,9 +133,7 @@ Kana'i Mauga	3EĪ
 Kanai Nirai	3a
 Kana Inoue	3a
 Kanai Sanshō	3W
-Kana Ishiguro	3Ǵ
 Kanai Shinji	3a
-Kana Itakura	3Ǵ
 Kana Ito	2Eam
 Kanai Ushū	3p
 Kanhaiyalal Maneklal Munshi|Kanaiyalal Maneklal Munshi	2WĞǽ
@@ -179,14 +176,14 @@ Kanak Manjari Mohapatra	3WĴ
 Kanak Manjari Pattnaik	3W
 Kanak Manjari Sahoo	3W
 Kanak Mukherjee	3W
-Kanako	3amȋ
+Kanako	3amȈ
 Kanako Abe	3hmĨ
 Kanako Asakura	3EFǬ
 Kanako Azuma	3W
 Kana Kobayashi	3Ea
 Kanako Date	3Ǵ
 Kanako Domori	3EKT
-Kanako Enomoto	3aǴ
+Kanako Enomoto	3a
 Kanako Fukaura	3a
 Kanako Haginaga	3E
 Kanako Hakamata	3E
@@ -194,7 +191,7 @@ Kanako Hanai	3a
 Kanako Hato	3W
 Kanako Hattori	3a
 Kanako Hayashi	3a
-Kanako Higashi	3aǴ
+Kanako Higashi	3a
 Kanako Higuchi	3a
 Kanako Hino	3a
 Kanako Hirai	3EV
@@ -230,7 +227,7 @@ Kanako Mitsuhashi	3a
 Kanako Miyamoto	3am
 Kanako Miyashita	3a
 Kanako Miyazono	3a
-Kanako Momota	2amǴ
+Kanako Momota	2am
 Kanako Morisaki	3ET
 Kanako Morizumi	3a
 Kanako Murakami	2E
@@ -288,21 +285,20 @@ Kanako Yokoyama	3Ǵ
 Kanako Yonekura	3E
 Kanako Yoshida	3W
 Kanak Saha	3c
-Kanakubo	3ȃ
+Kanakubo	3Ȁ
 Kana Kurashina	3a
 Kanał Audytywny	3m
 Kanal Kannan	3ad
 Kana Machikaze	3a
 Kana Mannami	3E
-Kanamaru	3mȃ
+Kanamaru	3mȀ
 Kana Marutsuka	3a
-Kana Matayoshi	3EFjǬǯ
+Kana Matayoshi	3EFjǬ
 Kana Matsumiya	3a
 Kana Matsumoto	2am
 Kana Matsuo	3EK
-Kana Matsushita	3Ǵ
 Kana Matsuura	3EFǬ
-Kaname	3ȋ
+Kaname	3Ȉ
 Kaname Akamatsu	3ě
 Kaname Aoi	3EĮ
 Kaname Azusawa	3W
@@ -357,31 +353,29 @@ Kanami Shinbori|Kanami Shimbori	3EFjǬ
 Kanami Tagawa	3a
 Kanami Taguchi	3a
 Kanami Takahashi	3a
-Kanami Takasaki	3aǴ
+Kanami Takasaki	3a
 Kanami Tashiro	3EV
 Kanami Tobe	3E
 Kana Mitsugi	3E
 Kanami Tsuji	3ET
 Kanami Uematsu	3a
 Kanami Yagishi	3a
-Kanami Yamada	3Ǵ
 Kana Miyasato	3m
 Kana Mizaki	3Eǰ
 Kana Mizuki	3m
-Kanamori	3ȃ
+Kanamori	3Ȁ
 Kanamori Nantō	3p
-Kana Morisawa	3ǲ
 Kana Morishita	3a
 Kanamori Sōwa	3f
 Kana Moriyama	3Ǵ
 Kana Motomiya	3a
 Kana Motoyama	3EK
 Kanamti Solomon	3E
-Kanamura	3ȃ
+Kanamura	3Ȁ
 Kana Muramoto	3E
 Kana Murokoshi	3E
 Kanamu Sakata	3EU
-Kanan	3aǴȌ
+Kanan	3aȉ
 Kanan Abdullakhanli	3E
 Kana Nagayama	3E
 Kana Nakagawa	3a
@@ -395,7 +389,7 @@ Kananda Raia	3İ
 K. Ananda Rau	3ct
 Kanan Devi	2am
 Kanan Garayev	3EX
-Kanan Gill	3mǲ
+Kanan Gill	3m
 Kananginak Pootoogook	3s
 Kanan Guluyev	3E
 Känan Hacı	3W
@@ -417,7 +411,7 @@ Kana Nogi	3a
 Kana Nojima	3a
 Kana Nomura	3E
 Kanano Muroya	3E
-Kananowicz|Kananovich	3ȇ
+Kananowicz|Kananovich	3Ȅ
 K. Ananthabhatt	3W
 Kananu Kirimi	3a
 Kanan Yoshimura	3a
@@ -438,7 +432,7 @@ Kan Aoyagi	3E
 Kana Oyama	3EV
 Kana Ozaki	3E
 Kanapathy Moorthy	3E
-Kanaphan Puitrakul	3aǴ
+Kanaphan Puitrakul	3a
 Kanaria	3m
 Kanaria Shin	3m
 Kanari Hamaguchi	3EV
@@ -463,9 +457,9 @@ Kana Shimohira	3EV
 Kana Shimoide	3Eǰ
 Kana Shindō	3ǲ
 Kana Shirakawa	3a
-Kanastik	3ȇ
+Kanastik	3Ȅ
 Kana Sudō	3a
-Kanasugi	3ȃ
+Kanasugi	3Ȁ
 Kana Sugimura	3m
 Kanata Aikawa	3am
 Kanata Akasaka	3W
@@ -474,7 +468,7 @@ Kanat Abutalipov	3EU
 Kana Tachibana	3m
 Kanata Fujimoto	3a
 Kanata Hiiragi	3W
-Kanata Hongō	3aǴ
+Kanata Hongō	3a
 Kanata Hosoda	3a
 Kanata Irei	3am
 Kanat Aitbayev	3m
@@ -489,7 +483,7 @@ Kanata Mori	3E
 Kana Tanaka	3a
 Kanata Nakamura	3W
 Kanata Okajima	3Wm
-Kanata Sakagishi	3EFǬǯ
+Kanata Sakagishi	3EFǬ
 Kanat Ashirbay	3EFǬ
 Kanata Suzuki	3W
 Orquestra Sinfônica Kanata|Kanata Symphony	3m
@@ -533,20 +527,19 @@ Kanavis McGhee	3EĪ
 Kana Wakisawa	3a
 Kana Watanabe	2EFMjpǬ
 Kanawat Chantaralawan	3a
-Kanawut Traipipattanapong	3amǲǴ
+Kanawut Traipipattanapong	3am
 Kana Yabuki	3Wm
-Kanayama	3EĮȃ
+Kanayama	3EĮȀ
 Kanayama Akiru|Akira Kanayama	3p
 Kana Yamada	3Wa
-Kana Yamaguchi	3Ǵ
 Kanayama Heizō|Heizō Kanayama	3p
 Kana Yamawaki	3E
-Kana Yamazaki	3aǴ
+Kana Yamazaki	3a
 Kana Yashiro	3a
 Kana Yasuda	3Wa
 Kanaya Tabitha	3e
 Kana Yazumi	3m
-Kanayev	3ȇ
+Kanayev	3Ȅ
 Kanayi Kunhiraman	3s
 Kanayo Megwa	3EFǥ
 Kana Yoneda	3mĨ
@@ -556,11 +549,11 @@ Kana Yoshioka	3EV
 Kanayo Sugiyama	3W
 Kanayo Ueda	3W
 Kana Yūki	3a
-Kanbara Tai|Tai Kanbara	3Wpǵ
-Kanbe	3ȃ
+Kanbara Tai|Tai Kanbara	3Wp
+Kanbe	3Ȁ
 Kanbee Furusawa	3E
 K. Anbert	3p
-Kanbi Fujiyama	3aǳ
+Kanbi Fujiyama	3a
 Kanbolat Görkem Arslan	3a
 Kanbun Master	3p
 Kanbun Uechi	3E
@@ -597,11 +590,11 @@ Kancheepuram Natarajan Gandhi	3cy
 Kanchenjunga Gandhe	3Wcly
 Kancherla Gopanna	3Wmǵ
 Kan Cheuk Tung Natalie	3EN
-Kanchev	3ȇ
+Kanchev	3Ȅ
 Kanchhi Maya Koju	3Eī
 Kanchi	3a
 Kan Chia Wei	3EU
-Kanchi Kaul	3aǴ
+Kanchi Kaul	3a
 Kanchinarayan Mohanty	3W
 Kanchipuram Naina Pillai	3m
 Kanchipurna	3f
@@ -615,11 +608,11 @@ Kan Chok Chen	3m
 Kancho Yordanov	3EF
 Kan Chun	3Wp
 Kan Chung	3am
-Kancler	3ȇ
-Kancleris	3ȇ
+Kancler	3Ȅ
+Kancleris	3Ȅ
 K. Ancrum	3W
-Kančys	3ȇ
-Kand	3ȇ
+Kančys	3Ȅ
+Kand	3Ȅ
 Kanda Bongo Man	3mu
 Kandace Krueger	3Ǵ
 Kandace Springs	3mĨ
@@ -649,20 +642,20 @@ Kandawatte Wedaralalage Thilini Chethana	3cy
 Kandech Evelyne	3m
 Kandeepalli Rama Rao	3m
 Kandeggina Gang	3mċ
-Kandel	3Ȃ
+Kandel	3ǿ
 Kandela & Son	3m
 Kandemir Basmacıoğlu	3m
 Kandemir Konduk	3W
-Kander	3ȇ
+Kander	3Ȅ
 K. Anders Ericsson	3ě
 Kandet Diawara	3EFǢǪ
 Kandet Kanté	3m
 Kandia Crazy Horse	3m
 Kandiah Anandarajah	3E
 Kandia Kouyaté	3m
-Kandia Traoré	3EFǢǪǮ
+Kandia Traoré	3EFǢǪ
 Kandi Burruss	3RamǷ
-Kandić	3ȇ
+Kandić	3Ȅ
 Kandice Olivieri	3E
 The Kandidate	3m
 Kandid Černý	3m
@@ -677,15 +670,15 @@ Kandi Wyatt	3EU
 Kandiya Rafa Maulidita	3m
 Kandiyil Sachin	3cy
 Kandle	3mķ
-Kandler	3Ȃȇ
-Kandó	3ȇ
+Kandler	3ǿȄ
+Kandó	3Ȅ
 Kandráčovci	3m
 Kandra Lamb	3E
 Kandrat Karsalin	3p
 Kandrat Krapiva	3Wǵ
 Kandrat Liejka	3W
-Kandratovich	3ȇ
-Kandre	3ȇ
+Kandratovich	3Ȅ
+Kandre	3Ȅ
 K'Andre Miller	3E
 Kandukuri Balasurya Prasad Rao	3W
 Kandukuri Ramabhadrarao	3W
@@ -697,13 +690,13 @@ Kandula Pampapathi Rao	3cy
 Kanduri Charan Das	3W
 Kanduri Charan Rout	3W
 Kanduru Narasimhacharyulu	3W
-Kandus	3ȇ
-Kandy Guira	3mǴ
+Kandus	3Ȅ
+Kandy Guira	3m
 Kandy Kennedy	3E
 Kandyse McClure	2a
 Kandy Tamer	3E
 Kandy Wong	3a
-Kane	2KamȊ
+Kane	2Kam
 Kane Adams	3m
 Kaneaki Fujimori	3p
 Kane Alexander	3a
@@ -733,7 +726,7 @@ Kane Elliott	3Eī
 Kaneenika Janakova	3E
 Kane Epati	3E
 Kane Evans	3E
-Kaneez Surka	3dǲǳ
+Kaneez Surka	3dǳ
 Kane Falconer	3E
 Kane Farrell	3E
 Kanefer	3ǻ
@@ -745,18 +738,18 @@ Kane Fraser	3E
 The Kane Gang	3m
 Kane Gregory Churko	3m
 Kane Hames	3E
-Kanehara	3ȃ
+Kanehara	3Ȁ
 Kanehara Miki	3a
 Kane Haysman	3EF
 Kane Hemmings	3EF
 Kanehiko Tōgi	3m
-Kanehira	3ȃ
+Kanehira	3Ȁ
 Kanehira Yamamoto	3a
 Kanehisa Arime	3EĮ
 Kanehisa Takasaki	3ct
 Kanehisa Tsuchiya	3a
 Kanehito Yamada	3W
-Kanehl	3Ȃ
+Kanehl	3ǿ
 Kane Hodder	2aǶ
 Kane Ian	3Dm
 Kan'ei Kobayashi	3EĮ
@@ -773,7 +766,7 @@ Kane Keid	3m
 Kanekichi Harigaya	3r
 Kane Kidwell	3EFǬ
 Kanekoa Texeira	3EĮ
-Kaneko Ayano|Ayano Kaneko	3amǴ
+Kaneko Ayano	3am
 Kaneko Daiei	3f
 Kaneko Iwasaki	3a
 Kaneko Kinryō	3p
@@ -793,9 +786,9 @@ Kane Linnett	3E
 Kanellitsa Paschaleri	3W
 Kanellos Kanellopoulos	3EpĬ
 Kane Lucas	3E
-Kanemägi	3ȇ
+Kanemägi	3Ȅ
 Kaneman	3ǲ
-Kanemaru	3ȃ
+Kanemaru	3Ȁ
 Kanematsu Sugiura	3cy
 Kanematsu Yamada	3E
 Kane McAuliffe	3E
@@ -803,9 +796,9 @@ Kanemichi Araki	3W
 Kanemi Kimotsuki	3m
 Kane Mitchell	3E
 Kane Morgan	3E
-Kanemoto	3ȃ
+Kanemoto	3Ȁ
 Kane Munro	3E
-Kanemura	3ȃ
+Kanemura	3Ȁ
 Kanenari Akatsuki	3Wp
 Kanen Breen	3Om
 Kanenobu Baba	3r
@@ -817,14 +810,14 @@ Kaneo Ikezoe	3E
 Kaneo Iwatsuri	3E
 Kaneomi Ōya	3a
 Kaneo Watanabe	3p
-Kanep	3ȇ
+Kanep	3Ȅ
 Kane Palma-Newport	3E
-Kane Parsons	2admǲǶ
-Kaņepējs	3ȇ
+Kane Parsons	2adm
+Kaņepējs	3Ȅ
 Kane Perris	3EĬ
-Kanepi	3ȇ
+Kanepi	3Ȅ
 Kane Picoy	3Wa
-Kaņeps	3ȇ
+Kaņeps	3Ȅ
 Kane Radford	3EN
 Ka Nerell	3a
 Kane Richards	3EĬ
@@ -844,23 +837,23 @@ Kane Strang	3Wm
 Kanesuke Hara	3cy
 Kanesuke Noguchi	3a
 Kane S. Yee	3ct
-Kaneta	3ȃ
+Kaneta	3Ȁ
 Kanetada Nagamine	3c
-Kanetaka	3ȃ
+Kanetaka	3Ȁ
 Kanetaka Takatsuji	3EK
-Kanetake	3ȋ
+Kanetake	3Ȉ
 Kanetake Ebikawa	3d
 Kaneta Kimotsuki	3a
 Kanetayū Tokiwazu	3m
 Kanetayū Tokiwazu VII	3m
 Kane Tenace	3E
 Kane Thompson	3E
-Kaneto	3ȃ
+Kaneto	3Ȁ
 Kanetoshi Kataishi	3E
 Kaneto Shindō	2d
 Kaneto Shiozawa	3a
 Kanetosi Kusigemati	3cy
-Kanetsugu	3ȋ
+Kanetsugu	3Ȉ
 Kane Tucker	3EU
 Kanety Krishna Menon	3W
 Kaneung Buransook	3EFǬ
@@ -872,7 +865,7 @@ Kane Webber	3Eĭ
 Kane Williamson	2E
 Kane Wilson	3EFǥ
 Kane Wommack	3EĪ
-Kaneyoshi	3ȋ
+Kaneyoshi	3Ȉ
 Kaneyoshi (Kenkichi) Sawada	3cy
 Kaneyuki Hyakutake	3p
 Kaneyuki Okamoto	3EP
@@ -880,7 +873,7 @@ Kaneyuki Tanaka	3d
 Kaneza Schaal	3Wa
 Kanezō Hirata	3W
 Kanfitine Yaffah	3p
-Kanfory Sylla	3EFǪǭ
+Kanfory Sylla	3EFǪ
 Kan Fujii	3m
 Kan Fukumoto	3d
 Kan Fusao	3W
@@ -902,7 +895,7 @@ Kan Gao	3m
 Kangaroo Kennedy	3E
 Kanga Sakukawa	3E
 Kang Asol	3m
-Kangawa	3ȃ
+Kangawa	3Ȁ
 Kang Baek-ho	3EĮ
 Kang Baiqing	3W
 Kang Beom-hyun	3į
@@ -912,7 +905,7 @@ Kangbo Han	3ǻ
 Kang Bo-Hyeon	3E
 Kang Bok-seung	3E
 Kang Bok-shin	3Eī
-Kang Bong-chil	3EFǬǭ
+Kang Bong-chil	3EFǬ
 Kang Bong-gyun	3EFǬ
 Kang Bong-jun	3EFǬ
 Kang Bong-Kyu	3EĮ
@@ -938,7 +931,7 @@ Kang-Cai Huang	3cy
 Kang Chae-rim	3EFjǬ
 Kang Chae-young	2Ea
 Kang Changbae	3E
-Kang Chang-gi	3EFǬǯ
+Kang Chang-gi	3EFǬ
 Kang Chang-il	3d
 Kang Chang-Mo	3E
 Kang Cheng Xi	3a
@@ -961,20 +954,20 @@ Kang Chul-sung	3a
 Kang Chung-ho	3E
 Kang Chun-ho	3EFǬ
 Kang Chun-hyok	3m
-Kang Chun-il	3aǴ
+Kang Chun-il	3a
 Kang Da-bin	3a
 Kang Dae-gyu	3d
-Kang Dae-ha	3Wdǵ
+Kang Dae-ha	3Wd
 Kang Dae-heui	3EFǬ
 Kang Dae-ho	3EFǬ
 Kang Dae-jin	3d
-Kang Da-hyun	3aǴ
+Kang Da-hyun	3a
 Kang Dajeong	3E
 Kang Daniel	1amĒĞ
 Kang Da-seul	3Eī
 Kang de Chou|King Kang of Zhou	2ǻ
 Kang Deok-sang	3ě
-Kang Deuk-soo	3EFǬǮ
+Kang Deuk-soo	3EFǬ
 Kangdi|Emperor Kang of Jin	3ǻ
 Kang Dian-Hong	3a
 Kangding Ray	3m
@@ -994,10 +987,10 @@ Kang Dong-yun	3E
 Kang Doo	3amĒ
 Kang Doo-ho	3EFǬ
 Kang Doo-kon	3EĮ
-Kang Doori	3aǴ
+Kang Doori	3a
 Kang Doung-kyu	3E
 Kangen Band	3m
-Kangert	3ȇ
+Kangert	3Ȅ
 Kang Eui-bin	3EFǬ
 Kang Eui-Kei	3E
 Kang Eui-sik	3a
@@ -1050,8 +1043,8 @@ Kang Hong-seok	3a
 Kang Hoo	3m
 Kang Hoon	3EFaǬ
 Kang Houn-young	3EFǬ
-Kang Hui	3aǴ
-Gang Hui-an|Kang Hŭian	3Wpǵ
+Kang Hui	3a
+Gang Hui-an|Kang Hŭian	3Wp
 Kang Hŭi-bong	3W
 Kang Hui-eon	3p
 Kang Hŭi-maeng	3W
@@ -1062,7 +1055,7 @@ Kang-Hwan Lee	3c
 Kang Hwa-yeong	3EĮ
 Kang Hye-in	3a
 Kang Hye-ja	3E
-Kang Hye-jeong|Kang Hye-jung	2aǴ
+Kang Hye-jeong|Kang Hye-jung	2a
 Kang Hye-Mi	3EV
 Kang Hyeon	3į
 Kang Hyeong-cheol	3d
@@ -1081,7 +1074,7 @@ Kang Hyo-il	3EFǬ
 Kang Hyo-jong	3EĮ
 Kang Hyon-gyong	3E
 Kang Hyo-shil	3a
-Kang Hyun	3EFǬǳ
+Kang Hyun	3EFǬ
 Kang Hyung-chul	3E
 Kang Hyung-ho	3m
 Kang Hyung-seok|Kang Hyung-suk	3a
@@ -1092,13 +1085,13 @@ Kang Hyun Joong	3a
 Kang Hyun-kyung	3EĬ
 Kang Hyun Lee	3Ĕ
 Kang Hyun-muk	3EFǬ
-Kang Hyun-su	3EFǬǯ
+Kang Hyun-su	3EFǬ
 Kang Hyun-woo	3EFǬ
 Kang Hyun-wook	3EFǬ
 Kanghyup Lee	3cy
 Kang Ibing	3a
 Kang Ik-Joong	3p
-Kangilaski	3ȇ
+Kangilaski	3Ȅ
 Kang Il-gu	3ǳ
 Kang Il-koo	3E
 Kangin	2amĒ
@@ -1212,7 +1205,7 @@ Kang Kyung-jin	3E
 Kang Kyung-min	3E
 Kang Kyung-won	3EmĒ
 Kang Kyun-sung	3mĒ
-Kangler	3ȇ
+Kangler	3Ȅ
 Kang Ling	3EP
 Liu Kang|Kang Liu	1CEFpǬǻ
 Kang Liu	1a
@@ -1302,9 +1295,9 @@ Kang Quintus	3a
 Kang Rae-yeon	3a
 Kangrena	3mċ
 Kang Ri-na	3a
-Kangro	3ȇ
+Kangro	3Ȅ
 Kang Ro-han	3EĮ
-Kang Ryong-woon	3EFǬǮǯ
+Kang Ryong-woon	3EFǬ
 Kang Sae-bom	3a
 Kang Sam-il	3EFǬ
 Kang San	3a
@@ -1351,7 +1344,7 @@ Kang Seon-gu	3EK
 Kang Seong-woo	3EaĮ
 Kang Seong-yun	3EFǬ
 Kang Seo-yeon	3a
-Seulgi|Kang Seul-gi	2mǴ
+Seulgi|Kang Seul-gi	2m
 Kang Seunghee	3Em
 Kang Seung-ho	3EaĮ
 Kang Seung-Hyun	3EaĮǴ
@@ -1387,13 +1380,13 @@ Kang Soo-bin	3m
 Kang Soo-byung	3EFǬ
 Kang Soo-han	3a
 Kang Soo-ho	3EFǬ
-Kang Soo-il	3EFǬǯ
+Kang Soo-il	3EFǬ
 Kang Soo-jin	2a
 Kang Sook-soon	3e
 Kang Soon-duk	3Eī
 Kang Soo-yeon|Kang Soo-youn	2a
 Kang Soo-Yun	3Eĭ
-Kang Sora	2aǴ
+Kang Sora	2a
 Kang Sori	3m
 Kang So-yeon	3m
 Kang Su	3E
@@ -1441,7 +1434,7 @@ Kanguimbu Ananaz	3W
 Kan Guixiang	3E
 Kang Un-Ha	3EN
 Kang Un-ju	3E
-Kangur	3ȇ
+Kangur	3Ȅ
 Kang Wang	1EFǬ
 Wi Kang|Kang Wi	3W
 Kang Wi-hun	3E
@@ -1485,7 +1478,7 @@ Kang Yoon-goo	3EĮ
 Kang Yoonjae	3E
 Kang Yoonji	3m
 Kang Yoon-seok	3E
-Kang Yoon-sung	3EFǬǯ
+Kang Yoon-sung	3EFǬ
 Kang Yoo-ram	3EFǬ
 Kang Yoo-taek	3E
 Kang Young-hoon	3ĝ
@@ -1507,7 +1500,7 @@ Kang Yu-chan	3amĒ
 Kang Yue	3E
 Kang Yu-jeong	3E
 Kang Yul	3a
-Kang Yu-mi	3EFajǬǯǳ
+Kang Yu-mi	3EFajǬǳ
 Kang Yun-gu	3EFǬ
 Kang Yun-mi	3EG
 Kang Yun-seong	3d
@@ -1539,19 +1532,19 @@ Kan Huang|Huang Kan	3f
 Kanhu Charan Mishra	3W
 Kanhu Pa	3W
 Kanhya Lal Yadav	3E
-KANI	3mȃ
-Kania	3ȇ
+KANI	3mȀ
+Kania	3Ȅ
 Kania Allard	3am
-Kaniak	3ȇ
+Kaniak	3Ȅ
 Kani Alavi	3p
 K. Mani Chandy|Kanianthra Mani Chandy	3c
 Kaniaulono B. Meyer	3cy
-Kanibe	3ȅ
+Kanibe	3Ȃ
 Kani Beat	3c
 Kanibek Osmonaliev|Kanybek Osmonaliyev	3E
 Kanice Lau	3a
 Kani Çevik	3EFg
-Kan'ichi	3ȋ
+Kan'ichi	3Ȉ
 Kan'ichi Asakawa	3ě
 Kan-ichi Inagaki	3cy
 Kan'ichi Iwatora	3E
@@ -1567,7 +1560,7 @@ Kan'ichi Sasaki	3m
 Kan’ichi Shimofusa	32m
 Kan'ichi Suzuki	3hm
 Kan'ichi Tanaka	3ě
-Kan'ichi Tani	3aǳ
+Kan'ichi Tani	3a
 Kan'ichi Terazawa	3ct
 Kaniehtiio Horn	3ad
 Kaniel Dickens	3EK
@@ -1586,10 +1579,10 @@ Kanika Mann	3a
 Kanikapila	3m
 Kani Karaca	3m
 Kanika Siwach	3E
-Kanika Tiwari	3aǴ
+Kanika Tiwari	3a
 Kani Kauahi	3EĪ
 Kani Kenkyukai	3m
-Kanikka Kapur	3aǴ
+Kanikka Kapur	3a
 Kani Konté	3EFjǪ
 Kani Kouyaté	3EK
 Kani Kıpçak	3a
@@ -1602,7 +1595,7 @@ Kanimozhi Karunanidhi	3Wǵ
 Kanina	3m
 Kanin Budtiya	3a
 Kaninga Mbambi	3EK
-Kaningems	3ȇ
+Kaningems	3Ȅ
 Kanin Howell	3a
 Kaninisut	3ǻ
 Kanin Ketkaew	3EF
@@ -1612,11 +1605,11 @@ Kanin Puttamanunt	3a
 Kanin Standly	3a
 Kanippayyur Shankaran Namboodiripad	3r
 Kan Irie	3p
-Kanis	3RmȂȉ
-Kani Taher|Kanischka Taher	3EFǣǯ
+Kanis	3RmǿȆ
+Kani Taher|Kanischka Taher	3EFǣ
 Kanisha Jimenez	3EV
 Kanisha Malhotra	3ad
-Kanishevskyi	3ȇ
+Kanishevskyi	3Ȅ
 Kan Ishibashi	3d
 Kan Ishii	3am
 Canisca I|Kanishka	2ǻ
@@ -1641,13 +1634,13 @@ Kanit Piyapaphakornkool	3a
 Kanit Sarasin	3a
 Kanittha Juangjan	3EV
 Kanittha Kwunyoo	3d
-Kanitz	3Ȃ
+Kanitz	3ǿ
 Kani Walker	3EĪ
 Kaniyan Pungundranar	3f
 Kaniyapuram Ramachandran	3m
 Kaniza	3m
 K. A. Nizami	3ě
-Kanizsai	3ȇ
+Kanizsai	3Ȅ
 Kan Izue	3r
 Kanjana Jindawat	3a
 Kanjana Kuthaisong	3EV
@@ -1655,7 +1648,7 @@ Kanjana Mendis	3a
 Kanjanaporn Saengkoon	3EFjǬ
 Kanjana Sungngoen	3EFjǬ
 Kan Jatak Jushal|Khushal Khan Khattak	2Wǵ
-Kanji	3Eaǰȋ
+Kanji	3EaǰȈ
 Kanji Akagi	3Eī
 Kanji Asanuma	3E
 Kanjibhai Rathod	3d
@@ -1682,7 +1675,7 @@ Kanji Koyama	3W
 Kanji Kubo	3E
 Kanji Kunieda	3W
 Kanji Kusaka	3s
-Kanji Kuwayama	3EFǬǮ
+Kanji Kuwayama	3EFǬ
 Kanji Maeda|Kanji Maeta	3p
 Kanji Maruyama	3EĮ
 Kanji Masuyama	3a
@@ -1723,7 +1716,7 @@ Kanju Itō	3EX
 Kanjū Kiga	3ě
 Kanjūrō Arashi	3a
 Kanjūrō Matsuyama	3Eǰ
-Kanka	3Wȇ
+Kanka	3WȄ
 Kankabati Sahu	3a
 Kankah	3ct
 Kanka Kobayashi	3W
@@ -1759,7 +1752,7 @@ Kanko Yamaji	3c
 Kanku Kelly	3m
 Kankulnut Panyakittinan	3a
 Kanku Mulekelayi	3EFǪ
-Kankuro	3ȋ
+Kankuro	3Ȉ
 Kankurō Hoshino	3Eǰ
 Kankurō Kudō	3Wadm
 Kankurō Nakamura	3a
@@ -1778,10 +1771,10 @@ Kan Misumi	3W
 Kan Mita	3W
 Kan Mi-youn	3amĒ
 Kan Mutō	3a
-Kann	3Ȃȇ
-KANNA	2Emǰȃȋ
+Kann	3ǿȄ
+KANNA	3EmȀȈ
 Kanna Amasawa	3a
-Kanna Arihara	3amǴ
+Kanna Arihara	3am
 Kanna Asakura	3EM
 Kanna Chise	3m
 Kannadasan	3Wǵ
@@ -1818,7 +1811,7 @@ Kannappa Nayanar	3Wǻ
 Priyadharshan Kannappan|Kannappan Priyadharshan	3EX
 Kanna Ravi	3a
 Kannard Johnson	3EK
-Kannari	3ȃ
+Kannari	3Ȁ
 Kannarun Wongkajornklai	3a
 Kanna Satō	3am
 Kanna Shibuya	3EFǬ
@@ -1826,34 +1819,33 @@ Kanna Tachibana	3aǴ
 Kannatsinee Supmee	3a
 Kanna Watanabe	3E
 Kanneboyina Nagaraju	3cy
-Kanneh-Mason	3Ȅ
-Kannelmäe	3ȇ
-Kannengießer	3Ȃ
+Kanneh-Mason	3ȁ
+Kannelmäe	3Ȅ
+Kannengießer	3ǿ
 Kanneti Sae Han	3Ea
-Kannik	3ȇ
+Kannik	3Ȅ
 Kannika Sitthipaet	3EV
 Kannika Thammakesorn	3a
 Kannika Thipachot	3EV
-Kannike	3ȇ
+Kannike	3Ȅ
 Kannikovil Raja	3WĴ
 Kannithi Waitayachaiwat	3EF
 Kannivalism	3m
-Kanno	3ȃ
+Kanno	3Ȁ
 Kannon	3m
 Kan'non Hanabusa	3W
 Kannon Webster	3E
 Kannur Rajan	3m
 Kannur Sreelatha	3a
-Kannus	3ȇ
+Kannus	3Ȅ
 Kanny Lai	3a
 Kanny Lall Dey	3cĔ
 Kanny Theng	3Ǵ
 Kanny Vaile	3E
-Kano	23EFamĒǕȃ
+Kano	23EFamĒǕȀ
 Kanoa Igarashi	3E
 Kanō Akinobu	3p
 Kano Akiyama	3W
-Kanoa Lloyd	3ǳ
 Kanoa Mendenhall	3m
 Kanō Chikanobu	3p
 Kanockstar	3ǲ
@@ -1882,9 +1874,9 @@ Kanokchat Munyadon	3am
 Kanok Kongsimma	3EF
 Kanokkorn Jaicheun	3aǴ
 Kanok Koryangphueak	3EF
-Kanoko	3Wȋ
+Kanoko	3WȈ
 Kanoko Akahori	3a
-Kanokogi	3ȃ
+Kanokogi	3Ȁ
 Kanoko Gotō	3E
 Kanoko Hatamiya	3a
 Kanō Kōi	3p
@@ -1920,7 +1912,7 @@ Kano Miyamoto	3EFjǬ
 Kanō Motonobu	3p
 Kanomp Breizh	3m
 Kanō Munenobu	3p
-Kanon	2EOamuĩǰǲ
+Kanon	2EOamuĩǰ
 Kanō Naganobu	3p
 Kanō Naizen	3p
 Kanon Akamatsu	3m
@@ -1936,7 +1928,7 @@ Kanonenfieber	3m
 Kanon Fujimura	3a
 Kanon Fujishima	3a
 Kanon Fukuda	3Wam
-Kanoni	3ȇ
+Kanoni	3Ȅ
 Kanon Iwami	3E
 kanon×kanon	36m
 Kanon Kasuga	3a
@@ -1984,11 +1976,11 @@ Kanō Tansetsu	3p
 Kanō Tanshin	3p
 Kanō Tan'yū	2p
 Kanō Tessai	3s
-Tomonobu|Kanō Tomonobu	3pȋ
+Tomonobu|Kanō Tomonobu	3pȈ
 Kanō Tsunenobu	3p
 Kanou Sy	3EF
 Kanō Utanosuke	3p
-Kanovics	3ȇ
+Kanovics	3Ȅ
 Kan'Ō Watanabe	3W
 Kanō Yamamoto	3W
 Kanō Yasunobu	3p
@@ -2038,7 +2030,7 @@ Kan Shōda	3W
 Kanshu Sunadomari	3E
 Kansiree Kudumrongsawad	3E
 Kansit Premthanakul	3EFǬ
-Kansky	3ȇ
+Kansky	3Ȅ
 Kanson Arahata	3W
 Kan Songhyo	3a
 Kansri Boonpragob	3cly
@@ -2082,16 +2074,16 @@ Kansuda Chanakeeree	3Ǵ
 Kan Sugi	3Oam
 Kansu İldem	3E
 Kansui Yamaguchi	3W
-Kansuke	3ȋ
+Kansuke	3Ȉ
 Kansuke Naka	3Wǵ
 Kansuke Shinada	3EĮ
 Kansuke Yamamoto	3Wǵ
-Kant	3ȇ
-Kanta	3ȇȋ
+Kant	3Ȅ
+Kanta	3ȄȈ
 Kanta Chiba	3EFǬ
 Kantadhee Kusiri	3EP
-Kanta Doi	3EFǬǭ
-Kanta Goto	3EFǬǯ
+Kanta Doi	3EFǬ
+Kanta Goto	3EFǬ
 Kanta Gupta	3clt
 Kanta Hasegawa	3E
 Kanta Hashimoto	3E
@@ -2101,7 +2093,7 @@ Kanta Ibraguimov	3Wě
 Kanta Ichijō	3m
 Kan Tai-keung	3p
 Kanta Ina	3a
-Kanta Inoue	3EFǬǯ
+Kanta Inoue	3EFǬ
 Kanta Ishi	3W
 Kanta Ishida	3E
 Kanta Jojo	3EFǬ
@@ -2111,7 +2103,7 @@ Kanta Kamei	3d
 Kanta Kawasaki	3EFǬ
 Kanta Kimura	3p
 Kanta Kisaragi	3a
-Kanta Komatsu	3EFǬǯ
+Kanta Komatsu	3EFǬ
 Kanta Kondo	3EFǬǯ
 Kanta Kurahashi	3E
 Kantamago Tamejirō	3E
@@ -2126,7 +2118,7 @@ Kanta Nagata	3EFǬ
 Kan Tanaka	3a
 Kanta Nakano	3E
 Kanta Nonaka	3a
-Kantāns	3ȇ
+Kantāns	3Ȅ
 Kanta Ogata	3a
 Kanta Ogawa	3E
 Kanta Omata	3E
@@ -2143,12 +2135,12 @@ Kantapon Jindataweephol	3a
 Kantapon Suraprasit	3cy
 Kantarama Gahigiri	3ad
 Kanta Rao	3a
-Kantarō	3ȋ
+Kantarō	3Ȉ
 Kantarō Hayashi	3a
 Kantaro Hoshino	3Eǰ
 Kantarō Kaigetsu	3E
 Kantarō Kubo	3a
-Kantaro Maeda	3EFǬǮ
+Kantaro Maeda	3EFǬ
 Kantarō Nakamura III	3a
 Kantarō Ōhashi	3f
 Kantaro Sakaida	3W
@@ -2161,7 +2153,7 @@ Kantaro Yamamoto	3m
 Kantarō Yoshida	3EK
 Kanta Sakamoto	3EFǬ
 Kanta Satō	3a
-Kanta Sekitomi	3EFǬǭ
+Kanta Sekitomi	3EFǬ
 Kanta Shikao	3E
 Kanta Shimizu	3Eī
 Kanta Subbarao	3cy
@@ -2180,25 +2172,25 @@ Kanta Watanabe	3E
 Kantawat Leelavechabutr	3E
 Kanta Yamamoto	3E
 Kanta Yoshida	3E
-Kante	3Ȃȇ
+Kante	3ǿȄ
 Kanteera Wadcharathadsanakul	3m
 Kantei	3p
 Kanté Manfila	3mu
 Kantemir Balagov	3d
-Kantemir Berkhamov	3EFǯ
+Kantemir Berkhamov	3EF
 Kan Tenju	3p
 Kanten Russell	3E
-Kanter	3Ȃȇ
+Kanter	3ǿȄ
 Kantetsu	3W
-Kanth	3Ȅ
+Kanth	3ȁ
 Kantharvan	3W
-Kanthee Limpitikranon	3aǴ
+Kanthee Limpitikranon	3a
 Kanthimathi	3a
 Kanthirava Narasaraja Wodeyar II	3Wǵ
 Kanth Kaler	3m
 K-Anthony	3m
 Kanti Baa	3E
-Kanticha Chumma	3aǴ
+Kanticha Chumma	3a
 Kanti Chandra Bhattacharya	3W
 Kanti Chandra Ghosh	3W
 Kanti Chandra Sarkar	3W
@@ -2214,17 +2206,17 @@ Kanti Madia	3d
 Kantinan Adisaisiributr	3EN
 Kantinan Chanmunti	3EF
 Kanti Shah	3d
-Kantner	3Ȃ
+Kantner	3ǿ
 Kanto	3mĒ
 Kan Tokumaru	3a
 Kantong Tungngern	3am
 Kanto Nishikawa	3cy
-Kántor	3ȇ
+Kántor	3Ȅ
 Kantorbery Tomasz Tymowski	3W
-Kantorek	3ȇ
+Kantorek	3Ȅ
 Kantoři	3m
 Kántor Imre	3W
-Kantorowicz	3Ȃ
+Kantorowicz	3ǿ
 Kanto Shigemori	3W
 Kanto Tsuda	3a
 Kantroy Barber	3EĪ
@@ -2245,20 +2237,20 @@ Kanu Helmiawan	3EF
 Kanukollu Chandramati	3W
 Kan Un	3m
 Kanungpim Thanapitchakorn	3a
-Kanunnikov	3ȇ
+Kanunnikov	3Ȅ
 Kanuparti Abbayamatya	3W
 Kanuparti Markandeya Sarma	3W
 Kanuparti Varalakshmamma	3W
 Kanu Roy	3am
 Kanury Venkata Subba Rao	3cy
-Kan Usuki	3mħǳ
+Kan Usuki	3mħ
 Kanute Barclay	3E
 Kanut Schäfer	3W
 Kanuttene	3m
 Kanutus Johannis	3W
 Kanuty Rusiecki	3p
 Kanva	3f
-Kanwa	3Wǵ
+Kanwa	3W
 Kan Wakamatsu	3m
 Kanwal Bharti	3W
 Kanwaljeet Singh	3W
@@ -2341,10 +2333,10 @@ Kan Ze	3Wǻ
 Kanze Motoaki	3Wa
 Kanze Nobumitsu	3Wa
 Kanzen Teruya	3Ĕ
-Kanzler	3WmȂ
+Kanzler	3Wmǿ
 Kanzo Miura	3W
 Kanzō Nakahama	3E
 Kanzo Schinckel	3E
-Kanzō Uchimura	3Wfǹǽ
+Kanzō Uchimura	3Wfǽ
 Kanzō Uni	3a
 Kanzy El Defrawy	3E

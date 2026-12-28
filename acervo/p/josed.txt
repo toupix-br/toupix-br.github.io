@@ -39,12 +39,12 @@ José Dammert	3aǴ
 José da Natividade	3W
 José da Natividade Gaspar	3W
 José D'Andrea	3E
-José D'Angelo	3EFĦǯ
+José D'Angelo	3EFĦ
 José Daniel Álvarez	1EFĦ
 José Daniel Ascanio	3EF
 José Daniel Bernal	3EĬ
 José Daniel Borao Baquero	3EFǦ
-Daniel Carreño|José Daniel Carreño Izquierdo	3CEFǮ
+Daniel Carreño|José Daniel Carreño Izquierdo	3CEF
 Jose Daniel Castro Torres	3cy
 José Daniel Crespo	3W
 José Daniel Díaz	1E
@@ -56,7 +56,7 @@ José Daniel Gil Zúñiga	3W
 José Daniel González	1Eī
 José Daniel González Calvo|Daniel González	3EFǫ
 José Daniel Guccione	3Ĕ
-José Daniel Guerrero	3EFǫǬǯ
+José Daniel Guerrero	3EFǫǬ
 José Daniel Haylan	3E
 José Daniel Lara Tufiño	3cy
 José Daniel Martín Dockx	3E
@@ -64,7 +64,7 @@ José Daniel Martínez López	3ES
 José Daniel Medina	3EM
 José Daniel Morón|Daniel Morón	3EFgĦǫ
 José Daniel Ortiz	3E
-José Daniel Ponce	3EFĦǘǯ
+José Daniel Ponce	3EFĦǘ
 José Daniel Quiñones Olave	3EFǫ
 José Daniel Rodrigues da Costa	3Wǵ
 José Daniel Santibáñez	3W
@@ -121,7 +121,7 @@ José David Romero|David Romero	1EFĦ
 José David Rosário da Costa	3EFǞǧ
 José David Soto	3EFǫ
 José David Suárez	3EV
-José David Velásquez	3CEFǫǭ
+José David Velásquez	3CEFǫ
 Jose Davila	2EmrsĀ
 José D'Ávila Lins	3ĳ
 Jose Davis	1EKĪ
@@ -149,7 +149,7 @@ José de Almeida Pavão	3W
 José de Almeida Vergueiro	3ĳ
 José de Alós y Bru	3ĝ
 José de Amézola y Aspizúa	2E
-José de Anchieta|Joseph of Anchieta	1Wdměǵ
+José de Anchieta|Joseph of Anchieta	1Wdmě
 José de Anchieta Fontana	2ǈǋǭ
 José de Anchieta Júnior	3ĳ
 José de Andrade Maia Filho	3ĳ
@@ -275,7 +275,7 @@ José de Jesús de Anda	3CEFgǫǬ
 José de Jesús Esteves	3W
 José de Jesús García	3EU
 José de Jesús García Díaz	3cy
-José de Jesús Godínez	3EFǫǬǮ
+José de Jesús Godínez	3EFǫǬ
 José de Jesús Gómez	3EĬ
 José de Jesús González	3EFǫǬ
 José de Jesús Jiménez Almonte	3cyĔ
@@ -305,7 +305,7 @@ José de la Cruz Carrillo	3ĝ
 José de la Cruz Limardo	3p
 José de la Cruz Mena|José de la Cruz Mena Ruiz	3hm
 José de la Cuadra	3W
-José de la Cuesta	3EFǫǭ
+José de la Cuesta	3EFǫ
 José de la Cuesta Crespo	3W
 José de la Cueva	3W
 José de la Fuente	3EFKǫǬ
@@ -334,7 +334,7 @@ José de la Sagra Fermín	3CEFĥǛǦ
 José de Laserna	3W
 José de la Tejera	3EFǫǬ
 José de la Tomasa	3m
-José de la Torre	2EaĮǴ
+José de la Torre	2EaĮ
 José de la Torre Rebullida	3Wc
 José de la Torre Ugarte y Alarcón|José de la Torre Ugarte	3W
 José Delaval	3E
@@ -356,7 +356,7 @@ José de León	1EFĮǦǫ
 José de Leonissa|Joseph of Leonessa	3ė
 José de León y Mansilla	3W
 José de Lerner Rodrigues	3ĳ
-José de Letamendi|Josep de Letamendi i de Manjarrés	3WmĔǵ
+José de Letamendi|Josep de Letamendi i de Manjarrés	3WmĔ
 José Delfino dos Santos	3ĳ
 José Delgado|José Miguel Delgado|José Alejandro Delgado Paiva	2EMSm
 José Antonio Delgado Villar|José Delgado	3EFǛǠǦǯ
@@ -397,7 +397,7 @@ José De Mara	3an
 José L. Demaría López «Campúa»|José Demaría López	3W
 José de Matos	3E
 José de Matos Carvalho	3ĳ
-José de Matos-Cruz	3Wěǵ
+José de Matos-Cruz	3Wě
 José de Matos Sobral Cid	3Ĕ
 José de Maturana	3Wǵ
 José de Medeiros Tavares	3ĳ
@@ -475,7 +475,7 @@ José de Sarabia	3Wp
 José de Saxe-Hildburghausen|Prince Joseph of Saxe-Hildburghausen	3ĝ
 José de Segadas Viana	3ĳ
 José de Segovia	3EĬ
-José de Sigüenza	3WěǵǼ
+José de Sigüenza	3WěǼ
 José de Siles	3Wǵ
 José Solano y Bote|José de Solano y Bote	3Q
 José de Sousa|José Oliveira de Sousa	1E
@@ -533,7 +533,7 @@ José Díaz Bolio	3Wc
 José Díaz Carmona	3ĝ
 José Díaz de Bustamante	3p
 José Diaz de León	3mu
-José Díaz de Quijano	3Wmǵ
+José Díaz de Quijano	3Wm
 José Díaz Fernández	1W
 José Díaz Fuentes	3s
 José Díaz Gamones	3r
@@ -641,5 +641,5 @@ José Durán Santibáñez	3EFǫ
 José Durbán Orozco	3W
 José Duro|José António Duro	3Wǵ
 José Duro y Garcés	3c
-José Dutra dos Santos	3BCEǈǭ
+José Dutra dos Santos	3BCEǈ
 José D. Zuñiga	3cy

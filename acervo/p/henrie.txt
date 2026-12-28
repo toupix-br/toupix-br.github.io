@@ -31,7 +31,7 @@ Henri Emmanuelli	3W
 Henrie Mutuku	3m
 Henri Endzanga	3EF
 Henri Enguehard	3r
-Henri Eninful	3EFǪǯ
+Henri Eninful	3EFǪ
 Henri Epalle	3EĬ
 Henri Epstein	3cpt
 Henry Ermice|Henri Ermice	3W
@@ -45,7 +45,7 @@ Henri Espinouze	3p
 Henri Espirac	3m
 Henri Essette	3cy
 Henri Esteve	3aǶ
-Henriët	3ȉ
+Henriët	3Ȇ
 Henrieta Delavrancea	3r
 Henrieta Farkašová	2E
 Henrieta Horvátová	3E
@@ -62,7 +62,7 @@ Henri-Étienne Beaunis	3cyĔě
 Henri-Étienne Dérivis	3Om
 Henri Sainte-Claire Deville|Henri Étienne Sainte-Claire Deville	2c
 Henri Étiévant	3ad
-Henrietta	2Ȋȏ
+Henrietta	2ȇȌ
 Henrietta A. Bingham	3Wǵ
 Henrietta Ajaegbu	3Eī
 Henrietta Amelia Leeson	3a
@@ -95,7 +95,7 @@ Henrietta Colborne	3EĬ
 Henrietta Collins Bartlett	3W
 Henrietta Constance Smithson|Harriet Smithson	3am
 Henrietta Crosman	3aǷ
-Henrietta Csiszár	3EFjǯ
+Henrietta Csiszár	3EFj
 Henrietta Dozier|Henrietta Cuttino Dozier	3r
 Henrietta Dana Leonard	3p
 Henrietta Davidson Bailey	3p
@@ -192,12 +192,12 @@ Henrietta Wilhelmina Fernholm	3a
 Henrietta Willmore	3m
 Henrietta Wilson	3Wcly
 Henriett Czerovszky	3am
-Henriette	3ȏ
+Henriette	3Ȍ
 Henriëtte Addicks	3p
 Henriette Adélaïde Villard Beaumesnil	3Om
 Henriette Agnete Kitty von Kaulbach	3mp
 Henriette Aire	3W
-Henriette Akaba	3EFjǪǯ
+Henriette Akaba	3EFjǪ
 Henriette Akofa	3W
 Henriette Alice McCrea-Metcalf	3W
 Henriette Amelie de Nerha	3Wě
@@ -256,7 +256,7 @@ Henriette Cejpek	3a
 Henriette Celarié	3W
 Henriette Chandet	3ě
 Henriette Chantavoine	3W
-Henriette Charasson	3Wǵ
+Henriette Charasson	3W
 Henriette Chardak	3W
 Henriette Christiane von Hagen	3W
 Henriette Comte-Anavoisard|Henriette Comte	3Eī
@@ -462,7 +462,7 @@ Henriette Richter-Röhl	3am
 Henriette Robert	3p
 Henriette Robitaillie	3WĴ
 Henriette Roggers	3a
-Henriette Roland Holst	2Wǵ
+Henriette Roland Holst	2W
 Henriette Rolin-Lagrange	3p
 Henriëtte Ronner-Knip	2p
 Henriette Roosenburg	3W
@@ -492,7 +492,7 @@ Henriette Smeby	3E
 Henriette Sontag	2Oam
 Henriette-Sophie Georgeon	3Wm
 Henriette Spitzeder	3Oam
-Henriette Steenstrup	3aǳ
+Henriette Steenstrup	3a
 Henriette Stenkvist	3EN
 Henriette Strauss	3Wa
 Henriette Strindberg	3Om
@@ -542,8 +542,7 @@ Henriette Wyeth	3p
 Henriette Youanga	3E
 Henriette Yvonne Stahl	3W
 Henriette Zimmeck	3a
-Henriette Zobel	3Ǵ
-Henriett Hellebrand	3Wpǵ
+Henriett Hellebrand	3Wp
 Henriett Koósz	3ET
 Henriët van der Meer	3E
 Henri-Eugène Brochet|Henri Brochet	3Wp

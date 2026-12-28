@@ -44,7 +44,7 @@ Maria Samson	3EOam
 Maria Samuela	3W
 Maria Samungi	3E
 María Sancha	3E
-Maria Sanchez	1EFTWjǫǬǯǵ
+Maria Sanchez	1EFTWjǫǬǵ
 María Sánchez Blanco	3m
 María Antonia Sánchez Lorenzo|María Sánchez Lorenzo	3ET
 Maria Sanchez Madoz	3E
@@ -121,7 +121,7 @@ Maria Schilder	3cly
 Maria Schildknecht	3a
 Maria Schmidt	1Oamě
 Maria Schmitz	3W
-Maria Schneider	1hmĀħǴ
+Maria Schneider	1hmĀħ
 Maria Schneider-Senyuk	3p
 Mária Schneller	3p
 Maria Schockel-Rostowskaja	3s
@@ -163,7 +163,7 @@ Maria Sękowska	3p
 Mariasela Álvarez	3rǴ
 Maria Selbing	3a
 Maria Selebam de Cattani	3cly
-Maria Selena	3EKǴ
+Maria Selena	3EK
 María Selene Alborzen	3EN
 Maria Seletskaja	3hm
 Maria Selin	3E
@@ -189,7 +189,7 @@ Maria Sergeyevna Griboedova	3m
 Maria Sergeyevna Sorokina	3n
 Maria Serna	3cl
 Maria Serra	3mĨ
-María Serrano Serrano	3mǴ
+María Serrano Serrano	3m
 Maria Seto	3m
 Maria Seton	3cl
 Maria Ševčíková|Marie Ševčíková	3EFj
@@ -197,13 +197,12 @@ Maria Severa|Maria Severa Onofriana	2m
 Maria Severin	3E
 Maria Severina	3EXcy
 María Severini	3am
-Maria Sevilla Paris	3Wǵ
+Maria Sevilla Paris	3W
 Maria Sewcz	3W
 Maria Seweryn	3a
 Maria Seyda	3p
 Maria S. Floro	3ě
 Maria Shandi	3a
-Maria Sharapova	1Ǵ
 María Shaw	1E
 Maria Shcherbakovskaya	3E
 Maria Shegurova	3E
@@ -272,7 +271,7 @@ Maria Skalińska	3cly
 Maria Skårdal	3EV
 Maria S. Karpuk	3cly
 Maria Składanek	3ě
-Maria Skobtsova	2Wfǵǽ
+Maria Skobtsova	2Wfǽ
 Maria Skorsiuk	3n
 Maria Skoula	3a
 Maria Skowrońska	3p
@@ -293,14 +292,13 @@ Maria Smirnova|Mariia Smirnova	3EG
 Maria Smith-Falkner	3ě
 Maria Smolnikova	3a
 Maria Snejina	3Om
-Maria Snyder	3Ǵ
 Mari Asō	3m
 Maria Sobocińska	3a
 Maria Sobol	3E
 María Sobrino Morillas	3W
 María Socas	3a
 Maria Soccor	3ad
-Socorro Latasa Miranda|María Socorro Latasa	3Wǵ
+Socorro Latasa Miranda|María Socorro Latasa	3W
 Maria Sødahl	3d
 Maria Söderström	3E
 Maria Sofianska	3mĨ
@@ -326,10 +324,10 @@ María Soledad Moleón	3cly
 María Soledad Ruiz	3cy
 María Soledad Ruiz Capillas	3Ĕ
 Maria Soledad Torres Acosta|Soledad Torres Acosta	3ė
-Mariasole Di Maio	3aǴ
+Mariasole Di Maio	3a
 Maria Sole Mansutti	3a
 Maria Solé Ollé	3cy
-Mariasole Pollio	3aǲǴ
+Mariasole Pollio	3aǴ
 Maria Sole Tognazzi	3d
 Maria Solheim	3Emuķ
 Maria Sol Lavanga	3EVī
@@ -378,7 +376,7 @@ Mária Spoločníková	3p
 Maria Spötl	3ps
 Maria Springer	3Wǵ
 Mariassunta Giannetti	3ě
-Máriássy	3ȇ
+Máriássy	3Ȅ
 Maria Staafgård	3Eī
 Maria Staak	3m
 Maria Stader	3OWm
@@ -409,10 +407,10 @@ Maria Steensma	3E
 Maria Ștefan	1E
 Maria Stefania	3m
 Maria Stefanopoulou	3Eī
-Maria Stella	3Wȍȏ
+Maria Stella	3WȊȌ
 Maria Stella de Novaes	3cklqwy
 Maria Stella Masocco	3E
-Maria Stella Splendore	3İǴ
+Maria Stella Splendore	3İ
 Maria Stella Tolbar	3aİ
 Maria Sten	3Wacdě
 Maria Stenz	3am
@@ -428,7 +426,7 @@ Maria Stiegelis	3a
 Maria Stodolna	3Eī
 Maria Stokholm	3a
 Maria Stokowska-Misiurkiewicz	3a
-Maria Stolbova	3EǴ
+Maria Stolbova	3E
 Maria Stolzman-Prylińska	3Om
 Maria Stona	3Wǵ
 María Stoopen	3W
@@ -470,7 +468,6 @@ María Susana Vigna	3cly
 Maria Susanna Cooper	3Wǵ
 Maria Susanna Cummins	3WĴ
 Maria Susanne Kübler	3W
-María Susini	3Ǵ
 Maria Suszyńska-Bartman|Maria Suszyńska-Bartmann	3W
 Maria Sveholm	3E
 Maria Svensson	3EFj

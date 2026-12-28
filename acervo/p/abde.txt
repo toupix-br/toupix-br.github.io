@@ -5,12 +5,12 @@ Abdeen Abdul	3EF
 Abdee Negara	3m
 Abde Ezzalzouli	2EFǠǦǪ
 Abdelaal Abdelaal	3EV
-Abdelâali Zahraoui|Abdelali Zahraoui	3EFǪǯ
+Abdelâali Zahraoui|Abdelali Zahraoui	3EFǪ
 Abdel Aal Rashed	3E
 Abdel Abqar	2EFǪǭ
 Abdel Achrian	3a
 Abdeladim Chennaoui	3a
-Abdeladim Khadrouf	3EFǪǯ
+Abdeladim Khadrouf	3EFǪ
 Abdelá Fala	3E
 Abdel Aguilar	3EFǫ
 Abdel Al Badaoui	3EFǪ
@@ -59,7 +59,7 @@ Abdel Azim Ashry	3EK
 Abdel Azim El-Shoura	3EF
 Abd El Azim Wazir	3W
 Abdel Azim Zaher	3m
-Abdelaziz	3ȏ
+Abdelaziz	3Ȍ
 Abdelaziz Abbès	3C
 Abdelaziz Abdi	3W
 Abdelaziz Abidi	3EF
@@ -70,17 +70,16 @@ Abdelaziz Ali Guechi	3EFǪ
 Abdelaziz al-Maghrawi	3Wm
 Abdelaziz al-Malzuzi	3Wě
 Abdelaziz Al-Nemash	3a
-Ábdel Aziz ar-Rantisi|Abdel Aziz al-Rantissi	2Ĕǹ
+Ábdel Aziz ar-Rantisi|Abdel Aziz al-Rantissi	2Ĕ
 Abdel Aziz Al-Rashid	3Wě
 Abdelaziz Amachi	3EFǪ
 Abdelaziz Baraka Sakin	3W
-Abdelaziz Barik	3ǲ
 Abdelaziz Barrada	2EFǔǢǪǯ
 Abdelaziz Belkhodja	3W
 Abdelaziz Ben Abdallah	3EV
 Abdelaziz Ben Ammar	3E
 Abdelaziz Ben El Hadj Ibrahim Al Thaminy	3W
-Abdelaziz Benhamlat big ESCRO	3EFǪǭ
+Abdelaziz Benhamlat big ESCRO	3EFǪ
 Abdelaziz Bennij	3EFǪ
 Abdelaziz Ben Rais	3p
 Abdelaziz Ben Tifour	3CEFǢǪǯ
@@ -122,7 +121,7 @@ Abdelaziz Hamedi	3EFǪ
 Abdelaziz Hammi	3EU
 Abdelaziz Ismail	3Ĕ
 Abdelaziz Kacem	3W
-Abdelaziz Kamara	3EFǢǪǭ
+Abdelaziz Kamara	3EFǢǪ
 Abdelaziz Kerkache	3CEFǪ
 Abdel Aziz Khalil	3a
 Abdelaziz Lasram	3EFǪ
@@ -148,13 +147,13 @@ Abdelaziz Rouaïghia	3EFǪ
 Abdelaziz Safsafi	3EFǪ
 Abdelaziz Sahere	3Eī
 Abd Elaziz Sallam	3W
-Abdelaziz Sanqour	3EFǬǭ
+Abdelaziz Sanqour	3EFǬ
 Abd El Aziz Seif-Eldeen	3ĝ
 Abdelaziz Sfar	3E
 Abdelaziz Sheikh-Eldin	3EFǪ
 Abdelaziz Souleimani	3EFǪǮ
 Abdelaziz Stati	3m
-Abdelaziz Tawfik	3EFǪǯ
+Abdelaziz Tawfik	3EFǪ
 Abdelaziz Touilbini	3EU
 Abd-El-Aziz Yousef	3EF
 Abdel Aziz Zaibi	3E
@@ -168,7 +167,7 @@ Abdelbasset Hannachi	3EĬ
 Abdelbasset Zekhnini	3W
 Abdel Bouhazama	3CEFǢ
 Abdel Bousbiba	3m
-Abdelcarim Aljili|Abdul Karim Jili	3WǵǼ
+Abdelcarim Aljili|Abdul Karim Jili	3WǼ
 Abdel Diarra	3EFǪ
 Abdel Djaadaoui	3CEFǪ
 Abdel Djalil Bouanani	3E
@@ -206,7 +205,7 @@ Abdelfattah Lourak	3ĝ
 Abdel Fattah Rashed	3am
 Abdel Fattah Sayed Ibrahim	3E
 Abdelfettah Bennis	3Wm
-Abdelfettah Boukhriss	3EFǪǭ
+Abdelfettah Boukhriss	3EFǪ
 Abdelfettah El Kharazi	3EF
 Abdelfettah Fakhouri	3EF
 Abdelfettah Mouddani	3EFgǪ
@@ -225,7 +224,7 @@ Abd El Ghani Ben Massaoud Azzamouri	3Ĕ
 Abdelghani Ben Tara	3a
 Abdelghani Boudehouche	3EFǪ
 Abdelghani Bouzidi	3EFǪ
-Abdelghani Demmou	3EFǪǭ
+Abdelghani Demmou	3EFǪ
 Abdelghani El Mansouri	3EFǪ
 Abdelghani Gtaib	3Eī
 Abdel Ghani Guériguer	3E
@@ -233,7 +232,7 @@ Abdelghani Hamel	3ĝ
 Abdelghani Ibrahim	3Wǵ
 Abdelghani khachabi	3E
 Abdel Ghani Loukil	3E
-Abdelghani Mouaoui	3EFǪǮ
+Abdelghani Mouaoui	3EFǪ
 Abdelghani Nouidra	3E
 Abdelghani Sannak	3a
 Abdelghani Zaghali	3Eī
@@ -281,14 +280,14 @@ Abdelhak Assal	3EF
 Abdelhak Atek	3EFǪ
 Abdelhak Belahmeur	3EFǢǪ
 Abdelhak Benaniba	3EFǢ
-Abdelhak Benchikha	3CEFǪǯ
+Abdelhak Benchikha	3CEFǪ
 Abdelhak Ben Salah	3E
 Abdelhak Bouhalissa	3E
 Abdelhak Boutasgount	3EFǢ
 Abdelhak Djouadi	3c
 Abdelhak El Ghaadaoui	3EF
 Abdelhak Hameurlaine	3ET
-Abdel-Hakim Abdallah	3EFǢǪǭ
+Abdel-Hakim Abdallah	3EFǢǪ
 Abdelhakim Aklidou	3EF
 Abdel Hakim Amer	2ǽ
 Abdelhakim Amokrane	3EFǪ
@@ -306,11 +305,11 @@ Abdel Hakim Laleye	3Wd
 Abdelhakim Laref	3CEFǪ
 Abdelhakim Maazouz	3Eī
 Abdelhakim Mlaab	3Eī
-Abdelhakim Omrani	3EFǢǪǯ
+Abdelhakim Omrani	3EFǢǪ
 Abdel-Hakim Ourghi	3f
 Abdel Hakim Qasem	3W
 Abdelhakim Sameur|Abdelhak Sameur	3EFǪ
-Abdelhakim Serrar	3CEFǪǭ
+Abdelhakim Serrar	3CEFǪ
 Abdel Hakim Shelmani	3EFǪ
 Abdelhakim Zouita	3EK
 Abdelhak Kherbache	3E
@@ -330,11 +329,11 @@ Abdelhak Zakaria	3Eī
 Abdelhak Zerouali	3Wa
 Abdelhali Chaiat	3EFǩ
 Abd Elhalim	3EV
-Abdel Halim Ali	3CEFmǪǮ
+Abdel Halim Ali	3CEFmǪ
 Abdel Halim Al-Masoudi|Abdelhalim Messaoudi	3W
 Abdel Halim Al-Masry	3W
 Abdel-Halim Azzi	3ET
-Abdelhalim Bensmaia	3Wmǵ
+Abdelhalim Bensmaia	3Wm
 Abdelhalim Bouarara	3CEFǪ
 Abdelhalim Guidouh	3EFǪ
 Abdelhalim Hachaichi	3E
@@ -356,7 +355,7 @@ Abd Elhameed Elshamy	3c
 Abdelhamid Ababsa	3Wmǵ
 Abdelhamid Abdou	3EFǪǭ
 Abdelhamid Abduni	3E
-Abdelhamid Abuhabib	3EFǯ
+Abdelhamid Abuhabib	3EF
 Abdel Hamid Ahmed	3EFǪ
 Abdelhamid Ait Boudlal	3EFǪ
 Abdelhamid al-Rachody	3W
@@ -386,9 +385,9 @@ Abdelhamid Hadjiat	3Wě
 Abdel Hamid Hamdi	3EFgǪ
 Abdelhamid Hassan	3EFǪ
 Abdelhamid Henia	3ě
-Abdelhamid Hergal	3EFǪǮ
+Abdelhamid Hergal	3EFǪ
 Abdelhamid Kanzari	3EFǪ
-Abdelhamid Kermali	3CEFǢǪǮ
+Abdelhamid Kermali	3CEFǢǪ
 Abdel Hamid Khamis	3E
 Abdelhamid Laghouati	3Wǵ
 Abdelhamid Laouar	3ct
@@ -413,7 +412,7 @@ Abdelhamid Zerrifi	3Eī
 Abdelhamid Zmit	3E
 Abdelhamid Zouba	3CEFǢǪ
 Abdelhani Kenzi	3EU
-Abdelhaq Ait Laarif	3EFǪǯ
+Abdelhaq Ait Laarif	3EFǪ
 Abdelhaq El Jai	3ct
 Abdelhaq Nadir	3EU
 Abdelhaq Talhaoui	3EF
@@ -431,7 +430,7 @@ Abdelilah Basbousi	3a
 Abdelilah Belkziz	3W
 Abdelilah Benhaddar	3W
 Abdelilah Benkirane	2Ǻ
-Abdelilah Fahmi	3EFǪǭ
+Abdelilah Fahmi	3EFǪ
 Abdelilah Galal	3EFǪ
 Abdelilah Hafidi	3EFǪ
 Abdelilah Hamdouchi	3W
@@ -450,7 +449,7 @@ Abdel Jabbar Adwan	3W
 Abdel Jabbar Bel Gnaoui	3EK
 Abdel Jabbar Dhifallah	3E
 Abdeljabbar El Euch	3W
-Abdeljabbar Louzir	3aǳ
+Abdeljabbar Louzir	3a
 Abdeljalil Abouhamada	3EU
 Abdeljalil Aïd	3EFǪ
 Abdeljalil Boumehdi	3E
@@ -466,7 +465,7 @@ Abdeljelil Bedoui	3ě
 Abdeljelil Bouguerra	3ě
 Abdeljelil Temimi	3ě
 Abdeljelil Zaouche	3Ĕ
-Abd el-Kader|Abdelkader El Djezairi	1Wcǵȏ
+Abd el-Kader|Abdelkader El Djezairi	1WcȌ
 Abdel-Kader Abbes	3EĬ
 Abdelkader Aït Hamouda	3EFǢǪ
 Abdelkader Aït Ouarabi	3ĝ
@@ -489,7 +488,7 @@ Abdelkader Benali	3W
 Abdelkader Benarab	3W
 Abdelkader Benayada	3EFǪ
 Abdelkader Ben Bouali	3EFǢǭ
-Abdelkader Ben Hassen	3CEFǪǮ
+Abdelkader Ben Hassen	3CEFǪ
 Abdel Kader Ben Kamel	3E
 Abdelkader Bensalah|Abd al-Qadir ibn Saleh	2WǺ
 Abdelkader Bentobdji	3W
@@ -512,13 +511,13 @@ Abdelkader Djeriou	3a
 Abdelkader El Allam	3CEFǪ
 Abelkader El Brazi|Abdelkader El Brazi	3EFgǪ
 Abdelkader El-Khaldi	3Wm
-Abdelkader El Khiati	3EFǪǯ
+Abdelkader El Khiati	3EFǪ
 Abdelkader El Medjaoui	3W
 Abdelkader El Mouaziz	3E
 Abdelkader Fahli	3E
 Abdelkader Fassi Fehri	3W
-Abdelkader Ferhaoui	3CEFǢǪǯ
-Abdelkader Fréha	3EFǢǪǮ
+Abdelkader Ferhaoui	3CEFǢǪ
+Abdelkader Fréha	3EFǢǪ
 Abdel Kader Gangani	3EU
 Abdelkader Ghalem	3EFgǪ
 Abdelkader Ghezzal	2EFǢǪǮ
@@ -531,7 +530,7 @@ Abdelkader Hachlaf	3Eī
 Abdelkader Hadj Hamou	3W
 Abdel Kader Haidara|Abdoul Kader Haïdara	3W
 Abdelkader Harizi	3EFǪ
-Abdelkader Hassan El Assimi	3Wǵ
+Abdelkader Hassan El Assimi	3W
 Abdelkader Horr	3EFǪǭ
 Abdelkader Ighili	3EFǪ
 Abdelkader Ikkal	3E
@@ -564,7 +563,7 @@ Abdel Kader Motaa	3a
 Abdelkader Moukhtatif	3EF
 Abdelkader Muhammed Al-Kaf	3Wm
 Abdelkader Ouaraghli	3EFgǪ
-Abdelkader Oueslati	3EFǛǢǪǭ
+Abdelkader Oueslati	3EFǛǢǪ
 Abdelkader Ould Makhloufi	3EU
 Abdelkader Perez	3Ě
 Abdel Kader Rabieh	3EK
@@ -593,11 +592,11 @@ Abdelkader Zerrar	3CEFǢǪ
 Abdelkader Zrouri	3E
 Abd-el-Kadir Benissa	3W
 Abdel Kafi Ragab	3EFgǪ
-Abdelkahar Kadri	3EFǪǯ
+Abdelkahar Kadri	3EFǪ
 Abdel Kalil	3Eī
 Abdelkareem Khattab	3E
-Abdelkarim|Abdelkrim|Abdelkarim Zemhoute	3ǳȌȏ
-Abdel Karim Al Kabli	3Wmǵ
+Abdelkarim|Abdelkrim|Abdelkarim Zemhoute	3ǳȉȌ
+Abdel Karim Al Kabli	3Wm
 Abdelkarim Badjadja	3ě
 Abdelkarim Benhenia	3EFǪ
 Abdelkarim Ben Zahra	3E
@@ -616,7 +615,7 @@ Abdelkarim Naamani	3E
 Abdelkarim Nafti	3EFǪ
 Abdelkarim Nazir	3CEFǪ
 Abdelkarim Rouibbet	3E
-Abd El-Karim Sakr	3EFǪǮ
+Abd El-Karim Sakr	3EFǪ
 Abdelkarim Tabbal	3Wǵ
 Abdelkarim Zbidi	3Ĕ
 Abdelkarim Zidani	3EFǪ
@@ -630,7 +629,7 @@ Abdelkérim Souleyman Tério	3W
 Abdelkhader Houamel	3p
 Abdel Khadr El-Touni	3E
 Abdel Khadr Jaidi	3E
-Abdelkhaled Fahid|Abdelkhalek Fahid	3aǳ
+Abdelkhaled Fahid|Abdelkhalek Fahid	3a
 Abdelkhalek El-Banna	3ES
 Abdelkhalek Hamidouch	3EFǪ
 Abdelkhalek Koullab	3W
@@ -668,7 +667,7 @@ Abdelkrim hashem Al-murtadha	3Wm
 Abdelkrim Hohoud	3E
 Abdelkrim Jinani	3CEFǪ
 Abdelkrim Jouiti	3W
-Abdelkrim Kerroum	3CEFǢǪǮǯ
+Abdelkrim Kerroum	3CEFǢǪ
 Abdelkrim Krai	3Eī
 Abdelkrim Laribi	3EFgǢǪ
 Abdelkrim Latrèche	3CEFǪ
@@ -696,7 +695,7 @@ Abdellah Baida	3W
 Abdellah Béhar	3Eī
 Abdellah Belhouchet	3ĝ
 Abdellah ben Hassoun	3ė
-Abdellah Ben Kerriou	3Wǵ
+Abdellah Ben Kerriou	3W
 Abdellah Benmansour	3p
 Abdellah Benmenni	3E
 Abdellah Ben Saleh Al Koutami	3cy
@@ -725,7 +724,7 @@ Abdellah Falil	3Eī
 Abdellah Farah	3EFǪ
 Abdellah Ferkous	3ad
 Abdellah Haidane	3E
-Abdellah Haimoud	3EFǪǯ
+Abdellah Haimoud	3EFǪ
 Abdellah Hammoudi	3Wcě
 Abdellah Hezil|Abdallah Hezil	3EU
 Abdellah Hida	3EĬ
@@ -754,10 +753,10 @@ Abdallah Tazi|Abdellah Tazi	3EFǪ
 Abdellah Tibazi	3EU
 Abdellah Zahraoui|Abdullah Al-Zahrawi	3m
 Abdellah Zaki	3mp
-Abdellah Zoubir	3EFǢǯ
-Abdel Lamanje	3EFǢǪǭ
+Abdellah Zoubir	3EFǢ
+Abdel Lamanje	3EFǢǪ
 Abdellatief Abouheif	3EN
-Abdellatif Aboukoura	3EFǪǬǹ
+Abdellatif Aboukoura	3EFǪǬ
 Abdel Latif Ahmed	3EV
 Abdellatif Akhrif	3EF
 Abdellatif Aloui	3W
@@ -784,7 +783,7 @@ Abdellatif Iraki	3CEFgǪ
 Abdellatif Janati-Idrissi	3cy
 Abdellatif Jebrou	3W
 Abdellatif Jouahri	3ě
-Abdellatif Jrindou	3CEFǪǯ
+Abdellatif Jrindou	3CEFǪ
 Abdellatif Kechiche	2ad
 Abdel Latif Khalaf	3E
 Abdellatif Laâbi	3Wǵ
@@ -804,7 +803,7 @@ Abdelmadjed Touil	3Eī
 Abdelmadjid Abadli	3EFǪ
 Abdelmadjid Benatia	3CEFǪ
 Abdelmadjid Djoumad	3cy
-Abdelmadjid Kaouah	3Wǵ
+Abdelmadjid Kaouah	3W
 Abdelmadjid Krokro	3EFǢǪ
 Abdelmadjid Mada	3Eī
 Abdelmadjid Meskoud	3m
@@ -821,7 +820,7 @@ Abdelmajid Ben Jeddou	3W
 Abdelmajid Benjelloun	3Wpěǵ
 Abdelmajid Ben Messaoud	3p
 Abdelmajid Bourebbou	3CEFǢǪ
-Abdelmajid Bouyboud	3CEFǪǮ
+Abdelmajid Bouyboud	3CEFǪ
 Abdelmajid Charfi	3W
 Abdelmajid Chetali	3CEFǪǯ
 Abdelmajid Djae	3EFǢǪ
@@ -839,7 +838,7 @@ Abdelmajid Lamine	3Wp
 Abdelmajid Lamriss	2EFǪǭ
 Abdel Majid Merdassi	3W
 Abdel Majid Naji	3EFKǪ
-Abdelmajid Oulmers	3EFǢǪǯ
+Abdelmajid Oulmers	3EFǢǪ
 Abdelmajid R'chich	3d
 Abdelmajid Saadellah	3W
 Abdelmajid Sebbata	3W
@@ -848,13 +847,13 @@ Abdelmajid Shaita	3EFǪ
 Abdelmajid Tlemçani	3EFǪ
 Abdelmalek Abbes	3EFǪ
 Abdelmalek Alaoui	3ě
-Abdelmalek Ali Messaoud	3EFǢǪǭ
+Abdelmalek Ali Messaoud	3EFǢǪ
 Abdelmalek Amara	3EFǢǪ
 Abdelmalek Belghiti	3W
 Abdelmalek Bettouaf	3EFǪ
 Abdelmalek Bitam	3EFǪ
 Abdelmalek Bouguermouh	3W
-Abdelmalek Cherrad	3EFǪǮ
+Abdelmalek Cherrad	3EFǪ
 Abdelmalek Djeghbala	3CEFǪ
 Abdel Malek El Hasnaoui	3EFǜǪ
 Abdelmalek Guenaizia	3ĝ
@@ -869,10 +868,10 @@ Abdelmalek Rahou	3EU
 Abdelmalek Sayad	3Wfě
 Abdelmalek Sellal|Abd al-Malek Selal	2Ǻ
 Abdelmalek Slahdji	3E
-Abdelmalek Ziaya	3EFǪǮ
+Abdelmalek Ziaya	3EFǪ
 Abdelmalek Zoughailech	3cy
 Abdelmalik Aouameur	3EFǪ
-Abdel Malik Hsissane	3EFǢǪǯ
+Abdel Malik Hsissane	3EFǢǪ
 Abdel-Malik Ladjali	3EU
 Abdelmalik Lahoulou	3Eī
 Abdelmalik Muktar	3EN
@@ -886,7 +885,7 @@ Abdel-Mohsen M. Morsi	3cy
 Abdel Mohsen Saad	3ES
 Abdel Mohsin Musellem	3Wǵ
 Abdel Momen Al-Naqash	3W
-Abdelmonaim Boussenna	3mǲ
+Abdelmonaim Boussenna	3m
 Abdelmoneem Derbali	3EFǪ
 Abdel Moneim Abdel Hai	3W
 Abdel Moneim Aboul Fotouh	2Ĕ
@@ -935,7 +934,7 @@ Abdel Nadini	3ET
 Abdel Nasser Al-Hamad	3W
 Abdel Nasser Barakat	3CEF
 Abdel Nasser El-Gohary	3Wǵ
-Abdelnasser Ouadah	3CEFǢǪǯ
+Abdelnasser Ouadah	3CEFǢǪ
 Abdel Nasser Tawfik	3c
 Abdelnour Soualhia	3EFǢ
 Abdeloehap Yahia	3EFǩ
@@ -946,7 +945,7 @@ Abdelouahab Mokrani	3p
 Abdelouahab Tizarouine	3EFǪ
 Abdelouahad Abdessamad	3EFǪ
 Abdelouahed Ben-Ncer	3c
-Abdelouahed Chakhsi	3EFǪǭ
+Abdelouahed Chakhsi	3EFǪ
 Abdelouahed El Fassi	3Ĕ
 Abdelouahed Idrissi Chorfi	3E
 Abdelouahed Mountassir	3r
@@ -960,7 +959,7 @@ Abdel-Qader Yassine	3W
 Abdel Qawi Khalifa	3ĝ
 Abdel Qissi	3EUa
 Abdel Rab Idris	3m
-Abdelrafik Gérard	3EFǢǯ
+Abdelrafik Gérard	3EFǢ
 Abdelrahim Ahmed	3d
 Abdel Rahim Hassan	3a
 Abdelrahim Lahbibi	3W
@@ -1003,7 +1002,7 @@ Abdel Rahman Hammoud	3a
 Abdel Rahman Hassan	3a
 Abdelrahman Hesham	3EX
 Abd El-Rahman Ibrahim Muhammed	3Wm
-Abdelrahman Isaac Karongo	3EFǪǮ
+Abdelrahman Isaac Karongo	3EFǪ
 Abdel Rahman Kaaki	3EN
 Abdelrahman Kashkal	3E
 Abdelrahman Kuku	3EFǪǬ
@@ -1035,7 +1034,7 @@ Abdel Raouf Dafri	3d
 Abdelrauf Kerwash	3E
 Abdel Razak Al-Farjani	3EFǪ
 Abdel Razak Jaranah	3EFǪ
-Abdelrazaq Al Hussain	3EFǬǯ
+Abdelrazaq Al Hussain	3EFǬ
 Abdel Razek Ibrahim	3ES
 Abd El-Razzak El-Sanhuri	3W
 Abd El Razzaq Al-Jazaïri	3cĔ
@@ -1047,14 +1046,14 @@ Abdel Salaam El Dahshan	3a
 Abdel Salam Al-Maghribi	3EF
 Abdelsalam al-Majali	2Ĕ
 Abdel Salam Al Nabulsy	3a
-Abdelsalam Hamdy	3EFǪǯ
+Abdelsalam Hamdy	3EFǪ
 Abdel Salam Mesbah	3W
 Abdel Salam Nagah	3EFǪ
 Abdelsalam Omar	3EFǪ
 Abdel Salem Ben Magh Soula	3E
-Abdelsalem Ben Miloud Salem	3EFǪǭ
+Abdelsalem Ben Miloud Salem	3EFǪ
 Abdel Sattar Abdel Hadj	3ES
-Abdel Sattar Sabry	3EFǞǪǯ
+Abdel Sattar Sabry	3EFǞǪ
 Abdel Sattar Tarabulsi	3E
 Abdul-Tawab Yossef|Abdel Tawab Jusef	3WĴ
 Abdel Vares Sharraf	3EG
@@ -1092,10 +1091,10 @@ Abdelyalil Biar	3EN
 Abdel Zagré	3EFǪ
 Ab DeMarco	3E
 Ab DeMarco, Jr.	3E
-Abdé Maziane	3aǴ
+Abdé Maziane	3a
 Abdemon	3ǻ
 Abdem Ramón Lancini Villalaz	3Wcy
-Abdenago	3ȍ
+Abdenago	3Ȋ
 Abdenasser El Khayati	3EFǩ
 abdenbi dakir	3W
 Abdenbi El Beniwi	3a
@@ -1115,7 +1114,7 @@ Abdennour Laouni	3E
 Abdennour Mezzine	3WĔ
 Abdennour Siouane	3CEFǪ
 Abdennur Prado	3W
-Abdenour Amachaibou	3EFǣǯ
+Abdenour Amachaibou	3EFǣ
 Abdenour Belkheir	3EFǪ
 Abdenour Berkani	3EFgǪ
 Abdenour Boushaki	3W
@@ -1148,12 +1147,12 @@ Abderazak Doufikar	3EF
 Abderazak El Khalouki	3E
 Abdérazak Hamad	3E
 Abderazak Hatab	3EFǪ
-Abde Rebbach	3EFǪǮ
+Abde Rebbach	3EFǪ
 Abder El Kébir	3a
 Abderemane Dahalani	3EĬ
 Abderezak Suleman	3Eī
 Abderezzak Hellal	3W
-Abderhalden	3Ȃ
+Abderhalden	3ǿ
 Abderhaman Mami	3Ĕ
 Abderhmane Kirouche	3m
 Abder Isker	3d
@@ -1177,7 +1176,7 @@ Abderrahime Bouramdane	3Eī
 Abderrahim El Alam	3W
 Abderrahim El Haouzy	3Eī
 Abderrahim Elkhassar	3Wǵ
-Abderrahim El Meniari	3aǳ
+Abderrahim El Meniari	3a
 Abderrahim Goumri	3Eī
 Abderrahim Hamra	3EFǪ
 Abderrahim Hamraoui	3EFǪ
@@ -1198,7 +1197,7 @@ Abderrahim Souihi	3EU
 Abderrahim Souiri	3m
 Abderrahim Taleb	3C
 Abderrahim Tazi	3E
-Abderrahim Tounsi|Abdürrahim Tunsi	3aǳ
+Abderrahim Tounsi|Abdürrahim Tunsi	3a
 Abderrahim Zahiri	3EĬ
 Abderrahim Zhiou	3E
 Abderrahim Zitouna	3Eī
@@ -1231,7 +1230,7 @@ Abderrahmane Boutaib	3W
 Abderrahmane Boutrig	3EFgǪ
 Abderrahmane Chibane	3W
 Abderrahmane Daidj	3E
-Abderrahmane Derouaz	3CEFǪǭ
+Abderrahmane Derouaz	3CEFǪ
 Abderrahmane Diarra	3EFǪ
 Abderrahmane Djalti	3m
 Abderrahmane Djilali	3Wě
@@ -1253,9 +1252,9 @@ Abderrahmane Mansouri	3EĬ
 Abderrahmane Medjadel	3EFgǪ
 Abderrahmane Meftah	3EFǢǪ
 Abderrahmane Mehdaoui	3CEFǢǪ
-Abderrahmane Meziani	3EFǢǪǮ
+Abderrahmane Meziani	3EFǢǪ
 Abderrahmane Morceli	3Eī
-Abderrahmane Mssassi	3EFǪǯ
+Abderrahmane Mssassi	3EFǪ
 Abderrahmane Nasri	3EFǪ
 Abderrahmane Nehari	3EFǪ
 Abderrahmane Ould Mohand	3p
@@ -1266,7 +1265,7 @@ Abderrahmane Sayeh	3E
 Abderrahmane Sebbar	3EK
 Abderrahmane Selmi	3EFǪ
 Abderrahmane Sissako	2ad
-Abderrahmane Soukhane	3EFǢǪǮ
+Abderrahmane Soukhane	3EFǢǪ
 Abderrahmane Tahiri Jouti Hassani	3W
 Abderrahmane Taleb	3c
 Abderrahmane Tamada	3E
@@ -1288,9 +1287,9 @@ Abderrahman Sebti	3E
 Abderrahman Touiar	3E
 Abderrahmen Messaoud Debbih	3EV
 Abderramán Brenes	3E
-Abderramão|Abd al-Rahman	2Ȍ
+Abderramão|Abd al-Rahman	2ȉ
 Abderramão I|Abd ar-Rahman I	1c
-Abder Ramdane	3CEFǢǯ
+Abder Ramdane	3CEFǢ
 Abderraouf Ben Aziza	3EFǪǮ
 Abderraouf Ben Samir	3E
 Abderraouf Cherif	3Ĕ
@@ -1302,7 +1301,7 @@ Abderraouf Zarabi	3EFǪ
 Abderrashid Ibrahim	2W
 Abderrazak Afilal Alami Idrissi|Abderrazak Afilal el-Alami Idrissi	3ě
 Abderrazak Belagrouz	3Wf
-Abderrazak Belgherbi	3EFǪǭ
+Abderrazak Belgherbi	3EFǪ
 Abderrazak Ben Hassine	3Eī
 Abderrazak Ben Massaoud	3EV
 Abderrazak Boukebba	3Wǵ
@@ -1335,7 +1334,7 @@ Abdert Joseph	3EF
 Abderzak Bella	3EN
 Abder Ziriouhi	3EF
 Abdesalam Bouhjer	3W
-Abdesalam Kames	3EFǪǯ
+Abdesalam Kames	3EFǪ
 Abde Selassie Netsere	3EFǪ
 Abdeslam Achahbar	3Wm
 Abdeslam Akouzar	3EFǢǪ
@@ -1344,12 +1343,12 @@ Abdeslam Amraoui	3p
 Abdeslam Boualioui	3W
 Abdeslam Bouhcini	3a
 Abdeslam Boulaich	3m
-Abdeslam Bousri	3CEFǪǮ
+Abdeslam Bousri	3CEFǪ
 Abdeslam Chraïbi	3Wa
 Abdeslam Hili	3E
 Abdeslam Kelai	3d
 Abdeslam Khaloufi	3m
-Abdeslam Laghrissi	3EFǪǮ
+Abdeslam Laghrissi	3EFǪ
 Abdeslam Louah Khattabi	3Eī
 Abdeslam Mahmoudi	3ET
 Abdeslam Mebarakou	3EFǪ
@@ -1365,7 +1364,7 @@ Abdessadek Kouna	3EĬ
 Abdessadeq Cheqara	3m
 Abdessalam Ameknassi	3E
 Abdessalam Az-Zawawi	3W
-Abdessalam Benjelloun	3EFǪǮ
+Abdessalam Benjelloun	3EFǪ
 Abdessalem Abbassi	3ě
 Abdessalem Arous	3E
 Abdessalem Ayouni	3Eī
@@ -1376,7 +1375,7 @@ Abdessamad Aglagane	3cy
 Abdessamad Attahiri	3EFǩ
 Abdessamad Badaoui	3EFǪ
 Abdessamad Bounoua|Abdessamed Bounoua	3EFǪ
-Abdessamad Chahiri	3EFǪǭ
+Abdessamad Chahiri	3EFǪ
 Abdessamad Dialmy	3ě
 Abdessamad El Moubarki	3EFǪ
 Abdessamad Kenfaoui	3W
@@ -1387,14 +1386,14 @@ Abdessamad Ouhakki	3EFǪ
 Abdessamad Oukhelfen	3Eī
 Abdessamad Rafik	3EFǪ
 Abdessamed Bounacer	3EFǪ
-Abdessamed Miftah El Kheir	3aǳ
+Abdessamed Miftah El Kheir	3a
 Abdessatar Ben Aïssa	3m
 Abdesselam Adhouma	3EFǪ
 Abdesselam Adib	3ě
 Abdesselam Baccoush	3Wǵ
 Abdesselam Zaouche	3ĝ
 Abdesselem Ben Ismail	3EFǪ
-Abdesselem Ben Mohammed	3EFǢǮ
+Abdesselem Ben Mohammed	3EFǢ
 Abd as-Salam al-Hamidi|Abdesselem Lahmidi	3E
 Abdesselem Regragui	3E
 Abdesselem Saadaoui	3cy

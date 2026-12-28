@@ -8,9 +8,9 @@ Nona Fernández	3Wa
 Nona Gabrielyan	3Wps
 Nona Gaprindashvili	1E
 Nona Garson	3E
-Nonagase	3ȃ
+Nonagase	3Ȁ
 Nonagase Banka	3p
-Nona Gaye	3amǴǷ
+Nona Gaye	3amǷ
 Nona Hendryx	3m
 Uma no Naishi	3Wǵ
 Nona Ishikawa	3a
@@ -23,7 +23,7 @@ Nona Kiritani	3E
 Nona Liddell	3m
 Non Maria Stevenson Bellairs|Nona Maria Stevenson Bellairs	3Wcly
 Noname	26Rm
-Nonami Takizawa	3amǴ
+Nonami Takizawa	3am
 Nona Motekova	3cy
 Nona Noni	3m
 Nona Parker Johnson	3a
@@ -33,14 +33,14 @@ Nona Poghossian	3Wǵ
 Nona Reason	3EFgjǬ
 Nona Reeves	3m
 NonaRia	3Ā
-Nona Sobo	3aǴ
+Nona Sobo	3a
 Nonato|Raimundo Nonato de Lima Ribeiro	2Ǯ
 Nonato Bandeira	3Ĳ
 Nonato Marques	3ĳ
 Nona Yotova	3am
 Non Boonjumnong	3EU
 Nonchalant	3Rm
-Nonchev	3ȇ
+Nonchev	3Ȅ
 Noncho Vodenicharov	3Wam
 Noncompliant	3Dm
 Nonda	3s
@@ -50,19 +50,19 @@ Nondas	3BE
 Nondas Papantoniou	3EK
 Nondi_	3m
 Nondier Romero	3EFǫ
-Nondi Mahlasela	3EFjǪǮ
+Nondi Mahlasela	3EFjǪ
 Nondumiso Shangase	3E
 Nondumiso Tembe	3a
 Nonelela Yikha	3E
 None More Black	3mċ
-Nōnen	3ȃ
+Nōnen	3Ȁ
 Non-Eric	3m
 Nones Araújo	3W
 Non Evans	3E
 NonExist	3m
 Nonfic!	3mĐ
 A Nong	3W
-Nông	3Ȉ
+Nông	3ȅ
 Nongbee Kiatyongyut	3EU
 Nongberd Naphataya	3EU
 Nong Chachacha	3a
@@ -75,7 +75,7 @@ Nongkhai Sor.Prapatsorn	3EU
 Nong Lin	3ad
 Nongmaithem Anganthoibi	3cy
 Nongmaithem Pahari	3m
-Nongmaithem Ratanbala Devi	3EFjǬǮ
+Nongmaithem Ratanbala Devi	3EFjǬ
 Nong-Moon Hwang	3c
 Nongmuay Kokietgym	3EU
 Nongnuch Sanrat	3Eī
@@ -93,10 +93,10 @@ Non Harusaki	3a
 Nonhlanhla Mthandi	3EFjǪ
 Nonhlanhla Nyathi	3E
 Nonhle Beryl	3a
-Nóni	3ȏ
+Nóni	3Ȍ
 Noni Benegas	3Wǵ
 Noni Carter	3W
-Noni Dounia	3aǴ
+Noni Dounia	3a
 Nonie Buencamino	3a
 Nonie Darwish	3W
 Nonie Lynch	3m
@@ -112,7 +112,7 @@ Nonilobal Hien	3E
 Noni Madueke	2ǘ
 Nonini	3m
 Noni Olabisi	3p
-Nonique	3Ȇ
+Nonique	3ȃ
 Noni Răzvan Ene	3m
 Noni Salma	3ad
 Nonis Prodromou	3EF
@@ -135,8 +135,8 @@ Nonkululo Phephu	3cly
 Nonku Williams	3W
 Non Masamoto	3W
 Non Matsumoto	3EV
-Nonn	3Ȃ
-Nonna	3Ȍ
+Nonn	3ǿ
+Nonna	3ȉ
 Nonna Auská	3WĔ
 Nonna Bakun-Czubarow	3cl
 Nonna Bannister	3W
@@ -145,7 +145,7 @@ Nonna Belavina	3W
 Nonna Bella	3m
 Nonna Debonne	3EFjǢ
 Nonna Fialko	3a
-Nonna Grischajewa|Nonna Grishayeva	3Wamǳ
+Nonna Grischajewa|Nonna Grishayeva	3Wam
 Nonnaizab	3cy
 Nonna Karakashyan	3EX
 Nonna Kartavenko	3E
@@ -167,10 +167,10 @@ Nonnawat Salad	3EF
 Nonna Yastrebova	3n
 Nonna Zhuleva	3a
 Nonne Hall	3m
-Nonnemacher	3Ȃ
-Nonnenmacher	3Ȃ
-Nonner	3Ȃ
-Nonni	3ȏ
+Nonnemacher	3ǿ
+Nonnenmacher	3ǿ
+Nonner	3ǿ
+Nonni	3Ȍ
 Nonni Ardal Hammarström	3a
 Nonnie Griffin	3a
 Nonnie Moore	3W
@@ -185,7 +185,7 @@ Nonnosus Brand	3m
 Nonnosus Stettfelder	3W
 Nonn Panitvong	3cy
 Nono de Panópolis|Nonnus of Panopolis	2Wǵ
-Nonny	3mǴ
+Nonny	3m
 Nonny de la Peña	3d
 Nonny Hogrogian	3WĴ
 Nonny Nadirah	3a
@@ -205,7 +205,7 @@ Nonoha Abe	3EFjǬ
 Nonoha Kanbe	3E
 Nonoha Kume	3E
 Nonoho Matsumoto	3m
-Nonoka	3ȋ
+Nonoka	3Ȉ
 Nonoka Baba	3a
 Nonoka Imaizumi	3a
 Nonoka Ishikawa	3ad
@@ -230,9 +230,9 @@ Nono Legrand Gonwouo	3cy
 Nono Lubanzadio	3EFǪ
 Nono Maida	3a
 Nono Maldonado	3e
-Nonomiya	3ȃ
+Nonomiya	3Ȁ
 Nono Monzuluku	3m
-Nonomura	3ȃ
+Nonomura	3Ȁ
 Nonomura Sōitsu	3r
 Nono Nakajima	3a
 Nonong de Andres	3a
@@ -240,9 +240,9 @@ NoNoNo	3m
 Nono Nonono	3m
 No Nonsense	3Rm
 Nono Pongolo	3E
-Nono Pugliese	3mǴ
+Nono Pugliese	3m
 Nono Reinhold	3s
-Nonoshita	3ȃ
+Nonoshita	3Ȁ
 Nono Söderberg	3mu
 Nonoyama Kozan	3p
 Nonoy Baclao	3EK
@@ -252,7 +252,7 @@ Nono Zammit	3a
 Nonpareil Dempsey	3EU
 Non Parry	3m
 Non Phixion	3m
-Nonpoint	2mȀ
+Nonpoint	2m
 Nonserviam	3m
 Non Servium	3mċ
 Nonso Amadi	33m
@@ -261,7 +261,7 @@ Nonso Bassey	3m
 Non Stanford	3Eī
 Nonstop	2m
 Nontachai Sit-O	3EU
-Nontach Thanawatyanyong	3DamǴ
+Nontach Thanawatyanyong	3Dam
 Nontanun Anchuleepradit	3am
 Nontapan Jeansatawong	3EFǬ
 Nontapat Naksawat	3EFǬ
@@ -281,7 +281,7 @@ Nonthawat Klinchampasri	3EF
 Nonthawat Rak-ok	3EF
 Nontivich Tandavanitj	3cy
 Nont Muangngam	3EFgǬ
-Nontobeko Thandeka Ngema	3mǴ
+Nontobeko Thandeka Ngema	3m
 Nontokozo Mkhize	3m
 Nontsizi Mgqwetho	3Wǵ
 NonY	3į

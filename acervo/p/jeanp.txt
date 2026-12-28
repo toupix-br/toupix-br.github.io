@@ -59,9 +59,9 @@ Jean-Pascal Cogné	3c
 Jean-Pascal Curtillet	3EN
 Jean-Pascal Dubost	3W
 Jean-Pascal Duchemin	3c
-Jean-Pascal Fontaine	3EFǢǯ
+Jean-Pascal Fontaine	3EFǢ
 Jean-Pascal Hattu	3ad
-Jean-Pascal Mignot	3EFǢǭ
+Jean-Pascal Mignot	3EFǢ
 Jean-Pascal Polimon	3E
 Jean Pascal Pomian	3r
 Jean-Pascal Quilès	3m
@@ -76,11 +76,11 @@ Jean Pastré	3E
 Jean Patchett	3Ǵ
 Jean Paternotte	3EU
 Jean Patou	3EeĬ
-Jean Patric	3BEǯ
+Jean Patric	3BE
 Jean-Patrice Brosse	3m
 Jean Patrice Ndaki Mboulet	3EV
 Jean Patrick Reis|Jean Patrick	3ǈǯ
-Jean-Patrick	3ȍ
+Jean-Patrick	3Ȋ
 Jean-Patrick Abouna	3EFǪ
 Jean-Patrick Beaufreton	3W
 Jean-Patrick Benes	3d
@@ -98,7 +98,7 @@ Jean Patry	3EV
 Jean Pattikawa	3m
 Jean Patton	3u
 Jean Pattou	3r
-Jean Paul	1EWǳǵȏ
+Jean Paul	1EWǳǵȌ
 Jean-Paul Abadie	3o
 Jean-Paul Abalo	2EFǢǪǭ
 Jean-Paul Adam	3EN
@@ -106,7 +106,7 @@ Jean-Paul Adela	3EFǪ
 Jean-Paul Afif	3EK
 Jean-Paul Agosti	3p
 Jean-Paul A. Hobbs	3cy
-Jean-Paul Akono	3CEFǪǮ
+Jean-Paul Akono	3CEFǪ
 Jean-Paul Alata	3W
 Jean-Paul Alaux dit Gentil|Jean-Paul Alaux	3p
 Jean-Paul Alaux	3Wpr
@@ -177,7 +177,7 @@ Jean-Paul Bourre	3W
 Jean-Paul Bourseau	3cy
 Jean-Paul Boyer	3d
 Jean Paul Bredau	3Eī
-Jean-Paul Brigger	3CEFǮ
+Jean-Paul Brigger	3CEF
 Jean-Paul Brighelli	3W
 Jean-Paul Brisson	3ě
 Jean-Paul Brodbeck	3mĀĨ
@@ -238,7 +238,7 @@ Jean-Paul De Bruyne	3EF
 Jean-Paul de Dadelsen	3Wǵ
 Jean-Paul Defrang	3CEFg
 Jean Paul de Gua de Malves	3ctě
-Jean-Paul de Jong	3CEFǩǯ
+Jean-Paul de Jong	3CEFǩ
 Jean-Paul Dekiss	3Wd
 Jean-Paul Delahaye	3EFcfgtǢ
 Jean-Paul Delamotte	3W
@@ -280,7 +280,7 @@ Jean-Paul Faber	3E
 Jean-Paul Farcy	3E
 Jean-Paul Fargier	3Wd
 Jean-Paul Farré	3a
-Jean Paul Farrugia	3CEFǮ
+Jean Paul Farrugia	3CEF
 Jacques Favre de Thierrens|Jean-Paul Favre De Thierrens	3p
 Jeanpaul Ferro	3W
 Jean-Paul Fieri Soler	3E
@@ -341,7 +341,7 @@ Jean-Paul Hurt	3W
 Jean-Paul Ilopi	3W
 Jean-Paul Imbert	3m
 Jean Paulin	3EF
-Jean Paulista	3ĠǮ
+Jean Paulista	3Ġ
 Jean Paul Jacob	1ck
 Jean-Paul Jacobs	3W
 Jean-Paul Jacquier	3W
@@ -432,7 +432,7 @@ Jean-Paul Martinet	3E
 Jean-Paul Martinon	3f
 Jean-Paul Mathieu	3c
 Jean-Paul Maunick	3mu
-Jean-Paul Mauric	3mĒǾ
+Jean-Paul Mauric	3mĒ
 Jean Paul Mazaroz	3s
 Jean-Paul Medina	3E
 Jean-Paul Mehansio	3n
@@ -499,7 +499,7 @@ Jean-Paul Poulain	3m
 Jean-Paul Praet	3E
 Jean-Paul Prates	3ĳ
 Jean-Paul Proust	2Ǻ
-Jean-Paul Rabier	3CEFǢǭ
+Jean-Paul Rabier	3CEFǢ
 Jean-Paul Rappeneau	2d
 Jean-Paul Raths	3a
 Jean-Paul Reding	3cy
@@ -509,7 +509,7 @@ Jean Paul Richter	3Wc
 Jean-Paul Riopelle	3ps
 Jean-Paul Risch	3cy
 Jean-Paul Rössinger	3E
-Jean-Paul Rostagni	3EFǔǢǭ
+Jean-Paul Rostagni	3EFǔǢ
 Jean Paul Rouanet	3E
 Jean-Paul Rouland	3W
 Jean-Paul Roussillon	3a
@@ -558,7 +558,7 @@ Jean-Paul Valley	3E
 Jean Paul Van Bendegem	3cft
 Jean-Paul van Bilsen	3EFǩ
 Jean-Paul Vandel	3E
-Jean-Paul van Gastel	3CEFǩǯ
+Jean-Paul van Gastel	3CEFǩ
 Jean Paul Van Lith	3p
 Jean-Paul van Poppel	3EĬ
 Jean-Paul Vergnes	3ES
@@ -594,7 +594,7 @@ Jean Pecqueriaux	3E
 Jean Pecquet	3Ĕ
 Jean Pedersen	3clt
 Jean Pedrick	3W
-Jean Pedroso	3BEǭ
+Jean Pedroso	3BE
 Jean Pegot-Ogier|Jean-Bertrand Pégot-Ogier	3EpĬ
 Jean Peitevin de Saint André	3E
 Jean Peitrequin	3W
@@ -643,7 +643,7 @@ Jean Pesne	3p
 Jean Pessina	3E
 Jean Pessonneaux	3EFǢ
 Jean Peters	2aǷ
-Jean Petit	2CEFWrsĔěǢǭǯǵǼ
+Jean Petit	2CEFWrsĔěǢǯǵǼ
 Jean Petitclerc	3a
 Jean Petithuguenin	3WĴ
 Jean Petitot	3cfpt
@@ -663,7 +663,7 @@ Jean-Philibert Dessaignes	3cf
 Jean-Philibert Dumet	3p
 Jean Philip	1EĬ
 Jean-Philip Chabot	3E
-Jean Philippe	1mĒȍ
+Jean Philippe	1mĒȊ
 Jean Philippe Abraham	1E
 Jean-Philippe Adabra	3a
 Jean-Philippe Ansermet	3c
@@ -687,7 +687,7 @@ Jean-Philippe Bonrepaux	3E
 Jean-Philippe Bouchaud	3cě
 Jean Philippe Boulch	3E
 Jean-Philippe Brulé	3E
-Jean-Philippe Caillet	3EFǢǭ
+Jean-Philippe Caillet	3EFǢ
 Jean-Philippe Cantin	3E
 Jean-Philippe Cassan	3E
 Jean-Philippe Castillon	3cy
@@ -700,7 +700,7 @@ Jean-Philippe Collard-Neven	3mĨ
 Jean-Philippe Côté	3E
 Jean-Philippe Coyola	3E
 Jean - Philippe Cretton	3m
-Jean-Philippe Daguerre	3EVWamǳ
+Jean-Philippe Daguerre	3EVWam
 Jean-Philippe Dally	3EK
 Jean-Philippe Darcis	3o
 Jean-Philippe Daurelle	3E
@@ -779,7 +779,7 @@ Jean-Philippe Mateta	2EFǢǮ
 Jean-Philippe Mattio	3EFǢ
 Jean-Philippe Mauras	3m
 Jean-Philippe Maury	3o
-Jean-Philippe Mendy	3EFǢǮ
+Jean-Philippe Mendy	3EFǢ
 Jean-Philippe Merckaert	3m
 Jean-Philippe Méthélie	3EK
 Jean-Philippe Morin	3Ep
@@ -791,7 +791,7 @@ Jean-Philippe Ould Aoudia	3W
 Jean-Philippe Paré	3E
 Jean-Philippe Patrice	3E
 Jean-Philippe Pearson	3a
-Jean-Philippe Peguero	3EFǮ
+Jean-Philippe Peguero	3EF
 Jean-Philippe Perras	3a
 Jean-Philippe Perrot	3d
 Jean-Philippe Peyraud	3W
@@ -816,7 +816,7 @@ Jean-Philippe Rouxel	3EĬ
 Jean-Philippe Roy	3E
 Jean-Philippe Ruggia	3EP
 Jean-Philippe Rykiel	3mĨ
-Jean-Philippe Sabo	3EFǢǭ
+Jean-Philippe Sabo	3EFǢ
 Jean-Philippe Saïko	3EFǢ
 Jean-Philippe Salabreuil	3W
 Jean-Philippe Saliou	3E
@@ -877,7 +877,7 @@ Jean Piel	3Wf
 Jean Pier Mendiburu	3Wm
 Jean Pierné	3p
 Jean Piero Pérez	3EU
-Jean Pierre	1EȆ
+Jean Pierre	1Eȃ
 Jean-Pierre Abel-Rémusat	2WĔ
 Jean-Pierre Abossolo-Ze	3Eī
 Jean-Pierre Abraham	1W
@@ -924,7 +924,7 @@ Jean-Pierre Avrillon	3EFǢ
 Jean-Pierre Azéma	3ě
 Jean-Pierre Babelon	3ě
 Jean-Pierre Bacri	2Wa
-Jean-Pierre Bade	3CEFǢǭ
+Jean-Pierre Bade	3CEFǢ
 Jean-Pierre Baert	3EĬ
 Jean-Pierre Bagot	3a
 Jean-Pierre Baillod	3ĝ
@@ -935,7 +935,7 @@ Jean-Pierre Ballet	3EP
 Jean-Pierre Balmer	3EP
 Jean-Pierre Balpe	3Wǵ
 Jean-Pierre Barboni	3CEF
-Jean-Pierre Barda	3amǴ
+Jean-Pierre Barda	3am
 Jean-Pierre Barillet-Deschamps	3r
 Jean-Pierre Barou	3f
 Jean-Pierre Barra	3Eī
@@ -1098,7 +1098,7 @@ Pierre Clément|Jean-Pierre Clément	1Wdpě
 Jean-Pierre Cluysenaar	3r
 Jean-Pierre Cnoops	3hm
 Jean-Pierre Coallier	3a
-Jean-Pierre Coffe	3aǳ
+Jean-Pierre Coffe	3a
 Jean-Pierre Colusso	3Eī
 Jean-Pierre Cometti	3Wf
 Jean-Pierre Como	3mĀĨ
@@ -1122,7 +1122,7 @@ Jean-Pierre Cuif	3cy
 Jean-Pierre Cuny	3Wd
 Jean Pierre Curutchet	3W
 Jean-Pierre Custers	3EF
-Jean-Pierre Cyprien	3EFǢǭ
+Jean-Pierre Cyprien	3EFǢ
 Jean-Pierre Dalès	3E
 Jean-Pierre d'Amico	3m
 Jean-Pierre Danel	3mu
@@ -1151,7 +1151,7 @@ Jean-Pierre Delage	3a
 Jean Pierre Deland	3m
 Jean-Pierre Delarge	3W
 Jean Pierre de la Rosa	3EFǫ
-Jean-Pierre Delaunay	3EFPǢǭ
+Jean-Pierre Delaunay	3EFPǢ
 Jean-Pierre Deleuze	3m
 Jean-Pierre Dellard	3ĝ
 Jean-Pierre Deloux	3W
@@ -1170,7 +1170,7 @@ Jean-Pierre des Ours de Mandajors	3Wě
 Jean-Pierre Després	3cy
 Jean-Pierre Dessailly	3E
 Jean-Pierre Desthuilliers	3Wǵ
-Jean-Pierre Destrumelle	3CEFǔǢǯ
+Jean-Pierre Destrumelle	3CEFǔǢ
 Jean-Pierre Dévigne	3c
 Jean-Pierre Devillers	3d
 Jean-Pierre Deweer	3W
@@ -1179,7 +1179,7 @@ Jean-Pierre Digard	3c
 Jean-Pierre Dikongué Pipa	3ad
 Jean-Pierre Dionnet	3WĞ
 Jean-Pierre Dissard	3W
-Jean-Pierre Dogliani	3CEFǢǯ
+Jean-Pierre Dogliani	3CEFǢ
 Jean-Pierre Domain	3EĬ
 Jean-Pierre Dopagne	3W
 Jean-Pierre Doran	3W
@@ -1221,7 +1221,7 @@ Jean-Pierre Enard	3W
 Jean-Pierre Epron	3r
 Jean Pierre Erman	3ě
 Jean-Pierre Erpelding	3W
-Jean-Pierre Escalettes	3EFǢǯ
+Jean-Pierre Escalettes	3EFǢ
 Jean Pierre Essome	3am
 Jean-Pierre Etcheverry	3E
 Jean Pierre Étienne Vaucher	3cy
@@ -1238,7 +1238,7 @@ Jean-Pierre Ferrier	3ct
 Jean-Pierre Ferrière	3W
 Jean-Pierre Feuillet	3p
 Jean-Pierre Feydeau	3d
-Jean-Pierre Fiala	3CEFǪǯ
+Jean-Pierre Fiala	3CEFǪ
 Jean-Pierre Fiedler	3EF
 Jean-Pierre Filiu	3ě
 Jean-Pierre Fischer	1E
@@ -1510,7 +1510,7 @@ Jean-Pierre Lorit	3a
 Jean-Pierre Lorrain	3a
 Jean-Pierre-Louis, marquis de Luchet|Jean-Pierre-Louis de Luchet	3W
 Jean Girardin|Jean Pierre Louis Girardin	3cy
-Jean-Pierre Luminet	3Wcǵ
+Jean-Pierre Luminet	3Wc
 Jean-Pierre Lux	3E
 Jean-Pierre Mabula Hakiri	3EF
 Jean-Pierre Mader	3m
@@ -1704,7 +1704,7 @@ Jean-Pierre Revoil	3hm
 Jean-Pierre Rey	3a
 Jean-Pierre Reymond	3W
 Jean-Pierre Reys	3cy
-Jean-Pierre Rhyner	3EFǫǭ
+Jean-Pierre Rhyner	3EFǫ
 Jean-Pierre Riba	3c
 Jean-Pierre Richard	1Wd
 Jean-Pierre Richelmi	3EP
@@ -1871,7 +1871,7 @@ Jean-Pierre Watiez	3E
 Jean-Pierre Watté	3c
 Jean-Pierre Weber	1EF
 Jean-Pierre Weill	3W
-Jean-Pierre Weisgerber	3EFǮ
+Jean-Pierre Weisgerber	3EF
 Jean-Pierre Wielemans	3EP
 Jean-Pierre Willem	1cĔě
 Jean-Pierre Willems	3E
@@ -1916,7 +1916,7 @@ Jean Prosper Turigny|Jean Placide Turigny	3Ĕ
 Jean Plançon	3W
 Jean Planson	3m
 Jean Planté	3E
-Jean Plaskie	3EFǭ
+Jean Plaskie	3EF
 Jean Plattard	3ě
 Jean Plaud	3W
 Jean Pleyers	3W
@@ -1954,7 +1954,7 @@ Jean Ponova	3EV
 Jean Pons	2Epsī
 Jean-Pons-Guillaume Viennet	3Wǵ
 Jean Poperen	3ě
-Jean Pormanove	3ǲǳ
+Jean Pormanove	3ǲ
 Jean Porporato	3EP
 Jean PORTANTE	3Wǵ
 Jean Portelle	3W
@@ -2004,7 +2004,7 @@ Jean Prophète	3W
 Jean-Prosper Bissuel	3r
 Jean Prosper Guivier	3m
 Jean-Prosper Tsondzabeka	3Eī
-Jean Prouff	3CEFǢǯ
+Jean Prouff	3CEFǢ
 Jean Prouvé	2r
 Jean Provencher	3Wě
 Jean Prudhomme	3cy
@@ -2019,5 +2019,4 @@ Jean Pusie	3E
 Jean Pütz	3Wa
 Jean Puy	3p
 Jeanpyer Poëls	3W
-Jean Pyerre	3ǯ
 Jean Pythoud	3r

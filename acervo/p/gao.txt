@@ -2,7 +2,7 @@ Gao	3mp
 Gao Ao	3E
 Gao Baocheng	3a
 Gao Beibei	3E
-Gao Bing	3Wǵ
+Gao Bing	3W
 Gāo Bǐnghuǒ	3a
 Gao Bingzhong	3c
 Gao Bolong	3c
@@ -12,15 +12,15 @@ Gao Chai	3f
 Gao Chang	3EN
 Gao Changlong	3Eī
 Gao Changqing	3Ĕ
-Gao Chen	3EFcjyǬǭ
+Gao Chen	3EFcjyǬ
 Gao Chongbo	3E
 Gao Chongshou	3c
-Gao Chongwen	3Wǵ
+Gao Chongwen	3W
 Gao Chongxi	3c
 Gao Dali	3E
 Gao Dalun	3EFǬ
 Gao Di	3EFǬ
-Gao Ding	3Wǵǻ
+Gao Ding	3Wǻ
 Gao Diping	3į
 Gao Doushu	3W
 E Gao|Gao E	3W
@@ -33,13 +33,13 @@ Gao Fangjie	3E
 Gao Fangyun	3W
 Gao Fei	3a
 Gao Feng	2EFaǬ
-Gao Fenghan	3Wpǵ
+Gao Fenghan	3Wp
 Gao Fenglian	3E
 Gao Fengwen	3CEFǬ
 Gao Fong	3m
 Gao Fujin	3E
 Gao Gan	3ǻ
-Gao Gui Xiang Gong|Cao Mao	2Wǵǻ
+Gao Gui Xiang Gong|Cao Mao	2Wǻ
 Gao Guojing	3c
 Gao Haijun	3E
 Gao Haisheng	3EFǬ
@@ -82,7 +82,7 @@ GaoJuefu	3ě
 Gao Jun	3E
 Gao Kang	3ě
 Gao Kanghao	3EFǬ
-Gao Kegong	3Wpǵ
+Gao Kegong	3Wp
 Gao Keming	3p
 Gao Lancun	3a
 Gaolape Mokokwe	3E
@@ -98,7 +98,7 @@ Gao Lijun	3EU
 Gao Lin	2EFVǬǮ
 Gao Ling	2E
 Gao Lingwen	3ě
-Gao Lishi	3Wǵ
+Gao Lishi	3W
 Gao Lu	3a
 Gao Ludong	3E
 Gao Luquan	3a
@@ -121,35 +121,35 @@ Gao Pan	3E
 Gao Panlong	3Wf
 Gao Pei	3Eǻ
 Gao Peiqi	3Eī
-Gao Pian	3Wǵ
+Gao Pian	3W
 Gao Ping	3mĨ
 Gao Qi	3Wmǵ
 Qifeng Gao|Gao Qifeng	3p
 Gao Qinghai	3f
 Gao Qingshi	3c
-Gao Qipei	3Wpǵ
+Gao Qipei	3Wp
 Gao Qiuqiu	3ES
 Gao Qiuzi	3am
 Gao Qiyun	3f
 Gao Qu	3W
 Gao Qunshu	3ad
-Gao Rongfang	3aǴ
+Gao Rongfang	3a
 Gao Rou	3ǻ
 Gao Rui	3EX
 Gao Ruona	3c
 Gao Shan	3c
 Gao Shangquan	3ě
 Gaoshan Lai	3p
-Gao Sheng	3CEFǬǯ
+Gao Sheng	3CEFǬ
 Gao Shenglin	3a
 Gao Shengtai	3W
 Gao Shi	3Wǵ
 Gaō Shibasaki	3a
-Gao Shiqi	2EWpǵ
+Gao Shiqi	2EWp
 Gao Shiyan	3EK
 Gao Shum	3am
 Gao Shun	2ǻ
-Gao Shusi	3Wǵ
+Gao Shusi	3W
 Gao Shuying	3Eī
 Gao Siwen	3a
 Gao Song	2EKc
@@ -158,11 +158,11 @@ Gao Taiping	3cy
 Gao Tai-yu	3m
 Gaotang Long	3ǻ
 Gao Tianliang	3E
-Gao Tianyi	3EFǬǯ
+Gao Tianyi	3EFǬ
 Gao Tianyu	3EFǬ
 Gao Tingyu	2E
 Gaoussou Diakité	3EFǪ
-Gaoussou Diarra	3EFǪǮ
+Gaoussou Diarra	3EFǪ
 Gaoussou Diawara	3W
 Gaoussou Koné	3E
 Gaoussou Sackho	3EFǢ
@@ -246,7 +246,7 @@ Gao Zhisheng	2W
 Gao Zhiting	3a
 Gao Zhongwu	3W
 Gao Zhongxun	3EFǬ
-Gao Zhu	3Wpǵ
+Gao Zhu	3Wp
 Gao Zhuangfei	3E
 Gao Zhunyi	3EFǬǭ
 Gao Zhuo	3W

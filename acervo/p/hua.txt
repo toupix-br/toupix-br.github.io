@@ -1,4 +1,4 @@
-Hua	2Ȉ
+Hua	2ȅ
 Hua An Wen	3cy
 Hua Cha	3W
 Hua Chang	3E
@@ -24,7 +24,7 @@ Hua Ho Chu	3EK
 Hua Hsu	3W
 Hua Hu	3ě
 Hua Hui-ying	3d
-Huái	3Ȉ
+Huái	3ȅ
 Huaibo Dai	3EK
 Huai C. Chiang	3cy
 Huaidi|Emperor Huai of Jin	2ǻ
@@ -57,8 +57,8 @@ Hua Mei Sun	3cly
 Hua-Mei Wen	3cy
 Hua-Ming Zhou	3cy
 Hứa Minh Đạt	3a
-Hua Mulan	2Wǵ
-Huan	3Ȉ
+Hua Mulan	2W
+Huan	3ȅ
 Huan Bin	3W
 Huan Cao	3EFǬ
 Huan-Chao Lin	3EK
@@ -85,12 +85,12 @@ Huang Bo	1adm
 Huang Bokai	3Eī
 Bosi Huang|Huang Bosi	3Wpě
 Huang Bowen	2CEFǬǯ
-Huangbo Xiyun	3Wfǵ
+Huangbo Xiyun	3Wf
 Huang Cancan	3a
 Huang Canran	3W
 Huang Changchun	3c
 Huang Changzhou	3E
-Huang Chao	2EFWǬǵ
+Huang Chao	2EFWǬ
 Huang Che-ming	3CEF
 Huang Chen	1E
 Huang Cheng	3ES
@@ -125,7 +125,7 @@ Huang Chiu-chin	3E
 Huang Chiung-Lung	3EĮ
 Huang Chiu-yueh	3E
 Huang Chong	3EFǬ
-Huang Chonggu	3Wǵ
+Huang Chonggu	3W
 Huang Chong-yu	3E
 Huang Chuan-Chen	3E
 Huang Chuang	3EFǬ
@@ -153,7 +153,7 @@ Huang Da	1ě
 Huang Da-chien	3ǲ
 Huang Danian	3c
 Huang Danwei	3Eī
-Huang Daozhou	3Wcpǵ
+Huang Daozhou	3Wcp
 Huang Daren	3ct
 Huang Dexun	3E
 Huang Di	1E
@@ -181,21 +181,21 @@ Huangfu Chong	3W
 Huangfu Fang	3W
 Huangfu Jixun	3W
 Huangfu Mei	3W
-Huangfu Mi	3WĔǵǻ
+Huangfu Mi	3WĔǻ
 Huangfu Ran	3Wǵ
 Huangfu Shang	3ǻ
 Huang Fusheng	3cy
-Huangfu Shi	3Wǵ
+Huangfu Shi	3W
 Huangfu Song	3ǻ
 Huangfu Xiao	3W
 Huangfu Yong	3W
-Huangfu Zheng	3Wǵ
+Huangfu Zheng	3W
 Huangfu Zhong	3ǻ
 Huangfu Zhonghe	3c
 Huang Gai	3ǻ
 Huang Gang|Gang Huang	3W
 Huang Geng	3Eī
-Huang Gongwang	3WpǵǼ
+Huang Gongwang	3WpǼ
 Huang Guang	3p
 Huang Guangliang	3EFǬ
 Huang Guangyu	3Ğ
@@ -217,7 +217,7 @@ Huang Haiyang	3E
 Huang Haiyu	3E
 Huang Han	1W
 Huang Haoxuan	3EFǬ
-Huang Hau-Ping	3aǳ
+Huang Hau-Ping	3a
 Huang He	3a
 Huang Hong	1Ead
 Huang Hongpin	3EK
@@ -237,7 +237,7 @@ Huang Hsi Tien	3a
 Huang Hua	3Ea
 Huang Huadong	3EG
 Huang Huahua	3ct
-Huang Huai	3Wǵ
+Huang Huai	3W
 Huang Huai-Chen	3a
 Huang Huai-hsuan	3E
 Huang Huajie	3c
@@ -279,10 +279,10 @@ Huang Jing	3EK
 Huang Jingchang	3W
 Huang Jingfeng	3EFǬ
 Huang Jinglue	3c
-Huang Jingren	3Wpǵ
+Huang Jingren	3Wp
 Huang Jingru	3Eī
 Huang Jingye	3E
-Huang Jing Yu	3amǴ
+Huang Jing Yu	3am
 Huang Jinling	3c
 Huang Jiqing	3cy
 Huang Jou-Chen	3EK
@@ -370,7 +370,7 @@ Huang MiYi	3a
 Huang Musong	3ĝ
 Huang Nansen	3f
 Huang Nanyan	3E
-Nubo Huang|Huang Nubo	3EWǵ
+Nubo Huang|Huang Nubo	3EW
 Huang Peiyun	3c
 Huang Ping-Hsien	3E
 Huang Ping-yang	3EĮ
@@ -412,7 +412,7 @@ Huang Ru	3cl
 Huang Rui	3p
 Huang Ruifeng	3EFǬ
 Huang Ruo	3mĨ
-Huang Ruoyuan	3amǴ
+Huang Ruoyuan	3am
 Huang Shangzhi	3p
 Huang Shanshan	3E
 Huang Shao	3ǻ
@@ -424,14 +424,14 @@ Huang Shaoqiang	3p
 Huang Shao-Ray	3EĮ
 Huang Shaoxiong	3ĝ
 Huang Shao-Yang	3a
-Huang Shen	3Wpǵ
+Huang Shen	3Wp
 Huang Shengchi	3a
 Huang Shenghao	3EFǬ
 Huang Sheng-hsiung	3EĮ
 Huang Sheng-jian	3Ĕ
 Huang Sheng-Sheng	3ET
 Huang Sheng Shyan	3E
-Huang Shengyi	3amǴ
+Huang Shengyi	3am
 Huang Sheng-Yuan	3r
 Huang Shi	3cy
 Huang Shiau-jie	3EK
@@ -532,7 +532,7 @@ Huang Xiaolei	3a
 Huang Xiaoli	3a
 Huang Xiaolian	3EK
 Huang Xiaomin	3EN
-Huang Xiaoming	2amǴ
+Huang Xiaoming	2am
 Huang Xiaoping	3ES
 Huang Xiaoxiao	3E
 Huang Xiaoyu	3E
@@ -543,14 +543,13 @@ Huang Xinchun	3am
 Huang Xinde	3Om
 Huang Xing	2Eamĝ
 Huang Xing Qiao	3m
-Huang Xingzeng	3Wǵ
+Huang Xingzeng	3W
 Huang Xinmin	3c
 Huang Xinpeng	3EFǬ
 Huang Xintong	3E
 Huang Xiyang	3EFǬ
 Huang Xu	1EG
 Huang Xuan	3Wa
-Huang Xu Chen	3Ǵ
 Huang Xuechen	2EN
 Huang Xuejiao	3E
 Huang Xufeng	3E
@@ -558,7 +557,7 @@ Huang Ya-chen	3EK
 Huang Yali	3am
 Huang Yan	1Epsī
 Huang Yanfei	3E
-Huang Yang	1EFǯ
+Huang Yang	1EF
 Huangyang Tiantian	3a
 Huang Yanpei	3W
 Huang Yao	2Wap
@@ -624,7 +623,7 @@ Huang Yuguo	3EG
 Huang Yu-Hsin	3E
 Huang Yu-Hsun	3E
 Huang Yu-jen	3E
-Yuji Huang|Huang Yuji	3Wcǵ
+Yuji Huang|Huang Yuji	3Wc
 Huang Yujia	3ET
 Huang Yu-Kai	1EĮ
 Huang Yu-lan	3EK
@@ -648,11 +647,11 @@ Huang Zhanyue	3cě
 Huang Zhanzhong	3E
 Huang Zhao Wei	3EĮ
 Huang Zhe	3ES
-Huang Zhen	2EKWǵ
+Huang Zhen	2EKW
 Huang Zhenfei	3EFǬ
 Huang Zheng	3m
 Huang Zhengqing	3W
-Huang Zhengyu	3EFǬǭ
+Huang Zhengyu	3EFǬ
 Huang Zhenji	3a
 Huang Zhihong	2Eī
 Huang Zhijun	3W
@@ -672,7 +671,7 @@ Huang Zichang	3EFǬ
 Huang Zihao	3EFǬ
 Huang Zijiao	3Wadm
 Huang Zijin	3c
-Huang Zitao	2aĒǴ
+Huang Zitao	2aĒ
 Huang Ziting	3mĒ
 Huang Ziyi	3EG
 Huang Zonghui	3W
@@ -754,7 +753,7 @@ Hua-Xing Tang	3cy
 Hua Xiong	3ǻ
 Hua-Xuan Liu	3cy
 Hua Xueming	3E
-Hua Yan	2Wampǵ
+Hua Yan	2Wamp
 Hua-Yan Chen	3cy
 Hua Yi	3ǻ
 Hua Yigang	3E

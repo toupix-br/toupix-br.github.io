@@ -1,7 +1,7 @@
-Crab	3Ȅ
+Crab	3ȁ
 The Crab Apples	3m
 The Crabb Family	3m
-Crăcană	3ȇ
+Crăcană	3Ȅ
 Crach Ffinnant	3W
 Crăciun Ionescu	3W
 Crack|camino extremo	2m
@@ -13,19 +13,19 @@ Crackout	3m
 Crack ov Dawn	3m
 Crack the Sky	3m
 The Cracow Klezmer Band	3mĀ
-Cracroft	3Ȅ
+Cracroft	3ȁ
 Crada	3m
-Craddock	3Ȅ
+Craddock	3ȁ
 Craddock Dufty	3E
 Crad Evans	3CEF
 C. Radhakrishnan	3Wd
 Crad Kilodney	3W
 Cradle of Thorns	3m
 Cradle Orchestra	3mĀ
-Cradock	3Ȅ
+Cradock	3ȁ
 Cradock Newton	3W
 C.R.A. Fredberg	3Wě
-Craft	3mȂȄ
+Craft	3mǿȁ
 craft ebbing & co.	3W
 Crafton Wallace	3EMU
 Craft Spells	3m
@@ -39,14 +39,14 @@ Craig A. Blaising	3W
 Craig Abrahams	3E
 Craig A. Carlson	3c
 Craig Adair	3EĬ
-Craig Adams	1EFamuĩǮ
+Craig Adams	1EFamuĩ
 Craig Adzeh	3EK
 Craig Agena	3E
 Craig A. Jesiolowski	3cy
 Craig Alan Schommer|Craig Schommer	3EĬ
 Craig Alanson	3W
 Craig Albernaz	3EĮ
-Craig Alcock	3EFǭ
+Craig Alcock	3EF
 Craig Alderdice	3E
 Craig Alexander	1E
 Craig Alfred Hanson	3cy
@@ -93,7 +93,7 @@ Craig Bellamy	2CǮ
 Craig Benjamin	1mě
 Craig Benson	3EN
 Craig Bentham	3EF
-Craig Benzine	3muǲ
+Craig Benzine	3mu
 Craig Bernard	1d
 Craig Berube	3E
 Craig B. Fisher	3Wd
@@ -126,7 +126,7 @@ Craig Bolotin	3d
 Craig Bolton	3E
 Craig Bonich	3mu
 Craig Boreham	3d
-Craig Borten	3aǶ
+Craig Borten	3a
 Craig Bowden	3Eĭ
 Craig Bowen	3E
 Craig Boyce	3EP
@@ -147,14 +147,14 @@ Craig Breedlove	3EP
 Craig Breen	2EP
 Craig Breslow	3EĮ
 Craig Brewer	3d
-Craig Brewster	3CEFǮ
+Craig Brewster	3CEF
 Craig Brinson	3EU
 Craig Briscoe	3E
 Craig Brittain	3CEF
 Craig Brockman	3m
 Craig Brown	1CEFWǯ
 Craig Brunel	3E
-Craig Bryson	3EFǯ
+Craig Bryson	3EF
 Craig B. Thompson	1cyĔ
 Craig Buck	3EV
 Craig Buckham	3E
@@ -199,9 +199,9 @@ Craig Chambers	3c
 Craig Channell	3E
 Craig Chapman	3E
 Craig Chaquico	3muĀ
-Craig Charles	1DWamǳǵ
+Craig Charles	1DWam
 Craig Charron	3E
-Craig Cheetham	3aǳ
+Craig Cheetham	3a
 Craig Chesner	3c
 Craig Chester	3WacdǶ
 Craig Childs	3W
@@ -249,7 +249,7 @@ Craig Cumming	3E
 Craig Cummings	3EU
 Craig Cunningham	3E
 Craig Curley	3E
-Craig Curran	3EFǮ
+Craig Curran	3EF
 Craig Curry	3EĪ
 Craig Cygler	3E
 Craig Czury	3Wǵ
@@ -280,7 +280,6 @@ Craig Dias	3E
 Craig Dickenson	3EĪ
 Craig Dill	3EK
 Craig Dillingham	3m
-Thomas Corbett-Dillon|Craig Dillon	3Wǲ
 Craig Dimech	3Dm
 Craig Dimond	3E
 Craig Dingman	3EĮ
@@ -346,7 +345,7 @@ Craig E. Stanley Jr.	3cy
 Craig Etherington	3EF
 Craig Evans	1EU
 Craig Evers	3EĬ
-Craig Fagan	3EFǯ
+Craig Fagan	3EF
 Craig Fairbaugh	3mu
 Craig Fairbrass	3a
 Craig Falconer	3E
@@ -377,7 +376,7 @@ Craig Ford	3EN
 Craig Forrest	3EFgǕǬ
 Craig Forth	3EK
 Craig Fortnam	3hmu
-Craig Foster	1EFNcdǬǯ
+Craig Foster	1EFNcdǬ
 Craig Fox	3m
 Craig Francis	1E
 Craig Francis Power	3W
@@ -435,7 +434,7 @@ Craig Gruber	3m
 Craig Gunn	3EF
 Craig Gurr	3E
 Craig Guyer	3cy
-Craig Halkett	3EFǭ
+Craig Halkett	3EF
 Craig Hall	1Ean
 Craighall Sherry	3a
 Craig Hamilton	1E
@@ -463,7 +462,7 @@ Craig Heap	3EG
 Craig Heimburger	3EĪ
 Craig Heisinger	3E
 Craig Hella Johnson	3hm
-Craig Henderson	1EFǬǮ
+Craig Henderson	1EFǬ
 Craig Hendrickson	3EĪ
 Craig Hentrich	3EĪ
 Craig Henwood	3E
@@ -625,8 +624,8 @@ Craig Macconacie	3E
 Craig MacDonald	3E
 Craig MacGillivray	3EFg
 Craig MacGregor	3m
-Craig Mack	2RmȀ
-Craig Mackail-Smith	3EFǥǮ
+Craig Mack	2Rm
+Craig Mackail-Smith	3EFǥ
 Craig Mackay	3E
 Craig Mackellar	3E
 Craig MacLean	3EĬ
@@ -666,7 +665,7 @@ Craig McDonald	3W
 Craig McElhatton	3E
 Craig McEwan	3CEFU
 Craig McEwen	3EĪ
-Craig McGinlay	3aǴ
+Craig McGinlay	3a
 Craig McGrath	3E
 Craig McGregor	3W
 Craig McGuffie	3EF
@@ -718,7 +717,7 @@ Craig Montoya	3m
 Craig Montvidas	3EĮ
 Craig Moore	1EFKǬǭ
 Craig Morbey	3EN
-Craig Morgan	1EFmǭ
+Craig Morgan	1EFm
 Craig Morgan Teicher	3W
 Craig Moritz	1cy
 Craig Morris	1m
@@ -857,7 +856,7 @@ Craig Roberts	1Ead
 Craig Robertson	1EFĪ
 Craig Robert Young	1a
 Craig Robinson	1EKWaemĪĮǳǶ
-Craig Rocastle	3EFǕǯ
+Craig Rocastle	3EFǕ
 Craig Roddan	3EFǐ
 Craig Rodman	3E
 Craig Rodwell	3Ğ
@@ -925,7 +924,7 @@ Craig Shoemaker	2Waǳ
 Craig Sholl	3E
 Craig Sholto-Douglas	3cy
 Craig S. Hood	3cy
-Craig Short	3CEFǭ
+Craig Short	3CEF
 Craig Shutt	3W
 Craig Sibbald	3EF
 Craig Siebert	3EP
@@ -1066,7 +1065,7 @@ Craig Warren	1Eĭ
 Craig Wasson	2amǶ
 Craig Watson	1CEFPUĭ
 Craig Watts	3EKĪ
-Craig Wayans	3WaǶ
+Craig Wayans	3Wa
 Craig Wayne Boyd	3m
 Craig W. Benkman	3cy
 Craig Weatherhill	3Wě
@@ -1127,13 +1126,13 @@ Craig Yoe	3ě
 Craig Yoho	3EĮ
 Craig Young	1EĪ
 Craig Zadan	3d
-Craig Ziadie	3EFǬǭ
+Craig Ziadie	3EFǬ
 Craig Zimmerman	3a
 Craig Zisk	3d
 Craig Zobel	3d
-Crain	3Ȅ
-Craine	3Ȅ
-Crăiniceanu	3ȇ
+Crain	3ȁ
+Craine	3ȁ
+Crăiniceanu	3Ȅ
 C. Rajadurai	3W
 Chakravarthi Rajagopalachari|C. Rajagopalachari	2Wm
 C. Raja Raja Varma	3p
@@ -1142,27 +1141,27 @@ Crallo	3ė
 Cram	3Wm
 C. Ramachandra Rao	3W
 C. Ramchandra	3amē
-Crame	3ȄȆ
-Cramer	3Ȃ
+Crame	3ȁȃ
+Cramer	3ǿ
 Cramer Adolf Bernhard	3ě
-Crammer	3Ȃ
-Cramond	3Ȅ
+Crammer	3ǿ
+Cramond	3ȁ
 The Cramps	2ċ
-Cramton	3Ȅ
-Cranach	3Ȃ
+Cramton	3ȁ
+Cranach	3ǿ
 Cranaus of Sicyon	3E
 The Cranberries	16
 Cran Bull	3E
-Crandall	3Ȅ
-Crandell	3ȄȊ
+Crandall	3ȁ
+Crandell	3ȁ
 Crandell Dwight Raymond	3c
 C. Randy Gallistel	3cyě
-Crane	3Ȅ
+Crane	3ȁ
 Crane Brinton	3ě
 Crane Kenney	3EĮ
 Crane Manohar	3a
 Cráneo	3m
-Cranes	3mȀ
+Cranes	3m
 Crane Technique	3m
 Crane Wilbur	3WadǶ
 The Crane Wives	3m
@@ -1178,11 +1177,11 @@ CrankGameplays	3mǲ
 Cranston Holman	3ET
 Cranston Johnson	3a
 Cranston Williams	3W
-Cranț	3ȇ
+Cranț	3Ȅ
 Crantor	2fǻ
-Cranz	3Ȃ
+Cranz	3ǿ
 Craphonso Thorpe	3EĪī
-Crasemann	3Ȃ
+Crasemann	3ǿ
 Crash	2mpį
 The Crash	3m
 Crash Adams	3m
@@ -1202,8 +1201,8 @@ Crash Romeo	3mċ
 Crash Test Dummies	26
 Crash ton rock	3ċ
 Crash Vegas	3m
-Crăsnaru	3ȇ
-Crâsnic	3ȇ
+Crăsnaru	3Ȅ
+Crâsnic	3Ȅ
 Cratère|Craterus	3s
 Crátero|Craterus	2ěǻ
 Crátero da Macedônia|Crateuas of Macedon	2ǻ
@@ -1233,20 +1232,19 @@ Crauford Kent	3a
 Craufurd D. W. Goodwin|Craufurd Goodwin	3ě
 Craufurd Tait Ramage	3W
 Crauss	3W
-Cravath	3Ȅ
+Cravath	3ȁ
 The Cravats	3mċ
-Cravatte	3Ȇ
-Craven	3ȄȊ
+Cravatte	3ȃ
+Craven	3ȁ
 Craven Hohler	3E
 Craven Langstroth Betts	3W
-Cravero	3ȁ
+Cravero	3Ǿ
 Craving	3m
-Craviotto	3ȁ
+Craviotto	3Ǿ
 Cravon Gillespie	3Eī
 Cravont Charleston	3Eī
 Craw	3m
 Crawdia Chou	3a
-Crawford	3Ȋ
 Crawford Ashley	3EU
 Crawford Baptie	3EF
 Crawford Blagden	3E
@@ -1278,14 +1276,14 @@ Crawford Vaughan	3W
 Crawford Wethington	3mĀ
 Crawford Wilson	3a
 Crawford Young	3hmu
-Crawfurd	3ȄȊ
+Crawfurd	3ȁ
 Crawfurd Adamson	3p
 Crawler	3m
 Crawlers	3m
-Crawley	3Ȅ
-Craxi	3ȁ
+Crawley	3ȁ
+Craxi	3Ǿ
 CRAXY	3mĐđ
-Cray	3Ȅ
+Cray	3ȁ
 C. Raymond Perrault	3c
 Crayon Pop	2Đ
 Crayton Sarzy	3wı
@@ -1319,5 +1317,5 @@ The Crazy SKB	3Emķǰ
 Crazy Titch	3m
 Crazy Toones	3Dm
 Crazy voice	3mĐ
-The Crazy World of Arthur Brown	2mǾ
+The Crazy World of Arthur Brown	2m
 Crazzy Steve	3Eǰ

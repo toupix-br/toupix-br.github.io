@@ -39,8 +39,8 @@ Karl Sauvagerd	3W
 Karl Säwert	3p
 Karl Sax	3cy
 Karl Sayer	3mĀĩ
-Karlsbakk	3ȉ
-Karlsbro	3ȉ
+Karlsbakk	3Ȇ
+Karlsbro	3Ȇ
 Karl Scatliffe	3Eī
 Karl Schabik	3r
 Karl Schadelbauer	3W
@@ -69,7 +69,7 @@ Karl Scheffel	3r
 Karl Scheffler	3Wr
 Karl Schefold	3c
 Karl Scheible	3EP
-Karl Scheidemantel	3OWmǵ
+Karl Scheidemantel	3OWm
 Karl Schein	3Ĕ
 Karl Scheit	3mu
 Karl Schell	3hm
@@ -124,7 +124,7 @@ Karl Schmider	3m
 Karl Schmidinger	3hm
 Karl Schmidlin	3W
 Carl Schmidt|Karl Schmidt	1ESUacmpryĔě
-Karl Schmidt|Karl Max Schmidt|Karl Schmidt-Hellerau	1EFcmrtyĞǣǭ
+Karl Schmidt|Karl Max Schmidt|Karl Schmidt-Hellerau	1EFcmrtyĞǣ
 Karl Schmidt-Carlson	3p
 Karl Schmidt-Rottluff	2ps
 Karl Schmidt-Wolfratshausen	3p
@@ -245,7 +245,7 @@ Karl Scotti	3ĝ
 Karl Scully	3Om
 Karl Sczuka	3m
 Karl S. Day	3W
-Karlsdotter	3ȉ
+Karlsdotter	3Ȇ
 Karl Sealy	3W
 Karl Sebastian Cornelius	3cf
 Karl Sebastian Dremljuga	3E
@@ -274,7 +274,7 @@ Karl Selke	3W
 Karl Sell	3Ĕ
 Karl Sellan	3E
 Karl Sellmer|Carl Sellmer	3p
-Karlsen	3ȉ
+Karlsen	3Ȇ
 Karl Senft	3EF
 Karl Senhofer	3cy
 Karl Senior	3EF
@@ -295,7 +295,7 @@ Karl Sharro	3r
 Karl Shell	3ě
 Karl Sheppard	3EF
 Karl Shiels	3a
-Karl Shuker	2Wcyǵǽ
+Karl Shuker	2Wcyǽ
 Karl Heinrich Joseph von Sickingen|Karl Sickingen	3Wc
 Karl Siebig	3d
 Karl Siebold	3r
@@ -308,7 +308,7 @@ Karl Siegfried Büchner	3p
 Karl Siegfried Döhring|Karl Döhring	3Wcrě
 Karl Siegl	3ě
 Karl Siegmar von Galéra	3W
-Karl Siegmund von Seckendorff	3Wamǵ
+Karl Siegmund von Seckendorff	3Wam
 Karl Sieveking	3W
 Karl Sievers	3r
 Karl Sigfrid	3ě
@@ -364,10 +364,10 @@ Karl Söhle	3Wm
 Karl Sollak	3hm
 Karl Söllner	3c
 Karl Sommer	3p
-Karlson	3ȉ
+Karlson	3Ȇ
 Karl Sondermann	3p
 Karl Sondershausen	3Ws
-Karlsone	3ȇ
+Karlsone	3Ȅ
 Karl Sonne	3Eī
 Karl Sontag	3Wa
 Karl Soop	3cy
@@ -482,7 +482,7 @@ Karl Strambach	3ct
 Karl Strandman	3E
 Karl Stratil	3p
 Karl Straube	32hm
-Karl Straume	3Wpǵ
+Karl Straume	3Wp
 Karl Streck	3a
 Karl Strecker	2Wcĝ
 Karl Strehl	3ct
@@ -493,7 +493,7 @@ Karl Strenzke	3cy
 Karl Striebeck	3a
 Karl Striebinger	3CEFǣ
 Karl Strobel	3c
-Karlström	3ȉ
+Karlström	3Ȇ
 Karl Strømme	3mĀ
 Karl Stroth	3a
 Karl Strubecker	3ct

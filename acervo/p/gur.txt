@@ -5,7 +5,7 @@ Guram Abashidze	3EK
 Guram Abramishvili	3p
 Guram Adamadze	3EF
 Guram Adamaschwili	3c
-Guram Adzhoyev	3CEFǮǯ
+Guram Adzhoyev	3CEF
 Guram Aleksidze	3cy
 Guram Avkopashvili	3c
 Guram Batiashvili	3W
@@ -25,7 +25,7 @@ Guram Gedekhauri	3E
 Guram Gegeshidze	3W
 Guram Gelovani	3p
 Guram Ghaniashvili	3E
-Guram Giorbelidze	3EFǭ
+Guram Giorbelidze	3EF
 Guram Gogiashvili	3W
 Guram Gogichashvili	3E
 Guram Gogolauri	3E
@@ -73,10 +73,10 @@ Guram Sepiashvili	3EF
 Guram Sharadze	3ě
 Guram Shengelia	3E
 Guram Sherozia	3m
-Guram Tetrashvili	3EFǭ
+Guram Tetrashvili	3EF
 Guram Tevzadze	3f
 Guram Tikanadze	3Ec
-Guram Tskhovrebov	3CEFǭ
+Guram Tskhovrebov	3CEF
 Guram Tushishvili	2E
 Guram Vadachkoria	3c
 Guram Vasadze	3EF
@@ -84,12 +84,12 @@ Guranda Gabunia	3a
 Guranda Gvaladze	3Wcly
 Guran Lal Arora	3cy
 Gurasanpark	3mĩ
-Guðráður	3ȏ
+Guðráður	3Ȍ
 Güray Erdener	3EF
 Güray Gündoğdu	3EF
 Güray Kanan	3EK
 Güray Ölgü	3a
-Güray Vural	3EFǯ
+Güray Vural	3EF
 Gurazada Srirama Murty	3Wǵ
 Gurbachan	3W
 Gurbachan Singh	3Eī
@@ -106,9 +106,9 @@ Gurbaksh Singh Preetlari	3W
 Gurbaksh Singh Sandhu	3E
 Gurban Abbasov	3a
 Gurban Bayramov	3c
-Gurbandurdy Zelili	3Wǵ
-Gurbangeldi Batyrow	3EFǬǯ
-Gurbangeldi Durdyýew	3CEFǬǯ
+Gurbandurdy Zelili	3W
+Gurbangeldi Batyrow	3EFǬ
+Gurbangeldi Durdyýew	3CEFǬ
 Gurbanguly Aşyrow	3EFǬ
 Gurbanguly Berdimuhammedow|Gurbanguly Berdimuhamedow	1ĔĞǺ
 Gurban Gurbanov	2CEFǮ
@@ -120,7 +120,7 @@ Gurbannazar Kakajayew	3Eī
 Gurban Pirimov	3m
 Gurban Safarov	3EF
 Qurban Tağıyev|Gurban Tağiyev	3E
-Gurbatov	3ȇ
+Gurbatov	3Ȅ
 Gürbazar Šagdasürengijn	3W
 Gurbazaryn Amar	3W
 Gurbe Douwstra	3m
@@ -155,7 +155,7 @@ Gurcius Gewdner	3d
 Gürcü Hatun	2W
 Gürcü Osman Paşa	3W
 Gurd	3m
-Gurda	3ȇ
+Gurda	3Ȅ
 Gurdain Rayatt	3m
 Gürdal Aksoy	3W
 Gürdal Duyar	3s
@@ -165,7 +165,7 @@ Gurdas Maan	2Wam
 Gurdas Ram Alam	3Wǵ
 Gurdeep Beesla	3E
 Gurdeep Kandola	3E
-Gurdeep Kohli	3aǴ
+Gurdeep Kohli	3a
 Gurdeep Pandher	3m
 Gurdeep Samra	3m
 Gurdeep Singh	3E
@@ -189,13 +189,13 @@ Guremu Demboba	3EĬ
 Guren Hagen	3m
 Guren Zhang	3cy
 Gürer Aykal	3hm
-Gurevich	3ȇ
-Gurevičius	3ȇ
-Gureyev	3ȇ
+Gurevich	3Ȅ
+Gurevičius	3Ȅ
+Gureyev	3Ȅ
 Gurez Safar	3W
 Gurfateh Pirzada	3a
-Gurfinkel	3ȇ
-Gurf Morlix	3amuǶ
+Gurfinkel	3Ȅ
+Gurf Morlix	3amu
 Gürgân Öz	3a
 Gurgen Adamyan	3m
 Gurgen Amayakovich Pashinyan	3Ĕ
@@ -206,7 +206,7 @@ Gurgen Baghdasaryan	3ě
 Gurgen Balasanyan	3d
 Gurgen Boryan	3WĴǵ
 Gurgen Dabaghyan	3m
-Gurgen Engibaryan	3EFǬǯ
+Gurgen Engibaryan	3EFǬ
 Gurgen Gabrielyan	3a
 Gurgen Gen	3a
 Gurgen Grigoryan	3a
@@ -241,8 +241,8 @@ Gurgen Vardanjan	3E
 Ǧūrǧ Ġānim|George Ghanim	3W
 Gürgi İbuşef	3m
 Gurgon Kyap	3ad
-Gurgulescu	3ȇ
-Gürhan Gürsoy	3EFǯ
+Gurgulescu	3Ȅ
+Gürhan Gürsoy	3EF
 Gürhan Tümer	3r
 Gürhan Yaldız	3E
 Gürhan Yücel	3p
@@ -253,11 +253,11 @@ Guri Baqaj	3EF
 Guri Berg	3ps
 Guri B. Hagen	3W
 Guri Bulollari	3p
-Guridi	3ȅ
+Guridi	3Ȃ
 Guri Dyrendahl	3cl
 Guri Egge	3Om
 Gurie Nordwall	3a
-Gurig	3Ȃ
+Gurig	3ǿ
 Guri Glans	3a
 Guðrið Hansdóttir	3mķ
 Guri Heftye	3W
@@ -275,7 +275,7 @@ Guri Koço	3a
 Guri Kogstad	3EN
 Gury Kolosov|Guri Kolosov	3ct
 Guri Lenth	3E
-Gurilyov	3ȇ
+Gurilyov	3Ȅ
 Guri Madhi	3ps
 Guri Melleby	3E
 Gurimu Enomoto	3W
@@ -299,13 +299,13 @@ Guri Stormoen	3a
 Gurit Axelrad	3W
 Guri Trygsland	3W
 Guri Tvaltvadze	3c
-Guðríður	3ȏ
+Guðríður	3Ȍ
 Guri Vesaas	3WĴ
 Guri Weinberg	3aǶ
 Guriy Gavrilovich Karmazin	3W
 Guriy Krasovsky	3c
 Guriy Savin	3c
-Gurjanow|Guryanov	3ȇ
+Gurjanow|Guryanov	3Ȅ
 Gurjant Singh	3E
 Gurjapneet Singh	3E
 Gurjeet Singh	3a
@@ -322,7 +322,7 @@ Gurjot Singh	3E
 Gurjot S. Kaler	3Wm
 Gürkan Alver	3EF
 Gürkan Çetinkaya	3E
-Gürkan Coşkun|Komet	3Wpǵ
+Gürkan Coşkun	3Wp
 Gürkan Ekren	3EFg
 Gürkan Genç	3EĬ
 Gürkan Küçüksentürk	3a
@@ -332,7 +332,7 @@ Gürkan Sermeter	3EF
 Gürkan Tavukçuoğlu	3a
 Gürkan Uluçhan	3W
 Gürkan Uygun	3a
-Gürke	3Ȃ
+Gürke	3ǿ
 Gurkeerat Singh	3E
 Gurkiran Kaur Sidhu	3e
 Gurkirat Singh	3EFǬ
@@ -361,7 +361,7 @@ Gurli Plesner	3Om
 Gurli Stenström	3p
 Gurli Svedlund	3a
 GURLS	3mĀ
-Gurlyand	3ȇ
+Gurlyand	3Ȅ
 Gurly Vedru	3c
 Gurmail Singh	3E
 Gurman Randhawa	3E
@@ -375,7 +375,6 @@ Gurmeet K. Bakshi	3clt
 Gurmeet Ram Rahim Singh	3admė
 Gurmeet Saajan	3a
 Gurmeet Singh	3EFīǬ
-Gurmeet Singh Rehal	3Ǵ
 Gurmeet Singh Tiwana	3W
 Gurmel Rai	3W
 Gurmel Singh Dhillon	3Wm
@@ -396,7 +395,7 @@ Gurney Norman	3Wǵ
 Gurney Slade	3W
 Gurnoor Brar	3E
 Guro	3p
-Guro Bergsvand	3EFjǭ
+Guro Bergsvand	3EFj
 Guro Berland Husebø	3E
 Guro Bottolfs	3E
 Guro Elisabeth Lind	3cly
@@ -410,7 +409,7 @@ Guro Hoftun Gjestad	3W
 Guro Jørgensen	3EN
 Guro Kjølseth	3E
 Guro Kleven Hagen	3m
-Guro Knutsen	3EFjǮ
+Guro Knutsen	3EFj
 Gürol Ağırbaş	3m
 Gürol Fıçı	3EU
 Gürol Güngör	3a
@@ -431,19 +430,19 @@ Guro Saniola Bjerk	3d
 Guro Sibeko	3W
 Guro Skumsnes Moe	3mĀķ
 Guro Strøm Solli	3E
-Guðröður	3ȏ
-Gurov	3ȇ
+Guðröður	3Ȍ
+Gurov	3Ȅ
 Guro Valen	3Ĕ
 Guro von Germeten	3m
 Guro Ytterhus	3E
 Gurpal Singh	3E
 Gurpal Singh litt	3W
-Gurpegui	3ȅ
+Gurpegui	3Ȃ
 Gur Porat	3EK
 Gurpreet	3W
-Gurpreet Bedi	3aǴ
+Gurpreet Bedi	3a
 Gurpreet Bhangu	3a
-Gurpreet Ghuggi	3aǳ
+Gurpreet Ghuggi	3a
 Gurpreet Kaur Bhatti	3W
 Gurpreet Sehji	3W
 Gurpreet Singh	2EFapǬ
@@ -453,16 +452,16 @@ Gurpreet Sohi	3E
 GURR	3m
 Gurram Jashuva	3Wǵ
 Gurram Seetharamulu	3W
-Gurrea	3ȅ
-Gurriarán	3ȅ
-Gurrieri	3ȁ
-Gurrý	3ȏ
+Gurrea	3Ȃ
+Gurriarán	3Ȃ
+Gurrieri	3Ǿ
+Gurrý	3Ȍ
 Gursahibjit Singh	3E
 Gursaran Singh Sehmi	3E
 Gursaran Talwar	3cy
 Gürsedín Dordžsambú	3a
 Gürsel Akay	3E
-Gürsel Aksel	3CEFǮ
+Gürsel Aksel	3CEF
 Gursel Veli	3EF
 Gürsel Yaprakcı	3EFg
 Gürses Kılıç	3EF
@@ -474,7 +473,7 @@ Gursharan Preet Kaur	3E
 Gursharan Singh	3EW
 Gursharan Singh Narula	3W
 Gur Shelef	3EK
-Gurshteyn	3ȇ
+Gurshteyn	3Ȅ
 Gurshwin Rabie	3E
 Gurshwin Wehr	3E
 Gur Sidhu	3m
@@ -486,11 +485,11 @@ Gurth Hoyer-Millar	3E
 Gurthiern	3ė
 Gurthrö Steenkamp	3E
 Gurtina Besla	3c
-Gurtler	3Ȃ
-Gurtner	3Ȃ
+Gurtler	3ǿ
+Gurtner	3ǿ
 Gurtuev, Vladimir Soltanovich	3EFǬ
 Gurty Calambé	3EFǪ
-Guru	2RmȀ
+Guru	2Rm
 Guru Amar Das	2W
 Guru Amonkar	3E
 Guru Angad|Guru Angad Dev	2W
@@ -509,16 +508,16 @@ Gurudev Kamat	3m
 Guru Dhanapal	3d
 Guru Dutt	2ad
 Guru Ghasidas	3W
-Guru Gobind Singh	1Wfǵ
+Guru Gobind Singh	1Wf
 Guru Guru	2m
 Guru Hanuman	3E
 Guru Har Rai	2W
-Guruh Sukarnoputra	3amǾ
+Guruh Sukarnoputra	3am
 Guru Jagat	3W
 Guru Jambheshwar	3fėǼ
 Gurujas Kaur Khalsa	3m
 Guruji G. Bahadur	3E
-Guru Josh	2Dmsǿ
+Guru Josh	2Dms
 Guru Josh Project	3m
 Guru Kalyan	3m
 Guru Kelu Nair	3a
@@ -531,17 +530,17 @@ Gurumayum Bonny	3a
 Gurumayum Gourakishor Sharma	3E
 Gurumayum Radharani Devi	3EFjǬ
 Gu-Rum Choi	3EFǫ
-Guðrún	3ȏ
+Guðrún	3Ȍ
 Guðrún Ágústsdóttir	3EN
-Guru Nanak	1WǵǼ
+Guru Nanak	1WǼ
 Gurunandan	3a
-Guðrún Arnardóttir	3EFjīǭ
+Guðrún Arnardóttir	3EFjī
 Guðrún Á. Símonar	3mĒ
 Guðrún Ásmundsdóttir	3a
 Gurunathan Muthuswamy	3E
 Gurunath Kadam	3cy
 Gurunath Kelekar	3W
-Gurunath Sengupta	3Wǵ
+Gurunath Sengupta	3W
 Gurunath Vidyanidhi	3W
 Guðrún Bjarnadóttir	3Ǵ
 Guðrún Eva Mínervudóttir	3W
@@ -599,7 +598,7 @@ Gurutz Jauregi	3W
 Gurutz Saratsola	3W
 Guruvayur Dorai	3m
 Guruzne Azpiroz Ibarguren	3ES
-Gurvich	3ȇ
+Gurvich	3Ȅ
 Gurvinder Singh	3Ed
 Gurvinder Singh Gill	3EK
 Gurwal Coïc-Gallas	3mē
@@ -607,7 +606,7 @@ Gurwann Tran Van Gie	3ad
 Gurwinder Singh	3EFǬ
 Gurwinder Singh Chandi	3E
 Gury Asafovich Krylov	3p
-Guryev	3ȇ
+Guryev	3Ȅ
 Gury Gavrilov	3EU
 Gury Komissarov-Vanter	3Wǵ
 Gury Marchuk	3ctǽ
@@ -615,6 +614,6 @@ Gury Nikitin	3p
 Gury Petrovsky	3c
 Gury Shchennikov	3c
 Gury Zakharov	3p
-Gurzău	3ȇ
+Gurzău	3Ȅ
 Gurzhos Vadym	3ě
 Gurzuf	3m

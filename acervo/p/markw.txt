@@ -6,7 +6,7 @@ Mark Wadlow	3W
 Mark Waer	3Ĕ
 Mark Wagh	3E
 Mark Wagner	1EFmĮ
-Mark Wahlberg	1RmȀ
+Mark Wahlberg	1Rm
 Mark Waid	3W
 Mark Wainberg	3cyĔ
 Mark Waite	3EF
@@ -30,11 +30,11 @@ Mark Walrod Harrington	3cy
 Mark Walser	3EF
 Mark Walsh	2E
 Mark Walsham	3EĬ
-Mark Walters	3EFĬǐǯ
+Mark Walters	3EFĬǐ
 Mark Walton	2EFagĪǶ
 Mark Wang	1W
 Mark Warburton	3CEFG
-Mark Ward	1CEFǙȂȏ
+Mark Ward	1CEFǙǿȌ
 Markward von Hildesheim	3ė
 Mark Warkentin	3EN
 Mark Warnecke	3ENPĔ
@@ -42,7 +42,7 @@ Mark Warner	3cmu
 Mark Warnow	3hm
 Mark Warren	1EFd
 Mark Warschauer	3c
-Markwart	3Ȃȏ
+Markwart	3ǿȌ
 Markwart Herzog	3f
 Markwart Michler	3Ĕě
 Markwart Müller-Elmau	3a
@@ -56,7 +56,7 @@ Mark Wastell	3m
 Mark Waters	2d
 Mark Watring	3E
 Mark Watrous	3mu
-Mark Watson	1CEFWsěĮǬǭǳ
+Mark Watson	1CEFWsěĮǬǳ
 Mark Watt	3E
 Mark Watters	3mē
 Mark Watts	3E
@@ -147,8 +147,8 @@ Mark William Gross|Mark Gross	3ct
 Mark William Herr	3cy
 Mark William Langlois	3p
 Mark William Lewis	1m
-Mark Williams	1EFKVWacdhmyĪĮǥǭǳ
-Mark Frank Williams|Mark Williams	1EFĠǪǮǯ
+Mark Williams	1EFKVWacdhmyĪĮǥǳ
+Mark Frank Williams|Mark Williams	1EFĠǪ
 J. Mark G. Williams|Mark Williams	3ě
 Mark William Shaw	1W
 Mark Williamson	2EcyĮ
@@ -161,7 +161,7 @@ Mark Wilson Jones	1r
 Mark Wiltse	3EFǬ
 Mark Winegardner	3W
 Mark Winey	3cy
-Mark Wing-Davey	3aǳ
+Mark Wing-Davey	3a
 Mark Wingett	3a
 Mark Wingfield	3muĀ
 Mark Winhoffer	3EF
@@ -196,12 +196,12 @@ Mark Word	3EĪ
 Mark Workman	3EK
 Mark Worrell	3EĮ
 Mark Worthington	3EK
-Mark Wotte	3CEFǩǭ
+Mark Wotte	3CEFǩ
 Mark Wotton	3E
 Mark W. Publicover	3c
 Mark Wrathall	3f
 Mark Wrench	3EF
-Mark Wright	1CEFamǐǚǴ
+Mark Wright	1CEFamǐǚ
 Mark W. Ryan	1m
 Markws Gosbon	3mu
 Mark W. Smith	1W
@@ -217,4 +217,4 @@ Mark Wyand	3m
 Mark Wyatt	3E
 Mark Wynn	3f
 Mark Wynter	3a
-Mark Wystrach|Mark Cameron Wystrach	3aǴ
+Mark Wystrach|Mark Cameron Wystrach	3a

@@ -1,5 +1,5 @@
-AZ	2RmǳȀ
-Aza	3mȅ
+AZ	2Rm
+Aza	3mȂ
 Azaa Adel	3E
 Azaad Liadi	3EFǬ
 Aza Amintaeva	3mĨ
@@ -18,7 +18,7 @@ Azad Azizov	3EU
 Azadbeh Banegan	3ĝ
 Azad bey Amirov	3Ĕ
 Azad Bîlen	3m
-Azad Bilgrami	3Wěǵ
+Azad Bilgrami	3Wě
 Azad Bonni	3cy
 Azad Çelik|Azat Çelik	3a
 Azad Corlu|Azat Çorlu	3EF
@@ -36,7 +36,7 @@ Azadeh Sadiri	3a
 Azadeh Samadi	3a
 Azadeh Seidi	3E
 Azadeh Tabazadeh	3c
-Azadeh Zarei	3Wǵ
+Azadeh Zarei	3W
 Azade Köker	3ps
 Azade Shahmiri	3W
 Azad Filiz|Azat Filiz	3EF
@@ -68,7 +68,7 @@ Azad Zal	3W
 Azad Zeynalov	3cě
 Azagaia	3m
 Azaghal	3m
-Azagra	3ȅ
+Azagra	3Ȃ
 Azahara Alonso Gómez	3Wf
 Azahara Muñoz	3E
 Azahara Palomeque	3Wǵ
@@ -79,10 +79,10 @@ Azahar Yaakub	3W
 Azah Aziz	3W
 Azahriah	3mǲ
 Azah Zvi	3W
-Azais	3Ȇ
+Azais	3ȃ
 A. Zak̦is	3hm
 Azalais d'Altier	3Wm
-Azalais de Porcairagues	2Wmǵ
+Azalais de Porcairagues	2Wm
 Azalea Celenia Quiñones	3Wp
 Azalea Cobelli	3EK
 Azalea Juárez Monroy	3cy
@@ -99,10 +99,10 @@ Azam Ahmadi	3cy
 Azam Akhondi	3EFjǬ
 Azam Ali	2cm
 Azam Amet	3W
-Azamaquexari|Al-Zamakhshari	2Wǵ
+Azamaquexari|Al-Zamakhshari	2W
 Azamat	3m
 Azamat Abdullaev	3EFǬ
-Azamat Abduraimov	3CEFǬǮ
+Azamat Abduraimov	3CEFǬ
 Azamat Achmiedow	3E
 Azamat Akhtyamov	3ct
 Azamat Ałmabiekow	3E
@@ -122,7 +122,7 @@ Azamat Gonezhukov	3EF
 Azamat Gumerov	3EF
 Azamat Gurfov	3EF
 Azamat Hosonov	3E
-Azamati	3Ȃ
+Azamati	3ǿ
 Azamat Ibragimov	3EF
 Azamat Ishenbaev	3CEFǬ
 Azamat Isroilov	3EFǬ
@@ -137,7 +137,7 @@ Azamat Kustubayev	3E
 Azamat Merov	3EF
 Azamat Mukanov	3E
 Azamat Murzakanov	3EM
-Azamat Musagaliev	3amǳ
+Azamat Musagaliev	3am
 Azamat Nigmanov	3a
 Azamat Niyazymbetov	3EFǬ
 Azamat Nurykau	3E
@@ -157,13 +157,13 @@ Azamat Tomayev	3EFg
 Azamat Tuskaev	3E
 Azamat Tuyakbayev	3EFǬ
 Azamat Yuldashbayev	3Wǵ
-Azamat Zaseyev	3EFǭ
+Azamat Zaseyev	3EF
 Azamat Zhomartov	3EFgǬ
 Azam Azmi	3EFǬ
 Azam Dungun	3m
 Azam Gaforov	3EM
 Azam Hussain	3E
-Azami	3ȋ
+Azami	3Ȉ
 Azami Anzai	3W
 Azam Iqbal	3E
 Azami Saidō	3W
@@ -178,7 +178,7 @@ Azam Saliyev	3mĨ
 Azam Sanaei	3E
 Azam Tariq Kohistani	3WĴ
 Azan	3m
-Azana	3mȅ
+Azana	3mȂ
 Azan Al-Balushi	3EFǬ
 Azanasios Balilis	3E
 Azan Awais	3E
@@ -190,19 +190,19 @@ Azanites	3Ĕ
 Azantza	3E
 Azanwi Nchami	3W
 Aza Pashinyan	3p
-Azara	3ȅ
+Azara	3Ȃ
 Azar Abdulla	3W
 Azara García	3E
 Aza Rakhmanova	3Ĕ
 Azarakhsh	3Wmǵ
 Azarakhsh Mokri	3Ĕ
 Azar Alipour	3W
-Azaranka	3ȇ
+Azaranka	3Ȅ
 Azar Askari	3W
 Aza Raskin	3c
 Azarath	3m
 Azaratou Bancé	3ad
-Azaraw	3ȇ
+Azaraw	3Ȅ
 Azar Azima	3m
 Azar Azmi	3a
 Azar Bigdeli	3Wǵ
@@ -210,12 +210,12 @@ Azär Buzovnali	3Wǵ
 Azar Caivane|Azar Kayvan	3fǼ
 Azar Danshi	3a
 Azareen Van der Vliet Oloomi	3W
-Azarenkov	3ȇ
+Azarenkov	3Ȅ
 Azareye'h Thomas	3EĪ
 Azar Gat	3ě
 Azar Habib	3m
 Azar Hekmat Shoar	3a
-Azaria	3ȍ
+Azaria	3Ȋ
 Azaria Alon	3W
 Azaria Gonzi	3EV
 Azariah dei Rossi	3fĔěǼ
@@ -229,17 +229,17 @@ Azaria Molina	3W
 Azaria Paz	3c
 Azaria Polikarov	3cf
 Azaria Rapaport	3a
-Azaria Sasnetsi	3Wcǵ
+Azaria Sasnetsi	3Wc
 Azarías Pallais|Azarías H. Pallais	3W
 Azarias Londoño	3EFǫǮ
 Azari Baskakov	3EF
 Azarie	3ě
 Azarie Couillard-Després	3ě
 Azari & III	3m
-Azarin	3ȇ
+Azarin	3Ȅ
 Azari Plisetski	3n
 Azari Tusi	3WǵǼ
-Azar Karadaş	3CEFǞǮ
+Azar Karadaş	3CEFǞ
 Azar Khalatbari	3W
 Azar Khosravani	3cy
 Azar Kordbacheh	3cy
@@ -249,11 +249,11 @@ Azar Mortazavi	3W
 Azar Nafisi	2W
 Azarni Callwood	3EF
 Azarnoosh Jafari	3cy
-Azaronak	3ȇ
+Azaronak	3Ȅ
 Azaro Roker	3EK
 Aza Roshchina	3mĨ
-Azarov	3ȇ
-Azarova	3ȇ
+Azarov	3Ȅ
+Azarova	3Ȅ
 Azar Salim	3W
 Azar Shayeb	3ct
 Azar Shiva	3a
@@ -275,7 +275,7 @@ Azat Akhmadullovich Kamalov	3c
 Aza Takho-Godi	3f
 Azat Alchuchyan	3c
 Azata Soro	3ad
-Azat Bairyyev	3EFǭ
+Azat Bairyyev	3EF
 Azat Bakirov	3E
 Azat Bejszebekow	3E
 Azat Demir	3EF
@@ -312,7 +312,7 @@ Asat Scherenz|Azat Sherents	3a
 Azat Torosyan	3s
 Azat Usenaliev	3EU
 Azat Valiullin	3E
-Azat Vshtuni	3Wǵ
+Azat Vshtuni	3W
 Azat Xösäyenef	3m
 Azat Yaşar	3W
 Azat Yengibaryan	3cy
@@ -321,15 +321,15 @@ Azaya	3m
 Az-Azahra Putri Dania|Az Zahra Putri Dania	3E
 Azazel Jacobs	3d
 Azbar Adam	3Wm
-Ažbe	3ȇ
+Ažbe	3Ȅ
 Ažbe Jug	3EFgǞ
 A. Z. Ben-Yishai	3W
-Azcárraga	3ȅ
+Azcárraga	3Ȃ
 AZ Chike	3Rm
-Azcón	3ȅ
-Azcona	3ȅ
+Azcón	3Ȃ
+Azcona	3Ȃ
 Azdin Rghioui	3E
-Azdren Llullaku	3EFǤǮ
+Azdren Llullaku	3EFǤ
 Azea Augustama	3EU
 Azealia Banks	2RĀ
 Azean Irdawaty	3am
@@ -364,8 +364,8 @@ Azeez Ojulari	3EĪ
 Azeez Oseni	3EF
 Azeez Shobowale Shobola	3EFǪ
 Azeez Zainulabdeen	3EF
-Azegami	3ȃ
-Azeglio	3ȍ
+Azegami	3Ȁ
+Azeglio	3Ȋ
 Azeglio Bemporad	3c
 Azeglio Innocenti	3EG
 Azeglio Terreni	3EĬ
@@ -381,7 +381,7 @@ Azelene Kaingang	3ě
 Azelia Liu	3E
 Zélia Guérin|Azélie-Marie Guérin Martin	3ė
 Azel Stevens Roe	3W
-Azéma	3Ȇ
+Azéma	3ȃ
 Azéma-Aimée Guillot	3p
 Azem Hajdini	3W
 Azemilcus, King of Tyre	3ǻ
@@ -393,7 +393,7 @@ Azem Vllasi	3W
 Azenaide Carlos	3E
 Azenbō Soeda	3Wm
 Azer Akhmedov	3ct
-Azer Aliyev	2EFpǭǮǯ
+Azer Aliyev	2EFp
 Azer Amiraslanov	3ě
 Azer Aydemir	3a
 Azer Bagirov	3C
@@ -412,13 +412,13 @@ Azer Isayev	3EF
 Azer Karimov	3c
 Azer Kasimzade	3c
 Azer Kurbanov	3a
-Azer Mammadov	3EFWǭ
+Azer Mammadov	3EFW
 Azer Mirzoev	3EX
 Azer Moenaert	3m
 Azero	3m
 Azer Omeragić	3EF
 Azer Rzayev	3mē
-Azer Salahli	3EFǭ
+Azer Salahli	3EF
 Azer Suleimanovi	3ě
 Azerya Teklay	3Eī
 Azer Zeynalov	3Odm
@@ -432,7 +432,7 @@ Azfar Fikri	3EFǬ
 Azfar Hussain	3W
 Azfari	3Wc
 Azfar Jafri	3d
-Azfar Rehman	3aǴ
+Azfar Rehman	3a
 Azgar Mukhamadiev	3cě
 Azgat Galliumulov	3CEF
 Azhad Harraz	3EFǬ
@@ -442,7 +442,7 @@ Azhakath Padmanabha Kurup	3W
 Azhakathu Padmanabha Kurup	3W
 Azhani Tealer	3EV
 Azhan Rani	3a
-Azhar	3aȌ
+Azhar	3aȉ
 Azhar Abbas	3E
 Azhar Abd Al Majeed Husain	3cly
 Äzhär Abdullin	3hm
@@ -499,7 +499,7 @@ Azidah Abdul Aziz	3cy
 Azidan Sarudin	3EFǬ
 Azie	3m
 Aziegbemi Anthony	3ě
-Aziel Jackson	3EFǬǯ
+Aziel Jackson	3EFǬ
 Azienda Trasporti Consorziali di Bologna	3Ğ
 Azie Tesfai	3a
 Azikiwe Kellar	3E
@@ -524,17 +524,17 @@ Azim Izamuddin Suhaimi	3EF
 Azim Kazi	3E
 Azim Khamisa	3W
 Azim Khan	3E
-Azimov	3ȇ
-Azimova	3ȇ
+Azimov	3Ȅ
+Azimova	3Ȅ
 Azim Rahim	3EF
 Azim Rizk	3a
 Azim Suyun	3W
-Azimuddin Hanafi	3Wǵ
+Azimuddin Hanafi	3W
 Azim uddin Munshi	3W
 Azimuth	3mĀ
 Azim Yagodkin	3EK
 Azinga Fuzile	3EU
-Azinger	3Ȃ
+Azinger	3ǿ
 Azing Griever	3CEFgǩ
 Azin Gharouni	3E
 Azinho Solomon	3EF
@@ -636,7 +636,7 @@ Aziz al-Samawi	3W
 Aziza Mammadova	3a
 Aziza Mustafa Zadeh	2ĀĨ
 Aziza Niyozmetova	3m
-Aziz Ansah	3EFǝǪǭ
+Aziz Ansah	3EFǝǪ
 Azizan Saperi	3EFǬ
 Aziz Ansari	2WadǶ
 Aziza Rabbah	3EFjǪ
@@ -670,7 +670,7 @@ Azizbek Murodov	3E
 Azizbek Soliev	3E
 Azizbek Temirov	3EM
 Azizbek Tulkinbekov	3EFǬ
-Azizbek Turgunboev	3EFǬǯ
+Azizbek Turgunboev	3EFǬ
 Aziz Belhadj	3E
 Aziz Benabdi	3EFǪ
 Aziz Ben Askar	3CEFǢǪ
@@ -685,7 +685,7 @@ Aziz Çalışlar	3W
 Azizcan Özdemir	3EK
 Aziz Chaoufi	3a
 Aziz Chouaki	3Wm
-Aziz Corr Nyang	3EFǪǮ
+Aziz Corr Nyang	3EFǪ
 Aziz Dadas	3a
 Aziz Daki	3Ĕ
 Aziz Daouda	3Eī
@@ -705,7 +705,7 @@ Azize Erdoğan	3EFj
 Azize Gencebay	3m
 Azize Hlali	3EU
 Azize Kabouche	3ad
-Aziz El Amri	3CEFǪǯ
+Aziz El Amri	3CEFǪ
 Aziz El Fadili	3a
 Aziz El Khanchaf	3EFǢǪ
 Aziz El Ouali	3EFǪ
@@ -714,7 +714,7 @@ Aziz El Shafei	3Wm
 Aziz El-Shawan	3m
 Aziz Ennakhli	3EF
 Azize Sibel Gönül|Sibel Gönül	3r
-Aziz Espandar	3EFǬǮ
+Aziz Espandar	3EFǬ
 Azize Tanrıkulu	3E
 Aziz Fahmy	3EFgǪ
 Aziz Fegaâs	3EFǪ
@@ -736,7 +736,7 @@ Aziz Hlali	3EU
 Azizi Abdullah	3W
 Azizi Adnan	3adm
 Azizi Asadel|Zee Asadel	3am
-Aziz ibn Ardashir Astarabadi	3Wǵ
+Aziz ibn Ardashir Astarabadi	3W
 Aziz Ibrahim	3mu
 Aziz Ibrahimov	3EFǬǯ
 Azizi Donnelly	3a
@@ -768,7 +768,7 @@ Azizkhan Chorshanbiev	3EMU
 Aziz Khanki	3Wě
 Aziz Khattou	3EU
 Aziz Khayoun	3a
-Aziz King Godobel	3aǳ
+Aziz King Godobel	3a
 Aziz Kingrani	3Wěǵ
 Aziz Krichen	3Wě
 Aziz Lahbabi	3Eī
@@ -814,7 +814,7 @@ Aziz Osman	3a
 Aziz Ouakaa	3ET
 Aziz Ouhadi	3Eī
 Aziz Ouzougate	3EFǪ
-Azizov	3ȇ
+Azizov	3Ȅ
 Aziz Qaisi	3W
 Aziz Raguig	3EU
 Aziz Rametov	3adm
@@ -836,7 +836,7 @@ Aziz Sejawal	3d
 Aziz Şenol Filiz	3m
 Aziz Shahrokh	3m
 Aziz Sharif	3W
-Aziz Shavershian	2ǲǴ
+Aziz Shavershian	2ǲ
 Aziz Shittu	3EĪ
 Aziz Shokhakimov	3hm
 Aziz Singah	3a
@@ -855,7 +855,7 @@ Azizul Haque	3W
 Azizulhasni Awang	2EĬ
 Azizul Islam	3m
 Azizul Khamis	3m
-Azizullah	3EȌ
+Azizullah	3Eȉ
 Azizullah Fazli	3E
 Azizullo Mahmudov	3EFǬ
 Aziz-ul-Rahman Usmani	3W
@@ -891,10 +891,10 @@ Azlina Arshad	3E
 Azlina Aziz	3am
 Azlinda binti Rafar	3a
 Azlisham Ib Berahim	3EF
-Azlor	3ȅ
-Azmahar Ariano	3EFǫǬǭ
+Azlor	3Ȃ
+Azmahar Ariano	3EFǫǬ
 Azmah Nordin	3W
-Ažman	3ȇ
+Ažman	3Ȅ
 Azman Ahmad	3a
 Azman bin Abdullah	3E
 Azman bin Abdul Rahim	3cy
@@ -926,7 +926,7 @@ Azmi Mahmud	3EFgǬ
 Azmi Mohamed	3CEFǬ
 Azmi Mohamed Megahed	3EV
 Azmina Dhrodia	3W
-Azmi Nassar	3CEFǯ
+Azmi Nassar	3CEF
 Azmin Azram Abdul Aziz	3EFgǬ
 Azmir Ahmed	3E
 Azmira Khatun Dola	3E
@@ -934,7 +934,7 @@ Azmi Saat	3am
 Azmi Sharom	3W
 Azmi Turgut	3EK
 Azmiye Hami Güven	3Wǵ
-Azmizade Mustafa Haleti	3Wǵ
+Azmizade Mustafa Haleti	3W
 Azmizi Azmi	3EFǬ
 A.Z.M.Nowsher A. Khan	3cy
 Azmol Hossain Biddyut	3CEF
@@ -946,21 +946,21 @@ Azmy Qowimuramadhoni	3E
 AZM Zahid Hossain	3Ĕ
 Aznah Hamid	3a
 Aznam Aziz	3cy
-Aznárez	3ȅ
+Aznárez	3Ȃ
 Aznaur Adżyjew	3E
 Aznaur Apshev	3EF
 Aznaur Geryugov	3EFǬ
 Azneem Ahmed	3Eī
-Aznie Azmi	3amǴ
-Ažnik	3ȇ
+Aznie Azmi	3am
+Ažnik	3Ȅ
 Aznil Nawawi	3Wadm
 Azniv Hrachia	3a
 Azniv Kasparian	3clt
 Azniv Petrosyan	3cly
 Aznor Ulbashev	3m
-Azócar	3ȅ
+Azócar	3Ȃ
 The Azoic	3m
-Azoiței	3ȇ
+Azoiței	3Ȅ
 Azok a Fiúk	36m
 Azola Matrose	3EF
 Azola Ntsabo	3EFǪ
@@ -970,7 +970,7 @@ Azongha Tembeng Abenego	3EF
 Azonhon Faton	3Wa
 Azor	3Ě
 Azorc	3ǻ
-Azor Matusiwa	3EFǜǩǯ
+Azor Matusiwa	3EFǜǩ
 Azotti	3Dm
 Azouaou Kebbous	3EFǪ
 Azouaou Lucien Mammeri|Azouaou Mammeri	3p
@@ -979,10 +979,10 @@ Azouz Begag	3WěĴǽ
 Azouz Chennaoui	3a
 Azouz Statra	3am
 Azpak	3m
-Azpilicueta	3ȅ
+Azpilicueta	3Ȃ
 Azqa Aziz	3aǴ
 Azquiya Usuph	3E
-Azra	2mǿȌȏ
+Azra	2mȉȌ
 Azra Abbas	3W
 Azra Aftab	3a
 Azra Akin|Azra Akın	2aǴ
@@ -992,7 +992,7 @@ Azra Aksu	3a
 Azra Avdic	3EN
 Azra Becirovic	3EK
 Azra Čengić	3a
-Azrack Mahamat	3EFǢǯ
+Azrack Mahamat	3EFǢ
 Azra Delić	3E
 Azra Deniz Okyay	3d
 Azra Dewan	3E
@@ -1018,7 +1018,7 @@ Azreen Zulkafali	3EFǬ
 Azrel Ismail	3a
 Azret Akbayev	3Wǵ
 Azret Bekkiev	3c
-Azret Ërtenleni	3Wǵ
+Azret Ërtenleni	3W
 Azər Əfəndiyev	3c
 Azər Hənifi oğlu Zeynallı	3c
 Azər Həşimov	3EF
@@ -1064,22 +1064,22 @@ Azrul Azmi	3EFǬ
 Azrul Azwar	3Ĕ
 Azrul Nasir	3mu
 Azrul Nizam Muhammad	3EFǬ
-Azteca	2EmĀǰ
+Azteca	2EmĀ
 Azteca de Gyves	3p
-Aztec Camera	2mǿȀ
+Aztec Camera	2m
 Aztec Two-Step	3m
-Aztek Escobar|Miguel Gomez	3RamǶ
+Aztek Escobar	3Ram
 Aztlan Underground	3m
 AZU	3m
-Azúa	3ȅ
-Azuara	3ȅ
-Ažubalis	3ȇ
+Azúa	3Ȃ
+Azuara	3Ȃ
+Ažubalis	3Ȅ
 Azubuike Egwuekwe	2EFǪ
 Azubuike Ihejirika	3ĝ
 Azubuike Okechukwu	3EFǪǯ
-Azubuike Oliseh	3EFǪǯ
+Azubuike Oliseh	3EFǪ
 Azucarillo Kings	3m
-Azucena	3Ȏ
+Azucena	3ȋ
 Azucena Adelina Fraboschi	3f
 Azucena Arbeleche	3ě
 Azucena Arias	3W
@@ -1091,7 +1091,7 @@ Azucena Díaz	3Eī
 Azucena Galettini	3W
 Azucena Gracia Royo	3cl
 Azucena Grajo Uranza	3W
-Azucena Hernández	3aǴ
+Azucena Hernández	3a
 Azucena Liévano	3W
 Azucena Maizani	3Oam
 Azucena Milagros Ortiz Castillo	3EM
@@ -1103,7 +1103,7 @@ Azukar Moreno	3e
 Azuki Mashiba	3W
 Azuki Moeno	3Em
 Azuki Nakatsugawa	3Eī
-Azuki Shibuya	3DamǴ
+Azuki Shibuya	3Dam
 Azukizawa Ryōichi	3p
 Azul Almazán	3EN
 Azul Álvarez	3EFgjǫǬ
@@ -1114,7 +1114,7 @@ Azul Guaita	3a
 Azul Iritxity	3E
 Azul Ludueña	3EFjĦ
 Azul Rossetti	3E
-Azuma	3Eȋ
+Azuma	3EȈ
 Azuma Aoi	3W
 Azuma Doei	3E
 Azumafuji Kin'ichi	3Eǰ
@@ -1128,7 +1128,7 @@ Azuma Morisaki	3d
 Azumanishiki Eizaburo	3E
 Azuma Ruka	3p
 Azuma Sakamoto	3a
-Azumasa Nana	3aǴ
+Azumasa Nana	3a
 Azuma Tani	3d
 Tōyō Azuma|Azuma Tōyō	3p
 Azuma Tōzō II	3a
@@ -1137,7 +1137,7 @@ Azumaya Komanosuke	3m
 Azuma Yano	3Eĭ
 Azumazeki Shōsuke	3E
 Azume Adams	3EFgjǪ
-Azumi	3mȃ
+Azumi	3mȀ
 Azumi Hyūga	3Eǰ
 Azumi Inoue	3am
 Azumi Ishikura	3EG
@@ -1147,7 +1147,7 @@ Azumi Miyazaki	3Eī
 Azumi Muto	3a
 Azumi Nakatani	3a
 Azumi Oka	3EFjǬ
-Azumir Veríssimo	3ǈǞǮ
+Azumir Veríssimo	3ǈǞ
 Azumi Sakai	3EX
 Azumi Takada	3m
 Azumi Tokuya	3W
@@ -1167,7 +1167,7 @@ Azuri Yutani	3EFǬ
 Azur Kamara	3EĪ
 Azur Korlatović	3EK
 Azur Velagić	3EFǣ
-Azusa	3Wmȋ
+Azusa	3WmȈ
 Azusa Adachi	3EFǬ
 Azusa Aoi	3a
 Azusa Aoki	3Eī
@@ -1198,7 +1198,7 @@ Azusa Maekawa	3W
 Azusa Mano	3a
 Azusa Mihara	3Eī
 Azusa Minagawa	3a
-Azusa Minami	3mǴ
+Azusa Minami	3m
 Azusa Mine	3a
 Azusa Mitsu	3m
 Azusa Miyagi	3m
@@ -1214,11 +1214,11 @@ Azusa Oikawa	3E
 Azusa Okamoto	3a
 Azusa Ōki	3a
 Azusa Ōkura	3a
-Azusa Reika	3amǴ
+Azusa Reika	3am
 Azusa Sakaguchi	3a
 Azusa Satō	2EKa
 Azusa Sawamura	3a
-Azusa Senou	3mǴ
+Azusa Senou	3m
 Azusa Shiraishi	3W
 Azusa Shizuki	3a
 Azusa Sumi	3Eī
@@ -1232,11 +1232,10 @@ Azusa Takehana	3a
 Azusa Takigawa	3Eǰ
 Azusa Takishima	3a
 Azusa Tanaka	3Ea
-Azusa Togashi	3Ǵ
 Azusa Tsugimori	3a
 Azusa Wada	3Ǵ
 Azusa Watanabe	3a
-Azusa Yamamoto	3aǴ
+Azusa Yamamoto	3a
 Azusa Yamauchi	3E
 Azusa Yumi	3a
 Azuzena	3m
@@ -1251,13 +1250,12 @@ Azwan Shuhaimi	3E
 Azwar AN	3a
 Azwar Sutan Malaka	3W
 Azwile Chamane-Madiba	3a
-Azwin Andy Malik	3Ǵ
 Azyan Farhath	3E
 Az Yet	3m
 Azyle	3p
 Azymuth	3Ā
 Azyumardi Azra	3ě
-Azza	3Ȍ
+Azza	3ȉ
 Azza A. Al-Musallam	3cy
 Azza Ahmad  Anwar Ramadan	3W
 Azza al-Mayla	3m
@@ -1311,7 +1309,7 @@ Azzedine Gaci	3c
 Azzedine Lagab	3EĬ
 Azzedine Meddour	3d
 Azzedine Meguellatti	3C
-Azzedine Mihoubi	3Wǵ
+Azzedine Mihoubi	3W
 Azzedine Ouhib	3E
 Azzedine Ounahi	2EFǢǯ
 Azzedine Rahim	3EFǪ
@@ -1322,20 +1320,20 @@ Azziad Nasenya	3a
 Azzido Da Bass	3Dm
 Azzi Fudd	3EK
 Azzi Memo	3m
-Azzimonti	3ȁ
-Azzini	3ȁ
+Azzimonti	3Ǿ
+Azzini	3Ǿ
 Azzizan Nordin	3EF
 Azziz Irmal	3CEFǪ
 Azzmi aziz	3C
-Azzo	3ȍ
+Azzo	3Ȋ
 Azzo Azzi	3cy
 Azzo da Castello	3ĝ
-Azzolina	3ȁ
-Azzolini	3ȁ
+Azzolina	3Ǿ
+Azzolini	3Ǿ
 Azzolino Bernardino della Ciaja|Azzolino Bernardino della Ciaia	3m
 Azzolino Pollini	3ES
 Azzoni	3EFǤ
-Azzopardi	3ȁ
+Azzopardi	3Ǿ
 Azzouz Aib	3E
 Azzouz El Houri	3m
 Azzouz Kara	3EFǢ

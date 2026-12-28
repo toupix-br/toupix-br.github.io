@@ -5,7 +5,7 @@ Iria Carreira Pazos	3Ĕ
 Iria Collazo	3W
 Iria Corrêa	3bp
 Iria del Río	3a
-Iria Esteller Sotés	3EǴ
+Iria Esteller Sotés	3E
 Iria Fariñas	3W
 Iria Fernández Crespo	3W
 Iria Fernandez-Silva	3cy
@@ -27,7 +27,7 @@ Iria Parada	3a
 Iria Pedreira	3W
 Iria Pinheiro	3a
 Iria Ribadomar Molina	3p
-Iriarte	3ȅ
+Iriarte	3Ȃ
 Iria Sobrado	3a
 Iria Vázquez Silva	3W
 IRIB	2Ğ
@@ -39,7 +39,7 @@ Iride Motta	3EFǗǤ
 Iride Motto	3Om
 Iride Semprini	3İ
 Iridia Salazar	3E
-Irie	3Dmāȃ
+Irie	3DmāȀ
 Iriée Zamblé	3p
 Irie FM	3ā
 Irie Fumio	3Ĕ
@@ -56,13 +56,13 @@ Irie Révoltés	3mā
 Irie Rocker Allstars	3ā
 Irigy Hónaljmirigy	3m
 Irihapeti Ramsden	3W
-Þiðrik	3ȏ
+Þiðrik	3Ȍ
 Irik Faskhutdinov	3E
 Irik Zhdanov	3EU
 Iri Maruki	3p
-Irimescu	3ȇ
-Irimie	3ȇ
-Irimuș	3ȇ
+Irimescu	3Ȅ
+Irimie	3Ȅ
+Irimuș	3Ȅ
 Irina Abdullina	3E
 Irina Abramova	3E
 Irina Abysova	3E
@@ -94,7 +94,7 @@ Irina Alexandrova	3Em
 Irina Alexandrovna Galanina	3cly
 Irina Alexandrovna Mikhailova	3cy
 Irina Alexandrovna Nikonova	3cl
-Irina Alexandrowna Allegrowa|Irina Allegrova	2WamķǵȀ
+Irina Alexandrowna Allegrowa|Irina Allegrova	2Wamķ
 Irina Alexandrowna Bjakowa|Irina Byakova	3a
 Irina Alexandrowna Medwedewa|Irina Medvedeva	3am
 Irina Alexandrowna Potozkaja|Irina Pototskaya	3a
@@ -172,7 +172,7 @@ Irina Beskrovnaja	3E
 Irina Bespalova	3EN
 Irina Bessarabova	3Wad
 Irina Wladimirowna Besrukowa|Irina Bezrukova	3am
-Irina Bilyk|Iryna Bilyk	2WĒĨǵ
+Irina Bilyk|Iryna Bilyk	2WĒĨ
 Irina Binder	3E
 Irina Birvagen	3EFjǬ
 Irina Biryukova	3Eī
@@ -287,7 +287,7 @@ Irina Dubkova	32m
 Irina Dubnik	3a
 Irina Dubovitskaya	3W
 Irina Dubovtseva	3E
-Irina Dubzowa|Irina Dubtsova	3Wamǵ
+Irina Dubzowa|Irina Dubtsova	3Wam
 Irina Dufour	3Eī
 Irina Duka	3a
 Irina Dunn	3d
@@ -370,7 +370,7 @@ Irina Grazhdanova	3ENĬ
 Irina Grecco	3İ
 Irina Gribko	3ES
 Irina Gribulina	3Wmēǵ
-Irina Grigorieva	2EFNacjlǯǴ
+Irina Grigorieva	2EFNacjl
 Irina Grishkova	3E
 Irina Gritsenko	3E
 Irina Grjebine	3an
@@ -407,7 +407,7 @@ Irina Ivanovna Djomina	3a
 Irina Ivanovna Gureyeva	3cly
 Irina Ivshina	3cly
 Irina Iwanowna Moissejewa|Irina Moiseyeva	3a
-Irina Iwanowna Saltykowa|Irina Saltykova	3WamǴ
+Irina Iwanowna Saltykowa|Irina Saltykova	3Wam
 Irina Izmalkova	3E
 Irina Medvedeva|Irina Jakovlevna Medvedeva	3Wm
 Irina Jakowlewna Nisina|Irina Nizina	3a
@@ -474,7 +474,7 @@ Irina Klimanova	3EV
 Irina Klimenko	3m
 Irina Michailowna Klimowa|Irina Klimova	3a
 Irina Kliopova	3cy
-Irina Knorring	3Wǵ
+Irina Knorring	3W
 Irina Kokujewa	3E
 Irina Kolesnikova	3En
 Irina Kolomeitseva-Gaidai	3E
@@ -686,7 +686,7 @@ Irina Oleyar	3a
 Irina Olkhovnikova	3E
 Irina Ologonova	3E
 Irina Olovyannaya	3W
-Irina Olsen	3aǲ
+Irina Olsen	3a
 Irina Omelciuc	3Eī
 Irina Vladimirovna Onisjtsjenko|Irina Onischenko	3E
 Irina Ordynskaya	3W
@@ -839,7 +839,6 @@ Irina Setkina-Nesterova	3d
 Irina Shabanova	3cl
 Irina Shabayeva	3e
 Irina Shachneva	3m
-Irina Shadrina	3Ǵ
 Irina Sharapova	3mĨ
 Irina Sharipova	3Ǵ
 Irina Shatalova	3d
@@ -935,7 +934,7 @@ Irina Timofeevna Kruglikova	3ě
 Irina Timofeyeva	3Eī
 Irina Titaeva	3Om
 Irina Tkatchuk	3E
-Irina Tokarchuk	3aǳ
+Irina Tokarchuk	3a
 Irina Tokmakova	3WĴǵ
 Irina Tolkacheva	3EN
 Irina Tolkunova	3EN
@@ -1092,7 +1091,7 @@ Irinel Liciu	3n
 Irinel Pănulescu	3EN
 Irinel Popescu	3Ĕ
 Irinel Voicu	3EF
-Irineo	3Ȏ
+Irineo	3ȋ
 Irineo Alatorre	3EFǫǬ
 Irineo Álvarez	3a
 Irineu Leguisamo|Irineo Leguisamo	3E
@@ -1143,8 +1142,8 @@ Irini Zora	3ES
 Irin Ronnakiat	3m
 Iriny Lopes	3ĳ
 Irio De Paula	3uĊ
-Iriome González	3EFǦǯ
-Iriondo|Irondo	3ȅ
+Iriome González	3EFǦ
+Iriondo|Irondo	3Ȃ
 Írio Rodrigues	3qw
 Iri Rikin	3d
 Iris	156Wampċį
@@ -1163,19 +1162,18 @@ Iris Andraschek	3p
 Iris Anna Otto	3WĴ
 Iris Antman	3CEFgj
 Iris Apatow	2aǷ
-Iris Apfel	2erǴ
+Iris Apfel	2er
 Iris Arlan	3a
 Iris Armstrong	3E
 Iris Arnaiz Gil	3EFjǦ
 Iris Artajo	3a
 Iris Aschenbrenner	3a
-Irisa Shannon Wong	3Ǵ
 Iris Ashley	3a
 Iris Ashley Santiago	3EFjǦ
 Iris Atma	3Wmp
 Irisawa Tatsukichi	3Ĕ
 Iris Azquinezer	3m
-Iris Bahr	3Wadǳ
+Iris Bahr	3Wad
 Iris Bannochie	3Wcly
 Iris Barnea	3a
 Iris Barry	3Wě
@@ -1211,14 +1209,13 @@ Iris Brünn	3E
 Íris Bruzzi	3İ
 Iris Bry	3a
 Iris Burgoyne	3W
-Iris Burton	3aǷ
+Iris Burton	3a
 Íris Bustamante	3aİ
 Iris Cabral	3W
 Iris Cahn	3d
 Iris Caligiuri	3Eī
 Iris Camaa	3m
 Iris Candelaria	3Om
-Iris Cantor	3Ǵ
 Iris Carpenter	3W
 Iris C. de Corbavia	3W
 Iris Chacón	3am
@@ -1232,7 +1229,7 @@ Iris Covlio Eitan|Iris Irisya Kovalio	3p
 Iris Cummings	3EN
 Iris Därmann	3f
 Iris Darriba Quesada	3a
-Iris Davidesco	3aǴ
+Iris Davidesco	3a
 Iris Dávila	3Wa
 Iris Davis	3E
 Irisdavlat Khakimov	3EFǬ
@@ -1267,7 +1264,7 @@ Iris Felixdaal	3m
 Iris Felyne Gandolfi	3W
 Iris Ferazzoli	3EK
 Iris Fernández	3Eī
-Iris Ferrari	3Wǲ
+Iris Ferrari	3W
 Iris Finnøy	3E
 Iris Flacke	3EFjǣ
 Iris F. Litt	3Ĕ
@@ -1294,7 +1291,7 @@ Iris Grund	3r
 Gugu Moche|Iris Gugu Moche	3clt
 Íris Guðmundsdóttir	3E
 Iris Gusner	3d
-Irish	3Ȅ
+Irish	3ȁ
 Iris Habib Elmasry	3Wě
 Iris Hahs	3p
 Iris Hall	3a
@@ -1310,7 +1307,7 @@ Iris Heynen	3cy
 Irish Fullerton	3am
 Irish Graham	3EĪ
 Irish Magno	3EU
-Irish McCalla	3aǴǷ
+Irish McCalla	3aǷ
 Irish McIlveen	3EĮ
 Irish Meusel	3EĮ
 Iris H. Müller	3cly
@@ -1382,7 +1379,6 @@ Irismar Cardozo	3EU
 Iris Mareike Steen	3am
 Iris Marga	3a
 Iris Marion Young	2fěǽ
-Iris Markerink	3Ǵ
 Iris Martinez	3a
 Iris Martorell	3a
 Iris Mayer	3am
@@ -1427,7 +1423,7 @@ Iris Pavey Gilmore	3W
 Iris Pavón	3W
 Íris Pereira de Souza	3BEĠǍ
 Iris Pessey	3E
-Iris Peynado	3aǴ
+Iris Peynado	3a
 Iris Pflum	3E
 Iris Pham	3E
 Iris Plotzitzka	3Eī
@@ -1453,7 +1449,6 @@ Iris Romen	3m
 İris Rosenberger	3EN
 Iris Roseneck	3E
 Iris Rudolph	3ES
-Iris Rulkens	3ǳ
 Iris Runge	3clt
 Iris Rydström	3W
 Iris Sachet	3EĬ
@@ -1490,7 +1485,7 @@ Iris Stobbelaar	3WaĴ
 Iris Strubegger	3Ǵ
 Iris Stryx	3m
 Iris Stuart	3a
-Iris Svis	3aǴ
+Iris Svis	3a
 Iris Szeghy	3m
 Iris Taaken	3EFjǣ
 Iris Tabeling	3E
@@ -1581,8 +1576,8 @@ Irit Suki	3a
 Irit Waisman Minkovich|Irit Weisman Mintkowitz	3W
 Irit Ziffer	3cě
 Iriventi Krishnamurthy	3W
-Iriyama	3ȃ
+Iriyama	3Ȁ
 Iriya Take	3a
 Iriya Wajima	3EK
 Iriya Yūto	3a
-Irizarry	3ȅ
+Irizarry	3Ȃ

@@ -5,14 +5,14 @@ Ilo da Fonseca	3AEN
 Ilo De Franceschi	3W
 Ilo Krugli	3wı
 Ilolo Izu	3E
-Ilomäe	3ȇ
-Ilombe Mboyo	3EFĤǪǮ
-Ilomets	3ȇ
+Ilomäe	3Ȅ
+Ilombe Mboyo	3EFĤǪ
+Ilomets	3Ȅ
 Ilo Mitkë Qafëzezi	3ě
 Ilo Mosashvili	3Wǵ
 Ilo Mtibelashvili	3W
 Ilon	3m
-Ilona	3mķȏ
+Ilona	3mķȌ
 Ilona Aasvere	3m
 Ilona Ács	3EN
 Ilona Açucena Chaves Gonçalves	3ĳ
@@ -32,7 +32,6 @@ Ilona Bachelier	3ad
 Ilona Bagele	3Om
 Ilona Bajtay	3cy
 Ilona Bakó	3e
-Ilona Bakos	3Ǵ
 Ilona Baloghné Ormos	3r
 Ilona Balsytė	3a
 Ilona Banga	3cy
@@ -62,7 +61,7 @@ Ilona Bokor	3a
 Ilona Bolla	3ě
 Ilona Boraud	3W
 Ilona Borsai	3hm
-Ilona Borská	3Wěǵ
+Ilona Borská	3Wě
 Ilona Brand	3E
 Ilona Breģe	3mĨ
 Ilona Brezoianu	3a
@@ -142,7 +141,7 @@ Ilona Hakoniemi	3E
 Ilona Halász	3Ǵ
 Ilona Halytska	3m
 Ilona Hampel	3a
-Ilona Harima	3Wpǵ
+Ilona Harima	3Wp
 Ilona Harmath	3a
 Ilona Havadi Nagy	3a
 Ilona Hegedűs	3Wǵ
@@ -159,7 +158,7 @@ Ilona Jancsó	3W
 Ilona Janyst	3a
 Ilona Jasnowska	3EK
 Ilona Jeismann	3W
-Ilona Jirotková	3aǴ
+Ilona Jirotková	3a
 Ilona Jokinen	3Om
 Ilona Jukonienė	3cly
 Ilona Juutilainen-Suuronen	3m
@@ -200,7 +199,6 @@ Ilona Kovács	3EKě
 Ilona Kovátsné Perecz	3W
 Ilona Kovrig	3c
 Ilona Krajnik	3p
-Ilona Krawczyńska	3ǲǴ
 Ilona Kremen	3ET
 Ilona Kula	3W
 Ilona Kurdy	3ps
@@ -285,7 +283,6 @@ Ilona Schlesinger	3Wa
 Ilona Schubert	3W
 Ilona Schulz	3am
 Ilona Sekacz	3mē
-Ilona Selina	3Ǵ
 Ilona Semkiv	3E
 Ilona Senderek	3E
 Ilona Singer-Weinberger	3p
@@ -361,7 +358,7 @@ Ilona Weiss	3ě
 Ilona Wessner	3a
 Ilona Wiedem	3a
 Ilona Wiśniewska	3W
-Ilona Witkowska	3Wǵ
+Ilona Witkowska	3W
 Ilona Wrońska	3a
 Ilona Yudina	3EV
 Ilona Zenyk	3EFj
@@ -371,7 +368,7 @@ Ilonca Leijn	3E
 Ilonda Lūse	3E
 Ilo Neto	3ĳ
 I-Long Chen	3m
-Ilonka	3ȏ
+Ilonka	3Ȍ
 Ilonka Bartók	3m
 Ilonka Biluska	3m
 Ilonka Breitmeier	3Wamp

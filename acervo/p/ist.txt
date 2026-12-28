@@ -10,8 +10,8 @@ Isted Møller	3W
 I. Steiner	3cy
 İstemi Betil	3a
 İstemihan Taviloğlu	32m
-Istenič	3ȇ
-Isteník	3ȇ
+Istenič	3Ȅ
+Isteník	3Ȅ
 Istentales	36m
 Ister of Cyrene	3Wě
 Istifan al-Duwayhi	3ě
@@ -24,20 +24,20 @@ Istituto Mobiliare Italiano	3Ğ
 Isto Hiltunen	3mĒ
 Isto Kauppinen	3E
 Istolacio	3ǻ
-Istomin	3ȇ
+Istomin	3Ȅ
 Isto Turpeinen	3c
 Isto Virtanen	3E
-Istrate	3ȇ
-Istrățescu	3ȇ
-Istrati	3ȇ
+Istrate	3Ȅ
+Istrățescu	3Ȅ
+Istrati	3Ȅ
 Istratie Sămășescu	3ĝ
 Istref Begolli	3a
 Istref Haxhillari	3W
 Jules Contencin|Istres Contencin	3p
 Istrokles	3pǻ
 Is Tropical	3m
-Istudor	3ȇ
-Istúriz	3ȅ
+Istudor	3Ȅ
+Istúriz	3Ȃ
 István Abonyi	3EX
 István Ábrahám	1EKahm
 István Aczél	3cě
@@ -87,7 +87,7 @@ István Bakonyi	3EFa
 István Bakos	3p
 Istvan Bakx	3EFǩ
 István Balázs	2EUacmrsy
-István Bálint	2Wacptǵ
+István Bálint	2Wacpt
 István Ballai	3a
 István Ballér	3W
 István Balló	3ě
@@ -116,10 +116,10 @@ István Bartók	3EF
 István Bartos	3s
 István Basa	3a
 István Basilius	3W
-István Básti	3EFǮ
+István Básti	3EF
 István Bata	3ĝ
 István Batházi	3EN
-István Báthori|Stephen Báthory	3WǵǼ
+István Báthori|Stephen Báthory	3WǼ
 István Báthory	3r
 István Batka	3rĔ
 István Bátori	3Eī
@@ -189,7 +189,7 @@ István Bodzássy	3p
 István Bogár	3hm
 István Bogdán	2Wapě
 István Bogma	3W
-István Bognár	3EFfǯ
+István Bognár	3EFf
 István Boldizsár	3p
 István Boleman	3Ĕ
 István Bóna	3cě
@@ -388,15 +388,15 @@ István Feld	3c
 István Félegyházi	3W
 István Fellegi	2EFa
 István Fényes	3W
-István Fényi	3Wǵ
+István Fényi	3W
 István Fenyő	3ct
 István Ferencz	3r
-István Ferenczi	2CEFcěǮ
+István Ferenczi	2CEFcě
 István Ferencz S.	3Wǵ
 István Ferenczy	3as
 István Ferge	3W
-Istvánffi	3ȇ
-Istvánffy	3ȇ
+Istvánffi	3Ȅ
+Istvánffy	3Ȅ
 István Ficza	3a
 István Fillár	3a
 István Fodor	2Wcyě
@@ -442,7 +442,7 @@ István Gelley	3E
 István Geosits	3W
 István Geréb	3EF
 István Gergely	2EWs
-Géza Szőcs|István Géza Szőcs	3Wǵ
+Géza Szőcs|István Géza Szőcs	3W
 István G. Görgényi	3W
 István Gibicsár	3Eī
 István Gilicz	3EF
@@ -609,7 +609,7 @@ István Kajdacsy	3W
 István Kakas	3E
 István Kákonyi	3ps
 István Káli	3W
-István Kállai	3Waǳ
+István Kállai	3Wa
 István Kállay	3ě
 István Kamarás	3Wě
 István Kamjén	3W
@@ -669,7 +669,7 @@ István Klimek	3EFǮ
 István Klimó	3p
 István Knapik	3EF
 István Knoll	3d
-István Kocsis	2EFWǭ
+István Kocsis	2EFW
 István Koczka	3EN
 István Koháry	3Wĝǵ
 István Kohl	3cy
@@ -703,14 +703,14 @@ István Kossa	3ě
 István Kostyál	3W
 István Kosztándi	3m
 István Kosztolánszky	3W
-István Kovács	1EFOUWacmptěīǯǵ
+István Kovács	1EFOUWacmptěīǵ
 István Kovácsházi	3Om
 István Kováts	3Wě
 István Köves	3EFW
 István Kövesfalvi	3CEFg
 István Kozák	3E
 István Kozel	3Wǵ
-István Kozma	2CEFOmpǐǯ
+István Kozma	2CEFOmpǐ
 Istvan Kozocsa	3EKW
 István Krancz	3W
 István Krepuska	3E
@@ -764,7 +764,7 @@ Istvan Lovaszy	3E
 István Lovrics	3EK
 István Ludánszki	3EF
 István Lugossy	3d
-István Lukács	2EFmoěǢǮ
+István Lukács	2EFmoěǢ
 István Lukovich	3E
 István Lülik	3W
 István Lumnitzer	3cyĔ
@@ -952,9 +952,9 @@ István Petrovácz	3W
 István Petrovits	3ps
 István Philippovits	3a
 István Pintér	2EWcyǵ
-István Pion	3Wǵ
+István Pion	3W
 István Pipa	3EF
-István Pisont	3CEFǯ
+István Pisont	3CEF
 István Plattkó	3CEF
 István Plózer	3E
 István Pluhár	3EF
@@ -965,7 +965,7 @@ István Pongrácz	3ĝ
 István Poór	3d
 István Prazsák	3cy
 István Préda	3EĔ
-István Priboj	3CEFǮ
+István Priboj	3CEF
 István Prihoda	3E
 István Prókai	3a
 István P. Szabó	3d
@@ -1023,13 +1023,13 @@ István Sáfrány	3EF
 István Sághy	3a
 István Sahin-Tóth	3EK
 István Salló	3s
-István Sallói	3CEFǮ
+István Sallói	3CEF
 István Samu	3Ĕ
 István Sándor	1CEFSWĔ
 István Sántha	3c
 István Sárándy	3W
 István Sárkány	3EGr
-István Sárközi	3EFǮ
+István Sárközi	3EF
 István Sárközy	3Wm
 István Sárospataky	3WĔ
 István Sas	3dě
@@ -1091,7 +1091,7 @@ István Sulyok	3EPW
 István Suti	3E
 István Sütő	3W
 István Szabácsy	3E
-István Szabó	1CEFWacdgrstĔěǵ
+István Szabó	1CEFWacdgrstĔě
 István Szabolcs	3c
 István Szakács|Szakács István	3ǲ
 István Szakály	3d
@@ -1153,11 +1153,11 @@ István Szoboszlai Pap	3W
 István Szobota	3p
 István Szőcs	2Wcě
 István Szögi	3Eī
-István Szõke	2CEFadgǯ
+István Szõke	2CEFadg
 István Szöllősi	3ct
 István Szomaházy	3W
 István Szombati	3W
-István Szombati-Szabó	3Wǵ
+István Szombati-Szabó	3W
 István Szondy	2E
 István Szőnyi	3p
 István Szórády	3Ĕ
@@ -1263,7 +1263,7 @@ István Verpecz	3EFg
 István Vertetics	3EK
 István Vida	3E
 István Vígh	3ps
-István Vincze	2CEFcmtǮ
+István Vincze	2CEFcmt
 István Virág	3EF
 István Visy	3E
 István Vitális	3cy
@@ -1282,8 +1282,8 @@ István Winkler	3Ĕě
 István Wisinger	3W
 István Wittmann	3Ĕ
 Istvan Zador	3p
-István Zágon	3Wǵ
-István Zajzoni Rab	3Wǵ
+István Zágon	3W
+István Zajzoni Rab	3W
 István Zaka	3EĬ
 István Zalai-Gaál	3c
 István Zámbó	3hm

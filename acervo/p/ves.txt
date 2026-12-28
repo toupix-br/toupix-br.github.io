@@ -103,7 +103,7 @@ Vesa Tuomi	3m
 Vesa Vainio	3E
 Vesa Vares	3ě
 Vesa Varonen	3E
-Vesa Vasara	3CEFǯ
+Vesa Vasara	3CEF
 Vesa Veijalainen	3a
 Vesa Vertio	3EK
 Vesa Vierikko	3a
@@ -115,20 +115,20 @@ Vesa Wiik	3EU
 Vesa Wimmer	3EF
 Vesa Ylinen	3EP
 Ves Balodis	3Eī
-Vescan	3mȇ
+Vescan	3mȄ
 V. E. Schwab	3WĴ
-Vescio	3ȁ
+Vescio	3Ǿ
 Vesco Bradley	3Eī
 Vesco Stesevic	3CEF
-Vescovo	3ȁ
-Vesel	3Ȅȇ
-Vesela	3mĒȇ
+Vescovo	3Ǿ
+Vesel	3ȁȄ
+Vesela	3mĒȄ
 Vesela Babinova	3a
 Vesela Bibina	3p
 Vesela Boncheva	3EV
 Vesela Dimitrova	3E
 Vesela Flamburari	3WĴ
-Veselák	3ȇ
+Veselák	3Ȅ
 Vesela Kazakova	3ad
 Vesela Letcheva	3E
 Vesela Lyahova	3W
@@ -142,8 +142,8 @@ Vesela Strashimirova	3W
 Vesela Vasileva	3W
 Vesela Yatsinska|Wessela Jazinska	3Eī
 Vesela Zareva	3d
-Vesel Demaku	3EFǯ
-Veselič	3ȇ
+Vesel Demaku	3EF
+Veselič	3Ȅ
 Veseli halychany	3m
 Veseli hribovci	3m
 Veselina	3m
@@ -237,33 +237,33 @@ Veselin Vuković	3E
 Veselin Yanevski	3EFg
 Veselin Zrilić	3EF
 Veseli planšarji	3m
-Veseljko Trivunović	3EFǯ
-Veselka	3ȇ
+Veseljko Trivunović	3EF
+Veselka	3Ȅ
 Veselka Pevec	3E
-Veselko	3ȇ
+Veselko	3Ȅ
 Veselko Koroman	3W
 Veselko Tenžera	3W
 Vesel Limaj	3EF
-Veselovsky	3ȇ
+Veselovsky	3Ȅ
 Vesel Tsankov	3W
 Vesely Marek	3d
 Vesemir	3E
-Vesenjak	3ȇ
+Vesenjak	3Ȅ
 Vesenkha	3Ğ
-Vesey	3Ȅ
+Vesey	3ȁ
 Vesey Alfred Davoren	3a
 Vesey Boyle	3E
-Vesik	3ȇ
-Vesilind	3ȇ
-Vésinier	3Ȇ
+Vesik	3Ȅ
+Vesilind	3Ȅ
+Vésinier	3ȃ
 Vesi Rarawa	3E
 Vesislav Ilchev	3EF
 Ves Jacobs	3EFǩ
-Veskaru	3ȇ
-Veske	3ȇ
-Veski	3ȇ
-Veskimäe	3ȇ
-Veskimägi	3ȇ
+Veskaru	3Ȅ
+Veske	3Ȅ
+Veski	3Ȅ
+Veskimäe	3Ȅ
+Veskimägi	3Ȅ
 Vesko Eschkenazy	3m
 Vesko Kountchev	3m
 Vesko Mihajlović	3CEF
@@ -271,7 +271,7 @@ Vesko Pajović	3EK
 Vesko Petkov	3EF
 Vesko Petrović	3CEF
 Vesko Zekhirev	3a
-Veskus	3ȇ
+Veskus	3Ȅ
 Vesla Vetlesen	3W
 Věslav Michalik	3c
 Vesla Weaver	3W
@@ -287,7 +287,7 @@ Veslemøy Narvesen	3mĀ
 Veslemøy Nystedt Stoltenberg	3p
 Veslemøy Solberg	3am
 Vesma Baltgailis	3EX
-Vesmanis	3ȇ
+Vesmanis	3Ȅ
 Vesmina Shikova	3EX
 Vesna Acevska	3Wǵ
 Vesna Aleksić	3WĴ
@@ -327,7 +327,6 @@ Vesna Goldsworthy	3Wǵ
 Vesna Gorše	3W
 Vesna Horaček	3E
 Vesna Jakovljević	3W
-Vesna Janković	3Ǵ
 Vesna Jelić	3EV
 Vesna Jevnikar	3a
 Vesna Jovanović	3EV
@@ -341,7 +340,7 @@ Vesna Kljajević	3Eī
 Vesna Kljajic-Ristovic	3a
 Vesna Knežević	3p
 Vesna Krajina	3a
-Vesna Krmpotić|Rabia Ünnü	3Wǵ
+Vesna Krmpotić	3W
 Vesna Lemaić	3W
 Vesna Lubej	3a
 Vesna Mačić	3cy
@@ -403,12 +402,12 @@ Vesna Ždrnja	3a
 Vesna Zmijanac	3m
 Vesna Zornik	3m
 Vesna Zovko	3W
-Vesnin	3ȇ
-Vesnina	3ȇ
+Vesnin	3Ȅ
+Vesnina	3Ȅ
 Veso Golden Oke	3Ǵ
 Vespasian Apostolescu	3cy
 Vespasian Lungu	3p
-Vespasiano	3ȍ
+Vespasiano	3Ȋ
 Vespasiano Barbosa Martins	3ĳ
 Vespasiano Bignami	3Wp
 Vespasiano da Bisticci	3W
@@ -423,8 +422,8 @@ Vespa Vasic	3a
 Vesper	3Wmǵ
 Vesper Holly	3Q
 Vesperian Sorrow	3m
-Vespignani	3ȁ
-Vespoli	3ȁ
+Vespignani	3Ǿ
+Vespoli	3Ǿ
 Vespúcio de Abreu	3ĳ
 Vesques de Basaz	3Wm
 Vessa Hanssen	3Om
@@ -442,34 +441,33 @@ Vesselin Vassilev	3p
 Vesselin Vesselinov	3mĀ
 VESSELS	3ms
 The Vessels	3ā
-Vessichelli	3ȁ
+Vessichelli	3Ǿ
 Vessillo Bartoli	3EFǤ
 Vessna Perunovich	3p
 Vess Ossman	3m
 Vess Quinlan	3W
 Vessy Boneva	3m
-Vestager	3ȉ
+Vestager	3Ȇ
 Vesta Kasputė	3EX
 Vestal Goodman	3m
 Vestal McIntyre	3W
 Vesta Marie Newsom	3cly
-Vestar	3ȏ
+Vestar	3Ȍ
 Vestards Šimkus	32mĨ
 Dr Vesta Sarkosh Curtis|Vesta Sarkhosh Curtis	3c
 Vesta Stoudt	3c
-Vesta Tilley	3amǳ
+Vesta Tilley	3am
 Vesta Victoria	3amǳ
-Vesta Williams	33amĀǷ
-Veștea	3ȇ
+Vesta Williams	33amĀ
+Veștea	3Ȅ
 Vestee Jackson	3EĪ
-Vésteinn	3ȏ
+Vésteinn	3Ȍ
 Vésteinn Hafsteinsson	3Eī
 Vésteinn Lúðvíksson	3W
-Vester	3Ȃ
+Vester	3ǿ
 Vester Constantine	3EF
 Vesteri Länsimäki	3m
 Vesterinen Yhtyeineen	3m
-Vester Lee Flanagan II	3Ǵ
 Vester Marshall	3EK
 Vester Newcomb	3EĪ
 Vester Pegg	3a
@@ -479,17 +477,17 @@ Vestidhia Y. Atmaja	3cy
 Vestie Davis	3p
 Vestina Neverdauskaitė	3EFj
 Vestlandsfanden	3m
-Vestly	3ȉ
-Vestmar	3ȏ
+Vestly	3Ȇ
+Vestmar	3Ȍ
 Vesto Melvin Slipher|Vesto Slipher	2c
 Vestralpo	3ǻ
-Vestring	3Ȃ
+Vestring	3ǿ
 Vesty Pakos	3c
 Vesuzolu Swuro	3E
 Vesvolod Tatarinov	3r
 Vesyolye Rebyata	3m
 Veszelei Károly	3W
-Veszelka	3ȇ
-Vészi	3ȇ
-Veszprémi	3ȇ
-Veszter	3ȇ
+Veszelka	3Ȅ
+Vészi	3Ȅ
+Veszprémi	3Ȅ
+Veszter	3Ȅ

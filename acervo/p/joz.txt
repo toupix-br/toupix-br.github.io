@@ -13,9 +13,9 @@ Joža Karas	3hm
 Joža Lavrič	3Ws
 Joža Likovič	3W
 Joža Lovec	3ES
-Joza Lovrencic	3Wǵ
+Joza Lovrencic	3W
 Joža Mihelič	3E
-Jozan	3ǳȇ
+Jozan	3ǳȄ
 Joza Orszag-Vranecky mladsi	3Wm
 Joža Ország-Vranecký starší	3m
 Joža Rutić	3a
@@ -73,9 +73,9 @@ Jože Dolmark	3W
 Jože Drašler	3cy
 Jože Duhovnik	3c
 Jože Dular	3Wě
-Jozef	3ȏ
+Jozef	3Ȍ
 Józefa Anc	3W
-Józefa Bąkowska	3Wǵ
+Józefa Bąkowska	3W
 Jozef Abelshausen	3EĬ
 Józefa Budzyn-Nowakowa	3ps
 Józef Achilles Bonoldi	3OWm
@@ -181,7 +181,7 @@ Jozef Bal	3W
 Józef Bałaban	3ě
 Jozef Balala	3ct
 Jozef Baláž	2EFp
-Jozef Baláži	3CEFǯ
+Jozef Baláži	3CEF
 Jozef Balažovič	3C
 Jozef Balčík	3m
 Jozef Balej	3E
@@ -392,7 +392,7 @@ Józef Czerniawski	3ap
 Józef Częścik	3Wf
 Jozef Czuczor	3EF
 Józef Czuma	3E
-Józefczyk	3ȇ
+Józefczyk	3Ȅ
 Józef Czyrek	3ě
 Józef Dąbrowski	3ě
 Jozef Dado Nagy	3W
@@ -513,7 +513,7 @@ Józef Francuzowicz	3W
 Józef Franusiak	3p
 Jozef Franzen	3EX
 Józef Frydel	3E
-Józef Fryźlewicz	3Waǵ
+Józef Fryźlewicz	3Wa
 Józef Fudakowski	3cy
 Józef Furmanik	32m
 Jozef Fuyen	3r
@@ -534,7 +534,7 @@ Józef Gallus	3W
 Józef Gałuszka	3Wǵ
 Józef Gara	3Wǵ
 Józef Garbacik	3ě
-Józef Garbień	3EFǮ
+Józef Garbień	3EF
 Józef Gardecki	3Ws
 Jozef Gargulák	3EF
 Józef Garliński	3Wě
@@ -711,13 +711,13 @@ Jozef Hušla	3E
 Józef Huss	3r
 Józef Hussarzewski	3Q
 Józef Hutten-Czapski	3ĝ
-Józefiak	3ȇ
+Józefiak	3Ȅ
 Jozef Ignác Bajza	3Wǵ
 Józef Ignacy Kraszewski	2Wpěǵ
 Józef Ignaczak	3ct
 Józef III	1ǻ
 Jozef Illés	3EF
-Jozefina	3ȏ
+Jozefina	3Ȍ
 Józefina Amalia Mniszech	3p
 Jozefína Čerchlanová	3Eī
 Jozefina Dautbegovic Krajinovic|Jozefina Dautbegović Krajnović	3W
@@ -733,7 +733,7 @@ Jozefina Simoni	3m
 Jozefina Skenderović	3p
 Józef Isenko	3Eī
 Jožef Iskrač	3W
-Jozef Israëls	2Wǵ
+Jozef Israëls	2W
 Jozef Ivan	1EF
 Jozef Ivančík	3EF
 Jozef Ivanko	3ET
@@ -763,7 +763,7 @@ Jozef Marie Louis Janssens|Jozef Janssens de Varebeke	3p
 Jozef Jan Tuerlinckx|Joseph Tuerlinckx	3s
 Józef Januszkowski	3E
 Józef Jan Zimmerman	3p
-Jozef Jarabinský	3CEFǠǮ
+Jozef Jarabinský	3CEFǠ
 Józef Jarecki	3m
 Józef Jarema	3p
 Józef Jarmuła	3EP
@@ -780,7 +780,7 @@ Józef Jeremski	3W
 Jožef Jerovšek	3c
 Józef Jersak	3c
 Józef Jerzmanowski	3W
-Józef Jeżowski	3Wǵ
+Józef Jeżowski	3W
 Jozef-Joachim Lelan|Jozef Lelan	3s
 Józef Joachim Telega	3cty
 Józef Jodkowski	3cě
@@ -825,7 +825,7 @@ Jozef Karel Frans Posenaer|Joseph Posenaer	3p
 Jozef Karika	3W
 José Carlos Conrado de Chelmicki|Józef Karol Konrad Chełmicki	3ĝ
 Józef Karol Lasocki	3hm
-Józef Karol Potocki	3Wǵ
+Józef Karol Potocki	3W
 Józef Karol Siciak	3ct
 Józef Karpiel	3E
 Jozef Karvaš	3m
@@ -874,8 +874,8 @@ Jozef Klimko	3ě
 Józef Klochowicz	3p
 Józef Klonowski	3cmy
 Józef Kłos	3W
-Józef Klose|Josef Klose	3EFǣǮ
-Józef Klotz	3EFǭ
+Józef Klose|Josef Klose	3EFǣ
+Józef Klotz	3EF
 Józef Klukowski	3Es
 Józef Kluss	3fp
 Jozef Kluyskens	3Ĕ
@@ -883,7 +883,7 @@ Józef Kluza	3p
 Józef Knosała	3ě
 Józef Knut	3EU
 Józef Kobierkowicz	3m
-Józef Koblański	3Wǵ
+Józef Koblański	3W
 Józef Kobyłecki	3Q
 Józef Kochan	3EX
 Józef Kochman	3cy
@@ -915,7 +915,7 @@ Jozef Kontír	3EFg
 Józef Kopczyński	3s
 Józef Kopeć	3W
 Józef Kopicera	3EF
-Józef Korbas	3CEFǮ
+Józef Korbas	3CEF
 Józef Korczak	3W
 Józef Korolkiewicz	3EOmpī
 Jozef Koršala	3E
@@ -924,7 +924,7 @@ Józef Korzeniewski	3pĔ
 Józef Korzeniowski	2Waměǵ
 Józef Kosacki	3c
 Jozef Koščák	3E
-Józef von Kościelski|Józef Kościelski	3Wǵ
+Józef von Kościelski|Józef Kościelski	3W
 Józef Kosian	3f
 Józef Kosiński	3p
 Jozef Košnár	3ě
@@ -937,7 +937,7 @@ Jozef Kostka	3s
 Jozef Kostrzewski	3cyĔ
 Jozef Kot	3W
 Józef Kotarbiński	3Wa
-Józef Kotlarczyk	3CEFǯ
+Józef Kotlarczyk	3CEF
 Jozef Kotula	3EF
 Jozef Kováč	3EF
 Jozef Kováčik	3E
@@ -946,7 +946,7 @@ Jozef Kovalík	3ET
 Józef Kowalczyk	3EF
 Józef Kozielecki	3ě
 Józef Kozioł	3ě
-Jozef Kožlej	3EFǮ
+Jozef Kožlej	3EF
 Józef Kozłowski	3pr
 Jozef Krajcovic	3ct
 Józef Kramsztyk	3c
@@ -987,7 +987,7 @@ Jozef Kučerák	3ě
 Jozef Kuchár	3EFam
 Józef Kucharski	3EFr
 Jozef Kufa	3EF
-Jozef Kukučka	3EFǭ
+Jozef Kukučka	3EF
 Józef Kukułka	3Wě
 Jozef Kulisievič	3EF
 Jozef Kumlik	32hm
@@ -1023,7 +1023,7 @@ Józef Langmajer	3Ĕ
 Jozef Lánik	3c
 Józef Lankosz	3E
 Jozef Lantsoght	3r
-Jozef Lapsinski	3Wǵ
+Jozef Lapsinski	3W
 Józef Laskowski	3Eī
 Józef Łaszewski	3ES
 Józef Łazarski	3cy
@@ -1107,7 +1107,7 @@ Jozef Majerník	3EF
 Józef Majewski	3a
 Józef Majka	3f
 Jozef Majkut	3p
-Jozef Majoroš	3CEFǮ
+Jozef Majoroš	3CEF
 Jozef Májovský	3cy
 Jozef Majzlík	3EF
 Józef Makólski	3cy
@@ -1138,7 +1138,7 @@ Józef Marian Piasecki	3Ĕ
 Joseph Marie Theodor Orelio|Jozef Marie Theodoor Orelio	3Om
 Jožef Marija Kržišnik	3W
 Józef Markiewicz	3Ws
-Josef Marko|Jozef Marko	1CEFǯ
+Josef Marko|Jozef Marko	1CEF
 Jozef Marko	1Wĝ
 Jozef Markuš	1ě
 Józef Maroszek	3ě
@@ -1214,7 +1214,7 @@ Jozef Mol	3E
 Jozef Molnár	3EFg
 Józef Mondschein	3W
 Józef Montwiłł	3ě
-Józef Morelowski	3Wǵ
+Józef Morelowski	3W
 Jozef Mores	3CEF
 Józef Morgała	3a
 Józef Morozewicz	3c
@@ -1301,7 +1301,7 @@ Józef Osek	3ĝ
 Jožef Ošlaj|József Osvald Oslay	3f
 Józef Osławski	3a
 Jozef Otrokóci	3W
-Józefowicz	3ȇ
+Józefowicz	3Ȅ
 Józef Ożegalski	3EW
 Józef Ozga-Michalski	3W
 Józef Oziębłowski	3p
@@ -1353,7 +1353,7 @@ Jozef Petrík	3EF
 Jožef Petrovič	2EFhmě
 Józef Petruk	3s
 Jozef Petrulák	3EF
-Jozef Piaček	3EFfǭ
+Jozef Piaček	3EFf
 Józef Piątkowski	3r
 Jozef Pichňa	3EF
 Józef Piechota	3ě
@@ -1389,10 +1389,10 @@ Józef Pochroń	3E
 Józef Pocwa	3EF
 Józef Poczobut	3ES
 Jozef Podhorec	3CEF
-Jozef Podhradský	3Wǵ
+Jozef Podhradský	3W
 Józef Podobiński	3m
 Jozef Podprocký	3mĨ
-Jožef Pogačnik	2EWǵ
+Jožef Pogačnik	2EW
 Józef Pogan	3W
 Józef Pokorski	3EFg
 Józef Pokutyński	3r
@@ -1423,9 +1423,8 @@ Jozef Prochotský	3CEF
 Jozef Pročko	3a
 Józef Proszowski	3s
 Józef Prower	3m
-Józef Prozor	3ǹ
 József Prúnyi|Jozef Pruni	3W
-Józef Prutkowski	3Waǵ
+Józef Prutkowski	3Wa
 Józef Przebindowski	3s
 Józef Przerwa-Tetmajer	3Wctǵ
 Józef Przyborowski	3cě
@@ -1446,7 +1445,7 @@ Józef Pyrz|Joseph Pyrz	3Wsǵ
 Józef Rabiej	3c
 Józef Rachwał	3s
 Jozef Racko	3E
-Józef Rączkowski	3Wǵ
+Józef Rączkowski	3W
 Jožef Radoha	3W
 Józef Radwan	3hm
 Józef Rajnfeld	3p
@@ -1462,7 +1461,7 @@ Jozef Regec	3EĬ
 Józef Reichan	3p
 Jozef Rejdovian	3EF
 Józef Rejewski	3Ĕ
-Józef Relidzyński	3Wǵ
+Józef Relidzyński	3W
 Józef Reński	3r
 Jozef Repčík	3Eī
 Jozef Repka	3EFg
@@ -1536,7 +1535,7 @@ Jozef Schoeters|Joseph Schoeters	3EĬ
 Józef Schürer	3hm
 Jozef Schuster	3r
 Jozef Schwarz	3EF
-Josef Schwegel|Jožef Schwegel	3Wǵ
+Josef Schwegel|Jožef Schwegel	3W
 Jozef Schwendtner	3E
 Józef Ścibor	3mĨ
 Jozef Seaux	3p
@@ -1545,7 +1544,7 @@ Jozef Seelen	3r
 Józef Seidenbeutel	3p
 Józef Sejdlitz	3p
 Józef Sękalski	3p
-Józef Sękowski	2Wsǵ
+Józef Sękowski	2Ws
 Jozef Seman	3EF
 Józef Serafin	3m
 Józef Seruga	3ě
@@ -1603,7 +1602,7 @@ Jozef Sluka	3EF
 Jozef Sluys	3m
 Józef Smak	3c
 Józef Smakulski	3Eī
-Jožef Smej	3Wǵ
+Jožef Smej	3W
 Jozef Smida	3ě
 Józef Śmidowicz	3mĨ
 Józef Śmiechowski	3ĝ
@@ -1661,7 +1660,7 @@ Józef Stępień	3Om
 Jožef Stibiel	3W
 Jozef Štibrányi	3EFǮ
 Jozef Stipanitz	3EF
-Józef Stogowski	3EFǯ
+Józef Stogowski	3EF
 Józef Stojanowski	3ě
 Józef Stolarczyk	3Es
 Jozef Štolfa	3EF
@@ -1728,11 +1727,11 @@ Józef Szpakowski	3E
 Józef Szperber	3p
 Józef Szpilecki	3c
 Józef Szudy	3c
-Józef Szujski	3Wěǵ
+Józef Szujski	3Wě
 Józef Szurka	3hm
 Józef Szuszkiewicz	3p
 Józef Szychowski	3r
-Jozef Szymanowski	3Wĝǵ
+Jozef Szymanowski	3Wĝ
 Józef Szymański	3Eě
 Józef Szymczak	3ct
 Józef Szymeczek	3ě
@@ -1811,7 +1810,7 @@ Józef Urstein	3m
 Józef Uznański	3E
 Jozef Vajda	3a
 Jozef Vajs	3EF
-Jozef Valachovič	3CEFǭ
+Jozef Valachovič	3CEF
 Jozef Vaľko	3EF
 Jozef Valkučák	3EF
 Jozef Valovič	3CEF
@@ -1848,7 +1847,6 @@ Jozef Vergote	3W
 Jozef Verhenneman	3p
 Jozef Verner	3f
 Jozef Versou	3W
-Jozef Vicen	3ǹ
 Jozef Viceník	3f
 Jozef Viérin|Joseph Viérin	3r
 Jozef Viktor Schwarcz	3W
@@ -1947,7 +1945,7 @@ Józef Zapędzki	3E
 Jozef Žarnay	3W
 Józef Zaroski	3Ĕ
 Józef Zawadzki	3cĔ
-Józef Zawitkowski	3Wmǵ
+Józef Zawitkowski	3Wm
 Jožef Zazula	3W
 Józef Zbigniew Polak	3r
 Jozef Zbihlej	3W
@@ -2040,10 +2038,10 @@ Jože Melanšek	3E
 Jože Mencin	3E
 Jože Mencinger	3ě
 Jože Mesar	3r
-Jože Mihelčič	3Wǵ
+Jože Mihelčič	3W
 Jože Mlakar	3a
 Jože Mlinarič	3ě
-Jože Moškrič	3Wǵ
+Jože Moškrič	3W
 Jože Možina	3ě
 Jože Munih	3W
 Jože Novak	3r
@@ -2132,7 +2130,7 @@ Jože Zupančić	3EK
 Jozhua Vertrouwd	3EFǩ
 Jozia	3m
 Jozi Araújo	3ĳ
-Jozias	3ȏ
+Jozias	3Ȍ
 Jozias Lepoeter	3ct
 Jožica Ameršek	3p
 Jožica Avbelj	3a
@@ -2152,7 +2150,7 @@ Joži Kališnik	3m
 Joziléia Kaingang	3ckě
 Jo Zimmermann	3m
 Joži Munih Petrič	3W
-Jozina	3ȏ
+Jozina	3Ȍ
 Jozinei João Machado Rodriguez	3BE
 Jožka Baťa	3W
 Jožka Černý	3m
@@ -2190,8 +2188,8 @@ Jozo Laušić	3W
 Jozo Lavička	3W
 Jozo Martinčević	3a
 Jozo Mašić	3Wps
-Jozo Matošić	3CEFǭ
-Jozo Matovac	3EFǭ
+Jozo Matošić	3CEF
+Jozo Matovac	3EF
 Jozo Mihaljević	3W
 Jozo Mršić	3W
 Jozo Murayama	3cy
@@ -2209,7 +2207,7 @@ Jozo Tomasevich	3ěǽ
 Jozo Đurović	3W
 Jozo Vrkić	3W
 Jozo Zovko	3W
-Józsa	3ȇ
+Józsa	3Ȅ
 Józsa Hacser	3a
 Józsa Járitz	3p
 Józsa Kőváry	3W
@@ -2237,13 +2235,13 @@ József András Papp	3ě
 József András Sebestyén	3p
 József Andrusch	3EFg
 József Ángyán	3E
-József Annus	3Wǵ
+József Annus	3W
 József Antal	3Wcpy
 József Antall	2ě
 Joseph Anton Schönbauer|József Antal Schönbauer	3WcyĔ
 József Apjok	3c
 József Apró	3Eī
-József Aradi	3Wǵ
+József Aradi	3W
 József Arenstein	3ct
 József Árkövy	3Ĕ
 József Arpad Biró	3E
@@ -2434,7 +2432,7 @@ József Csokonai Vitéz	3a
 József Csontos	3cy
 József Csorba	3cĔ
 József Csordás	3EF
-József Csuhay	3CEFǭ
+József Csuhay	3CEF
 József Csukássy	3Wǵ
 József Czakó	3Ĕ
 József Czencz	3dm
@@ -2479,9 +2477,9 @@ József Doncsecz	3E
 József Dóra	3E
 József Dorner	3Wcy
 József Dózsa	3a
-József Duró	3CEFǯ
+József Duró	3CEF
 József Dusnoki	3ě
-József Dzurják	3CEFǮ
+József Dzurják	3CEF
 József Ebner	3EF
 József Egri	3am
 József Egry	3p
@@ -2494,8 +2492,8 @@ József Ellend	3cm
 József Ellinger	3Om
 József Elöd	3E
 József Éltető	3W
-József Ember	3CEFǮ
-József Emmanuel	1Wǵ
+József Ember	3CEF
+József Emmanuel	1W
 József Engel	3sĔ
 József Engelbrecht	3EF
 József Engelsz	3s
@@ -2523,7 +2521,7 @@ József Félegyházy	3f
 József Feleki	3W
 Joseph Felföldi|József Felföldi	3Wm
 József Fellai	3EF
-József Fengler	3Wǵ
+József Fengler	3W
 József Fenyvesi	3EFp
 József Ferenc Falconer	3p
 József Ferenczy	2Wap
@@ -2549,7 +2547,7 @@ József Forgách	3n
 József Forgács	3Wd
 József Forintos	3EF
 József Frank	1cy
-József Frankl	3WĔǵ
+József Frankl	3WĔ
 József Franzenau	3cy
 József Frigyesi	3Ĕ
 József Fritz	1ct
@@ -2594,7 +2592,7 @@ József Gonda	3W
 József Gránát	3hm
 József Grätzer	3W
 József Gréda	3Wǵ
-József Gregor	3EFOWmǮ
+József Gregor	3EFOWm
 József Grigely	3W
 József Grossmann	3r
 József Grósz	3EF
@@ -2670,7 +2668,7 @@ József Hodu	3a
 József Hoffer	3CEF
 József Hoffner	3Ĕ
 József Hofrichter	3r
-József Holder	3Wǵ
+József Holder	3W
 József Holderith	3c
 József Holdosi	3W
 József Hollósy	3fp
@@ -2692,7 +2690,6 @@ József Hunics	3E
 József Hunyady	3OWam
 József Huszár	3m
 J. Igmándy|József Igmándy	3cy
-József Ihos	3ǳ
 József Illés	3p
 József Ilosfai	3s
 József Imre	2Ĕ
@@ -2702,7 +2699,7 @@ József Incze	3a
 József Inczédy	3W
 József Inkey	3W
 József Ircsik	3p
-József Irinyi	3Wǵ
+József Irinyi	3W
 József Ispánki	3s
 József István Dala	3p
 József István Dobovszky	3r
@@ -2868,7 +2865,7 @@ József Kucharik	3W
 József Kudász	3Ĕ
 József Künsztler	3CEF
 József Kürschák	3ct
-József Kürthy	3Waǵ
+József Kürthy	3Wa
 József Kutas	3a
 József Láczai Szabó	3W
 József Lajos	1s
@@ -2951,10 +2948,10 @@ József Menyhárt	3mp
 József Merényi	3E
 József Merza	3ct
 József Mester	3Om
-József Mészáros	2CEFSctěǮ
+József Mészáros	2CEFSctě
 József Mészely	3W
 József Mezei	3EĬ
-Jozsef Mezey	3Wpǵ
+Jozsef Mezey	3Wp
 József Mező	3CEFg
 József Mezősi	3c
 József M. Horváth	3a
@@ -3034,9 +3031,9 @@ József Pataki	3aě
 Paulheim József|József Paulheim	3r
 József Pechán	3p
 József Pécsi-Prichystal	3hm
-József Pecsovszky	3CEFǮǯ
+József Pecsovszky	3CEF
 József Péczeli	3W
-József Péczely	3Wěǵ
+József Péczely	3Wě
 József Pehl	3E
 József Pelikán	3ct
 József Peller	3ct
@@ -3060,7 +3057,7 @@ József Plútó Horváth	3m
 József Póczik	3CEF
 József Podhraczky	3Wě
 József Pogáts	3EX
-József Pokorny	3EFǮ
+József Pokorny	3EF
 József Pollencig	3p
 József Pólya	3pĔ
 József Pongrácz	3EW
@@ -3081,7 +3078,7 @@ József Rácz	3aĔ
 József Radó	3m
 József Raduly	3CEF
 József Rády	3Eǽ
-József Rájnis	3Wǵ
+József Rájnis	3W
 József Rák	3d
 Jozsef Rákosi	3mp
 József Ratkó	3W
@@ -3131,7 +3128,7 @@ József Sárándi	3W
 József Sári	3m
 József Sárközi	3am
 József Sarlós	3EG
-József Sas	3Waǳ
+József Sas	3Wa
 József Sashalmi	3a
 József Sátori	3ES
 József Schaller	3EF
@@ -3188,8 +3185,8 @@ József Sütő	3Ec
 József Svidró	3E
 József Szabadkay	3a
 József Szabados	3EFct
-Joseph Szabo|József Szabó	3CEFpsǞǭ
-József Szabó	1CEFNWacmtyĔěǮ
+Joseph Szabo|József Szabó	3CEFpsǞ
+József Szabó	1CEFNWacmtyĔě
 József Szabó de Szentmiklós	3cy
 József Szabó-Patay	3cy
 József Szákfy	3a
@@ -3208,7 +3205,7 @@ József Szathmáry	3p
 József Száva-Kováts	3c
 József Szécsényi	3E
 József Szeiler	3EFg
-József Székács	3Wǵ
+József Székács	3W
 József Székely	2Wasěǵ
 József Szekeres	3EF
 József Székhelyi	3a
@@ -3309,7 +3306,7 @@ József Vajdafy	3W
 József Vándor	3ac
 József Vanicsek	3EF
 József Váradi	3ctě
-József Varga	1EFaǭǯ
+József Varga	1EFaǭ
 József Varga T.	3a
 József Varró	3E
 József Várszegi	3Eī
@@ -3339,7 +3336,7 @@ József Vietórisz	3W
 József Vincze	3EF
 József Vinkó	3W
 J. Vinko|József Vinkó	3c
-József Viola	2CEFWpĔǒǗǯ
+József Viola	2CEFWpĔǒǗ
 József Virág	3c
 József Virágh	3a
 József Visy	3s
@@ -3359,7 +3356,7 @@ József Weszerle	3ě
 József Wieszt	3p
 József Wildt	3ct
 József Wilhelm	1EF
-József Windecker	3EFǯ
+József Windecker	3EF
 József Winkler	3CEFg
 József Wodetzky	3c
 József Wolfstein	3ct
@@ -3375,7 +3372,7 @@ József Zalavári	3s
 József Zana	3a
 József Zelnik	3W
 József Zichy	3Q
-József Zilisy	3CEFǑǮ
+József Zilisy	3CEFǑ
 József Zimán	3W
 József Zimányi	3c
 József Zoltán	1am
@@ -3388,16 +3385,16 @@ József Zsudi	3a
 József Zvara	3EF
 József Zwack	3Ğ
 Józsi Jenő Tersánszky	3W
-Jozua	3ȏ
+Jozua	3Ȍ
 Jozua Douglas	3WĴ
 Jozuah Revierre	3Eī
 Jozua Jan Philippus Valeton	3W
 Jozua Schravesande	3m
 Jozue Oberleder	3r
 Jo Zwaan	3E
-Jóźwiak	3ȇ
-Jóźwicki	3ȇ
-Jóźwik	3ȇ
+Jóźwiak	3Ȅ
+Jóźwicki	3Ȅ
+Jóźwik	3Ȅ
 Jozy Altidore	2EFǠǮ
 Jozyanne	3Ē
 Jozzen Cuesta	3EĮ

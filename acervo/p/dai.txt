@@ -7,7 +7,7 @@ Daiamami Genki	3E
 Daiana A. Capdevila	3cl
 Daiana Beatriz Chiclana Escobar	3EFjĦ
 Daiana Cardone	3EFjĦ
-Daiana Falfán	3EFjĦǯ
+Daiana Falfán	3EFjĦ
 Daiana Farías	3EFjǨ
 Daiana Ferraro|Daiana Paola Ferraro	3cy
 Daiana Garmendia	3E
@@ -23,15 +23,15 @@ Daiana Santos	3ĳ
 Daiana Silva	3E
 Daiana Vásquez	3E
 Dai Anbang	3c
-Daiane Menezes Rodrigues|Daiane	3BEjǭ
-Daiane Limeira	3jǮ
+Daiane Limeira	3j
 Daiane Mello	3ĳ
+Daiane Menezes Rodrigues	3BEj
 Daiane Moretti	3BEj
 Daiane Ouvernay	3cy
 Daiane Rodrigues	3jĠ
 Daiane Sodre	3Ǵ
 Daian García	3EFĦ
-Dăianu	3ȇ
+Dăianu	3Ȅ
 Dai Aoki	3E
 Daiara Manfio	3cky
 Daiara Tukano	3bpĲ
@@ -61,7 +61,7 @@ Dai Changfeng	3c
 Dai Chang Liang	3EU
 Dai Changren	3EX
 Dai Chenzhi	3W
-Daichi	3mǲȋ
+Daichi	3mȈ
 Daichi Abe	3EMa
 Daichi Akahori	3EĮ
 Daichi Akiyama	2EFǬǯ
@@ -174,7 +174,7 @@ Daichi Toyonokuni	3E
 Daichi Tsuji	3a
 Daichi Watanabe	3am
 Daichi Yamaguchi	3a
-Daichi Yamamoto	3mǳ
+Daichi Yamamoto	3m
 Daichi Yamanaka	3E
 DAICHI YOKOTA	3m
 Daichi Yoshioka	3m
@@ -182,7 +182,7 @@ Daichi Yoshitake	3m
 Dai Chuanzeng	3c
 Dai Chunrong	3Oam
 Dai Collier	3CEF
-Daicoviciu	3ȇ
+Daicoviciu	3Ȅ
 Daicus M. Belabut	3cy
 Dai Dai Ames	3EK
 Dai Daiwei	3E
@@ -195,7 +195,7 @@ Dai Davies	2EFcg
 Dai De	3W
 Daiden Eibu	3E
 Dai Dengwen	3E
-Daiders	3ȇ
+Daiders	3Ȅ
 Daidō Kenji	3E
 Moriyama Daido|Daidō Moriyama	2W
 Daidō Nakajima	3s
@@ -217,7 +217,7 @@ Daði Freyr Pétursson	2c
 Dai Fu	3W
 Dai Fuad	3am
 Dai Fudong	3r
-Dai Fugu	3Wǵ
+Dai Fugu	3W
 Dai Fujikura	3m
 Dai Fujimoto	3EFǬǭ
 Dai Fukui	3cy
@@ -232,7 +232,7 @@ Dai Games	3c
 Daigen Higashi	3a
 Daigenis Saturria	3E
 Dai Gent	3E
-Daigo	3Wamķǲȋ
+Daigo	3WamķȈ
 Daigo Araki	2EFǬǯ
 Daigo Dada	3ǲ
 Daigo Fujimaki	3a
@@ -293,7 +293,7 @@ David Greene|Dai Greene	2EFWadrĪī
 Daði Guðbjörnsson	3p
 Dai Gui Zhang	3cy
 Dai Guohong	3EN
-Daihachi	3ȋ
+Daihachi	3Ȉ
 Daihachi Ijūin	3E
 Daihachi Oguchi	3mħ
 Daihachi Okamura	3EFǬǭ
@@ -334,10 +334,10 @@ Daiji Kimura	3c
 Daiji Kurauchi	3E
 Daiji Morii	3ET
 Dai Jin	3p
-Daiji Nii	3EFǬǮ
+Daiji Nii	3EFǬ
 Daiji Okai	3mħ
 Daiji Okano	3W
-Daijirō	3ȋ
+Daijirō	3Ȉ
 Daijiro Chirino	3EFǩ
 Daijirō Gōken	3E
 Daijirō Harada	3a
@@ -367,7 +367,7 @@ Daiji Takahashi	3EM
 Daiji Yamada	3EK
 Dai John	3E
 Dai Jones	2EFm
-Daiju	3mȃ
+Daiju	3mȀ
 Daiju Hirata	3EĮ
 Daiju Hisateru	3E
 Daiju Itō	3a
@@ -404,7 +404,7 @@ Daiki Arioka	3am
 Daiki Asada	3EFǬǭ
 Daiki Asama	3EĮ
 Daiki Asaoka	3EFǬ
-Daikichi	3ȋ
+Daikichi	3Ȉ
 Daikichi Irokawa	3ě
 Daikichirō Akimoto	3W
 Daikichi Sugawara	3a
@@ -417,7 +417,7 @@ Daiki Enokida	3EĮ
 Daiki Enomoto	3EFǬǮ
 Daiki Fujino	3a
 Daiki Fujiwara	3EP
-Daiki Fukagawa	3EFǬǮ
+Daiki Fukagawa	3EFǬ
 Daiki Fukazawa	3EFǬ
 Daiki Genma	3a
 Daiki Goto	3EFgǬ
@@ -429,7 +429,7 @@ Daiki Hata	3DEMUm
 Daiki Hattori	3EFǬǭ
 Daiki Hayakawa	3E
 Daiki Hiba	3a
-Daiki Higuchi	2DEFmǬǭ
+Daiki Higuchi	2DEFmǬ
 Daiki Hirose	3E
 Daiki Hisahara	3EV
 Daiki Horikawa	3cy
@@ -448,14 +448,13 @@ Daiki Ishiura	3E
 Daiki Ito	2E
 Daiki Iwamasa	2CǬǭ
 Daiki Iwashita	3EĮ
-Daiki Iwata	3EFǬǮ
+Daiki Iwata	3EFǬ
 Daiki Jahana	3EF
 Daiki Kajimoto	3a
 Daiki Kajiwara	3E
 Daiki Kameda	3EU
 Daiki Kamikawa	3E
 Daiki Kamito	3E
-Daiki Kanechika	3ǳ
 Daiki Kanei	2EFgǬ
 Daiki Kaneko	2EFUǬǯ
 Daiki Kasho	3m
@@ -489,7 +488,6 @@ Daiki Miyagi	3EU
 Daiki Miyata	3a
 Daiki Miyoshi	3a
 Daiki Mizoguchi	3EĮ
-Daiki Mizuno	3ǲ
 Daiki Mochizuki	3EĮ
 Daiki Morikawa	3a
 Daiki Morimoto	3EFǬǭ
@@ -517,7 +515,7 @@ Daiki Ōmusashi	3E
 Daiki Ōtsuki	3c
 Daikirin Takayoshi	3E
 Daiki Sagawa	3a
-Daiki Sakamoto	3EFǬǯ
+Daiki Sakamoto	3EFǬ
 Daiki Sakata	3EFǬ
 Daiki Sano	3a
 Daiki Sasaki	3EP
@@ -571,7 +569,7 @@ Daikokubo Benkei	3Eǰ
 Daikō Nagato	3WmĞħĨ
 DAI KONAN	3m
 Dai Koyamada	3E
-Daikuhara	3ȃ
+Daikuhara	3Ȁ
 Dai Kui	3pǻ
 Daila Dameno	3E
 Daila Ismatul	3EN
@@ -589,7 +587,7 @@ Dailenys Alcántara	3Eī
 Dai Lewis	3CEF
 Dai Li	2ESǽ
 Dai Liang	3W
-Dailidėnas	3ȇ
+Dailidėnas	3Ȅ
 Dai Lili	3E
 Dai Lin	3EFǬ
 Dailín Belmonte	3E
@@ -597,14 +595,13 @@ Dai Linjing	3CEF
 Dailin Taset Aguilar	3ES
 Dailis Caballero	3Eī
 Dai Lixin	3c
-d'Ailleboust	3Ȇ
-Dai Llewellyn	3Ǵ
+d'Ailleboust	3ȃ
 Dai Llwyd	3m
-d'Ailly	3Ȇ
+d'Ailly	3ȃ
 Dai Longbang	3E
 Dailonis Pakalns	3cy
 Dailon Livramento	2EFǩǪǮ
-Dailor	3Ȅ
+Dailor	3ȁ
 Dailos Manuel Díaz	3E
 Lu Dai|Dai Lu	3Wĝǻ
 Dai Luwa|Luwa Dai	3a
@@ -644,7 +641,7 @@ Dai Miyakoshi	3E
 Dai Miyata	3m
 Daim Miftari	3W
 D.A. Imomova	3cly
-Daimon	3ȃ
+Daimon	3Ȁ
 Daimonion	3m
 Daimonji Kenji	3E
 Daimon Shelton	3EĪ
@@ -657,7 +654,7 @@ Dai Murakami	3EK
 Daimurō Kishi	3W
 Daimy Deflem	3EF
 Daim Zainuddin	3ě
-Daina Avotiņa	3Wǵ
+Daina Avotiņa	3W
 Daina Barone	3E
 Daïna Bourma	3EFjǢ
 Daína Chaviano	2Wǵ
@@ -682,7 +679,7 @@ Daina Šurnienė-Baltrušytė	3hm
 Daina Tabūna	3W
 Daina Taimina	2cltǽ
 Daina Teters	3f
-Dainauskas	3ȇ
+Dainauskas	3Ȅ
 Dain Blanton	3EV
 Dain Bramage	3ċ
 Dain Clay	3EĮ
@@ -692,7 +689,7 @@ Daine	3m
 Daine Klate	3EFǪ
 Daine Laurie	3E
 Dainelky Pérez	3E
-Dainelli	3ȁ
+Dainelli	3Ǿ
 Daines Barrington	3cyě
 Daine Todd	3E
 Dai Nianci	3r
@@ -716,7 +713,7 @@ Dainis Kūla	2E
 Dainis Liepiņš	3EĬ
 Dainis Liņķis	3EP
 Dainis Ozols	3EĬ
-Dainis Porgants	3aǳ
+Dainis Porgants	3a
 Dainis Stalts	3m
 Dainis Upelnieks	3E
 Dainis Virga	3mħ
@@ -726,7 +723,7 @@ Dainius Adomaitis	3EK
 Dainius Budrys	3ě
 Dainius Gavenonis	3a
 Dainius Gintalas	3W
-Dainius Gleveckas	3CEFǭ
+Dainius Gleveckas	3CEF
 Dainius Gudaitis	3EF
 Dainius Juknevičius	3W
 Dainius Junevicius	3c
@@ -761,9 +758,9 @@ Dainora Juchnevičiūtė	3r
 Dainoras Bradauskas	3ě
 Dain Said	3d
 Da Internz	3m
-Dainton	3Ȅ
+Dainton	3ȁ
 Dainty Smith	3W
-Dainys	3ȇ
+Dainys	3Ȅ
 Dai Odagiri	3m
 Dai Okabe	3a
 Dai Okada	3EFgǬ
@@ -821,10 +818,10 @@ Dai Roberts	3s
 Dairo Carrascal	3cy
 Dairo Esalas	3EU
 Dairo Humberto Marín-Casas	3cy
-Dairoku	3ȋ
+Dairoku	3Ȉ
 Dairoku Abe	3E
 Dairoku Harada	3cě
-Dairon Asprilla	3EFǫǯ
+Dairon Asprilla	3EFǫ
 Dairon Blanco	3EFĮǫ
 Dairon Cárdenas|Dairon Cárdenas López	3cy
 Dairon Mosquera	3EFǫ
@@ -841,7 +838,7 @@ Daisaburō Okumoto	3W
 Dai Sakai	3n
 Dai Sakakibara	32mĨ
 Dai Sakō	3d
-Daisaku	3ȋ
+Daisaku	3Ȉ
 Daisaku Chō	3r
 Daisaku Hanakaze	3E
 Daisaku Ikeda	2Wfǽ
@@ -878,7 +875,7 @@ Daisha Simmons	3EK
 Dai Sheng	3W
 Daishen Nix	3EK
 Daishi Dance	3Dm
-Daishi Harunaga	3EFǬǯ
+Daishi Harunaga	3EFǬ
 Daishi Hayakawa	3EK
 Daishi Hiramatsu	2EFǬǭ
 Daishi Kajita	3a
@@ -927,7 +924,7 @@ Daisuke	2EamǰǴ
 Daisuke Achiwa	3m
 Daisuke Aiba	3ǲ
 Daisuke Aihara	3W
-Daisuke Akashi	3EFǬǯ
+Daisuke Akashi	3EFǬ
 Daisuke Amaya	3m
 Daisuke Ando	2EFcdyǬǮ
 Daisuke Aoki	3EĪ
@@ -958,7 +955,7 @@ Daisuke Enomoto	3mu
 Daisuke Etō	3EĮ
 Daisuke Fujihara	3E
 Daisuke Fujii	2EFǬǭ
-Daisuke Fujimoto	3EFǬǮ
+Daisuke Fujimoto	3EFǬ
 Daisuke Fujimura	3EĮ
 Daisuke Fujisaki	3EĮ
 Daisuke Fujita	3acy
@@ -973,7 +970,7 @@ Daisuke Funaki	3EFǬ
 Daisuke Furumura	3m
 Daisuke Furusawa	3r
 Daisuke Gōri	3a
-Daisuke Goto	3EFǬǯ
+Daisuke Goto	3EFǬ
 Daisuke Habara	3W
 Daisuke Hamada	3a
 Daisuke Hamano	3E
@@ -996,7 +993,7 @@ Daisuke Hirakawa	3am
 Daisuke Hirose	3a
 Daisuke Honda	3a
 Daisuke Honma	3EK
-Daisuke Horiuchi	3EFǬǮ
+Daisuke Horiuchi	3EFǬ
 Daisuke Hosaka	3d
 Daisuke Hoshi	2EFǬǯ
 Daisuke Hoshino	3EM
@@ -1048,7 +1045,7 @@ Daisuke Karakama	3EP
 Daisuke Kasuya	3a
 Daisuke Kataoka	3Eĭ
 Katō Daisuke|Daisuke Katō	3a
-Daisuke Kato	2EFmĮǬǭ
+Daisuke Kato	2EFmĮǬ
 Daisuke Kawaguchi	3m
 Daisuke Kawakami	3am
 Daisuke Kawamoto	3EĮ
@@ -1114,7 +1111,7 @@ Daisuke Miki	3d
 Daisuke Mishima	3m
 Daisuke Miura	3EWadmĮ
 Daisuke Miyabayashi	3a
-Daisuke Miyachi	3aǳ
+Daisuke Miyachi	3a
 Daisuke Miyagawa	3ǳ
 Daisuke Miyakawa	2EFǬǮ
 Daisuke Miyake	3EĮ
@@ -1150,14 +1147,13 @@ Daisuke Nakajima	3EP
 Daisuke Nakamaki	3EFgǬ
 Daisuke Nakamori	2CEFǬǯ
 Daisuke Nakamoto	3a
-Daisuke Nakamura	2EKMadmǰ
+Daisuke Nakamura	2EKMadm
 Daisuke Nakano	3EFGǬ
 Daisuke Nakashima	3EaĮ
 Daisuke Nakata	3E
 Daisuke Nakayama	3Ed
 Daisuke Nakazawa	3o
 Daisuke Namikawa	2adm
-Daisuke Nanjō	3Ǵ
 Daisuke Naoe	3E
 Daisuke Nasu	2EFǬǭ
 Daisuke Natsui	3E
@@ -1212,7 +1208,7 @@ Daisuke Shimada	3E
 Daisuke Shimizu	3chmy
 Daisuke Shimote	3d
 Daisuke Shioya	3EĮ
-Daisuke Shiraba	3aǳ
+Daisuke Shiraba	3a
 Daisuke Shirakawa	3EĮ
 Daisuke Shiraki	3EM
 Daisuke Shōji	3EĮ
@@ -1224,7 +1220,7 @@ Daisuke Sugawara	3EFrǬ
 Daisuke Sugimori	3a
 Daisuke Sugita	3EU
 Daisuke Sugiura	3EFǬ
-Daisuke Sukikawa	3aǴ
+Daisuke Sukikawa	3a
 Daisuke Sumi	3a
 Daisuke Suzuki	2WamuĨǬ
 Daisuke Tachikawa	3E
@@ -1274,7 +1270,7 @@ Daisuke Utsumi	3a
 Daisuke Wakeda	3m
 Daisuke Watabe	2EFaǬǮ
 Daisuke Watabiki	3cy
-Daisuke Watanabe	2EFMamīǬǭ
+Daisuke Watanabe	2EFMamīǬ
 Daisuke Yagi	3WmĨ
 Daisuke Yako	3EV
 Daisuke Yamai	3EĮ
@@ -1334,7 +1330,7 @@ Daisy Chainsaw	3m
 Daisy Chapman	3m
 Daisy Cheung	3a
 Daisy Chute	3m
-Daisy Cleverley	3EFjǬǯ
+Daisy Cleverley	3EFjǬ
 Daisy Coburn|Daisy Dares You	3m
 Daisy Cocco De Filippis	3W
 Daisy Coleman	3a
@@ -1383,11 +1379,11 @@ Daisy Friedman	3ad
 Daisy Fuentes	2aǴǷ
 Daisy Gawoon Utemorrah|Daisy Utemorrah	3WĴ
 Daisy Gibb	3E
-Daisy Goodwin	3Wǵ
+Daisy Goodwin	3W
 Daisy Granados	3a
 Daisy Hage	3E
 Daisy Haggard	3a
-Daisy Harcourt	3mǳ
+Daisy Harcourt	3m
 Daisy Hay	3W
 Daisy Head	3a
 Daisy Hendley Gold	3Wěǵ
@@ -1457,19 +1453,17 @@ Daisy Paiva	3İ
 Daisy Pearce	3E
 Daisy Puin	3EĬ
 Daisy Radcliffe Beresford	3p
-Daisy Reyes	3ǳ
 Daisy Ridgley	3Eī
 Daisy Ridley	1m
 Daisy Rittershaus	3Wp
 Daisy Rockwell	3Wp
 Daisy Romualdez	3a
-Daisy Rosario	3ǳ
 Daisy Rudd	3a
 Daisy Ryan	3o
 Daisy Saavedra	3cy
 Daisy Schjelderup	3Wr
 Daisy Schörling	3m
-Daisy Shah	2aǴ
+Daisy Shah	2a
 Daisy Smith	3p
 Daisy Speranza	3ET
 Daisy Spies	3an
@@ -1480,7 +1474,7 @@ Daisy Tahan	3aǷ
 Daisy Tapley	3Om
 Daisy Theresa Borne	3s
 Daisy Thys	3am
-Daisy Turner	3WaǴǵ
+Daisy Turner	3WaǴ
 Daisy Van Cauwenbergh	3Ǵ
 Daisy Van Praet	3a
 Daisy Ver Boven	3W
@@ -1492,7 +1486,7 @@ Daisy Waterstone	3a
 Daisy Waugh	3W
 Daisy Wende	3e
 Daisy Wong	3W
-Daisy Wood	3mǳ
+Daisy Wood	3m
 Daisy Wood-Davis	3am
 Daisy Wood Hildreth	3m
 Daisy Wright	3Eī
@@ -1552,7 +1546,7 @@ Daiva Zinkevičienė	3E
 Daiver Vega	3EFǫ
 Daivien Williamson	3EK
 Daivison Ferreira Da Silva	3AEV
-Dai Wai Tsun	3EFǬǯ
+Dai Wai Tsun	3EFǬ
 Dai Wangshu	3Wǵ
 Dai Ward	3EF
 Dai Watanabe	3a
@@ -1564,7 +1558,7 @@ Dai Wilkins	3E
 Dai Williams	3EF
 Dai-won Moon	3E
 Laurence Woodward|Dai Woodward	3CEF
-Dai Xi	3Wpǵ
+Dai Xi	3Wp
 Dai Yangtian|Dai Xiangyu	3aǴ
 Dai Xianrong	3EFǬ
 Dai Xiaoxiang	3E
@@ -1600,7 +1594,7 @@ Daiyūbu Ryūsen	3E
 Dai Yue	3am
 Daiyū Ishimori	3E
 Daiyū Kanemura	3EĮ
-Daiyū Kawauchi	3Eǰ
+Daiyū Kawauchi	3E
 Dai Yun	3E
 Daiyū Nobori	3c
 Dai Yunqiang	3E
@@ -1612,7 +1606,7 @@ Daizaburō Nakamura	3p
 Daizaburō Nakayama	3Wm
 Daizee Haze	3Eǰ
 Daize Michele de Aguiar Gonçalves	3ĳ
-Daizen	3ȋ
+Daizen	3Ȉ
 Daizen Kawamoto	3EFǬ
 Daizen Maeda	2Ǯ
 Daizen Shishido	3a
@@ -1622,8 +1616,8 @@ Dai Zhen	2cft
 Dai Zhiqiang	3W
 Dai Zhizhong	3ct
 Dai Zi	3p
-Daizō	3ȋ
-Daizo Horikoshi	3EFǬǮ
+Daizō	3Ȉ
+Daizo Horikoshi	3EFǬ
 Daizō Ishige	3EM
 Daizō Ishii	3W
 Daizō Kinuta	3W

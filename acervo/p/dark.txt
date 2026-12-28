@@ -5,8 +5,8 @@ Darka Čeh	3W
 Dark Age	3m
 Dark Agnes de Chastillon	3E
 Dark Alex	3c
-Darkane	3mȀ
-Dark Angel	2mǿȀ
+Darkane	3m
+Dark Angel	2m
 Darkas Arandželovičius	3EF
 Darkat	3m
 Dark at Dawn	3m
@@ -60,7 +60,7 @@ Darkness Dynamite	3mċ
 Dark New Day	3m
 DarkNexal	3m
 Dark Night Smith	3EĮ
-Darko Anić	3EFXǯ
+Darko Anić	3EFX
 Darko Arapović	3E
 Darko Arkus	3mĨ
 Darko Arsić	3E
@@ -73,13 +73,13 @@ Darko Baljak	3CEF
 Darko Bekić	3ě
 Darko Belojević	3CEFg
 Darko Bizjak	3E
-Darko Bjedov	3EFǮ
+Darko Bjedov	3EF
 Darko Bjelanović	3EF
 Darko Bodul	3EFǜǮ
 Darko Bojanović	3ET
 Darko Bojovič	3CEF
 Darko Bošković	3EF
-Darko Božović	3EFgǲ
+Darko Božović	3EFg
 Darko Brašanac|Garikoitz Brašanac	2EFǠǯ
 Darko Brašnjović	3E
 Darko Bratina	3ě
@@ -87,7 +87,7 @@ Darko Brguljan	3E
 Darko Brlek	3m
 Darko Brljak	3EFg
 Darko Bulatović	3EF
-Darko Butorović	3EFǞǭ
+Darko Butorović	3EFǞ
 Darko Churlinov|Darko Čurlinov	2EFǯ
 Darko Cingesar	3E
 Darko Čohadarević	3EK
@@ -104,7 +104,7 @@ Darko Dimitrov	3m
 Darko Djukič	3CEF
 Darko Djurdjević	3EF
 Darko Domijan	3m
-Darko Dražić	3CEFǭ
+Darko Dražić	3CEF
 Darko Drinić	3EF
 Darko Dukić	3EU
 Darko Dukovski	3ě
@@ -118,11 +118,11 @@ Darko Franović	3E
 Darko Galić	3E
 Darko Gašparović	3W
 Darko Gliksman	3EX
-Darko Glišić	3CEFǯ
+Darko Glišić	3CEF
 Darko Gojković	3EF
 Darko Gol	3s
 Darko Golija	3s
-Darko Gyabi	3EFǥǯ
+Darko Gyabi	3EFǥ
 Darko Hajsek	3m
 Darko Horvat	3EFg
 Darko Hrka	3EF
@@ -133,7 +133,7 @@ Darko Janacković	3CEFǢ
 Darko Janeš	3a
 Darko Jelčić	3m
 Darko Ješić	3W
-Darko Jevtić	3EFǯ
+Darko Jevtić	3EF
 Darko Jorgić	3E
 Darko Jovandić	3EF
 Darko Jozinović	3CEF
@@ -154,9 +154,9 @@ Darko Kremenović	3EF
 Darko Krezic	3EK
 Darko Krsteski	3CEF
 Darko Laketić	3Ĕ
-Darko Lazić	3EFmǭ
+Darko Lazić	3EFm
 Darko Lazović	2EF
-Darko Lemajić	3EFǮ
+Darko Lemajić	3EF
 Darko Ljubojević	3EF
 Darko Lovrić	3CEF
 Darko Lukanović	3EF
@@ -166,17 +166,17 @@ Darko Macan	3W
 Darko Macura	3m
 Darko Madjarovski	3ET
 Darko Majstorović	3ES
-Darko Maletić	3CEFǯ
+Darko Maletić	3CEF
 Darko Marasovic	3EF
 Darko Marić	3EF
 Darko Marković	3EFWdp
 Darko Martinović	3E
 Darko Marušić	3r
-Darko Matić	3EFKǭ
+Darko Matić	3EFK
 Darko Mavrak	3EF
 Darko Menih	3EV
-Darko Micevski	3EFǯ
-Darko Miladin	3EFǯ
+Darko Micevski	3EF
+Darko Miladin	3EF
 Darko Milanič	2CEFǭ
 Darko Milas	3a
 Darko Miličić	2ǡ
@@ -185,10 +185,10 @@ Darko Mirt	3EK
 Darko Mišić	3EF
 Darko Mitrevski	3d
 Darko Naseski	3E
-Darko Nejašmić	3EFǯ
+Darko Nejašmić	3EF
 Darko Nesek	3EX
 Darko Nestorović	3CEF
-Darko Nikač	3EFǮ
+Darko Nikač	3EF
 Darko Nikolovski	3am
 Darko Nišavić	3E
 Darko Nojić	3EV
@@ -218,7 +218,7 @@ Darko Raić-Sudar	3CEF
 Darko Rakočević	3CEF
 Darko Ramovš	3EF
 Dar Korolyov	3EFg
-Darko Rundek	3WamķǵȀ
+Darko Rundek	3Wamķ
 Darko Sagara Medina	3a
 Darko Šarović	3Eī
 Darko Savić	3CEF
@@ -226,7 +226,7 @@ Darko Šifrer	3EX
 Darko Sinko	3d
 Darko Slavec	3p
 Darko Sokolov	3EK
-Darko Spalević	3EFǮ
+Darko Spalević	3EF
 Darko Srića	3a
 Darko Stanić	3E
 Darko Stanojević	3EFǬ
@@ -239,7 +239,7 @@ Darko Šuškavčević	3CEF
 Darko Suvin	3Wě
 Darko Talić	3EK
 Darko Tanasković	3W
-Darko Tasevski	3CEFǯ
+Darko Tasevski	3CEF
 Darko Terzić	3EF
 Darko Tešović	3CEF
 Darko Todorović	3EFǭ
@@ -259,7 +259,7 @@ Darko Vojvodić	3CEF
 Darko Vujačić	3EK
 Darko Vujović	3EF
 Darko Vukašinović	3EFg
-Darko Vukić	3EFǯ
+Darko Vukić	3EF
 Darko Zdravkovski	3EK
 Darko Zec	3EF
 Darko Žigon	3p

@@ -64,8 +64,8 @@ Kim Medley	3cy
 Kim Mee-hyang	3E
 Kim Meen-whee	3Eĭ
 Kim Mehmeti	3W
-Kimmel	3Ȃ
-Kimmelmann	3Ȃ
+Kimmel	3ǿ
+Kimmelmann	3ǿ
 Kimmen Nennesson	3EF
 Kimmen Sjölander	3cl
 Kim Menzer	3mĀ
@@ -80,7 +80,7 @@ Kim Meylemans	3E
 Kimm Hekker	3m
 Kim M. Howell	3cy
 Kimmi Ascanio	3EFjǬ
-Kimmich	3Ȃ
+Kimmich	3ǿ
 Kimmi Chan	3m
 Kim Michele Richardson	1W
 Kim Mickle	2Eī
@@ -116,18 +116,18 @@ Kim Min-duk	3EFǬ
 Kim Min-gee	3Eī
 Kim Min-gi	2EFaĮǬǳ
 Kim Min-goo	3EFKǬ
-Kim Min-gwi	3aǴ
+Kim Min-gwi	3a
 Kim Min-gyeong	3a
 Kim Min-gyu	2EFamĮǬ
 Kim Minh	3Ǵ
 Kim Min-ha	2EaĮ
 Kim Min-hai	3CEFǬ
 Kim Min-hak	3EFǬ
-Kim Min-hee	2amǴ
+Kim Min-hee	2am
 Kim Min-ho	1EFaĮǬ
 Kim Minhui	3E
 Kim Min-hwan	3EĮ
-Kim Min-hyeok	2EFĮǬǭ
+Kim Min-hyeok	2EFĮǬ
 Kim Min-hyuck	3EĮ
 Kim Min-hyuk	2amħ
 Kim Minja	3a
@@ -135,13 +135,13 @@ Kim Min-jae	2EFamĮ
 Kim Min-je	3EFǬ
 Kim Min-Jee	3E
 Kim Min-jeong	2EFWgjǬ
-Kim Min-ji	1EFVajmĒīǴ
+Kim Min-ji	1EFVajmĒī
 Kim Min-jo	3E
 Kim Min-jong	2Eam
 Kim Min-joon	3E
 Kim Min-joung	3a
 Kim Min-ju	1EVamĒĮ
-Kim Min-jun	2EFagĮǬǴ
+Kim Min-jun	2EFagĮǬ
 Kim Min-june	3EFǬ
 Kim Min-jung	2EmĒ
 Kim Min-keom	3EĮ
@@ -149,9 +149,8 @@ Kim Min-ki	2EFmĒĮǬ
 Kim Min-koo	3EFǬ
 Kim Min-kyo	3a
 Kim Min-kyoung	3aǳ
-Go Geon-han|Kim Min-kyu	3aǴ
-Kim Min-kyu	1EFamĒĭǬǴ
-Kim Min-kyun	3EFīǬǯ
+Kim Min-kyu	1EFamĒĭǬ
+Kim Min-kyun	3EFīǬ
 Kim Min-kyung	3a
 Kim Min-o	3EFǬ
 Kim Min-sang	3a
@@ -196,7 +195,7 @@ Kim Miyori	3aǷ
 Kim Mi-young	3E
 Kim Mi-yun	3EV
 Kim M. Kimselius|Kim Kimselius	3WĴ
-Kimmo	3ȏ
+Kimmo	3Ȍ
 Kimmo Alkio	3ET
 Kimmo Aroluoma	3mu
 Kim Mo-beom	3a
@@ -330,7 +329,7 @@ Kimmo Schroderus	3s
 Kim Mo-se	3E
 Kimmo Siivonen	3E
 Kimmo Sillanpää	3E
-Kimmo Tarkkio	3EFǮ
+Kimmo Tarkkio	3EF
 Kimmo Tauriainen	3EF
 Kimmo Thomas	3E
 Kimmo Timonen	2E
@@ -420,7 +419,7 @@ Kimmy Tong	3a
 Kim Myung-gon	3a
 Kim Myung-hoon	3m
 Kim Myung-hwan	3EFǬ
-Kim Myung-hwi	3EFǬǭ
+Kim Myung-hwi	3EFǬ
 Kim Myung-hyuk	3ě
 Kim Myung-ja	3Ecl
 Kim Myung-jin	3E

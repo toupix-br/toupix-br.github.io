@@ -105,7 +105,7 @@ Johann Heinrich Egli	3mp
 Johann Heinrich Ehrenfried Zimmer	3ps
 Johann Heinrich Ehrhardt|Johann Heinrich Erhardt	3c
 Johann Heinrich Eisenträger	3ps
-Johann Heinrich Ernesti	3Wfǵ
+Johann Heinrich Ernesti	3Wf
 Johann Heinrich Fenner von Fenneberg|Johann Fenner von Fenneberg	3Ĕ
 Johann Heinrich Ferdinand Autenrieth|Johann Heinrich Ferdinand von Autenrieth	3cyĔ
 Johann Heinrich Fischer	1p
@@ -250,11 +250,11 @@ Johann Heinrich Schlegel	3Wě
 Johann Heinrich Schlösser	3r
 Johann Heinrich Schmedding	3Wcr
 Johann Heinrich Schmelzer	2hm
-Heinrich Schmidt|Johann Heinrich Schmidt|Henrik Schmidt	1EFOWacfhmprsyǣǭ
+Heinrich Schmidt|Johann Heinrich Schmidt|Henrik Schmidt	1EFOWacfhmprsyǣ
 Johann Heinrich Schmidt	1p
 Johann Heinrich Schönfeld	3p
 Johann Heinrich Schramm	3p
-Johann Heinrich Schröder	3Wmpǵ
+Johann Heinrich Schröder	3Wmp
 Johann Heinrich Schulze	2cyĔě
 Johann Heinrich Schütte	3cĔ
 Johann Heinrich Schwalm	3W
@@ -351,7 +351,7 @@ Johann Hermann Riedesel zu Eisenbach	3W
 Johann Hermann Röttger	3c
 Johann Hermann Sanning	3r
 Johann Hermann Schacht	3W
-Johann Hermann Schein	2Whmǵ
+Johann Hermann Schein	2Whm
 Johann Hermann Schnobel	3m
 Johann Hermann Stöver	3Wf
 Johann Hermann von Motz	3r
@@ -372,7 +372,7 @@ Johann Hieronymus Loeschenkohl|Hieronymus Löschenkohl	3p
 Johann Hieronymus Schroeter|Johann Hieronymus Schröter	2c
 Johann Hieronymus von Jungen	3ĝ
 Johann Hieronymus von Wedig	3W
-Johann Hildebrand	3Wmǵ
+Johann Hildebrand	3Wm
 Johann Hildebrand Withof	3ě
 Johann Himmel	3W
 Johann Hindler	3m
@@ -396,7 +396,7 @@ Johann Höpner|Johann Hoepner	3W
 Johann Hofbauer	3Wcy
 Johann Hofer	3E
 Johann Hoffer	3E
-Johann Hoffmann	2EFKOamrĔǮ
+Johann Hoffmann	2EFKOamrĔ
 Johann Hofstätter	3CEFǣ
 Johann Högelmüller	3p
 Johann Högl	3s
@@ -407,7 +407,7 @@ Johann Höhne	3r
 Johann Höhn II|Johan Höhn	3s
 Johann Höhn the Elder	3s
 Johann Holetschek	3c
-Johann Holland	3Wǵ
+Johann Holland	3W
 Johann Holmstedt	3p
 Johann Holtz	3p
 Johann Holzapfel	3r

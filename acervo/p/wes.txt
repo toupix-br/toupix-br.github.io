@@ -1,4 +1,4 @@
-Wes	3mȀȊ
+Wes	3mȇ
 Wes Abbott	3W
 Wes Agar	3E
 Wes Allen	3EFǬ
@@ -10,7 +10,7 @@ Wesam Al-Sous	3EK
 Wesam Al-Sowayed	3EFǬ
 Wesam Keesh	3a
 Wesam Malik	3EFǬ
-Wesam Rizik	3CEFǬǯ
+Wesam Rizik	3CEFǬ
 Wesam Wahib	3EFǬ
 Wes Anderson	1Wa
 Wes Archer	3d
@@ -44,12 +44,12 @@ Wes Carr	3m
 Wes Carroll	3EmĮ
 Wes Caswell	3EĪ
 Wes Cates	3EĪ
-Wesch	3Ȃ
+Wesch	3ǿ
 Wes Chamberlain	3E
 Wes Chandler	3EĪ
 Wes Chatham	2aǶ
 Wes Chesson	3EĪ
-Weschler	3Ȃ
+Weschler	3ǿ
 W. E. Scholz	3hm
 Wes Chowen	3EĬ
 Wes Clark	3EK
@@ -60,7 +60,7 @@ Wescley Silva Aguiar	3ĳ
 Wes Colgan	3cy
 Wes Cooley	3EP
 Wes Covington	3EĮ
-Wes Craven	1WaǶ
+Wes Craven	1Wa
 Wes Cunningham	3Ea
 Wes Curry	3EĮ
 Wes Cutler	3E
@@ -75,7 +75,7 @@ Wes Durston	3E
 Wese Callahan	3EĮ
 Weselin Markow	3EP
 Wes Ellis	3Eĭ
-Wesendonck	3Ȃ
+Wesendonck	3ǿ
 Wes Enzinna	3W
 Wes Farrell	3m
 Wes Felix	3Eī
@@ -106,7 +106,7 @@ Wes Griffin	3EĮ
 Wes Hall	3E
 Wes Hamilton	3EĪ
 Wes Hampton	3m
-Wes Harding	3EFǭ
+Wes Harding	3EF
 Wes Harrison	3a
 Wes Hart	3CEFǬ
 Wes Heffernan	3Eĭ
@@ -144,22 +144,20 @@ Wesla Whitfield	3mĀ
 Wes Leaper	3EĪ
 Wes Lee	3Emǰ
 Weslen Júnior	3BE
-Wesley	2FmǟȄȏ
-Wesley Ribeiro da Silva|Wesley	3BEǯ
+Wesley	2FmǟȁȌ
 Wesley Moraes|Wesley	2ǊǮ
 Wesley Allison Clark|Wesley A. Clark	3c
 Wesley Addy	3a
 Wesley Adeh	3EFǣ
 Wesley Alba Sturges	3f
 Wesley Alcegaire	3EK
-Wesley Alex Maiolino	3Ǯ
 Wesley Allen Gullick	3a
 Wesley Swift|Wesley A. Swift	3ǹ
 Wesley A. Ward	3E
 Wesley Bailey	3EĪ
 Wesley Bakermans	3EFǩ
 Wesley Barbosa	3w
-Wesley Barbosa de Morais	3BEǌǮ
+Wesley Barbosa de Morais	3BEǌ
 Wesley Barresi	3E
 Wesley Barrow	3EĮ
 Wesley Barry	3ad
@@ -204,7 +202,6 @@ Wesley C. Salmon	3f
 Wesley C. Skiles	3d
 Wesley Curtwright	3W
 Wesley da Silva Ribeiro	3AEV
-Wesley David|Wesley Gasolina	3ǭ
 Wesley D. Colombo	3cky
 Wesley Deenen	3EFǩ
 Wesley de Jesus Correia	3BEǟ
@@ -262,8 +259,8 @@ Wesley Howard	3m
 Wesley Hudson da Silva	3BE
 Wesley Huff	3W
 Wesley Huntress	3c
-Wesley Jobello	3EFǢǮ
-Wesley John	3EFaǭ
+Wesley Jobello	3EFǢ
+Wesley John	3EFa
 Wesley John Gaines	3W
 Wesley Johnson	2Īǡ
 Wesley Jonathan	3aǶ
@@ -293,7 +290,7 @@ Wesley Leggett	3EFǬ
 Wesley Leon Aroozoo	3W
 Wesley L. Harris	3c
 Wesley Lopes Beltrame	3ġĢģǟǯ
-Wesley Lopes da Silva	3BEǮ
+Wesley Lopes da Silva	3BE
 Wesley L. Rosmann	3cy
 Wesley Lyng Minor	3r
 Wesley MacInnes	3adm
@@ -350,6 +347,7 @@ Wesley Ramey	3EU
 Wesley Rangel	3m
 Wesley R. Elsberry	3cy
 Wesley Ribeiro	3BEǘ
+Wesley Ribeiro da Silva	3BE
 Wesley River	3a
 Wesley Roberts	3EN
 Wesley Rombaut	3Eī
@@ -399,7 +397,7 @@ Wesley Van Dyck	3EĬ
 Wesley van Gaalen	3a
 Wesley Van Speybroeck	3EĬ
 Wesley Vázquez	3E
-Wesley Verhoek	3EFǩǮ
+Wesley Verhoek	3EFǩ
 Wesley Viraliliu	3E
 Wesley Wait	3c
 Wesley Wakker	3EFǩ
@@ -442,9 +440,8 @@ Weslley Silva Santos Rodrigues	3ǭ
 Wes Lo	3am
 Wes Lofts	3E
 Wes Lunt	3EĪ
-Wesly	3Ȋ
 Wesly Bronkhorst	3m
-Wesly Decas	3EFǫǭ
+Wesly Decas	3EFǫ
 Wesly Dijs	3E
 Weslye Saunders	3EĪ
 Wesly Felix	3EU
@@ -464,7 +461,7 @@ Wes McCauley	3E
 Wes McDonald	3EF
 Wes McGaw	3E
 Wes McKinney	3ct
-Wes McLeod	3EFǬǭ
+Wes McLeod	3EFǬ
 Wes Mendes	3EĮ
 Wes Miller	3EKd
 Wes Moore	2W
@@ -476,7 +473,7 @@ Wesna	3Eǰ
 Wes Naiqama	3E
 Wes Nelson	3m
 Wes Obermueller	3EĮ
-Wesołowski	3ȇ
+Wesołowski	3Ȅ
 Wes Olson	3W
 Wes O'Neill	3E
 Wes Ours	3EĪ
@@ -486,7 +483,7 @@ Wes Parsons	3EĮ
 Wes Pate	3EĪ
 Wes Patten	3Ea
 Wes Paul	3mu
-Wespazjan Kochowski	3Wfěǵ
+Wespazjan Kochowski	3Wfě
 Wes Period	3m
 Wes Phillips	3EĪ
 Wes Porter	3Eī
@@ -511,7 +508,7 @@ Wes Scantlin	3muķ
 Wes Schulmerich	3EĮ
 Wes Schweitzer	3EĪ
 Wess & Dori Ghezzi	3m
-Wessel	3Ȃȏ
+Wessel	3ǿȌ
 Vesela Yatsinska|Wessela Jazinska	3Eī
 Wessel Bezemer	3s
 Wessel Broekhuis	3Wm
@@ -520,12 +517,12 @@ Wessel Dammers	3EFǩ
 Wessel de Jonge	3r
 Wessel Dijkstra	3ps
 Wessel Ebersohn	3W
-Wesselényi	3ȇ
+Wesselényi	3Ȅ
 Wessel Freytag von Loringhoven	3ǽ
 Wessel Gansfort	3WĔ
 Wessel H. Smitter	3W
 Wessel Ilcken	3mĀħ
-Wesseling	3Ȃ
+Wesseling	3ǿ
 Wessel Jacobus Wessels	3ĝ
 Wessel Jooste	3E
 Wessel Keemink	3EV
@@ -543,23 +540,23 @@ Wessel Nijman	3E
 Wessel Pretorius	3W
 Wessel Roux	3E
 Wessel Ruwersma	3p
-Wessels	3Ȃȉ
+Wessels	3ǿȆ
 Wessel Speel	3EFgǩ
 Wessel Swanepoel	3cy
 Wessel te Gussinklo	3W
 Wessel van der Sanden	3E
 Wessel van der Vos	3cy
 Wessel van Diepen	3Dm
-Wessely	3Ȃ
+Wessely	3ǿ
 Wesser Tenza	3E
 Wes Sharon	3m
 Wes Shivers	3EĪ
 Wes Short, Jr.	3Eĭ
 Wes Sims	3EMĪ
-Wessinghage	3Ȃ
+Wessinghage	3ǿ
 Wes Smith	2EĪ
 Wess Morgan	3m
-Wesson	3Ȅ
+Wesson	3ȁ
 Wes Stewart	3E
 Wes Stock	3EĮ
 Wes Studi	2aǶ
@@ -579,7 +576,7 @@ Westby Heath	3EF
 West Cenaj	3EF
 West Coast Pop Art Experimental Band|The West Coast Pop Art Experimental Band	3m
 West Coast School	3m
-Westcott	3Ȅ
+Westcott	3ȁ
 Westcott Clarke	3a
 Westcott Moulton	3E
 West Digges	3am
@@ -589,61 +586,61 @@ West Dylan Thordson	3m
 Westel W. Willoughby|Westel Woodbury Willoughby	3W
 Westend	3m
 West End Girls	3m
-Westendorff	3Ȃ
+Westendorff	3ǿ
 Westen Linnert	3m
-Wester	3Ȅ
-Westergaard	3ȉ
-Westergren	3ȉ
-Westerhof	3ȉ
-Westerholm	3ȉ
-Westerlind	3ȉ
-Westerlund	3ȉ
-Westermaier	3Ȃ
+Wester	3ȁ
+Westergaard	3Ȇ
+Westergren	3Ȇ
+Westerhof	3Ȇ
+Westerholm	3Ȇ
+Westerlind	3Ȇ
+Westerlund	3Ȇ
+Westermaier	3ǿ
 Westerman	3m
-Westermann	3Ȃȉ
-Westermark	3ȉ
-Westermayer	3Ȃ
-Westermayr	3Ȃ
-Westermeier	3Ȃ
-Westermeyr	3Ȃ
+Westermann	3ǿȆ
+Westermark	3Ȇ
+Westermayer	3ǿ
+Westermayr	3ǿ
+Westermeier	3ǿ
+Westermeyr	3ǿ
 Western Addiction	3mċ
 The Western Brothers	3Wm
-Westernhagen	3Ȃ
+Westernhagen	3ǿ
 Western Synoikies	3m
-Westerveld	3ȉ
-Westervelt	3ȉ
-Westfield	3Ȅ
+Westerveld	3Ȇ
+Westervelt	3Ȇ
+Westfield	3ȁ
 West Fowler	3E
 West Fraser	3p
-Westgard	3Ȅ
+Westgard	3ȁ
 Westgarth Forster	3c
-Westgate	3Ȅ
-Westhäusler	3Ȃ
-Westheimer	3Ȃ
+Westgate	3ȁ
+Westhäusler	3ǿ
+Westheimer	3ǿ
 Westherley Garcia	3BE
 Westher Molteni	3EK
 Wes Thomas	3EF
 Wes Tillott	3E
-Westin	3ȉ
+Westin	3Ȇ
 West Iqiebor	3E
 Westkust	3m
-Westland	3Ȅ
-Westley	3EĚȄ
+Westland	3ȁ
+Westley	3EĚȁ
 Westley Barber	3EP
 Westley Gough	3EĬ
 Westley Laboucherie	3EF
-Westling	3ȉ
-Westlund	3ȉ
-Westmann	3Ȃȉ
-Westmeyer	3Ȃ
-Westmore	3Ȅ
+Westling	3Ȇ
+Westlund	3Ȇ
+Westmann	3ǿȆ
+Westmeyer	3ǿ
+Westmore	3ȁ
 Westmore Stephens	3E
 West Mulholland	3a
 West Nkosi	3mĀ
 West Nott	3ET
-Westny DJ	3aǴ
+Westny DJ	3a
 West of Eden	3m
-Weston	3ċČȄ
+Weston	3ċČȁ
 Weston Adams	3E
 Weston Adams, Jr.	3E
 Weston Bate	3ě
@@ -676,8 +673,8 @@ Weston Wilson	3EĮ
 West Point Band	3m
 Wes Trainor	3E
 Westray Ladd	3r
-Weström	3Ȃȉ
-Westrumb	3Ȃ
+Weström	3ǿȆ
+Westrumb	3ǿ
 Boogie|Westside Boogie	3Rm
 Westside Cowboy	3m
 West Side Family	3m
@@ -691,7 +688,7 @@ Westvlams Gemiengeld Vintekoor	3m
 West Wayne	3a
 West Weeks	3EĪ
 Westwind	3m
-Westwood	3Ȅ
+Westwood	3ȁ
 Westworld	3m
 Westye Høegh	3Eĭ
 Westye Parr Egeberg	3ES

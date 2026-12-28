@@ -71,12 +71,12 @@ Mark DellaGrotte	3EU
 Mark Deller	3Ohm
 Mark DeLoura	3W
 Mark Delpriora	3mu
-Mark De Man	3EFǭ
+Mark De Man	3EF
 Mark Demetz	3E
 Mark Demidovtsev	3r
 Mark Demling	3CEFǬ
 Mark de Mori	3EU
-Mark Dempsey	2CEFĮǏǯ
+Mark Dempsey	2CEFĮǏ
 Mark Dempsie	3EF
 Mark Demsteader	3p
 Mark Denham	3a
@@ -97,7 +97,7 @@ Mark Deutsch	3m
 Márk Dévay	3E
 Mark Dever	3W
 Mark Devlin	3EFĪ
-Mark de Vries	3EFǩǮ
+Mark de Vries	3EFǩ
 Mark Dewey	3EĮ
 Mark Dewit	3E
 Mark Dexter	3a
@@ -114,7 +114,7 @@ Mark Dickinson	3EU
 Mark Dickson	3EFT
 Mark Didio	3EĪ
 Mark Dieckmann	3E
-Mark Diemers	3EFǩǯ
+Mark Diemers	3EFǩ
 Mark Dienhart	3Eī
 Mark Diesen	3EX
 Mark DiFelice	3EĮ
@@ -210,7 +210,6 @@ Mark Duper	3EĪī
 Mark Duplass	2admǶ
 Mark Du Plessis	3E
 Mark Durante	3m
-Mark Durden-Smith	3Ǵ
 Mark Durnan	3EF
 Mark Dusbabek	3EĪ
 Mark Dusharme	3EV

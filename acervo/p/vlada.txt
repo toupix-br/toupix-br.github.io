@@ -4,7 +4,7 @@ Vlada Avramov	2EFg
 Vlada Borovko	3Om
 Vlada Chernyavskaya	3E
 Vlada Chigireva	2EN
-Vlad Achim	3EFǯ
+Vlad Achim	3EF
 Vlada Divljan	3mķ
 Vlada Donchuk	3a
 Vlada Ekshibarova	3ET
@@ -14,9 +14,9 @@ Vlada Jovanović	3EK
 Vlada Kanić	3m
 Vlada Kharkova	3E
 Vlada Koval	3ET
-Vlada Kubassova	3EFjǮ
+Vlada Kubassova	3EFj
 Vlad Alexandrescu	3fě
-Vlada Lytovchenko	3ěǴ
+Vlada Lytovchenko	3ě
 Vlada Mikštaitė	3Om
 Vlada Musvydaitė	3Eī
 Vladan Adžić	3EF
@@ -37,7 +37,7 @@ Vladan Dujovic	3a
 Vladan Elesin	3EFg
 Vladan Gajović	3a
 Vladan Giljen	3EFg
-Vladan Grujić	3EFǯ
+Vladan Grujić	3EF
 Vladan Holec	3a
 Vlada Nikolchenko	3E
 Vladan Karadžić	3EF
@@ -54,8 +54,8 @@ Vladan Matić	3E
 Vladan Matijević	3Wǵ
 Vladan Micić	3p
 Vladan Milić	3a
-Vladan Milojević	3CEFǭ
-Vladan Milosavljev	3EFǯ
+Vladan Milojević	3CEF
+Vladan Milosavljev	3EF
 Vladan Milosavljević	3EF
 Vladan Milovanović	3EF
 Vladan Mladenović	3CEF
@@ -70,7 +70,7 @@ Vladan Petrović	3EPc
 Vladan Radača	3CEFg
 Vladan Radoman	3W
 Vladan Radovanović	3Wm
-Vladan Savić	3EFǯ
+Vladan Savić	3EF
 Vladan Seric	3EF
 Vladan Slijepčević	3d
 Vladan Spaić	3E
@@ -91,7 +91,6 @@ Vlada Peneva	3cly
 Vlada Petric	3ad
 Vlada Popović	3Om
 Vlada Raković	3E
-Vlada Romanova	3Ǵ
 Vlada Rumiantseva	3E
 Vladas Abramavičius	3Wǵ
 Vladas Adomavičius	3r
@@ -119,7 +118,7 @@ Vladas Daujotas	3p
 Vladas Daukša	3hm
 Vladas Dautartas	3W
 Vladas Didžiokas	3p
-Vladas Douksas	3CEFǨǮ
+Vladas Douksas	3CEFǨ
 Vladas Drebickas	3cy
 Vladas Drėma	3pě
 Vladas Dubas	3W
@@ -160,7 +159,7 @@ Vladas Radvilavičius	3a
 Vladas Rekašius	3Wǵ
 Vladas Sidoravicius	3ckt
 Vladas Šigauskas	3E
-Vladas Šimkus	3Wǵ
+Vladas Šimkus	3W
 Vladas Skuja	3hm
 Vladas Šlaitas	3W
 Vladas Sorys	3m
@@ -171,7 +170,7 @@ Vladas Švedas	3m
 Vladas Tautkevičius	3a
 Vladas Terleckas	3Wě
 Vlada Stojiljković	3WĴ
-Vlada Stošić	3EFǠǯ
+Vlada Stošić	3EFǠ
 Vladas Tučkus	3EFg
 Vladas Tumasonis	3ct
 Vladas Turla	3E

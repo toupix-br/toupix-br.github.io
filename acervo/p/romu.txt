@@ -1,5 +1,5 @@
 São Romualdo|Romuald	2ė
-Romuald	3ȍ
+Romuald	3Ȋ
 Romualda Adamczewska	3n
 Romualda Baudouin de Courtenay	3Wě
 Romualda Bogaerts	3ps
@@ -27,7 +27,7 @@ Romualdas Jacinkevičius	3hm
 Romualdas Jansonas	3EF
 Romualdas Juknevičius	3a
 Romualdas Juodeika	3W
-Romualdas Juška	3EFǮ
+Romualdas Juška	3EF
 Romualdas Karazija	3c
 Romualdas Kazlauskas	3EF
 Romualdas Kondrotas	3hm
@@ -39,8 +39,8 @@ Romualdas Lekevičius	3cy
 Romualdas Lukšas	3p
 Romualdas Mačiulaitis	3c
 Romualdas Malakauskas	3hm
-Romualdas Marcinkus	3CEFǯ
-Romualdas Miečkovskis	3Wǵ
+Romualdas Marcinkus	3CEF
+Romualdas Miečkovskis	3W
 Romualdas Miknevičius	3hm
 Romualdas Murauskas	3EU
 Romualdas Narečionis	3W
@@ -60,7 +60,7 @@ Romuald Bartnik	3c
 Romuald Berthe	3E
 Romuald Beugnon	3d
 Romuald Blazheevsky	3ct
-Romuald Boco	3EFǢǪǯ
+Romuald Boco	3EFǢǪ
 Romuald Bogoczek	3c
 Romuald Boulanger	3d
 Romuald Božek	3c
@@ -82,9 +82,9 @@ Romuald Dubový	3W
 Romuald Dylewski	3r
 Romuald Dziewięcki	3E
 Romuald Ernault	3E
-Romuáldez	3ȅ
+Romuáldez	3Ȃ
 Romuald Feja	3EF
-Romuald Figuier	3amǾ
+Romuald Figuier	3am
 Romuald Fonkoua	3W
 Romuald Formánek	3cy
 Romuald Frejer	3s
@@ -149,12 +149,12 @@ Romuald Markowski	3EKV
 Romuald Mazurek	3EV
 Romuald Miazga	3hm
 Romuald Miller	3r
-Romuald Minkiewicz	3Wcyǵ
+Romuald Minkiewicz	3Wcy
 Romuald Morency	3EK
 Romuald Mossoczy	3Omr
 Romuald Murawski	3Eī
 Romuald Ntsitsigui	3EFǪ
-Romualdo	3ȍ
+Romualdo	3Ȋ
 Romualdo Álvarez Espino	3W
 Romualdo Antônio Baraúna	3Ĳ
 Romualdo Antônio de Seixas|Antonio de Seixas Don Romualdo	3ĳ
@@ -187,7 +187,7 @@ Romualdo Lafuente	3W
 Romualdo Locatelli	3p
 Romualdo Marenco	3hm
 Romualdo Mascherpa	3a
-Romualdo Moro	3EFǝǨǮ
+Romualdo Moro	3EFǝǨ
 Romualdo Nogués	3W
 Romualdo Palacios González	3ĝ
 Romualdo Pantini	3Wǵ
@@ -262,8 +262,8 @@ Romul Ladea	3s
 Romul Nuțiu	3p
 Rômulo Borges Monteiro|Rômulo	2ğǈǯ
 Rômulo Souza Orestes Caldeira|Rômulo	2ǋǒǝǟǤǯ
-Rômulo Marques Antoneli|Rômulo	3ǉǋǎǟǮ
-Rômulo|Romulus	2ǻȍȎ
+Rômulo Marques Antoneli|Rômulo	3ǉǋǎǟ
+Rômulo|Romulus	2ǻȊȋ
 Rômulo Almeida	3ěĳ
 Rómulo Álvarez	3E
 Rômulo Antônio Viegas	3ĳ
@@ -279,13 +279,13 @@ Rómulo Bouzas Rodríguez	3ES
 Rômulo Braga	3ı
 Romulo Bruni	3EĬ
 Rómulo Bustos	3W
-Rômulo Cabral Pereira Pinto	3BEǮ
+Rômulo Cabral Pereira Pinto	3BE
 Romulo Caicedo	3m
 Romulo Cincinnato|Romulo Cincinato	3pǼ
 Rómulo Cortez	3CEFǫ
 Rómulo Cúneo Vidal	3W
 Rómulo D. Carbia	3ě
-Rômulo dos Santos de Souza	3BEǮ
+Rômulo dos Santos de Souza	3BE
 Romulo Ernesto Duron	3Wě
 Rómulo Etcheverry	3E
 Rômulo Fernandes	3ĳ
@@ -299,8 +299,8 @@ Rômulo Gouveia	3ĳ
 Rómulo Gusmao Costa	3AEK
 Rômulo Henrique Peretta	3BE
 Rómulo Herrera	3W
-Rômulo José Cardoso da Cruz	3BEǟǮ
-Rômulo José Pacheco da Silva	3BEǟǯ
+Rômulo José Cardoso da Cruz	3BEǟ
+Rômulo José Pacheco da Silva	3BEǟ
 Rómulo Lara	3EFǫ
 Rómulo Lazarde	3m
 Rómulo Loredo Alonso	3W
@@ -365,5 +365,5 @@ Romulus Vulpescu	3Wa
 Romulus Whitaker	3cy
 Romulus Zaharia	3W
 Romund Gabrielsen	3EN
-Romundstad	3ȉ
+Romundstad	3Ȇ
 Romus Burgin	3W

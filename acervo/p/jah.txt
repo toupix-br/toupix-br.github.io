@@ -12,7 +12,7 @@ Jahan Ara	3W
 Jahanara Ahmed	3a
 Jahanara Alam	3E
 Jahanara Arzu	3Wǵ
-Jeanara Begum|Jahanara Begum	2Wǵ
+Jeanara Begum|Jahanara Begum	2W
 Jahanara Hai	3a
 Jahanara Imam	3W
 Jahanbakhsh Pazooki	32m
@@ -39,7 +39,7 @@ Jahangir Jahangirov	3hmē
 Jahangir Karami	3c
 Jahangir Khan	2EFa
 Jahangir Khan Jani	3a
-Jahangir Khan Qashqai	3Wfǵ
+Jahangir Khan Qashqai	3Wf
 Jahangir-Khan Sur-e-Esrafil	3W
 Jahangir Mamatov	3W
 Jahangir Mirshekari	3a
@@ -61,7 +61,7 @@ Jahan Malek Khatun	3WǵǼ
 Jahan Musayev	3E
 Jahan Otarğaliev	3a
 J.A. Hansen	3W
-Jahan Shah	2WǵǼ
+Jahan Shah	2WǼ
 Jahanshah Derakhshani	3rě
 Jahanshah Saleh	3WĔ
 Jahanshir Shakarami	3cy
@@ -115,10 +115,10 @@ Jahffarie	3m
 Jah Hands Baas	3m
 Jahid Ahmed	3E
 Jahid Ali	3E
-Jahida Wehbe	3Wamǵ
+Jahida Wehbe	3Wam
 Jahide Lesaine Jr.	3EĪ
 Jahid Hasan	3EF
-Jahid Hasan Ameli	3EFǮ
+Jahid Hasan Ameli	3EF
 Jahid Hasan Shanto	3EF
 Jahid Hasan Shuvo	3E
 Jahi Di'Allo Winston	3a
@@ -135,7 +135,7 @@ Jahiem White	3EĪ
 Jahii Carson	3EK
 Jahi Jahiu	3W
 Jahine Arnold	3EĪ
-Jahir Barraza	3EFǫǬǮ
+Jahir Barraza	3EFǫǬ
 Jahir Butrón	3CEFǫ
 Jahiren Noriega	3ě
 Jahir Husain	3W
@@ -153,9 +153,9 @@ Jahja Muhammad Hasanajn	3E
 Jahja Muhammad Salah Muhammad Hafiz	3E
 Jah Jerry Haynes	3muā
 Jah Joyner	3EĪ
-Jahkara Smith	3aǲ
+Jahkara Smith	3a
 Jahkari Furbert	3EF
-Jahkeele Marshall-Rutty	3EFǬǮ
+Jahkeele Marshall-Rutty	3EFǬ
 Jahkeem Stewart	3EĪ
 Jahkeen Gilmore	3EĪ
 Jahkese Watkins	3EĪ
@@ -163,7 +163,7 @@ Jah Khalib	3m
 Jahking Guillory	3RamǶ
 Jahkoy Palmer	3m
 Jah'kyla Morton	3Eī
-Jahl	3ȉ
+Jahl	3Ȇ
 Jahlane Forbes	3EFǬ
 Jahlani Tavai	3EĪ
 Jahleel Addae	3EĪ
@@ -210,40 +210,40 @@ Jahmyr Gibbs	3EĪ
 Jahna Davis	3E
 Jahna Erica Steele	3a
 Jahn-Arill Skogholt	3W
-Jahnátek	3ȇ
+Jahnátek	3Ȅ
 Jahnava Devi	3ė
 Jahnavi Barua	3WĔ
 Jahnavi Harrison	3m
 Jahnavi Kamath	3a
 Jahnavi Soni	3a
-Jahncke	3Ȃ
+Jahncke	3ǿ
 Jahn Ekenaes	3p
-Jahner	3Ȃ
+Jahner	3ǿ
 Jahn Georgii	3m
 Jah-Nhai Perinchief	3Eī
 Jahn Herrmann	3EF
 Jahn Hornung	3cly
-Jähnichen	3Ȃ
+Jähnichen	3ǿ
 Jahnilo Wiegel	3EFgǩ
 Jahn J. Hornung	3cy
 Jahn József	3r
-Jahnke	3Ȃ
+Jahnke	3ǿ
 Jahnoah Markelo	3EFǩ
 Jahn Otto Johansen	3W
 Jahn Ove Wiik	3EF
-Jahns	3Ȃ
+Jahns	3ǿ
 Jahn Teigen	2muĒķ
 Jahn Thon	3W
 Jahn Throndsen	3cy
 Jahnu Barua	3d
-Jahoda	3ȇ
+Jahoda	3Ȅ
 J. A. Holzer|Jacob Adolphus Holzer	3ps
-Jahongir Abdumominov	3EFǬǮǯ
+Jahongir Abdumominov	3EFǬ
 Jahongir Ahmedov	3d
 Jahongir Aliev	3CEFǬ
 Jahongirbek Abdusalomov	3EFǬ
 Jahongir Djiyamurodov	3EFǬ
-Jahongir Ergashev	3EFǬǮ
+Jahongir Ergashev	3EFǬ
 Jahongir Fayziev|Dzhanik Fayziev	3ad
 Jahongir Ismoilov	3W
 Jahongir Khodjamov	3EFǬ
@@ -275,7 +275,7 @@ Jahor Meščarakoŭ	3EK
 Jahor Molčan	3EF
 Jahor Myčolkin	3EF
 Jahor Osipaŭ	3EF
-Yegor Parkhomenko|Jahor Parchomienka	3EFǭ
+Yegor Parkhomenko|Jahor Parchomienka	3EF
 Jahor Roy	3aǳ
 Jahor Šadźko	3EF
 Jahor Schpuntou	3E
@@ -289,7 +289,7 @@ Jahquil Hill	3EFg
 Jahream Bula	3E
 Jah Reid	3EĪ
 Jahrein	3ǲ
-Jahreis	3Ȃ
+Jahreis	3ǿ
 Jahri Evans	3EĪ
 Jahri Valentijn	3EFǩ
 Jahrome Brown	3E
@@ -303,7 +303,7 @@ Jahshaun Anglin	3EF
 Jahstice Yauchi	3EV
 Jah Stitch	3mā
 Jah Thomas	3mā
-Jahu	3ȇ
+Jahu	3Ȅ
 J. A. Hultman|Johannes Alfred Hultman	3Wm
 J. A. Hunter	1EW
 Jahura Akhter Reshma	3E
@@ -321,7 +321,7 @@ Jahvon Quinerly	3EK
 Jahwan Edwards	3EĪ
 Jah Warrior	3m
 J.A.H.W. Cramer	3r
-Jah Wobble	3WmĒķǵ
+Jah Wobble	3WmĒķ
 Jahyanaï	3m
 Jahyann Pandore	3EFǢ
 Jahyendrow Amour	3EF

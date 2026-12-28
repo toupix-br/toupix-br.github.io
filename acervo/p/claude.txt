@@ -1,4 +1,4 @@
-Claude	3Ȇ
+Claude	3ȃ
 Claude Abadie	3mĀ
 Claude Abbes	2CEFgǢ
 Claude Abeille	3s
@@ -11,7 +11,7 @@ Claude Achurch	3E
 Claude Adam	1s
 Claude Adelen	3Wǵ
 Claude-Adolphe Nativelle	3c
-Claude-Adrien Helvétius	1Wǵ
+Claude-Adrien Helvétius	1W
 Claude-Adrien Nonnotte	3W
 Claude-Agnès Reynaud	3cly
 Claud A. Hatcher|Claude A. Hatcher	3c
@@ -44,7 +44,7 @@ Claude Amoz	3W
 Claude Amsler	3c
 Claudea Murariu	3EV
 Claude Anderson	1E
-Claude-André	3ȍ
+Claude-André	3Ȋ
 Claude-André Attiret	3r
 Claude-André Deseine	3s
 Claude-André Faucher-Giguère	3c
@@ -53,7 +53,7 @@ Claude-André Paquelin	3Ĕ
 Claude-André Puget	3W
 Claude André Vuillaume	3W
 Claude Andrew Calthrop	3p
-Claude Andrey	1CEFǪǯ
+Claude Andrey	1CEFǪ
 Claude Andrien	3EFǢ
 Claude Andrieux	3d
 Claude Anelka	3CEFǢ
@@ -342,7 +342,7 @@ Claude-Casimir Gillet	3cy
 Claude Casimir-Perier	3W
 Claude Castaing	3a
 Claude Catala	3c
-Claude Catherine de Clermont	3WǵǼ
+Claude Catherine de Clermont	3WǼ
 Claude Caussanel	3cy
 Claude Cehes	3s
 Claude Celli	3p
@@ -476,7 +476,7 @@ Claude Dallaire	3E
 Claude Dallemagne	3ĝ
 Claude Dambreville	3Wp
 Claude Dambury	2EFǢǭ
-Claude Dampier	3aǳ
+Claude Dampier	3a
 Claude Dangon	3c
 Claude d'Anna	3d
 Claude Danthony	3ct
@@ -572,7 +572,7 @@ Claude de Trellon	3W
 Claude Devèze	3E
 Claude de Visdelou	3ct
 Claude Diallo	3m
-Claude Dielna	3EFǢǭ
+Claude Dielna	3EFǢ
 Claude Dilain	3Ĕ
 Claude Diomar	3Eī
 Claude Disney-Roebuck	3E
@@ -643,7 +643,7 @@ Claude Esil	3W
 Claude Esteban	3Wǵ
 Claude Estiennot de la Serre	3ě
 Claude E. Thornhill	3EĪ
-Claude Étienne	1aȍ
+Claude Étienne	1aȊ
 Claude-Étienne Chaillou des Barres	3W
 Claude-Étienne Delvincourt	3W
 Claude Étienne Le Bauld de Nans	3a
@@ -737,7 +737,7 @@ Claude François Duchanoy	3Ĕ
 Claude François Falsan	3ě
 Claude-François Fillette-Loraux	3W
 Claude-François Fortier	3cps
-Claude-François Fraguier	3Wfǵ
+Claude-François Fraguier	3Wf
 Claude François Geoffroy	3c
 Claude-François Jeanneret	3EP
 Claude François Joseph d'Auxiron|Claude François Joseph Auxiron	3ě
@@ -792,9 +792,9 @@ Claude Garden	3m
 Claude Garnier	3W
 Claude Garry	3aǳ
 Claude Gasnal	3EK
-Bachet de Méziriac|Claude Gaspar Bachet de Méziriac	2Wctǵ
+Bachet de Méziriac|Claude Gaspar Bachet de Méziriac	2Wct
 Claude Gaspari	3d
-Claude Gauchet	3Wǵ
+Claude Gauchet	3W
 Claude Gautherot|Pierre-Claude Gautherot	3ps
 Claude Gauthier	2Eamp
 Claude Gauvard	3ě
@@ -912,7 +912,7 @@ Claude Hay	3m
 Claude Haydon	3m
 Claude Hayes	3p
 Claude Hayslett	3EĮ
-Claude Heater	3OamǶ
+Claude Heater	3Oam
 Claude Heim	3Eī
 Claude Heiniger	3E
 Claude Heinrich	1a
@@ -992,7 +992,7 @@ Claude Jacques Notte	3p
 Claude Jaeger	3a
 Claude Jaeglé	3W
 Claude Jager	3E
-Claude Jameson	3EFǬǮ
+Claude Jameson	3EFǬ
 Claude Jamet	3EFWǢ
 Claude Jarman Jr.	2aǶ
 Claude Jasmin	3W
@@ -1038,7 +1038,7 @@ Claude Joseph Geoffroy	3cy
 Claude-Joseph Gignoux	3ě
 Claude Joseph Johnson	1m
 Claude-Joseph M'Bafou-Zetebeg	3W
-Claude Joseph Rouget de Lisle|Rouget de Lisle	12Wmǵ
+Claude Joseph Rouget de Lisle|Rouget de Lisle	12Wm
 Claude-Joseph Tissot	3Wf
 Claude-Joseph Trouvé	3W
 Claude Joste	3W
@@ -1053,7 +1053,7 @@ Claude Juste Alexandre Legrand	3ĝ
 Claude Jutra	3ad
 Claude Kahn	3mĨ
 Claude Kaiser	3E
-Claude Kalisa	3EFǪǭ
+Claude Kalisa	3EFǪ
 Claude Karnoouh	3cě
 Claude Kayat	3W
 Claude Kaysen	3E
@@ -1191,11 +1191,11 @@ Claudelle Deckert	3a
 Claudel Legros	3EFǢ
 Claudell Harris Jr.	3EK
 Claudell Washington	3EĮ
-Claudel Noubissie	3Wǲ
+Claudel Noubissie	3W
 Claude Lochy	3Wam
 Claude Loewer	3p
 Claude Loiselle	3E
-Claude Lombard	3amǾ
+Claude Lombard	3am
 Claude Longchamp	3ě
 Claude Loraine-Barrow	3EP
 Claude Lorieux	3W
@@ -1224,7 +1224,6 @@ Claude Luc	3W
 Claude Lucas	1W
 Claude Lucien Bergery	3ctě
 Claude Luezior	3W
-Claude Luisier	3ǲ
 Claude Lullier	3s
 Claude Luter	3mĀ
 Claude Lutz	3E
@@ -1243,7 +1242,7 @@ Claude Mairet	3mu
 Claude Maisonneuve	3m
 Claude Maka Kum	3CEFǪǬ
 Claude Makélélé	1CEFǪ
-Claude Maki	3ESamǴ
+Claude Maki	3ESam
 Claude Makovski	3ad
 Claude Malhuret	3Ĕ
 Claude Mallemans de Messanges	3WcĔ
@@ -1303,7 +1302,7 @@ Claude Mauriac	3W
 Claude-Maurice Robert	3W
 Claude Maurice Rogers|Claude Rogers	1p
 Claude Mauron	3W
-Claude-Max	3ȍ
+Claude-Max	3Ȋ
 Claude-Max Lochu	3p
 Claude May	1a
 Claude Mazauric	3ě
@@ -1337,7 +1336,7 @@ Claude Mezembourg	3E
 Claude M. Girardeau	3W
 Claude Michallon	3s
 Claude Michaud	3a
-Claude Michel	1EFmǢǯ
+Claude Michel	1EFmǢ
 Claude Michel Cluny	3W
 Claude Michelet	3W
 Claude-Michel Rome	3d
@@ -1353,7 +1352,7 @@ Claudemir	3F
 Claudemir de Souza	3ǯ
 Claudemir Rodrigues Ferreira da Silva|Claudemir Ferreira da Silva	3BEǈ
 Claudemir Santos	3AE
-Claudemir Vítor	3ĠĢĤǈǋǎǭ
+Claudemir Vítor	3ĠĢĤǈǋǎ
 Claude Misonne	3Wdm
 Claude Mobitang	3EFǢ
 Claude-Modeste de Bigault de Granrut	3r
@@ -1377,7 +1376,7 @@ Claude Mossé	3Wě
 Claude Mossong	3E
 Claude Mouchard	3W
 Claude Mouriéras	3d
-Claude Mourthé	3Wǵ
+Claude Mourthé	3W
 Claude Mouton	3m
 Claude Mulcahy	3E
 Claude Muller	1ě
@@ -1457,7 +1456,7 @@ Claude Paré	3W
 Claude Parent	3mr
 Claude Pareyn	3cy
 Claude Parfaict	3ě
-Claude Parfait Ngon A Djam	3EFǪǮ
+Claude Parfait Ngon A Djam	3EFǪ
 Claude Paris	3mĨ
 Claude Pascal	1m
 Claude Passeau	3EĮ
@@ -1523,7 +1522,7 @@ Claude Pinault	3W
 Claude Pinet	3p
 Claude Pinoteau	2ad
 Claude Piquemal	3E
-Claude Piron	2Wěǵ
+Claude Piron	2Wě
 Claude Pithoys	3f
 Claude Platt	3E
 Claude Plessier	3p
@@ -1568,7 +1567,7 @@ Claude Quéry	3EFǢ
 Claude Quétel	3ě
 Claude Quillateau	3Ws
 Claude Quillet	3W
-Claude Quittet	3EFǢǭ
+Claude Quittet	3EFǢ
 Claude Quivoron	3c
 Claude Rabant	3f
 Claude Rabuel	3ct
@@ -1595,7 +1594,7 @@ Claude Reeds	3EĪ
 Claude Régnier	3ě
 Claude Reichler	3ě
 Claude Reignier Conder	3Qc
-Claude Reiter	3EFǭ
+Claude Reiter	3EF
 Claude Rémusat	3p
 Claude Rémy	3E
 Claude Renard	3W
@@ -1803,7 +1802,7 @@ Claude Thielley	3p
 Claude Thiénon	3p
 Claude Thierry Mbouck	3aǴ
 Claude Thomas	1EĮ
-Alexis Jordan|Claude Thomas Alexis Jordan	1ENacmyǲǷ
+Alexis Jordan|Claude Thomas Alexis Jordan	1ENacmyǷ
 Claude Thomassin	3W
 Claude Thomas Stanfield Moore	3p
 Claude Thornhill	3hmĀĨ
@@ -1836,7 +1835,7 @@ Claudette Feuillette	3E
 Claudette Fleur Mendela Bediebe	3a
 Claudette Herbster-Josland	3E
 Claudette Johnson	3p
-Claudette Lali	3aǴ
+Claudette Lali	3a
 Claudette Maillé	3a
 Claudette Masdammer	3E
 Claudette Mink	3a
@@ -1861,7 +1860,7 @@ Claude Vamur	3mĀ
 Claude van de Berge	3W
 Claude van der Straaten	3E
 Claudevane Moreira Leite	3ĳ
-Claude Vanony	3mǳ
+Claude Vanony	3m
 Claude Vanstenagen	3EP
 Claude van 't Veer-Menneret	3c
 Claude Varèze	3W

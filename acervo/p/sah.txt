@@ -5,13 +5,13 @@ Sahabaz Ahmed	3E
 Şahabettin Bayav	3EF
 Sahabi Astarabadi	3Wǵ
 Sahabi Bakasso	3c
-Sahab Qazalbash	3Waǵ
+Sahab Qazalbash	3Wa
 Sahachiro Hata	3cyĔ
 Sahadat Hossain	3E
 Sahadeva Sahoo	3W
 Sahadev Sahoo	3W
 Sahag Odabashian	3ė
-Sahaidak	3ȇ
+Sahaidak	3Ȅ
 Sahaij Sekhon	3EK
 Sahaj	3m
 Sahajak Boonthanakit	3a
@@ -32,11 +32,11 @@ Sahak Khachatryan	3cy
 Sahak Manvelyan	3Wr
 Sahak Parparyan	3EU
 Sahak Sahakyan	3ms
-Sahal	3ȇ
-Sahal Abdul Samad	3EFǯ
+Sahal	3Ȅ
+Sahal Abdul Samad	3EF
 Şahali Kurt	3Eǰ
 Sahal Zaman	3a
-Sahameddin Mirfakhraei	3EFǬǭ
+Sahameddin Mirfakhraei	3EFǬ
 Şahamettin Kuzucular	3W
 Sahana Bajpaie	3m
 Sahana Bajracharya	3Ǵ
@@ -58,7 +58,7 @@ Sahan-Kalle	3W
 Şahan Musin	3a
 Sahan Nanayakkare	3E
 Şahanə Nəzərova	3E
-Sahanovich	3ȇ
+Sahanovich	3Ȅ
 Sahan Palihakkara	3E
 Sahan Peiris	3E
 Sahan Ranwala	3a
@@ -86,7 +86,7 @@ Sahara Longe	3p
 Sahar Alony	3EN
 Sahara Lotti	3d
 Sahar Ansari	3Wǵ
-Sahara Simon	3mǴ
+Sahara Simon	3m
 Sahar Aslam	3E
 Sahara Smith	3m
 Sahara Sunday Spain	3Wǵ
@@ -112,7 +112,7 @@ Sahar El Mougy	3W
 Sahar El-Sayegh	3a
 Saharet	3a
 Sahar Fawzi	3a
-Sahar Ghoreishi|Sahar Qoreishi	3aǴ
+Sahar Ghoreishi|Sahar Qoreishi	3a
 Sahar Goldoost	3a
 Sahar Hamdy	3a
 Sahar Hamza	3W
@@ -159,7 +159,7 @@ Sahar Z	3Dm
 Sahar Zakaria	3a
 Sahar Zaman	3EFj
 Sahar Zohouri	3E
-Sahashi	3ȃ
+Sahashi	3Ȁ
 Sahati Suharto	3cl
 Sahat Muradovich Shammakov|Sakhat M. Shammakov	3cy
 Sahatsawat Arsachana	3EFǬ
@@ -176,7 +176,7 @@ Sahba Sharafati	3a
 Şahbender Korkmaz	3W
 Sahbi Chtioui	3s
 Şahcihan Davudi	3m
-Saheb Al-Abdullah	3EFǬǯ
+Saheb Al-Abdullah	3EFǬ
 Saheb Bhattacharya	3a
 Saheb Chatterjee	3a
 Saheb Ramrao Khandare	3W
@@ -196,7 +196,7 @@ Sahele Degago	3m
 Saheli Rochana Gamage	3m
 Sahelislassie Bekele	3E
 Sahel Reiser	3E
-Sahel Rosa	3adǴ
+Sahel Rosa	3ad
 Sahera	3a
 Sahera Dirbas	3W
 Saher Al-Soraihi	3EFǬ
@@ -207,18 +207,18 @@ Sahg	35m
 Sahher Bambba	3a
 Sahiba Afzal	3a
 Sahiba Ahmedova	3Om
-Sahib Abbas Hassan	3EFǬǮ
+Sahib Abbas Hassan	3EFǬ
 Sahibə Qafarova|Sahiba Gafarova	3clǽ
-Sahibah	3Ȍ
+Sahibah	3ȉ
 Sahib Ahmadov	3c
 Sahib Akbarov	3c
 Sahib Bağırov	3EU
 Sahib Bir Singh	3E
 Sahibdin	3p
-Sahib ibn Abbad	3Wǵ
+Sahib ibn Abbad	3W
 Sahib Ibrahimli	3W
 Sahib Khalil Ibrahim	3W
-Sahib Khazal	3CEFǬǭ
+Sahib Khazal	3CEFǬ
 Sahib Əliyev	3c
 Sahib Musayev	3c
 Sahib Pashazade	3hm
@@ -235,10 +235,10 @@ Sahid Kargbo	3E
 Sahid Kasim	3EK
 Sahid Xerfan	3ĳ
 Ṣaḥīfa Bānū	3p
-Șahighian	3ȇ
+Șahighian	3Ȅ
 Şahika Ercümen	3EN
 Sahika Inal	3cl
-Şahika Koldemir	3aǴ
+Şahika Koldemir	3a
 Şahika Tekand	3ad
 Sahila Chadha	3a
 Sahila Hisyam	3a
@@ -270,7 +270,7 @@ Sahil Uppal	3a
 Sahil Vaid	3a
 Sahily Álvarez	3E
 Sahily Diago	3E
-Şahimärdän Käşşafetdin	3Wǵ
+Şahimärdän Käşşafetdin	3W
 Sahim Hasan	3E
 Sahim Omar Kalifa	3d
 Sahim Saleh Mehdi	3Eī
@@ -280,7 +280,7 @@ Sahim Saleh Mehdi	3Eī
 Sahina Sikder Banasree	3a
 Şahin Atamov	3E
 Sahin Avci	3a
-Şahin Aygüneş	3EFǣǮ
+Şahin Aygüneş	3EFǣ
 Şahin Çandır	3W
 Şahin Çelik	3a
 Şahin Çetinkaya	3a
@@ -306,13 +306,13 @@ Sahin Kaygun	3d
 Şahin Özyüksel	3s
 Şahin Şafakoğlu	3EF
 Şahin Şenoduncu	3Eī
-Şahin Şerifoğulları	3Eǰ
+Şahin Şerifoğulları	3E
 Şahin Səfərov	3c
 Şahinur Mostafin	3W
 Şahin Yakut	3EU
 Şahin Yenişehirlioğlu	3a
 Sahip Molla	3W
-Sahir	3Ȍ
+Sahir	3ȉ
 Sahira Anjani	3a
 Sahira Kazmi	3a
 Sahir Ali Bagga	3m
@@ -337,18 +337,18 @@ Sahit Prizreni	3E
 Şahit Zahretdinef	3EĬ
 Şahkulu	3W
 Shāh Qūlī|Şahkulu	3Wp
-Sahkur	3ȇ
+Sahkur	3Ȅ
 Sahl al-Tustari	2c
 Şahlar Quliyev	3Om
 Sahl ben Matzliah	3W
 Sahlene|Anna Sahlene	2am
 Sahlen Field	3EĮ
-Sahler	3Ȃ
+Sahler	3ǿ
 Sahle Sellassie	3W
 Sahle-Work Zewde	1Ǻ
 Sahl ibn Bishr	3WctĔ
 Sahl ibn Harun	3Wǵ
-Sahlin	3ȉ
+Sahlin	3Ȇ
 Sahl Swarz	3s
 Sahmali Kurdoglu	3m
 Shahmar Alakbarov|Şahmar Alekberov	3ad
@@ -361,7 +361,7 @@ Sahmkou Camara	3EFǪ
 Şahnaz Çakıralp	3a
 Şahnaz Əhməd qızı Əhmədova	3cl
 Sahnaz Sahbazova	3c
-Sahndra Fon Dufe	3aǴ
+Sahndra Fon Dufe	3a
 Sahnie	3m
 Sahnoune Gouda	3EF
 Saho Aono	33am
@@ -397,9 +397,9 @@ Sahr Ngaujah	3a
 Sahroni	3EFǬ
 Sahronizam Noor	3a
 Sahr Senesie	3EFǜǣǪ
-Sahrul Gunawan	3amǴ
+Sahrul Gunawan	3am
 Şahsenem Bacı	3Wm
-Sahu Mewalal	3CEFǬǮ
+Sahu Mewalal	3CEFǬ
 Sah-u-Ra Brown	3EK
 Sahuré	2ǻ
 S. A. Hussain	3cy

@@ -3,13 +3,13 @@ Daad Kajo	3W
 Daaf Drok	3CEFǩǮ
 Daagh Dehlvi	3Wǵ
 Daai Yuk	3E
-Daalderop	3ȉ
-Daalen	3ȉ
-Daam	3Ȃȉȏ
-Daamen	3Ȃȉ
+Daalderop	3Ȇ
+Daalen	3Ȇ
+Daam	3ǿȆȌ
+Daamen	3ǿȆ
 Daam Fockema	3W
-Daam Foulon	3EFǭ
-Daams	3Ȃȉ
+Daam Foulon	3EF
+Daams	3ǿȆ
 Daan	36m
 Daan Admiraal	3hm
 Daan Aria	3m
@@ -56,7 +56,7 @@ Daan Gelling	3E
 D'angelo Huisden|Dâ€™angelo Huisden	3Eī
 Daan Goossens	3EK
 Daan Heerma van Voss	3Wě
-Daan Heymans	3EFǯ
+Daan Heymans	3EF
 Daan Hoeks	3EĬ
 Daan Hoeksema	3WĴ
 Daan Hoeyberghs	3EĬ
@@ -64,7 +64,7 @@ Daan Holst	3EĬ
 Daan Hoole	3EĬ
 Daan Hugaert	3a
 Daan Huiskamp	3EFgǩ
-Daan Huisman	3EFǩǯ
+Daan Huisman	3EFǩ
 Daan Huizing	3Eĭ
 Daan Human	3E
 Daan Ibrahim	3EFǩ
@@ -76,7 +76,7 @@ Daan Junior	3m
 Daan Kagchelland	3E
 Daan Kenis	3EG
 Daan Kleijn	3mu
-Daan Klinkenberg	3EFǩǭ
+Daan Klinkenberg	3EFǩ
 Daan Klomp	3EFǩ
 Daan Kneppers	3Eī
 Daan Koens	3mp
@@ -103,8 +103,8 @@ Daan Rienstra	3EFǩ
 Daan Roosegaarde	3crs
 Daan Roovers	3f
 Daan Rosenmuller	3EK
-Daan Rots	3EFǩǮ
-Daan Schrijvers	3EFǩǭ
+Daan Rots	3EFǩ
+Daan Schrijvers	3EFǩ
 Daan Schuurmans	3am
 Daan Sliepen	3E
 Daan Smith	3EFǩ

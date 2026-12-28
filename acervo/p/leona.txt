@@ -73,7 +73,7 @@ Léon Alexandre Gustave Lejeal|Gustave Lejeal	3ě
 Léon Alfred Victor Flot	3cy
 Léon Algazi	3m
 Leona Lishoy	3a
-Big Van Vader|Leon Allen White	2EaĪǰǶ
+Big Van Vader|Leon Allen White	2EaĪǰ
 Léon Alpsteg	3EFǢ
 Leona Machálková	3am
 Leona Maguire	3Eĭ
@@ -109,8 +109,8 @@ Leona Popović	3E
 Leona Powers	3a
 Leona Preuß	3m
 Leona Radnor	3a
-Leonard	2WmĮȂȆȍȏ
-Leonarda	3ȍȏ
+Leonard	2WmĮǿȃȊȌ
+Leonarda	3ȊȌ
 Leonarda Andric	3E
 Leonarda Balog	3EFj
 Leonard Abbott|Leonard D. Abbott	3W
@@ -120,7 +120,7 @@ Leonarda Brushteyn	3m
 Leonard Abuzarov	3p
 Leonarda Čermak	3p
 Leonard Acquah	3EFǪ
-Leonard Adamov	3CEFǮ
+Leonard Adamov	3CEF
 Leonard Adleman	2ctĞǽ
 Léonard Adolphe Rivet	3s
 Leonarda Estrella Laureano	3p
@@ -185,7 +185,7 @@ Léonard Baraka	3EFǪ
 Leonard Barden	3EX
 Leonard Barr	3aǶ
 Leonard Barron	3cy
-Leonard Barry	1EFǥǮ
+Leonard Barry	1EFǥ
 Leonard Barsoton	3Eī
 Leonard Baskin	3Wps
 Leonard Bastian	3E
@@ -353,12 +353,12 @@ Leonard Dowell	3CEF
 Leonard Drake	3EK
 Leonard D. Tuthill	3cy
 Leonard Dubkin	3c
-Leonard Dudan	3Wǵ
+Leonard Dudan	3W
 Leonard Dudman	3EF
 Leonard Duhl	3Ĕ
 Leonard Duke	3E
 Léonard Dumoulin	3EU
-Léonard Duphot|Mathurin-Léonard Duphot	3Wĝǵ
+Léonard Duphot|Mathurin-Léonard Duphot	3Wĝ
 Leonard Dupont	3c
 Léonard Dusillet	3W
 Léonard Dutz	3E
@@ -386,7 +386,7 @@ Leonard Ernest Bayliss	3cy
 Leonard Eron	3ě
 Leonard Erskine Hill	3cyĔ
 Leonard Essakia|Leonard Esakia	3ad
-Leonardescu	3ȇ
+Leonardescu	3Ȅ
 Leonard Eto	3m
 Leonard Eugene Dickson	2Wctǽ
 Leonard Everett Fisher	3WpĴ
@@ -395,7 +395,7 @@ Leonard Falcone	3hm
 Leonard Farlinger	3d
 Leonard Feather	3mĀĨ
 Leonard Fedi	3EF
-Leonard Feeney	3Wmǵ
+Leonard Feeney	3Wm
 Leonard Fell	3W
 Leonard Fenton	3ap
 Leonard Fuller|Leonard F. Fuller	3c
@@ -432,7 +432,7 @@ Leonard F. Wing	3ĝ
 Leonard Gale	3c
 Léonard Gallois	3ě
 Leonard Garcia	1EM
-Leonard Gardner	3WaǶ
+Leonard Gardner	3Wa
 Leonard Garrett	3EFǖ
 Leonard Gascoigne Berry	3c
 Leonard Gaskin	3mĀ
@@ -531,7 +531,7 @@ Leonard Horridge	3E
 Leonard Howard	1EW
 Leonard Howard Loyd Irby|Howard Irby	3cy
 Leonard Howe	3Eī
-Leonard Howell	3EFǥǭ
+Leonard Howell	3EFǥ
 Leonard H. Rome	3cy
 Leonard H. Stringfield	3W
 Leonard Hubert Stickland	3cy
@@ -544,7 +544,7 @@ Leonard H. Wheeler	3c
 Leonard H. Wilder	3p
 Leonard Hylary Shebeski	3cy
 Leonard Hyman Soicher	3ct
-Leonardi	3ȁ
+Leonardi	3Ǿ
 Leonardi Giampiero	3E
 Léonard III Limosin	3p
 Léonard II Limosin	3p
@@ -653,7 +653,7 @@ Leonard Lebow	3m
 Léonard Le Cloarec	3m
 Leonard Lee	1m
 Leonard Lehrman	3hm
-Leonard Leisching	3EFUǪǭ
+Leonard Leisching	3EFUǪ
 Leonard León	1m
 Leonard Leonardovich Dekaprelevich	3cy
 Leonard Lerman	3cy
@@ -772,15 +772,15 @@ Leonard N. Fowles	3Whm
 Leonard Ngenge	3EF
 Leonard Ngoma	3EN
 Leonard Nienhuis	3EFgǩ
-Leonard Nimoy	1Wdmǵ
+Leonard Nimoy	1Wdm
 Leonard Nitz	3EĬ
 Leonard Nolens	3Wǵ
 Leonard Noon	3cy
 Leonard Nowell Mansell Newell	3W
 Léonard Nséké	3CEFǪ
 Léonard Nuytens	3ES
-Leonardo	2EaĒȁ
-Leonardo Abálsamo	3EFĦǮ
+Leonardo	2EaĒǾ
+Leonardo Abálsamo	3EFĦ
 Leonardo Abelenda	3EFǨ
 Leonardo Abrahão	3AE
 Leonardo Acori	3CEFǝǤ
@@ -794,7 +794,7 @@ Leonardo Aguilar	3EFmǫ
 Leonard Oakley	3E
 Leonardo Alberto González	1CEFǫ
 Leonardo Alcolea	3EU
-Leonardo Aleixa da Costa	3BEǮ
+Leonardo Aleixa da Costa	3BE
 Leonardo Alenza y Nieto|Leonardo Alenza	3p
 Leonardo Alishan	3Wǵ
 Leonardo Almeida	1EFǧ
@@ -806,7 +806,7 @@ Leonardo Álvarez Piñones	3EF
 Leonardo A. Malagón-Aldana	3cy
 Leonardo Amuedo	3mu
 Leonardo Pimenta|Leonardo André Pimenta Faria	3BEǞ
-Leonardo Iglesias|Leonardo Andrés Iglesias	3EFĦǮ
+Leonardo Iglesias|Leonardo Andrés Iglesias	3EFĦ
 Leonardo Ansaloni	3EK
 Léonardo Antonio	1BEd
 Leonardo Antonio Olivieri|Leonardo Oliviero	3p
@@ -860,17 +860,16 @@ Leonardo Bellini	3p
 Leonardo Bello	3W
 Leonardo Benedetti	3EFǤ
 Leonardo Benedith	3EFǫ
-Naldinho|Leonardo Benedito da Silva	3BEFǣǮ
 Leonardo Benevolo	3Wrě
 Leonardo Benítez	3E
 Leonardo Benvenuti	3a
 Leonardo Bercovici	3d
 Leonardo Bernadotte|Lennart Bernadotte	2W
 Leonardo Bertagnolli	3EĬ
-Leonardo Bertone	3EFǯ
+Leonardo Bertone	3EF
 Leonardo Bevilacqua	3EFĦ
 Leonardo Bia	3EFǤ
-Leonardo Biagini	3EFĦǛǮ
+Leonardo Biagini	3EFĦǛ
 Leonardo Bianchi	3EFĔǤ
 Leonardo Binchi	3EFǤ
 Leonardo Biral	3cy
@@ -924,7 +923,7 @@ Leonardo Candellone	3EFǤ
 Leonardo Candi	3EK
 Leonardo Candiani	3E
 Leonardo Cano	3W
-Leonardo Capezzi	3EFǤǯ
+Leonardo Capezzi	3EFǤ
 Leonardo Caponi	3W
 Leonardo Capotosti	3Eī
 Leonardo Capradossi	3cy
@@ -970,7 +969,7 @@ Leonardo Coen	3W
 Leonardo Cohielo	3BE
 Leonardo Coimbra	3f
 Leonardo Colafelice	3mĨ
-Leonardo Colella	3ĠġǒǮ
+Leonardo Colella	3Ġġǒ
 Leonardo Colli	3EV
 Leonardo Colmenares	3EFǫ
 Leonardo Colombati	3W
@@ -1008,7 +1007,7 @@ Leonardo D. Amarilla	3cy
 Leonardo Damian Bruzzese	3EU
 Leonardo Daniel	1ad
 Leonardo Daniel Franco	1EFǫǬ
-Leonardo Daniel Rivas|Leonardo Rivas	3EFǫǭ
+Leonardo Daniel Rivas|Leonardo Rivas	3EFǫ
 Leonardo Dantas Silva	3wěĲ
 Leonardo Dantés	3adm
 Leonardo Grazia|Leonardo da Pistoia	3pǼ
@@ -1016,8 +1015,8 @@ Leonardo Dapporto	3cy
 Leonardo da Roma	3p
 Leonardo Da Silva	1BE
 Leonardo Da Silva Costa	3BE
-Leonardo da Silva Gomes|Léo Gomes	3BEǯ
-Leonardo da Silva Lopes	3EFǧǯ
+Leonardo da Silva Gomes|Léo Gomes	3BE
+Leonardo da Silva Lopes	3EFǧ
 Leonardo da Silva Rocha|Léo Rocha	3ǯ
 Leonardo da Silva Vieira	3BEgĢ
 Leonardo Dati	3Wǵ
@@ -1034,7 +1033,7 @@ Leonardo De Faveri	3EF
 Leonardo de Ferrari	3p
 Leonardo de Figueroa	3r
 Leonardo Dei Tos	3Eī
-Leonardo de Jesus Geraldo	3BEǊǭ
+Leonardo de Jesus Geraldo	3BEǊ
 Leonardo De Jesus Perez Juarez	3E
 Leonardo del Cristo Ramírez Rodríguez	3EFǦ
 Leonardo Delfino	3EFsĦǘ
@@ -1051,7 +1050,7 @@ Leonardo De Lucca	3CEFīǨ
 Leonardo Delvalle	3EFǫ
 Leonardo Del Vecchio	3Ğ
 Leonardo de Mango	3p
-Leonardo de Martino	3Wǵ
+Leonardo de Martino	3W
 Leonardo de Matos Cruz	3ğǈǯ
 Leonardo de Melo Carneiro	3cy
 Leonardo Demétrio	3K
@@ -1078,7 +1077,7 @@ Leonardo Di Cesare	3dp
 Leonardo Di Cosmo	3EFǤ
 Leonardo Di Costanzo	3d
 Leonardo Diebold	3EK
-Leonardo Di Lorenzo	1EFĦǯ
+Leonardo Di Lorenzo	1EFĦ
 Leonardo Di Marco	1EV
 Leonardo D'Imporzano	3EN
 Leonardo Di Pacce dos Santos	3AEK
@@ -1092,7 +1091,7 @@ Leonardo Donaggio	3E
 Leonardo Dorotea	3c
 Leonardo dos Santos	1AEV
 Leonardo dos Santos Gedraite	3cy
-Leonardo dos Santos Lima	3BEǮ
+Leonardo dos Santos Lima	3BE
 Leonardo dos Santos Silva	3BEğ
 Leonardo Drew	3ps
 Leonardo Drugovich	3BCEǫ
@@ -1124,13 +1123,13 @@ Leonardo Favio	2adm
 Leonardo Fea	3Qcpy
 Leonardo Fedrigo	3EĬ
 Leonardo Fernandes Moreira	3ĳ
-Leonardo Fernández	1CEFgĦǨǫǮǯ
+Leonardo Fernández	1CEFgĦǨǫ
 Leonardo Fernández Campos	3Wm
 Leonardo Fernández González	1p
 Leonardo Ferreira	1BEǟ
-Leonardo Ferreira da Silva	3BEǮ
+Leonardo Ferreira da Silva	3BE
 Leonardo Ferreira Marques	3ĳ
-Leonardo Ferrel	3CEFǫǮ
+Leonardo Ferrel	3CEFǫ
 Leonardo Ferreyra	3EFĦ
 Leonardo Fiaschi	3m
 Leonardo Fibonacci|Fibonacci	1ct
@@ -1176,15 +1175,15 @@ Leonardo Gennari	3r
 Leonardo Genoni	3E
 Leonardo Ghiraldini	3E
 Leonardo Gigli	3Ĕ
-Leonardo Gil	1EFĦǫǯ
+Leonardo Gil	1EFĦǫ
 Leonardo Giordani	3EĬ
 Leonardo Giorlando	3EĬ
 Leonardo Giuliano	3d
 Leonardo Giustiniani|Leonardo Giustinian	3mǼ
-Leonardo Godoy	3EFĦǭ
+Leonardo Godoy	3EFĦ
 Leonardo Gogna	3EFĦ
 Leonardo Gomes	1A
-Leonardo Gonçalves Silva	3ğǈǌǟǮ
+Leonardo Gonçalves Silva	3ğǈǌǟ
 Leonardo Gontero	3E
 Leonardo González	1EFǫ
 Leonardo Gori	3W
@@ -1220,10 +1219,10 @@ Leonardo Iriarte	3EFǫ
 Leonardo Isaula	3CEFǫ
 Leonardo Ivkić	3EF
 Leonardo Jacon Oliveira	3AEK
-Leonardo Jara	3EFĦǯ
+Leonardo Jara	3EFĦ
 Leonardo Jaramillo	3p
 Leonardo Jimenez	1E
-Leonardo José Aparecido Moura	3BEģǈǭ
+Leonardo José Aparecido Moura	3BEģǈ
 Leonardo Jović	3E
 Leonardo Julien	1E
 Leonardo Julio Capuz	3s
@@ -1269,7 +1268,7 @@ Leonardo Lopez Linares	3m
 Leonardo López Luján	3cě
 Leonardo Lorandi	3EP
 Leonardo Loria	3EFgǤ
-Leo|Leonardo Lourenço Bastos	1FamĒġģįǞǭȁȂȄȇȏ
+Leo|Leonardo Lourenço Bastos	1FamĒġģįǞǭǾǿȁȄȌ
 Leonardo Lozano	3m
 Leonardo Lucchi	3s
 Leonardo Lugli	3EV
@@ -1286,7 +1285,7 @@ Leonardo Macedo	3AEN
 Leonardo Machado	3ı
 Leonardo Mackenzie	3E
 Leonardo Mackey	3a
-Leonardo Madelón	3CEFĦǯ
+Leonardo Madelón	3CEFĦ
 Leonardo Maekawa Moreno	3E
 Leonardo Mafra	3AEM
 Leonardo Magalhães Cruz	3cky
@@ -1301,10 +1300,10 @@ Leonardo Manir Feitosa	3cky
 Leonardo Manrique Castañeda	3c
 Leonardo Manta	3ET
 Leonardo Mantelli	3E
-Leonardo Manzi	3CģǊǮ
+Leonardo Manzi	3CģǊ
 Leonardo Marchi	3EFĦ
 Leonardo Marchiori	3EĬ
-Leonardo Marcos	1Wǵ
+Leonardo Marcos	1W
 Leonardo Maria Lonfernini	3ĝ
 Leonardo Marianelli	3cy
 Leonardo Marin	3E
@@ -1343,12 +1342,12 @@ Leonardo Menjívar	3EFǫ
 Leonardo Michelotti	3EN
 Leonardo Mifflin	3EFǫ
 Leonardo Miggiorin	3ı
-Leonardo Migliónico	3EFǨǭ
+Leonardo Migliónico	3EFǨ
 Leonardo Mina Polo	3EFǫ
-Leonardo Miramar Rocha|Leonardo Rocha	3EFǧǮ
+Leonardo Miramar Rocha|Leonardo Rocha	3EFǧ
 Leonardo Mirano	3s
 Leonardo Moledo	3Wcft
-Leonardo Monje	3EFĦǫǮ
+Leonardo Monje	3EFĦǫ
 Leonardo Montagna	3W
 Leonardo Monteiro	3mĳ
 Leonardo Monteleone	3EV
@@ -1359,7 +1358,7 @@ Leonardo Morales|Leonardo Morales y Pedroso	2CEFprĦǫ
 Leonardo Moratta da Fonseca	3BEĠ
 Leonardo Moreira	2EFǬǮ
 Leonardo Moreira Morais	3BEğǊǟ
-Leonardo Morosini	3EFǗǤǯ
+Leonardo Morosini	3EFǗǤ
 Leonardo Morsut	3EV
 Leonardo Moser	3EĬ
 Leonardo Mosquea	3EU
@@ -1369,14 +1368,14 @@ Leonardo Moura Vilela	3ĳ
 Leonardo Mourglia	3Eǲ
 Leonardo Moyúa Alzaga	3mĨ
 Leonardo Muchacho	3BE
-Leonardo Murialdo	3ėǹ
+Leonardo Murialdo	3ė
 Leonardo M. Versieux	3cy
 Leonardo Nam	3a
 Leonardo Narváez	3EĬ
 Leonardo Nascimento Lopes de Souza	3ģǮ
 Leonardo Natale	3EĬ
 Leonardo Navacchio	3BEgĢ
-Leonardo Navarro	3EFǫǬǮ
+Leonardo Navarro	3EFǫǬ
 Leonardo Nazareno	3EFǫ
 Leonardo Negrete	3cy
 Leonardo Neiva	3BCE
@@ -1412,7 +1411,7 @@ Leonardo Pandolfo	3Ĕ
 Leonardo Paniagua	3m
 Leonardo Parisi	3EV
 Leonardo Pascoal	3ěĳ
-Leonardo Passos Alves	3BEǮ
+Leonardo Passos Alves	3BE
 Leonardo Paterna Baldizzi	3r
 Leonardo Patrignani	3Wam
 Leonardo Patti	3EV
@@ -1466,8 +1465,8 @@ Leonardo Quirini	3Wǵ
 Leonardo Quisumbing	3W
 Leonardo Radicchi	3m
 Leonardo Ramírez	1EF
-Leonardo Ramos	1CEFmuĦħķǘǨǮǯ
-Leonardo Ramos dos Santos	3BEǮ
+Leonardo Ramos	1CEFmuĦħķǘǨǮ
+Leonardo Ramos dos Santos	3BE
 Leonardo Ramos Seixas Guimarães	3cky
 Leonardo Raúl Villa	3EFĦ
 Leonardo Rayo	3CEFgǫ
@@ -1475,12 +1474,12 @@ Leonardo Razzetto	3EV
 Leonard Orban	2ě
 Leonardo Re	3d
 Leonardo Reale	3EWn
-Léo Realpe|Leonardo Realpe	3EFǫǭ
+Léo Realpe|Leonardo Realpe	3EFǫ
 Leonardo Re Cecconi	3Dm
 Léo Ortiz|Leonardo Rech Ortiz	3ğǊǟ
 Leonardo Reginatto	3AEĮ
 Leonardo Rêgo	3ĳ
-Leonardo Renan Simões de Lacerda	3BEġǉǋǭ
+Leonardo Renan Simões de Lacerda	3BEġǉǋ
 Leonardo Reti	3s
 Leonardo Rey Colaço de Castro Freire	3r
 Leonardo Ribeiro Albuquerque	3ĳ
@@ -1547,7 +1546,7 @@ Leonardo Sconzani	3p
 Leonardo Scuderi	3cy
 Leonardo Selbach	3AE
 Leonardo Semião Granado	3BE
-Leonardo Semplici	3CEFǤǭ
+Leonardo Semplici	3CEFǤ
 Leonardo Senatore	3E
 Leonardo Sepulveda	3EFǫǬ
 Leonardo Sequeira	3EFĦ
@@ -1574,7 +1573,7 @@ Leonardo Squadrone	3EFĦ
 Leonardo Suárez|Leo Suárez	3EFĦǘ
 Leonardo Sullivan	3m
 Leonardo Surro	3EFǝǤ
-Leonardo Talamonti	3EFĦǘǝǭ
+Leonardo Talamonti	3EFĦǘǝ
 Leonardo Tarantini	3W
 Leonardo Targa	3Ĕ
 Leonardo Taurino	3EFǤ
@@ -1598,7 +1597,7 @@ Leonardo Uehara	3EFǫ
 Leonardo Ulloa	2EFĦǮ
 Leonardo Urgelles	3EĮ
 Leonard Outram	3Wa
-Leonardo Vaca	3EFǫǮ
+Leonardo Vaca	3EFǫ
 Leonardo Vairo	3f
 Leonardo Valdés Orellana	3cy
 Leonardo Valdés Romero	3EX
@@ -1639,7 +1638,7 @@ Leonardo Voci	3p
 Leonardo VoniÄ‡|Leonardo Vonić	3EF
 Leonardo Wadel	3W
 Leonardo Wiernes	3EV
-Leonard Owusu	3EFǪǯ
+Leonard Owusu	3EFǪ
 Leonardo Ximenes	3ct
 Leonardo Yánez	3EFǫ
 Leonardo Yáñez Romo	3m
@@ -1649,7 +1648,7 @@ Leonardo Zamora	3CEFgǫ
 Leonardo Zamora Vieira	3E
 Leonardo Zamudio	3EF
 Leonardo Zanassi	3EK
-Leonardo Zanier	3Wǵ
+Leonardo Zanier	3W
 Leonardo Zanotti	3EĬ
 Leonardo Zappavigna	3EU
 Leonardo Zaragoza	3EFĦ
@@ -1884,11 +1883,11 @@ Leonard Tupamahu	3EFǬ
 Leonard Turczynowicz	3a
 Leonard Turkowski	3W
 Leonard Turzhansky	3p
-Leonard Typpö	3Wmǵ
+Leonard Typpö	3Wm
 Leonard Uhr	3c
 Leonard Ulysses Hibbard	3c
 Leonardus Nardus|Leo Nardus	3EXp
-Leonardus	3ȏ
+Leonardus	3Ȍ
 Leonardus Alphonse Arture Laudij	3f
 Leonardus Benjamin Moerdani	3ĝ
 Leo K. Zeldenrust|Leonardus Coenraad Zeldenrust	3p
@@ -1974,7 +1973,7 @@ Leonard W. Seymour	3cy
 Leonard Wu	1a
 Leonard Wübbena	3s
 Leonard Wyburd	3p
-Leonardy	3Ȃ
+Leonardy	3ǿ
 Leonard Yablonsky	3c
 Leonard Zablow	3cy
 Leonard Zajączkowski	3d
@@ -2024,7 +2023,7 @@ Leon Ashley	3m
 Leona Siebenschön	3W
 Leonas Jasinskas	3c
 Leonas Jezerskas	3cy
-Leonas Juozapaitis	3EFKǯ
+Leonas Juozapaitis	3EFK
 Leonas Katinas	3p
 Leonas Kaulinis	3hm
 Leonas Kiauleikis	3W
@@ -2070,7 +2069,7 @@ Léon Lhermitte|Léon Augustin Lhermitte	3p
 Leon Aurdal	3p
 Léon Autonne	3ct
 Leon Avdullahu	3EF
-Leonavičius	3ȇ
+Leonavičius	3Ȅ
 Leo Navratil	3WĔǵ
 Léon Avrillaud	3EĬ
 Leona Walton Neblett	3m

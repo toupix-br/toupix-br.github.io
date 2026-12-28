@@ -13,7 +13,7 @@ Sam Maggs	3W
 Sam Magill	3E
 Sam Magri	3EFǥ
 Sam Maguire	3E
-Sam Mahmoudi	3Wǵ
+Sam Mahmoudi	3W
 Sam Mahon	3Ws
 Samma Ibrahim	3a
 Sam Maisonobe	3EĬ
@@ -26,7 +26,7 @@ Sam Malsom	3EF
 Sam Manacsa	3d
 Sam Mandel	3a
 Sam Manekshaw	2ǽ
-Sam Mangubat	3mǲ
+Sam Mangubat	3m
 Sam Mangwana	3m
 Sammani Abdullahi	3ct
 Sam Manicom	3Q
@@ -40,8 +40,8 @@ Sam Manuel	1EĪ
 Sam Manzanza	3m
 Sam Maple	3E
 Sam Marata	3EK
-Sammarchi	3ȁ
-Sammarco	3ȁ
+Sammarchi	3Ǿ
+Sammarco	3Ǿ
 Sam Margolis	3m
 Sammaria Simanjuntak	3d
 Sam Marin	3a
@@ -53,7 +53,7 @@ Sam Marshall	1E
 Sam Marsonek	3EĮ
 Sam Martin	1EPmĪ
 Sam Martindale	3E
-Sammartino	3ȁ
+Sammartino	3Ǿ
 Samm-Art Williams	3Wa
 Sam Marx	3a
 Sam Masich	3m
@@ -70,7 +70,7 @@ Sam Matlock	3m
 Sam Matthews	3EF
 Sam Mattis	3E
 Sam Maunder	3E
-Sammauro	3ȁ
+Sammauro	3Ǿ
 Sam Maxwell	3EU
 Sam Mayer	3EPĮ
 Sam Mayes	3E
@@ -92,7 +92,7 @@ Sam McCandlish	3c
 Sam McCappin	3EF
 Sam McCartan	3E
 Sam McCarthy	3am
-Sam McClelland	3EFǭ
+Sam McClelland	3EF
 Sam McClements	3EP
 Sam McConnell	3EĮ
 Sam McCord	3EĪ
@@ -137,13 +137,13 @@ Sam Meikle	3Wad
 Sam Mejías	3EĮ
 Sam Melberg|Sam Thorolf Tjønn Melberg	3E
 Sam Mele	3EĮ
-Sammelselg	3ȇ
+Sammelselg	3Ȅ
 Sam Melville	3a
 Sam Mendes	1dĞ
 Sam Menegola	3E
 Sam Mennenga	3EK
 Sam Menning	3a
-Sammer	3Ȃ
+Sammer	3ǿ
 Sam Meredith	3EF
 Sam Merrill	3EK
 Sam Merriman	3EĪ
@@ -153,7 +153,7 @@ Sam Messam	3EFǬ
 Sam Messenheimer	3m
 Sam Messer	3dp
 Sam Meston	3E
-Sammet	3Ȃ
+Sammet	3ǿ
 Sam Mewis	2CEFjǬǯ
 Sam Meza	3EFjǬ
 Sam Mfula Mwape	3Eī
@@ -190,7 +190,7 @@ Sammi Kane Kraft	3EaĮǷ
 Sammi Kao	3m
 Sammika Ruwan	3E
 Sam Mikulak	3E
-Sam Milby	3amǴ
+Sam Milby	3am
 Sam Militello	3EĮ
 Sam Millar	3W
 Sam Miller	1EKWadǳ
@@ -208,7 +208,7 @@ Sammi Smith	3m
 Sammis Reyes	3EKĪ
 Sam Mitchell	1EKmu
 Sam Mitchinson	3EFǬ
-Sämmler	3Ȃ
+Sämmler	3ǿ
 Samm Levine	2aǶ
 Sam M. Lewis	1Wm
 Sam Moa	3E
@@ -220,9 +220,9 @@ Sammo Hung	2ad
 Sam Moli	3E
 Sam Moll	3E
 Sam Mollison	3m
-Sammon	3Ȅ
+Sammon	3ȁ
 Sam Mongin	3EĮ
-Sammons	3Ȅ
+Sammons	3ȁ
 Sam Montgomery	3EĪ
 Sam Moore	13EFmĪǬ
 Sam Moran	3EamĮ
@@ -243,13 +243,13 @@ Sam Most	3mĀ
 Sam Mostowfi	3E
 Sam Moyer	3ps
 Samm Sinclair Baker	3W
-Sammt	3Ȃ
+Sammt	3ǿ
 Sam Mtukudzi	3m
 Sam Muchnick	3E
 Sammudi Balasubramaniam	3Eī
 Sammuel Lamur	3EĪ
 Sam Muggleton	3EF
-Sammul	3ȇ
+Sammul	3Ȅ
 Sammul Chan	3Dam
 Sam Muldrow	3EK
 Sam Mulipola	3EFǬ
@@ -278,7 +278,6 @@ Sammy Ayoyi	3EF
 Sammy Babitzin	3m
 Sammy Bah	3EK
 Sammy Baird	3CEF
-Sammy Baker	3ǲ
 Sammy Ball	3Eī
 Sammy Baloji	3d
 Sammy Barbot	3mn
@@ -307,25 +306,25 @@ Sammy Carlson	3E
 Sammy Carter	3E
 Sammy Chand	3m
 Sammy Chang	3m
-Sammy Chapman	3CEFǯ
+Sammy Chapman	3CEF
 Sammy Chessell	3EF
 Sammy Chumba	3Eī
 Sammy Chung	3CEFǥ
 Sammy Claes	3E
 Sammy Clarke	3E
-Sammy Clingan	3EFǯ
+Sammy Clingan	3EF
 Sammy Cohen	3aǶ
 Sammy Collins	3EF
 Sammy Conn	3CEF
 Sammy Copley	3m
-Sammy Cowell	3aǴ
-Sammy Cox	3EFǭ
+Sammy Cowell	3a
+Sammy Cox	3EF
 Sammy Creason	3mħ
 Sammy Crooks	3CEFǥ
 Sammy Curran	3EFĮ
 Sammy Dalzell	3E
 Sammy Daniels	3Eĭ
-Sammy Davis|Sammy Davis Jr.|Sammy Davis, Sr.	2EFPWamnĀĪǳǶǽ
+Sammy Davis|Sammy Davis Jr.|Sammy Davis, Sr.	2EFPWamnĀĪǶǽ
 Sammy Decoster	3m
 Sammy De Grave	3cy
 Sammy Dobson	3a
@@ -364,7 +363,7 @@ Sammy Guevara	3Eǰ
 Sammy Guillen	3E
 Sammy Gustafsson	3E
 Sammy Gutiérrez	3EU
-Sammy Hagar	2muĒķǾǿȀ
+Sammy Hagar	2muĒķ
 Sammy Hale	3EĮ
 Sammy Harris	3EĮ
 Sammy Hatton	3CEF
@@ -510,7 +509,7 @@ Sammy Siegler	3mħ
 Sammy Simorangkir	3m
 Sammy Singer	3m
 Sammy Skobel	3E
-Sammy Skytte	3EFǯ
+Sammy Skytte	3EF
 Sammy Slot	3EF
 Sammy Smith	3EFPjǬ
 Sammy Smooha	3ě

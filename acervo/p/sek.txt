@@ -1,5 +1,5 @@
-Sęk	3ȇ
-Seka	3ȃ
+Sęk	3Ȅ
+Seka	3Ȁ
 Seka Aleksić	2m
 Seka Gadiyev|Seka Gadiev	3W
 Sekaiichi	36m
@@ -22,7 +22,7 @@ Sekela Ngadlela	3E
 Sekelja	3W
 Sekenenré Taá|Seqenenre Tao	2ęǻ
 Seken Turysbekow	3m
-Sekera	3ȇ
+Sekera	3Ȅ
 Şekerci Cemil Bey	3m
 Şekerzâde Seyyid Mehmed	3W
 Sekhana Koko	3EFǪ
@@ -59,26 +59,26 @@ Sekhoane Mosabesha	3EK
 Šeki Bihorac	3m
 Šekib Mujanović	3m
 Sekichuujo	3p
-Sekido	3ȃ
+Sekido	3Ȁ
 Sekidō Sakaguchi	3Wm
-Sekiduka	3ȃ
-Sekigawa	3ȃ
+Sekiduka	3Ȁ
+Sekigawa	3Ȁ
 Sekiguchi Kin'ya	3r
 Sekiguchi Ujimune	3E
 Seki Hayato	3Eī
 Sekiji Sasano	2EFǬǯ
 Seki Kansai	3Ĕ
 Seki Matsunaga	2EFǬǮ
-Sekimoto	3ȃ
+Sekimoto	3Ȁ
 Sekimyōsai Zenka	3p
 Sekina Aoi	3W
 Sekina Fouad	3W
 Sekinat Adesanya	3Eī
-Sekine	3ȃ
+Sekine	3Ȁ
 Sekine Hiroshi	3W
 Sekine Untei	3p
 Sekine Yotaro	3r
-Sekino	3ȃ
+Sekino	3Ȁ
 Sekinohana Tsutomu	3E
 Sekio Ishihara	3EĮ
 Şekip Akalın	3r
@@ -88,7 +88,7 @@ Sekio Ishihara	3EĮ
 Şekip Kulaksızoğlu	3EF
 Şekip Taşpınar	3a
 Sekiri	3ċ
-Sekirnik	3ȇ
+Sekirnik	3Ȅ
 Sekiro Sugawara	3s
 Sekiro Tajima	3s
 Sekiryuujo	3p
@@ -102,7 +102,7 @@ Seki Takakazu|Takakazu Seki	2ct
 Sekitei Hara	3W
 Sekito Shunba	3E
 Šeki Turković	3m
-SEKIYA	3Eǰȃ
+SEKIYA	3EǰȀ
 Sekiyama Sendayu	3E
 Sekiya Seikei	3c
 Seki Yō	3EĮ
@@ -110,9 +110,9 @@ Sekizawa Meisei	3E
 Sek Kei	3Wd
 Sekkizhar	3Wǵ
 Sekko	3p
-Sekler	3Ȃ
+Sekler	3ǿ
 Sek Loso	3m
-Sekmokas	3ȇ
+Sekmokas	3Ȅ
 Seko Fofana	2EFǙǞǢǯ
 Sekō Higa	3E
 Sekola Waqanidrola	3EFj
@@ -120,13 +120,13 @@ Sekonaia Bulu	3E
 Sekonaia Kalou	3E
 Sekonaia Pole	3E
 Sekope Kepu	3E
-Sekora	3ȂȄȇ
+Sekora	3ǿȁȄ
 Seko Shamte	3d
 Sekou	3adm
 Sékou Amadou Camara	3EF
 Sekou Andrews	3Wm
 Sekouba Bambino	3m
-Sekouba Camara	3EFǪǭ
+Sekouba Camara	3EFǪ
 Sekou Bagayoko	3EFǪ
 Sékouba Konaté	2ĝǺ
 Sékou Bamba	3EFǪ
@@ -135,9 +135,9 @@ Sekou Baradji	3EFǢǪ
 Sekouba Touré	3EF
 Sékou Berthé	3EFǢǪ
 Sekou Bunch	3m
-Sékou Camara	2EFīǪǮ
+Sékou Camara	2EFīǪ
 Sekou Cissé	2EFǪǮ
-Sékou Condé	3EFǪǭ
+Sékou Condé	3EFǪ
 Sekou Cooke	3r
 Sékou Diabaté	3muĀ
 Sekou Diaby	3a
@@ -147,12 +147,12 @@ Sekou Djanbou	3EF
 Sékou Doucouré	3EFǢǪ
 Sékou Doumbia	3EFǪ
 Sekou Doumbouya	3EKǡ
-Sékou Dramé	3EFǪǭ
+Sékou Dramé	3EFǪ
 Sékou Fadiga	3EFǪ
 Sékou Fofana	3EFǢǪ
-Sekou Gassama	3EFǦǪǮ
+Sekou Gassama	3EFǦǪ
 Sekou Kaba	3Eī
-Sekou Keita	2EFǛǪǮ
+Sekou Keita	2EFǛǪ
 Sekou Koita	2EFǪǮ
 Sekou Konaté	3EFǪ
 Sékou Koné	3EFǪ
@@ -167,7 +167,7 @@ Sekou Ouattara	3EFǪ
 Sékou Ouédraogo	3d
 Sékou Oumar Sidibé	3ad
 Sékou Sangaré	3EFǪ
-Sékou Sanogo	3EFǪǯ
+Sékou Sanogo	3EFǪ
 Sekou Sanyika	3EĪ
 Sekou Sidibe	3EF
 Sekou Smith	3a
@@ -176,30 +176,30 @@ Sekou Sundiata	3W
 Sekou Sylla	2EFǩǪ
 Sékou Tidiane Souaré	3EFǪ
 Sekou Tidiany Bangoura	3EFǪ
-Sékou Touré	3EFǪǮ
+Sékou Touré	3EFǪ
 Sékou Traoré	3d
 Sekou Wiggs	3EK
-Sekou Yansané	3EFǢǪǮ
+Sekou Yansané	3EFǢǪ
 Sekove Leawere	3E
 Sekove Ravoka	3E
-Seks	3ȇ
+Seks	3Ȅ
 Seksan Chaicharoen	3a
 Seksan Chaothonglang	3EFǬ
 Seksan Piturat	3EFǬ
-Seksan Prasertkul	3Wǵ
+Seksan Prasertkul	3W
 Seksan Ratree	3EFǬ
 Seksendört	3m
-Seksikäs-Suklaa	3mǲ
+Seksikäs-Suklaa	3m
 Seksit Srisai	3EFǬ
 Seksit Yaemsanguansak	3W
 Sekta Core!	3māċ
 Sektor Gaza	2ċ
 Seku Amadu	3f
 Seku Conneh	3EFǩǪ
-Sekuła	3ȇ
+Sekuła	3Ȅ
 Sekula Drljević	2W
 Sekula Dugandžić	3p
-Sekulić	3ȇ
+Sekulić	3Ȅ
 Sekul Krumov	3s
 Sekumpulan Orang Gila	3m
 Sekuoia	3m

@@ -1,17 +1,17 @@
-Stani	3ȇ
-Stanian	3ȇ
-Stanič	3ȇ
+Stani	3Ȅ
+Stanian	3Ȅ
+Stanič	3Ȅ
 Stanica Gole	3E
-Stanich	3ȇ
+Stanich	3Ȅ
 Stanick Jeannette	3E
-Staniewski|Stanievski	3ȇ
-Staniford	3Ȅ
-Staniforth	3Ȅ
+Staniewski|Stanievski	3Ȅ
+Staniford	3ȁ
+Staniforth	3ȁ
 Stanija Dobrojević	3Ǵ
 Stanija Maletić	3EV
-Staniland	3Ȅ
+Staniland	3ȁ
 Staniliya Stamenova	3E
-Stăniloae	3ȇ
+Stăniloae	3Ȅ
 Stani Michiels	3r
 Stanimir Andonov	3EF
 Stanimira Petrova	3EU
@@ -19,7 +19,7 @@ Stanimir Atanasov	3E
 Stanimir Avramović	3a
 Stanimir Belomazhev	3E
 Stanimir Cholakov	3EĬ
-Stanimir Dimitrov	3EFǭǯ
+Stanimir Dimitrov	3EF
 Stanimir Dimov-Valkov	3EF
 Stanimir Gamov	3a
 Stanimir Georgiev	3EF
@@ -47,9 +47,9 @@ Staniša Nikolić	3EF
 Staniša Radmanović	3E
 Staniša Stošić	3m
 Stanis Dessy|Stanislao Dessy	3ps
-Stănișel	3ȇ
+Stănișel	3Ȅ
 Stanis Idumbo Muzambo	3EFǢǪ
-Stanislao	3ȍ
+Stanislao	3Ȋ
 Stanislao Bianciardi	3W
 Stanislao Bozzi	3EFǤ
 Stanislao Campana	3p
@@ -65,18 +65,18 @@ Stanislao Grimaldi	3ps
 Stanislao Klein	3C
 Stanislao Lepri	3p
 Stanislao Lista	3ps
-Stanislao Loffreda	3Wcǵ
+Stanislao Loffreda	3Wc
 Stanislao Manca	3W
 Stanislao Marino	3mĩ
 Stanislao Mattei	3m
 Stanislao Medolago Albani	3ěĞ
 Stanislao Mercantini	3W
 Stanislao Mocenni	3ĝ
-Stanislao Nievo	3Wdǵ
+Stanislao Nievo	3Wd
 Stanislao Pecci	3W
 Stanislao Pointeau	3p
 Stanislao Silesu|Lao Silesu	3m
-Stanislas	3mȍ
+Stanislas	3mȊ
 Stanislas Adotevi	3f
 Stanislas Akelé	3EF
 Stanislas-Alfred Lortie	3W
@@ -111,7 +111,7 @@ Stanislas Deriemaeker	3m
 Stanislas d'Escayrac de Lauture	3QW
 Stanislas de Zuchowicz	3E
 Stanislas Dockx	3f
-Stanislas Dombeck	3CEFǢǯ
+Stanislas Dombeck	3CEFǢ
 Stanislas Dombrowski	3cpy
 Stanislas Dotremont	3W
 Stanislas Dripaux	3E
@@ -190,7 +190,7 @@ Stanisłaŭ Krepski	3W
 Stanislaŭ Lamaka	3EF
 Stanislaŭ Matusievič	3EF
 Stanislau Neviarouski	3EN
-Stanislaus	3ȏ
+Stanislaus	3Ȍ
 Stanislaus A. Blejwas	3ě
 Stanislaŭ Šabunieŭski	3r
 Stanislaŭ Šachrajeŭ	3EF
@@ -208,7 +208,7 @@ Stanislaus Grabowski	3W
 Stanislaus Hanusch	3r
 Stanislau Shcharbachenia	3ES
 Stanislaus Herzel	3EFǣ
-Stanisław Hozjusz|Stanislaus Hosius	2WǵǼ
+Stanisław Hozjusz|Stanislaus Hosius	2WǼ
 Stanislau Sjarhejewitsch Darahakupez	3E
 Stanislaus Jolles	3ct
 Stanislaus Joyce	3W
@@ -285,7 +285,7 @@ Stanislav Alexandrovich Mamaev|Stanislav Mamayev	3Wcy
 Stanislava Lišková	3EFj
 Stanislav Alshevsky	3E
 Stanislav Alyoshin	3ct
-Stanislav Andreev	3EFǬǭǯ
+Stanislav Andreev	3EFǬ
 Stanislav Andreski	3ě
 Stanislav Angelov	3EFǭ
 Stanislav Angelovič	3EF
@@ -320,7 +320,7 @@ Stanislav Aubrecht	3a
 Stanislav Augusta	3W
 Stanislava Umiec	3W
 Stanislav Auský	3Wě
-Stanislav Aydinian	3Wǵ
+Stanislav Aydinian	3W
 Stanislav Babikov	3p
 Stanislav Bačar	3c
 Stanislav Bachev	3EF
@@ -336,7 +336,7 @@ Stanislav Barabash	3c
 Stanislav Baran	3EF
 Stanislav Baranov	3EF
 Stanislav Barek	3mu
-Stanislav Baretsky	3Wamķǵ
+Stanislav Baretsky	3Wamķ
 Stanislav Bártl	3W
 Stanislav Basiuk	3CEFg
 Stanislav Basmanov	3EFǬ
@@ -364,7 +364,7 @@ Stanislav Bessmertny	3EF
 Stanislav Bevk	3cy
 Stanislav Biblyk	3EF
 Stanislav Bičák	3EN
-Stanislav Bilenkyi	3EFǮ
+Stanislav Bilenkyi	3EF
 Stanislav Biler	3Wě
 Stanislav Binar	3s
 Stanislav Binički	3hm
@@ -452,11 +452,11 @@ Stanislav Dostál	3EFg
 Stanislav Drastich	3E
 Stanislav Drobyshevsky	3cyě
 Stanislav Dryanov	3EF
-Stanislav Dubrovin	3CEFǮ
+Stanislav Dubrovin	3CEF
 Stanislav Dubrovsky	3E
 Stanislav Duchoň	3m
 Stanislav Duda	3p
-Stanislav Dumin	3Wěǵ
+Stanislav Dumin	3Wě
 Stanislav Dusík	3Wp
 Stanislav Dutka	3W
 Stanislav Duzhnikov	3a
@@ -500,7 +500,7 @@ Stanislav Galimov	3E
 Stanislav Garama	3E
 Stanislav Gareyev	3E
 Stanislav Gelchinsky	3EK
-Stanislav Genchev	3CEFǯ
+Stanislav Genchev	3CEF
 Stanislav Genrikhovich Kobylyansky	3cy
 Stanislav George Djorgovski	3c
 Stanislav Georgiev	3Eī
@@ -578,14 +578,14 @@ Stanislav Iarovoï|Stanislav Yarovoy	3E
 Stanislav I. Braginsky	3c
 Stanislav Igolinsky	3mĨ
 Stanislav Igorevich Malikov	3EF
-Stanislav Iljutcenko	3EFǣǮ
+Stanislav Iljutcenko	3EFǣ
 Stanislav Il'nickij	3EK
 Stanislav I. Melnitsky	3cy
 Stanislav Indruch|Stanislav lndruch	3EG
 Stanislav Iofin	3c
 Stanislav Iosifovich Bilkevich	3cy
 Stanislav Ioudenitch	3mĨ
-Stanislav Ivanov	1EFVdǮǯ
+Stanislav Ivanov	1EFVd
 Stanislav Ivanovich Shulyak	3W
 Stanislav Izakovič	3EF
 Stanislav Izhakovsky	3EF
@@ -643,7 +643,7 @@ Stanislav Khukharkin	3Eī
 Stanislav Khytriak	3m
 Stanislav Kirsanov	3EU
 Stanislav Kišš	3EF
-Stanislav Kitto	3EFǭ
+Stanislav Kitto	3EF
 Stanislav Klecandr	3mu
 Stanislav Klíma	3W
 Stanislav Klimenko	3c
@@ -705,7 +705,7 @@ Stanislav Kozubek	3EĬ
 Stanislav Kozyrev	3EFg
 Stanislav Krajča	3EF
 Stanislav Krakov	3Wd
-Stanislav Krapukhin	3EFǮ
+Stanislav Krapukhin	3EF
 Stanislav Kratochvíl	3Ĕě
 Stanislav Kravchuk	3E
 Stanislav Kraynov	3c
@@ -728,7 +728,7 @@ Stanislav Kukurudz	3E
 Stanislav Kulchytskyi	3ě
 Stanislav Kulhánek	3p
 Stanislav Kulinchenko	3E
-Stanislav Kulish	3EFǮ
+Stanislav Kulish	3EF
 Stanislav Kunyayev	3Wǵ
 Stanislav Kurilov	3ENWc
 Stanislav Kurovský	3EF
@@ -742,7 +742,7 @@ Stanislav Labík	3c
 Stanislav Lachman	3cr
 Stanislav Lajda	3p
 Stanislav Lakhtyukhov	3EN
-Stanislav Lakoba	3Wěǵ
+Stanislav Lakoba	3Wě
 Stanislav Landa	3c
 Stanislav Landgraf	3a
 Stanislav Langer	3Wa
@@ -758,7 +758,7 @@ Stanislav Lehký	3a
 Stanislav Leonovich	3E
 Stanislav Leontiev	3Om
 Stanislav Letovsky	3mĨ
-Stanislav Levý	3CEFǯ
+Stanislav Levý	3CEF
 Stanislav Libenský	3ps
 Stanislav Lieskovský	3EF
 Stanislav Lindover	3E
@@ -776,7 +776,7 @@ Stanislav Lopukhov	3EN
 Stanislav Loska	3E
 Stanislav Luca	1CEF
 Stanislav Lunev	3ě
-Stanislav Lunin	3EFǬǮ
+Stanislav Lunin	3EFǬ
 Stanislav Lusk	3ES
 Stanislav Lvovsky	3W
 Stanislav Lysenko	3EF
@@ -784,7 +784,7 @@ Stanislav Lyubshin	2ad
 Stanislav Mach	32hm
 Stanislav Mackovík	3E
 Stanislav Macura	3hm
-Stanislav Magkeyev	3EFǭ
+Stanislav Magkeyev	3EF
 Stanislav Majer	3a
 Stanislav Malamov	3EF
 Stanislav Maleček	3W
@@ -945,7 +945,7 @@ Stanislav Procházka ml.	3mķ
 Stanislav Prokofiev	3c
 Stanislav Prokofyev	3EF
 Stanislav Prus	3EF
-Stanislav Prychynenko	3EFǯ
+Stanislav Prychynenko	3EF
 Stanislav Prýl	3E
 Stanislav Ptáčník	3E
 Stanislav Pukhov	3E
@@ -989,7 +989,7 @@ Stanislav Růžička	3Ĕ
 Stanislav Ryadinskiy	3a
 Stanislav Rybalchenko	3E
 Stanislav Rybalkin	3W
-Stanislav Sadalsky	3aǲ
+Stanislav Sadalsky	3a
 Stanislav Sadovikov	3E
 Stanislav Safin	3c
 Stanislav Saitsev	3p
@@ -1034,7 +1034,7 @@ Stanislav Shirin	3a
 Stanislav Shklyarsky	3Wcmpu
 Stanislav Shmelyov	3a
 Stanislav Shoomkoff	3W
-Stanislav Shopov	3EFǯ
+Stanislav Shopov	3EF
 Stanislav Shtanenko	3EF
 Stanislav Shulga	3E
 Stanislav Shumovsky	3c
@@ -1107,7 +1107,7 @@ Stanislav Sucharda	3s
 Stanislav Suda	32mpr
 Stanislav Sudakov	3EF
 Stanislav Suja	3W
-Stanislav Sukhina	3EFǭ
+Stanislav Sukhina	3EF
 Stanislav Šula	3hm
 Stanislav Šusta	3W
 Stanislav Sůva	3pr
@@ -1167,7 +1167,7 @@ Stanislav Vaupshasov|Stanislovas Vaupšas	3W
 Stanislav Vávra	3EFW
 Stanislav Vavřínek	3hm
 Stanislav Vazhov	3m
-Stanislav Velický	3EFǯ
+Stanislav Velický	3EF
 Stanislav Venglovsky	3W
 Stan Veprek|Stanislav Vepřek	3c
 Stanislav Vezhel	3E
@@ -1477,8 +1477,8 @@ Stanisław Cieślak	3f
 Stanisław Cieśliński	3cy
 Stanisław Cieszkowski	3W
 Stanisław Ciężadlik	3a
-Stanisław Cikowski	3EFǯ
-Stanisław Ciołek	3WǵǼ
+Stanisław Cikowski	3EF
+Stanisław Ciołek	3WǼ
 Stanisław Cios	3cyě
 Stanisław Ciosek	3ě
 Stanisław Cisek	3Q
@@ -1499,7 +1499,7 @@ Stanisław Czerniecki	3W
 Stanisław Czernik	3W
 Stanisław Czerniszewski	3EU
 Stanislaw Czetwertynski	3ET
-Stanisław Czosnowski	3Wǵ
+Stanisław Czosnowski	3W
 Stanisław Czulak	3EF
 Stanisław Czycz	3Wǵ
 Stanisław Czyrwiński	3cyĔ
@@ -1647,12 +1647,12 @@ Stanisław Grędziński	3Eī
 Stanislaw Tadeusz Grocholski|Stanisław Grocholski	3p
 Stanisław Grochowiak	3Wǵ
 Stanisław Grochowicz	3r
-Stanisław Grochowski	3WǵǼ
+Stanisław Grochowski	3WǼ
 Stanisław Grodziski	3Wě
 Stanisław Grolicki	3a
 Stanisław Gronkowski	3a
 Stanisław Groński	3E
-Stanislaw Grudzinski	3Wǵ
+Stanislaw Grudzinski	3W
 Stanisław Gruszczyński	3Oam
 Stanisław Gruszka	3E
 Stanisław Grygiel	3Wf
@@ -1763,7 +1763,7 @@ Stanisław Jerzy Rothert	3E
 Stanisław Jewsejenko	3CEF
 Stanisław Jopek	3m
 Stanisław Józef Biegański	3fě
-Stanisław Józef Bieżanowski	3Wěǵ
+Stanisław Józef Bieżanowski	3Wě
 Stanisław Józefczak	3E
 Stanisław Józef Duńczewski	3cft
 Stanisław Józef Thugutt	3c
@@ -2083,7 +2083,7 @@ Stanisław Medeksza	3r
 Stanisław Mejza	3ct
 Stanisław Melnyczuk	3EP
 Stanisław Melski	3a
-Stanislaw Michailowitsch Kostjuschkin|Stas Kostyushkin	3Wamǵ
+Stanislaw Michailowitsch Kostjuschkin|Stas Kostyushkin	3Wam
 Stanislaw Michalek	3hm
 Stanisław Michalik	3a
 Stanisław Michalkiewicz	3Wě
@@ -2120,7 +2120,7 @@ Stanisław Mniszek	3f
 Stanisław Mokronowski	3ĝ
 Stanisław Moniuszko	2hm
 Stanisław Morawski	3WĔ
-Stanisław Morsztyn	3Wǵ
+Stanisław Morsztyn	3W
 Stanisław Moryto	32m
 Stanisław Moskal	3Wcě
 Stanisław Moskalewicz	3a
@@ -2182,7 +2182,7 @@ Stanisław Orzechowski	3Wě
 Stanisław Orzeł	3W
 Stanislaw Orzelski	3W
 Stanisław Osada	3ě
-Stanisław Oślizło	3CEFǭ
+Stanisław Oślizło	3CEF
 Stanisław Osostowicz	3p
 Stanisław Ossorya-Brochocki	3a
 Stanisław Ossowski	3ě
@@ -2325,7 +2325,7 @@ Stanislaw Roman Lewandowski	3s
 Stanisław Romik	3E
 Stanisław Rosiek	3W
 Stanisław Rosko	3E
-Stanisław Rosołowski	3WĔǵ
+Stanisław Rosołowski	3WĔ
 Stanisław Rospond	3W
 Stanisław Rossowski	3Wǵ
 Stanisław Roszak	3ě
@@ -2368,7 +2368,7 @@ Stanisław Schwann	3ě
 Stanisław Scierski	3a
 Stanisław Sędziwy	3ct
 Stanisław Sekutowicz	3cy
-Stanisław Serafin Jagodyński	3Wǵ
+Stanisław Serafin Jagodyński	3W
 Stanisław Sergiusz Powołocki	3W
 Stanisław Serwaczyński	3hm
 Stanisław Sheybal	3p
@@ -2433,7 +2433,7 @@ Stanislaw Starodubzew	3EĬ
 Stanisław Starzewski	3W
 Stanisław Stasiulewicz	3p
 Stanisław Staśko	3c
-Stanisław Staszewski	3Wmrǵ
+Stanisław Staszewski	3Wmr
 Stanisław Staszic	2Wcfǵ
 Stanisław Steczkowski	3hm
 Stanisław Stefański	3E
@@ -2529,7 +2529,7 @@ Stanisław Tarnowski	3ě
 Stanisław Teisseyre	3p
 Stanisław Tekieli	3W
 Stanisław Temberski	3ě
-Stanisław Terlecki	3CEFǮǯ
+Stanisław Terlecki	3CEF
 Stanisław Tessaro	3ĝ
 Stanisław Tkocz	3EP
 Stanisław Tłoczyński	3hm
@@ -2625,7 +2625,7 @@ Stanisław Wit Wiliński	3Wp
 Stanisław Wizgird	3W
 Stanisław Wlazły	3EF
 Stanisław Wocjan	3p
-Stanisław Wodzicki	3Wcyǵ
+Stanisław Wodzicki	3Wcy
 Stanisław Wohl	3Wd
 Stanisław Wojciech Garlicki	3c
 Stanisław Wojciechowski	2ctǽ
@@ -2716,7 +2716,7 @@ Stanislovas Biržiškis	3W
 Stanislovas Blinstrubas	3c
 Stanislovas Čepinskis	3m
 Stanislovas Crocas	3EF
-Stanislovas Dagilis	3Wǵ
+Stanislovas Dagilis	3W
 Stanislovas Domarkas	3hm
 Stanislovas Gediminas Ilgūnas	3ě
 Stanislovas Jančiukas	3p
@@ -2728,8 +2728,8 @@ Stanislovas Ramelis	3CEF
 Stanislovas Rapalionis	3W
 Stanislovas Vitkovskis	3EF
 Stanislovas Žylius	3m
-Stănișoară	3ȇ
+Stănișoară	3Ȅ
 Stanis Ruinas	3W
-Staniszewski	3ȇ
+Staniszewski	3Ȅ
 Stani Vana	3Dm
 Stan Ivar	3aǶ

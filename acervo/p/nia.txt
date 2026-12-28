@@ -27,12 +27,12 @@ Nia Gruffydd	3W
 Niah McLeod	3p
 Nia Imara	3c
 Nia Ivy	3ǲ
-Nia Jax	2EǴ
+Nia Jax	2E
 Nia Jervier	3a
 Nia Jerwood	3E
 Nia Jones	3EFj
 Nia Kai Reed|Nia Reed	3EV
-Niakaté	3Ȇ
+Niakaté	3ȃ
 Nia Keturah Calhoun	3m
 Nia Kroener	3E
 Nia Künzer	3EFjǣ
@@ -42,7 +42,7 @@ Nia Lavenia	3am
 Nial Djuliarso	3mĨ
 Nial Gandarilla	3m
 Niall Annett	3E
-Niall Ashdown	3aǳ
+Niall Ashdown	3a
 Niall Bailey	3E
 Niall Binns	3Wǵ
 Niall Breen	3EP
@@ -113,7 +113,7 @@ Niall Logue	3EF
 Niall Lovelock	3EF
 Niall Lucy	3W
 Niall mac Aed Ó hUiginn	3W
-Niall mac Cailein	3Wǵ
+Niall mac Cailein	3W
 Niall MacCormick	3d
 Niall Mac Eachmharcaigh	3a
 Niall mac Fergal Óge Ó hUicinn	3W
@@ -144,15 +144,15 @@ Niall Montgomery	3Wr
 Niall Morahan	3EF
 Niall Moran	3E
 Niall Morgan	3EF
-Niall Mor MacMuireadhaigh	3Wǵ
+Niall Mor MacMuireadhaigh	3W
 Niall Morris	3EOm
 Niall Murphy	3E
 Niall Murray	3E
 Niall O'Brien	2Ea
 Niall Ó Ceallacháin	3E
 Niall O'Connor	3E
-Niall O'Gallagher	3Wǵ
-Niall Ó Glacáin	3Wǵ
+Niall O'Gallagher	3W
+Niall Ó Glacáin	3W
 Niall O'Meara	3E
 Niall Ó Muineacháin	3E
 Niall O'Shaughnessy	3Eī
@@ -222,7 +222,7 @@ Niamh Martin	3E
 Niamh McCall	3E
 Niamh McCann	3ap
 Niamh McCarthy	3E
-Niamh McCormack	3aǴ
+Niamh McCormack	3a
 Niamh McEvoy	3E
 Niamh McGrady	3a
 Niamh McLaughlin	3E
@@ -252,8 +252,8 @@ Ni︠a︡m-Osoryn T︠S︡u̇ltėm	3p
 Niamul Hasan Mukta	3d
 Niamur Rashid	3E
 Niamyn Bavuuzhav	3p
-Ni An	3EȈ
-Niên|Nian	3Ȉ
+Ni An	3Eȅ
+Niên|Nian	3ȅ
 Niana Guerrero	3ǲ
 Niana Machado	3İ
 Nianell	3m
@@ -284,10 +284,10 @@ Nia Roberts	3a
 Nia Robinson	3EVī
 Nia Rose	3am
 Nia Sanchez	3EaǴ
-Nia Sharma	2aǴ
+Nia Sharma	2a
 Nias Hefti	3EF
 Nia Sioux	3amǴ
-Niasony	3māǴ
+Niasony	3mā
 Nia Sulkhanishvili	3mĨ
 Nia Szenk	3EFjǣ
 Nia Toliver	3E
@@ -310,6 +310,6 @@ Niaz Morshed	3E
 Niaz Murshed	3EX
 Niaz Penhwar	3W
 Niaz Sallem	3EV
-Nia Zulkarnaen	3aǴ
+Nia Zulkarnaen	3a
 Niaz Zaman	3W
 Niaz Zosidze	3W

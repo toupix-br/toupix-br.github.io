@@ -7,8 +7,8 @@ Yoo Bo-ra	3a
 Yoo Byeong-hee	3a
 Yoo Byungho	3E
 Yoo Byung-Hoon	3Eī
-Yoo Byung-jae	3Wamǳ
-Yoo Byung-ok	3EFǬǭ
+Yoo Byung-jae	3Wam
+Yoo Byung-ok	3EFǬ
 Yoo Byung-soo	3EFǬǮ
 Yoo Chae-mok	3a
 Yoo Hae-won|Yoo Chae-ran	3E
@@ -89,11 +89,11 @@ Yooi	3į
 Yoo Il	3a
 Yoo In-na	2a
 Yoo In-sik	3d
-Yoo In-soo	3aǴ
+Yoo In-soo	3a
 Yoo In Suk	3a
-Yoo In-young	3aǴ
-Yo Oizumi	3Wamǳ
-Yoo Jae-ha	3mĨǿ
+Yoo In-young	3a
+Yo Oizumi	3Wam
+Yoo Jae-ha	3mĨ
 Yoo Jae-hak	3EK
 Yoo Jaeho	2EFĮǬ
 Yoo Jae-hoon	3EFgǬ
@@ -124,7 +124,7 @@ Yoo Ji-no	3EFǬ
 Yoo Jin-seok	3EFǬ
 Yoo Jin-sun	3ET
 Yoo Ji-seo	3m
-Yoo Ji-tae	2adǴ
+Yoo Ji-tae	2ad
 Yoo Ji-un	3EFǬ
 Yoo Ji-won	3EFǬ
 Yoo Ji-yeon	3a
@@ -180,7 +180,7 @@ Yoo Myung-sik	3E
 Yoo Myung-soon	3a
 O yoon	3p
 Yoon	2amuĒįķ
-YoonA|Lim Yoona	2aǴ
+YoonA|Lim Yoona	2a
 Yoon Ahn	3e
 Yoon Ah-yeong	3a
 Yoon A-jung	3a
@@ -192,9 +192,9 @@ Yoon Bok-hee	3WamĀ
 Yoon Bok-in	3a
 Yoon Bok-Kyun	3E
 Yoon Bok-seong	3a
-Yoon Bo-mi	2amĒǴ
-Yoon Bong-Gil	3Waǵ
-Yoon Bo-ra	2amĒǴ
+Yoon Bo-mi	2amĒ
+Yoon Bong-Gil	3Wa
+Yoon Bo-ra	2amĒ
 Yoon Bo-sang	3EFgǬ
 Yoon Bo-young	3EFǬ
 Yoon Bu-gil	3m
@@ -220,7 +220,7 @@ Yoon Da-hun	3a
 Yoon Da-kyeong	3a
 Yoon Dan-bi	3d
 Yoon Deok-ha	3E
-Yoon Deuk-yeo|Yoon Deok-yeo	3CEFǬǭ
+Yoon Deuk-yeo|Yoon Deok-yeo	3CEFǬ
 Yoon Do-gun	3a
 Yoon Do-Hee	3E
 Yoon Do-hyun	3EamĮķ
@@ -314,7 +314,7 @@ Yoon Ji-hwan	3EN
 Yoon Ji-hye	3a
 Yoon-Ji Kim|Kim Yun-ji	3EFjǬ
 Yoon-Ji Lee	3m
-Yoon Ji-min	3aǴ
+Yoon Ji-min	3a
 Yoon Jin-hee	3E
 Yoon Jin-ho	3EaĮ
 Yoon Jin-seo	3a
@@ -387,7 +387,7 @@ Yoon Kyung-min	3E
 Yoon Kyung-shin	2E
 Yoon Kyung-sup	3į
 Yoon Kyung-won	3E
-Yoon Kyun-sang	3EFaǬǴ
+Yoon Kyun-sang	3EFaǬ
 Yoon Lee	3a
 Yoon Lee-ji	3m
 Yoon Mee-hyang	3W
@@ -449,16 +449,16 @@ Yoon Seong-pin	3EĮ
 Yoon Seon-ho	3EFǬ
 Yoon Seo-yeon	3a
 Yoon Se-ung	3a
-Yoon Seung-ah	3aǴ
+Yoon Seung-ah	3a
 Yoon Seung-hyeon	3EFǬ
 Yoon-seung-kyun	3EĮ
 Yoon Seung-won	3EFaǬ
 Yoon Seung-yeol	3EĮ
-Yoon Shin-young	3EFǬǭ
-Yoon Shi-yoon	2aǴ
+Yoon Shin-young	3EFǬ
+Yoon Shi-yoon	2a
 Yoon Si-ho	3EFǬ
 Yoon Sin-kil	3E
-Yoon So-hee	3aǴ
+Yoon So-hee	3a
 Yoon So-ho	3a
 Yoon So-jeong	3a
 Yoon So-mi	3a
@@ -491,7 +491,7 @@ Yoon Sung-hyo	3CEFǬ
 Yoon Sung-hyun	3ad
 Yoon Sung-jun	3EF
 Yoon Sung-won	3a
-Yoon Sung-yeul	3EFǬǯ
+Yoon Sung-yeul	3EFǬ
 Yoon Sung-young	3į
 Yoon Sun-woo	3a
 Yoon Taehwa	3m
@@ -550,8 +550,8 @@ Yoo Seung-an	3EĮ
 Yoo Seung-chan	3m
 Yoo Seung-cheol	3EĮ
 Yoo Seung-eon	3m
-Yoo Seung-ho	2aǴ
-Yoo Seung-jun	3mĒǴ
+Yoo Seung-ho	2a
+Yoo Seung-jun	3mĒ
 Yoo Seung-mok	3a
 Yoo Seung-ok	3Ǵ
 Yoo Seung-pyo	3EFǬ
@@ -594,7 +594,7 @@ Yoo Yeong-Jun	3EĮ
 Yoo Yeong-seon	3d
 Yoo Yeon-jung	3mĒ
 Yoo Yeon-mi	3a
-Yoo Yeon-seok	3aǲ
+Yoo Yeon-seok	3a
 Yoo Yeon-seong	3E
 Yoo Yeon-seung	3EFǬ
 Yoo Yi-jun	3a

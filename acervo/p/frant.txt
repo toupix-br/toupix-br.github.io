@@ -1,8 +1,8 @@
-Franta	3ȇ
+Franta	3Ȅ
 Franta Belsky|František Bělský	3s
-Franta Kocourek	3EWaǵ
+Franta Kocourek	3EWa
 Frantano|Framta	3ǻ
-Frantar	3ȇ
+Frantar	3Ȅ
 Franta Richter	3p
 Fran Tarkenton	3E
 Franta Sauer	3Wa
@@ -203,7 +203,7 @@ Cína František Jelínek|František Cína Jelínek	3Ep
 František Cinek	3Wě
 František Cinger	3W
 František Cink	3m
-František Cipro	3CEFǭ
+František Cipro	3CEF
 František Císař	3EF
 František Cubr	3r
 František Cuc	3r
@@ -454,7 +454,7 @@ František Hradil	3WhmĨ
 František Hrdina	3hm
 František Hrdinka	3E
 František Hrdlička	3W
-František Hrnčíř	3Wǵ
+František Hrnčíř	3W
 František Hrobař	3Wcy
 František Hromádko	3cst
 František Hrubín	3WĴǵ
@@ -494,7 +494,7 @@ František Jan Křesina	3W
 František Janků	3EF
 František Jan Mošner	3Ĕ
 František Janouch	3Wc
-František Janoušek	3Wpǵ
+František Janoušek	3Wp
 František Janout	3c
 František Jansa	3Eī
 František Jan Tomsa	3Wǵ
@@ -618,11 +618,11 @@ Ferenc Klimkovics|František Klimkovič	3p
 František Klinovský	3EF
 František Klišík	3Wa
 František Klouček	3EĬ
-František Kloz	3CEFǮ
+František Kloz	3CEF
 František Kmenta	3Eī
 František Kmoch	3hm
 František Knapovský	3W
-František Knebort	3EFǮ
+František Knebort	3EF
 Frantisek Kobliha	3p
 František Kobzík	3ES
 František Kočí	2Wmrs
@@ -634,7 +634,7 @@ František Kohout	3EmĬ
 František Kokta	3EF
 František Koláček	3ct
 František Kolář	3Wr
-František Kolenatý	3EFǯ
+František Kolenatý	3EF
 František Kolísek	3m
 František Kolman	3EF
 František Kolouch	3ě
@@ -717,7 +717,7 @@ František Krupka	3r
 František Kryštof	3W
 František Šír|František Kšír	3ESVp
 František Kubica	3W
-František Kubík	3EFǮ
+František Kubík	3EF
 František Kubka	3Wǵ
 František Kubovič	3W
 František Kubr	3a
@@ -743,10 +743,10 @@ František Kyncl	3prs
 František Kysela	3p
 Frantisek Kysely	3Wm
 František Labler	32hm
-František Ladislav Chleborád	3Wěǵ
+František Ladislav Chleborád	3Wě
 František Ladislav Menhard	3W
 Frantisek Ladislav Polak	3W
-František Ladislav Rieger	2Wěǵ
+František Ladislav Rieger	2Wě
 František Ladislav Vorlíček	3W
 František Lády	3EF
 František Lahola	3s
@@ -1060,7 +1060,7 @@ František Řitička	3EF
 František R. Kraus	3W
 František Roith	3r
 František Roland	1ap
-František Roman Dragoun	3Wpǵ
+František Roman Dragoun	3Wp
 František Roman Jirman	3W
 František Rón	1EP
 Frantisek Ronovsky	3p
@@ -1202,7 +1202,7 @@ František Šonka	3E
 František Šorm	3c
 František Souček	32Emī
 František Soukal	3W
-František Soukup	2Whmǵ
+František Soukup	2Whm
 František Šourek-Tuček	3E
 František Špatný	3W
 František Spilka	32hm
@@ -1338,7 +1338,7 @@ František Vajnar	3hm
 František Valchář	3r
 František Valentin	1c
 Valentin Schmidt|František Valentin Schmidt	1ě
-František Valošek	3CEFǮ
+František Valošek	3CEF
 František Valouch	3W
 František Valoušek	3W
 František Vancák	3EF
@@ -1394,7 +1394,7 @@ František Vojtěchovský	3hm
 František Volf	3Wp
 František Vorel	3cy
 František Vorlíček	3E
-František Votruba	3Wrǵ
+František Votruba	3Wr
 František Vrána	32mĨ
 František Vrba	32hm
 František Vrbka	3E
@@ -1532,13 +1532,13 @@ Frants Tikerpuu	3mĨ
 Frantsysk Vidort	3Wm
 Fran Tućan	3c
 Fran Tudor	3EF
-Frantz	3Ȃ
+Frantz	3ǿ
 Frantz Adam	3Ĕ
 Frantz-André Burguet	3W
 Frantz-Antoine Leconte	3W
 Frantz Beauvallet	3W
 Frantz Benjamin	3Wǵ
-Frantz Bertin	3EFǒǢǯ
+Frantz Bertin	3EFǒǢ
 Frantz Blondel	3r
 Frantz Bülow	3ĝ
 Frantz Carly Jean Michel	3W
@@ -1554,7 +1554,7 @@ Frantz Dorsainvil	3EN
 Frantz Douyon	3W
 Frantzdy Pierrot	2EFǬǮ
 Frantz Edom	3EFǢ
-Frantzen	3Ȃȉ
+Frantzen	3ǿȆ
 Franghias Kavertzas|Frantzeskos Kavertzas	3p
 Frantzety Herard	3EF
 Frantz Fanon	1WfĔǽ
@@ -1562,7 +1562,7 @@ Frantz Fonson	3Wa
 Frantz Friderich	3s
 Frantz Fulpius	3r
 Frantz Funck-Brentano	3Wě
-Frantz Gilles	3EFǭ
+Frantz Gilles	3EF
 Frantz Glénard	3Ĕ
 Frantz Gotthard Howitz	3fĔ
 Frantz Granvorka	3EV
@@ -1617,7 +1617,7 @@ Frantz St. Lot	3EF
 Frantz Succab	3W
 Frantz Toto	3W
 Frantz Turner	3a
-Frantzvåg	3ȉ
+Frantzvåg	3Ȇ
 Frans Vermeylen|Frantz Vermeylen	3s
 Frantz Vilhelm Sehested	3ĝ
 Franz Vogt|Frantz Vogt	3W

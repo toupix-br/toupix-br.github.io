@@ -1,6 +1,6 @@
-Juh	3ȇ
+Juh	3Ȅ
 Juha Aarnio	3E
-Juha Ahlgren	3mǴ
+Juha Ahlgren	3m
 Juha Aho	3EV
 Juha Ahokas	3E
 Juha Ahvio	3c
@@ -14,7 +14,7 @@ Juha Äystö	3c
 Juha Bäck	3E
 Juha Björninen	3mu
 Juha Broman	3E
-Juha Dahllund	3EFǯ
+Juha Dahllund	3EF
 Juha Eirto	3m
 Juha Ekola	3a
 Juha Engström	3ĝ
@@ -192,7 +192,7 @@ Juhan Ennulo	3Ĕ
 Juhan Habicht	3Wct
 Juhan Hallikmaa	3E
 Juhan Hämmalov	3c
-Juhani	3Ȍ
+Juhani	3ȉ
 Juhani Aalto	3m
 Juhani Aaltonen	3mĀ
 Juhani Aho	2W
@@ -217,7 +217,7 @@ Juhani Hämäläinen	3E
 Juhani Harri	3ps
 Juhani Heinonen	3E
 Juhani Helenius	3EĬ
-Juhani Himanka	3EFǮ
+Juhani Himanka	3EF
 Juhani Holopainen	3E
 Juhani Honkanen	3ps
 Juhani Huhtinen	3E
@@ -305,11 +305,11 @@ Juhani Pallasmaa	3r
 Juhani Palmu	3p
 Juhani Palomäki	3m
 Juhani Peltola	3E
-Juhani Peltonen	3EFWǮǯ
+Juhani Peltonen	3EFW
 Juhani Pennanen	3EFg
 Juhani Petäjä	3W
 Juhani Pietarinen	3f
-Juhani Pikkarainen	3EFǭ
+Juhani Pikkarainen	3EF
 Juhani Pitkäranta	3ct
 Juhani Pohjanmies	3Wm
 Juhani Pusa	3W
@@ -414,10 +414,10 @@ Juhan Simm	3hm
 Juhan Simovart	3E
 Juhan Sinimäe	3W
 Juhan Smuul	3Wǵ
-Jūhansone	3ȇ
-Jūhansons	3ȇ
+Jūhansone	3Ȅ
+Jūhansons	3Ȅ
 Juhan Sütiste	3EWīǵ
-Juhant	3ȇ
+Juhant	3Ȅ
 Juhan Talve	3W
 Juhan Tralla	3Om
 Juhan Trump	3Wm
@@ -440,7 +440,7 @@ Juha Ovaskainen	3E
 Juha Paananen	3a
 Juha Pajuoja	3E
 Juha Partanen	3E
-Juha Pasoja	3CEFǭ
+Juha Pasoja	3CEF
 Juha Pekaristo	3E
 Juha-Pekka Alanen	3m
 Juha-Pekka Haataja	3E
@@ -484,7 +484,7 @@ Juha Rautaheimo	3W
 Juha Rautio	3W
 Juha Reini	3CEF
 Juha Repo	3E
-Juhari	3ȇ
+Juhari	3Ȅ
 Juha Riihijärvi	3E
 Juha Riippa	3EF
 Juha Rikama	3W
@@ -521,7 +521,7 @@ Juha Suonpää	3d
 Juha Suoranta	3ě
 Juha Suorauha	3E
 Juha Svahn	3Ea
-Juhász	3ȇ
+Juhász	3Ȅ
 Juha Tahvanainen	3Wě
 Juha Takanen	3m
 Juha Tammela	3E
@@ -579,22 +579,21 @@ Juha Yli-Arvela	3E
 Juha Ylönen	3E
 Juhayman al-Otaybi	3ǽ
 Juh-Dee	3m
-Juhe	3ȇ
+Juhe	3Ȅ
 Ju-Hee Kim	3cy
 Jūhei Satō	3cy
 Juhi Aslam	3a
 Juhi Babbar	3a
-Juhi Chawla	1Ǵ
 Juhi Dewangan	3E
-Juhi Parmar	3aǴ
+Juhi Parmar	3a
 Juhi Rustagi	3a
 Juhi Singh	3EFjǬ
-Juhkam	3ȇ
-Juhkami	3ȇ
-Juhkental	3ȇ
-Juhlin	3ȉ
+Juhkam	3Ȅ
+Juhkami	3Ȅ
+Juhkental	3Ȅ
+Juhlin	3Ȇ
 Juhn G. Liou	3c
-Juhnke	3Ȃ
+Juhnke	3ǿ
 Juhn Tenorio	3EN
 Ju Ho	3a
 Juho Aarne Pekkalainen|Adolf Pekkalainen	3E
@@ -711,7 +710,7 @@ Juho Peltomaa	3m
 Juho Pietola	3EF
 Juho Piiparinen	3E
 Juho Pirinen	3E
-Juho Pirttijoki	3EFǭ
+Juho Pirttijoki	3EF
 Juho Pitkänen	3mu
 Juho Puls	3a
 Juho Räihä	3mu
@@ -725,7 +724,7 @@ Juho Reijonen	3W
 Juho Reinvall	3E
 Juho Rissanen	3p
 Juho Ritola	3E
-Juhos	3ȇ
+Juhos	3Ȅ
 Juho Saarikoski	3E
 Juho Saaristo	2Eī
 Juho Saastamoinen	3E
@@ -739,7 +738,7 @@ Juho Siltanen	3E
 Juho Sjöros	3W
 Juho Suikkari	3EĬ
 Juho Talvia	3ps
-Juho Talvitie	3EFǯ
+Juho Talvitie	3EF
 Juho Tanholin	3W
 Juho Tapani	3c
 Juho-Teppo Berg	3EF
@@ -761,7 +760,7 @@ Ju Ho-yeon	3EFǬ
 Juho Ylikorpi	3m
 Ju Hsiang-hung	3E
 Ju Hui	3E
-Juhvelt	3ȇ
+Juhvelt	3Ȅ
 Juhwan Harris-Dyson	3EK
 Juhyeon	3m
 An Ju-hyeong	3EFĮǬ

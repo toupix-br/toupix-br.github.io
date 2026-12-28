@@ -1,4 +1,4 @@
-Heinz	3Ȃ
+Heinz	3ǿ
 Heinz Aben	3EFǣ
 Heinz Abosch	3W
 Heinz Ackermann	3cy
@@ -41,7 +41,7 @@ Heinz Bader	3E
 Heinz Badewitz	3d
 Heinz Bake	3EFǣ
 Heinz Ball	3c
-Heinz Bäni	3EFǯ
+Heinz Bäni	3EF
 Heinz Banschewitz	3EFǣ
 Heinz Barmettler	3EFǫǭ
 Heinz Barth	3s
@@ -140,7 +140,7 @@ Heinz Bruckschwaiger	3aps
 Heinz Brüdigam	3W
 Heinz Bruno Gallée	3pr
 Heinz-Bruno Krieger	3W
-Heinz Brzoska	3pǳ
+Heinz Brzoska	3p
 Heinz Buchholz	3p
 Heinz Bude	3ě
 Heinz Budion	3EFǣ
@@ -167,14 +167,14 @@ Heinz Cassebaum	3c
 Heinz Cassirer	3f
 Heinz Cattani	3E
 Heinz Chen	1mĨ
-Heinz-Christian	3ȏ
+Heinz-Christian	3Ȍ
 Heinz Christian Pander|Christian Heinrich Pander	3Qcy
 Heinz Chur	3m
 Heinz Cibulka	3W
 Heinz Clémençon	3cy
 Heinz von Cleve|Heinz Cleve	3am
 Heinz Conradi	3EFǣ
-Heinz Conrads	3amǳ
+Heinz Conrads	3am
 Heinz Coubier	3W
 Heinz Cramer	3muĝ
 Heinz Crawatzo	3EFǣ
@@ -201,7 +201,7 @@ Heinz Detlef Wüpper	3s
 Heinz D. Heisl	3Wm
 Heinz Diedrich Wulff	3cy
 Heinz Diesen	3EFǣ
-Heinz-Dieter	3ȏ
+Heinz-Dieter	3Ȍ
 Heinz-Dieter Borgmann	3EFǣ
 Heinz-Dieter Derigs	3EF
 Heinz-Dieter Ebbinghaus	3Wcft
@@ -230,7 +230,7 @@ Heinz-Dietrich Doebner	3c
 Heinz Dietrich Kenter	3Wad
 Heinz-Dietrich Steinmeyer	3c
 Heinz Dietzsch	3EFǣ
-Heinz Ditgens	3CEFǣǭ
+Heinz Ditgens	3CEFǣ
 Heinz D. Kurz	3ě
 Heinz Dobler	3EFcǣ
 Heinz Dodenhoff	3Wp
@@ -254,13 +254,13 @@ Heinz D. Stuckmann	3W
 Heinz Dubois	3mp
 Heinz Duchhardt	3ě
 Heinz Dunkhase	3d
-Heinze	3Ȃ
+Heinze	3ǿ
 Heinz Eberhard Strüning	3Wp
 Heinz Ebert	3cky
 Heinz Ebke	3EFgǣ
 Heinz Ebner	3p
 Heinz Eckert	3hm
-Heinz Eckner	3Wamǳ
+Heinz Eckner	3Wam
 Heinz Edelstein	3m
 Heinz Eduard Tödt	3f
 Heinz Egger	3p
@@ -278,14 +278,14 @@ Heinz Elsässer	3EF
 Heinz Elzemann	3EFǣ
 Heinz Elzner	3CEFǣ
 Heinz Emigholz	3ad
-Heinz Emmerich	3EFǣǭ
+Heinz Emmerich	3EFǣ
 Heinz Engelhardt	3cĔ
 Heinz Engelmann	3Wa
 Heinz Engl	3ct
 Heinz Entner	3W
 Heinz Eppelein	3EP
 Heinz Erbstößer	3Eī
-Heinz Erhardt	2Wamǳǵ
+Heinz Erhardt	2Wamǳ
 Heinz-Erich Gödecke	3m
 Heinz Erich Wichmann	3ct
 Heinz Roemheld|Heinz Eric Roemheld	3mē
@@ -373,7 +373,7 @@ Heinz Geese	3hmĨ
 Heinz Geilfus	3p
 Heinz Geisler	3mu
 Heinz Geisser	3muĀ
-Heinz-Georg	3ȏ
+Heinz-Georg	3Ȍ
 Heinz Georg Baus	3Ğ
 Heinz-Georg Kamler	3Eī
 Heinz Georg Linke	3hm
@@ -441,12 +441,12 @@ Heinz Grigat	3a
 Heinz Grill	3EW
 Heinz Grillitsch	3cy
 Heinz Grobat	3E
-Heinz Gröning	3mǳ
+Heinz Gröning	3m
 Heinz Grosch	3W
 Heinz Grothe	3W
 Heinz Gruchot	3ps
 Heinz Grünbeck	3EFgǣ
-Heinz Gründel	3EFǣǯ
+Heinz Gründel	3EFǣ
 Heinz Grzella	3EFǣ
 Heinz G. Tillmann	3ct
 Heinz G. Tunner	3cy
@@ -477,7 +477,7 @@ Heinz Hammer	3EFǣ
 Heinz Hänel	3cy
 Heinz Hanus	3ad
 Heinz Hapke	3E
-Heinz-Harald	3ȏ
+Heinz-Harald	3Ȍ
 Heinz Harnisch	3EFǣ
 Heinz Harst	3E
 Heinz Hartmann	2CEFĔěǣ
@@ -553,7 +553,7 @@ Heinz Hofer	3Eī
 Heinz Hoffmann	2ĝ
 Heinz Hoffmeister	3Ws
 Heinz Hofmann	2EFghmǣ
-Heinz Höher	3CEFǣǯ
+Heinz Höher	3CEFǣ
 Heinz Hohlfeld	3EX
 Heinz Hohmann	3EFp
 Heinz Höhne	3Wmě
@@ -618,7 +618,7 @@ Heinz J. Duell	3p
 Heinz Jenni	3E
 Heinz Jergens	3EFǣ
 Heinz J. Nowarra	3Wě
-Heinz Joachim	1mȏ
+Heinz Joachim	1mȌ
 Heinz-Joachim Fischer	3W
 Heinz-Joachim Goll	3EFǣ
 Heinz-Joachim Rothenburg	3Eī
@@ -734,14 +734,14 @@ Heinz-Konrad Fenn	3hm
 Heinz Koppel	3p
 Heinz Köppendörfer	3W
 Heinz Köpping	3EF
-Heinz Kördell	3EFǣǯ
+Heinz Kördell	3EFǣ
 Heinz Korn	3Wm
 Heinz Körner	2CEFW
 Heinz Korpjuhn	3EF
 Heinz Körvers	3E
 Heinz Kramer	3EW
 Heinz Kraschutzki	3W
-Heinz Kratochwil	3Wmǵ
+Heinz Kratochwil	3Wm
 Heinz Kreißel	3EFǣ
 Heinz Krekeler	3c
 Heinz Krenn	3E
@@ -853,7 +853,7 @@ Heinz-Lothar Worm	3WĴ
 Heinz Lowin	3EFǣ
 Heinz L. Pistol|Heinz Ludwig Pistol	3rs
 Heinz Lubanski	3EF
-Heinz Lucas	1CEFǣǭ
+Heinz Lucas	1CEFǣ
 Heinz Lucke	3E
 Heinz Luckenbach	3p
 Heinz Lüder	3c
@@ -989,7 +989,7 @@ Heinz Ostheimer	3EG
 Heinz Ostner	3EFǓǣ
 Heinz Otten	3CEFǣ
 Heinz Otterson	3ps
-Heinz-Otto	3ȏ
+Heinz-Otto	3Ȍ
 Heinz Otto Berkenkamp	3cy
 Heinz Otto Cordes	3ct
 Heinz-Otto Kreiss	3ct
@@ -1019,7 +1019,7 @@ Heinz Pentzlin	3ě
 Heinz Penzlin	3cy
 Heinz Perne	3Wm
 Heinz Perschke	3W
-Heinz Peter	1psȏ
+Heinz Peter	1psȌ
 Heinz-Peter Baecker	3W
 Heinz-Peter Buchberger	3EFǣ
 Heinz Peter Geißler	3W
@@ -1211,7 +1211,7 @@ Heinz Schiestl	3s
 Heinz Schietzelt	3p
 Heinz Schifferdecker	3p
 Heinz Schilchegger	3E
-Heinz Schilcher	3CEFǜǯ
+Heinz Schilcher	3CEFǜ
 Heinz Schildan	3E
 Heinz Schilling	2Wcě
 Heinz Schillinger	3p
@@ -1297,7 +1297,7 @@ Heinz Siegfried Henker	3cy
 Heinz Sielmann	3Wcdyǽ
 Heinz-Sigurd Raethel	3cy
 Heinz Simmer	3EF
-Heinz Simmet	3EFǣǯ
+Heinz Simmet	3EFǣ
 Heinz Simon Keller	3a
 Heinz Singer	3E
 Heinz Sittner	3EFǣ
@@ -1326,7 +1326,7 @@ Heinz Steinberger	3E
 Heinz Steinborn	3EFǣ
 Heinz Steinert	3ě
 Heinz Steinitz	3cy
-Heinz Steinmann	3EFǣǭ
+Heinz Steinmann	3EFǣ
 Heinz Steinschulte	3EK
 Heinz Steinwedel	3EFǣ
 Heinz Stemmer	3EFǣ
@@ -1411,7 +1411,7 @@ Heinz Ungureit	3d
 Heinz-Uwe Haus	3a
 Heinz-Uwe Küenle	3ct
 Heinz van den Hövel	3EF
-Heinz van Haaren	3EFǩǯ
+Heinz van Haaren	3EFǩ
 Heinz van Teeseling	3p
 Heinz Vegh	3W
 Heinz Velten	3p

@@ -1,14 +1,14 @@
-MAA	3WmǴ
+MAA	3Wm
 M.A Abdul Qadir Musliyar	3W
-Maack	3Ȃ
-MAAD	3DmǴ
+Maack	3ǿ
+MAAD	3Dm
 Ma'ad al-Jubouri	3W
-Maader	3Ȃ
+Maader	3ǿ
 Maadhav Deochake|Maadhav C Deochake	3a
 Maadhavi Latha	3a
 Maadhu Balaji	3a
-Maadiar	3mǲ
-Maad Ibrahim	3EFǬǭ
+Maadiar	3m
+Maad Ibrahim	3EFǬ
 Maadu Diabaté	3m
 Ma Aeint	3Wd
 Maa el-Ainin	3W
@@ -61,11 +61,11 @@ Maaja Paavo	3cy
 Maaja Ranniku	3EX
 Maaja Vadi	3ě
 Maajid Nawaz	2W
-Maak	3Ȃ
+Maak	3ǿ
 Maakan Tounkara	3E
 Maaka Pohatu	3am
 Ma'ake Kemoeatu	3EĪ
-Maaker	3ȇ
+Maaker	3Ȅ
 Maakii|Mākii	3amķ
 Maaki Yamazaki	3EĮ
 Maako Härönen	3mu
@@ -95,7 +95,7 @@ Maamar Bengriba	3E
 Mâamar Bentoucha	3EFǪ
 Maamar Bettayeb	3c
 Mā. Amarēcaṉ	3W
-Maamar Mamouni	3CEFǢǪǯ
+Maamar Mamouni	3CEFǢǪ
 Maâmar Ousser	3EFǢǪ
 Maâmar Youcef	3EFǪ
 Ma'ama Vaipulu	3E
@@ -104,7 +104,7 @@ M. A. Ameer	3EF
 Maame Esi Acquah Taylor	3eǴ
 MaameYaa Boafo	3a
 Maami Snellman	3W
-Maamoon	3Ȍ
+Maamoon	3ȉ
 Maamoun Elmeligy	3m
 Maan Abdullah Sarsam	3r
 Maan Albuz Bey	3W
@@ -114,7 +114,7 @@ Ma Anand Yashu	3m
 Maana Patel	3EN
 Maanasi	3W
 Maan de Steenwinkel	3m
-Maandi	3ȇ
+Maandi	3Ȅ
 Maangchi	3ǲ
 Maan Hamadeh	3mĨ
 Maani Petgar	3d
@@ -133,7 +133,7 @@ Maa'olàaynayn ben Atique	3W
 Maaoua Etoumi	3E
 Maaouya Ould Sid'Ahmed Taya	2Ǻ
 maaraion	3m
-Maaran Lala	3CEFǮ
+Maaran Lala	3CEF
 Maara Sobekhotep	3ę
 Maar Bonifác	3ě
 Maarcos	3m
@@ -187,7 +187,7 @@ Maarit Peltomaa	3a
 Maarit Peltoniemi	3m
 Maarit Poussa	3a
 Maarit Raiskio	3E
-Määrits	3ȇ
+Määrits	3Ȅ
 Maarit Sihvonen	3EN
 Maarit Tastula	3d
 Maarit Toivanen-Koivisto	3ě
@@ -202,7 +202,7 @@ Maarja Jakobson	3a
 Maarja Johanna Mägi	3a
 Maarja Kangro	2Wǵ
 Maarja Kruusmaa	3cl
-Maarja-Liis Ilus	2mȀ
+Maarja-Liis Ilus	2m
 Maarja Lõhmus	3f
 Maarja Merivoo-Parro	3amě
 Maarja Mitt	3a
@@ -222,7 +222,7 @@ Maarja Undusk	3W
 Maarja Vardja	3hm
 Maar Julius Lange	3p
 Maarof Saad	3W
-Maaroos	3ȇ
+Maaroos	3Ȅ
 Maarouf Al Rasafi	3Wǵ
 Maarouf Youssef	3EFǪ
 Maarten Altena	3mĀ
@@ -335,7 +335,7 @@ Maarten Ploeg|Maarten van der Ploeg	3mpu
 Maarten Poldermans	3c
 Maarten Pouwels	3EFǩ
 Maarten Rademakers	3EK
-Maartens	3ȉ
+Maartens	3Ȇ
 Maarten Schenk	3f
 Maarten Schmidt	2c
 Maarten Schollaardt	3E
@@ -406,7 +406,7 @@ Maarten Vink	3CEFǩ
 Maarten Vlasselaer	3EĬ
 Maarten Vonder	3W
 Maarten Vorwerk	3m
-Maarten Vrolijk	3Wǵ
+Maarten Vrolijk	3W
 Maarten Wansink	3a
 Maarten Welbergen	3p
 Maarten Westenrode	3W
@@ -418,7 +418,7 @@ Maarten Woudenberg	3EFǩ
 Maarten Wynants	3EĬ
 Maarten Zwollo	3s
 Maartin Allcock	3mu
-Maartje	3ȏ
+Maartje	3Ȍ
 Maartje Boudeling	3o
 Maartje Damen	3ES
 Maartje de Jonge	3EX
@@ -448,7 +448,7 @@ Maartje Wortel	3W
 Maarty Leunen	3EK
 Maaruf Mahmud	3W
 Maaru Yui	3a
-Maas	3Ȃ
+Maas	3ǿ
 MAASAI	3m
 Maasa Igarashi	3a
 Maasa Ikegami	3E
@@ -458,18 +458,18 @@ Maasa Miyoshi	3m
 Maasa Sudo	3am
 Maasa Yamada	3a
 Maas Bronkhuyzen	3a
-Maase	3Ȃȉ
-Maaseide	3ȉ
-Maaser	3ȇ
-Maasik	3ȇ
-Maasikas	3ȇ
-Maasing	3ȇ
-Maaskant	3ȉ
+Maase	3ǿȆ
+Maaseide	3Ȇ
+Maaser	3Ȅ
+Maasik	3Ȅ
+Maasikas	3Ȅ
+Maasing	3Ȅ
+Maaskant	3Ȇ
 Maason Smith	3EĪ
-Maaß	3Ȃ
-Maassen	3ȉ
+Maaß	3ǿ
+Maassen	3Ȇ
 Ma. Assunta Cuyegkeng	3cl
-Maastik	3ȇ
+Maastik	3Ȅ
 Maasung	3m
 Maas van Altena	3p
 Maas van Beek	3E
@@ -477,9 +477,8 @@ Maas van der Feen	3ET
 Maas Willemsen	3EFǩ
 Maata Horomona	3a
 Maa Tanuvasa	3EĪ
-Maataso	3ǲ
 Maat Daniel Caprini	3EFǤ
-Maate Keita	3amǳ
+Maate Keita	3am
 Maathalai Karthigesu	3W
 Maath Alousi	3Wpr
 Maathorneferuré	2ǻ
@@ -494,11 +493,11 @@ Maâti Monjib	3ě
 Maati Rehor	3m
 Maatkare Mutemhat	3ǻ
 Maatkheperre Shoshenq	3ǻ
-Maatouk	3Ȍ
-Maatsen	3ȉ
+Maatouk	3ȉ
+Maatsen	3Ȇ
 Ma'ava Ave	3E
-Maavara	3ȇ
-Maaya	3ȋ
+Maavara	3Ȅ
+Maaya	3Ȉ
 Maaya Asō	3a
 Maaya Hirano	3E
 Maaya Matsugi	3E
@@ -522,8 +521,8 @@ Maayan Zikri	3ET
 Maaya Ochiai	3EW
 Maaya Ono	3a
 Maaya Rajeshwaran Revathi	3ET
-Maaya Sakamoto	2WamȀ
-Maaya Sako	3EFǬǭ
+Maaya Sakamoto	2Wam
+Maaya Sako	3EFǬ
 Maaya Shiota	3EFjǬ
 Maaya Torigoe	3a
 Maaya Uchida	2am

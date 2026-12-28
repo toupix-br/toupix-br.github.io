@@ -1,26 +1,26 @@
 Faubert Bolivar	3W
 Faubion Bowers	3Wc
-Fauchald	3ȉ
-Fauché	3Ȇ
+Fauchald	3Ȇ
+Fauché	3ȃ
 Faucher de Saint-Maurice	3W
-Faucheur	3Ȇ
-Faucheux	3ȄȆ
-Fauci	3ȁ
-Faucit	3Ȅ
-Faucon	3Ȇ
-Faudel	2mȀ
-Fauerbach	3Ȃ
-Faugère	3Ȇ
+Faucheur	3ȃ
+Faucheux	3ȁȃ
+Fauci	3Ǿ
+Faucit	3ȁ
+Faucon	3ȃ
+Faudel	2m
+Fauerbach	3ǿ
+Faugère	3ȃ
 Fauja Singh	2Eī
-Faul	3Ȃ
+Faul	3ǿ
 Faulenz*A	3mķ
-Fauler	3Ȃ
-Faulhaber	3Ȃ
+Fauler	3ǿ
+Faulhaber	3ǿ
 Faulieu.	3m
-Faulkner	3ȄȊ
-Faull	3Ȃ
+Faulkner	3ȁ
+Faull	3ǿ
 Fäulnis	3m
-Faulstich	3Ȃ
+Faulstich	3ǿ
 Faultline	3Dm
 Faulua Makisi	3E
 Faul & Wad Ad|Faul & Wad	3m
@@ -28,38 +28,37 @@ Faulwetter Eckárd	3r
 Fauma Defril Jumra	3E
 Faumi Syahreza	3EFǬ
 Fauna Hodel	3W
-Faune A. Chambers	3aeǴǷ
+Faune A. Chambers	3aeǷ
 Faun Fables	3m
-Fauntleroy	3Ȅ
+Fauntleroy	3ȁ
 Faunts	3mċ
-Faupel	3Ȃ
+Faupel	3ǿ
 Fauquembergue	3ct
-Faur	3ȄȆ
+Faur	3ȁȃ
 Faure Chomón	3ě
 Faure Gnassingbé|Faure Essozimna Gnassingbé	1ěǺ
 Faurellia Fadhilla	3a
 Fauride Nicomedan	3W
-Faurie	3Ȇ
-Faus	3ȅ
+Faurie	3ȃ
+Faus	3Ȃ
 Fausat Balogun	3a
-Fauser	3Ȃ
-Faust	3Ȃ
-Fausta	2ǻȍ
+Fauser	3ǿ
+Faust	3ǿ
+Fausta	2ǻȊ
 Fausta Avelli	3a
 Fausta Cialente	3W
 Fausta Cornelia	3ǻ
-Fausta Donati de Conti	3Wǵ
+Fausta Donati de Conti	3W
 Fausta Gantús	3Wě
 Fausta Garavini	3W
 Fausta Labia	3Om
 Fausta Marianovic	3W
-Fausta Morganti	3Ǻ
 Fausta of Bourges	3ėǻ
 Fausta of Cyzicus	3ėǻ
 Fausta of Sirmium	3ė
 Fausta Quintavalla	3Eī
 Fausta Shakiwa Mosha	3clĔ
-Faustas Kirša	3Wǵ
+Faustas Kirša	3W
 Faustas Latėnas	3m
 Fausta Šostakaitė	3E
 Fausta Squatriti	3ps
@@ -75,7 +74,7 @@ Faustí Barberà Martí|Faustí Barberà i Martí	3Ĕ
 Faustilla	3ǻ
 Faustina|Faustina the Younger	2ǻ
 Faustina a Maior|Faustina the Elder	2ǻ
-Faustina Ampah	3EFjǪǭ
+Faustina Ampah	3EFjǪ
 Faustina Bordoni	2Oam
 Faustina Bracci Armellini	3p
 Faustina degli Azzi	3W
@@ -113,7 +112,7 @@ Faustin Ens	3Wě
 Faustine Parra	3EK
 Faustine Robert	3EFjǢ
 Faustine Roux	3EFjǢ
-Faustini	3ȁ
+Faustini	3Ǿ
 Faustinian of Bologna	3ǻ
 Faustin Jeanjean	3hm
 Faustin Kordík	3m
@@ -121,10 +120,10 @@ Faustin Makokha	3E
 Faustin Mparabanyi	3E
 Faustin Munene	3ĝ
 Faustin Nzeza	3EFǪ
-Faustino|Faustinus	3BEėĢǻȍ
+Faustino|Faustinus	3BEėĢǻȊ
 Faustino Aguilar	3W
 Faustino Aizkorbe	3ps
-Faustino Alonso	3EFǫǮ
+Faustino Alonso	3EFǫ
 Faustino Álvarez del Manzano	3W
 Faustino Amiano	3ES
 Faustino Ande García	3W
@@ -285,7 +284,7 @@ Fausto Cornélio Sula Lúculo|Faustus Cornelius Sulla	3ǻ
 Fausto Cruz	3EĮ
 Fausto Cunha	3w
 Fausto Daolio	3EFǑǤ
-Fausto De Amicis	3EFǬǭ
+Fausto De Amicis	3EFǬ
 Fausto de Bizâncio|Faustus of Byzantium	2ě
 Fausto de Freitas e Castro	3ĳ
 Fausto Delhuyar|Fausto Elhuyar	2c
@@ -334,7 +333,7 @@ Fausto González	3CEFgǫ
 Fausto González Hermosa	3W
 Fausto Gozzi	3ct
 Fausto Gresini	2EP
-Fausto Grillo	3EFĦǭ
+Fausto Grillo	3EFĦ
 Fausto Guedes Teixeira	3W
 Fausto Guerzoni	3a
 Fausto Hernández Casajuana	3W
@@ -392,7 +391,7 @@ Fausto Padín	3a
 Fausto Pajar	3W
 Fausto Papetti	3hmĀĒ
 Fausto Paravidino	3Wad
-Fausto Pari	3EFǗǝǤǯ
+Fausto Pari	3EFǗǝǤ
 Fausto Parisi	3C
 Fausto Penna	3EĬ
 Fausto Pinato	3ĳ
@@ -418,14 +417,14 @@ Fausto Rocha Jr.|Fausto Rocha	3IıĲĳ
 Fausto Roma	3ps
 Fausto Romitelli	3m
 Fausto Rossi	3EFmǒǤǯ
-Fausto Rossini	3EFǤǮ
+Fausto Rossini	3EFǤ
 Fausto Ruesga	3EK
 Fausto Rughesi	3r
 Fausto Ruiz	3EFǫǬ
 Fausto Russo Alesi	3a
 Fausto Sabeo	3W
 Fausto Salicioni	3EFĦ
-Fausto Salsano	3CEFǝǤǯ
+Fausto Salsano	3CEFǝǤ
 Fausto Salvatori	3Wǵ
 Fausto Sampaio	3p
 Fausto Santini	3Eī
@@ -439,7 +438,7 @@ Fausto Steinwandter	3AE
 Fausto Stiz	3EĬ
 Fausto Sucena Rasga Filho	3AEK
 Fausto Tenzi	3Om
-Fausto Tienza	3EFǠǦǯ
+Fausto Tienza	3EFǠǦ
 Fausto Tommei	3am
 Fausto Topete	3ĝ
 Fausto Tosi	3E
@@ -447,7 +446,7 @@ Fausto Tozzi	3ad
 Fausto Vagnetti	3p
 Fausto Valsecchi	3Wǵ
 Fausto Vargas	3EFǫǬ
-Fausto Vera	2EFĦǘǯǲ
+Fausto Vera	2EFĦǘǯ
 Fausto Veranzio	2crǼ
 Fausto Verdial	3Wa
 Fausto Vicino	3EFǤ
@@ -463,25 +462,24 @@ Fausto Zosne	3m
 Faust Pachler	3W
 Faustus	3mǻ
 Faustus of Milan	3ǻ
-Faustyna Fugińska	3ǲ
 Faustyn Juliusz Cengler	3s
 Faustyn Kulczycki	3hm
 Faustyn Łopatyński	3Wm
 Faustyn Piasek	3hm
 Faustyn Żyliński	3Ohm
 Fausztin Palotás	3W
-Faut	3ȂȄ
-Fauteux	3Ȇ
-Fauth	3Ȃ
+Faut	3ǿȁ
+Fauteux	3ȃ
+Fauth	3ǿ
 Fautino de los Santos	3EĮ
 Fautua Otto	3E
-Fautz	3Ȃ
+Fautz	3ǿ
 Fauve	3m
-Fauveau	3Ȇ
+Fauveau	3ȃ
 Fauve Bastiaenssen	3EKĬ
 Fauve Geerling	3a
 Fauve Hautot	3a
-Fauvel	3Ȇ
+Fauvel	3ȃ
 Fauver	3BE
 Fauve Snauwaert	3E
 Fauvette	3m

@@ -40,7 +40,7 @@ Yohan Betsch	3EFǢ
 Yohan Bilingi	3EFǢǪ
 Yohan Blake	2E
 Yohan Bocognano	3EFǢ
-Yohan Boli	3EFǢǮ
+Yohan Boli	3EFǢ
 Yohan Borðoy	3EF
 Yohan Bouzin	3EFǢ
 Yohan Brouckaert	3EF
@@ -48,7 +48,7 @@ Yohan Brun	3EFǢ
 Yohan Cabaye	2ǯ
 Yohan Cassubie	3EFǢ
 Yohan Cauquil	3EĬ
-Yohance Marshall	3EFǭ
+Yohance Marshall	3EF
 Yohance Nicholas	3EK
 Yohan Chanuka	3E
 Yohan Chateauraynaud	3E
@@ -56,11 +56,11 @@ Yohan Chaverra	3Eī
 Yohan Choupas	3EK
 Yohan Congio	3EFǢ
 Yohan Cousin	3E
-Yohan Croizet	3EFǢǭ
+Yohan Croizet	3EFǢ
 Yohan Cumana	3EFǫ
 Yohan Delattre|Yohann Delattre	3E
-Yohan Demoncy	3EFǢǯ
-Yohan Démont	3CEFǢǭ
+Yohan Demoncy	3EFǢ
+Yohan Démont	3CEFǢ
 Yohander Méndez	3E
 Yohan de Silva	3E
 Yohan Di Tommaso	3EFǢ
@@ -99,7 +99,7 @@ Yohanis Algaw	3Eī
 Yohanis Tjoe	3EFǬ
 Yohan Kely Viola	3EFǫ
 Yohan Kende	3EN
-Yoann Lachor|Yohan Lachor	3CEFǢǭ
+Yoann Lachor|Yohan Lachor	3CEFǢ
 Yohan Le Berre	3Eī
 Yohan Le Bourhis	3EFǬ
 Yohan Lidon	3EU
@@ -113,7 +113,7 @@ Yohan Montès	3E
 Yohan M'Vila	3EFǪ
 Yohanna Barnaba Abdallah	3ě
 Yohanna Febianti	3m
-Yohanna Idha	3adǴ
+Yohanna Idha	3ad
 Yohanna Kure	3ĝ
 Yohanna Lhopital	3E
 Yohanna Logan	3em
@@ -145,13 +145,13 @@ Yohannes Tefera	3Eī
 Yohannes Tikabo	3m
 Yohannes Tilahun	3EFǪ
 Yohannes Truneh	3ct
-Yohann Eudeline	3EFǢǯ
+Yohann Eudeline	3EFǢ
 Yohann Gène	3EĬ
 Yohann Kouam	3Wd
 Yohann Lacroix	3EFgǢ
 Yohann Lasimant	3EFǢ
 Yohann Le Provost	3E
-Yohann Magnin	3EFǢǯ
+Yohann Magnin	3EFǢ
 Yohann Malory|Malory	3mķ
 Yohann Mercier	3EFǢ
 Yohann Misse	3E
@@ -168,7 +168,7 @@ Yohann Simon	3EĬ
 Yohann Taberlet	3E
 Yohann Tchouaffe	3EK
 Yohann Thuram-Ulien	3CEFgǢ
-Yohann Tihoni	3EFǢǮ
+Yohann Tihoni	3EFǢ
 Yohann Tschoi	32hm
 Yohann Vincent	3E
 Yohann Vivalda	3E
@@ -176,12 +176,11 @@ Yohanny Valera	3EĮ
 Yohann Zveig	3m
 Yohan Orabé	3E
 Yohan Orozco	3EFǫǬ
-Yohan Pawer	3ǲ
 Yohan Peter	3E
 Yohan Pillon	3cy
 Yohan Pino	3EĮ
 Yohan Ramírez	3EĮ
-Yohan Roche	3EFǢǪǭ
+Yohan Roche	3EFǢǪ
 Yohan Rossel	3EP
 Yohan Soysa	3E
 Yohansson Nascimento	3ī
@@ -192,8 +191,7 @@ Yohan Traore	3EK
 Yohan Zaradzki	3Eī
 Yohan Zetuna	3EFǬ
 Yō Hatano	3W
-Yo-hei	3mȋ
-Yohei Akiyama	3ǲ
+Yo-hei	3mȈ
 Yōhei Arai	3m
 Yōhei Azakami	3a
 Yōhei Fujita	3Eaǰ
@@ -225,7 +223,7 @@ Yōhei Koyama	3E
 Yōhei Kumabe	3a
 Yohei Kurakawa	2EFǬǭ
 Yohei Kuroda	3m
-Yohei Maeda	3EFǬǯ
+Yohei Maeda	3EFǬ
 Yohei Matsukado	3a
 Yōhei Matsuoka	3a
 Yōhei Miyake	3m
@@ -270,7 +268,7 @@ Yohei Shinada	3E
 Yōhei Shinomiya	3E
 Yohei Sugai	3Eī
 Yōhei Sugita	3p
-Yohei Suzuki	2EFMdgǬǭ
+Yohei Suzuki	2EFMdgǬ
 Yōhei Tadano	3a
 Yōhei Takahashi	3d
 Yohei Takai	3E

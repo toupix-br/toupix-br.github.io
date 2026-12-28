@@ -1,5 +1,5 @@
 ALL	3mċČ
-Alla	2mėǻȏ
+Alla	2mėǻȌ
 Alla Abdalova	3am
 Alla Abdulovna Alieva	3cly
 Alla Abelyeva	3a
@@ -38,7 +38,7 @@ Alla Borissowna Pokrowskaja|Alla Pokrovskaya	3a
 Alla Borodina	3cl
 Alla Bossart	3Wǵ
 All About Angels	3m
-All About Eve	3mǿȀ
+All About Eve	3m
 All About She	3m
 Alla Brosterman	3mĨ
 Alla Bruletova	3Ǵ
@@ -92,7 +92,7 @@ Alla Grinfeld	3EX
 Alla Grishchenkova	3EN
 Alla Gryaznova	3ě
 Alla Gutnikova	3a
-Allah	3ȄȊ
+Allah	3ȁ
 Alla Hasanova	3EV
 Alla Havrylenko	3n
 Allah Bakhsh	3EF
@@ -130,7 +130,7 @@ Allah Yar Khan Jogi	3W
 Allahyar Sayyad|Allahyar Sayyadmanesh	2EFǬǮ
 Alla Ilchun	3Ǵ
 Alla Ilushka	3Ǵ
-Allain	3Ȇ
+Allain	3ȃ
 Allain Bougrain-Dubourg	3cdy
 Allain Dhurtal	3a
 Allain Ganapin	3E
@@ -140,9 +140,9 @@ Allain Leprest	3m
 Allain Provost	3r
 Allain Renoux	3p
 Allain Roy	3E
-Allaire	3Ȇ
+Allaire	3ȃ
 Allaire du Pont	3E
-Allais	3Ȇ
+Allais	3ȃ
 Alla Isachenka	3ě
 Allaith Hajjo	3d
 Alla Jakovleva	3EĬ
@@ -183,10 +183,10 @@ Allal Ben Kassou	3EFgǪ
 Allal El Hajjam	3W
 Alla Levashova	3e
 Alla Levonyan	3m
-Allali	3Ȇ
+Allali	3ȃ
 Alla Lilleorg	3n
 Allal Lakhdimi	3W
-Al-Lal Mohamed Amar	3EFǠǦǭ
+Al-Lal Mohamed Amar	3EFǠǦ
 Alla Loboda	3E
 Allalou	3Wam
 Allal Saoudi	3Eī
@@ -194,7 +194,7 @@ Alla Lukanova	3cl
 Allal Yaâla	3m
 Alla Lyovushkina	3Ĕ
 Alla Lysenko	3ESV
-Alla Lyshafay	3CEFjǭ
+Alla Lyshafay	3CEFj
 Alla Lytvynko	3cl
 Allama Ali Khan Abro	3W
 Allama Arshad Hassan	3W
@@ -233,7 +233,7 @@ Allamraju Rangasai Kavi	3W
 Allamraju Subrahmanyakavi	3Wǵ
 Alla Mykhailivna Pleshkanovska	3r
 Alla Mykolenko	3W
-Allan	3ĢǙȄ
+Allan	3ĢǙȁ
 Allan Rodrigues de Souza|Allan	2BEǐǯ
 Allan Marques Loureiro|Allan	2ǈǎǝǯ
 Allan Abbass	3Ĕ
@@ -243,7 +243,7 @@ Allan A. Davidson	3Q
 Allan Adolf Salo	3p
 Allana Ferguson	3E
 Allan Agar	3E
-Allan A. Goldstein	3adǴǶ
+Allan A. Goldstein	3ad
 Allana Harkin	3ad
 Allanah Harper	3W
 Allan Ahlberg	3W
@@ -266,7 +266,7 @@ Allan Andersson	1EWp
 Allan Anthony Costly	3CEFǫǭ
 Allan Antliff	3ě
 Allan Arbus	2aǶ
-Allan Arenfeldt Olesen	3EFǭ
+Allan Arenfeldt Olesen	3EF
 Allan Arigoni	3EF
 Allan Arkush	3ad
 Allan Armitage	3cy
@@ -286,7 +286,7 @@ Allan Bak Jensen	3EF
 Allan Baldwin	3E
 Allan Ball	3EFg
 Allan Balmain	3cy
-Allan Banegas	3EFǫǯ
+Allan Banegas	3EFǫ
 Allan Barcellos	3C
 Allan Barns-Graham	3p
 Allan Barreto da Silva	3BEǈǟ
@@ -329,7 +329,7 @@ Allan Boler	3E
 Allan Bondesson	3p
 Allan Border	3E
 Allan Borgefors	3EP
-Allan Borgvardt	3EFǮ
+Allan Borgvardt	3EF
 Allan Borman Hutchins	3c
 Allan Borodin	3c
 Allan Botschinsky	3ahmĀ
@@ -346,7 +346,7 @@ Allan Brodie	3c
 Allan Broman	3E
 Allan Bromley	3cě
 Allan Brooks	3cpy
-Allan Brown	1CEFǬǮǯ
+Allan Brown	1CEFǬ
 Allan Browne	3EmĀ
 Allan Bryce	3E
 Allan Buchanan|Buck Buchanan	3E
@@ -358,7 +358,7 @@ Allan Butterfield	3c
 Allan Caidic	3EK
 Allan Callow	3E
 Allan Cameron	1EW
-Allan Campbell	1EFcyĔǯ
+Allan Campbell	1EFcyĔ
 Allan Campbell McLean	3W
 Allan Cárcamo	3EF
 Allan Carelli Aragão	3cky
@@ -399,7 +399,7 @@ Allan Clausen	3a
 Allan Clayton	3m
 Allan Cockram	3EFǚ
 Allan Codling	3EF
-Allan Cole|Allan Skill Cole	1EFWǮ
+Allan Cole|Allan Skill Cole	1EFW
 Allan Collamore	3EĮ
 Allan Collins	1EF
 Allan Combs	3cyě
@@ -564,7 +564,7 @@ Allan Gorman	3p
 Allan Gorringe	3E
 Allan Gotthelf	3f
 Allan Graco	3E
-Allan Graf	3adǶ
+Allan Graf	3ad
 Allan Graham	1EFps
 Allan Granger	3E
 Allan Grant	1EF
@@ -594,10 +594,10 @@ Allan Hagner	3s
 Allan Hahn	3c
 Allan Hall	1EFWǚ
 Allan Hancock	3c
-Allan Hansen	1EFǮ
+Allan Hansen	1EF
 Allan Harold Chaney	3cy
 Allan Harper	3E
-Allan Harris	1CEFmĀǕǭ
+Allan Harris	1CEFmĀǕ
 Allan Hassell	3E
 Allan Havey	3a
 Allan Havis	3W
@@ -648,7 +648,7 @@ Allan H. Smith-Pardo	3cy
 Allan H. Stevenson	3W
 Allan Octavian Hume|Allan Hume	2cyĔ
 Allan Hunt	3a
-Allan Hunter	1CEFěǭ
+Allan Hunter	1CEFě
 Allan Hutton	3E
 Allan Hyde	3adm
 Allan Iacuone	3EĬ
@@ -701,7 +701,7 @@ Allan Juel Larsen	3EĬ
 Allan Julie	1E
 Allan J. Wilson	1E
 Allan K.	1aǳ
-Allan Kamanga	3EFǪǭ
+Allan Kamanga	3EFǪ
 Allan Kamwanga	3EFǪ
 Allan Kane	3Eī
 Allan Kaprow	2ps
@@ -728,7 +728,7 @@ Allan Kingdom	3m
 Allan Kinghorn	3cy
 Allan Kipyego	3Eī
 Allan Kirk	3cy
-Allan K. Jepsen	3EFǭ
+Allan K. Jepsen	3EF
 Allan Klie	3a
 Allan Klynne	3c
 Allan Knee	3W
@@ -744,11 +744,11 @@ Allan Kress	3a
 Allan Kroeker	3d
 Allan Kuhn	3CEF
 Allan Kwartler	3E
-Allan Kyambadde	3EFǪǯ
+Allan Kyambadde	3EFǪ
 Allan La Fontaine	3E
 Allan Lagerström	3E
 Allan Lagui	3Eī
-Allan Lalín	3EFǫǮ
+Allan Lalín	3EFǫ
 Allan Lamb	3E
 Allan Lane	3aǶ
 Allan Langer	3E
@@ -845,11 +845,11 @@ Allan McMullen	3E
 Allan M. Collins	1ě
 Allan Measures	3E
 Allan Medina	3a
-Allan Melvin	3aǳǶ
+Allan Melvin	3aǶ
 Allan Mennie	3E
 Allan Mfigo Bohomo	3EFǣ
 Allan M. Hornblum	3W
-Allan Michaelsen	3CEFǯ
+Allan Michaelsen	3CEF
 Allan Mikusek	3Wmķ
 Allan Miller	1EadhmǶ
 Allan Mindel	3d
@@ -858,7 +858,7 @@ Allan Mitelman	3p
 Allan Moe Blein	3W
 Allan Moffat	3EP
 Allan Mogensen	3E
-Allan Mohideen	3EFǭ
+Allan Mohideen	3EF
 Allan Möller	3EFĬ
 Allan Moncrieff	3E
 Allan Monk	3Om
@@ -866,11 +866,11 @@ Allan Monkhouse	3W
 Allan Monteiro Dias	3BEĢ
 Allan Monterio	3EU
 Allan Montgomery	3E
-Allan Moon	3Wmǵ
+Allan Moon	3Wm
 Allan Moore	1CEF
 Allan Morales	3EĬ
 Allan Morante	3E
-Allan Mørkøre	3CEFǯ
+Allan Mørkøre	3CEF
 Allan Morre	3EU
 Allan Morrison	3EFg
 Allan Mortensen	3am
@@ -908,7 +908,7 @@ Allano|Allano Brendon de Souza Lima	3ǋǎǯ
 Allan Oakley	3E
 Allan Odhiambo	3EF
 Allan O'Keefe	3a
-Allan Okello	3EFǪǯ
+Allan Okello	3EFǪ
 Allan Olesen	3EF
 Allan Olsen	2EFWamu
 Allan Olson	3p
@@ -918,7 +918,7 @@ Allan Opsahl	3E
 Allan Oras	3EĬ
 Allan Osterlind	3p
 Allan Otte	3p
-Allan Ottey	3EFǮ
+Allan Ottey	3EF
 Allan Outridge	3E
 Allan Oviedo	3CEFǫ
 Allanovy sestry	3m
@@ -1037,7 +1037,7 @@ Allan Segura	3EīǴ
 Allan Seiden	3ě
 Allan Seymour Walker	3Ĕ
 Allan Sharpe	3a
-Allan Sherman	3amǳǾ
+Allan Sherman	3amǳ
 Allan Shields	3E
 Allan Sidebottom	3E
 Allan Sieber	3adı
@@ -1065,14 +1065,14 @@ Allan Sørensen	3mħ
 Allan Sousa|Alan Goncalves Sousa	1BE
 Allan Souza Lima	1ı
 Allan Spear	3Wě
-Allansson	3ȉ
+Allansson	3Ȇ
 Allan Staniforth	3EP
 Allan Stanley	1E
 Allan Stauber	3E
 Allan Staunton	3E
 Allan Steele	3adǶ
 Allan Stephenson	3hm
-Allan Stewart	1CEFampuǳ
+Allan Stewart	1CEFampu
 Allan Stig Rasmussen	3EX
 Allan Stone	3ET
 Allan Strang	3E
@@ -1106,7 +1106,7 @@ Allan Törnberg	3Wm
 Allan Törner	3r
 Allan Torreilles	3E
 Allan Towell	3E
-Allan Trautman	3aǶ
+Allan Trautman	3a
 Allan Travers	3EĮ
 Allan Tremblay	3W
 Allan Trevor	1a
@@ -1131,7 +1131,7 @@ Allan Wade	3Wa
 Allan Walker	1EF
 Allan Wallberg	3s
 Allan Walton	3p
-Allan Wanga	3EFǪǮ
+Allan Wanga	3EFǪ
 Allan Ware	3E
 Allan Warner	3Ĕ
 Allan Warren	1Wa
@@ -1175,7 +1175,7 @@ Allan Woodman	3E
 Allan Woodrow	3WĴ
 Allan Woods	3E
 Allan Worthy	3E
-Allan Wu	1aǴ
+Allan Wu	1a
 Allan Wyon	3s
 Allan York	3EF
 Allan Young	1EFcěǕǖ
@@ -1210,7 +1210,7 @@ Alla Puchkova	3cl
 Alla Pugacheva	1WaĒĨķ
 al-Laqānī	3W
 Alla Rakha	2m
-Allard	3ȂȄȆȏ
+Allard	3ǿȁȃȌ
 Allard Baird	3EĮ
 Allard Blom	3W
 Allard Cornelis Pierson	3r
@@ -1228,7 +1228,7 @@ Allard Plummer	3CEFǫ
 Allard-Rolande Lacerte	3WĴ
 Allard Schröder	3W
 Allard Syperda	3EP
-Allardt	3Ȃ
+Allardt	3ǿ
 Allard Tamminga	3f
 Allard van der Scheer	3a
 Allardyce Mallon	3m
@@ -1246,12 +1246,12 @@ Allar Raja	2ES
 Alla Rubina	3n
 Alla Rustaikis	3Wa
 Al Lary	3EĪĮ
-Allas	3ȇ
+Allas	3Ȅ
 Alla Sahakian	3am
 Allasani Peddana	3Wǵ
 Alla Savchenko	3an
 Alla Schepeleva	3E
-Allase	3ȇ
+Allase	3Ȅ
 Alla Selawry	3clyĔ
 Alla Selina	3EN
 Alla Semak	3a
@@ -1268,10 +1268,10 @@ Alla Sheptytska	3m
 Alla Shesterenko	3p
 Alla Shishkina	2EN
 Alla Shutko	3m
-Allasia	3ȁ
+Allasia	3Ǿ
 Alla Sidorenko	3E
 Alla Sidorovskaya	3EFj
-Allasio	3ȁ
+Allasio	3Ǿ
 Alla Sizova	3n
 Alla Smilenko	3c
 Alla Smirnova	3Eī
@@ -1300,11 +1300,11 @@ Alla Vasilenko	3EĬ
 Alla Vasilevna Gratsjjova	3r
 Alla Vasilyeva	3Whm
 Alla Vazhenina	3E
-Allavena	3ȁ
+Allavena	3Ǿ
 Alla Venkata Rama Rao	3c
 Alla Vereshchagina	3cl
 Al Laverson	3EF
-Alla Vikentiivna Yohansen	3Wpsǵ
+Alla Vikentiivna Yohansen	3Wps
 Alla V. Minikh	3cy
 Alla Volkova	3EFgj
 Alla Volodina	3s
@@ -1329,19 +1329,19 @@ Alla Zhilyaeva	3Eī
 Alla Zhuravleva	3a
 Alla Zvonareva	3E
 ALLBLACK	3Rm
-Allbrook	3Ȅ
+Allbrook	3ȁ
 All City	3m
 All City Steppers	36m
-Allcock	3Ȅ
+Allcock	3ȁ
 Allday	3m
 All Day Green	3m
 AllDay Project	3mđ
 Alldra	36m
-Alldridge	3Ȅ
-Alle	3Ȃ
+Alldridge	3ȁ
+Alle	3ǿ
 Alle Achtung	3m
 Allean Grant	3EF
-Alleaume	3Ȇ
+Alleaume	3ȃ
 Alle Benassi	3Dm
 Alle Bergsma	3E
 Al LeBoeuf	3EĮ
@@ -1359,8 +1359,8 @@ Allef de Andrade Rodrigues	3BE
 Al Lefevre	3EĮ
 Allegaeon	3m
 Allegiance	3m
-Allegonda	3ȏ
-Allegra	3Ȋ
+Allegonda	3Ȍ
+Allegra	3ȇ
 Allegra Acosta	3am
 Allegra Botteghi	3EK
 Allegra Cameron	3W
@@ -1379,13 +1379,13 @@ Allegra Krieger	3m
 Allegra Lapi	3E
 Allegra Lusini	3mĨ
 Allegra McEvedy	3o
-Allegra Poljak	3EFjǮ
+Allegra Poljak	3EFj
 Allegra Stratton	3W
 Allegra Tinnefeld	3a
-Allegra Versace	3eǴ
-Allegretti	3ȁ
+Allegra Versace	3e
+Allegretti	3Ǿ
 Allegretto Nuzi	3pǼ
-Allegri	3ȁ
+Allegri	3Ǿ
 Allegro Facchini	3EFǤ
 Allegro Grandi	3EĬ
 Allegro Swing	3d
@@ -1398,10 +1398,9 @@ Allele	3m
 Allel El Mouhib	3a
 Alleliah Nuguid	3W
 Allelon Ruggiero	3aǶ
-Allemand	3sȆ
-Allemann	3Ȃ
-Allen	2RįǲȂ
-Allena	3Ȋ
+Allemand	3sȃ
+Allemann	3ǿ
+Allen	2Rįǿ
 Allen Aaron Cook	1r
 Allen A. Blaustein	3r
 Allen Adler	3Wc
@@ -1438,7 +1437,7 @@ Allen Behr	3ET
 Allen Bell	1EĬ
 Allen Belobrajdic	3ET
 Allen Benjamin Wilson	1c
-Allenberg	3Ȃ
+Allenberg	3ǿ
 Allen Bergin	3ě
 Allen Bestwick	3W
 Allen Beville Ramsay	3W
@@ -1458,13 +1457,13 @@ The Allen Brothers	3m
 Allen Brown	1EĪ
 Allen Bryant	3EĮ
 Allen Buchanan	3f
-Allen Bula	3CEFǮ
+Allen Bula	3CEF
 Allen Bunn	3mu
 Allen Bunting	3EK
 Allen Burns	3E
 Allen Butler Talcott	3p
 Allen Butterworth	3c
-Allenby	3Ȅ
+Allenby	3ȁ
 Allenby Chilton	3CEFǏǐǥǯ
 Allenby Driver	3EF
 Allen Caldwell	3c
@@ -1509,12 +1508,12 @@ Allen Daniels	3E
 Allen Danziger	3aǶ
 Allen David	1prs
 Allen DeGraffenreid	3EĪ
-Allender	3Ȅ
-Allendesalazar	3ȅ
+Allender	3ȁ
+Allendesalazar	3Ȃ
 Allen Dizon	3a
 Allen Donohoe Kerr	3cy
 Allen Doone	3am
-Allendorf	3Ȃ
+Allendorf	3ǿ
 Allen Doyle	3E
 Allen Drury	3W
 All Ends	3m
@@ -1649,7 +1648,6 @@ Allen Levi	3Wm
 Allen Levrault	3EĮ
 Allen Lewis	1E
 Allen L. Hammond	3W
-Allen Lien	3ǲ
 Allen Limb	3E
 Allen Lin	1m
 Allen Lincoln	3EĪ
@@ -1680,7 +1678,7 @@ Allen Mendler	3W
 Allen Mezquida	3m
 Allen M. Goldman	3c
 Allen Midgette	3apǶ
-Al Miller|Allen Miller	11CEFmĪǬǯ
+Al Miller|Allen Miller	11CEFmĪǬ
 Allen Miller	1Eĭ
 Allen Milner	3E
 Allen Molineux	3m
@@ -1698,9 +1696,9 @@ Allen Newell	2ctěǽ
 Allen Nichols	3EĪ
 Allen Nilan	3E
 Allen Njie	3EF
-Allen Nono	3EFǪǮ
+Allen Nono	3EFǪ
 Allen Norton	3W
-Allen Obando	3EFǫǮ
+Allen Obando	3EFǫ
 Allen O'Bannon	3E
 Allen O. Gamble	3cy
 Allen Oliver	1EF
@@ -1847,21 +1845,21 @@ Al Leong	2EaǶ
 Alleppey Ashraf	3d
 Alleppey Ranganath	3m
 Alleppey Vincent	3a
-Aller	3ȂȄȅ
-Allerhand	3Ȃ
+Aller	3ǿȁȂ
+Allerhand	3ǿ
 Allerik Freeman	3EK
 Al Lerner	3mĨ
-Allers	3Ȃ
+Allers	3ǿ
 Allerseelen	3m
-Allersma	3Ȃ
-Allert	3Ȃ
+Allersma	3ǿ
+Allert	3ǿ
 Allert Meijer	3r
 Allerton Cushman	3ES
 Allert Warners	3r
 Allertz	3m
 The Aller Værste!	36m
 Allery Sandy	3p
-Alles	3Ȃ
+Alles	3ǿ
 Allesandro Deroma	3m
 Alles ist die Sekte	3m
 Al Leslie	1EK
@@ -1871,9 +1869,8 @@ Allessandro Fiore-Tapia	3EFǣ
 Allessandro Liberati	3hm
 Allessandro Masnago	3s
 Alle Tiders Duster	36m
-Alletsee	3Ȃ
+Alletsee	3ǿ
 Al Letson	3Wǵ
-Allette	3Ȋ
 Allette Brooks	3m
 Al Lettieri	2aǶ
 Al Levine	3EĮ
@@ -1882,7 +1879,6 @@ Al Lewis	1WamǵǶ
 Allex	3BE
 Állex Leilla	3w
 Allexon Saravia	3EFǬ
-Alley Baggett	3Ǵ
 Alley Broussard	3EĪ
 The Alley Cats	3m
 Alleycats	3m
@@ -1900,22 +1896,22 @@ Allfader	3m
 All for Love	3m
 All for Metal	35m
 All For Nothing	3mċ
-Allgaier	3Ȃ
-Allgäuer	3Ȃ
-Allgeier	3Ȃ
+Allgaier	3ǿ
+Allgäuer	3ǿ
+Allgeier	3ǿ
 Allgemeines Chaos Kommando	3ċ
-Allgeyer	3Ȃ
+Allgeyer	3ǿ
 The All Girl Band	3muħ
 All Girl Summer Fun Band	3ċ
 Allgo	3ė
 All Gone Dead	3m
 All Good Things	3m
-Allgöwer	3Ȃ
+Allgöwer	3ǿ
 All Hail the Yeti	3m
 All Hands_Make Light	3m
 Alli Abdullahi	3EFǪ
 Alli Abrew	3EĪ
-Alliaga	3ȁ
+Alliaga	3Ǿ
 Alliage	3m
 Alliah Baker	3Eī
 Alli Alanko	3E
@@ -1927,7 +1923,7 @@ Alliaume Leblond	3EĬ
 Alli Austria	3EK
 Al Libke	3EĮ
 ALLiCA	3ċ
-Allie	3Eǰǲ
+Allie	3Eǰ
 Alliea Nankishore	3cy
 Allie Bailey	3EFjǬ
 Allie Bates	3W
@@ -1944,7 +1940,7 @@ Allie DiMeco	3amǷ
 Allie Dragoo	3EĬ
 Allie Eagle	3p
 Allie George	3EFjǬ
-Allie Goertz	3Wmǲǳ
+Allie Goertz	3Wmǳ
 Allie Gonino	3amķǷ
 Allie Goodbun	3a
 Allie Grant	3aǷ
@@ -2011,21 +2007,21 @@ Alli Häjänen	3a
 Alli Halling	3a
 Alli Hannikainen	3hm
 Alli Helminen	3W
-Allihn	3Ȃ
+Allihn	3ǿ
 Alli Huovinen	3clt
-Allik	3ȇ
-Allika	3ȇ
+Allik	3Ȅ
+Allika	3Ȅ
 Allika Inkeri Moser	3Eī
 Allik Boualem	3EF
-Allikmaa	3ȇ
-Allikmäe	3ȇ
-Alliksaar	3ȇ
-Allikvee	3ȇ
+Allikmaa	3Ȅ
+Allikmäe	3Ȅ
+Alliksaar	3Ȅ
+Allikvee	3Ȅ
 Alli Linnehan	3EV
 Alli Macuga	3E
 Alli Mauzey	3am
 Alli Murphy|Alli Palisch	3EFjǬ
-ALL IN	3įȊ
+ALL IN	3į
 Allin Braund	3p
 All India Radio	3m
 Al Lindner	3W
@@ -2036,16 +2032,16 @@ Alline Bullock	3m
 Alline Calandrini	3jģĲ
 Alli Neumann	3am
 Allin F. Cottrell	3ě
-Allinger	3Ȃ
-Allingham	3Ȅ
-Allingu	3ȇ
+Allinger	3ǿ
+Allingham	3ȁ
+Allingu	3Ȅ
 Alli Nissinen	3W
-Allin Kempthorne	3Wadǳ
+Allin Kempthorne	3Wad
 Allinson Chapman	3E
 Allīnūs	3f
 Allin Vlasenko	3hm
 Alliny Serrão	3ĳ
-Allio	3ȁ
+Allio	3Ǿ
 Alliou Dembélé	3EFǢ
 Alli Owens	3EP
 Alli Paasikivi	3a
@@ -2058,10 +2054,10 @@ Allisen Camille	3E
 Allisen Corpuz	3Eĭ
 Alli Seppälä	3m
 Allisha Gray	2EK
-Alli Simpson	3aǴ
+Alli Simpson	3a
 Alli Smalley	3EK
 Allis Nyström	3EK
-Allison	3mċȄ
+Allison	3mċȁ
 Allison Abbate	3a
 Allison Abbe	3EFjǬ
 Allison A. Campbell	3cl
@@ -2118,7 +2114,7 @@ Allison DuBois	3W
 Allison Dunbar	3a
 Allison Durbin	3m
 Allison Dweh	3EFǪ
-Allison Falk	3EFjǬǭ
+Allison Falk	3EFjǬ
 Allison Feaster	3EK
 Allison Finney	3Eĭ
 Allison Fischer	3am
@@ -2142,7 +2138,7 @@ Allison Hagendorf	3a
 Allison Halverson	3E
 Allison Harding	3a
 Allison Harvard	3aǴǷ
-Allison Hayes	2aǴǷ
+Allison Hayes	2aǷ
 Allison Haywood	3cly
 Allison Hedge Coke	3Wǵ
 Allison Henderson	3E
@@ -2235,16 +2231,16 @@ Allison Ross-Edwards	3E
 Allison R. Palmer	3cy
 Allison Russell	3m
 Allison Rutledge-Parisi	3a
-The Allisons	3mǾ
+The Allisons	3m
 Allison Saft	3W
 Allison Scagliotti Smith|Allison Scagliotti	2adǷ
 Allison Schmitt	2EN
 Allison Schulnik	3p
-Allison Scurich	3EFjǬǯ
+Allison Scurich	3EFjǬ
 Allison Shreeve	3E
 Allison Siko	3aǴ
 Allison Smith	3ENWamǷ
-Allison Stokke	3EīǴ
+Allison Stokke	3Eī
 Allison Strong	3am
 Allison Sumrall	3a
 Allison Tait	3WĴ
@@ -2261,14 +2257,14 @@ Allison Wassmer	3Ǵ
 Allison Weston	3EV
 Allison Whitbeck	3a
 Allison Whitworth	3EFgjǬ
-Allison Williams	2EFajmǳǴ
+Allison Williams	2EFajmǴ
 Allison Winn Scotch	3W
 Allison Wolfe	3m
 Allison Woodruff	3cl
 Allison Woolford	3a
 Allison Zuckerman	3p
 Allisson Lozz	3amč
-Allisson Ricardo	3BEĠǮ
+Allisson Ricardo	3BEĠ
 Allistair Pickett	3E
 Allistar Clarke	3Eī
 Allistar Fredericks	3E
@@ -2287,10 +2283,10 @@ Allister Scott	3E
 Allister Sparks	3W
 Allister Whitehead	3Dm
 Alli Süvalepp	3cly
-Allisyn Ashley Arm|Allisyn Snyder	2admǳǷ
+Allisyn Ashley Arm|Allisyn Snyder	2admǷ
 Alli Talpo	3p
 Alli Tammemets	3a
-Allitt	3Ȅ
+Allitt	3ȁ
 Allius Barnes	3a
 Al Livingston	3EP
 Alli Walker	3m
@@ -2302,23 +2298,23 @@ Allj	3m
 Al Ljutic	3EU
 All Lise Band	3m
 A. L. Lloyd	1m
-Allmacher	3Ȃ
-Allmägi	3ȇ
+Allmacher	3ǿ
+Allmägi	3Ȅ
 Allman Agard	3E
 Allman Brown	3m
 The Allman Joys	3m
-Allmann	3Ȃ
-Allmen	3Ȃ
-Allmendinger	3Ȃ
-Allmer	3Ȃ
-Allmers	3Ȃ
+Allmann	3ǿ
+Allmen	3ǿ
+Allmendinger	3ǿ
+Allmer	3ǿ
+Allmers	3ǿ
 Allmir Ademi	3EF
 All My Faith Lost	3m
 All Night Radio	3m
 Allniters	3ċ
 Alóbico|Allobichus	3ĝǻ
-Allocca	3ȁ
-Allocchio	3ȁ
+Allocca	3Ǿ
+Allocchio	3Ǿ
 Allochiria	3m
 Allo Darlin'	3m
 Allo di Bobbio	3ė
@@ -2326,9 +2322,9 @@ Allodin Fothergill	3Eī
 Al Loeb	3EĪ
 ALL OFF	3m
 Al Lofquist	3c
-Allofs	3Ȃ
+Allofs	3ǿ
 Al Lolotai	3EĪ
-Allon	3Ȅ
+Allon	3ȁ
 Allona	3m
 Allon Birman|Alon BIRMAN	3E
 Allon Butayev	3EF
@@ -2354,13 +2350,13 @@ Al Lowe	3acm
 Alloy Orchestra	3m
 Alloysius Agu	2CEFgǪ
 Alloysius Edwards	3E
-Allpere	3ȇ
+Allpere	3Ȅ
 All Pigs Must Die	3mċ
-Allram	3Ȃ
-Allred	3Ȅ
-Allsalu	3ȇ
+Allram	3ǿ
+Allred	3ȁ
+Allsalu	3Ȅ
 All Saved Freak Band	3m
-Allsebrook	3Ȅ
+Allsebrook	3ȁ
 All Seeing I	3m
 All Sensory Void	3m
 All Shall Perish	2m
@@ -2388,16 +2384,16 @@ Allu Arjun	2am
 Al Lubel	3ǳ
 Al Lucas	1EKmĀĪǡ
 Allucio di Campugliano in Valdinievole	3ė
-Allué	3ȅ
+Allué	3Ȃ
 Al Luginbill	3EĪ
 Al Lujack	3EK
 Al Lukens	3EĮ
 Allu Kosonen	3m
-Allum	3Ȅ
+Allum	3ȁ
 Alluminogeni	3m
 Al Luplow	3EĮ
-Al-Luqaimi	3Wǵ
-Allu Rama Lingaiah	3aǳ
+Al-Luqaimi	3W
+Allu Rama Lingaiah	3a
 Allura Zamarripa	3ET
 Alluri	3m
 Alluri Bairagi	3W
@@ -2406,12 +2402,12 @@ The Allusions	3m
 Allu Sirish	3a
 Alluwamna	2ǻ
 Allvar Gullstrand	1Ĕ
-Allvee	3ȇ
-Allward	3ȂȄ
+Allvee	3Ȅ
+Allward	3ǿȁ
 Allwell Ademola	3adm
-Allwörden	3Ȃ
+Allwörden	3ǿ
 All Wright	3EK
-Ally	3įȏ
+Ally	3įȌ
 Ally Acker	3Wǵ
 Ally Anderson	3E
 Allya Rossa	3a
@@ -2434,7 +2430,7 @@ Ally Courtnall|Ally Kendricks	3EFjīǬǴ
 Ally Crowley-Duncan	3m
 Ally Dallaway	3E
 Ally Dawson	3CEF
-Ally Dick	3EFǚǜǯ
+Ally Dick	3EFǚǜ
 Ally Disa Jonasson	3p
 Ally Donaldson	3CEFg
 Ally Fowler	3m
@@ -2497,7 +2493,7 @@ Allyn Johnson	3Em
 Allyn Joslyn	3aǶ
 Allyn King	3am
 Allyn McKeen	3EĪ
-Allyn Rachel	3Waǳ
+Allyn Rachel	3Wa
 Allyn Rose	3EV
 Allyn Stout	3EĮ
 Allyn Vine	3c
@@ -2526,8 +2522,8 @@ Allysha Chapman	3EFjǬǭ
 Ally Sheedy	2WaǷ
 Ally Shewan	3CEF
 Allysin Kay	3Eaǰ
-Allyson|Allyson Araújo Santos	3ǟǭȊ
-Allyson Aires dos Santos	3BEǭ
+Allyson|Allyson Araújo Santos	3ǟȇ
+Allyson Aires dos Santos	3BE
 Allyson Ames	3ad
 Allyson Bezerra	3ĳ
 Allyson Brown	3am
@@ -2549,8 +2545,8 @@ Allyson Ponson	3EN
 Allyson Prue	3cy
 Allyson Quevedo	3E
 Allyson Simpson	3E
-Allyson Swaby	3EFjǬǭ
-Allyssa Ann Hines	3aǴ
+Allyson Swaby	3EFjǬ
+Allyssa Ann Hines	3a
 Allyssa Daal	3EFjǩ
 Allyssa DeHaan	3EK
 Allyssa Wolf	3W
@@ -2567,4 +2563,4 @@ Ally Wilkes	3W
 Ally Wollaston	3EĬ
 Ally Yakuti	3W
 Allyza Mae Roxas	3m
-Allzeit	3Ȃ
+Allzeit	3ǿ

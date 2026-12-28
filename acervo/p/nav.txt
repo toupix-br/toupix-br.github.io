@@ -1,5 +1,5 @@
 Nav	3Em
-Nava	3ȅ
+Nava	3Ȃ
 Navaany Dugarsanjaa	3a
 Navaany Khürelsükh	3E
 Navaany Tserenpil	3m
@@ -8,7 +8,7 @@ Navabarn Yugala	3EP
 Navab Ebrahimi	3o
 Nava Ben-Zvi	3cl
 Navab Nassirshalal	3E
-Navacerrada	3ȅ
+Navacerrada	3Ȃ
 Nava Dekel	3cly
 Nava Ebrahimi	3W
 Navah Baruchin	3m
@@ -16,10 +16,10 @@ Navah Perlman	3mĨ
 Navah Ratzon	3cl
 Navai	3m
 Navajita Plateá	3m
-Navajo Bakboord	3EFǩǭ
+Navajo Bakboord	3EFǩ
 Navajo Stirling	3EM
 Navajo Warrior	3Eǰ
-Navakas	3ȇ
+Navakas	3Ȅ
 Nava Kolton	3a
 Nava Koresh	3ps
 Nava Levit-Binnun	3cy
@@ -38,17 +38,17 @@ Navaniat Singh	3d
 Navantha Rathnayake	3E
 Navapan Thianchai	3EF
 Navaphat Wongcharoen	3EN
-Navara	3ȇ
+Navara	3Ȅ
 Navaratna Rama Rao	3W
 Navarone	3m
 Navarone Foor	3EFǩ
 Navarone Garibaldi	3m
 Navarre Haisila	3E
-Navarrini	3ȁ
+Navarrini	3Ǿ
 Navarrino Navarrini	3p
 Navarro Puppin	3ı
-Navas	3ȅ
-Navascués	3ȅ
+Navas	3Ȃ
+Navascués	3Ȃ
 Nava Semel	3WĴǵ
 Navasky Anderson	3Eī
 Nava Starr	3EX
@@ -115,21 +115,21 @@ Naveen Waqar	3aǴ
 Naveet Rathi	3E
 Naveh Mintz	3EK
 Naveh Tzur	3a
-Naveira	3ȅ
-Navellier	3Ȇ
+Naveira	3Ȃ
+Navellier	3ȃ
 Navendu V. Page	3cy
 Navene Koperweis	3mħ
-Naveršnik	3ȇ
+Naveršnik	3Ȅ
 Navet Confit	3m
 NAVI|Naviband	2į
-Navia	3ȅ
+Navia	3Ȃ
 Navia Nguyen	3aǴ
 Navia Rivas de Castro	3m
-Navia Robinson	3amǴ
-Naviaux	3Ȇ
+Navia Robinson	3am
+Naviaux	3ȃ
 Navi Bhangu	3a
-Navickaitė	3ȇ
-Navickas	3ȇ
+Navickaitė	3Ȅ
+Navickas	3Ȅ
 Navicula	3m
 NAVID	3m
 Navid Abdolmaleki	3EM
@@ -153,13 +153,13 @@ Navid Mirzapour	3E
 Navid Modiri	3Wm
 Navid Mohammadi	3E
 Navid Mohammadzadeh	3a
-Navid Nasimi	3EFǯ
+Navid Nasimi	3EF
 Navid Nasseri	3EFǬ
 Navid Negahban	2aǶ
 Navid Nikkhah Azad	3d
 Navid Niktash	3EK
 Navid Pourfaraj	3a
-Navid Rahman	3EFǬǯ
+Navid Rahman	3EFǬ
 Navid Rezaeifar	3EK
 Navid Shams	3E
 Navid Zanganeh	3Eī
@@ -172,7 +172,7 @@ Navin	3m
 Navina Bole	3a
 Navina Evans	3Ĕ
 Navina G. Luckana	3cy
-Navina Omilade	3EFjǣǭǯ
+Navina Omilade	3EFjǣ
 Navin Awal	3d
 Navin Bidaisee	3E
 Navin Chan	3E
@@ -193,7 +193,7 @@ Navin Patel	3E
 Navin Prabhakar	3a
 Navin Ramgoolam	2Ǻ
 Navin Samarasinghe	3E
-Navinšek	3ȇ
+Navinšek	3Ȅ
 Navin Shah	3r
 Navin Stewart	3E
 Navin Yavapolkul	3a
@@ -242,10 +242,10 @@ Navpreet Banga	3a
 Navpreet Singh	3Eī
 Navraj Hans	3Wm
 Navratan Kapoor	3W
-Navrátil	3ȇ
+Navrátil	3Ȅ
 Navrin Turnbull	3n
 Navroop Kaur	3W
-Navrotskyi	3ȇ
+Navrotskyi	3Ȅ
 Navruza Akhmatova	3E
 Navruza Biynazova	3ad
 Navruzbek Olimov	3EFǬ
@@ -260,16 +260,14 @@ Navtej Singh	3W
 Navtej Singh Rehal	3m
 Navu Maha	3E
 Navum Haĺpiarovič	3Wǵ
-Navumienka	3ȇ
+Navumienka	3Ȅ
 Nahum E. Trachtenberg|Navum Trakhtenberg	3r
 Nawuti Liphongyu|Navuti Liphongyu	3EĬ
-Navvab Safavi	3ǹ
 Navv Inder	3m
 Navya Nair	3a
 Navya Natarajan	3a
-Navya Naveli Nanda	3Ǵ
-Navya Poojary	3aǴ
-Navya Singh	3aǴ
+Navya Poojary	3a
+Navya Singh	3a
 The Navy Band	3m
 Navy Band Kiel	3m
 Navy Rizky Tavania	3a

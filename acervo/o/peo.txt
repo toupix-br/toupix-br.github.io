@@ -7,9 +7,9 @@ The Peony Pavilion	3o
 Peony Pavilion	2fāă
 The Peony's Whisper	3Ą
 Peo Persson	3v
-People	1SflrăĊƈ
-The People	3Ɔ
-The People Against O'Hara	3fđƌ
+People	1SflrăĊƃ
+The People	3Ɓ
+The People Against O'Hara	3fđƇ
 People and dogs	3l
 People and Masks	3f
 People and Masks Part 2	3f
@@ -18,20 +18,20 @@ People and Places	2fĂć
 People and Robbers of Cardemon Town|Folk og røvere i Kardemomme by	3fĀď
 People Are Bunny	3f
 People Are Dead	3fă
-People Are Funny	3fƌ
+People Are Funny	3f
 People are Knowledge	3fĄ
 People Are Wrong!	3u
 People by a Blue Lake	3q
 PeopleCode	3P
-People Come People Go	3ſ
+People Come People Go	3Ž
 People Crossing The River	3fă
 People Die for Metal	3f
 People en Español	3J
-People from Sirius	3gjƑ
+People from Sirius	3gjƌ
 The People Garden	3fĄ
 The People Have Spoken	3Sr
-People Have the Power	3ƈ
-People Help the People	3ſ
+People Have the Power	3ƃ
+People Help the People	3Ž
 People Hold On	3fĄ
 People I Know	2fă
 People I met	3Sr
@@ -52,12 +52,12 @@ The People In White	3ā
 The People I've Slept With	3făĊ
 People Just Do Nothing	3Scr
 People Just Do Nothing: Big In Japan	3fĊ
-People Like Us	1SfrĀĄĔƀ
+People Like Us	1SfrĀĄĔž
 The People Living in Hadenya	3Ą
 People Love Dead Jews	3l
 People Magazine Investigates	3Sr
 People Mountain People Sea	3fĄ
-People Need Love	2Ž
+People Need Love	2Ż
 The People Next Door	2ScfrĂ
 People Not as Bad as They Seem	3fĂ
 People of a Feather	3fĄ
@@ -74,7 +74,7 @@ People of Hot Passions	3f
 People of Love	3f
 People of No Importance	3f
 The People of Norrland	3f
-People of Note	3gjĜƎƏ
+People of Note	3gjĜƉƊ
 The People of Paper	3l
 The People of Paradise	3Sr
 People of Paradox	3l
@@ -90,7 +90,7 @@ People of the Cave	3ďđ
 People of the City	3l
 People of the Comet	3lĚ
 People of the Corn	3fā
-People of the Cumberland	3fƌ
+People of the Cumberland	3f
 People of the Desert	3M
 People of the Finnish Forests	3f
 The People of the Kattawapiskak River	3fĄ
@@ -100,8 +100,8 @@ The People of the Pit	3Ě
 People of the Po Valley	3f
 The People of The Sea	3Sr
 People of the Sea	3f
-People of the South Wind	3Žƈ
-People of the Sun	3ž
+People of the South Wind	3ƃ
+People of the Sun	3ż
 People of the Talisman	3lĚ
 People of the Water Flower Village	3Srĕ
 The People of the Wind	3lĚ
@@ -117,7 +117,7 @@ People on Wheels	3f
 The Aftermath|People, Places and Things	2flstĀė
 People, Places and Things	3l
 People Places Things	3fĄĊ
-People Playground	3gjƏ
+People Playground	3gjƊ
 The People's Advocate	3J
 The People's Book of Records	3Sr
 The People's Census at Bethlehem	2q
@@ -130,8 +130,8 @@ The People's Couch	3SrĔ
 People's Court Daily	3J
 People's Democracy	3J
 People's Encounter	3fā
-The People's Enemy	3fƌ
-People's General	3gjƏ
+The People's Enemy	3f
+People's General	3gjƊ
 The People's Girls	3Ą
 People's Hero	3fĀđ
 A People's History of the United States	3l
@@ -170,14 +170,14 @@ The People Upstairs	2fĊď
 The People Versus	3Sr
 The People v. Gorilla Grodd	3SrĒ
 The People vs. Agent Orange	3Sr
-The People vs. Dr. Kildare	3fƌ
+The People vs. Dr. Kildare	3f
 The People vs. Fritz Bauer	2fĄ
 The People vs. George Lucas	3fĄĊ
 The People vs. Jerry Sadowitz	3Sr
-The People vs. John Doe	3fƌ
+The People vs. John Doe	3f
 The People vs. Michael Jackson	3f
-The People vs. Nancy Preston	3fƌ
-The People vs. Paul Crump	3fƌ
+The People vs. Nancy Preston	3f
+The People vs. Paul Crump	3f
 Peopleware	3l
 PeopleWatching	3Sr
 The People We Hate at the Wedding	2flĊď
@@ -185,7 +185,7 @@ People We Meet on Vacation	2flď
 People who made the earth round	3Sr
 The People Who Own the Dark	3ftĂ
 People Who Travel	3f
-People Will Talk	2fĊĎƌ
+People Will Talk	2fĊĎƇ
 Peopling the Palaces at Venaria Reale	3fă
 Peor es nada	3Sr
 Peoria Babylon	3fā

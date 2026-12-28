@@ -47,7 +47,7 @@ Aleksandra Błażejewska	3cy
 Aleksandra Błażowska	3E
 Aleksandra Blinnikka	3E
 Aleksandra Bocharova	3ES
-Aleksandra Bogdanska	3ǲǴ
+Aleksandra Bogdanska	3ǲ
 Aleksandr A. Bogolepov	3f
 Aleksandra Bogucka	3EFj
 Aleksandra Bogumił	3cly
@@ -89,7 +89,7 @@ Aleksandra Chomać	3EK
 Aleksandra Tchudina|Aleksandra Chudina	2EV
 Aleksandra Chudinova	3a
 Aleksandra Ciejek	3a
-Aleksandra Ciupa	3mǴ
+Aleksandra Ciupa	3m
 Aleksandra Cofta-Broniewska	3c
 Aleksandra Cotti	3E
 Aleksandra Crnčević	3EV
@@ -269,14 +269,14 @@ Aleksandr Akhiyezer	3f
 Aleksandr Akhmanov	3ft
 Alexandra Sergejewna Chochlowa|Aleksandra Khokhlova	3ad
 Aleksandr Akhyun	3EG
-Aleksandra Kiełb-Szawuła	3Wmǵ
+Aleksandra Kiełb-Szawuła	3Wm
 Aleksandra Kilian	3cy
 Aleksandr Akimov	3CEFě
 Aleksandr Akimow|Aleksandr Akimov	3ĝ
 Aleksandra Kiryashova	3Eī
 Aleksandra Kiseleva	3a
 Aleksandra Kisielewska	3a
-Aleksandra Kisio	3aǴ
+Aleksandra Kisio	3a
 Aleksandra Kislova	3EX
 Aleksandra Kitipova	3EV
 Aleksandra Klamrzyńska	3Om
@@ -306,7 +306,6 @@ Aleksandra Kostka	3a
 Aleksandra Kot	3E
 Aleksandra Kotlyarova	3Eī
 Aleksandra Kovač	3m
-Aleksandra Kovačević	3Ǵ
 Aleksandra Kovalenskaya	3W
 Aleksandra Kowalczuk	3E
 Aleksandra Kowalska	3EĬ
@@ -326,7 +325,6 @@ Aleksandra Kubiak	3EV
 Aleksandra Kubicz	3cy
 Aleksandra Kucharska	3s
 Aleksandra Kucharska-Szefler	3Om
-Aleksandra Kucherenko	3Ǵ
 Aleksandra Kuczyńska	3EK
 Aleksandra Kuleszowa	3EU
 Aleksandra Kulicheva	3EK
@@ -390,7 +388,7 @@ Aleksandr Alekseev	2CEFWamĨ
 Aleksandr Alekseevič Alekseev|Aleksandr Alekseyev	3p
 Aleksandr Alekseevich Milko	3cy
 Aleksandr Alekseychikov	3EF
-Aleksandr Alekseyev	1EFOcdmpyĝǮ
+Aleksandr Alekseyev	1EFOcdmpyĝ
 Olexander Alexeyev|Aleksandr Alekseyev	3E
 Aleksandr Alekseyevich Semyonov	3EFg
 Aleksandr Alekseyevich Vasilchikov	3ě
@@ -405,7 +403,7 @@ Aleksandra Lesiak	3EFj
 Aleksandra Leszczyńska	3a
 Aleksandra Levusjina	3p
 Aleksandr Alfyorov	3CEFp
-Aleksandr Alga	3Wǵ
+Aleksandr Alga	3W
 Aleksandra Liashenko	3n
 Aleksandr Alimov	3cy
 Aleksandra Lindegren	3W
@@ -426,7 +424,7 @@ Aleksandr Alov	3d
 Aleksandr Altshuler	3W
 Aleksandra Lublinskaya|A. D. Liublinskaia	3ě
 Aleksandra Lüde	3a
-Aleksandr Alumona	3EFǮ
+Aleksandr Alumona	3EF
 Aleksandra Lun	3W
 Aleksandra Lychaguina	3E
 Aleksandr Alyoshin	3a
@@ -510,7 +508,7 @@ Aleksandra Nikolaenko	3Wp
 Aleksandra Nikolaevna I︠A︡kobson	3p
 Aleksandra Nikolaevna Prachova|Oleksandra Prakhova	3p
 Aleksandra Nikolaevna Strelnikova	3Ocm
-Aleksandra Nikolajewna Jakobi	3WĴǴ
+Aleksandra Nikolajewna Jakobi	3WĴ
 Aleksandra Nikolayeva	3n
 Aleksandra Nikolayevna Strekalova	3W
 Aleksandra Nikolić	3aǴ
@@ -653,7 +651,7 @@ Aleksandra Rojewska	3a
 Aleksandra Roljić	3E
 Aleksandra Romanić	3mĨ
 Alexandra Kusina|Aleksandra Romanova	3Eī
-Aleksandr Aronov	2Wcǵ
+Aleksandr Aronov	2Wc
 Aleksandra Ropskaya	3Om
 Aleksandra Rosiak	3E
 Aleksandra Rosolska	3ET
@@ -723,7 +721,7 @@ Aleksandra Shmidt	3EN
 Aleksandra Shubert	3a
 Aleksandra Siemieniuk	3mu
 Aleksandra Siiamkina	3EK
-Aleksandra Sikora	3EFjǭ
+Aleksandra Sikora	3EFj
 Aleksandra Sikorowa	3cy
 Aleksandra Sikorska	3EV
 Aleksandra Simić	3a
@@ -735,7 +733,7 @@ Aleksandras Kačanauskas	3m
 Aleksandras Kernagis	3a
 Aleksandr Askerov	3E
 Aleksandra Skłodowska	3cly
-Alexandra Skotchilenko|Aleksandra Skochilenko	2Wmuǵ
+Alexandra Skotchilenko|Aleksandra Skochilenko	2Wmu
 Aleksandr Askoldov	3Wd
 Aleksandra Skowrońska	3cl
 Aleksandra Skraba	3a
@@ -861,9 +859,9 @@ Aleksandra Venkstern	3W
 Aleksandr Averbakh	3p
 Aleksandr Averbukh	2EWī
 Aleksandr Averin	3EĬ
-Aleksandr Averyanov	2CEFpǮǯ
-Aleksandravičius	3ȇ
-Aleksandravičiūtė	3ȇ
+Aleksandr Averyanov	2CEFp
+Aleksandravičius	3Ȅ
+Aleksandravičiūtė	3Ȅ
 Aleksandra Vidovic	3Eī
 Aleksandra Viktorovna Machrovskaja|Alexandra Machrovskaya	3r
 Aleksandra Vinogradova	3EV

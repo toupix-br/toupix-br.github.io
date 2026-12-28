@@ -21,7 +21,7 @@ Anne-Maija Aalto	3W
 Anne-Mai Parring	3clt
 Anne-Mai Tevahi	3Wa
 Anne Mäkelä	3EK
-Anne Mäkinen	3CEFjǯ
+Anne Mäkinen	3CEFj
 Anne-Mali Saether	3Wa
 Anne Mall	3ET
 Anne Malliet	3r
@@ -59,7 +59,7 @@ Anne-Mari Alaspää	3a
 Anne-Maria Wittke	3c
 Anne-Mari Berg	3Ǵ
 Annemari Coetser	3W
-Anne-Marie	3Ȋȍ
+Anne-Marie	3ȇȊ
 Anne-Marie Adiaffi	3W
 Anne Marie Albano	3ě
 Anne-Marie Albiach	3Wǵ
@@ -382,7 +382,7 @@ Annemarie Podlipny-Hehn	3Wf
 Anne Marie Pohtamo	2aǴ
 Anne-Marie Pol	3WaĴ
 Anne-Marie Poncet-Denis	3W
-Annemarie Postma	3WǴ
+Annemarie Postma	3W
 Annemarie Prins	3Wad
 Anne-Marie Profillet	3s
 Anne-Marie Provencher	3Wa
@@ -630,11 +630,11 @@ Annemie de Jong	3E
 Annemie Fontana	3ps
 Anne Mie Gils	3am
 Annemie Heymans	3WĴ
-Annemiek	3ȏ
+Annemiek	3Ȍ
 Annemiek Bekkering	3E
 Annemiek de Haan	3ES
 Annemiek Derckx	3E
-Annemieke	3ȏ
+Annemieke	3Ȍ
 Anne Mieke Backer	3Wr
 Annemieke Bes	3E
 Annemieke Bouma	3Eī
@@ -644,7 +644,7 @@ Annemieke Fokke	3E
 Annemieke Hendriks	3W
 Anna Hoekstra|Annemieke Hoekstra	3EK
 Annemieke Hoogendijk	3am
-Annemieke Kiesel	3CEFjǩǯ
+Annemieke Kiesel	3CEFjǩ
 Annemieke Post	3ps
 Annemieke Ruggenberg	3W
 Anne-Mieke Ruyten	3a
@@ -714,7 +714,7 @@ Anne Mouans	3W
 Anne Mozley	3W
 Anne M. Schot	3cly
 Anne M. Thompson	1cl
-Anne Mühlmeier	3aǴ
+Anne Mühlmeier	3a
 Anne Mulder	3ě
 Anne Mullens	3W
 Anne Müller	1EWa

@@ -3,13 +3,13 @@ Matti Aalto	3EF
 Mattia Altobelli	3EFǗǤ
 Matti Aaltonen	3rs
 Mattia Antonioli	3E
-Mattia Aramu	3EFǤǯ
+Mattia Aramu	3EFǤ
 Matti Aarnio	3W
 Mattia Aversa	3EN
 Mattia Azzarelli	3ct
 Mattia Bais	3EĬ
 Mattia Baldi	3E
-Mattia Bani	3EFǤǭ
+Mattia Bani	3EFǤ
 Mattia Battini	3p
 Mattia Battistini	3Om
 Mattia Beccari	3E
@@ -25,7 +25,7 @@ Mattia Bonetto	3EFǗǤ
 Mattia Boninfante	3EV
 Mattia Bortoloni	3p
 Mattia Bortolussi	3EFǤ
-Mattia Bottani	3EFǯ
+Mattia Bottani	3EF
 Mattia Bottolo	3EV
 Mattia Botturini	3W
 Mattia Briglia	3EV
@@ -133,7 +133,7 @@ Mattia Lanzano	3EFgǤ
 Mattia Lenarduzzi	3EP
 Mattia Liberali	3EFǤ
 Mattia Lombardo	3EFǤ
-Mattia Maggio	3EFǣǮ
+Mattia Maggio	3EFǣ
 Mattia Maita	3EFǤ
 Mattia Mancini	3E
 Mattia Mannini	3EFǤ
@@ -160,8 +160,8 @@ Mattia Morro	3Om
 Mattia Mosconi	3EFǤ
 Mattia Mura	3d
 Mattia Muroni	3EFǤ
-Mattia Mustacchio	3EFǤǮ
-Mattíana	3ȏ
+Mattia Mustacchio	3EFǤ
+Mattíana	3Ȍ
 Mattia Nalesso	3EN
 Mattia Negrente	3EĬ
 Matti A. Niissalo	3cy
@@ -205,7 +205,7 @@ Mattia Rossetti	3EFǤ
 Mattia Rosso	3EV
 Mattia Ruggeri	3EK
 Mattia Runggaldier	3E
-Mattias	3ȏ
+Mattias	3Ȍ
 Mattias Adelstam	3EF
 Mattias Agabus	3r
 Mattias Alexander von Ungern-Sternberg	3ĝ
@@ -313,7 +313,7 @@ Mattias Kindberg	3a
 Mattias Knave	3a
 Mattias Kokljuschkin	3E
 Mattias Kolstrup	3am
-Mattias Krantz	3mǲ
+Mattias Krantz	3m
 Mattias Kuldkepp	3W
 Matti Asla	3m
 Mattias Lamhauge	3EF
@@ -324,7 +324,7 @@ Mattias Lindblom	3mķ
 Mattias Linderoth	3a
 Mattias Lindfors	3E
 Mattias Lindgren	3ESW
-Mattias Lindström	3CEFǯ
+Mattias Lindström	3CEF
 Mattias Livf	3E
 Mattias Lönnebo	3W
 Mattias Lööf	3E
@@ -332,11 +332,11 @@ Mattias Männilaan	3EF
 Mattias Marklund	3m
 Mattias Markusson	3EK
 Mattias Martinson	3m
-Mattias Mete	3EFǮ
+Mattias Mete	3EF
 Mattias Mitku	3EF
 Mattias Modig	3E
 Mattias Mongiusti	3E
-Mattias Moström	3EFǯ
+Mattias Moström	3EF
 Mattias Naan	3aǳ
 Mattias Neuenschwander	3E
 Mattias Nilsson	1EFap
@@ -365,7 +365,7 @@ Mattias Pérez	3m
 Mattias Persson	3Eī
 Mattias Pettersson	3ET
 Mattias Poutanen	3E
-Mattia Sprocati	3EFǝǤǯ
+Mattia Sprocati	3EFǝǤ
 Mattias Rahm	3E
 Mattias Redbo	3a
 Mattias Remstam	3E
@@ -376,7 +376,7 @@ Mattias Rönngren	3E
 Mattias Rydberg	3E
 Mattias Saari	3E
 Mattias Sahlström	3EK
-Mattias Salamnius	3Wǵ
+Mattias Salamnius	3W
 Mattias Samuelsson	3E
 Mattias Schnorf	3EF
 Mattias Schoberg	3E
@@ -433,14 +433,14 @@ Mattia Turetta	3EFǤ
 Mattia Turrina	3EĬ
 Mattia Udom	3EK
 Matti Aulos	3a
-Mattia Valoti	3EFǑǤǯ
+Mattia Valoti	3EFǑǤ
 Mattia Variola	3EKī
 Mattia Vento	3m
-Mattia Verazi	3Wǵ
+Mattia Verazi	3W
 Mattia Viel	3EĬ
 Mattia Vita	3EP
 Mattia Vitale	3EFǒǤǯ
-Mattia Viti	3EFǤǭ
+Mattia Viti	3EFǤ
 Mattia Viviani	3EFǤ
 Mattia Vlad Morleo	3m
 Matti Äyräpää	3cĔĞ
@@ -494,7 +494,7 @@ Mattiel	3m
 Mattie Larson	3EG
 Mattie Lietz	3p
 Mattie Liptak	3aǶ
-Mattiello	3ȁ
+Mattiello	3Ǿ
 Mattie Lou O'Kelley	3p
 Mattie Rose Lubchansky|Mattie Lubchansky	3W
 Matti E. Mäkelä	3ě
@@ -503,7 +503,7 @@ Mattie Montgomery	3mķ
 Mattie Moss Clark	3m
 Mattie Murphy	3E
 Mattie Peters	3a
-Mattie Pollock	3EFǥǭ
+Mattie Pollock	3EFǥ
 Mattie Pruitt	3m
 Mattie Rogers	3E
 Matti Eronen	3c
@@ -584,7 +584,7 @@ Matti Hyvönen	3Wm
 Matti Iivarinen	3E
 Matti Ijäs	3ad
 Matti Inkinen	3m
-Mattiisen	3ȇ
+Mattiisen	3Ȅ
 Matti Jaaranen	3a
 Matti Jääskeläinen	3ES
 Matti Jakobsson	3c
@@ -601,7 +601,7 @@ Matti Joensuu	3E
 Matti Johannes Koivu	3m
 Matti Johansson	3mħ
 Matti Jokinen	3EFg
-Mattijs	3ȏ
+Mattijs	3Ȍ
 Mattijs Branderhorst	3EFgǩ
 Mattijs Hage	3p
 Mattijs Hak	3EK
@@ -650,7 +650,7 @@ Matti Kinnunen	3EP
 Matti Klein	3mĨ
 Matti Klemm	3a
 Matti Klenell	3r
-Matti Klinga	3EFǯ
+Matti Klinga	3EF
 Matti Klinge	3ě
 Matti K. Mäkinen	3r
 Matti Kohonen	3EF
@@ -725,7 +725,7 @@ Mattiline Render	3E
 Matt Illingworth	3EĬ
 Matti Louhivuori	3mu
 Matti Lukkarila	3c
-Matti Lund Nielsen	3EFǯ
+Matti Lund Nielsen	3EF
 Matti Luoma	3Ef
 Matti Luostarinen	3W
 Matti Maasikas	3ě
@@ -750,7 +750,7 @@ Matti Mõttus	3c
 Matti Murto	3Em
 Matti Myllykylä	3EP
 Mattin	3W
-Mattína	3ȏ
+Mattína	3Ȍ
 Matti Näätänen	3E
 Mattin Aiestaran	3c
 Matti Närhi	3E
@@ -815,7 +815,7 @@ Matti Pauna	3E
 Matti Pehk	3c
 Matti Pellonpää	2am
 Matti Peltokangas	3s
-Matti Peltola	3EFǭ
+Matti Peltola	3EF
 Matti Peltonen	3E
 Matti Pennanen	3E
 Matti Perttilä	3E
@@ -928,10 +928,10 @@ Mattis Myhre	3E
 Mattis Næss	3E
 Mattis Nerheim	3EF
 Matti Sokka	3d
-Mattison	3ȄȆȉ
+Mattison	3ȁȃȆ
 Mattis Øybø	3W
 Mattis Seghers	3EFg
-Mattisson	3ȉ
+Mattisson	3Ȇ
 Mattis Stenshagen	3E
 Mattis Størssøn	3ě
 Matti Strömbom	3Eī

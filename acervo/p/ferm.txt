@@ -1,6 +1,6 @@
-Ferm	3ȉ
-Ferma	3ȍ
-Ferman	3Ȃ
+Ferm	3Ȇ
+Ferma	3Ȋ
+Ferman	3ǿ
 Ferman Akgül	3mķ
 Fermata	3m
 Fermen Layton Pickett	3cy
@@ -29,7 +29,7 @@ Fermín Bereterbide	3r
 Fermín Bescansa Casares	3cy
 Fermín Bohórquez Domecq	3E
 Fermín Bohórquez Escribano	3E
-Fermín Bouza Álvarez	3Wěǵ
+Fermín Bouza Álvarez	3Wě
 Fermín Bouza-Brey	3Wcě
 Fermín Cabal	3Wad
 Fermín Caballero	3W
@@ -89,7 +89,7 @@ Fermín Martín Piera	3cy
 Fermín Más	3E
 Fermín Merlo	3m
 Fermin Mihura	3Wm
-Fermin Muguruza	3WdmuāķȀ
+Fermin Muguruza	3Wdmuāķ
 Fermin Muguruza eta Dut|Fermin Muguruza & Dut	3m
 Fermín Mundaca	3Q
 Fermín Muñoz Urra	3cĔ
@@ -108,7 +108,7 @@ Fermín Suárez Valido	3r
 Fermín Thygesen	3EK
 Fermín Toro	3W
 Fermín Trueba	3EĬ
-Fermín Uriarte	3EFǨǭ
+Fermín Uriarte	3EFǨ
 Fermín Valdés	3EĮ
 Fermín Valdés Domínguez	3WĔě
 Fermín Vázquez	3EĮ
@@ -119,7 +119,7 @@ Fermín Vivaceta	3r
 Fermín Zanón Cervera	3cy
 Fermí Palau i Casellas	3W
 Fermí Reixach|Fermí Reixach i García	3a
-Fermo	3ȍ
+Fermo	3Ȋ
 Fermo Camellini	3EĬ
 Fermo Dante Marchetti	3m
 Fermo di Stefano Ghisoni	3p
@@ -128,8 +128,8 @@ Fermo Ferrara	3EFǤ
 Fermo Forti	3ps
 Fermo Guisoni	3pǼ
 Fermor Spencer Cannon	3r
-Fermosel	3ȅ
-Fermoselle	3ȅ
+Fermosel	3Ȃ
+Fermoselle	3Ȃ
 Fermo Stella	3p
 Fermo Zannoni	3EX
 Fermo Zuccari	3r

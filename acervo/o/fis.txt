@@ -31,10 +31,10 @@ Fish Cheeks	3l
 The Fish Child|El niño pez	3făĄđ
 Fish & Chips|Fish 'n' Chips	3Sd
 A Fish Dinner in Memison	3ę
-Fishdom	3gjƏ
-Fishdom H2O: Hidden Odyssey	3gjƎƏƑ
-Fish Dude	3gjƎ
-Fish'em All	3gjƎ
+Fishdom	3gjƊ
+Fishdom H2O: Hidden Odyssey	3gjƉƊƌ
+Fish Dude	3gjƉ
+Fish'em All	3gjƉ
 The Fisher	3l
 Fisher	3SrĒ
 The Fisher Boy	3q
@@ -59,27 +59,27 @@ O Pescador e o Gênio|The Fisherman and the Jinni	3l
 The Fisherman and the Little Fish	3l
 The Fisherman and the River	3l
 The Fisherman and the Syren	3q
-The Fisherman Cat	3fƍ
+The Fisherman Cat	3fƈ
 Fisherman in the City	3ă
 A Fisherman of the Inland Sea	3lĚ
 Fisherman Sanpei	3M
 Fisherman's Bait 2: Big Ol' Bass	3gjĜ
-Fisherman's Bait: A Bass Challenge	3gjĜƐ
-The Fisherman's Bride	3fƌ
-Fisherman's Challenge	3gjĜƐ
+Fisherman's Bait: A Bass Challenge	3gjĜƋ
+The Fisherman's Bride	3f
+Fisherman's Challenge	3gjĜƋ
 The Fisherman's Diary	3f
 Fisherman's Family	3q
 Fisherman's Friends	3fĄ
 Fisherman's Friends: One and All	3fĎ
 Fisherman's Friends: The Musical	3u
-The Fisherman's Granddaughter	3fƌ
+The Fisherman's Granddaughter	3f
 Fisherman #1	3p
 Fisherman #2	3p
 Fisherman #3	3p
 Fisherman's Hope	3l
 The Fisherman's Son	3f
-A Fisherman's Tale	3gjĜƏƑ
-Fisherman's Wharf	3fƌ
+A Fisherman's Tale	3gjĜƊƌ
+Fisherman's Wharf	3f
 The Fisherman's Wife	3fā
 Fisherman's Wife on the Beach	3q
 Fisherman with a Net	3q
@@ -94,7 +94,7 @@ Fishermen in Their Own Nets	3o
 Fishermen on the shore	3q
 Fisher of Kids	3Ą
 The Fisher of Songs	3fĊ
-Fisher-Price: Perfect Fit	3gjġƎ
+Fisher-Price: Perfect Fit	3gjġƉ
 Fisher Price Ready for School	3gj
 Fisher's Ghost	3f
 Fisher the Breezebuilder	3v
@@ -102,9 +102,9 @@ Fisher Tiger	3e
 Fisherwoman from Île Tudy	3q
 The Fishes Fall in Love	3fă
 Fisheye	3ef
-The Fish Files	3gjƎ
-Fish Fillets 2	3gjƏ
-Fish Fillets NG	3gjąƏ
+The Fish Files	3gjƉ
+Fish Fillets 2	3gjƊ
+Fish Fillets NG	3gjąƊ
 Fish, fluff, meatballs	3jk
 Fish, Football and Girls	3Ċ
 Fish For Four	3fĂ
@@ -119,7 +119,7 @@ Fishin' Around	3f
 Fishing	3q
 Fishing and Fishermen's Talk	3l
 Fishing Australia	3Sr
-Fishing: Barents Sea	3gjĜƏ
+Fishing: Barents Sea	3gjĜƊ
 The Fishing Bear	3f
 The Fishing Bell	3f
 The Fishing Boat	3q
@@ -129,14 +129,14 @@ Fishing Boats Entering Calais Harbor	3q
 Fishing Boats, Key West	3q
 Fishing Bodies	3Ą
 Fishing Child	3f
-Fishing Derby	3gjġƐ
+Fishing Derby	3gjġƋ
 Fishing for Souls	3q
 Fishing Luck	3ă
-Fishing Master	3gjƎƐ
-Fishing Planet	3gjĠƏƐ
+Fishing Master	3gjƉƋ
+Fishing Planet	3gjĠƊƋ
 Fishing-Pond Man	3v
-Fishing Resort	3gjƎ
-Fishing Sim World	3gjĜƏƐ
+Fishing Resort	3gjƉ
+Fishing Sim World	3gjĜƊƋ
 The Fishing Trip	3fā
 Pesca em Blythe-Sand, com a maré a subir|Fishing upon the Blythe-Sand, Tide Setting In	3q
 Fishing with John	3Sr
@@ -158,11 +158,11 @@ Fish Meat	3fĄ
 Fish & Men	3Ą
 Fish, Milk, Tamarind	3f
 Fish Monger	3p
-Fishmonger and the Fish	3fƍ
+Fishmonger and the Fish	3fƈ
 Fishmonger's stall	3q
 Fish Mooney	3p
 Fish n' Chips	2fĄ
-Fish N Chips: The Movie	3fƍ
+Fish N Chips: The Movie	3fƈ
 The Fish of Lijiang	3l
 Fish On Land	3ă
 Fish Out of Water	2fgjāăąĊ
@@ -174,14 +174,14 @@ A Fish Sale on a Cornish Beach	3q
 Fish Story	3făĊ
 Ein Fisch, der auf dem Rücken schwimmt|A Fish Swimming Upside Down	3f
 Rabo de Peixe|Turn of the Tide|Fish Tail	3NSfr
-Fishtales	2fgjăĄąĜƏ
+Fishtales	2fgjăĄąĜƊ
 Fishtales 2	3Ą
-Fish Tank	2fgjăĄąƎ
+Fish Tank	2fgjăĄąƉ
 Fishtank Live	3SrĔ
 The Fish That Saved Pittsburgh	3fĂ
 Fish: The Surfboard Documentary	3Ą
 Peixonauta|Fishtronaut	3rĉ
-Fish Tycoon	3gjąƎƏ
+Fish Tycoon	3gjąƉƊ
 Fish upon the Sky	3Sr
 FishVille	3gj
 Fish Warrior	3Sr
@@ -213,23 +213,23 @@ F.I.S.T.	2fgjvĂĜĝ
 Fist and Faith	3fĄ
 Fist Fight	2SfrĄĊ
 Fist Fighter	3fĀċ
-F.I.S.T.: Forged In Shadow Torch	3gjĜƏ
+F.I.S.T.: Forged In Shadow Torch	3gjĜƊ
 A Fistful of Death	3fĂ
 Fistful of Dirt	3fĄ
-Per un pugno di dollari|A Fistful of Dollars	1ċčďƌ
+Per un pugno di dollari|A Fistful of Dollars	1ċčďƇ
 A Fistful of Fingers	3fāĊč
 Fistful of Flies	3fā
-Fistful of Frags	3gjğƏ
-A Fistful of Gun	3gjƏ
+Fistful of Frags	3gjğƊ
+A Fistful of Gun	3gjƊ
 A Fistful of Stances	3Sr
 Golpes de Vingança|Fistful of Vengeance	3f
 Fist & Furious	3fĄċ
 Fisticuffs	3fă
-Fist II: The Legend Continues	3gjƑ
+Fist II: The Legend Continues	3gjƌ
 Fistik gibi masallah	3Ċ
 Fist in the Pocket	3fĂ
 Fisto	3ep
-Fist of Awesome	3gjąƏ
+Fist of Awesome	3gjąƊ
 Fist Of Dragon	3ĄĊċ
 Fist of Dragonstones	3jk
 Fist of Fear, Touch of Death	3f
@@ -248,10 +248,10 @@ Sōten no Ken|Fist of the Blue Sky	3M
 The Fist of the Condor	3f
 Fist of the Dragon	3fă
 Fist of the Free	3Sr
-Hokuto no Ken|Fist of the North Star	2gjġƎ
-Fist of the North Star	1SadfgjĀāċďĜĝġƎ
-Fist of the North Star: Ken's Rage	3gjĜƏ
-Fist of the North Star: Ken's Rage 2	3gjĜƎƏ
+Hokuto no Ken|Fist of the North Star	2gjġƉ
+Fist of the North Star	1SadfgjĀāċďĜĝġƉ
+Fist of the North Star: Ken's Rage	3gjĜƊ
+Fist of the North Star: Ken's Rage 2	3gjĜƉƊ
 Fist of the North Star: Lost Paradise	3gjĜĠ
 Fist of the Warrior	3făċ
 Fist of Unicorn	3fĂċ

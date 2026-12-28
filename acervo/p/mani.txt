@@ -1,5 +1,5 @@
-Manes|Mani	1Wfmǵǻȇ
-Máni	2Wamǵȏ
+Manes|Mani	1WfmǻȄ
+Máni	2WamǵȌ
 Mania Aghaei Meibodi	3r
 Mania Akbari	3Wad
 Mania Arko	3a
@@ -56,7 +56,7 @@ Manie Maritz	3ĝ
 Ma Nien-Hsien	3am
 Manie Payne Ferguson	3Wm
 Manie Rey	3W
-Maniero	3ȁ
+Maniero	3Ǿ
 Manierre Dawson	3p
 Manish Paul|Maniesh Paul	3a
 Manie van Rensburg	3ad
@@ -106,7 +106,7 @@ Manik Hossain Molla	3EF
 Maniki Madhuri Bordoloi	3W
 The Manikins	3m
 Manik Irani	3a
-Manikkavasagar	3Wėǵ
+Manikkavasagar	3Wė
 Manikka Vinayagam	3am
 Manik Khan	3E
 Maniklal Sinha	3Wcě
@@ -141,11 +141,11 @@ Orquestra Sinfônica de Manila|Manila Symphony Orchestra	3m
 Mani Leib	3Wǵ
 Manili	3E
 Mani Liddy	3E
-Manilio	3ȍ
+Manilio	3Ȋ
 Manilius Rusticianus	3ǻ
 Maniliz Segarra	3E
 Manilla Powers	3am
-Manilla Road	35mǿ
+Manilla Road	35m
 Manilla Santos-Ng	3EV
 Manillio	3m
 Manilo Ivan Vasyliovych	3W
@@ -156,12 +156,11 @@ Mani Madhava Chakyar	3Wa
 Mani Madhukar	3W
 Manimala	3a
 Manimala Singhal	3E
-Mani Mamiya	3Ǵ
 manima-ni	3m
 Manimaran	3d
-Mani Martin	33amǲ
+Mani Martin	33am
 Mani Maserrat	3d
-Mani Matter	3WamĒǵ
+Mani Matter	3WamĒ
 Mani Mattsson	3mĨ
 Manimegalai	3a
 Mani Menon	3Ĕ
@@ -207,7 +206,7 @@ Mânio Emílio Mamercino|Manius Aemilius Mamercinus	3ǻ
 Mânio Juvêncio Talna|Manius Juventius Thalna	3ǻ
 Mânio Labério Máximo|Manius Laberius Maximus	3ǻ
 Mânio Manílio|Manius Manilius	3ǻ
-Manion	3Ȅ
+Manion	3ȁ
 Mânio Otacílio Crasso|Manius Otacilius Crassus	3ǻ
 Mânio Pompônio Matão|Manius Pomponius Matho	3ǻ
 Mânio Rabuleio|Manius Rabuleius	3ǻ
@@ -216,7 +215,7 @@ Mânio Túlio Longo|Manius Tullius Longus	3ǻ
 Mani Ougadja	3EFǪ
 Mânio Valério Máximo|Manius Valerius Maximus	3ǻ
 Mânio Valério Máximo Corvino Messala|Manius Valerius Maximus Messalla	3ǻ
-Manipa Roopanya	3amǲ
+Manipa Roopanya	3am
 Mani Pavitra	3Ĕ
 Mani Pe'er	3a
 Mani Planzer	3hmĀĨ
@@ -243,7 +242,7 @@ Manisha Foster	3ET
 Mani Shah	3EF
 Manishajith	3a
 Manisha Joshi	3Wǵ
-Manisha Kalyan	3EFjǬǮ
+Manisha Kalyan	3EFjǬ
 Manisha Keer	3E
 Manisha Kelkar	3a
 Manisha Kumari	3E
@@ -288,7 +287,7 @@ Manish Nawani	3a
 Manish Pandey	3E
 Manish Pushkale	3c
 Manish Rai	3E
-Manish Raisinghani	3aǴ
+Manish Raisinghani	3a
 Manish Raj Pandey	3E
 Manish Rao	3E
 Manish Sharma	2Ea
@@ -320,9 +319,9 @@ Manitonquat	3W
 Manitou	3aǳ
 Mani Tourang	3EF
 Manit Rastogi	3r
-Manitski	3ȇ
-Maniu	3ȇ
-Maniura	3ȇ
+Manitski	3Ȅ
+Maniu	3Ȅ
+Maniura	3Ȅ
 Manius Acilius Aviola	3ǻ
 Manius Acilius Faustinus	3ǻ
 Manius Acilius Fronto	3ǻ

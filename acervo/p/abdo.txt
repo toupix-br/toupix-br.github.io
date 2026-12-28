@@ -13,8 +13,8 @@ Abdo Hakim	3a
 Abdoh Albesisi	3EFgǬ
 Abdoh Baker Bernaoy	3EFǬ
 Abdoh Hakami	3EFǬ
-Abdoh Otaif	3EFǬǯ
-Abdol	3Ȍ
+Abdoh Otaif	3EFǬ
+Abdol	3ȉ
 Abdolali Bazargan	3r
 Abdolali Changiz	3EFǬ
 Abdolali Homayoun	3a
@@ -36,7 +36,7 @@ Abdolhossein Jalalian	3W
 Abdolhossein Khosropanah	3Wf
 Abdolhossein Mokhtabad	3m
 Abdolhossein Sanatizadeh	3W
-Abdolhossein Sepanta	3Wadǵ
+Abdolhossein Sepanta	3Wad
 Abdolhossein Zarrinkoob	3Wě
 Abdoljabar Kakaei	3W
 Abdol Karim Ayadi	3Ĕĝ
@@ -80,7 +80,7 @@ Abdolmohammad Ayati	3Wǵ
 Abdolmohammad Papi	3E
 Abdolnaser Hemmati	3ě
 Abdolonyme Ubicini	3Wě
-Abdolreza	3Ȍ
+Abdolreza	3ȉ
 Abdolreza Akbari	3ad
 Abdolreza Alizadeh	3EV
 Abdolreza Azizi	3Ĕ
@@ -102,7 +102,7 @@ Abdolvahab Shahidi	3mĒ
 Abdolvahab Shahkhoreh	3E
 Abdo Mousa	3m
 Abdó Mundí	3m
-Abdon	3ėǻȍȎ
+Abdon	3ėǻȊȋ
 Abdon al-Ahvoziy	3W
 Abdon and Sennen	3ė
 Abdon Arosteguy	3W
@@ -121,11 +121,11 @@ Abdon Mewoli	3EU
 Abdon Milanês	3ĳ
 Abdon Milanez	3Ĩ
 Abdon Pamich	2Eī
-Abdón Porte	3EFǨǯ
-Abdón Prats	3EFǦǮ
+Abdón Porte	3EFǨ
+Abdón Prats	3EFǦ
 Abdón Reyes	3CEFǨǫ
 Abdón Rodríguez Santos	3W
-Abdon Sgarbi	3EFǑǯ
+Abdon Sgarbi	3EFǑ
 Abdon Stryszak	3Ĕ
 Abdón Ubidia	3W
 Abdool Cader Kalla	3Wě
@@ -161,7 +161,7 @@ Abdou Guirassy	3EFǪ
 Abdou Harroui	3EFǩǪǯ
 Abdou Ibrahim Youssef	3Eī
 Abdou Issoufou Amadou	3E
-Abdou Jammeh	3EFǪǭ
+Abdou Jammeh	3EFǪ
 Abdoujaparov	3ċ
 Abdou Kaddan	3E
 Kader Mangane|Abdou Kader Mangane	3EFǢǪ
@@ -181,7 +181,7 @@ Abdoulaye A. Djimde	3c
 Abdoulaye Armin Kane	3ps
 Abdoulaye Ascofaré	3Wdǵ
 Abdoulaye Bakayoko	3EFǪ
-Abdoulaye Bamba	3EFǒǤǪǭ
+Abdoulaye Bamba	3EFǒǤǪ
 Abdoulaye Bangoura	3EĬ
 Abdoulaye Bara Diop	3W
 Abdoulaye Bathily	3EFěǪ
@@ -189,17 +189,17 @@ Abdoulaye Bibi Baldé	3ě
 Abdoulaye Bio Tchané	3ě
 Abdoulaye Boukari Ousmane	3EFǪ
 Abdoulaye Boureima Katkoré	3EFǪ
-Abdoulaye Camara	2EFǢǪǭ
-Abdoulaye Cissé	3EFǪǭǮ
+Abdoulaye Camara	2EFǢǪ
+Abdoulaye Cissé	3EFǪ
 Abdoulaye Cissoko	3EFǢ
 Abdoulaye Compaoré	3EF
 Abdoulaye Conde	3EFǪ
 Abdoulaye Coulibaly	2EFgǢǪ
-Abdoulaye Dabo	3EFǢǯ
+Abdoulaye Dabo	3EFǢ
 Abdoulaye Diabaté	2cmyĨ
-Abdoulaye Diaby	3EFǪǭ
+Abdoulaye Diaby	3EFǪ
 Abdoulaye Diagne-Faye|Abdoulaye Faye	2EFǪǭ
-Abdoulaye Diakate	3EFǪǯ
+Abdoulaye Diakate	3EFǪ
 Abdoulaye Diakité	3EFgmħ
 Abdoulaye Diallo	1CEFWdgpěǢǪ
 Abdoulaye Diarra	2EFKīǗǪ
@@ -241,9 +241,9 @@ Abdoulaye Koulibaly	3c
 Abdoulaye Loukoumanou	3EF
 Abdoulaye Loum	3EK
 Abdoulaye Magassouba	3c
-Abdoulaye Maïga	3EFǪǭǺ
+Abdoulaye Maïga	3EFǪǺ
 Abdoulaye Mamani	3Wǵ
-Abdoulaye Mbaye	3EFKǪǮ
+Abdoulaye Mbaye	3EFKǪ
 Abdoulaye Méïté	2EFǢǪ
 Abdoulaye Naby Camara	3EF
 Abdoulaye Nderguet	3m
@@ -259,7 +259,7 @@ Abdoulaye Sadji	3W
 Abdoulaye Sall	3EF
 Abdoulaye Samaké	3EFgǪ
 Abdoulaye Samba Diallo	3Eī
-Abdoulaye Sané	3EFǢǪǮ
+Abdoulaye Sané	3EFǢǪ
 Abdoulaye Sanogo	3EFǪ
 Abdoulaye Sarr	3CEFīǪ
 Abdoulaye Seck	2EFǪǭ
@@ -270,7 +270,7 @@ Abdoulaye Seye	3Eī
 Abdoulaye Seye Moreau	3EK
 Abdoulaye Sidibé	3EFǢ
 Abdoulaye Sileye Gaye	3EFǪ
-Abdoulaye Sissako	3EFǢǯ
+Abdoulaye Sissako	3EFǢ
 Abdoulaye Sissoko	3EFǪ
 Abdoulaye Sogue	3EFǪ
 Abdoulaye Soulama	3EFgǪ
@@ -298,8 +298,8 @@ Abdoul Aziz Doumbia	3EFǪ
 Abdoul Aziz Gassama	3EFǢ
 Abdoul Aziz Hamza	3EFǪ
 Abdoul Aziz Ibrahim	3EF
-Abdoul Aziz Kaboré	3EFǪǯ
-Abdoul-Aziz Nikiema	3EFĬǢǪǯ
+Abdoul Aziz Kaboré	3EFǪ
+Abdoul-Aziz Nikiema	3EFĬǢǪ
 Abdoul Aziz Siahoune	3EF
 Abdoul Aziz Toure	3EFǪ
 Abdoul Ba	3EFǢǪǭ
@@ -310,7 +310,7 @@ Abdoul Bangura	3EF
 Abdoul Bila	3EF
 Abdoul Camara	3EFǢǪǮ
 Abdoul Coulibaly	3EFǪ
-Abdoul Danté|Abdoul Karim Dante	3EFǪǭ
+Abdoul Danté|Abdoul Karim Dante	3EFǪ
 Abdoul Diakité	3EFǪ
 Abdoul-Fatah Mustafa	3EFǪ
 Abdoul Faye	3EF
@@ -323,12 +323,12 @@ Abdoul-Halimou Sama	3EFǪ
 Abdoul Harouna|Harouna Abdoul Samad	3EFǪ
 Abdoulie Bah|Bah Abdoulie	3EF
 Abdoulie Ceesay	3EFǪ
-Abdoulie Corr	3EFǪǭ
+Abdoulie Corr	3EFǪ
 Abdoulie Jarjue	3EFǪ
 Abdoulie Kanté	3EFǪ
 Abdoulie Manneh	3EFǪ
 Abdoulie Mansally|Kenny Mansally	3EFǪǮǯ
-Abdoulie Sanyang	3EFǪǯ
+Abdoulie Sanyang	3EFǪ
 Abdoulie Tamba	3EFǪ
 Abdoul Jabbar	3m
 Abdoul Kader Arzakou	3EF
@@ -337,24 +337,24 @@ Abdel Kader Haidara|Abdoul Kader Haïdara	3W
 Abdoulkader Kamil Mohamed	2Ǻ
 Abdoul Kader Kobré	3EFgǪ
 Abdoul Kader Ouattara	3EFǪ
-Abdoulkader Thiam	3EFǢǭ
+Abdoulkader Thiam	3EFǢ
 Abdoul Karim Bangoura	3EFǢǪ
 Abdoul Karim Coulibaly	3EK
 Abdoulkarim Seck	3E
 Abdoul Karim Sidibé	3EFǪ
-Abdoul Karim Sylla	3EFǩǪǯ
+Abdoul Karim Sylla	3EFǩǪ
 Abdoul Karim Traoré	3EFǪ
-Abdoul Karim Yoda|Karim Yoda	3EFǢǯ
+Abdoul Karim Yoda|Karim Yoda	3EFǢ
 Abdoul Khachkara	3EK
 Abdoul Koné	3EFǢ
-Abdoullah Ba	3EFǢǪǯ
+Abdoullah Ba	3EFǢǪ
 Abdoullah Bamoussa	3Eī
 Abdoullah Omri	3E
 Abdoullaye Traoré	3EFǤ
 Boubacar Moumouni Abdoul Magid|Abdoul Madjid Moumouni	3EFǪ
 Abdoul Moubarak Aïgba	3EFǪ
 Abdoulmoumoni Garba	3EFǪ
-Abdoul Moumouni	3EFǪǯ
+Abdoul Moumouni	3EFǪ
 Abdoul Moumouni Ousseni Zanne	3EF
 Abdoul Nassirou Omouroun	3EFgǪ
 Abdoul Niane	3EN
@@ -365,14 +365,14 @@ Abdoul Razak Issoufou	2E
 Abdoul Razak Seyni	3EF
 Abdoulreza Soudbakhsh	3Ĕ
 Abdoul Said Razack Yoda|Abdoul Yoda	3EF
-Abdoul Salam Sow	3EFǪǯ
+Abdoul Salam Sow	3EFǪ
 Abdoul Tapsoba	2EFǪǮ
 Abdoul Thiam	3EFǣ
 Abdoul Touré	3EFǪ
 Abdoul Uwimana	3EF
 Abdoul Wahab Berthe	3m
 Abdoul Wahid Etemadi	3EF
-Abdoulwhaid Sissoko	3EFǢǪǯ
+Abdoulwhaid Sissoko	3EFǢǪ
 Abdoul Yoro N'Diaye	3EF
 Abdoul Zanne	3EFǪ
 Abdoul Zoko	3EF
@@ -380,7 +380,7 @@ Abdou Manzo	3Eī
 Abdou Thiam|Abdou Mbacke Thiam	3EFKǪ
 Abdou M’Baye	3EF
 Abdou Meharram	3a
-Abdou Moumouni|Abdou Moumouni Dioffo	3EFcǪǭ
+Abdou Moumouni|Abdou Moumouni Dioffo	3EFcǪ
 Abdou N'Diaye	3EK
 Abdou Ndoye	3EK
 Abdou Nef	3CEFǪ
@@ -398,7 +398,7 @@ Abdourahamane Tchiani|Abdourahamane Tiani	2ĝ
 Abdourahime Fakih	3EU
 Abdourahim Moina	3EFǢǪ
 Abdourahman Conateh	3EFǪ
-Abdou Rahman Dampha	3EFǪǯ
+Abdou Rahman Dampha	3EFǪ
 Abdourahmane Mamane	3EFǪ
 Abdourahmane Mbodji	3EF
 Abdourahmane Ndiaye	3EF

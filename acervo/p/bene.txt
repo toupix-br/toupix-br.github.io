@@ -1,5 +1,5 @@
-Benê	2BCEFĢǍǞȂ
-Benea	3ȇ
+Benê	2BCEFĢǍǞǿ
+Benea	3Ȅ
 Ben Eager	3E
 Bene Aperdannier	3m
 Ben Eardley	3EF
@@ -20,10 +20,10 @@ Bene Bergado	3s
 Benec	3W
 Bene Camacho	3ĳ
 Bené Canavieira	3BEǊǎǟ
-Benecke	3Ȃ
+Benecke	3ǿ
 Ben Eckermann	3E
 Benedeit	3W
-Benedejčič	3ȇ
+Benedejčič	3Ȅ
 Benedek	3W
 Benedek Árkosi Gelei	3Ĕ
 Benedek Baja	3p
@@ -60,7 +60,7 @@ Benedek Varga	3ě
 Benedek Varju	3EF
 Benedek Virág	3Wěǵ
 Ben Edelman	3a
-Benedetič	3ȇ
+Benedetič	3Ȅ
 Benedetta Bagnara	3EK
 Benedetta Bartolini	3EV
 Benedetta Barzini	3aǴ
@@ -83,14 +83,14 @@ Benedetta Faravelli	3ES
 Benedetta Fradusco	3cy
 Benedetta Gargari	3a
 Benedetta Gava	3EG
-Benedetta Glionna	3EFjǤǮ
+Benedetta Glionna	3EFjǤ
 Benedetta Gramaccioni	3EK
 Benedetta Kouakou	3Eī
 Benedetta Lommi	3EFjǤ
 Benedetta Mambelli	3EV
 Benedetta Massola	3a
-Benedetta Mazza	3aǴ
-Benedetta Mazzini	3aǴ
+Benedetta Mazza	3a
+Benedetta Mazzini	3a
 Benedetta Mazzucchetti	3EFjǤ
 Benedetta Mennucci	3cl
 Benedetta Morabito	3EK
@@ -99,7 +99,7 @@ Benedetta Orsi	3EFjǤ
 Benedetta Parodi	3W
 Benedetta Pilato	2EN
 Benedetta Ponticelli	3a
-Benedetta Porcaroli	2aǴ
+Benedetta Porcaroli	2a
 Benedetta Re	3EN
 Benedetta Rosmunda Pisaroni	3Om
 Benedetta Rossi	3ǲ
@@ -109,7 +109,7 @@ Benedetta Tobagi	3W
 Benedetta Turchetti	3cy
 Benedetta Valanzano	3a
 Benedetta Wenzel	3E
-Benedetto	3ȍ
+Benedetto	3Ȋ
 Benedetto Abate	3c
 Benedetto Accolti, o Velho|Benedetto Accolti the Elder	3ě
 Benedetto Alfieri	3r
@@ -157,7 +157,7 @@ Benedetto da Ravenna	3r
 Benedetto da Rovezzano|Benedetto Grazzini	3rsǼ
 Benedetto De Angelis	3EFǑǤ
 Benedetto de Greyss	3p
-Benedetto Dei	3WěǵǼ
+Benedetto Dei	3WěǼ
 Benedetto De Lisi	3s
 Benedetto della Torre	3p
 Benedetto Della Vedova	3ě
@@ -255,14 +255,13 @@ Benedetto Vinaccesi	3m
 Benedetto Vittori	3f
 Benedetto Vulpes	3Ĕ
 Benedetto Zalone|Benedetto Zallone	3p
-Benedi	3ȅ
+Benedi	3Ȃ
 Benedica Kwartemaa|Benedicta Kwartemaa	3Eī
-Benedičič	3ȇ
+Benedičič	3Ȅ
 Benedick Bates	3a
-Benedict	3ėȂȄȊ
-Benedicta	3Ȏ
+Benedict	3ėǿȁȇ
+Benedicta	3ȋ
 Benedicta Ajudua	3Eī
-Benedicta Boccoli	1Ǵ
 Benedicta de Oliveira	3AE
 Benedicta Gafah	3a
 Benedicta Idefelt	3wĲ
@@ -287,7 +286,7 @@ Bénédict Beaugé	3W
 Benedict Beckeld	3f
 Bento Biscop|Benedict Biscop	2ė
 Ben Campbell|Benedict Campbell	1Eamuĭ
-Benedict Campos	3aǴ
+Benedict Campos	3a
 Benedict Cassen	3c
 Benedictus Chelidonius|Benedict Chelidonius	3Wǵ
 Benedict Chen	3E
@@ -408,7 +407,7 @@ Benedict Masson	3p
 Benedict Mendes	3E
 Benedict Mirow	3d
 Bénédict Morel	3fĔ
-Benedicto|Benedicto Garcia Villar	3mȅȎ
+Benedicto|Benedicto Garcia Villar	3mȂȋ
 Benedicto Antonio Angeli|Benedicto Antoninho	2CġǮ
 Benedicto Bravo	3EFǫǬ
 Ben Cabrera|Benedicto Cabrera	3p
@@ -429,7 +428,7 @@ Bento de Núrsia|Benedict of Nursia	1Wė
 Benedito da Polônia|Benedict of Poland	3Q
 Benedict of Skalka	3ė
 Benedict of Soracte|Benedictus Sancti Andreae	3Wě
-Benedicto Godoy|Benedicto Godoy Véizaga	3EFǫǮ
+Benedicto Godoy|Benedicto Godoy Véizaga	3EFǫ
 Benedict Okey Oramah	3ě
 Benedicto Kocián	3E
 Benedicto Lopes	3AEP
@@ -468,7 +467,7 @@ Benedict Telingater	3p
 Benedict Tonon	3r
 Benedict Uloko	3E
 Benedictum	35m
-Benedictus	3Ȃȉȏ
+Benedictus	3ǿȆȌ
 Benedictus Antonio van Assen	3p
 Benedictus Appenzeller	32mǼ
 Benedictus Aretius	3cfyǼ
@@ -489,7 +488,7 @@ Benedictus Schmier|Benedikt Schmier	3Wf
 Benedict van Laack	3EK
 Papa Bento VI|Benedict VI	1W
 Papa Bento VII|Benedict VII	1W
-Benedict Vilakazi	3EFǪǯ
+Benedict Vilakazi	3EFǪ
 Benedict von Jagow	3EĪ
 Benedict Wall	3a
 Benedict Wallet Vilakazi	3Wǵ
@@ -503,9 +502,9 @@ Papa Bento XV|Benedict XV	1Ė
 Papa Bento XVI|Benedict XVI	1WfĖǺǽ
 Benedict Zilliacus	3W
 Benedict Zuckermann	3Wct
-Benedik	3ȇ
+Benedik	3Ȅ
 Benedik Mioč	3EF
-Benedikt	3Ȃȏ
+Benedikt	3ǿȌ
 Benedikta Andriušytė-Dailydienė	3hm
 Benedikt Abbt	3f
 Benedikta Pučkytė	3hm
@@ -556,7 +555,7 @@ Benedikt Dorsch	3ET
 Benedikt Dreyer	3psǼ
 Benedikt Duda	3E
 Benedikt Dyrlich	3W
-Benedikte	3ȏ
+Benedikte	3Ȍ
 Benedikte Dahl	3aě
 Benedikte Grøtvedt	3E
 Benedikte Hansen	3a
@@ -570,7 +569,7 @@ Benedikte Lindbeck	3a
 Benedikte Naubert	3W
 Benedikt Englmann	3EĪ
 Benedikt Eppelsheim	3m
-Benedikter	3Ȃ
+Benedikter	3ǿ
 Benedikt Erlingsson	3ad
 Benedikte Schrøder	3EFj
 Benedikte Sofie Ribe	3Om
@@ -588,7 +587,7 @@ Benedikt Frey	3EF
 Benedikt Fürk	3E
 Benedikt Gambs	3p
 Benedikt Gerken	3EV
-Benedikt Gimber	3EFǣǭ
+Benedikt Gimber	3EFǣ
 Benedikt Gletting	3W
 Benedikt Goebel	3fm
 Benedikt Gollhardt	3W
@@ -671,7 +670,7 @@ Benedikt Paul Göcke	3f
 Benedikt Paulun	3a
 Benedikt Penkner	3E
 Benedikt Perwög	3r
-Benedikt Pichler	3EFǮ
+Benedikt Pichler	3EF
 Benedikt Pillwein	3Wě
 Benedikt Pliquett	3EFgǣ
 Benedikt Quadri	3f
@@ -681,7 +680,7 @@ Benedikt Röcker	3EFǣ
 Benedikt Roezl	3QWcy
 Benedikt Rudischer	3E
 Benedikt Sagstetter	3EV
-Benedikt Saller	3EFǣǭ
+Benedikt Saller	3EFǣ
 Benedikt Sarnov	3W
 Benedikt Sauter	3m
 Benedikt Schack	3Ohm
@@ -704,7 +703,7 @@ Benedikt Stahl	3r
 Benedikt Staubitzer	3E
 Benedikt Stehle	3mħ
 Benedikt Stienen	3Eī
-Benedikt Stojković	3Wfǵ
+Benedikt Stojković	3Wf
 Benedikt Stolz	3W
 Benedikt Strauch	3W
 Benedikt Strobel	3f
@@ -731,16 +730,16 @@ Benedikt Wimmer	3EFǣ
 Johann Benedikt Witz|Benedikt Witz	3s
 Benedikt Wurzelbauer	3s
 Benedikt Zäch	3W
-Benedikt Zech	3EFǭ
+Benedikt Zech	3EF
 Benedikt Zeibig	3Oam
 Benedikt Zimmermann	3a
 Bene Dion	3adǳ
 Benedita Anália de Castro	3AEK
 Benedita Rocha|Benedita Barata da Rocha	3cy
-Benedita Pereira	3aǴ
+Benedita Pereira	3a
 Benedita Rodrigues	3İ
 Benedita Serrano	3p
-Bénédite	3Ȇ
+Bénédite	3ȃ
 Benedito Alves	3ĳ
 Benedito Amâncio de Souza	3m
 Benedito Aparecido dos Santos	3BEǋ
@@ -795,7 +794,7 @@ Benedito Valadares	3Ĳĳ
 Benedito Vaz	3ĳ
 Benedito Vicente da Silva	3a
 Benedito Vicente Ferreira	3ĳ
-Benedix	3Ȃ
+Benedix	3ǿ
 Ben Edlund	3Wd
 Ben Edmondson	3E
 Ben Edwards	1EPUĪ
@@ -842,14 +841,13 @@ Ben Ehrenreich	3W
 Beneil Dariush	3EM
 Ben Eine	3p
 Ben Eisenhardt	3EK
-Beneke	3Ȃ
+Beneke	3ǿ
 Ben E. King	1ĒĨ
 Ben Eldridge	3m
 Benny Elias|Ben Elias	3E
 Ben Elkins	3m
 Ben Ellefson	3EĪ
 Ben Ellermann	3E
-Ben Elliot	3Ǵ
 Ben Elliott	2EFamǥǪ
 Ben Ellis	1EFWĮ
 Ben Ellwood	3ET
@@ -871,20 +869,20 @@ Ben E. Rich	3W
 Ben-Erik van Wyk	3cy
 Ben Erkens	3m
 Benerson Little	3W
-Beneš	3Ȃȇ
+Beneš	3ǿȄ
 Beneš Bavoryňský	3W
-Benesch	3Ȃ
+Benesch	3ǿ
 Benesch von Weitmühl	3Wě
-Benescu	3ȇ
+Benescu	3Ȅ
 Beneški fantje	3m
 Benes Leocádio	3ĳ
 Ben Esler	3a
 Beneš Metod Kulda	3Wǵ
 Beneš Optát	3W
-Benešová	3ȇ
+Benešová	3Ȅ
 Beneš Pešina	3r
 Bernard Essers|Ben Essers	3p
-Benet	3ȅ
+Benet	3Ȃ
 Benet Altet i Ruate	3Wǵ
 Benito Andreu Pons|Benet Andreu Pons	3hm
 Benet Brell i Clos	3hm
@@ -910,7 +908,7 @@ Benet Roca i Farrera	3EFǦ
 Benet Rossell	3d
 Benet Salway	3ě
 Benet Soler	3m
-Benett	3Ȅ
+Benett	3ȁ
 Benetton family	3Ğ
 Benet Traver i García	3m
 Ben Ettridge	3EK

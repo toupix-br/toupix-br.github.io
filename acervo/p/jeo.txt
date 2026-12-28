@@ -41,11 +41,11 @@ Jeon Eun-mi	3a
 Jeon Eun-seok	3EĮ
 Jeong Ae-ran	3a
 Jeong Ae-ri	3am
-Jeon Ga-eul	3EFjǬǮǯ
+Jeon Ga-eul	3EFjǬ
 Jeong Ae-yeon	3a
 Jeong A-mi	3aǳ
 Jeongang	3f
-Jeong Ara	3amǴ
+Jeong Ara	3am
 Jeong Bae-yeong	3E
 Jeong Beom-mo	3EĮ
 Jeong Beom-soo	3EĮ
@@ -120,7 +120,7 @@ Jeong Eun Park	3E
 Jeong Eun-pyo	3a
 Jeong Eun-seon	3m
 Jeong Eun-sun	3E
-Jeong Ga-eun	3aǴ
+Jeong Ga-eun	3a
 Jeong Ga-hee	3a
 Jeong Gang-uk	3E
 Jeong Ga-young	3ad
@@ -140,7 +140,7 @@ Jeong Gyeong-ho	3a
 Jeong Gyeong-hun	3E
 Jeong Gyeong-Mi	2E
 Jeong Gyeong-sun	3a
-Jeong Gyeo-un	3aǴ
+Jeong Gyeo-un	3a
 Jeong Gye-seok	3E
 Jeong Gyo-mo	3Eī
 Jeong Gyu	3p
@@ -154,7 +154,7 @@ Jeong Han	3E
 Jeong Haneul	3adǲ
 Jeong Hang-ju	3E
 Jeong Han Kim	3ct
-Jeong Han-saem	3aǲ
+Jeong Han-saem	3a
 Jeong Han-sin	3EK
 Jeonghan X Joshua	3m
 Jeonghan x Wonwoo	3m
@@ -202,7 +202,7 @@ Jeong Hyeon-woo	3EFǬ
 Jeong Hye-Rim	3E
 Jeong Hyo-geun	3EK
 Jeong Hyoi-soon	3E
-Jung Hyo-jun|Jeong Hyo-jun	3aǴ
+Jung Hyo-jun|Jeong Hyo-jun	3a
 Jeong Hyuk	3EFǬ
 Jeong Hyun	3a
 Jeong Hyun-chang	3EĮ
@@ -219,7 +219,7 @@ Jeong In-gyeom	3a
 Jeong In-gyo	3ES
 Jeong In-ho	3į
 Jeong Inhye	3a
-Jeong In-ji	3amǴ
+Jeong In-ji	3am
 Jeong In-seong	3m
 Jeon Gi-seong	3EFǬ
 Jeong Jae-bong	3E
@@ -230,14 +230,14 @@ Jeong Jae-hee	3EFǬ
 Jeong Jae-heon	3a
 Jeong Jae-hwan	3amǳ
 Jeong Jae-jin	3a
-Jeong Jaekwang	3aǴ
+Jeong Jaekwang	3a
 Jeong Jae-min	3EFǬ
 Jeong Jae-sun	3a
 Jeong Jae-sung	3EFǬ
 Jeong Jae-wan	3E
 Jeong Jae-won	3ES
 Jeong Jae-yeon	3am
-Jeong Jae-yong|Jung Jae-yong	3EFǬǯ
+Jeong Jae-yong|Jung Jae-yong	3EFǬ
 Jeong Ja-in	3EFǬ
 Jeong Jeom-sik	3EĬ
 Jeong Jeong-eun	3EV
@@ -328,7 +328,7 @@ Jeong Min-u	3EFǬ
 Jeong Mi-ra	2EKa
 Jeong Mi-sook	3a
 Jeong Mi-yeong	3a
-Jeong Mong-ju	2WfǵǼ
+Jeong Mong-ju	2WfǼ
 Jeong Myeong-hwan	3a
 Jeong Myeong-hyeon	3a
 Jeong Myeong-jae	3EFǬǳ
@@ -368,9 +368,9 @@ Chŏng Sŏn|Jeong Seon	3p
 Jeong Seong-an	3E
 Jeong Seong-cheol	3EĮ
 Jeong Seong-ho	3EFǬ
-Jeong Seong-hoon	2EFaĮǬǮ
+Jeong Seong-hoon	2EFaĮǬ
 Jeong Seong-hun	3a
-Jeong Seong-hwa	3aǳ
+Jeong Seong-hwa	3a
 Jeong Seong-hwan	3EVa
 Jeong Seong-hyeon	3EFVǬ
 Jeong Seong-min	3EFǬ
@@ -384,7 +384,7 @@ Jeong Seung-hwan	3m
 Jeong Seung-jo	3ĝ
 Jeong Seung-u	3a
 Jeong Seung-ug	3a
-Jeong Seung-won	3EFUǬǮ
+Jeong Seung-won	3EFUǬ
 Jeong Se-woon	3mĒ
 Jeong Si-hyun	3a
 Jeong-sik Kim	3ǳ
@@ -444,7 +444,7 @@ Jeong Woo-joo	3EĮ
 Jeong Woo-jun	3EĮ
 Jeong Woo-Sik	3E
 Jeong Woo-yeong	2EFǓǬǯ
-Chŏng Yag-yong|Jeong Yak-yong	3Wfǵ
+Chŏng Yag-yong|Jeong Yak-yong	3Wf
 Jeong Yang	3m
 Jeong Yea-ji	3a
 Jeon Gye-hyeon	3a
@@ -519,7 +519,7 @@ Jeon Hong-ryeol	3a
 Jeon Ho-young	3EĮ
 Jeon Hui-ju	3a
 Jeon Hun-young	3E
-Jeon Hye-bin	2amĒǴ
+Jeon Hye-bin	2amĒ
 Jeon Hye-jin	3a
 Jeon Hyeok-jin	3E
 Jeon Hyeon-a	3a
@@ -556,7 +556,7 @@ Jeon Jin-oh	3a
 Jeon Jin-seo	3a
 Jeon Jin Sun	3EV
 Jeon Jin-u	3a
-Jeon Jin-woo	3EFǬǮ
+Jeon Jin-woo	3EFǬ
 Jeon Jin-young	3EĮ
 Jeon Ji-soo	3E
 Jeon Ji-wan	3EFgǬ
@@ -577,7 +577,7 @@ Jeon Jung-ho	3EFǬ
 Jeon Jung-kook|Jung Kook	1m
 Jeon Jung-woo	3E
 Jeon Jun-ho	2EĮ
-Jeon Jun-hong	3aǴ
+Jeon Jun-hong	3a
 Jeon Jun-hyeok	3aǴ
 Jeon Jun-hyung	3EFǬ
 Jeon Jun-woo	3EĮ
@@ -644,14 +644,14 @@ Jeon Shook	3a
 Jeon Sin-hwan	3a
 Jeon Soh-young	3E
 Jeon So-hyun	3a
-Jeon So-mi	2aĒǴ
-Jeon So-min	2aǴ
+Jeon So-mi	2aĒ
+Jeon So-min	2a
 Somin|Jeon So Min	3mĒ
 Jeon So-nee	3a
 Jeon Soo-hwan	3a
 Jeon Soo-hyun	3EFgǬ
 Jeon Soo-il	3d
-Jeon Soo-jin	3aǴ
+Jeon Soo-jin	3a
 Jeon Sook Kyung	3a
 Jeon Soo-kyung	3a
 Jeon Soon-ok	3W
@@ -696,12 +696,12 @@ Jeon Young-sam	3EĮ
 Jeon Young Soo	3į
 Jeon Young-sun	3Ea
 Jeon Yu-gyeong	3EFjǬ
-Jeon Yu-lim	3aǴ
+Jeon Yu-lim	3a
 Jeon Yu-mi	3E
 Jeon Yu-na	3am
 Jeon Yun-su	3d
 J. E. O. Pridmore	3r
-Jeorá Matos Ferreira	3BEǮ
+Jeorá Matos Ferreira	3BE
 Jeordie Schekeryk	3m
 Jeordie White	2muĩ
 Jeorge Bennett Watson	3a
@@ -723,4 +723,4 @@ Jeová Costa Lima	3ĳ
 Jeová Mota	3ĳ
 Jeovane Oliveira	3AEĬ
 Jeovanildo Francisco Rosa	3BE
-Jeovânio	3ġǉǯ
+Jeovânio	3ġǉ

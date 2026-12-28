@@ -43,45 +43,45 @@ Wera Witaljewna Glagolewa|Vera Glagoleva	2ad
 Wera Wjatscheslawowna Jenjutina	3a
 Wera Wladimirowna Altaiskaja	3a
 Wera Wsewolodowna Baranowskaja|Vera Baranovskaya	3a
-Werber	3Ȃ
-Werblowsky	3ȇ
+Werber	3ǿ
+Werblowsky	3Ȅ
 Werburgh	3ė
-Werdelmann	3Ȃ
-Werder	3Ȃȉ
-Werdermann	3Ȃ
-Werding	3Ȃ
-Werdmüller	3Ȃ
+Werdelmann	3ǿ
+Werder	3ǿȆ
+Werdermann	3ǿ
+Werding	3ǿ
+Werdmüller	3ǿ
 Werekond	3ė
 Werenfried	3ė
 Werenoi	3m
-Wereszko	3ȇ
+Wereszko	3Ȅ
 WeRe-VaNa	3mā
 Werewere-Liking Gnepo|Werewere Liking	2Wapsǵ
-Werfel	3Ȃȉ
+Werfel	3ǿȆ
 Wergiton do Rosario Calmon	3ǯ
-Werich	3Ȃ
+Werich	3ǿ
 Werick Caetano	3BE
 We Ride	3mċ
 Weriko Andschaparidse|Veriko Anjaparidze	2a
 Werik Popó	3BE
 Weriton Luiz Gutierre	3BE
 Werka...	3ę
-Werker	3Ȃ
-Werkheiser	3Ȅ
-Werkmeister	3Ȃ
+Werker	3ǿ
+Werkheiser	3ȁ
+Werkmeister	3ǿ
 Werknesh Kidane	3E
 Werkraum	3m
 The Werks	36m
-Werkström	3ȉ
+Werkström	3Ȇ
 Werkuha Getachew	3E
-Werlang	3Ȃ
-Werle	3Ȃ
-Werlein	3Ȃ
+Werlang	3ǿ
+Werle	3ǿ
+Werlein	3ǿ
 Werley Ananias da Silva|Werley	3BEģǉǌ
 Werly Fairburn	3m
 Wermeson	3EF
 Werna Callmer	3p
-Wernekinck	3Ȃ
+Wernekinck	3ǿ
 Wernell Reneau	3EĬ
 An Werner	3W
 Werner Abelshauser	3ě
@@ -213,7 +213,7 @@ Werner Blumenberg	3ě
 Werner Bochmann	3WhmēĨ
 Werner Böcking	3W
 Werner Bodendorff	3Whm
-Werner Böhm	3mĨǳ
+Werner Böhm	3mĨ
 Werner Bokelberg	3a
 Werner Bökenberg	3EF
 Werner Bonrath	3c
@@ -380,7 +380,7 @@ Werner Dürrson	3W
 Werner Durth	3rě
 Werner Dütsch	3cd
 Werner Duttenhofer	3Dm
-Werner Düttmann	3Wprǵ
+Werner Düttmann	3Wpr
 Werner Duttweiler	3Eī
 Werner Dworschak	3cy
 Werner Ebeling	3Wc
@@ -569,7 +569,7 @@ Werner Graeff	3acps
 Werner Grau	3EFǣ
 Werner Graul	3s
 Werner Greeff	3E
-Werner Gregoritsch	3CEFǮ
+Werner Gregoritsch	3CEF
 Werner Greiling	3ě
 Werner Greth	3EFǣ
 Werner Greub|Werner Hildbert Greub	3ct
@@ -662,7 +662,7 @@ Werner Heider	3hmĨ
 Werner Heidinger	3c
 Werner Heiduczek	3W
 Werner Heilig	3EFǣ
-Werner Heine	3EFǣǭ
+Werner Heine	3EFǣ
 Werner Heinen	3W
 Werner Heinicke	3E
 Werner Heintzsch	3am
@@ -672,7 +672,7 @@ Werner Heise	3ct
 Werner Heißel	3c
 Werner Heitkamp	3EFǣ
 Werner Hekel	3p
-Werner Heldt	3Wpǵ
+Werner Heldt	3Wp
 Werner Hellweg	3EFǣ
 Werner Hellwig	3ES
 Werner Helmes	3W
@@ -772,7 +772,7 @@ Werner J. Cahnman|Werner Jacob Cahnman	3ě
 Werner Jacobi	3c
 Werner Jacobs	3d
 Werner Jacobsen	3c
-Werner Jacobsz. van den Valckert|Werner van den Valckert	3Wpǵ
+Werner Jacobsz. van den Valckert|Werner van den Valckert	3Wp
 Werner Jaeger	2fǽ
 Werner Jaegerhuber	3m
 Werner Jaffé	3cy
@@ -787,7 +787,7 @@ Werner Jakstein	3Wpr
 Werner Janensch	3Qcy
 Werner Jansen	3Wcy
 Werner Janson	3p
-Werner Janssen	3Wafhmēǵ
+Werner Janssen	3Wafhmē
 Werner Janzarik	3Ĕ
 Werner Jaray	3r
 Werner Jarowinsky	3ě
@@ -1230,7 +1230,7 @@ Werner Ostendorff	2ǽ
 Werner Oswald	3Ec
 Werner Ott	3cy
 Werner Ottiger	3ES
-Werner Otto	1EFĞĬǣǯ
+Werner Otto	1EFĞĬǣ
 Werner Otto Leuenberger	3ps
 Werner Otto von Hentig	3W
 Werner Pabst	3ĳ
@@ -1250,7 +1250,7 @@ Werner Peek	3c
 Werner Pees	3hm
 Werner Peiner	3p
 Werner Pelinka	3m
-Werner Penzel	3Wdmǵ
+Werner Penzel	3Wdm
 Werner Perathoner	3E
 Werner Perlinger	3W
 Werner Persy	3p
@@ -1391,7 +1391,7 @@ Werner Rosenbusch	3p
 Werner Rosener	3Eě
 Werner Rosenthal	3sĔ
 Werner Ross	1W
-Werner Roth	2CEFmǣǬǭ
+Werner Roth	2CEFmǣǬ
 Werner Rotsaert	3EK
 Werner Rottler	3hmĨ
 Werner Röwekamp	3ad
@@ -1698,7 +1698,7 @@ Werner Uhl	3c
 Werner Uhlmann	3ct
 Werner Ulrich	1Ecfyě
 Werner Umberg	3a
-Werner Unger	3EFǣǯ
+Werner Unger	3EFǣ
 Werner Urland	3c
 Werner Usbeck	3Ĕ
 Werner Uschkurat	3a
@@ -1820,10 +1820,10 @@ Werner W. Neumann	3pr
 Werner Wöhlbier	3c
 Werner Wölbern	3a
 Werner Wolf	1EFmǣ
-Werner Wolff	3Whmǵ
+Werner Wolff	3Whm
 Werner Wolffheim	3W
 Werner Wolfgang Rogosinski	3ct
-Werner Wolf Glaser	3WhměĨǵ
+Werner Wolf Glaser	3WhměĨ
 Werner Wolf-Holzäpfel	3r
 Werner Wollenberger	3W
 Werner Wüest	3E
@@ -1872,7 +1872,7 @@ Werner Zwimpfer	3ES
 Werner Zwingli	3E
 Wernfried Hübel	3dm
 Wernfried Hübschmann	3W
-Wernham	3Ȅ
+Wernham	3ȁ
 Wernher	3W
 Wernher der Gartenaere	3Wǵ
 Wernher der Schweizer	3W
@@ -1884,8 +1884,8 @@ Wernher von Teufen	3m
 Wernich van Rensburg	3Eī
 The Wernt	3ċ
 Werny Engelhardt	3m
-Wernyhora	3Wmǵ
-Wernze	3Ȃ
+Wernyhora	3Wm
+Wernze	3ǿ
 Weronika Andrzejewska	3EFj
 Weronika Araśniewicz	3EFj
 Weronika Asińska	3a
@@ -1965,31 +1965,31 @@ Weronika Witoldowna Polonskaja|Veronika Polonskaya	3a
 Weronika Wójcik	3EFj
 Weronika Wołodko	3EV
 Weronika Wyka-Majecka	3Eī
-Weronika Zawistowska	3EFjǮ
+Weronika Zawistowska	3EFj
 Weronika Zbieg	3mķ
 Weronika Zielińska	3Eī
 Werrason	3m
 Werry Darta Taifur	3ě
-Wersäll	3ȉ
+Wersäll	3Ȇ
 Wersow	3mǲ
-Werth	3Ȃ
+Werth	3ǿ
 Wertham	3m
 Wertha Pendleton Cole	3cl
-Wertheim	3Ȃ
-Wertheimer	3Ȃ
-Werther	3ȍ
+Wertheim	3ǿ
+Wertheimer	3ǿ
+Werther	3Ȋ
 Werther Gaiani	3EF
 Werther Lohse	3m
 Werther Pedrazzi	3EK
 Werther Pereira Ramalho	3cy
 Werther Sevér	3rs
 Werther Van Der Sarren	3a
-Werthmann	3Ȃ
-Werthner	3Ȃ
+Werthmann	3ǿ
+Werthner	3ǿ
 Wertit Soegeng-Reksodihardjo	3cy
-Wertmüller	3Ȃ
+Wertmüller	3ǿ
 Werton	3BE
-Wertz	3Ȃ
+Wertz	3ǿ
 Weruche Opia	3a
-Weryński	3ȇ
-Werz	3Ȃ
+Weryński	3Ȅ
+Werz	3ǿ

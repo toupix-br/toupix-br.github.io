@@ -1,5 +1,5 @@
-Ross	3Ȃ
-Rossa	23amķȍ
+Ross	3ǿ
+Rossa	23amķȊ
 Ross Abbey	3E
 Rossa Caputo	3a
 Ross Adair	3E
@@ -10,11 +10,11 @@ Ross A. Layberry	3cy
 Ross Alexander	1aǶ
 Ross Allen	1EFcyǥ
 Ross Allen Sadlier	3cy
-Ross Aloisi	3CEFǬǯ
+Ross Aloisi	3CEFǬ
 Rossa Matilda Richter	3a
 Ross A. McCauley	3cy
 Ross A. McLean	3cy
-Rossana	3mȍ
+Rossana	3mȊ
 Rossana Arellano	3W
 Rosanna Armani|Rossana Armani	3a
 Rossana Balduzzi Gastini	3W
@@ -50,7 +50,7 @@ Rossana Reguillo	3cě
 Rossana Resquín	3am
 Rossana Rory	3a
 Rossana Rossanda	2W
-Rossana San Juan	3aǴ
+Rossana San Juan	3a
 Rossana Spinato	3EV
 Rossana Taddei	3m
 Rossana Zauri	3EV
@@ -78,8 +78,8 @@ Rossarin Pollawatn	3cy
 Ross Ashcroft	3d
 Ross Atkins	3EFgĮ
 Ross Awa	3CEF
-Roßbach	3Ȃ
-Ross Bagdasarian|Ross Bagdasarian Sr.	2WamĨǵǶȀ
+Roßbach	3ǿ
+Ross Bagdasarian|Ross Bagdasarian Sr.	2WamĨǵǶ
 Ross Bagdasarian Jr.	3amķ
 Ross Bagley	3aǶ
 Ross Baillie	3Eī
@@ -133,7 +133,7 @@ Ross Byrne	3E
 Ross Caldwell	3EF
 Ross Callachan	3EF
 Ross Calman	3W
-Ross Campbell	1EFWmǮ
+Ross Campbell	1EFWm
 Ross Carr	3E
 Ross Carter	1EĪ
 Ross Case	3ET
@@ -187,7 +187,7 @@ Ross D. E. MacPhee	3cyě
 Ross Depperschmidt	3E
 Ross DeRogatis	3EK
 Ross Detwiler	3EĮ
-Roßdeutscher	3Ȃ
+Roßdeutscher	3ǿ
 Ross Devenish	3d
 Ross Edward Dickinson|Ross Dickinson	3p
 Ross Dillon	3E
@@ -216,16 +216,16 @@ Ross Dwelley	3EĪ
 Ross D. Wyllie	3m
 Ross Dyer	3EF
 Ross Dykes	3E
-Rosse	3Ȇ
+Rosse	3ȃ
 Ross Ebanez	3EM
 Ross Eccles	3p
 Ross E. Cheit	3W
 Ross Edgar	1EĬ
-Ross Edgley	3ENǴ
+Ross Edgley	3EN
 Ross E. Dunn	3Wě
 Ross Edwards	1Em
-Rossell	3ȅ
-Rossella	3mȍ
+Rossell	3Ȃ
+Rossella	3mȊ
 Rossella Acerbo	3a
 Rossella Bergamonti	3a
 Rossella Biscotti	3s
@@ -257,7 +257,7 @@ Rossella Ratto	3EĬ
 Rossella Sardu	3EFjǤ
 Rossella Seno	3a
 Rossella Tarolo	3E
-Rosselli	3ȁȅ
+Rosselli	3ǾȂ
 Ross Elliott	3EaǶ
 Rossello di Jacopo Franchi	3p
 Ross Els	3EĪ
@@ -286,7 +286,7 @@ Rossen Milanov	3hm
 Rosser Beynon	3m
 Rosser Daniel Bohannan	3ct
 Rosser Evans	3E
-Ros Sereysothea	3amȀ
+Ros Sereysothea	3am
 Rosser Goodman	3d
 Rosser Reeves	3ě
 Rosser W. Garrison	3cy
@@ -408,7 +408,7 @@ Ross Hyett	3EP
 Ross Hynds	3E
 Rossi Eames	3EF
 Rossif Sutherland	2a
-Rossignol	3Ȇ
+Rossignol	3ȃ
 Rossi Gustawan	3EFǬ
 Rossi Jarvis	3EF
 Rossi Kotsis	3a
@@ -425,16 +425,16 @@ Rossini Macedo	3ı
 Rossini Pinto	3m
 Rossini Vrionides	3am
 Rossino Mantovano	3m
-Rossipal	3Ȃ
+Rossipal	3ǿ
 Ross Irwin	3EFǬ
-Rossit	3ȁȆ
-Rossiter	3Ȅ
+Rossit	3Ǿȃ
+Rossiter	3ȁ
 Rossiter H. Crozier	3cy
 Rossiter Johnson	3W
 Rossiter W. Raymond	3Wc
 Rossitsa Valkanova|Rositsa Valkanova	3a
-Rossitto	3ȁ
-Rossius	3Ȃ
+Rossitto	3Ǿ
+Rossius	3ǿ
 Ross Jack	1EF
 Ross James	1ES
 Ross Jamison	3EP
@@ -474,7 +474,7 @@ Ross Kolby	3Wap
 Ross Kolodziej	3EĪ
 Ross Koppel	3ě
 Ross Krautman	3EĪ
-Roßla	3Ȃ
+Roßla	3ǿ
 Ross LaBauex	3EFǬ
 Ross Lafayette	3EF
 Ross Laidlaw	3EFWg
@@ -484,7 +484,7 @@ Ross Lara	3m
 Ross Lavery	3EF
 Ross Leckie	3W
 Ross Lee Finney	3m
-Rößler	3Ȃ
+Rößler	3ǿ
 Ross Levine	3ě
 Ross Lewis	1o
 Ross Lindstrom	3ES
@@ -516,7 +516,7 @@ Ross MacLaren	3EF
 Ross MacLean	3EF
 Ross Malinger	3a
 Ross Mangal Khan	3a
-Rossmann	3Ȃ
+Rossmann	3ǿ
 Ross Marquand	2aǶ
 Ross Marshall	1EF
 Ross Martin	1EaĪǶ
@@ -557,7 +557,7 @@ Ross McMullin	3Wě
 Ross McPherson	3E
 Ross McQuillan	3EF
 Ross McWhirter	3W
-Roßmeier	3Ȃ
+Roßmeier	3ǿ
 Ross Menzies	3EF
 Ross Metherell	3Eĭ
 Ross Michael Vintcent	3E
@@ -580,14 +580,14 @@ Ross Morrison	3E
 Ross Moschitto	3EĮ
 Ross Moyle	3E
 Ross Mullan	3a
-Roßmüller	3Ȃ
+Roßmüller	3ǿ
 Ross Munnelly	3E
 Ross Munro	3EFg
 Ross Murdoch	3EN
 Ross Murray	1Eĭ
 Ross Neal	3EF
 Ross Neltner	3EK
-Rößner	3Ȃ
+Rößner	3ǿ
 Ross Nesdale	3E
 Ross Newdick	3Eĭ
 Ross Newton	3a
@@ -603,7 +603,7 @@ Ross O. Armstrong	3EĪ
 Ross O'Carroll	3E
 Rosso de Chollegrana	3m
 Ross O'Donoghue	3EF
-Ross O'Donovan	3aǲ
+Ross O'Donovan	3a
 Rosso Fiorentino	2Ǽ
 Ross O'Hanley	3EĪ
 Ross O'Hennessy	3a
@@ -619,9 +619,9 @@ Ross Ousley	3E
 Rossouw de Klerk	3E
 Rossouw Loubser	3Eĭ
 Ross Overbeek	3Wcty
-Rossovich	3Ȅ
+Rossovich	3ȁ
 Ross Owen	1E
-Rossowski	3ȇ
+Rossowski	3Ȅ
 Ross Palmer Beecher	3s
 Ross P. Anderson	1cy
 Ross Parke	3E
@@ -715,7 +715,7 @@ Ross Teitzel	3E
 Ross ter Braak	3E
 Ross Terrill	3ě
 Ross Thatcher	3E
-Ross The Boss	2Wmuķǵ
+Ross The Boss	2Wmuķ
 Ross Thomas	1WaǶ
 Ross Thompson	1EUacmy
 Ross Thorne	3E
@@ -773,10 +773,10 @@ Ross Worner	3EFg
 Ross Wright	1E
 Ross W. Smith	1E
 Ross Wylie	3EP
-Rossy	3mȅ
+Rossy	3mȂ
 Rossy Aguirre	3a
 Ross Yates	3E
-Rossy de Palma	2amǴ
+Rossy de Palma	2am
 Rossy Evelin Lima	3Wǵ
 Rossy Félix	3E
 Rossy Mendoza	3am

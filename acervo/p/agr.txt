@@ -2,7 +2,7 @@ A. Grace Cook	1cl
 A. Grace Lee Mims	3m
 Agraelus	3ǲ
 Agraf	3m
-Agrefena|Agrafena	3Ȍ
+Agrefena|Agrafena	3ȉ
 Agrafena Feodorovna Baranova	3a
 Agrafena Kravchenko	3a
 Agrafena Kryukova	3m
@@ -11,24 +11,24 @@ Agrafena Saburova	3a
 Agrahar Nagraj Sarman	3f
 A G Ramakrishnan	3c
 Agrameri	3m
-Agramonte	3ȅ
+Agramonte	3Ȃ
 A. G. Ram Singh	3E
 A. Gran	3cy
-Agranov	3ȇ
+Agranov	3Ȅ
 A. G. Rathnamala	3am
 Agraw Boudjemâa	3m
 A Great Big World	2m
-Ágreda	3ȅ
+Ágreda	3Ȃ
 Agrefeny	3Q
-Agreiter	3Ȃ
-Ågren	3ȉ
-Agrenev-Slavyansky	3ȇ
+Agreiter	3ǿ
+Ågren	3Ȇ
+Agrenev-Slavyansky	3Ȅ
 Agreophon	3Wǻ
-Agress	3Ȅ
+Agress	3ȁ
 Agression	3mċ
 Agressivo Nyandoro	3m
-Agresti	3ȁ
-Agrež	3ȇ
+Agresti	3Ǿ
+Agrež	3Ȅ
 Agricantus	3m
 Agrício Braga	3ĳ
 Agritius|Agricius of Trier	3ǻ
@@ -48,7 +48,7 @@ Agrimonia	3mċ
 Agrim Tiwari	3E
 Agrin Rahmani	3m
 Agriopas	3Wě
-Agripa	2fȇ
+Agripa	2fȄ
 Agripa Castor|Agrippa Castor	3ǻ
 Agripa de Castro Faria	3ĳ
 Agripa Fúrio Medulino Fuso|Agrippa Furius Fusus	3ǻ
@@ -63,19 +63,19 @@ Agripina Montes del Valle	3Wǵ
 Agripina Patricio Ramírez	3W
 Agripina Prima Rahmanto	3E
 Agripina Samper Agudelo	3Wǵ
-Agripino	3Ȏ
+Agripino	3ȋ
 Agripino de Alexandria|Agrippinus of Alexandria	3ėǻ
 Agripino de Oliveira Lima Filho	3ĳ
 Agripino Grieco|Agrippino Grieco	3w
 Agripino Magalhães	3ĳ
-Agrippa	2cǻȍ
+Agrippa	2cǻȊ
 Agrippa Cassius	3W
 Théodore Agrippa d'Aubigné|Agrippa d'Aubigné	2Wǵ
 Agrippa Hull	3Ĕ
 Herodes Agripa I|Agrippa I	2ǻ
 Herodes Agripa II|Agrippa II	2ǻ
 Agrippanus	3ė
-Agrippina	3ȍ
+Agrippina	3Ȋ
 Agrippina Bonaiuti	3W
 Agrippina de la Cruz	3Eī
 Agrippina Korevanova	3W
@@ -102,7 +102,6 @@ Agron of Illyria|Agrón de Ilíria	2ǻ
 Agron Dizdari	3a
 Agron Haxhihyseni	3E
 Agron Jano	3pr
-Agron Llakaj	3ǳ
 Agron Memedi	3EF
 Agron Preteni	3EU
 Agron Rufati	3EF

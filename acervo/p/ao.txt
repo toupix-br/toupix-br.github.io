@@ -1,10 +1,10 @@
-ao	2mȈ
+ao	2mȅ
 AOA	2Đ
 AOA Black	3mĐđ
 AOA Cream	3mĐđ
 Đào Đăng Vỹ	3W
 Ao Ashihara	3W
-Aoba	3ȃ
+Aoba	3Ȁ
 Aoba Abe	3cy
 Aoba Fujino	3EFjǬ
 Aobajō Yukio	3E
@@ -21,7 +21,7 @@ Aobazaka46	3mĐ
 Aobozu	3mċ
 Aochanbe	3Ǵ
 Ao Changrong	3E
-Aochi	3ȃ
+Aochi	3Ȁ
 Ao Chi Hong	3EP
 Aochi Rinsō	3cĔ
 A.O.D.	3m
@@ -37,13 +37,13 @@ Aodhan Quinn	3EFǬ
 Aodh Buí Mac Cruitín	3Wǵ
 Aodh Dervin	3EF
 Aodh Horan	3E
-Aodh Mac Cathmhaoil	3Wǵ
+Aodh Mac Cathmhaoil	3W
 Aodh mac Diarmada Mac an Bhaird	3W
 Aodh Mac Gabhráin	3W
 Aodh Ó Canainn	3W
 Aodh Ollbhar Ó Cárthaigh	3W
 Aod Keereeboon	3am
-Àodūn	3Ȉ
+Àodūn	3ȅ
 Đào Duy Anh	3Wě
 Đào Duy Khánh	3EFǬ
 aoen	3mďĹ
@@ -59,8 +59,8 @@ Ao Hibiki	3am
 Aoh K. Hadimaja	3W
 Đào Hồng Sơn	3E
 Ao Hui	3E
-Aoi	2EamuķǰǲǴȃ
-Aoi Ando	3EFǬǮ
+Aoi	2EamuķǰǲǴȀ
+Aoi Ando	3EFǬ
 Aoi Ariake	3EK
 Aoi Asada	3a
 Aoi Asahina	3E
@@ -94,7 +94,7 @@ Aoife Hoey	3Eī
 Aoife Horgan	3EFj
 Aoife Josie Clements	3Wamē
 Aoife Lynch	3Eī
-Aoife Mannion	3EFjǭ
+Aoife Mannion	3EFj
 Aoife McArdle	3d
 Aoife McDermott	3EK
 Aoife Mulholland	3a
@@ -113,8 +113,6 @@ Aoi Fuji	3m
 Aoi Fujimaki	3a
 Aoi Fujimoto	3a
 Aoi Fujinaga	3Ǵ
-Aoi Fujino	3Ǵ
-Aoi Fujisawa	3Ǵ
 Aoi Fujita	3a
 Aoi Funatsumaru	3a
 Aoi Funayama	3Ǵ
@@ -140,7 +138,7 @@ Aoi Katsura	3EK
 Aoi Kayano	3W
 Aoi Kisaragi	3a
 Aoi Kitakawa	3a
-Aoi Kizaki	3EFjǬǭ
+Aoi Kizaki	3EFjǬ
 Aoi Kizuki	3Eǰ
 Aoi Kodama	3E
 Aoi Koga	3a
@@ -153,23 +151,22 @@ Aoi Kuramoto	3E
 Aoi Masuda	3EN
 Aoi Matsuda	3E
 Aoi Matsuki	3EFjǬ
-Aoi Matsuyama	3Ǵ
 Aoi Mieno	3a
 Aoi Mimura	3EK
 Aoi Minase	3Ǵ
 Aoi Miura	3a
-Aoi Miyazaki	2aǴ
+Aoi Miyazaki	2a
 Aoi Mizufuchi	3a
 Aoi Mizuhara	3a
 Aoi Mizuki	3a
 Aoi Momosaki	3E
-Aoi Morikawa	3aǴ
+Aoi Morikawa	3a
 Aoi Morinaka	3a
 Aoi Murata	3EU
 Aoi Muratake	3a
 Aoi Nagatsuki	3a
-Aoi Nakabeppu	3aǴ
-Aoi Nakamura	3aǴ
+Aoi Nakabeppu	3a
+Aoi Nakamura	3a
 Aoi Nishimata	3W
 Aoi Noda	3EU
 Aoi Ogura	3E
@@ -204,7 +201,7 @@ Aoi Uno	3W
 Aoi Watanabe	3E
 Aoi Yagami	3Eǰ
 Aoi Yaguchi	3a
-Aoi Yamada	3EKaǴ
+Aoi Yamada	3EKa
 Aoiyama Kōsuke	3E
 Aoi Yamazaki	3m
 Aoi Yokoyama	3E
@@ -240,13 +237,13 @@ Aolei Lu	3W
 Ao Li	3Om
 Aolin Zhang	3EFgǬ
 A. Ollongren|Alexander Ollongren	3ct
-Aoma	3ȇ
+Aoma	3Ȅ
 Đào Mai Anh	3m
 Đào Mạnh Thắng	3E
 Aomar Boum	3c
 Aomar Mohammedi	3W
 Aomar Mohellebi	3W
-Aomatsu	3ȃ
+Aomatsu	3Ȁ
 Aomawa Shields	3cl
 Aom Flury	3a
 Aomi Muyock	3aǴ
@@ -257,7 +254,7 @@ Aon Al-Maharmeh	3EFǬ
 Ao Narita	3W
 A One	3mp
 Aone Beats	3m
-Aoneem	3ȇ
+Aoneem	3Ȅ
 A-One Lolofie	3E
 Aonghas Caimbeul|Angus Campbell	3Wǵ
 Aonghas Grant|Aonghas Grannd	3m
@@ -276,12 +273,12 @@ Ao Nikaidō	3W
 Aonimaru	3W
 Aonio Paleario	3WfǼ
 Aonishiki Arata	3E
-An Aono	3aǴ
-Aono	3ȃ
+An Aono	3a
+Aono	3Ȁ
 Aonosato Sakari	3E
 Aonoumi Yuzo	3E
 A. Onslow	3E
-Aonuma	3ȃ
+Aonuma	3Ȁ
 Ao Omae	3W
 Aooo	36m
 Aoora	3Dm
@@ -307,7 +304,7 @@ Aoshima Sadakata	3W
 Đào Sĩ Chu	3p
 Aostalli	3r
 Ao Sun	3cy
-Aota	3ȃ
+Aota	3Ȁ
 Ao Takachi	3a
 Ao Takahashi	3a
 Ao Tanaka	2ǯ
@@ -329,7 +326,7 @@ Aoto Watanabe	3a
 Đào Trinh Nhất	3W
 Đào Trọng Thi	3ct
 Aotsurugi Kenta	3E
-Àotún	3Ȉ
+Àotún	3ȅ
 Aoua Keita	2W
 Aouatefe Lahmani	3ad
 Đào Đức	3p
@@ -343,15 +340,15 @@ A. Oveta Fuller	3cy
 Ao Wifi	3m
 Đào Xá	3ǻ
 Aoxuan Lee	3amĒ
-Aoyagi	3ȃ
+Aoyagi	3Ȁ
 Aoyagi Tanenobu	3c
-Aoyama	3ȃ
+Aoyama	3Ȁ
 Aoyama Daiki	3EĮ
 Aoyama Kazuo	3c
 Aoyama Kumaji	3p
 Aoyama Saint Hachamecha High School	3m
 Aoyama Tanemichi	3Ĕ
-Ao Ying	3Wǵǻ
+Ao Ying	3Wǻ
 Aoying Zhou	3c
 Ao Yurikusa	3E
 Aozaru Shiao	3d

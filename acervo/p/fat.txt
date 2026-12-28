@@ -4,15 +4,15 @@ Fatah	3m
 Fatah Ahamada	3EFǪ
 Fatah Ben Farj	3EU
 Fata H. Faz	3cy
-Fatah Gharbi|Fateh Gharbi	3EFǪǭ
+Fatah Gharbi|Fateh Gharbi	3EFǪ
 Fatah Masoud	3EFgǪ
 Fatah Mohammed	3EFǬ
 Fatah Morgana Quartet	3Ā
 Fatah Nsaief	3EFgǬ
 Fataho Nerie	3EFǪ
-Fatai	3mȊ
+Fatai	3m
 Fatai Akangbe Hammed	3ct
-Fatai Alashe	3EFǬǯ
+Fatai Alashe	3EFǬ
 Fatai Atere	3EFǪ
 Fatai Ayinla	3EU
 Fatai Onikeke	3EU
@@ -33,7 +33,7 @@ Fatal Smile	3m
 Fataneh	3mĒ
 Fataneh Farahani	3cl
 Fatao Alhassan	3E
-Fatás	3ȅ
+Fatás	3Ȃ
 Fata Salkunič	3EFj
 Fata Sini	3E
 Fatau Dauda	2EFgǪ
@@ -54,13 +54,13 @@ Fatboy Slim	2Ē
 Fat Cat	3mĒ
 Fat Dog	3m
 FatDoo	3m
-Fate Ali Xá Cajar|Fath-Ali Shah Qajar	1Wǵ
+Fate Ali Xá Cajar|Fath-Ali Shah Qajar	1W
 Fateco	3BE
 Fate Echols	3EĪ
 Fateen Abdel Wahab|Fatin Abdelwehab	3ad
-Fateev	3ȇ
+Fateev	3Ȅ
 Fate Gear	3m
-Fateh	3mȌ
+Fateh	3mȉ
 Fateh Achour	3EFǪ
 Fatehah Mustapa	3EĬ
 Fateh Ali Khan	3m
@@ -180,8 +180,8 @@ Fate Velaj	3p
 Fat Fish	3m
 Fat Freddy's Drop	3m
 Fatgums	3m
-Fath	3Ȃ
-Fatḥ al-Din Ibn Sayyid al-Nās	3Wěǵ
+Fath	3ǿ
+Fatḥ al-Din Ibn Sayyid al-Nās	3Wě
 Fath Ali Khan Qajar	3ĝ
 Fath-Ali Khan Saba	3Wǵ
 Fathali M. Moghaddam	3fě
@@ -196,7 +196,7 @@ Fathallah Sijilmassi	3ě
 Fat Hamster & Kang New	3m
 Fath Chand	3p
 Fathead	2mċ
-Father|Víctor Campuzano	3EFRmĒǦǮ
+Father|Víctor Campuzano	3EFRmĒǦ
 Father Callahan	3E
 Father Divine	3ǹ
 Father Edgar	3m
@@ -212,7 +212,7 @@ Father Sebastiaan	3W
 Fatherson	3m
 Father Tom Vaughn|Tom Vaughn	3mĀĨ
 Fatheya Qandil	3a
-Fathi	3Ȇ
+Fathi	3ȃ
 Fathia Absie	3ad
 Fathia Ahmed	3am
 Fathia al-Assal	3W
@@ -255,7 +255,7 @@ Fathi Khoshginabi	3W
 Fathi Laabidi	3C
 Fathil Dani	3a
 Fathima Babu	3a
-Fathi Mabrouk	3CEFǪǯ
+Fathi Mabrouk	3CEFǪ
 Fathi Mahmud	3s
 Fathima Nazneen	3E
 Fathima Reddy	3E
@@ -288,7 +288,7 @@ Fathoum Issadeen	3E
 Fathul Allah Ahmad	3m
 Fathulla Abdullaev	3c
 Fathulla Abdullayev	3a
-Fathullah	3Ȍ
+Fathullah	3ȉ
 Fathullah Arif Calabi	3W
 Fathullah bin Rahmat|Fathullah =Rahmat	3EF
 Fathullah Rahmat	3EF
@@ -309,8 +309,8 @@ Fathy Koura	3Wm
 Fathy Salama	3hm
 Fatia Benmessahel	3EU
 Fati Bararoji	3a
-Fatih	3ȏ
-Fatiha	3WȌȏ
+Fatih	3Ȍ
+Fatiha	3WȉȌ
 Fatiha Aissaoui	3EG
 Fatiha Alabau-Boussouira	3clt
 Fatiha Baouf	3Eī
@@ -329,7 +329,7 @@ Fatih Ahıskalı	3m
 Fatiha Iberaken	3E
 Fatih Akin	2WadĴ
 Fatiha Klilech-Fauvel	3Eī
-Fatih Aksoy	3EFǭ
+Fatih Aksoy	3EF
 Fatih Aktaş	3E
 Fatih Aktay	3EF
 Fatih Akyel	2CEF
@@ -345,7 +345,7 @@ Fatiha Ouatili	3a
 Fatih Arda İpcioğlu	3E
 Fatih Artman	3a
 Fatiha Targhaoui	3E
-Fatih Atik|Fatih Atık	3EFǢǯ
+Fatih Atik|Fatih Atık	3EFǢ
 Fatih Atlı	3Eǰ
 Fatih Avan	3E
 Fatih Aytar	3cy
@@ -393,7 +393,7 @@ Fatih Karaca	3a
 Fatih Karahan	3ě
 Fatih Karataş	3E
 Fatih Karimi	3W
-Fatih Kaya	3EFǣǮ
+Fatih Kaya	3EFǣ
 Fatih Keleş	3EUĬ
 Fatih Kılıçkaya	3EF
 Fatih Kocamis	3EMU
@@ -418,7 +418,7 @@ Fatih Şentürk	3EF
 Fatih Sercan Ekinci	3EF
 Fatih Serkan Albayrak	3EF
 Fatih Solak	3EK
-Fatih Sonkaya	3EFǞǭ
+Fatih Sonkaya	3EFǞ
 Fatih Soyatik	3EF
 Fatih Sultan Kar	3W
 Fatih Takmaklı	3W
@@ -442,12 +442,12 @@ Fatih Yiğituşağı	3EF
 Fatih Yılmaz	2EFǣ
 Fatih Yörümez	3EV
 Fati Ismaili	3EF
-Fati Jamali	3aǴ
+Fati Jamali	3a
 Fatijon Tasholli	3EV
-Fatik	3mȌ
+Fatik	3mȉ
 Fatikh Kărim	3Wǵ
 Fatikh Khafizovich Bachteev	3cy
-Fátima	1WǵȎ
+Fátima	1Wȋ
 Fatima Aafir	3Eī
 Fatima Abdulhamid	3Wě
 Fatima Abdul raheem	3a
@@ -565,7 +565,7 @@ Fátima Foronda	3mķ
 Fátima Freire	3İ
 Fatima from Cordoba	3f
 Fátima Frutos	3W
-Fatima Gabitova	3Wǵ
+Fatima Gabitova	3W
 Fatima Galiulina	3EĬ
 Fatima Gallaire	3W
 Fátima Gallardo	3EN
@@ -626,7 +626,7 @@ Fatima Koshari	3a
 Fatima Kuinova	3m
 Fatima Lačević	3f
 Fátima Langa	3Wǵ
-Fátima Leyva	3CEFjǫǬǯ
+Fátima Leyva	3CEFjǫǬ
 Fatima Lianes	3d
 Fàtima Llambrich	3Wd
 Fatima Loeliger	3d
@@ -675,7 +675,7 @@ Fátima Pego	3m
 Fátima Pelaes	3ěĳ
 Fátima Peón Torres	3Wm
 Fátima Pinto	3EUm
-Fátima Ptacek	3aǴǷ
+Fátima Ptacek	3aǷ
 Fátima Queiroz Alvez	3cky
 Fátima Quintas	3ckwě
 Fatima Rainey	3m
@@ -721,7 +721,7 @@ Fatima Svendsen	3a
 Fatima Tabaamrant	3am
 Fatimata Diallo Ba	3W
 Fatimata Diasso	3E
-Fatima Tagnaout	3EFjǪǮ
+Fatima Tagnaout	3EFjǪ
 Fatimata Mounkaïla	3W
 Fatimata Seye Sylla	3cl
 Fatimata Touré	3ǽ
@@ -771,9 +771,8 @@ Fatim Marena Traoré	3EK
 Fatimo Bello	3E
 Fatimo Bisiriyu	3E
 Fati Mohammed	3EFgjǪ
-Fatim Sidime	3Ǵ
 Fati Muhammad	3a
-Fatin	3Ȍ
+Fatin	3ȉ
 Fatina al-Na'ib	3Wǵ
 Fatin Abbas	3W
 Fatin Afeefa	3am
@@ -800,7 +799,7 @@ Fatix Sibäğätullin	3W
 Fatix Xösni	3W
 Fatiya Diene Mazza	3r
 Fatjesa Gegollaj	3EFj
-Fat Joe	2aǶ
+Fat Joe	2a
 Fat Jon	3Rm
 Fatjona Gjini Keruti	3m
 Fatjon Baro	3E
@@ -819,7 +818,7 @@ Fatkhulla Khabibullaevich Abdullaev	3c
 Fatkhullo Fatkhuloev	3CEFǬǯ
 Fatkhullo Olimzoda	3EFǬ
 Fat Kitching	3EFǬ
-Fatkullin	3ȇ
+Fatkullin	3Ȅ
 Fat Larry's Band	3mĀ
 Fat Lever	3EK
 Fatlinda Ramaj	3EFj
@@ -907,7 +906,7 @@ Fatma Mukhtarova	3Om
 Fatma Murat	3a
 Fatma Nasser	3a
 Fatma Naz Yenen	3E
-Nezihe Araz|Fatma Nezihe Araz	3Wǵ
+Nezihe Araz|Fatma Nezihe Araz	3W
 Fat Mans Cleavage	3ċ
 Fatman Scoop	3Rm
 Fatma Nudiye Yalçı	3W
@@ -948,7 +947,7 @@ Fatmata Binta	3o
 Fatmata Fofanah	3Eī
 Fatmata Turay	3Ǵ
 Fatma Tezcan	3cly
-Fatma Toptaş	3aǴ
+Fatma Toptaş	3a
 Fat Mattress	3m
 Fatma Tülin	3p
 Fatma Turgut	3Wmķ
@@ -979,7 +978,7 @@ Fatmir Caca	3EF
 Fatmir Dalladaku	3Ĕ
 Fatmir Doga	3d
 Fatmire Alushi	2EFjǔǣǯ
-Fatmir Frashëri	3CEFǭ
+Fatmir Frashëri	3CEF
 Fatmir Gjata	3W
 Fatmir Halimi	3W
 Fatmir Hasanpapa	3EF
@@ -998,7 +997,7 @@ Fatmir Spahiu	3a
 Fatmir Stavileci	3p
 Fatmir Terziu	3W
 Fatmir Toçi	3W
-Fatmir Vata	3CEFǯ
+Fatmir Vata	3CEF
 Fatmir Xhelili	3a
 Fatmir Xhindi	3ě
 Fatna Bent L'Houcine	3m
@@ -1029,7 +1028,7 @@ Fatos Berisha	3a
 Fatos Daja	3CEF
 Fatos Haxhiraj	3a
 Fatoş İrwen	3p
-Fatoş Kabasakal	3aǴ
+Fatoş Kabasakal	3a
 Fatos Kola	3s
 Fatos Kongoli	2Wctǽ
 Fatos Lala	3EF
@@ -1041,7 +1040,7 @@ Fatos Omari	3EX
 Fatos Pilkati	3E
 Fatos Qerimi	3m
 Fatos Rrapaj	3W
-Fatoş Seğmen	3aǴ
+Fatoş Seğmen	3a
 Fatos Sela	3a
 Fatoş Sezer	3a
 Fatos Tartari	3c
@@ -1064,7 +1063,7 @@ Fatou Fanny-Cissé	3W
 Fatou Gaye	3Eī
 Fatou Gbane	3E
 Fatou Guewel	3m
-Fatou Guinea	3aǲ
+Fatou Guinea	3a
 Fatou Jupiter Touré	3ad
 Fatou Kandé Senghor	3d
 Fatou Kanteh	3EFjǦǪ
@@ -1083,7 +1082,6 @@ Fatoumata Baldé	3EFjǢǪ
 Fatoumata Balley	3Eī
 Fatoumata Barry	3r
 Fatoumata Bathily	3EFjǪ
-Fatoumata Batouly Niane	3ǲ
 Fatoumata Binta Diallo	3E
 Fatoumata Camara	3E
 Fatoumata Coly	3E
@@ -1111,7 +1109,7 @@ Fatoumata Traoré	3a
 Fatoumatta Ceesay	3EV
 Fatoumatta Jammeh	3EV
 Fatoumatta Sillah	3EV
-Fatou N'Diaye	2EKaǲǴ
+Fatou N'Diaye	2EKaǲ
 Fatou Ndiaye Sow	3WĴǵ
 Fatou Niang Siga	3W
 Fatou Pouye	3EK
@@ -1133,7 +1131,7 @@ Fatrurazi Rozi	3EFǬ
 Fatsah Bouyahmed	3a
 Fats and his Cats	3m
 Fats Dantonio	3EĮ
-Fats Domino	1mĀķǾ
+Fats Domino	1mĀķ
 Fat Segal|Segal	3m
 Fats Elpídio	3mĨ
 Fats Heard	3mĀ
@@ -1145,7 +1143,7 @@ Fatso Jetson	35m
 Sadi|Fats Sadi	3mĀ
 Fa Tsuan Wang	3cy
 Fats Waller	2h
-Fattah Amin	3WaǴ
+Fattah Amin	3Wa
 Fattah Syach	3a
 Fattaneh Haj Seyed Javadi	3W
 Fattaneh Malek-Mohammadi	3a
@@ -1153,14 +1151,14 @@ Fattaneh Validi	3m
 Fattburger	3m
 Fatt Father	3Rm
 Fattheia Aly	3a
-Fattinanti	3ȁ
+Fattinanti	3Ǿ
 Fattoh Abdullayev	3c
 Fattoh Nashaty	3a
 Fattokh Odinaev	3m
 Fat-Tone	3Rm
 Fat Tony	3Rm
-Fattori	3ȁ
-Fattoruso	3ȁ
+Fattori	3Ǿ
+Fattoruso	3Ǿ
 Fat Trel	3Rm
 Fattu	3p
 Fatty Arbuckle|Roscoe Arbuckle	2WadǳǶ
@@ -1169,7 +1167,7 @@ Fatty George	3mĀ
 Fatty K	3m
 Fatty Lawrence	3EĪ
 FattyPillow	3mǲ
-Fatu	3pȇ
+Fatu	3pȄ
 Fatu Feu'u	3p
 Fatu Gayflor	3m
 Fatum Aeternum	3m
@@ -1182,7 +1180,7 @@ Fatuma Sado	3E
 Fatumata Dukureh	3EFjǪǬ
 Fatuma Zarika	3EU
 Fatum Elisum	3m
-Fatur	3aȇ
+Fatur	3aȄ
 Faturananda	3W
 F. A. Turdakov	3cy
 F. A. Turner|Frederick A. Turner	1aǶ
@@ -1193,5 +1191,5 @@ Faty	3m
 Fatykh Davletbayev	3a
 Fatykh Fakhurdinov	3EF
 Fatym Layachi	3a
-Faty Papy	3EFǪǯ
+Faty Papy	3EFǪ
 Fatıyx Möxämmädyärow	3Ĕ

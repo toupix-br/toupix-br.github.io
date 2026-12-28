@@ -12,7 +12,7 @@ Johanna Alida Coetzee	3cl
 Johanna Allik	3E
 Johanna Allston	3E
 Johanna Alm	3EFj
-Johanna Almgren	3EFjǯ
+Johanna Almgren	3EFj
 Johanna Ambrosius	3Wǵ
 Johanna Ambu	3cy
 Johanna Anderka	3W
@@ -132,7 +132,6 @@ Christine Janowski|Johanna Christine Janowski	3f
 Johann Ackerl	3W
 Johann Ackermann	3m
 Johanna Clas	3ad
-Johanna Clermont	3ǲ
 Johann Acoluth	3W
 Johanna Concordia von Floercken	3a
 Johanna Conradi	3W
@@ -142,7 +141,6 @@ Johanna Cornelia Hermana Bodenheim	3p
 Johanna Cornelia Sophia Sablairolles|Anna Rössing-Sablairolles	3am
 Johanna Cornelius	3W
 Johanna Cortinovis	3EK
-Johanna Cosgrove	3ǳ
 Johanna Katharina Margarethe Costenoble|Johanna Costenoble	3a
 Johanna Coster	3p
 Johanna Crivelli	3W
@@ -299,7 +297,7 @@ Johanna Elisabeth von Schmerfeld	3p
 Johanna Elisabeth Weydmüller	3p
 Johanna Elkesdotter Wrethov	3m
 Johanna Ellefsen Rostad	3E
-Johanna Elsig	3EFjǣǭ
+Johanna Elsig	3EFjǣ
 Johanna Emanuelsson	3W
 Johanna Emerentia Bilang	3p
 Johanna Emerentia van Son	3p
@@ -313,10 +311,10 @@ Johanna Ervast	3W
 Johann Aeschard	3W
 Johanna Esterházy de Galántha	3mĨ
 Johanna Krueger|Johanna Eunicke	3am
-Johanna Ewald	3aǳ
+Johanna Ewald	3a
 Johanna E. Wegener	3cy
 Johanna Fabricius	3c
-Johanna Fadul	3aǴ
+Johanna Fadul	3a
 Johanna Falckner	3a
 Johanna Fällman	3E
 Johanna Färber	3E
@@ -340,7 +338,7 @@ Johanna Freysinger	3EĬ
 Johanna Friberg	3a
 Johanna Frid	3W
 Johanna Friedrich	1EN
-Johanna Frisk	3EFjǭ
+Johanna Frisk	3EFj
 Johanna Fürstauer	3W
 Johanna Gabillon	3a
 Johanna Gabor	1E
@@ -505,9 +503,8 @@ Johanna Klein	1m
 Johanna Klemm	3W
 Johanna Schaller|Johanna Klier	2Eī
 Johanna Klinckerfuß	3mĨ
-Johanna Klinkosch	3Ǵ
 Johanna Klug	3EK
-Johanna Klum	3mǴ
+Johanna Klum	3m
 Johanna Kneer	3E
 Johanna Knoll	3ES
 Johanna Koch	3ps
@@ -682,7 +679,7 @@ Johanna Myyryläinen	3E
 Johanna Naber	3Wě
 Johanna Näf	3ps
 Johanna Nagy	3a
-Johann Anastasius Freylinghausen	3Wmǵ
+Johann Anastasius Freylinghausen	3Wm
 Johan Otto Hagström|Johann Anders Hagstroem	3cy
 Johann Anderson	1c
 Johann André	1WhmĨ
@@ -730,7 +727,7 @@ Johann Andreas Planer	3cft
 Johann Andreas Quenstedt|Johannes Andreas Quenstedt	3W
 Johann Andreas Rauch	3p
 Johann Andreas Rothe	3Wmǵ
-Johann Andreas Schachtner	3Wmǵ
+Johann Andreas Schachtner	3Wm
 Johann Andreas Schaubach	3r
 Johann Andreas Scherer	3cyĔ
 Johann Andreas Schmeller	3fm
@@ -768,7 +765,6 @@ Johanna N. J. Weston	3cy
 Johanna Nordblad	3EN
 Johanna Nordling	3EFWj
 Johanna Nordqvist	3E
-Johanna Nordström	3ǲǳ
 Johann Anton André	12hmĨ
 Johann Anton August Lüdeke	3ě
 Johann Anton Breil	3m
@@ -827,7 +823,7 @@ Johanna Ojala	3E
 Johanna Ölander	3m
 Johanna Olofsson	3E
 Johanna Olson-Kennedy	3Ĕ
-Johanna Omolo	3EFǪǯ
+Johanna Omolo	3EFǪ
 Johanna Oppenheimer	3p
 Johanna Oras	3p
 Johanna Orsini-Rosenberg	3a
@@ -885,8 +881,8 @@ Johanna Quirina van Regteren Altena|Johanna van Regteren Altena	3p
 Johanna Rainio	3cy
 Johanna Rantsi	3m
 Johanna Rasmussen	3EFXj
-Johanna Raunio	3aǴ
-Johannard	3Ȇ
+Johanna Raunio	3a
+Johannard	3ȃ
 Johanna Recktenwald	3E
 Johanna Reichert	3E
 Johanna Reilin	3a
@@ -1030,7 +1026,7 @@ Johanna Tomek	3a
 Johanna Töpfer	3ě
 Johanna Tschautscher	3Wad
 Johann Attenberger	3EP
-Johanna Tukiainen	3mǴ
+Johanna Tukiainen	3m
 Johanna Tuomainen	3EX
 Johanna Tuomi	3m
 Johanna Tuomola	3W
@@ -1099,7 +1095,7 @@ Johanna Ukkola	3E
 Johann Aulegk	3r
 Johanna Umurungi	3EN
 Johanna Unger	3p
-Johanna Uribe Vélez	3aǴ
+Johanna Uribe Vélez	3a
 Johann Aurpach	3W
 Johanna Ursula Geusau	3Wm
 Johann Ausch	3r

@@ -6,7 +6,7 @@ Guédé Nadje	3EFǢǪ
 Guedeon Marjanyan	3cy
 Guedes de Miranda	3ĳ
 Guedes Lupapa	3EFǪ
-Gueguen	3Ȇ
+Gueguen	3ȃ
 Gueïda Fofana	3CEFǢǪǯ
 Guei Thérèse	3a
 Guéi Victor	3m
@@ -14,8 +14,8 @@ Guela Darsadze	3EK
 Guéla Doué	2EFǢǪ
 Guela Papashvili|Gela Papashvili	3E
 Guela Patiachvili	3p
-Guelbenzu	3ȅ
-Guelfo	3ȍ
+Guelbenzu	3Ȃ
+Guelfo	3Ȋ
 Guelfo Cavanna	3cy
 Guelfo Civinini	3QWǵ
 Guelfo Del Prete	3ct
@@ -30,19 +30,19 @@ Guelo Star	3RWmč
 Guelso Zaetta	3EFǢ
 Guem	3mē
 GuemChi	3į
-Guénaël	3ȍ
+Guénaël	3Ȋ
 Guenakh Mitselmakher	3c
 Guéna LG	3m
 Guénane Cade|Guénane	3W
-Guénard	3Ȇ
+Guénard	3ȃ
 Guen Bertheau-Suzuki	3r
-Guendalina	3ȍ
+Guendalina	3Ȋ
 Guendalina Buffon	3EV
 Guendalina Salimei	3r
 Guendalina Sartori	3E
-Guenée	3Ȇ
+Guenée	3ȃ
 Guenevera Tunberg	3W
-Guénin	3Ȇ
+Guénin	3ȃ
 Guénin de Vannes	3ė
 Guennadi Atmakin	3E
 Guennadi Dourov|Gennady Durov	3E
@@ -64,7 +64,7 @@ Guennady Moisseev	3EP
 Guénolé Azerthiope	3Ws
 Guénolé de Landévennec	3ė
 Guenshi Ever	3m
-Guenter	3ȏ
+Guenter	3Ȍ
 Guenter Ahlers	3c
 Guenter A. Schuster	3cy
 Guenter B. Risse	3ě
@@ -76,7 +76,7 @@ Günter Neumann|Guenter Neumann	2OWacdmyĨǳ
 Guenter Schwenn|Günther Schwenn	3Wm
 Guentër Seidel	3E
 Guenter Wagner	3W
-Guenther	3Ȃ
+Guenther	3ǿ
 Guenther-Eric Thoener	3m
 Günter Kresze|Guenther Kresze	3c
 Guenther Roth	3ě
@@ -103,7 +103,7 @@ Gueorgui Romanov|Georgi Romanov	3E
 Gueorgui Sakelarov	3Eī
 Gueorgui Saskavets	3E
 Gueorgui Serguéievich Efrón	3W
-Guéranger	3Ȇ
+Guéranger	3ȃ
 Guerassim Voronkov	3m
 Guerau de Massanet	3W
 Guerau Gener	3pǼ
@@ -111,7 +111,7 @@ Guerau III de Cabrera	3Wmǵ
 Guerau X. Casol	3Wc
 Guerby Lambert	3EĪ
 Guerby Ruuska	3EN
-Guerci	3ȁ
+Guerci	3Ǿ
 Guercio da Montesanto	3W
 Güercio Pérez	3Eī
 Guerdon Trueblood	3Wad
@@ -129,16 +129,16 @@ Guerilla Maab	3m
 Guerilla Poubelle	3mċ
 Guerilla Toss	3m
 Guérin	3ė
-Guerina	3ȍ
+Guerina	3Ȋ
 Guérin d'Estriché	3a
-Guérineau	3Ȇ
-Guerini	3ȁ
-Guerino	3ȍ
+Guérineau	3ȃ
+Guerini	3Ǿ
+Guerino	3Ȋ
 Guerino Bertocchi	31E
 Guerino Brozzoni	3W
 Guerino Capretti	3CEFǤ
 Guerino Galzerano	3s
-Guerino Gottardi	3CEFǝǯ
+Guerino Gottardi	3CEFǝ
 Guerino Grosso	3bp
 Guerino Magri	3EFǤ
 Guerino Mazzola	3WcmtĀĨ
@@ -152,25 +152,25 @@ Guernes de Pont-Sainte-Maxence	3W
 Gu Erniang	3Wp
 Guernica Mancini	3m
 Guernica y Luno	3ċ
-Guernier	3Ȇ
+Guernier	3ȃ
 Guerra Junqueiro	2W
 Guerrando Lenzi	3EĬ
 Guerre froide	3m
 Guerrero Maya	3Eǰ
 Guerrero Negro, Jr.	3E
-Guerreros	3ȅ
+Guerreros	3Ȃ
 Guerric d'Igny|Guerric of Igny	3W
-Guerrico	3ȅ
-Guerrier	3Ȇ
-Guerrieri	3ȁ
-Guerriero	3ȁ
+Guerrico	3Ȃ
+Guerrier	3ȃ
+Guerrieri	3Ǿ
+Guerriero	3Ǿ
 Guerriero Colombo	3EFǑǤ
 Guerrilla Oi!	3ċ
 Guerrilla Urbana	3mċ
-Guerrina	3ȍ
+Guerrina	3Ȋ
 Guerrina Fabbri	3Om
 Guerrinha	3A
-Guerrino	3ȍ
+Guerrino	3Ȋ
 Guerrino Albani	3EF
 Guerrino-Angelo Canova	3EĬ
 Guerrino Boatto	3p
@@ -186,30 +186,29 @@ Guerrino Striuli	3EFgǤ
 Guerrino Tomasoni	3EĬ
 Guerrino Tosello	3EĬ
 Guerrino Tramonti	3p
-Guerrino Zanotti	3Ǻ
 Guerrita	3E
-Guerritore	3ȁ
+Guerritore	3Ǿ
 Guerry Legagneur	3m
 Guerry Romondt	3EFg
 Guerschon Yabusele	2ǡ
 Guershom ben Juda|Gershom ben Judah	3Wf
 Guery Agreda	3EF
 Gu Eryi	3a
-Guesch Patti	3amǿ
+Guesch Patti	3am
 Guess Eleanor Birchett	3cy
 Guess Who	3mp
 The Guess Who	26
-Guest	3Ȅ
+Guest	3ȁ
 Gueswendé Sawadogo	3EĬ
 Guethimani Orfanidu	3E
-Guetté	3Ȇ
+Guetté	3ȃ
 Guetty Felin	3ad
 Guetty Long	3Wp
-Gueury	3Ȇ
+Gueury	3ȃ
 Guévin Tormin	3EFǢ
 Guevorg Davtian|Gevorg Davtyan	2E
 Heworh Manukjan|Guevorg Manukian	3EU
-Guevremont	3Ȇ
+Guevremont	3ȃ
 Guewe Diouf	3EV
-Guey	3Ȇ
-Guéymard	3Ȇ
+Guey	3ȃ
+Guéymard	3ȃ

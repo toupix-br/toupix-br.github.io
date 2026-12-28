@@ -1,7 +1,7 @@
 E^ST	3m
-Estaba	3ȅ
+Estaba	3Ȃ
 Estaban Nino	3E
-Estabrooke	3Ȅ
+Estabrooke	3ȁ
 Esta Charkham	3a
 Estácio Borges da Silva Matos	3ĳ
 Estácio Coimbra	3ĳ
@@ -18,8 +18,8 @@ Estampie	3m
 Estamy Urena	3EĮ
 Estanis Aranzadi	3EFǦ
 Estanis González	3a
-Estanislao|Estanislao Solsona Sementé	3eȎ
-Estanislao Argote	3EFǦǮ
+Estanislao|Estanislao Solsona Sementé	3eȋ
+Estanislao Argote	3EFǦ
 Estanislao Arroyabe	3f
 Estanislao Artal	3EN
 Estanislao Ayuso	3EFĦ
@@ -82,10 +82,10 @@ Estanislau Traple	3bp
 Estanislau Vallverdú Villalonga,	3a
 Estanislau Vilajosana i Guilà	3p
 Estanis Mogollón	3m
-Estanis Pedrola	3EFǦǮ
+Estanis Pedrola	3EFǦ
 Esta Pramanita	3a
 Estarlin De Los Santos	3EĮ
-Estarque	3ȅ
+Estarque	3Ȃ
 Esta Shum	3am
 Esta Spalding	3W
 Esta Sterneck	3Ĕ
@@ -96,7 +96,7 @@ Estatic Fear	3m
 Estatília Messalina|Statilia Messalina	2ǻ
 Estatira|Stateira	2ǻ
 Estaurácio Plátis|Staurakios Platys	3ĝ
-Estavana	3ȏ
+Estavana	3Ȍ
 Estavana Polman	2E
 Esta Veski	3cly
 Estcourt James Clack	3s
@@ -120,7 +120,7 @@ Esteban Aracama	3E
 Esteban Arana	3a
 Esteban Arango	3d
 Esteban Aránguiz	3EFǫ
-Esteban Areta	3CEFĥǠǦǭ
+Esteban Areta	3CEFĥǠǦ
 Esteban Arias	3EFǫǬ
 Esteban Arias Arauz	3EFǫ
 Esteban Arrizabalo	3EFǠǦ
@@ -129,7 +129,7 @@ Esteban Azkue	3E
 Esteban Baglietto	3EFgĦǘ
 Esteban Batista	3EK
 Esteban Bayona	3EFǫ
-Esteban Becker|Esteban Becker Churukian	3CEFĦǯ
+Esteban Becker|Esteban Becker Churukian	3CEFĦ
 Esteban Belasko	3s
 Esteban Beltrán	3EFǫ
 Esteban Beltré	3EĮ
@@ -148,7 +148,7 @@ Esteban Boza	3E
 Esteban Brenes-Mora	3cy
 Esteban Buján	3EFĦ
 Esteban Burés Rosal	3m
-Esteban Burgos	3EFĦǭ
+Esteban Burgos	3EFĦ
 Esteban Bustos	3E
 Esteban Cabal	3W
 Esteban Cabeza de Baca	3p
@@ -222,7 +222,7 @@ Esteban Espíndola	3EFĦǘ
 Esteban Espinosa	3EĬ
 Esteban Espinoza	3EFǫ
 Esteban Esteve Jorge	3m
-Estébanez	3ȅ
+Estébanez	3Ȃ
 Esteban Farias	3E
 Esteban Fekete	3Epī
 Esteban Fernández	3EFĦ
@@ -232,8 +232,8 @@ Esteban Flores	2EFUWǫ
 Esteban Font	3EFgĥǦ
 Esteban Foucher	3EĬ
 Esteve Francés|Esteban Francés	3p
-Esteban Fuertes	3CEFĦǘǮ
-Esteban Gabriel Vizcarra|Esteban Vizcarra	3EFĦǯ
+Esteban Fuertes	3CEFĦǘ
+Esteban Gabriel Vizcarra|Esteban Vizcarra	3EFĦ
 Esteban Gallard	3EU
 Esteban Gamarra y Contreras	3ĝ
 Esteban Game	3EFĦ
@@ -250,7 +250,7 @@ Esteban Giorgetti	3EFĦ
 Esteban Giraldo	3EFgǫ
 Esteban Glellel	3EFgĦ
 Esteban Goicoechea	3EFĦ
-Esteban González	2EFĦīǨǫǮ
+Esteban González	2EFĦīǨǫ
 Esteban González Pons	3W
 Esṭeban Goṭfrid	3a
 Esteban Granados|Óscar Esteban Granados	2EFǫǯ
@@ -264,7 +264,7 @@ Esteban Gutiérrez Gómez	3W
 Esteban Hernández	3W
 Esteban Hernández y Fernández	3W
 Esteban Herrault	3E
-Esteban Herrera|Esteban José Herrera	3EFĦǘǮ
+Esteban Herrera|Esteban José Herrera	3EFĦǘ
 Esteban Hidalgo-Mora	3cy
 Esteban Huertas	3ĝ
 Esteban Ibáñez	3Eī
@@ -287,7 +287,7 @@ Esteban Kuko	3EFĦǘǟ
 Esteban Lamothe	3a
 Esteban Larrañaga	3m
 Esteban Laureano Maradona	3Wc
-Esteban Lepaul	3EFǢǮ
+Esteban Lepaul	3EFǢ
 Esteban Leyva	3p
 Esteban Lisa	3p
 Esteban Lisazo	3a
@@ -322,7 +322,7 @@ Esteban Mayo	3ae
 Esteban Mayorga	3W
 Esteban Medina-Méndez	3cy
 Esteban Medina Ojeda	3E
-Esteban Mellino	3Wadmǵ
+Esteban Mellino	3Wadm
 Esteban Meloni	3a
 Esteban Méndez Lazo	3E
 Estéban Meneses	3E
@@ -340,7 +340,7 @@ Esteban Muñoz	3EFǦ
 Esteban Muruetagoiena	3Ĕ
 Esteban Muth	3EP
 Esteban Navarro	2W
-Esteban Nicolás González	3CEFĦǝǯ
+Esteban Nicolás González	3CEFĦǝ
 Esteban Novaro	3a
 Esteban Núñez Del Prado	3EN
 Esteban Núñez Narváez	3W
@@ -353,7 +353,7 @@ Esteban Orlando Harrington	3r
 Esteban Páez	3EF
 Esteban Paredes	2EFǫǮ
 Esteban Pastor	3ě
-Esteban Pavez	3EFǟǫǯ
+Esteban Pavez	3EFǟǫ
 Esteban Pavletich Trujillo|Esteban Pavletich	3W
 Esteban Peicovich	3W
 Esteban Peláez	3a
@@ -391,7 +391,7 @@ Esteban Rodríguez	3EFǫ
 Esteban Rodríguez de Figueroa	3Q
 Esteban Rodriguez Loera	3EFǬ
 Esteban Rodríguez Miró	3ĝ
-Esteban Rolón	3EFĦǯ
+Esteban Rolón	3EFĦ
 Esteban Romaguera	3p
 Esteban Roqué Segovia	3E
 Esteban Rossi-Hansberg	3ě
@@ -415,7 +415,7 @@ Estéban Santa Cruz	3EĮ
 Esteban Santiago Calvo	3Ĕ
 Esteban Sapir	3d
 Esteban Sarmiento	3cy
-Esteban Saveljich	3EFĦǭ
+Esteban Saveljich	3EFĦ
 Esteban Serrador	3a
 Esteban Servellón	3hm
 Esteban Siller	3a
@@ -439,13 +439,13 @@ Esteban Um Lee	3EFǫ
 Esteban Uriarte	3Wm
 Lauaxeta|Esteban Urkiaga	3Wǵ
 Esteban Valdivieso	3m
-Esteban Valencia	3CEFǫǯ
+Esteban Valencia	3CEFǫ
 Esteban Valencia Reyes	3EFǫ
 Esteban Valenzuela	3W
 Esteban Vallín	3EP
 Esteban Van Pieperzeel	3W
 Esteban Varas	3EFǫ
-Esteban Velásquez	3aǴ
+Esteban Velásquez	3a
 Esteban Vicente	3p
 Esteban Vigo	2CEFĥǦǯ
 Esteban Villanueva	3p
@@ -462,19 +462,16 @@ Esteé Cattoor	3EFj
 Estee Chandler	3a
 Estee Indursky	3W
 Estée Lauder	2e
-Estefan	3ȏ
+Estefan	3Ȍ
 Estefana Irastorza	3W
 Estéfanas de Corinto	3W
 Estefane Sampaio	3ĳ
 Estefania Aldaba-Lim	3ě
 Estefanía Álvarez	3EN
 Estefania Argelich	3a
-Estefanía Bacca	3Ǵ
 Estefania Balda Álvarez	3ET
 Estefanía Banini	2EFĦǮǯ
-Estefanía Berardi	3Ǵ
 Estefanía Bernal	3ǲǴ
-Estefanía Borge	3Ǵ
 Estefanía Bottini	3ET
 Estefanía Chávez Barragán	3r
 Estefanía Craciún	3ET
@@ -489,7 +486,7 @@ Estefânia Farias	3Ĳ
 Estefanía Fernández	3E
 Estefania Fontanini	3E
 Estefania García	3E
-Estefanía Godoy	3aǴ
+Estefanía Godoy	3a
 Estefanía Gómez	3a
 Estefanía González	3EFjǫ
 Estefanía Hernández García	3E
@@ -498,11 +495,11 @@ Estefanía Hinojosa	3a
 Estefanía Juan Tello	3E
 Estefania Knuth	3Eĭ
 Estefanía Lima	3EFjǦ
-Estefanía López	3aǴ
+Estefanía López	3a
 Estefania Micó	3cy
 Estefania Miranda	3a
 Estefania Molina Morales	3W
-Estefanía Muñiz Villa|Estefanía Muñiz	3Wdǵ
+Estefanía Muñiz Villa|Estefanía Muñiz	3Wd
 Estefania Palomar	3EFjĦ
 Estefanía Piazza	3EFjĦǘ
 Estefania Pilz	3EĬ
@@ -512,7 +509,7 @@ Estefania Sebastian	3Eī
 Estefanía Soriano	3E
 Estefanía Soto	3Ǵ
 Estefanía Tapias	3r
-Estefania Unzu Ripoll	3Eǲ
+Estefania Unzu Ripoll	3E
 Estefania Villarreal	3am
 Estefanie Yuliena Pedroza	3E
 Estefani Sosa	3Eī
@@ -525,7 +522,7 @@ Estefany Alegria	3EU
 Estefany Cano	3cly
 Estefany Chacón	3Eī
 Estefany López	3Eī
-Estefany Oliveira	3aǴ
+Estefany Oliveira	3a
 Estefany Rivero	3Ǵ
 Estêfatão|Stephaton	3ǻ
 Estefi Troguet	3E
@@ -560,7 +557,7 @@ Estela Figueroa	3W
 Estela García	3Eī
 Estela García Rodero	3E
 Estela Gavidia	3Ĕ
-Estela Giménez	3EǴ
+Estela Giménez	3E
 Estela Golovchenko	3Wa
 Estela Guadalupe Tiffer	3E
 Estela Jentsch Steimer	3E
@@ -589,7 +586,6 @@ Estelares	3m
 Estela Restrepo|Estela Restrepo Zea	3W
 Estela Ribeiro	3İ
 Estela Riley	3E
-Estela Rivas	3Ǵ
 Estela Rodríguez	3Em
 Estela Ruiz	3a
 Estela Scarlata	3W
@@ -611,7 +607,7 @@ Estelita Liana	3Ǵ
 Estelita Rodriguez	3aǷ
 Estelizabel Bezerra	3ĳ
 Estel Julià	3W
-Estell	3Ȅ
+Estell	3ȁ
 Estella Agsteribbe	2EG
 Estella A. Nazarova	3cly
 Estella Atekwana	3c
@@ -636,7 +632,7 @@ Estella Sneider	3ě
 Estella Tonrath	3EN
 Estella Visser-Zadoks	3W
 Estella Warren	2ENa
-Estelle	2aāǴȏ
+Estelle	2aāȌ
 Estelle Adiana	3EV
 Estelle Alff	3EK
 Estelle Alphand	3E
@@ -669,7 +665,7 @@ Estelle Clayton	3Wam
 Estelle Conde	3W
 Estelle Courivaud	3EG
 Estelle Crochelet	3cy
-Estelle Cruijff	3aǴ
+Estelle Cruijff	3a
 Estelle de Barescut	3p
 Estelle De Poortere	3W
 Estelle Duvin	3E
@@ -682,12 +678,12 @@ Estelle Fenzy	3W
 Estelle Ferrarese	3f
 Estelle Freedman	3ě
 Estelle Galarme	3a
-Estelle Getty	2aǳǷ
+Estelle Getty	2aǷ
 Esther Goldstein|Estelle Goldstein	3W
 Estelle Gray-Lhevinne	3m
 Estelle Guisard	3ET
 Estelle Harman	3a
-Estelle Harris	2Wmǳ
+Estelle Harris	2Wm
 Estelle Harrison	3a
 Estelle Hecht	3p
 Estelle Hemsley	3aǷ
@@ -695,7 +691,7 @@ Estelle Herrscher	3c
 Estelle H. Kelso	3cly
 Estelle Ingrand-Varenne	3cl
 Estelle Irizarry	3W
-Estelle Johnson	3EFjǪǬǭ
+Estelle Johnson	3EFjǪǬ
 Estelle Kohler	3a
 Estelle Lacoursière	3cly
 Estelle Larrivaz	3ad
@@ -738,7 +734,7 @@ Estelle Ramey	3cyĔ
 Estelle Reiner	2amǷ
 Estelle Revaz	3m
 Estelle Ricketts	3m
-Estellés	3ȅ
+Estellés	3Ȃ
 Estelle-Sarah Bulle	3W
 Estelle Sartini	3E
 Estelle Savasta	3W
@@ -746,7 +742,7 @@ Estelle Short	3Eī
 Estelle Skornik	3a
 Estelle Sternberger	3W
 Estelle Talavera Baudet	3W
-Estelle Taylor	2amǴǷ
+Estelle Taylor	2amǷ
 Estelle Thompson	3Wp
 Estelle Thomson	3c
 Estelle Uroom	3E
@@ -774,7 +770,7 @@ Esteman	3m
 Esten Gjelten	3E
 Esten Hansen-Møllerud Hauen	3Eī
 Estenio Hormaeche	3Wcy
-Estepa	3ȅ
+Estepa	3Ȃ
 Estephan Salameh	3ě
 Ester Abreu Vieira de Oliveira	3qw
 Estera Broder	3cly
@@ -828,7 +824,7 @@ Ester Dahlén	3p
 Ester Danesi Traversari	3W
 Ester Daurella i Garriga	3EK
 Ester de Abreu	3am
-Ester Dean	2RamĒǷ
+Ester Dean	2RamĒ
 Ester de Andreis	3W
 Ester de Camargo Fonseca Moraes	3cky
 Ester de Lemos	3W
@@ -857,7 +853,7 @@ Ester Fox	3m
 Ester Franquesa	3W
 Ester Gaya	3cly
 Ester Gea-Mallorquí	3cy
-Ester Geislerová	3aǴ
+Ester Geislerová	3a
 Ester Gessen	3W
 Ester Goldberg	3EX
 Ester Goldfeld	3ET
@@ -889,7 +885,6 @@ Ester Jordana Lluch	3f
 Ester Julin	3ad
 Ester Kapa	3W
 Ester Karuse	3Eī
-Ester Kfir	3Ǵ
 Ester Kočičková|Ester Pes Kočičková	3Wam
 Ester Kreitsman	3E
 Ester Krumbachová	3Wd
@@ -982,7 +977,7 @@ Ester Textorius	3Oam
 Ester Toivonen	3aǴ
 Ester Toker	3W
 Ester Trozzo	3W
-Esteruelas	3ȅ
+Esteruelas	3Ȃ
 Ester Uzoukwu	3E
 Ester Vallejo	3m
 Ester Vallès Pelay	3cl
@@ -999,11 +994,10 @@ Ester Wiesnerová	3Wm
 Ester Workel	3ES
 Ester Xargay	3Waǵ
 Estery Ericsson	3a
-Estes	3Ȋ
 Estes Banks	3EĪ
 Estesícoro|Stesichorus	2Wǵǻ
 Estes Mann	3r
-Esteso	3ȅ
+Esteso	3Ȃ
 Esteury Ruiz	3EĮ
 Estevam Cipriano Araujo de Lima	3cky
 Estevam de Oliveira	3w
@@ -1040,7 +1034,7 @@ Estêvão de Bizâncio	2W
 Estêvão de Brito	3hm
 Estêvão Decanski	2ė
 Estêvão de Perm|Stephen of Perm	2QǼ
-Estêvão de Riazã|Stefan Yavorsky	3Wǵ
+Estêvão de Riazã	3W
 Estêvão de Ripon|Stephen of Ripon	3W
 Estêvão de Tournai|Stephen of Tournai	3W
 Estêvão de Vasconcelos	3Ĕ
@@ -1132,7 +1126,7 @@ Esteve Trayter i Colomer	3W
 Esteve Valls Baqué	3p
 Esteve Vergés i Galofre	3c
 Esteve Vinyals	3m
-Estévez	3ȅ
+Estévez	3Ȃ
 Estevis López	3EFǫ
 Estevo Creus	3Wǵ
 E. Stewart Williams|Emerson Stewart Williams	1pr
@@ -1140,7 +1134,7 @@ EST Gee	3Rm
 Estha Essombe	3E
 Esthefanny Barreras	3EFgjǫǬ
 Esthefany Espino	3EFjǫ
-Esther	3WįȍȎȏ
+Esther	3WįȊȋȌ
 Esther Abeme Nguema Alene	3cly
 Esther Aberdeen Holm	3cly
 Esther & Abi Ofarim	3m
@@ -1165,7 +1159,7 @@ Esther Altorfer	3ps
 Esther Amelia Dick	3cly
 Esther Ammundsen	3W
 Esther Anaya	33m
-Esther Anderson	1adǴ
+Esther Anderson	1ad
 Esther and Ezekiel	3m
 Esther André Gonzalez	1W
 Esther Anil	3a
@@ -1179,7 +1173,7 @@ Esther Apuahe	3Ĕ
 Esther Arkin	3clt
 Esther Armah	3W
 Esther Arrojería	3E
-Esther Arroyo	3aǴ
+Esther Arroyo	3a
 Esther Artner	3ad
 Esther Asamu	3Eī
 Esther Audu	3a
@@ -1333,7 +1327,6 @@ Esther Dumons	3E
 Esther Durand	3EU
 Esther Duysker	3W
 Esther Dweck	3ěĳ
-Esther Earl	1ǲ
 Esther Eba'a Mballa	3EV
 Esther E. Baldwin	3W
 Esther Eberstadt Brooke	3W
@@ -1387,7 +1380,7 @@ Esther Fresneda Marugán	3E
 Esther Freud	3Wa
 Esther Friesner	3W
 Esther Frumkin	3W
-Esther Fuchs	3Wǵ
+Esther Fuchs	3W
 Esther Fuertes	3cly
 Esther Gadelius	3m
 Esther Gajek	3cl
@@ -1408,7 +1401,7 @@ Esther Gerritsen	3W
 Esther Ghan Firestone	3m
 Esther Gideon Noble	3a
 Esther Gil	1W
-Esther Gimeno Gascón	3aǳ
+Esther Gimeno Gascón	3a
 Esther Gitman	3Wě
 Esther Glazer	3m
 Esther Glen	3WĴ
@@ -1467,7 +1460,7 @@ Esther Hilsberg	3hm
 Esther Hjelt-Cajanus	3Wp
 Esther Hnamte	3m
 Esther Höckert	3W
-Esther Hoffe	3Wǵ
+Esther Hoffe	3W
 Esther Hoffenberg	3d
 Esther Holland-Merten	3W
 Esther Hope	3p
@@ -1476,7 +1469,6 @@ Esther Horjen	3W
 Esther Horn	3p
 Esther Hornstein	3mĨ
 Esther Howard	1aǷ
-Xiao Xun|Esther Huang	3ampǴ
 Esther Huillard	3p
 Esther Hullegie	3EV
 Esther Hwang	3Ǵ
@@ -1489,13 +1481,13 @@ Esther James	1crǴ
 Esther Jansma	3Wcǵ
 Esther J. Ending	3W
 Esther Jiskoot	3s
-Esther Johnson	1EWdĮǵ
+Esther Johnson	1EWdĮ
 Esther Jones	1Emī
 Esther J. Trimble Lippincott	3W
 Esther Jungreis	3Wǹ
 Esther Kaiser	3m
 Esther Kal	3W
-Esther Kamatari	3WǴ
+Esther Kamatari	3W
 Esther Katona	3EK
 Esther Kawaya	3Eī
 Esther K. Chae	3a
@@ -1518,7 +1510,7 @@ Esther Kraft	3a
 Esther Kreitman	3W
 Esther Kretzinger	3Om
 Esther Ku	3aǷ
-Esther Kuhn	3aǴ
+Esther Kuhn	3a
 Esther Kwan	3a
 Esther Lahoz	3Eī
 Esther Lalhmingliani	3cly
@@ -1557,7 +1549,6 @@ Esther Luy Perera	3E
 Esther Luzzatto	3cl
 Esther Lybeert	3am
 Esther Lyman	3EĮ
-Estherlyn Josëph Kajangan	3Ǵ
 Esther MacCallum Stewart	3W
 Esther Mae Scott	3m
 Esther Mahlangu	2p
@@ -1616,7 +1607,7 @@ Esther Mora	3EFjǫǬ
 Esther Morales-Cañadas	3Wm
 Esther Morales Fernández	3EN
 Esther Moreno	1Eǰ
-Esther Morgan	1EFWjǭ
+Esther Morgan	1EFWj
 Esther Morgan McCullough	3W
 Esther Morguez Algranti	3W
 Esther Morrison	3EĮ
@@ -1650,7 +1641,7 @@ Esther Niamke-Moisan	3EK
 Esther Nirina	3Wǵ
 Esther N. Kioko	3cl
 Esther Norton Greene	3E
-Esther Novalgos Laso	3Wǵ
+Esther Novalgos Laso	3W
 Esther Nunes Bibas	3qw
 Esther Núñez Morera	3EN
 Esther Nwombe	3EV
@@ -1660,11 +1651,11 @@ Esthero	3mĀĒ
 Esther Obenewaa	3Eī
 Esther Odekunle	3cy
 Esther Odermatt	3W
-Esther Ofarim	2amǾ
+Esther Ofarim	2am
 Esther Okhae	3EFgjǪ
 Esther Okon	3Eī
-Esther Okoronkwo	3EFjǪǮ
-Esther Onyenezide	3EFjĤǪǯ
+Esther Okoronkwo	3EFjǪ
+Esther Onyenezide	3EFjĤǪ
 Esther Oosterbeek	3m
 Esther Oribamise	3E
 Esther Orjuela	3a
@@ -1755,10 +1746,10 @@ Esther Scheenaard	3EFjǩ
 Esther Schiff Goldfrank	3cě
 Esther Scholten	3E
 Esther Schop	3E
-Esther Schor	3Wǵ
+Esther Schor	3W
 Esther Schouten	3EU
 Esther Schüttpelz	3W
-Esther Schweins	3aǳ
+Esther Schweins	3a
 Esther Scliar	3hĨĳ
 Esther Scott	1aǷ
 Esther Segal	3Wǵ
@@ -1773,7 +1764,7 @@ Esther Shattah	3a
 Esther Shephard	3Wǵ
 Esther Shkalim	3Wǵ
 Esther Shumiatcher-Hirschbein	3Wǵ
-Esther Siamfuko	3EFjǪǭ
+Esther Siamfuko	3EFjǪ
 Esther Silveus	3Ĕ
 Esther Simpson	3m
 Esther Singleton	3W
@@ -1794,7 +1785,7 @@ Esther Strauß	3p
 Esther Streit-Wurzel	3WĴ
 Esther Stroy	3E
 Esther Sullastres	3EFgjǦ
-Esther Sunday	3EFjǪǮ
+Esther Sunday	3EFjǪ
 Esther Supreeleela	3a
 Esther Susana Hernández	3cl
 Esther Süss	3EĬ
@@ -1883,7 +1874,7 @@ Esther Zschieschow	3a
 ESTi	3Wm
 Estia J. Eichten	3c
 Esti Almo Wexler	3d
-Estiarte	3ȅ
+Estiarte	3Ȃ
 Estibalitz Alvarez	3E
 Estibalitz González	3W
 Estibalitz Sasiola	3W
@@ -1901,7 +1892,7 @@ Estibaliz Urresola	3d
 Estibaliz Urrutia	3Eī
 Estíbaliz Veiga	3a
 Estíbaliz Velasco	3E
-Estibaritz	3ȅ
+Estibaritz	3Ȃ
 Esti Blanco Elorrieta	3cy
 Esti Curiel	3Wa
 Estienne de La Roche	3ctǼ
@@ -1919,16 +1910,15 @@ Esti Kornél	3m
 Esti Kosowitzki	3a
 Estil C. Ball	3m
 Estilicão|Stilicho	2ǻ
-Estill	3Ȅ
+Estill	3ȁ
 Estilla Mikecz	3a
 Esti Lopez	3a
 Estilpo|Stilpo	2ǻ
-Esti Mamo	3aǴ
+Esti Mamo	3a
 Esti Markez	3m
 Esti Martinez Diaz de Cerio	3W
 Esti Montes de Oca	3EFjǫ
 Estin	3m
-Estine	3Ȋ
 Esti Olivier	3E
 Estipax	3s
 Estiphan Panoussi	3f
@@ -1947,8 +1937,8 @@ Estitxu Fernandez	3Wm
 Estitxu Pinatxo Olaziregi	3m
 Estitxu Rodríguez	3E
 Estitxu Villamor	3cl
-Estiva	3ȏ
-Estívariz	3ȅ
+Estiva	3Ȍ
+Estívariz	3Ȃ
 Estivel Moreira	3EFǫ
 Estiven Jose Villar Manjarrés	3E
 Esti Vivanco	3W
@@ -1965,12 +1955,12 @@ Estonian Philharmonic Chamber Choir|Eesti Filharmoonia Kammerkoor	3m
 Eston Kaonga	3Eī
 Eston Mulenga	3EFǪ
 Estopa	2m
-Estornel	3Ȅȅ
+Estornel	3ȁȂ
 Estournelles de Constant|Paul-Henri-Benjamin d'Estournelles de Constant	2Wĵ
 Estrabão|Strabo	1Wfě
 Estradarada	3m
 Estraden	3m
-Estragués	3ȅ
+Estragués	3Ȃ
 Estranged	3m
 Estratão de Lâmpsaco|Strato of Lampsacus	2cǻ
 Estratão de Sardes|Straton of Sardis	3Wǵǻ
@@ -2008,14 +1998,14 @@ Estrella Morente	2am
 Estrella Natalín Fernández	3cy
 Estrella Navarro	3cy
 Estrella Olariaga	3a
-Estrella Oriental Jr.	3Eǰ
+Estrella Oriental Jr.	3E
 Estrella Ortiz	3WĴ
-Estrella Pau	3aǴ
+Estrella Pau	3a
 Estrella Puente	3E
 Estrella Rausell	3cy
 Estrella Rivas Franco	3e
 Estrellas de Areito	3m
-Estrellato	3Eǰ
+Estrellato	3E
 Estrella Torres	3m
 Estrella Urtubey	3cly
 Estrella Xtravaganza	3m
@@ -2037,14 +2027,14 @@ Estrigas	3bpw
 Estrogenuinas	3m
 Estro Montaña	3W
 Estrongo Nachama	3m
-Estrovičius	3ȇ
+Estrovičius	3Ȅ
 Estrus Crayton	3EĪ
 Estrutas|Struthas	3ǻ
 Estuardo Díaz Delgado	3r
 Estuardo Maldonado	3ps
 Estuardo Masías Marrou	3ES
 Estuardo Núñez	3Wě
-Estupiñán	3ȅ
+Estupiñán	3Ȃ
 Estus Hood	3EĪ
 Estus Pirkle	3W
 Esty Amukwaya	3EFjǪ

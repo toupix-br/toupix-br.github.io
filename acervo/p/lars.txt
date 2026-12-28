@@ -1,4 +1,4 @@
-Larsa	3ȏ
+Larsa	3Ȍ
 Lars Aagaard-Mogensen	3f
 Lars Aanestad	3m
 Lars Aarup	3W
@@ -63,7 +63,7 @@ Lars Amund Vaage	3Wmǵ
 Lars Anders Chierlin	3W
 Lars-Anders Edström	3E
 Lars Andersen	1Ep
-Lars Anders Johansson	1Wǵ
+Lars Anders Johansson	1W
 Lars Anders Myhre	3c
 Lars Anderson	1EĮ
 Lars Andersson	1EFWcmsĬǵ
@@ -260,7 +260,7 @@ Lars Christian Narum	3m
 Lars Christian Rødne	3E
 Lars Christiansen	3E
 Lars Christian Termansen	3EF
-Lars Christopher Vilsvik	3EFǣǭ
+Lars Christopher Vilsvik	3EFǣ
 Lars Chr. Olaussen	3W
 Lars Classon	3d
 Lars Clausen	3ě
@@ -386,7 +386,7 @@ Lars Ericson	3cy
 Lars Ericson Wolke	3Wě
 Lars Ericsson	2EPWī
 Lars-Eric Uneståhl	3ě
-Lars-Erik	3ȏ
+Lars-Erik	3Ȍ
 Lars-Erik Ahlberg	3EF
 Lars Erik Amundsen	3E
 Lars-Erik Bengtsson	3EN
@@ -454,7 +454,7 @@ Lars-Erik Skiöld	3E
 Lars Erik Sødal	3EF
 Lars-Erik Söderberg	3E
 Lars Erik Spets	3E
-Lars Eriksson	2CEFgmrǞǯ
+Lars Eriksson	2CEFgmrǞ
 Lars-Erik Stenberg	3E
 Lars-Erik Ström	3p
 Lars-Erik Tammelin	3c
@@ -514,7 +514,7 @@ Lars Svendsen|Lars Fredrik Händler Svendsen	3Wfm
 Lars Fredrik Leijel	3hm
 Lars Fredrik Nilson	2c
 Lars-Fredrik Nyström	3E
-Lars Fredrik Risp	3EFǯ
+Lars Fredrik Risp	3EF
 Lars Fredrikson	3ps
 Lars Svanberg|Lars Fredrik Svanberg	3c
 Lars Fredrik Tvinde	3EV
@@ -614,7 +614,7 @@ Lars Gullin	3mĀĨ
 Lars Gullstedt	3W
 Lars Gulpen	3EFǩ
 Lars Gunnar Abusdal	3E
-Lars Gunnar Bodin	3Wmǵ
+Lars Gunnar Bodin	3Wm
 Lars-Gunnar Carlstrand	3EF
 Lars Gunnar Erlandson	3W
 Lars Gunnar Fredriksson	3m
@@ -645,7 +645,7 @@ Lars Gyllenhaal	3Wě
 Lars Gyllensten	3WĔ
 Lars Gyllenvåg	3EF
 Lars Gynning	3p
-Lars von Haartman|Lars Haartman	3Wcpyǵ
+Lars von Haartman|Lars Haartman	3Wcpy
 Lars Hætta	3s
 Lars Haga Raavand	3W
 Lars Hage	3E
@@ -698,7 +698,7 @@ Lars Hedwall	3E
 Lars Hegaard	3mu
 Lars Heggen	3E
 Lars Heikensten	3ě
-Lars Heinerman	3EFǮ
+Lars Heinerman	3EF
 Lars Hektoen	3W
 Lars Helander	3Eī
 Lars Helbostad	3EF
@@ -836,7 +836,7 @@ Lars Ivar Skårset	3E
 Lars Ivarsson	3E
 Larsiveli	3m
 Lars Iversen	3mĨĩ
-Lars Iver Strand	3EFǯ
+Lars Iver Strand	3EF
 Lars Iyer	3Wf
 Lars Jacob Jakobsson	3am
 Lars Jacobsen	2CEF
@@ -887,7 +887,7 @@ Lars J. Tranvik	3cy
 Lars Juel Thiis	3r
 Lars Jung	1a
 Lars Junggreen	3a
-Lars Jungnickel	3EFǣǮǯ
+Lars Jungnickel	3EFǣ
 Lars Juul	3mħ
 Lars Kaalund	3Wa
 Lars Kåge	3am
@@ -966,7 +966,7 @@ Lars Kristoferson	3c
 Lars Kristoffersen	3m
 Lars Krogh	3EN
 Lars Krogh Gerson	3EFǯ
-Lars Krogh Jeppesen	3EFǭ
+Lars Krogh Jeppesen	3EF
 Lars Krogmann	3cy
 Lars Krone	3a
 Lars Kros	3E
@@ -995,7 +995,7 @@ Lars Larsen	2EFWmuĞķ
 Lars Larsen-Ledet	3W
 Lars Larsen Solaas	3p
 Lars Larson	3p
-Lars Larsson	1CEFPQScmpsěīǮ
+Lars Larsson	1CEFPQScmpsěī
 Lars Laurel	3f
 Lars Leese	3CEFgǣ
 Lars Lefgren	3ě
@@ -1061,7 +1061,7 @@ Lars Luis Linek	3m
 Lars Lukas Mai	2EFǓǣǭ
 Lars Lundahl	3W
 Lars Lundborg	3EF
-Lars Lunde	3EFǓǮ
+Lars Lunde	3EFǓ
 Lars Lundevall	3mu
 Lars Lundgren	3a
 Lars Lundin	3Ep
@@ -1159,7 +1159,7 @@ Lars Morrice	3E
 Lars Mousing	3E
 Lars Muhl	3Wm
 Lars Mullback	3Wd
-Lars Müller	1CEFǜǣǭ
+Lars Müller	1CEFǜǣ
 Lars Musæus	3E
 Lars Musland	3p
 Lars Myra	3p
@@ -1176,7 +1176,7 @@ Lars Nelson	1E
 Lars Neovius-Nevanlinna	3ct
 Lars Nerup	3E
 Lars Nieberg	3E
-Lars Niedereichholz	3aǳ
+Lars Niedereichholz	3a
 Lars Nielsen	1ES
 Lars Nieuwpoort	3EFǩ
 Lars Niklasson	3c
@@ -1213,9 +1213,9 @@ Lars Ölander	3ET
 Lars Olausson	3ě
 Lars Olav Hole	3Eī
 Lars Olav Olaussen	3E
-Lars Olden Larsen	3EFǯ
+Lars Olden Larsen	3EF
 Lars-Ole Walburg	3W
-Lars-Olof	3ȏ
+Lars-Olof	3Ȍ
 Lars-Olof Bengtson	3Wm
 Lars Olof Björn	3cy
 Lars-Olof Forsberg	3m
@@ -1231,7 +1231,7 @@ Lars-Olof Norling	3EU
 Lars-Olof Rylander	3r
 Lars-Olof Sandberg	3EF
 Lars Olof Torstensson	3r
-Lars-Olov	3ȏ
+Lars-Olov	3Ȍ
 Lars-Olov Edström	3E
 Lars Olov Eriksson	3W
 Lars-Olov Laræus	3p
@@ -1243,7 +1243,7 @@ Lars Oluf Larsen	3am
 Lars Omar Lund	3E
 Larson	3m
 Larson Giovanni Diaz Martinez	3Eī
-Larsonneur	3Ȃ
+Larsonneur	3ǿ
 Lars Onsager	1cǽ
 Lars Oostveen	3a
 Lars Ootes	3EX
@@ -1396,7 +1396,7 @@ Lars Ruppel	3W
 Lars Ryde	3hm
 Lars Rydner	3W
 Lars Saabye Christensen	2Wǵ
-Lars Sætra	3EFǭ
+Lars Sætra	3EF
 Lars Säfdahl	3p
 Lars Säfsund	3m
 Lars Samuelson	3chm
@@ -1454,7 +1454,7 @@ Lars Söderberg	3EU
 Lars Söderdahl	3a
 Lars Söderström	3cy
 Lars Solberg	3r
-Larsson	3ȏ
+Larsson	3Ȍ
 Lars Sonck	3r
 Lars Søndergaard	3CEF
 Lars Sonnesjö	3a

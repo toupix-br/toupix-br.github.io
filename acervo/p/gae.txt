@@ -3,7 +3,7 @@ Gaea Schoeters	3W
 Gae Aulenti	2r
 Gae Bennett	3cl
 Gae Capitano	3m
-Gæflaug	3ȏ
+Gæflaug	3Ȍ
 Gae Gae	3m
 Gaeko	3mĒ
 Gael Acosta	3EFǫǬ
@@ -15,7 +15,7 @@ Gael Alonso	3EFǦ
 Gael Álvarez	3EFǫǬ
 Gaelan Connell	3amuǶ
 Gaël Andonian	3EFǢǭ
-Gaël Angoula	3EFǢǪǭ
+Gaël Angoula	3EFǢǪ
 Gaelan Patterson	3E
 Gaël Arandiga	3E
 Gaël Assumani	3EU
@@ -107,7 +107,7 @@ Gaëlle Enganamouit	2EFjǪǮ
 Gaël Leforestier	3d
 Gaëlle François	3E
 Gaëlle Fraysse	3a
-Gaëlle Garcia Diaz	3ǲǴ
+Gaëlle Garcia Diaz	3Ǵ
 Gaëlle Gebet	3E
 Gaëlle Geniller	3W
 Gaëlle Godard	3E
@@ -158,7 +158,7 @@ Gaël Mocaër	3d
 Gaël Monthurel	3E
 Gaël Morel	3ad
 Gaël Nicol	3m
-Gaël N’Lundulu	3EFǢǮ
+Gaël N’Lundulu	3EFǢ
 Gael Ochoa	3EĪ
 Gaël Octavia	3Wp
 Gaël Ondoua	2EFǪǯ
@@ -190,20 +190,20 @@ Gaelyn Gordon	3WĴ
 Gaelyn Mendonca	3a
 Gaelynn Lea	3m
 Gaël Zulauf	3E
-Gaemperle	3Ȃ
+Gaemperle	3ǿ
 Gae Polisner	3W
 Gaerea	3m
 Gaerin Hauptfleisch	3W
 Gaero	3ǻ
-Gaertner	3Ȃ
+Gaertner	3ǿ
 Gaeru	3ǻ
 G. A. Esakov	3c
-Gaese	3Ȃ
-Gaessler	3Ȃ
+Gaese	3ǿ
+Gaessler	3ǿ
 Gæst Vincent	3m
 Gaetà Huguet Breva	3W
-Gaëtan	3mȍȏ
-Gaetana	3ȍ
+Gaëtan	3mȊȌ
+Gaetana	3Ȋ
 Gaetana Andolfati Goldoni	3a
 Gaëtan Ader	3ms
 Gaetan Ajello	3r
@@ -233,7 +233,7 @@ Gaëtan Cathelineau	3p
 Gaëtan Charbonnier	3EFǢǮ
 Gaëtan Clerc	3EK
 Gaëtan Coucke	3EFg
-Gaëtan Courtet	3EFǢǮ
+Gaëtan Courtet	3EFǢ
 Gaétan D'Amours	3E
 Gaëtan Dautresire	3EN
 Gaëtan de Courrèges	3m
@@ -258,7 +258,7 @@ Gaëtane Breton	3m
 Gaëtane Deberdt	3E
 Gaëtane de Montreuil	3W
 Gaëtane Lamarche-Vadel	3f
-Gaetanella	3ȍ
+Gaetanella	3Ȋ
 Gaëtan Englebert	2CEFǯ
 Gaëtane Prouvost	3m
 Gaëtane Thiney	2EFjǢǮ
@@ -274,16 +274,16 @@ Gaëtan Haas	3E
 Gaétan Hart	3EU
 Gaëtan Hendrickx	3EF
 Gaëtan Huard	3EFgǢ
-Gaetanina	3ȍ
+Gaetanina	3Ȋ
 Gaëtan Jor	3a
-Gaëtan Karlen	3EFǮ
+Gaëtan Karlen	3EF
 Gaëtan Kondzot	3a
 Gaëtan Krebs	3EFǢ
 Gaëtan Laborde	2EFǢǮ
 Gaétan Labrèche	3a
 Gaëtan Laliberté	3E
 Gaétan Landry	3E
-Gaëtan Laura	3EFǢǪǮ
+Gaëtan Laura	3EFǢǪ
 Gaétan Le Cloirec	3c
 Gaetan Leonardo Spina	3W
 Gaëtan Llorach	3E
@@ -291,13 +291,13 @@ Gaétan Malo	3E
 Gaëtan Marion	3EĬ
 Gaetan Mentor	3W
 Gaetan Minette de Tilesse	3W
-Gaëtan Missi Mezu	3EFǢǪǮ
+Gaëtan Missi Mezu	3EFǢǪ
 Gaëtan Mittelheisser	3E
 Gaëtan Mourgue D'Algue	3E
 Gaëtan Müller	3EK
 Gaëtan Noël	3a
 Gaëtan Ntambwe	3EU
-Gaetano	3hmȁ
+Gaetano	3hmǾ
 Gaetano Afeltra	3W
 Gaetano Agazzi	3m
 Gaetano Alemani	3p
@@ -436,7 +436,7 @@ Gaetano Curreri	3m
 Gaetano Curtis	3W
 Gaetano Cusati	3p
 Gaetano D'Agostino	2CEFpǝǤǯ
-Gaetano Daita	3Wǵ
+Gaetano Daita	3W
 Gaetano D'Alessandro	3p
 Gaetano dalla Baratta	3m
 Gaetano Dalla Pria	3Eī
@@ -510,7 +510,7 @@ Gaetano Gariboldi	3p
 Gaetano Gasbarri	3W
 Gaetano Gaspari	32mě
 Gaetano Gattinelli	3W
-Gaetano Gennai	3aǳ
+Gaetano Gennai	3a
 Gaetano Genovese	3r
 Gaetano Genta	3r
 Gaetano Gherardi	3r
@@ -597,7 +597,6 @@ Gaetano Mattioli	3m
 Gaetano Maurizio Gargiulo	3cy
 Gaetano Melandri Contessi	3c
 Gaetano Mengotti	3p
-Gaetano Meo	3Ǵ
 Gaetano Merchi	3s
 Gaetano Mercurio	3p
 Gaetano Merola	3hmĨ
@@ -610,7 +609,7 @@ Gaetano Minale	3p
 Gaetano Minnucci	3Wr
 Gaetano Miolato	3p
 Gaetano Molla	3hm
-Gaetano Monachello	3EFǗǤǮ
+Gaetano Monachello	3EFǗǤ
 Gaetano Montaldo	3EFǤ
 Gaetano Montenegro	3EFǤ
 Gaetano Monti	3ms
@@ -632,7 +631,7 @@ Gaetano Nespro	3EU
 Gaetano Nicodemi	3cy
 Gaetano Noli Dattarino	3r
 Gaetano Odierna	3cy
-Gaetano Oristanio	3EFǤǯ
+Gaetano Oristanio	3EFǤ
 Gaetano Orlandi	3p
 Gaetano Orlando	3E
 Gaetano Orsini	3Om
@@ -693,7 +692,7 @@ Gaetano Ravanni	3Om
 Gaetano Ricciolini	3Om
 Gaetano Roccaforte	3W
 Gaetano Ronzoni	3Ĕ
-Gaetano Rossi	3Wǵ
+Gaetano Rossi	3W
 Gaetano Rovereto	3cky
 Gaetano Ruffo	3W
 Gaetano Russo	3ads
@@ -767,7 +766,7 @@ Gaetano Zappalà	3WĔ
 Gaetano Ziliani	3EFǤ
 Gaetano Zinetti	3hm
 Gaëtan Paletou	3EP
-Gaëtan Paquiez	3EFǢǭ
+Gaëtan Paquiez	3EFǢ
 Gaëtan Paturel	3E
 Gaëtan Perrin	3EFǢǯ
 Gaëtan Picard	3W
@@ -777,7 +776,7 @@ Gaëtan Poncelin de Raucourt	3ĝ
 Gaëtan Pons	3EĬ
 Gaëtan Poussin	3EFgǢ
 Gaëtan Quirin	3EN
-Gaëtan Robail	3EFǔǢǯ
+Gaëtan Robail	3EFǔǢ
 Gaëtan Robert	3E
 Gaétan Rochette	3E
 Gaëtan Roussel	3mĒ
@@ -794,13 +793,13 @@ Gaétan Therrien	3s
 Gaétan Turcotte	3E
 Gaetanus Matthew Perez	3f
 Gaëtan Van Goidsenhoven	3ě
-Gaëtan Varenne	3EFǢǮ
+Gaëtan Varenne	3EFǢ
 Gaëtan Vassart	3a
 Gaétan Vestris	2n
 Gaëtan Voisard	3E
 Gaëtan Weissbeck	3EFǢ
 Gaëtan Wenders	3a
-Gaetjens	3ȉ
+Gaetjens	3Ȇ
 Gaët's	3W
 Gaetulicus	3W
 Gaeul	3m

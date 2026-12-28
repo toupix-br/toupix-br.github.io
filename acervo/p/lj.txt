@@ -4,13 +4,13 @@ L.J.A.D. Creyghton	3s
 L. Jagi Lamplighter	3W
 Ljagvasürenguiin Sosorbaram	3E
 Ljalja Tschjornaja	3am
-Ljalko	3ȇ
+Ljalko	3Ȅ
 L. James Sullivan	3c
 L. J. Andrews	3W
 Jane Hastings|L. Jane Hastings	3r
 Ljanka Georgijewna Gryu|Lyanka Gryu	3ad
 L'Jarius Sneed	3EĪ
-Ljaschko|Lyashko	3ȇ
+Ljaschko|Lyashko	3Ȅ
 L. J. A. Schoonheyt|Louis Johan Alexander Schoonheyt	3Ĕ
 Ljavon Slučanin	3W
 Ljay Gonzales	3EK
@@ -88,7 +88,7 @@ Ljiljana Nanušević	3ET
 Ljiljana Nikolovska	3m
 Ljiljana Đogović	3a
 Ljiljana Petnjarić	3E
-Ljiljana Petrović	2Wamǵ
+Ljiljana Petrović	2Wam
 Ljiljana Protić	3cly
 Ljiljana Radonić	3W
 Ljiljana Ranković	3EV
@@ -111,16 +111,16 @@ Ljoebomira Batsjeva|Lubomira Bacheva	3ET
 Ljoebomyr Matejko	3m
 Ludmilla Krestianinova|Ljoedmila Koeznetsova	3EK
 L.  Jonathan Cohen	1f
-Ljósálfur	3ȏ
-Ljósbjörg	3ȏ
-Ljósbrá	3ȏ
+Ljósálfur	3Ȍ
+Ljósbjörg	3Ȍ
+Ljósbrá	3Ȍ
 Ljot skald	3W
-Ljótunn	3ȏ
-Ljótur	3ȏ
-Ljowa BI-2|Lyova Bi-2	3Wamķǵ
+Ljótunn	3Ȍ
+Ljótur	3Ȍ
+Ljowa BI-2|Lyova Bi-2	3Wamķ
 L. J. Peak	3EK
 L. J. Phillips Jr.	3EĪ
-LJ Reyes	3aǴ
+LJ Reyes	3a
 LJ  Rich	3m
 L.J. Rose	3EK
 LJ Ross|Louise Ross	3W
@@ -143,7 +143,7 @@ Ljuba Kovačević	3a
 Ljuba Kozintzeva-Ehrenburg|Lyubov Kozintseva	3p
 Ljuba Krbová	3a
 Ljuba Kristol	3EX
-Ljuban Crepulja	3EFǯ
+Ljuban Crepulja	3EF
 Ljuba Ninković|Ljubomir Ninković	3Wmuķ
 Ljuba Prenner	3W
 Ljuba Štíplová	3W
@@ -151,8 +151,8 @@ Ljuba Tadić	3a
 Ljuba Tkalčič	3E
 Ljuba Václavová	3d
 Ljuba Welitsch	2Oam
-Ljupcho Doriev|Ljubčo Doriev	3EFǯ
-Ljubčo Georgievski	2WǵǺ
+Ljupcho Doriev|Ljubčo Doriev	3EF
+Ljubčo Georgievski	2WǺ
 Ljuben Dimkaroski	3m
 Ljuben Iliev	3E
 Ljuben Lape	3ě
@@ -163,7 +163,7 @@ Ljuben Stoew|Lyuben Stoev	3p
 Ljuben Tasev	3EF
 Ljube Terziev	3a
 Ljube Tsvetanovski	3W
-Ljubić	3ȇ
+Ljubić	3Ȅ
 Ljubica Adžović	3a
 Ljubica Arsić	3W
 Ljubica Benović	3W
@@ -224,7 +224,7 @@ Ljubiša Dmitrović	3CEF
 Ljubisa D.R. Kocinac	3ct
 Ljubiša Dunđerski	3EF
 Ljubiša Georgievski	3Wd
-Ljubiša Jocić	3Wǵ
+Ljubiša Jocić	3W
 Ljubiša Jokić	3ĝ
 Ljubiša Jovanović	3a
 Ljubiša Kozomara	3d
@@ -264,7 +264,7 @@ Ljubka Radkova	3ET
 Ljubka Šorli	3Wǵ
 Ljubo Andrijašević	3EFg
 Ljubo Babić	3p
-Ljubo Benčić	3CEFǮ
+Ljubo Benčić	3CEF
 Ljubo Boban	3ě
 Ljubo Brovč	3p
 Ljubo Ćesić Rojs	3ĝ
@@ -329,7 +329,7 @@ Ljubomir Kerekeš	3Wa
 Ljubomir Kisselitschki	3a
 Ljubomir Klerić	3ct
 Ljubomir Kljakić	3c
-Ljubomir Kokeza	3CEFǭ
+Ljubomir Kokeza	3CEF
 Ljubomir Kokotović	3W
 Ljubomir Koljić	3a
 Ljubomir Kotsev	3EF
@@ -345,7 +345,7 @@ Ljubomir Marić	3ĝ
 Ljubomir Martić	3ct
 Ljubomir Masic	3EX
 Líubomir Mitsich|Ljubomir Micić	3Wfǵ
-Ljubomir Mihajlović	3EFǭ
+Ljubomir Mihajlović	3EF
 Ljubomir Milić	3ĝ
 Ljubomir Milojević	3p
 Ljubomir Mladenovski	3EK
@@ -553,13 +553,13 @@ Ljudmyla Markelija|Lyudmila Markeliya	3a
 Ljudmyla Monastyrska|Liudmyla Monastyrska	3Om
 Lyudmyla Ostrovska|Ljudmyla Ostrowska	3cly
 Ljudmyla Sossjura|Lyudmila Sosyura	3a
-Ljúfur	3ȏ
+Ljúfur	3Ȍ
 Ljuma Penov	3a
-Ljung	3ȉ
-Ljungdahl	3ȉ
-Ljunggren	3ȉ
-Ljungkvist	3ȉ
-Ljungqvist	3ȉ
+Ljung	3Ȇ
+Ljungdahl	3Ȇ
+Ljunggren	3Ȇ
+Ljungkvist	3Ȇ
+Ljungqvist	3Ȇ
 Ljupče Kudev	3EF
 Ljupče Žugić	3EK
 Ljupcho Balkoski	3r
@@ -567,7 +567,7 @@ Ljupcho Todorovski	3a
 Ljupčo Bresliski	3a
 Ljupčo Dimitrovski	3W
 Ljupčo Jordanovski	3Ǻ
-Ljupco Karov	3amǳ
+Ljupco Karov	3am
 Ljupčo Kmetovski	3CEFg
 Ljupčo Kocarev	3c
 Ljupčo Malinkov	3E

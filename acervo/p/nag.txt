@@ -1,22 +1,22 @@
 NAG	3m
-Naga	3Wdǵ
+Naga	3Wd
 Nagaarum	3m
 Nagabhushanam	3a
 Nagabhushana N S	3a
 Naga Chaitanya	2a
 Nagachandra	3Wǵ
 Naga Durga	3a
-Nagae	3ȃ
+Nagae	3Ȁ
 Nagafumi Hori	3d
 Nagafusa Shinkai	3f
-Nagahama	3ȃ
-Nagahara	3ȃ
+Nagahama	3Ȁ
+Nagahara	3Ȁ
 Nagahara Kōtarō	3p
-Nagaharu	3ȋ
+Nagaharu	3Ȉ
 Nagaharu Yoshikawa	3W
-Nagahata	3ȃ
+Nagahata	3Ȁ
 Nagah El-Mogui	3a
-Nagahide	3ȋ
+Nagahide	3Ȉ
 Nagahira Okabe	3E
 Nagahisa Abe	3EĮ
 Nagahisa Kuroda	3cy
@@ -28,40 +28,40 @@ Nagai Nagayoshi	3c
 Nagai Sriram	3m
 Nagai Tatsu	3Wm
 Nagai Tatsuo	3Wǵ
-Nagakawa	3ȃ
+Nagakawa	3Ȁ
 Naga Kiran	3a
 Nagako Konishi	3m
 Nagako Mori	3E
-Nagakubo	3ȃ
+Nagakubo	3Ȁ
 Nagakubo Sekisui	3c
-Nagakura	3ȃ
+Nagakura	3Ȁ
 Nagakura Shinpachi	3E
 Nagalingam Ethirveerasingam	3Eī
 Nagalingam Rasalingam	3E
 Naga Madhuri	3mĔ
-Nagamasa	3ȋ
+Nagamasa	3Ȉ
 Nagamasa Katō	3a
 Nagamatsu Atsusuke	3cy
 Nagamatsu Hiroshi	3a
 Nagamatsu Tōkai	3cy
 Nagambal Shah	3clt
-Nagamichi	3ȋ
+Nagamichi	3Ȉ
 Nagamichi Kuroda	2cy
-Nagamine	3ȃ
+Nagamine	3Ȁ
 Nagamine Kakoku	3p
 Nagamine Rinzaburō	3c
 Nagammai	3W
-Nagamura	3ȃ
-Naganao	3ȋ
+Nagamura	3Ȁ
+Naganao	3Ȉ
 Naganna	3d
 Nagano Ariga	3ě
-Naganori	3ȋ
+Naganori	3Ȉ
 Naganori Yumoto	3r
-Naganowski	3ȇ
+Naganowski	3Ȅ
 Ernest Ansorge|Nag Ansorge	3d
-Naganuma	3ȃ
+Naganuma	3Ȁ
 Naganuma Moriyoshi	3s
-Nagao	3ȃ
+Nagao	3Ȁ
 Nagao Hirano	3cy
 Hantaro Nagaoka|Nagaoka Hantarō	2cǽ
 Nagaoka Hiroki	3W
@@ -88,12 +88,12 @@ Nag Arnoldi	3ps
 Nagarō Kobayashi	3W
 Nagart	3ċ
 Nagaru Tanigawara|Nagaru Tanigawa	3WĴ
-Nagasaka	3ȃ
+Nagasaka	3Ȁ
 Nagasaka Inosuke	3E
-Nagasako	3ȃ
+Nagasako	3Ȁ
 Nagasamy Ramachandran	3p
-Nagasato	3ȃ
-Nagasawa	3ȃ
+Nagasato	3Ȁ
+Nagasawa	3Ȁ
 Nagasawa Katsutate	3W
 Nagasawa Mie	3n
 Nagasawa Rosetsu	3p
@@ -122,15 +122,15 @@ Naga Thein Hlaing	3Ĕ
 Naga the Serpent	3E
 Nagathihalli Chandrashekhar	3Wadm
 Nagatochi Hideta	3p
-Nagatoki	3ȋ
+Nagatoki	3Ȉ
 Nagato Okui	3a
 Nagatoshi Sakamoto	3a
-Nagatsuka	3ȃ
+Nagatsuka	3Ȁ
 Nagatsuka Kento	3m
 Nagavally R. S. Kurup	3ad
 Nagavarma I	3Wǵ
 Nagavarma II	3W
-Nagaya	3ȃ
+Nagaya	3Ȁ
 Nagayama Kōin	3Wp
 NAGAYAMA Kyouka	3am
 Nagayama Yasuo|Yasuo Nagayama	3W
@@ -149,12 +149,12 @@ Nagehan Gül	3EU
 Nagehan Malkoç	3EU
 Nageh K Allam	3c
 Nageishi Kikujirō	3E
-Nagel	3Ȃ
+Nagel	3ǿ
 Nágela - Nágela Oliveira de Andrade	3BEj
-Nagele	3Ȃ
+Nagele	3ǿ
 Nagelfar	3m
-Nägeli	3Ȃ
-Nagelsmann	3Ȃ
+Nägeli	3ǿ
+Nagelsmann	3ǿ
 Nagendra	3W
 Nagendra Babu	3a
 Nagendrabala Mustofi	3W
@@ -163,7 +163,7 @@ Nagendra Kumar Guha Roy	3W
 Nagendramani Pradhan	3W
 Nagendra Narayan Choudhury	3W
 Nagendranath Bandyopadhyay	3W
-Nagendranath Basu|Nagendranath Vasu	3Wcěǵ
+Nagendranath Basu|Nagendranath Vasu	3Wcě
 Nagendranath Chattopadhyay	3W
 Nagendranath Chowdhury	3W
 Nagendranath Gangulee	3Wc
@@ -178,8 +178,8 @@ Nagen Mohanty	3W
 Nagen Roy	3d
 Nagen Saikia	3W
 Nagen Tamang	3EFǬ
-Nageotte	3Ȇ
-Nagera	3ȄȆ
+Nageotte	3ȃ
+Nagera	3ȁȃ
 Nagercoil Harihara Iyer	3m
 Nagercoil S Ganesa Iyer	3m
 Nagoji Bhatta|Nāgeśabhaṭṭa	3f
@@ -189,19 +189,19 @@ Nagesh Guttula	3EX
 Nagesh Karmali	3W
 Nagesh Kukunoor	3ad
 Nagesh Surve	3m
-Nagevičius	3ȇ
+Nagevičius	3Ȅ
 Naghach Hovnatan	3Wmpǵ
 Nagham Abu Samra	3E
 Nagham Fetwaki	3a
 Nagham Ramadan	3E
 The Naghash Ensemble	3m
-Naghi Ma'mouli	3Eǰ
+Naghi Ma'mouli	3E
 Naghīma Musabaeva	3cl
 Naghma	2am
 Naghmeh Kiadarbandsari	3E
 Naghmeh Samini	3W
 Naghmeh Shirkhan	3d
-Nagi	3aȋ
+Nagi	3aȈ
 Nagi Aiuchi	3W
 Nāǧī at-Takrītī	3Wfm
 Naǧīb al-Awfī	3W
@@ -246,7 +246,7 @@ Nagi Noda	3e
 Nagino Maruyama	3mĨ
 Nagin Ravand	3CEFj
 Nagip Berisha	3p
-Nagisa	3amȃȋ
+Nagisa	3amȀȈ
 Nagisa Abe	3am
 Nagisa Adaniya	3a
 Nagisa Aihara	3EK
@@ -284,13 +284,13 @@ Nagisa Takahashi	3Eī
 Nagisa Takano	3a
 Nagisa Tatsumi	3W
 Nagisa Tōno	3W
-Nagisa Watanabe	3ǲǴ
+Nagisa Watanabe	3ǲ
 Nagisa Yamamoto	3W
 Nagisa Yano	3EK
 Nagisa Yoshida	3EFjǬ
 Nagisa Yuzuki	3Ǵ
 Nagisetty	3W
-Nagita Slavina	3amĞǲǴ
+Nagita Slavina	3amĞ
 Nagiya Mori	3Eī
 Nagi Yanagi|yanaginagi	3m
 Nagi Yūbi	3W
@@ -299,9 +299,9 @@ Naglaa Fathi	3a
 Naglaa Mahfouz	3W
 Naglaa Mohamed	3E
 Nagla Bedir	3W
-Nagler	3Ȃȇ
+Nagler	3ǿȄ
 Naglfar	3m
-Nagli	3ȁ
+Nagli	3Ǿ
 Naglis Ciplijauskas	3EĬ
 Naglis Kardelis	3f
 Naglis Miknevičius	3EF
@@ -318,7 +318,7 @@ Nağı Nağıyev	3W
 Nagnath Lalujirao Kottapalle	3W
 Nagnath S. Inamdar	3W
 Nagnouma Coulibaly|Naîgnouma Coulibaly	3EK
-Nagode	3ȇ
+Nagode	3Ȅ
 Na Go-eun	3mĒ
 Nagomi Fujisawa	3EFǬ
 Nagomi Murakami	3E
@@ -330,7 +330,7 @@ Nagoor Babu	3am
 Na-Gora	36m
 Nagor Amir Noor Mohamed	3EF
 Nagorao Ghanashyam Deshpande	3Wǵ
-Nagore	3ȅȎ
+Nagore	3Ȃȋ
 Nagore Aranburu	3a
 Nagore Basterra Berridi	3E
 Nagore Beitia Telletxea	3Wm
@@ -343,13 +343,13 @@ Nagore Irazustabarrena Uranga	3W
 Nagore Muriel	3d
 Nagore Orbeltzu	3a
 Nagore Osoro	3ES
-Nagornov	3ȇ
-Nagórski	3ȇ
+Nagornov	3Ȅ
+Nagórski	3Ȅ
 Na Górze	36m
 Nago Seck	3d
-Nagoshi	3ȃ
+Nagoshi	3Ȁ
 Nagoshibu Isao	3a
-Nagovitsyn	3ȇ
+Nagovitsyn	3Ȅ
 Nagoya Gen'i	3Ĕ
 Na-Goyah	3Dm
 Nagraj Comics	3E
@@ -358,11 +358,11 @@ Nagrelha	3m
 Nagtso Lotsawa Tsultrim Gyalwa	3W
 Nagua Alba	3ě
 Nagui Asaad	3Eī
-Naguib	3Ȍ
+Naguib	3ȉ
 Naguib Azoury	3W
 Naguib Chakouri	3EFǢ
 Naguib ElMestekawy	3W
-Naguib el-Rihani	3Waǳ
+Naguib el-Rihani	3Wa
 Naguib Gohar	3W
 Naguib Nigm	3Wm
 Naguib Pasha Mahfouz	3Ĕ
@@ -371,8 +371,8 @@ Naguib Surur	3Waǵ
 Naguib Verjee	3E
 Nagulanchun Masa M16	3EU
 Nagura Hiroo	3p
-Nagurski	3ȇ
-Nagwa	3Ȍ
+Nagurski	3Ȅ
+Nagwa	3ȉ
 Nagwa Abdel Meguid	3cy
 Nagwa El Desouki	3E
 Nagwa Fouad	3EVa
@@ -390,7 +390,7 @@ Na Gyeong-bok	3EV
 Nagy Habib	3Ĕ
 Na Gyi	3d
 Nagy Károly	3EF
-Nagyová	3ȇ
+Nagyová	3Ȅ
 Nagy Saad	3a
 Na Gyun-an	3EĮ
 Nagy Virgil|Virgil Nagy	3r

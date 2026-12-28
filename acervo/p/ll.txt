@@ -1,8 +1,8 @@
-llabaca	3ȅ
-Lladó	3ȅ
-Llaguno	3ȅ
+llabaca	3Ȃ
+Lladó	3Ȃ
+Llaguno	3Ȃ
 Lla Ḥnifa	3Wm
-Llamas	3ȅ
+Llamas	3Ȃ
 Llambi Blido	3Wp
 Llambi Burgjia	3a
 Llambi Gegprifti	3c
@@ -10,14 +10,14 @@ Llambi Kaçani	3a
 Llambi Pasko	3EX
 Llambi Qendro	3EX
 Llamil Reston	3ĝ
-Llamil Simes	3CEFĦǮ
+Llamil Simes	3CEFĦ
 Llamined	3ė
 L. Lampe|Louis Lampe	3Wp
 Llana Barron	3amē
 Llanakila	3p
 Llanchie Stevenson	3n
 Llane	3m
-Llanes	3ȅ
+Llanes	3Ȃ
 Llane Spaanderman	3E
 Llanka Groff	3EFj
 Llano-Florez	3p
@@ -34,7 +34,7 @@ Llàtzer Florenza i Rifà	3EFgǦ
 Llàtzer Garcia	3Wa
 Llàtzer Tramulles	3ps
 Llàtzer Tramulles the Younger	3s
-Llaudés	3ȅ
+Llaudés	3Ȃ
 Llawdden	3W
 Lla Yamina	3Wm
 Llayron Clarkson	3ct
@@ -47,7 +47,7 @@ L.L. Bhandari	3cy
 LL Cool J	2aǶ
 Llechid	3ė
 L. le Cornu|Léon  le Cornu	3ES
-Lledó	3ȅ
+Lledó	3Ȃ
 L. Lee Grismer	3cy
 Lle Godoy	3ad
 L. Legru	3E
@@ -93,7 +93,7 @@ Llewellyn Petley-Jones	3p
 Llewellyn Powell	3Ĕ
 Llewellyn Rees	3a
 Llewellyn Reichman	3a
-Llewellyn Riley	3EFǮ
+Llewellyn Riley	3EF
 Llewellyn Starks	3Eī
 Llewellyn Thomas	2Ect
 Llewellyn Treharne	3E
@@ -149,19 +149,19 @@ Lorenzo Langstroth|L. L. Langstroth	2c
 LLLL	3m
 L.L. McKinney	3W
 Llndsey Balkwill	3s
-Lloberas	3ȅ
+Lloberas	3Ȃ
 Llofriu y Sagrera, Eleuterio|Eleuterio Llofriu y Sagrera	3W
 Lloica Czackis	3m
 Lloimincia Hall	3EG
 Lloll Bertran	3am
 Llolsten Kaonga	3ct
-Llompart	3ȅ
+Llompart	3Ȃ
 Llona	3m
 Llop de Llemotges	3ė
 Llop Simó i Ramis	3hm
 Llorca	3m
 Llordén	3p
-Lloreda	3ȅ
+Lloreda	3Ȃ
 Llorenç Balanzó i Pons	3W
 Llorenç Balsach i Peig	3m
 Llorenç Balsac i Grau	3p
@@ -222,16 +222,16 @@ Llorenç Valverde Garcia	3ct
 Llorenç Vidal Vidal	3Wǵ
 Lorenzo Villalonga|Llorenç Villalonga	3WĔ
 Llorenç Witty Pou	3a
-Llorens	3ȅ
-Lloret	3ȅ
+Llorens	3Ȃ
+Lloret	3Ȃ
 Llori Sharpe	3EĬ
 Llorne Howell	3E
-Llovera	3ȅ
+Llovera	3Ȃ
 Lloy Ball	2E
-Lloyd	3Raȏ
+Lloyd	3RaȌ
 Lloyd Aaron	1EFǪ
 Lloyd-Addo Kuffour	3EF
-Lloyd Ahlquist	3Ramǲǳ
+Lloyd Ahlquist	3Ramǲ
 Lloyd Ailsby	3E
 Lloyd A. Jeffress	3cě
 Lloyd Alexander	1WĴ
@@ -258,7 +258,7 @@ Lloyd Bartlett Gatchell	3W
 Lloyd Battista	1a
 Lloyd Batts	3EK
 Lloyd Baxter	3EĪ
-Lloyd B. Carleton	3adǶ
+Lloyd B. Carleton	3ad
 Lloyd Bennett	1E
 Lloyd Berkner	3c
 Lloyd Berrell	3a
@@ -292,7 +292,7 @@ Lloyd Burns	3E
 Lloyd Burruss	3EĪ
 Lloyd Burton Myers	3p
 Lloyd Butler	1EFS
-Lloyd Cafe Cadena	3ǲǳ
+Lloyd Cafe Cadena	3ǲ
 Lloyd Cardwell	3EĪ
 Lloyd Casner	31E
 Lloyd C. Crawford	3cy
@@ -345,7 +345,7 @@ Lloyd Ellams	3EF
 Lloyd Ellingson	3E
 Lloyd Ellis	1muĀ
 Lloyd Eugene Rozeboom	3cy
-Lloyd Evans	1EWǲ
+Lloyd Evans	1EW
 Lloyd Fairbanks	3EĪ
 Lloyd Fairbrother	3E
 Lloyd Fallers	3cě
@@ -426,7 +426,7 @@ Lloyd Johansson	1E
 Lloyd John Old|Lloyd J. Old	3cy
 Lloyd Johnson	1EĮ
 Lloyd Johnston	3E
-Lloyd Jones	1EFWīĴǥǭǵ
+Lloyd Jones	1EFWīĴǥǵ
 Lloyd J. Schwartz	3Wa
 Lloyd Kahn	3W
 Lloyd Kammeron	3EFǩ
@@ -484,7 +484,7 @@ Lloyd McGuire	3a
 Lloyd McIntyre	3E
 Lloyd McLean	3EF
 Lloyd McMillian	3EK
-Lloyd McNeill	3WmpsĀǵ
+Lloyd McNeill	3WmpsĀ
 Lloyd M. Cooke	3c
 Lloyd Meek	3E
 Lloyd Merriman	3EĮ
@@ -572,7 +572,7 @@ Lloyd R. Welch	3ct
 Lloyd Ryan	1m
 Lloyd Sabin	3E
 Lloyd Saltman	3Eĭ
-Lloyd Sam	1EFǥǪǭ
+Lloyd Sam	1EFǥǪ
 Lloyd Samartino	3a
 Lloyd Samuels	3EK
 Lloyd Saunders	3E
@@ -657,7 +657,7 @@ Lluan	3ė
 Lluc Casares	3mĀ
 Lluc Castell	3EF
 Lluc Crusellas Capdevila	3o
-Lluch	3ȅ
+Lluch	3Ȃ
 Llucià Colomines	3W
 Llúcia Garcia	3a
 Lluciana Sari	3m
@@ -724,7 +724,7 @@ Lluís Bassets	3W
 Lluís Bel	3c
 Lluís Benejam i Agell	3m
 Lluís Benejam Vidal	3cy
-Lluís Bertran i Pijoan	3Wǵ
+Lluís Bertran i Pijoan	3W
 Lluís Bertran Nadal i Canudas	3W
 Lluís Blanco	3CEFĥǦ
 Lluís Bohigas Santasusagna	3EX
@@ -782,14 +782,14 @@ Luis Claramunt|Lluís Claramunt	3p
 Lluís Claret	3m
 Lluís Clotet	3r
 Lluis Codina	3CEFǦ
-Luis Coll|Lluís Coll	3CEFĥǠǦǮ
+Luis Coll|Lluís Coll	3CEFĥǠǦ
 Lluís Collado	3Ĕ
 Lluís Coll i Espadaler	3p
 Lluís Comas i Fabregó	3EWX
 Luis Comenge y Ferrer|Lluís Comenge i Ferrer	3Ĕ
 Lluís Coquard Sacristán|Lluís Coquard i Sacristán	3Wa
 Lluís Cornudella i Mir	3cy
-Lluís Cortés	3CEFǦǯ
+Lluís Cortés	3CEFǦ
 Lluís Costa	3EK
 Lluís Cotxo i Güell	3m
 Lluís Crespí de Valldaura i Bou	3Wǵ
@@ -930,7 +930,6 @@ Lluís Montané i Mollfulleda|Lluís Montané Mollfulleda	3ps
 Lluís Montanyà i Angelet	3W
 Lluís Morató Guerrero|Lluís Morató i Guerrero	3p
 Lluís Moreno i Pallí	3m
-Lluís Mosquera	3ǳ
 Lluís M. Pomar i Pomar	3W
 Lluís Muncunill i Parellada	3r
 Lluís Muñoz i Grau	3EFǦ
@@ -969,7 +968,7 @@ Lluís Puig i Gordi	3m
 Lluís Puig i Matas	3m
 Lluís Puigvert Palacios	3E
 Lluís Pujals i Carretero	3mp
-Lluís Pujol	3CEFĥǦǮ
+Lluís Pujol	3CEFĥǦ
 Lluís Quer i Boule	3W
 Lluís Quer i Cugat	3W
 Lluis Quilez	3d
@@ -986,7 +985,7 @@ Lluís Rierola Albó	3E
 Lluís Rigalt Farriols|Lluís Rigalt	3p
 Lluís Ripoll Arbós	3W
 Lluís Riudor|Lluís Riudor i Carol	3r
-Lluís Roca i Florejachs	3WĔǵ
+Lluís Roca i Florejachs	3WĔ
 Lluís Rodés i Campderà|Lluís Rodés Campderà	3c
 Lluís Roig Enseñat|Lluís Roig i Enseñat	3p
 Lluís Romeu i Corominas	3hm
@@ -1078,9 +1077,9 @@ Llŷr Williams	3mĨ
 Llyton Chapman	3EF
 Llywarch ap Llywelyn	3Wǵ
 Llywarch Bentwrch	3W
-Llywarch Hen	3Wǵ
+Llywarch Hen	3W
 Llywarch Llaety	3Wǵ
-Llywarch y Nam	3Wǵ
+Llywarch y Nam	3W
 Llywelyn ab y Moel	3W
 Llywelyn ap Gwilym Lygliw	3W
 Llywelyn Brydydd Hoddnant	3W
@@ -1092,4 +1091,4 @@ Llywelyn Fychan ap Llywelyn Foelrhon	3W
 Llywelyn Goch ap Meurig Hen	3Wǵ
 Llywelyn Goch y Dant	3W
 Llywelyn Siôn	3Wǵ
-Ludwik Lejzer Zamenhof|L. L. Zamenhof	1WcĔǵǽ
+Ludwik Lejzer Zamenhof|L. L. Zamenhof	1WcĔǽ

@@ -2,7 +2,7 @@ H. E. Carter	1cy
 Hecateu de Abdera|Hecataeus of Abdera	2Wfěǻ
 Hecateu de Mileto|Hecataeus of Miletus	1Wěǻ
 Hecate	3m
-Hecate Enthroned	3mȀ
+Hecate Enthroned	3m
 Hecateu de Cárdia|Hekataios of Kardia	3ǻ
 Hecato de Rodes|Hecato of Rhodes	3Wfǻ
 Hecatomno|Hecatomnus	2ǻ
@@ -19,42 +19,42 @@ Hec Fowler	3E
 Hec Gervais	3E
 He Changling	3W
 He Changxi	3m
-He Chao	2EFWǬǯ
+He Chao	2EFWǬ
 He Chaozong	3s
-Hechavarría	3ȅ
-Hechelmann	3Ȃ
+Hechavarría	3Ȃ
+Hechelmann	3ǿ
 He Chengen	3Eī
 He Chengtian|Chengtian He	3cftǻ
-Hecher	3Ȃ
+Hecher	3ǿ
 Hecheres Beltrán	3W
 Hecher Sosa	3EM
 Hechicero	3E
 Hec Highton	3E
-Hechingen	3Ȃ
+Hechingen	3ǿ
 Hechizo	3m
-Hechler	3Ȃ
+Hechler	3ǿ
 Mohamed Hechmi Hamdi|Hechmi Hamdi	3W
 He Chong	2Eǻ
 Hechou Qiu	3m
-Hecht	3mȂ
-Hechtman	3Ȃ
+Hecht	3mǿ
+Hechtman	3ǿ
 He Chunzhi	3p
 Hecî Behcet	3a
 He Cihong	3EN
-Hecî Qîranî	3Wǲ
+Hecî Qîranî	3W
 Heciyê Cindî	3W
-Henry Wilson Allen|Heck Allen	1WaǶ
-Hecke	3Ȃ
-Heckel	3Ȃ
-Hecker	3Ȃ
+Henry Wilson Allen|Heck Allen	1Wa
+Hecke	3ǿ
+Heckel	3ǿ
+Hecker	3ǿ
 Hec Kilrea	3E
-Hecking	3Ȃ
+Hecking	3ǿ
 Heckle	3ċ
-Heckler	3Ȃ
-Heckmann	3Ȃ
-Heckner	3Ȃ
-Hečko	3ȇ
-Heckscher	3Ȃ
+Heckler	3ǿ
+Heckmann	3ǿ
+Heckner	3ǿ
+Hečko	3Ȅ
+Heckscher	3ǿ
 Hecky Krasnow	3m
 Hec Lalande	3E
 Hec Leemans	3Wp
@@ -64,16 +64,16 @@ He Cong	3Ǵ
 Hec Phillips	3Eī
 Hecters Rivera	3EV
 The Hectics	3m
-Hector	2WmuĒķǵǻȂȄȊȍ
+Hector	2WmuĒķǵǻǿȁȇȊ
 Héctor Abad Faciolince	3W
 Héctor Abad Gómez	3WĔ
 Héctor Abaunza	3E
 Hector Abbas	3a
 Hector Acero Sánchez	3EU
 Héctor Acevedo	3EFǫǬ
-Héctor Acosta	2EFmĬǫǬǭ
-Héctor Acuña	3EFǨǮ
-Héctor Adomaitis	3CEFĦǯ
+Héctor Acosta	2EFmĬǫǬ
+Héctor Acuña	3EFǨ
+Héctor Adomaitis	3CEFĦ
 Héctor Águila	3CEFǫ
 Héctor Figueras|Héctor Aguilar	3EĬ
 Héctor Aguilar	3a
@@ -94,7 +94,7 @@ Héctor Alejandro Galindo|Alejandro Galindo	3Wad
 Héctor Alejandro Vasco	3EFǫ
 Héctor Alejo Rodríguez	3W
 Hector Alfredo Avila	3EU
-Héctor Almandoz	3CEFĦǭ
+Héctor Almandoz	3CEFĦ
 Héctor Almonte	3EĮ
 Héctor Alonso Serrano	3E
 Hèctor Alòs i Font	3c
@@ -168,7 +168,7 @@ Héctor Belo Herrera	3E
 Héctor Benaprés	3Eī
 Héctor Benavides	3Wr
 Héctor Benítez	3CEFĮǫ
-Héctor Berenguel	3CEFǠǦǭ
+Héctor Berenguel	3CEFǠǦ
 Hector Berlioz	12Whm
 Hector Bernier	3W
 Héctor Berra	3E
@@ -176,7 +176,7 @@ Héctor Berríos	3CEFǫ
 Hector Berthelot	3W
 Hector Bianciotti	2W
 Héctor Biassini	3ES
-Héctor Bidoglio|Héctor Pablo Bidoglio	3CEFĦǫǯ
+Héctor Bidoglio|Héctor Pablo Bidoglio	3CEFĦǫ
 Héctor Bidonde	3a
 Hector Bingert	3m
 Hector Bismuth	3cy
@@ -194,7 +194,7 @@ Héctor Bosque	3EFǦ
 Hector Bossange	3W
 Héctor Botella	3cy
 Héctor Botero	3EFǫ
-Héctor Bracamonte	3CEFĦǘǮ
+Héctor Bracamonte	3CEFĦǘ
 Héctor Braga	3m
 Héctor Brambila	3EFgǫǬ
 Héctor Brandoni	3E
@@ -230,7 +230,7 @@ Héctor Canteiros	3EFğĦǠ
 Héctor Cantolla	3a
 Hector Cantú	3W
 Héctor Canziani	3Wd
-Héctor Carabalí	3EFĢǫǯ
+Héctor Carabalí	3EFĢǫ
 Héctor Carballo|Héctor Federico Carballo	3EFaĦǘ
 Héctor Cárdenas	3C
 Héctor Cardozo	3EF
@@ -316,7 +316,7 @@ Héctor Daley	3Eī
 Hector Dallaire	3E
 Héctor Damián Larroque	3EFgĦǘ
 Hector D'Angelo	3CEFĦ
-Héctor Daniel Villalba|Héctor Villalba	3EFĦǫǮ
+Héctor Daniel Villalba|Héctor Villalba	3EFĦǫ
 Héctor Dante Cincotta	3Wǵ
 Héctor Da Ponte	3p
 Héctor Darío	3m
@@ -338,7 +338,7 @@ Hector del Mar	3a
 Héctor Delpino	3mĨ
 Hector DeLuca|Hector F. DeLuca	3cy
 Héctor de Malba	3ad
-Héctor Demarco	1EFǨǯ
+Héctor Demarco	1EFǨ
 Héctor De Mata	3EFǫ
 Hector Denayer	3EN
 Hector Denis	1EěĬ
@@ -371,7 +371,7 @@ Héctor E. Anzorena	3m
 Héctor Echagüe	3EFĦ
 Héctor Echavarría	3EUad
 Héctor Echemendía	3a
-Héctor Echeverri	3EFǫǯ
+Héctor Echeverri	3EFǫ
 Héctor Eduardo Corte	3EFĦ
 Hector Eduardo Esquivel	3cy
 Héctor Eduardo Tizón|Héctor Tizón	3W
@@ -414,14 +414,14 @@ Héctor Ferri	3EFǫ
 Héctor Fértoli	3EFĦ
 Héctor Figueroa	3EFKǦ
 Hector Fisher	3EFTǓ
-Hector Fleischmann	3Wěǵ
+Hector Fleischmann	3Wě
 Héctor Florencio Varela	3W
 Hector Florentino	3E
 Héctor Flores	3EFǫ
 Héctor Flores Franco	3s
 Héctor Flores Osuna	3m
 Héctor Folgar Cameán|Héctor Folgar	3ct
-Hector Fonseca	3DmǴ
+Hector Fonseca	3Dm
 Héctor Font	3EFǠǦǯ
 Hector Forsayth	3E
 Héctor Fort	2EFǦ
@@ -479,14 +479,14 @@ Héctor Gióvine	3a
 Hector Girvan	3EF
 Hector Goetinck	3CEFǯ
 Héctor Gómez	1EaīĮ
-Héctor González	1EFǫǯ
+Héctor González	1EFǫ
 Héctor González Baeza	3EĬ
 Héctor González Chaires	3EFǫǬ
-Héctor González Garzón	3EFǫǮ
+Héctor González Garzón	3EFǫ
 Héctor González-Hernández	3cy
 Héctor González Valenzuela	3W
 Hector Gosset	3Eī
-Hector Gottfried Masius	3Wmǵ
+Hector Gottfried Masius	3Wm
 Héctor G. Palmer	3cy
 Héctor Gradassi	3EP
 Héctor Granado Gómez	3EFǦ
@@ -516,7 +516,7 @@ Héctor Hernández	1CEFKǫǬǮ
 Héctor Hernández Ezpitia	3EFǫǬ
 Héctor Hernández Marrero	3EFǛǦǮ
 Héctor Hernández Montecinos	3W
-Héctor Hernández Ortega	3EFǦǭ
+Héctor Hernández Ortega	3EFǦ
 Hèctor Hernández Vicens	3d
 Héctor Hernán Sánchez	3EF
 Hector Herremans	3Eī
@@ -526,7 +526,7 @@ Héctor Herrera Cajas	3ě
 Héctor Herrera Sobreyra	3EFǫǬ
 Hector Hetherington	3f
 Hector Heusghem	3EĬ
-Hector Hevel	3EFǩǯ
+Hector Hevel	3EFǩ
 Héctor Hoffens	3CEFǫ
 Hector Hogan	3Eī
 Héctor Holguín	3EF
@@ -536,7 +536,7 @@ Hector Horeau	3r
 Hector Hugo	1a
 Héctor Hugo Eugui	3CEFǨ
 Hector Hurst	3EP
-Héctor Hurtado	2EFĮǊǫǮ
+Héctor Hurtado	2EFĮǊǫ
 Hector Hyppolite	3p
 Hector Hyslop	3E
 Héctor Ibarra-Vidal	3cy
@@ -565,7 +565,7 @@ Héctor J. Díaz	1Wm
 Hector Jelf	3E
 Héctor Jesús Martínez|Héctor Martínez	1CEFĦǛ
 Héctor J. Gasca-Álvarez	3cy
-Hector Jiménez	1EFaǬǯ
+Hector Jiménez	1EFaǬ
 Héctor Joel Pérez	1CEFǫ
 Hector John Eastwood	3EF
 Héctor Jorge Cassé	3EFgĦ
@@ -588,7 +588,7 @@ Héctor Lastra	3W
 Hector Lavoe	2m
 Hector Lawson	3CEFǐ
 Hector Leboucq	3Ĕ
-Héctor Lechuga	3aǳ
+Héctor Lechuga	3a
 Hector Lemaire	3ps
 Hector Leonardo Marinaro	3CEFĦ
 Hector Lépine	3E
@@ -636,7 +636,7 @@ Hector Mahoney	3E
 Héctor Majul	3E
 Héctor Malamud	3a
 Hector Malot	2WĴ
-Héctor Mancilla	3CEFǫǮ
+Héctor Mancilla	3CEFǫ
 Héctor Manjarrez	3W
 Héctor Manrique	3Wa
 Héctor Manuel González	1CEFǫ
@@ -662,7 +662,7 @@ Héctor Mario Pucciarelli	3c
 Héctor Mario Sandoval	3EF
 Hector Martignon	3mĀĨ
 Hector Martin	1EĬ
-Héctor Martínez|David Martínez	1EFĦĮǘǫǭ
+Héctor Martínez|David Martínez	1EFĦĮǘǫ
 Héctor Martínez Arteche	3p
 Héctor Martínez Mendieta	3CEFǫ
 Héctor Martínez Torres	1EFǦ
@@ -708,8 +708,8 @@ Hector Monréal	3Wm
 Héctor Monsalve	3EĬ
 Hector Montalvo	3EFǬ
 Hector Mora	3EUW
-Héctor Morales	2EFaǫǬǭ
-Héctor Morán	3EFǨǯ
+Héctor Morales	2EFaǫǬ
+Héctor Morán	3EFǨ
 Héctor Moreira	3EFǫ
 Héctor Moreno	1EFǝǦǬ
 Hèctor Moret i Coso	3Wǵ
@@ -740,7 +740,7 @@ Héctor Nogués	3a
 Héctor Novick	3EK
 Héctor Numa Moraes	3mu
 Héctor Núñez	3CEFǠǨǮ
-Héctor Núñez Segovia	3CEFǫǮ
+Héctor Núñez Segovia	3CEFǫ
 Héctor Oaks	3Dm
 Hector Obalk	3d
 Héctor Ocampo	3mĨ
@@ -812,24 +812,24 @@ Hector Poullet	3W
 Hector Priem	3EF
 Héctor Prieto	3EF
 Héctor Prillwitz	3EF
-Héctor Puebla	3CEFǫǯ
+Héctor Puebla	3CEFǫ
 Héctor Pueblas	3EFĦǘ
 Héctor Pulido	3CEFǫǬǯ
 Héctor Pumarino Soto	3W
 Héctor Quesada	3E
 Hector Quine	3mu
-Héctor Quiñones	3EFǫǭ
+Héctor Quiñones	3EFǫ
 Héctor Quintana	3EĬ
 Héctor Quintanar	3hm
 Héctor Quintanilla	3EFaǫ
 Hector Quiroga Lorenzo	3cy
-Hector Raemaekers	3EFǭ
+Hector Raemaekers	3EF
 Héctor Ragni	3p
 Héctor Ramírez	1EUĮ
 Héctor Ramírez Infante	3EFǫ
 Héctor Ramón Sosa	3EFĦǘ
 Héctor Zelaya|Héctor Ramón Zelaya	3EFǫǯ
-Héctor Ramos	1EFǬǮ
+Héctor Ramos	1EFǬ
 Héctor Rangel	3EĬ
 Héctor Raúl Almanza	3W
 Héctor Raúl Rondán	3EĬ
@@ -850,15 +850,15 @@ Héctor Rivadavia Gómez	3EFǨ
 Héctor Rivera	3Ea
 Héctor Rivoira	3CEFĦ
 Hector Roa	3EĮ
-Héctor Robles	3CEFǫǭ
+Héctor Robles	3CEFǫ
 Héctor Robles León	3EFgǫǬ
 Héctor Rocha	3s
 Héctor Roco	3CEFǫ
-Héctor Rodas	3EFǠǦǭ
+Héctor Rodas	3EFǠǦ
 Héctor Rodríguez	1EFKĮǨ
 Héctor Rodríguez Gasca	3E
 Héctor Rodríguez Mestre	3E
-Héctor Rodríguez Peña	3CEFǨǭ
+Héctor Rodríguez Peña	3CEFǨ
 Hector Rodríguez-Rodríguez	3cy
 Hector Roessler	3c
 Héctor Roganti	3EFgĦ
@@ -886,9 +886,9 @@ Hector Salomon	3hm
 Héctor Salva	3CEFǨǮ
 Héctor Salvador	1Q
 Hector Sam	1EF
-Héctor Sanabria	3CEFĦǫǬǭ
+Héctor Sanabria	3CEFĦǫǬ
 Héctor Sánchez	1EFaĮ
-Héctor Sánchez Cabrera	3EFǦǭ
+Héctor Sánchez Cabrera	3EFǦ
 Héctor Sandarti	3a
 Héctor Sandoval	3EM
 Hector Santiago	1EWĮ
@@ -903,7 +903,7 @@ Héctor Schmucler	3f
 Hector Schnitzer	3EF
 Héctor Schönhauser	3EFǫ
 Hector Schuster	3E
-Héctor Scotta	3EFĦǉǘǮ
+Héctor Scotta	3EFĦǉǘ
 Héctor Segura	3EFǫ
 Hèctor Serra i Cubilles	3W
 Héctor Serrate	3Eī
@@ -912,7 +912,7 @@ Héctor Sgarbi	3ps
 Hector Shand	3EF
 Héctor Silva	1CEFġĦǨǮ
 Héctor Silveiro	3W
-Héctor Simón	1CEFǦǯ
+Héctor Simón	1CEFǦ
 Héctor Simosa Alarcón	3W
 Héctor Soberón	3a
 Héctor Socas-Navarro	3c
@@ -977,7 +977,7 @@ Héctor Valdivielso Sáez	3ė
 Héctor Valenzuela	3EKĬ
 Héctor Valenzuela Rivera	3EFǫǬ
 Héctor Valle	3EĮ
-Hector van Bouricius	3Wǵ
+Hector van Bouricius	3W
 Hector Van Rossem	3EĬ
 Héctor Varela	3Wm
 Héctor Vargas	3CEFĦ
@@ -993,7 +993,7 @@ Héctor Velázquez|Héctor Velázquez Moreno	2EUprĮ
 Héctor Velis-Meza	3W
 Héctor Venancio Narave	3cy
 Héctor Ventura	3E
-Héctor Verdés	3EFĥǦǭ
+Héctor Verdés	3EFĥǦ
 Héctor Vergara	3E
 Héctor Vidal	3EFĦ
 Héctor Vidal Hernández	3E
@@ -1018,12 +1018,12 @@ Héctor Xavier	1p
 Héctor Yánover	3W
 Héctor Yazalde	2CEFĦǮ
 Héctor Yupanqui|Martín Yupanqui	3EFgǫ
-Héctor Yuste	3EFǦǯ
+Héctor Yuste	3EFǦ
 Héctor Zagal	3f
 Hector Zambrano	3EFǫ
 Héctor Zaraspe	3n
 Héctor Zatarain	3E
-Hector Zazou	3mȀ
+Hector Zazou	3m
 Héctor Zelada	2EFgĦ
 Héctor Zeoli	3m
 Héctor Zepeda	3EĪ

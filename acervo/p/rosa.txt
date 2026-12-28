@@ -74,7 +74,7 @@ Rosabeth Moss Kanter	3Wěǽ
 Rosabetty Muñoz	3Wǵ
 Rosa Bielsa	3ET
 Rosa Bird	3Om
-Rosa Blasi	3OamǴǷ
+Rosa Blasi	3OamǷ
 Rosa Boladeras	3a
 Rosa Bonheur	2s
 Rosa Book	3Om
@@ -94,7 +94,7 @@ Rosa Brines i Sirerol	3d
 Rosa Brun	3p
 Rosa Bruno-Jofré	3ě
 Rosa Burschtein	3Om
-Rosa Bursztein	3Wadǳ
+Rosa Bursztein	3Wad
 Rosa Bustamante Montoro	3r
 Rosa Butler y Mendieta	3Wǵ
 Rosa Cabré i Monné	3W
@@ -130,7 +130,7 @@ Rosa Chacel	2Wǵ
 Rosa Chacha	3E
 Rosa Chacón Aumente	3cly
 Rosa Chávez	3Wa
-Rosa Chemical	3mǴ
+Rosa Chemical	3m
 Rosa C. Henderson	1cy
 Rosa Ciurana	3p
 Rosa Cobo Bedía	3Wě
@@ -180,7 +180,7 @@ Rosa Díaz Moles	3clt
 Rosa Dibbern	3a
 Rosa Diego Güemes	3W
 Rosa Díez	2W
-Rosa Diletta Rossi	3aǴ
+Rosa Diletta Rossi	3a
 Rosa do Canto	3a
 Rosa Donat	3clt
 Rosa Donner	3E
@@ -229,7 +229,7 @@ Rosa Fumetto	3am
 Rosa Fung Pineda	3c
 Rosa Furman	3a
 Rosa Gala	3EK
-Rosa Galcerán	3Wǵ
+Rosa Galcerán	3W
 Rosa Gàmiz	3a
 Rosa García	1EV
 Rosa García Ascot	3mĨ
@@ -284,7 +284,7 @@ Rosa Honkonen	3a
 Rosa Hooper	3p
 Rosa Hope	3p
 Rosa Howlett	3p
-Rosai	3ȁ
+Rosai	3Ǿ
 Rosaidi Robles	3Eī
 Rosa Ileana Boudet	3W
 Rosa Inés	3W
@@ -307,9 +307,9 @@ Rosa Junck	3Om
 Rosa Jung	1a
 Rosa Júnior	1ĳ
 Rosa Junkermann	3am
-Rosa Kafaji	3EFjǮ
+Rosa Kafaji	3EFj
 Rosa Karina	3m
-Rosa Kato	3aǴ
+Rosa Kato	3a
 Rosa Katz	3ě
 Rosa Kaufman	3mĨ
 Rosa Kaulitz-Niedeck	3W
@@ -335,7 +335,7 @@ Rosa Lanzlott	3a
 Rosa Lappi-Seppälä	3CEFj
 Rosa Laricchiuta	3m
 Rosa Lavín	3ě
-Rosalba	3ȍ
+Rosalba	3Ȋ
 Rosalba Agresta	3m
 Rosalba Archilletti	3m
 Rosalba Bolognini	3p
@@ -358,11 +358,11 @@ Rosalba Rolón	3a
 Rosalba Todaro	3ě
 Rosalba Vido	3ET
 Rosalba Villa	3EK
-Rosalbina	3ȍ
+Rosalbina	3Ȋ
 Rosalbino Santoro	3bp
 Rosal Colon	3a
 Rosalda Gilardi	3s
-Rosaldo	3ȅ
+Rosaldo	3Ȃ
 Rosa Lee	1cpy
 Rosalee Glass	3W
 Rosa Lee Guard	3W
@@ -380,7 +380,7 @@ Os Rosales	3m
 Rosa Lesser	3E
 Rosa Leveroni i Valls|Rosa Leveroni	3Wǵ
 Rosa Lewis	1Wao
-Rosalía	2ķȍȏ
+Rosalía	2ķȊȌ
 Rosalía Garrido|Rosalía	3amĒ
 Rosalía Abreu	3c
 Rosalía Aguilar-Medrano	3cy
@@ -394,7 +394,7 @@ Rosalia Chladek	3n
 Rosalía Dans	3Wapǵ
 Rosalía de Castro	2W
 Rosalia de Souza	3ĀĊ
-Rosalía Domínguez	3EFjǦǯ
+Rosalía Domínguez	3EFjǦ
 Rosalia Evelevna Ginsburg	3Ĕ
 Rosalía Fernández Rial	3Wǵ
 Rosalía Gómez Lasheras	3mĨ
@@ -434,7 +434,7 @@ Rosalía Vázquez	3E
 Rosalia von Ernest	3a
 Rosalia Wenger	3W
 Rosalide D'Hannetaire	3a
-Rosalie	33mpȏ
+Rosalie	33mpȌ
 Rosalie Abrams	3W
 Rosalie Allen	3m
 Rosalie Baguepeng Gangué|Rosalie Gangué	3Eī
@@ -448,7 +448,7 @@ Rosalie Brink	3EFjǩ
 Rosalie Carey	3W
 Rosalie Caroline Chichester	3p
 Rosalie Caron	3p
-Rosalie Chiang	3Waǵ
+Rosalie Chiang	3Wa
 Rosalie Craig	3a
 Rosalie Crutchley	3a
 Rosalie Cunningham	3m
@@ -461,7 +461,6 @@ Rosalie Drouot	3p
 Rosalie Dubois	3m
 Rosalie Duplant	3Om
 Rosalie Du Puget	3WĴ
-Rosalie Duthé	3Ǵ
 Rosalie Edge	3cly
 Rosalie Emslie	3p
 Rosalie Esser	3EK
@@ -514,7 +513,7 @@ Rosalie Richard de Cendrecourt	3W
 Rosalie Riesener	3p
 Rosalie Roos	3W
 Rosalie Roy	3a
-Rosalie Schlagheck	3aǴ
+Rosalie Schlagheck	3a
 Rosalie Schodel|Róza Schodel	3Om
 Rosalie Schoenflies	3W
 Rosalie Slaughter Morton	3Ĕ
@@ -548,12 +547,12 @@ Rosalín Ángeles	3EV
 Rosalina Riseu	3E
 Rosalina Santoro	3EFjǫǬ
 Rosalina Santos	3Eī
-Rósalind	3ȏ
-Rosalinda	3ȍȏ
+Rósalind	3Ȍ
+Rosalinda	3ȊȌ
 Rosalinda Bulnes	3s
 Rosalinda Cannavò	3amǴ
 Rosalinda Cauich Ramirez	3p
-Rosalinda Celentano	2amǴ
+Rosalinda Celentano	2am
 Rosalinda Contreras Theurel	3cl
 Rosalinda Galán	3a
 Rosalinda Galli	3a
@@ -577,7 +576,6 @@ Rosalind Barnett	3ě
 Rosalind Belben	3W
 Rosalind Bengelsdorf Browne	3p
 Rosalind Bennett	3a
-Rosalind Birnie Philip	3Ǵ
 Rosalind Blauer	3ě
 Rosalind Boyd	3E
 Rosalind Brett	3ENW
@@ -650,7 +648,7 @@ Rosalind Rosenberg	3ě
 Rosalind Ross	3EKad
 Rosalind Rowe	3E
 Rosalind Runcie	3amĨ
-Rosalind Russell	2WmǳǴǷ
+Rosalind Russell	2WmǷ
 Rosalind Shanks	3a
 Rosalind Singha Ang	3E
 Rosalind Speirs	3a
@@ -668,7 +666,7 @@ Rosaline Ufuoma Meurer	3a
 Rosaline Yee Hing Yeoh	3a
 Rosalin Kuiper	3E
 Rosa Linnala	3p
-Rosalino	3ȍ
+Rosalino	3Ȋ
 Rosalio Medrano	3E
 Rosa Lleida	3p
 Rosa Lloret Ortiz	3mu
@@ -708,7 +706,7 @@ Rosalyn Boulter	3a
 Rosalyn Bryant	3Eī
 Rosalyn Coleman Williams	3a
 Rosalyn Diprose	3f
-Rosalyn Drexler	3EWpǰ
+Rosalyn Drexler	3EWp
 Rosalyn Fairbank	3ET
 Rosalyn Gold-Onwude	3EK
 Rosalyn H. Marshall	3cly
@@ -741,7 +739,7 @@ Rosa Mara Borges da Silveira	3cly
 Rosa Marcé	3E
 Rosa Marga Rothe	3c
 Rosa Margesin	3cy
-Rosa Maria	1aȍ
+Rosa Maria	1aȊ
 Rosa María Alfonseca Arredondo|Rosa María Alfonseca	3p
 Rosamaría Álvarez Gil	3d
 Rosa María Andrés Rodríguez	3ET
@@ -791,7 +789,7 @@ Rosa María Morató|Rosa Morató	3Eī
 Rosa Maria Moreno	1a
 Rosa Maria Morett	3a
 Rosa Mariani	3Om
-Rosa Maria Noguer Carbonés	3Wǵ
+Rosa Maria Noguer Carbonés	3W
 Rosa María Ojeda	3Ǵ
 Rosa María O´Leary Franco	3cy
 Rosa María Oliart	3d
@@ -805,7 +803,7 @@ Rosamaría Roffiel	3Wǵ
 Rosa María Ros	3cly
 Rosa Maria Rubio	3cy
 Rosa-Maria Ryyti	3Ǵ
-Rosa Maria Sardà	2adǳ
+Rosa Maria Sardà	2ad
 Rosa Maria Serra Reixach	3W
 Rosa María Silva	1EN
 Rosa Maria Subirana i Torrent	3p
@@ -859,7 +857,6 @@ Rosamma Mathew	3cy
 Rosa M. Morris	1clt
 Rosa Mogliasso	3W
 Rosa Molina	3Eī
-Rosamond	3Ȋ
 Rosamond Carr	3Q
 Rosamond Young Chapin|Rosamond Chapin	3Om
 Rosamond du Jardin	3W
@@ -889,12 +886,12 @@ Rosa Moselli	3m
 Rosa Mota	2Eī
 Rosa Muchnik de Lederkremer	3cl
 Rosa Mulholland	3W
-Rosamunda	3ȏ
+Rosamunda	3Ȍ
 Rosamund Bartlett	3W
 Rosamund Bradbury	3ES
 Rosamund Collmann|Rosamund Colman	3ETĭ
 Rosamund Dashwood	3Eī
-Rosamunde	3ȏ
+Rosamunde	3Ȍ
 Rosamund Edith Nesbit Bland	3W
 Rosamund Else-Mitchell	3W
 Rosamunde Pilcher	2W
@@ -917,7 +914,7 @@ Rosamund Sutherland	3clt
 Rosamund Vallings	3Ĕ
 Rosa-Mystique Jones	3Eī
 Rosana Antolí	3s
-Rosana Arbelo	3mȀ
+Rosana Arbelo	3m
 Rosana Auqué	3p
 Rosana Cade	3a
 Rosana Conrado Lopes	3ckly
@@ -984,7 +981,7 @@ Rosane Svartman	3d
 Rosa Neuwirth	3s
 Rosa Newman-Walinsky	3Ws
 Rosa Newmarch	3W
-Rosangela	3ȍ
+Rosangela	3Ȋ
 Rosangela Abreu Crespo	3m
 Rosángela Balbó	3a
 Rosângela Berman Bieler	3Ĳ
@@ -1018,7 +1015,7 @@ Rosa Nissán	3W
 Rosanjin	3ops
 Rosan Kujur	3E
 Roşan Lezgîn	3W
-Rosanna	3Ȋȍȏ
+Rosanna	3ȇȊȌ
 Rosanna Armani|Rossana Armani	3a
 Rosanna Arquette	1d
 Rosanna Azzola	3EFjǤ
@@ -1060,7 +1057,7 @@ Rosanna Munerotto	3Eī
 Rosanna Munter	3am
 Rosanna Pagano	3E
 Rosanna Pansino	3a
-Rosanna Raymond	3Wǵ
+Rosanna Raymond	3W
 Rosanna Rocci	3m
 Rosanna Roces	3a
 Rosanna Rodríguez	3cy
@@ -1072,13 +1069,13 @@ Rosanna Tavarez	3m
 Rosanna Tomiuk	3E
 Rosanna Vergnano	3EK
 Rosanna Viegas	3İ
-Rosanna Walls	3adǴ
+Rosanna Walls	3ad
 Rosanna Warren	3Wǵ
 Rosanna Yanni	3a
 Rosanna Yuen-Yan Chan	3cl
 Rosanna Zambon	3m
 Rosanna Zanetti	3aǴ
-Rosanne	3ȏ
+Rosanne	3Ȍ
 Rosanne Cash	2mĒ
 Rosanne Corneille	3Eī
 Rosanne Deboef	3ES
@@ -1091,7 +1088,7 @@ Rosanne Kohake	3W
 Rosanne Laflamme	3Eī
 Rosanne Lui	3am
 Rosanne Mathot	3W
-Rosanne Mulholland	3İǴ
+Rosanne Mulholland	3İ
 Rosanne Pel	3d
 Rosanne Philippens	3m
 Rosanne Sorrentino	3a
@@ -1102,7 +1099,7 @@ Rosa Nocturna	3m
 Rosa Nordenskjöld	3p
 Rosa Nouchette Cairy|Rosa Nouchette Carey	3W
 Rosa Novell	3a
-Rósant	3ȏ
+Rósant	3Ȍ
 Rosa Obradors i Rovira	3W
 Rosa Økland	3W
 Rosa Olga Sansom	3Wcly
@@ -1111,7 +1108,6 @@ Rosa Oliva	3W
 Rosa Olivares	3W
 Rosa Oliveira	1W
 Rosa Orellana	3clt
-Rosa Oteiza	3Ǵ
 Rosa Otermín	3EFjǦ
 Rosa Otto-Martineck	3a
 Rosa Otxandiano	3Eī
@@ -1148,7 +1144,7 @@ Rosa Prata	3ĳ
 Rosa Puig i Llonch	3m
 Rosa Pulkkinen	3a
 Rosa Quelopana	3EK
-Rósar	3ȏ
+Rósar	3Ȍ
 Rosa Rabbani	3W
 Rosa Raisa	3Oam
 Rosara Joseph	3EĬ
@@ -1178,10 +1174,10 @@ M. Rosaria Piomelli|Rosaria Piomelli	3r
 Rosaria Yusfin Pungkasari	3E
 Rosa Ribas|Rosa Ribas Moliné	3W
 Rosa Riera	3p
-Rosarietta	3ȍ
+Rosarietta	3Ȋ
 Rosa Rikardsson	3m
 Rosa Rimoch	3Om
-Rosarina	3ȍ
+Rosarina	3Ȋ
 Rosario Agrillo	3ES
 Rosario Aguilar	3W
 Rosario Aguirre	3Wě
@@ -1196,7 +1192,7 @@ Rosario Areces González	3p
 Rosario Artola	3Wm
 Rosario Assunto	3f
 Rosario Bagnasco	3s
-Rosario Balmaceda	3EFjǫǮ
+Rosario Balmaceda	3EFjǫ
 Rosario Barroso Moguel	3Ĕ
 Rosario Bentivegna	3WĔ
 Rosario Beyhaut	3cly
@@ -1272,7 +1268,7 @@ Rosario Guajardo	3p
 Rosario Guerrero	3an
 Rosario Guillermo	3s
 Rosario Gutiérrez	3a
-Rosario Harriott	3EFǭ
+Rosario Harriott	3EF
 Rosario Hueicha	3m
 Rosario Iglesias	3E
 Rosario Italia	3E
@@ -1319,7 +1315,7 @@ Rosario Orrego	3Wǵ
 Rosario Ortega	3m
 Rosario Oyhanarte	3W
 Rosario Palazzolo	3a
-Rosario Palić	3Wǵ
+Rosario Palić	3W
 Rosario Pardo	3Wadǳ
 Rosario Parmegiani	3E
 Rosario Pecoraro	3E
@@ -1341,7 +1337,7 @@ Rosario Regueira Cereijo	3W
 Rosario Rico Toro	3Ǵ
 Rosario Rivellino	3CEFǝǤ
 Rosario Rivera Rubite	3cly
-Rosario Rodrigues	3Wmǳ
+Rosario Rodrigues	3Wm
 Rosario Rodríguez	3EĬĮ
 Rosario Rojas	3EK
 Rosario Román Pérez	3W
@@ -1404,7 +1400,7 @@ Rosa Rossi	3Wcl
 Rosarte	3m
 Rosa Rusanen	3a
 Rosa Ruvinetti Bon	3Om
-Rosa Rymbajewa|Roza Rymbayeva	2amĀǴ
+Rosa Rymbajewa|Roza Rymbayeva	2amĀ
 Rosa Sabater	3mĨ
 Rosa Salazar	2a
 Rosa Salazar Arenas	3Wa
@@ -1462,14 +1458,14 @@ Rosa Taikon	2a
 Rosa Talavera	3Eī
 Rosa Tapia Vidal	3E
 Rosa Tavarez	3p
-Rosatello	3ȁ
+Rosatello	3Ǿ
 Rosa Tenorio	3E
 Rosa Teruzzi	3W
 Rosa Tharrats Oliva	3a
 Rosa Thormeyer	3a
-Rosati	3ȁ
+Rosati	3Ǿ
 Rosa Tillman	3a
-Rosato	3ȁ
+Rosato	3Ǿ
 Rosa Törmänen	3EĬ
 Rosato Rosati	3prs
 Rosa Torras	3ET
@@ -1481,7 +1477,7 @@ Rosa Trier	3r
 Rosa Tschudi	3o
 Rosa Tundis	3cly
 Rosa Turich	3a
-Rosaura	3ȍ
+Rosaura	3Ȋ
 Rosaura Álvarez	3Wp
 Rosaura Andazabal|Rosaura Andazábal Cayllahua	3ě
 Rosaura Andreu	3a
@@ -1542,7 +1538,6 @@ Rosa Yeghiazaryan	3WĴ
 Rosa Yehézkel Gabay	3W
 Rosa Yolanda Villavicencio	3ě
 Rosa Zacharie	3ad
-Rosa Zafferani	3Ǻ
 Rosa Zagnoni Marinoni	3W
 Rosa Zant	3a
 Rosa Zaragoza Lluch	3m

@@ -31,7 +31,7 @@ Muhamad Ihsan Abdel Quddous	3W
 Muhamad Ikromov	3E
 Muhamad Iqbal	3E
 Muhamad Johari bin Zainal Abidin	3mu
-Muhamad Kaironnisam Sahabudin Hussain	3EFǬǭ
+Muhamad Kaironnisam Sahabudin Hussain	3EFǬ
 Muhamad Khalid Jamlus	3EFǬ
 Muhamad Khurshid Daquqlu	3c
 Muhamad Musa	3W
@@ -67,7 +67,7 @@ Muhamed Bekir Kalajdžić	3W
 Muhamed Bešić	2EFǣǯ
 Muhamed Buljubašić	3EF
 Muhamed Chahal	3E
-Muhamed Demiri	3EFǯ
+Muhamed Demiri	3EF
 Muhamed Džakmić	3CEFǬ
 Muhamed Enveri Kadić	3W
 Muhamed Filipović	3Wfě
@@ -89,7 +89,7 @@ Muhamed Kërveshi	3W
 Muhamed Kesra	3EFǪ
 Muhamed Kizito	3EU
 Muhamed Kondžić	3W
-Muhamed Konjić	3EFǭ
+Muhamed Konjić	3EF
 Muhamed Kreševljaković	3ě
 Muhamed Kurt	3a
 Muhamed Mašić	3W
@@ -110,16 +110,16 @@ Muhamed Preljević	3CEF
 Muhamed Šahinović	3EF
 Muhamed Seferi	3EF
 Muhamed Skejo Prozorac	3f
-Muhamed Subašić	3EFǭ
+Muhamed Subašić	3EF
 Muhamed Tači	3EK
-Muhamed Tijani	3EFǪǮ
+Muhamed Tijani	3EFǪ
 Muhamed Toromanović	3E
 Muhamed Trnka	3m
 Muhamed Useini	3EF
 Muhamed Zulfić	3E
 Muhamet Abazi	3Eī
 Muhamet Çangeli	3Eī
-Muhamet Dibra	3EFǭ
+Muhamet Dibra	3EF
 Muhamet Ghopur	3EFǬ
 Muhamet Hyseni	3EF
 Muhamet Kërpaçi	3p
@@ -177,7 +177,7 @@ Muhammad Abdurrahman	3EĬ
 Muhammad Abdurrahman Wahyu	3E
 Muhammad Abdur Rashid Siddiqui	3W
 Muhammad Abu al-Chajr	3E
-Muhammad Abu Khubzah	3Wěǵ
+Muhammad Abu Khubzah	3Wě
 Muhammad Abu Laylah	3W
 Muḥammad Abū Mayzar	3W
 Muḥammad Abū Mūsá	3W
@@ -188,14 +188,13 @@ Muhammad ad-Dawla	3W
 Muhammad Adel Al-Ajmi	3W
 Muhammad Adhiyat	3a
 Muḥammad Adīb al-Jādir	3W
-Muhammad Adil	3EFǯ
+Muhammad Adil	3EF
 Muhammad Adil Khan	3W
 Muhammad Adnan Hameed	3e
 Muhammad Adnan Jahangeer	3Eī
 Muhammad Adnan Qitaz	3W
 Muḥammad Adnan Salim	3W
 Muhammad Adri Prakarsa	3m
-Muhammad Afaq Khan	3ǲ
 Muhammad Afi Aminuddin	3EF
 Muhammad Afif	3W
 Muhammad Afifi Matar	3Wǵ
@@ -218,7 +217,7 @@ Muhammad Ahmad Farghali	3E
 Muhammad Ahmad Hussein al-Farsi	3W
 Muhammad Ahmad Isma’il	3E
 Muhammad Ahmad Khalafallah	3W
-Muhammad Ahmad Mahgoub	3Wǵ
+Muhammad Ahmad Mahgoub	3W
 Muḥammad Aḥmad Mashshaṭ	3W
 Muhammad Ahmad Osmani	3W
 Muhammad Ahmad Pratapgarhi	3W
@@ -291,7 +290,7 @@ Muhammad Ali al-Ya'qoubi	3W
 Muhammad Ali Astarabadi	3cǼ
 Muhammad Ali Azad Kabuli	3W
 Muhammadali Azizboev	3EFǬ
-Muhammad Ali Ba'alawi	3Wǵ
+Muhammad Ali Ba'alawi	3W
 Muhammad Ali Chamseddine	3Wǵ
 Muhammad al-Idrisi	1Wcyě
 Muhammad Alif Fauzi	3cy
@@ -320,7 +319,7 @@ Muhammad Ali Siddiqui	3f
 Muhammad Ali Syed Hussein	3cy
 Muhammad al-Izzu	3c
 Muhammad al-Jabilly	3W
-Muhammad al-Jazuli	3Wǹ
+Muhammad al-Jazuli	3W
 Muhammad al-Jilwah	3W
 Muhammad al-Jisr	3W
 Muhammad al-Kabandschi	3m
@@ -329,13 +328,13 @@ Muḥammad al-Khiḍr Ḥusayn	3W
 Muhammad al-Khouli	3ĝ
 Muhammad al-Khushani	3Wě
 Muhammad al-Maghili	3W
-Muhammad Al Maghrabi	3EFǪǭ
+Muhammad Al Maghrabi	3EFǪ
 Muhammad al-Maghut	3Wǵ
 Muhammad al-Mahawili	3W
 Muḥammad al-Mahdī Majdhūb	3Wǵ
 Muhammad Al-Mansoor Al-Shaqha'	3W
 Muḥammad almubārak	3W
-Muḥammad Amīn ibn Faḍl Allāh Muḥibbī|Muhammad al-Muhibbi	3Wěǵ
+Muḥammad Amīn ibn Faḍl Allāh Muḥibbī|Muhammad al-Muhibbi	3Wě
 Muḥammad al-Muḫtar Wuld-Abbāh	3Wc
 Muhammad al-Mukhtar al-Shinqiti	3W
 Muhammad al-Munawi	3ě
@@ -366,10 +365,10 @@ Muhammad Al-Sunni Dafallah	3W
 Muḥammad altihāmy	3Wǵ
 Muhammad Alvha Rizy	3EFǬ
 Muhammad al-Ward	3E
-Muhammad al Warraq	3Wǵ
+Muhammad al Warraq	3W
 Muhammad Alwi Dahlan	3W
 Muhammad Alwi Slamat	3EF
-Muhammad al-Yaqoubi	3Wǵ
+Muhammad al-Yaqoubi	3W
 Muhammad al-Zurqani	3W
 Muhammad Aman al-Jami|Muḥammad ibn Amān al-Jāmī	3W
 Muhammad Ameen	3W
@@ -492,7 +491,7 @@ Muhammad Bilal	3EF
 Muhammad Bilal Ghauri	3W
 Muhammad Bilal Khan	3W
 Muhammad bin Ahmad Al-Dayruti	3W
-Muhammad bin Dawud al-Zahiri	3Wǵ
+Muhammad bin Dawud al-Zahiri	3W
 Muhammad bin Fadlallah al-Sarawi	3Wǵ
 Muhammad bin Hasan al-Baghdadi	3W
 Muhammad Bin Husayn al-Sulami|Muḥammad Ibn-al-Ḥusain as-Sulamī	3W
@@ -535,7 +534,7 @@ Muhammad El-Seyagy|Mohamed El-Seyagy	3EFǪ
 Muhammad Enamul Haq	3W
 Muhammad Enam-Ul Haque	3W
 Muhammad Erry Hidayat	3E
-Muhammad Essa	3CEFǮ
+Muhammad Essa	3CEF
 Muhammad Fachroni	3am
 Muhammad Fadhel al-Jamali	3W
 Muhammad Fadhil Mohd Zonis	3EĬ
@@ -586,8 +585,8 @@ Muḥammad Ghānim Rumayḥī	3W
 Muhammad Ghareeb Joodah	3W
 Muhammad Ghaus|Muhammad Ghawth	3W
 Muhammad Ghous	3E
-Muhammad Ghous Pasha	3aǴ
-Muhammad Ghufran	3Wǵ
+Muhammad Ghous Pasha	3a
+Muhammad Ghufran	3W
 Muhammad Ghunaymi Hilal	3W
 Muhammad Gul	3E
 Muhammad Gulzar	3E
@@ -662,7 +661,7 @@ Muhammad Hazmirul bin Hasrul	3m
 Muhammad Hejazi al-Waeiz	3W
 Muhammad Herlangga	3E
 Muhammad Hidayat	3EFǬ
-Ḥifnī Nāṣif|Muḥammad Ḥifnī Nāṣif	3Wǵ
+Ḥifnī Nāṣif|Muḥammad Ḥifnī Nāṣif	3W
 Muhammad Hikam	3c
 Muhammad Hirz al-Din	3W
 Muhammad Hizlee Abdul Rais	3E
@@ -674,8 +673,7 @@ Muḥammad Ḥusayn Āl Yāsīn	3W
 Muhammad-Husayn Ayrom	3ĝ
 Muhammad Husayn Haykal	2Wǵ
 Muhammad Husayn Kashif al-Ghita'	3Wǵ
-Muhammad Husayn Tabatabai|Muhammad Husayn Tabatabaei	2Wfǵǽ
-Muhammad Husein	3ǲ
+Muhammad Husayn Tabatabai|Muhammad Husayn Tabatabaei	2Wfǽ
 Muhammad Hussain	3EĮ
 Muhammad Hussain Nelvi	3W
 Muhammad Hussein al-Jibawi	3W
@@ -686,9 +684,9 @@ Muhammad Hussein al-Zayn	3W
 Muhammadi	3pǼ
 Muhammad I ar-Rashid	3m
 Muhammad ibn Abd al-Aziz al-Dabbagh	3Wǵ
-Muhammad ibn Abd al-Jabbar al-Utbi|Abu Nasr al-Utbi	3Wěǵ
+Muhammad ibn Abd al-Jabbar al-Utbi	3Wě
 Maomé ibne Abdalá Asjai|Muhammad ibn Abd Allah al-Ashja'i	3ĝ
-Maomé ibne Abdalá ibne Tair|Muhammad ibn Abdallah ibn Tahir	3Wǵ
+Maomé ibne Abdalá ibne Tair|Muhammad ibn Abdallah ibn Tahir	3W
 Muhammad ibn Abd al-Qadir al-Miqati	3W
 Muhammad ibn Abd al-Rahman al-Afaliqi	3Wc
 Muhammad ibn Abd al-Wahhab	1W
@@ -701,7 +699,7 @@ Muḥammad ibn Abī Bakr al-barrī	3W
 Muhammad ibn Abi Bakr al‐Farisi	3ct
 Muhammad ibn Abi Bakr al-Shilli	3W
 Muhammad ibn Abi Bakr Al-Witry	3W
-Muḥammad ibn Abī Bakr Damāmīnī	3Wǵ
+Muḥammad ibn Abī Bakr Damāmīnī	3W
 Muhammad ibn Adib al-Jaji	3W
 Muḥammad ibn Aḥmad Abīwardī|Al-Abiwardi	3Wěǵ
 Muhammad ibn Ahmad al-Aqili	3ě
@@ -724,8 +722,8 @@ Muhammad ibn Ali al-Jaljuli	3W
 Muhammad ibn Ali at-Tahanawi	3W
 Muhammad ibn Ali Rawandi	3Wěǵ
 Muhammad ibn al-Qasim al-Badisi	3Wc
-Muhammad ibn al-Sari ibn al-Sarraj	3Wmǵ
-Muhammad ibn al-Zayyat	3Wǵ
+Muhammad ibn al-Sari ibn al-Sarraj	3Wm
+Muhammad ibn al-Zayyat	3W
 Muhammad ibn Amr ibn al-'As	3W
 Muhammad ibn Aslam Al-Ghafiqi	3cyĔ
 Muhammad ibn Aybak ibn 'Abdallah	3p
@@ -752,17 +750,15 @@ Muhammad ibn Ibrahim al-Sahuli	3W
 Muhammad ibn Ibrahim ibn Yahya Watwat	3Wcy
 Muḥammad ibn Imarah	3W
 Muhammad ibn Isa Al Haydar	3W
-Albucari|Muḥammad ibn Ismā‘īl al-Bukhārī	1Wěǵ
-Muhammad ibn Ismail al-San'ani	3Wěǵ
+Muhammad ibn Ismail al-San'ani	3Wě
 Muhammad ibn Iyas	3ě
 Muhammad ibn Izz ad-Din al-Hariri	3W
 Muḥammad ibn Jābir	3W
-Atabari|Muhammad ibn Jarir al-Tabari	1Wfěǵ
 Muhammad ibn Khalid al-Marwarrudhi	3c
 Muḥammad ibn Khalīl Ibn Ghalbūn	3Wě
 Muḥammad ibn Khalīl Qabāqibī	3c
 Muhammad ibn Mahdi al-Qazwini	3W
-Muhammad ibn Mahmud al-Amuli|Muhammad ibn Mahmud Amuli	3WctĔǵǼ
+Muhammad ibn Mahmud al-Amuli|Muhammad ibn Mahmud Amuli	3WctĔǼ
 Muhammad ibn Maqan Al-Uqayli	3W
 Muḥammad Ibn-Muḥammad Abū-Šuhba	3W
 Muḥammad ibn Muḥammad Amīr al-Kabīr	3c
@@ -811,7 +807,7 @@ Muhammad Ibrahim Ilyas	3W
 Muhammad Ibrahim Joyo	3Wf
 Muhammad Ibrahim Kajda	3Eī
 Muhammad Ibrahim Raza Khan|Ibrahim Raza Khan	3W
-Muhammad Ibrahim Siddiqui	3Wǵ
+Muhammad Ibrahim Siddiqui	3W
 Muhammad Idrees	3CEFcy
 Muhammad Idrees Sr.	3EF
 Muhammad Idris Kandhlawi	3W
@@ -845,7 +841,7 @@ Muhammad Irshad	3EF
 Muhammad Irsyad Basir	3am
 Muhammad Isa Ahmad	3EN
 Muhammad Isa al-Hourani	3W
-Muhammad Is'af al-Nashashibi	3Wǵ
+Muhammad Is'af al-Nashashibi	3W
 Muḥammad Isfizārī	3ě
 Muhammad Ishaq	3Wě
 Muḥammad Isḥāq Bhaṭṭī	3Wě
@@ -970,7 +966,7 @@ Muhammad Mahmood Abubakar	3cy
 Muhammad Mahmoud Al-Zubairi|Muhammed Mahmud al-Zubayri	3Wǵ
 Muhammad Mahmud Abbas	3E
 Muḥammad Maḥmūd al-Bishtāwī	3W
-Muḥammad Maḥmūd al-Ṣawwāf	3Wǹ
+Muḥammad Maḥmūd al-Ṣawwāf	3W
 Muhammad Mahmud asz-Szarkawi	3E
 Muḥammad Maḥmūd Khalīl	3W
 Muhammad Mahmud Sayyad	3W
@@ -1020,7 +1016,7 @@ Muḥammad Muhib Jabr	3W
 Muhammad Muhsin Lahajji	3W
 Muḥammad Mukhtār Bāshā al-Miṣrī	3Wct
 Muhammad Mukrim Binmansur	3E
-Muhammad Munawwar Mirza	3Wǵ
+Muhammad Munawwar Mirza	3W
 Muhammad Mundhir Lutfi	3W
 Muḥammad Mu’nes Awadh	3ě
 Muhammad Munib al-Ja'fari	3W
@@ -1112,7 +1108,7 @@ Muhammad Qasim Al-Kasti	3W
 Muhammad Qasim Ghazi Mazandarani	3W
 Muhammad Qasim Nanautawi	3W
 Muhammad Qudrat-i-Khuda	3Wc
-Muhammad Quli Qutb Shah	2WǵǼ
+Muhammad Quli Qutb Shah	2WǼ
 Muhammad Quli Salim Tehrani	3Wǵ
 Mukhammedkul Narzikulovich Narzikulov|Muhammadqul Narziqulov	3cy
 Muhammad Qutb	3W
@@ -1133,7 +1129,7 @@ Muhammad Rafique	3ct
 Muhammad Rafique Khan	3cy
 Muhammad Rafi Tabatabai Tabrizi	3W
 Muhammad Rafi Usmani	3W
-Muhammad Rafli	3EFǮ
+Muhammad Rafli	3EF
 Muhammad Ragil	3EFǬ
 Muhammad Rahim Bahadur Khan II	3Wǵ
 Muhammad Rahim Khan	3cy
@@ -1228,7 +1224,7 @@ Muhammad Saeed Sayf	3W
 Muhammad Safa Bey	3W
 Muhammad Safdar	3EUĝ
 Muḥammad Ṣafdar Mīr	3W
-Muhammad Safuwan Baharudin	3EFǬǭ
+Muhammad Safuwan Baharudin	3EFǬ
 Muhammad Safwan Jahri	3m
 Muhammad Sahlouli	3EF
 Muhammad Sa'id al-Amudi	3W
@@ -1239,7 +1235,7 @@ Muhammad Sa'id al-Iskafi	3W
 Muhammad Sa'id al-Muslimawi	3W
 Muhammad Sa'id al-Qaddal	3Wě
 Muhammad Sa'id al-Sakkar	3Wǵ
-Muhammad Sa'id al-Suwaidi	3Wǵ
+Muhammad Sa'id al-Suwaidi	3W
 Muhammad Saiful Saifuddin	3Eī
 Muhammad Sajid Ahmad	3Eī
 Muhammad Sajid Khujnawari	3W
@@ -1252,9 +1248,9 @@ Muhammad Salam Jami'an	3W
 Muhammad Saleem	2EFcy
 Muhammad Saleem Awan	3EF
 Muhammad Saleem Shoosha	3W
-Muhammad Saleh	3Wǵ
+Muhammad Saleh	3W
 Muhammad Saleh Al-Jaberi|Mohamed Salah El Jebri	3W
-Muhammad Saleh Kamboh	3Wǵ
+Muhammad Saleh Kamboh	3W
 Muhammad Saleh Shamsa	3W
 Muhammad Salem Al-Agouz	3mĀ
 Muhammad Salih	3Eě
@@ -1273,7 +1269,7 @@ Muhammad Salim Qassab Hassan	3W
 Muhammad Salim Wild Adud	3W
 Muhammad Salman	3E
 Muhammad Salman Mansoorpuri	3W
-Muhammad Samad	3Wǵ
+Muhammad Samad	3W
 Muhammad Samir al-Labadi	3W
 Muhammad Šams-ed-Din Širazi	3W
 Sanusi|Muhammad Sanusi	3EĬ
@@ -1288,7 +1284,7 @@ Muḥammad Sayyid Aḥmad	3W
 Muḥammad Sayyid Aḥmad Musayyar	3W
 Muhammad Sayyid Tantawy|Muhammad Sayyid Tantawi	2W
 Muhammad Sejahtera Dwi Putra	3E
-Muhammad Shaban	3EFǪǮ
+Muhammad Shaban	3EFǪ
 Muhammad Shachar|Mohamad shaker	3EF
 Muhammad Shafeeq Chughtai	3m
 Muhammad Shafi	2EĔīĬ
@@ -1321,19 +1317,19 @@ Muhammad Sharif Ibn Muhammad Naqiy	3cě
 Muhammad Sharif Khan	3cy
 Muhammad Sharif Salim	3W
 Muhammad Sharif Tahir	3E
-Maomé Xaibani|Muhammad Shaybani	2WǵǼ
+Maomé Xaibani|Muhammad Shaybani	2WǼ
 Muhammad Shayth al-Jomard	3W
 Muhammad Shehata	3EF
 Mohammed Shia' Al Sudani|Muhammad Shia' al-Sudani	2Ǻ
-Muhammad Shibli Nomani	2Wfěǵǽ
+Muhammad Shibli Nomani	2Wfěǽ
 Muhammad Shirin Maghribi	3WǵǼ
 Muhammad Shobran	3EFǬ
 Muhammad Shohibul Fikri	3E
-Muhammad Shukor Adan	3EFǬǯ
+Muhammad Shukor Adan	3EFǬ
 Muhammad Shyamierul Razmee Jasmi	3EF
 Muhammad Siddik	3E
 Muhammad Siddiq	3EF
-Muhammad-Siddiq Hayrat	3Wǵ
+Muhammad-Siddiq Hayrat	3W
 Muhammad Siddique	3Eī
 Muhammad Siddique Musafir	3W
 Muhammad Sidik Edward	3a
@@ -1388,7 +1384,7 @@ Muhammad Tanveer	3E
 Muhammad Taqi|Muhammad Taqi Aljaafari Bin Jahari	3EFǬ
 Muhammad Taqi Amini	3W
 Muḥammad Taqī Faqīh	3W
-Muhammad Taqi Usmani	2Wǵ
+Muhammad Taqi Usmani	2W
 Muhammad Taqi Zayn al-Din	3W
 Muhammad Taqi Zehtabi	3W
 Muhammad Tarek	3EF
@@ -1416,7 +1412,7 @@ Muhammad Tulaimat	3p
 Muhammad Tulba	3E
 Muḥammad Tūnjī	3W
 Muhammad Ubajd	3Eī
-Muhammed Bello|Muhammadu Bello	3Wěǵ
+Muhammed Bello|Muhammadu Bello	3Wě
 Muhammadu Bello Kagara	3W
 Muhammadu Buhari	1ǽ
 Muhammadu Faal	3EF
@@ -1431,7 +1427,7 @@ Muhammad Umar	3E
 Muhammad Umar Bahah	3W
 Muhammad Umar Bhutta	3E
 Muhammad Umar Hayat|Muhammad Umer Hayat	3EF
-Muhammad Umar Khan	3Wǵ
+Muhammad Umar Khan	3W
 Muhammad Umar Memon	3W
 Muhammad Umar Othman	3W
 Muhammad Umer	3EF
@@ -1442,7 +1438,6 @@ Muhammad Usman Diplai	3W
 Muhammad Uthman Jalal	3Wǵ
 Muhammad Uvais	3EFǬ
 Muhammad Uzair Shams	3Wf
-Muhammad V de Kelantan|Muhammad V of Kelantan	2Ǻ
 Muḥammad Wad al-Raḍī	3W
 Muhammad Wafai	3Wǵ
 Muhammad Wafiq	3E
@@ -1462,7 +1457,7 @@ Muhammad Yahya Rasool Nagari	3m
 Muhammad Yameen Qasmi	3Wm
 Muhammad Yamin	2Wěǵ
 Muhammad Yaqub	3EFī
-Muhammad Yaqub Nanautawi	3Wǵ
+Muhammad Yaqub Nanautawi	3W
 Muhammad Yar Khuhawar	3c
 Muhammad Yasin Al-Fadani	3W
 Muhammad Yasir	3EFgīǬ
@@ -1527,7 +1522,6 @@ Muhammad Zulhisyam	3EF
 Muhamma Ramanan	3W
 Muhammas Aliyansya	3E
 Muhammat Mamah	3EF
-Muhammed	3Ȋ
 Muhammed Abdullah Draz	3W
 Muhammed Abdulrahman	3EFǪ
 Muhammed Abul Manzur|Mohammad Abdul Monjur	3ĝ
@@ -1545,7 +1539,7 @@ Muhammed al-Baydhaq	3Wě
 Muhammed al-Hirrawi	3W
 Muhammed Ali Atam	3EF
 Muhammed Ali Bedir	3E
-Muhammed Ali Doğan	3EFǣǯ
+Muhammed Ali Doğan	3EFǣ
 Muhammed Ali Karataş	3E
 Muhammed Ali Kurt	3E
 Muhammed Ali Shah	3a
@@ -1557,7 +1551,7 @@ Muhammed Anasız	3E
 Muhammed Anees Yahiya	3Eī
 Muhammed Aydın	3EU
 Muhammed Azam Didamari	3Wě
-Muhammed Badamosi	3EFǪǮ
+Muhammed Badamosi	3EFǪ
 Muhammed Bah	3EFǪ
 Muhammed Balcılar	3EF
 Muhammed Barutcu	3EF
@@ -1573,19 +1567,19 @@ Muhammed Burak Taşdemir	3EF
 Muhammed Burhan	3Eī
 Muhammed Çalhanoğlu	3EFǣ
 Muhammed Cangören	3a
-Muhammed-Cham Saracevic|Muhammed Cham	3EFǯ
+Muhammed-Cham Saracevic|Muhammed Cham	3EF
 Muhammed Choo	3EFǪ
 Muhammed Conteh	3EFǪ
 Muhammed Dahmani	3E
 Muhammed Damar	3EFǣ
-Muhammed Demirci	3EFǯ
+Muhammed Demirci	3EF
 Muhammed Demirel	3E
 Muhammed Dodou Jatta	3E
 Muhammed Emel	3EF
 Muhammed Emin Bakan	3EF
 Muhammed Emin Burun	3E
 Muhammed Emin Ergin	3EF
-Muhammed Emin Sarıkaya	3EFǯ
+Muhammed Emin Sarıkaya	3EF
 Muhammed Emin Yavaş	3EF
 Muhammed Emin Yıldız	3E
 Muhammed Emin Zeki Bey	3Wě
@@ -1598,7 +1592,7 @@ Muhammed eş-Şehrani	3EFǬ
 Muhammed Faris|Muhammed Faris Al-Aqidi	2ĕĝ
 Muhammed Fuad Abdülbaki	3W
 Muhammed Furkan Özbek	3E
-Muhammed Gümüşkaya	3EFǯ
+Muhammed Gümüşkaya	3EF
 Muhammed Güneri	3E
 Muhammed Gwady	3WĔě
 Muhammed Ozmuş|Muhammed Halit Ozmuş	3Eǰ
@@ -1613,9 +1607,9 @@ Muhammed Hussain Haitham	3W
 Muhammed Hu Zhenhua	3ě
 Muhammed İbn Arrak	3W
 Muhammed Ikram	3EF
-Muhammed Ildiz	3EFǯ
+Muhammed Ildiz	3EF
 Muhammed İlkhan	3E
-Mühammedjan Seralin	3Wǵ
+Mühammedjan Seralin	3W
 Muhammed Jefte C. Arshed	3cy
 Muhammed Karagül	3E
 Muhammed Kaya	3EV
@@ -1626,7 +1620,7 @@ Muhammed Manga	3E
 Muhammed Mansooruddin	3W
 Muhammed Mayet	3E
 Maomé Madi Senussi|Muhammed Mehdi Senusi	3W
-Muhammed Mert	3EFǯ
+Muhammed Mert	3EF
 Muhammed Metha	3Wmǵ
 Muhammed Muadin Zykanow	3ě
 Muhammed Münir Güngen	3E
@@ -1642,7 +1636,7 @@ Muhammed Rashid	3EF
 Muhammed Rıza Altıntaş	3EFg
 Muhammed Sagar Ali	3EF
 Muhammed Saheef	3EF
-Muhammed Sanneh	3EFǪǭ
+Muhammed Sanneh	3EFǪ
 Muhammed Şengezer	3EFg
 Muhammed Shakhbari	3EF
 Muhammed Shanil	3E
@@ -1666,7 +1660,7 @@ Muhammed Zbidat	3EF
 Muhammed Zeki Uçan	3E
 Muhammed Zubair|Mohammed Zubair	3f
 Muhammed Zürkani	3W
-Muhammet Akagündüz	3EFǮ
+Muhammet Akagündüz	3EF
 Muhammet Akdeniz	3E
 Muhammet Akmelek	3EF
 Muhammet Akpınar	3EF
@@ -1679,7 +1673,7 @@ Muhammet Arslantaş	3EF
 Muhammet Atalay	3EĬ
 Muhammet Beşir	3EF
 Muhammet Çağlar	3EF
-Muhammet Demir	3EFǮ
+Muhammet Demir	3EF
 Muhammet Demirci	3EF
 Muhammet Emin Çakır	3E
 Muhammet Emin Tan	3Eī
@@ -1701,7 +1695,7 @@ Muhammet Oğuz Zengin	3E
 Muhammet Özdin	3EF
 Muhammet Özkal	3EF
 Muhammet Öztekin	3EF
-Muhammet Reis	3EFǯ
+Muhammet Reis	3EF
 Muhammet Şeker	3EF
 Muhammet Sözer	3EFǣ
 Muhammet Taha Şahin	3EF
@@ -1732,7 +1726,7 @@ Muhannad Naim	3EFgǬ
 Muhannad Quṭayyish	3a
 Muhannad Saif El-Din	3E
 Muhannad Ṣalāḥāt	3Wa
-Muhannad Shenqeeti	3EFǬǭ
+Muhannad Shenqeeti	3EFǬ
 Muhannad Yousef Aziz	3EFǬ
 Muhannā Ḥubayl	3W
 Muhanned Al-Hamdi	3a
@@ -1809,7 +1803,7 @@ Muhd Shahrom Abdul Kalam	3EFǬ
 Muhd Syamim Othman	3EFgǬ
 Muhd Syukri Azman	3EF
 Muhd Zameer Zainun	3EFǬ
-Muhedin Targaj	3CEFǯ
+Muhedin Targaj	3CEF
 Muheeb Al-Balushi	3EFǬ
 Muheet Shabir	3EF
 Muhelmy Suhaimi	3EF
@@ -1817,7 +1811,7 @@ Muhemmede Hesene Kurdi	3Ĕ
 Muhemmedjan Abla	3p
 Muheto Nshuti Divine	3Ǵ
 Muh Fadlan Gufran	3EFǬ
-Muhi	3ȇ
+Muhi	3Ȅ
 Muhi Al-Din Lari	3W
 Muḣib	3Wǵ
 Muhīb al-Barghūthī	3W
@@ -1830,7 +1824,7 @@ Muhib Rasool	3EV
 Muhib ud-Din al-Hamawi	3W
 Muhibullah Allahabadi	3Wǵ
 Muhibur Rahman	3m
-Muhič	3ȇ
+Muhič	3Ȅ
 Muḣiddin Aminzoda	3W
 Muhiddin Erel|Muhittin Erel	3Ĕ
 Muhiddin Muzaffar	3d
@@ -1860,18 +1854,18 @@ Muhittin Uzun	3E
 Muhiuddin Khan Alamgir	3ě
 Muhja bint al-Tayyani	3Wǵ
 Muhji ad-Din Abd al-Haris Ramadan	3E
-Mühl	3Ȃ
-Mühlbauer	3Ȃ
-Mühle	3Ȃ
-Muhleisen	3ȂȄ
-Mühlemann	3Ȃ
-Mühlen	3Ȃ
-Mühlenbein	3Ȃ
-Mühlenpfordt	3Ȃ
-Mühlens	3Ȃ
-Muhler	3Ȃ
-Muhlhauser	3ȂȄ
-Muhlis Akarsu	3Wmǵ
+Mühl	3ǿ
+Mühlbauer	3ǿ
+Mühle	3ǿ
+Muhleisen	3ǿȁ
+Mühlemann	3ǿ
+Mühlen	3ǿ
+Mühlenbein	3ǿ
+Mühlenpfordt	3ǿ
+Mühlens	3ǿ
+Muhler	3ǿ
+Muhlhauser	3ǿȁ
+Muhlis Akarsu	3Wm
 Muhlis Asan	3a
 Muhlis Dağaşan	3EFǩ
 Muhlis Ete	3ě
@@ -1879,15 +1873,15 @@ Muhlis Gülen	3EF
 Muhlis Sabahattin Ezgi	3Om
 Muhlis Tayfur	3E
 Muhlis Türkmen	3r
-Mühlmann	3Ȃ
-Mühlner	3Ȃ
-Mühlstein	3Ȃȇ
+Mühlmann	3ǿ
+Mühlner	3ǿ
+Mühlstein	3ǿȄ
 Muhmin Michael E. Manting	3cy
 Muhmmad Salim Rashdan	3W
 Muḥmmad Usus	3W
 Muhnot Nainsi	3Wě
 Muhoozi Kainerugaba	3ĝ
-Muhovič	3ȇ
+Muhovič	3Ȅ
 Muh Putra Erwiansyah|Putra Erwiansyah	3E
 Muhriddin Holiqov	3m
 Muhsen Al-Ghassani	3EFǬǮ
@@ -1902,7 +1896,7 @@ Muhsin Al Redha Misbah	3EĬ
 Muhsin Batur	3ĝ
 Muhsindzhon Abdugaffor	3EF
 Muhsine Gezer	3E
-Muhsin Ertuğral|Muhsin Ertuğrul	3CEFǭ
+Muhsin Ertuğral|Muhsin Ertuğrul	3CEF
 Muhsin Ertuğrul	3Wad
 Muḥsin, Fāṭimah	3W
 Muhsin ibn Sultan al-Fadhli	3W
@@ -1926,7 +1920,7 @@ Muhtar Başoğlu|Muhtar Başoğul	3cy
 Muhtar Körükçü	3W
 Muhtar Tucaltan	3CEF
 Muteber Demirtaş|Muhteber Demirtaş	3p
-Muhterem	3ȏ
+Muhterem	3Ȍ
 Muhterem Nur	3am
 Muhteşem Demirağ	3a
 Muhteşem Durukan	3a
@@ -1934,7 +1928,7 @@ Muhteşem Kural	3EF
 Muh Tsuen Kao	3cy
 Muh-Tsuen Tao	3cy
 Muhua Li	3W
-Muhulane	3ȇ
+Muhulane	3Ȅ
 Muhuttin Okyavuz	3E
 Muhya bint Ibn Abd ar-Razzaq	3W
 Muhydin Lazikani	3W
@@ -1951,6 +1945,6 @@ Muḥyī al-Dīn Ṣubḥī	3W
 Muhyiddin Abdal	3m
 Muhyiddin Yassin	2Ǻ
 Muḥyī Hilāl Sarḥān	3W
-Muhyî-i Gülşenî	3Wǵ
+Muhyî-i Gülşenî	3W
 Muhyuddin Qadri	3W
 Mühzəbəddin Təbrizi	3c

@@ -4,7 +4,7 @@ Yan Jia'an|Jia-an Yan	3ct
 Jia'ao	3ǻ
 Jia Aoqi	3EU
 Jia-Bao Sun	3cy
-Jia Baoyu	3Wǵ
+Jia Baoyu	3W
 Jiab Bashafaay	3CEF
 Jia Bing	3a
 Jia Bin Xiao	3cy
@@ -20,13 +20,13 @@ Jia Chi	3W
 Jia Chong	3ǻ
 Jia Chundi	3E
 Jia-Ci Lin	3EK
-Jia Dan	3EWǵ
+Jia Dan	3EW
 Jia Dandan	3E
 Jia Dao	3Wǵ
 Jia Daqun	3m
 Jia Delong	3EĮ
 Jiadong He	3W
-Kim Jiae|Jiae	3mǴ
+Kim Jiae|Jiae	3m
 Jia Erenjia	3Eī
 Jia Fan	3ǻ
 Jia Fangfang	3E
@@ -49,7 +49,7 @@ Jia He	3cy
 Jia-Heng Chen	3cy
 Jiaheng Lu	3c
 Jia-He Yan	3cy
-Jiah Khan	2amǴ
+Jiah Khan	2am
 Jia Hongguang	3EN
 Jia Hongsheng	3a
 Jiahong Wang	3W
@@ -67,7 +67,7 @@ Jia-Hui Xing	3cy
 Jiahui Zhang	3a
 Jia-Hu Lan	3cy
 Jiajia	3am
-JiaJia Ban	3aǴ
+JiaJia Ban	3a
 Jia-Jia Chen	3cy
 Jia-Jia Dong	3cy
 Jia-Jia Li	3cy
@@ -92,7 +92,7 @@ Jia-Jun Wang	3cy
 Jia-Jun Zhou	3cy
 Jia-Kai Liu	3cy
 Jia Kuan Chen	3cy
-Jia Kui	3Wfǵǻ
+Jia Kui	3Wfǻ
 Jia Kun Wu	3cy
 Jia Lanpo	3cyě
 Jialei Wang	3E
@@ -126,7 +126,7 @@ Jia-Min Zhao	3cy
 Jiamjit Boonsom	3cy
 Jia Mo	3Wǻ
 Jia Morado	3EV
-Jian	2ǻȈ
+Jian	2ǻȅ
 Jia Nai	3a
 Jia Nailiang	3a
 Empress Jia Nanfeng|Jia Nanfeng	3ǻ
@@ -191,7 +191,7 @@ Jiang Fang	3W
 Jiang Fangting	3a
 Jiang Fangzhou	3W
 Jiang Fenfen	3E
-Jiang Feng	2EFWcyǬǵ
+Jiang Feng	2EFWcyǬ
 Jiang-Feng Cao	3cy
 Jiang Fengchen	3W
 Jiang Fengnian	3EK
@@ -199,7 +199,7 @@ Jiang Fengzhi	3m
 Jiang Fudong	3EV
 Jiang Gao	3p
 Jiang Gaoming	3cy
-Jiang Gongfu	3Wǵ
+Jiang Gongfu	3W
 Jiang Guangnai	3ĝ
 Jiang Guang-nan	3EĬ
 Jiang Guangtao	3ad
@@ -239,7 +239,7 @@ Jiang Jiao	3Wp
 Jiang Jiapu	3p
 Jiang Jiayi	3E
 Jiang Jiayin	3EK
-Jiang Jie	3Wsǵ
+Jiang Jie	3Ws
 Jiang Jiehua	3Eī
 Jiang Jihong	3EFǬ
 Jiang Jijian	3ES
@@ -323,7 +323,7 @@ Jiang Shanqing	3Wp
 Jiang Shao-Hong	3EĮ
 Jiang Shaoyong	3c
 Jiang Shen	3m
-Jiang Shenglong	3EFǬǭǯ
+Jiang Shenglong	3EFǬ
 Jiang Shengnan	3ENW
 Jiang Shengqiao	3cy
 Jiang Shi	3Wǵ
@@ -344,9 +344,9 @@ Jiang Tao	2EFUWǬ
 Jiang-Tao Zhang	3cy
 Jiang Tengyi	3EP
 Jiang Tianyi	3E
-Jiang Tingfu	3Wǵ
+Jiang Tingfu	3W
 Jiang Tingting	3EN
-Jiang Tingxi	3Wpǵ
+Jiang Tingxi	3Wp
 Jiang Tong	3ǻ
 Jianguang Qin	3cy
 Jian-Guo Cui	3cy
@@ -433,7 +433,6 @@ Jiangyong Zhang	3cy
 Jiang Yu	3EFǬ
 Jiang Yuansheng	3c
 Jiang Yue	3Eī
-Jiang Yu Fu	3Ǵ
 Jiang Yuhan	3a
 Jiang Yujie	3E
 Jiang Yukun	3E
@@ -476,7 +475,7 @@ Jiang Zilei	3EFǬ
 Jiang Zilong	3W
 Jiang Zixin	3m
 Jiang Ziya	2ĝǻ
-Jiang Zong	3Wǵ
+Jiang Zong	3W
 Jiang Zuobin	3ĝ
 Jian-Hai Sun	3cy
 Jian Han	3cy
@@ -520,7 +519,7 @@ Jianlin Cheng	3c
 Jian Lin Guo	3cy
 Jian Lin Liu	3cy
 Jian-Lin Zhu	3cy
-Liu Jian|Jian Liu	2EFSdǬǯ
+Liu Jian|Jian Liu	2EFSdǬ
 Jian Liu	3cy
 Jian-Li Xiong	3cy
 Jianlong Jim Zhou	3cy
@@ -585,7 +584,7 @@ Jian-Tao Hu	3cy
 Jian-Tao Yin	3cy
 Jian Tian	3W
 Jian Ting-Jhao	3EK
-Jianu	3ȇ
+Jianu	3Ȅ
 Jian Wang	1cpy
 Jianwei Huang	3c
 Jian-Wei Liu	3cy
@@ -632,14 +631,14 @@ Jian-Zhen Dong	3cy
 Jian Zhimin	3c
 Jian-Zhong Huang	3cy
 Jian Zhou	3cy
-Jiao	2Ȉ
+Jiao	2ȅ
 Jiao Bingzhen	3cp
 Jiao Chu	3ǻ
 Jiao Dehai	3a
 Jiaoengeer Huyishan	3EK
 Jiao Enqi	3E
 Jiao Fengbo	3EFǬ
-Jiao Guobiao	3Wǵ
+Jiao Guobiao	3W
 Jiao Hong	3fě
 Jiao-Hong Wang	3cly
 Jiao Huafeng	3E
@@ -655,7 +654,7 @@ Jiao Maiqi	3m
 Jiao Nianzhi	3c
 Jiao Pengda	3EĬ
 Jiao Qin	3cy
-Jiaoran	3Wǵ
+Jiaoran	3W
 Jiao Shi	3ĝ
 Jiao Shuai	3EV
 Jiao Shuke	3c
@@ -697,7 +696,7 @@ Jia Ruhan	3OmĨ
 Jia Rui	3E
 Jia-Rui Jiang	3cy
 Jia Ruskaja	3n
-Jiashan Shanhui	3Wǵ
+Jiashan Shanhui	3W
 Jia-Sheng Xu	3cy
 Jia Shujun	3E
 Jia Suotang	3c
@@ -775,11 +774,11 @@ Jia Yuping	3E
 Jiayu Zhang	3W
 Jia Ze	3a
 Jia Zelin	3f
-Jia Zeng	3Wǵ
+Jia Zeng	3W
 Jia Zhanbo	3E
 Jia Zhang	3cy
 Jia Zhangke	2ad
-Jia Zhi	3Wǵ
+Jia Zhi	3W
 Jia-Zhi Yu	3cy
 Jia Zhongjian	3cl
 Jia-Zhu Xu	3cy

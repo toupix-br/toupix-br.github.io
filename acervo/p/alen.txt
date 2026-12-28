@@ -1,4 +1,4 @@
-Alen	3WmĨȅ
+Alen	3WmĨȂ
 Alena Abramchuk	3Eī
 Alena Abramovich	3E
 Alena Adanichkina	3E
@@ -13,7 +13,7 @@ Alena Andreeva	3EFj
 Alena Andreevna Soboleva	3cy
 Alena Antalová	3a
 Alena Antonová	3EFjp
-Jelena Jewgenjewna Apina|Alena Apina	3WamĨǵ
+Jelena Jewgenjewna Apina|Alena Apina	3WamĨ
 Alena A. Soboleva	3cy
 Alena Astapenková	3cy
 Alena A. Tomilova	3cy
@@ -71,7 +71,6 @@ Alena Figerova Hunka	3AEV
 Alena Filatava	3cl
 Alena Filipava	3E
 Alona Fomina|Alena Fomina	3ET
-Alena Fonina	3Ǵ
 Alena Frimlová	3am
 Alena Fritz|Alena Gerber	3a
 Alena Frolova	3E
@@ -260,13 +259,13 @@ Alena Stolzová	3Eī
 Alena Štréblová	3a
 Alena Šubrtová	3W
 Alena Suslova	3EX
-Aljona Walentinowna Swiridowa|Alena Sviridova	3WamĀķǵ
+Aljona Walentinowna Swiridowa|Alena Sviridova	3WamĀķ
 Alena Svobodová	3ES
 Alena Tarasova	3ET
 Alena Tichá	3m
 Alëna Tiron	3E
 Alena Tolkach	3E
-Alena Trafimenka|Yelena Trofimenko	3Wadǵ
+Alena Trafimenka|Yelena Trofimenko	3Wad
 Alena Trapeznikova	3E
 Alena Trushkina	3EFj
 Alena Tseliapushkina	3E
@@ -281,7 +280,7 @@ Alen Avdić	2EFǮ
 Alena Veselá	3m
 Alena Viana	3E
 Alen Avidzba	3ET
-Alena Vinnitskaya	3EWmķǵ
+Alena Vinnitskaya	3EWmķ
 Alena Vlasáková	3mĨ
 Alena V. Ledeneva	3ě
 Alena Vojtíšková	3E
@@ -304,7 +303,7 @@ Alen Babić	3EU
 Alen Bajgoric	3E
 Alen Bajkuša	3EF
 Alen Banovac	3ES
-Alen Bašić	3EFǭ
+Alen Bašić	3EF
 Alen Bešić	3Wǵ
 Alen Bibic	3E
 Alen Bičakčić	3E
@@ -327,7 +326,6 @@ Alén Diviš	3p
 Alen Dizdarević	3EF
 Alen Djordjevič-Kameni	3EV
 Al Endress	3EĪ
-Alene	3Ȋ
 Alene Emere	3Eī
 Alene Lee	3W
 Alene Robertson	3a
@@ -350,7 +348,7 @@ Alen Ilijic	3m
 Alen Islamović	3mķ
 Aleni Smith	3E
 Alenis Vargas	3EFǫ
-Alenius	3ȉ
+Alenius	3Ȇ
 Alen Jasarevic	3r
 Alen Jašaroski	3EF
 Alen Jelen	3Wa
@@ -410,7 +408,7 @@ Alenka Zidar	3E
 Alenka Zupančič	3f
 Alen Khubulov	3E
 Alen Kjosevski	3E
-Alen Kobilica	3EǴ
+Alen Kobilica	3E
 Alen Kopunovic Legetin	3m
 Alen Kozar	3EF
 Alen Kozić	3EFǬ
@@ -424,7 +422,7 @@ Alen Lončar	3EN
 Alen Maras	3EF
 Alen Marcina	3CEFǬ
 Alen Markaryan	3W
-Alen Mašović	3EFǮ
+Alen Mašović	3EF
 Alen Melunović	3EF
 Alen Mešanović	3CEF
 Alen Milak	3EF
@@ -433,21 +431,21 @@ Alen Mirzoian	3E
 Alen Mrzlečki	3CEF
 Alen Mujanovič	3EF
 Alen Muratović	3E
-Alen Mustafić	3EFǯ
-Alenne Menget	3aǳ
+Alen Mustafić	3EF
+Alenne Menget	3a
 Alen Nižetić	3m
 Alen Novoselec	3s
 Alen Omić	3EK
 Alen Orman	3EF
 Alen Oroz	3EF
 Alen Ovčina	3E
-Alen Ožbolt	3EFǮ
+Alen Ožbolt	3EF
 Alen Pajenk	3EV
-Alen Pamić	3EFǯ
+Alen Pamić	3EF
 Alen Pašagič	3EFg
 Alen Patros	3EF
 Alen Pavšar	3d
-Alen Peternac	3CEFǮ
+Alen Peternac	3CEF
 Alen Petrović	3EF
 Alen Pjanic	3EK
 Alen Ploj	3EF
@@ -462,13 +460,13 @@ Alen Sherri	3EFg
 Alen Simonyan	2aǺ
 Alen Sinkauz	3m
 Alen Šket	3EV
-Alen Škoro	3EFǮ
-Alen Skribek	3EFǮ
+Alen Škoro	3EF
+Alen Skribek	3EF
 Alen Slavica	3m
 Alen Smailagić	3EK
 Alen Spahic	3EF
 Alen Stajcic	3CEFǬ
-Alen Stanešić	3EFǯ
+Alen Stanešić	3EF
 Alen Stepanjan	3EF
 Alen Steržaj	3mu
 Alan Stevanović|Alen Stevanović	2EFǗǮ

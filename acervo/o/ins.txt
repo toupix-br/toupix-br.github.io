@@ -27,19 +27,19 @@ Insan Aur Gadha	3f
 İnsan Avcılari	3Ā
 İnsan Avcısı	3fĂċ
 Insan Badalta Hai	3f
-Insane	1fgjtĄĆĜĞƅƏƐ
-Insane 2	3gjĞƏƐ
+Insane	1fgjtĄĆĜĞƀƊƋ
+Insane 2	3gjĞƊƋ
 Insane Clown President	3l
 Insane Coaster Wars	3Sr
-Insane Decay of Mind	3gjƏ
-Insanely Twisted Shadow Planet	3gjƏ
-Insane Robots	3gjĜƏ
+Insane Decay of Mind	3gjƊ
+Insanely Twisted Shadow Planet	3gjƊ
+Insane Robots	3gjĜƊ
 Insane Woman	3q
 Insan Hayawan Chay	3fĄ
 Insânia|Insanity	3Srĉ
 Insanidades	3bfă
-Insanidade Temporária	3Ƅ
-Insaniquarium	2gjƏƑ
+Insanidade Temporária	3ſ
+Insaniquarium	2gjƊƌ
 Insanitarium	3ftă
 Insanity	2fāĄđ
 The Insanity	3Ą
@@ -58,7 +58,7 @@ In San Remo	3fă
 Insan Sevince	3Ă
 In Sarmatien	3fĄ
 Insatiability	2flă
-Insatiable	2NSflrĀſƀ
+Insatiable	2NSflrĀŽ
 The Insatiable	2fsĂă
 Insatiable Janine	3Ā
 The Insatiable Moon	3fĄ
@@ -70,7 +70,7 @@ In Saturn's Rings	3fĄ
 Insayt	3fĄ
 In S. City	3fď
 Inscribed on a Wall at Xilin	3l
-Inscryption	3gjĜƎƏ
+Inscryption	3gjĜƉƊ
 In Search...	3Ą
 In Search of...	3Sr
 In Search of a Golden Sky	3fĀ
@@ -81,7 +81,7 @@ In Search of Ancient Ireland	3Sr
 In Search of an Impotent Man	3făĊ
 In Search of Anna	3Ă
 In Search of a Sinner	3f
-In Search of a Thrill	3fƌ
+In Search of a Thrill	3f
 In Search of Balance	3Ą
 In Search of Captain Grant	3Sfr
 In Search of Darkness	3fĄ
@@ -94,7 +94,7 @@ In Search Of Echo	3Ą
 In Search of Fellini	3fĄ
 Em Busca dos Deuses|In Search of Gods	3Sd
 In Search of Greatness	3Ą
-In Search of Gregory	3fƌ
+In Search of Gregory	3f
 In Search of Guru Dutt	3fĀ
 In Search of Happiness	3fă
 In Search of Historic Jesus	3Ă
@@ -111,20 +111,20 @@ In Search of Our Mothers' Gardens	3l
 In Search of Paradise	3ā
 In Search of Peace	3Sr
 In Search of Perfect Consonance	3fĄ
-In Search of Santa	3făĈƍ
+In Search of Santa	3făĈƈ
 In Search of Schrödinger's Cat	3l
 In Search of Steve Ditko	3ă
 Em Busca da Casa Automática|In Search of the Automatic Home	3Srĉ
 In Search of the Brontës	3Sr
 Os Filhos do Capitão Grant|In Search of the Castaways	1l
-In Search of the Castaways	2fďƌ
+In Search of the Castaways	2fďƇ
 In Search of the Dark Ages	3Sr
 In Search of the Last Action Heroes	3fĄ
 In Search of the Last Good Man	3fĀ
-In Search of the Lost Future	3gjƏ
-In Search of the Lost Words	3gjƏ
+In Search of the Lost Future	3gjƊ
+In Search of the Lost Words	3gjƊ
 In Search of the Miraculous	3l
-In Search of the Most Amazing Thing	3gjƑ
+In Search of the Most Amazing Thing	3gjƌ
 In Search of the Nile	3fă
 In Search of the Second Amendment	3fă
 In Search of the Sky	3f
@@ -143,10 +143,10 @@ Insecta Britannica Diptera	3l
 Insectia	3f
 Insectíveis|Insectibles	3Sr
 Insecticidal	3ftă
-Insecticide	3gjƎƏƑ
+Insecticide	3gjƉƊƌ
 Insect Kingdom 3D	3Ą
 Insector Hecti in the Interchange	3gj
-Insector X	3gjġƎ
+Insector X	3gjġƉ
 Insectos na TV|Habigbagim	3Sr
 Insects	2MfĄĊ
 The Insects’ Christmas	3f
@@ -169,7 +169,7 @@ The Insensitive Princess	3Sd
 Insensíveis|Painless	3ftĄ
 Inseparable	2SfrĄ
 Inseparable Bros	3fĄ
-The Inseparables|Les Inséparables	3fƍ
+The Inseparables|Les Inséparables	3fƈ
 Inseparables	2fāăĄĊĖ
 Inseparables: amor al límite	3Ĕ
 Insert Knob A In Hole B	3lĚ
@@ -189,7 +189,7 @@ Insiang	3fĂ
 In Siberia	3l
 In Siberia Tonight	3Sr
 In Sickness and in Health	3Scr
-INSIDE	1SfrtăĄąĈďđĜžƎƏ
+INSIDE	1SfrtăĄąĈďđĜƉƊ
 The Inside	2SfrtĄĒ
 Inside 9/11	3fă
 Inside Africa	3fĄ
@@ -197,7 +197,7 @@ Inside America	3fĄ
 Inside Amy Schumer	3Sr
 Inside An Old Grave	3ā
 Inside Apple	3l
-Inside a Star-filled Sky	3gjğƏ
+Inside a Star-filled Sky	3gjğƊ
 Inside Australia	3Sr
 O Código Bill Gates|Inside Bill's Brain: Decoding Bill Gates	3NSr
 Inside Björk	3fă
@@ -209,10 +209,10 @@ Inside Canada	3Sr
 Inside Claridge's	3Sr
 Inside Combat Rescue	3SrĔ
 Inside Comedy	3Sr
-Inside Daisy Clover	2fƌ
+Inside Daisy Clover	2fƇ
 Por Dentro do Garganta Profunda|Inside Deep Throat	3fă
 Inside Désirée Cousteau	3Ă
-Inside Detroit	3fƌ
+Inside Detroit	3f
 Inside Dope	3l
 Inside Eden's Gate	3Ą
 Inside Edge	2Sfrāċ
@@ -226,13 +226,13 @@ Inside Gatwick	3Sr
 Inside Hana's Suitcase	3ă
 Inside Higher Ed	3J
 Os Melhores Dias da Minha Vida|Inside I'm Dancing	2făĊ
-Inside Information	3fƌ
+Inside Information	3f
 Inside Iraq: The Untold Stories	3ă
 Inside Islam	3fă
 Inside Jamel Comedy Club	3Sr
 Inside Jennifer Welles	3fĂ
 Trabalho Interno|Inside Job	2fĄ
-Inside Job	2SdflrĔęƌ
+Inside Job	2SdflrĔę
 Inside KFC	3Sr
 Inside Kung Fu	3J
 Inside Lara Roxx	3fĄ
@@ -240,7 +240,7 @@ Inside Las Vegas	3l
 Inside Life	3Sr
 Inside Living Things	3fĄ
 Inside Llewyn Davis	2Ą
-Inside Looking Out	3Ăƈ
+Inside Looking Out	3Ăƃ
 Inside Love	3fĄ
 Inside Man	2Srăđę
 The Inside Man	2SfrĀ
@@ -254,27 +254,27 @@ Inside Men	2SfrĄĒ
 Inside Monaco: Playground of the Rich	3Sr
 Inside Monkey Zetterland	3fāĊ
 Inside Moves	3fĀ
-Inside My Radio	3gjĜƎƏ
+Inside My Radio	3gjĜƉƊ
 Inside NASCAR	3Sr
 Inside Nature's Giants	3Sr
 Inside No. 9	3Sr
-The Inside of the Cup	3fƌ
+The Inside of the Cup	3f
 Inside Olympia	3Sr
 Inside or Outside	3fĄđ
 Divertida-Mente|Inside Out|You're Back in the Room	1Sr
-Inside Out	1SrĀāĂĄċđſƀ
+Inside Out	1SrĀāĂĄċđž
 Inside Out & Back Again	3l
-Inside Outing	3gjƑ
+Inside Outing	3gjƌ
 Inside Outside	2flāăĚ
 Inside Out Thought Bubbles	3gj
 Em Paris|Inside Paris	3fă
 Inside Politics|Inside Politics With Dana Bash	3Sr
-Inside Pop: The Rock Revolution	3fƌ
+Inside Pop: The Rock Revolution	3f
 The Insider	2SlrăđĚ
 The Insider Bel Arabi	3Sr
 Insider Dealing	3jk
 The Insiders	3SrĒ
-Insiders	2NSfgjrĀĔƏ
+Insiders	2NSfgjrĀĔƊ
 Insider's explanation of Isagoge	3l
 The Insider's Guide To Happiness	3Sr
 The Insider's Guide To Love	3Sr
@@ -285,9 +285,9 @@ Inside Series	3Sr
 Insides Out	3Sr
 Inside Space	3Sr
 Inside Sport	3Sr
-The Inside Story	2fĄĊƌ
+The Inside Story	2fĄĊ
 Inside Story	2Sfr
-Inside Straight	3Sfrƌ
+Inside Straight	3Sfr
 Inside Supercars	3Sr
 Inside the Actors Studio	2Sr
 Inside the American Mob	3Sr
@@ -296,7 +296,7 @@ Inside the Box	3ă
 Inside the Chinese Closet	3fĄ
 Inside the Clock Tower	3Ě
 Inside the Earth	3f
-Inside the Fire	3ſ
+Inside the Fire	3Ž
 Inside the Forbidden City	3f
 Inside the Gangsters Code	3Sr
 Inside the Garbage of the World	3Ą
@@ -305,8 +305,8 @@ Inside the Goldmine	3āđ
 Inside the Haveli	3l
 Inside the Labyrinth	3Ą
 Inside the Law	3f
-Inside the Lines	3fƌ
-Inside the Mafia	3Sfrƌ
+Inside the Lines	3f
+Inside the Mafia	3Sfr
 Inside the Making of Dr. Strangelove	3fă
 Inside The Mind	3ā
 Inside the Mind of a Psychopath	3fĄđ
@@ -325,7 +325,7 @@ Inside the Third Reich	3f
 Inside the Uffizi	3f
 Inside the Vatican	3J
 Inside the Vault	3Sr
-Inside the Walls of Folsom Prison	3fƌ
+Inside the Walls of Folsom Prison	3f
 Inside the World's Toughest Prisons	3Sr
 Inside the Yellow Cocoon Shell	3f
 Inside Tucson Business	3J
@@ -335,14 +335,14 @@ Inside U.S.A.	3u
 Inside U.S.A. With Chevrolet	3Sr
 Inside Victor Lewis-Smith	3Sr
 Inside Woman	3f
-Inside Your Heaven	3ſ
+Inside Your Heaven	3Ž
 Insidious	1Ąđ
 Insidious Chapter 2	2Ąđ
 Insidious: Chapter 3	2Ąđ
 Insidious: Out of the Further	2f
 Insidious: The Last Key	2Ąđ
 Insidious: The Red Door	2ft
-Insight	2SrĄđƄ
+Insight	2SrĄđſ
 Insight on the News	3J
 Insights	3Sr
 Insignificance	2fĀ
@@ -355,17 +355,16 @@ In Silence	3fĄ
 Insinuation	3f
 Insite	3f
 INSITU	3fĄ
-In Slumberland	3fƌ
+In Slumberland	3f
 Insmouse no Yakata|Innsmouth no Yakata	3gjĆğ
 Os Insociáveis	3ĉ
-In Society	3fĊƌ
+In Society	3fĊƇ
 Insolação|Sunstroke	3fă
 In Soldier's Uniform	3f
 Insolent and in Love	3fĊ
 A Insólita Herança|Strange Jest	3lě
 In Somaliland	3ě
-In Some Small Way	3ſ
-Insomnia	1SlrāăđėſƅƊ
+Insomnia	1SlrāăđėŽƀƅ
 The Insomniac	2făĄ
 The Insomniac on the Bridge	3fĀ
 Kimi wa Hōkago Insomunia|Insomniacs After School	2M
@@ -376,7 +375,7 @@ Insomnia Lover	3fĄĎ
 Insomnio	3fāĊ
 In Song and Dance	3f
 In-Soon is Pretty	3Srĕ
-In Sound Mind	3gjĆĜƎƏ
+In Sound Mind	3gjĆĜƉƊ
 Insoupçonnable	3Sr
 Inspecteur Gadget	3Ā
 Inspecteur Lavardin	3fĀ
@@ -409,20 +408,20 @@ Inspector Ercule Hastings	3ev
 Inspector Fabre|Fabre-sensei wa Meitantei	3Sad
 Inspetor Faustão e o Mallandro|Inspector Faustão and the Vagabond	3bfāĊ
 Inspector Fernack	3p
-Inspector Gadget	2egjpĊċġƎƑ
+Inspector Gadget	2egjpĊċġƉƌ
 Inspector Gadget 2	2făĊ
-Inspector Gadget: Advance Mission	3gjƎƑ
-Inspector Gadget and the Circus of Fear	3gjƑ
-Inspector Gadget: Gadget's Crazy Maze	3gjĜƑ
+Inspector Gadget: Advance Mission	3gjƉƌ
+Inspector Gadget and the Circus of Fear	3gjƌ
+Inspector Gadget: Gadget's Crazy Maze	3gjĜƌ
 Inspector Gadget: Mad Robots Invasion	3gjĜ
-Inspector Gadget: Operation Madkactus	3gjƎƑ
-Inspector Gadget Racing	3gjƎƐ
+Inspector Gadget: Operation Madkactus	3gjƉƌ
+Inspector Gadget Racing	3gjƉƋ
 Inspector Gadget Saves Christmas	3fĈ
-Inspector Gadget's Biggest Caper Ever	3făƍ
+Inspector Gadget's Biggest Caper Ever	3făƈ
 Inspector Gadget's Field Trip	3Sr
-Inspector Gadget's Last Case	3fsƍ
+Inspector Gadget's Last Case	3fsƈ
 Inspector Garud	3făĎ
-The Inspector General	2fĊďƌ
+The Inspector General	2fĊďƇ
 Inspector George Gently	3SrĒ
 O Inspector Geral|The Government Inspector	1l
 Inspector Ghote	3p
@@ -473,7 +472,7 @@ Inspector Tahar scors the goal	3fĂĊ
 Inspector Tahar's Vacation	3fĂ
 Inspector Vargas	3f
 Inspector Vikram	2fĀ
-Inspector Waffles	3gjƏ
+Inspector Waffles	3gjƊ
 The Inspector Wears Skirts	3fĀċ
 The Inspector Wears Skirts II	3fĀ
 The Inspector Wears Skirts III	3fāĊ
@@ -494,24 +493,24 @@ In spin, opnieuw gaat de bocht in	3ę
 A inspiração de Anacreon|The Inspiration of Anacreon	3q
 A Inspiração de São Mateus|The Inspiration of Saint Matthew	2q
 A inspiração do poeta|The Inspiration of the Poet	3q
-Inspiração Trágica|The Two Mrs. Carrolls	2fƌ
+Inspiração Trágica|The Two Mrs. Carrolls	2fƇ
 Inspiración	3ăĊ
 Inspirações da Tarde	3l
-Inspiration	2fƌ
+Inspiration	2fƇ
 INSPIRATION BASEBALL	3gj
 Inspiration for Life	3Sr
 Inspiration, Please!	3Sr
 Inspirations	3fā
 The Inspirations of Harry Larrabee	3f
-Inspired	3ƀ
+Inspired	3ž
 Inspired by Bach	3f
 Inspired Guns	3fĄ
 Inspired Talks	3l
 Inspiring Generation|Age of Feeling	3Srĕ
-Inspirit	3ƀƅ
-In Spite of All the Danger	3ž
+Inspirit	3ƀ
+In Spite of All the Danger	3ż
 In Spite of Appearances	3l
-In Spite of Danger	3fċƌ
+In Spite of Danger	3fċ
 In Spite of the Strong Wind	3Sr
 In Spite of Thunder	3lě
 In Spring	3fl
@@ -519,18 +518,17 @@ The Instability	3lĚ
 InstaDad	3Sr
 Instafamous	3Sr
 Instagraamam	3Sr
-Instagram	3ƀ
 Install	2flăď
-Installation 01	3gjğƏ
+Installation 01	3gjğƊ
 Installation of Love	3ă
 Installation of the Vizier	3l
 Installer	3P
 An Instance of the Fingerpost	3lě
 Instanta amîna pronuntarea	3fĂ
-Instant Brain	3gjƏ
+Instant Brain	3gjƊ
 Instant Cash	3Sr
 Instant Conspiracy	3fă
-Instant Crush	3ƀ
+Instant Crush	3ž
 Instant Death	3fĄċ
 Instant Dream Home	3Sr
 Instant Dreams	3fĄ
@@ -548,28 +546,28 @@ Instant People	3Sr
 Instant Piano	3J
 Instant Propose	3jk
 Instant Recall	3Sr
-Instant Replay	3gjƐ
+Instant Replay	3gjƋ
 Instant Star	3Sr
 Instant Teen: Just Add Nuts	3M
-In Stars and Time	3gjĜĠƎƏ
+In Stars and Time	3gjĜĠƉƊ
 Mathias Fjellström|Instead of Abracadabra	3făĊ
 Instead of Evidence	3l
-Instead of Saying Goodbye	3ƅ
+Instead of Saying Goodbye	3ƀ
 Instead of Someone	3ĄĊ
 I.N.S. Telenews	3Sr
 In Stereo	3fĄĎ
 The Instigators	2fĊċđ
 The Instinct|El instinto	2fĂ
-Instinct	1JSfgjrāĄđĒğƏ
+Instinct	1JSfgjrāĄđĒğƊ
 Instinct de femme	3Ā
-Instinction	3gjĆĜƏƑ
+Instinction	3gjĆĜƊƌ
 Instinct to Kill	3făċ
 Instinkt	3ă
 Instinto Assassino|Instinto Asesino	3Sr
 Instituta Laconica	3l
 Institutas da Religião Cristã|Institutes of the Christian Religion	2l
 O Instituto|The Institute	2lĚ
-The Institute	2SfgjrtĄƑ
+The Institute	2SfgjrtĄƌ
 Institute Benjamenta	3fāď
 Institute for Revenge	3fĂ
 Institute of Medicine Equation	3l
@@ -581,17 +579,16 @@ Instrução de Amenemope|Instruction of Amenemope	3l
 Instruções a Shuruppak|Instructions of Shuruppak	3l
 Instruções de Amenemés|Instructions of Amenemhat	2l
 Instructing The Heart	3făĎ
-Instruction	3ƀ
+Instruction	3ž
 Instruction list	3P
 Instructions for Survival	3f
 No se aceptan devoluciones|Instructions Not Included	2fĄĊ
 Instructor Schmidt	3făĊ
-Instrumedley	3ſ
 Instrument	3fā
 The Instrumentalist	3J
 Os Instrumentos Mortais: Cidade dos Ossos|The Mortal Instruments: City of Bones	2fsĄċď
 Instruments of a Beating Heart	3f
-Instruments of Destruction	3gjĜƏ
+Instruments of Destruction	3gjĜƊ
 InStyle	2J
 InStyle UK	3J
 Instynkt	3Sr
@@ -605,14 +602,14 @@ L'insulte|The Insult	2fĄ
 The Insult	3l
 Insult	3ĀĊ
 Insulted and Humiliated	3f
-In Summer	3ƀ
+In Summer	3ž
 In Summer We Must Love	3f
 In Sunlight and In Shadow	3l
 Insurance	3Ąč
 Insurance Investigator	3f
-Insurgency	2gjƏ
+Insurgency	2gjƊ
 Insurgency: Modern Infantry Combat	3gj
-Insurgency: Sandstorm	3gjĜğƏ
+Insurgency: Sandstorm	3gjĜğƊ
 The Divergent Series: Insurgent|Insurgent	2sĄċď
 Insurgente|Insurgent	2lĚ
 Insurgent patrol	3q

@@ -72,7 +72,7 @@ Kim Yeong-wook	3EFǬ
 Kim Yeon-gyeon	3EV
 Kim Yeong-yong	3a
 Yeonhee|Kim Yeon-hee	3mĒ
-Kim Yeon-jeong	3EǴ
+Kim Yeon-jeong	3E
 Kim Yeonji	3EmĒ
 Kim Yeon-joo|Yeon Joo Kim	3a
 Kim Yeon-ju	3EKĮ
@@ -103,7 +103,7 @@ Kim Yeun-Ja	3EV
 Kim Ye-won|Ye-won	2amĒ
 Kim Yi-deum	3W
 Kim Yi-ju	3CEFǬ
-Kim Yi-kyung|Kim Yi-kyeong	3aǴ
+Kim Yi-kyung|Kim Yi-kyeong	3a
 Kim Yi-seo	3E
 Kim Yi-seok	3EFǬ
 Kim Yi-seol	3W
@@ -129,7 +129,7 @@ Kim Yong-hae	3EFǬ
 Kim Yong-hak	3EFǬ
 Kim Yong-han	3EFǬ
 Kim Yong-hee	2EFaĮǬ
-Kim Yong-ho	2EFaĮǬǲ
+Kim Yong-ho	2EFaĮǬ
 Kim Yong-hun	3EĮ
 Kim Yong-hwa	3d
 Kim Yong-hwan	3EFīǬ
@@ -160,7 +160,7 @@ Kim Yong-myung	3ǳ
 Kim Yong-ok	3E
 Kim Yong-rak	3W
 Kim Yong-rim	3a
-Kim Yong-se	3EFǬǮ
+Kim Yong-se	3EFǬ
 Kim Yong-seob	3EĮ
 Kim Yong-seok	3m
 Kim Yong-seong	3W
@@ -183,8 +183,8 @@ Kim Yoo-hwan	3am
 Kim Yoo-Hyon	3EU
 Kim Yoo-hyun	3Ǵ
 Yoo-Jin Kim|Kim Yoo-jin	3EFjǬ
-Kim Yoo-jin	2EFdǬǭ
-Kim Yoo-jung|Kim You-jung	2amǴ
+Kim Yoo-jin	2EFdǬ
+Kim Yoo-jung|Kim You-jung	2am
 Kim Yool	3a
 Kim Yool-ho	3a
 Kim Yoo-mi	3EFjǬ
@@ -197,7 +197,7 @@ Kim Yoon-goo	3EFǬ
 Kim Yoon Hee	3a
 Kim Yoon-ho	3EK
 Kim Yoon-hwan	3E
-Kim Yoon-hye	3aǴ
+Kim Yoon-hye	3a
 Kim Yoon-jae	3EFǬ
 Kim Yoon-ji	3a
 Kim Yoon-jin|Yunjin Kim	2amǷ
@@ -230,7 +230,7 @@ Kim Young-bin	2EFamĒǬ
 Kim Young-bok	3EĮ
 Kim Young-chan	3EFǬ
 Kim Young-chul	3EFmǬǳ
-Kim Young-dae	3aǴ
+Kim Young-dae	3a
 Kim Young-duk	3EĮ
 Kim Young-eun	3a
 Kim Young-geun	3EFmǬ
@@ -258,7 +258,7 @@ Kim Young-jik	3EĮ
 Kim Young-jin	3E
 Kim Young-joo	2EKam
 Kim Young-jun	1EFTadĮǬ
-Kim Young-keun|Kim Sung-ju	3EFǬǯ
+Kim Young-keun|Kim Sung-ju	3EFǬ
 Kim Young-ki	3EFKǬ
 Kim Young-Kwang	2EFagĮǬǴ
 Kim Young-kyu	3EĮ
@@ -312,12 +312,12 @@ Kim Yu-kyŏng	3m
 Kim Yu-mi	2EFajǬ
 Kim Yu-min	3mĒ
 Kim Yu-Na	2EWam
-Kim Yun-chae	3aǲ
+Kim Yun-chae	3a
 Kim Yun-do	3EFǬ
 Kim Yun-dong	3EĮ
 Kim Yun-geun	3EFǬ
 Kim Yun-gi	3E
-Kim Yung-kil	3EFǬǭ
+Kim Yung-kil	3EFǬ
 Kim Yun-gyeom	3EFǬ
 Kim Yun-ha	3EĮ
 Kim Yun-hee	3E
@@ -331,7 +331,7 @@ Kim Yun-jeong	3a
 Yoon-Ji Kim|Kim Yun-ji	3EFjǬ
 Kim Yun-ji	3E
 Kim Yun Kyung	3a
-Kim Yun-Mi	2EFjǬǮǯ
+Kim Yun-Mi	2EFjǬ
 Kim Yun-Mo	3E
 GM Yun Sik Kim|Kim Yun-sik	3E
 Kim Yun-sik	3EĮ

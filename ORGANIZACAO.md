@@ -247,9 +247,10 @@ As linhas `>` do fim baixam a raridade de famosos que estavam raros demais.
 - As perguntas ligadas nesta rodada ficam nas linhas `liga(...)` do `js/perguntas.js`; a letra delas é pela ordem, então a lista e o acervo têm que ser montados juntos (scripts em `rodada7`, nos arquivos do projeto).
 - Umas 1.500 respostas à mão nas perguntas do dia a dia estão no fim do `VARREDURA_TXT`, no bloco "7ª rodada".
 
-**8ª rodada (28/12, revisão da semana):** 144 perguntas dos lotes 146 a 181 (jogadores por país e por clube, atores, sobrenomes, nomes, músicas, personagens, jogos) ligadas à lista grande.
+**8ª rodada (28/12, revisão da semana):** 135 perguntas dos lotes 146 a 181 (jogadores por país e por clube, atores, sobrenomes, nomes, músicas, personagens, jogos) ligadas à lista grande.
 - As letras delas vêm depois das da 7ª rodada, nas três últimas linhas `liga(...)`, e as antigas não mudaram. O `monta8.py` (em `rodada8`, nos arquivos do projeto) SOMA no acervo que já existe, em vez de montar tudo de novo. Para a próxima rodada, copie esse jeito.
-- Ficaram de fora os artistas brasileiros por década (a base aberta tem pouca data certa) e as perguntas em que quase nada novo apareceu.
+- Conferido pelo sentido (pedido do quito: "as respostas estão condizentes?"): as listas `SO`, `NAO` e `ANO` do `monta8.py` tiram quem não combina (ator em "modelo", música de outra década). "Famoso" pede página em 15 Wikipédias ou mais.
+- Ficaram de fora os artistas por década e as músicas brasileiras dos anos 80, 90 e 2000 (a base aberta erra a data) e as perguntas em que quase nada novo apareceu.
 
 ## Os arquivos de `js/` (na ordem em que carregam)
 | Arquivo | O que tem |

@@ -1,81 +1,81 @@
 F1	1gjċġ
-F-117A Nighthawk Stealth Fighter 2.0	3gjƏ
-F-117A Stealth Fighter	3gjġƎƏ
+F-117A Nighthawk Stealth Fighter 2.0	3gjƊ
+F-117A Stealth Fighter	3gjġƉƊ
 F-117 A Stealth-War	3fāċ
 F-117 Night Storm	3gjġ
 F11 and Be There	3Ą
-F1 2000	3gjĜƏƐ
-F1 2001	3gjĜƏƐ
-F1 2002	3gjĜĞƎƏƐ
-F1 2009	2gjąĜĞƎƐ
-F1 2010	2gjĜĞƏƐ
-F1 2011	2gjąĜĞƏƐ
-F1 2012	2gjĜĞƏƐ
-F1 2013	2gjĜĞƏƐ
-F1 2014	3gjĞƏƐ
-F1 2015	2gjĜƏƐ
-F1 2016	2gjąĜĞƏƐ
-F1 2017	2gjĜƏƐ
-F1 2018	3gjąĜĞƏƐ
-F1 2019	3gjĜĞƏƐ
-F1 2020	2gjĜĞƏƐ
-F1 2021	2gjĜĞƏƐ
-F1 22	2gjĜĞƏƐ
-F1 23	3gjĜƏƐ
-F1 24	3gjĜƏƐ
-F1 25	3gjĜĞƏƐ
+F1 2000	3gjĜƊƋ
+F1 2001	3gjĜƊƋ
+F1 2002	3gjĜĞƉƊƋ
+F1 2009	2gjąĜĞƉƋ
+F1 2010	2gjĜĞƊƋ
+F1 2011	2gjąĜĞƊƋ
+F1 2012	2gjĜĞƊƋ
+F1 2013	2gjĜĞƊƋ
+F1 2014	3gjĞƊƋ
+F1 2015	2gjĜƊƋ
+F1 2016	2gjąĜĞƊƋ
+F1 2017	2gjĜƊƋ
+F1 2018	3gjąĜĞƊƋ
+F1 2019	3gjĜĞƊƋ
+F1 2020	2gjĜĞƊƋ
+F1 2021	2gjĜĞƊƋ
+F1 22	2gjĜĞƊƋ
+F1 23	3gjĜƊƋ
+F1 24	3gjĜƊƋ
+F1 25	3gjĜĞƊƋ
 F-14 Tomcat	3gj
-F-15 City War	3gjġƎ
-F-15 Strike Eagle	3gjġƎ
+F-15 City War	3gjġƉ
+F-15 Strike Eagle	3gjġƉ
 F-15 Strike Eagle II	3gjġ
 F-15 Strike Eagle III	3gj
-F-16 Aggressor	3gjƏ
+F-16 Aggressor	3gjƊ
 F-16 Combat Pilot	3gj
-F-16 Multirole Fighter	3gjƏ
-F-18 Thunder Strike	3gjƎ
-F-19 Stealth Fighter	3gjƏ
-F1 Challenge	3gjƐ
-F1 Challenge ’99-’02	2gjĜĞƎƏƐ
+F-16 Multirole Fighter	3gjƊ
+F-18 Thunder Strike	3gjƉ
+F-19 Stealth Fighter	3gjƊ
+F1 Challenge	3gjƋ
+F1 Challenge ’99-’02	2gjĜĞƉƊƋ
 F1 Championship Season 2000	3gjĜ
 F1 Channel 4	3Sr
-F1 Circus	3gjĞġƎƐ
-F1 Circus '91	3gjĞġƐ
-F1 Circus CD	3gjĞƐ
+F1 Circus	3gjĞġƉƋ
+F1 Circus '91	3gjĞġƋ
+F1 Circus CD	3gjĞƋ
 F1 Circus Special: Pole to Win	3gj
-F1 Clash|F1 Manager	3gjąƐ
+F1 Clash|F1 Manager	3gjąƋ
 F1 Countdown	3Sr
-F-1 Dream	3gjĞƐ
+F-1 Dream	3gjĞƋ
 F1 Exhaust Note	3gj
 F1 Extra	3Sr
 F1 GP Circuits	3gj
-F1 Grand Prix	2gjĜĞġƎƐ
-F1 Grand Prix: Nakajima Satoru	3gjĞġƐ
-F-1 Grand Prix Part II	3gjĞġƎƐ
-F-1 Hero MD	3gjĞġƎƐ
+F1 Grand Prix	2gjĜĞġƉƋ
+F1 Grand Prix: Nakajima Satoru	3gjĞġƋ
+F-1 Grand Prix Part II	3gjĞġƉƋ
+F-1 Hero MD	3gjĞġƉƋ
 F1 Legends	3Sr
 F1 Magazine	3J
-F1 Manager	2gjĞƏƐ
-F1 Manager 2022	3gjĜƏƐ
-F1 Manager 2023	3gjĜƏƐ
-F1 Manager 2024	3gjĜƎƏƐ
+F1 Manager	2gjĞƊƋ
+F1 Manager 2022	3gjĜƊƋ
+F1 Manager 2023	3gjĜƊƋ
+F1 Manager 2024	3gjĜƉƊƋ
 F1 Manager Professional	3gj
 F1 Mobile Racing	3gj
-F1 Online: The Game	3gjƏ
+F1 Online: The Game	3gjƊ
 F1 Paddock Pass	3Sr
-F1 Pole Position	3gjĞġƎƐ
-F1 Pole Position 2	3gjĞġƎƐ
-F1 Pole Position 64	3gjĞġƎƐ
-F-1 Race	3gjĞġƎƐ
-F1 Race Stars	3gjĜĞƏƐ
-F1 Racing Championship	3gjĜġƎƏƐ
-F1 Racing Simulation	3gjĞƐ
-F1Rem	3gjĞƐ
-F1 ROC II: Race of Champions	3gjĞġƎƐ
-F1 ROC: Race of Champions	3gjĞġƎƐ
-F-1 Sensation	3gjĞġƎƐ
-F-1 Spirit: The Way to Formula 1	3gjĞƐ
+F1 Pole Position	3gjĞġƉƋ
+F1 Pole Position 2	3gjĞġƉƋ
+F1 Pole Position 64	3gjĞġƉƋ
+F-1 Race	3gjĞġƉƋ
+F1 Race Stars	3gjĜĞƊƋ
+F1 Racing Championship	3gjĜġƉƊƋ
+F1 Racing Simulation	3gjĞƋ
+F1Rem	3gjĞƋ
+F1 ROC II: Race of Champions	3gjĞġƉƋ
+F1 ROC: Race of Champions	3gjĞġƉƋ
+F-1 Sensation	3gjĞġƉƋ
+F-1 Spirit: The Way to Formula 1	3gjĞƋ
 F1 Tornado	3gj
-F1 World Championship Edition	3gjĞġƐ
-F-1 World Grand Prix	3gjĜġƎƏƐ
-F1 World Grand Prix 2000	3gjĜĞƏƐ
-F-1 World Grand Prix II	3gjġƎƐ
+F1 World Championship Edition	3gjĞġƋ
+F-1 World Grand Prix	3gjĜġƉƊƋ
+F1 World Grand Prix 2000	3gjĜĞƊƋ
+F-1 World Grand Prix II	3gjġƉƋ

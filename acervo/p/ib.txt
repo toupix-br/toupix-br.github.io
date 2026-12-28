@@ -1,7 +1,7 @@
-Ib	3Ȃȏ
-Iba	3Ȃ
+Ib	3ǿȌ
+Iba	3ǿ
 Ibabe Beristain	3m
-Ibach	3Ȃ
+Ibach	3ǿ
 İbad Abbasov	3c
 Ibad Akhmedov	3E
 Iba Der Thiam	3Wě
@@ -48,7 +48,7 @@ Ibane Bowat	3EF
 Ibaneis Rocha	3ĳ
 Ibán Espadas	3EFǦ
 Iban Etcheverry	3E
-Ibanez	3ȄȆ
+Ibanez	3ȁȃ
 Ibanez Filho	3dı
 Iban Fagoaga	3CEFǦ
 Iban Garate	3a
@@ -77,11 +77,11 @@ Iban Zubiaurre	3EFǦ
 Iba One	3m
 Ibara	3p
 I. Barabash-Nikiforov	3cy
-Ibaragi	3ȃ
-Ibaraki	3ȃ
-Ibarguren	3ȅ
-Ibarlucea	3ȅ
-Ibárruri	3ȅ
+Ibaragi	3Ȁ
+Ibaraki	3Ȁ
+Ibarguren	3Ȃ
+Ibarlucea	3Ȃ
+Ibárruri	3Ȃ
 Ib Asbjørn	3E
 Ibas de Edessa|Ibas of Edessa	3Wǻ
 Ib Asger Olsen	3r
@@ -98,7 +98,7 @@ Ib Chorkendorff	3c
 Ib Conradi	3a
 Ib Dam	3d
 IB de Villiers	3E
-Ibe	3mȂ
+Ibe	3mǿ
 Ibe Esther Chikanso	3EK
 Ibe Hautekiet	3EF
 Ibeh Ransom	3EFǪ
@@ -106,7 +106,7 @@ Ib Eisner	3p
 Ibejii	3m
 I Belong to the Zoo	3m
 I. Belyshev	3WĴ
-Iben	3Ȃȉ
+Iben	3ǿȆ
 Iben Akerlie	3WaĴ
 Iben Bergstein	3E
 Iben Bøe Vøllestad	3EN
@@ -181,7 +181,7 @@ Ibi II.	3ę
 Ibijoke Sanwo-Olu	3Ĕ
 Ibi Kaslik	3W
 Ibil bedi	3m
-Ibi Makienok	3admǴ
+Ibi Makienok	3adm
 Ibinabo Fiberesima	3a
 Ibinabo Jack	3a
 I.B. Ipor	3cy
@@ -199,7 +199,7 @@ Ibi Ürményiné Baneth|Ibi Ürményi Baneth	3Wm
 Ibi Watson	3EK
 Ibiyinka A. Fuwape	3cl
 Ibiyinka Alao	3pr
-Ibiza	3ȅ
+Ibiza	3Ȃ
 Ibi Zoboi	3W
 Ib Jacquet	3EF
 Ib Kamara	3We
@@ -226,7 +226,6 @@ IBM Haruna	3ĝ
 Ib Michael	3W
 Ib Mohr Olsen	3EF
 Ib Mossin	3adm
-Ibn	3Ȋ
 Ibn Abbad al-Rundi	3W
 Ibne Abede Albarre|Ibn 'Abd al-Barr	2Wě
 Ibn Abd al-Hadi	3W
@@ -242,24 +241,23 @@ Ibn Abi al-Sa'adat of Mosul	3W
 Ibn Abi Al-Soroor al-Bakri	3Wěǵ
 Ibn Abi Awn	3W
 Ibn Abi-Dínar al-Qayrawaní	3ě
-Ibn Abi Hasina	3Wǵ
+Ibn Abi Hasina	3W
 Ibn Abi Ramtha al-Tamimi	3Ĕ
 Ibn Abi Sadiq	3Ĕě
 Ibn Abi Saqar al-Wasiti	3Wǵ
 Ibn Abī Shaiba	2ě
-Ibn Abī Sharīf	3Wǵ
+Ibn Abī Sharīf	3W
 Ibn Abi Tahir Tayfur	3Wěǵ
 Ibn Abi Usaibia	2Ĕě
-Ibn Abi Zamanayn	3Wǵ
+Ibn Abi Zamanayn	3W
 Ibne Abi Zar|Ibn Abi Zar	2ě
 Ibn Abu Mahalli|Ahmed ibn Abi Mahalli	3QWǼ
 Ibn aby alsaamḥ	3m
 Ibn 'Adlan	3Wǵ
 Ibn Aflah al-'Abasi	3Wǵ
-Abd-Allah-Ben-Abderrahman Ebm Aalabar Alcodai|Ibn al-Abbar	3ǵ
 Ibn al-Abbar al-Khawlaní	3W
 Ibn al-Adami	3c
-Ibn al-Adim	3Wěǵ
+Ibn al-Adim	3Wě
 Ibn al-Ajdābī	3W
 Ibn al-A'lam	3c
 Ibn al-Allaf	3Wǵ
@@ -289,21 +287,21 @@ Ibn al-Fahhâm	3ct
 Ibn al-Fakhar al-Hadhrami	3W
 Ibn al-Fakhkhār	3c
 Ibn al-Faqih	2Qě
-Ibn al-Farfur al-Dimashqi	3Wǵ
+Ibn al-Farfur al-Dimashqi	3W
 Ibn al-Farid	2Wfǵ
 Ibn al-Furs	3c
 Ibn al-Fuwati	3Wcfě
 Ibn al-Ghazzī	3W
-Ibn-Al-Habariya	3Wǵ
-Ibn al-Haddad	3Wcmtǵ
+Ibn-Al-Habariya	3W
+Ibn al-Haddad	3Wcmt
 Ibn al‐Ha'im al‐Ishbili	3cft
 Ibn al-Haj al-Billifiqi	3Wě
-Ibn al-Ḥājib	3Wěǵ
-Ibn al-Ḥājj	3Wǵ
+Ibn al-Ḥājib	3Wě
+Ibn al-Ḥājj	3W
 Ibn al-Hallawi	3Wǵ
 Ibn al-Jarrah	3Wǵ
 Ibn al-Yayyab|Ibn al-Jayyab	3Wǵ
-Ibne Aljazari|Ibn al-Jazari	3WcmǵǼ
+Ibne Aljazari|Ibn al-Jazari	3WcmǼ
 Ibn al Jazzar|Aḥmad ibn Ibrāhīm Ibn al-Jazzār	3WĔě
 Ibn al-Kammad|Abū Ja'far Aḥmad ibn al‐Kammād	3c
 Ibne Alcardabus|Ibn al-Kardabūs	3ě
@@ -320,14 +318,14 @@ Aḥmad ibn Muḥammad Ibn al-Hayyāṭ|Ibn Al-Khayat	3Wǵ
 Ibn al-Khazin al-Katib	3W
 Ibn al-Khorasani	3W
 Ibn alkyzāny	3Wǵ
-Ibn al-Labbana	3Wǵ
+Ibn al-Labbana	3W
 Ibn al-Maghāzilī	3Wě
 Ibn al-Majdi	3ctǼ
 Ibn al-Malāḥimī	3W
-Ibn al-Mawlá	3Wǵ
+Ibn al-Mawlá	3W
 Ibn almiṭrān	3Ĕ
 Ibn al-Mufaddal al-Shibami	3Wcě
-Ibne Almujauir|Ibn al-Mujawir	3QWǵ
+Ibne Almujauir|Ibn al-Mujawir	3QW
 Ibn Al-Mukafa|Ibn al-Muqaffa'	2W
 Siraj al-Din al-Mulaqqin|Ibn al-Mulaqqin	3ě
 Ibn al-Mundhir	3c
@@ -336,24 +334,23 @@ Ibn al-Murabi	3W
 Ibn Al-Murahal	3W
 Ibn al-Múslima	3W
 al-Mubārak Ibn-Aḥmad Ibn-al-Mustaufī|Ibn al-Mustawfī	3Wěǵ
-Ibn al-Mutaqqinah	3Wǵ
+Ibn al-Mutaqqinah	3W
 ibne Anadim|Ibn al-Nadim	2Wě
 Ibn al-Nafis	2WfĔ
-Ibn al-Naḥwī	3Wǵ
+Ibn al-Naḥwī	3W
 Ibn al-Najjar|Muḥibb al-Dīn Ibn al-Najjār	3Wě
-Zayn al-Din ibn al-Wardi|Ibn Al Ouardy	3Wcyěǵ
 Ibn al-Qabisi	3Wǵ
 Ibn al-Qaisarani	3Wě
 Ibn al-Qalanisi	2ě
 Ibn Alqama	3ě
 Ibn al-Qârih	3W
 Ibn al-Qassar	3W
-Ibn al-Qatta' al-Siqilli|Ibn al-Qaṭṭā'	3Wěǵ
+Ibn al-Qatta' al-Siqilli|Ibn al-Qaṭṭā'	3Wě
 Ibn al-Qattan al-Baghdadi	3Wǵ
 Ibn al-Qawba'	3WĔ
 Ibn al-Qaysi al-Basti	3W
 Ibn al-Quff	3Ĕ
-Ibne Alcutia|Ibn al-Qūṭiyya	3Wěǵ
+Ibne Alcutia|Ibn al-Qūṭiyya	3Wě
 Ibn al-Rāhib	3W
 Ibn al-Raqqam	3ctĔ
 Ibn al-Rawandi	2Wf
@@ -368,12 +365,12 @@ Ibn al-Samman of Damasus	3W
 Ibn al-Sarraj	3cty
 Ibn al-Sayj	3Wcr
 Ibn al-Sha'ar	3Wěǵ
-Ibn al-Shajari	3Wǵ
+Ibn al-Shajari	3W
 Ibn al-Sharīf Dartarkhwān al-‘Ādhilī	3W
 Ibn al-Shatir	2ctǼ
 Ibn al-Shibl al-Baghdadi	3WĔǵ
 Ibn al-Shihna|Ibn aš-Šiḥna	3ě
-Ibn Al-Sid|Ibn al-Sīd al-Baṭalyawsī	3Wfǵ
+Ibn Al-Sid|Ibn al-Sīd al-Baṭalyawsī	3Wf
 Ibne Aciquite|Ibn al-Sikkit	3Wǵ
 Ibn al-Tarās	3W
 Ibn al-Tayyib	3WfĔ
@@ -384,9 +381,9 @@ Ibn al-Tuwayr	3Wě
 Ibn al-'Ulayf al-Makki	3W
 Ibn al-Uqlishi	3W
 Ibn al-Wafid	3cyĔ
-Ibn al-Wazir	3WǵǼ
+Ibn al-Wazir	3WǼ
 Ibn al-Ya'qoub al-Makki	3W
-Ibn al-Yasamin	3Wctǵ
+Ibn al-Yasamin	3Wct
 Ibn al-Zāghūnī	3ě
 Ibn al-Zahir al-Irbili	3Wǵ
 Ibn al-Zaqqaq	3Wǵ
@@ -397,7 +394,7 @@ Ibn Ammar	3EWXǵ
 Ibn Ammar al-Mawsilí	3ě
 Ibn an-Nahhas al-Halabi	3W
 Ibn Aqil	3c
-ibne Arabi|Ibn Arabi	1Wfǵ
+ibne Arabi|Ibn Arabi	1Wf
 Ibn Arafa	3cǼ
 Ibn Aranbuġā Al-Zaradkāsh	3c
 Ibn Asakir	2ě
@@ -422,23 +419,23 @@ Ibn Bassam al-Baghdadi	3Wǵ
 Ibn Batish	3Wǵ
 Ibn Battuta	1WǼ
 Ibn Báya Ensemble	3m
-Ibn Bayhas al-Kilabi	3Wǵ
+Ibn Bayhas al-Kilabi	3W
 Ibn Bazzaz	3W
 Ibn Bibi	3ě
 Ibn Birrī	3W
-Ibn Budayr	3Wěǵ
+Ibn Budayr	3Wě
 Ibn Buqayla	3Wě
 Ibn Buqlaris	3cy
 Ibn Burd al-Asghar	3W
 Ibn Butlan	2fĔ
 Ibne Xarafe Alcairauani|Ibn Charaf	3Wǵ
 Ibn Damirtash	3WĔǵ
-Ibn Daqiq al-Eid	3Wcǵ
+Ibn Daqiq al-Eid	3Wc
 Ibn Darraj al-Qastalli	3Wǵ
 Ibn Dawas al-Qina	3W
 Ibn Dhakwan	3m
 Ibn Dhamdham al-Kilabi	3Wǵ
-Ibn Dihya al-Kalby	3Wěǵ
+Ibn Dihya al-Kalby	3Wě
 Ibn Dionisio	3cy
 Ibn Dunaynir	3Wǵ
 Ibn Duqmāq	3Wě
@@ -451,12 +448,12 @@ Ibne Aljauzi|Abu al-Faraj ibn al-Jawzi	2Wfě
 Ibne Atame Alcufi	3ě
 ibne Catir|Ibn Kathir	2ě
 Ibne Cutaiba|Ibn Qutaybah	2Wě
-ibne Hajar de Ascalão|Ibn Hajar al-Asqalani	2WěǵǼ
+ibne Hajar de Ascalão|Ibn Hajar al-Asqalani	2WěǼ
 Ibne Hatim|Ibn Hatim	3ě
 Ibne Hibane|Ibn Hibban	2Ĕě
 Ibne Idari|Ibn Idhari	3ě
 Ibn-e-Insha	3WĴǵ
-Ibne Jubair|Ibn Jubayr	2Wǵ
+Ibne Jubair|Ibn Jubayr	2W
 Ibne Juzai|Ibn Yuzayy	3WěǵǼ
 Ibne Laia|Ibnu Lahi'ah	3c
 Ibn el-Furat	3ě
@@ -466,13 +463,13 @@ Ibne Mizan	3d
 Ibne Mucla|Ibn Muqla	2W
 Ibn-e-Safi	3Wǵ
 Ibne Salame Aljumai|Ibn Sallâm al-Jumahî	3W
-Ibne Tagribirdi|İbn Tanrıverdi	2WěǵǼ
-ibne Taimia|Ibn Taymiyyah	1Wǵ
+Ibne Tagribirdi|İbn Tanrıverdi	2WěǼ
+ibne Taimia|Ibn Taymiyyah	1W
 Ibne Uabe|Ibn Wahb	3W
 Ibne Xiabe Azuri|Ibn Shihab al-Zuhri	2ě
 Ibn Fallus	3ct
 Ibn Faradi	3ě
-Ibn Faraj al-Jayyani	3Wěǵ
+Ibn Faraj al-Jayyani	3Wě
 Ibn Farḥūn	3W
 Ibn Fathun	3Wmě
 Ibn Funduq	3Wctěǵ
@@ -492,16 +489,16 @@ Ibn Hamdun	3W
 Ibn Hammad al-Sanhadji|Ibn Hammad	3Wěǵ
 İbn Hamza	3W
 Ibn Hamza al-Maghribi	3ctǼ
-Ibn Harma	3Wǵ
+Ibn Harma	3W
 Ibn Hasnun	3m
 Ibn Hauqal|Ibn Hawqal	2W
-Ibn Hayyus|Ibn Hayous	3Wǵ
-Ibn Hazm	2Wcěǵ
+Ibn Hayyus|Ibn Hayous	3W
+Ibn Hazm	2Wcě
 Ibn ḥbws	3W
-Ibn Hijjah al-Hamawi	3Wǵ
-Ibn Hindu	3WfĔǵ
+Ibn Hijjah al-Hamawi	3W
+Ibn Hindu	3WfĔ
 Ibn Hisham|Ibn Hišām	2Wě
-Ibn Hisham Al-Ansari	3WǵǼ
+Ibn Hisham Al-Ansari	3WǼ
 Ibn Hubaysh	3cě
 Ibn Hudhayl	3W
 Ibn Ḥumayd al-Najdī	3ě
@@ -515,11 +512,11 @@ Ibn Inabah	3Wfě
 Ibn Isfandiyar	3ě
 Ibn Ishaq	2Wě
 Ibn Ishaq al-Tunisi	3c
-Ibn Jaber al-Andalusi	3Wǵ
+Ibn Jaber al-Andalusi	3W
 Ibn Jammaz	3m
 Ibn Jatima	3WĔě
 Ibn Jazla	3WĔ
-Ibn Jinni	3Wǵ
+Ibn Jinni	3W
 Ibn Jumay‘	3Ĕ
 Ibn Juzayy	3Wmǵ
 Ibn Kabar	3Wě
@@ -530,16 +527,16 @@ Ibn Kathir al-Makki	3m
 İbn Kennan	3W
 Ibn Khafaja|Ibn Khafājah	3Wǵ
 Ibn Khalaf al-Muradi	3ct
-Ibn Khaldun	1WcǵǼ
+Ibn Khaldun	1WcǼ
 Ibn Khalfun	3c
 Ibn Khallikan	2Wě
 Ibn Khamis al-Tilimsani	3Wǵ
 Ibn Khatib al-Nasiriya	3ě
-Ibn Khatib Daraya	3Wǵ
+Ibn Khatib Daraya	3W
 Ibn Khiyarah al-Mawa'ini	3W
 Ibn Khordadbeh	2Wmě
 Ibn Khosrov al-Ustad	3Wc
-Ibn kunāsah	3Wcǵ
+Ibn kunāsah	3Wc
 Ibn Lubbal al-Sharishi|Ibn Labbal al-Sharishi	3Wǵ
 Ibn Lankak	3Wǵ
 İbn əl-Müsənna	3c
@@ -557,14 +554,14 @@ Ibn Marzuban	3Ĕ
 Ibn Masawayh	2Ĕ
 İbn Masum	3W
 Ibn Maṭraf	3c
-Ibn Mayyādah	3Wǵ
+Ibn Mayyādah	3W
 Ibn Mazayyan	3c
 Ibn McDaniels	3EĪ
 Ibn Misjah	3m
-Ibn Misk Al-Sakhawi|Ibn Misk	3Wǵ
-Ibn Miskawayh	2Wcyěǵ
-Ibn mkāns	3Wǵ
-Ibn mknsh	3Wǵ
+Ibn Misk Al-Sakhawi|Ibn Misk	3W
+Ibn Miskawayh	2Wcyě
+Ibn mkāns	3W
+Ibn mknsh	3W
 Ibn Mu'adh al-Jayyani	3ct
 Ibn mubārak shāh	3W
 Ibn Mucana	3Wǵ
@@ -573,12 +570,12 @@ Ibn Muhaysin	3m
 Ibn Muhriz	3m
 Ibn Mujbar	3W
 Ibn Munadhir	3Wǵ
-Ibn Munjib al-Sayrafi	3Wěǵ
+Ibn Munjib al-Sayrafi	3Wě
 Ibn Mutarrif al-Tarafi	3W
-Ibn Muti al-Zawawi	3Wcǵ
+Ibn Muti al-Zawawi	3Wc
 Ibn Muyassar	3ě
 Ibn Nabatah al-Sa'di	3Wǵ
-Ibn Naja al-Erbili	3Wfǵ
+Ibn Naja al-Erbili	3Wf
 Ibn Nājī	3c
 Ibn Najib al-Hashemi	3W
 Ibn Naqiya al-Baghdadi	3Wǵ
@@ -593,17 +590,17 @@ Ibnor Riza	3mĒ
 Ibn Othman Al Maknassi	3Wě
 I. B. Novit︠s︡kiĭ	3c
 Ibn Qadi al-Jabal	3Wǵ
-Ibn Qādūs	3Wǵ
+Ibn Qādūs	3W
 Ibn Qafṭān	3W
 Abu al-Futuh Nasr al-Lakhmi|Ibn Qalāqis	3Wǵ
 Ibn Qani	3W
-Ibn Qasīm al-Ḥamawī	3Wǵ
+Ibn Qasīm al-Ḥamawī	3W
 Ibn Qulawayh	3Wě
 Ibn Qundus	3ft
 Ibn Quzman	3Wǵ
 Ibn Rachik	3Wǵ
 Ibn Rahmah al-Huwayzi	3W
-Ibn Razīn al-Tujībī	3Wěǵ
+Ibn Razīn al-Tujībī	3Wě
 Ibn Razqa	3Wǵ
 Ibn Rizam	3W
 Ibn Sab'in	3f
@@ -621,13 +618,13 @@ Ibn Sayyar al-Warraq	3W
 Ibn Selim el-Aswani	3QWě
 Ibn Shahin	3cě
 Ibn Shahriyar	3QW
-Ibn Shams al-khilāfah	3Wǵ
+Ibn Shams al-khilāfah	3W
 Ibn Shanabuz	3Wm
 Ibn Shaprut	3Ĕ
 Ibn Shihāb	3W
 Ibn Shihab al-Ukbari	3Wǵ
 Ibn Shuayb	3Wct
-Ibn Shuhayd	3Wǵ
+Ibn Shuhayd	3W
 Ibn Shukr Allāh	3W
 Ibn Sibat	3Wě
 Ibn Sinān al-Khafājī	3Wǵ
@@ -636,13 +633,13 @@ Ibn Sukkara	3Wǵ
 Ibn Surayj	3cm
 Ibn Tayy al-Faqani	3W
 Ibn Thabit	3m
-Ibn Tufail|Ibn Tufayl	2WfĔǵ
-Ibn Tumart|Abu Abd Allah Muhammad ibn Tumart ibn Abd Allah al-Mahdi	2Wfǵ
+Ibn Tufail|Ibn Tufayl	2WfĔ
+Ibn Tumart	2Wf
 Yusuf b. Muhammad Ibn Tumlus|Ibn Tumlus	3fĔ
 Ibnu al-Iflili	3W
 İbnü'd-Deyba	3ě
 Ibnu Jamil	3a
-Ibnu Kharuf	3Wǵ
+Ibnu Kharuf	3W
 İbnü'l-Annabi	3W
 İbnülemin Mahmut Kemal İnal	3Wě
 Ibnul Haider	3E
@@ -668,7 +665,7 @@ Ibn Yunus al-Misri	3Wě
 Ibn Yunus Nabati	3f
 Ibn Zabala	3ě
 Ibn Zafar	3Wf
-Ibn Zafir al-Azdi	3Wěǵ
+Ibn Zafir al-Azdi	3Wě
 Ibn Zamrak	3WǵǼ
 Ibn Zaqqa'ah	3Wcy
 Ibn Zaydan	3Wěǵ
@@ -682,7 +679,7 @@ Ibn Zurayq al-Baġdādī	3Wǵ
 Ibo	3mĒ
 İbo Aslan	3EMU
 Ibo Bonilla	3prs
-Ibob Tarigan	3aǲǳ
+Ibob Tarigan	3a
 Ibo de la Cortina y Roperto	3cp
 Ibodullo Mashrab	3am
 Ibogatura	3ā
@@ -712,7 +709,7 @@ Ibolya L. Kiss	3WĔ
 Ibolya Mehlmann	3E
 Ibolya Micziné Hamza	3p
 Ibolya Nagy	2Eap
-Ibolya Oláh	3EFjmǮ
+Ibolya Oláh	3EFjm
 Ibolya Papp	3a
 Ibolya Petrika	3Eī
 Ibolya Péva	3a
@@ -764,7 +761,7 @@ Ibon Zugasti Arrese	3EĬ
 I. Boogaard	3W
 Ibo Oziti	3E
 Ibor Bakar	3EFǢǪ
-Iborra	3Ȇ
+Iborra	3ȃ
 Ibo van de Poel|Ibo R. van de Poel	3f
 I Botanici	3mČ
 Ibou Dianko Badji|Ibou Badji	3EK
@@ -796,7 +793,7 @@ Ibragim Dadaev	3EFǬ
 Ibragim Elmurzaev	3E
 Ibragimgadzhi Suleimanov	3E
 Ibragimgandji Ibragimgandjiev	3E
-Ibragim Gasanbekov	3EFǮ
+Ibragim Gasanbekov	3EF
 Ibragim Ibragimov	3Ect
 Ibragim Ilyasov	3EM
 Ibragim Isaev	3W
@@ -815,7 +812,7 @@ Ibragim Shovkhalov	3E
 Ibragim Sigalov	3r
 Ibragim Todashev	3EM
 Ibragim Tsallagov	3EFǭ
-Ibraguimov	3ȇ
+Ibraguimov	3Ȅ
 Ibraheam Shraheali	3EFǬ
 Ibraheem Abdur-Razeq	3a
 Ibraheem Abul-Khashab	3W
@@ -835,9 +832,9 @@ Ibrahim	3EFĝ
 Ibrahima	3EFǢ
 Ibrahim Aarab	3EU
 Ibrahima Aya	3W
-Ibrahima Ba	3EFǪǯ
+Ibrahima Ba	3EFǪ
 Ibrahima Ba Eusebio	3EFǪ
-Ibrahima Bah	3EFǪǮ
+Ibrahima Bah	3EFǪ
 Ibrahima Bakayoko	3EFǢǪǮ
 Ibrahima Baldé	2EFWǢǪǮ
 Ibrahima Bamba	3EFǤ
@@ -864,17 +861,17 @@ Ibrahim Abdulai	3EĪ
 Ibrahim Abdulhalim	3ESc
 İbrahim Abdülkadir Mazini	3Wǵ
 Ibrahim Abdullah Al-Waleed	3Eī
-Ibrahim Abdul Razak	3EFǪǯ
+Ibrahim Abdul Razak	3EFǪ
 Ibrahim Abi-Ackel	3ĳ
 Ibrahim Abid Jamal	3W
 Ibrahim Abouleish	3cyǽ
-Ibrahima Breze Fofana	3EFǪǯ
+Ibrahima Breze Fofana	3EFǪ
 Ibrahim Abu an-Nadża	3E
 Ibrahim Abukari	3EFǪ
 Ibrahim Abu-Lughod	3ě
 Ibrahim Abu l-Yaqzan	3Wǵ
 Ibrāhīm Abyārī	3Wě
-Ibrahima Camara	2EFǧǪǯ
+Ibrahima Camara	2EFǧǪ
 Ibrahima Chérif Fofana	3EFǪ
 Ibrahima Cherif Haidara	3EK
 Ibrahima Cissé	2EFǢǪǯ
@@ -889,13 +886,13 @@ Ibrahim Adel	2EFǪǮ
 Ibrahim Aden Warsama	3EF
 Ibrahim Adewale	3EFǪ
 Ibrahima Diaby	3EFǢǪ
-Ibrahima Diallo	1EFKWcyǪǭǯ
+Ibrahima Diallo	1EFKWcyǪ
 Ibrahima Diarra	3EFgǪ
 Ibrahima Diaw	3E
 Ibrahima Diawara	3EFǪ
 Ibrahima Diédhiou	3EFǪ
 Ibrahima Dieng	3EFǪ
-Ibrahim Adil Shah II	3Wǵ
+Ibrahim Adil Shah II	3W
 Ibrahima Diomandé	3EF
 Ibrahima Dione	3EFǪ
 Ibrahim Adjie	3ĝ
@@ -906,7 +903,7 @@ Ibrahima Dramé	3EFǪ
 Ibrahima Fall	3Eī
 Ibrahima Fall Faye	3EK
 Ibrahima Fanny	3EFgǪ
-Ibrahima Faye	3CEFǪǭ
+Ibrahima Faye	3CEFǪ
 Ibrahim Afellay	1Cĥ
 Ibrahim Afissou	3EF
 Ibrahima Fofana	3EFǪ
@@ -914,7 +911,7 @@ Ibrahima Fofana Sory	3EFǪ
 İbrahim Agah Çubukçu	3c
 Ibrahim ag Alhabib	3m
 Ibrahim Aganović	3ct
-Ibrahima Gueye	2EFīǪǭ
+Ibrahima Gueye	2EFīǪ
 Ibrāhīm Aḥdab|al-Aḥdab	3W
 Ibrahim Ahmad	1EFWǵ
 Ibrahim Ahmad Abd al-Sattar	3ĝ
@@ -932,15 +929,15 @@ Ibrahima Idrissou	3E
 Ibrahim Ajibu Migomba	3EF
 Ibrahima Joel Diallo	3E
 Ibrahima Kassory Fofana	2Ǻ
-İbrahim Akdağ	3EFǯ
-Ibrahima Kebe	3EFpǪǯ
+İbrahim Akdağ	3EF
+Ibrahima Kebe	3EFpǪ
 Ibrahima Keita	3EFǪ
 Ibrahim Akello	3E
 İbrahim Akgül	3E
 Ibrahima Khalil Kaba	3ct
 İbrahim Akın	3EF
 Ibrahima Konaté	2Ĥ
-Ibrahima Koné	2EFǪǮǯ
+Ibrahima Koné	2EFǪǮ
 Ibrahim Al-Abdulghani	3EP
 İbrahim Alaettin Gövsa	3W
 Ibrahim al-Ajluni	3W
@@ -965,7 +962,7 @@ Ibrahim Al-Dawoud	3EF
 Ibrahim al-Dirawi	3W
 Ibrahim al-Fazari	3ct
 Ibrahim Al Gafar	3E
-Ibrahim Al-Ghanim	3EFǬǭ
+Ibrahim Al-Ghanim	3EFǬ
 Ibrahim al-Gharrawi	3W
 Ibrahim Al-Hafith	3EFg
 Ibrāhīm al-Ḥaǧarī	3W
@@ -996,7 +993,7 @@ Ibrahim Ali sadik	3Wm
 Ibrahim 'Ali Salman	3Wǵ
 Ibrahim Aliskan	3EFǩ
 Ibrahim Ali Tashna	3Wǵ
-Ibrahim Aliyu	3EFĝǪǮ
+Ibrahim Aliyu	3EFĝǪ
 Ibrahim al-Shiqr al-Jaafari|Ibrahim al-Jaafari	2Ǻ
 Ibrahim Al Jabin	3W
 Ibrahim al-Jaradi	3W
@@ -1017,7 +1014,7 @@ Ibrahim Alma	3EFgǬ
 Ibrahim Al-Mansoori	3EFǬ
 Ibrahim al-Marashi	3Wě
 Ibrahim Al-Maslamani	3cy
-Ibraim Almaucili|Ibrahim al-Mawsili	3Wmǵ
+Ibraim Almaucili|Ibrahim al-Mawsili	3Wm
 Ibrahim Al-Mesmari	3EFǬ
 Ibrahim Al-Moghanam	3EFǬ
 Ibrahim Al-Mukhaini	3EFgǬ
@@ -1031,7 +1028,7 @@ Ibrahima Lo	3W
 Ibrahim Al Otaybi	3EFǬ
 Ibrahim Al-Rabeeah	3E
 Ibrahim Alraheb	3W
-Ibrāhīm al-Riyāḥī	3Wǵ
+Ibrāhīm al-Riyāḥī	3W
 Ibrahim Al-Rumaihi	3EFǬ
 Ibrahim al-Saddiqi	3W
 Ibrahim al-Sakkouni	3W
@@ -1055,7 +1052,7 @@ Ibrahim al-Tayyar al-Ja'fari	3W
 Ibrahim Al-Telhi	3EFǬ
 Ibrahim Altynsarin	2W
 Ibrahim al-Urayyid	3Wǵ
-Ibrāhīm al-Usṭá	3Wǵ
+Ibrāhīm al-Usṭá	3W
 Ibrahim al-Wardani	3W
 Ibrahima Ly	3ct
 Ibrahim al-Yasin	3W
@@ -1064,19 +1061,19 @@ Ibrahim al-Zaarur	3W
 Ibrahim Al-Zawahreh	3EFǬ
 Ibrahim al-Zaybaq	3W
 Ibrahim Al-Zubaidi	3EFǬ
-Ibrahim Amada	3EFǪǮ
+Ibrahim Amada	3EFǪ
 Ibrahim Amadou	2EFǠǢǪǭǯ
 Ibrahima Maiga	3Eī
 Ibrahima Mamadou Ouane	3W
 Ibrahima Mamadou Sy	3EFǪ
-Ibrahima Mame N'Diaye	3EFǪǮ
+Ibrahima Mame N'Diaye	3EFǪ
 Ibrahima Mbaye	2EFaǪǭ
 Ibrahima Mbengue	3EKī
 Ibrahim Amil	3EF
 Ibrahim Amin	3E
 Ibrahim Amir	3W
 Ibrahima Nadiya	3EFǬ
-Ibrahima Ndiaye	2EFKǪǮǯ
+Ibrahima Ndiaye	2EFKǪ
 Ibrahima Ndione	3EF
 Ibrahima Niane	3EFǪǮ
 Ibrahima Niang	3EK
@@ -1093,10 +1090,10 @@ Ibrahima Sanogo	3a
 Ibrahima Sanoh	3EFǪ
 Ibrahima Sarr	3d
 Ibrahima Savane	3EFǢǪ
-Ibrahima Seck	3EFǢǪǯ
+Ibrahima Seck	3EFǢǪ
 Ibrahim `Ashk'	3Wǵ
 Ibrahim Ashur	3E
-Ibrahima Sidibe	3EFKǪǮ
+Ibrahima Sidibe	3EFKǪ
 Ibrahima Sissoko	3EFǢǪǯ
 Ibrahim Aslan	3W
 Ibrahim Aslanli|İbrahim Aslanlı	3EF
@@ -1106,7 +1103,7 @@ Ibrahima Sory Bangoura	3EFǪ
 Ibrahima Sory Conté	3EFǪ
 Ibrahima Sory Doumbouya	3EF
 Ibrahima Sory Sankhon	3EFǪ
-Ibrahima Sory Souaré	3EFǪǯ
+Ibrahima Sory Souaré	3EFǪ
 Ibrahima Sory Soumah	3EFǪ
 Ibrahima Sory Touré	3EF
 Ibrahima Soumah	3EF
@@ -1117,7 +1114,7 @@ Ibrahima Sy	3EFgǪ
 Ibrahim Ataimish	3Wǵ
 Ibrahima Tallé	3EFǪ
 Ibrahima Tamba	3E
-Birahima Tandia|Ibrahima Tandia	3EFǢǪǯ
+Birahima Tandia|Ibrahima Tandia	3EFǢǪ
 İbrahim Atasoy	3EF
 Ibrahima Thiam	3EFǪ
 Ibrahima Thioub	3ě
@@ -1127,7 +1124,7 @@ Ibrahima Toure|Ibrahim Touré	3EFǩǪǮ
 Ibrahima Traoré	2EFgǢǪ
 Ibrahim Awad	3E
 Ibrahima Wade	3Eī
-Ibrahima Wadji	3EFǪǮ
+Ibrahima Wadji	3EFǪ
 Ibrahim Awal	3EFǬ
 Ibrahim Awariki	3E
 Ibrahim Ayagi	3ě
@@ -1137,7 +1134,7 @@ Ibrahim Ayagi	3ě
 Ibrahim Azeri	3a
 Ibrahim Aziz	3EWī
 Ibrahim Ba	2EFǢǪ
-Ibrahim Babangida	2EFĝǪǯ
+Ibrahim Babangida	2EFĝǪ
 Ibrahim Babatunde	3EFǪ
 Ibrahim Badr	3m
 Ibrahim Badreldin-Sayed	3ET
@@ -1175,7 +1172,7 @@ Ibrahim Bin aqeel	3W
 İbrahim Bingöl	3EF
 Ibrahim bin Husain	3W
 Ibrahim bin Mansour Al-Turki	3W
-Ibrahim Bin Mohammed Al Midfa	3Wǵ
+Ibrahim Bin Mohammed Al Midfa	3W
 Ibrahim bin Saad al-Zuhri|Ibrahim ibn Sa'd al-Zuhri	3m
 Ibrahim Biogradlić	3CEFǭ
 Ibrahim Bisharat	3E
@@ -1213,7 +1210,7 @@ Ibrahim Chatta	3a
 Ibrahim Chechet	3m
 Ibrahim Chenihi	3EFǪ
 İbrahim Çiftçi	3E
-Ibrahim Cissé	2EFcǢǪǭ
+Ibrahim Cissé	2EFcǢǪ
 Ibrahim Cissoko	3EFǩǪ
 İbrahim Çolak	3EG
 Ibrahim Condé	3EF
@@ -1226,7 +1223,7 @@ Ibrahim Dadashov	3E
 İbrahim Dağaşan	3EF
 Ibrahim Dakhkilgov	3c
 Ibrahim Daldoum	3EFǬ
-Ibrahim Dalliu	3Wǵ
+Ibrahim Dalliu	3W
 Ibrahim Danlad	3EFgǪ
 Ibrahim Datuak Sangguno Dirajo	3W
 ibrahim dawud	3W
@@ -1238,8 +1235,8 @@ Ibrahim Desouki Abaza Pasha	3W
 Ibrahim D. Hoxha	3ě
 Ibrahim Diabate	3EFǪ
 Ibrahim Diakité	3EFǪ
-Ibrahim Diaky	3EFǪǬǯ
-Ibrahim Diallo	3EFǪǭ
+Ibrahim Diaky	3EFǪǬ
+Ibrahim Diallo	3EFǪ
 Ibrahim Diarra	2EFKǪ
 Ibrahim Dicko	3EF
 Ibrahim Din	3a
@@ -1275,7 +1272,7 @@ Ibrahim El Hakami	3am
 Ibrahim Elkabbani	3E
 Ibrahim El Kabir	3EFǪ
 Ibrahim El Kadiri	3EFǩ
-Ibrahim El-Masry	3EFǪǯ
+Ibrahim El-Masry	3EFǪ
 Ibrahim Elsadiq	3EF
 Ibrahim El-Sahn	3d
 Ibrahim el- Salahi	3p
@@ -1315,7 +1312,7 @@ Ibrahim Fawal	3W
 Ibrāhīm Fawzī	3W
 Ibrahim Fawzy	3am
 Ibrahim Fayad	3Ĕ
-Ibrahim Fazeel	3EFǯ
+Ibrahim Fazeel	3EF
 İbrahim Ferdi Coşkun	3EF
 Ibrahim Fofana	3EFKǪ
 Ibrahim Fofanah	3EFǪ
@@ -1330,7 +1327,7 @@ Ibrahim Gashi	3fě
 Ibrahim Geagea	3E
 İbrahim Genç	3EFg
 Ibrahim George Kheiralla	3c
-Ibrahim Ghaleb	3EFǬǯ
+Ibrahim Ghaleb	3EFǬ
 Ibrahim Ghanem	3E
 Ibrahim Ghannam	3p
 Ibrahim Githaiga	3ES
@@ -1347,7 +1344,7 @@ Ibrahim Haddad	3c
 Ibrahim Hadžić	3W
 Ibrahim Haggag	3m
 Ibrahim Hajtić	3EFǣ
-İbrahim Hakkı Erzurumi	3WcfĔěǵ
+İbrahim Hakkı Erzurumi	3WcfĔě
 İbrahim Hakkı Konyalı	3Wě
 İbrahim Hakkı Paşa	3W
 İbrahim Halil Baran	3Wǵ
@@ -1372,7 +1369,7 @@ Ibrāhīm Ḥasīb Ghālibī	3W
 Ibrahim Hassan	1CEFīǪ
 Ibrahim Hassan Dankwambo	3ě
 Ibrāhīm Ḥaydarī	3Wfě
-Ibrahim Hazazi	3EFǬǭ
+Ibrahim Hazazi	3EFǬ
 Ibrahim Hazimeh	3p
 Ibrahim Helal	3EFǪ
 Ibrahim Helmi Abd-elRahman	3Wc
@@ -1388,7 +1385,7 @@ Ibrahim Hussein	2CEFmpīǪ
 Ibrahim Ibali	3E
 Ibrahim Ibishi	3W
 Ibrahim ibn Abd al-Jalil al-Tabrizi	3W
-Ibrahim ibn Abd-Al·lah	3Wǵ
+Ibrahim ibn Abd-Al·lah	3W
 Ibrahim ibn Abi Bakr al-Ansari	3W
 Ibrahim ibn al-Mahdi	3Wmǵ
 Abu Ixaque Ibraim ibne Maomé ibne Abdalá ibne Mudabir|Ibrahim ibn al-Mudabbir	3Wǵ
@@ -1419,7 +1416,6 @@ Ibrahim Ilyas	3EF
 Ibrahim Imoro	3EFǪ
 Ibrahim Isfahanli	3a
 Ibrahim Ishaq	3W
-Ibrahim Ismail de Johor|Ibrahim Iskandar of Johor	2Ǻ
 Ibrahim Ismail|Ibrahim Ismail Muftah	3Eī
 Ibrahim Ismail Chundrigar	2fǽ
 Ibrahim Issa	3W
@@ -1437,7 +1433,7 @@ Ibrahim Jeilan	2Eī
 Ibrahim Jihad	3a
 Ibrahim Joned	3a
 Ibrāhīm Jubaira	3W
-Ibrahim Juma	2CEFǪǯ
+Ibrahim Juma	2CEFǪ
 Ibrahim Juma al-Fadhli	3Eī
 Ibrahim Junior Kuribara	3EFǬ
 Ibrahim Kabia	3Eī
@@ -1455,14 +1451,14 @@ Ibrahim Kamel	3E
 Ibrahim Kamel Refaat	3Wm
 Ibrahim Kamil	3EFǬ
 Ibrahim Kanaté	3EFǪ
-Ibrahim Kane	3EFǪǭ
+Ibrahim Kane	3EFǪ
 Ibrahim Kano	3EFǪ
 Ibrahim Kanté	3EFǪ
 Ibrahim Karabegović	3ě
 İbrahim Karaca	3W
 Ibrahim Karamoko	3EFǢ
-Ibrahim Kargbo	3EFǪǯ
-Ibrahim Kargbo Jr.	3EFǪǯ
+Ibrahim Kargbo	3EFǪ
+Ibrahim Kargbo Jr.	3EFǪ
 Ibrahim Karim	3r
 İbrahim Kaş	3EFǭ
 Ibrahim Kasule	3EFǪ
@@ -1502,7 +1498,7 @@ Ibrahim Koné	3EFgǪ
 Ibrahim Koneh	3EFǪ
 İbrahim Koray Arslan	3EF
 Ibrahim Korayiem	3E
-Ibrahim Koroma	3EFǪǭ
+Ibrahim Koroma	3EFǪ
 İbrahim Köse	3EF
 İbrahim Köseoğlu	3EF
 Ibrahim Kosepa	3EF
@@ -1523,7 +1519,7 @@ Ibrahim Letaief	3d
 Ibrahim Lotfy	3d
 Ibrahim Luksajri	3E
 Ibrahim Maalouf	2mĀēĨ
-Ibrahim Maaroufi	3EFǗǯ
+Ibrahim Maaroufi	3EFǗ
 Ibrahim Madaki	3CEFǪ
 Ibrahim Madhi	3m
 Ibrahim Madi	3EFaǢǪ
@@ -1539,7 +1535,7 @@ Ibrahim Mahmoud Tawfik	3E
 Ibrahim Mahmud Hamid	3E
 Ibrahim Mahmud Khalil	3W
 Ibrahim Mahmud Muhammad	3E
-Ibrahim Mahnashi	3EFǬǯ
+Ibrahim Mahnashi	3EFǬ
 Ibrahim Mahudhee	3EF
 Ibrahim Maiga	3EFamǪ
 Ibrahim Majid	3EFǬǭ
@@ -1561,7 +1557,7 @@ Ibrahim Maygaag Samatar	3ě
 Ibrahim Maza	2EFǣǪǮ
 Ibrahim Mbaye	2EFǢǪǮ
 Ibrahim Mchinda Madîhali	3EF
-Ibrahim Meer	3EFǬǭ
+Ibrahim Meer	3EFǬ
 Ibrahim Meité	3EFī
 Ibrahim Melhem	3W
 Ibrahim Mensah	3EFǪ
@@ -1583,7 +1579,7 @@ Ibrahim Mohammed Saleh	3Eī
 Ibrahim Mokhtari	3E
 İbrahim Mollaibrahimağaoğlu	3EF
 Ibrahim Morad	3EFǬ
-Ibrahim Moro	3EFǪǯ
+Ibrahim Moro	3EFǪ
 Ibrahim Mouchili	3EFǪ
 Ibrahim Mounkoro	3EFgǪ
 Ibrahim Moustafa	2E
@@ -1602,7 +1598,7 @@ Ibrahim Munib al-Pachachi	3W
 Ibrahim Munshi	3Wǵ
 Ibrahim Mursal	3Wa
 Ibrahim Mustapha	3EFǪ
-İbrahim Müteferrika	2Wcěǵ
+İbrahim Müteferrika	2Wcě
 Ibrahim Muti'i	3c
 Ibrahim Muzaffer	3E
 Ibrahim Nadir	3EF
@@ -1642,7 +1638,7 @@ Ibrahim Ouattara	3EFǪ
 Ibrahim Oweiss	3ě
 İbrahim Özdemir	3f
 İbrahim Özgür	3mn
-İbrahim Öztürk	3EFǭ
+İbrahim Öztürk	3EF
 Ibrahim Pačariz Biočak	3W
 İbrahim Parlayan	3EF
 Ibrahim Paxá|Ibrahim Pasha of Egypt	2ĝ
@@ -1665,7 +1661,7 @@ Ibrahim Quraishi|Ibrahim S. Quraishi	3p
 Ibrahim Qusaya	3EV
 Ibrahim Rabbaj	3EFǪ
 Ibrahim Rabimov	3CEFǬ
-Ibrahim Rachidi	3EFǢǭ
+Ibrahim Rachidi	3EFǢ
 İbrahim Raci Öksüz	3a
 Ibrahim Rahim	3W
 Ibrahim Rahimić	3CEF
@@ -1697,12 +1693,12 @@ Ibrahim Safi	3p
 İbrahim Şahin	3EF
 Ibrahim Sahloun	3m
 Ibrāhīm Ṣaḥrāwī	3W
-Ibrahim Said	3CEFǪǭ
+Ibrahim Said	3CEFǪ
 Ibrahim Saidau	3E
 Ibrāhīm Sakjahā	3W
-Ibrahim Salah	3EFǪǮǯ
+Ibrahim Salah	3EFǪǮ
 Ibrahim Saleh al-Kayyali	3W
-Ibrahim Salekhovich Tsey	3Wǵ
+Ibrahim Salekhovich Tsey	3W
 Ibrahim Salem	3r
 Ibrāhīm Ṣāliḥ Shukr	3W
 Ibrahim Salim Saad	3EFgǬ
@@ -1710,7 +1706,7 @@ Ibrahim Salisú	3EFǪ
 Ibrahim Salleh	3EFǬ
 Ibrāhīm Salqīnī	3W
 Ibrahim Samuel	1W
-Ibrahim Sangaré	2EFǢǪǮǯ
+Ibrahim Sangaré	2EFǢǪǯ
 Ibrahim Sanjaya	3EF
 Ibrahim Saounera	3EK
 Ibrahim Sarim Pasha|İbrahim Sarım Paşa	3W
@@ -1748,7 +1744,7 @@ Ibrahim Shudzandin	3E
 Ibrāhīm Shukr	3W
 Ibrahim Si Ammar	3EFǪ
 Ibrahim Sillah	3EFǪ
-İbrahim Şinasi	2Wǵ
+İbrahim Şinasi	2W
 Ibrahim Sirćo	3EF
 Ibrahim Sissoko	3EFǢǪ
 Ibrahim Škahić	3EF
@@ -1762,7 +1758,7 @@ Ibrahim Starova	3Ĕ
 Ibrahim Sued	3Ĳ
 Ibrahim Suhaimi	3E
 Ibrāhīm Sukayk	3W
-Ibrahim Sulemana	3EFǪǯ
+Ibrahim Sulemana	3EFǪ
 Ibrahim Sulley	3EF
 Ibrahim Sunday	3CEFǪ
 İbrahim Süreyya Yiğit	3W
@@ -1773,9 +1769,9 @@ Ibrahim Taaj Al Din	3EFǪ
 Ibrahim Tabaković	3c
 Ibrahim Tahir	3W
 Ibrahim Takahashi	1E
-Ibrahim Tall	3EFǢǪǭ
-Ibrahim Tankary	3EFǪǮ
-Ibrahim Tanko	3CEFǜǣǪǮ
+Ibrahim Tall	3EFǢǪ
+Ibrahim Tankary	3EFǪ
+Ibrahim Tanko	3CEFǜǣǪ
 Ibrahim Tannous	3ĝ
 İbrahim Tataroğlu	3E
 İbrahim Tatlıses	2adĒ
@@ -1795,7 +1791,7 @@ Ibrahim Touqan|Ibrāhīm tooqān	2Wǵ
 Ibrahim Torres Mayari	3E
 Ibrahim Tounkara	3E
 Ibrahim Touré	2EFǪǮ
-Ibrahim Traoré	1EFǢǪǯǺ
+Ibrahim Traoré	1EFǢǪǺ
 Ibrahim Tukiçi	3Om
 Ibrahim Turay	3E
 Ibrahim Turdi	3W
@@ -1838,7 +1834,7 @@ Ibrahim Yazdan Panah	3Eī
 Ibrahim Yehia	3EFǪ
 Ibrahim Yesilay	3Om
 İbrahim Yıldırım	3EKW
-İbrahim Yılmaz	3EFǮ
+İbrahim Yılmaz	3EF
 Ibrahim Youssef	3CEFǪ
 Ibrahim Youssef Al-Doy	3EFǬ
 Ibrahim Yusri	3a
@@ -1847,7 +1843,7 @@ Ibrahim Zadran	3E
 Ibrahim Zaher	3EFǪ
 Ibrahim Zaid	3EFgǬ
 Ibrahim Zakir	3W
-Ibrahim Zanjani	3Wǵ
+Ibrahim Zanjani	3W
 Ibrahim Zarman	3E
 Ibrāhīm Zaydān	3m
 Ibrahim Zeidan	3W
@@ -1858,7 +1854,7 @@ Ibrahim Zeynalov	3s
 Ibrahim Zubairu	3EFǪ
 Ibrahim Zukanović	3CEF
 Ibrahina Badji	3E
-Ibrăileanu	3ȇ
+Ibrăileanu	3Ȅ
 Ibraima Baldé	3EFǪ
 Ibraima So	3EFǪ
 Ibraim Bakhshish	3Wǵ
@@ -1869,7 +1865,7 @@ Ibraimo Mussagy	3E
 Ibrain Crombet	3E
 Ibrain Monteiro	3ĳ
 Ibrain Torres	3E
-Ibra Kébé	3EFǪǭ
+Ibra Kébé	3EFǪ
 Ibram Lassaw	3ps
 Ibram Samir	3a
 Ibram X. Kendi	3Wě
@@ -1883,8 +1879,7 @@ Ib Rasmussen	3r
 Ibrat Bahraichi	3W
 Ibroyim Yusupov|Ibrayım Yusupov	3Wǵ
 I Break Horses	3m
-Ibrehem Rahman	3Ǵ
-Ibréhima Coulibaly	3EFǪǯ
+Ibréhima Coulibaly	3EFǪ
 Ib Rehné	3a
 Ib Rhoden	3a
 Ib Riad	3mħ
@@ -1892,7 +1887,7 @@ Ibriam Dail	3EF
 Ibrica Jusić	3m
 Ibrium	3ǻ
 Ibriza Ma'ushi	3W
-Ibro	3Ȍ
+Ibro	3ȉ
 Ibro Genc	3EF
 Ibrohim Hamroboyev	3c
 Ibrohim Hamroqulov	3EX
@@ -1903,7 +1898,7 @@ Ibrohim Nurmonov	3ad
 Ibrohim Rahimov	3EFǬ
 Ibrohim Rasulov	3a
 Ibrohim Yusupov	3n
-Ibroihim Djoudja	3EFǪǮ
+Ibroihim Djoudja	3EFǪ
 Ibrokhimkhalil Yuldashev|Ibrokhimkhalil Yuldoshev	3EFǬ
 Ibrokhmjon Usmonovich Tagaev	3cy
 Ibro Lolov	3m
@@ -1934,11 +1929,11 @@ Ibtesam Badhrees	3cl
 Jan Baptist Tetar van Elven|I.B. Tetar van Elven	3p
 Ibticem Mostfa	3W
 Ibtihaj Muhammad	2E
-Ibtihāl	3Ȍ
+Ibtihāl	3ȉ
 Ibtihal Al-Khatib	3W
 Ibtihal El Serety	3am
 Ibtihal Salem	3W
-Ibtisam	3Ȍ
+Ibtisam	3ȉ
 Ibtisam Abdallah	3W
 Ibtisam Al-Hubail	3W
 Ibtisam al-Mutawakkil	3Wǵ
@@ -1952,14 +1947,14 @@ Ibtisam Mara'ana	3d
 Ibtisām Marhūn al-Ṣaffār	3W
 Ibtisam Sheikh	3E
 Ibtisam Zaoui	3E
-Ibtissam	3Ȍ
-Ibtissam Bouharat	3EFjǪǯ
+Ibtissam	3ȉ
+Ibtissam Bouharat	3EFjǪ
 Ibtissam Farjia	3E
 Ibtissam Jraidi	3EFjǪǮ
 Ibtissam Laaroussi	3a
 Ibtissam Marirhi	3E
 Ibtissam Tiskat	3am
-Ibtissem	3Ȍ
+Ibtissem	3ȉ
 Ibtissem Ben Mohamed	3EFjǪ
 Ibtissem Doudou	3E
 Ibtissem Guerda	3ad
@@ -1971,26 +1966,26 @@ Ib Tollberg	3p
 Ibubeleye Whyte	3EFjǪ
 Ibuchi Chukwu	3EFǪ
 Ibu Kasur	3m
-Ibuki	3ȃ
+Ibuki	3Ȁ
 Ibuki Amimoto	3a
 Ibuki Fujita	2EFǬǯ
 Ibuki Fukuda	3EK
 Ibuki Fukuyama	3cy
 Ibuki Furuta	3a
 Ibuki Hamano	3EĬ
-Ibuki Hara	3EFjǬǯ
+Ibuki Hara	3EFjǬ
 Ibuki Haruno	3a
 Ibuki Hirooka	3W
 Ibuki Hoshi	3Eǰ
 Ibuki Inoue	3EF
 Ibuki Kaneda	3a
 Ibuki Kido	3a
-Ibuki Kimura	3mǴ
+Ibuki Kimura	3m
 Ibuki Koizumi	3E
-Ibuki Konno	3EFǬǭ
+Ibuki Konno	3EFǬ
 Ibuki Matsushita	3EFǬ
 Ibuki Mori	3E
-Ibuki Nagae	3EFjǬǯ
+Ibuki Nagae	3EFjǬ
 Ibuki Oku	3EK
 Ibukishima Okiemon	3E
 Ibuki Suguro	3E
@@ -2006,7 +2001,7 @@ Ibukun Akinfenwa	3EF
 Ibukun Awosika	3W
 Ibula Ntantu	3ct
 Ibu Minaki	3a
-Iburg	3Ȃ
+Iburg	3ǿ
 Ibu Umesaki	3a
 Ibu Yamazaki	3EK
 Ib Vagn Hansen	3EĬ

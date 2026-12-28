@@ -51,8 +51,8 @@ Ferdi Miebach	3E
 Ferdi Müller	3E
 Ferdi Myumyunov	3EFg
 Ferdinal Courleux	3EKĪ
-Ferdinand	2nȂȆȍȏ
-Ferdinanda	3Ȏ
+Ferdinand	2nǿȃȊȌ
+Ferdinanda	3ȋ
 Ferdinand Aberer	3cy
 Ferdinand Abt	3rs
 Ferdinand Acatius	3c
@@ -490,7 +490,7 @@ Ferdinand Grapperhaus	3W
 Ferdinand Grautoff	3W
 Ferdinand Gregori	3Wa
 Ferdinand Gregorovič	3W
-Ferdinand Gregorovius	2Wěǵ
+Ferdinand Gregorovius	2Wě
 Ferdinand Greinecker	32hm
 Ferdinand Gremling	3W
 Ferdinand Griebel	3m
@@ -670,7 +670,7 @@ Ferdinand Kaufmann	3hmp
 Ferdy Kauffman|Ferdinand Kaufmann	3hm
 Ferdinand Kaup	3a
 Ferdinand Keilmann	3mrĨ
-Ferdinand Keller	2EFcpěǣǮ
+Ferdinand Keller	2EFcpěǣ
 Ferdinand Kessler	32mĨ
 Ferdinand Kettler	3ĝ
 Ferdinand Kettner	3p
@@ -718,7 +718,7 @@ Alexandre Ferdinand Kreutzer|Ferdinand Kreutzer	3p
 Ferdinand Krieger	3r
 Ferdinand Kringsteiner	3W
 Ferdinand Krish	3hm
-Ferdinand Kriwet	3Wǵ
+Ferdinand Kriwet	3W
 Ferdinand Kröger	3c
 Ferdinand Krüger	3W
 Ferdinand Kruis	3p
@@ -794,7 +794,7 @@ Ferdinand Lippich	3ct
 Ferdinand Lleshi	3EF
 Ferdinand Löber	3p
 Ferdinand Lochard	3p
-Ferdinand Lop	3Wǵ
+Ferdinand Lop	3W
 Ferdinand Lorber	3p
 Ferdinand Lot	3ě
 Ferdinand Lotheissen	3Wě
@@ -903,7 +903,7 @@ Ferdinand Nitsch	3p
 Ferdinand Niyongabo	3cy
 Ferdinand N. Kahler	3c
 Ferdinand Noack	3c
-Ferdinando	3ȍ
+Ferdinando	3Ȋ
 Ferdinando Abbri	3f
 Ferdinando Albano	3m
 Ferdinando Albertolli	3r
@@ -1135,7 +1135,7 @@ Ferdinand Oscar Leu	3hm
 Ferdinando Scarpa	3EFǤ
 Ferdinando Sebastiani	3m
 Ferdinando Seriolo	3EFgǤ
-Ferdinando Sforzini	3EFǝǤǮ
+Ferdinando Sforzini	3EFǝǤ
 Ferdinando Signorelli	3EFǤ
 Ferdinando Silvani	3p
 Ferdinando Simonatti	3Om
@@ -1160,8 +1160,8 @@ Ferdinand Otto Miksche	3W
 Ferdinand Otto Vollrath Lawätz	3W
 Ferdinand Otto Wolf	1Ecmy
 Ferdinando Ughelli	3W
-Ferdinandov	3ȇ
-Ferdinando Valencia	3amǴ
+Ferdinandov	3Ȅ
+Ferdinando Valencia	3am
 Ferdinando Valletti	3EFǑǤ
 Ferdinando Vicari	3Eī
 Ferdinando Vicentini Orgnani	3ad
@@ -1434,7 +1434,7 @@ Ferdinand Strejček	3W
 Ferdinand Strobel	3EX
 Ferdinand Stuck	3EP
 Ferdinand Stuflesser	3s
-Ferdinand Swatosch	3CEFǮ
+Ferdinand Swatosch	3CEF
 Ferdinand Tadra	3ě
 Fernand-Félix-Annet-Marie Taillardat|Ferdinand Taillardat	3ĝ
 Ferdinand Takáč	3W
@@ -1607,7 +1607,7 @@ Ferdinand Wollenschläger	3c
 Ferdinand Worms	3am
 Ferdinand Wrede	3mĨ
 Ferdinand Wurzer	3cĔ
-Ferdinandy	3ȇ
+Ferdinandy	3Ȅ
 Ferdinand Zacchi	3W
 Ferdinand Zach	3p
 Ferdinand Zajons	3EFǣ
@@ -1646,7 +1646,7 @@ Ferdi Tayfur	2WadĒ
 Ferdi Taygan	3ET
 Ferdi Tyteca	3E
 Ferdi Van Den Haute	3EĬ
-Ferdi Vierklau	3CEFǜǩǭ
+Ferdi Vierklau	3CEFǜǩ
 Ferdi Walther	3ps
 Ferdi Zeyrek	3r
 Ferd Kayser	3c
@@ -1670,12 +1670,12 @@ Ferdo Kleinmayr	3W
 Ferdo Kočevar	3W
 Ferdo Kovač	3s
 Ferdo Kovačević	3p
-Ferdo Kozak	3Wǵ
+Ferdo Kozak	3W
 Ferdo Livadić	3m
 Ferdomhnach Dall	3m
 Ferdo Milin	3CEF
 Ferdomnach	3Wp
-Ferdon	3Ȇ
+Ferdon	3ȃ
 Ferdoos Mohammed	3a
 Ferdo Pomykalo	3m
 Ferdo Quiquerez	3p
@@ -1701,12 +1701,12 @@ Ferdusi|Ferdowsi	1Wǵ
 Ferdows Kaviani	3a
 Ferd Pasaribu	3EFǩ
 Ferd Wirtz	3EG
-Ferdy	3ȏ
+Ferdy	3Ȍ
 Ferdy Agramonte	3Eī
 Ferdy Ali Arnaz	3a
 Ferdy Callewaert	3W
 Ferdy Doernberg	3muķ
-Ferdy Druijf	3EFǩǮ
+Ferdy Druijf	3EFǩ
 Ferdy Horrmeyer	3p
 Ferdy Kisters	3E
 Ferdy Mayne	3a

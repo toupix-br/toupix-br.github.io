@@ -1,4 +1,4 @@
-Marga	3māȇȏ
+Marga	3māȄȌ
 Marga Adama|Margareth Adama	3WmpĨ
 Marga Altstadt	3W
 Marga Ann Deighton	3a
@@ -44,7 +44,7 @@ Margalida Grimalt-Reynés	3a
 Margalida Munar i Munar	3W
 Margalida Pons Jaume|Margalida Pons i Jaume	3W
 Margalida Ramis	3cl
-Margalida Tous Binimelis	3Wǵ
+Margalida Tous Binimelis	3W
 Marga Lindt	3a
 Margalita Chakhnashvili|Margalita Chakhnashvili-Ranzinger	3ET
 Margalit Akavya	3W
@@ -63,11 +63,11 @@ Margalit Shilo	3ě
 Margalit Stander	3a
 Margalit Tzan'ani	3m
 Margalit Zinati	3a
-Margallo	3Ȅ
+Margallo	3ȁ
 Margalo Gillmore	3amǷ
 Marga López	2a
 Marga López Llull|Marga López	3EĬ
-Margalot	3ȅ
+Margalot	3Ȃ
 Marga L Rivas	3cly
 Margaluz	3am
 Marga Maasberg	3a
@@ -79,7 +79,7 @@ Marga Minco	3W
 Marga Müller	3W
 Marga Neirynck	3a
 Marganita Vogt-Khofri	3m
-Margański	3ȇ
+Margański	3Ȅ
 Marga Petersen	3Eī
 Marga Pettersson	3a
 Marga Preuter	3E
@@ -89,7 +89,7 @@ Mar García Rodríguez	3p
 Margar Davtyan	3W
 Margareete-Helge Otter	3cy
 Margareetta Haavisto	3E
-Margaret	2emĒȏ
+Margaret	2emĒȌ
 Margareta	3p
 Margareta Abrahamsson	3m
 Margareta Alströmer	3mp
@@ -167,7 +167,7 @@ Margaret Ahern	3W
 Margareta Hintermeier	3Om
 Margareta Hofvander	3p
 Margareta Högfors	3am
-Margareta Hudig-Frey	3Wǵ
+Margareta Hudig-Frey	3W
 Margareta Hürholz	3m
 Margareta Hyltén-Cavallius	3p
 Margareta Ihrén	3EK
@@ -231,7 +231,7 @@ Margaret-Ann Armour	3cl
 Margaret Ann Bradshaw	3cl
 Margaret Ann Courtney	3W
 Margaret Anne Barnes	3W
-Margaret Anne Florence	1aǴǷ
+Margaret Anne Florence	1aǷ
 Margaret Anne Knowles	3W
 Margaret Anne Schneider	1cy
 Margaret-Anne Storey	3cl
@@ -377,7 +377,7 @@ Margaret Bechard	3WĴ
 Margaret Beck	3E
 Margaret Becker	1mķ
 Margaret Beckett	2clǽ
-Margaret Belemu	3EFjǪǯ
+Margaret Belemu	3EFjǪ
 Margaret Bell	1EGĔ
 Margaret Bell-Byars	3m
 Margaret Bell Douglas	1cly
@@ -450,7 +450,7 @@ Margaret Burnet	3W
 Margaret Burnett|Margaret M. Burnett	3cl
 Margaret Burnham Geddes	3r
 Margaret Burns	3E
-Margaret Burroughs|Margaret Taylor-Burroughs	3Wǵ
+Margaret Burroughs|Margaret Taylor-Burroughs	3W
 Margaret Burton	3a
 Margaret Burvill	3E
 Margaret Busbee Shipp	3W
@@ -991,7 +991,7 @@ Margaret Grundy	3EN
 Margaret Guido	1cě
 Margaret Gurney	3clp
 Margaret Gwenver	3a
-Margaret Ha	3eȏ
+Margaret Ha	3eȌ
 Margaretha Adelmann	3W
 Margaretha Åsberg	3p
 Margaretha Baumann	3Eī
@@ -1061,7 +1061,7 @@ Margaretha Taal	3s
 Margaretha toe Boecop	3p
 Margaretha Ursula von Masmünster	3W
 Margaretha van Andel	3W
-Margaretha van Godewyk|Margaretha van Godewijk	3Wmpǵ
+Margaretha van Godewyk|Margaretha van Godewijk	3Wmp
 Margaretha van Norden	3EN
 Margaretha von Bahr	3n
 Margaretha von Plessen	3p
@@ -1080,7 +1080,7 @@ Margaret H. Bair	3ĝ
 Margareth Boury	3w
 Margareth Buzetti	3ĳ
 Margareth Clémenti	3a
-Margarethe	3ȏ
+Margarethe	3Ȍ
 Margarethe Adolphi	3a
 Margaret Healy	3m
 Margarethe Andersen	3a
@@ -1174,9 +1174,9 @@ Margaret Hiza Redsteer	3cl
 Margareth Kammerer	3muĀ
 Margareth Lanzinger	3cl
 Margaret H. Lippert	3WĴ
-Margareth Lobo Montão|Margareth Montão	3AEǴ
+Margareth Lobo Montão|Margareth Montão	3AE
 Margareth Måård	3m
-Margareth Madè	3aǴ
+Margareth Madè	3a
 Margareth Menezes	3İĳ
 Margaret H. Mitchell|Margaret Howell Mitchell	1cly
 Margaret Hoard	3p
@@ -1478,7 +1478,7 @@ Margaret McNaughton	3ě
 Margaret McWade	3aǷ
 Margaret M. Davies	1cy
 Margaret M. Drummond	3cly
-Margaret Mead	1Wcdǵ
+Margaret Mead	1Wcd
 Margaret Medlyn	3Om
 Margaret Mee	2p
 Margaret Meen	3p
@@ -1568,7 +1568,7 @@ Margarida da Hungria|Margaret of Hungary	2ė
 Margaret O'Flynn	3Ĕ
 Margaret of the Mother of God	3W
 Margarida de Valois|Margaret of Valois	1W
-Margarida de Angoulême|Margaret of Valois-Angoulême	1WǵǼ
+Margarida de Angoulême|Margaret of Valois-Angoulême	1WǼ
 Margaret O'Hagan Peterson|Margaret Peterson	3p
 Margaret O'Halloran	3Eī
 Margaret Ó hÓgartaigh	3Wě
@@ -1632,7 +1632,7 @@ Margaret Price	2EOm
 Margaret Priest	3p
 Margaret Prussing	3Wa
 Margaret P. Sinclair	3clt
-Margaret Purce	3EFjǬǮ
+Margaret Purce	3EFjǬ
 Margaret Purcell	3m
 Margaret Purdy	3E
 Margaret Quainoo	3a
@@ -1677,7 +1677,7 @@ Margaret Roberts	1W
 Margaret Robertson	1E
 Margaret Robinson	1cly
 Margaret Roc	3WĴ
-Margaret Roche	3amķǷ
+Margaret Roche	3amķ
 Margaret R. O'Donnell	3ET
 Margaret Tietjen|Margaret Rodriguez	3EFj
 Margaret Roller	3s
@@ -1783,7 +1783,7 @@ Margaret Steuart Pollard	3Wmǵ
 Margaret Stevenson	3W
 Margaret Stevenson Miller	3ě
 Margaret Stewart	1m
-Margarida Stuart|Margaret Stewart, Dauphine of France	2WǵǼ
+Margarida Stuart|Margaret Stewart, Dauphine of France	2WǼ
 Margaret Stickney Kendall	3p
 Margaret Stirewalt	3cly
 Margaret Stoddart	3p
@@ -1816,7 +1816,7 @@ Margaret Sweeney	3EN
 Margaret Swinnerton	3EĬ
 Margaret Sylvia Gilliland	3cy
 Margaret Synge Dryer	3r
-Margaretta	3ȍ
+Margaretta	3Ȋ
 Margaretta Angelica Peale	3p
 Greta Bowen|Margaretta Bowen	3p
 Margaretta Brucker	3WĴ
@@ -1862,7 +1862,7 @@ Margaret Thomson Wilson	3p
 Margaret Thorsborne	3c
 Margaret Tisdale	3cy
 Margaret Titcomb	3W
-Margaretto	3ȁ
+Margaretto	3Ǿ
 Margaret Todd	1EWĔĭ
 Margaret Tollerton	3E
 Margaret Tomkins	3p
@@ -1907,7 +1907,7 @@ Margaret Veronica Moses	3W
 Margaret Vickery	3m
 Margaret Vines	3a
 Margaret Visser	3W
-Margaret Vyner	3aǴ
+Margaret Vyner	3a
 Margaret Wade	3EKW
 Margaret Wade Labarge	3ě
 Margaret Wagar	3E
@@ -1972,7 +1972,7 @@ Margaret Wolfe Hungerford	3W
 Margaret Wolfson	3m
 Margaret Wolowicz	3EV
 Margaret Wood	1We
-Margaret Wood Bancroft	3acǷ
+Margaret Wood Bancroft	3ac
 Margaret Woodbridge	2EN
 Margaret Woodlock	3Eī
 Margaret Woodrow Wilson	2Wm
@@ -2015,7 +2015,6 @@ Margarida Clementina da Áustria|Archduchess Margarethe Klementine of Austria	2s
 Margarida Coimbra	3EX
 Margarida Coimbra do Nascimento	3ĳ
 Margarida Comas i Camps	3cly
-Margarida Corceiro	3Ǵ
 Margarida Cordeiro	3dĔ
 Margarida Cruz	3E
 Margarida de Ávila	3s
@@ -2032,7 +2031,7 @@ Margarida Gil	3ad
 Margarida Gois	3W
 Margarida Guerreiro	3m
 Margarida Guia	3Wam
-Margarida II da Dinamarca|Margrethe II of Denmark	1pǺ
+Margarida II da Dinamarca|Margrethe II of Denmark	1p
 Margarida Kendall	3p
 Margarida Lapa	3E
 Margarida Leitão	3d
@@ -2071,15 +2070,15 @@ Margarita Xirgu|Margarida Xirgu	2a
 Margarido de Brindisi|Margaritus of Brindisi	3Ě
 Marga Riégo	3a
 The Margarines	3m
-Mărgărint	3ȇ
-Mărgărit	3ȇ
+Mărgărint	3Ȅ
+Mărgărit	3Ȅ
 Margarita Abella Caprile	3Wǵ
 Margarita Abroskina	3a
 Margarita Agashina	3W
 Margarita Agreneva-Slavyanskaya	3Ohm
 Margarita Aguirre	3W
 Margarita Agullona	3W
-Margarita Al	3Wǵ
+Margarita Al	3W
 Margarita Alaverdyan	3m
 Margarita Albedil	3cl
 Margarita Alcantara	3W
@@ -2104,7 +2103,7 @@ Margarita Arosa|Marguerite Arosa	3p
 Margarita Artemievna Voronova	3cly
 Margarita Asquerino	3a
 Margarita Astray Reguera	3WmĨ
-Margarita Azurdia	3Wpsǵ
+Margarita Azurdia	3Wps
 Margarita Babadzanova	3E
 Margarit Abadjiev	3W
 Margarita Bakhshinyan	3Ĕ
@@ -2126,7 +2125,7 @@ Margarita Bogdanova	3ES
 Margarita Boladeras i Cucurella	3f
 Margarita Bondartseva	3cly
 Margarita Bonifacio	3E
-Margarita Borja	3Wǵ
+Margarita Borja	3W
 Margarita Bravo Hollis	3cly
 Margarita Breitkreiz	3a
 Margarita Brender Rubira	3r
@@ -2147,7 +2146,7 @@ Margarita Charrière	3r
 Margarita Chávez Barragán	3r
 Margarita Chávez Murguía	3pr
 Margarita Checa	3s
-Margarita Chernomyrdina	3EFjǯ
+Margarita Chernomyrdina	3EFj
 Margarita Chkheidze	3mĨ
 Margarita Chli	3cl
 Margarita Collinao	3EFj
@@ -2229,7 +2228,7 @@ Margarita Georgieva	3cl
 Margarita Gerasimova	3EV
 Margarita Geuer	3EK
 Margarita Gidion	3EFjǣ
-Margarita Gil Roësset	3Wsǵ
+Margarita Gil Roësset	3Ws
 Margarita Gimenez	3EFjĦ
 Margarita Glazunova	3m
 Margarita Gleba	3c
@@ -2397,7 +2396,7 @@ Margarita Ojeda	3cy
 Margarita Okatova	3n
 Margarita Orfila Pons	3cě
 Margarita Orlova	3E
-Margarita Ormotsadze	3Wǵ
+Margarita Ormotsadze	3W
 Margarita Oropeza	3W
 Margarita Ortega	3Wa
 Margarita Ortega Villa	3ě
@@ -2441,12 +2440,12 @@ Margarita Pracatan	3m
 Margarita Práxedes Muñoz	3WĔ
 Margarita Prieto Yegros	3Wě
 Margarita Pumpelly Smyth	3p
-Margarita Pushkina	3Wmķǵ
+Margarita Pushkina	3Wmķ
 Margarita Radinska	3m
 Margarita Ramos	3E
 Margarita Raun	3m
 Margarita Viktorovna Reoetova|Margarita Reutova	3p
-Margarita Reyes	3aǴ
+Margarita Reyes	3a
 Margarita Rioli-Slovtsova	3Om
 Margarita Ríos Farjat	3W
 Margarita Rivière	3W
@@ -2563,7 +2562,7 @@ Margarita Žukova	3E
 Margarit Babalyan	3a
 Margarit Babayan	3mĨ
 Mărgărit Blăgescu	3E
-Mărgăritescu	3ȇ
+Mărgăritescu	3Ȅ
 Margarit Grigoryan	3cy
 Margaritha de Groot	3EFjǩ
 Margarit Harutyunyan	3m
@@ -2603,7 +2602,7 @@ Margaryta Pryvalykhina	3EV
 Margaryta Yakovenko	3W
 Margaryta Zakharova	3E
 Margaryta Zhylina	3p
-Marga Scheide	3mǴ
+Marga Scheide	3m
 Marga Schiml	3Ohm
 Marga Spiegel	3W
 Marga Stipić	3W

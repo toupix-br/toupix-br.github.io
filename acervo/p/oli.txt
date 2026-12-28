@@ -1,13 +1,13 @@
-Oli	3CEFmǠǦǮȏ
+Oli	3CEFmǠǦȌ
 Olia Berger	3E
 Olia Breininger	3W
 Olia Burtaev	3E
 Oli︠a︡ Kharizanova	3cl
 Olia Lazaridou	3a
 Olia Lialina	3W
-Oliana	3ȍ
-Oliano	3ȍ
-Olías	3ȅ
+Oliana	3Ȋ
+Oliano	3Ȋ
+Olías	3Ȃ
 Olias Barco	3d
 Oliba	3Wct
 Oliba Gorriak	3mċ
@@ -45,7 +45,7 @@ Oliga Nedilea	3EK
 Holger Jacobaeus|Oliger Jacobaeus	3cyĔ
 Oli Gibson	3E
 Oli Green	3a
-Oligschläger	3Ȃ
+Oligschläger	3ǿ
 Óli Gunnar Gunnarsson	3Wa
 Óli Hansen	3EF
 Oli Hayhurst	3m
@@ -57,7 +57,7 @@ Oli Higginson	3a
 Oliinyk Oleksii Petrovych	3p
 Óli Jacobsen	3W
 Oli Jager	3E
-Olijnyk|Oliynyk	3ȇ
+Olijnyk|Oliynyk	3Ȅ
 Óli Jógvansson	3m
 Óli Johannesen	3EFǭ
 Oli Johnson	3EF
@@ -77,7 +77,7 @@ Olimjon Halimov	3m
 Olimjonov Rahim Olimjonovich	3c
 Olimjon Shomurodov	3EFǬ
 Olim Kurbanov	3EN
-Olim Navkarov	3EFǬǮ
+Olim Navkarov	3EFǬ
 Oli Morris	3E
 Óli Mortensen	3EN
 Oli Mould	3W
@@ -161,13 +161,12 @@ Olimpo López	3o
 Olimpo Mariotti	3Om
 Olim Shokirov	3EF
 Olim Usmon	3c
-Olin	3Ȋ
-Ólína	3ȏ
+Ólína	3Ȍ
 Ólína Andrésdóttír	3W
 Olina Dalseth	3Wm
 Olina Dmitrievna Venttsel|Olina Venttsel	3p
 Olina Francová	3ps
-Ólína Guðbjörg Viðarsdóttir	3EFjǕǭ
+Ólína Guðbjörg Viðarsdóttir	3EFjǕ
 Oldřiška Hátlová-Tylová|Olina Hátlová-Tylová	3E
 Olin Browne	3Eĭ
 Olin Carter III	3EK
@@ -175,14 +174,14 @@ Olin Chaddock Wilson	3c
 Olinda Allessandrini	3mĨ
 Olinda Beja	3Wǵ
 Olinda Bozán	3a
-Olinda Castielle	3mǴ
+Olinda Castielle	3m
 Olinda Celestino	3c
 Olinda Chávez Callirgos	3W
 Olinda Cho	3m
 Olinda Silvano Inuma|Olinda Silvano	3Wmp
 Olinda Yip	3EK
 Olinde Rodrigues	3ctě
-Olindo	3ȍ
+Olindo	3Ȋ
 Olindo Bitetti	3EFǝǤ
 Olindo Cozzio	3E
 Olindo Estevam	3d
@@ -215,7 +214,7 @@ Olinka Hrdy	3p
 Olinko Delorko	3W
 Olin Kreutz	3EĪ
 Olin Levi Warner	3s
-Oliņš	3ȇ
+Oliņš	3Ȅ
 Olin Sewall Pettingill Jr.|Sewall Pettingill	3cy
 Olin Smith	3EĪ
 Olinthus Gregory	3ct
@@ -237,13 +236,13 @@ Olinto Silva	3EĬ
 Olinus Nyhuus	3cy
 Olin Verhoog	3E
 Oli Peña	3EFjǬ
-Oli Pettigrew	3aǴ
+Oli Pettigrew	3a
 Oliphant	3m
 Oliphant Bell Miller	3cly
 Oliphant Chuckerbutty	3m
 Oliph Webb	3a
 Óli Poulsen	3m
-Oli Rahman	3EFǪǯ
+Oli Rahman	3EFǪ
 Oli Robinson	3EF
 Oli Rubow	3m
 Oli Udoh|Olisaemeka Udoh	3EĪ
@@ -275,11 +274,11 @@ Olival Freire Jr.	3ckě
 Olival Marques|Olival Henrique Marques de Souza	3ĳ
 Oliva López Arellano	3Ĕ
 Óli Valur Ómarsson	3EF
-Oliván	3ȅ
+Oliván	3Ȃ
 Oliva of Brescia	3ǻ
 Olivar Asselin	3W
-Olivares	3ȅ
-Olivarez	3ȅ
+Olivares	3Ȃ
+Olivarez	3Ȃ
 Oliva Sabuco|Oliva Sabuco de Nantes y Barrera	3Wf
 Oliva Singer	3m
 Olive Abercrombie	3a
@@ -369,7 +368,7 @@ Olive Lynda Bown Goin	3cy
 Olive Mahaut|Oda Mahaut	3E
 Olive M. Aldridge	3W
 Olive Mary Hilliard	3cly
-Olive May	2amǴ
+Olive May	2am
 Olive McFarland	3a
 Olive McKean	3EN
 Olive Mead	3m
@@ -379,7 +378,7 @@ Olive Moore	3W
 Olive Moorefield	3OamǷ
 Olive Morrell	3a
 Olive Mudie-Cooke	3p
-Olivencia	3ȅ
+Olivencia	3Ȃ
 Olive Nelson Russell	3mĨ
 Olive Nuhfer	3p
 Olive Nwosu	3d
@@ -393,8 +392,8 @@ Olive Percival	3W
 Olive Peterson	3E
 Olive Pink	3clyě
 Olive Price	3W
-Oliver	2mȅȎȏ
-Olivera	3mȅ
+Oliver	2mȂȋȌ
+Olivera	3mȂ
 Oliver Aasgaard	3EĬ
 Olivera Balašević	3Wa
 Olivera Baljak	3a
@@ -406,7 +405,7 @@ Oliver Acii	3Eī
 Olivera Ćirković	3EKW
 Oliver Ackermann	3mu
 Oliver Ackland	3a
-Oliver Acquah	3EFǪǭ
+Oliver Acquah	3EFǪ
 Oliver Adams	1a
 Oliver Adler	3EFgǣ
 Olive Rae	3a
@@ -419,7 +418,7 @@ Olivera Jevtić	2E
 Olivera Ježina	3a
 Olivera Jurić	3E
 Olivera Jurisic	3E
-Olivera Katarina	3WamǴǵ
+Olivera Katarina	3Wamǵ
 Olivera Kjorverziroska	3W
 Olivera Kostić	3EV
 Olivera Krivokapić	3EK
@@ -495,7 +494,7 @@ Oliver Barclay	3cy
 Oliver Barker	3cy
 Oliver Barnett	3EĪ
 Oliver Barratt	3s
-Oliver Barth	3EFǣǭ
+Oliver Barth	3EFǣ
 Oliver Bartlett	3C
 Oliver Batchelor	3E
 Oliver Batista Meier	3EFǣ
@@ -504,7 +503,7 @@ Oliver Baumann	2EFgǣ
 Oliver Becker	1Wd
 Oliver Beeck	3EĪ
 Oliver Beer	3CEFǣ
-Oliver Beerhenke	3aǳ
+Oliver Beerhenke	3a
 Oliver Behringer	3EĬ
 Oliver Bekker	3Eĭ
 Oliver Bell	1a
@@ -516,7 +515,7 @@ Oliver Paz Benítez|Oliver Benítez	3EFĦ
 Oliver Bennett	1EP
 Oliver Benson	3c
 Oliver Berben	3d
-Oliver Berg	1EFaǯ
+Oliver Berg	1EFa
 Olivér Berkes	3m
 Oliver Bernard	1W
 Oliver Bernd Steidle|Oliver Steidle	3mĀħ
@@ -527,7 +526,6 @@ Oliver Betke	3Wa
 Oliver Bevan	3p
 Oliver Bias	3EFǣ
 Oliver Biehler	3mē
-Oliver Bienkowski	3ǲ
 Oliver Bierhoff	2aǮ
 Oliver Biles	3a
 Oliver Bimber	3c
@@ -564,7 +562,7 @@ Oliver Bozanić	2EFǬǯ
 Olivér Brachfeld	3Wě
 Oliver Bradwell	3Eī
 Oliver Bratzke	3E
-Oliver Braude	3EFǭǯ
+Oliver Braude	3EF
 Oliver Braun	3EK
 Oliver Breite	3a
 Oliver Brennand	3E
@@ -586,7 +584,7 @@ Oliver B. Shallenberger	3c
 Oliver Bub	3ES
 Oliver Bücher	3EFgǣ
 Oliver Buchmueller	3c
-Oliver Buff	3EFǯ
+Oliver Buff	3EF
 Oliver Bukowski	3W
 Oliver Bullough	3Wě
 O. M. B. Bulman|Oliver Bulman	3cy
@@ -644,7 +642,7 @@ Oliver Cooper	1aǶ
 Oliver Cope	3Ĕ
 Oliver Copestake	3EF
 Oliver Corvino	3m
-Oliver Cotton	3Waǳ
+Oliver Cotton	3Wa
 Oliver Cox	3ě
 Oliver Crane	3ESW
 Oliver Crankshaw	3EF
@@ -680,7 +678,7 @@ Oliver deGray Vanderbilt	3EK
 Oliver Deiser	3ct
 Oliver de la Fosse	3a
 Oliver de la Paz	3W
-Oliver Deman	3EFǯ
+Oliver Deman	3EF
 Oliver Demming	3E
 Oliver Dempsey	3E
 Oliver Dench	3a
@@ -834,7 +832,7 @@ Oliver Gies	3EOVm
 Oliver Giesecke	3EĬ
 Oliver Gieth	3d
 Oliver Gildart	3E
-Oliver Gill	3EFǏǭ
+Oliver Gill	3EFǏ
 Oliver Gillberg	3Eĭ
 Oliver Gillie	3Wc
 Oliver Gilmour	3hm
@@ -1002,13 +1000,13 @@ Oliver Hüsing	3CEFǣ
 Oliver Hutton	3E
 Oliver Huyshe	3E
 Oliver Hynd	3EN
-Oliveri	3ȁ
+Oliveri	3Ǿ
 Oliveria Prescott	3Wm
 Oliver Ibielski	3ES
 Oliver Indra	3EV
 Oliver Ingraham Lay	3p
 Oliver Ingrosso	3Dm
-Oliverio	3Ȏ
+Oliverio	3ȋ
 Olivério Bazzani Filho	3BCEĠ
 Oliverio Cárdenas	3EĬ
 Oliverio Coelho	3W
@@ -1118,7 +1116,7 @@ Oliver Komarek	3EK
 Oliver Komaromy	3ES
 Oliver Konietzny	3a
 Oliver König	3EP
-Oliver Konsa	3EFǮ
+Oliver Konsa	3EF
 Oliver Kopiloff	3E
 Oliver Korch	3EF
 Oliver Korittke	3a
@@ -1128,7 +1126,7 @@ Oliver Kostić	3EK
 Oliver Kovačević	2EFg
 Olivér Kovács	3EFa
 Oliver Kraas	3E
-Oliver Kragl	3EFǣǯ
+Oliver Kragl	3EFǣ
 Oliver Krammer	3mħ
 Oliver Kranz	3mē
 Oliver Kratsch	3EP
@@ -1170,7 +1168,7 @@ Oliver Langton	3EP
 Oliver Lansley	3a
 Olivér Lantos	3m
 Oliver Laric	3s
-Oliver Larraz	3EFǬǯ
+Oliver Larraz	3EFǬ
 Oliver Larsen	3EF
 Oliver Lathe Gilbert	3cy
 Oliver Lauridsen	3E
@@ -1185,7 +1183,7 @@ Oliver Lazarus	3E
 Oliver L. Barrett	3s
 Oliver Leaman	3f
 Oliver Lederer	3CEF
-Oliver Lee	1EFaǯ
+Oliver Lee	1EFa
 Oliver Lee Jackson	1p
 Oliver Legipont	3ě
 Oliver Lehner	3EX
@@ -1339,7 +1337,7 @@ Olivér Nagy	22EFhm
 Oliver Narr	3EK
 Olivér Nechay	3c
 Oliver Neerland	3p
-Oliver Nelson	1hmĀĒēǾ
+Oliver Nelson	1hmĀĒē
 Oliver Neuville	2CEFǮ
 Oliver Newberry Chaffee	3p
 Oliver Newby	3E
@@ -1359,7 +1357,7 @@ Oliver Norqvist	3m
 Oliver North	2Wǽ
 Oliver Norwood	2EFǏǥǯ
 Oliver N. Shipley	3cy
-Olivero	3ȍȎ
+Olivero	3Ȋȋ
 Oliver Oakes	3EP
 Oliver Oberhammer	3EF
 Oliver Obolgogiani	3E
@@ -1373,16 +1371,16 @@ Oliver Đokić	3EF
 Oliver Okuliar	3E
 Oliver Oliva	3m
 Oliver Olof Marklund	3E
-Oliver Olsen	3EFǭ
+Oliver Olsen	3EF
 Oliver Olsson	3E
-Oliver Onions|Guido and Maurizio De Angelis	2Wmēǿ
+Oliver Onions|Guido and Maurizio De Angelis	2Wmē
 Oliver Opheim	3EFW
 Oliver Orav	3EV
 Oliver Orok	3E
 Oliver Orozco	3EFǫ
 Oliver Ortega	3EĮ
 Óliver Ortíz	3EFǫǬ
-Oliveros	3ȅ
+Oliveros	3Ȃ
 Oliver Oschkenat	3EFǣ
 Oliver Oswald	3a
 Oliver Otis Howard	2Wě
@@ -1444,7 +1442,7 @@ Oliver Pitcher	3E
 Olivér Pittner	3p
 Oliver Plaschka	3W
 Oliver Platt	2aǶ
-Oliver Pocher	3amǲǳ
+Oliver Pocher	3amǳ
 Oliver Podhorín	3EF
 Oliver Polak	3Wamħǳ
 Oliver Polkamp	3E
@@ -1463,7 +1461,7 @@ Oliver Pötzsch	3Wm
 Oliver Pough	3EĪ
 Oliver Praetorius	3E
 Oliver Pranjic	3EF
-Oliver Práznovský	3EFǭ
+Oliver Práznovský	3EF
 Oliver Price	3aǴ
 Oliver Proudlock	3e
 Oliver Provstgaard	3EF
@@ -1552,8 +1550,7 @@ Oliver Samuels	3aǳ
 Oliver Samuel Tonks	3ě
 Oliver Sandberg	3EFī
 Oliver Sandin	3E
-Oliver Sanne	3Ǵ
-Oliver Sarkic	3EFǮ
+Oliver Sarkic	3EF
 Oliver Sassella	3EK
 Oliver Šatný	3E
 Oliver Sauer	3a
@@ -1561,7 +1558,7 @@ Oliver Saunders	3E
 Oliver Savell	3a
 Oliver Sayler	3Wě
 Oliver Scarles	3EFǥ
-Oliver Schäfer	3CEFǣǭ
+Oliver Schäfer	3CEFǣ
 Oliver Schäffler	3cy
 Oliver Schaller	3E
 Oliver Schawe	3E
@@ -1711,12 +1708,12 @@ Oliver Suurorg	3EK
 Oliver Suvanto	3E
 Oliver-Sven Buder	3Eī
 Oliver Svendsen	3EFP
-Oliver Sykes	2WeķǴ
+Oliver Sykes	2Weķ
 Oliver Symons	3m
 Oliver Szerkus	3a
 Olivér Szőke	3a
 Oliver Szymanski	3E
-Olivert	3ȏ
+Olivert	3Ȍ
 Oliver Taats	3EV
 Olivér Tamás	3EF
 Oliver Tarbell Eddy	3p
@@ -1778,7 +1775,7 @@ Oliver Venno	3EV
 Oliver Vernon Aplin	3cy
 Oliver Vidin	3EK
 Oliver Vieten	3E
-Oliver Villadsen	3EFǭ
+Oliver Villadsen	3EF
 Oliver Vitouch	3ě
 Oliver Vitztum	3E
 Oliver V. Matthews	3cy
@@ -1899,12 +1896,12 @@ OliveTheBoy	3m
 Olive Thomas	2aǴǷ
 Olive Tilford Dargan	3Wǵ
 Olivet Taylor Sho	3aǴ
-Olivette	3Ȋȍ
+Olivette	3Ȋ
 Olivette Bice	3Eī
 Olivette Miller	3m
 Olivette Otele	3ě
 Olivette Thibault	3a
-Olivetti	2Ğȁ
+Olivetti	2ĞǾ
 Olivetti Herrera	3ı
 Olive Turney	3p
 Olive Wadham	3EN
@@ -1921,11 +1918,11 @@ Olive Wyndham	3a
 Olive Wyon	3W
 Olive Young	3a
 Olive Zorian	3m
-Olivi	3ȁ
-Olivia	2RamǴȍȎȏ
+Olivi	3Ǿ
+Olivia	2RamȊȋȌ
 Olivia Abderrhamanne	3Eī
 Olivia A. Cole	3W
-Olivia Addams	3Wmǲ
+Olivia Addams	3Wm
 Olivia Adriaco	3mr
 Olivia Graeve|Olivia A Graeve	3cl
 Olivia Ahn	3Ĕ
@@ -1987,7 +1984,7 @@ Olivia Brown	3aǷ
 Olivia Brunaux	3a
 Olivia Bucio	3a
 Olivia Buckingham	3W
-Olivia Buckland	3aǴ
+Olivia Buckland	3a
 Olivia Buckley	3mĨ
 Olivia Bunn	3E
 Olivia Burkhart	3a
@@ -2006,7 +2003,7 @@ Olivia Cattan	3W
 Olivia Cenizal	3a
 Olivia Center	3ET
 Olivia Chambers	3EN
-Olivia Chance	3EFjǬǮ
+Olivia Chance	3EFjǬ
 Olivia Chaney	3muĨ
 Olivia Chaumont	3r
 Olivia Chenery	3a
@@ -2022,7 +2019,6 @@ Olivia Coffey	3ES
 Olivia Cole	2WaǷ
 Olivia Colebourne	3E
 Olivia Collins	3a
-Olivia Colman	1ǳ
 Olivia Cooke	2a
 Olivia Coolidge	3WĴ
 Olivia Cordelia To	3am
@@ -2031,7 +2027,7 @@ Olivia Courtney	3EG
 Olivia Cowan	3Eĭ
 Olivia Crocicchia	3aǷ
 Olivia Crosby	3a
-Olivia Culpo	2aǲǴ
+Olivia Culpo	2aǴ
 Olivia Cummins	3EĬ
 Olivia Curry	3EU
 Olivia d'Abo	2am
@@ -2138,9 +2134,9 @@ Olivia Higgins	3E
 Olívia Hime	3wĉĸ
 Olivia Hjelmdahl	3a
 Olivia Hofmann	3E
-Olivia Holdt	3EFjǯ
+Olivia Holdt	3EFj
 Olivia Holm-Møller	3ps
-Olivia Holt	2amǴǷ
+Olivia Holt	2amǷ
 Olivia Hooker	3ě
 Olivia Horsfall Turner	3ě
 Olivia Howard Dunbar	3W
@@ -2155,7 +2151,7 @@ Olivia Jochum	3EG
 Olivia Johnson	3EFjǥ
 Olivia Jones	3Ea
 Olivia Joof Lewerissa	3a
-Olivia Jordan	3aǴǷ
+Olivia Jordan	3aǴ
 Olivia Junkeer	3a
 Olivia Kåhre	3EFj
 Olívia Kamper	3E
@@ -2186,7 +2182,6 @@ Olivia Leyva	3a
 Olivia Liang	3ad
 Olivia Lina Gasche	3a
 Olivia Lincer	3ET
-Olivia Lindegren	3ǲ
 Olivia Lindstedt	3EFj
 Olivia Lisko	3E
 Olivia Llewellyn	3a
@@ -2194,12 +2189,12 @@ Olivia Lobato	3m
 Olivia Loe	3ES
 Olivia Löfqvist	3E
 Olivia Lomenech Gill	3p
-Olivia Lonsdale	3admǴ
+Olivia Lonsdale	3adm
 Olivia Louvel	3m
 Olivia Lubis Jensen	3a
 Olivia Luccardi	3aǷ
 Olivia Lucia Carrescia	3d
-Olivia Lufkin	2mȀ
+Olivia Lufkin	2m
 Olivia Lukaszewicz	3ET
 Olivia Lum	3cl
 Olivia Luna	3a
@@ -2246,7 +2241,7 @@ Olivia Montauban	3EĬ
 Olivia Morreale	3mĀ
 Olivia Morris	3a
 Olivia Motta	3Ĕĳ
-Olivia Moultrie	3EFjǬǯ
+Olivia Moultrie	3EFjǬ
 Olivia Mowat	3E
 Olivia Mugove Chitate	3Eī
 Olivia Müller-Elmau	3a
@@ -2283,7 +2278,7 @@ Olivia Oprea	3EFj
 Olivia Oras	3ǲ
 Olivia Orchard	3EV
 Olivia Ormond	3a
-Olívia Ortiz	3EaǴ
+Olívia Ortiz	3Ea
 Olivia O'Toole	3EFj
 Olivia Overskov Jakobsen	3EĬ
 Olivia Owenson	3W
@@ -2359,7 +2354,6 @@ Olivia Sandoval	3a
 Olívia Santana	3ĳ
 Olivia Saragosa	3Om
 Olivia Schireson	3E
-Olivia Schneider	3ǲ
 Olivia Schoppe	3EĬ
 Olivia Schough	2EFjǮ
 Olivia Scott	3EFjǬ
@@ -2378,7 +2372,7 @@ Olivia Sjöblom	3EFj
 Olivia Skoglund	3W
 Olivia Smart	3E
 Olivia S. Mitchell	3ě
-Olivia Smith	3EFXjǞǬǯ
+Olivia Smith	3EFXjǞǬ
 Olivia Smoliga	3EN
 Olívia Soares da Silveira	3W
 Olivia Somerlyn	3dm
@@ -2442,7 +2436,6 @@ Olivia Wenzel	3Wm
 Olivia Wetterstrand	3a
 Olivia Whitlam	3ES
 Olivia Wik	3m
-Olivia Wilde	1Ǵ
 Olivia Williams	2W
 Olivia Wingate	3EFjǬ
 Olivia Wöckinger	3EWī
@@ -2460,12 +2453,12 @@ Olivia Yli-Juuti	3E
 Olivia Zafuto	3E
 Olivia Zalianty	3a
 Olivia Zechner	3E
-Olivia Zhu	3mǲǴ
+Olivia Zhu	3m
 Olivia Zúñiga	3Wǵ
 Olivie Blake	3W
 Olivie Lukášová	3EFgj
-Olivier	3ȏ
-Oliviera	3ȍ
+Olivier	3Ȍ
+Oliviera	3Ȋ
 Olivier Abbeloos	3Dm
 Olivier Abbou	3d
 Olivier Abel	3f
@@ -2503,7 +2496,7 @@ Olivier Aubin-Mercier	3EM
 Olivier Augrond	3a
 Olivier August	1E
 Olivier Aurenche	3c
-Olivier Auriac	3EFǢǯ
+Olivier Auriac	3EFǢ
 Olivier Auroy	3W
 Olivier Ayache-Vidal	3d
 Olivier Azam	3Ead
@@ -2549,7 +2542,7 @@ Olivier Benoît	3hmuĀ
 Olivier Bentajou	3W
 Olivier Benyahya	3W
 Olivier Béranger	3mu
-Olivier Bernard	1EFmīǢǭ
+Olivier Bernard	1EFmīǢ
 Olivier Bernasconi	3E
 Olivier Berné	3c
 Olivier Bernet	3m
@@ -2587,7 +2580,7 @@ Olivier Bonnaire	3EĬ
 Olivier Bonnaud	3a
 Olivier Bonnes	3EFǪǯ
 Olivier Boonjing	3d
-Olivier Bordaçarre	3Waǳ
+Olivier Bordaçarre	3Wa
 Olivier Bordas	3E
 Olivier Borderan	3Eī
 Olivier Borel	3EFǢ
@@ -2682,7 +2675,7 @@ Olivier Cinqualbre	3Wr
 Olivier Civelli	3c
 Olivier Claessens	3EF
 Olivier Claverie	3a
-Olivier Clément	1EPWěǵ
+Olivier Clément	1EPWě
 Olivier-Clément Cacoub	3r
 Olivier Clerc	3WmĀ
 Olivier Clergeau	3E
@@ -2711,13 +2704,13 @@ Olivier Cuendet	3hm
 Olivier Cugnon de Sévricourt	3E
 Olivier Culmann	3W
 Olivier Curier	3EĬ
-Olivier Custodio	3EFǯ
+Olivier Custodio	3EF
 Olivier Cuvellier	3a
 Olivier Cyran	3W
 Olivier Dacourt	2EFǗǝǢǯ
 Olivier Daguerre	3mu
 Olivier Dahan	2d
-Olivier Dall'Oglio	3CEFǢǭ
+Olivier Dall'Oglio	3CEFǢ
 Olivier Dame-Malka	3E
 Olivier Daniel	1WĴ
 Olivier Dansin	3E
@@ -2736,7 +2729,7 @@ Olivier Debré	3Wp
 Olivier Debroise	3Wd
 Olivier De Castro	1EFVǢ
 Olivier De Clerck	3cy
-Olivier De Cock	3EFǭ
+Olivier De Cock	3EF
 Olivier de Corancez	3W
 Olivier de Cuilly	3W
 Olivier de Funès	3a
@@ -2794,7 +2787,7 @@ Olivier Djappa	3EFǪ
 Olivier Doise	3m
 Olivier Dokunengo	3EFǢ
 Olivier Doleuze	3E
-Olivier Doll	3EFǭ
+Olivier Doll	3EF
 Olivier Domerg	3W
 Olivier Donard	3c
 Olivier Donval	3EĬ
@@ -2889,9 +2882,9 @@ Olivier Grenouilleau	3ě
 Olivier Grenson	3Wp
 Olivier Grimaud	3E
 Olivier Grolleau	3m
-Olivier Gruner	2EUaǴ
+Olivier Gruner	2EUa
 Olivier Guéant	3ct
-Olivier Guégan	3CEFǢǯ
+Olivier Guégan	3CEFǢ
 Olivier Guéguen	3EFǢ
 Olivier Guéret	3W
 Olivier Gui	3Eī
@@ -2954,7 +2947,7 @@ Olivier J. Hardy	3cy
 Olivier Josso	3W
 Olivier Jouvray	3W
 Olivier Jules Richard	1cy
-Olivier Juprelle	3mǲǴ
+Olivier Juprelle	3mǲ
 Olivier Ka	3WĴ
 Olivier Kaeppelin	3W
 Olivier Kahn	3c
@@ -3026,7 +3019,7 @@ Olivier Le Gendre	3W
 Olivier Legrand	3Wmp
 Olivier Legret	3EFǢ
 Olivier Legros	3cy
-Olivier Lejeune	3Waǳ
+Olivier Lejeune	3Wa
 Olivier Le May	1p
 Olivier Lemire	3W
 Olivier Lenglet	3E
@@ -3040,7 +3033,7 @@ Olivier Libaux	3mu
 Olivier Liegent	3ps
 Olivier Liégeois	3EP
 Olivier Lievremont	3E
-Olivier Liron	3Waǳ
+Olivier Liron	3Wa
 Olivier Lombard	3EP
 Olivier Lontchi	3EU
 Olivier Lorelle	3d
@@ -3153,7 +3146,7 @@ Olivier Nusslé	3mĨ
 Olivier Nyokas	3E
 Olivier N'Zi	3EFǪ
 Olivier Nzuzi|Linga	3EFǪ
-Oliviero	3ȍ
+Oliviero	3Ȋ
 Oliviero Angeli	3f
 Oliviero Beha	3W
 Oliviero Belcastro	3EFǤ
@@ -3188,14 +3181,14 @@ Oliviero Sorbini	3W
 Oliviero Troia	3EĬ
 Olivier Ouvrard	3EĬ
 Oliviero Visentin	3EFǝǤ
-Oliviero Vojak	3EFǒǝǮ
+Oliviero Vojak	3EFǒǝ
 Oliviero Zega	3EFǝǤ
 Olivier Pagès	3Waps
 Olivier Pain	3EP
 Olivier Pairoux	3d
 Olivier Pajot	3a
 Olivier Panchot	3d
-Olivier Pantaloni	3CEFǢǮ
+Olivier Pantaloni	3CEFǢ
 Olivier Paquet	3W
 Olivier Pardini	3EĬ
 Olivier Pascal	1cy
@@ -3271,7 +3264,7 @@ Olivier Revault d'Allonnes	3f
 Olivier Rey	3cft
 Olivier Reymond	3cy
 Olivier Richard	1ad
-Olivier Richters	3EaǴ
+Olivier Richters	3Ea
 Olivier Rieppel	3Wcy
 Olivier Rigaud	3r
 Olivier Ringer	3d
@@ -3351,7 +3344,7 @@ Olivier Soules	3ET
 Olivier Sourgens	3E
 Olivier Speltens	3W
 Olivier Spink Westcott	3cy
-Olivier Steiner	3Wǳ
+Olivier Steiner	3W
 Olivier Strebelle	3s
 Olivier Strelli	3e
 Olivier Sukiennicki	3EF
@@ -3366,7 +3359,7 @@ Olivier Tallec	3WĴ
 Olivier Tardy	3hm
 Olivier Tavernier	3E
 Olivier Tchatchoua	3EFǪ
-Olivier Tébily	3EFǢǪǭ
+Olivier Tébily	3EFǢǪ
 Olivier Temime	3mĀ
 Olivier ter Horst	3EFǩ
 Olivier Testa	3ENQ
@@ -3379,7 +3372,7 @@ Olivier Thiébaud	3W
 Olivier Thiébaut	3WĴ
 Olivier Thill	3EFǯ
 Olivier Thomas	1EFǢ
-Olivier Thomert	3EFǢǮ
+Olivier Thomert	3EFǢ
 Olivier Thouin	3m
 Olivier Tia	3EFǪ
 Olivier Tielemans	3EP
@@ -3445,8 +3438,8 @@ Olivija	3Ā
 Olivija Baleišytė	3EĬ
 Olivija Vjecorek	3m
 Olivinho Gomes	3W
-Olivio	3ȍ
-Olívio da Rosa	3BEġǯ
+Olivio	3Ȋ
+Olívio da Rosa	3BEġ
 Olívio Dutra	3ĳ
 Olívio Januário de Amorim	3ĳ
 Olívio Jekupé	3wĴ
@@ -3512,4 +3505,4 @@ Oliwka Brazil	3m
 Oli Wong	3m
 Oliya Clarkson	3E
 Oliynyk Leonid Artemovych	3d
-Olizarenko	3ȇ
+Olizarenko	3Ȅ

@@ -21,7 +21,7 @@ Jean Fauconnier	3W
 Jean Faulte	3r
 Jean Fauque	3Wm
 Jean-Faur Courrège	3p
-Jean|Jean Faure	2ampȄȏ
+Jean|Jean Faure	2ampȁȌ
 Jean Faure	3W
 Jean Faure du Serre	3W
 Jean Faurez	3d
@@ -44,7 +44,7 @@ Jean Feldmann	3cy
 Jean-Félicien Court	3W
 Jean Féline	3m
 Jean Felipe	1BEǟ
-Jean Felix	1amȍ
+Jean Felix	1amȊ
 Jean-Félix Adolphe Gambart	3c
 Jean-Félix Bapterosses	3c
 Jean-Félix Belinga Belinga	3W
@@ -85,7 +85,7 @@ Jean Féron	3W
 Jean Ferrand	3EĬ
 Jean Ferrandis	3hm
 Jean Ferrard	3m
-Jean Ferrari	3CEFĬǫǯ
+Jean Ferrari	3CEFĬǫ
 Jean Ferrat	2Wǵ
 Jean Ferré	3W
 Jean Ferreira Narde|Jean Narde	3ğĠĢǉ
@@ -159,7 +159,7 @@ Jean Fourié	3W
 Jean Fournel	3E
 Jean Fournet	3hm
 Jean Fournet-Fayard	3EFǢ
-Jean Fournier	2CEFampǢǳ
+Jean Fournier	2CEFampǢ
 Jean Fourton	3Wp
 Jean Fous	3p
 Jean Foussat	3E
@@ -173,7 +173,7 @@ Jean-Francis Auburtin	3p
 Jean-Francis Laglenne	3p
 Jean-Francis Samba	3EFǪ
 Jean Franco	1EWa
-Jean François	1EKcptyěȍ
+Jean François	1EKcptyěȊ
 Jean-François Abeloos	3s
 Jean-François Abramatic	3c
 Jean-François Achilli	3W
@@ -230,7 +230,7 @@ Jean-François Bège	3W
 Jean-François Bell	3EFǪ
 Jean-François Bellay	3p
 Jean-François Bellon	3m
-Jean-François Beltramini	3EFǔǢǮ
+Jean-François Beltramini	3EFǔǢ
 Jean-François Beltran	3E
 Jean-François Berdah	3ě
 Jean-François Bérenguer	3EP
@@ -301,7 +301,7 @@ Jean-François Casabonne	3a
 Jean François Casanovas	3a
 Jean-François Caudron	3E
 Jean-François Caujolle	3ET
-Jean-François Cayrey	3aǳ
+Jean-François Cayrey	3a
 Jean François Cels	3cy
 Jean-François Cerquand	3W
 Jean-François Cesarini	3a
@@ -407,7 +407,7 @@ Jean-François Du Resnel du Bellay|Jean-François Du Bellay du Resnel	3W
 Jean-François Dubessay	3E
 Jean-François Dubreuil	3EK
 Jean-François Ducay	3E
-Jean-François Ducis	3Wǵ
+Jean-François Ducis	3W
 Jean-François Dufour	3E
 Jean-François Dumoulin	3EP
 Jean-François Dunac	3EP
@@ -449,7 +449,7 @@ Jean-François Galmiche	3r
 Jean François Gamba	3W
 Jean-François Ganas	3p
 Jean-François Gardeil	3Om
-Jean-François Gariépy	3cyǲ
+Jean-François Gariépy	3cy
 Jean-François Garneray	3p
 Jean-François Garreaud	3a
 Jean François Gauthier	3WcyĔ
@@ -486,7 +486,7 @@ Jean-François Heisser	3hmĨ
 Jean-François-Henri Collot	3W
 Jean-François Henry	3EP
 Jean-François Hensgens	3d
-Jean-François Hernández	3EFǛǢǭ
+Jean-François Hernández	3EFǛǢ
 Jean-François Heurtier	3r
 Jean François Heymans	3cyĔ
 Jean-François Hoeben	3r
@@ -505,7 +505,7 @@ Jean-François Jarjavay	3Ĕ
 Jean-François Jarrige	3c
 Jean-François Jenny-Clark	3mĀĒ
 Jean-François Joanny	3c
-Jean-François Jodar	3CEFǢǭ
+Jean-François Jodar	3CEFǢ
 Jean-François Jodoin	3E
 Jean-François Jodry	3r
 Jean-François Jolibois	3ě
@@ -685,7 +685,7 @@ Jean-François Poupart	3W
 Jean-François Pradeau	3fě
 Jean-François Prigent	3EFǢ
 Jeanfrançois Prins	3mu
-Jean-François Provençal|Les Appendices	3admǳ
+Jean-François Provençal	3adm
 Jean-François Quint	3ct
 Jean-François Racine	3Er
 Jean-François Raffaëlli	2ps
@@ -819,7 +819,7 @@ Jean Fréchaut	3EĬ
 Jean Fréchet	3c
 Jean Freddi Greco	3EFǤ
 Jean Freddy Ranaivoarisoa	3cy
-Jean-Frédéric	3ȍ
+Jean-Frédéric	3Ȋ
 Jean-Frédéric Astié	3f
 Jean-Frédéric Aufschlager	3ě
 Jean-Frédérique-Auguste Lemière|Jean-Frédéric-Auguste Lemière de Corvey	3Wm
@@ -853,7 +853,7 @@ Jean-Frédéric Waldeck	3QWcp
 Jean Fredet	3ě
 Jean Freeman	3EN
 Jean Frélaut	3p
-Jean Frémon	3Wǵ
+Jean Frémon	3W
 Jean Frêne	3c
 Jean Frenette	3Ea
 Jean Freney	3cy

@@ -150,7 +150,7 @@ Martha Craig	1QW
 Martha Cranmer Oliver	3a
 Martha Crone	3cly
 Martha Cunz	3p
-Marthad	3Ȍ
+Marthad	3ȉ
 Martha Dambo	3E
 Martha Daniell Logan	3Wcly
 Martha Darley Mutrie	3p
@@ -267,7 +267,7 @@ Martha Gruening	3W
 Martha Grunenwaldt	3p
 Martha G. Thorwick	3Ĕ
 Martha Gual	3cly
-Martha Gularte	3Wamǵ
+Martha Gularte	3Wam
 Martha Gultom	3EN
 Martha Guthrie	3ET
 Martha Guzman-Partida	3clt
@@ -309,7 +309,7 @@ Martha Holliday	3a
 Martha Holmes	3cdy
 Martha Hooper Blackler Kalopothakes	3W
 Martha Howe-Douglas	3a
-Martha Hübner|Marta Hübner	3amǳ
+Martha Hübner|Marta Hübner	3am
 Martha Hudson	3Eī
 Martha Hughes Cannon	3Ĕ
 Martha Hyer	2aǷ
@@ -387,7 +387,7 @@ Martha Leffler-Burckard	3Om
 Martha Leivestad	3ǲ
 Martha Levisman	3rě
 Martha Liliana Hernandez	3Eī
-Martha Liliana Ruiz	3aǴ
+Martha Liliana Ruiz	3a
 Märtha Lilius-Tallroth	3r
 Märtha Lindlöf	3a
 Martha Lipton	3Om
@@ -422,7 +422,7 @@ Martha MacIsaac	2a
 Martha Mackintosh	3a
 Martha Madison	3a
 Martha Madrigal	3Wǵ
-Martha Mansfield	2aǴǷ
+Martha Mansfield	2aǷ
 Martha Manzano	3E
 Martha Marbo	3a
 Martha Marcela Mora	3cly
@@ -454,7 +454,7 @@ Martha Mejía	3E
 Martha Mellinger	3İ
 Martha Menchaca	3c
 Martha Méndez	3Eī
-Martha Mendonça	3Wǳ
+Martha Mendonça	3W
 Martha Meola	3İ
 Martha Mercader	3W
 Martha Read|Martha Meredith Read	3W
@@ -481,7 +481,7 @@ Martha Motte	3cly
 Martha Mott Kelley	3W
 Martha Moulsworth	3W
 Martha M. Robbins	3clyě
-Martha M. Simpson	3Wǵ
+Martha M. Simpson	3W
 Martha M. Stanley	1W
 Martha Muchow	3ě
 Martha Müller-Grählert	3W
@@ -543,7 +543,7 @@ Martha Picanes	3a
 Martha Pietsch	3EK
 Martha Pio	3ET
 Martha Platonoff	3p
-Martha Plimpton	2amǴǷ
+Martha Plimpton	2amǷ
 Martha Poindexter	3W
 Martha Poland Thurston	3W
 Martha Posno	3a
@@ -639,7 +639,6 @@ Martha Sigg-Böddinghaus	3ě
 Martha Silva	1EFaj
 Martha Simkins	3p
 Martha Simmonds	3W
-Martha Sitwell	3Ǵ
 Märtha Sjöholm	3p
 Martha S. Jones	1W
 Martha Skye Murphy	3m
@@ -654,7 +653,7 @@ Martha Sprackland	3W
 Martha Steffy Browne	3ě
 Martha Stephens	3ad
 Martha Stettler	3p
-Martha Stewart	1WamǴǷ
+Martha Stewart	1WamǷ
 Martha Stewart Leitch	3r
 Martha Stokkeland	3EĬ
 Martha Stone Hubbell	3WĴ
@@ -673,14 +672,14 @@ Martha Tausk	3W
 Martha Taylor	1E
 Martha Telepova-Texier	3cly
 Martha Telles	3p
-Martha Tembo	3EFjǪǯ
+Martha Tembo	3EFjǪ
 Martha Tena	3p
 Martha Tenorio	3Eī
-Martha Thomas	1EFjǮ
+Martha Thomas	1EFj
 Martha Thomases	3W
 Martha Thorne	3r
 Martha Tilston	3m
-Martha Tilton	3amǷ
+Martha Tilton	3am
 Martha Tjoe Nij	3W
 Martha Tjoe Ny	3Wmp
 Martha Tracy	3clĔ
@@ -703,7 +702,7 @@ Martha Verdín	3E
 Martha Vértiz	3p
 Martha Viana	3a
 Martha Vicinus	3Wě
-Martha Vickers	2aǴǷ
+Martha Vickers	2aǷ
 Martha Villalobos	3Eǰ
 Martha Violet Ball	3W
 Martha Visser't Hooft	3p
@@ -763,7 +762,7 @@ Martha Zein	3W
 Martha Zeller	3m
 Martha Ziegler	3a
 Martha Zweig	3Wǵ
-Marthe	3ȏ
+Marthe	3Ȍ
 Marthe Alycia	3a
 Marthe Andersson	3E
 Marthe Angot-Bracquemond	3m
@@ -866,7 +865,7 @@ Marthe Mercadier	3a
 Marthe Morisset Blackburn	3Wd
 Marthe Munsterman	3EFjǩ
 Marthe Mussine	3a
-Marthen	3ȏ
+Marthen	3Ȍ
 Marthe Nadar	3p
 Marthe Nadeau	3a
 Marthe N'Diaye	3EK

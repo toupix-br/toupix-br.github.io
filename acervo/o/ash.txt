@@ -1,4 +1,4 @@
-Ash	1SfgjlprstvąęĠƉƎƒ
+Ash	1SfgjlprstvąęĠƄƉƍ
 Asha	2SdefāĂ
 Ashaant	3fā
 Asha Barlow	3p
@@ -20,7 +20,7 @@ Ashakara	3fā
 Asham	3fĄ
 A Shaman's Story	3fĂď
 Ashamed	2fĄ
-Ashamed of Parents	3fƌ
+Ashamed of Parents	3f
 Ash and Dust	3l
 Ashangba Nongjabi	3f
 Ashani Sanket|Distant Thunder	2fĂ
@@ -32,7 +32,7 @@ Ashanti to Zulu	3l
 Asha O Bhalobasha	3fĀ
 Asha Odekar	3v
 Rêves de jeunesse|As Happy as Possible	3fĄ
-ASH: Archaic Sealed Heat	3gjĠƎ
+ASH: Archaic Sealed Heat	3gjĠƉ
 A Shared House	3Sr
 A Shared Life	3ă
 A Shark	3ă
@@ -40,7 +40,7 @@ A Shark Without Teeth	3Ą
 A#	3P
 A Sharp Intake of Breath	3Scr
 Asharq Al-Awsat	2J
-Ash Asylum	3gjĆƏ
+Ash Asylum	3gjĆƊ
 A Ovelha Choné, o Filme: A Quinta Contra-Ataca|A Shaun the Sheep Movie: Farmageddon	2fsĄĊ
 Ashbourne portrait	3q
 Ashburton Guardian	3J
@@ -57,21 +57,21 @@ Ashei	3v
 Ashelia B'nargin Dalmasca	3v
 Ashelin Praxis	3v
 A Shelter Among the Clouds	3fĄ
-Ashen	2gjĜğĠƎƏ
+Ashen	2gjĜğĠƉƊ
 Ashenden	3Sr
 Ashenden: Or the British Agent	3l
-Ashen Empires	3gjĠƏƑ
+Ashen Empires	3gjĠƊƌ
 Ashens and the Polybius Heist	3Ċ
 Ashen Victor	3M
 Asher	2fpĄċ
 Ashera	3v
 Asher Millstone	3p
-Asheron's Call	3gjƏ
-Asheron's Call 2: Fallen Kings	3gjƏ
+Asheron's Call	3gjƊ
+Asheron's Call 2: Fallen Kings	3gjƊ
 Asher Talos	3p
 Cinzas e Diamantes|The Ashes	3fď
 Cinzas|Ashes	3Sqr
-Ashes	1SflrĄďƀƌ
+Ashes	1SflrĄďž
 A She-Sailor	3Ă
 Cinzas E Sangue|Ashes and Blood	3fă
 Ashes and Bones	3ě
@@ -79,32 +79,32 @@ Popiól i diament|Ashes and Diamonds	2Čď
 Ashes and Diamonds	3l
 Ashes and Embers	3fĀ
 Ashes, Ashes	3l
-Ashes Cricket	3gjĜƏƐ
-Ashes Cricket 2009	3gjĜƎƏƐ
-Ashes Cricket 2013	3gjƏƐ
+Ashes Cricket	3gjĜƊƋ
+Ashes Cricket 2009	3gjĜƉƊƋ
+Ashes Cricket 2013	3gjƊƋ
 Ashes Falling	3Sr
 Ashes from the Sky	3făĄ
 Ashes in the Snow	3fĄ
 Ashes of Bikini	3l
-Ashes of Creation	3gjƏ
+Ashes of Creation	3gjƊ
 The Ashes of Eden	3Ě
-Ashes of Embers	3fƌ
-The Ashes of Empire	3gjƏ
+Ashes of Embers	3fƇ
+The Ashes of Empire	3gjƊ
 Ashes of Empire	3gj
-Ashes of Hope	3fƌ
-Ashes of Immortality	3gjĠƏƑ
-Ashes of Immortality 2	3gjĠƏ
-Ashes of Immortality 2: Bad Blood	3gjĠƏ
+Ashes of Hope	3f
+Ashes of Immortality	3gjĠƊƌ
+Ashes of Immortality 2	3gjĠƊ
+Ashes of Immortality 2: Bad Blood	3gjĠƊ
 Ashes of Inspiration	3f
-Ashes of Love|Heavy Sweetness, Ash-like Frost	2Sfrƌ
+Ashes of Love|Heavy Sweetness, Ash-like Frost	2Sfr
 Cenizas del paraíso|Ashes of Paradise	3fā
-Ashes of the Singularity	3gjƏ
+Ashes of the Singularity	3gjƊ
 Ashes of Three	3f
 Dung Che Sai Duk|Ashes of Time	2fā
-Ashes of Vengeance	3fƌ
+Ashes of Vengeance	3fƇ
 Ashes of Victory	3lĚ
 Ashes, the Movie	3f
-Ashes to Ashes	1SfgjlrāċđĒěğžƏ
+Ashes to Ashes	1SfgjlrāċđĒěğƊ
 Ashes to Honey	3fĄ
 Ashes to the Wind	3f
 Ashe Ubert	3v
@@ -120,7 +120,7 @@ Ashiaa la toshtra	3f
 Ashiana	3f
 Ashiarai Yashiki no Juunin Tachi	3M
 Ashibi	3J
-Ashido Kanou	3eƜ
+Ashido Kanou	3eƗ
 Ashi Dribbles Through	3M
 Ashi-Girl	3M
 Ashigumo	3ev
@@ -137,7 +137,7 @@ Ashina Uzumaki	3e
 A Shine of Rainbows	3fă
 Ashio kara Kita On'na	3Srĕ
 A Ship Bound for India|Skepp till Indialand	2f
-A Ship Comes In	2fƌ
+A Ship Comes In	2fƇ
 As Hiper Mulheres|The Hyperwomen	3bfĄ
 A Ship Is Born	3f
 A Ship Is Coming	3ă
@@ -147,10 +147,9 @@ Ashiq Qarib	3lo
 Ashirwad	3f
 Amor até às Cinzas|Ash Is Purest White	2fĄ
 Ashitaba-san Chi no Mukogurashi	3M
-Ashita Deatta Shōjo	3gjƏ
+Ashita Deatta Shōjo	3gjƊ
 Ashita Dorobō	3M
 Ashita e Free Kick|Free Kick Toward Tomorrow	3Sad
-Ashita e Kakeru Hashi	3ſ
 Ashita Ga Arusa	3Srĕ
 Ashita Kubi ni Narisō	3M
 Ashita, Mama ga Inai	3Srĕ
@@ -158,22 +157,19 @@ Ashita no 3600-byō	3M
 Ashita no Calendar	3Sad
 Ashita no Eleven-tachi	3Sadf
 Ashita no Familia	3M
-Ashita no Joe	2SadfgjĄďġƎƐ
+Ashita no Joe	2SadfgjĄďġƉƋ
 Ashita no Joe 2	3Sad
-Ashita no Joe - Makka ni moeagare!	3gjƎƐ
-Ashita no Joe - Masshiro ni moetsukiro!	3gjĜƐ
-Ashita no Kimi to Au Tame ni	3gjƏ
+Ashita no Joe - Makka ni moeagare!	3gjƉƋ
+Ashita no Joe - Masshiro ni moetsukiro!	3gjĜƋ
+Ashita no Kimi to Au Tame ni	3gjƊ
 Ashita no Nadja	3Sad
-Ashita no Prism	3ſ
-Ashita no Sora	3ſ
-Ashita no Yukinojou	3gjƏ
+Ashita no Yukinojou	3gjƊ
 Ashita o Tsuzuru Shashinkan	3M
 Ashita Tenki ni Naare	3M
 Ashita Tenki ni nāre	3Srĕ
 Ashita wa Ashita no Kaze ga Fuku	3f
-Ashita wa Ashita no Kimi ga Umareru	3Ɖ
+Ashita wa Ashita no Kimi ga Umareru	3Ƅ
 Ashita, Watashi wa Dareka no Kanojo	2MSrĕ
-Ashita wo Yume Mite	3ſ
 Ashite Ashiona	3fĊ
 A Shiver of Light	3ę
 Ashiya Dōman	3v
@@ -186,7 +182,7 @@ Ashkal	3fđ
 Ash Kane	3p
 Ashke	3fĄ
 Ashkenaz	3fă
-Ashkeron!	3gjƑ
+Ashkeron!	3gjƌ
 Ash Ketchum	3p
 Ashlaa	3fĄ
 The Ash Lad in the Hall of the Mountain King|Askeladden - I Dovregubbens hall	3fĄ
@@ -226,12 +222,12 @@ The Ash Morning	3Ă
 Ashnard	3v
 A Shock	3l
 A Shocking Accident	3f
-A Shocking Night	3fƌ
+A Shocking Night	3f
 A Shock to the System	3fāđ
 A Shoe Addict's Christmas	3Ĉ
-Ash of Gods: Redemption	3gjąĜƎƏ
+Ash of Gods: Redemption	3gjąĜƉƊ
 A Shoggoth on the Roof	3u
-Åshöjdens BK	3Srƒ
+Åshöjdens BK	3Srƍ
 Ashok	3ftăċ
 Ashoka	2fpă
 Ashoka Chakravarthy	3fĀ
@@ -248,7 +244,7 @@ As Horas Vulgares|The Vulgar Hours	3bfĄ
 Terra Franca|Ashore	3fĄ
 A Short Christian Doctrine	3l
 A Short Film About John Bolton	3fă
-A Short Hike	2gjĜƎƏƑ
+A Short Hike	2gjĜƉƊƌ
 A Short History of Astronomy	3l
 A Short History of Chinese Philosophy	3l
 A Short History of Decay	3fĄĊ
@@ -266,7 +262,7 @@ A Shot at Glory	3fă
 A Shot at Love with Tila Tequila II|A Shot at Love II with Tila Tequila	3SrĔ
 A Shot at Love with Tila Tequila	3SrĔ
 Um Tiro no Escuro|A Shot in the Dark	3făċ
-A Shot in the Dark	2fĊďƌ
+A Shot in the Dark	2fĊďƇ
 A Shot of Whisky	3Ą
 A Shoulder to Cry On	3Srĕ
 Ashour the Lion's Heart	3f
@@ -281,7 +277,7 @@ Ash & Pikachu	3M
 The Ashram	2flĄ
 Ashramavasika Parva	2l
 Ashram in Poona	3Ă
-A Shriek in the Night	3fƌ
+A Shriek in the Night	3fƇ
 Ashroonchi Zhali Phule	3l
 Ash-Shatat	3Sr
 Ash Shihabus Saqib	3l
@@ -303,8 +299,8 @@ Ashtavinayak	3f
 Ashte kashte	3jk
 Ashtishkel	3p
 The Ashtray	3l
-Ashtray Heart	3ſ
-Ashtrays and Heartbreaks	3ƀ
+Ashtray Heart	3Ž
+Ashtrays and Heartbreaks	3ž
 The Ash-tree	3l
 Ash Tuesday	3fă
 Ash Tyler	3p
@@ -320,7 +316,7 @@ Ashvamedhika Parva	2l
 Ashveil	3v
 Ash vs Evil Dead	2Sr
 Ashwak Naaeima	3Sr
-Ashwalkers: A Survival Journey	3gjƎƏƑ
+Ashwalkers: A Survival Journey	3gjƉƊƌ
 Ashwamedha	3fā
 Ashwamedham	3f
 Ashwaradham	3f

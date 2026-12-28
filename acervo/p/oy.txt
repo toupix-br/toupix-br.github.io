@@ -1,5 +1,5 @@
 Oy	3m
-Ōya	3ȃ
+Ōya	3Ȁ
 Oya Alasya	3a
 Oya Atalay Franck	3r
 Oya Aydoğan	3aǴ
@@ -9,11 +9,11 @@ Oyabun Fukuda	3m
 Oya Çapa	3EV
 Oya Ekici	3E
 Oya Germen	3W
-Oyagi	3ȃ
+Oyagi	3Ȁ
 Oya İnci	3a
 OYAK	3Ğ
 Oya Küçümen	3a
-Oyamada	3ȃ
+Oyamada	3Ȁ
 Ōyama Hokuri	3p
 Ōyama Iwao	2ĝ
 Oyama Tomoe	3f
@@ -26,7 +26,7 @@ Oyand de Condat	3ė
 Oyan Nəzəriani	3Eǰ
 Ōyano Urasumi	3W
 Oya Okar	3a
-Oyarzábal	3ȅ
+Oyarzábal	3Ȃ
 Oya Sensev	3a
 Oyasumi Hologram	3m
 Ōya Tyson	3a
@@ -38,7 +38,7 @@ Oybarchin Bakirova	3a
 Oybek	3Wǵ
 Oybek Abdugafforov	3EF
 Oybek Baltabaev	3EFǬ
-Oybek Bozorov	3EFǬǯ
+Oybek Bozorov	3EFǬ
 Oybek Erkinov	3EFǬ
 Oybek Kilichev	3EFǬ
 Oybek Mamazulunov	3EU
@@ -46,7 +46,7 @@ Oybek Rustamov	3EFǬ
 Oybek Shomurodov	3EFǬ
 Oybek Usmankhojaev	3EFǬ
 Oychir Cheung	3p
-Oydin	3Wǵ
+Oydin	3W
 Oydina Usmonova	3a
 Oydin Hojiyeva	3W
 Oydinniso	3W
@@ -80,7 +80,6 @@ Oyinlola Kayode	3EFǪ
 Oyinlomo Quadre	3ET
 Oyin Oladejo	3a
 Oyin Olugbile	3W
-Oyirum	3ǲ
 Öykü Çelik	3a
 Öykü Didem Aydın	3W
 Öykü Gürman	3am
@@ -327,7 +326,6 @@ Oyuun Sanjaasüren	3cl
 Øyvind Kvalnes	3Wfm
 Øyvind Leonhardsen	2CEFǐǚǯ
 Øyvind Lillehagen	3EaĬ
-Øyvind Loven	3ǳ
 Øyvind Lyslo	3mu
 Øyvind Mæland	3m
 Øyvind Mathisen	3EF
@@ -364,7 +362,7 @@ Oyuun Sanjaasüren	3cl
 Øyvind Staveland	3m
 Øyvind Støkker	3E
 Øyvind Storesund	3m
-Øyvind Storflor	3EFǮ
+Øyvind Storflor	3EF
 Øyvind Storli Hoel	3m
 Øyvind Strand	3Whm
 Øyvind Strømmen Kjerpeset	3Eī
@@ -386,6 +384,6 @@ Oyuun Sanjaasüren	3cl
 Øyvind Wold	3W
 Øyvinn Fløstrand	3E
 Øyvin Thon	3E
-Øyvor	3ȏ
+Øyvor	3Ȍ
 Øyvor Dalan Vik	3W
 Oyyarathu Chandu Menon	3W
