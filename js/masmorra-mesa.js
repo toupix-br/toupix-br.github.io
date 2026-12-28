@@ -9,7 +9,7 @@ let MESA_B = null;
 const MESA_MIN = [4, 6, 6, 6, 4, 2], MESA_FORA = /^(ci|hi)_|^mu_(opera|punk)|^mx_(matematico|revolucao|sitio_arq)$/;
 function mesaBanco(){
   if (!DESC.length) return [];   // as perguntas ainda não chegaram: não guarda a lista vazia
-  if (!MESA_B) MESA_B = DESC.filter(d => { if (!d.fonte || d.h || d.fam !== "curada" || MESA_FORA.test(d.id)) return false; const n = NIV.map(k => (d.fonte[k] || []).length);
+  if (!MESA_B) MESA_B = DESC.filter(d => { if (!d.fonte || d.h || d.sai || d.fam !== "curada" || MESA_FORA.test(d.id)) return false; const n = NIV.map(k => (d.fonte[k] || []).length);
     return n.reduce((s, x) => s + x, 0) >= 60 && n[0] + n[1] >= 14 && n.every((x, i) => x >= MESA_MIN[i]); });
   return CFG.lang === "pt" ? MESA_B : MESA_B.filter(d => d.en);
 }

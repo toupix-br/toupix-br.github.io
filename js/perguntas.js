@@ -48,7 +48,7 @@ const ELEM_G = [
   ["el_lantanideos", "Cite um lantanídeo (terra rara)", "Name a lanthanide", "Lanthanum Cerium Praseodymium Neodymium Promethium Samarium Europium Gadolinium Terbium Dysprosium Holmium Erbium Thulium Ytterbium Lutetium"],
   ["el_actinideos", "Cite um actinídeo", "Name an actinide", "Actinium Thorium Protactinium Uranium Neptunium Plutonium Americium Curium Berkelium Californium Einsteinium Fermium Mendelevium Nobelium Lawrencium"],
   ["el_1letra", "Cite um elemento químico cujo símbolo tem uma letra só", "Name a chemical element with a one-letter symbol", "Hydrogen Boron Carbon Nitrogen Oxygen Fluorine Phosphorus Sulfur Potassium Vanadium Yttrium Iodine Tungsten Uranium"],
-  ["el_simbolo", "Cite um elemento cujo símbolo NÃO começa com a mesma letra do nome em português (ex.: Na, sódio)", null, "Sodium Potassium Silver Gold Mercury Lead Tin Antimony Tungsten Phosphorus Sulfur Krypton Yttrium Ytterbium"],
+  ["el_simbolo", "Cite um elemento químico em que o símbolo começa com outra letra (ex.: sódio é Na)", null, "Sodium Potassium Silver Gold Mercury Lead Tin Antimony Tungsten Phosphorus Sulfur Krypton Yttrium Ytterbium"],
   ["el_lugar", "Cite um elemento químico com nome de lugar", "Name a chemical element named after a place", "Americium Berkelium Californium Darmstadtium Dubnium Europium Francium Gallium Germanium Hafnium Holmium Lutetium Magnesium Moscovium Nihonium Polonium Rhenium Ruthenium Scandium Strontium Tennessine Thulium Ytterbium Yttrium Terbium Erbium Copper"],
   ["el_pessoa", "Cite um elemento químico com nome de pessoa", "Name a chemical element named after a person", "Bohrium Copernicium Curium Einsteinium Fermium Flerovium Gadolinium Lawrencium Meitnerium Mendelevium Nobelium Oganesson Roentgenium Rutherfordium Seaborgium Samarium"],
   ["el_gases", "Cite um elemento que é gás na temperatura ambiente", "Name an element that is a gas at room temperature", "Hydrogen Helium Nitrogen Oxygen Fluorine Neon Chlorine Argon Krypton Xenon Radon"],
@@ -145,7 +145,7 @@ function getQ(id){
 }
 const qTxt = Q => (CFG.lang === "en" && Q.en) || Q.q;
 const aTxt = a => (CFG.lang === "en" && a.en) || a.nome;
-const pool = (h = false) => DESC.filter(Q => (CFG.lang === "pt" || Q.en) && !!Q.h === h && !Q.x6);   // em inglês ficam de fora as perguntas só em português
+const pool = (h = false) => DESC.filter(Q => (CFG.lang === "pt" ? !Q.soEn : Q.en) && !!Q.h === h && !Q.x6 && !Q.sai);   // em inglês ficam de fora as perguntas só em português
 // cavada do dia: 7 perguntas, iguais pra todo mundo no mesmo dia, com mistura: 3 escritas à mão, 1 de geografia, 1 de cidades, 2 de palavras
 const diaLocal = () => Math.floor((Date.now() - new Date().getTimezoneOffset()*60000) / 86400000);
 const hoje = diaLocal(), DIA0 = Date.UTC(2026, 10, 18) / 86400000, DIA_N = hoje - DIA0 + 1, N_DIA = 7;
@@ -342,8 +342,8 @@ const ACERVO = { am_esportista:"pE", es_craques:"pF", es_jogadoresbr:"pB", es_ba
   liga("p", 0x1c8, "jogador_vasco jogador_gremio jogador_internacional jogador_cruzeiro jogador_atletico_mg jogador_fluminense jogador_botafogo jogador_man_united jogador_liverpool jogador_milan jogador_juventus jogador_bayern jogador_psg jogador_chelsea jogador_arsenal jogador_inter_milao jogador_boca_river jogador_man_city jogador_tottenham jogador_atletico_madrid jogador_dortmund_ajax jogador_napoli_roma jogador_benfica_porto jogador_br_outros jogador_valencia_sevilla jogador_nba_classicos jogador_frances jogador_alemao jogador_italiano jogador_ingles jogador_espanhol jogador_portugues jogador_uruguaio jogador_holandes jogador_africano jogador_latino jogador_asia_eua zagueiro_famoso atacante_famoso meia_famoso lutador_wwe narrador_esportivo youtuber_gringo comediante_intl supermodelo poeta_estrangeiro ator_hollywood atriz_hollywood nobel_literatura fundador_religiao lider_mundial_atual pessoa_antiguidade pessoa_renascimento pessoa_seculo20 sobrenome_italiano sobrenome_alemao sobrenome_japones sobrenome_ingles sobrenome_espanhol sobrenome_frances sobrenome_russo sobrenome_asiatico sobrenome_holandes_nordico nome_ingles nome_japones nome_russo_arabe nome_italiano_frances nome_espanhol nome_alemao_holandes", "mx_");
   liga("o", 0x164, "musica_beyonce musica_rihanna musica_lady_gaga musica_eminem musica_coldplay musica_linkin_park musica_bruno_mars musica_ed_sheeran musica_ariana_grande musica_justin_bieber musica_metallica musica_elvis musica_legiao musica_titas musica_tim_maia musica_anitta musica_caetano_gil musica_chico_djavan musica_skank_paralamas musica_madonna_britney musica_stones_zeppelin musica_u2_bonjovi musica_guns_nirvana musica_anos70_intl musica_anos90_intl musica_anos2000_intl musica_anos2010_intl musica_br_anos2010 musica_kpop musica_rap_intl musica_latina musica_rock_classico musica_anime filme_grandes_diretores filme_astros_hollywood filme_classico_hollywood filme_animacao_outros jogo_nintendo jogo_pc_xbox jogo_esporte jogo_plataforma_aventura livro_juvenil personagem_mcu personagem_disney_moderno personagem_dreamworks personagem_animacao_adulta personagem_sitcom personagem_ya personagem_disney_channel personagem_serie_medica personagem_pokemon_anime personagem_bleach personagem_jojo personagem_anime_esporte personagem_fairy_tail personagem_anime_90 personagem_startrek_whovian personagem_series_2000 personagem_herois_80_90 personagem_quadrinho_europeu personagem_meninas_desenho lutador_tekken_kof", "mx_");
   liga("l", 0x1c0, "time_alemanha_franca time_portugal_holanda time_nordeste_norte time_sul_sudeste_menor", "mx_"); }
-function acervoDe(Q){ if (!Q) return null; const id = Q.id, d = ACERVO[id]; if (d) return { g:d[0], c:d[1], letra:"" };
-  const m = /^(.+)_l2?_([a-z]+)$/.exec(id), b = m && ACERVO[m[1]]; return b ? { g:b[0], c:b[1], letra:m[2] } : null; }
+function acervoDe(Q){ if (!Q) return null; const id = Q.id, d = ACERVO[id]; if (d) return { g:d[0], c:d[1], c2:d[2], letra:"" };   // c2 = letra de uma pergunta repetida que foi juntada nesta (dados-revisao.js)
+  const m = /^(.+)_l2?_([a-z]+)$/.exec(id), b = m && ACERVO[m[1]]; return b ? { g:b[0], c:b[1], c2:b[2], letra:m[2] } : null; }
 // o pedaço do começo do nome: os começos com muita gente são divididos ("ma" vira "mar", "mat"...); o _ marca nome que acaba ali
 const ACERVO_IDX = {};
 const acervoIndice = g => ACERVO_IDX[g] || (ACERVO_IDX[g] = pedaco("acervo/" + g, "indice").then(l => { if (!l) { delete ACERVO_IDX[g]; return null; } return new Set(l); }));
@@ -354,7 +354,7 @@ async function viaAcervo(Q, t){
   const ks = [...new Set([normKey(String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim().replace(ARTIGO, "")), normKey(t)])].filter(k => k.length > 1);
   let perto = null, duvida = false;
   for (const k of ks) { const arq = acervoArq(idx, k), ls = arq && await pedaco("acervo/" + A.g, arq); if (!ls) continue;
-    for (const l of ls) { const i = l.indexOf("\t"); if (i < 0 || l.indexOf(A.c, i + 2) < 0) continue;
+    for (const l of ls) { const i = l.indexOf("\t"); if (i < 0 || (l.indexOf(A.c, i + 2) < 0 && !(A.c2 && l.indexOf(A.c2, i + 2) >= 0))) continue;
       const nomes = l.slice(0, i).split("|"); if (A.letra && !letraOk(A, nomes[0])) continue;
       for (const n of nomes) { const kn = normKey(n);
         if (kn === k || normKey(n.replace(/^(O|A|Os|As|The)\s+/, "")) === k) return acervoResp(nomes[0], +l[i + 1], k);
@@ -516,6 +516,20 @@ function achaOutroJeito(input, Q){
   for (const [ks, m] of [[js.inteiro, ind.igual], [js.inteiro, ind.semVerbo], [js.semVerbo, ind.igual]]) for (const k of ks) { const r = m.get(k); if (r) return r; }
   return null;
 }
+/* 28/12 (revisão das perguntas): pergunta de FRASE ("uma frase que toda mãe fala"). Cada um escreve de um jeito, então vale quando o que a pessoa escreveu
+   tem todas as palavras importantes de uma resposta da lista, em qualquer tempo do verbo: "Cair da escada" = "Cair", "Já arrumou a cama?" = "Arruma essa cama".
+   Só nestas perguntas; nas outras, palavra a mais muda a resposta. Se servem várias, fica a que tem mais palavras em comum e, no empate, a mais comum. */
+const FRASE = new Set(["mx_mae_fala", "mx_da_vergonha", "mx_coisa_de_pai", "mx_mentira_comum"]), FRASEI = new WeakMap();
+const FRASE_FORA = new Set(("a o as os um uma uns umas e ou de do da dos das em no na nos nas num numa por pro pra pros pras para com sem que se me te lhe eu tu ele ela voce voces vc vcs nos eles elas meu minha meus minhas seu sua seus suas teu tua " +
+  "esse essa esses essas este esta isso isto aquele aquela aquilo ja ai la aqui ali so nao sim mais muito muita ser estar esta estou estava to ta tava tao foi era fui vai vou vao ir indo ter tem tenho tinha todo toda tudo quando como hoje bem ao").split(" "));
+const raizDe = w => { if (w.length < 4) return w; const r = w.replace(/(ando|endo|indo|aram|eram|iram|aria|eria|iria|ei|ou|eu|iu|am|em|ar|er|ir|as|es|is|os|a|e|i|o|u|s)$/, ""); return r.length < 3 ? w.slice(0, 3) : r; };
+const raizes = s => [...new Set(String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\(.*?\)/g, " ").split(/[^a-z0-9]+/).filter(w => w.length > 1 && !FRASE_FORA.has(w)).map(raizDe))];
+function achaFrase(input, Q){
+  let ind = FRASEI.get(Q); if (!ind || ind.n !== Q.lista.length) { ind = { n:Q.lista.length, l:[] };
+    for (const a of Q.lista) for (const n of a.nomes || [a.nome]) { const r = raizes(n); if (r.length > 1 || (r[0] || "").length > 2) ind.l.push([r, a]); } FRASEI.set(Q, ind); }
+  const tem = new Set(raizes(input)); let m = null;
+  for (const [r, a] of ind.l) if (r.every(x => tem.has(x)) && (!m || r.length > m[0].length || (r.length === m[0].length && a.tier < m[1].tier))) m = [r, a];
+  return m && m[1]; }
 function acha(input, Q){
   const vs = variantes(input); if (!vs.length) return null;
   for (const v of vs) { const r = Q.lista.find(a => a.chaves.includes(v)); if (r) return r; }
@@ -537,6 +551,6 @@ function acha(input, Q){
     if (comum && d >= 1) continue;   // palavra comum que existe ("salmo", "madre", "catar"): só vale se for o mesmo som da resposta
     if (real && k !== g && palavraReal(k)) continue;   // as duas são palavras que existem: é outra coisa, não erro de digitação
     if (d < bd) { bd = d; best = a; duvida = false; } else if (d === bd && best !== a) duvida = true; }
-  return best && !duvida ? best : null;
+  return best && !duvida ? best : FRASE.has(Q.id) ? achaFrase(input, Q) : null;
 }
 
