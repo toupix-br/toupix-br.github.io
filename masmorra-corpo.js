@@ -2,7 +2,7 @@
    O desenho do deus é uma imagem só. Aqui ele ganha movimento: respira, toma impulso, dá o bote, passa do ponto e assenta, tudo sem nenhum quadro novo.
    Como: a imagem é cortada em fatias deitadas e cada fatia escorrega um pouco pro lado, com os pés presos no chão. O corpo entorta que nem um galho no vento.
    POSE = { x, y (andar, em alturas dele; y pra cima), e (tamanho), a (estica pra cima, + ou achata, -), c (o tronco entorta pra um lado), g (inclina reto), r (serpenteia), v (vira de lado: 1 de frente, 0 de perfil), al (0 = sumiu), corta (0 a 1: quanto dele já se desfez, dos pés pra cima) }
-   ANDA[id] = como ele passeia pela sala durante a luta: [jeito, tempo de uma volta (ou de um passo) em ms]. Os jeitos estão em PASSO.
+   ANDA[id] = como ele passeia pela sala durante a luta: [jeito, tempo de uma volta (ou de um passo) em ms, até onde vai (em larguras dele)]. Os jeitos estão em PASSO.
    MOVE[id] = o ataque dele: cada parte da pose é uma TRILHA, uma lista de [ms, valor, jeito]. O golpe pega nas toupeiras em 820 ms (IMPACTO).
      jeito = como chega naquele valor: nada = macio; "e" = arrancando (devagar e depois rápido); "o" = freando (rápido e depois devagar); "l" = sempre igual.
    Deus novo: ponha em MOVE um dos jeitos prontos (martelo, investida, ceifa, arremesso, conjura, danca, bote, raiz), com o lado pra onde ele bate (1 = direita da tela, -1 = esquerda), e em ANDA o passeio dele.
@@ -75,8 +75,8 @@
     balanca: (t, p) => { const w = t / p * PI2; return { x: .4 * S(w), y: .008 * S(w * 2), e: 1 + .035 * S(w + .7), c: .06 * S(w * 2 + .4) + .02 * S(w * 5), g: .02 * CO(w), a: .022 * S(w * 3), r: .012 * S(w * 2 + 1) }; }   // raiz no chão ou trono: quem vai e vem é o corpo
   };
   const ANDA = {
-    zeus: ["voa", 8200], poseidon: ["surfa", 7000], hades: ["voa", 9600], atena: ["voa", 8800], thor: ["surfa", 6200], loki: ["danca", 6000], anubis: ["voa", 8000], quetzal: ["balanca", 6200], hermes: ["voa", 4600], apolo: ["balanca", 7000], ares: ["anda", 520], gaia: ["balanca", 7600], cronos: ["anda", 780], atlas: ["balanca", 8400], tifao: ["balanca", 5600],
-    odin: ["voa", 9800], hela: ["anda", 640], tyr: ["anda", 560], fenrir: ["ronda", 6400], jorm: ["ronda", 8000], ra: ["surfa", 9000], osiris: ["balanca", 7800], seth: ["anda", 600], thoth: ["voa", 9000], amaterasu: ["voa", 9400], tsukuyomi: ["voa", 10400], susanoo: ["anda", 500], raijin: ["danca", 5200], fujin: ["voa", 5400], izanagi: ["surfa", 9600], brahma: ["voa", 10000], shiva: ["danca", 4800], ganesha: ["danca", 7600]
+    zeus: ["voa", 8200, .2], poseidon: ["surfa", 7000, .2], hades: ["voa", 9600, .3], atena: ["voa", 8800, .24], thor: ["surfa", 6200, .22], loki: ["danca", 6000, .34], anubis: ["voa", 8000, .3], quetzal: ["balanca", 6200, .3], hermes: ["voa", 4600, .34], apolo: ["balanca", 7000, .3], ares: ["anda", 520, .34], gaia: ["balanca", 7600, 0], cronos: ["anda", 780, .3], atlas: ["balanca", 8400, 0], tifao: ["balanca", 5600, .3],
+    odin: ["balanca", 7600, 0], hela: ["anda", 640, .34], tyr: ["anda", 560, .34], fenrir: ["ronda", 6400, .26], jorm: ["ronda", 8000, .14], ra: ["surfa", 9000, .2], osiris: ["balanca", 7800, .3], seth: ["anda", 600, .26], thoth: ["voa", 9000, .3], amaterasu: ["voa", 9400, .28], tsukuyomi: ["voa", 10400, .26], susanoo: ["anda", 500, .3], raijin: ["danca", 5200, .3], fujin: ["voa", 5400, .28], izanagi: ["surfa", 9600, .16], brahma: ["voa", 10000, .2], shiva: ["danca", 4800, .22], ganesha: ["danca", 7600, .24]
   };
 
   /* ----- a pose de cada momento ----- */
@@ -85,6 +85,8 @@
   const fase = id => id.length * 1.7 + id.charCodeAt(0), respira = (p, id, T, k = 1) => { const o = fase(id); return { ...p, a: p.a + k * .008 * Math.sin(T / 780 + o), c: p.c + k * (.012 * Math.sin(T / 1500 + o) + .004 * Math.sin(T / 610 + o)), r: p.r + k * .0022 * Math.sin(T / 900 + o), f: p.f || T / 420 }; };
   const soma = (p, q, k = 1) => ({ x: p.x + (q.x || 0) * k, y: p.y + (q.y || 0) * k, e: p.e * (1 + ((q.e || 1) - 1) * k), a: p.a + (q.a || 0) * k, c: p.c + (q.c || 0) * k, g: p.g + (q.g || 0) * k, r: p.r + (q.r || 0) * k, v: p.v * (1 + ((q.v || 1) - 1) * k), al: (p.al == null ? 1 : p.al) * (1 + ((q.al == null ? 1 : q.al) - 1) * k), f: p.f || q.f || 0 });
   const dif = (p, q) => ({ x: p.x - q.x, y: p.y - q.y, e: p.e / q.e, a: p.a - q.a, c: p.c - q.c, g: p.g - q.g, r: p.r - q.r, v: p.v / q.v });
+  // até onde ele anda, em pontos: a parte da largura dele que está na ANDA (0 = sentado, ajoelhado ou de raiz no chão: só o corpo mexe), sem deixar o corpo sair da tela. vao = de onde até onde o corpo vai no desenho
+  const vaga = (id, larg, W, [a, z] = [0, 1]) => { const k = (ANDA[id] || [])[2], q = larg * (k == null ? .24 : k), sobra = W / 2 - larg * Math.max(.5 - a, z - .5); return Math.min(q, Math.max(larg * .06, sobra + larg * .06)); };
   const passeio = (id, t) => { const [m, p] = ANDA[id] || ["voa", 8000]; return PASSO[m](t, p); };
   // de tempos em tempos, andando, ele ameaça: um pedaço do golpe dele, sem acertar ninguém
   const GESTO = 5400, ameaca = (id, t) => { const u = (t + fase(id) * 400) % GESTO; return MOVE[id] && u < 1700 ? le(MOVE[id], u / 1700 * 1890) : NADA; };
@@ -114,8 +116,8 @@
 
   /* ----- a câmera: [tamanho, x, y] (x e y em pedaços da tela) ----- */
   const treme = (f, de, dur, k) => { const t = f - de; if (t < 0 || t > dur) return [0, 0]; const a = k * (1 - t / dur) ** 2; return [Math.sin(t / 13) * a, Math.cos(t / 10.5) * a * .8]; };
-  const CAM = { ataque: [[0, 1], [560, 1.035], [700, 1.045], [820, 1.1, "e"], [900, 1.085], [1700, 1]], entra: [[0, 1], [1500, 1.05], [1900, 1.06], [2000, 1.1, "e"], [2700, 1]], cai: [[0, 1], [900, 1.06], [1250, 1.07], [2300, 1]] };
+  const CAM = { ataque: [[0, 1], [770, 1], [820, 1.03, "e"], [1250, 1]], entra: [[0, 1], [1950, 1], [2000, 1.03, "e"], [2450, 1]], cai: [[0, 1], [610, 1], [650, 1.02, "e"], [1050, 1]] };   // só um tranco na hora da pancada: o cenário não pode passear junto com ele
   const camera = (modo, f, pousa = 1980) => { const e = trilha(CAM[modo], modo === "entra" ? f + 1980 - pousa : f), [x, y] = modo === "ataque" ? treme(f, 815, 520, .016) : modo === "entra" ? treme(f, pousa, 480, .014) : treme(f, 640, 420, .009), m = (e - 1) / 2; return [e, Math.max(-m, Math.min(m, x)), Math.max(-m, Math.min(m, y))]; };
 
-  window.MASM_CORPO = { NADA, MOVE, ANDA, soma, dif, passeio, ameaca, apanha, pousa, lado, JEITO: { martelo, investida, ceifa, arremesso, conjura, danca, bote, raiz }, trilha, ataque, respira, chega, parte, desenha, em, camera };
+  window.MASM_CORPO = { NADA, MOVE, ANDA, soma, dif, passeio, vaga, ameaca, apanha, pousa, lado, JEITO: { martelo, investida, ceifa, arremesso, conjura, danca, bote, raiz }, trilha, ataque, respira, chega, parte, desenha, em, camera };
 })();
