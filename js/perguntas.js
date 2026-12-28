@@ -101,8 +101,15 @@ function aprende(id, a){ const m = aprendidas(), l = Array.isArray(m[id]) ? m[id
    COROA_FATIA da lista). Se a mais rara é ÉPICA ou menos, a pergunta é fácil e fica como está: resposta óbvia não vira ULTRA.
    As de palavra ("termina em -ção") ficam de fora: a raridade delas vem de quanto a palavra é usada, e o dicionário tem outras fora da lista. */
 const COROA_MAX = 10, COROA_FATIA = 1/3;
-function coroaRaras(Q){ if (Q.pad) return; const topo = Q.lista.reduce((m, a) => Math.max(m, a.tier), 0); if (topo < 3 || topo > 4) return;
-  const raras = Q.lista.filter(a => a.tier === topo); if (raras.length <= COROA_MAX && raras.length <= Q.lista.length * COROA_FATIA) raras.forEach(a => { a.tier = 5; }); }
+/* 28/12 (refino 3): antes, pergunta com MUITAS respostas no topo ficava sem ULTRA. Agora, quando o topo é grande demais, só o fim dele sobe (a lista vem da
+   mais lembrada para a menos lembrada). Cidades vêm por população, então as menores sobem mesmo quando a lista para na RARA ou na ÉPICA. As amplas
+   ("cite um animal") e as que param na ÉPICA têm as ULTRA escolhidas na varredura, porque o fim da lista delas às vezes é coisa comum. */
+function coroaRaras(Q){ if (Q.pad) return; const n = Q.lista.length, topo = Q.lista.reduce((m, a) => Math.max(m, a.tier), 0), cid = /^(cidades|mundo)_/.test(Q.id);
+  if (topo > 4 || topo < (cid ? 1 : 3)) return;
+  const raras = Q.lista.filter(a => a.tier === topo), todas = topo > 2 && raras.length <= COROA_MAX && raras.length <= n * COROA_FATIA;
+  if (!todas && /^am_/.test(Q.id)) return;
+  const quantas = todas ? raras.length : Math.max(1, Math.min(COROA_MAX, Math.floor(topo > 2 ? raras.length / 4 : Math.min(n / 12, raras.length / 3))));
+  raras.slice(-quantas).forEach(a => { a.tier = 5; }); }
 const QCACHE = new Map();
 function getQ(id){
   if (QCACHE.has(id)) return QCACHE.get(id);
