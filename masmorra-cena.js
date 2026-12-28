@@ -986,7 +986,7 @@
     });
     if (J.chefe && J.chefe.mira && !J.chefe.fim) J.chefe.mira.L.forEach(a => { const j = J.jog.find(x => x.u === a.u); if (j && j.vivo) marcaMira(g, j, a.ok, agora - J.chefe.mira.t0); });
     if (gp && J.chefe.caixa) window.MASM_GOLPE.desenha(g, gp.id, agora - gp.t0, J.chefe.caixa, alvosGp, P, reduz, window.MASM_CHEFE.imagens(J.andar, J.chefe.tipo));
-    if (gp && J.chefe.caixa && divino(gp.id)) divino(gp.id).golpe(g, gp.id, agora - gp.t0, { caixa: J.chefe.caixa, W, H, alvos: alvosGp, reduz });
+    if (gp && J.chefe.caixa && divino(gp.id)) divino(gp.id).golpe(g, gp.id, agora - gp.t0, { caixa: J.chefe.caixa, W, H, agora, b: window.MASM_CHEFE.imagens(J.andar, J.chefe.tipo), alvos: alvosGp, reduz });
     if (J.V) window.MASM_VIDA.luz(g, J.V, agora, J.jog.filter(j => j.vivo && !(P2 && j.entra != null)).map(j => ({ x: j.x, y: j.y - j.escala * 0.7 })), J.chefe ? chefeCaixa().vao * 0.75 : 0);
     if (P2 && fp != null && !C.lugar) Lp.forEach((p, i) => { const cor = P2.abrem[i]; if (!cor) return; const fa = Math.min(1, fp / 0.35);   // luz da raridade saindo da porta aberta
       g.save(); g.globalCompositeOperation = "lighter"; g.fillStyle = cor; const fx = arco(p.w, p.h, 3 * P);
