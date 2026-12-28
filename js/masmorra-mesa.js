@@ -100,7 +100,8 @@ function mesaDica(m, Q){
   if (!MASM_POKER.item(m, ON.uid, "lupa")) return ""; const boas = Q.lista.filter(a => a.tier === 1 || a.tier === 2), L = boas.length ? boas : Q.lista, a = L[(m.a * 31 + m.rd * 17) % L.length]; if (!a) return "";
   const t = aTxt(a), p = t.trim().split(/\s+/).length; return tr(p > 1 ? "mDicaP" : "mDica", { l:[...t][0].toUpperCase(), n:[...t].length, p });
 }
-const mesaPoderDiz = (m, g) => { const po = mesaPoder(m, g), h = po ? `<b>${po[0]}</b> ${po[1]}` : m.am ? `<b>${tr("mIt_amuleto")}</b> ${tr("mSemPoder")}` : "", e = $("mPoder"); if (e.dataset.h !== h) { e.dataset.h = h; e.innerHTML = h; } };
+const mesaPoderDiz = (m, g) => { const po = mesaPoder(m, g), h = po ? `<b>${po[0]}</b> ${po[1]}` : m.am ? `<b>${tr("mIt_amuleto")}</b> ${tr("mSemPoder")}` : "", e = $("mPoder"); if (e.dataset.h !== h) { e.dataset.h = h; e.innerHTML = h; }
+  if (m.po === "babayaga" && poderCaso(m, g) === "B") MASM_CENA.chefeSinal(null); };   // a casa vira de frente na hora em que alguém joga a ÉPICA
 // o que a cena desenha no chefão por causa do poder: ele dormindo (Cérbero), a letra na testa (Golem), o sol ou a lua (Quetzalcóatl) e quantas cabeças faltam (Hidra)
 const mesaSinal = m => m.po === "cerbero" ? (MASM_POKER.dorme(m) ? { k:"sono" } : null) : m.po === "golem" ? (m.pi ? { k:"letra", v:String(m.pi).toUpperCase() } : null) : m.po === "quetzal" ? { k:m.rd % 2 ? "sol" : "lua" } : m.po === "hidra" ? { k:"tercos" } : m.po === "babayaga" && !m.vi ? { k:"costas" } : null;
 /* A PISTA (28/12): a letra ou o tamanho que vale na rodada, tirado da própria lista da pergunta (só das raridades que o povo lembra), pra nunca sair uma letra sem resposta. Quem sorteia é o líder; vai em m.pi */
