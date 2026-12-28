@@ -6,7 +6,7 @@
    - Não dá moeda. Guarda o recorde (chefões derrubados) e os pontos dele em localStorage.tpMasmSo.
    - Entrada: botão MASMORRA no "Mais modos" (js/menu-simples.js), com "jogar sozinho" e "com amigos" (que abre a sala já na Masmorra).
    - A vida do chefão pra uma pessoa: vidaChefe, no masmorra-poker.js. As vidas: SO_VIDAS. Só existe na versão só de chefões (MASM_VERSAO). */
-const SO_VIDAS = 3, SO_CH = "tpMasmSo", SO_UID = "eu";
+const SO_VIDAS = 5, SO_CH = "tpMasmSo", SO_UID = "eu";
 Object.assign(STR.pt, { mSoDesc:"tem coisa acordada lá embaixo", mSoTxt:"Cada andar esconde um monstro. Sua única arma é a resposta: quanto mais rara, mais dói.", mSoItens:"A cada 2 chefões, a roleta mostra 3 destes e você leva 1 até o fim. Repetiu, sobe de nível:", mSoItDica:"toque num item pra ver o que ele faz", mSoVai:"JOGAR SOZINHO ▼", mSoAmigos:"COM AMIGOS", mSoAmigosD:"Cada um no seu celular. A sala toda luta junto contra os chefões.",
   mSoRec:"🏆 Seu recorde: {n}", mSoSemRec:"3 ❤ · sem tempo de partida", mSoChefe1:"1 chefão", mSoChefeN:"{n} chefões", mSoFim:"FIM DA DESCIDA", mSoCaiu:"VOCÊ CAIU", mSoFechou:"AS CARTAS VÃO BATER…", mSoCalado:"VOCÊ NÃO JOGOU",
   mSoT0:"NÃO FOI DESTA VEZ", mSoT1:"1 CHEFÃO DERRUBADO", mSoTN:"{n} CHEFÕES DERRUBADOS", mSoParou:"Quem te parou: <b>{x}</b>", mSoNovo:"🏆 RECORDE NOVO!", mSoDeNovo:"↻ DE NOVO" });
