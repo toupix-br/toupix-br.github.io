@@ -48,7 +48,7 @@ function soComeca(rapido){   // rapido = "de novo": sem a chegada pela floresta
   ON.off = FB.onValue(oRef("SOLO"), s => { soOlha(s.val()); oDesenha(s.val()); }); oGarante();
 }
 // retrato pequeno do chefão que está na tela (o desenho grande dele já está pronto, na memória)
-function soRetrato(id){ const c = document.createElement("canvas"); c.width = c.height = 96; try { const i = MASM_CHEFE.imagens(1, id).img, k = Math.min(96 / i.width, 96 / i.height), g = c.getContext("2d"); g.imageSmoothingQuality = "high"; g.drawImage(i, (96 - i.width * k) / 2, 96 - i.height * k, i.width * k, i.height * k); } catch (e) {} return c; }
+function soRetrato(id){ const c = document.createElement("canvas"); c.width = c.height = 96; try { const b = MASM_CHEFE.imagens(1, id), i = b.img, k = Math.min(96 / i.width, 96 / i.height), g = c.getContext("2d"); g.imageSmoothingQuality = "high"; [b.fundo, i, b.diante].forEach(m => m && g.drawImage(m, (96 - i.width * k) / 2, 96 - i.height * k, i.width * k, i.height * k)); } catch (e) {} return c; }
 // anota quem está na luta e quem caiu; o recorde é gravado na hora, então sair no meio não perde nada
 function soOlha(r){
   const m = r && r.game && r.game.m; if (!ON || !ON.solo || !m || !m.bx) return;

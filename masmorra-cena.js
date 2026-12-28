@@ -897,9 +897,9 @@
   const PARADO = { x: 0, y: 0, e: 1, w: 0, pose: null };
   function passeia(c, id, agora, solto, B, b) {
     const CP = window.MASM_CORPO, s = c.pas || (c.pas = { w: 0, t: 0, ag: agora }), dt = Math.max(0, Math.min(60, agora - s.ag)), larg = B.alt * b.img.width / b.img.height; s.ag = agora; s.w += ((solto ? 1 : 0) - s.w) * (1 - Math.exp(-dt / (solto ? 650 : 170))); s.t += dt * s.w;
-    const p = CP.passeio(id, s.t), gp = golpeAgora(agora), vaga = Math.max(larg * 0.07, Math.min(W * 0.14, (W - larg) / 2 * 0.62));
+    const p = CP.passeio(id, s.t), gp = golpeAgora(agora), vaga = CP.vaga(id, larg, W, b.vao);
     let q = CP.respira(CP.NADA, id, agora, 1); q = CP.soma(q, { c: p.c, g: p.g, a: p.a, r: p.r }, s.w); q = CP.soma(q, CP.ameaca(id, s.t), 0.4 * s.w); if (gp) q = CP.soma(q, CP.ataque(id, agora - gp.t0)); q = CP.soma(q, CP.apanha(agora - c.golpe));
-    return { x: p.x * vaga, y: p.y, e: p.e - 0.035, w: s.w, pose: q };   // um pouco menor andando, pra cabeça não entrar atrás da barra de vida
+    return { x: p.x * vaga, y: p.y, e: p.e - 0.05, w: s.w, pose: q };   // um pouco menor andando, pra cabeça não entrar atrás da barra de vida
   }
   // a câmera: na pancada dos deuses a sala chega perto e treme (só o CSS dos dois canvas)
   let camera = "";
@@ -921,8 +921,8 @@
     if (c.sinal && c.sinal.k === "lua" && !c.fim) {   // na rodada de lua do Quetzalcóatl vira noite
       const f = reduz ? 1 : Math.min(1, (agora - (c.noite || 0)) / 900); g.fillStyle = `rgba(6,10,52,${.62 * f})`; g.fillRect(0, 0, W, H);
       for (let i = 0; i < 40; i++) { g.globalAlpha = f * (.35 + .5 * sorte(i, 83)) * (reduz ? 1 : .7 + .3 * Math.sin(agora / 500 + i)); g.fillStyle = i % 5 ? "#dfe8ff" : "#9fc0ff"; const l = i % 7 ? P : 2 * P; g.fillRect(q(sorte(i, 81) * W), q(sorte(i, 82) * H * .4), l, l); } g.globalAlpha = 1; if (J.C.lugar) window.MASM_ARTE.bandeira(g, J.A, J.lay, J.andar, OP.tr); }
-    const R = dv ? v => v : Math.round, bx = R(x - w / 2), by = R(y - alt), bw = R(w), bh = R(alt); c.caixa = { x: bx, y: by, w: bw, h: bh }; if (dv) { const a0 = alt / (1 + (andar.e - 1) * andar.w), w0 = w * a0 / alt; c.casa = { x: B.x - w0 / 2, y: B.base - a0, w: w0, h: a0 }; c.pose = pose; }   // casa = o lugar dele, sem o passeio
-    if (ato && dv) { dv.desenha(g, ato.ato, idC, ato.f, b, c.caixa, P, W, H, agora, pose); if (J.C.lugar && (c.fim || ato.f > 1500)) window.MASM_ARTE.bandeira(g, J.A, J.lay, J.andar, OP.tr); return; }
+    const R = dv ? v => v : Math.round, bx = R(x - w / 2), by = R(y - alt), bw = R(w), bh = R(alt); c.caixa = { x: bx, y: by, w: bw, h: bh }; if (dv) { const w0 = b.img.width * B.alt / b.img.height; c.casa = { x: B.x - w0 / 2, y: B.base - B.alt, w: w0, h: B.alt }; c.pose = pose; }   // casa = o lugar dele, sempre parado: é onde fica o cenário
+    if (ato && dv) { dv.desenha(g, ato.ato, idC, ato.f, b, c.caixa, P, W, H, agora, pose, c.casa); if (J.C.lugar && (c.fim || ato.f > 1500)) window.MASM_ARTE.bandeira(g, J.A, J.lay, J.andar, OP.tr); return; }
     if (ato) { window.MASM_ATO.desenha(g, ato.ato, idC, ato.f, b, c.caixa, P, W, H); return; }
     if (some > 0) {
       const pres = dv && { agora, caixa: c.caixa, casa: c.casa, pose, P, W, H, b, some, reduz, forca: perto, carga: gp && !reduz ? Math.min(1, gf / window.MASM_GOLPE.IMPACTO) * Math.max(0, 1 - Math.max(0, gf - window.MASM_GOLPE.IMPACTO) / 700) : 0 };
