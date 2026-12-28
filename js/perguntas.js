@@ -48,7 +48,7 @@ const ELEM_G = [
   ["el_lantanideos", "Cite um lantanídeo (terra rara)", "Name a lanthanide", "Lanthanum Cerium Praseodymium Neodymium Promethium Samarium Europium Gadolinium Terbium Dysprosium Holmium Erbium Thulium Ytterbium Lutetium"],
   ["el_actinideos", "Cite um actinídeo", "Name an actinide", "Actinium Thorium Protactinium Uranium Neptunium Plutonium Americium Curium Berkelium Californium Einsteinium Fermium Mendelevium Nobelium Lawrencium"],
   ["el_1letra", "Cite um elemento químico cujo símbolo tem uma letra só", "Name a chemical element with a one-letter symbol", "Hydrogen Boron Carbon Nitrogen Oxygen Fluorine Phosphorus Sulfur Potassium Vanadium Yttrium Iodine Tungsten Uranium"],
-  ["el_simbolo", "Cite um elemento cujo símbolo NÃO começa com a mesma letra do nome em português (ex.: Na, sódio)", null, "Sodium Potassium Silver Gold Mercury Lead Tin Antimony Tungsten Phosphorus Sulfur Krypton Yttrium Ytterbium"],
+  ["el_simbolo", "Cite um elemento químico em que o símbolo começa com outra letra (ex.: sódio é Na)", null, "Sodium Potassium Silver Gold Mercury Lead Tin Antimony Tungsten Phosphorus Sulfur Krypton Yttrium Ytterbium"],
   ["el_lugar", "Cite um elemento químico com nome de lugar", "Name a chemical element named after a place", "Americium Berkelium Californium Darmstadtium Dubnium Europium Francium Gallium Germanium Hafnium Holmium Lutetium Magnesium Moscovium Nihonium Polonium Rhenium Ruthenium Scandium Strontium Tennessine Thulium Ytterbium Yttrium Terbium Erbium Copper"],
   ["el_pessoa", "Cite um elemento químico com nome de pessoa", "Name a chemical element named after a person", "Bohrium Copernicium Curium Einsteinium Fermium Flerovium Gadolinium Lawrencium Meitnerium Mendelevium Nobelium Oganesson Roentgenium Rutherfordium Seaborgium Samarium"],
   ["el_gases", "Cite um elemento que é gás na temperatura ambiente", "Name an element that is a gas at room temperature", "Hydrogen Helium Nitrogen Oxygen Fluorine Neon Chlorine Argon Krypton Xenon Radon"],
@@ -145,7 +145,7 @@ function getQ(id){
 }
 const qTxt = Q => (CFG.lang === "en" && Q.en) || Q.q;
 const aTxt = a => (CFG.lang === "en" && a.en) || a.nome;
-const pool = (h = false) => DESC.filter(Q => (CFG.lang === "pt" || Q.en) && !!Q.h === h && !Q.x6);   // em inglês ficam de fora as perguntas só em português
+const pool = (h = false) => DESC.filter(Q => (CFG.lang === "pt" ? !Q.soEn : Q.en) && !!Q.h === h && !Q.x6 && !Q.sai);   // em inglês ficam de fora as perguntas só em português
 // cavada do dia: 7 perguntas, iguais pra todo mundo no mesmo dia, com mistura: 3 escritas à mão, 1 de geografia, 1 de cidades, 2 de palavras
 const diaLocal = () => Math.floor((Date.now() - new Date().getTimezoneOffset()*60000) / 86400000);
 const hoje = diaLocal(), DIA0 = Date.UTC(2026, 10, 18) / 86400000, DIA_N = hoje - DIA0 + 1, N_DIA = 7;
@@ -512,6 +512,20 @@ function achaOutroJeito(input, Q){
   for (const [ks, m] of [[js.inteiro, ind.igual], [js.inteiro, ind.semVerbo], [js.semVerbo, ind.igual]]) for (const k of ks) { const r = m.get(k); if (r) return r; }
   return null;
 }
+/* 28/12 (revisão das perguntas): pergunta de FRASE ("uma frase que toda mãe fala"). Cada um escreve de um jeito, então vale quando o que a pessoa escreveu
+   tem todas as palavras importantes de uma resposta da lista, em qualquer tempo do verbo: "Cair da escada" = "Cair", "Já arrumou a cama?" = "Arruma essa cama".
+   Só nestas perguntas; nas outras, palavra a mais muda a resposta. Se servem várias, fica a que tem mais palavras em comum e, no empate, a mais comum. */
+const FRASE = new Set(["mx_mae_fala", "mx_da_vergonha", "mx_coisa_de_pai", "mx_mentira_comum"]), FRASEI = new WeakMap();
+const FRASE_FORA = new Set(("a o as os um uma uns umas e ou de do da dos das em no na nos nas num numa por pro pra pros pras para com sem que se me te lhe eu tu ele ela voce voces vc vcs nos eles elas meu minha meus minhas seu sua seus suas teu tua " +
+  "esse essa esses essas este esta isso isto aquele aquela aquilo ja ai la aqui ali so nao sim mais muito muita ser estar esta estou estava to ta tava tao foi era fui vai vou vao ir indo ter tem tenho tinha todo toda tudo quando como hoje bem ao").split(" "));
+const raizDe = w => { if (w.length < 4) return w; const r = w.replace(/(ando|endo|indo|aram|eram|iram|aria|eria|iria|ei|ou|eu|iu|am|em|ar|er|ir|as|es|is|os|a|e|i|o|u|s)$/, ""); return r.length < 3 ? w.slice(0, 3) : r; };
+const raizes = s => [...new Set(String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\(.*?\)/g, " ").split(/[^a-z0-9]+/).filter(w => w.length > 1 && !FRASE_FORA.has(w)).map(raizDe))];
+function achaFrase(input, Q){
+  let ind = FRASEI.get(Q); if (!ind || ind.n !== Q.lista.length) { ind = { n:Q.lista.length, l:[] };
+    for (const a of Q.lista) for (const n of a.nomes || [a.nome]) { const r = raizes(n); if (r.length > 1 || (r[0] || "").length > 2) ind.l.push([r, a]); } FRASEI.set(Q, ind); }
+  const tem = new Set(raizes(input)); let m = null;
+  for (const [r, a] of ind.l) if (r.every(x => tem.has(x)) && (!m || r.length > m[0].length || (r.length === m[0].length && a.tier < m[1].tier))) m = [r, a];
+  return m && m[1]; }
 function acha(input, Q){
   const vs = variantes(input); if (!vs.length) return null;
   for (const v of vs) { const r = Q.lista.find(a => a.chaves.includes(v)); if (r) return r; }
@@ -533,6 +547,6 @@ function acha(input, Q){
     if (comum && d >= 1) continue;   // palavra comum que existe ("salmo", "madre", "catar"): só vale se for o mesmo som da resposta
     if (real && k !== g && palavraReal(k)) continue;   // as duas são palavras que existem: é outra coisa, não erro de digitação
     if (d < bd) { bd = d; best = a; duvida = false; } else if (d === bd && best !== a) duvida = true; }
-  return best && !duvida ? best : null;
+  return best && !duvida ? best : FRASE.has(Q.id) ? achaFrase(input, Q) : null;
 }
 
