@@ -217,6 +217,7 @@ Por isso, ao pôr uma resposta famosa como MÍTICA, confira: ela pode virar ULTR
 O "refino 2" (mesmo dia) fez o resto: respostas óbvias em mais 143 perguntas e ULTRA nas "Com a letra X" que tinham ficado sem. Para subir a raridade só numa letra, escreva o id dela (`eua_l_m`) e `>u Nome`: subir na pergunta-mãe não passa para as letras (baixar passa).
 O "refino 3" (28/12, "revisa todas") passou por todas as 1.800 perguntas (as "Com a letra X" herdam delas): umas 60 mil respostas novas (83 mil contando as letras) e ULTRA em mais de 3 mil perguntas que não tinham.
 No `coroaRaras`, quando há respostas demais no topo (MÍTICA/LENDÁRIA), só o fim da lista sobe; nas cidades sobem as menores. Nas amplas (`am_`) e nas que param na ÉPICA, a ULTRA é escrita no `VARREDURA_TXT` (`>u`). Fronteiras e listas curtas e fáceis seguem sem ULTRA.
+As 8.275 perguntas de palavra ("termina em -ção") foram revistas pela regra (28/12): `dados-palavras.js` junta plurais, verbos conjugados e ULTRA à lista do `dados.js`, com a raridade do uso real (`PAL_MAIS`); `PAL_FORA` tira formas erradas ("acido") e `NAO_PALAVRA` barra nomes ("londres"). Quem junta tudo é `palavrasPad`. O script que gera o arquivo está nos arquivos do projeto (`revisao-respostas/palavras-28-12`).
 Vale na hora de montar a pergunta, sem mexer nos arquivos de dados. Perguntas de palavra e perguntas fáceis (a mais rara é ÉPICA) ficam como estão.
 
 Raridade de resposta que não está na lista (24/12, função `tetoObvio`): sai das visitas da página na Wikipédia, mas com teto. Nas perguntas do dia a dia,

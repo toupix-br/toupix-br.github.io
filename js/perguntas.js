@@ -70,6 +70,10 @@ DESC.forEach(d => { DBY[d.id] = d; });
 });
 // palavras (banco.js): uma lista por língua, da mais usada pra menos usada
 const PALA = {}, palavras = l => PALA[l] || (PALA[l] = (typeof PAL !== "undefined" && PAL[l] ? PAL[l].split(" ") : []));
+// 28/12: a lista das perguntas de palavra = PAL + PAL_MAIS (dados-palavras.js: plurais, verbos conjugados e ULTRA, já com a raridade). Fora daqui, palavras() segue igual.
+const PALM = {}; function palavrasPad(l){ if (PALM[l]) return PALM[l]; const M = (typeof PAL_MAIS !== "undefined" && PAL_MAIS[l]) || [], t = new Map(); let ws = palavras(l);
+  M.forEach((x, i) => { if (x) x.split(" ").forEach(w => t.set(w, i)); }); if (l === "pt" && typeof PAL_FORA !== "undefined") ws = ws.filter(w => !PAL_FORA.has(w)); if (t.size) ws = ws.concat([...t.keys()]); return PALM[l] = { ws, t }; }
+const naoPalavra = k => typeof NAO_PALAVRA !== "undefined" && NAO_PALAVRA.has(k);
 const semAc = w => w.normalize("NFD").replace(/[̀-ͯ]/g, "");
 function testePadrao(p){
   if (p.re === "PALINDROMO") return w => w.length >= 3 && w === [...w].reverse().join("");
@@ -99,12 +103,12 @@ function aprende(id, a){ const m = aprendidas(), l = Array.isArray(m[id]) ? m[id
 /* 27/12 (o quito respondeu Burundi em "Com a letra B: cite um país", deu MÍTICA e o jogo disse que não tinha nada mais fundo):
    pergunta sem nenhuma ULTRA na lista: as mais raras dela viram ULTRA. Só quando são raras mesmo (MÍTICA ou LENDÁRIA) e poucas (até COROA_MAX e até
    COROA_FATIA da lista). Se a mais rara é ÉPICA ou menos, a pergunta é fácil e fica como está: resposta óbvia não vira ULTRA.
-   As de palavra ("termina em -ção") ficam de fora: a raridade delas vem de quanto a palavra é usada, e o dicionário tem outras fora da lista. */
+   As de palavra em português ("termina em -ção") ficam de fora, porque a ULTRA delas vem do dados-palavras.js: a raridade delas vem de quanto a palavra é usada, e o dicionário tem outras fora da lista. */
 const COROA_MAX = 10, COROA_FATIA = 1/3;
 /* 28/12 (refino 3): antes, pergunta com MUITAS respostas no topo ficava sem ULTRA. Agora, quando o topo é grande demais, só o fim dele sobe (a lista vem da
    mais lembrada para a menos lembrada). Cidades vêm por população, então as menores sobem mesmo quando a lista para na RARA ou na ÉPICA. As amplas
    ("cite um animal") e as que param na ÉPICA têm as ULTRA escolhidas na varredura, porque o fim da lista delas às vezes é coisa comum. */
-function coroaRaras(Q){ if (Q.pad) return; const n = Q.lista.length, topo = Q.lista.reduce((m, a) => Math.max(m, a.tier), 0), cid = !!Q.mun || /^(cidades|mundo)_/.test(Q.id);
+function coroaRaras(Q){ if (Q.pad && Q.pad.lang !== "en") return; const n = Q.lista.length, topo = Q.lista.reduce((m, a) => Math.max(m, a.tier), 0), cid = !!Q.mun || /^(cidades|mundo)_/.test(Q.id);
   if (topo > 4 || topo < (cid ? 1 : 3)) return;
   const raras = Q.lista.filter(a => a.tier === topo), todas = topo > 2 && raras.length <= COROA_MAX && raras.length <= n * COROA_FATIA;
   if (!todas && /^am_/.test(Q.id)) return;
@@ -115,9 +119,9 @@ function getQ(id){
   if (QCACHE.has(id)) return QCACHE.get(id);
   const d = DBY[id]; if (!d) return null; let Q;
   if (d.pad) {
-    const p = d.pad, ok = testePadrao(p), m = palavras(p.lang).filter(ok), n = m.length;
+    const p = d.pad, ok = testePadrao(p), B = palavrasPad(p.lang), m = B.ws.filter(ok), n = m.length;
     Q = { id, tags:d.tags, q:d.q, en:d.en, fechada:true, exata:true, pad:p, ok,
-      lista:m.map((w, i) => ({ nome:w, en:null, chaves:[normKey(w)], tier:tierPal8(p.lang, w, i, n), dificil:false, i })) };
+      lista:m.map((w, i) => ({ nome:w, en:null, chaves:[normKey(w)], tier:B.t.has(w) ? B.t.get(w) : tierPal8(p.lang, w, i, n), dificil:false, i })) };
   } else if (d.mun) {
     const p = d.mun, vis = new Set(), m = munis().filter(x => (!p.uf || x.uf === p.uf) && (!p.ini || x.k.startsWith(p.ini)) && !vis.has(x.k) && vis.add(x.k)), n = m.length;
     Q = { id, tags:d.tags, q:d.q, en:d.en, fechada:true, mun:p,
@@ -187,7 +191,7 @@ function bloomTem(b, s){ if (!b) return false; if (!b.bits) { try { b.bits = Uin
 function raraOk(v, Q){
   if (!Q.pad || typeof RARAS === "undefined") return null;
   const t = String(v).trim().toLowerCase(), k = normKey(t);
-  if (k.length < 4 || !/^[a-záàâãéêíóôõúüç]+$/.test(t) || !Q.ok(t) || !bloomTem(RARAS[Q.pad.lang], k)) return null;
+  if (k.length < 4 || !/^[a-záàâãéêíóôõúüç]+$/.test(t) || !Q.ok(t) || Q.pad.lang === "pt" && naoPalavra(k) || !bloomTem(RARAS[Q.pad.lang], k)) return null;
   return { nome:t, en:null, chaves:[k], tier:tierRara8(Q.pad.lang, k), dificil:false, i:-1, via:"rara" };   // v8: raridade pela frequência real   // só de dicionário: LENDÁRIA (era ULTRA)
 }
 // ---- conferência online: Claude (quando a página roda no claude.ai) ou Wikipédia (no arquivo aberto direto no navegador)
@@ -301,6 +305,7 @@ const achaNoPedaco = (ls, k, t) => { let r = null; t = t.normalize("NFC"); for (
 async function viaDicionario(Q, v){
   const t = String(v).trim().toLowerCase(); if (!/^[a-záàâãéêíóôõúüç]{3,}$/.test(t)) return { ok:false, motivo:"nao" };
   const ja0 = Q.lista.find(x => x.chaves.includes(normKey(t))); if (ja0) return { ok:true, a:ja0 };
+  if (naoPalavra(normKey(t))) return { ok:false, motivo:"nao" };   // 28/12: "londres", "alexander"... são nomes
   const sa = semAc(t), [d, fl] = await Promise.all([pedaco("dicionario", sa.slice(0, 2)), pedaco("flexoes", sa.slice(0, 2))]);
   if (!d) return { ok:false, motivo:"off" };
   const w = achaNoPedaco(d, sa, t) || (fl && achaNoPedaco(fl, sa, t));   // 20/12: não é forma de dicionário? procura nos plurais, femininos e verbos conjugados
