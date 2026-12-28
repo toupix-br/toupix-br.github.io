@@ -30,8 +30,9 @@ Karabori River|Karabori	3r
 Karabudakhkent	3ceŲ
 Kara-Bugat	3r
 Karabük University|Karabük	3U
-Karabük İdman Yurdu	3t
+Karabük İdman Yurdu	3tǁ
 Karabük Kardemir Iron-Steel Museum|Karabük Kardemir Iron-Steel	3Bu
+Karabükspor|Kardemir Karabükspor	2ǁ
 Karabula	3r
 Karabulak	2cerŲ
 Karabulduk	3acƃ
@@ -42,7 +43,8 @@ Kara-Buura State Nature Park	3BP
 Karabyus	3r
 Karaca Island|Karaca	3i
 Karacabey	3acƃ
-Karacabey Belediyespor	3t
+Karacabey Belediyespor	3tǁ
+Karacabeyspor	3ǁ
 Karaca Dağ	2acmvƃ
 Mount Karacak|Karacak	3m
 Karacaköy	3acƃ
@@ -79,6 +81,7 @@ Mount Karadake|Karadake	3m
 Kara Darya	2r
 Kara-Dëbë	3acņ
 Karadeniz Ereğli Museum|Karadeniz Ereğli	3Bu
+Karadeniz Ereğli Belediyespor	3ǁ
 MV Karadeniz Powership Ayşegül Sultan|Karadeniz Powership Ayşegül Sultan	3N
 MV Karadeniz Powership Fatmagül Sultan|Karadeniz Powership Fatmagül Sultan	3N
 MV Karadeniz Powership Gökhan Bey|Karadeniz Powership Gökhan Bey	3N
@@ -178,7 +181,7 @@ Karakol history museum|Karakol history	3u
 Karakol River, Kochikor District	3r
 Karakol, Shalkar District	3L
 Karaköprü	3acƃ
-Karaköprü Belediyespor	3t
+Karaköprü Belediyespor	3tǁ
 Karakoram International University|Karakoram International	3U
 Rio Karakoro|Karakoro River|Karakoro	2r
 Karakoshun Lake|Karakoshun	3L
@@ -224,7 +227,7 @@ Karamana River|Karamana	3r
 Karamandere	3r
 Karamanlı	3acƃ
 Karamanoğlu Mehmetbey University|Karamanoğlu Mehmetbey	3U
-Karamanspor	3t
+Karamanspor	3tǁ
 Mount Karamatsu|Karamatsu	3m
 Mount Karamatsuo|Karamatsuo	3m
 Karamatura Falls|Karamatura	3C
@@ -243,6 +246,7 @@ Karampuang Island|Pulau Karampuang|Karampuang	3i
 Karamsad	3acĿ
 Karamuramu Island|Karamuramu	3i
 Karamürsel	3acƃ
+Karamürselspor	3ǁ
 Karamysh	3r
 Karamyshevsky Bridge|Karamyshevsky	3o
 Karamzin Island|Karamzin	3i
@@ -431,7 +435,7 @@ Karayün	3acƃ
 Karayzy	3r
 Karazhayr	3m
 Karbach	3cerĤ
-FC Karbach|Karbach	3Ot
+FC Karbach|Karbach	3Otǀ
 Karbala Football Club|Karbalaa FC|Karbalaa	3t
 Karbasovka	3r
 Karbas-Yakha	3r
@@ -783,16 +787,16 @@ MS Karlsøyfjord|Karlsøyfjord	3N
 Karlspitz	3m
 Karlspitzen	3m
 Karlsquell	3M
-Universidade de Karlsruhe|Karlsruhe Institute of Technology|Karlsruhe	2U
 F223 Karlsruhe|Karlsruhe	3N
+Universidade de Karlsruhe|Karlsruhe Institute of Technology|Karlsruhe	2U
 Karlsruhe	2N
 SS Karlsruhe|Karlsruhe	3N
 German corvette Karlsruhe|Karlsruhe	3N
 Karlsruhe Art Museum|Karlsruhe Art	3Bu
-Karlsruher FC Phoenix	3Ot
-Karlsruher FV	3Ot
+Karlsruher FC Phoenix	3Otǀ
+Karlsruher FV	3Otǀ
 Karlsruher Grat	3m
-Karlsruher Sport-Club Mühlburg-Phönix|Karlsruher SC	1O
+Karlsruher Sport-Club Mühlburg-Phönix|Karlsruher SC	1Oǀ
 Karlsruher SC II	3t
 Karlsruhe University of Applied Sciences	3U
 Karlsruhe University of Arts and Design	3U
@@ -1002,7 +1006,7 @@ Kärsön	3i
 Karspeldreefbrug	3o
 Karspitz	3m
 Karspitze	3m
-Karsspor	3t
+Karsspor	3tǁ
 Karstadt	3MceĤ
 Karstein	3m
 Karstula Church|Karstula	3g
@@ -1015,7 +1019,8 @@ Karsznice railway museum|Karsznice railway	3Bu
 Karta Palace|Karta	3k
 Lake Kartal|Kartal	3L
 Kartal	3ceĻ
-Kartal S.K.	3t
+Kartal Belediyespor	3ǁ
+Kartal S.K.	3tǁ
 Kartal Surp Nişan Armenian Orthodox Church|Kartal Surp Nişan Armenian Orthodox	3Bg
 Kartaly	3ceŲ
 Kartal Yuvası	3M

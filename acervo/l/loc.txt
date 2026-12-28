@@ -30,15 +30,15 @@ Lo Castellot	3km
 Locate di Triulzi	3ceł
 Locatello	3ceł
 Locate Varesino	3ceł
-Locator Island|Locator	3i
 USS Locator|Locator	3N
+Locator Island|Locator	3i
 Lộc Bình	3acƋ
 L'Occitane en Provence	2M
 Loccum Abbey	3Bg
 Loc-Dieu Abbey	3Bu
 Loceri	3ceł
-Loch	3r
 Mount Loch|Loch	3m
+Loch	3r
 Loch River|Loch	3r
 Loch Castle|Loch	3Bk
 Lochaber Loch	3L
@@ -60,8 +60,8 @@ Loch a' Ghlinne	3L
 Loch Ailsh	3L
 MV Loch Alainn|Loch Alainn	3N
 MV Lochalsh|Lochalsh	3N
-Loch Alvie	3L
 HMS Loch Alvie|Loch Alvie	3N
+Loch Alvie	3L
 Loch a' Mhuillidh	3L
 Loch an Daimh	3L
 Loch Dungeon|Loch an Dainginn	3L
@@ -78,8 +78,8 @@ Loch Trool|Loch an t-Sruthail	3L
 Locharbriggs	3ceİ
 Loch Àrd	3LN
 Loch Arienas	3L
-Loch Arkaig	2L
 HMS Loch Arkaig|Loch Arkaig	3N
+Loch Arkaig	2L
 Loch Arklet	3L
 Loch Arthur	3L
 Loch Assynt|Loch Asainn	2L
@@ -171,8 +171,8 @@ Loch Etchachan	3L
 Loch Ettrick	3L
 Loch Eye	3L
 Loch Fad	3L
-Loch Fada	2L
 HMS Loch Fada|Loch Fada	3N
+Loch Fada	2L
 Loch Fannich	3L
 Loch Faskally	3L
 Loch Fell	3m
@@ -208,20 +208,20 @@ Lochinch Castle|Lochinch	3Bk
 Lochindorb|Loch nan Doirb	3L
 Lochindorb Castle|Lochindorb	3Bk
 Lochin Qarshi	3t
-Loch Insh	3L
 HMS Loch Insh|Loch Insh	3N
+Loch Insh	3L
+HMS Lochinvar|Lochinvar	3N
 Lochinvar National Park|Lochinvar	3BP
 Lochinvar	3L
-HMS Lochinvar|Lochinvar	3N
 Loch Iorsa	3L
 Lo Chi Pai	3i
 Loch Iubhair	3L
-Loch Katrine	2L
 HMS Loch Katrine|Loch Katrine	3N
+Loch Katrine	2L
 Loch Ken	3L
 Loch Kernsary	3L
-Loch Killin	3L
 HMS Loch Killin|Loch Killin	3N
+Loch Killin	3L
 HMS Loch Killisport|Loch Killisport	3N
 Lochkina	3r
 Loch Kinord	3L
@@ -233,8 +233,8 @@ Loch Langavat	3L
 Loch Leathan	3L
 Loch Lee	3L
 Loch Leitir Easaidh	3L
-Loch Leven	2L
 Castelo de Lochleven|Loch Leven Castle|Lochleven	2Bk
+Loch Leven	2L
 Loch Li	3L
 Loch Libo	3L
 MV Loch Linnhe|Loch Linnhe	3N
@@ -262,13 +262,13 @@ Loch Migdale	3L
 Loch Monar	3L
 Loch Monna	3N
 Lochmoor Waterway Estates	3cnƇƖ
+MV Lochmor|Lochmor	3N
 Loch More|Loch Mòr	3L
 Loch Mòr	3L
-MV Lochmor|Lochmor	3N
 Lago Morar|Loch Morar|Morar	2L
 Loch Morie	3L
-Loch Morlich	3L
 HMCS Loch Morlich|Loch Morlich	3N
+Loch Morlich	3L
 Loch Moy|Loch na Moighe	3L
 Loch Muick	3L
 Loch Mullardoch	3L
@@ -318,8 +318,8 @@ Lochovice	3ceģ
 Łochów	3ceŬ
 Loch Portain	3N
 Loch Rannoch	2L
-Castelo de Lochranza|Lochranza Castle|Lochranza	3Bk
 MV Loch Ranza|Loch Ranza	3N
+Castelo de Lochranza|Lochranza Castle|Lochranza	3Bk
 Loch Raven Reservoir	3L
 Loch Restil	3L
 MV Loch Riddon|Loch Riddon	3N
@@ -407,9 +407,9 @@ Locksmith's House	3u
 Lockvattnet	3L
 Lockwitzbach	3r
 Lockwitztalbrücke	3o
+USS Lockwood|Lockwood	3N
 Mount Lockwood|Lockwood	3m
 Lockwood Island|Lockwood|Lock Wood	3i
-USS Lockwood|Lockwood	3N
 Lockwood	3cnƇ
 Lockwood-Mathews Mansion	3Bu
 Lockwood Viaduct	3o

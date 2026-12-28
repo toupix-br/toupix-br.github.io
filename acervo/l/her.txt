@@ -1,15 +1,15 @@
 Heraclea	3i
 Heracleia|Heraclea Lucania	2Bu
-Heracles Almelo	1O
+Heracles Almelo	1Oǁ
 Heracles Xylokastro F.C.|Heracles Xylokastro	3t
 Herad Church|Herad	3Bg
 Heradsbygd Church|Heradsbygd	3Bg
 Herakles	3N
 SS Heraklion|Heraklion	3N
 Museu Arqueológico de Heraklion|Heraklion Archaeological Museum|Arqueológico de Heraklion|Heraklion Archaeological	2Bu
-Herald Island|Herald	2i
-HMS Herald|Herald	2N
 USS Herald|Herald	3N
+HMS Herald|Herald	2N
+Herald Island|Herald	2i
 Herald	3NcnƇƓ
 Herald Harbor	3cnƇơ
 MS Herald of Free Enterprise|Herald of Free Enterprise	2N
@@ -37,11 +37,11 @@ Herbault	3ceĮ
 Herbergsmuseum	3u
 Herbern	3i
 Herberstein Island|Herberstein	3i
-Ilha Herbert|Herbert Island|Herbert	2imv
-Herbert River|Herbert	3r
 USS Herbert|Herbert	3N
-Herbert Lake|Herbert	3L
+Ilha Herbert|Herbert Island|Herbert	2imv
 Mount Herbert|Herbert	3m
+Herbert River|Herbert	3r
+Herbert Lake|Herbert	3L
 Herbert	3Nu
 Herbert Art Gallery and Museum|Herbert Art Gallery and	3Bu
 USS Herbert C. Jones|Herbert C. Jones	3N
@@ -85,16 +85,16 @@ Hercegszántó	3ceĻ
 Herchenhainer Höhe	3m
 HerChurch	3g
 Ponte Hercílio Luz|Hercilio Luz Bridge|Hercílio Luz	3B
-Hercílio Luz Futebol Clube	3bt
+Hercílio Luz Futebol Clube	3btǃ
 Herc Rentals	3M
 Herculano|Herculaneum	1Bu
 Herculaneum	3cnƇƤ
-HMS Hercule|Hercule	3N
 French ship Hercule|Hercule	2N
-HMS Hercules|Hercules	2N
-Mount Hercules|Hercules	3m
-Hércules	1NcnŜƇƓ
+HMS Hercule|Hercule	3N
 USS Hercules|Hercules	3N
+Mount Hercules|Hercules	3m
+HMS Hercules|Hercules	2N
+Hércules	1NcnŜƇƓ
 Hércules Club de Fútbol|Hércules CF	1Oă
 Hércules CF B	3Otă
 Herculian	3ceŰ
@@ -117,9 +117,9 @@ Here Comes The Sun	3N
 Heréd	3ceĻ
 Club Deportivo Heredia Jaguares de Petén|Heredia Jaguares de Peten	3t
 Hereditary Grand Ducal Palace|Hereditary Grand Ducal	3Bk
+Castelo de Hereford|Hereford Castle|Hereford	3Bk
 Catedral de Hereford|Hereford Cathedral|Hereford	2Bg
 Hereford Football Club|Hereford F.C.|Hereford	3Otā
-Castelo de Hereford|Hereford Castle|Hereford	3Bk
 Hereford Bridge|Hereford	3o
 Hereford	2NenİƇƲ
 A Hereford Beefstouw	3M
@@ -153,7 +153,7 @@ Herewegviaduct	3o
 Herføl	3i
 Herfølge BK|Herfølge Boldklub	2Ot
 Herfølge Stadion	3E
-SC Herford|Herford	3Ot
+SC Herford|Herford	3Otǀ
 Herford	3ceĤ
 Herforder Münster	3g
 Herforder SV Borussia Friedenstal	3t
@@ -193,8 +193,8 @@ Heriot-Watt University|Heriot-Watt	2U
 Heriot-Watt University F.C.|Heriot-Watt University	3Ot
 Heriot-Watt University Dubai	3U
 Herīs	3acŁ
-Herisau Museum|Herisau	3Bu
 FC Herisau|Herisau	3Ot
+Herisau Museum|Herisau	3Bu
 Herisau	3ce
 Hérisson	3r
 Hérisson Castle|Hérisson	3Bk
@@ -302,7 +302,7 @@ Hermenegildo J. Aldana	3cnŜ
 Hermersberg	3ceĤ
 HMS Hermes|Hermes	2N
 Hermesbrug	3o
-Hermes DVS	3Ot
+Hermes DVS	3Otǁ
 Hermes F.C.	3Ot
 Hermeskeil	3ceĤ
 Hermeskerk	3g
@@ -324,14 +324,14 @@ Ilhas Hermit|Hermit Islands|Hermit	3i
 Hermit Island|Hermit	3i
 Hermit Mountain|Hermit	3m
 Hermit Peak|Hermit	3m
+NDD Ceará|USS Hermitage|Hermitage	3N
+USS Hermitage|Hermitage	3N
 Museu Hermitage|Hermitage Museum|Hermitage	1Bu
+The Hermitage	2BCu
 Castelo Hermitage|Hermitage Castle|Hermitage	3Bk
 Hermitage Bridge|Hermitage	3Bo
 Hermitage Island|Hermitage	3i
 Hermitage Peak|Hermitage	3m
-NDD Ceará|USS Hermitage|Hermitage	3N
-The Hermitage	2BCu
-USS Hermitage|Hermitage	3N
 Hermitage	2cenİƇƤ
 Hermitage Amsterdam|H'Art Museum|H'Art	2Bu
 hermitage and chapel of Saint-Thibaut	3g
@@ -492,10 +492,10 @@ Herold House	3u
 Heroldsbach	3ceĤ
 Heroldsberg	3ceĤ
 Heroldstatt-Tower	3T
-Heron Island|Heron	2i
-Lake Heron|Heron	3L
 USS Heron|Heron	3N
+Lake Heron|Heron	3L
 The Heron	3ABT
+Heron Island|Heron	2i
 Heron River|Heron	3r
 Héron	3ceď
 Heron Foods	3M
@@ -577,9 +577,9 @@ Herriman	3cnƇ
 Herrin Peak|Herrin	3m
 Herrin	3cnƇƛ
 Herrín de Campos	3ceī
-Herring Island|Herring	3i
 USS Herring|Herring	3N
 HMS Herring|Herring	3N
+Herring Island|Herring	3i
 The Herring Era Museum|The Herring Era	3u
 Herring Nunataks	3m
 Herring Tower, Langness	3BT
@@ -649,12 +649,12 @@ Universidade de Hertfordshire|University of Hertfordshire|Hertfordshire	2U
 Hertford Town F.C.|Hertford Town	3Otā
 Lago Hertha|Herthasee|Hertha	3L
 Hertha	3N
-Hertha BSC	1Ot
+Hertha BSC	1Otǀ
 Hertha BSC II	3t
 Herthaburg	3Bk
-FC Hertha München|Hertha München	3Ot
+FC Hertha München|Hertha München	3Otǀ
 Nunatak Hertha|Hertha Nunatak	3m
-Hertha Zehlendorf	3Ot
+Hertha Zehlendorf	3Otǀ
 Herti Allmend Stadion	3E
 Hertie School	3U
 Hertog	3M

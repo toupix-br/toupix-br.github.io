@@ -65,9 +65,10 @@ Pico Pedra Azul|Pedra Azul	3m
 Pedra Azul	3c
 Pedra Badejo	3cf
 Ilha de Pedra Branca|Pedra Branca	2i
-Pedra Branca	3ci
 Praia da Pedra Branca|Pedra Branca	3p
 Praia Pedra Branca|Pedra Branca	3p
+Pedra Branca	3ci
+Pedrabranca Futebol Clube	3ǃ
 Pedracastell	3m
 Pedra da Boca	3m
 Pedra da Fortaleza	3m
@@ -81,8 +82,8 @@ Pedra de São Domingos	3m
 Pedra do Cruzeiro	3m
 Pedra do Frade	3m
 Pedra do Santinho	3p
-Pedra do Sino	3m
 Praia Pedra do Sino|Praia da Pedra do Sino|Pedra do Sino	3p
+Pedra do Sino	3m
 Pedrafita	3m
 Pedraforca|Pedraforca massif	2m
 Ilha da Pedra Furada|Pedra Furada	3I
@@ -94,8 +95,8 @@ Pedra Picada	3m
 Ilha Pedra Preta|Pedra Preta	3I
 Pedra Redonda	3m
 Ponte de Pedra River|Pedra River|Ponte de Pedra	3R
-Rio das Pedras|Das Pedras River|Pedras|Das Pedras	2Rc
 Ilha das Pedras|Pedras	2I
+Rio das Pedras|Das Pedras River|Pedras|Das Pedras	2Rc
 Pedras de Fogo	3c
 Ponte de Pedra sobre o Rio Tuela|Ponte de Torre de Dona Chama|Pedra sobre o Rio Tuela|Torre de Dona Chama	3Bo
 Pedras Tinhosas	3i
@@ -107,7 +108,7 @@ Pedregal	2csƊ
 Pedregal de San José	3cnŜ
 Pedregoso	3cnŜ
 Pedreguer	3ceī
-Pedreira Esporte Clube	3bt
+Pedreira Esporte Clube	3btǂ
 Ilha das Pedreiras|Pedreiras	3I
 Pedrengo	3ceł
 Pedrera	3ceī
@@ -161,7 +162,7 @@ Pedrosillo el Ralo	3ceī
 Pedroso de Acim	3ceī
 Pedroso River	3r
 Pedrouços	3ceŭ
-Pedrouços Atlético Clube|Pedrouços A.C.	3Ot
+Pedrouços Atlético Clube|Pedrouços A.C.	3Otǁ
 Pedro Velho	3c
 Pedruga	3r
 Pedtad	3acŪ

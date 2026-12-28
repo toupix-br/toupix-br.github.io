@@ -1,4 +1,4 @@
-Grupo Desportivo Alcochetense|GD Alcochetense	3Ot
+Grupo Desportivo Alcochetense|GD Alcochetense	3Otǁ
 GD Amarantes	3t
 Universidade de Gdańsk|University of Gdańsk|Gdańsk	2U
 Gdańsk Castle|Gdańsk	3Bk
@@ -8,50 +8,56 @@ Gdańsk Historical Museum|Gdańsk Historical	3Bu
 Gdański Bridge|Gdański	3Bo
 Universidade Técnica de Wroclaw|Gdańsk University of Technology|Técnica de Wroclaw	2U
 G.D. Baixa de Cassanje	3t
-Grupo Desportivo de Bragança|GD Bragança	3Ot
-Grupo Desportivo de Chaves|G.D. Chaves	2Ot
+GD Beira-Mar	3ǁ
+Grupo Desportivo de Bragança|GD Bragança	3Otǁ
+GDC Correio da Manhã	3ǁ
+Grupo Desportivo de Chaves|G.D. Chaves	2Otǁ
 Grupo Desportivo Corôa da Brava|GD Corôa da Brava	3t
-Grupo Desportivo Estoril Praia|G.D. Estoril Praia	2Ot
+Grupo Desportivo Estoril Praia|G.D. Estoril Praia	2Otǁ
 Clube Desportivo Estrela Vermelha|G.D. Estrela Vermelha	3t
-Grupo Desportivo Fabril do Barreiro|G.D. Fabril	2Ot
-G.D. Fontinhas	3Ot
+Grupo Desportivo Fabril do Barreiro|G.D. Fabril	2Otǁ
+G.D. Fabril	3ǁ
+G.D. Fontinhas	3Otǁ
 GDFS Berbice	3N
 MT GDF Suez Neptune|GDF Suez Neptune	3N
-Grupo Desportivo da Gafanha da Nazaré|G.D. Gafanha	3Ot
+Grupo Desportivo da Gafanha da Nazaré|G.D. Gafanha	3Otǁ
 Grupo Desportivo da Hidroeléctrica de Cahora Bassa de Songo|GD HCB Songo	3t
-Grupo Desportivo Igreja Nova|G.D. Igreja Nova	3Ot
+Grupo Desportivo Igreja Nova|G.D. Igreja Nova	3Otǁ
 Grupo Desportivo Interclube|G.D. Interclube	2t
 G.D. Jackson Garcia	3t
-Grupo Desportivo de Joane|GD Joane	3Ot
+Grupo Desportivo de Joane|GD Joane	3Otǁ
 G.D. Jorge Gomes Mangrinha|J.G.M. A.S.C. Huambo	3t
-G.D. Lagoa	3Ot
+G.D. Lagoa	3Otǁ
 Grupo Desportivo de Lam Pak|G.D. Lam Pak	3t
-Grupo Desportivo de Mangualde|G.D. Mangualde	3Ot
+Grupo Desportivo de Mangualde|G.D. Mangualde	3Otǁ
+Grupo Desportivo Milheiroense|G.D. Milheiroense	3ǁ
 GD Os Operários	3t
 Gdov	3ceŲ
 Gdovka	3r
 Gdów	3ceŬ
-Grupo Desportivo dos Pescadores da Costa de Caparica|G.D.P. Costa de Caparica	3Ot
-Grupo Desportivo Peniche|G.D. Peniche	3Ot
-Grupo Desportivo Recreativo Cultural Os Sandinenses|G.D.R.C. Os Sandinenses	3Ot
+Grupo Desportivo dos Pescadores da Costa de Caparica|G.D.P. Costa de Caparica	3Otǁ
+Grupo Desportivo Peniche|G.D. Peniche	3Otǁ
+GDR Bidoeirense	3ǁ
+Grupo Desportivo Recreativo Cultural Os Sandinenses|G.D.R.C. Os Sandinenses	3Otǁ
 G.D. Renascimento	3t
-Grupo Desportivo de Resende|GD Resende	3Ot
-Grupo Desportivo de Ribeirão|G.D. Ribeirão	3Ot
-Grupo Desportivo Riopele|G.D. Riopele	3Ot
-Grupo Desportivo e Recreativo de Monsanto|G.D.R. Monsanto	3Ot
+Grupo Desportivo de Resende|GD Resende	3Otǁ
+GDR Gafetense	3ǁ
+Grupo Desportivo de Ribeirão|G.D. Ribeirão	3Otǁ
+Grupo Desportivo Riopele|G.D. Riopele	3Otǁ
+Grupo Desportivo e Recreativo de Monsanto|G.D.R. Monsanto	3Otǁ
 GDR Museum in Pirna	3u
 Grupo Desportivo e Recreativo da Textáfrica do Chimoio|G.D.R. Textáfrica	3t
 Grupo Desportivo Sagrada Esperança|G.D. Sagrada Esperança	2t
-Grupo Desportivo Samora Correia|GD Samora Correia	3Ot
-G.D. Santa Cruz de Alvarenga	3Ot
-Grupo Desportivo Serzedelo|GD Serzedelo	3Ot
-Grupo Desportivo de Sesimbra|G.D. Sesimbra	3Ot
-G.D. Sesimbra	3Ot
+Grupo Desportivo Samora Correia|GD Samora Correia	3Otǁ
+G.D. Santa Cruz de Alvarenga	3Otǁ
+Grupo Desportivo Serzedelo|GD Serzedelo	3Otǁ
+Grupo Desportivo de Sesimbra|G.D. Sesimbra	3Otǁ
+G.D. Sesimbra	3Otǁ
 GD Sundy	3t
-Grupo Desportivo de Moncorvo|G.D. Torre de Moncorvo	3Ot
-Grupo Desportivo Tourizense|G.D. Tourizense	3Ot
+Grupo Desportivo de Moncorvo|G.D. Torre de Moncorvo	3Otǁ
+Grupo Desportivo Tourizense|G.D. Tourizense	3Otǁ
 Gdud 22 Bridge|Gdud 22	3o
-Grupo Desportivo União Ericeirense|G.D.U. Ericeirense	3Ot
+Grupo Desportivo União Ericeirense|G.D.U. Ericeirense	3Otǁ
 Gdymchay	3r
 Gdynia	3N
 SS Gdynia|Gdynia	3N

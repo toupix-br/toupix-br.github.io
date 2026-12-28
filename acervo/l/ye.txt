@@ -74,8 +74,8 @@ Yeghegnut	3acć
 Yeghipatrush Church|Yeghipatrush	3Bg
 Yeghishe Charents House-Museum	3Bu
 Yeghjervasar	3m
-Yeghvard Church|Yeghvard	3Bg
 FC Yeghvard|Yeghvard	3t
+Yeghvard Church|Yeghvard	3Bg
 Yeghvard	3acć
 Yeglina	3r
 Yegoldokova 1	3r
@@ -207,11 +207,11 @@ Yellow Knolls	3m
 Yellow Pages Endeavour	3N
 Yellow River Museum|Yellow River	3u
 Yellow Springs	3cnƇƬ
-Parque Nacional de Yellowstone|Yellowstone National Park|Yellowstone	1BP
+USS Yellowstone|Yellowstone	3N
 Rio Yellowstone|Yellowstone River|Yellowstone	1r
+Parque Nacional de Yellowstone|Yellowstone National Park|Yellowstone	1BP
 Lago Yellowstone|Yellowstone Lake|Yellowstone	2L
 Yellowstone Falls|Yellowstone	2BC
-USS Yellowstone|Yellowstone	3N
 Yellowstone Art Museum|Yellowstone Art	3u
 Yellowstone Crags	3m
 Yellowstone Plateau Volcanic Field	3mv
@@ -301,26 +301,33 @@ Mount Yengo|Yengo	3m
 Yengotashor	3r
 Yengota-yu	3r
 Yengsos	3r
+Yeni Altındağ Belediyespor	3ǁ
+Yeni Anamurspor	3ǁ
 Yenibaşak	3acƃ
-Yeni Boğaziçi S.K.	3t
-Yeni Burdur Gençlikspor	3t
+Yeni Boğaziçi S.K.	3tǁ
+Yeni Bornovaspor	3ǁ
+Yenibosna Sports Club	3ǁ
+Yeni Burdur Gençlikspor	3tǁ
 Yeniçağa	3acƃ
 Yenicami Ağdelen S.K.	3t
 Yenice	2acƃ
 Yenicekale	3acƃ
 Yeniceoba	3acƃ
 Yeni Cuma Mosque	3Bg
-Yeni Ereğlispor	3t
+Yeni Ereğlispor	3tǁ
 Yenifakılı	3acƃ
 Yenifoça	3acƃ
 Yenikapı Ayios Teodoros Greek Orthodox Church|Yenikapı Ayios Teodoros Greek Orthodox	3g
 Yenikend reservoir	3L
 Yenikonak	3acƃ
 Yeniköy	2acƃ
+Yeniköyspor	3ǁ
+Yenimahalle SK	3ǁ
+Yeni Malatyaspor	2ǁ
 Yeni Malatya Stadyumu|Malatya Arena	3E
 Yenimehmetli	3acƃ
-Yeni Mersin İdmanyurdu	3t
-Yeni Milasspor	3t
+Yeni Mersin İdmanyurdu	3tǁ
+Yeni Milasspor	3tǁ
 Yeni Mosque, Larissa	3Bu
 Yên Định	3acƋ
 Novo Estádio de Ordu|Yeni Ordu Stadium|Yeni Ordu	3E
@@ -328,16 +335,17 @@ Yenipazar	2acƃ
 Yenipınar	3acƃ
 Novo Estádio Municipal de Rize|Yeni Rize Şehir Stadı	3E
 Yenişakran	3acƃ
-Yeni Salihlispor	3t
+Yeni Salihlispor	3tǁ
 Yenişarbademli	3acƃ
-Yenişehir Stadium|Yenişehir	3E
 Lake Yenişehir|Yenişehir	3L
+Yenişehir Stadium|Yenişehir	3E
 Yenişehir	3acƃ
 Rio Ienissei|Yenisei|Ienissei	1r
 Yenisey	2N
 FC Yenisey-2 Krasnoyarsk|Yenisey-2 Krasnoyarsk	3Ot
 FC Yenisey Krasnoyarsk|Yenisey Krasnoyarsk	2O
 Yeniseysk	3ceŲ
+Yeni Sincanspor	3ǁ
 Yenisu	3acƃ
 Yeni Suraxanı	3ac
 Yeni Yüzyıl University|Yeni Yüzyıl	3U
@@ -523,20 +531,21 @@ Yeshtykol	3r
 Yeshwantgad	3i
 Yeşilalan	3acƃ
 Yeşilce	3acƃ
+Yeşil Çivril Belediyespor	3ǁ
 Yeşildere	3acƃ
-Yeşildirek SK	3t
+Yeşildirek SK	3tǁ
 Yeşilhisar	3acƃ
 Yeşilköy Surp Stepanos Church|Yeşilköy Surp Stepanos	3Bg
 Yeşilli	3acƃ
 Yeşilova	3acƃ
 Yeşilova Kemal Aktaş Stadium|Yeşilova Kemal Aktaş	3E
-Yeşilova S.K.	3t
+Yeşilova S.K.	3tǁ
 Rio Yeşilırmak|Yeşilırmak River|Yeşilırmak	2r
 Yeşilüzümlü	3acƃ
 Yeşilvadi	3acƃ
 Yeşilyazı	3acƃ
 Yeşilyurt	2acƃ
-SK Yesilyurt 07|SV Yeşilyurt|Yesilyurt 07	3Ot
+SK Yesilyurt 07|SV Yeşilyurt|Yesilyurt 07	3Otǀ
 Yesman’	3ceƅ
 Yeso River|Yeso	3r
 Yessenov University|Yessenov	3U

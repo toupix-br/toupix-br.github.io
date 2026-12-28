@@ -21,6 +21,8 @@ Pasan Ko Ang Daigdig	3Sr
 Pasant Aahe Mulgi	3f
 Pasapalabra	3Sr
 Passaporte a Rio|Pasaporte a Río	3f
+Pasarela	3Ƃ
+Pasatiempo	3Ƃ
 Pa-saules skaņa	3Ą
 Pasaxon	3J
 Pa Says	3fĊ
@@ -33,7 +35,7 @@ Pascali's Island	2flĀď
 Agnus Dei|Pascal Lamb	1foqĂĄ
 Pascal no Mure	3M
 Pascal Script	3P
-Pascal's Wager	3gją
+Pascal's Wager	3gjąƉƊ
 Pascha Aeternam	3o
 Paschimodayam	3J
 Pascia	3e
@@ -103,6 +105,7 @@ Pasolini e... la forma della città	3fĂ
 Pasolini l'enragé	3f
 På Solsidan	3f
 På solsiden	3f
+Pasoori	3Ƃ
 Os Paspalhões em Pinóquio 2000	3bfĊ
 Pas på svinget i Solby	3fĊ
 Paspoort	3Sr
@@ -117,12 +120,12 @@ The Pass	3fĄ
 O Passado|The Past	2făĄĘ
 O Passado e o Presente|Past and Present	3fĂĊ
 O Passado e o Presente, ou Pensamento Filosófico|The Past and the Present,	3q
-O Passado não Perdoa|The Unforgiven	2fč
+O Passado não Perdoa|The Unforgiven	2fčƇ
 O Passador|The Crackler	3ě
 Passado Violento|Clean	3f
 A Passagem|The Passage|Crossworlds	2flsāĂęĚ
 The Passage	1SfrĀăĄČ
-Passage	1fgjlăąęĚ
+Passage	1fgjlăąęĚƌ
 Passage à l'acte	3fāđ
 Passage de Vénus	2f
 Passage du milieu	3fă
@@ -142,17 +145,18 @@ Passagem Secreta	3bf
 Passage of Arms	3l
 The Passage of Love	3l
 The Passage of Venus	3fĊ
-Passage: Path of Betrayal	3gj
+Passage: Path of Betrayal	3gjƊƌ
 Passageraren	3fāđ
 Passager taxi	3p
 Passages	2fă
 Passage secret	3fĀ
+A Passage to Bangkok	3ƃ
 Passage to Dawn	3lę
 A Passage to India	2lď
 Passage to India	3l
 A Passage to Infinity	3l
 The Passage to Japan	3fā
-Passage to Marseille	2fČ
+Passage to Marseille	2fČƇ
 Passage to Pluto	3Ě
 Passage to Zarahemla	3ă
 Passage West	3fč
@@ -188,8 +192,8 @@ Passel Argente	3p
 Passe Livre	3bfĂ
 Passe montagne	3fĂĊ
 Profissão: Repórter|The Passenger	2fĀĂ
-Passenger	2Sfrtă
 The Passenger	1SflorstăĊđ
+Passenger	2Sfrtăŷ
 Passenger 1987	3Ā
 Passenger Carl	3e
 A Passenger Disappeared	3f
@@ -197,8 +201,8 @@ The Passenger in Compartment Seven	3f
 The Passenger in the Straitjacket	3f
 The Passenger Of a Bed	3l
 Passenger Pigeons	3fĄ
-Passengers	2SlrăđĚ
 The Passengers	2fāĂĊď
+Passengers	2SlrăđĚ
 Passenger Side	3făĄ
 Passengers of destiny	3l
 The Passengers of the Night	3f
@@ -227,8 +231,8 @@ The passer-through-walls	3l
 Passe-Temps	3p
 Passfire: The Movie	3Ą
 Passi d'amore	3Sr
-Passing	2flď
 The Passing	3fĄ
+Passing	2flď
 The Passing Bells	3Sr
 De Passagem|Passing By	3bfă
 Passing Darkness	3fă
@@ -249,8 +253,8 @@ The Passing of Wolf MacLean	3fč
 Passing On	3l
 Passing on the Right	3l
 The Passing Parade	3f
-Passing Rain	3Srĕ
 A Passing Rain	2fāă
+Passing Rain	3Srĕ
 A Passing Season	3fā
 Passing Shadows	3f
 The Passing Show	3u
@@ -263,15 +267,17 @@ Passing Summer	2făĄ
 Passing the Meridian	3f
 Passing Through	2fĊ
 Passing Through Moscow	3fĂ
-Passion	1MfoquĀāăĄĊ
-Onde Morre o Vento|Passion	3fč
+Passinho do Volante|O Passinho do Volante	3ſ
 The Passion	2Sflr
+Onde Morre o Vento|Passion	3fč
+Passion	1MfoquĀāăĄĊŽƂ
 A Paixão segundo G.H.|The Passion According to G.H.	2bflď
 The Passion According to G.H.B.	3bf
 Passion According to Matthew	3fĂ
 Passionada	3fă
 Passion Alaska	3fĄ
-The Passionate Adventure	3f
+Passion and the Opera	3ż
+The Passionate Adventure	3fƅ
 The Passionate Canadians	3Sr
 The Passionate Demons	3fď
 The Passionate Eye	3Sr
@@ -285,7 +291,7 @@ Passionately and Softly	3fā
 Passionate Partners	3fā
 The Passionate Pilgrim	2flĀĊ
 A Passionate Pilgrim	3l
-The Passionate Plumber	3f
+The Passionate Plumber	3fƇ
 Passionate Power	3f
 The Passionate Pursuits of Angela Bowen	3fĄ
 The Passionate Quest	3fl
@@ -306,7 +312,7 @@ Passione fatale	3f
 Passionels Tagebuch	3f
 Passionément	3o
 Passion Fish	2fā
-The Passion Flower	3f
+The Passion Flower	3fƇ
 Passion Flower	2fqĄ
 Passion Flower Hotel	3fĀĂĊď
 A Passion for Churches	3fĂ
@@ -320,9 +326,10 @@ Passion Holiday	3f
 Passíusálmar|Passion Hymns	3l
 Passioni	3Sr
 Passion in the 13th Month	3fĀ
-Passion in the Desert	3fāď
 Uma Paixão no Deserto|A Passion in the Desert	3l
+Passion in the Desert	3fāď
 Passion Island	3f
+Passion ~Jounetsu~ / Heavy world	3ƀ
 Passion Killers	3ā
 Passionless Moments	3f
 Passionnément	3ă
@@ -362,18 +369,20 @@ Passion Plantation	3fĀĂ
 Passion Play	2fĀĄ
 The Passion Play of Oberammergau	3f
 Passion Portrait	3fā
+Passion Rules the Game	3ƃ
 Passions|Passions, He Had Three	2SfrĀā
 Passionsaltar	3q
 Passion's Flower	3fā
 The Passions of Girls Aloud	3SrĔ
 Passions of the Mind	3l
 Passion's Pathway	3f
-Passion's Playground	3f
+Passion's Playground	3fƇ
 Passion's Promise	3l
 Passion Times	3J
 A Passion to Kill	3ā
 Passion Triptych	3q
 Passio Perpetuae et Felicitatis	3l
+Passive	3Ž
 Passkey to Danger	3f
 Pass mark	3fāĊ
 Passo d'addio	3l
@@ -383,13 +392,14 @@ Passo dos Ventos	3hr
 Um Passo em Frente, Dois Passos Atrás|One Step Forward, Two Steps Back	2l
 Passos em falso|Edge of Eternity	3f
 Os Passos no Interior|The Footfalls Within	3l
+Pass Out	3ž
 Pass Over	3fĄ
 Passover Fever	3fā
 The Passover Plot	2flĂď
-Passpartout: The Starving Artist	3gj
+Passpartout: The Starving Artist	3gjƉƊ
 Passpartù: Operazione Doppiozero	3ĄĊ
-Passport	1fāăĄ
 The Passport	2flĄ
+Passport	1fāăĄ
 Passport 13.444	3f
 Passport Blue	3M
 Passport for a Corpse	3f
@@ -410,11 +420,15 @@ Passport to Pimlico	2fĊ
 Passport to Shame	3f
 Passport to Suez	3f
 The Pass System	3fĄ
+Pass That Dutch	3Ɓ
 Pass the Ammo	3fĀ
 Pass the Bomb	3jk
 Pass the Buck	2Sr
+Pass the Courvoisier, Part II	3Ɓ
 Pass the Gravy	3f
 Pass the Light	3Ą
+Pass the Mic	3Ɓ
+Pass the Patron	3Ɓ
 Pass the Pigs	3jk
 Pass the Plate	3Sr
 Pass the Salt	3Sr
@@ -425,27 +439,28 @@ The Password Is Courage	3f
 Password: Kill Agent Gordon	3f
 Password Plus/Super Password	3Sr
 The Password to Larkspur Lane	3l
-Past	3fđ
 The Past	3Ą
+Past	3fđ
 Pasta	2Srĕ
 The Pasta Detectives	3fĄĊď
 The Pasta Detectives 2	3fĄĊď
 Pasťák	3fā
+A Past and Future Secret	3ż
 Past and Present	3l
 Past and Present Danger	3ě
 Pasta no Ryūgi	3M
 Past Caring	3ě
 Past Continuous	3l
-Past Cure	3gjĜ
+Past Cure	3gjĜƊ
 Paste	2Jl
 A Pasteboard Crown	3f
-Pastel Chime	3gj
-Pastel Chime 3 Bind Seeker	3gj
-Pastel Chime Continue	3gjĜ
-Pastel Chime C++	3gj
+Pastel Chime	3gjƊ
+Pastel Chime 3 Bind Seeker	3gjƊ
+Pastel Chime Continue	3gjĜƊ
+Pastel Chime C++	3gjƊ
 The Pastel City	3lĚ
 Pastel de sangre	3ftĂ
-Pastel Jan	3gjġ
+Pastel Jan	3gjġƉ
 Pastel Memories	3gjąĠ
 Pastel Yumi, the Magic Idol	3Sad
 På stengrunn	3l
@@ -466,8 +481,8 @@ The Past Is a Grotesque Animal	3fĄ
 Past Lies	3Sfr
 Past Life	2SfrĄĒ
 Past Lovers	3f
-Past Master	3lęĚ
 The Past-Master	3fĂ
+Past Master	3lęĚ
 The Past-Master at the Seaside	3Ā
 Past Midnight	3fā
 Minutos Atrás|Past Minutes	3bfĄĊ
@@ -519,7 +534,7 @@ Pas très normales activités	3ĄĊ
 Pastry Chef	3p
 A Pastry Cook's Practical Jokes	3fĊ
 The Pastry Girl	3fă
-Pastry Panic	3gją
+Pastry Panic	3gjąƌ
 Pastry Town Wedding	3f
 The Mail|Pasts	2Jfā
 Past Tense	2flĄ
@@ -529,7 +544,7 @@ The Past Through Tomorrow	3lĚ
 Past Times	3q
 Pastures at Castiglioncello	3q
 The Pastures of Heaven	3l
-The Past Within	3gj
+The Past Within	3gjƉƊ
 Pasukan Berani Mati	3ĀČ
 Pasumpon	3fā
 Pasupathi c/o Rasakkapalayam	3fă

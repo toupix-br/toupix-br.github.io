@@ -1,8 +1,9 @@
-Pil	3m
-Pilade Basso	3EF
-Pilade Canuti	3EF
+Pil	3mȅ
+Pilade	3Ȋ
+Pilade Basso	3EFǤ
+Pilade Canuti	3EFǤ
 Piladelpis Kiknadze	3W
-Pilade Luchetti	3EF
+Pilade Luchetti	3EFǤ
 Pilade Pollazzi	3W
 Pila Fifita	3E
 Pilai Poonswad	3cly
@@ -34,12 +35,12 @@ Pilar Barbosa	3Wě
 Pilar Bardem	2a
 Pilar Barrera	3a
 Pilar Barril Fuster|Pilar Barril	3ET
-Pilar Barrios	3W
+Pilar Barrios	3Wǵ
 Pilar Baumeister	3W
-Pilar Bayer|Pilar Bayer i Isant	3clt
+Pilar Bayer|Pilar Bayer i Isant	3cltǽ
 Pilar Bayona López de Ansó|María Pilar Bayona y López de Ansó	3mĨ
 Pilar Bayona Sarriá	3am
-Pilar Beiro	3W
+Pilar Beiro	3Wǵ
 Pilar Bellido	3E
 Pilar Bellver	3W
 Pilar Bendoiro	3W
@@ -57,7 +58,7 @@ Pilar Buela|María Pilar Buela Piedra	3W
 Pilar Burgués Monserrat	3W
 Pilar Bustos	3p
 Pilar Cabero	3W
-Pilar Cabot	3W
+Pilar Cabot	3Wǵ
 Pilar Cabrera	3m
 Pilar Calvo	3p
 Pilar Calvo Rodero	3s
@@ -69,7 +70,7 @@ Pilar Carbonero Zalduegui	3cy
 Pilar Carreras	3am
 Pilar Carvallo	3cl
 Pilar Casal Valiño	3W
-Pilar Casas	3EFjĦ
+Pilar Casas	3EFjĦǘ
 Pilar Castillejo i Medina	3cl
 Pilar Castillo Sánchez	3mĨ
 Pilar Castro	3a
@@ -77,13 +78,14 @@ Pilar Catalán	3cly
 Pilar Cattaneo	3E
 Pilar Cavero Jadraque	3mĨ
 Pilar Chías Navarro	3r
-Pilar Cibreiro	3W
+Pilar Cibreiro	3Wǵ
 Pilar Civera	3a
 Pilar Codony	3W
 Pilar Coello Marín	3cly
 Pilar Corcuera Villacián	3W
 Pilar Cossío	3p
 Pilar Cox	3a
+Pilarczyk	3Ȅ
 Pilar da Baviera|Princess Pilar of Bavaria	3p
 Pilar De Biase	3E
 Pilar de Cavia	3W
@@ -92,12 +94,12 @@ Pilar de la Hidalga	3p
 Pilar de la Rúa	3cly
 Pilar Delgado	3a
 Pilar Delgado Navarro	3a
-Pilar Del Rey	3a
+Pilar Del Rey	3aǷ
 Pilar del Río	3W
-Pilar de Lusarreta	3W
+Pilar de Lusarreta	3Wǵ
 Pilar de Madariaga Rojo	3cl
-Pilar de Valderrama	3W
-Pilar de Vicente-Gella	3Wn
+Pilar de Valderrama	3Wǵ
+Pilar de Vicente-Gella	3Wnǵ
 Pilar de Zubiaurre	3W
 Pilar Díaz-Tapia	3cly
 Pilar D’Ocon Navaza	3cy
@@ -125,7 +127,7 @@ Pilar Frutos	3E
 Pilar Galán Rodríguez	3W
 Pilar Gamboa	3Wa
 Pilar Ganuza	3E
-Pilar García	3EFj
+Pilar García	3EFjǦ
 Pilar García Almirall	3r
 Pilar García Elegido	3d
 Pilar García Escribano	3p
@@ -133,10 +135,10 @@ Pilar García Negro	3W
 Pilar García Rego	3W
 Pilar Gargallo	3E
 Pilar Garrido Cendoya	3W
-Pilar Garrote	3EFj
+Pilar Garrote	3EFjǦ
 Pilar Gascón	3m
-Pilar Gazulla	3EFjm
-Pilar Geijo	3EN
+Pilar Gazulla	3EFjmǦ
+Pilar Geijo	3ENǘ
 Pilar Gil Miguel	3ě
 Pilar Ginés Blánquez	3W
 Pilar Godayol i Nogué	3W
@@ -165,7 +167,7 @@ Pilar Javaloyas	3EN
 Pilar Jorge de Tella	3WĔ
 Pilar Jurado	3Om
 Pilar Kaltzada	3W
-Pilar Khoury	3EFj
+Pilar Khoury	3EFjǢǬ
 Pilar Laguna	3a
 Pilar Lamadrid	3E
 Pilar Lekuona Etxabeguren	3W
@@ -193,6 +195,7 @@ Pilar Mateo Herrero	3cl
 Pilar Mateos	3WĴ
 Pilar Mazzetti	3Ĕ
 Pilar McShine	3Eī
+Pilar Medina	3Ǵ
 Pilar Mercedes Miró Romero	3ad
 Pilar Millán Astray	3W
 Pilar Molina Beneyto	3Wdě
@@ -209,7 +212,7 @@ Pilar Muñoz	3a
 Pilar Narbaiza	3E
 Pilar Nasarre Ramón	3W
 Pilar Navarro	3cy
-Pilar Neira	3EFj
+Pilar Neira	3EFjǦ
 Pilar Nores	3ě
 Pilar Nouvilas	3p
 Pilar Oliveros	3E
@@ -218,13 +221,13 @@ Pilar Ortega Pereiro	3W
 Pilar Ovalle	3s
 Pilar Padilla	3a
 Pilar Padín	3a
-Pilar Pallarés García	3W
+Pilar Pallarés García	3Wǵ
 Pilar Pallete	3a
 Pilar Parcerisas Colomer|Pilar Parcerisas	3ě
 Pilar Parra	3E
 Pilar Pascual	3a
 Pilar Pascual de Sanjuán	3WĴ
-Pilar Paz Pasamar	3W
+Pilar Paz Pasamar	3Wǵ
 Pilar Pedraza	3Wě
 Pilar Pedraza Pérez del Castillo	3W
 Pilar Pellicer	2ad
@@ -263,6 +266,7 @@ Pilar Rubagotti	3E
 Pilar Rubiales	3EK
 Pilar Rubio	3a
 Pilar Rufí i Bosch	3m
+Pilar Ruiz	3Ǵ
 Pilar Ruiz-Lapuente	3cl
 Pilar Salamanca Segoviano	3W
 Pilar Salarrullana	3W
@@ -276,8 +280,9 @@ Pilar Secada	3m
 Pilar Segura Badia	3p
 Pilar Sen	3a
 Pilar Sesma Egozcue	3cly
-Pilar Seurat	3a
+Pilar Seurat	3aǷ
 Pilar Shimizu	3EN
+Pilarski	3Ȅ
 Pilar Socorro	3a
 Pilar Soler Leal	3a
 Pilar Sordo	3Wě
@@ -289,13 +294,14 @@ Pilar Torrente	3cly
 Pilar Torres	3a
 Pilar Tosat	3E
 Pilar Tous Forrellad	3W
+Pilartz	3ǿ
 Pilar Ulzurrun de Asanza y Peralta	3p
 Pilar Urbano	3W
 Pilar Uribe	3a
 Pilar Urrejola	3r
 Pilar Utrilla Miranda	3cě
 Pilar Valero	3EK
-Pilar Vargas Rodríguez	3CEFj
+Pilar Vargas Rodríguez	3CEFjǦ
 Pilar Vásquez	3ET
 Pilar Vázquez Cuesta	3W
 Pilar Velasco y Aranaz	3W
@@ -306,35 +312,52 @@ Pilar Villuendas Andrés	3p
 Pilar Volpini Reyes	3r
 Pilar von Carsten	3EN
 Pilar Wirtz Molezún	3W
+Pilarz	3ǿ
 Pilar Zabala	3E
 Pilar Zabala Aguirre	3W
 Pilar Zamora-Tavares	3cly
+Pilat	3Ȅ
 Pilat Andriy	3p
 Pilát Gábor	3W
 PilAto	3m
 P. I. Lavut	3W
+Pilbeam	3ȁ
 Pil & Bue	356m
 Pil C	3m
 Pil Cappelen Smith	3a
+Pilch	3Ȅ
 Pilcher George Ralfe	3Wcy
+Pildegovičs	3Ȅ
 Pile	3am
 Pi Ledergerber	3s
 Piledriver	3m
+Pileggi	3Ǿ
 Pil Egholm	3a
+Pīlēns	3Ȅ
+Pileria	3Ȋ
+Pilerio	3Ȋ
+Pilescu	3Ȅ
 Pilfers	3ā
 Pil Gam-seong	3d
+Pilger	3ǿ
+Pilgram	3ǿ
+Pilgrim	3ȁ
 Pilgrims	3m
 Pilgrimz	3mċ
 Pili and Mili	3a
+Pilibaitis	3Ȅ
 Pilichowski Band	36m
-Pili Espadas	3EFj
+Pili Espadas	3EFjǦ
 Pili Flores Guerra	3d
 Piligrim	35m
 Pili Groyne	3a
 Pili Montilla	3a
+Pilin León	3Ǵ
+Piliński	3Ȅ
 Pi Lin Su	3cy
 Pilin Tachakittiranan	3EN
 Pili Pampín	3m
+Pilipchuk	3Ȅ
 María del Pilar Peña|Pili Peña	3EN
 Pilipili	3m
 Pilipili Mulongoy	3p
@@ -342,14 +365,18 @@ Pili Pili Mulongoyi	3p
 Pilip Pavukou	3ES
 Pilip Piestrak	3W
 Pilip Vaitsiakhovich	3EFg
-Pilita Corrales	3m
+Pilita Corrales	3mǳ
 Pil Joong Lee	3c
+Pilkington	3ȁ
 Pilkington Jackson	3s
 Pilkington Ssengendo	3p
 Pill	3Rm
 Pillai Lokacharya	3f
+Pillak	3Ȅ
 Pillalamarri Pinaveerabhadrudu	3W
 Pillar	25m
+Pillard	3ȃ
+Pillat	3Ȅ
 Pillath	3m
 Pille Gerhold	3cly
 Pille Hagel	3E
@@ -359,55 +386,72 @@ Pille Lill	3Om
 Pille Lukin-Kangur	3a
 Pille Neeve	3a
 Pille Pürg	3a
+Piller	3ǿ
 Pille Raadik	3EFj
 Pille Reimann	3ES
 Pille-Riin Purje	3W
 Pille Saar	3mĨ
 Pille Saluvere	3EĔ
+Pilli	3Ȅ
 Pilli Bebek	3m
 Pillipa Zugatzaga	3W
+Pilliroog	3Ȅ
 Pilloo Pochkhanawala	3s
 Pillorian	3m
 Pillory	3m
+Pilloud	3ȃ
 Pillow	3E
 Pillow Queens	3m
 The Pillows	3m
-Pilo	3Wm
+Pillwein	3ǿ
+Pilny	3Ȅ
+Pilo	3WmȊ
 Pilo Albertelli	3f
 Pilocha	3m
 Pilocka Krach	3DmĒ
 Pilo Keri	3r
+Pilon	3Ȅ
 Piloni	3m
 Piloo Mody	3r
 Piloo Reporter	3E
 Piloo Sarkari	3EĬ
 Pilo Predella	3ct
 Pilo Pumaren	3EK
-Pilot	36m
+Pilot	36mȁȃ
 Pilot Baba	3W
 Pilote	3m
 Pilote le Hot	3W
+Pilotell	3ȃ
 Piloti	3m
 Pilot Pirx	3ĕ
 Pilot Speed	3m
+Pilotti	3Ǿ
 Pilou Asbæk	2a
 Pilo Zyba	3W
 Pilpeled	3p
+Pīls	3Ȅ
 Pilsen	3mċ
 P. Il. Strakhov	3W
+Piłsudski	3Ȅ
+Pilt	3Ȅ
 Pilt Arnold	3ET
 The Piltdown Men	3m
+Pilthammar	3Ȇ
 Pilton	3E
 Pil Trafa	3m
-Pilu	3W
+Pilu	3WȄ
 Piluca Alonso	3EK
 Piluca Baquero	3d
 Pilu Momtaz	3m
+Pilv	3Ȅ
 Pilvari Pirtola	3p
+Pilvelis	3Ȅ
 Pilvi Hämäläinen	3a
+Pilvik	3Ȅ
 Pilvi Kettunen	3EV
 Pilvi Listo	3m
 Pilvi Moilanen	3E
 Pilvi Üllaste	3Wmps
 Pilypas Frizijus	3f
-Pilz	3m
+Pilz	3mǿ
+Pilzer	3ǿ

@@ -33,9 +33,9 @@ Casa Bernarda Alba	3u
 Casabianca	2Ncsğ
 Casabianca Island|Casabianca	3i
 Casa Bianchessi	3k
+USS Casablanca|Casablanca	3N
 Catedral do Sagrado Coração de Casablanca|Casablanca Cathedral|Sagrado Coração de Casablanca|Casablanca	2Bg
 Casablanca	1mnuvŜƇƒ
-USS Casablanca|Casablanca	3N
 Casablanca Clock Tower	3BT
 Casablanca Finance City Tower	3ABT
 Casabona	3ceł
@@ -97,8 +97,8 @@ Casa da Memória Paraná	3u
 Casa da Morte de Martinho Lutero|Martin Luthers Sterbehaus	3Bu
 Casa da Música da Bahia	3u
 Casa da Navegación	3u
-Casa da Pólvora|Gunpowder Storehouse	3u
 Ilha da Casa da Pólvora|Casa da Pólvora	3I
+Casa da Pólvora|Gunpowder Storehouse	3u
 Casa da Princesa Isabel	3k
 Casa da Quinta do Engenho Novo|Parque Municipal de Paços de Brandão	3u
 Casa Dario-Biandrà	3Bk
@@ -137,8 +137,8 @@ Palazzo Bartolommei|Casa degli Alessandri	3Bk
 Casa degli Artisti	3k
 Casa de Glimminge|Glimmingehus	2Bk
 Casa degli Omenoni	3Bk
-Museu Casa de Handel|Handel Hendrix House|Casa de Handel	3Bu
 Casa de Händel|Händel-Haus	3Bu
+Museu Casa de Handel|Handel Hendrix House|Casa de Handel	3Bu
 Casa de Hippolytus	3Bu
 Casa dei Cavalieri di Malta	3Bk
 Casa dos Cavaleiros de Rodes|Casa dei Cavalieri di Rodi	3Bk
@@ -309,7 +309,7 @@ Casa dos Biscaínhos|Biscainhos Museum|Biscainhos	3Bku
 Casa dos Contos	3u
 Museu Casa do Sertão|Sertão Museum|Casa do Sertão	3u
 Casa dos Pitas	3k
-Casa do Sport Lisboa e Benfica em Macau|S.L. Benfica de Macau	2Ot
+Casa do Sport Lisboa e Benfica em Macau|S.L. Benfica de Macau	2Otǁ
 Casa dos Sete Candeeiros|House of the Seven Lamps	3Bu
 Casa dos Signatários|House of the Signatories	2Bu
 Casa do Terror|House of Terror	2Bu
@@ -579,7 +579,7 @@ Casa Pedraglio	3k
 Casa Perducci	3Bk
 Casapesenna	3ceł
 Casa Pessina	3u
-Casa Pia Atlético Clube|Casa Pia A.C.	2O
+Casa Pia Atlético Clube|Casa Pia A.C.	2Oǁ
 Casa Pia de São Joaquim|Casa Pia and College of the Orphans of Saint Joachim	3g
 Casa Piani	3Bk
 Casa Pierucci	3k

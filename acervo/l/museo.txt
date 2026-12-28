@@ -429,8 +429,8 @@ Museo del Algodón y Lienzo de la Tierra	3u
 Museo de La Ligua	3u
 Museo de la Madera de Caso	3u
 Museu de la Marina|Museo de la Marina|la Marina	3Bu
-Museo de la Memoria	3Bu
 Museu da Memória|Museo de la Memoria	3Bu
+Museo de la Memoria	3Bu
 Museu de la Moto de Bassella|Museo de la Moto de Bassella|la Moto de Bassella	3u
 Museo de la Movilidad y las Identidades	3Bu
 Museo de la Mujer	3Bu
@@ -643,9 +643,9 @@ Museo dell'Occhiale	3u
 Museo dell'Olivo|Museo dell’Olivo Carlo Carli	3Bu
 Museo dell'Olivo e dell'Olio	3Bu
 Museo dell'Opera	3u
+Musei Diocesani|Museo dell'Opera del Duomo	3Bu
 Museo dell'Opera di Santa Maria del Fiore|Museo dell'Opera del Duomo	2Bu
 Museo dell'Opera del Duomo|Museo dell'Opera Metropolitana del Duomo	2Bu
-Musei Diocesani|Museo dell'Opera del Duomo	3Bu
 Museo dell'Opera di S. Chiara	3u
 Museo dell'Oro e della Bessa	3u
 Museo dell'orologio da torre	3u

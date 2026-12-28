@@ -28,11 +28,11 @@ Christ University|Christ	3U
 USS Christabel|Christabel	3N
 Christaturm	3m
 Christ Chapel	3g
-Christ Church Cathedral|Christ Church	1Bg
 Igreja de Cristo|Christ Church, Jerusalem|Cristo|Christ Church	2Bg
+Mount Christchurch|Christchurch	3m
+Christ Church Cathedral|Christ Church	1Bg
 Catedral de Stanley|Christ Church Cathedral|Stanley|Christ Church	3Bg
 Castelo de Christchurch|Christchurch Castle|Christchurch	3Bk
-Mount Christchurch|Christchurch	3m
 Christchurch Bridge|Christchurch	3o
 Christchurch F.C.|Christchurch	3Ot
 Christ Church, Alsager	3g
@@ -111,8 +111,8 @@ Christ Church, Woking	3g
 Christ Church, York	3g
 Christ Church, Zanzibar	3Bg
 Christenberg	3m
-Christensen|Christensen Nunatak	3m
 Mount Christensen|Christensen	3m
+Christensen|Christensen Nunatak	3m
 Christensenfjella	3m
 Christensenkollen	3m
 Christ Episcopal Church|Christ Episcopal	2g
@@ -126,8 +126,8 @@ Christian River|Christian	3r
 Christian Peak|Christian	3m
 Christian Island|Christian	3i
 Christian Museum|Christian	3Bu
-Christiana Islands|Christiana	3i
 USS Christiana|Christiana	3N
+Christiana Islands|Christiana	3i
 Christiana	2cfnƇƍƯƱ
 Christian Bilingual University of Congo	3U
 Christian Brothers University|Christian Brothers	3U
@@ -178,12 +178,12 @@ Christie Island|Christie	3i
 Christie Falls|Christie	3BC
 Christie Peaks	3m
 Christi Himmelfahrt	3g
+Mount Christina|Christina	3m
+igreja Kristina|Christina Church|Kristina|Christina	3g
 Lago Christina|Christina Lake|Christina	3L
 Christina River|Christina	3r
 Christina Lake|Christina	3L
 Christina Church|Christina	3Bg
-Mount Christina|Christina	3m
-igreja Kristina|Christina Church|Kristina|Christina	3g
 Christina Nilsson	3N
 Christina O	3N
 Christine Falls|Christine	3BC
@@ -279,9 +279,9 @@ Christ the Saviour Seminary	3g
 Christ the Worker Parish	3g
 Christ Tower of the Sagrada Família	3T
 Christ Transfiguration Church in Kajaani	3Bg
-Christuskirche	1Bg
 Protestant Christ Church, Mainz|Christuskirche	3Bg
 Igreja do Santo Cristo|Christuskirche|Santo Cristo	3g
+Christuskirche	1Bg
 Christuskirche, Paris	3Bg
 Christuskirche Strehlen	3g
 Christuskirche Wels	3g

@@ -4,10 +4,10 @@ The Shackle	3ă
 The Shade	3fā
 The Shade of the Sun	3Sr
 The Shadoks	3Sd
-O Sombra|The Shadow	2fpāċĥ
-The Shadow|Vari	1JSfgjlqrĄċġ
-L'ombra|The Shadow	3f
 As the Shadow	3fă
+O Sombra|The Shadow	2fpāċĥ
+The Shadow|Vari	1JSfgjlqrĄċġƉƊ
+L'ombra|The Shadow	3f
 The Shadow and the Flash	3lĚ
 The Shadow Between	3f
 The Shadow Box	3l
@@ -48,7 +48,7 @@ The Shadow of Her Past	3f
 The Shadow of Herr Monitor	3f
 Avatar, the Last Airbender: The Shadow of Kyoshi|The Shadow of Kyoshi	3lę
 The Shadow of Lightning Ridge	3f
-The Shadow of Nazareth	3f
+The Shadow of Nazareth	3fƇ
 The Shadow of Rosalie Byrnes	3f
 The Shadow of Saganami	3lĚ
 The Shadow of Silk Lennox	3f
@@ -66,7 +66,7 @@ The Shadow of the Vulture	3l
 A Sombra do Vento|The Shadow of the Wind	2l
 The Shadow of Tragedy	3f
 The Shadow of Yserbius	3gjĠ
-The Shadow of Zorro	3gjĜ
+The Shadow of Zorro	3gjĜƌ
 The Shadow on the Blind	3f
 A Sombra na Vidraça|The Shadow on the Glass	3ě
 The Shadow on the Hill	3f
@@ -96,7 +96,7 @@ The Shadow Year	3ę
 The Shady Lady	3f
 The Shaft of Ku'pish-ta-ya	3o
 The Shaggy D.A.	3fĀĂĊď
-The Shaggy Dog	2făćĊď
+The Shaggy Dog	2făćĊďƇ
 The Shaggy Man of Oz	3ę
 The Shagreen Bone	3o
 The Shah	3l
@@ -121,11 +121,11 @@ The Sham Reality	3f
 The Shamrock	3l
 The Shamrock and the Rose	3f
 The Shamrock Handicap	3f
-The Shamutanti Hills	3gją
+The Shamutanti Hills	3gjąƊ
 The Shanghai Cobra	3f
 The Shanghai Document	3f
 The Shanghai Drama	3f
-The Shanghai Gesture	2fď
+The Shanghai Gesture	2fďƇ
 The Shanghai Moon	3ě
 The Shanghai Provisional Government	3Č
 The Shanghai Spell	3făďđ
@@ -137,6 +137,7 @@ The Shaolin Avengers	3Ă
 The Shaolin Chief Cook	3Ā
 The Shaolin Drunken Monk	3fĀ
 The Shaolin Warriors	3Sr
+The Shape I'm In	3ƃ
 The Shape of Art to Come	3Ą
 The Shape of the Beast	3l
 The Shape of Things	2făĎďĚ
@@ -144,7 +145,7 @@ The Shape of Things to Come	2flsĚ
 A Forma da Água|The Shape of Water	1lđě
 The Shape of Water	3ę
 The Shapeshifter	3ę
-The Shapeshifting Detective	3gjĜ
+The Shapeshifting Detective	3gjĜƉƊ
 The Shapies	3Sr
 The Shaping of Middle-earth	3ę
 The Shards	2SlrĒ
@@ -154,7 +155,7 @@ The Share House's Secret Rule	3M
 The Share Out	3ď
 The Shari Lewis Show	3Sr
 The Sharing of Flesh	3Ě
-The Shark	2fl
+The Shark	2flƇ
 The Sharkfighters	3f
 The Shark Hunter	3ftĂċ
 The Shark Is Still Working	3fĄ
@@ -183,8 +184,8 @@ The Sheaf-Binder	3q
 L’Orza|The She-Bear	3l
 The She Beast	3ft
 The Sheboygan Press	3J
-The She-Creature	3ft
-The She-Devil	3f
+The She-Creature	3ftƇ
+The She-Devil	3fƇ
 The Sheep	3f
 The Sheep and the Dog	3l
 As Ovelhas Detetives|The Sheep Detectives	2fĊď
@@ -192,17 +193,17 @@ The Sheep Eaters	2flĂĊď
 Le Mouton à Cinq Pattes|The Sheep Has Five Legs	3fĊ
 The Sheepish Wolf	3f
 The Sheep Look Up	3lĚ
-The Sheepman	3fč
+The Sheepman	3fčƇ
 The Sheepman's Daughter	3f
 The Sheep-Pig	3l
 The Sheepshearer	3q
 The Sheep-shearing	3o
-The Sheik	2flĄď
+The Sheik	2flĄďƇ
 The Sheikh	3Sr
 The Sheik Steps Out	3f
 The Shell Collector	3Ą
 The Shell Game	3Sfr
-The Shell Part I: Inferno	3gj
+The Shell Part I: Inferno	3gjƊ
 The Shell Seekers	2SflrĀď
 O Estilhaço de Granada|The Shell Shard	3lě
 The Shell Shocked Egg	3f
@@ -233,7 +234,7 @@ The Shepherd King	3f
 The Shepherd Lassie of Argyle	3f
 Pastor de Hermas|The Shepherd of Hermas	2l
 The Shepherd of the Giant Mountains	3l
-The Shepherd of the Hills	2flď
+The Shepherd of the Hills	2flďƇ
 The Shepherd of the Southern Cross	3f
 Os Pastores|The Shepherds	3q
 The Shepherd's Crown	3l
@@ -243,7 +244,7 @@ The Shepherd's Song	3q
 The Sheriff	3f
 The Sheriff and the Satellite Kid	3fsĂĊċ
 The Sheriff In Town	3fĄ
-The Sheriff of Fractured Jaw	3fĊč
+The Sheriff of Fractured Jaw	3fĊčƇ
 The Sheriff of Hope Eternal	3fč
 The Sheriff of Medicine Bow	3f
 The Sheriff of Tuolumne	3f
@@ -265,9 +266,9 @@ The Shetland Times	3J
 The She Wolf	2flt
 The She-Wolf of France	3l
 Revista Semanal Shian Kian|The Shian Kian Weekly Review	3J
-The Shield	2gjĜğ
+The Shield	2gjĜğƊ
 The Shield and the Sword	2Sr
-The Shielding Shadow	3fċ
+The Shielding Shadow	3fċƇ
 The Shield of Honor	3f
 The Shield of Time	3lĚ
 The Shield Ring	3l
@@ -280,19 +281,20 @@ The Shikoku Shimbun	3J
 The Shillong Times	3J
 The Shinbone and the Shell	3o
 The Shindig	3f
+The Shinee World	3ƀ
 The Shine Girl	3f
 The Shine of Day	3fĄ
-Shining|The Shining	1ftĀďđ
+Shining|The Shining	1ftĀďđƁƅ
 The Shining	2Sor
 The Shining Adventure	3f
 The Shining Girls	3Ě
-The Shining Hour	3f
+The Shining Hour	3fƇ
 Os luminosos|The Shining Ones	3lĚ
 The Shining Ones	3ę
 The Shining Pearl	3f
 The Shining Star	3J
 The Shinjuku Love Story	3Āċ
-The Shinri Game 2|The Shinri Game 2: Magical Trip	3gjġ
+The Shinri Game 2|The Shinri Game 2: Magical Trip	3gjġƉ
 The Shiny Show	3Sr
 The Ship and the Sea	3f
 The Shipbuilders	3fď
@@ -300,7 +302,7 @@ The Ship from Shanghai	3fċ
 The Ship in a Storm	3l
 Navio na tempestade|The Ship in the Tempest	3q
 The Shipment	3făĊ
-The Ship: Murder Party	3gjğ
+The Ship: Murder Party	3gjğƊ
 The Ship of Condemned Women	3f
 The Ship of Doom	3f
 The Ship of Ishtar	3lę
@@ -308,7 +310,7 @@ The Ship of Lions	3f
 Das Schiff der verlorenen Menschen|The Ship of Lost Souls	3fđ
 The ship of shadows	3ě
 The Ship of Souls	3fč
-O Navio dos Mortos|The Ship of the Dead	3lę
+O Navio dos Mortos|The Ship of the Dead	3lęƍ
 The Shipper	3Sr
 The Shipping News	2fă
 The Ships of Earth	3lĚ
@@ -333,16 +335,17 @@ The Shire	3SrĔ
 The Shirley Abicair Show	3Sr
 The Shirt Collar	3l
 The Shiunji Family Children	2M
-The Shivah	3gją
+The Shivah	3gjąƊƌ
 The Shiva Option	3Ě
 The Shivering Truth	3Sd
 The Shmatrix	3făĊ
 The Shobies' Story	3lĚ
-The Shock	3f
+The Shock	3fƇ
 The Shock Doctrine	2flăĄ
-Sua Alteza, a Secretária|The Shocking Miss Pilgrim	3fĎ
+Sua Alteza, a Secretária|The Shocking Miss Pilgrim	3fĎƇ
 The Shock Labyrinth	3ftăĄ
 The Shock of the Fall	3l
+The Shock of the Lightning	3Ž
 The Shock of the New	3f
 The Shock Punch	3f
 The Shockwave Rider	3lĚ
@@ -356,7 +359,7 @@ The Shoemaker's Holiday	3lo
 The Shoemaker's Prodigious Wife|La zapatera prodigiosa	3l
 The Shoe People	3Sd
 The Shoe-Shine Boy	3f
-As Sandálias do Pescador|The Shoes of the Fisherman	2flď
+As Sandálias do Pescador|The Shoes of the Fisherman	2flďƇ
 The Shoes That Danced	3f
 Um guarda-chuva para o dia de hoje|The shoe tester of Frankfurt	3l
 The Sho-Gun	3u
@@ -366,23 +369,23 @@ The Sholay Girl	3fĄ
 The Shoot	2fgjĜ
 The Shoot 'Em Up Kid	3f
 The Shooter	2fāĂĄċčđ
-The Shooting	3fĂč
+The Shooting	3fĂčƇ
 The Shooting Of 319	3Ą
 The Shooting of Dan McGoo	3f
-The Shooting of Dan McGrew	2flď
+The Shooting of Dan McGrew	2flďƇ
 The Shooting of Thomas Hurndall	3ă
 The Shooting Party	2flĀě
 The Shootist	2fĂ
 The Shootout	2fĀā
 The Shop	3Sr
 The Shopaholics	3fă
-The Shop Around the Corner	2Ďď
+The Shop Around the Corner	2ĎďƇ
 The Shop for Lovers	3f
 The Shop Girl	2fqu
 Obchod na Korze|The Shop on Main Street	2Č
 The Shop Sign of Gersaint	3q
-The Shopworn Angel	2fČ
-The Shore	2fgjĀ
+The Shopworn Angel	2fČƇ
+The Shore	2fgjĀƊƌ
 The Shore of Salvation	3fāċ
 The Shore of Women	3l
 The Shore Road Mystery	3l
@@ -391,9 +394,9 @@ The Short and Curlies	3f
 The Shortcut	2fqtă
 The Shortest Day	3f
 The Shortest Way with the Dissenters	3l
-The Short Films of David Lynch	3fă
+The Short Films of David Lynch	3făƈ
 The Short Game	3fĄ
-The Short Grey	3gj
+The Short Grey	3gjƌ
 The Short Happy Life of Francis Macomber	3l
 The Short Happy Life of the Brown Oxford	2lĚ
 The Short History of the Long Road	3fĄ
@@ -410,18 +413,18 @@ The Shot in the Pavilion	3f
 The Shot in the Talker Studio	3f
 The Shout	2ftĂ
 The Shouting Flag	3fĂ
-The Show	2Sfrā
+The Show	2SfrāŽƁƇ
 The Showbiz Show with David Spade	3Sr
-The Show Down	1făĄċč
-The Showdown Effect	3gj
+The Show Down	1făĄċčƇ
+The Showdown Effect	3gjƊ
 The Shower	2fāĄď
 The Showgirl	2f
 The Show Goes On	3f
 The show: Love, hate and fashion	3Ā
 The Showman	3M
-The Show Must Go On	2flsăĄċ
+The Show Must Go On	2flsăĄċŻż
 The Show Off	2fĊ
-The Show of Shows	3f
+The Show of Shows	3fƇ
 The Showrunners	3Ě
 The Show with Vinny	3SrĔ
 the show with zefrank	3Sr
@@ -440,7 +443,7 @@ The Shrinking of Treehorn	3lď
 The Shrink Is In	3f
 The Shrink Next Door	3Sr
 The Shroud	3l
-The Shrouded Isle	3gj
+The Shrouded Isle	3gjƉƊ
 The Shrouded Planet	3Ě
 The Shroud of Snow	3f
 The Shroud of the Thwacker	3l

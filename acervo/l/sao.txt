@@ -2,8 +2,8 @@ Igreja de São Ahudemmeh|Saint Ahoadamah Church, Tikrit|São Ahudemmeh	3Bg
 Igreja de São Alexandre|Church of Saint Alexander|São Alexandre	3g
 Igreja de São André de Loreto-di-Casinca|Église Saint-André de Loreto-di-Casinca|São André de Loreto-di-Casinca	3g
 Igreja de São Arbogast d'Offenheim|Église Saint-Arbogast d'Offenheim|São Arbogast d'Offenheim	3g
-Catedral de São Bartolomeu|Cathedral of St. Bartholomew|São Bartolomeu	2Bg
 Igreja de São Bartolomeu|San Bartolomeo Church|São Bartolomeu|San Bartolomeo	2Bg
+Catedral de São Bartolomeu|Cathedral of St. Bartholomew|São Bartolomeu	2Bg
 São Bartolomeu	3ceŭ
 Igreja de São Bartolomeu de Messines|São Bartolomeu de Messines	3g
 São Bartolomeu de Messines	3ceŭ
@@ -13,24 +13,24 @@ Igreja de São Baudilus|Church of Saint Baudilus, Neuilly-sur-Marne|São Baudilu
 Catedral de São Bavão|St Bavo's Cathedral|São Bavão|St Bavo's	2Bg
 São Benedito River|São Benedito	3R
 São Benedito do Rio Preto	3c
+Ilha de São Bento|São Bento	3I
+Ilha São Bento do Surrão|Ilha São Bento|São Bento do Surrão|São Bento	3I
+Ilha São Bento|São Bento	3I
 Palácio de São Bento|São Bento Palace|São Bento	2B
 São Bento	2Nc
 Rio São Bento|São Bento River|São Bento	3R
 Praia de São Bento|São Bento	3p
 São Bento River|São Bento	3R
-Ilha São Bento do Surrão|Ilha São Bento|São Bento do Surrão|São Bento	3I
-Ilha São Bento|São Bento	3I
-Ilha de São Bento|São Bento	3I
 São Bento da Porta Aberta|Santuário de São Bento da Porta Aberta	3g
 São Bento do Sul	3c
 Palacete de São Bento|São Bento Mansion	3Bk
 São Bernardo River|São Bernardo	3R
 São Bernardo	3c
-São Bernardo Futebol Clube	2bt
+São Bernardo Futebol Clube	2btǃ
 São Borja	3c
-Praia de São Brás|São Brás	3p
-Ilha São Brás|São Brás	3I
 Ilha do São Brás|São Brás	3I
+Ilha São Brás|São Brás	3I
+Praia de São Brás|São Brás	3p
 São Brás de Alportel	3ceŭ
 Igreja de São Brás de Calenzana|Église Saint-Blaise de Calenzana|São Brás de Calenzana	3g
 Igreja de São Brás de Sindelsberg|Église Saint-Blaise de Sindelsberg|São Brás de Sindelsberg	3g
@@ -42,6 +42,7 @@ Igreja de São Carlos|Saint-Charles Church|São Carlos|Saint-Charles	3Bg
 Catedral de São Carlos|São Carlos Cathedral|São Carlos	3Bg
 Igreja de São Carlos Borromeu|Karlskirche|São Carlos Borromeu	2Bg
 Universidade de São Carlos da Guatemala|Universidad de San Carlos de Guatemala|São Carlos da Guatemala	2U
+São Carlos Futebol Clube|São Carlos F.C.	3ǃ
 Igreja de São Casimiro|St. Kazimierz Church|São Casimiro|St. Kazimierz	3Bg
 Igreja de São Cataldo|Chiesa di San Cataldo|São Cataldo	2Bgu
 Igreja de São Césaire de Rapale|Église Saint-Césaire de Rapale|São Césaire de Rapale	3g
@@ -51,27 +52,29 @@ Igreja de São Constantino e Santa Helena|São Constantino e Santa Helena	3Bg
 São Corbiniano|San Corbiniano Church|San Corbiniano	3Bg
 Igreja de São Cristóvão|São Cristóvão|church of Saint Christopher	3g
 São Cristóvão	3c
+São Cristóvão de Futebol e Regatas	3ǃ
 Igreja de São Cristóvão de Rio Mau|São Cristóvão de Rio Mau	3g
 São Cristóvão e Neves|Saint Kitts and Nevis	1i
-São Cristóvão Futebol Clube	3bt
+São Cristóvão Futebol Clube	3btǂ
 Igreja de São Damião|San Damiano|São Damião	2Bg
 Catedral de São David|St Davids Cathedral|São David|St Davids	2Bg
 Igreja de São David|Church Of St David, Bettws|São David	3g
 São Desidério River|São Desidério	3R
 São Desidério	3c
 Catedral São Dimas|São Dimas Cathedral|São Dimas	3g
-Ilha de São Domingos|Hispaniola|São Domingos	1i
 Catedral de São Domingos|Basílica Catedral Metropolitana Santa María de la Encarnación|São Domingos	2Bg
+Ilha de São Domingos|Hispaniola|São Domingos	1i
+Ilha São Domingos|São Domingos	3I
 Igreja de São Domingos|St. Dominic's Church|São Domingos|St. Dominic's	2Bg
 Rio São Domingos|São Domingos River|São Domingos	2R
 São Domingos River|São Domingos	2R
 Palácio São Domingos|São Domingos	3k
-Ilha São Domingos|São Domingos	3I
 São Domingos	3f
 São Domingos de Rana	3ce
 São Domingos do Maranhão	3c
 São Domingos do Prata	3c
 São Domingos Esporte Clube	3bt
+São Domingos Futebol Clube	3ǂ
 Igreja de São Domingos Maior|San Domenico Maggiore|São Domingos Maior	2Bg
 Catedral de São Dômnio|Cathedral of Saint Domnius|São Dômnio	2Bg
 Catedral de São Donatian|St. Donatian's Cathedral|São Donatian|St. Donatian's	3Bg
@@ -93,22 +96,22 @@ São Filipe	3cf
 Catedral de São Finbarr|Saint Fin Barre's Cathedral|São Finbarr|Saint Fin Barre's	2Bg
 Igreja de São Fins de Friestas|São Fins de Friestas	3g
 Igreja de São Fortunato|San Fortunato, Todi|São Fortunato	3Bg
-Rio São Francisco|São Francisco River|São Francisco	1R
-Universidade de São Francisco|University of San Francisco|São Francisco	2U
 Igreja de São Francisco|St. Francis Church|São Francisco|St. Francis	2B
-Igreja São Francisco|Church of San Francisco|São Francisco	3Bg
 Catedral de São Francisco|St. Francis Pro-Cathedral, Tripoli|São Francisco	3Bg
+Ilha de São Francisco|São Francisco	3I
+Universidade de São Francisco|University of San Francisco|São Francisco	2U
+Rio São Francisco|São Francisco River|São Francisco	1R
+Igreja São Francisco|Church of San Francisco|São Francisco	3Bg
 São Francisco River|São Francisco	2R
 Universidade São Francisco|São Francisco	3U
 Palácio São Francisco|São Francisco	3k
 Praia de São Francisco|São Francisco	3p
-Ilha de São Francisco|São Francisco	3I
 Igreja e Convento de São Francisco|Basilica of San Francisco, La Paz, Bolivia|e Convento de São Francisco|São Francisco Church and Convent	2Bg
 São Francisco da Praia	3p
 Igreja de São Francisco da Prainha|Church of Saint Francis of Prainha|São Francisco da Prainha	3g
+Catedral de São Francisco de Assis|St. Francis of Assisi Cathedral|São Francisco de Assis|St. Francis of Assisi	3Bg
 Igreja São Francisco de Assis|Church of Saint Francis of Assisi|São Francisco de Assis	2Bg
 Igreja de São Francisco de Assis|Church of St. Francis of Assisi|São Francisco de Assis|Church of Saint-Francis of Assisi	2B
-Catedral de São Francisco de Assis|St. Francis of Assisi Cathedral|São Francisco de Assis|St. Francis of Assisi	3Bg
 São Francisco de Assis	3c
 Igreja de São Francisco de Assis, Aleppo|Saint Francis of Assisi Cathedral|São Francisco de Assis, Aleppo|Saint Francis of Assisi	3Bg
 Igreja de São Francisco de Paula|Church of São Francisco de Paula|São Francisco de Paula|Church of Saint Francis of Paola	2Bg
@@ -119,6 +122,7 @@ São Francisco do Conde	3c
 Ilha de São Francisco do Sul|São Francisco do Sul	3i
 São Francisco do Sul	3c
 Rio São Francisco Falso Braço Sul|São Francisco Falso Braço Sul River|São Francisco Falso Braço Sul	3R
+São Francisco Futebol Clube	2ǂ
 Serra de São Francisco|São Francisco Ridge	3m
 Igreja São Francisco Xavier|Saint-François-Xavier, Paris|São Francisco Xavier	3Bg
 Igreja de São Francisco Xavier|São Francisco Xavier	3Bg
@@ -126,25 +130,25 @@ Igreja de São Francisco Xavier de Monticello|Église Saint-François-Xavier de 
 Igreja São Francisco Xavier, Hatolia|Hatolia Church|São Francisco Xavier, Hatolia|Hatolia	3g
 Igreja de São Frei Pedro Gonçalves|Church of Saint Peter Gonzalez|São Frei Pedro Gonçalves	3Bg
 Igreja de São Frutuoso|Church of Saint Fructuosus|São Frutuoso	3g
-São Gabriel	2c
 Ilha de São Gabriel|Isla San Gabriel|São Gabriel|San Gabriel	3i
+São Gabriel	2c
 São Gabriel da Cachoeira	3c
-São Gabriel Futebol Clube	3bt
+São Gabriel Futebol Clube	3btǃ
 Universidade de São Galo|University of St. Gallen|São Galo	2U
 Igreja de São Gens de Boelhe|São Gens de Boelhe	3g
 São Geraldo	3R
 São Geraldo do Araguaia	3c
 Igreja de São Gião|São Gião	3Bg
+Ilha de São Gonçalo|São Gonçalo	3I
 Igreja e Convento de São Gonçalo|Igreja de São Gonçalo|e Convento de São Gonçalo|São Gonçalo	3Bg
+Ponte de São Gonçalo|São Gonçalo	3Bo
 Rio São Gonçalo|São Gonçalo River|São Gonçalo	3R
 Igreja de São Gonçalo|São Gonçalo Church|São Gonçalo	3g
-Ponte de São Gonçalo|São Gonçalo	3Bo
 Igreja São Gonçalo|Igreja de São Gonçalo|São Gonçalo	3g
-Ilha de São Gonçalo|São Gonçalo	3I
 São Gonçalo do Sapucaí	3c
 São Gonçalo dos Campos	3c
-São Gonçalo Esporte Clube	3bt
-São Gonçalo Futebol Clube	3bt
+São Gonçalo Esporte Clube	3btǃ
+São Gonçalo Futebol Clube	3btǃ
 São Gotardo	3c
 Ilha São Guilherme|São Guilherme	3I
 Sao Hai	3acſ
@@ -156,23 +160,23 @@ São Jerônimo	3c
 Igreja de São Jerônimo da Caridade|San Girolamo della Carità|São Jerônimo da Caridade	2Bg
 São Jerônimo dos Croatas|Pontifical Croatian College of St. Jerome	3U
 São Jerônimo em Corviale|St. Jerome in Corviale	3Bg
-Catedral de São João|St. John's Cathedral|São João|St. John's	2Bg
 Ilha de São João|St. John's Island, Egypt|São João	2i
+Ilha São João|São João	2I
+Monte São João|São João	3m
 Ponte de São João|São João	3Bo
+Catedral de São João|St. John's Cathedral|São João|St. John's	2Bg
 Igreja de São João|Saint John's church|São João|Saint John's	3Bg
 Rio São João|São João River|São João	2R
 São João River|São João	1R
 São João	2Neŭ
-Monte São João|São João	3m
-Ilha São João|São João	2I
 Igreja de São João a Mare|San Giovanni a Mare|São João a Mare	3Bg
 Igreja de São João Baptista|São João Baptista	3g
 Igreja de São João Baptista de Bastia|Saint-Jean-Baptiste church in Bastia|São João Baptista de Bastia	3Bg
 Igreja de São João Baptista de La Porta|Église Saint-Jean-Baptiste de La Porta|São João Baptista de La Porta	3g
 Igreja de São João Baptista em Legnica|Saint John the Baptist church in Legnica|São João Baptista em Legnica	3Bg
+Catedral São João Batista|Metropolitan Cathedral of St. John the Baptist, Niterói|São João Batista	3Bg
 Catedral de São João Batista|Badajoz Cathedral|São João Batista|Badajoz	2Bg
 Igreja de São João Batista|Saint-Jean-Baptiste|São João Batista|St. John	1Bg
-Catedral São João Batista|Metropolitan Cathedral of St. John the Baptist, Niterói|São João Batista	3Bg
 São João Batista	3c
 Igreja de São João Batista de La Salle|San Giovanni Battista de La Salle al Torrino|São João Batista de La Salle	3Bg
 Igreja de São João Batista de Salarzón|church of San Juan Bautista|São João Batista de Salarzón	3g
@@ -195,10 +199,10 @@ Igreja de São João de Cinarca|Église Saint-Jean de Cinarca|São João de Cina
 Igreja de São João de Deus|Church of São João de Deus|São João de Deus	3g
 São João del Rei	3c
 São João de Meriti River|São João de Meriti	3R
-São João de Meriti Futebol Clube	3bt
+São João de Meriti Futebol Clube	3btǃ
 Igreja de São João de Montierneuf|Church of Saint-Jean de Montierneuf|São João de Montierneuf	3Bg
 São João de Pirabas	3c
-Sporting Clube São João de Ver|SC São João de Ver|São João de Ver	3Ot
+Sporting Clube São João de Ver|SC São João de Ver|São João de Ver	3Otǁ
 São João de Ver	3ceŭ
 Rio São João do Paraíso|São João do Paraíso River|São João do Paraíso	3R
 São João do Paraíso	3c
@@ -225,21 +229,21 @@ São Joaquim	3c
 São Joaquim da Barra	3c
 São Joaquim de Bicas	3c
 São Joaquim do Monte	3c
+Ilha São Jorge|São Jorge	3I
+Castelo de São Jorge|Castle of Saint George|São Jorge	2B
 Catedral de São Jorge|Saint George's Cathedral|São Jorge|Saint George's	2Bg
 Igreja de São Jorge|Church of Saint George|São Jorge|Church of St George, Toddington	2Bg
-Castelo de São Jorge|Castle of Saint George|São Jorge	2B
-Ilha São Jorge|São Jorge	3I
 São Jorge	3eŭ
 Catedral São Jorge de Adis Abeba|St. George's Cathedral|São Jorge de Adis Abeba|St. George's	2Bg
-Universidade de São José|University of Saint Joseph|São José	3U
 Ilha de São José|île Saint-Joseph|São José|Saint-Joseph	3i
-Catedral de São José|St. Joseph's Cathedral, Abu Dhabi|São José|Saint Joseph Cathedral	3Bg
+Ilha São José|São José|São Jose	1I
 Castelo de São José|Castillo de San José|São José	3Bu
+Universidade de São José|University of Saint Joseph|São José	3U
 Igreja de São José|San Giuseppe Church|São José|San Giuseppe	2Bg
+Catedral de São José|St. Joseph's Cathedral, Abu Dhabi|São José|Saint Joseph Cathedral	3Bg
 Catedral São José|St. Joseph's Cathedral, Criciúma|São José|St. Joseph's Cathedral, Ituiutaba	3Bg
 Rio São José|São José River|São José	3R
 Igreja São José|Saint Joseph Church|São José|Saint Joseph	3g
-Ilha São José|São José|São Jose	1I
 Igreja de São José, Amã|St. Joseph's Church, Amman|São José, Amã	3Bg
 Catedral de São José, Ankawa|St. Joseph's Cathedral, Ankawa|São José, Ankawa	3Bg
 Igreja de São José Artesão|église Saint-Joseph-Artisan|São José Artesão	3Bg
@@ -261,7 +265,7 @@ São José do Rio Pardo	3c
 Rio São José dos Cordeiros|São José dos Cordeiros River|São José dos Cordeiros	3R
 Rio São José dos Dourados|São José dos Dourados	3R
 Igreja de São José em Międzygórze|Saint Joseph church in Międzygórze|São José em Międzygórze	3Bg
-São José Esporte Clube	2bt
+São José Esporte Clube	2btǃ
 Igreja de São José Operário|St. Joseph the Worker Church|São José Operário|St. Joseph the Worker	3Bg
 São José Paquete África	3N
 Universidade São Judas Tadeu|São Judas Tadeu	3U
@@ -275,10 +279,10 @@ Igreja de São Lázaro|St. Lazarus' Church|São Lázaro|St. Lazarus'	3Bg
 Igreja de São Lázaro e São Roque|São Lázaro e São Roque	3g
 Igreja de São Leonardo|Church of St Leonard, Stagsden|São Leonardo	3g
 Igreja de São Lino|San Lino|São Lino	3g
-Rio São Lourenço|St. Lawrence River|São Lourenço|St. Lawrence	1r
 Igreja de São Lourenço|Church of San Lorenzo, Turin|São Lourenço|Helsinge Church	2Bg
-Palácio de São Lourenço|São Lourenço	3Bku
 Ilha São Lourenço|São Lourenço	3I
+Rio São Lourenço|St. Lawrence River|São Lourenço|St. Lawrence	1r
+Palácio de São Lourenço|São Lourenço	3Bku
 Praia de São Lourenço|São Lourenço	3p
 São Lourenço	3c
 São Lourenço da Serra	3c
@@ -306,8 +310,8 @@ São Mamede de Infesta	3ce
 Rio São Manuel|Teles Pires River|São Manuel|Teles Pires	2R
 São Manuel	3c
 Forte de São Marcelo|São Marcelo Fort	3Bu
-Igreja de São Marcos|St. Mark's Church|São Marcos|St. Mark's	2Bg
 Castelo de São Marcos|Castillo de San Marcos|São Marcos	3Bk
+Igreja de São Marcos|St. Mark's Church|São Marcos|St. Mark's	2Bg
 Arroio São Marcos|São Marcos River|São Marcos	3R
 São Marcos	3c
 São Marcos da Serra	3ceŭ
@@ -332,11 +336,11 @@ Igreja de São Mateus da Calheta|São Mateus da Calheta	3g
 São Mateus do Maranhão	3c
 São Mateus do Sul	3c
 Ilha de São Miguel|São Miguel Island|São Miguel	1I
+Ilha São Miguel|São Miguel	3I
 Igreja de São Miguel|St. Michael's Church|São Miguel|St. Michael's	1Bg
 São Miguel|San Michele	2ci
 Rio São Miguel|São Miguel River|São Miguel	2R
 São Miguel River|São Miguel	3R
-Ilha São Miguel|São Miguel	3I
 Igreja de São Miguel de Aiguilhe|Saint Michel d'Aiguilhe|São Miguel de Aiguilhe	2Bg
 Igreja de São Miguel de Entre-os-Rios|São Miguel de Entre-os-Rios	3g
 Igreja de São Miguel de Murato|Église Saint-Michel de Murato|São Miguel de Murato	3Bg
@@ -383,23 +387,24 @@ Catedral de São Olaf|St Olaf's Church|São Olaf|St Olaf's	3Bg
 Igreja de São Olavo|St. Olaf's Church|São Olavo|St. Olaf's	2Bg
 Igreja de São Pancrácio|San Pancrazio|São Pancrácio	3Bg
 Igreja de São Pantaleão|Church of Saint Panteleimon|São Pantaleão|Chiesa di San Pantalon	2Bg
-Rio São Patrício|São Patrício River|São Patrício	3R
 Igreja de São Patrício|St. Patrick's Church|São Patrício|St. Patrick's	3g
+Rio São Patrício|São Patrício River|São Patrício	3R
 São Patrício em Armagh|St Patrick's Cathedral|St Patrick's	2Bg
-São Paulo Futebol Clube|São Paulo FC|São Paulo	1bt
-São Paulo|Île Saint-Paul|Saint-Paul	1mv
 Catedral Metropolitana de São Paulo|São Paulo Cathedral|Metropolitana de São Paulo|São Paulo	2Bg
 NAe São Paulo|São Paulo	2N
-Encouraçado São Paulo|São Paulo	2N
-Igreja de São Paulo|Saint Paul Catholic Church|São Paulo|Saint Paul Catholic	2Bg
 Ilha São Paulo|São Paulo	3I
+Encouraçado São Paulo|São Paulo	2N
+São Paulo Futebol Clube|São Paulo FC|São Paulo	1btǂǃ
+São Paulo|Île Saint-Paul|Saint-Paul	1mv
+Igreja de São Paulo|Saint Paul Catholic Church|São Paulo|Saint Paul Catholic	2Bg
 Catedral de São Paulo Anglicano|St Paul's Pro-Cathedral|São Paulo Anglicano	2Bg
 Igreja de São Paulo Apóstolo|St. Paul the Apostle Church|São Paulo Apóstolo|St. Paul the Apostle	3Bg
 São Paulo Athletic Club	3bt
 Templo de São Paulo|São Paulo Brazil Temple	3Bg
 Coleção de Arte da Cidade de São Paulo|São Paulo City Art Collection	3Bu
 São Paulo Corporate Towers	3ABT
-São Paulo da Floresta	3bt
+São Paulo Crystal Futebol Clube	3ǂ
+São Paulo da Floresta	3btǃ
 Igreja de São Paulo de Malaca|St. Paul's Church|São Paulo de Malaca|St. Paul's	3Bg
 São Paulo de Olivença	3c
 São Paulo do Potengi	3c
@@ -409,21 +414,21 @@ Museu de Arte de São Paulo|São Paulo Museum of Art|Arte de São Paulo	1B
 Museu da Imagem e do Som de São Paulo|São Paulo Museum of Image and Sound|Imagem e do Som de São Paulo	3Bu
 Museu de Arte Moderna de São Paulo|São Paulo Museum of Modern Art|Arte Moderna de São Paulo	3Bu
 Museu de Arte Sacra de São Paulo|São Paulo Museum of Sacred Art|Arte Sacra de São Paulo	3B
-São Paulo Railway Athletic Club	3bt
+São Paulo Railway Athletic Club	3btǃ
 Universidade Estadual Paulista Júlio de Mesquita Filho|São Paulo State University|Estadual Paulista Júlio de Mesquita Filho|São Paulo State	3U
-São Paulo Storm	3bt
-Igreja de São Pedro|St. Peter's Church|São Pedro|St. Peter's	1Bg
-Ilha de São Pedro|Saint Pierre Island|São Pedro|Saint Pierre	2Ii
+São Paulo Storm	3btǃ
 Catedral de São Pedro|Cathedral of Saint Peter|São Pedro|St. Peter Cathedral	2Bg
+Ilha de São Pedro|Saint Pierre Island|São Pedro|Saint Pierre	2Ii
+Ilha São Pedro|São Pedro	3I
+Igreja de São Pedro|St. Peter's Church|São Pedro|St. Peter's	1Bg
 São Pedro River|São Pedro	2R
 Rio São Pedro|São Pedro	3R
-Ilha São Pedro|São Pedro	3I
 São Pedro	3c
 Igreja de São Pedro ad Vincula|St Peter ad Vincula, Coggeshall|São Pedro ad Vincula	3g
 São Pedro am Perlach|St. Peter am Perlach	3Bg
 Catedral de São Pedro Apóstolo|St. Peter the Apostle Cathedral, La Guaira|São Pedro Apóstolo	3Bg
 Igreja de São Pedro Apóstolo de Andahuaylillas|Iglesia de San Pedro, Andahuaylillas|São Pedro Apóstolo de Andahuaylillas	3g
-São Pedro Atlético Clube	3bt
+São Pedro Atlético Clube	3btǃ
 Igreja de São Pedro Claver|Iglesia de San Pedro Claver, Cartagena|São Pedro Claver	3Bg
 São Pedro da Cadeira	3ceŭ
 São Pedro da Cova	3ceŭ
@@ -448,6 +453,7 @@ São Rafael	3N
 Museu de São Raimundo|Musée Saint-Raymond|São Raimundo	2Bu
 Ilha São Raimundo da Meditação|São Raimundo da Meditação	3I
 São Raimundo das Mangabeiras	3c
+São Raimundo Esporte Clube	2ǂ
 São Raimundo Nonato	3c
 São Remígio, Bonn|St Remigius' Church, Bonn	3g
 Ilha São Rica|São Rica	3I
@@ -473,13 +479,13 @@ Igreja de São Salvador, matriz de Sines|São Salvador, matriz de Sines	3g
 Igreja de São Saturnino|Church of San Cernín, Pamplona|São Saturnino	3Bg
 Catedral de São Sava|Church of Saint Sava|São Sava	1Bg
 Igreja de São Sebaldo|St. Sebaldus|São Sebaldo	2Bg
-Igreja de São Sebastião|San Sebastiano|São Sebastião	2Bg
 Forte de São Sebastião|São Sebastião Museum|São Sebastião	3Bu
 Catedral de São Sebastião|St. Sebastian Cathedral, Ribeirão Preto|São Sebastião|Saint Sebastian Cathedral	2Bg
+Igreja de São Sebastião|San Sebastiano|São Sebastião	2Bg
+Ilha de São Sebastião|São Sebastião	3I
 São Sebastião River|São Sebastião	3R
 Rio São Sebastião|São Sebastião River|São Sebastião	3R
 Praia de São Sebastião|São Sebastião	3p
-Ilha de São Sebastião|São Sebastião	3I
 São Sebastião	2ceŭ
 Igreja matriz de São Sebastião da Pedreira|Igreja de São Sebastião da Pedreira|matriz de São Sebastião da Pedreira|São Sebastião da Pedreira	3g
 São Sebastião do Caí	3c
@@ -500,9 +506,9 @@ Igreja de São Simeão Estilita|Church of Saint Simeon Stylites|São Simeão Est
 Igreja de São Sulpício|Church of Saint-Sulpice|São Sulpício	2Bg
 Igreja de São Tadeu|St Thaddeus Church, Ddmashen|São Tadeu	3Bg
 São Teotónio	3ceŭ
+Igreja Paroquial de Santiago|Paroquial de Santiago|Igreja de São Tiago|São Tiago	3g
 Catedral de São Tiago|Šibenik Cathedral|São Tiago|Šibenik	2Bg
 Igreja de São Tiago|Church of St. James|São Tiago|Church of St James, Biddenham	2Bg
-Igreja Paroquial de Santiago|Paroquial de Santiago|Igreja de São Tiago|São Tiago	3g
 Igreja de São Tiago de Cangas|Church of Santiago de Cangas|São Tiago de Cangas	3g
 Igreja de Sao Tiago de Hera|São Tiago de Hera	3g
 Igreja de São Tiago de Silvalde|Church of São Tiago de Silvalde|São Tiago de Silvalde	3g
@@ -521,8 +527,8 @@ Universidade de São Tomé e Príncipe|University of São Tomé and Príncipe|S�
 Saoula	3cfħ
 São Valério River|São Valério	3R
 São Venceslau River|São Venceslau	3R
-São Vicente|Saint Vincent	1eŭ
 Ilha de São Vicente|São Vicente|São Vicente Island	1i
+São Vicente|Saint Vincent	1eŭ
 Igreja de São Vicente|Church of São Vicente|São Vicente	3g
 São Vicente Atlético Clube	3bt
 Igreja de São Vicente de Fora|Monastery of São Vicente de Fora|São Vicente de Fora	2Bgu

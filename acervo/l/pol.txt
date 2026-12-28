@@ -1,7 +1,7 @@
 Pol	3cerī
+Monte Pola|Pola	3m
 Pola|RN Pola	2MNacrŪ
 Pola Island|Pola	3i
-Monte Pola|Pola	3m
 SK Polaban Nymburk|Polaban Nymburk	3Ot
 Polabské museum|Polabské	3u
 Polabské národopisné muzeum	3Bu
@@ -20,9 +20,9 @@ Pol. Alghero	3OtĂ
 Polámané	3m
 Pola Museum of Art	3Bu
 Polán	3ceī
+USS Polana|Polana	3N
 Poľana	3m
 Igreja da Polana|Polana church|Polana	3Bg
-USS Polana|Polana	3N
 Polanco	3aceīŪ
 Polańczyk	3ceŬ
 Mount Poland|Poland	3m
@@ -45,15 +45,15 @@ SS Polar Chief|Polar Chief	3N
 Polare	3M
 MS Polarfront|Polarfront	3N
 Polar Honduras	3N
-Polaris Peak|Polaris	3m
 USS Periwinkle|USS Polaris|Periwinkle|Polaris	3N
-HMAS Polaris|Polaris	3N
 USS Polaris|Polaris	3N
+Polaris Peak|Polaris	3m
+HMAS Polaris|Polaris	3N
 Polaris	3N
 Polaris drinking water	3M
 Polaris Garden	3AT
-Polarlys	3N
 MS Polarlys|Polarlys	3N
+Polarlys	3N
 Polar Museum	3Bu
 Polar Odyssey	3u
 Polar Onyx	3N
@@ -67,6 +67,7 @@ Pol. Arzachena	3OtĂ
 Polasara	3acĿ
 Polateli	3acƃ
 Polatlı	3ac
+Polatlıspor	3ǁ
 Polatovka	3r
 Polatsk	3ceĕ
 Polavaram	3acĿ
@@ -357,8 +358,8 @@ Pollina	3ceł
 Polling	3ceĤ
 Polling in Tirol	3ceĊ
 Pollington	3ceİ
-Pollino National Park|Pollino	2BP
 Monte Pollino|Pollino	3m
+Pollino National Park|Pollino	2BP
 Pollionnay	3ceĮ
 Polloc	3acŪ
 Mount Pollock|Pollock	3m
@@ -374,15 +375,15 @@ Pollos	3ceī
 Pollo Tropical	3M
 Pollub	3r
 Pollutri	3ceł
+Mount Pollux|Pollux	3m
+USS Pollux|Pollux	2N
 Pólux|Pollux	2m
 Pollux Peak|Pollux	3m
 Pollux	2Ni
-Mount Pollux|Pollux	3m
-USS Pollux|Pollux	2N
 Pollux Nunatak	3m
 Pollux Temple	3m
-Polly	3M
 USS Polly|Polly	3N
+Polly	3M
 USS Pollyanna|Pollyanna	3N
 Polly Waffle	3M
 Polly Woodside	3N
@@ -428,8 +429,8 @@ Polomka	3r
 Polomolok	3acŪ
 Cordici Museum|Polo Museale A. Cordici|Cordici	3u
 Polo museale casa Zapata	3u
-Lac des Polonais|Polonais	3L
 French ship Polonais|Polonais	3N
+Lac des Polonais|Polonais	3L
 Polonbash	3r
 Polonez|FSO Polonez	2M
 Polong	3acŪ
@@ -511,8 +512,8 @@ Polstjärnan	3u
 MS Polstjerna|Polstjerna	3N
 Polta	3r
 Poltár	3ceŷ
-Poltava	1Nce
 FC Poltava|Poltava	3Ot
+Poltava	1Nce
 SC Poltava|Poltava	3Ot
 Poltava Art Museum|Poltava Art	2Bu
 Poltava Battle Field	3Bu

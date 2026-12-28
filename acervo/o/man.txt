@@ -1,7 +1,7 @@
-The Man	1eflpĂăĄĊċ
+The Man	1eflpĂăĄĊċžƁ
+O Homem|The Man	3Ě
 A Man	2Sfr
 Man	2epā
-O Homem|The Man	3Ě
 Mana Aida	3e
 Mana Akasha	3fĂ
 Manaalane Mangaiyin Baakkiyam	3f
@@ -11,12 +11,12 @@ Mana – beyond belief	3fă
 Manabi Hakase	3e
 Manab Jamin	3l
 Man About Dog	3făĊ
-Man About the House	2ScfrĂĊ
 A Man About the House	3fl
-Man about Town	2făĊ
+Man About the House	2ScfrĂĊ
 A Man About Town	3f
+Man about Town	2făĊƇ
 Manabu Akado	3e
-Manabu Itagaki	3e
+Manabu Itagaki	3eƙ
 Manabzamin	3J
 Man Accused	3f
 Mana Desam	3f
@@ -39,7 +39,7 @@ Manageress	3p
 Manager Hotel	3Ă
 The Managerial Revolution	3l
 Manager of Restaurant	3p
-ManagerZone	3gj
+ManagerZone	3gjƋ
 A Man, a Girl, and a Lion	3f
 Managua rap	3fă
 Manaia Matawhaura Hato	3e
@@ -96,11 +96,12 @@ Manam Pola Mangalyam	3fĊ
 Manam Pole Mangalyam	3Sr
 Manamulla Maruthaaram	3f
 Manam Virumbuthe Unnai	3fā
-Mañana	2fvăĊ
+Mañana	2fvăĊƂ
 Mananabas	3ăċ
 Mañana es hoy|Tomorrow Is Today	3fĊ
 Mañana es para siempre	2Sr
 Mañana es primavera	3SrĖ
+Mañana, Mañana	3Ƃ
 Mañana puedo morir	3Ă
 Mañana será otro día	3SrĖ
 Mañana te cuento	3făĊ
@@ -110,7 +111,7 @@ Mana Navalalu - Mana Kathanikalu	3l
 Man and a Baby	3fĄĊ
 A Man and a City	3Ăđ
 Man and a Junior	3ĄĊ
-A Man and A Woman	2ĂĄ
+A Man and A Woman	2ĂĄŹ
 Un homme et une femme, 20 ans déjà|A Man and a Woman: 20 Years Later	2fĀ
 A Man and A Woman On An Island	3ā
 Man and Beast	2fČ
@@ -129,7 +130,7 @@ Man and His Soul	3f
 The Man and His Wife	3l
 Man and His Woman	3f
 The Man and His Women	3f
-Man and Maid	3fĎ
+Man and Maid	3fĎƇ
 The Man and Men	3o
 Man and Nature	3l
 Man and Shadow	3Ā
@@ -143,7 +144,7 @@ Fabulas de Esopo/O Homem e a Doninha|The Man and the Weasel	3l
 The Man and the Woman	3f
 A Man and the Woman	3f
 The Man and the Wooden Idol	3l
-The Man and the Word	3f
+The Man and the Word	3fƈ
 A Man and Two Women	3fā
 Man and Weapon	3fĀČ
 Man and Wife|Le coppie	2flĂĊ
@@ -155,7 +156,7 @@ Manaos	3fĀĂ
 Sentimentos mortais|Manaò tupapaú	2q
 Manapanthal	3f
 A Man Apart	2făċđ
-Man-Ape	3p
+Man-Ape	3pƎ
 Mana Po	3Sr
 Manaqib-al-Jaleela	3l
 Manaqib Of Ale Abi Talib	3l
@@ -194,7 +195,7 @@ MANAS Journal	3J
 Manaslu - Mountain of the Spirit	3Ą
 Manasollasa	3l
 Manasology	3f
-Mana Spark	3gjĠ
+Mana Spark	3gjĠƉƊ
 Manassakshi	3f
 Manassas	3jk
 Manasse	3f
@@ -240,6 +241,9 @@ Man at Sea	3fĄ
 The Man at Six	3f
 Manatsu Natsuumi	3e
 Manatsu no Chikyū	3fā
+Manatsu no Kajitsu	3ƃ
+Manatsu no Kōsen	3ż
+Manatsu no Sounds Good!	3ž
 Manatsu no Yoru no Yuki Monogatari	3gj
 Man at the Carlton Tower	3f
 Man at the Crossroads	3q
@@ -261,28 +265,30 @@ Manawatu Standard	3J
 Manawi Al Basha	3Sr
 Um Homem, uma Mulher e um Banco|A Man, a Woman, and a Bank	3fĂĎ
 A Man, a Woman, and a Killer	3fĂ
-The Mana World	3gją
+The Mana World	3gjąƊ
 Mana Yang Benar	3Ă
 Manayek	3Sr
 Manay Po	3fă
 Manay Po 2: Overload	3fă
+Manazashi	3ƀ
 Manazel ol-Akherat	3l
 Manazil bela abwab	3Ą
 Manazuru	3l
 Man Bait	3f
 Manband the Movie	3fă
 Morcego Humano|Man-Bat	2ev
+ManBearPig	3Ƒ
 Man Beast	3f
 Man, Beast and Virtue	3fĊ
 A Man Before His Time	3fĂ
 The Man Behind the Badge	3SrĒ
 The Man Behind the Curtain	3f
 The Man Behind the Door	3f
-The Man Behind the Gun	3fč
+The Man Behind the Gun	3fčƇ
 The Man Behind the Mask	3f
 The Man Behind the Suit	3Ą
 The Man Behind 'The Times'	3f
-The Man Beneath	3f
+The Man Beneath	3fƇ
 A Man Betrayed	3f
 The Man Between	3f
 Homem entre o Vício e a Virtude|Man Between Vice and Virtue	3q
@@ -298,12 +304,12 @@ Manboshi	3e
 Man burde ta' sig af det	3f
 The Man by the Shore	3fā
 Man by the Wayside	3f
-A Man Called Adam	3f
+A Man Called Adam	3fƇ
 A Man Called Ahok	3fĄ
 Man Called Amen	3fĂĊč
 A Man Called Autumn Flower	3fĂď
 The Man Called Back	3f
-The Man Called Flintstone	3f
+The Man Called Flintstone	3fƈ
 A Man Called Gannon	3fč
 A Man Called God	3Srĕ
 Man Called Gringo	3fč
@@ -317,7 +323,7 @@ Un hombre llamado Noon|The Man Called Noon	3fĂč
 A Man Called Otto	2ĊďĐ
 Um Homem Chamado Ove|A Man Called Ove	2fĄĊď
 A Man Called Ove	2l
-A Man Called Peter	3f
+A Man Called Peter	3fƇ
 A Man Called Pirate	2flĄď
 A Man Called Sarge	3fā
 A Man Called Shenandoah	3Sr
@@ -328,20 +334,21 @@ The Man Called X	3Sr
 Man Camp	3ĄĊ
 A Man Can Make a Difference	3Ą
 Man Carrying Sack	3v
+Mancarsi	3Ɓ
 A Man Causing a Typhoon	3fĂ
 Man Caves	3SrĔ
 A Mancha Humana|The Human Stain	3l
 Manchali	3fĂ
 Mancha Solar|Sunspot	3ep
-Manche Sanchez	3p
+Manche Sanchez	3pƝ
 Manchester Black	3epĥ
 Manchester by the Sea	1Ą
 Manchester Evening News	3J
 Manchester Hymnal	3l
 Madona de Manchester|Manchester Madonna	3q
 The Manchester Man	3fl
-Manchester United Championship Soccer	3gjġ
-Manchester United Europe	3gj
+Manchester United Championship Soccer	3gjġƉƋ
+Manchester United Europe	3gjƋ
 Manchete Esportiva	3J
 Manchi Chedu	3f
 Man, Chicks Are Just Different	3fĄ
@@ -364,7 +371,7 @@ Manchu Boxer	3Ăċ
 The Manchu Eagle Murder Caper Mystery	3fĂ
 Manchu Love	3f
 Manchu Pallaki	3fĀ
-The Manchurian Candidate	2ăČđ
+The Manchurian Candidate	2ăČđƇ
 Manchurian Tiger	3Ă
 Manchuria Opium Squad	3M
 Manchu Veritable Records	3l
@@ -372,7 +379,7 @@ Mancinelli y familia	3Sr
 Powerful Chief|Manco Cápac	3f
 A Man Comes Home	3făĊ
 O Homem Controlador do Universo|Man, Controller of the Universe	3q
-Mancopter	3gjĞ
+Mancopter	3gjĞƋ
 Máncora	3fă
 A Man Could Get Killed	3fĊ
 Man Crazy	2fl
@@ -387,7 +394,7 @@ Manda Best	3p
 Mandabi	3f
 Mandacaru Vermelho	3bf
 Manda-Chuva|Top Cat	3p
-Manda-Chuva - O Filme|Top Cat: The Movie	3f
+Manda-Chuva - O Filme|Top Cat: The Movie	3fƈ
 Mandadei comigo	3l
 Mandado de prisão perpétua	3f
 Mandag Morgen	3J
@@ -429,6 +436,7 @@ The Mandarin's Son	3o
 Mandark	3ep
 Mandat	3f
 Mandate	2Jfăċ
+Manda una Señal	3Ƃ
 Mande Gundelu	3f
 Mandela	2fuā
 Mandela and de Klerk	3fā
@@ -482,10 +490,11 @@ A Mandrágora|The Mandrake	2l
 Mandragore	3gjĠ
 Mandra Gue Sayang	3Sr
 La mandragola|The Mandrake	3fĊ
-Mandrake	2Srĉđ
 The Mandrake	3Ă
+Mandrake	2Srĉđ
 Mandrake Fyodor	3e
 The Mandrake Root	3ă
+Mandrake Root	3ƃ
 Mandrake the Magician	3f
 Mandricardo	3ę
 Man dries his leg	3q
@@ -508,8 +517,8 @@ Mandy Thomas	3p
 Mandy Wiles	3v
 Mane Aliya	3f
 Mane Allgood	3e
-Maneater	1SfgjrstāăćĜĠ
 The Man-Eater	3fā
+Maneater	1SfgjrstāăćĜĠƉƊ
 Man-Eater Mountain	3ă
 Maneater of Hydra	3ft
 A Fera de Kumaon|Man-Eater of Kumaon	3f
@@ -521,7 +530,7 @@ Mane Belagida Sose	3fĂ
 Mane Belaku	3fĂ
 Maneco, O Super Tio	3bf
 Mane Devru	3fā
-Man-E-Faces	3ep
+Man-E-Faces	3epƞ
 Mané Garrincha	3bf
 Manege Banda Mahalakshmi	3f
 Mane Katti Nodu	3f
@@ -534,7 +543,7 @@ Manemarak	3Sr
 Mane Maratakkide	3fĄ
 Manenberg	3fĄ
 Manē no Tora	3Sr
-Man Enough	3gj
+Man Enough	3gjƊ
 Man en paard	3Sr
 Man Entering a Room	3q
 Mane Number 13	3f
@@ -580,19 +589,19 @@ The Man from Arizona	3č
 Man from Atlantis	3Sr
 The Man from Bar-20	3ě
 Man from Beirut	3Ą
-The Man from Beyond	3f
-The Man from Bitter Ridge	3fč
-The Man from Bitter Roots	3f
+The Man from Beyond	3fƇ
+The Man from Bitter Ridge	3fčƇ
+The Man from Bitter Roots	3fƇ
 The Man from Blackhawk	3Sr
 The Man from Blankley's	3fĊ
-The Man from Brodney's	3fď
+The Man from Brodney's	3fďƇ
 The Man from Button Willow	3fč
 The Man from Cairo	3f
 Man from Cheyenne	3fč
 The Man from Chicago	3fĂ
 The Man from Chinnamasta	3l
 Man from Cocody	3f
-The Man from Colorado	3fč
+The Man from Colorado	3fčƇ
 The Man from Cook's	3u
 Man from Curiosity Shop	3v
 The Man from Dakota	3fč
@@ -614,8 +623,8 @@ Man from Guangdong	3Sr
 The Man from Headquarters	3f
 Man from Headquarters	3f
 The Man from Hell's Edges	3fč
-The Man from Hell's River	3fč
-The Man from Home	2flď
+The Man from Hell's River	3fčƇ
+The Man from Home	2flďƇ
 The Man from Hong Kong	3fĂċ
 The Man from Independence	3Ă
 The Man from Interpol	3f
@@ -626,9 +635,9 @@ The Man from Jamaica	3f
 Man From Kabul	3l
 The Man from Kangaroo	3f
 The Man from Kathmandu	3fĄċ
-The Man from Laramie	2fč
+The Man from Laramie	2fčƇ
 The Man from London	2fĂăĊ
-The Man from Lost River	3f
+The Man from Lost River	3fƇ
 The Man from Maisinicu	3fĂđ
 The Man from Majorca	3fĀĈċďđ
 The Man from Manhattan	3f
@@ -636,7 +645,7 @@ The Man from Mars|Człowiek z Marsa	2flĚ
 The Man from Mexico	3fď
 The Man from Montana	3f
 Man from Montana	3f
-The Man from Monterey	3fč
+The Man from Monterey	3fčƇ
 Man from Montreal	3f
 The Man from Morocco	3f
 The Man from Mo'Wax	3fĄ
@@ -651,9 +660,9 @@ The Man from Nowhere	2fsĊď
 The Man from Oklahoma	2fč
 The Man from Oran	3fĄ
 The Man from O.R.G.Y.	3fĂĊ
-The Man from Painted Post	3fč
+The Man from Painted Post	3fčƇ
 Man from Plains	3fă
-The Man from Planet X	3fs
+The Man from Planet X	3fsƇ
 Man from Podolsk	3f
 The Man from Red Gulch	3fč
 Man from Reno	3fĄ
@@ -666,13 +675,13 @@ The Man from Sundown	3fč
 The Man from Swan Farm	3Ă
 Man from Tangier	3f
 The Man from Texas	2fč
-The Man from the Alamo	3fč
+The Man from the Alamo	3fčƇ
 The Man From the Atom	3Ě
 Man from the Black Hills	3fč
 A Man from the Boulevard des Capucines	2fĀĊč
 The Man from the Clouds	3l
 A Man from the Congo River	3fă
-The Man from the Diner's Club	3fĊ
+The Man from the Diner's Club	3fĊƇ
 The Man from the East	3f
 The Man from the Embassy	3fă
 Man from the Equator	3Srĕ
@@ -694,9 +703,9 @@ Man from Trading Post	3v
 The Man from Tumbleweeds	3fč
 O Agente da U.N.C.L.E.|The Man from U.N.C.L.E.	1ĄĊċ
 The Man from U.N.C.L.E.	2SrĒ
-The Man from Utah	3f
-A Man from Wyoming	3fČ
+The Man from Utah	3fƇ
 The Man from Wyoming	3fč
+A Man from Wyoming	3fČ
 The Man from Yesterday	2fđ
 Manfroy	3v
 Manga Action	3J
@@ -709,7 +718,7 @@ Manga Dogs	3M
 Manga Drifters	3M
 Manga Sekai Mukashi Banashi|Manga Fairy Tales of the World	3Sad
 Manga Fieber	3M
-Manga Fighter	3gjğ
+Manga Fighter	3gjğƊ
 The Manga Guides	3M
 Manga Home	3J
 Mangai Oru Gangai	3fĀ
@@ -786,6 +795,7 @@ Manga Time Kirara Max	3J
 Manga Time Kirara Miracle!	3J
 Manga Time Original	3J
 Manga Time Special	3J
+Man Gave Names to All the Animals	3Żƃ
 Mangaya	3M
 Mangayarkarasi	3f
 Mangeclous	3fĀĊ
@@ -820,7 +830,7 @@ Mango Groove: Live in Concert	3Ą
 Mango Kiss	3făĊ
 Man Gone Down	3l
 The Mango People	3Ą
-Mango Plumo	3gj
+Mango Plumo	3gjƊ
 Mangoré	3fĄ
 Mango Soufflé	3fă
 Mangosteen	3e
@@ -837,7 +847,7 @@ El Periquillo Sarniento|The Mangy Parrot	3l
 Manhã de Domingo	3bf
 Manhã de geada|Frosty morning	3q
 Manhã gelada em Louveciennes|Frosty Morning in Louveciennes	3q
-Manhandled	3f
+Manhandled	3fƇ
 The Manhandlers	3Ă
 Manhã num Pinhal|Morning in a Pine Forest	2q
 A Man Has Been Stolen	3f
@@ -857,7 +867,7 @@ Manhattan Bridge Loop	3q
 Manhattan Butterfly	3f
 Manhattan by Numbers	3f
 Manhattan Cafe	3ev
-Manhattan Chase	3gj
+Manhattan Chase	3gjƊƌ
 Manhattan Cocktail	3f
 Manhattan Cowboy	3f
 Manhattan gigolò	3fĀ
@@ -869,9 +879,9 @@ A Manhattan Knight	3f
 Manhattan Knights	3f
 Manhattan Love Song	3fĎ
 Manhattan Love Story	2Scrĕ
-Manhattan Madness	3f
-Manhattan Melodrama	2f
-Manhattan Merry-Go-Round	3fĊ
+Manhattan Madness	3fƇ
+Manhattan Melodrama	2fƇ
+Manhattan Merry-Go-Round	3fĊƇ
 Manhattan Moon	3fĎ
 Manhattan Murder Mystery	2Ċ
 Manhattan Night	2fĄď
@@ -891,22 +901,22 @@ Mạnh hơn công lý	3Sr
 The Man Higher Up	3ě
 Man Holding a Book	3q
 Man holding a Letter	3q
+The Manhole	3gjąƊƌ
 Manhole	1MSfrăĄđĕ
-The Manhole	3gją
 Manhole 2004	3ă
 Cão da Sarjeta|Manhole Dog	3e
 Manhood	3fă
 A Coragem de Edward Robinson|The Manhood of Edward Robinson	3lě
 Manhounds of Antares	3Ě
 Manhugger/Lout #1	3p
-Manhunt	1SflrtĀăĊċČĒĔĜ
-Zhui bu|Manhunt	3fĄ
 The Man Hunt	3f
-Manhunt 2	2Ĝ
+Manhunt	1SflrtĀăĊċČĒĔĜƇƊ
+Zhui bu|Manhunt	3fĄ
+Manhunt 2	2ĜƉƊ
+The Man Hunter	2SfrĂƇ
 Manhunter	2epďđĥ
-The Man Hunter	2SfrĂ
-Manhunter 2: San Francisco	3gj
-Manhunter: New York	3gj
+Manhunter 2: San Francisco	3gjƌ
+Manhunter: New York	3gjƌ
 Manhunters	2Sfră
 Manhunters: Fugitive Task Force	3SrĔ
 The Manhunt for Whitey Bulger	3Ą
@@ -919,17 +929,18 @@ Manhunt: Search for the Night Stalker	3Ā
 Manhunt – Solving Britain's Crimes	3Sr
 Manhunt: The Search for Bin Laden	3fĄ
 Mani	2Sefrv
-Maniac	1SfrtĀĄďđ
 The Maniac	3fđ
+Maniac	1SfrtĀĄďđ
 Maniacal	3fă
 Maniac Chase	3f
 The Maniac Cook	3f
 Maniac Cop	2tćċđ
 Maniac Cop 2	2ftāĈċđ
 Maniac Cop 3: Badge of Silence|Maniac Cop III: Badge of Silence	2ftāċđ
+Maniac Dance	3Ž
 Maniac Killer	3ftĀ
 Maniac Magee	3fl
-Maniac Mansion	2Sgjrġ
+Maniac Mansion	2SgjrġƉƊƌ
 Maniac Nurses Find Ecstasy	3ftā
 O maníaco do Facebook	3bfĄĊ
 Maníaco do Parque|The Park Maniac	3bf
@@ -938,19 +949,21 @@ Maniacs	3v
 Maniacts	3ftă
 Mania de Querer	3hr
 Mania de Você	3hr
-ManiaDrive	3gjĞ
+ManiaDrive	3gjĞƊƋ
+Manias	3Ƃ
 Maniàtics	3Scr
 Maniattemasu	3M
 Maniben.com	3Sr
 Manic	2făĄ
-Manic Digger	3gj
+Manic Depression	3ƃ
+Manic Digger	3gjƊ
 Diagrama maniqueísta do Universo|Manichaean Diagram of the Universe	3q
 Pintura maniqueísta do buda Jesus|Manichaean Painting of the Buddha Jesus	3q
 Manichitrathazhu	3ftāđ
-Manic Karts	3gj
+Manic Karts	3gjƋ
 Manickavasagar	3f
-Manic Mechanics	3gj
-Manic Miner	2gj
+Manic Mechanics	3gjƉƊ
+Manic Miner	2gjƌ
 The Manicure Girl	3f
 The Manicure Lady	3f
 Manicure Lady	3p
@@ -979,9 +992,10 @@ Manifesto Surrealista|Surrealist Manifesto	2l
 Manifesto to the Europeans	3l
 The Manifest Show	3Sd
 Manifold	3J
-Manifold Garden	3gjąĜ
+Manifold Garden	3gjąĜƉƊ
 Manigances	3Ąđ
 Manihar	3f
+Mani in alto	3Ƃ
 Manik	2făĎď
 Manika	3fĀ
 Manikanda	3făċ
@@ -1008,7 +1022,8 @@ The Manila Rope	3l
 Manila Standard	3J
 The Man I Left	3fĂ
 Manilha|Manille	3jk
-The Man I Love	2fĊ
+A Man I'll Never Be	3ƃ
+The Man I Love	2fĊƇ
 Mani Madhava Chakyar: The Master at Work	3fā
 Mani Magudam	3f
 Manimal	3Sr
@@ -1033,8 +1048,8 @@ Man in a Suitcase	3SrĒ
 Manina, the Girl in the Bikini	3f
 Man in a Veil	3Srĕ
 The Man in Black	3fđ
-Inimigo de Jacob|Man in Black	3p
-Man in Black	3p
+Inimigo de Jacob|Man in Black	3pƝ
+Man in Black	3pŻ
 Man in Blind's Hideout	3v
 The Man in Blue	3f
 Man in Blues	3fă
@@ -1051,8 +1066,9 @@ The Man in Half Moon Street	3fď
 The Man in Hiding	3fĂ
 A Man in His Best Age	3f
 Manini	2fĂ
-A Man in Love	3fĀ
+A Man in Love	3fĀƀ
 Man in Love	2fĄĊ
+The Man in Me	3Ż
 The Man In My Basement	3fđ
 Man in Oriental Costume	3q
 Man in Outer Space|Muž z prvního století	3fsĊ
@@ -1073,10 +1089,10 @@ The Man Inside	2fāĄ
 Man in Space	3f
 Man in Tavern	3v
 man in television commercial	3p
-The Man in the Air	3f
+The Man in the Air	3fƈ
 Man in the Arena: Tom Brady	3Sr
-Man in the Attic	3ftď
 The Man in the Attic	3fā
+Man in the Attic	3ftďƇ
 The Man in the Back Seat	3f
 The Man in the Basement	3fđ
 The Man in the Black Derby	3fĊ
@@ -1088,9 +1104,9 @@ The Man in the Buick	3f
 The Man in the Case	2l
 The Man in the Cellar	3fđ
 Man in the Chair	3fă
+The Man in the Dark	3fđ
 Homem na Escuridão|Man in the Dark	3l
 Man in the Dark	3f
-The Man in the Dark	3fđ
 The Man in the Family	3Scr
 The Man in the Fire	3f
 The Man in the Fog	3f
@@ -1098,11 +1114,11 @@ Man in the Frame	3f
 The Man in the Funny Suit	3f
 The Man in the Glass Booth	2fĂď
 The Man in the Golden Mask	3fā
-The Man in the Gray Flannel Suit	2flď
+The Man in the Gray Flannel Suit	2flďƇ
 The Man in the Hat	3f
 The Man in the High Castle	2lĚ
 O Homem da Máscara de Ferro|The Man in the Iron Mask	1Ċċ
-The Man in the Iron Mask	2ĀĂ
+The Man in the Iron Mask	2ĀĂƇ
 Man in the Jar	3Sr
 Man in the Kitchen	3Srĕ
 The Man in the Lighthouse	3fă
@@ -1116,7 +1132,7 @@ Man in the Moon	3fs
 The Man in the Moone	2lĚ
 The Man in the Moonlight	3f
 The Man in the Moon Stayed Up Too Late	3l
-The Man in the Net	3f
+The Man in the Net	3fƇ
 The Man in the Open	3f
 The Man in the Orange Jacket|M.O.Ž.	3ftĄ
 The Man in the Overcoat	3fĂ
@@ -1128,12 +1144,12 @@ Man in the River	3f
 The Man in the Road	3f
 The Man in the Room	3ě
 The Man in the Rushes	3fĂ
-Man in the Saddle	3fč
 The Man in the Saddle	2făč
+Man in the Saddle	3fčƇ
 Man in the Sand	3ā
 The Man in the Santa Claus Suit	3fĈ
-Man in the Shadow	3fđ
 The Man in the Shadow	3f
+Man in the Shadow	3fđƇ
 The Man in the Shadows	3Ą
 The Man in the Silk Hat	3fĀ
 Man in the Sky	3f
@@ -1143,8 +1159,8 @@ The Man in the Street	3lě
 The Man in the suit	3Sr
 The Man in the Sun	3fā
 The Man in the Tree	3lĚ
-Man in the Trunk	3fĂĊ
 The Man in the Trunk	3fĊ
+Man in the Trunk	3fĂĊ
 Man in the Vault	3f
 The Man in the Wall	3fĄ
 The Man in the White Suit	2fĊ
@@ -1158,7 +1174,7 @@ Mani Osai	3f
 Manipayal	3fĂ
 The Manipulated	3SrĒĕ
 O Homem Domado|The Manipulated Man	3l
-Manipulation	2fĄđ
+Manipulation	2fĄđƈ
 Manipulations	3Sr
 The Manipulators	3Sr
 Manipuri Pony	3f
@@ -1192,7 +1208,7 @@ Manitou Dawn	3ĥ
 Manitou Raven	3ĥ
 Manitou's Canoe	3f
 Manituana	3l
-Manivald	3f
+Manivald	3fƈ
 Manivathoorile Aayiram Sivarathrikal	3fĀ
 The Man I Want	3fĊ
 Maniyan Pilla Adhava Maniyan Pilla	3fĀ
@@ -1241,7 +1257,7 @@ Man Ki Aankhen	3fĂ
 Man Ki Jeet	3f
 Mankiller	3Ą
 Mankillers	3fĀċ
-Mankind	2gjlĠ
+Mankind	2gjlĠźƊ
 Mankinds suffering	3l
 Mankind: The Story of All of Us	3Sr
 Man ko bandh	3fĂ
@@ -1249,7 +1265,7 @@ Manku Dinne	3f
 Mankurt	3fāď
 Manku Thimma	3f
 Mankuthimmana Kagga	3l
-Manky	3gj
+Manky	3gjƌ
 Man la yahduruhu al-Faqih	2l
 Homem Apoiado em Parapeito|A Man Leaning on a Parapet	3q
 Man lebt nur einmal|You Only Live Once	3fĊ
@@ -1264,10 +1280,10 @@ Manly Men and unManly Men	3Ă
 Manly Times	3fĂ
 Manmadan Ambu	3fĄĎ
 Man-Made Food	3Sr
-As Man Made Her	3f
+As Man Made Her	3fƇ
 Man Made Language	3l
 The Man Made Mad with Fear	3q
-Man Made Monster	3fst
+Man Made Monster	3fstƇ
 The Man Made to Cry by a Woman	3fĀ
 Man-Made Women	3f
 Manmadha Bullets	3Sr
@@ -1277,6 +1293,7 @@ Manmadhan	3fă
 Manmadhudu	3fă
 Manmadhudu 2	3fĄ
 Man Mandir	3fĂ
+Man Man Ha Ni	3ƀ
 Manmani	3f
 Man, Man, Man	3fĂ
 Man Market	3ā
@@ -1323,7 +1340,7 @@ Mannenharten 2	3fĄĎ
 Mannen op de Rand van een Zenuwinzinking	3Sr
 Mannen på taket|The Man on the Roof	2fĂċđ
 The Man Who Loved Yngve|Mannen som elsket Yngve	3făď
-Mannequin	2SfrĀĎ
+Mannequin	2SfrĀĎƇ
 Mannequin Challenge	2f
 Mannequin in Red	3fđ
 Mannequin Parade	3Sr
@@ -1349,7 +1366,7 @@ Mannetje & Mannetje	3Sd
 The Man Next Door	2fĀăĄĊ
 Mannfolk	3l
 Man Nga-lun	3p
-Mann Gegen Mann	3fĂ
+Mann Gegen Mann	2fĂŽ
 Mannheim - Der Film	3Ą
 Manni	3p
 Manniac	3ftă
@@ -1384,8 +1401,9 @@ Mannukku Mariyadhai	3fā
 Mannu Kya Karegga	3f
 Mann Vasanai	2SfrĀ
 Mann & Wife	3Scr
-Manny	1SfrvĄĕ
 The Manny	2NSfrĄĊ
+Manny	1SfrvĄĕ
+Manny Delgado	3ƒ
 Manny Lewis	3Ą
 Manny & Lo	2fā
 Manny Many Prizes	3Sr
@@ -1409,13 +1427,13 @@ Manoel's Destinies	3f
 Manœuvre	3fĂ
 A Man of...	3fāĊ
 The Man of 49 Days	3āđ
-A Man of Action	3f
 The Man of Action	3f
+A Man of Action	3f
 Man of Africa	3f
 The Man of a Hundred Swords|Sadan miekan mies	3f
 Man of Aran	3f
 Man of Ashes	3fĀ
-Man of a Thousand Faces	2f
+Man of a Thousand Faces	2fƇ
 Man of Autumn	3Srĕ
 Man of Conflict	3f
 Man of Conquest	3fč
@@ -1429,15 +1447,15 @@ Man of Flowers	3fĀ
 The Man of Forty Crowns	3l
 The Man of Glass	3fă
 Man of God	2fĂă
-Man of Gold	3fď
 The Man of Gold	3fď
 A Man of Gold	3f
+Man of Gold	3fď
 The Man of her Choice	3fĎ
 Notre Salut|A Man of His Time	3f
 A Man of Honor	3fĂċ
 Lerd|A Man of Integrity	3fĄđ
-Man of Iron	2Ăċ
 A Man of Iron	3f
+Man of Iron	2Ăċ
 The Man of It	3f
 Man of La Mancha	2fĂĊď
 The Man of Law's Tale	3l
@@ -1458,21 +1476,21 @@ The Man of Mystery	3f
 A Man of Nerve	3č
 A Man of No Importance	2fuā
 The Man of No Return	3ă
-Man of Prey	3gjĠ
+Man of Prey	3gjĠƊ
 Cóndores no entierran todos los días|A Man of Principle	3fĀ
 A Man of Quality	3f
 Bohoja|A Man of Reason	3fċđ
 The Man of Reason	3l
 A Man of Sentiment	3f
 Man of Smoke	3l
-A Man of Sorrow	3f
-Man of Sorrows|Der Schmerzensmann	2q
+A Man of Sorrow	3fƇ
 The Man of Sorrows	3q
+Man of Sorrows|Der Schmerzensmann	2q
 The Man of Sorrows Blessing	3q
-Man of Steel	1suāĄċđ
 The Man of Steel	3f
-A Man of Stone	3f
+Man of Steel	1suāĄċđ
 The Man of Stone	3l
+A Man of Stone	3f
 A Man of Straw	3f
 Man of Straw	3Sr
 Man of Tai Chi	2fĄċ
@@ -1482,9 +1500,10 @@ O Homem das Multidões|The Man of the Crowd	3fĄ
 Man of the Cursed Valley	3f
 The Man of the Day	3fāđ
 ...E poi lo chiamarono il magnifico|Man of the East	2fĀĂĊ
-Man of the Forest	2flč
+Man of the Forest	2flčƇ
 The Man of the Future	3f
-The Man of the Hour	3f
+The Man of the Hour	3fƇ
+Man of the Hour	3Ž
 Man of the House	2SfrāăĊċ
 Man of the Match	3f
 Man of the Moment	2flĊĎ
@@ -1493,16 +1512,16 @@ Man of the People	3Scfr
 Man of the Sea	3f
 Man of the Sun,  Lee Je-ma	3Srĕ
 Man of the Times	3fā
-O Homem do Oeste|Man of the West	2fč
-Man of the World	3Sfr
-Man of the Year	2fāăĎđ
+O Homem do Oeste|Man of the West	2fčƇ
+Man of the World	3Sfrƃ
 O Homem do Ano|The Man of the Year	3fă
+Man of the Year	2fāăĎđƁ
 Man of Tomorrow	2f
 Man of Two Worlds	3fĚ
 Man of Upper Egypt and His Frankish Wife	3l
 Man of Vendetta	3fĄċ
 Man of Violence	3f
-Man of War	2fgjk
+Man of War	2fgjkžƊ
 Man of Will	3fĄ
 Man of Wisdom	3Sr
 Manohara	3Sfr
@@ -1533,20 +1552,21 @@ Man on a Ledge	2Ąċ
 Man on a Roof	3v
 Man on a String	3f
 Man on a Swing	3fĂđ
-Man on a Tightrope	3f
+Man on a Tightrope	3fƇ
 Manon Batiste	3v
 Man on Boda	3p
 Manon des sources	2ď
 Man on Earth	3Sr
+Ma non era vero	3Ɓ
 Ma non è una cosa seria	3l
 Chamas da Vingança|Man on Fire	1ăċď
-Man on Fire	2NSlrĀĄďđĒ
 Fogo no Coração|Man on Fire	3f
+Man on Fire	2NSlrĀĄďđĒ
 Man on Ground	3fĄ
 High Heels|Man on High Heels	2Ąċ
 A Man on His Knees	3fĂ
-Man on Horseback	2fqď
 The Man on Horseback	3lě
+Man on Horseback	2fqď
 Manon Legrand	3v
 Manon Lescaut	1flď
 The Man on Lincoln's Nose	3f
@@ -1558,11 +1578,14 @@ Man on Pink Corner	3lě
 The Man on the Balcony	3fāđ
 A Man on the Beach	3f
 The Man on the Bench in the Barn	3lě
-The Man on the Box	3f
+The Man on the Box	3fƇ
 Man on the Brink	3fĀ
 The Man on the Chair	3q
 The Man on the Comet	3f
-The Man on the Eiffel Tower	3fď
+Man on the Corner	3ƃ
+Man on the Dance Floor	3ƀ
+Man on the Edge	2ż
+The Man on the Eiffel Tower	3fďƇ
 Man on the Flying Trapeze	3fĊ
 The Man on the Golden Horse	3fĀ
 A Man on the Inside	3NSr
@@ -1601,39 +1624,42 @@ Manorama Weekly	3J
 Manoranjan	3fĂ
 Manorathangal	3Sr
 Man or Gun	3fč
-Manor Lords	2gj
+Manor Lords	2gjƊ
+Man or Muppet	3ž
 The Manor Of Tin	3Ā
 Mano rubata	3fĀ
+Manos al aire	3ŽƂ
 Manos a la obra	3Scr
-Manos: As Mãos do Destino|Manos: The Hands of Fate	2ft
+Manos: As Mãos do Destino|Manos: The Hands of Fate	2ftƇ
 Manoscritto regio|Halliwell Manuscript	3l
 Manoscritto trovato in una bottiglia	3l
 Manos e Minas	3ĉ
 Manos Mavrikis	3p
 Manos Returns	3f
 Manos sucias	3fĄ
-Manos: The Hands of Fate	3gją
+Manos: The Hands of Fate	3gjąƊƌ
 Manos torpes	3fĂč
 A Má Notícia|Bad news	3q
 Má Notícia	3q
 Manouane River Lumberjacks	3f
-Manou the Swift	3fĄĊ
+Manou the Swift	3fĄĊƈ
 The Man out of the Rain	3ě
 The Man Outside	2fl
 Man Outside	3fĀ
 Ma nouvelle Héloïse	3Ąď
 Manöverball	3fĊ
-Man Overboard	3f
+Man Overboard	3fŽ
 Manovre d'amore	3fĊ
 Man O' War	3jk
-Man O' War: Corsair	3gj
+Man O' War: Corsair	3gjƊ
 Mano Ya Na Mano	3Sfr
 Man Pasand	3f
 Manpasand Ki Shaadi	3Sr
 Manpeda	3fĂ
 Man, Play and Games	3l
 Man Plus	3lĚ
-Manpower	2fĄ
+Manpower	2fĄƇ
+The Manpower!!!	3Ž
 Man-Proof	3fĎ
 Man Proposes, God Disposes	3q
 Manpuku	3Srĕ
@@ -1661,7 +1687,7 @@ Man's Best Friend	2MSfrsā
 Mans brālis	3ă
 Mansbridge One on One	3Sr
 Man's Calling	3f
-Man's Castle	3f
+Man's Castle	3fƇ
 A Man's Country	3fč
 Man's Desire	3f
 My Frivolous Friend|Mans draugs — nenopietns cilvēks	3fĂĊ
@@ -1676,7 +1702,7 @@ Manservant and Maidservant	3l
 Man's Estate	3l
 Man sewel datang kl	3fĄĊ
 Man's Fate	3fĂ
-Man's Favorite Sport?	2fĎ
+Man's Favorite Sport?	2fĎƇ
 Mansfeld	2făĄ
 Mansfield 66/67	3Ą
 Mansfield Park	2Sflorāăď
@@ -1705,26 +1731,28 @@ Mansion 24	3Sr
 A Mansion for Pigeons	3f
 The Mansion of Aching Hearts	3f
 The Mansion of Happiness	3jk
-Mansion of Hidden Souls	3gj
 The Mansion of Hidden Souls	3gj
+Mansion of Hidden Souls	3gjƌ
 The Mansion of Madness	3ftĂ
 The Mansion of Misery	3f
 The Mansion of Mystery	3f
 Mansion of the Doomed	3ftĀĂ
 Mansion of the Living Dead	3ftĀ
 Mansions of Madness: First Edition	3jk
+Man-Sized Wreath	3Ž
 Man-Size in Marble	3l
 Man sku' være noget ved musikken|Oh, to Be on the Bandwagon!	3fĂ
 Man-Slashing Horse-Piercing Sword	3f
-Manslaughter	1flăĄďđ
+Manslaughter	1flăĄďđƇ
 A Man's Law	3f
 Man's Law	3f
 Man's Law and God's	3f
 The Manslayer/The Virgin/The Shadow|Mehetapja/Süütu/Vari	3Ą
 Man's Lust for Gold	3f
-A Man's Man	2Sfr
+A Man's Man	2SfrƇ
 A Man's Mate	3f
 Man Smoking a Pipe	3q
+Man's Not Hot	3ž
 Mansome	3Ą
 Man Sometimes Errs	3f
 Män som hatar kvinnor|The Girl with the Dragon Tattoo	2flăĄďđě
@@ -1777,7 +1805,7 @@ Manta Ray	3fĄ
 Mantaro Kinniku	3e
 Mantecoza	3Sr
 Manten	3Srĕ
-Mantenna	3e
+Mantenna	3eƞ
 Manten no Hoshi to Aoi Sora	3l
 Mantepse ti kano... ta vradya	3ĀĊ
 Man Tera Tan Mera	3fĂ
@@ -1790,6 +1818,7 @@ The Man That Corrupted Hadleyburg	3l
 The Man That Might Have Been	3f
 A Man - That's All	3f
 The Man That Was Used Up	3l
+Man That You Fear	3ż
 A Man the Army Made	3f
 The Man, the Horse, the Ox, and the Dog	3l
 Man the Hunter	3l
@@ -1798,11 +1827,11 @@ A Man There Was	3fď
 Man, the State, and War	3l
 Man, The Unknown	3l
 The Man the Worlds Rejected	3Ě
-The Man They Could Not Hang	3ft
+The Man They Could Not Hang	3ftƇ
 The Man They Couldn't Arrest	3f
 The Man They Scorned	3f
-Man-Thing	2fst
 A Man Thing	3f
+Man-Thing	2fst
 Manthiran	3f
 Manthira Punnagai	3Sr
 Manthiri Kumaran	3f
@@ -1817,14 +1846,14 @@ Manthri Kochamma	3ā
 Manthrikumaran	3ā
 Manthri Maalikayil Manasammatham	3ā
 Mantícora	3fđ
-Manticore	3fst
 The Manticore	3l
+Manticore	3fst
 The Manticore's Secret	3ę
 Mantili Si Pembunuh	3Ă
 La Mante|The Mantis	3Sr
 Mantis	1Sefjkrāċđĥ
 Mantisaur	3ep
-Mantis Burn Racing	3gjĜĞ
+Mantis Burn Racing	3gjĜĞƉƊƋ
 Mantis Combat	3ĀĂċ
 Mantis Demon	3e
 Mantis in Lace	3fĂđ
@@ -1855,14 +1884,14 @@ The Man Trail	3f
 Mantralaya Mahatme	3f
 Mantram	3Ą
 Mantra Muugdha	3f
-Mantrap	2flď
-Ratoeira Humana|Man-Trap	3f
 The Man Trap	3f
+Ratoeira Humana|Man-Trap	3f
+Mantrap	2flďƇ
 Mantra Shakti	3f
 Mantra - Sounds into Silence	3Ą
 Mantri Gari Viyyankudu	3fĀ
 Mantrikacheppu	3ā
-Mantronix	3gj
+Mantronix	3gjƌ
 Man Trouble	2fāĎ
 A man tsu fardingen	3u
 Mantuluo	3ā
@@ -1889,7 +1918,7 @@ Manual of the Trees of North America	3l
 Manual on How to Create a Terrorist	3fĄ
 Manual para Atropelar Cachorro	3bfă
 Manual para señoritas|The Lady’s Companion	3NSr
-Manual Samuel	3gjĜ
+Manual Samuel	3gjĜƉƊƌ
 Manu Charitra	3f
 Manu Charitramu	3l
 Man Udu Udu Zhala	3Sr
@@ -1900,7 +1929,7 @@ Manuel Aringarosa	3p
 Manuela's Loves	3fĀ
 Manuel Belgrano	3fĄ
 Manuel de Ribera	3fĄ
-Manuelita	3f
+Manuelita	3fƈ
 Manuelita Sáenz	3SrĖ
 Manuel Leon	3p
 Manuelo Furnanda	3e
@@ -1917,7 +1946,7 @@ A Manufacturing Language	3P
 Ma nuit chez Maud|My Night at Maud's	2fĂ
 Manu Labrède	3p
 The Man Unconquerable	3f
-Man Under Cover	3f
+Man Under Cover	3fƇ
 Man Underground	3fsĄ
 Morgen in Alabama|Man Under Suspicion	3fĀ
 The Man Under the Bridge|Ember a híd alatt	3f
@@ -1976,15 +2005,15 @@ Man vs. Bee	2N
 Man vs Fly	3Sr
 Man vs. Machine	3gjğ
 Man Vs Weird	3SrĔ
-Man vs. Wild	2SgjrĔĜ
+Man vs. Wild	2SgjrĔĜƉƊ
 The Man Wagging Tail	3ā
 Man Wai-sum	3p
 Man Walking Around A Corner	2f
 Man Walking on Snow	3fă
 A Man Walks in the City	3f
 Man Walks Into a Room	3l
-Man Wanted	2fāĎ
 A Man Wanted	3fĄĊ
+Man Wanted	2fāĎ
 Man Wanted 2: Those Were the Days	3ā
 Man Wanted 3	3ă
 A Man Wants to Get to Germany	3f
@@ -2009,9 +2038,10 @@ The Man who Broke into Auschwitz	3l
 The Man Who Burnt His Corpse	3f
 The Man Who Came Back	2făč
 The Man Who Came Early	3lĚ
-The Man Who Came to Dinner	2flĈĊĎď
+The Man Who Came to Dinner	2flĈĊĎďƇ
 The Man Who Came to Port	3f
 The Man Who Cannot Kiss	3fāĎ
+The Man Who Can't Be Moved	3Ž
 The Man Who Captured Eichmann	3f
 Man Who Causes a Storm	3f
 The Man Who Changed His Mind	3fst
@@ -2080,18 +2110,18 @@ The Man Who Knew Everything	3fă
 O Homem que Viu o Infinito|The Man Who Knew Infinity	2fĄ
 The Man Who Knew Love	3fĂ
 The Man Who Knew Too Little	2fāĊ
-O Homem Que Sabia Demais|The Man Who Knew Too Much	1đ
+O Homem Que Sabia Demais|The Man Who Knew Too Much	1đƇ
 The Man Who Knew Too Much	2lĀČě
 The Man Who Laughed at Love	3fĊ
-The Man Who Laughs	1lopuĄď
+The Man Who Laughs	1lopuĄďƇ
 The Man Who Left His Will on Film	3fĂ
 The Man Who Lies	3f
-A Man Who Liked Funerals	3fĀ
 The Man Who Liked Funerals	3fĊ
+A Man Who Liked Funerals	3fĀ
 The Man Who Lived at the Ritz	3l
 The Man Who Lived Twice	3f
 The Man Who Looks Like Me|Minu näoga onu	3fĄĊ
-The Man Who Lost	3f
+The Man Who Lost	3fƇ
 The Man Who Lost Himself	2flĊ
 The Man Who Lost His Face	3lĚ
 The Man Who Lost His Head	3f
@@ -2119,12 +2149,12 @@ The Man Who Mistook His Wife for a Hat	3o
 The Man Who Murdered	3f
 O homem que jamais esquecia|The Man Who Never Forgot	3lĚ
 The Man Who Never Missed	3Ě
-The Man Who Never Was	2SflrČď
+The Man Who Never Was	2SflrČďƇ
 A Man Who Never Was|Inimene, keda polnud	3fĀ
 The Man Who Owed a Death	3f
 The Man Who Paid	3f
 L'homme qui plantait des arbres|The Man Who Planted Trees	3f
-The Man Who Played God	3f
+The Man Who Played God	3fƇ
 The Man Who Played Square	3fċ
 The Man Who Played with Fire	3fĊ
 O Homem que Arava o Mar|The Man Who Ploughed the Sea	3lĚ
@@ -2147,7 +2177,7 @@ O homem que busca estremecer|The Man Who Seeks Adventures	3l
 The Man Who Seeks the Truth	3fĊ
 The Man Whose Mind Exploded	3Ą
 The Man Who Shot Chinatown	3fă
-The Man Who Shot Liberty Valance	2čď
+The Man Who Shot Liberty Valance	2čďƇ
 The Man Who Shot the Don	3ā
 The Man Who Skied Down Everest	3fĂ
 The Man Who Sleeps	3fĂ
@@ -2158,7 +2188,7 @@ The Man Who Sold Himself	3f
 The Man Who Sold His Skin	2f
 The Man Who Sold His Soul	3f
 The Man Who Sold the Moon	2lĚ
-The Man Who Sold the World	3ă
+The Man Who Sold the World	2ăŻ
 The Man Who Spoke Snakish|Mees, kes teadis ussisõnu	3l
 The Man Who Stayed at Home	2fď
 The Man Who Stole Banksy	3Ą
@@ -2224,13 +2254,14 @@ Man with a beer jug	3q
 The Man with a Broken Ear	3f
 Man with a Camera	3Sr
 Man with a Clarinette	3q
-The Man with a Cloak	3f
+The Man with a Cloak	3fƇ
 The Man with a Cross	3f
 Man with a Falcon	3q
 Man with a Glove	3q
 Man with a Gun	3fāċ
 Man with a Hoe	3q
 The Man with all the Marbles	3ă
+The Man with All the Toys	3ƃ
 Man with a Load of Mischief	3u
 Man with an Accordion	3fĀ
 Man with a Plan	2Scfrā
@@ -2263,12 +2294,12 @@ Man Without a Gun	3Sr
 The Man Without a Head	3ă
 The Man Without a Heart	3f
 The Man Without a Map	3f
-Man Without a Name	2fĂď
 The Man Without a Name	3f
+Man Without a Name	2fĂď
 Man without a Passport	3fđ
 Mies vailla menneisyyttä|The Man Without a Past	2făĊ
 A Man without a Shadow	3fĄ
-Man without a Star	2fč
+Man without a Star	2fčƇ
 The Man Without Desire	3f
 The Man Without Guilt	3f
 The Man Without Love	3f
@@ -2288,13 +2319,14 @@ The Man with the Bag	3fĈ
 The Man with the Book	3fă
 The Man with the Cannon	3fĂ
 O anthropos me to garyfallo|The Man with the Carnation	3f
+The Man With the Child in His Eyes	3Ż
 The Man with the Claw	3f
 The Man with the Fake Banknote	3f
 The Man with the Flower in His Mouth	3l
 The Man with the Frog	3f
 O Homem do Olho de Vidro|The Man with the Glass Eye	3fĂ
 The Man with the Goatskin	3l
-The Man with the Golden Arm	2f
+The Man with the Golden Arm	2fƇ
 The Man with the Golden Brush	3fĊ
 The Man with the Golden Gun	1Ăċđ
 The Man with the Golden Helmet	3q
@@ -2330,7 +2362,7 @@ Man with Two Lives	3fst
 The Man with Two Mistresses	3l
 The Man with Two Thousand Faces	3Sr
 Man, Woman and Child	2flĀď
-Man, Woman and Sin	3f
+Man, Woman and Sin	3fƇ
 Man, Woman and Wife	3f
 Man Woman Coffee	3ă
 Man, Woman, Dog	3Sr
@@ -2340,9 +2372,9 @@ Casal Selvagem|Man, Woman, Wild	3SrĔ
 The Man Worth While	3f
 Man Writing a Letter	3q
 Manx Gold	3lě
-The Manxman	2fl
+The Manxman	2flƅ
 Manxmouse	3l
-Manx TT Superbike	3gjĞ
+Manx TT Superbike	3gjĞƊƋ
 The Many	3l
 The Many Adventures of Winnie the Pooh	1f
 Manyak	3Ą
@@ -2363,20 +2395,24 @@ Many Inventions	3l
 The Many Loves of Dobie Gillis	3Sr
 Many Mansions	3Ě
 Many Many Women	3o
+Many Men	3Ž
 Many Moons	3l
-Many Nights a Whisper	3gj
+Many Nights a Whisper	3gjƊƌ
 Manyōhisui	3ě
 Man'yōshū	1l
 Many Passed By	3f
 Se tiene que morir mucha gente|Many People Need to Die	3Sr
-Many Rivers to Cross	3fĊč
+Many Rivers to Cross	3fĊčƇ
 The Many Saints of Newark	2fċ
+Many Shades of Black	3Ž
 Many Tanks Mr. Atkins	3fČ
+Many Too Many	3Żƃ
 Manyunya: Adventures in the Village	3Ċ
 Manyuu Hikenchou|Manyu Scroll	3M
 Many Wars Ago	3fĂČ
 Many Water|Many Waters	3f
 Many Waters	3ęĚ
+The Many Ways	3ż
 The Many Worlds of Andre Norton	3ę
 The Many Worlds of Magnus Ridolph	3lĚ
 The Many Worlds of Poul Anderson	3Ě

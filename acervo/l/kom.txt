@@ -1,6 +1,6 @@
 Kom	3r
-Koma	3r
 Mount Koma|Koma	3mv
+Koma	3r
 Koma Island|Koma	3i
 Komádi	3ceĻ
 Rio Comadugu Gana|Komadugu Gana River|Comadugu Gana|Komadugu Gana	3r
@@ -96,13 +96,13 @@ Komendantska Tower	3T
 Komendantskaya Tower	3BT
 Komering River|Komering	3r
 Komet	3N
-SC Komet Berlin|Komet Berlin	3Ot
+SC Komet Berlin|Komet Berlin	3Otǀ
 Kometsubu Jima	3i
 Komezuka	3mv
 Komga	3cfƍ
 Komgar	3L
-Lake Komi|Komi	3L
 Mount Komi|Komi	3m
+Lake Komi|Komi	3L
 Komījān	3acŁ
 Komikha	3r
 Komin	3ceĹ
@@ -122,8 +122,8 @@ Komlói Bányász SK	3Ot
 Komma bridge|Kommabrücke|Komma	3o
 Kommagelva	3r
 Kommandeursburg Blatzheim	3k
-SS Kommandøren|Kommandøren	3N
 MS Kommandøren|Kommandøren	3N
+SS Kommandøren|Kommandøren	3N
 Kommandørgården	3Bu
 Kommandor Jack	3N
 Kommende Welheim	3k

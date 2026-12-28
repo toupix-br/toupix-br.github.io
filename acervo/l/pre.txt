@@ -243,8 +243,8 @@ Presenzano	3ceł
 Prešeren museum|Prešeren	3Bu
 Preserje pri Radomljah	3ce
 Preservation Island|Preservation	3i
-HMCS Preserver|Preserver	3N
 USS Preserver|Preserver	3N
+HMCS Preserver|Preserver	3N
 Preševo	3ceű
 Presezzo	3ceł
 Preshal Beg	3m
@@ -262,8 +262,8 @@ Presidencia Roca	3csĉ
 Presidencia Roque Sáenz Peña	3cs
 Presidency University|Presidency	3U
 Presidency University, Bengaluru	3U
-Président	3M
 USS President|President	3N
+Président	3M
 SS President|President	3N
 The President	3m
 President Bridge|President	3Bo
@@ -287,7 +287,7 @@ Presidente Ibáñez Bridge|Presidente Ibáñez	3Bo
 Presidente Juárez	3cnŜ
 Presidente Médici	3c
 Presidente Olegário	3c
-Presidente Prudente Futebol Clube	3bt
+Presidente Prudente Futebol Clube	3btǃ
 Presidente Ríos Lake|Presidente Ríos	2L
 Ilha Presidente Tibiriçá|Presidente Tibiriçá	3I
 Estádio Presidente Vargas|Presidente Vargas	3E
@@ -326,7 +326,7 @@ SS President Wilson|President Wilson	3N
 Praia do Presídio da Ilha Anchieta|Presídio Beach of Anchieta Island|Presídio da Ilha Anchieta|Presídio Beach of Anchieta	3p
 Presidio Chapel of San Elizario	3g
 Presidio La Bahía	3Bgu
-FC Presikhaaf|Presikhaaf	3Ot
+FC Presikhaaf|Presikhaaf	3Otǁ
 Preslav Crag	3m
 Preslav Fortress	3Bu
 Preslavska Planina	3m
@@ -339,11 +339,11 @@ Presnya museum|Presnya	3u
 Presolana	3m
 Presó-Museu Camí de la Llibertat|Cárcel-Museo Camino de la Libertad	3u
 Prešovská hradná cesta	3k
+FK Prespa|Prespa	3Ot
 Lago Prespa|Lake Prespa|Prespa	1L
 Prespa National Park|Prespa	2BP
-FK Prespa|Prespa	3Ot
-Presque Isle River|Presque Isle	3r
 USS Presque Isle|Presque Isle	3N
+Presque Isle River|Presque Isle	3r
 Presque Isle	3cnƇ
 Presquille	3cnƇƟ
 Mount Press|Press	3m
@@ -378,16 +378,16 @@ Prestfjall	3m
 Prestfoss	3ceŤ
 Prestfossen	3BC
 Přeštice	3ceģ
-Prestige	3M
 USS Prestige|Prestige	3N
+Prestige	3M
 Mount Prestley|Prestley	3m
 Prestmåsøya	3i
 USS Preston|Preston	2N
+Lac Preston|Preston	3L
 Preston River|Preston	3r
 Preston Island|Preston	3i
 Preston Peak|Preston	3m
 HMS Preston|Preston	3N
-Lac Preston|Preston	3L
 Castelo Preston|Preston Castle, Lancashire|Preston	3k
 Preston Bridge|Preston	3o
 Preston	1enƇƗƙƚƣƲ
@@ -429,10 +429,10 @@ Preto de Candeias River|Preto de Candeias	3R
 Preto do Crespo River|Preto do Crespo	3R
 Rio Preto do Itambé|Preto do Itambé River|Preto do Itambé	3R
 Universidade de Pretória|University of Pretoria|Pretória	2U
+USS Pretoria|Pretoria	3N
 Pretoria Bridge|Pretoria	3Bo
 Pretoria Castle|Pretoria	3N
 Pretoria	2N
-USS Pretoria|Pretoria	3N
 Pretoria Art Museum|Pretoria Art	3Bu
 Pretoria Callies F.C.|Pretoria Callies	3t
 HMS Pretoria Castle|HMS Pretoria|Pretoria Castle	3N
@@ -458,11 +458,11 @@ Preussen	2N
 Preußen Breslau	3t
 FC Preussen Chemnitz|Preussen Chemnitz	3t
 Preußen Danzig	3t
-Preußen Dellbrück	3Ot
+Preußen Dellbrück	3Otǀ
 FC Preußen Gumbinnen|Preußen Gumbinnen	3t
 Preussen Hindenburg	3t
-Preussen Krefeld|KTSV Preussen 1855 Krefeld	3Ot
-Sportclub Preußen 1906 e.V. Münster|SC Preußen Münster|Preußen Münster	2O
+Preussen Krefeld|KTSV Preussen 1855 Krefeld	3Otǀ
+Sportclub Preußen 1906 e.V. Münster|SC Preußen Münster|Preußen Münster	2Oǀ
 Preußenstadion	3E
 Preussen-Stadion an der Malteserstraße	3E
 SC Preußen Stettin|Preußen Stettin	3t

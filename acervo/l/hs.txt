@@ -5,7 +5,7 @@ HSBC Canada Building	3ABT
 HSBC Tower	3ABT
 HSBC Tower Auckland	3ABT
 HSBC Tower Panama City	3AT
-HSC	3Ot
+HSC	3Otǁ
 HSC ABS I	3N
 HSC Adnan Menderes	3N
 HSC Adriana	3N
@@ -35,7 +35,7 @@ HSC Jaume II	3N
 HSC Jaume III	3N
 HSC Judita	3N
 HSC KatExpress 2	3N
-HSC Leu 06 Braunschweig|Leu Braunschweig	3Ot
+HSC Leu 06 Braunschweig|Leu Braunschweig	3Otǀ
 HSC Manannan	3N
 HSC Maria Dolores	3N
 HSC Nissos	3N
@@ -81,10 +81,10 @@ HST-2	3N
 HS Tabora	3N
 Hsuan Chuang University|Hsuan Chuang	3U
 HSV- 6613 Ocean surveillance ship	3N
-HSV Barmbek-Uhlenhorst	3Ot
+HSV Barmbek-Uhlenhorst	3Otǀ
 HSV Celeritas	3t
 HSV De Zuidvogels	3t
-HSV Hoek	3Ot
+HSV Hoek	3Otǁ
 HSwMS Abborren	3N
 HSwMS af Chapman	3N
 HSwMS Artemis	3N

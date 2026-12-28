@@ -10,7 +10,7 @@ Franz Sales Glänz	3s
 Franz Sales Heß	3W
 Franz Sales Kuhn	3r
 Franz Sales Lochbihler	3p
-Franz Sales Meyer	3Wpr
+Franz Sales Meyer	3Wprǵ
 Franz Sales Pernat	3p
 Franz Sales Romstöck	3c
 Franz Salmhofer	3Wahm
@@ -37,7 +37,7 @@ Franz Schädler	2EFr
 Franz Schafarzik|Ferenc Schafarzik	3c
 Franz Schaffgotsch	3p
 Franz Schäffler	3r
-Franz Schaffner	3EFp
+Franz Schaffner	3EFpǣ
 Franz Schaffranke	3hm
 Franz Schafheitlin	3am
 Franz Schafranek	3Wa
@@ -60,10 +60,10 @@ Franz Schellhorn	3ě
 Franz Scherübl	3E
 Franz Scheu	3EF
 Franz Scheyerer	3p
-Franz Schick	3EF
+Franz Schick	3EFǣ
 Franz Schicker	3p
 Franz Schidlik	3m
-Franz Schiemer	3CEFr
+Franz Schiemer	3CEFrǭ
 Franz Schier	3amp
 Franz Schiermeier	3r
 Franz Schiewer	3EĬ
@@ -78,7 +78,7 @@ Franz Schlierholz	3r
 Franz Schlik	3ĝ
 Franz Schlögl	3EF
 Franz Schlosser	3EF
-Franz Schmalzl	3EFgs
+Franz Schmalzl	3EFgsǓǣ
 Franz Schmeiser	3EF
 Franz Schmelter	3Wad
 Franz Schmid	2Ehmp
@@ -87,8 +87,8 @@ Franz Schmidig	3m
 Franz Schmidt	1cmyĔĨ
 Franz Schmidt Glinz	3p
 Franz Schmidt-Hagen	3mē
-Franz Schmidt Silva	1EF
-Franz Schmitt	2EFp
+Franz Schmidt Silva	1EFǫ
+Franz Schmitt	2EFpǣ
 Franz Schmitz	3Er
 Franz Schmuckenschläger	3rs
 Franz Schmutz|Franz Schmutz-Hoebarthen	3Wm
@@ -118,12 +118,12 @@ Franz Schönfels	3E
 Franz Schönhuber	3Wa
 Franz Schönig	3W
 Franz Schönthaler	3rs
-Franz Schopp	3CEF
+Franz Schopp	3CEFǣ
 Franz Schopper	3c
 Franz Schörg	3m
 Franz Schötz	3cy
 Franz Schrader	3Ep
-Franz Schreiner	3CEF
+Franz Schreiner	3CEFǣ
 Franz Schreker	22Whm
 Franz Schrempf	3p
 Franz Schreyer	3p
@@ -140,11 +140,11 @@ Franz Schuhmeier	3W
 Franz Schuhwerk	3cy
 Franz Schuler	3EOam
 Franz Schultheis	3ě
-Franz Schultz	3EFW
+Franz Schultz	3EFWǫ
 Franz Schultze	3p
 Franz Schulz	3Wc
 Franz Schumacher	3W
-Franz Schumann	3E
+Franz Schumann	3Eǰ
 Franz Schunbach	3p
 Franz Schupp	3f
 Franz Schurmann	3ě
@@ -153,7 +153,7 @@ Franz Schüssele	3m
 Franz Schüßler	3E
 Franz Schuster|prof. Schuster	3prs
 Franz Schütt	3cy
-Franz Schütz	2EFmp
+Franz Schütz	2EFmpǣ
 Franz Schüz|Franz Schütz	3p
 Franz Schwabeneder	3W
 Franz Schwabl	3c
@@ -161,7 +161,7 @@ Franz Schwackhöfer	3c
 Franz Schwaiger	3a
 Franz Schwarz	3Oms
 Franz Schwarzinger	3p
-Franz Schwarzwälder	3EFg
+Franz Schwarzwälder	3EFgǣ
 Franz Schwechten	3r
 Franz Schweigger-Seidel	3cyĔ
 Franz Schwimmer	3p
@@ -206,13 +206,13 @@ Franz Seraph of Orsini-Rosenberg	3ĝ
 Franz Seraph Stirnbrand	3p
 Franz Streber|Franz Seraph Streber	3c
 Franz Seraph von Destouches	3hmĨ
-Franz Seraph von Kohlbrenner	3W
+Franz Seraph von Kohlbrenner	3Wǵ
 Franz Seraph Zwinck	3p
 Franz Ser. Fürst von Porcia	3W
 Franz Servaes	3W
 Franz Servais	3W
 Franz Seulen	3r
-Franz Seybold	3CEF
+Franz Seybold	3CEFǣ
 Franz Seydelmann	3hm
 Franz Seydewitz	3ct
 Franz Wilhelm Sieber|Franz Sieber	3QcryĔ
@@ -237,14 +237,15 @@ Franz Skondrup	3a
 Franz Smutny	3E
 Franz Sobanski	3EF
 Franz Sodann	3a
-Franz Södvitch	3EF
+Franz Södvitch	3EFǤ
 Franz Soetbeer	3Ĕ
 Franz Sofka	3p
 Franz Solar	3Eaī
 Franz Söllner	3m
 Franz Sondheimer	3c
-Franz Sontag	3am
+Felix Dhünen|Franz Sondinger	3Waǵ
 Franz-Josef Sontag|Franz Sontag	3W
+Franz Sontag	3am
 Franz Spaeth	3cy
 Franz Sparry	3m
 Franz Sperger	3E
@@ -257,7 +258,7 @@ Franz Spirago	3W
 Franz Spitzner|Franz Ernst Heinrich Spitzner	3W
 Franz Springer	3hm
 Franz Sprung	3c
-Franz Spunda	3Wě
+Franz Spunda	3Wěǵ
 Franz Staab	3ě
 Franz Stade	3r
 Franz Stadelmann	3Wm
@@ -270,6 +271,7 @@ Franz Stähler	3s
 Franz Stainhart	3s
 Franz Stampfl	3E
 Franz Stamprech	3W
+Franz Stangl	2ǽ
 Franz Stanislaus Spindler	3Oam
 Franz Starkl	3ES
 Franz Stassen	3p
@@ -294,7 +296,7 @@ Franz Steinherr	3c
 Franz Steininger	3m
 Franz Steinle	3E
 Franz Steinpichler	3p
-Franz Stelzhamer	3Wa
+Franz Stelzhamer	3Waǵ
 Franz Stenger	3c
 Franz Stephani	3cy
 Franz Sterrer	3p
@@ -321,8 +323,8 @@ Franz Storch	3W
 Franz Stoß	3a
 Franz Strachota	3E
 Franz Strahammer	3s
-Franz Strahl	3EF
-Franz Straube	3EF
+Franz Strahl	3EFǣ
+Franz Straube	3EFǣ
 Franz Strauss	32m
 Franz Streitt	3p
 Franz Streitwieser	3m
@@ -344,7 +346,7 @@ Franz Sündermann	3cy
 Franz Suppan	3p
 Franz Supper	3Om
 Franz Surges	3hm
-Franz Süßmann	3EFg
+Franz Süßmann	3EFgǣ
 Franz Suter	3EĬ
 Franz Swoboda	3EFG
 Franz Syberg	3m

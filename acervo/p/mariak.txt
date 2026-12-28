@@ -2,7 +2,7 @@ Maria Kaakinen	3E
 Maria Kabat	3ES
 Maria Kabigao	3W
 Maria Kaczurbina	32m
-Maria Kaczyńska	2ě
+Maria Kaczyńska	2ěǽ
 Maria Kadobina	3E
 Maria Kager	3W
 Maria Kahle	3W
@@ -12,7 +12,7 @@ Maria Kalaniemi	3m
 Maria Kalapothakes	3Ĕ
 Maria Kalasancja Fuja	3cly
 Maria Kalergis	3mĨ
-Maria Kalinina	3a
+Maria Kalinina	3aǴ
 Maria Kaliszewska-Drozdowska	3cly
 Maria Kallaste	3Om
 Maria Kallastu	3m
@@ -25,11 +25,12 @@ Maria Kalouta	3a
 Maria Kalpakidou	3EN
 Maria Kamecka	3EK
 Maria Kameneva	3EN
+Maria Kamiyama	3Ǵ
 Maria Kämmerling	3mu
 Maria Kamrowska	3Eī
 Maria Kanellis	2Em
 Maria Kanellopoulou	3Ea
-Maria Kaneya	3m
+Maria Kaneya	3mǴ
 Maria Kania	3a
 Maria Kaniewska	3ad
 Maria Kann	3W
@@ -52,7 +53,7 @@ Maria Kardum	3EN
 Maria Karlovna Levina	3W
 Maria Karlsen	3mĀ
 Maria Karlsson	3EFj
-Maria Karnilova	3amn
+Maria Karnilova	3amnǷ
 Maria Karsten	3a
 María Karunna	3m
 Mari Akasaka	3W
@@ -60,7 +61,7 @@ Maria Kassou	3Eī
 Maria Katarina Öhrn	3Oam
 Maria Katarzyna Kelles-Krauz	3mĨ
 Maria-Katharina Herceg	3E
-Maria Katharina Kasper	3ė
+Maria Katharina Kasper	3ėǹ
 Maria Katharina Prestel	3p
 Maria Kátia Matiotti da Costa	3cky
 Maria Katinari	3am
@@ -79,7 +80,7 @@ Maria Kawakami	3EK
 Maria Kawamura	3am
 Maria Kazakova	2EFaj
 Maria Kazanecka	3E
-Maria Kazecka	3W
+Maria Kazecka	3Wǵ
 Maria Kechagioglou	3a
 Maria Kechkina	3E
 Mária Kecskeméti	3W
@@ -109,11 +110,11 @@ Maria Khoreva	3n
 Maria Khorsand	3cl
 Maria Kiedrowski	3E
 Maria Kierzkowa	3a
-Maria Kikuchi	3EFj
+Maria Kikuchi	3EFjǬ
 Mariä Kildebakevä	3p
 Mária Kilényi	3W
 Maria Kim	1amĨ
-Maria Kimberly	3a
+Maria Kimberly	3aǴǷ
 Maria Kirchgasser-Pichler	3E
 Maria Kirillovna Stanyukovich	3cy
 Maria Kirilyuk	3EV
@@ -131,12 +132,13 @@ Maria Kiwanuka	3ě
 Maria Kjos Fonn	3W
 Maria Klaassen	3EK
 Maria Klass-Kazanowska	3p
-Maria Klawe	3clt
+Maria Klawe	3cltǽ
 Maria Kleefisch	3EV
 Maria Klein	1E
 Maria Gartman|Maria Kleine-Gartman	3a
 Maria Klein-Schmeink	3ě
 Maria Klejdysz	3a
+Mária Klement	3Ǵ
 Maria Klemetz	3E
 Maria Klenova	2Qcl
 Maria Klenskaja	3a
@@ -181,7 +183,7 @@ Maria Kondratieva	3ET
 Maria Koneva	3ap
 Maria Konnikova	3Wě
 Maria Kononova	3ET
-Maria Konopnicka	1WĴ
+Maria Konopnicka	1WĴǵ
 Maria Konstantaki	3a
 Maria Konstantarou	3a
 Maria Konstantatou	3E
@@ -214,7 +216,7 @@ Maria Koryakina	3W
 Maria Koschny	3a
 Maria Kościałkowska	3a
 Maria Koseva	3m
-Maria Kosik|Maria Kozik	3EFj
+Maria Kosik|Maria Kozik	3EFjǬ
 Maria Kosma	3c
 Maria Kosmatou	3am
 Maria Kosovskaya	3W
@@ -318,6 +320,7 @@ Maria Kurdyaeva	3E
 Maria Kurecka	3W
 Maria Kurenko	3Oam
 Maria Kurjo	3EN
+Maria Kurotaki	3Ǵ
 Maria Kursova	3EX
 Maria Kurz|Marie Kurz	3W
 Maria Kurzawa	3cl

@@ -12,7 +12,7 @@ Ami Angerma	3EF
 Amiangshu Sen	3E
 Ami Anidjar	3a
 Amian Lister Champneys	3Wr
-Amiano Marcelino|Ammianus Marcellinus	1Wě
+Amiano Marcelino|Ammianus Marcellinus	1Wěǻ
 Amia Pugh-Banks	3EG
 Aimé Argand|Ami Argand	2c
 Ami Arvola	3m
@@ -20,7 +20,7 @@ Ami Aspelund	3am
 Amia Srinivasan	3f
 Amiati	3m
 Amiaya	3m
-Ami Ayalon	3ě
+Ami Ayalon	2ěǽ
 Amiaz Sagis	3ĝ
 Ami Azulay	3EF
 Ami Bera	2Ĕ
@@ -37,19 +37,21 @@ Amice Calverley	3mp
 A. Michael Baldwin	3a
 A. Michael Mennim	3r
 A. Michael Noll	3c
-Amichai Chasson	3Wd
+Amichai Chasson	3Wdǵ
 Amichai Shalev	3W
 Amichai Shoham	3EF
 Amichaj Mazar	3c
 Amici del Vento	3m
 Amicie Lebaudy	3W
 Amick Byram	3am
-Amick Ciani	3EF
-Amico Aspertini	3ps
+Amick Ciani	3EFǢ
+Amico	3Ȋ
+Amico Aspertini	3psǼ
 Amico Bignami	3Ĕ
 Amico di Avellana	3ė
 Amico di Sandro	3p
 Amico Friulano del Dosso	3p
+Ami Cusack	3Ǵ
 Amid Abd	3ES
 Amida Brimah	3EK
 Ami Dadaon	3EN
@@ -57,21 +59,22 @@ Amidamaru	3E
 Amid Amidi	3W
 Amid Arezou	3EF
 Amida Sholan	3c
-Ami Dekimura	3EFj
-Ami Diallo	3EFj
+Ami Dekimura	3EFjǬ
+Ami Diallo	3EFjǪ
+Amiditana|Ammi-Ditana	2ǻ
 Amid Massoudi	3r
-Amido Baldé	3EF
+Amido Baldé	3EFǞǧǪǮ
 Ami Dolenz	3a
 Amidou	3a
 Amidou Badji	3EF
 Amidou Bamba	3EK
-Amidou Diop	3EF
-Amidou Doumbouya	3EF
+Amidou Diop	3EFǪ
+Amidou Doumbouya	3EFǢ
 Amidou Mir	3EĬ
-Amidou Traoré	3EF
+Amidou Traoré	3EFǪ
 Ami Dror	3WĞ
-Amidu Karim	3CEF
-Amidu Salifu	3EF
+Amidu Karim	3CEFǪ
+Amidu Salifu	3EFǪ
 Amie Barrodale	3W
 Amie Bensouda	3W
 Amie Casey	3a
@@ -80,7 +83,7 @@ Amie Cunat	3p
 Amie Doherty	3m
 Amie Donald	3a
 Amie Harwick	3W
-Amie Jarju	3EFj
+Amie Jarju	3EFjǪ
 Amie Kaufman	3WĴ
 Amie K. Boal	3cl
 Amiel	3m
@@ -88,7 +91,7 @@ Amiel Cayo Coaquira	3a
 Amiel Courtin-Wilson	3d
 Amiel Daemion	3m
 Amiel Flett-Brown	3EĬ
-Amiel Muniz	3EF
+Amiel Muniz	3EFǬ
 Amiel Sol	3m
 Amiel Vega	3EK
 Amiel Vieira	3f
@@ -96,11 +99,11 @@ Amiel Weeks Whipple	3Qcy
 Amie Miriello	3mu
 Amie N'Dow	3Eī
 Amiene Rev	3W
-Amien Jeddaoui	3EF
+Amien Jeddaoui	3EFǩ
 Amie Parnes	3W
-Amier Ali	3EF
+Amier Ali	3EFǬ
 Amiesh Saheba	3E
-Amie Siegel	3W
+Amie Siegel	3Wǵ
 Amie Stålkrantz	3p
 Amie Thomasson	3f
 Amie Thompson	3EN
@@ -114,20 +117,22 @@ Ami Fränkel	3m
 Ami Fukuda	3a
 Ami Fukushima	3a
 Amigene Metcalfe	3E
+Amighetti	3Ǿ
 Ami Ghia	3E
 Ami Gilad	3m
 Ami Gluska	3ě
 Amigo Choi	3Dam
 Amigos de Gines	3m
-Amigo Suzuki	3E
-Ami Goto	3EFaj
+Amigo Suzuki	3Eǰ
+Ami Goto	3EFajǬ
 Ami Hagiwara	3a
 Amihai Grosz	3m
 Amihai Mazar	3cě
+Amihălăchioaiei	3Ȅ
 Ami Hallberg Pauli	3a
 Amihan Mercado Lubag-Arquiza	3cy
 Ami Harten	3ct
-Ami Haruna	3a
+Ami Haruna	3aǴ
 Ami Hauhio	3p
 Ami Himesaki	3m
 Ami Hirai	3E
@@ -136,6 +141,7 @@ Ami Horowitz	3d
 Ami Hoyano	3m
 Amihud Gilead	3f
 Ami Ichiki	3a
+Amii Grove	3Ǵ
 Ami Ikenaga	3a
 Ami Imura	3a
 amiinA	3mĐ
@@ -152,7 +158,7 @@ Amikam Kimelman	3mĀ
 Amikam Levi	3a
 Amikam Norkin	3ĝ
 Amikam Toren	3p
-Ami Kanda	3E
+Ami Kanda	3Eǰ
 Ami Kanzaki	3a
 Ami Karikusa	3W
 Amika Saiki	3EV
@@ -162,9 +168,9 @@ Amika Tokumoto	3EV
 Ami Kawai	3a
 Amik Guerra	3m
 Ami Kimura	3EK
-Ami Kisaki	3EF
+Ami Kisaki	3EFǬ
 Ami Kitamikado	3a
-Ami Kitazawa	3EFj
+Ami Kitazawa	3EFjǬ
 Ami Kiuchi	3a
 Amik Kasoruho	3W
 Ami Klin	3ě
@@ -176,7 +182,7 @@ Ami Kondo	3Em
 Ami Koshimizu	2am
 Ami Koyae	3a
 Amik Robertson	3EĪ
-Ami Kubota	3EFj
+Ami Kubota	3EFjǬ
 Ami Kurata	3a
 Ami Kusakari	3DWmĩ
 Amila Abeysekara	3a
@@ -204,53 +210,57 @@ Amila Silva	3E
 Amila Sulejmanović	3m
 Amil Avey	3W
 Amila Weththasinghe	3E
+Amílcar|Hamilcar	3ǻ
 Amilcar Adrián Balercia	3EFĦ
 Amílcar Álvarez	3EN
 Amilcar Arandas Rego	3cy
-Amílcar Barbuy	3CĠġ
+Amílcar Barbuy	3CĠġǝǯ
+Amílcar Barca|Hamilcar Barca	1ǻ
 Amílcar Bettega Barbosa	3w
 Amilcar Boscan	3m
 Amílcar Cabral	2W
-Amilcar Céspedes	3EFg
+Amilcar Céspedes	3EFgǨ
 Amilcar Christófaro	3mħ
-Amilcar Codjovi	3EF
+Amilcar Codjovi	3EFǦ
 Amilcar Crétier	3E
 Amílcar da Silva Pinto	3r
 Amilcar de Castro	3bp
 Amílcar de Jesus	3W
 Amilcar de Queiroz	3ĳ
 Amílcar de Sousa	3WĔ
+Amilcare	3Ȋ
 Amilcare Ancona	3cr
-Amilcare Baghino	3EF
+Amilcare Baghino	3EFǤ
 Amilcare Ballestrieri	3EP
 Amilcare Belotti	3a
 Amilcare Beretta	3ENU
 Amilcare Bietti	3c
 Amilcare Canevari	3ES
-Amilcare Della Noce	3EF
+Amilcare Della Noce	3EFǑǤ
 Amilcare Fantoli	3Wc
-Amilcare Ferretti	3EF
-Amilcare Gilardoni	3CEF
+Amilcare Ferretti	3EFǤ
+Amilcare Gilardoni	3CEFǤ
 Amilcare Guaschino	3C
 Amilcare Lauria	3W
 Amilcare Locatelli	3Wě
 Amilcare Oddo	3C
 Amilcare Pettinelli	3a
-Amilcare Pizzi	3EF
+Amilcare Pizzi	3EFǑǤ
 Amilcare Ponchielli	22hm
 Amilcare Puviani	3ě
 Amilcare Razzaboni	3ct
 Amilcare Rotta	3E
-Amilcare Savojardo	3CEF
+Amilcare Savojardo	3CEFǤ
 Amilcare Sgalbazzi	3EĬ
-Amilcare Solferini	3W
-Amilcare Trevisani	3EF
+Amilcare Solferini	3Wǵ
+Amilcare Trevisani	3EFǤ
 Amilcare Tronca	3EĬ
 Amilcare Zanella	3hmĨ
-Amílcar Fonseca	3CEF
+Amílcar Fonseca	3CEFǧ
 Amilcar Gazaniga	3ĳ
-Amílcar Henríquez	3EF
+Amílcar Henríquez	3EFǫǯ
 Amílcar Herrera	3c
+Amílcar I de Cartago|Hamilcar I of Carthage	2ǻ
 Amílcar Lobo	3Ĕ
 Amilcar Lobo Moreira	3ĳ
 Amílcar Martins	3cky
@@ -261,9 +271,9 @@ Amílcar Osorio	3W
 Amílcar Pereira	3ĳ
 Amílcar Ramada Curto	3W
 Amílcar Rivas	3hmĨ
-Amílcar Sánchez	3EF
+Amílcar Sánchez	3EFǫ
 Amílcar Scalisi	3m
-Amílcar Silva	3EF
+Amílcar Silva	3EFǧ
 Amilcar Tapia Tamayo	3W
 Amílcar Theias	3ě
 Amílcar Vásques Días	3mĨ
@@ -276,6 +286,7 @@ Ami Levi	3s
 Amil Hamzayev	3EK
 Amilhon	3W
 A Mili	3m
+Amilia	3Ȍ
 Ämilian Kloiber	3cy
 Amilia Spicer	3m
 Amilia Wallace	3Eī
@@ -286,6 +297,7 @@ Amilkar Ariza	3ps
 Amil Krupic	3E
 A. Miller	1EF
 Amil Mammedali oglu Maharramov	3ě
+Amilna Estevão	3Ǵ
 Ami Lovén	3am
 Amil Shivji	3d
 Amil Šiljević	3EF
@@ -297,9 +309,9 @@ Amilton Ascari	3ĳ
 Amilton Fernandes	3ı
 Amilton Filho	3EFĳ
 Amilton Godói	3mĨ
-Amílton Jesus dos Santos	3BE
+Amílton Jesus dos Santos	3BEǌ
 Amilton Monteiro de Oliveira	3aı
-Amilton Prado	3CEF
+Amilton Prado	3CEFǫ
 Amily Lou	3a
 Amil Yunanov	3EF
 Ami Maayani	3fhmr
@@ -317,6 +329,7 @@ Ami Metcalf	3a
 Ami Michizoe	3a
 Ami Mieno	3a
 Ami Mishra	3m
+Ami Miyake	3Ǵ
 Ami Mizuno	3a
 Ami Morimoto	3m
 Ami Morita	3n
@@ -333,7 +346,7 @@ Amina Agueznay	3r
 Amina Ahmed El-Imam	3cy
 Amina Ahmed Kar	3p
 Amina Aït Hammou	3E
-Amina Al Adwan	3W
+Amina Al Adwan	3Wǵ
 Amina Alaoui	3m
 Amina Al-Baroudi	3a
 Amina Al Jassim	3e
@@ -346,7 +359,7 @@ Amina Aralbayeva	3a
 Amina Asfandjarova	3cl
 Amina Atakhanova	3E
 Amina Bakhit	3Eī
-Amina Baraka	3W
+Amina Baraka	3Wǵ
 Amina Barakat	3a
 Amin Abbasov	3am
 Amin Abdelhamid Shouman	3EK
@@ -358,28 +371,31 @@ Amina Benabderrahmane	3E
 Amina Benbouchta	3ps
 Amina Bettiche	3Eī
 Amina Bibossynova|Ämina Bibossynowa	3EFj
-Amin Abid Gültəkin	3W
+Amin Abid Gültəkin	3Wǵ
 Äminä Bikçäntäyevä	3WĴ
-Amina Bilali	3EFj
+Amina Bilali	3EFjǪ
 Amina binte Uabe	1W
+Amina Blancarte	3Ǵ
 Amina Boschetti	3n
+Amina Bouayach	2ǽ
 Amin Abou Heif	3E
 Amina Bouroyen	3m
 Amina Bou Shehab	3W
 Amina Bouzguenda Zeghal	3clt
 Amina Brahimi	3cy
 Amin Abu Hawwas	3EK
-Amin Abu Khalifa	3EF
+Amin Abu Khalifa	3EFǬ
 Amīn Abū Khāṭir	3W
 Amina Bulaj	3EU
 Amina Cadelli	3m
 Amina Cain	3W
 Amina Capezan	3E
-Amina Chahinez Hemour	3EFj
+Amina Chahinez Hemour	3EFjǪ
 Amina Chenik	3EN
 Amina Chtiba	3E
 Amina Cifrić	3Eī
 Amina Claudine Myers	3mĀ
+Amina Dagi	3Ǵ
 Amina Damerdji	3W
 Amin Adamu	3EK
 Aminadav Kanevsky	3p
@@ -396,7 +412,7 @@ Amina El-Sebelgy	3EN
 Amina Fakhet	3m
 Amina Fatima Serir	3EN
 Amina Ferguen	3Eī
-Amin Affane	3EF
+Amin Affane	3EFǕǯ
 Amin Afghanpur	3W
 Amina Figarova	3mĀĨ
 Amina Fouad	3EV
@@ -408,7 +424,7 @@ Amina Gazayeva	3W
 Amin Aghai	3p
 Amina Gusner	3Wa
 Amina Hachimi Alaoui	3W
-Amina Haleyi	3EFgj
+Amina Haleyi	3EFgjǪ
 Aminah Al Fakir	3am
 Amina Handke	3dp
 Aminah Ayob	3W
@@ -437,17 +453,17 @@ Ami Nakazono	3m
 Amina Kessaci	3E
 Amina Khamisani	3W
 Amina Kimura	3am
-Amin al-Din Balyani	3W
+Amin al-Din Balyani	3Wǵ
 Amin al-Din Rashid al-Din Vatvat	3Ĕ
 Amina Lemgherbi	3Eī
-Amin Al Hamawi	3EF
+Amin Al Hamawi	3EFǬ
 Amin al-Haq	3Ĕ
 Amin Ali	3mĩ
 Amīn al-Khawlī	3W
 Amīn al-Khūrī	3W
 Amin al-Mahdi	3W
 Amin Al-Sanini	3CEFg
-Amin Al-Shanaineh	3EF
+Amin Al-Shanaineh	3EFǬ
 Amina Luqman-Dawson	3WĴ
 Amina Maatoug	3Eī
 Amina Mahamat	3Eī
@@ -470,7 +486,7 @@ Amina Muaddi	3e
 Amina Munster	3a
 Amina MuratoviÄ‡	3EFj
 Amina Mustapha	3E
-Amina Nababi	3EFj
+Amina Nababi	3EFjǪ
 Ami Nanase	3a
 Amina N'Diaye-Leclerc	3dp
 Amina Nedder	3E
@@ -489,9 +505,9 @@ Amina Rizk	3a
 Amina Rouba	3ES
 Amina Rubinacci	3e
 Amina Saada	3E
-Amin Asadi	3EF
-Amina Said	3W
-Amina Said Ali	3W
+Amin Asadi	3EFǬ
+Amina Said	3Wǵ
+Amina Said Ali	3Wǵ
 Amina Salamova	3c
 Amina Sankharé	3E
 Amina Saoud	3EV
@@ -505,40 +521,41 @@ Amin Asikainen	3EUa
 Aminasi Shaw	3E
 Amin Askar	3EF
 Amina Sobeih	3E
-Amina Sow Mbaye	3W
+Amina Sow Mbaye	3Wǵ
 Amina Srarfi	3hm
 Amin Asyraf Tamizi	3cy
 Aminata Aboubakar Yacoub	3EN
 Aminata Aidara	3W
 Aminata Bah	3Eěī
 Aminata Barrow	3EN
-Aminat Abdulmanapova	3W
-Aminata Camara	2EFjī
+Aminat Abdulmanapova	3Wǵ
+Aminata Camara	2EFjīǪ
 Aminata Charlene Traore	3E
 Aminata Coulibaly	3EV
 Aminata Dao	3a
 Aminata Demba	3a
 Aminat Adeniyi	3E
-Aminata Diadhiou	3EFj
+Aminata Diadhiou	3EFjǪ
 Aminata Diagne	3EK
-Aminata Diallo	3EFj
+Aminata Diallo	3EFjǔǢǪ
 Aminata Diallo Glez	3ad
 Aminata Diarra	3E
 Aminata Diatta	3E
 Aminata Diaw	3f
 Aminata Diouf	3Eī
 Aminata Dosso	3EK
-Aminata Doucouré	3EFj
+Aminata Doucouré	3EFjǪ
 Aminata Doumbia	3E
 Aminata Traoré|Aminata Dramane Traoré	3Wm
 Faal Aminata|Aminata Faal	3EK
 Aminata Fall	3EKa
 Aminata Fann	3W
+Aminata Faye	3Ǵ
 Aminata Fofana Maïga	3EK
-Aminata Gaye	3EFgj
+Aminata Gaye	3EFgjǪ
 Amina Tagirova	3E
 Aminata Gueye	2EKV
-Aminata Haidara	3EFj
+Aminata Haidara	3EFjǪ
 Aminata Kamissoko	3Emī
 Aminata Kane	3EK
 Aminata Konaté	3EK
@@ -549,6 +566,7 @@ Aminata Mbaye	3E
 Aminata Nar Diop	3EK
 Amina Tandelova	3E
 Aminata Ndong	3E
+Aminata Niaria	3Ǵ
 Aminata Ouédraogo	3d
 Aminata Sabaly	3E
 Aminata Sall	3E
@@ -563,7 +581,7 @@ Aminata Sylla	3Edī
 Aminata Turay	3E
 Amina Temmar	3E
 Aminath Ameela	3a
-Aminath Faiza	3W
+Aminath Faiza	3Wǵ
 Aminath Leeza	3EFj
 Aminath Nabeeha Abdul Razzaq	3E
 Aminath Noora	3a
@@ -583,7 +601,7 @@ Aminatou Echard	3d
 Aminatou Seyni	3Eī
 Aminatou Sow	3W
 Aminatta Forna	3W
-Aminatu Ibrahim	3EFj
+Aminatu Ibrahim	3EFjǪ
 Amina Tukhtaeva	3E
 Aminat Yusuf Jamal	3Eī
 Amin August	3EF
@@ -613,146 +631,148 @@ Amin Black	3EĪ
 Amin Bouazza	3E
 Amin Boudaghi	3E
 Amin Boudri	3EF
-Amin Cherni	3EF
-Amin Chiakha	3EF
+Amin Cherni	3EFǢǪ
+Amin Chiakha	3EFǪ
 Amin Cosic	3EF
-Amin Dabo	3CEF
+Amin Dabo	3CEFǬ
 Aminda Valls	3Eī
 amin dehghan	3E
 Amin Demnati	3p
 Aminder Dhaliwal	3Wd
 Amin Dora	3d
-Aminé	33Rm
-Amine Abbes	3EF
-Amine Aboulfath	3EF
-Amine Adli	2EF
+Aminé	33RmȌ
+Amine Abbes	3EFǪ
+Amine Aboulfath	3EFǪ
+Amine Adli	2EFǢǪǯ
 Amine Ahouda	3ET
-Amine Aissa El Bey	3EF
-Amine Aksas	3CEF
+Amine Aissa El Bey	3EFǪ
+Amine Aksas	3CEFǪ
 Amine Al Kilani	3EĬ
-Amine Amamou	3EF
-Amine Amgar	3EF
+Amine Amamou	3EFǪ
+Amine Amgar	3EFǪ
 Amine and Hamza	3m
-Amine Aouichaoui	3EF
-Amine Atouchi	3EF
+Amine Aouichaoui	3EFǪ
+Amine Atouchi	3EFǪ
 Amine Aygistova	3mĨ
-Amine Azri	3EF
+Amine Azri	3EFǪ
 Amine Bannour	3E
-Amine Bassi	3EF
+Amine Bassi	3EFǢǪ
 Amine Batanouni	3EK
-Amine Belaïd	3EF
+Amine Belaïd	3EFǪ
 Amine Belferar	3E
-Amine Benaddi	3EF
+Amine Benaddi	3EFǪǬ
 Amine Benchaib	3EF
 Amine Bendjelloul	3E
 Amine Bendriouich	3e
 Amine Benfriha	3EF
-Amine Ben Hmida|Mohamed Amine Ben Hmida	3EF
+Amine Ben Hmida|Mohamed Amine Ben Hmida	3EFǪ
 Amine Benramdane	3EK
 Amine Bermak	3c
 Amine Bessrour	3EV
 Amine Bouanani	3Eī
 Amine Bouhafa	3mĨ
 Amine Bouhijbha	3E
-Amine Boukamir	3EF
-Amine Boukhlouf	3EF
-Amine Boulahia	3EF
+Amine Boukamir	3EFǪ
+Amine Boukhlouf	3EFǪ
+Amine Boulahia	3EFǪ
 Amine Boumediene	3d
-Amine Boutrah	3EF
-Amine Chabane	3EF
-Amine Chermiti	3EF
-Amine Dahar	3CEF
-Amine Dinar	3EF
+Amine Boutrah	3EFǢ
+Amine Chabane	3EFǪ
+Amine Chermiti	3EFǪǮ
+Amine Dahar	3CEFǪ
+Amine Dinar	3EFǔǪ
 Amine Echiguer	3EP
-Amine Elaid Fezzani	3EF
-Amine El Amali	3EF
+Amine Elaid Fezzani	3EFǪ
+Amine El Amali	3EFǪ
 Amine El-Domyati	3EN
 Amine El Gotaibi	3s
-Amine El Kass	3EF
+Amine El Kass	3EFǪ
 Amine El Manaoui	3Eī
-Amine El Maswab	3EF
+Amine El Maswab	3EFǪ
 Amine El Ouaad	3EF
 Amine El Ouarti	3d
-Amine El Ouazzani	3EF
+Amine El Ouazzani	3EFǢǪ
 Amine Ennaji	3a
-Amine Ennali|Mohammed Amine Ennali	3EF
-Amine Et Taïbi	3EF
+Amine Ennali|Mohammed Amine Ennali	3EFǩ
+Amine Et Taïbi	3EFǪ
 Amine Farhane	3EF
-Amine Ghazoini	3EF
-Amine Gouiri	2EF
+Amine Ghazoini	3EFǤ
+Amine Gouiri	2EFǢǪǮ
 Amine Guennichi	3E
 Amine Gülse	3a
-Amine Haboubi	3EF
-Amine Hadj Saïd	3EF
+Amine Haboubi	3EFǪ
+Amine Hadj Saïd	3EFǪ
 Amine Harchaoui	3E
-Amine Harit	2EF
-Amine Hebri	3EF
-Amine Hemia	3EF
+Amine Harit	2EFǢǪǯ
+Amine Hebri	3EFǪ
+Amine Hemia	3EFǢ
 Amine Hiver	3EF
 Amineh Kazemzadeh	3p
 Amineh Mazrouie Arani	3a
-Amineh Qutb	3W
+Amineh Qutb	3Wǵ
 Amine Ibn El Boushaki|Amine Iben El Boushaki	3E
 Amin Eimanifar	3cy
-Amine Kamoun	3EF
-Amine Karam	3EF
+Amine Kamoun	3EFǪ
+Amine Karam	3EFǢ
 Amine Kasmi	3Eī
 Amine Khadiri	3Eī
 Amine Khammas	3EF
 Amine Kouame	3EN
 Amine Kourgheli	3EF
-Amine Ksassoua	3EF
+Amine Ksassoua	3EFǢǪ
 Amine Laâlou	3Eī
 Amine Lachhab	3EF
-Amine Lachkar	3EF
+Amine Lachkar	3EFǩ
 Amin El Dib	3r
-Amine Lecomte Addani|Amine Lecomte	3EFg
+Amine Lecomte Addani|Amine Lecomte	3EFgǬ
 Amin El-Esnawi	3EF
 Amin El-Harmazi	3E
 Amin Elhenidi	3a
 Amin-Elias Gröller	3EF
 Amine Limem	3a
-Amine Linganzi	3EF
+Amine Linganzi	3EFǢǪ
 Amin El Maalouf	3WcyĔě
 Amine Louani	3EF
 Amine Maghrebi	3EK
 Amine Mahroug	3EF
-Amine Megateli	3CEF
-Amine Messoussa	3EF
-Amine Mhadhebi	3EF
+AmineMaTue	3ǲ
+Amine Megateli	3CEFǪ
+Amine Messoussa	3EFǢǪ
+Amine Mhadhebi	3EFǪ
 Amine Miloudi	3E
 Amine Moukhles	3Eī
 Amine M'raihi	3m
-Amine Naïfi	3EF
-Amine Nakhlé	3W
+Amine Naïfi	3EFǢ
+Amine Nakhlé	3Wǵ
 Amine Noua	3EK
-Amine Ouahabi	3EF
-Amine Oudrhiri	3EF
-Amin Erbati	3EF
-Amine Rehmi	3EF
+Amine Ouahabi	3EFǪ
+Amine Oudrhiri	3EFǢǪ
+Amine Raghib	3ǲ
+Amin Erbati	3EFǪǭ
+Amine Rehmi	3EFǩ
 Amin Ergashev	3EM
 Amine Rzig	3EK
 Amine Sadiki	3EF
-Amine Salama	3EF
-Amine Sbaï	2EF
+Amine Salama	3EFǢǪ
+Amine Sbaï	2EFǢǪǯ
 Amin Esmaeilnezhad	3EV
 Amine Snoussi	3W
 Amine Souane	3EF
-Amine Takieddine|Amin Taqieddin	3W
-Amine Talal	3EF
-Amine Tighazoui|Amin Tighazoui	3EF
-Amine Tiza	3EF
-Amine Touahri	3EF
-Amine Zouhzouh	3EF
+Amine Takieddine|Amin Taqieddin	3Wǵ
+Amine Talal	3EFǪ
+Amine Tighazoui|Amin Tighazoui	3EFǢǪ
+Amine Tiza	3EFǪ
+Amine Touahri	3EFǪ
+Amine Zouhzouh	3EFǪ
 Amin Ezzat Elhagin	3W
 Amin Faghiri	3W
 Amīn Fāris Malḥas	3Wm
-Amin Farouk	3EF
+Amin Farouk	3EFǣ
 Amin Feres	3Om
 Aming	3am
 Amin Gazi	3a
 Amin Ghafari	3m
-Amin Ghaseminejad	3EF
+Amin Ghaseminejad	3EFǬ
 Amin Ghasemipour	3EU
 Amin Ghelichi	3Eī
 Amin Golestan	3Dm
@@ -765,13 +785,13 @@ Amin Hayai	3am
 Amin Homaei	3m
 Amin Hot	3EK
 Amin Howeidi	3W
-Ameinias|Aminias	3fm
+Ameinias|Aminias	3fmǻ
 Aminiasi Naituyaga	3E
 Aminiasi Saratibau	3EU
 Aminiasi Tuimaba	3E
 Amini Aza Mturi	3c
 Amin ibn Muhammad al-Jundi	3W
-Amini Cishugi	3Wa
+Amini Cishugi	3Waǲ
 Amin Idris	3W
 Amini Fonua	3EN
 Aminishiki Ryūji	3E
@@ -780,38 +800,38 @@ Amini Silatolu	3EĪ
 Amin Iskander	3W
 Amin İsmayılov	3c
 Ami Niv	3E
-Amin Jahan Alian	3EF
-Amin Jahan Kohan	3EF
-Aminjan Shokuhi	3W
+Amin Jahan Alian	3EFǬ
+Amin Jahan Kohan	3EFǬ
+Aminjan Shokuhi	3Wǵ
 Amin J. Barakat	3Ĕ
 Amin Jensen	3am
 Aminji bin Jalal	3W
 Amin Joseph	3a
 Amin Joyo	3W
-Amin Kamil	3W
+Amin Kamil	3Wǵ
 Amin Kavianinejad	3E
 Amin Kazemi	3E
 Amin Khader	3ıĲ
 Amin Khan	3Wa
-Amin Khatibi	3EF
+Amin Khatibi	3EFǬ
 Amīn Khayr Allāh	3W
 Amin Lakhani	3E
 Amin Maalouf	1Wě
 Amin Madani	3W
-Amin Manouchehri	3EF
+Amin Manouchehri	3EFǬ
 Amín Martínez	3m
 Amin Mashayekh	3EF
 Amin Mehraein	3EN
 Amin Mirzazadeh	3E
-Amin Motevaselzadeh	3EF
+Amin Motevaselzadeh	3EFǬ
 Amīn Mursī Qandīl	3W
-Amin Nabizada	3EF
+Amin Nabizada	3EFǥ
 Amin N. Al Ansi	3cy
-Amin Nasir	3CEF
+Amin Nasir	3CEFǬ
 Amin Nasri	3EX
-Amin Nazari	3EF
+Amin Nazari	3EFǬ
 Amin Nikfar	3Eī
-Amin Nouri	3EF
+Amin Nouri	3EFǪ
 Amin Novruzov	3d
 Aminohada	3W
 Aminollah Rashidi	3m
@@ -819,13 +839,15 @@ Aminollah Rezaei	3Wm
 A Minor Forest	3m
 Ami Norimatsu	3a
 Aminoss	3m
-Aminou Bouba	3EF
+Aminou Bouba	3EFǪ
+Aminov	3Ȅ
+Aminova	3Ȅ
 Aminov Mahmud Usmonovich	3c
 Amin Palangi	3d
-Amin Pilali	3EF
+Amin Pilali	3EFǬ
 Amin Pourali	3EF
 Amin Quliyev	3EU
-Amin Rahmani	3EF
+Amin Rahmani	3EFǬ
 Amin Ramadan	3ES
 Amin Ramazanov	3EF
 Amin Ruwayha	3W
@@ -834,14 +856,14 @@ Amin Saikal	3W
 Amin Salam	3ě
 Amin Saleh	3W
 Amin Salemi	3hm
-Amin-Salim Jarjora	3W
+Amin-Salim Jarjora	3Wǵ
 Amīn Sāmī	3Wě
 Amin Samy	3m
 Amin Sarr	3EF
 Amin Saryana	3EĬ
 Amin Seydiyev	3EF
 Amin Shahmiri	3cm
-Amin Shojaeian	3EF
+Amin Shojaeian	3EFǬ
 Amin Shokrollahi	3ct
 Amin Shumayyil	3W
 Amin Sidu	3W
@@ -850,53 +872,61 @@ Amin Stevens	3EK
 Amin Strougo	3cy
 Amin Suleiman al-Haddad	3W
 Amin Suri	3E
-Amin Syarifudin	3EFg
+Amin Syarifudin	3EFgǬ
 Amin Syla	3m
+Aminta	3Ȋ
 Amin Tabatabaei	3EX
 Aminta Buenaño	3W
-Amin Taghizadeh	3EF
+Amin Taghizadeh	3EFǬ
 Amin Taha	3r
 Aminta H. Breaux	3ě
 Amin Taheri	3E
 Amin Tali'a	3W
 Amin Tarokh	3a
+Amintas da Galácia|Amyntas of Galatia	3ǻ
+Amintas I da Macedônia|Amyntas I of Macedon	2ǻ
+Amintas II da Macedónia|Amyntas II of Macedon	2ǻ
+Amintas III da Macedónia|Amyntas III of Macedon	2ǻ
+Amintas IV da Macedónia|Amyntas IV of Macedon	2ǻ
 Aminta Thomas	3E
-Amintore Fanfani	2pě
+Amintore Fanfani	2pěǽ
 Amintore Galli	3m
-Amin Torkashvand	3EF
+Amin Torkashvand	3EFǬ
 Amin Tuyakov	3Eī
-Aminu Abdallah	3EF
+Aminu	3ǻ
+Aminu Abdallah	3EFǪ
 Aminu Ala	3m
 Aminu Baba Ari	3a
 Aminuddin Dagar	3m
 Aminuddin Ramly	3E
 Aminudin Mohd Zain	3E
-Aminu Kano	3W
+Aminu Kano	3Wǵ
 Aminul Haque	3a
 Aminul Hoque	3EFWg
 Aminul Islam	3E
 Aminul Islam Bulbul	3E
 Aminul Islam, Jr.	3E
 Aminul Islam Suruz	3EF
+Aminullah	3ȉ
 Aminullah Amin	3W
-Aminu Mohammed	2EFK
+Aminu Mohammed	2EFKǪ
 Aminu Osman	3EĬ
-Aminur Rahman	3EFW
+Aminur Rahman	3EFWǵ
 Aminur Rahman Sajib	3EF
 Aminur Rahman Sultan	3W
 Amin-ur-Rehman	3E
 Aminu Saira	3a
-Aminu Sani	3EF
+Aminu Sani	3EFǪ
 Aminu S Bono	3a
 Aminu Shariff	3a
 Aminu Timberlake	3EK
-Aminu Umar	2EF
+Aminu Umar	2EFǪǯ
 Aminux	33m
 Amin Vahdat	3c
 Amīn Wāṣif	3W
 Amin Yoma	3ad
 Amin Yop Christopher	3E
-Amin Younes	2EF
+Amin Younes	2EFǝǣ
 Amin Yousseff Ghurab|Amīn Yūsuf Ghurāb	3W
 Amin Yusefinezhad	3E
 Amin Zahir	3E
@@ -911,13 +941,14 @@ Ami Onuki	3amuħĨķ
 Ami Oreiller	3E
 Ami Ōse	3am
 Amiot	3s
-Ami Ōtaki	2EFj
+Ami Ōtaki	2EFjǬǮ
+Ami Ōtsuka	3Ǵ
 Ami Parekh	3E
 Ami Priyono	3ad
 Amir Haddad|Amir	2wĒı
-AMIRA	3m
+AMIRA	2mǿȌ
 Amira Aboushokka	3E
-Amira Abul Husn	3W
+Amira Abul Husn	3Wǵ
 Amira Adeeb	3a
 Amira Al Abbas	3W
 Amira Aleya Sghaier	3ě
@@ -929,31 +960,31 @@ Amir Abadi	3Dm
 Amira Badr	3a
 Amira Badr Mahmoud	3E
 Amir Abbas	3Ĕ
-Amir Abbas Ayenechi	3EF
+Amir Abbas Ayenechi	3EFǬ
 Amir-Abbas Fakhravar	3W
 Amir-Abbas Golab	3m
 Amir-Abbas Hoveida|Amir-Abbas Hoveyda	2W
 Amir Abbas Moradi Ganji	3E
 Amir Abbas Zare	3m
-Amir Abdel Hamid	3EFg
+Amir Abdel Hamid	3EFgǪ
 Amir Abdel Hussein	3a
 amir abdel majed	3m
 Amir Abdi	3E
 Amir Abdijanovic	3EF
-Amir Abdou	3CEF
+Amir Abdou	3CEFǢǪ
 Amir Abdrazakov	3d
 Amir Abdur-Rahim	3EK
-Amir Abedini	3EF
-Amir Abedzadeh|Amir Reza Abedzadeh	2EFg
-Amira Benaïssa	3EFTgj
+Amir Abedini	3EFǬ
+Amir Abedzadeh|Amir Reza Abedzadeh	2EFgǬ
+Amira Benaïssa	3EFTgjǢǪ
 Amira Ben Amor	3E
 Amira Ben Ayed	3E
 Amira Ben Chaabane	3E
 Amira Bennison	3ě
 Amir Abo-Shaeer	3c
 Amira Bouraoui	3Ĕ
-Amir Abrashi	2EF
-Amir Absalem	3EF
+Amir Abrashi	2EFǯ
+Amir Absalem	3EFǩǪ
 Amir Abulafia	3ĝ
 Amir Abu Nil	3EF
 Amira Casar	2a
@@ -963,12 +994,12 @@ Amira Chokairy	3E
 Amira Chun	3m
 Amira Cruzat	3a
 Amir Aczel	3ctě
-Amira Dahl	3EFj
+Amira Dahl	3EFjǣǬ
 Amiraddin Masud Nakhchivani	3r
-Amira de la Rosa	3W
+Amira de la Rosa	3Wǵ
 Amira Demirkiran	3a
 Amira Dotan	3ĝ
-Amir Aduyev|Amir Adouyev	3EF
+Amir Aduyev|Amir Adouyev	3EFǢ
 Ami Radunskaya	3clmt
 Amira Duynhouwer	3d
 Amira Edrahi	3EN
@@ -983,37 +1014,37 @@ Amir Agayev	3EF
 Amir Aghaei	3Wap
 Amira Ghazalla	3a
 Amira Ghenim	3W
-Amir Aguid	3EF
+Amir Aguid	3EFǪ
 Amira Hadara	3Eī
 Amira Hadra	3EK
 Amira Hagani	3W
 Amira Hajjo	3a
-Amirah Ali	3EFj
+Amirah Ali	3EFjǬ
 Amira Halilović	3E
-Amira Hanafi	3Wp
+Amira Hanafi	3Wpǵ
 Amira Hass	2W
-Amira Hess	3W
+Amira Hess	3Wǵ
 Amira Hilda Douaouda	3a
 Amira Hilmi Matar	3W
 Amirah Inglis	3W
 Amir Ahmadi Arian	3W
 Amir Ahmad Nasr	3W
 Amir Ahmed	3EF
-Amirah Vann	3a
+Amirah Vann	3aǷ
 Amira Irmatova	3E
 Amira Ismail	3a
-Amir Aissaoui	3EF
+Amir Aissaoui	3EFǤ
 Amira Jasmina Jensen	3a
 Amira Kandil	3E
 Amir Akbari	3EF
 Amira Khalifa	3a
 Amira Kheris	3E
 Amira Kouza	3EN
-Amir Akrout	3EF
+Amir Akrout	3EFǪ
 Amir Alagić	3CEF
-Amir Al-Ammari	3EF
+Amir Al-Ammari	3EFǬ
 Amir Albazi	3EM
-Amir Aldaraji	3EF
+Amir Aldaraji	3EFǬ
 Amir Alexander	3W
 Amir Alhammoud	3d
 Amir Ali	2Em
@@ -1021,14 +1052,14 @@ Amir Ali Ahmadi	3ct
 Amir Aliakbari	3EM
 Amir Ali Azarpira	3E
 Amirali Azimi	3m
-Amir Ali Chegini	3EF
+Amir Ali Chegini	3EFǬ
 Amirali Danaei	3a
 Amir Ali Ghahremani	3E
-Amirali Madadizadeh	3EF
+Amirali Madadizadeh	3EFǬ
 Amirali Nabavian	3Wa
 Amir Ali oglu Abdulazim	3r
-Amir Alipoor	3EF
-Amirali Sadeghi	3EF
+Amir Alipoor	3EFǬ
+Amirali Sadeghi	3EFǬ
 AmirAli Sardar Afkhami	3r
 Amir Aliyev	3c
 Amir Almuarri	3m
@@ -1076,12 +1107,12 @@ Amiran Gamkhrelidze	3cyĔ
 Amiran Geperidze	3E
 Amiran Gogitidze	3C
 Amiran Gogoladze	3EM
-Amir Angwe	3EF
+Amir Angwe	3EFǪ
 Amirani Adguladze	3EF
 Amira Nimer	3W
 Amiran Isiani	3p
 Amiran Kakhidze	3c
-Amiran Kaladze	3W
+Amiran Kaladze	3Wǵ
 Amiran Kardanov	3E
 Amiran Kartsivadze	3c
 Amiran Kvantrishvili	3W
@@ -1100,58 +1131,58 @@ Amiran Shkalim	3EF
 Amiran Skhiereli	3EK
 Amiran Takidze	3ct
 Amiran Totikashvili	3E
-Amira Nur al-Din	3W
+Amira Nur al-Din	3Wǵ
 Amira Othman	3am
-Amira Ould Braham	3EFj
+Amira Ould Braham	3EFjǢǪ
 Amira Polin	3a
 Amira Pyliotis	3m
-Amira Rafik	3a
+Amira Rafik	3aǴ
 Amir Aram	3m
 Amira Rezgui	3a
 Amir Ariely	3EF
-Amir Arison	2a
+Amir Arison	2aǶ
 Amir Arli	3EF
 Amira Rouibet	3E
-Amir Arsalan Motahari	3EF
+Amir Arsalan Motahari	3EFǬ
 Amira Sadi	3EV
 Amira Salem	3m
 Amira Sayed	3Eī
 Amira Sebbouh	3ES
 Amira Selim	3Om
-Amir Asgharnejad	3a
+Amir Asgharnejad	3aǳ
 Amira Spahić	3EFj
 Amir Ateş	3m
-Amiratou N'djambara	3EFj
+Amiratou N'djambara	3EFjǪ
 Amira Unplugged	3m
 Amir Avigdor	3CEF
-Amira Virgil	3į
+Amira Virgil	3įǲ
 Amira Willighagen	2m
-Amira Wirth	3a
+Amira Wirth	3aǲ
 Amir Azimi	3mĨ
 Amir Azizi	3d
-Amir Azmy	3EF
+Amir Azmy	3EFǪ
 Amir Azrafshan	3CEF
 Amir Bageria	3a
 Amir Bagheri	3EX
 Amir Bahjat	3W
 Amirbai Karnataki	3am
 Amir Baitukanov	3E
-Amir b. al-Zarib al-'Adwāni	3W
+Amir b. al-Zarib al-'Adwāni	3Wǻ
 Amir Banai	3a
 Amir Barghashi	3a
 Amir Bar-Lev	3d
 Amir Barnea	3ě
 Amir Bashir	3cy
-Amir Bashti	3EF
-Amir Batyrev	3EF
+Amir Bashti	3EFǬ
+Amir Batyrev	3EFǬ
 Amir Bazhev	3EF
 Amir Beg Armani	3ĝ
-Amirbek Bakaev	3EF
-Amirbek Juraboev	3EF
+Amirbek Bakaev	3EFǬ
+Amirbek Juraboev	3EFǬ
 Ämirbek Ospanbekov	3ě
-Amirbek Saidov	3EF
+Amirbek Saidov	3EFǬ
 Amir Belabid	3EF
-Amir Belaïli	3EF
+Amir Belaïli	3EFǪ
 Amir Bell	3EK
 Amir Ben Abdelmoumen	3a
 Amir Benayoun	3m
@@ -1162,10 +1193,10 @@ Amir Bilali	3EF
 Amir Bino	3EK
 Amir ibne Atufail|Amir bin Tufayl	3W
 Amir Biranvand	3cy
-Amir Blumenfeld	3Wa
+Amir Blumenfeld	3Waǳ
 Amir Boktor	3Wf
 Amir Borjian	3cy
-Amir Bouhamdi	3EF
+Amir Bouhamdi	3EFǪ
 Amir Bourouh	3E
 Amir Bradaric	3CEF
 Amir Brka	3W
@@ -1181,8 +1212,8 @@ Amir Cheshme Khosravi	3EF
 Amirchik	3m
 Amir Coffey	3EK
 Amir Dadon	3mķ
-Amir Daley	3EF
-Amir Damar Koku|Amir Damer	3EF
+Amir Daley	3EFǬ
+Amir Damar Koku|Amir Damer	3EFǪ
 Amir Daniel Abdul Majeed|Amir Daniel Bin Abdul Majeed	3E
 Amir Darvish	3a
 Amir Daus	3E
@@ -1198,9 +1229,9 @@ Amirdovlat of Amasia	3cĔ
 Amir Drori	3cě
 Amir Durgutović	3CEF
 Amir D-va	33m
-Amir Ebrahimzadeh	3EF
+Amir Ebrahimzadeh	3EFǬ
 Amir Edri	3EFg
-Amir Eftekhari	3EF
+Amir Eftekhari	3EFǬ
 Amir Eid	3Wamu
 Amire Kashaubayev	3am
 Amir Elahi	3E
@@ -1216,8 +1247,8 @@ Amir Esmailian	3m
 Ämire Sultanmuratow	3W
 Amir Ezion	3E
 Amir Faiz Amirul	3EX
-Amir Falahen	3EF
-Amir Fanan	3EFK
+Amir Falahen	3EFǣ
+Amir Fanan	3EFKǪ
 Amir Farid	3mĨ
 Amir-Farshid Rahimian	3m
 Amirfarzam Safari	3Eī
@@ -1235,38 +1266,38 @@ Amir Gedalia	3ě
 Amir George	3d
 Amir Ghaffarmanesh	3a
 Amir Ghafour	3EV
-Amir Ghalenoei	2CEF
+Amir Ghalenoei	2CEFǬǯ
 Amir Ghasemi Monjazi	3E
 Amir Ghaseminejad	3E
 Amir Ghavidel	3d
 Amir Gholizadeh	3EK
 Amir Ghomi	3E
-Amir Gilboa	3W
+Amir Gilboa	3Wǵ
 Amir Gola	3EF
 Amir Gorzalczany	3c
 Amir Gudarzi	3W
 Amir Gul	3EFg
 Amir-Guna Khan Qajar	3ĝ
-Amir Gurbani	3EF
+Amir Gurbani	3EFǬ
 Amir Gutfreund	3W
 Amir Gwirtzman	3m
-Amirgy Pineda	3EF
+Amirgy Pineda	3EFǬ
 Amir Hadad	3ET
-Amir Hadj Massaoued	3EF
-Amir Hadžiahmetović	2EFm
+Amir Hadj Massaoued	3EFǪ
+Amir Hadžiahmetović	2EFmǯ
 Amir Hajiyev	3p
 Amir Halaby	3EF
 Amir Hamed	3W
 Amir Hamidy	3cy
 Amir Hamudi Hasan al-Sadi	3ĝ
 Amir Hamza	3W
-Amir Hamzah	2W
+Amir Hamzah	2Wǵ
 Amir Hamzić	3EF
 Amir Harash	3W
 Amir Har-Gil	3d
 Amir Hasan	3m
 Amir Hasan Kiai Bondan	3W
-Amir Hashemi	3CEF
+Amir Hashemi	3CEFǩǬ
 Amir Haskel	3ě
 Amir Hassan Cheheltan	3W
 Amir Hassanpour	3cě
@@ -1282,82 +1313,82 @@ Amir Hosein Fardi	3WĴ
 Amirhosejn Hosejni	3E
 Amir-Hossein Ahmadian	3W
 Amirhossein Alipour Darbeid	3Eī
-Amir Hossein Amiri	3EF
+Amir Hossein Amiri	3EFǬ
 Amir Hossein Arman	3am
 Amir-Hossein Aryanpour	3Wfě
 Amirhossein Asgari	3d
-Amir Hossein Aslanian	3EF
+Amir Hossein Aslanian	3EFǬ
 Amir Hossein Azari	3EK
 Amirhossein Bagherpour	3EF
-Amirhossein Bahador	3EF
+Amirhossein Bahador	3EFǬ
 Amir Hossein Bastami	3E
-Amir hossein bayat	3EFg
+Amir hossein bayat	3EFgǬ
 Amir Hossein Ejlali	3E
 Amir Hossein Esfandiar	3EV
 Amirhossein Esmaeilzadeh	3EF
 Amir Hossein Etemadi	3W
 Amir Hossein Fadakar	3E
-Amirhossein Farhadi	3EF
-Amir Hossein Feshangchi	3EF
+Amirhossein Farhadi	3EFǬ
+Amir Hossein Feshangchi	3EFǬ
 Amir Hossein Firouzpour	3E
-Amirhossein Gholami	3EF
+Amirhossein Gholami	3EFǬ
 Amir Hossein Harandi	3cy
 Amirhossein Hodaei	3E
 Amir Hossein Hosseini	3E
-Amir Hossein Hosseinzadeh	2EF
+Amir Hossein Hosseinzadeh	2EFǬǯ
 Amir Hosseini	3EV
 Amir Hossein Jahanshahi	3W
 Amir Hossein Jamshidian	3EĬ
 Amirhossein Jeddi	3EF
 Amirhossein Kalhor	3E
-Amirhossein Kargar	3EF
-Amir Hossein Karimi	3EF
+Amirhossein Kargar	3EFǬ
+Amir Hossein Karimi	3EFǬ
 Amir Hossein Kavousi	3E
-Amirhossein Kermanshahi	3a
+Amirhossein Kermanshahi	3aǴ
 Amir Hossein Keyhani	3E
 Amirhossein Khanshahri	3a
 Amir Hossein Khodamoradi	3EF
 Amirhossein Maghsoudi	3E
-Amirhossein Mahmoodi	3EF
+Amirhossein Mahmoodi	3EFǬ
 Amirhossein Mahmoudi	3m
 AmirHossein Mahmoudpour	3ES
 Amir-Hossein Modarres	3Wam
 Amir Hossein Mohabat	3a
-Amir Hossein Mohammadi	3EF
+Amir Hossein Mohammadi	3EFǬ
 Amir Hossein Monazzami	3EV
 Amirhossein Mousazadeh	3EF
-Amir Hossein Nemati	3EF
+Amir Hossein Nemati	3EFǬ
 Amirhossein Pahlevani	3cy
-Amir Hossein Peiravani	3CEF
+Amir Hossein Peiravani	3CEFǬ
 Amirhossein Pourmohammad	3EF
 Amirhossein Qahraei	3ad
 Amir Hossein Rahbar	3E
-Amirhossein Reyvandi	3EF
+Amirhossein Reyvandi	3EFǬ
 Amir-Hossein Rostami	3a
 Amir-Hossein Sabeti	3W
-Amir Hossein Sadeghi	2EF
-Amirhossein Sadeghzadeh	3EFg
+Amir Hossein Sadeghi	2EFǬǭ
+Amirhossein Sadeghzadeh	3EFgǬ
 Amir Hossein Saghafi	3d
 Amirhossein Sahebkar	3cy
-Amirhossein Salehi	3EF
-Amirhossein Samdaliri	3EF
+Amirhossein Salehi	3EFǬ
+Amirhossein Samdaliri	3EFǬ
 Amir Hossein Sedigh|Amir Hossein Seddigh	3ad
-Amir Hossein Sedghi	3EF
+Amir Hossein Sedghi	3EFǬ
 Amirhossein Shaker	3E
 Amir-Hossein Sharifi	3a
 Amir Hossein Taghipour	3E
-Amirhossein Taheri Tanha	3EF
-Amir Hossein Tahuni	3EF
+Amirhossein Taheri Tanha	3EFǬ
+Amir Hossein Tahuni	3EFǬ
 Amir Hossein Tatari	3EK
 Amir Hossein Torabi	3W
 Amir Hossein Toukhteh	3EV
 Amirhossein Yahyazadeh	3EF
 Amirhossein Yazarloo	3EK
-Amir Hossein Yousefi	3EF
+Amir Hossein Yousefi	3EFǬ
 Amir Hossein Zare	2E
 Amir Hossein Zekrgoo	3fě
 Amir Hossen Khan	3Wc
-Amir Houshang Sharifi	3EF
+Amir Houshang Sharifi	3EFǬ
 Amirhoushang Zand	3a
 Amir Hoxha	3m
 Amir-Hushang Ghetei	3a
@@ -1366,17 +1397,17 @@ Amir Hussain Lone	3E
 Amir Hussin Hamsain	3EN
 Amiria Juanita Mahanna Denelle Marsh	3E
 Amiri and Rahiem Taylor	3m
-Amiri Baraka	2W
-Amir Ibragimov	3EF
-Amiri Kurdi	3EF
+Amiri Baraka	2Wǵǽ
+Amir Ibragimov	3EFǏǥ
+Amiri Kurdi	3EFǬ
 Amir Imam	3EU
 Amir I. M. Nour	3s
 Amir Ishemgulov	3cy
-Amir Ismaïl	3EF
+Amir Ismaïl	3EFǩ
 Amiri Sudi Andanenga	3W
 Amiris Veronese	3İ
 Amiri Yadav	3Eī
-Amirizwan Taj Tajuddin	3EF
+Amirizwan Taj Tajuddin	3EFǬ
 Amir Jadidi	3a
 Amir Jafari	2EFa
 Amir Jahari	3m
@@ -1385,19 +1416,20 @@ Amir Jangoo	3E
 Amir Jan Khalunder	3E
 Amir-Jan Sabori	3m
 Amir John Haddad	3mu
-Amirjon Safarov	3EF
+Amir Johnson	2ǡ
+Amirjon Safarov	3EFǬ
 Amir Jordan	3E
 Amir Joshaghani	3a
 Amir Kabehie	3Wm
 Amir Kafshdar Goharshady	3c
 Amir Kahrimanović	3EF
-Amir Kamal	3EF
+Amir Kamal	3EFǪ
 Ämir Kamalief	3W
 Amir Karakoulov|Amir Karakulov	3ad
-Amir Karaoui	3CEF
+Amir Karaoui	3CEFǢǪ
 Amir Karara	3a
 Amir Karbalaeizadeh	3a
-Amir Karič	2CEF
+Amir Karič	2CEFǭ
 Amir Kashiyev	3EF
 Amir Kassam	3c
 Amir Katz	3EKmĨ
@@ -1407,23 +1439,24 @@ Amir Kazic Leo	3m
 Amir Kertes	3m
 Amir Khadir	3Ĕ
 Amir Khalaila	3EF
-Amir Khalifeh-Asl	3CEF
+Amir Khalifeh-Asl	3CEFǬ
 Amir Khalil	3p
 Amir Khan	2Em
 Amirkhan Adaev	3E
 Amir Khan Amir Alam	3Ĕ
-Amirkhan Kamizovich Shomakhov	3WĴ
-Amir Khodamoradi	3EF
+Amirkhan Kamizovich Shomakhov	3WĴǵ
+Amirkhanov	3Ȅ
+Amir Khodamoradi	3EFǬ
 Amir Kholi	3E
 Amirkhon Sadikov	3E
 Amir Khoury	3a
-Amir Khusrau	1Wfm
+Amir Khusrau	1Wfmǵ
 Amir Kian Mohammadi	3EF
 Amir Kilani	3EĪ
 Amir K. Naji	3a
 Amir Kolahdozhagh	3EĬ
 Amir Krief	3a
-Amir Kror Suri	3W
+Amir Kror Suri	3Wǵ
 Amir Kumar	3E
 Amir Kurbanov	3Wa
 Amir Labaki	3wĲ
@@ -1434,18 +1467,18 @@ Amîr Lemti	3EF
 Amir Lev	3m
 Amir Levi	3ET
 Amir Lewin	3E
-Amir Lowery	3EF
+Amir Lowery	3EFǬ
 Amir Lugo-Rodriguez	3EV
 Ämir Mäcitef	3p
-Amir Maftah	3EF
+Amir Maftah	3EFǪ
 Amir Maghare	3am
 Amir Mahdi Hanifeh	3Eī
 Amir Mahdi Jule	3a
 Amirmahdi Mirzakhani	3E
 Amir Mahim	3W
 Amir Mahmodi	3a
-Amir Mahmud Anvar	3W
-Amir Mahrous	3EF
+Amir Mahmud Anvar	3Wǵ
+Amir Mahrous	3EFǤ
 Amir Mahyar Tafreshipour	3m
 Amir Maimuratov	3E
 Amir M. Akbari	3cy
@@ -1458,18 +1491,18 @@ Amir Maqbool	3cy
 Amir Masdi	3am
 Amir Mashhadi Abbas	3Wad
 Amir Mašić	3EF
-Amirmasoud Sarabadani	3EF
+Amirmasoud Sarabadani	3EFǬ
 Amir Mazandarani	3W
 Amir Mazitov	3p
-Amir Mazloum	3EF
-Amir Meenai	3W
+Amir Mazloum	3EFǬ
+Amir Meenai	3Wǵ
 Amir Mehdi	3E
-Amir Mehdi Janmaleki	3EF
+Amir Mehdi Janmaleki	3EFǬ
 Amir Mehdizadeh	3E
-Amir Memari	3EF
+Amir Memari	3EFǬ
 Ämir Miftaxof|Amir Miftakhov	3E
 Amir Mir	3W
-Amir Mirbozorgi	3EF
+Amir Mirbozorgi	3EFǬ
 Amir Mirza	3EF
 Amir Mitchell-Townes	3a
 Amir Moeini	3m
@@ -1478,20 +1511,20 @@ Amir Mohammad Bakhshi	3E
 Amir Mohammad Fattahpour	3E
 Amir Mohammad Ghasemizadeh	3ps
 Amir Mohammad Hosseini	3E
-Amir Mohammad Houshmand	3EF
+Amir Mohammad Houshmand	3EFǬ
 Amir Mohammadi	3Ect
 Amir Mohammad Jamshidi	3E
 Amirmohammad Mohkamkar	3EF
 Amir Mohammad Motaghian	3am
-Amir Mohammad Panahi	3EF
-Amir Mohammad Razzaghinia	3EF
+Amir Mohammad Panahi	3EFǬ
+Amir Mohammad Razzaghinia	3EFǬǯ
 Amirmohammad Samsami	3a
 Amir Mohammad Shahnavazi	3E
 Amir Mohammad Yazdani	3E
 Amir Mohammad Yousefi	3EF
 Amir Mohammad Zafardanesh	3E
 Amir Mohammad Zand	3a
-Amir Mohebi	3EF
+Amir Mohebi	3EFǬ
 Amir Moradi	3Eī
 Amir Motaffaf	3am
 Amir Muchtari|Amir Muchtary	3EK
@@ -1503,81 +1536,83 @@ Amir Mustafa Rusli|Amir Rusli	3EĬ
 Amir Naderi	3d
 Amir Nafis	3a
 Amir Nagayev	3Eī
-Amir Najm al-Din Hasan Sijzi	3W
+Amir Najm al-Din Hasan Sijzi	3Wǵ
 Amir Najm al-Din Mas'ud Gilani	3ĝ
 Amir Nasar A Din	3EF
 Amir Nasiri Yekta	3a
-Amir Nasr Azadani	3EF
+Amir Nasr Azadani	3EFǬ
 Amir Nassar	3EF
 Amir Natkho	3EF
 Amir Naveh	3p
 Amir Nesbitt	3EK
-Amir Noori	3EF
+Amir Noori	3EFǬ
 Amir Noroozi	3a
 Amir Nugmanov	3E
-Amir Nuri	3EFa
+Amir Nuri	3EFaǢ
 Amir Nussbaum	3CEF
 Amiro Amadou	3EF
 Amir Obe	3m
+Ami Rodriguez	3ǲ
 Amir Oghli	3Wm
 Ami Rolder	3a
 Amir Omarkhanov	3ET
-Amir Omrani	3EF
-Amir Or	3W
+Amir Omrani	3EFǪ
+Amir Or	3Wǵ
 Amir Oryan	3Wa
 Amir Osmančević	3W
 Amir Osmanović	3EF
 Amirouche Ighounem	3m
-Amirouche Lalili	3EF
+Amirouche Lalili	3EFǪ
+Amirov	3Ȅ
 Amir Papazi	3Eī
 Amir Pasaribu	3m
 Amir Payvar	3a
-Amir Pazevari	3W
+Amir Pazevari	3Wǵ
 Amir Perelman	3m
 Amir Perets	3EMU
 Amir Pinnix	3EĪ
-Amir Pnueli	2ct
+Amir Pnueli	2ctǽ
 Amir Pourkhalaji	3m
 Amir Pourkian	3d
-Amir Purazavi	3EF
+Amir Purazavi	3EFǬ
 Amir Qadermarzi	3cy
 Amir Qaroqulov	3c
-Amir Qazalbash	3W
+Amir Qazalbash	3Wǵ
 Amirqul Karim	3W
 Amir Qureshi	3EFg
-Amir Radi	3EF
+Amir Radi	3EFǬ
 Amir Rahimi	3E
 Amir Rahnamai	3ES
-Amir Raja Lawak	3a
+Amir Raja Lawak	3aǳ
 Amir Rassaei	3mĒ
-Amirreza Afsordeh	3EF
+Amirreza Afsordeh	3EFǬ
 Amir Reza Aliakbari	3E
 Amirreza Borzooei	3E
 Amir Reza Dehbozorgi	3E
 Amir-Reza Delavari	3a
-Amirreza Eslamtalab	3EF
-Amirreza Firouzbakht	3EF
+Amirreza Eslamtalab	3EFǬ
+Amirreza Firouzbakht	3EFǬ
 Amir Reza Khadem	3E
 Amir Reza Koohestani	3Wd
-Amir Reza Mahmoudabadi	3EF
+Amir Reza Mahmoudabadi	3EFǬ
 Amir Reza Masoumi	3E
 Amir Rezanejad	3E
 Amirreza Pour Agha Bala	3EX
 Amirreza Pourramezanali	3EX
-Amir Reza Rafiei	3EF
+Amir Reza Rafiei	3EFǬ
 Amirreza Ranjbaran	3a
 Amir Reza Sadeghian	3E
 Amir Reza Salari	3d
-Amirreza Sheikhirad	3EF
-Amir Richardson	2EF
+Amirreza Sheikhirad	3EFǬ
+Amir Richardson	2EFǢǪǬǯ
 Amir Ridhwan Mohd Ghazali	3cy
 Amir Ronen	3c
-Amir Roostaei	3EF
-Amir Rrahmani	2EF
+Amir Roostaei	3EFǬ
+Amir Rrahmani	2EFǝ
 Amirrudin B. Ahmad	3cy
 Amir Rustum|Amir Rustom	3EF
 Amir Ružnić	3EF
-Amir Saadati	3EF
+Amir Saadati	3EFǬ
 Amir Sadollah	3EMU
 Amir Ṣadr-al-Din Ebrāhim Amini Heravi	3ě
 Amir Sagharichi-Raha	3W
@@ -1587,24 +1622,24 @@ Salman A. Avestimehr|Amir Salman Avestimehr	3c
 Amir Samavati	3d
 Amir Sambodo	3Wa
 Amir Saoud	3EK
-Amir Sayoud	3EF
+Amir Sayoud	3EFǪ
 AmirSaysNothing	3m
 Amir Schelach	3EF
 Amir Sedighi	3EK
-Amir Segal	3Wě
+Amir Segal	3Wěǵ
 Amir Seyedbagher Rezaei	3EF
 Amir-Shahab Razavian	3d
 Amir Shaheen	3W
-Amir Shahim	3EF
-Amīr Shāhī Sabzavārī	3W
-Amir Shahreen Mubin	3EF
+Amir Shahim	3EFǬ
+Amīr Shāhī Sabzavārī	3WǵǼ
+Amir Shahreen Mubin	3EFǬ
 Amir Shaker|Ameer Shakir Aneed	3Eī
-Amir Shamsaei	3EF
-Amir Shapourzadeh	3EF
-Amir Sharafi	3EF
+Amir Shamsaei	3EFǬ
+Amir Shapourzadeh	3EFǣǬ
+Amir Sharafi	3EFǬ
 Amir Sharifi	3m
 Amir Sharon	3p
-Amir Shayesteh Tabar	3W
+Amir Shayesteh Tabar	3Wǵ
 Amir Shervan	3ad
 Amir Shpilman	3m
 Amir Shurush	3am
@@ -1617,7 +1652,7 @@ Amir Smajić	3m
 Amir Smith	3EK
 Amir Soltan-Ahmadi	3a
 Amir Sommer	3W
-Amir Soto	3EF
+Amir Soto	3EFǫ
 Amir Spahić	3EF
 Amir Sternfeld	3EN
 Amir Suljić	3EF
@@ -1628,9 +1663,9 @@ Amir Taaki	3cĞ
 Amir Tabari	3mu
 Amir Tafa	3EF
 Amir Taghi	3e
-Amir Taher	3EF
+Amir Taher	3EFǬ
 Amir Taheri	3W
-Amir Tahmouresi	3EF
+Amir Tahmouresi	3EFǬ
 Amir Taj al-Sir	3W
 Amir Tajik	3m
 Amir Talai	2a
@@ -1640,16 +1675,16 @@ Amir Tavakkolian	3E
 Amir Tavassol	3d
 Amir Tavassoli	3m
 Amir Tebenikhin	3mĨ
-Amir Teima	3Wm
-Amir Teljigović	3EF
+Amir Teima	3Wmǵ
+Amir Teljigović	3EFǬ
 Amir Tessler	3a
-Amirteu|Amyrtaeus	2ę
+Amirteu|Amyrtaeus	2ęǻ
 Amir Teymuri	3m
 Amirtha Balan	3cy
 Amirtha Kidambi	3mĀ
 Amir Timur Portrab	3m
 Amir Tizi-Oualou	3EV
-Amir Tizrou	3EF
+Amir Tizrou	3EFǬ
 Amir Turgeman	3CEF
 Ami Rubinger	3W
 Amiruddin Ali Hanafiah	3W
@@ -1662,25 +1697,25 @@ Amirul Azahan Aznan	3EF
 Amirul Azwan bin Mohd. Ghazali	3m
 Amiruldin Asraf	3EF
 Amirul Faqeem	3a
-Amirul Haikal	3EF
+Amirul Haikal	3EFǬ
 Amirul Hakeem Kasim	3EF
 Amirul Hakim	3a
-Amirul Hamer	3EF
+Amirul Hamer	3EFǬ
 Amirul Hamizan Ibrahim	3E
-Amirul Hisyam Awang Kechik	3EF
+Amirul Hisyam Awang Kechik	3EFǬ
 Amirul Islam	2EFa
 Amir Ullah Khan	3ě
-Amirul Mukminin	3EF
+Amirul Mukminin	3EFǬ
 Amir Unachyov	3EF
 Amiru Shimada	3E
-Amiru Tsuji	3EF
+Amiru Tsuji	3EFǬ
 Amirvala Madanchi	3ET
 Amir Valle	3W
-Amir Vaziri	3EF
+Amir Vaziri	3EFǬ
 Amir Velić	3EF
 Amir Vuk	3r
 Amir Wagih	3E
-Amir Waithe	3EF
+Amir Waithe	3EFǫ
 Amir Weintraub	3ET
 Amir White	3EF
 Amir Wilson	3a
@@ -1693,7 +1728,7 @@ Amir Yaron	3ě
 Amir Yavari	3EU
 Amir Yeruham	3m
 Amir Yussof	3m
-Amir Yusuf Pohan	3EF
+Amir Yusuf Pohan	3EFǬ
 Amir Zafar	3E
 Amir Zaibi	3EX
 Amir Zaidan	3W
@@ -1701,9 +1736,10 @@ Amir Zakirov	3E
 Amir Zalani	3EF
 Amir Zargari	3EĬ
 Amir Zeyada	3EU
-Amir Zikri Pauzi	3EF
-Amir Zoleykani	3EF
+Amir Zikri Pauzi	3EFǬ
+Amir Zoleykani	3EFǬ
 Amir Zuckerman	3W
+Amisaduca|Ammi-Saduqa	2ǻ
 Ami Saito	3Eaī
 Ami Sakaguchi	3m
 Ami Sakahara	3EĮ
@@ -1716,7 +1752,7 @@ Ami Satō	3a
 Ami Sawaya	3E
 Ami S Bhatt	3cy
 Ami Šehić	3E
-Amisha Basnet	3a
+Amisha Basnet	3aǴ
 Amisha Carter	3EK
 Ami Shafran	3ĝ
 Ami Shamir	3W
@@ -1733,15 +1769,15 @@ Amish Sidhu	3E
 Amish Tripathi	3W
 Amisi Abdalah Jay-Six	3m
 Ami Smolartchik	3a
-Ami Sohrei	3E
+Ami Sohrei	3Eǰ
 Amisoli Patasoni	3E
 Ami Sow|Amy Sow	3p
-Amissah Assan	3EF
-Amissi Tambwe	3EF
+Amissah Assan	3EFǪ
+Amissi Tambwe	3EFǪ
 Amistades Peligrosas	3m
-Ami Sugita	2EFj
+Ami Sugita	2EFjǬǯ
 Ami Suzuki	2DWamĒ
-A Mít	3EF
+A Mít	3EFǬ
 Amita Berthier	3E
 Amitabha Chattopadhyay	3c
 Amitabha Chowdhury	3W
@@ -1758,7 +1794,7 @@ Amitabh Chakraborty	3d
 Amitabh Joshi	3cy
 Amitabh Madia	3Wp
 Amitabh Mattoo	3W
-Amitabh Mitra	3W
+Amitabh Mitra	3Wǵ
 Amitabh Reza Chowdhury	3ad
 Amitabh Varshney	3c
 Amita Bose	3W
@@ -1779,7 +1815,7 @@ Amitai Regev	3ct
 Amitai Yaish Ben-Ozilio	3a
 Ami Takahashi	3EV
 Amita Kanekar	3W
-Ami Takeuchi	3EFj
+Ami Takeuchi	3EFjǬ
 Amita Khopkar	3a
 Amita Kuttner	3c
 Amit Ali	3E
@@ -1787,8 +1823,10 @@ Amita Malik	3W
 Ami Tanaka	3W
 Amita Nangia	3a
 Ami Tanimoto	3m
+Amitanru I|Ammittamru I	3ǻ
+Amitanru II|Ammistamrou II	3ǻ
 Amita Pandeya	3cly
-Amita Pathak	3a
+Amita Pathak	3aǴ
 Amita Ramanujan	3clt
 Amita Rao	3a
 Amit Arieli	3m
@@ -1820,7 +1858,7 @@ Amit Behl	3a
 Amit Beilin	3EFgj
 Amit Ben David	3EK
 Amit Ben Shushan	3EF
-Amit Bhadana	3a
+Amit Bhadana	3aǲ
 Amit Bhaduri	3ě
 Amit Bhandari	3E
 Amit Bhargav	3a
@@ -1836,7 +1874,7 @@ Amit Chakma	3W
 Amit Chakrabarti	3c
 Amit Chatterjee	3mu
 Amit Chaudhary	3E
-Amit Chaudhuri	3Wm
+Amit Chaudhuri	3Wmǵ
 Amit Cohen	3EFgj
 Amit Dani	3E
 Amit Daniely	3c
@@ -1877,6 +1915,8 @@ Amit Hedvat	3E
 Amit Hore	3E
 Amith Sarma	3E
 Amit Inbar	3ET
+Amitis|Amytis	3ǻ
+Amitis da Média|Amytis of Media	2ǻ
 Amit Itzcar	3ad
 Amit Ivry	3EN
 Amit Izak	3E
@@ -1905,12 +1945,13 @@ Amit Listvand	3m
 Amit Lodha	3W
 Amit Loven	3EN
 Amit Luthra	3Eĭ
-Amit Majmudar	3W
+Amit Machtinger	3Ǵ
+Amit Majmudar	3Wǵ
 Amit Majumder	3E
 Amit Markus	3a
 Amit Masurkar	3d
 Amit Matalon	3r
-Amit Mehra	3a
+Amit Mehra	3aǴ
 Amit Meir	3EF
 Amit Mishra	2Em
 Amit Mistry	3a
@@ -1922,7 +1963,7 @@ Amit Naor	3ET
 Amit offir	3W
 Amito Haarhuis	3cy
 Amit Ohana	3EF
-Amitoj	3W
+Amitoj	3Wǵ
 Ammtoje Mann|Amitoj Maan	3ad
 Tokito Ami|Ami Tokitō	3am
 Ami Tōma	3a
@@ -1963,7 +2004,7 @@ Amit Sana	3m
 Amit Sebastian Paul	3m
 Amit Segal	3W
 Amit Shah	3a
-Amit Sharma	3Ed
+Amit Sharma	3Edǲ
 Amit Sheoran	3E
 Amit Sheth	3c
 Amit Shriki	3E
@@ -1979,7 +2020,7 @@ Amit Sinha	3E
 Amit Sood	3W
 Amit Suman	3E
 Amit Suss	3EK
-Amittai ben Shephatiah	3W
+Amittai ben Shephatiah	3Wǵ
 Amit Tamir	3EK
 Amit Tandon	3am
 Amit Tiwari	3a
@@ -2000,8 +2041,9 @@ Amity Shlaes	3W
 Amit Zenati	3EF
 Amitzur Ilan	3Wě
 Amitzur Shapira	3Eī
-Ami Uemoto	3EFj
+Ami Uemoto	3EFjǬ
 Ami Varjotie	3m
+Ami Vashi	3Ǵ
 Ami Vatury	3ě
 Amivi Homawoo	3ps
 Ami Vitale	3d
@@ -2012,10 +2054,10 @@ Ami Warning	3mu
 Ami Weinberg	3a
 Amiyabala Patnaik	3W
 Amiya Bhushan Majumdar	3W
-Amiya Chakravarty	3Wdm
+Amiya Chakravarty	3Wdmǵ
 Amiya Charan Banerjee	3ct
 Amiya Dasgupta	3m
-Amiya Deb	3EF
+Amiya Deb	3EFǬ
 Amiyah Scott	3a
 Amiya Kumar Bagchi	3Wě
 Amiya Kumar Bandyopadhyay	3W
@@ -2025,7 +2067,9 @@ Amiya Kumar Mazumdar	3W
 Amiya Lee	3a
 Ami Yamamoto	3Eī
 Ami Yamashiro	3EV
-Ami Yamazaki	3a
+Ami Yamato	3ǲ
+Ami Yamazaki	3aǴ
+Ami Yanagi	3Ǵ
 Amiya Prosad Sen	3ě
 Amiya Pujari	3c
 Amiyar Abedi	3W
@@ -2034,6 +2078,7 @@ Amiya Ranjan Patnaik	3d
 Amiya Sen	3E
 Amiya Tagore	3m
 Ami Yerewolo	3m
+Ami Yokota	3Ǵ
 Ami Yokouchi	3a
 Ami Yoshida	3m
 Ami Yuasa	3E

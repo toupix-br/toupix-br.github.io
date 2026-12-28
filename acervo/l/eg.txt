@@ -34,8 +34,8 @@ Egense	3N
 Eger	3cer
 Egerberk	3Bk
 Eğerci	3acƃ
-HMS Egeria|Egeria	3N
 USS LST-136|USS Egeria|LST-136|Egeria	3N
+HMS Egeria|Egeria	3N
 Egerkingen	3ceĚ
 Eger minaret	2BT
 Egernsund Bridge|Egernsund	3Bo
@@ -43,8 +43,8 @@ Egernsund Church|Egernsund	3g
 Egersund Church|Egersund	3Bg
 Egersund	3ceŤ
 Egerszalók	3ceĻ
-Egerton University|Egerton	3U
 Mount Egerton|Egerton	3m
+Egerton University|Egerton	3U
 Castelo de Egeskov|Egeskov Castle|Egeskov	2Bku
 Egestorf	3ceĤ
 Ege University	3U
@@ -77,8 +77,8 @@ Egger-Alm-See	3L
 Eggerhaus	3u
 Eggermühlen	3ceĤ
 Eggern	3ceĊ
-Eggers Island|Eggers	3i
 Lake Eggers|Eggers	3L
+Eggers Island|Eggers	3i
 Eggersdorf	3ceĤ
 Eggersdorf bei Graz	3ceĊ
 Eggersriet	3ceĚ
@@ -134,16 +134,16 @@ Castelo de Eğirdir|Eğirdir Castle|Eğirdir	3Bk
 Eğirdir	3acƃ
 Egizia	3N
 Églantine	3N
-Eglantine Vierzon	3Ot
+Eglantine Vierzon	3Otǀ
 Égletons	3ceĮ
 Eglets	3r
 Eglin Air Force Base	3cnƇƖ
 Egling	3ceĤ
-Eglinton Island|Eglinton	2i
-Eglinton River|Eglinton	3r
 HMS Eglinton|Eglinton	3N
 Castelo Eglinton|Eglinton Castle|Eglinton	3Bk
 Mount Eglinton|Eglinton	3m
+Eglinton Island|Eglinton	2i
+Eglinton River|Eglinton	3r
 Eglinton	3ceċİ
 Eglinton Tournament Bridge|Eglinton Tournament	3o
 Eglin Village	3cnƇƖ
@@ -919,8 +919,8 @@ Church of Saint-Léon-de-Westmount|Église Saint-Léon de Westmount	3g
 Église Saint-Leu-Saint-Gilles de Paris	3Bg
 Église Saint-Livier de Metz	3g
 Église Saint-Lizier de Saint-Lézer	3g
-Église Saint-Louis	3Bg
 Igreja de São Luís de Vincennes|Église Saint-Louis|São Luís de Vincennes	3g
+Église Saint-Louis	3Bg
 Église Saint-Louis de Bouillante	3g
 Église Saint-Louis de Boulogne-sur-Mer	3g
 église Saint-Louis de Brest	3g
@@ -1363,10 +1363,10 @@ Egmating	3ceĤ
 Egmond aan Zee	3ceţ
 Egmond-Binnen	3ceţ
 Monte Egmont|Taranaki Maunga|Egmont	2mv
-Egmont National Park|Egmont	2BP
 Ilhas Egmont|Egmont Islands|Egmont	3i
 Palácio d'Egmont|Egmont Palace|d'Egmont|Egmont	3Bk
 HMS Egmont|Egmont	3N
+Egmont National Park|Egmont	2BP
 Egmontkamer	3Bu
 Egmont Manga & Anime	3M
 Egna	3ceł
@@ -1400,8 +1400,8 @@ Egremont Castle|Egremont	3Bk
 Egremont	3ceİ
 Égrenne	3r
 Egress Peak|Egress	3m
-HMS Egret|Egret	3N
 USS Egret|Egret	3N
+HMS Egret|Egret	3N
 Égreville	3ceĮ
 Egri FC|Egri	3Ot
 Egrinka	3r

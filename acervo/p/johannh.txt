@@ -41,7 +41,7 @@ Johann Hazod	3p
 Johann Hecker	3c
 Johann Hedwig|Johannes Hedwig	2cyĔ
 Johann Heel	3p
-Johann Heermann	3Wm
+Johann Heermann	3Wmǵ
 Johann von Heilmann|Johann Heilmann	3Wĝ
 Johann Heinrich Abicht	3f
 Johann Heinrich Acker	3Wě
@@ -117,7 +117,7 @@ Johann Heinrich Friedrich Schlotheuber	3cy
 Johann Heinrich Friedrich Schütz|Heinrich Friedrich Schütz	3m
 Johann Heinrich Fritsch	3c
 Johann Heinrich Frommann	3ft
-Johann Heinrich Füssli|Henry Fuseli	2W
+Johann Heinrich Füssli|Henry Fuseli	2Wǵ
 Hans Heinrich Füssli|Johann Heinrich Füssli	3Wě
 Johann Heinrich Gelzer	3ě
 Johann Heinrich Gengenbach	3r
@@ -153,7 +153,7 @@ Johann Heinrich Hörmann	3m
 Johann Heinrich Hose	3ps
 Johann Heinrich Hottinger	3Ĕ
 Johann Heinrich, II Tischbein|Johann Heinrich Tischbein	3p
-Johann Heinrich Jacob Amberg	3a
+Johann Heinrich Jacob Amberg	3aǳ
 Johann Heinrich Jacob Brendgen	3W
 Johann Heinrich Jacobi	3p
 Johann Heinrich Jacob Müller|Johann Heinrich Jakob Müller	3ct
@@ -205,7 +205,7 @@ Johann Heinrich Meibom	3Ĕě
 Johann Heinrich Meissner	3s
 Johann Heinrich Meister	3W
 Johann Heinrich Menken	3p
-Johann Heinrich Merck	3Wc
+Johann Heinrich Merck	3Wcǵ
 Heinrich Meyer|Johann Heinrich Meyer|Heinrich Karl Ernst Martin Meyer	1WpĔ
 Johann Heinrich Meyer	1p
 Johann Heinrich Meynier	3W
@@ -250,7 +250,7 @@ Johann Heinrich Schlegel	3Wě
 Johann Heinrich Schlösser	3r
 Johann Heinrich Schmedding	3Wcr
 Johann Heinrich Schmelzer	2hm
-Heinrich Schmidt|Johann Heinrich Schmidt|Henrik Schmidt	1EFOWacfhmprsy
+Heinrich Schmidt|Johann Heinrich Schmidt|Henrik Schmidt	1EFOWacfhmprsyǣ
 Johann Heinrich Schmidt	1p
 Johann Heinrich Schönfeld	3p
 Johann Heinrich Schramm	3p
@@ -298,7 +298,7 @@ Johann Heinrich von Hurter	3p
 Johann Heinrich von Kelchen	3Ĕ
 Johann Heinrich von Mädler	2ct
 Johann Heinrich von Thünen	2ě
-Johann Heinrich Voss	2W
+Johann Heinrich Voss	2Wǵ
 Johann Heinrich Wachenfeld	3p
 Johann Heinrich Walch	3hm
 Johann Heinrich Waser	3Wctě
@@ -381,7 +381,7 @@ Johann Hinna	3W
 Johann Hinnemann	3E
 Johann Hinrich Böhme	3r
 Johann Hinrich Claussen	3W
-Johann Hinrich Fehrs	3W
+Johann Hinrich Fehrs	3Wǵ
 Johann Hinrich Pratje	3ě
 Johann Hinrich Rudolph Cario	3m
 Johann Hinrich Thomsen	3W
@@ -397,7 +397,7 @@ Johann Hofbauer	3Wcy
 Johann Hofer	3E
 Johann Hoffer	3E
 Johann Hoffmann	2EFKOamrĔ
-Johann Hofstätter	3CEF
+Johann Hofstätter	3CEFǣ
 Johann Högelmüller	3p
 Johann Högl	3s
 Johann Hohe	3p
@@ -413,7 +413,7 @@ Johann Holtz	3p
 Johann Holzapfel	3r
 Johann Holzer	3mĨ
 Johann Evangelist Hölzl|Johann Hölzl	3p
-Johann Hommel	3ct
+Johann Hommel	3ctǼ
 Johann Hönig	3ct
 Johann Höpfner	3W
 Johann Hoppe	3WĔ
@@ -424,7 +424,7 @@ Johannes Hornschuch|Johann Hornschuch	3f
 Johann Horrak	3p
 Johann Horthemels	3Wf
 Johann Hortzschansky	3Wě
-Johann Horvath	2EF
+Johann Horvath	2EFǮ
 Johann Horzalka	3mĨ
 Johann Houschka	3E
 Johann Howald	3W

@@ -45,8 +45,8 @@ Standkopf	3m
 Standlake	3ceİ
 Standon	3ceİ
 St-André	3g
-St Andrew's Church|St Andrew's|St. Andrew's|St. Andreas	1Bg
 Igreja de Santo André|St. Andreas Church|Santo André|St. Andreas	1Bg
+St Andrew's Church|St Andrew's|St. Andrew's|St. Andreas	1Bg
 St. Andreas	2g
 St. Andreaskerk in Kwintsheul	3g
 St.-Andreas-Kirche	3g
@@ -62,11 +62,11 @@ St Andrew House	3AT
 St. Andrew Lions FC|St. Andrew Lions	3t
 St. Andrew Memorial Church|St. Andrew Memorial	3Bg
 Universidade de St Andrews|University of St Andrews|St Andrews	1U
+Castelo de St. Andrews|St Andrews Castle|St. Andrews	3Bk
 St Andrew's Stadium|St Andrew's	2E
 Catedral de St Andrews|St Andrews Cathedral, Saint Andrews|St Andrews	2Bg
 St Andrew's Cathedral|St Andrew's|St. Andrew's	1Bg
 St. Andrews F.C.|St. Andrews|St Andrews	2Otā
-Castelo de St. Andrews|St Andrews Castle|St. Andrews	3Bk
 St. Andrew's Castle|St. Andrew's|St Andrew's	2Bk
 St. Andrews University|St. Andrews	3U
 St. Andrews Lake|St. Andrews	3L
@@ -221,14 +221,14 @@ Stan’kava	3ceĕ
 Stanke Dimitrov house	3Bu
 Staňkov	3ceģ
 Stankovci	3ceĹ
+Isla Stanley|Stanley	3i
 Catedral de Stanley|Christ Church Cathedral|Stanley|Christ Church	3Bg
 Stanley Peak|Stanley	3m
 Stanley River|Stanley	3r
 Mount Stanley|Stanley	3m
 Stanley Island|Stanley	3i
 Stanley Bridge|Stanley	3Bo
-Isla Stanley|Stanley	3i
-Stanley F.C.|Stanley	3ā
+Stanley F.C.|Stanley	3āǁ
 Stanley	2enİƇƦƴƶ
 Stanley & Audrey Burton Gallery	3u
 Mount Stanley Baldwin|Stanley Baldwin	3m
@@ -259,8 +259,8 @@ St. Anne Chapel, Inagoj	3g
 St. Anne, Famagusta	3g
 St. Anne Melkite Catholic Cathedral|St. Anne Melkite Catholic	3g
 Igreja de St. Anne, Rock Ferry|St Anne's Church, Rock Ferry|St. Anne, Rock Ferry	3g
-St. Anne's Church|St. Anne's|St Anne's	1Bg
 Sankt-Annen-Museum|St. Anne's Museum|St. Anne's	3Bu
+St. Anne's Church|St. Anne's|St Anne's	1Bg
 St. Anne's Anglican Church|St. Anne's Anglican	3Bg
 St Anne's Cathedral, Belfast	2Bg
 St. Anne's Cathedral, Ocaña	3Bg

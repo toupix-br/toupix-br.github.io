@@ -54,7 +54,7 @@ Unteres Tor	2T
 Untere Wildgrubenspitze	3m
 Unterfalkenstein	3k
 Unterfladnitz	3ceĊ
-FC Unterföhring|Unterföhring	3Ot
+FC Unterföhring|Unterföhring	3Otǀ
 Unterföhring	3ceĤ
 Unterfrauenhaid	3ceĊ
 Unterführung Lauchstädter Straße	3o
@@ -98,8 +98,8 @@ Untersberg-Arena	3E
 Unterschleißheim	3ceĤ
 Unterschleißheimer See	3L
 Unterschneidheim	3ceĤ
-Untersee	2L
 Lake Untersee|Untersee	3L
+Untersee	2L
 SM UA|Unterseeboot UA	3N
 Unterseen	3ceĚ
 Untersiebenbrunn	3ceĊ

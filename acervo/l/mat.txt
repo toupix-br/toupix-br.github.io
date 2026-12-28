@@ -45,9 +45,9 @@ Matagarup Bridge|Matagarup	3Bo
 Matagbak	3acŪ
 Mataghisi Jrambar	3L
 Matagi Island|Matagi	3i
-Matagorda Island|Matagorda	3i
 USS Matagorda|Matagorda	3N
 USCGC Matagorda|Matagorda	3N
+Matagorda Island|Matagorda	3i
 Mata Grande	3c
 Mata Gujri University|Mata Gujri	3U
 Mataguži	3ce
@@ -119,18 +119,18 @@ Matango	3acļ
 Matangpayang	3acļ
 Matang Tubig	3BC
 Matang Urue Pa Dok	3m
-Rio Matanikau|Matanikau River|Matanikau	3r
 USS Matanikau|Matanikau	3N
+Rio Matanikau|Matanikau River|Matanikau	3r
 Monte Matanna|Matanna	3m
 Lake Matano|Matano	2L
 Matanog	3acŪ
 Matanukulaelae	3i
-Matanuska River|Matanuska	2r
 MV Matanuska|Matanuska	3N
+Matanuska River|Matanuska	2r
 Rio Matanza-Riachuelo|Matanza River|Matanza-Riachuelo|Matanza	2r
 Matanza	3csğ
-FC Matanzas|Matanzas	3t
 USS Matanzas|Matanzas	3N
+FC Matanzas|Matanzas	3t
 Matanzas	2ĦŜ
 Matanzas Pass Bridge|Matanzas Pass	3o
 Mata Obscura	3cnŜ
@@ -185,13 +185,13 @@ Mataundh	3acĿ
 Mataura River|Mataura|Mataurá	3Rr
 Mataura Island|Mataura	3i
 Mata Utu Cathedral|Mata Utu	3Bg
-Matavai	3c
+Matavai	3cǀ
 Mount Matavanu|Matavanu	3m
 Mataviejas	3r
 Matawan	3cnƇƨ
 Matawan Creek	3r
-Matawin River|Matawin	3r
 Lac Matawin|Matawin	3L
+Matawin River|Matawin	3r
 Maţāy	3acfŋ
 Mataya	3acŪ
 Matayaya	3cĦ
@@ -295,14 +295,14 @@ Matheson Island|Matheson	3i
 Matheson Museum|Matheson	3u
 Matheson House	3Bu
 Mount Mathew|Mathew	3m
-Lake Mathews|Mathews	3L
 USS Mathews|Mathews	3N
+Lake Mathews|Mathews	3L
 Mathews Bridge|Mathews	3Bo
 Mathews	3cnƇƟƴ
 Mathews Tuya	3m
 Mathi	3ceł
-Mathias River|Mathias	3r
 Mount Mathias|Mathias	3m
+Mathias River|Mathias	3r
 Mathiasberg	3m
 Mathias-Stinnes-Stadion	3E
 Mathidhoo	3i
@@ -520,8 +520,8 @@ Igreja do Salvador de Matskhvarishi|Matskhvarishi church of the Savior|Salvador 
 USS Matsonia|Matsonia	3N
 Matson Waikiki	3N
 Matsqui Island|Matsqui	3i
-Ilhas Matsu|Matsu Islands|Matsu	1i
 Japanese destroyer Matsu|Matsu	3N
+Ilhas Matsu|Matsu Islands|Matsu	1i
 Matsu Island|Matsu	3i
 Matsubara	3acń
 Matsubase	3acń
@@ -598,8 +598,8 @@ Matsuzumi-chō Overpass	3o
 Matsya 6000	3N
 Matta	3r
 Mattaangassut Island|Mattaangassut	3i
-Mattabesset River|Mattabesset	3r
 USS Mattabesset|Mattabesset	3N
+Mattabesset River|Mattabesset	3r
 Mattagami River|Mattagami	3r
 Mattaldi	3csĉ
 Lake Mattamuskeet|Mattamuskeet	3L
@@ -608,8 +608,8 @@ Mattancherry Bridge|Mattancherry	3Bo
 Mattanur	3acĿ
 Mattapoisett	3cnƇƠ
 Mattapoisett Center	3cnƇƠ
-Rio Mattaponi|Mattaponi River|Mattaponi	3r
 USS Mattaponi|Mattaponi	3N
+Rio Mattaponi|Mattaponi River|Mattaponi	3r
 Mattarello	3ceł
 Mattatuck Museum|Mattatuck	3u
 Mattawa River|Mattawa	3r
@@ -687,8 +687,8 @@ Matukutūreia / McLaughlins Mountain|Matukutūreia / McLaughlins	3m
 Matukutūruru	3m
 Matulji	3ceĹ
 Matum-Takhamtamya	3r
-Matunga	3i
 SS Matunga|Matunga	3N
+Matunga	3i
 Matungao	3acŪ
 Matupiri River|Matupiri	3R
 Matur	3acļ

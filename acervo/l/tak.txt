@@ -1,6 +1,6 @@
 Tak	3acſ
-Lake Taka|Taka	3L
 Mount Taka|Taka	3m
+Lake Taka|Taka	3L
 Taka	3i
 Takāb	3acŁ
 Taka Bone Rate National Park|Taka Bone Rate	2BP
@@ -72,8 +72,8 @@ Takano River|Takano	3r
 Mount Takanosu|Takanosu	3m
 Takanosu	3acń
 Takano-tume-mine	3m
-Monte Takao|Mount Takao|Takao	2m
 Takao|Japanese cruiser Takao	2N
+Monte Takao|Mount Takao|Takao	2m
 Takao Castle|Takao	3k
 Takao 599 Museum|Takao 599	3u
 Takaoka Castle|Takaoka	3Bk
@@ -107,8 +107,8 @@ Takasago	3Nacń
 Takasago Bridge|Takasago	3o
 Takasago Maru	3N
 Takasagosuwa Bridge|Takasagosuwa	3o
-Takasaki Castle|Takasaki	3Bk
 Mount Takasaki|Takasaki	3mv
+Takasaki Castle|Takasaki	3Bk
 Takasaki City Hall	3ABT
 Takasaki City University of Economics	3U
 Takasaki Museum of Art	3Bu
@@ -130,8 +130,8 @@ Takato Bridge|Takato	3o
 Takatoku Toys	3M
 Takatō-machi History Museum|Takatō-machi History	3u
 Takato Museum of Arts	3u
-Takatori Castle|Takatori	3Bk
 Mount Takatori|Takatori	3m
+Takatori Castle|Takatori	3Bk
 Takatori Catholic Church|Takatori Catholic	3g
 Takatsu River|Takatsu	3r
 Takatsudo Bridge|Takatsudo	3o
@@ -250,7 +250,7 @@ Taksabay	3r
 Taksiarhes Rum Kilisesi, Balat	3g
 Taksim Stadium|Taksim	3E
 Taksimo	3ceŲ
-Taksim SK	3t
+Taksim SK	3tǁ
 Taksim Surp Harutyun Church|Taksim Surp Harutyun	3Bg
 Taksin Bridge|Taksin	3Bo
 Taksin Maharat National Park|Taksin Maharat	3BP

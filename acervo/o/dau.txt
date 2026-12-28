@@ -3,11 +3,11 @@ Dau al set	3J
 Daubigny's Garden	2q
 Daud	2fvāċ
 DAU. Degeneration	3ftđ
-Daughter	2fĄ
+Dcera|Daughter	3fƈ
+Daughter	2fĄż
 The Daughter	1flĄďđ
-Dcera|Daughter	3f
 Sia dai 2|Daughter 2	3fā
-Daughter Angele	3f
+Daughter Angele	3fƇ
 Madre Solo hay Dos|Daughter from Another Mother	3NSr
 Daughter from Danang	3fă
 Daughter-in-Law	2Sfrĕ
@@ -31,7 +31,7 @@ A Daughter of Dixie	3f
 The Daughter of Doctor Moreau	3lĚ
 Daughter of Don Q	3f
 A Filha de Drácula|The Daughter of Dracula	3fĂ
-The Daughter of Dr. Jekyll	3ft
+The Daughter of Dr. Jekyll	3ftƇ
 Daughter of Earth	3l
 A Daughter of Earth	3f
 Daughter of Eden	3f
@@ -48,18 +48,18 @@ La figlia di Lady Chatterley|The daughter of Lady Chatterley	3ā
 A Daughter of Liberty	3f
 A Daughter of Love	3f
 Daughter of Lupin	3l
-A Daughter of Luxury	3fĊ
-The Daughter of MacGregor	3f
+A Daughter of Luxury	3fĊƇ
+The Daughter of MacGregor	3fƇ
 Daughter of Maryland	3f
 The Daughter of Mehemed	3f
 Figlia mia|Daughter of Mine	3fĄ
 Daughter of Mine	3f
 Daughter of Rage	3f
 Daughter of Regals	3lę
-The Daughter of Rosie O'Grady	3fĊ
+The Daughter of Rosie O'Grady	3fĊƇ
 The daughter of Saint Mark	3o
-Daughter of Serpents	3gj
-Daughter of Shanghai	3fl
+Daughter of Serpents	3gjƌ
+Daughter of Shanghai	3flƇ
 Daughter Of Sheena	3l
 Daughter of Silence	3lě
 Daughter of Sindbad	3f
@@ -73,19 +73,19 @@ The Daughter of the Brigadier	3f
 A Daughter of the City	3f
 A Daughter of the Congo	3f
 Daughter of the Deep	3l
-Daughter of the Dragon	3f
+Daughter of the Dragon	3fƇ
 Daughter of the Drow	3ę
 Daughter of the East	3f
 Daughter of the Empire	3lę
 A Filha da Floresta|Daughter of the Forest	3lę
-A Daughter of the Gods	2f
+A Daughter of the Gods	2fƇ
 The Daughter of the Green Pirate	3f
 The Daughter of the Hills	3f
 Daughter of the Jungle	2fĀĊ
 Daughter of the King of Angels	3ĄĊ
 Daughter of the Lake	3fĄ
 A Daughter of the Law	3f
-Daughter of the Lioness	3ę
+Daughter of the Lioness	3ęƍ
 The Daughter of the Moon	3f
 Daughter of the Moon Goddess	3l
 Daughter of the Mountains	3Slr
@@ -93,9 +93,9 @@ Daughter of the Nile	3fĀ
 A Daughter of the Old South	3f
 Daughter of the Party	3f
 Daughter of the Peaks	3f
-A Daughter of the Poor	3f
-Daughter of the Regiment	2fĊ
+A Daughter of the Poor	3fƇ
 The Daughter of the Regiment|La hija del regimiento|Kasarmin tytär	2fĊ
+Daughter of the Regiment	2fĊ
 The Daughter of the Revolution	3o
 The Daughter of the Samurai	3f
 A Daughter of the Samurai	3l
@@ -108,12 +108,13 @@ Daughter of the Tong	3f
 Daughter of the West	3fč
 A Daughter of the West	3f
 Daughter of the Wilds	3f
-A Daughter of the Wolf	3f
+A Daughter of the Wolf	3fƇ
 Daughter of the Wolf	3fĄ
 A Daughter of Two Worlds	3f
 A Daughter of Uncle Sam	3f
+Daughter of Venice	3ƍ
 The Daughter Pays	3f
-Daughters	2fĄ
+Daughters	2fĄƁ
 A Daughter's a Daughter	2l
 Daughter's Back	3Sr
 Daughters Courageous	3f
@@ -165,7 +166,7 @@ The Daughters of Yalta	3l
 Filhas de Yemanjá|Daughters of Yemanjá	3bfā
 A Daughter's Revenge	3Ą
 A Daughter's Tale PANKH	3fĄ
-Daughters Who Pay	3f
+Daughters Who Pay	3fƇ
 Filhas, Esposas e uma Mãe|Daughters, Wives and a Mother	3f
 Dâu hào môn	3Sr
 Dau Huduni Methai	3fĄ
@@ -178,7 +179,7 @@ Dauna. Lo que lleva el río|Gone with the River	3fĄ
 DAU. Natasha	3f
 Daun di Atas Bantal	3fā
 Dauntaun Hiirōzu|Hope and Pain	3fĀā
-Dauntless	2gjklvąĚĜĠ
+Dauntless	2gjklvąĚĜĠƉƊ
 Da uomo a uomo|Death Rides a Horse	2f
 The Dauphin Charles-Orlant	3q
 The Dauphin Henri. 1536-1537	3q

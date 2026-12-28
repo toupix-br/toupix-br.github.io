@@ -4,10 +4,10 @@ Moodie Island|Moodie	3i
 Moodiesburn	3ceİ
 Moodna Viaduct	3Bo
 Moodus	3cnƇƕ
+USS Moody|Moody	3N
 Moody Island|Moody	3i
 Moody Church|Moody	3Bg
 Moody Peak|Moody	3m
-USS Moody|Moody	3N
 Mount Moody|Moody	3m
 Moody	3cnƇƐƲ
 Moody Bible Institute	2U
@@ -65,9 +65,9 @@ Moonlight	3N
 Moonlight II	3N
 Moon Pie	3M
 Moonrise	3N
+USS Moonstone|Moonstone	3N
 Moonstone	3M
 HMS Moonstone|Moonstone	3N
-USS Moonstone|Moonstone	3N
 Arquipélago Moonsund|West Estonian archipelago|Moonsund	2i
 Moonta Bay	3cċ
 Moor Island|Moor	3i
@@ -78,10 +78,10 @@ Moorbach	3r
 Moorberg	3m
 Moorburger Berg	3m
 Moorcroft	3cnƇ
+USS Moore|Moore	3N
 Moore River|Moore	3r
 Moore Peak|Moore	3m
 Lake Moore|Moore	3L
-USS Moore|Moore	3N
 Moore Island|Moore	3i
 Mount Moore|Moore	3m
 Moore	3cnƇ
@@ -140,17 +140,17 @@ Moosburg	3ceĊĤ
 Moosburg Effretikon	3Bk
 Moosch	3ceĮ
 Moosdorf	3ceĊ
+USS Moose|Moose	3N
 Moose River|Moose	2r
 Moose Lake|Moose	2LcnĖƇƣ
 Moose Mountain|Moose	2m
 Moose Falls|Moose	3C
-USS Moose|Moose	3N
 HMCS Moose|Moose	3N
 Mooseckhöhe	3m
 Moose Factory Island|Moose Factory	3i
 Moose Factory	3cnĖ
-Moosehead Lake|Moosehead	2L
 USS Moosehead|Moosehead	3N
+Moosehead Lake|Moosehead	2L
 Moose Hill	3m
 HMCS Moose Jaw|Moose Jaw	3N
 Moose Jaw	3cnĖ

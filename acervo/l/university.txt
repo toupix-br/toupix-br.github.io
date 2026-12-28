@@ -686,8 +686,8 @@ Universidade de Lieja|University of Liège|Lieja	2U
 University of Liepāja	2U
 University of Life Sciences in Lublin	3U
 University of Life Sciences in Poznań	3U
-Universidad de Lille|University of Lille	2U
 Université Lille Nord de France|University of Lille	2U
+Universidad de Lille|University of Lille	2U
 Universidade de Lima|University of Lima|Lima	2U
 University of Limerick	2U
 Universidade de Limoges|University of Limoges|Limoges	3U
@@ -1158,8 +1158,8 @@ University of St. Joseph's College	3U
 University of St. La Salle	3U
 University of St. Martin	3U
 University of St. Michael's College	3U
-Universidade de Estrasburgo|University of Strasbourg|Estrasburgo	1U
 University of Strasbourg|Université de Strasbourg	3U
+Universidade de Estrasburgo|University of Strasbourg|Estrasburgo	1U
 University of Strathclyde	2U
 University of St. Thomas	3U
 Universidade de Estugarda|University of Stuttgart|Estugarda	2U
@@ -1316,9 +1316,9 @@ University of Toledo	2U
 University of Toliara	3U
 Universidade de Tolima|University of Tolima|Tolima	3U
 Universidade de Toulon|University of Toulon|Toulon	3U
+University of Toulouse|Université de Toulouse	3U
 Université Fédérale Toulouse Midi-Pyrénées|University of Toulouse	2U
 Universidade de Toulouse|University of Toulouse|Toulouse	2U
-University of Toulouse|Université de Toulouse	3U
 Universidade de Toyama|University of Toyama|Toyama	3U
 University of Transkei	3U
 University of Transport Technology	3U

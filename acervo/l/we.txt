@@ -23,9 +23,9 @@ Weather Station	3ceł
 Weathervane Seafood Restaurants	3M
 Weatogue	3cnƇƕ
 WEAU Television Tower	3T
-River Weaver|Weaver	3r
-Mount Weaver|Weaver	3m
 USS Weaver|Weaver	3N
+Mount Weaver|Weaver	3m
+River Weaver|Weaver	3r
 Weaver	3cnƇƐ
 Weaver Hall Museum and Workhouse	3u
 Weaverham	3ceİ
@@ -39,10 +39,10 @@ Weaverville	3cnƇƓƦ
 Weaving Museum Braunsdorf	3u
 HMS Weazel|Weazel	3N
 WEBA	3M
-Webb Island|Webb	3i
-Pico Webb|Webb Peak|Webb	3m
-Webb Peak|Webb	3m
 Mount Webb|Webb	3m
+Pico Webb|Webb Peak|Webb	3m
+Webb Island|Webb	3i
+Webb Peak|Webb	3m
 Webb Lake|Webb	3L
 Webb Bridge|Webb	3o
 Webb	3cnƇƐ
@@ -63,11 +63,11 @@ Weber River	3r
 Webers Peaks	3m
 Weber Stake Relief Society Building	3Bu
 Weber State University|Weber State	2U
-Web F.C.	3Ot
+Web F.C.	3Otǀ
 Webmuseum Oederan	3u
-Webster University|Webster	3U
 Mount Webster|Webster	3m
 Lake Webster|Webster	3L
+Webster University|Webster	3U
 Webster	2cnƇƠƫƲ
 Webster Avenue Bridge|Webster Avenue	3o
 Webster City	3cnƇƙ
@@ -94,11 +94,11 @@ Weda	3acļ
 Wed Alnkil	3acŴ
 Wedarijaksa	3acļ
 Weddelbrook	3ceĤ
-Weddell Island|Weddell	2i
 Mount Weddell|Weddell	3m
+Weddell Island|Weddell	2i
 Wedderborg	3Bk
-Castelo Wedderburn|Wedderburn Castle|Wedderburn	3Bk
 USS Wedderburn|Wedderburn	3N
+Castelo Wedderburn|Wedderburn Castle|Wedderburn	3Bk
 Wedder Holm	3i
 Weddersleben	3ceĤ
 Palácio do Casamento|Wedding Palace|Wedding	3Bg
@@ -112,12 +112,12 @@ Weddin Mountains National Park|Weddin Mountains	3BP
 Weddle Bridge|Weddle	3o
 Wedel	3ceĤ
 Wedeler Au	3r
-Wedeler TSV	3Ot
+Wedeler TSV	3Otǀ
 Mount Wedel-Jarlsberg|Wedel-Jarlsberg	3m
 Wedemeyer Rocks	3m
+The Wedge	3m
 Wedge Mountain|Wedge	3m
 Wedge Island|Wedge	2i
-The Wedge	3m
 Wedge Peak|Wedge	3m
 Wedge River|Wedge	3r
 Wedgefield	3cnƇƖư
@@ -153,8 +153,8 @@ Wee Jasper Bridge over Goodradigbee River|Wee Jasper Bridge over Goodradigbee	3o
 Weekday	3M
 Weeki Wachee Gardens	3cnƇƖ
 weekly markets in Munich	3M
-Weeks Falls|Weeks	3BC
 Mount Weeks|Weeks	3m
+Weeks Falls|Weeks	3BC
 Weeks 533	3N
 Weeks Stack	3i
 Weeksville Heritage Center	3Bu
@@ -202,7 +202,7 @@ Wefaq Sabratha	3t
 Wefensleben	3ceĤ
 Weferlingen	3ceĤ
 Wegberg	3ceĤ
-FC Wegberg-Beeck|Wegberg-Beeck	3Ot
+FC Wegberg-Beeck|Wegberg-Beeck	3Otǀ
 Wegeleben	3ceĤ
 Wegelnburg	3Bk
 Wegemuseum Wusterhausen|Wegemuseum Wusterhausen/Dosse	3u
@@ -434,12 +434,12 @@ Weiser	3cnƇƚ
 Weishi Chengguanzhen	3acĞ
 Weiskirchen	3ceĤ
 Weismain	3cerĤ
-SC Weismain-Obermain|Weismain-Obermain	3Ot
+SC Weismain-Obermain|Weismain-Obermain	3Otǀ
 Weisman Art Museum|Weisman Art	3Bu
 Weis Markets	3M
-Weiß	3r
-Mount Weiss|Weiss	3m
 USS Weiss|Weiss	3N
+Mount Weiss|Weiss	3m
+Weiß	3r
 Weißach	2cerĊĤ
 Weißache	3r
 Weißandt-Gölzau	3ceĤ
@@ -479,7 +479,7 @@ Weißenohe	3ceĤ
 Weißensberg	3ceĤ
 Weissensee	2LceĤ
 Weißensee Academy of Art Berlin	3U
-Weißenseer FC|Weißenseer	3Ot
+Weißenseer FC|Weißenseer	3Otǀ
 Weißenstadt	3ceĤ
 Palácio de Weissenstein|Schloss Weißenstein|Weissenstein	2Bku
 Weissenstein	3m
@@ -589,8 +589,8 @@ Welchman Hall	3c
 Welch Peaks	3m
 Welch's	3M
 Welcia Yakkyoku	3M
-Welcome Mountain|Welcome	3m
 USS Welcome|Welcome	3N
+Welcome Mountain|Welcome	3m
 Welcome	3cnƇƦư
 Welcome Beach	3cnĖ
 Weld River|Weld	3r
@@ -612,8 +612,8 @@ Welisara	3ac
 Welkenraedt	3ceď
 Welkom	2cf
 Wełkyj Werch	3m
-Well Castle|Well	3Bk
 The Well	3AT
+Well Castle|Well	3Bk
 Well museum|Well	3u
 Well	3ceţ
 Wellachköpfe	3m
@@ -644,9 +644,9 @@ Wellerlooi	3ceţ
 USS Welles|Welles	3N
 Wellesbourne	3ceİ
 Wellesbourne Mountford	3ceİ
+HMS Wellesley|Wellesley	3N
 Wellesley Island|Wellesley	3i
 Wellesley Lake|Wellesley	3L
-HMS Wellesley|Wellesley	3N
 Wellesley	3cnĖƇ
 Wellesley College	2U
 Welle von Bern	3o
@@ -661,14 +661,14 @@ Wellingborough	3ceİ
 Wellingborough Town F.C.|Wellingborough Town	3Otā
 Wellingborough Whitworth F.C.|Wellingborough Whitworth	3Ot
 Wellings Landsbymuseum	3Bu
+Mount Wellington|Wellington	3m
 Monte Wellington|Kunanyi / Mount Wellington|Wellington	2m
 Museum of Wellington City & Sea|Wellington Museum|Wellington	3Bu
-Parque Nacional Wellington|Wellington National Park|Wellington	3BP
-Mount Wellington|Wellington	3m
-Wellington River|Wellington	3r
-HMS Wellington|Wellington	3BNu
-Wellington Museum|Wellington	3Bu
 Lake Wellington|Wellington	3L
+HMS Wellington|Wellington	3BNu
+Parque Nacional Wellington|Wellington National Park|Wellington	3BP
+Wellington River|Wellington	3r
+Wellington Museum|Wellington	3Bu
 Wellington F.C.|Wellington	3Ot
 Wellington Church|Wellington	3g
 Wellington A.F.C.|Wellington	3Ot
@@ -690,9 +690,9 @@ Wellman Nunatak	3m
 Wellow	3ceİ
 Well Pharmacy	3M
 Well Pump House	3u
-Catedral de Wells|Wells Cathedral|Wells	2B
 Mount Wells|Wells	3m
 Lake Wells|Wells	3L
+Catedral de Wells|Wells Cathedral|Wells	2B
 Wells Peak|Wells	3m
 Wells	2enİƇƣƪ
 Wells and Mendip Museum|Wells and Mendip	3u
@@ -778,9 +778,9 @@ Castelo de Wemyss|Wemyss Castle|Wemyss	3Bk
 Wemyss Bay	3ceİ
 Wenamu River|Wenamu	3r
 Wenamu Tepuy|Venamo Tepuy	3m
-Wenatchee River|Wenatchee	3r
 Lake Wenatchee|Wenatchee	3L
 MV Wenatchee|Wenatchee	3N
+Wenatchee River|Wenatchee	3r
 Wenatchee	3cnƇ
 Wenbi	3acĞ
 Wenbishan	3m
@@ -827,8 +827,8 @@ Wendron	3ceİ
 Wendsee	3L
 Wendtorf	3ceĤ
 Wenduine	3ceď
-Wendy Peak|Wendy	3m
 USS Wendy|Wendy	3N
+Wendy Peak|Wendy	3m
 Wendy's Milk Bar	3M
 Castelo de Wenecja|Wenecji Castle|Wenecja|Wenecji	3Bk
 Wenfeng	3acĞ
@@ -874,11 +874,11 @@ Wensu	3acĞ
 River Wensum|Wensum	3r
 Wentai Pagoda	3BT
 Wentorf bei Hamburg	3ceĤ
+HMCS Wentworth|Wentworth	3N
 Wentworth Castle|Wentworth	3Bu
 Wentworth River|Wentworth	3r
 Wentworth Falls|Wentworth	3BC
 Wentworth	2NcenċİƇƦ
-HMCS Wentworth|Wentworth	3N
 Wentworth Institute of Technology	3U
 Wentzville	3cnƇ
 Wenvoe Castle|Wenvoe	3k
@@ -899,8 +899,8 @@ Wenzelschloss|Lauf Castle|Lauf	3Bk
 Wenzenbach	3ceĤ
 Wenzendorf	3ceĤ
 Wenzhong Bridge|Wenzhong	3o
-Universidade de Wenzhou|Wenzhou University|Wenzhou	3U
 Chinese frigate Wenzhou|Wenzhou	3N
+Universidade de Wenzhou|Wenzhou University|Wenzhou	3U
 Wenzhou Museum|Wenzhou	3Bu
 Wenzhou Catholic Cathedral|Wenzhou Catholic	3Bg
 Wenzhou-Kean University|Wenzhou-Kean	3U
@@ -930,7 +930,8 @@ Werdenberg Castle|Werdenberg	3Bk
 Lago de Werdenberg|Werdenbergersee|Werdenberg	3L
 Werdenfels Castle|Werdenfels	3Bk
 Werder	3ceĤ
-Werder Hannover	3Ot
+Werderaner FC Viktoria 1920	3ǀ
+Werder Hannover	3Otǀ
 Werdinsel	3i
 Werdohl	3ceĤ
 Were Īlu	3cfĬ
@@ -1032,8 +1033,8 @@ Wesenberg	3ceĤ
 Wesendorf	3ceĤ
 Wesenitz	2r
 Rio Weser|Weser	1r
-Weser	3N
 SS Weser|Weser	3N
+Weser	3N
 Weser Bridge Vlotho	3o
 Weserbrücke	3o
 Weserbrücke Eisbergen	3o
@@ -1080,10 +1081,10 @@ USS Wesson|Wesson	3N
 Wesson	3cnƇƥ
 Wesson cooking oil	3M
 Lac Wessonneau|Wessonneau	3L
-West Island|West	1c
-Lago do Oeste|West Lake|Oeste|West	1L
-West Lake|West	1LcnĖƇƟƲ
 Mount West|West	3m
+Lago do Oeste|West Lake|Oeste|West	1L
+West Island|West	1c
+West Lake|West	1LcnĖƇƟƲ
 West River|West	3r
 West Mountain|West	3cmnƇƳ
 West Peak|West	3m
@@ -1254,15 +1255,15 @@ West Elk Peak|West Elk	3m
 West Elkridge	3cnƇ
 Westella & Willerby F.C.|Westella & Willerby	3Ot
 West Elmira	3cnƇƫ
-West End Stadium|TQL Stadium|West End	2E
 River Westend|Westend	3r
+West End Stadium|TQL Stadium|West End	2E
 West End AFC|West End	3t
 West End F.C.|West End	2Otā
 West End Bridge|West End	3o
 West End	2cenİƇƫ
-SC Westend 1901|Westend 1901	3Ot
+SC Westend 1901|Westend 1901	3Otǀ
 West End-Cobb Town	3cnƇƐ
-Westende Hamborn	3Ot
+Westende Hamborn	3Otǀ
 WestendGate	3ABT
 West End Hose Company Number 3	3u
 Westendorf	2ceĊĤ
@@ -1318,8 +1319,8 @@ Western Australian Rail Transport Museum|Western Australian Rail Transport	3Bu
 Western Australia state soccer team	3t
 Western Avenue Bridge|Western Avenue	3o
 Western Baraniy	3mv
-MV Western Belle|Western Belle	3N
 USS Western Belle|Western Belle	3N
+MV Western Belle|Western Belle	3N
 Western Berezina|Biarezina	2r
 Western Brook Pond	3L
 Rio Bug Ocidental|Western Bug|Bug Ocidental	1r
@@ -1391,8 +1392,8 @@ Western Sydney Wanderers FC Youth	3t
 Western Technical College	3U
 Western Texas College	3U
 Western Tigers FC|Western Tigers	3t
-Western Union	3N
 WD United|Western Union FC|Western Union	3Ot
+Western Union	3N
 Western Union Telegraph Building	3ABT
 Western United FC|Western United	2t
 Western United Football Club|Western United F.C.|Western United	3t
@@ -1424,9 +1425,9 @@ West Fairview	3cnƇƯ
 SS Westfalen|Westfalen	3N
 Westfalen	3N
 Westfalen Culinarium	3u
-Westfalia Herne|SC Westfalia Herne	3Ot
+Westfalia Herne|SC Westfalia Herne	3Otǀ
 Westfalia-Museum	3u
-Westfalia Rhynern	3Ot
+Westfalia Rhynern	3Otǀ
 Westfälisches Feuerwehrmuseum	3u
 Westfälisches Römermuseum Haltern	3u
 Westfälisches Schulmuseum	3u
@@ -1434,9 +1435,9 @@ West Falls Church	3cnƇ
 West Falmouth	3cnƇƠ
 West Fargo	3cnƇ
 West Ferriday	3cnƇƟ
+USS Westfield|Westfield	3N
 Westfield River|Westfield	3r
 Westfield F.C.|Westfield	3Otā
-USS Westfield|Westfield	3N
 Westfield	2cenİƇƫƯƶ
 Westfield Center	3cnƇƬ
 Westfield College	3U
@@ -1613,11 +1614,11 @@ West Mifflin	3cnƇ
 West Milford	3cnƇ
 West Milton	3cnƇƬ
 West Milwaukee	3cnƇƶ
-Ponte de Westminster|Westminster Bridge|Westminster	1o
-Catedral de Westminster|Westminster Cathedral|Westminster	1Bg
 Universidade de Westminster|University of Westminster|Westminster	2U
 Mount Westminster|Westminster	3m
+Ponte de Westminster|Westminster Bridge|Westminster	1o
 HMS Westminster|Westminster	3N
+Catedral de Westminster|Westminster Cathedral|Westminster	1Bg
 Westminster	2ƇƠư
 Westminster Abbey Museum|Westminster Abbey	3Bu
 Westminster Abbey	3U
@@ -1665,8 +1666,8 @@ West of Fifty Lower Falls|West of Fifty Lower	3BC
 West of Fifty Upper Cascade	3BC
 West Ogwell Church|West Ogwell	3g
 Mount Weston|Weston	3m
-Weston Island|Weston	3i
 HMS Weston|Weston	3N
+Weston Island|Weston	3i
 Weston	1cenuİƇƠƤƨƬ
 Weston Museum|Weston	3u
 Westonaria	3cf
@@ -1714,8 +1715,8 @@ West Plains	3cnƇƤ
 West Pleasant View	3cnƇƔ
 West Plum Bush Creek Bridge|West Plum Bush Creek	3o
 SS West Pocasset|West Pocasset	3N
-Westpoint Island|Westpoint	2i
 The Westpoint	3ABT
+Westpoint Island|Westpoint	2i
 West Point	1NcnƇƗƥƧƫƳƴ
 West Point Cadet Chapel	3g
 Westpoint Tower	3ABT
@@ -1732,8 +1733,8 @@ West Puente Valley	3cnƇƓ
 West Pyramid	3i
 Westquarter	3ceİ
 West Rainton	3ceİ
-HMAS Westralia|Westralia	3N
 SS Westralia|Westralia	3N
+HMAS Westralia|Westralia	3N
 West Rancho Dominguez	3cnƇƓ
 West Rapti River|West Rapti	2r
 Westray	2i
@@ -1819,8 +1820,8 @@ USS West View|West View	3N
 Westview	3cnƇƖƯ
 Westville	2BcnuƇƛƜƨƭ
 West Vinemount Falls|West Vinemount	3BC
-West Virginia University|West Virginia	2U
 USS West Virginia|West Virginia	2N
+West Virginia University|West Virginia	2U
 West Virginia Chaos	3t
 West Virginia Independence Hall	3u
 West Virginia State University|West Virginia State	3U
@@ -1829,7 +1830,7 @@ West Virginia University at Parkersburg	3U
 West Virginia University College of Law	3U
 West Visayas State University|West Visayas State	3U
 Westvoorn	3i
-Westwacht Aachen	3Ot
+Westwacht Aachen	3Otǀ
 West Wales Museum of Childhood	3u
 West Walker River|West Walker	3r
 West Wallabi Island|West Wallabi	3i
@@ -1864,8 +1865,8 @@ West Wyomissing	3cnƇƯ
 West Yangon Technological University|West Yangon Technological	3U
 West Yarmouth	3cnƇƠ
 West Yellowstone	3cnƇ
-West York Island|West York	3i
 HMCS West York|West York	3N
+West York Island|West York	3i
 West York	3cnƇƯ
 West Yunnan University|West Yunnan	3U
 Centro Universitário Estadual da Zona Oeste|West Zone State University|West Zone State	3U
@@ -1947,8 +1948,8 @@ Weweantic	3cnƇƠ
 Wewelsburg	2Bku
 Wewelsfleth	3ceĤ
 Wewoka	3cnƇƭ
-Wexford Bridge|Wexford	3Bo
 SS Wexford|Wexford	3N
+Wexford Bridge|Wexford	3Bo
 USS Wexford County|Wexford County	3N
 Wexford Youths FC|Wexford Youths	2Ot
 Wexler	3m
@@ -1973,8 +1974,8 @@ Weyhausen	3ceĤ
 Rio Weyib|Weyib River|Weyib	2r
 Weyland Mountains	3m
 Weymontachie	3cnĖ
-Weymouth F.C.|Weymouth	2Otā
 HMS Weymouth|Weymouth	2N
+Weymouth F.C.|Weymouth	2Otā
 Weymouth	3cenİƇ
 Weymouth Wales	3t
 Weymouth Woods-Sandhills Nature Preserve	3u

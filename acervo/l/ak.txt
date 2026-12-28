@@ -31,8 +31,8 @@ Akademik Sergei Korolev	3N
 PFC Akademik Sofia|Akademik Sofia	2Ot
 Akademik Svishtov	3Ot
 Akademik Tryoshnikov	3N
-Akademischer BC 1897 Charlottenburg	3Ot
-Akademischer SC 1893 Berlin	3Ot
+Akademischer BC 1897 Charlottenburg	3Otǀ
+Akademischer SC 1893 Berlin	3Otǀ
 Akademisches Kunstmuseum	3Bu
 Akademisk Boldklub	2O
 FC Akademiya Futbola Rostov-on-Don|Akademiya Futbola Rostov-on-Don	3Ot
@@ -79,8 +79,8 @@ Akamatis	3i
 Akamkpa	3cfš
 Akamon College of Sendai	3U
 Akamurenda	3m
-Parque Nacional Akan|Akan Mashu National Park|Akan|Akan Mashu	2BP
 Lake Akan|Akan	2L
+Parque Nacional Akan|Akan Mashu National Park|Akan|Akan Mashu	2BP
 Akan River|Akan	3r
 Akan	3r
 Akana Castle|Akana	3k
@@ -111,8 +111,8 @@ AKASAKA INTERCITY	3AT
 AKASAKA INTERCITY AIR	3ABT
 Akasaka Tower Residence	3ABT
 Mount Akasawa|Akasawa	3m
-Akashi Castle|Akashi	3Bk
 Japanese cruiser Akashi|Akashi	3N
+Akashi Castle|Akashi	3Bk
 Akashi	3a
 Akashia	3N
 Akashi City Museum of Culture	3u
@@ -141,8 +141,8 @@ Mount Akaushi|Akaushi	3m
 Akavreta River|Akavreta	3r
 Akayry	3r
 Igreja de Akbar|Akbar's Church|Akbar|Akbar's	3Bg
-Akbar Bridge|Akbar	3Bo
 USS Akbar|Akbar	3N
+Akbar Bridge|Akbar	3Bo
 Akbarābād	3acŁ
 Akbari Mahal	3Bk
 Akbarpur	3acĿ
@@ -156,20 +156,22 @@ Akbasty Ostrov	3i
 Akberda	3r
 Akbet	3m
 Akbou	3cf
-Akbulak	3r
 FC Ak Bulak|Ak Bulak	3t
+Akbulak	3r
 FC Ak-Bura Osh|Ak-Bura Osh	3t
 Ak-Buura River|Ak-Buura	3r
 Akça	3i
 Akçaabat	3acƃ
 Akçaabat Fatih Stadium|Akçaabat Fatih	3E
-Akçaabat Sebatspor	3t
+Akçaabat Sebatspor	3tǁ
 Akçadağ	3acƃ
 Akçakale	3acƃ
+Akçakalespor	3ǁ
 Akçakent	3acƃ
 Akçakoca Castle|Akçakoca	3Bk
 Akçakoca	3acƃ
 Akçakoca Clock Tower	3T
+Akçakocaspor	3ǁ
 Akcakışla	3acƃ
 Akçaova	3acƃ
 Akçapınar	3ac
@@ -248,6 +250,7 @@ Akhimka	3r
 Estádio Municipal de Akhisar|Akhisar Stadium|Municipal de Akhisar|Akhisar	3E
 Museu de Akhisar|Akhisar Museum|Akhisar	3Bu
 Akhisar	3a
+Akhisar Belediyespor	2ǁ
 Akhisar Şehir Stadium|Akhisar Şehir	3E
 Akh Kand Pain Castle|Akh Kand Pain	3k
 Akhkete	3r
@@ -326,6 +329,7 @@ Ponte Akinada|Akinada Bridge|Akinada	3Bo
 Akinada Tobishima Kaido	3Bo
 Akinima	3cfš
 Akino Fuku Museum|Akino Fuku	3u
+Ak İnşaat Sanayispor	3ǁ
 Akio	3i
 Aki Ohashi	3o
 Akio Morita Library	3u
@@ -362,8 +366,8 @@ Akita University of Nursing and Welfare	3U
 Akita-Yakeyama	3mv
 Rio Akitio|Ākitio River|Akitio	3r
 Japanese aircraft carrier Akitsu Maru|Akitsu Maru	3N
-Japanese seaplane tender Akitsushima|Akitsushima	3N
 Japanese cruiser Akitsushima|Akitsushima	3N
+Japanese seaplane tender Akitsushima|Akitsushima	3N
 Akitua	3i
 Akiu Great Falls|Akiu Great	3BC
 Akivīdu	3acĿ
@@ -473,8 +477,8 @@ Akouda	3cf
 Akoupé	3cf
 Akova Castle|Akova	3Bk
 Akova	3r
-Đakovo Cathedral|Đakovo	2Bg
 NK Đakovo|Đakovo	3Ot
+Đakovo Cathedral|Đakovo	2Bg
 Đakovo	3ce
 Akoya Condominiums	3ABT
 Akpafa	3cfš
@@ -535,7 +539,7 @@ Aksaray University|Aksaray	3U
 Aksaray Museum|Aksaray	3Bu
 Aksaray Red Mosque	3BT
 Aksarayskiy	3ceŲ
-Aksarayspor	3t
+Aksarayspor	3tǁ
 Ak-Sar-Ben Bridge|Ak-Sar-Ben	3o
 Aksarikha	3r
 Aksarka	3cerŲ
@@ -554,7 +558,9 @@ AKSE Bersatu	3t
 Lake Akşehir|Akşehir Gölü|Akşehir	2L
 Akşehir Museum|Akşehir	3Bu
 Akşehir	3ac
+Akşehirspor	3ǁ
 Akseki	3acƃ
+Akseki Aromaspor	3ǁ
 Aksel	3r
 Akseløya	3i
 Aksen	3r
@@ -570,8 +576,8 @@ Aksionava	3L
 Đắk Song	3acƋ
 Aksoran mountain|Aqsoran|Aksoran	3m
 Lake Akste|Akste	3L
-Aksu River|Aksu	2r
 FC Aksu|Aksu	3t
+Aksu River|Aksu	2r
 Aksu	1acrĞƃ
 Aksuat	3Lacŋ
 Aksu-Ayuly	3acŋ

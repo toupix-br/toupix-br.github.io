@@ -52,6 +52,7 @@ Rio Elan|Elan River|Elan	3r
 Elana	3r
 Elan Apartments	3ABT
 Elana Toruń	3Ot
+Élan béarnais Orthez	3ǀ
 Élan Club de Mitsoudjé	3t
 Élancourt	3ceĮ
 E-Land Puma FC|E-Land Puma	3t
@@ -101,8 +102,8 @@ Elāyirampannai	3acĿ
 El Ayote	3cŢ
 Elazığ Archaeology and Ethnography Museum|Elazığ Archaeology and Ethnography	3Bu
 Elazığ Atatürk Stadium|Elazığ Atatürk	3E
-Elazığ Belediyespor	3t
-Elazığ Spor Külübü|Elazığspor	2t
+Elazığ Belediyespor	3tǁ
+Elazığ Spor Külübü|Elazığspor	2tǁ
 Rio Elba|Elbe|Elba	1r
 Ilha de Elba|Elba	1i
 Gabal Elba|Elba	2m
@@ -176,7 +177,7 @@ Elbigenalp	3ceĊ
 Elbingerode	3ceĤ
 El Bingú	3cnŜ
 Elbistan	3ac
-Elbistan Belediyespor	3t
+Elbistan Belediyespor	3tǁ
 Elbląg	2er
 Elbląg Highlands	3m
 El Blanco	3cnŜ
@@ -516,7 +517,8 @@ Electricite du Laos Football Club|Electricite du Laos F.C.|Electricite du Laos	3
 Museu da Eletricidade|Electricity Museum|Eletricidade|Electricity	2Bu
 Electricity Museum, Nagoya	3Bu
 Electric Ladyland	3u
-Eléctrico Futebol Clube|Eléctrico F.C.	3Ot
+Eléctrico Futebol Clube|Eléctrico F.C.	3Otǁ
+Eléctrico F.C.	3ǁ
 Electric Power University|Electric Power	3U
 Electric Power Historical Museum|Electric Power Historical	3u
 Electric Railway Museum|Electric Railway	3u
@@ -556,6 +558,7 @@ Elek	3ceĻ
 Elekansu	3r
 Elekmonar	3cerŲ
 Ðelekovec	3ceĹ
+Elektra Berlin	3ǀ
 Elektrėnai	3ceŐ
 Elektrėnai Reservoir	3L
 Elektrėnai suspension footbridge	3o
@@ -1588,7 +1591,7 @@ El Piñón	3csğ
 El Pinto	3cnŜ
 El Pintor	3cnŜ
 El Piro	3cŨ
-Elpis FC|Elpis	3t
+Elpis FC|Elpis	3tǁ
 Elpis Constanța	3Ot
 El Pi Sol	3m
 El Pitahayo	3cnŜ
@@ -1830,6 +1833,7 @@ Elstead	3ceİ
 Elster	3ceĤ
 Elsterbecken	3L
 Elsterberg	3ceĤ
+Elsterberger BC	3ǀ
 Elstermühle Plessa	3u
 Elsternwick	3cċ
 Elstertalbrücke|Elster Viaduct	3Bo
@@ -1972,7 +1976,7 @@ El Varadero	3ceī
 El Varal	3cnŜ
 Castelo de Elvas|Castle of Elvas|Elvas	3Bk
 Elvas	3ceŭ
-O Elvas Clube Alentejano de Desportos|O Elvas C.A.D.	3Ot
+O Elvas Clube Alentejano de Desportos|O Elvas C.A.D.	3Otǁ
 Elvaston Castle|Elvaston	3Bk
 Elvebakken Church|Elvebakken	3Bg
 El Vegil	3cnŜ

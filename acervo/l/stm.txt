@@ -5,8 +5,8 @@ St. Macartin's Cathedral|St. Macartin's	3Bg
 St. MacDara's Island|St. MacDara's	3i
 St. MacDara's Island Church|St. MacDara's Island	3Bg
 St Machar's Cathedral|St Machar's	3Bg
-St. Magdalena	3g
 SK St. Magdalena|St. Magdalena	3Ot
+St. Magdalena	3g
 St. Magni	3g
 St Magnus Church|St Magnus	3Bg
 St. Magnus	3g
@@ -28,9 +28,9 @@ St. Margarethenkirche	3g
 St. Margarethen ob Köttmannsdorf	3g
 St Margaret Lothbury	3g
 St Margaret Pattens	3Bg
+St. Margaret's Church|St. Margaret's|St Margaret's|Església de Santa Margalida	1Bg
 St Margaret's	3Bg
 St Margaret's Island|St Margaret's	3i
-St. Margaret's Church|St. Margaret's|St Margaret's|Església de Santa Margalida	1Bg
 St. Margaretsbury F.C.|St. Margaretsbury	3ā
 St Margaret's Church, Babington	3g
 St Margaret's Church, Barking	3g
@@ -88,8 +88,8 @@ St. Mark Church|St. Mark	3g
 St. Mark Coptic Orthodox Church|St. Mark Coptic Orthodox	3g
 St. Mark Methodist Church|St. Mark Methodist	3g
 Igreja de São Marcos|St. Mark's Church|São Marcos|St. Mark's	2Bg
-Rio St. Marks|St. Marks River|St. Marks	3r
 Catedral de São Marcos de Arica|St. Mark's Cathedral|São Marcos de Arica|St. Mark's	3Bg
+Rio St. Marks|St. Marks River|St. Marks	3r
 St. Mark's Church|St. Mark's|St Mark's	1Bg
 St Mark's	3g
 St. Mark's Cathedral|St. Mark's	3g
@@ -134,12 +134,12 @@ St. Markuskirche	3Bg
 St. Maron's Cathedral, Buenos Aires	3g
 St. Maron's Cathedral, Sydney	3g
 St. Martha	3Bg
+Collégiale Saint-Martin de Brive-la-Gaillarde|St-Martin	3g
 St. Martin	1Bceg
 St. Martin's Church, Biberach|St. Martin	3Bg
 Lake St. Martin|St. Martin	3L
 St. Martin Church|St. Martin	3g
 St. Martin Island|St. Martin	3i
-Collégiale Saint-Martin de Brive-la-Gaillarde|St-Martin	3g
 St. Martin church in Ćwiklice	3g
 St Martin church in Krnov	3g
 St-Martin de Clamecy	3Bg
@@ -296,14 +296,14 @@ St. Mary, Queen of Peace Basilica	3Bg
 St Mary Redcliffe	3Bg
 St. Mary Reservoir	3L
 St. Mary Roman Catholic Church|St. Mary Roman Catholic	3g
-St Mary's Stadium|St Mary's	1E
 Catedral de Santa Maria, Tallinn|St. Mary's Cathedral|Santa Maria, Tallinn|St. Mary's	2Bg
+Catedral de Chiclayo|St. Mary's Cathedral|Chiclayo|St. Mary's	3Bg
 Rio Saint Mary's|St. Marys River|Saint Mary's|St. Marys	2r
+St Mary's Stadium|St Mary's	1E
 St Mary's	2ceinİƇ
 St. Mary's Church|St. Mary's|St Mary's|St. Mary`s	1Bg
 St Mary’s Cathedral|St Mary’s|St Mary's|St. Mary's	1Bg
 St. Marys River|St. Marys	2r
-Catedral de Chiclayo|St. Mary's Cathedral|Chiclayo|St. Mary's	3Bg
 St Mary's Island|St Mary's	3i
 St. Mary's University|St. Mary's	3U
 St Marys A.F.C.|St Marys|St. Mary's	3Ot
@@ -732,9 +732,9 @@ St Michael Paternoster Royal	3Bg
 St. Michael Pforzheim	3g
 St Michael Queenhithe	3g
 Igreja de São Miguel|St. Michael's Church|São Miguel|St. Michael's	1Bg
+Catedral de São Miguel de Springfield|St. Michael's Cathedral|São Miguel de Springfield|St. Michael's	3Bg
 St. Michael's Cathedral|St. Michael's|St. Michael’s|St Michael's	1Bg
 St. Michael's Church|St. Michael's|St Michael's	1Bg
-Catedral de São Miguel de Springfield|St. Michael's Cathedral|São Miguel de Springfield|St. Michael's	3Bg
 St Michael's Abbey, Farnborough	3Bg
 St Michael's Antiochian Orthodox Church|St Michael's Antiochian Orthodox	3Bg
 St. Michael's Basilica	3Bg
@@ -812,8 +812,8 @@ St. Mildred's Church, Whippingham	3g
 St Miles Bridge|St Miles	3o
 St Mirin's Cathedral|St Mirin's	3Bg
 Saint Mirren Football Club|St. Mirren F.C.|St. Mirren	1Oā
-New St Mirren Park|St. Mirren Park	2E
 St Mirren Park|Love Street	3E
+New St Mirren Park|St. Mirren Park	2E
 St. Mochta’s F.C.|St. Mochta’s	3Ot
 St. Mochta's House	3g
 St Moluag's Cathedral, Lismore	3Bg

@@ -28,7 +28,7 @@ Olaplex	3M
 Ol Arabel	3r
 Olari Church|Olari	3g
 Olari	2ceŰ
-Olaria Atlético Clube	2bt
+Olaria Atlético Clube	2btǃ
 Ola River	3r
 Olary Creek	3r
 Olasana Island|Olasana	3i
@@ -663,7 +663,7 @@ O'Leary Peak|O'Leary	3m
 O'Leary Island|O'Leary	3i
 O'Leary Ridges	3m
 Oleatrium in Kuşadası	3u
-Olé Brasil Futebol Clube	3bt
+Olé Brasil Futebol Clube	3btǃ
 Ole Bull	3N
 Olech Hills	3m
 Olechówka	3r
@@ -769,7 +769,7 @@ Olhadoko erreka	3r
 Ölhafenbrücke Raunheim	3o
 Olhahali	3i
 Olha Kobylianska Museum in Chernivtsi	3Bu
-Sporting Clube Olhanense 1912|SC Olhanense 1912|Olhanense 1912	3Ot
+Sporting Clube Olhanense 1912|SC Olhanense 1912|Olhanense 1912	3Otǁ
 Olhavanjoki	3r
 Ilha do Ôlho Amarelo|Ôlho Amarelo	3I
 Praia Olho de Boi|Olho de Boi	3p
@@ -806,9 +806,10 @@ FC Olimpia Bălți|FC Bălți|Olimpia Bălți|Bălți	2O
 Olimpiada Neapolis FC|Olimpiada Neapolis	3Ot
 Olimpia Elbląg	3Ot
 Esporte Clube Olímpia|Olímpia Esporte Clube	3t
-Olímpia Esporte Clube	3bt
+Olímpia Esporte Clube	3btǂ
 Olimpia FC	3tĀ
 Olimpia Football Club	3tĀ
+Olímpia Futebol Clube	3ǃ
 FC Olimpia Gelendzhik|Olimpia Gelendzhik	3t
 Olimpia Grudziądz	3Ot
 Olimpia Koło	3Ot
@@ -829,13 +830,14 @@ Estádio Olímpico de Mersin|Mersin Arena|Olímpico de Mersin	3E
 Estádio Olímpico de Munique|Munich Olympic Stadium|Olímpico de Munique|Munich Olympic	1E
 Estádio Olímpico de Roma|Stadio Olimpico|Olímpico de Roma	1E
 Estádio Olímpico de San Marino|San Marino Stadium|Olímpico de San Marino|San Marino	2E
-Olímpico Esporte Clube	3bt
+Olímpico Esporte Clube	3btǂ
 Estádio Olímpico Jaime Morón León|Estadio Jaime Morón León|Olímpico Jaime Morón León	3E
 Estádio Olímpico Metropolitano|Olímpico Metropolitano	3E
 Estádio Olímpico Monumental|Olímpico Monumental	3E
 Estádio Nilton Santos|Estádio Olímpico Nilton Santos|Nilton Santos|Olímpico Nilton Santos	2E
 Estádio Olímpico Pascual Guerrero|Olímpico Pascual Guerrero	2E
 Olímpico Peruano	3Ā
+Olímpico Pirambu Futebol Clube	3ǂ
 Olimpiiskyi	3AT
 Olimpija Liepāja	3t
 Nogometni Klub Olimpija Ljubljana|NK Olimpija Ljubljana|Olimpija Ljubljana	1O
@@ -894,7 +896,7 @@ Olivehurst	3cnƇƓ
 Oliveira de Azemeis	3ceŭ
 Oliveira de Frades	3ceŭ
 Oliveira do Bairro	3ceŭ
-Oliveira do Bairro S.C.	3Ot
+Oliveira do Bairro S.C.	3Otǁ
 Oliveira do Douro	3ce
 Oliveira do Hospital	3ceŭ
 Oliveira do Mondego	3ceŭ
@@ -1206,7 +1208,7 @@ Olych	3r
 Olyka Castle|Olyka	3Bk
 Olyka	3ceƅ
 Olym	3cerŲ
-Olymp Berlin	3Ot
+Olymp Berlin	3Otǀ
 USS Olympia|Olympia	3BNu
 Olympia	2MNcnƇ
 Olympia F.C.|Olympia	3t
@@ -1234,7 +1236,7 @@ Olympiakos Chersonissos F.C.|Olympiakos Chersonissos	3Ot
 Olympiakos Kymina F.C.|Olympiakos Kymina	3Ot
 Olympiakos Nicósia|Olympiakos Nicosia FC	2O
 Olympiakos Patras F.C.|Olympiakos Patras	3Ot
-Olympia Leipzig	3Ot
+Olympia Leipzig	3Otǀ
 Olympian	3N
 Olympia Park	3E
 Olympiapark-Amateurstadion	3E
@@ -1252,7 +1254,7 @@ Olympic Avenue Bridge|Olympic Avenue	3o
 Olympic Azzaweya S.C.	3t
 Olympic Bravery	3N
 Olympic Champion Jet	3N
-Olympic Club	3bt
+Olympic Club	3btǃ
 Olympic Club de Bukavu Dawa|OC Bukavu Dawa	3t
 Olympic Club de Safi|Olympique Club de Safi	2t
 Olympic Dcheira|Olympique Dcheira	3t
@@ -1266,7 +1268,7 @@ Olympic Multifunctional Broadcast Tower	3BT
 Olympic Museum of Benin	3u
 Olympic Museum Sarajevo	3u
 Olympic Mvolyé	3t
-Olympico Club	3bt
+Olympico Club	3btǃ
 Olympic Real de Bangui	3t
 Olympic Sports Center of Zemgale	3E
 Olympic Stadium Adem Jashari	2E
@@ -1277,28 +1279,31 @@ Olympic Tower	3ABT
 FC Olympic Varna|Olympic Varna	3t
 Olympic Youssoufia	3t
 FC Olympik Kharkiv|Olympik Kharkiv	3Ot
+Olympique	3ǀ
 Olympique Akbou	3t
-Olympique Alès	2Ot
+Olympique Alès	2Otǀ
 Olympique de Béja|Olympique Béja	2t
 Olympique de Cayenne	3t
 Olympique de Médéa|Medea Olympic	3t
 Olympique de Missiri	3t
 Olympique de Moka	3t
+Olympique de Neuilly	3ǀ
 Olympique de Ngor	3t
-Olympique de Nouméa	3Ot
+Olympique de Nouméa	3Otǀ
 Olympique de Paris	3t
 Olympique du Kef	3t
-Olympique Grande-Synthe	3Ot
-Olympique Gymnaste Club de Nice Côte d'Azur|OGC Nice	1Ot
+Olympique Grande-Synthe	3Otǀ
+Olympique Gymnaste Club de Nice Côte d'Azur|OGC Nice	1Otǀ
 Olympique Khouribga|OC Khouribga	2t
-Olympique Lillois	2Ot
-Olympique Noisy-le-Sec	3Ot
-Olympique Saint-Maurice	3Ot
-Olympique Saint-Quentin	3Ot
-Olympique Saumur FC|Olympique Saumur	3Ot
+Olympique léodgarien	3ǀ
+Olympique Lillois	2Otǀ
+Olympique Noisy-le-Sec	3Otǀ
+Olympique Saint-Maurice	3Otǀ
+Olympique Saint-Quentin	3Otǀ
+Olympique Saumur FC|Olympique Saumur	3Otǀ
 Olympique Star	3t
 Olympique Thiès	3t
-Olympique Thonon Chablais	3Ot
+Olympique Thonon Chablais	3Otǀ
 Olympos National Park|Olympos	3BP
 Olympos Acheritou	3Ot
 Olympos Beydaglari National Park|Olympos Beydaglari	3BP

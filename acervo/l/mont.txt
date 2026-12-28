@@ -80,9 +80,9 @@ Montagny-le-Corbe, ruins of the medieval castle|Montagny-le-Corbe, ruins of the 
 Ilha Montagu|Montagu Island|Montagu	2i
 HMS Montagu|Montagu	2N
 Montagu	3cfƍ
+USS Montague|Montague	3N
 Ilha Montague|Montague Island|Montague	2i
 Montague Island|Montague	3i
-USS Montague|Montague	3N
 HMS Montague|Montague	3N
 Montague	2cnĖƇƓƠƢƲ
 Montague-Court Building	3ABT
@@ -265,7 +265,7 @@ Catedral de Montauban|Montauban Cathedral|Montauban	3Bg
 Lac Montauban|Montauban	3L
 Montauban	3ce
 Montauban-de-Bretagne	3ceĮ
-Montauban FCTG	3Ot
+Montauban FCTG	3Otǀ
 Montauban-Puylaurens Academy	3U
 Mont Aubert	3m
 USS Montauk|Montauk	2N
@@ -343,11 +343,11 @@ castell de la Tossa|Montbui Castle|Montbui	3Bk
 Montcabrer	3m
 Montcada i Reixac	3ceī
 Montcada Municipal Museum|Montcada Municipal	3Bu
-Montcalm	3N
+USS Montcalm|Montcalm	3N
 French frigate Montcalm|Montcalm	3N
 French ironclad Montcalm|Montcalm	3N
+Montcalm	3N
 Montcalm bridge|Montcalm	3o
-USS Montcalm|Montcalm	3N
 Montcalm hotel	3u
 Montcaret	3ceĮ
 Mont Caroline	3m
@@ -356,7 +356,7 @@ Mont Carpiagne	3m
 Mont Cassel	3m
 Montcau	3m
 Mont Caume	3m
-Football Club Montceau Bourgogne|FC Montceau|Montceau	3Ot
+Football Club Montceau Bourgogne|FC Montceau|Montceau	3Otǀ
 Montceau-les-Mines	3ceĮ
 Mont Cenis Lake|Lac du Mont Cenis|Mont Cenis|du Mont Cenis	3L
 Montcenis	3ceĮ
@@ -691,6 +691,7 @@ Monte Cancervo|Cancervo	3m
 Monte Canda|Canda	3m
 Monte Canto	3m
 Monte Capanne|Mount Capanne|Capanne	3m
+Monte Caparica Atlético Clube	3ǁ
 Monte Capezzone|Capezzone	3m
 Monte Capio|Capio	3m
 Monte Caplone|Caplone	3m
@@ -852,10 +853,10 @@ Monte Cristal|Mount Cristal	3m
 Monte Cristallo|Cristallo	3m
 Monte Cristi National Park|Cristi National Park|Monte Cristi	3BP
 Montecristi	3cs
-Montecristo	1cnsĉğŜ
-Montecristo National Park|Montecristo	3BP
 Monte Cristo Peak|Cristo Peak|Monte Cristo	3m
 Ilha do Monte Cristo|Monte Cristo	3I
+Montecristo	1cnsĉğŜ
+Montecristo National Park|Montecristo	3BP
 Monte Cristo Esporte Clube|Cristo Esporte Clube	3bt
 Parque Nacional Montecristo Trifinio|Montecristo Trifinio National Park|Montecristo Trifinio	3BP
 Monte Croce|Croce|Kreuzjoch	2m
@@ -1454,9 +1455,9 @@ Monte Papandayan|Mount Papandayan|Papandayan	2mv
 Monte Paramont|Paramont	3m
 Monteparano	3ceł
 Monte Parofes|Parofes	3m
+Ilha Monte Pascoal|Monte Pascoal	3I
 Parque Nacional do Monte Pascoal|Monte Pascoal National Park|Monte Pascoal|Pascoal National Park	3BP
 MV Monte Pascoal|Monte Pascoal	3N
-Ilha Monte Pascoal|Monte Pascoal	3I
 Monte Pasquale|Pasquale	3m
 Monte Pastello|Pastello	3m
 Monte Patino|Patino	3m
@@ -1587,7 +1588,7 @@ USS Monterey|Monterey	2N
 SS Monterey|Monterey	3N
 Monterey	2NcnƇƓƱƴ
 Monterey Bay FC|Monterey Bay	3t
-Monte Rey Futebol Clube|Rey Futebol Clube	3bt
+Monte Rey Futebol Clube|Rey Futebol Clube	3btǂ
 Monterey History and Art Museum|Monterey History and Art	3u
 Monterey Museum of Art	3u
 Monterey Park	3cnƇƓƩ
@@ -1756,7 +1757,7 @@ Monte Schlacko|Schlacko	3m
 Monte Sciguello|Sciguello	3m
 Monte Scindarella|Scindarella	3m
 Montes Claros	2eī
-Montes Claros Futebol Clube	3bt
+Montes Claros Futebol Clube	3btǃ
 Universidade Estadual de Montes Claros|Montes Claros State University|Estadual de Montes Claros|Montes Claros State	3U
 Monte Scorluzzo|Scorluzzo	3m
 Montescot	3ceĮ
@@ -2020,8 +2021,8 @@ Monte Zoccolaro|Zoccolaro	3m
 Monte Zoncolan|Zoncolan	2m
 Monte Zucchero|Zucchero	2m
 Monte Zucco|Zucco	3m
-Monte Zuma|Zuma Rock|Zuma	2NcmnƇƗƙ
 USS Montezuma|Montezuma	3N
+Monte Zuma|Zuma Rock|Zuma	2NcmnƇƗƙ
 Mont Falgars	3m
 Mont Fallère	3m
 Mont Faron	2m
@@ -2076,8 +2077,8 @@ Montgó	3m
 Montgoi	3m
 Montgolfier	3N
 Montgomerie River|Montgomerie	3r
-Montgomery Castle|Montgomery	3Bk
 USS Montgomery|Montgomery	2N
+Montgomery Castle|Montgomery	3Bk
 Pico Montgomery|Montgomery Peak|Montgomery	3m
 The Montgomery	3ABT
 Montgomery	1ƗƣƫƬƯ
@@ -2126,8 +2127,8 @@ Monticelli d'Ongina	3ceł
 Monticelli-Fontana	3ceł
 Monticelli Pavese	3ceł
 Monticelli Terme	3ceł
-Monticello	1cemnĮłƇƑƖƗƙƛƜƞƟƣƤƥƫƳƶ
 USS Monticello|Monticello	3N
+Monticello	1cemnĮłƇƑƖƗƙƛƜƞƟƣƤƥƫƳƶ
 Monticello Brianza	3ceł
 Monticello Conte Otto	3ceł
 Monticello d'Alba	3ceł
@@ -2321,7 +2322,7 @@ Montpelier	2cnƇƚƜƬ
 Montpelier Hill	3m
 Montpellier Cathedral|Montpellier	2Bg
 Montpellier 2 University|Université des sciences et techniques de Montpellier 2|Montpellier 2	3U
-Montpellier Hérault Sport Club	1O
+Montpellier Hérault Sport Club	1Oǀ
 Mont Pelve	3m
 Mont Pelvoux	2m
 Mont Peney	3m
@@ -2346,9 +2347,9 @@ Mont Raoul-Blanchard	3m
 Montravel Rock	3i
 Universidade de Montreal|Université de Montréal|Montreal	2U
 Ilha de Montreal|Island of Montreal|Montreal	2i
+FC Montreal|Montreal	3t
 Castelo de Montréal|Montréal Castle|Montréal	2Bk
 Montreal Lake|Montreal	3L
-FC Montreal|Montreal	3t
 Montreal River|Montreal	2r
 HMCS Montréal|Montréal|Montreal	3N
 Montreal Island|Montreal	3i
@@ -2412,13 +2413,13 @@ Montrol Rock	3m
 Mont Rome	3m
 Mont Rond	3m
 Montrond-les-Bains	3ceĮ
+USS Montrose|Montrose	3N
 Montrose F.C.|Montrose	2Otā
 HMS Montrose|Montrose	3N
 Montrose	1NeİƇƢƣƫƯƴ
 Castelo de Montrose|Montrose Castle|Montrose	3Bk
 SS Montrose|Montrose	3N
 Montrose Museum|Montrose	3Bu
-USS Montrose|Montrose	3N
 Montrose Air Station Heritage Centre	3u
 Montrose-Ghent	3cnƇƬ
 Montrose Old and St Andrew's Church|Montrose Old and St Andrew's	3g
@@ -2427,6 +2428,7 @@ Montross	3cnƇƴ
 Montrottier	3ceĮ
 Mont Rotui	3m
 Mont Rouge	3cemĮ
+Montrouge F.C. 92	3ǀ
 Mont Rougemont	3m
 Mont Round Top	3m
 Mont Rous	3m
@@ -2474,7 +2476,7 @@ Monts de Daïa	3m
 Monts de la Gineste	3m
 Monts de Pangala	3m
 Monts des Nementcha	3m
-Monts d'Or Azergues Foot|Grand Ouest Association Lyonnaise Football Club	3Ot
+Monts d'Or Azergues Foot|Grand Ouest Association Lyonnaise Football Club	3Otǀ
 Monts du Zab	3m
 Castelo de Montségur|Château de Montségur|Montségur	2Bk
 Montségur-sur-Lauzon	3ceĮ

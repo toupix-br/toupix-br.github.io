@@ -40,7 +40,7 @@ Udbina Castle|Udbina	3Bk
 Udbina	3ceĹ
 Udby Church|Udby	3g
 Udbyhøj	3N
-União Desportiva Caranguejeira|U.D. Caranguejeira	3Ot
+União Desportiva Caranguejeira|U.D. Caranguejeira	3Otǁ
 UD Caravaca	3ă
 UD Cassà	3Otă
 UD Castellonense	3Otă
@@ -80,7 +80,7 @@ UD Fuengirola Los Boliches	3Otă
 UD Fuente de Cantos	3ă
 UD Fuerteventura	3Otă
 UD Gáldar	3Otă
-União Desportiva da Gândara|U.D. Gândara	3Ot
+União Desportiva da Gândara|U.D. Gândara	3Otǁ
 Unión Deportivo Gijón Industrial|UD Gijón Industrial	3Otă
 Udgīr	3acĿ
 Udgoda	3r
@@ -91,7 +91,7 @@ Udhampur	3acĿ
 UD Horadada	3Otă
 UD Huesca	3Otă
 Udi	3cfrš
-UDI '19	3Ot
+UDI '19	3Otǁ
 Unión Deportiva Ibiza|UD Ibiza	2Otă
 UD Ibiza B	3ă
 Societat Esportiva Eivissa-Ibiza|UD Ibiza-Eivissa	3Otă
@@ -112,7 +112,7 @@ Unión Deportiva Las Palmas|UD Las Palmas	1Otă
 Unión Deportiva Las Palmas Atlético|UD Las Palmas Atlético	3Otă
 UD Las Palmas C	3Otă
 UD Las Zocas	3Otă
-União Desportiva de Leiria|U.D. Leiria	2O
+União Desportiva de Leiria|U.D. Leiria	2Oǁ
 Údlice	3ceģ
 Udligenswil	3ceĚ
 UD Llanera	3Otă
@@ -131,6 +131,7 @@ Udmurt Republican Museum of Fine Arts	3Bu
 Udmurt State University|Udmurt State	3U
 UD Mutilvera	3Otă
 Udnes Church|Udnes	3g
+UD Nordeste	3ǁ
 Castelo Udny|Udny Castle|Udny	3Bk
 Udo	2i
 U Island|Udo	3i
@@ -141,7 +142,7 @@ Udoji United F.C.|Udoji United	3t
 Udokan Plateau	3mv
 Udokha	3r
 UD Oliva	3ă
-União Desportiva Oliveirense|U.D. Oliveirense	2Ot
+União Desportiva Oliveirense|U.D. Oliveirense	2Otǁ
 Údolní nádrž Kružberk	3L
 Údolní nádrž Nýrsko	3L
 Údolní nádrž Skalka	3L
@@ -167,14 +168,14 @@ UD Pomar	3Otă
 UD Puçol	3Otă
 Udpura	3acĿ
 UDRA	3t
-União Desportiva e Recreativa de Algés|U.D.R. Algés	3Ot
+União Desportiva e Recreativa de Algés|U.D.R. Algés	3Otǁ
 Udrayka	3r
 UD Realejos	3Otă
 Udrega	3r
 Udren Zom	3m
 Udricani Church|Udricani	3Bg
 Udrikulaid	3i
-União Desportiva de Rio Maior|U.D. Rio Maior	3Ot
+União Desportiva de Rio Maior|U.D. Rio Maior	3Otǁ
 UD Rotlet Molinar	3ă
 Udrusa	3r
 Udryak	3r
@@ -190,11 +191,11 @@ UD San Sebastián de los Reyes	2Otă
 UD San Sebastián de los Reyes B	3ă
 UD Santa Mariña	3Otă
 UD Santa Marta	3Otă
-União Desportiva de Santana|U.D. Santana	3Ot
-União Desportiva da Serra|U.D. Serra	3Ot
+União Desportiva de Santana|U.D. Santana	3Otǁ
+União Desportiva da Serra|U.D. Serra	3Otǁ
 UD Socuéllamos	3Otă
 UD Somozas	3Otă
-União Desportiva Sousense|UD Sousense	3Ot
+União Desportiva Sousense|UD Sousense	3Otǁ
 Lake Udsu|Udsu	3L
 UD Talavera	3Otă
 U.D. Tamaraceite	3Otă
@@ -202,7 +203,7 @@ UD Tegueste	3Otă
 UD Telde	3Otă
 UD Teror Balompié	3Otă
 UD Tijarafe	3Otă
-União Desportiva da Tocha|U.D. Tocha	3Ot
+União Desportiva da Tocha|U.D. Tocha	3Otǁ
 UD Tomares	3ă
 UD Torre del Mar	3Otă
 Udumalaippettai	3acĿ
@@ -211,7 +212,7 @@ Udupu	3ceŰ
 Udusan	3m
 UD Vall de Uxó	3Otă
 Unión Deportiva Vecindario|UD Vecindario	2Otă
-União Desportiva Vilafranquense|UD Vilafranquense	3Ot
+União Desportiva Vilafranquense|UD Vilafranquense	3Otǁ
 Unión Deportiva Villa de Santa Brígida|UD Villa de Santa Brígida	3Otă
 UD Villa de Santa Brígida B	3ă
 Udvy	3r

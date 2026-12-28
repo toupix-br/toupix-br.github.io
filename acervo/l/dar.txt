@@ -1,5 +1,5 @@
-Dara Island|Dara	3i
 MV Dara|Dara	3N
+Dara Island|Dara	3i
 Rio Dara|Dara River|Dara	3r
 Dara	2acefŰƃ
 Daraá River|Daraá	3R
@@ -8,8 +8,8 @@ Dārāb	3ac
 Darabani	3ceŰ
 Darab Co	3L
 Daraei F.C.|Daraei	3t
-Daraga Church|Daraga	3g
 USS Daraga|Daraga	3N
+Daraga Church|Daraga	3g
 Daraga	3acŪ
 Daragutan	3acŪ
 Daraitan	3acŪ
@@ -77,7 +77,7 @@ Darby	3cnƇƯ
 Darby Houses	3u
 Mount Darbyshire|Darbyshire	3m
 Darıca	3acƃ
-Darıca Gençlerbirliği	3t
+Darıca Gençlerbirliği	3tǁ
 Dar Caïd Nessim Samama	3Bk
 Dar Chabanne	3cf
 Dar Chaoui	3cfœ
@@ -96,7 +96,7 @@ Dardanelle	3cnƇƑ
 Dardanelles Cone	3m
 Dardanelles Seaways	3N
 Dardanelli Residence	3Bk
-Dardanel Spor A.Ş.	3t
+Dardanel Spor A.Ş.	3tǁ
 Dar Daouletli	3Bk
 Dardasht Minarets	3BT
 Dardenne Prairie	3cnƇƤ
@@ -210,14 +210,14 @@ Castelo d'Arlempdes|Château d'Arlempdes|d'Arlempdes	3Bk
 Darley	3cċ
 Darlie	3M
 Därligen	3ceĚ
-Rio Darling|Darling River|Darling	1r
 Mount Darling|Darling	3m
+Rio Darling|Darling River|Darling	1r
 Darling Peak|Darling	3m
 Darlingerode	3ceĤ
 Darling Ridge	3m
+USS Darlington|Darlington	3N
 Darlington Football Club 1883|Darlington F.C.|Darlington	2Oā
 Darlington Lake|Darlington	3L
-USS Darlington|Darlington	3N
 Darlington	2cenċƇưƶ
 Darlington 1883	3O
 The Darlington Arena	3E
@@ -309,13 +309,13 @@ Dar Si Said Museum|Dar Si Said	3Bku
 Darßer Brücke	3o
 Darßer Ort Natureum	3u
 Darß-Museum	3u
-River Dart|Dart	2r
 Mount Dart|Dart	3m
+River Dart|Dart	2r
+HMS Dart|Dart	3N
+USS Dart|Dart	3N
 Dart Island|Dart	3i
 Dart River|Dart	3r
 Dart Lake|Dart	3L
-HMS Dart|Dart	3N
-USS Dart|Dart	3N
 D'Artagnan	3N
 Dartak Khoramabad F.C.|Dartak Khoramabad	3t
 Dartang	3acĞ
@@ -329,9 +329,9 @@ Museu d'Art Jaume Morera|d'Art Jaume Morera	3Bu
 Dartlo church|Dartlo	3Bg
 Museu d'Art Modern de Tarragona|d'Art Modern de Tarragona	3u
 Dartmoor National Park|Dartmoor	3BP
+HMS Dartmouth|Dartmouth	2N
 Dartmouth Castle|Dartmouth	3Bku
 Dartmouth Peak|Dartmouth	3m
-HMS Dartmouth|Dartmouth	2N
 Dartmouth Bridge|Dartmouth	3Bo
 Dartmouth A.F.C.|Dartmouth	3Ot
 Dartmouth University|Dartmouth	3U
@@ -379,17 +379,17 @@ Darvi	3acř
 Darvoy	3ceĮ
 Darwan Lake|Darwan	3L
 D'AR Wanderers F.C.|D'AR Wanderers	3t
-Darwen F.C.|Darwen	2t
 A.F.C. Darwen|Darwen F.C.|Darwen	3Otā
 Rio Darwen|River Darwen|Darwen	3r
+Darwen F.C.|Darwen	2t
 Darwen	3ceİ
 Dārwha	3acĿ
+Ilha Darwin|Darwin Island|Darwin	3i
 Ilha de Darwin|Darwin Island|Darwin	2i
 Monte Darwin|Mount Darwin|Darwin	2m
-Darwin Museum|Darwin	3Bu
 Mount Darwin|Darwin	2cfmƏ
 HMAS Darwin|Darwin	3N
-Ilha Darwin|Darwin Island|Darwin	3i
+Darwin Museum|Darwin	3Bu
 Darwin Peak|Darwin	3m
 Darwin Falls|Darwin	3C
 Darwin	3sĉ

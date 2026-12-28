@@ -129,11 +129,13 @@ Adamuz	3ceī
 Ádám Vay Museum|Ádám Vay	3u
 Adam Viaduct	3Bo
 Adan River|Adan	3r
+Adana 01 FK	3ǁ
 Adana Archaeology Museum|Adana Archaeology	3Bu
 Adana Cinema Museum|Adana Cinema	3Bu
-Adana Demirspor Kulübü|Adana Demirspor	2t
+Adana Demirspor Kulübü|Adana Demirspor	2tǁ
 Adana Ethnography Museum|Adana Ethnography	3Bu
-Adanaspor	2t
+Adana Gençlerbirliği	3ǁ
+Adanaspor	2tǁ
 Adânca	3ceŰ
 Rio Adâncata|Adâncata River|Adâncata	3r
 Adâncata	3ceŰ
@@ -169,17 +171,17 @@ Associação Desportiva do Bairro|AD Bairro	3t
 Adbara Seghir	3i
 Belén F.C.|A.D. Belén|Belén	3t
 AD Cala Pozuelo	3ă
-Associação Desportiva da Camacha|A.D. Camacha	3Ot
+Associação Desportiva da Camacha|A.D. Camacha	3Otǁ
 AD Campillo	3ă
 A.D. Carmelita|Asociación Deportiva Carmelita	3t
-Associação Desportiva do Carregado|A.D. Carregado	3Ot
+Associação Desportiva do Carregado|A.D. Carregado	3Otǁ
 A.D.C. Ars et Labor Grottaglie	3OtĂ
 AD Cartaya	3Otă
 AD Casar de Cáceres	3ă
-A.D. Castro Daire	3Ot
+A.D. Castro Daire	3Otǁ
 Agrupación Deportiva Cerro de Reyes Badajoz Atlético|AD Cerro de Reyes	3Otă
-AD Ceuta FC|AD Ceuta	2Otă
 Asociación Deportiva Ceuta|AD Ceuta	2Otă
+AD Ceuta FC|AD Ceuta	2Otă
 AD Ceuta B	3ă
 AD Ceuta FC B	3ă
 AD Ceutí Atlético	3ă
@@ -188,6 +190,7 @@ ADC Lobão	3t
 Adcock River|Adcock	3r
 AD Colmenar Viejo	3Otă
 AD Comerciantes FC|AD Comerciantes	3tĀ
+Associação Desportiva e Cultural de Sanguedo|A.D.C. Sanguedo	3ǁ
 Rio Adda|Adda	1r
 Adda River|Adda	3r
 River Adda|Adda	3r
@@ -336,16 +339,16 @@ Aderspitze	3m
 Ades	3M
 Adeseun Ogundoyin Polytechnic, Eruwa	3U
 Adesh University|Adesh	3U
-Associação Desportiva Esposende|AD Esposende	3Ot
+Associação Desportiva Esposende|AD Esposende	3Otǁ
 ADET	3t
 Adeyemi College of Education	3U
-Associação Desportiva de Fafe|AD Fafe	3Ot
-AD Fazendense	3Ot
+Associação Desportiva de Fafe|AD Fafe	3Otǁ
+AD Fazendense	3Otǁ
 AD Ferroviaria	3Otă
-Associação Desportiva de Fornos de Algodres|A.D. Fornos de Algodres	3Ot
+Associação Desportiva de Fornos de Algodres|A.D. Fornos de Algodres	3Otǁ
 AD Fundación Logroñés	3Otă
 Adgar 360	3ABT
-Associação Desportiva de Grijó|AD Grijó	3Ot
+Associação Desportiva de Grijó|AD Grijó	3Otǁ
 Ad Grimmonbrug	3o
 AD Guanacasteca	3t
 AD Guíxols	3Otă
@@ -437,10 +440,10 @@ Adlerhorn	2m
 Adler I	3N
 Adler II	3N
 Adler Mönchgut	3N
-SC Adler Pankow|Adler Pankow	3Ot
+SC Adler Pankow|Adler Pankow	3Otǀ
 Planetário Adler|Adler Planetarium	2Bu
 Adlersberg	3m
-Adlershofer BC	3Ot
+Adlershofer BC	3Otǀ
 Adlerspitze	3m
 Adlerstein	3m
 Adler Trumpf	3M
@@ -457,13 +460,14 @@ Adlkofen	3ceĤ
 AD Llerenense	3Otă
 AD Lobón	3Otă
 AD Lorquí	3ă
-Associação Desportiva de Lousada|A.D. Lousada	3Ot
+Associação Desportiva de Lousada|A.D. Lousada	3Otǁ
 Adlwang	3ceĊ
 Adlyudryopokotarka	3r
-Associação Desportiva de Machico|A.D. Machico	3Ot
+Associação Desportiva de Machico|A.D. Machico	3Otǁ
+A.D. Machico	3ǁ
 Associação Desportiva de Macuácua|AD Macuácua	3t
 Admannshagen-Bargeshagen	3ceĤ
-Associação Desportiva de Marco de Canaveses 09|AD Marco 09	3Ot
+Associação Desportiva de Marco de Canaveses 09|AD Marco 09	3Otǁ
 AD Mar Menor-San Javier	3Otă
 Admas University College	3U
 Admas University College–Garowe	3U
@@ -515,8 +519,8 @@ Almirante Makarov|Admiral Makarov	2N
 Admiral Makarov	3N
 Admiral Makarov State Maritime Academy	3U
 Admiral Mann	3N
-Admiral Nakhimov	2N
 SS Almirante Nakhimov|SS Admiral Nakhimov|Almirante Nakhimov|Admiral Nakhimov	2N
+Admiral Nakhimov	2N
 Admiral Nevelskoi	3N
 Admiral Panteleyev	3N
 Ponte do Almirante|Admiral's bridge|Almirante|Admiral's	2Bo
@@ -538,8 +542,8 @@ Admiralty Group	3i
 Admiralty House	3Bk
 USS Admiralty Islands|USS Admiralty|Admiralty Islands	3N
 Admiralty University of Nigeria	3U
-Admiral Ushakov	3N
 Almirante Ushakov|Admiral Ushakov	3N
+Admiral Ushakov	3N
 Admiral Vasile Urseanu House, Bucharest	3Bu
 Admiral Vinogradov	3N
 Admiral von Trotha	3N
@@ -564,9 +568,10 @@ Adnan Menderes Stadium|Adnan Menderes	3E
 Ådnatun museum|Ådnatun	3u
 Adnet	3ceĊ
 Adneter Riedl	3m
-Associação Desportiva Nogueirense|A.D. Nogueirense	3Ot
+AD Ninense	3ǁ
+Associação Desportiva Nogueirense|A.D. Nogueirense	3Otǁ
 Ådnøyna	3i
-ADO '20	3Ot
+ADO '20	3Otǁ
 Adobe Bridge	2Bo
 Adobe Castle	3Bk
 Adobe Museum of Digital Media	3u
@@ -578,7 +583,7 @@ Adolf Fredrik Church|Adolf Fredrik	3Bg
 Adolf-Jäger-Kampfbahn	3E
 German fleet tender Adolf Lüderitz|Adolf Lüderitz	3N
 Adolfo Ibáñez University|Adolfo Ibáñez	3U
-Adolfo Konder Futebol Clube	3bt
+Adolfo Konder Futebol Clube	3btǃ
 Adolfo López Mateos	2cn
 Adolfo Moreno	3cnŜ
 Adolfo Ruíz Cortines	2cnŜ
@@ -587,7 +592,7 @@ Adolfo Suárez Stadium|Adolfo Suárez	3E
 Adolf Reichwein	3N
 Adolfsbergs IK	3Ot
 Adolf Vinnen	3N
-Associação Desportiva Oliveirense|AD Oliveirense	3Ot
+Associação Desportiva Oliveirense|AD Oliveirense	3Otǁ
 Adolphe Bridge|Adolphe	2Bo
 Adolphe	3N
 Adolphus Lake|Adolphus	3L
@@ -624,16 +629,16 @@ Adornes Estate	3u
 Adoru	3cfš
 A dos Cunhados	3ceŭ
 A dos Francos	3ceŭ
-Associação Desportiva Limianos|AD Os Limianos	3Ot
+Associação Desportiva Limianos|AD Os Limianos	3Otǁ
 Rio Adour|Adour	1r
 Adour	3N
-Associação Desportiva Ovarense|A.D. Ovarense	3Ot
+Associação Desportiva Ovarense|A.D. Ovarense	3Otǁ
 Adovsky Gully	3r
 AD Parla	3Otă
-Associação Desportiva Penamacorense|A.D. Penamacorense	3Ot
-Associação Desportiva Pontassolense|A.D. Pontassolense	3Ot
-Associação Desportiva de Ponte da Barca|A.D. Ponte da Barca	3Ot
-Associação Desportiva Portomosense|A.D. Portomosense	3Ot
+Associação Desportiva Penamacorense|A.D. Penamacorense	3Otǁ
+Associação Desportiva Pontassolense|A.D. Pontassolense	3Otǁ
+Associação Desportiva de Ponte da Barca|A.D. Ponte da Barca	3Otǁ
+Associação Desportiva Portomosense|A.D. Portomosense	3Otǁ
 Adra River|Adra	3r
 Adra	3aceīĿ
 Adra CF	3ă
@@ -692,7 +697,7 @@ AD Sabiñánigo	3Otă
 AD Sagrada Cena	3ă
 AD Sagrada Familia	3t
 AD San Clemente	3ă
-Associação Desportiva Sanjoanense|A.D. Sanjoanense	3Ot
+Associação Desportiva Sanjoanense|A.D. Sanjoanense	3Otǁ
 A.D. San José	3ă
 AD San Juan	3Otă
 A.D. Santa Bárbara	3t
@@ -777,8 +782,8 @@ Adwick le Street	3ceİ
 Adwolf	3cnƇƴ
 Adıyaman University|Adıyaman	3U
 Adıyaman Archaeological Museum|Adıyaman Archaeological	3Bu
-Adıyaman FK	3t
-Adıyamanspor	3t
+Adıyaman FK	3tǁ
+Adıyamanspor	3tǁ
 Adyanpara Falls|Adyanpara	3BC
 Adyar River|Adyar	2r
 Adyar Ananda Bhavan	3M

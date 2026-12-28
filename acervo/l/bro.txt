@@ -43,9 +43,9 @@ Broadview Heights	3cnƇ
 Broadview Historical Museum|Broadview Historical	3u
 Broadview Park	3cnƇƖ
 Broad Walk	3Bo
+USS Broadwater|Broadwater	3N
 Broadwater National Park|Broadwater	3BP
 Broad Water	3L
-USS Broadwater|Broadwater	3N
 Ponte da Broadway|Broadway Bridge|Broadway	3Bo
 Broadway Bridge|Broadway	2Bo
 The Broadway	3M
@@ -83,10 +83,10 @@ Broch of Yarrows	3BT
 Brochów	3ceŬ
 Brochøya	3i
 Bro Church	3Bg
+USS Brock|Brock	3N
 Ilha Brock|Brock Island|Brock	2i
 Brock University|Brock	2U
 River Brock|Brock	3r
-USS Brock|Brock	3N
 Mount Brock|Brock	3m
 Brock Crags	3m
 Brockdorff-Palais	3k
@@ -313,8 +313,8 @@ Bronte Lagoon	3L
 Brontë Parsonage Museum|Brontë Parsonage	3Bu
 Bronte Railway Museum|Bronte Railway	3u
 USS Brontes|Brontes	3N
-Rio Bronx|Bronx River|Bronx	2r
 USS Bronx|Bronx	3N
+Rio Bronx|Bronx River|Bronx	2r
 The Bronx	2cn
 BronxArtSpace	3Bu
 Bronx Children's Museum|Bronx Children's	3Bu
@@ -334,8 +334,8 @@ Monte Bronzone|Bronzone	3m
 Brook Island|Brook	3i
 Brook	3N
 Brookdale	2cnƇƓƨư
-Mount Brooke|Brooke	3m
 USS Brooke|Brooke	3N
+Mount Brooke|Brooke	3m
 Brooke	3ceİ
 Brooke Bond	3M
 Mount Brooker|Brooker	3m
@@ -355,8 +355,8 @@ Brooklands Museum|Brooklands	3Bu
 Brooklawn	3cnƇƨ
 Brooklet	3cnƇƗ
 Brookline	3cnƇ
-Brooklyn Museum|Brooklyn	1Bu
 USS Brooklyn|Brooklyn	2N
+Brooklyn Museum|Brooklyn	1Bu
 Brooklyn Island|Brooklyn	3i
 Brooklyn FC|Brooklyn	2Ot
 Brooklyn	1cnŦƙƜƢƬƶ
@@ -382,8 +382,8 @@ Brookmont	3cnƇơ
 Brookneal	3cnƇƴ
 Brook Park	3cnƇ
 Brookridge	3cnƇƖ
-Brooks Falls|Brooks	3BC
 USS Brooks|Brooks	3N
+Brooks Falls|Brooks	3BC
 Brooks Island|Brooks	3i
 Brooks Mountain|Brooks	3m
 Mount Brooks|Brooks	3m
@@ -405,11 +405,11 @@ Brooksville Railroad Depot Museum|Brooksville Railroad Depot	3u
 Brooktrails	3cnƇƓ
 Brookville	2cnƇƜƫƬƯ
 Brookwood	3cnƇƐ
-Broom Bridge|Broom	3Bo
 River Broom|Abhainn Bhraoin|Broom	3r
+Broom Bridge|Broom	3Bo
 Broomall	3cnƇƯ
-Mount Broome|Broome	3m
 USS Broome|Broome	3N
+Mount Broome|Broome	3m
 HMAS Broome|Broome	3N
 Broome	3cċ
 Broom Fell	3m
@@ -475,8 +475,8 @@ Brøttum Church|Brøttum	3Bg
 Brou	3ceĮ
 Brouckerque	3ceĮ
 Brouffe	3r
-Brough Castle|Brough	3Bk
 USS Brough|Brough	3N
+Brough Castle|Brough	3Bk
 Brough	3ceİ
 Castelo de Brougham|Brougham Castle|Brougham	2Bk
 Brougham Hall	3Bu
@@ -485,8 +485,8 @@ Brough Holm	3i
 Brough Nunatak	3m
 Brough of Birsay	3i
 Broughshane	3ceİ
-Broughton Castle|Broughton	3Bku
 Ilha Broughton|Broughton Island|Broughton	3i
+Broughton Castle|Broughton	3Bku
 Broughton River|Broughton	3r
 Broughton Island|Broughton	2i
 Broughton	2ceİ
@@ -525,15 +525,15 @@ Brovst	3ceĥ
 Broward Estates	3cnƇƖ
 Browar Łomża|Łomża Brewery	3M
 Bro Warok	3N
+USS Brown|Brown	3N
+Lac Brown|Brown	3L
 Universidade Brown|Brown University|Brown	1U
 Brown Peak|Brown	2m
 Mount Brown|Brown	2m
 Brown Mountain|Brown	2m
-USS Brown|Brown	3N
 Brown Island|Brown	3i
 Brown Lake|Brown	3L
 Brown River|Brown	3r
-Lac Brown|Brown	3L
 Lake Brown|Brown	3L
 Brown Palace|Brown	3Bk
 Brown and Haley	3M

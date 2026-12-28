@@ -91,7 +91,7 @@ Bad Ems	3ceĤ
 FC Baden|Baden	2Ot
 Baden	2NcenĮƇơƯ
 Bádenas	3ceī
-SC Baden-Baden|Baden-Baden	3Ot
+SC Baden-Baden|Baden-Baden	3Otǀ
 Baden-Baden	3ceĤ
 Baden-Baden transmitter	3T
 Bad Endbach	3ceĤ
@@ -131,8 +131,8 @@ Bad Füssing	3ceĤ
 Bad Gams	3ceĊ
 Bad Gandersheim	3ceĤ
 Bad Gastein	3ceĊ
-Ilha Badger|Badger Island|Badger	3i
 USS Badger|Badger	3N
+Ilha Badger|Badger Island|Badger	3i
 HMS Badger|Badger	3N
 SS Badger|Badger	3N
 Badger Mountain|Badger	2m
@@ -305,8 +305,8 @@ Bad Tennstedt	3ceĤ
 Bad Tölz	3ceĤ
 Bad Tölz city museum|Bad Tölz city	3u
 Bad Traunstein	3ceĊ
-Badu Island|Badu	3i
 Rio Badu|Badu River|Badu	3r
+Badu Island|Badu	3i
 Badu Bridge|Badu	3o
 Badu	3acĞ
 Bad Überkingen	3ceĤ

@@ -7,8 +7,8 @@ Besalú Bridge|Besalú	3Bo
 Besalú	3ceī
 Besana in Brianza	3ceł
 Besançon Cathedral|Besançon	2Bg
-Besançon FC|Besançon	3Ot
-Besançon Racing Club|Besançon R.C.	2Ot
+Besançon FC|Besançon	3Otǀ
+Besançon Racing Club|Besançon R.C.	2Otǀ
 Besano	3ceł
 Besao	3acŪ
 Mount Besar|Besar	2mv
@@ -19,8 +19,8 @@ Besate	3ceł
 Be'sat Kermanshah F.C.|Be'sat Kermanshah	3t
 Besaya River|Besaya	3r
 Besbes	3cf
-Besboro Island|Besboro	3i
 USS Besboro|Besboro	3N
+Besboro Island|Besboro	3i
 Besbre	2r
 Bescanó	3ceī
 Mount Besch|Besch	3m
@@ -65,11 +65,13 @@ Besiberri Nord	3m
 Besiekiery Castle|Besiekiery	3Bk
 Besigheim	3ceĤ
 Beşikdüzü	3acƃ
-Beşikdüzüspor	3t
+Beşikdüzüspor	3tǁ
 Vodafone Park|Beşiktaş Stadium|Beşiktaş	2E
 Beşiktaş Cat Museum|Beşiktaş Cat	3u
 FC Beșiktaș Chișinău|Beșiktaș Chișinău	3Ot
 Beşiktaş İnönü Stadyumu|BJK İnönü Stadium|BJK İnönü	2E
+Beşiktaş Jimnastik Kulübü|Beşiktaş J.K.	1ǁ
+Beşiktaş U21	3ǁ
 Beşiri	3acƃ
 Besisahar	3acť
 Beška	3ceiű
@@ -100,7 +102,7 @@ Besna Kobila	3m
 Besnate	3ceł
 Besné	3ceĮ
 Besni	3acƃ
-Besnispor	3t
+Besnispor	3tǁ
 Bešnjaja	3m
 BeSoccer CD UMA Antequera	3ă
 Besokatra River|Besokatra	2r
@@ -200,3 +202,4 @@ Besuki	3acļ
 Besuki Satu	3acļ
 Beswān	3acĿ
 Besyadetski Palace, Lviv	3Bk
+Beşyüzevlerspor	3ǁ

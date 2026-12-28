@@ -12,7 +12,7 @@ O Baiano Fantasma	3fĀ
 O Baile da Ópera|Opera Ball	3fĊ
 O Baile no Moulin de la Galette|Bal du moulin de la Galette	2q
 O Bairro da Fonte	3Sr
-OBAKEIDORO!	3gj
+OBAKEIDORO!	3gjƉƊƋ
 Obake no Mūra-chan	3M
 Obake no Q-tarō	3Sad
 Obake Zukan	3l
@@ -47,11 +47,11 @@ O Barão|The Baron	3ftĄ
 O Barão de Lavos	3l
 O Barão Joseph Vialètes de Mortarieu|Portrait of Baron Joseph-Pierre Vialetès de Mortarieu	3q
 O Barão Otelo no Barato dos Bilhões	3bfĂĊ
-O Bárbaro e a Gueixa|The Barbarian and the Geisha	2f
+O Bárbaro e a Gueixa|The Barbarian and the Geisha	2fƇ
 O Barba Ruiva|Red Beard	2fď
 O Barbeiro que se Vira	3bfĊ
 O barco baleeiro|Whalers	3q
-O Barco das Ilusões|Show Boat	2fď
+O Barco das Ilusões|Show Boat	2fďƇ
 O barco-lavandaria de Pont de Charenton|The Laundry Boat of Pont de Charenton	3q
 O Bar da TV|The Bar	2SrĔ
 O Barril de Amontillado|The Cask of Amontillado	2l
@@ -67,7 +67,7 @@ Citizen Havel|Občan Havel	3fă
 Obchod na Korze|The Shop on Main Street	2Č
 Obcy musi fruwać	3fāĊ
 Obcy w lesie	3Ă
-Obduction	3gjĜ
+Obduction	3gjĜƊƌ
 The Obdurate Father	3f
 Obeah!	3ft
 O Beautiful Night	3fĄĊ
@@ -129,8 +129,8 @@ OBEX	3fs
 Obey Giant	3Ą
 Obey Me!	3gją
 Obey The Law	3f
-Obezyanki v opere	3f
-Obezyanki, vpered	3f
+Obezyanki v opere	3fƈ
+Obezyanki, vpered	3fƈ
 OB & GY	3Srĕ
 Obhishopto Nighty	3fĄĊđ
 O Bicho-da-Seda|The Silkworm	2lě
@@ -147,7 +147,7 @@ Obiteljski album	3f
 Obits	3lėę
 Obituary	2SlrĚ
 The Obituary of Tunde Johnson	3fĄ
-Obitus	3gjĠġ
+Obitus	3gjĠġƉ
 Obi-Wan Kenobi	2ev
 Obix	3P
 OBJ	3P
@@ -162,7 +162,7 @@ Objection, My Lord!	3Sr
 The Objective	2Jfstă
 Objective 500 Million	3fČ
 Objective: Atlanta	3jk
-Objective, Burma!	2fċČ
+Objective, Burma!	2fċČƇ
 Objective-J	3P
 Objective: Kursk	3gj
 Objective Moscow	3jk
@@ -188,6 +188,7 @@ ObjVlisp	3P
 ObjVProlog	3P
 OBKB	3Sr
 Oblaci	3f
+Obladi oblada	3Ɓ
 Oblak u službi zakona	3Scr
 O blanco e o preto|The White and the Black	3q
 Obława	3fĄČđ
@@ -200,17 +201,17 @@ Oblique	3ă
 Estratégias oblíquas|Oblique Strategies	3jk
 Obliterate!	3gj
 Obliterated	3NSr
-Obliterator	3gj
-Oblitus mortis	3gj
+Obliterator	3gjƌ
+Oblitus mortis	3gjƊƌ
 Oblívio	3ę
-Oblivion|The Elder Scrolls IV: Oblivion	1lāăđĜ
+Oblivion|The Elder Scrolls IV: Oblivion	1lāăđĜž
 Oblivion 2: Backlash	3fsāč
 Oblivion Battery	3M
-Oblivion Lost	3gjğ
-Oblivion Override	3gjĠ
+Oblivion Lost	3gjğƊ
+Oblivion Override	3gjĠƊƌ
 Oblivion: Stories	3l
 Oblivion Verses	3fĄ
-Oblivious	3Sr
+Oblivious	3SrŽ
 The Oblivious Girl and the Maidenly Man	3M
 Oblo	3p
 Oblomok imperii|Fragment of an Empire	2f
@@ -226,8 +227,10 @@ O Bobo Chamado Dom João da Áustria|The Jester Named Don John of Austria	3q
 O Bobo da Rainha|The Queen's Fool	3l
 O Bobo do Rei	3bfĊ
 O bobo Sebastián de Morra|Portrait of Sebastián de Morra	3q
-Obocchama-kun	3Mgj
+Obocchama-kun	3Mgjƌ
 O Boémio|The Bohemian	3q
+Oboeteru.	3Ɓ
+Oboetete ii yo/DuDiDuWa*lalala	3Ƅ
 O Bofe	3hr
 OB OK	3ScrĂ
 Obokoi Majo wa Majiwaritai!	3M
@@ -236,8 +239,9 @@ O Bolha	3Sr
 O Bolo	3bf
 O Bombeiro Sam|Fireman Sam	1Sd
 O Bom Burguês|The Good Bourgeois	3bfĂ
+O Bom É Que Passa	3ſ
 O Bom Marido	3bfĂĊ
-O Bom Pastor|Going My Way|The Good Shepherd	1qăċĎ
+O Bom Pastor|Going My Way|The Good Shepherd	1qăċĎƇ
 O Bom Rebelde|Good Will Hunting	1fā
 O Bom Soldado Švejk|The Good Soldier Švejk	1l
 Obon Brothers	3fĄ
@@ -264,6 +268,7 @@ Obras escolhidas de Mao Tsé-Tung|Selected works of Mao Zedong	3l
 O Brasil É aqui	3Shrĉ
 O Brasileiro João de Souza	3bf
 O Brasil na Batalha do Atlântico	3bfĄ
+O Brasil Vai Conquistar o Seu Coração	3ſ
 Obras maestras del terror	3ft
 Obras Póstumas	3l
 Obratnaya svyaz	3fĊ
@@ -279,7 +284,8 @@ Obretesh v boyu	3f
 Obridjie	3jk
 O'Brien	3Sr
 O'Brien's Busy Day	3f
-Obrigado a Matar|A Lawless Street	2bfăč
+Obrigado a Matar|A Lawless Street	2bfăčƇ
+Obrigado, Brasil	3ſ
 Obrigado, Doutor	3bf
 Obrigado por Fumar|Thank You for Smoking	2făĊ
 O Brioche|The Brioche	3q
@@ -290,15 +296,16 @@ The Obscene Bird of Night	3l
 Obscene Family	3Ą
 Obscene Mirror	3ftĂ
 Obscene Scholar	3Ą
-ObsCure	3gjĜ
-ObsCure II	3gjĆĜ
+ObsCure	3gjĜƊƌ
+Obscured by Clouds	3Żƃ
+ObsCure II	3gjĆĜƉƊƌ
 The Obscure Spring	3fĄ
-Obscuritas	3gj
+Obscuritas	3gjƊƌ
 Obscuro Barroco	3fĄ
 Obselidia	3fĄ
 Observance	3Ą
 Observar e Absorver|Observe and Absorb	3Ą
-Observation	3gjĜ
+Observation	3gjĜƊ
 Observationes Botanicae	3l
 Observationes Medicae	3l
 Observation on the Spot	3lĚ
@@ -309,40 +316,46 @@ Observatório da Imprensa	3Shrĉ
 Observatorul de Nord	3J
 Observe and Report	2făĊ
 The Observer|Weekly Observer	2J
-Observer	2gjpĚĜ
+Observer	2gjpĚĜƉƊ
 Observer-Reporter	3J
 The Observers	3lĚ
-Observer System Redux	3gjĜ
+Observer System Redux	3gjĜƉƊ
 Observing	3đ
 Obsesión	2SfrĖ
+Obsesionada	3Ƃ
 Obsesión de venganza	3fĀ
 Obsess	3NSr
 Uma Obsessão Indecente|An Indecent Obsession	3l
-Obsessed	1SfrĂăĄđĔ
+Obsessed	1SfrĂăĄđĔƁ
 Vereda da Salvação|The Obsessed of Catale	3f
-Obsession	1SgjrāĂĄďđ
+Obsession	1SgjrāĂĄďđž
 Obsession: A Taste for Fear	3fĀ
 Obsession: Dark Desires	3Sr
+Obsessions	3Ž
 Obsession with Fire	3Sr
 Obsessive Compulsive Cleaners	3Sr
 Obsessive Fangirl Horror	2MSrĕ
 Obshchestvennoe Mnenie	3J
 OB Shift 2	3Scr
-Obsidian	3gj
+Obsidian	3gjƊƌ
 Manto Negro|Obsidian	3ĥ
 Obsluhoval jsem anglického krále|I Served the King of England	2făĊČď
 An Obsolete Altar	3Ą
+Obstacle 1	3Ž
 The Obstacle Is the Way	3l
 Obstetrician	3Sr
 The Obstinacy	3ăĊ
 An Obstinate Tooth	3f
+Obtener un sí	3Ƃ
 The Obtrusive Wife	3fĊ
 O Budismo Zen|The Way of Zen	3l
 O Buffet|Le Buffet	3q
 Obustava u strojnoj	3f
 O Busto de Gonçalves Dias	3Ę
 Obusuma Saburō Ekotoba	3q
+Obvious	3Ž
 Obvious Child	3fĄ
+Obviously	3Ž
 An Obvious Situation	3f
 Obywatel	3fĄ
 Obywatel Piszczyk	3fĀĊ

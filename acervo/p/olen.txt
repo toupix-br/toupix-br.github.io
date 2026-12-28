@@ -1,4 +1,5 @@
-Olen	3W
+Olen	3Wǵ
+Olena	3ȇ
 Olena Abaza	3m
 Olena Akhmatova	3Om
 Olena Akopyan	3EN
@@ -35,7 +36,7 @@ Olena Chekan	2a
 Olena Cherevatova	3E
 Olena Cherninka	3W
 Olena Chervonenko	3a
-Elena Y. Danko|Olena Danko	3Wp
+Elena Y. Danko|Olena Danko	3Wpǵ
 Olena Deinychenko	3EK
 Olena Demidova	3EĬ
 Olena Demyanenko	2d
@@ -46,7 +47,7 @@ Olena Diachenko	3E
 Olena Dmytrash	3E
 Olena Dmytruk	3E
 Olena Dranysh	3a
-Olena Duć-Fajfer	3W
+Olena Duć-Fajfer	3Wǵ
 Olena Dvornichenko	3E
 Olena Dzybchuk|Olena Dziubchuk	3E
 Olena Eduardivna Hladkykh	3p
@@ -84,7 +85,7 @@ Olena Hrebeniuk	3Om
 Olena Hrechanina	3cy
 Olena Hryhorivna Bieliaieva	3s
 Olena Hrytsyuk	3EN
-Olena Huseinova	3W
+Olena Huseinova	3Wǵ
 Olena Iashna	3ES
 Olena Ihorivna Kovzun	3cly
 Olena Illenko	3a
@@ -97,10 +98,10 @@ Olena Ivanovna Pometun	3cl
 Olena Ivanovna Skitsyuk	3p
 Olena Ivanovska	3cl
 Olena Jeremenko|Olena Yeremenko	3a
-Olena Kalytiak Davis	3W
+Olena Kalytiak Davis	3Wǵ
 Olena Karakuts	3E
 Olena Karetnyk	3d
-Olena Karpenko	32WclmĀķ
+Olena Karpenko	32WclmĀķǵ
 Olena Kasavina	3p
 Olena Kashpur	3clt
 Olena Katulska	3Om
@@ -118,7 +119,7 @@ Olena Koltsova	3E
 Olena Kolyadenko	3m
 Olena Kompan	3ě
 Olena Kondratiuk	3p
-Olena Kosach	3W
+Olena Kosach	3Wǵ
 Olena Koshova	3W
 Olena Kostevych	2E
 Olena Kotykova	3cl
@@ -126,7 +127,7 @@ Olena Kovalenko	3cl
 Olena Kovtun	3E
 Olena Krasovska	3Eī
 Olena Kravatska	2E
-Olena Kravets	3amě
+Olena Kravets	3aměǳ
 Olena Kremzer	3E
 Olena Krushynska	3cl
 Olena Kryvonosova	3EV
@@ -134,6 +135,7 @@ Olena Kryvoruchkina	3cyě
 Olena Kryvytska	3E
 Ołena Kulczycka|Olena Kulchytska	3p
 Olena Kunze	3m
+Olena Kurbanova	3ǲ
 Olena Kurta	3a
 Olena Kushpler	3mĨ
 Olena Kyrpot	3ET
@@ -149,7 +151,7 @@ Olena Lutsenko	3m
 Olena Lymar	3EFj
 Olena Lytovchenko	3W
 Olena Makarova	3cl
-Olena Maksimenko	3W
+Olena Maksimenko	3Wǵ
 Olena Manankova	3EV
 Olena Marchenko	3W
 Olena Marina	3cl
@@ -236,7 +238,7 @@ Olena Sobchuk	3Eī
 Olena Starikova	2EĬ
 Olena Stashchuk	3EK
 Olena Stefanska	3a
-Olena Stepaniv	3ě
+Olena Stepaniv	3ěǽ
 Olena Stepanivna Kyrychenko	3p
 Olena Stepova	3W
 Olena Stetskiv	3E
@@ -246,7 +248,7 @@ Olena Surmiak-Kozarenko	3W
 Olena Svyrydova	3EK
 Olena Sych	3EV
 Olena Sydorenko	3EV
-Olena Teliha	2W
+Olena Teliha	2Wǵ
 Olena Telna	3EFj
 Olena Teplytska	3Ĕě
 Olena Tkachuk	3E
@@ -288,13 +290,14 @@ Olena Zelenska	1ar
 Olena Zemlyana	3EFj
 Olena Zherzherunova	3EK
 Olena Zhupina	3E
-Olena Zhurlyva	3W
+Olena Zhurlyva	3Wǵ
 Olena Zhydkova	3EX
 Olena Zubko	3ES
 Olena Zubrilova	2E
 Olena Zvychaĭna	3W
 Olena Zynov'yeva	3E
 Olen Cesari	3m
+Olendzki	3Ȅ
 Ole Nesvik	3p
 Ole Neumann	3m
 Oleng Panatidis	3E
@@ -306,11 +309,13 @@ Ole Nilsen Ravna	3Q
 Ole Nilssen	3m
 Olenka Carrasco	3W
 Olenka Freire Gréve	3r
-Olenka Zimmermann	3a
+Olenka Fuschich	3Ǵ
+Olenka Zimmermann	3aǴ
 Ole Nordgaard	3cy
 Ole Nørskov Sørensen	3E
 Olen Steinhauer	3W
 Olen Underwood	3EĪ
+Olenus Calenus	3ǻ
 Ole Nydahl	2W
 Ole Nygård	3E
 Ole Nymoen	3Wě

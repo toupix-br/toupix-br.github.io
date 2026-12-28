@@ -3,20 +3,20 @@ Mary MacArthur	3acl
 Mary MacCarthy	3Wp
 Mary MacDonald	3W
 Mary MacGregor	3m
-Mary Mack	3am
-Mary Mackellar	3W
+Mary Mack	3amǳ
+Mary Mackellar	3Wǵ
 Mary Mackenzie	3Oam
-Mary Mackey	3W
+Mary Mackey	3Wǵ
 Mary Mackie	3W
 Mary MacKillop	2ė
 Mary MacKinnon	3p
 Mary MacLane	3Waě
-Mary MacLaren	3a
+Mary MacLaren	3aǷ
 Mary Maclean	3p
 Mary MacLean Hindmarsh	3cly
 Mary MacLeod	3Wa
 Mary Macmaster	3m
-Mary MacPherson	3W
+Mary MacPherson	3Wǵ
 Mary MacQueen	3p
 Maria Madalena|Mary Magdalene	1ė
 Mary Mageau	3Wm
@@ -30,15 +30,15 @@ Mary Makhatho	3a
 Mary Malahlela|Mary Malahele-Xakana	3Ĕ
 Mary Mallen	3a
 Mary Malone	3WaclmpĨ
-Mary Mambwe	3EFj
+Mary Mambwe	3EFjǪ
 Mary Mandelin	3W
 Mary Mannering	3a
 Mary Manning	3Wdp
 Mary Mann Page Newton Stanard|Mary Newton Stanard	3Wě
 Mary Manuel Lisa	1Q
-Mary Mapes Dodge	2WĴ
+Mary Mapes Dodge	2WĴǵ
 Mary Maples Dunn	3ě
-Mary Mara	3a
+Mary Mara	3aǷ
 Mary Maranti	3m
 Mary Marble	3a
 Mary Marcy	3W
@@ -48,7 +48,7 @@ Mary Margaret Conway	3W
 Mary Margaret Francis	1W
 Mary Margaret Gore Spicer	3p
 Mary Margaret Heaton	3W
-Mary-Margaret Humes	3a
+Mary-Margaret Humes	3aǷ
 Mary Margaret MacLean	3W
 Mary Margaret McBride	3W
 Mary Margaret O'Hara	3am
@@ -59,7 +59,7 @@ Mary Marshall Dyer	3W
 Mary Marshall Seaver	3E
 Mary Martha Pearson	3p
 Mary Martha Sherwood	3WĴ
-Mary Martin	1amps
+Mary Martin	1ampsǷ
 Mary Martlew	3a
 Mary Mary	1m
 Mary Marzke	3cě
@@ -69,16 +69,16 @@ Mary Massart	3a
 Mary Massey	3ě
 Mary Masters	3W
 Mary Matalin	3a
-Mary Mathews Adams	3W
+Mary Mathews Adams	3Wǵ
 Mary Matilda Betham	3W
 Mary Matsuda Gruenewald	3W
 Mary Matsuyama	3a
 Mary Mattatall	3E
 Mary Mattingly	3s
-Mary Maud Dunn Wright	3W
+Mary Maud Dunn Wright	3Wǵ
 Mary Maude	3a
 Mary Maud Page	3Qclpy
-Mary Maurice	1a
+Mary Maurice	1aǷ
 Mary Maverick	3Wě
 Mary Maxine Larisey	3cly
 Mary Maxwell Campbell	3Wm
@@ -88,7 +88,7 @@ Mary Mayo Crenshaw	3W
 Mary May Robertson	1Ĕ
 Mary Mazzio	3ESd
 Mary Mazzio-Manson	3ES
-Mary McAleese	1W
+Mary McAleese	1WǺ
 Mary McAllister	3a
 Mary M. Cameron	1cy
 Mary McAnally	3ET
@@ -106,7 +106,7 @@ Mary McCaslin	3m
 Mary McCleary	3p
 Mary McConkey	3EN
 Mary McConneloug	3EĬ
-Mary McCormack	2a
+Mary McCormack	2aǷ
 Mary McCormic	3Om
 Mary McCreary	3m
 Mary McCrossan	3p
@@ -116,6 +116,7 @@ Mary McDermott	3W
 Mary McDonagh	3W
 Mary McDonald	3Em
 Mary McDonald-Lewis	3a
+Mary McDonnell	2Ƿ
 Mary McEvoy	3ap
 Mary McFadden	3e
 Mary McGarry Morris	3W
@@ -144,7 +145,7 @@ Mary McPartlan	3m
 Mary M. Crawford	3Ĕ
 Mary McVeigh	3EFj
 Mary McVicker Booth	3a
-Mary Meade	3a
+Mary Meade	3aǷ
 Mary Medd|Mary Beaumont Medd	3r
 Mary Meek Atkeson	3W
 Mary Meerson	3n
@@ -152,7 +153,7 @@ Marymegan Daly	3cy
 Mary Meigs	3Wp
 Mary Meijer-van der Sluis	3E
 Mary Meijs	3p
-Mary Meilak	3W
+Mary Meilak	3Wǵ
 Mary Mei Loc Wu	3mĨ
 Mary Melan	3Oam
 Mary Melfi	3W
@@ -160,7 +161,7 @@ Mary Mellish	3a
 Mary Mellor	3Wě
 Mary Melwood	3W
 Mary Mendum	3Qcly
-Mary Mensah	3EFjī
+Mary Mensah	3EFjīǪ
 Mary Meriam	3W
 Mary Merrall	3a
 Mary Mersch	3a
@@ -173,9 +174,9 @@ Mary Michael Patterson	3a
 Mary Michael Shelley	3s
 Mary Michailidou	3c
 Mary Michon	3Wad
-Mary Midgley	2W
+Mary Midgley	2Wǽ
 Mary Mildmay	3W
-Mary Miles Minter	2a
+Mary Miles Minter	2aǷ
 Mary Miliaresi	3a
 Mary Millar	3a
 Mary Millben	3m
@@ -195,8 +196,8 @@ Mary M'Mukindia	3cl
 Mary Moder	3a
 Mary Mohler	3EN
 Mary Molek	3W
-Mary Mollineux	3W
-Mary Monck	3W
+Mary Mollineux	3Wǵ
+Mary Monck	3Wǵ
 Mary Monica Pulver Kuhfeld	3W
 Mary Monroe	3W
 Mary Montgomery	3EN
@@ -210,10 +211,10 @@ Mary Morez	3p
 Mary Morgan	1Wa
 Mary Morgan-Richards	3cy
 Mary Morison	3W
-Mary Morison Webster	3W
+Mary Morison Webster	3Wǵ
 Mary Morrill	3W
 Mary Morris	1WaĔ
-Mary Morris Knowles	3W
+Mary Morris Knowles	3Wǵ
 Mary Morrison	3Om
 Mary Morrissey	2W
 Mary Morrissy	3W
@@ -224,17 +225,18 @@ Mary Moser	2p
 Mary Moss	3W
 Mary Mostert	3W
 Mary Mothersill	3f
-Mary Mouser	2a
+Mary Mouser	2aǲǷ
 Mary Movsisyan	3m
 Mary Mozeen	3Oam
 Mary M. Purser	3p
 Mary Mrozińska	3a
 Mary M. Shirley	3cl
+Mary Msukuma	3ǳ
 Mary M. Talbot	3W
 Mary Mudie	3W
 Mary Muenchhoff	3m
 Mary Muhsal	3a
-Mary Mulenga	3EFj
+Mary Mulenga	3EFjǪ
 Mary Mulhare	3Eī
 Mary Munanu	3E
 Mary Munive	3Ĕ
@@ -246,6 +248,6 @@ Mary Murphy	1WamĀ
 Mary Murtfeldt|Mary Esther Murtfeldt	3Wcly
 Mary Musani	3Eī
 Mary Musoke	3E
-Mary Mwakapila	3EFj
+Mary Mwakapila	3EFjǪ
 Mary Myers	3c
 Mary Myint	3a

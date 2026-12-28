@@ -14,10 +14,10 @@ Juan Aballí	3E
 Juan Abalos de Mendoza	3Q
 Juan Abando Urrejola	3W
 Juan A. Baptista|Juan Alfonso Baptista	3a
-Juan Abarca	3CEFWmuĩ
+Juan Abarca	3CEFWmuĩǫ
 Juan Abarca Campal	3Ĕ
 Juan Abarca Cidón	3Ĕ
-Juana Barraza Samperio	3E
+Juana Barraza Samperio	3Eǰ
 Juan Abascal Fuentes	3s
 Juana Belén Gutiérrez de Mendoza	3W
 Juan Abellán	3E
@@ -26,19 +26,19 @@ Juan Abellán García-Muñoz	3ps
 Juan Aberle	3hm
 Juan A. Bernal Vega	3cy
 Juana Bertha Moscovish Holm	3a
-Juana Bignozzi	3W
-Juana Borrero	3Wp
+Juana Bignozzi	3Wǵ
+Juana Borrero	3Wpǵ
 Juan Abreu|Juan de Abreu	2EWpsĮ
 Juan Abugattás Abugattás|Juan Abugattás	3f
-Juana Burga Cervera|Juana Burga	3a
+Juana Burga Cervera|Juana Burga	3aǴ
 Juan Aburto	3W
 Juan A. Bussolini	3c
 Juana Camilión	3EK
 Juana Cangaro	3EFjĦ
 Juana Capetillo	3cy
 Juana Castellaro	3E
-Juana Castro|Juana Castro Muñoz	3W
-Juan Acedo	3EF
+Juana Castro|Juana Castro Muñoz	3Wǵ
+Juan Acedo	3EFǦ
 Juan Acedo y Rico	3W
 Juan Acereto	3m
 Juan Acevedo	3EWĮ
@@ -48,9 +48,9 @@ Juana Córdova	3s
 Juana Cortelezzi	3cl
 Juana Cortés Amunarriz	3W
 Juana Coscujuela	3W
-Juan Acosta	2EFamī
+Juan Acosta	2EFamīǨ
 Juana Cruz de la Casa	3E
-Juan Acuña|Xoán Acuña Naya|Juan Emmanuel Acuña Muñoz	2CEFg
+Juan Acuña|Xoán Acuña Naya|Juan Emmanuel Acuña Muñoz	2CEFgǦǫ
 Juan Adam de la Parra	3W
 Juan Adams	1EM
 Juan Adán	3s
@@ -58,11 +58,11 @@ Juana de Butrón	3Wm
 Juana de Ibarbourou	2W
 Juana de la Cruz|Juana de la Cruz Fernández	3W
 Juana de la Cruz Vázquez Gutiérrez	3W
-Juan Adelarpe Alonso|Juan Alonso	2EFgĤ
+Juan Adelarpe Alonso|Juan Alonso	2EFgĤǦ
 Juan A. Delgado	3cy
 Juan A. del Regato	3Ĕ
 Juana del Río	3a
-Juana de Maldonado	3Wm
+Juana de Maldonado	3Wmǵ
 Juana de Santa Catarina	3m
 Juana de Vega	3W
 Juana Díaz	3EK
@@ -70,11 +70,11 @@ Juana Dib	3W
 Juan Adolfo Carrizo	3Eī
 Juan Adolfo Singer	3W
 Juan Adolfo Turri	3E
-Juana Dolores Romero Casanova	3Wa
+Juana Dolores Romero Casanova	3Waǵ
 Juana Doña Jiménez|Juana Doña	3W
-Juan Adrián Ríos	3EF
+Juan Adrián Ríos	3EFǫǬ
 Juan Adriansens	3Wp
-Juan Adriel Ochoa	3EF
+Juan Adriel Ochoa	3EFǫǬ
 Juan Adsuara|Juan Bautista Adsuara	3s
 Juana Durán-Luz	3cy
 Juan Aebi	3p
@@ -85,7 +85,7 @@ Juana Fabra Barrachina	3m
 Juana Fe	3m
 Juana Fernández	3EĬ
 Juana Fernández Alonso	3cl
-Juana Fonseca	3EFj
+Juana Fonseca	3EFjǫ
 Juana Francés	3p
 Juana Francisca Rubio	3p
 Juan Agapito y Revilla	3rě
@@ -97,18 +97,18 @@ Juana Gil	3a
 Juana G. Infantes Vera	3cly
 Juana Ginzo	3a
 Juana González	3p
-Juán Agostino Alberti	3EF
+Juán Agostino Alberti	3EFǨ
 Juan Agosto	3EĮ
 Juana Granados de Bagnasco	3cl
 Juan Agraz	3W
 Juana Guarderas	3a
-Juan Agüayo	3EF
-Juan Agudelo	2EF
-Juan Aguilar|Juan Aguilar Orzuza	3CEFU
+Juan Agüayo	3EFǫǬ
+Juan Agudelo	2EFǫǬǮ
+Juan Aguilar|Juan Aguilar Orzuza	3CEFUǫ
 Juan Aguilar Catena	3W
-Juan Aguilera	3EFT
-Juan Aguilera Núñez	3EFĤ
-Juan Aguinaga	3EF
+Juan Aguilera	3EFTǫǮ
+Juan Aguilera Núñez	3EFĤǦ
+Juan Aguinaga	3EFǫ
 Juan Aguirre	3mu
 Juan Luis Aguirre Barco|Juan Aguirre	3ES
 Juan Aguirre y González	3W
@@ -122,10 +122,10 @@ Juan A. Hernández	1cy
 Juana Hidalgo	3a
 Juan A. Holley	3cy
 Juanahu Karajá	3d
-Juan Ahuntchaín	3CEF
+Juan Ahuntchaín	3CEFǨ
 Juana Ida Stocker	3ET
 Juan Aimar	3EFĦ
-Juana Inés de la Cruz|Sor Juana Inés	1Wcflmt
+Juana Inés de la Cruz|Sor Juana Inés	1Wcflmtǵ
 Juan Aísa	3EK
 Juan A. Jiménez	1cy
 Juana J. Marín Saura	3W
@@ -139,39 +139,39 @@ Juan Alanís	3EN
 Juan Alarcón	3E
 Juan Alarcón Hernández	3W
 Juan Álava	3mu
-Juan Alayo	3CEF
+Juan Alayo	3CEFǫ
 Juan Alba	3ı
 Juan Alban	3mķ
 Juan Albarellos Berroeta	3W
-Juan Alberto Acosta	3EFĤ
+Juan Alberto Acosta	3EFĤǨ
 Juan Alberto Aguilar García	3EK
-Juan Alberto Bustillo	3EF
+Juan Alberto Bustillo	3EFǦ
 Juan Alberto Capurro	3Wr
 Juan Alberto Castro|Juan Castro	1EFĦ
 Juan Alberto Correa	3cy
-Juan Alberto Cruz	1EF
+Juan Alberto Cruz|Juan Cruz Murillo	1EFǫǯ
 Juan Alberto de Burgos	3a
 Juan Alberto Díaz López	3W
 Juan Alberto Escobar Zúñiga	3m
-Juan Estrada|Juan Alberto Estrada|Juan Eusebio Estrada	3EFgpĦ
-Juan Alberto Fernández Argüelles	3EF
+Juan Estrada|Juan Alberto Estrada|Juan Eusebio Estrada	3EFgpĦǘ
+Juan Alberto Fernández Argüelles	3EFǦ
 Juan Alberto Fuentes	3Wě
-Juan Alberto Gutiérrez	1EFg
+Juan Alberto Gutiérrez	1EFgǫ
 Juan Alberto Iannuzzi	3ES
 Juan Alberto Mateyko	3a
 Juan Alberto Melgar Castro	3ĝ
 Juan Alberto Merlos	3EĬ
 Juan Alberto Montes	3ě
 Juan Alberto Quilici	3ě
-Juan Alberto Ramírez	1EF
+Juan Alberto Ramírez	1EFǫǬ
 Juan Alberto Rodríguez Ibarra	3EV
 Juan Alberto Rosas	3EU
 Juan Alberto Sánchez	1ct
-Juan Alberto Schiaffino	2C
+Juan Alberto Schiaffino	2CǝǤǯ
 Juan Alberto Schnack	3cy
 Juan Alberto Sobrino	3a
 Juan Alberto Soler	3d
-Juan Alberto Taverna	3EFĦ
+Juan Alberto Taverna	3EFĦǘ
 Juan Albert Viloca	3ET
 Juan Alborch Miñana	3hmĨ
 Juan Alborná Salado	3W
@@ -184,13 +184,13 @@ Juan Alcoba Fernández	3EW
 Juan Alderete	3mu
 Juan Aldovera	3a
 Juanita Lecaros Izquierdo|Juana Lecaros	3Wp
-Juan Alegría	3EF
+Juan Alegría	3EFǫ
 Juan Alejandro Abaurre	3CEFĦ
 Juan Alejandro Ávlia	3a
 Juan Alejandro García	1EĬ
-Juan Alejandro González	1EF
+Juan Alejandro González	1EFǫ
 Juan Alejandro Macedonio	3a
-Juan Alejandro Mahecha	3CEF
+Juan Alejandro Mahecha	3CEFǫ
 Juan Alejandro Osorio Cifuentes	3EF
 Juan Alejo	3EU
 João Alemão|Juan Alemán	3s
@@ -201,13 +201,13 @@ Juan Alfon	3p
 Juan Alfonso	1ES
 Juan Alfonso Chadwick Errázuriz	3E
 Juan Alfonso Curiel	3f
-Juan Alonso de Baena|Juan Alfonso de Baena	3W
+Juan Alonso de Baena|Juan Alfonso de Baena	3WǵǼ
 Juan Alfonso de Lancina	3Wf
 Juan Alfonso García García	32m
 Juan Alfonso Gil Albors	3W
 Juan Alfonso Lombardi	3EFĦ
-Juan Alfonso Rojas Peña	3EF
-Juan Alfonso Valle	3CEF
+Juan Alfonso Rojas Peña	3EFǦ
+Juan Alfonso Valle	3CEFǫǯ
 Juan Alfredo Biaggi Lama	3W
 Juan Alfredo César Müller	3ě
 Juan Alfredo Escobar	3E
@@ -228,13 +228,13 @@ Juan Almenar	3Ĕ
 Juan Nepomuceno Almonte|Juan Almonte	3Wĝ
 Juan Almonte	3cy
 Juan Almudí	3W
-Juan Alonso|Juan Gerardo Ramírez Alonso	1EF
+Juan Alonso|Juan Gerardo Ramírez Alonso	1EFǦǫǬ
 Juan Alonso Aznar|Juan María Alonso-Allende	3E
 Juan Alonso de Badajoz	3Q
 Juan Alonso de Pedraza	3W
 Juan Alonso Villabrille y Ron	3s
-Juan Alonzo	3EF
-Juana López|Evelyn López	3EFj
+Juan Alonzo	3EFǫǯ
+Juana López|Evelyn López	3EFjǫǬ
 Juan Alós Tormo	3m
 Juan Alquinga	3E
 Juan Alsina	3W
@@ -242,25 +242,25 @@ Juan Altisent|Joan Altisent	3m
 Juana Lumerman	3p
 Juan Alvacete	3EFĦ
 Juan Alvarado	3EF
-Juan Alvarado Marin	3EF
-Juan Álvarez|Juan Álvarez Hurtado	1CEFWgěĝĦĮ
+Juan Alvarado Marin	3EFǫǬ
+Juan Álvarez|Juan Álvarez Hurtado	1CEFWgěĝĦĮǨǫǬ
 Juan Álvarez Álvarez	1EĬ
 Juan Alvarez de Almorox	3m
 Juan Álvarez Delgado	3ě
 Juan Álvarez de Molina	3s
-Juan Álvarez Gato	3W
+Juan Álvarez Gato	3Wǵ
 Juan Álvarez Guerra	3W
 Juan Álvarez Mendizábal	2ě
 Juan Álvarez-Ossorio	3W
-Juan Álvarez Romero	1EF
+Juan Álvarez Romero	1EFǦ
 Juan Alvariño	3EFĦ
 Juan Alves	1EĬ
-Juan Álvez	3EF
+Juan Álvez	3EFǨ
 Juan Alvina	3BE
 Juana Macías	3d
 Juan Amadeo Errecart	3W
-Juan Amado	3EF
-Juan Amador Sánchez	3CEFĦ
+Juan Amado	3EFǨ
+Juan Amador Sánchez	3CEFĦǘ
 Juan Amado y Lemus	3W
 Juana Magdalena Santana Casiano	3c
 Juana Mansilla	3Q
@@ -278,11 +278,11 @@ Juana Márquez Pérez	3c
 Juana Martinez-Neal	3W
 Juana Martín Manzano	3e
 Juan Amat	3Epě
-Juan Antonio Mateos|Juan A. Mateos	3W
+Juan Antonio Mateos|Juan A. Mateos	3Wǵ
 Juana Meléndez Espinosa	3W
 Juan Ameller	3s
 Juan Amenábar	3m
-Juan Américo Díaz	3EFĦ
+Juan Américo Díaz	3EFĦǫ
 Juana Miguela Petrocchi	3cy
 Juana Miguelina González	3EKV
 Juana Mir García|Juana Mir	3Wa
@@ -293,9 +293,9 @@ Juan Amoroso	3E
 Juana Mosquera	3E
 Juan Amo Vázquez	3p
 Juana Muller	3s
-Juanan	3EFĤ
+Juanan	3EFĤǦǭ
 Juana Nagel	3a
-Juan Anangonó|Juan Luis Anangonó	3EF
+Juan Anangonó|Juan Luis Anangonó	3EFǫ
 Juan A. Navas-Cortés	3cy
 Juanan Delgado	3E
 Juan Anderson	1EFĦ
@@ -305,7 +305,7 @@ Juan Andrade Heymann	3W
 Juan Andrés	1cftě
 Juan Andrés Agurto Iturra	3E
 Juan Andrés Arango	3d
-Juan Andrés Bolaños	3EF
+Juan Andrés Bolaños	3EFǫ
 Juan Andrés Bruno	1W
 Juan Andrés Caruso	3W
 Juan Andrés Dabán y Busterino	3ĝ
@@ -315,10 +315,10 @@ Juan Andrés Dutra	3ES
 Juan Andrés Fontaine Talavera	3ě
 Juan Andrés García Román	3W
 Juan Andrés Gelly y Obes	3ĝ
-Juan Andrés Gómez	1EFĦ
-Juan Andres Larré	3EF
+Juan Andrés Gómez	1EFĦǘǛ
+Juan Andres Larré	3EFǨ
 Juan Andrés Merklein	3p
-Juan Andres Noguera Ramirez	3CEF
+Juan Andres Noguera Ramirez	3CEFǫ
 Juan Andres Otalora	3m
 Juan Andrés Pérez	1E
 Juan Andrés Pizzani	3W
@@ -332,31 +332,31 @@ Juan Andreu	3E
 Juan Andreu Almazán	3ĝ
 Juan Andújar	3p
 Juana Neira Malo	3WĴ
-Juanan Entrena	3EFĥ
+Juanan Entrena	3EFĥǦ
 JUAN ANGEL	1Wa
 Juan Ángel Aichino	3ES
-Juan Ángel Albín	2EF
-Juan Ángel Delgado	3EF
+Juan Ángel Albín	2EFǨǯ
+Juan Ángel Delgado	3EFǫ
 Juan Angel Díaz	1cy
-Juan Ángeles	3EF
+Juan Ángeles	3EFǫ
 Juan Ángel Escobar	3E
 Juan Ángel Esparza	3a
 Juan Ángel Gómez Alarcón	3p
-Juan Ángel González García	3EF
-Juan Angel Hermosilla	3EF
+Juan Ángel González García	3EFǦ
+Juan Angel Hermosilla	3EFǫ
 Juan Angelillo	3E
 Juan Ángel Laguna Edroso	3W
 Juan Ángel Martini, Jr.	3E
 Juan Ángel Martini, Sr.	3E
 Juan Ángel Olivieri	3E
 Juan Angeloni	3E
-Juan Ángel Paredes	3CEFġ
+Juan Ángel Paredes	3CEFġǞǫ
 Juan Angel Puxeddu	3p
-Juan Ángel Romero Isasi	3EF
+Juan Ángel Romero Isasi	3EFǫ
 Juan Ángel Rosso	3EP
 Juan Ángel Sánchez	1hm
-Juan Ángel Seguro	3EF
-Juan Ángel Sosa	3EF
+Juan Ángel Seguro	3EFǫǬ
+Juan Ángel Sosa	3EFǫ
 Juan Angola Maconde|Juan Angola	3ě
 Juan Aníbal Domínguez	3cyĔ
 Juan Anlló y Orrío	3E
@@ -365,7 +365,7 @@ Juan Antiga y Escobar	3EĮ
 Juan Antín	3d
 Juan Antolínez de Burgos	3W
 Juan Antonini	3EFĦ
-Juan Ignacio Antonio|Juan Antonio	1EFĦ
+Juan Ignacio Antonio|Juan Antonio	1EFĦǘ
 Juan Antonio Abréu Felippe	3p
 Juan Antonio Ackermann	3Wr
 Juan Antonio Aguirre	3p
@@ -373,11 +373,11 @@ Juan Antonio Alejandre	3cy
 Juan Antonio Aliaga	3cy
 Juan Antonio Alix	3W
 Juan Antonio Almela	3W
-Juan Antonio Andrades Gutiérrez	3EF
-Juan Antonio Anquela	3CEF
+Juan Antonio Andrades Gutiérrez	3EFǠǢǦ
+Juan Antonio Anquela	3CEFǦ
 Juan Antonio Argerich Elizalde	3W
 Juan Antonio Arguelles Rius	3cm
-Juan Antonio Arranz Albertos	3EF
+Juan Antonio Arranz Albertos	3EFǦ
 Juan Antonio Balbuena	3cy
 Juan Antonio Bardem	2d
 Juan Antonio Barragán	3ě
@@ -400,15 +400,15 @@ Juan Antonio Cabezas	3Wě
 Juan Antonio Calleja	3cy
 Juan Antonio Camacho de Saavedra	3r
 Juan Antonio Canta	3m
-Juan Antonio Carcelén	3CEFĤ
-Juan Antonio Carrillo	3EF
+Juan Antonio Carcelén	3CEFĤǦ
+Juan Antonio Carrillo	3EFǦ
 Juan Antonio Carrillo Salcedo	3W
 Juan Antonio Castro Fernández	3W
 Juan Antonio Cavestany	3W
 Juan Antonio Cebrián	3W
 Juan Antonio Ceroni	3s
 Juan Antonio Ceronio	3p
-Juan Antonio Chesa	3EF
+Juan Antonio Chesa	3EFǠǦ
 Juan Antonio Collazo	3EKmĨ
 Juan Antonio Corbalán	3EKĔ
 Juan Antonio Corretjer	3W
@@ -422,39 +422,39 @@ Juan Antonio de Frías Escalante|Juan Antonio de Frías y Escalante	3p
 Juan Antonio de Iza Zamácola	3Wě
 Juan Antonio de Jáuregui y Retes	3p
 Juan Antonio de Laiglesia	3W
-Juan Antonio del Álamo	3EF
+Juan Antonio del Álamo	3EFǦ
 Juan Antonio de la Riva	3d
 Juan Antonio Ribera y Fernández|Juan Antonio de Ribera	3p
 Juan Antonio de Torre Salvador	3W
 Juan Antonio de Urbiztondo	3ĝ
-Juan Antonio Deusto	3EFg
-Juan Antonio de Vera y Figueroa	3Wě
+Juan Antonio Deusto	3EFgǦ
+Juan Antonio de Vera y Figueroa	3Wěǵ
 Juan Antonio Devesa	3Wcy
 Juan Antonio de Zaratiegui	3ĝ
 Juan Antonio Zunzunegui|Juan Antonio de Zunzunegui y Loredo	3W
 Juan Antonio Díaz	1EU
 Juan Antonio Di Lorenzo	3EFĦ
-Juan Antonio Ealo	3EF
+Juan Antonio Ealo	3EFǦ
 Juan António Edwards	1a
 Juan Antonio Esplá	3E
 Juan Antonio Estrada	3Wf
-Juan Antonio Felipe Gallego|Juan Antonio Felipe	3EF
-Juan Antonio Fernández Pazos	3EF
+Juan Antonio Felipe Gallego|Juan Antonio Felipe	3EFǦ
+Juan Antonio Fernández Pazos	3EFǦ
 Juan Antonio Flecha	2EĬ
-Juan Antonio Flores Barrera	3EF
+Juan Antonio Flores Barrera	3EFǫǬ
 Juan Antonio Frade	3p
 Juan Antonio Francisco Gutiérrez	3cy
 Juan Antonio García de Carrasquedo	3hm
 Juan Antonio García Díez	3ě
 Juan Antonio Garcia Estrada	3m
-Juan Antonio García Osado	3EF
-Juan Antonio García Soriano	3EF
+Juan Antonio García Osado	3EFǦ
+Juan Antonio García Soriano	3EFǠǦ
 Juan Antonio Gaya Nuño	3W
 Juan Antonio Giraldo	3ps
 Juan Antonio Gómez Barrera	3cě
 Juan Antonio Gómez Navarro	3hm
 Juan Antonio González	1p
-Juan Antonio González-Iglesias	3Wp
+Juan Antonio González-Iglesias	3Wpǵ
 Juan Antonio González Montero	3W
 Juan Antonio Gracia Laborda	3m
 Juan Antonio Granados	3Wě
@@ -464,23 +464,23 @@ Juan Antonio Hernández	1EK
 Juan Antonio Hernández y Pérez de Larrea|Juan Antonio Hernández Pérez de Larrea	3cy
 Juan Antonio Hormigón	3W
 Juan Antonio Ibáñez	3EĬ
-Juan Antonio Ipiña	3CEFĤ
+Juan Antonio Ipiña	3CEFĤǛǦǯ
 Juan Antonio Ipiña García	3m
 Juan Antonio Jiménez Muñoz	3mu
 Juan Antonio Labra	3m
-Juan Antonio Larrañaga	3EF
+Juan Antonio Larrañaga	3EFǦǭ
 Juan Antonio Lavalleja	2ĝ
 Juan Antonio Leguizamón	3EF
 Juan Antonio Letamendia	3W
 Juan Antonio Lillo Nieto	3C
 Juan Antonio Linares	3E
 Juan Antonio Llorente	3Wě
-Juan Antonio López	1EFUg
+Juan Antonio López	1EFUgǦ
 Juan Antonio López-Cózar	3EĬ
-Juan Antonio López Gallego	3EF
-Juan Antonio López Moreno	3EF
-Juan Antonio López Toribio	3CEF
-Juan Antonio Luna	3CEF
+Juan Antonio López Gallego	3EFǛǦ
+Juan Antonio López Moreno	3EFǦ
+Juan Antonio López Toribio	3CEFǦ
+Juan Antonio Luna	3CEFǫǬ
 Juan Antonio Manzur	3hmĨ
 Juan Antonio March Pujol	3m
 Juan Antonio Marigomez Allende	3cy
@@ -492,10 +492,10 @@ Juan Antonio Massone	3W
 Juan Antonio Mayàns i Siscar|Juan Antonio Mayáns	3Wě
 Juan Antonio Medina Balenciaga|Juan Antonio Medina	3E
 Juan Antonio Melón	3W
-Juan Antonio Mentxaka Lorente	3EF
+Juan Antonio Mentxaka Lorente	3EFǦ
 Juan Antonio Mercadal	3mu
-Juan Antonio Merlos	3CEF
-Juan Antonio Milla Escabias	3CEF
+Juan Antonio Merlos	3CEFǫ
+Juan Antonio Milla Escabias	3CEFǦ
 Juan Antonio Moguel|Juan Antonio Mogel	3W
 Juan Antonio Molina Serrano	3r
 Juan Antonio Monroy	3W
@@ -508,30 +508,30 @@ Juan Antonio Muñoz Herrera	3W
 Juan Antonio Muriel	3m
 Juan Antonio Muro	3mpu
 Juan Antonio Navarrete	3W
-Juan Antonio Navarro Navarro	3EF
+Juan Antonio Navarro Navarro	3EFǦ
 Juan Antonio Nieto	3m
-Juan Antonio Ocampo	3EF
+Juan Antonio Ocampo	3EFǫǬ
 Juan Antonio Olabarrieta	3W
 Juan Antonio Orenga	3EK
-Juan Antonio Ortega	3EF
+Juan Antonio Ortega	3EFǦ
 Juan Antonio Ortega y Medina	3W
 Juan Antonio Pacheco	3W
 Juan Antonio Pagés	3W
 Juan Antonio Palomo|Juan Antonio Palomo Fernández	3s
 Juan Antonio Payno	3Wě
-Juan Antonio Pedre Limia	3EF
+Juan Antonio Pedre Limia	3EFǦ
 Juan Antonio Pellicer	3W
 Juan Antonio Pérez	1E
-Juan Luis Antonio Pérez Bonalde|Juan Antonio Pérez Bonalde	3W
+Juan Luis Antonio Pérez Bonalde|Juan Antonio Pérez Bonalde	3Wǵ
 Juan Antonio Pérez López	3Wě
 Juan Antonio Pérez Millán	3W
-Juan Antonio Pérez Sáez	3EFg
+Juan Antonio Pérez Sáez	3EFgǦ
 Juan Antonio Pezet	3ĝ
-Juan Antonio Pizzi	2CEFĥĦ
+Juan Antonio Pizzi	2CEFĥĦǘǞǠǦǮ
 Juancho Polo Valencia|Juan Antonio Polo Cervantes	3m
 Juan Antonio Ponce de León y Bucareli	3W
-Juan Antonio Portales	3EF
-Juan Antonio Portela Muñoz	3EF
+Juan Antonio Portales	3EFǫǬ
+Juan Antonio Portela Muñoz	3EFǦ
 Juan Antonio Prieto Cárdenas	3Eī
 Juan Antonio Quintana	3a
 Juan Antonio Quirós Castillo	3c
@@ -546,23 +546,23 @@ Juan Antonio Rivarola|Antonio Rivarola	3EFĦ
 Juan Antonio Rivera	3f
 Juan Antonio Roda	3p
 Juan Antonio Rodríguez	1ET
-Juan Antonio Rodríguez Duflox	3EF
+Juan Antonio Rodríguez Duflox	3EFǦ
 Juan Antonio Rodríguez Hernández	3p
-Juan Antonio Román	1CEF
+Juan Antonio Román	1CEFǠǦ
 Juan Antonio Rosa	1EK
 Juan Antonio Rosado	3W
-Juan Antonio Ros Martinez	3EFĥ
+Juan Antonio Ros Martinez	3EFĥǦ
 Juan Antonio Ruiz Gómez	3W
 Juan Antonio Saavedra Reinaldo	3E
-Juan Antonio Saco y Arce	3W
+Juan Antonio Saco y Arce	3Wǵ
 Juan Antonio Salvador Carmona	3sě
 Juan Antonio Samaranch	1E
 Juan Antonio Sánchez	1cmu
-Juan Antonio Sánchez Franzón	3EF
-Juan Antonio Santaella Rando	3EF
-Juan Antonio Sañudo	3EF
+Juan Antonio Sánchez Franzón	3EFǦ
+Juan Antonio Santaella Rando	3EFǠǦ
+Juan Antonio Sañudo	3EFǦ
 Juan Antonio Scasso	3pr
-Juan Antonio Señor	2CEFĤ
+Juan Antonio Señor	2CEFĤǦǯ
 Juan A. Seoane-Camba|Juan Antonio Seoane Camba	3cy
 Juan Antonio Simarro	3mĨ
 Juan Antonio Sotillo	3ĝ
@@ -573,9 +573,9 @@ Juan Antonio Tchakidjian	3C
 Juan Antonio Toledo	3p
 Juan Antonio Tomé Paule	3W
 Juan Antonio Tonda Magallón	3r
-Juan Antonio Torres Servín	3CEF
+Juan Antonio Torres Servín	3CEFǫǬ
 Juan Antonio Ubillos	3W
-Juan Antonio Ureña	3EF
+Juan Antonio Ureña	3EFǠǦ
 Juan Antonio Valderrama	3m
 Juan Antonio Valencia	3E
 Juan Antonio Valero Casado	3W
@@ -585,16 +585,16 @@ Juan Antonio Vázquez García	3ě
 Juan Antonio Vera Calvo	3p
 Juan Antonio Vera Torres	3Wc
 Juan Antonio Viedma	3W
-Juan Antonio Villacañas	2W
+Juan Antonio Villacañas	2Wǵ
 Juan Antonio Villarreal Panadero	3W
 Juan Antonio Widow Antoncich|Juan Antonio Widow	3Wf
 Juan Antonio Yanes	3EĮ
-Juan Antonio Zaldua	3EFg
-Antonio Zamora|Juan Antonio Zamora Montemayor	3EFĪ
+Juan Antonio Zaldua	3EFgǦ
+Antonio Zamora|Juan Antonio Zamora Montemayor	3EFĪǫǬ
 Juan Antonio Zarrabeitia	3EĬ
 Juan Antonio Zubillaga	3W
 Juana Oller de Mulford	3W
-Juana Ortegón	3EFj
+Juana Ortegón	3EFjǫ
 Juana Pacheco	3p
 Juan Aparicio Belmonte	3W
 Juan Aparicio López	3W
@@ -603,70 +603,70 @@ Joana Paula Manso de Noronha|Juana Paula Manso	3W
 Juana Pérez	3p
 Juana Pinés	3W
 Juan A. Pisano	3cy
-Juan Apolonio Vairo|Juan Vairo	3EFĦ
+Juan Apolonio Vairo|Juan Vairo	3EFĦǒǘ
 Juan Aponte	3EF
 Juan Arakistain	3E
 Juan Arana	3Wf
 Juan Arancio	3p
-Juan Aranda	3EF
+Juan Aranda	3EFǫ
 Juan Arañés	3hm
 Juan Araneta	3ĝ
-Juan Arango	2EF
+Juan Arango	2EFǦǯ
 Juan Esteban Arango|Juan Arango	3EĬ
-Juan Arango Tortolero	3EF
-Juan Araya	3EF
-Juan Arbelaez	3EFo
+Juan Arango Tortolero	3EFǫ
+Juan Araya	3EFǫ
+Juan Arbelaez	3EFoǫ
 Juan Arbós	3E
-Juan Arce	3EF
+Juan Arce	3EFǫ
 Juan Archuleta	3EM
 Juan Arcocha	3W
 Juan Arcones	3W
 Juan Arellano|Juan M. Arellano	3pr
 Juan Arengo	3EK
 Juana Repetto	3a
-Juan Aretio	3CEFĥ
+Juan Aretio	3CEFĥǦ
 Juan Arévalo Gardoqui	3ĝ
 Juan Argenti Navajas	3r
-Juan Argote	3EF
+Juan Argote	3EFǫǯ
 Juan Argudo	3EĬ
 Juan Argüello	3E
 Juan Arias|Juan Carlos Arias Acosta|Juan Arias Martínez	2EWĬ
-Juana Richard-Lesclide	3W
+Juana Richard-Lesclide	3Wǵ
 Juan Ariel Jiménez	3ě
 Juana Ríos Aizú	3W
 Juan A. Rivero	3cy
-Juan Ariza	3W
+Juan Ariza	3Wǵ
 Juan Armada y Losada	3W
 Juan Armando Benavídez	3EFĦ
 Juan Armando Sánchez	1cy
 Juan Armenteros	3EĮ
-Juan Armet	3CEF
+Juan Armet	3CEFǠǦ
 Juan Arnaldo Sánchez	3E
 Juan Arnalte	3hm
 Juan Arnau	3Wcf
 Juan Arnau the Younger|Joan Arnau	3p
 Juana Rojas	3E
-Juan Arolas	3W
+Juan Arolas	3Wǵ
 Juana Romani	3p
 Juana Rosa de Amézaga	3W
-Juana Rosa Pita	3W
+Juana Rosa Pita	3Wǵ
 Juana Rosario Arrendel	3E
-Juan Manuel Aróstegui|Juan Arostegui	3EFĦ
+Juan Manuel Aróstegui|Juan Arostegui	3EFĦǘ
 Juana Rozas	3am
 Juan Arredondo	3EKT
-Juan Arremón	3CEF
-Juan Arricio	3EF
-Juan Arrillaga	3EFĦ
+Juan Arremón	3CEFǨǮ
+Juan Arricio	3EFǫ
+Juan Arrillaga	3EFĦǍǘ
 Juan Arroyo	32EmĬ
-Juan Arroyo Caicedo	3EF
-Juan Artola	3EFĤ
-Juan Artola Canales	3EF
+Juan Arroyo Caicedo	3EFǫ
+Juan Artola	3EFĤǠǦǯ
+Juan Artola Canales	3EFǦ
 Juan Arturo Ortega Chávez	3m
 Juan Arvizu	3Oam
-Juan Arza	2CEF
+Juan Arza	2CEFǦǮ
 Juan Arzamendi Emparanza	3hm
 Juan Arzeo	3p
-Juan Arzuaga	3CEF
+Juan Arzuaga	3CEFǦ
 Juana Salabert	3W
 Juana Samayoa	3a
 Juan A. Samudio	3p
@@ -676,16 +676,16 @@ Juan Asenjo	3c
 Juan Asensio	3Ws
 Juana Soto	3Eī
 Juana Souto	3EFjĦ
-Juan Aspra	3EF
-Juan Asprilla	3EF
+Juan Aspra	3EFǦ
+Juan Asprilla	3EFǫ
 Juana Stella	3E
 Juan Astorga Junquera	3r
-Juan Astorquia	3EFĬ
+Juan Astorquia	3EFĬǦ
 Juana Suárez	3cy
 Juana Suárez-Segovia	3cy
 Juana Sujo	3a
 Juana Sutton	3a
-Juana Teresa Juega López	3W
+Juana Teresa Juega López	3Wǵ
 Juan Atkins	2Dm
 Juana Tomasa Quiala Rojas	3W
 Juana Tressols	3a
@@ -704,16 +704,16 @@ Juana Viale	3a
 Juan Avilés Arnau	3ĝ
 Juan Avilés Farré	3ě
 Juana Wangsa Putri	3E
-Juan Ayala	3EF
-Juan Ayala Callejón	3EF
+Juan Ayala	3EFǨǫ
+Juan Ayala Callejón	3EFǠǦ
 Juan Ayerbe	3p
-Juan Ayqque	3EF
-Juan Ayra|Juan Ayra Rodríguez	3EFg
+Juan Ayqque	3EFǫ
+Juan Ayra|Juan Ayra Rodríguez	3EFgǫ
 Juan Ayuso	3E
 Juan Azagra Vicente	3hm
 Juan Azaldegi	3hm
 Juana Zayas	3mĨ
-Juan Azor	3f
+Juan Azor	3fǼ
 Juan Azúa	3hm
 Juan Azulay	3r
 Juan Azzarini	3s

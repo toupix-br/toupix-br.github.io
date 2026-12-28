@@ -1,5 +1,5 @@
-Roś	3r
 An Ros	3ceĽ
+Roś	3r
 Rosabach	3r
 Rosa Blanca	3cnŜ
 Rosablanche|La Rosablanche	2m
@@ -14,8 +14,8 @@ Rosalalandet	3i
 Rosal de la Frontera	3ceī
 Rosalejo	3ceī
 Rosales	2acnŜŪ
-Rosalia	3N
 Ilha Rosália|Rosália	3I
+Rosalia	3N
 Rosalia Railroad Bridge|Rosalia Railroad	3Bo
 Rosalie River|Rosalie	3r
 Rosalie	3c
@@ -156,8 +156,8 @@ Rose Museum	3Bu
 Rosen Peak|Rosen	3m
 Estádio José Raimundo Roseno Araújo|Rosenão|José Raimundo Roseno Araújo	3E
 Palácio Rosenau|Schloss Rosenau|Rosenau	3Bu
-Rosenau Church|Rosenau	3Bg
 Castelo de Rosenau|Schloss Rosenau|Rosenau	3Bu
+Rosenau Church|Rosenau	3Bg
 Rosenau	3ceĮ
 Rosenau am Sonntagberg	3ceĊ
 Rosenaue	3r
@@ -296,10 +296,10 @@ Roska River|Roska	3r
 Roska	3r
 Roskakari	3i
 Roskambrug	3o
-Catedral de Roskilde|Roskilde Cathedral|Roskilde	1Bg
-Universidade de Roskilde|Roskilde University|Roskilde	2U
 FC Roskilde|Roskilde	2Ot
+Universidade de Roskilde|Roskilde University|Roskilde	2U
 Museu de Roskilde|Roskilde Museum|Roskilde	3Bu
+Catedral de Roskilde|Roskilde Cathedral|Roskilde	1Bg
 Roskilde 6	3N
 Roskilde Museum of Tools	3Bu
 Roški Waterfall|Roški slap	3BC
@@ -350,14 +350,14 @@ Rospuda	2r
 Rospuda Filipowska	3L
 Rösrath	3ceĤ
 Ros River	2r
+Arquipélago de Ross|Ross Archipelago|Ross	3i
 Monte Ross|Mont Ross|Ross	2mv
+Mount Ross|Ross	3m
 USS Ross|Ross	2N
 Ross Castle|Ross	2Bk
-Arquipélago de Ross|Ross Archipelago|Ross	3i
 Ross River|Ross	3r
 Ross Lake|Ross	3L
 Ross Bridge|Ross	3Bo
-Mount Ross|Ross	3m
 Ross University|Universidad Ross|Ross	3U
 Ross’	2cenĕƇƓƬ
 Rossa	3ceł
@@ -388,12 +388,12 @@ Ross Creek	3crċ
 Roßdorf	3ceĤ
 Ross Stores|Ross Dress for Less	2M
 Ross Drive Bridge|Ross Drive	3o
-Lake Rosseau|Rosseau	3L
 Mount Rosseau|Rosseau	3m
+Lake Rosseau|Rosseau	3L
 Roßeck	3m
 Ilha Rossel|Rossel Island|Rossel	2i
-Rossel	3r
 Mount Rossel|Rossel	3m
+Rossel	3r
 Rosseland BK	3Ot
 Rosselange	3ceĮ
 Rosselbrunnengraben	3r
@@ -519,7 +519,7 @@ Rostizkogel	3m
 Universidade de Rostock|University of Rostock|Rostock	2U
 Rostock	3ce
 Rostockbrug	3o
-Rostocker FC|Rostocker	3Ot
+Rostocker FC|Rostocker	3Otǀ
 Rostock, St. Jacobs	3g
 Rostock-Villa	3u
 Rosto de Cão	3ceŭ

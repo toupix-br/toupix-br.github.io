@@ -9,7 +9,7 @@ Lago de Bañolas|Lake of Banyoles|Bañolas|of Banyoles	2L
 Lake of Bays|of Bays	3L
 Monte das Bem-Aventuranças|Mount of Beatitudes|Bem-Aventuranças|of Beatitudes	2m
 Lake of Bizerte|of Bizerte	3L
-OFC Charleville	3Ot
+OFC Charleville	3Otǀ
 OFC Elin Pelin	3Ot
 OFC Etar Veliko Tarnovo	2Ot
 OFC Kostinbrod	3Ot
@@ -37,13 +37,13 @@ Offemont	3ceĮ
 Offenau	3ceĤ
 Offenbach	3ce
 Offenbach an der Queich	3ceĤ
-Offenbacher Fußball-Club Kickers 1901|Kickers Offenbach	2O
+Offenbacher Fußball-Club Kickers 1901|Kickers Offenbach	2Oǀ
 Offenbach-Fechenheimer Mainbrücke	3o
 Offenbach-Hundheim	3ceĤ
 Offenbeek	3ceţ
 Offenberg	3ceĤ
 Offenburg	3eĤ
-Offenburger FV	3Ot
+Offenburger FV	3Otǀ
 Offenhausen	3ceĊĤ
 Offenheim	3ceĮ
 Offensee	3L
@@ -124,7 +124,7 @@ lake of Piazze|of Piazze	3L
 Lake of Pontechianale|of Pontechianale	3L
 Lake of Pusiano|of Pusiano	3L
 Lake of Sainte-Croix|lac de Sainte-Croix|of Sainte-Croix|Sainte-Croix	3L
-Ofspor	3t
+Ofspor	3tǁ
 Mount of St. Ilija, Pelješac|of St. Ilija, Pelješac	3m
 Mount of Temptation|of Temptation	2m
 Ofterdingen	3ceĤ

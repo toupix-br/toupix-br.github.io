@@ -1,5 +1,5 @@
-Luk	3m
-Luka	2ĒĔė
+Luk	3mȌ
+Luka	2ĒĔėȄȉȌ
 Luka Andrade	3EFĦ
 Luka Andres	3a
 Luka Anđušić	3EK
@@ -13,7 +13,7 @@ Luka Bagateliya	3EF
 Luka Bajic	3E
 Luka Bakanidze	3W
 Luka Baković	3Eī
-Luka Banda	3EF
+Luka Banda	3EFǪ
 Luka Banek	3E
 Luka Barisic	3EK
 Luka Basi	3m
@@ -37,7 +37,7 @@ Luka Bobičanec	3EF
 Luka Bogavac	3EK
 Luka Bogdan	3EF
 Luka Bogdanović	3EK
-Luka Boiteau	3EF
+Luka Boiteau	3EFǢǬ
 Luka Bonačić	3CEF
 Luka Bonacic Doric	3W
 Luka Borovik	3p
@@ -59,6 +59,7 @@ Luka Buntić	3EK
 Luka Burovic	3W
 Luka Bych	3ě
 Luka Bystrov	3W
+Lukáč	3Ȅ
 Luka Čadež	3E
 Luka Callø	3EF
 Luka Čančarević	3EF
@@ -77,7 +78,9 @@ Luka Cimprič	3a
 Luka Cindrić	3E
 Luka Connor	3E
 Luka Čotar	3EĬ
+Lukačovič	3Ȅ
 Luka Cruysberghs	3m
+Lukács	3ȃȄ
 Lukács Bicskey	3a
 Lukács Bőle	3EF
 Lukács Csilich	3W
@@ -88,6 +91,7 @@ Lukács Gy. Mészáros	3cy
 Lukács Kosta	3mu
 Lukács Tomor	3m
 Lukács Veress	3c
+Lukácsy	3Ȅ
 Lukács Zárug	3r
 Luka Čubrilo	3EV
 Luka Cucin	3EF
@@ -95,9 +99,9 @@ Luka Cveticanin	3EF
 Luka Cvetko	3EN
 Luka Dajčer	3EF
 Luka Dankevych	3W
-Luka Deborah	3EFj
+Luka Deborah	3EFjǪ
 Luka Dem'jan	3W
-Luka Didulica	3EF
+Luka Didulica	3EFǬ
 Luka Dilber	3CEF
 Luka Dimic	3a
 Luka Dobelšek	3E
@@ -123,8 +127,8 @@ Luka Gagnidze	3EF
 Luka Gajič	3EF
 Luka Galić	3EK
 Luka Garza	3EK
-Luka Gavran	3EFg
-Luka Glavaš	3EF
+Luka Gavran	3EFgǬ
+Luka Glavaš	3EFǬ
 Luka Goginava	3E
 Luka Gojković	3EF
 Luka Gračnar	3E
@@ -144,10 +148,10 @@ Luka Herden	3E
 Luka Hodak	3EF
 Luka Hujber	3EF
 Luka Hyryläinen	3EF
-Lu Kai	1E
+Lu Kai	1Eǻ
 Lukaian Baptista	3BEĠ
 Luka Igrutinović	3EK
-Luka Ilić	3EF
+Luka Ilić	3EFǯ
 Luka Ilić Oriovčanin	3cě
 Luka Illarionovich Volkov	3cy
 Lu Kaiman	3E
@@ -155,7 +159,7 @@ Luka Imnadze	3EF
 Luka Isarlishvili	3W
 Luka Ivanishvili	3E
 Luka Ivanov	3r
-Luka Ivanušec	2EF
+Luka Ivanušec	2EFǯ
 Luka Ivičić	3Eī
 Luka Jagačić	3EF
 Luka Jamnik	3m
@@ -165,10 +169,11 @@ Luka Jarčov	3E
 Luka Jelenić	3EF
 Luka Jelić	3Ecě
 Luka Jeran	3W
-Luka Jones	3a
+Luka Jones	3aǶ
 Luka Jordy Hodak	3EF
 Luka Jovanić	3EF
-Luka Jovanovic	3EF
+Luka Jovanovic	3EFǬ
+Luka Jović	2Ǯ
 Luka Juhart	3m
 Luka Jurić	3E
 Luka Juričić	3EFa
@@ -204,7 +209,7 @@ Luka Kostić	3EF
 Luka Kotrulja	3EK
 Luka Kovač	3Ĕ
 Luka Kovačević	3E
-Luka Krajnc	3EF
+Luka Krajnc	3EFǭ
 Luka Kraljević	3EK
 Luka Kramolc	3m
 Luka Krivokapić	3E
@@ -212,7 +217,7 @@ Luka Križaj	3E
 Luka Kuittinen	3EF
 Luka Kujundžić	3EK
 Luka Kukić	3EFg
-Luka Kulenović	3EF
+Luka Kulenović	3EFǬ
 Luka Kuprava	3EF
 Luka Kutaladze	3EF
 Luka Kyzya	3ě
@@ -231,9 +236,9 @@ Luka Lenzin	3m
 Luka Lesosky-Hay	3E
 Luka Lesson	3Wm
 Luka Lijeskić	3EFg
-Luka Lipošinović	3CEF
+Luka Lipošinović	3CEFǮ
 Luka Lisjak Gabrijelčič	3W
-Luka Loczoszwili	2EF
+Luka Loczoszwili	2EFǭ
 Luka Lokobe Kanda	3Eī
 Luka Lončar	3EN
 Luka Lovre Klarica	3E
@@ -244,7 +249,7 @@ Luka Luković	3EF
 Luka Lungu	3EF
 LukaLux	3į
 Luka Lyashenko	3a
-Luka Lynch	3EF
+Luka Lynch	3EFǥ
 Luka Mackevičiūtė	3E
 Luka Maisuradze	3E
 Luka Majcen	3EF
@@ -259,7 +264,7 @@ Luka Marčetič	3ad
 Luka Marić	2EFcg
 Luka Marin	3EF
 Luka Marinkovic	3EV
-Luka Marino Odak	3EF
+Luka Marino Odak	3EFǣ
 Luka Marinovic	3E
 Luka Marjanac	3EF
 Luka Markovic	3EF
@@ -282,7 +287,7 @@ Luka Mikulic	3EF
 Luka Miladinović	3EK
 Luka Milas	3c
 Luka Milić	3E
-Luka Milivojević	2EF
+Luka Milivojević	2EFǯ
 Luka Milojević	3E
 Luka Milovanov Georgijević	3W
 Luka Milunović	3EF
@@ -297,15 +302,20 @@ Luka Mrakovčić	3E
 Luka Mratović	3E
 Luka Mtchedliani	3E
 Luka Mtibelashvili	3W
+Luka Muller	3ǳ
 Luka Muzenjak	3EF
 Luka Mzhavanadze	3EF
+Lukan	3Ȅ
 Luka Nadiradze	3EF
 Luka Nakov	3EFg
 Lukanand	3a
 Luka Nazarovych Semko-Savoiskyi	3r
+Lukanc	3Ȅ
+Lu Kang	3ǻ
 Luka Nikolayevich Antropov	3W
 Luka Nioradze	3E
 Luka Nižetić	3m
+Lukanov	3Ȅ
 Luka Novak	3EW
 Luka Novakovic	3E
 Luka Novosel	3E
@@ -317,7 +327,7 @@ Luka Oida	3mĨ
 Luka Okros	3mĨ
 Luka Omladič	3f
 Luka Omoto	3aİ
-Luka Đorđević	2EFS
+Luka Đorđević	2EFSǮ
 Luka Oslekov	3W
 Luka Paichadze	3EX
 Luka Paliska	3E
@@ -331,7 +341,7 @@ Luka Perfanov	3p
 Luka Perić	3EF
 Luka Perković	3W
 Luka Peroš	3a
-Luka Peruzović	2CEF
+Luka Peruzović	2CEFǭ
 Luka Petrič	3E
 Luka Petričević	3EF
 Luka Petrović	3EF
@@ -345,12 +355,12 @@ Luka Potočar	3E
 Luka Prašnikar	3EF
 Luka Pratljačić	3EU
 Luka Predanić	3E
-Luka Prelevic	3EF
+Luka Prelevic	3EFǬ
 Luka Prezelj	3E
 Luka Primojević	3W
 Luka Profaca	3E
 Luka Prosen	3E
-Luka Prpa	3EF
+Luka Prpa	3EFǬ
 Luka Prso	3EF
 Luka Puljiz	3W
 Luka Racic	3EF
@@ -371,28 +381,28 @@ Lukardis C. M. Wencker	3cy
 Luka Rebolj	3E
 Luka Reischl	3EF
 Luka Ribeiro	3aı
-Lukar Jam	3W
+Lukar Jam	3Wǵ
 Luka R. Krstić	3W
 Luka R. Lučić	3cy
 Luka Robakidze	3EF
 Luka Robnik	3E
 Luka Rogan	3E
-Luka Romero	2EFĦ
+Luka Romero	2EFĦǑǝǦǫǬǮǯ
 Luka Rotković	3EF
 Luka Rozin	3EF
 Luk Artois	3mħ
 Luka Rujević	3Eī
 Luka Rupčić	3p
 Luka Rupnik	3EK
-Lukas	3m
-Luka Sabbat	3a
+Lukas	3mȄ
+Luka Sabbat	3aǴ
 Lukas Abele	3Eī
 Lukas Achtschelling	3p
 Lukáš Adam	1EFa
 Lukáš Adamec	3Em
 Lukas Ahrend	3EF
 Lukas Aichinger	3m
-Lukas Aigner	3EF
+Lukas Aigner	3EFǣ
 Lukas Akintaya	3m
 Luka Šalamun	3EF
 Lukas Alexander Heinrich	1c
@@ -404,7 +414,7 @@ Luka Šamanić	3EK
 Lukas B. Amberger|Lukas Amberger	3am
 Lukáš Ambros	3EF
 Lukas Ammann	3a
-Lukas Pfeiffer|Lukas Anderer	3CEF
+Lukas Pfeiffer|Lukas Anderer	3CEFǣ
 Lukas Andersen David	1E
 Luka Sandmayr	3EF
 Lukas Ankudinovas	3EF
@@ -444,7 +454,7 @@ Lukas Bergquist	3EF
 Lukáš Bíba	3E
 Lukas Bieger	3E
 Lukáš Bielák	3EF
-Lukas Billick	3EF
+Lukas Billick	3EFǣ
 Lukas Binder	3E
 Lukas Björklund	3EF
 Lukas Blaha	3E
@@ -452,11 +462,11 @@ Lukáš Blažej	3cy
 Lukas Blohme	3E
 Lukas Boandl	3Eĭ
 Lukáš Bodeček	3EF
-Lukas Boeder	3EF
+Lukas Boeder	3EFǣ
 Lukáš Bohunický	3E
 Lukáš Bokroš	3E
 Lukáš Bolf	3E
-Lukas Bornschein	3EF
+Lukas Bornschein	3EFǣ
 Lukas Borzik	3m
 Lukas Brambilla	3BE
 Lukas Brandl	3a
@@ -487,7 +497,7 @@ Lukas Carvallo	3E
 Lukas Čepkauskas	3EF
 Lukas Čerkauskas	3EF
 Lukáš Černín	3EF
-Lukáš Červ	2EF
+Lukáš Červ	2EFǯ
 Lukáš Chalupa	3E
 Lukas Charles Stafford	3a
 Lukáš Chejn	3mu
@@ -495,13 +505,14 @@ Lukáš Chmelíř	3E
 Lukas Christen	3Eī
 Lukas Christinat	3m
 Lukas Chytil	3E
-Lukas Cichos	3EFg
+Lukas Cichos	3EFgǣ
 Lukáš Cienciala	3EF
 Lukas Cik	3Eī
 Lukáš Cikánek	3E
 Lukáš Cingeľ	3E
 Lukas Clemens	3ě
 Lukáš Čmelík	3EF
+Lukáš Codr	3ǲ
 Lukas Conly	3EĬ
 Lukas Cooke	3E
 Lukas Cormier	3E
@@ -514,7 +525,7 @@ Luka Ščurek	3E
 Lukáš Daneček	3E
 Lukáš Daněk	3E
 Lukáš Daňhel	3a
-Lukas Daschner	3EF
+Lukas Daschner	3EFǣ
 Lukas Dauser	3EG
 Lukas David	1m
 Lukas David Schmidt	1a
@@ -524,7 +535,7 @@ Lukas Decker	3a
 Lukas Deinhofer	3EF
 Lukáš Děkýš	3EU
 Lukáš Démar	3EV
-Lukas Demming	3EF
+Lukas Demming	3EFǣ
 Lukas Denis	1EĪ
 Lukas Denner	3EF
 Lukas De Ridder	3EK
@@ -577,11 +588,13 @@ Lukas Ernstbrunner	3EF
 Lukas Ertl	3EP
 Luka Sešek	3m
 Lukas Euler	3m
+Lukaševičius	3Ȅ
+Lukasevych	3Ȅ
 Lukas Fabian	1EF
 Lukáš Fabiš	3EF
 Lukas Fadinger	3EF
 Lukas Fankhauser	3E
-Lukas Fernandes	3CEFg
+Lukas Fernandes	3CEFgǬ
 Lukas Feurstein	3E
 Lukáš Fiala	3E
 Lukáš Fialka	3EF
@@ -599,19 +612,19 @@ Lukas Foss	2hmĨ
 Lukas Franckaert	3E
 Lukas Frank	1m
 Lukas Fransson	3E
-Lukas Frenkert	3EF
+Lukas Frenkert	3EFǣ
 Lukas Frick	3E
 Lukas Fridrikas	3EF
 Lukas Friedrich Reinhard	3Wm
 Lukas Frischhut	3E
 Lukas Fritsch	3E
-Lukas Fröde	3EF
+Lukas Fröde	3EFǣ
 Lukas Frühstück	3E
 Lukáš Fujerik	3EF
 Lukas Furtenagel	3p
 Lukas Gabbichler	3EF
 Lukas Gabriel	1EF
-Lukas Gage	2a
+Lukas Gage	2aǶ
 Lukáš Galvas	3E
 Lukas Gangel	3E
 Lukas Gärtner	3E
@@ -631,8 +644,8 @@ Lukas Gneiding	3E
 Lukas Göbl	3r
 Lukas Goldbach	3a
 Lukas Goldschmidt	3hm
-Lukas Görtler	3EF
-Lukas Gottwalt	3EF
+Lukas Görtler	3EFǓǣ
+Lukas Gottwalt	3EFǣ
 Lukas Graber	3EF
 Lukáš Graca	3a
 Lukas Graf	3EF
@@ -641,8 +654,8 @@ Lukas Greiderer	3E
 Lukáš Greššák	3EF
 Lukas Grevis	3d
 Lukas Grgic	3EF
-Lukas Griebsch	3EF
-Lukas Grill	3EF
+Lukas Griebsch	3EFǣ
+Lukas Grill	3EFǣ
 Lukas Groß	3E
 Lukas Großmann	3m
 Lukas Grozurek	3EF
@@ -656,17 +669,17 @@ Lukas Gugganig	3EF
 Lukas Guruh Prayitno	3EF
 Lukas Gütlbauer	3EF
 Lukas Gwechenberger	3m
-Lukash	3m
-Lukas Haas	2Eam
+Lukash	3mȄ
+Lukas Haas	2EamǶ
 Lukas Haberl	3E
 Lukas Hagen	3m
 Lukas Hahn	3EK
 Lukas Hainer	3Wm
 Lukas Hammerstein	3W
 Lukáš Handlovský	3E
-Lukáš Haraslín	2EF
+Lukáš Haraslín	2EFǯ
 Lukáš Hartig	3EF
-Lukas Hartmann	3WcmyĴ
+Lukas Hartmann	3WcmyĴǵ
 Lukáš Hasalík	3EF
 Lukas Haselböck	3m
 Lukas Haselmayr	3EF
@@ -679,7 +692,7 @@ Lukas Haudum	3E
 Lukáš Havel	3EF
 Lukas Hefel	3EFg
 Lukas Heger	3E
-Lukas Heinicker	3EF
+Lukas Heinicker	3EFǣ
 Lukáš Hejda	3EF
 Lukáš Hejlík	3a
 Lukáš Helešic	3ES
@@ -693,11 +706,13 @@ Lukas Herzog	3EK
 Lukáš Heš	3E
 Lukas Heuberger	3E
 Lukas Heuss	3m
+Lukashevich	3Ȅ
 Lukas Hilbert	3mķ
 Lukas Hillebrand	3m
 Lukas Hiltunen	3EF
+Lukashin	3Ȅ
 Lukas Hinds-Johnson	3E
-Lukas Hinterseer	2EF
+Lukas Hinterseer	2EFǮ
 Lukash Kali͡uha	3W
 Lukáš Hlava	3E
 Lukáš Hlavatovič	3EF
@@ -707,7 +722,7 @@ Lukáš Hlouch	3E
 Lukáš Hodan	3EF
 Lukáš Hodboď	3Eī
 Lukas Hofer	2EK
-Lukas Hoffmann	2EFa
+Lukas Hoffmann	2EFaǣ
 Lukas Hofmann	3p
 Lukáš Holec	3hm
 Lukas Holgersson	3a
@@ -723,11 +738,13 @@ Lukáš Horváth	3EF
 Lukas Høstmælingen	3E
 Lukas Hottinger	3cy
 Lukas Houser	3EK
+Lukashov	3Ȅ
 Lukáš Hrádecký	2EFg
 Lukáš Hricov	3EF
 Lukáš Hronek	3E
 Lukáš Hroššo	3EFg
 Lukáš Hruška	3EF
+Lukashuk	3Ȅ
 Lukáš Hůlka	3EF
 Lukas Hupfauf	3EF
 Lukas Hupfeld	3a
@@ -739,7 +756,9 @@ Lukáš Hutla	3E
 Lukáš Hutta	3EF
 Lukáš Hvila	3E
 Lukas Ibertsberger	3EF
+Łukasiewicz	3Ȅ
 Lukas Iffländer	3c
+Łukasik	3Ȅ
 Luka Silagadze	3EF
 Lukas Imhof	3r
 Luka Simšič	3E
@@ -776,7 +795,7 @@ Lukáš Juliš	3EF
 Lukas Jung	1E
 Lukas Jungwirth	3EFg
 Lukáš Jurík	3E
-Lukas Jutkiewicz	2EF
+Lukas Jutkiewicz	2EFǥǮ
 Lukáš Jůza	3Wa
 Lukas Kačavenda	3EF
 Lukáš Kachlíř	3E
@@ -799,9 +818,9 @@ Lukas Kasha	36m
 Lukáš Kašpar	3EW
 Lukas Katnik	3EF
 Lukas Kellner	3Eī
-Lukas Kelly-Heald	3EF
+Lukas Kelly-Heald	3EFǬ
 Lukas Kiedaisch	3m
-Lukas Kiefer	3EF
+Lukas Kiefer	3EFǣ
 Lukáš Killar	3EF
 Lukas Kilström	3E
 Lukáš Kintr	3c
@@ -823,19 +842,19 @@ Lukas Klingler	3m
 Lukáš Klípa	3E
 Lukas Klitten	3EF
 Lukáš Klok	3E
-Lukas Klostermann	2EF
+Lukas Klostermann	2EFǣǭ
 Lukas Klotz	3mĨ
 Lukáš Klouček	3EĬ
 Lukas Kluge	3E
-Lukas Klünter	3EF
+Lukas Klünter	3EFǣǯ
 Lukas Knapp	3E
-Lukas Knechtel	3EF
+Lukas Knechtel	3EFǣ
 Lukas Knöfler	3m
 Lukas Kobela	3m
 Lukáš Kočař	3E
 Lukas Kochanauskas	3EF
 Lukas Kohl	3EĬ
-Lukas Kohler	3EFf
+Lukas Kohler	3EFfǣ
 Lukáš Kojnok	3EF
 Luka Skoko	3EF
 Lukáš Kolc	3E
@@ -881,8 +900,8 @@ Lukáš Krivošík	3W
 Lukáš Kříž	3E
 Lukáš Krmíček	3c
 Lukáš Krpálek	2E
-Lukas Krüger	3EF
-Lukas Kruse	3EFg
+Lukas Krüger	3EFǣ
+Lukas Kruse	3EFgǜǣ
 Lukáš Kryštůfek	3EF
 Lukáš Kubáň	3EF
 Lukas Kubis	3EĬ
@@ -895,19 +914,19 @@ Lukas Kühne	3s
 Lukas Kummer	3EW
 Lukáš Kunst	3a
 Lukas Kuntermann	3EĬ
-Lukas Kunze	3EF
+Lukas Kunze	3EFǣ
 Lukáš Kutra	3EF
 Lukáš Kužel	3E
 Lukaš Kuzmiak	3E
 Lukáš Květoň	3E
-Lukas Kwasniok	3CEF
+Lukas Kwasniok	3CEFǣ
 Lukáš Kýček	3EF
 Lukáš Kyselica	3EF
 Luka Slabe	3EV
 Lukas Lach	3m
 Lukáš Ladra	3W
 Lukáš Laksík	3EF
-Lukas Lämmel	3EF
+Lukas Lämmel	3EFǣ
 Lukas Lamprecht	3Wm
 Lukáš Landovský	3EF
 Lukas Lang	3E
@@ -921,13 +940,14 @@ Lukáš Latinák	3a
 Lukas Laube	3E
 Lukas Lauermann	3m
 Lukáš Lauko	3E
-Lukas Laupheimer	3EF
-Lukas Lechner	3EF
+Lukas Laupheimer	3EFǣ
+Lukas Lechner	3EFǣ
 Lukáš Leginus	3EF
 Lukas Leibe	3a
 Lukas Lekavičius	3EK
+Lukas Lelie	3ǳ
 Lukas Leon	1m
-Lukas Lerager	2EF
+Lukas Lerager	2EFǯ
 Lukas Lessel	3Eī
 Lukáš Letenay	3EF
 Lukas Leu	3d
@@ -952,18 +972,18 @@ Lukáš Lupták	3EF
 Lukas Maase	3EV
 Lukas Macher	3EF
 Lukas Macklin	3E
-Lukas MacNaughton	3EF
+Lukas MacNaughton	3EFǬ
 Lukas Mader	3E
 Lukáš Magera	3EF
 Lukas Mähr	3E
 Lukas Maisel	3W
 Lukas Makana Thomas	3E
 Lukas Malicsek	3EF
-Lukas Mandowen	3EF
+Lukas Mandowen	3EFǬ
 Lukas Mann	3E
 Lukas Mannes	3E
 Lukas Mantel	3m
-Lukáš Mareček	3EF
+Lukáš Mareček	3EFǯ
 Lukáš Marek	1EF
 Lukas Markovic	3E
 Lukas Märtens	2EN
@@ -971,7 +991,7 @@ Lukas Martinka	3E
 Lukáš Marvan	3W
 Lukas Marxt	3d
 Lukáš Mašek	3EF
-Lukáš Masopust	2EF
+Lukáš Masopust	2EFǯ
 Lukáš Matěcha	3E
 Lukáš Matějka	3EF
 Lukas Mathies	3E
@@ -981,7 +1001,7 @@ Lukáš Matůš	3EF
 Lukáš Matuský	3E
 Lukáš Matyska	3EF
 Lukas Mayer	3EP
-Lukas Mazagg	3EF
+Lukas Mazagg	3EFǤ
 Lukas McNally	3m
 Lukáš Měchura	3E
 Lukas Meijer	2m
@@ -998,7 +1018,7 @@ Lukas Mertens	3E
 Lukas Meschik	3Wmu
 Lukas Meyer	1f
 Lukáš Michal	1EF
-Lukas Michelbrink	3EF
+Lukas Michelbrink	3EFǣ
 Lukáš Micherda	3EF
 Lukáš Michna	3EF
 Lukáš Mičulka	3E
@@ -1011,21 +1031,21 @@ Lukas Miller	1EN
 Lukáš Milo	3E
 Lukas Modic	3EK
 Lukas Mondele	3EF
-Lukas Moodysson	2Wd
-Lukas Moser|Lucas Moser	3p
+Lukas Moodysson	2Wdǵ
+Lukas Moser|Lucas Moser	3pǼ
 Lukas Mössner	3CEF
 Lukas Moutarde	3Eī
 Lukas Mrkonjic	3E
 Lukas Mrzyglod	3p
 Lukas Mugevičius	3ET
-Lukas Mühl	3EF
+Lukas Mühl	3EFǣ
 Lukas Mühlbauer	3E
 Lukas Müllauer	3E
 Lukas Müller	1ES
 Lukas Münger	3E
 Lukáš Musil	3Ep
 Lukáš M. Vytlačil	3mě
-Luka Smyth	3EF
+Luka Smyth	3EFǬ
 Lukáš Nachtman	3EF
 Lukáš Nahodil	3E
 Lukas Nathanson	3m
@@ -1046,10 +1066,10 @@ Lukas Nielsen	1EG
 Lukas Nikolic	3E
 Lukas Nilsson	3E
 Lukas Nimscheck	3m
-Lukas Nmecha	2EF
+Lukas Nmecha	2EFǙǣǮ
 Luka Snoj	3EKW
 Lukas Nola	3d
-Lukas Nottbeck	3EF
+Lukas Nottbeck	3EFǜǣ
 Lukáš Novák	3E
 Lukáš Novotný	2EFě
 Lukáš Nový	3EF
@@ -1071,7 +1091,7 @@ Lukas Osele	3E
 Lukas Ossenkopp	3E
 Lukáš Pabiška	3E
 Lukas Pachner	3E
-Lukas Pägelow	3EF
+Lukas Pägelow	3EFǣ
 Lukáš Paleček	3EFg
 Lukáš Palko	3EF
 Lukas Pallitsch	3Eī
@@ -1085,7 +1105,7 @@ Lukáš Paukovček	3E
 Lukas Paukštė	3EF
 Lukas Pauli	3m
 Lukáš Pauschek	3EF
-Lukáš Pavlásek	3Wa
+Lukáš Pavlásek	3Waǳ
 Lukas Pavlicek	3E
 Lukas Pavlik	3m
 Lukáš Pazdera	3EF
@@ -1103,7 +1123,7 @@ Lukas Pertl	3E
 Lukáš Pešek	3EP
 Lúkas Petersson	3EF
 Luka Spetič	3EF
-Lukas Petkov	3EF
+Lukas Petkov	3EFǣ
 Lukáš Petřvalský	3m
 Lukas Pfaff	3E
 Lukas Pfretzschner	3EV
@@ -1111,12 +1131,13 @@ Lukas Piano	3mĨ
 Luka Špik	2ES
 Lukas Pilö	3E
 Lukas Piloty	3am
-Lukas Pinckert	3EF
+Lukas Pinckert	3EFǣ
 Lukas Plaut	3c
 Lukáš Pleško	3EF
 Lukas Plöchl	3m
 Lukáš Plšek	3E
 Lukas Pockrandt	3EV
+Lukas Podolski	1ǓǗǯ
 Lukáš Podpěra	3E
 Lukáš Pohůnek	3hm
 Lukas Poklepović	3EFg
@@ -1134,13 +1155,13 @@ Lukáš Příkazký	3a
 Lukáš Přinda	3E
 Lukáš Procházka	3EK
 Lukas Prokop	3EF
-Lukáš Provod	2EF
+Lukáš Provod	2EFǮ
 Lukas Puchinger	3EP
 Lukáš Pulpán	3E
 Lukáš Punčochář	3EF
 Lukas Pusch	3p
 Lukas Radzuweit	3EV
-Lukas Raeder	3EFg
+Lukas Raeder	3EFgǓǣ
 Lukáš Rais	3s
 Lukáš Rakowski	3E
 Lukáš Randák	3m
@@ -1148,7 +1169,7 @@ Lukáš Rapant	3E
 Lukas Rath	3EF
 Lukas R. A. Wilde	3f
 Lukas Rehder	3EĪ
-Lukas Reich	3EF
+Lukas Reich	3EFǣ
 Lukas Reichel	3E
 Lukas Reichle	3EK
 Lukas Reiter	3E
@@ -1177,15 +1198,15 @@ Lukas Rosenbohm	3EK
 Lukas Rosenthal	3E
 Lukas Rossander	3į
 Lukas Rossi	3mķ
-Lukas Rotgans	3W
+Lukas Rotgans	3Wǵ
 Lukas Rotpuller	3EF
 Lukáš Rousek	3E
 Lukas Rüber	3cy
 Lukas Ruegenberg	3p
 Lukas Ruegg	3EĬ
-Lukas Rumkabu	3EF
+Lukas Rumkabu	3EFǬ
 Lukas Runggaldier	3E
-Lukas Rupp	2EF
+Lukas Rupp	2EFǣǯ
 Lukas Rüppel	3a
 Lukáš Růžek	3EĪ
 Lukas R. Vogel	3p
@@ -1198,21 +1219,21 @@ Lukas Salvisberg	3E
 Lukas Salzmann	3p
 Lukas Sandell	3E
 Lukas Sandmann	3a
-Lukas Sauer	3a
+Lukas Sauer	3aǴ
 Lukas Saueressig	3E
 Lukas Sax	3E
-Lukas Scepanik	3EF
+Lukas Scepanik	3EFǣ
 Lukas Schärer	3cy
 Lukas Scheja	3a
 Lukas Schenkel	3EF
-Lukas Scherff	3EF
+Lukas Scherff	3EFǣ
 Lukas Schickard|Lucas Schickhardt	3p
-Lukas Schleimer	3EF
+Lukas Schleimer	3EFǣ
 Lukas Schlemmer	3EĬ
 Lukas Schmid	3Om
 Lukas Schmidt	1Ea
-Lukas Schmitz	3EF
-Lukas Schneller	3EF
+Lukas Schmitz	3EFǣǯ
+Lukas Schneller	3EFǣ
 Lucas Schnitzer|Lukas Schnitzer	3p
 Lukas Schober	3Eī
 Lukas Schöfl	3EF
@@ -1226,13 +1247,13 @@ Lukas Schust	3a
 Lukáš Schut	3EF
 Lukas Schwarzacher	3W
 Lukas Schweighofer	3EF
-Lukas Schwering	3EF
+Lukas Schwering	3EFǣ
 Lukáš Šebek	3EF
 Lukáš Sedlák	3EF
 Lukáš Sekerka	3cy
 Lukáš Seman	3E
 Lukáš Šembera	3EP
-Lukas Sepp	3EF
+Lukas Sepp	3EFǣ
 Lukáš Ševít	3E
 Lukas S. Geidans	3cy
 Lukas Sidar	3EF
@@ -1241,7 +1262,7 @@ Lukas Silvennoinen	3E
 Lukas Simėnas	3E
 Lukáš Šimko	3EF
 Lukas Simonis	3mu
-Lukas Sinkiewicz	3CEF
+Lukas Sinkiewicz	3CEFǣ
 Lukáš Skovajsa	3EF
 Lūkass Krasts	3E
 Lukáš Škrečko	3E
@@ -1255,14 +1276,14 @@ Lukáš Smolka	3E
 Lukáš Sochůrek	3E
 Lukáš Sommer	32mu
 Lukáš Souček	3Eī
-Lukas Soza	3EF
-Lukas Spalvis	2EF
+Lukas Soza	3EFǫ
+Lukas Spalvis	2EFǞǮ
 Lukáš Špelda	3E
-Lukas Spendlhofer	3EF
+Lukas Spendlhofer	3EFǗ
 Lukas Spengler	3EĬ
 Lukas Spisser	3a
 Lukas Stadler	3EF
-Lukas Stagge	3EF
+Lukas Stagge	3EFǣ
 Lukas Stahl	3E
 Lukas Stähli	3Eěī
 Lukáš Stehlík	3E
@@ -1323,16 +1344,16 @@ Lukáš Třešňák	3EF
 Lukáš Trpišovský	3W
 Lukáš Trykar	3hmĨ
 Lukas T. Sperber	3a
-Lukas Tudor|Luka Tudor	3EF
+Lukas Tudor|Luka Tudor	3EFǫ
 Lukas Tulovic	3EP
 Lukas Tursch	3EF
 Lukas Turtur	3a
 Luka Subotić	3EF
-Luka Sučić	2EF
+Luka Sučić	2EFǯ
 Lukas Uleckas	3EK
 Luka Šulić	2m
 Luka Šuljagić	3EV
-Lukas Ullrich	3EF
+Lukas Ullrich	3EFǣ
 Lukas Ulmi	3s
 Lukas Ulrich	1E
 Luka Sumarac	3EU
@@ -1393,7 +1414,7 @@ Lukas Walton-Keim	3E
 Lukas Wambua Muteti	3Eī
 Lukas Wank	3EK
 Lukas Wasmeier	3E
-Lukas Watkowiak	3EFg
+Lukas Watkowiak	3EFgǣ
 Lukas Watzl	3a
 Lukas Webb	3E
 Lukas Weber	1p
@@ -1416,7 +1437,7 @@ Lukas Wyser	3E
 Lukasyno	3m
 Łukasz Abramczuk	3cy
 Lukas Zabulionis	3mĀ
-Łukasz Adamski	3EFě
+Łukasz Adamski	3EFěǞ
 Lukáš Záhoř	3a
 Łukasz Albrecht	3c
 Lukáš Žalčík	3E
@@ -1472,6 +1493,7 @@ Lukasz Chmaj	3EF
 Łukasz Cyran	3EP
 Łukasz Czapla	3E
 Łukasz Czarnecki	3Eī
+Lukaszczyk	3Ȅ
 Łukasz Daros	3E
 Lukasz Debski	3c
 Łukasz Delong	3ct
@@ -1495,7 +1517,7 @@ Lukasz Drapala	3m
 Lukas Zeiner	3p
 Lukáš Žejdl	3E
 Lukáš Zelenický	3EF
-Lukáš Zelenka	3EF
+Lukáš Zelenka	3EFǯ
 Lukáš Železník	3EF
 Lukáš Zeliska	3E
 Lukas Zeller	3EĬ
@@ -1504,6 +1526,9 @@ Lukas Zerbe	3E
 Lukas Zerner	3EK
 Lukas Zetterberg	3E
 Lukáš Zevl	3E
+Łukaszewicz	3Ȅ
+Łukaszewska	3Ȅ
+Łukaszewski	3Ȅ
 Łukasz Fabiański	2g
 Łukasz Foltyn	3c
 Łukasz Frąckiewicz	3EK
@@ -1511,7 +1536,7 @@ Lukáš Zevl	3E
 Łukasz Gamrot	3W
 Łukasz Ganowicz	3CEF
 Łukasz Garbal	3W
-Łukasz Garguła	2EF
+Łukasz Garguła	2EFǯ
 Łukasz Garlicki	3a
 Łukasz Gąsior	3EN
 Łukasz Gazurek	3E
@@ -1522,14 +1547,14 @@ Lukáš Zevl	3E
 Łukasz Gikiewicz	3EF
 Łukasz Gimiński	3EN
 Lukasz Gogola	3E
-Łukasz Gołębiewski	3W
+Łukasz Gołębiewski	3Wǵ
 Łukasz Gołębiowski	3Wě
 Łukasz Golec	3m
 Łukasz Golus	3E
 Łukasz Góra	3EF
 Łukasz Góral	3E
 Lukasz Gorczyca	3m
-Łukasz Górnicki	2W
+Łukasz Górnicki	2WǵǼ
 Łukasz Górski	3Eī
 Łukasz Gorszkow	3EF
 Łukasz Goryl	3E
@@ -1565,7 +1590,7 @@ Lukáš Zima	3EFg
 Łukasz Jarmuła	3EX
 Łukasz Jarosiewicz	3EF
 Łukasz Jarosiński	3EFg
-Łukasz Jarosz	3EUWm
+Łukasz Jarosz	3EUWmǵ
 Łukasz Jasina	3ě
 Łukasz Jasiński	3EF
 Łukasz Jaworski	3d
@@ -1727,7 +1752,7 @@ Lukáš Zoubele	3EF
 Łukasz Pilip	3W
 Łukasz Piotr Byrdy	3mĨ
 Lukas Zpira	3d
-Łukasz Piszczek	2C
+Łukasz Piszczek	2Cǭ
 Łukasz Płaczek	3Eī
 Lukasz Plawecki	3E
 Łukasz Płoszajski	3a
@@ -1772,7 +1797,7 @@ Lukasz Przybylski	3E
 Łukasz Sierpina	3EF
 Łukasz Simlat	3a
 Łukasz Skąpski	3s
-Łukasz Skorupski	2EFg
+Łukasz Skorupski	2EFgǝ
 Łukasz Skowron	3EFg
 Łukasz Skrzyński	3CEF
 Łukasz Sławiński	3E
@@ -1815,7 +1840,7 @@ Lukasz Przybylski	3E
 Łukasz Szywała	3E
 Łukasz Talik	3a
 Łukasz Targosz	3m
-Łukasz Teodorczyk	2EF
+Łukasz Teodorczyk	2EFǮ
 Łukasz Tomczyk	3C
 Łukasz Trałka	3EF
 Łukasz Trepczyński	3mĨ
@@ -1830,6 +1855,7 @@ Lukasz Przybylski	3E
 Łukasz Tymiński	3EF
 Lukas Zuccarello	3BE
 Łukasz Uhma	3E
+Łukaszuk	3Ȅ
 Lukas Zukauskas	3E
 Lukas Zumbrock	3EFa
 Lukas Zumsteg	3EĬ
@@ -1883,7 +1909,7 @@ Lukas Zumsteg	3EĬ
 Łukasz Żygadło	3EV
 Łukasz Żyta	3m
 Łukasz Żytko	3EK
-Luka Tankulic	3EF
+Luka Tankulic	3EFǣ
 Luka Tembo	3EF
 Luka Teodorovych Myshuha	3ě
 Luka Terbovšek	3EG
@@ -1898,9 +1924,10 @@ Luka Tošić	3E
 Luka Travas	3ES
 Luka Trgovčević	3Eī
 Lukatricks	3m
-Luka Trslic	3EF
+Luka Trslic	3EFǣ
+Lukáts	3Ȅ
 Luka Tsulukidze	3EF
-Luka Tunjić	3EF
+Luka Tunjić	3EFǣ
 Luka Turčić	3W
 Luka Turk	3EN
 Luka Turkulov	3EĬ
@@ -1914,7 +1941,7 @@ Luka Vertel	3EK
 Luka Vešner Tičić	3EF
 Luka Vestergaard	3W
 Luka Vezilić	3E
-Luka Vicelich	3EF
+Luka Vicelich	3EFǬ
 Luka Vidić	3EF
 Luka Vidmar	3E
 Luka Vindiš	3EF
@@ -1933,14 +1960,14 @@ Luka Vukoja	3E
 Luka Vuković	3EF
 Luka Vuksan	3E
 Luka Vuksanović	3EK
-Luka Vušković	2EF
+Luka Vušković	2EFǭ
 Luka Wax	3ps
 Luka Wraber	3E
 Luka Yoshida-Martin	3E
 Luka Yusuf	3ĝ
 Luka Žagar	3E
 Luka Zaharijevic	3EK
-Luka Zahovič	3EF
+Luka Zahovič	3EFǧǮ
 Luka Zajic	3EK
 Luka Zakrajšek	3E
 Luka Zarandia	3EF
@@ -1964,12 +1991,12 @@ Luk Chun Yin	3EF
 Luk De Bruyker	3a
 Luk De Konink	3a
 Luk D'Heu	3a
-Lu Ke	2cmċČ
+Lu Ke	2cmċČǴȌ
 Luke Abbott	3m
 Luke Ablett	3E
 Luke Abraham	1E
 Luke Adam	1E
-Luke Adams	1EFKī
+Luke Adams	1EFKīǬ
 Luke Adamson	3E
 Luke Agada	3p
 Luke A. J. O'Neill	3cy
@@ -1979,7 +2006,7 @@ Luke Allen	1EĮ
 Luke Allen-Gale	3a
 Luke Altmyer	3EĪ
 Luke Ambler	3E
-Luke Amos	3EF
+Luke Amos	3EFǥ
 Luke Andrews	3E
 Luke Anguhadluq	3s
 Luke Anowtalik	3s
@@ -1988,14 +2015,14 @@ Luke Appel	3EK
 Luke Appling	3EĮ
 Luke Aram Baghdasaryan	3hmĨ
 Luke Archer	3EĮ
-Luke Armstrong	3EF
+Luke Armstrong	3EFǥ
 Luke Arnold	1Wa
 Luke Arscott	3E
 Luke Ashworth	3EF
-Luke Askew	2a
+Luke Askew	2aǶ
 Luke Atkins	3E
 Luke Newton|Luke Atkinson	3a
-Luke Ayling	2EF
+Luke Ayling	2EFǖǥǭ
 Luke Baartman	3EF
 Luke Babbitt	2EK
 Luke Bailey	1Ea
@@ -2021,9 +2048,9 @@ Luke Bedford	3m
 Luke Beecken	3E
 Luke Bell	1Em
 Luke Benstead	3C
-Luke Benward	2a
+Luke Benward	2aǶ
 Luke Berkeley	3EP
-Luke Berry	3EF
+Luke Berry	3EFǥ
 Luke Berryhill	3EĮ
 Luke Beveridge	3E
 Luke Bezzina	3Eī
@@ -2036,10 +2063,10 @@ Luke Blackledge	3EU
 Luke Blackwell	3E
 Luke Blake	1E
 Luke Blakely	3EF
-Luke Boden	3EF
+Luke Boden	3EFǥ
 Luke Bodensteiner	3E
 Luke Bodnar	3EF
-Luke Bolton	3EF
+Luke Bolton	3EFǙǥ
 Luke Bond	3hm
 Luke Bonner	3EK
 Luke Booker	3W
@@ -2052,17 +2079,17 @@ Luke Bracey	2a
 Luke Braid	3E
 Luke Brandon Field	3a
 Luke Branighan	3E
-Luke Brattan	3EF
-Luke Brennan	2EF
+Luke Brattan	3EFǙǬ
+Luke Brennan	2EFǬ
 Luke Bretherton	3f
 Luke Breust	3E
 Luke Briscoe	3Ed
-Luke Brooke-Smith	3EF
+Luke Brooke-Smith	3EFǬ
 Luke Brooks	3E
-Luke Brown	1EWa
+Luke Brown	1EWaǰ
 Luke Browne	3EF
 Luke Browning	3EP
-Luke Bruno Milanzi	3EF
+Luke Bruno Milanzi	3EFǪ
 Luke Bryan	1mu
 Luke Bullen	3mħ
 Luke Burgess	2EF
@@ -2090,11 +2117,11 @@ Luke Carman	3W
 Luke Carroll	3a
 Luke Carter	1E
 Luke Carty	3E
-Luke Casserly	3EF
+Luke Casserly	3EFǬ
 Luke Caudillo	3EM
 Luke Cavallin	3E
-Luke Chadwick	3EF
-Luke Chambers	2EF
+Luke Chadwick	3EFǏǯ
+Luke Chambers	2EFǥǭ
 Luke Chan	1a
 Luke Chapman	3EF
 Luke Charlesworth	3E
@@ -2108,7 +2135,7 @@ Luke Chong	3E
 Luke Christopher	1Rm
 Luke Chueh	3p
 Luke Clanton	3Eĭ
-Luke Clark	1EF
+Luke Clark	1EFǥ
 Luke Cleary	3E
 Luke Clennell	3p
 Luke Coddington	3EFg
@@ -2135,13 +2162,14 @@ Luke Crosbie	3E
 Luke Cryer	3E
 Luke Cudmore	3E
 Luke Cummo	3EM
-Luke Cundle	3EF
+Luke Cundle	3EFǥ
 Luke Currie	3E
 Luke Curtin	3E
 Luke Cutts	3E
 Luke Dahlhaus	3E
 Luke Daley	3EF
-Luke Daniels	3CEFg
+Luke Damant	3ǲ
+Luke Daniels	3CEFgǏǥ
 Luke Darcy	3E
 Luke Dash	3m
 Luke Davenport	3EP
@@ -2159,8 +2187,8 @@ Luke Dehnicke	3EĪ
 Luke Delaney	2EWĕ
 Luke Del Rio	3EĪ
 Luke Demetre	3E
-Luke Dennison	3EFg
-Luke DeVere	3EF
+Luke Dennison	3EFgǬ
+Luke DeVere	3EFǬ
 Luke de Woolfson	3a
 Luke Digby	3E
 Luke Dimech	3EF
@@ -2187,18 +2215,18 @@ Luke Drury|Luke O'Connor Drury	3ct
 Luke Duffy	3Eī
 Luke Dunstan	3E
 Luke Durbridge	2EĬ
-Luke Duzel	3EF
+Luke Duzel	3EFǬ
 Luke Dwyer	3E
 Luke Dyer	3E
 Luke Eargoggle	3m
 Luke Easter	3EmĮ
 Luke Easton	3E
 Luke Ebbin	3m
-Luke Eberl	3ad
-Luke Edwards	1Ea
+Luke Eberl	3adǶ
+Luke Edwards	1EaǶ
 Luke Edward Sommer	3EĮ
 Luke Egan	3ES
-Luke Eisner	3am
+Luke Eisner	3amǴ
 Luke Elkin	3EĪ
 Luke Elliot	3am
 Luke Elwes	3p
@@ -2227,7 +2255,7 @@ Luke Felsch	3E
 Luke Fenhaus	3EP
 Luke Ferrara	3E
 Luke Ferraris	3E
-Luke Ferreira	1EF
+Luke Ferreira	1EFǬ
 Luke Ferrelli	3EĪ
 Luke Fetch	3EĬ
 Luke Fetherston	3a
@@ -2238,7 +2266,7 @@ Luke Fitzgerald	3E
 Luke Fitzpatrick	3EF
 Luke Fleming	3EP
 Luke Fletcher	3E
-Luke Fleurs	3EF
+Luke Fleurs	3EFǪ
 Luke Flintoft	3m
 Luke Floriea	3EĪ
 Luke Flynn	3am
@@ -2252,7 +2280,7 @@ Luke Fowler	3dm
 Luke Foxe	3Q
 Luke Francis	1EP
 Luke Francis Beirne	3W
-Luke Freeman	3EF
+Luke Freeman	3EFǖǥǮ
 Luke French	3EĮ
 Luke Friend	3m
 Luke Fritz	1EĪ
@@ -2264,7 +2292,7 @@ Luke Gallichan	3E
 Luke Gambin	3EF
 Luke Garbutt	2EF
 Luke Garner	3E
-Luke Garrard	3CEF
+Luke Garrard	3CEFǚ
 Luke Garrett	3E
 Luke Gasser	3Wadmps
 Luke Gavigan	3E
@@ -2287,15 +2315,15 @@ Luke Goedeke	3EĪ
 Luke Goodwin	3E
 Luke Goss	2admħ
 Luke Gower	3mu
-Luke Graham	1EF
+Luke Graham	1EFǰ
 Luke Grainger	3E
-Luke Green	1EF
+Luke Green	1EFǬ
 Luke Greenbank	2EN
-Luke Greenfield	3ad
+Luke Greenfield	3adǶ
 Luke Greenwood	3E
 Luke Gregerson	3EĮ
 Luke Griffith	3ī
-Luke Grimes	2am
+Luke Grimes	2amǶ
 Luke Grimm	3EĪ
 Luke Gross	3EK
 Luke Guldan	3a
@@ -2304,7 +2332,7 @@ Luke Gunn	3Eī
 Luke Guthrie	3Eĭ
 Luke Guttridge	3EF
 Luke Gygax	3W
-Luke Haakenson	3EF
+Luke Haakenson	3EFǬ
 Luke Haas	3am
 Luke Habets	3E
 Luke Haggard	3EĪ
@@ -2312,14 +2340,15 @@ Luke Haines	3EFmķ
 Luke Hall	1EN
 Luke Hallett	3EF
 Luke Halling	3cy
-Luke Halpin	3a
+Luke Halpin	3aǶ
 Luke Hamilton	1E
 Luke Hamlin	3EĮ
+Luke Hamnett	3ǲ
 Luke Hancock	3EK
 Luke Hannant	3EF
 Luke Hansard	3p
 Luke Hanson	3E
-Luke Harangody	3EK
+Luke Harangody	3EKǡ
 Luke Harbut	3E
 Luke Harding	3W
 Luke Harlen	3E
@@ -2328,7 +2357,7 @@ Luke Harris	1EF
 Luke Harrold	3E
 Roka Hasegawa|Luke Hasegawa	3p
 Luke Hasz	3EĪ
-Luke Hauswirth	3EF
+Luke Hauswirth	3EFǬ
 Luke Hawker	3E
 Luke Hayes-Alexander	3o
 Luke Haymes	3E
@@ -2338,10 +2367,10 @@ Luke Heeney	3EF
 Luke Heimlich	3EĮ
 Luke Helder	3mu
 Luke Hellebronth	3m
-Luke Hemmerich	3EF
+Luke Hemmerich	3EFǣ
 Luke Hemmings	2mu
 Luke Hemsworth	2a
-Luke Hendrie	3EF
+Luke Hendrie	3EFǏǥ
 Luke Henman	3E
 Luke Herr	3EV
 Luke Higgins	3EĪ
@@ -2369,7 +2398,7 @@ Luke Hubbins	3EF
 Luke Hudson	3EĮ
 Luke Hughes	1EĮ
 Luke Hume	3E
-Luke Humphrey	3a
+Luke Humphrey	3aǶ
 Luke Humphries	3E
 Luke Hunter	1cy
 Luke Hurley	3m
@@ -2382,14 +2411,14 @@ Luke Irvine	3EĮ
 Luke Isakka	3E
 Luke Ishikawa Plowden	3a
 Luke I. Skidmore	3cy
-Luke Ivanovic	3EF
+Luke Ivanovic	3EFǬ
 Luke Jackson	1EKUmĮ
-Luke Jacobs	3E
+Luke Jacobs	3Eǰ
 Luke Jacobson	3E
 Luke Jacobz	3EPa
 Luke Jager	3E
-Luke Jai	3a
-Luke James	1EFm
+Luke Jai	3aǴ
+Luke James	1EFmǥ
 Luke Jefferson McDaniel	3mķ
 Luke Jenkins	3EF
 Luke Jennings	3W
@@ -2407,7 +2436,7 @@ Luke Jones	1EFPa
 Luke Jongwe	3E
 Luke Jordan	1EFmu
 Luke Joyce	3EF
-Luke Jukulile	3EF
+Luke Jukulile	3EFǪ
 Luke Jumeau	3EM
 Luke Jurevicius	3m
 Luke Juriga	3EĪ
@@ -2422,9 +2451,9 @@ Luke Keary	3E
 Luke Keaschall	3EĮ
 Luke Keeler	3EU
 Luke Kelly	1EmuĪ
-Luke Kempner	3a
+Luke Kempner	3aǳ
 Luke Kendall	3EK
-Luke Kennard	3EKW
+Luke Kennard	3EKWǵ
 Luke Kennedy	1Em
 Luke Kenny	1am
 Luke Keough	3EĬ
@@ -2432,11 +2461,11 @@ Luke Kerr	3EF
 Luke Kibet	2Eī
 Luke Kipkosgei	3Eī
 Luke Kirby	2aė
-Luke Kleintank	2a
+Luke Kleintank	2aǶ
 Luke Knapke	3EK
 Luke Korem	3d
 Luke Kornet	3EK
-Luke Kreamalmeyer	3EF
+Luke Kreamalmeyer	3EFǬ
 Luke Kromenhoek	3EĪ
 Luke Kruytbosch	3a
 Luke Kuechly	3EĪ
@@ -2447,13 +2476,13 @@ Luke Lamperti	3EĬ
 Luke Laulilii	3E
 Luke Lawrence	1EP
 Luke Lawton	3EĪ
-Luke Leahy	3EF
+Luke Leahy	3EFǥ
 Luke Lee	1a
 Luke Lehnen	3EĪ
 Luke Lennon-Ford	3Eī
 Luke Lennox	3a
-Luke Lerdwichagul	3Wa
-Luke Le Roux	3EF
+Luke Lerdwichagul	3Waǲ
+Luke Le Roux	3EFǪ
 Luke Letcher	3ES
 Luke Le Tissier	3E
 Luke Letlow	3c
@@ -2478,7 +2507,7 @@ Luke Lowe	3EF
 Luke Lutenberg	3EĮ
 Luke Mably	3a
 Luke MacDougall	3E
-Luke MacFarlane	2a
+Luke MacFarlane	2aǶ
 Luke Machin	3mu
 Luke MacPhail	3EĪ
 Luke Madeley	3E
@@ -2496,8 +2525,8 @@ Luke Martínez	1EK
 Luke Marzec	3m
 Luke Massey	3Ed
 Luke Masterson	3EĪ
-Luke Matheny	3ad
-Luke Matheson	3EF
+Luke Matheny	3adǶ
+Luke Matheson	3EFǥ
 Luke Mathews	3E
 Luke Matt Röntgen	3a
 Luke Maxwell	3EF
@@ -2511,19 +2540,19 @@ Luke McBeth	3EF
 Luke McCabe	3E
 Luke McCaffrey	3EĪ
 Luke McCann	3Eī
-Luke McCarthy	3EF
+Luke McCarthy	3EFǙ
 Luke McConnell	3EK
 Luke McCormack	3EU
 Luke McCormick	3EFg
 Luke McCowan	3EF
 Luke McCown	3EĪ
-Luke McCullough	2EF
+Luke McCullough	2EFǏǭ
 Luke McDermott	3E
 Luke McDonald	3E
 Luke McFadyen	3E
-Luke McGee	3EFg
+Luke McGee	3EFgǥ
 Luke McGrath	3E
-Luke McGregor	3a
+Luke McGregor	3aǳ
 Luke McGuane	3E
 Luke McKay	3d
 Luke McKenzie	3Ea
@@ -2536,7 +2565,7 @@ Luke McNitt	3EĪ
 Luke McPharlin	3E
 Luke McShane	3EFXg
 Luke Meade	3E
-Luke Medley	3EF
+Luke Medley	3EFǚ
 Luke Meier-Smith	3EĬ
 Luke Meikle	3EK
 Luke Mejares	3m
@@ -2546,15 +2575,15 @@ Luke Metz	3EĪ
 Luke Meyer	1d
 Luke Meyer-Eland	3EĬ
 Luke Micallef	3Eī
-Luke Milbourne	3W
+Luke Milbourne	3Wǵ
 Luke Miles	3E
 Luke Milligan	3ET
 Luke Milton	3E
-Luke Mishu	3EF
-Luke Mitchell	1EFa
+Luke Mishu	3EFǬ
+Luke Mitchell	1EFaǬ
 Luke Mitrani	3E
 Luke M. Jacobus	3cy
-Luke Mockridge	3Wa
+Luke Mockridge	3Waǳ
 Luke Moffatt	3E
 Luke Moga	3EĪ
 Luke Mogelson	3W
@@ -2563,7 +2592,7 @@ Luke Moncada	3E
 Luke Montebello	3EF
 Luke Montgomery	3EĪ
 Luke Montz	3EĮ
-Luke Moore	1EF
+Luke Moore	1EFǥǮ
 Luke Morahan	3E
 Luke Moran	3ad
 Luke Morgan	1E
@@ -2584,14 +2613,15 @@ Luke Munns	3m
 Luke Murphy	1EFĮ
 Luke Murray	1E
 Luke Musgrave	3EĪ
-Luke Muyawa	3EF
+Luke Muyawa	3EFǪ
 Luke Myring	3E
+Luken	3Ȇ
 Luke Namanda	3EF
 Luke Nankervis	3E
 Luke Narraway	3E
 Luke Nasty	3DRm
 Luken Baker	3EĮ
-Luken Beitia Aguirregomezcorta	3EF
+Luken Beitia Aguirregomezcorta	3EFǦ
 Luke Neal	3a
 Luke Neite	3a
 Luke Nelson	1EKSĮ
@@ -2613,7 +2643,7 @@ Luke Nussbaumer	3E
 Luke O'Brien	3EF
 Luke Ockerby	3EĬ
 Luke O'Connor	3E
-Luke O'Dea	3EF
+Luke O'Dea	3EFǬ
 Luke O'Donnell	3E
 Luke O'Dwyer	3E
 Luke O'Farrell	3E
@@ -2622,12 +2652,12 @@ Luke of Prague	3W
 Luke Oliver	1EF
 Luke O'Loughlin	3a
 Luke O'Neil	3W
-Luke O'Neill	3EF
-Luke O'Nien	3EF
+Luke O'Neill	3EFǥ
+Luke O'Nien	3EFǥ
 Luke Opilka	3E
 Luke O'Regan	3EF
 Luke O'Reilly	2Ea
-Luke Oresti	3EF
+Luke Oresti	3EFǬ
 Luke O'Shea	3m
 Luke O'Sullivan	3E
 Luke Ottens	3E
@@ -2646,8 +2676,8 @@ Luke Patten	3E
 Luke Patterson	3EĪ
 Luke Paul	1EK
 Luke Pavillard	3E
-Luke Pavlou	3EF
-Luke Pavone	3EF
+Luke Pavlou	3EFǬ
+Luke Pavone	3EFǬ
 Luke Payne	3EK
 Luke P. Blackburn|Luke Pryor Blackburn	3Ĕ
 Luke Pearce	3EF
@@ -2658,7 +2688,7 @@ Luke Pen	3cy
 Luke Pennell	3EF
 Luke Penny	3E
 Luke Pensabene	3a
-Luke Perry	1EVs
+Luke Perry	1EVsǶ
 Luke Petitgout	3EĪ
 Luke Petrasek	3EK
 Luke Philander	3E
@@ -2666,11 +2696,11 @@ Luke Phillips	1E
 Luke Philp	3E
 Luke Pickering	3E
 Luke Piggott	3E
-Luke Pilkington	3EF
+Luke Pilkington	3EFǬ
 Luke Pilling	3EFg
 Luke Piper	3p
 Luke Pither	3E
-Luke Plange	3EF
+Luke Plange	3EFǥ
 Luke Plapp|Lucas Plapp	2EĬ
 Luke Polselli	3E
 Luke Pomersbach	3E
@@ -2691,8 +2721,8 @@ Luke Pritchard	3muķ
 Luke Procter	3E
 Luke Prokop	3E
 Luke Prokopec	3EĮ
-Luke Prosser	3EF
-Luke Pruter	3EFg
+Luke Prosser	3EFǚ
+Luke Pruter	3EFgǬ
 Luke P. Shoo	3cy
 Luke Puskedra	3Eī
 Luke Putkonen	3EĮ
@@ -2723,7 +2753,7 @@ Luke Robertson	1Q
 Luke Robins	3E
 Luke Robinson	1EF
 Luke Rockhold	2EU
-Luke Rodgers	3EF
+Luke Rodgers	3EFǥ
 Luke Roessler	3a
 Luke Rollason	3a
 Luke Romano	3E
@@ -2731,25 +2761,26 @@ Luke Ronchi	3E
 Luke Rooney	3EF
 Luke Roskell	3a
 Luke Rounds	3E
-Luke Rowe	3EFĬ
+Luke Rowe	3EFĬǬ
 Luke Rowell	3m
 Luke R. Tembrock	3cy
 Luke Russe	3EF
 Luke Russell	1E
-Lukerya Aleksandrovna Valey	3W
+Lukerya Aleksandrovna Valey	3Wǵ
 Luke Ryan	1EV
+Lukeš	3Ȅ
 Luke Sabis	3ad
 Luke Salazar	3E
-Luke Salisbury	3EF
+Luke Salisbury	3EFǬ
 Luke Samoa	3E
 Luke Sanders	3EM
 Luke Sandoe	3E
-Luke Sassano	3EF
+Luke Sassano	3EFǬ
 Luke Sauder	3E
 Luke Saunders	3E
 Luke Saville	3ET
 Luke Schenn	3E
-Luke Schenscher	3EK
+Luke Schenscher	3EKǡ
 Luke Schlemmer	3E
 Luke Schleusner	3EĪ
 Luke Schofield	3E
@@ -2770,21 +2801,22 @@ Luke Shuey	3E
 Luke Sikma	3EK
 Luke Simpkin	3EU
 Luke Simpson	3EFg
-Luke Singh	1EF
+Luke Singh	1EFǬ
 Luke Sital-Singh	3m
 Luke Skaarup	3E
 Luke Ski	3m
 Luke Skrivanic	3E
 Luke Slater	3Dm
 Luke S. May	1c
-Luke Smith	1ETVmĨ
+Luke Smith	1ETVmĨǲ
 Luke Snellin	3d
 Luke Snyder	3E
 Luke Sommerton	3E
 Luke Song	1e
 Luke Southwood	3EFg
+Lukešová	3Ȅ
 Luke Sparks	3a
-Luke Spencer	1EF
+Luke Spencer	1EFǬ
 Luke Spill	3a
 Luke Spiller	3mĨ
 Luke Spokes	3EF
@@ -2796,7 +2828,7 @@ Luke Staton	3EF
 Luke Stauffacher	3E
 Luke Steckel	3EĪ
 Luke Stedman	3ES
-Luke Steele	3CEFgmķ
+Luke Steele	3CEFgmķǏǥ
 Luke Steffens	3E
 Luke Stevenson	3EĮ
 Luke Stewart	1EMm
@@ -2806,7 +2838,7 @@ Luke Stoltman	3E
 Luke Stoughton	3E
 Luke Stout	3E
 Luke Strand	3E
-Luke Strassburg	3EF
+Luke Strassburg	3EFǬ
 Luke Stratte-McClure	3a
 Luke Stricklin	3m
 Luke Stringer	3E
@@ -2816,7 +2848,7 @@ Luke Strong	3E
 Luke Stuart	1EĮ
 Luke Sullivan	3p
 Luke Summerfield	3EF
-Luke Supyk	3EF
+Luke Supyk	3EFǬ
 Luke Surman	3E
 Luke Sutherland	3Wm
 Luke Sutton	3E
@@ -2824,7 +2856,7 @@ Luke Swain	3E
 Luke Swan	3EĪ
 Luke Swindlehurst	3C
 Luketa	3EF
-Luke Tabone	3EF
+Luke Tabone	3EFǬ
 Luke Tagi	3E
 Luke Tait	3E
 Luke Takamura	3mu
@@ -2840,11 +2872,12 @@ Luke Tennie	3a
 Luke Tenuta	3EĪ
 Luke Thallon	3a
 Luke the Dog	3a
+São Lucas|Luke the Evangelist	1WpĔǻ
 Luke Theodore Upshure	3m
 Luke the Stylite	3ė
 Luke Thilthorpe	3E
 Luke T. Holbrook	3cy
-Luke Thomas	1EFo
+Luke Thomas	1EFoǥǭ
 Luke Thomas Herr	3EV
 Luke Thompson	1Ea
 Luke Thurgate	3p
@@ -2853,7 +2886,7 @@ Luke Tilt	3EFg
 Luke Tittensor	3a
 Luke Toia	3E
 Luke Tomlinson	3E
-Luke Tongue	3EF
+Luke Tongue	3EFǬ
 Luke Tonkin	3a
 Luke Top	3m
 Luke Torjussen	3C
@@ -2878,9 +2911,9 @@ Luke Varney	3EF
 Luke Venne	3EĪ
 Luke Verburg	3EĬ
 Luke Verburgt	3cy
-Luke Vercollone	3EF
+Luke Vercollone	3EFǬ
 Luke Vibert	3m
-Luke Vickery	3EF
+Luke Vickery	3EFǬ
 Luke Vincent Lockwood	3W
 Luke Visgitis	3EV
 Luke Vivian	3E
@@ -2890,7 +2923,7 @@ Luke Voit	3EĮ
 Luke Waddell	3EĮ
 Luca Wadding|Luke Wadding	3ě
 Luke Wade-Slater	3EF
-Luke Waechter	3EF
+Luke Waechter	3EFǬ
 Luke Wafle	3EĪ
 Luke Wakamatsu	3EĮ
 Luke Walker	1EdĮ
@@ -2908,7 +2941,7 @@ Luke Watson	1Eī
 Luke Watt	3EF
 Luke Wattenberg	3EĪ
 Luke Weaver	2EFgĪĮ
-Luke Webb	3EF
+Luke Webb	3EFǖ
 Luke Webster	3E
 Luke Weller	3E
 Luke Wells	3E
@@ -2925,12 +2958,12 @@ Luke Wiedmann	3E
 Luke Wiles	3E
 Luke Wilkins	3E
 Luke Wilkinson	3EF
-Luke Wilkshire	2CEF
-Luke Williams	1CEFWaĮ
+Luke Wilkshire	2CEFǬ
+Luke Williams	1CEFWaĮǥǬǰ
 Luke Williamson	3E
 Luke Willian	3E
 Luke Willson	3EĪĮ
-Luke Wilson	1d
+Luke Wilson	1dǶ
 Luke Winder	3Eī
 Luke Winkelmann	3E
 Luke Winslow-King	3WmuĀ
@@ -2941,8 +2974,9 @@ Luke Witte	3EK
 Luke Wood	1Emu
 Luke Woodcock	3E
 Luke Woodhouse	3E
-Luke Woodland	3EF
-Luke Woolfenden	3EF
+Luke Woodland	3EFǥǬ
+Luke Woolfenden	3EFǥ
+Luke Worrall	3Ǵ
 Luke Wright	1EW
 Luke Wu	1a
 Luke Wynford	3E
@@ -2951,49 +2985,63 @@ Luke Xavier Keet	3EF
 Luke Yates	3E
 Luke Yendle	3E
 Luke Youlden	3EP
-Luke Young	1EF
+Luke Young	1EFǚǥ
 Luke Youngblood	3a
+Lukež	3Ȅ
 Luke Zaccaria	3EĬ
 Luke Zachrich	3EMU
 Luke Zahradka	3EĪ
 Luke Zeller	3EK
 Lu Kezheng	3c
+Lukežič	3Ȅ
 Luke Zimmerman	3a
 Lukež Klinc-Zweckl	3W
 Lukha B. Kremo	3W
+Lư Khanh	3ǻ
 Lukhan Salakaia-Loto	3E
 Lukhanyo Am	3E
 Lukhanyo Bele	3a
 Lukhanyo Nomzanga	3E
 Lukhanyo Vokozela	3E
 LukHash	3mu
+Lukhaup	3ǿ
 Lukhi Apri Nugroho	3E
 Lukhumi Chkhvimiani|Lukhum Chkhvimiani	3E
+Lukian Araújo de Almeida	3Ǯ
+Lukianchuk	3Ȅ
 Lukian Kergoat	3W
+Lukianov	3Ȅ
+Lukianova	3Ȅ
 Lukian Vasil'evič Popov|Lukian Popov	3p
 Lukian Tkachuk	3c
 Lukian Wang	3a
 Luki Botha	31E
+Lukić	3Ȅ
 Lukid	3m
 Lukie D	3m
 Lukiek	36m
 Luki Frieden	3d
 Luki Gosche	3EF
+Lukiianovych	3Ȅ
 Lukijan Bibić	3p
-Lukijan Mušicki	3Wf
+Lukijan Mušicki	3Wfǵ
 Lukijan Zecevic	3EK
 Lu-Kim Gervais	3E
+Lukin	3Ȅ
 Lukita Maxwell	3a
+Lukjan	3ȉ
+Lukka	3Ȍ
 Luk Kin Ming	3EF
-Luk Koon Pong	3CEF
+Luk Koon Pong	3CEFǬ
 Lukku Láki	3EKm
 Luk Kwok Sun	3E
 Lukky Tedjamukti	3ET
-Lukman Adefemi	3EF
+Lukman	3Ȅ
+Lukman Adefemi	3EFǪ
 Lukman Alade Fakeye	3s
 Lukman Ali	3W
 Lukman Avaran	3a
-Lukman Haruna	2EF
+Lukman Haruna	2EFǪǯ
 Lukman H.B. Ismail	3cy
 Lukman Hussein	3EF
 Lukman Hylmanshyn	3p
@@ -3003,19 +3051,25 @@ Lukman Meriwala	3E
 Lukman Murad	3EF
 Lukman Niode	3EN
 Lukman Saketi	3E
-Lukman Santoso	3EF
+Lukman Santoso	3EFǬ
 Lukman Sardi	3ad
 Lukman Zhabrailov	3E
 Lukmil Pérez	3m
-Lukmon Anifaloyin	3EF
+Lukmon Anifaloyin	3EFǬ
 Luknimit Singklongsi	3EU
+Lükő	3Ȅ
 Luko Biskup	3EF
 Lukó de Rokha	3p
-Lüko Holthuis	3EF
-Luko Paljetak	3WĴ
+Lüko Holthuis	3EFǣ
+Łukomski	3Ȅ
+Luko Paljetak	3WĴǵ
+Lukošaitis	3Ȅ
 Lukose Leelamma	3Eī
 Luko Stulić	3WcĔ
-Luko Zore	3W
+Lukow|Lukov	3Ȅ
+Luković	3Ȅ
+Lukovkin	3Ȅ
+Luko Zore	3Wǵ
 Luk Perceval|Luc Perceval	3Wad
 Luk Pfaff	3a
 Luk Piyes|Haluk Piyes	3adě
@@ -3023,19 +3077,23 @@ Lukrecija Bogašinović Budmani	3W
 Lukrecija Brešković	3a
 Lukrecija Sabaitytė	3Eī
 Lukrezia Seiler	3W
+Luks	3Ȅ
+Luksa	3Ȅ
 Lukša Andrić	3EK
 Lukša Buljević	3EK
 Lukshin Vasily Andreevich	3ĝ
+Lukšič	3Ȅ
 Luksimi Sivaneswaralingam	3m
 Luk Siu Sin	3a
 Luk Tsz Ho	3EF
 Lu Kuan-Hsuan	3EK
 Lu Kuan-Liang	3EK
 Lu Kuan-Ting	3EK
-Lu Kuei-hua	3CEFj
-Lukuman Aliu	3EF
+Lu Kuei-hua	3CEFjǬ
+Lukuman Aliu	3EFǪ
 Lukumon Akinolugbade	3EU
 Lu Kun-chi	3CEFg
+Lukundo Nalungwe	3Ǵ
 Lu Kung-wei	3a
 LU:KUS	3mďđĹ
 Luk Vankessel	3m
@@ -3047,11 +3105,14 @@ Lukwesa Burak	3c
 Luk Wing-Kuen	3m
 Luk Wyns	3ad
 Lukyamuzi Bashir	3d
+Lukyan	3ȉ
 Lukyan Anatychuk	3c
 Lukyan Andreyevich Yakubovich	3W
 Lukyanau Viktar Mikhailavitch	3p
 Lukyan Begun	3r
+Lukyanenko	3Ȅ
+Lukyanets	3Ȅ
 Luky Annash	3Wm
 Luk Yat-lung	3a
-Luky James	3EF
+Luky James	3EFǪ
 Luky Lukac	3m

@@ -1,5 +1,5 @@
 O Ano 3000: sonho|The Year 3,000	3l
-Ano Aoi Umi Yori	3gj
+Ano Aoi Umi Yori	3gjƊ
 An Obedient Father	3l
 A Noble and Sentimental Death	3o
 A Noble Fraud	3f
@@ -9,8 +9,8 @@ An Obsolete Altar	3Ą
 An Obstinate Tooth	3f
 An Obvious Situation	3f
 An Occasional Waiter	3f
-An Occurrence at Owl Creek Bridge	2lo
 La Rivière du hibou|An Occurrence at Owl Creek Bridge	3f
+An Occurrence at Owl Creek Bridge	2lo
 An Ocean Apart	3Sr
 Anochecer en la escollera III	3q
 O Ano da Morte de Ricardo Reis|The Year of the Death of Ricardo Reis	3l
@@ -20,8 +20,8 @@ An Odd General	3Ă
 An Odd Turn	3f
 O Ano do Dragão|Year of the Dragon	2ċđ
 O Ano do Grande Prêmio|The Year of the Jackpot	3lĚ
-Anodyne	3gjąĜ
-Anodyne 2: Return to Dust	3gjąĜ
+Anodyne	3gjąĜƉƊƌ
+Anodyne 2: Return to Dust	3gjąĜƊƌ
 The Anodyne Necklace	3l
 An Odyssey of the North	3f
 Um Ano em Arcádia|A Year in Arcadia: Kyllenion	3l
@@ -57,7 +57,7 @@ A Noite das Fêmeas	3bfĂ
 A Noite das Taras|The Night at the Terrace	3bfĊ
 A Noite das Taras II	3bfĀĊ
 A Noite da Virada|Last Night	3bfĄ
-A Noite de 23 de Maio|Mystery Street	3f
+A Noite de 23 de Maio|Mystery Street	3fƇ
 A Noite do Castelo	3o
 A Noite do Chupacabras	3bfĄ
 A Noite do Desejo	3bfĂ
@@ -65,12 +65,12 @@ A Noite do Espantalho|The Night of the Scarecrow	3fĂ
 A Noite dos Bacanais	3bfĀ
 A Noite dos Demónios|The Demon Cycle	3ę
 A Noite dos Duros	3bfĂ
-A Noite dos Generais|The Night of the Generals	2Čď
+A Noite dos Generais|The Night of the Generals	2ČďƇ
 A Noite dos Mortos-Vivos|Night of the Living Dead	1sđ
 A noite é feita para roubar|Night Is Made for Stealing	3fĊ
 A Noite Ilustrada	3J
-A Noite Passada no Telegraph Club|Last Night at the Telegraph Club	3l
-A noite tem mil olhos|Night Has a Thousand Eyes	3f
+A Noite Passada no Telegraph Club|Last Night at the Telegraph Club	3lƍ
+A noite tem mil olhos|Night Has a Thousand Eyes	3fƇ
 A Noiva!|The Bride!	2s
 A Noiva da Cidade	3bfĂ
 A Noiva de Abidos|The Bride of Abydos	3q
@@ -100,14 +100,15 @@ Anokhi Kahaniyan	3J
 Anokhi Pehchan	3fĂ
 Anokhi Raat	3f
 Ano Ko ni 1000%	3M
+Ano Ko ni Touch	3ƃ
 Ano Ko no Kodomo|My Girlfriend's Child	3M
 Anoko no Toriko	3M
 Ano Ko to Issho	3M
-Ano Ko wa Ore kara Hanarenai	3gjĜ
+Ano Ko wa Ore kara Hanarenai	3gjĜƉƊ
 An Old Actor	3f
 An Old Fashioned Boy	3f
 An Old Fashioned Christmas	3Ĉ
-An Old-Fashioned Girl	3l
+An Old-Fashioned Girl	3lƍ
 An Old Fashioned Thanksgiving	3f
 An Old-Fashioned Young Man	3f
 An Old Flame	3ě
@@ -132,17 +133,17 @@ An Old Woman with a Rosary	3q
 Anolkhi	3Ă
 O Ano Mais Violento|A Most Violent Year	2fĄċđ
 Anomalías eléctricas	3f
-Anomalies	3gj
+Anomalies	3gjƊ
 Anomalisa	2f
 Anomalous Materials	3gj
 The Anomaly|L'Anomalie	2flsĄđĚ
 Anomaly	3Ąđ
-Anomaly 2	3gj
-Anomaly Agent	3gjĜ
-Anomaly Collapse	3gj
-Anomaly Defenders	3gj
-Anomaly: Korea	3gją
-Anomaly: Warzone Earth	3gją
+Anomaly 2	3gjƊ
+Anomaly Agent	3gjĜƉƊƌ
+Anomaly Collapse	3gjƊ
+Anomaly Defenders	3gjƊ
+Anomaly: Korea	3gjąƊ
+Anomaly: Warzone Earth	3gjąƊ
 Año Mariano	3făĊ
 The Anome	3lĚ
 Anomia	3jk
@@ -156,8 +157,9 @@ Anondo Osru	3fā
 anone	3Srĕ
 Anoniem	3Sr
 Anónimo Valesiano|Anonymus Valesianus	2l
-Anonimus	3gj
+Anonimus	3gjƌ
 An Only Son	3fĂ
+A No No	3žƁ
 Anon Pls.	3l
 Anonyma - Eine Frau in Berlin|A Woman in Berlin	2făČ
 Anonymous Animals	3fđ
@@ -190,6 +192,7 @@ An Orchestra in Search of a Home	3Ą
 An Orchestra of Minorities	3l
 An Ordinary Case	3f
 An Ordinary Couple	3Ą
+An Ordinary Day	3ƀ
 An Ordinary Execution	3fĄ
 An Ordinary Life	3l
 An Ordinary Love Story	3fĄ
@@ -198,11 +201,12 @@ An Ordinary Miracle	2flĂď
 An Ordinary Mother	3đ
 An Ordinary woman	3SrĒ
 An Ordinary Youth	3l
+Anorexorcist	3ź
 An Organizations of Dreams	3fă
 A Normal Family	3fđ
 A Normalista	3l
 A NORMAL LIFE	3fĄ
-A Normal Lost Phone	3gją
+A Normal Lost Phone	3gjąƉƊ
 A Normal Woman	3f
 A normal world	3fĊ
 A Normandy Joke	3l
@@ -211,6 +215,7 @@ An Orphan of War	3f
 An Orphan's Tale	3Sfr
 An Orphan's Tragedy	3f
 A Northern Affair	3fĄ
+A Northern Light	3ƍ
 A Northwest Youth	3fĂ
 Os anos|The Years	3l
 An Osaka Story	3f
@@ -233,10 +238,12 @@ Anote's Ark	3fĄ
 A Note to God	3fĄ
 Another	2fltvĄď
 48 Horas - Parte II|Another 48 Hrs.	2Ċċđ
-Another Adventure	3gją
+Another Adventure	3gjąƊ
 Another Agito	3p
 Another Battle/Conspiracy	3ă
-Another Bible	3gjĠ
+Another Bible	3gjĠƉ
+Another Brick in the Wall Part 2	3ƃ
+Another Brick in the Wall – Part Two	3ƃ
 Another Brick in the Wall: The Opera	3o
 Another Brooklyn	3l
 Another Century's Episode	2gjĜ
@@ -249,18 +256,19 @@ Another Child	3fĄ
 Another Chinese Cop	3fā
 Another Cinderella Story	2fă
 Another City, Not My Own	3lě
-Another Code: Recollection	3gj
-Trace Memory|Another Code: Two Memories	2gj
+Another Code: Recollection	3gjƉƌ
+Trace Memory|Another Code: Two Memories	2gjƉƌ
 Another Country	2flĀ
-Another Crab's Treasure	3gjĜ
-Another Dawn	3f
+Another Crab's Treasure	3gjĜƉƊ
+Another Dawn	3fƇ
 Garance|Another Day	3f
-Another Day	2ScflrĂĢ
+Another Day	2ScflrĂĢŹŻżžƃ
 An Another Day	3Ą
 Another Day in Paradise	2flā
 Another Day in the Death of America	3l
-Un día más con vida|Another Day of Life	3f
+Un día más con vida|Another Day of Life	3fƈ
 Another Day of Life	3l
+Another Day of Sun	3ž
 Another Earth	2fsĄ
 Another End	3fs
 Another Evil	3Ą
@@ -292,7 +300,8 @@ Another League|Pioneras: Solo querían jugar	3f
 Another Level Odyssey	3Sd
 Another Life	2NSflrăĄ
 Another Lonely Hitman	3fā
-Another Lost Phone: Laura's Story	3gją
+Another Lost Phone: Laura's Story	3gjąƉƊ
+Another Love	2ž
 Maré, Nossa História de Amor|Another Love Story	3bfă
 Another Love Story	3Ā
 AnOther Magazine	3J
@@ -306,16 +315,18 @@ Another Man's War	3l
 Another Man's Wife	2flā
 Another Me	2SfrĄđ
 Another Midnight Run	3f
-Another Mind	3gjĜ
+Another Mind	3gjĜƌ
 Another Miss Oh	2Srĕ
 Another Mother	3fā
 Another Mother's Son	3fĄ
 Another Nice Mess	3fĂ
+Another Night at the Museum	3ƍ
+Another Nigth	3ƃ
 Another One	3Ċ
 Another One's House	3Ą
 Another Page	3Sr
 Another Pair of Aces: Three of a Kind	3fā
-Another Part of the Forest	3f
+Another Part of the Forest	3fƇ
 Another Part of the Galaxy	3Ě
 Another Perfect Stranger	3ă
 Another Period	3Scr
@@ -324,13 +335,15 @@ Another Public Enemy	3fă
 Another Random Girl	3p
 Another Romance of Celluloid	3f
 Mais uma rodada|Another Round	2fĊ
+Another Round	3Ɓ
 Another Round at the Spaceport Bar	3Ě
-Another Scandal	3f
+Another Sad Love Song	3ż
+Another Scandal	3fƇ
 Another Seaman	3p
 Another Self|Zeytin Ağacı	3NSr
 Another Shore	3fĊ
 Another Side of Peace	3fă
-Another Side of the Moon	3f
+Another Side of the Moon	3fƈ
 Another Silence	3fĄ
 Another Simple Favor	2fđ
 Another Sky	2SfrĄĕ
@@ -344,21 +357,24 @@ Outro filme de amor|Another Story of Love	3fĄ
 Otra historia del mundo|Another Story of the World	3fĄ
 Another Student	3p
 Autre étude de femme|Another Study of a Woman	3l
+Another Suitcase in Another Hall	3ŷŻ
 Another Summer Holiday	3f
+Another Summer Night	3Ž
 Another Sunny Day	3f
 Another's Wife	3f
-Another Thin Man	2fĊ
+Another Thin Man	2fĊƇ
 Another Time, Another Life	3l
-Another Time, Another Place	2fĀă
+Another Time, Another Place	2fĀăŹƃƇ
 Another Trip to the Moon	3fĄ
-Another War	3gjĠ
-Another Way|Egymásra nézve	2fĀĄ
+Another War	3gjĠƊ
+Another Way|Egymásra nézve	2fĀĄż
+Another Way to Die	3Ž
 Another Wild Idea	3fs
 Another Wok of Life	3Sr
 Another WolfCop	3ftĄ
 Another Woman	1āĄĊ
 Another Woman's Life	3fĄ
-Another World	1SflrăĄąĊď
+Another World	1SflrăĄąĊďƈƉƊƌ
 Another World Is Possible	3fă
 Another Year	2fĄ
 Another You	2fāĊ
@@ -386,7 +402,7 @@ An Outpost of Progress	3l
 Posto Avançado do Progresso|An Outpost of Progress	3fĄ
 A Nova Democracia	3J
 A Nova Gazeta da Terra do Brasil	3l
-A Nova Geração|Next Gen	2fs
+A Nova Geração|Next Gen	2fsƈ
 A Nova Inquilina é... um Espanto|The School Teacher in the House	3fĀĂĊ
 A nova maqueta|Small Town	3l
 A Novel about a Good Person	3l
@@ -404,5 +420,5 @@ Anowa	3l
 An owl on a bare tree	3q
 An Oxford Tragedy	3ě
 An Oxford University Chest	3l
-Anoxia Station	3gj
+Anoxia Station	3gjƊ
 An Ozark Romance	3f

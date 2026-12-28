@@ -3,7 +3,7 @@ Vida Alves	3İ
 Vida Anim	3Eī
 Vida Beselienė	3EK
 Vida Blue	3EĀĮ
-Vida Brest	3WĴ
+Vida Brest	3WĴǵ
 Vida Breže	3ad
 Vida Brodar	3cly
 Vida Bruce	3Eī
@@ -12,7 +12,7 @@ Vida Cesiūnaitė	3ES
 Vida Chenoweth	3m
 Vida Cruz-Borja	3W
 Vida Davidovic	3Wa
-Vidadi Babanli	3W
+Vidadi Babanli	3Wǵ
 Vidadi Həsənov	3a
 Vidadi İsayev	3W
 Vidadi Əliyev	3ac
@@ -30,6 +30,7 @@ Vida Fakin	3p
 Vida Ferluga	3Om
 Vida Florante	3a
 Vida Franko	3p
+Vidagany	3Ȃ
 Vida Gerbec	3EĔ
 Vida Ghahremani	3a
 Vida Guerra	2am
@@ -39,7 +40,7 @@ Vida Hope	3Wa
 Vida Hribar Matjan	3m
 Vida Ivanković|Vicka Ivanković	3W
 Vida Javan	3a
-Vida Jeraj	3W
+Vida Jeraj	3Wǵ
 Vida Jeraj Hribar	3m
 Vida Jerman	3a
 Vida Jocić	3s
@@ -47,7 +48,7 @@ Vida Juvan	3a
 Vidak Bratić	3CEF
 Vida Kirvelienė	3cl
 Vida Kuzminskienė-Idzelytė	3hm
-Vidal	3Wmė
+Vidal	2Wmėǵǻȋ
 Vida Lahey	3p
 Vidal Alonso	3EF
 Vidal Aragonés i Chicharro	3W
@@ -61,9 +62,11 @@ Vidal Caldas Nogueira	3W
 Vidal Celis	3EĬ
 Vidal de Freitas Mansano	3cky
 Vidal de Nicolás	3W
+Vidales	3Ȃ
 Vida Levstik	3a
-Vidal Fernandez	3CEF
+Vidal Fernandez	3CEFǬ
 Vidal Hazelton	3EĪ
+Vidali	3Ȅ
 Vidalia Abarca	3EFj
 Vidal Ramos|Vidal José de Oliveira Ramos	3ĳ
 Vidal Lamíquiz	3W
@@ -76,23 +79,24 @@ Vidal Nuño	3EĮ
 Vidal of Tolosa	3W
 Vida Lopez de San Roman	3EĬ
 Vidal Oudinot	3W
-Vidal Pachito	3EF
+Vidal Pachito	3EFǫ
 Vidal Pedro de Morais	3ĳ
 Vidal Peterson	3a
 Vidal Ramos Júnior	3ĳ
 Vidal Rodríguez Lemoine	3cy
 Vidal Saiz Heres	3r
-Vidal Sanabria	3EF
+Vidal Sanabria	3EFǫ
 Vidal Sancho	3a
 Vidal Sassoon	2We
 Vidal Soler i Ribé	3mu
-Vidaluz Meneses	3W
+Vidaluz Meneses	3Wǵ
 Vidal Vanhoni	3ĳ
 Vidal Vidal i Culleré	3W
 Vida Mary Stout	3cly
 Vidame de Chartres	3Wm
 Vida Miknevičiūtė	3Om
 Vida Mildažienė	3cy
+Vida Mohammad	3ǲǴ
 Vida Mokrin Pauer	3WĴ
 Vida Morant	3Wa
 Vida Motiekaitytė	3cly
@@ -103,7 +107,7 @@ Vidanka Georgieva	3m
 Vida Nsiah	3Eī
 Vi-Dan Tran	3d
 Vida Ognjenović	3Wad
-Vida Opoku	3EFj
+Vida Opoku	3EFjǪ
 Vida Ortgies	3p
 Vida Pääbo-Juse	3p
 Vida Pavlović	3m
@@ -150,7 +154,7 @@ Vidar Nisja	3EF
 Vidar Nogva	3EF
 Vidar Norheim	3m
 Vidar Pedersen	3W
-Vidarrell Merencia	3EF
+Vidarrell Merencia	3EFǩ
 Vidar Riseth	2EF
 Vidar Sandbeck	3WmĒ
 Vidar Sandem	3a
@@ -169,6 +173,7 @@ Vidar Wold	3E
 Vida Ryan	3E
 Vidar Ytre-Arne	3m
 Vidas Alunderis	3EF
+Vida Samadzai	3Ǵ
 Vidas Bareikis	3a
 Vidas Bičiulaitis	3EU
 Vidas Blekaitis	3E
@@ -187,11 +192,16 @@ Vidas Pinkevičius	3p
 Vidas Rašinskas	3d
 Vida Stasiūnaitė	3ě
 Vida Steinert	3p
-Vida Taufer	3W
+Vida Taufer	3Wǵ
 Vida Tevž	3E
 Vida Tom Lasič	3W
 Vida Torres	3ad
+Vidáts	3Ȅ
 Vida Tyler Adams	3W
+Vidau	3Ȅ
+Vidaud	3ȃ
+Vidaurreta	3Ȃ
+Vidav	3Ȅ
 Vida Vencienė	2E
 Vida Vičkačkaitė	3cl
 Vida Vlatt	3a
@@ -199,7 +209,7 @@ Vida Whitmore	3a
 Vida Wu	3a
 Vida Žabot	3W
 Vid Balog	3Wa
-Vid Belec	2EFg
+Vid Belec	2EFgǗ
 Vidbjärn	3W
 Vid Botolin	3Eī
 Vid Cencic	3EĬ
@@ -207,19 +217,26 @@ Vid Chinoso Juvančič	3EF
 Viddal Riley	3EU
 Vidda Priego	3Dam
 Vid Dobrovoljc	3EX
-Vid Došen	3W
+Vid Došen	3Wǵ
+Videanu	3Ȅ
+Videgaray	3Ȃ
 Vide Jansson	3ps
 Videlina Mircheva	3m
+Videmiro|Videmir	3ǻ
 Viden Georgiev	3cy
+Videnov	3Ȅ
 Widen Tabakoff|Viden Tabakov	3c
 Videoclub	2m
+Videogamedunkey	3ǲ
 Video Game Pianist	3mĨ
 Videogram	3m
 Video Kids	3m
 Videosex|assamnagaon	3m
+Vidergar	3Ȅ
 Vide Strandvik	3W
 Vidette Ryan	3E
 Vid Fašaić|Vidov Fašaić	3ES
+Vidgren	3Ȇ
 Vidhan Karki	3d
 Vidharth	3a
 Vid Hidvégi	3EG
@@ -236,17 +253,19 @@ Vidhya Mohan	3a
 Vidhya Unni	3a
 Vidhya Venkatesh	3a
 Vidhya Yadav	3E
-Vidiadhar Naipaul|V. S. Naipaul	1W
+Vidiadhar Naipaul|V. S. Naipaul	1WǸ
 Vidi Aldiano	3amĒ
-Vidian Valérius	3EF
+Vidian Valérius	3EFǢ
 Vidi Bilu	3d
-Vidic Lazar	3EF
+Vidic	3Ȅ
+Vidic Lazar	3EFǬ
 Vidiek	3m
-Vidi Hasiholan	3EF
+Vidi Hasiholan	3EFǬ
 Vidimce Peco|Peco Vidimče	3p
 Vidina Popov	3a
-Vidin Apostolov	3EF
+Vidin Apostolov	3EFǭ
 Vidin Daskalov	3d
+Vidisha Baliyan	3Ǵ
 Vidisha M. Kulkarni	3cy
 Vidisha Srivastava	3a
 Vidita Vaidya	3cy
@@ -258,6 +277,8 @@ Vid Koderman	3EF
 Vid Kopač	3E
 Vid Kralj	3E
 Vid Kuder Marušic	3E
+Vidkun Quisling	1ǽ
+Vidmajer	3Ȅ
 Vidmantas Bačiulis	3d
 Vidmantas Bartulis	3m
 Vidmantas Gulbinas	3c
@@ -274,12 +295,13 @@ Vidmantas Sragauskis	3EK
 Vidmantas Urbonas	3EFN
 Vidmantas Vyšniauskas	3EF
 Vidmantė Jasukaitytė	3W
+Vidmar	3Ȅ
 Vid Milenkovic	3EK
 Vid Morpurgo	3W
 Vid Murn	3EĬ
 Vidna Obmana	3m
 Vido Angelino	3W
-Vidoe Podgorec	3W
+Vidoe Podgorec	3Wǵ
 Vidoe Vidičevski	3W
 Vido Hornák	3d
 Vidoiy	3W
@@ -290,7 +312,9 @@ Vidojko Jović	3c
 Vido Latković	3W
 Vidoll	3m
 Vido Musso	3mĀ
+Vidor	3Ȅ
 Vidor Borsig	3E
+Vidoreen Joe	3Ǵ
 Vidor Jurán	3W
 Vidor Kassai	3Wap
 Vidor Nagy	3m
@@ -301,13 +325,21 @@ Vidosava Kovačević	3p
 Vidosav Petrović	3W
 Vidosav Stevanović	3W
 Vidotti	3BEĠ
+Vidovič	3Ȅ
 Vid Pečjak	3WěĴ
 Vid Poteko	3E
 Vid Pupis	3m
+Vidrașcu	3Ȅ
 Vidres a la Sang	3m
+Vidrighin	3Ȅ
+Vidrih	3Ȅ
 Vidrik Rootare	3EX
+Vidrio	3Ȃ
 Vid Rižner	3W
-Vid Snoj	3W
+Vid Snoj	3Wǵ
+Vidu	3Ȅ
+Viduarius	3ǻ
+Vidueira	3Ȃ
 Vidulina Alisa Kostyantynivna	3chlm
 Vidul Ivanov	3r
 Vidup Agrahari	3m
@@ -332,7 +364,7 @@ Vidyadhar Karmakar	3a
 Vidya Dhar Mahajan	3ě
 Vidyadhar Oke	3m
 Vidyadhar Patil	3E
-Vidyadhar Shastri	3W
+Vidyadhar Shastri	3Wǵ
 Vidyadhiraja Tirtha	3f
 Vidyadhisha Tirtha	3f
 Vidya Gastaldon	3Wp
@@ -345,9 +377,10 @@ Vidya Madhavan	3cl
 Vidya Malvade	3a
 Vidya Murthy	3a
 Vidya Narine	3W
-Vidyapati	2W
+Vidyapati	2WǵǼ
 Vidya Pradeep	3a
 Vidya Rafika Toyyiba	3E
+Vidya Rajan	3ǳ
 Vidya Rao	3m
 Vidyasagar	2Eafmī
 Vidyasagar Raju	3a

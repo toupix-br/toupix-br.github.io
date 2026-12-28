@@ -143,8 +143,8 @@ Lyglagyokhan	3r
 Lygna	3ir
 Lygne	3L
 Lygnern	3L
-Lygra Church|Lygra	3Bg
 MS Lygra|Lygra	3N
+Lygra Church|Lygra	3Bg
 Limingen|Lyjmede	2L
 Igreja de Lyjny|Likhni Church|Lyjny|Likhni	3Bg
 Mount Lykaion|Lykaion	2m
@@ -277,8 +277,8 @@ Lynton and Barnstaple Railway	3Bu
 Lyntupka	3r
 Lyntupy	3ceĕ
 Lynwood	2cnƇƛ
-Lynx Football Club|Lynx F.C.|Lynx	2Otā
 French destroyer Lynx|Lynx	3N
+Lynx Football Club|Lynx F.C.|Lynx	2Otā
 Lynx Mountain|Lynx	3m
 HMS Lynx|Lynx	2N
 USS Lynx|Lynx	2N
@@ -320,18 +320,18 @@ Lyokyu-Voyvozh	3r
 Lyol	3r
 Lyom	3r
 Lyömiäinen	3L
+FC Lyon|Lyon	3Otǀ
 Universidade de Lyon|University of Lyon|Lyon	2U
 Catedral de Lyon|Lyon Cathedral|Lyon	2Bg
 Lyon Peak|Lyon	3m
 Lyon Mountain|Lyon	3m
 River Lyon|River Lyon - Abhainn Lìobhann|Lyon|Lyon - Abhainn Lìobhann	3r
 Lyon Lake|Lyon	3L
-FC Lyon|Lyon	3Ot
 USS Lyon|Lyon	3N
 Lyon Air Museum|Lyon Air	3u
 Lyon Housemuseum	3Bu
 Lyon Nunataks	3m
-Lyon olympique universitaire	3Ot
+Lyon olympique universitaire	3Otǀ
 Lyons River|Lyons	3r
 Lyons Peak|Lyons	3m
 Lyons	2cnƇƔƗƛƝƫƮ
@@ -514,9 +514,9 @@ Lyulekh	3r
 Lyulik	3r
 Lyulikh	3r
 Lyulikyogan	3r
+FC Lyulin|Lyulin	3Ot
 Lyulin Mountain|Lyulin	3m
 Lyulin Peak|Lyulin	3m
-FC Lyulin|Lyulin	3Ot
 Lyulishka	3r
 Lyuliya	3r
 Lyulva	3r

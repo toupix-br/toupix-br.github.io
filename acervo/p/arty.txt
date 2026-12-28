@@ -1,11 +1,15 @@
 Arty	3Dm
 Arty Ash	3a
-Arty Froushan	3a
+Artybius	3ǻ
+Arty Froushan	3aǶ
 Arty Hill	3m
 Artyk Dzhallyyev	3a
 Artyk Myrzabaev	3Om
+Artykov	3Ȅ
 Artykpai Suyundukov	3ad
 Arty McGlynn	3mu
+Artymowicz	3Ȅ
+Artiom|Artyom	3ȉ
 Artyom Abakumov	3c
 Artyom Abramov	3EF
 Artyom Agazhanov	3mĨ
@@ -14,7 +18,7 @@ Artyom Aleksandrovich Alekseev	3a
 Artyom Aleksandrovich Smirnov	3EFg
 Artyom Alekseyev	3Eī
 Artyom Alekszejevics Szilcsenko	3E
-Artyom Alikhanian	2c
+Artyom Alikhanian	2cǽ
 Artyom Alimov	3EF
 Artyom Alyayev	3E
 Artyom Amirdzhanov	3CEF
@@ -82,7 +86,7 @@ Artyom Dudolev	3EF
 Artyom Falyan	3CEF
 Artyom Fedchuk	3EF
 Artyom Fidler	3EF
-Artyom Filiposyan	3EF
+Artyom Filiposyan	3EFǬ
 Artyom Filippov	3EF
 Artyom Firsanov	3d
 Artyom Fomichev	3EF
@@ -159,7 +163,7 @@ Artyom Krikorov	3EF
 Artyom Krikunov	3E
 Artem Krylov|Artyom Krylov	3ad
 Artyom Krymov	3E
-Artyom Kuchin	3EF
+Artyom Kuchin	3EFǬ
 Artyom Kudashov	3E
 Artyom Kudryashov	3ES
 Artyom Kuklev	3EF
@@ -213,14 +217,16 @@ Artyom Nabiyev	3E
 Artyom Naumenko	3E
 Artyom Nazarkin	3E
 Artyom Nazarov	3EFg
-Artýom Nazarow	3EF
+Artýom Nazarow	3EFǬ
 Artyom Nikitenko	3EF
 Artyom Nikolayev	3E
 Artyom Novichonok	3c
+Artjom Nowikow|Artyom Novikov	3Ǻ
 Artyom Ntumba Muamba	3EF
 Artem Pestryakov|Artyom Olegovich Pestryakov	3EF
 Artyom Osipenko	3E
 Artyom Osipov	3E
+Artyomov	3Ȅ
 Artyom Pashiyev	3E
 Artyom Pasko	3EF
 Artyom Pavlenko	3E
@@ -259,7 +265,7 @@ Artyom Selyukov	3EF
 Artyom Semeykin	3EF
 Artyom Senkevich	3E
 Artyom Serdyuk	3EF
-Artyom Sergeyev	3EF
+Artyom Sergeyev|Artem Sergeev	3EFǽ
 Artyom Sergeyevich Samsonov	3EF
 Artyom Sergeyevich Vasilyev	3EF
 Artyom Serikov	3E
@@ -268,7 +274,7 @@ Artyom Shabolin	3EF
 Artyom Shaloyan	3E
 Artyom Sharubin	3EF
 Artyom Shchadin	3EF
-Artyom Shcherbina	3EF
+Artyom Shcherbina	3EFǬ
 Artyom Shchuchinov	3E
 Artyom Sherman	3EF
 Artyom Shmykov	3EF
@@ -346,5 +352,9 @@ Artyom Zub	3E
 Artyom Zubarev	3E
 Artyom Zvonaryov	3EF
 Arthur Henry Young|Art Young	1W
+Artyphius	3ǻ
+Artístone|Artystone	2ǻ
+Artyukhin	3Ȅ
+Artyukov	3Ȅ
 Artyun Minasyan	3a
 Artyusha Gyodakyan	3a

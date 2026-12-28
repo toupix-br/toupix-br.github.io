@@ -1,16 +1,16 @@
-Germ	3RWm
+Germ	3RWmȄ
 Germaan Van de Moere|Germain Van der Moere	3E
 Ger Maas	3p
 Germà Bel	3Wě
 Germachew Tekle Hawariyat	3W
 Germà Colón|Germà Colón i Domènech	3W
 Germà d'Alexandria, bisbe	3ė
-Germà de Besançon	3ė
+Germà de Besançon	3ėǻ
 Germà de Gontaut	3Wm
 Germà de Talloires	3ė
 Ger Maguire	3E
 Ger Mahon	3E
-Germain|Paul Germain	3E
+Germain|Paul Germain	3EȊ
 Germain Audebert	3W
 Germain Ayache	3Wě
 Germain Azzoguidi	3Ĕ
@@ -21,8 +21,8 @@ Germain Beaulieu	3W
 Germain Beirlaen	3EĬ
 Germain Belzile	3ě
 Germain Bergeron	3s
-Germain Bersac	3EF
-Germain Berthé	3EFg
+Germain Bersac	3EFǢ
+Germain Berthé	3EFgǪ
 Germain Bezille	3EĬ
 Germain Boffrand	3Wrs
 Germain Bonel	3p
@@ -33,7 +33,7 @@ Germain Bouilhères	3r
 Germain Brice	3W
 Germain Burger	3d
 Germain Burton	3EĬ
-Germain Cabrera	3EF
+Germain Cabrera	3EFǩ
 Germain Calbète	3E
 Germain Castano	3EK
 Germain Cayette	3EN
@@ -47,8 +47,9 @@ Germain Coulazou	3W
 Germain Cuzacq	3W
 Germain Dahm	3EF
 Germain David-Nillet	3p
+Germain de Besançon	3ǻ
 Germain Debré	3r
-Germain de Brie	3W
+Germain de Brie	3WǵǼ
 Germaín de la Fuente	3m
 Germain Delatousche	3p
 Germain Delavigne	3W
@@ -57,10 +58,11 @@ Germain Derycke	3EĬ
 Germain Deschamps	3E
 Germain Détanger	3p
 Germain d’Hangest	3W
-Germain Dirksz	3EF
+Germain Dirksz	3EFǩ
 Germain Doucet	3Q
-Germain Droogenbroodt	3W
+Germain Droogenbroodt	3Wǵ
 Germain Dupré	3Ĕ
+Germaine	3ȊȌ
 Germaine Abessolo Bivina	3E
 Germaine Acarin	3ps
 Germaine Acremant	3W
@@ -73,8 +75,8 @@ Germaine Aussey	3a
 Germaine Bailac	3Om
 Germaine Baron	3a
 Germaine Bazzle	3mĀ
-Germaine Beaulieu	3Wě
-Germaine Beaumont	3W
+Germaine Beaulieu	3Wěǵ
+Germaine Beaumont	3Wǵ
 Germaine Benoit	3cly
 Germaine Béria	3m
 Germaine Bernier	3cl
@@ -157,7 +159,7 @@ Germaine Lecomte	3e
 Germaine Lecuyer	3a
 Germaine Ledoyen	3a
 Germaine Lemyre	3a
-Germaine Levant	3EF
+Germaine Levant	3EFǩ
 Germaine Lix	3am
 Germain-Éloi Legrand	3r
 Germaine Long	3EX
@@ -213,7 +215,7 @@ Germaine Tailleferre	22mĨ
 Germaine Thyssens-Valentin	3mĨ
 Germaine Tillion	2cě
 Germaine Tilmant	3W
-Germaine Tournier	3am
+Germaine Tournier	3amǳ
 Germain Eugène Bonneton	3p
 Germaine Unikovsky	3a
 Germaine Van Dievoet	3EN
@@ -236,7 +238,7 @@ Germain Gourène	3cy
 Germain Grange	3r
 Germain Grangier	3E
 Germain Grisez	3f
-Germain Habert	3W
+Germain Habert	3Wǵ
 Germain Henry Hess|Germain Henri Hess	2cĔ
 Germain Horellou	3W
 Germain Houde	3a
@@ -244,10 +246,10 @@ Germain Huby	3a
 Germain Hughes	3EF
 Germain-Hyacinthe de Romance|Germain Hyacinthe Romance de Mesmon	3W
 Germain Ifedi	3EĪ
-Germain Iglesias	3EF
+Germain Iglesias	3EFǫǬ
 Germain Janssens	3s
 Germain-Joseph Hallez	3p
-Germain Kapela	3EF
+Germain Kapela	3EFǢǪ
 Germain Katanga	3ĝ
 Germain Kouadio	3EF
 Germain Kouassi	3EK
@@ -258,23 +260,23 @@ Germain Le Mannier	3p
 Germain Lemieux	3W
 Germain Lenormand	3ct
 Germain Marc'hadour	3W
-Germain Mendome	3EFg
+Germain Mendome	3EFgǪ
 Germain Mercier	3EĬ
 Germain Metternich	3W
 Germain Mintsa	3EF
 Germain Morin	3ě
 Germain Moüette	3W
-Germain Muller	3Wam
-Germain Ndzabana	3EF
+Germain Muller	3Wamǵ
+Germain Ndzabana	3EFǪ
 Germain Nelzy	3E
-Germain Nouveau	3W
+Germain Nouveau	3Wǵ
 Germano de Paris|Germain of Paris	3W
 Jules, Germain Olivier|Germain Olivier	3r
 Germain Paget	3p
 Germain Panthot	3p
 Germain-Parfait-Amand Duparc	3r
 Germain Pichault de La Martinière|Germain Pichault La Martinière	3Ĕ
-Germain Pilon	3s
+Germain Pilon	3sǼ
 Germain Pinel	3m
 Germain Pirlot	3E
 Germain Poirier	3ě
@@ -283,7 +285,7 @@ Germain Rallon	3W
 Germain Ribot|Germain Théodule Clément Ribot	3p
 Germain Saint-Ruf	3c
 Germain Salard	3r
-Germain Sanou	3EFg
+Germain Sanou	3EFgǪ
 Germain Sauvanet	3r
 Germain Sée	3Ĕ
 Germain Sommeiller	3c
@@ -292,11 +294,12 @@ Germain Van der Steen	3p
 Germain Vincenot Marchal	3EP
 Germain Wagner	3a
 Germa Marquez	3p
+German	2ȁȂȄȇ
 German Abdulaev	3E
 Germana Calderini	3a
 Germana Cantarini	3E
 Germana Caroli	3m
-Germán Aceros	3CEF
+Germán Aceros	3CEFǫ
 Germana Di Giulio	3Om
 Germana Di Natale	3ET
 Germana Dominici	3a
@@ -328,9 +331,9 @@ Germana Monteverdi	3a
 German Amrakhov	3EF
 Germán Anchieri	3ES
 Germán Ancochea Quevedo	3ct
-Germán Andrés Gutiérrez	3EF
+Germán Andrés Gutiérrez	3EFǫ
 German Andreyev	3CEF
-Germán Antonioli	3EF
+Germán Antonioli	3EFǨ
 German Antonio Villanueva-Bonilla	3cky
 Germán Anzoátegui	3m
 Germán Anzola Montero	3cy
@@ -339,13 +342,14 @@ Germana Pasquero	3a
 German Apitin	3a
 Germana Porcu	3m
 Germana Pozzi Montandon	3cy
-German Apukhtin	2CEF
-Carlos Germán Arangio|Germán Arangio	3CEFĦ
+German Apukhtin	2CEFǮ
+Carlos Germán Arangio|Germán Arangio	3CEFĦǉ
 German Araoz	3E
-Germán Araújo	3EF
+Germán Araújo	3EFǨ
 Germán Araúz	3EF
 Germán Arce	3ě
 Germán Arciniegas	3Wě
+Germanas	3Ȅ
 Germana Schwaiger	3E
 Germana Sperotto	3E
 German astronaut team	3ĕ
@@ -353,13 +357,13 @@ Germana Tânger	3Wam
 Germana Thannheimer	3E
 Germán Avé Lallemant	3c
 German Avgustovich Kluge	3Qcy
-Germán Ávila	3EF
+Germán Ávila	3EFǫ
 Germán Ávila Plazas	3ě
 Germán Ayala	3E
-Germán Bagur	3EF
+Germán Bagur	3EFǦ
 German Bakulin	3r
 Germán Bannen Lay	3r
-Germán Barbas	3EF
+Germán Barbas	3EFǨ
 Germán Barquín	3ES
 Germán Barranca	3EĮ
 Germán Barrios	3EF
@@ -369,16 +373,17 @@ Germán Becker|Germán Becker Ureta	3d
 Germán Beder	3W
 German Belikov	3Wě
 Germán Bello	3E
-Germán Beltrán	3CEF
+Germán Beltrán	3CEFǦ
 German Beniaminov	3ET
 German Beriyev	3EF
 Germán Bermúdez Arancibia	3E
 Germán Bernácer Tormo	3ě
 Germán Bernal	3a
-Germán Berterame	3EFĦ
+Germán Bernardez	3ǳ
+Germán Berterame	3EFĦǫǬǮ
 German Bestelmeyer	3r
 German Beznosov	3c
-Germán Bleiberg	3W
+Germán Bleiberg	3Wǵ
 German Bokun	3E
 Germán Borda	3Wm
 German Borisovič Ferštater	3c
@@ -398,10 +403,10 @@ Germán Bustos	3E
 Germán Cabrera	3s
 German Cáceres	3hm
 Germán Caffa	3EFgĦ
-Germán Caicedo	3EF
-Germán Camacho	3EF
-Germán Campos	3EF
-Germán Ezequiel Cano|Germán Cano	2EFĦ
+Germán Caicedo	3EFǫ
+Germán Camacho	3EFǫǬ
+Germán Campos	3EFǦ
+Germán Ezequiel Cano|Germán Cano	2EFĦǈǮ
 Germán Cano Cuenca	3f
 German Carlos Greull	3am
 Germán Carnero Roqué	3W
@@ -409,31 +414,31 @@ Germán Carnevali	3cy
 Germán Carrasco	3W
 German Carrasquilla	3E
 Germán Carrera Damas	3ě
-Germán Carty	3EF
+Germán Carty	3EFǫ
 Germán Casas	3mķ
 Germán Castelblanco	3a
 Germán Castillo	3EFĦ
 Germán Castrillón Permuy	3EP
 Germán Castro Caycedo	3W
 Germán Cavalieri	3CEFĦ
-Germán Centurión	3CEF
-Germán Chavarría	3CEF
+Germán Centurión	3CEFǫ
+Germán Chavarría	3CEFǫǭ
 Germán Chávez|Germán Chaves	2EcyĬ
 German Cheung	3a
 Germán Chiaraviglio	3E
 Germán Choque Condori	3ě
 German Clarinet Duo	3mĀ
 Germán Cobos	3a
-Germán Coimbra Sanz	3EFW
+Germán Coimbra Sanz	3EFWǫ
 Germán Colmenares	3E
-Germán Colunga	3EF
+Germán Colunga	3EFǫ
 Germán Concha	3m
-Germán Conti	3EFĦ
+Germán Conti	3EFĦǭ
 Germán Coppini	3m
 Germán Corengia	3CEFĦ
-Germán Cornejo	3CEF
+Germán Cornejo	3CEFǫ
 Germán Correa	3ě
-Germán Crespo	3CEF
+Germán Crespo	3CEFǦ
 Germán Cueto	3ps
 Germán Daffunchio	3mu
 Germán Darío Gómez	3EĬ
@@ -446,30 +451,30 @@ Germán Dehesa	3W
 Germán de Laferrère	3W
 Germán Delibes de Castro	3cě
 Germán del Sol	3r
-Germán Denis	2EFĦ
+Germán Denis	2EFĦǮ
 Germán de Silva	3a
-Germán Dévora	3EF
+Germán Dévora	3EFǦ
 Germán Díaz	3Em
 Germán Díaz Baliño	3m
 German Dizhechko	3m
 German Drobiz	3W
 Germandt Geldenhuys	3a
-Germán Duarte	3EF
+Germán Duarte	3EFǨ
 Germán Durán	3EĮ
 Germane	3Wm
 Germane Barnes	3r
-Germán Echevarría|Germán Etxebarria	3EF
+Germán Echevarría|Germán Etxebarria	3EFǦ
 Germane Crowell	3EĪ
 Germane Gobejishvili	3c
 Germán Elías Berríos	3ě
-Germán Elissetche	3EF
+Germán Elissetche	3EFǫ
 Germane Mghvdelmonazoni	3W
 Germán Emmanuel Gaitán	3EFĦ
 German Entin	3a
 Germane Patsatsia	3f
 German Epshteyn	3c
 Germán Escallón	3a
-Germán Espinosa	3W
+Germán Espinosa	3Wǵ
 Germanes Quintana	3W
 Germán Estigarribia	3EFĦ
 Germán E. Villar	3Wc
@@ -477,9 +482,9 @@ German Felk	3EF
 German Feoktistov	3EF
 German Fernandez	3Eī
 Germán Fernández Fraga	3W
-Germán Ferreira	3EF
+Germán Ferreira	3EFǨ
 Germán Ferreyra	3EFĦ
-Germán Figueroa	3E
+Germán Figueroa	3Eǰ
 Germán Filloy	3EK
 Germán Fleitas	3W
 Germán Frers	3Er
@@ -493,13 +498,13 @@ German Galynin	3m
 Germán Gamonal	3W
 German Gardiner	3W
 Germán Gargano	3p
-Germán Garmendia	2Wm
+Germán Garmendia	2Wmǳ
 German Garrido	3Eĭ
 Germán Gastón Díaz	3EF
 Germán Gaviria Vélez	3ě
 German Gazyumov	3E
 Germán Gedovius	3p
-German Getsevich	3WĴ
+German Getsevich	3WĴǵ
 Germán Giles	3EP
 Germán Gil y Yuste	3ĝ
 Germán Girotti	3a
@@ -508,12 +513,12 @@ German Glukhovskoy	3CEF
 German Godlyuk	3E
 German Goldenshteyn	3m
 German Golub	3d
-Germán Gómez	3CEFV
+Germán Gómez	3CEFVǛǦ
 Germán Gómez de la Mata	3W
 German Goncharov	3ct
-Germán González	3EFĮ
-Germán González Duque	3EF
-Germán González García	3CEF
+Germán González	3EFĮǫ
+Germán González Duque	3EFǫ
+Germán González García	3CEFǫ
 Germán González Navarro	3EK
 German Goppe	3WĴ
 German Grachyov	3E
@@ -524,23 +529,25 @@ German Grobe	3p
 Germán G. Roitman	3cy
 Germán Guenard	3E
 Germán Guiffrey	3EFĦ
-German Güity	3EFg
+German Güity	3EFgǫ
 Germán Gullón	3W
 Germán Gutiérrez	3ad
-Germán Gutiérrez de Piñeres	3CEF
+Germán Gutiérrez de Piñeres	3CEFǫ
 German Hafner	3c
 Germán Haller	3EK
 Germán Hernández-Alonso	3cy
 Germán Hernández Amores	3p
-Germán Herrera	3EFĠĦ
+Germán Herrera	3EFĠĦǈǉ
 German Hofmann	3m
 Germán Horacio Cheli	3cy
-Germán Hornos	3EF
+Germán Hornos	3EFǠǨ
+Germani	3ȁ
 Germania Musical Society	3m
 Germânico|Germanicus	1W
 Germanico Savorgnan	3r
+Germanicus Gemellus	3ǻ
 Germanicus Mirault	3Ĕ
-Germanicus of Smyrna	3ė
+Germanicus of Smyrna	3ėǻ
 German Ignatov	3EF
 German Intxausti Arregi	3m
 German I. Puas	3cy
@@ -578,13 +585,14 @@ Germán Lauro	3Eī
 German Lavrov	3d
 German Lebedev	3m
 Germán Legarreta	3a
-Germán Leguía	3CEF
-Germán Leguía y Martínez|Germán Leguía	3Wě
+Germán Leguía	3CEFǫǯ
+Germán Leguía y Martínez|Germán Leguía	3Wěǵ
 Germán Leonforte	3EFĦ
 Germán Leopoldo García	3W
 Germán Lessman|Germán Lesman	3EFĦ
+GermanLetsPlay	3ǲ
 Ger Manley	3E
-Germán List Arzubide	3W
+Germán List Arzubide	3Wǵ
 Germán Lizarzaburu Gutiérrez	3W
 German Llanes	3E
 German Lobodin	3EU
@@ -599,7 +607,7 @@ Germán Luco Cruchaga	3W
 German Lukomnikov	3W
 German Lukyanov	3cmĀ
 German Lupekin	3ad
-Germán Lux	2EFgĦ
+Germán Lux	2EFgĦǘ
 Germán Madrazo	3E
 Germán Magariños	3adm
 Germán Maggiori	3W
@@ -614,14 +622,15 @@ Germán Martínez	3EN
 Germán Martínez Díaz	3EK
 German Martinez Hidalgo	3c
 German Matveyev	3W
-German Mäurer	3W
+German Mäurer	3Wǵ
 Germán Mayenfisch	3EFĦ
 Germán Mayo	3EP
+Germán Mazzetti	3ǳ
 German Medvedev	3c
-German Mejía	3EF
+German Mejía	3EFǫ
 German Melentyev	3p
-Germán Menéndez	3CEF
-Germán Mera	3EF
+Germán Menéndez	3CEFǦ
+Germán Mera	3EFǫ
 Germán Meraz	3EU
 Germán Mesa	3EĮ
 German Metelev	3ps
@@ -631,23 +640,24 @@ German Mintapradja	3d
 German Mironov	3c
 German Monakhov	3CEF
 Germán Montaner	3a
-Germán Montero	3EF
+Germán Montero	3EFǨ
 Germán Montoya	3EFgĦ
-Germán Morales Patiño	3EF
+Germán Morales Patiño	3EFǫ
 German Moreno	3a
 Germán Moure	3a
-Germán Muiños Lamas	3EF
+Germán Muiños Lamas	3EFǦ
 Germán Muleck	3EFgĦ
 German Müller	3c
-German Muñoz	3EF
+German Muñoz	3EFǫ
+Germann	3ǿ
 Germann August Ellrod	3W
-Germán Navea	3EF
+Germán Navea	3EFǫ
 German Nesterov	3E
 Germán Nieto Fernández	3EĬ
 Germán Niz	3EFĦ
 Germán Noce	3EFĦ
 German Nogueira Gomez	3m
-Germán Novoa Enríquez	3EF
+Germán Novoa Enríquez	3EFǦ
 Germano Almeida	3W
 Germano Augusto Lepper	3ĳ
 Germano Barale	3EĬ
@@ -655,16 +665,16 @@ Germano Basile	3a
 Germano Bellavia	3a
 Germano Benencase	3hqw
 Germano Benincasa	3a
-Germano Boettcher Sobrinho	3gğ
+Germano Boettcher Sobrinho	3gğǎ
 Germano Bollini	3E
 Germano Bonaveri	3m
 Germano Bonow	3ĳ
-Germano Borovicz Cardoso Schweger	2ģ
+Germano Borovicz Cardoso Schweger	2ģǌǟǯ
 Germano Caraffini	3E
 Germano César de Morais Pereira Sarmento	3r
 Germano D'Abramo	3ct
-Germano de Auxerre|Germanus of Auxerre	2ė
-Germano de Figueiredo	3EF
+Germano de Auxerre|Germanus of Auxerre	2ėǻ
+Germano de Figueiredo	3EFǞǧǭ
 Germano Di Mattia	3admĩ
 Germano di San Stanislao	3Wcf
 Germano do Alasca|Herman of Alaska	2Qė
@@ -684,7 +694,7 @@ Germano II de Constantinopla|Germanus II of Constantinople	3W
 Germano João Vieira	3ĳ
 Germano José de Salles	3s
 German Okunev	3m
-Germano Lanino	3EF
+Germano Lanino	3EFǤ
 Germano Lanzoni	3a
 Germano Leão Demolin Leite	3cy
 Germano Lombardi	3W
@@ -694,7 +704,7 @@ Germano Marri	3Ĕ
 Germano Mathias	3aı
 Germano Mazzocchetti	3m
 Germano Meneghel	3m
-Germano Mian	3EF
+Germano Mian	3EFǝǤ
 Germano Nataloni	3EP
 German Onugkha	3EF
 Germano Parolini	3ĳ
@@ -716,49 +726,50 @@ German Osnov	3EF
 Germán Osorio	3CEF
 Germán Ospina	3EĬ
 Germano Tagliasacchi	3r
-Germano Travagini	3EF
+Germano Travagini	3EFǑǤ
+Germanotta	3Ǿ
 Germano Vailati	3EFg
 Germano Valsecchi	3EU
 Germano Wahnschaffe	3p
 Germano Wanderley	3r
 Germano Wendhausen	3ĳ
 Germano Zanarotto	3E
-Germano Zanca	3EF
+Germano Zanca	3EFǤ
 Germano Zullo	3WĴ
-Germán Pacheco	3EFĦ
+Germán Pacheco	3EFĦǑǘǛ
 Germán Palacios	3a
 Germán Paoloski	3a
 Germán Pardo	3EU
 Germán Pardo García	3W
-Germán Parreño	3EFg
+Germán Parreño	3EFgǦ
 Germán Patiño Ossa	3W
 Germán Pedro Ibáñez	3mu
 Germán Peirotti	3EFĦ
 German Pekarevski	3m
-German Pérez	3CEFa
+German Pérez	3CEFaǫ
 German Pestov	3ct
 German Petrakovsky	3c
-Germán Pezzella	2EFĦ
+Germán Pezzella	2EFĦǠ
 Germán Pietrobon	3EFĦ
 Germán Pinelli	3a
-Germán Pinillos	3CEF
+Germán Pinillos	3CEFǫ
 Germán Pino	3EF
-German Plisetsky	3W
+German Plisetsky	3Wǵ
 German Poloskov	3a
 German Popov	3m
 Germán Porras	3d
 Germán Portanova	3CEFĦ
-Germanpreet Singh	3EF
+Germanpreet Singh	3EFǬ
 Germán Puentes	3ET
 German Pyatnikov	3EF
 Germán Quintero	3a
 Germán Quiroga	3EP
 Germán Rama	3Wě
-Germán Ramírez	3EF
+Germán Ramírez	3EFǫǬ
 Germán Ré	3EFĦ
 Germán Real	3EFĦ
 Germán Recio	3EV
-Germán Reyes	3EF
+Germán Reyes	3EFǫ
 Germán Rieckehoff	3EN
 German Rigau	3c
 Germán Rivarola	3CEFĦ
@@ -766,26 +777,26 @@ Germán Rivera	3EFĦĮ
 Germán Rivero	3EFĦ
 Germán Robles	3a
 Germán Rodrigo Bastidas Vaca	3cy
-Germán Rodríguez	3EF
+Germán Rodríguez	3EFǫǬ
 Germán Rodríguez Arias	3r
 Germán Rodríguez Rojas	3EFĦ
 Germán Rojas	3a
-Germán Rojas Gallego	3EF
+Germán Rojas Gallego	3EFǠǦ
 Germán Rojas Irigoyen	3ě
 German Rovira	3f
 Germán Rozenmacher	3W
-German Ruano	3EF
+German Ruano	3EFǫ
 German Rubtsov	3E
 Germán Rueda Hernanz	3W
 German Sadchenkov	3d
 German Sadulaev	3W
-Germán Saenz de Miera Colmeiro	3EF
+Germán Saenz de Miera Colmeiro	3EFǦ
 Germán Salinas	3W
 Germán Salort	3EFgĦ
 Germán Samper Gnecco	3r
 Germán San Blas	3cy
 Germán Sánchez	2ENP
-Germán Sánchez Barahona	3EF
+Germán Sánchez Barahona	3EFǦ
 Germán Sánchez Espeso	3W
 Germán Santa María Barragán|Germán Santamaría	3W
 German Saukov	3E
@@ -809,20 +820,20 @@ German Sitnikov	3n
 German Skurygin	3Eī
 German Šlein	3EF
 Germans Māliņš	3EFg
-Germán Sotelo	3EFg
+Germán Sotelo	3EFgǫ
 Germans Raklinskis	3EF
 German Stepanovic Zhdanov	3c
 Germán Suárez Vértiz	3p
 German Sveshnikov	3E
 German Szemjonovics Arzamazov	3ĕě
-Germán Tagle	3CEF
+Germán Tagle	3CEFǫ
 Germán Taibo González	3p
 German Tanbaev	3m
 German Tarasevich	3E
 German Tatarinov	3p
 German Tauber	3EP
 Germán Téllez	3r
-Germán Tello	3EF
+Germán Tello	3EFǫǬ
 German Teterin	3c
 German Titov	3EX
 Germán Tivani	3EĬ
@@ -838,18 +849,18 @@ Germán Uribe	3W
 German Urteaga	3Wm
 Germanus Adlerhold	3W
 Germanus of Granfelden	3ė
-Germanus of Man	3ė
+Germanus of Man	3ėǻ
 Germanus of Normandy	3ė
 Germán Valdecara y González	3p
-Germán Valdés	3am
+Germán Valdés	3amǳ
 Germán Valdés III	3a
-Germán Valera	3EF
+Germán Valera	3EFǛǦ
 Germán Varela Larraín|Germán Varela	3E
 German Vega	3cy
 Germán Velazco|Germán Velazco Correa	3E
 Germán Venegas	3p
 Germán Vilella	3mħ
-Germán Villa	2EF
+Germán Villa	2EFǫǬǯ
 Germán Villar	3Om
 German Vinogradov	3p
 German Vitke	3W
@@ -858,14 +869,14 @@ German Vlasov	3W
 Germán Voboril	3CEFĦ
 German Volgin	3E
 German von Bohn	3p
-Germán Waidele Figueirido	3EF
+Germán Waidele Figueirido	3EFǦ
 Germán Weiner	3EFĦ
 Germán Yacaruso	3EFgĦ
 German Yakubov	3E
 Germán Yanke	3W
 German Yefremov	3Om
 German Yegoshin	3p
-Germany Kent	3ad
+Germany Kent	3adǷ
 Germany Schaefer	3EĮ
 Germany Schulz	3EĪ
 Germany Smith	3EĮ
@@ -879,15 +890,21 @@ German Zamyatin	3ě
 German Zhilinskii	3c
 Germán Ziclis	3W
 German Zonin	3CEF
+Germar	3ǿ
 Germarie Spershott	3E
 Germar Rudolf	3c
 Ger Maycock	3s
 Ger McDonnell	3Em
 Ger McKenna	3E
 Germ de Jong	3p
+Germek	3Ȅ
+Germer	3ǿ
 Germier de Toulouse|Germerius	3ė
-Germ Hofma	3EF
+Germ Hofma	3EFǩ
+Germi	3Ǿ
+Germič	3Ȅ
 Germie Bernard	3EĪ
+Germinal	3Ȋ
 Germinal Alvarez	3d
 Germinal Barral	3W
 Germinal Casado	3n
@@ -897,8 +914,11 @@ Germinal Pierre Dandelin	3ct
 Germinal Roaux	3Wd
 Germinal Ros Martí	3W
 Germinal Rouhan	3cy
+Germini	3Ǿ
 Germínia Dolce Venturolli	3ĳ
+Germínio de Sirmio|Germinius of Sirmium	3ǻ
 Germogen Pospelov	3c
+Germovšek	3Ȅ
 The Germs	2mċ
 Germund Carl Barkenbom	3m
 Germund Dahlquist	3ct

@@ -2,30 +2,30 @@ Maunga Emery	3E
 Maunga Kabuku	3EF
 Maung Aye	3ĝ
 Maung Gyi	3CE
-Maung Gyi Aye	3EF
+Maung Gyi Aye	3EFǬ
 Maung Htin	3W
 Maung Khin Min	3W
 Maung Ko Ko	3m
 Maung Kyu	3E
-Maung Lay Aye	3EF
-Maung Lay Khin	3EF
+Maung Lay Aye	3EFǬ
+Maung Lay Khin	3EFǬ
 Maung-Maung	3cyě
-Maung Maung Aye	3ĝ
+Maung Maung Aye	3ĝǺ
 Maung Maung Gyi	3p
-Maung Maung Lwin	3EF
+Maung Maung Lwin	3EFǬǯ
 Maung Maung Nge	3E
 Maung Maung San	3W
-Maung Maung Soe	3EF
+Maung Maung Soe	3EFǬ
 Maung Maung Ta	3a
 Maung Maung Win	3EF
-Maung Myat San	3W
+Maung Myat San	3Wǵ
 Maung Myo Thant	3EU
 Maung Nan Htet	3Eī
 Maung Nyein Chan	3d
 Maung Nyein Thu	3W
 Maung Paw Tun	3W
 Maung Rajan	3Eī
-Maung Saungkha	3W
+Maung Saungkha	3Wǵ
 Maung Sein Pe	3Eī
 Maung Swan Yi	3W
 Maung Than Swe	3ě
@@ -33,8 +33,8 @@ Maung Thar Cho	3W
 Maung Thaw Ka	3Ĕ
 Maung Thit Min	3Wm
 Maung Tin Oo	3d
-Maung Tun Khin	3EF
-Maung Win	3EF
+Maung Tun Khin	3EFǬ
+Maung Win	3EFǬ
 Maung Win Maung	3E
 Maung Wuntha	3W
 Maung Yint Mar	3W
@@ -58,7 +58,7 @@ Mauno Juvonen	3s
 Mauno Kangas	3s
 Mauno Käpyaho	3a
 Mauno Kivioja	3s
-Mauno Koivisto	1ě
+Mauno Koivisto	1ěǽ
 Mauno Koski	3E
 Mauno Kuusisto	3a
 Mauno Laisaari	3EX
@@ -69,7 +69,7 @@ Mauno Lindroos	3E
 Mauno Luukkonen	3E
 Mauno Maisala	3ES
 Mauno Mäki-Petäjä	3W
-Mauno Manninen	3Wp
+Mauno Manninen	3Wpǵ
 Mauno Markkula	3p
 Mauno Maunola	3mħ
 Mauno Meesit	3mu

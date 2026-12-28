@@ -69,7 +69,7 @@ Whately	3cnƇƠ
 Whatitirinui Island|Whatitirinui	3i
 Whau River|Whau	3r
 Wha Wha FC|Wha Wha	3t
-WHC Wezep	3Ot
+WHC Wezep	3Otǁ
 WHDH-TV tower	3T
 Wheal Martyn	3u
 Mount Wheat|Wheat	3m
@@ -203,10 +203,10 @@ Mount Whitcombe|Whitcombe	3m
 Whitcombe River|Whitcombe	3r
 Whitcombe Church|Whitcombe	3g
 Whitcoulls	3M
+Rio White|White River|White	2r
 Deserto Branco|White Desert|Branco|White	2BP
 White Castle|White	2BcknƇƟ
 White River|White	1cfnrƇƍƒ
-Rio White|White River|White	2r
 Ilha White|White Island|White	3i
 White Island|White	2i
 Ilha Branca|White Island|White	3Ii
@@ -392,7 +392,7 @@ White Rock River|White Rock	3r
 White Rock Forge Covered Bridge|White Rock Forge Covered	3o
 White Rose Bridge|White Rose	3Bo
 White Rose Falls|White Rose	3C
-White Rovers|The White Rovers	3Ot
+White Rovers|The White Rovers	3Otǀ
 White's Island|White's	3i
 Whites Castle|Whites	3Bk
 Whites Falls|Whites	3C
@@ -446,8 +446,8 @@ Whiteville	3cnƇƦƱ
 White Vistula	3r
 Rio Volta Branco|White Volta|Volta Branco	2r
 White Waltham	3ceİ
-River Whitewater|Whitewater	3r
 Rio Whitewater|Whitewater River|Whitewater	3r
+River Whitewater|Whitewater	3r
 Whitewater Lake|Whitewater	3L
 Whitewater	3cnƇƶ
 Whitewater Baldy	3m

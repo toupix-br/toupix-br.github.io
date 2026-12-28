@@ -14,7 +14,7 @@ Clyde Barfoot	3EĮ
 Clyde Barnhart	3EĮ
 Clyde Bawden	3m
 Clyde Beattie	3E
-Clyde Beatty	3a
+Clyde Beatty	3aǶ
 Clyde Beck	3EĮ
 Clyde Becker	3c
 Clyde Beckles	3E
@@ -44,9 +44,9 @@ Clyde Clifford	3Dm
 Clyde Coffman	3E
 Clyde Connell	3s
 Clyde Conner	3EKĪ
-Clyde Cook	3ad
+Clyde Cook	3adǶ
 Clyde Coombs	3ě
-Clyde Cowan	2c
+Clyde Cowan	2cǽ
 Clyde Crabtree	3EĪ
 Clyde Crashcup	3c
 Clyde Cumberbatch	3E
@@ -70,7 +70,7 @@ Clyde E. Martin|Clyde Martin	3ě
 Clyde Emrich	3E
 Clyde Engle	3EĮ
 Clyde Fenton	3Ĕ
-Clyde Fernandes	3EF
+Clyde Fernandes	3EFǬ
 Clyde Fillmore	3a
 Clyde Fitch	3Wm
 Clyde Flowers	3EĪ
@@ -104,7 +104,7 @@ Clyde H. Wilson	3EĪ
 Clyde J. Jones	3cy
 Clyde Johnson	3EĪ
 Clyde Kerr	3mĀ
-Clyde King	3ESĮ
+Clyde King	3ESĮǽ
 Clyde Kluckhohn	3cě
 Clyde Kluttz	3EĮ
 Clyde Kruskal	3c
@@ -118,6 +118,7 @@ Clyde Leon	3CEF
 Clyde Lewis	3EN
 Clyde Littlefield	3EKī
 Clyde Lombardi	3mĀ
+Clyde Lovellette	2ǡ
 Clyde Lucas	3EhmĀ
 Clyde Ludwick Harcourt	3c
 Clyde Lynn	3EP
@@ -169,7 +170,7 @@ Clyde Serda	3o
 Clyde Shoun	3EĮ
 Clyde Shugart	3EĪ
 Clyde Simmons	3EĪ
-Clyde Simms	3EF
+Clyde Simms	3EFǬ
 Clyde Singer	3p
 Clyde Singleton	3EW
 Clyde Skene	3EF
@@ -200,11 +201,11 @@ Clyde Walcott	3E
 Clyde Ware	3d
 Clyde Warrior	3W
 Clyde Washington	3EĪ
-Clyde Watson	3CEF
+Clyde Watson	3CEFǬ
 Clyde Werner	3EĪ
 Clyde Whitehead	3EF
 Clyde Wiegand	3c
-Clyde Wijnhard	3EF
+Clyde Wijnhard	3EFǜǩ
 Clyde Williams	3EĪĮ
 Clyde Willson	3a
 Clyde Wilson	3EĬ
@@ -215,6 +216,7 @@ Clydie King	3m
 Clydie Roberts	3EF
 Clydog	3ė
 Clyfford Still	2p
+Clyne	3ȁ
 Clynt	3m
 Clynton Lehman	3E
 Clyo Mendoza	3W

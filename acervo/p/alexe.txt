@@ -1,3 +1,4 @@
+Alexe	3Ȅ
 Alex Eagle	3EĪ
 Alexe Altenkirch	3p
 Alex Ebert	3mēķ
@@ -8,13 +9,13 @@ Alex Edmans	3cě
 Alexe Dumitru	3E
 Alex-Edward Raus	3E
 Alex Edwards	1EFK
-Alexeev Rostislav Evgenievich	2c
+Alexeev Rostislav Evgenievich|Rostislav Alexeyev	2cǽ
 Alexe Gaudreault	3m
 Alexe Gheorghe Tănăsescu	3E
 Alexe Gilles	3E
 Alexei Abella	3a
 Alexei Abramov	3Ecy
-Alexei Alexeevich Abrikosov|Alexei Abrikosov	1c
+Alexei Alexeevich Abrikosov|Alexei Abrikosov	1cǽ
 Alexe Iacovici	3E
 Alexei A. Efros	3c
 Alexei Aidarov	3E
@@ -34,7 +35,7 @@ Alexei Amelin	3E
 Alexei Anatoljewitsch Konsowski	3a
 Alexei Andreyuk	3r
 Alexei Anisimov	3E
-Alexei Antonov	3Ec
+Alexei Antonov|Aleksei Antonov	2Ecǽ
 Alexei Antsiferov	3E
 Alexei A. Oskolski	3cy
 Alexei A. Panov	3m
@@ -95,15 +96,15 @@ Alexei Dmitriev	3cy
 Alexei Dmitrijewitsch Chudjakow	3Eī
 Alexei Dmitriyevich Saltykov	3W
 Alexei Dolgikh	3E
-Alexéi Domínguez	3EF
+Alexéi Domínguez	3EFǫǬ
 Alexei Dostoinov	3E
 Alexei Drummond|Alexei J. Drummond	3c
 Alexei Dudchenko	3E
 Alexei Dzermant	3f
-Alexei Ekimov|Alexey Ekimov	2c
+Alexei Ekimov|Alexey Ekimov	2cǽ
 Alexei Emelin	3E
 Alexei Eremeevich Karev|Alexei Eremeyevich Karev	3p
-Alexei Eremenko	2CEF
+Alexei Eremenko	2CEFǮǯ
 Alexei Eriomin	3p
 Alexei Eryomin|A L Eryomin	3cfĔě
 Alexei Evert	2ĝ
@@ -114,7 +115,7 @@ Alexei Fedorov	3EX
 Alexei Fedorovich Utkin	3c
 Alexei Fedorowitsch Malinowski	3Wě
 Alexei Feona	3a
-Alexei Filippenko	3c
+Alexei Filippenko	3cǽ
 Alexei Filippov	3E
 Alexei Filippowitsch Kriwtschenja|Alexei Krivchenya	3Oam
 Alexei Finkelstein	3c
@@ -124,7 +125,7 @@ Alexéi Gadeyev	3E
 Alexei Georgiyevich Sotnikov	3s
 Alexei Glukhov	3E
 Alexei Goncearov	3EF
-Alexey Gordeyev|Alexei Gordeyev	3ě
+Alexey Gordeyev|Alexei Gordeyev	3ěǽ
 Alexei Gorokhov	3hm
 Alexei Gribakin	3E
 Alexei Grinbaum	3cf
@@ -170,14 +171,14 @@ Alexei Khomich	3EFg
 Aleksey Khomyakov|Alexei Khomyakov	2Wp
 Alexei Khramtsov	3E
 Alexei Khrynov	3m
-Alexei Khvostenko	3Wmp
+Alexei Khvostenko	3Wmpǵ
 Alexei Kiliakov	3E
 Alexei Kirillov	3E
 Alexei Kitaev	3c
 Alexei Kitsyn	3E
 Alexei Klimantov	3E
 Alexei Klimov	3E
-Alexei Klishin	3EF
+Alexei Klishin	3EFǬ
 Alexei Kogalev	3E
 Alexei Kokovin	3E
 Alexei Koledayev	3E
@@ -192,7 +193,7 @@ Alexei Kornev	3EX
 Alexei Kornienko	3hmĨ
 Alexei Korobeynikov	3E
 Alexei Korshkov	3E
-Alexei Kortnev	3Wamuķ
+Alexei Kortnev	3Wamuķǵ
 Aleksey Korzukhin|Alexei Korzukhin	3p
 Alexei Koșelev	3EFg
 Alexei Kosolapov	3CEF
@@ -215,7 +216,7 @@ Alexei Krovopuskov	3E
 Alexei Kruchinin	3E
 Alexéi Krusevich	3E
 Alexei Krutov	3E
-Alexei Krylov|Aleksey Krylov	2ct
+Alexei Krylov|Aleksey Krylov	2ctǽ
 Alexei Kudashov	3E
 Alexei Kudin	3EMU
 Alexei Kudrin	2ě
@@ -236,7 +237,7 @@ Alexei Litvinenko	3E
 Alexei Ljalko	3EĬ
 Alexei Loginov|Aleksei Loginov	3E
 Alexei Logutenko	3E
-Alexei Losev|Aleksei Losev	2Wfě
+Alexei Losev|Aleksei Losev	2Wfěǽ
 Alexei Lozhkin	3E
 Alexei Lubimov	3mĨ
 Alexis von Lwoff|Alexei Lvov	2Whm
@@ -246,13 +247,13 @@ Alexei Lyubimov	3n
 Alexei Makarov	2Eaf
 Alexei Makeyev	3E
 Alexei Maklyukov	3E
-Alexei Makushinsky	3W
+Alexei Makushinsky	3Wǵ
 Alexei Manziola	3EN
 Alexei Marchenko	3E
 Alexei Marinat	3W
 Alexei Markov	2EaĬ
 Alexei Mastryukov	3E
-Alexei Mateevici	3W
+Alexei Mateevici	3Wǵ
 Alexei Mattschin	3EF
 Alexei Matwejewitsch Maximow	3a
 Alexei Maximov	3p
@@ -280,11 +281,11 @@ Alexei Murzin	3E
 Alexei Narochnitsky	3ě
 Alexei Nazarenco	3EĬ
 Alexéi Nechipurenko	3E
-Alexei Negmatov	3CEF
+Alexei Negmatov	3CEFǬ
 Alexei Nemov	2E
 Alexei Nickels	3E
-Alexei Nikolaevich Leontiev|Aleksei N. Leontiev	2fě
-Alexei Nikolaevich Tolstói	1WĴ
+Alexei Nikolaevich Leontiev|Aleksei N. Leontiev	2fěǽ
+Alexei Nikolaevich Tolstói|Aleksey Tolstoy	1WĴǵ
 Alexei Nikolayevich Ostrogorsky	3W
 Alexei Novikov	3E
 Alexei N. Savič|Alexei Savich	3c
@@ -301,7 +302,7 @@ Aleksey Pakhomov|Alexei Pakhomov	3p
 Alexei Panin	3E
 Alexei Panshin	3W
 Alexei Papin	3EU
-Alexei Parshchikov	3W
+Alexei Parshchikov	3Wǵ
 Alexey Parshin|Alexei Parshin	3ct
 Alexei Pavlov	3EN
 Alexei Pawlowitsch Trozjuk	3a
@@ -328,7 +329,7 @@ Alexei Podymkin	3mĀĨ
 Alexei Pogodin	3E
 Alexei Pogonin	3E
 Alexei Polevoi	3cy
-Alexei Polivanov	3ĝ
+Alexei Polivanov	3ĝǽ
 Alexei Polodyan	3E
 Alexei Ponikarovsky	3E
 Alexei Popogrebski	3ad
@@ -338,7 +339,7 @@ Alexei Potechin	3W
 Alexei Prawdzic	3EV
 Alexei Prygunov	3E
 Alexei Puninski	3EN
-Alexei Purin	3W
+Alexei Purin	3Wǵ
 Alexei Pustozyorov	3E
 Alexei Putilin	3E
 Alexei Ramírez	3EĮ
@@ -349,7 +350,7 @@ Alexei Rios	3EF
 Alexei Rodriguez	3mħ
 Alexei Rogonov	3E
 Alexei Roibu	3ĝ
-Alexei Rojas Fedorushchenko|Alexei Rojas	3EFg
+Alexei Rojas Fedorushchenko|Alexei Rojas	3EFgǖǫ
 Alexei Romanenko	3m
 Alexei Roshchyn	3E
 Alexeï Rozine|Aleksey Rozin	3a
@@ -359,7 +360,7 @@ Alexei Rumiantsev	3mĨ
 Alexei Ryskov	3c
 Alexei Saaia	3m
 Alexei Saizew	3EĬ
-Alexei Salnikov	3W
+Alexei Salnikov	3Wǵ
 Alexei Salomatin	3E
 Alexei Sancov	3EN
 Alexei Sapozhnikov	3c
@@ -368,9 +369,9 @@ Alexei Savchenko	3E
 Alexei Savin	3E
 Alexei Savinov	3CEF
 Aleksey Savrasov|Alexei Savrasov	2p
-Alexei Sayle	3Wam
+Alexei Sayle	3Wamǳ
 Alexei Scala	3CEF
-Alexei Schapurin	3EF
+Alexei Schapurin	3EFǬ
 Alexei Schmidt	3c
 Alexei Seliverstov	3E
 Alexei Semenov	3E
@@ -408,7 +409,7 @@ Alexei Soutchkov	3mĨ
 Alexei Speransky	3cy
 Alexei Stanchinsky	3mĨ
 Alexei Stârcea	3m
-Alexei Starobinski	3c
+Alexei Starobinski	3cǽ
 Alexei Stavnitser	3E
 Alexei Stepanov|Aleksei Stepanov	3EF
 Alexei Stonkus	3E
@@ -431,7 +432,7 @@ Alexei Travkin	3E
 Alexei Troitzky|Alexey Troitsky	2EWX
 Alexei Troschinsky	3E
 Alexei Tryakin	3E
-Alexei Tsvetkov	2EWps
+Alexei Tsvetkov	2EWpsǵ
 Alexei Tsyplakov	3E
 Alexei Uchitel	2d
 Alexei Ugarov	3E
@@ -476,7 +477,7 @@ Alexei Yefimenko	3E
 Alexei Yefimov	3E
 Alexei Yegorov	2E
 Alexéi Yermoláyev	3E
-Alexei Yevgrafovich Favorskii|Alexey Favorsky	2c
+Alexei Yevgrafovich Favorskii|Alexey Favorsky	2cǽ
 Alexei Yotov	3E
 Alexei Yudenich	3n
 Alexei Yurchak	3cě
@@ -494,7 +495,7 @@ Alexei Zhamnov	2E
 Alexei Zherebtsov	3E
 Alexei Zhitnik	3E
 Alexei Zotkin	3E
-Alexei Zuásnabar	3EF
+Alexei Zuásnabar	3EFǫ
 Alexei Zuyev	3E
 Alex E. Jahn	3cy
 Alexej Alexejewitsch Klepikoff	3s
@@ -515,7 +516,7 @@ Alexej Jermolajev	3E
 Alexej Kelin	3ě
 Alexej Kibirin	3EP
 Alexej Kopnin	3EX
-Alexej Kurilenko	3EF
+Alexej Kurilenko	3EFǣ
 Alexej Malakhau	3m
 Alexej Manvelov	3a
 Alexej Maroš	3EF
@@ -525,7 +526,7 @@ Alexej Mikhajlovich Schultz	3p
 Alexej Mikulášek	3W
 Alexej Mittendorf	3EĪ
 Alexej Okuněv	3a
-Alexej Pludek	3Wě
+Alexej Pludek	3Wěǵ
 Alexej Prochorow	3E
 Alexej Pyško	3a
 Alexej Schibko	3E
@@ -538,16 +539,17 @@ Alexej Zhbankov	3EV
 Alexej Zouev	3mĨ
 Alex Ek	3E
 Alex Ekström	3EĬ
+Alexelcapo	3ǲ
 Alex Elder	3EF
 Alex Elena	1m
 Alex Elisala	3E
-Alex Elliott	3EF
+Alex Elliott	3EFǬ
 Alex Ellis	1EĪ
-Alex Ely	3CEFģ
+Alex Ely	3CEFģǬ
 Alexe Marin	3c
-Alex Emenike	3EF
+Alex Emenike	3EFǪ
 Alex Engel	3EF
-Alex English	2a
+Alex English	2aǳ
 Alex Epakis	3CEF
 Alex Epitropakis	3Eī
 Alexe Popescu	3c
@@ -555,8 +557,8 @@ Alexe Poukine	3d
 Alex Epstein|Alex J. Epstein	2Wcdfy
 Alex Erati	3EV
 Alexe Rău	3W
-Álex Erazo	3EF
-Alex Éric	1EF
+Álex Erazo	3EFǫ
+Alex Éric	1EFǢ
 Alex Erickson	3EĪ
 Alex Escaner	3EU
 Alex Escobar	3EĮĲ
@@ -573,7 +575,7 @@ Alexēs Traianos	3W
 Alex Etel	3a
 Alex Etheridge	3m
 Alex Eugster	3hm
-Alex Evans	1EFWadĮ
+Alex Evans	1EFWadĮǴ
 Alexey Abramov	3EF
 Alexey Adamov	3m
 Alexey Agafonov	3cĔ
@@ -683,7 +685,7 @@ Alexey Dronov	3c
 Alexey Drugov	3Ec
 Alexey Dub	3c
 Alexey Dudukalo	3EP
-Alexey Dunyashin	3W
+Alexey Dunyashin	3Wǵ
 Alexey Durakov	3CEF
 Alexey Durnovo	3W
 Oleksi Dushkyn|Alexey Dushkin	3r
@@ -691,11 +693,13 @@ Alexey Dyachkov	3W
 Alexey Dzhivelegov	3ě
 Alexey Efremov	3EM
 Alexey Egorovich Shmakov	3s
-Alexey Eisner	3W
+Alexey Eisner	3Wǵ
 Alexey Ekimov	3a
 Alexey Ekimyan	3mĝ
 Alexey Erokhov	3E
 Alexey Etmen	3W
+Alexeyev	3Ȅ
+Alexeyeva	3Ȅ
 Alexey Evse'evich Anegin	3hm
 Alexey Fadeyev	3E
 Alexey Fargotov	3a
@@ -719,6 +723,7 @@ Alexey Gennadievich Krasovsky	3dĔ
 Alexey Georgievich Myasnikov	3cy
 Alexey Georgievich von Bünting	3ĝ
 Alexey Gerashchenko	3W
+Alexey Gerasimov|DaFuq!?Boom!	3ǲ
 Alexey Gladkov	3E
 Alexey Gladyshev	3E
 Alexey Glagolin	3a
@@ -747,7 +752,7 @@ Alexey Ignashov	3EMU
 Alexey Ignatievich Cherepanov	3cy
 Alexey Ilyinsky	3ct
 Alexey Ivanov	3Eī
-Alexey Ivanov-Classic	3W
+Alexey Ivanov-Classic	3Wǵ
 Alexey Ivanovich Kiryanov	3c
 Alexey Ivanter	3W
 Alexey Ivashin	3EX
@@ -802,7 +807,7 @@ Alexey Kopchinskiy	3cy
 Alexey Koptyayev	3E
 Alexey Kopyev	3c
 Alexey Kornev	3E
-Aleksey Korneyev|Alexey Korneyev	3CEF
+Aleksey Korneyev|Alexey Korneyev	3CEFǭ
 Alexey Korneyev	3W
 Alexey Korolev	3E
 Alexey Korolevskiy	3p
@@ -855,7 +860,7 @@ Alexey Lobanov	3EK
 Alexey Lobsanov	3EF
 Alexey Loktev	3c
 Alexey V. Lopatin|Alexey Lopatin	3cy
-Alexey Lozina-Lozinsky	3W
+Alexey Lozina-Lozinsky	3Wǵ
 Alexey Lukin	3a
 Alexey Lukovets	3W
 Alexey Lukyanov	3W
@@ -866,7 +871,7 @@ Alexey Lyapunov	3ct
 Alexey Lysyakov	3ě
 Alexey Lyudmilin	3hm
 Alexey Mahrov	3W
-Alexey Makarevich	3Wmpruķ
+Alexey Makarevich	3Wmpruķǵ
 Alexey Makarov	3EF
 Alexey Makhinov	3c
 Alexey Makovetskiy	3E
@@ -918,7 +923,7 @@ Alexey Nikolaevich Pastushenko	3p
 Alexey Nikolaevich Zhokhov	3Q
 Alexey Nikolayevich Titov	3mĝ
 Alexey Nikolskiy	3c
-Alexey Nikonov	3Wmķ
+Alexey Nikonov	3Wmķǵ
 Alexey Nilov	3a
 Alexey Nilovich Savchenko	3c
 Alexey Novikov	3ps
@@ -935,8 +940,8 @@ Alexey Osokin	3E
 Alexey Ostrogradsky	3p
 Alexey Ovechkin	3n
 Alexey Ozerov	3c
-Alexey Pajitnov	2ctĞ
-Alexey Panfili	3EF
+Alexey Pajitnov	2ctĞǽ
+Alexey Panfili	3EFǬ
 Alexey Pankratyev	3E
 Aleksey Pariguin|Alexey Parygin	3ps
 Alexey Pastukhov	3EV
@@ -973,9 +978,9 @@ Alexey Rastorguyev	3c
 Alexey Rastvortsev	3E
 Alexey Razumovsky	3m
 Oleksij Retynskyj|Alexey Retinsky	3mp
-Alexey Rogozhin	3W
+Alexey Rogozhin	3Wǵ
 Alexey Romanof	3m
-Alexey Romanov	3Wmruķ
+Alexey Romanov	3Wmruķǵ
 Alexey Romanyukha	3ct
 Alexey Romashov	3E
 Alexey Root	3EX
@@ -1019,6 +1024,7 @@ Alexey Shaydulin	3EU
 Alexey Shchebelin	3EĬ
 Alexey Shcheglov	3E
 Alexey Shchelkushkin	3E
+Alexey Shcherbakov	3ǳ
 Alexey Shcherban	3E
 Aleksey Shchusev|Alexey Shchusev	2r
 Alexey Shebanov	3EF
@@ -1042,7 +1048,7 @@ Alexey Sinyuchkov	3EF
 Alexey Sivokon	3E
 Alexey Skomorokha	3EU
 Alexey Slapovsky	3W
-Aleksey Smertin|Alexey Smertin	2EF
+Aleksey Smertin|Alexey Smertin	2EFǕǯ
 Alexey Smirnov	2EWcy
 Alexey Sobolev	3E
 Alexey Sokolsky	3EX
@@ -1066,7 +1072,8 @@ Alexey Styopin	3Wm
 Alexey Sudarikov	3EF
 Alexey Sudnitsyn	3EF
 Alexey Suetin	3EX
-Alexey Surkov	3W
+Alexey Suharev	3Ǵ
+Alexey Surkov	3Wǵ
 Alexey Sviridov	3cy
 Alexey Syumak	3m
 Alexey Tal	3c
@@ -1101,7 +1108,7 @@ Alexey Tyapkin	3c
 Alexey Tyukalov	3E
 Alexey Tyumin	3EF
 Alexey Ugarov	3E
-Alexey Ulyukaev	2ě
+Alexey Ulyukaev	2ěǽ
 Alexey Umanskiy	3c
 Alexey Umnov	3hm
 Alexey Ustaev	3ě

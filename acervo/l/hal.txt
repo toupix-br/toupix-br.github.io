@@ -65,7 +65,7 @@ Halden City Bridge|Halden City	3o
 Halden historiske Samlinger	3u
 Haldensee	3L
 Haldensleben I	3ceĤ
-Haldensleber SC	3Ot
+Haldensleber SC	3Otǀ
 Calanda|Haldensteiner Calanda	2Ncemī
 Haldenturm	3T
 Haldenvassdragets Kanalmuseum	3u
@@ -81,14 +81,14 @@ Hald Sø	3L
 Haldum Church|Haldum	3g
 Haldwani	3acĿ
 Haldy-Tower	3T
+USS Hale|Hale	3N
 Mount Hale|Hale	3m
 Rio Hale|Hale River|Hale	3r
-USS Hale|Hale	3N
 Hale Bridge|Hale	3o
 Hale	3ceİ
+USS Haleakala|Haleakala	3N
 Haleakalā	2m
 Parque Nacional de Haleakala|Haleakalā National Park|Haleakala	2BP
-USS Haleakala|Haleakala	3N
 Haleakalā Visitor Center	3u
 Halebeniyot	3T
 Hale Boggs Memorial Bridge|Hale Boggs Memorial	3Bo
@@ -126,10 +126,10 @@ Half Chance Iron Bridge|Half Chance Iron	3Bo
 Half Dome Nunatak	3m
 Halfeti	3acƃ
 Halfing	3ceĤ
+USS Half Moon|Half Moon	3N
 Half Moon Island|Half Moon	2i
 Half Moon	3NcnƇƦ
 Half Moon Lake|Half Moon	3L
-USS Half Moon|Half Moon	3N
 Half Moon Bay	3cnƇƓ
 Half Moon Caye	3i
 Half Moon Crater	3m
@@ -160,10 +160,10 @@ USS Halibut|Halibut	3N
 Haliç Bridge|Haliç	3Bo
 Haliç University|Haliç	3U
 Halicz	3m
-Halifax Island|Halifax	3i
+SS Halifax|Halifax	3N
 HMCS Halifax|Halifax	3N
 HMS Halifax|Halifax	3N
-SS Halifax|Halifax	3N
+Halifax Island|Halifax	3i
 Halifax	2eƇƠƦƴ
 Halifax Bay Wetlands National Park|Halifax Bay Wetlands	3BP
 Halifax Historical Museum|Halifax Historical	3u
@@ -244,9 +244,9 @@ Hall Church	3Bg
 Hall Covered Bridge|Hall Covered	3o
 Hall da Fama dos Astronautas dos Estados Unidos|United States Astronaut Hall of Fame	3Bu
 Halldalsnuten	3m
+SK Halle|Halle	3Ot
 Halle Cathedral|Halle	3Bg
 Halle	2r
-SK Halle|Halle	3Ot
 Halle aux blés	3u
 Halle aux Vivres	3u
 Hallebarde	3N
@@ -281,7 +281,7 @@ Haller Rocks	3i
 Hallertorbrücke	3Bo
 Haller Zunterkopf	3m
 Halle Saint-Pierre	3Bu
-Hallescher Fußball-Club|Hallescher FC|Hallescher	2O
+Hallescher Fußball-Club|Hallescher FC|Hallescher	2Oǀ
 Hallescher Turm	3T
 Hallesche-Tor Bridge|Hallesche-Tor	3o
 Hällestad Church|Hällestad	3g
@@ -434,8 +434,8 @@ Halssila Church|Halssila	3g
 Halsskovbroen	3o
 Halstead	3cenİƇƝ
 Halstead Town F.C.|Halstead Town	3Ot
-Halsted Church|Halsted	3g
 HMS Halsted|Halsted	3N
+Halsted Church|Halsted	3g
 Halsted Street Vertical Lift Bridge|Halsted Street Vertical Lift	3o
 Halstenbach	3r
 Halstenbeck	3k

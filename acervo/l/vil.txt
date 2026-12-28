@@ -34,6 +34,7 @@ Vilafant	3ceī
 Castelo de Vila Flor|Castle of Vila Flor|Vila Flor	3Bk
 Palácio de Vila Flor|Vila Flor	3Bk
 Vilaflor	3ceīŭ
+Vila Flor Sport Clube	3ǁ
 Ponte de Vila Formosa|Vila Formosa	3Bo
 FC Vilafranca|Vilafranca	3Otă
 Vilafranca de Bonany	3ceī
@@ -66,7 +67,7 @@ Vilamaniscle	3ceī
 Castelo de Vilamarín|Castillo de Villamarín|Vilamarín	3Bk
 Vilamarín	3ceī
 Vilamarxant	3ceī
-Atlético Clube de Vila Meã|AC Vila Meã|Vila Meã	3Ot
+Atlético Clube de Vila Meã|AC Vila Meã|Vila Meã	3Otǁ
 Vila Meã	3ceŭ
 Vilamendhoo	3i
 Vilamoura	3ceŭ
@@ -98,9 +99,9 @@ Vilanova d'Escornalbou	3ceī
 Torre de Vilanova dos Infantes|Vilanova dos Infantes tower	3BT
 Vilanova Geltru FC|Vilanova Geltru	3Otă
 Vilanova i la Geltrú	3ce
-Vilanovense Futebol Clube|Vilanovense F.C.|Vilanovense	3Ot
-Vila Operária Clube Esporte Mariano	3bt
-Vila Passagem	3bt
+Vilanovense Futebol Clube|Vilanovense F.C.|Vilanovense	3Otǁ
+Vila Operária Clube Esporte Mariano	3btǃ
+Vila Passagem	3btǂ
 Vilapata	3m
 Vilaplana	3ceī
 Vila Planalto Futebol Clube	3bt
@@ -112,7 +113,7 @@ Igreja de Vilar de Frades|Vilar de Frades	3Bg
 Ponte de Vilar de Mouros|Vilar de Mouros	3Bo
 Vilar do Paraíso	3ceŭ
 Vilare Island|Vilare	3i
-Sport Clube Vila Real|SC Vila Real|Vila Real	3Ot
+Sport Clube Vila Real|SC Vila Real|Vila Real	3Otǁ
 Viaduto do Corgo|Vila Real Bridge|Vila Real	3Bo
 Vila-real	3eīŭ
 Vila Real de Santo António	3ceŭ
@@ -142,8 +143,8 @@ Vila Vella	3Bk
 Vilavella Castle|Vilavella	3Bk
 Vila Verde	3ceŭ
 Castelo de Vila Verde dos Francos|Castle of Vila Verde dos Francos|Vila Verde dos Francos	3Bk
-Vilaverdense Futebol Clube|Vilaverdense FC|Vilaverdense	3Ot
-Vilaverdense FC|Vilaverdense	3Ot
+Vilaverdense Futebol Clube|Vilaverdense FC|Vilaverdense	3Otǁ
+Vilaverdense FC|Vilaverdense	3Otǁ
 Castelo de Vila Viçosa|Castle of Vila Viçosa|Vila Viçosa	3Bk
 Vila Viçosa	3ceŭ
 Estação Ferroviária de Vila Viçosa|Vila Viçosa train station	3u
@@ -178,12 +179,13 @@ Vilhelmina Church|Vilhelmina	3g
 Vilhelmina	3ceŶ
 Vilhelmina BK	3Ot
 Vilhena	3c
-Vilhena Esporte Clube	3bt
+Vilhena Esporte Clube	3btǂ
+Vilhenense Esportivo Clube	3ǂ
 Vilia	3cerĵ
 Vilicher Bach	3r
 Viligili	3ac
-Vilija	3L
 FK Vilija|Vilija	3Ot
+Vilija	3L
 FC Vilija|Vilija	3Ot
 Vilino	3ceƅ
 Viliya	3r
@@ -778,6 +780,7 @@ Villa Nicolás Bravo	3cnŜ
 Villano Beach	3cnƇƖ
 Universidade Villanova|Villanova University|Villanova	2U
 Villanova	1ceīł
+Villa Nova Atlético Clube	2ǃ
 Villanova Biellese	3ceł
 Villanova Canavese	3ceł
 Villanova d'Albenga	3ceł
@@ -1240,7 +1243,7 @@ Villefranche-d'Allier	3ceĮ
 Villefranche-de-Lauragais	3ceĮ
 Lac de Villefranche-de-Panat|Villefranche-de-Panat	3L
 Villefranche-de-Rouergue	3ceĮ
-Villefranche-Saint-Jean-Beaulieu F.C.|Villefranche-Saint-Jean-Beaulieu	3Ot
+Villefranche-Saint-Jean-Beaulieu F.C.|Villefranche-Saint-Jean-Beaulieu	3Otǀ
 Villefranche-sur-Cher	3ceĮ
 Villefranche-sur-Mer	3ceĮ
 Villefranche-sur-Saône	3ceĮ
@@ -1265,7 +1268,7 @@ Villemoirieu	3ceĮ
 Villemoisson-sur-Orge	3ceĮ
 Villemolaque	3ceĮ
 Villemomble	3ceĮ
-Villemomble Sports	3Ot
+Villemomble Sports	3Otǀ
 Villemoustaussou	3ceĮ
 Villemur-sur-Tarn	3ceĮ
 Castelo de Villena|Atalaya Castle|Villena|Atalaya	2Bk
@@ -1413,10 +1416,10 @@ Vilnianka	3r
 Vilnius Academy of Art|Vilniaus dailės akademija	3U
 Vilniaus dailės akademijos muziejus	3u
 FK Vilniaus Vytis|FC Vilniaus Vytis|Vilniaus Vytis	2Ot
+FK Vilnius|Vilnius	3Ot
 Universidade de Vilnius|Vilnius University|Vilnius	1U
 Catedral de Vilnius|Vilnius Cathedral|Vilnius	2B
 Football Club Vilnius|FC Vilnius|Vilnius	2t
-FK Vilnius|Vilnius	3Ot
 Vilnius	2N
 Vilnius Castle Complex	2Bk
 Vilnius Gediminas Technical University|Vilnius Gediminas Technical	2U
@@ -1455,7 +1458,7 @@ Vilsesnuten	3m
 Vilshanka	2cerƅ
 Vilshany Reservoir	3L
 Vilsheim	3ceĤ
-FC Vilshofen|Vilshofen	3Ot
+FC Vilshofen|Vilshofen	3Otǀ
 Vilshofen	3ceĤ
 Viləş Masallı Futbol Klubu|FK Masallı|Masallı	3t
 Vilstalsee	3L

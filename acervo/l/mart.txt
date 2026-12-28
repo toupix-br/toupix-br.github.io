@@ -73,7 +73,7 @@ Martigné-sur-Mayenne	3ceĮ
 Martigny-Combe	3ceĚ
 FC Martigny-Sports|Martigny-Sports	3Ot
 Martigny-Ville	3ce
-Football Club de Martigues|FC Martigues|Martigues	2Ot
+Football Club de Martigues|FC Martigues|Martigues	2Otǀ
 Martigues	3ce
 Martiherrero	3ceī
 Martijanec	3ceĹ
@@ -81,16 +81,16 @@ Martil	3cf
 Martillac	3ceĮ
 Isla Martillo|Martillo	3i
 Praia do Martim de Sá|Martim de Sá Beach|Martim de Sá	3p
+USS Martin|Martin	3N
+Lake Martin|Martin	3L
 HMS Martin|Martin	2N
 Mount Martin|Martin	3mv
 Martín River|Martín|Martin	3r
 Martin Peak|Martin	3m
 Martin Island|Martin	3i
 Martin University|Martin	3U
-Lake Martin|Martin	3L
 Lago Martín|Martín	3L
 Martin Lake|Martin	3L
-USS Martin|Martin	3N
 Martin Bridge|Martin	3o
 Martin	2enĹƇƱ
 Martina Franca	3ceł
@@ -165,8 +165,8 @@ Martín Peña Bridge|Martín Peña	3Bo
 Isla Martín Pérez|Martín Pérez	3i
 Martin Reef	3i
 Martin Ridge	3m
-Martin's Church|Martin's	3Bg
 Ilha do Martins|Martins	3I
+Martin's Church|Martin's	3Bg
 Martinsberg	3ceĊ
 Martinsbrücke	3o
 Martinsbühel|Burg Martinsbühel	3k
@@ -216,8 +216,8 @@ Martorell	3ceī
 Martos	3ceī
 Martos CD	3ă
 Martres-Tolosane	3ceĮ
-Marts Peak|Marts	3m
 CTE Bocaina|USS Marts|Marts	3N
+Marts Peak|Marts	3m
 Marts	3r
 Mart Saar house museum|Mart Saar house	3u
 Martschenspitz	3m

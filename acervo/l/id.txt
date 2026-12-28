@@ -4,10 +4,10 @@ Ida Facula	3m
 Ida Falls	3C
 Ida Grove	3cnƇƙ
 Idah	3cf
-Lemnos|USS Idaho|Idaho	1N
-Universidade de Idaho|University of Idaho|Idaho	2U
-USS Idaho|Idaho	2N
 Mount Idaho|Idaho	3m
+Lemnos|USS Idaho|Idaho	1N
+USS Idaho|Idaho	2N
+Universidade de Idaho|University of Idaho|Idaho	2U
 Idaho	3N
 Idaho City	3cnƇƚ
 Idaho Falls	3cnƇ
@@ -34,7 +34,7 @@ Idarbach	3r
 Ida Ridge	3m
 Idarkopf	3m
 Idarkopfturm	3BT
-SC Idar-Oberstein|Idar-Oberstein	3Ot
+SC Idar-Oberstein|Idar-Oberstein	3Otǀ
 Idar-Oberstein	3ceĤ
 Ida Street Viaduct	3o
 Idaturm	3T
@@ -89,7 +89,7 @@ Idlib museum|Idlib	3Bu
 Idlib Municipal Stadium|Idlib Municipal	3E
 Idlidlya Island|Idlidlya	3i
 Idma	3r
-İdmangücü	3t
+İdmangücü	3tǁ
 Idöborg	3i
 Castelo de Idoch|Idoch Castle|Idoch	3k
 Ido-Ekiti	3cfš
@@ -101,7 +101,7 @@ Idolga	3r
 Idolta Lake|Idolta	3L
 Idomorka	3r
 Mount Idonnappu|Idonnappu	3m
-Ido's Football Club	3Ot
+Ido's Football Club	3Otǁ
 Monte Idoukal-n-Taghès|Mont Idoukal-n-Taghès|Idoukal-n-Taghès	2m
 Idovačko Lake|Idovačko	3L
 Idovka	3r

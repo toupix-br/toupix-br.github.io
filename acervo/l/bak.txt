@@ -35,6 +35,7 @@ Bakelite Museum|Bakelite	3u
 Bakelite museum Kierspe	3u
 Bakenesserkerk	3g
 Bakening	2mv
+USS Baker|Baker	3N
 Ilha Baker|Baker Island|Baker	1i
 Monte Baker|Mount Baker|Baker	2v
 Rio Baker|Baker River|Baker	2r
@@ -43,7 +44,6 @@ Baker University|Baker	3U
 Baker River|Baker	3r
 Baker Island|Baker	2i
 Baker Lake|Baker	3L
-USS Baker|Baker	3N
 Baker Peak|Baker	3m
 Lake Baker|Baker	3L
 Baker Mountain|Baker	2m
@@ -156,7 +156,8 @@ Bakreshwar River|Bakreshwar	3r
 Bakreswar	3acĿ
 Bakri	3acŝ
 Bakrie University|Bakrie	3U
-Bakırköyspor	2t
+Bakırköy Kadın FSK	3ǁ
+Bakırköyspor	2tǁ
 Baksı Museum|Baksı	3Bu
 Baks	3ceĻ
 Baksan	2cerŲ

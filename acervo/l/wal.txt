@@ -127,8 +127,8 @@ Waldmünchen	3ceĤ
 Waldnaab	3r
 Waldnerturm	3T
 Waldneukirchen	3ceĊ
-Waldo Lake|Waldo	3L
 Mount Waldo|Waldo	3m
+Waldo Lake|Waldo	3L
 Waldo Mountain|Waldo	3m
 Waldo	3cnƇƑƖ
 Waldoboro	3cnƇ
@@ -145,8 +145,8 @@ Waldo's	3M
 Waldport	3cnƇƮ
 Waldprechting	3ceĊ
 Waldrach	3ceĤ
-Mount Waldron|Waldron	3m
 USS Waldron|Waldron	3N
+Mount Waldron|Waldron	3m
 Waldron	3cnƇƑ
 Waldsassen	3ceĤ
 Waldschlösschen Bridge|Waldschlösschen	2Bo
@@ -216,12 +216,12 @@ Walkden	3ceİ
 USS Walke|Walke	2N
 Walkenbrückentor	3u
 Walkenried	3ceĤ
+USS Walker|Walker	3N
+Mount Walker|Walker	3m
+Lac Walker|Walker	3L
 Walker Lake|Walker	3L
 Walker River|Walker	3r
 Walker Peak|Walker	3m
-Mount Walker|Walker	3m
-Lac Walker|Walker	3L
-USS Walker|Walker	3N
 Walker Falls|Walker	3BC
 HMS Walker|Walker	3N
 Walker Island|Walker	3i
@@ -251,16 +251,16 @@ Walk-in-the-Water	3N
 Walk-Over shoes	3M
 Walkringen	3ceĚ
 Walkway over the Hudson	3Bo
+FC The Wall|The Wall	3t
 Wall Museum|Wall	2Bu
 Wall Peak|Wall	3m
 Wall Falls|Wall	3BC
 The Wall	3m
-FC The Wall|The Wall	3t
 Wall	3ceİ
 Wallaby	3N
 Mount Wallace|Wallace	3m
-HMS Wallace|Wallace	3N
 Lake Wallace|Wallace	3L
+HMS Wallace|Wallace	3N
 Wallace Island|Wallace	3i
 Wallace Bridge|Wallace	3Bo
 Wallace	2cnƇƖƚƦ
@@ -404,8 +404,8 @@ Wallmerod	3ceĤ
 Wallnerspitze	3m
 Wallonerkirche	3g
 Walloomsac River|Walloomsac	3r
-Walloon Lake|Walloon	3L
 Walloon Church|Oudedijk 113|Walloon	3g
+Walloon Lake|Walloon	3L
 Walloon Church, Amsterdam	3Bg
 Walloon-Dutch Church Hanau	3g
 Wallooskee River|Wallooskee	3r
@@ -447,9 +447,9 @@ Estádio Walmir Campelo Bezerra|Walmir Campelo Bezerra	3E
 Walney Island|Walney	2i
 Walney Bridge|Walney	3Bo
 Mount Walnum|Walnum	3m
+USCGC Walnut|Walnut	3N
 Walnut River|Walnut	3r
 Walnut Mountain|Walnut	3m
-USCGC Walnut|Walnut	3N
 Walnut	3cnƇƓƛ
 Walnut Canyon Visitor Center	3u
 Walnut Cove	3cnƇƦ
@@ -475,9 +475,9 @@ Walpole-Nornalup National Park|Walpole-Nornalup	3BP
 Walpoort Bridge|Walpoort	3o
 Walpurgis Hall	3Bu
 Wałpusza	3r
+USS Walrus|Walrus	3N
 Walrus Island|Walrus	2i
 HMS Walrus|Walrus	3N
-USS Walrus|Walrus	3N
 Wals	3ceĊ
 Walsa	3m
 Walsall Football Club|Walsall F.C.|Walsall	2Oā
@@ -495,9 +495,9 @@ Walsenburg	3cnƇƔ
 Walser Ecomuseum	3Bu
 Walserfeld	3ceĊ
 Walsermuseum Triesenberg	3u
+USS Walsh|Walsh	3N
 Mount Walsh|Walsh	3m
 Walsh University|Walsh	3U
-USS Walsh|Walsh	3N
 Walsham-le-Willows F.C.|Walsham-le-Willows	3Otā
 Walsham Rocks	3i
 Mount Walshe|Walshe	3m
@@ -515,8 +515,8 @@ Walt Disney Presents	3Bu
 Walt Disney World Railroad	3Bu
 Waltenhofen	3ceĤ
 Waltenschwil	3ceĚ
-Walter Peak|Walter	3m
 Mount Walter|Walter	3m
+Walter Peak|Walter	3m
 Walter Island|Walter	3i
 USS Walter B. Cobb|Walter B. Cobb	3N
 Walterboro	3cnƇư
@@ -560,12 +560,12 @@ The Walther Collection	3Bu
 Vulcão Walther Penck|Tipas|Walther Penck	2mv
 Walthourville	3cnƇƗ
 Waltmire Bridge|Waltmire	3o
+USS Walton|Walton	3N
 Mount Walton|Walton	3m
 Walton Peak|Walton	3m
 Walton Bridge|Walton	3Bo
 Walton Mountain|Walton	3m
 Walton Island|Walton	3i
-USS Walton|Walton	3N
 Walton	2cenİƇƜƞƫ
 Walton Casuals F.C.|Walton Casuals	3Ot
 Walton County Heritage Museum|Walton County Heritage	3u

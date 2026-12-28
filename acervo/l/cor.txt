@@ -112,8 +112,8 @@ Corby Town F.C.|Corby Town	3Otā
 Corby Viaduct	3o
 Corcagnano	3ceł
 Rio Corca|Corca River	3r
-Cor Caroli	3N
 USS Cor Caroli|Cor Caroli	3N
+Cor Caroli	3N
 Corcelles-le-Jorat	3ceĚ
 Corcelles Viaduct	3o
 Monte Corchia|Corchia	3m
@@ -143,8 +143,8 @@ Cordăreni	3ceŰ
 Rio Corda|Corda River	3R
 Cordău	3ceŰ
 Cordaville	3cnƇƠ
-Cordeaux River|Cordeaux	3r
 Mount Cordeaux|Cordeaux	3m
+Cordeaux River|Cordeaux	3r
 Lake Cordeaux|Cordeaux	3L
 Cordeirópolis	3c
 Cordele	3cnƇƗ
@@ -177,6 +177,7 @@ Cordillera del Viento	3m
 Cordillera de San Buenaventura	3m
 Cordillera Oriental	3m
 Cordiner Peaks	3m
+Cordino Esporte Clube	3ǂ
 Córdoba	2eğ
 Córdoba Cathedral, Argentina	3Bg
 Córdoba Club de Fútbol|Córdoba CF	1Oă
@@ -234,8 +235,8 @@ Castelo de Corfe|Corfe Castle|Corfe	2Bk
 Corfe River|Corfe	3r
 Corfe Castle	3ceİ
 Corfinio	3ceł
-Corfu	1Ne
 RMS Corfu|Corfu	3N
+Corfu	1Ne
 Corfu Living History Museum|Corfu Living History	3u
 Corfu National Gallery	3Bu
 Castelo Corgarff|Corgarff Castle|Corgarff	3Bku
@@ -248,8 +249,8 @@ Corgoň	3M
 Ponte Ferroviária do Corgo|Corgo Rail Bridge|Ferroviária do Corgo|Corgo Rail	3Bo
 Rio Corhana|Corhana River|Corhana	3r
 Cori	3ceł
-Lac Coria|Coria	3L
 Castelo de Cória|Castle of Coria|Cória	3Bk
+Lac Coria|Coria	3L
 Coria	3ceī
 Coria CF	3Otă
 Coria del Río	3ceī
@@ -277,7 +278,7 @@ MV Corinthian|Corinthian	3N
 Corinthian F.C.|Corinthian	3Otā
 Corinthian-Casuals Football Club|Corinthian Casuals F.C.|Corinthian Casuals	3Ot
 Corinthians A.F.C.|Corinthians	3Ot
-Corinthians Futebol Clube|Corinthians Santo Andre	3bt
+Corinthians Futebol Clube|Corinthians Santo Andre	3btǃ
 Corinthians Jundiaiense Foot-Ball Club	3bt
 Sport Club Corinthians São Vicente|Corinthians São Vicente	3t
 SS Corinthic|Corinthic	3N
@@ -289,11 +290,11 @@ Coripe	3ceī
 Corire	3csũ
 Coris	3csũ
 Coriscau	3m
+Ilha Corisco|Corisco	3I
 Ilha de Corisco|Corisco	2i
 Ilha do Corisco|Corisco	3Ii
-Ilha Corisco|Corisco	3I
 Coristanco	3ceī
-Coritiba Foot Ball Club|Coritiba F.C.|Coritiba	1bt
+Coritiba Foot Ball Club|Coritiba F.C.|Coritiba	1btǃ
 Cor Jesu College	3U
 Cork F.C.|Cork	3Ot
 Cork Alberts|Albert Rovers F.C.|Albert Rovers	3Ot
@@ -322,7 +323,7 @@ Corleto Monforte	3ceł
 Corleto Perticara	3ceł
 Çorlu	3a
 Corluddy Castle|Corluddy	3Bk
-Çorluspor 1947	3t
+Çorluspor 1947	3tǁ
 Rio Cormaia|Cormaia River|Cormaia	3r
 Cormaia	3ceŰ
 Cormano	3ceł
@@ -340,11 +341,12 @@ Cormons	3ceł
 Cormontreuil	3ceĮ
 Cormor	3r
 Cormoran	3N
+Cormorans sportifs de Penmarch	3ǀ
+USS Cormorant|Cormorant	3N
 Lago Cormorant|Cormorant Lake|Cormorant	3L
 Cormorant Island|Cormorant	2i
 HMS Cormorant|Cormorant	2N
 Cormorant	3N
-USS Cormorant|Cormorant	3N
 Cormorant Fishing House	3u
 Cormorant Rock	3i
 Rio Cormoș|Cormoș River|Cormoș	3r
@@ -441,8 +443,8 @@ The Cornet	3m
 Rio Cornet|Cornet River|Cornet	3r
 Ilha Corneta|Corneta	3I
 Cornettes de Bise|Les Cornettes de Bise	2m
-Cornetto	2M
 Monte Cornetto|Cornetto	3m
+Cornetto	2M
 Cornetu	3ceŰ
 Corneville-sur-Risle	3ceĮ
 Corn Holm	3i
@@ -515,9 +517,9 @@ Cornu Luncii	3ceŰ
 Cornuțel	3ceŰ
 Cornville	3cnƇƒ
 Ilha Cornwall|Cornwall Island|Cornwall	2i
+Mount Cornwall|Cornwall	3m
 HMS Cornwall|Cornwall	2N
 Cornwall Island|Cornwall	3i
-Mount Cornwall|Cornwall	3m
 Cornwall Bridge|Cornwall	3o
 Cornwall	2ƇƫƯ
 HMS Cornwallis|Cornwallis	2N
@@ -552,16 +554,16 @@ Coromandel	3cŦ
 Coromoro	3csğ
 Coron Island|Coron	2i
 Coron	3aceĮŪ
+Monte Corona|Corona	2m
 Corona Extra|Corona	2M
 Corona Stadium|Corona	2E
-Monte Corona|Corona	2m
 The Corona, Canterbury Cathedral|The Corona, Canterbury	3g
 Coronach Mountain|Coronach	3m
 Corona de Tucson	3cnƇƒ
 Corona di Pinz	3m
 Corona di Redorta	3m
-Isla Coronado|Coronado	3i
 USS Coronado|Coronado	2N
+Isla Coronado|Coronado	3i
 Coronado Island|Coronado	3i
 Coronado	2cmnvŜƇƓ
 Monte Coronado, Málaga|Coronado, Málaga	3m
@@ -592,9 +594,9 @@ Coronel Tito Hernández	3cnŜ
 Coronel Vidal	3csĉ
 Coronel Vivida	3c
 Coroneo	3cnŜ
+USS Coronet|Coronet	3N
 Coronet Peak|Coronet	3m
 Coronet	3N
-USS Coronet|Coronet	3N
 Corongo	3csũ
 Coronini	3ceŰ
 USS Coronis|Coronis	3N
@@ -605,7 +607,7 @@ Coroplast	3M
 Nevado Coropuna|Coropuna	2mv
 Coro Synagogue	3Bu
 Čorotjávri	3L
-Club Olympique Roubaix-Tourcoing|CO Roubaix-Tourcoing	2Ot
+Club Olympique Roubaix-Tourcoing|CO Roubaix-Tourcoing	2Otǀ
 Çorovodë	3ceĆ
 Corowa	3cċ
 Corozal	1NcnsĸŜŨ
@@ -637,11 +639,11 @@ Corporation Street Bridge|Corporation Street	3Bo
 Corpo Reno	3ceł
 Corps de Garde	3m
 Corps-Nuds	3ceĮ
+USS Corpus Christi|Corpus Christi	3N
 Igreja Corpus Christi|Corpus Christi Church in Niasviž|Corpus Christi	3Bg
 Corpus Christi Cathedral|Corpus Christi	3Bg
 Corpus Christi Church|Corpus Christi	2g
 Corpus Christi Football Club|Corpus Christi FC|Corpus Christi	3t
-USS Corpus Christi|Corpus Christi	3N
 Corpus Christi	2sŮ
 Corpus Christi Basilica	2Bg
 Corpus Christi Cathedral, Tlalnepantla	3Bg
@@ -706,8 +708,8 @@ Correderos	3cĸ
 Corredor Vasari|Vasari Corridor	2Bu
 Correggio	3ceł
 Correggio art home	3u
-Corregidor	2i
 USS Corregidor|Corregidor	3N
+Corregidor	2i
 Estádio Corregidora de Querétaro|Corregidora Stadium|Corregidora de Querétaro|Corregidora	2E
 Corregidor Caldera	3m
 Córrego Blue Mountain|Blue Mountain Creek|Córrego Blue	3r
@@ -883,10 +885,10 @@ Rio Corumbataí|Corumbataí River|Corumbataí	3R
 Corumbiara River|Corumbiara	3R
 Çorum City Stadium|Çorum City	3E
 Çorum Clock Tower	3BT
-Çorum FK	2t
-Çorumspor	3t
-Coruña	3m
+Çorum FK	2tǁ
+Çorumspor	3tǁ
 A Coruña	3ce
+Coruña	3m
 Coruña del Conde	3ceī
 Palácio de María Pita|A Coruña Town Hall|María Pita	3Bk
 Corunca	3ceŰ

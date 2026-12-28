@@ -1,7 +1,7 @@
 Kay	3ir
-Kaya Futbol Club|Kaya F.C.|Kaya	2t
 Japanese destroyer Kaya|Kaya	3N
 Mount Kaya|Kaya	3m
+Kaya Futbol Club|Kaya F.C.|Kaya	2t
 Kaya F.C.|Kaya	3t
 Kaya University|Kaya	3U
 Kaya	3cf
@@ -18,8 +18,8 @@ Kayalpattinam	3acĿ
 Kayalıpınar	3acƃ
 Kayalu	3r
 Kayama Island|Kayama	3i
-Kayan River|Kayan	3r
 Praia Kayan|Kayan Beach|Kayan	3p
+Kayan River|Kayan	3r
 Kayan	3ac
 Kayana	3r
 Kayan Berd	3Bk
@@ -112,8 +112,10 @@ Kayseri University|Kayseri	3U
 Kayseri Archaeology Museum|Kayseri Archaeology	3Bu
 Kayseri Atatürk Stadium|Kayseri Atatürk	3E
 Kayseri Clock Tower	3T
-Kayseri Erciyesspor	2t
-Kayseri Şekerspor	3t
+Kayseri Elektrikspor	3ǁ
+Kayseri Erciyesspor	2tǁ
+Kayseri Şekerspor	3tǁ
+Kayserispor A2	3ǁ
 Kaysersberg	3ceĮ
 Kaysone Phomvihane Museum|Kaysone Phomvihane	3Bu
 Kaysville	3cnƇ

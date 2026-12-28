@@ -1,4 +1,5 @@
 Elin	3a
+Elina	2Ȍ
 Elina Aarnisalo	3EK
 Elina Mahodivna Abakarov|Elina Abakarova	3pr
 Elina Abkarova	3a
@@ -107,7 +108,7 @@ Elina Liikanen	3p
 Elina Lindgren	3E
 Elina Lipp	3E
 Elina Loisa	3W
-Elina Löwensohn	3ad
+Elina Löwensohn	3adǷ
 Elina Luontila	3EK
 Elina Madison	3Wa
 Elina Malama	3a
@@ -153,7 +154,7 @@ Elina Reinold	3a
 Elīna Ringa	3Eī
 Elina Rintala	3a
 Elina Risku	3E
-Elin á Rógvi	3WmĴ
+Elin á Rógvi	3WmĴǳ
 Elina Rönnlund	3E
 Elina Rouhiainen	3W
 Elina Ruohonen	3p
@@ -166,14 +167,14 @@ Elina Salo	2am
 Elina Salomäki	3EV
 Elina Samantray	3a
 Elina Samoylova	3EFj
-Elina Shammi	3a
+Elina Shammi	3aǴ
 Elina Sheremey	3E
 Elina Sieliemienieva	3E
 Elina Siirala	3mķ
 Elina Šimkus	3Om
 Elina Smolander	3E
 Elina Sofokleous	3E
-Eli Nasokha	3EF
+Eli Nasokha	3EFǬ
 Elina Stary	3E
 Elina Stefanowska	3EK
 Elina Stridh	3m
@@ -192,7 +193,7 @@ Elina Uhr	3E
 Elina Urbano|Ana Urbano	3ES
 Elina Ussher	3E
 Elin Austevoll	3EN
-Elina Vaara	3W
+Elina Vaara	3Wǵ
 Elina Vähälä	3m
 Elina Väisänen	3E
 Elīna Vāne	3a
@@ -210,7 +211,8 @@ Elina Voitsekhovskaya	3W
 Elina Vrahnou	3a
 Elina Warsta	3W
 Eli Nawi	3ES
-Elīna Zālīte	3W
+Elina Ylivakeri	3Ǵ
+Elīna Zālīte	3Wǵ
 Elina Zarzhytska	3W
 Elina Zilliox	3E
 Elin Backman	3E
@@ -220,13 +222,17 @@ Elin Bergeås Kuutmann	3cl
 Elin Bergkvist	3EFj
 Elin Berglund	3E
 Elin Bergman	3m
+Elínbergur	3Ȍ
+Elínbet	3Ȍ
 Elin Biermann Austad	3EFj
+Elínbjörg	3Ȍ
 Elin Bjørg Højgaard	3W
+Elínbjört	3Ȍ
 Elin Blikra	3E
 Elin Blom	3mķ
 Elin Boardy	3W
 Elin Bonde	3W
-Elin Borg	3EFjm
+Elin Borg	3EFjmȌ
 Elínborg Halldórsdóttir	3mp
 Elínborg Lárusdóttir	3W
 Elin Borglund	3Eī
@@ -252,6 +258,7 @@ El Indio	3E
 El indio Rómolo	3W
 Elindo Avastia	3am
 Elin Dølør	3Eī
+Eline	3Ȍ
 Eline Arbo	3Wa
 Elín Ebba Gunnarsdóttir	3W
 Eline Bech	3a
@@ -267,6 +274,7 @@ Eline de Jong	3am
 Eline De Munck	3am
 Eline de Smedt	3E
 Eline Doenst	3a
+Eline Eriksen	3Ǵ
 Eline Fannemel	3E
 Eline Flipse	3d
 Eline Geerdink	3EV
@@ -287,7 +295,7 @@ Elin Ek	3Ea
 Eline Kavli Nygård	3EV
 Elin Ekblom Bak	3EFj
 Elin Ekeblom-Axelsson	3p
-Eline Koster	3EFj
+Eline Koster	3EFjǩ
 Eline Kuppens	3a
 Eline la Croix	3Dm
 Elin Eldebrink	3EK
@@ -297,7 +305,7 @@ Eline Lund Fjæren	3W
 Eline Mathilde Swensen	3EN
 Eline Mugaas	3p
 Eline Nygaard Riisnæs	3mĨ
-Eline Oudejans	3EFj
+Eline Oudejans	3EFjǩ
 Eline Ouwendijk	3s
 Eline Porto	3İ
 Eline Powell	3a
@@ -335,8 +343,10 @@ Elin Gjeruldsen	3W
 Elin Gradin	3a
 Elin Granholm	3W
 Elin Grimstad	3Wm
+Elin Grindemyr	3Ǵ
 Elin Grytting	3m
 Elin Gunnarsdotter Sandvik	3a
+Elíngunnur	3Ȍ
 Elin Gustafsson	3p
 Elin Gustavsson	3EK
 Elin Haf	3W
@@ -350,6 +360,7 @@ Elin Härkönen	3E
 Elin Harlow	3E
 Elin Hartelius	3Eī
 Elin Haugland	3EN
+Elínheiður	3Ȍ
 Elin Henriksson	3E
 Elin Herrgård	3W
 Elin Hesjevik	3W
@@ -411,11 +422,13 @@ Elin Mohlin	3E
 Elin Molin	3p
 Elin Moraiti	3Eī
 Elin Mortensen	3W
+Elínmundur	3Ȍ
 Elin Munsterhjelm	3W
 Elin Myhrvold	3Eī
 Elin Näslund	3E
 Elin Nilsen	3EFj
 Elin Nilsson	2EFWj
+Elin Nordegren	3Ǵ
 Elin Nordlund	3p
 Elin Nyman	3EFj
 Eli Noam	3ě
@@ -424,6 +437,8 @@ Elinoar Moav	3m
 Elin Odentia	3p
 Elin Ohlsson	3Eĭ
 Elin Olofsson	3W
+Elinór	3Ȍ
+Elinóra	3Ȍ
 Elín Þóra Elíasdóttir	3E
 Elinor Aharon	3am
 Elinor Armer	3m
@@ -437,7 +452,8 @@ Elinor Cleghorn	3Wcl
 Elinor Crawley	3a
 Elinor Mary Darwin|Elinor Darwin	3p
 Elinor DeWire	3W
-Elinor Donahue	2a
+Elinor Donahue	2aǷ
+Elinore	3Ȍ
 Elinore Cowan Stone	3W
 Elinore Denniston	3W
 Elinor Eidt	3a
@@ -449,7 +465,7 @@ Elinore Schöpp	3E
 Elinore Stallworthy	3E
 Elinor Evans	3p
 Elinor Ewbank	3cl
-Elinor Fair	3a
+Elinor Fair	3aǷ
 Elinor Field	3a
 Elinor Flora Bosworth Smith Grogan	3W
 Elinor Flynn	3a
@@ -484,7 +500,7 @@ Elinor Mordaunt	3W
 Elinor Mullett Husselman	3cě
 Elinor Ochs	3c
 Elinor Odeberg	3W
-Elinor Ostrom	1ě
+Elinor Ostrom	1ěǽ
 Elinor Patterson	3a
 Elinor-Plum King	3E
 Elinor Proby Adams	3p
@@ -503,7 +519,7 @@ Elinor von Wallerstein	3a
 Elinor Weise	3W
 Elinor Whitney Field	3WĴ
 Elinor Wight Gardner	3cl
-Elinor Wylie	3W
+Elinor Wylie	3Wǵ
 Elin Oskal	3am
 Elin Östlund	3Eī
 Eli Noyes	3d
@@ -522,9 +538,10 @@ Elin Randli	3Eī
 Elin Reimer	3a
 Elin Rise	3W
 Elin Rombo	3Om
+Elínrós	3Ȍ
 Elín Rósa Magnúsdóttir	3E
 Elin Rosseland	3mĀ
-Elin Rubensson	2EFj
+Elin Rubensson	2EFjǯ
 Elin Rusk	3a
 Elin Ruuth	3W
 Elin Sandgren	3EFj
@@ -548,8 +565,8 @@ Elin Svensson	3E
 Elin Svipdag	3Wps
 Elin THorsteinsdottir	3E
 Elin Tober	3s
-El Intocable	3Ea
-Elinton Sanchotene Andrade|Elinton Andrade	3gğ
+El Intocable	3Eaǰ
+Elinton Sanchotene Andrade|Elinton Andrade	3gğǈǍǧ
 Elin Toona	3W
 Elin Topuzakov	3CEF
 Elin Tveiten	3E

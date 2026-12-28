@@ -2,7 +2,7 @@ Cea	3ceī
 Ceabhaigh	3i
 CEA bridge	3o
 Cea Castle	3k
-CEA Clube	3bt
+CEA Clube	3btǂ
 Ceacu	3ceŰ
 Ceadîr-Lunga	3ce
 Ceahlău National Park|Ceahlău	3BP
@@ -24,7 +24,7 @@ Ceanu Mare	3ceŰ
 Rio Ceará|Ceara River|Ceará	3R
 Rio Ceará-Mirim|Ceará-Mirim River|Ceará-Mirim	3R
 Ceará Mirim	3c
-Ceará Sporting Club	2bt
+Ceará Sporting Club	2btǂ
 Universidade Estadual do Ceará|Ceará State University|Estadual do Ceará|Ceará State	3U
 Ceardac	3ceŰ
 Ceardach	3i
@@ -246,7 +246,7 @@ Cekcyn	3ceŬ
 Çekerek	3acƃ
 Čeklís Castle|Čeklís	3Bk
 Çekmeköy	3acƃ
-Çekmeköy BilgiDoğa Spor	3t
+Çekmeköy BilgiDoğa Spor	3tǁ
 Cekovic's house	3Bu
 Celada	3c
 Celada del Camino	3ceī
@@ -381,8 +381,8 @@ Celrà	3ceī
 Celso Ramos	3c
 Celsus Peak|Celsus	3m
 Celtia	3M
-Celtic Football Club|Celtic F.C.|Celtic|Jersey City Celtics	1Otā
 RMS Celtic|Celtic	2N
+Celtic Football Club|Celtic F.C.|Celtic|Jersey City Celtics	1Otā
 SS Celtic|Celtic	3N
 USS Celtic|Celtic	3N
 MV Celtic|Celtic	3N
@@ -469,6 +469,7 @@ Ceneselli	3ceł
 Cenex	3M
 Cengang Bridge|Cengang	3Bo
 Çengelhan Rahmi M. Koç Museum|Çengelhan Rahmi M. Koç	3Bu
+Çengelköyspor	3ǁ
 Cengerli	3acƃ
 Cenggan Bridge|Cenggan	3o
 mount Cengio|Cengio	3m
@@ -689,7 +690,7 @@ Central Skåne Volcanic Province	3mv
 Central Slovakian Gallery	3Bu
 Central Soil Salinity Research Institute	3U
 Central South University|Central South	3U
-Central Sport Club	2bt
+Central Sport Club	2btǂ
 Central Square	3cnƇƫ
 Central Stadium of Hisor City|Hisor Centraalstadion	3E
 Central State University|Central State	3U
@@ -849,6 +850,7 @@ Centro de Enseñanza Técnica Industrial	3U
 Centro de Enseñanza Técnica y Superior	3U
 Centro de Extensión Cultura	3u
 Centro de Fotografía Isla de Tenerife	3u
+Centro de Futebol Amazônia|Clube de Futebol da Amazônia	3ǂ
 Centro de Historia	3u
 Centro de Interpretación Alcalá Medieval	3u
 Centro de Interpretación de Caldoval	3u
@@ -868,8 +870,8 @@ Centro de Proteção dos Menores	3U
 Centro de Readaptación Social	2cnŜ
 Centro de Readaptación Social Nuevo	3cnŜ
 Centro de Relaciones Internacionales	3U
-Centro Desportivo de Fátima|C.D. Fátima	2Ot
-Centro Desportivo e Cultural de Montalegre|C.D.C. Montalegre	3Ot
+Centro Desportivo de Fátima|C.D. Fátima	2Otǁ
+Centro Desportivo e Cultural de Montalegre|C.D.C. Montalegre	3Otǁ
 Centro de Suzhou do Grupo da Groenlândia|Greenland Group Suzhou Center	3ABT
 Centro de Visitantes Cambón	3Bu
 Centro Diaz	3ABT
@@ -884,8 +886,9 @@ Centro Escolar Mexico Junior College	3U
 Centro Esportivo Academia do Gol	3bt
 Centro Esportivo Arraial do Cabo	3bt
 Centro Esportivo Gramadense	3bt
+Centro Esportivo Olhodagüense	3ǂ
 Centro Esportivo Social Arturzinho	3bt
-Centro Esportivo União	3bt
+Centro Esportivo União	3btǂ
 Centro Familiar la Soledad	3cnŜ
 Centro Financiero Confinanzas|Confinanzas Financial Center	2ABT
 Centro Galego de Arte Contemporânea|Galicia Contemporary Art Center	3Bu
@@ -897,7 +900,7 @@ Centro Internacional de Nagoia|Nagoya International Center	3ABT
 Centro Iqueño	3tĀ
 Centro Ítalo Fútbol Club|SD Centro Italo Venezolano	3tĀ
 Centro Juventud Antoniana|Juventud Antoniana	3tĀ
-Centro Limoeirense de Futebol	3bt
+Centro Limoeirense de Futebol	3btǂ
 Valle Imperina Mining Centre|Centro Minerario di Valle Imperina	3u
 Centro Nacional Chega!	3u
 Centro Nacional da Pedra|National Stone Centre	3Bu
@@ -905,12 +908,16 @@ Centro Nobel da Paz|Nobel Peace Center	2Bu
 Centro Oeste Futebol Clube	3bt
 Centro Português de Fotografia	3Bu
 Centro Presidencial George W. Bush|George W. Bush Presidential Center	2Bu
-Centro Social Deportivo Barber	3Ot
-Centro Social e Desportivo de Câmara de Lobos|CSD de Câmara de Lobos	3Ot
+Centro Social Deportivo Barber	3Otǁ
+Centro Social de São João	3ǁ
+Centro Social e Desportivo de Câmara de Lobos|CSD de Câmara de Lobos	3Otǁ
 Centro Social Pariacoto	3tĀ
 Centro Social y Recreativo Español	3tĀ
 Centro Sperimentale di Cinematografia|Experimental Centre of Cinematography	2Bu
-Centro Sportivo Paraibano	3bt
+Centro Sportivo Alagoano	2ǂ
+Centro Sportivo Capelense	3ǂ
+Centro Sportivo Maruinense	3ǂ
+Centro Sportivo Paraibano	3btǂ
 Centro Storico Fiat	3Bu
 Centro Svizzero Milano	3ABT
 Centro Técnico Federal de Coverciano|Centro Tecnico Federale di Coverciano	3E
@@ -1004,6 +1011,7 @@ Museu de Cera de Lourdes|Wax Museum of Lourdes|Cera de Lourdes	3u
 Museu de Cera do Padre Pio|Padre Pio Wax Museum|Cera do Padre Pio|Padre Pio Wax	3u
 Cerami	3ceł
 SS Ceramic|Ceramic	3N
+Cerâmica Atlético Clube	3ǃ
 Ceramica Cleopatra FC|Ceramica Cleopatra	3t
 Museu de Cerâmica das Caldas da Rainha|Museu de Cerâmica|Cerâmica das Caldas da Rainha	3Bu
 Museu de Ceràmica de l'Alcora|Ceràmica de l'Alcora	3Bu
@@ -1052,18 +1060,21 @@ Cerchio	3ceł
 Çerçiler	3acƃ
 Cercino	3ceł
 Cercivento	3ceł
-Cercle Athlétique Bastiais|CA Bastia	2Ot
-Cercle athlétique de Neuilly	3Ot
-Cercle Athlétique de Paris-Charenton|CA Paris-Charenton	2Ot
+Cercle Athlétique Bastiais|CA Bastia	2Otǀ
+Cercle athlétique de Montreuil	3ǀ
+Cercle athlétique de Neuilly	3Otǀ
+Cercle Athlétique de Paris-Charenton|CA Paris-Charenton	2Otǀ
 Cercle Brugge Koninklijke Sportvereniging|Cercle Brugge K.S.V.	1Ot
 Cercle de Joachim Sporting Club|Cercle de Joachim	3t
 Cercle linguistique d'Aix-en-Provence	3T
 Cercle Mbéri Sportif	3t
 Cercle Olympique de Bamako	3t
+Cercle olympique de Cerizay	3ǀ
+Cercle Paul Bert Bréquigny Rennes	3ǀ
 Cercle Sportif Don Bosco de Lubumbashi|CS Don Bosco	3t
 Cercle Sportif Fola Esch|CS Fola Esch	2O
 Cercle Sportif La Mancha|CS La Mancha	3t
-Cercle sportif Stiring-Wendel	3Ot
+Cercle sportif Stiring-Wendel	3Otǀ
 Cercola	3ceł
 Cercoux	3ceĮ
 Cercs Mine Museum|Cercs Mine	3Bu
@@ -1108,6 +1119,7 @@ Cerese	3ceł
 Rio Cereșeg|Cereșeg River|Cereșeg	3r
 Cereseto	3ceł
 Ceresfjellet	3m
+Céres Futebol Clube	3ǃ
 Monte Ceresino|Ceresino	3m
 Ceres-Negros Football Club|United City F.C.|United City	2t
 Ceres Nunataks	3m
@@ -1141,6 +1153,7 @@ Cergowa	3m
 Cergy	3ce
 Universidade Cergy-Pontoise|Cergy-Pontoise University|Cergy-Pontoise	2U
 Cergy-Pontoise	3ce
+Cergy Pontoise FC	3ǀ
 Cerhenice	3ceģ
 Ceri Castle|Ceri	3k
 Ceriale	3ceł
@@ -1161,6 +1174,7 @@ Cerisy-la-Salle	3ceĮ
 Cerizay	3ceĮ
 Çerkeş	3acƃ
 Çerkezköy	3ac
+Çerkezköy Belediyespor	3ǁ
 Cerklje na Gorenjskem	3ce
 Lake Cerknica|Cerknica	2L
 Cerknica	3ce
@@ -1825,7 +1839,7 @@ César Chávez	3cnƇƲ
 Cesar Chavez Avenue Viaduct	3o
 Cesare Battisti|RN Cesare Battisti	3N
 Planalto das Cesaredas|Cesaredas Plateau	3m
-Futebol Clube Cesarense|FC Cesarense|Cesarense	3Ot
+Futebol Clube Cesarense|FC Cesarense|Cesarense	3Otǁ
 Cesare Rossarol|RN Cesare Rossarol	3N
 César Gaviria Trujillo Viaduct	3Bo
 Cesargrad	3Bk
@@ -1961,7 +1975,7 @@ CeWe Color	3M
 Cewice	3ceŬ
 CeX	3M
 Ceyhan River|Ceyhan	2r
-Ceyhanspor	3t
+Ceyhanspor	3tǁ
 Ceylanpınar	3acƃ
 HMS Ceylon|Ceylon	3N
 Ceylon	3N

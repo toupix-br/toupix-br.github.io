@@ -69,9 +69,9 @@ Laufafell	3mv
 Lauf an der Pegnitz	3ceĤ
 Lauf Cycling	3M
 Läufelfingen	3ceĚ
+FC Laufen|Laufen	3Ot
 Laufen Castle|Laufen	3Bk
 Laufen bridge|Laufen	3Bo
-FC Laufen|Laufen	3Ot
 Laufen	3ceĚĤ
 Laufenburg	2BcekĚĤ
 Laufenburg ruin	3Bk
@@ -265,9 +265,9 @@ Laussonne	3ceĮ
 L'Austral	3N
 Laut|Laut Island	2imr
 Lautala	3i
+Chilean ship Lautaro|Lautaro	3N
 Lautaro	2cmsv
 Lautaro Island|Lautaro	3i
-Chilean ship Lautaro|Lautaro	3N
 Club Deportivo Lautaro de Buin|Lautaro de Buin	3tĀ
 Laute	3r
 Lautenbach	2cerĤĮ
@@ -314,8 +314,8 @@ Lauvøyna	3i
 Lauvsnes	3ceŤ
 Lauwerechtbrug	3o
 Lauwers	2r
-Lauwersmeer	2L
 Lauwersmeer National Park|Nationaal Park Lauwersmeer|Lauwersmeer	2BP
+Lauwersmeer	2L
 Lauwin-Planque	3ceĮ
 Lauzacco	3ceł
 Lauzerte	3ceĮ

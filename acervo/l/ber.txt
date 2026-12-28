@@ -214,8 +214,8 @@ Berezyne	3ceƅ
 Berfa	3r
 Berford Lake|Berford	3L
 Berformance Arena	3E
-Castelo de Berg|Berg Castle|Berg	2Bk
 Rio Berg|Berg River|Berg	2r
+Castelo de Berg|Berg Castle|Berg	2Bk
 Lago Berg|Berg Lake|Berg	3L
 Berg Peak|Berg	3m
 Berg Church|Berg	2Bg
@@ -262,13 +262,13 @@ Bergeijk	3ceţ
 MV Berge Istra|Berge Istra	3N
 Bergel Rock	3i
 Bergem	3ce
-Universidade de Bergen|University of Bergen|Bergen	2U
-Catedral de Bergen|Bergen Cathedral|Bergen	2Bg
+USS Bergen|Bergen	3N
 Museu de Bergen|University Museum of Bergen|Bergen	2Bu
+Universidade de Bergen|University of Bergen|Bergen	2U
+SS Bergen|Bergen	3N
+Catedral de Bergen|Bergen Cathedral|Bergen	2Bg
 Mount Bergen|Bergen	3m
 Bergen Castle|Bergen	3N
-USS Bergen|Bergen	3N
-SS Bergen|Bergen	3N
 Bergen	2nĤƇƫ
 Bergen an der Dumme	3ceĤ
 Bergen auf Rügen	3ceĤ
@@ -287,15 +287,15 @@ Bergen Maritime Museum|Bergen Maritime	3Bu
 FK Bergen Nord|Bergen Nord	3Ot
 Bergen op Zoom	3e
 Bergen Science Centre	3Bu
-Bergensfjord	3N
 MS Bergensfjord|Bergensfjord	3N
+Bergensfjord	3N
 SK Bergen Sparta|Bergen Sparta	3Ot
 Bergen Technical Museum|Bergen Technical	3Bu
 Mount Berger|Berger	3m
 Berger Church|Berger	3Bg
 Berger	3ceŤ
 Bergerac	3ceĮ
-Bergerac Périgord Football Club|Bergerac Périgord FC|Bergerac Périgord	3Ot
+Bergerac Périgord Football Club|Bergerac Périgord FC|Bergerac Périgord	3Otǀ
 Berger Kirche	3g
 Berger Kogel	3m
 Berger memorial	3BT
@@ -450,11 +450,11 @@ Berkel	2r
 Berkelah falls|Berkelah	3BC
 Berkelbach	3r
 Berkel en Rodenrijs	3ceţ
+USS Berkeley|Berkeley	3N
 Castelo de Berkeley|Berkeley Castle|Berkeley	2Bku
 HMS Berkeley|Berkeley	3N
 Berkeley River|Berkeley	3r
 Berkeley	2NeİƇƛƤ
-USS Berkeley|Berkeley	3N
 HMS Berkeley Castle|HMS Berkeley|Berkeley Castle	3N
 Berkeley Heights	3cnƇƨ
 Berkeley I-80 bridge|Berkeley I-80	3o
@@ -507,30 +507,32 @@ Berlevåg Church|Berlevåg	3Bg
 Berlevåg	3ceŤ
 Berlevåg harbour museum|Berlevåg harbour	3u
 Berlicum	3ceţ
+Monte Berlin|Mount Berlin|Berlin	2m
+SS Berlin|Berlin	3N
 Berliner Dom|Berlin Cathedral|Berlin	1B
 Berliner Stadtschloss|Berlin Palace|Berlin	1Bk
-Monte Berlin|Mount Berlin|Berlin	2m
 Berlin Falls|Berlin	3BC
 Berlin Mountain|Berlin	3m
 Berlin	1NnĸŻƇƠơƨƯƶ
-SS Berlin|Berlin	3N
 Berlin bridge|Berlin	3o
 Berlin-Dahlem Museum Centre	3Bu
 Berlindom	3m
-Berliner AK 07	2Ot
+Berliner AK 07	2Otǀ
 Academy of Arts, Berlin|Berliner Akademie der Künste	2Bu
-SC Berliner Amateure|Berliner Amateure	3Ot
+SC Berliner Amateure|Berliner Amateure	3Otǀ
 Berliner Baer	3N
 Berliner BC 03	3t
 Berliner Brücke	3o
-Berliner FC Burgund	3Ot
-Berliner Fußball Club Phönix|Berliner FC Phönix	3Ot
+Berliner FC Burgund	3Otǀ
+Berliner Fußball Club Phönix|Berliner FC Phönix	3Otǀ
 Berliner Fernsehturm|Fernsehturm Berlin	1BT
+Berliner Fussball Club vom Jahre 1893	3ǀ
+Berliner FV	3ǀ
 Berliner Kindl	3M
 Berliner Promenade	3o
 Berliner S-Bahn-Museum	3Bu
 Berliner See	3L
-Berliner Sport-Club	3Ot
+Berliner Sport-Club	3Otǀ
 Berliner Torturm	3Tu
 Berliner TuFC Elf	3t
 Berliner Turm	3T
@@ -552,7 +554,7 @@ Berlin Pharmaceutical Museum|Berlin Pharmaceutical	3Bu
 Berlin School of Economics and Law	3U
 Berlin Swifts F.C.|Berlin Swifts	3Ot
 Berlin-Tegel radio transmitter	3BT
-Berlin Türkspor 1965	3Ot
+Berlin Türkspor 1965	3Otǀ
 Universidade das Artes de Berlim|Berlin University of the Arts|Artes de Berlim	2U
 Berlischky-Pavillon	3g
 Berlişte	3ceŰ
@@ -598,10 +600,10 @@ Bernalda	3ceł
 Bernal Heights Summit	3m
 Bernalillo	3cnƇƩ
 Bernam River|Bernam	3r
+Monte Bernard|Bernard	3m
+Lake Bernard|Bernard	3L
 Bernard Island|Bernard	3i
 Bernard	3M
-Lake Bernard|Bernard	3L
-Monte Bernard|Bernard	3m
 Bernardine Church|Bernardine	3Bu
 Bernardine Bridge|Bernardine	3Bo
 Bernardine Church and Monastery	3Bg
@@ -634,8 +636,8 @@ Bernaschek-Insel	3i
 Bernasconi	3csĉ
 Bernate Ticino	3ceł
 Bernatoniai Bridge|Bernatoniai	3o
-Lake Bernatuara|Bernatuara	3L
 Pico de Bernatuara|Bernatuara	3m
+Lake Bernatuara|Bernatuara	3L
 Bernau Castle|Bernau	3Bk
 Bernau	3ceĤ
 Bernau am Chiemsee	3ceĤ
@@ -706,7 +708,7 @@ Rio Bero|Bero River|Bero	3r
 Berocca	3M
 Beroe Stadium|Beroe	3E
 Berolina	3N
-Berolina Stralau|FSV Berolina Stralau	3Ot
+Berolina Stralau|FSV Berolina Stralau	3Otǀ
 Berolle	3ceĚ
 Beromünster	3ceĚ
 Berón de Astrada	3csĉ
@@ -837,8 +839,8 @@ Bertoua	3cf
 Bertrab Nunatak	3m
 Bertradaburg	3Bk
 Bertram	3cnƇƲ
-Lago Bertrand|Bertrand Lake|Bertrand	3L
 Monte Bertrand|Bertrand	3m
+Lago Bertrand|Bertrand Lake|Bertrand	3L
 Bertrande	3r
 Livraria Bertrand|Bertrand Editora	3M
 Bertrange	3ceĮ

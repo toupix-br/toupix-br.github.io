@@ -1,6 +1,7 @@
-Múr	3m
-Mura	3Wa
-Murad	3am
+Múr	3mȂ
+Mura	3WaǳǾ
+Murad	3amȉ
+Murada	3Ȁ
 Murad Abdulayev	3E
 Murad Abdulla	3EX
 Murad Abdullayev	3a
@@ -14,7 +15,7 @@ Murad Aghakishiyev	3EF
 Murad Ahmadiyev	3E
 Murad Akhmetov	3m
 Murad Alam	3c
-Murad Al-Faluji	3EF
+Murad Al-Faluji	3EFǬ
 Murad Ali	3ĝ
 Murad Allahverdiyev	3EU
 Murād al-Sūdānī	3W
@@ -43,7 +44,7 @@ Murad Gerdi	3EF
 Murad Hamidov	3EF
 Muradhan Beyazidi	3W
 Murad Hasratyan	3rě
-Murad Hawsawi	3EF
+Murad Hawsawi	3EFǬ
 Murad Hüseynov	3EFmĨ
 Murad Ibadullayev	3Eī
 Murad Ibragimbekov	3d
@@ -51,7 +52,7 @@ Murad Ibrahim	3EF
 Muradif Ćerimagić	3p
 Murad İmanov	3ct
 Muradin Kumakhov	3c
-Muradin Olmezov	3W
+Muradin Olmezov	3Wǵ
 Murad Inoyatov	3ET
 Murad Ismail Said	3EF
 Murad IV|Murat IV	1W
@@ -85,7 +86,7 @@ Murad Mtvarelidze	3W
 Murad Muhammad	3EU
 Murad Muradov	3a
 Murad Musayev	3CEF
-Murad Naji Hussein	3EF
+Murad Naji Hussein	3EFǬ
 Murad Niyazli	3Wm
 Murad Nuryjewitsch Alijew	3ad
 Muradov Elman Ağa oğlu	3E
@@ -105,7 +106,7 @@ Murad Süleymanov	3E
 Murad Tagilov	3EF
 Murad Talibi|Myrat Talyby	3W
 Murad Taqqu	3ct
-Murad Toptani|Murat Toptani	3Ws
+Murad Toptani|Murat Toptani	3Wsǵ
 Murad Tsivtsivadze	3CEF
 Murad Umakhanov	3E
 Murad Velijev	3EF
@@ -116,6 +117,7 @@ Muradyan, Igor Levonovich	3EF
 Murad Zadikashvili	3CEF
 Murad Zeinulabidov	3EM
 Murahashi Akio	3d
+Murai Jun	3ǹ
 Murai Kodō	3WĔ
 Murai Masanari|Masanari Murai	3p
 Muraina Oyelami	3mp
@@ -123,15 +125,17 @@ Murai Shimako	3W
 Murajica Pajič	3E
 Muraji Shimomoto	3r
 Muraji Uchiki	3W
+Murak	3Ȅ
 Mura Kalinowska	3a
 Murakami Gensui	3Ĕ
 Kagaku Murakami|Murakami Kagaku	3p
-Murakami Kijō	3W
+Murakami Kijō	3Wǵ
 Mai Murakami|Murakami Mai	2EG
 Murakami Namiroku	3W
 Murakami Shimanojō	3Qp
 Murakami Tadamasa	3Ĕ
 Murakami Teisuke	3Qp
+Muraki	3Ȁ
 Murakkish le Jeune	3W
 Murakoshi Kiei	3p
 Murali	3ad
@@ -156,38 +160,54 @@ Murali Sastry	3c
 Murali Sharma	3a
 Murali Sreeshankar	3Eī
 Murali Vijay	3E
+Muralles	3Ȃ
+Muralov	3Ȅ
 Mura Masa	3DmĒ
 Mu Ramaswamy	3a
 Ikō Muramatsu|Muramatsu Ikō	3p
 Muramatsu Shigekiyo	3ct
+Muramoto	3Ȁ
+Muranaka	3Ȁ
+Murano	3Ȁ
+Murányi	3Ȅ
 Murányi Tóni	3Wm
 Muraoka Han'ichi	3c
 Muraoka Oto	3p
 Murao Nakamura	3W
-Murape Murape	3EF
-Murari Gupta	3W
+Murape Murape	3EFǪ
+Murărescu	3Ȅ
+Murari Gupta	3Wǵ
 Murari Mohan Mukherjee	3Ĕ
+Murariu	3Ȅ
+Muraro	3Ǿ
+Muraru	3Ȅ
 Murasaki	3m
 Murasaki Fujima	3Wa
 Murasaki Fukuda	3m
 Murasaki Hiei	3W
-Murasaki Shikibu	1Wf
+Murasaki Shikibu	1Wfǵ
 Murasaki Shion	3m
 Murasaki Wakaba	3a
-Murasaki Yamada	3W
+Murasaki Yamada	3Wǵ
+Murășanu	3Ȅ
+Murase	3Ȁ
 Murase Terumitsu	3W
 Murase Yoshinori	3p
+Murasheva	3Ȅ
+Murashige	3Ȁ
+Murashko	3Ȅ
 Murasoli Maran	3d
 Murasoli Selvam	3W
+Murat	3ȃȌ
 Murataaly Küröngkeev	3W
-Murat Acikgoz	3EF
-Murat Adigüzel	3EF
+Murat Acikgoz	3EFǩ
+Murat Adigüzel	3EFǣ
 Murat Ağırel	3W
 Murata Harukado	3W
 Murata Harumi	3W
 Murat Ahsen Böre	3E
 Murat Akarsu	3EFg
-Murat Akça	3EF
+Murat Akça	3EFǣ
 Murat Akçay	3EF
 Murat Akdağ	3a
 Murat Akin|Murat Akın	3EF
@@ -225,10 +245,10 @@ Murat Bektaş	3m
 Murat Belge	3Wě
 Murat Berge	3EF
 Murat Beşer	3W
-Murat Bildirici	3EF
+Murat Bildirici	3EFǣ
 Murat Bisembin	3a
 Murat Bölükbaşı	3CEF
-Murat Bosporus	3E
+Murat Bosporus	3Eǰ
 Murat Bostancı	3EP
 Murat Boz	23Wam
 Murat Briere	3s
@@ -254,7 +274,7 @@ Murat Danacı	3a
 Murat Demir	3EFg
 Murat Didin	3EK
 Murat Dikenci	3a
-Murat Dinaev	3EF
+Murat Dinaev	3EFǬ
 Murat Direkçi	3EU
 Murat Doğansoy	3EF
 Murat Doymus	3EF
@@ -302,30 +322,30 @@ Murat Halstead	3W
 Murat Ham	3W
 Murat Han	2a
 Murathan Çarboğa	3W
-Murathan Mungan	3W
+Murathan Mungan	3Wǵ
 Murathan Muslu	3am
 Murat İbrahim Uslu	3EFg
 Murat İlkan	3m
 Murat İnan	3EF
 Murat İrişli	3EF
-Murat Isaku	3W
+Murat Isaku	3Wǵ
 Murat Işık	3W
 Murat Iskakov	3CEF
 Murat İsmailoğlu	3EF
-Murat Jasarevic	3EF
+Murat Jasarevic	3EFǣ
 Murat & Jose	3m
-Murat Jumakeyev	3CEF
+Murat Jumakeyev	3CEFǬ
 Murat Jurynuly Jurynov	3c
 Murat Kabardokov	3mĨ
 Murat Kalikulov	3E
-Murat Kalkan	3EF
+Murat Kalkan	3EFǣ
 Murat Kalmatayev	3c
 Murat Kamaletdinov	3c
 Murat Kandil	3EF
 Murat Kapu	3a
 Murat Kara	3EF
 Murat Karaaslan	3W
-Murat Yılmaz|Murat Karabey Yılmaz	2EFacy
+Murat Yılmaz|Murat Karabey Yılmaz	2EFacyǣ
 Murat Karahan	3Om
 Murat Karakoç	3EF
 Murat Karasu	3a
@@ -360,10 +380,11 @@ Murat Nurasilov	3a
 Murat Nuri Kutlu	3EK
 Murat Ocak	3EF
 Murat Oğuz	3E
-Murat Önal	3EF
+Murat Önal	3EFǩ
 Murat Onbul	3ad
 Murat Ongun	3W
 Murat Önür	3EF
+Muratova	3Ȅ
 Murat Özavcı	3EF
 Murat Özaydinli|Murat Özaydınlı	3cy
 Murat Özaydınlı	3EF
@@ -380,7 +401,7 @@ Murat Ristov	3E
 Murat Saglam	3EF
 Murat Şahin	3CEFg
 Murat Saint Vil	3p
-Murat Salar	3CEF
+Murat Salar	3CEFǣ
 Muratsan	3W
 Murat Şanlı	3m
 Murat Saraçoğlu	3d
@@ -409,15 +430,15 @@ Murat Sözgelmez	3EF
 Murat Sözkesen	3CEF
 Murat Sterzhanov	3E
 Murat Šuvalić	3W
-Murat Suyumagambetov	3EF
+Murat Suyumagambetov	3EFǬ
 Murat Tahir	3EN
 Murat Taşkent	3a
 Muratt Atik	3a
 Murat Tkhagalegov	3mķ
-Murat Tleshev	3EF
+Murat Tleshev	3EFǬ
 Murat Topal	3EF
 Murat Torun	3EF
-Murat Tosun	3EF
+Murat Tosun	3EFǣ
 Murat Tosunoğlu	3cy
 Murat Tuğsuz	3WmĨ
 Murat Tuncali	3ct
@@ -428,7 +449,7 @@ Murat Türkkan	3EF
 Murat Türksoy	3EF
 Murat Uçar	3EF
 Murat Uğur Eser	3EF
-Murat Ülker	3ě
+Murat Ülker	3ěǽ
 Murat Ulu	3EF
 Murat Uluç	3EF
 Murat Ünal	3Wacdy
@@ -439,7 +460,7 @@ Murat Uysal	3E
 Murat Uyurkulak	3W
 Murat Vatansever	3EF
 Murat Vezir	3EF
-Murat Yakın|Murat Yakin	2CEF
+Murat Yakın|Murat Yakin	2CEFǭ
 Murat Yalçınkaya	3Eī
 Murat Yazar	3W
 Murat Yeginer	3a
@@ -447,13 +468,15 @@ Murat Yemkuzhev	3CEF
 Murat Yenal	3EK
 Murat Yenipazar	3EV
 Murat Yiğiter	3CEFg
-Murat Yıldırım	2EFUa
+Murat Yıldırım	2EFUaǜ
 Murat Yılmazyıldırım	3m
 Murat Yoldaş	3EF
 Murat Yurtcan	3cy
 Murat Zekokh	3CEF
 Murat Zhunusov	3EX
 Murat Z. Nurushev	3cy
+Muravyova	3Ȅ
+Murawski	3Ȅ
 Murawwat Hussain	3E
 Murayama Rion	3W
 Muraz Giorgadze	3E
@@ -462,11 +485,14 @@ Muraz Murvanidze	3ps
 Murchadh Bacagh Ó Cobhthaigh	3W
 Murchadh Moireach	3W
 Murchadh Ó Cuindlis	3W
+Murciano	3Ȃ
 Murcielago	3m
 Murciélago Plateado Jr.	3E
-Murciélago Velázquez	3Ea
+Murciélago Velázquez	3Eaǰ
 Murcof	3mĀ
 Murcyleen Peerzada	3ad
+Murczkiewicz	3Ȅ
+Murd	3Ȅ
 Murda Beatz	3m
 Murdah Bongz	3m
 Murda Killa	3m
@@ -475,7 +501,7 @@ The Murderburgers	3ċČ
 Murder by Death	3m
 The Murder Capital	3m
 The Murder City Devils	3mċ
-Murder Clown	3E
+Murder Clown	3Eǰ
 Murder Construct	3m
 Murder Corporation	3m
 Murderdolls	2m
@@ -486,37 +512,58 @@ The Murder of My Sweet	3m
 Murder of Oluwabamise Ayanwole	3e
 Murdershock	3m
 Murder Squad	3m
+Murdlaine	3Ȅ
+Murdmaa	3Ȅ
 Murdoc|Murdoc Niccals	3mĩ
+Murdoch	3ȁ
 Murdoch Burnett	3W
-Murdoch Dickie	3EF
+Murdoch Dickie	3EFǕ
 Murdoch Dryden	3ES
-Murdoch McCormack	3EF
+Murdoch McCormack	3EFǙ
 Murdoch McKenzie	3EF
 Murdoch Mitchison	3cy
 Murdoch Stephens	3W
-Murdock	3EF
+Murdock	3EFǧ
 Murdock A. Campbell	3ĝ
-Murdock MacQuarrie	3ad
+Murdock MacQuarrie	3adǶ
 Murdo J. MacLeod	3ě
-Murdo Macfarlane	3W
+Murdo Macfarlane	3Wǵ
 Murdo MacKay	3EF
-Murdo MacLeod	3CEF
+Murdo MacLeod	3CEFǜ
 Murdo MacPherson	3m
 Murdo McDonald	3EF
 Murdo McDougall	3CEF
 Murdo Scribe	3WĴ
 Murdo Tait	3CEF
+Murdvee	3Ȅ
 Murel Aav	3a
+Muremäe	3Ȅ
+Murén	3Ȇ
 Müren Mutlu	3E
+Mürer	3ǿ
+Mureșanu	3Ȅ
+Mureșianu	3Ȅ
 Murethach	3W
+Marc Antoine Muret|Muretus	3WfmǼ
 Murewa Ayodele	3W
 Murfy's fLaw	36m
-Murhyen Kaster Mereck Bindoumou	3EF
+Murga	3Ȃ
+Murgaš	3Ȅ
+Murgatroyd	3ȁ
+Murger	3ȃ
+Murgu	3Ȅ
+Murgui	3Ȅ
+Murguía	3Ȃ
+Murguleț	3Ȅ
+Murhaf	3ȉ
+Murhyen Kaster Mereck Bindoumou	3EFǪ
 Muri	3m
+Murič	3Ȅ
 Muri Costa	3ĉĸ
-Muricy Ramalho	3Ģ
+Muricy Ramalho	3ĢǮ
 Muri Darida	3W
-Muridi Abanur	3EF
+Muridi Abanur	3EFǪ
+Muriel	3Ȍ
 Muriel Aked	3a
 Muriel Amy Jackson	3p
 Muriel Anderson	3mu
@@ -524,7 +571,7 @@ Muriel Angelus	3a
 Muriel A. Pemberton|Muriel Pemberton	3ep
 Muriel Balash	3ad
 Muriel Baptiste	3a
-Muriel Barbery	2W
+Muriel Barbery	2Wǵ
 Muriel Bats	3a
 Muriel Baumeister	3a
 Muriel Beadle	3W
@@ -550,7 +597,7 @@ Muriel Brunskill	3Om
 Muriel Brunswig	3W
 Muriel Bujalance	3E
 Muriel Carrick Moody	3s
-Muriel Casals i Couturier|Muriel Casals	3ě
+Muriel Casals i Couturier|Muriel Casals	3ěǽ
 Muriel Castanis	3s
 Muriel Catala	3a
 Muriel Cerf	3W
@@ -579,16 +626,16 @@ Muriel Dickson	3Om
 Muriel Dodd	3Eĭ
 Muriel Draper	3W
 Muriel Drazien	3W
-Muriel Dürr	3EFj
+Muriel Dürr	3EFjǣ
 Muriel Dutil	3a
 Muriel E. Platt	3cly
 Muriel E. Poston	3cly
-Muriel Evans	3a
+Muriel Evans	3aǷ
 Muriel Faille	3p
 Muriel Feelings	3WĴ
 Muriel Finley	3a
 Muriel Foster	3Om
-Muriel Frances Dana	3a
+Muriel Frances Dana	3aǷ
 Muriel Freeman	3E
 Muriel Furrer	3EĬ
 Muriel Gahan	3E
@@ -619,7 +666,7 @@ Muriel Horrell	3W
 Muriel Howorth	3Wc
 Muriel Hurtis|Muriel Hurtis-Houairi	2E
 Muriel Huster	3Wa
-Muriel Hutchison	3a
+Muriel Hutchison	3aǷ
 Muriel Iglesias	3E
 Muriel Irwin MacDonald	3W
 Muriel Jacobs	3a
@@ -633,8 +680,9 @@ Muriel Kingston	3a
 Muriel Kirkland	3a
 Muriel Kordowicz	3W
 Muriel Lamb	3r
-Muriel Landers	3am
+Muriel Landers	3amǷ
 Muriel Lazennec	3E
+Murielle Adrienne Orais	3Ǵ
 Murielle Ahouré	2Eī
 Murielle Compère-Demarcy	3W
 Murielle Hilaire	3a
@@ -649,11 +697,11 @@ Muriel Leroy	3Eī
 Murielle Scherre	3e
 Murielle Simo	3cly
 Murielle Szac	3WĴ
-Murielle Telio	3ad
+Murielle Telio	3adǷ
 Muriel Leung	3W
 Murielle van de Cappelle	3E
 Murielle Van Thournout	3Eī
-Muriel Lezak	3EFWj
+Muriel Lezak	3EFWjǬ
 Murielle Zeidler	3s
 Muriel Linsolas	3Eī
 Muriel Lip	3E
@@ -682,7 +730,7 @@ Muriel Niederle	3ě
 Muriel Noah Ahanda	3E
 Muriel O'Malley	3Oam
 Muriel Orlando	3EFĦ
-Muriel Ostriche	3a
+Muriel Ostriche	3aǷ
 Muriel Pavlow	3a
 Muriel Picton	3E
 Muriel Pletts	3E
@@ -692,14 +740,14 @@ Muriel Rahn	3am
 Muriel Resnik	3W
 Muriel Ridley	3a
 Muriel Robertson	3cly
-Muriel Robin	2ad
+Muriel Robin	2adǳ
 Muriel Rochat Rienth	3m
 Muriel Roland	3a
 Muriel Romanes	3a
 Muriel Roth	3a
 Muriel Roy Bolton	3W
 Muriel Ruiz de Larramendi	3E
-Muriel Rukeyser	2W
+Muriel Rukeyser	2Wǵ
 Muriel Salle	3ě
 Muriel Salmona	3Ĕ
 Muriel Samery	3E
@@ -712,7 +760,7 @@ Muriel Seltman	3Wclt
 Muriel Sharp	3EĬ
 Muriel Sibell Wolle	3p
 Muriel Smith	3Oam
-Muriel Spark	2W
+Muriel Spark	2Wǵ
 Muriel Spring	3a
 Muriel Starr	3a
 Muriel St. Clare Byrne	3Wě
@@ -721,7 +769,7 @@ Muriel Stott	3r
 Muriel Straithmore	3W
 Muriel Streeter	3p
 Muriel Stryker	3a
-Muriel Stuart	3Wn
+Muriel Stuart	3Wnǵ
 Muriel Teodori	3Wdf
 Muriel Thayer Painter	3c
 Muriel Thomasset	3cl
@@ -753,23 +801,24 @@ Murilo Antunes Alves	3Ĳ
 Murilo Araújo	3qw
 Murilo Badaró	3ĳ
 Murilo Becker	3K
-Murilo Bedusco dos Santos	3BE
+Murilo Bedusco dos Santos	3BEǟ
 Murilo Benício	2d
 Murilo Borges	3ĳ
 Murilo Bustamante	3AE
 Murilo Canto	3ĳ
 Murilo Ceará	3BE
-Murilo Cerqueira	3ġ
+Murilo Cerqueira	3ġǋǭ
 Murilo Cezar	3ı
 Murilo Costa	3BE
 Murilo Couto	3ı
 Murilo Damasceno Neto	3BE
+Murilo Ribeiro de Almeida|Murilo de Almeida	2ǟǮ
 Murilo de Carvalho	3cky
 Murilo Domingos	3ĳ
 Murilo Elbas	3ı
 Murilo Engelmann	3EF
 Murilo Felisberto	3Ĳ
-Murilo Ferreira	3BE
+Murilo Ferreira	3BEǤ
 Murilo Ferreira de Rezende	3ĳ
 Murilo França	3ĳ
 Murilo Galves	3AE
@@ -778,7 +827,7 @@ Murilo Gouvea	3AEĮ
 Murilo Grossi	3ı
 Murilo Henrique de Araunjo Santos	3BE
 Murilo Henrique Pereira Rocha	3BE
-Murilo Krieger|Murilo Ramos Krieger	3f
+Murilo Krieger|Murilo Ramos Krieger	3fǽ
 Murilo Leite	3Ĳĳ
 Murilo Lima	3m
 Murilo Maccari	3BE
@@ -797,27 +846,31 @@ Murilo Rubião	3Ĳĳ
 Murilo Salles	3d
 Murilo Sartori	3N
 Murilo Sá Toledo	3s
-Murilo Scarpari	3BE
+Murilo Scarpari	3BEǤ
 Murilo Souza	3BE
 Murilo Toscano	3AEV
 Murilo Zauith	3ĳ
 Muri & Mario	3m
+Murín	3Ȅ
 Murinus Cornelius Piepers	3cy
 Murio Suzuki	3W
+Muriqui|Luiz Guilherme da Conceição Silva	2ǌǮ
 Muris Andelija	3EK
 Muris Idrizović	3W
 Muris Kikić	3EF
 Muris Mešanović	3EF
 Mūrīs Shammās	3W
-Muritala Ali	3EF
-Murita Storey	3EFj
+Muritala Ali	3EFǪ
+Murita Storey	3EFjǬ
 Murithat Kesi	3EF
 Murivat Bekhnazarov	3p
 Murjanatu Musa	3EK
-Murk	3Wm
+Murk	3WmȄ
 Murkage Dave	3m
 Murkel Dellien	3ET
 Murk Jansen	3p
+Murko	3Ȅ
+Murkowski	3Ȅ
 Murk van Phelsum	3cyĔ
 Mur Lafferty	3W
 Murle Breer	3Eĭ
@@ -829,40 +882,85 @@ Murman Dumbadze	3ct
 Murman Ghvaladze	3cy
 Murman Jguburia	3W
 Murman Jinoria	3a
-Murman Lebanidze	3W
+Murman Lebanidze	3Wǵ
+Murmann	3ǿ
 Murman Papashvili	3ě
 Murmel Clausen	3a
 Murmur	3Ĕ
 The Murmurs	3m
+Murn	3Ȅ
+Murnan	3ȁ
+Murnane	3ȁ
+Mūrniece	3Ȅ
+Mūrnieks	3Ȅ
+Murnik	3Ȅ
+Murnu	3Ȅ
+Murod	3ȉ
 Murodali Aknazarov	3EF
-Murod Aliyev	3EF
+Murod Aliyev	3EFǬ
 Murodbek Bobojonov	3EF
-Murodbek Rahmatov	3EF
+Murodbek Rahmatov	3EFǬ
 Murod Chovush	3W
 Murod Hodjibayev	3E
 Murod Ismoilov	3EF
 Murodjon Akhmadaliev	3EU
-Murodjon Tuychibaev	3EF
+Murodjon Tuychibaev	3EFǬ
 Murodjon Yuldoshev	3E
 Murod Khanturaev	3EM
 Murod Kholmukhamedov	3EF
 Murod Salomov	3c
 Murod Sharifxo‘jayev	3ě
 Murod Xidir	3W
-Murodzhon Khalmatov	3EF
-Murod Zukhurov	3EFg
+Murodzhon Khalmatov	3EFǬ
+Murod Zukhurov	3EFgǬ
+Murofushi	3Ȁ
+Muroi	3Ȁ
 Muroki	3m
 Muro Kyūsō	3f
-Murolyim Ahmedov|Murolimzhon Akhmedov	3EF
-Murong Chui	3W
+Murolyim Ahmedov|Murolimzhon Akhmedov	3EFǬ
+Murolo	3Ǿ
+Murong Baiyao	3ǻ
+Murong Bao	3ǻ
+Murong Ce	3ǻ
+Murong Chao	3ǻ
+Murong Chong	3ǻ
+Murong Chui	3Wǻ
+Murong De	3ǻ
+Murong Ding	3ǻ
+Murong Han	3ǻ
+Murong Hao	3ǻ
+Murong Hong	3ǻ
+Murong Huang	3ǻ
+Murong Hui	3ǻ
+Murong Jun	3ǻ
+Murong Ke	3ǻ
+Murong Liang	3ǻ
+Murong Lin	3ǻ
+Murong Long	3ǻ
+Murong Nai	3ǻ
+Murong Nong	3ǻ
+Murong Ren	3ǻ
+Murong Shegui	3ǻ
+Murong Sheng	3ǻ
+Murong Tuyuhun	3ǻ
+Murong Wei	3ǻ
+Murong Xi	3ǻ
+Murong Xiang	3ǻ
 Murong Xuecun	3W
-Murō Saisei	3W
+Murong Yao	3ǻ
+Murong Ye	3ǻ
+Murong Yi	3ǻ
+Murong Yong	3ǻ
+Murong Zhong	3ǻ
+Murō Saisei	3Wǵ
+Murota	3Ȁ
 Tsuyoshi Muro|Murotsuyoshi	3a
+Muroya	3Ȁ
 Murph	3m
 Murphy	3EFĮ
 Murphy Afolabi	3a
 Murphy Agnew	3EFj
-Murphy Akanji	3EFg
+Murphy Akanji	3EFgǪ
 Murphy Bennett	1EF
 Murphy Burnatowski	3EK
 Murphy Cassone	3ET
@@ -872,12 +970,12 @@ Murphy Gengivas Sangrentas	3m
 Murphy Guyer	3Wad
 Murphy Holloway	3EK
 Murphy Jensen	1ETa
-Murphy Komunple Nagbe	3EF
+Murphy Komunple Nagbe	3EFǪ
 Murphy Lee	1Ram
-Murphy Mahoney	3EF
+Murphy Mahoney	3EFǥ
 Murphy O. Shewchuk	3W
 Murphy Reid	1E
-Murphy Sheaff	3EFj
+Murphy Sheaff	3EFjǬ
 Murphy's Kids	3ā
 Murphy's Law	3mċ
 Murphy Smith	1EĮ
@@ -887,9 +985,10 @@ Murphy Taramai	3E
 Murphy Tomlinson	3E
 Murphy Troy	3EV
 Murphy Walker	1E
-Murphy Wiredu	3EF
+Murphy Wiredu	3EFǬ
 Murple	3m
 Murra ibn Hammam	3W
+Murray	3ȇ
 Murray Adaskin	3hm
 Murray Aiken	3EF
 Murray Alexander Mathew	3c
@@ -905,13 +1004,15 @@ Murray A. Straus	3ě
 Murray Attaway	3mu
 Murray Avery	3E
 Murray A. Wiener	3Q
+Murray-Aynsley	3ȁ
 Murray Bail	3W
 Murray Baker	1E
 Murray Balagus	3E
 Murray Balfour	3E
 Murray Ball	3d
+Murray Banks	3ǳ
 Murray Bannerman	3E
-Murray Barnes	3EF
+Murray Barnes	3EFǬ
 Murray Baron	3E
 Murray Barr	3cyĔ
 Murray Bartlett	3a
@@ -921,7 +1022,7 @@ Murray Bennett	1E
 Murray Biggar	3Q
 Murray Bishoff	3W
 Murray Bisset	3E
-Murray Bookchin	2Wcfyě
+Murray Bookchin	2Wcfyěǽ
 Murray Boren	3m
 Murray Bornstein	3cy
 Murray Bowen	3Ĕ
@@ -1004,7 +1105,7 @@ Murray Gainger	3E
 Murray Garbutt	3E
 Murray Gardner	3E
 Murray Garretty	3EN
-Murray Gell-Mann	1c
+Murray Gell-Mann	1cǽ
 Murray Gershenz	3a
 Murray Gerstenhaber	3ct
 Murray Gillispie	3EĮ
@@ -1056,7 +1157,7 @@ Murray Johnstone	3E
 Murray Jones	1CEF
 Murray Jury Parsons	3cy
 Murray Kane	3mĀ
-Murray Kay	3EF
+Murray Kay	3EFǬ
 Murray Keating	3Eī
 Murray Kellner	3m
 Murray Kennett	3E
@@ -1070,13 +1171,13 @@ Murray Koster	3E
 Murray Krug	3E
 Murray Kucherawy	3c
 Murray Kuntz	3E
-Murray Lachlan Young	3W
+Murray Lachlan Young	3Wǵ
 Murray Last	3ě
 Murray Lawrence	1ES
 Murray Leaf	3cě
 Murray Lee Eiland	3W
 Murray Leibbrandt	3ě
-Murray Leinster	2Wc
+Murray Leinster	2Wcǽ
 Murray Lerner	3d
 Murray Levin	3ě
 Murray Lightburn	3m
@@ -1141,14 +1242,15 @@ Murray Raney	3c
 Murray Ranger	3E
 Murray Richards	3E
 Murray Riley	3ES
+Murray Roman	1ǳ
 Murray Rose	1Ea
 Murray Rosenblatt	3ct
 M. R. Henderson|Murray Ross Henderson	1cy
 Murray Roth	3d
-Murray Rothbard	1Wfě
+Murray Rothbard	1Wfěǽ
 Murray R. Spiegel	3ct
 Murray Sabrin	3ě
-Murray Salem	3a
+Murray Salem	3aǶ
 Murray Sanders	3cĔ
 Murray Sargent	3Ec
 Murray Satterfield	3EK
@@ -1224,34 +1326,42 @@ Murry S. King	3r
 Murry the Hump	3m
 Murry Wilson	3mĨ
 Murs	3RmĒ
+Muršak	3Ȅ
 Mursal Badirov	3Om
 Mursal Esten	3W
 Mursal Garayev	3Ĕě
+Muršec	3Ȅ
 Mursego	3m
 Mürsel Bakü	3ĝ
+Mursell	3ȁ
 Mürsel Sönmez	3W
 Murshid Aḥmad	3W
 Murshida Khatun	3E
 Murshid al-Zubaidi	3W
 Murshid Khater	3W
 Murshid Mutalimov	3E
+Muršič	3Ȅ
 Mürşid Ağa Bağ	3a
 Mursid Balaqardas	3W
+Mursilis I|Mursili I	2ǻ
+Mursilis II|Mursili II	2ǻ
+Mursilis III|Urhi-Tesub	2ǻ
 Mürsəl bəy Şahsuvarov	3c
 Mürşüd Ənnağıyev	3c
-Mursyid Effendi	3EF
+Mursyid Effendi	3EFǬ
 Murta	3m
 Murtada Alaskari	3W
 Murtada Farajallah	3W
 Murtaḍa Kazār	3W
 Murtada Quli Khan	3W
-Murtadha Al-Burayh	3EF
-Murtadha al-Shahrazuri	3W
+Murtadha Al-Burayh	3EFǬ
+Murtadha al-Shahrazuri	3Wǵ
 Murtadha Al Yassin	3W
 Murtadha Raad	3EU
 Murtadi bin al-'Afif	3W
 Murtagh	3E
 Murtagh McDermott	3W
+Murtaja	3ȉ
 Murtala Mohammed|Murtala Muhammed	2ĝ
 Murtas Kazhgaleyev	3EX
 Murtaza Ali Khan	3W
@@ -1262,6 +1372,7 @@ Murtaza Hassan	3a
 Murtaza Hussain	3E
 Murtaza Jafri	3ps
 Murtaza Kabir Murad	3m
+Murtazaliev	3Ȅ
 Murtazali Gadjiev	3cě
 Murtazali Muslimov	3E
 Murtaza Lodhgar	3E
@@ -1274,13 +1385,14 @@ Murtaza Syed	3ě
 Murtaza Trunkwala	3E
 Murtazayev Asan Murtazayevich	3c
 Murtaz Bakuria	3f
-Murtaz Daushvili	3EF
+Murtaz Daushvili	3EFǯ
 Murtazi Alakhverdov	3EF
-Murtaz Khurtsilava	2CEF
+Murtaz Khurtsilava	2CEFǭ
 Murtaz Nachkebia	3EF
 Murtaz Saneblidze	3EF
-Murtaz Shelia	3EF
+Murtaz Shelia	3EFǙ
 Murt Connor	3E
+Murten	3Ȅ
 Murteza Peza	3W
 Murteza Xajë Nura	3W
 Murthel Groenhart	3EU
@@ -1313,17 +1425,21 @@ Murugesan Baluswami	3cy
 Murugesan Mahendran	3E
 Murugesapillai Maheswaran	3ct
 Murukan Kattakada	3W
+Murumaa	3Ȅ
 Murumulla Sriram	3E
 Murun Altankhuyag	3EF
-Murushid Juuko	3EF
+Murushid Juuko	3EFǪ
 Mürüvvet Sim	3a
 Muru Walters	3Ws
 Mürvet Güzelsoy	3p
 Mürvet Yavuztürk	3EFj
 Murvin Abinash	3E
 Mürvət Kərimov	3c
-Murvyn Vye	3a
+Murvyn Vye	3aǶ
 Muryū Miyazaki	3W
+Murza	3Ȅ
 Murzabek Imanaliev	3ct
+Murzak	3Ȅ
 Murzakan Dadeshkeliani	3m
 Murzarella	3am
+Murzin	3Ȅ

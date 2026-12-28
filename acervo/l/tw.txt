@@ -9,10 +9,10 @@ Twaroga	3m
 Twaron	3M
 Twechar	3ceİ
 Rio Tweed|River Tweed|Tweed	1r
+HMS Tweed|Tweed	3N
 Tweed River|Tweed	3r
 Tweed Bridge|Tweed	3Bo
 Tweed Volcano|Tweed	3mv
-HMS Tweed|Tweed	3N
 Tweed	3cnĖ
 Tweedbank	3ceİ
 Tweede Exloërmond	3ceţ
@@ -31,7 +31,7 @@ Twelve Centennial Park Tower I	3AT
 Twelve Garrisons of Southern Hokkaido	3Bk
 Twelve O'clock Knob	3m
 Tweng	3ceĊ
-FC Twente|Twente	1Ot
+FC Twente|Twente	1Otǁ
 Twente Canal railway bridge|Twente Canal railway	3o
 Twents	3M
 FC Twenty 11|Twenty 11	3t
@@ -105,10 +105,10 @@ Twirl	3M
 Twisk	3ceţ
 Twislehope Burn	3r
 Twisp River|Twisp	3r
-River Twiss|Twiss	3r
 Mount Twiss|Twiss	3m
-Twist	3M
+River Twiss|Twiss	3r
 The Twist	3Bo
+Twist	3M
 Twiste	3r
 Twisted Lake|Twisted	3L
 Twisted Tea	3M

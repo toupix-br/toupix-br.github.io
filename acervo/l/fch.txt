@@ -1,3 +1,4 @@
+F.C. Haguenau 1900	3ǀ
 Football Club Haifa|F.C. Haifa	3t
 FC Háje Jižní Město|Háje Jižní Město	3Ot
 FC Hajvalia 2020|Hajvalia 2020	3t
@@ -7,9 +8,9 @@ FC Halychyna Drohobych|Halychyna Drohobych	3Ot
 FC Halychyna Lviv|Halychyna Lviv	3Ot
 FC Hämeenlinna|Hämeenlinna	3Ot
 FC Hammamet|Hammamet	3t
-FC Hanau 93|Hanau 93	3Ot
-Fußballclub Hansa Rostock|F.C. Hansa Rostock	1O
-FC Hansa Rostock|Hansa Rostock	3O
+FC Hanau 93|Hanau 93	3Otǀ
+FC Hansa Rostock|Hansa Rostock	3Oǀ
+Fußballclub Hansa Rostock|F.C. Hansa Rostock	1Oǀ
 FC Happy End Camenca|Happy End Camenca	3Ot
 FC Haray Zhovkva|Haray Zhovkva	3Ot
 FC Hard|Hard	3Ot
@@ -22,16 +23,17 @@ FC Hazovyk Komarno|Hazovyk Komarno	3Ot
 FC Hebar 1918|Hebar 1918	3Ot
 FC Hebros|Hebros	3Ot
 FC Hegelmann Litauen|FC Hegelmann|Hegelmann Litauen|Hegelmann	1O
-FC Heilbronn|Heilbronn	3Ot
+F.C. Hégenheim	3ǀ
+FC Heilbronn|Heilbronn	3Otǀ
 FC Helios Kharkiv|Helios Kharkiv	3Ot
 FC Helsingør|Helsingør	2Ot
-FC Hennef 05|Hennef 05	3Ot
+FC Hennef 05|Hennef 05	3Otǀ
 FC Hereti Lagodekhi|Hereti Lagodekhi	3t
 FC Herisau|Herisau	3Ot
 FC Hermannstadt|Hermannstadt	2Ot
 FC Herstal|Herstal	3Ot
-FC Hertha München|Hertha München	3Ot
-Football Club Hilversum|FC Hilversum|Hilversum	3Ot
+FC Hertha München|Hertha München	3Otǀ
+Football Club Hilversum|FC Hilversum|Hilversum	3Otǁ
 FC Hiré|Hiré	3t
 FC Hirnyk Khartsyzk|Hirnyk Khartsyzk	3t
 FC Hirnyk Kryvyi Rih|Hirnyk Kryvyi Rih	3t
@@ -54,4 +56,4 @@ FC Hoyvík|Hoyvík	3t
 FC Hradec Králové|Hradec Králové	2O
 FC Hulbuk|FC Hulbuk Vose|Hulbuk|Hulbuk Vose	3t
 F.C. Hunters	3t
-FC Hürth|Hürth	3Ot
+FC Hürth|Hürth	3Otǀ

@@ -5,7 +5,7 @@ Tvarditsa	3ceđ
 Tvarožná	3ceģ
 Tvashtar|Tvashtar Paterae	2mv
 FC TVD Slavičín|TVD Slavičín	3Ot
-TVEC Les Sables-d'Olonne	3Ot
+TVEC Les Sables-d'Olonne	3Otǀ
 Tved Church|Tved	3g
 Tvedestrand Church|Tvedestrand	3Bg
 Tvedestrand	3ceŤ
@@ -42,7 +42,7 @@ Tver State Technical University|Tver State Technical	3U
 Tvertsa	2r
 Tvetaggen Peaks	3m
 Tvetervann	3L
-TV Fürth 1860	3Ot
+TV Fürth 1860	3Otǀ
 Tvibergøyna	3i
 Tvibyrgje	3i
 Tvihøgda	3m
@@ -54,10 +54,12 @@ Tvindefossen	3BC
 TVING	2M
 Tvinnefossen	3C
 Tvistein Pillars	3m
-TV Jahn Hiesfeld	3Ot
+TV Jahn Delmenhorst	3ǀ
+TV Jahn Hiesfeld	3Otǀ
 't Vliegend Hert	3N
 TV Mast Niort-Maisonnay	3BT
 FC TVMK Tallinn|TVMK Tallinn	2t
+TV Oberfrohna	3ǀ
 TVOKids	3M
 TVonics	3M
 Tvora	3m

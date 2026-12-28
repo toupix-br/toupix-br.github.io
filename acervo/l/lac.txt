@@ -525,8 +525,8 @@ Lac Du Tast|Du Tast	3L
 Lac du Trèfle|du Trèfle	3L
 Lac du Val-Joly|du Val-Joly	3L
 Lago de Vernex|Lac du Vernex|Vernex|du Vernex	3L
-Lac du Verney|du Verney	3L
 Verney Lake|Lac du Verney|Verney|du Verney	3L
+Lac du Verney|du Verney	3L
 Lac du Vernois|du Vernois	3L
 Lago de Vieux Emosson|Lac du Vieux Émosson|Vieux Emosson|du Vieux Émosson	3L
 Laceby	3ceİ
@@ -555,8 +555,8 @@ Lac Enitakwak|Enitakwak	3L
 La Center	3cnƇƞƵ
 La Central	3cnŜ
 Estádio de La Cerámica|La Cerámica	2E
-Lacerda de Almeida River|Lacerda de Almeida	3R
 Ilha Lacerda de Almeida|Lacerda de Almeida	3I
+Lacerda de Almeida River|Lacerda de Almeida	3R
 Lac Eriko|Eriko	3L
 La Cerlangue	3ceĮ
 Lac Ernest|Ernest	3L
@@ -627,7 +627,7 @@ La Chapelle-Basse-Mer	3ceĮ
 La Chapelle-de-Guinchay	3ceĮ
 La Chapelle-de-la-Tour	3ceĮ
 La Chapelle-des-Fougeretz	3ceĮ
-FC La Chapelle-des-Marais|La Chapelle-des-Marais	3Ot
+FC La Chapelle-des-Marais|La Chapelle-des-Marais	3Otǀ
 La Chapelle-des-Marais	3ceĮ
 La Chapelle-du-Genêt	3ceĮ
 La Chapelle-du-Noyer	3ceĮ

@@ -3,7 +3,7 @@ Thomas Babou	3m
 Thomas Bach	1E
 Thomas Bache	3E
 Thomas Bacher	3E
-Thomas Bachlechner	3EF
+Thomas Bachlechner	3EFǤ
 Thomas Bachler	3E
 Thomas Bachmann	3Wm
 Thomas Backhouse Sandwith	3W
@@ -22,7 +22,7 @@ Thomas Bagge	3E
 Thomas Baggerman	3m
 Thomas Bagley	3EF
 Thomas Bailey	1EFWĪ
-Thomas Bailey Aldrich	2WĴ
+Thomas Bailey Aldrich	2WĴǵ
 Thomas Bailey Griffin	3p
 Thomas Bailey Marquis	3WĔě
 Thomas Baillairgé	3prs
@@ -119,7 +119,7 @@ Thomas Bartling	3a
 Thomas Bartolomaeus	3cy
 Thomas Barton	3W
 Thomas Barwick Lloyd Baker	3cy
-Thomas Basila	3EF
+Thomas Basila	3EFǢǪ
 Thomas Basin	3ě
 Thomas Baskerville	3cy
 Thomas Basnett	3c
@@ -144,9 +144,9 @@ Thomas Battam	3p
 Thomas Battenstein	3m
 Thomas Battersbee	3E
 Thomas Battersby	3E
-Thomas Battistella	3EF
+Thomas Battistella	3EFǤ
 Thomas Batts	3Q
-Thomas Batuello	3am
+Thomas Batuello	3amǶ
 Thomas Baty	3W
 Thomas Bauer	2EWcy
 Thomas Baulch	3E
@@ -192,7 +192,7 @@ Thomas Beckmann	3m
 Thomas Beckwith	3p
 Thomas Beddoes	3cĔ
 Thomas Bedford	3Wě
-Thomás Bedinelli	3ğ
+Thomás Bedinelli|Thomas Jaguaribe	3ğǝ
 Thomas Bedingfeld	3m
 Thomas Bedorf	3f
 Thomas Bedwell	3ct
@@ -200,8 +200,8 @@ Thomas Beeby|Thomas H. Beeby	3r
 Thomas Beecham	22cm
 Thomas Beeching	3E
 Thomas Beedome	3W
-Thomas Beekman	3EF
-Thomas Beelen	3EF
+Thomas Beekman	3EFǩ
+Thomas Beelen	3EFǩ
 Thomas Beer	3EWĬ
 Thomas Beerdsen	3EX
 Thomas Beetham	3ES
@@ -233,7 +233,7 @@ Thomas Benjamin	1W
 Thomas Benjamin Kennington	3p
 Thomas Bennet	3W
 Thomas Bennet-Clark	3cy
-Thomas Bennett	1EFm
+Thomas Bennett	1EFmǐ
 Thomas Penberthy Bennett|Thomas Bennett	3r
 Thomas Bennick Harding	3p
 Thomas Benson	3EĪ
@@ -242,7 +242,7 @@ Benny Shoaff|Thomas Benton Shoaff	3EP
 Thomas Benton Slate	3c
 Thomas Benwell	3W
 Thomas Beran	3c
-Thomas Berenbruch	3EF
+Thomas Berenbruch	3EFǤ
 Thomas Beretta	3EV
 Thomas Bergamelli	3E
 Thomas Berge	3m
@@ -262,16 +262,16 @@ Thomas Berly	3Wdm
 Thomas Bernard	1EVs
 Thomas Bernard Croat	3cy
 Thomas Bernardy	3am
-Thomas Bernhard	1W
+Thomas Bernhard	1Wǵ
 Thomas Berning	3hm
 Thomas Berntsen	3CEF
 Thomas Berry	3Wě
 Thomas Bersinger	3E
-Thomas Bertels	3CEF
+Thomas Bertels	3CEFǣ
 Thomas Bertelsen	3cm
-Thomas Berthold	2CEF
+Thomas Berthold	2CEFǓǝǣ
 Thomas Bertolini	3EĬ
-Thomas Bertram	3EF
+Thomas Bertram	3EFǣ
 Thomas Bertram Lonsdale Webster	3cě
 Thomas Bertrand	3ES
 Thomas Bertrand-Hudon	3EĪ
@@ -302,7 +302,7 @@ Thomas Biagi	3EP
 Thomas Bianchin	3E
 Thomas Bibby	3W
 Thomas Bibiris	3EF
-Thomas Bickel	2EF
+Thomas Bickel	2EFǯ
 Thomas Bickham	3m
 Thomas Biddulph Hutton	3p
 Thomas Bidegain	3ad
@@ -333,7 +333,7 @@ Thomas Binotto	3W
 Thomas Birch	3Wpě
 Thomas Birch Freeman	3cy
 Thomas Bird	3E
-Thomas Birk	3EFa
+Thomas Birk	3EFaǣ
 Thomas Birklein	3a
 Thomas Birkmeir	3a
 Thomas Birnböck	3s
@@ -355,7 +355,7 @@ Thomas Blachman	3mĀħ
 Thomas Black	1Wm
 Thomas Blackburn	3Wcy
 Thomas Blackburne	3Wa
-Thomas Blacklock	3W
+Thomas Blacklock	3Wǵ
 Thomas Blackshear	3p
 Thomas Blackwell	3Wě
 Thomas Blade	3E
@@ -381,7 +381,7 @@ Thomas Blayney	3m
 Thomas Bleiner	3EP
 Thomas Blenerhasset	3W
 Thomas Bley	3ct
-Thomas Bliemeister	3EF
+Thomas Bliemeister	3EFǣ
 Thomas Blinks	3p
 Thomas Blisniewski	3W
 Thomas Blix	3ps
@@ -390,9 +390,9 @@ Thomas Bloch	3m
 Thomas Block	3Eī
 Thomas Blom	3dr
 Thomas Blomenkamp	3mĨ
-Thomas Blomeyer	3EF
+Thomas Blomeyer	3EFǣ
 Thomas Hansen|Thomas Blom Hansen|Thomas E. A. Hansen	1EFNcmsuě
-Thomas Blondeau	3W
+Thomas Blondeau	3Wǵ
 Thomas Blondelle	3Om
 Thomas Bloom	3EF
 Thomas Blore	3Wě
@@ -407,9 +407,9 @@ Thomas Blundeville	3ct
 Thomas Blyth	3EF
 Thomas B. Mason	1a
 Thomas B. Morgenstern	3Wcy
-Thomas Boakye	3EF
+Thomas Boakye	3EFǪ
 Thomas Boatwright	3W
-Thomas Boberg	3W
+Thomas Boberg	3Wǵ
 Thomas Bock	3EFr
 Thomas Bockelmann	3a
 Thomas Boden	3CEF
@@ -433,7 +433,7 @@ Thomas Bolaers	3E
 Thomas Bolander	3ft
 Thomas Bo Larsen	2a
 Thomas Bolger	3E
-Thomas Bolis	3EF
+Thomas Bolis	3EFǤ
 Thomas Bölke	3E
 Thomas Boller	3cy
 Thomas Bolt	3W
@@ -446,7 +446,7 @@ Thomas Bond Sprague	3ct
 Thomas Bond Walker	3p
 Thomas Bone	3ES
 Thomas Bonham	3Ĕ
-Thomas Yayi Boni|Thomas Boni Yayi	1ě
+Thomas Yayi Boni|Thomas Boni Yayi	1ěǺǽ
 Thomas Bonnar	3r
 Thomas Bonnet	3EĬ
 Thomas Bonnin	3EĬ
@@ -462,8 +462,8 @@ Thomas Borgmann	3mĀ
 Thomas Borgmeier	3cy
 Thomas Bormolini	3E
 Thomas Born	3Ea
-Thomas Börner	3EFcy
-Thomas Bornhauser	3W
+Thomas Börner	3EFcyǣ
+Thomas Bornhauser	3Wǵ
 Thomas Bornot	3d
 Thomas Borody	3Ĕ
 Thomas Borsch	3cy
@@ -473,14 +473,14 @@ Thomas Børud	3m
 Thomas Borup	3s
 Thomas Bos	3E
 Thomas Bosc	3E
-Thomas Bosmel	3EFg
+Thomas Bosmel	3EFgǢ
 Thomas Boson	3W
 Thomas Bostock Whinney	3r
 Thomas Boswell Watson	3p
 Thomas Bosworth	3r
 Thomas Botfield	3c
 Thomas Bott	3p
-Thomas Böttche	3EF
+Thomas Böttche	3EFǣ
 Thomas Böttcher	3a
 Thomas Bøttern	3W
 Thomas Böttger	3mĨ
@@ -526,11 +526,11 @@ Thomas Boys	3W
 Thomas Braaten	3EF
 Thomas Brabazon Aylmer	3p
 Thomas Bracht	3mĀĨ
-Thomas Bracken	3W
+Thomas Bracken	3Wǵ
 Thomas Brackin	3E
 Thomas Bradbury	3E
 Thomas Braddell	3ě
-Tom Bradshaw|Thomas Bradshaw	2CEFmu
+Tom Bradshaw|Thomas Bradshaw	2CEFmuǐǮ
 Thomas Bradshaw	2Wp
 Thomas Bradwardine	2cft
 Thomas Brady	2EĔĝ
@@ -551,7 +551,7 @@ Thomas Brandt	2Wacmuy
 Thomas Branker	3ct
 Thomas Brannon	3E
 Thomas Brasbridge	3W
-Thomas Brasch	3Wadm
+Thomas Brasch	3Wadmǵ
 Thomas Brash	3c
 Thomas Brassey|Thomas Brassey, 1st Earl Brassey	3rě
 Thomas Brathwait	3W
@@ -561,9 +561,10 @@ Thomas Braumann	3cy
 Thomas Braun	3Wc
 Thomas Braungardt	3a
 Thomas Braut	3Wam
-Thomas Brdarić	2CEF
+Thomas Bray	3ǹ
+Thomas Brdarić	2CEFǣǮ
 Thomas B. Reagan	3W
-Thomas Brechler	3EF
+Thomas Brechler	3EFǣ
 Thomas Breckenridge	3CEF
 Thomas Bredahl	3m
 Thomas Bredsdorff	3W
@@ -578,7 +579,7 @@ Thomas Brennicke	3a
 Thomas Brentnall	3m
 Thomas Brereton	3W
 Thomas Brerewood	3W
-Thomas Breschke	3EF
+Thomas Breschke	3EFǣ
 Thomas Bretnor	3W
 Thomas Brett	3EW
 Thomas Breuer	3ct
@@ -615,9 +616,9 @@ Thomas Brock	3cs
 Thomas Brocklebank	3E
 Thomas Sangster|Thomas Brodie-Sangster	2amu
 Thomas Brodtbeck	3cy
-Thomas Broich	3EF
+Thomas Broich	3EFǣ
 Thomas Brok	3a
-Thomas Bröker	3EF
+Thomas Bröker	3EFǣ
 Thomas Bromhead	3am
 Thomas Bromley Blacklock	3p
 Thomas Brøndbo	3mĨ
@@ -632,7 +633,7 @@ Thomas Brosnahan	3E
 Thomas Brottman	3E
 Thomas Broughton	3W
 Thomas Broun	3cy
-Thomas Brown	1EFQWcfrĔĪ
+Thomas Brown	1EFQWcfrĔĪǵ
 Thomas Brown Clark	1p
 Thomas Browne	2WfĔ
 Thomas Browne Henry	3a
@@ -648,17 +649,17 @@ Thomas Brugis	3Ĕ
 Thomas Bruhn	3E
 Thomas Bruice	3cy
 Thomas Brunell	3W
-Thomas Brunner	2CEFQW
+Thomas Brunner	2CEFQWǣ
 Thomas Brunnschweiler	3W
 Thomas Brunnsteiner	3W
 Thomas Brunold	3E
 Thomas Bruno Ryves	3cy
-Thomas Bruns	2EFWmu
+Thomas Bruns	2EFWmuǩǯ
 Thomas Brushfield	3Ĕ
 Thomas Brussig	2W
 Thomas Bruun	3p
 Thomas Bruun Eriksen	3EĬ
-Thomas Bryan	1CEF
+Thomas Bryan	1CEFǖ
 Thomas Bryant	3EK
 Thomas Bryden	3E
 Thomas Brydson	3W
@@ -689,7 +690,7 @@ Thomas Bucknall Lloyd	3ES
 Thomas Buckner	3m
 Thomas Bué	3E
 Thomas Buergenthal	3W
-Thomas Buffel	2CEF
+Thomas Buffel	2CEFǯ
 Thomas Buford Meteyard	3p
 Thomas Bugge	3ct
 Thomas Bugnyar	3cy
@@ -697,7 +698,7 @@ Thomas Buhé	3muĀ
 Thomas Bühler	3p
 Thomas Bührer	3E
 Thomas Bührke	3Wc
-Thomas Buitink	3EF
+Thomas Buitink	3EFǩ
 Thomas Bulch	3m
 Thomas Bulfinch	3W
 Thomas Bullock	3m
@@ -719,14 +720,14 @@ Thomas Burgoyne	3Epr
 Thomas Burgoyne junior	3E
 Thomas Burgstaller	3EF
 Thomas Burhenne	3s
-Tom Burke|Thomas Burke	1CEFOWacmĪī
-Thomas Burke	2WaĔ
+Tom Burke|Thomas Burke	1CEFOWacmĪīǏ
+Thomas Burke	2WaĔǵ
 Thomas Bürkholz	3hm
 Thomas Burman	3s
-Thomas Burn	3EF
+Thomas Burn	3EFǥ
 Thomas Burnet	3Wf
 Thomas Burnett	3CEF
-Thomas Burnett Swann	3W
+Thomas Burnett Swann	3Wǵ
 Thomas Burns	3E
 Thomas Burr	3Qc
 Thomas Burras	3p

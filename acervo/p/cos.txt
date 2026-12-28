@@ -1,14 +1,24 @@
-Cos	3m
-C.O.S.A.	3m
+Cos	3mȂȃ
+C.O.S.A.	3mȄ
 Cosa Brava	3mĀ
+Cosac	3Ȅ
+Cosăceanu	3Ȅ
 Co'Sang	3m
 Cosa Nostra	3mċ
 Cosa Rosa	3m
+Cosașu	3Ȅ
+Coșbuc	3Ȅ
 Cosby	36m
 Cosby Green	3E
+Coscia	3Ǿ
+Cosconia Gallita	3ǻ
 Cosconius	3W
+Cosconius Gentianus	3ǻ
 Coscu	3m
 Cosculluela	3Rmč
+Cosens	3ȁ
+Cosentini	3Ǿ
+Cosetta	3Ȋ
 Cosetta Campana	3E
 Cosetta Greco	3a
 Cosette	3Wm
@@ -16,15 +26,18 @@ Cosette Basbous	3E
 Cosette Haddad	3a
 Cosette Kies	3W
 Cosette Lee	3a
-Cosette Morché	3EFgj
+Cosette Morché	3EFgjǬ
 Cosette Québatte	3EĬ
 Cosette Saint-Omer-Roy	3ET
 Cosey	3W
 Cosey Coleman	3EĪ
 Cosey Mueller	3m
+Cosgaya	3Ȃ
 Coshiva	3m
 Cosh Omar	3Wa
 Cö Shu Nie	3m
+Cosijn	3Ȇ
+Cosima	3Ȋ
 Cosima Bellersen Quirini	3W
 Cosima von Borsody|Cosima Borsody	3a
 Cosima Cabrera	3ad
@@ -42,6 +55,8 @@ Cosima Spender	3d
 Cosima Viola	3a
 Cosima von Bonin	3ps
 Cosima Wagner	2Wm
+Cosimina	3Ȋ
+Cosimo	3Ȋ
 Cosimo Alamanni	3f
 Cosimo Aldo Cannone	3E
 Cosimo Alemà	3d
@@ -53,10 +68,10 @@ Cosimo Balestra	3EV
 Cosimo Bambi	3c
 Cosimo Bani	3m
 Cosimo Baroncelli	3W
-Cosimo Bartoli	3Wct
+Cosimo Bartoli	3WctǼ
 Cosimo Baviera	3cy
 Cosimo Betti	3W
-Cosimo Bolognino	3EF
+Cosimo Bolognino	3EFǤ
 Cosimo Boscaglia	3f
 Cosimo Bottegari	3m
 Cosimo Burali-Forti	3mp
@@ -65,10 +80,10 @@ Cosimo Campioto	3ES
 Cosimo Canelles	3p
 Cosimo Casini	3m
 Cosimo Cavallaro	3s
-Cosimo Chiricò	3EF
+Cosimo Chiricò	3EFǤ
 Cosimo Cinieri	3Wa
 Cosimo Citiolo	3Wm
-Cosimo Commisso	3EF
+Cosimo Commisso	3EFǬ
 Cosimo Conti	3p
 Cosimo da Castelfranco	3p
 Cosimo Daddi	3p
@@ -83,22 +98,22 @@ Cosimo Duti	3p
 Cosimo Fancelli	3s
 Cosimo Fanzago	3rs
 Cosimo Ferro	3E
-Cosimo Figliomeni	3EF
+Cosimo Figliomeni	3EFǤ
 Cosimo Filane	3m
 Cosimo Fornaro	3W
-Cosimo Francioso	3EF
+Cosimo Francioso	3EFǤ
 Cosimo Fricelli	3a
 Cosimo Fusco	3a
 Cosimo Gaci	3W
 Cosimo Gallotta	3EV
 Cosimo Gamberucci	3p
 Cosimo Gheri	3p
-Cosimo Giorgeri Contri	3W
+Cosimo Giorgeri Contri	3Wǵ
 Cosimo Giotti	3W
 Cosimo Gomez	3d
-Cosimo La Penna	3EF
+Cosimo La Penna	3EFǤ
 Cosme Lotti|Cosimo Lotti	3pr
-Cosimo Malacari	3EFg
+Cosimo Malacari	3EFgǤ
 Cosimo Marcenò	3cy
 Cosimo Marco Mazzoni	3W
 Cosimo Marco Piscopo	3EV
@@ -108,17 +123,18 @@ Cosimo Matassa	3m
 Cosimo Messeri	3ad
 Cosimo Milone	3d
 Cosimo Morelli	3r
-Cosimo Muci	3EF
-Cosimo Nannini	3EF
-Cosimo Nocera	3CEF
+Cosimo Muci	3EFǗǤ
+Cosimo Nannini	3EFǤ
+Cosimo Nocera	3CEFǤ
 Cosimo Ortesta	3W
-Cosimo Patierno	3EF
+Cosimo Patierno	3EFǤ
 Cosimo Perrotta	3Wě
 Cosimo Pinto	3EU
 Cosimo Quarta	3f
 Cosimo Re	3p
+Cosimo Rosselli	2Ǽ
 Cosimo Rossi Melocchi	3pr
-Cosimo Sarli	3EF
+Cosimo Sarli	3EFǤ
 Cosimo Savastano	3W
 Cosimo Schena	3EFWf
 Cosimo Scialpi	3d
@@ -126,11 +142,13 @@ Cosimo Sgobba	3m
 Cosimo Stawiarski	3m
 Cosimo Terlizzi	3d
 Cosimo Trono	3W
+Cosimo Tura	2Ǽ
 Cosimo Turizio	3EP
 Cosimo Ulivelli	3p
 Cosimo Vincenzo Morleo	3W
 Cosimo Zappelli	3E
 Cosino Mariotti	3m
+Cosío	3Ȃ
 Cosiri Rodríguez	3EV
 Coskun|Salih Coşkun	3as
 Coşkun Birdal	3EF
@@ -148,23 +166,24 @@ Coşkun Sabah	3m
 Coşkun Şahinkaya	3EF
 Coşkun Sapmaz	3EF
 Coşkun Süer	3CEF
-Coşkun Taş	3CEF
+Coşkun Taş	3CEFǣǮ
 Coşkun Tez	3cy
 Coşkun Yanlı	3C
 Coşkun Yılmaz	3EF
 Coslett Herbert Waddell	3cy
-Cosma	3Dm
+Cosma	3DmȄ
 Cosma Brașoveanu	3a
 Cosma di Iacopo	3s
 Cosma Manera	3ĝ
 Cosma Marin Popescu	3ĝ
 Cosman Citroen	3r
-Cosmas	3Ĕ
+Cosmary Fasanelli	3Ǵ
+Cosmas	3Ĕǻ
 Cosmas Alder	3m
-Cosmas Banda	3EF
+Cosmas Banda	3EFǪ
 Cosmas Damian Asam	3pr
 Cosmas Desmond	3W
-Cosma Shiva Hagen	2a
+Cosma Shiva Hagen	2aǷ
 Cosmas Iapygius	3W
 Cosmas Indicopleustes	2QWc
 Cosmas Kiplimo Lagat	3Eī
@@ -180,35 +199,35 @@ Cosmas Silei	3E
 Cosmas Vestitor	3W
 Cosmas Zachos	3c
 Cosmati	3s
-Cosme	3EFWgĤ
+Cosme	3EFWgĤǦȋ
 Cosme Algarra y Hurtado	3p
 Cosme Álvarez	3W
-Cosme Anvene	3EF
+Cosme Anvene	3EFǪ
 Cosme Mariano Argerich|Cosme Argerich	3Ĕ
 Cosmea Spelleken	3a
 Cosme Barrutia Iturriagoitia	3EĬ
 Francisco Antonio Cosme Bueno|Cosme Bueno	3ctĔ
-Cosme Castro	3EF
+Cosme Castro	3EFǫǬ
 Cosme Cortázar	3a
 Cosme Covas Vidal	3p
 Cosme Damià Hortolà	3f
 Cosme Damian José de Benito	3hm
-Cosme Damião	3CEF
-Cosme da Silva Campos	3BEģ
+Cosme Damião	3CEFǞǧ
+Cosme da Silva Campos|Campos	3BEģǌ
 Cosme de Acuña	3p
 Cosme de Aldana	3W
 Cosme de Jerusalém	2Wė
-Cosme Delgado	3hm
+Cosme Delgado	3hmǼ
 Cosme dos Santos	3ı
 Cosme Dumonstier	3p
 Cosme Duñabeitia	3p
 Cosme Echeverría	3E
 Cosme Fernández Soler	3W
 Cosme Ferreira	3ĳ
-Cosme Gómez Tejada de los Reyes	3W
+Cosme Gómez Tejada de los Reyes	3Wǵ
 Cosme Jose Salles	3ĳ
 Cosmé Magalhães	3f
-Cosme Mavoungou	3EF
+Cosme Mavoungou	3EFǪ
 Cosmé McMoon	3mĨ
 Cosme Parpal y Marqués	3ě
 Cosme Pérez	3a
@@ -216,15 +235,16 @@ Cosme Prenafeta	3EV
 Cosme Proenza	3p
 Cosme Ribera i Miró	3hm
 Cosme Rivera	3EU
-Cosme Rodrigues Melo	3BE
+Cosme Rodrigues Melo	3BEǟ
 Cosme Saavedra	3EĬ
 Cosme San Martín	3p
 Cosmetica	3m
 Cosméticos	3m
-Cosme Vázquez	3EFĤ
+Cosme Vázquez	3EFĤǛǦ
 Cosme Vidal i Rosich	3W
 Cosme Vidal Llàser	3W
 Cosme Zaccanti	3EFĦ
+Cosmi	3Ȅ
 CosM.I.C	3m
 The Cosmic Carnival	3m
 Cosmic Crooner	3m
@@ -234,6 +254,7 @@ The Cosmic Jokers	3m
 Cosmic King	3c
 Cosmic Psychos	3mċ
 Cosmic Rough Riders	3m
+Cosmina	3Ȋ
 Cosmin Achim	3EF
 Cosmina Dușa	3EFj
 Cosmin Andron	3E
@@ -249,7 +270,7 @@ Cosmin Chetroiu	3E
 Cosmin Ciocoteală	3EF
 Cosmin Ciotloș	3W
 Cosmin Codin	3E
-Cosmin Contra	2CEF
+Cosmin Contra	2CEFǛǭ
 Cosmin Donciu	3E
 Cosmin Dumitrache	3Eī
 Cosmin Dur-Bozoancă	3EFg
@@ -318,15 +339,15 @@ Cosmo Innes	3ě
 Cosmo Jarvis	2amu
 Cosmo Klein	3mu
 Cosmo Manuche	3W
-Cosmo Monkhouse|William Cosmo Monkhouse	3W
+Cosmo Monkhouse|William Cosmo Monkhouse	3Wǵ
 Cosmonautix	3ċ
-Cosmo Pieterse	3Wa
+Cosmo Pieterse	3Waǵ
 Cosmo Pyke	3m
 Cosmos	2mĕ
 Cosmo Sallustio	3prs
 Cosmo Sardo	3a
-Cosmosco	3a
-Cosmos Dauda	3EF
+Cosmosco	3aǴ
+Cosmos Dauda	3EFǪ
 Cosmos Factory	3m
 Cosmo Sheldrake	3m
 Cosmos Hippie	3m
@@ -334,7 +355,7 @@ Cosmosis	3m
 Cosmos Lin	3am
 Cosmo's Midnight	3m
 Cosmos Mindeleff	3c
-Cosmo Soldier	3E
+Cosmo Soldier	3Eǰ
 Cosmosoul	3mĀ
 Cosmos People	3m
 Cosmos troupe	3m
@@ -343,25 +364,39 @@ Cosmo Vitelli	3Dm
 Cosmo Zaloom	3m
 Cosmus Bræstrup	3r
 Cosmus Flam	3W
+Cosoi	3Ȅ
+Coșovei	3Ȅ
+Cospedal	3Ȃ
 Cospla Koe	3Dm
 Cospy Franco	3p
 Coşqun Diniyev	3EF
 Coşqun Rəhimov	3a
 Coşqun Əzimov	3E
+Cosroe	3Ȋ
 Cosroe Dusi	3p
-Cosroviducte|Khosrovidukht	3ė
+Cosroes II da Armênia|Khosrov II of Armenia	3ǻ
+Cosroes-Izdegerdes|Khosrow-Yazdegerd	3ǻ
+Cosroviducte|Khosrovidukht	3ėǻ
 Coss	3m
 Cossami	3m
-Cossezen	3Wm
+Coße	3ǿȃ
+Cossezen	3Wmǵ
 Cossi Houegban	3EĬ
 Cóssimo Baltazar de Freitas	3ĳ
+Cossio	3Ȃ
+Cosso Cornélio Lêntulo|Cossus Cornelius Lentulus	3ǻ
 Cosson Chinepoh	3ad
-Cossu	3am
+Cossu	3amǳ
+Cossus Cornelius Lentulus|Cossus Cornelius Lentulus Gaetulicus	3ǻ
+Cossus Cornelius Lentulus Gaetulicus	3ǻ
+Cossutia	3ǻ
 Cossutius|Decimus Cossutius	3r
+Cossutta	3Ǿ
 Cossy Orjiakor	3m
 The Cost	3mċ
-Costa Andricopoulos	3EF
+Costa Andricopoulos	3EFǬ
 Costa Bernstein	3ps
+Costabile	3Ȋ
 Costa Botes	3d
 Costa Campos	3Om
 Costa Carei	3W
@@ -371,12 +406,13 @@ Costache Antoniu	3a
 Costache Bălănescu	3a
 Costache Caragiale	3Wa
 Costache Chertif	3Ĕ
-Costache Conachi	3W
+Costache Conachi	3Wǵ
 Costache Faca	3W
 Costache Florea	3hm
 Costache Ioanid	3Wm
 Costache Negri	3W
 Costache Olăreanu	3W
+Costăchescu	3Ȅ
 Costa Christo Kapothanasis	3EĮ
 Costa Cordalis	3Em
 Costa Coulentianos|Kostas Coulentianos	3rs
@@ -389,7 +425,8 @@ Costa Guli	3W
 Costah	3p
 Costa Iliadis	3EF
 Costake Teleman|Kostake Teleman	3ct
-Costa Khaiseb	3EF
+Costa Khaiseb	3EFǪ
+Costaki Economopoulos	3ǳ
 Costakis Koutsokoumnis	3EF
 Kostakis Pieridis|Costakis Pieridis	3EF
 Costa Kotselas	3m
@@ -397,26 +434,29 @@ Costa Lacosta	3m
 Costa Laurenz	3Eī
 Costa Lefkochir	3p
 Costa Lobo	3r
+Costamagna	3Ǿ
 Costa Mbisdikis	3EF
 Costa Miranda	1bp
 Costa Motta	3s
 Costa Natsis	3d
-Costa Nhamoinesu	3EF
+Costanda	3Ȅ
+Costa Nhamoinesu	3EFǪǭ
+Costante	3Ȋ
 Costante Adolfo Bossi	3m
-Costante Bernardini	3EFK
+Costante Bernardini	3EFKǤ
 Costante Berselli	3W
-Costante Bonazza	3EF
+Costante Bonazza	3EFǗǤ
 Costante Brambilla	3ES
 Costante Coter	3ps
 Costante Ferrari	3W
 Costante Girardengo	2EĬ
-Costante Longhi	3EF
+Costante Longhi	3EFǗǤ
 Costante Marabelli	3ě
 Costante Scalero	3ES
 Costante Scolari	3EK
-Costante Tivelli	3EF
+Costante Tivelli	3EFǤ
 Costantini de' Servi	3pr
-Costantino	3ė
+Costantino	3ėǾȊ
 Costantino Affer	3s
 Constantino Barbella|Costantino Barbella	3s
 Costantino Baroni	3Wě
@@ -426,10 +466,11 @@ Costantino Caetani	3ě
 Costantino Camoglio	3W
 Costantino Carrara	3mĨ
 Costantino Carrozza	3ad
-Costantino Castoldi	3EF
+Costantino Castoldi	3EFǤ
 Costantino Catena	3mĨ
 Costantino Cedini	3p
 Costantino Condoianni	3ps
+Costantino Corneu	3ǻ
 Costantino Corti	3s
 Costantino Costa	3EĬ
 Costantino Costantini	3r
@@ -437,7 +478,7 @@ Constantino Cúmano|Costantino Cumano	3Ĕ
 Costantino Cutolo	3EK
 Costantino Dall'Argine	3hm
 Costantino Dardi	3r
-Costantino De Andreis	3EF
+Costantino De Andreis	3EFǝǤ
 Costantino De Crescenzo	3mĨ
 Costantino Della Bruna	3cy
 Costantino della Gherardesca	3a
@@ -445,21 +486,21 @@ Costantino Dennerlein	3EN
 Costantino D'Orazio	3W
 Costantino Ecchia	3r
 Costantino Ego	3m
-Costantino Fava	3EF
-Costantino Favasuli	3EF
+Costantino Fava	3EFǝǤ
+Costantino Favasuli	3EFǤ
 Costantino Ferri	3hm
 Costantino Fiaschetti	3r
-Costantino Galbiati	3EF
+Costantino Galbiati	3EFǤ
 Costantino Galeazzo	3E
 Costantino Galli	3r
 Costantino Garofalo	3EV
 Costantino Gatta	3Ĕ
 Costantino Gorini	3cyĔ
 Costantino Grimaldi	3f
-Costantino Idini	3EF
+Costantino Idini	3EFǤ
 Costantino Magistri	3EP
 Costantino Mirenda	3EV
-Costantino Nicola	3EF
+Costantino Nicola	3EFǒ
 Costantino Nigra	3W
 Costantino Nivola	3ps
 Costantino Palumbo	3mĨ
@@ -473,7 +514,7 @@ Costantino Roberto	3m
 Costantino Rocca	3Eĭ
 Costantino Rosa	3p
 Costantino Ruggeri	3ps
-Costantino Sala	3EF
+Costantino Sala	3EFǗǤ
 Costantino Sereno	3p
 Costantino Sneider	3r
 Costantino Socin	3cy
@@ -482,21 +523,21 @@ Costantino Ughi	3E
 Costantino Vitagliano	3a
 Costantino Zelli	3p
 Costantin Sandu-Ville	3cy
-Costanza	3m
+Costanza	3mǾȁȂȃȊ
 Costanza Afan de Rivera Costaguti	3W
 Costanza Alessandra Ottavia Valdesturla	3m
 Costanza Alfieri di Sostegno	3W
 Costanza Andrade	3a
 Costanza Bocchi	3Wf
 Costanza Bonadonna	3cl
-Costanza Caracciolo	3ae
+Costanza Caracciolo	3aeǴ
 Costanza Casati	3W
 Costanza Cocconcelli	3EN
 Costanza Coen	3EK
-Costanza d'Avalos Piccolomini	3W
-Costanza da Varano	3W
-Costanza Di Camillo	3EFNj
-Costanza Esperti	3EFj
+Costanza d'Avalos Piccolomini	3WǵǼ
+Costanza da Varano	3WǼ
+Costanza Di Camillo	3EFNjǤ
+Costanza Esperti	3EFjǤ
 Costanza Falconieri	3W
 Costanza Faranda	3cly
 Costanza Ferro	3EN
@@ -505,36 +546,37 @@ Costanza Francini	3p
 Costanza Ghilini	3p
 Costanza Manfredini	3EV
 Costanza Miriano	3W
-Costanza Monti	3W
+Costanza Monti	3Wǵ
 Costanza Moscheni	3W
 Costanza Quatriglio	3d
-Costanza Razzolini	3EFj
+Costanza Razzolini	3EFjǤ
 Costanza Rizzacasa d'Orsogna	3W
 Costanza Rovelli	3m
 Costanza Verona	3EK
 Costanza Vigorelli	3E
 Costanza Zanoletti	3Eī
+Costanzo	3ǾȊ
 Costanzo Angelini	3Wp
 Costanzo Antegnati	3m
-Costanzo Balleri	3CEF
-Costanzo Barcella	3EF
+Costanzo Balleri	3CEFǗǤ
+Costanzo Barcella	3EFǤ
 Costanzo Benedetto Bonvicino	3c
 Costanzo Cagnolo	3c
-Costanzo Celestini	3CEF
+Costanzo Celestini	3CEFǝǤ
 Costanzo Costantini	3W
-Costanzo da Ferrara	3ps
-Costanzo da Sarnano|Costanzo Torri	3f
+Costanzo da Ferrara	3psǼ
+Costanzo da Sarnano|Costanzo Torri	3fǼ
 Costanzo de Peris	3p
 Costanzo di Niardo	3ė
 Costanzo Felici	3cĔ
 Costanzo Ferrari	3W
-Costanzo Festa	3m
+Costanzo Festa	3mǼ
 Costanzo Gazzera	3c
 Costanzo Guido	3s
 Costanzo Michela	3r
 Costanzo Mongini	3E
 Costanzo Picco	3Eĝ
-Costanzo Porta	3m
+Costanzo Porta	3mǼ
 Costanzo Preve	3Wf
 Costanzo Rinaudo	3ě
 Costanzo Varolio	3Ĕ
@@ -570,7 +612,7 @@ Costas Pampou	3CEF
 Costas Papaioannou	3W
 Costas Petsas	3EF
 Costas Picadas	3p
-Kostas Simitis|Costas Simitis	2ě
+Kostas Simitis|Costas Simitis	2ěǺǽ
 Costas Soleas	3EF
 Costas Sotiriou	3W
 Costas Soukoulis|Kostas Soukoulis	3c
@@ -584,7 +626,9 @@ Costas Varotsos|Konstantinos Varotsos	3c
 Costas Vathis	3EK
 Costa Titch	3m
 Costa Toparis	3EP
-Costeado	3CEF
+Coste	3ȃ
+Costeado	3CEFǧ
+Costeanu	3Ȅ
 Coste Apetrea	33mĀ
 Costee	3m
 Costel Bădan	3EFg
@@ -611,7 +655,7 @@ Costel Mutescu	3ES
 Costel Nitescu	3mĀ
 Costel Orac	3CEF
 Costel Pană	3CEF
-Costel Pantilimon	2EFg
+Costel Pantilimon	2EFgǙ
 Costel Petrariu	3E
 Costel Rădulescu|Constantin Rădulescu	3CEFg
 Costel Solomon	3EF
@@ -620,7 +664,9 @@ Costel Vasilescu	3hm
 Costel Zaharia	3m
 Costenaro|Gabriel Costenaro	3ĳ
 Costen Shockley	3EĮ
+Coster	3ǿȆ
 Coster Balakasi	3s
+Costescu	3Ȅ
 C. O. Stevens	3Wcl
 Costi	3m
 Costică Bălan	3Eī
@@ -637,11 +683,14 @@ Costică Silion	3ĝ
 Costicǎ Ștefǎnescu	2CEF
 Costică Toma	3EFg
 Ike Borsavage|Costic Borsavage	3EK
+Costigliolo	3Ǿ
 Costi Gurgu	3W
 Costi Hinn	3W
 Costi Ioniță	3mčķ
 Costik Iwey	3m
+Costilla	3Ȃ
 Costillares	3E
+Costin	3ȁ
 Costin Adam	3m
 Costin Amzar	3EF
 Costin Grigore Borc|Costin Borc	3ě
@@ -652,9 +701,10 @@ Costin Ciucureanu	3EF
 Costin Curelea	3CEF
 Costinel Gugu	3EF
 Costinel Tofan	3EF
+Costinescu	3Ȅ
 Costin Gheorghe	3EF
-Costinha	2CEFaı
-Costin Lazăr	3CEF
+Costinha	2CEFaıǛǯ
+Costin Lazăr	3CEFǯ
 Costin Maleș	3EF
 Costin Mărculescu	3a
 Costin Miereanu	3m
@@ -667,10 +717,11 @@ Costi Sandu	3mķ
 Costis Bastias	3W
 Costis Davaras	3c
 Costi Snellman	3m
+Costóbaro|Costobarus	3ǻ
 Co Stompé	3E
-Co Stout	3EF
+Co Stout	3EFǩ
 Co Streiff	3mĀ
-Costuras	3EF
+Costuras	3EFǞǧ
 Costury Leontiy Costura	3p
 Cosu	3į
 Cosy Pièro	3ps

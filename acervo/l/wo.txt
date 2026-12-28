@@ -307,8 +307,8 @@ Wolphaartsdijk	3ceţ
 Wölpinghausen	3ceĤ
 Wolsberge	3m
 Wolsdorf	3ceĤ
-Wolseley River|Wolseley	3r
 Mount Wolseley|Wolseley	3m
+Wolseley River|Wolseley	3r
 Lake Wolsey|Wolsey	3L
 HMS Wolsey|Wolsey	3N
 Wolsingham	3ceİ
@@ -414,20 +414,20 @@ Wonsees	3ceĤ
 Wonthaggi	3cċ
 Mount Wonvara|Wonvara	3m
 Woocoo National Park|Woocoo	3BP
+USS Wood|Wood	3N
 Mount Wood|Wood	2m
-Wood Lake|Wood	2LcnƇƓƴ
 Monte wood|wood	3m
+Wood Lake|Wood	2LcnƇƓƴ
 Wood Island|Wood	3i
 Wood River|Wood	2cnrƇƛƧ
 Lake Wood|Wood	1LƇƛƫưƱ
-USS Wood|Wood	3N
 Woodacre	3cnƇƓ
 Woodall Mountain|Woodall	3m
 Woodall Peak|Woodall	3m
 Wood Art Museum, Câmpulung Moldovenesc	3u
 Woodberry Nunataks	3m
-Woodbine	2McnƇƗƙƨ
 USCGC Woodbine|Woodbine	3N
+Woodbine	2McnƇƗƙƨ
 Woodborough	3ceİ
 Woodbourne	3cnƇƯ
 Woodbranch	3cnƇƲ
@@ -439,8 +439,8 @@ Parque Nacional Wood Buffalo|Wood Buffalo National Park|Wood Buffalo	1BP
 Woodburn Bridge|Woodburn	3o
 Woodburn	2cnƇƜƴ
 Woodburn Plantation	3Bu
-Woodbury University|Woodbury	3U
 USS Woodbury|Woodbury	3N
+Woodbury University|Woodbury	3U
 Woodbury	2cenİƇƕƨƫƱ
 Woodbury Center	3cnƇƕ
 Woodbury Heights	3cnƇƨ
@@ -450,8 +450,8 @@ Woodchurch	3ceİ
 Woodcliff Lake	3cnƇƨ
 HMS Woodcock|Woodcock	3N
 Woodcote	3ceİ
-Wood County Museum|Wood County	3u
 USS Wood County|Wood County	3N
+Wood County Museum|Wood County	3u
 Woodcreek	3cnƇƲ
 Woodcrest	3cnƇƓ
 Woodcroft Castle|Woodcroft	3Bk
@@ -804,9 +804,9 @@ Woodroad Viaduct	3Bo
 Mount Woodroffe|Woodroffe	3m
 Woodroffe River|Woodroffe	3r
 Woodrow	3cnƇ
-Woodrow Wilson Bridge|Woodrow Wilson	3Bo
-Mount Woodrow Wilson|Woodrow Wilson	3m
 USS Woodrow Wilson|Woodrow Wilson	3N
+Mount Woodrow Wilson|Woodrow Wilson	3m
+Woodrow Wilson Bridge|Woodrow Wilson	3Bo
 HMS Woodruff|Woodruff	3N
 Woodruff	3cnƇư
 USCGC Woodrush|Woodrush	3N
@@ -823,8 +823,8 @@ Woodsford Castle|Woodsford	3Bk
 Woods Hole	3N
 Woodside	2cnċƇƓƫƯ
 Woodside East	3cnƇ
-Woodson Mountain|Woodson	3m
 USS Woodson|Woodson	3N
+Woodson Mountain|Woodson	3m
 Woodson Terrace	3cnƇƤ
 Woodstock Castle|Woodstock	3k
 Woodstock	1cenĖİƇƐƫƴ
@@ -917,10 +917,10 @@ Worbis	3ceĤ
 Wörbke	3r
 Worbla	3M
 Worble River|Worble	3r
+USS Worcester|Worcester	3N
 Catedral de Worcester|Worcester Cathedral|Worcester	2Bg
 Worcester Castle|Worcester	3Bk
 HMS Worcester|Worcester	2N
-USS Worcester|Worcester	3N
 Worcester	2fƫ
 Museu de Arte de Worcester|Worcester Art Museum|Arte de Worcester|Worcester Art	3Bu
 Worcester City F.C.|Worcester City	2Otā
@@ -968,8 +968,8 @@ Worksop Town F.C.|Worksop Town	3Otā
 Workum	3ceţ
 Worlaby	3ceİ
 Worland	3cnƇ
-World Museum|World	3Bu
 MS The World|The World	3N
+World Museum|World	3Bu
 World FC|World	3t
 World Capital Tower	3ABT
 Worldchampion Jet	3N
@@ -1023,7 +1023,7 @@ World War I Cemetery nr 105 in Biecz	3g
 Anheuser-Busch Center|World Wide Technology Soccer Park	3E
 Wörlitz	3ceĤ
 Wormatia-Stadion	3E
-Wormatia Worms	2Ot
+Wormatia Worms	2Otǀ
 Wormegay Castle|Wormegay	3Bk
 Wormeldange	3ce
 Wormhout	3ceĮ

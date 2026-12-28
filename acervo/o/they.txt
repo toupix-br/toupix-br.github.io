@@ -1,4 +1,4 @@
-They	1fgjltăĄĚĜğ
+They	1fgjltăĄĚĜğƊ
 The Yacht Isabel Arrived This Afternoon	3f
 Omaret yakobean|The Yacoubian Building	3fă
 The Yacoubian Building	3Sr
@@ -16,11 +16,11 @@ The Yale Review	3J
 They all came out to Montreux	3Sr
 They All Come Out	3f
 They All Fall	3f
-They All Kissed the Bride	3fĎ
+They All Kissed the Bride	3fĎƇ
 They All Laughed	2fĀĎ
 They All Play Ragtime	3Sr
 They Always Return at Dawn	3fđ
-They Always Run	3gjĜ
+They Always Run	3gjĜƉƊƌ
 The Yangon Times	3J
 The Yang's Saga	3Sr
 The Yank	3fĄĎ
@@ -40,7 +40,7 @@ The Yaqui's Revenge	3f
 The Yard|Avlu	3Sr
 The Yards	2făđ
 They Are Among Us	3ft
-They Are Billions	3gjĜ
+They Are Billions	3gjĜƊ
 They Are Flying	3Sr
 They Are Not Oranges, They Are Horses	3Ċ
 They Are Still Being Shaken This Morning	3M
@@ -53,12 +53,12 @@ The Yarns of Billy Borker	3Sr
 The Yashmak	3u
 They Asked for It	3f
 They Attack Unaware	3q
-The Yawhg	3gj
+The Yawhg	3gjƊƌ
 The Yazoo Queen	3ę
 They Bite	3fsā
-They Bleed Pixels	3gj
+They Bleed Pixels	3gjƉƊƌ
 They Boneyard Collection	3ă
-They Both Die at the End	3l
+They Both Die at the End	3lƍ
 They Bought a Boat	3f
 They Burn the Thistles	3l
 They Called Her Mumu	3fĄ
@@ -98,10 +98,10 @@ They Came on Viking Ships	3l
 They Came to a City	2flď
 Encontro em Bagdade|They Came to Baghdad	2lě
 They Came to Blow Up America	3fČ
-They Came to Cordura	2fČč
+They Came to Cordura	2fČčƇ
 They Came Together	3fĄ
 They Came to Rob Hong Kong	3fĀ
-They Came to Rob Las Vegas	3fĂ
+They Came to Rob Las Vegas	3fĂƇ
 They Carry Death	3f
 They Caught the Ferry	3ft
 They Chose Freedom	3f
@@ -114,12 +114,15 @@ They Dare to Speak Out	3l
 They Deserve and Apology	3ĄČ
 Inesperado|They Did Not Expect Him	2q
 They Didn't Know	3fĊ
-They Died with Their Boots On	2fČč
+They Died with Their Boots On	2fČčƇ
 They Divided the Sky	3l
 Jogo de Espelhos|They Do It with Mirrors	2lě
+They Don't Care About Us	2Ɓ
+They Don't Know	3ŬƁ
+They Don't Love You No More	3Ɓ
 Eles não Usam Black-tie|They Don't Wear Black Tie	2flĀ
 They'd Rather Be Right	3lĚ
-They Drive by Night	2fď
+They Drive by Night	2fďƇ
 The Year 01	3fĂĊď
 The Year 1914	3fČ
 O Ano 3000: sonho|The Year 3,000	3l
@@ -129,7 +132,7 @@ The Year Before the War	3fđ
 The Year Dolly Parton Was My Mom	3fĄ
 O Ano em Que a Terra Mudou|The Year Earth Changed	3f
 The Year I Lost My Mind	3fĄđ
-The Yearling	2Sadflď
+The Yearling	2SadflďƇƍ
 O Ano em que Meus Pais Saíram de Férias|The Year My Parents Went on Vacation	3f
 The Year My Voice Broke	3fĀ
 The Year of Cat	3f
@@ -150,6 +153,7 @@ The Year of The Dragon	3fĀ
 The Year of the Everlasting Storm	3f
 The Year of the Flood	2flă
 The Year of the French	3Sr
+The Year of the Hangman	3ƍ
 The Year of the Hare|Jäniksen vuosi	2flĂĊ
 The Year of the Horse	3ā
 O Ano do Grande Prêmio|The Year of the Jackpot	3lĚ
@@ -169,8 +173,8 @@ The Year of the Tiger: Jfk 1962	3ĄČ
 The Year of the Wildebeest	3Ă
 The Year of the Wolf	3fă
 The Year of the Yao	3fă
-Os anos|The Years	3l
 The Years|Aastad	3lĂ
+Os anos|The Years	3l
 The Years Away From Home	3Sr
 The Year's Best Fantasy Stories	3ę
 The Year's Best Fantasy Stories: 10	3ę
@@ -188,7 +192,7 @@ The Year's Best Fantasy Stories: 8	3ę
 The Year's Best Fantasy Stories: 9	3ę
 The Year's Best S-F 11th Annual Edition	3Ě
 The Years Between	3f
-As the Years Go By	3Sr
+As the Years Go By	3Srƃ
 The Years, Months, Days	3l
 The Years of Constitution	3Sr
 The Years of Decision	3fĀ
@@ -254,8 +258,8 @@ The Yellow Menace	3fċ
 The Yellow Mercedes	3fāĊď
 The Yellow Mountain	3fč
 The Yellow Note	3ě
-The Yellow Passport	3f
-The Yellow Pawn	3f
+The Yellow Passport	3fƇ
+The Yellow Pawn	3fƇ
 The Yellow Prince	3l
 The Yellow Rolls-Royce	2fĊ
 The Yellow Rose	2SflrĀă
@@ -271,7 +275,7 @@ The Yellow Stain	3f
 The Yellow Status	3Scr
 The Yellow Streak	3f
 The Yellow Teddy Bears	3f
-The Yellow Ticket	2fl
+The Yellow Ticket	2flƇ
 The Yellow Tie	3f
 The Yellow Tomahawk	3fč
 The Yellow Typhoon	3f
@@ -299,7 +303,7 @@ They Fly at Çiron	3lęĚ
 They Follow	3f
 Oni srazhalis' za Rodinu|They Fought for Their Country	2fĂČď
 They Fought for their Country	3l
-They Gave Him a Gun	3f
+They Gave Him a Gun	3fƇ
 They Go Boom	3f
 They Go On	3Sr
 They Got Me Covered	3fĊ
@@ -324,12 +328,12 @@ Mataram Irmã Dorothy|They Killed Sister Dorothy	3fă
 They Kiss Again	3Sr
 They Knew Mr. Knight	2flď
 They Knew Too Much About Flying Saucers	3l
-They Knew What They Wanted	3fď
+They Knew What They Wanted	3fďƇ
 They Know Not What They Do	3l
 They Learned About Women	3f
 They Like 'Em Rough	3fĊ
 Eles Vivem|They Live	2sċđ
-They Live by Night	2făď
+They Live by Night	2făďƇ
 They Live in Fear	3f
 They Live in the Grey	3f
 Eles Voltam|They'll Come Back	3fĄ
@@ -337,7 +341,7 @@ They'll Love Me When I'm Dead	3fĄ
 They Looked Alike	3f
 They Look Like People	3ftĄ
 They Made Her a Spy	3f
-They Made Me a Criminal	3f
+They Made Me a Criminal	3fƇ
 They Made Me a Fugitive	3f
 They Made Me a Killer	3f
 As They Made Us	3f
@@ -345,7 +349,7 @@ They May Not Marry	3f
 They Meet Again	3f
 They Met in Argentina	3fĎ
 They Met in a Taxi	3fĊ
-They Met in Bombay	3f
+They Met in Bombay	3fƇ
 They Met in Guayaquil	3f
 They Met in Moscow	3fĊ
 They Met in the Dark	3f
@@ -365,6 +369,7 @@ The Yogurt Shop Murders	3Sr
 The Yokai King	3Sr
 The Yoke's on Me	3fĊ
 The Yolk's on You	3f
+They Only Come Out at Night	3Ž
 Eles Só Matam Seus Senhores|They Only Kill Their Masters	3fĂ
 The York Realist	3l
 The Yorkshire Post	3J
@@ -396,7 +401,7 @@ The Young Casanova	3f
 The Young Challengers	3Sd
 The Young Companion	3J
 The Young Count	3fĊ
-The Young Diana	3fl
+The Young Diana	3flƇ
 The Young Doctors	3Sfr
 Os Jovens não Choram|The Young Don't Cry	3f
 The Young Dragons	3fĂ
@@ -405,7 +410,7 @@ The Young Eagles|Noored kotkad	3fČ
 The Young Elites	3lę
 The Younger Brother	3f
 The Younger Brothers	3fč
-The Younger Generation	3f
+The Younger Generation	3fƇ
 The Younger Gods	3ę
 The Youngers	3Srĕ
 The Youngest Profession	3f
@@ -417,16 +422,17 @@ The Young Girl	3fĂ
 The Young Girl and the Monsoon	3fā
 Les Demoiselles de Rochefort|The Young Girls of Rochefort	2fuă
 The Young Girls Turn 25|Les demoiselles ont eu 25 ans	3fā
+The Young Go First	3ƃ
 The Young Graduates	3fĂ
-The Young Guard	2fČ
 A Jovem Guarda|The Young Guard	3l
+The Young Guard	2fČ
 The Young Guns	3fč
 The Young Hegel	3l
 The Young Heroes	3ā
 Os Jovens Heróis de Shaolin|The Young Heroes of Shaolin	3Sr
 The Young Icons	3SrĔ
-The Young Indiana Jones Chronicles	2gjġ
-The Young in Heart	3fĊ
+The Young Indiana Jones Chronicles	2gjġƉ
+The Young in Heart	3fĊƇ
 The Young Kabbarli	3o
 O Jovem Karl Marx|The Young Karl Marx	2fĄ
 The Young Kieslowski	3fĄĎ
@@ -437,7 +443,7 @@ The Young Land	3fč
 The Young Lautaro	3q
 The Young Lawyers	3Sr
 The Young Lieutenant	3fă
-The Young Lions	2flČ
+The Young Lions	2flČƇ
 The Young Lord	3f
 The Young Lovers	2f
 The Young Magician|Cudowne dziecko	2MfĀĊ
@@ -464,18 +470,18 @@ The Young One	3f
 The Young Ones	2SfgjlrāĂ
 The Young Painter	3f
 The Young People	3ft
-The Young Philadelphians	2f
+The Young Philadelphians	2fƇ
 The Young Pioneers	3Sr
 The Young Poisoner's Handbook	3fā
 The Young Racers	3f
-The Young Rajah	2f
+The Young Rajah	2fƇ
 The Young Rebel	3Ă
 The Young Rebels	3Sfr
 The Young Riders	3Sr
 The Young Runaways	3fĂ
 The Young Sabot Maker	3q
 The Young Sailor II	3q
-The Young Savages	3f
+The Young Savages	3fƇ
 The Young Scholar	3l
 The Young Schoolmistress	3q
 The Young Seducers 1: Centerfold Spread	3fĂ
@@ -483,7 +489,7 @@ The Young Shepherdess	3q
 The Young Sinner	3f
 The Young Slave	3l
 The Young Soldier	3Č
-The Young Stranger	3f
+The Young Stranger	3fƇ
 The Young Swingers	3fĊ
 The Young Teacher	3fĂ
 The Young Tigers of Hong Kong	3fċ
@@ -503,7 +509,7 @@ The Young Wife	3Sfr
 The Young Will Live	3f
 The Young Witness	3J
 The Young Women of Izu	3f
-The You Testament	3gj
+The You Testament	3gjƊƌ
 The Youth	2ĂĄď
 The Youth Elixir	3fĂ
 The Youth Killer	3fĂ
@@ -523,6 +529,7 @@ They're Always Caught	3f
 They're a Weird Mob	3fĊď
 They're Made Out of Meat	3lĚ
 They Remain	3fĄđ
+They Remind Me Too Much of You	3ů
 They're Off	3f
 Esta é a nossa canção|They're Playing Our Song	3u
 They're Playing with Fire	3ftĀ
@@ -531,12 +538,13 @@ They're Trying to Kill Us	3f
 They're Watching	3fĄ
 They're Watching Us	3ftă
 They Rode West	3fč
+They Say	3Ž
 They Say I'm a Communist	3fĊ
 They Say Nothing Stays the Same	3fĄ
 They Shall Have Music	3fĊ
 They Shall Not Grow Old	2fĄČ
 They Shall Pay	3f
-They Shoot Horses, Don't They?	2đ
+They Shoot Horses, Don't They?	2đƇ
 Dispararon al pianista|They Shot the Piano Player	3f
 They Shot the Sun	3Ā
 They Staked Their Lives	3f
@@ -549,7 +557,7 @@ They/Them	3f
 They Think It's All Over	3Sr
 They Thirst	3l
 The Ythri	3jk
-The Yukon Trail	3gj
+The Yukon Trail	3gjƊ
 The Yuppie Fantasia	3fĀĊ
 The Yuppie Fantasia 3	3fĄ
 The Yuzuki Family's Four Sons	3M
@@ -561,9 +569,10 @@ They Wait	3ftă
 They Walk	3Ą
 Caminhavam como homens|They Walked Like Men	3lĚ
 They Wanted to Marry	3f
+They Want EFX	3Ɓ
 They Went That-A-Way & That-A-Way	3fĀĂĊ
 They Were Actors	3fĀČ
-They Were Expendable	2fċČ
+They Were Expendable	2fċČƇ
 They Were Not Divided	3fČ
 They Were Not Silent	3fā
 They Were Sisters	2flď
@@ -576,6 +585,6 @@ They Who Dare	2SfrČ
 They Will All Die in Space	3ftĄ
 They Will Be Dust	3f
 They Will Kill You	2ft
-They Won't Believe Me	3f
-They Won't Forget	3f
+They Won't Believe Me	3fƇ
+They Won't Forget	3fƇ
 They Would Elope	3f

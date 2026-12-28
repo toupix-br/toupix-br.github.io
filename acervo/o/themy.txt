@@ -7,7 +7,7 @@ The Mysteries of Harris Burdick	3lę
 Os Mistérios de Laura|The Mysteries of Laura	3Sr
 The mysteries of London	3l
 The Mysteries of Love	3Sr
-The Mysteries of Myra	3f
+The Mysteries of Myra	3fƇ
 The Mysteries of Paris	2flďě
 The Mysteries of Pittsburgh	2flăĊď
 The Mysteries of Providence	3Sd
@@ -37,7 +37,7 @@ The Mysterious Desperado	3fč
 The mysterious disappearance	3đ
 The Mysterious Doctor	3ft
 The mysterious Dragon Cave	3jk
-The Mysterious Dr. Fu Manchu	3fď
+The Mysterious Dr. Fu Manchu	3fďƇ
 The Mysterious Enchanter	3ftā
 The Mysterious Family	3fĄ
 A Misteriosa Chama da Rainha Loana|The Mysterious Flame of Queen Loana	2l
@@ -48,10 +48,10 @@ The Mysterious Gaze of the Flamingo	3f
 The Mysterious Gemini Ys	3Ā
 The Mysterious Hand	3f
 L'île mystérieuse|The Mysterious Island	1lęĚ
-The Mysterious Island	2Sfrsď
+The Mysterious Island	2SfrsďƇ
 The Mysterious Key and What It Opened	3l
 The Mysterious Knight	3f
-The Mysterious Lady	2f
+The Mysterious Lady	2fƇ
 The Mysterious Leopard Lady	3f
 The mysterious magical lake	3jk
 The Mysterious Mannequin	3l
@@ -72,7 +72,7 @@ The Mysterious Mrs. Musslewhite	3f
 The Mysterious Mr. Tiller	3f
 The Mysterious Mr. Valentine	3f
 The Mysterious Mr. Wong	3f
-The Mysterious Murasame Castle	3gj
+The Mysterious Murasame Castle	3gjƉƌ
 The Mysterious Mystery!	3fĊ
 The Mysterious Outlaw	3f
 The Mysterious Pearl	3fċ
@@ -92,7 +92,7 @@ The Mysterious West	3ě
 The Mysterious X	3f
 The Mystery at Castle House	3fĀ
 The Mystery at Devil's Paw	3ě
-The Mystery at Greveholm|Mysteriet på Greveholm	3Sgjr
+The Mystery at Greveholm|Mysteriet på Greveholm	3Sgjrƌ
 The Mystery at Lilac Inn	3l
 The Mystery at the Moss-Covered Mansion	3l
 The Mystery at the Ski Jump	3l
@@ -103,7 +103,7 @@ The Mystery Girl	3f
 The Mystery Maker	3Sr
 The Mystery Man	3fċ
 The Mystery Mind	3f
-The Mystery of 13	3fċ
+The Mystery of 13	3fċƇ
 The Mystery of a Hansom Cab	2flĄď
 The Mystery of Al Capone's Vaults	3Sr
 The Mystery of Alexina	3fĀ
@@ -117,7 +117,7 @@ The Mystery of Dante	3fĄ
 The Mystery of Death	3fĄ
 The Mystery of Dr. Fu-Manchu	2flě
 The Mystery of Dr Martinu	3fā
-The Mystery of Edwin Drood	1Sflrtāď
+The Mystery of Edwin Drood	1SflrtāďƇ
 The Mystery of Emperor Qian Long	3Sr
 The Mystery of Eternal Night	3f
 The Mystery of Flight 777	3Ą
@@ -142,7 +142,7 @@ The Mystery of Orcival	2flě
 Le Mystère Picasso|The Mystery of Picasso	2f
 The Mystery of Pine Creek Camp	3f
 The Mystery of Ravensdene Court	3l
-The Mystery of Room 13	3f
+The Mystery of Room 13	3fƇ
 The Mystery of Room 29	3f
 The Mystery of Room 327	3Sr
 The Mystery of Sasassa Valley	3l
@@ -167,7 +167,7 @@ The Mystery of the Cube	3fsā
 The Mystery of the Dancing Devil	3lě
 The Mystery of the Disappearing Cat	3l
 The Mystery of the Double Cross	3fċ
-The Mystery of the Druids	3gj
+The Mystery of the Druids	3gjƊƌ
 The Mystery of the Express Car	3f
 The Mystery of the Fiery Eye	3l
 The Mystery of the Fire Dragon	3l
@@ -212,7 +212,7 @@ The Mystery of the Spiral Bridge	3ě
 The Mystery of the Spiteful Letters	3l
 O mistério do papagaio gago|The Mystery of the Stuttering Parrot	3l
 The Mystery of the Talking Skull	3l
-The Mystery of the Third Planet	2fs
+The Mystery of the Third Planet	2fsƈ
 The Mystery of the Throne Room	3f
 The mystery of the Tökland island	3ę
 The Mystery of the Tolling Bell	3l
@@ -226,7 +226,7 @@ The Mystery of the White Car	3f
 The Mystery of the Yellow Room	1flďě
 O Mistério do Quarto Amarelo|The Mystery of the Yellow Room	3făď
 The Mystery of Thor Bridge	3f
-MOTAS|The Mystery Of Time And Space	3egj
+MOTAS|The Mystery Of Time And Space	3egjƊƌ
 The Mystery of Van Gogh's Ear	3Ą
 The Mystery of Yellow Aster Mine	3fč
 The Mystery Pilot	3fċ
@@ -236,18 +236,18 @@ The Mystery Road	3f
 The Mystery Ship	3fċ
 The Mystery Squadron	3fċ
 The Mystery Train	3f
-The Mystic	3f
+The Mystic	3fƇ
 The Mystical Adventures of Billy Owens	3ă
 The Mystical Flame	3f
-As Leis Místicas|The Mystical Laws	3Sadf
+As Leis Místicas|The Mystical Laws	3Sadfƈ
 The Mystical Marriage of Saint Catherine	3q
 The Mystical Marriage of St. Catherine	3q
 A Natividade Mística|The Mystical Nativity	2q
 The Mystic Dragoons	3gjĜĠ
 The Mystic Hour	3f
 The Mystic Knights of Tir Na Nog	3Sr
-The Mystic Marriage of Saint Catherine	3q
 O Casamento Místico de Santa Catarina|The Mystic Marriage of Saint Catherine	3q
+The Mystic Marriage of Saint Catherine	3q
 Casamento Místico de Santa Catarina|The Mystic Marriage of St. Catherine|The Mystic Marriage of Saint Catherine with Saints|The Mystic Marriage of Saint Catherine of Alexandria	2q
 The Mystic Masseur	2flăĊ
 The Mystic Nine	3Sr
@@ -274,5 +274,5 @@ The Myth of the First Three Years	3l
 The Myth of the Framework	3l
 O Mito do Eleitor Racional|The Myth of the Rational Voter	3l
 O Mito do Século XX|The Myth of the Twentieth Century	2l
-The Myth Seekers: The Legacy of Vulcan	3gj
+The Myth Seekers: The Legacy of Vulcan	3gjƊ
 The Myvyrian Archaiology of Wales	3l

@@ -7,7 +7,7 @@ Stewardson Brown	3cy
 Stewart Adams	1Ecy
 Stewart Ainsworth	3cě
 Stewart Alexander	1W
-Stewart Alexander Parin	3EF
+Stewart Alexander Parin	3EFǬ
 Stewart Alexander Ware	3cy
 Stewart Alsop	3W
 Stewart Anderson	1E
@@ -30,7 +30,7 @@ Stewart Boyce	3EĔ
 Stewart B. Peck	3cy
 Stewart Bradley	1EaĪ
 Stewart Brain	3E
-Stewart Brand	2Wcy
+Stewart Brand	2Wcyǽ
 Stewart Bright	3EF
 Stewart Brooke-Wavell	3W
 Stewart Brown	1Wp
@@ -46,7 +46,7 @@ Stewart Carr	3E
 Stewart Carson	3E
 Stewart Castledine	3EF
 Stewart C. Goetz	3f
-Stewart Chalmers	3EF
+Stewart Chalmers	3EFǏ
 Stewart Cink	3Eĭ
 Stewart Clarke	1a
 Stewart Clegg	3ě
@@ -70,7 +70,7 @@ Stewart Dick	1Wp
 Stewart Donaldson	3ě
 Stewart Douglas	1cy
 Stewart Douglas-Mann	3ES
-Stewart Downing	2C
+Stewart Downing	2Cǐ
 Stewart Drummond	3EF
 Stewart Dugdale	3m
 Stewart Duncan	1E
@@ -119,7 +119,7 @@ Stewart Harris	1m
 Stewart Haslinger	3EX
 Stewart Heaney	3E
 Stewart Henbest Capper	3r
-Stewart Henderson	1EFW
+Stewart Henderson	1EFWǕ
 Stewart Hendler	3d
 Stewart Henry Burnham	3cy
 Stewart Henry Smith	1E
@@ -128,12 +128,13 @@ Stewart Hillis	3Ĕ
 Stewart Holbrook	3Wě
 Stewart Holden	3EF
 Stewart Home	3Wm
-Stewart Houston	3CEF
+Stewart Houston	3CEFǏǕ
 Stewart Hutton	3E
 Stewart Hylton Edwards	3m
 Stewart Iglehart	3E
 Stewart Imlach	3EF
 Stewart Innes	3ES
+Stewart Johnson	1ǳ
 Stewart Jones	1a
 Stewart Jump	3EF
 Stewart Kaye	3r
@@ -143,7 +144,7 @@ Stewart Kennedy	1EFg
 Stewart Kerr	3EFg
 Stewart Laudat	3E
 Stewart Layton	3E
-Stewart Lee	1EWadm
+Stewart Lee	1EWadmǳ
 Stewart Lemoine	3W
 Stewart Lerman	3m
 Stewart Levin	3m
@@ -174,7 +175,7 @@ Stewart McColl	3EP
 Stewart McConnell	3E
 Stewart McDonald	3a
 Stewart McGlashan	3s
-Stewart McKimmie	3EF
+Stewart McKimmie	3EFǭ
 Stewart McKinney	3E
 Stewart McKnight	3E
 Stewart McLatchie	3E
@@ -196,7 +197,7 @@ Stewart N. Gordon	1ě
 Stewart Nozette	3c
 Stewart O'Nan	3W
 Stewart Palfreyman	3E
-Stewart Parker	1W
+Stewart Parker	1Wǵ
 Stewart Parvin	3e
 Stewart Paton	3Ĕ
 Stewart Patridge	3EĪ
@@ -215,9 +216,9 @@ Stewart Reuben	3EX
 Stewart Rhodes	3E
 Stewart Robert Hinsley	3cy
 Stewart Robertson	1hmĨ
-Stewart Robson	3EF
+Stewart Robson	3EFǖ
 Stewart Rome	3a
-Stewart Scullion	3EF
+Stewart Scullion	3EFǬ
 Stewart Sedgwick Lane	3cy
 Stewart Seymour	3E
 Stewart Shapiro	3cft

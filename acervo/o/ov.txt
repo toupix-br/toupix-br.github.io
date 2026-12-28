@@ -2,7 +2,7 @@ Oväder	3f
 O Vaftistikos	3l
 O vagão de terceira classe|The Third-Class Carriage	3q
 O Vale das Abelhas|The Valley of the Bees	3f
-O Vale das Bonecas|Valley of the Dolls	2f
+O Vale das Bonecas|Valley of the Dolls	2fƇ
 O Vale dos Amantes	3bfĀ
 O Vale dos Dinossauros|Valley of the Dinosaurs	3Sd
 O Vale dos Perdidos|The Valley of the Lost	3lę
@@ -23,7 +23,8 @@ Ovchu Pirim	3l
 Ove	3p
 O veado ferido|The Wounded Deer	3q
 Ovejas negras	3fā
-O Veleiro da Aventura|Plymouth Adventure	3f
+O Veleiro da Aventura|Plymouth Adventure	3fƇ
+O Veleiro de Cristal	3ƍ
 A Ovelha Choné, o Filme: A Quinta Contra-Ataca|A Shaun the Sheep Movie: Farmageddon	2fsĄĊ
 A Ovelha Choné: O Lamas do Agricultor|Shaun the Sheep: The Farmer's Llamas	3f
 Ovelha Negra	3Sr
@@ -32,7 +33,7 @@ As Ovelhas Detetives|The Sheep Detectives	2fĊď
 O Velho da Horta	3l
 O Velho do Restelo|The Old Man of Belem	3f
 O Velho do Rio	3p
-O Velho e o Mar|The Old Man and the Sea	1fď
+O Velho e o Mar|The Old Man and the Sea	1fďƇ
 O Velho Músico|The Old Musician	2q
 O Velho, o Menino e o Burro	3Sr
 O Velho Senado	3Ę
@@ -54,40 +55,43 @@ O Vento Frio em Agosto|A Cold Wind in August	3f
 O Vento Norte e o Sol|The North Wind and the Sun	2l
 O Vento nos Salgueiros|The Wind in the Willows	1l
 O Ventre de Paris|Le Ventre de Paris	2l
+Over	2ŽžƁ
 Over 21	3fĊ
 Over 30	3Srĕ
 Overachievers	3Sr
 Over Ævne	3l
 Over Again	3Ą
-Over and Over Again	3fĄ
+Over and Over	2ŷƀƃ
+Over and Over Again	3fĄž
+Over and Over / Borderline	3ŷ
 O Verão da Minha Vida|The Way, Way Back	2fĄĊ
 o verão de 1936|L'Été 36	3Sr
 O Verão de Helliconia|Helliconia Summer	3lĚ
-OverBlood	3gjĜ
-OverBlood 2	3gjĜ
-Overboard	1gjĄąĊĎĜ
+OverBlood	3gjĜƌ
+OverBlood 2	3gjĜƌ
+Overboard	1gjĄąĊĎĜƉƊ
 The Overbrook Brothers	3făĊ
 Over Christmas	3NSr
 Overclocked: stories of the future present|Overclocked	3lĚ
-Overclocked: A History of Violence	3gj
-The Overcoat	1flĊď
+Overclocked: A History of Violence	3gjƊƌ
+The Overcoat	1flĊďƈ
 Shinel|The Overcoat	2f
 Overcome by Misfortunes	3Ă
 Mais que Vencedores|Overcomer	3fĄ
 Overcoming	3ă
 Overcoming Autism	3l
 Overcompensating	3Sr
-Overcooked	2gj
-Overcooked 2	2gjĜ
-Overcooked: All You Can Eat	3gjĜ
-Overcrowd: A Commute 'Em Up	3gj
+Overcooked	2gjƊ
+Overcooked 2	2gjĜƉƊ
+Overcooked: All You Can Eat	3gjĜƉƊ
+Overcrowd: A Commute 'Em Up	3gjƊ
 Over de oceaan	2SrĔ
 Overdoing It	3l
 Overdos	3fĄ
 Overdose of Love	3fĄĊ
 Overdrawn at the Memory Bank	3f
-OverDrift Festival	3gjĞĠ
-Overdrive	1MefgjpăĄċđĞ
+OverDrift Festival	3gjĞĠƊƋ
+Overdrive	1MefgjpăĄċđĞƊƋ
 Over Drive Girl 1/6	3M
 Over Drivin' GT-R	3gj
 Over Drivin' Skyline Memorial	3gj
@@ -103,10 +107,10 @@ Over Fence	3l
 Overflow	3M
 Overflow Love	3Sr
 Overgames	3fĄ
-Over G Fighters	3gj
+Over G Fighters	3gjƊ
 Overgirl	3ep
 An Overgrown Pond	3q
-Overgrowth	3gj
+Overgrowth	3gjƊƌ
 Carga Máxima|Overhaul	3f
 Overhaulin'	3Sr
 Overheard	3făđ
@@ -118,16 +122,17 @@ Over Here!	2uāă
 On the Water|Over het water|Vee peal	2flĊ
 Overhill	3ftĄ
 OverHIT	3gjąĠ
-Over Horizon	3gjġ
+Over Horizon	3gjġƉ
 An Over-Incubated Baby	3f
+Overjoyed	3ž
 Over kanten	3Ąđ
-Overkill	2gjpąğ
+Overkill	2gjpąğŻƞ
 Overkill 2	3gjąğ
-OVERKILL's The Walking Dead	3gjĆĜğ
+OVERKILL's The Walking Dead	3gjĆĜğƊ
 Overkill: The Aileen Wuornos Story	3f
-Overland	2SgjrąĜ
+Overland	2SgjrąĜƉƊ
 Overland Adventure	3f
-Overlander	3gjĞ
+Overlander	3gjĞƋ
 The Overlanders	3fč
 The Overland Express	3f
 The Overland Limited	3f
@@ -145,17 +150,17 @@ Overland to Deadwood	3f
 Overland Trail	3Sr
 Overland Trails	3f
 Overland with Kit Carson	3f
-Overload	3gjğ
+Overload	3gjğŽƊ
 The Overloaded Man	3ęĚ
 The Overlook	3lě
-Overlord	1efgjkpstĂĄċČđĜ
+Overlord	1efgjkpstĂĄċČđĜƊƌ
 Overlord and the Underwoods	3Scr
-Overlord: Dark Legend	3gjğ
-Overlord: Fellowship of Evil	3gjĜĠ
-Overlord II	3gjĜ
-Overlord: Minions	3gj
+Overlord: Dark Legend	3gjğƉƌ
+Overlord: Fellowship of Evil	3gjĜĠƊ
+Overlord II	3gjĜƊƌ
+Overlord: Minions	3gjƉƌ
 The Overlords of War|Les Seigneurs de la guerre	3lĚ
-Overlord: The Sacred Kingdom	3Sadf
+Overlord: The Sacred Kingdom	3Sadfƈ
 Overman	3fĄ
 Overman King Gainer	3Sad
 Overmaster	3ĥ
@@ -165,19 +170,24 @@ Over mijn lijk	3Sr
 Overmind	3v
 Over My Dad's Body	3fă
 Over My Dead Body	1SflqrtāĄĊě
+Over My Shoulder	3ż
+Over My Skin	3ƀ
 The Overnight	3fĄĊ
-Over Night	2fĀăĄ
+Over Night	2fĀăĄƁ
+Overnight Celebrity	3Ɓ
 Overnight Delivery	2fāĎ
 The Overnighters	3fĄ
 Overnight Models	3ĂĊ
 Overnight Sensation	3fĊ
+Over Now	3ż
 Over & Out	3f
 Overpass	3f
-Over Requiemz	3gj
+Overprotected	2Ž
+Over Requiemz	3gjƉ
 Over Rev!	3Mgj
 Override	3Ě
-Override 2: Super Mech League	3gjĜĝ
-Override: Mech City Brawl	3gjĜ
+Override 2: Super Mech League	3gjĜĝƉƊ
+Override: Mech City Brawl	3gjĜƉƊ
 Overruled!	3Sr
 Overrun!	2fgjĂČ
 Over Run Over	3Sr
@@ -195,6 +205,7 @@ Over Silent Paths	3f
 An Oversimplification of Her Beauty	3fĄ
 Oversize Cops	3fĄĊ
 Oversize Love	3f
+Over Soul	3Ƅ
 Overspel	3Sr
 Oversteer	3f
 The Overstory	3l
@@ -210,31 +221,32 @@ Over the Edge	2fĂę
 Over the Edge of the World	3l
 Over the Garden Wall	2dfĊ
 Over the Goal	3fĊ
-Over the Hedge	1gjsĜ
-Over the Hedge: Hammy Goes Nuts!	3gj
-Over the Hill	2SfgjrāĜĞ
+Over the Hedge	1gjsĜƉƊƌ
+Over the Hedge: Hammy Goes Nuts!	3gjƉƌ
+Over the Hill	2SfgjrāĜĞƉƊƋƌ
 The Over the Hill Band	3fă
 The Over-the-Hill Gang Rides Again	3f
 Over the Hills	3Ą
-Over the Hills and Far Away	3ę
+Over the Hills and Far Away	2ęŻƃ
 Over the Hill to the Poorhouse	3f
 Over the land	3fā
 Over the Ledge	3f
 Over the Line Fence	3Sr
-Para Além da Lua|Over the Moon	2f
+Para Além da Lua|Over the Moon	2fƈ
 Over the Moon	3fĊ
-Over the Net!	3gj
+Over the Mountain	3ƃ
+Over the Net!	3gjƊ
 Over the Odds	2flĊ
 Over the Rainbow	1SfrăĎĔĕ
 Over the Rainbow, Under the Skirt	3āĊ
 Over There	2Sfră
 Over There, 1914-18	3f
-Over the Reich	3gj
+Over the Reich	3gjƊ
 Over the Santa Fe Trail	3f
 Over the Sea I Come to You	3Sr
-Over the Sky	3Sadf
+Over the Sky	3Sadfƈ
 Over the Sky of Azerbaijan	3Ą
-Over the Top	2Scqrċ
+Over the Top	2ScqrċƇ
 Over the Town	3Ą
 Over the Wall	3f
 Over the Waves	3f
@@ -242,24 +254,24 @@ Over the Wire	3f
 Over-Thirty Alumnus Association	3ă
 Overthrow	3lĥ
 The Overthrow	3fĀċ
-Over Time	2MSfrĕ
+Over Time	2MSfrĕƁƈ
 Over Tissa	3fďđ
 Over to Candleford	3l
 The Overton Window	3l
-Over Top	3gjĞ
+Over Top	3gjĞƉƋ
 Over to William	3Sr
 Overtreated	3l
 Hom rong|The Overture	3fă
-Overture	2fgjl
+Overture	2fgjlƃƊ
 Overture to Death	3l
 Menina ao Piano|The Overture to Tannhäuser	3q
 Overture to The Merry Wives of Windsor	3f
-Overturn	3gj
+Overturn	3gjƉƊ
 Overvallers in de Dierentuin	3SfrĀ
 Over Vis & Revolutie	3ă
 Sobre Vitebsk|Over Vitebsk	3q
 Overvoid	3ĥ
-Overwatch	1SrćĜ
+Overwatch	1SrćĜƉ
 Overwatch Rush	3gj
 Over water	3Sr
 Overwhelming Sensations	3l
@@ -296,6 +308,7 @@ OVJ Kite Lagi	3Sr
 Ovllá	3o
 Ovni	2JfsĄĊ
 Ovnis en Zacapa	3ĄĊđ
+Ovo je Balkan	3ž
 Ovo je najstrašniji dan u mom životu	3l
 O Voluntário|The Volunteer	3l
 O Voo da Abelha|The Bumblebee Flies Anyway	3fā

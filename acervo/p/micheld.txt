@@ -42,7 +42,7 @@ Michel Decar	3W
 Michel de Carvalho	1Ea
 Michel De Caso	3p
 Michel Decastel	3CEF
-Michel de Certeau	2fě
+Michel de Certeau	2fěǽ
 Michel Dechmann	3E
 Michel Decor	3Wm
 Michel de Cornical	3p
@@ -50,12 +50,12 @@ Michel de Courval	3E
 Michel Decoust	3hm
 Michel Decoux	3s
 Michel Decroix	3EĬ
-Michel de Cubières	3W
+Michel de Cubières	3Wǵ
 Michel de Decker	3Wě
 Michel Defgnée	3W
 Michel de Gallard	3p
 Michel Degens	3W
-Michel de Ghelderode	2W
+Michel de Ghelderode	2Wǵ
 Michel de Give|Bernard de Give	3f
 Michel Degourmois	3EP
 Michel DeGraff	3c
@@ -64,7 +64,7 @@ Michel de Groot	3mu
 Michel De Groote	3EF
 Michel Deguire	3m
 Michel DeGuise	3E
-Michel Deguy	2W
+Michel Deguy	2Wǵ
 Michel de Hey	3Dm
 Michel De Jaeghere	3Wě
 Michèl de Jong	3W
@@ -73,7 +73,7 @@ Michel Dekking	3ct
 Michel de Klerk	3pr
 Michel de La Barre	3m
 Michel Delacroix	3p
-Michel Delafosse	3EF
+Michel Delafosse	3EFǢ
 Michel de La Guerre	3m
 Michel Delahaye	3Wad
 Michel Delakian	3mĀ
@@ -88,7 +88,7 @@ Michel Delesalle	3E
 Michel Delfour	3ct
 Michel Delgado	3ad
 Michel Delgiudice	3hm
-Michel de L'Hospital|Michel de l'Hôpital	2W
+Michel de L'Hospital|Michel de l'Hôpital	2WǼ
 Michel de Licona	3Ě
 Michel Delines	3W
 Michel Delire	3CEF
@@ -109,7 +109,7 @@ Michel de Meulemeester	3ES
 Michel De Meyer	1c
 Michel Demeyre	3EĬ
 Michel Demion	3QW
-Michel de Montaigne	1Wf
+Michel de Montaigne	1WfǵǼ
 Michel Demoulin	3E
 Michel Demuth	3W
 Michel Denêtre	3E
@@ -130,7 +130,7 @@ Michel Dernies	3EĬ
 Michel De Roeck	3p
 Michel de Rosen	3ě
 Michel de Roy	1W
-Michel Der Zakarian	2CEF
+Michel Der Zakarian	2CEFǢǭ
 Michel De Saedeleer	3E
 Michel des Agrapha	3ė
 Michel de Saint-Augustin	3W
@@ -152,20 +152,20 @@ Michel Dessoudeix	3c
 Michel Dessureault	3E
 Michel Destot	3c
 Michel Desvigne	3r
-Michel de Swaen|Michiel de Swaen	3Wm
+Michel de Swaen|Michiel de Swaen	3Wmǵ
 Michel de Tarnowsky	3s
 Michel de Truchet	3Wm
 Michel Deutsch	2Ws
 Michel Deverchin	3W
 Michel Deverne	3s
-Michel Devilee	3EF
-Michel Deville	2EWd
+Michel Devilee	3EFǩ
+Michel Deville	2EWdǵ
 Michel de Villers|Michel Villers	3mĀ
-Michel Devoret	2c
+Michel Devoret	2cǽ
 Michel de Vourlá	3ė
 Michel de Warzée	3a
 Michel Dewez	3s
-Michel De Wolf	1CEF
+Michel De Wolf	1CEFǭ
 Michel Deza	3ct
 Michel Deziel	3E
 Michel Dezoteux	3a
@@ -187,9 +187,10 @@ Michel Disdier	3EP
 Michel Diserens	3W
 Michel Dissard	3p
 Michel Djaozandry	3EF
+Michel Djotodia	2Ǻ
 Michel Dobry	3ě
 Michel Dodane	3a
-Michel Doesburg	3EF
+Michel Doesburg	3EFǩ
 Michel Dollet	3cy
 Michel Domínguez	3cy
 Michel Donato	3mĀēĨĩ
@@ -197,7 +198,7 @@ Michel Doneda	3mĀ
 Michel Dorais	3ě
 Michel Doré	3EP
 Michel Dorigny	3ps
-Michel dos Reis Santana	3BEĢģ
+Michel dos Reis Santana	3BEĢģǉ
 Michel Dottax	3cy
 Michel Douglas Guedes	3BE
 Lucien Douillard|Michel Douillard	3r
@@ -207,7 +208,7 @@ Michel Drancourt	3cy
 Michel Dricot	3W
 Michel Droit	3W
 Michel Droitecourt	3E
-Michel Drouilhat	3EF
+Michel Drouilhat	3EFǢ
 Michel Drucker	3W
 Michel Dubocage	3Q
 Michel Duboille	3E
@@ -236,11 +237,11 @@ Michel Dumas	2ESop
 Michel Dumont	3a
 Michel Dumontier	3cy
 Michel Dumoulin	3Wdě
-Michel Dunand	3W
-Michel Dupeux	3EF
+Michel Dunand	3Wǵ
+Michel Dupeux	3EFǢ
 Michel Dupleix	3a
 Michel Duplessis	3p
-Michel Dupoix	3EF
+Michel Dupoix	3EFǢ
 Michel Dupont	3EP
 Michel Duport	3p
 Michel Dupré	3E
@@ -253,7 +254,7 @@ Michel Durand-Delga	3c
 Michel Dureuil	3p
 Michel Dusart	3W
 Michel Dussault	3mĨ
-Michel Dussuyer	3CEFg
+Michel Dussuyer	3CEFgǢ
 Michel Duval	3am
 Michel Duveaux	3W
 Michel Duvert	3cyě

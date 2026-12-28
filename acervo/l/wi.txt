@@ -26,8 +26,8 @@ Wichhu Qullu	2m
 Wichian Buri	3ac
 Wichit	3ac
 USS Wichita|Wichita	2N
-Wichita River|Wichita	3r
 FC Wichita|Wichita	3t
+Wichita River|Wichita	3r
 Wichita Art Museum|Wichita Art	3Bu
 Wichita Blue	3t
 Wichita Falls	3Ƈ
@@ -91,10 +91,10 @@ Mount Widerøe|Widerøe	3m
 Widesbron	3o
 Wide West	3N
 Wideybach	3r
-Widgeon Lake|Widgeon	3L
-HMS Widgeon|Widgeon	3N
-Widgeon	3N
 USS Widgeon|Widgeon	3N
+HMS Widgeon|Widgeon	3N
+Widgeon Lake|Widgeon	3L
+Widgeon	3N
 Widich Nunatak	3m
 Widnes F.C.|Widnes	3Ot
 Widnes	3ceİ
@@ -120,7 +120,7 @@ Wiedau	3r
 Wiedauwkaaibrug	3o
 Wiedegge	3m
 Wiedemar	3ceĤ
-SC Wiedenbrück 2000|SC Wiedenbrück|Wiedenbrück 2000|Wiedenbrück	3Ot
+SC Wiedenbrück 2000|SC Wiedenbrück|Wiedenbrück 2000|Wiedenbrück	3Otǀ
 Wieden district museum|Wieden district	3u
 Wiedenfelder Höhe	3m
 Wiedensahl	3ceĤ
@@ -198,8 +198,8 @@ Wielsbeke	3ceď
 Wieluń	3eŬ
 Wiembecke	3r
 Wiemersdorf	3ceĤ
-Wien	2r
 FC Wien|Wien	3Ot
+Wien	2r
 Wienbeck	3r
 Ilha Wiencke|Wiencke Island|Wiencke	3i
 Wiener A.F.	3Ot
@@ -207,8 +207,8 @@ Wienerberg	3m
 Wiener FC 1898	3Ot
 Wiener Feinbäckerei Heberer GmbH	3M
 Wiener Neudorf	3ceĊ
-SC Wiener Neustadt|Wiener Neustadt	2Ot
 Ilha Wiener Neustadt|Wiener Neustadt Island|Wiener Neustadt	2i
+SC Wiener Neustadt|Wiener Neustadt	2Ot
 Wiener Peaks	3m
 Seminary of Vienna|Wiener Prieserseminar	3U
 Wienerschnitzel	2M
@@ -460,8 +460,8 @@ Wilczyn	3ceŬ
 Wilczyna Mountain|Wilczyna	3m
 Wilczyniec	3m
 Wilczysko	3m
-Wild Lake|Wild	2L
 Mount Wild|Wild	3m
+Wild Lake|Wild	2L
 Wildalmkirchl	3m
 Wildalmrotkopf	3m
 Wildalpe	3m
@@ -482,9 +482,9 @@ Wild Boar Fell	3m
 Wildbrücke Völkermarkt	3o
 Wildburg	3Bk
 Wildburghöhe	3m
+USS Wildcat|Wildcat|Wild Cat	2N
 Wildcat Mountain|Wildcat	2m
 Wildcat Falls|Wildcat	3BC
-USS Wildcat|Wildcat|Wild Cat	2N
 Wildcat Creek	3r
 Wildcat Creek Bridge|Wildcat Creek	3o
 Wild Cattle Island National Park|Wild Cattle Island	3BP
@@ -525,9 +525,9 @@ Wilder Freiger	2m
 Wilder Graben	3r
 Wilder Kasten	3m
 Wildermieming	3ceĊ
+USS Wilderness|Wilderness	3N
 Wilderness National Park|Wilderness	3BP
 Wilderness Falls|Wilderness	3C
-USS Wilderness|Wilderness	3N
 Wilderness Rim	3cnƇƵ
 Wilde Rodach	3r
 Wilder Pfaff	3m
@@ -546,9 +546,9 @@ Wildflecken	3ceĤ
 Monte Collaspro|Wildgall|Collaspro	3m
 Wildgärst	3m
 Wildgerlosspitze	3m
+USS Wild Goose|Wild Goose	3N
 HMS Wild Goose|Wild Goose	3N
 Wild Goose Island|Wild Goose	3i
-USS Wild Goose|Wild Goose	3N
 USS Wild Goose II|Wild Goose II	3N
 Wildgößl	3m
 Wildgrat	3m
@@ -632,8 +632,8 @@ Wilhelm-Hack-Museum	3Bu
 Wilhelm Hauff Museum|Wilhelm Hauff	3u
 Wilhelm-Heinrich-Brücke	3o
 USS Wilhelmina|Wilhelmina	3N
-Wilhelmina Bridge|Wilhelmina	3Bo
 HMS Wilhelmina|Wilhelmina	3N
+Wilhelmina Bridge|Wilhelmina	3Bo
 Wilhelminabrug	3Bo
 Wilhelmina Drydock|Wilhelminadok	3N
 Wilhelminakerk	3g
@@ -677,8 +677,8 @@ Mount Wilis|Wilis	2mv
 Wilisch	3mr
 Wilkanowska Tower	3BT
 Wilkau-Haßlau	3ceĤ
-Universidade Wilkes|Wilkes University|Wilkes	3U
 USS Wilkes|Wilkes	3N
+Universidade Wilkes|Wilkes University|Wilkes	3U
 USS Wilkes-Barre|Wilkes-Barre	3N
 Wilkes-Barre	3cnƇ
 Wilkesboro	3cnƇƦ
@@ -693,8 +693,8 @@ Wilkins Peak|Wilkins	3m
 Wilkinsburg	3cnƇ
 Wilkins Mill Covered Bridge|Wilkins Mill Covered	3o
 Wilkins Nunatak	3m
-Mount Wilkinson|Wilkinson	3m
 USS Wilkinson|Wilkinson	3N
+Mount Wilkinson|Wilkinson	3m
 Wilkinson River|Wilkinson	3r
 Wilkinson Heights	3cnƇư
 Wilkinson motorcycles	3M
@@ -708,8 +708,8 @@ Wilks Creek Bridge|Wilks Creek	3o
 WiLL	3N
 Willacoochee	3cnƇƗ
 Rio Willamette|Willamette River|Willamette	2r
-Willamette Falls|Willamette	3BC
 USS Willamette|Willamette	3N
+Willamette Falls|Willamette	3BC
 Willamette Chief	3N
 Willamette Heritage Center	3Bu
 Willamette Valley Firebirds	3t
@@ -738,7 +738,7 @@ Willem bridge|Willem	3o
 Willem Barendsz	3N
 Willem Barentsz	3N
 Willem de Vlamingh	3N
-Willem II Tilburg|Willem II	1O
+Willem II Tilburg|Willem II	1Oǁ
 Willem II	3M
 SS Willem III|Willem III	3N
 Willem Prinsloo Agricultural Museum|Willem Prinsloo Agricultural	3Bu
@@ -828,9 +828,9 @@ SS William Rockefeller|William Rockefeller	3N
 USS William R. Rush|William R. Rush	2BNu
 William R. Snodgrass Tennessee Tower	3ABT
 William Rust Summit	3m
-Williams River|Williams	2r
 USS Williams|Williams	2N
 Mount Williams|Williams	2m
+Williams River|Williams	2r
 Williams Peak|Williams	2m
 Williams Island|Williams	3i
 Williams	2cmnƇƒƓƮ
@@ -838,8 +838,8 @@ Williams Bridge|Williams	3o
 The William Saroyan House Museum|The William Saroyan House	3Bu
 Williams Baptist University|Williams Baptist	3U
 Williams Bay	3cnƇƶ
-Ponte Williamsburg|Williamsburg Bridge|Williamsburg	2Bo
 USS Williamsburg|Williamsburg	3N
+Ponte Williamsburg|Williamsburg Bridge|Williamsburg	2Bo
 Williamsburg Mountain|Williamsburg	3m
 Williamsburg	2cnƇƖƙƞƠƬƯ
 Williamsburgh Savings Bank Tower	3ABT
@@ -853,9 +853,9 @@ William's Hill	3k
 Williams Lake	3cnĖ
 William S. Moorhead Federal Building	3ABT
 Williams Nunatak	3m
+USS Williamson|Williamson	3N
 Mount Williamson|Williamson	2m
 Williamson River|Williamson	3r
-USS Williamson|Williamson	3N
 Williamson Mountain|Williamson	3m
 Williamson Lake|Williamson	3L
 Williamson Island|Williamson	3i
@@ -900,10 +900,10 @@ Willingshausen	3ceĤ
 Willington A.F.C.|Willington	3Ot
 Willington	3ceİ
 Willington Athletic F.C.|Willington Athletic	3ā
-Ilha Willis|Willis Island|Willis	2i
-Willis Mountain|Willis	3m
-Mount Willis|Willis	3m
 USS Willis|Willis	3N
+Ilha Willis|Willis Island|Willis	2i
+Mount Willis|Willis	3m
+Willis Mountain|Willis	3m
 Willis River|Willis	3r
 Willis Island|Willis	3i
 Willis Museum|Willis	3u
@@ -929,15 +929,15 @@ Willkarana	3m
 Willmar	3cnƇ
 USS Willmarth|Willmarth	3N
 Willmering	3ceĤ
+USS Willoughby|Willoughby	3N
 Lake Willoughby|Willoughby	3L
 Willoughby River|Willoughby	3r
-USS Willoughby|Willoughby	3N
 Willoughby	3cnƇ
 Willoughby Community Park Stadium|Willoughby Community Park	3E
 Willoughby Hills	3cnƇƬ
+USCGC Willow|Willow	3N
 Willow Peak|Willow	3m
 Willow River|Willow	3r
-USCGC Willow|Willow	3N
 Willow	3cnƇ
 Willowbank F.C.|Willowbank	3t
 Willowbrook	2cnƇƓƛƫ
@@ -985,8 +985,8 @@ Wilmer	3cnƇƲ
 Wilmerding	3cnƇƯ
 Wilmer Way footbridge	3o
 Wilmette	3cnƇ
-Wilmington University|Wilmington	3U
 USS Wilmington|Wilmington	3N
+Wilmington University|Wilmington	3U
 Wilmington	2cnƇƛƬ
 Wilmington and Western Railroad	3Bu
 Wilmington Hammerheads FC|Wilmington Hammerheads	3t
@@ -1012,16 +1012,16 @@ Wilsenroth	3m
 Wilsford	3ceİ
 Wilshire Federal Building	3AT
 Wilshire Grand Center	2ABT
+USS Wilson|Wilson	3N
 Mount Wilson|Wilson	2m
 Palácio Wilson|Palais Wilson|Wilson	3Bk
+SS Wilson|Wilson	3N
+The Wilson	3Bu
 Wilson Island|Wilson	2i
 Wilson Peak|Wilson	3m
-USS Wilson|Wilson	3N
 Wilson River|Wilson	3r
 Wilson Castle|Wilson	3Bu
 Wilson Lake|Wilson	3L
-The Wilson	3Bu
-SS Wilson|Wilson	3N
 Wilson Mountain|Wilson	3m
 Wilson Bridge|Wilson	3o
 Wilson	2cnƇƫƭƯ
@@ -1065,10 +1065,10 @@ Wiltenburg	3k
 Wiltener Basilika	3Bg
 Wilthen	3ceĤ
 Wiltingen	3ceĤ
+HMS Wilton|Wilton	3N
 Castelo Wilton|Wilton Castle|Wilton	3Bk
 Wilton Island|Wilton	3i
 Wilton River|Wilton	3r
-HMS Wilton|Wilton	3N
 Wilton Mountain|Wilton	3m
 Wilton Falls|Wilton	3C
 Wilton Bridge|Wilton	3o
@@ -1145,11 +1145,11 @@ Winchelsea Beach	3ceİ
 Winchelsea Court Hall Museum|Winchelsea Court Hall	3u
 Winchendon	3cnƇƠ
 Wincheringen	3ceĤ
-Catedral de Winchester|Winchester Cathedral|Winchester	1B
-Castelo de Winchester|Winchester Castle|Winchester	2Bk
-HMS Winchester|Winchester	2N
-Winchester Palace|Winchester	3Bk
 USS Winchester|Winchester	3N
+HMS Winchester|Winchester	2N
+Castelo de Winchester|Winchester Castle|Winchester	2Bk
+Catedral de Winchester|Winchester Cathedral|Winchester	1B
+Winchester Palace|Winchester	3Bk
 Winchester Castle|Winchester	3N
 Winchester	1nĖİƇƓƛƜƤƬƱ
 Winchester Castle F.C.|Winchester Castle	3ā
@@ -1252,8 +1252,8 @@ Windmühlenturm an der Langen Wand	3T
 Windmühle Straupitz	3u
 MS Windoc|Windoc	3N
 Wind of Change	3N
-Windom Peak|Windom	3m
 USS Windom|Windom	3N
+Windom Peak|Windom	3m
 Windom	3cnƇƣ
 Window Peak|Window	3m
 Window Falls|Window	3BC
@@ -1272,19 +1272,19 @@ Wind Server	3N
 Windsolite	3N
 Wind Solution	3N
 Wind Song	3N
-Castelo de Windsor|Windsor Castle|Windsor	1u
+USS Windsor|Windsor	3N
 Universidade de Windsor|University of Windsor|Windsor	2U
 HMCS Windsor|Windsor	3N
 HMS Windsor|Windsor	3N
+Castelo de Windsor|Windsor Castle|Windsor	1u
 Palácio de Windsor|Windsor Palace|Windsor	3Bk
 Windsor Bridge|Windsor	3Bo
-USS Windsor|Windsor	3N
 Windsor	1MeİƇƓƛƤƦƯƴƶ
 Windsor F.C.|Windsor	3Otā
 Windsor Castle|Windsor	3N
 Windsor Arch Ka I	3t
-HMS Windsor Castle|HMS Windsor|Windsor Castle	2N
 RMS Windsor Castle|RMS Windsor|Windsor Castle	3N
+HMS Windsor Castle|HMS Windsor|Windsor Castle	2N
 Windsor Heights	3cnƇƙ
 Windsor Hotel Taichung	3ABT
 Windsor House	3ABT
@@ -1302,8 +1302,8 @@ Wind Surf	3N
 Windtalkopf	3m
 Windtower	3ABTm
 Ilhas de Barlavento|Windward Islands|Barlavento|Windward	1i
-Windward	3i
 MS Windward|Windward	3N
+Windward	3i
 Windward River|Windward	3r
 Windward II	3N
 Windward Viaducts	3Bo
@@ -1346,8 +1346,8 @@ Wingen-sur-Moder	3ceĮ
 Wingerode	3ceĤ
 Wingersheim	3ceĮ
 Wingerworth	3ceİ
-Wingfield Castle|Wingfield	3Bk
 USS Wingfield|Wingfield	3N
+Wingfield Castle|Wingfield	3Bk
 Wingfield	3ceİ
 Wingham River|Wingham	3r
 Wingham	2cenċĖİ
@@ -1398,15 +1398,15 @@ WinMart	3M
 Winn-Dixie	3M
 Winneba	3cf
 Winnebacher Weißkogel	3m
-Lago Winnebago|Lake Winnebago|Winnebago	2L
 USS Winnebago|Winnebago	3N
 USCGC Winnebago|Winnebago	3N
+Lago Winnebago|Lake Winnebago|Winnebago	2L
 Winnebago	3cnƇƛƣ
 Winnebago River Bridge|Winnebago River	3o
 Winneburg	3Bk
 Winneconne	3cnƇƶ
-Winnemucca Mountain|Winnemucca	3m
 USS Winnemucca|Winnemucca	3N
+Winnemucca Mountain|Winnemucca	3m
 Winnemucca	3cnƇƪ
 Winnenden	3ceĤ
 Winner	3cnƇ
@@ -1425,8 +1425,8 @@ Winningen	3ceĤ
 USS Winnipec|Winnipec	3N
 Rio Winnipeg|Winnipeg River|Winnipeg	2r
 Universidade de Winnipeg|University of Winnipeg|Winnipeg	3U
-Winnipeg	2N
 HMCS Winnipeg|Winnipeg	3N
+Winnipeg	2N
 Winnipeg Art Gallery	3Bu
 Winnipeg Fury	3t
 Winnipeg Lucania FC|Winnipeg Lucania	3t
@@ -1443,16 +1443,16 @@ Winnsboro	2cnƇƟưƲ
 Winnsboro Mills	3cnƇư
 Winnweiler	3ceĤ
 USS Winona|Winona	3N
-SS Winona|Winona	3N
 USCGC Winona|Winona	3N
+SS Winona|Winona	3N
 Winona	2cnƇƤƥ
 Winona County History Center	3u
 Winona Lake	3cnƇƜ
 Winona Rail Bridge|Winona Rail	3Bo
 Universidade Estadual de Winona|Winona State University|Estadual de Winona|Winona State	3U
 Winongo Railway Bridge|Winongo Railway	3o
-Winooski River|Winooski	3r
 USS Winooski|Winooski	3N
+Winooski River|Winooski	3r
 Winooski	3cnƇ
 Winora	3M
 Winpauk Taung	3m
@@ -1474,8 +1474,8 @@ Winsnesfjellet	3m
 Winsors Island|Winsors	3i
 Winsted	3cnƇƕƣ
 River Winster|Winster	3r
-Winston Lake|Winston	3L
 USS Winston|Winston	3N
+Winston Lake|Winston	3L
 Winston	2cenİƖƮ
 MS Winston Churchill|Winston Churchill	3N
 Winston Churchill Bridge|Winston Churchill	3o
@@ -1487,10 +1487,10 @@ Winston Tower	3AT
 Winsu	3m
 Winsum	3ceţ
 Wintanani	3m
+Ilha Winter|Winter Island|Winter	3i
 Palácio de Inverno|Winter Palace|Inverno|Winter	1B
 Winter Island|Winter	3i
 Winter Stadium|Winter	3E
-Ilha Winter|Winter Island|Winter	3i
 Winter Falls|Winter	3C
 Winterbach	3ceĤ
 Winter Beach	3cnƇƖ
@@ -1611,8 +1611,8 @@ Wisch	3ceţ
 Wisches	3ceĮ
 Wischhafen	3ceĤ
 Wischhafener Süderelbe	3r
-Wisconsin|Wisconsin River	2Nr
 USS Wisconsin|Wisconsin	3N
+Wisconsin|Wisconsin River	2Nr
 Wisconsin Canoe Heritage Museum|Wisconsin Canoe Heritage	3u
 Wisconsin Concrete Park	3u
 Wisconsin Dells	3cnƇƶ
@@ -1624,8 +1624,8 @@ Wisconsin Rapids	3cnƇ
 Wisconsin Tower	3ABT
 Wisconsin Veterans Museum|Wisconsin Veterans	3u
 Wisdom	3N
-Wise Peak|Wise	3m
 Mount Wise|Wise	3m
+Wise Peak|Wise	3m
 Wise	3cnƇƴ
 Wisely Falls|Wisely	3C
 USS Wiseman|Wiseman	3N
@@ -1795,6 +1795,7 @@ Wittenberg	3cenĤƇƶ
 Wittenberge	3ceĤ
 Wittenburg	3ceĤ
 Wittenburg monastery	3k
+Wittener FC 92	3ǀ
 Wittenförden	3ceĤ
 Wittenhagen	3ceĤ
 Wittenheim	3ceĮ
@@ -1861,9 +1862,9 @@ USS Wiwoka|Wiwoka	3N
 Wixom	3cnƇƢ
 Wiyâshâkimî Lake|Wiyâshâkimî	3L
 Wiżajny	3L
+HMS Wizard|Wizard	3N
 Wizard Island|Wizard	3i
 Lago Wizard|Wizard Lake|Wizard	3L
-HMS Wizard|Wizard	3N
 Wizard Reef	3i
 Wizernes	3ceĮ
 Wizna	3ceŬ

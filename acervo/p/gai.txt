@@ -1,7 +1,8 @@
-GAI	3m
+GAI	2mǾȅ
 Gaia	2mp
+Gaia Afrânia	3ǻ
 Gaia Aikman	3a
-Gaia Apicella	3EFj
+Gaia Apicella	3EFjǤ
 Gaia Aprea	3a
 Gaia Bassani Antivari	3E
 Gaia Bermani Amaral	3İ
@@ -13,33 +14,35 @@ Gaia Cauchi	3m
 Gaia Colli	3Eī
 Gaia Consort	3m
 Gai Ad	3W
-Gaia da Camino	3W
+Gaia da Camino	3Wǵ
 Gaia de Beaumont	3W
 Gaia De Laurentiis	3a
-Gaia Dell'Ernia	3EFgj
+Gaia Dell'Ernia	3EFgjǤ
 Gaia Dosi	3E
 Gaia Epicus	3m
 Gaia Germani	3a
 Gaia Giacomoli	3E
 Gaia Giovannini	3EV
-Gaia Girace	3a
+Gaia Girace	3aǴ
 Gaia Gorini	3EK
 Gaia Guasti	3W
 Gaia Guiducci	3EV
-Gaia Hox	3E
+Gaia Hox	3Eǰ
 Gaïa Jacquet-Matisse	3a
 Gaia Maduzzi	3ET
 Gaia Manzini	3W
 Gaia Maris	3E
 Gaia Masetti	3EĬ
-Gaia Mastrovincenzo	3EFj
+Gaia Mastrovincenzo	3EFjǤ
 Gaia Mesiah	3m
 Gaia Messerklinger	3a
-Gaia Missaglia	3EFj
+Gaia Missaglia	3EFjǤ
 Gaia Mondadori	3a
 Gaia Moretto	3EV
-Gaiana|Gayané	3ė
+Gaiana|Gayané	3ėǻ
 Gaia Nesurini	3EG
+Gaiano	3Ǿ
+Gaianus	3ǻ
 Gai Ao	3ET
 Gai Aoyama	3a
 Gaia Palma	3ES
@@ -58,21 +61,25 @@ Gaia Segato	3EĬ
 Gaia Servadio	3Wp
 Gaia Shalita Katz	3a
 Gaia Squarcialupi	3ET
-Gai Assulin	2EFĥ
+Gai Assulin	2EFĥǙǦ
 Gaia Straccamore	3n
 Gaia Tormena	3EĬ
 Gaia Vince	3W
 Gaia Vuerich	3E
 Gaïa Warnant	3a
-Gaia Weiss	2a
+Gaia Weiss	2aǴ
 Gaia Wise	3a
 Gaia Zucchi	2Wa
+Gaibova	3Ȅ
 Gaibu Kawai	3W
 Gaichi Kōno	3a
 Gaichi Nishihara	3Ĕ
+Gaida	3ǿȄ
 Gaida Ābele	3cly
+Gaidar	3Ȅ
 Gaidifer d'Avion	3Wm
 Gaido Päär	3EĬ
+Gaidukov	3Ȅ
 Gaiea Sanskrit	3m
 Gai Eaton	3Wě
 Gaie Sebold	3W
@@ -86,14 +93,17 @@ Gaietà Gil i Llagostera	3m
 Gaietà Renom i Garcia	3Om
 Gaietà Soler i Perejoan	3Wě
 Gaietà Vidal i de Valenciano	3Wě
+Gaigals	3Ȅ
 Gaige Prim	3EK
 Gai Hatakeyama	3E
 Gaijirō Fujishima	3rě
 Gai Juli Salvi|Gaius Julius Salvius	3p
 GAIKA	3m
+Gaikalov	3Ȅ
 Gaik Karmiryan	3EF
 Gaik Kazazian	3m
 Gaĭk Sumbatovich Maruti͡an	3hm
+Gail	3ȇ
 Gail A Bishop	3cy
 Gaila González	3EV
 Gail Allen	3E
@@ -108,7 +118,7 @@ Gail Bean	3a
 Gail Bell	3W
 Gail Biggs	3ET
 Gail Blackburn	3E
-Gail Boggs	3a
+Gail Boggs	3aǷ
 Gail Bonney	3a
 Gail Borden	3EcĞ
 Gail Borman	3EFj
@@ -137,11 +147,11 @@ Gail Cogdill	3EĪ
 Gail Collins	3Wm
 Gail Cook-Bennett	3ě
 Gail Cort	3ES
-Gail Cronauer	3a
+Gail Cronauer	3aǷ
 Gail Dahms	3am
 Gail Daley	3EG
 Gail Davies	3mĒ
-Gail Davis	3a
+Gail Davis	3aǷ
 Gail De Hart	3a
 Gail Denenberg	3Eĭ
 Gail Devers	2E
@@ -150,12 +160,12 @@ Gail Dobson	3m
 Gail Dodge	3cl
 Gail Dolgin	3d
 Gail Dubinbaum	3Om
-Gail Edwards	3a
+Gail Edwards	3aǷ
 Gail E. Finney	3W
 Gail E. Haley	3WĴ
 Gail Eijk	3W
 Gail Elliott	3e
-Gaile Lok	3a
+Gaile Lok	3aǴ
 Gail Emmanuel	3Eī
 Gail Emms	3E
 Gailen David	3W
@@ -166,7 +176,7 @@ Gail Falkingham	3c
 Gail Farrell	3am
 Gail F. Burrill	3clt
 Gail Fine	3f
-Gail Fisher	2a
+Gail Fisher	2aǷ
 Gail Gaeng	3EK
 Gail Galloway Adams	3W
 Gail Gauthier	3WĴ
@@ -185,8 +195,9 @@ Gail Greenough	3E
 Gail Greenwood	3mu
 Gail Gregg	3p
 Gail Hanson	3cl
+Gailhard	3ȃ
 Gail Hareven	3Wf
-Gail Harris	3EaĮ
+Gail Harris	3EaĮǴ
 Gail Harvey	3d
 Gail Harvey Moore	3Eĭ
 Gail H. Cassell	3cy
@@ -196,7 +207,9 @@ Gail Hershatter	3ě
 Gail Hinshaw	3E
 Gail Honeyman	3W
 Gail Hopkins	3EKĮ
+Gailis	3Ȅ
 Gaili Schoen	3m
+Gailius	3Ȅ
 Gail Jarrow	3W
 Gail Jarvik|Gail P. Jarvik	3cy
 Gail J. Brown	3cl
@@ -210,10 +223,10 @@ Gail Karp	3m
 Gail Keddie	3E
 Gail Kelly	3E
 Gail Kern Paster	3ě
-Gail Kim	2Ea
+Gail Kim	2EaǴǷ
 Gail Kimberly	3W
 Gail King	3Dm
-Gail Kobe	3a
+Gail Kobe	3aǷ
 Gail Krantzberg	3cl
 Gail Kubik	3hmē
 Gail Langer Karwoski	3W
@@ -227,6 +240,7 @@ Gail Lerner	3d
 Gail Letzter	3clt
 Gail Levin	3Wě
 Gail Lin	3a
+Gaillot	3ȃ
 Gail Louw	3W
 Gail Luke	3Eī
 Gail Lumet Buckley	3W
@@ -238,6 +252,7 @@ Gail Matthius	3a
 Gail Maurice	3d
 Gail Mazur	3W
 Gail McConnell	3cl
+Gail McKenna	3Ǵ
 Gail Miller	3EN
 Gail Minault	3ě
 Gail M. Kelly	3cě
@@ -245,19 +260,21 @@ Gail Monaghan	3W
 Gail Munro	3E
 Gail Neall	3EN
 Gail Nicholson	3EN
+Gail Nicole Da Silva	3Ǵ
 Gail Niinimaa	3E
 Gail Niwa	3mĨ
 Gail Nkoane Mabalane	3a
 Gail O'Brien	3EĪ
 Gail R. O'Day|Gail O'Day	3W
-Gail O’Grady	2a
+Gail O’Grady	2aǷ
 Gail Omvedt	3ě
+Gail O'Neill	3Ǵ
 Gail O'Rourke	3EV
 Gail Osborne	3E
 Gail Pacheco	3ě
 Gail Page	3EN
 Gail Parent	3W
-Gail Patrick	2a
+Gail Patrick	2aǷ
 Gail Peters	3EN
 Gail Pierson	3ES
 Gail Pimm	3E
@@ -270,15 +287,15 @@ Gail Riplinger	3W
 Gail Rizzo	3EN
 Gail Roberta Martin|Gail R. Martin	3cly
 Gail Robinson	3OWm
-Gail Russell	2a
+Gail Russell	2aǷ
 Gail S. Altman	3Wm
 Gail Saltz	3Ĕ
 Gail Sandercock	3E
 Gail Satyawaki	3m
 Gail Saunders	3E
-Gail Scott	3W
+Gail Scott	3Wǵ
 Gail Sheehy	3W
-Gail Sheridan	3a
+Gail Sheridan	3aǷ
 Gail Sherman Corbett	3s
 Gail Sidonie Sobat	3WĴ
 Gail Simone	3W
@@ -288,7 +305,7 @@ Gail Sontgerath	3EG
 Gail Sophicha	3m
 Gail Steiner	3Om
 Gail Stine	3f
-Gail Strickland	3a
+Gail Strickland	3aǷ
 Gail Stride	3cy
 Gail Taylor	3cly
 Gail Thain Parker	3W
@@ -296,6 +313,7 @@ Gail Thompson	3mĀ
 Gail Tredwell	3Wě
 Gail Tremblay	3W
 Gail Tsukiyama	3W
+Gailums	3Ȅ
 Gail Varina Gilmore	3Om
 Gail Wilensky	3ě
 Gail Williams	3acl
@@ -307,27 +325,36 @@ Gail Zappa	3m
 Ğäil Zäypin	3mĨ
 Gail Zeiler	3m
 Gail Z. Martin	3W
+Găiman	3Ȅ
 Gai Mattiolo	3e
 Guy Miron|Gai Miron	3ě
 Gai Mizuki	3W
 Gain	2amĒ
+Găină	3Ȅ
 Gainan Saidkhuzhin	3EĬ
+Gainas	2ǻ
+Gainer	3ȁ
 Gaines Adams	3EĪ
 Gaines Ruger Donoho	3p
-Carlos Gainete Filho|Gainete	3BCEg
+Carlos Gainete Filho|Gainete	3BCEgǈǊǟ
 Gianmarco Rossi|Gainmarco Rossi	3EP
 Gainor Roberts	3p
 G. A. Inozemt͡sev	3c
 Gainsborough Dupont	3p
 Gains Davis	3EĪ
 G. Ainsworth Harrison	3cy
-Gaio|Gaius	3Wė
+Găinușă	3Ȅ
+Gaio|Gaius|Gaius of Ephesus	3WėǻȊ
+Gaiobomar	3ǻ
+Gaio Ceiônio Rúfio Volusiano|Gaius Ceionius Rufius Volusianus	3ǻ
 Gaio Chiocchio	3Wm
 Gaio de Corinto|Gaius of Corinth	3ė
-Gaio Fratini	3W
+Gaio Fratini	3Wǵ
 Gaio Júlio Basso|Gaius Julius Bassus	3E
+Gaioni	3Ǿ
 Gaio, o Platônico|Gaius the Platonist	3f
-Gaios	2s
+Gaios	2sǻ
+Gaio Septício Claro|Gaius Septicius Clarus	3ǻ
 Gaios Skordilis	3EK
 Gai Otsuka	3W
 Gaioz Berelashvili	3Ec
@@ -335,16 +362,24 @@ Gaioz Darsadze	3CEF
 Gaioz Gogiberidze	3a
 Gaioz Jejelava	3CEF
 Gaioz Nigalidze	3EX
-Gai Qi	3Wp
+Gai Qi	3Wpǵ
 Gair Allie	3EĮ
 Gairbek Dalgatov	3EM
+Gairdner	3ȁ
 Gairy St. Clair	3EU
 Gai Saber	3m
 Gaisang Noge	3a
+Gaisberg	3ǿ
+Găiseanu	3Ȅ
 Gaise Baba	3Wmr
+Gaiser	3ǿ
+Gaisford	3ȁ
 Gaishi Nagaoka	3ĝ
 Gaisi Takeuti	3cft
+Gaiso	3ǻ
+Gaisser	3ǿ
 Gaisu Yari	3W
+Gaitán	3Ȃ
 Gaitana	2Ā
 Gaitán Castro	3m
 Gaitanes	3m
@@ -357,95 +392,347 @@ Gaiti Hasan	3cly
 Gait L. Berk	3Wd
 Gaito Gazdanov	2W
 Gai Toms	3m
-Gaitos	3EF
+Gaitos	3EFǦ
 Gaitri Seetahal	3E
-Gaius Acilius	3Wě
-Gaius Acilius Architectus	3r
-Gaius Albucius Silus	3W
-Caio Apuleio Diocles|Gaius Appuleius Diocles	2EP
-Caio Asínio Galo|Gaius Asinius Gallus	2Wě
-Caio Asínio Polião|Gaius Asinius Pollio	2Wě
+Jurisconsulto Gaio|Gaius	2Wǻ
+Gaius Aburius	3ǻ
+Caio Abúrnio Valente|Gaius Aburnius Valens	3ǻ
+Gaius Acilius	3Wěǻ
+Gaius Acilius Architectus	3rǻ
+Gaius Acilius Priscus	3ǻ
+Caio Emílio Mamercino|Gaius Aemilius Mamercinus	3ǻ
+Gaius Aemilius Mamercus	3ǻ
+Gaius Albucius Silus	3Wǻ
+Gaius Ampius	3ǻ
+Caio Anício Cerial|Gaius Anicius Cerialis	3ǻ
+Caio Ânio Anulino|Gaius Annius Anullinus	3ǻ
+Caio Ânio Tiberiano|Gaius Annius Tiberianus	3ǻ
+Gaius Antistius Reginus	3ǻ
+Caio Antístio Veto|Gaius Antistius Vetus	2ǻ
+Gaius Antius Restio	3ǻ
+Caio António|Gaius Antonius	2ǻ
+Caio António Híbrida|Gaius Antonius Hybrida	2ǻ
+Gaius Appuleius Decianus	3ǻ
+Caio Apuleio Diocles|Gaius Appuleius Diocles	2EPǻ
+Gaius Apronius	3ǻ
+Gaius Aquilius Gallus	3ǻ
+Caio Aquílio Floro|Gaius Aquillius Florus	3ǻ
+Caio Asínio Galo|Gaius Asinius Gallus	2Wěǻ
+Caio Asínio Polião|Gaius Asinius Pollio	2Wěǵǻ
 Gaius Asinius Quadratus	3Wě
-Caio Ateio Capito|Gaius Ateius Capito	3W
-Avianius Evander|Gaius Avianius Evander	3s
+Gaius Asinius Quadratus Protimus	3ǻ
+Caio Ateio Capito|Gaius Ateius Capito	3Wǻ
+Gaius Ateius Capito	3ǻ
+Caio Atílio Bulbo|Gaius Atilius Bulbus	3ǻ
+Caio Atílio Régulo|Gaius Atilius Regulus	3ǻ
+Caio Atílio Serrano|Gaius Atilius Serranus	3ǻ
+Gaius Atilius Serranus	3ǻ
+Gaius Atinius	3ǻ
+Gaius Atinius Labeo	3ǻ
+Caius Aufidius Victorinus|Gaius Aufidius Victorinus	3ǻ
+Caio Aurélio Cota|Gaius Aurelius Cotta	2ǻ
+Avianius Evander|Gaius Avianius Evander	3sǻ
+Caio Avídio Nigrino|Gaius Avidius Nigrinus	3ǻ
 Gaius Babbius Regilus	3s
+Gaius Baebius	3ǻ
 Gaius Baltar	3c
-Gaius Blossius	3f
-Caio Calpúrnio Pisão|Gaius Calpurnius Piso	3W
+Caio Belício Natal|Gaius Bellicius Natalis	3ǻ
+Gaius Betitius Pius	3ǻ
+Gaius Blossius	3fǻ
+Gaius Bruttius Praesens	3ǻ
+Caio Cecílio Metelo Caprário|Gaius Caecilius Metellus Caprarius	3ǻ
+Caio Cecílio Estrabão|Gaius Caecilius Strabo	3ǻ
+Caio César|Gaius Caesar	2ıǻ
+Gaius Caesonius Macer Rufinianus	3ǻ
+Caio Calpúrnio Pisão|Gaius Calpurnius Piso	2Wǻ
+Gaius Calpurnius Piso Frugi	3ǻ
+Caio Calvísio Sabino|Gaius Calvisius Sabinus	2ǻ
+Gaius Calvius Cicero	3ǻ
 Gaius Caninius	3p
-Caio Cássio Longino|Gaius Cassius Longinus	3W
-Gaius Cassius Parmensis	3W
-Gaius Charles	2a
-Caio Clódio Licino|Gaius Clodius Licinus	3Wě
-Caio Cornélio Galo|Gaius Cornelius Gallus	2W
+Caio Canínio Rébilo|Gaius Caninius Rebilus	2ǻ
+Caio Caristânio Frontão|Gaius Caristanius Fronto	3ǻ
+Caio Carrinas|Gaius Carrinas	3ǻ
+Gaius Cartilius Poplicola	3ǻ
+Caio Cássio Longino|Gaius Cassius Longinus	2Wǻ
+Caio Cássio Longino Varo|Gaius Cassius Longinus	3ǻ
+Gaius Cassius Parmensis	3Wǵǻ
+Gaius Centenius	3ǻ
+Gaius Cestius Epulo	3ǻ
+Céstio Galo|Gaius Cestius Gallus	2ǻ
+Caio Céstio Galo|Gaius Cestius Gallus	3ǻ
+Gaius Charles	2aǶ
+Caio Cláudio Canina|Gaius Claudius Canina	3ǻ
+Caio Cláudio Cento|Gaius Claudius Centho	3ǻ
+Gaius Claudius Centho	3ǻ
+Gaius Claudius Crassus Inrelligensis	3ǻ
+Caio Cláudio Glabro|Gaius Claudius Glaber	2ǻ
+Gaius Claudius Marcellus	3ǻ
+Caio Cláudio Marcelo|Gaius Claudius Marcellus Minor|Gaius Claudius Marcellus Major	2ǻ
+Caio Cláudio Nero|Gaius Claudius Nero	2ǻ
+Caio Cláudio Pulcro|Gaius Claudius Pulcher|Appius Claudius	2ǻ
+Caio Cláudio Crasso Inregilense Sabino|Gaius Claudius Sabinus Regillensis	3ǻ
+Caio Cláudio Severo|Gaius Claudius Severus	3ǻ
+Caio Clódio Licino|Gaius Clodius Licinus	3Wěǻ
+Caio Célio Caldo|Gaius Coelius Caldus	3ǻ
+Caio Consídio Longo|Gaius Considius Longus	3ǻ
+Gaius Considius Paetus	3ǻ
+Gaius Cornelius	3ǻ
+Caio Cornélio Cetego|Gaius Cornelius Cethegus	3ǻ
+Gaius Cornelius Cethegus	3ǻ
+Caio Cornélio Galicano|Gaius Cornelius Gallicanus	3ǻ
+Caio Cornélio Galo|Gaius Cornelius Gallus	2Wǵǻ
+Gaius Cosconius	3ǻ
+Caio Crastino|Gaius Crastinus	3ǻ
+Gaius Curtius	3ǻ
+Gaius Decimius Flavus	3ǻ
+Caio Dídio|Gaius Didius	3ǻ
+Gaius Dillius Aponianus	3ǻ
+Caio Dílio Vócula|Gaius Dillius Vocula	3ǻ
 Gaius Doumde	3EF
 Gaius Drusus	3W
-Gaius Fannius	3Wě
+Caio Duílio|Gaius Duilius	2ǻ
+Caio Duílio Longo|Gaius Duilius Longus	3ǻ
+Caio Erenúcio|Gaius Erenucius	3ǻ
+Gaius Fabius Ambustus	3ǻ
+Caio Fábio Dorso Licino|Gaius Fabius Dorso Licinus	3ǻ
+Caio Fábio Adriano|Gaius Fabius Hadrianus	3ǻ
+Caio Fábio Pictor|Gaius Fabius Pictor	3ǻ
+Gaius Fannius	3Wěǻ
+Caio Fânio Estrabão|Gaius Fannius Strabo	3Wěǻ
+Caio Flamínio|Gaius Flaminius	2ǻ
+Caio Flávio Fímbria|Gaius Flavius Fimbria	3ǻ
+Gaius Fonteius	3ǻ
+Caio Fonteio Agripa|Gaius Fonteius Agrippa	3ǻ
+Caio Fonteio Capitão|Gaius Fonteius Capito	2ǻ
+Caio Fufício Fango|Gaius Fuficius Fango	3ǻ
+Caio Fúfio Gêmino|Gaius Fufius Geminus	3ǻ
+Gaius Fulcinius	3ǻ
+Caio Fúlvio Flaco|Gaius Fulvius Flaccus	3ǻ
+Gaius Fulvius Flaccus	3ǻ
+Caio Fúlvio Plauciano|Gaius Fulvius Plautianus	3ǻ
+Gaius Fulvius Plautius Hortensianus	3ǻ
 Gaius Fundanius	3W
+Caio Fundânio Fúndulo|Gaius Fundanius Fundulus	3ǻ
+Caio Fúrio Pácilo|Gaius Furius Pacilus	3ǻ
+Caio Fúrio Sabino Áquila Timesiteu|Gaius Furius Sabinius Aquila Timesitheus	2ǻ
+Caio Fúrnio|Gaius Furnius	3ǻ
+Gaius Galerius	3ǻ
+Caio Genúcio Clepsina|Gaius Genucius Clepsina	3ǻ
 Gaius Glenn Atkins	3W
+Gaius Helvidius Priscus	3ǻ
+Gaius Helvius	3ǻ
 Gaius Herennius	3W
-Gaius Julius Caesar Strabo Vopiscus|Gaius Iulius Caesar Strabo	3W
-Caio Júlio Higino|Gaius Julius Hyginus	2Wc
+Caio Horácio Púlvilo|Gaius Horatius Pulvillus	3ǻ
+Gaius Hosidius Geta	3ǻ
+Gaius Julius Caesar Strabo Vopiscus|Gaius Iulius Caesar Strabo	3Wǻ
+Gaius Julius Severus|Gaius Iulius Severus	3ǻ
+Gaius Iulius Tarius Titianus	3ǻ
+Caio Júlio Alexandre Bereniciano|Gaius Julius Alexander Berenicianus	3ǻ
+Caio Júlio Alexio|Gaius Julius Alexion	3ǻ
+Gaius Julius Alpinus Classicianus	3ǻ
+Gaius Julius Asper	3ǻ
+Azizo de Emesa|Gaius Julius Azizus	3ǻ
+Gaius Julius Bassus	3ǻ
+Caio Júlio César|Gaius Julius Caesar	2ǻ
+Caio Júlio Calisto|Gaius Julius Callistus	3ǻ
+Gaius Julius Camilius Asper	3ǻ
+Caio Júlio Civil|Gaius Julius Civilis	2ǻ
+Caio Júlio Cornuto Tértulo|Gaius Julius Cornutus Tertullus	3ǻ
+Gaius Julius Erucius Clarus Vibianus	3ǻ
+Caio Júlio Êuricles|Gaius Julius Eurycles	3ǻ
+Caio Júlio Higino|Gaius Julius Hyginus	2Wcǵǻ
+Caio Júlio Julo|Gaius Julius Iullus|Gaius Julius Jullus	2ǻ
+Caio Júlio Juvenal|Gaius Julius Juvenalis	3ǻ
 Caio Júlio Lácer|Gaius Julius Lacer	3r
-Gaius Julius Nicanor	3W
+Gaius Julius Nicanor	3Wǻ
+Caio Júlio Próculo|Gaius Julius Proculus	3ǻ
+Caio Júlio Quadrado Basso|Gaius Julius Quadratus Bassus	3ǻ
 Solinus|Gaius Julius Solinus	2Wě
-Caio Júlio Vero Máximo|Gaius Julius Verus Maximus	3Ę
-Gaius Julius Victor	3W
-Gaius Julius Zoilos	3s
-Gaius Licinius Macer	3Wě
+Caio Júlio Vero Máximo|Gaius Julius Verus Maximus	3Ęǻ
+Gaius Julius Victor	3Wǻ
+Gaius Julius Zoilos|Zoilos	3sǻ
+Caio Júnio Bubulco|Gaius Junius Bubulcus Brutus	3ǻ
+Caio Júnio Bubulco Bruto|Gaius Junius Bubulcus Brutus	3ǻ
+Gaius Junius Serius Augurinus	3ǻ
+Caio Lélio Sapiente|Gaius Laelius Sapiens	3ǻ
+Gaius Laetorius	3ǻ
+Gaius Largennius	3ǻ
+Gaius Licinius Macer	3Wěǻ
 Voconius Romanus|Gaius Licinius Marinus Voconius Romanus	3Wf
-Lucílio|Gaius Lucilius	2W
-Mecenas|Gaius Maecenas	2W
-Gaius Maecenas Melissus	3W
-Gaïus Makouta	3EF
-Gaius Marius Victorinus	2Wf
-Gaius Matius	3W
-Gaius Memmius	3W
-Caius Norbanus Sorex|Gaius Norbanus Sorex	3a
+Muciano|Gaius Licinius Mucianus	2Wěǻ
+Gaius Licinius Nerva	3ǻ
+Caio Licínio Calvo Estolão|Gaius Licinius Stolo	3ǻ
+Caio Licínio Varrão|Gaius Licinius Varus	3ǻ
+Caio Lívio Druso|Gaius Livius Drusus	3ǻ
+Gaius Livius Drusus	3ǻ
+Caio Lívio Salinador|Gaius Livius Salinator	3ǻ
+Gaius Longinius Speratus	3ǻ
+Gaius Lucceius Hirrus	3ǻ
+Lucílio|Gaius Lucilius	2WǻȊ
+Quinto Lutácio Catulo|Quintus Lutatius Catulus|Quintus Lutatius Catulus Capitolinus|Gaius Lutatius Catulus	2Wěǻ
+Mecenas|Gaius Maecenas	2Wǻ
+Gaius Maecenas Melissus	3Wǵǻ
+Caio Mênio Públio|Gaius Maenius	3ǻ
+Gaius Maenius	3ǻ
+Gaius Maesius Titianus	3ǻ
+Gaïus Makouta	3EFǢ
+Caio Mamílio Turrino|Gaius Mamilius Turrinus	3ǻ
+Gaius Mamilius Vitulus	3ǻ
+Gaius Manilius	3ǻ
+Gaius Manlius	3ǻ
+Caio Mânlio Vulsão|Gaius Manlius Vulso	3ǻ
+Caio Márcio Censorino|Gaius Marcius Censorinus	3ǻ
+Caio Márcio Fígulo|Gaius Marcius Figulus	3ǻ
+Caio Márcio Rutilo|Gaius Marcius Rutilus	3ǻ
+Caio Márcio Rutilo Censorino|Gaius Marcius Rutilus Censorinus	3ǻ
+Gaius Marius Victorinus	2Wfǻ
+Gaius Matius	3Wǻ
+Gaius Memmius	2Wǵǻ
+Caio Mêmio|Gaius Memmius	3ǻ
+Gaius Milonius	3ǻ
+Gaius Minicius Italus	3ǻ
+Caio Musónio Rufo|Gaius Musonius Rufus	2ǻ
+Caio Náucio Rutilo|Gaius Nautius Rutilus	3ǻ
+Caio Norbano Balbo|Gaius Norbanus	3ǻ
+Caius Norbanus Sorex|Gaius Norbanus Sorex	3aǻ
+Gaius Nummius Constans	3ǻ
+Caio Otávio|Gaius Octavius	2ǻ
+Gaius Octavius Appius Suetrius Sabinus	3ǻ
 Gaius Octavius Lampadio	3W
-Gaius of Milan	3ė
-Gaius Oppius	3Wě
+Gaius of Milan	3ėǻ
+Gaius Oppius	3Wěǻ
+Caio Ópio Sabino|Gaius Oppius Sabinus	3ǻ
+Gaius Ovinius Tertullus	3ǻ
+Caio Papírio Carbão|Gaius Papirius Carbo	3ǻ
+Gaius Papirius Carbo	2ǻ
+Caio Papírio Crasso|Gaius Papirius Crassus	3ǻ
+Caio Papírio Masão|Gaius Papirius Maso	3ǻ
+Gaius Papirius Maso	3ǻ
+Gaius Papirius Turdus	3ǻ
+Caio Pápio Mutilo|Gaius Papius Mutilus	3ǻ
 Gaius Passienus Paulus	3W
 Gaius Perelius Aurelius Alexander	3E
 Gaius Persius	3W
-Gaius Rabirius	3W
-Caius Sallustius Ajax|Gaius Sallustius Ajax	3p
-Caio Semprônio Tuditano|Gaius Sempronius Tuditanus	3ě
+Caio Pláucio Deciano|Gaius Plautius Decianus	3ǻ
+Caio Pláucio Próculo|Gaius Plautius Proculus	3ǻ
+Caio Pláucio Venão Ipseu|Gaius Plautius Venox	3ǻ
+Gaius Poetelius Libo Visolus	3ǻ
+Gaius Pompeius Planta	3ǻ
+Gaius Pomponius Camerinus	3ǻ
+Públio Pompônio Grecino|Gaius Pomponius Graecinus	3ǻ
+Caio Pontino|Gaius Pomptinus	3ǻ
+Caio Póncio Herénio|Gaius Pontius	3ǻ
+Gaius Pontius Herennius	3ǻ
+Gaius Popillius	3ǻ
+Caio Popílio Lenate|Gaius Popillius Laenas	2ǻ
+Caio Popeu Sabino|Gaius Poppaeus Sabinus	3ǻ
+Caio Pórcio Catão|Gaius Porcius Cato	3ǻ
+Caio Quíncio Cincinato|Gaius Quinctius Cincinnatus	3ǻ
+Gaius Rabirius	3Wǵǻ
+Gaius Rabirius Postumus	3ǻ
+Gaius Rabuleius	3ǻ
+Caio Rubélio Blando|Gaius Rubellius Blandus	3ǻ
+Gaius Sagurus Priscus	3ǻ
+Caius Sallustius Ajax|Gaius Sallustius Ajax	3pǻ
+Gaius Sallustius Crispus	3ǻ
+Caio Salústio Crispo Passieno|Gaius Sallustius Crispus Passienus	3ǻ
+Caio Salônio Matídio Patruino|Gaius Salonius Matidius Patruinus	3ǻ
+Gaius Saufeius	3ǻ
+Caio Escribônio Curião|Gaius Scribonius Curio	2ǻ
+Gaius Scribonius Curio	3ǻ
+Caio Semprônio Bleso|Gaius Sempronius Blaesus	3ǻ
+Gaius Sempronius Blaesus	3ǻ
+Gaius Sempronius Longus	3ǻ
+Gaius Sempronius Rutilus	3ǻ
+Caio Semprônio Tuditano|Gaius Sempronius Tuditanus	3ěǻ
+Caio Sêncio Saturnino|Gaius Sentius Saturninus	3ǻ
+Gaius Septimius Severus Aper	3ǻ
+Gaius Servilius Ahala	3ǻ
+Caio Servílio Estruto Aala|Gaius Servilius Structus Ahala|Gaius Servilius Ahala	2ǻ
+Caio Servílio Gêmino|Gaius Servilius Geminus	3ǻ
+Gaius Servilius Geminus	3ǻ
+Caio Servílio Gláucia|Gaius Servilius Glaucia	3ǻ
+Caio Servílio Aala|Gaius Servilius Structus Ahala	3ǻ
+Caio Servílio Axila|Gaius Servilius Structus Axilla	3ǻ
+Caio Servílio Tuca|Gaius Servilius Tucca	3ǻ
 Caio Sévio Lupo|Gaius Sevius Lupus	3r
+Caio Sestílio|Gaius Sextilius	3ǻ
+Caio Sêxtio Calvino|Gaius Sextius Calvinus	3ǻ
+Gaius Sextius Calvinus	3ǻ
 Gaius Shaver	3EĪ
+Gaius Silius	3ǻ
+Caio Sílio|Gaius Silius	3ǻ
+Caio Sósio|Gaius Sosius	2ǻ
 Gaius Stallius	3r
-Gaius Stertinius Xenophon	3Ĕ
-Caio Sulpício Galo|Gaius Sulpicius Gallus	3c
+Gaius Stertinius Xenophon	3Ĕǻ
+Caio Suetônio Paulino|Gaius Suetonius Paulinus	2ǻ
+Caio Sulpício Camerino|Gaius Sulpicius Camerinus	3ǻ
+Caio Sulpício Galba|Gaius Sulpicius Galba	3ǻ
+Gaius Sulpicius Galba	3ǻ
+Caio Sulpício Galo|Gaius Sulpicius Gallus|Gaius Sulpicius Galus	3cǻ
+Caio Sulpício Longo|Gaius Sulpicius Longus	3ǻ
+Caio Sulpício Patérculo|Gaius Sulpicius Paterculus	3ǻ
+Caio Sulpício Pético|Gaius Sulpicius Peticus	3ǻ
+Gaius Sulpicius Ursulus	3ǻ
+Gaius Tarquitius Priscus	3ǻ
+Caio Terentílio Arsa|Gaius Terentilius Harsa	3ǻ
+Gaius Terentius Istra	3ǻ
+Caio Terêncio Varrão|Gaius Terentius Varro	2ǻ
+Caio Trebônio|Gaius Trebonius	2ǻ
 Gaius Ummidius Actius Anicetus	3a
+Gaius Ummidius Durmius Quadratus	3ǻ
+Caio Umídio Quadrado Sertório Severo|Gaius Ummidius Quadratus Sertorius Severus	3ǻ
 Gai Valeri Anemestione|Gaius Valerius Anemption	3p
-Caio Valério Flaco|Gaius Valerius Flaccus	2W
-Caio Válgio Rufo|Gaius Valgius Rufus	3W
+Gaius Valerius Caburus	3ǻ
+Caio Calpetano Râncio Quirinal Valério Festo|Gaius Valerius Festus	3ǻ
+Caio Valério Flaco|Gaius Valerius Flaccus	2Wǵǻ
+Caio Valério Levino|Gaius Valerius Laevinus	3ǻ
+Caio Valério Potito|Gaius Valerius Potitus	3ǻ
+Caio Valério Potito Flaco|Gaius Valerius Potitus Flaccus	3ǻ
+Caio Valério Potito Voluso|Gaius Valerius Potitus Volusus	3ǻ
+Caio Valério Pudens|Gaius Valerius Pudens	3ǻ
+Caio Valério Severo|Gaius Valerius Severus	3ǻ
+Gaius Valerius Troucillus	3ǻ
+Caio Válgio Rufo|Gaius Valgius Rufus	3Wǵ
 Gaius Vettius Capitolinus	3p
+Caio Vécio Cossínio Rufino|Gaius Vettius Cossinius Rufinus	3ǻ
+Caio Vetuleno Cívica Cerial|Gaius Vettulenus Civica Cerialis	3ǻ
+Caio Vetúrio Cicurino|Gaius Veturius Cicurinus	3ǻ
+Caio Vetúrio Crasso Cicurino|Gaius Veturius Crassus Cicurinus	3ǻ
+Caio Vetúsio Gêmino Cicurino|Gaius Veturius Geminus Cicurinus	3ǻ
+Caio Víbio Pansa Cetroniano|Gaius Vibius Pansa Caetronianus	2ǻ
+Caio Víbio Póstumo|Gaius Vibius Postumus	3ǻ
 Gaius Vinius Fronto Asella	3W
+Caio Vipstano Aproniano|Gaius Vipstanus Apronianus	3ǻ
+Gaius Visellius Varro	3ǻ
+Gaius Vitorius Hosidius Geta	3ǻ
+Gaius Volteius Capito	3ǻ
+Gaius Volusenus	3ǻ
 Gaiutra Bahadur	3W
 G. Ai︠u︡urzana	3W
 Gai-Xia Yuan	3cy
-Gai Yang	3EF
+Gai Yang	3EFǬ
 Gai Yūki	3a
-Gai Zengchen	3CEF
+Gai Zengchen	3CEFǬ
 Gai Zhiwu	3E
-Gaizka Aiesa	3EFg
+Gaižiūnas	3Ȅ
+Gaizka Aiesa	3EFgǦ
 Gaizka Amondarain	3W
 Gaizka Argente	3EF
 Gaizka Arkarazo	3EF
 Gaizka Arostegi	3W
-Gaizka Bergara	3EF
-Gaizka Campos Bahillo	3EFg
+Gaizka Bergara	3EFǦ
+Gaizka Campos Bahillo	3EFgǦ
 Gaizka Fernández Soldevilla	3ě
-Gaizka García	3EFg
-Gaizka Garitano Aguirre	3CEF
-Gaizka Larrazabal	3EF
+Gaizka García	3EFgǦ
+Gaizka Garitano Aguirre	3CEFǦǯ
+Gaizka Larrazabal	3EFǦ
 Gaizka Lasa	3EĬ
 Gaizka Lejarreta	3EĬ
 Gaizka Maiza	3EK
-Gaizka Martínez	3EF
-Gaizka Mendieta	2Dmĥ
-Gaizka Saizar	3EF
+Gaizka Martínez	3EFǦ
+Gaizka Mendieta	2Dmĥǝ
+Gaizka Saizar	3EFǦ
 Gaizka Salazar	3mħ
-Gaizka Toquero	2EF
+Gaizka Toquero	2EFǦǮ
 Gaizka Urresti	3d

@@ -30,8 +30,8 @@ Ikbulat	3L
 Ikcha	3r
 IKEA	1M
 IKEA Museum|IKEA	3Bu
-Lake Ikeda|Ikeda	3L
 Mount Ikeda|Ikeda	3m
+Lake Ikeda|Ikeda	3L
 Ikeda Castle|Ikeda	3Bk
 Ikeda Bridge|Ikeda	3Bo
 Ikeda	3ań
@@ -106,9 +106,9 @@ IKOB International Art Centre East Belgium|IKOB	3Bu
 IK Oddevold	3Ot
 Ikole-Ekiti	3cfš
 Ikom	3cf
-Mount Ikoma|Ikoma	2m
-Japanese cruiser Ikoma|Ikoma	3N
 Japanese aircraft carrier Ikoma|Ikoma	3N
+Japanese cruiser Ikoma|Ikoma	3N
+Mount Ikoma|Ikoma	2m
 Ikoma	3ań
 Ikoma Furusato Museum|Ikoma Furusato	3u
 Ikoma Maru	3N

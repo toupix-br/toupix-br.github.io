@@ -1,16 +1,19 @@
-SV 08 Steinach	3Ot
-SV 09 Arnstadt	3Ot
-SV 09 Staßfurt	3Ot
-SV Alfeld|SV 1858 Alfeld/Leine	3Ot
-SV 1883 Schwarza	3Ot
-SV 1899 Mühlhausen	3Ot
-SV 1907 Linden	3Ot
-SV 1919 Bernbach	3Ot
+SV 08 Steinach	3Otǀ
+SV 09 Arnstadt	3Otǀ
+SV 09 Hofheim	3ǀ
+SV 09 Staßfurt	3Otǀ
+SV Alfeld|SV 1858 Alfeld/Leine	3Otǀ
+SV 1873 Süd Nürnberg	3ǀ
+SV 1883 Schwarza	3Otǀ
+SV 1899 Mühlhausen	3Otǀ
+SV 1907 Linden	3Otǀ
+SV 1919 Bernbach	3Otǀ
 SV 1919 Neufahrwasser	3t
-SV 33 Klettendorf	3Ot
-SV 67 Weinberg	3Ot
-SV 98 Schwetzingen	3Ot
-SVA Bad Hersfeld	3Ot
+SV 1920 Geinsheim	3ǀ
+SV 33 Klettendorf	3Otǀ
+SV 67 Weinberg	3Otǀ
+SV 98 Schwetzingen	3Otǀ
+SVA Bad Hersfeld	3Otǀ
 Švábův kopec	3m
 Svadfjellet	3m
 SV Admira Wiener Neustadt	3Ot
@@ -22,14 +25,14 @@ Svaipa	3m
 Svákov	3T
 Svalbard Church|Svalbard	3Bg
 Svalbard Museum|Svalbard	3Bu
-SV Alemannia Waldalgesheim	3Ot
-SV Algermissen	3Ot
+SV Alemannia Waldalgesheim	3Otǀ
+SV Algermissen	3Otǀ
 Svalia River|Svalia	3r
 SV Allenstein	3t
 Svalöv	3ceŶ
-SV Alsenborn	3Ot
+SV Alsenborn	3Otǀ
 Svalsta	3ceŶ
-SV Altlüdersdorf	3Ot
+SV Altlüdersdorf	3Otǀ
 Svalyava	3ceƅ
 Švamberk Castle|Švamberk	3Bk
 Svånåtindene	3m
@@ -58,15 +61,15 @@ Svanvik Church|Svanvik	3Bg
 Svapa	2r
 SVA Papendorp	3t
 Svara	3r
-SV ARC|ARC	3Ot
+SV ARC|ARC	3Otǁ
 Švarcava|Černá	3r
 Švarcenštajn Castle|Švarcenštajn	3k
 Svärdsjö	3ceŶ
 Svärdsö	3i
 SV Argo	3N
-SV Argon	3Ot
+SV Argon	3Otǁ
 SV Arminen	3Ot
-SV Arminia Hannover	3Ot
+SV Arminia Hannover	3Otǀ
 Svarotva	3r
 Sport Vereniging Arsenal|S.V. Arsenal	3t
 Svarstad Church|Svarstad	3Bg
@@ -121,7 +124,7 @@ Svatá hora	3m
 Svatá Kateřina	3m
 Svatava	3cerģ
 Svatkovo	3ceŲ
-SV Atlas Delmenhorst	3Ot
+SV Atlas Delmenhorst	3Otǀ
 Svatobor	3BTm
 Svatojánský most	3Bo
 Svatolikha	3r
@@ -133,7 +136,7 @@ Svatsum Church|Svatsum	3Bg
 Svätý Anton	3ceŷ
 Svätý Jur	3ceŷ
 Svatý Kopeček	3T
-SV Auersmacher	3Ot
+SV Auersmacher	3Otǀ
 Sportverein Austria Salzburg|SV Austria Salzburg	1O
 SV AWC	3t
 Svay Chek	3acŇ
@@ -141,53 +144,58 @@ Svay Rieng Stadium|Svay Rieng	3E
 Svay Rieng	3ac
 Svay Rieng Football Club|Preah Khan Reach Svay Rieng F.C.|Preah Khan Reach Svay Rieng	2t
 Svay Teab	3acŇ
-SV Babberich	3Ot
-Sportverein Babelsberg 1903|SV Babelsberg 03	2Ot
+SV Babberich	3Otǁ
+Sportverein Babelsberg 1903|SV Babelsberg 03	2Otǀ
 SV Bad Aussee	3Ot
-SV Baesweiler 09	3Ot
-SV Bavenstedt	3Ot
+SV Baesweiler 09	3Otǀ
+SV Bavenstedt	3Otǀ
 S.V. Belisia Bilzen	3Ot
-SV Bergisch Gladbach 09	3Ot
-SV Beuel 06	3Ot
-SV Blau-Gelb Berlin	3Ot
-SV Blau-Weiß 90 Neustadt	3Ot
-SV Blau-Weiss Alsdorf	3Ot
-SV Blau-Weiss Berlin	3Ot
+SV Bergisch Gladbach 09	3Otǀ
+SV Beuel 06	3Otǀ
+SV Blau-Gelb Berlin	3Otǀ
+SV Blau-Weiß 90 Neustadt	3Otǀ
+SV Blau-Weiss Alsdorf	3Otǀ
+SV Blau-Weiss Berlin	3Otǀ
 SV Blerick	3t
 SV Blitz Breslau	3t
-SV Böblingen	3Ot
-SV Bonlanden	3Ot
-SV Borussia 06 Hildeshiem	3Ot
-SV Borussia-Preußen Stettin	3Ot
+SV Böblingen	3Otǀ
+SV Bockum-Hövel	3ǀ
+SV Bonlanden	3Otǀ
+SV Borussia 06 Hildeshiem	3Otǀ
+SV Borussia-Preußen Stettin	3Otǀ
 Sport Vereniging Boskamp|SV Boskamp	3t
 Sport Vereniging Botopasi|S.V. Botopasi	3t
 SV Braakhuizen	3t
 SV Brandenburg 01 Dresden	3t
 Sport Vereniging Brazil Juniors|SV Brazil Juniors	3bt
-Sport Vereniging Britannia|SV Britannia	3Ot
+Sport Vereniging Britannia|SV Britannia	3Otǁ
 S.V. Broki	3t
-Bubali Sport Club|SV Bubali	3Ot
-SV Buchonia Flieden	3Ot
+Bubali Sport Club|SV Bubali	3Otǁ
+SV Buchonia Flieden	3Otǀ
 SV Bürmoos	3Ot
-SV Cainsdorf	3Ot
+SV Cainsdorf	3Otǀ
 Sport Vereniging Caiquetio|SV Caiquetio	3t
+SV Castrop 02	3ǀ
+SV Chemie Guben	3ǀ
 SV Concordia Königsberg	3t
 S.V. Coronie Boys	3t
+SV Corso 02 Leipzig	3ǀ
 SV Cosmos	3t
 SV Cöthen 02	3t
-SV Curslack-Neuengamme	3Ot
+SV Curslack-Neuengamme	3Otǀ
 S.V. Cynthia Woods	3N
 Sport Vereniging Dakota|SV Dakota	3t
-Sportverein Darmstadt 98|SV Darmstadt 98	1Ot
+Sportverein Darmstadt 98|SV Darmstadt 98	1Otǀ
+SV De Braak	3ǁ
 Sport Vereniging Deportivo Nacional|SV Deportivo Nacional	3t
-SV Dessau 05	3Ot
+SV Dessau 05	3Otǀ
 SV Deurne	3t
 S.V. Deva Boys	3t
 SV DFS	3t
 SV Die Haghe	3t
 SV Donau Wien	3Ot
 SV DOSKO	3t
-SV Drochtersen/Assel	3Ot
+SV Drochtersen/Assel	3Otǀ
 SV DSO	3t
 Sv. Duh	3ce
 Svea	3N
@@ -213,7 +221,7 @@ Svegs IK	3Ot
 Svegs kyrka	3g
 Svegssjön	3L
 Švehlův most	3Bo
-SV Eichede	3Ot
+SV Eichede	3Otǀ
 Sveidalsnosi	3m
 Sveifluháls	3m
 Sveigen	3m
@@ -221,8 +229,9 @@ FK Sveikata|Sveikata	3Ot
 Sveinkollen	3m
 Sveinsheii	3m
 Sveinstindur	3m
-SV Eintracht 08 Osnabrück	3Ot
-SV Eintracht Trier 05	2Ot
+SV Eintracht 08 Osnabrück	3Otǀ
+SV Eintracht Lollar	3ǀ
+SV Eintracht Trier 05	2Otǀ
 Sveio Church|Sveio	3Bg
 Sveio	3NceŤ
 Svejbæk	3ceĥ
@@ -235,10 +244,11 @@ Svellnuten Peak|Svellnuten	3m
 Svelmø	3i
 SV Eltanin	3N
 Svelten Peak|Svelten	3m
-SpVgg 07 Elversberg Saar|SV Elversberg	2O
+SpVgg 07 Elversberg Saar|SV Elversberg	2Oǀ
 Svelvik Church|Svelvik	3Bg
 Svelvik	3NceŤ
 Svelviksund	3N
+SV Elz	3ǀ
 Sven’	3ceŲ
 Švenčionėliai	3ceŐ
 Švenčionys	3ceŐ
@@ -284,8 +294,8 @@ Sverige S-1	3N
 Sveriges Fängelsemuseum	3u
 Sveriges holme	3i
 Sverkunya	3r
-SV Erlbach	3Ot
-SV Erle 08	3Ot
+SV Erlbach	3Otǀ
+SV Erle 08	3Otǀ
 Sverre Peak|Sverre	3m
 Sverrefjellet	3m
 Sverresborg	3Bk
@@ -384,34 +394,37 @@ Svetvinčenat	3ceĹ
 Svetyolka	3r
 Sport Vereniging Excelsior|SV Excelsior	3t
 Svezheye Ozero	3L
-SV Falkensee-Finkenkrug	3Ot
+SV Falkensee-Finkenkrug	3Otǀ
 SV Feldkirchen	3Ot
-SV Fortuna Leipzig 02	3Ot
-SV Fortuna Magdeburg	3Ot
-SV Friedrichsort	3Ot
+SV Fortuna Leipzig 02	3Otǀ
+SV Fortuna Magdeburg	3Otǀ
+SV Friedrichsort	3Otǀ
 Sv. Georgi Ambelinski, Asenovgrad	3g
-SV Germania Bietigheim 1909	3Ot
-SV Germania Bietigheim Baden	3Ot
-SV Germania Schöneiche	3Ot
-SVG Göttingen 07	3Ot
+SV Germania Bietigheim 1909	3Otǀ
+SV Germania Bietigheim Baden	3Otǀ
+SV Germania Schöneiche	3Otǀ
+SVG Göttingen 07	3Otǀ
+SV Glückauf Bleicherode	3ǀ
 SV Gmunden	3Ot
-SV Gonsenheim	3Ot
+SV Gonsenheim	3Otǀ
 SVG Reichenau	3Ot
 SV Grieskirchen	3Ot
 SV Grödig	2O
-Grün-Weiß Lübben|SV Grün-Weiß Lübben	3Ot
+Grün-Weiß Lübben|SV Grün-Weiß Lübben	3Otǀ
+SV Haidlfing	3ǀ
 SV Haitzendorf	3Ot
 SV Hall	3Ot
-SV Halstenbek-Rellingen	3Ot
+SV Halstenbek-Rellingen	3Otǀ
 SV Haulerwijk	3t
-SV Heidingsfeld	3Ot
-SV Heimstetten	3Ot
-SV Hermsdorf	3Ot
+SV Heidingsfeld	3Otǀ
+SV Heimstetten	3Otǀ
+SV Hermsdorf	3Otǀ
 SV Highflyer	3N
 SV Hindenburg Allenstein	3t
 SV-Hochhaus	3ABT
+SV Holthausen/Biene	3ǀ
 SV Höngg	3Ot
-SV Hönnepel-Niedermörmter	3Ot
+SV Hönnepel-Niedermörmter	3Otǀ
 SV Honselersdijk	3t
 SV Horn	2Ot
 SV Huizen	3t
@@ -518,45 +531,47 @@ SV Jong Ambon	3t
 Sport Vereniging Jong Aruba|SV Jong Aruba	3t
 Sport Vereniging Jong Rambaan|S.V. Jong Rambaan	3t
 SV Juventud Tanki Leendert	3t
-SV Juventus	3Ot
+SV Juventus	3Otǁ
 SV Kamal Dewaker	3t
 SV Kampong	3t
-SVK Beiertheim	3Ot
-SV Kickers Pforzheim	3Ot
-SV Kirchanschöring	3Ot
-Sport Vereniging La Fama|SV La Fama	3Ot
+SVK Beiertheim	3Otǀ
+SV Kickers Pforzheim	3Otǀ
+SV Kirchanschöring	3Otǀ
+Sport Vereniging La Fama|SV La Fama	3Otǁ
 SV Lafnitz	3Ot
 SV Langenrohr	3Ot
+SV Leipzig Nordwest	3ǀ
 SV Leobendorf	3Ot
 Sport Vereniging Leo Victor|SV Leo Victor	3t
 SVL Flavia Solva	3Ot
-SV Lichtenberg 47	3Ot
-SV Limburgia	3Ot
-SV Lindenau 1848	3Ot
-SV Linx	3Ot
-SV Lippstadt 08	3Ot
-SV Lipsia 93	3Ot
-SV Lurup	3Ot
+SV Lichtenberg 47	3Otǀ
+SV Limburgia	3Otǁ
+SV Lindenau 1848	3Otǀ
+SV Linx	3Otǀ
+SV Lippstadt 08	3Otǀ
+SV Lipsia 93	3Otǀ
+SV Lurup	3Otǀ
 SV Lyss	3Ot
 SV Marken	3t
 Sportverein Mattersburg|SV Mattersburg	2O
 SV Meerssen	3t
-SV Mehring	3Ot
-SV Memmelsdorf	3Ot
-SV Meppen	2Ot
-SV Merseburg 99	3Ot
-SV Mettlach	3Ot
-SV Morlautern	3Ot
-SV Motor Altenburg	3Ot
+SV Mehring	3Otǀ
+SV Memmelsdorf	3Otǀ
+SV Meppen	2Otǀ
+SV Merseburg 99	3Otǀ
+SV Mettlach	3Otǀ
+SV Mitterteich	3ǀ
+SV Morlautern	3Otǀ
+SV Motor Altenburg	3Otǀ
 SV Muttenz	3Ot
 SV Neulengbach	3t
 SV Nieuw Sloten	3t
 SV Nieuw Utrecht	3t
 SV Nootdorp	3t
-SV Norden-Nordwest	3Ot
-SV Nord Wedding 1893	3Ot
+SV Norden-Nordwest	3Otǀ
+SV Nord Wedding 1893	3Otǀ
 Sport Vereniging Notch|S.V. Notch	3t
-SVN Zweibrücken	3Ot
+SVN Zweibrücken	3Otǀ
 Svobod	3r
 NK Svoboda|Svoboda	3Ot
 Svoboda	3MN
@@ -570,12 +585,12 @@ Svodín	3ceŷ
 Svodna	3ceč
 Svoge	3ceđ
 Svoge Knoll	3m
-SVO Germaringen	3Ot
+SVO Germaringen	3Otǀ
 Svogerslev	3ceĥ
 Svojanov Castle|Svojanov	3Bk
 Svojat	3ceč
 Svojkov Castle|Svojkov	3k
-SV Olbernhau	3Ot
+SV Olbernhau	3Otǀ
 Svolhusgreini	3m
 Svoĺna	3r
 Svolvær Church|Svolvær	3Bg
@@ -596,7 +611,7 @@ SV Paul	3N
 Sv. Petka Nova, Plovdiv	3g
 SV Poortugaal	3t
 S.V. Prakash	3t
-SV Prussia Elsterwerda	3Ot
+SV Prussia Elsterwerda	3Otǀ
 SV Prussia-Samland Königsberg	3t
 Racing Club Aruba|SV Racing Club Aruba	3t
 Švrakava	3r
@@ -609,65 +624,74 @@ Svrčin	3Bk
 Svrčinník	3m
 Svrčov Castle|Svrčov	3k
 S/V Rembrandt van Rijn	3N
-SV Rhenania Würselen 05	3Ot
+SV Rhenania Würselen 05	3Otǀ
 SV Ried	2O
+SV Rijssen	3ǁ
 SV River Plate Aruba	2t
 Svrljig	3ceű
 Svrljig Mountains	3m
 Svrljiški Timok	3r
 Sport Vereniging Robinhood|S.V. Robinhood	2t
-SV Röchling Völklingen 06|SV Röchling Völklingen	3Ot
-SV Rödinghausen	3Ot
-SV Roßbach/Wied|SV Roßbach/Verscheid	3Ot
-SV Rotthausen	3Ot
-SV Rot-Weiß Hadamar	3Ot
+SV Röchling Völklingen 06|SV Röchling Völklingen	3Otǀ
+SV Rödinghausen	3Otǀ
+SV Roßbach/Wied|SV Roßbach/Verscheid	3Otǀ
+SV Rotthausen	3Otǀ
+SV Rot-Weiß Hadamar	3Otǀ
+SV Rot-Weiss Wittlich	3ǀ
 Svršata Vela	3i
+SV Rugenbergen	3ǀ
 Svrzo's House	3Bu
 SV Saestum	3t
-SV Salamander Türkheim	3Ot
-Sportverein 1916 Sandhausen|SV Sandhausen	2O
+SV Salamander Türkheim	3Otǀ
+Sportverein 1916 Sandhausen|SV Sandhausen	2Oǀ
 Sport Vereniging Santos|S.V. Santos	3t
 SV Schaffhausen	3Ot
-SV Schalding-Heining	3Ot
-SV Schermbeck	3Ot
-SV Schott Jena	3Ot
-SV Schwarz-Rot Neustadt	3Ot
+SV Schalding-Heining	3Otǀ
+SV Schermbeck	3Otǀ
+SV Schmöckwitz-Eichwalde	3ǀ
+SV Schott Jena	3Otǀ
+SV Schwarz-Rot Neustadt	3Otǀ
 SV Schwechat	3Ot
 SV Seekirchen 1945	3Ot
-SV Seligenporten	3Ot
+SV Seligenporten	3Otǀ
 Surinaam National Leger|SV SNL	3t
-SV Sodingen	3Ot
+SV Sodingen	3Otǀ
 SV Someren	3t
 SV Sophia	3t
-SV Spakenburg	3Ot
-SV Spielberg	3Ot
+SV Spakenburg	3Otǁ
+SV Spielberg	3Otǀ
 SV Spittal	3Ot
 Sport Vereniging Sportboys|SV Sportboys	3t
-SV Stahl Thale	3Ot
-SV Stahl Unterwellenborn	3Ot
+SV Stahl Thale	3Otǀ
+SV Stahl Unterwellenborn	3Otǀ
 SV Stegersbach	3Ot
-SV Stern Breslau	3Ot
-SV Stern Britz 1889	3Ot
-SV St. Ingbert 1945	3Ot
+SV Stern Breslau	3Otǀ
+SV Stern Britz 1889	3Otǀ
+SV St. Ingbert 1945	3Otǀ
 SV Stockerau	3Ot
-SV Straelen	3Ot
+SV Straelen	3Otǀ
+SV Stralau 10	3ǀ
 SV Stripfing	3Ot
 S.V. S.U.B.T.	3t
-SV Süden Forst	3Ot
+SV Süden Forst	3Otǀ
 SV Sunny Point	3t
 SV Tahitie	3t
-SV Tasmania Berlin	3Ot
+SV Tasmania Berlin	3Otǀ
 SV Tenacious	3N
 SV Terrasvogels	3t
+SV Texel	3ǁ
 SV The Brothers	3t
 S.V. The Young Rhythm	3t
 SV TONEGO	3t
 SV TOP	3t
 Sport Vereniging Transvaal|S.V. Transvaal	2t
+SV Triborgh	3ǁ
 Sv. Trojica v Slov. Goricah	3ce
 Sport Vereniging Trupial|SV Trupial	3t
 Sport Vereniging Tuna|S.V. Tuna	3t
-SV Türkspor Bremen-Nord	3Ot
+SV Türkgücü-Ataspor München|SV Türk Gücü München	3ǀ
+SV Türkspor Bremen-Nord	3Otǀ
+SV Unter-Flockenbach	3ǀ
 SV Urfahr	3Ot
 SV Urk	3t
 S.V. Uruguay	3t
@@ -675,24 +699,27 @@ SV VELO Wateringen	3t
 SV Venray	3t
 S.V. VESTA	3t
 SV Victoria 96 Magdeburg	3t
-SV Victoria Köln	3Ot
+SV Victoria Köln	3Otǀ
 S.V. Victory Boys	3t
-SV Viktoria Preußen 07	3Ot
-Sport Vereniging Vitesse|SV Vitesse	3Ot
+SV Viktoria Preußen 07	3Otǀ
+Sport Vereniging Vitesse|SV Vitesse	3Otǁ
 Suriname Voetball Voorwaarts|SV Voorwaarts	3t
-SVV Scheveningen	3Ot
-SV Waldhof Mannheim	2O
+SV Vötting-Weihenstephan	3ǀ
+SVV Scheveningen	3Otǁ
+SV Wacker Nürnberg	3ǀ
+SV Waldhof Mannheim	2Oǀ
 SV Wallern	3Ot
 SV Wals-Grünau	3Ot
-SV Warnemünde Fußball	3Ot
-Sportverein Wehen Wiesbaden|SV Wehen Wiesbaden	2O
-SV Wehen Wiesbaden II	3Ot
-SV Weisenau	3Ot
+SV Warnemünde Fußball	3Otǀ
+Sportverein Wehen Wiesbaden|SV Wehen Wiesbaden	2Oǀ
+SV Wehen Wiesbaden II	3Otǀ
+SV Weil	3ǀ
+SV Weisenau	3Otǀ
 SV Werder Bremen	2t
 SV Werder Bremen II	3t
 SV Wienerberg	3Ot
-SV Wiesbaden	3Ot
-SV Wilhelmshaven	3Ot
+SV Wiesbaden	3Otǀ
+SV Wilhelmshaven	3Otǀ
 SV Wörgl	3Ot
 SV Würmla	3Ot
 S/v Yankee Clipper	3N
@@ -710,9 +737,10 @@ Svyatoy Georgiy Pobedonosets	3N
 Svyatoy Vladimir	3N
 Svyatozero	3L
 Švýcárna	3u
-SK Yesilyurt 07|SV Yeşilyurt|Yesilyurt 07	3Ot
+SK Yesilyurt 07|SV Yeşilyurt|Yesilyurt 07	3Otǀ
 Svyetlahorsk	3ceĕ
 Svynya	3r
 SV Young Boys	3t
+SV Zeitlarn	3ǀ
 SV Zulte-Waregem	2O
-SV Zwaluwen Wierden	3Ot
+SV Zwaluwen Wierden	3Otǁ

@@ -1,7 +1,7 @@
 CAB	3t
 Caba	3acŪ
-Rio Cabaçal|Cabaçal River|Cabaçal	3R
 Ilha do Cabaçal|Cabaçal island|Cabaçal	3I
+Rio Cabaçal|Cabaçal River|Cabaçal	3R
 Cabacao	3acŪ
 Ilha Cabaceira|Cabaceira	3I
 Cabacuñgan	3acŪ
@@ -71,7 +71,7 @@ Cabarruyan Island|Cabarruyan	3i
 Cabarte	3M
 Cabas Castle|Cabas	3Bk
 Cabasse	3ceĮ
-Cercle Athlétique Bastiais|CA Bastia	2Ot
+Cercle Athlétique Bastiais|CA Bastia	2Otǀ
 Cabatang	3acŪ
 CA Batna	2t
 Cabatuan	2acŪ
@@ -178,8 +178,8 @@ Rio Cabii|Cabii River|Cabii	3r
 Cabilao Island|Cabilao	3i
 Cabilao	3acŪ
 Cabilauan	3acŪ
-The Cabildo	3Bu
 USS Cabildo|Cabildo	3N
+The Cabildo	3Bu
 Cabildo de Buenos Aires|Cabildo of Buenos Aires	2Bu
 CABIN	3M
 Cabin Creek Covered Bridge|Cabin Creek Covered	3o
@@ -244,9 +244,9 @@ Cabot's Pueblo Museum|Cabot's Pueblo	3u
 Cabot Tower	3BT
 Cabouco	3ceŭ
 Cabourg	3ceĮ
+Ilha Cabo Verde|Cabo Verde	3I
 Universidade de Cabo Verde|University of Cape Verde|Cabo Verde	3U
 Rio Cabo Verde|Cabo Verde River|Cabo Verde	3R
-Ilha Cabo Verde|Cabo Verde	3I
 Cabo Wabo	3M
 The Cabox	3m
 Cabra Corral Reservoir	3L
@@ -258,10 +258,10 @@ Cabral	3cĦ
 Cabrales Island|Cabrales	3i
 Čabranka	2r
 Cabra Número Uno	3cŨ
-Cabras Island|Cabras	3i
-Isla de Cabras|Cabras	3i
 Ilha das Cabras|Cabras	3Ii
 Ilhas das Cabras|Cabras	3I
+Cabras Island|Cabras	3i
+Isla de Cabras|Cabras	3i
 Cabras	3ceł
 Ilhéus das Cabras|Cabras Islets	3i
 Cabre	3m
@@ -270,8 +270,8 @@ Cabredo	3ceī
 Cabrejas del Campo	3ceī
 Cabrejas del Pinar	3ceī
 Cabrenç Towers	3Bk
-Cabrera	2cmsğĦ
 Arquipélago de Cabrera|Cabrera National Park|Cabrera	2BPi
+Cabrera	2cmsğĦ
 Cabrera River|Cabrera	3r
 Cabrera de Mar	3ceī
 Cabrera Nunatak	3m

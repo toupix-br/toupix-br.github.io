@@ -88,8 +88,8 @@ Lac Allemand|Allemand	3L
 Lac des Allemands|Allemands	3L
 Allemanskerk	3g
 Allemette	3r
-Allen Peak|Allen	3m
 Mount Allen|Allen	2m
+Allen Peak|Allen	3m
 Rio Allen|Allen River|Allen|River Allen	3r
 Allen Mountain|Allen	3m
 USS Allen|Allen	3N
@@ -99,8 +99,8 @@ Museu Allen|Allen	3Bu
 Allen	2MasĉŪƇ
 Allen University|Allen	3U
 Allenburg Church|Allenburg	3Bg
-Ponte Allenby|Allenby Bridge|Allenby	2Bo
 Monte Allenby|Mount Allenby|Allenby	3m
+Ponte Allenby|Allenby Bridge|Allenby	2Bo
 Allenby Square Clock Tower	3T
 Allen County Museum|Allen County	3Bu
 Allen County Jail	3u
@@ -179,7 +179,7 @@ All Hallows Twickenham	3g
 Allhaming	3ceĊ
 Allhartsberg	3ceĊ
 Allia	2r
-Alliança Football Club	3bt
+Alliança Football Club	3btǃ
 HMS Alliance|Alliance	3BNu
 USS Alliance|Alliance	3N
 Alliance University|Alliance	3U
@@ -230,9 +230,9 @@ HMS Allington Castle|HMS Allington|Allington Castle	3N
 USS Allioth|Allioth	3N
 Allipén River|Allipén	3r
 Allirahu	3i
+Mount Allison|Allison	3m
 Allison	3cmnƇƙ
 Allison Peak|Allison	3m
-Mount Allison|Allison	3m
 Allison Park	3cnƇ
 Universidade Mount Allison|Mount Allison University|Mount Allison|Allison University	3U
 Alliste	3ceł
@@ -488,6 +488,6 @@ Al Lusail	3N
 Ilha Alluttoq|Alluttoq Island|Alluttoq	3i
 Allview	3M
 Ally Fashion	3M
-Allyn River|Allyn	3r
 Mount Allyn|Allyn	3m
+Allyn River|Allyn	3r
 Allyn	3cnƇƵ

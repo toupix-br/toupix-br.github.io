@@ -435,7 +435,8 @@ Museu de Portimão|Portimão Museum|Portimão	3u
 Portimão	3ce
 Ponte Ferroviária de Portimão|Portimão Railway Bridge|Ferroviária de Portimão|Portimão Railway	3Bo
 Portimojärvi	3L
-Portimonense Sporting Clube|Portimonense S.C.	2O
+Portimonense Sporting Clube|Portimonense S.C.	2Oǁ
+Portimonense S.C.	3ǁ
 Portinari Chapel	3Bg
 Portiragnes	3ceĮ
 Port Isabel	3cnƇƲ
@@ -529,13 +530,13 @@ Portnipa Peak|Portnipa	3m
 Port Nolloth	3cfƍ
 Port Norris	3cnƇƨ
 Portnyagino Lake|Portnyagino	3L
-Futebol Clube do Porto|FC Porto|Porto	1Obt
+Futebol Clube do Porto|FC Porto|Porto	1Obtǁǃ
 Sé do Porto|Porto Cathedral|Porto	2Bg
 Museu Joaquim José Felizardo|Museu de Porto Alegre Joaquim Felizardo|Joaquim José Felizardo|Porto Alegre Joaquim Felizardo	3Bu
-Porto Alegre Pumpkins	3bt
+Porto Alegre Pumpkins	3btǃ
 Templo de Porto Alegre|Porto Alegre Temple	3Bg
 Porto Azzurro	3ceł
-Futebol Clube do Porto B|FC Porto B|Porto B	3Ot
+Futebol Clube do Porto B|FC Porto B|Porto B	3Otǁ
 Pôrto Barra do Ivinheima	3c
 Portobelillo	3cŨ
 Portobello Bridge|Portobello	3o
@@ -643,7 +644,8 @@ Museu do Carro Eléctrico|Porto Tram Museum|Carro Eléctrico|Porto Tram	3Bu
 Porto União	3c
 Porto Valtravaglia	3ceł
 Porto-Vecchio	3ceĮ
-Porto Velho Futebol Clube	3bt
+Porto Velho Esporte Clube|Gazin Porto Velho Esporte Clube	3ǂ
+Porto Velho Futebol Clube	3btǂ
 Portovelo	3csĨ
 Portovenere	3ceł
 Portoviejo	3cs
@@ -725,7 +727,7 @@ Portugalete	3ceī
 Seleção Portuguesa de Futebol|Portugal men's national football team	1t
 Pórtugos	3ceī
 Portuguesa Fútbol Club|Portuguesa FC|Portuguesa	2tĀ
-Portuguesa Futebol Clube|Portuguesa FC	3bt
+Portuguesa Futebol Clube|Portuguesa FC	3btǂ
 Portuguesa River	3r
 Portugués de Gálvez	3cnŜ
 Museu Português de San José|Portuguese Historical Museum|Português de San José|Portuguese Historical	3Bu

@@ -44,8 +44,8 @@ Syayvanteyakha	3r
 Síbaris|Sybaris	2Bu
 Syberg	3m
 SY Bieszczady	3N
-Sybil Island|Sybil	3i
 SS Sybil|Sybil	3N
+Sybil Island|Sybil	3i
 Sybillenort Castle|Sybillenort	3Bk
 Sybiraków Bridge in Opole	3o
 USCGC Sycamore|Sycamore	3N
@@ -71,8 +71,8 @@ Sydenham Lake|Sydenham	3L
 Sydenham Street United Church|Sydenham Street United	3g
 Sydfart	3BNu
 Sydhavsøerne	3i
-HMAS Sydney|Sydney	2N
 Museu de Sydney|Museum of Sydney|Sydney	3Bu
+HMAS Sydney|Sydney	2N
 Sydney Falls|Sydney	3BC
 Sydney Lake|Sydney	3L
 Sydney Island|Sydney	3i
@@ -161,10 +161,10 @@ Sylvan Peak|Sylvan	3m
 USS Sylvan Arrow|Sylvan Arrow	3N
 Sylvan Beach	3cnƇƫ
 RMS Sylvania|Sylvania	3N
+SS Sylvania|Sylvania	3N
 Mount Sylvania|Sylvania	3m
 USS Sylvania|Sylvania	3N
 Sylvania	2McnƇƐƗ
-SS Sylvania|Sylvania	3N
 Sylvania Tablemount	3m
 Sylvan Springs	3cnƇƐ
 Sylva-Rassokha	3r
@@ -176,7 +176,7 @@ Sylvesterkapelle	3g
 HMS Sylvia|Sylvia	3N
 Sylvia Falls|Sylvia	3C
 USS Sylvia|Sylvia	3N
-SC Sylvia Ebersdorf|Sylvia Ebersdorf	3Ot
+SC Sylvia Ebersdorf|Sylvia Ebersdorf	3Otǀ
 Sylvitsa	3r
 Sylvöjärvi	3L
 Sylyol	3r
@@ -328,9 +328,9 @@ Syrda	3r
 Rio Sir Dária|Syr Darya|Sir Dária	1r
 Syrdenka	3r
 Syre	2r
+SS Syren|Syren	3N
 HMS Syren|Syren	3N
 USS Syren|Syren	3N
-SS Syren|Syren	3N
 Syrena|FSO Syrena	2M
 Syreny Bridge|Syreny	3o
 Syrets	3r

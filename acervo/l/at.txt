@@ -34,12 +34,12 @@ Atakent	3acŋ
 Atakora River|Atakora	3r
 Atakpamé	3cf
 Atakule	2BT
+Ilha da Atalaia|Atalaia	3I
+Ilha de Atalaia|Atalaia	3I
+Praia de Atalaia|Atalaia	3p
 Igreja da Atalaia|Church of Atalaia|Atalaia	3g
 Pico da Atalaia|Atalaia	3m
 Atalaia	2Tceŭ
-Praia de Atalaia|Atalaia	3p
-Ilha da Atalaia|Atalaia	3I
-Ilha de Atalaia|Atalaia	3I
 Atalaia de Candaira	3T
 Atalaia Magra	3BT
 Praia de Atalaia Velha|Atalaia Velha	3p
@@ -114,16 +114,16 @@ Atarrabia	3ceī
 Atascadero	3cnƇƓ
 Atascocita	3cnƇ
 Ataşehir	2acƃ
-Ataşehir Belediyesi SK	3t
+Ataşehir Belediyesi SK	3tǁ
 Castelo de Atashghah|Atashgah Castle|Atashghah|Atashgah	3Bk
 Atashgah Waterfall	3C
 Mount Atashkadeh|Atashkadeh	3m
 FC Ata-Spor Bishkek|Ata-Spor Bishkek	3t
 Atasta	3cnŜ
 Atasu	3acrŋ
+Universidade de Atatürk|Atatürk University|Atatürk	3U
 Atatürk Bridge|Atatürk	2Bo
 Atatürk Museum|Atatürk|Atatürk Müzesi	2Bu
-Universidade de Atatürk|Atatürk University|Atatürk	3U
 The Atatürk and War of Independence Museum|Atatürk ve Kurtuluş Savaşı Müzesi|The Atatürk and War of Independence	3Bu
 Atatürk Memorial Museum|Atatürk Anı Müzesi|Atatürk Memorial	3u
 Estádio Atatürk de Bursa|Bursa Atatürk Stadium|Atatürk de Bursa|Bursa Atatürk	2E
@@ -156,7 +156,7 @@ At-Bashi River|At-Bashi	3r
 At-Bashi	3acņ
 ATB-Market	2M
 Atburgazı	3acƃ
-ATC '65	3Ot
+ATC '65	3Otǁ
 Atça	3acƃ
 Rio Atchafalaya|Atchafalaya River|Atchafalaya	2r
 Ponte Atchafalaya Basin|Atchafalaya Basin Bridge|Atchafalaya Basin	3Bo
@@ -239,11 +239,11 @@ A. T. Gifford	3N
 USS Atglen|Atglen	3N
 Atglen	3cnƇƯ
 Ath	3ce
+Mount Athabasca|Athabasca	2m
+Universidade do Athabasca|Athabasca University|Athabasca	2U
 Lago Athabasca|Lake Athabasca|Athabasca	1L
 Rio Athabasca|Athabasca River|Athabasca	1r
-Mount Athabasca|Athabasca	2m
 Cataratas Athabasca|Athabasca Falls|Athabasca	2BC
-Universidade do Athabasca|Athabasca University|Athabasca	2U
 Athabasca	3NcnĖ
 HMCS Athabaskan|Athabaskan	2N
 Āthagarh	3acĿ
@@ -284,9 +284,9 @@ Athersley Recreation F.C.|Athersley Recreation	3Otā
 HMS Atherstone|Atherstone	3N
 Atherstone	3ceİ
 Atherstone Town F.C.|Atherstone Town	3Otā
+Mount Atherton|Atherton	3m
 Atherton Peak|Atherton	3m
 USS Atherton|Atherton	3N
-Mount Atherton|Atherton	3m
 Atherton Bridge|Atherton	3o
 Atherton	2cenċİƇƓ
 Atherton Collieries A.F.C.|Atherton Collieries	3Otā
@@ -311,13 +311,13 @@ Athletic 220 FC|Athletic 220	3t
 Athletic and Running Club de Bruxelles	3Ot
 Bilbao Athletic|Athletic Bilbao B	2Oă
 Athletic Bilbao Juvenil	3Otă
-Athletic Club Ajaccien|A.C. Ajaccio	1O
-Athlétic Club Amiens Football|Amiens AC	3Ot
-Athlétic Club Arles-Avignon|AC Arles|Arles	2O
+Athletic Club Ajaccien|A.C. Ajaccio	1Oǀ
+Athlétic Club Amiens Football|Amiens AC	3Otǀ
+Athlétic Club Arles-Avignon|AC Arles|Arles	2Oǀ
 Athletic Club Boise	3t
 Athletic Club Bongoville|AC Bongoville|Bongoville	3t
-Athlétic Club Cambrésien|AC Cambrai|Cambrai	3Ot
-Athletic Club de Boulogne-Billancourt	3Ot
+Athlétic Club Cambrésien|AC Cambrai|Cambrai	3Otǀ
+Athletic Club de Boulogne-Billancourt	3Otǀ
 Athletic Club Femenino B	3Otă
 Athlétic Club Léopards de Dolisie|AC Léopards|Léopards	3t
 Athletic Club Nagano Parceiro|AC Nagano Parceiro|Nagano Parceiro	2t
@@ -326,7 +326,7 @@ Athletic Club Torrellano	3ă
 Athletic Football Club Eskilstuna|AFC Eskilstuna	2O
 Athlético de Coléah	3t
 Athlético FC d'Abidjan	3t
-Groupe sportif Consolat|Athlético Marseille	3Ot
+Groupe sportif Consolat|Athlético Marseille	3Otǀ
 Athletic Union of Greek Alexandria	3t
 Athletikos Podosferikos Omilos Ellinon Lefkosias|APOEL F.C.|APOEL	1t
 Athlitiki Enosi Larissa 1964|Athlitiki Enosi Larissa F.C.|Athlitiki Enosi Larissa	2Ot
@@ -491,7 +491,7 @@ Atlas Aglandjias	3Ot
 FK Atlaschi|Atlaschi	3t
 Atlas Computer Laboratory	3Bu
 Atlas de Blida	3m
-Atlas Delmenhorst	3Ot
+Atlas Delmenhorst	3Otǀ
 Atlas Fútbol Club Femenil	3t
 Atlashevo	3ceŲ
 Atlas Maiorbrug	3o
@@ -526,7 +526,8 @@ Bello Fútbol Club|Atlético Bello	3tĀ
 FC Atlético Benidorm CD|Atlético Benidorm CD	3Otă
 Atlético Brilhantes da Kissama	3t
 Atlético Bucaramanga	2t
-Atlético Cabeceirense|CA Cabeceirense	3Ot
+Atlético Cabeceirense|CA Cabeceirense	3Otǁ
+Atlético Cajazeirense de Desportos	3ǂ
 Atlético Calatayud	3Otă
 Atlético Capitalino	3t
 Club Atlético Celaya|Atlético Celaya	3t
@@ -534,19 +535,29 @@ Club Atlético Chalaco|Atlético Chalaco	3tĀ
 Atlético Chiapas	3t
 Atlético Chiriquí	3t
 Atlético Choloma|CD Choloma	3t
-Atlético Clipper Clube	3bt
-Atlético Clube Alcanenense	3Ot
-Atlético Clube Apollo	3bt
-Atlético Clube da Malveira|Atlético Malveira	3Ot
+Atlético Clipper Clube	3btǂ
+Atlético Clube Alcanenense	3Otǁ
+Atlético Clube Alfenense	3ǁ
+Atlético Clube Alijoense	3ǁ
+Atlético Clube Apollo	3btǃ
+Atlético Clube Bougadense	3ǁ
+Atlético Clube Corintians	3ǂ
+Atlético Clube da Malveira|Atlético Malveira	3Otǁ
+Atlético Clube de Arrentela	3ǁ
 Atlético Clube de Bissorã	3t
-Atlético Clube de Cucujães|AC Cucujães|Cucujães	3Ot
-Atlético Clube de Gonça	3Ot
-Atlético Clube de Portugal	2Ot
-Atlético Clube de Vila Meã|AC Vila Meã|Vila Meã	3Ot
-Atlético Clube Diana	3bt
-Atlético Clube do Cacém	3Ot
+Atlético Clube de Croca	3ǁ
+Atlético Clube de Cucujães|AC Cucujães|Cucujães	3Otǁ
+Atlético Clube de Gonça	3Otǁ
+Atlético Clube de Portugal	2Otǁ
+Atlético Clube de Vila Meã|AC Vila Meã|Vila Meã	3Otǁ
+Atlético Clube Diana	3btǃ
+Atlético Clube do Cacém	3Otǁ
 Atlético Clube Goianiense	2bt
-Atlético Clube Marinhense|A.C. Marinhense	3Ot
+Atlético Clube Izabelense	3ǂ
+Atlético Clube Juventus	3ǂ
+Atlético Clube Lagartense	3ǂ
+Atlético Clube Marinhense|A.C. Marinhense	3Otǁ
+Atlético Clube Paranavaí	3ǃ
 Atlético Clube Três Corações	3bt
 Atlético Club San Martín|San Martín de Mendoza	3tĀ
 Atlético Cuernavaca	3t
@@ -561,11 +572,12 @@ Atlético Deportivo Olímpico	3tĀ
 Atlético de San Juan FC|Atlético de San Juan	3t
 Club Atlético de San Luis|Atletico de San Luis	2t
 Atlético Desportivo Petróleos do Namibe|Atlético Petróleos do Namibe	3t
+Atlético dos Arcos	3ǁ
 Atletico Elmas|A.S.D. Atletico Elmas	3OtĂ
 Atlético El Vigía Fútbol Club|Atlético El Vigía	3tĀ
 Atletico Escobar FC|Atletico Escobar	3Ā
 Atlético Español Fútbol Club|Atlético Español	3t
-Atlético Esportivo Araçatuba	3bt
+Atlético Esportivo Araçatuba	3btǃ
 Atlético Esquivias CF	3ă
 Atlético Estado de México	3t
 Atlético Frigorífico	3Ā
@@ -599,6 +611,7 @@ Atlético Mexiquense	3t
 Atlético Minero	3tĀ
 Atlético Mollendo	3tĀ
 Atlético Monagas Fútbol Club	3tĀ
+Atlético Monte Azul	3ǃ
 Atlético Monzón	3Otă
 Atlético Morazán	3t
 Atlético Muçulmano da Matola	3t
@@ -610,7 +623,7 @@ Atlético Olanchano	3t
 Atlético Olympic Football Club|Atlético Olympic F.C.|Atlético Olympic	3t
 Atlético Orinoco	3t
 Atlético Ottawa	2t
-Atlético Ouriense	3Ot
+Atlético Ouriense	3Otǁ
 Atlético Pachuca	3t
 Atlético Palma del Río CF	3ă
 Atlético Peruano	3tĀ
@@ -622,7 +635,10 @@ Atletico Piombino	3OtĂ
 Atlético Policial	3tĀ
 Atlético Porcuna CF	3Otă
 Atlético Potosino	3t
+Atlético Progresso Clube	3ǂ
+Atlético Rio Negro Clube	3ǂ
 Associazione Sportiva Cisco Roma|Atletico Roma F.C.|Atletico Roma	2OtĂ
+Atlético Roraima Clube	3ǂ
 Atlético Saguntino	3Otă
 Atlético Saltillo	3t
 Atlético San Cristóbal	3tĀ
@@ -630,10 +646,10 @@ Atlético San Francisco	3t
 Atlético Sanluqueño Club de Fútbol|Atlético Sanluqueño CF	2Otă
 Atlético Santa Cruz	3ă
 Atlético Santa Rosa	3tĀ
-Atlético Sport Clube|Atlético S.C.	3Ot
+Atlético Sport Clube|Atlético S.C.	3Otǁ
 Atlético Semu	3t
 Atlético Sport Aviação	2t
-Atlético Sul América Clube	3bt
+Atlético Sul América Clube	3btǂ
 Suzuka Point Getters|Atletico Suzuka Club	3t
 Atlético Tacoronte	3ă
 Atletico Tanger	3t
@@ -656,8 +672,8 @@ Atlètic Sant Just FC|Atlètic Sant Just	3Otă
 FC Atletik Kuklen|Atletik Kuklen	3Ot
 SC Atlétiko Saliña|Atlétiko Saliña	3t
 Atletik Sofia	3Ot
-Atletismo do Sporting Clube de Portugal|Sporting CP	3Ot
-Atletismo do Sport Lisboa e Benfica|S.L. Benfica	3Ot
+Atletismo do Sporting Clube de Portugal|Sporting CP	3Otǁ
+Atletismo do Sport Lisboa e Benfica|S.L. Benfica	3Otǁ
 Futbolniy Klub Atlet Kyiv|FC Atlet Kyiv|Atlet Kyiv	3Ot
 Atletski klub Obilić	3t
 Atliaca	3cnŜ
@@ -760,8 +776,8 @@ Atrak Bojnourd F.C.|Atrak Bojnourd	3t
 Atrani	3ceł
 Atrå stavkirke	3g
 Atratka	3r
-Rio Atrato|Atrato River|Atrato	2r
 RMS Atrato|Atrato	3N
+Rio Atrato|Atrato River|Atrato	2r
 Atrato	3N
 Atraulī	3acĿ
 Atraulia	3acĿ
@@ -791,14 +807,14 @@ Atshichlut Mountain|Atshichlut	3m
 Atsiaman	3cf
 Atsipópoulo	3ceĵ
 Atsitsa Skyrou	3i
-ATS Kulmbach	3Ot
+ATS Kulmbach	3Otǀ
 Atsonupuri	2mv
 A.T. Still University|A.T. Still	3U
 Atsugi	3a
 Atsugi axt	3ABT
 Atsukashiyama Barrier	3Bk
 Atsuta Jingū Museum|Atsuta Jingū	3u
-Bremen 1860|ATSV 1860 Bremen	3Ot
+Bremen 1860|ATSV 1860 Bremen	3Otǀ
 Atsvezh	3r
 Lago Attabad|Attabad Lake|Attabad	2L
 HMS Attack|Attack	3N

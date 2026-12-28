@@ -1,29 +1,32 @@
+Pap	3Ȅ
 Papa Abdoulaye	3EK
 Papa Adeodato I|Adeodatus I	1ė
 Papa Adeodato II|Adeodatus II	1Wė
 Papa Adriano III|Adrian III	1ė
 Papa Adriano IV|Adrian IV	1fĖ
-Papa Adriano VI|Adrian VI	1fĖ
+Papa Adriano VI|Adrian VI	1fĖǼ
 Papa Agapito I	1Wė
 Papa Agapito II|Agapetus II	1W
 Papa Agatão|Agatho	1W
-Papa Alassane Ndiaye	3EF
-Papa Alexandre I|Alexander I	1Ė
+Papa Alassane Ndiaye	3EFǪ
+Papa Alexandre I|Alexander I	1Ėǻ
 Papa Alexandre II|Alexander II	1W
 Papa Alexandre III|Alexander III	1W
 Papa Alexandre VI|Alexander VI	1Ė
-Papa Alioune Ndiaye|Badou Ndiaye	2EF
-Papa Amadou Diallo	3EF
+Papa Alioune Ndiaye|Badou Ndiaye	2EFǪǯ
+Papa Amadou Diallo	3EFǪ
 Papa Amadou Kante	3EK
-Papa Amady Gadio	3EF
-Papa Anacleto|Anacletus	1Ėė
-Papa Anastácio I|Anastasius I	1Wė
+Papa Amady Gadio	3EFǪ
+Papa Anacleto|Anacletus	1Ėėǻ
+Papa Anastácio I|Anastasius I	1Wėǻ
 Papa Anastácio IV|Anastasius IV	1W
-Papa Antero|Anterus	1ė
+Papa Aniceto|Anicetus	1ǻ
+Papa Antero|Anterus	1ėǻ
 Papa A.P.	3mč
 Papa Arfang Senghor	3W
 Papa Arko	3CEF
 PAPA B	3m
+Papa bar Agai	3ǻ
 Papa Bento I	1W
 Papa Bento II|Benedict II	1Wė
 Papa Bento III|Benedict III	1WĖ
@@ -33,32 +36,34 @@ Papa Bento VI|Benedict VI	1W
 Papa Bento VII|Benedict VII	1W
 Papa Bento XIV|Benedict XIV	1Ėě
 Papa Bento XV|Benedict XV	1Ė
-Papa Bento XVI|Benedict XVI	1WfĖ
+Papa Bento XVI|Benedict XVI	1WfĖǺǽ
 Papa Benz	3Om
-Papa Bonifácio I|Boniface I	1Wė
+Papa Bonifácio I|Boniface I	1Wėǻ
 Papa Bonifácio II|Boniface II	1W
 Papa Bonifácio IV|Boniface IV	1Wė
 Papa Bonifácio V|Boniface V	1W
 Papa Bonifácio VIII|Boniface VIII	1WĖ
-Papa Bouba Diop	2EF
+Papa Bouba Diop	2EFǯ
 Papa Bue	3hmĀ
-Papa Caio	1ė
-Papa Calisto I	1ė
+Papa Caio|Caius	1ėǻ
+Papa Calisto I|Callixtus I	1ėǻ
 Papa Calisto II|Callixtus II	1W
 Papa Calisto III|Callixtus III	1Ė
-Papa Camara	3CEF
+Papa Camara	3CEFǪ
+Papaccio	3Ǿ
 Papa Celestin	3mĀ
-Papa Celestino I|Celestine I	1Wė
+Papa Celestino I|Celestine I	1Wėǻ
 Papa Celestino II|Celestine II	1W
 Papa Celestino III|Celestine III	1W
 Papa Celestino V|Celestine V	1Ėė
 Papa Charlie Jackson	3m
 Papa Charlie McCoy	3mu
 Papa Cidy	3m
+Papacioc	3Ȅ
 Papacito	3W
 Papa CJ	3W
-Papa Claude Nahimana	3EF
-Papa Clemente I|Clement	1Ėė
+Papa Claude Nahimana	3EFǪ
+Papa Clemente I|Clement	1Ėėǻ
 Papa Clemente II|Clement II	1W
 Papa Clemente III|Clement III	1W
 Papa Clemente IX|Clement IX	1W
@@ -67,21 +72,25 @@ Papa Clemente VI|Clement VI	1W
 Papa Clemente VII|Clement VII	1Ė
 Papa Clemente XI|Clement XI	1Ė
 Papa Clemente XIV|Clement XIV	1Ė
-Papa Cornélio|Cornelius	1ė
-Papa Dadson	3EF
+Papa Cornélio|Cornelius	1ėǻ
+Papacostea	3Ȅ
+Papa Dadson	3EFǪ
 Papa Daisuke	3m
-Papa Dâmaso I|Damasus I	1Wė
+Papa Dâmaso I|Damasus I	1Wėǻ
 Papa Dame Ba	3EF
-Papa Daniel	3EF
+Papa Daniel	3EFǪ
 Papa Daouda Sene	3EF
+Papadat	3Ȅ
 Papa Dee	3mā
-Papa Demba Camara	3EFg
+Papa Demba Camara	3EFgǪ
 Papa Dia	3EK
 Papa Diabaté	3m
-Papa Dionísio|Dionysius	1ė
-Papa Djibril	3EFg
+Papa Dionísio|Dionysius	1ėǻ
+Papa Djibril	3EFgǪ
 Papa Don Schroeder	3m
-Papa Eleutério|Eleuterus	1ė
+Papadopol	3Ȅ
+Papa Eleutério|Eleuterus	1ėǻ
+Papa Estêvão I|Stephen I	1ǻ
 Papa Estêvão II	1Ė
 Papa Estêvão III	1ė
 Papa Estêvão IV	1ė
@@ -89,18 +98,18 @@ Papa Estêvão IX	1ė
 Papa Estêvão V	1Ė
 Papa Eugénio I|Eugene I	1ė
 Papa Eugénio III|Eugene III	1W
-Papa Eugénio IV|Eugene IV	1fĖ
-Papa Eusébio|Eusebius	1ė
-Papa Eutiquiano	1ė
-Papa Evaristo|Evaristus	1Ėė
-Papa Fabiano|Fabian	1ė
+Papa Eugénio IV|Eugene IV	1fĖǼ
+Papa Eusébio|Eusebius	1ėǻ
+Papa Eutiquiano|Eutychian	1ėǻ
+Papa Evaristo|Evaristus	1Ėėǻ
+Papa Fabiano|Fabian	1ėǻ
 Papafahr	3W
-Papa Faye	3EF
-Papa Félix I|Felix I	1ė
+Papa Faye	3EFǪ
+Papa Félix I|Felix I	1ėǻ
 Papa Félix III|Felix III	1W
 Papa Félix IV|Felix IV	1Wė
 Papa Formoso|Formosus	1WĖ
-Papa Francisco|Pope Francis	1Waf
+Papa Francisco|Pope Francis	1WafǺǽ
 Papa French	3mu
 Papa Gallo Thiam	3Eī
 Papa Gelásio I|Gelasius I	1Wė
@@ -120,20 +129,22 @@ Papa Gregório XIII|Gregory XIII	1Ė
 Papa Gregório XV|Gregory XV	1Ė
 Papa Gregório XVI|Gregory XVI	1Ė
 Papa Grows Funk	3m
-Papa Gueye	3EF
+Papa Gueye	3EFǪǭ
+Papahagi	3Ȅ
 Papa Hall	3EĪ
 Papa Harallamb Dardhioti	3p
-Papa Higino	1Ėė
-Papa Hilário|Hilarius	1Wė
+Papa Higino|Hyginus	1Ėėǻ
+Papa Hilário|Hilarius	1Wėǻ
 Papa Honório I|Honorius I	1W
 Papa Honório II|Honorius II	1W
 Papa Honório III|Honorius III	1Ė
 Papa Hormisdas|Hormisdas	1Wė
-Papa Ibou Kébé	3EF
+Papaiani	3Ȅ
+Papa Ibou Kébé	3EFǢ
 Papa Ibrahima Ba	3Eī
 Papa Ibra Tall	3p
-Papa Idris	3EF
-Papa Inocêncio I|Innocent I	1ė
+Papa Idris	3EFǪ
+Papa Inocêncio I|Innocent I	1ėǻ
 Papa Inocêncio II|Innocent II	1W
 Papa Inocêncio III|Innocent III	1WĖ
 Papa Inocêncio IV|Innocent IV	1Ė
@@ -149,7 +160,7 @@ Papa João III|John III	1W
 Papa João IV	1W
 Papa João IX	1W
 Papa João Paulo I|John Paul I	1WĖ
-Papa João Paulo II|John Paul II	1WfĖ
+Papa João Paulo II|John Paul II	1WfĖǵǺ
 Papa João VII|John VII	1W
 Papa João VIII|John VIII	1W
 Papa João X	1W
@@ -163,16 +174,17 @@ Papa João XXI|John XXI	1cftĔ
 Papa João XXII|John XXII	1WĖ
 Papa João XXIII|John XXIII	1Ė
 Papa John Creach	3m
-Papa Júlio I|Julius I	1Wė
+Papa Júlio I|Julius I	1Wėǻ
 Papa Júlio II|Julius II	1Ė
 Papa Kalantaryan	3cy
 Papa Khalilou Fall	3ĝ
-Papa Koami Awounyo	3EF
-Papakouli Diop	2EF
+Papak II	3ǻ
+Papa Koami Awounyo	3EFǪ
+Papakouli Diop	2EFǠǪǯ
 Papa Kouyate	3m
 Papala Kawai	3mu
 Papalau Awele	3EF
-Papa Leão I|Leo I	1WĖė
+Papa Leão I|Leo I	1WĖėǻ
 Papa Leão II|Leo II	1Wė
 Papa Leão III|Leo III	1WĖ
 Papa Leão IV|Leo IV	1Wė
@@ -184,35 +196,38 @@ Papa Leão X|Leo X	1Ė
 Papa Leão XII|Leo XII	1Ė
 Papa Leão XIII|Leo XIII	1WĖ
 Papaléo Paes	3Ĕĳ
-Papa Libério|Liberius	1W
+Papa Libério|Liberius	1Wǻ
 Papa Lightfoot	3m
-Papa Lino	1Ė
+Papa Lino|Linus	1Ėǻ
 Papalioune Dieng	3d
-Papa Lúcio I|Lucius I	1ė
+Papalolo	3ǳ
+Papa Lúcio I|Lucius I	1ėǻ
 Papa Lúcio II|Lucius II	1W
 Papa Lúcio III|Lucius III	1W
 Papa Madiop Ndong	3EN
 Papa Mali	3m
-Papa Malick Ba	3EF
+Papa Malick Ba	3EFǪ
 Papa Malick Diop	3EK
-Papa Marcelino|Marcellinus	1ė
-Papa Marcelo I|Marcellus I	1ė
-Papa Marcos	1ė
+Papa Marcelino|Marcellinus	1ėǻ
+Papa Marcelo I|Marcellus I	1ėǻ
+Papa Marcos|Mark	1ėǻ
 Papa Marinho I|Marinus I	1W
 Papa Marinho II|Marinus II	1W
 Papa Martinho I|Martin I	1Wė
 Papa Martinho V|Martin V	1WĖ
-Papa Massé Fall	3EFg
+Papa Massé Fall	3EFgǪ
 Papa M'Baye N'Diaye	3E
 Papa M'Bengue	3E
-Papa Melquíades|Miltiades	1ė
+Papa Melquíades|Miltiades	1ėǻ
 Papa Ministre	3m
 Papamitrou	3m
 Papa Modou Ndiaye	3W
 Papa Molina	3m
 Papa Momar Diop	3ě
 Papan	3p
+Papană	3Ȅ
 Pāpanācam Kur̲aḷpittan̲	3W
+Papananaama	3ǲ
 Papanasam Sivan	3Wm
 Papanasa Mudaliar	3m
 Pap, Anatolij Mihajlovič	3c
@@ -220,14 +235,15 @@ Papa Ndasuunje Shikongeni	3mp
 Papanegro	3m
 Papangkorn Lerkchaleampote	3a
 Papangu	346
-Papa Niang	3EF
+Papa Niang	3EFǪ
 Papa Nicolau I|Nicholas I	1Wė
 Papa Nicolau II|Nicholas II	1W
 Papa Nicolau V|Nicholas V	1Ė
 Papa Noël	3mu
 Papan Thanakroekkiat	3E
+Papa Olangi	3ǹ
 Papa Oppong	3EK
-Papa Oumar Coly	3EF
+Papa Oumar Coly	3EFǪ
 Papa Pascoal I|Paschal I	1Wė
 Papa Pascoal II|Paschal II	1W
 Papa Paulo I|Paul I	1Wė
@@ -235,8 +251,8 @@ Papa Paulo III|Paul III	1Ė
 Papa Paulo VI|Paul VI	1Ė
 Papa Pelágio I|Pelagius I	1W
 Papa Pelágio II|Pelagius II	1W
-Papa Pio I	1ė
-Papa Pio II	1WĖě
+Papa Pio I|Pius I	1ėǻ
+Papa Pio II|Pius II	1WĖěǼ
 Papa Pio IX	1Ė
 Papa Pio V	1Ėė
 Papa Pio VI	1Ė
@@ -245,57 +261,61 @@ Papa Pio VIII|Pius VIII	1Ė
 Papa Pio X	1Ė
 Papa Pio XI	1EĖ
 Papa Pio XII|Pius XII	1Ė
-Papa Ponciano|Pontian	1ė
+Papaplatte	3ǲ
+Papa Ponciano|Pontian	1ėǻ
 Papaz Aloyan|Papaq Aloyan	3ps
 Papar	36m
+Paparapys	3ǲ
+Paparella	3Ǿ
 Papa Reu	3Rmā
 Papa Ricky	3m
 Paparico Bacchi	3ĳ
 Paparolo	3s
+Paparoni	3Ǿ
 Paparwadee Chansamorn	3a
 Papa San	3mā
-Papa Sarr Corr	3EF
-Papa Sene	3EF
+Papa Sarr Corr	3EFǪ
+Papa Sene	3EFǪ
 Papa Sérgio I|Sergius I	1ė
 Papas Fritas	3m
 Papash	3m
 Papa Silvério|Silverius	1ė
-Papa Silvestre I|Sylvester I	1Ė
+Papa Silvestre I|Sylvester I	1Ėǻ
 Papa Silvestre II|Sylvester II	1WcftĖ
 Papa Símaco	1ė
 Papa Simplício|Simplicius	1ė
-Papa Sirício|Siricius	1ė
-Papa Sisto I	1Ėė
-Papa Sisto II	1ė
-Papa Sisto III|Sixtus III	1ė
+Papa Sirício|Siricius	1ėǻ
+Papa Sisto I|Sixtus I	1Ėėǻ
+Papa Sisto II|Sixtus II	1ėǻ
+Papa Sisto III|Sixtus III	1ėǻ
 Papa Sisto IV	1Ė
 Papa Sisto V	1Ė
 Grande Smurf|Papa Smurf	3c
-Papa Sotero|Soter	1ė
-Papa Souleymane Dione	3EF
+Papa Sotero|Soter	1ėǻ
+Papa Souleymane Dione	3EFǪ
 Papa Srapa	3m
 Papa Style	3m
 Papa Susso	3m
 Papas z Likaonii	3ė
 Papatchaya Phontham	3EV
-Papa Telésforo|Telesphorus	1Ėė
+Papa Telésforo|Telesphorus	1Ėėǻ
 Papa Teodoro I|Theodore I	1ė
 Papatinho	3D
 Papa Tollo	3Dmā
 Papa Topo	3m
 Papa Touwtjie	3m
-Papat Yunisal	3EFj
-Papa Urbano I|Urban I	1ė
+Papat Yunisal	3EFjǬ
+Papa Urbano I|Urban I	1ėǻ
 Papa Urbano II|Urban II	1Ė
 Papa Urbano VI|Urban VI	1Ė
 Papa Urbano VIII|Urban VIII	1WĖ
 Papa V	3m
 Papa Vitaliano|Vitalian	1ė
-Papa Vítor I|Victor I	1ė
+Papa Vítor I|Victor I	1ėǻ
 Papa Vítor III|Victor III	1Wė
 Papavoine	3m
 Papa vs Pretty	3m
-Papa Waigo N'Diaye|Papa Waigo	3EF
+Papa Waigo N'Diaye|Papa Waigo	3EFǪǮǯ
 Papa Waly N'Diaye	3EF
 Papa Wemba	2aĒē
 Papa Wheelie	3mċ
@@ -303,83 +323,88 @@ Papa Williams	3EĮ
 Papa Winnie	3mā
 Papaya	3mĐđ
 Papaya Suzuki	3a
-Papa Youssou Paye	3EF
+Papa Youssou Paye	3EFǪ
 Papa Zacarias	1Wė
-Papa Zeferino	1ė
-Papa Zósimo|Zosimus	1ė
+Papa Zeferino|Zephyrinus	1ėǻ
+Papa Zósimo|Zosimus	1ėǻ
+Papazzurri	3Ǿ
 Pap Chanel	3Rm
-Pape Abdou Camara	3EF
-Pape Abdou N'diaye	3EF
-Pape Abou Cissé	2EF
-Pape Alioune Diop	3CEF
-Pape Alioune Diouf	3EF
-Pape-Alioune Ndiaye	3EF
-Pape Aliya N'dao	3EF
+Pap da Arménia|Pap of Armenia	3ǻ
+Pape	3ǿ
+Pape Abdou Camara	3EFǪ
+Pape Abdou N'diaye	3EFǪ
+Pape Abou Cissé	2EFǪǭ
+Pape Alioune Diop	3CEFǪ
+Pape Alioune Diouf	3EFǪ
+Pape-Alioune Ndiaye	3EFǢ
+Pape Aliya N'dao	3EFǪ
 Pape Badiane	3EK
 Pape Badji	3EK
 Pape Beye	3EK
 Pape Bocar Sall	3EK
-Pape Boubacar Gadiaga	3CEF
+Pape Boubacar Gadiaga	3CEFǪ
 Pape Bouname Lopy|Pape Bounama Lopy	3d
-Pape Cabral	3EF
-Pape Diop|Pape Cheikh Diop	2EFK
-Pape Ciré Dia	3EF
-Pape Daouda Diong	3EF
-Pape Dia	3EF
-Pape Diakhaté	3CEF
-Papé Diakite	3EF
-Pape Dieng	3EF
+Pape Cabral	3EFǢǪ
+Pape Diop|Pape Cheikh Diop	2EFKǦǪǯ
+Pape Ciré Dia	3EFǪ
+Pape Daouda Diong	3EFǪ
+Pape Dia	3EFǪ
+Pape Diakhaté	3CEFǢǪ
+Papé Diakite	3EFǪ
+Pape Dieng	3EFǪ
 Pape Diouf	3m
-Pape Fall	3CEF
+Pape Fall	3CEFǪ
 Pape Gassama	3EF
 Pape Gnepo	3am
-Pape Gningué	3EFg
+Pape Gningué	3EFgǪ
 Pape Gora Fall	3am
-Pape Gueye	2EF
-Pape Habib Guèye	3EF
-Pape Habib Sow	3EF
-Pape Hamadou N'Diaye	3EF
-Pape Ibnou Bâ	3EF
-Pape Ibra M'Boup	3EF
-Pape Insa Badji	3EF
-Pape Landing Sambou	3EF
-Pape Latyr N'Diaye	3EFg
-Papelelé	3EF
-Pape Macou Sarr	3EF
-Pape Maguette Kebe	3EF
-Pape Malick Diop|Pape Malick	2EF
-Pape Maly Diamanka	3EF
-Pape Mamadou Diouf	3EFg
-Pape Mamadou Faye	3EF
-Pape Mamadou Sy	3EF
+Pape Gueye	2EFǠǢǪǯ
+Pape Habib Guèye	3EFǪ
+Pape Habib Sow	3EFǪ
+Pape Hamadou N'Diaye	3EFǪ
+Pape Ibnou Bâ	3EFǪ
+Pape Ibra M'Boup	3EFǪ
+Pape Insa Badji	3EFǪ
+Pape Landing Sambou	3EFǪ
+Pape Latyr N'Diaye	3EFgǪ
+Papelelé	3EFǪ
+Pape Macou Sarr	3EFǪ
+Pape Maguette Kebe	3EFǪ
+Pape Malick Diop|Pape Malick	2EFǪǯ
+Pape Maly Diamanka	3EFǪ
+Pape Mamadou Diouf	3EFgǪ
+Pape Mamadou Faye	3EFǪ
+Pape Mamadou Sy	3EFǪ
 Pape Mar Boye	3EF
 Pape Massar Djitte	3EF
-Pape Matar Sarr	2EF
+Pape Matar Sarr	2EFǒǯ
 Pape Mbaye	3EK
-Pape M'Bow	3EF
-Pape Meïssa Ba	3EF
+Pape M'Bow	3EFǪ
+Pape Meïssa Ba	3EFǪ
 Pape Mour Faye	3EK
-Pape Moussa Diakhatè	3EF
-Pape Moussa Fall	3EF
-Pape Moussa Konaté|Moussa Konaté	2EF
-Pape N'Daw	3EF
-Pape Ndaye Latir	3EF
-Pape Ndiaga Yade	3EF
+Pape Moussa Diakhatè	3EFǪ
+Pape Moussa Fall	3EFǪ
+Pape Moussa Konaté|Moussa Konaté	2EFǪǮ
+Papen	3ǿ
+Pape N'Daw	3EFǪ
+Pape Ndaye Latir	3EFǪ
+Pape Ndiaga Yade	3EFǪ
 Pape N’Diaye	3E
-Pape Niokhor Fall	3EF
-Pape Omar Faye	3EF
+Papenfuss	3ǿȁ
+Pape Niokhor Fall	3EFǪ
+Pape Omar Faye	3EFǪ
 Pape Ousmane Ndiaye	3E
-Pape Ousmane Sakho	3EF
-Pape Paté Diouf	3EF
-Pape Paye	3EF
+Pape Ousmane Sakho	3EFǪ
+Pape Paté Diouf	3EFǪ
+Pape Paye	3EFǢǪ
 Pape Pérez	3a
 Pape-Philippe Amagou	3EK
 Paper Aeroplanes	3m
 Paperboy	3Rm
 Paperboy Fabe	33m
 Paperboy Prince	3Rm
-Paperboys	3m
 The Paperboys	3m
+Paperboys	3m
 The Paper Chase	3m
 Papercut	3m
 Papercuts	3m
@@ -397,66 +422,82 @@ Paper Planes	3m
 Paper Route	3m
 Paper Tiger	3Dm
 Paperwhite	3m
-Pape Samba Ba	3EF
-Pape Sané	3EF
-Pape Sarr	2EF
+Pape Samba Ba	3EFǪ
+Pape Sané	3EFǪ
+Pape Sarr	2EFǪǯ
 Pape Seck	3m
-Pape Seydou Diop	3EF
-Pape Seydou N'Diaye	3EFg
-Pape Souaré	2EF
+Pape Seydou Diop	3EFǪ
+Pape Seydou N'Diaye	3EFgǪ
+Pape Souaré	2EFǪ
 Pape Sow	3EK
 Pape Sy	3EK
 Papete	3m
-Pape Thiaw	2CEF
-Pape Waly Faye	3EF
-Pape Yaré Fall	3EF
+Pape Thiaw	2CEFǪǮ
+Papetti	3Ǿ
+Pape Waly Faye	3EFǪ
+Pape Yaré Fall	3EFǪ
+Papež	3Ȅ
 Paphada Klinsuman	3a
 Paphatpron Siraphattarathamrong	3cy
-Paphawin Sirithongsopha	3EF
-Paphnutius of Thebes	3Wė
-Paphnutius the Ascetic	3W
+Paphawin Sirithongsopha	3EFǬ
+Paphnutius	3ǻ
+Paphnutius of Thebes	3Wėǻ
+Paphnutius the Ascetic	3Wǻ
 Paphontee Sertsri	3EF
 Papi 5Five	3m
 Papia Ghoshal	3W
 Papia Mondal	3cy
+Papias	3ǻ
 Papia Sarwar	3m
 Pápias de Afrodisias|Papias of Aphrodisias	3s
-Papias de Hierápolis|Papias of Hierapolis	2Wė
+Papias de Hierápolis|Papias of Hierapolis	2Wėǻ
+Papič	3Ȅ
 Papichamp	3m
+Papier	3ǿ
+Papierski	3Ȅ
 Papi Hans	3Wm
-Papi Jiang	3Wa
+Papi Jiang	3Waǳ
 Pápi Júnior	3w
 Papik	3m
-Papi Khomane	3EF
-Papi Kimoto	3CEF
+Papi Khomane	3EFǪ
+Papi Kimoto	3CEFǪ
 Papik Papoyan	3EF
-Papillon Soo Soo	3a
+Papillon Soo Soo	3aǴ
 Papi Mikey Dinero	3am
 Papina de Palma	3m
-Papineni Sivasankar	3W
+Papineni Sivasankar	3Wǵ
 Papin Ghandilyan	3cy
+Papini	3Ǿ
+Papiniano|Papinian	2ǻ
 Papiniano Carlos	3W
-Papinianus of Vita	3ė
+Papinianus of Vita	3ėǻ
 Papin Olympos	3ċČ
 Papin Poghosyan	3m
 Papi Oviedo	3mu
 Papi Reddy	3E
-Papirius Fabianus	3f
-Papirius Vitalis	3p
+Papiria	3ǻ
+Papirius Dionysius	3ǻ
+Papirius Fabianus	3fǻ
+Papirius Vitalis	3pǻ
 Papiri Vitali	3p
 Papi Sánchez	3Dmč
 Papis Loveday	3e
-Papiss Cissé	2EF
+Papiss Cissé	2EFǢǪ
 Papisto Boy	3p
 Papito Andújar	3m
+Papiu	3Ȅ
+Papius Brutulus	3ǻ
 Papi White	3EĪ
 Papiya Adhikari	3a
 Papiya Ghosh	3ě
 Papiya Sengupta	3a
-Papi Zothwane	3CEF
+Papi Zothwane	3CEFǪ
 Pap Jonga	3EN
-Papken Melikian|Babken Melikyan	3CEF
+Papke	3ǿ
+Papken Melikian|Babken Melikyan	3CEFǬ
 Pap Khouma	3W
+Papkov	3Ȅ
+Papler	3Ȅ
 Pap Ndiaye	3ě
 Papo Lucca	3mĨ
 Papon Singh	3EF
@@ -466,9 +507,14 @@ Papo Román	3m
 P. A. Porter	3EĪ
 Papoula Pomfrey|Poppy Pomfrey	2Ĕ
 Papouškovo sirotci	3m
+Papova	3Ȅ
 Papo Vazquez	3mĀ
+Papp	3Ȅ
+Pappa	3ǿ
 Pappa Bear	3Wm
-Pappachen Pradeep	3EF
+Pappachen Pradeep	3EFǬ
+Pappalardi	3Ǿ
+Pappalardo	3Ǿ
 Pappamikail	3W
 Pappanamkodu Lakshmanan	3Wam
 Pappanmkode Lakshmanan	3m
@@ -476,43 +522,54 @@ Pappan Narippatta	3d
 Pappas Eget Band	3m
 Pappa Sharma	3E
 Papp Bertalan	3p
+Pappel	3ǿ
+Pappelbaum	3ǿ
+Pappenheim	3ǿ
 Pappenheimer	3Dm
+Pappert	3ǿ
 Pappi Corsicato	3d
+Pappin	3ȁ
 Pappo	3muĨķ
+Pappritz	3ǿ
 Pappu Hossain	3EF
 Pappu Jadav	3E
 Pappukutty Bhagavathar	3am
 Pappuru Ramacharyulu	3W
 Pappu Sain	3mħ
-Pappus de Alexandria|Pappus of Alexandria	2ct
+Pappus de Alexandria|Pappus of Alexandria	2ctǻ
 Pappu Singh	3E
-Pappy Boyington	3W
+Pappy Boyington	3Wǽ
 Pappy Daily	3m
 Pappy Hough	3EP
 Pappy Kojo	3m
-Pappy Wood	3EF
+Pappy Wood	3EFǬ
 Papri Basu	3W
 Papri Ghosh	3a
 Paprika Korps	3mā
 Paprika Steen	2ad
+Paprocki	3Ȅ
 Paprsky inženýra Garina	3m
+Papsdorf	3ǿ
 Paps 'n' Skar	3m
-PapsT	3į
+PapsT	3įǿ
 P. Aptin	3W
 Papua Komboy	3EF
 Papua Ulisese	3EF
+Papuc	3Ȅ
 Papuchka Vivanco	3m
+Alejandro Darío Gómez|Papu Gómez	2EFĦǠǮ
 Papu Haro	3m
-Papu Mendes	3EF
+Papulus	3ǻ
+Papu Mendes	3EFǪ
 Papuna Mindeli	3ct
 Papuna Mosemgvdlishvili	3EF
 Papuna Poniava	3EF
 Papu Pam Pam	3am
 Papu Roy	3E
-Papus	2WfĔ
+Papus|Gérard Encausse	2WfĔǽ
 Papy Abedi	3EM
-Papy Djilobodji	2EF
+Papy Djilobodji	2EFǕǪ
 Papy Kero	3m
 Papy Kiembe	3EK
-Papy Lukata Shumu	3EFg
+Papy Lukata Shumu	3EFgǪ
 Papylus	3s

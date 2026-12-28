@@ -124,9 +124,9 @@ Dubnya	3r
 Dubnya 1	3r
 Duboc Fortress	3Bk
 Dubočica Stadium|Dubočica	3E
-DuBois Island|DuBois	3i
 Mount Dubois|Dubois	3m
 Lac Dubois|Dubois	3L
+DuBois Island|DuBois	3i
 DuBois	3cnƇƚƯ
 Duboistown	3cnƇƯ
 rio Duboka|Duboka river|Duboka	3r
@@ -321,8 +321,8 @@ Dudinka	3cerŲ
 Dudipatsar	3L
 Rio Dudița|Dudița River|Dudița	3r
 Dudleigh Falls|Dudleigh	3C
-Dudley Castle|Dudley	3Bk
 Mount Dudley|Dudley	3m
+Dudley Castle|Dudley	3Bk
 Dudley	2McenƇƠ
 Dudley B. Menzies Bridge|Dudley B. Menzies	3o
 Dudley Museum and Art Gallery	3u
@@ -361,9 +361,9 @@ Lac Dufault|Dufault	3L
 Dufayel Island|Dufayel	3i
 Dufek Mountain|Dufek	3m
 Monte Duff|Mount Duff|Duff	3m
+Mount Duff|Duff	3m
 Duff Peak|Duff	3m
 Duff River|Duff	3r
-Mount Duff|Duff	3m
 HMS Duff|Duff	3N
 Duff	3N
 Duf Falls	3BC
@@ -424,10 +424,10 @@ Dugo Selo	3ceĹ
 Île du Grand Rigolet Ouest|du Grand Rigolet Ouest	3i
 Île du Grand Rouveau|du Grand Rouveau	3i
 Île du Gros Mécatina|du Gros Mécatina	3i
-Duguay-Trouin	2N
-French frigate Duguay-Trouin|Duguay-Trouin	3N
 French cruiser Duguay-Trouin|Duguay-Trouin	3N
+French frigate Duguay-Trouin|Duguay-Trouin	3N
 French ship Duguay-Trouin|Duguay-Trouin	3N
+Duguay-Trouin	2N
 French ironclad Duguesclin|Duguesclin	3N
 French ship Duguesclin|Duguesclin	3N
 Dugulubgey	3ceŲ
@@ -459,7 +459,7 @@ Duinrand S	3t
 Duin Tower	3Bk
 Duirinish Parish Church, Skye	3g
 Duisans	3ceĮ
-Duisburger SpV	3Ot
+Duisburger SpV	3Otǀ
 Universidade Duisburg-Essen|University of Duisburg-Essen|Duisburg-Essen	2U
 Duisburg-Hochfeld Railway Bridge|Duisburg-Hochfeld Railway	3Bo
 Duisitzkarsee	3L
@@ -503,10 +503,10 @@ HMS Duke of Gloucester|Duke of Gloucester	3N
 RMS Duke of Lancaster|Duke of Lancaster	3N
 Duke of the Abruzzi Alpine Museum|Duke of the Abruzzi Alpine	3Bu
 HMS Duke of Wellington|Duke of Wellington	3N
+Ilha do Duque de Iorque|Duke of York Island|Duque de Iorque|Duke of York	3i
+Ilha do Duque de York|Duke of York Island|Duque de York|Duke of York	3i
 HMS Duke of York|Duke of York	2N
 Duke of York Island|Duke of York	3i
-Ilha do Duque de York|Duke of York Island|Duque de York|Duke of York	3i
-Ilha do Duque de Iorque|Duke of York Island|Duque de Iorque|Duke of York	3i
 Duke of York	3N
 Duke of York Archipelago	3i
 Düker	3o
@@ -697,6 +697,7 @@ Dumfries House	3Bu
 Dumfries Old Bridge|Dumfries Old	3o
 Dumfries YMCA F.C.|Dumfries YMCA	3Ot
 Dům historie Přešticka	3u
+Dumiense FC	3ǁ
 Dumingag	3acŪ
 Duminichi	3ceŲ
 Lac du Missionnaire|du Missionnaire	3L
@@ -713,7 +714,7 @@ Dumlong	3m
 Dumlu Castle|Dumlu	3k
 Dumlu	3acƃ
 Dumlupınar	3acƃ
-Dumlupınar TSK	3t
+Dumlupınar TSK	3tǁ
 Dümmer	2LceĤ
 Dümmer See	3L
 Dummerstorf	3ceĤ
@@ -747,8 +748,8 @@ Dům U Červené lišky	3Bk
 Dům U Lazara	3Bk
 Dům U Modré růže	3BT
 Dumyat	3m
-Dùn	2i
 An Dùn	3m
+Dùn	2i
 Dunaalmás	3ceĻ
 Dunabogdány	3ceĻ
 Dun a Chaolais	3T
@@ -823,9 +824,9 @@ Dunbreen Rovers	3Ot
 Dunbrody	3BNu
 Dun Brook Mountain|Dun Brook	3m
 Dùn Caan	3m
+Lac Duncan|Duncan	3L
 HMS Duncan|Duncan	2N
 USS Duncan|Duncan	2N
-Lac Duncan|Duncan	3L
 Duncan River|Duncan	3r
 Duncan Lake|Duncan	3L
 Duncan	2cnĖƇư
@@ -853,9 +854,9 @@ Dundalk	3cenƇ
 Dundalk Institute of Technology	3U
 Dundanion Castle|Dundanion	3Bk
 Castelo Dundarg|Dundarg Castle|Dundarg	3Bk
+Mount Dundas|Dundas	3m
 Dundas Island|Dundas	3i
 Castelo Dundas|Dundas Castle|Dundas	3Bk
-Mount Dundas|Dundas	3m
 Dundas Falls|Dundas	3BC
 HMS Dundas|Dundas	3N
 HMCS Dundas|Dundas	3N
@@ -863,18 +864,18 @@ Dundas	3cnƇƣ
 Dundas Aqueduct	3Bo
 Dundbürd	3acř
 Dún Dealgan Motte	3Bk
-Dundee Football Club|Dundee F.C.|Dundee	1Oā
 Ilha Dundee|Dundee Island|Dundee	2i
+Dundee Football Club|Dundee F.C.|Dundee	1Oā
 HMS Dundee|Dundee	3N
 Dundee Castle|Dundee	3Bk
 SS Dundee|Dundee	3N
 Dundee	2fnƇƖƢƫƮ
-Dundee East End F.C.|Dundee East End	3Otā
+Dundee East End F.C.|Dundee East End	3Otāǁ
 Dundee Harp Football Club|Dundee Harp F.C.|Dundee Harp	3Ot
 Dundee Law	3m
 Dundee Museum of Transport	3Bu
 Dundee North End F.C.|Dundee North End	3Ot
-Dundee Our Boys F.C.|Dundee Our Boys	3Otā
+Dundee Our Boys F.C.|Dundee Our Boys	3Otāǁ
 Dundee Parish Church|Dundee Parish	3g
 Dundee Science Centre	3Bu
 Dundee St James F.C.|Dundee St James	3Ot
@@ -938,8 +939,8 @@ Dungannon Swifts F.C.|Dungannon Swifts	2Otā
 Dungar College	3U
 Dūngarpur	3acĿ
 Dungarpur Mews Vintage Car Museum|Dungarpur Mews Vintage Car	3u
-Castelo Dungarvan|Dungarvan Castle|Dungarvan	3Bk
 Mount Dungarvan|Dungarvan	3m
+Castelo Dungarvan|Dungarvan Castle|Dungarvan	3Bk
 Dungarvan	3ceĽ
 Dungarvan College	3U
 Dungeness River|Dungeness	3r
@@ -1022,6 +1023,7 @@ Dunlop	3Mceİ
 Dunlop Island|Dunlop	3i
 Dunlop Peak|Dunlop	3m
 Dunlop Bridge|Dunlop	3Bo
+Dunlop Sports	3ǀ
 Dunlop Tyres	2M
 Dunlough Castle|Dunlough	3Bk
 Dunloy FC|Dunloy	3Ot
@@ -1155,8 +1157,8 @@ Duomo of Guardiagrele	3g
 Catedral de Gubbio|Duomo of Gubbio|Gubbio	3Bg
 Duomo of Nocera Umbra	3Bg
 Duomo of Salò	3Bg
-Duomo of San Giorgio	3Bg
 Catedral de San Giorgio|Duomo of San Giorgio|San Giorgio	3Bg
+Duomo of San Giorgio	3Bg
 Catedral de San Miniato|Duomo of San Miniato|San Miniato	3Bg
 Duomo of Sant'Agata de' Goti	3Bg
 Duomo of Schio	3Bg
@@ -1182,8 +1184,8 @@ Duphornhöhe	3m
 Lac du Picotin|du Picotin	3L
 île du Pilier|du Pilier	3i
 Dupinić Mali	3i
-Dupleix|French cruiser Dupleix	3N
 French corvette Dupleix|Dupleix	3N
+Dupleix|French cruiser Dupleix	3N
 French frigate Dupleix|Dupleix	3N
 Duplenaya	3r
 Duplessis Bridge|Duplessis	3o
@@ -1211,17 +1213,18 @@ Dū Qal‘ah	3acą
 Duquecaxiense Futebol Clube	3bt
 Duque da Terceira	3N
 Duque de Caxias Foot-Ball Club	3bt
+Duque de Caxias Futebol Clube	2ǃ
 Spanish ship Duque de Tetuán|Duque de Tetuán	3N
 Palácio dos Duques de Aveiro|Duques de Aveiro	3Bk
 Palácio dos Duques de Cadaval|Duques de Cadaval	3k
 Palácio dos Duques de Feria|Castle of Zafra|Duques de Feria	3Bk
 Castelo dos Duques de Joyeuse|Château des Ducs de Joyeuse|Duques de Joyeuse	3Bk
 Palácio dos Duques de Lafões|Duques de Lafões	3Bk
-Universidade Duquesne|Duquesne University|Duquesne	2U
 Duquesne|French cruiser Duquesne	2NcnƇƤƯ
+French cruiser Duquesne|Duquesne	3N
 French frigate Duquesne|Duquesne	3N
 French ship Duquesne|Duquesne	2N
-French cruiser Duquesne|Duquesne	3N
+Universidade Duquesne|Duquesne University|Duquesne	2U
 Duquesne Brewery Clock	3T
 Du Quoin	3cnƇƛ
 Dūrā al Qar‘	3ac
@@ -1257,8 +1260,8 @@ Asociación Atlética Durazno Fútbol Club|Durazno FC|Durazno	3tĀ
 Duraznopampa	3csũ
 Durazzano	3ceł
 Durbach	3ceĤ
-HMS Durban|Durban	3N
 Mount D'Urban|D'Urban	3m
+HMS Durban|Durban	3N
 Durban Art Gallery	3u
 Durban City Football Club|Durban City F.C.|Durban City	3t
 Durban Ladies F.C.|Durban Ladies	3t
@@ -1295,10 +1298,10 @@ Durgavati River|Durgavati	3r
 Durgeon	3r
 Dur Ghella	3i
 Durgin Bridge|Durgin	3o
+Mount Durham|Durham	3m
 Universidade de Durham|Durham University|Durham	1U
 Durham Castle|Durham	1Bku
 Catedral de Durham|Durham Cathedral|Durham	2B
-Mount Durham|Durham	3m
 USS Durham|Durham	3N
 Durham Museum|Durham	3u
 Durham	2İƓƕƫƮ
@@ -1400,8 +1403,8 @@ Duruji	3r
 Lake Durusu|Durusu	3L
 Durusu	3acƃ
 Ilha d'Urville|D'Urville Island|d'Urville|D'Urville	2i
-D'Urville River|D'Urville	3r
 Mount D'Urville|D'Urville	3m
+D'Urville River|D'Urville	3r
 Mount D'Urville, Antarctica|D'Urville, Antarctica	3m
 D'Urville Monument	3m
 Durwards Falls|Durwards	3C
@@ -1439,8 +1442,8 @@ Lac du Sourd|du Sourd	3L
 Rio Düssel|Düssel	2r
 Universidade de Düsseldorf|University of Düsseldorf|Düsseldorf	2U
 Düsseldorfer Schloss	3Bk
-Düsseldorfer SV 04	3Ot
-Düsseldorfer Turn- und Sportverein Fortuna 1895|Fortuna Düsseldorf	1Ot
+Düsseldorfer SV 04	3Otǀ
+Düsseldorfer Turn- und Sportverein Fortuna 1895|Fortuna Düsseldorf	1Otǀ
 Düssi	2m
 Dußlingen	3ceĤ
 Düstersee	3L
@@ -1455,6 +1458,7 @@ Dutasan	3m
 Lac Du Tast|Du Tast	3L
 Dutch Island|Dutch	3i
 Dutch Bros. Coffee	3M
+Dutch Caribbean Stars	3ǁ
 Dutch Cavalry Museum|Dutch Cavalry	3Bu
 Dutch Church, Austin Friars	3Bg
 Dutch Church, Munroe Island|Dutch Church, Munroe	3g
@@ -1548,8 +1552,8 @@ Duvenstedt	3ceĤ
 Duverden	3u
 Duvergé	3cĦ
 Lago de Vernex|Lac du Vernex|Vernex|du Vernex	3L
-Lac du Verney|du Verney	3L
 Verney Lake|Lac du Verney|Verney|du Verney	3L
+Lac du Verney|du Verney	3L
 Lac du Vernois|du Vernois	3L
 Düvertepe	3acƃ
 Duvholmen	3i
@@ -1578,8 +1582,8 @@ Duy Xuyên	3acƋ
 Dužac	3i
 Duzal	2r
 Düzce University|Düzce	3U
-Düzcespor	3t
+Düzcespor	3tǁ
 Duzdağ, Nakhichevan	3m
-Düzkaya S.K.	3t
+Düzkaya S.K.	3tǁ
 Düzköy	3acƃ
 Düzova	3acƃ

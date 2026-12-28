@@ -7,7 +7,7 @@ Southern California Sports Club|SoCal SC	3t
 Southern California Surf|SoCal Surf	3t
 Sočanica basilica	3Bg
 SOCAR|State Oil Company of Azerbaijan Republic	2M
-SO Cassis Carnoux	3Ot
+SO Cassis Carnoux	3Otǀ
 Socastee	3cnƇ
 Rio Sovacão|Socavão River|Sovacão|Socavão	3R
 Socavón (El Carmen)	3cnŜ
@@ -21,12 +21,12 @@ Soch	3r
 Socha	3csğ
 Sochaczew Castle|Sochaczew	3Bk
 Sochaczew	3ce
-SO Chambéry Foot	3Ot
+SO Chambéry Foot	3Otǀ
 Sochas Astypalaias	3i
-SO Châtellerault	3Ot
+SO Châtellerault	3Otǀ
 Söchau	3ceĊ
 Sochaux	3ceĮ
-Football Club Sochaux-Montbéliard|FC Sochaux-Montbéliard|Sochaux-Montbéliard	1O
+Football Club Sochaux-Montbéliard|FC Sochaux-Montbéliard|Sochaux-Montbéliard	1Oǀ
 Socha Viejo	3csğ
 Soche	3m
 Mount Soche|Soche	3m
@@ -39,7 +39,7 @@ FC Sochi-2|Sochi-2	3Ot
 Sochiapa	3cnŜ
 Sochi Art Museum|Sochi Art	3Bu
 Sochocin	3ceŬ
-Stade Olympique Choletais|SO Cholet	3Ot
+Stade Olympique Choletais|SO Cholet	3Otǀ
 Sochonvozha	3r
 Sochós	3ceĵ
 Söchtenau	3ceĤ
@@ -47,6 +47,7 @@ Soci	3cełŰ
 Social Burgerjoint	3M
 Social Circle	3cnƇƗ
 Social Esportiva Vitória|SEV Hortolândia	3bt
+Social Futebol Clube	2ǃ
 Social Sciences University of Ankara	3U
 Social Service	3t
 Club Deportivo Social Sol|Social Sol	3t
@@ -68,44 +69,56 @@ Arquipélago da Sociedade|Society Islands|Sociedade|Society	1i
 Sociedade Ação Futebol	3bt
 Ilha da Sociedade de Geografia|Geographical Society Island|Sociedade de Geografia|Geographical Society	2i
 Sociedade Deportiva Dubra	3Otă
-Sociedade Desportiva Borborema	3bt
-Sociedade Desportiva e Recreativa União	3bt
+Sociedade Desportiva Borborema	3btǂ
+Sociedade Desportiva e Recreativa União	3btǃ
+Sociedade Desportiva Juazeirense	3ǂ
 Sociedade Desportiva Serra Futebol Clube	3bt
-Sociedade Egipciense	3bt
+Sociedade Egipciense	3btǂ
 Sociedade Esportiva Alecrinense	3bt
-Sociedade Esportiva Aureny III	3bt
+Sociedade Esportiva Alvorada Club|Maringá Futebol Clube	3ǃ
+Sociedade Esportiva Ariquemes	3ǂ
+Sociedade Esportiva Aureny III	3btǂ
 Sociedade Esportiva Belford Roxo	3bt
+Sociedade Esportiva de Picos	3ǂ
 Sociedade Esportiva do Gama	2bt
 Sociedade Esportiva e Cultural Flamengo	3bt
 Sociedade Esportiva e Recreativa Castelense|Forte Futebol Clube	3bt
-Sociedade Esportiva Recreativa Perdigão|Sociedade Esportiva e Recreativa Perdigão	3bt
+Sociedade Esportiva Recreativa Perdigão|Sociedade Esportiva e Recreativa Perdigão	3btǃ
+Sociedade Esportiva Guaxupé	3ǃ
 Sociedade Esportiva Ilha Solteira	3bt
-Sociedade Esportiva Itapirense	3bt
+Sociedade Esportiva Itapirense	3btǃ
 Sociedade Esportiva Jateiense	3bt
 Sociedade Esportiva Juventude	3bt
 Sociedade Esportiva Kindermann	3t
+Sociedade Esportiva Matonense	3ǃ
+Sociedade Esportiva Matsubara	3ǃ
 Sociedade Esportiva Nacional	3bt
 Sociedade Esportiva Naviraiense	3bt
-Sociedade Esportiva Palmeiras	1bt
-Sociedade Esportiva Palmeiras B	3bt
+Sociedade Esportiva Palmeiras	1btǃ
+Sociedade Esportiva Palmeiras B	3btǃ
 Estádio Municipal de Porto Ferreira|Estádio Sociedade Esportiva Palmeirinha|Municipal de Porto Ferreira|Sociedade Esportiva Palmeirinha	3E
 Sociedade Esportiva Palmeirinha	3bt
-Sociedade Esportiva Patrocinense	3bt
-Sociedade Esportiva Pauferrense	3bt
+Sociedade Esportiva Patrocinense	3btǃ
+Sociedade Esportiva Pauferrense	3btǂ
 Sociedade Esportiva Planaltina	3bt
 Sociedade Esportiva Platinense	3bt
 Sociedade Esportiva Pontaporanense	3bt
-Sociedade Esportiva Queimadense	3bt
+Sociedade Esportiva Queimadense	3btǂ
 Sociedade Esportiva Recreativa Panambi	3bt
+Sociedade Esportiva River Plate	3ǂ
 Sociedade Esportiva Sanjoanense	3bt
-Sociedade Esportiva Santa Inês	3bt
+Sociedade Esportiva Santa Inês	3btǂ
 Sociedade Esportiva Santa Maria	3bt
-Sociedade Esportiva São Borja	3bt
+Sociedade Esportiva São Borja	3btǃ
 Sociedade Esportiva Sidrolândia	3bt
+Sociedade Esportiva Tupan	3ǂ
+Sociedade Esportiva Unaí Itapuã	3ǃ
+Sociedade Esportiva União Cacoalense	3ǂ
 Sociedade Esportiva Veneciano	3bt
+Sociedade Imperatriz de Desportos	3ǂ
 Sociedade Operária Beneficente Iguaçu	3bt
-Sociedade Recreativa Almancilense|S.R. Almancilense	3Ot
-Sociedade Sportiva Sete de Setembro	3bt
+Sociedade Recreativa Almancilense|S.R. Almancilense	3Otǁ
+Sociedade Sportiva Sete de Setembro	3btǂ
 Sociedad Gimnástica Española	3t
 Sociedad Tiro 28	3tĀ
 Società Calcio Albanova	3Ă
@@ -151,6 +164,7 @@ Societat Esportiva Sueca	3Otă
 Société Anonyme, Inc.	3Bu
 Société Omnisports de l'Armée	3t
 Société Pour L'Aviation et ses Dérivés	2M
+Société Saint-Maurice Cheminots Miramas	3ǀ
 Society for Savings Building	3ABT
 Society Hill	3cnƇƨ
 Society of Illustrators	3Bu
@@ -171,7 +185,7 @@ Ilha Socorro|Socorro Island|Socorro	2imv
 Socorro Mission	3g
 Socorro Mission Number 1 Colonia	3cnƇƲ
 Socorro River	3R
-Socorro Sport Club	3bt
+Socorro Sport Club	3btǂ
 Socotá	3csğũ
 Socotorá|Socotra	1i
 Socotra Archipelago	2i

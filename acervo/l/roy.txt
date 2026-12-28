@@ -1,11 +1,11 @@
 Roy	3cnƇ
 Roya	2r
+Monte Royal|Mount Royal|Royal	2m
+Mount Royal|Royal	3m
 Royal National Park|Royal	2BP
 Palácio Real de Phnom Penh|Royal Palace|Real de Phnom Penh|Royal	2Bk
-Monte Royal|Mount Royal|Royal	2m
 Palácio Real de Belgrado|Royal Palace|Real de Belgrado|Royal	2Bk
 Royal Palace|Royal	3Bgk
-Mount Royal|Royal	3m
 Royal Castle|Royal	3M
 Royal 95	3t
 Royal Abbey of Our Lady of Chaalis	3Bu
@@ -16,8 +16,8 @@ Royal Academy of Music	2U
 Royal Academy of Music Museum|Royal Academy of Music	3u
 Royal Academy of Turin	3U
 Royal Academy of Turku	2U
-Royal Adelaide	3N
 RMS Royal Adelaide|Royal Adelaide	3N
+Royal Adelaide	3N
 HMS Royal Adelaide|Royal Adelaide	3N
 Royal Admiral	3N
 Royal Agricultural University|Royal Agricultural	3U
@@ -156,8 +156,8 @@ MS Royal Iris|Royal Iris	3N
 MV Royal Iris|Royal Iris	3N
 Royal Irish Academy of Music	3U
 Royal Iris of the Mersey	3N
-HMS Royalist|Royalist	2N
 Mount Royalist|Royalist	3m
+HMS Royalist|Royalist	2N
 Royalist	3N
 HMS Royal James|Royal James	2N
 Royal Jewelry Museum|Royal Jewelry	3Bku
@@ -168,8 +168,8 @@ Royal Leamington Spa	3ceİ
 Royal Leopards Football Club|Royal Leopards F.C.|Royal Leopards	2t
 Royal Léopold Club Hornu	3Ot
 Royal Logistic Corps Museum|Royal Logistic Corps	3u
-Royal Louis	3N
 French ship Royal Louis|Royal Louis	2N
+Royal Louis	3N
 Royal Louise	3N
 Royal Malaysian Police Museum|Royal Malaysian Police	3Bu
 Royal Manas National Park|Royal Manas	2BP

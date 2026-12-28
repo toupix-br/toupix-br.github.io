@@ -108,15 +108,15 @@ Kiçik Kirs Dağı	3m
 Kiçik Samalit Dağı	3m
 Kiçik Tava Adası	3i
 Kick 4 Life	3t
-Kickapoo River|Kickapoo	3r
 USS Kickapoo|Kickapoo	3N
+Kickapoo River|Kickapoo	3r
 Kickelhahn	3m
 Kickelhahnturm	3T
 Kick-'em-Jenny	2mv
-Kickers 94 Markkleeberg	3Ot
-Barenburger Sportverein Kickers Emden|Kickers Emden	2Ot
+Kickers 94 Markkleeberg	3Otǀ
+Barenburger Sportverein Kickers Emden|Kickers Emden	2Otǀ
 FC Kickers Luzern|Kickers Luzern	3Ot
-Offenbacher Fußball-Club Kickers 1901|Kickers Offenbach	2O
+Offenbacher Fußball-Club Kickers 1901|Kickers Offenbach	2Oǀ
 Kickers Offenbach II	3t
 Kicking Horse River|Kicking Horse	2r
 Kick Pruijs Bridge|Kick Pruijs	3o
@@ -189,10 +189,10 @@ Kiek in de Kök fortifications museum|Kiek in de Kök fortifications	3u
 Kiek in de Mark	3T
 Kiekinpott	3T
 Kiekuanjärvi	3L
+RMS Kiel|Kiel	3N
 Universidade de Kiel|Kiel University|Kiel	1U
 Kiel Castle|Kiel	3Bk
 Kiel	2mnƇƶ
-RMS Kiel|Kiel	3N
 Kielanówka	3ceŬ
 Kiełbaska	3r
 Kielce	3N
@@ -252,8 +252,8 @@ Kiessee Neu Zachun	3L
 Kieta	3c
 Kietrz	3ceŬ
 Kietzersee	3L
-Universidade de Kiev|Taras Shevchenko National University of Kyiv|Kiev	1U
 Porta-aviões soviético Kiev|Kiev	2Bu
+Universidade de Kiev|Taras Shevchenko National University of Kyiv|Kiev	1U
 Kīevka	3acŋ
 Museu Nacional de Pintura de Kiev|Kiev National Picture Gallery|Nacional de Pintura de Kiev	3Bu
 Kievskiy	3ceŲ
@@ -373,8 +373,8 @@ Kiknur	3ceŲ
 Kikół	3ceŬ
 Kikonai Town Museum|Kikonai Town	3Bu
 Rio Kikori|Kikori River|Kikori	2r
-Kiku River|Kiku	3r
 Japanese destroyer Kiku|Kiku	3N
+Kiku River|Kiku	3r
 Kikuchi River|Kikuchi	3r
 Kikuchi Castle|Kikuchi	3Bk
 Kikuchi	3acń
@@ -453,8 +453,8 @@ Kildet	3r
 Kildevæld Church|Kildevæld	3Bg
 Kildin Island|Kildin	2i
 Kildinskoye Lake|Kildinskoye	3L
-Kildonan Lake|Kildonan	3L
 Castelo Kildonan|Kildonan Castle|Kildonan	3Bk
+Kildonan Lake|Kildonan	3L
 Castelo de Kildrummy|Kildrummy Castle|Kildrummy	2Bk
 Kildwick Bridge|Kildwick	3o
 Kilebygda Church|Kilebygda	3Bg
@@ -482,7 +482,7 @@ Kilham	3ceİ
 KIL/Hemne	3Ot
 Kili Island|Kili	2i
 Kili	3c
-FC Kilia Kiel|Kilia Kiel	3Ot
+FC Kilia Kiel|Kilia Kiel	3Otǀ
 Kilian Island|Kilian	3i
 Kilianskreisel	3o
 Kiliansteich	3L
@@ -503,12 +503,13 @@ Kilimanoor palace|Kilimanoor	3Bk
 Kilimatinde	3cfƄ
 Lake Kilimbi|Kilimbi	3L
 Kilimli	3acƃ
-Kilimli Belediyespor	3t
+Kilimli Belediyespor	3tǁ
 Kilindoni	3cf
 Kilingi-Nõmme	3ceĩ
 Kilinochchi	3acŎ
 Kilis Museum|Kilis	3Bu
 Kilis 7 Aralık University|Kilis 7 Aralık	3U
+Kilis Belediyespor	3ǁ
 Kilitbahir Castle|Kilitbahir	3Bk
 Kiliya	3ceƅ
 Kiliyur Falls|Kiliyur	3BC
@@ -531,8 +532,8 @@ Killaloe	3ceĽ
 Killam	3cnĖ
 Killamarsh	3ceİ
 Lake Killamperpunna|Killamperpunna	3L
-Killarney National Park|Killarney	2BP
 USS Killarney|Killarney	3N
+Killarney National Park|Killarney	2BP
 Killarney	3cnĖ
 Killashee Church Tower	3T
 Lake Killatu|Killatu	3L
@@ -834,8 +835,8 @@ Kindelsberg	3m
 Kindelsbergturm	3T
 Kindelya	3r
 Kindenheim	3ceĤ
-Kinder	3cnƇƟ
 River Kinder|Kinder	3r
+Kinder	3cnƇƟ
 Kinderbach	3r
 Kinderbeuern	3ceĤ
 Kinderboekenmuseum	3Bu
@@ -885,13 +886,13 @@ Kinéta	3ceĵ
 Kineton	3ceİ
 Kineum	3ABT
 Castelo de Kinfauns|Kinfauns Castle|Kinfauns	3Bk
-King Peak|King	2m
+USS King|King	3N
 Ilha do Rei|King Island|King|Isla del Rey	2i
 Rio King|King River|King	3r
 Kadan Kyun|King Island|King	3i
 Mount King|King	2m
+King Peak|King	2m
 King River|King	2r
-USS King|King	3N
 King University|King	3U
 KING	2McnĖƇƦƶ
 King Abdulaziz University|King Abdulaziz	2U
@@ -952,9 +953,9 @@ King Faisal Babies|King Faisal Babes	3t
 King Faisal Sport City	3E
 Kingfield	3cnƇ
 USS Kingfish|Kingfish	3N
-Kingfisher	2NcnƇƭ
-HMS Kingfisher|Kingfisher	2N
 USS Kingfisher|Kingfisher	3N
+HMS Kingfisher|Kingfisher	2N
+Kingfisher	2NcnƇƭ
 Kingfisher Tower	3BT
 King-Frederic-August-Tower	3T
 King-Friedrich-August-Tower	3BT
@@ -1005,8 +1006,8 @@ King of Donair	3M
 King of Prussia	3cnƇ
 King of the Vikings	3u
 Kingori	3cf
-King Orry	2N
 SS King Orry|King Orry	3N
+King Orry	2N
 King Oscar II Chapel	3Bg
 USS King Philip|King Philip	3N
 King Prajadhipok Museum|King Prajadhipok	3Bu
@@ -1015,9 +1016,9 @@ King Richard III Visitor Centre	3Bu
 King Road Tower	3ABT
 King Road–Whitefish River Bridge|King Road–Whitefish River	3o
 Kin Grofetsky	3m
+The King's University|The King's	3U
 Kings Peak|Kings	2m
 Kings River|Kings	3r
-The King's University|The King's	3U
 King's Castle|King's	3Bk
 Kings University|Kings	3U
 King's Bridge|King's	2BcenoİƇƫ
@@ -1214,9 +1215,9 @@ Kinn	3i
 Kinna	3ce
 Kinnaborg Castle|Kinnaborg	3k
 Kinna IF	3Ot
+Castelo de Kinnaird|Kinnaird Castle|Kinnaird	3Bk
 Castelo Kinnaird|Kinnaird Castle, Brechin|Kinnaird	3Bk
 Kinnaird Bridge|Kinnaird	3Bo
-Castelo de Kinnaird|Kinnaird Castle|Kinnaird	3Bk
 Kinnaird College for Women	3U
 Castelo de Kinnaird Head|Kinnaird Head Castle|Kinnaird Head	3k
 Kinnaird Head Lighthouse	3u
@@ -1235,8 +1236,8 @@ kinneret  farm	3Bu
 Kinnerly Peak|Kinnerly	3m
 Kinnersley Castle|Kinnersley	3Bk
 Kinnersley	3ceİ
-Kinney Lake|Kinney	2L
 Mount Kinney|Kinney	3m
+Kinney Lake|Kinney	2L
 Kinngarjuaq	3i
 Kinnickinnic River|Kinnickinnic	3r
 Kinning Park	3E
@@ -1292,8 +1293,8 @@ Mount Kinshō|Kinshō	3m
 Kinshōzan Fossil Museum|Kinshōzan Fossil	3u
 Kinsky Palace|Kinsky	2Bk
 Kinsley	3cnƇƝ
-Kinsman Mountain|Kinsman	3m
 USS Kinsman|Kinsman	3N
+Kinsman Mountain|Kinsman	3m
 Kinsol Trestle	3Bo
 Kinston	3cnƇ
 Kinsuka Bridge|Kinsuka	3Bo
@@ -1361,8 +1362,8 @@ Lago Kipahigan|Kipahigan Lake|Kipahigan	3L
 Kipakike	3r
 Kipalbig	3acŪ
 Kipanga Football Club|Kipanga FC|Kipanga	3t
-Kipawa River|rivière Kipawa|Kipawa	3r
 Lac Kipawa|Kipawa	3L
+Kipawa River|rivière Kipawa|Kipawa	3r
 MV Kipawo|Kipawo	3N
 Kipchak	3r
 Kipdorpbrug	3o
@@ -1598,7 +1599,7 @@ Kirigalpoththa	3m
 Mount Kirigamine|Kirigamine	3mv
 Mount Kirikabu|Kirikabu	3m
 Kiri Kasamma	3cfš
-Kirikkale Büyük Anadolu Spor	3t
+Kirikkale Büyük Anadolu Spor	3tǁ
 Kirikleyka	3r
 Lake Kirikumäe|Kirikumäe	3L
 Kirilkina	3r
@@ -1650,7 +1651,7 @@ Kirkbymoorside	3ceİ
 Kirkby Stephen	3ceİ
 Kirkcaldy	3ceİ
 Museu e Galeria de Arte de Kirkcaldy|Kirkcaldy Galleries|e Galeria de Arte de Kirkcaldy	3Bu
-Kirkcaldy United F.C.|Kirkcaldy United	3ā
+Kirkcaldy United F.C.|Kirkcaldy United	3āǁ
 Kirkcaldy YM F.C.|Kirkcaldy YM	3Ot
 Kirkconnel	3ceİ
 Castelo de Kirkcudbright|Kirkcudbright Castle|Kirkcudbright	3k
@@ -1910,8 +1911,8 @@ Kishtwar National Park|Kishtwar	3BP
 Kishtwār	3acĿ
 Kishuara	3csũ
 Kishuy	3r
-Kishwaukee River|Kishwaukee	3r
 USS Kishwaukee|Kishwaukee	3N
+Kishwaukee River|Kishwaukee	3r
 Kisi	3cf
 Kisielice	3ceŬ
 Kisielina	3r
@@ -1928,8 +1929,8 @@ Kisiria Fournon	3i
 Kisiskhevi River|Kisiskhevi	3r
 Kisite-Mpunguti Marine National Park|Kisite-Mpunguti Marine	3BP
 Kisiwani	3cfƄ
-Kiska	2imv
 USCGC Kiska|Kiska	3N
+Kiska	2imv
 Kiskanyshta	3r
 Kiskas	3r
 Kiskatinaw River|Kiskatinaw	3r
@@ -1965,8 +1966,8 @@ Kismaros	3ceĻ
 Universidade Kismayo|Kismayo University|Kismayo	3U
 Parque Nacional Kismayo|Kismayo National Park|Kismayo	3BP
 Kismet	3MN
-Kiso River|Kiso	2r
 Japanese cruiser Kiso|Kiso	3N
+Kiso River|Kiso	2r
 Kiso	3N
 Kisogawa Bridge|Kisogawa	3o
 Kisõjärv	3L
@@ -2061,8 +2062,8 @@ Kitaingo	3m
 Kita-iwa Jima	3i
 Kita Iwo Jima|North Iwo Jima	2i
 Kitak	3i
-Kitakami River|Kitakami	2r
 Japanese cruiser Kitakami|Kitakami	2N
+Kitakami River|Kitakami	2r
 Kitakami	2Nacń
 Kitakami Bridge|Kitakami	3Bo
 Kitakami City Museum|Kitakami City	3u
@@ -2125,18 +2126,18 @@ Kitayka	3r
 Mount Kitayoko|Kitayoko	3m
 Kitazawa Museum of Art	3u
 Kita Zima	3i
-Kit Carson Peak|Kit Carson	3m
 Mount Kit Carson|Kit Carson	3m
+Kit Carson Peak|Kit Carson	3m
 Kitcharao	3acŪ
 Mount Kitchener|Kitchener	2m
-Kitchener River|Kitchener	3r
 HMCS Kitchener|Kitchener	3N
+Kitchener River|Kitchener	3r
 Kitchener's Island|Kitchener's	2i
 Kitcho	3M
+USS Kite|Kite	3N
 HMS Kite|Kite	3N
 Kite Museum|Kite	3Bu
 Kite	3M
-USS Kite|Kite	3N
 KITEA	3M
 Kitee Church|Kitee	3g
 Kitee	3ceĭ

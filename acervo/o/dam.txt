@@ -1,5 +1,5 @@
 The Dam	3f
-Dam	3Sgjr
+Dam	3SgjrƊ
 Dam 999	3fĄ
 Damaad	3fĂ
 Dáma a Král	3SrĒ
@@ -16,7 +16,7 @@ A Dama de Monsoreau|La Dame de Monsoreau	2l
 A Dama de Orleans|The Maid of Orleans	3o
 Dama de Paus	3bfĀ
 Dama de Rosa|La Dama de Rosa	3SrĖ
-A Dama de Xangai|The Lady from Shanghai	2Ă
+A Dama de Xangai|The Lady from Shanghai	2ĂƇ
 A Dama do Cachorrinho|The Lady with the Dog	2l
 A Dama do Cine Shanghai|The Lady from the Shanghai Cinema	3fĀđ
 A Dama do Estácio|The Lady from Estacio	3bfĄ
@@ -25,16 +25,17 @@ Damadol	3fĄ
 A Dama do Lago|The Lady in the Lake	3lě
 A Dama do Lotação|Lady on the Bus	3f
 A Dama e o Vagabundo|Lady and the Tramp	1Ą
-Damage	2lăĄċď
+Damage	2lăĄċďƁ
 Detonador|Damage	3ĥ
 Damage Control	3SrĔ
 Damaged	2SfrĄĊđ
 Damaged Goods	2SfrăĎ
 Damaged Hearts	3f
+Damaged Lady	3ƀ
 Damaged Lives	3f
 Damage Done	3ě
 Damage, Inc.|Metallica: Damage Inc.	3gj
-Damage Incorporated	3gjğ
+Damage Incorporated	3gjğƊ
 Dama kameliowa	3fā
 Dama koja ubija	3fāĊ
 Damal	3f
@@ -45,7 +46,7 @@ Daman Aur Chingari	3f
 Dama od Maxima	3u
 Da mao xian jia|The Adventurers	3fāċđ
 Dama Paulista, 1808	3q
-Damar	3p
+Damar	3pƜ
 Damaru Ko Dandibiyo	3fĄċ
 Damarwulan	3Slr
 Damarwulan-Minakjinggo	3Ā
@@ -54,7 +55,7 @@ Dama sa crnom krinkom	3f
 Damas chinesas|Chinese checkers	2jk
 Damascus Cover	3fĄċ
 Damascus Document	3l
-Damascus Gear: Operation Tokyo	3gjĜĠ
+Damascus Gear: Operation Tokyo	3gjĜĠƉƊ
 Damascus Roof and Tales of Paradise	3fĄ
 Damascus Time	3fĄČ
 Damascus with Love	3fĄ
@@ -65,7 +66,7 @@ Damask	3e
 Dama spathi|Queen of Clubs	3f
 Damath	3jk
 Dama tomando o chá|Lady at the Tea Table	3q
-Damatte Watashi no Muko ni Nare!	3gj
+Damatte Watashi no Muko ni Nare!	3gjƊ
 A Dama Velada|The Veiled Lady	3ě
 Damayan	3Sr
 Damayanthi	3f
@@ -93,6 +94,7 @@ Damejin	3ă
 Damekko Dōbutsu	3M
 Dame Kobold	3o
 The D'Amelio Show	3SrĔ
+Damé Lo Que Quiero	3Ƃ
 Dame lume	3fāđ
 Senhora com chapéu e estola de penas|Dame mit Hut und Federboa	3q
 Damena Otoko ja Dame Desu ka?	3M
@@ -105,7 +107,7 @@ Dameo	3jk
 Dame Oyaji	3M
 Dame×Prince	3gją
 Damernas Värld	3J
-Dames	3fĎ
+Dames	3fĎƇ
 Dames Ahoy!	3fĊ
 Dames and Dentists	3f
 Dames at Sea	3u
@@ -120,7 +122,10 @@ Dame Siriþ	3l
 Dame sobh	3fă
 The Dame's the Game	3lě
 A Dame to Kill For|Sin City: A Dame to Kill For	2Ąċďđ
-The Dame Was Loaded	3gj
+Dame Tu Cosita	3žƂ
+Dame Un Beso	3Ƃ
+Dame Un Grrr	3Ƃ
+The Dame Was Loaded	3gjƊƌ
 Damheonseo	3l
 Damia	2lvĚ
 Damiana Kryygi	3fĄ
@@ -153,9 +158,11 @@ Damini Bhir	3l
 Dam is death for us	3ă
 Damit Katha Adam Thirigindi	3fĀ
 The Dam Keeper	3f
+Damme 'na mano	3Ɓ
+Dammit	3ż
 Dammu	3fĄċ
 Damnatio Kira	3e
-Damnation	2SfgjrĀĄĜğ
+Damnation	2SfgjrĀĄĜğƊ
 Damnation Alley	2flstĀĂď
 Damnation de Faust|Damnation of Faust	3f
 The Damnation Game	3lę
@@ -171,7 +178,7 @@ Damned	2Slr
 Damned America	3ā
 Damned by Dawn	3ftă
 The Damned Cast into Hell	3q
-The Damned Don't Cry!	3f
+The Damned Don't Cry!	3fƇ
 Damned File	3Srĕ
 Damned If You Do, Damned If You Don't	3fĊ
 Damned in the USA	3fā
@@ -188,16 +195,16 @@ Damn Kids	3Ą
 Damn Nation	3J
 Damn, New York	3Ą
 Damnview: Built from Nothing	3gj
-Damn Yankees!	3f
+Damn Yankees!	3fƇ
 Damo	2Srĕ
 Damo and Ivor	3Sr
 Da Möb	3Sr
 Damocles	3egj
 Damocles no Golf	3M
 Damon	3Scer
-Damon and Baby	3gjĜ
+Damon and Baby	3gjĜƉƊ
 Damon and Debbie	3Sr
-Damon and Pythias	2fl
+Damon and Pythias	2flƇ
 Damon Baird	3v
 Damon Macready	3p
 Damon Miller	3p
@@ -224,12 +231,12 @@ The Damrak in Amsterdam	3q
 Damru	3Ą
 Damsa	3Sr
 Damsel	2fĄč
-A Damsel in Distress	2fuĊĎě
+A Damsel in Distress	2fuĊĎěƇ
 A Donzela do Santo Graal|The Damsel of Sanct Grael	3q
 A Donzela do Santo Graal II|The Damsel of the Sanct Grael	3q
 Damsels in Distress	3fĄĊ
 The Damsel With Green Eyes	3lě
-Damsel with persecutory delusion	3gj
+Damsel with persecutory delusion	3gjƊ
 Dam Sharks	3Ċċďđ
 Dams: The Lethal Water Bombs	3fĄ
 Dam Street	3fă

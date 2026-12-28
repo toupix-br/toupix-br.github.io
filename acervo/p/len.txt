@@ -1,4 +1,5 @@
 Len	2m
+Lena	2ȇȊ
 Lena Abé	3m
 Lena Abhilash	3a
 Lena Adler	3E
@@ -74,7 +75,7 @@ Lena Carlzon-Lundbäck	3E
 Léna Carrau	3E
 Lena C. Artz	3cly
 Lena Casadei	3Eī
-Lena Cassel	3EFj
+Lena Cassel	3EFjǣ
 Lenacay	3m
 Lena Cederström	3a
 Lena Chamamyan	32mĀ
@@ -94,7 +95,7 @@ Lena Cronqvist	3ps
 Lena Cruz	3a
 Lena d'Água	3mķ
 Lena Dahlman	3Wam
-Lena Dahms	3EFj
+Lena Dahms	3EFjǣ
 Léna Darás	3a
 Lenadeen Simpson	3E
 Lena Degenhardt	3E
@@ -106,7 +107,7 @@ Lena Dörrie	3a
 Lena Dranger Isfält	3r
 Lena Drieschner	3a
 Lena Drosaki	3a
-Lena Dunham	2Wad
+Lena Dunham	2WadǷ
 Lena Dürr	2E
 Lena Düsterhöft	3E
 Lena Ebervall	3W
@@ -117,7 +118,7 @@ Lena Ekman	3m
 Lena Ekman Frisk	3hm
 Lena Eliasson	3E
 Lénaëlle Gilleron-Gorry	3E
-Lena Eltang	3W
+Lena Eltang	3Wǵ
 Lena-Emily Schmitt	3E
 Lena Endre	2a
 Lena Erdil	3E
@@ -125,12 +126,13 @@ Lena Ericsson	3am
 Lena Eriksson	3EN
 Lenaert Jacobszoon	3Q
 Lenaert Knoest|Lenaert Kroes	3p
+Lenaerts	3Ȇ
 Lena Ewert	3a
 Lenae Williams	3EK
 Lena Falkenhagen	3W
 Lena Farugia	3a
 Lena Fayre	3m
-Lena Fehrenbach	3EFj
+Lena Fehrenbach	3EFjǣ
 Lena Feiniler	3E
 Lena Feringa	3E
 Lena Fernández|Lena María Fernández	3a
@@ -144,6 +146,7 @@ Lena Frerichs	3E
 Lena Fridell	3W
 Lena Fridén	3E
 Lena Frier Kristiansen	3E
+Lena Frisk	3ǳ
 Lena Fritzson	3E
 Lena Frölander-Ulf	3W
 Lena Fujii	3m
@@ -156,15 +159,15 @@ Lena Geise	3cly
 Lena Gemzöe	3cl
 Lena Georgescu	3EX
 Léna Gérault	3EĬ
-Lena Gercke	2a
+Lena Gercke	2aǴ
 Lena Gester	3a
 Lena Gieseke	3cl
 Lena Goedert	3EFj
-Lena Goeßling	2EFj
-Léna Goetsch	3EFj
+Lena Goeßling	2EFjǣǯ
+Léna Goetsch	3EFjǢ
 Lena Gohlisch	3EK
 Lena Göldi	3E
-Lena Göllner	3EFj
+Lena Göllner	3EFjǣ
 Lena Göppel	3EFj
 Lena Góra	3a
 Lena Gorelik	3W
@@ -177,16 +180,16 @@ Lena Grinsted	3cy
 Lena Große Scharmann	3EV
 Lena Grundt	3EV
 Lena Gschwendtner	3EV
-Lena Guilbert Ford	3Wm
+Lena Guilbert Ford	3Wmǵ
 Lena Gunnlaugsdóttir	3W
 Lena Günther Strååt	3s
 Lena Gurr	3p
 Lena Guslina	3p
 Lena Hach	3W
 Lena Häcki|Lena Häcki-Groß	3E
-Lena Hackmann	3EFj
+Lena Hackmann	3EFjǣ
 Lena Hades	3Wp
-Lena Hall	3a
+Lena Hall	3aǷ
 Lena Hallander	3EN
 Lena Halliday	3a
 Lena Hanno Clyne|Lena Hanno	3d
@@ -205,12 +208,12 @@ Lena Hesse	3WĴ
 Lena Himmelstein	3e
 Lena Hoel	3Oam
 Lena Högdahl	3E
-Lena Hohlfeld	3EFgj
+Lena Hohlfeld	3EFgjǣ
 Lena Holfve	3W
 Lena Holger	3W
 Lena Holmquist Olausson	3c
 Lena Hopsch	3s
-Lena Horne	2Ā
+Lena Horne	2ĀǷǽ
 Lena Hoschek	3e
 Lenah Serem	3Eī
 Lena Hughes	3m
@@ -263,7 +266,7 @@ Lena Kautsky	3cly
 Lena Keck	3E
 Lena Kemper	3EK
 Lena Kennedy	3W
-Lena Khalaf Tuffaha	3W
+Lena Khalaf Tuffaha	3Wǵ
 Lena Khan	3Wd
 Lena Kidd	3m
 Lena Kiefer	3W
@@ -289,7 +292,7 @@ Lena Kreundl	3EN
 Lena Krier	3EFgj
 Lena Kristin Ellingsen	3a
 Lena Kriström	3s
-Lena Kross	3E
+Lena Kross	3Eǰ
 Lena Krüper	3a
 Lena Krušec	3r
 Lena Küchler-Silberman	3Wě
@@ -303,7 +306,7 @@ Lena Lagushonkova	3W
 Lena Landström	3W
 Lena-Larissa Senge	3mu
 Lena Larsson	3EWr
-Lena Lattwein	3EFj
+Lena Lattwein	3EFjǣǯ
 Lena Lauzemis	3a
 Lena Leander	3r
 Lena Leege	3Eī
@@ -329,26 +332,28 @@ Lena Litvak	3ET
 Len Allchurch	3EF
 Len Allen	3E
 Len Allmond	3E
-Len Allum	3EF
+Len Allum	3EFǥ
 Lena Löhr	3E
 Lena Lootens	3Om
-Lena Lotzen	3EFj
+Lena Lotzen	3EFjǓǣǮ
 Lena Lowis	3W
 Len Alsop	3EF
-Lena Lückel	3EFj
+Lena Lückel	3EFjǣ
 Lena Marie Lutz|Lena Lutz	3E
 Lena Lutzeier	3ET
 Lena Lymareva	3EV
+Lena Ma	3Ǵ
 Lena Maas	3Wp
 Lena Machado	3m
 Lena Madsén	3a
+Léna Mahfouf|Lena Situations	3ǲ
 Lena Mahieu	3EFj
 Lena Malena	3a
 Lena Malkus	3Eī
 Lena Mall	3a
 Lena Malmsjö	3a
 Lena Manta	3W
-Lena Mantler	3a
+Lena Mantler	3aǲ
 Lena Mårdberg	3E
 Lena Maria Gårdenäs	3m
 Lena Maria Klingvall|Lena Maria Vendelius	3ENm
@@ -358,7 +363,7 @@ Lena-Marie Hofmann	3ET
 Léna Marrocco	3E
 Lena Marsella	3a
 Lena Martell	3m
-Lena Martens	3EFj
+Lena Martens	3EFjǣ
 Lena Matewai Ruru	3m
 Lena Matthijs	3W
 Lena M. Bakke	3W
@@ -398,15 +403,15 @@ Lena Nikolaevna Poryadina	3cly
 Lena Nilsson	2Eaī
 Lena Nordin	3Om
 Lena Nordlund	3cl
-Lena Noreses	3EFjī
+Lena Noreses	3EFjīǪ
 Len Anthony	3W
-Lena Nuding	3EFgj
+Lena Nuding	3EFgjǣ
 Lena Nyadbi	3p
 Lena Nylén	3a
 Lena Nyman	2am
 Lena Nymark	3mĀ
 Lena Nyström Solberg	3p
-Lena Oberdorf	2EF
+Lena Oberdorf	2EFǣǯ
 Lena Ohnesorge	3Ĕ
 Lena Olliges	3EV
 Lena Olovsson	3EFj
@@ -414,24 +419,25 @@ Lena Olsen	3EFj
 Lena Oppermann	3E
 Lena Örn	3Eī
 Lena Öst	3m
-Lena Ostermeier	3EFcjl
+Lena Ostermeier	3EFcjlǣ
 Lena Ottens	3EV
 Lena Ovchynnikova	3EMU
 Lena Overländer|Lena Rößler	3EV
 Lena Pålsson	3m
 Léna Papaligoúra	3a
+Lena Paparrigopoulou	3Ǵ
 Lena Pappa	3Wc
 Lena Park	3mĒ
 Lena Pashinyan	3a
 Léna Pastor	3Oam
-Lena Pauels	3EFgj
+Lena Pauels	3EFgjǣ
 Lena Paugam	3a
 Lena Paüls Obré	3W
 Len A. Pennacchio	3cy
 Léna Peroutka	3amp
 Lena Persson	3W
 Lena Pessoa	3r
-Lena Petermann	3EFj
+Lena Petermann	3EFjǣǮ
 Lena Peterson Engseth	3W
 Lena-Philine Schneider	3E
 Lena Philipsson	2Ē
@@ -448,7 +454,7 @@ Len Appleton	3EF
 Lena Pressler	3Eī
 Lena Prima	3m
 Lena Prinoth	3E
-Len Apsey	3CEF
+Len Apsey	3CEFǖ
 Lena Putz	3EĬ
 Lena Qadıyrova	3W
 Lena Quintin	3E
@@ -457,9 +463,12 @@ Lena Raine	2m
 Lena Ralli	3ET
 Lenara Osmanova	3m
 Lena Raubaum	3WaĴ
+Lenarčič	3Ȅ
+Lenard	3ǿȃȄ
 Lénárd Berzsenyi	3p
 Lénárd Fellegi	3am
 Lenard Fritz Krawinkel	3ad
+Lenardič	3Ȅ
 Lenard Kersting	3E
 Lenard Kunde	3a
 Lenard Lakofka	3W
@@ -467,7 +476,8 @@ Lenard Lancero	3E
 Lénárd Landau	3p
 Lenard Moore	3W
 Lénárd Pál	3ct
-Lenard Welsh	3EF
+Lenarduzzi	3Ǿ
+Lenard Welsh	3EFǫ
 Lena Rea	3E
 Lena Reichmuth	3a
 Lena Reinhardtsen	3a
@@ -491,6 +501,7 @@ Lena Roque	3aİ
 Lena Rothstein	3am
 Lenar Perez|Lenar Pérez Fransúa	3EU
 Len Arran	3m
+Lenart	3ǿȄ
 Lenart Merherič	3W
 Lenart Oblak	3E
 Lenart Škof	3f
@@ -504,7 +515,7 @@ Sabine Berg|Lena Sabine Berg	3Ea
 Lena Sabine Berg	3a
 Lena Sadick	3E
 Lena Sadler	3Ĕ
-Lena Şakircan|Lena Shakirjan	3WĴ
+Lena Şakircan|Lena Shakirjan	3WĴǵ
 Lena Samuelsson	3E
 Lena Sandin	3ET
 Lena Sarassa	3ES
@@ -516,20 +527,21 @@ Lena Schmidtke	3a
 Lena Schneidewind	3a
 Lena Schöneborn	2E
 Lena Schramm	3p
-Lena Schrum	3EFj
-Lena Schulte	3EFj
+Lena Schrum	3EFjǣ
+Lena Schulte	3EFjǣ
 Lena Schultze	3EV
 Lena Schuster	3E
 Lena Schwarz	3a
 Lena Scissorhands	3m
 Lena Selbach	3E
 Lena Selen	3Eī
-Lena Sender	3EFj
+Lena Sender	3EFjǣ
 Lena Sewall	3W
 Len Ashby	3E
 Lena Shtefan	3m
 Len Ashurst	3CEFW
-Lena Silano	3EFj
+Lenasi	3Ȅ
+Lena Silano	3EFjǬ
 Lena Sjöberg	3W
 Lena Sjøl	3E
 Lena Sjöstedt	3Eī
@@ -545,12 +557,13 @@ Lena Solli-Reimann	3Eī
 Lena Solvin	3E
 Lena Sonntag	3Eī
 Lena Spoof	3Ecī
+Lenassi	3Ȅ
 Lena Stahl	3d
 Lena Stamboltsyan	3Ĕ
 Lena Stamenković	3m
 Lena Stefanova	3p
 Lena Steimler	3WĴ
-Lena Steinbach	3EFj
+Lena Steinbach	3EFjǣ
 Lena Stein-Schneider	3WmĨ
 Lena Stiessel	3WĴ
 Lena Stigrot	3EV
@@ -586,7 +599,7 @@ Lena Tronina	3a
 Len Attewell	3E
 Len Attley	3EF
 Lena Tyriberget	3C
-Lena Uebach	3EFj
+Lena Uebach	3EFjǣ
 Lena Urbaniak	3Eī
 Lena Urzendowsky	3ad
 Lena Vaillier-François	3E
@@ -604,7 +617,7 @@ Lena Viktorovna Zimina	3cy
 Lena Vogt	3a
 Lena Volken	3E
 Lena von Goedeke	3s
-Lena Wagner	3EFj
+Lena Wagner	3EFjǣ
 Lena Waithe	2ad
 Lena Wall	3WĴ
 Lena Wallin	3Eī
@@ -612,10 +625,10 @@ Lena Wallman Alster	3a
 Lena Wärnlöf	3p
 Lena Wechner	3E
 Lena Weifen	3E
-Lena Weiss	3EFdj
+Lena Weiss	3EFdjǣ
 Lena Wennberg	3W
 Lena Wennergren	3n
-Lena Wermelt	3EFj
+Lena Wermelt	3EFjǣ
 Lena Wernli	3Eī
 Lena Westerlund	3p
 Lena Westman-von Strokirch	3p
@@ -629,8 +642,8 @@ Lena Wisborg	3a
 Lena Wixell	3a
 Lena Wong	3a
 Lena Wood	3m
-Lenay	3dm
-Lena Yada	3ESa
+Lenay	3dmǲ
+Lena Yada	3ESaǰ
 Lena Yau	3W
 Lena Yokoyama	3m
 Lena Yudanova	3m
@@ -640,7 +653,7 @@ Lena Żelichowska	3Oam
 Lena Zelmel	3E
 Lena Zelwerowicz	3a
 Lena Zeugara	3m
-Len Badger	3EF
+Len Badger	3EFǥ
 Len Baichan	3E
 Len Baker	3EF
 Len Barber	3EF
@@ -649,18 +662,18 @@ Len Barnum	3EĪ
 Len Barrie	3E
 Len Barry	3m
 Len-Barry Simons	3a
-Len Barwell	3EF
+Len Barwell	3EFǬ
 Len Bass	3c
 Len Bastiaenssen	3EK
 Len Beadell	3Q
 Len Beadle	3m
 Len Beaumont	3EF
-Len Beavis	3EF
+Len Beavis	3EFǬ
 Len Beel	3EFg
 Len Benbow	3EF
 Len Beynon	3EU
 Len Bias	2EK
-Len Bilous	3CEF
+Len Bilous	3CEFǬ
 Len Birks	3EF
 Len Birman	3a
 Len Blackley	3E
@@ -668,14 +681,14 @@ Len Blavatnik	2aĞ
 Len Blum	3Wm
 Len Blyth	3E
 Len Boehmer	3EĮ
-Len Bolan	3EF
+Len Bolan	3EFǚ
 Len Bond	3EFg
 Len Boone	3m
 Len Bowden	3E
 Len Bowe	3E
 Len Boyd	3EF
 Len Boyd-Gerny	3E
-Len Bradbury	3EF
+Len Bradbury	3EFǏ
 Len Braund	3E
 Len Brennan	3E
 Len Broderick	3E
@@ -692,31 +705,37 @@ Len Cantello	3EF
 Len Capewell	3EF
 Len Cariou	2am
 Len Carlson	3EaĮ
-Len Carney	3EF
+Len Carney	3EFǐ
 Len Carter	3E
 Len Casanova	3EĪĮ
-Len Casey	3EF
+Len Casey	3EFǕǥ
 Len Cassidy	3E
 Len Catton	3E
+Lenče	3Ȅ
 Len Cearns	3EF
 Lenče Delova	3a
 Len Ceglarski	3EĮ
+Lenček	3Ȅ
 Len Cella	3ad
 Len Chalmers	3EF
 Len Chandler	3m
-Len Chappell	3EK
+Len Chappell	3EKǡ
 Len Charpier	3EĪ
 Lenche Andreevska	3CEFj
 Lenche Ilkova	3E
 Lenche Miloshevska	3W
+Lenchevsky	3Ȅ
 Lencho Salazar	3m
-Lencho Skibba	3EF
+Lencho Skibba	3EFǪ
 Len Choules	3EF
 Len Christon	3EF
 Lenchu Kunzang	3E
 Len Church	3EĮ
 Lencia Kebede	3am
+Lencina	3Ȃ
+Lenck	3ǿ
 Lenčka Kupper	3WmĴ
+Lencker	3ǿ
 Len Clark	3E
 Len Clarke	3EF
 Len Clearson	3E
@@ -735,6 +754,7 @@ Len Cunning	3E
 Len Cunningham	3E
 Len Curryer	3EF
 Lency Montelier	3E
+Lend	3Ȅ
 Lendakaris Muertos	3mċ
 LenDale White	3EĪ
 Lendall Pitts	3p
@@ -742,44 +762,47 @@ Lenda Murray	3E
 Len Darling	3EF
 Len Darnell	3EF
 Len Davies	3CEF
-Lenda Vumbi	3EF
+Lenda Vumbi	3EFǢ
 Len Dawson	3EĪ
-Len De Goey|Leendert de Goeij	3EF
+Len De Goey|Leendert de Goeij	3EFǩ
 Len Deighton	2Wě
 Len del Ferro	3m
 Len Delfs	3E
 Lendel Myroslava  O.	3cl
-Len Denton	3E
+Len Denton	3Eǰ
 Lendiel Taras	3c
 Len Diett	3E
 Len Dineen	3E
+Lendínez	3Ȃ
 Len Diplock	3ES
 Lendita Zeqiraj	3dp
 Lendi Vexer	3m
+Lendle	3ǿ
 Lendl Simmons	3E
 Len Dockett	3E
 Len Doherty	3W
-Len Dolding	3EF
+Len Dolding	3EFǕ
 Len Dondero	3EĮ
 Lendon Gray	3E
 Lendon Smith	3W
 Len Doyal	3f
 Len Doyle	3a
 Lendrush Khurshudyan	3ě
-Len Dudkowski	3EF
+Len Dudkowski	3EFǬ
 Len Dugan	3EĪ
 Len Duncan	31E
 Len Dunderdale	3EF
 Len Duns	3EF
-Len Duquemin	3EF
+Len Duquemin	3EFǚ
+Lendvai	3Ȅ
 Lendy Castillo	3EĮ
 Lendy Holmes	3EĪ
-Lene	3muħ
+Lene	3muħȌ
 Lene Aanes	3E
 Lene Aarnes Westerhaug	3W
 Lene Adler Petersen	3dp
 Lene Ahrenfeldt	3E
-Lene Alexandra	3m
+Lene Alexandra	3mǴ
 Le-Neal Jackson	3E
 Lene Andersen	3W
 Lene Andersson	3ES
@@ -811,6 +834,7 @@ Lene Demsitz	3Eī
 Lene Duus	3Eī
 Len Edwards	3EF
 Lene Dybdahl	3W
+Lene Egeli	3Ǵ
 Lene Elise Bergum	3a
 Lene Emilie Vik	3Eī
 Lene Espedal	3EFj
@@ -824,8 +848,9 @@ Lene Grønlykke	3d
 Lene Grösch	3W
 Lene Haase	3W
 Lene Håkonsen	3E
+Lene Hall	3Ǵ
 Lene Hansen	3E
-Lene Hau	2cl
+Lene Hau	2clǽ
 Lene Havenstein	3p
 Lene Henningsen	3W
 Lene Hoberg	3E
@@ -843,18 +868,18 @@ Lene Kokai Flage	3am
 Lene Kongsvik Johansen	3a
 Lene Køppen	3E
 Lene Krüger	3E
-Lene Lai	3a
+Lene Lai	3aǴ
 Lene Larsen	3a
 Lene Laub Oksen	3a
 Lene Lauridsen	3E
 Lene Lauritsen Kjølner	3W
 Lenelies Höhle	3Oam
-Lenelle Moise	3Wa
+Lenelle Moise	3Waǵ
 Lenell John-Lewis	3EF
 Len Elmore	3EK
 Lene Løseth	3E
 Lenelotte Möller	3W
-Lenelotte Müller	3EFj
+Lenelotte Müller	3EFjǣ
 Lenelotte von Bothmer	3W
 Lene Lovich	3mķ
 Lene Lund Høy Karlsen	3E
@@ -876,10 +901,13 @@ Lene Ørnhoft	3p
 Lene Østergaard	3E
 Lene Pedersen	3ES
 Lene Poulsen	3a
+Lenepveu	3ȃ
 Lene Rantala	2EFgj
 Lene Retzius	3E
 Len Eriksen	3E
+Leñero	3Ȃ
 Lenert van Wyk	3E
+Lenéru	3ȃ
 Len Esau	3E
 Lene Schelke	3EFj
 Lene Scheuschner	3EV
@@ -904,12 +932,13 @@ Len Evans	3EFg
 Lene Vasegaard	3a
 Leneve Damens	3E
 Lene Vilsgaard	3E
-Lene Voigt	3W
+Lene Voigt	3Wǵ
 Lene Vorkinn	3EFj
 Lene Wikander	3W
 Lene x. Nielsen	3E
 Len Eyre	3Eī
 Len Faki	3Dm
+L'Enfant	3ȃ
 L'Enfant Siro	3m
 Len Featherby	3EF
 Len Fenton	3E
@@ -926,18 +955,21 @@ Lenfried	3W
 Len Frig	3E
 Len Frketich	3EĪ
 Len Fulton	3W
+Leng	3ȅ
 Len Gabrielson	3EĮ
 Len Gale	3E
-Lengana Nkhethoa	3EF
+Lengana Nkhethoa	3EFǪ
 Len Gandini	3E
 Len Garbett	3E
 Len Gardner	3E
 Len Garrett	3EĪ
 Len Garrison	3ě
 Len Garry	3mu
-Len Garwood	3EF
+Len Garwood	3EFǚ
 Len Gaynor	3EF
 Leng Chunhui	3E
+Lengefeld	3ǿ
+Lengemann	3ǿ
 Leng Guan Saw	3cy
 Leng Husin	3a
 Len Gibb	3E
@@ -946,36 +978,39 @@ Len Gilchrist	3EF
 Len Gilmore	3EĮ
 Lengissa Bedane	3Eī
 Leng Ji	3E
-Leng Jixuan	3EF
+Leng Jixuan	3EFǬ
 Leng Jun	3p
-Leng Makara	3EF
+Leng Makara	3EFǬ
 Leng Mei	3p
-Leng Nora	3EF
-Lê Ngọc Bảo	3EF
-Lê Ngọc Hân	3W
+Leng Nora	3EFǬ
+Lê Ngọc Bảo	3EFǬ
+Lê Ngọc Hân	3Wǵ
 Lê Ngọc Nguyên Nhung	3E
 Lê Ngọc Phúc	3Eī
 Lê Ngọc Phượng	3Eī
-Lê Ngọc Thiên Ân	3EF
+Lê Ngọc Thiên Ân	3EFǬ
+Lê Ngọc Trinh	3ǻ
 Lê Ngọc Tú	3EK
 Len Goodman	3W
 Len Goodson	3EF
 Len Gotshalk	3EĪ
-Len Goulden	3CEF
+Len Goulden	3CEFǕǥ
 Len Graham	3CEFm
 Len Grant	3EĪ
-Len Green	3EF
+Len Green	3EFǥ
 Len Gridley Everett	3p
 Leng Rong	3f
+Lengronne	3ȃ
 Leng Saranyakan	3m
 Lengsel	3m
 Leng Tch'e	3m
 Lê Nguyên	1W
-Lê Nguyên Hoàng	3EFWct
+Lê Nguyên Hoàng	3EFWctǬ
 Lê Nguyễn Paul	1EN
 Lengwe Kapotwe	3EF
 Leng Xueyan	3E
 Lěng Yán	3W
+Lengyel	3Ȅ
 Gabriella Lengyel|Lengyel Gabriella	3Em
 Lengyue Tao	3p
 Leng Zhaoyang	3W
@@ -985,8 +1020,10 @@ Len Haley	3E
 Len Halley	3E
 Len Hammond	3EF
 Lenhard Ng	3ct
+Lenhardt	3ǿ
 Len Hargreaves	3EF
 Len Harris	3E
+Lenhart	3ǿ
 Lienhart Seyfer|Lenhart Seyfer	3s
 Len Harvey	3EU
 Len Hatzenbeller	3EK
@@ -994,7 +1031,7 @@ Len Hauss	3EĪ
 Len Hawkes	3Wm
 Len Heard	3E
 Len Heath	3EP
-Len Heinson	3EF
+Len Heinson	3EFǣ
 Len Henson	3EF
 Len Hewitt	3EF
 Len Hill	2EFg
@@ -1011,24 +1048,26 @@ Len Howard|Gwendolen Howard	3cmy
 Len Hughes	3EF
 Len Hustler	3E
 Len Hutton	3Eī
-Len Hyde	3EF
+Len Hyde	3EFǚ
+Leni	3Ȍ
 Leni Alexander	32m
 Lenia Major	3WĴ
 Leni Apisai	3E
 Lenia Ruvalcaba	3E
 Leni Behrendt	3W
+Lenič	3Ȅ
 Leni Caldeira	3m
 Lenice Peluso de Oliveira	3AEV
 Lenice Souza-Shibatta	3cky
 Leni Cho	3a
 Leni Deschner	3a
-Lenie	3m
+Lenie	3mȌ
 Lenie Boshoff-Liebenberg	3W
 Lenie de Nijs	3EN
 Leni Edersheim	3m
 Lenie Dijkstra	3EĬ
 Lenie Gerrietsen	3EG
-Leni Eggert	3EFj
+Leni Eggert	3EFjǣ
 Lenie Keller|Lenie Lanting-Keller	3E
 Leniel Borel	3ĳ
 Leniel Hooker	3EĮ
@@ -1051,6 +1090,7 @@ Lenika de Simone	3EG
 Leni Katajakoski	3a
 Leni Kirchhoff	3EV
 Len Ikitau	3E
+Leni Klum	3Ǵ
 Leniko Boucher	3E
 Leni Kokkes-Hanepen	3E
 Leni Kristiansen	3EN
@@ -1059,20 +1099,20 @@ Leni Larsen Kaurin	3EFj
 Magdalena Lauritsch|Leni Lauritsch	3d
 Lenildo Tabosa Pessoa	3Ĳ
 Leni Lohmar	3EN
-Lenílson Batista de Souza	3BEĢ
+Lenílson Batista de Souza	3BEĢǌ
 Lenílson Porto Peixoto	3BE
 Leni & Ludwig	3m
-Leni Lynn	3a
+Leni Lynn	3aǷ
 Leni Michellod	3E
 Lenina Amapola García	3W
 Lenina Mironava	3r
 Lenin A. Obando	3cy
 Lenina Paket	3m
 Lenin Arroyo	3EU
-Lenin Bastidas Bello	3CEF
+Lenin Bastidas Bello	3CEFǫ
 Lenin Caldeira	3EĪ
 Len Incigneri	3E
-Lenín de Jesús	3EF
+Lenín de Jesús	3EFǫ
 Lenine	3uĒ
 Lenine Cunha	3Eī
 Lenin El-Ramly	3W
@@ -1083,11 +1123,11 @@ Leningrad Painter	3p
 Lenin Montenegro	3EĬ
 Lenín Moreno	1W
 Lenin M. Sivam	3Wd
-Lenin Porozo	3EF
+Lenin Porozo	3EFǫ
 Lenin Preciado	3E
 Lenin Rajendran	3d
 Lenin Rodríguez	3EF
-Lenin Steenkamp	3CEF
+Lenin Steenkamp	3CEFǪ
 Lenin Tamayo	3mě
 Lenin Zubieta	3EĬ
 Leni Oslob	3E
@@ -1105,9 +1145,10 @@ Lenise Marais	3E
 Leni Shida	3E
 Leni Shilton	3W
 Len Ishmael	3ě
+Lenísio Teixeira Júnior|Lenísio	3ǌ
 Le Nismois	3W
 Leni Speidel	3a
-Leni Stengel	3a
+Leni Stengel	3aǷ
 Leni Stern	3muĀĨ
 Léni Strouwen	3EF
 Lenita Airisto	3W
@@ -1137,7 +1178,7 @@ Len Jenkin	3W
 Len Johnson	2EUĪ
 Len Jones	3EFa
 Len Jordan	3E
-Len Julians	3CEF
+Len Julians	3CEFǖ
 Len Junor	3E
 Lenka	2aĒ
 Lenka Baarová	3m
@@ -1155,7 +1196,7 @@ Lenka Černá	3E
 Lenka Černovská	3E
 Lenka Chalupová	3W
 Lenka Churáčková	3ENcl
-Lenka Chytilová	3W
+Lenka Chytilová	3Wǵ
 Lenka Civade	3Wp
 Lenka Čurmová	3E
 Lenka Čviriková Hriadelová	3a
@@ -1180,12 +1221,14 @@ Lenka Graf	3Om
 Lenka Grimmová-Nechvátalová|Lenka Nechvátalová	3EK
 Lenka Háječková	3EV
 Lenka Halamová	3hmu
+Lenka Hanáková	3Ǵ
 Lenka Hašková	3W
 Lenka Kolihová Havlíková|Lenka Havlíková	3W
 Lenka Hellstedt	3d
 Lenka Hiklová	3E
 Lenka Hlávková	3ě
 Lenka Hocková	3E
+Lenka Hovorková	3Ǵ
 Lenka Hrabalová	3W
 Lenka Hradecká	3cy
 Lenka Hubáčková	3cy
@@ -1193,6 +1236,7 @@ Lenka Husáriková	3p
 Lenka Oulehlová|Lenka Hyblerová Oulehlová	3E
 Lenka Ilavská	3EĬ
 Lenka Janíková	3a
+Lenka Janistinová	3Ǵ
 Lenka Jonesson	3p
 Lenka Juríková	3ET
 Lenka Jurošková	3a
@@ -1216,7 +1260,7 @@ Lenka Kršáková	3Eī
 Lenka Kubálková	3a
 Lenka Kubíčková	3E
 Lenka Kučerová	3E
-Lenka Kuhar Daňhelová	3W
+Lenka Kuhar Daňhelová	3Wǵ
 Lenka Kulovaná	3E
 Lenka Kunčíková	3ET
 Lenka Kuncová	3E
@@ -1241,6 +1285,7 @@ Lenka Mravíková	3EFj
 Lenka Mrzílková	3E
 Lenka Muclingerová	3E
 Lenka Němečková	3ENT
+Lenka Nemer Drpić|Lenka Nemer	3Ǵ
 Lenka Nová	3a
 Lenka Oborná	3EV
 Lenka Ouhrabková	3a
@@ -1248,9 +1293,9 @@ Lenka Ovečková	3EV
 Lenka Pastorčáková	3W
 Lenka Pavlacká	3EN
 Lenka Pavlovič	3Om
-Lenka Peterson	3a
+Lenka Peterson	3aǷ
 Lenka Petrović	3a
-Lenka Pichlíková-Burke	3a
+Lenka Pichlíková-Burke	3aǷ
 Lenka Plackova	3m
 Lenka Pohoralek	3E
 Lenka Vacvalová|Lenka Polackova	3Eaī
@@ -1280,6 +1325,7 @@ Lenka Smoláková	3E
 Len Kasparovitch	3EĮ
 Len Kasper	3Dm
 Lenka Štěpánková	3r
+Lenka Taussigová	3Ǵ
 Lenka Teremová	3Wa
 Lenka Termannová	3ps
 Lenka Termerová	3a
@@ -1289,6 +1335,7 @@ Lenka Udovicki	3d
 Lenka Valová	3EĬ
 Lenka Vlčková	3E
 Lenka von Koerber	3W
+Lenkavskyi	3Ȅ
 Lenka Vymazalová	3E
 Lenka Wech	3ES
 Lenka Wienerová	3ET
@@ -1309,6 +1356,7 @@ Lenke Beniczkyne Bajza	3W
 Lenke Csíkhelyi	3ě
 Lenke Egyed	3a
 Lenke Hoffmann	3p
+Lenkei	3Ȅ
 Lenke Jacsó-Kiss	3EK
 Len Kelly	3E
 Lenke Lorán	3a
@@ -1317,10 +1365,12 @@ Len Kent	3E
 Lenke Pauló	3r
 Lenke R. Kiss	3s
 Lenke Rothman	3Ws
+Lenkert	3ǿ
 Lenke Szalay	3W
 Lenke Szentgyörgyi	3a
 Lenke Zsögön	3Om
 Len Kieran	3EF
+Lenkiewicz	3Ȅ
 Len Killeen	3E
 Len Kinsella	3EF
 Len Knight	3E
@@ -1329,10 +1379,10 @@ Len Koenecke	3EĮ
 Lenko Grčić	3CEF
 Len Kosmalski	3EK
 Len Krisak	3W
-Len Langford	3EFg
+Len Langford	3EFgǏǙ
 Len Legault	3E
-Len Lesser	2a
-Len Levy	3EĪ
+Len Lesser	2aǶ
+Len Levy	3EĪǰ
 Len Lovett	3EĮ
 Len Lowe	3a
 Len Ludbrooke	3E
@@ -1379,27 +1429,29 @@ Len Murphy	3E
 Lenna Kuurmaa|Lenna	2auķ
 Lenna	3m
 Lenna Arnold	3EĮ
+Lennaert	3Ȍ
 Lennaert Maes	3am
 Lennaert Nijgh	3W
-Lenna Gunning-Williams	3EFj
+Lenna Gunning-Williams	3EFjǥ
 Lenna Kreivi	3EF
 Lenna Lim	3a
+Lennard	3ȁȌ
 Lennard Benkendorf	3E
 Lennard Bertzbach	3a
 Lennard Busé	3m
 Lennard Freeman	3EK
 Lennard Göttlich	3EP
-Lennard Hartjes	3EF
+Lennard Hartjes	3EFǩ
 Lennard Hens	3EF
 Lennard Hofstede	3EĬ
 Lennard Kämna	2EĬ
 Lennard Larysz	3EK
 Lennard Lewis	3p
-Lennard Maloney	3EF
+Lennard Maloney	3EFǜǣǬǭ
 Lennard Nieleck	3E
 Lennard Pearce	3a
 Lennard Remy	3EF
-Lennard Sowah	3EF
+Lennard Sowah	3EFǖǣ
 Lennard Sternsdorff	3EĬ
 Lennard Stokes	3E
 Lennardt Krüger	3a
@@ -1465,7 +1517,7 @@ Lennart Brummer	3Wm
 Lennart Brundin	3r
 Lennart Brunnhage	3E
 Lennart Bunke	3EF
-Lennart Carleson	2ct
+Lennart Carleson	2ctǽ
 Lennart Carlsson	2EFī
 Lennart Carlsson-Askerlund	3EF
 Lennart Carlström	3E
@@ -1473,7 +1525,7 @@ Lennart Christensen	3EK
 Lennart Christiansson	3r
 Lennart Clemens	3r
 Lennart Clerwall	3m
-Lennart Czyborra	3EF
+Lennart Czyborra	3EFǣ
 Lennart Derwinger	3p
 Lennart Dilén	3Eī
 Lennart Dozzi	3E
@@ -1521,7 +1573,7 @@ Lennart Granefelt	3p
 Lennart Grebelius	3W
 Lennart Green	3r
 Lennart Gregor	3a
-Lennart Grill	3EFg
+Lennart Grill	3EFgǣ
 Lennart Gröhn	3m
 Lennart Gruvstedt	3mħ
 Lennart Gudmundsson	3m
@@ -1538,15 +1590,15 @@ Lennart Hannelius	3E
 Lennart Hanning	3m
 Lennart-Hans Jürgenson	3Wa
 Lennart Hansson	3EFS
-Lennart Hartmann	3EF
-Lennart Hasenbeck	3EF
+Lennart Hartmann	3EFǣ
+Lennart Hasenbeck	3EFǣ
 Lennart Heckel	3EV
 Lennart Hedmark	3E
 Lennart Hedwall	3hmĨ
 Lennart Hegland	3m
 Lennart Heimer	3cy
 Lennart Hellman	3EF
-Lennart Hellsing	3WĴ
+Lennart Hellsing	3WĴǵ
 Lennart Hemming	3EF
 Lennart Hillmann	3a
 Lennart Hjulström	3ad
@@ -1580,7 +1632,7 @@ Lennart Jonasson	3s
 Lennart Jonsson	3Epī
 Lennart Junggren	3E
 Lennart Källström	3s
-Lennart Karl	2EF
+Lennart Karl	2EFǓǣ
 Lennart Kärrström	3E
 Lennart Kindgren	3s
 Lennart Kjellberg	3c
@@ -1596,7 +1648,7 @@ Lennart Kvarnström	3r
 Lennart Lagerwall	3d
 Lennart Lahuis	3p
 Lennart Larson	3W
-Lennart Larsson	2EFp
+Lennart Larsson	2EFpǯ
 Lennart Lauber	3am
 Lennart Lauramaa	3a
 Lennart Lemmens	3a
@@ -1638,18 +1690,18 @@ Lennart Mårli	3amĨ
 Lennart Mårtensson	3EF
 Lennart Mathiasen	3E
 Lennart Matikainen	3W
-Lennart Meri	2Wdě
+Lennart Meri	2WděǺ
 Lennart Mertens	3EF
 Lennart Metz	3E
 Lennart Moberg	3E
 Lennart Mörk	3p
-Lennart Moser	3EFg
-Lennart Nederkoorn	3EF
+Lennart Moser	3EFgǣ
+Lennart Nederkoorn	3EFǩ
 Lennart Neiman	3c
 Lennart Neiße	3E
 Lennart Nelson	3E
 Lennart Nierenburg	3E
-Lennart Nilsson	2EFWc
+Lennart Nilsson	2EFWcǽ
 Lennart Norbäck	3a
 Lennart Norberg	3E
 Lennart Nordenfelt	3f
@@ -1695,7 +1747,7 @@ Lennart Ruff	3d
 Lennart Rydberg	3W
 Lennart Rydsjö	3W
 Lennart Samuelson	3cě
-Lennart Samuelsson	2CEF
+Lennart Samuelsson	2CEFǭ
 Lennart Sand	3p
 Lennart Sandefjord	3p
 Lennart Sandgren	3ct
@@ -1716,15 +1768,16 @@ Lennart Skoglund	2EFmr
 Lennart Skoogh	3a
 Lennart Smith	3c
 Lennart Söderberg	3CEFr
-Lennart Speijer	3EF
+Lennart Speijer	3EFǩ
 Lennart Spong	3ps
+Lennartsson	3Ȇ
 Lennart Ståhlfors	3W
 Lennart Steffensen	3EF
 Lennart Stekelenburg	3EN
 Lennart Stenberg	3cy
 Lennart Stenflo	3c
 Lennart Stigmark	3c
-Lennart Stoll	3EF
+Lennart Stoll	3EFǣ
 Lennart Strand	2E
 Lennart Strandberg	3E
 Lennart Stripple	3m
@@ -1734,8 +1787,8 @@ Lennart Svedberg	3E
 Lennart Svensson	2EFadī
 Lennart Tellfelt	3a
 Lennart Tham	3r
-Lennart Thum	3EF
-Lennart Thy	3EF
+Lennart Thum	3EFǣ
+Lennart Thy	3EFǣǮ
 Lennart Timmerman	3a
 Lennart Tollén	3a
 Lennart Torstensson	2ĝ
@@ -1763,6 +1816,7 @@ Lennart Wigren	3EF
 Lennart Wilkmar	3p
 Lennart Wing	3CEF
 Lennart Wohlgemuth	3Q
+Lennartz	3ǿ
 Lennart Zeuch	3EK
 Lenna Tan	3a
 Griselda Yeung|Lenna Yeung	3a
@@ -1794,12 +1848,12 @@ Lenn Hjortzberg	3a
 Lenn Hypolite	3E
 Lenni Brenner	3Wě
 Lenni Cirino	3EF
-lennie	3m
+lennie	3mȁ
 Lennie Acuff	3EK
 Lennie Aleshire	3m
 Lennie Baker	3Em
-Lennie Bennett	3a
-Lennie Bluett	3amĨ
+Lennie Bennett	3aǳ
+Lennie Bluett	3amĨǶ
 Lennie Bush	3mĀ
 Lennie Clements	3Eĭ
 Lennie Copeland	3clt
@@ -1839,6 +1893,7 @@ Lennie Tristano	3mĀĒĨ
 Lennie von Graevenitz	3EU
 Lennie Waite	3Eī
 Lennie Weinrib	3adm
+Lennig	3ǿ
 Lenni Hämäläinen	3E
 Lenni Hämeenaho	3E
 Lenni Jabour	3m
@@ -1855,7 +1910,7 @@ Lennio Sgonc	3E
 Lennis Castillo	3E
 Lennise Costa Conceição	3ckly
 Lenni Tiihonen	3E
-Lenn Jastremski	3EF
+Lenn Jastremski	3EFǣ
 Lenn Kudrjawizki	3adm
 Lenn-Minh Tran	3EF
 Lenno	3Dm
@@ -1868,11 +1923,11 @@ Lennon & Maisy	3m
 Parceria Lennon e McCartney|Lennon-McCartney	26m
 Lennon Miller	3EF
 Lennon Murphy	3mķ
-Lennon Parham	3a
+Lennon Parham	3aǷ
 The Lennons	3ċ
 The Lennon Sisters	3m
 Lennon Stella	3am
-Lennon Thompson	3EF
+Lennon Thompson	3EFǬ
 Lennon Wheeldon	3EF
 Len Norman	3E
 Lennosuke Suzuki	3EN
@@ -1881,7 +1936,7 @@ Lennox Adams	3Eī
 Lennox Allen	3EU
 Lennox Alves	3E
 Lennox Anyanwu	3E
-Lennox Bacela	3EF
+Lennox Bacela	3EFǪ
 Lennox Balgobin	3E
 Lennox Berkeley	3m
 Lennox Blackmoore	3EU
@@ -1908,13 +1963,13 @@ Lennox Kanu	3EF
 Lennox Kilgour	3E
 Lennox Lehmann	3EP
 Lennox Lewis	2Ea
-Lennox Mauris	3EF
+Lennox Mauris	3EFǩ
 Lennox Miller	2E
 Lennox Milne	3a
 Lennox Ogutu	3EF
 Lennox Pawle	3a
 Lennox Raphael	3W
-Lennox Robinson	3Wa
+Lennox Robinson	3Waǵ
 Lennox Samuel	3E
 Lennox Sharpe	3m
 Lennox S. O. Liverpool	3ct
@@ -1922,7 +1977,8 @@ Lennox Stewart	3Eī
 Lennox Yearwood	3Eī
 Lenn Sakata	3EĮ
 Lennu Juvela	3p
-Lenny	2WmġĨ
+Lennuk	3Ȅ
+Lenny|Lenny Fernandes Coelho	2WmġĨǍǮȇȌ
 Lenny Abrahamson	2d
 Lenny Agbaire	3EF
 Lenny Anigbata	3EK
@@ -1975,7 +2031,7 @@ Lenny Harbinson	3C
 Lenny Harris	3EĮ
 Lenny Hart	3m
 Lenny Hayes	3E
-Lenny Henry	2Wam
+Lenny Henry	2Wamǳ
 Lenny Hernandez	3a
 Lenny Hewlett	3C
 Lenny High	3EĪ
@@ -1986,7 +2042,7 @@ Lenny Jacobson	3a
 Lenny Janko	3EF
 Lenny Johnrose	3EF
 Lenny Jones	3EĪ
-Lenny Joseph	3EF
+Lenny Joseph	3EFǢ
 Lenny Karstedt	3EĬ
 Lenny Kaye	3Wmu
 Lenny Klijn	3W
@@ -1995,9 +2051,9 @@ Lenny Krayzelburg	2E
 Lenny Krieg	3EĪ
 Lenny Kuhr	2u
 Lenny LaCour	3m
-Lenny Lacroix	3EF
+Lenny Lacroix	3EFǢ
 Lenny Lake	3C
-Lenny Lane	3E
+Lenny Lane	3Eǰ
 Lenny LaPaglia	3EU
 Lenny Laroux	3m
 Lenny LeBlanc	3m
@@ -2017,28 +2073,28 @@ Lenny McLean	3EUa
 Lenny McNab	3o
 Lenny Metz	3EĮ
 Lenny Monsou	3mķ
-Lenny Montana	3Ea
+Lenny Montana	3EaǰǶ
 Lenny Moore	3EĪ
-Lenny Nangis	3EF
+Lenny Nangis	3EFǢ
 Lennyn Carreón	3EF
 Lenny Nouhet-Epesse Titi	3EK
 Lenny Pappano	3W
 Lenny Paul	3Eī
-Lenny Pereira	3EF
+Lenny Pereira	3EFǬ
 Lenny Permana	3E
 Lenny Peteanu	3a
 Lenny Pickett	33m
-Lenny Pidgeley	3EFg
-Lenny Pintor	3EF
-Lenny Piper	3EF
-Lenny Pirringuel	3EF
+Lenny Pidgeley	3EFgǕ
+Lenny Pintor	3EFǢǮ
+Lenny Piper	3EFǥ
+Lenny Pirringuel	3EFǢǪ
 Lenny Platt	3a
-Lanny Poffo|Lenny Poffo	3EW
+Lanny Poffo|Lenny Poffo	3EWǰ
 Lenny Popkin	3m
 Lenny Prince	3s
 Lenny Randle	3EĮ
 Lenny Ried	3EP
-Lenny Rodrigues	3EF
+Lenny Rodrigues	3EFǬ
 Lenny Rubin	3E
 Lenny Rzeszewski	3EK
 Lenny Sachs	3EĪ
@@ -2057,11 +2113,11 @@ Lenny Thomas	3E
 Lenny Torres	3EĮ
 Lenny Trčková	3m
 Lenny Valentino	3m
-Lenny Vallier	3EF
+Lenny Vallier	3EFǢ
 Lenny Vandermade	3EĪ
 Lenny Van Wesemael	3ad
-Lenny Venito	3a
-Lenny Von Dohlen	2a
+Lenny Venito	3aǶ
+Lenny Von Dohlen	2aǶ
 Lenny Walls	3EĪ
 Lenny Waronker	3m
 Lenny Webster	3EĮ
@@ -2076,15 +2132,17 @@ Kenny Yen|Lenny Yen Fame	3a
 Lenny Yochim	3EĮ
 Lenny Zakatek	3m
 Lenny Zalesky	3E
+Lenoble	3ȃ
 Leno e Lílian	346m
+Lenoir	3ȃ
 Lenoir Chambers	3W
 Lenoir C. Wright	3ETě
 Lenoir Vargas Ferreira	3ĳ
 Len Okrie	3EĮ
-Len Oliver	3CEF
+Len Oliver	3CEFǬ
 Len Olivier	3E
 Le Nombre	3m
-Lenon Fernandes Ribeiro	3BEğ
+Lenon Fernandes Ribeiro	3BEğǟ
 Leno Prestini	3p
 Lenora Beatrice Sparkes	3Om
 Lenora Bell	3W
@@ -2103,9 +2161,9 @@ Lenora Rolla	3ě
 Len Orchard	3E
 Len Orcino	3hmĨ
 Lenord Pierre	3EU
-Lenore Aubert	3a
+Lenore Aubert	3aǷ
 Lenore Blegvad	3WpĴ
-Lenore Blum	3clt
+Lenore Blum	3cltǽ
 Lenore Chinn	3p
 Lenore Cowen|Lenore J Cowen	3clt
 Lenore Walker|Lenore E. Walker	3ě
@@ -2114,12 +2172,12 @@ Lenore Glen Offord	3W
 Lenore Harney	3Ĕ
 Lenore Jacobson	3ě
 Lenore J. Coffee	3W
-Lenore Kandel	3W
-Lenore Kasdorf	3a
+Lenore Kandel	3Wǵ
+Lenore Kasdorf	3aǷ
 Lenore Keeshig-Tobias	3WĴ
 Lenore Kight	3EN
 Lenore Lafayette	3m
-Lenore Lonergan	3a
+Lenore Lonergan	3aǷ
 Lenore Manderson	3cě
 Lenore Marshall	3W
 Lenore Muraoka	3Eĭ
@@ -2132,12 +2190,13 @@ Lenore Smith	3a
 Lenore Somerset	3mĒ
 Lenore Tawney	3ps
 Lenore Thomas Straus	3Ws
-Lenore Ulric	3a
+Lenore Ulric	3aǷ
 Lenore Volz	3W
 Lenore Von Stein	3m
 Lenore Zann	3Wa
 Lenore Zuck	3cl
-Le Normand	3c
+Le Normand	3cȃ
+Lenormant	3ȃ
 Lenor Morozov	3EF
 Len Ortzen	3W
 Lenos Christidis	3W
@@ -2152,7 +2211,7 @@ Len Parker	3EP
 Len Parslow	3E
 Len Pascoe	3E
 Len Pegg	3E
-Len Pennie	3W
+Len Pennie	3Wǵ
 Len Pentin	3W
 Len Perme	3EĮ
 Len Petch	3E
@@ -2163,35 +2222,35 @@ Len Pidduck	3E
 Len Pigg	3EĮ
 Len Pitchford	3E
 Len Powers	3d
-Len Puddefoot	3CEF
+Len Puddefoot	3CEFǥ
 Len Pye	3E
 Len Quesnelle	3E
-Len Quested	3CEF
+Len Quested	3CEFǬ
 Len Rader	3EK
 Len Ramsell	3EF
 Len Reilly	3CEF
-Len Renery	3EF
+Len Renery	3EFǬ
 Len Rice	3EĮ
 Len Richards	3EF
 Len Richardson	3E
 Len Richley	3CEF
-Lenrie Peters	3WĔ
+Lenrie Peters	3WĔǵ
 Len Righton	3E
 Luis Enrique García Rodríguez|L. Enrique Garcia	3ě
 Len Roberts	3EW
 Len Roe	3EF
 Len Rohde	3EĪ
 Len Ronson	3E
-Len Rossi	3E
+Len Rossi	3Eǰ
 Len Rowe	3E
 Len Rowland	3EF
 Lenroy Thomas	3EU
 Lenroy Thompson	3EU
 Len R. Troncale	3cy
-Lens	3į
+Lens	3įȆ
 Lens Aboudou	3EK
 Len Salmon	3EF
-Len Salvemini	3EF
+Len Salvemini	3EFǬ
 Lens Annab	3EF
 Len Sassaman	3ct
 Len Schoormann	3EK
@@ -2203,7 +2262,7 @@ Lenze Koopmans|Lense Koopmans	3ě
 Len Sell	3E
 Lenser Agalovyan	3c
 Lensey Namioka	3WĴ
-Len Shackleton	3EF
+Len Shackleton	3EFǖ
 Len Shustek	3c
 Len Silver	3EP
 Lensi Römmer-Kuus	3a
@@ -2211,11 +2270,13 @@ Len Skeat	3mĀ
 Len Small	3EF
 Len Smelt	3EF
 Len Smith	2EĪ
+Lenso	3ǿ
 Len Soccio	3E
 Len Sowards	3a
 Len Sowders	3EĮ
 Len Speck	3E
 Len Spencer	3m
+Lenssen	3ǿ
 Len Stacker	3E
 Len Stansbridge	3EFg
 Len Staples	3EF
@@ -2239,16 +2300,16 @@ Len Teeuws	3EĪ
 Len Templar	3E
 Len Terry	3EP
 Lente Verelst	3m
-Lenthe Hardiek	3EFj
+Lenthe Hardiek	3EFjǩ
 Len Thomas	3E
 L.T. Ellis|Len Thomas Ellis	3cy
 Len Thompson	3E
 Len Thornson	3E
 Len Thorpe	3EF
-Lentini Caciano	3EF
-Lentini Painter	3p
+Lentini Caciano	3EFǩ
+Lentini Painter	3pǻ
 Len 't Mannetje	3cy
-Lento Goffi	2W
+Lento Goffi	2Wǵ
 Len Tolhurst	3E
 Len Tomkins	3EF
 Len Tongue	3Eī
@@ -2261,6 +2322,8 @@ Len Tsantiris	3C
 Len Tuckett	3E
 Len Tuckey	3mu
 Lentulus	3Wa
+Lenty Frans	3Ǵ
+Lentz	3ȃ
 Lenur Arifov	3c
 Lenur Temirov	3E
 Lenuța Ciulei	3m
@@ -2298,14 +2361,15 @@ Len Wigraft	3E
 Len Wilkins	3EF
 Len Wilkinson	3E
 Len Williams	2EFPĪ
-Len Wills	3EF
+Len Wills	3EFǖ
 Len Wilson	3E
 Len Winter	3EKĪ
 Len Wiseman	2Wd
 Len Woolf	3E
 Len Wootton	3EF
 Len Worle	3E
-Len Worley	3EF
+Len Worley	3EFǚ
+Leny	3Ȍ
 Leny Breederveld	3a
 Leny Caler	3a
 Leny Dijkstra	3m
@@ -2316,12 +2380,13 @@ Leny Marenbach	3a
 Leny Meyer	3EF
 Lenyn Kish Leonce	3Eī
 Lenyn Sosa	3EĮ
-Lenyn Uzcátegui	3EF
+Lenyn Uzcátegui	3EFǫ
 Len Younce	3EĪ
 Leny Rombout	3Eī
 Lény Sellam	3a
 Leny van Grootel	3WĴ
-Leny Yoro	2EF
+Leny Yoro	2EFǢǭ
+Lenz	3ǿ
 Len Zaslavsky	3E
 Lenz & Co.	3Ğ
 Lenze L. Bouwers	3WĴ

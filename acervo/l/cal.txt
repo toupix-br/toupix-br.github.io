@@ -43,7 +43,7 @@ Ilhota Cala Iris|Cala Iris Islet	3i
 Mount Calais|Calais	3m
 Calais	3nƇ
 Calais lace museum|Calais lace	3Bu
-Calais Racing Union Football Club|Racing Club de Calais	3Ot
+Calais Racing Union Football Club|Racing Club de Calais	3Otǀ
 Ilha Calala|Calala Island|Calala	3i
 Calalzo di Cadore	3ceł
 Calamagui East	3acŪ
@@ -205,7 +205,7 @@ Caldas das Taipas	3ceŭ
 Caldas de Reis	3ceī
 Caldas de Vizela	3ceŭ
 Caldas Novas	3c
-Caldas Sport Clube|Caldas S.C.	3Ot
+Caldas Sport Clube|Caldas S.C.	3Otǁ
 Catedral Caldeia de São José|Saint Joseph's Cathedral in Aleppo|Caldeia de São José	3Bg
 Caldeira das Sete Cidades|Sete Cidades Massif	3Lmv
 Caldeira Guilherme Moniz|Caldeira de Guilherme Moniz	3m
@@ -277,12 +277,12 @@ Rio Caledon|Caledon River|Caledon	2r
 HMS Caledon|Caledon	3N
 Caledon Lake|Caledon	3L
 Caledon	3cfƍ
+USS Caledonia|Caledonia	3N
+Ilha Caledônia|Caledonia Island|Caledônia	3i
 HMS Caledonia|Caledonia	2N
 Caledonia Mountain|Caledonia	3m
-Ilha Caledônia|Caledonia Island|Caledônia	3i
 Caledonia River|Caledonia	3r
 Caledonia	1NcnƇƢƣƥƫ
-USS Caledonia|Caledonia	3N
 Caledonia Bridge|Caledonia	3o
 Caledonia AIA|Morvant Caledonia United	3t
 Caledonia Bowstring Bridge|Caledonia Bowstring	3o
@@ -388,15 +388,15 @@ Calicut FC|Calicut	3t
 Calidñgan	3acŪ
 Cálido	3cnŜ
 Calidonia	3cŨ
+USS Caliente|Caliente	3N
 Estádio Caliente|Caliente Stadium|Caliente	3E
 Caliente Mountain|Caliente	3m
-USS Caliente|Caliente	3N
 Caliente	3cnƇƪ
 Caliente Hill	3m
 Caliera	3k
 Califon	3cnƇƨ
-Universidade da Califórnia|University of California|Califórnia	1U
 USS California|California	2N
+Universidade da Califórnia|University of California|Califórnia	1U
 California Academy of Sciences	2Bu
 California African American Museum|California African American	3Bu
 California Automobile Museum|California Automobile	3u
@@ -427,8 +427,8 @@ California Kickers	3t
 California Lutheran University|California Lutheran	3U
 California Miramar University|California Miramar	3U
 The California Museum|The California	3Bu
-SS Californian|Californian	2N
 USS Californian|Californian	3N
+SS Californian|Californian	2N
 California Pacific University|California Pacific	3U
 California Peak	3m
 California Pizza Kitchen	3M
@@ -496,7 +496,7 @@ Calippo	3M
 Calipuy National Reserve	3BP
 Lake Caliraya|Caliraya	3L
 Cali River	3r
-CA Lisieux	3Ot
+CA Lisieux	3Otǀ
 Monte Calisio|Calisio	3m
 Ilhéu da Cal|Cal Islet	3i
 Calista Island|Calista	3i
@@ -621,8 +621,8 @@ Calonne-sur-la-Lys	3ceĮ
 Caloocan Cathedral|Caloocan	3Bg
 Caloocan City	2ac
 CALO Oran	3t
-Caloosahatchee River|Caloosahatchee	3r
 USS Caloosahatchee|Caloosahatchee	3N
+Caloosahatchee River|Caloosahatchee	3r
 Caloosahatchee Bridge|Caloosahatchee	3o
 Calopăr	3ceŰ
 Caloppezzati	3ceł
@@ -637,6 +637,7 @@ Calotmul	3cnŜ
 Caloto	3csğ
 Caloue	3acļ
 Caloundra	3c
+Calouros do Ar Futebol Clube	3ǂ
 Museu Calouste Gulbenkian|Calouste Gulbenkian Museum|Calouste Gulbenkian	2Bu
 Rio Calova|Calova River|Calova	3r
 Calovébora	3cŨ
@@ -679,7 +680,7 @@ Călugăreni	3ceŰ
 Rio Călugăru|Călugăru River|Călugăru	3r
 Călui	3ceŰ
 Caluire-et-Cuire	3ceĮ
-Caluire Football Féminin 1968	3Ot
+Caluire Football Féminin 1968	3Otǀ
 Rio Calul Bălan|Calul Bălan River|Calul Bălan	3r
 Calumboyan	3acŪ
 Calumet River|Calumet	3r
@@ -724,8 +725,8 @@ Calvene	3ceł
 Calventuras Islands|Calventuras	3i
 Calvenzano	3ceł
 Calvera	3ceł
-Calvert Island|Calvert	3i
 USS Calvert|Calvert	3N
+Calvert Island|Calvert	3i
 Calvert	3cnƇƲ
 Calvert City	3cnƇƞ
 Calvert Marine Museum|Calvert Marine	3Bu
@@ -764,9 +765,9 @@ Calvos	3ceī
 Calvo Sotelo Puertollano CF	3Otă
 Calw	3ceĤ
 Çalxanqala	3acČ
+USS Calypso|Calypso	2N
 HMS Calypso|Calypso	2N
 The Calypso	3N
-USS Calypso|Calypso	2N
 Calypso II	3N
 Calzada	3cmsũ
 Calzada de Don Diego	3ceī

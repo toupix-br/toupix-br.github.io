@@ -15,10 +15,10 @@ Erkan Değişmez	3EF
 Erkand Karaj	3EK
 Erkand Qerimaj	3E
 Erkan Dündar	3E
-Erkan Ergen	3E
-Erkan Ertan	3E
+Erkan Ergen	3Eǰ
+Erkan Ertan	3Eǰ
 Erkan Esenboğa	3d
-Erkan Eyibil	3EF
+Erkan Eyibil	3EFǣ
 Erkan Ferin	3EF
 Erkan Gümüşsuyu	3m
 Erkan Gündüz	3a
@@ -27,7 +27,8 @@ Erkan Kaş	3EF
 Erkan Kolçak Köstendil	3a
 Erkan Köse	3a
 Erkan Kural	3CEF
-Erkan Martin	3EF
+Erkan Martin	3EFǣ
+Erkan Meriç	3Ǵ
 Erkan Mermut	3E
 Erkan Mustafa	3a
 Erkan Nasib	3E
@@ -43,7 +44,7 @@ Erkan Sever	3a
 Erkan Sözeri	3CEF
 Erkan Süer	3EF
 Erkan Sulejmani	3EF
-Erkan Taş	3E
+Erkan Taş	3Eǰ
 Erkan Taşkıran	3EF
 Erkan Teper	3EU
 Erkan Ültanır	3EF
@@ -58,12 +59,14 @@ Erkebaĭ Mergenbaev	3c
 Erkebulan Daiyrov	3a
 Erkebūlan Qanafin	3E
 Erkebulan Toktar	3EMUa
-Erkebulan Toybekov	3EF
+Erkebulan Toybekov	3EFǬ
 Erke Duit	3hm
 Erke Esmahan	3am
 Erkegali Rakhmadiyev|Erkeghali Rakhmadiev	3mē
 Erkembode	3ė
 Erkemen Palkin	3W
+Erker	3ǿ
+Erkert	3ǿ
 Erkhembayaryn Davaachimeg	3E
 Erkhemsaikhany Davaajargal	3E
 Erkhes Khurelbaater	3E
@@ -76,7 +79,7 @@ Erkin Abdulla	3m
 Erkin Adylbek Uulu	3EU
 Erkin A'zam	3W
 Erkin Bairam	3ě
-Erkin Boydullayev	3EF
+Erkin Boydullayev	3EFǬ
 Erkin Doniyorov	3E
 Erkin Hadımoğlu	3mĨ
 Erkin Ibragimov	3E
@@ -91,11 +94,11 @@ Erkin Merguenov	3ps
 Erki Nool	2Eī
 Erkin Osmanlı	3a
 Erkin Shagaev	3EN
-Erkin Tapalov	3EF
+Erkin Tapalov	3EFǬ
 Erkin Tazabekova	3cl
 Erkin Tuyakov	3E
-Erkin Vakhidov	3CEF
-Erkin Vohidov	3W
+Erkin Vakhidov	3CEFǬ
+Erkin Vohidov	3Wǵ
 Erkin Xushvaqtov	3W
 Erkin Yalçın	3EF
 Erkin Yusupov	3cf
@@ -106,7 +109,7 @@ Erki Pehk	3hm
 Erki Pütsep	3EĬ
 Erki Russow	3c
 Erki Urvik	3EK
-Erkka Filander	3W
+Erkka Filander	3Wǵ
 Erkka Gröhn	3E
 Erkka Heinä	3EFg
 Erkka Kare	3W
@@ -257,7 +260,7 @@ Erkki Leppäkoski	3cy
 Erkki Leppänen	3m
 Erkki Leppäniemi	3E
 Erkki Levanto	3Wc
-Erkki Liikanen	3měħ
+Erkki Liikanen	3měħǽ
 Erkki Lill	3E
 Erkki Lindén	3EK
 Erkki Lindgren	3W

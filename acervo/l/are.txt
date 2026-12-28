@@ -27,10 +27,10 @@ Areguá	3Ů
 Areguni	3m
 Areia Branca	3c
 Ilha do Areião|Areião	3I
-Praia de Areia Preta|Areia Preta	3p
 Praia da Areia Preta|Areia Preta	3p
-Areias River|Areias	3R
+Praia de Areia Preta|Areia Preta	3p
 Rio Areias|Areias River|Areias	3R
+Areias River|Areias	3R
 Praia das Areias Alvas|Areias Alvas	3p
 Praia das Areias Brancas|Areias Brancas	3p
 Areias de Wahiba|Wahiba Sands	2d
@@ -134,14 +134,14 @@ Arenzana de Arriba	3ceī
 Arenzano	3ceł
 Åre Old Church|Åre Old	3Bg
 Areosa	3ceŭ
-Estádio Arequipa|Arequipa Stadium|Arequipa	3E
 USS Arequipa|Arequipa	3N
+Estádio Arequipa|Arequipa Stadium|Arequipa	3E
 Arequipa Peru Temple	3g
 Åre River	3r
 Ares	2cerīĮ
 Ares Castle|Ares	3Bk
-Aresa	2r
 FC Aresa|Aresa	3Ot
+Aresa	2r
 Aresavozh	3r
 Ares del Maestre	3ceī
 Arese	3ceł
@@ -153,12 +153,12 @@ Areso	3ceī
 Arespakotxaga-Azkarraga jauregia	3k
 Arespakotxaga-Mendibil Jauregia	3k
 Arêtes du Gerbier	3m
-HMS Arethusa|Arethusa	1N
-Arethusa Falls|Arethusa	3BC
 Mount Arethusa|Arethusa	3m
+HMS Arethusa|Arethusa	1N
 USS Arethusa|Arethusa	2N
-Aréthuse	3N
+Arethusa Falls|Arethusa	3BC
 French cruiser Aréthuse|Aréthuse	3N
+Aréthuse	3N
 Arette	3MceĮ
 Aretxabaleta	3ceī
 Aretxabaleta town hall	3k
@@ -177,9 +177,9 @@ Arevik National Park|Arevik	2BP
 Arevik	3acć
 Arevshat	3acć
 Arewa House	3Bu
+Lake Arey|Arey	3L
 Arey Island|Arey	3i
 Arey	3r
-Lake Arey|Arey	3L
 Are You Smarter Than a 5th Grader?	2M
 Catedral de Arezzo|Arezzo Cathedral|Arezzo	2Bg
 Arezzo	3ce

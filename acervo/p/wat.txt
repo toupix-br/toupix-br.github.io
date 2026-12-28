@@ -1,5 +1,9 @@
+Wat|Qu	3ȅ
+Watage	3ǲ
+Watai	3Ȁ
 Watain	2m
 Watana Ampansuwan	3E
+Vatanabe|Watanabe	3Ȁ
 Watanabe Gentai	3p
 Watanabe Hideo	3E
 Watanabe Jozan	3p
@@ -19,6 +23,7 @@ Watanabe Takahiro	3EĮ
 Watanabe Yoichi	3cy
 Yuzuru Watanabe|Watanabe Yuzuru	3r
 Watana Sakchoowong	3cy
+Watanuki	3Ȁ
 Watanya Bunnag	3C
 Watarai Takahisa	3p
 Watarai Tsuneakira	3W
@@ -29,21 +34,23 @@ Watarirouka Hashiritai 7	3m
 Watari Sasuga	3m
 Watari Yanai	3ě
 Wataro Yamamoto	3cy
+Watartum	3ǻ
+Wataru	3Ȉ
 Wataru Abe	3a
 Wataru Adachi	3EĮ
 Wataru Arakawa	3d
 Wataru Asada	3W
 Wataru Ebihara	3Eī
-Wataru Endō	1a
+Wataru Endō	1aǯ
 Wataru Fukuda	3a
 Wataru Furuta	3d
 Wataru Furuya	3E
-Wataru Goto	3EFg
+Wataru Goto	3EFgǬ
 Wataru Haga	3m
-Wataru Harada	3EF
-Wataru Hashimoto	2EF
+Wataru Harada	3EFǬ
+Wataru Hashimoto	2EFǬǭ
 Wataru Hatano	3am
-Wataru Hiramatsu	3EFcy
+Wataru Hiramatsu	3EFcyǬ
 Wataru Hiranami	3d
 Wataru Hiromatsu	3f
 Wataru Hisasue	3mĨ
@@ -56,24 +63,24 @@ Wataru Hyūga	3a
 Wataru Ichiishi	3cy
 Wataru Ichikawa	3cy
 Wataru Ichinose	3a
-Wataru Iizuka	3EFg
+Wataru Iizuka	3EFgǬ
 Wataru Ikeda	3E
-Wataru Ikenaga	3EF
+Wataru Ikenaga	3EFǬǭ
 Wataru Inaniwa	3a
 Wataru Inatsu	3EM
-Wataru Inoue	2EFV
+Wataru Inoue	2EFVǬǯǰ
 Wataru Inuzuka	3Eī
-Wataru Ise	3EF
+Wataru Ise	3EFǬ
 Wataru Ishibashi	3m
 Wataru Ishihama	3c
 Wataru Ishijima	3cy
-Wataru Ito	3EFa
+Wataru Ito	3EFaǬ
 Wataru Iwasaki	3W
-Wataru Iwashita	3EF
+Wataru Iwashita	3EFǬ
 Wataru Iwatsume	3E
 Wataru Kaji	3W
 Wataru Kakubari	3m
-Wataru Kamijo	3EF
+Wataru Kamijo	3EFǬ
 Wataru Kamimura	3W
 Wataru Kamiryō	3mħ
 Wataru Kanemoto	3E
@@ -81,7 +88,7 @@ Wataru Karashima	3EĮ
 Wataru Katō	3ar
 Wataru Kawai	3E
 Wataru Kinase	3c
-Wataru Kitahara	3EF
+Wataru Kitahara	3EFǬ
 Wataru Kitamoto	3EĮ
 Wataru Kitamura	3cy
 Wataru Kitao	3a
@@ -95,7 +102,7 @@ Wataru Kumagai	3EK
 Wataru Kuniyasu	3m
 Wataru Kuriyama	3a
 Wataru Kuroda	3f
-Wataru Kuromiya	3EF
+Wataru Kuromiya	3EFǬ
 Wataru Kusanagi	3W
 Wataru Maeguchi	3m
 Wataru Matsumoto	3EĮ
@@ -108,16 +115,16 @@ Wataru Mukai	3m
 Wataru Murakami	3EaĮ
 Wataru Murakishi	3EK
 Wataru Murata	3E
-Wataru Murofushi	3EF
+Wataru Murofushi	3EFǬ
 Wataru Nachi	3a
 Wataru Nagai	3W
 Wataru Nagata	3c
 Wataru Naitō	3W
 Wataru Nakamura	3EĮ
-Wataru Nakazato	3EF
+Wataru Nakazato	3EFǬ
 Wataru Niimoto	3E
 Wataru Nishimura	3EĮ
-Wataru Noguchi	2EFĮ
+Wataru Noguchi	2EFĮǬǯ
 Wataru Nōnin	3EĮ
 Wataru Obara	3E
 Wataru Ohashi	3W
@@ -131,18 +138,18 @@ Wataru Ōmura	3a
 Wataru Oonuki	3E
 Wataru Ōshige	3a
 Wataru Ōshima	3EĮ
-Wataru Ota	2EFg
-Wataru Sakata	3EM
-Wataru Sasaki	2EFĮ
+Wataru Ota	2EFgǬ
+Wataru Sakata	3EMǰ
+Wataru Sasaki	2EFĮǬǯ
 Wataru Sekine	3a
 Wataru Shihōdō	3a
 Wataru Shimizu	3c
 Wataru Shiokawa	3a
 Wataru Shirotani	3a
-Wataru Sumida	3EF
+Wataru Sumida	3EFǬ
 Wataru Sumitani	3W
 Wataru Suzuki	2Ecmy
-Wataru Tagami	3EF
+Wataru Tagami	3EFǬ
 Wataru Takada	3m
 Wataru Takagi	3EaĮ
 Wataru Takahashi	2cdfmt
@@ -151,7 +158,7 @@ Wataru Takano	3W
 Wataru Takanobori	3E
 Wataru Takato	3mĨ
 Wataru Takeishi	3dm
-Wataru Tanaka	3EFW
+Wataru Tanaka	3EFWǬǯ
 Wataru Tanigawa	3EG
 Wataru Taniguchi	3EV
 Wataru Teramoto	3cy
@@ -170,8 +177,8 @@ Wataru Watari	3W
 Wataru Yahagi	3m
 Wataru Yamada	2EUWmħ
 Wataru Yamakawa	3a
-Wataru Yamakura	3EF
-Wataru Yamazaki	2EF
+Wataru Yamakura	3EFǬ
+Wataru Yamazaki	2EFǬǯ
 Wataru Yazawa	3Eī
 Wataru Yokojima	3a
 Wataru Yokoo	3am
@@ -179,35 +186,36 @@ Wataru Yoneyama	3p
 Wataru Yoshikawa	3EP
 Wataru Yoshizu	3cy
 Wataru Yoza	3a
+Watase	3Ȁ
 Watashiomu	3W
 Watazumi Doso	3m
 Watban Ibrahim al-Tikriti	3ĝ
-Watch	3p
 The Watch	3m
+Watch	3p
 Watcha Clan	3m
 Watchara Arnumart	3EF
-Watchara Buathong	3EFg
+Watchara Buathong	3EFgǬ
 Watcharabul Leesuwan	3a
 Watchara Buranakuea	3E
 Watcharachai Kaewsamrit	3EU
 Watcharachai Sundarasiri	3a
 Watchara Kaewlamun	3EF
-Watcharakorn Antakhamphu	3CEF
-Watcharakorn Klaitin	3EF
-Watcharakorn Manoworn	3EF
-Watchara Krearum	3EF
-Watchara Mahawong	3EF
+Watcharakorn Antakhamphu	3CEFǬ
+Watcharakorn Klaitin	3EFǬ
+Watcharakorn Manoworn	3EFǬ
+Watchara Krearum	3EFǬ
+Watchara Mahawong	3EFǬ
 Watcharaphol Phothanom	3EF
 Watcharaphon Chumking	3EF
 Watcharaphong Khongchuai	3EF
 Watcharaphon Vongsa	3E
 Watcharapol Boonchan	3EF
 Watcharapol Fukjaidee	3Dam
-Watcharapon Changklungmor	3EF
-Watcharapong Janngam	3EF
-Watcharapong Klahan	3EFg
-Watcharapong Mak-klang	3EF
-Watcharapong Nuengprakaew	3EF
+Watcharapon Changklungmor	3EFǬ
+Watcharapong Janngam	3EFǬ
+Watcharapong Klahan	3EFgǬ
+Watcharapong Mak-klang	3EFǬ
+Watcharapong Nuengprakaew	3EFǬ
 Watcharapong Wongsrikaew	3EF
 Watcharaporn Dongnoi	3E
 Watchara Sanguansombat	3cy
@@ -218,6 +226,7 @@ Watcharin Pinairam	3EF
 Watchhouse	3m
 Watchmaker	3m
 Watchman Nee	2W
+Watchorn	3ȁ
 Watch Out For Snakes	3m
 Watch Out Stampede	3m
 Watchtower	3m
@@ -229,52 +238,64 @@ Waterdown	3mċ
 Waterfire	3mđ
 Waterflame	3m
 Waterfront	3m
+Waterhouse	3ȁ
 Water Liars	3m
 Waterlillies	3m
 Water Lilly	3Dm
 Waterloo	3m
 Waterloo Revival	3m
 Waterloo & Robinson	3m
-Waterman	3m
+Waterman	3mȁ
 Watermät	3Dm
 Watermelon Slim	3mu
+Watermeyer	3ǿ
 The Water Of Life	3m
 Water of Life Project	3m
 Water on Mars	3m
 Waterparks	3mċČ
 Waterproof Blonde	3m
+Waters	3ȁ
 Waters E. Turpin|Waters Edward Turpin	3W
 Watershed	3m
+Waterson	3ȁ
 Waterson:Carthy	3m
 The Watersons	3m
 Water Tower	3m
 Wathel Rogers	3s
+Wathen	3ȁ
 Wathen Mark Wilks Call	3W
+Wathey	3ȁ
 Wathima ibn Musa	3W
 Wathinee Luekajorh	3EĬ
 Wathiq Aswad	3CEF
-Wathiq Naji	3CEF
+Wathiq Naji	3CEFǬ
 Wathit Nakkari	3EF
+Wathne	3Ȇ
 Wathone	3p
 Watie Sadali	3a
 Watinee Juthong	3cy
 Watisone Lotawa	3E
 Watisoni Votu	3E
 Wat Jones	3E
+Watkin	3ȁ
 Watkin Hezekiah Williams	3W
+Watkinson	3ȁ
 Watkin Tench	3QW
 Watkin Tudor Jones	3am
 Watkin Williams|Elizabeth Williams	3WĔ
-Wato Kuaté	3EF
+Watling	3ȁ
+Wato Kuaté	3EFǧ
+Wątor	3Ȅ
 Watō Takahashi	3W
 Watra	3m
 William A. Tremayne|W.A. Tremayne	3Wa
-Watriquet de Couvin	3Wm
+Watriquet de Couvin	3WmǵǼ
+Watrous	3ȁ
 Watsachol Sawatdee	3ET
-Watsaphon Thosanthiah	3EF
+Watsaphon Thosanthiah	3EFǬ
 Watsapon Jueapan	3EF
-Watsaporn Wattanakoon	3a
-Watse Cuperus	3W
+Watsaporn Wattanakoon	3aǴ
+Watse Cuperus	3Wǵ
 Watson	3m
 Watson Andrews Goodyear	3c
 Watson Arantes Gama	3cky
@@ -299,25 +320,31 @@ Watson Washburn	3ET
 Watson Yuill	3E
 Wattanachai Srathongjan	3EF
 Wattanachai Tasen	3cy
-Wattana Klomjit	3EF
+Wattana Dadtong	3Ǭ
+Wattana Klomjit	3EFǬ
 Wattanakorn Sawatlakhorn	3EF
-Wattana Plainum	3EF
+Wattana Plainum	3EFǬ
 Wattanapong Withunat	3EF
-Wattanasap Jarernsri	3EF
-Wattana Thongkham	3EF
+Wattanasap Jarernsri	3EFǬ
+Wattana Thongkham	3EFǬ
 Wattana Weerayawattana	3m
+Wattenberg	3ǿȁȃ
 Watter	3m
+Watterott	3ǿ
+Watters	3ȁ
+Watterson	3ȁ
 Watthanapong Tabutda	3EF
 Watthimen	3EF
 Watt Hobt	3EĪ
 Wattie Buchan	3mķ
-Wattie Cooper	3EF
+Wattie Cooper	3EFǬ
 Wattie Dick	3EF
 Wattie Dunphy	3E
 Wattie Holm	3EĮ
 Wattie Jackson	3EF
 Wattie Scott	3EF
 Wattie Wilson	3CEF
+Wattis	3ȁ
 Watt Kam Sing	3EN
 Watt Key	3WĴ
 Watt Marcus	3m
@@ -325,7 +352,7 @@ Watts Gunn	3Eĭ
 Watts Humphrey|Watts S. Humphrey	3Wc
 Watts Phillips	3W
 Watt Wetham Webb|Watt W. Webb	3c
-Watty Allan	3EF
+Watty Allan	3EFǙ
 Watty Borthwick	3EF
 Watty Burnett	3mā
 Watty Clark	3EĮ
@@ -341,4 +368,9 @@ Watussi	3m
 Wat Wanlayangkoon	3W
 WATWING	3mďĹ
 Waty Siregar	3a
+Wåtz	3Ȇ
+Watzdorf	3ǿ
+Watzek	3ǿ
+Watzinger	3ǿ
+Watzke	3ǿ
 Watz Leazard	3EF

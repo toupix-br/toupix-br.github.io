@@ -9,7 +9,8 @@ Hauling	3bfĄ
 Haulout	3f
 Há uma Gota de Sangue em Cada Poema	3l
 Haumea	3e
-Haunt	2fgjtĄđ
+Há um mar que nos separa	3ž
+Haunt	2fgjtĄđƊƌ
 Haunted	1SflrtĂăĄę
 Ilusões Perigosas|Haunted	3ftā
 The Haunted	3Sfrt
@@ -24,8 +25,8 @@ The Haunted Bridge	3l
 Haunted Casino	3gj
 Le Manoir du diable|The Haunted Castle	2ft
 The Haunted Castle	2ftĊ
-Haunted Castle	2fgjtăĜ
-Haunted Chocolatier	3gjąĜĠ
+Haunted Castle	2fgjtăĜƌ
+Haunted Chocolatier	3gjąĜĠƉƊ
 The Haunted Cinema	3ftĄ
 Haunted Collector	3Sr
 The Haunted Cop Shop	3fĀ
@@ -53,10 +54,10 @@ The Haunted Honeymoon	3f
 Haunted Hospital: Heilstätten	3ftĄđ
 Haunted Hotel	3NSr
 The Haunted Hotel	3f
-Haunted Hotel: Stay in the Light	3gj
+Haunted Hotel: Stay in the Light	3gjƊ
 A Haunted House	2ftĄ
 The Haunted House	1SdfltĀăĊ
-Haunted House	1MfgjăąĜġ
+Haunted House	1MfgjăąĜġƊƌ
 Inatividade Paranormal 2|A Haunted House 2	2ftĄĊ
 A Haunted House and Other Short Stories	3l
 Haunted House for Sale	3Sr
@@ -74,10 +75,10 @@ Haunted London	3l
 The Haunted Lounge	3f
 The Haunted Man and the Ghost's Bargain	3lę
 The Haunted Manor	2fo
-The Haunted Mansion	2fgjăĊĜ
+The Haunted Mansion	2fgjăĊĜƉƊƌ
 Haunted Mansion	2ftāĄ
 The Haunted Mask	3lę
-Haunted Memories	3gjĆ
+Haunted Memories	3gjĆƊ
 The Haunted Mesa	3Ě
 The Haunted Minds	3ď
 The Haunted Mine	3f
@@ -86,12 +87,12 @@ Haunted Mouse	3f
 The Haunted Mouse	3f
 Haunted Museum	3gjğ
 The Haunted Pajamas	3f
-The Haunted Palace	2SflrtĂĕ
+The Haunted Palace	2SflrtĂĕƇ
 The Haunted Pampero	3ę
 Haunted Peak	3M
 Haunted People	3f
 Haunted Poland	3ftĄ
-Haunted PS1 Demo Disc	3gjĆ
+Haunted PS1 Demo Disc	3gjĆƊ
 Haunted Ranch	3fč
 Haunted Road	3ftĄ
 Haunted Rooh	3ftĄ
@@ -100,7 +101,7 @@ The Haunted School	2Sfrtă
 The Haunted Sea	3ā
 The Haunted Ship	3f
 The Haunted Showboat	3l
-Haunted Spooks	3f
+Haunted Spooks	3fƇ
 The Haunted Stars	3lĚ
 Haunted State: Theatre Of Shadows	3Ą
 The Haunted Strangler	3ft
@@ -124,11 +125,11 @@ The Haunted World of El Superbeasto	3făċ
 Haunter	3ftĄ
 The Haunter of the Dark	2lĚ
 Haunters	3fsĄċ
-Hauntii	3gjĜ
+Hauntii	3gjĜƉƊƌ
 The Haunting	1Slrăďě
 A Haunting	3Sr
 Haunting	3gjġ
-Haunting at Cliffhouse	3gj
+Haunting at Cliffhouse	3gjƊƌ
 A Haunting at Silver Falls	3ftĄ
 The Haunting at Thompson High	3ftă
 Haunting: Australia	3SrĔ
@@ -170,17 +171,17 @@ Haunting on Fraternity Row	3fĄ
 The Haunting Passion	3f
 Haunting Sarah	3ft
 Haunting Shadows	3f
-Hauntings of Mystery Manor	3gj
+Hauntings of Mystery Manor	3gjƊ
 A Haunting Winter's Tale	3f
 Hauntress	3M
 Haunts	3ftĂ
 Haunt Season	3f
 The Haunts of Men	3l
 Haunts of the Very Rich	3f
-Haunt the House: Terrortown	3gją
+Haunt the House: Terrortown	3gjąƊ
 Hauptmann Florian von der Mühle	3f
 Highway and Byways|Hauptweg und Nebenwege	3q
-Hauru no Ugoku Shiro|Howl's Moving Castle	1Sadfs
+Hauru no Ugoku Shiro|Howl's Moving Castle	1Sadfsƈ
 Hausa Folk-lore	3l
 Haus am Meer	3fĂ
 Hausblätter	3J
@@ -192,6 +193,7 @@ Hauser's Memory	3fsĂď
 Hauskat kotivideot	3SrĔ
 Haus Kummerveldt	3Sr
 Hausmeister Krause – Ordnung muss sein	3Scr
+Hausmeister Thomas D. '92	3Ɓ
 Haus Tugendhat	3Ą
 Haut	3J
 Hauteclaire Stassin	3p

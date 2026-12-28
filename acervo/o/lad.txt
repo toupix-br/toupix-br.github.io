@@ -55,17 +55,17 @@ La danseuse microscopique	3f
 La danza	3o
 La Danza de la fortuna	3fĊ
 La danza de la realidad|The Dance of Reality	3fĄ
-Lada Racing Club	3gjĞ
+Lada Racing Club	3gjĞƊƋ
 Lada: The Ultimate Challenge	3gj
 Ladda Land	3ftĄ
 The Ladder	3J
-Ladder	3gj
+Ladder	3gjƌ
 Brigada 49|Ladder 49	2făċ
 The Ladder and the Snake	3fă
 The Ladder Jinx	3f
 A Escada da Ascensão Divina|The Ladder of Divine Ascent	2l
-Ladder of Divine Ascent	3q
 The Ladder of Divine Ascent	3q
+Ladder of Divine Ascent	3q
 The Ladder of Lies	3f
 The Ladder of Love	3Sr
 The Ladder of Sky	3Sr
@@ -109,8 +109,8 @@ La Dépêche du Midi	2J
 La Dépêche marocaine	3J
 La Dépêche tunisienne	3J
 La Derecha Diario	3J
-Adrift|A la deriva	1fgjlāăĄąđĜğ
-Continental Drift|La Dérive des continents	2SflrĊ
+Adrift|A la deriva	1fgjlāăĄąđĜğƊƌ
+Continental Drift|La Dérive des continents	2SflrĊŸ
 La dernière bourrée à Paris	3fĂĊ
 La dernière chevauchée	3fĊ
 La Dernière Communion	3Sr
@@ -144,11 +144,11 @@ La Diane	3J
 La diavolessa	3o
 La Dictadura Perfecta|The Perfect Dictatorship	3fĄĊ
 La dictée	3Sr
-La dida	3l
+La dida	3lƀ
 La Didone	3o
 Ladies	2flăĄĎ
-Ladies Almanack	3l
 The Ladies Almanack	3Ą
+Ladies Almanack	3l
 Ladies and Gentleman	3fĄĊ
 Ladies and Gentlemen|Bayanlar Baylar	3Sfr
 Ladies and Gentlemen: The Rolling Stones	3fĂ
@@ -172,8 +172,9 @@ Ladies Drive	3J
 Ladies First	2fuĄĊ
 Ladies & Gentlemen	2SfrĄ
 The Ladies Get Their Say	3fă
-Ladies Hairdresser	3fĊ
 The Ladies' Hairdresser	3ĀĊ
+Ladies Hairdresser	3fĊ
+Ladies Hit Squad	3Ɓ
 Ladies' Home Journal|The Green Door	2Jl
 Ladies Hostel	3fĂ
 Ladies' Hunting Party	3f
@@ -182,7 +183,7 @@ Ladies in Blue	3qă
 Ladies in Distress	3f
 Ladies in Lavender	2fă
 Ladies in Love	2fĎ
-Ladies in Retirement	3f
+Ladies in Retirement	3fƇ
 The Ladies in the Green Hats	2fĊď
 Ladies Invite Gentlemen	3fĊ
 Ladies in Waiting	3fĊ
@@ -190,18 +191,18 @@ Ladies' Journal	3J
 Ladies Love Brutes	3fĊ
 Ladies Love Danger	3f
 Ladies' Magazine	3J
-The Ladies Man	2făĊ
-Ladies' Man	2ScflrĊ
 O homem das mulheres|The Ladies' Man	3q
+The Ladies Man	2făĊƇ
+Ladies' Man	2ScflrĊ
 Ladies' Man: A Made Movie	3fĄĊ
 Ladies Must Dress	3fĎ
 Ladies Must Live	2fĎ
 Ladies Must Love	3fĊ
 Ladies Must Play	3fĊ
-Ladies' Night	2SflrăĊ
-Ladies' Night in a Turkish Bath	3f
+Ladies' Night	2SflrăĊŻ
+Ladies' Night in a Turkish Bath	3fƇ
 Ladies Not Allowed	3f
-Ladies of Leisure	3f
+Ladies of Leisure	3fƇ
 Ladies of Letters	3Sr
 Ladies of London: The New Reign	3SrĔ
 The Ladies of Mandrigyn	3ę
@@ -210,14 +211,14 @@ Ladies of Steel	3fĊ
 Ladies of Steel: Like There's No Tomorrow|Teräsleidit – kuin viimeistä päivää	3Ċ
 Ladies of the '80s: A Divas Christmas	3Ĉ
 Ladies of the Big House	3f
-Ladies of the Chorus	2f
+Ladies of the Chorus	2fƇ
 Ladies of the coast	3f
 Ladies Of The Forest	3Ą
 The Ladies of the House	3ftĄđ
 Ladies of the Jury	3f
 Ladies of the Law	3SrĒ
 Ladies of the Lights	3l
-Ladies of the Mob	3f
+Ladies of the Mob	3fƇ
 Ladies of the Night Club	3f
 Ladies of the Palace	3Srĕ
 Ladies of Washington	3f
@@ -227,7 +228,7 @@ Ladies on Top	3M
 The Ladies' Paradise	2l
 Ladies Park	3Sr
 The Ladies' Repository	3J
-Ladies Should Listen	3fĎ
+Ladies Should Listen	3fĎƇ
 Ladies' Skirts Nailed to a Fence	3f
 Ladies Special	2SrĔ
 Ladies Tailor	3fĀ
@@ -246,6 +247,7 @@ L'Adieu au Roi	3l
 L'Adieu aux as	3Sr
 La difesa della razza	3J
 La Difficulté d'être infidèle	3fĊ
+La difícil	3Ƃ
 L'Adige	3J
 La Digue	3f
 La Dilettante	3fāĊ
@@ -377,6 +379,7 @@ Ladro lui, ladra lei	3fĊ
 Ladrón de Cadáveres	3ft
 Ladrón de corazones	3SrĖ
 O ladrón de soños	3lę
+LA Drone	3Ÿ
 Ladrones	2fĄĊ
 Ladrones: La tiara de santa Águeda	3SrĒ
 Ladrón que roba a ladrón|To Rob a Thief	3făĊ
@@ -400,14 +403,15 @@ L' Adunata dei refrattari	3J
 La duquesa	2SrĖ
 La duquesa del Tepetate	3f
 The Lad who went to the North Wind	3l
-The Lady	2SfprĄ
-Lady!!	2Mefv
+The Lady	2SfprĄƇ
+Lady!!	2Mefvƀƃ
 Lady Agnew of Lochnaw	3q
 Lady Ahou’s Husband	3l
 Lady Alma	3v
+Lady Alpine Blue	3Ž
 Lady Alston	3q
 Lady Anbar	3f
-Lady and Gent	3f
+Lady and Gent	3fƇ
 A Lady and Gentleman in Black	3q
 The Lady and Her Hairdresser	3fĊ
 The Lady and the Beard	3fĎ
@@ -418,7 +422,7 @@ The Lady and the Highwayman	3f
 Baryshnya i khuligan|The Lady and the Hooligan	2f
 The Lady and the Hooligan	3fĂ
 The Lady and the Mob	3f
-The Lady and the Monster	3fstď
+The Lady and the Monster	3fstďƇ
 The Lady and the Mouse	3f
 The Lady and the Peddler	3l
 A Dama e o Vagabundo|Lady and the Tramp	1Ą
@@ -434,7 +438,7 @@ The Lady Astronaut of Mars	3lĚ
 Lady Athlyne	3l
 Lady at Midnight	3f
 Dama tomando o chá|Lady at the Tea Table	3q
-Lady Audley's Secret	2fl
+Lady Audley's Secret	2flƇ
 Lady, a vendedora de rosas|Lady, the seller of roses	3SrĖ
 Lady Avenger	3fĀċ
 Lady Baffles and Detective Duck	3f
@@ -447,12 +451,12 @@ Lady Barnacle	3f
 LADY BATTLE COP	3āċ
 Lady Be Careful	3f
 The Lady Becomes a Maid	3fĊ
-Lady Be Good	2fuĊĎ
+Lady Be Good	2fuĊĎƇ
 Lady Behave!	2fuĎ
 Lady Beware	3fĀđ
 The Ladybird	3f
 Ladybird Ladybird	3fā
-Ladybirds' Christmas|Lepatriinude jõulud	3f
+Ladybirds' Christmas|Lepatriinude jõulud	3fƈ
 Lady Falcão Negro|Lady Blackhawk	3ĥ
 Lady Black Rose	3fĂ
 Lady Blood	3ftă
@@ -466,7 +470,7 @@ A lady born in the year of rat 2	3Ă
 Lady Boss	3l
 LadyBoy	3fĄ
 Ladyboys	3fā
-Lady Buckit and the Motley Mopsters	3f
+Lady Buckit and the Motley Mopsters	3fƈ
 Lady Bug	3gj
 Ladybug & Cat Noir Awakening|Ladybug & Cat Noir: The Movie	2fĊċ
 Ladybug Girl	3l
@@ -487,9 +491,9 @@ Lady Cha Dal-rae's Lover	3Srĕ
 Lady Chaser	3f
 Lady Chatterley	2Sfrăď
 Lady Chatterley In Tokyo	3fĂ
-Lady Chatterley's Lover	1flĀď
+Lady Chatterley's Lover	1flĀďƇ
 Lady Chatterly's Stories	3Sr
-Lady Christina de Souza	3p
+Lady Christina de Souza	3pƜ
 Lady Churchill's Rosebud Wristlet	3J
 Lady Clara Vere de Vere	3l
 The Lady Clare	3f
@@ -509,6 +513,7 @@ Lady Dada	3Sr
 Lady Daddy	3fĄĊ
 The Lady Daffodilia	3l
 Lady Danger	3f
+Lady D'Arbanville	3Ż
 Lady Day at Emerson's Bar and Grill	3l
 Lady Death|Lady Death: The Movie	3ftă
 Lady Letal|Lady Deathstrike	3ep
@@ -531,7 +536,7 @@ Lady Elizabeth Thimbelby and her Sister	3q
 Lady Eloise	3p
 Lady Emanuelle	3fĀ
 The Lady Escapes	3fĊ
-As Três Noites de Eva|The Lady Eve	2f
+As Três Noites de Eva|The Lady Eve	2fƇ
 Lady Fan	3Sr
 Lady Fantasma|Phantom Lady	3ĥ
 The Lady Fare	3fĊ
@@ -542,11 +547,12 @@ The Lady Fights Back	3fċ
 Lady Flash	3ĥ
 Lady Flower Fist	3Sr
 Lady Football	3fĂĊ
-Lady for a Day	2SfrĊ
+Lady for a Day	2SfrĊƇ
 Lady for a Night	3f
 La figlia di Frankenstein|Lady Frankenstein	3ftĂ
 Lady Frederick	3o
-Lady Friday	3lę
+Lady Friday	3lęƍ
+Lady Friend	3ƃ
 The Lady from Argentina	3f
 The Lady from Boston	3fĊ
 The Lady from Cairo	3fā
@@ -555,16 +561,16 @@ Lady from Chungking	3f
 A Dama de Constantinopla|The Lady from Constantinople	3f
 The Lady from Dubuque	3l
 A Dama do Estácio|The Lady from Estacio	3bfĄ
-Lady from Hell	3f
 The Lady from Hell	3fč
+Lady from Hell	3f
 Lady from Lisbon	3fĊ
 The Lady from Longacre	3fl
-Lady from Louisiana	3f
+Lady from Louisiana	3fƇ
 The Lady from Maxim's	3l
 The lady from Mycenae	3q
 The Lady from Nowhere	3f
 Lady from Nowhere	3f
-A Dama de Xangai|The Lady from Shanghai	2Ă
+A Dama de Xangai|The Lady from Shanghai	2ĂƇ
 The Lady from Sockholm	3fă
 The Lady from Texas	3fč
 The Lady from the Sea	2fď
@@ -585,11 +591,13 @@ The Lady Giving Charity	3q
 Godiva|Lady Godiva	3qĥ
 Lady Godiva	1fqăĎ
 Lady Godiva: Back in the Saddle	3ă
-Lady Godiva of Coventry	3f
+Lady Godiva of Coventry	3fƇ
 Lady Godiva Rides Again	3fĊ
 Lady Godiva's Prayer	3q
+Lady-Go-Round	3ƃ
 The Lady Grace Mysteries	3Sr
 Lady Grey	2fvĄ
+Lady Grinning Soul	3Ż
 Lady Hamilton	2fo
 Lady Hamilton as a Sibyl	3q
 Lady Harrington	3f
@@ -608,17 +616,18 @@ Lady Hunter: Prelude To Murder	3fāċ
 Lady Huntworth's Experiment	3l
 Lady Ice	3fĂ
 The Lady Improper	3fĄ
-Lady in a Cage	3ftđ
+Lady in a Cage	3ftđƇ
 Lady in a Fur Wrap	3q
 Lady in a Jam	3f
 The Lady in Black	2f
+Lady in Black	3Ż
 Mulher de Azul|Lady in Blue	3q
 Lady in Blue	3q
-Lady in Cement	3f
+Lady in Cement	3fƇ
 Lady in Danger	2flĊ
 The Lady in Dignity	3Srĕ
-Lady in Ermine	3fĊ
 The Lady in Ermine	3f
+Lady in Ermine	3fĊ
 Lady Inger of Ostrat	3fĂď
 A Lady in Her Bath	3q
 A Lady in her Chamber	3q
@@ -626,18 +635,18 @@ A Lady in Love	3f
 The Lady in Milton's 'Comus'	3q
 The Lady in Number 6	3f
 A Lady in Paris|Eestlanna Pariisis	3fĄĊ
-The Lady in Question	3f
+The Lady in Question	3fƇ
 The Lady in Red	2fuĂ
 Lady in Red	3fā
 The Lady in Scarlet	3f
 The Lady in the Car|Daam autos	3fā
-A Mulher Que não Sabia Amar|Lady in the Dark	3f
+A Mulher Que não Sabia Amar|Lady in the Dark	3fƇ
 Lady in the Dark	3u
 Lady in the Death House	3f
 Lady in the Fog	3f
 Lady in the Iron Mask	3f
-Lady in the Lake	2SflrĈď
 A Dama do Lago|The Lady in the Lake	3lě
+Lady in the Lake	2SflrĈďƇ
 The Lady in the Library	3f
 The Lady in the Morgue	3ďě
 The Lady in the Portrait	3fĄ
@@ -647,16 +656,16 @@ The Lady in the Wall	3fĀ
 Lady in the Water	2ăĊċđ
 Lady into Fox	3lę
 The Lady in Waiting	3f
-Lady in White	2fqtĀ
 The Lady in White	2fqĊ
+Lady in White	2fqtĀ
 Senhora de Branco|Lady in White	3q
 The Lady Iron Chef	3făĎ
 The Lady Is a Bit Cracked	3fĊ
-The Lady Is a Tramp	3Sr
+The Lady Is a Tramp	3SrŦ
 The Lady Is Back	3fā
 The Lady Is Fickle	3fĊ
 Lady Is the Boss	3fĀ
-The Lady Is Willing	2fĊĎ
+The Lady Is Willing	2fĊĎƇ
 Lady J|Lady Jaye	2fpĄď
 Lady Jane	2ă
 Retrato de Streatham|Lady Jane Dudley	3q
@@ -668,11 +677,11 @@ Lady Jewelpet	3Sad
 Lady Joker	3făď
 Lady Justice	3M
 Lady Kamuhitsuki	3ev
-Lady Killer|Gueule d'amour	2fāĊě
 The Lady Killer	3f
-Ladykiller in a Bind	3gj
+Lady Killer|Gueule d'amour	2fāĊěƇ
+Ladykiller in a Bind	3gjƊ
 The Ladykillers	2lăĊĐ
-Ladykillers	3Sfr
+Ladykillers	3SfrƁ
 The Lady Kills	3fĂ
 Lady Kluck	3ep
 Lady Knight	3lę
@@ -689,18 +698,22 @@ Lady Libertine	3fĀ
 La mortadella|Lady Liberty	3fĂĊ
 Lady Liberty	3Srĥ
 The Lady Liberty Larceny	3gj
-The Lady Lies	3f
+The Lady Lies	3fƃ
 Lady Lightbug	3e
 Lady Lilith	3q
+Lady Lou	3ƃ
 Lady Love	3M
 Lady Lovely Locks	3Sd
 Lady Lucas	3p
 Lady Luck	2fĎĥ
+Lady Luck/Dilly Dally	3ƀ
 Lady Lydia	3e
+Lady Lynda	3ƃ
 Lady Macbeth	2fĄď
 Lady Macbeth do Distrito de Mtsensk|Lady Macbeth of the Mtsensk District	2lo
 Lady Macbeth of the Mtsensk District	3fĀď
 Lady Macbeth Seizing the Daggers	3q
+Lady Madonna	2ƃ
 Lady Magdalene's	3fă
 Lady Magnesia	3o
 Lady Maid Maid	3Sr
@@ -711,19 +724,21 @@ Lady Marion's Summer Flirtation	3f
 Lady Masquerade	3M
 Lady Maud	3v
 The Lady Medic	3fĀĂĊ
-Lady Midnight	2Mlę
+Lady Meets Girl	3Ɓ
+Lady Midnight	2Mlęƍ
 A Lady Mislaid	3fĊ
 Lady Molly of Scotland Yard	3l
 Lady Moonflower	3fĂ
 Lady Mouse	3e
 Lady Napoleon	3Sr
+Lady Navigation	3ƃ
 Lady Nazca	3f
 Lady Night	3Shr
 Lady Noggs	3f
 The Lady Objects	3f
 Lady of Avalon	3lę
 The Lady of Blossholme	3l
-Lady of Burlesque	3fĊď
+Lady of Burlesque	3fĊďƇ
 The Lady of Čachtice	3o
 A Lady of Chance	3f
 A Lady of Constantinople	3q
@@ -739,9 +754,9 @@ The Lady of Monza	3f
 The Lady of Musashino	3f
 Lady of Paradise	3fĊ
 The Lady of Pleasure	3l
-A Lady of Quality	3f
+A Lady of Quality	3fƇ
 Lady of Quality	3l
-The Lady of Red Butte	3f
+The Lady of Red Butte	3fƇ
 The Lady of Scandal	3fĎ
 Lady of Secrets	3f
 The Lady of Shalott	2lq
@@ -760,28 +775,28 @@ The Lady of the Dugout	3fč
 Lady of the Forest	3l
 The lady of the game	3f
 Lady of the Glen	3l
-The Lady of the Harem	3f
-A Senhora do Lago|Lady of the Lake	2lę
+The Lady of the Harem	3fƇ
 The Lady of the Lake	2flď
+A Senhora do Lago|Lady of the Lake	2lę
 Lady of the Law	3Ă
 Lady of the Manor	2fjkĊ
 Lady of the Mansion	3Sr
-Lady of the Night	2fĀ
+Lady of the Night	2fĀƇ
 The Lady of the Orient-Express	3fĀđ
 Lady of the Palace	2flă
-Lady of the Pavements	2f
+Lady of the Pavements	2fƇ
 The Lady of the Photograph	3f
 The Lady of the Rivers	3l
 Nossa Senhora da Cadeira|Lady of the Rose	3q
 The Lady of the Shroud	3l
 The Lady of the Sorrows	3ę
 Lady of the Storm	3Srĕ
-Lady of the Tropics	3f
+Lady of the Tropics	3fƇ
 The Lady of the Veil	3f
 Lady of Vengeance	3f
 The Lady of Victories	3f
 Lady On 6Th Street: Taste Of Honey	3Ā
-Lady on a Train	3fĊ
+Lady on a Train	3fĊƇ
 A Lady on Her Day Bed	3q
 A Dama do Lotação|Lady on the Bus	3f
 Lady on the Tracks	3Ċ
@@ -810,8 +825,8 @@ Lady Raffles	3f
 Lady Raffles returns	3f
 Lady Red	3J
 The Lady Refuses	3f
-Lady Robinhood	3f
-Lady Rose's Daughter	2flď
+Lady Robinhood	3fƇ
+Lady Rose's Daughter	2flďƇ
 Lady Rowena	3p
 Lady Sarashina	3o
 The Lady Says No	3fĊ
@@ -829,7 +844,7 @@ Ladyship	3u
 Lady Shiva	3epvĥ
 The Lady Shogun and Her Men	3fĄď
 Lady's House	3Sr
-Lady Sia	3gj
+Lady Sia	3gjƉƌ
 Lady Sif	3p
 Lady Sings the Blues	2fĂď
 Lady Sio	3e
@@ -839,7 +854,7 @@ A Lady's Life in the Rocky Mountains	3l
 Lady's Magazine	3J
 Lady Smallwood	3p
 Lady's Monthly Museum	3J
-A Lady's Morals	3f
+A Lady's Morals	3fƇ
 A Lady's Name	3f
 The Lady's Not for Burning	3l
 Shurayukihime|Lady Snowblood	2MfĂďđ
@@ -853,7 +868,8 @@ The Lady's Realm	3J
 The Lady's Servant	3M
 A Lady’s Story	3l
 A Lady's Tailor	3f
-Lady Stalker: Challenge from the Past	3gjĠġ
+Lady Stalker: Challenge from the Past	3gjĠġƉ
+Lady Stardust	3Ż
 Lady Stay Dead	3fĀđ
 Lady Stillwaiting	3e
 Lady Styx	3ĥ
@@ -861,8 +877,8 @@ Lady Super Cops	3Sr
 A Lady Surrenders	3f
 The Lady's Walk	3ę
 Lady Sword	3gjĠ
-A Lady Takes a Chance	3fčĎ
-The Lady Takes a Flyer	3f
+A Lady Takes a Chance	3fčĎƇ
+The Lady Takes a Flyer	3fƇ
 The Lady Takes a Sailor	3fĊ
 Lady Tan's Circle of Women	3l
 Lady Tarzan	3fā
@@ -876,7 +892,7 @@ The Lady, the Mage and the Knight	3gj
 The Lady Thief and the Baffled Bobbies	3f
 Lady Time	3f
 Lady Titi Singing Blues	3fĄĊ
-A Lady to Love	3f
+A Lady to Love	3fƇ
 LADY TOUGH	3Sr
 Lady Toyohana	3ev
 Lady Tree	3e
@@ -886,7 +902,7 @@ Lady Tubbs	3fĊ
 The Lady Unknown	3l
 Lady Upturn	3e
 Lady Urmia	3Ą
-The Lady Vanishes	1ĂĊďđ
+The Lady Vanishes	1ĂĊďđƅ
 Lady Victorian	3M
 Olhar Indiscreto|Lady Voyeur	3Srĉ
 The Lady Wants Mink	3fĊ
@@ -897,11 +913,11 @@ The Lady who Loved Insects	3l
 The Lady Who Sailed the Soul	3Ě
 The Lady Who Wept in Spring	3f
 Lady Windermeres Fächer|Lady Windermere's Fan	3fĊ
-Lady Windermere's Fan	2fĊ
+Lady Windermere's Fan	2fĊƇ
 Lady Winsley	3fĄĊ
 Lady with a Cat	3q
-Senhora com um Leque|Lady with a Fan	2q
 The Lady with a Fan	3q
+Senhora com um Leque|Lady with a Fan	2q
 A Lady with a Fan	3q
 Lady with a Fan	3q
 Lady with a Harp: Eliza Ridgely	3q
@@ -912,7 +928,7 @@ Lady with a Past	3fĎ
 A Lady with a Squirrel and a Starling	3q
 Lady with a Sword	3fĂ
 The Lady Without Camelias	3f
-A Lady Without Passport	3f
+A Lady Without Passport	3fƇ
 Lady with Red Hair	3f
 The Lady with the Black Gloves	3ft
 The Lady With the Camelias	3f
@@ -930,6 +946,7 @@ A dama com o véu|The Lady with the Veil	3q
 The Lady With the X-Ray Eyes	3lĚ
 Ladyworld	3fĄđ
 Lady Worsley	3q
+Lady Writer	3Ż
 Uma senhora escrevendo uma carta|A Lady Writing a Letter	2q
 Senhora escrevendo uma carta com a Criada|Lady Writing a Letter with her Maid	2q
 Lady Zee	3fă

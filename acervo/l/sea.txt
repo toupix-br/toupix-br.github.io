@@ -5,8 +5,8 @@ Sea-based X-band Radar	2N
 Seabeck	3cnƇƵ
 Sea Bee	3t
 Seabee Heights	3m
-Sea Bird Island|Sea Bird	3i
 USS Sea Bird|Sea Bird	3N
+Sea Bird Island|Sea Bird	3i
 Sea Bird	3N
 Seabourn Encore	3N
 MV Seabourn Legend|Seabourn Legend	3N
@@ -38,9 +38,9 @@ Seacatch Nunataks	3m
 Sea Challenger	3N
 Sea Change	3N
 SeaCity Museum|SeaCity	3Bu
+HMCS Sea Cliff|Sea Cliff	3N
 Seacliff AFC|Seacliff	3t
 Sea Cliff Bridge|Sea Cliff	3o
-HMCS Sea Cliff|Sea Cliff	3N
 Seacliff	2cnċƇƓƫ
 Sea Cloud	3N
 Sea Cloud II	3N
@@ -51,12 +51,12 @@ Seacom Skills University|Seacom Skills	3U
 Seacor Lee	3N
 Sea Cow Island|Sea Cow	3i
 Seacrow Islet	3i
-USS Sea Devil|Sea Devil	3N
-HMS Sea Devil|Sea Devil	3N
 USCGC Sea Devil|Sea Devil	3N
+HMS Sea Devil|Sea Devil	3N
+USS Sea Devil|Sea Devil	3N
 Sea Diamond	2N
-USS Sea Dog|Sea Dog	3N
 HMS Seadog|Seadog	3N
+USS Sea Dog|Sea Dog	3N
 Sea Dog Island|Sea Dog	3i
 Sea-Doo	3M
 USS Seadragon|Seadragon	3N
@@ -73,14 +73,14 @@ Seafield Tower	3Bk
 Sea Fighter	3N
 HMS Seafire|Seafire	3N
 Seaford	2cenİƇƫ
+MV Seaforth|Seaforth	3N
+HMS Seaforth|Seaforth	3N
 Seaforth Island|Seaforth	3im
 Seaforth River|Seaforth	3r
-HMS Seaforth|Seaforth	3N
-MV Seaforth|Seaforth	3N
 Seaforth	3cnĖ
 Seaforth Armoury	3Bu
-USS Sea Fox|Sea Fox	3N
 USCGC Sea Fox|Sea Fox	3N
+USS Sea Fox|Sea Fox	3N
 MS SeaFrance Cézanne|SeaFrance Cézanne	3N
 Seagard	3N
 Seagas	3N
@@ -99,8 +99,8 @@ Seagull Rock	3i
 Seaham	3ceİ
 Seaham Red Star F.C.|Seaham Red Star	3Ot
 Seahopper	3M
-USS Seahorse|Seahorse	3N
 HMS Seahorse|Seahorse	2N
+USS Seahorse|Seahorse	3N
 Seahorse	3Nmv
 Seahorse Spirit	3N
 Seahorse Standard	3N
@@ -114,12 +114,12 @@ Sea Isle City	3cnƇƨ
 Seajacks Hydra	3N
 Seajacks Scylla	3N
 Sea Jet	3N
-Seal Island|Seal	1i
-HMS Seal|Seal	3N
-Seal River|Seal	3r
 Ilha das Focas|Seal Island|Focas|Seal	3i
-USS Seal|Seal	3N
 Lake Seal|Seal	3L
+HMS Seal|Seal	3N
+USS Seal|Seal	3N
+Seal Island|Seal	1i
+Seal River|Seal	3r
 Sea-Land Mariner	3N
 Seleção Sealandesa de Futebol|Sealand national football team	2t
 HMS Sealark|Sealark	2N
@@ -129,9 +129,9 @@ SEAL Delivery Vehicle	3N
 Sealggajávri	3L
 Sea Life Aquarium|Sea Life	3M
 Sealine	3M
-Sea Lion Island|Sea Lion	3i
-USS Sealion|Sealion	3N
 HMS Sealion|Sealion	3N
+USS Sealion|Sealion	3N
+Sea Lion Island|Sea Lion	3i
 Sea Lion Islands|Sea Lion	3i
 Sealion 2000	3N
 Sea Lion Rock	3i
@@ -165,9 +165,9 @@ Sea Opera	3ABT
 USS Sea Otter|Sea Otter	3N
 USS Sea Otter II|Sea Otter II	3N
 Sea Otter Rocks	3i
+SS Sea Owl|Sea Owl	3N
 USS Sea Owl|Sea Owl	3N
 Sea Owl	3N
-SS Sea Owl|Sea Owl	3N
 USS Sea Panther|Sea Panther	3N
 Sea Park Sarbsk	3u
 Sea Parrot Island|Sea Parrot	3i
@@ -221,8 +221,8 @@ USS Seatag|Seatag	3N
 Seatallan	3m
 Seathwaite Fell	3m
 Seathwaite Tarn	3L
-Mount Seaton|Seaton	3m
 River Seaton|Seaton	3r
+Mount Seaton|Seaton	3m
 Seaton	3ceİ
 Seaton Delaval	3ceİ
 Seatoun AFC|Seatoun	3t
@@ -233,9 +233,9 @@ Seatruck Pace	3N
 Seatruck Panorama	3N
 Seatruck Point	3N
 Seat Sandal	3m
-Seattle University|Seattle	2U
 MS Seattle|Seattle	3N
 USS Seattle|Seattle	3N
+Seattle University|Seattle	2U
 Mount Seattle|Seattle	3m
 Seattle Art Museum|Seattle Art	2Bu
 Seattle Asian Art Museum|Seattle Asian Art	3Bu
@@ -252,8 +252,8 @@ Sea Venture	3N
 Seavers Nunataks	3m
 Seaview	3Eceİ
 Seawanhaka disaster	3N
-Seaward River|Seaward	3r
 USS Seaward|Seaward	3N
+Seaward River|Seaward	3r
 Sea War Museum Jutland	3Bu
 Sea-Watch	3N
 Sea-Watch 3	3N
@@ -263,8 +263,8 @@ Seaway International Bridge|Seaway International	3Bo
 Knock Nevis|Seawise Giant	2N
 MS Sea Witch|Sea Witch	3N
 Sea Witch	3N
-USS Seawolf|Seawolf	2N
 HMS Seawolf|Seawolf	3N
+USS Seawolf|Seawolf	2N
 Seawolf Park	3Bu
 Sea Worker	3N
 SeaWorld	2M

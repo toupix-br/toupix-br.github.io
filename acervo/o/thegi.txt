@@ -3,10 +3,10 @@ The Giant and the Tailor	3l
 The Giant Baby	3o
 The Giant Buddhas	3fă
 The Giant Cat	3l
-The Giant Claw	2fst
+The Giant Claw	2fstƇ
 The Giantess	3q
 The Giant Garden of Oz	3ę
-The Giant Gila Monster	3fst
+The Giant Gila Monster	3fstƇ
 The Giant Horse of Oz	3lę
 The Giant Mechanical Man	3fĄĊ
 The Giant, O'Brien	3l
@@ -32,7 +32,7 @@ The Gift|Atiye	1NSflrtĀāăĄĊđę
 The Gifted	2fĄ
 The Gifted One	3f
 The Gift from Heaven	3ă
-The Gift Girl	3f
+The Gift Girl	3fƇ
 The Gift of Darkness	3Sr
 O Dom do Medo|The Gift of Fear	3l
 A Dádiva de Kalmthout|The Gift of Kalmthout	3q
@@ -61,14 +61,14 @@ The Gilda Stories	3l
 The Gilded Age	2Sr
 The Gilded Age: A Tale of Today|The Gilded Age	3l
 The Gilded Butterfly	3f
-The Gilded Cage	2fq
 A Gaiola Dourada|The Gilded Cage	3fĄĊ
+The Gilded Cage	2fqƇ
 The Gilded Dream	3f
 The Gilded Highway	3f
-The Gilded Lily	2fĎ
+The Gilded Lily	2fĎƇ
 The Gilded Man	3lě
 The Gilded Ones	3l
-The Gilded Spider	3f
+The Gilded Spider	3fƇ
 The Gillette Blade	3J
 The Gillies Report	3Sr
 The Gin Game	3l
@@ -122,7 +122,7 @@ The Girl and the Spider|Das Mädchen und die Spinne	3f
 The Girl Angle	3f
 The Girl as Soldier	3l
 The Girl at Central	3l
-The Girl at Home	3f
+The Girl at Home	3fƇ
 The Girl at the Circus	3f
 The Girl at the Cupola	3f
 The Girl at the Inn	3fĊ
@@ -135,7 +135,7 @@ The Girl Behind the Gun	3u
 The Girl by the Lake	3făď
 The Girl by the Roadside	3f
 The Girl Called Hatter Fox	3Ă
-The Girl Can't Help It	2fĊ
+The Girl Can't Help It	2fĊƃƇ
 The Girl Detective	3f
 The Girl Dodger	3f
 The Girl Down Loch Änzi	3fĄ
@@ -146,7 +146,7 @@ A Namorada|The Girlfriend	3Sr
 The Girl Friend	2fuĂĊđ
 The Girlfriend Experience	2Sfră
 The Girlfriend of a Big Man	3fĊ
-The Girl from 10th Avenue	3f
+The Girl from 10th Avenue	3fƇ
 The Girl from Abroad	3f
 The Girl from Acker Street	3f
 The Girl from a Far River	3f
@@ -184,7 +184,7 @@ The Girl from Manhattan	3fĎ
 The Girl from Maxim's	3f
 The Girl from Mexico	3fĊ
 The Girl from Millelire Street	3f
-The Girl from Missouri	2fĊ
+The Girl from Missouri	2fĊƇ
 The Girl from Monaco	3fă
 The Girl from Monday	3fsă
 The Girl from Montana	3f
@@ -195,7 +195,8 @@ The Girl From Moonooloo	3Ā
 The Girl from Mount Huangshan	3Ā
 The Girl from Nagasaki	3fĄ
 The Girl From Nantucket	3u
-The Girl from Nowhere	2fĄ
+The Girl from New York City	3ƃ
+The Girl from Nowhere	2fĄƇ
 The Girl from Outback	3f
 The Girl from Outside	3f
 The Girl from Paris	3f
@@ -205,7 +206,7 @@ The Girl from Piccadilly	3f
 The Girl from Plainville	3Sr
 The Girl from Porcupine	3f
 The Girl from Rector's	3l
-The Girl from Rio	2fsĂ
+The Girl from Rio	2fsĂƇ
 The Girl from Rocky Point	3f
 The Girl from San Lorenzo	3fč
 The Girl from Scotland Yard	3f
@@ -226,6 +227,7 @@ The Girl from the Song	3Ą
 The Girl from the South Seas	3fĊ
 Ditya bolshogo goroda|The Girl from the Street	2f
 The Girl from the Wardrobe	3fĄĊ
+The Girl from the Well	3ƍ
 The Girl from Tomorrow	2Sfr
 The Girl from U.N.C.L.E.	3Sr
 The Girl from Utah	3u
@@ -242,7 +244,7 @@ The Girlie Show	3Sr
 The Girl I Left Behind Me	3fq
 The Girl I Like Forgot Her Glasses	3M
 The Girl I Loved	3f
-The Girl in 419	3f
+The Girl in 419	3fƇ
 A Rapariga do Baloiço|The Girl in a Swing	3fĀāď
 The Girl in a Swing	3lę
 A Garota das Meias Pretas|The Girl in Black Stockings	3f
@@ -252,7 +254,7 @@ The Girl in His Room	3f
 The Girl in Lovers Lane	3f
 La niña de luto|The Girl in Mourning	3fĊ
 The Girl in My Life	3Sr
-The Girl in Number 29	3f
+The Girl in Number 29	3fƇ
 The Girl in Pink Tights	3u
 The Girl in Possession	3fĊ
 The Girl in Red	3fĀāď
@@ -267,7 +269,7 @@ The Girl in the Café	3f
 The Girl in the Case	3f
 The Girl in the Checkered Coat	3f
 The Girl in the Crowd	3fĊ
-The Girl in the Dark	3f
+The Girl in the Dark	3fƇ
 The Girl in the Eagle's Talons	3l
 The Girl in the Flat	3f
 The Girl in the Fog	2fĄđ
@@ -283,7 +285,7 @@ The Girl In The Photographs	3ftĄđ
 The Girl in the Picture	3fĀ
 The Girl in the Pullman	3f
 The Girl in the Rain	3f
-The Girl in the Red Velvet Swing	3f
+The Girl in the Red Velvet Swing	3fƇ
 The Girl in the Road	3Ě
 Uwasa no musume|The Girl in the Rumour	3f
 The Girl in the Shack	3f
@@ -291,7 +293,7 @@ The Girl in the Show	3f
 The Girl in the Sneakers	3fā
 The Girl in the Spider's Web	2fĄďđ
 Det som inte dödar oss|The Girl in the Spider's Web	2lě
-The Girl in the Taxi	2fuĊ
+The Girl in the Taxi	2fuĊƇ
 O Comboio para Rowland's Castle|The Girl in the Train	3lě
 The Girl in the Web	3f
 The Girl in the White Coat	3fĄď
@@ -301,25 +303,26 @@ The Girl in Twilight	3Sad
 The Girl in White	3f
 The Girl Irene	3f
 The Girl Is in Trouble	3fĄċđ
-The Girl Is Mine	2f
+The Girl Is Mine	2fŤ
 The Girl Is Mine 2008	3Ģ
 The Girl I Want Is So Handsome!	3M
 The Girl King	3fĄ
 The Girl Most Likely	3fĎ
 The Girl Most Likely to...	3f
-The Girl Next Door	1ltăďě
 A Menina do Lado|The Girl Next Door	3fĀ
+The Girl Next Door	1ltăďě
 The Girl Next To The Swamp	3Ā
 The Girl of Ararat Valley	3fĊ
 The Girl of Fire and Thorns	3ę
 The Girl of Gold	3f
 The Girl of Last Night	3fĊ
 The Girl of Lost Lake	3f
+The Girl of My Best Friend	3ů
 The Girl of My Dreams	3f
 The Girl of My Heart	3f
 Fatherfucker|The Girl of Silence	3ā
 The Girl of Solbakken	3fď
-The Girl of the Golden West	1fločď
+The Girl of the Golden West	1fločďƇ
 The Girl of the Gypsy Camp	3f
 The Girl of the Limberlost	3fď
 The Girl of the Manor	3f
@@ -345,11 +348,11 @@ The Girl on the Train|La Fille du RER	1lăĄďđ
 The Girl or the Vase	3q
 The Girl Philippa	3f
 The Girl Princes	3Ą
-The Girl Problem	3f
+The Girl Problem	3fƇ
 The Girl Reporter	3f
 The Girl Rosemarie	3f
 The Girl Rush	3f
-The Girls	2SfrĎď
+The Girls	2SfrĎďŽƀ
 The Girl Said No	2fĊ
 The Girls and Daddy	3f
 The Girls Are Alright	3f
@@ -412,7 +415,7 @@ The Girl Who Drank the Moon	3l
 The Girl Who Feared Daylight	3f
 The Girl Who Fell from the Sky	3l
 The Girl Who Forgot	3fĊ
-The Girl Who Had Everything	2f
+The Girl Who Had Everything	2fƇ
 The Girl Who Had No God	3l
 The Girl Who Heard Dragons	3Ě
 The Girl Who Invented Kissing	3fĄ
@@ -422,7 +425,7 @@ A Menina Que Matou os Pais - A Confissão|The Girl Who Killed Her Parents: The C
 La ragazza che sapeva troppo|The Girl Who Knew Too Much	2ftĊđ
 The Girl Who Knew Too Much	3f
 The Girl Who Leapt Through Space	3Sad
-Toki o Kakeru Shōjo|The Girl Who Leapt Through Time	2Sadfrsāďĕ
+Toki o Kakeru Shōjo|The Girl Who Leapt Through Time	2Sadfrsāďĕƈ
 The Girl Who Leapt Through Time	2SflrsĀďĕĚ
 The Girl Who Lived Twice	3l
 The Girl Who Loved Tom Gordon	2lė
@@ -435,7 +438,7 @@ The Girl Who Saved My Life	3Ą
 The Girl Who Saved the King of Sweden	3l
 The Girl Who Sees Smells|A Girl Who Sees Smells	2SrĒĕ
 The Girl Who Shagged Me	3fsăĊ
-The Girl Who Stayed at Home	3f
+The Girl Who Stayed at Home	3fƇ
 The Girl Who Stole Time	3f
 The Girl Who Takes an Eye for an Eye	3lě
 The Girl Who Talked to Dolphins	3f
@@ -457,9 +460,9 @@ The Girl with No Regrets	3f
 The Girl Without a Conscience	3f
 The Girl Without a Homeland	3f
 The Girl Without an Address	3f
-The Girl Without a Soul	3f
+The Girl Without a Soul	3fƇ
 A donzela sem mãos|The Girl Without Hands	2l
-La Jeune Fille sans mains|The Girl Without Hands	3f
+La Jeune Fille sans mains|The Girl Without Hands	3fƈ
 The Girl Without Pyjamas	3fĊ
 The Girl With Red Shoes	3ă
 The Girl with Something Extra	3Scr
@@ -491,7 +494,7 @@ The Girly Ghosthunters	3Sr
 The Gisele MacKenzie Show	3Sr
 The Giulianiad	3J
 The Given town	3f
-The Giver	2SflrsĄċďĚ
+The Giver	2SflrsĄċďĚƍ
 The Giver of Stars	3l
 The Givers	3l
 The Giving Plague	3Ě

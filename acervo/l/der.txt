@@ -24,10 +24,10 @@ Derbent State Museum-Reserve	3Bu
 Derbin Island|Derbin	3i
 Lago de Derborence|Lac de Derborence|Derborence	3L
 Derbul	3r
-Derby Cathedral|Derby	2Bg
 Futebol Clube de Derby|FC Derby|Derby	3t
-Derby Island|Derby	3i
 Mount Derby|Derby	3m
+Derby Cathedral|Derby	2Bg
+Derby Island|Derby	3i
 Derby|Derby Records	2MnxċƇƔƕ
 Derby City Rovers	3t
 Derby County Football Club|Derby County F.C.|Derby County	1Otā
@@ -71,6 +71,7 @@ Derfflinger	3N
 River Derg|Derg	3r
 Mount Dergach|Dergach	3m
 Dergachi	3ceŲ
+Dergahspor Nürnberg	3ǀ
 Dergaish	3r
 Dergaon	3acĿ
 Dergoman Chebir	3i
@@ -86,7 +87,7 @@ Derik	3acƃ
 Derileyka	3r
 Derilnya	3r
 Derince	3ac
-Derincespor	3t
+Derincespor	3tǁ
 Derinkuyu	3acƃ
 Derinozhka	3r
 Derio	3ceī
@@ -152,7 +153,7 @@ Dersca	3ceŰ
 Derschen	3ceĤ
 Dersekow	3ceĤ
 Derșida	3ceŰ
-Dersimspor	3t
+Dersimspor	3tǁ
 Dersingham	3ceİ
 Dersum	3ceĤ
 De Ruijter	3M
@@ -169,8 +170,8 @@ Dervish Pasha Mansion	3Bu
 Derwen	3ceİ
 River Derwent|Derwent	2r
 Rio Derwent|River Derwent|Derwent	2r
-HMS Derwent|Derwent	2N
 HMAS Derwent|Derwent	3N
+HMS Derwent|Derwent	2N
 SS Derwentfield|Derwentfield	3N
 Derwent Island House	3u
 Derwent Pencil Museum|Derwent Pencil	3Bu

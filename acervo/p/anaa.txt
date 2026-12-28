@@ -1,12 +1,12 @@
 Ana Abiera	3a
 Ana Abina	3E
 Ana Achucarro	3cl
-Ana Acosta	3a
+Ana Acosta	3aǳ
 Ana Acuña	3E
 Ana Adamuz	3a
 Anaadi	3m
 Ana Affonso	3ĳ
-Ana Afonso	3a
+Ana Afonso	3aǴ
 Ana Aguayo	3EK
 Ana Aguiriano	3EK
 Ana A. Huamantinco Araujo	3cy
@@ -16,8 +16,8 @@ Ana Alcázar	3ET
 Ana Alcolepe	3W
 Ana Alegria	3EN
 Ana Alekperova	3EFj
-Ana Alexander	1Ea
-Ana Alice	1BEj
+Ana Alexander	1EaǴ
+Ana Alice|Ana Alice Luciano da Silva	1BEjǌ
 Ana Alice Amaral	3AE
 Ana Alicia	2a
 Ana Almansa	3ET
@@ -25,7 +25,7 @@ Ana Almendáriz	3cly
 Ana Alonso Rodríguez	1E
 Ana Alonzo	3W
 Ana Alós	3ě
-Ana Álvarez	1a
+Ana Álvarez	1aǴ
 Ana Álvaro	1EK
 Ana María Amado|Ana Amado	3Wd
 Ana Amado	3dr
@@ -36,7 +36,7 @@ Ana Amélia Silva	3ckly
 Ana América Socarrás-Rivero	3cy
 Ana Amezcua	3cy
 Ana Amicarella	3EN
-Ana Amo Ramada	3EFj
+Ana Amo Ramada	3EFjǦ
 Ana Amorim	3AE
 Ana Amorós	3W
 Ana Andjelic	3W
@@ -50,11 +50,11 @@ Ana Aparicio Cillán	3W
 Ana Đapović	3p
 Ana Aranda	3W
 Ana Araujo	3a
-Ana Arbizú y Flores	3W
+Ana Arbizú y Flores	3Wǵ
 Ana Arce	3E
 Ana Archangelsky	3cly
 Ana Arias	3a
-Ana Arias Saavedra	3Wp
+Ana Arias Saavedra	3Wpǵ
 Ana Ariel	3İ
 Ana Arnau	3E
 Ana Arnautu	3EFj
@@ -63,11 +63,11 @@ Ana Arraes	3ĳ
 Ana Arrebentinha	3a
 Ana Arruda Callado	3Ĳ
 Ana Arsuaga	3mp
-Ana Arzoumanian	3W
+Ana Arzoumanian	3Wǵ
 Ana Ascaso y Aznárez	3Omp
 Ana Asenjo-Garcia	3cl
 Ana Asensio	3ad
-Ana Aslan	2clyĔ
+Ana Aslan	2clyĔǽ
 Ana Aszalos	3EK
 Ana Atanasković	3W
 Ana Aurélia Mendes Rosa	3AE
@@ -75,5 +75,5 @@ Ana Aurora do Amaral Lisboa	3qw
 Ana Auther	3ad
 Ana Ávalos	3s
 Ana Ayala	3E
-Ana Ayora	3a
+Ana Ayora	3aǷ
 Ana Ažbe	3m

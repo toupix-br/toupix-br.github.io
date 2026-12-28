@@ -1,6 +1,9 @@
 B. A. Rubin	3cy
 Barubora	3W
 São Baruc|Baruc	3ė
+Barucco	3Ǿ
+Baruch	3Ȋ
+Barucha	3ǿ
 Baruch Agadati	3dnp
 Baruch A. Levine	3c
 Baruch Arensburg	3cě
@@ -12,9 +15,9 @@ Baruch Bendersky	3W
 Baruch ben Isaac	3W
 Baruch Ben Isaac Albalia	3f
 Baruch Ben Izhak	3m
-Baruch ben Samuel|Barukh bar Šemu’el	3W
+Baruch ben Samuel|Barukh bar Šemu’el	3Wǵ
 Baruch Berliner	3Wcm
-Baruch Blumberg|Baruch Samuel Blumberg	1cyĔě
+Baruch Blumberg|Baruch Samuel Blumberg	1cyĔěǽ
 Baruch Brenner|Baruch Brener	3a
 Baruch Brody	3f
 Baruch Charney Vladeck	3W
@@ -44,7 +47,7 @@ Baruch Leib Rosowsky	3m
 Baruch Levine	3m
 Baruch Lindau	3Wct
 Baruch Lumet	3a
-Baruch Luna	3EF
+Baruch Luna	3EFǫǬ
 Baruch Maman	3CEF
 Baruch Masami	3E
 Baruch Minke	3cy
@@ -67,16 +70,18 @@ Baruch Tor-Raz	3W
 Baruch Wind	3s
 Baruch Ziv	3c
 Baruch Zuckerman	3W
-Baruc Nsue	3EF
+Baruc Nsue	3EFǦǪ
 Baruh Finkelshtein	3m
 Baruh Meshulam	3r
-Baruj Benacerraf	1cyĔ
+Baruj Benacerraf	1cyĔǽ
 Baruj Salinas	3prs
 Barukh Ben-Yehudah	3W
 Barukh Chemerinsky	3Wa
 Barukh Gofer	3W
-Barulaganye Bolofete	3EF
+Barulaganye Bolofete	3EFǪ
+Barulas	3ǻ
 Barulhista	3w
+Mulher de Barum|Barum Woman	3ǻ
 Barun Bikash Dewan	3EF
 Barun Burman	3E
 Barun Chanda	3a
@@ -88,6 +93,7 @@ Barunka O'Shaughnessy	3Wa
 Barun Mazumder	3W
 Barun Roy	3W
 Barun Sobti	2a
+Bárður	3Ȍ
 Bárður á Lakjuni	3EFm
 Bárður á Reynatrøð	3EF
 Bárður Eyþórsson	3EK
@@ -101,4 +107,6 @@ Bárður Olsen	3EF
 Bárður Oskarsson	3Wp
 Bárður Reinert Poulsen	3mĀ
 Barurunteiti Kaiorake	3EF
+Barut	3Ȅ
+Baruth	3ǿ
 Baruțu T. Arghezi	3W

@@ -1,9 +1,9 @@
 Lake Jean|Jean	3L
 Jean	3M
 USS Jean|Jean	3N
-Jean Bart	2N
 French cruiser Jean Bart|Jean Bart	3N
 French ship Jean Bart|Jean Bart	2BNu
+Jean Bart	2N
 Jean Charcot	3N
 Jean-Chassé Bridge|Jean-Chassé	3o
 Jean Cocteau Museum|Jean Cocteau	3Bu
@@ -30,12 +30,13 @@ The Jean Monnet House	3Bu
 Jean Moulin Bridge|Jean Moulin	3Bo
 Universidade Jean Moulin — Lyon 3|Jean Moulin University - Lyon 3|Jean Moulin — Lyon 3	3U
 Museu Jeanne d'Aboville|Musée Jeanne-d'Aboville|Jeanne d'Aboville	3u
-Jeanne d'Arc	3N
-SS Jeanne d'Arc|Jeanne d'Arc	3Ot
 French ironclad Jeanne d'Arc|Jeanne d'Arc	3N
+Jeanne d'Arc	3N
+SS Jeanne d'Arc|Jeanne d'Arc	3Otǀ
 Jeanne d'Arc Church|Jeanne d'Arc	3Bg
 Jeanne D'Arc FC|Jeanne D'Arc	3t
-Jeanne d'Arc de Drancy|JA Drancy	3Ot
+Jeanne d'Arc de Drancy|JA Drancy	3Otǀ
+Jeanne d'Arc Le Béarn	3ǀ
 Jeanne-Elisabeth	3N
 Jeanne Hill	3m
 Ilha Jeannette|Jeannette Island|Jeannette	2i
@@ -167,8 +168,8 @@ Rio Jeetzel|Jeetzel	3r
 Jeff de Bruges	3M
 USS Jeffers|Jeffers	3N
 Jeffers Bridge|Jeffers	3o
-Rio Jefferson|Jefferson River|Jefferson	2r
 Mount Jefferson|Jefferson	1m
+Rio Jefferson|Jefferson River|Jefferson	2r
 Jefferson Island|Jefferson	3i
 Jefferson Peak|Jefferson	3m
 USS Jefferson|Jefferson	3N
@@ -298,8 +299,8 @@ Jemgum	3ceĤ
 Jemielnica	3ceŬ
 Jemielno	3ceŬ
 Jemison	3cnƇƐ
-Jemmapes	3N
 French ship Jemmapes|Jemmapes	3N
+Jemmapes	3N
 Jemmy Jones Island|Jemmy Jones	3i
 Jemna	3cfƂ
 Jemnice	3ceģ
@@ -338,8 +339,8 @@ Jenisch House	3Bu
 Jenison	3cnƇ
 Jenjarum	3acŝ
 Jenkin Chapel	3g
-USS Jenkins|Jenkins	3N
 Mount Jenkins|Jenkins	3m
+USS Jenkins|Jenkins	3N
 Jenkins Falls|Jenkins	3C
 Jenkins	3cnƇƞ
 Jenkins Heights	3m
@@ -353,8 +354,8 @@ Jenner	3m
 Jenner Park Stadium|Jenner Park	3E
 Jennersdorf	3ceĊ
 Jenney Grist Mill	3u
-Jennings Peak|Jennings	3m
 Mount Jennings|Jennings	3m
+Jennings Peak|Jennings	3m
 Jennings Lake|Jennings	3L
 Jennings	3cnƇƟƤ
 USS LST-846|USS Jennings County|LST-846|Jennings County	3N
@@ -426,8 +427,8 @@ Jeppson's Malört	3M
 Jepson Peak|Jepson	3m
 Jeptha Knob	3m
 Jequetepeque River|Jequetepeque	3r
-Rio Jequiá|Jiquiá River|Jequiá|Jiquiá	3R
 Praia do Jequiá|Jequiá	3p
+Rio Jequiá|Jiquiá River|Jequiá|Jiquiá	3R
 Jequiá Iate Clube	3bt
 Rio Jiquiriçá|Jequiriçá River|Jiquiriçá|Jequiriçá	3R
 Rio Jequitaí|Jequitaí River|Jequitaí	3R
@@ -470,8 +471,8 @@ Jeřice	3r
 Jericho	2nƇƫ
 Jericho Covered Bridge|Jericho Covered	3o
 Jerichow	3ceĤ
-Parque Nacional de Jericoacoara|Jericoacoara National Park|Jericoacoara	3BP
 Praia de Jericoacoara|Jericoacoara Beach|Jericoacoara	3p
+Parque Nacional de Jericoacoara|Jericoacoara National Park|Jericoacoara	3BP
 J. & E. Riggin	3N
 Jerilderie	3cċ
 Ilha Jerimanduba|Jerimanduba	3I
@@ -625,8 +626,8 @@ Jesuit Missions of Loreto Museum|Jesuit Missions of Loreto	3u
 Ponte do Guandu|Jesuits' Bridge|Jesuits'	3Bo
 Faculdade Jesuíta de Filosofia e Teologia|Jesuit School of Philosophy and Theology	3U
 Jesup	3cnƇƗƙ
-Igreja de Jesus|Church of the Gesù|Jesus	2Bg
 Ilha de Jesus|Île Jésus|Jesus	2i
+Igreja de Jesus|Church of the Gesù|Jesus	2Bg
 Jesus Church|Jesus	2Bg
 Jesús	3csŮ
 Jesus and Mary College	3U
@@ -687,17 +688,20 @@ Jettingen-Scheppach	3ceĤ
 Jetty Island|Jetty	3i
 Jetzendorf	3ceĤ
 Jeumont	3ceĮ
-Jeunesse Athlétique Armentiéroise|JA Armentières	3Ot
+Jeunesse Athlétique Armentiéroise|JA Armentières	3Otǀ
+Jeunesse athlétique d'Isle	3ǀ
 Jeunesse Athlétique du Plateau|JA Plateau	3t
 FC Jeunesse Canach|Jeunesse Canach	2Ot
 Jeunesse Club d'Abidjan	3t
 Jeunesse Club de Bobo Dioulasso	3t
 Association Sportive de la Jeunesse d'Esch|Jeunesse Esch	2Ot
+Jeunesse Evolution	3ǀ
 Jeunesse Olympique Ouezzane	3t
 FC Jeunesse Schieren|Jeunesse Schieren	3Ot
-Jeunesse Sportive Baco|JS Baco	3Ot
+Jeunesse sportive audunoise	3ǀ
+Jeunesse Sportive Baco|JS Baco	3Otǀ
 Jeunesse Sportive Centre Salif Keita|Centre Salif Keita	3t
-Jeunesse sportive cugnalaise	3Ot
+Jeunesse sportive cugnalaise	3Otǀ
 Jeunesse Sportive de Kasbah Tadla	3t
 Jeunesse sportive d'El Omrane	3t
 Jeunesse Sportive de Ouidah	3t
@@ -705,9 +709,11 @@ Jeunesse Sportive de Poto-Poto|JS Poto-Poto	3t
 Jeunesse Sportive de Talangaï|JS Talangaï	3t
 Jeunesse Sportive Kairouanaise|JS Kairouan	2t
 Jeunesse Sportive Madinet de Béjaïa|JSM Béjaïa	2t
+Jeunesse Sportive Passirac	3ǀ
 Jeunesse Sportive Saoura|JS Saoura	2t
 Jeunesse Sportive Soualem	3t
 Jeunesse Sportive Verlorenkost	3Ot
+Jeunesse villenavaise	3ǀ
 Jeust	3m
 Jevargi	3acĿ
 Jevenau	3r

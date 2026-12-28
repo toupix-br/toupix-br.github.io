@@ -99,6 +99,7 @@ Rio Burduja|Burduja River|Burduja	3r
 Lake Burdur|Burdur	2L
 Burdur Archaeological Museum|Burdur Archaeological	3Bu
 Burdur Clock Tower	3T
+Burdurgücü	3ǁ
 Burdur Mehmet Akif Ersoy University|Burdur Mehmet Akif Ersoy	3U
 Burdwan Blasters	3t
 Bure River|Bure	3r
@@ -491,7 +492,7 @@ Burgruine Eppenstein|Burg Eppenstein	3Bk
 Burg Eppstein	3Bk
 Bürgeralpe	3m
 Burgeranch	3M
-Burger BC 08	3Ot
+Burger BC 08	3Otǀ
 Burger Binnensee	3L
 Bürgerbuschbach	3r
 Burger Club	3M
@@ -638,8 +639,8 @@ Burg Großbüllesheim	3k
 Burg Großfurra	3Bk
 Burg Großlangheim	3k
 Burg Großvargula	3Bk
-Burg Grub	3Bk
 Bezirksgericht Gmunden|Burg Grub	3k
+Burg Grub	3Bk
 Burg Grumbach	3Bk
 Burg Grünburg	3Bk
 Burg Grüneck	3Bk
@@ -1940,6 +1941,7 @@ Burgstelle Tiefenbach	3k
 Burgstelle Wart	3k
 Burgstelle Wittgenstein	3k
 Burg Sternberg	3Bk
+Burgstern Noris	3ǀ
 Burgstetten	3ceĤ
 Burg Steyerberg	3k
 Burg Steyersberg|Burg und Schloss Steyersberg	3Bk
@@ -2212,8 +2214,8 @@ Burhi Gandak River|Burhi Gandak	2r
 Burhou|Brecqhou	2i
 Ponte Buriano|Buriano	3Bo
 Burianova rozhledna	3T
-Burias	2aceiŪŰ
 USS Burias|Burias	3N
+Burias	2aceiŪŰ
 Buriasco	3ceł
 Buribay	3ceŲ
 Rio Buricá|Buricá River|Buricá	3R
@@ -2267,11 +2269,11 @@ Bur Karang Putih	3m
 Burkardroth	3ceĤ
 Burkau	3ceĤ
 Burkburnett	3cnƇƲ
+USS Burke|Burke	3N
 Burke Island|Burke	3i
 Burke River|Burke	3r
 Mount Burke|Burke	3m
 Burke Mountain|Burke	3m
-USS Burke|Burke	3N
 Burke	3cnƇ
 Bürkelkopf	2m
 Bur Keltu	3m
@@ -2304,8 +2306,8 @@ Burlata	3ceī
 Burlats	3ceĮ
 Burlatskoye	3ceŲ
 Burle	3i
-Castelo Burleigh|Burleigh Castle|Burleigh	3Bk
 USS Burleigh|Burleigh	3N
+Castelo Burleigh|Burleigh Castle|Burleigh	3Bk
 Burleigh Falls|Burleigh	3C
 Burleigh Head National Park|Burleigh Head	3BP
 Bur Lengkdas	3m
@@ -2401,8 +2403,8 @@ Burney	3McnƇƓ
 Mount Burney|Burney	3m
 Bur Ngkloang	3m
 Burngreave	3ceİ
-Mount Burnham|Burnham	2m
 Monte Burnham|Mount Burnham|Burnham	3m
+Mount Burnham|Burnham	2m
 Burnham Football Club|Burnham F.C.|Burnham	3Otā
 Burnham	2cnŦƇƛƯ
 Burnham Center	3ABT
@@ -2664,8 +2666,8 @@ Burnsall Bridge|Burnsall	3o
 Burns Cottage	3Bu
 Burns Flat	3cnƇƭ
 Burns Harbor	3NcnƇƜ
-Burnside River|Burnside	3r
 Ponte de Burnside|Burnside's Bridge|Burnside|Burnside's	3Bo
+Burnside River|Burnside	3r
 Burnside Bridge|Burnside	3Bo
 Burnside Island|Burnside	3i
 Burnside A.F.C.|Burnside	3t
@@ -2777,14 +2779,17 @@ Bursa City Museum|Bursa City	3u
 Bursa Clock Tower	3BT
 Bursa Energy Museum|Bursa Energy	3Bu
 Bursa Karagöz Museum|Bursa Karagöz	3Bu
+Bursa Kültürspor	3ǁ
 Bur Salahnama	3m
-Bursa Merinosspor	3t
+Bursa Merinosspor	3tǁ
 Bursa Museum of Forestry	3Bu
 Bursa Museum of Migration History	3u
 Bursa Museum of Turkish and Islamic Art	3Bu
 Bursa Nilüfer FK	3t
 Bursa Orhangazi University|Bursa Orhangazi	3U
 Bursa Protestant Church|Bursa Protestant	3Bg
+Bursaspor Kulübü Derneği|Bursaspor	1ǁ
+Bursaspor A2	3ǁ
 Bursa Technical University|Bursa Technical	3U
 Bursa Uludağ University|Bursa Uludağ	3U
 Burscheid	3ceĤ

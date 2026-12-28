@@ -15,9 +15,9 @@ Watari	3acń
 Watari Museum of Contemporary Art	3Bu
 Parque Nacional Watarrka|Watarrka National Park|Watarrka	3BP
 Mount Watatic|Watatic	3m
+USS Watauga|Watauga	3N
 Watauga|Watauga River	3cnrƇƲ
 Watauga Lake|Watauga	3L
-USS Watauga|Watauga	3N
 Wat Bot	3acſ
 Wat Bot City F.C.|Wat Bot City	3t
 Watch museum|Watch	3Bu
@@ -27,10 +27,10 @@ Watchet Market House Museum|Watchet Market House	3u
 Watch Hill Castle|Watch Hill	3Bk
 Watch Hill	3m
 The Watchkeeper	3i
+USS Watchman|Watchman	3N
 Watchman Peak|Watchman	3m
 HMS Watchman|Watchman	3N
 The Watchman	3m
-USS Watchman|Watchman	3N
 Watchman house at Bubeneč Tunnel	3k
 Watchman Island / Te Kākāwhakaara	3i
 Watch Tower	3cmnƇƫ
@@ -75,8 +75,8 @@ Watercress Line	3u
 Waterdunen	3i
 Water Eaton	3ceİ
 Water Eaton House Bridge|Water Eaton House	3o
-Wateree River|Wateree	3r
 USS Wateree|Wateree	3N
+Wateree River|Wateree	3r
 Water Experience learning Museum|Water Experience learning	3u
 Waterfall at Bukva	3C
 Waterfall Azhek	3BC
@@ -122,8 +122,8 @@ Watergrasshill	3ceĽ
 HMAS Waterhen|Waterhen	3N
 Waterhen River|Waterhen	3r
 Waterhen Lake|Waterhen	3L
-Waterhouse F.C.|Waterhouse	3t
 Mount Waterhouse|Waterhouse	3m
+Waterhouse F.C.|Waterhouse	3t
 Waterhouse Island|Waterhouse	3i
 Wateringbury	3ceİ
 Waterkasteel Hof van Veltwijck	3k
@@ -132,8 +132,8 @@ Waterkasteel van Schoonbeek	3k
 Waterlemon Cay	3i
 Waterline	3ABT
 Waterliniemuseum	3u
-Ponte de Waterloo|Waterloo Bridge|Waterloo	2Bo
 Universidade de Waterloo|University of Waterloo|Waterloo	2U
+Ponte de Waterloo|Waterloo Bridge|Waterloo	2Bo
 HMS Waterloo|Waterloo	3N
 Waterloo Bridge|Waterloo	3Bo
 Lac Waterloo|Waterloo	3L
@@ -144,8 +144,8 @@ SC Waterloo Region|Waterloo Region	3t
 Waterloo Rovers F.C.|Waterloo Rovers	3Ot
 Waterlooville F.C.|Waterlooville	3Otā
 Waterlooville	3ceİ
-Mount Waterman|Waterman	3m
 USS Waterman|Waterman	3N
+Mount Waterman|Waterman	3m
 Waterman Mountain|Waterman	3m
 Waterman	3NcnƇƛ
 Watermelon Bar	3M
@@ -234,8 +234,8 @@ Wathlingen	3ceĤ
 Wath upon Dearne	3ceİ
 Watiro Island|Watiro	3i
 Mount Watkin / Hikaroroa|Watkin / Hikaroroa	3m
-Watkins Island|Watkins	3i
 Mount Watkins|Watkins	3m
+Watkins Island|Watkins	3i
 Watkins Glen	3cnƇƫ
 Watkin's Tower	3BT
 Watkinsville	3cnƇƗ
@@ -249,8 +249,8 @@ HMAS Wato|Wato	3N
 Wątok	3r
 Watom Island|Watom	3i
 Watonga	3cnƇƭ
-Watonwan River|Watonwan	3r
 USS Watonwan|Watonwan	3N
+Watonwan River|Watonwan	3r
 Watoto Church|Watoto	3g
 Wat Phleng	3acſ
 Wat Phnom Football Club|Wat Phnom FC|Wat Phnom	3t
@@ -260,13 +260,13 @@ Watrous	3cnĖ
 Watsa	3cf
 Watseka	3cnƇƛ
 Wat Sing	3acſ
+USS Watson|Watson	3N
+Mount Watson|Watson	3m
 Watson Island|Watson	3i
 Watson Museum|Watson	3Bu
 Watson Peak|Watson	3m
 Watson Falls|Watson	3BC
 Watson Lake|Watson	3LcnĖ
-Mount Watson|Watson	3m
-USS Watson|Watson	3N
 Watson	3cnƇƟ
 Watson 3 Oostende	3N
 Watson Farm	3u
@@ -293,8 +293,8 @@ Mount Watters|Watters	3m
 Watterson Park	3cnƇƞ
 Watthana	3ac
 Watthana Nakhon	3acſ
-Wattignies	3NceĮ
 French ship Wattignies|Wattignies	3N
+Wattignies	3NceĮ
 Wattisham	3ceİ
 Wattisham Strict Baptist Chapel	3g
 Wattkopf	3m

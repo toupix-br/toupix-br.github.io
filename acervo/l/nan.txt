@@ -3,8 +3,8 @@ Nana Barya River|Nana Barya	3r
 Nanacatlán	3cnŜ
 Nana Glen	3cċ
 Nanahuatípam	3cnŜ
-Nanaimo River|Nanaimo	3r
 HMCS Nanaimo|Nanaimo	3N
+Nanaimo River|Nanaimo	3r
 Nanaji Deshmukh Veterinary Science University|Nanaji Deshmukh Veterinary Science	3U
 Nanakita River|Nanakita	3r
 Nānākuli	3cnƇƘ
@@ -39,8 +39,8 @@ Nancalobasaan	3acŪ
 Nancamarinan	3acŪ
 Nancang	3acĞ
 Nancao Shan	3mv
-Nanchang University|Nanchang	3U
 Chinese destroyer Nanchang|Nanchang	3BNu
+Nanchang University|Nanchang	3U
 Nanchang ba yi qi yi ji nian guan	3Bu
 Nanchang Hangkong University|Nanchang Hangkong	3U
 Nanchang International Finance Center	3AT
@@ -57,12 +57,12 @@ Nançon	3r
 Nancowry Island|Nancowry	2i
 Nancray	3ceĮ
 Nancun	3acĞ
-FC Nancy|Nancy	2Ot
-Nancy Cathedral|Nancy	3Bg
 Mount Nancy|Nancy	3m
+HMS Nancy|Nancy	3N
+FC Nancy|Nancy	2Otǀ
+Nancy Cathedral|Nancy	3Bg
 Nancy River|Nancy	3r
 Nancy	3N
-HMS Nancy|Nancy	3N
 Nancy Rock	3m
 Nanda Bhanar	3m
 Parque Nacional de Nanda Devi|Nanda Devi National Park|Nanda Devi	2BP
@@ -177,9 +177,9 @@ Nanjido	3i
 Nanjie	2acĞ
 Nanjimen Yangtze River bridge|Nanjimen Yangtze River	3Bo
 Nanjin	3acĞ
+Chinese destroyer Nanjing|Nanjing	3BNu
 Universidade de Nanquim|Nanjing University|Nanquim|Nanjing	1U
 Nanjing Museum|Nanjing	2Bu
-Chinese destroyer Nanjing|Nanjing	3BNu
 Universidade Agrícola de Nanquim|Nanjing Agricultural University|Agrícola de Nanquim|Nanjing Agricultural	3U
 Nanjing Audit University|Nanjing Audit	3U
 Nanjing Baguazhou Yangtze River Bridge|Nanjing Baguazhou Yangtze River	3Bo
@@ -283,18 +283,18 @@ Nansan	3acĞ
 Nansan Dao	3i
 Nansatsu Railway Museum|Nansatsu Railway	3u
 Nansei Maru	3N
-Nansemond River|Nansemond	3r
 USS Nansemond|Nansemond	3N
+Nansemond River|Nansemond	3r
 Ilha de Nansen|Nansen Island|Nansen	2i
-Nansen Island|Nansen	3i
 Mount Nansen|Nansen	3m
 Lago Nansen|Nansen	3L
+Nansen Island|Nansen	3i
 Nanset Church|Nanset	3Bg
 Nansha Bridge|Nansha	3Bo
 Nansha	3acĞ
+USS Nanshan|Nanshan	3N
 Nanshan Island|Nanshan	3i
 Nanshan Museum|Nanshan	3Bu
-USS Nanshan|Nanshan	3N
 Nanshi River|Nanshi	3r
 Chinese cruiser Nan Shui|Nan Shui	3N
 Nanshui Reservoir	3L
@@ -303,8 +303,8 @@ Nansio	3cf
 Nans-les-Pins	3ceĮ
 Nanssorya	3r
 Nanstein Castle|Nanstein	3Bk
-Nantahala River|Nantahala	3r
 USS Nantahala|Nantahala	3N
+Nantahala River|Nantahala	3r
 Monte Nantai|Mount Nantai|Nantai	2mv
 Nantai Island|Nantai	3i
 Nantai	3acĞ
@@ -315,12 +315,13 @@ Nantclwyd y Dre	3Bu
 Nantcribba Castle|Nantcribba	3Bk
 Nant d'Avril	3r
 Nanterre Cathedral|Nanterre	3Bg
-Football Club de Nantes|FC Nantes|Nantes	1Ot
-Catedral de Nantes|Nantes Cathedral|Nantes	2Bg
-Universidade de Nantes|Nantes University|Nantes	2U
+Football Club de Nantes|FC Nantes|Nantes	1Otǀ
 Ilha de Nantes|île de Nantes|Nantes	3i
+Universidade de Nantes|Nantes University|Nantes	2U
+Catedral de Nantes|Nantes Cathedral|Nantes	2Bg
 FC Nantes|Nantes	3t
 Museu de Belas Artes de Nantes|Nantes Museum of Arts|Belas Artes de Nantes	2Bu
+Nantes Saint-Herblain Football Féminin	3ǀ
 Nanteuil	3ceĮ
 Nanteuil-en-Vallée	3ceĮ
 Nanteuil-le-Haudouin	3ceĮ
@@ -331,15 +332,15 @@ Nanthi Lagoon	3L
 Nanti	3N
 Nantian Dao	3i
 Nantiat	3ceĮ
-Rio Nanticoke|Nanticoke River|Nanticoke	3r
 USS Nanticoke|Nanticoke	3N
+Rio Nanticoke|Nanticoke River|Nanticoke	3r
 Nanticoke	3cnƇƯ
 Nantlle Vale F.C.|Nantlle Vale	3Ot
 Nanto	3acń
 Nanto Fukumitsu Art Museum|Nanto Fukumitsu Art	3u
 Nanton	3cnĖ
-Nantong museum|Nantong	3Bu
 Chinese frigate Nantong|Nantong	3N
+Nantong museum|Nantong	3Bu
 Nantong University|Nantong	3U
 Nantong	2a
 Nantong Haimen Codion F.C.|Nantong Haimen Codion	3t
@@ -351,10 +352,10 @@ Nantou Ancient City Museum|Nantou Ancient City	3Bu
 Nantporth	3E
 lac de Nantua|Nantua	3L
 Nantua	3ceĮ
-Nantucket	1cnƇƠ
 USS Nantucket|Nantucket	3N
 SS Nantucket|Nantucket	3N
 MV Nantucket|Nantucket	3N
+Nantucket	1cnƇƠ
 Nantucket Whaling Museum|Nantucket Whaling	3Bu
 Nantwich Museum|Nantwich	3Bu
 Nantwich Castle|Nantwich	3k

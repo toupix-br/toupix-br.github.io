@@ -42,8 +42,8 @@ Okanagan University College	3U
 USS O'Kane|O'Kane	3N
 Okanj	3L
 Okano	3r
-Rio Okanogan|Okanogan River|Okanogan	2r
 USS Okanogan|Okanogan	3N
+Rio Okanogan|Okanogan River|Okanogan	2r
 Okanogan	3cnƇƵ
 Okanoyama Museum of Art Nishiwaki	3u
 Okány	3ceĻ
@@ -173,10 +173,10 @@ Japanese destroyer Okikaze|Okikaze	3N
 Oki Kyōdo-kan Museum|Oki Kyōdo-kan	3u
 Okinajima	3i
 Japanese destroyer Okinami|Okinami	3N
-Okinawa	1ań
-USS Okinawa|Okinawa	3N
-Okinawa University|Okinawa	3U
 Japanese escort ship Okinawa|Okinawa	3N
+USS Okinawa|Okinawa	3N
+Okinawa	1ań
+Okinawa University|Okinawa	3U
 Okinawa Christian University|Okinawa Christian	3U
 Okinawa International University|Okinawa International	3U
 Okinawa Japan Temple|Okinawa Japan	3g

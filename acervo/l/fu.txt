@@ -232,10 +232,10 @@ Fujairah Museum|Fujairah	3Bu
 Fujairah Fort	3Bk
 Fujairah SC|Al-Fujairah FC|Al-Fujairah	2t
 Universidade Católica Fu Jen|Fu Jen Catholic University|Católica Fu Jen|Fu Jen Catholic	2U
-Rio Fuji|Fuji River|Fuji	2r
 Fuji|Japanese battleship Fuji	2NaĞ
-Fuji University|Fuji	3U
 Japanese destroyer Fuji|Fuji	3N
+Rio Fuji|Fuji River|Fuji	2r
+Fuji University|Fuji	3U
 Fujian|Chinese aircraft carrier Fujian	2N
 Fujian Museum|Fujian	3Bu
 Fujian Agriculture and Forestry University|Fujian Agriculture and Forestry	3U
@@ -281,8 +281,8 @@ Fujita Health University College	3U
 Fuji Takehana Machiya Gallery	3u
 Fuji Tokoha University|Fuji Tokoha	3U
 Fuji University FC|Fuji University	3t
-Fujiwara Palace|Fujiwara	3Bk
 Mount Fujiwara|Fujiwara	3m
+Fujiwara Palace|Fujiwara	3Bk
 Fuji Women's University|Fuji Women's	3U
 Fuji Xerox R&D Square	3AT
 Fuji Xerox Towers	3ABT
@@ -373,8 +373,8 @@ Fukuroi SC	3t
 Fukuromachi Elementary School Peace Museum|Fukuromachi Elementary School Peace	3Bu
 Fukuroya Museum|Fukuroya	3u
 Fukusaru Bridge|Fukusaru	3o
-Fukushima University|Fukushima	3U
 Mount Fukushima|Fukushima	3m
+Fukushima University|Fukushima	3U
 Fukushima Peak|Fukushima	3m
 Fukushima Museum|Fukushima	3Bu
 Fukushima Castle|Fukushima	2Bk
@@ -414,8 +414,8 @@ Ful Berg	3m
 Fulbourn	3ceİ
 Fulbright Tower	3ABT
 Fulcrum	3m
-Fulda	1cenrĤƇƣ
 Catedral de Fulda|Fulda Cathedral|Fulda	2Bg
+Fulda	1cenrĤƇƣ
 Fulda City Palace|Fulda City	3Bku
 Fulda Depot Museum|Fulda Depot	3u
 Fuldamobil	3M
@@ -485,8 +485,8 @@ Full Tilt Ice Cream	3M
 Fulltofta Church|Fulltofta	3Bg
 Lago de Fully|Lac de Fully|Fully	3L
 Fully	3ceĚ
-Fulmar Island|Fulmar	3i
 USS Fulmar|Fulmar	3N
+Fulmar Island|Fulmar	3i
 Fulmar Crags	3m
 Fulmer Falls|Fulmer	3BC
 Fulminant	3N
@@ -502,10 +502,10 @@ Fülsenbecke	3r
 Fulshear	3cnƇƲ
 Fulštejn Castle|Fulštejn	3k
 SS Fultala|Fultala	3N
-Mount Fulton|Fulton	3m
 USS Fulton|Fulton	2N
-Fulton	1NcnƇƛƞơƤƥƫƲ
+Mount Fulton|Fulton	3m
 SS Fulton|Fulton	3N
+Fulton	1NcnƇƛƞơƤƥƫƲ
 Fultondale	3cnƇƐ
 Fulton Road Bridge|Fulton Road	3o
 Fultons Foods	3M
@@ -519,8 +519,8 @@ Fulwood A.F.C.|Fulwood	3Ot
 Fulwood F.C.|Fulwood	3Ot
 Fulwood Amateurs A.F.C.|Fulwood Amateurs	3t
 Fulya Hakkı Yeten Facility	3E
-Fumaça River	3R
 Rio Fumaça|Fumaça River	3R
+Fumaça River	3R
 Cachoeira da Fumacinha|Fumacinha	3C
 Fumadores	3M
 Mount Fumaiolo|Fumaiolo	2m
@@ -718,8 +718,8 @@ Furgler	3m
 Furi	3mv
 Furiani	3ceĮ
 Furia Roja F.C.|Furia Roja	3t
-Furieuse	3r
 HMS Furieuse|Furieuse	3N
+Furieuse	3r
 Furieux	3N
 Furillen	3i
 HMS Furious|Furious	2N
@@ -740,10 +740,10 @@ Furnace Green	3ceİ
 Furnace Run Aqueduct	3o
 Parque Nacional da Furna Feia|Furna Feia National Park|Furna Feia	3BP
 Furnari	3ceł
-Lago de Furnas|Furnas Reservoir|Furnas	3L
-Lagoa das Furnas|Furnas Lake|Furnas	3L
-Praia das Furnas|Furnas	3p
 Ilha das Furnas|Furnas	3I
+Praia das Furnas|Furnas	3p
+Lagoa das Furnas|Furnas Lake|Furnas	3L
+Lago de Furnas|Furnas Reservoir|Furnas	3L
 Furnas	3ceŭ
 Furnas Mill Bridge|Furnas Mill	3o
 Furnes Church|Furnes	3Bg
@@ -842,8 +842,8 @@ Furusutobaru Castle|Furusutobaru	3Bk
 Furuta Akira Memorial Museum|Furuta Akira Memorial	3u
 Furutaka|Japanese cruiser Furutaka	2N
 Furuwatari Castle|Furuwatari	3Bk
-HMS Fury|Fury	2N
 Mount Fury|Fury	3m
+HMS Fury|Fury	2N
 Furzey Island|Furzey	3i
 Fusa Church|Fusa	3Bg
 Fusa	3N
@@ -851,7 +851,7 @@ Fusagasugá	3cs
 Fusain	3r
 Fusaro Lake|Fusaro	3L
 Fuscaldo	3ceł
-FUSC Bois-Guillaume	3Ot
+FUSC Bois-Guillaume	3Otǀ
 Fuscher Ache	3r
 Fuscher-Kar-Kopf	3m
 Fuschl am See	3ceĊ
@@ -874,8 +874,8 @@ Fushë-Lurë	3ceĆ
 Fushë-Muhurr	3ceĆ
 Fushi	3acĞ
 Fushiko River|Fushiko	3r
-Fushimi-Momoyama|Fushimi Castle|Fushimi	2Bk
 Mount Fushimi|Fushimi	3m
+Fushimi-Momoyama|Fushimi Castle|Fushimi	2Bk
 Fushimi Lake|Fushimi	3L
 Fushimi Life Plaza	3AT
 Fushimi-yagura	3T
@@ -885,9 +885,9 @@ Fushun Lei Feng Memorial Hall	3u
 Fushun War Criminals Management Centre	3Bu
 Fusi Mountain|Fusi	3m
 Fusignano	3ceł
+The Fusilier Museum|The Fusilier	3u
 Fusilier Mountain|Fusilier	3m
 Fusilier Peak|Fusilier	3m
-The Fusilier Museum|The Fusilier	3u
 Fusilier Museum London	3u
 Fusillade Mountain|Fusillade	3m
 Fusine	3ceł
@@ -898,26 +898,26 @@ Fuss Peak|Fuss	2mv
 Fussa	3acń
 Fußach	3ceĊ
 Fußballarena Memmingen	3E
-Fußball-Club 2004 Ingolstadt|FC Ingolstadt 04|Ingolstadt 04	1O
+Fußball-Club 2004 Ingolstadt|FC Ingolstadt 04|Ingolstadt 04	1Oǀ
 Fußball-Club Bayern München II|FC Bayern Munich II|Bayern Munich II	2t
-Fußballclub Carl Zeiss Jena|FC Carl Zeiss Jena|Carl Zeiss Jena	2O
-Fußball-Club Eintracht Schwerin e.V.|FC Mecklenburg Schwerin|Mecklenburg Schwerin	3Ot
-Fußball-Club Energie Cottbus|FC Energie Cottbus|Energie Cottbus	1O
-Fußball-Club Gelsenkirchen-Schalke 04|Schalke 04	1Ot
-Fußball-Club Gütersloh 2000 e.V.|FC Gütersloh 2000|Gütersloh 2000	3Ot
-Fußballclub Hansa Rostock|F.C. Hansa Rostock	1O
-Fußballclub Pommern Greifswald e. V.|FC Pommern Greifswald|Pommern Greifswald	3Ot
-Fussball Club Porto Alegre	3bt
-Fußball-Club Rot-Weiß Erfurt|FC Rot-Weiß Erfurt|Rot-Weiß Erfurt	2O
-Fußball-Club Sachsen Leipzig 1990|FC Sachsen Leipzig|Sachsen Leipzig	2Ot
+Fußballclub Carl Zeiss Jena|FC Carl Zeiss Jena|Carl Zeiss Jena	2Oǀ
+Fußball-Club Eintracht Schwerin e.V.|FC Mecklenburg Schwerin|Mecklenburg Schwerin	3Otǀ
+Fußball-Club Energie Cottbus|FC Energie Cottbus|Energie Cottbus	1Oǀ
+Fußball-Club Gelsenkirchen-Schalke 04|Schalke 04	1Otǀ
+Fußball-Club Gütersloh 2000 e.V.|FC Gütersloh 2000|Gütersloh 2000	3Otǀ
+Fußballclub Hansa Rostock|F.C. Hansa Rostock	1Oǀ
+Fußballclub Pommern Greifswald e. V.|FC Pommern Greifswald|Pommern Greifswald	3Otǀ
+Fussball Club Porto Alegre	3btǃ
+Fußball-Club Rot-Weiß Erfurt|FC Rot-Weiß Erfurt|Rot-Weiß Erfurt	2Oǀ
+Fußball-Club Sachsen Leipzig 1990|FC Sachsen Leipzig|Sachsen Leipzig	2Otǀ
 Fussballclub Schaan|FC Schaan|Schaan	2Ot
-Fußball-Club Stahl 1998 Brandenburg e. V.|FC Stahl Brandenburg|Stahl Brandenburg	2Ot
+Fußball-Club Stahl 1998 Brandenburg e. V.|FC Stahl Brandenburg|Stahl Brandenburg	2Otǀ
 Fußball Club Vaduz|FC Vaduz|Vaduz	1O
 Fußballclub Wacker Innsbruck|FC Wacker Innsbruck|Wacker Innsbruck	2O
 Fußballklub Austria Wien|FK Austria Wien|Austria Wien	1O
-Fussball Mannschaft Frisch Auf	3bt
-Fußballsportverein Frankfurt 1899|FSV Frankfurt	2O
-Fußball Verein Germania von 1899 Bremen|SC Germania 1899 Bremen|Germania 1899 Bremen	3Ot
+Fussball Mannschaft Frisch Auf	3btǃ
+Fußballsportverein Frankfurt 1899|FSV Frankfurt	2Oǀ
+Fußball Verein Germania von 1899 Bremen|SC Germania 1899 Bremen|Germania 1899 Bremen	3Otǀ
 Fussels Corner	3cnƇƖ
 Füssen museum|Füssen	3u
 Füssen	3NceĤ
@@ -1019,63 +1019,80 @@ Futbolny klub Armawir|FC Torpedo Armavir|Torpedo Armavir	3Ot
 Fútbol Playa Badajoz CD	3ă
 Fútbol regadera Club Ciudad de La Habana|Ciudad de La Habana	3t
 Futebol Club Aliança Nacional	3t
-Castelo Futebol Clube|Futebol Clube	3bt
 Cachoeira Futebol Clube|Futebol Clube	3bt
-Futebol Clube Barreirense|F.C. Barreirense	2Ot
-Futebol Clube Cascavel	3bt
-Futebol Clube Castrense|FC Castrense|Castrense	3Ot
-Futebol Clube Cesarense|FC Cesarense|Cesarense	3Ot
-Futebol Clube da Lixa|F.C. Lixa	3Ot
-Futebol Clube da Madalena	3Ot
-Futebol Clube da Maia|F.C. Maia	3Ot
-Futebol Clube da Pampilhosa|F.C. Pampilhosa	3Ot
-Futebol Clube de Alpendorada|FC Alpendorada|Alpendorada	3Ot
-Futebol Clube de Alverca|F.C. Alverca	2Ot
-Futebol Clube de Amares|FC Amares|Amares	3Ot
-Futebol Clube de Arouca|F.C. Arouca	2Ot
+Castelo Futebol Clube|Futebol Clube	3bt
+Futebol Clube Atlético Cearense|FC Atlético Cearense	3ǂ
+Futebol Clube Barreirense|F.C. Barreirense	2Otǁ
+Futebol Clube Cascavel	3btǃ
+Futebol Clube Castrense|FC Castrense|Castrense	3Otǁ
+Futebol Clube Cesarense|FC Cesarense|Cesarense	3Otǁ
+Futebol Clube Cristelo|Futebol Cluve Cristelo	3ǁ
+Futebol Clube da Foz	3ǁ
+Futebol Clube da Lixa|F.C. Lixa	3Otǁ
+Futebol Clube da Madalena	3Otǁ
+Futebol Clube da Maia|F.C. Maia	3Otǁ
+Futebol Clube da Pampilhosa|F.C. Pampilhosa	3Otǁ
+Futebol Clube de Alpendorada|FC Alpendorada|Alpendorada	3Otǁ
+Futebol Clube de Alverca|F.C. Alverca	2Otǁ
+Futebol Clube de Amares|FC Amares|Amares	3Otǁ
+Futebol Clube de Arouca|F.C. Arouca	2Otǁ
+Futebol Clube de Avintes	3ǁ
 Futebol Clube de Cabinda|F.C. Cabinda	3t
+Futebol Clube de Crestuma	3ǁ
 Futebol Clube de Derby|FC Derby|Derby	3t
-Futebol Clube de Felgueiras|F.C. Felgueiras	3Ot
-Futebol Clube de Felgueiras 1932|F.C. Felgueiras 1932	3Ot
-Futebol Clube de Ferreiras|F.C. Ferreiras	3Ot
-Futebol Clube de Infesta|FC Infesta|Infesta	3Ot
-Futebol Clube de Marinhas|FC Marinhas|Marinhas	3Ot
-Futebol Clube de Oliveira do Hospital|F.C. Oliveira do Hospital	3Ot
-Futebol Clube de Pedras Rubras|F.C. Pedras Rubras	3Ot
-Futebol Clube de Perafita|F.C. Perafita	3Ot
-Futebol Clube de Serpa|F.C. Serpa	3Ot
-Futebol Clube de Vinhais	3Ot
-Futebol Clube de Vizela|F.C. Vizela	2O
+Futebol Clube de Felgueiras|F.C. Felgueiras	3Otǁ
+Futebol Clube de Felgueiras 1932|F.C. Felgueiras 1932	3Otǁ
+Futebol Clube de Ferreiras|F.C. Ferreiras	3Otǁ
+Futebol Clube de Infesta|FC Infesta|Infesta	3Otǁ
+Futebol Clube de Marinhas|FC Marinhas|Marinhas	3Otǁ
+Futebol Clube de Oliveira do Hospital|F.C. Oliveira do Hospital	3Otǁ
+Futebol Clube de Pedras Rubras|F.C. Pedras Rubras	3Otǁ
+Futebol Clube de Perafita|F.C. Perafita	3Otǁ
+Futebol Clube de São Marcos	3ǁ
+Futebol Clube de Serpa|F.C. Serpa	3Otǁ
+Futebol Clube de Vermoim	3ǁ
+Futebol Clube de Vilarinho	3ǁ
+Futebol Clube de Vinhais	3Otǁ
+Futebol Clube de Vizela|F.C. Vizela	2Oǁ
+Futebol Clube do Bom Sucesso	3ǁ
 Futebol Clube do Chibuto|FC Chibuto|Chibuto	3t
-Futebol Clube do Crato	3Ot
-Futebol Clube do Marco|F.C. Marco	3Ot
+Futebol Clube do Crato	3Otǁ
+Futebol Clube do Marco|F.C. Marco	3Otǁ
 Futebol Clube do Moxico	3t
-Futebol Clube do Porto|FC Porto|Porto	1Obt
-Futebol Clube do Porto B|FC Porto B|Porto B	3Ot
+Futebol Clube do Porto|FC Porto|Porto	1Obtǁǃ
+Futebol Clube do Porto B|FC Porto B|Porto B	3Otǁ
 Futebol Clube do Porto Real|FC Porto Real|Porto Real	3t
 Futebol Clube do Porto Taibesse|F.C. Porto Taibesi	3t
-Futebol Clube Famalicão|FC Famalicão|Famalicão	2Ot
+Futebol Clube dos Flamengos	3ǁ
+Futebol Clube Estrela de Unhais da Serra	3ǁ
+Futebol Clube Famalicão|FC Famalicão|Famalicão	2Otǁ
 Futebol Clube Lusitanos|FC Lusitanos|Lusitanos	2O
-Futebol Clube Maia Lidador|Maia Lidador	3Ot
+Futebol Clube Macieirense	3ǁ
+Futebol Clube Maia Lidador|Maia Lidador	3Otǁ
+Futebol Clube Monfortense	3ǁ
 Futebol Clube Onze Bravos do Maquis|F.C. Onze Bravos	3t
 Grupo Desportivo Os Artilheiros|Futebol Clube Os Artilheiros	3t
-Futebol Clube Paços de Ferreira|F.C. Paços de Ferreira	1O
-Associação Atlética Portuguesa|Futebol Clube Pantanal	2bt
-Futebol Clube Penafiel|F.C. Penafiel	2O
+Futebol Clube Paços de Ferreira|F.C. Paços de Ferreira	1Oǁ
+Associação Atlética Portuguesa|Futebol Clube Pantanal	2btǃ
+Futebol Clube Pedroso	3ǁ
+Futebol Clube Penafiel|F.C. Penafiel	2Oǁ
 Futebol Clube Praia Branca	3t
 Futebol Clube Primeira Camisa	3bt
 Futebol Clube Rio Pardo	3bt
-Futebol Clube Santa Cruz	3bt
-Futebol Clube Tirsense|F.C. Tirsense	3Ot
-Futebol Clube Verê	3bt
-Clube Futebol com Vida SAF|Futebol com Vida	3bt
+Futebol Clube Santa Cruz	3btǃ
+Futebol Clube São Romão	3ǁ
+Futebol Clube Tadim	3ǁ
+Futebol Clube Tirsense|F.C. Tirsense	3Otǁ
+Futebol Clube Unidos Pinheirense	3ǁ
+Futebol Clube Verê	3btǃ
+Clube Futebol com Vida SAF|Futebol com Vida	3btǃ
 Estádio de Futebol da Cidade de Suita|Suita Stadium|Futebol da Cidade de Suita|Suita	2E
 Futebol de Praia do Sporting Clube de Braga|S.C. Braga	3t
 Futebol de Praia do Sporting Clube de Portugal|Sporting CP	3t
 Museu de Futebol do Barcelona|FC Barcelona Museum|Futebol do Barcelona|FC Barcelona	2Bu
 Futebol feminino do Club Sport Marítimo|C.S. Marítimo	3t
-Futebol feminino do Futebol Clube de Famalicão|F.C. Famalicão	3Ot
-Futebol Feminino do Futebol Clube do Porto|FC Porto	3Ot
+Futebol feminino do Futebol Clube de Famalicão|F.C. Famalicão	3Otǁ
+Futebol Feminino do Futebol Clube do Porto|FC Porto	3Otǁ
 Futebol Feminino do Rio Ave Futebol Clube|Rio Ave F.C.|Ave F.C.|Rio Ave	3t
 Futebol Feminino do Sporting Clube de Braga|S.C. Braga	3t
 Futebol Feminino do Sport Lisboa e Benfica|S.L. Benfica	2t
@@ -1085,7 +1102,7 @@ Futera United F.C.|Futera United	3t
 Futian Bridge|Futian	3o
 Futian Art Museum|Futian Art	3u
 Futlu-su	3r
-Futsal do Sport Lisboa e Benfica|S.L. Benfica	3Ot
+Futsal do Sport Lisboa e Benfica|S.L. Benfica	3Otǁ
 Futsal Hasselt	3Ot
 Futtsu	3acń
 Capela de Futuna|Futuna Chapel	3Bg
@@ -1132,8 +1149,8 @@ Füzesabony	3ceĻ
 Füzesgyarmat	3ceĻ
 Fuzeta	3ceŭ
 Fűzfői AK	3Ot
-Fuzhou University|Fuzhou	3U
 Chinese destroyer Fuzhou|Fuzhou	3N
+Fuzhou University|Fuzhou	3U
 Fuzhou Museum|Fuzhou	3u
 Fuzhou-Xiamen Railway Min River Bridge|Fuzhou-Xiamen Railway Min River	3o
 Fuzhuang	3acĞ

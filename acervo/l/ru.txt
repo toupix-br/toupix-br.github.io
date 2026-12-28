@@ -108,10 +108,10 @@ Rubro Social Esporte Clube	3bt
 Rubskoe	3L
 Rubtsov Bridge|Rubtsov	3o
 Rubtsovsk	3e
+HMS Ruby|Ruby	2N
 Ruby Mountain|Ruby	3m
 Ruby River|Ruby	3r
 Ruby Peak|Ruby	3m
-HMS Ruby|Ruby	2N
 Ruby Island|Ruby	3i
 Ruby	3N
 Ruby and Arthur Reed	3N
@@ -739,7 +739,7 @@ Rumblar Reservoir	3L
 Rumble	3i
 Rumble III Seamount	3mv
 Rumbler Rock	3i
-Rumblers FC|Rumblers	3t
+Rumblers FC|Rumblers	3tǁ
 Rumboci	3ceč
 Rumburk	3ceģ
 Rum Cay	2i
@@ -814,9 +814,9 @@ Rumyantsev mansion	3Bu
 Rumyantsevo	3ceŲ
 Palácio de Rumyantsev-Paskevich|Gomel Palace|Rumyantsev-Paskevich|Gomel	3Bk
 Run|Rhun Island|Rhun	2i
+SS Runa|Runa	3N
 Ruņa River|Ruņa	3r
 Runa	3r
-SS Runa|Runa	3N
 Runas	3r
 Runavík Stadium|Runavík	3E
 Runaway Island|Runaway	3i
@@ -1041,8 +1041,8 @@ Ruserahu	3i
 Ruseski Buttress	3m
 Ruset Peak|Ruset	3m
 Ruşeţu	3ceŰ
-Rusha	3r
 Mount Rusha|Rusha	3m
+Rusha	3r
 Rushall	3ceİ
 Rushall Olympic F.C.|Rushall Olympic	3Otā
 Rushamia Bridge|Rushamia	3Bo
@@ -1054,8 +1054,8 @@ Rushden & Diamonds Football Club|Rushden & Diamonds F.C.|Rushden & Diamonds	2t
 Rushden & Higham United F.C.|Rushden & Higham United	3Ot
 Rushden Town F.C.|Rushden Town	3Ot
 Rusheen Island|Rusheen	3i
-HMS Rushen Castle|HMS Rushen|Rushen Castle	3N
 SS Rushen Castle|SS Rushen|Rushen Castle	3N
+HMS Rushen Castle|HMS Rushen|Rushen Castle	3N
 Rushen United F.C.|Rushen United	3Ot
 Rushey Lock	3Bo
 Rushford	3cnƇƣ
@@ -1063,8 +1063,8 @@ Rushforth Lake|Rushforth	3L
 Rushikulya River|Rushikulya	3r
 Mount Rushin|Rushin	3m
 Rushir	3r
-Rush Lake	3L
 Lago Rush|Rush Lake	3L
+Rush Lake	3L
 Rushmere	3cnƇƴ
 USS Rushmore|Rushmore	3N
 Rushmotylkike	3r
@@ -1136,10 +1136,10 @@ Russein Bridge|Russein	3o
 Russeks	3M
 Praia do Russel|Russel	3p
 Ilha Russell|Russell Island|Russell	2i
-USS Russell|Russell	3N
-HMS Russell|Russell	2N
-Russell Falls|Russell	3BC
 Mount Russell|Russell	2m
+HMS Russell|Russell	2N
+USS Russell|Russell	3N
+Russell Falls|Russell	3BC
 Russell Island|Russell	3i
 Russell Peak|Russell	3m
 Russell River|Russell	3r
@@ -1166,11 +1166,11 @@ SS Russia|Russia	3N
 Russia Is My History	3Bu
 Seleção Russa de Futebol|Russia men's national football team	1t
 Museu Russo|Russian Museum|Russo|Russian	1Bu
+SS Russian|Russian	3N
 Russian River|Russian	2r
 Russian Church|Russian	2Bg
 Russian Peak|Russian	3m
 Russian Museum|Russian	3Bu
-SS Russian|Russian	3N
 Parque Nacional do Árctico Russo|Russian Arctic National Park|Árctico Russo|Russian Arctic	2BP
 Russian-Armenian University|Russian-Armenian	3U
 Encouraçado Borodino|Russian battleship Borodino	3N
@@ -1373,8 +1373,8 @@ Russlirundhøe	3m
 Russvatnet	3L
 Rußweiher	3L
 Rust	3ceĊĤ
-Rusta	3M
 Monte Rusta|Rusta	3m
+Rusta	3M
 Rustam	3acū
 Rustāq	3ac
 Rustaq Fort	3Bk
@@ -1461,8 +1461,8 @@ Rutka	2r
 Rutki	3ceŬ
 Rutki-Kossaki	3ceŬ
 Rutkowski Palace in Bogatyńskie	3k
-Rutland Island|Rutland	2i
 USS Rutland|Rutland	3N
+Rutland Island|Rutland	2i
 Rutland	2cnƇƠƶ
 Rutland County Museum|Rutland County	3Bu
 Rutland Island, County Donegal	3i

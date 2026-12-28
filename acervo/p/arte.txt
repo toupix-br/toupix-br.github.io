@@ -1,4 +1,5 @@
-Arteaga	3CEF
+Arteaga	3CEFǦȂ
+Arteche	3Ȃ
 Art Edgson	3E
 Art Edwards	3m
 Artefact	3m
@@ -6,9 +7,13 @@ Artefuckt	36m
 Artegg-yumi	3dmp
 Artegin Salamzada	3c
 Arte Johnson	3a
+Artel	3ǿ
 Artel Great	3a
+Artell	3ȁ
 Art Ellefson	3mĀ
 Art Ellison	3a
+Artelt	3ǿ
+Artem	3Ȅ
 Artem Ageev	3EU
 Artem Akhnazarov	3W
 Artem Akhrameyev	3EF
@@ -17,10 +22,11 @@ Artem Anatolievich Pankratov	3cy
 Artem Anisimov	3E
 Artem Ansheles	3a
 Artem Antipov	3EK
+Artemão|Artemon	3ǻ
 Artem Artemyev|Artyom Artemyev	3E
 Artemas	3mķ
-Artemas de Listra|Artemas of Lystra	3Wė
-Artemas de Pozzuoli	3ė
+Artemas de Listra|Artemas of Lystra	3Wėǻ
+Artemas de Pozzuoli	3ėǻ
 Artemas Martin	3ct
 Artemas Ward	3W
 Artem Ayvayan	3Ĕ
@@ -37,7 +43,7 @@ Artem Bemba	3m
 Artem Benedyuk	3EF
 Artem Beroyan	3a
 Artem Bessalov	3EF
-Artem Besyedin	2EF
+Artem Besyedin	2EFǮ
 Artem Bilyi	3EF
 Artem Bloshenko	3E
 Artem Bobukh	3EF
@@ -55,7 +61,7 @@ Artem Tschapaj|Artem Chapeye	3W
 Artem Chebotarev	3EU
 Artem Chekh	3Wě
 Artem Chelyadin	3EF
-Artem Cheredinov	3EF
+Artem Cheredinov	3EFǬ
 Artem Chernobay	3EX
 Artem Chernousov	3E
 Artem Chernov	3E
@@ -79,7 +85,7 @@ Artem Derevyago	3EF
 Artem Dmytriev	3EF
 Artem Dmytruk	3E
 Artem Dolgopyat	2EG
-Artem Dovbyk	2EF
+Artem Dovbyk	2EFǮ
 Artem Drabkin	3W
 Artem Dragunov	3m
 Artem Dubovskoy	3EN
@@ -87,7 +93,9 @@ Artem Dubrivnyy	3ET
 Artem Dudik	3EF
 Artem Dyatlov	3Eī
 Artem Dylevskiy	3EF
+Artem Dzyuba	2Ǯ
 Artem E. Naydenov	3cy
+Artemenko	3Ȅ
 Artemenko Gennadiy	3c
 Artem Ermakov|Artyom Yermakov	3EV
 Artem Fareniuk	3EF
@@ -118,7 +126,7 @@ Artem Gusev	3E
 Artem Gusol	3EF
 Artem Habelok	3EF
 Artem Harbar	3E
-Artem Harutyunyan	3EUW
+Artem Harutyunyan	3EUWǵ
 Artem Havryliuk	3EF
 Artem Honcharenko	3EN
 Artem Hordiyenko	3EF
@@ -128,16 +136,20 @@ Artem Hryhorian	3d
 Artem Hryshyn	3EF
 Artemi Aleksandrov	3E
 Artemi Ayvazyan	3hm
-Artemidoro|Artemidorus	2Wf
+Artemide	3Ȋ
+Artemidoro|Artemidorus	2Wfǻ
+Artemidoro de Éfeso|Artemidorus of Ephesus	2ǻ
+Artemidoros	3ǻ
 Artemidorus	2WpĔ
 Artemidorus Capito	3Ĕ
 Artemidorus of Ascalon	3ě
-Artemidorus of Cnidus	3W
+Artemidorus of Cnidus	3Wǻ
 Artemidorus of Miletus	3E
 Artemidorus of Tarsus	3W
 Artemidorus of Thyatira	3E
-Artemidorus of Tralleis	3E
+Artemidorus of Tralleis	3Eǻ
 Artemidorus of Tyre	3s
+Artemiev|Artemyev	3Ȅ
 Artemi Gavezou	3E
 Artemi Gunko	3EF
 Artemii Prysiazhniuk	3p
@@ -156,10 +168,12 @@ Artem Iljin|Artyom Ilyin	3EX
 Artemi Maleyev	3EF
 Artemi-Maria Gioti	3m
 Artemi Nizameyev	3E
+Artemio	3Ȋ
 Artemio Alisio	3s
 Artemio Baigorri	3ě
 Artemio Canseco	3d
 Artemio Cuenca Payá	3Ec
+Artémio de Antioquia|Artemius	3ǻ
 Artemio de Valle-Arizpe	3Wě
 Artemio Giovagnoni	3Ws
 Artemio González García	3W
@@ -169,7 +183,7 @@ Artemio Mortera	3W
 Artemio Motta	3m
 Artemio Murakami	3Eĭ
 Artemio Ocaña	3s
-Artemio Olvera	3EF
+Artemio Olvera	3EFǫǬ
 Artêmio Paludo	3ĳ
 Artemio Precioso	3W
 Artemio Precioso Ugarte	3ě
@@ -189,7 +203,7 @@ Artemi Panarin	3E
 Ártemis	1EmĀ
 Artémis Afonso	3EK
 Artem Isakov	3EK
-Artemisa Semedo	3Waě
+Artemisa Semedo	3Waěǵ
 Artemisa Téllez	3W
 Artemis Chalkidou	3a
 Artemis Cooper	3W
@@ -204,6 +218,9 @@ Artemis Gounaki	3Wmķ
 Artemi Shahgaldian	3hm
 Artemis Hoseyni	3E
 Artemisi	3Ĕ
+Artemisia	3Ȋ
+Artemísia I de Cária|Artemisia I of Caria	2ǻ
+Artemísia II de Cária|Artemisia II of Caria	2ǻ
 Artemisia Iorfino	3EG
 Artemisia Toussaint	3a
 Artemisio Salvatori	3m
@@ -223,7 +240,7 @@ Artemi Tepp	3EU
 Artemi Troitski	3W
 Artemi Ukomsky	3EF
 Artemiu Publiu Alexi	3cy
-Artemius von Clermont	3ė
+Artemius von Clermont	3ėǻ
 Artem Ivanov	3Eam
 Artem Ivanyuzhenkov	3E
 Artem Ivchenko	3E
@@ -231,7 +248,7 @@ Artemiy Artemiev	3mēĨ
 Artemiy Micklucho-Macklay	3c
 Artemiy Panarin	3E
 Artemiy Sevostyanov	3E
-Artemiz	3E
+Artemiz	3Eǰ
 Artëm Jakovenko	3EK
 Artem Jijikhia	3ĝ
 Artem Kachanovskyi	3E
@@ -275,7 +292,7 @@ Artem Kozakevych	3E
 Artem Kozlov	3EF
 Artem Kozyulin	3E
 Artem Krasylnykov	3EF
-Artem Kravets	2EF
+Artem Kravets	2EFǮ
 Artem Krylov|Artyom Krylov	3ad
 Artem Kryukov	3E
 Artem Kudashev	3E
@@ -321,8 +338,8 @@ Artem Mekh	3mķ
 Artem Merkushov	3EF
 Artem Miasnikov	3E
 Artjom Nikititsch Michalkow|Artem Mikhalkov	3ad
-Artem Mikoyan	2c
-Artem Milevskyi	2EF
+Artem Mikoyan	2cǽ
+Artem Milevskyi	2EFǮ
 Artem Mirosznyczenko	3EF
 Artem Miroyevskiy|Arciom Mirajeŭski	3EF
 Artem Mityaev	3E
@@ -330,7 +347,7 @@ Artem Moroz	3ES
 Artem Mostovyi	3EF
 Artem Movchaniuk	3EF
 Artem M. Prokofiev	3cy
-Artem Mulajanov	3CEF
+Artem Mulajanov	3CEFǬ
 Artem Mykolaiovych Volokitin	3p
 Artem Mylchenko	3EF
 Artem Mytarev	3E
@@ -345,13 +362,13 @@ Artem Odyntsov	3EF
 Artem Oganov	3c
 Artem Ohandjanian	3ě
 Artem Okulov	3E
-Artemon	2WpĔ
+Artemon	2WpĔǻ
 Artemon Apostu-Efremov	3ET
 Artemon of Cassandreia	3W
 Artemon of Klazomenai	3ě
-Artemon of Laodicea	3ė
+Artemon of Laodicea	3ėǻ
 Artemon of Magnesia	3W
-Artemon of Miletus	3W
+Artemon of Miletus	3Wǻ
 Artemon of Pergamum	3ě
 Artem Orbinsky	3c
 Artem Ostroushko	3E
@@ -372,12 +389,12 @@ Artem Plysiuk	3EF
 Artem Pochtarev	3E
 Artem Polezhaka	3Wm
 Artem Polyarus	3EF
-Artem Popov	3EF
+Artem Popov	3EFǬ
 Artem Pospyelov	3EF
 Artem Primak	3Eī
 Artem Priymenko	3E
 Artem Proshenko	3EF
-Artem Pryadkin	3EF
+Artem Pryadkin	3EFǬ
 Artem Pryma	3E
 Artem Pustovyj	3EK
 Artem Putivtsev	3EF
@@ -400,6 +417,7 @@ Artem Sedov	3E
 Artem Selin	3EN
 Artem Semenenko	3EF
 Artem Serebrennikov	3W
+Artyom Sergeyev|Artem Sergeev	3EFǽ
 Artem Sergeyenkov	3Eī
 Artem Serpionov	3E
 Artem Severiukhin	3EP
@@ -423,7 +441,7 @@ Artem Shtanko	3CEFg
 Artem Shulyanskyi	3EF
 Artem Shumanskiy|Arciom Šumanski	3EF
 Artem Shut	3EF
-Artem Simonyan	3EF
+Artem Simonyan	3EFǯ
 Artem Sitak	3ET
 Artem Sitalo	3EF
 Artem Skvortsov	3W
@@ -484,6 +502,7 @@ Artem Vostrikov	3EK
 Artem Vovkun	3EF
 Artem Vshivkov	3E
 Artem Wyschnewskyj	3E
+Artemy	3ȉ
 Artem Yachmennikov	3n
 Artemy Anisimov	3s
 Artem Yapryntsev	3EF
@@ -527,6 +546,7 @@ Artem Zhurko|Arciom Žurko	3EF
 Artem Znachkov	3E
 Artem Zviezdov	3E
 Art Engstrom	3EĪ
+Artenia	3Ȋ
 Artenik Arabadjian|Artenik Arabadžijan	3EK
 Artenio Calzavara	3EU
 Artenir Werner	3ěĳ
@@ -535,9 +555,14 @@ Artension	3m
 Arte & Oficio	3m
 Artephius	3Wf
 ARTE Quartett	3m
+Arter	3ǿ
+Arterton	3ȁ
 Artery	3m
+Artés	3Ȃ
+Artesero	3Ȃ
 Artesia	3W
-Art Evans	2EaĮ
+Arteta	3Ȃ
+Art Evans	2EaĮǶ
 Art Everett	3ES
 Art Ewoldt	3EĮ
 Artez	3p

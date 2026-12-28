@@ -9,16 +9,16 @@ William Macbride Childs	3ě
 William Maccall	3W
 William MacCarthy-Morrogh	3E
 William MacDiarmid	3Ĕ
-William MacDonald	2EFWě
 William James Macdonald|William Macdonald	3ct
+William MacDonald	2EFWě
 William MacDowall	3r
 William Macdowell|William McDowell	3fp
 William Macduff	3p
 William Macewen	3cyĔ
 William MacGillivray	3Wcy
 William MacGregor	3EcyĔ
-William Machado	3EF
-William Machado de Oliveira	3BEĠ
+William Machado	3EFǨ
+William Machado de Oliveira	3BEĠǉǋǟ
 William MacHarg	3W
 William Macintyre	3EP
 William Mackane	3m
@@ -67,7 +67,7 @@ William Magalhães	3mĀĉĨĸ
 William Magan Campion	3ct
 William Magarity	3EK
 William Kirkpatrick Magee|William Magee	3W
-William Maginn	3W
+William Maginn	3Wǵ
 William Magrath	3p
 William Mahaney	3Wc
 William Maher	3E
@@ -87,7 +87,7 @@ William Mäkinen	3E
 William Malatinsky	3W
 William Malbon	3p
 William Malcolm Cutts	3p
-William Maldonado	3EF
+William Maldonado	3EFǫ
 William Malel Sitonik	3Eī
 William Malherbe	3p
 William Malone	3EdĮ
@@ -105,12 +105,12 @@ William Mann	2Ect
 William Manners	3p
 William Manning	3W
 William Mann Irvine	3EĪ
-William Manondo	3EF
+William Manondo	3EFǪ
 William Mansfield Clark|William M. Clark	3cy
 William Mansfield Poole	3W
 William Manuel Johnson	1mĀĩ
 William Maples	3E
-William Mapother	2a
+William Mapother	2aǶ
 William Marbury Carpenter	3cy
 William Marcet	3WĔ
 William March	3W
@@ -119,7 +119,7 @@ William Marciano	3c
 William Marcroft	3W
 William Margolis	3W
 William Marillier	3E
-William Marín	3EFg
+William Marín	3EFgǫ
 William Mariner	3W
 William Marion Clay	3cy
 William Marion Goldsmith	3cy
@@ -138,7 +138,7 @@ William Mark Young	1p
 William Marlow	3Ep
 William Marlowe	3a
 William Marquart	3EU
-William Marr	3W
+William Marr	3Wǵ
 William Marrat	3ct
 William Marriott	3EĮ
 William Marriott Canby	3Qcy
@@ -159,12 +159,12 @@ Wilhelm Marstrand|William Marstrand	2p
 William Marten	3E
 William Westerman|William Marten Westerman	3W
 William Marthé	3E
-William Martin|Charles William Martin	1EFNOWcfmpryěĪ
+William Martin|Charles William Martin	1EFNOWcfmpryěĪǥ
 William Martin Aiken	3r
 William Martin Beauchamp	3cpyě
 William Martin Cafe	3ĝ
 William Martindale	3cy
-William Martínez	1CEFa
+William Martínez	1CEFaǨ
 William Martin Gelbart	3cy
 William Martin Geldart	3cy
 William Martin Leggett	3W
@@ -176,24 +176,24 @@ William Martz	3EX
 William Marx	3W
 William & Mary Pep Band	3m
 William Mashinge	3E
-William Mason	1EOWacmprĨ
+William Mason	1EOWacmprĨǵ
 William Mason Brown	1p
 William Mason Kaula	3c
 William Masselos	3mĨ
 William Massey	2ESW
-William Massot	3EF
+William Massot	3EFǢ
 William Master	3W
-William Masters|William H. Masters	2EcyĔ
 Bill Masters|William Masters	3c
+William Masters|William H. Masters	2EcyĔ
 William Mastrosimone	3W
-William Matamba	3EF
+William Matamba	3EFǫ
 William Matheny	3m
 William Mather	3E
-William Matheus	3BEġ
+William Matheus	3BEġǈǟ
 William Mathew Hodgkins	3p
 William Mathews	2EWcy
 William Mathias	12hmĨ
-William Mathieson	3EF
+William Mathieson	3EFǏ
 William Mathisen	3E
 William Matteuzzi	3Om
 William Matthew	1E
@@ -206,10 +206,10 @@ William Matthew Scott	1W
 William Matthijssen	3EP
 William Matthison	3p
 William Mattieu Williams	3Wc
-William Mauchan	3EF
+William Mauchan	3EFǦ
 William Maughan	3EF
 William Maule	3ES
-William Maunder	3EF
+William Maunder	3EFǬ
 William Maundrell	3E
 William Maunsell Hennessy	3W
 William Maurice	1Ě
@@ -230,7 +230,7 @@ William May	1EmĚ
 William Mayer	3m
 William Mayes	3E
 William Maynadier Browne	3W
-William Maynard	3EFg
+William Maynard	3EFgǥ
 William Mayne	3WĴ
 William Mayor	3pr
 William Maziere Brady	3ě
@@ -255,7 +255,7 @@ William McCall|William Frank McCall, Jr.	3ar
 William McCalla	3cy
 William McCance	3p
 William McCanlis	3E
-William McCann	3CEF
+William McCann	3CEFǐ
 William McCarthy	3EĮ
 William McCartney	3E
 William McCartney Davidson	3W
@@ -268,7 +268,7 @@ William McClintock	3E
 William McCloy	3E
 William McClure Thomson	3W
 William McClymont	3E
-William McColl	3EFm
+William McColl	3EFmǙ
 William McConnell	3EF
 William McConnell Wilton	3EF
 William McCormack	3E
@@ -304,7 +304,7 @@ William McGinnigle	3CEF
 William McGirr	3E
 William McGirt	3Eĭ
 William McGlinchey	3E
-William McGonagall	2Wa
+William McGonagall	2Waǵ
 William McGonagle	3EF
 William McGowan	3Eĭ
 William McGowan Selvasamy Tampoe	3d
@@ -313,7 +313,7 @@ William McGregor	3Ed
 William McGregor Paxton	3p
 William McGuire	3CEF
 William McHugh	3E
-William McIlvanney	3W
+William McIlvanney	3Wǵ
 William McInnes	3a
 William Carmichael McIntosh|William McIntosh	3cyĔ
 William McIntosh	3CEF
@@ -351,9 +351,9 @@ William McMichael Woodworth	3cy
 William McMillan	2EFs
 William McMinn	3r
 William McMurtrie	3c
-William McNab	2EFWcyĔ
+William McNab	2EFWcyĔǖ
 William McNair	3EFQ
-William McNamara	2a
+William McNamara	2aǶ
 William McNamee	3EF
 William McNeely	3EĮ
 William McNeill	3f
@@ -382,7 +382,7 @@ William Meeks	3ct
 William Meers	3E
 William Meier	3cy
 William Meikleham	3ct
-William Mejía	3EF
+William Mejía	3EFǫǬ
 William Melby	3p
 William Meldon	3E
 William Meldrum	3E
@@ -398,12 +398,12 @@ William Melvin Kelley	3W
 William M. E. Mellen	3Ĕ
 William Menasco	3ct
 William Mendel Newman	3ě
-William Méndez	3EF
-William Mendieta	3CEFġ
-William Amorim Martins de Menezes|William Menezes	3BEg
+William Méndez	3EFǫ
+William Mendieta	3CEFġǫ
+William Amorim Martins de Menezes|William Menezes	3BEgǋǟ
 William Menking	3Wr
 William Mennesson	3E
-William Mensah	3EFK
+William Mensah	3EFKǪ
 William Menu	3EN
 William Menzies Tweedie	3p
 William Mercer	2EWm
@@ -459,7 +459,7 @@ William Michael Herbert Greaves	3c
 William Michaelian	3W
 William Michael Morgan	1m
 William Michael Rooke	3m
-William Michael Rossetti	2Wp
+William Michael Rossetti	2Wpǵ
 William Michaels	3EU
 William Michael Wylie	3c
 William Michals	3am
@@ -467,7 +467,7 @@ William Micklethwait	3E
 William Middleton	2EWcyĪ
 William Middleton Wallace	3E
 William Mignon	3E
-William Mikelbrencis	3EF
+William Mikelbrencis	3EFǢ
 William Miko	3ps
 William Miles	3W
 William Miles Brittelle, Sr.	3r
@@ -476,7 +476,7 @@ William Miles Nairne Kington|William Kington	3E
 William Milford Teulon	3r
 William Millar	3p
 William Millard	3E
-William Miller|Bill Miller|Guillermo Miller	1CEFSUWacpyěĝĪĭĮ
+William Miller|Bill Miller|Guillermo Miller	1CEFSUWacpyěĝĪĭĮǵǶ
 William Miller Frazer	3p
 William Miller Macmillan	3ě
 William Miller Ord	3Ĕ
@@ -495,7 +495,7 @@ William Milovanovic	3EF
 William Milroy	3E
 William Milton Aubrey	3W
 William Milward	3a
-William Mims	3a
+William Mims	3aǶ
 William Mineard Bennett	3mp
 William Ming Sing Lee	3r
 William Minicozzi|William Minicozzi II	3ct
@@ -507,8 +507,8 @@ William Minto	3Wf
 William Minturn	3W
 William Mirehouse	3E
 William Mirtle	3Q
-William Mirwasser	3EF
-William Mitchell	1EFWacfpst
+William Mirwasser	3EFǢ
+William Mitchell	1EFWacfpstǬ
 William Mitchell Acworth	3ě
 William Mitchell Kendall	3r
 William Mitchell Ramsay	3Wcě
@@ -535,19 +535,19 @@ William M. Morrow	3EĝĪ
 William M. N. Watkins	3p
 William Moan Mikalsen	3EF
 William Moberly	3E
-William Mocquet	3EF
+William Mocquet	3EFǢ
 Will Modglin|William Modglin	3EN
-William Modibo	3EF
+William Modibo	3EFǪ
 Bloke Modisane|William Modisane	3Wa
 William M. Odom	3r
-William Moerner|William E. Moerner	2c
+William Moerner|William E. Moerner	2cǽ
 William Moffat	3E
 William Moffitt	3c
 William Mogford Hamlet	3c
 William Moir	3ct
 Calder William Moir|William Moir Calder	3c
 William Moise	3p
-Naughty Mokoena|William Mokoena	3EF
+Naughty Mokoena|William Mokoena	3EFǪ
 William Molard	3m
 William Mole	3W
 William Molina Cestari	3m
@@ -579,12 +579,12 @@ William Moon	3c
 William Mooney	3Ea
 William Moor	3Q
 William Moorcroft	3EQ
-William Moore	1EFWacmtuĪīĬ
 William, I Moore|William Moore	1p
+William Moore	1EFWacmtuĪīĬ
 William Moore Ferrar	3W
 Alexander Znamensky|William Moor-Znamensky	3E
 William Morais	3BEĠ
-William Morales	3EF
+William Morales	3EFǫ
 William Moraley	3W
 William Mordeno	3Eī
 William More Gabb	3cy
@@ -601,13 +601,13 @@ William Morley	3ě
 William Morley Punshon	3W
 William Morrant Baker	3Ĕ
 William Morrell	3W
-William Morris	1EWacpryĞ
+William Morris	1EWacpryĞǵǶ
 William Morris Davis	1Wc
 William Morris Fontaine	3cy
 William Morris Hunt	3ps
 William Morris Kinnersley	3c
 William Morris Leiserson	3ě
-William Morris Meredith	3W
+William Morris Meredith	3Wǵ
 William Morrison	2EWcdĞ
 William Morrison Wyllie	3p
 William Morrissey	3E
@@ -626,7 +626,7 @@ William Mossman	3s
 William Mossop	3s
 William Stephen Mossop|William Mossop	3s
 William Motherby	3Ĕ
-William Motherwell	3W
+William Motherwell	3Wǵ
 William Motti	3Eī
 William Motzing	3hmē
 W. Mouat Loudan|William Mouat Loudan	3p
@@ -634,7 +634,7 @@ William Moule	3E
 William Moulton	3E
 William Moulton Marston	2Wě
 William Mouncey	3p
-William Mounoussamy	3EF
+William Mounoussamy	3EFǢ
 William Mountford	3W
 William Mountfort	3Wa
 William Mountier Bale	3cy
@@ -658,14 +658,14 @@ William M. Tuttle Jr.	3Wě
 William Mudd	3cy
 William Mudford	3W
 William Mudie	3E
-William Mueller	3E
-William Mugeyi	3EF
+William Mueller	3Eǰ
+William Mugeyi	3EFǪ
 William Muhlberg	3cy
 William Muir	2EWě
 William Muld	3c
-William Muldoon	3Ec
+William Muldoon	3Ecǰ
 William Mullenders	3cy
-Wilhelm Müller|William Muller	1EWcfmprtĔ
+Wilhelm Müller|William Muller	1EWcfmprtĔǵ
 William Müller	1pr
 William Mulligan	3p
 William Mulliken|Bill Mulliken	2EN
@@ -677,7 +677,7 @@ William Muluya	3CEF
 William Mulvihill	3Wcy
 William Mumford	3EF
 William Mumford Baker	3W
-William Mundy	3m
+William Mundy	3mǼ
 William Munk	3WĔ
 William Muñoz	1EĬ
 William Munro	3Ecyĝ
@@ -692,7 +692,7 @@ William Murison	3E
 William Murless	3E
 William Murphy|William P. Murphy	1EFSTUamĔě
 William Murrah	3EĪ
-William Murray	1EFWmħī
+William Murray	1EFWmħīǙ
 William Murray Graydon	3W
 William Murray-Wood	3E
 William Murrell	3Ĕ

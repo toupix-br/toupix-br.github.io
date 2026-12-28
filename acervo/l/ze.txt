@@ -7,9 +7,9 @@ SS Zealandic|Zealandic	3N
 HMS Zealous|Zealous	2N
 Zeanuri	3ceī
 Zearsolo Jauregia	3k
+Monte Zeballos|Zeballos	3m
 Zeballos Peak|Zeballos	3m
 Zeballos River|Zeballos	3r
-Monte Zeballos|Zeballos	3m
 Zębalowa	3m
 Żebbuġ	3ce
 Zebbug Rangers F.C.|Zebbug Rangers	3Ot
@@ -358,10 +358,10 @@ Futbolniy Klub Zenit-2|FC Zenit-2|Zenit-2	3t
 Zenit Arena|Gazprom Arena	1E
 Zenitberget	3m
 Zenit Boyarka	3Ot
+USS Zenith|Zenith	3N
 MV Zenith|Zenith	3N
 HMS Zenith|Zenith	3N
 Zenith Lake|Zenith	3L
-USS Zenith|Zenith	3N
 Zénith	3t
 FC Zenit Irkutsk|Zenit Irkutsk	3t
 FC Zenit-Izhevsk Izhevsk|Zenit-Izhevsk Izhevsk	3Ot
@@ -374,8 +374,8 @@ Zenkovka	3r
 Zen Master Jingzang Stupa	3BT
 Zenneckbrücke	3Bo
 MS Zenobia|Zenobia	3N
-Zenobia Peak|Zenobia	3m
 USS Zenobia|Zenobia	3N
+Zenobia Peak|Zenobia	3m
 HMS Zenobia|Zenobia	3N
 Zenobia	3N
 Zenobito Tower	3BT
@@ -412,9 +412,9 @@ Zephyrhills West	3cnƇƖ
 Zephyria Tholus	3mv
 Zepita	3csũ
 Zepp	3M
+USS Zeppelin|Zeppelin	3N
 Mount Zeppelin|Zeppelin	3m
 Zeppelin University|Zeppelin	3U
-USS Zeppelin|Zeppelin	3N
 Zeppelin	3M
 Zeppelinbrücke	3Bo
 Zeppelinfjellet	3m
@@ -502,9 +502,9 @@ Zest’aponi	3ac
 Zestoa	3ceī
 Zesto Drive-In	3M
 Fudbalski Klub Zeta Golubovci|FK Zeta|Zeta	2O
+USS Zeta|Zeta	3N
 Zeta	2r
 Zeta Island|Zeta	3i
-USS Zeta|Zeta	3N
 ZETA DIVISION	3M
 Žetale	3ce
 FC Zeta Milano|Zeta Milano	3Ă
@@ -525,9 +525,9 @@ Zeughaus	3Bu
 Zeughaus, Bad Radkersburg	3u
 Zeugma Mosaic Museum|Zeugma Mosaic	2Bu
 Zeulenroda	3ceĤ
+USS Zeus|Zeus	3N
 Zeus Palace|Zeus	3N
 Zeus	3Ni
-USS Zeus|Zeus	3N
 Zeuthen	3ceĤ
 Zeuthener See	3L
 Zeutschach	3ceĊ
@@ -550,7 +550,7 @@ Mesquita de Zeyrek|Zeyrek Mosque	2Bg
 Zeytinbağı	3acƃ
 Zeytinburnu Stadium|Zeytinburnu	3E
 Zeytinburnu	3acƃ
-Zeytinburnuspor	3t
+Zeytinburnuspor	3tǁ
 Zeytindağ	3acƃ
 Zeytin-Kosh	3m
 Zeytinlik	3acƃ

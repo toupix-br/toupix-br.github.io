@@ -40,8 +40,8 @@ Boonah	3cċ
 HMAS Boonaroo|Boonaroo	3N
 Boondael Chapel	3g
 Lake Boonderoo|Boonderoo	3L
-Boone River|Boone	3r
 USS Boone|Boone	3N
+Boone River|Boone	3r
 Boone Lake|Boone	3L
 Boone Bridge|Boone	3Bo
 Boone	3cnƇƙ
@@ -82,9 +82,9 @@ Boot Lake|Boot	3L
 Boot	3acŪ
 Boot Barn	3M
 USS Bootes|Bootes	3N
-Booth Island|Booth	2i
-Mount Booth|Booth	3m
 USS Booth|Booth	3N
+Mount Booth|Booth	3m
+Booth Island|Booth	2i
 Boothbay	3cnƇ
 Boothbay Harbor	3cnƇ
 Boot Heel volcanic field	3m

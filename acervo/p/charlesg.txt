@@ -30,9 +30,9 @@ Charles Galloway	3mu
 Charles Galmiche	3cy
 Charles Galpérine	3cf
 Charles Galtier	3W
-Charles Galton Darwin	2c
+Charles Galton Darwin	2cǽ
 Charles Galuski	3W
-Charles Gamage Eastman	3W
+Charles Gamage Eastman	3Wǵ
 Charles Gancel	3W
 Charles Gandy	3Ĕ
 Charles Ganilh	3ě
@@ -62,11 +62,11 @@ Charles Gascoigne	3cr
 Charles-Gaspard de la Rive	3cĔ
 Charles-Gaspard Delestre-Poirson	3W
 Charles-Gaspard Toustain de Richebourg	3W
-Charles Gasparini	3EF
+Charles Gasparini	3EFǢ
 Charles Gassot	3ad
 Charles Gaston Rouillon	3EQ
 Charles Gatehouse	3E
-Charles Gates Dawes|Charles G. Dawes	1WměĨĵ
+Charles Gates Dawes|Charles G. Dawes	1WměĨĵǽ
 Charles Gates Sheldon	3p
 Charles Gatewood	3W
 Charles Gauci	3cyĔě
@@ -77,7 +77,7 @@ Charles Gaulthier	3E
 Charles Gausden	3E
 Charles Gauthier	3s
 Charles Gauzargues	3hm
-Charles Gavan Duffy	3W
+Charles Gavan Duffy	3Wǵ
 Charles Gavan Power	3E
 Charles Gavard	3Wcpr
 Charles Gave	3Wě
@@ -87,7 +87,7 @@ Charles Gayle	3mĀĨ
 Charles Gaynor	3Wm
 Charles Gazeau	3Ĕ
 Charles G. Badgley	3r
-Charles Gbeke	3CEF
+Charles Gbeke	3CEFǪ
 Charles G. Bolté	3W
 Charles G. Booth	3W
 Charles G. Bryant	3r
@@ -97,7 +97,7 @@ Charles G. Cobb	3W
 Charles G. Crehen	3p
 Charles G. Dahlgren	3ĝ
 Charles G. Danforth	3cy
-Charles G. D. Roberts	3W
+Charles G. D. Roberts	3Wǵ
 Charles Gee	3CEF
 Charles Geefs	3ps
 Charles Geekie Matthew	3cy
@@ -137,7 +137,7 @@ Charles Gerard, 2nd Earl of Macclesfield	3ĝ
 Charles Gerhardt	3hm
 Charles-Germain de Saint-Aubin	3p
 Charles Gern	3s
-Charles Géronimi	3EF
+Charles Géronimi	3EFǢ
 Charles Geschke	2cĞ
 Charles Gesmar	3p
 Charles G. Finney	3W
@@ -155,7 +155,7 @@ Charles Gibbon	3W
 Charles Gibbons	3p
 Lionel Gibbs|Charles Gibbs	3r
 Charles Gibbs-Smith|Charles Harvard Gibbs-Smith	3cě
-Charles Giblyn	3ad
+Charles Giblyn	3adǶ
 Charles Gibson	2EWaě
 Charles Gibson Connell	3cy
 Charles Gide	3Wě
@@ -177,7 +177,7 @@ Charles Gilhuys	3a
 Charles Gilibert	3Om
 Charles Gill|Charles Ignace Adélard Gill	3Wp
 Charles Gillam Sr.|Charles Gillam	3s
-Charles Gille	3Wm
+Charles Gille	3Wmǵ
 Charles Gilles-Compagnon	3W
 Charles Gillès de Pelichy	3ě
 Charles Gillespie	3E
@@ -205,7 +205,7 @@ Charles Girod	3p
 Charles Giron	3p
 Charles Girou de Buzareingues	3cy
 Charles Gitonga	3Eī
-Charles Gitonga Maina	3EFa
+Charles Gitonga Maina	3EFaǪ
 Charles Givelet	3p
 Charles Givone	3E
 Charles Gladstone	3ES
@@ -221,7 +221,7 @@ Charles Glen King	3cy
 Charles Glenn Wallis	3W
 Charles Glossop	3E
 Charles Glover	3a
-Charles Glover Barkla	1c
+Charles Glover Barkla	1cǽ
 Charles Gmelin	2EF
 Charles G. Messing	3cy
 Charles G. M. Watson	3EX
@@ -256,7 +256,7 @@ Charles Golondi	3E
 Charles Gombault	3W
 Charles Gomien	3p
 Charles Gondouin	3E
-Charles-Anthoine Gonnet|Charles Gonnet	3EW
+Charles-Anthoine Gonnet|Charles Gonnet	3EWǵ
 Charles Gonnod	3mr
 Charles González Palisa	3a
 Charles Goodacre	3EP
@@ -314,8 +314,8 @@ Charles Grall	3Ĕ
 Charles Gramlich	3W
 Charles Grandemange	3ct
 Charles Finney|Charles Grandison Finney	2W
-Charles Grandmougin	3W
-Charles Grando|Carles Grandó	3W
+Charles Grandmougin	3Wǵ
+Charles Grando|Carles Grandó	3Wǵ
 Charles Grandon	3p
 Charles Grandvallet	3W
 Charles Granger	3cy
@@ -374,7 +374,7 @@ Charles Griswold	3f
 Charles Grivel	3W
 Charles Grob|Charles S. Grob	3Ĕ
 Charles Grobe	3m
-Charles Grodin	2Wa
+Charles Grodin	2WaǶ
 Charles Groenhuijsen	3W
 Charles Grolleau	3W
 Charles Gros	3W
@@ -389,9 +389,9 @@ Charles Guenther	3W
 Charles Guépratte	3ct
 Charles Guéret	3W
 Charles-François-Prosper Guérin|Charles Guérin	3p
-Charles Guérin	2EWr
+Charles Guérin	2EWrǵ
 Charles Guernier	3p
-Charles Guerreiro	3C
+Charles Guerreiro	3CǈǍ
 Charles Gueuvin	3W
 Charles Guézille	3Eī
 Charles Guggenheim	3d
@@ -425,6 +425,7 @@ Charles Gunning	3a
 Charles Gurdon	3ES
 Charles Gussin	3p
 Charles Gustafsson	3EF
+Charles-Gustave	3Ȋ
 Charles Gustave de Marey	3s
 Charles-Gustave Housez	3p
 Charles-Gustave Kuhn	3E
@@ -434,10 +435,11 @@ Charles-Gustave Stoskopf	3pr
 Charles Gustav Louis Phillips	3p
 Charles Guthmüller	3a
 Charles Guyon	3ě
-Charles Guyot|Géo-Charles	2EWĬ
+Charles Guyot|Géo-Charles	2EWĬǵ
 Charles Gwathmey	3r
-Charles Gwennou	3W
+Charles Gwennou	3Wǵ
 Charles William Gwynn|Charles Gwynn	3Q
 Charles G. Yale	3c
-Charles Kumi Gyamfi|Charles Gyamfi	3CEF
+Charles Kumi Gyamfi|Charles Gyamfi	3CEFǪ
 Charles Gys	3r
+Charles Gyude Bryant|Gyude Bryant	2Ǻ

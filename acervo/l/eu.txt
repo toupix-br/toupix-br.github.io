@@ -25,6 +25,7 @@ Euerdorf	3ceĤ
 Euerwanger Bühl	3m
 Eufaula Lake|Eufaula	3L
 Eufaula	3cnƇƐƭ
+Eu F.C.	3ǀ
 rio Eufrates|Euphrates|Eufrates	1r
 Lago Eufrates|Euphrates Lake|Eufrates|Euphrates	2L
 Eufy	3M
@@ -32,9 +33,9 @@ Estádio Euganeo|Stadio Euganeo|Euganeo	2E
 Eugeen Van Mieghem Museum|Eugeen Van Mieghem	3Bu
 Eugen	3N
 Eugendorf	3ceĊ
+USS Eugene|Eugene	3N
 The Eugene	3ABT
 Mount Eugene|Eugene	3m
-USS Eugene|Eugene	3N
 Eugene	3cnƇ
 USS Eugene A. Greene|Eugene A. Greene	2N
 Eugene Covered Bridge|Eugene Covered	3o
@@ -83,8 +84,8 @@ Eumji-do	3i
 EUNEIZ University|EUNEIZ	3U
 Eungboksan	3m
 Eungbongsan	3m
-Parque Nacional de Eungella|Eungella National Park|Eungella	3BP
 Lake Eungella|Eungella	3L
+Parque Nacional de Eungella|Eungella National Park|Eungella	3BP
 Eunice Lake|Eunice	3L
 Eunice	3cnƇƟƩ
 Eunos	3M
@@ -113,10 +114,10 @@ Eurasia International University|Eurasia International	3U
 Euratsfeld	3ceĊ
 Rio Eure|Eure	2r
 Euregia	3N
+USS Eureka|Eureka	3N
 Eureka Island|Eureka	3i
 Eureka Mountain|Eureka	3m
 Eureka Peak|Eureka	3m
-USS Eureka|Eureka	3N
 Eureka	2cnƇƓƛƝƤƪ
 Eureka de Media Luna (Eureka)	3cnŜ
 Eureka Dome	3m
@@ -164,10 +165,10 @@ Euro-Net	3M
 Euronics	3M
 EuroOil	3M
 College Europa Football Club|Europa FC|Europa	2Otā
-SS Europa|Europa	2N
-Europa	2N
 MS Europa|Europa	3N
+SS Europa|Europa	2N
 HMS Europa|Europa	3N
+Europa	2N
 Europa Palace|Europa	3N
 Europa II|MS Europa 2|Europa 2	3N
 Europabrücke	2Bo
@@ -189,10 +190,10 @@ Europatunnel	3o
 Europaturm	2BT
 Europawarte	3T
 Europe	3N
+SS European|European	3N
 European University|European	3U
 European	3M
 European Museum|European	3Bu
-SS European|European	3N
 European Beer Museum|European Beer	3Bu
 European Bread Museum|European Bread	3Bu
 European Causeway	3N

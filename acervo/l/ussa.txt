@@ -62,14 +62,15 @@ USS Ahdeek|Ahdeek	3N
 USS Ahrens|Ahrens	3N
 USS Aileen|Aileen	3N
 USS Ainsworth|Ainsworth	3BNu
-US Saint-Andréenne	3Ot
-US Sainte-Marienne	3Ot
-US Saint-Georges	3Ot
-Union Sportive Saint-Malo|US Saint-Malo	3Ot
+US Saint-Andréenne	3Otǀ
+US Sainte-Marienne	3Otǀ
+US Saint-Georges	3Otǀ
+Union Sportive Saint-Malo|US Saint-Malo	3Otǀ
 US Saint-Malo	3t
-US Saint-Omer	3Ot
+US Saint-Omer	3Otǀ
+U.S. Saint-Philbert-de-Grand-Lieu	3ǀ
 US Saint Pierre	3t
-US Saint-Pierre-des-Corps	3Ot
+US Saint-Pierre-des-Corps	3Otǀ
 USS Ajax|Ajax	2N
 USS Akbar|Akbar	3N
 USS Akela|Akela	3N
@@ -86,8 +87,8 @@ USS Alamosa|Alamosa	3N
 USS Alaska|Alaska	2N
 USS Alaskan|Alaskan	3N
 USS Albacore|Albacore	2N
-USS Albany|Albany	2N
 Almirante Abreu|USS Albany|Albany	3N
+USS Albany|Albany	2N
 USS Albatross|Albatross	2N
 USS Albay|Albay	3N
 USS Albemarle|Albemarle	3N
@@ -121,6 +122,7 @@ USS Algorab|Algorab	3N
 USS Algorma|Algorma	3N
 USS Alhena|Alhena	3N
 USS Alice|Alice	3N
+US Salinières Aigues Mortes	3ǀ
 USS Alkaid|Alkaid	3N
 USS Alkes|Alkes	3N
 USS Allagash|Allagash	3N
@@ -256,7 +258,7 @@ USS LST-57|USS Armstrong County|LST-57|Armstrong County	3N
 USS Arneb|Arneb	3N
 USS Arnold J. Isbell|Arnold J. Isbell	3N
 USS Aroostook|Aroostook	2N
-US Sarre-Union	3Ot
+US Sarre-Union	3Otǀ
 USS Arroyo|Arroyo	3N
 USS Artemis|Artemis	2N
 USS Arthur|Arthur	3N
@@ -316,7 +318,7 @@ USS Autauga|Autauga	3N
 USS Avalon|Avalon	3N
 USS Avenge|Avenge	3N
 USS Avenger|Avenger	3N
-USSA Vertou	3Ot
+USSA Vertou	3Otǀ
 USS Avery Island|USS Avery|Avery Island	3N
 USS Avis|Avis	3N
 USS Aylwin|Aylwin	2N

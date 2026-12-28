@@ -1,7 +1,7 @@
 Sergei Abramov|Sergey Abramov	2EW
 Sergei Abrosimov	3EF
-Sergei Adamovich Kolbasyev	3W
-Sergei Adian	3ct
+Sergei Adamovich Kolbasyev	3Wǵ
+Sergei Adian	3ctǽ
 Sergei Adrianov	3W
 Sergei Evdokimov|Sergei A. Evdokimov	3ct
 Sergei Afanasievich Evseenko	3cy
@@ -18,7 +18,7 @@ Sergei Akinshin	3EF
 Sergei A. Kitaigorodskii	3c
 Sergei Akopyan	3EF
 Sergeĭ Aksënenko	3W
-Sergey Aleynikov|Sergei Aleinikov	2CEF
+Sergey Aleynikov|Sergei Aleinikov	2CEFǒǯ
 Sergei Aleksandrov	3EFg
 Sergeĭ Aleksandrovich Akhmanov	3c
 Sergei Aleksandrovich Bershadski	3ě
@@ -39,14 +39,14 @@ Sergei Alexander Schelkunoff|Sergei Schelkunoff	3c
 Sergei Alexandrovich Skripnikov	3mē
 Sergei Alexandrovich Yaşkïn	3E
 Sergei Alexandrovich Zhevakin	3c
-Sergei Alexandrovsky	3W
+Sergei Alexandrovsky	3Wǵ
 Sergei Alexeyev	3E
 Sergei Alferaki	3cy
 Sergei Alifirenko	3E
 Sergei Alkhimov	3E
 Sergei Alyapkin	3CEF
 Sergei Amstislavsky	3cy
-Sergei Anashkin	3EF
+Sergei Anashkin	3EFǬ
 Sergei Anatolievich Podlipaev	3cy
 Sergei Anatolyevich Borisov	3EF
 Sergei Anatolyevich Sergeyev	3EF
@@ -105,7 +105,7 @@ Sergei Badichkin	3a
 Sergei Bagayev	3EF
 Sergei Bakhrushin	3cě
 Sergei Balakhnin	3CEF
-Sergei Balakhonov	3CEFg
+Sergei Balakhonov	3CEFgǬ
 Sergei Balandin	3E
 Sergei Balashov	3EF
 Sergei Balenok	3p
@@ -121,7 +121,7 @@ Sergei Barkalov	3EFg
 Sergei Barracuda	3m
 Sergei Barsukov	3EFg
 Sergei Bartenev	3d
-Sergeĭ Baruzdin	3WĴ
+Sergeĭ Baruzdin	3WĴǵ
 Sergei Barzanov	3E
 Sergei Bashkirov	3E
 Sergei Bautin	3E
@@ -142,7 +142,7 @@ Sergei Berdnikov	3E
 Sergei Berestovskiy	3E
 Sergei Berezin	3CEF
 Sergei Bernatsky	3E
-Sergei Natanovich Bernstein|Sergei Bernstein	2ct
+Sergei Natanovich Bernstein|Sergei Bernstein	2ctǽ
 Sergei Beshukov	3EX
 Sergei Bespalykh	3CEF
 Sergei Bessonov	3ě
@@ -174,7 +174,7 @@ Sergei Borodin	3EF
 Sergei Borodulin	3E
 Sergei Borovkov	3EF
 Sergei Borovskiy	3EF
-Sergey Borovskiy|Sergei Borovsky	2CEF
+Sergey Borovskiy|Sergei Borovsky	2CEFǭ
 Sergei Borozdin	3E
 Sergei Bortkiewicz	2mĨ
 Sergei Botalov	3c
@@ -203,7 +203,7 @@ Sergei Bukharov	3EF
 Sergei Bukhteyev	3CEF
 Sergei Bulatov	3CEF
 Sergei Bulavin	3EF
-Sergei Bulgakov	2fě
+Sergei Bulgakov	2fěǽ
 Sergei Burchenkov	3EF
 Sergei Burdanov	3EF
 Sergei Burimenko	3CEF
@@ -218,9 +218,9 @@ Sergei Bykov	3EK
 Sergei Tchakhotine|Sergei Chakhotin	3cyě
 Sergei Chalibashvili	3E
 Sergei Chasovskiy	3EF
-Sergei Chavain	3W
+Sergei Chavain	3Wǵ
 Sergei Chawski	3EX
-Sergei Chekmezov	3CEFg
+Sergei Chekmezov	3CEFgǬ
 Sergeiy Chepchugov|Sergei Chepchugov	3EFg
 Sergei Chepik|Sergueï Chepik	3ps
 Sergei Cherepanov	3cy
@@ -234,7 +234,7 @@ Sergei Chernov	3EF
 Sergei Chernykh	3EF
 Sergei Chernyshev	3Eī
 Sergei Chesnakov	3CEFg
-Sergei Chetverikov	3cy
+Sergei Chetverikov	3cyǽ
 Sergei Chetverukhin	3E
 Sergei Chibisov	3EF
 Sergei Chikalkin	3EK
@@ -284,7 +284,7 @@ Sergei Dontsov	3a
 Sergei Dorensky	3mĨ
 Sergei Dorofeyev	3E
 Sergei Doronin	3EF
-Sergei Dotsenko	3CEF
+Sergei Dotsenko	3CEFǬ
 Sergei Dovlatov	2W
 Sergei Dowgaljuk	3m
 Sergei Drozd	3E
@@ -303,10 +303,10 @@ Sergei Dzodziyev	3EF
 Sergei Eduardovich Larin	3EF
 Sergei Eduardowitsch Schulajew	3E
 Sergei Edukarjanz	3CEF
-Sergei Efron	3Wf
+Sergei Efron	3Wfǵ
 Sergei Eganov	3E
-Serguei Eisenstein|Sergei Eisenstein	1acd
-Sergei Eleskin	3EF
+Serguei Eisenstein|Sergei Eisenstein	1acdǽ
+Sergei Eleskin	3EFǬ
 Sergei Elevich	3EK
 Sergeĭ Elkin|Sergey Elkin	3r
 Sergeĭ Ėlnet	3W
@@ -317,6 +317,7 @@ Sergei E. Tshernyshev	3cy
 Sergei Evgenievich Vakhtangov	3r
 Sergei Evglevski	3E
 Sergei Fadeyev	3E
+Sergei Fatkin	3ǳ
 Sergei Faustov	3EF
 Sergei Fedin	3EF
 Sergei Fedorov	2E
@@ -330,7 +331,7 @@ Sergei Filippenkov	3CEF
 Sergei Filippov|Sergey Filippov	3EF
 Sergei Finikov	3ct
 Sergei Fjodorov	3E
-Sergey Fokin|Sergei Fokin	3CEFc
+Sergey Fokin|Sergei Fokin	3CEFcǭ
 Sergei Fokin	3E
 Sergei Fomin	3EFct
 Sergei Frenkel	3E
@@ -351,7 +352,7 @@ Sergei Garkusha	3E
 Sergei Garmash	2a
 Sergei Gasarow|Sergey Gazarov	3ad
 Sergei Gavrilov	3EFě
-Sergei Simonov|Sergei Gavrilovich Simonov	2Ec
+Sergei Simonov|Sergei Gavrilovich Simonov	2Ecǽ
 Sergei Gazdanov	3EF
 Sergeĭ Gennadievich Bocharov	3c
 Sergei Gerasimov	2Wad
@@ -384,9 +385,9 @@ Sergei Gorchakov	3hm
 Sergei Gorelov	3EF
 Sergei Gorev	3E
 Sergei Gorlatch|Sergej Gorlač	3ct
-Sergey Gorlukovich|Sergei Gorlukovich	2CEF
+Sergey Gorlukovich|Sergei Gorlukovich	2CEFǜ
 Sergei Gorokhov	3EF
-Sergei Gorokhovodatsky	3CEF
+Sergei Gorokhovodatsky	3CEFǬ
 Sergei Gorshenyov	3EP
 Sergei Gorshkov|Sergey Gorshkov	2W
 Sergei Goryachkin	3EF
@@ -413,7 +414,7 @@ Sergei Gukov	3ct
 Sergei Gunko	3CEF
 Sergei Gur	3EMU
 Sergei Gurchenkov	3EF
-Sergey Gurenko|Sergei Gurenko	2CEF
+Sergey Gurenko|Sergei Gurenko	2CEFǝǭ
 Sergei Gurov	3d
 Sergei Safonowitsch Gurso|Sergei Gurzo	3a
 Sergei Gusev	3E
@@ -422,7 +423,7 @@ Sergei Hackel	3Wfě
 Sergei Hohlov-Simson	3CEF
 Sergeĭ I︠A︡kovlev	3W
 Sergei Ichenski	3E
-Sergey Ignashevich|Sergei Ignashevich	2C
+Sergey Ignashevich|Sergei Ignashevich	2Cǭ
 Sergei Ignatiev	3ě
 Sergei Ignatov	3cě
 Sergei Igorevich Nekrasov	3EFg
@@ -438,7 +439,7 @@ Sergei Issaeivitch Utotchkin|Sergei Utochkin	3EFPU
 Sergei Istomin	3m
 Sergei Ivakin	3EFg
 Serguei Ivanov|Sergei Ivanov	2EĬ
-Sergei Ivanov|Sergey Ivanov	1CEFacsty
+Sergei Ivanov|Sergey Ivanov	1CEFacstyǬ
 Sergei Ivanovich	3EU
 Sergei Ivanovich Beljawsky|Sergey Belyavsky	2c
 Sergei Ivanovich Furgal	2Ĕ
@@ -466,21 +467,21 @@ Sergei Kabanov	3EF
 Sergei Kachusov	3E
 Sergei Kadochnikov	3c
 Sergei Kagaikin	3E
-Sergei Kaleutin	3CEF
+Sergei Kaleutin	3CEFǬ
 Sergei Kalganov	3E
 Sergey Kalinin|Sergei Kalinin	2Eac
 Sergei Kalinin	3E
 Sergei Kamaritskikh	3EF
 Sergei Kan	3c
 Sergei Kanyukov	3E
-Sergei Kapanin	3CEF
+Sergei Kapanin	3CEFǬ
 Sergei Kapustin	3EF
 Sergei Kaputin	3EF
-Sergei Karasev|Sergey Karasev	2EF
+Sergei Karasev|Sergey Karasev	2EFǭ
 Sergei Karaulov	3EK
 Sergei Karev	3E
 Sergei Kariakin	3EX
-Sergei Karimov	3EF
+Sergei Karimov	3EFǣǬǭ
 Sergei Karpenko	3EF
 Sergei Karpov	3E
 Sergei Karyi	3E
@@ -496,7 +497,7 @@ Sergei Kharkov	3EG
 Sergei Kharlamov	3EF
 Sergei Kharytinski	3E
 Sergei Khatkevich	3E
-Sergei Khizhnichenko	3EF
+Sergei Khizhnichenko	3EFǬǮ
 Sergeï Khmelinine	3EĬ
 Sergei Khodakov	3Eī
 Sergei Khomutov	3EF
@@ -508,10 +509,10 @@ Sergei Khripunkov	3EF
 Sergei Khrushchov|Sergei Khrushchev	3Wě
 Sergei Khudiakov	3E
 Sergei Khudozhilov	3CEF
-Sergei Khugaev	3W
+Sergei Khugaev	3Wǵ
 Sergei Khusainov	3CEF
 Sergei Kinderknekht	3EF
-Sergey Kiryakov|Sergei Kiriakov	2CEF
+Sergey Kiryakov|Sergei Kiriakov	2CEFǮ
 Sergei Kirienko	3EFg
 Sergei Kirillov	3p
 Sergei Kirsanov	3CEF
@@ -526,7 +527,7 @@ Sergei Klimovich	3E
 Sergei Klischin	3E
 Sergei Klishin	3E
 Sergei Klyugin|Sergey Klyugin	2Eī
-Sergei Knyazev	3EF
+Sergei Knyazev	3EFǬ
 Sergei Kobozev	3EU
 Sergei Kochetkov	3E
 Sergei Kolchin	3EF
@@ -551,13 +552,13 @@ Sergei Kopnin	3EF
 Sergei Kopylov	3EěĬ
 Sergei Kopyov	3EF
 Sergei Korchagin	3EF
-Sergei Korchitsky	3W
+Sergei Korchitsky	3Wǵ
 Sergei Kormiltsev	3CEF
 Sergei Kornev	3EF
-Sergei Kornilenko	2CEF
+Sergei Kornilenko	2CEFǮ
 Sergei Korobkin	3E
 Sergei Korobov	3E
-Sergei Koroliov|Sergei Korolev	1cĞ
+Sergei Koroliov|Sergei Korolev	1cĞǽ
 Sergei Korolyov	3E
 Sergei Korostin	3E
 Sergei Korotkikh	3ES
@@ -581,16 +582,16 @@ Sergei Kotov	3CEFg
 Sergei Kotschergin	3E
 Sergei Kourdakov	3W
 Sergei Kovalenko	3EK
-Sergei Kovalev	2cy
+Sergei Kovalev	2cyǽ
 Sergei Kovalevsky	3c
 Sergei Kovalyov	3EF
 Sergei Kozhanov	3EF
 Sergei Kozhevnikov	3E
 Sergei Kozko	3EFg
-Sergei Kozlov	3WĴ
-Sergei Kozlovskiy	3EF
+Sergei Kozlov	3WĴǵ
+Sergei Kozlovskiy	3EFǬ
 Sergei Kozyrev	3E
-Sergei Kozyulin	3EF
+Sergei Kozyulin	3EFǬ
 Sergei Kraev	3CEF
 Sergei Kramarenko	3EF
 Sergei Krashchenko	3CEFg
@@ -602,7 +603,7 @@ Sergei Krivokrasov	3E
 Sergei Krivosheya	3EX
 Sergei Krovyakov	3E
 Sergei Kruchinin	3c
-Sergei Kruglov	3EW
+Sergei Kruglov	3EWǵ
 Sergeĭ Krutilin	3W
 Sergei Krutin	3ad
 Sergei Krutov	3EF
@@ -620,7 +621,7 @@ Sergei Kulakov	3E
 Sergei Kulanko	3mĨ
 Sergei Kulbach	3E
 Sergei Kulev	3E
-Sergei Kulichenko	3EF
+Sergei Kulichenko	3EFǬ
 Sergeĭ Kulle	3W
 Sergei Kulmulhametov	3E
 Sergei Kunin	3E
@@ -645,7 +646,7 @@ Sergei Lantratov	3E
 Sergei Lapin	3E
 Sergei Lapshin	3CEF
 Sergei Laptev	3E
-Sergei Larin	3CEF
+Sergei Larin	3CEFǬ
 Sergei Lascenko	3EU
 Sergei Lavrentyev	3CEF
 Sergei Lebedev	3Wc
@@ -709,7 +710,7 @@ Sergei Maletin	3EF
 Sergei Malyshev	3C
 Sergei Mamchur	3CEF
 Sergei Mamontov	3hmĨ
-Sergey Mandreko|Sergei Mandreko	3CEF
+Sergey Mandreko|Sergei Mandreko	3CEFǬ
 Sergei Marchenko	3E
 Sergei Markin	3EF
 Sergei Markushev	3a
@@ -740,7 +741,7 @@ Sergei Mimokhod	3EF
 Sergei Mirkin	3cy
 Sergey Mironov|Sergei Mironov	3EFW
 Sergei Miroshnichenko	3E
-Sergei Mishchenko	3CEF
+Sergei Mishchenko	3CEFǬ
 Sergei Mitin	3EF
 Sergei Mitrenko	3EF
 Sergei Mitusov	3EK
@@ -754,7 +755,7 @@ Sergei Morgun	3m
 Sergei Morgunov	3E
 Sergei Moshchenko|Sergey Moshchenko	3Eĕ
 Sergei Moskalyov	3E
-Sergei Mošnikov	3EF
+Sergei Mošnikov	3EFǯ
 Sergei Mosyagin	3CEF
 Sergei Movsesian	2EX
 Sergei Mozgov	3E
@@ -777,9 +778,9 @@ Sergei Namyotkin	3c
 Sergei Narubin	3EFg
 Sergei Narushko	3E
 Sergei Narylkov	3EF
-Serguei Naryshkin|Sergei Naryshkin	2ě
+Serguei Naryshkin|Sergei Naryshkin	2ěǽ
 Sergei Natalushko	3EF
-Serguei Gavrilovitch Navachin|Sergei Navashin	3cy
+Serguei Gavrilovitch Navachin|Sergei Navashin	3cyǽ
 Sergei Naydyonov	3W
 Sergei Nazarov	3c
 Sergei Nechay	3EF
@@ -793,7 +794,7 @@ Sergei Nesterenko	3CEF
 Sergei Netievsky	3a
 Sergej Nevski|Sergéi Nevski	3cy
 Sergei Nevstruyev	3E
-Sergei Neyman	3EF
+Sergei Neyman	3EFǠ
 Sergei Nikiforenko	3EF
 Sergeï Nikitenko	3EĬ
 Sergei Nikitin	2EWcs
@@ -804,7 +805,7 @@ Sergei Nikolaevich Buyanovsky	3m
 Sergeĭ Nikolaevich Davidenkov	3Ĕ
 Sergei Nikolaevich Golubev	3cy
 Sergeĭ Nikolaevich Gruzenberg	3r
-Sergei Nikolaevich Trubetskoy	3Wf
+Sergei Nikolaevich Trubetskoy	3Wfǽ
 Sergei Nikolaevič Nikitin	3cy
 Sergei Nikolajewitsch Plotnikow|Sergey Plotnikov	3a
 Sergei Nikolayev	3EF
@@ -822,14 +823,14 @@ Sergei Nolbandov	3Wd
 Sergei Norin	3CEF
 Sergei Nosov	3EF
 Sergei Novakovski	3c
-Sergei Novikov	2EFct
+Sergei Novikov	2EFctǽ
 Sergei Novitski	3E
 Sergei Nozikov	3EF
 Sergei Nutels	3mĨ
 Sergei Nyukhalov	3EF
 Sergei Obivalin	3EF
 Sergei Oborin	3CEFg
-Sergei Obradovich	3W
+Sergei Obradovich	3Wǵ
 Sergei Odintsov	3c
 Sergei Ogorodnikov	3E
 Sergei Ogurtsov	3Wp
@@ -838,16 +839,16 @@ Sergei Okulov	3W
 Sergei Olkhovtsev	3E
 Sergei Olshansky	3CEF
 Sergei Omelianovitch|Serhii Omelianovitch	3EF
-Sergei Omelyanchuk|Syarhey Amelyanchuk	3CEF
+Sergei Omelyanchuk|Syarhey Amelyanchuk	3CEFǭ
 Sergei Orekhov	3mu
-Sergei Orlov	2CEF
 Serguéi Orlov|Sergei Orlov	3s
+Sergei Orlov	2CEF
 Sergei Osadchuk	3CEF
 Sergei Osernych	3E
 Sergei Osipov	2EFp
 Sergei Ostapchuk	3E
-Sergei Ostapenko|Sergey Ostapenko	3EFact
-Sergey Ovchinnikov|Sergei Ovchinnikov	2CEFg
+Sergei Ostapenko|Sergey Ostapenko	3EFactǬǮ
+Sergey Ovchinnikov|Sergei Ovchinnikov	2CEFgǞ
 Sergei Ovchinnikov	3EFV
 Sergei Oviosnov	3cy
 Sergei Ovod	3EF
@@ -861,7 +862,7 @@ Sergei Panov	3EK
 Sergei Parajanov	2p
 Sergei Pareiko	2EFg
 Sergei Parmi	3Wa
-Sergey Parshivlyuk|Sergei Parshivlyuk	2EF
+Sergey Parshivlyuk|Sergei Parshivlyuk	2EFǭ
 Sergei Pasechnik	3CEF
 Sergei Pashin	3W
 Sergei Pavlenko	3p
@@ -882,7 +883,7 @@ Sergei Pestryakov	3EF
 Sergei Pesyakov	3EFg
 Sergei Peterson	3EF
 Sergei Petrenko	3CEF
-Sergei Petrov	2CEFWg
+Sergei Petrov	2CEFWgǭǯǵ
 Sergei Petrow|Sergei Petrov	3p
 Sergei Petrovich Alferev	3Ĕ
 Sergeĭ Petrovich Baldaev	3c
@@ -893,9 +894,9 @@ Sergei Petrowitsch Alexejew	3ad
 Sergei Petshik	3E
 Sergei Pichugin	3EF
 Sergei Pimenov	3EF
-Sergei Pinyayev	3EF
+Sergei Pinyayev	3EFǮ
 Sergei Pirainen	3EV
-Sergei Piskerev	3CEF
+Sergei Piskerev	3CEFǬ
 Sergei Piskunov	3E
 Sergei P. Korikovsky	3c
 Sergei Pleshak	3hm
@@ -911,7 +912,7 @@ Sergei Polischuk	3E
 Sergei Polovikhin	3EF
 Sergei Polstyanov	3CEF
 Sergei Poltavets	3EF
-Sergei Wladimirowitsch Polunin|Sergei Polunin	2an
+Sergei Wladimirowitsch Polunin|Sergei Polunin	2anǴ
 Sergei Polusmiak	3mĨ
 Sergei Polyakov	3E
 Sergei Ponomarenko	2EWcě
@@ -937,7 +938,7 @@ Sergei Prokofevich Timoshkov	3ĝ
 Sergei Prokofieff	3Wf
 Serguei Prokofiev|Sergei Prokofiev	12hmĨ
 Sergei Prokopovich	3ě
-Serguéi Mijáilovich Prokudin-Gorskii|Sergei Prokudin-Gorskii	2c
+Serguéi Mijáilovich Prokudin-Gorskii|Sergei Prokudin-Gorskii	2cǽ
 Sergei Pronjakov	3E
 Sergei Protopopov	3mĨ
 Sergei Pryakhin	3EF
@@ -947,7 +948,7 @@ Sergei Vytauto Puskepalis|Sergei Puskepalis	2ad
 Sergei Putilin	3EF
 Sergei Pyatikopov	3EF
 Sergei Pyzhianov	3E
-Sergei Raad	3EF
+Sergei Raad	3EFǬ
 Sergei Rachmaninoff|Sergei Rachmaninov	12hm
 Sergei Radamsky	3Om
 Sergeĭ Radlov	3m
@@ -979,7 +980,7 @@ Sergei Rozin	3E
 Sergei Rubinstein	3fě
 Sergei Rublevsky	2EX
 Sergey Rudenko|Sergei Rudenko	3cě
-Sergei Rumas|Syarhei Rumas	2ě
+Sergei Rumas|Syarhei Rumas	2ěǺ
 Sergei Russak	3Eī
 Sergei Ryabkin	3E
 Sergei Ryabov	3d
@@ -996,13 +997,13 @@ Sergei Saifulin	3EV
 Sergei Sakharusov	3E
 Sergei Sakhnovski	3E
 Sergei Salazkin	3cy
-Sergei Salnikov	2CEF
+Sergei Salnikov	2CEFǮ
 Sergey Samok|Sergei Samok	3EFg
 Sergei Samoshkin	3E
 Sergei Samsonov	3E
 Sergei Sapego	3E
 Sergeĭ Sapozhnikov	3EFm
-Sergei Sarana	3CEFg
+Sergei Sarana	3CEFgǬ
 Sergei Savchenkov	3CEF
 Sergei Savich	3ct
 Sergei Savin	3m
@@ -1017,14 +1018,14 @@ Sergei Sedyshev	3CEF
 Sergei Selivanov	3E
 Sergei Selyanin	3E
 Sergei Selyutin	3E
-Sergey Semak|Sergei Semak	2CEF
+Sergey Semak|Sergei Semak	2CEFǔǯ
 Sergeĭ Semenov	3W
 Sergei Semyonov	2E
 Sergei Senkin	3p
 Sergei Sentyurin	3E
 Sergei Serafimovich Marchenkov	3ct
 Sergei Serchenkov	3EF
-Sergei Serdyukov	3EF
+Sergei Serdyukov	3EFǓ
 Sergei Serebryakov	3EF
 Sergei Sergeev	3CEF
 Sergei Sergeevich Demidov|Sergey Demidov	3ct
@@ -1039,7 +1040,7 @@ Sergei Sergeyevich Samsonov	3EF
 Sergei Sergeyevich Sheglejev	3cy
 Sergei Sergeyevich Simonov	3EF
 Sergei Sergeyevich Yegorov	3CEF
-Sergei Sergeyev-Tsensky	3W
+Sergei Sergeyev-Tsensky	3Wǵ
 Sergei Shabanov	3E
 Sergei Shaginyan	3EF
 Sergei Shakhrai	3E
@@ -1069,14 +1070,14 @@ Sergei Shimbuev	3E
 Sergei Shipitsyn	3E
 Sergei Shipov	3EX
 Sergei Shipulin	3EF
-Sergei Shirinsky-Shikhmatov|Sergey Shirinsky-Shikhmatov	3W
+Sergei Shirinsky-Shikhmatov|Sergey Shirinsky-Shikhmatov	3Wǵ
 Sergei Shirkunov	3EU
 Sergei Shirokogorov	3cě
 Sergei Shirokov	2E
 Sergei Shivrin	3E
 Sergei Shmelyov	3E
 Sergei Shmonin	3EF
-Serguei Choigu|Sergei Shoigu	1ěĝ
+Serguei Choigu|Sergei Shoigu	1ěĝǽ
 Sergei Sholokhov	3CEF
 Sergei Shudrov	3EF
 Sergei Shulgin	3EF
@@ -1097,7 +1098,8 @@ Sergei Skisov	3Wc
 Sergei Skoblyakov	3CEF
 Sergei Skopintsev	3E
 Sergei Skorovitch|Sergei Skorovich	3EF
-Sergei Skorykh	3EF
+Sergei Skorykh	3EFǬ
+Sergei Skripal	2ǽ
 Sergei Skripka	3hm
 Sergei Skuratov	3c
 Sergei Skvortsov	3E
@@ -1113,15 +1115,15 @@ Sergei Smirnow	3EK
 Sergei Smorgachyov	3EF
 Sergei Smurov	3E
 Sergei Snigirewski	3cy
-Sergei Sobolev	2ctě
+Sergei Sobolev	2ctěǽ
 Sergei Sobolewski	3W
 Sergei Soin	3E
 Sergei Sokolov	3EF
 Sergei Sokurov	3W
 Sergei Soldatov	3CEF
 Sergei Solomatov	3E
-Sergei Solovyov	2CEFWadf
-Sergei Sorokin	2EFc
+Sergei Solovyov	2CEFWadfǵ
+Sergei Sorokin	2EFcǬ
 Sergei Sõtšov	3E
 Sergei Stadler	3hm
 Sergei Stadnikov	3ě
@@ -1132,11 +1134,11 @@ Sergei Starovoitov	3EF
 Sergei Starygin	3E
 Sergei Stebnitsky	3c
 Sergei Stepanchuk	3EF
-Sergei Stepanenko	3EFg
+Sergei Stepanenko	3EFgǬ
 Sergei Stepanov	3EFct
 Sergei Stepanovich Starchenko	3ct
 Sergei Stolyarov	3a
-Sergei Strukov	3EF
+Sergei Strukov	3EFǬ
 Sergei Stukashov	3CEF
 Sergei Stupin	3E
 Sergei Sukasyan	3EFg
@@ -1162,8 +1164,8 @@ Sergei Tashuyev	3CEF
 Sergei Tchoban	3r
 Sergei Telenkov	3E
 Sergei Telyakovsky	3c
-Sergej Temrjoekov|Sergei Temryukov	3CEF
-Sergei Terehhov	3CEF
+Sergej Temrjoekov|Sergei Temryukov	3CEFǩ
+Sergei Terehhov	3CEFǯ
 Sergei Yuryevich Terekhov|Sergei Terekhov	3EF
 Sergei Tereshchenko	3EF
 Sergei Teryayev	3E
@@ -1181,23 +1183,23 @@ Sergei Toporov	3CEF
 Sergei Toropov	3cě
 Sergei Tovkach	3EF
 Sergei Treschev|Sergei Treshchov	2ĕ
-Sergei Tretyakov	3Wc
+Sergei Tretyakov	3Wcǵ
 Sergei Trifonov	3E
 Sergei Trofilov	3E
 Sergei Trofimov	3WamuāĨķ
 Sergei Troitskiy	3CEF
 Sergei Tron	3E
 Sergei Troyan	3EF
-Sergei Trubitsin	3CEF
+Sergei Trubitsin	3CEFǬ
 Sergei Trufanov	3a
-Sergei Tsaregradsky	3EF
+Sergei Tsaregradsky	3EFǬ
 Sergei Tschernych	3E
 Sergei Tšerkassov	3a
 Sergei Tsukanov	3EF
 Sergei Tsvetkov	3E
 Sergei Tsyvko	3E
 Sergei Tulzakov	3E
-Sergei Tumansky	2c
+Sergei Tumansky	2cǽ
 Sergei Tumasyan	3EF
 Sergei Turchenkov	3EF
 Sergei Tverdokhlebov	3E
@@ -1233,7 +1235,7 @@ Sergei Vasilevich Priselkov|Sergey Priselkov	3p
 Sergej Konstantinovich Vasiliev|Sergei Vasiliev	3cy
 Sergei Vasilievich Shestakov	3cy
 Sergei Vasilyev	3c
-Serguei Lebedev|Sergei Vasilyevich Lebedev	2c
+Serguei Lebedev|Sergei Vasilyevich Lebedev	2cǽ
 Sergei Vasilyevich Nikitin	3CEF
 Sergei Vasilyevich Shubin	3EF
 Sergei Vasilyevich Timofeyev	3EF
@@ -1271,7 +1273,7 @@ Sergei V. Nemilov	3c
 Sergei Vohmjanin	3E
 Sergei Volchkov	3Wm
 Sergei Volfenzon	3m
-Sergei Volgin	3CEFOm
+Sergei Volgin	3CEFOmǬ
 Sergei Volkov|Sergey Volkov	2EFĕ
 Sergei Volnukhin	3s
 Sergei Volobuyev	3EF
@@ -1321,7 +1323,7 @@ Sergei Yashin	3EF
 Sergei Yaupov	3E
 Serguey Yefimenko|Sergei Yefimenko	3p
 Sergei Yefimov	3CEF
-Sergei Yegorov	3EF
+Sergei Yegorov	3EFǬ
 Sergei Yelakov	3E
 Sergei Yeliseyev	3EF
 Sergei Yelizarov	3E
@@ -1337,9 +1339,9 @@ Sergeiy Liminovich	3E
 Sergei Yudin	3EOXm
 Sergei Yuferov	3hmĨ
 Sergei Yuminov	3EF
-Sergey Yuran|Sergei Yuran	2CEF
+Sergey Yuran|Sergei Yuran	2CEFǞǧǮ
 Sergei Yurkevich	3EF
-Sergei Yursky	2Wad
+Sergei Yursky	2Wadǵ
 Sergei Yuryevich Glazkov	3EFg
 Sergei Yuryevich Ponomarenko	3EF
 Sergei Yutkevich	2adp
@@ -1367,7 +1369,7 @@ Sergei Zangareev	3EF
 Sergei Zarin	3c
 Sergei Zatikyan	3EFg
 Sergei Zavodovski	3E
-Sergei Zavyalov	3EW
+Sergei Zavyalov	3EWǵ
 Sergei Zaytsev	3EF
 Sergei Zazdravnykh	3EF
 Sergei Zborovsky	3E
@@ -1377,7 +1379,7 @@ Sergei Zelenov	3EF
 Sergei Zemchenko	3E
 Sergei Zemchenok	3E
 Sergei Zemskov	3E
-Sergei Zenjov	2EF
+Sergei Zenjov	2EFǮ
 Sergei Zharmukhamedov	3EK
 Sergei Zhdanov	3EF
 Sergei Zhdanovsky	3E

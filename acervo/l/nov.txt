@@ -27,9 +27,9 @@ Ponte Nova Europa|New Europe Bridge|Nova Europa|New Europe	2Bo
 Ilha Nova Fazenda|Nova Fazenda	3I
 Novafeltria	3ceł
 Nova Floresta	3c
-Nova Friburgo Futebol Clube	3bt
+Nova Friburgo Futebol Clube	3btǃ
+Ponte Nova Futebol Clube|Nova Futebol Clube	3btǃ
 Igreja Nova Futebol Clube|Nova Futebol Clube	3bt
-Ponte Nova Futebol Clube|Nova Futebol Clube	3bt
 Universidade de Nova Gales do Sul|University of New South Wales|Nova Gales do Sul	2U
 Nova Geórgia|New Georgia	2i
 Novagli	3ceł
@@ -43,7 +43,7 @@ Nová hoľa	3m
 Nova Igreja|Nieuwe Kerk	3g
 Nova Igreja da Mãe de Deus|Nea Ekklesia of the Theotokos	3Bg
 Vulcão de Nova Iguaçu|Nova Iguaçu Volcano|Nova Iguaçu	3mv
-Nova Iguaçu Futebol Clube	3bt
+Nova Iguaçu Futebol Clube	3btǃ
 Universidade da Nova Inglaterra|University of New England|Nova Inglaterra	2U
 Universidade de Nova Iorque|New York University|Nova Iorque|New York	1U
 Nova Ivanivka	3ceƅ
@@ -268,8 +268,8 @@ Novo Cinemas	3M
 Novo Cruzeiro	3c
 Castelo Novo de Manzanares el Real|New Castle of Manzanares el Real|Novo de Manzanares el Real	3Bk
 Novoderevyankovskaya	3ceŲ
-Isla Novo Destino|Novo Destino	3I
 Ilha Novo Destino|Novo Destino	3I
+Isla Novo Destino|Novo Destino	3I
 Novodevichy Belltower	3BT
 Novo-Diveevo	3g
 Novodmitriyevskaya	3ceŲ
@@ -377,8 +377,8 @@ Novopokrovskaya	3ceŲ
 Novopskov	3ceƅ
 Novoraychikhinsk	3ceŲ
 Rio Novo|Novo River	1c
-Porta-aviões soviético Novorossiysk|Novorossiysk	2N
 B-261 Novorossiysk|Novorossiysk	3N
+Porta-aviões soviético Novorossiysk|Novorossiysk	2N
 Novorossiysk	3N
 Novorossiysk TV Tower	3BT
 Novorozhdestvenskaya	3ceŲ

@@ -30,11 +30,11 @@ Otajärvi	3L
 Otakarka	3T
 Otake	3acmvń
 Otake Bridge|Otake	3o
+MV Otaki|Otaki	3N
 Ōtaki Castle|Ōtaki	3Bk
 Ōtaki River|Ōtaki	3r
 Mount Ōtaki|Ōtaki|Otaki	3m
 Ōtaki Museum|Ōtaki	3u
-MV Otaki|Otaki	3N
 Otaki	3cŦ
 Mount Otakine|Otakine	3m
 Otalora dorretxea	3BTk
@@ -257,8 +257,8 @@ Otradnoye	3ceŲ
 Otradnyy	3ceŲ
 Otrado-Kubanskoye	3ceŲ
 FK Otrant|Otrant	3Ot
-Otranto Cathedral|Otranto	3Bg
 RMS Otranto|Otranto	3N
+Otranto Cathedral|Otranto	3Bg
 Otranto	3ceł
 Otrębusy	3ceŬ
 Otrick Island|Otrick	3i
@@ -279,8 +279,8 @@ Otsamunho	3m
 Monte Otse|Otse Hill|Otse	3m
 Otse	3cfĔ
 Otsechënnaja	3m
-Otsego Lake|Otsego	3L
 USS Otsego|Otsego	3N
+Otsego Lake|Otsego	3L
 Otsego	3cnƇƢ
 Otsein	3M
 Otshel'nik	3m
@@ -307,11 +307,11 @@ Ottauquechee River|Ottauquechee	3r
 Ottava	3ceł
 Ottaviano	3ceł
 Ottaviano Augusto	3N
-Rio Ottawa|Ottawa River|Ottawa	1r
 Universidade de Ottawa|University of Ottawa|Ottawa	2U
+USS Ottawa|Ottawa	3N
+Rio Ottawa|Ottawa River|Ottawa	1r
 HMCS Ottawa|Ottawa	3N
 Ottawa River|Ottawa	3r
-USS Ottawa|Ottawa	3N
 Ottawa University|Ottawa	3U
 Ottawa	2ƇƛƝƬ
 Ottawa Art Gallery	3Bu
@@ -331,10 +331,10 @@ Ottensoos	3ceĤ
 Ottenstein	3cemĤ
 Ottenthal	3ceĊ
 Ilha Otter|Otter Island|Otter	3i
+USS Otter|Otter	3N
 River Otter|Otter	3r
 Otter Lake|Otter	3L
 Otter Falls|Otter	3BC
-USS Otter|Otter	3N
 Otter	2NcemĤ
 HMS Otter|Otter	2N
 HMCS Otter|Otter	3N
@@ -464,8 +464,8 @@ Otun-Ekiti	3cfš
 Otuocha	3cfš
 Otupoto Falls|Otupoto	3C
 Otura	3ceī
-HMS Otus|Otus	3BNu
 USS Otus|Otus	3N
+HMS Otus|Otus	3BNu
 Otutara	3c
 Otuwhero River|Otuwhero	3r
 Otuzco	3csũ
@@ -475,9 +475,9 @@ Otvazhny	3N
 Otvel	3r
 Otvesnaja	3m
 Otwarta Pracownia	3u
+SS Otway|Otway	3N
 HMS Otway|Otway	3N
 HMAS Otway|Otway	3N
-SS Otway|Otway	3N
 Otway Covered Bridge|Otway Covered	3o
 Otwock	3ce
 Otxandio	3ceī

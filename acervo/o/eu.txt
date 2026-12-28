@@ -10,12 +10,12 @@ Eu, Claudius|I, Claudius	2l
 Euclid	3Pq
 Euclidea	3gją
 Euclidean Lands	3gją
-Euclidean Skies	3gją
+Euclidean Skies	3gjąƊ
 Euclide Brown	3p
 Eu Compro Esta Mulher	3hr
 eu confesso|Confessions	3l
 Eudial	3e
-Eudora	3e
+Eudora	3eƟ
 Eudossia e Paolo, o I martiri	3o
 Eu Dou O Que Ela Gosta	3bfĂĊ
 Eu e a Aldeia|I and the Village	3q
@@ -31,7 +31,7 @@ Eufemio	3o
 Eufemio da Messina	3o
 Eufemio di Messina	2o
 Eu Fico Loko	3bfĄĊ
-Eufloria	3gjąĜ
+Eufloria	3gjąĜƊ
 Eugen	3ev
 Eugene	2lvĚ
 Eugene A. Grant	3v
@@ -40,8 +40,8 @@ Eugene Bradford	3p
 Eugène Hoeben	3p
 Eugène Manet on Isle of Wight	3q
 Eugène Murer	3q
-Eugene Onegin	1flď
 Yevgeny Onegin|Eugene Onegin	2fo
+Eugene Onegin	1flď
 Eugene Pontecorvo	3p
 Eugene Porter	3p
 Eugene Rantz	3e
@@ -71,6 +71,8 @@ Eugenio	3f
 Eugénio, Eugénio|Voltati Eugenio	3fĀ
 The Eugenist	3fĄ
 Eugeo	3ev
+Eu Gosto	3ſ
+Eu Gosto de Você	3ſ
 Eu haere ia oe	3q
 An Euil Srey An	3fĂ
 Eula	3v
@@ -85,6 +87,7 @@ Eulogy	3făĊ
 Eu Matei Lúcio Flávio	3bfĂ
 Eu me lembro|I Remember	3bfă
 Eumenides	3o
+Eu Mereço!	3ƍ
 Eu m'escondisc, domna, que mal no mier	3l
 Eu mesmo: Retrato - Paisagem|Myself: Portrait – Landscape	3q
 Eumeswil	3l
@@ -96,6 +99,7 @@ E una domenica sera di novembre	3fĀ
 Eu Não Conhecia Tururú	3bfă
 Eu Não Quero Voltar Sozinho|I Don't Want to Go Back Alone	2f
 Eu Não Sou Eu|True Identity	3fāĊ
+Eu não Sou um Bom Lugar	3ű
 Eu Não Tenho Medo|I'm Not Scared|I'm Not Afraid	2NSfră
 Eunbiryeong	3Srĕ
 Eun-Byul	3gj
@@ -119,6 +123,8 @@ Eunuch of Empire	3M
 Eunuchs	3ă
 A Eunuch's Dream	3q
 The Eunuch's Wife	3Ă
+Eu Nunca Amei Alguém como Te Amei	3ſ
+Eu Nunca Mentiria pra Você	3ƍ
 Eun-yi	3p
 EUobserver	3J
 Eu odeio o Big Bróder	3bfĄĊ
@@ -126,29 +132,30 @@ Eu odeio o Orkut	3bfĄĊ
 Eu, Olga Hepnarová|I, Olga Hepnarová	3fĄ
 Euphausia Etoreika	3v
 Euphemia li Britannia	3e
-Euphoria	1fgjsăĄą
-Euphoria Kids	3ę
+Euphoria	1fgjsăĄąžƄƊ
+Euphoria Kids	3ęƍ
 The Euphoria of Being	3Ą
 Euphrosine	3o
 Euphues	3l
 Eupolemius	3l
 Eu Prometo	3hr
 Eu querìa usar calças|Good Girls Don't Wear Trousers	3l
+Eu Quero Tudo!|I Want it All!	3ƍ
 Eu quero ver|Je veux voir	3fă
 Eu Quero Você	3Sr
 Eurabia	3J
 EurAsia Daily	3J
-Eurasia Express Satsujin Jiken	3gjĜ
+Eurasia Express Satsujin Jiken	3gjĜƌ
 EurasiaNet, Inc.	3J
 Eurasia: The Conquest of the East	3Srĕ
 O Castelo de Eureka|Eureeka's Castle	3Sr
-Eureka|Eureka: A Prose Poem	1JSdefgjlrĀĂăđ
 The Eureka	3l
+Eureka|Eureka: A Prose Poem	1JSdefgjlrĀĂăđ
 Eureka Day	3l
 Eureka Seven	2Sad
 Eureka Seven: AO	3Sad
 Eureka Seven: Hi-Evolution	3Sadć
-Eureka Seven vol. 1: The New Wave	3gjĜ
+Eureka Seven vol. 1: The New Wave	3gjĜƌ
 Eureka Seven Vol. 2: The New Vision	3gjĜ
 Eureka Stockade	2Sfr
 Eureka Street	3Slr
@@ -171,8 +178,8 @@ Eurocops	3Sr
 Eurocracy	3jk
 euro.cz	3J
 Euro Euphoria|EuroEufooria	3Ą
-Eurofighter Typhoon	3gj
-Euro Fishing	3gjĜ
+Eurofighter Typhoon	3gjƊ
+Euro Fishing	3gjĜƊƋ
 Euroflesh 14: Rocco Unleashed	3ā
 EuroFront	3jk
 Eurogang	3SrĒ
@@ -182,8 +189,9 @@ Euromag	3J
 Euromaidan Press	3J
 Euroman	3J
 Euromoney	3J
-Europa	1JfgjklvāČđĜ
-Europa 1400: The Guild	3gj
+Euro Neuro	2ž
+Europa	1JfgjklvāČđĜƉƊƌ
+Europa 1400: The Guild	3gjƊ
 Europa 1945-2030	3jk
 Europa 2005 - 27 octobre	3fă
 Europa 51|Europe '51	2f
@@ -199,23 +207,26 @@ Europa's Fairy Book	3l
 Europas letzter Sommer	3Ą
 Europa trilogy	3ć
 Europa Universalis	2k
-Svea Rike|Europa Universalis: Crown of the North	2gjk
-Europa Universalis: Rome	2gj
-Europa Universalis V	2gj
+Svea Rike|Europa Universalis: Crown of the North	2gjkƊ
+Europa Universalis II	2Ɗ
+Europa Universalis III	2Ɗ
+Europa Universalis IV	2Ɗ
+Europa Universalis: Rome	2gjƊ
+Europa Universalis V	2gjƊ
 Europe	3J
 Europe Ablaze	3gj
 Europe Aflame	3jk
 Europe: A History	3l
 The European	2J
-European 5-a-Side	3gj
-European Air War	3gj
+European 5-a-Side	3gjƋ
+European Air War	3gjƊ
 Europe: A Natural History	3Sr
 The European Building	3Sr
-Lothar Matthäus - Die Interaktive Fußballsimulation|European Champions	3gj
-European Championship 1992	3gj
+Lothar Matthäus - Die Interaktive Fußballsimulation|European Champions	3gjƋ
+European Championship 1992	3gjƋ
 European Chinese News	3J
 European Closing Bell	3Sr
-European Club Soccer	3gjġ
+European Club Soccer	3gjġƋ
 The European Conservative	3J
 The European Correspondent	3J
 Europe and the People Without History	3l
@@ -228,10 +239,10 @@ European Magazine	3J
 European Market Wrap	3Sr
 European Nights	3f
 European Pravda	3J
-European Rest Cure	3f
+European Rest Cure	3fƇ
 The Europeans	2fĂ
-European Soccer Challenge	3gj
-European Super League	2gjĜ
+European Soccer Challenge	3gjƋ
+European Super League	2gjĜƊƋ
 European War 6: 1804	3gj
 European Western Balkans	3J
 Europe a Prophecy	3l
@@ -239,15 +250,16 @@ Europe Doesn't Answer	3f
 Europe Échecs	3J
 Europe, Europe	3l
 Europe, General Delivery	3f
-Europe Heatwave Simulator	3gj
+Europe Heatwave Simulator	3gjƊ
 Europe in the Raw	3f
 Europe in Winter	3lĚ
 Europe on the bull	3q
 Europe Outside Your Tent	3Ĕ
-Europe Racer	3gjĜĞ
+Europe Racer	3gjĜĞƊƋ
 Europe Raiders	3fĄ
 Europeras	3o
 Europe, she loves	3fĄ
+Europe's Living A Celebration	3Ž
 Europe This Week	3Sr
 Europe Today	3J
 Europe Tonight	3Sr
@@ -260,7 +272,7 @@ Eurosong	3Sr
 Eurosong 70: Naši ljudi, naše pjesme	3Sr
 Eurotrash	3l
 EuroTrip	1ăĊ
-Euro Truck Simulator 2	1Ĝ
+Euro Truck Simulator 2	1ĜƊ
 EuroTrump	3fĄ
 EurovisionAgain	3Sr
 Eurovision Canada	3Sr
@@ -276,7 +288,8 @@ Eurydice	2lo
 Eur zac’had marvailhou	3l
 Eu Sei Quem Me Matou|I Know Who Killed Me	2făđ
 Eu Sei que Vou Te Amar|Love Me Forever or Never	3fĀ
-Eusine	3ev
+Eu sem Você	3ſ
+Eusine	3evƖ
 Euskadi Roja	3J
 Euskadi Sioux	3J
 Euskalduna naiz, eta zu?	3Sr
@@ -292,6 +305,8 @@ Eu sou Ingrid Bergman|Ingrid Bergman: In Her Own Words	3fĄ
 Eu Sou Mais Eu	3bfĄĊ
 Eu Sou Malala|I Am Malala	3l
 Eu sou o Amor|Two Weeks in September	3f
+Eu Sou o Mensageiro|The Messenger	3ƍ
+Eu Sou o Ursinho Gummy|I'm a Gummy Bear	3Ž
 Eu sou uma lésbica	3l
 Eu Sou um Gato|I Am a Cat	2l
 Eustace	3v
@@ -307,6 +322,7 @@ Eustus	3v
 Eu Te Amo|I Love You	2fĀ
 Eu Te Amo Renato|I Love You Renato	3bfĄ
 Eu te Darei o Céu	3bf
+Eu Te Esperarei	3ſ
 Eût-elle été criminelle...	3fă
 Euterpe	3J
 Euthanasia	3ă
@@ -323,7 +339,9 @@ Eutsi!	3fă
 Eu Tu Eles|Me You Them	3făĊ
 Eu, Tu e Todos os Que Conhecemos|Me and You and Everyone We Know	2făĎ
 Eu Vi|Haunted	3NSrĔ
+Eu Vim pra Ficar	3ſ
 Eu Vi o Brilho da TV|I Saw the TV Glow	2ftđ
+Eu, Você, o Mar e Ela	3ſ
 Eu Vou Encontrar-te|I Will Find You	3NSr
 Euzkadi	3J
 Euzko Gogoa	3J

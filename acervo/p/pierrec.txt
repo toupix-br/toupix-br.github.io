@@ -4,9 +4,9 @@ Pierre Cabanne	3Wě
 Pierre Cabrol	3r
 Pierre Cacault	3p
 Pierre Cachan	3cy
-Pierre Cadéac	3m
+Pierre Cadéac	3mǼ
 Pierre Cahuc	3ě
-Pierre Cahuzac	3CEF
+Pierre Cahuzac	3CEFǢ
 Pierre Caille	3ps
 Pierre Caillet	3EW
 Pierre, I Lassurance|Pierre Cailleteau	3r
@@ -24,7 +24,7 @@ Pierre Camara	3Eī
 Pierre Cambronne	2ĝ
 Pierre Camelbeeck	3E
 Pierre Caminade	3W
-Pierre Camo	3W
+Pierre Camo	3Wǵ
 Pierre Camoletti	3E
 Pierre Camonin	3m
 Pierre Camou	3E
@@ -51,7 +51,7 @@ Pierre Carita|Peter Carita	3Ĕ
 Pierre Carles	3ad
 Pierre Carlier	3EK
 Pierre Carmien	3c
-Pierre Carmouche	3Wm
+Pierre Carmouche	3Wmǵ
 Pierre Carnac	3Wě
 Pierre Caron	2Wdě
 Pierre Carpentier	3ě
@@ -60,13 +60,13 @@ Pierre Carré de Lusançay|Pierre Carré de Luzançay	3Q
 Pierre Carrier-Belleuse	3p
 Pierre Carron	3ps
 Pierre Cartellier	3s
-Pierre Carteus	3EF
-Pierre Cartier	3ct
+Pierre Carteus	3EFǯ
+Pierre Cartier	3ctǽ
 Pierre Carton	3EĬ
 Pierre Casaubieilh	3m
 Pierre Casè	3p
 Pierre Casiraghi	2EP
-Pierre Casoni	3EF
+Pierre Casoni	3EFǢ
 Pierre Cassen	3W
 Pierre Cassignard	3a
 Pierre Cassou-Noguès	3Wdf
@@ -90,16 +90,18 @@ Pierre Cayol	3p
 Pierre Cazals	3E
 Pierre Cazaux	3EĬ
 Pierre Caze	3W
+Pierre-Cédric	3Ȋ
 Pierre-Cédric Labrie	3E
 Pierre-Célestin Nihorimbere	3Eī
 Pierre-Célestin Roux-Lavergne	3f
+Pierre-Célestin Rwigema	3Ǻ
 Pierre Celestin Yana	3EU
 Pierre Célice	3p
 Pierre Cendors	3W
 Pierre Céré	3W
-Pierre Cérésole	2ct
+Pierre Cérésole	2ctǽ
 Pierre Cérou	3W
-Pierre Certon	32m
+Pierre Certon	32mǼ
 Pierre Cerveau	3m
 Pierre César	1W
 Pierre-César Abeille	32hm
@@ -113,9 +115,10 @@ Pierre Chagnon	3amĨ
 Pierre Chaine	3W
 Pierre Chalita	3bp
 Pierre Chalmin	3W
-Pierre Chambiges	3r
+Pierre Chambiges	3rǼ
 Pierre Chambon	3cyĔ
 Pierre Chambrin	3o
+Pierre Chammassian	3ǳ
 Pierre Chamorin	3E
 Pierre Chamoun	3a
 Pierre Champagne	3a
@@ -131,7 +134,7 @@ Pierre Chaplais	3ě
 Pierre Chapoulart	3r
 Pierre Chapoutot	3EW
 Pierre Chappaz	3cĞ
-Pierre Chappuis	3Wc
+Pierre Chappuis	3Wcǵ
 Pierre Charbonnier	3dfp
 Pierre Charby	3m
 Pierre Chardon	3W
@@ -139,7 +142,7 @@ Pierre Chareau	3r
 Pierre Charette	3E
 Pierre Charial	3m
 Pierre Charland	3W
-Pierre Charles	1EU
+Pierre Charles	1EUǺȊ
 Pierre-Charles Alexandre Louis	3Ĕ
 Pierre-Charles Baquoy	3p
 Pierre-Charles Boudot	3E
@@ -171,7 +174,7 @@ Pierre-Charles Marquis	3p
 Pierre-Charles Peuf	3E
 Pierre Charles Poussin	3p
 Pierre-Charles Robert	3c
-Pierre-Charles Roy	3W
+Pierre-Charles Roy	3Wǵ
 Pierre-Charles Simart	3s
 Pierre Charles Trémolières	3p
 Pierre Charlier	3E
@@ -181,7 +184,7 @@ Pierre Charpenne	3Q
 Pierre Charpentier	3E
 Pierre Charpy	3E
 Pierre Charras	3Wa
-Pierre Charron	2W
+Pierre Charron	2WǼ
 Pierre Chartier	3p
 Pierre Charton	3EĬ
 Pierre Charvet	3m
@@ -192,15 +195,15 @@ Pierre Chastelain	3W
 Pierre Chastellain	3m
 Pierre Chastenay	3c
 Pierre Chatagny	3a
-Pierre Chatillon	3Wm
+Pierre Chatillon	3Wmǵ
 Pierre Chatton	3hm
 Pierre Chaulet	3Ĕ
 Pierre-Chaumont Liadières	3W
 Pierre Chaunu	3ě
 Pierre Chavagné	3W
 Pierre Chavot	3Wě
-Pierre Chavrondier	3EF
-Pierre Chayriguès	3CEFg
+Pierre Chavrondier	3EFǢ
+Pierre Chayriguès	3CEFgǢ
 Pierre Chazal	3W
 Pierre Chédeville	3m
 Pierre Chemin	3m
@@ -211,7 +214,7 @@ Pierre Chenier	3E
 Pierre Cheret	3Om
 Pierre Chérèze	3mu
 Pierre-Chéri Lafont	3Wa
-Pierre Chesneau	3EF
+Pierre Chesneau	3EFǢ
 Pierre Chesnot	3W
 Pierre Chessex	3W
 Pierre Chevalier	2EQdĬ
@@ -246,7 +249,8 @@ Pierre Clair	3s
 Pierre Clarel	3a
 Pierre Claret	3E
 Pierre Claret de Fleurieu	3Ğ
-Pierre Clastres	2cf
+Pierre Clastres	2cfǽ
+Pierre-Claude	3Ȋ
 Pierre-Claude Convers	3r
 Pierre-Claude de Maurey d'Orville	3W
 Pierre-Claude Fontenay	3ě
@@ -268,7 +272,7 @@ Pierre Claverie	3W
 Pierre-Claver Ilboudo	3W
 Pierre Claver Mella	3EU
 Pierre-Claver Zeng Ebome	3m
-Pierre Clavier	3EF
+Pierre Clavier	3EFǢ
 Pierre Clayette	3p
 Pierre Clemens	3EĬ
 Pierre Clément|Jean-Pierre Clément	1Wdpě
@@ -344,10 +348,10 @@ Pierre Corneille	1W
 Pierre-Corneille Blessebois	3W
 Pierre Corneille Van Geel	3cpy
 Pierre Cornu	3p
-Pierre Cornud	3EF
+Pierre Cornud	3EFǢ
 Pierre Cornuel	3WpĴ
 Pierre Cornut-Gentille	3W
-Pierre Corrard	3W
+Pierre Corrard	3Wǵ
 Pierre Corréia	3E
 Pierre Cortellezzi	3m
 Pierre Corvol	3cyĔ
@@ -361,7 +365,7 @@ Pierre Costabel	3ctě
 Pierre Costantini	3W
 Pierre Costar	3W
 Pierre Coste	3Wě
-Pierre Cotant	3EF
+Pierre Cotant	3EFǢ
 Pierre Cotignon de la Charnaye	3W
 Pierre Cottard	3r
 Pierre Cottier	3E
@@ -387,7 +391,7 @@ Pierre Courrège	3d
 Pierre Court	3E
 Pierre Courtade	3W
 Pierre Courtens	3p
-Pierre Courteys	3p
+Pierre Courteys	3pǼ
 Pierre Courtin|Pierre Louis Maurice Courtin	3p
 Pierre Courvoisier	3p
 Pierre Cousin	3Ect
@@ -409,15 +413,16 @@ Pierre Cressoy	3a
 Pierre Creton	3d
 Pierre Crignon	3W
 Pierre Crinon	3E
+Pierre Croce	3ǲ
 Pierre Crozat	3r
 Pierre Cruzatte	3Q
 Pierre Cullaz	3muĀ
 Pierre Culot	3s
 Pierre Cunha de Almeida	3BEg
-Pierre Curie	1c
+Pierre Curie	1cǽ
 Pierre Curillon	3s
 Pierre Curzi	3a
 Pierre Cusson	3cyĔ
-Pierre Custers	3EF
+Pierre Custers	3EFǩ
 Pierre Cuypers jr.	3r
 Pierre-Cyrille Hautcœur	3ě

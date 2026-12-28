@@ -1,7 +1,7 @@
 FC Magnitogorsk|Magnitogorsk	3Ot
 FC Magnit Zheleznogorsk|Magnit Zheleznogorsk	3t
 F.C. Magpies|Bruno's Magpies FC|Bruno's Magpies	2Otā
-Futebol Clube da Maia|F.C. Maia	3Ot
+Futebol Clube da Maia|F.C. Maia	3Otǁ
 FC Maiak Chirsova|Maiak Chirsova	3Ot
 FC Makhachkala|Makhachkala	3t
 FC Makila Mabe|Makila Mabe	3t
@@ -19,22 +19,22 @@ FC Mamer 32|Mamer 32	3Ot
 FC Manas-Ordo Talas|Manas-Ordo Talas	3t
 KG United Bishkek|FC Manas Talas|Manas Talas	3t
 FC Manitoba|Manitoba	3t
-Football Club Mantois|FC Mantes|Mantes	3Ot
+Football Club Mantois|FC Mantes|Mantes	3Otǀ
 Football Club Manu Laeva|F.C. Manu Laeva	3t
 FC Maramureș  Baia Mare|Maramureș  Baia Mare	3Ot
 FC Marbellí|Marbellí	3ă
-Futebol Clube do Marco|F.C. Marco	3Ot
+Futebol Clube do Marco|F.C. Marco	3Otǁ
 FC Margveti Zestafoni|FC Margveti Zestaponi|Margveti Zestafoni|Margveti Zestaponi	3t
 FC Marica Belovo|Marica Belovo	3Ot
-FC Marigot|Marigot	3Ot
-Futebol Clube de Marinhas|FC Marinhas|Marinhas	3Ot
+FC Marigot|Marigot	3Otǀ
+Futebol Clube de Marinhas|FC Marinhas|Marinhas	3Otǁ
 FC Marisca Mersch|Marisca Mersch	3Ot
 FC Maritsa Plovdiv|Maritsa Plovdiv	3Ot
 FC Illichivets Mariupol|FC Mariupol|Illichivets Mariupol|Mariupol	2t
-FC Markkleeberg|Markkleeberg	3Ot
-FC Marmande|Marmande	3Ot
+FC Markkleeberg|Markkleeberg	3Otǀ
+FC Marmande|Marmande	3Otǀ
 FC Martigny-Sports|Martigny-Sports	3Ot
-Football Club de Martigues|FC Martigues|Martigues	2Ot
+Football Club de Martigues|FC Martigues|Martigues	2Otǀ
 FC Martinenc|Martinenc	3Otă
 FC Martve|Martve	3t
 FC Maruyasu Okazaki|Maruyasu Okazaki	3t
@@ -46,7 +46,7 @@ F.C. Master Burgas	3Ot
 FC Matanzas|Matanzas	3t
 FC Matchakhela Khelvachauri|Matchakhela Khelvachauri	3t
 Società Sportiva Matera Calcio|FC Matera|Matera	2OtĂ
-FCM Aubervilliers	3Ot
+FCM Aubervilliers	3Otǀ
 FC Mauerwerk|Mauerwerk	3Ot
 FC Maxline Viciebsk|Maxline Viciebsk	2Ot
 FC Mayabeque|Mayabeque	3t
@@ -55,10 +55,10 @@ FCM Câmpina	3Ot
 FC M.C. Tallinn|M.C. Tallinn	3Ot
 FCM Dorohoi	3Ot
 FCM Dunărea Galați	3Ot
-Fußball-Club Eintracht Schwerin e.V.|FC Mecklenburg Schwerin|Mecklenburg Schwerin	3Ot
+Fußball-Club Eintracht Schwerin e.V.|FC Mecklenburg Schwerin|Mecklenburg Schwerin	3Otǀ
 FC Medyk Morshyn|Medyk Morshyn	3Ot
 FC Megasport|Megasport	3t
-FC Memmingen|Memmingen	3Ot
+FC Memmingen|Memmingen	3Otǀ
 FC MEN	3t
 FC Mendrisio|Mendrisio	3Ot
 FC MEPhI Moscow|MEPhI Moscow	3t
@@ -91,7 +91,7 @@ FC Metalurh Samar|Metalurh Samar	3Ot
 FC Metalurh Zaporizhya|FC Metalurh Zaporizhzhia|Metalurh Zaporizhya|Metalurh Zaporizhzhia	2t
 FC Meteor Tallinn|Meteor Tallinn	3Ot
 FC Metiznik Magnitogorsk|Metiznik Magnitogorsk	3t
-Football Club de Metz|FC Metz|Metz	1Ot
+Football Club de Metz|FC Metz|Metz	1Otǀ
 FC Metz|Metz	3t
 FC Meyrin|Meyrin	3Ot
 FC Mglebi Zugdidi|Mglebi Zugdidi	3t
@@ -118,11 +118,12 @@ FC Mondercange|Mondercange	2Ot
 FCM Onești	3Ot
 FC Monmouth|Monmouth	3t
 FC Monolit Moscow|Monolit Moscow	3t
-Football Club Montceau Bourgogne|FC Montceau|Montceau	3Ot
+Football Club Montceau Bourgogne|FC Montceau|Montceau	3Otǀ
 FC Monthey|Monthey	3Ot
-F.C. Montlouis	3Ot
+F.C. Montlouis	3Otǀ
 FC Montreal|Montreal	3t
 FC Montreux-Sports|Montreux-Sports	3Ot
+FC Morangis-Chilly	3ǀ
 FC Moravia FCM|Moravia FCM	3t
 FC Mordovia Saransk|Mordovia Saransk	2t
 FC More Feodosia|More Feodosia	3Ot
@@ -135,7 +136,7 @@ Club Deportivo Motagua|F.C. Motagua	2t
 FC Motocross	3t
 FC Motor Poltava|Motor Poltava	3t
 FC Motor Zaporizhzhia|Motor Zaporizhzhia	3Ot
-FC Motor Zeulenroda|Motor Zeulenroda	3Ot
+FC Motor Zeulenroda|Motor Zeulenroda	3Otǀ
 Clarkstown SC Eagles|FC Motown|Motown	3t
 FC Mouna|Mouna	3t
 FC Moush Charentsavan|Moush Charentsavan	3t
@@ -147,9 +148,9 @@ FC MSA Dolní Benešov|MSA Dolní Benešov	3Ot
 FCM Târgoviște	3Ot
 FCM Târgu Mureș|ASA 2013 Târgu Mureș	2Ot
 FCM Traiskirchen	3Ot
-FC Mtsapéré|Mtsapéré	3Ot
+FC Mtsapéré|Mtsapéré	3Otǀ
 FC Mtskheta|Mtskheta	3t
-Football Club Mulhouse|FC Mulhouse|Mulhouse	2Ot
+Football Club Mulhouse|FC Mulhouse|Mulhouse	2Otǀ
 FCM Ungheni	3Ot
 F.C. Municipal Valencia	3t
 FC Münsingen|Münsingen	3Ot

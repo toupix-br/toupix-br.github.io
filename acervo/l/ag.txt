@@ -50,8 +50,8 @@ Agan River|Agan	2r
 Agana Heights Village	3c
 Aganan	3acŪ
 Agana Spanish Bridge|Agana Spanish	3Bo
-Agano River|Agano-gawa|Agano	2r
 Japanese cruiser Agano|Agano	2N
+Agano River|Agano-gawa|Agano	2r
 Agano	3acń
 Aganogawa Bridge|Aganogawa	3o
 Aganogawa-o-hashi	3o
@@ -458,7 +458,7 @@ Agoulmim Iker	3L
 Agoura	3cnƇƓ
 Agoura Hills	3cnƇƓ
 Rio Agout|Agout	2r
-AGOVV Apeldoorn	2Ot
+AGOVV Apeldoorn	2Otǁ
 Agoy	3cerŲ
 Agoyán	3BC
 Agpangi	3acŪ
@@ -478,7 +478,7 @@ Agravaqar	3m
 Agréau	3r
 Ágreda	3ceī
 Agremiação Esportiva Canedense	3bt
-Agremiação Sportiva Arapiraquense	2bt
+Agremiação Sportiva Arapiraquense	2btǂ
 Castelo de Agres|Castle of Agres|Agres	3Bk
 Agres River|Agres	3r
 Agres	3ceī
@@ -533,7 +533,7 @@ Rio Agrișteu|Agrișteu River|Agrișteu	3r
 Agrișu Mare	3ceŰ
 Agriya	3r
 Mount Ağrı National Park|Ağrı National Park|Mount Ağrı	3BP
-Agroceres Futebol Clube	3bt
+Agroceres Futebol Clube	3btǃ
 Agrochemical F.C.|Agrochemical	3t
 FC Agro-Goliador Chișinău|Agro-Goliador Chișinău	3Ot
 Agron	3cerī
@@ -546,7 +546,7 @@ Agropolis	3Bu
 Agrosport	3t
 Agrotikos Asteras|Agrotikos Asteras F.C.	3Ot
 Agrotikos Asteras Stadium|Agrotikos Asteras	3E
-Ağrıspor	3t
+Ağrıspor	3tǁ
 Agrumatue	3r
 Agrupació Esportiva Piera	3ă
 Agrupación Deportiva Alcorcón|AD Alcorcón	2Oă
@@ -669,7 +669,8 @@ Agüero's Family Tower	3k
 Agugliano	3ceł
 Agugliaro	3ceł
 Águia Branca	3c
-Águia Futebol S/S Ltda.	3bt
+Águia de Marabá Futebol Clube	3ǂ
+Águia Futebol S/S Ltda.	3btǃ
 Ilha de Aguiar|Aguiar	3I
 Castelo de Aguiar da Beira|Castle of Aguiar da Beira|Aguiar da Beira	3k
 Aguiar da Beira	3ceŭ
@@ -764,8 +765,8 @@ Agulu|Igbo	3Lcf
 Agumbulyak	3r
 Agung Rai Museum of Art	3Bu
 Agung Temple	3Bu
-Aguni Island|Aguni	3i
 Japanese escort ship Aguni|Aguni	3N
+Aguni Island|Aguni	3i
 Aguntum	3Bu
 Aguobu-Owa	3cfš
 Agupit	3acŪ

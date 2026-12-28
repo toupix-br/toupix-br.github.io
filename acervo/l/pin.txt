@@ -134,8 +134,8 @@ Pindi Bhattian	3ac
 Pindiga	3cf
 Pindi Gheb	3acū
 Pindimedu Waterfalls	3BC
-Monte Pindo|Mount Pindo|Pindo	2m
 Rio Pindo|Kanianitis|Pindo	3r
+Monte Pindo|Mount Pindo|Pindo	2m
 Pindobaçu	3c
 Greek destroyer Pindos|Pindos	3N
 Pindra	3r
@@ -180,8 +180,8 @@ Pinehouse Lake|Pinehouse	3L
 Pinehurst Lake|Pinehurst	3L
 Pinehurst	2cnƇƚƠƲ
 Pineios	2r
-Pine Island	2cinƇƣƲ
 USS Pine Island|USS Pine|Pine Island	3N
+Pine Island	2cinƇƣƲ
 Pine Island Center	3cnƇƖ
 Pine Island Drive Bridge|Pine Island Drive	3o
 Pine Island Ridge	3cnƇƖ
@@ -315,15 +315,15 @@ Pinhal Novo	3ce
 Rio Pinhão|Pinhão River	3R
 Praia da Pinheira|Pinheira	3p
 Complexo Poliesportivo Pinheirão|Pinheirão	3E
-Pinheirense Esporte Clube	3bt
+Pinheirense Esporte Clube	3btǂ
 Rio Pinheirinho|Pinheirinho River|Pinheirinho	3R
 Ilha do Pinheirinho|Pinheirinho	3I
 Pinheiro Atlético Clube	3bt
 Pinheiro Grande	3ceŭ
 Pinheiro Machado	3c
 Rio Pinheiros|Pinheiros River|Pinheiros	3R
-Praia dos Pinheiros|Pinheiros	3p
 Ilha dos Pinheiros|Pinheiros	3I
+Praia dos Pinheiros|Pinheiros	3p
 Pinheiros	3c
 Pinheiros Futebol Clube	3bt
 Pinhuã River|Pinhuã	3R
@@ -348,12 +348,12 @@ Pinit	3acŪ
 Pinizelić	3i
 Pinjarra	3cċ
 Pinjaur	3acĿ
+USS Pink|Pink	3N
 Pink Lake|Pink	2L
 Pink	2McnƇƭ
 Pink Mountain|Pink	3m
 HMS Pink|Pink	3N
 Pink Palace|Pink	3k
-USS Pink|Pink	3N
 Pinka	2r
 Pinkafeld	3ceĊ
 Pinkberry	3M
@@ -379,9 +379,9 @@ SS Pink Star|Pink Star	3N
 Pinky	3M
 River Pinn|Pinn	3r
 Pinn Island|Pinn	3i
+Mount Pinnacle|Pinnacle	3m
 Pinnacle Peak|Pinnacle	2m
 The Pinnacle	2ABTm
-Mount Pinnacle|Pinnacle	3m
 Pinnacle Mountain|Pinnacle	2m
 Pinnacle Centre	3ABT
 The Pinnacle@Duxton	3ABT
@@ -389,8 +389,8 @@ Pinnacle Marina Tower	3ABT
 Pinnacle Point	2m
 Pinnacle Rock	3im
 Pinnacles National Park|Pinnacles	2BP
-Pinnau	3r
 SS Pinnau|Pinnau	3N
+Pinnau	3r
 Pinneberg	3cemĤ
 Pinneberg transmitter	3T
 USS Pinnebog|Pinnebog	3N

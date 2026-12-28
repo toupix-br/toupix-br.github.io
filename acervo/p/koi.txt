@@ -2,11 +2,11 @@ Koiatu Koiatu	3E
 Ko I-Chen	3ad
 Kōichi	3a
 Kōichi Abe	3W
-Koichi Ae	3EFg
+Koichi Ae	3EFgǬ
 Kōichi Akashi	3EĮ
 Koichi Akita	3C
 Kōichi Aoki	3m
-Koichi Aparicio	3EF
+Koichi Aparicio	3EFǫ
 Koichi Arai	3d
 Kōichi Ariga	3a
 Koichi Arimoto	3cy
@@ -47,21 +47,21 @@ Kōichi Harada	3EĮ
 Kōichi Haraguchi	3E
 Koichi Harukure	3W
 Kōichi Hasebe	3a
-Koichi Hashigaito	3EF
-Koichi Hashimoto	3EFaĠ
-Koichi Hashiratani	2C
+Koichi Hashigaito	3EFǬǭ
+Koichi Hashimoto	3EFaĠǬ
+Koichi Hashiratani	2CǬǮ
 Kōichi Hashizume	3a
 Kōichi Hata	3EVW
 Kōichi Hattori	32EmĮ
-Koichi Hayashi	3Ea
+Koichi Hayashi	3Eaǰ
 Kōichi Hazawa	3W
-Koichi Higashi	2EF
+Koichi Higashi	2EFǬǯ
 Kōichi Hirabayashi	3E
 Koichi Hirakida	3EN
 Koichi Hirate	3cy
 Kōichi Hiro	3m
 Koichi Hiroki	3mu
-Koichi Hirono	2EFg
+Koichi Hirono	2EFgǬ
 Kōichi Honda	3EWĮ
 Koichi Hori	3EĮ
 Kōichi Hoshina	3EĮ
@@ -70,12 +70,12 @@ Kōichi Hyūga	3a
 Kōichi Idetsu	3E
 Kōichi Igawa	3a
 Kōichi Iiboshi	3W
-Kōichi Iijima	3W
+Kōichi Iijima	3Wǵ
 Kōichi Ikejiri	3E
 Kōichi Ikekubo	3m
 Kōichi Ikeue	3EĮ
 Kōichi Ikura	33m
-Kōichi Imanishi	3EF
+Kōichi Imanishi	3EFǬ
 Kōichi Inomata	3E
 Kōichi Inoue	2EdĭĮ
 Kōichi Ise	3Wm
@@ -102,15 +102,15 @@ Kōichi Katsuragi	3a
 Kōichi Kawabata	3E
 Kōichi Kawabe	3m
 Koichi Kawaguchi	3E
-Koichi Kawai	3EF
+Koichi Kawai	3EFǬǭ
 Koichi Kawakami	3cy
 Koichi Kawakita	3d
 Kōichi Kawamura	3m
 Koichi Kawana	3r
 Kōichi Kawanishi	3mħ
-Koichi Kawazoe	3EF
+Koichi Kawazoe	3EFǬ
 Kōichi Kazumura	3a
-Koichi Kidera	2EFg
+Koichi Kidera	2EFgǬ
 Kōichi Kihara	3W
 Kōichi Kikuchi	3EU
 Kōichi Kimura	3W
@@ -121,19 +121,19 @@ Koichi Kita	3cy
 Kōichi Kitagawa	3EĮ
 Kōichi Kitamura	3a
 Kōichi Kitazawa	3cr
-Koichi Kobayashi	2EFm
+Koichi Kobayashi	2EFmǬ
 Kōichi Kojima	3a
 Kōichi Kondō	3W
 Kōichi Korenaga	3m
 Kōichi Koshimura	3a
 Koichi Kubo	3E
-Koichi Kudo	2CEFg
+Koichi Kudo	2CEFgǬ
 Kōichi Kume	3p
 Kōichi Kunihira	3E
 Kōichi Kuriyama	3ac
 Kōichi Kuroda	3a
 Kōichi Kusakari	3a
-Koichi Maeda	2EFar
+Koichi Maeda	2EFarǬǭ
 Kōichi Maeno	3E
 Kōichi Makigami	3m
 Kōichi Makishima	3a
@@ -151,7 +151,7 @@ Koichi Mitani	3W
 Kōichi Miura	3am
 Kōichi Miwa	3ad
 Koichi Miyano	3ES
-Koichi Miyao	3EF
+Koichi Miyao	3EFǬǯ
 Kōichi Mizuhara	3a
 Koichi Mizushima	3EGc
 Koichi Momma	3c
@@ -161,7 +161,7 @@ Kōichi Morita	2EmuĒĩĮ
 Kōichi Motokawa	3cy
 Kōichi Muramatsu	3m
 Kōichi Muraoka	3EĮ
-Koichi Murata	3EFĮ
+Koichi Murata	3EFĮǬǮ
 Kōichi Nabatame	3p
 Kōichi Nagano	3a
 Kōichi Nagasawa	3EK
@@ -171,7 +171,7 @@ Kōichi Nakajima	3m
 Koichi Nakamura	2EWcmĮķ
 Koichi Nakano	3EcīĬ
 Kōichi Nakayama	3EaĮ
-Koichi Nakazato	3EF
+Koichi Nakazato	3EFǬǯ
 Kōichi Namiki	3m
 Kōichi Narasaka	3c
 Koichi Nasu	3Ep
@@ -190,7 +190,7 @@ Kōichi Oguriyama	3a
 Koichi Ohata	3Wd
 Kōichi Ōhigashi	3E
 Kōichi Ōhori	3a
-Koichi Oita	2C
+Koichi Oita	2CǬǯ
 Kōichi Okada	3EU
 Kōichi Okumura	3Ep
 Kōichi Okuya	3f
@@ -207,6 +207,7 @@ Koichi Otsuka	3cy
 Koichi Ōya	3E
 Kōichi Ozawa	3EĮ
 Koichi Pettas	3EU
+Kōichirō	3Ȉ
 Kōichirō Akahoshi	3W
 Kōichirō Akutsugawa	3E
 Kōichirō Chikuba	3r
@@ -224,11 +225,11 @@ Kōichirō Kaga	3p
 Kōichirō Kameyama	3m
 Kōichirō Kanno	3hm
 Kōichirō Kanzaki	3a
-Koichiro Katafuchi	2CEF
+Koichiro Katafuchi	2CEFǬǮ
 Koichiro Kawano	3Eĭ
 Kōichirō Kijima	3a
 Koichiro Kikuchi	3E
-Koichiro Kimura	3EMr
+Koichiro Kimura	3EMrǰ
 Koichiro Kobayashi	3E
 Kōichirō Koga	3EV
 Kōichirō Kokubun	3f
@@ -244,17 +245,17 @@ Koichiro Mitani	3E
 Koichiro Miura	3cy
 Kōichirō Miyahara	3W
 Kōichirō Morioka	3Eaī
-Koichiro Morita	2EFcg
+Koichiro Morita	2EFcgǬ
 Kōichirō Muroya	3m
 Koichiro Nagata	3Eī
-Koichiro Nagatomo	2EF
+Koichiro Nagatomo	2EFǬǯ
 Kōichirō Naka	3mħ
 Kōichirō Nakagami	3E
 Koichiro Nakamura	3cy
 Koichiro Nishi	3Wa
 Kōichirō Nishikawa	3c
 Kōichirō Nishimura	3a
-Kōichirō Nitta	3EF
+Kōichirō Nitta	3EFǬ
 Kōichirō Numazawa	3EaĮ
 Kōichirō Okada	3EĮ
 Kōichirō Okuda	3W
@@ -294,10 +295,10 @@ Kōichi Sakaguchi	3a
 Kōichi Sakai	3Eī
 Koichi Sakamoto	3Wad
 Kōichi Sakata	3m
-Koichi Sato	2EFamr
+Koichi Sato	2EFamrǬǮ
 Kōichi Sekiguchi	3cy
 Kōichi Sekikawa	3EĮ
-Koichi Sekimoto	2EF
+Koichi Sekimoto	2EFǬǭ
 Kōichi Shibata	3m
 Koichi Shibukawa	3cy
 Kōichi Shimada	3hm
@@ -313,7 +314,7 @@ Koichi Sugihara	3ap
 Koichi Sugii	3Whm
 Kōichi Sugimoto	3E
 Koichi Sugimura	3E
-Koichi Sugiyama	2CEFahmĨĮ
+Koichi Sugiyama	2CEFahmĨĮǬǭ
 Kōichi Suzuki	2Eamĭ
 Kōichi Tabo	3m
 Kōichi Tabuchi	3Ea
@@ -329,7 +330,7 @@ Kōichi Takemoto	3d
 Kōichi Takihana	3c
 Koichi Tamanuki	3cy
 Kōichi Tamura	3ac
-Koichi Tanaka	1EMc
+Koichi Tanaka	1EMcǽ
 Kōichi Tani	3mu
 Kōichi Taniguchi	3EĮ
 Koichi Tanikawa	3p
@@ -339,7 +340,7 @@ Kōichi Tateishi	3a
 Kōichi Tatsumi	3EK
 Kōichi Terasawa	3mĩ
 Kōichi Tōchika	3a
-Koichi Togashi	2CEF
+Koichi Togashi	2CEFǬǭ
 Koichi Tohei	2E
 Koichi Tomozawa	3W
 Koichi Tonuma	3r
@@ -358,7 +359,7 @@ Koichi Uehara	3Eĭ
 Kōichi Uemoto	3EĮ
 Kōichi Ueno	3d
 Kōichi Uenoyama	3a
-Koichi Usui	3EF
+Koichi Usui	3EFǬ
 Koichi Uzaki	3m
 Koichi Wada	3E
 Koichi Wajima	3EU
@@ -382,34 +383,40 @@ Koichi Yazaki	3c
 Kōichi Yokono	3Ĕ
 Kōichi Yokota	3a
 Kōichi Yokoyama	3cě
-Koichi Yokozeki	2EF
+Koichi Yokozeki	2EFǬǭ
 Kōichi Yoshida	3W
-Koichi Yoshimura	3EF
+Koichi Yoshimura	3EFǬ
 Kōichi Yoshinari	3c
 Kōichi Yoshino	3m
 Kōichi Yoshizawa	3C
+Koide	3Ȁ
 Koide Chōjūrō	3ct
 Koide Motoki	3W
 Koide Tsubara	3W
+Koido	3Ȅ
 Koidu Einla	3ES
 Koidu Ferreira	3W
 Koidu Killing	3ES
+Koidula	3Ȅ
 Koidula Piir	3cl
 Koidu Lassmann	3r
+Koie	3Ȁ
 Koigi wa Wamwere	3W
+Koik	3Ȅ
 Koikawa Harumachi	3Wp
 Koikawa Harumasa	3p
 Koike Chikyoku	3p
-Ko Ikeda	3EFa
+Ko Ikeda	3EFaǬ
 Koike Kyokkō	3p
 Koike Naoki	3cy
 Koike Yoshihiro	3E
-Koikili Lertxundi	3EF
+Koikili Lertxundi	3EFǦ
 KoiKoi Nelligan	3E
 Koi Kumazura	3a
 Koil	36m
 Koilasbasiney Devi	3W
 Koili Devi Mathema	3m
+Kõima	3Ȅ
 Kō Imura	3a
 Kōi Nagata	3W
 Ko In-beom	3a
@@ -424,30 +431,44 @@ Koi Okazawa	3E
 Koi Perich	3EĪ
 Koira Balipuni	3W
 Ko Ise	3EF
+Koishi	3Ȁ
 Koishii e Hush|Koishii & Hush	3m
-Ko Ishikawa	2EFm
+Ko Ishikawa	2EFmǬǭ
 Koishi Yamaji	3W
-Ko Iso	3E
+Ko Iso	3EȀ
 Koi Suwannagate	3e
+Koit	3Ȅ
+Koita	3Ȁ
 Koita Atai	3E
+Kō Itakura	2Ǭǭ
 Koit Alekand	3cy
 Koit Annamaa	3E
 Koitatoi Kidali	3Eī
+Koitjärv	3Ȅ
 Koit Joor	3EU
 Koit Kelder	3m
 Koit Komissarov	3r
+Koitla	3Ȅ
 Koit Lääts	3c
+Koitmäe	3Ȅ
+Koitmets	3Ȅ
 Koito	3m
 Koito Gentarō	3p
 Koit Püss	3p
+Koitsalu	3Ȅ
 Koit Soasepp	3Om
 Kōitsu Ishiwata	3p
 Kōitsu Ogawa	3p
 Koit Toome	2aĨ
 Koi Turnbull	3W
+KOITV	3ǲ
+Kõiv	3Ȅ
 Koivistolaiset	3m
+Kõivupuu	3Ȅ
 Kō Iwadate	3m
+Koiwai	3Ȁ
 Kō Iwasaki	3m
+Koiyocabe	3ǲ
 Ko Izawa	3E
 Koizumi Akihiro	3cy
 Koizumi Ayaru	3p

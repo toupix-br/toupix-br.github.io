@@ -1,7 +1,7 @@
 River Feale|Feale	2r
 Feanwâlden	3ceţ
-HMS Fearless|Fearless	2N
 USS Fearless|Fearless	3N
+HMS Fearless|Fearless	2N
 USS Fearnot|Fearnot	3N
 Mount Fearon|Fearon	3m
 Fearon's Athletic	3Ot
@@ -9,8 +9,8 @@ Fearrington Village	3cnƇƦ
 Feartagar Castle|Feartagar	3Bk
 Feasterville	3cnƇƯ
 Feast of the Cross Church in Fastiv	3g
-Rio Feather|Feather River|Feather	2r
 Mount Feather|Feather	3m
+Rio Feather|Feather River|Feather	2r
 Feather Falls|Feather	3BC
 Feather Peak|Feather	3m
 Feather Museum|Feather	3u
@@ -255,9 +255,9 @@ Feinberg House	3u
 Feinmechanisches Museum Fellenbergmühle	3Bu
 Feios Church|Feios	3Bg
 Feira Forte Club	3bt
-Feira Futebol Clube	3bt
+Feira Futebol Clube	3btǂ
 Feira Nova	3c
-Feirense Futebol Clube	3bt
+Feirense Futebol Clube	3btǂ
 Feiring Church|Feiring	3g
 Feiring iron works	3u
 Feisa	3ceŰ
@@ -278,8 +278,8 @@ Feistritz im Rosental	3ceĊ
 Feistritz ob Bleiburg	3ceĊ
 MV Feisty Gas|Feisty Gas	3N
 FeiTeng	3M
-Rio Feitoria|Arroio Feitoria|Feitoria	3R
 Ilha da Feitoria|Feitoria	3Ii
+Rio Feitoria|Arroio Feitoria|Feitoria	3R
 Feitosa River|Feitosa	3R
 Rio Feiurdeni|Feiurdeni	3r
 Feiying Pagoda	3BT
@@ -462,6 +462,7 @@ Felucca Plutón	3N
 Seleção de Futebol da Alta Hungria|Felvidék national football team	3t
 Female Artists of the Mougins Museum|Female Artists of the Mougins	3Bu
 Femilet	3M
+Fémina Omni Sports Hem	3ǀ
 Fémina White Star Woluwe	3Ot
 Femlingen	3L
 Femmine Island|Femmine	3i
@@ -498,7 +499,9 @@ Fener Ada	3i
 Fenerbahçe University|Fenerbahçe	3U
 Fenerbahçe Museum|Fenerbahçe	3u
 Fenerbahce	3N
-Fenerbahçe S.K. Academy	3t
+Fenerbahçe Spor Kulübü|Fenerbahçe Istanbul	1ǁ
+Fenerbahçe S.K. Academy	3tǁ
+Fenerspor	3ǁ
 Rio Feneș|Feneș River|Feneș	2r
 Feneș	3ceŰ
 Fenestrelle	3ceł
@@ -564,15 +567,15 @@ Fenimore Art Museum|Fenimore Art	3Bu
 USS Fenimore Cooper|Fenimore Cooper	3N
 Fenimore Rock	3i
 Feni Polytechnic Institute	3U
-Castelo de Fénis|Fénis Castle|Fénis	2Bku
 Rio Feniș|Feniș River|Feniș	3r
+Castelo de Fénis|Fénis Castle|Fénis	2Bku
 Fénis	3ceł
 Feni Soccer Club	3t
 Fenit Island|Fenit	3i
 Ilhas Fénix|Phoenix Islands|Fénix|Phoenix	1i
-Fénix 2005 Futebol Clube	3bt
+Fénix 2005 Futebol Clube	3btǃ
 Fenix FC	2Otă
-Fénix Futebol Clube	3bt
+Fénix Futebol Clube	3btǂ
 Fénix Grande River|Fénix Grande	3r
 FENIX Museum of Migration	3Bu
 Fenja	3N
@@ -678,12 +681,12 @@ Fereydūn Kenār	3acŁ
 Fereydūnshahr	3acŁ
 Férez	3ceī
 Fergana State University|Fergana State	3U
+USS Fergus|Fergus	3N
 River Fergus|Fergus	3r
 HMCS Fergus|Fergus	3N
-USS Fergus|Fergus	3N
 Fergus Falls	3cnƇƣ
-Ferguson Peak|Ferguson	3m
 Mount Ferguson|Ferguson	3m
+Ferguson Peak|Ferguson	3m
 Ferguson Falls|Ferguson	3BC
 Ferguson Lake|Ferguson	3L
 Ferguson River|Ferguson	3r
@@ -699,7 +702,7 @@ Feria	3ceī
 Feričanci	3ceĹ
 Feridhoo	3i
 Rio Ferigari|Ferigari River|Ferigari	3r
-Feriköy SK	3t
+Feriköy SK	3tǁ
 Férin	3ceĮ
 FC Ferizaj|Ferizaj	2Ot
 Ferizaj	3e
@@ -735,28 +738,29 @@ Fermont	3cnĖ
 Fermoselle	3ceī
 Fermoy	3ceĽ
 Fermoyle Castle|Fermoyle	3Bk
+USS Fern|Fern	3N
 Fern Lake|Fern	3L
 Fern Island|Fern	3i
 Fern Falls|Fern	3BC
-USS Fern|Fern	3N
 Fern Acres	3cnƇƘ
 Fernana	3cfƂ
 Ilha dos Fernandes|Fernandes	3I
 Fernández	3csĉ
-Ilha de Fernandina|Fernandina Island|Fernandina	2i
 USS Fernandina|Fernandina	3N
+Ilha de Fernandina|Fernandina Island|Fernandina	2i
 Fernandina Beach	3cnƇƖ
 Fernand Léger National Museum|Fernand Léger National	3Bu
 Ilha do Fernando|Fernando	3I
 Fernando Alonso Sports Complex	3Bu
 Fernando de la Mora	3cs
-Fernando de Noronha	1c
 Ilha de Fernando de Noronha|Fernando de Noronha	3I
+Fernando de Noronha	1c
 Parque Nacional Marinho de Fernando de Noronha|Fernando de Noronha Marine National Park|Marinho de Fernando de Noronha|Fernando de Noronha Marine	3BP
 Fernando García Museum|Fernando García	3u
 Ponte Fernando Henrique Cardoso|Fernando Henrique Cardoso	3o
 Universidade Fernando Pessoa|Fernando Pessoa University|Fernando Pessoa	3U
 Fernandópolis	3c
+Fernandópolis Futebol Clube	3ǃ
 Fernán-Núñez	3ceī
 Fernan Vaz Lagoon	3L
 Fernbank Museum of Natural History	3Bu
@@ -919,9 +923,9 @@ El Pobaleko burdinola|Ferrería de El Pobal	3Bu
 Ferreries	3ceī
 Ferreruela	3ceī
 Ferreruela de Huerva	3ceī
+USS Ferret|Ferret	3N
 HMS Ferret|Ferret	2N
 SS Ferret|Ferret	3N
-USS Ferret|Ferret	3N
 Agorregi ironworks|Ferretería Agorregi	3Bu
 Ferrette	3ceĮ
 Ferrey River|Ferrey	3r
@@ -980,6 +984,7 @@ Ponte Ferroviária do Jamor|Jamor Railway Bridge|Ferroviária do Jamor|Jamor Rai
 Ponte Ferroviária do Ocreza|Ocreza Railway Bridge|Ferroviária do Ocreza|Ocreza Railway	3Bo
 Ponte Ferroviária dos Mouratos|Ferroviária dos Mouratos	3o
 Ponte Ferroviária Estreito-Aguiarnópolis|Ferroviária Estreito-Aguiarnópolis	3Bo
+Ferroviário Atlético Clube	2ǂ
 Ferroviario Corrientes	3Ā
 Museu Ferroviário de Arco de Baúlhe|Ferroviário de Arco de Baúlhe	3u
 Museu Ferroviário de Bragança|Ferroviário de Bragança	3u
@@ -990,13 +995,13 @@ Museu Ferroviário de Juiz de Fora|Ferroviário de Juiz de Fora	3u
 Museu Ferroviário de Lagos|Ferroviário de Lagos	3u
 Museu Ferroviário de Lousado|Museu dos Caminhos de Ferro de Lousado|Ferroviário de Lousado|Caminhos de Ferro de Lousado	3Bu
 Museu Ferroviário de Macinhata do Vouga|Macinhata do Vouga railway museum|Ferroviário de Macinhata do Vouga|Macinhata do Vouga railway	3Bu
-Ferroviário de Nova Lisboa	3Ot
+Ferroviário de Nova Lisboa	3Otǁ
 Museu Ferroviário de Santarém|Ferroviário de Santarém	3u
 Museu Ferroviário de Sorocaba|Ferroviário de Sorocaba	3u
 Museu Ferroviário de Tubarão|Ferroviário de Tubarão	3u
 Museu Ferroviário do Azerbaijão|Azerbaijan Railway Museum|Ferroviário do Azerbaijão|Azerbaijan Railway	2Bu
-Ferroviário Esporte Clube	3bt
-Ferroviário Esporte Clube do Cabo	3bt
+Ferroviário Esporte Clube	3btǂ
+Ferroviário Esporte Clube do Cabo	3btǂ
 Clube Ferroviário de Pemba|Ferroviário Pemba	3t
 Museu Ferroviário Regional de Bauru|Ferroviário Regional de Bauru	3u
 Ferroviarios de Chile|C.D. Ferroviarios de Chile	3tĀ
@@ -1150,7 +1155,7 @@ Fethiye	3acƃ
 Fethiye District Stadium|Fethiye District	3E
 Fethiye-Kaş Marine National Park|Fethiye-Kaş Deniz Millî Parkı|Fethiye-Kaş Marine	3P
 Fethiye Mosque, Kars	3g
-Fethiyespor	3t
+Fethiyespor	3tǁ
 Rio Fetița|Fetița River|Fetița	3r
 Fetlar	2i
 Fetoa	3i
@@ -1219,7 +1224,7 @@ Fexhe-le-Haut-Clocher	3ceď
 Feydhoo	3i
 Feydhoofinolhu	3i
 SC Feyenoord|Feyenoord	3t
-Feyenoord Academy	3Ot
+Feyenoord Academy	3Otǁ
 Feyenoord Academy Ghana	3t
 Feytiat	3ceĮ
 Feyẕābād	3aŁ

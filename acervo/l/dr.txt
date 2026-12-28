@@ -172,7 +172,7 @@ Dragsö	3i
 Rio Dragu|Dragu River|Dragu	3r
 Dragu	3ceŰ
 Drăgugești	3ceŰ
-SC Draguignan|Draguignan	3Ot
+SC Draguignan|Draguignan	3Otǀ
 Draguignan	3ceĮ
 Dragunara	3i
 Rio Drăguș|Drăguș River|Drăguș	3r
@@ -450,7 +450,7 @@ Drenovci Monastery	3g
 Drenovë	3ceĆ
 Drenovets	3ceđ
 Drensteinfurt	3ceĤ
-SC Drente|Drente	3Ot
+SC Drente|Drente	3Otǁ
 Drents Museum|Drents	2Bu
 Drentsche Aa	3r
 Drentsche Aa National Park|Nationaal Park Drentsche Aa|Drentsche Aa	3BP
@@ -469,7 +469,7 @@ Dresden Academy of Fine Arts	2U
 Dresden Armory	3Bu
 Dresden City Museum|Dresden City	3Bu
 Dresden City Art Gallery	3Bu
-Dresden English Football Club	3Ot
+Dresden English Football Club	3Otǀ
 Dresden International University|Dresden International	3U
 Dresden Museum of Ethnology|Museum für Völkerkunde Dresden	3Bu
 Dresden Old Zion Church|Dresden Old Zion	3Bg
@@ -479,6 +479,7 @@ Dresden Transport Museum|Dresden Transport	3Bu
 Fernsehturm Dresden-Wachwitz|Dresden TV tower	3BT
 Dresdner Energiemuseum	3u
 Dresdner Fußballmuseum	3u
+Dresdner SC Fußball 98	3ǀ
 Dreshchanka	3r
 Dreshchanka-Yol	3r
 Dresher	3cnƇƯ
@@ -735,8 +736,8 @@ M/S Gotland|Drotten	3N
 Drotten church ruin	3g
 Drottningbron	3o
 Drottning Fredrika Dorotea Wilhelmina	3N
-Palácio de Drottningholm|Drottningholm Palace|Drottningholm	1Bu
 SS Drottningholm|RMS Virginian|Drottningholm|Virginian	3N
+Palácio de Drottningholm|Drottningholm Palace|Drottningholm	1Bu
 Drottningholm	3BNu
 Drottningholm Palace Chapel	3g
 Drottningholmsbron	3Bo
@@ -745,7 +746,7 @@ Drottningskär Citadel	3Bu
 Drottning Sofia Magdalena	3N
 Drottningtorgsbron	3o
 Drottning Victoria	3N
-FC Drouais|Drouais	3Ot
+FC Drouais|Drouais	3Otǀ
 Droude	3r
 Droué	3ceĮ
 Droue-sur-Drouette	3ceĮ

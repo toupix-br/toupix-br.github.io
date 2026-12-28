@@ -28,7 +28,7 @@ Moral Mazes	3l
 Ordem Moral|Moral Order	3f
 Moral Orel	3Sd
 Moral Politics	3l
-Morals	3f
+Morals	3fƇ
 Morals at Midnight	3f
 Morals for Men	3f
 Morals for Sale	3f
@@ -52,7 +52,7 @@ Morangos com Açúcar - O Filme	3fĄ
 Moranguinho|Strawberry Shortcake	3Sd
 Moranguinho na Cidade Grande|Strawberry Shortcake: Berry in the Big City	3Sd
 Moranguinho: O Filme Doces Sonhos|Strawberry Shortcake: The Sweet Dreams Movie	3fă
-Moran of the Lady Letty	3f
+Moran of the Lady Letty	3fƇ
 Moran of the Marines	3f
 Moran of the Mounted	3f
 Mora Piya	3Sr
@@ -66,7 +66,7 @@ Morazán	3fĄ
 Mor bag rattet	3Ċ
 The Morbegs	3Sr
 Morbid: A Love Story	3ă
-Morbid: The Seven Acolytes	3gjĜ
+Morbid: The Seven Acolytes	3gjĜƉƊ
 Morbius	1esċđ
 Morbo	3ep
 Morbus Dei	3l
@@ -98,10 +98,10 @@ Mörderspiel	3f
 Morderstwo|Murder	3f
 Mordew	3ę
 Mord for åbent tæppe	3f
-Mordhau	3gj
+Mordhau	3gjƊ
 Mordheim	3jk
-Mordheim: City of the Damned	3gjĜĠ
-Mordheim: Warband Skirmish	3gją
+Mordheim: City of the Damned	3gjĜĠƊ
+Mordheim: Warband Skirmish	3gjąƉ
 Mordi e fuggi|Dirty Weekend	3fĂĊ
 Mord in bester Gesellschaft	3Sr
 Mord in Rio|Murder in Rio	3f
@@ -113,17 +113,18 @@ Mordkommission Istanbul	3SrĒ
 Mord Latro	3e
 Mord, lilla vän	3f
 Mord mit Aussicht	3SrĒ
-Mordor: The Depths of Dejenol	3gjĠ
+Mordor: The Depths of Dejenol	3gjĠƊ
 Mordparta	3Sr
 Mordred	2epvĥ
 Mordroc	3v
 Mordru	3epĥ
-More	2JfĄ
+More	2JfĄƇ
 More4 News	3Sr
 More About Nostradamus	3f
 More About the Children of Noisy Village	3fĀĈĊ
 More Alive than Dead	3Ą
 More American Graffiti	3fĀĂĊ
+More and More	3ż
 More Ants in the Pants	3făĊ
 More Beautiful|Wunderschöner	3f
 More Beautiful for Having Been Broken	3fĄ
@@ -143,6 +144,7 @@ Moreel Triptych	3q
 More English Fairy Tales	3l
 The More Excellent Way	3f
 More Fun Comics	3J
+More Fun-Key-Word	3Ɓ
 Moreh Maru	3fĄĊ
 More in Common	3Sr
 More Kittens	3f
@@ -152,9 +154,10 @@ Morella	2l
 Morel's Invention|L'invenzione di Morel	3fsĂď
 More Milk, Yvette	3fđ
 More Money Than Manners	3f
+More, More, More	3Ż
 More, More Than Meets The Eye	3ā
 Morena Clara	2SfrĊĖ
-Morenatsu	3gj
+Morenatsu	3gjƊ
 More New Arabian Nights: The Dynamiter	3l
 Morenga	3f
 A Moreninha	2bfhrĂ
@@ -182,11 +185,13 @@ More Tears	3Sr
 More tender than tender...	3l
 ...More than 1000 Words	3ă
 More Than a Game	3fă
+More Than a Lover	3Żƃ
 Fūfu Ijō, Koibito Miman|More Than a Married Couple, But Not Lovers	2M
 More Than a Match for the Navy	3fĊ
-More Than a Miracle	2f
+More Than a Miracle	2fƇ
 More Than Anything in the World	3fă
 More Than a Secretary	3fĎ
+More Than a Woman	3Ž
 More Than Blue	2făĄ
 More than Blue: The Series	3NSr
 More than Brothers	3fĄ
@@ -194,7 +199,7 @@ More Than Conquerors	3l
 Plus que jamais|More Than Ever	3f
 More Than Family	3f
 More than Famous	3ă
-More Than Friends	3Srĕ
+More Than Friends	3Srĕž
 More than friendship	2flĄ
 More Than Frybread	3Ą
 More than Honey	3fĄ
@@ -211,12 +216,14 @@ More Than One Universe	3lĚ
 More Than Only	3fĄĊ
 More than Puppy Love	3fă
 More Than Superhuman	3l
-More Than This	3Sr
+More Than That	3Ž
+More Than This	2Srž
 More Than Words	3Sr
-More Than Words Can Say	3Srĕ
+More Than Words Can Say	3Srĕƃ
 More Than Yesterday	3fāĊ
 More Than You Deserve	3u
-The More the Merrier	2fĎ
+More Than You Know	3ž
+The More the Merrier	2fĎƇ
 The More Things Change...	3Ā
 Há Mais Coisas no Céu|More Things in Heaven	3lĚ
 More to Be Pitied Than Scorned	3f
@@ -226,7 +233,7 @@ More Trouble	3f
 More Truth Than Poetry	3f
 Mōretsu Atarō	3M
 Moretum	3l
-More Vampires in Havana	3f
+More Vampires in Havana	3fƈ
 More Vegas Games	3gj
 More volnuetsya raz	3f
 The More We Are Together	3Sr
@@ -282,6 +289,7 @@ Mor Gaon Mor Desh	3Ą
 Morgawr	3lę
 Morgen	3fĄ
 Morgenavisen	3J
+Morgen Ben Ik Rijk	3Ɓ
 Morgenbladet	2J
 Morgenblatt für gebildete Stände	3J
 Morgen das Leben	3fĄ
@@ -307,8 +315,8 @@ Morgiana	2eftĂ
 Morgomir	3v
 Morgonbladet	3J
 Morgonsoffan	3Sr
-Morgue	3ftĄ
 Cadáveres 2|The Morgue	3ă
+Morgue	3ftĄ
 Morgunblaðið	2J
 Morgus the Magnificent	3p
 Mor ho!	3l
@@ -322,6 +330,7 @@ Moribito: Guardian of the Spirit|Moribito	3Srĕ
 Moribito: O Guardião do Espírito|Moribito: Guardian of the Spirit	3lę
 Moribito II: Guardian of the Darkness	3ę
 Moribito series	3ę
+Moribund the Burgermeister	3ƃ
 Morichika	3Srv
 Moride Hagh	3Ă
 Mo Rigen	3Ą
@@ -359,9 +368,9 @@ Morisuke Yaku	3e
 Moritaka Mashiro	3e
 Morita no Battle Field	3gj
 Morita-san wa Mukuchi	3M
-Morita Shogi 64	3gjġ
+Morita Shogi 64	3gjġƉ
 Mori, The Artist's Habitat	3fĄ
-Morituri	2făČ
+Morituri	2făČƇ
 Morituris	3ftĄ
 Moriturus	3f
 Moritz, Dear Moritz	3fĂ
@@ -398,7 +407,7 @@ Mormon Enigma	3l
 Mormonism: Its Leaders and Designs	3l
 Mormonism Unvailed	3l
 Mormonism Unveiled	3l
-A Mormon Maid	3f
+A Mormon Maid	3fƇ
 Mormon Miracle Pageant	3u
 Mormon No More	3Sr
 The Mormons	3fă
@@ -406,12 +415,13 @@ The Mormons at Home	3l
 Mormor og de åtte ungene	3fĄď
 Mormor og de åtte ungene i byen	3fĂď
 Mormor og de åtte ungene i skogen	3fĂď
-Morn	3p
+Morn	3pƜ
 Morne Plaine	3jk
-Morning	2JfqĄ
 The Morning	3f
+Morning	2JfqĄ
 Morning Advertiser	3J
-The Morning After	2SlrĊ
+The Morning After	2SlrĊŻ
+Morning After Dark	3Ž
 The morning after Trafalgar	3q
 A Morning Alarm	3f
 Morning and Evening	3l
@@ -424,11 +434,12 @@ The Morning Call	3J
 Morning Call	2Sfrđ
 Morning Child	3lęĚ
 Morning Chronicle|The Morning Chronicle	3J
-Morning Coffee	3q
+Morning Coffee	3qż
 Morning Cop - Daite Hold On Me!	3fāĊ
 Morning. Dance of the Nymphs	3q
 Morning Deliveries	3lė
 Morning Departure	3f
+Morning Dew	3Ť
 The Morning Exchange	3Sr
 Morning Exchange	3Sr
 Morning Express	3JSr
@@ -438,7 +449,7 @@ The Morning Gift	3l
 Morning Girls with Kris and Korina	3Sr
 Morning Glories	3q
 Morning Glories and Puppies	3q
-Morning Glory	1SfrvāĄĊĎĕ
+Morning Glory	1SfrvāĄĊĎĕżƇ
 Morning Glow	3Ģ
 Morning. Going to Work	3q
 The Morning Guns	3Ā
@@ -462,7 +473,7 @@ Morning News	3Sr
 Morning, Noon & Night|Morning, Noon and Night	3lě
 Morning, Noon and Night	3f
 A Morning of a Landed Proprietor	3l
-Morning of Kesha the Parrot	3f
+Morning of Kesha the Parrot	3fƈ
 A Morning of Six Weeks	3f
 Morning of the Earth	3fĂ
 Morning of the Execution of the Streltsy	2q
@@ -485,21 +496,21 @@ Morning Show Host	3p
 Morning Show Mysteries	3ć
 Mornings in Jenin	3l
 Mornings on Horseback	3l
-Morning Star	1JSloqrĂĄęĚ
 The Morning Star	3l
+Morning Star	1JSloqrĂĄęĚ
 Morning Story	3Ă
 Asa no namikimichi|Morning's Tree-Lined Street	3f
 A Morning Stroll	3f
-Morning Sun	3fq
+Morning Sun	3fqž
 Asahi wa Kagayaku|The Morning Sun Shines	3f
 Mornings with GMA Regional TV	3Sr
-Morning's Wrath	3gjĠ
+Morning's Wrath	3gjĠƊ
 The Morning Telegraph	3J
 Morningtide	3jk
 Morning Toilette	3q
 Manhã Submersa|Morning Undersea	3fl
-Morning Walk	3fă
 O passeio matinal|The Morning Walk	3q
+Morning Walk	3fă
 The Morning Watch	3l
 A Morning with Farah	3Sr
 Morning Without Parting	2SfrĀĕ
@@ -513,6 +524,7 @@ Moroccan Dream	3ăĊ
 Moroccan Man	3q
 Moroccan Robbery	3fĄĊ
 La symphonie marocaine|The Moroccan Symphony	3fă
+Marrocos|Morocco	2Ƈ
 Morocco Bound	3u
 Morocco: Love in Times of War	3Sr
 Morocco Mirror	3J
@@ -537,11 +549,11 @@ Moro Witch Doctor	3fċ
 Morozko	3fď
 Morph	2Sepr
 Morphe	3v
-Morpheus	2gj
+Morpheus	2gjƊ
 Morpheus and Iris	3q
 Morpheus D. Duvall	3v
 The Morph Files	3Sr
-Morphine	2fgjlăďĢ
+Morphine	2fgjlăďĢƊƌ
 The Morphine Melody	3fĄ
 Morphling	3v
 Morphman	3gj
@@ -550,7 +562,7 @@ Morpho Eugenia	3l
 Morphological Echo	3q
 The Morphology of the Kirkham Wreck	3Ě
 Morphotrophic	3l
-MorphX	3gjğ
+MorphX	3gjğƊƌ
 Morran och Tobias	3Sr
 Morran & Tobias – Som en skänk från ovan	3fĄĊ
 Morrer como um Homem|To Die like a Man	3fă
@@ -564,6 +576,7 @@ Morris Fischer	3p
 Morris from America	3fĄĊ
 Morris Goes to School	3Ā
 Morris O'Brian	3p
+Morrison	3Ɩ
 Morrison krijgt een zusje	3fă
 Morristan	3v
 Morris the Midget Moose	3f
@@ -574,7 +587,7 @@ Morðsaga	3Ă
 The House With Purple Bunches of Grapes|Mor Salkımlı Ev	3l
 Morsarvet	3Sr
 Morscholz	3ă
-Morsels	3gjĜ
+Morsels	3gjĜƉƊ
 Morshu	3v
 Morshyn's Eleven Kids	3fĄĊ
 The Bridal Garland|Morsiusseppele	3f
@@ -586,15 +599,15 @@ Mort	2elpę
 Mortacci	3fĀĊ
 Mortadelo	3Jp
 La gran aventura de Mortadelo y Filemón|Mortadelo & Filemon: The Big Adventure	3făĊď
-Mortadelo y Filemón: El Sulfato Atómico	3gj
-Mortadelo y Filemón II: Safari callejero	3gj
+Mortadelo y Filemón: El Sulfato Atómico	3gjƊ
+Mortadelo y Filemón II: Safari callejero	3gjƌ
 Mortal Causes	3ě
 Mortal Coil	3ę
 Mortal Coil: Adrenalin Intelligence	3gjğ
 Mortal Coils	3l
 Mortal Dictata	3Ě
 Mortal Enemies	3Ă
-Mortal Engines	1SlrĄďĚ
+Mortal Engines	1SlrĄďĚƍ
 Mortal Error	3l
 Mortales la serie	3Sr
 Mortal Fear	3fāđ
@@ -603,53 +616,53 @@ The Mortal Immortal	3l
 Mortal Inheritance	3fā
 Os Instrumentos Mortais: Cidade dos Ossos|The Mortal Instruments: City of Bones	2fsĄċď
 Mortalis	3Ąę
-Mortal Kombat|Mortal Kombat comics	1lċ
-Mortal Kombat 1	2Ĝ
-Mortal Kombat 11	2Ĝ
-Mortal Kombat 3	2Ĝĝġ
-Mortal Kombat 4	2Ĝĝġ
-Mortal Kombat Advance	3gjĝ
+Mortal Kombat|Mortal Kombat comics	1lċƉƊ
+Mortal Kombat 1	2ĜƉƊ
+Mortal Kombat 11	2ĜƉƊ
+Mortal Kombat 3	2ĜĝġƉƊ
+Mortal Kombat 4	2ĜĝġƉƊ
+Mortal Kombat Advance	3gjĝƉ
 Mortal Kombat: Annihilation	2ċ
 Mortal Kombat: Arcade Kollection	3gj
-Mortal Kombat: Armageddon	2gjĜĝ
+Mortal Kombat: Armageddon	2gjĜĝƉƊ
 Mortal Kombat: Conquest	3Sr
-Mortal Kombat: Deadly Alliance	2gjĜĝ
-Mortal Kombat: Deception	2Ĝĝ
+Mortal Kombat: Deadly Alliance	2gjĜĝƉƊ
+Mortal Kombat: Deception	2ĜĝƉƊ
 Mortal Kombat: Defenders of the Realm	3Sd
 Mortal Kombat: Final Battle	3ā
 Mortal Kombat Gold	3gjĝ
-Mortal Kombat II	2fċĜĝġ
-Mortal Kombat Komplete Edition	3gj
+Mortal Kombat II	2fċĜĝġƉƊ
+Mortal Kombat Komplete Edition	3gjƊ
 Mortal Kombat: Legacy	3SrĒ
 Mortal Kombat: Legacy Kollection	3gj
-Mortal Kombat Legends: Cage Match	3f
+Mortal Kombat Legends: Cage Match	3fƈ
 Mortal Kombat Legends: Snow Blind	3f
 Mortal Kombat: Live Tour	3l
 Mortal Kombat Mobile	3gjąĝ
-Mortal Kombat Mythologies: Sub-Zero	2gjĜġ
+Mortal Kombat Mythologies: Sub-Zero	2gjĜġƉƌ
 Mortal Kombat: Onslaught	3gjąĠ
 Mortal Kombat: Rebirth	3f
-Mortal Kombat: Shaolin Monks	2gjĜ
-Mortal Kombat: Special Forces	2gjĜ
-Mortal Kombat: The Journey Begins	3f
-Mortal Kombat: Tournament Edition	3gjĝ
-Mortal Kombat Trilogy	2gjĜĝġ
+Mortal Kombat: Shaolin Monks	2gjĜƊƌ
+Mortal Kombat: Special Forces	2gjĜƌ
+Mortal Kombat: The Journey Begins	3fƈ
+Mortal Kombat: Tournament Edition	3gjĝƉ
+Mortal Kombat Trilogy	2gjĜĝġƉƊ
 Mortal Kombat: Unchained	3gjĜĝ
-Mortal Kombat vs. DC Universe	2gjĜ
-Mortal Kombat X	2Ĝ
+Mortal Kombat vs. DC Universe	2gjĜƊ
+Mortal Kombat X	2ĜƊ
 Mortally wounded	3q
-Mortal Online	3gj
-Mortal Online 2	3gj
+Mortal Online	3gjƊ
+Mortal Online 2	3gjƊ
 Mortal Passions	3fā
-Mortal Shell	3gjĜĠ
-Mortal Shell II	3gjĜĠ
-Pecado mortal|Mortal Sin	2frĂĖ
+Mortal Shell	3gjĜĠƊ
+Mortal Shell II	3gjĜĠƊ
 The Mortal Sin	3f
+Pecado mortal|Mortal Sin	2frĂĖ
 Mortal Sin	3Ă
 Mortal Sins	3āđ
 A Mortal's Journey	3Sd
 Mortal Stakes	3ě
-The Mortal Storm	3fl
+The Mortal Storm	3flƇ
 Mortal Thoughts	2fāđ
 Mortalus: The Quest for Immortality	3gj
 Mortal World	3fĄĊċ
@@ -684,7 +697,7 @@ A Morte de Ofélia	3Ę
 A Morte de Robin Hood|The Death of Robin Hood	2fďđ
 Morte de Sardanápalo|Death of Sardanapalus	2q
 A Morte de Sócrates|The Death of Socrates	1q
-A Morte de uma Ilusão|A Medal for Benny	3f
+A Morte de uma Ilusão|A Medal for Benny	3fƇ
 A Morte de um Apicultor	3l
 Morte de uma Princesa|Death of a Princess	3f
 Mortedo	3o
@@ -692,7 +705,7 @@ Morte do Avarento|Death and the Miser	2q
 A morte do caixeiro viajante|Death of a Salesman	1l
 Morte do Reprovado|Death of the Reprobate	3q
 Morte dos Reis|Death of Kings	3l
-A Morte do Superman|The Death of Superman	3f
+A Morte do Superman|The Death of Superman	3fƈ
 Morte d'Urban	3l
 A Morte e a Morte de Quincas Berro d'Água|The Two Deaths of Quincas Wateryell	3lě
 Morte em Pemberley|Death Comes to Pemberley	2Slrě
@@ -735,7 +748,7 @@ Mor Thengari	3fĄ
 Morticia Addams	3e
 The Mortician	3NSrĄ
 Mortician	3ĥ
-A Mortician's Tale	3gją
+A Mortician's Tale	3gjąƊƌ
 Mortified	3Scr
 Mortified Nation	3Ą
 The Mortifying Ordeal of Being Seen	3M
@@ -761,7 +774,7 @@ Morto Não Fala	3ftĄđ
 Morton & Hayes	3Sr
 Morto ou Vivo|Dead or Alive	3lě
 Os Mortos Não Morrem|The Dead Don't Die	2fĄ
-Mortos Que Matam|The Last Man on Earth	2fď
+Mortos Que Matam|The Last Man on Earth	2fďƇ
 Morto Troisi, viva Troisi!	3fĀĊ
 Mort, où est ta victoire?	3f
 Mort subite d'un homme-théâtre	3Ą
@@ -769,14 +782,14 @@ Mort the Chicken	2gjvĜ
 Mortu	3ep
 Mortuary	2ftĀă
 Mortuary Academy	3fĀĊ
-The Mortuary Assistant	2fgjtą
+The Mortuary Assistant	2fgjtąƉƊ
 Mortuary Blues	3āĊ
 The Mortuary Collection	3ftĄ
 Mortu Nega	3fĀ
-Mortville Manor	3gj
+Mortville Manor	3gjƌ
 Morty Fine	3p
-Mortyr	3gjğ
-Mortyr 2: For Ever	3gjğ
+Mortyr	3gjğƊ
+Mortyr 2: For Ever	3gjğƊ
 Morty Rogers	3e
 Morty Seinfeld	3p
 Morty Smith	3e
@@ -792,7 +805,7 @@ Morya	3fĄ
 Moryaki	3fČ
 Mōryō no Hako	3l
 Mōryō no Yurikago	3M
-Mōryō Senki Madara	2MgjĠġ
-Mōryō Senki Madara 2	3gjĠġ
+Mōryō Senki Madara	2MgjĠġƉ
+Mōryō Senki Madara 2	3gjĠġƉ
 Morzas	3v
 Morzeny	3p

@@ -1,6 +1,6 @@
-Sir	2fpāĄ
+Sir	2fpāĄƀ
 Sira	3f
-Sir Aaron	3p
+Sir Aaron	3pƖ
 Eclesiástico|Sirach	1l
 Sira` Fi al-Mina	3f
 Sira` Fi al-Wadi	3f
@@ -35,7 +35,7 @@ Sir Bart	3e
 Sir Battlescarred	3e
 Sir Bengt's Wife	3l
 Sir Bernard's Stately Homes	3Sr
-Sir Billi	3f
+Sir Billi	3fƈ
 Sir Brooke Boothby	3q
 Sirch Fi'ek	3p
 Sir Christopher J. Jones	3l
@@ -51,9 +51,9 @@ Sir Djorgo	3e
 Sire	3l
 Sir Ector	3e
 Sir Edmund Orme	3l
-Siren|Forbidden Siren	1JMSfgjrtăĄċĜĥ
-The Siren	2fluĄčđ
+Siren|Forbidden Siren	1JMSfgjrtăĄċĜĥŽžƁ
 A Sirena|The Siren	3q
+The Siren	2fluĄčđŽƇƈ
 Sirenas	3f
 Siren: Blood Curse	2gjĜ
 The Siren Call	3f
@@ -61,14 +61,14 @@ Siren City	3gj
 Sirenen	3o
 Sirenetta	3o
 Siren of Atlantis	3fď
-Siren of Bagdad	3fĊ
+Siren of Bagdad	3fĊƇ
 Siren of Hell	3f
 A Siren of Impulse	3f
 The Siren of Seville	3f
 Siren of the Tropics	3f
 Siren Queen	3ę
 Sereias|Sirens	2NSr
-Sirens	1SfrāăĊ
+Sirens	1SfrāăĊžƁ
 As Sereias e Ulisses|The Sirens and Ulysses	2q
 Sirens Call	3f
 Siren's Kiss	2Sfrāĕ
@@ -77,7 +77,7 @@ The Sirens of Surrentum	3l
 Sirens of the Caribbean	3fă
 Sirens of the Sea	3f
 The Sirens of Titan	2lĚ
-Siren Song	3o
+Siren Song	3ož
 The Siren's Reign	3f
 The Sirens Sang of Murder	3ě
 The Siren's Song	3f
@@ -119,6 +119,7 @@ Siri Daladagamanaya	3Ą
 Sirikkadhey	3f
 Siriola	3o
 Siri Parakum	3fĄ
+Si riparano ricordi	3Ɓ
 Sirippuda	3Sr
 Sirippulogam	3SrĔ
 Siripuram Monagadu	3f
@@ -132,7 +133,7 @@ Siritanakke Savaal	3fĂ
 Sirithal Rasipen	3făĎ
 Siriththiran	3J
 Sirithu Vazha Vendum	3fĂ
-Sirius	1JfjklĂĄČĚ
+Sirius	1JfjklĂĄČĚƃƄ
 Sirius B	3J
 Sirius no Kizuato	3M
 Sirius Romanée-Conti	3e
@@ -154,7 +155,7 @@ Sir Kay	3e
 Sirkel	3fă
 Sirkus	3Sr
 Sirkuspelle Hermanni	3Sr
-Sir Lancelot	3gj
+Sir Lancelot	3gjƌ
 Sir Last Chance	3ăĊ
 Sir Launfal	3l
 Maledetta primavera|Sirley	3fĊ
@@ -166,8 +167,8 @@ Sir Nigel	3l
 Sir! No Sir!	3fă
 Siro	3ep
 Siroc	3v
-Sirocco	2fvĄċČ
-Sirocco and the Kingdom of the Winds	3f
+Sirocco	2fvĄċČƇ
+Sirocco and the Kingdom of the Winds	3fƈ
 Siroče	3f
 Siroe|Siroe re di Persia	2o
 Siroe, King of Persia	3o
@@ -203,7 +204,7 @@ Sir Thomas Beauchamp-Proctor, Bt	3q
 Sir Thomas More	3l
 Sir Thomas More and Family	3q
 Sir Thomas Wyatt	3l
-Sir Thursday	3lę
+Sir Thursday	3lęƍ
 Sir Tommy	3jk
 Sir Tristrem	3l
 Sirup	3fā
@@ -213,5 +214,5 @@ Sir William Lucas	3p
 Sir Yellow	3Scr
 Siryet	3fă
 Siryn	3p
-Sir, You Are Being Hunted	3gjĆ
+Sir, You Are Being Hunted	3gjĆƊ
 Sirzechs Lucifer	3e

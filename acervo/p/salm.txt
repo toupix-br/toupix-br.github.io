@@ -1,14 +1,15 @@
-Salma	3W
+Salm	3ǿȄ
+Salma	3Wǵ
 Salma Abohegazy	3E
 Salma Abu Deif	3a
 Salma Agha	2am
 Salma Akter	3m
-Salmá al-Ḥaffār Kuzbarī	3W
+Salmá al-Ḥaffār Kuzbarī	3Wǵ
 Salma Al Kindi	3cl
-Salma Al-Malaika	3W
+Salma Al-Malaika	3Wǵ
 Salma Al Masri	3a
-Salma Al- Zubaidi	3EFj
-Salmaan King	3EF
+Salma Al- Zubaidi	3EFjǬ
+Salmaan King	3EFǪ
 Salmaan Moerat	3E
 Salmaan Taseer	2W
 Salma anwar	3W
@@ -19,7 +20,7 @@ Salma Awan	3W
 Selma Baccar|Salma Baccar	3d
 Salma Bani	3W
 Salma Begum	3cy
-Salma Bouguerch	3EFj
+Salma Bouguerch	3EFjǪ
 Sal Maccarone	3s
 Salmadanis	3W
 Salma Djoubri	3ET
@@ -30,7 +31,7 @@ Salma El Moumni	3W
 Salma El Tayeb	3E
 Salma Fayed	3W
 Salma Ferchichi	3E
-Salma Ghazal	3EFgj
+Salma Ghazal	3EFgjǬ
 Sal Maglie	3EĮ
 Salmah	3a
 Salma Hadad	3W
@@ -42,11 +43,12 @@ Salma Hassan	3a
 Salma Hayek	1dm
 Salmah Haji Alwi	3W
 Salmah Ibrahim	3a
+Salma Hindy	3ǳ
 Salmah Ismail|Saloma	2am
 Sal Maida	3mu
 Salma Ismail	3Ĕ
 Salma Jahani	3m
-Salma Khadra Jayyusi|Salma Jayyusi	2Wě
+Salma Khadra Jayyusi|Salma Jayyusi	2Wěǵ
 Salma Khabot	3E
 Salma Khatun	3E
 Salma Lehlali	3Eī
@@ -59,7 +61,8 @@ Salma Mousfi	3m
 Salma Mukhaimer	3W
 Salma Mumin	3a
 Salma Mumtaz	3ad
-Salman A. Al-Ansari	3EFg
+Salman	3ȉ
+Salman A. Al-Ansari	3EFgǬ
 Salman A. Avestimehr|Amir Salman Avestimehr	3c
 Salman Abbariki	3Eī
 Salman Abu-Sitta	3ě
@@ -68,13 +71,13 @@ Salman Afridi	3E
 Salman Agah	3E
 Salman Ahmad	3muķ
 Salman Akbar	3E
-Salman Akhtar	3WĔě
-Salman Al-Awadhi	3EF
-SALMAN ALDLEEK	3EF
-Salman Al-Dosari	3EF
-Salman Al-Faraj	2EF
+Salman Akhtar	3WĔěǵ
+Salman Al-Awadhi	3EFǬ
+SALMAN ALDLEEK|Fahad Al Enezi	3EFǬ
+Salman Al-Dosari	3EFǬ
+Salman Al-Faraj	2EFǬǯ
 Salman Alfarid	3EF
-Salman Al-Hariri	3EF
+Salman Al-Hariri	3EFǬ
 Salmān al-Ḥusaynī al-Nadwī	3f
 Salman Ali	3mķ
 Salman Ali Agha	3E
@@ -82,29 +85,34 @@ Salman Alizade	3EU
 Salman Al-Khaldi	3EF
 Salman Al-Khalifa	3EP
 Salman al-Khaqani	3W
-Salman Al-Moasher	3EF
+Salman Al-Moasher	3EFǬ
 Salman Almosawi	3E
 Salman al-Muhsini	3W
 Salman Alsaffar	3EĬ
 Salman Al-Safwani	3W
-Salman Al-Sibyani	3EF
+Salman Al-Sibyani	3EFǬ
 Salman Ansari	3Wc
 Salman Aristo	3d
+Salmanaser V|Shalmaneser V	2ǻ
 Salman 'Asi al-Rabi'i	3W
 Salma Nassar	3E
-Salman Bahrani	3EF
+Salman Bahrani	3EFǬ
 Salman Baig	3E
 Salman Bayramov	3a
 Salman Bijnori	3W
-Salman Bin Ibrahim Al-Khalifa	2EF
+Salman bin Hamad bin Isa Al Khalifa|Salman bin Hamad, Crown Prince of Bahrain	2Ǻ
+Salman Bin Ibrahim Al-Khalifa	2EFǬ
 Salman Bin Khalid	3W
 Salman Butt	3E
-Salman Chapanov	3EF
+Salman Chapanov	3EFǬ
 Salman Dadaşov	3ad
 Salman Darwish	3W
-Salman Dawood	3EF
+Salman Dawood	3EFǬ
 Salma Negmeldin	3EN
 Salmane Reis|Selman Reis	3W
+Salmaneser I|Shalmaneser I	2ǻ
+Salmaneser II|Shalmaneser II	2ǻ
+Salmaneser IV|Shalmaneser IV	2ǻ
 Salman Faeq	3Ĕ
 Salman Falah	3Wě
 Salman Faris	3E
@@ -112,48 +120,51 @@ Salman Faris Jaber	3W
 Salman Farooq	3E
 Salman Fayyaz	3E
 Salman Gambarov	3mĀĨ
-Salman Garalar|Salman Qaralar	3W
+Salman Garalar|Salman Qaralar	3Wǵ
 Salman Hadi al-Tou'ma	3ě
-Salman Hashimikov	3E
-Salman Hazazi	3EF
+Salman Hashimikov	3Eǰ
+Salman Hazazi	3EFǬ
 Salman Hessam	3Eī
 Salman Hossain Emon	3E
 Salman ibn Abd al-Muhsin al-Ali	3W
 Salman İbrahimov	3EF
 Salman Irshad	3E
-Salman Isa	3EF
-Salman Jameel	3EF
-Salman Jasem	3EFg
-Salman K	3EF
+Salman Isa	3EFǬ
+Salman Jameel	3EFǬ
+Salman Jasem	3EFgǬ
+Salman K	3EFǬ
 Salman Khalil	3E
 Salman Khan|Sal Khan	1ESWcmt
 Salman Khan Ustajlu	3ĝ
 Salman Khatti	3a
 Salman Layegh	3W
-Salman Masalha	3W
+Salman Malik	3ǳ
+Salman Masalha	3Wǵ
 Salmān, Mashhūr Ḥasan Maḥmūd	3W
-Selman Mesbeh|Salman Mesbeh	3EF
+Selman Mesbeh|Salman Mesbeh	3EFǬ
 Salman Mirza	3E
 Salman Mohamed Hussain	3E
-Salman Mumtaz	3W
+Salman Mumtaz	3Wǵ
 Salman Muqtadir	3a
-Salman Narimanov	3W
+Salmann	3ǿȌ
+Salman Narimanov	3Wǵ
 Salman Natour	3W
 Salman Nazar	3E
 Salman Nizar	3E
 Salman, o Persa|Salman the Persian	2W
 Salman Ould Lhaj	3EF
+Salmanov	3Ȅ
 Salman Owega	3EP
 Salmān Qaṭāyah	3W
 Salman Rosenwaks	3c
 Salman Rushdie	1aĴ
 Salman Saeed	3E
 Salman Salek	3Wm
-Salman Savoji	3W
+Salman Savoji	3WǵǼ
 Salman Shah	3aě
 Salman Shaheen	3W
 Salman Shahid	3a
-Salman Sharida	3CEF
+Salman Sharida	3CEFǬ
 Salman Shayya	3cy
 Salman Shukur	3m
 Salman Toor	3Wp
@@ -170,11 +181,13 @@ Salman Zarka	3Ĕ
 Salmān Zayn al-Dīn	3W
 Salman Zhamaldaev	3EM
 Salman Ziman	3m
-Salma Paralluelo	2EFī
+Salma Paralluelo	2EFīǠǦǪǯ
 Salma Paramitha	3a
 Salma Phillips	3W
+Salmar	3Ȍ
 Salma Rachid	3am
 Salmara Mohammad Sharief	3a
+Salma Ranggita Cahyariyani|Salma Ranggita	3Ǵ
 Salma Raouf Gasser	3EN
 Salma Sabahi	3m
 Salma Saleh	3E
@@ -184,24 +197,24 @@ Salma Samar Damluji	3Wr
 Salma Sarkola	3a
 Salma Sayegh	3W
 Salma Shabana	3E
-Salma Shaheen	3W
+Salma Shaheen	3Wǵ
 Salma Siddiqui	3W
 Salma Solaun	3E
 Salma Sylla	3c
 Salma Tammar	3EFj
-Salma Tarik	3EFj
+Salma Tarik	3EFjǪ
 Salmawaih ibn Bunan	3Ĕ
-Salma Yangui	3W
+Salma Yangui	3Wǵ
 Salma Youssef	3E
 Salma Zafar	3a
 Salma Zaitoun	3EN
-Salma Zemzem	3EFj
+Salma Zemzem	3EFjǢǪ
 Salme Adeele Hollas	3EV
 Salmedin Mesihović	3cě
 Salme Dutt	3W
 Salme Ekbaum	3W
 Salmeen Ateeq	3EF
-Salmeen Khamis	3EF
+Salmeen Khamis	3EFǬ
 Salme Geransar	3a
 Salomon Meijer|Sal Meijer	3p
 Salme Jaakkola	3E
@@ -219,8 +232,9 @@ Salme Lott	3a
 Salme Paasilinna	3a
 Salme Peetson	3a
 Salme Poopuu	3ad
-Salme Raatma	3WĴ
+Salme Raatma	3WĴǵ
 Salme Reek	3a
+Salmerón	3Ȃ
 Salme Rootare	3EX
 Salme Rosalie Riig	3s
 Salme Rubel	3cy
@@ -229,16 +243,21 @@ Sal Messina	3Ea
 Salme Utsal	3p
 Salme Vannas	3Ĕ
 Salme Vuorinen	3W
-Salmi Manja	3W
+Salmič	3Ȅ
+Salmi Manja	3Wǵ
 Salmin Al-Zarrouk	3m
 Salmin Atiq Al Rumaihi	3EF
 Salmin Čehajić	3EF
 Sal Mineo	2am
+Salmiņš	3Ȅ
 Sal Mistretta	3a
+Salmistu	3Ȅ
+Salmon	3ȁ
 Salmonella Dub	3m
 Salmoni	3E
 Salmon Levinson	3W
 Salmon P. Chase	2W
+Salmons	3ȁ
 Salmon van Tonder	3W
 Sal Mosca	3mĀĨ
 Salmundur Bech	3EF

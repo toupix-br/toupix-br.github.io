@@ -67,11 +67,11 @@ Gracarca	3m
 Gracar Turn	3Bk
 Ilha das Graças|Graças	3I
 Graçay	3ceĮ
+Mount Grace|Grace	3m
 Grace Cathedral|Grace	3Bg
 Grace Church|Grace	2Bg
 Grace Peak|Grace	3m
 Grace Island|Grace	3i
-Mount Grace|Grace	3m
 Grace	3N
 The Grace Museum|The Grace	3u
 Grace 1|Adrian Darya 1	3N
@@ -234,10 +234,10 @@ Grafrath	3ceĤ
 Grafschaft	3r
 Grafschaftsmuseum Wertheim	3u
 Grafsee	3L
+Mount Grafton|Grafton	3m
 HMS Grafton|Grafton	2N
 Grafton	1NcnƇƬƶ
 Grafton Bridge|Grafton	3Bo
-Mount Grafton|Grafton	3m
 USS Grafton|Grafton	3N
 SS Graf Waldersee|Graf Waldersee	3N
 Graf Zeppelin	3N
@@ -250,8 +250,8 @@ Gragnano Trebbiense	3ceł
 Graha Bethany Nginden	3g
 Ilha Graham|Graham Island|Graham	2i
 Monte Graham|Mount Graham|Graham	3m
-Graham Peak|Graham	2m
 Mount Graham|Graham	3m
+Graham Peak|Graham	2m
 USS Graham|Graham	3N
 Graham Mountain|Graham	3m
 Graham	2cmnƇƦƲ
@@ -364,8 +364,8 @@ Gramvoussa Amorgou	3i
 Gramzow	3ceĤ
 Mount Gran|Gran	3m
 Gran	2ceiĊ
-Granada|Grenada	1ainsŜũŪ
 Universidade de Granada|University of Granada|Granada	2BUu
+Granada|Grenada	1ainsŜũŪ
 Catedral de Granada|S.A.I. Catedral Metropolitana de la Encarnación|Granada	2Bg
 Granada 74 Club de Fútbol|Granada 74 CF	2Otă
 Granada Atlético CF	3Otă
@@ -397,22 +397,22 @@ Gran Bagna	3m
 Gran Becca Blanchen	3m
 Granberget	3m
 Granbury	3cnƇƲ
+Mount Granby|Granby	3m
 Lake Granby|Granby	3L
 Granby Island|Granby	3i
-Mount Granby|Granby	3m
 Granby	2cnƇƔƠƤ
 Estádio Gran Canaria|Gran Canaria Stadium|Gran Canaria	2E
 Gran Castello Historic House	3Bu
 Granchain Island|Granchain	3i
 Grancona	3ceł
 Grancy	3ceĚ
+Lac Grand|Grand	3L
 Grande Palácio de Bangkok|Grand Palace|Grand	1Bu
 Grand Island|Grand	2cinƇ
 Grand River|Grand	2r
 Lago Grand|Grand Lake|Grand	3L
 Rio Grand|Grand River|Grand	3r
 Grand Lake|Grand	3L
-Lac Grand|Grand	3L
 Grand Falls|Grand	3C
 Grand 50 Tower|Chang-Gu World Trade Center	3ABT
 Grand Aaz	3r
@@ -438,8 +438,8 @@ Grand Bénare	3m
 Grand Bérard	3m
 Grand Blanc	3cnƇƢ
 Grand blockhaus	3u
-Grand Bois National Park|Grand Bois	3BP
 Lac Grandbois|Grandbois	3L
+Grand Bois National Park|Grand Bois	3BP
 Grand Bois	3cf
 Grand Bonhomme	3m
 The Grand Boulevard Tower	3ABT
@@ -483,8 +483,8 @@ The Grand Doubletree	3ABT
 Palácio Grão-ducal|Grand Ducal Palace|Grão-ducal|Grand Ducal	2Bk
 Grand Duchess Charlotte Bridge|Grand Duchess Charlotte	3Bo
 Grand Duke Constantine	3N
-Rio Grande|Grande|Grande River	1nsŜŨũƇƨ
 Ilha Grande|Grande|Isla Grande	1c
+Rio Grande|Grande|Grande River	1nsŜŨũƇƨ
 Pico da Grande Agulha|Great Needle Peak|Grande Agulha|Great Needle	3m
 Grande Aiguille	3m
 Grande aiguille de la Bérarde	3m
@@ -586,7 +586,7 @@ Rio Grande Pyramid|Grande Pyramid	3m
 Grande Ravine viaduct	3Bo
 Grand Erg Occidental	2d
 Universidade do Grande Rio|University of Grande Rio|Grande Rio	3U
-Grande Rio Bréscia Clube	3bt
+Grande Rio Bréscia Clube	3btǃ
 Grande River	2Rr
 Cachoeira Grande River|Grande River|Cachoeira Grande	3R
 Grande Rivière à Goyaves	3r
@@ -672,8 +672,8 @@ Grand International Mansion	2ABT
 The Grandiose	3ABT
 Grandiozny Peak|Grandiozny	3m
 USS Grand Island|USS Grand|Grand Island	3N
-Grand Isle	3cinƇƟ
 USCGC Grand Isle|Grand Isle	3N
+Grand Isle	3cinƇƟ
 Grand Jason	3i
 Grand Junction	3cnƇ
 Grand Junction Isle	3i
@@ -723,7 +723,7 @@ Grand Nomenon	3m
 Grândola	3ceŭ
 Grandola ed Uniti	3ceł
 GrandOptical	3M
-Monts d'Or Azergues Foot|Grand Ouest Association Lyonnaise Football Club	3Ot
+Monts d'Or Azergues Foot|Grand Ouest Association Lyonnaise Football Club	3Otǀ
 Grand Papalić Palace|Grand Papalić	3k
 Grand Pic de Belledonne	3m
 Grand Pic de la Lauzière	3m
@@ -742,6 +742,7 @@ Grand Prior's Palace|Grand Prior's	3Bk
 Grand Promenade	3ABT
 Grand Promenade Trail	3o
 Grand Quayrat	3m
+Grand-Quevilly F.C.	3ǀ
 Grand Queyron	3m
 Grand Rapids	2BCƣ
 USS Grand Rapids|Grand Rapids	3N
@@ -895,8 +896,8 @@ Granjenal	3cnŜ
 Capela da Granjinha|Granjinha Chapel	3g
 Grań Kościelców	3m
 Grankulla IFK football	3Ot
-Granma	2N
 Universidade de Granma|University of Granma|Granma	3U
+Granma	2N
 Gran Madre di Dio	3Bg
 Gran Museo de Chichén Itzá	3u
 Gran Museo del Mundo Maya	3Bu
@@ -1016,8 +1017,8 @@ Graphic Era (Deemed to be) University|Graphic Era (Deemed to be)	3U
 Graphit-Besucherbergwerk Kropfmühl	3u
 Graphite Peak|Graphite	3m
 Grapiúna Atlético Clube	3bt
-Mount Grappa|Grappa	2m
 Monte Grappa|Grappa	3m
+Mount Grappa|Grappa	2m
 Monte Grappa war memorial|Grappa war memorial	3Bu
 Grappenhall	3ceİ
 Grāpple	3M
@@ -1045,8 +1046,8 @@ Grasmoor	3m
 Gräsö	2i
 Grasonville	3cnƇơ
 USS Grasp|Grasp	3N
-Grass Island|Grass	3i
 Ilha Grass|Grass Island|Grass	3i
+Grass Island|Grass	3i
 Grass River|Grass	3r
 Grass Mountain|Grass	3m
 Grassa	3M
@@ -1182,11 +1183,11 @@ Gravette	3cnƇƑ
 Graveyard chapel of St. Barbara church|Graveyard chapel of St. Barbara	3Bg
 Gravier Peaks	3m
 Gravigny	3ceĮ
+Spanish cruiser Gravina|Gravina	3N
 Ilha Gravina|Gravina Island|Gravina	2i
 Gravina Cathedral|Gravina	3Bg
 Gravina	3N
 Gravina Island|Gravina	3i
-Spanish cruiser Gravina|Gravina	3N
 Gravina di Catania	3ceł
 Gravina di Matera	3r
 Gravina in Puglia	3ceł
@@ -1198,8 +1199,8 @@ Gravskardhøgda	3m
 Gravvik Church|Gravvik	3Bg
 Grawand	3m
 Grawa-Wasserfall	3BC
-Gray Peak|Gray	2m
 Mount Gray|Gray	3m
+Gray Peak|Gray	2m
 USS Gray|Gray	3N
 Gray	2cenĮƇƗƟƱ
 Gray Audograph	3M

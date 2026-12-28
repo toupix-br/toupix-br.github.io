@@ -140,7 +140,7 @@ Angers Bridge|Angers	3Bo
 Angerschluchtbrücke	3o
 Angersdorf	3ceĤ
 Angersee	3L
-Angers Sporting Club de l'Ouest|Angers SCO	1O
+Angers Sporting Club de l'Ouest|Angers SCO	1Oǀ
 Angerstein	3m
 Angerville	3ceĮ
 Angerville-l'Orcher	3ceĮ
@@ -161,8 +161,8 @@ Ponte Anghel Saligny|Anghel Saligny Bridge|Anghel Saligny	2Bo
 Anghiari	3ceł
 Ängholm	3i
 Änghultasjön	3L
-An Giang F.C.|An Giang	3t
 Universidade An Giang|An Giang University|An Giang	3U
+An Giang F.C.|An Giang	3t
 Angiari	3ceł
 Angicourt	3ceĮ
 Mount Angier|Angier	3m
@@ -194,11 +194,11 @@ Ang Laren Lake|Ang Laren	3L
 Angle Peak|Angle	3m
 Angle Mountain|Angle	3m
 Monte Anglem|Mount Anglem / Hananui|Anglem|Anglem / Hananui	3m
-USS Angler|Angler	3N
 HMS Angler|Angler	3N
+USS Angler|Angler	3N
 Anglès	3ceīĮ
-Anglesea River|Anglesea	3r
 HMS Anglesea|Anglesea	3N
+Anglesea River|Anglesea	3r
 Anglesea	3cċ
 Anglesey Abbey	3Bu
 Anglesola	3ceī
@@ -242,7 +242,7 @@ Angostura River|Angostura	3r
 Angostura	3cnsğŜ
 Catedral de Angoulême|Angoulême Cathedral|Angoulême	2Bg
 Angoulême	3ce
-Angoulême Charente Football Club|Angoulême Charente FC|Angoulême Charente	3Ot
+Angoulême Charente Football Club|Angoulême Charente FC|Angoulême Charente	3Otǀ
 Angoulême Paper Museum|Angoulême Paper	3u
 Angoulins	3ceĮ
 Angoumois	3N
@@ -251,8 +251,8 @@ Angove Lake|Angove	3L
 Museu de Angra do Heroísmo|Angra do Heroísmo	3Bu
 Angra do Heroísmo	3ceŭ
 Angrapa	2r
-Angren River|Angren	2r
 FK Angren|Angren	3t
+Angren River|Angren	2r
 Angren	3Lac
 Angres	3ceĮ
 Angresse	3ceĮ
@@ -273,8 +273,8 @@ Anguera	3c
 Angüés	3ceī
 Anguiano	3ceī
 Anguil	3csĉ
-Anguilla	3i
 HMS Anguilla|Anguilla	3N
+Anguilla	3i
 Seleção Anguilana de Futebol|Anguilla men's national football team	2t
 Anguillara Sabazia	3ceł
 Anguillara Veneta	3ceł
@@ -298,6 +298,7 @@ Angus & Robertson	3M
 Angus-Sanderson	3M
 Angus Steakhouse	3M
 Angústias	3ceŭ
+Angústias Atlético Clube	3ǁ
 Anguttuaq	3i
 Angvundaschorr	3m
 Angware	3cfš

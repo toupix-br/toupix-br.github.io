@@ -21,7 +21,7 @@ Aleksandr Salnov	3CEF
 Aleksandr Saltykov	2Wcf
 Aleksandr Salugin	3EF
 Alexander Andreevich Samarskii|Aleksandr Samarsky	3ct
-Aleksandr Samedov	2EF
+Aleksandr Samedov	2EFǯ
 Aleksandr Samokhin	3E
 Aleksandr Samokhine	3EV
 Aleksandr Samokhvalov|Alexander Nikolayevich Samokhvalov	3ps
@@ -69,7 +69,7 @@ Aleksandr Savvič Brodskij|Alexander Brodsky	3rs
 Aleksandr Savvin	3f
 Aleksandr Savygin	3W
 Aleksandr Sayenko	3EF
-Aleksandr Sayun	3EF
+Aleksandr Sayun	3EFǬ
 Aleksandr Sazanov	3W
 Aleksandrs Balodis	3W
 Aleksandrs Basovs	3CEF
@@ -79,8 +79,8 @@ Aleksandrs Bieziņš	3Ĕ
 Aleksandrs Birzenieks	3r
 Aleksandrs BubnoviÄ s	3EF
 Aleksandrs Buhs	3EF
-Aleksandrs Čaks	2W
-Aleksandrs Cauņa	2CEF
+Aleksandrs Čaks	2Wǵ
+Aleksandrs Cauņa	2CEFǮ
 Aleksandrs Čehlovs	3EWX
 Aleksandrs Čekulajevs	3EF
 Aleksandr Schelochkov	3EF
@@ -101,7 +101,7 @@ Aleksandr Selenkov	3CEF
 Aleksandr Selevko	3E
 Aleksandr Seleznyov	2EWoī
 Aleksandr Selikhov	3EFg
-Aleksandr Šeller	3W
+Aleksandr Šeller	3Wǵ
 Aleksandr Semchev	3ad
 Aleksandr Semenovich Trachevskiĭ|Aleksandr Semenovič Tračevskij	3ě
 Aleksandr Semenovič Rabinovič	3m
@@ -116,7 +116,7 @@ Aleksandr Senin	3m
 Aleksandr Sénnikov	3cy
 Aleksandr Seraskhov	3EF
 Aleksandr Serebriakov|Alexander Serebryakov	3EĬ
-Aleksandr Serebrov	2cĕ
+Aleksandr Serebrov	2cĕǽ
 Aleksandr Sereda	3EF
 Aleksandr Seredenko	3EF
 Aleksandr Seredokhin	3EF
@@ -163,7 +163,7 @@ Aleksandrs Grīva	3hm
 Aleksandr Shabichev	3EF
 Aleksandr Shablenko	3Eī
 Aleksandr Shaburov	3EWp
-Aleksandr Shadrin	3EF
+Aleksandr Shadrin	3EFǬ
 Aleksandr Shagalov	3c
 Aleksandr Shagov	3CEF
 Aleksandr Shahinian	3W
@@ -185,7 +185,7 @@ Aleksandr Shatalov	3W
 Aleksandr Shatenstein	3c
 Aleksandr Shatov	3a
 Aleksandr Shatski	3EF
-Aleksandr Shatskikh	3CEF
+Aleksandr Shatskikh	3CEFǬ
 Aleksandr Shchagin	3a
 Aleksandr Shchanitsyn	3CEF
 Aleksandr Shchegolev	3ENa
@@ -233,13 +233,13 @@ Aleksandr Shimanovich	3EF
 Aleksandr Shin	1E
 Aleksandr Shirinyants	3f
 Aleksandr Shirko	3EF
-Aleksandr Shirobokov	3EF
+Aleksandr Shirobokov	3EFǬ
 Aleksandr Shirshov	3Ea
 Aleksandr Shirvindt	2ad
 Aleksandr Shiryaev	3dn
 Aleksandr Shishinin	3cm
 Aleksandr Shishkin	3EFg
-Aleksandr Shishkov	3W
+Aleksandr Shishkov	3Wǵ
 Aleksandr Shitov	3ES
 Aleksandr Shkarin	3Ĕ
 Aleksandr Shkilyov	3E
@@ -262,7 +262,7 @@ Aleksandr Shtaubert	3r
 Aleksandr Shtepa	3Eī
 Aleksandr Shtonda	3EF
 Aleksander Szturman|Aleksandr Shturman	3p
-Aleksandr Shtyn	3CEF
+Aleksandr Shtyn	3CEFǣ
 Aleksandr Shtypula	3EF
 Aleksandr Shubin	3p
 Aleksandr Shubladze	3EF
@@ -272,7 +272,7 @@ Aleksandr Shulenin	3EF
 Aleksandr Shulga	3EFg
 Aleksandr Shulginov	3E
 Aleksandr Shulyakov	3CEF
-Aleksandr Shumeyko	3CEF
+Aleksandr Shumeyko	3CEFǬ
 Aleksandr Shumov	3EF
 Aleksandr Shustov	3Eī
 Aleksandr Shutov	3p
@@ -317,14 +317,14 @@ Aleksandrs Jurkjans	3E
 Aleksandrs Kalējs	3ĝ
 Aleksandrs Kannenbergs	3EX
 Aleksandrs Kerčs	3E
-Aleksandr Skidan	3W
+Aleksandr Skidan	3Wǵ
 Aleksandr Škirin	3E
 Aleksandrs Kiršteins	3r
 Aleksandrs Klinklāvs	3r
 Aleksandr Skliutovski	3mĨ
-Aleksandr Sklyarov	3EFm
+Aleksandr Sklyarov	3EFmǬ
 Aleksandr Skobov	3ě
-Aleksandr Skocen	3EF
+Aleksandr Skocen	3EFǬ
 Aleksandr Skochinsky	3c
 Aleksandrs Kokarevs	3EF
 Aleksandrs Koliņko	2CEFg
@@ -384,9 +384,9 @@ Aleksandr Snurilov	3r
 Aleksandrs Obižajevs	3Eī
 Aleksandr Sobko	3EF
 Aleksandr Sobol	3EF
-Aleksandr Sobolev	2EF
+Aleksandr Sobolev	2EFǮ
 Aleksandr Soklakov	3EF
-Aleksandr Sokolenko	3EF
+Aleksandr Sokolenko	3EFǬ
 Aleksandr Sokolov	1CEFVWacgsě
 Aleksandr Petrovič Sokolov|Aleksandr Sokolov	3p
 Aleksandr Sokolovsky	3a
@@ -400,7 +400,7 @@ Aleksandr Solomonovitch Zalmanov|Alexander Zalmanov	3Ĕ
 Aleksandr Solonenko	3a
 Aleksandr Solop	3EF
 Aleksandr Solovyov	2acdt
-Alexander Soljenítsin|Aleksandr Solzhenitsyn	1Wě
+Alexander Soljenítsin|Aleksandr Solzhenitsyn	1Wěǵ
 Aleksandr Son	3E
 Aleksandr Sonin	3EF
 Aleksandr Sopin	3c
@@ -433,7 +433,7 @@ Aleksandrs Šmits	3cy
 Aleksandrs Solovejs	3EV
 Aleksandrs Solovjovs	3EF
 Aleksandrs Stankus	3EF
-Aleksandr Starkov|Aleksandrs Starkovs	2CEF
+Aleksandr Starkov|Aleksandrs Starkovs	2CEFǮ
 Aleksandrs Stradiņš	3CEF
 Aleksandrs Strautmanis	3EF
 Aleksandrs Sverckovs	3E
@@ -469,7 +469,7 @@ Aleksandr Stolyarov	3cp
 Aleksandr Stolypin	3W
 Aleksandr Storozhev	3Eī
 Aleksandr Storozhuk	3CEF
-Aleksandr Stovba	3W
+Aleksandr Stovba	3Wǵ
 Aleksandr Stozharov	3c
 Aleksandr Strakhov	3W
 Aleksandr Strekalovsky	3ct
@@ -487,7 +487,7 @@ Aleksandr Stukalin	3E
 Aleksandr Stupin	3cy
 Aleksandr Stuzhuk	3CEF
 Aleksandr Subbotin	3EFcf
-Aleksandr Suchkov	3EF
+Aleksandr Suchkov	3EFǬ
 Aleksandr Sudarikov	3EF
 Aleksandr Suetin	3m
 Aleksandr Suichmezov	3W
@@ -537,6 +537,6 @@ Aleksandrs Zāmelis	3cy
 Aleksandr Szczerbak	3Ĕ
 Aleksandrs Žerebkovs	3E
 Aleksandrs Žižmanovs	3CEF
-Aleksandr Szmarikow	3CEF
+Aleksandr Szmarikow	3CEFǬ
 Aleksandrs Zobens	3s
 Aleksandr Szpakow	3CEF

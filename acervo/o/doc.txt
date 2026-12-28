@@ -5,7 +5,7 @@ Doc Bandam	3v
 Doc Brown Saves the World	3f
 docca,1	3M
 Docchi mo Docchi	3fĄ
-Docchi no i ga Suki Desu ka?	3gj
+Docchi no i ga Suki Desu ka?	3gjƊ
 Doc Corkle	3Sr
 Doc Daneeka	3p
 Doce Batalha|Holiday Baking Championship	3Sr
@@ -48,10 +48,10 @@ Dockorna i spegeln	3Sr
 Dockpojken	3ăĊ
 Docks of Hamburg	3f
 Docks of New Orleans	3f
-The Docks of New York	2f
+The Docks of New York	2fƇ
 Docks of San Francisco	3f
 Doc Louis	3v
-Doc Louis's Punch-Out!!	3gj
+Doc Louis's Punch-Out!!	3gjƉ
 Doc Martin	2Sr
 Doc McStuffins	2Sd
 Doc meets Dorf	3Sr
@@ -66,6 +66,7 @@ Doc Savage	3p
 Doc Savage: His Apocalyptic Life	3lĚ
 Doc Savage: The Man of Bronze	3fĂċ
 Doc Seismic	3p
+Doc Shebeleza	3Ɓ
 Docs interdits	3Sr
 Doc Stearn...Mr. Monster	3J
 Docteur Duval	3p
@@ -74,13 +75,14 @@ Docteur Petiot	3fā
 Docteur Phantom	3f
 Docteur Sylvestre	3Sr
 Docteur Yamane	3p
-Doc the Destroyer	3gjĠ
-The Doctor	2Sefpqrā
+Doc the Destroyer	3gjĠƊƌ
+The Doctor	2Sefpqrāƃ
+Doutor|The Doctor|O Doutor|Doctor	2Ɯ
 Doutor Alquimia|Doctor Alchemy	3pĥ
 Doctor Almasaro	3l
 The Doctor and the Devils	3ftĀ
 The Doctor and the Doctor's Wife	3l
-The Doctor and the Girl	3f
+The Doctor and the Girl	3fƇ
 Doctor and the Healer	3fĊ
 The Doctor and the Monkey	3f
 The Doctor and the Soul	3l
@@ -91,7 +93,7 @@ Doctor Atomic	3o
 Doctor at Sea	2ScfrĊ
 The Doctor at the Funeral	3l
 Doctor at the Top	3Scr
-Doctor Aybolit	2fl
+Doctor Aybolit	2flƈ
 Doctor Babu	3fĂ
 Doctor Ban	3e
 Doctor Bari	3făĊ
@@ -102,7 +104,7 @@ Doctor Benny	3ăĎ
 Doctor Bertram	3f
 The Doctor Blake Mysteries	3SrĒ
 Doctor Blood's Coffin	3ft
-Doctor Bull	3fĊ
+Doctor Bull	3fĊƇ
 Doctor Caparrós, medicina general	3Sr
 Doctor Car	3Srĕ
 Doctor Cha|Doctor Cha Jung-sook	3NSrĕ
@@ -128,8 +130,8 @@ Doutor Destino|Doctor Destiny|Doctor Doom	2evĥ
 Doctor Destroyer	3v
 Doctor Detective	2Srĕ
 Doctor Detroit	3fĀĊ
-Doctor Doctor	2ScfrĊĕ
-Doctor Dolittle	2SdfuĊ
+Doctor Doctor	2ScfrĊĕŻƃ
+Doctor Dolittle	2SdfuĊƇ
 Doctor Dolittle and His Animals	3f
 Doctor Dolittle and the Green Canary	3lę
 Doctor Dolittle and the Secret Lake	3lę
@@ -142,6 +144,7 @@ Doctor Dolittle's Puddleby Adventures	3l
 Doctor Dolittle's Return	3lę
 Doctor Dolittle's Zoo	3lę
 Doctor Dome	3ep
+Doctor Doom	3Ǝ
 Doctor Doppler	3ep
 Doctor Double X	3ĥ
 Doctor Down Under	3Sr
@@ -185,6 +188,7 @@ Doctor in the Nude	3l
 Doctor in the Swim	3l
 Doctor in Trouble	3fĂĊď
 Doctor Jazz	3u
+Doctor Jeep	3ƃ
 Doctor Jekyll	3ftď
 Doctor Jekyll and the Werewolf	3ftĂ
 Doctor John	3Srĕ
@@ -197,13 +201,14 @@ Doctor Klaus	3fĊ
 Doctor Know-all	3l
 Doctor Kō	3M
 Doctor Krishna	3fĀ
+Doctor Krollspell	3Ɵ
 Doctor Krupov	3l
 Doctor Laennec	3f
-Doctor Lautrec and the Forgotten Knights	3gj
+Doctor Lautrec and the Forgotten Knights	3gjƉƌ
 Doctor Lawyer	3Srĕ
 Doctor Lessing	3p
-Doutor Luz|Doctor Light	3epĥ
 Doutora Luz|Doctor Light	3epĥ
+Doutor Luz|Doctor Light	3epĥ
 Doctor Lisa	3f
 Doctor List	3p
 Doctor Love	3fĄĎ
@@ -236,7 +241,7 @@ Doctor Odyssey	3Sr
 The Doctor of Alcantara	3o
 A Doctor of Conviction	3f
 The Doctor of Craziness	3făĊ
-Doctor of Doom	3f
+Doctor of Doom	3fƅ
 The Doctor of Myddfai	3o
 The Doctor of Stalingrad	3f
 The Doctor of St. Pauli	3f
@@ -287,15 +292,15 @@ Doctor Schotte	3f
 Doctor Schwartz	3p
 Doctor's Daughters	3Scr
 Doctor's Day Off	3fď
-Doctor's Diary	3Sr
 A Doctor's Diary	3f
+Doctor's Diary	3Sr
 O Dilema do Médico|The Doctor's Dilemma	3f
 Doctors Don't Tell	3f
 The Doctor's Double	3f
 Doctor Septimus Pretorius	3p
 Doctor Seraphicus	3l
 Doctor's Extraordinary Adventures	3l
-Doctor Shameless	3Sadfgj
+Doctor Shameless	3SadfgjƊ
 Doctor's Heart	3fā
 Doctor shin	3Srĕ
 The Doctor's Horrible Experiment	3ft
@@ -333,8 +338,8 @@ Doctor Strange: The Sorcerer Supreme	3făċ
 A Doctor's Visit	3l
 The Doctor's Visit in a Rich Interior	3q
 The Doctor's Wife	3l
-Doctors' Wives	3f
 Médicos e Mulheres|Doctors' Wives	3fĂ
+Doctors' Wives	3f
 Doctor Syn	3f
 Doctor Syn: A Tale of the Romney Marsh	3l
 The Doctor Takes a Wife	3f
@@ -360,31 +365,31 @@ Doctor Who – Battles in Time	3jk
 Doctor Who: Children in Need	3f
 The Doctor Who Collectible Card Game	3jk
 Doctor Who Confidential	3Sr
-Doctor Who: Destiny of the Doctors	3gj
-Doctor Who: Evacuation Earth	3gj
+Doctor Who: Destiny of the Doctors	3gjƊƌ
+Doctor Who: Evacuation Earth	3gjƉƌ
 Doctor Who Extra	3Sr
 Doctor Who: Greatest Monsters & Villains	3Sr
 Doctor Who: Legacy	3gją
 Doctor Who Live	3u
 Doctor Who Magazine	3J
-Doctor Who: Return to Earth	3gj
+Doctor Who: Return to Earth	3gjƉ
 Doctor Who: TARDIS Crew	3Sr
 Doctor Who: The Card Game	3jk
 Doctor Who: The Doctors Revisited	3Sr
-Doctor Who: The Eternity Clock	3gjĜ
+Doctor Who: The Eternity Clock	3gjĜƊƌ
 Doctor Who: The First Adventure	3gj
 Doctor Who: The Game of Time & Space	3jk
-Doctor Who: The Mazes of Time	3gją
+Doctor Who: The Mazes of Time	3gjąƌ
 Doctor Who: Thirty Years in the TARDIS	3Sr
 Doctor Who: Unleashed	3Sr
-Doctor Who: Worlds Apart	3gj
+Doctor Who: Worlds Apart	3gjƊ
 Doctor Who: Worlds in Time	3gj
 Dr. Albert W. Wily|Doctor Wily	3v
 Doctor Wislizenus	3f
 Doctor Without Scruples	3ft
 Doctor Wortle's School	3l
 Doctor Wu	3p
-Doctor X	2Sfrstĕ
+Doctor X	2SfrstĕƇ
 Doctor X: Mafia in White	3SrĒĕ
 Doctor Yokai	3ě
 Doctor, You've Got to Be Kidding!	3fĎ
@@ -392,7 +397,7 @@ Doctor Zand	3p
 Doutor Jivago|Doctor Zhivago	1l
 Doctor Zhivago	2Sru
 Doctor Zi-Vengos	3Ċ
-Doctor Zoidberg|Zoidberg	3ep
+Doctor Zoidberg|Zoidberg	2epƑ
 Doctrina compendiosa	3l
 Doctrinale puerorum	3l
 Doctrinal Essentials of the Nirvana Sutra|Yeolban Jongyo	3l

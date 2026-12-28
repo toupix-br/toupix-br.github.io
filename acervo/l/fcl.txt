@@ -1,4 +1,4 @@
-FC La Chapelle-des-Marais|La Chapelle-des-Marais	3Ot
+FC La Chapelle-des-Marais|La Chapelle-des-Marais	3Otǀ
 FC La Chaux-de-Fonds|La Chaux-de-Fonds	2Ot
 FC Lada Chernivtsi|Lada Chernivtsi	3Ot
 FC Lada Dimitrovgrad|Lada Dimitrovgrad	3t
@@ -14,7 +14,7 @@ FC Las Tunas|Las Tunas	3t
 FC Laufen|Laufen	3Ot
 Football Club Lausanne Sports|FC Lausanne-Sport|Lausanne-Sport	2O
 FC Laval|Laval	3t
-F.C. La Walck	3Ot
+F.C. La Walck	3Otǀ
 FC Bagtyyarlyk-Lebap|FC Lebap|Bagtyyarlyk-Lebap|Lebap	3t
 FC Legion Dynamo Makhachkala|Legion Dynamo Makhachkala	3t
 FC Legion Poltava|Legion Poltava	3t
@@ -31,28 +31,29 @@ FC LeRK Brno|LeRK Brno	3Ot
 FC Lernagorts Kapan|Lernagorts Kapan	3t
 FC Lero|Lero	3t
 FC L'Escala|L'Escala	3Otă
-Football Club Les Lilas|FC Les Lilas|Les Lilas	3Ot
+Football Club Les Lilas|FC Les Lilas|Les Lilas	3Otǀ
 FC Levadia II Tallinn|Levadia II Tallinn	3Ot
 FC Levadia Tallinn|FCI Levadia Tallinn|Levadia Tallinn	2O
 FC Levski|Levski	3Ot
 FC Levski Karlovo|Levski Karlovo	3Ot
-Football Club Libourne-Saint-Seurin|FC Libourne|Libourne	2Ot
+Football Club Libourne-Saint-Seurin|FC Libourne|Libourne	2Otǀ
+F.C. Libourne-Saint-Seurin	3ǀ
 FC Liburni Gjakovë|Liburni Gjakovë	3t
 F.C. Lichinga	3t
 FC Lida|Lida	2Ot
 FC Liefering|Liefering	2Ot
-Football Club Lienden|FC Lienden|Lienden	3Ot
+Football Club Lienden|FC Lienden|Lienden	3Otǁ
 FC Liestal|Liestal	3Ot
 FC Likhopo|Likhopo	3t
 FC Limerick|Limerick F.C.|Limerick	2Ot
-FC Limonest Saint-Didier|Limonest Saint-Didier	3Ot
+FC Limonest Saint-Didier|Limonest Saint-Didier	3Otǀ
 FC Linköping City|Linköping City	3Ot
 FC Linz|Linz	2Ot
 FC Lisne|Lisne	3Ot
-FC Lisse|Lisse	3Ot
+FC Lisse|Lisse	3Otǁ
 FC Livyi Bereh-2 Kyiv|Livyi Bereh-2 Kyiv	3Ot
 FC Livyi Bereh Kyiv|Livyi Bereh Kyiv	3Ot
-Futebol Clube da Lixa|F.C. Lixa	3Ot
+Futebol Clube da Lixa|F.C. Lixa	3Otǁ
 FC Ljubljana|Ljubljana	3Ot
 Futbolniy Klub LNZ Cherkasy|FC LNZ Cherkasy|LNZ Cherkasy	2Ot
 FC Locarno|Locarno	2Ot
@@ -79,14 +80,16 @@ FC Lokomotyv Kharkiv|Lokomotyv Kharkiv	3t
 FC Lokomotyv Kupiansk|Lokomotyv Kupiansk	3t
 FC Lokomotyv Kyiv|Lokomotyv Kyiv	3Ot
 FC Lokomotyv Smila|Lokomotyv Smila	3t
-FC Loon-Plage|Loon-Plage	3Ot
+F.C. Longjumeau	3ǀ
+FC Loon-Plage|Loon-Plage	3Otǀ
 FC Lootos Põlva|Lootos Põlva	3Ot
 FC Lootus Kohtla-Järve|Lootus Kohtla-Järve	3Ot
 FC Lorentzweiler|Lorentzweiler	3Ot
-Football Club Lorient-Bretagne Sud|F.C. Lorient	1O
+Football Club Lorient-Bretagne Sud|F.C. Lorient	1Oǀ
 Lori Football Club|FC Lori Vanadzor|Lori Vanadzor	2t
 PFC Litex Lovech|FC Lovech|Lovech	2O
 FC Loviisa|Loviisa	3Ot
+F.C.L.S.C Châteauroux	3ǀ
 FC LTI Leningrad|LTI Leningrad	3Ot
 F.C. Luanda	3t
 FC Luch-Energiya Vladivostok|Luch-Energiya Vladivostok	2t
@@ -108,7 +111,7 @@ FC Luzhany|Luzhany	3Ot
 FC Lviv|Lviv	2Ot
 FC Lviv reserves|Lviv reserves	3Ot
 FC Lyn Oslo|Lyn 1896 FK|Lyn Oslo	2O
-FC Lyon|Lyon	3Ot
+FC Lyon|Lyon	3Otǀ
 FC Lyubertsy-Korenyovo Lyubertsy|Lyubertsy-Korenyovo Lyubertsy	3Ot
 FC Lyubomyr Stavyshche|Lyubomyr Stavyshche	3Ot
 FC Lyulin|Lyulin	3Ot

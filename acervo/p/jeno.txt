@@ -43,7 +43,7 @@ Jenő Bory	3rs
 Jenő Bosánszky	3EF
 Jenő Böszörményi	3W
 Jenő Brandi	3E
-Jenő Buzánszky	2CEF
+Jenő Buzánszky	2CEFǭ
 Jenő Csaknády	3CEF
 Jenő Csapó	3ap
 Jenő Csepreghy	3d
@@ -54,7 +54,7 @@ Jenő Csuk	3p
 Jenő Czakó	3a
 Jenő Czettler	3ě
 Jen Oda	3a
-Jenő Dalnoki	2CEF
+Jenő Dalnoki	2CEFǭ
 Jenő Danis	3a
 Jenő Danyi	3EU
 Jenő Darkó	3ě
@@ -64,7 +64,7 @@ Jenő Derzsi Kovács	3hm
 Jenő Diénes	3W
 Jenö Doby	3p
 Jenő Dóczy	3W
-Jenő Dsida	3W
+Jenő Dsida	3Wǵ
 Jenő Dulánszky	3r
 Jenő Dulin	3E
 Jenő Dulovits	3c
@@ -127,7 +127,7 @@ Jenő Hartyándi	3ad
 Jenő Havas	3c
 Jenő Házi	3ě
 Jenő Hégner	3E
-Jenő Heltai	3Wa
+Jenő Heltai	3Waǵ
 Jenő Herczeg	3a
 Jenő Herskovits	3Ĕ
 Jenő Hillebrand	3cě
@@ -151,12 +151,12 @@ Jenő Jenőfi	3EF
 Jenő József Kovács	3p
 Jenő Kácsik	3m
 Jenő Kálmán	3W
-Jenő Kalmár	3CEFQ
+Jenő Kalmár	3CEFQǮ
 Jenő Kamuti	3EĔ
 Jenő Kapi-Králik	3m
 Jenő Kapy	3r
 Jenő Karafiáth	3W
-Jenő Károly	3CEF
+Jenő Károly	3CEFǮ
 Jenö Kárpáthy	3p
 Jenő Kasznár Ring	3p
 Jenő Kellner	3EF
@@ -177,7 +177,7 @@ Jenő Klupathy	3c
 Jenő Knézy Jr	3EK
 Jenő Kóczián	3Eī
 Jenő Kolozsi	3ct
-Jenő Komjáthy	3W
+Jenő Komjáthy	3Wǵ
 Jenő Konrád	3CEFĔ
 Jenő Könyves	3a
 Jenő Koppándi	3m
@@ -205,7 +205,7 @@ Jenő Lendvai	3Wě
 Jenő Léner	3m
 Jenő Lévai	3W
 Jenő Lévay	3p
-Jenő Ligeti	3CEF
+Jenő Ligeti	3CEFǝ
 Jenő Lisztes	3m
 Jeno Liu	3m
 Jenő Lombosi	3ě
@@ -226,8 +226,8 @@ Jenő Mihály Bartos	3p
 Jenő Miklós	3WĔ
 Jenő Mikó	3W
 Jenő Módy	3Ĕ
-Jenő Mohácsi	3W
-Jenő Molnár	3W
+Jenő Mohácsi	3Wǵ
+Jenő Molnár	3Wǵ
 Jenő Nádor	3am
 Jenő Nagy	2EWacfmy
 Jenő Nagyfalusi	3W
@@ -267,7 +267,7 @@ Jenő Radetzky	3cy
 Jenő Radics	3m
 Jenő Rados	3rě
 Jenő Raffai	3W
-Jenő Rákosi	3W
+Jenő Rákosi	3Wǵ
 Jenő Ranschburg	3Ĕě
 Jenő Rejtő	2W
 Jenő Remsey|Eugen Remsey	3Wp
@@ -299,7 +299,7 @@ Jenő Szász	3ě
 Jenő Székely	3EWXcy
 Jenő Szekula	3W
 Jenő Szendrői	3r
-Jenő Szentimrei	3W
+Jenő Szentimrei	3Wǵ
 Jenő Szentiványi	3W
 Jenő Szentkláray	3ě
 Jenő Szép	3ctě
@@ -337,8 +337,8 @@ Jenovéfa Boková	3am
 Jenő Vértesy	3W
 Jenő Veszprémi	3a
 Jenő Vigh	3Om
-Jenő Vincze	2CEF
-Jenő Vinyei	3EF
+Jenő Vincze	2CEFǮ
+Jenő Vinyei	3EFǝ
 Jenő Virágh	3a
 Jenő Virányi	3hm
 Jenő Wallesz	3W

@@ -1,14 +1,16 @@
+Hisa	3Ȉ
 Hisaaki Fukushima	3EĮ
 Hisaaki Hogari	3mu
 Hisaaki Kanzaki	3m
-Hisaaki Kobayashi	3EF
+Hisaaki Kobayashi	3EFǬ
 Hisaaki Nakamine	3E
 Hisaaki Shinkai	3c
-H. Isabel Graham	1W
-Hisae	3m
+H. Isabel Graham	1Wǵ
+Hisae	3mȈ
 Hisae Arai	3p
+Hisae Hiyama	3Ǵ
 Hisae Kido	3W
-Hisae Kuboki	3E
+Hisae Kuboki	3Eǰ
 Hisae Nakajima	3mĨ
 Hisae Nakashima	3W
 Hisae Sawachi	3W
@@ -23,6 +25,7 @@ Hisafumi Iwashita	3W
 Hisafumi Oda	3a
 Hisagorō Ayanishiki	3E
 Hisagorō Ono	3cy
+Hisaharu	3Ȉ
 Hisaharu Saito	3E
 Hisaharu Satoh	3E
 Hisaharu Tenzan	3E
@@ -30,19 +33,23 @@ Hisahide Sugimori	3W
 Hisahiko Iida	3m
 Hisahiko Irino	3EĮ
 Hisahiro Ogura	3a
-Hisahito Inaba	3EF
+Hisahito	3Ȉ
+Hisahito Inaba	3EFǬǮ
 Hisahito Miyagawa	3E
 Hisahito Yonekura	3Wp
+Hisaichi	3Ȉ
 Hisaichi Miki	3EĮ
 Hisaichi Terauchi	2ĝ
+Hisaji	3Ȉ
 Hisaji Kōriyama	3E
 Hisajo Sugita	3W
 Hisa Kagawa	3W
 Hisakatsu Hijikata	3s
 Hisakatsu Kubota	3ad
 Hisakatsu Murakami	3a
-Hisakatsu Ōya	3E
+Hisakatsu Ōya	3Eǰ
 Hisakatsu Yabe	3cy
+Hisakawa	3Ȁ
 Hisakazu Fujimura	3c
 Hisakazu Hashimoto	3c
 Hisakazu Hayashi	3cy
@@ -58,11 +65,12 @@ Hisaki Hashi	3f
 Hisaki Ikeda	3W
 Hisaki Kato	3EMU
 Hisaki Kojima	3E
-Hisaki Matsuura	3Wf
+Hisaki Matsuura	3Wfǵ
 Hisaki Nagamine	3E
 Hisaki Takamori	3cy
 Hisaki Tomioka	3EĮ
 Hisaki Uematsu	3W
+Hisako	3Ȉ
 Hisako Aoishi	3EN
 Hisako Arakaki	3m
 Hisako Fujimoto	3W
@@ -119,10 +127,11 @@ Hisako Yaohara	3a
 Hisako Yonekura	3W
 Hisako Yoshida	3W
 Hisako Yoshikawa	3m
-Hisamaru Tajima	3E
+Hisamaru Tajima	3Eǰ
 Hisamichi Matsushita	3c
 Hisami Haijima	3EĮ
-Hisamitsu Kawahara	3EF
+Hisami Hatsune	3Ǵ
+Hisamitsu Kawahara	3EFǬ
 Hisamitsu Nishi	3c
 Hisamitsu Noguchi	3p
 Hisamitsu Ōnoumi	3E
@@ -134,6 +143,7 @@ Hisanaga Katsuichirō	3E
 Hisanao Katagiri	3m
 Hisano	3m
 Hisano Akamine	3a
+Hisanobu	3Ȉ
 Hisanobu Iseya	3a
 Hisanobu Konae	3Eī
 Hisanobu Marubayashi	3d
@@ -142,8 +152,9 @@ Hisanobu Ogawa	3a
 Hisanobu Okayama	3E
 Hisanobu Watanabe	3EaĮ
 Hisano Ishioka	3mĨ
+Hisanori	3Ȉ
 Hisanori Aoki	3EĮ
-Hisanori Fujiwara	3EFg
+Hisanori Fujiwara	3EFgǬ
 Hisanori Hanjo	3E
 Hisanori Imura	3c
 Hisanori Iwasaki	3EĮ
@@ -157,14 +168,14 @@ Hisanori Mimata	3E
 Hisanori Nagayama	3Wm
 Hisanori Nemoto	3a
 Hisanori Nishitani	3EĮ
-Hisanori Ogawa	3EF
+Hisanori Ogawa	3EFǬ
 Hisanori Ōiwa	3a
 Hisanori Okamiya	3cy
 Hisanori Ōtani	3EĮ
 Hisanori Satō	3a
 Hisanori Shinohara	3Wc
-Hisanori Shirasawa	2EF
-Hisanori Takada	3EFg
+Hisanori Shirasawa	2EFǬǯ
+Hisanori Takada	3EFgǬ
 Hisanori Takahashi	3EaĮ
 Hisanori Tsuge	3f
 Hisanori Uchibayashi	3E
@@ -188,7 +199,7 @@ Hisao Irube	3EĮ
 Hisao Ishii	3E
 Hisao Itō	3Em
 Hisao Kakekawa	3cy
-Hisao Kami	2C
+Hisao Kami	2CǬǭ
 Hisao Kanai	3f
 Hisao Kanamori	3ě
 Hisao Kanemaru	3EĮ
@@ -199,7 +210,7 @@ Hisao Kimura	3Q
 Hisaoki Ōno	3m
 Hisao Kitamura	3W
 Hisao Koyama	3r
-Hisao Kuramata	2CEF
+Hisao Kuramata	2CEFǬǭ
 Hisao Kurosawa	3ad
 Hisao Machida	3EĮ
 Hisao Maki	3EWa
@@ -207,7 +218,7 @@ Hisao Manabe	3c
 Hisao Masuda	3d
 Hisao Migo	3cy
 Hisao Minami	3EU
-Hisao Mita	3EF
+Hisao Mita	3EFǬǯ
 Hisao Miyamoto	3f
 Hisao Mizumoto	3ct
 Hisao Monma	3W
@@ -227,10 +238,10 @@ Hisao Ōtaka	3W
 Hisao Ōyama	3a
 Hisao Ozaki	3E
 Hisao Philip Arai	3cy
-Hisao Sadanaga	3EF
-Hisao Sasaki	3EFWm
+Hisao Sadanaga	3EFǬ
+Hisao Sasaki	3EFWmǬ
 Hisao Sawano	3W
-Hisao Sekiguchi	2EF
+Hisao Sekiguchi	2EFǬǮ
 Hisao Shimizu	3E
 Hisao Shinagawa	3m
 Hisao Sugita	3EĮ
@@ -249,13 +260,14 @@ Hisao Yanagisawa	3Ed
 Hisao Yoshihara	3ct
 Hisao Yoshitani	3a
 Hisarlı Ahmet	3m
+Hisarna	3ǻ
 Hisa Sasagi	3E
 Hisashi Tonomura|Hisashi	3mu
 Hisashi Abe	3cdy
 Hisashi Aikyoh	3EĮ
 Hisashi Aizawa	3EV
 Hisashi Amagasa	3EU
-Hisashi Appiah Tawiah	3EF
+Hisashi Appiah Tawiah	3EFǬ
 Hisashi Ashida	3cy
 Hisashi Chiga	3c
 Hisashi Da Silva	3EK
@@ -263,10 +275,10 @@ Hisashi Eguchi	3W
 Hisashi Fujii	3cy
 Hisashi Fujiki	3ě
 Hisashi Fuwa	3EN
-Hisashi Hayashi	3EF
+Hisashi Hayashi	3EFǬ
 Hisashi Hidaka	3a
 Hisashi Hiramatsu	3hm
-Hisashi Hiroike	3EF
+Hisashi Hiroike	3EFǬ
 Hisashi Hōjin	3r
 Hisashi Horiuchi	3c
 Hisashi Igarashi	3E
@@ -282,10 +294,11 @@ Hisashi Iwakuma	3EĮ
 Hisashi Iwakura	3p
 Hisashi Izumi	3a
 Hisashi Jinzenji	3E
-Hisashi Jogo	2EF
+Hisashi Jogo	2EFǬǯ
+Hisashi Kaneko	2Ǭǭ
 Hisashi Kasai	3E
 Hisashi Kashiwai	3W
-Hisashi Kato	2CWmķ
+Hisashi Kato	2CWmķǬǭ
 Hisashi Katsuta	3a
 Hisashi Kawaguchi	3a
 Hisashi Kawata	3EĮ
@@ -299,7 +312,7 @@ Hisashi Koyama	3m
 Hisashi Kuno	3c
 Hisashi Kurihara	3mħ
 Hisashi Kuroiwa	3c
-Hisashi Kurosaki	2C
+Hisashi Kurosaki	2CǬǮ
 Hisashi Masuda	3E
 Hisashi Matsubayashi	3cy
 Hisashi Matsuda	3c
@@ -322,11 +335,11 @@ Hisashi Nishida	3E
 Hisashi Nishiootachime	3EĮ
 Hisashi Nozawa	3W
 Hisashi Ogura	3EĮ
-Hisashi Ohashi	3EF
+Hisashi Ohashi	3EFǬǯ
 Hisashi Ōi	3EĮ
 Hisashi Okamoto	3ct
 Hisashi Ōkawa	3c
-Hisashi Okuyama	3W
+Hisashi Okuyama	3Wǵ
 Hisashi Ōno	3EĮ
 Hisashi Saitō	3d
 Hisashi Sakaguchi	3d
@@ -357,7 +370,7 @@ Hisashi Teshirogi	3a
 Hisashi Tokano	3EĮ
 Hisashi Tokushima	3EU
 Hisashi Tōma	3d
-Hisashi Tsuchida	2CEFg
+Hisashi Tsuchida	2CEFgǬ
 Hisashi Tsuji	3p
 Hisashi Ueda	3d
 Hisashi Unemoto	3EP
@@ -374,21 +387,23 @@ Hisashi Yoshizawa	3a
 Hisatada Ishikawa	3EĮ
 Hisatada Otaka	32hm
 Hisataka Fujii	3E
-Hisataka Fujikawa	2EF
+Hisataka Fujikawa	2EFǬǯ
 Hisataka Ikuta	3E
 Hisataka Kobayashi	3c
-Hisataka Okamoto	2EF
+Hisataka Okamoto	2EFǬǮ
 Hisataka Shiratori	3W
 Hisataka Takahashi	3cy
 Hisataka Yukizawa	3EĮ
 Hisatake Katō	3f
 Hisatake Kumagai	3Wm
 Hisatarō Iwasaki	3EĮ
+Hisateru	3Ȉ
 Hisateru Hirashima	3E
 Hisateru Inoue	3s
 Hisateru Sakurai	3E
+Hisato	3Ȉ
 Hisato Aoyama	3EĮ
-Hisato Futomi	3EF
+Hisato Futomi	3EFǬ
 Hisato Ide	3r
 Hisato Igarashi	3EG
 Hisato Izaki	3am
@@ -400,22 +415,25 @@ Hisato Nawata	3E
 Hisato Ogata	3E
 Hisato Ohzawa	32hm
 Hisatora Kumagai	3d
+Hisato Sato	2ǬǮ
 Hisatoshi Itō	3EĮ
 Hisato Shimeno	3E
-Hisatoshi Nishido	3EF
+Hisatoshi Nishido	3EFǬ
 Hisatoshi Shintaku	3Eī
-Hisatoshi Takazawa	3EF
+Hisatoshi Takazawa	3EFǬ
 Hisatoshi Ueta	3s
 Hisatoshi Yamada	3E
 Hisatoshi Yamazaki	3E
 Hisato Takeuchi	3E
 Hisato Yamamoto	3mu
 Hisato Yasui	3EN
+Hisatsugu	3Ȉ
 Hisatsugu Ando	3cy
-Hisatsugu Ishii	3EF
+Hisatsugu Ishii	3EFǬ
 Hisatsugu Nakagawa	3s
 Hisatsugu Suzuki	3E
 Hisatsugu Wakabayashi	3cy
+Hisaya	3Ȉ
 Hisaya Hōjō	3Dm
 Hisaya Imabayashi	3a
 Hisaya Ishiguro	3a
@@ -424,12 +442,14 @@ Hisaya Iwasa	3d
 Hisaya Kondō	3a
 Hisaya Manabe	3cy
 Hisaya Morishige	3Wam
-Hisaya Sato	3EFm
+Hisaya Sato	3EFmǬ
 Hisaya Shiraiwa	3Wd
+Hisayasu	3Ȉ
 Hisayasu Arai	3cy
 Hisaya Wakabayashi	3a
 Hisaya Yoshimoto	3E
 Hisaye Yamamoto	3W
+Hisayo	3Ȉ
 Hisayo Abe	3am
 Hisayo Chikusa	3E
 Hisayo Fukumitsu	3E
@@ -438,6 +458,7 @@ Hisayo Inamori	3Wm
 Hisayo Mochizuki	3a
 Hisa Yoneyama	3W
 Hisayo Saika	3d
+Hisayoshi	3Ȉ
 Hisayoshi Chōno	3EĮ
 Hisayoshi Harasawa	2E
 Hisayoshi Hayashi	3cmy
@@ -466,6 +487,7 @@ Hisayoshi Tsuge	3W
 Hisayoshi Yamane	3a
 Hisayoshi Yoshizawa	3a
 Hisayo Yanai	3a
+Hisayuki	3Ȁ
 Hisayuki Arimoto	3cy
 Hisayuki Chijiwa	3W
 Hisayuki Ikeda	3EĮ
@@ -478,27 +500,31 @@ Hisayuki Okawa	3Eī
 Hisayuki Omodaka	3f
 Hisayuki Onodera	3s
 Hisayuki Sasaki	3Eĭ
-Hisayuki Sato	3EF
+Hisayuki Sato	3EFǬ
 Hisayuki Takeuchi	3o
 Hisayuki Tanizawa	3c
 Hisayuki Toriumi	3Wd
 Hisayuri Miwa	3a
 H.I. Schäfer	3cy
-Hischylos Painter	3p
+Hischam	3ȉ
+Hischylos Painter	3pǻ
+Hiscock	3ȁ
+Hisdá|Rav Chisda	3ǻ
 Hisdosus	3f
 Hise Austin	3EĪ
+Hisey	3ǿ
 Hisham Abbas	2am
 Hisham Abdallah	3a
 Hisham Abdeen	3EF
 Hisham Abdel Khalek	3Wd
-Hisham Abdul-Munam	3CEF
+Hisham Abdul-Munam	3CEFǬ
 Hisham Abdulqader Abdulla	3EV
 Hisham Abdulrahman	3a
 Hisham Aidi	3W
 Hisham Al Asheeri	3W
 Hisham al-Dhahabi	3Ĕ
-Hisham Al Dubais	3EF
-Hisham Algakh	3W
+Hisham Al Dubais	3EFǬ
+Hisham Algakh	3Wǵ
 Hisham al-Khashin	3W
 Hisham Al-Masri	3EN
 Hisham Al-Obaidi	3E
@@ -512,7 +538,7 @@ Hisham Bustani	3W
 Hisham El Hajj	3m
 Hisham El Shazly	3a
 Hisham El-Sherbiny	3a
-Hisham Fageeh	3a
+Hisham Fageeh	3aǳ
 Hisham Fahmi	3W
 Hisham Gamal	3am
 Hisham Ghassib	3c
@@ -525,14 +551,15 @@ Hisham Ikhtiyar	3ĝ
 Hisham Jaber	3ě
 Hisham Kafarneh	3a
 Hisham Kamal El-Din El-Hennawy	3cy
-Hisham Kasimu	3EF
+Hisham Kasimu	3EFǢǪ
+Hisham Kelati	3ǳ
 Hisham Kharma	3mĨ
 Hisham Khatib	3c
 Hisham Kiwan	3EF
 Hicham Lasri|Hisham Lasri	3Wd
 Hisham Layous	3EF
 Hisham Maizar	3Ĕ
-Hisham Matar	3Wr
+Hisham Matar	3Wrǵ
 Hisham Mirza	3E
 Hisham Mohamed Mekin	3Eī
 Hisham Mohd Ashour	3E
@@ -547,12 +574,14 @@ Hisham Ramez	3ě
 Hisham Sharabi	3ě
 Hisham Sheikh	3E
 Hisham Sulliman|Hisham Suliman	3a
-Hisham Tawfiq	3a
+Hisham Tawfiq	3aǶ
 Hishamuddin Rais	3ad
 Hisham Zaman	3d
 Hisham Zreiq	3Wdp
 Hisham Zuabi	3CEF
+Hishep-Ratep	3ǻ
 His Hero Is Gone	3m
+Hishikawa	3Ȁ
 Hishikawa Arinobu	3p
 Hishikawa Kiyoharu	3p
 Hishikawa Masanobu	3p
@@ -594,29 +623,31 @@ His Name Is Alive	3m
 Hisomu Nagai	3cy
 Hispana	3mč
 Hi'Spec	3Dm
-Hiss	2m
+Hisquin	3ȃ
 The Hiss	3m
+Hiss	2m
 Hissa Abrahão	3ĳ
 Hissa al-'Awadi	3W
-Hissa Hilal	3W
+Hissa Hilal	3Wǵ
 Hissam Ali Haider	3E
 Hissam Hussein Dehaini	3ĳ
 Hissan Muya	3a
-Hisseine Abana	3EF
+Hisseine Abana	3EFǪ
 Hisseine Djiddo	3EF
 Hiss Golden Messenger	36m
 His Statue Falls	3mċ
 Histadrut	2Ğ
 Hi-Standard	3mċ
-Histaspes|Vishtaspa	3E
-Histieu|Histiaeus	2Ě
+Histaspes|Vishtaspa|Hystaspes	2Eǻ
+Histieu|Histiaeus	2Ěǻ
 Historia-Meister	3p
 Historians of England in the Middle Ages	3W
+Jesus histórico|historical Jesus	2ǻ
 Historos	3s
 History	3mđ
 Hi Suhyun	3mđ
 Hisui Hatakeyama	3E
-Hisui Haza	2EFj
+Hisui Haza	2EFjǬǭ
 Hiswill Awuah	3EĪ
 Hisyam bin Ahmad	3m
 Hisyam bin Ammar	3m
@@ -624,3 +655,5 @@ Hisyam Hamid	3a
 Hiszam Abd al-Wahhab Abd al-Mumin	3E
 Hiszam Burmal	3E
 Hiszam Mustafa	3E
+Hiszpańska	3Ȅ
+Hiszpański	3Ȅ

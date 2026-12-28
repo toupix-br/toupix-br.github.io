@@ -3,6 +3,7 @@ Hola	3cf
 Hóladómkirkja	3Bg
 Holalkere	3acĿ
 Høland river|Hølandselva|Høland	3r
+Holanda Esporte Clube	3ǂ
 Hola Prystan’	3ceƅ
 Hólar University College	3U
 Holasovice	3ceģ
@@ -138,7 +139,7 @@ Hollandse Brug	3Bo
 Hollandse IJssel	2r
 Hollands Kaasmuseum	3u
 Hollands Kopf	3m
-Holland Sport	3Ot
+Holland Sport	3Otǁ
 Hollar Gallery	3u
 Hollau	3m
 Höllbachgspreng	3BC
@@ -184,8 +185,8 @@ Hollins	3cnƇƴ
 USS Hollis|Hollis	3N
 Hollis	2cnƇƫƭ
 Hollis Center	3cnƇ
-Hollister Peak|Hollister	3m
 USS Hollister|Hollister	3N
+Hollister Peak|Hollister	3m
 Hollister	3cnƇƓƤ
 Holliston	3cnƇƠ
 Holliway Mountain|Holliway	3m
@@ -208,15 +209,15 @@ Höllvikens GIF|FC Höllviken|Höllviken	3Ot
 Höllviken	3ceŶ
 Höllvikens skulpturpark	3Bu
 Höllwand	3m
-Holly River|Holly	3r
 USS Holly|Holly	3N
+Holly River|Holly	3r
 Holly	3cnƇƢ
 Hollyford River / Whakatipu Kā Tuka	3r
 Holly Hill	3cnƇƖư
+USS Hollyhock|Hollyhock	3N
+USCGC Hollyhock|Hollyhock	3N
 HMS Hollyhock|Hollyhock	3N
 Hollyhock Island|Hollyhock	3i
-USCGC Hollyhock|Hollyhock	3N
-USS Hollyhock|Hollyhock	3N
 Hollyhock House	3Bu
 Holly Lake Ranch	3cnƇƲ
 Hollym	3ceİ
@@ -226,9 +227,9 @@ Holly Springs	2cnƇƗƥ
 Holly Street Bridge|Holly Street	3o
 Hollytrees Museum|Hollytrees	3u
 Holly Trinity Cathedral|Holly Trinity	3Bg
+Mount Hollywood|Hollywood	3m
 Hollywood Museum|Hollywood	3Bu
 Hollywood	2MxƇư
-Mount Hollywood|Hollywood	3m
 Hollywood Heritage Museum|Hollywood Heritage	3Bu
 Hollywood Inn F.C.|Hollywood Inn	3t
 Hollywood Park	3cnƇƲ
@@ -253,9 +254,9 @@ Holmbukttinden	3m
 SS Holmbury|Holmbury	3N
 Holmby Hall	3T
 Holmcultram Abbey	3Bg
-Holme Church|Holme	3g
-River Holme|Holme	3r
 Ponte Holme|Holme Bridge|Holme	3o
+River Holme|Holme	3r
+Holme Church|Holme	3g
 Holme Avenue Bridge|Holme Avenue	3o
 Holmebåen	3i
 Holmedal Church|Holmedal	3Bg
@@ -387,11 +388,11 @@ Holsterturm	3T
 Holston River|Holston	3r
 Holston Mountain|Holston	3m
 Holsworthy	3ceİ
+USS Holt|Holt	3N
+Mount Holt|Holt	3m
 Holt Castle|Holt	2Bk
 Holt Peak|Holt	3m
-Mount Holt|Holt	3m
 Holt Church|Holt	3Bg
-USS Holt|Holt	3N
 Holt	2cenİŰƇƐ
 Holtanna Peak|Holtanna	3m
 Holtby	3ceİ
@@ -651,9 +652,9 @@ Holy Transfiguration Monastery	3g
 Holy Transfiguration Russian Orthodox Church|Holy Transfiguration Russian Orthodox	3g
 Holy Translators Church|Holy Translators	3g
 Catedral da Santa Trindade|Holy Trinity Cathedral|Santa Trindade|Holy Trinity	2Bg
+Catedral Ortodoxa da Santíssima Trindade|Holy Trinity Church|Ortodoxa da Santíssima Trindade|Holy Trinity	3Bg
 Holy Trinity Cathedral|Holy Trinity	1Bg
 Holy Trinity Church|Holy Trinity|Église de la Trinité	1Bg
-Catedral Ortodoxa da Santíssima Trindade|Holy Trinity Church|Ortodoxa da Santíssima Trindade|Holy Trinity	3Bg
 Holy Trinity University|Holy Trinity	3U
 Holy Trinity Anglican Church|Holy Trinity Anglican	2g
 Holy Trinity Brompton	3Bg
@@ -935,4 +936,5 @@ Holzruecken	3m
 Holzsteg Rapperswil–Hurden	3o
 Holzwarche	3r
 Holzweißig	3ceĤ
+Holzweißiger SV	3ǀ
 Holzwickede	3ceĤ

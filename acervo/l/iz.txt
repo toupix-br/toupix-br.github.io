@@ -107,9 +107,9 @@ Izmir	1N
 Estádio Atatürk de Esmirna|İzmir Atatürk Stadium|Atatürk de Esmirna|İzmir Atatürk	2E
 İzmir Atatürk Museum|İzmir Atatürk	3Bu
 İzmir Bakırçay University|İzmir Bakırçay	3U
-Izmir BSB SK|İzmir Büyükşehir Belediyesi SK	3t
+Izmir BSB SK|İzmir Büyükşehir Belediyesi SK	3tǁ
 İzmir Clock Tower	2BT
-İzmir Çoruhlu FK	3t
+İzmir Çoruhlu FK	3tǁ
 İzmir Culture and Arts Factory	3u
 İzmir Democracy University|İzmir Democracy	3U
 İzmir Ethnography Museum|İzmir Ethnography	3Bu
@@ -120,7 +120,7 @@ Instituto de Tecnologia de Esmirna|İzmir Institute of Technology	3U
 İzmir nostalgic tram	3u
 İzmir Painting and Sculpture Museum|İzmir Painting and Sculpture	3Bu
 İzmir Parachute Tower	3BT
-İzmirspor	3t
+İzmirspor	3tǁ
 İzmir Tınaztepe University|İzmir Tınaztepe	3U
 İzmir Toy Museum|İzmir Toy	3Bu
 İzmir University of Economics	3U
@@ -135,6 +135,7 @@ Iznatoraf	3ceī
 Lago de İznik|Lake İznik|İznik	2L
 İznik Museum|İznik	3Bu
 İznik	3ƃ
+İznikspor	3ǁ
 Iznoski	3ceŲ
 Izo Arena	3E
 Izobil’noye	3ceƅ
@@ -187,8 +188,8 @@ Izunokuni	3acń
 Izunokuni History Museum|Izunokuni History	3Bu
 Izu Ōshima	2i
 Izurtza	3ceī
-Izushi Castle|Izushi	3Bk
 Mount Izushi|Izushi	3m
+Izushi Castle|Izushi	3Bk
 Izushi Karō Yashiki	3u
 Izushima	3i
 Izushi Shiryōkan	3u

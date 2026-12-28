@@ -8,18 +8,18 @@ The Jackals: A Social Problem	3Ā
 The Jackals of a Great City	3f
 The Jack and Triumph Show	3Sr
 The Jack Benny Program	3Sr
-The Jackbox Naughty Pack	3gj
-The Jackbox Party Pack	3gj
-The Jackbox Party Pack 10	3gjĜ
-The Jackbox Party Pack 2	3gjĜ
-The Jackbox Party Pack 3	3gjĜ
-The Jackbox Party Pack 4	3gjĜ
-The Jackbox Party Pack 5	3gjĜ
-The Jackbox Party Pack 6	3gjĜ
-The Jackbox Party Pack 7	3gjĜ
-The Jackbox Party Pack 8	3gjĜ
-The Jackbox Party Pack 9	3gjĜ
-The Jackbox Party Starter	3gjĜ
+The Jackbox Naughty Pack	3gjƊ
+The Jackbox Party Pack	3gjƉƊ
+The Jackbox Party Pack 10	3gjĜƉƊ
+The Jackbox Party Pack 2	3gjĜƉƊ
+The Jackbox Party Pack 3	3gjĜƉƊ
+The Jackbox Party Pack 4	3gjĜƉƊ
+The Jackbox Party Pack 5	3gjĜƉƊ
+The Jackbox Party Pack 6	3gjĜƉƊ
+The Jackbox Party Pack 7	3gjĜƊ
+The Jackbox Party Pack 8	3gjĜƉƊ
+The Jackbox Party Pack 9	3gjĜƉƊ
+The Jackbox Party Starter	3gjĜƊ
 The Jack Bull	3f
 The Jackdaw and the Crows	3l
 The Jackdaw and the Fox	3l
@@ -42,7 +42,7 @@ The Jack of Spades	2lĄě
 The Jack Paar Program	3Sr
 The Jack Perry Show	3Sr
 The Jack Pine	3q
-The Jackpot	3fĊ
+The Jackpot	3fĊƇ
 The Jackson 5ive|Jackson 5ive	3Sd
 The Jackson Family Honors	3Sr
 The Jacksons	3Sr
@@ -65,7 +65,7 @@ The Jade Tiger	3fĂċ
 The Jade Trilogy	3ę
 The Jagged Orbit	3lĚ
 The Jaguar Hunter	3lęĚ
-The Jaguar's Claws	3fč
+The Jaguar's Claws	3fčƇ
 The Jaguar Trap	3f
 The Jailbird	3f
 The Jailbreakers	3f
@@ -133,7 +133,7 @@ The Jazz Girl	3f
 The Jazz Review	3J
 The Jazz Series	3Sr
 O Cantor de Jazz|The Jazz Singer	1ď
-The Jazz Singer	2Āď
+The Jazz Singer	2ĀďƇ
 The Jealous God	3fă
 The Jealous Husband	3f
 The Jealous Rage	3f
@@ -141,6 +141,7 @@ The Jealous Waiter	3f
 The Jealous Wife	3l
 The Jean Arthur Show	3Scr
 The Jean Bowring Show	3Sr
+The Jean Genie	3Ż
 The Jeans	3fā
 The Jeepney Magazine	3J
 As Aventuras de Jeff Corwin|The Jeff Corwin Experience	3Sr
@@ -195,14 +196,14 @@ The Jesus Storybook Bible	3l
 The Jesus Trip	3Ă
 The Jet Benny Show	3fĀ
 The Jet Cage	3f
-The Jetsons: Cogswell's Caper!	3gjġ
-The Jetsons Meet the Flintstones	3f
+The Jetsons: Cogswell's Caper!	3gjġƉƌ
+The Jetsons Meet the Flintstones	3fƈ
 The Jetsons: The Best Son	3ă
-The Jetsons & WWE: Robo-WrestleMania!	3f
+The Jetsons & WWE: Robo-WrestleMania!	3fƈ
 The Jetty	3Sr
 The Jeune Premier	3l
-The Jew	3l
 O Judeu|The Jew	3bfā
+The Jew	3l
 The Jew Among Thorns	3l
 The Jewbird	3l
 The Jewel	3fĄ
@@ -211,6 +212,7 @@ The Jeweled Slippers	3f
 The Jeweler's Shop	3l
 The Jewel in the Crown	3Sr
 The Jewel in the Skull	3lę
+The Jewelled Serpent	3ƍ
 Laços de Esperança|The Jeweller's Shop	3fĀď
 The Jewel of Seven Stars	3l
 A Jóia do Nilo|The Jewel of the Nile	2ċĎ
@@ -249,7 +251,7 @@ The Jew of New York	3l
 The Jews	3l
 The Jews Are Coming	3fā
 Die Judenbuche|The Jew's Beech	2lo
-The Jew's Christmas	3fĈ
+The Jew's Christmas	3fĈƇ
 The Jews in the Desert	3q
 The Jezinkas	3l
 The jib door	3l
@@ -301,7 +303,7 @@ The Johnny Cash Show	3Sr
 The Johnny Gredula Show	3Sr
 The Johns Hopkins Science Review	3Sr
 The Johnsons	2ftā
-The Johnstown Flood	2fl
+The Johnstown Flood	2flƇ
 The John Thaw Story	3ă
 The John Varley Reader	3Ě
 Join-calculus|The join calculus language	3P
@@ -313,9 +315,9 @@ The Joke Machine	3Sr
 The Joke of Maecenas	3l
 The Joke on the Joker	3f
 Coringa|Joker|The Joker	1l
-The Joker	1SefprĂĊ
+The Joker	1SefprĂĊŻ
 The Joker and the Queen	3Ĥ
-The Joker is Wild	3f
+The Joker is Wild	3fƇ
 The Joker King	3fĊ
 The Jokers	3fĊċ
 The Joker's Wild	3Sr
@@ -329,7 +331,7 @@ The Jolly Corner	3l
 The Jolly Darkie Target Game	3jk
 The Jolly Della Pringle Show	3u
 O bêbado feliz|The Jolly Toper	3q
-The Jolson Story	2f
+The Jolson Story	2fƇ
 The Jolt	3f
 The Jonah Kit	3lĚ
 The Jonathan Ross Show	3Sr
@@ -373,17 +375,17 @@ The Journal of UFO Research	3J
 The Journals of Knud Rasmussen	3fă
 The Journals of Musan	3fĄ
 The Journals of Susanna Moodie	3l
-The Journey	1SadflĀāăĄ
+The Journey	1SadflĀāăĄƇƈ
 A Viagem|The Journey	2fhră
-The Journey Down	3gją
-The Journey Down: Chapter Two	3gjĜ
+The Journey Down	3gjąƉƊƌ
+The Journey Down: Chapter Two	3gjĜƉƊƌ
 The Journey Home	2SadfĄ
-The Journey Home: Quest for the Throne	3gjġ
+The Journey Home: Quest for the Throne	3gjġƉƌ
 The Journeyman	3făč
-The Journeyman Project	3gj
-The Journeyman Project 2: Buried in Time	3gj
-The Journeyman Project 3: Legacy of Time	3gj
-The Journeyman Project: Pegasus Prime	3gj
+The Journeyman Project	3gjƊƌ
+The Journeyman Project 2: Buried in Time	3gjƊƌ
+The Journeyman Project 3: Legacy of Time	3gjƊƌ
+The Journeyman Project: Pegasus Prime	3gjƊƌ
 The Journey of Allen Strange	3Sr
 Amor e Liberdade|The Journey of August King	3fā
 The journey of a woman	3Ă
@@ -418,11 +420,11 @@ The Journey Toward Blessings	3Sr
 The Journey: Tumultuous Times	3Sr
 The Journey Up	3l
 The Jovial Crew	3o
-The Joy Girl	3fĊ
+The Joy Girl	3fĊƇ
 The Joy Luck Club	2flāď
 The Joy of Bach	3f
-The Joy of Creation: Reborn	3gjĆ
-The Joy Of Creation: Story Mode	3gj
+The Joy of Creation: Reborn	3gjĆƊ
+The Joy Of Creation: Story Mode	3gjƊ
 The Joy of Data	3Ą
 The Joy of Flying	3fĀāĂ
 The Joy of Life	3fă
@@ -447,7 +449,7 @@ The Jubilee of Mr Ikel	3fĊ
 The Jucklins	3f
 The Judas Boy	3l
 The Judas Goat	3ě
-The Judas Kiss	3l
+The Judas Kiss	3lŮŽ
 The Judas of Tyrol	3f
 The Judas Project	3fā
 The Judas Testament	3ě
@@ -461,7 +463,7 @@ The Judge from Hell	3SrĒĕ
 Sadilishteto|The Judgement	3fĄ
 The Judgement	2NSforđ
 The Judgement Book	3f
-The Judgement House	3f
+The Judgement House	3fƇ
 The Judgement of Midas	3q
 The Judgement of Paris|Das Urteil des Paris	2q
 The Judgement of Solomon	2q
@@ -481,7 +483,7 @@ The Judith of Shimoda	3l
 The Judy Garland Show	3Sr
 The Judy Jack Show	3Sr
 The Juggernaut	3f
-The Juggler	2fqČ
+The Juggler	2fqČƇ
 The Juggler of Our Lady	3o
 The Jugurthine War	3l
 The Juice|Nicole & O.J.	3fĄ
@@ -494,25 +496,26 @@ The Jump	2Sr
 The Jumpers	3l
 The Jumping Frog of Calaveras County	3o
 The Jumping Jack	3Ċ
+The Jump Off	3Ɓ
 A Confluência do Tamisa e do Medway|The Junction of the Thames and the Medway	3q
 The Jungle	1SflrĄĊ
-The Jungle Book|Rudyard Kipling's The Jungle Book	1gjluĄċďġ
 O Livro da Selva|The Jungle Book	1Sadl
+The Jungle Book|Rudyard Kipling's The Jungle Book	1gjluĄċďġƉƊƌ
 The Jungle Book 2	1f
 The Jungle Book/Darzee's Chant	3l
-The Jungle Book Groove Party	3gjĜ
+The Jungle Book Groove Party	3gjĜƊ
 The Jungle Book/Lukannon	3l
 The Jungle Book: Mowgli's Story	3fāĊď
-The Jungle Book: Mowgli's Wild Adventure	3gj
+The Jungle Book: Mowgli's Wild Adventure	3gjƉ
 The Jungle Book/Shiv and the Grasshopper	3l
-Os Super-Heróis da Selva|The Jungle Bunch	2f
 The Jungle Bunch|Les As de la jungle	3Sr
+Os Super-Heróis da Selva|The Jungle Bunch	2fƈ
 The Jungle Bunch - The Movie|Les As de la jungle : Opération banquise	3f
 The Jungle Captive	3fst
 The Jungle Goddess	3f
 The Jungle King	3fā
 The Jungle Mystery	3f
-A Princesa da Selva|The Jungle Princess	3f
+A Princesa da Selva|The Jungle Princess	3fƇ
 The Jungle Pyramid	3lě
 The Jungle School	3Sr
 The Jungle Trial	3f
@@ -537,7 +540,7 @@ The Jurist	3q
 The Juror	2fāđ
 The Jury	2SrĒ
 The Jury: Murder Trial	3Sr
-The Jury of Fate	3f
+The Jury of Fate	3fƇ
 The Jury Speaks	3Sr
 The Jury's Secret	3f
 Os Justos|The Just Assassins	2l

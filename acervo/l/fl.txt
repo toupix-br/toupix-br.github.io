@@ -23,14 +23,14 @@ Fladungen	3ceĤ
 Flæskholm	3i
 Flævatn	3L
 Fláfjall	3m
-Flag Island|Flag	3i
 USS Flag|Flag	3N
+Flag Island|Flag	3i
 Flagami	3cnƇ
 Flag Fen	3Bu
 Flaggenturm	3T
 Flag Hill	3m
-Flagler Museum|Flagler	3Bu
 USS Flagler|Flagler	3N
+Flagler Museum|Flagler	3Bu
 Flagler Beach	3cnƇƖ
 Flagler Estates	3cnƇƖ
 Flagman Island|Flagman	3i
@@ -46,8 +46,8 @@ Flagstaff Tower	3BT
 Flagstone Peak|Flagstone	3m
 Flagtail Mountain|Flagtail	3m
 Flag Tower of Hanoi	3BT
-Flaherty Island|Flaherty	2i
 USS Flaherty|Flaherty	3N
+Flaherty Island|Flaherty	2i
 Ponte Flaiano|Flaiano	3Bo
 Flaibano	3ceł
 Fláje Reservoir	3L
@@ -68,8 +68,8 @@ Flămânzi	3ceŰ
 Castelo de Flamarens|Château de Flamarens|Flamarens	3Bk
 Flamatt	3ceĚ
 Flambart	3r
-Flambeau River|Flambeau	3r
 USS Flambeau|Flambeau	3N
+Flambeau River|Flambeau	3r
 Flambeau de l’Est	3t
 Flambeau du Centre	3t
 Flamberge	3N
@@ -80,8 +80,8 @@ Flamengo Beach Soccer|Clube de Regatas do Flamengo	3t
 Flamengo de Ngagara	3t
 Flamengo de Sucre	3tĀ
 Flamengo Esporte Clube	3bt
-Flamengo Esporte Clube de Arcoverde	3bt
-Flamengo Futebol Clube	3bt
+Flamengo Esporte Clube de Arcoverde	3btǂ
+Flamengo Futebol Clube	3btǃ
 Flamenne	3r
 Flames United SC	3t
 Flame Towers	2ABT
@@ -142,8 +142,8 @@ Flat Holm|Ynys Echni	2i
 Flatholmen	3i
 Flatiron Mountain|Flatiron	3m
 Flatiron	3m
-Flatirons	3m
 Colorado Rush SC|Flatirons FC|Flatirons	3t
+Flatirons	3m
 Flatirons Community Church|Flatirons Community	3g
 Flat Jason	3i
 Flatlands	3cnƇ
@@ -196,8 +196,8 @@ Flaz	3r
 FL-boat	3N
 Fléac	3ceĮ
 Fleccia-Chianavasso	3ceł
-Praia das Flechas|Flechas	3p
 Ilha das Flechas|Flechas	3I
+Praia das Flechas|Flechas	3p
 Flèche	3Nr
 Praia das Flecheiras|Flecheiras	3p
 Flechtingen	3ceĤ
@@ -248,10 +248,10 @@ Flekkerøy	3i
 Flekkerøy Church|Flekkerøy	3g
 Flémalle-Haute	3ce
 Flemhuder See	3L
+USS Fleming|Fleming	3N
 Mount Fleming|Fleming	3m
 Fleming Island|Fleming	3cinƇ
 Fleming River|Fleming	3r
-USS Fleming|Fleming	3N
 The Fleming Collection	3Bu
 Fleming College	3U
 Fleming Key	3i
@@ -269,7 +269,7 @@ Flemmingsberg church|Flemmingsberg	3g
 Flemsøya	3i
 Flen	3ceŶ
 Flensburg	3ce
-Flensburg 08	3Ot
+Flensburg 08	3Otǀ
 Flensburg-Engelsby transmitter	3BT
 Flensburger Schifffahrtsmuseum	3Bu
 Flensburger Stadion	3E
@@ -279,7 +279,7 @@ Flensjøen	3L
 Fleringe Church|Fleringe	3Bg
 Flero	3ceł
 Fléron	3ceď
-FC Flers|Flers	3Ot
+FC Flers|Flers	3Otǀ
 Flers	3ceĮ
 Flers-en-Escrebieux	3ceĮ
 Flesberg stave church|Flesberg stave	2Bg
@@ -308,8 +308,8 @@ Fleurance	3ceĮ
 Fleurbaix	3ceĮ
 Fleur de Lis	3N
 HMS Fleur de Lys|Fleur de Lys	3N
-Fleuret	3N
 French destroyer Fleuret|Fleuret	3N
+Fleuret	3N
 Fleurey-sur-Ouche	3ceĮ
 Fleurie	3ceĮ
 Fleurier	3ceĚ
@@ -319,8 +319,8 @@ Fleurines	3ceĮ
 Fleurus Island|Fleurus	3i
 Fleurus	3Nce
 Fleury	3ceĮ
+Football Club Fleury 91|FC Fleury 91|Fleury 91	3Otǀ
 FC Fleury 91|Fleury 91	3t
-Football Club Fleury 91|FC Fleury 91|Fleury 91	3Ot
 Fleury-la-Vallée	3ceĮ
 Fleury-les-Aubrais	3ceĮ
 Fleury-Mérogis	3ceĮ
@@ -332,7 +332,7 @@ Fleves	3i
 Fléville-devant-Nancy	3ceĮ
 Lake Flevo|Flevo	3L
 MV Flevoborg|Flevoborg	3N
-Flevo Boys Emmeloord|Flevo Boys	3Ot
+Flevo Boys Emmeloord|Flevo Boys	3Otǁ
 Flevopoula	3i
 Ilha Flexal|Flexal	3I
 Flexbury	3ceİ
@@ -363,8 +363,8 @@ Flims	3ceĚ
 Flimserstein	3m
 Flimspitz	3m
 Flimwell	3ceİ
-Flinders River|Flinders	2r
 Universidade Flinders|Flinders University|Flinders	2U
+Flinders River|Flinders	2r
 Flinders Peak|Flinders	3m
 HMAS Flinders|Flinders	3N
 Flinders Chase National Park|Flinders Chase	2BP
@@ -376,12 +376,12 @@ Flines-lez-Raches	3ceĮ
 Flin Flon	3cnĖ
 Flinsch Peak|Flinsch	3m
 Flins-sur-Seine	3ceĮ
+USS Flint|Flint	3N
 Ilha Flint|Flint Island|Flint	2i
+Mount Flint|Flint	3m
+Rio Flint|Flint River|Flint	3r
 Flint River|Flint	2r
 Castelo de Flint|Flint Castle|Flint	3Bk
-Rio Flint|Flint River|Flint	3r
-USS Flint|Flint	3N
-Mount Flint|Flint	3m
 Flint	3eİƇ
 Flintbek	3ceĤ
 Flint City	3cnƇƐ
@@ -492,10 +492,10 @@ Flor de Luto	3m
 Ilha Flor de Maio|Flor de Maio	3I
 Flor de Patria Futbol club	3Ā
 Ilha Flor do Ouro|Flor do Ouro	3I
-Flore	3BNceuİ
 French frigate Flore|Flore	3N
-Floréal	3N
+Flore	3BNceuİ
 French frigate Floréal|Floréal	3N
+Floréal	3N
 Flore-Alpe botanical garden	3Bu
 Ilha de Floreana|Floreana Island|Floreana	2imv
 Lake Floreasca|Floreasca	3L
@@ -505,11 +505,11 @@ Floreffe	3ceď
 Rio Florei|Florei River|Florei	3r
 Universidade de Florença|University of Florence|Florença	2U
 Santa Maria del Fiore|Florence Cathedral|Florence	1Bu
+USS Florence|Florence	3N
+Mount Florence|Florence	3m
 Florence Falls|Florence	3BC
 Florence Island|Florence	3i
 Florence Peak|Florence	3m
-Mount Florence|Florence	3m
-USS Florence|Florence	3N
 Florence	1NnƇƔƥƨƮƲƶ
 HMCS Florence|Florence	3N
 Florence Arthaud municipal nautical stadium|Florence Arthaud municipal nautical	3L
@@ -545,12 +545,12 @@ Florentine tower of Buire	3BT
 Florentino Ameghino	3csĉ
 Ponte Florentino Avidos|Florentino Avidos Bridge|Florentino Avidos	3Bo
 Florenville	3ceď
-Flores|Flores Island	1cĸŨ
 Ilha das Flores|Flores Island|Flores	2Ii
+Ilha Flores|Flores	3I
+Flores|Flores Island	1cĸŨ
 Isla de Flores|Flores	3i
 Rio das Flores|Das Flores River|Flores|Das Flores	3R
 Flores University|Flores	3U
-Ilha Flores|Flores	3I
 Flores Costa Cuca	3cĶ
 Flores da Cunha	3c
 Flores da Cunha Futebol Clube	3bt
@@ -558,6 +558,7 @@ Flores de Ávila	3ceī
 Flores Harbour Island|Flores Harbour	3i
 Parque Nacional da Floresta de Gir|Gir National Park|Floresta de Gir	1BP
 Parque Nacional Floresta do Dia|Day Forest National Park|Floresta do Dia|Day Forest	2BP
+Floresta Esporte Clube	3ǂ
 Floresta Futebol Clube	3bt
 Universidade Florestal de Nanquim|Nanjing Forestry University|Florestal de Nanquim|Nanjing Forestry	3U
 Universidade Florestal do Nordeste|Northeast Forestry University|Florestal do Nordeste|Northeast Forestry	3U
@@ -570,7 +571,7 @@ Florestópolis	3c
 Floresville	3cnƇƲ
 Florette	3N
 Floretuten	3m
-Florgrade FC|Florgrade	3Ot
+Florgrade FC|Florgrade	3Otǁ
 Florham Park	3cnƇƨ
 Florián	3csğ
 Floriana F.C.|Floriana	2O
@@ -581,8 +582,8 @@ Florianópolis Museum|Florianópolis	3u
 Rio Floriano|Floriano River	3R
 Florianturm	3BT
 Florica	3ceŰ
-Universidade da Flórida|University of Florida|Flórida	1U
 USS Florida|Florida	2N
+Universidade da Flórida|University of Florida|Flórida	1U
 Florida Agricultural Museum|Florida Agricultural	3u
 Florida Air Museum|Florida Air	3Bu
 Florida A&M University|Florida A&M	2U
@@ -668,8 +669,8 @@ Flottbek	3r
 Flottbron i Gagnefs kyrkby	3o
 Flottisten	3u
 Flottsundsbron	3o
-Flounder Island|Flounder	3i
 USS Flounder|Flounder	3N
+Flounder Island|Flounder	3i
 Flounders' Folly	3T
 Flour Bridge|Flour	3Bo
 Flourens	3ceĮ
@@ -732,12 +733,12 @@ Flume Gorge	3BC
 Flumendosa	2r
 Flumeri	3ceł
 Fluminata	3ceł
-Fluminense Football Club|Fluminense F.C.|Fluminense	1bt
-Fluminense Atlético Clube	3bt
-Fluminense de Feira Futebol Clube	2bt
-Fluminense Esporte Clube	3bt
+Fluminense Football Club|Fluminense F.C.|Fluminense	1btǃ
+Fluminense Atlético Clube	3btǃ
+Fluminense de Feira Futebol Clube	2btǂ
+Fluminense Esporte Clube	3btǂ
 Universidade Federal Fluminense|Fluminense Federal University|Federal Fluminense|Fluminense Federal	3U
-Fluminense Futebol Clube	3bt
+Fluminense Futebol Clube	3btǃ
 Fluminimaggiore	3ceł
 Flumini Mannu	3r
 Flumm	3r
