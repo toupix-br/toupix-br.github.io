@@ -480,7 +480,7 @@
 <script src="js/naja-estilos.js"></script>   <!-- 18/12: estampas e chapéus novos da naja -->
 <script src="vel-cena.js"></script>   <!-- 30/11b: a cena própria do modo Velocidade (pista de corrida) -->
 <script src="animacoes.js?v=3"></script>   <!-- 30/11b: animações das abas e dos painéis -->
-<script src="masmorra-poker.js?v=10"></script>   <!-- 24/12: Masmorra só de chefões — a regra; vem antes do modos-mais.js, que lê MASM_VERSAO (mão de pôquer pela raridade) -->
+<script src="masmorra-poker.js?v=11"></script>   <!-- 24/12: Masmorra só de chefões — a regra; vem antes do modos-mais.js, que lê MASM_VERSAO (mão de pôquer pela raridade) -->
 <script src="modos-mais.js?v=4"></script>   <!-- 30/11b: Masmorra e Naja mais claras (placas das portas, como funciona, avisos, bicho de cada jogador) -->
 <script src="masmorra-arte.js?v=2"></script>   <!-- 07/12: Masmorra 2 — arte das salas em camadas -->
 <script src="masmorra-capricho.js"></script>   <!-- 20/12: Masmorra — mais detalhe no chão de cada sala (poças, tapete, velas, moedas...) -->
@@ -491,14 +491,15 @@
 <script src="masmorra-golpes.js?v=6"></script>   <!-- 24/12: o ataque próprio de cada chefão -->
 <script src="masmorra-atos.js?v=3"></script>   <!-- 24/12: a entrada e a derrota de cada chefão (usa as peças do masmorra-golpes.js) -->
 <script src="masmorra-corpo.js?v=2"></script>   <!-- 28/12: o corpo dos deuses: o passeio na luta, o bote do ataque e a câmera (vem antes do divino) -->
-<script src="masmorra-divino.js?v=3"></script>   <!-- 28/12: a presença dos deuses: auréola, luz, tempestade, chegada, ataque e despedida de tela cheia -->
+<script src="masmorra-divino.js?v=4"></script>   <!-- 28/12: a presença dos deuses: auréola, luz, tempestade, chegada, ataque e despedida de tela cheia -->
 <script src="masmorra-deuses.js?v=4"></script>   <!-- 28/12: a marca de cada deus (onda gigante, muralha de fogo, coruja de luz, furacão...) -->
 <script src="masmorra-deuses-gregos.js?v=4"></script>   <!-- 28/12: a marca de Hermes, Apolo, Ares, Gaia, Cronos, Atlas e Tifão (usa as peças do masmorra-deuses.js) -->
-<script src="masmorra-deuses-nordicos.js?v=2"></script>   <!-- 28/12: a marca de Odin, Hela, Tyr com o Fenrir e Jormungandr (usa as peças dos gregos) -->
+<script src="masmorra-deuses-nordicos.js?v=3"></script>   <!-- 28/12: a marca de Odin, Hela, Tyr com o Fenrir e Jormungandr (usa as peças dos gregos) -->
 <script src="masmorra-deuses-egito.js?v=2"></script>   <!-- 28/12: a marca de Rá, Osíris, Seth e Thoth (usa as peças dos nórdicos) -->
 <script src="masmorra-deuses-japao.js?v=2"></script>   <!-- 28/12: Amaterasu, Susanoo, Tsukuyomi, Raijin, Fujin, Izanagi e Izanami -->
 <script src="masmorra-deuses-india.js"></script>   <!-- 28/12: Brahma, Shiva e Ganesha (usa as peças do Japão) -->
-<script src="masmorra-cena.js?v=8"></script>   <!-- 30/11: a cena própria da Masmorra (castelo, salas, portas, animações) -->   <!-- 30/11: perguntas SÓ da Masmorra (BANCO_MASMORRA), não entram no sorteio dos outros modos -->   <!-- 29/11: correções nas perguntas (revisão + wikidata), por cima dos dois de cima -->
+<script src="masmorra-ira.js"></script>   <!-- 28/12: a segunda fase dos deuses: o corpo furioso, a sala em outra cor e a cena da virada (vem depois de todos os deuses) -->
+<script src="masmorra-cena.js?v=9"></script>   <!-- 30/11: a cena própria da Masmorra (castelo, salas, portas, animações) -->   <!-- 30/11: perguntas SÓ da Masmorra (BANCO_MASMORRA), não entram no sorteio dos outros modos -->   <!-- 29/11: correções nas perguntas (revisão + wikidata), por cima dos dois de cima -->
 <!-- 14/12: o código do jogo, que ficava todo aqui dentro, foi separado em arquivos na pasta js/ (mesma ordem de antes). Veja ORGANIZACAO.md. -->
 <script src="js/natal-datas.js"></script>   <!-- 23/12: evento de Natal: datas de início e fim (a tela inicial precisa saber antes das perguntas) -->
 <script src="js/ano-novo-datas.js"></script>   <!-- 26/12: evento de Ano Novo: datas (vem depois das do Natal: decide qual dos dois fica na tela inicial) -->
@@ -513,12 +514,12 @@
 <script src="js/menu.js"></script>
 <script src="js/vel-celular.js"></script>   <!-- 22/12: Velocidade no celular (teclado de números do jogo e desconto no tempo) -->
 <script src="js/online-modos.js?v=8"></script>
-<script src="js/masmorra-sons.js?v=6"></script>   <!-- 24/12: o grito, o ataque e a queda de cada chefão -->
-<script src="js/masmorra-mesa.js?v=11"></script>   <!-- 24/12: Masmorra só de chefões, com mão de pôquer -->
+<script src="js/masmorra-sons.js?v=7"></script>   <!-- 24/12: o grito, o ataque e a queda de cada chefão -->
+<script src="js/masmorra-mesa.js?v=12"></script>   <!-- 24/12: Masmorra só de chefões, com mão de pôquer -->
 <script src="js/masmorra-roleta.js?v=4"></script>   <!-- 24/12: o caça-níqueis da Masmorra: a máquina e os ícones dos itens -->
 <script src="js/masmorra-salas.js?v=2"></script>   <!-- 24/12: as salas surpresa entre os chefões: baú, loja, fonte e altar -->
 <script src="js/masmorra-premio.js?v=2"></script>   <!-- 24/12: o item raro que cada chefão pode soltar (o desenho: masmorra-itens.js) -->
-<script src="js/masmorra-album.js?v=5"></script>   <!-- 24/12: o álbum dos chefões (quem você já venceu e os itens que faltam) -->
+<script src="js/masmorra-album.js?v=6"></script>   <!-- 24/12: o álbum dos chefões (quem você já venceu e os itens que faltam) -->
 <script src="js/botoes-e-paineis.js?v=2"></script>
 <script src="js/laco.js?v=3"></script>
 <script src="js/config.js?v=2"></script>
