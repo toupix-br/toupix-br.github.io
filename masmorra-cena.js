@@ -888,12 +888,13 @@
       if (c.sinal && (c.sinal.k === "sol" || c.sinal.k === "lua") && !c.fim) { g.globalAlpha = .9 * vindo; poeAstro(g, c.sinal.k === "lua", bx + bw / 2, by + bh * .3, Math.round(bh * .2)); }
       if (vindo < 1) { g.globalAlpha = Math.min(1, t / 160); g.drawImage(b.sombra, bx, by, bw, bh); }
       const torce = gp && !reduz ? window.MASM_GOLPE.corpo(gp.id, gf) : 0; if (torce) { g.save(); g.translate(x, y); g.transform(1, 0, torce, 1, 0, 0); g.translate(-x, -y); }
-      const vira = !c.fim && b.tras ? (reduz || !c.virou ? 1 : Math.min(1, (agora - c.virou) / 460)) : 1, atras = !c.fim && b.tras && ((c.sinal && (c.sinal.k === "costas" || c.sinal.k === "sono")) || (c.virou && vira < .5)), fino = vira < 1 ? Math.max(.04, Math.abs(Math.cos(vira * Math.PI))) : 1; if (fino < 1) { g.save(); g.translate(x, 0); g.scale(fino, 1); g.translate(-x, 0); }   // a casa da Baba Yaga virando de frente (e o Cérbero dormindo)
+      const fechou = c.sinal && c.sinal.k === "olho" && !c.fim && !window.MASM_POKER.olhoAberto((agora - c.sinal.t0) / 1000);   // o Basilisco de olho fechado
+      const vira = !c.fim && b.tras ? (reduz || !c.virou ? 1 : Math.min(1, (agora - c.virou) / 460)) : 1, atras = !c.fim && b.tras && (fechou || (c.sinal && (c.sinal.k === "costas" || c.sinal.k === "sono")) || (c.virou && vira < .5)), fino = vira < 1 ? Math.max(.04, Math.abs(Math.cos(vira * Math.PI))) : 1; if (fino < 1) { g.save(); g.translate(x, 0); g.scale(fino, 1); g.translate(-x, 0); }   // a casa da Baba Yaga virando de frente (e o Cérbero dormindo)
       g.globalAlpha = some * vindo; g.drawImage(atras ? (Math.floor(agora / 520) % 2 && !reduz ? b.tras2 : b.tras) : (dor && gol < 0.5) || (c.win && c.fim && Math.floor(sai * 12) % 2) ? b.branco : (gp && !reduz && b[window.MASM_GOLPE.braco(gp.id, gf)]) || (urra || bote || dor || (c.win && c.fim) ? b.aberta : !reduz && !preso && Math.floor(agora / 520) % 2 ? b.img2 : b.img), bx, by, bw, bh); if (fino < 1) g.restore(); if (torce) g.restore();
       if (c.gelo) { desenhaGelo(g, c, B.x, y, w, agora); g.globalAlpha = 1; }
       // o brilho dos olhos: pulsa, e no começo é a única luz da sala
       g.globalCompositeOperation = "lighter"; const pulsa = (0.75 + 0.25 * Math.sin(agora / 240)) * some * Math.min(1, t / 300);
-      if (!(c.sinal && (c.sinal.k === "sono" || c.sinal.k === "costas") && !c.fim)) b.olhos.forEach(([ox, oy, r]) => { const ex = bx + (ox + 1) * kk, ey = by + (oy + 1) * kk, rr = r * kk * (vindo < 1 ? 1.5 : 1.15), h = g.createRadialGradient(ex, ey, 0, ex, ey, rr); h.addColorStop(0, `rgba(${b.luz},${0.32 * pulsa})`); h.addColorStop(0.35, `rgba(${b.luz},${0.12 * pulsa})`); h.addColorStop(1, `rgba(${b.luz},0)`);
+      if (!fechou && !(c.sinal && (c.sinal.k === "sono" || c.sinal.k === "costas") && !c.fim)) b.olhos.forEach(([ox, oy, r]) => { const ex = bx + (ox + 1) * kk, ey = by + (oy + 1) * kk, rr = r * kk * (vindo < 1 ? 1.5 : 1.15), h = g.createRadialGradient(ex, ey, 0, ex, ey, rr); h.addColorStop(0, `rgba(${b.luz},${0.32 * pulsa})`); h.addColorStop(0.35, `rgba(${b.luz},${0.12 * pulsa})`); h.addColorStop(1, `rgba(${b.luz},0)`);
         g.globalAlpha = 1; g.fillStyle = h; g.fillRect(ex - rr, ey - rr, 2 * rr, 2 * rr); });
       g.globalCompositeOperation = "source-over"; if (c.sinal && !c.fim) desenhaSinal(g, c.sinal, bx, by, bw, bh, kk, agora);
       g.restore();
@@ -911,7 +912,7 @@
     c.visto += (c.hp - c.visto) * 0.15; const b = B.barra, f = Math.max(0, c.hp / c.max), fv = Math.max(f, c.visto / c.max);
     texto(g, `${String(OP.tr("mChefe_" + window.MASM_CHEFE.doAndar(J.andar, c.tipo).id))} · ${Math.round(c.hp)}/${c.max}`, W / 2, B.topo + B.fs / 2 + 2, B.fs, "#ffd257", true);
     g.fillStyle = "#121014"; g.fillRect(b.x - 2, b.y - 2, b.w + 4, b.h + 4); g.fillStyle = "#3a1a1c"; g.fillRect(b.x, b.y, b.w, b.h); g.fillStyle = "#fff0b0"; g.fillRect(b.x, b.y, Math.round(b.w * fv), b.h);
-    g.fillStyle = "#ff3b3b"; g.fillRect(b.x, b.y, Math.round(b.w * f), b.h); g.fillStyle = "rgba(255,255,255,.28)"; g.fillRect(b.x, b.y, Math.round(b.w * f), Math.max(2, b.h >> 2));
+    g.fillStyle = c.deus ? "#f2a01e" : "#ff3b3b"; g.fillRect(b.x, b.y, Math.round(b.w * f), b.h); g.fillStyle = "rgba(255,255,255,.28)"; g.fillRect(b.x, b.y, Math.round(b.w * f), Math.max(2, b.h >> 2));
     if (c.sinal && c.sinal.k === "tercos") { g.fillStyle = "#121014"; [1, 2].forEach(i => g.fillRect(Math.round(b.x + b.w * i / 3) - 1, b.y, 3, b.h)); }
   }
 
