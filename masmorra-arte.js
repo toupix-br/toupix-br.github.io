@@ -338,7 +338,7 @@
     return { x: x0 - 2 * P, y: y - 2 * P, w: larg + 4 * P, h: d + 4 * P };
   }
   function bandeira(g, G, andar, tr) {
-    const t = tr ? String(tr("mAndar", { n: andar })) : "ANDAR " + andar, B = G.bandeira;
+    const t = tr ? String(tr("mAndar", { n: andar })) : "ANDAR " + andar, B = G.bandeira; if (!B.h) return;
     g.font = FONTE(B.fs, true); const bw = q(g.measureText(t).width + 8 * P), bx = q(W / 2 - bw / 2), by = B.y, bh = B.h;
     R(g, bx - P, by - P, bw + 2 * P, P, "#5a3a20");
     R(g, bx, by, bw, bh, "#7a1f24"); R(g, bx, by, bw, P, "#d9a441"); R(g, bx, by + bh - P, bw, P, "#d9a441");
