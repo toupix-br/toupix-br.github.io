@@ -49,6 +49,12 @@ window.TOUPIX_TROFEUS = function (K) {
   function colaMascote(s, a, it) { const t = fNovo(), mexe = a.pose === "dig" || a.passo % 2 ? 1 : 0, dx = a.nuca ? 17 : 0, dy = a.nuca ? -5 : a.pose === "dig" ? -2 : 0;
     it.mini(t, { fecha: a.pose === "blink", mexe }); for (let y = 0; y < t.h; y++) for (let x = 0; x < t.w; x++) { const c = sGet(t, x, y); if (c) sSet(s, x + dx, y + dy, c); } }
 
+  // asas de pena colorida do Quetzalcóatl; costas = 1 quando ele está cavando
+  const PLUMAS = [tom("#1f8a4c", "#5cd07a", "#0f5230"), tom("#c8303a", "#ff7a6a", "#7a1626"), tom("#2470c4", "#7cc4ff", "#143f86"), tom("#f0b02a", "#ffe58a", "#a86c12")];
+  function asasPluma(s, costas) { LADOS.forEach(l => { const X = x => 25.5 + l * x, x0 = costas ? 4 : 8, y = costas ? 33 : 34;
+    [[2.35, 11], [1.98, 14], [1.6, 17], [1.22, 19], [.84, 19], [.5, 17]].forEach(([g, h]) => peca(s, t => folha(t, X(x0), y, l * g, h, 3.1, PLUMAS[0], [PLUMAS[1], .72], l * -.12), "#0a1c18"));
+    [[2.2, 8], [1.75, 10.4], [1.3, 12], [.86, 12]].forEach(([g, h]) => peca(s, t => folha(t, X(x0), y, l * g, h, 2.6, PLUMAS[2], [PLUMAS[3], .66], l * -.12), "#0a1428")); }); }
+
   const ITENS = [
     { id: "chMedusa", de: "medusa", g: "chapeu", pt: "Cabeça da Medusa", en: "Medusa's head", luz: [14.5, 8], frente(s, a) {
       LADOS.forEach(l => { const X = x => l < 0 ? x : 51 - x;
@@ -126,6 +132,21 @@ window.TOUPIX_TROFEUS = function (K) {
       peca(s, t => { capuz(t, a, PELO, 14.8, 12.6, 18.4); for (let y = 8; y < 32; y += 2) for (let x = 11 + y % 3; x < 41; x += 3) dentro(t, [[x, y], [x, y + 1]], PELO[2]); });
       peca(s, t => { fE(t, 25.5, 9, 9.4, 6, OSSO); fR(t, 20, 10, 31, 17, 2, OSSO); if (a.nuca) return; fE(t, 20.8, 9.6, 2.7, 2.4, PRETO); fE(t, 30.2, 9.6, 2.7, 2.4, PRETO); fP(t, [[21, 10], [30, 10]], "#7fe8ff"); fP(t, [[20, 9], [31, 9]], "#c8f8ff"); fP(t, [[24, 13], [24, 14], [27, 13], [27, 14]], "#4a3a26"); fP(t, [[25, 5], [26, 6], [25, 7]], OSSO[2]); for (let x = 21; x <= 30; x += 2) sSet(t, x, 17, OSSO[2]); }); } },
 
+    { id: "chAnubis", de: "anubis", g: "chapeu", pt: "Capuz de Anúbis", en: "Anubis' hood", luz: [14.5, 6], frente(s, a) { const CH = tom("#39405a", "#646e92", "#1c2136"); const lis = (t, f) => { for (let i = 0; i < t.p.length; i++) if (t.p[i]) { const x = i % 52, y = (i / 52) | 0, k = t.sh[i]; t.p[i] = (f(x, y) ? AZUL : OURO)[k] || OURO[0]; } };
+      if (!a.nuca) LADOS.forEach(l => peca(s, t => { fR(t, l < 0 ? 8 : 38, 22, l < 0 ? 13 : 43, 38, 2, OURO); lis(t, (x, y) => y % 4 < 2); }));
+      LADOS.forEach(l => { const X = x => 25.5 + l * x; peca(s, t => { fTri(t, [X(3.4), 13], [X(12.6), 14], [X(9.4), 1], CH); fTri(t, [X(5.4), 12], [X(10.6), 12.4], [X(9), 4.4], a.nuca ? CH : VERMN); if (!a.nuca) fTri(t, [X(6.6), 12], [X(9.6), 12], [X(8.7), 6.4], tom("#7a1626", "#8e2030", "#560c18")); fP(t, [[Math.round(X(9.4)), 2], [Math.round(X(9.2)), 3]], OURO[1]); }); });
+      peca(s, t => { capuz(t, a, CH, 14.4, 11.6, 18.4); for (let y = 11; y < 27; y += 3) LADOS.forEach(l => dentro(t, [[esp(l, 13), y]], CH[1])); });
+      if (a.nuca) return; peca(s, t => { for (let x = 13; x <= 38; x++) { const y = Math.round(13 + ((x - 25.5) / 12.5) ** 2 * 4); fP(t, [[x, y]], OURO[1]); fP(t, [[x, y + 1]], x % 4 < 2 ? AZUL[0] : OURO[0]); fP(t, [[x, y + 2]], OURO[2]); } });
+      peca(s, t => { fE(t, 25.5, 9.4, 4.6, 3.2, CH); fE(t, 25.5, 12, 3, 3.4, CH); fP(t, [[25, 14], [26, 14], [25, 15], [26, 15]], "#0e1018"); fP(t, [[24, 9], [25, 8], [26, 8]], CH[1]); LADOS.forEach(l => { const x = l < 0 ? 22 : 28; fP(t, [[x, 9], [x + 1, 9]], "#ffd84a"); fP(t, [[l < 0 ? 21 : 30, 10], [l < 0 ? 23 : 28, 10]], OURO[0]); }); }); } },
+
+    { id: "chIara", de: "iara", g: "chapeu", pt: "Cocar da Iara", en: "Iara's crown", luz: [14.5, 9], frente(s, a) { const AZP = tom("#2f74d8", "#8ac4ff", "#1a448f"), VEP = tom("#349248", "#8ce070", "#1d6230"), RO = tom("#e060b0", "#ffb8e0", "#96306e"), FOL = tom("#4aa050", "#8cd860", "#24602c");
+      LADOS.forEach(l => { const X = x => 25.5 + l * x; peca(s, t => { fCurva(t, [[X(12), 17], [X(16.4), 24], [X(13.6), 31], [X(16.6), 38]], 2.4, 1, MAR); dentro(t, [[Math.round(X(14)), 22], [Math.round(X(15)), 27], [Math.round(X(14)), 32], [Math.round(X(15)), 36]], MAR[1]); }, "#123654"); });
+      [[-1.12, 9, VEP], [1.12, 9, VEP], [-.8, 11, AZP], [.8, 11, AZP], [-.48, 11, VEP], [.48, 11, VEP], [-.2, 11.4, AZP], [.2, 11.4, AZP], [0, 11.8, RO]].forEach(([g, h, P]) => peca(s, t => { folha(t, 25.5 + Math.sin(g) * 10, 15 - Math.cos(g) * 3, g, h, 2.5, P); }));
+      peca(s, t => { for (let x = 12; x <= 39; x++) { const y = Math.round((a.nuca ? 14 : 12.8) + ((x - 25.5) / 13) ** 2 * 4); fP(t, [[x, y]], x % 3 ? "#fff6dc" : GEMA[1]); fP(t, [[x, y + 1]], x % 3 ? OURO[0] : GEMA[0]); fP(t, [[x, y + 2]], OURO[2]); } });
+      const flor = (x, y, r) => { peca(s, t => { fE(t, x - r * 1.1, y + r * .7, r, r * .6, FOL); fE(t, x + r * 1.1, y + r * .7, r, r * .6, FOL); }, "#143818"); peca(s, t => { for (let k = 0; k < 8; k++) { const g = k / 8 * 6.283; fE(t, x + Math.sin(g) * r * .75, y - Math.cos(g) * r * .7, r * .55, r * .55, RO); } fE(t, x, y, r * .6, r * .6, RO); fE(t, x, y, r * .42, r * .42, AMAR); }, "#5c1644"); }; flor(14.6, 14.6, 4); flor(36.6, 14.8, 3.6); if (!a.nuca) peca(s, t => { fE(t, 25.5, 13.6, 2.2, 2.2, OURO); fE(t, 25.5, 13.6, 1.3, 1.3, GEMA); fP(t, [[25, 13]], "#ffffff"); }); } },
+
+    { id: "exQuetzal", de: "quetzal", g: "extra", pt: "Asas do Quetzalcóatl", en: "Quetzalcoatl's wings", tras(s, a) { if (!a.nuca) asasPluma(s, 0); }, frente(s, a) { if (a.nuca) asasPluma(s, 1); else peca(s, t => { for (let k = -5; k <= 5; k++) { const x = 25.5 + k * 1.9, y = 36.6 - Math.abs(k) ** 1.7 * .34; fE(t, x, y, 1.2, 1.4, k % 2 ? OURO : GEMA); } fE(t, 25.5, 39.4, 2.6, 2.6, OURO); fE(t, 25.5, 39.4, 1.5, 1.5, GEMA); fP(t, [[25, 38]], "#ffffff"); }); } },
+
     /* ---------- os mascotes: miniatura do próprio chefão, do lado esquerdo do bicho (meio em x = 9, pés em y = 47) ---------- */
     { id: "maLeviata", de: "ness", g: "mascote", pt: "Mini Leviatã", en: "Mini Leviathan", mini(s, p) { const AGUA = tom("#2f7fb0", "#7cc8e4", "#1b4d78"), d = p.mexe;
       peca(s, t => { fTri(t, [16, 41 - d], [12.6, 36 - d], [16.4, 38 - d], MAR2); fTri(t, [16, 41 - d], [19.4, 36 - d], [16, 38 - d], MAR2); fR(t, 15, 40 - d, 16, 45, 0, MAR); });
@@ -192,7 +213,30 @@ window.TOUPIX_TROFEUS = function (K) {
       [[14, 46], [17, 45], [18.6, 42], [18.6, 38.6], [17.6, 35.4]].forEach(([x, y]) => peca(s, t => { fE(t, x, y, 1.8, 1.7, tom("#e08a3a", "#ffc070", "#9c4e1c")); }, "#3a160a")); peca(s, t => { fE(t, 16, 32.6, 1.8, 1.7, VERMN); sSet(t, 15, 32, "#ffb098"); reta(t, [14.4, 31], [12.6, 30.4], .8, .5, OSSO); }, "#3a0a0c");
       peca(s, t => { fE(t, 8.5, 44, 4.2, 3.4, Q); LADOS.forEach(l => fR(t, Math.round(8.5 + l * 3 - 1.5), 45, Math.round(8.5 + l * 3 + .5), 47, 1, Q)); });
       juba(s, 8.5, 37.6, 3.6, JUBA2, "#260e04", 2.8);
-      peca(s, t => { fE(t, 8.5, 37.4, 4, 3.4, CARNE); fR(t, 6, 40, 11, 41, 1, JUBA2); fP(t, [[8, 42], [9, 42], [8, 43]], JUBA2[0]); fP(t, [[7, 40], [10, 40]], "#ffffff"); fP(t, [[8, 38], [9, 38]], CARNE[2]); olhinhos(t, p, 36, [5, 11]); fR(t, 5, 34, 12, 34, 0, OURO); fP(t, [[8, 33], [9, 33], [8, 34], [9, 34]], GEMA[1]); }, "#260e04"); } }
+      peca(s, t => { fE(t, 8.5, 37.4, 4, 3.4, CARNE); fR(t, 6, 40, 11, 41, 1, JUBA2); fP(t, [[8, 42], [9, 42], [8, 43]], JUBA2[0]); fP(t, [[7, 40], [10, 40]], "#ffffff"); fP(t, [[8, 38], [9, 38]], CARNE[2]); olhinhos(t, p, 36, [5, 11]); fR(t, 5, 34, 12, 34, 0, OURO); fP(t, [[8, 33], [9, 33], [8, 34], [9, 34]], GEMA[1]); }, "#260e04"); } },
+
+    { id: "maFafnir", de: "fafnir", g: "mascote", pt: "Mini Fafnir", en: "Mini Fafnir", mini(s, p) { const Q = tom("#35985a", "#7fd884", "#1b5c3c"), BA = tom("#f0cc78", "#fff0b4", "#b48a3a"), AS = tom("#d8562a", "#ff9a4a", "#8e2a16"), d = p.mexe, B = "#0e2a1c";
+      LADOS.forEach(l => { const X = x => 8.5 + l * x; peca(s, t => { fTri(t, [X(1), 38], [X(8), 27 - d], [X(8.4), 36 - d], AS); fTri(t, [X(1), 38], [X(3), 30 - d], [X(8), 27 - d], AS); reta(t, [X(1.4), 38], [X(8), 27 - d], .9, .5, Q); reta(t, [X(2), 38], [X(8), 32 - d], .5, .4, Q); }, "#3a0f08"); });
+      peca(s, t => { fCurva(t, [[11, 45], [18, 47], [19, 42], [16.6, 40 - d]], 1.8, .8, Q); fTri(t, [15, 41 - d], [18.4, 41 - d], [16.6, 37 - d], AS); }, B);
+      peca(s, t => { fE(t, 8.5, 42.6, 4.8, 4.4, Q); for (let y = 39; y < 46; y++) for (let x = 6; x < 11; x++) dentro(t, [[x, y]], y % 2 ? BA[0] : BA[1]); LADOS.forEach(l => fR(t, Math.round(8.5 + l * 4 - 1.5), 45, Math.round(8.5 + l * 4 + .5), 47, 1, Q)); }, B);
+      peca(s, t => { LADOS.forEach(l => { const X = x => 8.5 + l * x; fCurva(t, [[X(2.6), 31], [X(3.6), 28], [X(5.4), 27], [X(6.6), 25]], 1.2, .6, OSSO); fTri(t, [X(4), 34], [X(8), 32.4], [X(4.4), 36.6], AS); }); }, B);
+      peca(s, t => { fE(t, 8.5, 34, 5, 4, Q); fE(t, 8.5, 36.6, 3.8, 2.4, Q); fP(t, [[8, 30], [9, 30], [8, 31], [9, 31]], AS[1]); fP(t, [[7, 36], [10, 36]], Q[2]); fP(t, [[6, 38], [11, 38]], "#ffffff"); olhinhos(t, p, 33, [4, 10], "#ffc23a", 3); }, B);
+      peca(s, t => { fE(t, 8.5, 46.6, 7.6, 1.4, OURO); fP(t, [[3, 46], [6, 46], [9, 46], [12, 46], [15, 46]], "#fff6b8"); fP(t, [[5, 47], [11, 47]], VERMN[1]); fP(t, [[14, 47]], GEMA[1]); }, "#5a3608"); } },
+
+    { id: "maCaititu", de: "curupira", g: "mascote", pt: "Caititu do Curupira", en: "Curupira's boar", mini(s, p) { const Q = tom("#7a5440", "#aa8064", "#4a2e22"), FO = tom("#e0a094", "#ffd0c4", "#a0605a"), d = p.mexe, B = "#1e100a";
+      peca(s, t => { [[-.5, 5], [-.2, 6.4], [.1, 6.8], [.4, 6]].forEach(([g, h]) => folha(t, 8.5, 32, g, h + d, 1.4, tom("#4a2e22", "#5e3c2c", "#2c1a12"))); }, B);
+      peca(s, t => { fE(t, 8.5, 41, 6.8, 5.2, Q); LADOS.forEach(l => { fR(t, Math.round(8.5 + l * 4.4 - 1.5), 43, Math.round(8.5 + l * 4.4 + .5), 47, 0, Q); fP(t, [[Math.round(8.5 + l * 4.4 - 1.5), 47], [Math.round(8.5 + l * 4.4 - .5), 47], [Math.round(8.5 + l * 4.4 + .5), 47]], "#2a1812"); }); for (let x = 2; x < 16; x++) dentro(t, [[x, 42 + ((x - 8) ** 2 > 20 ? -1 : 0)]], "#efe2c8"); }, B);
+      LADOS.forEach(l => { const X = x => 8.5 + l * x; peca(s, t => { fTri(t, [X(2.4), 33], [X(6.4), 34.6], [X(6.6), 29 - d], Q); fTri(t, [X(3.6), 33], [X(5.8), 34], [X(6), 30.6 - d], FO); }, B); });
+      peca(s, t => { fE(t, 8.5, 37, 5.4, 4.6, Q); fP(t, [[8, 33], [9, 33], [7, 34], [10, 34]], Q[2]); olhinhos(t, p, 35, [4, 11]); }, B);
+      peca(s, t => { fE(t, 8.5, 39.6, 3.2, 2.4, FO); fP(t, [[7, 39], [7, 40], [10, 39], [10, 40]], "#4a201c"); fP(t, [[8, 38], [9, 38]], FO[1]); }, B); LADOS.forEach(l => { const X = x => Math.round(8.5 + l * x - .1); fP(s, [[X(4), 41], [X(5), 40], [X(5), 39]], "#fff8e2"); fP(s, [[X(4), 42], [X(6), 40], [X(6), 39], [X(5), 38]], B); });
+      peca(s, t => { folha(t, 8.5, 33, -.9, 4.4, 1.3, COBRA); folha(t, 8.5, 33, .9, 4.4, 1.3, COBRA); fE(t, 8.5, 33, 1.3, 1.2, VERMN); }, "#123814"); } },
+
+    { id: "maCabana", de: "babayaga", g: "mascote", pt: "Cabaninha da Baba Yaga", en: "Baba Yaga's little hut", mini(s, p) { const PA = tom("#c89c42", "#f0d27c", "#8a6424"), PE = tom("#e09a28", "#ffce62", "#96600f"), d = p.mexe, B = "#1e100a", y0 = d ? -1 : 0;
+      LADOS.forEach(l => { const X = x => 8.5 + l * x, ad = l > 0 ? d : 0; peca(s, t => { reta(t, [X(3), 42 + y0], [X(4), 46 - ad], 1, .9, PE); reta(t, [X(4), 46 - ad], [X(6.4), 47 - ad], .8, .6, PE); reta(t, [X(4), 46 - ad], [X(2.4), 47 - ad], .8, .6, PE); }, "#4a2a06"); });
+      peca(s, t => { fR(t, 11, 24 + y0, 13, 31 + y0, 0, tom("#7c7f8e", "#a8abb8", "#50535f")); fP(t, [[11, 27 + y0], [13, 29 + y0]], "#50535f"); }, B); peca(s, t => { fE(t, 13 + d, 20 + y0, 1.8, 1.5, BRANCO); fE(t, 14.4 + d, 17 + y0, 1.2, 1, BRANCO); }, "#8c93a4");
+      peca(s, t => { fR(t, 3, 34 + y0, 14, 42 + y0, 0, PAU); for (let y = 36; y < 43; y += 3) for (let x = 3; x < 15; x++) dentro(t, [[x, y + y0]], PAU[2]); }, B);
+      peca(s, t => { fTri(t, [-.4, 36 + y0], [17.4, 36 + y0], [8.5, 22 + y0], PA); for (let y = 25; y < 36; y += 3) for (let x = y % 2; x < 18; x += 3) dentro(t, [[x, y + y0], [x, y + 1 + y0]], PA[2]); }, B); peca(s, t => { reta(t, [8, 24 + y0], [5.4, 21 + y0], .8, .6, PAU); reta(t, [9, 24 + y0], [11.6, 21 + y0], .8, .6, PAU); }, B);
+      peca(s, t => { fR(t, 7, 38 + y0, 10, 42 + y0, 1, tom("#5a3820", "#7a4e2e", "#3a2212")); sSet(t, 9, 40 + y0, OURO[1]); }, B); [3, 11].forEach(x => { peca(s, t => { fR(t, x, 36 + y0, x + 2, 39 + y0, 0, p.fecha ? PAU : AMAR); if (!p.fecha) fP(t, [[x + 1, 37 + y0], [x + 1, 38 + y0]], "#6a2c08"); }, B); }); peca(s, t => { fE(t, 3.4, 31 + y0, 1.8, 1.4, VERMN); fP(t, [[3, 30 + y0]], "#ffffff"); }, B); } }
   ];
 
   ITENS.forEach(it => { if (it.mini) it.frente = (s, a) => colaMascote(s, a, it); TROF[it.id] = it; const L = GRUPOS.find(g => g[0] === it.g)[1]; if (!L.some(x => x[0] === it.id)) L.push([it.id, 0, it.de]); STR.pt.v6Itens[it.id] = it.pt; STR.en.v6Itens[it.id] = it.en; });

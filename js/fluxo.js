@@ -63,6 +63,7 @@ function errou(txt){
   if (comp && vidas > 0) { vidas--; labelQ(); txt += " · −1 ❤"; vib([60, 40, 60]);   // 30/11: na Masmorra (race) errar não tira vida
     if (race) corridaPublica();
     if (vidas <= 0) { erroResp(txt); return comp ? compFim(tr("noLives")) : corridaSemVida(); } }
+  if (race && RACE && RACE.mesa) txt += mesaErrou();   // no Curupira, errar custa tempo
   erroResp(txt);
 }
 function compFim(motivo){
