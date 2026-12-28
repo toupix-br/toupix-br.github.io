@@ -83,41 +83,73 @@
      coro = resposta repetida por outra pessoa bate CORO vezes · astros = rodada ímpar (sol): o combo vale SOL vezes; rodada par (lua): as cartas de fora valem LUA vezes · vira = de costas o golpe cai pela metade; uma ÉPICA ou melhor faz ele virar (m.vi), e daí em diante bate mais
      marca = o que a resposta precisa ter pra ganhar a MARCA (o celular de quem jogou confere, bitsDe), e x = [quanto bate com a marca, quanto bate sem]. m.pi = a pista da rodada: a letra ou o tamanho, que o líder tira da lista da pergunta
        rapido = jogada nos primeiros RAPIDO segundos · longa = tem m.pi letras ou mais · inicial = começa com a letra m.pi · semletra = tem a letra m.pi · desce = mais fraca que a anterior da mesma pessoa · eco = começa com a mesma letra que a anterior da pessoa
-     tela = só muda o que se vê (some a raridade, a pergunta ou o que a pessoa digita; enigma = a pergunta chega em símbolos e vai se revelando; erro = cada resposta errada tira ASSOBIO segundos de quem errou) */
+     28/12, os deuses e mais 4 monstros (pedido do quito):
+     ordem = a carta que cai na mesa nessa posição é marcada pelo líder (bit 8). Com vale, ela bate essas vezes (Zeus: a 3ª); com gorro, todas as cartas de quem jogou ela batem isso (Saci: a 1ª)
+     mare = cada rodada tem esses segundos a menos que a anterior · alma = a melhor carta da rodada passada volta pra mesa (m.az, carta "ka") · volta = essa parte do golpe anterior (m.ud) bate de novo · engana = no meio da rodada a pergunta vira outra (m.q[1], cartas "q<posição>")
+     fecha = essa parte do golpe volta como vida, a não ser que alguém jogue ÉPICA ou melhor · aposta = a meta de dano da rodada, em parte da vida dele (m.mt): bateu, golpe em dobro; não bateu, metade
+       alterna = mesma raridade que a carta anterior da pessoa · encara = mandada com o olho dele aberto (olhoAberto)
+     28/12, os 6 gregos e o Tifão: corre + seg = a rodada começa com só seg segundos, e cada carta que cai na mesa dá corre segundos pra sala toda (quem soma no m.t é o líder) · profecia = a pergunta da rodada seguinte já aparece (m.q[1])
+     vinga = as cartas de quem ele acertou na rodada passada (m.vg) batem isso · arvore = uma carta a mais na mesa ("kg"), que sobe uma raridade a cada rodada · sg = a rodada dura um tempo sorteado entre os dois (m.sg), e ninguém vê o relógio
+     segura = o golpe da rodada ímpar fica guardado (m.gd) e cai junto com o da par, multiplicado por isso · imita = a cada rodada o m.po vira o de outro monstro da IMITA (m.im = 1: é o Tifão)
+     28/12, os 8 da 3ª leva (nórdicos e egípcios): menos = cada um joga essas cartas a menos, e forte = toda carta bate essas vezes (Odin) · impar = [quanto bate a carta que cai na mesa em posição ímpar, quanto bate a par] (Hela; o líder marca a ímpar com o bit 8)
+     mao = só o combo bate, e vezes isso; sem combo, só a carta mais forte (Tyr) · falta = cada ❤ que faltava pra pessoa quando a rodada começou (m.fa) deixa as cartas dela essa parte mais fortes (Osíris) · caos = toda carta sobe ou desce uma raridade (Seth; sai da resposta e da rodada, igual em todo celular)
+       cauda = começa com a última letra da resposta anterior da pessoa (Jormungandr) · zenite = jogada com o sol no alto, no meio da rodada (Rá) · nova = começa com uma letra que a pessoa ainda não usou nesta luta (Thoth)
+     28/12, os 9 da 4ª leva (japoneses e indianos): espelha = a carta mais forte ganha uma cópia na mesa ("ke", na cheia) (Amaterasu) · corta = cada combo corta uma cabeça da serpente, e TRINCA ou melhor corta duas (m.cb, até CABECAS); cada uma cortada deixa os golpes essa parte mais fortes (Susanoo)
+     fases = cada carta que cai na mesa bate essa parte mais que a anterior, até FASES passos; quem marca o lugar é o líder, na junta, do bit 16 pra cima (Tsukuyomi) · casal = rodada ímpar: 1 carta a mais pra cada um; rodada par: 1 a menos (Izanagi e Izanami)
+     duas = duas perguntas ao mesmo tempo, m.q[0] e m.q[1] (Brahma) · queima = COMUM não bate, mas cada uma na mesa deixa o golpe essa parte mais forte (Shiva)
+       batida = jogada até BATIDA segundos depois da última carta que caiu na mesa, de qualquer pessoa (Raijin; c.mesa = quando ela caiu)
+     28/12, os 4 monstros da 5ª leva: mergulha = TRINCA ou melhor faz ele mergulhar (m.mg), e na rodada seguinte COMUM e RARA batem só essa parte (monstro do lago Ness)
+     grita = nessa altura da rodada ele grita, e quem ainda não jogou carta entra na mira também (m.gt = já gritou; quem faz é o líder, GRITO_FOLGA ms depois, pra dar tempo de chegar a carta de quem jogou em cima da hora) (Banshee, em grupo)
+     28/12, o Fenrir sozinho: nos = a fita que prende ele tem 6 fios, um por raridade: cada raridade que cai na mesa pela 1ª vez na luta amarra um (m.no, um bit pra cada; o líder junta no fim da rodada), e cada fio amarrado deixa os golpes seguintes essa parte mais fortes
+     tela = só muda o que se vê (some a raridade, a pergunta ou o que a pessoa digita; enigma = a pergunta chega em símbolos e vai se revelando; erro = cada resposta errada tira ASSOBIO segundos de quem errou; hora = some o relógio; vento = quem para de digitar perde as letras; dica = cada resposta errada mostra uma letra de uma resposta boa; silencio = não se sabe em quem ele mirou; espelho = a pergunta ao contrário; grito = a pergunta com as letras embaralhadas, que vão voltando pro lugar) */
   const PODER = {
     medusa: { hp: 0.68, pedra: 1 }, minotauro: { hp: 1.1, duelo: 1 }, ness: { hp: 1.15, marca: "rapido", x: [2, 1] }, krampus: { hp: 1, carvao: 1 }, ciclope: { hp: 1.2, olho: 1 }, centimano: { hp: 1, poucas: 1 },
     kitsune: { hp: 1, tela: "raridade" }, kappa: { hp: 1.65, pede: 1 }, hidra: { hp: 0.65, teto: 1 / 3 }, cerbero: { hp: 1, ritmo: 1 }, tengu: { hp: 0.85, marca: "desce", x: [0, 1] }, mapinguari: { hp: 0.82, casca: 1 },
     pegrande: { hp: 1.3, marca: "longa", x: [2, 0.5] }, chupacabra: { hp: 0.93, bebe: 1 }, mula: { hp: 0.93, tela: "pergunta" }, boitata: { hp: 0.8, tela: "digita" }, cuca: { hp: 1.4, troca: 1 }, corposeco: { hp: 0.68, marca: "semletra", x: [0, 1] }, esfinge: { hp: 0.9, tela: "enigma" },
     quimera: { hp: 1.35, tres: 1 }, kraken: { hp: 0.92, agarra: 2 }, fenix: { hp: 0.75, renasce: 0.25 }, golem: { hp: 1.25, marca: "inicial", x: [3, 1] }, wendigo: { hp: 0.92, fome: 1 }, manticora: { hp: 0.98, gruda: 1 },
-    anubis: { hp: 1.1, par: 1 }, fafnir: { hp: 1, tesouro: 3 }, iara: { hp: 1.15, coro: 1 }, curupira: { hp: 0.85, tela: "erro" }, quetzal: { hp: 1.4, astros: 1 }, babayaga: { hp: 1.35, vira: 1 } };
-  // sozinho não tem com quem duelar nem cantar junto: estes três têm outro poder (m.so)
-  const PODER_SO = { minotauro: { hp: 0.95, solo: 0.5 }, manticora: { hp: 0.9, ferrao: 0.08 }, iara: { hp: 1, marca: "eco", x: [2, 1] } };
-  const RAPIDO = 8, CORO = 3, SOL = 1.5, LUA = 3, PAR = 1.5, VIRA = 1.5, ASSOBIO = 3, LONGA = 8;   // LONGA = quantas letras tem uma palavra comprida, pro item dicionário
+    anubis: { hp: 1.1, par: 1 }, fafnir: { hp: 1, tesouro: 3 }, iara: { hp: 1.15, coro: 1 }, curupira: { hp: 0.85, tela: "erro" }, quetzal: { hp: 1.4, astros: 1 }, babayaga: { hp: 1.35, vira: 1 },
+    zeus: { hp: 1.25, ordem: 3, vale: 3 }, poseidon: { hp: 0.9, mare: 2 }, hades: { hp: 1.3, alma: 1 }, atena: { hp: 0.85, marca: "alterna", x: [0, 1] }, thor: { hp: 1.2, volta: 0.3 }, loki: { hp: 0.95, engana: 1 },
+    saci: { hp: 1.2, ordem: 1, gorro: 1.5 }, lobisomem: { hp: 1, fecha: 0.4 }, basilisco: { hp: 0.85, marca: "encara", x: [0, 1] }, oni: { hp: 1.35, aposta: 0.2 },
+    hermes: { hp: 1, corre: 2, seg: 12 }, apolo: { hp: 1.1, profecia: 1 }, ares: { hp: 1.15, vinga: 2 }, gaia: { hp: 1.3, arvore: 1 }, cronos: { hp: 0.9, tela: "hora", sg: [11, 30] }, atlas: { hp: 0.85, segura: 1.3 }, tifao: { hp: 1, imita: 1 },
+    odin: { hp: 0.95, menos: 1, forte: 2 }, hela: { hp: 1, impar: [2, 0.5] }, tyr: { hp: 0.82, mao: 1.5 }, jorm: { hp: 1.05, marca: "cauda", x: [3, 1] }, ra: { hp: 1, marca: "zenite", x: [2, 1] }, osiris: { hp: 0.82, falta: 0.25 }, seth: { hp: 0.78, caos: 1 }, thoth: { hp: 1.1, marca: "nova", x: [2, 1] },
+    amaterasu: { hp: 1.25, espelha: 1 }, susanoo: { hp: 1.02, corta: 0.1 }, tsukuyomi: { hp: 1.2, fases: 0.2 }, raijin: { hp: 1.3, marca: "batida", x: [2, 1] }, fujin: { hp: 0.76, tela: "vento" }, izanagi: { hp: 0.8, casal: 1 }, brahma: { hp: 0.96, duas: 1 }, shiva: { hp: 0.95, queima: 0.25 }, ganesha: { hp: 0.9, tela: "dica" },
+    silbon: { hp: 1, tela: "silencio" }, loira: { hp: 0.9, tela: "espelho" }, lagoness: { hp: 0.96, mergulha: 0.5 }, banshee: { hp: 1, grita: 0.5 }, fenrir: { hp: 1.28, nos: 0.15 } };
+  // de quem o Tifão pode copiar o poder: só os que cabem inteiros numa rodada
+  const IMITA = ["medusa", "ciclope", "centimano", "mapinguari", "pegrande", "golem", "corposeco", "quimera", "kappa", "ness", "tengu", "kitsune", "mula", "boitata", "curupira"];
+  // OS DEUSES (28/12, pedido do quito): a cada DEUS_CADA andares o chefão é sempre um deles, com DEUS_VIDA vezes a vida de um chefão normal; nos outros andares, nunca (quem escolhe é a mesaSorteiaChefe, no js/masmorra-mesa.js). m.de = é um deus que está na luta
+  const DEUSES = ["anubis", "quetzal", "zeus", "poseidon", "hades", "atena", "thor", "loki", "hermes", "apolo", "ares", "gaia", "cronos", "atlas", "odin", "hela", "tyr", "jorm", "ra", "osiris", "seth", "thoth", "amaterasu", "susanoo", "tsukuyomi", "raijin", "fujin", "izanagi", "brahma", "shiva", "ganesha"], DEUS_CADA = 5, DEUS_VIDA = 1.5;
+  // sozinho não tem com quem duelar, cantar junto nem disputar o gorro, no Hermes ninguém te dá tempo, e a mira do Silbón e a da Banshee são sempre em você: estes têm outro poder (m.so)
+  const PODER_SO = { silbon: { hp: 0.95, tela: "hora" }, banshee: { hp: 0.9, tela: "grito" }, hermes: { hp: 0.95, corre: 3, seg: 15 }, minotauro: { hp: 0.95, solo: 0.5 }, manticora: { hp: 0.9, ferrao: 0.08 }, iara: { hp: 1, marca: "eco", x: [2, 1] }, saci: { hp: 1.35, ordem: 1, vale: 3 } };
+  const RAPIDO = 8, CORO = 3, SOL = 1.5, LUA = 3, PAR = 1.5, VIRA = 1.5, ASSOBIO = 3, LONGA = 8, OLHO = 7, OLHO_ABRE = 4.6, olhoAberto = seg => seg > 0 && seg % OLHO >= OLHO_ABRE, ZENITE = [0.4, 0.65], BATIDA = 5, FASES = 5, CABECAS = 8, GRITO_FOLGA = 700;   // ZENITE = de que parte da rodada até que parte o sol do Rá fica no alto · o olho do Basilisco: a cada OLHO segundos ele abre no segundo OLHO_ABRE e fecha no fim da volta · LONGA = quantas letras tem uma palavra comprida, pro item dicionário
   const TROCADO = [40, 32, 25, 20, 15, 10], TRES = 1.5, NADA = {}, nada = () => 0;   // na Cuca: o dano de COMUM a ULTRA
+  const fiosDe = m => { let n = 0; for (let b = m.no | 0; b; b >>= 1) n += b & 1; return n; };   // quantos fios da fita do Fenrir já estão amarrados
   const poder = m => (m && ((m.so && PODER_SO[m.po]) || PODER[m.po])) || NADA;
   const furiaDe = m => FURIA + FLAUTA * nivel(m, "flauta"), dorme = m => !!poder(m).ritmo && m.rd % 2 === 1,
     // segundos da rodada: do andar CALMA em diante, 1 a menos por andar, até SEG_MIN
-    SEG_MIN = 12, segDe = m => Math.max(SEG_MIN, LUTA_MS / 1000 - Math.max(0, (m.a || 1) - CALMA)), lutaMs = m => (segDe(m) + TEMPO * nivel(m, "tempo")) * 1000;
+    SEG_MIN = 12, SEG_MARE = 11, segDe = m => poder(m).sg && m.sg ? m.sg : poder(m).seg || Math.max(poder(m).mare ? SEG_MARE : SEG_MIN, LUTA_MS / 1000 - Math.max(0, (m.a || 1) - CALMA) - (poder(m).mare | 0) * ((m.rd || 1) - 1)), lutaMs = m => (segDe(m) + TEMPO * nivel(m, "tempo")) * 1000;
+  const zenite = (m, seg) => { const f = seg * 1000 / lutaMs(m); return f >= ZENITE[0] && f < ZENITE[1]; }, faltas = (P, v, vm) => P.falta ? Object.fromEntries(Object.keys(v || {}).map(u => [u, Math.max(0, (vm | 0) - (v[u] | 0))])) : null;
   const sorteiaPx = (P, rnd) => P.pede ? 1 + Math.floor(rnd() * 3) : null;   // nunca uma rara demais
   const pistaDe = (P, id, ctx) => (P.marca && ctx.pista && ctx.pista(id, P.marca)) || 0;
+  const sorteiaSg = (P, rnd) => P.sg ? P.sg[0] + Math.floor(rnd() * (P.sg[1] - P.sg[0] + 1)) : 0;   // quanto dura a rodada do Cronos
+  const imitado = (ja, rnd) => { const L = IMITA.filter(x => x !== ja); return L[Math.floor(rnd() * L.length)]; };
   const encara = (m, vivos, rnd) => { const L = vivos.filter(u => u !== m.du), X = L.length ? L : vivos; return poder(m).duelo && X.length ? X[Math.floor(rnd() * X.length)] : ""; };   // nunca a mesma pessoa duas rodadas seguidas
   const minimo = n => Math.ceil(n * cota(n) / 2);
-  const cotaDe = (m, u) => Math.max(1, (m.n || 2) - ((m.ag || {})[u] === m.rd ? poder(m).agarra | 0 : 0)) + item(m, u, "carta");
+  const cotaDe = (m, u) => Math.max(1, (m.n || 2) - (poder(m).menos | 0) + (poder(m).casal ? (m.rd % 2 ? 1 : -1) : 0) - ((m.ag || {})[u] === m.rd ? poder(m).agarra | 0 : 0)) + item(m, u, "carta");
 
   // o TREVO e o DADO; na Cuca não valem, porque lá a COMUM é a mais forte. O dado sai da resposta (k) e da rodada, então dá o mesmo em todo celular
-  const cai = (m, k) => { let h = m.a * 7919 + m.rd * 104729; for (const c of String(k)) h = Math.imul(h ^ c.charCodeAt(0), 2654435761) >>> 0; return (h >>> 7) % 3; };
-  const sobe = (m, u, t, k) => { if (poder(m).troca) return t; if (t === 0 && item(m, u, "trevo")) t = 1; return t < 5 && cai(m, k) < item(m, u, "dado") ? t + 1 : t; };
+  const dado = (m, k) => { let h = m.a * 7919 + m.rd * 104729; for (const c of String(k)) h = Math.imul(h ^ c.charCodeAt(0), 2654435761) >>> 0; return h; }, cai = (m, k) => (dado(m, k) >>> 7) % 3;
+  const sobe = (m, u, t, k) => { if (poder(m).troca) return t; if (t === 0 && item(m, u, "trevo")) t = 1; if (t < 5 && cai(m, k) < item(m, u, "dado")) t++; return poder(m).caos ? Math.max(0, Math.min(5, t + ((dado(m, k) >>> 13) & 1 ? 1 : -1))) : t; };
   const frio = m => m.rd <= nivel(m, "gelo");
-  /* A MARCA da carta: o celular de quem jogou confere e manda junto (live/ID/c.h.m = { k<posição>: bits }), e ela vira o 4º campo da carta na mesa. 1 = cumpriu o que o poder pede, 2 = a primeira da pessoa na rodada (BOTA), 4 = palavra comprida (DICIONÁRIO)
-     c = { s: a resposta só com letras, sem acento; t: a raridade; seg: segundos desde o começo da rodada; ult: { s, t } da carta anterior da pessoa, se teve } */
-  const MARCAS = { rapido: (m, c) => c.seg <= RAPIDO, longa: (m, c) => m.pi > 0 && c.s.length >= m.pi, inicial: (m, c) => !!m.pi && c.s[0] === m.pi, semletra: (m, c) => !!m.pi && c.s.includes(m.pi), desce: (m, c) => !!c.ult && c.t < c.ult.t, eco: (m, c) => !!c.ult && c.s[0] === c.ult.s[0] };
+  /* A MARCA da carta: o celular de quem jogou confere e manda junto (live/ID/c.h.m = { k<posição>: bits }), e ela vira o 4º campo da carta na mesa. 1 = cumpriu o que o poder pede, 2 = a primeira da pessoa na rodada (BOTA), 4 = palavra comprida (DICIONÁRIO). O 8 é do líder, na junta: a carta caiu na posição que o poder marca (ordem)
+     c = { s: a resposta só com letras, sem acento; t: a raridade; seg: segundos desde o começo da rodada; ult: { s, t } da carta anterior da pessoa, se teve; ini: as primeiras letras que ela já usou nesta luta } */
+  const MARCAS = { rapido: (m, c) => c.seg <= RAPIDO, longa: (m, c) => m.pi > 0 && c.s.length >= m.pi, inicial: (m, c) => !!m.pi && c.s[0] === m.pi, semletra: (m, c) => !!m.pi && c.s.includes(m.pi), desce: (m, c) => !!c.ult && c.t < c.ult.t, eco: (m, c) => !!c.ult && c.s[0] === c.ult.s[0], alterna: (m, c) => !!c.ult && c.t === c.ult.t, encara: (m, c) => olhoAberto(c.seg), cauda: (m, c) => !!c.ult && !!c.ult.s && c.s[0] === c.ult.s.slice(-1), zenite: (m, c) => zenite(m, c.seg), nova: (m, c) => !(c.ini || "").includes(c.s[0]), batida: (m, c) => c.mesa != null && c.seg - c.mesa <= BATIDA };
   const bitsDe = (m, c) => ((MARCAS[poder(m).marca] || nada)(m, c) ? 1 : 0) + (c.ult ? 0 : 2) + (c.s.length >= LONGA ? 4 : 0), tem = (x, b) => ((x && x[3]) & b) > 0;
 
   // o combo que mais tira vida, e o resto bate sozinho. val(k) = dano da carta k. Devolve { i, c: cartas do combo, s: as que sobram, b: soma do combo, dc, di, d }
-  function melhorMao(g, val) {
+  function melhorMao(g, val, soMao) {   // soMao = as que sobram não batem (Tyr): aí vale o combo que soma mais sozinho
     const ks = Object.keys(g || {}); if (!ks.length) return null; val = val || (k => VALOR[g[k][0]]);
     const por = [[], [], [], [], [], []]; ks.forEach(k => { if (por[g[k][0]]) por[g[k][0]].push(k); }); por.forEach(L => L.sort((a, b) => val(b) - val(a)));
-    let m = { i: 0, c: [], b: 0, g: 0 }; const tenta = (i, c) => { const b = c.reduce((s, k) => s + val(k), 0), ganho = b * (MAOS[i].x - 1); if (ganho > m.g || (ganho === m.g && i > m.i)) m = { i, c, b, g: ganho }; };
+    let m = { i: 0, c: [], b: 0, g: 0 }; const tenta = (i, c) => { const b = c.reduce((s, k) => s + val(k), 0), ganho = b * (MAOS[i].x - (soMao ? 0 : 1)); if (ganho > m.g || (ganho === m.g && i > m.i)) m = { i, c, b, g: ganho }; };
     const T = [0, 1, 2, 3, 4, 5], p = (t, n) => por[t].slice(0, n);
     T.forEach(t => { const n = por[t].length; if (n >= 2) tenta(1, p(t, 2)); if (n >= 3) tenta(3, p(t, 3)); if (n >= 4) tenta(6, p(t, 4)); if (n >= 5) tenta(7, p(t, 5));
       T.forEach(u => { if (u === t || por[u].length < 2) return; if (n >= 2 && t > u) tenta(2, p(t, 2).concat(p(u, 2))); if (n >= 3) tenta(5, p(t, 3).concat(p(u, 2))); });
@@ -128,45 +160,53 @@
   }
   // cartas = [{ u, a, rd, l, z }]. Resposta repetida bate uma vez só, com quem o líder viu primeiro, e os outros entram na lista da carta; ninguém passa da cota
   function junta(g, cartas, m) {
-    const r = { ...(g || {}) }, n = {}; Object.values(r).forEach(x => [x[1], ...(x[2] || [])].forEach(u => { n[u] = (n[u] || 0) + 1; }));
+    const r = { ...(g || {}) }, n = {}, od = poder(m).ordem | 0, im = poder(m).impar, fa = poder(m).fases, naMesa = () => Object.values(r).filter(x => x[1] !== "@").length; Object.values(r).forEach(x => [x[1], ...(x[2] || [])].forEach(u => { n[u] = (n[u] || 0) + 1; }));
     (cartas || []).forEach(h => { if (!h || h.a !== m.a || h.rd !== m.rd) return; Object.entries(h.l || {}).forEach(([k, t]) => { if (!VALOR[t] || (r[k] && deu(r[k], h.u)) || (n[h.u] || 0) >= cotaDe(m, h.u)) return;
-      r[k] = r[k] ? [r[k][0], r[k][1], [...(r[k][2] || []), h.u], r[k][3] | 0] : [sobe(m, h.u, t, k), h.u, 0, ((h.m || {})[k] | 0) & 7]; n[h.u] = (n[h.u] || 0) + 1; }); });
+      r[k] = r[k] ? [r[k][0], r[k][1], [...(r[k][2] || []), h.u], r[k][3] | 0] : [sobe(m, h.u, t, k), h.u, 0, (((h.m || {})[k] | 0) & 7) | ((od || im) && (n0 => im ? n0 % 2 === 0 : n0 === od - 1)(naMesa()) ? 8 : 0) | (fa ? Math.min(FASES, naMesa()) << 4 : 0)]; n[h.u] = (n[h.u] || 0) + 1; }); });
     return r;
   }
   const valorDe = (m, g) => k => Math.round(((poder(m).troca ? TROCADO : VALOR)[g[k][0]] * (g[k][0] > 2 ? 1 + item(m, g[k][1], "diamante") : 1) + PIMENTA * item(m, g[k][1], "pimenta")) * (1 + (FORCA - 1) * item(m, g[k][1], "forca")) * (tem(g[k], 2) ? 1 + BOTA * item(m, g[k][1], "bota") : 1) * (tem(g[k], 4) ? 1 + DICIO * item(m, g[k][1], "dicionario") : 1));
+  // o ESPELHO da Amaterasu: a mesa com a cópia da carta mais forte. Nos outros chefões, é a mesa de sempre
+  const comEspelho = (m, g) => { const t = poder(m).espelha ? Math.max(-1, ...Object.keys(g || {}).filter(k => k !== "ke").map(k => g[k][0])) : -1; return t < 0 ? g : { ...g, ke: [t, "@"] }; };
   // a mão da mesa já com o poder do chefão. A mais: fo = cartas que não batem, dn = { carta: dano dela sozinha }, mu = quanto multiplica o golpe todo, cu = vida que ele recupera
   function bate(m, g) {
-    const ks = Object.keys(g || {}); if (!ks.length) return null;
+    g = comEspelho(m, g); const ks = Object.keys(g || {}); if (!ks.length) return null;
     const P = poder(m), base = valorDe(m, g), ord = ks.slice().sort((a, b) => base(b) - base(a) || (a < b ? -1 : 1)), fo = [];   // desempate pelo nome: todo celular chega no mesmo
     if (P.pedra && ks.length > 2) fo.push(ord[0]);
-    if (P.casca) ks.forEach(k => { if (g[k][0] === 0) fo.push(k); });
+    if (P.casca || P.queima) ks.forEach(k => { if (g[k][0] === 0) fo.push(k); });
     if (P.marca && !P.x[0]) ks.forEach(k => { if (tem(g[k], 1)) fo.push(k); });
     if (P.bebe) { const de = {}; ord.forEach(k => (de[g[k][1]] = de[g[k][1]] || []).push(k)); Object.values(de).forEach(L => { if (L.length > 1) fo.push(L[L.length - 1]); }); }
-    const vez = k => (P.olho && k === ord[0] ? 2 : 1) * (P.marca && P.x[0] ? P.x[tem(g[k], 1) ? 0 : 1] : 1) * (P.duelo && m.du && deu(g[k], m.du) ? 2 : 1) * (P.coro && (g[k][2] || []).length ? CORO : 1), val = k => Math.round(base(k) * vez(k)), b = Object.fromEntries(ks.filter(k => !fo.includes(k)).map(k => [k, g[k]]));
-    let h = melhorMao(b, val) || { i: 0, c: [], s: [], b: 0, dc: 0, di: 0, d: 0 }, cm = "";
+    const dono = P.gorro ? (Object.values(g).find(x => tem(x, 8)) || [])[1] : 0;   // quem pegou o gorro do Saci
+    const vez = k => (P.mergulha && m.mg && g[k][0] < 2 ? P.mergulha : 1) * (P.fases ? 1 + P.fases * ((g[k][3] | 0) >> 4) : 1) * (P.vale && tem(g[k], 8) ? P.vale : 1) * (P.forte || 1) * (P.impar && g[k][1] !== "@" ? P.impar[tem(g[k], 8) ? 0 : 1] : 1) * (P.falta ? 1 + P.falta * ((m.fa || {})[g[k][1]] | 0) : 1) * (dono && deu(g[k], dono) ? P.gorro : 1) * (P.olho && k === ord[0] ? 2 : 1) * (P.marca && P.x[0] ? P.x[tem(g[k], 1) ? 0 : 1] : 1) * (P.duelo && m.du && deu(g[k], m.du) ? 2 : 1) * (P.vinga && (m.vg || []).some(u => deu(g[k], u)) ? P.vinga : 1) * (P.coro && (g[k][2] || []).length ? CORO : 1), val = k => Math.round(base(k) * vez(k)), b = Object.fromEntries(ks.filter(k => !fo.includes(k)).map(k => [k, g[k]]));
+    let h = melhorMao(b, val, P.mao) || { i: 0, c: [], s: [], b: 0, dc: 0, di: 0, d: 0 }, cm = "";
     // o CAMALEÃO: a carta solta mais fraca imita a raridade de outra da mesa, se isso fizer um golpe melhor
-    if (h.s.length && Object.keys(b).length > 1 && nivel(m, "camaleao")) { const k = h.s[h.s.length - 1]; new Set(Object.values(b).map(x => x[0])).forEach(t => { const y = t !== b[k][0] && melhorMao({ ...b, [k]: [t, b[k][1]] }, val); if (y && y.d > h.d) { h = y; cm = k; } }); }
-    const lua = P.astros && m.rd % 2 === 0, x = (MAOS[h.i].x + (h.i > 0 ? COROA * Math.max(...ks.map(k => item(m, g[k][1], "coroa"))) : 0)) * (P.astros && !lua && h.i > 0 ? SOL : 1), solo = k => Math.round(val(k) * (h.i > 0 && P.solo ? P.solo : 1) * (lua ? LUA : 1) * (1 + item(m, g[k][1], "martelo")));
+    if (h.s.length && Object.keys(b).length > 1 && nivel(m, "camaleao")) { const k = h.s[h.s.length - 1]; new Set(Object.values(b).map(x => x[0])).forEach(t => { const y = t !== b[k][0] && melhorMao({ ...b, [k]: [t, b[k][1]] }, val, P.mao); if (y && y.d > h.d) { h = y; cm = k; } }); }
+    const lua = P.astros && m.rd % 2 === 0, x = (MAOS[h.i].x + (h.i > 0 ? COROA * Math.max(...ks.map(k => item(m, g[k][1], "coroa"))) : 0)) * (P.astros && !lua && h.i > 0 ? SOL : 1) * (P.mao && h.i > 0 ? P.mao : 1), solo = k => Math.round(val(k) * (h.i > 0 && P.solo ? P.solo : 1) * (lua ? LUA : 1) * (1 + item(m, g[k][1], "martelo")));
     // o ÍMÃ puxa a carta solta mais forte pra dentro do combo
     if (h.i > 0 && h.s.length && nivel(m, "ima")) { h.c = h.c.concat(h.s[0]); h.b += val(h.s[0]); h.s = h.s.slice(1); }
-    const cores = new Set(ks.map(k => g[k][0])).size, ra = ks.some(k => item(m, g[k][1], "raio") >= m.rd) ? 2 : 1, ta = 1 + TAMBOR * nivel(m, "tambor") * (m.rd - 1), eq = m.eq || [], tb = eq.length > 1 && eq.every(u => quantas(g, u)) ? 1 + TROMBETA * nivel(m, "trombeta") : 1, pz = cores > 2 ? 1 + PRISMA * nivel(m, "prisma") : 1, si = nivel(m, "sino") && m.rd % SINO === 0 ? 2 : 1, vi = P.vira && (m.vi || ks.some(k => g[k][0] > 1)) ? 1 : 0, ca = cansaco(m), mu = ca * ra * ta * tb * pz * si * (P.pede && ks.some(k => g[k][0] === m.px) ? 2 : P.poucas && ks.length < (m.mi || 0) ? 0.5 : P.tres ? (cores > 2 ? TRES : cores < 2 ? 0.5 : 1) : P.par ? (ks.length % 2 ? 0.5 : PAR) : P.vira ? (vi ? VIRA : 0.5) : P.fome && h.i > 0 && h.i === m.ul ? 0.5 : 1), dc = Math.round(h.b * x), di = h.s.reduce((x, k) => x + solo(k), 0);
-    return { ...h, x, dc, di, d: Math.round((dc + di) * mu), fo, mu, ca, ra, ta, tb, pz, si, cm, vi, dn: Object.fromEntries(h.c.map(k => [k, val(k)]).concat(h.s.map(k => [k, solo(k)]))), cu: P.bebe ? fo.reduce((x, k) => x + base(k), 0) : 0 };
+    if (P.mao) { const f = h.i > 0 ? h.s : h.s.slice(1); fo.push(...f); h.s = h.s.filter(k => !f.includes(k)); }   // TYR: carta solta não bate
+    const cores = new Set(ks.map(k => g[k][0])).size, ra = ks.some(k => item(m, g[k][1], "raio") >= m.rd) ? 2 : 1, ta = 1 + TAMBOR * nivel(m, "tambor") * (m.rd - 1), eq = m.eq || [], tb = eq.length > 1 && eq.every(u => quantas(g, u)) ? 1 + TROMBETA * nivel(m, "trombeta") : 1, pz = cores > 2 ? 1 + PRISMA * nivel(m, "prisma") : 1, si = nivel(m, "sino") && m.rd % SINO === 0 ? 2 : 1, vi = P.vira && (m.vi || ks.some(k => g[k][0] > 1)) ? 1 : 0, ca = cansaco(m); let mu = ca * ra * ta * tb * pz * si * (P.corta ? 1 + P.corta * (m.cb | 0) : P.nos ? 1 + P.nos * fiosDe(m) : P.queima ? 1 + P.queima * fo.length : P.pede && ks.some(k => g[k][0] === m.px) ? 2 : P.poucas && ks.length < (m.mi || 0) ? 0.5 : P.tres ? (cores > 2 ? TRES : cores < 2 ? 0.5 : 1) : P.par ? (ks.length % 2 ? 0.5 : PAR) : P.vira ? (vi ? VIRA : 0.5) : P.fome && h.i > 0 && h.i === m.ul ? 0.5 : 1); const dc = Math.round(h.b * x), di = h.s.reduce((x, k) => x + solo(k), 0), ap = P.aposta && m.mt ? ((dc + di) * mu >= m.mt ? 1 : -1) : 0; if (ap) mu *= ap > 0 ? 2 : 0.5;   // a APOSTA do Oni
+    return { ...h, x, dc, di, d: Math.round((dc + di) * mu), fo, mu, ca, ra, ta, tb, pz, si, cm, vi, ap, dn: Object.fromEntries(h.c.map(k => [k, val(k)]).concat(h.s.map(k => [k, solo(k)]))), cu: P.bebe ? fo.reduce((x, k) => x + base(k), 0) : 0 };
   }
   const venenoDe = (m, naSala) => Math.round(m.hp * VENENO * Math.max(0, ...naSala.map(u => item(m, u, "veneno"))));
   const dragaoDe = m => nivel(m, "dragao") ? (DRAGAO + DRAGAO_MAIS * Math.max(0, m.a - (m.dr || 0) - 1)) * Math.max(1, (m.eq || []).length) : 0;
   const mesa0 = m => { const n = nivel(m, "coringa"); return n ? { kj: [n, "@"] } : {}; };   // o CORINGA: a carta que já está na mesa quando a rodada começa. "@" = não é de ninguém
+  const almaDe = m => poder(m).alma && m.az >= 0 ? { ka: [m.az, "@"] } : {};   // a ALMA do Hades: a melhor carta da rodada passada
+  const arvoreDe = m => poder(m).arvore ? { kg: [Math.min(5, m.rd - 1), "@"] } : {};   // a ÁRVORE da Gaia: nasce COMUM e sobe uma raridade por rodada
   const quantas = (g, u) => Object.values(g || {}).filter(x => deu(x, u)).length;
   const vivo = (m, u) => !!m.inf || ((m.v || {})[u] || 0) > 0;
 
-  // ctx = { vivos (uids na sala), jogadores, vidas, inf, sorteiaPergunta(usados) → id, sorteiaChefe(usados) → { bx, id? }, salaDoAndar }
+  // as perguntas da rodada: uma, ou duas no Brahma (as duas valem juntas), no Loki (a segunda entra no meio) e no Apolo (a segunda é a da rodada que vem)
+  const perguntas = (P, id, us, ctx, m) => { if (!P.engana && !P.profecia && !P.duas) return [id]; const b = ctx.sorteiaPergunta(us, m); us.push(b); return [id, b]; };
+  // ctx = { vivos (uids na sala), jogadores, vidas, inf, sorteiaPergunta(usados) → id, sorteiaChefe(usados, andar) → { bx, id? }, salaDoAndar }
   function novoAndar(m, agora, ctx) {
     const a = m ? m.a + 1 : 1, inf = m ? !!m.inf : !!ctx.inf, us = m ? [...(m.us || [])] : [], n = (ctx.vivos || []).length;
     const v = m ? { ...(m.v || {}) } : (inf ? {} : Object.fromEntries((ctx.jogadores || ctx.vivos || []).map(u => [u, ctx.vidas])));
     let sec = m ? (m.sec | 0) : 0; const s = ctx.salaDoAndar(a, !!sec); if (s.secreta) sec = 1;
-    const br = famaDe(m), ch = ctx.sorteiaChefe(us) || {}, id = ch.id != null ? ch.id : ctx.sorteiaPergunta(us, { bx: ch.bx }), am = alguem(m || NADA, "amuleto") ? 1 : 0, so = n <= 1 ? 1 : 0, po = !am && PODER[ch.bx] ? ch.bx : "", P = poder({ po, so }), hp = Math.max(VIDA_MIN, Math.round(vidaChefe(n, a) * (am ? Math.min(1, poder({ po: ch.bx, so }).hp || 1) : P.hp || 1) * (P.bebe ? 1 - 1 / cota(n) : 1) * (m && m.pa ? 1 + PACTO : 1) * (1 + FAMA * br) / 10) * 10), eq = (ctx.vivos || []).filter(u => inf || v[u] > 0); us.push("@" + ch.bx, id);
+    const br = famaDe(m), ch = ctx.sorteiaChefe(us, a) || {}, de = a % DEUS_CADA === 0 && DEUSES.includes(ch.bx) ? 1 : 0, rnd = ctx.rnd || Math.random, am = alguem(m || NADA, "amuleto") ? 1 : 0, so = n <= 1 ? 1 : 0, im = !am && (PODER[ch.bx] || NADA).imita ? 1 : 0, po = im ? imitado("", rnd) : !am && PODER[ch.bx] ? ch.bx : "", P = poder({ po, so }), id = ch.id != null ? ch.id : ctx.sorteiaPergunta(us, { bx: ch.bx, po }), sg = sorteiaSg(P, rnd), hp = Math.max(VIDA_MIN, Math.round(vidaChefe(n, a) * (am ? Math.min(1, poder({ po: ch.bx, so }).hp || 1) : poder({ po: ch.bx, so }).hp || 1) * (de ? DEUS_VIDA : 1) * (P.bebe ? 1 - 1 / cota(n) : 1) * (m && m.pa ? 1 + PACTO : 1) * (1 + FAMA * br) / 10) * 10), eq = (ctx.vivos || []).filter(u => inf || v[u] > 0); us.push("@" + ch.bx, id); const q = perguntas(P, id, us, ctx, { bx: ch.bx });
     let it = m ? m.it || {} : {}; const bo = Math.round(hp * BOMBA * nivel({ it }, "bomba")); if (am) it = Object.fromEntries(Object.entries(it).map(([u, x]) => [u, { ...x, amuleto: Math.max(0, (x.amuleto | 0) - 1) }]));   // o amuleto gasta 1 por chefão
-    const rnd = ctx.rnd || Math.random, alvo = P.ritmo || frio({ rd: 1, it }) ? { al: [], mk: (m && m.mk) || {} } : mira(m && m.mk, eq, rnd, a, false, nivel({ it }, "corrente"));
-    return { pk: 1, a, rd: 1, br, so, ar: {}, ...alvo, s: s.sala, f: "luta", t0: agora, t: agora + ENTRA_MS + lutaMs({ a, rd: 1, it }) + MARGEM_MS, q: [id], n: cota(n), hp, hv: hp - bo, bo, am, bx: ch.bx || "", po, px: sorteiaPx(P, rnd), pi: pistaDe(P, id, ctx), du: encara({ po, so }, eq, rnd), vi: 0, te: null, mi: minimo(n), re: 0, g: mesa0({ it }), eq, pa: 0, pc: m && m.pa ? 1 : 0, sa: (m && m.sa) || "", dr: m ? m.dr | 0 : 0, v, us, sec, inf, vm: m ? m.vm || 0 : ctx.vidas || 0, it };
+    const alvo = P.ritmo || frio({ rd: 1, it }) ? { al: [], mk: (m && m.mk) || {} } : mira(m && m.mk, eq, rnd, a, false, nivel({ it }, "corrente"));
+    return { pk: 1, a, rd: 1, br, so, ar: {}, ...alvo, s: s.sala, f: "luta", t0: agora, t: agora + ENTRA_MS + lutaMs({ a, rd: 1, it, po, so, sg }) + MARGEM_MS, q, de, im, sg, vg: [], gd: 0, cb: 0, mg: 0, gt: 0, no: 0, mt: P.aposta ? Math.round(hp * P.aposta / 10) * 10 : 0, az: -1, ud: 0, n: cota(n), hp, hv: hp - bo, bo, am, bx: ch.bx || "", po, px: sorteiaPx(P, rnd), pi: pistaDe(P, id, ctx), du: encara({ po, so }, eq, rnd), fa: faltas(P, v, m ? m.vm || 0 : ctx.vidas || 0), vi: 0, te: null, mi: minimo(n), re: 0, g: { ...mesa0({ it }), ...arvoreDe({ po, so, rd: 1 }) }, eq, pa: 0, pc: m && m.pa ? 1 : 0, sa: (m && m.sa) || "", dr: m ? m.dr | 0 : 0, v, us, sec, inf, vm: m ? m.vm || 0 : ctx.vidas || 0, it };
   }
   // a roleta sorteia OPCOES itens diferentes (só os que servem pra alguém); a sala vota e o mais votado vale pra todo mundo
   function opcoes(m, naSala, rnd) {
@@ -210,14 +250,16 @@
     if (!m) return null; if (agora >= c.fimPartida) return { fim: true };
     const naSala = c.vivos || [], vivos = naSala.filter(u => vivo(m, u));
     if (m.f === "luta") {
-      const g = junta(m.g, c.cartas, m);
+      let g = junta(m.g, c.cartas, m);
       const acabou = u => quantas(g, u) >= cotaDe(m, u) || (c.cartas || []).some(h => h && h.u === u && h.z && h.a === m.a && h.rd === m.rd);   // jogou tudo, ou o tempo dele acabou e o celular dele já avisou
-      if (agora < m.t && !(vivos.length && vivos.every(acabou))) return JSON.stringify(g) !== JSON.stringify(m.g || {}) ? { g } : null;
+      if (agora < m.t && !(vivos.length && vivos.every(acabou))) { const gr = poder(m).grita; if (gr && !m.gt && !frio(m) && agora >= m.t - MARGEM_MS - lutaMs(m) * (1 - gr) + GRITO_FOLGA) return { g, gt: 1, al: [...(m.al || []), ...vivos.filter(u => !quantas(g, u) && !(m.al || []).includes(u))] };   // a BANSHEE
+        const co = poder(m).corre, mais = co ? Object.keys(g).length - Object.keys(m.g || {}).length : 0; return JSON.stringify(g) !== JSON.stringify(m.g || {}) ? (mais > 0 ? { g, t: m.t + mais * co * 1000 } : { g }) : null; }   // no HERMES, cada carta nova empurra o relógio de todo mundo
+      g = comEspelho(m, g);
       const P = poder(m), h = bate(m, g) || { i: -1, c: [], s: [], b: 0, dc: 0, di: 0, d: 0 }, ve = venenoDe(m, naSala), dg = dragaoDe(m), bu = Math.round(h.d * BUMERANGUE * nivel(m, "bumerangue")), fo = nivel(m, "foice"), foge = 1 - (1 - CAPA) ** nivel(m, "capa"),
         // o CRONÔMETRO: a sala inteira jogou antes da hora, e cada segundo que sobrou também bate
-        cr = Object.keys(g).length ? Math.round(m.hp * CRONO * nivel(m, "cronometro") * Math.max(0, (m.t - MARGEM_MS - agora) / 1000)) : 0, bruto = h.d + ve + bu + dg + cr, tira = Math.min(bruto, P.teto ? Math.ceil(m.hp * P.teto) : bruto); let hv = Math.max(0, m.hv - tira), cu = 0, re = m.re | 0;
+        cr = Object.keys(g).length ? Math.round(m.hp * CRONO * nivel(m, "cronometro") * Math.max(0, (m.t - MARGEM_MS - agora) / 1000)) : 0, guarda1 = P.segura && m.rd % 2 ? 1 : 0, th = Math.round((m.ud | 0) * (P.volta || 0) + (P.segura ? (m.gd | 0) * P.segura : 0)), bruto = h.d + ve + bu + dg + cr + th, tira = guarda1 ? 0 : Math.min(bruto, P.teto ? Math.ceil(m.hp * P.teto) : bruto); let hv = Math.max(0, m.hv - tira), cu = 0, re = m.re | 0;
       const ex = fo && hv > 0 && hv <= m.hp * (FOICE + FOICE_MAIS * (fo - 1)) ? 1 : 0; if (ex) hv = 0;   // a foice
-      if (hv > 0) { cu = Math.min(m.hp - hv, h.cu || 0); hv += cu; } else if (P.renasce && re < 2 && h.i < 3) { re++; hv = Math.round(m.hp * P.renasce); }
+      if (hv > 0) { cu = Math.min(m.hp - hv, (h.cu || 0) + (P.fecha && !Object.values(g).some(x => x[0] > 1) ? Math.round(tira * P.fecha) : 0)); hv += cu; } else if (P.renasce && re < 2 && h.i < 3) { re++; hv = Math.round(m.hp * P.renasce); }
       const levanta = re !== (m.re | 0) ? 1 : 0, v = { ...(m.v || {}) }, it = { ...(m.it || {}) }, ar = { ...(m.ar || {}) }, def = [], at = [], bl = [], fe = [], er = [], pr = [], gu = [];   // gu = o guarda-chuva de outra pessoa cobriu, at = levou o golpe da mira, bl = segurou com a carta, def = o escudo segurou, fe = ia cair e a pena segurou, er = ele errou (capa), pr = ganhou vida (presas)
       if (h.i > 2 && !m.inf) [...new Set(h.c.map(k => g[k][1]))].forEach(u => { if (item(m, u, "presas") && !ar[u] && v[u] > 0 && v[u] < m.vm) { v[u]++; ar[u] = 1; pr.push(u); } });
       let cobre = nivel(m, "guardachuva") * vivos.filter(u => Object.values(g).some(x => deu(x, u) && x[0] > 1)).length;   // o GUARDA-CHUVA: cada um que jogou ÉPICA ou melhor cobre quem não se defendeu
@@ -227,7 +269,9 @@
         if (p && !m.inf) { v[u] = Math.max(0, (v[u] || 0) - p); if (!v[u] && item(m, u, "fenix")) { v[u] = 1; it[u] = { ...it[u], fenix: 0 }; fe.push(u); } } if (levou) at.push(u); else if (seg && !p) bl.push(u); });
       const es = hv > 1 && bl.length + def.length && alguem(m, "espelho") ? Math.min(hv - 1, Math.round(m.hp * ESPELHO * nivel(m, "espelho") * Math.min(2, bl.length + def.length))) : 0; hv -= es;   // o espelho nunca derruba sozinho: deixa 1
       if (hv > 0 && P.ferrao) { const su = Math.min(m.hp - hv, Math.round(m.hp * P.ferrao * Math.min(2, at.length))); hv += su; cu += su; }
-      return { f: "mao", ul: h.i, ...(P.agarra ? { ag: Object.fromEntries(at.map(u => [u, m.rd + 1])) } : {}), ...(P.gruda ? { gr: at } : {}), ...(P.vira ? { vi: h.vi | 0 } : {}), g, h: { ...h, dn: null, ve, bu, dg, cr, ex, es, te: tira < bruto ? 1 : 0, d: tira, def, at, bl, fe, er, pr, gu, cu, re: levanta }, hv, re, v, it, ar, t0: agora, t: agora + MAO_MS };
+      const corte = P.corta && hv > 0 ? Math.min(CABECAS - (m.cb | 0), h.i > 2 ? 2 : h.i > 0 ? 1 : 0) : 0;   // SUSANOO
+      const no = P.nos ? Object.values(g).reduce((s, x) => s | 1 << x[0], m.no | 0) : 0;   // FENRIR
+      return { f: "mao", ul: h.i, ...(P.agarra ? { ag: Object.fromEntries(at.map(u => [u, m.rd + 1])) } : {}), ...(P.gruda ? { gr: at } : {}), ...(P.vira ? { vi: h.vi | 0 } : {}), ...(P.volta ? { ud: h.d } : {}), ...(P.vinga ? { vg: at } : {}), ...(P.corta ? { cb: Math.min(CABECAS, (m.cb | 0) + corte) } : {}), ...(P.nos ? { no } : {}), ...(P.mergulha ? { mg: !m.mg && h.i > 2 ? 1 : 0 } : {}), ...(P.segura ? { gd: guarda1 ? bruto : 0 } : {}), ...(P.alma ? { az: Math.max(-1, ...Object.values(g).filter(x => x[1] !== "@").map(x => x[0])) } : {}), g, h: { ...h, dn: null, co: corte, fi: P.nos && hv > 0 ? fiosDe({ no }) - fiosDe(m) : 0, ve, bu, dg, cr, th, ex, es, te: !guarda1 && tira < bruto ? 1 : 0, sg: guarda1, d: guarda1 ? bruto : tira, def, at, bl, fe, er, pr, gu, cu, re: levanta }, hv, re, v, it, ar, t0: agora, t: agora + MAO_MS };
     }
     if (m.f === "rol") {   // c.votos = { uid: { a, i } }
       const vt = {}; naSala.forEach(u => { const x = (c.votos || {})[u]; if (x && x.a === m.a && x.i >= 0 && x.i < m.op.length) vt[u] = x.i; });
@@ -245,15 +289,15 @@
         if (!poder(m).tesouro || m.rd > poder(m).tesouro) return { f: "res", win: 1, v, t: agora + FIM_MS };
         const E = guarda({ ...m, v }), te = {}, rnd = c.rnd || Math.random, L = pessoais(m, naSala); naSala.forEach(u => { if (L.length) te[u] = ganhaUm(m, E, u, L[Math.floor(rnd() * L.length)]); }); return { f: "res", win: 1, ...E, te, t: agora + FIM_MS + 1800 }; }
       if (!vivos.length) return { fim: true };
-      const us = [...(m.us || [])], id = c.sorteiaPergunta(us, m), P = poder(m), M = { ...m, rd: m.rd + 1 }, rnd = c.rnd || Math.random; us.push(id);
+      const rnd = c.rnd || Math.random, us = [...(m.us || [])], M = { ...m, rd: m.rd + 1 }; if (m.im) M.po = imitado(m.po, rnd); const P = poder(M), sabia = P.profecia && (m.q || [])[1], id = sabia || c.sorteiaPergunta(us, M); M.sg = sorteiaSg(P, rnd); if (!sabia) us.push(id); const q = perguntas(P, id, us, c, M);
       // em quem ele mira agora: ninguém no gelo ou dormindo, todo mundo quando acorda ou enfurece, e na Mantícora quem ela acertou por último continua marcado
       const alvo = frio(M) || dorme(M) ? { al: [] } : mira(m.mk, vivos, rnd, m.a, !!P.ritmo || M.rd >= furiaDe(m), nivel(m, "corrente")); if (P.gruda) alvo.al = [...new Set(alvo.al.concat((m.gr || []).filter(u => vivos.includes(u))))];
-      return { f: "luta", rd: m.rd + 1, ...alvo, q: [id], us, g: mesa0(m), eq: vivos, h: null, n: cota(naSala.length), px: sorteiaPx(P, rnd), pi: pistaDe(P, id, c), du: encara(m, vivos, rnd), mi: minimo(naSala.length), t0: agora, t: agora + lutaMs(M) + MARGEM_MS };
+      return { f: "luta", rd: m.rd + 1, gt: 0, ...alvo, q, us, po: M.po, sg: M.sg, g: { ...mesa0(m), ...almaDe(M), ...arvoreDe(M) }, eq: vivos, h: null, n: cota(naSala.length), px: sorteiaPx(P, rnd), pi: pistaDe(P, id, c), du: encara(M, vivos, rnd), fa: faltas(P, m.v, m.vm), mi: minimo(naSala.length), t0: agora, t: agora + lutaMs(M) + MARGEM_MS };
     }
     if (m.f === "res" && m.a % ROLETA_CADA === 0) { const op = opcoes(m, naSala, c.rnd || Math.random); if (op.length) return { f: "rol", op, vt: {}, t0: agora, t: agora + ROL_MS }; }
     if (m.f === "res" && m.a % ROLETA_CADA && (nivel(m, "mapa") || (c.rnd || Math.random)() < SALA_CHANCE)) { const sl = sorteiaSala(m, naSala, c.rnd || Math.random); if (sl) return { f: "sala", sl, sa: sl.k, sr: null, vt: {}, t0: agora, t: agora + SALA_MS }; }
     if (m.f === "res" || m.f === "sorte" || m.f === "saiu") return { f: "desce", t: agora + DESCE_MS };
     return m.f === "desce" ? { novo: true } : null;
   }
-  window.MASM_POKER = { ENTRA_MS, LUTA_MS, MAO_MS, FIM_MS, ROL_MS, SORTE_MS, DESCE_MS, MARGEM_MS, FURIA, VALOR, MAOS, ROLETA_CADA, ITENS, MAXIMO, OPCOES, VENENO, FORCA, TEMPO, COROA, BOMBA, ESPELHO, CAPA, PIMENTA, FOICE, FOICE_MAIS, BUMERANGUE, BOTA, DICIO, PRISMA, SINO, CRONO, LONGA, RAPIDO, CORO, SOL, LUA, PAR, VIRA, ASSOBIO, TAMBOR, DRAGAO, DRAGAO_MAIS, TROMBETA, FLAUTA, SO_GRUPO, SALA_MS, SAIU_MS, SALA_CHANCE, PACTO, FAMA, PASSA, SALAS, PESSOAIS, sorteiaSala, apuraSala, dragaoDe, deu, nivel, alguem, sobe, frio, dorme, bitsDe, tem, PODER, PODER_SO, poder, furiaDe, cansaco, lutaMs, bate, cota, cotaDe, item, valorDe, venenoDe, alvosDe, defesa, segDe, segurou, mira, vidaChefe, melhorMao, junta, quantas, vivo, opcoes, apura, novoAndar, proxFase };
+  window.MASM_POKER = { ENTRA_MS, LUTA_MS, MAO_MS, FIM_MS, ROL_MS, SORTE_MS, DESCE_MS, MARGEM_MS, FURIA, VALOR, MAOS, ROLETA_CADA, ITENS, MAXIMO, OPCOES, VENENO, FORCA, TEMPO, COROA, BOMBA, ESPELHO, CAPA, PIMENTA, FOICE, FOICE_MAIS, BUMERANGUE, BOTA, DICIO, PRISMA, SINO, CRONO, LONGA, RAPIDO, CORO, SOL, LUA, PAR, VIRA, ASSOBIO, TAMBOR, DRAGAO, DRAGAO_MAIS, TROMBETA, FLAUTA, SO_GRUPO, SALA_MS, SAIU_MS, SALA_CHANCE, PACTO, FAMA, PASSA, SALAS, PESSOAIS, sorteiaSala, apuraSala, dragaoDe, deu, nivel, alguem, sobe, frio, dorme, bitsDe, tem, PODER, PODER_SO, IMITA, DEUSES, DEUS_CADA, DEUS_VIDA, olhoAberto, OLHO, OLHO_ABRE, zenite, ZENITE, BATIDA, CABECAS, fiosDe, comEspelho, poder, furiaDe, cansaco, lutaMs, bate, cota, cotaDe, item, valorDe, venenoDe, alvosDe, defesa, segDe, segurou, mira, vidaChefe, melhorMao, junta, quantas, vivo, opcoes, apura, novoAndar, proxFase };
 })();

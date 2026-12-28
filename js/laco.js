@@ -36,7 +36,7 @@ function update(dt){
   if (mode === "ask") { timeLeft = race && RACE ? (RACE.fim - FB.now()) / 1000 : timeLeft - dt; const f = Math.max(0, timeLeft / (race && RACE ? RACE.tot : CFG.tempo));
     $("ringN").textContent = Math.max(0, Math.ceil(timeLeft)); $("ringFg").style.strokeDashoffset = 150.8*(1 - f);
     $("ringFg").style.stroke = timeLeft < 6 ? "#ff5a36" : "#f2a93b"; $("tFill").style.width = (f*100) + "%"; $("tFill").style.background = timeLeft < 6 ? "#ff5a36" : "#f2a93b";
-    const nt = Math.ceil(timeLeft); if (nt !== lastTick) { lastTick = nt; if (nt > 0 && nt <= 5) SOM.tique(nt <= 3); }
+    const nt = Math.ceil(timeLeft); if (nt !== lastTick) { lastTick = nt; if (nt > 0 && nt <= 5 && !(race && document.body.classList.contains("masmHora"))) SOM.tique(nt <= 3); }
     if (timeLeft <= 0) timeout(); }
   if (mode === "online") { layoutDen();
     const g = ON && ON.room && ON.room.game;   // chocalho da naja: acelera junto com ela, igual à Roda da Toca

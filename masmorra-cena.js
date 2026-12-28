@@ -830,21 +830,24 @@
   const chefeCai = () => { if (J && J.chefe && !J.chefe.fim) { J.chefe.fim = performance.now(); J.chefe.win = true; J.chefe.hp = 0; } };   // cai logo depois do golpe final; o resto (quem volta à vida) espera o chefeFim
   function chefeFim(win) { if (J && J.chefe && !J.chefe.acabou) { J.chefe.acabou = true; if (!J.chefe.fim) { J.chefe.fim = performance.now(); J.chefe.win = !!win; } if (win) { J.chefe.hp = 0; J.jog.forEach(j => { if (!j.vivo) { j.vivo = true; j.escala = j.casa.escala; j.y = j.casa.y; balao(j, "+1", "#86c24f"); } }); } } }
   const ladoLivre = () => W >= 1060 && H >= 580 && W >= H * 1.5;   // computador: cabe a pergunta de um lado e o chefão no meio (js/masmorra-mesa.js)
+  // 28/12: os deuses com presença própria (masmorra-divino.js) são muito maiores que os monstros, pairam e têm chegada, ataque e despedida de tela cheia
+  const divino = id => { const D = window.MASM_DIVINO; return D && J && J.chefe && J.chefe.mesa && D.tem(id || window.MASM_CHEFE.doAndar(J.andar, J.chefe.tipo).id) ? D : null; };
   function chefeCaixa() {
     const p = J.lay.portas, base = J.lay.roda || p[0].y + p[0].h + 3 * P + (J.lay.desce || 0), topo = Math.max(J.lay.bandeira.y + J.lay.bandeira.h, J.chefe.topo) + 6, fs = DEITA ? 14 : Math.max(13, Math.min(17, Math.round(W * 0.026)));
     const barra = { x: 0, y: topo + fs + 5, w: Math.round(DEITA ? Math.min(420, 2 * (WT * (1 - DEITA_MEIO) - 62)) : Math.min(W * 0.72, 420)), h: Math.max(10, fs - 2) }; barra.x = Math.round((W - barra.w) / 2);
     const vao = Math.max(60, Math.min(base - (barra.y + barra.h + 8), W * (J.chefe.mesa ? 0.8 : 0.74), H * (J.lay.roda ? (ladoLivre() || DEITA ? 0.68 : 0.5) : 0.44)));   // o espaço todo é do chefão mais alto; os outros ficam na mesma escala (24/12, pedido dele). Na versão com portas o espaço é pouco, e cada um ocupa tudo
+    if (divino()) { barra.y = topo + 6; barra.h = fs + 5; const i = window.MASM_CHEFE.imagens(J.andar, J.chefe.tipo).img, chao = base + (DEITA ? 6 : ladoLivre() ? H * 0.02 : H * 0.018), alt = Math.min(chao - (barra.y + barra.h) + (ladoLivre() ? 4 : 10), W * (ladoLivre() ? 0.62 : 0.98) * i.height / i.width); return { base: chao, topo, fs, barra, vao: alt, alt, x: W / 2 }; }
     return { base, topo, fs, barra, vao, alt: vao * (J.chefe.mesa ? window.MASM_CHEFE.imagens(J.andar, J.chefe.tipo).porte : 1), x: W / 2 };
   }
   // 24/12 (pedido dele: monstro de lenda, sem clima de demônio): a sala fica só um pouco mais escura, aparece a sombra dele, e aí ele urra e se mostra.
   // Durante a luta ele chega mais perto conforme o tempo acaba, e urra de vez em quando. Com "menos animação" ele só aparece, sem tremer nem avançar.
   const URRO = 750;
   // 24/12 (pedido dele): cada chefão chega e cai do seu jeito (masmorra-atos.js). null = agora ele está lutando, ou é o jeito simples
-  const atoAgora = (c, id, agora) => { const K = window.MASM_ATO; if (!K || !c.mesa || OP.reduz || !K.tem(id)) return null; if (c.fim) return c.win ? { ato: "cai", f: agora - c.fim } : null; const f = agora - (c.volta || c.t0); return f < K.ENTRA ? { ato: "entra", f } : null; };
+  const atoAgora = (c, id, agora) => { const K = divino(id) || window.MASM_ATO; if (!K || !c.mesa || OP.reduz || !K.tem(id)) return null; if (c.fim) return c.win ? { ato: "cai", f: agora - c.fim } : null; const f = agora - (c.volta || c.t0); return f < K.ENTRA ? { ato: "entra", f } : null; };
   const chefeVolta = () => { if (J && J.chefe && !J.chefe.fim) J.chefe.volta = performance.now(); };   // quem levanta de novo (Corpo-seco, Fênix) repete a entrada dele
   // o GELO do caça-níqueis: cristais prendendo os pés do chefão na 1ª rodada; crescem depois que ele chega e se desmancham quando ela acaba
   let cristais = null;
-  function chefeGelo(sim) { const c = J && J.chefe; if (!c) return; if (sim) c.gelo = c.gelo || { t0: performance.now() + (window.MASM_ATO && !OP.reduz ? Math.max(0, window.MASM_ATO.ENTRA - (performance.now() - c.t0)) : 0) }; else if (c.gelo && !c.gelo.fim) c.gelo.fim = performance.now(); }
+  function chefeGelo(sim) { const c = J && J.chefe; if (!c) return; if (sim) c.gelo = c.gelo || { t0: performance.now() + (window.MASM_ATO && !OP.reduz ? Math.max(0, (divino() || window.MASM_ATO).ENTRA - (performance.now() - c.t0)) : 0) }; else if (c.gelo && !c.gelo.fim) c.gelo.fim = performance.now(); }
   function desenhaGelo(g, c, x, y, w, agora) {
     if (!cristais) { cristais = document.createElement("canvas"); cristais.width = 96; cristais.height = 34; const k = cristais.getContext("2d");
       [[12, 15, 5, -3], [84, 17, 5, 4], [27, 27, 7, -4], [70, 30, 7, 5], [41, 18, 6, -1], [57, 20, 6, 2], [4, 8, 4, -2], [92, 9, 4, 2], [19, 11, 5, 1], [49, 11, 6, 0], [78, 12, 5, -1], [34, 10, 5, 1], [64, 10, 5, -1]].forEach(([cx, h, m, torto]) => { for (let i = 0; i <= h; i++) { const q = i / h, l = q < 0.35 ? m * (q / 0.35) : m * (1 - (q - 0.35) * 0.2), X = Math.round(cx + torto * (1 - q)), Y = 34 - h + i - 1, L = Math.max(1, Math.round(l));
@@ -854,7 +857,8 @@
     if (!OP.reduz) for (let i = 0; i < 7; i++) { const q = (agora / 1500 + i * 0.37) % 1; g.globalAlpha = (1 - q) * f; g.fillStyle = "#e6f7ff"; g.fillRect(Math.round(x + (sorte(i, 91) - 0.5) * lw), Math.round(y0 - lh * (0.3 + q)), P, P); } g.globalAlpha = 1;
   }
   // 28/12: o que aparece no chefão por causa do poder dele (js/masmorra-mesa.js, mesaSinal): sono (Cérbero), letra (Golem), sol e lua (Quetzalcóatl), costas (a casa da Baba Yaga) e tercos (os cortes na barra de vida da Hidra)
-  const chefeSinal = x => { if (!J || !J.chefe) return; const c = J.chefe; if (c.sinal && c.sinal.k === "costas" && !x) c.virou = performance.now(); if (x && x.k === "lua" && !(c.sinal && c.sinal.k === "lua")) c.noite = performance.now(); c.sinal = x; };
+  const chefeSinal = x => { if (!J || !J.chefe) return; const c = J.chefe; if (c.sinal && c.sinal.k === "costas" && !x) c.virou = performance.now(); if (x && x.k === "lua" && !(c.sinal && c.sinal.k === "lua")) c.noite = performance.now(); if (!!(x && x.k === "mergulho") !== !!(c.sinal && c.sinal.k === "mergulho")) c.mergulhou = performance.now(); c.sinal = x; };
+  const chefeUrra = () => { if (J && J.chefe) J.chefe.grito = performance.now(); };   // a Banshee, no meio da rodada
   function desenhaAstro(g, lua, x, y, r) {   // o disco do sol ou a lua, atrás do chefão, em pixel
     const p = Math.max(2, Math.round(r / 26)); for (let v = -44; v <= 44; v++) for (let u = -44; u <= 44; u++) { const d = Math.hypot(u, v), a = Math.atan2(v, u); let cor = null;
       if (lua) { if (d < 26) { const s = Math.hypot(u - 10, v + 5) < 22, m = Math.hypot(u + 12, v - 8) < 4 || Math.hypot(u + 18, v + 6) < 3 || Math.hypot(u + 5, v - 18) < 3; cor = s ? "#2a3560" : d > 24 ? "#8fa4d8" : m ? "#b8c6ea" : u + v < -12 ? "#ffffff" : "#dfe8ff"; } else if (d < 30 && (u + v) % 3 === 0) cor = "#6f86c8"; }
@@ -863,42 +867,86 @@
   }
   const astros = {};   // o sol e a lua ficam guardados prontos (redesenhar 7 mil quadradinhos por quadro pesa no celular)
   function poeAstro(g, lua, x, y, r) { const k = (lua ? "l" : "s") + r; if (!astros[k]) { for (const i in astros) if (i[0] === k[0]) delete astros[i]; const c = astros[k] = document.createElement("canvas"); c.width = c.height = r * 4; desenhaAstro(c.getContext("2d"), lua, r * 2, r * 2, r); } g.drawImage(astros[k], Math.round(x - r * 2), Math.round(y - r * 2)); }
+  // RÁ: o sol da rodada nasce de um lado, para no disco da cabeça dele no meio do tempo (é a hora de jogar) e se põe do outro
+  function solDoRa(g, S, cx, by, bw, bh, agora) {
+    const f = (agora - S.t0) / S.T, meio = (S.de + S.ate) / 2, alto = f >= S.de && f < S.ate, d = f - meio, L = (S.ate - S.de) / 2, lado = Math.min(bw * .5, W * .43), fora = Math.min(1, Math.max(0, (Math.abs(d) - L) / (d < 0 ? S.de : 1 - S.ate))), a = fora * 1.571;
+    if (f <= 0 || f >= 1) return; const x = cx + Math.sign(d) * Math.sin(a) * lado, y = by + bh * (.128 + .5 * (1 - Math.cos(a))), r = bh * (alto ? .078 : .056), roda = (R, cor) => { g.fillStyle = cor; g.beginPath(); g.arc(x, y, R, 0, Math.PI * 2); g.fill(); };
+    g.save(); g.globalAlpha = Math.min(1, f * 14, (1 - f) * 14); g.globalCompositeOperation = "lighter"; const R = r * (alto ? 5 : 2.6), h = g.createRadialGradient(x, y, 0, x, y, R); h.addColorStop(0, "rgba(255,200,90,.9)"); h.addColorStop(.4, `rgba(255,140,40,${alto ? .4 : .3})`); h.addColorStop(1, "rgba(255,120,20,0)"); g.fillStyle = h; g.fillRect(x - R, y - R, R * 2, R * 2); g.globalCompositeOperation = "source-over";
+    if (alto) for (const [k, cor] of [[1, "#7a2404"], [.86, "#ffe27a"]]) for (let i = 0; i < 16; i++) { const q = i / 16 * Math.PI * 2 + (OP.reduz ? 0 : agora / 2600), l = r * (i % 2 ? 1.75 : 2.5) * (OP.reduz ? 1 : 1 + .08 * Math.sin(agora / 120 + i * 2)) * (.5 + k * .5), w = .13 * k; g.fillStyle = cor; g.beginPath(); g.moveTo(x + Math.cos(q - w) * r, y + Math.sin(q - w) * r); g.lineTo(x + Math.cos(q) * l, y + Math.sin(q) * l); g.lineTo(x + Math.cos(q + w) * r, y + Math.sin(q + w) * r); g.fill(); }
+    roda(r * 1.16, "#7a2404"); roda(r, alto ? "#ffb42c" : "#ff7a1c"); roda(r * .8, alto ? "#ffec9c" : "#ffb43c"); roda(r * .5, alto ? "#ffffff" : "#ffe49a"); g.restore();
+  }
+  // a água onde o monstro mergulhou: rodelas de espuma que se abrem e bolhas subindo
+  function espumaMergulho(g, x, y, w, f, agora) {
+    const q = v => Math.round(v / P) * P; g.save(); g.globalCompositeOperation = "source-over";
+    for (let i = 0; i < 4; i++) { const a = OP.reduz ? i / 4 : (agora / 2400 + i / 4) % 1, rx = w * (.16 + .42 * a), n = Math.max(20, Math.round(rx / P / .7)); g.globalAlpha = f * (1 - a) * .85; g.fillStyle = i % 2 ? "#cfe6e4" : "#f4ffff"; for (let j = 0; j < n; j++) { if ((j * 7 + i) % 5 === 0) continue; const t = j / n * Math.PI * 2; g.fillRect(q(x + Math.cos(t) * rx), q(y + Math.sin(t) * rx * .2), P * 2, P); } }
+    [[-.24, .1], [.21, .05], [.49, .07]].forEach(([o, l], k) => { const m = Math.round(w * l / P); for (let j = -m; j <= m; j++) { const c = Math.sqrt(1 - (j / (m + 1)) ** 2), b = OP.reduz ? 0 : Math.sin(agora / 260 + j * .9 + k); g.globalAlpha = f; g.fillStyle = j % 3 ? "#eafcff" : "#9cc8cc"; g.fillRect(q(x + w * o + j * P), q(y + c * w * l * .28 + b * P * .6) - P, P * 1.2, P * 2); } });   // o colarinho de espuma no pescoço, no arpão e no rabo
+    for (let i = 0; i < 12; i++) { const a = OP.reduz ? sorte(i, 5) : (agora / 1500 + sorte(i, 5)) % 1; g.globalAlpha = f * (1 - a) * .9; g.fillStyle = "#e8fbff"; const l = P * (1 + i % 3 * .5); g.fillRect(q(x + (sorte(i, 6) - .5) * w * .5), q(y - a * w * .08), l, l); }
+    g.restore();
+  }
+  // o grito da Banshee: argolas que saem da boca e varrem a sala
+  function ondasDoGrito(g, x, y, R, f) {
+    g.save(); g.globalCompositeOperation = "lighter"; for (let i = 0; i < 5; i++) { const a = f * 1.5 - i * .12; if (a <= 0 || a >= 1) continue; g.globalAlpha = (1 - a) * .6; g.strokeStyle = i % 2 ? "#7cffdc" : "#dffff6"; g.lineWidth = P * (1 + 3 * (1 - a)); g.beginPath(); g.ellipse(x, y, R * a, R * a * .72, 0, 0, Math.PI * 2); g.stroke(); } g.restore();
+  }
   function desenhaSinal(g, S, bx, by, bw, bh, kk, agora) {
     if (S.k === "sono") for (let i = 0; i < 3; i++) { const f = OP.reduz ? .25 + i * .25 : (agora / 2600 + i / 3) % 1; g.globalAlpha = Math.min(1, f * 5) * (1 - f * f); texto(g, "Z", bx + bw * (.66 + f * .2) + Math.sin(f * 9 + i) * 5 * P, by + bh * (.2 - f * .24), Math.round(bh * (.07 + f * .07)), "#bfe0ff", true); }
+    if (S.k === "zenite") solDoRa(g, S, bx + bw / 2, by, bw, bh, agora);
     if (S.k === "letra") { const x = bx + 107 * kk, y = by + 25 * kk, l = 8.4 * kk, v = OP.reduz ? 1 : .8 + .2 * Math.sin(agora / 260); g.globalAlpha = 1; g.fillStyle = "#2a1a08"; g.fillRect(Math.round(x - l), Math.round(y - l), Math.round(l * 2), Math.round(l * 2)); g.fillStyle = `rgba(255,${Math.round(190 * v + 20)},87,1)`; g.fillRect(Math.round(x - l + kk), Math.round(y - l + kk), Math.round(l * 2 - 2 * kk), Math.round(l * 2 - 2 * kk)); texto(g, S.v, x, y + kk * .4, Math.round(l * 1.7), "#2a1008", false); }
     g.globalAlpha = 1;
   }
   function desenhaChefe(g, agora) {
-    const c = J.chefe; if (!c || !window.MASM_CHEFE) return; const b = window.MASM_CHEFE.imagens(J.andar, c.tipo), B = chefeCaixa(), preso = c.gelo && !c.gelo.fim && !c.fim, reduz = OP.reduz, t = agora - c.t0, idC = window.MASM_CHEFE.doAndar(J.andar, c.tipo).id, ato = atoAgora(c, idC, agora);
-    const vindo = reduz || (c.mesa && window.MASM_ATO && window.MASM_ATO.tem(idC)) ? 1 : Math.max(0, Math.min(1, (t - URRO) / 250)), sai = c.fim ? Math.min(1, (agora - c.fim) / 1100) : 0, bote = c.fim && !c.win;
+    const c = J.chefe; if (!c || !window.MASM_CHEFE) return; const b = window.MASM_CHEFE.imagens(J.andar, c.tipo), B = chefeCaixa(), preso = c.gelo && !c.gelo.fim && !c.fim, reduz = OP.reduz, t = agora - c.t0, idC = window.MASM_CHEFE.doAndar(J.andar, c.tipo).id, ato = atoAgora(c, idC, agora), dv = divino(idC);
+    const vindo = reduz || (c.mesa && window.MASM_ATO && (divino(idC) || window.MASM_ATO).tem(idC)) ? 1 : Math.max(0, Math.min(1, (t - URRO) / 250)), sai = c.fim ? Math.min(1, (agora - c.fim) / 1100) : 0, bote = c.fim && !c.win;
     const alvoP = Math.max(0, Math.min(1, ((c.fim || agora) - (c.r0 || c.t0)) / (c.dur || 32000))); c.perto += (alvoP - c.perto) * 0.12; c.topo += Math.abs(c.alvo - c.topo) < 1 ? c.alvo - c.topo : (c.alvo - c.topo) * 0.18;
-    const perto = reduz ? 0 : c.perto, ciclo = (t - URRO) % 6500, ataca = !c.fim && c.ataque && agora - c.ataque < 620 ? (agora - c.ataque) / 620 : 0, gp = golpeAgora(agora), gf = gp ? agora - gp.t0 : 0, solta = gp && gf > window.MASM_GOLPE.PREPARA * 0.8 && gf < window.MASM_GOLPE.IMPACTO + 350, urra = !c.fim && t > URRO && (gp ? !!solta : ciclo < 900 || ataca > 0);
+    const perto = reduz ? 0 : c.perto, ciclo = (t - URRO) % 6500, ataca = !c.fim && c.ataque && agora - c.ataque < 620 ? (agora - c.ataque) / 620 : 0, gp = golpeAgora(agora), gf = gp ? agora - gp.t0 : 0, solta = gp && gf > window.MASM_GOLPE.PREPARA * 0.8 && gf < window.MASM_GOLPE.IMPACTO + 350, urra = !c.fim && t > URRO && (gp ? !!solta : ciclo < 900 || ataca > 0 || agora - c.grito < 1300);
     const morde = bote ? Math.sin(Math.min(1, sai / 0.75) * Math.PI / 2) : ataca ? Math.sin(ataca * Math.PI) * 0.8 : 0, some = c.fim ? (c.win ? 1 - sai : sai < 0.75 ? 1 : (1 - sai) / 0.25) : 1;
-    const deita = W > H, esc = 1 + perto * (deita ? 0.06 : 0.13) + (reduz ? 0 : morde * 0.4) + (urra && !gp && !reduz ? 0.05 * Math.sin(ciclo / 900 * Math.PI) : 0) + (gp && !reduz ? (solta ? 0.07 : -0.05 * Math.sin(Math.min(1, gf / window.MASM_GOLPE.PREPARA) * Math.PI)) : 0), alt = B.alt * esc, k = alt / b.img.height, w = b.img.width * k, kk = k * 4;   // kk = 1 pixel do desenho na tela (a imagem vem 4 vezes maior)
+    const deita = W > H, esc = 1 + perto * (dv ? 0.03 : deita ? 0.06 : 0.13) + (reduz ? 0 : morde * 0.4) + (urra && !gp && !reduz ? 0.05 * Math.sin(ciclo / 900 * Math.PI) : 0) + (gp && !reduz ? (solta ? 0.07 : -0.05 * Math.sin(Math.min(1, gf / window.MASM_GOLPE.PREPARA) * Math.PI)) : 0), alt = B.alt * esc, k = alt / b.img.height, w = b.img.width * k, kk = k * (b.zoom || 4);   // kk = 1 pixel do desenho na tela (a imagem vem 4 vezes maior; a dos deuses, 3)
     const gol = (agora - c.golpe) / 260, dor = gol < 1; let x = B.x, y = B.base + perto * H * (deita ? 0.008 : 0.012) + morde * H * 0.05;   // avança pouco: os pés não podem sumir atrás da toupeira
-    if (!reduz) { if (dor) x += Math.sin(gol * 22) * P * 2; if (urra) x += Math.sin(agora / 18) * P; if (!c.fim && !preso) y += Math.sin(agora / 420) * P; if (c.win && c.fim && !ato) { y += sai * B.alt * 0.35; x += Math.sin(agora / 20) * P * 2 * (1 - sai); } }
-    g.fillStyle = `rgba(4,0,6,${((reduz ? 0.25 : 0.55 - vindo * 0.3) + perto * 0.05) * some})`; g.fillRect(0, 0, W, H);   // a sala no escuro
+    if (!reduz) { if (dor) x += Math.sin(gol * 22) * P * 2; if (urra) x += Math.sin(agora / 18) * P; if (!c.fim && !preso) y += dv ? Math.sin(agora / 900) * B.alt * 0.012 - B.alt * 0.008 : Math.sin(agora / 420) * P; if (c.win && c.fim && !ato) { y += sai * B.alt * 0.35; x += Math.sin(agora / 20) * P * 2 * (1 - sai); } }
+    if (!dv) { g.fillStyle = `rgba(4,0,6,${((reduz ? 0.25 : 0.55 - vindo * 0.3) + perto * 0.05) * some})`; g.fillRect(0, 0, W, H); }   // a sala no escuro
     if (c.sinal && c.sinal.k === "lua" && !c.fim) {   // na rodada de lua do Quetzalcóatl vira noite
       const f = reduz ? 1 : Math.min(1, (agora - (c.noite || 0)) / 900); g.fillStyle = `rgba(6,10,52,${.62 * f})`; g.fillRect(0, 0, W, H);
       for (let i = 0; i < 40; i++) { g.globalAlpha = f * (.35 + .5 * sorte(i, 83)) * (reduz ? 1 : .7 + .3 * Math.sin(agora / 500 + i)); g.fillStyle = i % 5 ? "#dfe8ff" : "#9fc0ff"; const l = i % 7 ? P : 2 * P; g.fillRect(q(sorte(i, 81) * W), q(sorte(i, 82) * H * .4), l, l); } g.globalAlpha = 1; if (J.C.lugar) window.MASM_ARTE.bandeira(g, J.A, J.lay, J.andar, OP.tr); }
     const bx = Math.round(x - w / 2), by = Math.round(y - alt), bw = Math.round(w), bh = Math.round(alt); c.caixa = { x: bx, y: by, w: bw, h: bh };
+    if (ato && dv) { dv.desenha(g, ato.ato, idC, ato.f, b, c.caixa, P, W, H, agora); if (J.C.lugar && (c.fim || ato.f > 1500)) window.MASM_ARTE.bandeira(g, J.A, J.lay, J.andar, OP.tr); return; }
     if (ato) { window.MASM_ATO.desenha(g, ato.ato, idC, ato.f, b, c.caixa, P, W, H); return; }
     if (some > 0) {
-      g.save(); g.imageSmoothingEnabled = true; g.imageSmoothingQuality = "high"; g.globalAlpha = 0.5 * some * vindo; g.fillStyle = "#000"; g.fillRect(Math.round(B.x - w * 0.4), Math.round(y - P), Math.round(w * 0.8), 3 * P);
+      const pres = dv && { agora, caixa: c.caixa, P, W, H, b, some, reduz, forca: perto, carga: gp && !reduz ? Math.min(1, gf / window.MASM_GOLPE.IMPACTO) * Math.max(0, 1 - Math.max(0, gf - window.MASM_GOLPE.IMPACTO) / 700) : 0 };
+      if (dv) { dv.tras(g, idC, pres); if (J.C.lugar) window.MASM_ARTE.bandeira(g, J.A, J.lay, J.andar, OP.tr); }
+      g.save(); g.imageSmoothingEnabled = true; g.imageSmoothingQuality = "high"; g.globalAlpha = 0.5 * some * vindo; g.fillStyle = "#000"; if (!dv && idC !== "lagoness") g.fillRect(Math.round(B.x - w * 0.4), Math.round(y - P), Math.round(w * 0.8), 3 * P);
+      if (c.sinal && c.sinal.k === "zenite" && !c.fim) { const f = (agora - c.sinal.t0) / c.sinal.T, a = Math.min(1, Math.max(0, Math.min(f - c.sinal.de + .012, c.sinal.ate - f) * 60)); if (a > 0) { g.save(); g.globalAlpha = .5 * a; g.fillStyle = "#3c0c00"; g.fillRect(0, 0, W, H); g.restore(); } }   // com o sol no alto, tudo em volta escurece
       if (c.sinal && (c.sinal.k === "sol" || c.sinal.k === "lua") && !c.fim) { g.globalAlpha = .9 * vindo; poeAstro(g, c.sinal.k === "lua", bx + bw / 2, by + bh * .3, Math.round(bh * .2)); }
       if (vindo < 1) { g.globalAlpha = Math.min(1, t / 160); g.drawImage(b.sombra, bx, by, bw, bh); }
       const torce = gp && !reduz ? window.MASM_GOLPE.corpo(gp.id, gf) : 0; if (torce) { g.save(); g.translate(x, y); g.transform(1, 0, torce, 1, 0, 0); g.translate(-x, -y); }
-      const vira = !c.fim && b.tras ? (reduz || !c.virou ? 1 : Math.min(1, (agora - c.virou) / 460)) : 1, atras = !c.fim && b.tras && ((c.sinal && (c.sinal.k === "costas" || c.sinal.k === "sono")) || (c.virou && vira < .5)), fino = vira < 1 ? Math.max(.04, Math.abs(Math.cos(vira * Math.PI))) : 1; if (fino < 1) { g.save(); g.translate(x, 0); g.scale(fino, 1); g.translate(-x, 0); }   // a casa da Baba Yaga virando de frente (e o Cérbero dormindo)
+      const fechou = c.sinal && c.sinal.k === "olho" && !c.fim && !window.MASM_POKER.olhoAberto((agora - c.sinal.t0) / 1000);   // o Basilisco de olho fechado
+      // o monstro do lago Ness mergulhado: só o pescoço fica pra fora, e na hora de atacar ele sobe de novo
+      if (gp && c.sinal && c.sinal.k === "mergulho") chefeSinal(null);
+      const mT = reduz || !c.mergulhou ? 1 : Math.min(1, (agora - c.mergulhou) / 850), mS = mT * mT * (3 - 2 * mT), funda = c.fim || !c.mergulhou ? 0 : c.sinal && c.sinal.k === "mergulho" ? mS : 1 - mS, agua = Math.round(y - alt * 0.03); if (funda > 0) { g.save(); g.beginPath(); g.rect(0, 0, W, agua); g.clip(); g.translate(0, Math.round(alt * 0.47 * funda)); }
+      const vira = !c.fim && b.tras ? (reduz || !c.virou ? 1 : Math.min(1, (agora - c.virou) / 460)) : 1, atras = !c.fim && b.tras && (fechou || (c.sinal && (c.sinal.k === "costas" || c.sinal.k === "sono")) || (c.virou && vira < .5)), fino = vira < 1 ? Math.max(.04, Math.abs(Math.cos(vira * Math.PI))) : 1; if (fino < 1) { g.save(); g.translate(x, 0); g.scale(fino, 1); g.translate(-x, 0); }   // a casa da Baba Yaga virando de frente (e o Cérbero dormindo)
       g.globalAlpha = some * vindo; g.drawImage(atras ? (Math.floor(agora / 520) % 2 && !reduz ? b.tras2 : b.tras) : (dor && gol < 0.5) || (c.win && c.fim && Math.floor(sai * 12) % 2) ? b.branco : (gp && !reduz && b[window.MASM_GOLPE.braco(gp.id, gf)]) || (urra || bote || dor || (c.win && c.fim) ? b.aberta : !reduz && !preso && Math.floor(agora / 520) % 2 ? b.img2 : b.img), bx, by, bw, bh); if (fino < 1) g.restore(); if (torce) g.restore();
       if (c.gelo) { desenhaGelo(g, c, B.x, y, w, agora); g.globalAlpha = 1; }
       // o brilho dos olhos: pulsa, e no começo é a única luz da sala
       g.globalCompositeOperation = "lighter"; const pulsa = (0.75 + 0.25 * Math.sin(agora / 240)) * some * Math.min(1, t / 300);
-      if (!(c.sinal && (c.sinal.k === "sono" || c.sinal.k === "costas") && !c.fim)) b.olhos.forEach(([ox, oy, r]) => { const ex = bx + (ox + 1) * kk, ey = by + (oy + 1) * kk, rr = r * kk * (vindo < 1 ? 1.5 : 1.15), h = g.createRadialGradient(ex, ey, 0, ex, ey, rr); h.addColorStop(0, `rgba(${b.luz},${0.32 * pulsa})`); h.addColorStop(0.35, `rgba(${b.luz},${0.12 * pulsa})`); h.addColorStop(1, `rgba(${b.luz},0)`);
+      if (!fechou && !(c.sinal && (c.sinal.k === "sono" || c.sinal.k === "costas") && !c.fim)) b.olhos.forEach(([ox, oy, r]) => { const ex = bx + (ox + 1) * kk, ey = by + (oy + 1) * kk, rr = r * kk * (vindo < 1 ? 1.5 : 1.15), h = g.createRadialGradient(ex, ey, 0, ex, ey, rr); h.addColorStop(0, `rgba(${b.luz},${0.32 * pulsa})`); h.addColorStop(0.35, `rgba(${b.luz},${0.12 * pulsa})`); h.addColorStop(1, `rgba(${b.luz},0)`);
         g.globalAlpha = 1; g.fillStyle = h; g.fillRect(ex - rr, ey - rr, 2 * rr, 2 * rr); });
-      g.globalCompositeOperation = "source-over"; if (c.sinal && !c.fim) desenhaSinal(g, c.sinal, bx, by, bw, bh, kk, agora);
+      if (funda > 0) { g.restore(); espumaMergulho(g, x, agua, w, funda, agora); }
+      if (!reduz && c.grito && agora - c.grito < 1300 && !c.fim) ondasDoGrito(g, x, by + bh * 0.24, Math.max(W, H) * 0.7, (agora - c.grito) / 1300);
+      g.globalCompositeOperation = "source-over"; if (dv) { g.globalAlpha = 1; dv.frente(g, idC, pres); } if (c.sinal && !c.fim) desenhaSinal(g, c.sinal, bx, by, bw, bh, kk, agora);
       g.restore();
     }
     if (c.win && c.fim) for (let i = 0; i < 26; i++) { const a = sorte(i, 71) * Math.PI * 2, r = sai * B.alt * (0.3 + sorte(i, 72) * 0.7); g.globalAlpha = 1 - sai; g.fillStyle = ["#ffd257", "#ff5a36", "#fff6e0"][i % 3]; g.fillRect(q(B.x + Math.cos(a) * r), q(B.base - B.alt * 0.5 + Math.sin(a) * r), 2 * P, 2 * P); } g.globalAlpha = 1;
+  }
+  // chegou um DEUS (28/12): uma faixa com o nome dele no lugar da barra de vida, sem tapar a entrada. A barra aparece quando a faixa fecha
+  const DEUS_MS = 2600;
+  function faixaDeus(g, B, t, so) {   // so = uma linha só (o aviso ou o nome), pra não cobrir a cabeça de quem é grande
+    const fs = B.fs, w = Math.max(B.barra.w * 1.25, fs * 20), h = fs * (so ? 2.3 : 3.7), x = W / 2 - w / 2, y = B.topo - 2, v = OP.reduz ? 1 : Math.min(1, t / 220, (DEUS_MS - t) / 260), nome = String(OP.tr("mChefe_" + window.MASM_CHEFE.doAndar(J.andar, J.chefe.tipo).id)); if (v <= 0) return;
+    g.save(); g.translate(W / 2, y + h / 2); g.scale(1, v); g.translate(-W / 2, -y - h / 2); const L = g.createLinearGradient(x, 0, x + w, 0); [[0, 0], [0.22, 0.9], [0.78, 0.9], [1, 0]].forEach(([p, a]) => L.addColorStop(p, `rgba(26,14,4,${a})`)); g.fillStyle = L; g.fillRect(x, y, w, h);
+    const O = g.createLinearGradient(x, 0, x + w, 0); [[0, 0], [0.25, 1], [0.75, 1], [1, 0]].forEach(([p, a]) => O.addColorStop(p, `rgba(217,164,65,${a})`)); g.fillStyle = O; g.fillRect(x, y, w, 2); g.fillRect(x, y + h - 2, w, 2);
+    if (so) texto(g, so === "nome" ? nome : OP.tr("mDeus"), W / 2, y + h * 0.55, Math.round(fs * (so !== "nome" ? 1.15 : nome.length > 11 ? 1.6 : 1.95)), so === "nome" ? "#ffd257" : "#f3e8cf", true); else { texto(g, OP.tr("mDeus"), W / 2, y + fs * 0.95, Math.round(fs * 0.86), "#f3e8cf", true); texto(g, nome, W / 2, y + fs * 2.45, Math.round(fs * (nome.length > 11 ? 1.6 : 1.95)), "#ffd257", true); } g.restore();
+  }
+  // a barra de vida dos deuses: moldura de ouro com uma pedra em cada ponta, na cor da força dele
+  function molduraDeus(g, b, luz) {
+    const e = 4; [[e + 2, "#120c08"], [e, "#7a4310"], [e - 1, "#dba032"], [1, "#3c1f08"]].forEach(([k, cor]) => { g.fillStyle = cor; g.fillRect(b.x - k, b.y - k, b.w + 2 * k, b.h + 2 * k); }); g.fillStyle = "#fff0a8"; g.fillRect(b.x - e + 1, b.y - e + 1, b.w + 2 * e - 2, 1);
+    [b.x - e, b.x + b.w + e].forEach(x => { const y = b.y + b.h / 2, r = b.h * 0.5 + 8; [[r + 2, "#120c08"], [r, "#7a4310"], [r - 1.5, "#ffd257"], [r * 0.6, "#3c1f08"], [r * 0.48, `rgb(${luz})`], [r * 0.2, "#ffffff"]].forEach(([k, cor]) => { g.fillStyle = cor; g.beginPath(); g.moveTo(x, y - k); g.lineTo(x + k, y); g.lineTo(x, y + k); g.lineTo(x - k, y); g.fill(); }); });
   }
   function desenhaLuta(g, agora) {   // por cima de tudo: pedras voando, o número do dano e a barra de vida
     const c = J.chefe; if (!c || !window.MASM_CHEFE) return; const B = chefeCaixa(), alvoY = B.base - B.alt * 0.55, VOO = OP.reduz ? 1 : 380;
@@ -909,10 +957,14 @@
       const d = (agora - t.t0 - VOO) / 900; g.globalAlpha = 1 - d * d; texto(g, "-" + t.dano, B.x + (x0 - B.x) * 0.35, alvoY - d * B.alt * 0.4, Math.round(B.fs * 1.9), t.cor, true); g.globalAlpha = 1; });
     if (c.fim && agora - c.fim > 900) return;
     c.visto += (c.hp - c.visto) * 0.15; const b = B.barra, f = Math.max(0, c.hp / c.max), fv = Math.max(f, c.visto / c.max);
-    texto(g, `${String(OP.tr("mChefe_" + window.MASM_CHEFE.doAndar(J.andar, c.tipo).id))} · ${Math.round(c.hp)}/${c.max}`, W / 2, B.topo + B.fs / 2 + 2, B.fs, "#ffd257", true);
-    g.fillStyle = "#121014"; g.fillRect(b.x - 2, b.y - 2, b.w + 4, b.h + 4); g.fillStyle = "#3a1a1c"; g.fillRect(b.x, b.y, b.w, b.h); g.fillStyle = "#fff0b0"; g.fillRect(b.x, b.y, Math.round(b.w * fv), b.h);
-    g.fillStyle = "#ff3b3b"; g.fillRect(b.x, b.y, Math.round(b.w * f), b.h); g.fillStyle = "rgba(255,255,255,.28)"; g.fillRect(b.x, b.y, Math.round(b.w * f), Math.max(2, b.h >> 2));
+    const dv = divino(), espera = dv && !OP.reduz ? 1500 : 0, chega = agora - c.t0;   // quem tem chegada grande: primeiro o aviso, e o nome só quando ele aparece
+    if (c.deus && chega < DEUS_MS + espera) return chega < espera ? faixaDeus(g, B, DEUS_MS - Math.max(espera - chega, chega < 220 ? DEUS_MS - chega : 0), "aviso") : faixaDeus(g, B, chega - espera, dv && "nome");
+    const nome = `${String(OP.tr("mChefe_" + window.MASM_CHEFE.doAndar(J.andar, c.tipo).id))} · ${Math.round(c.hp)}/${c.max}`, yNome = dv ? b.y + b.h / 2 + 1 : B.topo + B.fs / 2 + 2;   // nos deuses o nome vai dentro da barra, pra sobrar mais altura pra eles
+    const escreve = () => { g.font = FONTE(B.fs, true); g.textAlign = "center"; g.textBaseline = "middle"; g.lineJoin = "round"; g.lineWidth = 4; g.strokeStyle = "#120c08cc"; g.strokeText(nome, W / 2, yNome); texto(g, nome, W / 2, yNome, B.fs, dv ? "#fff6d8" : "#ffd257", true); }; if (!dv) escreve();   // com contorno, pra ler até em cima da lua cheia
+    if (dv) molduraDeus(g, b, dv.luz(window.MASM_CHEFE.doAndar(J.andar, c.tipo).id)); else { g.fillStyle = "#121014"; g.fillRect(b.x - 2, b.y - 2, b.w + 4, b.h + 4); } g.fillStyle = "#3a1a1c"; g.fillRect(b.x, b.y, b.w, b.h); g.fillStyle = "#fff0b0"; g.fillRect(b.x, b.y, Math.round(b.w * fv), b.h);
+    g.fillStyle = c.deus ? "#f2a01e" : "#ff3b3b"; g.fillRect(b.x, b.y, Math.round(b.w * f), b.h); g.fillStyle = "rgba(255,255,255,.28)"; g.fillRect(b.x, b.y, Math.round(b.w * f), Math.max(2, b.h >> 2));
     if (c.sinal && c.sinal.k === "tercos") { g.fillStyle = "#121014"; [1, 2].forEach(i => g.fillRect(Math.round(b.x + b.w * i / 3) - 1, b.y, 3, b.h)); }
+    if (dv) escreve();
   }
 
   function quadroJuntos(g, agora, fp) {
@@ -962,6 +1014,7 @@
     });
     if (J.chefe && J.chefe.mira && !J.chefe.fim) J.chefe.mira.L.forEach(a => { const j = J.jog.find(x => x.u === a.u); if (j && j.vivo) marcaMira(g, j, a.ok, agora - J.chefe.mira.t0); });
     if (gp && J.chefe.caixa) window.MASM_GOLPE.desenha(g, gp.id, agora - gp.t0, J.chefe.caixa, alvosGp, P, reduz, window.MASM_CHEFE.imagens(J.andar, J.chefe.tipo));
+    if (gp && J.chefe.caixa && divino(gp.id)) divino(gp.id).golpe(g, gp.id, agora - gp.t0, { caixa: J.chefe.caixa, W, H, agora, b: window.MASM_CHEFE.imagens(J.andar, J.chefe.tipo), alvos: alvosGp, reduz });
     if (J.V) window.MASM_VIDA.luz(g, J.V, agora, J.jog.filter(j => j.vivo && !(P2 && j.entra != null)).map(j => ({ x: j.x, y: j.y - j.escala * 0.7 })), J.chefe ? chefeCaixa().vao * 0.75 : 0);
     if (P2 && fp != null && !C.lugar) Lp.forEach((p, i) => { const cor = P2.abrem[i]; if (!cor) return; const fa = Math.min(1, fp / 0.35);   // luz da raridade saindo da porta aberta
       g.save(); g.globalCompositeOperation = "lighter"; g.fillStyle = cor; const fx = arco(p.w, p.h, 3 * P);
@@ -1023,5 +1076,5 @@
   window.MASM_CENA = { SALAS, salaDoAndar, danoDaSala, layout, portaNoPonto, fileiraCoracoes,
     opcoes, monta: montaComEntrada, mostra: on => { mostra(on); if (on) liga(); }, ativa, redimensiona, desenhaSala, desenhaCastelo,
     novaPartida, portas, abre, dano, fecha, apaga, entrada, assistir, para, sala: () => SALA_ATUAL,
-    ladoLivre, deitada, chefeTopo, chefeVida, chefeGolpe, chefeCai, chefeFim, chefeVolta, chefeRodada, chefeAtaca, chefeMira, chefeGelo, chefeSinal, chefeDiz, andar, estado, evento, passa, juntos, quadroJuntos: () => quadroJuntos(), desce, lugaresElevador, tipo: () => CENA.tipo };
+    ladoLivre, deitada, chefeTopo, chefeVida, chefeGolpe, chefeCai, chefeFim, chefeVolta, chefeRodada, chefeAtaca, chefeMira, chefeGelo, chefeSinal, chefeUrra, chefeDiz, andar, estado, evento, passa, juntos, quadroJuntos: () => quadroJuntos(), desce, lugaresElevador, tipo: () => CENA.tipo };
 })();

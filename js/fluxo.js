@@ -95,6 +95,7 @@ function erroResp(txt){ $("msg").textContent = txt; SOM.erro(); vib(30); const b
 async function submit(e){
   e.preventDefault(); if (mode === "vel") return velEnvia(); if (mode !== "ask") return;
   const v = $("ans").value; if (!normKey(v)) return;
+  if (race && RACE && RACE.mesa) mesaQual(v);   // no Brahma são duas perguntas
   let a = acha(v, curQ) || raraOk(v, curQ);
   if (!a && podeConferir(curQ)) {   // não está na lista: confere online (o relógio para enquanto isso)
     const Q = curQ; mode = "check"; $("msg").textContent = tr("checking"); $("ans").readOnly = true; $("bar").classList.add("checando");
