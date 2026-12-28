@@ -6515,33 +6515,7076 @@ mx_jogo_pc_xbox_l_r
 >e Rainbow Six Siege; RuneScape; Ragnarök Online
 mx_jogo_pc_xbox_l_p
 >e Perfect World; Point Blank; Pinball 3D Space Cadet
+
+# ---- 27/12: refino 3. Todas as perguntas revisadas: respostas óbvias que o jogo recusava, apelidos e as raras de verdade como ULTRA
+ge_americas
++l São Martinho; São Bartolomeu; São Pedro e Miquelão; Ilhas Virgens Britânicas; Ilhas Virgens Americanas
++u Saba; Santo Eustáquio; Geórgia do Sul
+ge_asia
++r Emirados Árabes Unidos|Dubai; Arábia Saudita|Arábia
++e Egito; Hong Kong; Macau
+ge_bandestrela
++e Paraguai; Porto Rico; Curaçao; Aruba; Palestina
++l Eslovênia; Moldávia; Croácia; Ilhas Cook; Saara Ocidental
+>u Comores; Micronésia; Tajiquistão; Ilhas Salomão; São Cristóvão e Névis
+ge_bandsollua
++l Moldávia; Croácia; Bolívia; Nova Caledônia
+ge_bandtres
++e Azerbaijão; Camboja; Palestina; Jordânia; Kuwait; Emirados Árabes Unidos; Bahamas; Afeganistão; Sudão do Sul; Guiné-Bissau; Tailândia; Costa Rica
++m Uzbequistão; Lesoto; Mauritânia; Omã; São Tomé e Príncipe; Saara Ocidental; Curdistão
+>u Tajiquistão; Malawi; Laos; São Vicente e Granadinas; Gâmbia
+ge_europa
++e Iugoslávia
++l Gibraltar; Ilhas Faroé; Transnístria
+>u Kosovo; Irlanda do Norte
+ge_frances
++e Marrocos; Argélia; Tunísia; Líbano
++m Maurício|Maurícias; Laos; Camboja; Andorra
+>u Novo Brunswick; Terras Austrais e Antárticas Francesas
+ge_ingles
++e Hong Kong; Porto Rico; Malásia
++m Gibraltar; Bermudas; Eritreia; Brunei; Ilhas Cayman
+>u Malawi; Lesoto; Essuatíni; Granada; Santa Lúcia; Dominica; Antígua e Barbuda; São Vicente e Granadinas; São Cristóvão e Névis; Burundi
+ge_letrabc
++r Coreia do Sul|Coreia; Congo|República do Congo
++m Ceilão; Curaçao
+>u Birmânia; Butão; Brunei; Burundi; Comores
+ge_letramnp
++r Papua-Nova Guiné|Nova Guiné|Papua
++e Pérsia; Porto Rico; País de Gales; Maurício|Ilhas Maurício
++m Macau; Niue
+>u Nauru; Palau; Micronésia
+ge_letrastu
++r São Tomé e Príncipe|São Tomé; Trinidad e Tobago|Trinidad; São Cristóvão e Névis|São Cristóvão
++e União Soviética; Tchecoslováquia; Taiti
++m Tibete; Transnístria
+>u Suazilândia; Tuvalu; Tonga
+ge_nomecomposto
++r Reino Unido|Grã-Bretanha; São Tomé e Príncipe|São Tomé; Emirados Árabes Unidos|Emirados Árabes; Cidade do Vaticano|Santa Sé
++e Porto Rico; Hong Kong; República do Congo; Guiana Francesa
++m Ilhas Maurício; Ilhas Fiji; Ilhas Maldivas; Ilhas Seychelles; Ilhas Cayman; Ilhas Malvinas; Ilhas Virgens
+>u São Cristóvão e Névis; São Vicente e Granadinas; Estados Federados da Micronésia; Ilhas Cook
+ge_rei
++r Emirados Árabes Unidos|Dubai; Reino Unido|Grã-Bretanha
++l Samoa
+>u Ilhas Salomão; Tuvalu; Granada; Santa Lúcia; São Vicente e Granadinas; São Cristóvão e Névis; Antígua e Barbuda
+ge_semcopa
++r Zaire|República Democrática do Congo|RD Congo|Congo; Índias Orientais Holandesas|Indonésia
+ge_semmar
++m Tchecoslováquia; Tibete
++l Ossétia do Sul; Transnístria
+>u Uzbequistão; Turcomenistão; Tajiquistão; Quirguistão; Butão
+mx_ilhapais
++r Reino Unido|Escócia; Maurício|Maurícias
++e Hong Kong; Havaí; Ilhas Cayman; Ilhas Malvinas|Malvinas; Martinica; Guadalupe
++m Guam; Turks e Caicos; Montserrat; Ilha de Man; Zanzibar
+>u Niue; Ilhas Cook; Tokelau
+moedas
++r Peso|Peso argentino|Peso mexicano|Peso chileno|Peso uruguaio|Peso colombiano|Peso cubano|Peso filipino; Dólar|Dólar americano|Dólar canadense|Dólar australiano|Dólar de Hong Kong|Dólar neozelandês|Dólar de Singapura; Libra|Libra egípcia|Libra libanesa; Coroa|Coroa sueca|Coroa norueguesa|Coroa tcheca|Coroa dinamarquesa; Rupia|Rupia indiana|Rupia paquistanesa; Lira|Lira turca; Rial|Rial iraniano; Bolívar|Bolívar soberano; Xelim|Xelim queniano; Dinar|Dinar kuwaitiano; Real|Real brasileiro
++m Marco|Marco bósnio|Marco conversível; Florim|Florim de Aruba; Pataca
+>u Pa'anga; Lilangeni; Loti; Ariary; Ouguiya; Dalasi; Nakfa; Leone; Dobra
+orixas
++r Oxalá|Obatalá; Ossaim|Ossãe|Osanyin|Ossanha; Ibeji|Erê|Erês|Cosme e Damião; Okô|Orixá Okô|Oke; Ogum|Ogum Megê
++m Olokun; Onilé; Ori
++l Egungun; Olossá; Dadá; Axabó
+>u Erinlé; Ayra; Iyá Massê; Baiani; Okô
+hi_imperios
++r Império do Brasil|Império Brasileiro|Brasileiro|Brasil; Império Macedônico|Macedônio|Macedônico; Império Russo|Russo|Rússia; Império Espanhol|Espanhol; Império Português|Português; Império Napoleônico|Napoleônico|Império Francês|Francês; Império Austro-Húngaro|Austro-Húngaro; Império Alemão|Alemão; Império do Japão|Japonês|Império Japonês; Império Babilônico|Babilônico|Babilônia; Império Assírio|Assírio; Império Egípcio|Egípcio|Egito; Império do Mali|Mali; Império Carolíngio|Carolíngio; Império Etíope|Etíope|Etiópia; Império Songai|Songhai|Songai; Império de Gana|Gana; Império Máuria|Máuria; Império Gupta|Gupta; Império Mogol|Mogol; Império Safávida|Safávida; Império Sassânida|Sassânida; Império Parta|Parta; Império Selêucida|Selêucida; Império Khmer|Khmer; Império Hitita|Hitita; Império Acádio|Acádio; Império Austríaco|Austríaco; Dinastia Qing|Qing; Dinastia Ming|Ming; Dinastia Han|Han; Reino do Benin|Benin; Reino Zulu|Zulu; Império Ashanti|Ashanti; Império Holandês|Holandês; Império Huno|Huno|Hunos; Império Mexicano|Mexicano; Império Búlgaro|Búlgaro; Império Seljúcida|Seljúcida; Califado Omíada|Omíada; Califado Abássida|Abássida; Império Timúrida|Timúrida; Reino de Axum|Axum; Império Latino|Latino; Império de Trebizonda|Trebizonda; Império Coreano|Coreano; Império Kanem-Bornu|Kanem-Bornu; Império Vijayanagara|Vijayanagara; Império Chola|Chola; Império Almorávida|Almorávida; Império Almóada|Almóada; Império Haitiano|Haitiano; Império Centro-Africano|Centro-Africano; Império Bizantino|Romano do Oriente|Império Romano do Oriente; Império Romano|Romano do Ocidente
++r Império Maia|Maia; Império Chinês|Chinês|China; Império Cartaginês|Cartaginês|Cartago; Império Italiano|Italiano; Terceiro Reich|Alemanha Nazista|Império Nazista; Império Grego|Grego
++e Império Belga|Belga; Dinastia Tang|Tang; Dinastia Yuan|Yuan; Império Sueco|Sueco; Império Viking|Viking; Império Sumério|Sumério; Império Colonial Dinamarquês|Dinamarquês; Horda Dourada; Império Medo|Medo; Reino de Kush|Kush|Império Kushita; Império Lunda|Lunda
++m Império de Oyo|Oyo; Império Monomotapa|Monomotapa; Califado Fatímida|Fatímida; Império Aiúbida|Aiúbida; Califado de Sokoto|Sokoto; Dinastia Qajar|Qajar|Império Qajar; Império Ptolomaico|Ptolomaico; Império Vietnamita|Vietnamita
+ge_extintos
++r Império Persa; Império Russo; Império Português; Império Egípcio; Alemanha Nazista|Terceiro Reich; Império Maia; Mesopotâmia; Macedônia|Reino da Macedônia; Atenas; Suméria; Reino da Prússia
++r Império Asteca|Astecas; Império Inca|Incas; Império Hitita|Hititas; Império Babilônico
++e Birmânia; Tibete; Suazilândia; Gália; Império Chinês|Dinastia Qing; Império Japonês; Congo Belga; República de Weimar; Castela|Reino de Castela; Aragão|Reino de Aragão|Coroa de Aragão; República Farroupilha|República Rio-Grandense|República do Piratini; Judeia|Reino de Judá; Império Colonial Espanhol|Império Espanhol; Núbia; Granada|Reino de Granada|Emirado de Granada; Texas; Havaí
++m Confederação do Equador; Transvaal; República Juliana; Zanzibar; Piemonte|Piemonte-Sardenha; Flandres; Reino de Navarra|Navarra; Império Gupta; Catanga; Sikkim; Boêmia|Reino da Boêmia; Valáquia; Moldávia|Principado da Moldávia; Estado Livre do Congo; Reino Lombardo
+ge_metro
++e Cleveland; Málaga; Lahore; Tessalônica; Brescia
++r Seattle
++r Lille; Doha; Manila; Toulouse; Rennes; Fukuoka; Ancara; Izmir; Honolulu; Maracaibo; Macau; Adis Abeba; Newcastle; Charleroi; Rouen; Kazan
+hi_guerras
++r Guerra do Paraguai|Guerra da Tríplice Aliança; Guerra de Gaza|Israel e Hamas|Guerra Israel-Hamas; Guerra do Iêmen
++r Guerra do Kosovo; Guerra Civil Síria; Guerra do Líbano; Guerra Sino-Japonesa; Guerra da Lagosta; Guerra Civil Angolana; Guerra da Chechênia; Guerra Colonial Portuguesa; Guerra da Argélia; Guerra Civil Chinesa; Balaiada; Guerra Anglo-Zulu; Guerra do Congo; Guerra Civil do Sudão; Reconquista; Guerra do Suez; Guerra ao Terror; Guerra Civil Grega; Guerra Luso-Holandesa; Guerra do Pente; Guerra do Pau de Colher; Guerra de Iguape; Guerra Civil Libanesa; Guerra de Biafra
+hi_batalhas
++r Ardenas|Batalha do Bulge|Bulge
++r Actium; Farsália; Cannae; Poitiers; Orléans; Monte Castello; Monte Cassino; Dunkerque; Leningrado; Moscou; Batalha do Atlântico; Saratoga; Bunker Hill; Jena; Constantinopla; Covadonga; Las Navas de Tolosa; Carabobo; Pichincha; Campo Grande; Itororó; Lomas Valentinas; Lexington; Antietam; Inchon; Stirling; Bosworth; Teutoburgo; Queroneia; Jutlândia; Ypres; Caporetto; Tsushima; Viena; Plassey; Isandlwana; Megido; Canudos; Passo do Rosário; Ituzaingó; Mar de Coral; São Mamede; Culloden; Naseby; Pirâmides; Nilo; Marengo; Humaitá; Tebas; Kiev; Faluja; Mogadíscio; Vercelas; Adrianópolis; Ponte Mílvia; Filipos; Leuctra; Mantineia; Egospótamos; Arbela
+hi_papas
++r Clemente VII|Clemente; Nicolau I|Nicolau; Adriano I|Adriano; Sisto IV|Sisto; Gregório I|Gregório; Bento XVI|Bento; Pio XII|Pio; João XXIII|João; Leão XIV|Leão; Inocêncio III|Inocêncio; Paulo VI|Paulo; Urbano II|Urbano; Lúcio I|Lúcio; Vítor I|Vítor; Pascoal I|Pascoal; Marino I|Marino; Bonifácio VIII|Bonifácio; Celestino V|Celestino
++r Cristóvão
+hi_santos
++r Irmã Dulce|Santa Dulce|Santa Dulce dos Pobres; São Judas Tadeu|São Judas; Padre Pio|São Pio; São Peregrino|São Pelegrino; Santa Teresinha|Santa Tereza|Santa Teresa; Maria Madalena|Santa Madalena|Santa Maria Madalena; Santa Efigênia|Santa Ifigênia
++r São Francisco; São João; São Miguel; Santa Catarina; São Mateus; São Tomé; São Joaquim; Santo Inácio; São Vicente; Santo André; Santa Isabel; São Gabriel; São Rafael; São Bartolomeu; São Caetano; São Geraldo; Santa Marta; Santa Gema; Santa Águeda; Santo Amaro; São Luís; São Leopoldo; São Cirilo; São Barnabé; Santa Quitéria; Santa Verônica; Santa Helena; São Félix; São Simão; São Filipe; São Clemente; São Martinho; São Cláudio; São Ciro; Santo Ivo; São Raimundo; São Marcelino; São Floriano; Santa Brígida; Santa Margarida; Santa Úrsula; Santa Perpétua; Santa Felicidade; Santo Antão; Santo Alberto; São Pantaleão; São Policarpo; São Gaspar; São Jacinto; Santa Maria; São Luís Gonzaga
+hi_reis_ingleses
++r Rainha Ana|Ana; Charles III|Rei Charles; Elizabeth II|Isabel II; Guilherme III|Guilherme de Orange; Haroldo II|Harold
++r Ana Bolena; Camilla; Catarina de Aragão; Catarina Parr; Jane Seymour; Ana de Cleves; Catarina Howard; Edgar; Rainha Mãe; Rainha Mary; Elizabeth Bowes-Lyon; Leonor da Aquitânia; Eduíno; Ethelbaldo; Edmundo Braço de Ferro; Ofa; Carlota; Adelaide; Alexandra; Svein; Carolina de Ansbach; Henriqueta Maria
+hi_reis_franca
++r Filipe IV, o Belo|Filipe IV; Margarida de Valois|Margot|Rainha Margot
++r Carlos V; Carlos, o Gordo; Maria Stuart; Maria Leszczynska; Maria Luísa da Áustria; Ana da Bretanha; Clotário; Maria Teresa da Espanha; Cláudia de França; Leonor da Áustria; Luísa de Lorena; Isabel da Áustria; Odo; Raul; Luís II; Luís III; Brunilda; Fredegunda; Clóvis II; Maria Amélia
+hi_criaturas
++r Fenrir|Lobo Fenrir; Mothman|Homem-mariposa; Boiúna|Boiuna
++r Orc; Abominável Homem das Neves; Górgona; Tritão; Valquíria; Jackalope; Bicho-papão; Jörmungandr; Anão; Skinwalker; Múmia; Dríade; Cila; Caríbdis; Sleipnir; Quetzalcóatl; Baba Yaga; Ammit; Nekomata; Dullahan; Changeling; Nahual; Alicanto; La Llorona; Yuki-onna; Jorogumo; Garuda; Rakshasa; Anansi; Barghest; Ifrit; Pixie; Diabo de Jersey; Alma penada; Krampus; Gremlin; Doppelganger; Sílfide; Ondina; Gashadokuro; Umibozu; Loup-garou; Nixie; Cobra-grande
+hi_monstros_gregos
++r Ciclope|Ciclopes; Titãs|Titã
++r Briareu; Argos; Cetus; Dragão da Cólquida; Licaão; Caronte; Cavalos de Diomedes; Aracne; Tritão; Dragão; Dracaena; Porca de Crômion; Píton de Delfos; Nesso; Folo; Encélado; Alcioneu; Cinocéfalo
+hi_imperadores
++r Augusto|Otávio
++r Gordiano; Magnêncio; Floriano; Emiliano; Cláudio II; Quintilo; Póstumo; Avito; Olíbrio; Glicério; Hostiliano; Marciano; Anastácio; Líbio Severo; Tétrico; Carausio; Maximino Daia; Magno Máximo; Eugênio
+hi_romanos
++r Ísis|Isis
++r Urano; Somnus; Cibele; Esculápio; Terra; Hércules; Trívia; Discórdia; Justiça; Libertas; Salácia; Favônio; Aquilão; Parcas; Nox; Mors; Lucina; Sol Invictus; Príapo; Mânes; Invídia; Fama; Némesis; Veritas; Virtus; Honos; Pudicícia; Abundância; Larentia; Furrina; Summanus; Epona; Serápis; Tranquillitas; Pietas; Voluptas; Psiquê
+tupi
++r Taba; Sorocaba; Itapetininga
++r Ipanema; Pindorama; Taquara; Buriti; Jacarandá; Jatobá; Tijuca; Itaquera; Ibirapuera; Curitiba; Paraná; Paraíba; Pernambuco; Sergipe; Ceará; Pará; Piauí; Tocantins; Goiás; Iguaçu; Itaipu; Maracanã; Saci; Curupira; Boitatá; Iara; Tacape; Pajé; Maloca; Tocaia; Nhenhenhém; Pirão; Beiju; Jerimum; Macaxeira; Cajá; Umbu; Jenipapo; Cupuaçu; Mirim; Guri; Curumim; Cunhã; Cunhatã; Gambá; Paca; Preá; Ariranha; Lambari; Tambaqui; Surubim; Traíra; Mutuca; Saúva; Graúna; Seriema; Maritaca; Jacu; Tuiuiú; Carnaúba; Babaçu; Samambaia; Cipó; Imbuia; Sapé; Araçá; Guabiroba; Jacá; Pixaim; Caboclo; Guanabara; Niterói; Igapó; Jaguar; Butantã; Itu; Jundiaí; Ubatuba; Bauru; Moema; Jaci; Tupã; Ubirajara; Cauã; Coroca; Tucumã; Ingá; Taioba; Caruru; Mocotó; Socar; Embira; Suçuarana; Mandi; Jaú; Guará; Muriçoca; Potiguar; Tupinambá; Taturana; Mocó; Jurema; Pitu; Tijuco; Piaba; Piau; Maçaranduba; Jequitibá; Ubá; Ipiranga; Anhangabaú; Morumbi
+idiomas
++r Africâner|Afrikaans; Quíchua|Quechua; Náuatle|Nahuatl; Língua maia|Maia; Inuktitut|Inuíte|Esquimó
++r Alto valiriano; Mirandês; Malaio; Aramaico; Egípcio antigo; Fenício; Búlgaro; Croata; Sérvio; Esloveno; Eslovaco; Macedônio; Bielorrusso; Cingalês; Ladino; Samoano; Somali; Hausa; Igbo; Quimbundo; Xhosa; Curdo; Pashto; Marata; Telugu; Provençal; Napolitano; Siciliano; Corso; Sardo; Luxemburguês; Occitano; Gaélico; Maltês; Flamengo; Tupi antigo; Mapuche; Cherokee; Língua de sinais; Língua do P; Pomerano; Minionês; Mandaloriano; Simlish; Parseltongue; Dovahzul; Aurebesh; Romani; Lingala; Quicongo; Umbundo; Javanês; Azerbaijano; Quirguiz; Tártaro; Uigur; Frísio; Asturiano; Aragonês; Dari; Tigrínia; Kinyarwanda; Shona; Fijiano; Chechênio; Kaingang; Xavante; Ticuna; Baniwa
+danca
++r Piseiro|Pisadinha; Schottische|Schottish|Xótis; Sertanejo|Country; Waacking|Wacking
++r Jive; Afoxé; Tecnobrega; Brega; Shuffle; Moonwalk; Soltinho; Dança moderna; Dança do dragão; Macarena; Street dance; K-pop; Disco; Rock and roll; Milonga; Chacarera; Dança cigana; Dança indiana; Bollywood; Tambor de crioula; Arrocha; Stiletto; Heels; Jazz funk; Dancehall; Brega funk; Bate-coxa; Dança da chuva; Pau de fita; Dança portuguesa; Vira; House; Turfing; Charme; Miudinho; Dança afro; Calypso; Bugio; Hora; Quebradeira; Swingueira; Ballroom; Tecnomelody; Dança das fitas; Dança do leão; Jerusalema
+mx_festa_br
++r Tomorrowland Brasil|Tomorrowland; Garota Vip; Festa das Neves; Festa do Doce|Fenadoce
++r Dia de Nossa Senhora Aparecida; Festa de São Jorge; Folclore; Fenachamp; The Town; João Rock; Festa de São Pedro; Villa Mix; Festa da Boa Morte; Festa dos Navegantes; Bienal do Livro; Flip; Dia de Finados; Festa do Vinho; Festa do Chope; Festa da Cerejeira; Agrishow; Afropunk; Coala Festival; Forró do Piseiro; Festa da Cachaça; Festival da Cachaça; Festa do Queijo; Pingo da Mei Dia; Festa do Senhor do Bonfim; Fenachim; Fenavinho
+mx_estatua
++r Rocky Balboa|Rocky; Estátua do Bellini|Bellini; Estátua do Drummond|Drummond; Charging Bull|Touro; Coluna de Nelson|Nelson; Lincoln|Memorial Lincoln|Abraham Lincoln
++e Tim Maia; Mussum; Clarice Lispector; Marielle Franco; Raul Seixas; Renato Russo
++r Buda; Nossa Senhora Aparecida; Zeus de Olímpia; Vênus de Willendorf; Hachiko; Frida Kahlo; Fearless Girl; Menina sem medo; A Mão; Mão de Punta del Este; A Justiça; Buda da Primavera; Monumento à Mãe Pátria; Michael Jackson; Zico; Pelé; Maradona; Cristiano Ronaldo; Messi; Freddie Mercury; Elvis; Merlion; Gundam; Cristo Luz; Frei Damião; Santa Rita de Cássia; São Jorge; Aleijadinho; Pedro, o Grande; Cavaleiro de Bronze; Duque de Caxias; Dom Pedro I; Tiradentes; Ariano Suassuna; Cazuza; Noel Rosa; Dorival Caymmi; Bruce Lee; Sherlock Holmes; Charles Chaplin; Karl Marx; Lênin; Stálin; Saddam Hussein; Gandhi; Mandela; Simón Bolívar; San Martín; Cristóvão Colombo; Juan Valdez; O Rapto da Sabina; As Três Graças; Os Burgueses de Calais; Homem Caminhando; Davi de Donatello; Eros e Psiquê; O Porcellino; São Francisco; Santa Dulce; Nossa Senhora de Fátima; Crazy Horse
+mx_fundador_religiao
++r Edir Macedo|Bispo Macedo; Padre Fábio de Melo|Fábio de Melo; Aiatolá Khomeini|Khomeini; Padre Marcelo Rossi|Padre Marcelo; Papa Bento XVI|Bento XVI; Mestre Irineu|Raimundo Irineu Serra; Apóstolo Paulo|Paulo|São Paulo; São Pedro|Pedro
++r Krishna; Henrique VIII; Antônio Conselheiro; Inri Cristo; Jim Jones; David Koresh; William Booth; Gerald Gardner; Anton LaVey; Meishu-Sama; Haile Selassie; Zélio Fernandino de Moraes; Tia Neiva; Helena Blavatsky; Rasputin; Zuínglio; William Miller; David Miranda; Estevam Hernandes; Marco Feliciano; Malcolm X; Aleister Crowley; Ário; João Paulo II; Leão XIV; Caio Fábio; Mokiti Okada; Masaharu Taniguchi; Daisaku Ikeda; Miki Nakayama; Bezerra de Menezes; Eurípedes Barsanulfo; Divaldo Franco; Akhenaton; Swami Vivekananda; Aimee McPherson; Frei Damião; Louis Francescon; Gunnar Vingren; Daniel Berg; Ali Khamenei; Deive Leonardo
+mx_general
++r Almirante Barroso|Barroso; General Heleno|Heleno; Emílio Garrastazu Médici|Médici; João Figueiredo|Figueiredo; Touro Sentado|Sitting Bull
++r Zumbi dos Palmares; Castelo Branco; Costa e Silva; Geisel; Pinochet; Mussolini; Stálin; Mao Tsé-Tung; Fidel Castro; Lafayette; Bismarck; Joffre; Tokugawa; Göring; Kadafi; Saddam Hussein; Nasser; Mourão; Pazuello; Villas Bôas; Dom Pedro I; Maria Quitéria; Barão do Triunfo; Gerônimo; Cavalo Louco; Menelik II; Mark Milley; Soleimani; Valery Zaluzhny; Prigozhin; Marechal Hermes; Filipe Camarão; Henrique Dias; Wallenstein
+mx_guerra_fria
++r 007|James Bond; Ditadura militar no Brasil|Ditadura militar|Golpe de 64; Neil Armstrong|Homem na Lua
++r Cuba; Berlim; Bomba de hidrogênio; NASA; Capitalismo; Comunismo; Socialismo; Macarthismo; ONU; Coreia do Norte; Churchill; Pinochet; Allende; Terceiro Mundo; Países não alinhados; Conferência de Bandung; Invasão do Afeganistão; Tratado de Não Proliferação; Olimpíadas de Moscou; Bobby Fischer; Rocky IV; Espionagem; Vietcongue; Paralelo 38; Conferência de Yalta; Conferência de Potsdam; Chernobyl; Moscou; Washington; Angola; Mujahidin; Lyndon Johnson; Jimmy Carter; George Bush; Henry Kissinger; Ich bin ein Berliner; Aliança para o Progresso; Revolução dos Cravos; Área 51; Mundo bipolar; Partido Comunista; Exército Vermelho; Havana; Saigon; Agente laranja; Napalm
+mx_hist_brasil
++r Duarte da Costa; Dom Manuel I|Dom Manuel; Caramuru|Diogo Álvares; Chalaça|Francisco Gomes da Silva; Amélia de Leuchtenberg|Amélia|Imperatriz Amélia; Maurício de Nassau|Maurício
++r Hans Staden; Rui Barbosa; Castro Alves; Machado de Assis; Deodoro da Fonseca; Benjamin Constant; Maria I; Padre Feijó; Araújo Lima; Bernardo Vieira de Melo; Brás Cubas; Duclerc; Villegagnon; João Fernandes Vieira; Carlos Gomes; Francisco Félix de Sousa; José Clemente Pereira; Lord Cochrane; Barão de Drummond; Dragão do Mar; João Cândido; Américo Vespúcio; Vasco da Gama; Santos Dumont; Jean de Léry; Clara Camarão; Bento Teixeira
+mx_historia_br
++r Monge José Maria|José Maria; Hermes da Fonseca|Hermes; Lampião|Virgulino|Virgulino Ferreira; Dadá; Conde Matarazzo|Matarazzo|Francisco Matarazzo; Landell de Moura|Roberto Landell de Moura; Giuseppe Garibaldi|Garibaldi
++r Prudente de Morais; Campos Sales; Machado de Assis; Dutra; Washington Luís; Júlio Prestes; Plínio Salgado; Oswaldo Aranha; Calabar; Castro Alves; Rodrigues Alves; Pereira Passos; Afonso Pena; Nilo Peçanha; Venceslau Brás; Delfim Moreira; Epitácio Pessoa; Artur Bernardes; João Pessoa; Eduardo Gomes; Filinto Müller; Gregório Fortunato; Siqueira Campos; Pagu; Monteiro Lobato; Carlos Chagas; Vital Brazil; Euclides da Cunha; Corisco; Hercílio Luz; Benjamin Constant; Conde d'Eu; Tereza Cristina; Pero Vaz de Caminha; Assis Brasil; Borges de Medeiros; Júlio de Castilhos; Pinheiro Machado; Beato Lourenço; Carmen Miranda; Lima Barreto; Tarsila do Amaral; Lindolfo Collor; Pedro Ernesto; Ana Néri; Percival Farquhar; Delmiro Gouveia; Villa-Lobos; Nise da Silveira; Laudelina de Campos Melo; Mário de Andrade; Dona Beja; Edgard Leuenroth
+mx_idade_media
++r Dom João I|João I; Dom Afonso III|Afonso III; Clóvis|Rei Clóvis; Bartolomeu Dias
++e Vladimir I|Vladimir de Kiev|Vladimir, o Grande; Harald Dente-Azul|Harald Bluetooth|Harald; Ali ibn Abi Talib|Ali
++r Pedro I de Portugal; Príncipe Negro; Rurik; Balian; Abu Bakr; Ivar, o Sem-Ossos; Santo Anselmo; Fernão Lopes; Al-Mansur; Tariq; Alp Arslan
+mx_igreja
++r Partenon|Parthenon|Paternon; Igreja de São Jorge; Santuário São Judas Tadeu|Santuário São Judas|Paróquia São Judas Tadeu; Basílica da Natividade|Igreja da Natividade
++r Basílica do Pilar; Igreja Matriz; Santuário de Lourdes; Catedral de Petrópolis; Santuário do Caraça; Santuário Dom Bosco; Igreja Nossa Senhora do Carmo; Igreja Nossa Senhora do Rosário; Igreja da Achiropita; Santuário do Pai Eterno; Santuário de Santa Paulina; Igreja de Pedra; Igreja de São Pelegrino; Templo de Luxor; Igreja do Sangue Derramado; Igrejas de Lalibela; Templo Kadampa; Igreja Santa Rita; Catedral de Florença; Catedral de Barcelona; Montserrat; Catedral de Santa Maria; Catedral de Salvador; Catedral de Manaus; Catedral de Lisboa; Sé do Porto; Igreja São Lourenço dos Índios; Santuário Theotokos; Igreja Santa Ifigênia; Igreja da Lapa; Igreja Nossa Senhora das Dores
+mx_navegador
++r Robert Scott|Robert Falcon Scott; João Gonçalves Zarco|Zarco; Gonçalo Coelho
++r Ponce de León; William Dampier; Louis de Bougainville; Percy Fawcett; Matthew Flinders; George Vancouver; Pero Lopes de Sousa; João Fernandes Lavrador; Gaspar Corte-Real; Nicolau Coelho; Paulo da Gama; Diogo Dias; Tristão da Cunha; Álvar Núñez Cabeza de Vaca; Juan de la Cosa; Sebastião Caboto; Afonso de Albuquerque; Pero da Covilhã; Jeanne Baret; John Franklin; James Clark Ross; Família Schurmann; Tamara Klink; Joshua Slocum; Thor Heyerdahl; Cristóvão Jacques; João da Nova; Tristão Vaz Teixeira
+mx_navio
++r Benjamin Guimarães|Vapor Benjamin Guimarães; Encouraçado Minas Gerais|Encouraçado Minas Geraes; HMS Dreadnought|Dreadnought; Seawise Giant|Jahre Viking|Knock Nevis
++r São Paulo; Bahia; Poseidon; Black Swan; Moskva; ARA San Juan; MSC Grandiosa; MSC Seaview; MSC Preziosa; Costa Favolosa; Costa Fascinosa; Príncipe de Astúrias; Principessa Mafalda; Orca; Gerald Ford; USS Nimitz; Charles de Gaulle; Atlântico; Amazonas; Kasato Maru; Miss Love Duck; Polar Tang; Arctic Sunrise; Madleen; Emma Maersk; Tamandaré; Hermione; Eclipse; Koru; SS Minnow; Demeter; Mauretania
+mx_museu
++r Museu Nobel|Nobel; Fundação Miró|Miró; Museu da Inconfidência|Museu do Inconfidente
++r Museu do Cairo; Galeria da Academia; Tate Britain; Museu da Chácara do Céu; Fundação Iberê Camargo; Museu de Arte da Pampulha; Museu de Artes e Ofícios; Museu das Ilusões; Museu das Selfies; Museu do Sexo; Museu da Aeronáutica; Museu do Samba; Japan House; Soumaya; Teatro-Museu Dalí; Bargello; Museu Aeroespacial; Museu Grévin; Museu do Flamengo; Museu Dom Bosco; Museu Hering; Beatles Story; Grammy; Museu de Ciências; Museu Banksy; Museu Nacional da China
+mx_movimento_arte
++r Movimento Punk|Punk; Hip hop; Arte bizantina|Bizantino; Movimento Armorial|Armorial; Geração Beat|Beat; Arte medieval|Medieval; Poesia Pau-Brasil|Pau-Brasil; Verde-amarelismo
++r Arte contemporânea; Arte egípcia; Arte rupestre; Jovem Guarda; Performance; Primitivismo; Arte naïf; Regionalismo; Poesia marginal; Realismo mágico; Barroco mineiro; Seiscentismo; Body art; Vanguardas europeias; Action painting; Futurismo russo; Academicismo; Mal do século; Condoreirismo; Indianismo; Belle Époque; Impressionismo musical; Brutalismo; Steampunk; Vaporwave; Expressionismo alemão; Tenebrismo; Arte metafísica; Arte cinética; Arte digital
+mx_lenda_urbana
++r Boneco do Fofão|Fofão; Roubo de rins|Rins roubados; Jogo do copo|Brincadeira do copo|Tabuleiro Ouija; Agulha contaminada no cinema|Agulha contaminada|Seringa no cinema; Minhoca no hambúrguer|McDonald's minhoca; Boneca da Hello Kitty|Hello Kitty
++r Boneca da Xuxa; Perna cabeluda; Opala preto; Discos da Xuxa ao contrário; Pacto da Xuxa; Cartoon Cat; Huggy Wuggy; Diabo de Jersey; Black Eyed Kids; Entity 303; Morte do Paul McCartney; Michael Jackson vivo; Walt Disney congelado; Teoria da Terra plana; Illuminati; Banheira de gelo; Caminhonete preta; Van branca; Bala com droga; Loira da estrada; Vela do diabo; Diabo no baile; Laughing Jill; Jane the Killer; Nina the Killer; Max Headroom; Username 666; Mereana Mordegard Glesgorv; Palhaço da van; Coca-Cola com Mentos; Rato na Coca-Cola; Ana Jansen; Bárbara dos Prazeres; Quadro do menino chorando; Saci; Maria Degolada; Silbón|El Silbón; Chessie; Mulher da meia-noite; Clown Statue; Poltergeist; Sasquatch
+mx_pessoa_seculo20
++r Christiaan Barnard|Barnard; Walt Disney; Silvio Santos; Rui Barbosa; Chico Xavier; James Watson|Watson; Emílio Médici|Médici; Hugh Hefner; Juscelino Kubitschek|Juscelino|JK; Nelson Mandela|Mandela; Winston Churchill|Churchill; Jean-Paul Sartre|Sartre
++r Truman; Allende; Idi Amin; Khomeini; Samora Machel; Agostinho Neto; Amílcar Cabral; Fermi; Bohr; Heisenberg; Valentina Tereshkova; Carl Sagan; Al Capone; Jânio Quadros; João Goulart; Carlos Lacerda; Zilda Arns; Irmã Dulce; Lula; Fernando Henrique; Collor; Castelo Branco; Nicolau II; Anastasia; Mata Hari; Goebbels; Himmler; Mengele; Eva Braun; Eichmann; Oskar Schindler; Patton; Rommel; Ceausescu; Zapata; Sandino; Jackie Kennedy; Lee Harvey Oswald; Billy Graham; Bin Laden; Rockefeller; Chatô; Roberto Marinho; Jung; Lacan; Piaget; Vygotsky; Hannah Arendt; Foucault; Keynes; Helen Keller; João Cândido; Padre Cícero; Woodrow Wilson; Angela Davis; Harvey Milk; Marsha P. Johnson; Abdias do Nascimento; Lélia Gonzalez; Tesla; Edison; Hubble; Rosalind Franklin
+mx_pessoa_renascimento
++r Maria I da Inglaterra|Maria I|Bloody Mary; Giovanni Caboto|Cabot|John Cabot; Margarida de Valois|Rainha Margot; Américo Vespúcio|Américo
++r Malinche; Dom João II; Dom João III; Veronese; Holbein; Júlio II; Leão X; Francis Bacon; Bartolomeu de las Casas; Ponce de León; Orellana; Lisa Gherardini; Joana, a Louca; Catarina de Aragão; Jaime I; Aldo Manúcio; Ariosto; Tasso; Dom Sebastião; Afonso de Albuquerque; Diogo Cão; Gil Eanes; Cuauhtémoc; Diego de Almagro; Túpac Amaru; Teresa d'Ávila; João da Cruz; Pedro Nunes; Damião de Góis; Fernão Mendes Pinto; Oda Nobunaga; Babur; Akbar; Zuínglio
+mx_politico_br
++r Celso Pitta; Clodovil Hernandes|Clodovil; José Dirceu|Zé Dirceu; Luiz Antônio Fleury|Fleury; Rosinha Garotinho|Rosinha; José Luiz Datena|Datena; Juscelino Kubitschek|Juscelino|JK; Fernando Henrique Cardoso|Fernando Henrique|FHC; Michelle Bolsonaro; Pezão|Luiz Fernando Pezão
++r Marcelo Crivella; Sérgio Cabral; Anthony Garotinho; Wilson Witzel; Pablo Marçal; ACM Neto; José Genoino; Roberto Jefferson; Damares; Joice Hasselmann; Alexandre Frota; Magno Malta; Marco Feliciano; Cabo Daciolo; Levy Fidelix; Eymael; Luciana Genro; Plínio de Arruda Sampaio; Raquel Lyra; Roseana Sarney; Camilo Santana; Luizianne Lins; Fátima Bezerra; Rogério Marinho; Humberto Costa; Randolfe Rodrigues; Omar Aziz; Eduardo Braga; Pazuello; Mandetta; Onyx Lorenzoni; Agnaldo Timóteo; Sâmia Bomfim; Carla Zambelli; Bia Kicis; Cleitinho; José Alencar; Aldo Rebelo; Olívio Dutra; Tarso Genro; Yeda Crusius; Beto Richa; Jaime Lerner; Jorge Bornhausen; Jorginho Mello; Gilberto Kassab; Alexandre Kalil; Fernando Pimentel; Newton Cardoso; Patrus Ananias; Lindbergh Farias; Jandira Feghali; Moreira Franco; Cesar Maia; Renato Casagrande; Paulo Hartung; Joaquim Roriz; Ibaneis Rocha; José Roberto Arruda; Blairo Maggi; Iris Rezende; Marconi Perillo; Severino Cavalcanti; Jorge Viana; Tião Viana; André Janones; Lucas Pavanato; Wellington Dias; Rafael Fonteles; João Azevêdo; Cássio Cunha Lima; Paulo Dantas; Kátia Abreu; Túlio Gadêlha; Celso Russomanno; Renan Filho; Marcos Pontes; Eliziane Gama
+mx_pirata
++r Capitão Kid|Eustass Kid|Kid; Capitão Gancho|Capitão Hook; Patchy, o Pirata|Patchy; Killian Jones; Ching Shih|Madame Ching|Zheng Yi Sao; LeChuck|Capitão LeChuck; Jake e os Piratas|Jake; Joshamee Gibbs|Gibbs; Holandês Voador
++r Ace; Perna de Pau; Israel Hands; Thomas Cavendish; Salazar; Angelica; Tia Dalma; Robin; Chopper; Franky; Brook; Jinbe; Mihawk; Crocodile; Doflamingo; Hancock; Arlong; Capitão Feathersword; Corsário Negro; Robert Maynard; Sinbad; Captain Syrup; Risky Boots; Miss Fortune; Gangplank; Hondo Ohnaka; Yondu
+mx_organizacao
++r Corte Internacional de Justiça|Tribunal de Haia|Haia; Anistia Internacional|Anistia; Tribunal Penal Internacional; Comitê Internacional da Cruz Vermelha|CICV
++e Hamas; Hezbollah; Al-Qaeda
++r ALCA; G8; UFC; NBA; Lions; Quad; Aliança do Pacífico; IATA; ESA; NASA; ActionAid; Aldeias Infantis SOS; Médicos do Mundo; Avaaz; Maçonaria; Opus Dei; Visão Mundial; Banco Asiático; EFTA; Clube de Bilderberg; Crescente Vermelho; FIDE; PETA; Sea Shepherd; Unidroit; GAVI; Free The Slaves
+mx_povo_indigena
++r Potiguara|Potiguar; Povos do Xingu|Xingu|Xinguano
++r Carijó; Kariri-Xocó; Jarawara; Chamacoco; Arapaso; Temiminó; Goianá; Guaicuru; Paiaguá; Payayá; Xukuru-Kariri; Karapotó; Manaós
+mx_ponte
++r Tower Bridge|Ponte da Torre; Rainbow Bridge|Ponte do Arco-Íris; Terceira Ponte|Terceira Ponte de Vitória
++r Ponte das Bandeiras; Ponte Cidade Jardim; Glenfinnan; Ponte Dona Maria Pia; Ponte 516 Arouca; Iron Bridge; Ponte da Boa Vista; Ponte Colombo Salles; Ponte de Rande; Ponte Presidente Dutra; Ponte João Luís Ferreira; Ponte Estaiada de Teresina; Seven Mile Bridge; Ponte Infante Dom Henrique; Ponte Tancredo Neves
+mx_predio
++r Torre do Rio Sul|Rio Sul; John Hancock Center|Hancock; Edifício Palace II|Palace II; Umeda Sky Building
++r Edifício Wilton Paes de Almeida; Canton Tower; Torre Pirelli; Torre Picasso; Cuatro Torres; Federation Tower; Evolution Tower; Latino-Americana; Torre Colpatria; Parque Central; Palácio Salvo; Capital Gate; Etihad Towers; Aldar; Bitexco; Mode Gakuen; Mori Tower; Tomorrow Square; CCTV; Prédio da Petrobras; Palácio W. Zarzur; Prédio do Banco Central; Cidade Matarazzo; Figueira Altos do Tatuapé; Millennium Tower; Eureka Tower; Edifício Capanema; Torre Sevilla; Al Hamra; Kingkey 100; Zifeng; Copacabana Palace; Casa Milà; Edifício Bretagne; Prestes Maia; São Vito; Balança mas não cai
+mx_rainha_hist
++r Rainha Ana|Ana; Isabel da Rússia|Elizaveta|Imperatriz Isabel da Rússia; Dona Amélia|Amélia; Cleópatra|Cleópatra VII; Rainha Santa Isabel|Santa Isabel; Zoé Porfirogênita|Zoé; Santa Helena|Helena
++r Margarida I; Margarida II; Sofia; Luísa de Gusmão; Alexandra; Ana da Rússia; Jezabel; Tiye; Michiko; Masako; Myeongseong; Trung; Jodha; Amina; Taitu; Zewditu; Pomare IV; Mama Ocllo; Maud; Astrid; Paola; Fabíola; Sílvia; Juliana; Maria de Médici; Edwiges; Jadwiga; Olga de Kiev; Farah Diba; Soraya; Hurrem; Roxelana; Kösem; Matilde da Inglaterra; Mariana Vitória; Estefânia
+mx_religiao
++c Catolicismo|Católica|Católico|Igreja Católica; Evangélica|Evangélico|Crente|Evangélicos|Evangelismo; Cristianismo|Cristã|Cristão; Islamismo|Muçulmana|Muçulmano|Islã
++r Mórmons|Mórmon|Mormonismo|Igreja Mórmon|Igreja de Jesus Cristo dos Santos dos Últimos Dias; Igreja Universal|Universal|Universal do Reino de Deus; Igreja Ortodoxa|Ortodoxa|Ortodoxo; Anglicanismo|Anglicana|Anglicano; Luteranismo|Luterana|Luterano; Presbiterianismo|Presbiteriana|Presbiteriano; Metodismo|Metodista; Igreja Quadrangular|Quadrangular|Igreja do Evangelho Quadrangular; Pentecostalismo|Pentecostal; Neopentecostalismo|Neopentecostal; Macumba; Igreja Messiânica|Messiânica; Igreja Mundial|Mundial|Mundial do Poder de Deus; Renascer em Cristo|Renascer; Igreja Internacional da Graça|Internacional da Graça; Igreja Cristã Maranata|Maranata; Judaísmo messiânico; Igreja da Lagoinha|Lagoinha; Igreja do Nazareno|Nazareno; Igreja Wesleyana|Wesleyana|Wesleyano; Monoteísmo; Politeísmo
++e Jediísmo|Jedi; Soka Gakkai|Budismo Nichiren; Rosacrucianismo|Rosacruz|Ordem Rosacruz; Shakers|Shaker; Unitarismo; Maçonaria
++r Neopaganismo; Congregação Cristã; Deus é Amor; Igreja da Unificação; Igreja Maradoniana; Omolocô; Odinismo; Kemetismo; Ayyavazhi; Eubiose; Thelema; Luciferianismo; Sara Nossa Terra; Hillsong; Xivaísmo; Vaishnavismo; Ifá; Catimbó; Encantaria; Pajelança; Exército da Salvação; Racionalismo Cristão; Cultura Racional
+mx_revolucao
++r Ronco da Abelha|Revolta do Ronco da Abelha; Revolução Liberal do Porto|Revolução do Porto|Revolução Liberal; Revolta de Carrancas|Carrancas; Jacquerie|Jacqueries; Independência da Irlanda
++r Independência do Brasil; Independência do Haiti; Coluna Prestes; Levante do Forte de Copacabana; Revolta Tenentista; Quebra-Quilos; Independência da Bahia; Independência da Índia; Independência do México; Independência da Argentina; Independência da Argélia; Independência de Angola; Revolução Húngara; Revolução Espanhola; Revolução Nicaraguense; Revolução Boliviana; Revolução Bolivariana; Revolta dos Cipaios; Revolta Taiping; Stonewall; Revolta de Juazeiro; Festa do Chá de Boston; Tomada da Bastilha; Quilombo dos Palmares; Diretas Já; Golpe de 64; Revolução Agrícola; Revolução Neolítica; Revolução Digital; Revolução Científica; Levante de Varsóvia; Praça da Paz Celestial; Jornadas de Junho; Caras-pintadas; Revolta dos Búzios; Conjuração Carioca; Revolução Egípcia; Revolta de Pugachev; Independência do Peru; Independência do Chile; Independência da Venezuela; Independência da Grécia; Revolta da Páscoa; Revolta dos Irmandinhos; Restauração Portuguesa; Reforma Protestante; Greve de 1917; Revolta de Princesa; Revolta do Buzu
+mx_rio_mundo
++r Rio Chicago|Chicago; Rio Vermelho|Vermelho|Red River; Rio Mara|Mara; Solimões
++r Madeira; Huallaga; Cubango; Rovuma; Kwai; Manzanares; Tormes; Tweed; Cam; Mapocho; Maipo; Rímac; Urubamba; Mantaro; Caquetá; Guaviare; Meta; Apure; Caroní; Suriname; Maroni; Oiapoque; Iguaçu; Javari; Juruá; Purus; Acre; Mamoré; Beni; Guaporé; Charles; East River; Susquehanna; Connecticut; Grijalva; Artibonite; Yalu; Tumen; Kamo; Tana; Ogooué; Lualaba; Vaal; Yarra; Tornio; Aras; Cheonggyecheon; Swan; Tamar
+mx_sitio_arq
++r Santorini|Akrotiri; Nemrut|Monte Nemrut; Missões|Ruínas de São Miguel|São Miguel das Missões; Vale do Côa|Côa|Foz Côa; Bath|Termas de Bath; Canudos
++e Muralha da China
++r Cusco; Moray; Písac; Sipán; Esfinge; Tumba de Tutancâmon; Harappa; Sukhothai; Prambanan; Cesareia; Ctesifonte; Olduvai; Avebury; Conímbriga; Mérida; Itálica; Villa Adriana; Chaco Canyon; Mitla; Tula; El Tajín; Templo Mayor; Cobá; Pedra Pintada; Lapa Vermelha; Cais do Valongo; Peruaçu; Calçoene; Quilombo dos Palmares; Templo de Ártemis; Mausoléu de Halicarnasso; Biblioteca de Celso; Ágora; Epidauro; Templo de Apolo; Dodona; Vergina; Derinkuyu; Pamukkale; Hierápolis; Biblos; Tiro; Choquequirao; Tambomachay; Puma Punku; Huaca Pucllana; San Agustín; Tierradentro; Joya de Cerén; Quiriguá; Ellora; Anuradhapura; Polonnaruwa; Plain of Jars; My Son; Banteay Srei; Ta Prohm; Xanadu; Atapuerca; Dolmen de Menga; Vindolanda; Arena de Verona; Pont du Gard; Arena de Nîmes; Trier; Aquincum; Termas de Caracalla; Catacumbas
+mx_torre
++r Torre de Pisa|Torre Pendente; Edifício Itália|Itália; Torre dos Vingadores|Torre Stark; Isengard|Orthanc|Torre de Isengard; Torre de Seul|N Seoul Tower; Menara KL|Torre de Kuala Lumpur|Torre KL; Torre Branca|White Tower; Torre Sutro|Sutro; Torre Panorâmica de Curitiba|Torre Panorâmica|Torre da Oi|Torre das Mercês
++r Torre de Londres; Torre CN; Torre de Xangai; Cristo Redentor; Estátua da Liberdade; Monumento de Washington; Giralda; Torre del Oro; Farol de Alexandria; Torre de Xi'an; Torre de Macau; Stratosphere; Torre do Relógio; Zytglogge; Torre Sineira; Campanário de Giotto; Sagrada Família; Catedral de Colônia; Gateway Arch; Torre Digital; Torre da Bandeirantes; Torre da Rapunzel; Torre Negra; Barad-dûr; Torre de Sauron; Torre de Cristal; Kuwait Towers; Torre Mayor; Torre Entel; One Tower; Senna Tower; Torre de Dubai; Torre Spinnaker; Torre de Blackpool; Glastonbury Tor; Tour Total; Tashkent Tower; Torre da Donzela; Kobe Port Tower; Torre dos Ventos; Farol da Barra; Shukhov; Bayterek; Torre Einstein; Ryugyong; Elevador Lacerda; Kutubia
+mx_tratado
++r Eco-92|Rio 92|Rio-92; Carta da ONU|Carta de São Francisco|Carta das Nações Unidas; Pacto Ribbentrop-Molotov|Pacto Germano-Soviético|Pacto Molotov-Ribbentrop; Convênio de Taubaté; Novo START
++r Tratado de Latrão; Declaração Universal dos Direitos Humanos; Convenção de Genebra; Conferência de Berlim; Tratado de Saint-Germain; Tratado de Frankfurt; Tratado de Não Proliferação; Agenda 2030; Agenda 21; Acordo de Schengen; NAFTA; Tríplice Entente; Pacto Tripartite; Pacto de San José; Pacto de Aço; Tratado Naval de Washington; Tratado de Adams-Onís; Tratado de Zamora; Convenção de Ramsar; Convenção da Biodiversidade; Convenção de Minamata; Convenção de Basileia; Convenção de Haia; Convenção de Berna; Convenção de Paris; Convenção de Viena; START; SALT; INF; Acordo da Sexta-Feira Santa; Acordo Ortográfico; Acordo Nuclear do Irã; Acordo de Helsinque; Tratado de Amsterdã; Tratado de Nice; Paz de Cateau-Cambrésis; Tratado de Tlatelolco; Tratado de Marrakech; Acordo Mercosul-União Europeia; Tratado de Ouchy; Bula Inter Coetera; Acordo Haavara; Acordo TRIPS; GATT; Pacto Andino; Tratado de Ancón
+mx_ww2
++r George VI|Rei George VI|Jorge VI; Mascarenhas de Moraes|Marechal Mascarenhas de Moraes; Władysław Szpilman|Szpilman; Hedy Lamarr; Hugo Boss
++e John Kennedy|Kennedy; Joe Rosenthal
++r Einstein; Keitel; Jodl; Rosenberg; Streicher; Irma Grese; Ilse Koch; Hans Scholl; Leni Riefenstahl; Pierre Laval; Jean Moulin; Salazar; Elizabeth II; Olga Benário; Max Wolff; Aracy de Carvalho; Guimarães Rosa; Sousa Dantas; Nicholas Winton; Margot Frank; Edith Stein; Maximiliano Kolbe; Simon Wiesenthal; Otto Carius; Halsey; Bradley; Curtis LeMay; Henry Wallace; Khrushchov; Konev; Rokossovsky; Ciano; Badoglio; Clara Petacci; Vítor Emanuel III; Pio XII; Horthy; Antonescu; Sadako Sasaki; Otto Hahn; Enrico Fermi; Leó Szilárd; Coco Chanel; Lee Miller; Eleanor Roosevelt; Georg Elser; Mordechai Anielewicz
+bobesponja
++r Rei Água-viva; Seu Siriguejo|Eugene
++r Mindy; Peixe Jornalista; Pai do Bob Esponja; Mãe do Bob Esponja; Verme gigante; Pirata Patchy; Betsy; Old Man Jenkins; Patricia; Tom; Harold; Capitão Magma; Nancy; Scooter; Perch Perkins; Nosferatu; Squilliam Chiquento; Robô Karen; Jenkins; Mamãe Siriguejo; Spat; Sheldon; Alaska Bull Worm; Squidina; Lagosta Larry; GrandPat
+breakingbad
++r Marco Salamanca|Marco; Ed Galbraith|Ed|Homem do aspirador; Domingo Molina|Domingo; Ken Wins|Ken; Rebecca Bois|Rebecca
++r Leonel Salamanca; Tomás; Donald Margolis; Daniel Wormald; Manuel Varga; Old Joe; Carmen Molina; Drew Sharp; Kevin Wachtell; Duane Chow
+cdz
++r Mestre do Santuário|Mestre|Grande Mestre; Seiya|Pégaso|Seiya de Pégaso; Shiryu|Dragão; Hyoga|Cisne; Shun|Andrômeda; Ikki|Fênix; Aldebaran|Touro; Saga|Gêmeos; Afrodite|Peixes; Máscara da Morte|Câncer; Aiolia|Leão; Shaka|Virgem; Dohko|Libra; Milo|Escorpião; Aiolos|Sagitário; Shura|Capricórnio; Camus|Aquário; Mu|Áries; Apolo; Zeus; Jabu|Unicórnio; Nachi|Lobo; Poseidon|Poseidão
++r Shunrei; Thetis; Tétis; Shido; Éris; Lúcifer; Sasha; Alone; Asmita; Sísifo; El Cid; Manigold; Kardia; Dégel; Regulus; Defteros; Aspros; Hasgard; Koga; Yuna; Souma; Ryuho; Haruto; Éden; Marte; Miho; Guilty; Ártemis; Caronte; Niobe; Jaga; Algethi; Spartan; Shoko; Odin; Pallas
+chaves
++r Dr. Chapatin|Dr. Chapatín|Doutor Chapatin; Pirata Alma Negra|Alma Negra; Lucas Pirado|Lucas|Lucas Tañeda; Pancada Bonaparte|Pancada; Satanás|Cachorro Satanás; Seu Madruga|Don Ramón; Quase Nada; Bebê Jupiteriano; Rosa a Rumorosa; Seu Calvillo|Sr. Calvillo; Héctor Bonilla
++r Seu Furtado; Poucas Trancas; Botina; Rasga Bucho; Cândida; Almôndega
+disney
++r Drizella e Anastácia|Drizella|Anastácia|Irmãs da Cinderela; Charlotte La Bouff|Charlotte; Isabela Madrigal|Isabela; McLeach|Percival McLeach
++r Megara; Esmeralda; Alice; Sininho; Vanellope; Randall; Síndrome; Rei Magnífico; Asha; Mirabel; Professor Ratigan; Hiena; Rourke; João Bafo de Onça; Giselle; Sofia; Elena de Avalor; Kida; Eilonwy; Iago; Barbossa; Davy Jones; Oogie Boogie; Lotso; Bellwether; Rei Chifrudo; Nala; Jane; Wendy; Ernesto de la Cruz; Chick Hicks; Hopper; Stinky Pete; Charles Muntz; Duque de Weselton; Callaghan; Namaari
+dragonball
++r Mestre Tsuru|Mestre Tsuru Sennin; Shu; Uranai Baba|Baba|Vovó Uranai; Tights; Magenta; Carmine; Bee|Bee o cachorro; Rei Gyumao|Rei Cutelo; Kid Buu|Kid Boo
++r Mai; Super 17; Frost; Monaka; Moro; Gas; Cheelai; Lemo; Paragus; Rei Vegeta; Tarble; Cumber; Vovô Gohan; Daishinkan; Gowasu; Bergamo; Nuvem Voadora; Ribrianne; Sorbet; Tagoma; Hatchiyack; Orange Piccolo; Gohan Beast; Dr. Hedo; Glorio; Panzy; Gomah; Suno; Dr. Wheelo; Cui; Pui Pui; Yakon; Great Saiyaman
+digimon
++r Gigimon; Cherubimon|Kerpymon; Chibimon|Demiveemon
++r Flamedramon; Magnamon; Kuwagamon; Phoenixmon; Sakuyamon; Cyberdramon; Lobomon; Kumamon; Kazemon; BurningGreymon; Ophanimon; Ballistamon; Dorulumon; Falcomon; Gaomon; Piximon; Nyaromon; Tanemon; Minomon; Upamon; Aquilamon; Ankylomon; Silphymon; Kimeramon; Arukenimon; Mummymon; MaloMyotismon; Infermon; Jesmon; Gammamon; Angoramon; Jellymon; Sistermon; Lilithmon; Belphemon; Leviamon; Zubamon; Drimogemon
+friends
++r Gary; Leslie; Kristen Lang|Kristen; Jack Geller|Mr. Geller|Sr. Geller; Judy Geller|Sra. Geller; Sr. Zelner|Zelner; Chi Chi; Gloria Tribbiani; Chip Matthews|Chip; Rosita|Poltrona Rosita; Nana|Vovó Geller; Terry|Dono do Central Perk; Kate Miller|Kate; O Galo e o Pato|Galinha|O Pintinho e o Pato
++r Danny; Bobby; Pinguim do Joey; Gato Fedorento; Fun Bobby; Roger; Bijan; Jack Bing; Chloe; Tia Lillian; Bitsy
+got
++r Eddison|Edd; Velha Ama|Nan|Old Nan; Aemon Targaryen|Aemon; Ned Stark|Eddard|Eddard Stark; Cão Felpudo|Cachorro Felpudo|Shaggydog; Joffrey|Joffrey Baratheon
++r Ellaria; Olly; Pyp; Waif; Randyll Tarly; Dickon Tarly; Balon Greyjoy; Yohn Royce; Rhaenyra; Daemon; Alicent; Aemond; Aegon; Otto Hightower; Rhaenys; Corlys; Criston Cole; Helaena; Vhagar; Caraxes; Syrax; Xaro; Meryn Trant; Jon Arryn; Karl Tanner; Dunk; Egg; Quaithe; Rodrik Cassel; Orell; Izembaro; Lady Crane
+anime
++r Steins Gate; Medabots|Medarot
++r Baki; Kengan Ashura; Bakugan; Zatch Bell; Hamtaro; Astro Boy; Speed Racer; Shurato; Patlabor; Gundam; Robotech; Elfen Lied; Another; Death Parade; Psycho-Pass; Angel Beats; Nana; Ouran Host Club; Magi; Detective Conan; Black Lagoon; Darling in the Franxx; Kill la Kill; Gurren Lagann; Blue Exorcist; D.Gray-man; Danganronpa; Charlotte; Mashle; Hell's Paradise; Sakamoto Days; Ranking of Kings; Record of Ragnarok; Dorohedoro; Guerreiras Mágicas de Rayearth; Corrector Yui; Love Hina; Zillion; Patrulha Estelar; High School DxD; K-On!; Hyouka; Barakamon; Bungo Stray Dogs; Vampire Knight; Wolf's Rain; Eyeshield 21; Prince of Tennis; Free!; Yuri on Ice; Zenki; Fly, o Pequeno Guerreiro; Dragon Quest; Don Drácula; Blood+; Claymore; Afro Samurai; Devilman Crybaby; Diários de uma Apotecária; Horimiya; Lycoris Recoil; Tensei Slime; Shield Hero; Goblin Slayer; Vivy; 86; Erased; Mirai Nikki; Heidi; Kimba; Capitão Harlock; Galaxy Express
+cu_desenhos
++r O Mundo de Greg|Craig of the Creek; O Pequeno Urso|Pequeno Urso
++r Danny Phantom; Go, Diego, Go!; Charlie e Lola; American Dragon; Freakazoid; Winx; Martin Mystery; O Rei do Pedaço; Oggy e as Baratas Tontas; Shaun, o Carneiro; Pingu; Homem-Pássaro; Babar; Arthur; Rupert; Tintim; O Fantástico Mundo de Bobby; Mighty Max; El Tigre; Ursinho Pooh; Aladdin; Hércules; Pateta e Sua Turma; House of Mouse; Os Vizinhos Verdes; Over the Garden Wall; Infinity Train; Barbapapa; Thomas e Seus Amigos; Lazytown; O Acampamento de Lazlo; Meu Amigo da Escola é um Macaco; Coelho Ricochete; Droopy; Betty Boop; O Gato Félix; Super Mouse; Faísca e Fumaça; Papa-Léguas; Ligeirinho; Gasparzinho; Riquinho; Luluzinha; Mister Magoo; Tartaruga Touché; Rocky e Bullwinkle; Primal; Archer; Harley Quinn; What If; Ilha dos Desafios; 6teen; Fudêncio; Mega Liga MTV; Os Cupins; Bunnicula; Unikitty; Mixels; Ninjago; Super Wings; Robocar Poli; PJ Masks; Blaze; Doutora Brinquedos; Princesinha Sofia; Jake e os Piratas; Little Einsteins; Os Under-Undergrounds; Dino Aventuras; Zica e os Camaleões; SuperNoobs; Zig e Sharko; Boi Bandido; As Aventuras de Gui e Estopa; Carrapatos e Catapultas; Tainá e os Guardiões da Amazônia
+cu_sagas
++r Triplo X|xXx; Piranha; O Professor Aloprado; Debi e Loide|Debi & Lóide; Vovó Zona|Vovozona
++r A Hora do Rush; Sharknado; Hellraiser; Terrifier; M3GAN; Doze é Demais; Para Todos os Garotos; Quarteto Fantástico; Enola Holmes; Smurfs; Zootopia; Moana; O Rei Leão; Aladdin; Quero Matar Meu Chefe; O Máskara; Need for Speed; O Escorpião Rei; Anaconda; Pânico no Lago; O Albergue; A Centopeia Humana; Desejo de Matar; Um Príncipe em Nova York; Dr. Dolittle; Critters; Poltergeist; O Exorcista; A Profecia; Psicose
+pixar
++c Viva: A Vida é uma Festa|Viva|Coco|Viva a Vida é uma Festa
++c Red: Crescer é uma Fera|Red|Turning Red
++r Cara de Um, Focinho de Outro; Geri's Game; Luxo Jr.; Bao; Piper
+dreamworks
++r Ruby Marinho: Monstro Adolescente|Ruby Marinho|Ruby Marinho Monstro Adolescente; Spirit: O Indomável|Spirit Indomável; Gabby's Dollhouse: O Filme|A Casa Mágica da Gabby
++r As Aventuras de Peabody e Sherman; Os Caras Malvados; Os Caras Malvados 2
+horadeaventura
++r Princesa Cachorro-Quente|Hot Dog Princess; Hot Dog Knights|Cavaleiros Cachorro-Quente; Caracol|O caracol escondido; Ash|Ex da Marceline; Susana Strong|Susana Salgada|Susan Strong
++r Simon Petrikov; Minerva; Coruja Cósmica; Príncipe Chiclete; Princesa Músculo; Princesa Tartaruga; Beth; Xergiok; Sr. Porco; Schwabl; Morrow; Hambo; Grob Gob Glob Grod; Canelinha; Party Pat; Moe; Root Beer Guy; Bufo; Donny; Goliad; Stormo; Princesa Lagarto; Maga Caçadora; Peace Master; Scorcher; Patience St. Pim
+looney
++r Ralph Wolf|Ralph; Sam Sheepdog|Sam|Sam Ovelheiro
++r Lento Rodríguez; Gatinha Penélope; Buster; Perninha; Lilica; Presuntinho; Plucky; Dodo; Mac e Tosh; Cecil Tartaruga; Playboy Penguin; Crusher; Blacque Jacque Shellacque; Nasty Canasta; Count Blood Count; Sniffles; Inki; Babbit; Catstello
+monica
++r Tecodonte; Ritinha; Neymar Jr.|Neymar; Ronaldinho Gaúcho|Ronaldinho; Maurício de Sousa|Mauricio; Seu Bento|Pai do Chico Bento; Dona Cotinha|Cotinha
++r Carminha Frufru; Rita Najura; Zecão; Luca; Maria Cebolinha; Chovinista; Raposão; Coelho Caolho; Tarugo; Giselda; Torresmo; Dona Cebola; Seu Sousa; Dona Luísa; Nico Demo; Cafuné; Ozzy; Keika; Reinaldinho; Zé Luís; Pelezinho; Toninho; Ximbuca; Beleléu; Fabinho Boa Pinta; Teveluisão; Turma da Mata; Pajé; Manfredo; Zum e Bum; Dona Marocas; Ramona; Agnes; Berenice; Licurgo
+naruto
++r Kurama|Nove Caudas|Raposa de Nove Caudas; Shukaku|Uma Cauda; Gyuki|Oito Caudas; Matatabi|Duas Caudas; Isobu|Três Caudas; Son Goku|Quatro Caudas; Juubi|Dez Caudas; Izumi Uchiha|Izumi; Izumo Kamizuki|Izumo; Tsume Inuzuka|Tsume
++r Fugaku; Mikoto; Raikage; Mizukage; Tsuchikage; Kurotsuchi; Hamura; Gamakichi; Katsuyu; Teuchi; Ayame; Inoichi; Choza; Shibi; Genma; Kotetsu; Darui; Omoi; Karui; Samui; Fuu; Rasa; Sakumo; Duy; Gato; Toneri; Momoshiki; Kinshiki; Mirai; Kokuo; Saiken; Chomei; Kaiza
+onepiece
++r Going Merry|Merry; Corazon|Rosinante|Donquixote Rosinante; Ichiji|Vinsmoke Ichiji; Niji|Vinsmoke Niji; Yonji|Vinsmoke Yonji; Imu|Im; Ryokugyu|Aramaki; Tama|O-Tama; Nefertari Cobra|Cobra; Fullbody; Penguin; Woop Slap; Kyoshiro
++r Bonney; Urouge; Apoo; Cracker; Smoothie; Perospero; Orochi; Jack; Page One; Who's Who; Black Maria; Sasaki; Benn Beckman; Lucky Roux; Yasopp; Makino; Alvida; Genzo; Crocus; Dalton; Hiriluk; Karoo; Igaram; Mr. 3; Miss Doublefinger; Viola; Baby 5; Hannyabal; Helmeppo; Morgan; Blueno; Spandam; Fukaboshi; Neptune; Otohime; Fisher Tiger; Lafitte; Shiryu; Burgess; Van Augur; Doc Q; Pedro; Nekomamushi; Inuarashi; Reiju; Judge; Hiyori; Kawamatsu; Raizo; Lola; Absalom; Ryuma; Hogback; Uta; Saul; Clover; Olvia; Kuina; Koushirou; Dadan; Higuma; Saturno; Dorry; Brogy; Loki; Wyper; Noland; Marguerite; Sandersonia; Marigold; Kinderella; Condoriano; Morgans; Shinobu; Denjiro
+shrek
++r Três Ursos|Ursos|Papai Urso|Mamãe Ursa|Bebê Urso; Rumpelstiltskin|Rumpel; Peter Pan; Kitty Pata Mansa|Kitty; Dronkeys|Burrinhos|Dragonetes|Dragõezinhos; Perrito|Perro; Big Jack Horner|João Trombeta|Joãozinho Trombeta; Lobo Morte|Morte|Lobo; Cachinhos Dourados; Gingy|Homem de Gengibre|Homem-Biscoito; Sir Lancelot|Lancelot; Gretched
++r Monsieur Hood; Geppetto; Sininho; Puppet Master; Bruxas
+simpsons
++r Homem-Abelha|Abelha|Bumblebee Man; Texano Rico|Rich Texan; Larry Burns; Vovô Simpson|Abraham|Abraham Simpson; Rafael|Rafa; Homem Radioativo|Radioactive Man|Radioativo; Akira; Jacques; Janey Powell|Janey; Richard; Lewis; Merendeira Doris|Dona Doris
++r Mr. Teeny; Brandine; Herbert Powell; Srta. Hoover; Drederick Tatum; Allison Taylor; Database; Ruth Powers; Laura Powers; Cookie Kwan; Lindsey Naegle; Bernice Hibbert; Sra. Glick; Hank Scorpio; Stampy; Roger Meyers Jr.; Arnie Pye; Scott Christian; Juiz Snyder; Poochie; Fallout Boy
+starwars
++r Boba Fett|Boba; Chopper|C1-10P; Hunter; Tech; Crosshair; Wrecker; Omega; Echo; Mae; Osha
++r Beru; Owen; Zeb; Cody; Shaak Ti; Luminara; Cal Kestis; Mon Mothma; Bail Organa; Capitão Panaka; Galen Erso; Baze; Bodhi Rook; Beckett; Dryden Vos; L3-37; Lor San Tekka; Unkar Plutt; Babu Frik; Zorii Bliss; Kuiil; Grande Inquisidor; Stormtrooper; Ewok; Mara Jade; Wat Tambor; Poggle; Rancor; Baylan Skoll; Shin Hati; Qimir; Luthen Rael; Dedra Meero; Syril Karn; Bix Caleen; Bebê Yoda; Exar Kun; Sy Snootles; Almirante Piett
+strangerthings
++r Becky Ives|Becky; Derek Turnbow|Derek; Dra. Kay|Kay|Doutora Kay; Virginia Creel; Alice Creel; Tina; Axel; Sara Hopper|Sara; Connie Frazier; Oficial Powell|Powell; James; Sue Sinclair; Dart|D'Artagnan|Dartagnan; Sr. Clarke|Scott Clarke
++r Neil Hargrove; Susan Hargrove
+toystory
++r Buster; Bookworm; Macaco|Macaco dos pratos|Macaco vigia; Soldadinhos de Plástico|Soldadinhos|Soldadinhos verdes; Risadinha|Palhaço Risadinha|Chuckles; Mineiro|Pete Fedido|Stinky Pete; Janie|Boneca da Hannah; Porquinho|Porco|Porco Cofrinho; Legs; Daisy; Karen Beverly
++r Twitch; Lilypad; Reptillus Maximus; Sra. Nesbit
+nintendo
++r Timmy e Tommy|Timmy|Tommy; Lana; Mona; Marina; Rex; Hector; Duck Hunt|Cachorro do Duck Hunt; Travis Touchdown; Professor Layton
++r Charizard; Mewtwo; Roy; Chrom; Palutena; Dark Pit; Wii Fit Trainer; Pyra; Mythra; Min Min; Bandana Dee; Mii; Mipha; Urbosa; Daruk; Revali; Pearl; Ashley; Bayonetta; Hammer Bro; Rabbids; Pneuma; Edelgard; Dimitri; Claude; Celeste; Resetti; Mother Brain; Andross; Noah; Mio; Tiki; Lyn; Marx; Poochy; Chunky Kong; Tiny Kong; Lanky Kong; Rambi; Enguarde; Squawks; Elma
+gk_mario
++r Lava Bubble|Podoboo; Paratroopa|Koopa Paratroopa; Snifit; Urchin; Rango; Spewart; Hariet; Mr. I; Honey Queen|Rainha Abelha
++r Rei Bob-omb; Lumalee; Prince Peasley; Poochy; Broque Monsieur; Dino Piranha; Bouldergeist; Kingfin; Piantas; Nokis; Gooper Blooper; Dino Rhino; Blargg; Reznor; Big Boo; Bogmire; Cookatiel; Eyerok; Wingo; Peepa; Ninji; Pidgit; Stingby; Fuzzy; Talking Flower; Scuttlebug; Swoop; Porcupuffer; Fishbone; Rocky Wrench; Klepto; Tostarenan; Jaxi; Rainha Merelda; Hellen Gravely; Rei Olly; Olivia
+gk_minecraft
++c Relógio; Capacete; Botas; Peitoral; Calças
++r Farol|Sinalizador; Teia de aranha|Teia; Laço|Laço de guia|Corda; Quadro|Moldura; Piglin zumbificado|Zumbi piglin; Piglin Brutamontes|Piglin bruto; Silverfish|Peixe prateado; Carrinho de mina|Carrinho; Trepadeira|Vinhas; Bolsa de tinta|Saco de tinta; Espeleotema|Estalactite|Estalagmite; Gelo compactado; Gelo azul; Vaso de flor|Vaso; Vaso decorado; Raízes de mangue|Raiz; Maça|Mace
++r Conduíte; Farinha de osso; Girino; Breeze; Bogged; Creaking; Happy Ghast; Coral; Bloco de slime; Colmeia; Sculk; Âncora de renascimento; Magnetita; Atril; Barril; Composteira; Sino; Cartógrafo; Tear; Bancada de ferraria; Cortador de pedra; Fumeiro; Alto-forno; Bloco musical; Alvo; Para-raios; Luneta; Vela; Bloco de comando; Barreira; Comerciante errante; Peixe tropical; Vitória-régia; Carvalho; Pinheiro; Abeto; Bétula; Acácia; Mangue; Cerejeira; Carvalho escuro; Musgo; Azaleia; Pedra negra; Basalto; Ardósia; Tufo; Calcita; Carga de vento; Pincel; Fragmento de cerâmica; Disco de música; Chifre de cabra; Jóquei de galinha; Portão
+mx_personagem_attack_titan
++r Dina Fritz|Dina|Titã Sorridente; Faye Jaeger|Faye; Theo Magath|Magath; Nile Dok|Nile; Louise
++r Frieda; Eld; Miche; Niccolo; Kaya; Mina; Thomas; Titã Blindado; Titã Carroceiro; Kuchel; Pastor Nick; Rico; Ian; Udo; Zofia; Kiyomi; Karina Braun
+mx_personagem_bleach
++r Izuru Kira|Kira|Izuru; Rose|Rojuro Otoribashi
++r Toshiro; Matsumoto; Omaeda; Isane; Hiyori; Nanao; Nemu; Sasakibe; Zommari; Aaroniero; Karin; Yuzu; Masaki; Ganju; Kukaku; Kaien; Mizuiro; Hollow Ichigo; Senbonzakura; Zabimaru; Gremmy; Riruka; Yukio; Jackie; Giriko; Love; Lisa; Mashiro; Kensei; Hachi; Ryuken; Soken; Muramasa; Senna; Pesche; Dondochakka; Bawabawa; Chizuru; Loly; Menoly; Cirucci; Dordoni; Gantenbainne; Luppi; Wonderweiss; Sode no Shirayuki; Hyorinmaru; Senjumaru; Tenjiro; Kirio; Oetsu; Pernida; Gerard; Giselle; Candice; Meninas; Liltotto; Robert Accutrone
+mx_personagem_death_note_hxh
++r Silva Zoldyck|Silva; Wrath|Ira; O Pai|Pai; A Verdade|Verdade; Colt
++r Matt; Soichiro; Sayu; Sachiko; Mogi; Ukita; Takada; Aiber; Wedy; Lind L. Taylor; Pouf; Zeno; Kikyo; Franklin; Shizuku; Bonolenov; Hanzo; Satotz; Menchi; Buhara; Shoot; Knov; Welfin; Meleoron; Ikalgo; Reina; Genthru; Razor; Neon; Alphonse; Olivier; Trisha; Pinako; Sig; Havoc; Breda; Falman; Fuery; Alexander; Dr. Marcoh; Barry; Den; Truth; Ganso; Hurley; Beans; Leol; Tserriednich
+mx_heroi_anime
++r Mina Ashido|Mina; Mai Zenin|Mai; Momo Yaoyorozu|Momo|Yaoyorozu
++r Aoi; Yushiro; Ubuyashiki; Murata; Dagon; Rika; Utahime; Yaga; Naoya; Kirara; Miwa; Eso; Kechizu; Shoko; Takaba; Naobito; Riko Amanai; Haibara; Present Mic; Midnight; Nighteye; Edgeshot; Mt. Lady; Kamui Woods; Recovery Girl; Nezu; Tetsutetsu; Muscular; Moonfish; Magne; Fat Gum; Hatsume; Inko; Thirteen; Cementoss
+mx_personagem_anime_esporte
++r Roberto Hongo|Roberto; Endou|Mark Evans|Endo; Goenji|Axel Blaze; Kidou|Jude Sharp|Kido; Kojiro Hyuga|Kojiro; Misaki|Tom Misaki|Taro Misaki; Natureza; Napoleon; Noel Noa|Noa; Loki
++r Tanaka; Kiyoko; Takeda; Tendo; Osamu; Kita; Suna; Lev; Yaku; Aone; Sae; Karasu; Otoya; Yukimiya; Hiori; Gagamaru; Riko; Kiyoshi; Izuki; Takao; Himuro; Uozumi; Maki; Fujima; Ayako; Benji; Ishizaki; Carlos Santana; Mashiba; Kamogawa; Monta; Kurita; Yuri; Victor; Yurio; Joe Yabuki; Makishima; Makoto; Furuya; Gertis; Pierre; Diaz; Seishiro; Irmãos Tachibana; Matsuyama
+mx_personagem_anime_novo
++r Katana Man|Samurai Sword|Homem Katana; Demônio da Violência|Violence|Galgali; Kaya Irimi|Kaya; Ichika Kaneki|Ichika; Herói do Sul
++r Prinz; Santa Claus; Eternity Devil; Sylvia; Henderson; Melinda; Camilla; Emile; Ewen; Dominic; Martha; Takizawa; Tatara; Yamori; Naki; Shinohara; Itori; Saiko; Furuta; Kanou; Koma; Graf Granat; Solitär; Voll; Scharf; Milliarde
+mx_personagem_fairy_tail
++r END|E.N.D.; Loke|Leo|Leão; Silver Fullbuster|Silver; Mestre Bob|Bob; Anna Heartfilia|Anna; Ren
++r Freed; Romeo; Macao; Wakaba; Nab; Reedus; Alzack; Bisca; Asuka; Aquarius; Taurus; Virgo; Cancer; Sagittarius; Aries; Scorpio; Gemini; Capricorn; Plue; Horologium; Lyra; Lyon; Sherry; Jura; Hibiki; Eve; Lector; Frosch; Minerva; Yukino; Rufus; Orga; Kagura; Millianna; Flare; Weisslogia; Skiadrum; Angel; Zero; Zancrow; Azuma; Kain; Bluenote; Rustyrose; Erigor; Lullaby; Jose; Irene; Larcade; Dimaria; Invel; Jacob; Jackal; Keyes; Seilah; Lamy; Ezel; Layla; Jude; Michelle; Hisui; Arcadios; Porlyusica; Warrod; Goldmine; Bora; Simon; Sho; Wally; Ikaruga; Faust; Eclair; Everlue; Crux; Pisces; Libra; Ophiuchus; Caelum
+mx_personagem_jojo
++r Soft & Wet|Soft and Wet; Josuke Higashikata (Jojolion)|Gappy; Dire; Danny
++r Holly; Keicho; Reimi; Hayato; Tonio; Yuya; Mikitaka; Toyohiro; Tomoko; Risotto; The Fool; Ball Breaker; Pearl Jam; Red Hot Chili Pepper; Chariot Requiem; Gold Experience Requiem; Green Day; Metallica; White Album; Beach Boy; Grateful Dead; Man in the Mirror; Little Feet; Cream; Osiris; Death Thirteen; Yellow Temperance; Yasuho; Tooru; Jodio; Dragona; Paco; Kosaku; Straizo; Tonpetty; Poco; George Joestar; Coco Jumbo; Sheer Heart Attack; Highway Star; Superfly; Cheap Trick; Bites the Dust; Notorious B.I.G.; Pocoloco
+mx_personagem_sailor_yugioh
++r Atem|Yami|Yami Yugi|Faraó; Vovô de Yugi|Vovô|Solomon|Solomon Muto; Naru|Molly; Black Lady; Zoe|Izumi; J.P.; Rei Caveira|Summoned Skull|Caveira Invocada
++r Minako; Jadeite; Nephrite; Zoisite; Kunzite; Rainha Metalia; Umino; Diana; Shingo; Seiya; Taiki; Yaten; Sailor Star Fighter; Princesa Kakyuu; Rubeus; Príncipe Diamante; Rainha Nehelenia; Helios; Ishizu; Odion; Weevil; Rex Raptor; Mako Tsunami; Bandit Keith; Obelisco; Zane; Syrus; Alexis; Chazz; Jack Atlas; Crow; Akiza; Astral; Yuya; Dartz; Noah; Joe; Yolei; Cody; Ken; Henry; Rika; Takuya; Koji; Tommy; Mikey; Marcus Damon
+mx_personagem_pokemon_anime
++r Tate e Liza|Tate|Liza; Drake; Will; Spark
++r Meowth; Max; Delia; Paul; Drew; Harley; Zoey; Bianca; Sonia; Green; Archie; Rose; Bruno; Chuck; Norman; Lenora; Clay; Brycen; Drayden; Roxie; Marlon; Viola; Grant; Korrina; Ramos; Valerie; Olympia; Wulfric; Milo; Kabu; Bea; Allister; Opal; Gordie; Melony; Piers; Penny; Geeta; Larry; Iono; Grusha; Roy; Amethio; Todd; Flint; Karen; Sidney; Phoebe; Glacia; Hau; Hapu; Olivia; Hala; Nanu; Acerola; Kahili; Molayne; Ryuki; Casey; Barry; Victor; Gloria; Bill; Professor Willow; Candela; Blanche
+mx_ben10
++r XLR8|Ligeirinho; Vovô Max; Gwen|Gwendolyn; Artrópode; Olho Vivo|Eye Guy|Multi-Olhos; Cavaleiros Eternos|Forever Knights
++r Gigante; Fasttrack; Water Hazard; Terraspin; Encantriz; Ship; Buzzshock; Arctiguana; Shock Rock; Vovó Verdona; Phil; Ssserpent; Highbreed; Blukic; Driba; Sandra; Elena; Maltruant; Skurd; Xylene
+mx_clash
++r Quebra-Muros|Destruidores de Muros|Wall Breakers; Bandida Chefe|Boss Bandit|Chefe Bandida; Goblins Lanceiros|Goblins com Lança; Gangue de Goblins|Gangue; Goblinstein; Curandeira Guerreira|Curandeira de Batalha
++r Príncipe das Trevas; Domadora de Carneiro; Cemitério; Torre de Bombas; Gaiola de Goblin; Goblin Demolidor; Máquina Goblin; Vácuo; Gigante das Runas; Patifes
+mx_final_fantasy
++r Arc; Guy; Griever; Imperador Mateus|Imperador|Emperor
++r Elena; Sin; Larsa; Gabranth; Jill; Shadow; Gilgamesh; Boko; Tellah; Palom; Porom; Edward; Yang; Maria; Warrior of Light; Luneth; Refia; Ingus; Cloud of Darkness; Phoenix; Carbuncle; Ovelia; Weiss; Malboro; Behemoth; Diablos; Cidney; Iris; Hugo; Ultros; Neo Exdeath; Seymour Guado
+mx_fnaf
++r William Afton|Purple Guy|Homem Roxo; Sundrop|Sun|Sol; Moondrop|Moon|Lua; Blob|The Blob; Springtrap|Scraptrap; Cassidy; Abby
++r Bon-Bon; Henry; Glamrock Bonnie; DJ Music Man; Carl; Endo-01; Ruin; Toy Cupcake; Withered Golden Freddy; Lonely Freddy; Jackie; White Tiger; Glamrock Foxy; Mystic Hippo
+mx_god_of_war
++r Skadi|Skaði; Lunda|Lúnda; Gryla|Grýla; Aegaeon; Coveiro; Capitão do Barco; Eos; Boreas; Jasão; Alrik
++r Euryale; Pégaso; Erínias; Hildisvini; Ratatoskr; Durlin; Hugin e Munin; Hræzlyr; Skoll; Hati; Nidhogg; Beyla; Byggvir; Birgir; Hrist; Mist; Vanadis; Sinmara; Thamur; Hrungnir; Rei Bárbaro; Sereia; Troll; Draugr
+mx_lol
++r Bard|Bardo; Nunu e Willump|Willump|Nunu
++r Akshan; Braum; Lissandra; Sivir; Talon; Yunara; Zaahen
+mx_heroi_dota
++r Faceless Void|Void; Shadow Shaman|Rhasta; Nature's Prophet|Furion; Queen of Pain|QoP; Outworld Destroyer|OD|Outworld Devourer; Nyx Assassin|Nyx; Io|Wisp; Centaur Warrunner|Centaur; Wraith King|Skeleton King
+mx_lutador_tekken_kof
++r Hayabusa|Ryu Hayabusa; Eddie; Wolf Hawkfield|Wolf; Unknown
++r Christie; Baek; Jack; Julia; Michelle; Asuka; Leo; Lucky Chloe; Shaheen; Katarina; Josie; Gigas; Claudio; Miguel; Bob; Roger; Mokujin; Bruce; Wang; Jinpachi; Azazel; Victor; Combot; Gon; Fahkumram; Lidia; Clive; Goenitz; Yamazaki; Billy Kane; Chin; Ralf; Clark; Heidern; Whip; Krizalid; Zero; Igniz; Daimon; Shingo; Chang; Choi; Blue Mary; Vice; Mature; Chris; Yashiro; Elisabeth; Duo Lon; Shen Woo; Oswald; Saiki; Magaki; Mukai; Adelheid; Antonov; Verse; Shun'ei; Isla; Krohnen; Dolores; Krauser; Ukyo; Charlotte; Hanzo; Earthquake; Akira; Pai; Jacky; Sarah; Lau; Jeffry; Dural; Vanessa; El Blaze; Goh; Shun Di; Hayate; Tina; Bass; Maxi; Raphael; Talim; Cassandra; Tira; Zasalamel; Millia; Chipp; Axl Low; Dizzy; Bridget; Rachel Alucard; Hakumen; Taokaka; Morrigan; Demitri; Felicia; Lilith; Jon Talbain; Eyedol; Skullomania; Peacock; Filia
+mx_resident_evil
++r Mercador|Merchant; Mr. X|T-103|Tyrant; Bitores Mendez|Mayor Mendez|Mendez; Molded|Mofado|Mofados; Raymond Vester|Raymond; Lobo Alfa|Alfa; Bandersnatch; Crocodilo gigante|Crocodilo|Jacaré gigante; Corvos|Corvo
++r Angie; Crimson Head; Lisa Trevor; Richard Aiken; Enrico Marini; Joseph Frost; Forest Speyer; Kenneth Sullivan; James Marcus; Iron Maiden; U-3; Ricardo Irving; Josh Stone; Ndesu; Reaper; Nosferatu; Chefe Irons; Katherine Warren; Quint; Keith; Alice; Nikolai; Tyrell; Murphy; Dario Rosso; Tofu; Hunter Beta; Urias; Bela; Cassandra; Daniela; Varcolac; Grace Ashcroft; Delta; Sergei Vladimir
+mx_zelda_sonic
++r Great Deku Tree|Árvore Deku|Grande Árvore Deku; Rainha Aleena; Trip; Tri
++r Tulin; Rei dos Leões Vermelhos; Marin; Kohga; Rei Rhoam; Colin; Telma; Batreaux; Lana; Cia; Wolf Link; Lynel; Bokoblin; Moblin; Octorok; Kafei; Anju; Romani; Cucco; Cheese; Fang; Surge; Kit; E-102 Gamma; Elise; Iblis; Dark Gaia; Merlina; Sally Acorn; Bunnie; Antoine; Rotor; Uncle Chuck; Scratch; Grounder; Coconuts; Manic; Sleet; Dingo; Froggy; Vanilla; Agente Stone; Tom Wachowski; Maddie; Longclaw; Metal Knuckles; Chocola
+mx_roblox
++r 3008|SCP-3008; Bayside High School; Ropets
++r Arsenal; Anime Adventures; Anime Fighting Simulator; Slap Battles; Super Bomb Survival; Fashion Famous; Rivals; Vehicle Simulator; Car Crushers 2; Prison Life; Apocalypse Rising; Zombie Attack; Tower Heroes; Critical Strike; My Restaurant; Retail Tycoon 2; Dragon Adventures; Creatures of Sonaria; Wild Horse Islands; Overlook Bay; Twilight Daycare; Forsaken; The Rake; Escape Prison Obby; Barry's Prison Run; A One Piece Game; Untitled Boxing Game; Strucid; The Wild West; Westbound; RoCitizens; Pacifico; Heroes Legacy; Legends of Speed; Saber Simulator; Weight Lifting Simulator; Treasure Quest; Dungeon Quest; World Zero; Swordburst 2; Fantastic Frontier; Eviction Notice; TPS: Street Soccer; Football Fusion 2; RoBeats; Dance Your Blox Off; Color or Die; Find the Markers; Find the Chomiks; Bloxy Cola; The Normal Elevator; Horrific Housing; Dandy's World; Blair; Nico's Nextbots; Cook Burgers; Carry People Simulator; Tapping Simulator; Strongman Simulator; Race Clicker; Untitled Tag Game; Plants vs Brainrots; Ink Game; Hunty Zombie; Jujutsu Infinite; Anime Vanguards; Arise Crossover; Basketball Zero; Gym League; Prospecting; The Forge; Regretevator; Cabin Crew Simulator; Flood Escape 2; Shark Bite
+mx_round6
++r Gonggi|Jogo das pedrinhas|Cinco Marias; Pião|Peão; Mingle|Ciranda|Jogo da roda; Guardas|Soldados|Guardas rosa|Homens de máscara|Máscaras; Cofrinho|Porquinho|Cofre de porquinho; Jogador 456|Player 456; Jogadora 222; Bebê|Filha da Jun-hee|Bebê da 222; Amarelinha Celeste|Sky Squid Game|Jogo do Céu; O Vendedor|Vendedor|Recrutador
++r Abdul Ali; Cheol-su; Choi Su-bong; Jung-bae; Min-su; Young-mi; Capitão Park; Woo-seok
+mx_filme_animacao_outros
++r Ferdinando|O Touro Ferdinando|Touro Ferdinando|Ferdinand; Reino Escondido|Epic; Emoji: O Filme|Emoji; O Gato Félix|Gato Félix; Fievel, um Conto Americano|Fievel; Polegarzinha|Thumbelina; Com Amor, Van Gogh|Loving Vincent; Submarino Amarelo|Yellow Submarine
++r Astro Boy; O Expresso Polar; Kubo; O Mágico; Asterix; Tintim; Zarafa; A Família Addams; Leo; A Família Mitchell; A Fera do Mar; Red Shoes; A Pequena Vendedora de Fósforos; Um Conto de Natal; Beowulf; A Casa Monstro; Fuga do Planeta Terra; Em Busca do Vale Encantado; Pagemaster; Titan A.E.; Turma da Mônica; Peixonauta; Tito e os Pássaros; Perlimps; Garfield; A Abelhinha Maya; Ainbo; Deu a Louca na Chapeuzinho; Barbie; As Tartarugas Ninja: Caos Mutante; Transformers: O Início; Batman Lego; PéPequeno; Cegonhas; A Lenda dos Guardiões; 9; Bons de Bico; O Reino Gelado; Anomalisa; Festa da Salsicha; Zambezia; Khumba; Ozzy; As Aventuras de Tadeo; Playmobil; Patrulha Canina: O Filme; O Rei e o Pássaro; Heavy Metal; Fritz the Cat; Looney Tunes; Belle; Look Back
+mx_filme_anos70
++r Noivo Neurótico, Noiva Nervosa|Annie Hall; Ensina-me a Viver|Harold e Maude; 007 Contra o Foguete da Morte|Moonraker; Terra de Ninguém|Badlands; Os Selvagens da Noite|Warriors|The Warriors; Fuga do Século 23|Logan's Run; Despertar dos Mortos|Zumbis: O Despertar dos Mortos; Grease: Nos Tempos da Brilhantina|Nos Tempos da Brilhantina|Grease; Terror em Amityville|Amityville
++r Monty Python e o Cálice Sagrado; Papillon; King Kong; O Homem de Palha; Bye Bye Brasil; O Voo do Dragão; Caminhos Perigosos; Alice Não Mora Mais Aqui; Nashville; Louca Escapada; Se Meu Fusca Falasse; Meu Amigo, o Dragão; Fuga de Alcatraz; Josey Wales; Corrida Contra o Destino; Assalto à 13ª DP; O Expresso da Meia-Noite; Assassinato no Expresso do Oriente; Morte no Nilo; O Dorminhoco; Bananas; A Última Noite de Boris Grushenko; Lua de Papel; A Última Sessão de Cinema; Dias de Paraíso; O Joelho de Claire; O Fantasma da Liberdade; Viver e Deixar Morrer; O Homem com a Pistola de Ouro; O Espião que Me Amava; Os Diamantes São Eternos; Drácula; Nosferatu; A Mansão Macabra; Aniversário Macabro; Star Trek: O Filme; Muppets; O Campeão; Shaft; Tudo Bem; Os Sete Gatinhos; Lúcio Flávio; São Bernardo; Iracema
+mx_filme_faroeste
++r Homem Morto|Dead Man; Rastro de Maldade|Bone Tomahawk; O Álamo|Álamo; Trinity é o Meu Nome|Trinity|Chamam-me Trinity|Meu Nome é Trinity; Uma Pistola para Ringo; O Atalho|Meek's Cutoff
++r Galante e Sanguinário; Os Jovens Pistoleiros; Rápida e Mortal; Josey Wales; Rio Grande; Quando os Homens São Homens; Trinity Ainda é Meu Nome; Meu Nome é Ninguém; Quando Explode a Vingança; Sabata; Companheiros; Sem Lei e Sem Alma; A Face Oculta; Slow West; A Qualquer Custo; Os Irmãos Sisters; Vingança & Castigo; Relatos do Mundo; Pacto de Justiça; Três Amigos; Amigos, Sempre Amigos; Um Milhão de Maneiras de Pegar na Pistola; Horizon; Consciências Mortas; Terra Selvagem; A Proposta; Cat Ballou; Dívida de Sangue; Hombre; Céu Amarelo; Flechas de Fogo; Joe Kid; O Último Pistoleiro; Navajo Joe; El Topo; Os Abutres Têm Fome; Bandidas; Sukiyaki Western Django; First Cow; Shenandoah; Jane Got a Gun
+mx_filme_guerra
++r Os Boinas Verdes|Boinas Verdes; Guerra de Canudos|Canudos; A Irmandade da Guerra|Taegukgi; Operação Fronteira|Triple Frontier; Feliz Natal|Joyeux Noël; Invencível|Unbroken
++r Nascido em 4 de Julho; Pecados de Guerra; Tropas Estelares; 300; Alexandre; Mestre dos Mares; U-571; Operação Valquíria; Caminho da Liberdade; Beasts of No Nation; Caçadores de Obras-Primas; Red Tails; O Sobrevivente; A Estrada 47; Guerra Civil; Triagem; Terra de Ninguém; Líbano; Kajaki; Guerra Sem Regras; Roma, Cidade Aberta; O Encouraçado Potemkin; Asas; Sargento York; Os Que Sabem Morrer; Inferno 17; Napoleão; Furyo; Império do Sol; Um Ato de Liberdade; Sob o Fogo; Salvador; Os Gritos do Silêncio; Johnny Vai à Guerra; Mosul; Oppenheimer
+mx_filme_natal
++r Operação Natal|Red One; Uma Invenção de Natal|Jingle Jangle; Spirited: Um Conto Natalino|Um Conto Natalino|Spirited; Frosty, o Boneco de Neve|Frosty; O Natal de Charlie Brown|Charlie Brown; Um Homem de Família|O Homem de Família; Uma Quedinha de Natal|Uma Quedinha pelo Natal|Falling for Christmas
++r Jack Frost; Uma Segunda Chance para Amar; Tudo em Família; Surpresas do Amor; Um Natal Muito Louco; A Origem dos Guardiões; Natal Sangrento; O Conto de Natal do Mickey; O Conto de Natal dos Muppets; O Feitiço do Natal; Deixe a Neve Cair; Um Castelo para o Natal; Amor com Data Marcada; 10 Horas para o Natal; Um Natal Cheio de Graça; Natal em Las Vegas; De Ilusão Também se Vive; Os Rejeitados; O Quebra-Nozes e os Quatro Reinos; A Bela e a Fera: O Natal Encantado; A Noite Antes do Natal; Um Menino Chamado Natal; Noelle; Noite do Terror; Beijos e Tiros; Alguém Avisa?; Sem Clima para o Natal; Anjo de Vidro; Aquela Noite de Natal; Nosso Segredinho
+mx_scifi
++r Sem Limites|Limitless; O Destino de Júpiter|Jupiter Ascending; O Preço do Amanhã|In Time; O Predestinado|Predestination; Um Robô em Curto Circuito|Short Circuit; O Enigma do Horizonte|Event Horizon; Heróis Fora de Órbita|Galaxy Quest; Resistência|The Creator; Blade Runner 2049
++r Contatos Imediatos; Chappie; Donnie Darko; Serenity; Efeito Borboleta; Brilho Eterno de uma Mente sem Lembranças; 1984; Eles Vivem; Waterworld; O Mensageiro; Eu Sou a Lenda; Guerra Mundial Z; O Núcleo; 2012; O Dia Depois de Amanhã; Battleship; Valerian; A Ilha; Coerência; Contra o Tempo; Marte Ataca!; Stargate; Flash Gordon; Viagem Fantástica; Um Lugar Silencioso; Pobres Criaturas; O Homem do Futuro; Bill & Ted; Megalópolis; A Esfera; Os Agentes do Destino; O Doador de Memórias; Atlas; Rebel Moon; 65; Moonfall; O Guia do Mochileiro das Galáxias; S.O.S. Tem um Louco Solto no Espaço
+mx_netflix
++r Avatar: O Último Mestre do Ar|Avatar|A Lenda de Aang; O Mundo Sombrio de Sabrina|Mundo Sombrio de Sabrina|Sabrina; Nada Ortodoxa|Unorthodox; A Diplomata|Diplomata|The Diplomat; Departamento Q|Dept. Q|Dept Q; F1: Dirigir para Viver|Drive to Survive|Dirigir para Viver; Chef's Table; Pousando no Amor
++r O Mecanismo; Samantha!; Ninguém Tá Olhando; Reality Z; Spectros; Boca a Boca; Pssica; Os Quatro da Candelária; Os Donos do Jogo; Olhos que Condenam; Inacreditável; F is for Family; Desencanto; Baby; Control Z; A Casa das Flores; Luis Miguel; Café com Aroma de Mulher; Pedro, el escamoso; Toy Boy; Vikings: Valhalla; The Ranch; Santa Clarita Diet; Glow; Love; Master of None; Travelers; Altered Carbon; Perdidos no Espaço; Another Life; Anne with an E; Fuller House; Maid; Inventando Anna; A Assistente; O Agente Noturno; Sirens; Black Doves; Magnatas do Crime; O Recruta; Berlim; A Lição; Uma Advogada Extraordinária; Beleza Verdadeira; Vincenzo; Tudo Bem Não Ser Normal; Se a Vida Te Der Tangerinas; Doutor Slump; Rainha das Lágrimas; Ragnarok; The Rain; Bárbaros; Biohackers; Como Vender Drogas Online (Rápido); After Life; Manifest; Arquivo 81; 1899; Fate: A Saga Winx; Cursed; Warrior Nun; Desventuras em Série; O Paraíso e a Serpente; Gipsy; Space Force; The Kominsky Method; Disque Amiga para Matar; Bloodline; Fauda; The Get Down; Família Upshaw; Kaleidoscope; Untamed; Territory; Jupiter's Legacy; A Garota de Oslo; O Clube das Babás; Julie and the Phantoms; Doces Magnólias; Os Garotos Detetives Mortos; Eric; Supacell; Zero Dia; Ransom Canyon; Emergência Radioativa; Todo Dia a Mesma Noite; Só se For por Amor; Temporada de Verão; De Volta aos 15; Tudo Igual... SQN; Onisciente; Maldivas; Cem Anos de Solidão; O Eternauta; A Rainha do Sul
+mx_reality_show
++r Acumuladores|Acumuladores Compulsivos; Desafio sob Fogo|Forged in Fire; Keeping Up with the Kardashians|Família Kardashian|As Kardashians; Selling Sunset|Sunset: Milha de Ouro
++r Rio Shore; Cozinha sob Pressão; Que Marravilha!; Dancing Brasil; America's Next Top Model; Quilos Mortais; 90 Dias para Casar; O Vestido Ideal; Corrida Louca; The Bachelorette; Exathlon; Troca de Esposas; Bake Off Júnior; Busão do Brasil; Amor a Bordo; Bofe de Elite; Túnel do Amor; Are You the One Brasil; Catfish; Grávida aos 16; Queen Stars; Nasce uma Rainha; Corrida das Blogueiras; Batalha dos Confeiteiros; Fábrica de Casamentos; Duelo de Mães; À Prova de Tudo; Pesca Mortal; Febre do Ouro; Dating Around; Casamento à Primeira Vista; Undressed; A Ilha com Bear Grylls; Alone; Beast Games; Glow Up; Mandou Bem; Making the Cut; Next in Fashion; Making the Band; Bachelor Brasil; Os Melhores Anos das Nossas Vidas; The Traitors; The Challenge; Real World; Chef ao Pé do Ouvido; Minha Mãe Cozinha Melhor que a Sua; The Floor; Casa do Patrão; Game dos Clones
+mx_sitcom
++r Pais e Filhos; Punky, a Levada da Breca|Punky; Mad About You|Louco por Você; The King of Queens|O Rei do Queens; Partiu Shopping
++r Alf; My Name Is Earl; As Visões da Raven; Monty Python; Raising Hope; Speechless; Barry; Girls; Broad City; One Day at a Time; The Conners; The Cosby Show; Good Times; Step by Step; Blossom; Super Vicky; Alô, Alô!; A Ilha dos Birutas; Agente 86; Os Três Patetas; 8 Simple Rules; Hope & Faith; Joey; Spin City; Dharma & Greg; 3rd Rock from the Sun; Caroline in the City; Ellen; Murphy Brown; Clarissa; Kath & Kim; Catastrophe; Episodes; Bob Hearts Abishola; B Positive; Undateable; Whitney; Baby Daddy; Melissa & Joey; Better Off Ted; Outsourced; Man with a Plan; Entre Tapas e Beijos; Os Roni; Louco por Elas; Meu Cunhado; Ô... Coitado!; Cilada; A Sogra que Te Pariu; Tô de Graça; Auto Posto; Treme Treme; Aline; Separação?!; Macho Man; Adorável Psicose; Família Paraíso; O Dono do Lar
+mx_serie_policial
++r Cagney & Lacey|Cagney e Lacey; 9mm: São Paulo|9mm|9 mm; CHiPs|Chips; Homeland; Ghost Whisperer|Entre Vidas; Nikita|La Femme Nikita; Tiras, a Força da Lei|Tiras; Comissário Rex|Rex
++r Hawaii Five-0; FBI; The Following; Major Crimes; Unforgettable; The Blacklist; Person of Interest; Nancy Drew; As Panteras; Baretta; Father Brown; 24 Horas; Death in Paradise; A Lei e o Crime; Na Forma da Lei; 1 Contra Todos; Delegacia de Mulheres; Plantão de Polícia; Justiça; Águia na Cabeça; Matlock; MacGyver; Remington Steele; Chuck; Burn Notice; Graceland; Will Trent; High Potential; Poker Face; Slow Horses; Departamento Q; Marcella; Collateral; Whitechapel; Família Soprano; The Sinner; Des; Adolescência; The Outsider; Perception; Profiler; Millennium; Medium; Motive; Rookie Blue; Flashpoint; Cardinal; Inspetor Montalbano; Maigret; Alias
+mx_serie_fantasia_scifi
++r Contratempos|Quantum Leap; Sliders|Dimensões Paralelas; Snowpiercer|Expresso do Amanhã; As Crônicas de Shannara|Crônicas de Shannara|Shannara; Stargate SG-1; Andromeda; Alf, o ETeimoso|Alf; Terra Nova; V: A Batalha Final|V: A Batalha|V
++r Angel; O Homem de Seis Milhões de Dólares; A Mulher Biônica; The 4400; Gen V; Lovecraft Country; The Sandman; Sombra e Ossos; Cursed; Wandinha; Percy Jackson; 12 Monkeys; Continuum; Timeless; Travelers; Jericho; The Walking Dead; Skeleton Crew; The Acolyte; Agatha Desde Sempre; Moon Knight; Ms. Marvel; She-Hulk; Roswell; Eureka; Warehouse 13; Haven; Sanctuary; Torchwood; Misfits; Being Human; Alien: Earth; Pluribus; Murderbot; Constellation; Onisciente; Night Sky; Krypton; Titans; Patrulha do Destino; Raio Negro; Stargirl; Gotham; Pushing Daisies; Tru Calling; Joan of Arcadia; Dead Like Me; Wonderfalls; Kyle XY; Alphas; Dollhouse; Zoo; Brave New World; Kings; Black Sails; O Homem do Castelo Alto; Upload; Resident Alien
+mx_personagem_sitcom
++r Barry Kripke|Kripke; Steph; Denise; Sal; O Capitão|Capitão; Marvin Eriksen|Marvin; Joe Pritchett|Joe
++r Stuart; Emily; Priya; Zack; Presidente Siebert; Janine Davis; Missy; Meemaw; Victoria; Quinn; Nora; Karen; Carl; Patrice; Loretta; Curtis; Gary Blauman; Sandy Rivers; Wendy; Alan; Evelyn; Kandi; Walden; Lyndsey; Herb; Chelsea; Mia; Dr. Linda Freeman; Gordon; Courtney; Louis; Bridget; Eldridge; Kate; Gloria; Haley; Alex; Luke; Dylan; DeDe; Pepper; Gil Thorpe; Barkley; Fizbo; Frank Dunphy; Javier; Larry; Barb; Pam; Sr. Kleezak; Ronaldo; Longines; Arvin; Bill; Janice; Ramona Nowitzki; Kathy O'Brien; Garrison Cootes; Mrs. Tyler; Swarley; Constance; Pastor Jeff; Dr. Sturgis
+mx_personagem_serie_medica
++r Atticus Lincoln|Link; Thatcher Grey|Thatcher; Leah Murphy|Leah; Ellis Shepherd|Ellis; Sofia Sloan|Sofia; Lea Dilallo|Lea; Todd Quinlan|Todd; Ted Buckland|Ted; Jordan Sullivan|Jordan; Tuck Jones|Tuck; Dr. Evandro|Evandro; Dra. Carolina|Carolina
++r Addison; Cormac Hayes; Nathan Riggs; Stephanie Edwards; Shane Ross; Heather Brooks; Denny Duquette; Erica Hahn; Carina DeLuca; Tom Koracick; Nico Kim; Winston Ndugu; Simone Griffith; Lucas Adams; Jules Millin; Mika Yasuda; Benson Kwan; Zola; Reed Adamson; Charles Percy; Sadie Harris; Gary Clark; Susan Grey; Eliza Minnick; Penny Blake; Amber Volakis; Martha Masters; Chi Park; Jessica Adams; Stacy Warner; Dominika; Michael Tritter; Edward Vogler; Marcus Andrews; Laverne; Carol Hathaway; Susan Lewis; Robert Romano; Greg Pratt; Ray Barnett; Randolph Bell; Hawkeye; Claire Fraser; Dr. Robby
+mx_personagem_series_2000
++r Daniel Faraday|Faraday; Frank Lapidus|Lapidus; Chuck|Deus|Chuck Shurley; LJ Burrows|LJ; Penny Widmore|Penny; Ash; Rose; Anna Milton|Anna; Pearl Zhu|Pearl; Liz Forbes|Xerife Forbes; Lúcifer|Lucifer; A Morte|Morte; Finn Mikaelson|Finn
++r Michael; Boone; Shannon; Libby; Jacob; Miles; Charlotte; Alex; Ethan; Bernard; Vincent; Aaron; Keamy; Nikki; Paulo; Pierre Chang; Dogen; C-Note; Abruzzi; Gretchen; Whistler; Haywire; Tweener; Westmoreland; Kellerman; General Krantz; Diretor Pope; Harry; Hannah; Lumen; Harrison; Astor; Cody; Quinn; Lila; Jordan Chase; Isaak Sirko; Vogel; Saxon; Lundy; Jamie Batista; Crowley; Gabriel; Metatron; Rowena; Meg; Ruby; Azazel; Lilith; Garth; Zachariah; Raphael; Uriel; Billie; Abaddon; Benny; Amara; Ketch; Bela Talbot; Adam Milligan; Eileen; Kol; Esther; Mikael; Lexi; Isobel; Vicki; John Gilbert; Silas; Enzo; Lily Salvatore; Jules; Mason Lockwood; Hayley; Davina; Tatia; Bill Forbes; Carol Lockwood; Logan Fell; Markos; Sybil
+mx_serie_br
++r Shazan e Xerife|Shazan, Xerife e Cia; Todxs Nós|Todxs Nos; Homens; Cinco Vezes Comédia|5x Comédia
++r O Bem-Amado; Verdades Secretas; Desejo; Riacho Doce; Incidente em Antares; Sex Appeal; Sob Nova Direção; S.O.S. Emergência; Sandy & Junior; Ciranda Cirandinha; O Hóspede Americano; Contos do Edgar; Copa Hotel; Todas as Mulheres do Mundo; O Jogo que Mudou a História; Cidade Proibida; As Cariocas; Subúrbia; Serra Pelada; Aldo; Sob Pressão: Covid; Tudo o que É Sólido Pode Derreter; Turma do Pererê; Notícias Populares; Nada Suspeitos; Passaporte para Liberdade; Verdades Secretas II; Terrores Urbanos; Operação Maré Negra; Conselho Tutelar; Plano Alto; Milagres de Jesus; Rei Davi; Sansão e Dalila; A História de Ester; Tô Frito; Agora Sim; Guerreiros do Sol; Dias Perfeitos; 171 – Negócio de Família; 171; Brasil Imperial; Colônia
+mx_filme_br
++r Dona Flor e Seus Dois Maridos|Dona Flor; O Dragão da Maldade contra o Santo Guerreiro|O Dragão da Maldade; Luccas Neto em Acampamento de Férias|Luccas Neto; Real: O Plano por Trás da História|Real; Noel, Poeta da Vila|Noel; Vinicius; Raul, o Início, o Fim e o Meio|Raul; Loki: Arnaldo Baptista|Loki
++r Tapete Vermelho; As Mães de Chico Xavier; Irmã Dulce; Os Trapalhões na Serra Pelada; O Cangaceiro Trapalhão; Simão, o Fantasma Trapalhão; Castelo Rá-Tim-Bum; Houve uma Vez Dois Verões; Real Beleza; Janela da Alma; Uma Noite em 67; Cássia Eller; Vai que Dá Certo; Crô; E Aí... Comeu?; Divã; Avassaladoras; Sexo, Amor e Traição; A Partilha; Pequeno Dicionário Amoroso; Depois a Louca Sou Eu; O Primeiro Dia; Deserto Feliz; Cama de Gato; Contra Todos; Tiradentes; Bonitinha, mas Ordinária; Orfeu do Carnaval; São Paulo S.A.; O Assalto ao Trem Pagador; Aviso aos Navegantes; Carnaval Atlântida; Nem Sansão nem Dalila; Matar ou Correr; Casinha Pequenina; O Corintiano; O Vendedor de Linguiça; Tristeza do Jeca; Sai da Frente; Candinho; Caiçara; Rio Babilônia; Rádio Pirata; Garota de Ipanema; Roberto Carlos em Ritmo de Aventura; Cabra-Cega; Ação Entre Amigos; Sequestro do Voo 375; Ritas; Retrato de um Certo Oriente; Malu; O Rastro; Propriedade; Paloma; Rio Doce; Cyclone; Chatô; Garrincha; Boleiros; Capitães da Areia; Budapeste; Benjamim; Estorvo; Nise; Villa-Lobos; Trash; Reza a Lenda; 10 Segundos para Vencer; Legalize Já; Polícia Federal; Minha Fama de Mau; Hebe; Veneza; Eike; Barba Ensopada de Sangue; Piedade; Sertânia; King Kong en Asunción; Casa de Antiguidades; Alvorada; Narciso em Férias; AmarElo; Martírio; Corumbiara; Ex-Pajé; O Território
+mx_livro
++r Mensagem; Ensaios|Ensaios de Montaigne; Epopeia de Gilgamesh|Gilgamesh; Ben-Hur; O Chamado Selvagem|O Chamado da Floresta; O Corcunda de Notre-Dame|Notre-Dame de Paris; Minha Luta|Mein Kampf
++r Hamlet; Laranja Mecânica; O Idiota; O Vermelho e o Negro; Germinal; Viagem ao Centro da Terra; Vinte Mil Léguas Submarinas; A Volta ao Mundo em 80 Dias; Oliver Twist; David Copperfield; Grandes Esperanças; Um Conto de Natal; Razão e Sensibilidade; Emma; Mulherzinhas; As Aventuras de Tom Sawyer; Huckleberry Finn; A Ilha do Tesouro; O Médico e o Monstro; Sherlock Holmes; Os Sofrimentos do Jovem Werther; Decamerão; Assim Falou Zaratustra; O Príncipe; A Arte da Guerra; A República; O Capital; Manifesto Comunista; Sapiens; Sidarta; O Lobo da Estepe; Demian; O Amor nos Tempos do Cólera; Crônica de uma Morte Anunciada; O Aleph; A Casa dos Espíritos; O Evangelho Segundo Jesus Cristo; Memorial do Convento; Os Maias; O Primo Basílio; O Crime do Padre Amaro; Livro do Desassossego; O Caçador de Pipas; A Menina que Roubava Livros; O Menino do Pijama Listrado; Cinquenta Tons de Cinza; As Crônicas de Gelo e Fogo; Neuromancer; O Conto da Aia; On the Road; As Vinhas da Ira; Ratos e Homens; O Coração das Trevas; O Senhor das Moscas; A Insustentável Leveza do Ser; É Assim que Acaba; Os Sete Maridos de Evelyn Hugo; O Poder do Hábito; Pai Rico, Pai Pobre; O Segredo; Quem Mexeu no Meu Queijo?; Como Fazer Amigos e Influenciar Pessoas; Comer, Rezar, Amar; Marley & Eu; A Cabana; O Monge e o Executivo; As Mil e Uma Noites; Pinóquio; Peter Pan; Mary Poppins; O Mágico de Oz; O Jardim Secreto; Pollyanna; Heidi; A Fantástica Fábrica de Chocolate; Matilda; O Fantasma da Ópera; E o Vento Levou; Doutor Jivago; O Amante de Lady Chatterley; O Perfume; O Leitor; A Peste; A Náusea; O Segundo Sexo; Eneida; Édipo Rei; Antígona; Alcorão; Torá; Mahabharata; Bhagavad Gita; Tao Te Ching; A Origem das Espécies; Cosmos; Uma Breve História do Tempo; O Gene Egoísta; O Livro dos Espíritos; Utopia; Elogio da Loucura; Leviatã; O Contrato Social; Walden; Folhas de Relva; O Corvo; As Flores do Mal; O Rei de Amarelo; O Chamado de Cthulhu; Entrevista com o Vampiro; O Silêncio dos Inocentes; O Poderoso Chefão; Tubarão; Forrest Gump; Clube da Luta; Trainspotting; Nada de Novo no Front; Por Quem os Sinos Dobram; Adeus às Armas; Paris é uma Festa; O Deserto dos Tártaros; O Leopardo; A Amiga Genial; Kafka à Beira-Mar; Norwegian Wood; 1Q84; Persépolis; Maus; Pachinko; Americanah; O Mundo se Despedaça; Verity
+mx_livro_fantasia
++r O Pistoleiro; O Rei do Inverno|Rei do Inverno; Sétimo; Bento; A Seleção; Cidade da Lua Crescente|Crescent City; O Herói das Eras; A Quinta Estação|Terra Partida; A Lenda de Drizzt|Drizzt|O Elfo Negro; O Assassino do Rei|Assassino do Rei
++r A Guerra dos Tronos; O Caminho dos Reis; Elantris; Chama de Ferro; Sangue e Cinzas; O Príncipe Cruel; Six of Crows; As Peças Infernais; O Livro do Cemitério; A Torre Negra; O Ciclo de Terramar; O Único e Eterno Rei; A Espada na Pedra; Crônicas Saxônicas; O Último Reino; As Crônicas de Dragonlance; Forgotten Realms; Filhos do Éden; O Inimigo do Mundo; Os Sete; As Crônicas de Spiderwick; Nevermoor; Deltora Quest; Rangers: Ordem dos Arqueiros; Septimus Heap; Beowulf; A Princesa Prometida; Uma Dobra no Tempo; Piranesi; O Mar sem Estrelas; Babel; Filhos de Sangue e Osso; A Vida Invisível de Addie LaRue; Um Tom Mais Escuro de Magia; Enraizados; Saga do Assassino; O Poder da Espada; O Dragão Renascido; Hush, Hush; Casa de Terra e Sangue; Powerless; Belladonna; Uma Magia Mortal; O Mundo de Gelo e Fogo; Animais Fantásticos; A Fúria dos Reis; A Tormenta de Espadas; O Festim dos Corvos; A Dança dos Dragões; As Provações de Apolo; O Poço da Ascensão; O Império Final; O Temor do Sábio
+mx_livro_ficcao_cientifica
++r Jogador Nº 2|Ready Player Two; Devoradores de Estrelas|Projeto Hail Mary; Snow Crash|Nevasca; Um Cântico para Leibowitz|Cântico para Leibowitz; Minority Report; Star Wars: Herdeiro do Império; História da Sua Vida e Outros Contos
++r Revolta na Lua; A Floresta Sombria; O Fim da Morte; Os Testamentos; O Mundo Perdido; Artemis; Matadouro 5; O Planeta dos Macacos; O Homem Ilustrado; As Cavernas de Aço; O Sol Desvelado; Um Reflexo na Escuridão; Valis; Autoridade; Aceitação; Guerra do Velho; Não Verás País Nenhum; Messias de Duna; Imperador Deus de Duna; Herdeiras de Duna; Hereges de Duna; Mona Lisa Overdrive; O Restaurante no Fim do Universo; Divergente; Maze Runner; O Doador de Memórias; A 5ª Onda; Admirável Mundo Novo Revisitado; A Aldeia dos Malditos; Estrela Vermelha; Máquinas Como Eu; Klara e o Sol; Tau Zero; A Nova Atlântida; Viagem ao Céu; Binti; Os Humanoides; As Fontes do Paraíso; O Senhor da Luz; Robôs do Amanhecer; Robôs e Império
+mx_livro_juvenil
++r Desaparecidos|Gone; Dezesseis Luas|Beautiful Creatures; Mentirosos|We Were Liars; Sol da Meia-Noite|Midnight Sun; Jogos de Herança|The Inheritance Games; O Orfanato da Srta. Peregrine para Crianças Peculiares|O Orfanato da Srta. Peregrine|O Lar da Srta. Peregrine; Quatro Amigas e um Jeans Viajante|A Irmandade das Calças Viajantes; Garota Exemplar; O Diário de Anne Frank|Diário de Anne Frank; Lola e o Garoto da Casa ao Lado; Will & Will|Will e Will; Moxie
++r O Verão que Mudou Minha Vida; Diário de uma Princesa; Garota Online; Príncipe Cruel; Estilhaça-me; Delírio; Legend; Caraval; O Ódio que Você Semeia; Aristóteles e Dante Descobrem os Segredos do Universo; Powerless; O Lar da Srta. Peregrine para Crianças Peculiares; A 5ª Onda; Eu Sou o Número Quatro; A Barraca do Beijo; After; Por Lugares Incríveis; A Lógica Inexplicável da Minha Vida; Tudo e Todas as Coisas; O Sol Também é uma Estrela; Gossip Girl; Pretty Little Liars; Diários do Vampiro; Marcada; House of Night; Anna e o Beijo Francês; Isla e o Final Feliz; Os Lobos de Mercy Falls; Calafrio; A Guerra que Salvou a Minha Vida; Os Dois Morrem no Final; Amor & Gelato; A Elite; A Escolha; A Herdeira; A Coroa; Prova de Fogo; A Cura Mortal; A Cantiga dos Pássaros e das Serpentes; Amanhecer na Colheita; P.S.: Ainda Amo Você
+mx_livro_misterio
++r Adeus, Minha Adorada|Adeus Minha Querida; Poirot Perde uma Cliente; O Colecionador; Arsène Lupin, Ladrão de Casaca|O Ladrão de Casaca; O Paciente; O Convidado
++r Convite para um Homicídio; A Ratoeira; Testemunha de Acusação; As Memórias de Sherlock Holmes; Origem; O Segredo dos Segredos; A Rainha do Castelo de Ar; A Empregada; Verity; Os Assassinatos da Rua Morgue; A Carta Roubada; O Destino Bate à Sua Porta; A Sangue Frio; Um de Nós Está Mentindo; Manual de Assassinato para Boas Garotas; O Colecionador de Ossos; Ilha do Medo; O Poeta; Agosto; A Grande Arte; O Escaravelho do Diabo; O Mistério do Cinco Estrelas; Um Cadáver Ouve Rádio; O Silêncio da Chuva; Bom Dia, Verônica; Suicidas; Dias Perfeitos; Jantar Secreto; Uma Mulher no Escuro; Nancy Drew; O Bicho-da-Seda; O Dossiê Pelicano; A Firma; Tempo de Matar; O Segredo do Meu Marido; Caixa de Pássaros; Mentirosos; A Última Festa; A Lista de Convidados; O Casal que Mora ao Lado; O Hipnotista; O Jardim das Borboletas; Hora Zero; Cartas na Mesa; Morte na Praia; Punição para a Inocência; Noite sem Fim; O Mistério do Trem Azul; Os Quatro Grandes; A Casa do Penhasco; Tragédia em Três Atos; Morte nas Nuvens; Cipreste Triste; Cinco Porquinhos; Os Relógios; A Terceira Moça; A Noite das Bruxas; Nêmesis; Um Crime Adormecido; O Cavalo Amarelo; A Extravagância do Morto; A Maldição do Espelho; Sócios no Crime; O Adversário Secreto; O Enigma do Quarto 622
+mx_livro_stephen_king
++r Salem|'Salem|A Hora do Vampiro; A Metade Sombria|A Metade Negra; Último Turno|No Fim do Turno; Misery: Louca Obsessão|Louca Obsessão|Angústia|Misery; 1408|O Quarto 1408; Cemitério Maldito|O Cemitério; Os Justiceiros|Os Reguladores; Sombras da Noite; As Crianças do Milharal|Colheita Maldita; Janela Secreta, Jardim Secreto|Janela Secreta
++r Depois; Buick 8; A História de Lisey; A Casa Negra; Tudo é Eventual; Escuridão Total sem Estrelas; O Bazar dos Sonhos Ruins; Com Sangue; Mais Sombrio; Sobre a Escrita; Dança Macabra; A Hora do Lobisomem; A Pequena Caixa de Gwendy; 1922; Os Langoliers; Never Flinch
+classicos
++r Joaquín Rodrigo|Rodrigo; Carl Orff|Orff; Agustín Barrios|Barrios|Barrios Mangoré; Scott Joplin|Joplin; Johann Christian Bach|J.C. Bach; Domenico Scarlatti; César Cui|Cui; Benedetto Marcello|Marcello; Charles-Louis Hanon|Hanon; João Carlos Martins; Johann Strauss|Johann Strauss II; Richard Strauss
++r Kodály; Vaughan Williams; Guerra-Peixe; Radamés Gnattali; Edino Krieger; Leoncavallo; Mascagni; Gounod; Tárrega; Bruch; Clara Schumann; Fanny Mendelssohn; Allegri; Hindemith; Khachaturian; Luciano Berio; Luigi Nono; Meyerbeer; Lehár; Suppé; Yann Tiersen; Max Richter; Fernando Sor; Mauro Giuliani; Henrique Oswald; Leopoldo Miguez; Brasílio Itiberê; Lobo de Mesquita; Osvaldo Lacerda; Jocy de Oliveira; Wilhelm Friedemann Bach; C.P.E. Bach; Leopold Mozart; Geminiani; Zipoli; Burgmüller; Kabalevsky; John Adams; Karl Jenkins; Nadia Boulanger; Lili Boulanger; Florence Price; Barbara Strozzi; Waldteufel; Korngold; Kurt Weill; Finzi; Delius; Turina; Sarasate; Wieniawski; Vieuxtemps; Szymanowski; Enescu; Suk; Glazunov; Balakirev; Mompou
+mpb
++r Paulinho Moska|Moska; Wilson Simoninha|Simoninha; Kleiton e Kledir|Kleiton & Kledir; Byafra|Biafra; Cícero|Cicero; José Miguel Wisnik|Zé Miguel Wisnik; Tuca; Cida Moreira|Cida Moreyra
++r Carlinhos Brown; Cássia Eller; 14 Bis; Boca Livre; MPB4; Quarteto em Cy; Secos & Molhados; Os Mutantes; Francis Hime; Joanna; Luiza Possi; Fátima Guedes; Olivia Byington; Olivia Hime; Leny Andrade; Alaíde Costa; Geraldo Vandré; Sérgio Ricardo; Ná Ozzetti; Tetê Espíndola; Almir Sater; Renato Teixeira; Guilherme Arantes; Angela Ro Ro; Ed Motta; Max de Castro; Pedro Mariano; Tulipa Ruiz; Mallu Magalhães; Marcelo Camelo; Rodrigo Amarante; Silva; Melim; Ana Vilela; Roberta Sá; Mariana Aydar; Vitor Ramil; Nei Lisboa; Bebeto Alves; Paulo César Pinheiro; Paulo Diniz; Amelinha; Vital Farias; Xangai; Elomar; Cátia de França; Lula Côrtes; Robertinho de Recife; Dominguinhos; Wagner Tiso; Toninho Horta; Tavito; Dalto; Jair Rodrigues; Nelson Motta; Sivuca; Marcos Valle; Carlos Lyra; Roberto Menescal; Celso Fonseca; Preta Gil; Moreno Veloso; Zeca Veloso; Bala Desejo; O Terno; Criolo; Emicida; Tribalistas; Ceumar; Badi Assad; Maria Alcina; Diana Pequeno; Marília Medalha; Quinteto Violado; Banda de Pau e Corda; Quinteto Armorial; Zé Geraldo; Guinga; Luiz Tatit; Celso Viáfora; Lula Queiroga; Otto; Siba; Isabella Taviani; Ana Cañas; Tiê; Bruna Caram; Marina de la Riva; Fernanda Takai; Fernanda Abreu; Verônica Ferriani; Castello Branco; Phill Veras; Dani Black; Pedro Luís; Paulinho Pedra Azul; Vander Lee; Saulo; Roberto Ribeiro; Agostinho dos Santos; Sidney Miller; Billy Blanco; Benito di Paula; Hyldon; Cassiano; Ritchie; Selma Reis; Cláudio Nucci; Zé Renato; Zé Ibarra; Jota.pê; Os Garotin; Marina Sena; Luedji Luna; Xênia França; Josyara; Juçara Marçal; Metá Metá; Mateus Aleluia; Os Tincoãs; Virgínia Rodrigues; Margareth Menezes
+mu_anos2000
++r M.I.A.|MIA; LeAnn Rimes|Leann Rimes; Daft Punk
++r Dido; Adele; Jack Johnson; John Mayer; James Morrison; Colbie Caillat; Sara Bareilles; KT Tunnett; T-Pain; Lil Jon; Snoop Dogg; Dr. Dre; Craig David; Anastacia; Tiziano Ferro; Benny Benassi; Bob Sinclar; David Guetta; Kaskade; Cascada; Basshunter; Moby; Matchbox Twenty; The Calling; Lifehouse; Train; Five for Fighting; Travis; The Script; Plain White T's; System of a Down; Limp Bizkit; Papa Roach; Slipknot; P.O.D.; Staind; The Offspring; Jimmy Eat World; All-American Rejects; Dashboard Confessional; Yellowcard; Kaiser Chiefs; Interpol; Muse; White Stripes; Wolfmother; Jet; The Hives; Placebo; Radiohead; Red Hot Chili Peppers; Foo Fighters; U2; Bon Jovi; Robbie Williams; Ronan Keating; Kate Nash; The Ting Tings; MGMT; Macy Gray; India.Arie; Erykah Badu; Jill Scott; D'Angelo; Aaliyah; Brandy; Monica; Kelis; Eve; Lil' Kim; Nas; DMX; Busta Rhymes; Cypress Hill; Jamie Foxx; R. Kelly; Omarion; B2K; Bow Wow; Baby Bash; Fat Joe; Kevin Lyttle; Wayne Wonder; Susan Boyle; Il Divo; Andrea Bocelli; Enya; Alizée; Lorie; In-Grid; Alex Gaudino; Modjo; Stardust; Fragma; ATB; Paul van Dyk; Tiësto; Armin van Buuren; La Oreja de Van Gogh; Paulina Rubio; Thalía; Belinda; Maná; Chayanne; Luis Fonsi; Aventura; Calle 13; Julieta Venegas; Justin Bieber; Jay Sean; Iyaz; Jordin Sparks; A*Teens; Vertical Horizon; Crazy Town; Alien Ant Farm; Uncle Kracker; Smash Mouth; Bomfunk MC's; Darude; Sonique; Sophie Ellis-Bextor; Room 5; Junior Senior; DJ Ötzi; Crazy Frog; Gnarls Barkley; Hinder; Rise Against; Three Days Grace; Breaking Benjamin; Seether; Disturbed; Godsmack; The Rasmus; HIM; Nightwish; Within Temptation; Lacuna Coil; Switchfoot; Relient K
+mu_boyband
++r Fly|Banda Fly; Os Abelhudos|Abelhudos; Winner; Restart; Ciclone; Piso 21; Reik
++r P9; 911; 2PM; iKON; Kat-Tun; NEWS; MN8; Caught in the Act; Worlds Apart; 3T; O-Zone; Mercurio; Los Chicos; Locomia; Rixton; Bad Boys Inc; Ultimate Kaos; Soul Decision; No Mercy; 5 Seconds of Summer; HomeTown; D-Side; Phixx; North and South; Treasure; Astro; The Boyz; ZEROBASEONE; RIIZE; BOYNEXTDOOR; TWS; SF9; Pentagon; VIXX; Infinite; Beast; Highlight; BtoB; B1A4; Block B; Teen Top; MBLAQ; SS501; Sechs Kies; g.o.d; Nu'est; B.A.P; WayV; SuperM; dearALICE
+mu_divas
++r Jade Thirlwall|Jade; Perrie Edwards|Perrie; Leigh-Anne Pinnock|Leigh-Anne; Tarja Turunen|Tarja; Hayley Williams; Sandra
++r Diana Ross; Gloria Gaynor; Barbra Streisand; Aretha Franklin; Annie Lennox; Kate Bush; Sade; Ciara; Toni Braxton; Megan Thee Stallion; Florence Welch; Amy Winehouse; Lindsay Lohan; Ashlee Simpson; Belinda Carlisle; Debbie Gibson; Tiffany; Samantha Fox; Kim Wilde; Olivia Newton-John; Bonnie Tyler; Donna Lewis; Dido; Laura Pausini; Thalía; Paulina Rubio; Anitta; Karol G; Rosalía; Natti Natasha; Tini; Lali; Danna Paola; Belinda; Anahí; Jisoo; Normani; Lauren Jauregui; Dinah Jane; Ally Brooke; Rina Sawayama; Dolly Parton; Shania Twain; Faith Hill; Carrie Underwood; Kacey Musgraves; Geri Halliwell; Victoria Beckham; Mel C; Emma Bunton; Natalia Oreiro; Jordin Sparks; Mary J. Blige; Brandy; Monica; Aaliyah; Missy Elliott; Ashanti; Kelly Rowland; Michelle Williams; Solange; Nicole Scherzinger; Dannii Minogue; Anastacia; Alizée; Mylène Farmer; Dalida; Édith Piaf; Loreen; Sigrid; Aurora; Becky Hill; Jorja Smith; Ella Henderson; JoJo; Christina Milian; Bridgit Mendler; Bella Thorne; Kehlani; Ella Mai; Tinashe; Janelle Monáe; Addison Rae; Reneé Rapp; Slayyyter; Conchita Wurst; Dionne Warwick; Roberta Flack; Patti LaBelle; Chaka Khan; Grace Jones; Irene Cara; Taylor Dayne; Lisa Stansfield; Karen Carpenter; Dusty Springfield; Petula Clark; Nancy Sinatra; Lara Fabian; Enya; Sinéad O'Connor; Dolores O'Riordan; Sarah Brightman
+mu_axe
++r Banda Eva|Eva; Cheiro de Amor|Banda Cheiro de Amor
++r Raça Pura; Oz Bambaz; Robyssão; Swing do P; Trio Elétrico Dodô e Osmar; Armandinho; Bom Balanço; Missinho; Emanuelle Araújo; Afrodisíaco; Kaçamba; Ramon Cruz; Fit Dance; Dan Miranda; Trivela; Trio da Huanna; New Hit; Jauperi; Peu Meurray; Edu Casanova
+mu_djs
++r DJ Marky|Marky; DJ Patife|Patife; Mau Mau|DJ Mau Mau; DJ Memê|Memê; Zé Gonzales|Zegon; Ownboss|Öwnboss; Hugel; Luciano; Vegas; Vangelis; DJ GBR|GBR
++r Dimitri Vegas; Jeff Mills; Sven Väth; Dom Dolla; Tale of Us; Adriatique; Tchami; Malaa; Sigala; Joel Corry; Laidback Luke; Fedde Le Grand; Chuckie; Nervo; Krewella; Alison Wonderland; Rezz; Rusko; Benga; Skream; Goldie; Roni Size; LTJ Bukem; Andy C; Pendulum; Renato Cohen; Anderson Noise; Mary Olivetti; Eli Iwasa; Illusionize; Barja; Zerb; Bruno Be; Breaking Beattz; Pontifexx; JØRD; Tropkillaz; Laudz; DJ Marlboro; Dennis DJ; FP do Trem Bala; Papatinho; Rennan da Penha; Pete Tha Zouk; Pete Tong; Erick Morillo; Roger Sanchez; Little Louie Vega; Masters at Work; Todd Terry; Todd Edwards; Armand van Helden; Mousse T.; Junior Jack; ATB; Gareth Emery; Markus Schulz; Aly & Fila; Neelix; Blazy; Wrecked Machines; Skazi; GMS; Ace Ventura; Liquid Soul; Captain Hook; Juno Reactor; Astral Projection; Hernán Cattáneo; Sasha; John Digweed; Nick Warren; Danny Tenaglia; Dubfire; Deep Dish; Adam Beyer; Enrico Sangiuliano; Victor Ruiz; Ben Böhmer; Lane 8; &ME; Rampa; Adam Port; Bedouin; Carlita; Marco Carola; Jamie Jones; Loco Dice; The Martinez Brothers; Paco Osuna; Ricardo Villalobos; Michael Bibi; PAWSA; Mau P; Cloonee; Gordo; Carnage; Yellow Claw; Baauer; RL Grime; Flosstradamus; Dillon Francis; Zeds Dead; Subtronics; Kayzo; Slander; Quintino; Blasterjaxx; Bassjackers; Vicetone; Tritonal; Cash Cash; 3LAU; Matoma; Klingande; Bakermat; Kungs; Ofenbach; Sam Feldt; Lucas & Steve; Showtek; Headhunterz; Angerfist; Brennan Heart; Coone; Da Tweekaz; Timmy Trumpet; Scooter; Cascada; Basshunter; Gigi D'Agostino; Eiffel 65; Robert Miles; Darude; Faithless; Underworld; Orbital; Leftfield; Groove Armada; Basement Jaxx; Röyksopp; Air; Cassius; Etienne de Crécy; Laurent Garnier; Vitalic; Boys Noize; Gesaffelstein; Kavinsky; Nicolas Jaar; Burial; Floating Points; Caribou; DJ Shadow; Cut Chemist; Grandmaster Flash; Kool Herc; Jazzy Jeff; Afrika Bambaataa; DJ Khaled; DJ Premier; J Dilla
+mu_duplas
++r Raul Torres e Florêncio|Torres e Florêncio; Irmãs Galvão|As Galvão; Souza e Monteiro; Divino e Donizete
++r Jararaca e Ratinho; Zé Carreiro e Carreirinho; Pedro Bento e Zé da Estrada; Durval e Davi; Rosa e Rosinha; As Marcianas; Irmãs Castro; Duo Glacial; Tinoco e Zé Paulo; Goiano e Paranaense; Pedro e Benício; Carreiro e Capataz; Kleo Dibah e Rafael; Breno e Caio Cesar; Roby e Roger; Rud e Robson; Alex e Yvan; Althair e Alexandre; Bob e Robison; André e Andrade; Felipe e Falcão; Pedro Paulo e Matheus; Max e Luan; Ana Clara e Vitória; Lu e Robertinho; Palmeira e Biá; Mandi e Sorocabinha; Nhô Belarmino e Nhá Gabriela; Moreno e Moreninho; Sulino e Marrueiro; Abel e Caim; Caçula e Marinheiro; Mococa e Paraíso; Jacó e Jacozito; João Lucas e Marcelo; Lucas Reis e Thácio; César Oliveira e Rogério Melo; Diego e Arnaldo; Fiduma e Jeca; João Victor e Rodrigo; Bruna e Keyla; Leyde e Laura; João Márcio e Fabiano; Milionário e Marciano; Praião e Prainha; Zé Fortuna e Pitangueira; Leôncio e Leonel; Silveira e Silveirinha; Biá e Dino Franco; Dino Franco e Mouraí
+mu_emo
++r Never Shout Never|NeverShoutNever; Panda|PXNDX; Aliados 13|Aliados; Tihuana; Granada; Copeland; Mae; Stevens; Replace
++r Pitty; Scracho; Envydust; Rancore; Catch Side; Darvin; Aditive; Ponto Nulo no Céu; Esteban; Cueio Limão; Dead Fish; Avril Lavigne; Saves the Day; Gym Class Heroes; Flyleaf; Evanescence; Tokio Hotel; From First to Last; Bullet for My Valentine; Thirty Seconds to Mars; Alexisonfire; Three Days Grace; Secondhand Serenade; The Ready Set; 3OH!3; Family Force 5; Hellogoodbye; Owl City; Kudai; Allison; Zoé; Insite; Lostprophets; You Me at Six; The Promise Ring; Box Car Racer; +44; Angels & Airwaves; MxPx; Lit; Rufio; Fenix TX; The Ataris; Matchbook Romance; Midtown; Hidden in Plain View; Cartel; Four Year Strong; Set Your Goals; The Starting Line; The Early November; Black Veil Brides; Falling in Reverse; Blessthefall; Marianas Trench; Hedley; Faber Drive; Click Five; Honor Society; Go Radio; Detonautas; Voltare; Tópaz; Sevenlox
+mu_forro
++r Mel com Terra|Banda Mel com Terra; Tropykália|Forrozão Tropykália; Ferro na Boneca; Rabo de Saia; Cascavel
++r Calypso; Zé Dantas; Humberto Teixeira; Zé Marcolino; Camarão; Azulão; Jacinto Silva; Sandro Becker; Capital do Sol; Eliane; Rita de Cássia; Pedrinho Pegação; Tierry; Devinho Novaes; Thiago Freitas; Guilherme Dantas; Cezzinha; Trio Sabiá; Chama Chuva; Ó do Forró; Raiz do Sana; Paratodos; Os Nonatos; Arreio de Ouro; Forró Boys; Cintura Fina; Forró Estourado; Forró Maior; Painel de Controle; Chico Pessoa; Geraldinho Lins; Irah Caldeira; Cristina Amaral; Terezinha do Acordeon; Edigar Mão Branca
+mu_funk
++r William e Duda|William & Duda; MC Dollores|Dollores; MC Kátia|MC Katia|Kátia a Fiel; MC Suel e Amaro; MC Bruninho e Vitinho Ferrari|Vitinho Ferrari; MC Kauan; MC Loma e as Gêmeas Lacração|Gêmeas Lacração; Copacabana Beat
++r MC Bob Rum; Biel; MC Jottapê; MC Duda do Marapé; MC Careca; MC GP; MC Luan da BS; GBR; DJ Ivis; FP do Trem Bala; MC Mayara; MC Tha; MC Sabrina; Bonde da Stronda; Menor do Chapa; MC Andinho; MC Colibri; MC Luciano; MC Mascote; Danda e Tafarel; MC Dentinho; MC Yuri BH; MC Rogerinho; Mulher Filé; Mulher Melancia; MC Jenny; Bibi Babydoll; MC Tarapi; MC Rodrigo do CN; MC Neguinho BDP; MC Vitin LC; Nego Bala; MC Bó do Catarina; MC Robinho da Prata; MC Samuka e Nego; Força do Rap; Coiote e Raposão; Teko e Buzunga
+mu_girlgroup
++r WJSN|Cosmic Girls; Rainbow; Speed; Baccara; Milk Shake
++r 4Minute; T-ara; SISTAR; miss A; Apink; EXID; AOA; Girl's Day; GFriend; LOONA; Everglow; STAYC; Kep1er; NMIXX; f(x); Brown Eyed Girls; After School; Orange Caramel; Momoland; Dreamcatcher; Weeki Meeki; I.O.I; IZ*ONE; fromis_9; tripleS; VIVIZ; Purple Kiss; Billlie; Lovelyz; Oh My Girl; CLC; Gugudan; PRISTIN; UNIS; MEOVV; Eden's Crush; No Angels; Monrose; The Three Degrees; The Emotions; Labelle; The Chiffons; The Marvelettes; Boswell Sisters; Arabesque; Exposé; Seduction; The Cover Girls; Sweet Sensation; Ventino; Fey; FLO; Say Now; Boys World; Paradiso Girls; Vanity 6; Apollonia 6; Mary Jane Girls; Klymaxx; JJ Fad; Harmony Cats; Sublimes; As Meninas; SNZ; BFF Girls; Valkyrie; SCANDAL; Nogizaka46; SKE48; NiziU; Momoiro Clover Z; MAX; Tokyo Performance Doll; Jaula das Gostosonas; VIA Gra; Serebro; Appassionante; Play; Bellefire; Girl Thing; Fem2fem; Solid HarmoniE; Voice of the Beehive; Hi-Town Honeys; Brownstone; Jade; Changing Faces; Kut Klose; Before Dark; Electrik Red; RichGirl; June's Diary; The Clark Sisters
+mu_gospel
++r Som e Louvor|Banda Som e Louvor; Irmão Lázaro|Lázaro; Banda Giom|Giom; Grupo Logos|Logos; Léo Brandão|Leo Brandão; Rodox; Perlla; Vineyard|Vineyard Brasil
++r Ministério Apascentar; PG; Marcelo Aguiar; Padre Antônio Maria; Padre Zeca; Irmã Kelly Patrícia; Grupo Elo; Janires; João Alexandre; Guilherme Kerr; Jorge Camargo; Nelson Bomilcar; Bené Gomes; Comunidade de Nilópolis; Marcus Salles; Templo Soul; Metal Nobre; Stauros; Eterna; Melissa; Os Nazireus; Lourival Freitas; Amanda Ferrari; Samuel Mariano; Estevão Queiroga; Stefhany Absoluta; Central 3; Ministério Avivah; Fernanda Ferro; Dunamis Music; Zoe Lilly; Nelson Ned; Feliciano Amaral; Otoniel e Oziel; Liz Lanne; Soraya Moraes; Kainón; Banda Azul; Sinal de Alerta; Complexo J; Troad; Alex Gonzaga; Altos Louvores; Aline Santana; Juninho Cassimiro
+mu_jazz
++r Tom Jobim|Antonio Carlos Jobim; Hiromi|Hiromi Uehara; Avishai Cohen
++r Ben Webster; Joe Henderson; Artie Shaw; Tommy Dorsey; Joe Pass; Jim Hall; Charlie Christian; John Scofield; Bill Frisell; Marcus Miller; Victor Wooten; Paul Chambers; Stacey Kent; Dee Dee Bridgewater; Dianne Reeves; Betty Carter; Carmen McRae; Anita O'Day; Bessie Smith; Ma Rainey; Mahalia Jackson; Bobby McFerrin; Kurt Elling; Laufey; Branford Marsalis; Donald Byrd; Roy Eldridge; Chuck Mangione; Grover Washington Jr.; David Sanborn; Art Pepper; Lee Konitz; Hank Mobley; Rahsaan Roland Kirk; Pharoah Sanders; Archie Shepp; Albert Ayler; Cecil Taylor; Erroll Garner; Ramsey Lewis; Vince Guaraldi; Michel Petrucciani; Michel Camilo; Gonzalo Rubalcaba; Bebo Valdés; Tito Puente; João Gilberto; Eliane Elias; João Donato; Naná Vasconcelos; Hamilton de Holanda; Romero Lubambo; Quincy Jones; Gary Burton; Milt Jackson; Bobby Hutcherson; J.J. Johnson; Trombone Shorty; Jack Teagarden; Kid Ory; Sammy Davis Jr.; Dean Martin; Mel Tormé; Bing Crosby; Blossom Dearie; Shirley Horn; Abbey Lincoln; Joe Williams; Jimmy Smith; Joey DeFrancesco; Billy Cobham; Jack DeJohnette; Philly Joe Jones; Roy Haynes; Ray Brown; Dave Holland; Scott LaFaro; Kenny Clarke; Kenny Burrell; Grant Green; Al Di Meola; Stanley Jordan; Larry Carlton; Lee Ritenour; Vinicius Cantuária; Yamandu Costa; Raul de Souza; Victor Assis Brasil; Zimbo Trio
+mu_kpopgrupos
++r Young Posse; Target; Nature; History; Halo; Supernova; Dynamic Duo; 100%; POW
++r NCT 127; NCT Dream; WayV; SuperM; CLC; ARTMS; Loossemble; Baby V.O.X; Orange Caramel; PRISTIN; Hello Venus; DRIPPIN; B1A4; ONF; WEi; Gugudan; SS501; Double S 301; Boyfriend; Stellar; Ladies' Code; Brave Girls; LABOUM; Berry Good; APRIL; DIA; Cherry Bullet; Rocket Punch; CSR; Lapillus; QWER; Baby DONT Cry; RESCENE; NCT WISH; AMPERS&ONE; 8TURN; TEMPEST; TNX; TRENDZ; OMEGA X; MIRAE; KINGDOM; OnlyOneOf; A.C.E; IMFACT; UP10TION; UNIQ; Cross Gene; Topp Dogg; Big Star; Leessang; Davichi; Seeya; SECRET NUMBER; bugAboo; woo!ah!; CORTIS; ALLDAY PROJECT; KiiiKiii; KickFlip; NEXZ; NiziU; EXO-CBX; Pink Fantasy; Bvndit; Busters; Elris; ICHILLIN'; ALICE; HOT ISSUE; H1-KEY; Queenz Eye; mimiirose; FIFTY FIFTY; VCHA; Candy Shop; ARrC; NOWADAYS; The Wind; LUN8; Ghost9; MCND; Newkidd; We in the Zone; Great Guys; Noir; D-Crunch; Seven O'Clock; MASC; Snuper; Romeo; MAP6; 24K; Speed; C-Clown; Tasty; JYJ; Fly to the Sky; Roo'ra; Seo Taiji and Boys; Cool; NRG; Click-B; Turbo; Koyote; Jewelry; SG Wannabe; Big Mama; F.CUZ; LC9; GI; Fiestar; Tiny-G; Wassup; Bob Girls; SPICA; BESTie; Melody Day; Unicorn; Matilda; Bulldok; Sonamoo
+mu_kpopidol
++r Hyuna|HyunA; E'Dawn|Dawn|EDawn; Goo Hara|Hara; Yena|Choi Yena; Jeon Somi|Somi; J
++r Luhan; Kris; Tao; Bom; Jessica; Chaewon; Mark; Xiaojun; Hendery; Yangyang; Seonghwa; Yeosang; Jongho; JB; Suzy; Fei; Sunmi; Sohee; Yeeun; Sunye; IU; Rain; Hyolyn; Soyou; Dasom; Bora; Shownu; Wonho; Minhyuk; Kihyun; Hyungwon; Joohoney; I.M; Jaejoong; Junsu; Yoochun; B.I; Bobby; Song; Ju-ne; Mino; Hoony; Jinu; Lee Seung-hoon; Nichkhun; Junho; Jun. K; Chansung; Jay Park; Krystal; Victoria; Amber; Luna; Sulli; Chuu; Heejin; Haseul; Kim Lip; Jinsoul; Choerry; Yves; Olivia Hye; Go Won; Yeojin; ViVi; Moonbin; Rocky; Sanha; Sung Hanbin; Zhang Hao; Sungchan; Wonbin; Shotaro; Eunseok; Anton; Sullyoon; Haewon; Lily; Bae; Kyujin; Sumin; Isa; Sieun; Kang Daniel; Park Jihoon; Ong Seong-wu; Nana; Uee; Raina; Lizzy; Gyuri; Nicole; Yerin; Eunha; Yuju; SinB; Umji; Naeun; Bomi; Eunji; Chorong; Namjoo; Choa; Hyejeong; Chanmi; Jang Hyun-seung; Yoon Doojoon; Yong Junhyung; Yang Yoseob; Lee Gikwang; Son Dongwoon; Peniel; Changsub; Sungjae; Eunkwang; Hyunsik; Ilhoon; Hui; Yuto; Kino; Wooseok; Shinwon; Yanan; Hongseok; Woodz; Kim Minju; Kwon Eunbi; Jo Yuri; Lee Chaeyeon; Hyewon; Hitomi; Nako; Chungha; Kim Sejeong; Mijoo; Bona; Exy; Eunseo; Seola; Natty; Julie; Belle; Haneul
+mu_latino
++r Álvaro Soler|Alvaro Soler; Draco Rosa|Robi Draco Rosa; Bebe; Mocedades; Maná; Molotov; Café Tacvba|Café Tacuba; Mercedes Sosa; Violeta Parra; Wos; Laura Pausini; Nelly Furtado
++r Anitta; Wisin; Yandel; Alejandro Fernández; Vicente Fernández; Juan Gabriel; Julio Iglesias; José José; Rocío Dúrcal; Rocío Jurado; Tito Puente; Rubén Blades; Héctor Lavoe; Willie Colón; Oscar D'León; Gilberto Santa Rosa; Víctor Manuelle; Olga Tañón; Ángela Aguilar; Pepe Aguilar; Ana Gabriel; Ricardo Arjona; Ricardo Montaner; Franco De Vita; Cristian Castro; Jesse & Joy; Julieta Venegas; Mon Laferte; Belinda; Anahí; Dulce María; Maite Perroni; Cazzu; Khea; Trueno; L-Gante; Tiago PZK; Lit Killah; Greeicy; Mike Bahía; Piso 21; Zion; Lennox; Chencho Corleone; Tito El Bambino; Vico C; El General; Cardi B; Dalex; Villano Antillano; C. Tangana; Aitana; Pablo Alborán; David Bisbal; Alejandro Lerner; Fito Páez; Charly García; Gustavo Cerati; Andrés Calamaro; León Gieco; Diego Torres; Axel; Luciano Pereyra; Abel Pintos; Soledad; Fonseca; Andrés Cepeda; Jorge Celedón; Diomedes Díaz; Silvestre Dangond; Silvio Rodríguez; Pablo Milanés; Compay Segundo; Omara Portuondo; Ibrahim Ferrer; Descemer Bueno; Joaquín Sabina; Joan Manuel Serrat; José Luis Perales; Raphael; Camilo Sesto; Nino Bravo; Armando Manzanero; Agustín Lara; Pedro Infante; Jorge Negrete; Chavela Vargas; Lila Downs; Lola Beltrán; Marco Antonio Solís; Joan Sebastian; Jenni Rivera; Lupillo Rivera; Ramón Ayala; Los Tigres del Norte; Los Ángeles Azules; Ivan Cornejo; Gerardo Ortiz; Banda MS; Carlos Rivera; Kany García; Ednita Nazario; José Feliciano; Jon Secada; Ñejo; Baby Rasta & Gringo; Luny Tunes; DJ Luian; Monchy & Alexandra; Snow Tha Product; Kaleth Morales; Reykon; Kevin Roldán; Kapo; Enrique Bunbury; La Mala Rodríguez; Paloma San Basilio
+mu_metal
++r Azul Limão; Poison
++r Dorsal Atlântica; Vulcano; Overdose; Holocausto; Mutilator; MX; Stress; Salário Mínimo; Centúrias; Harppia; Golpe de Estado; Taurus; Rebaelliun; Nephasth; Noturnall; Satyricon; Watain; Marduk; Dark Funeral; Suffocation; Napalm Death; Carcass; Bolt Thrower; Entombed; Dismember; Saint Vitus; Pentagram; Danzig; Warrant; Fates Warning; Primal Fear; Edguy; After Forever; Haggard; Orphaned Land; Tankard; Death Angel; Nuclear Assault; Dark Angel; Suicidal Tendencies; D.R.I.; S.O.D.; Municipal Waste; Havok; Power Trip; Warbringer; Strapping Young Lad; Devin Townsend; Alice in Chains; Down; Crowbar; Eyehategod; Corrosion of Conformity; Prong; All That Remains; Shadows Fall; Steel Panther; Airbourne; Grave Digger; Running Wild; Rage; Doro; Warlock; Girlschool; Heaven & Hell; Black Label Society; Zakk Sabbath; Baroness; Kylesa; High on Fire; Neurosis; Isis; Cult of Luna; Deafheaven; Alcest; Agalloch; Enslaved; Borknagar; Vader; Decapitated; Nile; Dying Fetus; Cryptopsy; Gorguts; Atheist; Cynic; Pestilence; Asphyx; Hypocrisy; The Haunted; Nevermore; Metal Church; Armored Saint; Anvil; Exciter; Razor; Riot; Manilla Road; Cirith Ungol; Kittie; Otep; Butcher Babies; Infectious Grooves
+mu_opera
++r A Carreira do Libertino|The Rake's Progress; O Franco-Atirador|Der Freischütz; A Judia|La Juive; O Conde Ory|Le Comte Ory; La Cenerentola|Cinderela|A Cinderela; Lo Schiavo|O Escravo; L'Orfeo|Orfeu; Giulio Cesare|Júlio César
++r Attila; Luisa Miller; I Lombardi; Suor Angelica; Il Tabarro; La Rondine; A Fanciulla del West; O Turco na Itália; La Gazza Ladra; A Clemência de Tito; Bastien und Bastienne; Rienzi; Ariadne em Naxos; Arabella; Capriccio; Daphne; A Danação de Fausto; Os Troianos; Benvenuto Cellini; Don Quichotte; A Bela Helena; Anna Bolena; Maria Stuarda; Roberto Devereux; I Capuleti e i Montecchi; Fedora; Salvator Rosa; Maria Tudor; Colombo; A Noite do Castelo; Joana de Flandres; Yerma; A Coroação de Popeia; O Retorno de Ulisses; Ariodante; Agripina; Alceste; Ifigênia em Táuride; La Serva Padrona; Khovanshchina; Iolanta; Mazeppa; O Galo de Ouro; Sadko; A Noiva do Czar; O Amor das Três Laranjas; Guerra e Paz; O Nariz; Lady Macbeth de Mtsensk; O Rouxinol; A Noiva Vendida; Katya Kabanova; A Raposinha Esperta; O Caso Makropulos; Da Casa dos Mortos; O Castelo do Barba Azul; Lulu; Moisés e Arão; A Hora Espanhola; O Menino e os Sortilégios; A Voz Humana; Diálogos das Carmelitas; Billy Budd; A Volta do Parafuso; Sonho de uma Noite de Verão; Morte em Veneza; Satyagraha; Doctor Atomic; O Barão Cigano; Oberon; Martha; A Africana; Roberto, o Diabo; A Ópera dos Três Vinténs; Ascensão e Queda da Cidade de Mahagonny; Treemonisha; Amahl e os Visitantes da Noite; O Cônsul; Vanessa; Susannah; Louise; Mignon; Hamlet; La Vida Breve; María de Buenos Aires; Magdalena; Izaht; A Menina das Nuvens; Pedro Malazarte; Olga; Artemis; Jupyra; Ainadamar; Domitila
+mu_pagode
++r Exaltasamba|Exalta|Exalta Samba; Só Preto sem Preconceito|Só Preto; Grupo Pirraça|Pirraça; Originais do Samba|Os Originais do Samba; Samba do Trabalhador|Roda de Samba do Trabalhador; Di Propósito|Grupo Di Propósito; Eliana de Lima; Muleke|Mulekes; Entre Elas
++r Dodô; Vavá; Thiago Soares; Bezerra da Silva; Royce do Cavaco; Marquinhos Satã; Jamelão; Gustavo Lins; Bokaloka; Tardezinha; Caju pra Baixo; Chininha e Príncipe; Gabriel do Cavaco; Prettos; Quinteto em Branco e Preto; Casuarina; Samba de Dandara; Moacyr Luz; Cor da Pele; Demônios da Garoa; Mussum; Benito di Paula; Agepê; Luiz Ayrão; Akatu; K-Entre Nós; Márcio Art; Andrezinho do Molejo; Claumirzinho
+mu_popmasc
++r Finneas; Yungblud
++r Drake; Rod Stewart; John Mayer; Tom Grennan; Noah Kahan; Alec Benjamin; Stevie Wonder; Billy Joel; Paul McCartney; John Lennon; George Harrison; Ringo Starr; Michael Bolton; Richard Marx; Jon Secada; Marc Anthony; Luis Miguel; Luis Fonsi; Maluma; J Balvin; Bad Bunny; Frank Sinatra; Paul Anka; Neil Diamond; Barry Manilow; Tom Jones; Engelbert Humperdinck; Cat Stevens; Bobby Vinton; Neil Sedaka; Julio Iglesias; Andrea Bocelli; Michael Bublé; Josh Groban; Eros Ramazzotti; Tiziano Ferro; Gary Barlow; Gareth Gates; Brian Littrell; AJ McLean; JC Chasez; Lance Bass; David Archuleta; David Cook; Adam Lambert; Cody Simpson; Greyson Chance; Conor Maynard; Rex Orange County; Dominic Fike; Ruel; Dean Lewis; Vance Joy; Jeremy Zucker; JVKE; Stephen Sanchez; Beck; Moby; Bobby Brown; El DeBarge; Rick Springfield; Corey Hart; Billy Ocean; Terence Trent D'Arby; Shakin' Stevens; Chris de Burgh; Chris Isaak; Jeff Buckley; Damien Rice; Ben Howard; Passenger; Gavin DeGraw; Daniel Powter; Gotye; Mike Posner; Jay Sean; Iyaz; Jack Harlow; Machine Gun Kelly; Sombr; Damiano David; Maître Gims; Slimane; Johnny Hallyday; Charles Aznavour; Robin Thicke; Maxwell; Miguel; Frank Ocean; Daniel Caesar; Giveon; Brent Faiyaz; Steve Lacy; Tyler, The Creator; Childish Gambino; Aloe Blacc; Mark Ronson; Mr. Probz; Milky Chance; Peter Gabriel; Paul Simon; Art Garfunkel; James Taylor; Don Henley; Kenny Loggins; Christopher Cross; Bobby Caldwell; Gilbert O'Sullivan; David Cassidy; Donny Osmond; Andy Gibb; Barry Gibb; Leif Garrett; Shaun Cassidy; Falco; Matthew Wilder; Howard Jones; Nik Kershaw; Paul Young; Jason Donovan; Limahl; Haddaway; Kygo
+mu_punk
++r Fidlar; Devotos|Devotos do Ódio; Blondie; Charlie Brown Jr.
++r No Use for a Name; Conflict; Cock Sparrer; The Undertones; Toy Dolls; The Vandals; Fear; Agent Orange; T.S.O.L.; Adolescents; New York Dolls; Johnny Thunders; The Dictators; Richard Hell; Patti Smith; Bratmobile; L7; AFI; Alkaline Trio; Less Than Jake; Reel Big Fish; Goldfinger; The Mighty Mighty Bosstones; Sublime; Madball; Biohazard; H2O; Hatebreed; Converge; Amyl and the Sniffers; PUP; The Interrupters; The Bronx; Los Violadores; Attaque 77; 2 Minutos; Los Crudos; Ska-P; Eskorbuto; La Polla Records; Die Toten Hosen; Die Ärzte; Condutores de Cadáver; Fogo Cruzado; Psykóze; Raimundos; CPM 22; Hateen; Sugar Kane; Blind Pigs; Flicts; Holly Tree; Forgotten Boys; Autoramas; Gritando HC; Confronto; Nitrominds; Street Bulldogs; Carbona; Tequila Baby; Zumbis do Espaço; Merda; Leptospirose; Agrotóxico; Invasores de Cérebros; Calibre 12; DZK; Kães Vadius; Ação Direta; DFC; Os Cabeloduro; Dominatrix; Menstruação Anarquika; Cama de Jornal; Karne Krua; Rot; Bayside Kings; The Bombers; Statues on Fire; Deb and the Mentals; Fistt; Shileper High; Aditive
+mu_rapeua
++r 6ix9ine|Tekashi 6ix9ine|Tekashi; NBA YoungBoy|YoungBoy|YoungBoy Never Broke Again; Bia; Eve; Childish Gambino|Donald Glover; Rakim|Eric B. & Rakim; The Roots; JT
++r A$AP Ferg; Foxy Brown; MC Ren; Ice-T; Warren G; Nate Dogg; Kurupt; Xzibit; The Game; Schoolboy Q; Ab-Soul; Jay Rock; Anderson .Paak; Jeezy; 2 Chainz; CeeLo Green; Killer Mike; Run the Jewels; El-P; Chingy; T-Pain; Trick Daddy; Trina; DJ Khaled; Redman; RZA; GZA; Raekwon; Fabolous; Jadakiss; Styles P; Cam'ron; Jim Jones; Lloyd Banks; Tony Yayo; Chuck D; Flavor Flav; Big Daddy Kane; Doug E. Fresh; Kurtis Blow; Melle Mel; Sugarhill Gang; De La Soul; A Tribe Called Quest; Q-Tip; Phife Dawg; Black Thought; Madlib; Aesop Rock; Atmosphere; Immortal Technique; Tech N9ne; Hopsin; Joyner Lucas; NF; G-Eazy; King Von; No Malice; Clipse; Iggy Azalea; Azealia Banks; Rico Nasty; Saweetie; City Girls; Yung Miami; Sexyy Red; Cordae; Danny Brown; Action Bronson; Marky Mark; Will.i.am; Machine Gun Kelly; Yelawolf; Bone Thugs-N-Harmony; Three 6 Mafia; Juicy J; DJ Paul; UGK; Pimp C; Bun B; Scarface; Geto Boys; Z-Ro; Paul Wall; Slim Thug; Mike Jones; Chamillionaire; DJ Screw; Twista; Kid 'n Play; Heavy D; Naughty by Nature; Onyx; House of Pain; Cypress Hill; B-Real; Everlast; Digital Underground; Too $hort; E-40; Mac Dre; Lil B; Blueface; Tee Grizzley; Sada Baby; Big L; Prodigy; Gang Starr; Guru; Black Star; Biz Markie; Craig Mack; Wale; Ace Hood; Desiigner; Fetty Wap; Silentó; Yeat; Destroy Lonely; Lil Tecca; Lil Mosey; NLE Choppa; Moneybagg Yo; Yo Gotti; Young Dolph; Key Glock; BigXthaPlug; That Mexican OT; Kevin Gates; Boosie; Webbie; Master P; Mystikal; Juvenile; Birdman; B.G.; Silkk the Shocker; Rah Digga; Remy Ma; Da Brat; MC Lyte; Salt-N-Pepa; Roxanne Shanté; Monie Love; Bahamadia; Rapsody; Noname; Lizzo; Princess Nokia; Tierra Whack; Flo Milli; Coi Leray
+mu_reggae
++r The Gladiators|Gladiators; Os Paralamas do Sucesso|Paralamas; Guetos|Banda Guetos; Pressure|Pressure Busspipe; Raiz Tribal; Kapanga
++r Horace Andy; Johnny Clarke; Beres Hammond; Alborosie; Mavado; Midnite; John Brown's Body; Easy Star All-Stars; The Green; Katchafire; Fat Freddy's Drop; Sister Nancy; Linton Kwesi Johnson; The Heptones; The Mighty Diamonds; The Itals; Wailing Souls; Eric Donaldson; Hugh Mundell; Frankie Paul; Cocoa Tea; Half Pint; Nazireu Rastafari; Morrão Fumegante; Dezarie; Kayamaré; Java Roots; Quique Neira; Resistencia Suburbana; Zona Ganjah; Queen Ifrica; Etana; Busy Signal; Lutan Fyah; Turbulence; Jah Mason; Gyptian; I Wayne; Duane Stephenson; Mikey Dread; U-Roy; I-Roy; Big Youth; Dillinger; Prince Far I; Derrick Morgan; Alton Ellis; Delroy Wilson; Phyllis Dillon; Owen Gray; Matumbi; Misty in Roots; Jorge Ben Jor; Capital Roots
+mu_rapbr
++r MC Poze do Rodo|Poze; Bnegão e os Seletores de Frequência|BNegão|Bnegão & Seletores; TZ da Coronel|Tz; Japão|Japão Viela 17; Cascão|Cascão TSG; Sombra|Sombra SNJ; Lurdez da Luz|Lurdez; Pepeu; Speed Freaks|Speed; Damassaclan; Pineapple StormTV|Pineapple; Vitão; Mr. Theo; Menor MC; Apocalipse 16; Cesrv
++r Nissin; 3030; Menestrel; Nego Gallo; Parteum; Mamelo Sound System; Ainá; Lívia Cruz; Karol de Souza; NaBrisa; Boombeat; Hiran; Kamaitachi; Chris MC; Doug Now; DV Tribo; Zaleski; Mainstreet; DomLaike; Jayrton Senna; Pelé MilFlows; Maneirinho; Neo Beats; Dallass; WC no Beat; VND; Du Black; Salvador da Rima; MC Marks; Krawk; Lito Atalaia; DJ Alpiste; Shalon Israel; Clã Nordestino; Gíria Vermelha; Face da Morte; Aliado G; Potencial 3; Doctor MC's; Os Metralhas; Região Abissal; Pacificadores; Relatos da Invasão; Owerá; Oz Guarani; Gaab; Primeiramente; 2ZDinizz; MC Dricka; Thiago SKP; Cartel MCs; Pentágono; Contrafluxo; Mzuri Sana; Espião; Akin; Marcão Baixada; Barra Manilha; Febem; Fleezus; Mu540; Msário; Lino Krizz
+mu_rockbr
++r O Peso|Peso; Malta|Banda Malta; Premeditando o Breque|Premê; Kid Vinil e os Heróis do Brasil|Heróis do Brasil|Kid Vinil; Gang 90|Gang 90 e as Absurdettes; Raulzito e os Panteras|Panteras; Rosa Tattooada|Rosa Tatuada; Detonautas|Detonautas Roque Clube; Eddie; Casaca; Red Boots; Lobão e os Ronaldos|Lobão; Natiruts; Cidade Negra; Bixiga 70; Metá Metá; Banda Uó; Pedra
++r João Penca; Magazine; Maskavo; Vídeo Hits; Tequila Baby; Acústicos & Valvulados; Papas da Língua; Reação em Cadeia; Hangar; Absyntho; Heróis da Resistência; Finis Africae; Arte no Escuro; Detrito Federal; Escola de Escândalo; Akira S; Voluntários da Pátria; Olho Seco; Overdose; Dr. Sin; Som Imaginário; Recordando o Vale das Maçãs; Patrulha do Espaço; Módulo 1000; Boca Livre; Sá, Rodrix e Guarabyra; Os Incríveis; The Jordans; Língua de Trapo; Rumo; Chico Science & Nação Zumbi; Mestre Ambrósio; Cordel do Fogo Encantado; Devotos; Mombojó; Karnak; Hori; Scracho; Macaco Bong; Violins; MQN; Carne Doce; Vivendo do Ócio; Dingo Bells; Cartolas; Versalle; Daparte; Tuyo; Jovem Dionísio; Lupe de Lupe; Ventre; Hurtmold; Cidadão Instigado; Carro Bomba; Fábrica de Animais; Charme Chulo; Relespública; Blindagem; Faichecleres; Terminal Guadalupe; Wonkavision; Bandaliera; Pública; Lobotomia; Ação Direta; Oficina G3; Resgate; Rodox; Baba Cósmica; Little Quail; Maria do Relento; Os Ostras; Squallor; Pin Ups; Killing Chainsaw; Second Come; Pelvs; Brincando de Deus; Low Dream; Okotô; Volkana; Yo-Ho-Delic; Gangrena Gasosa; Zumbis do Espaço; Os Pedrero; Mukeka di Rato; Hellbenders; Overfuzz; Camarones Orquestra Guitarrística; Talma & Gadelha; Ponto Nulo no Céu; Aliados; Banda do Mar; Tópaz; Luxúria; Ludov; Pullovers; Gram; Banzé; Nevilton; Bike; My Magical Glowing Lens; Bala Desejo; Dônica
+mu_samba
++r Alcebíades Barcelos|Bide; Armando Marçal|Marçal; Tantinho da Mangueira|Tantinho; Aroldo Melodia|Haroldo Melodia; Risadinha; Bidi; Tião Macalé; Comprido; Orestes Barbosa; Zé Espinguela; Tia Ciata|Hilária Batista; Sereno|Sereno do Cacique; Jota Júnior; Wando; Quarteto em Cy; Roberto Mendes; Gerônimo
++r João Bosco; Aldir Blanc; Mano Décio da Viola; Manacéa; Casquinha; Argemiro Patrocínio; Velha Guarda da Mangueira; Jurandir da Mangueira; Aluízio Machado; Arlindo Neto; Marquinhos de Oswaldo Cruz; Ubirany; Mário Sérgio; Délcio Luiz; Norival Reis; Eduardo Gudin; Toniquinho Batuqueiro; Aniceto do Império; Áurea Martins; Rogê; Alfredo Del-Penho; Sururu na Roda; Samba do Trabalhador; Batuque na Cozinha; Serginho Meriti; Eduardo Gallotti; Preto Joia; Nêgo; Emerson Dias; Zé Paulo Sierra; Marquinho Art'Samba; Pixulé; Luizito; Carlinhos de Pilares; Almirante; Braguinha; Herivelto Martins; Trio de Ouro; Nássara; Haroldo Barbosa; Haroldo Lobo; Custódio Mesquita; Roberto Paiva; Blecaute; Dona Edith do Prato; Dona Zica; Marinho da Muda; Mauro Diniz; Chico da Silva; Oswaldo Nunes; Luiz Grande; Barbeirinho do Jacarezinho; Marcos Diniz; Trio Calafrio; Sérgio Cabral; Hermínio Bello de Carvalho; Monsueto; Billy Blanco; J. Cascata; Leonel Azevedo; Raul Marques; Babaú; Alvaiade; Chico Santana; Alberto Lonato; Mijinha; Alcides Malandro Histórico; Waldir 59; Zé Ramos; Pelado da Mangueira; Mestre Fuleiro; Mônica Salmaso; Ana de Hollanda; MPB4; Gisa Nogueira
+mu_sertanejo
++r Léo Chaves|Leo Chaves; Belutti|Bruno Belutti; Janaynna|Janayna; Asa Branca; Marco Brasil; Bruno (Bruno e Marrone)|Bruno; Edson; Leandro
++r Simaria; Maiara; Maraisa; Ralf; Xororó; Chitãozinho; Luciano Camargo; Hudson; Fred Liel; Hugo Henrique; Maurílio; Mari Fernandez; Cuiabano Lima; Sorocaba; Fernando Zor; Pardinho; Tonico; Tinoco; Raul Torres; João Pacífico; Cornélio Pires; Teddy Vieira; Goiá; Bob Nelson; Tião do Carro; Dino Franco; Jayne; Rick Sollo; Renner; Solimões; Tavinho Mota; Hugo Pena; Rionegro; Gabriel Smaniotto; Thiago Servo; César Menotti; Matheus Aleixo; Traia Véia; Luan Vittor; Diego Faria; Rafa Torres; Renato Vianna; Gabeu; Reddy Allor; Alice Marcone; Breno Reis
+mu_rockinrio
++r Alceu Valença|Alceu; Erasmo Carlos|Erasmo; Milton Nascimento|Milton; Biquini Cavadão|Biquini; Glória|Gloria
++r Pabllo Vittar; Alessia Cara; O Rappa; Hanói Hanói; Vid & Sangue Azul; Inimigos do Rei; Detonautas; Kreator; Dr. Sin; Mondo Cane; Johnny Hooker; Almério; Funk Orquestra; Nenhum de Nós; Surto; Tihuana; Funk'n Lata; Sheik Tosado; Orquestra Sinfônica Brasileira; Diesel; Cordel do Fogo Encantado; Kiara Rocks
+mu_trilhacine
++r Eumir Deodato|Deodato; Volker Bertelmann|Hauschka; Clément Ducol
++r Giorgio Moroder; John Carpenter; Leonard Bernstein; Quincy Jones; Lalo Schifrin; Heitor Villa-Lobos; Jaques Morelenbaum; Remo Usai; Rogério Duprat; Sérgio Ricardo; André Abujamra; Beto Villares; Dado Villa-Lobos; Plínio Profeta; Rupert Gregson-Williams; Cliff Martinez; Jon Brion; Anne Dudley; Bruno Coulais; Eric Serra; Goran Bregovic; Angelo Badalamenti; Bill Conti; Dave Grusin; David Newman; Marc Shaiman; Tyler Bates; Christopher Young; Harry Manfredini; Charles Bernstein; Charlie Clouser; Joseph Bishara; Disasterpeace; Craig Armstrong; Bernardo Bonezzi; Armando Trovajoli; Riz Ortolani; Goblin; Claudio Simonetti; Luis Bacalov; Stelvio Cipriani; Piero Piccioni; Nicola Piovani; Ludovico Einaudi; Thom Yorke; Nick Cave; Warren Ellis; Daft Punk; Tangerine Dream; Harold Faltermeyer; Jan Hammer; Jack Nitzsche; Ry Cooder; Eleni Karaindrou; Krzysztof Komeda; Wojciech Kilar; Sergei Prokofiev; Dmitri Shostakovich; Aaron Copland; Alex North; Georges Auric; Charlie Chaplin; Burt Bacharach; Isaac Hayes; Curtis Mayfield; Marvin Hamlisch; Trevor Jones; Trevor Rabin; Stewart Copeland; Danny Bensi; Laura Karpman; Lisa Gerrard; Wendy Carlos; Deborah Lurie; Toru Takemitsu; Akira Ifukube; Kow Otani; Yuki Kajiura; Nobuo Uematsu; Robert Lopez; Kristen Anderson-Lopez; Lin-Manuel Miranda; Richard M. Sherman; Robert B. Sherman; Irmãos Sherman; Oliver Wallace; Frank Churchill; Lee Holdridge; Bruce Broughton; Cliff Eidelman; Dennis McCarthy; Ron Goodwin; Malcolm Arnold; William Walton; Son Lux; Emile Mosseri; Daniel Blumberg; Camille; Zé Miguel Wisnik; Naná Vasconcelos; Egberto Gismonti; Caetano Veloso; Tom Jobim; Gabriel Migliori; Radamés Gnattali
+mx_artista_anos60_70_intl
++r The O'Jays|O'Jays; Sandro
++r Joe Cocker; Joan Baez; Nina Simone; Neil Sedaka; Barry Manilow; Bobby Vinton; Pat Boone; Chubby Checker; Dionne Warwick; Sandie Shaw; Lulu; Lionel Richie; Billy Preston; Roberta Flack; Albert Hammond; Morris Albert; Édith Piaf; Françoise Hardy; Jane Birkin; Serge Gainsbourg; Johnny Hallyday; Rita Pavone; Gianni Morandi; Domenico Modugno; Peppino di Capri; Sergio Endrigo; Adriano Celentano; Mina; Lucio Battisti; Raffaella Carrà; Roberto Carlos; Mercedes Sosa; Víctor Jara; Violeta Parra; Joan Manuel Serrat; Trini Lopez; Sérgio Mendes; Astrud Gilberto; Harry Belafonte; Nat King Cole; Tina Turner; Ike & Tina Turner; Patti LaBelle; Etta James; Wilson Pickett; Ben E. King; The Miracles; Martha and the Vandellas; The Ronettes; The Shirelles; The Stylistics; Hot Chocolate; Nazareth; Baccara; Amii Stewart; Anita Ward; Thelma Houston; Pointer Sisters; Andy Gibb; Leo Sayer; ZZ Top; Talking Heads; The Shadows; Cliff Richard; Dave Clark Five; Gerry and the Pacemakers; Lovin' Spoonful; Donovan; Leonard Cohen; Crosby, Stills & Nash; Linda Ronstadt; Emmylou Harris; Minnie Riperton; Al Jarreau; George Benson; Santa Esmeralda; Silver Convention; Tavares; Dee D. Jackson; Cerrone; Christie; Shocking Blue; Mungo Jerry; Middle of the Road; Traffic; Uriah Heep; Marianne Faithfull; Ritchie Valens
+mx_artista_anos80_intl
++r Huey Lewis and the News|Huey Lewis; Joan Jett and the Blackhearts|Joan Jett
++r Echo & the Bunnymen; Midnight Oil; Samantha Fox; Sabrina; Sheena Easton; Swing Out Sister; Ultravox; Visage; Bronski Beat; Communards; Jason Donovan; New Edition; N.W.A; Grandmaster Flash; Afrika Bambaataa; Stevie B; Noel; Exposé; Black Box; Snap!; Kon Kan; Peter Schilling; Double; Opus; Baltimora; Gazebo; Ryan Paris; Righeira; Ken Laszlo; Den Harrow; Savage; Fancy; Bad Boys Blue; C.C. Catch; Silent Circle; Joy; F.R. David; Al Bano e Romina; Ricchi e Poveri; Toto Cutugno; Eros Ramazzotti; Luis Miguel; Soda Stereo; Mecano; Marillion; Robert Palmer; Steve Winwood; Eddy Grant; Musical Youth; Maxi Priest; Pixies; Sonic Youth; Bauhaus; Siouxsie and the Banshees; Sisters of Mercy; The Cult; The Mission; Love and Rockets; The Alarm; Howard Jones; Nik Kershaw; Billy Ocean; Freddie Jackson; Anita Baker; Chaka Khan; Cameo; Shalamar; Shannon; Taylor Dayne; Jody Watley; Pebbles; Kaoma; Extreme; Quiet Riot; Dio; Ozzy Osbourne; Judas Priest; Motörhead; Megadeth; Slayer; Roxy Music; Bryan Ferry; Marc Almond; Limahl; Matt Bianco; Transvision Vamp; Living in a Box; Curiosity Killed the Cat; Johnny Hates Jazz; Breathe; Chris de Burgh; Christopher Cross; Glenn Medeiros; Peter Cetera; Fleetwood Mac; Traveling Wilburys
+mx_artista_br_anos2000
++r Paralamas do Sucesso|Paralamas; Molejo|Grupo Molejo; Kid Abelha; Vega; Bidê ou Balde
++r LS Jack; Natiruts; Armandinho; Maskavo; Planta & Raiz; Adriana Calcanhotto; Zeca Pagodinho; Os Travessos; Jammil; Harmonia do Samba; Joelma; Rick e Renner; Leonardo; Daniel; MC Serginho; MC Marcinho; Xuxa; Eliana; Dead Fish; Supla; Vinny; Luka; Danni Carlos; Marjorie Estiano; Vanessa Jackson; Robson Moura; Leandro Lopes; P.O. Box; SNZ; As Meninas; É o Tchan; Braga Boys; Bonde da Stronda; RZO; Céu; Roberta Sá; Engenheiros do Hawaii; Penélope; Rodox; Surto; Tianastácia; Chimarruts; Ponto de Equilíbrio; Reação em Cadeia; Sepultura; Angra; Shaman; Massacration; Jorge Vercillo; Lulu Santos; Zélia Duncan; Cássia Eller; Rita Lee; Roberto Carlos; Djavan; Fernanda Porto; DJ Patife; DJ Marky; Bossacucanova; Limão com Mel; Magníficos; Mastruz com Leite; Frank Aguiar; Paula Lima; Sandra de Sá; Preta Gil; Negra Li; Gian e Giovani; Chitãozinho e Xororó; Cidade Negra; Ludov; Gram; Fruto Sagrado; Rapazolla; Timbalada; Olodum; Margareth Menezes; Daniela Mercury; Pixote; Karametade; Swing & Simpatia; Art Popular; Fundo de Quintal; Dudu Nobre; Jorge Aragão; Arlindo Cruz; Diogo Nogueira; Só Pra Contrariar
+mx_artista_br_anos80_90
++r Markinhos Moura|Marquinhos Moura; Adriana; Belchior; Grafite
++r Magazine; Kid Vinil; Zero; Heróis da Resistência; João Penca; Uns e Outros; Dr. Silvana; Absyntho; Herva Doce; Sempre Livre; Gang 90; Eduardo Dussek; Dalto; Gretchen; Jairzinho e Simony; Jorge Ben Jor; Raul Seixas; José Augusto; Sullivan e Massadas; Michael Sullivan; Roberta Miranda; Sula Miranda; Sérgio Reis; Os Morenos; Karametade; Banda Mel; Banda Reflexu's; Daúde; Cidinho e Doca; William e Duda; Copacabana Beat; You Can Dance; Virgulóides; Baba Cósmica; Little Quail; Maurício Manieri; Vinny; Deborah Blando; Edson Cordeiro; Lenine; Chico César; Zeca Baleiro; Bezerra da Silva; Almir Guineto; Agepê; Emílio Santiago; Kaoma; Luiz Gonzaga; Dominguinhos; Padre Marcelo Rossi; Supla; Tokyo; Cabine C; Fausto Fawcett; Nico Rezende; Cláudio Zoli; Brylho; Tunai; Yahoo; Placa Luminosa; Prêntice; Jane Duboc; Verônica Sabino; Afonso Nigro; Ovelha; Gilliard; Vange Leonel; Nau; Okotô; Virna Lisi; Baby do Brasil; Pepeu Gomes; 14 Bis; A Cor do Som; Zizi Possi; Leila Pinheiro; Leo Gandelman; Ivan Lins; Natiruts; Tribo de Jah; Edson Gomes
+mx_artista_br_pop_atual
++r Letrux|Letícia Novaes; OutroEu|Outroeu; Day Limns|Day; Yago Opróprio|Yago Oproprio; Racionais MC's|Racionais; MC Poze do Rodo|MC Poze|Poze; Clarissa; Capital Inicial; Sandy; Wanessa Camargo|Wanessa; Grelo; Panda; Priscilla Alcantara|Priscilla
++r Rubel; Luedji Luna; Clayton e Romário; Kevin o Chris; WIU; Kyan; Tribo da Periferia; Karol Conká; Rincon Sapiência; Péricles; Belo; Tierry; Gabriel Diniz; Zé Felipe; Fernandinho; Jojo Todynho; Luiza Possi; Terno Rei; Carne Doce; Jovem Dionísio; Tuyo; Ana Frango Elétrico; Johnny Hooker; Linn da Quebrada; Urias; Grag Queen; Carol Biazin; Vitão; Agnes Nunes; Ana Gabriela; Vanessa da Mata; Marisa Monte; Maneva; Natiruts; Malta; Suricato; Far from Alaska; Plutão Já Foi Planeta; Selvagens à Procura de Lei; Biel; MC Gui; Buchecha; Tati Zaqui; Naldo; MC Kekel; MC G15; Rebecca; MC Dricka; MC Carol; Rennan da Penha; Melody; Danny Bond; Bibi Babydoll; MC Pipokinha; Oruam; TZ da Coronel; Chefin; MC Tuto; MC Marks; Yasmin Santos; Danieze Santiago; Priscila Senna; Marcynho Sensação; Léo Foguete; Natanzinho Lima; Henry Freitas; Iguinho e Lulinha; Léo e Raphael; Us Agroboy; Fernando e Sorocaba; Munhoz e Mariano; Zezé Di Camargo; Marvvila; Suel; Vou pro Sereno; Xande de Pilares; Grupo Revelação; Di Propósito; Tiee; Diogo Nogueira; Mariana Nolasco; Number Teddie; Konai; Rachel Reis; Melly; Luiz Lins; Zudizilla; Tasha e Tracie; Ebony; Duquesa; AJULIACOSTA; Budah; Os Garotin; Jota.pê; Chico Chico; Zé Ibarra; Dora Morelenbaum; Julia Mestre; Mateus Fazeno Rock; Don L; FBC; Black Pantera; BaianaSystem; ÀTTØØXXÁ; Mestrinho; Mariana Aydar; Kell Smith; Bruninho e Davi; Bryan Behr; Paulo Novaes; Lucas Mamede; Benziê; Zimbra; Daparte; Lamparina; Francisco el Hombre; Sebastianismos; Bruno Berle; Tagua Tagua; Terraplana; Pelados; Mulamba; Teago Oliveira; Maglore; Mia Badgyal; Kaya Conky; Katy da Voz e as Abusadas; Irmãs de Pau; Aretuza Lovi; Lia Clark; Mateus Carrilho; Banda Uó; Davi Sabbag
+mx_bossa
++r Sylvia Telles|Silvinha Telles; Billy Blanco; Jorge Ben Jor|Jorge Ben
++r Paulo Sérgio Valle; Francis Hime; Elizeth Cardoso; Dolores Duran; Bebeto Castilho; Hélcio Milito; Milton Banana; Frank Sinatra; Paulo Jobim; Clara Moreno; Diana Krall; Stacey Kent; Raul de Souza; Maurício Einhorn; Ana Lúcia; Marisa Gata Mansa; Vinícius Cantuária; Luiz Carlos Vinhas; J.T. Meirelles; Rosinha de Valença; Bola Sete; Laurindo Almeida; César Camargo Mariano; Jongo Trio; Sambrasa Trio; Orlandivo; Ed Lincoln; Miltinho; Rio 65 Trio; Dom Um Romão; Edison Machado; Sérgio Barrozo; Tião Neto; Maria Creuza; Emílio Santiago; Carol Saboya; Luciana Souza; Ithamara Koorax; Roberta Sá; Kay Lyra
+mx_brega
++r Byafra|Biafra; Banda Musa|Musa; Sidney; The Fevers|Os Fevers; Leno; Bebeto; Christian; Gilson
++r Bienvenido Granda; Raimundo Soldado; Michelle Melo; Nádia Maia; Wanderley Andrade; Tonny Brasil; Mauro Cotta; Teddy Max; Alípio Martins; Ditão; Edilson Moreno; Nelsinho Rodrigues; Banda Tecno Show; Fafá de Belém; Joanna; Roberta Miranda; Cláudia Telles; Dudu França; Agnaldo Rayol; Jessé; Guilherme Arantes; Zezé Di Camargo; José Orlando; Nenho; Asas Livres; Bruno e Marrone; Léo Magalhães; Carlos André; Waldirene; Manolo Otero; Frank Aguiar; Genival Lacerda; Johnny Hooker; Roupa Nova; Lílian; Silvinho; Alexandre Pires; Elino Julião; Elias Wagner; Trepidant's; Pholhas; Morris Albert; Terry Winter; Dave Maclean; Cláudio Fontana
+mx_cantor_mpb
++r Paulinho Moska|Moska; José Miguel Wisnik|Zé Miguel Wisnik; Rita Benneditto|Rita Ribeiro; Nana Caymmi|Nana; Fafá de Belém|Fafá; China; Rosana
++r Tom Jobim; Vinicius de Moraes; João Gilberto; Carlinhos Brown; Francis Hime; Aldir Blanc; Toquinho; Joanna; Luiza Possi; Fátima Guedes; Olivia Byington; Olivia Hime; Alaíde Costa; Maysa; Geraldo Vandré; Sérgio Sampaio; Ná Ozzetti; Tetê Espíndola; Almir Sater; Renato Teixeira; Angela Ro Ro; Max de Castro; Wilson Simoninha; Pedro Mariano; Tulipa Ruiz; Marcelo Camelo; Rodrigo Amarante; Ana Vilela; Vitor Ramil; Nei Lisboa; Paulo César Pinheiro; Paulo Diniz; Vital Farias; Xangai; Elomar; Robertinho de Recife; Hermeto Pascoal; Egberto Gismonti; Wagner Tiso; Tavito; Dalto; Byafra; Johnny Alf; Marcos Valle; Carlos Lyra; Roberto Menescal; Preta Gil; Zeca Veloso; Tom Veloso; Bem Gil; Tim Bernardes; Criolo; Emicida; Ceumar; Badi Assad; Cida Moreira; Maria Alcina; Diana Pequeno; Marília Medalha; Zé Geraldo; Guinga; Luiz Tatit; Lula Queiroga; Otto; Siba; Isabella Taviani; Ana Cañas; Bruna Caram; Fernanda Abreu; Cícero; Castello Branco; Phill Veras; Dani Black; Pedro Luís; Paulinho Pedra Azul; Roberto Ribeiro; Sidney Miller; Hyldon; Cassiano; Walter Franco; Selma Reis; Cláudio Nucci; Zé Renato; Zé Ibarra; Jota.pê; Josyara; Juçara Marçal; Mateus Aleluia; Virgínia Rodrigues; Margareth Menezes; Rosa Passos; Consuelo de Paula; Kátia Freitas; Lucina; Luhli; Lula Barbosa; Celso Adolfo; Saulo Laranjeira; Rubinho do Vale; Sérgio Santos; Nelson Ângelo; Tavinho Moura; Juarez Moreira; Vânia Bastos; Suzana Salles; Eliete Negreiros; Passoca; Eduardo Gudin; Filó Machado; Chico Pinheiro; Leo Cavalcanti; Karina Buhr; Alessandra Leão; Silvério Pessoa; Renata Rosa; Zé Manoel; Lirinha; Totonho; Escurinho; Milton Dornellas; Pedro Osmar; Chico Lobo; Dércio Marques; Doroty Marques; Titane; Paula Santoro; Jussara Silveira; Simone Guimarães; Tunai; Verônica Sabino; Jane Duboc; Nilson Chaves; Vital Lima
+mx_musica_anos80_intl
++r Never Ending Story|The NeverEnding Story; The Lady in Red|Lady in Red; Lambada
++r Bad; Smooth Criminal; Man in the Mirror; The Way You Make Me Feel; Hunting High and Low; Don't Stand So Close to Me; De Do Do Do, De Da Da Da; Burning Heart; Patience; Back in Black; You Shook Me All Night Long; Hells Bells; Thunderstruck; Carrie; Rock You Like a Hurricane; Is This Love; Panama; Love Bites; Girls, Girls, Girls; Pride; Save a Prayer; The Reflex; Notorious; Shout; Woman in Chains; Alive and Kicking; Strangelove; Never Let Me Down Again; People Are People; Blue Monday; Bizarre Love Triangle; True Faith; It's a Sin; Always on My Mind; Domino Dancing; Boys Don't Cry; Lullaby; There Is a Light That Never Goes Out; This Charming Man; How Soon Is Now?; Ask; Bigmouth Strikes Again; Love Will Tear Us Apart; The Killing Moon; Maneater; Private Eyes; I Can't Go for That; Kiss; 1999; Let's Go Crazy; Modern Love; China Girl; I Want to Break Free; A Kind of Magic; Who Wants to Live Forever; I'm on Fire; I'm Still Standing; Nikita; Sacrifice; I Guess That's Why They Call It the Blues; Dancing on the Ceiling; What's Love Got to Do with It; The Best; We Don't Need Another Hero; Private Dancer; Against All Odds; One More Night; A Groovy Kind of Love; Invisible Touch; Land of Confusion; Sledgehammer; Red Rain; In Your Eyes; Rosanna; Faithfully; I Want to Know What Love Is; Waiting for a Girl Like You; Can't Fight This Feeling; Keep On Loving You; Walk of Life; So Far Away; Your Latest Trick; Romeo and Juliet; Down Under; Overkill; New Sensation; Beds Are Burning; The Dead Heart; Broken Wings; Kyrie; Straight from the Heart; Der Kommissar; You're My Heart, You're My Soul; Cheri, Cheri Lady; Brother Louie; Atlantis Is Calling; Gloria; Flashdance; Maniac; Xanadu; Magic; (I've Had) The Time of My Life; Hungry Eyes; She's Like the Wind; La Bamba; I Should Be So Lucky; The Loco-Motion; Venus; Cruel Summer; You Spin Me Round; Don't Leave Me This Way; Gold; Vienna; Fade to Grey; Mad About You; I Think We're Alone Now; Electric Youth; Lost in Your Eyes; Touch Me; You Keep Me Hangin' On; Cambodia; Maria Magdalena; Boys; Smooth Operator; Your Love Is King; The Sweetest Taboo; Holding Back the Years; Breakout; Fast Car; Luka; Tom's Diner; Red Red Wine; Pass the Dutchie; Could You Be Loved; Buffalo Soldier; Redemption Song; Electric Avenue; I Love Rock 'n' Roll; Bad Reputation; White Wedding; Eyes Without a Face; Rebel Yell; Dancing with Myself; Addicted to Love; Simply Irresistible; Higher Love; Listen to Your Heart; The Look; It Must Have Been Love; Celebration; Cherish; Get Down on It; Ladies' Night; Let's Groove; Billie; Word Up!; Super Freak; Walk This Way; Girls on Film; Live Is Life; The Captain of Her Heart; Vamos a la Playa; Felicità; L'Italiano; Sailing; Arthur's Theme; Glory of Love; Making Love Out of Nothing at All; Lost in Love; All Out of Love; Nothing's Gonna Stop Us Now; We Built This City; Right Here Waiting; Hold On to the Nights; Nothing's Gonna Change My Love for You; Hard to Say I'm Sorry; You're the Inspiration; Spring Love; Silent Morning; What's On Your Mind; Pump Up the Jam; Ride on Time; Mickey; 9 to 5; Islands in the Stream; The Number of the Beast; Run to the Hills; Master of Puppets; One; Crazy Train; Ace of Spades; Breaking the Law; Holy Diver; We're Not Gonna Take It; Cum On Feel the Noize; Fight for Your Right; Fight the Power; It's Raining Men; Funkytown; Upside Down; I'm Coming Out; Woman; (Just Like) Starting Over
+mx_musica_anos90_intl
++r Gonna Make You Sweat|Everybody Dance Now; La Copa de la Vida|The Cup of Life; Fear of the Dark
++r Alive; Black; Even Flow; Better Man; Last Kiss; No Surprises; Paranoid Android; High and Dry; Fake Plastic Trees; Supersonic; Stand by Me; Girls & Boys; Parklife; The Drugs Don't Work; Lucky Man; Dreams; Ode to My Family; Man on the Moon; Shiny Happy People; Give It Away; Otherside; Californication; Around the World; Soul to Squeeze; The Unforgiven; Sad but True; Until It Sleeps; Whiskey in the Jar; You Could Be Mine; Knockin' on Heaven's Door; Always; Crazy; Amazing; Livin' on the Edge; More Than Words; To Be with You; When I Come Around; Longview; Self Esteem; Come Out and Play; Pretty Fly; Why Don't You Get a Job?; What's My Age Again?; All the Small Things; Killing in the Name; Bulls on Parade; Epic; Today; Disarm; Everlong; Learn to Fly; My Hero; Big Me; Say It Ain't So; Loser; Name; 3AM; Jumper; How's It Going to Be; Walkin' on the Sun; Every Morning; Fly; You Get What You Give; Closing Time; Mr. Jones; Hold My Hand; You Learn; Head over Feet; Thank U; Uninvited; Torn; Kiss Me; Lovefool; My Favourite Game; Spiderwebs; Stupid Girl; Only Happy When It Rains; All I Wanna Do; If It Makes You Happy; Strong Enough; You Were Meant for Me; Foolish Games; Building a Mystery; Angel; Adia; Bitch; One of Us; Stay (I Missed You); Where Have All the Cowboys Gone?; I Love You Always Forever; Stop; Too Much; Goodbye; Sometimes; (You Drive Me) Crazy; I Want You Back; Back for Good; Pray; No Matter What; When You Say Nothing at All; The Power of Love; That's the Way It Is; I Have Nothing; Queen of the Night; It's Not Right but It's Okay; Hero; Without You; Fantasy; Emotions; Heartbreaker; My All; All I Want for Christmas Is You; Breathe Again; You're Makin' Me High; On Bended Knee; I Believe I Can Fly; Ex-Factor; No, No, No; The Boy Is Mine; Are You That Somebody?; Too Close; Fantastic Voyage; Regulate; Nuthin' but a 'G' Thang; Changes; Hit 'Em Up; Big Poppa; Gin and Juice; It Was a Good Day; Insane in the Brain; Jump; Miami; My Name Is; Hard Knock Life; C.R.E.A.M.; Earth Song; They Don't Care About Us; Scream; Will You Be There; Take a Bow; Erotica; Freedom! '90; Fastlove; Jesus to a Child; Older; Freed from Desire; Life; Baby Baby; Sweet Dreams; Another Night; All That She Wants; The Sign; Beautiful Life; Happy Nation; Don't Turn Around; It's My Life; Sing Hallelujah!; Doctor Jones; Boom, Boom, Boom, Boom!!; We Like to Party!; Children; Da Funk; Music Sounds Better with You; Praise You; The Rockafeller Skank; Right Here, Right Now; Firestarter; Breathe; Smack My Bitch Up; Block Rockin' Beats; Hey Boy Hey Girl; Born Slippy; Insomnia; Teardrop; Unfinished Sympathy; Glory Box; Sour Times; Army of Me; It's Oh So Quiet; Hyperballad; Human Behaviour; Virtual Insanity; Cosmic Girl; Stars; Fairground; Tears in Heaven; Change the World; (Everything I Do) I Do It for You; Please Forgive Me; Have You Ever Really Loved a Woman?; All for Love; Fields of Gold; If I Ever Lose My Faith in You; Shape of My Heart; Streets of Philadelphia; Secret Garden; Can You Feel the Love Tonight; Circle of Life; From This Moment On; How Do I Live; Achy Breaky Heart; I'm Too Sexy; Groove Is in the Heart; Finally; Show Me Love; Unbelievable; Things That Make You Go Hmmm...; Sweat (A La La La La Long); Baby I Love Your Way; Can't Help Falling in Love; Maria; Estoy Aquí; Ojos Así; Pies Descalzos; Ciega, Sordomuda; La Solitudine; Corazón Partío; Scatman; Angels; Let Me Entertain You; Millennium; I Want You; To the Moon and Back; Joyride; Spending My Time; How Do You Do!; Fading Like a Flower; Ordinary World; Come Undone; Return to Innocence; Sadeness; Sweet Lullaby; Steal My Sunshine; Save Tonight; The Freshmen; Lightning Crashes; Glycerine; The World I Know; Are You Gonna Go My Way; Fly Away; It Ain't Over 'til It's Over; Again; Celebrity Skin; Doll Parts; Hey Man Nice Shot; The Beautiful People; Closer; Hurt; Freak on a Leash; Nookie; Walk; The Bad Touch
+mx_musica_anos2000_intl
++r Axel F|Crazy Frog; The Ketchup Song|Aserejé
++r Don't Phunk with My Heart; La Tortura; Beautiful; Fighter; Candyman; My Happy Ending; When You're Gone; Get the Party Started; Just Like a Pill; So What; Who Knew; Family Portrait; When I'm Gone; Like Toy Soldiers; 21 Questions; P.I.M.P.; U Got It Bad; Lonely; Right Now; Ride wit Me; What Goes Around; My Love; Roses; Through the Wire; 99 Problems; Empire State of Mind; Run This Town; Fallin'; If I Ain't Got You; No One; We Belong Together; Touch My Body; Obsessed; Jenny from the Block; Let's Get Loud; Get Right; Say My Name; If I Were a Boy; Baby Boy; Listen; Sweet Dreams; When I Grow Up; Jai Ho!; I Hate This Part; In My Place; Trouble; Crawling; One Step Closer; Faint; Somewhere I Belong; Breaking the Habit; What I've Done; Leave Out All the Rest; Going Under; Call Me When You're Sober; Holiday; 21 Guns; I Miss You; All the Small Things; Adam's Song; Stay Together for the Kids; Welcome to My Life; I'm Just a Kid; Perfect; Untitled; Welcome to the Black Parade; Helena; I'm Not Okay; Famous Last Words; Misery Business; Decode; Sugar, We're Goin Down; Dance, Dance; Thnks fr th Mmrs; I Write Sins Not Tragedies; This Love; She Will Be Loved; Sunday Morning; Makes Me Wonder; Human; Last Nite; Reptilia; Someday; I Bet You Look Good on the Dancefloor; Fluorescent Adolescent; When the Sun Goes Down; Feel Good Inc.; Clint Eastwood; Dare; Fell in Love with a Girl; Do You Want To; Supermassive Black Hole; Starlight; Time Is Running Out; Hysteria; Uprising; By the Way; Can't Stop; Dani California; Snow (Hey Oh); Best of You; The Pretender; Times Like These; All My Life; Elevation; It's My Life; Have a Nice Day; Rockstar; With Arms Wide Open; One Last Breath; My Sacrifice; Higher; Kryptonite; Here Without You; Crawling in the Dark; Wherever You Will Go; You and Me; Superman (It's Not Easy); 100 Years; Goodbye My Lover; Run; Somewhere Only We Know; Everybody's Changing; Bedshaped; Over My Head; You Found Me; Stop and Stare; I'm Yours; Lucky; The Remedy; Your Body Is a Wonderland; Daughters; Waiting on the World to Change; Gravity; Better Together; Sitting, Waiting, Wishing; Banana Pancakes; Upside Down; Suddenly I See; Black Horse and the Cherry Tree; Put Your Records On; Don't Know Why; Come Away with Me; Sunrise; You Know I'm No Good; Tears Dry on Their Own; Hometown Glory; Smile; Fuck You; The Fear; LDN; These Words; A Thousand Miles; Ordinary Day; Everywhere; All You Wanted; Thank You; White Flag; Here with Me; My Life Would Suck Without You; A Moment Like This; Come Clean; Wake Up; The Climb; 7 Things; See You Again; Waking Up in Vegas; Thinking of You; Right Round; Sugar; Buy U a Drank; Kiss Kiss; Forever; Run It!; Miss Independent; Closer; Sexy Love; Fire Burning; Me Love; We Be Burnin'; It Wasn't Me; Angel; Goodies; 1, 2 Step; Milkshake; What You Waiting For?; Cool; Love at First Sight; Spinning Around; Slow; I'm Outta Love; Left Outside Alone; Paid My Dues; Murder on the Dancefloor; Groovejet; Lady (Hear Me Tonight); One More Time; Harder, Better, Faster, Stronger; Something About Us; Satisfaction; World, Hold On; Love Generation; Sound of Freedom; Love Is Gone; Sexy Bitch; When Love Takes Over; Infinity; Call on Me; Everytime We Touch; Evacuate the Dancefloor; Now You're Gone; Sandstorm; Freestyler; All the Things She Said; Not Gonna Get Us; Rompe; Lo Que Pasó, Pasó; Dale Don Dale; Hero; Escape; Tired of Being Sorry; Do You Know?; A Dios le Pido; La Camisa Negra; Obsesión; Rebelde; Sálvame; Feel; Supreme; Who Let the Dogs Out; Dance with My Father; You Raise Me Up; Everything; Home; Haven't Met You Yet; Relax, Take It Easy; Grace Kelly; That's Not My Name; Paper Planes; Kids; Time to Pretend; Electric Feel; 1901; Hey, Soul Sister; Chop Suey!; Toxicity; Aerials; Lonely Day; B.Y.O.B.; Last Resort; Butterfly; Rollin'; My Way; Take a Look Around; Behind Blue Eyes; Duality; Before I Forget; Wait and Bleed; Psychosocial; Down with the Sickness; Fat Lip; In Too Deep; Pieces; The Anthem; Lifestyles of the Rich and Famous; I Just Wanna Live; The Middle; Ocean Avenue; Dirty Little Secret; Move Along; Gives You Hell; Swing, Swing; Maria Maria; Music; Hung Up; Hollywood; 4 Minutes; Take a Bow
+mx_musica_br_anos80
++r Linda Juventude; O Descobridor dos Sete Mares|Descobridor dos Sete Mares; Morena Tropicana|Tropicana
++r Quase sem Querer; Monte Castelo; Brasil; Faz Parte do Meu Show; Todo Amor que Houver Nessa Vida; Me Liga; Romance Ideal; Melô do Marinheiro; Quase um Segundo; Comida; Flores; O Pulso; Televisão; Go Back; Família; Igreja; Cabeça Dinossauro; AA UU; Revoluções por Minuto; London, London; A Cruz e a Espada; Nós Vamos Invadir Sua Praia; Eu Me Amo; Ciúme; Marylou; Rebelde sem Causa; Pelado; Você Não Soube Me Amar; A Dois Passos do Paraíso; Betty Frígida; Weekend; Mais uma de Amor; Como Eu Quero; Pintura Íntima; Os Outros; Nada Tanto Assim; Educação Sentimental; Seu Espião; Toda Forma de Poder; Terra de Gigantes; Refrão de Bolero; Somos Quem Podemos Ser; Ouça o que Eu Digo, Não Ouça Ninguém; Música Urbana; Fátima; Independência; Veraneio Vascaína; Astronauta de Mármore; Camila, Camila; Envelheço na Cidade; Núcleo Base; Dias de Luta; Flores em Você; Pobre Paulista; Gritos na Multidão; Casanova; Pelo Interfone; Voo de Coração; Certas Coisas; Tempos Modernos; Adivinha o Quê; De Repente, Califórnia; Tudo Azul; Condição; A Cura; Vida Louca Vida; Revanche; Corações Psicodélicos; Decadence avec Elegance; Cena de Cinema; As Sete Vampiras; Rock Estrela; Sônia; Conquistador Barato; À Francesa; Uma Noite e Meia; Charme do Mundo; Pra Começar; Nem Luxo Nem Lixo; Virgem; Saúde; On the Rocks; Cor de Rosa Choque; Vírus do Amor; Tic Tic Nervoso; Beat Acelerado; Tudo Pode Mudar; Johnny Love; Tititi; Comeu; Só pro Meu Prazer; Nosso Louco Amor; Ursinho Blau Blau; Serão Extra; Sou Boy; Dona; Whisky a Go Go; Volta pra Mim; Linda Demais; Seguindo no Trem Azul; Anjo; Canção de Verão; Clarear; A Viagem; Planeta Água; Cheia de Charme; Lance Legal; Deixa Chover; Coisas do Brasil; Um Dia, um Adeus; Loucas Horas; O Amor e o Poder; Escrito nas Estrelas; Todo Azul do Mar; Planeta Sonho; No Mundo da Lua; Timidez; Superfantástico; Amigo do Peito; É de Chocolate; He-Man; Uni Duni Tê; Piuí Abacaxi; Pra Ver se Cola; Fera Neném; Vou de Táxi; Haja Amor; Tieta; Eu Sou Negão; Adeus Bye Bye; Oceano; Sina; Samurai; Lilás; Açaí; Esquinas; Azul; Linha do Equador; Meu Bem Querer; Você É Linda; Podres Poderes; Eclipse Oculto; Queixa; Luz do Sol; O Quereres; Palco; Tempo Rei; Drão; A Paz; Bola de Meia, Bola de Gude; Encontros e Despedidas; Vai Passar; Brejo da Cruz; O Que É, o Que É?; Eu Apenas Queria que Você Soubesse; Sangrando; Redescobrir; Espere por Mim, Morena; Um Homem Também Chora; Vitoriosa; Iluminados; Papel Machê; Corsário; Jade; Pelas Ruas que Andei; Banho de Cheiro; Bate Coração; De Volta pro Aconchego; Dia Branco; Deslizes; Noturno; Guerreiro Menino; Frisson; Chora Coração; Seu Amor Ainda É Tudo; Amante Amada; Ainda Ontem Chorei de Saudade; Majestade, o Sabiá; Sorriso Negro; Conselho; Coisinha do Pai; Camarão que Dorme a Onda Leva; Casal sem Vergonha; SPC; Judia de Mim; Lama nas Ruas; Do Fundo do Nosso Quintal; Caça e Caçador; Vale Tudo; Um Dia de Domingo; Leva; Joga Fora; Bye, Bye Tristeza; Solidão; Carimbador Maluco; Cowboy Fora da Lei; Abre Coração; Conga, Conga, Conga; Freak Le Boom Boom; Melô do Piripiri; Me Chama que Eu Vou; Amor Perfeito; Emoções; Cama e Mesa; Caminhoneiro; Verde e Amarelo; Nós Dois; Lua e Flor; Agonia; Lambada; Adocica; Chorando se Foi
+mx_musica_br_anos90
++r Me Apaixonei pela Pessoa Errada|Eu Me Apaixonei pela Pessoa Errada
++r É Proibido Fumar; Mandrake e os Cubanos; Fácil; Sempre Assim; O Vento; Mulher de Fases; I Saw You Saying; Palhas do Coqueiro; Tudo que Ela Gosta de Escutar; Te Levar Daqui; Quinta-Feira; Confisco; Robocop Gay; Sabão Crá-Crá; Uma Arlinda Mulher; Débil Metal; Cabeça de Bagre II; Ex-Quadrilha da Fumaça; Queimando Tudo; Hey Joe; A Feira; Me Deixa; O que Sobrou do Céu; Lado B Lado A; Vapor Barato; Manguetown; A Praieira; Maracatu Atômico; Da Lama ao Caos; Primavera; Azedume; Vamos Fazer um Filme; O Mundo Anda Tão Complicado; Dezesseis; Metal contra as Nuvens; Pra Dizer Adeus; Uma Brasileira; Lourinha Bombril; La Bella Luna; Busca Vida; Aonde Quer que Eu Vá; Caleidoscópio; Tendo a Lua; Trac-Trac; O Amor Não Sabe Esperar; O Papa É Pop; Era um Garoto que Como Eu...; Ando Só; Parabólica; Piano Bar; A Montanha; À Perigo; Vento Ventania; Zé Ninguém; Janaína; Chove Chuva; A Sombra da Maldade; O Erê; Realidade Virtual; Falar a Verdade; Presente de um Beija-Flor; Liberdade pra Dentro da Cabeça; Regueiro Guerreiro; Por Enquanto; E.C.T.; Palavras ao Vento; Socorro; Nós; Sentidos; Enquanto Durmo; Não Vá Ainda; Ainda Bem; Segue o Seco; Maria de Verdade; Diariamente; Magamalabares; Esquadros; Vambora; Senhas; Metade; Inverno; Cariocas; Mais Feliz; Marina; Pedra de Responsa; Heavy Metal do Senhor; Babylon; Jack Soul Brasileiro; Hoje Eu Quero Sair Só; A Rede; A Ponte; Leão do Norte; Garota Sangue Bom; Rio 40 Graus; Veneno da Lata; Kátia Flávia; Jorge da Capadócia; Festa da Música; Fórmula Mágica da Paz; Voz Ativa; Mágico de Oz; Coisa de Cinema; Rap do Salgueiro; Rap do Solitário; Me Leva; Garota Nota 100; Melô da Mulher Feia; Rap do Borel; Nossa Senhora; Amigos; Entre Tapas e Beijos; Pense em Mim; No Rancho Fundo; Evidências; Nuvem de Lágrimas; Alô; Te Amo Cada Vez Mais; Não Aprendi Dizer Adeus; Paz na Cama; Um Sonhador; Talismã; Festa de Rodeio; Cumade e Cumpade; Mexe, Mexe; Eu Juro; Deu Medo; Dormi na Praça; Agora Vai; Vida Vazia; Ela É Demais; Nunca Mais; Mil Vezes Cantarei; Do Lado Esquerdo do Peito; Faz Mais uma Vez Comigo; Dou a Vida por um Beijo; Coração Está em Pedaços; Você Vai Ver; Cada Volta É um Recomeço; Pão de Mel; Vem Ficar Comigo; Toma Juízo; Sem Medo de Ser Feliz; Vá pro Inferno com Seu Amor; Deus Me Livre; Maravilha; Ciúme de Você; Depois do Prazer; A Barata; Meu Jeito de Ser; Sai da Minha Aba; Outdoor; Quando É Amor; Tão Só; O Samba Não Tem Fronteiras; Interfone; Machuca Demais; Beijo Geladinho; Conto de Fadas; Tiririca; Recado à Minha Amada; Lua Vai; No Compasso do Criador; Samba Rock do Molejo; Paparico; Fricote; Telefone; Só pra Te Mostrar; Derê; Marrom Bombom; Mal Acostumado; Refém; Farol das Estrelas; Pra Te Ter Comigo; Samba pras Moças; Faixa Amarela; Vacilão; O Mais Belo dos Belos; Arerê; Pequena Eva; Alô Paixão; Carro Velho; Flores; Canibal; Se Eu Não Te Amasse Tanto Assim; Sá Marina; Total; Água Mineral; Toneladas de Desejo; Deusa do Amor; Dia dos Namorados; Diga que Valeu; Cara Caramba; Gritos de Guerra; Menina Me Dá Seu Amor; Meu Cabelo Duro É Assim; Se Me Chamar, Eu Vou; Quebra Aê; Dança da Manivela; Simbora; Dança do Bole-Bole; Dança da Cordinha; Dança do Põe Põe; Ariga Tchan; A Nova Loira do Tchan; Tchan no Havaí; Vem Neném; Agachadinho; Nova Dança; Segura Nega; Anjo; Florentina; Lembranças; Meu Vaqueiro, Meu Peão; Raízes do Nordeste; Só o Filé; Tomo Conta de Você; Me Usa; Onde Canta o Sabiá; A Lenda; Maria Chiquinha; Dig-Dig-Joy; Não Ter; No Fundo do Coração; Imortal; Aprender a Amar; Olha o que o Amor Me Faz; Com Você; Tindolelê; Lua de Cristal; O Xou da Xuxa Começou; Parabéns da Xuxa; Abecedário da Xuxa; Erguei as Mãos; Anjos de Deus; Já É Sensação; Bem Querer; Alma Gêmea; Não Olhe Assim; Fui Eu; Coração na Contramão; Sonho Lindo; Não Enche; Fora da Ordem; Haiti; Meu Fado; Se...; Eu Te Devoro; Nem um Dia; Boa Noite; Capim; Descobrir o Brasil; Aviso aos Navegantes; Essa Noite Não; Bebete Vãobora; Engenho de Dentro; Alcohol; Sossego; Tarde Vazia; Eu Quero Sempre Mais; A Fera; Manuel; Daqui pro Méier; Vamos Dançar; Perfeita Simetria
+mx_musica_br_anos2000
++r Dança do Tigrão; Baba|Baba Baby
++r Enquanto Houver Sol; Amor Maior; O Sol; Além do Horizonte; Mais uma Vez; Dois Rios; Três Lados; Passe em Casa; Gentileza; Não Vá Embora; O Que Me Importa; Vilarejo; Devolva-me; Telegrama; O Segundo Sol; Relicário; All Star; Luz dos Olhos; Por Onde Andei; Encostar na Tua; É Isso Aí; Ela É Bamba; Uma Louca Tempestade; Carvoeiro; Garganta; Nada pra Mim; Semana que Vem; Memórias; Déjà Vu; Pulsos; Razões e Emoções; Cedo ou Tarde; Além de Mim; Só Rezo; Uma Música; Regressos; Onde Estiver; Cartas pra Você; Daqui pra Frente; Desculpas; Quarto 101; Sabe Dizer; Eu Nunca Disse Adeus; O Sol Nasce pra Todos; Dias Atrás; Irreversível; O Mundo Ainda Não Está Pronto; O Tempo e a Distância; Um Minuto para o Fim do Mundo; Tarde de Outubro; Não Sei Viver sem Ter Você; Regina Let's Go; Lutar pelo que É Meu; Papo Reto; Só por uma Noite; Dias de Luta, Dias de Glória; Pontes Indestrutíveis; Vícios e Virtudes; Senhor do Tempo; Hoje Eu Acordei Feliz; Tamo Aí na Atividade; Champanhe e Água Benta; O Vencedor; Último Romance; Conversa de Botas Batidas; Além do que Se Vê; O Vento; Morena; Cara Estranho; Sentimental; A Flor; Mar de Gente; O Salto; Rodo Cotidiano; Reza Vela; Instinto Coletivo; Quando a Chuva Passar; Berimbau Metalizado; Cadê Dalila; Se Eu Não Te Amasse Tanto Assim; Não Precisa Mudar; Maimbê Dandá; Dandalunda; Beijar na Boca; Exttravasa; Bola de Sabão; Uau!; Vumbora Amar; Voa Voa; Selva Branca; Quero Chiclete; Nana Ê; Ragatanga; Não Me Leve a Mal; Sem Você; À Meia-Noite; Turu Turu; As Quatro Estações; Imortal; A Lenda; Quando Você Passa; Cai a Chuva; Desperdiçou; Libertar; Nada É por Acaso; Inesquecível; Enrosca; Sonho de Amor; Não Resisto a Nós Dois; Vai Popozuda; Éguinha Pocotó; Jonathan da Nova Geração; Injeção; Ela Só Pensa em Beijar; Se Ela Dança Eu Danço; Gatinha Assanhada; Adultério; Fico Assim; Chatuba de Mesquita; Amor Perfeito; Da Ponte pra Cá; Vida Loka Parte 1; Vida Loka Parte 2; Só Deus Pode Me Julgar; Palavras Repetidas; Qual É?; À Procura da Batida Perfeita; Desabafo; Vai Vendo; Oitavo Anjo; Senhorita; Deixa a Vida Me Levar; Ninguém Merece; Mina de Fé; Fulminante; Até o Sol Quis Ver; Livre pra Voar; Vem pra Ficar; Buquê de Flores; Camisa 10; Malandro Sou Eu; Burguesinha; Carolina; Mina do Condomínio; Tive Razão; Trabalhador; São Gonça; Leilão; Borboletas; Fada; Pode Chorar; Paga Pau; Tem que Ser Você; Vida Boa; Fotos; Meu Eu em Você; Deus e Eu no Sertão; Amigo Apaixonado; Nada Normal; Boa Sorte pra Você; Lembranças de Amor; Sem Me Controlar; Vem Andar Comigo; Beber, Cair e Levantar; Você Não Vale Nada; Chupa que É de Uva; Xote dos Milagres; Xote da Alegria; Rindo à Toa; Esperando na Janela; Falando de Amor; Colo de Menina; Oh! Chuva; Avisa; Quando o Sol Se For; Sem Mentiras; A Lua Me Traiu; Dançando Calypso; Cavalo Manco; Príncipe Encantado; Pra Me Conquistar; Acelerou; Imagino; Isso É Calypso; Pra Todo Mundo; Noites Traiçoeiras; Restitui; Sabor de Mel; Entra na Minha Casa; Preciso de Ti; Me Ama; Amor e Sexo; Pega Vagabundo; Tudo Vira Bosta; Pagu; Sou Eu; Sinceramente; Adoleta; Assim Que Se Faz; Mandinga; Uma Bomba; Vira de Ladinho; Hoje a Noite Não Tem Luar; Camarada d'Água; O Anjo Mais Velho; Realejo; Ela Une Todas as Coisas; Shimbalaiê; Encontros e Despedidas; Cara Valente; Ai Que Saudade d'Ocê; Onde Deus Possa Me Ouvir
+mx_musica_axe
++r Extravasa|Exttravasa; Araketu É Bom Demais|Araketu Bom Demais; Grito de Guerra|Gritos de Guerra; Alegria Geral
++r O Mais Belo dos Belos; Nobre Vagabundo; Maimbê Dandá; Batuque; Música de Rua; À Primeira Vista; Feijão de Corda; Trio Metal; Pequena Eva; Alô Paixão; Flores; Berimbau Metalizado; Quando a Chuva Passar; Acelera Aê; Tempo de Alegria; O Farol; Céu da Boca; Real Fantasia; Muito Obrigado, Axé; Carnavália; Canibal; Avisa Lá; Rosa; Revolta Olodum; Berimbau; I Miss Her; Lambada da Delícia; Eu Sou Negão; Praieiro; Dandalunda; Cai Fora; Pra Te Ter Aqui; Crença e Fé; Beija-Flor; Água Mineral; Toneladas de Desejo; Zorra; A Namorada; Cadê Você?; Cara Caramba; Menina Me Dá Seu Amor; Meu Cabelo Duro É Assim; Se Me Chamar, Eu Vou; Quero Chiclete; 100% Você; Nana Ê; Chicleteiro Eu, Chicleteira Ela; Sou Chicleteiro; Quebra Aê; Dança da Manivela; Vem Quebrar; Bota pra Ferver; Simbora; Carrinho de Mão; Dança do Bole-Bole; Dança da Cordinha; Dança do Põe Põe; A Nova Loira do Tchan; Tchan no Havaí; Vem Neném; Agachadinho; Tapa na Cara; Cabelo Raspadinho; Metralhadora; Largadinho; Beijar na Boca; Pensando em Você; Bola de Sabão; Uau!; As Máscaras; Dia da Farra e do Beijo; Tchau, I Have to Go Now; Praia da Barra; Mal Acostumado; Pipoca; Sempre Será; Chão da Praça; Pombo-Correio; Atrás do Trio Elétrico; Festa do Interior; Chuva, Suor e Cerveja; Vumbora Amar; Dia dos Namorados; Xibom Bombom; Ajayô; Dança da Mãozinha; Dança da Tartaruga; Dança da Galinha; Vixe Mainha; Maionese; Santinha; Zero a Dez; Beija Beija; Jubiabá; Rala o Pinto; Farol da Barra; Toté de Maianga; Brilho de Beleza; Que Bloco É Esse?; Depois que o Ilê Passar; Charme da Liberdade; Ladeira do Pelô; Elegibô; Canto para o Mar
+mx_musica_caetano_gil
++r Batmacumba|Bat Macumba; Abraçaço|Um Abraçaço; Nos Barracos da Cidade|Barracos da Cidade; Sandra; Metáfora; Clara
++r Outras Palavras; Trem das Cores; Shy Moon; Não Enche; Livros; Os Passistas; Avarandado; Irene; Não Identificado; Lost in the Paradise; You Don't Know Me; Nine Out of Ten; Triste Bahia; It's a Long Way; Maria Bethânia; Como Dois e Dois; Os Argonautas; Superbacana; Onde Eu Nasci Passa um Rio; Esse Cara; De Noite na Cama; Vaca Profana; Vamo Comer; O Ciúme; Milagres do Povo; O Estrangeiro; Odeio; Não Me Arrependo; Minhas Lágrimas; A Bossa Nova É Foda; A Paz; Refavela; Lamento Sertanejo; Punk da Periferia; Estrela; Louvação; Roda; Oriente; Preciso Aprender a Só Ser; Cálice; Geleia Geral; Miserere Nobis; Panis et Circenses; Domingou; Cérebro Eletrônico; Volks-Volkswagen Blue; Maracatu Atômico; Jeca Total; Ê, Povo, Ê; Retiros Espirituais; Babá Alapalá; Balafon; Sarará Miolo; Chuck Berry Fields Forever; Eu Vim da Bahia; A Linha e o Linho; Buda Nagô; Kaya N'Gan Daya; Três Palavras; A Gaivota; Deixar Você; Só Chamei Porque Te Amo; Filhos de Gandhi; Quanta; Tenho Sede; É d'Oxum; São João, Xangô Menino; Mamãe Coragem; Enquanto Seu Lobo Não Vem; Paisagem Útil; No Dia em que Eu Vim-me Embora; A Filha da Chiquita Bacana; Um Frevo Novo; Jenipapo Absoluto; Alguém Cantando; Two Naira Fifty Kobo; Peter Gast; Ele Me Deu um Beijo na Boca; Cavaleiro de Jorge; Escândalo; Onde o Rio É Mais Baiano; Zera a Reza; Cinema Novo; As Camélias do Quilombo do Leblon; Anjos Tronchos
+mx_musica_chico_djavan
++r Teresinha|Terezinha; As Vitrines|Vitrines; Bárbara|Cala a Boca, Bárbara; Milagreiro
++r O Meu Guri; Homenagem ao Malandro; Samba de Orly; Noite dos Mascarados; Pedro Pedreiro; Januária; Bye Bye, Brasil; Brejo da Cruz; Pelas Tabelas; Fado Tropical; Ana de Amsterdam; Jorge Maravilha; Acorda Amor; Samba do Grande Amor; O Malandro; Até o Fim; Quando o Carnaval Chegar; Baioque; Minha História; Desalento; Samba e Amor; Rosa dos Ventos; Agora Falando Sério; Gente Humilde; Umas e Outras; Olê, Olá; Sonho de um Carnaval; Ela Desatinou; Suburbano Coração; Todo o Sentimento; Estação Derradeira; Choro Bandido; Piano na Mandioca; Iracema Voou; Carioca; Subúrbio; Querido Diário; Essa Pequena; Sinhá; Tua Cantiga; As Caravanas; Morro Dois Irmãos; O Velho Francisco; Hino de Duran; Sob Medida; Não Existe Pecado ao Sul do Equador; História de uma Gata; Fato Consumado; Um Amor Puro; Outono; Cigano; Pedro Brasil; Morena de Endoidecer; Maçã do Rosto; Aquele Um; Alegre Menina; Obi; Navio; Maria das Mercedes; Limão; Farinha; Dou-não-dou; Malásia; Bailarina; Rota do Indivíduo; Vidas pra Contar; Vesúvio; Se Acontecer; Corisco
+mx_musica_funk
++r Tapão na Raba|Na Raba Toma Tapão; Tapinha|Um Tapinha Não Dói
++r Bola Rebola; Vai Popozuda; Éguinha Pocotó; Atoladinha; Boladona; Chatuba de Mesquita; Dança do Tigrão; Injeção; Jonathan da Nova Geração; Ela Só Pensa em Beijar; Se Ela Dança Eu Danço; Agora Eu Sou Solteira; Late Que Eu Tô Passando; Adultério; Rap do Salgueiro; Rap da Cidade Alta; Feira de Acari; Melô da Mulher Feia; Melô do Tabaco; Me Leva; Garota Nota 100; Nosso Sonho; Conquista; Só Love; Quero Te Encontrar; Fico Assim sem Você; Coisa de Cinema; Xereta; Princesa; Poderosa; Fulminante; Tá Tranquilo, Tá Favorável; Amor de Verdade; Fazer Falta; Dentro da Hilux; Cheguei; Hoje; Amor de Que; K.O.; Onda Diferente; Envolvimento; Verdinha; Hit Contagiante; Evoluiu; Oh Juliana; Rabiola; Me Solta; Automaticamente; Tudo OK; Surtada; Desce pro Play; Modo Turbo; Galopa; País do Futebol; Megane; Bonde da Juju; Como É Bom Ser Vida Loka; Vida Diferenciada; Os Caras do Momento; O Baile Todo; Só as Cachorras; Todo Mundo Aperta o Play; Aquecimento da Lexa; Sapequinha; Movimento da Sanfoninha; Bang; Meiga e Abusada; Roça Roça; Mente Milionária; Atura ou Surta; Desenrola Bate Joga de Ladin; Malvadão 3; Deixa de Onda; Bipolar; Vergonha pra Mídia; Lei do Retorno; Let's Go 4; Leão
+mx_musica_forro
++r Severina Xique-Xique|Ele Tá de Olho É na Butique Dela; Ai Que Saudade d'Ocê|Ai Que Saudade de Ocê
++r A Vida do Viajante; O Cheiro da Carolina; Vem Morena; Dezessete e Setecentos; Ovo de Codorna; Danado de Bom; Nem se Despediu de Mim; Sanfoninha Choradeira; ABC do Sertão; A Triste Partida; Boiadeiro; Fogo sem Fuzil; Estrada de Canindé; Karolina com K; Sebastiana; O Canto da Ema; Cantiga do Sapo; Um a Um; Forró em Limoeiro; Xote de Copacabana; Forrobodó; Abri a Porta; Lamento Sertanejo; Gostoso Demais; Rock do Jegue; Radinho de Pilha; Prenda o Tadeu; Farinhada; Petrolina-Juazeiro; Bate Coração; Banho de Cheiro; Morena Tropicana; La Belle de Jour; Coração Bobo; Táxi Lunar; Frevo Mulher; Chão de Giz; Avohai; Garoto de Aluguel; Caboclo Sonhador; Bicho de Pé; Espumas ao Vento; Me Diz, Amor; Filho do Dono; Proibido Cochilar; Colo de Menina; Xote dos Milagres; Oh! Chuva; Falando de Amor; Avisa; Xote do Beijo; Meu Vaqueiro, Meu Peão; Raízes do Nordeste; Só o Filé; Onde Canta o Sabiá; Me Usa; Tomo Conta de Você; Saga de um Vaqueiro; Vida de Vaqueiro; Jeito de Amar; Beber, Cair e Levantar; Você Não Vale Nada; Chupa que É de Uva; Lembrança de um Beijo; Dona da Minha Cabeça; Ligação Urbana; Tareco e Mariola; Meu Cenário; Seu Olhar Não Mente; A Natureza das Coisas; Se Avexe Não; Confidências; Diga Sim pra Mim; Já Tomei Porres por Você; Morango do Nordeste; Locutor; Pra Não Morrer de Tristeza; Peba na Pimenta; Pisa na Fulô; Na Asa do Vento; Estrela Miúda; Forró de Mané Vito; Baião de Dois; Imbalança; Cacimba Nova; Mangaratiba; Capim Novo; Aproveita Gente; Tocador; O Fole Roncou; Procurando Tu; Bodocongó
+mx_musica_latina
++r Llorarás; Bzrp Music Sessions 52|Bzrp Music Sessions, Vol. 52|Quédate; Bzrp Music Sessions 53|Bzrp Music Sessions, Vol. 53|Pa Tipos como Tú
++r China; Calma; Corazón; Loca; Rabiosa; Suerte; Ciega, Sordomuda; Antología; Inevitable; Tú; Te Dejo Madrid; Las de la Intuición; Loba; Monotonía; Acróstico; Es por Ti; Fotografía; Rompe; Limbo; Dura; Llamado de Emergencia; Pienso en Tu Mirá; Bizcochito; Mi Cama; Ay, Dios Mío!; Yonaguni; Efecto; Nuevayol; Monaco; María; Pégate; Tal Vez; La Mordidita; Vente pa' Ca; Vuelve; Aserejé; Conga; Oye Mi Canto; Mi Tierra; Chan Chan; El Cuarto de Tula; Hasta Siempre; Gracias a la Vida; Volver a los 17; Todo Cambia; Alfonsina y el Mar; Solo le Pido a Dios; El Día que Me Quieras; Por una Cabeza; La Cumparsita; Mi Buenos Aires Querido; Volver; Adiós Nonino; Libertango; Caminito; El Choclo; Cambalache; Garganta con Arena; La Cucaracha; El Rey; Cucurrucucú Paloma; Volver, Volver; Por Tu Maldito Amor; Hermoso Cariño; La Llorona; Las Mañanitas; Malagueña Salerosa; Jarabe Tapatío; Querida; Amor Eterno; El Noa Noa; Así Fue; Hasta que Te Conocí; La Incondicional; Ahora Te Puedes Marchar; La Chica del Bikini Azul; Suave; La Media Vuelta; Sabor a Mí; El Reloj; La Barca; Historia de un Amor; Quizás, Quizás, Quizás; Contigo en la Distancia; Perfidia; Solamente una Vez; Piel Canela; Baila Me; Eres Tú; Porque Te Vas; Manuela; Hey; Soy un Truhán, Soy un Señor; De Niña a Mujer; Héroe; Cuando Me Enamoro; Experiencia Religiosa; Travesuras; Rojo; Ay Vamos; 6 AM; Safari; Amarillo; In da Ghetto; Darte un Beso; Burbujas de Amor; Ojalá que Llueva Café; Bachata Rosa; La Bilirrubina; El Costo de la Vida; Valió la Pena; Flor Pálida; Tu Sonrisa; Pedro Navaja; Plástico; Decisiones; Patria; El Cantante; Aguanile; Periódico de Ayer; La Negra Tiene Tumbao; Idilio; Rebelión; Cali Pachanguero; Rebelde; Sálvame; Solo Quédate en Silencio; Nuestro Amor; Ser o Parecer; Este Corazón; Enséñame; Inalcanzable; Tras de Mí; Y No Puedo Olvidarte; Bésame sin Miedo; Celestial; Amores Extraños; La Soledad; Si Tú No Estás Aquí; Rosas; Jueves; La Playa; Mariposas; Clavado en un Bar; Oye Mi Amor; Mariposa Traicionera; En el Muelle de San Blás; Eres; Ingrata; La Flaca; Bonito; Bulería; Ave María; Corazón Partío; No Es lo Mismo; Mientes; Creo en Ti; Me Dediqué a Perderte; De Música Ligera; Persiana Americana; Lamento Boliviano; Loco Tu Forma de Ser; Matador; Desaparecido; Bongo Bong; Latinoamérica; Atrévete-te-te; Mayor que Yo; Baila Morena; Noche de Sexo; Rakata; Ella y Yo; Bandoleros; Bailar Contigo; Cuatro Babys; Borro Cassette; El Préstamo; Sobrio; Todo de Ti; Tacones Rojos; La Bachata; Lala; Classy 101; Mentirosa; Pa' Que Retozen; Son de Amores; Mayonesa; El Meneaito; Mambo No. 5; Ritmo de la Noche; Sopa de Caracol; La Vaca; El Tiburón; Procura; El Venao; Devórame Otra Vez; Vamos a la Playa; Burundanga; Ni una Sola Palabra; Muriendo Lento; Yo Te Esperaré; Humanos a Marte; Colgando en Tus Manos; Mi Princesa; Tu Falta de Querer; Hasta la Raíz; Nunca Es Suficiente; Limón y Sal; Me Voy; Andar Conmigo; Eres para Mí; Lento; Mediterráneo; Yolanda; Ojalá; Unicornio; El Breve Espacio; Sobreviviendo; Si Se Calla el Cantor; Duerme Negrito
+mx_musica_mpb
++r O Sal da Terra|Sal da Terra; Preciso Aprender a Ser Só|Eu Preciso Aprender a Ser Só; Dança da Solidão
++r Se Todos Fossem Iguais a Você; A Felicidade; Luiza; Anos Dourados; Samba do Avião; Triste; Dindi; Água de Beber; O Barquinho; Minha Namorada; Coisa Mais Linda; Lobo Bobo; Marcha da Quarta-Feira de Cinzas; Aquarela; Regra Três; Onde Anda Você; Canto de Ossanha; Berimbau; Arrastão; Terra; Vamos Fugir; Palco; A Paz; Alô, Alô, Marciano; Fascinação; Madalena; Casa no Campo; Aprendendo a Jogar; Atrás da Porta; Dois pra Lá, Dois pra Cá; Caçador de Mim; Encontros e Despedidas; Bola de Meia, Bola de Gude; Nada Será como Antes; Paisagem da Janela; Tudo que Você Podia Ser; Um Girassol da Cor do Seu Cabelo; San Vicente; Milagre dos Peixes; Amor de Índio; Sol de Primavera; Quem Sabe Isso Quer Dizer Amor; Samurai; Se...; Lilás; Eu Te Devoro; Açaí; Morena Tropicana; La Belle de Jour; Coração Bobo; Pelas Ruas que Andei; Girassol; Avohai; Admirável Gado Novo; Frevo Mulher; Entre a Serpente e a Estrela; Banho de Cheiro; Bate Coração; Dia Branco; Ai Que Saudade d'Ocê; Táxi Lunar; Bicho de Sete Cabeças; Canteiros; Deslizes; Noturno; Revelação; Fanatismo; Apenas um Rapaz Latino-Americano; Velha Roupa Colorida; Alucinação; Divina Comédia Humana; Paralelas; A Palo Seco; Medo de Avião; Sujeito de Sorte; Galos, Noites e Quintais; Olhos Coloridos; O Que É, o Que É?; Explode Coração; Grito de Alerta; Começaria Tudo Outra Vez; Lindo Lago do Amor; Espere por Mim, Morena; Eu Apenas Queria que Você Soubesse; Redescobrir; Um Homem Também Chora; Começar de Novo; Vitoriosa; Lembra de Mim; Aos Nossos Filhos; Bandeira do Divino; Desesperar Jamais; Abre Alas; Papel Machê; Corsário; Jade; Bala com Bala; O Mestre-Sala dos Mares; Kid Cavaquinho; Incompatibilidade de Gênios; Linha de Passe; De Frente pro Crime; Quando o Amor Acontece; Sangue Latino; Rosa de Hiroshima; O Vira; Homem com H; Balada do Louco; América do Sul; Olhos nos Olhos; Carcará; Sonho Impossível; Gostoso Demais; Reconvexo; As Canções que Você Fez pra Mim; Baby; Meu Nome É Gal; Índia; Festa do Interior; Chuva de Prata; Meu Bem, Meu Mal; Sua Estupidez; Folhetim; Modinha para Gabriela; Balancê; Malandragem; O Segundo Sol; Por Enquanto; Bem que Se Quis; Ainda Lembro; Segue o Seco; Vilarejo; Não Vá Embora; Esquadros; Vambora; Mentiras; Senhas; Devolva-me; Cara Valente; É Isso Aí; Quem de Nós Dois; Garganta; Carvoeiro; Encostar na Tua; Jack Soul Brasileiro; Hoje Eu Quero Sair Só; Leão do Norte; A Rede; À Primeira Vista; Mama África; Todo Azul do Mar; Linda Juventude; Planeta Sonho; Sapato Velho; Não Quero Dinheiro; Me Dê Motivo; Chove Chuva; Fio Maravilha; Zazueira; Que Maravilha; Que Pena; Bebete Vãobora; Acabou Chorare; Preta Pretinha; Brasil Pandeiro; Besta É Tu; Mistério do Planeta; A Menina Dança; Tinindo Trincando; Eu Só Quero um Xodó; De Volta pro Aconchego; Andança; Você Abusou; Meu Mundo e Nada Mais; Planeta Água; Cheia de Charme; Um Dia, um Adeus; Coisas do Brasil; Beatriz; Luz do Sol; Trem-Bala; Shimbalaiê; Oração; Dona Cila; Relicário; Por Onde Andei; O Anjo Mais Velho; Não Existe Amor em SP; Dona de Mim; Triste, Louca ou Má; Mulher do Fim do Mundo; A Carne; Maria da Vila Matilde; Manhã de Carnaval; Samba de Verão; Viola Quebrada; Feira Moderna; Lua e Flor; Bandolins; A Lista; Agonia; Escrito nas Estrelas; Nuvem Passageira; Baila Comigo; Pagu; Amor e Sexo; Trem do Pantanal; Vira Virou; Semente do Amanhã; Cajuína; Ive Brussel; Gente Humilde
+mx_musica_natal
++r Adeste Fideles|Vinde Adoremos|O Vinde Adoremos; Little Drummer Boy|The Little Drummer Boy|O Pequeno Tamborileiro
++r Botei Meu Sapatinho; Anoiteceu; O Velhinho; Winter Wonderland; Santa Baby; Pinheirinho, que Alegria; Papai Noel, Velho Batuta; God Rest Ye Merry, Gentlemen; Away in a Manger; The Twelve Days of Christmas; Os Doze Dias de Natal; It's the Most Wonderful Time of the Year; The Christmas Song; I'll Be Home for Christmas; Shake Up Christmas; Here Comes Santa Claus; Grandma Got Run Over by a Reindeer; O Come, All Ye Faithful; O Come, O Come, Emmanuel; What Child Is This?; O Little Town of Bethlehem; Angels We Have Heard on High; Los Peces en el Río; Campana sobre Campana; Mi Burrito Sabanero; El Tamborilero; Noche de Paz; Stille Nacht; Petit Papa Noël; Tu Scendi dalle Stelle; Silver Bells; Christmas Lights; Baby, It's Cold Outside; A Holly Jolly Christmas; Up on the Housetop; My Only Wish; Cozy Little Christmas; Cristãos, Vinde Todos; Eis dos Anjos a Harmonia
+mx_musica_sertaneja
++r Terra Tombada; O Rei do Gado|Rei do Gado; Vida Marvada|Vide Vida Marvada; Som de Cristal; Ferreirinha; Caminhoneiro; Fada; Morena; Jeito de Mato; Rastro da Lua Cheia; Vai Lá em Casa Hoje
++r Alô; Estou Apaixonado; Te Amo Cada Vez Mais; Desculpe, Mas Eu Vou Chorar; Não Aprendi Dizer Adeus; Paz na Cama; Temporal de Amor; Um Sonhador; Talismã; Cumade e Cumpade; Mexe, Mexe; Agora Vai; Vida Vazia; Ela É Demais; Nunca Mais; Mil Vezes Cantarei; Do Lado Esquerdo do Peito; Faz Mais uma Vez Comigo; Dou a Vida por um Beijo; Você Vai Ver; Cada Volta É um Recomeço; Vem Ficar Comigo; Toma Juízo; Sem Medo de Ser Feliz; Vá pro Inferno com Seu Amor; Chico Mineiro; Moreninha Linda; Rio de Lágrimas; Luar do Sertão; Beijinho Doce; Índia; Meu Primeiro Amor; Amante Amada; Estrada da Vida; Os Homens Não Devem Chorar; Vaca Estrela e Boi Fubá; Boi Soberano; Travessia do Araguaia; A Coisa Tá Feia; Amargurado; Rei dos Canoeiros; Couro de Boi; Chuá, Chuá; Cuitelinho; Colcha de Retalhos; Cavalo Preto; Mágoa de Boiadeiro; Poeira; Bruto, Rústico e Sistemático; Peão Apaixonado; No Rancho Fundo; Franguinho na Panela; Frete; Ilusão de Ótica; Leilão; Borboletas; Pode Chorar; Ciumenta; Tem que Ser Você; Vida Boa; Fotos; Meu Eu em Você; Deus e Eu no Sertão; Amigo Apaixonado; Boa Sorte pra Você; Lembranças de Amor; Sem Me Controlar; Sinais; Amar Não É Pecado; Meteoro; Te Vivo; Você Não Sabe o que É Amor; Acordando o Prédio; Sofazinho; Tudo que Você Quiser; Cê Topa; Garotas Não Merecem Chorar; É Tenso; Fugidinha; Balada; Gatinha Assanhada; Lê Lê Lê; Eu Quero Tchu, Eu Quero Tcha; Humilde Residência; Bará Berê; Jenifer; Propaganda; Vidinha de Balada; Cem Mil; Apelido Carinhoso; Homem de Família; Cidade Vizinha; Bem Pior que Eu; Amante Não Tem Lar; De Quem É a Culpa?; Sentimento Louco; 10%; Loka; Regime Fechado; Quando o Mel É Bom; Meu Violão e o Nosso Cachorro; Você Partiu Meu Coração; Malbec; Sosseguei; Aquele 1%; Domingo de Manhã; Mudando de Assunto; Calma; O Que É que Tem; Flor; Na Hora da Raiva; Duas Metades; Te Assumi pro Brasil; Eu Era; Flores em Vida; Ainda Existem Cowboys; Suíte 14; Seu Polícia; Dona Maria; Jejum de Amor; Pra Sempre com Você; Nosso Quadro; Pipoco; Boiadeira; Arranhão; Erro Gostoso; Mal Feito; Facas; Ficha Limpa; Bloqueado; Troca de Calçada; Oi Balde; Casca de Bala; Gosta de Rua; Saudade Burra; Haja Colírio; Barulho do Foguete; Dois Tristes; Narcisista; Solteiro Forçado; Canudinho; Última Saudade; Tubarões; Apaga Apaga Apaga; A Mala É Falsa; Cobaia; Coração Bandido; Escolta de Vagalumes; Vestida de Branco; O Ipê e o Prisioneiro; Deixei de Ser Cowboy por Ela; Dia de Visita; Coração na Contramão; O que Tem que Ser Será; Por um Minuto; Sorte É Ter Você; Choram as Rosas; Vou Doar Meu Coração; Por te Amar Assim; Um Degrau na Escada; Só Dá Você na Minha Vida; Mais que Amigos; Cidadão; Amora; Um Violeiro Toca; Comitiva Esperança; Filho Adotivo; Panela Velha; O Último Julgamento; Adeus, Mariana; Coração de Luto; Querência Amada
+mx_musica_skank_paralamas
++r Formato Mínimo; Siderado; Romance Noir; Zé Trindade; Presença
++r Vamo Batê Lata; Cinema Mudo; Santorini Blues; O Fundo do Coração; Dos Margaritas
++r É Proibido Fumar; Vamos Fugir; Tanto; O Homem que Sabia Demais; Let Me Try Again; Eu Disse a Ela; No Meio do Mar; Canção Noturna; Maquinarama; Supernova; Noites de um Verão Qualquer; De Repente; Do Mesmo Jeito; Quase um Segundo; A Novidade; Uma Brasileira; O Amor Não Sabe Esperar; Cuide Bem do Seu Amor; Seguindo Estrelas; Teerã; Fui Eu; Mensagem de Amor; Assaltaram a Gramática; Depois da Queda o Coice; Brasília 5:31; Vai Valer; Na Pista; Soldado da Paz; De Perto; Luís Inácio (300 Picaretas); Saber Amar; O Caroço da Cabeça; O Rio Severino; Tribunal de Bar; Bora-Bora; Bundalelê; Sanfona; Nebulosidade Variável; Capitão de Indústria; O Passo do Lui; Mormaço; A Lhe Esperar; Sinais do Sim; Flores e Espinhos; Patrulha Noturna; Vovó Ondina É Gente Fina; Foi o Mordomo; Química; Réu e Rei; Samba Poconé; Só por uma Noite; Meu Novo Mundo; Te Levar Daqui; Hoje de Noite; Não Deixe o Mar Te Engolir; Lutar pelo que É Meu
+mx_musica_raul_seixas
++r Eu Nasci Há Dez Mil Anos Atrás|Eu Nasci Há 10 Mil Anos Atrás; O Trem das Sete|Trem das 7; DDI|D.D.I.; Mata Virgem; Água Viva; Super-Heróis; Canceriano sem Lar|Clínica Tobias Blues; Banquete de Lixo; O Segredo do Universo|Segredo do Universo; A Verdade sobre a Nostalgia|Verdade sobre a Nostalgia; As Minas do Rei Salomão; Por Quem os Sinos Dobram; Babilina; Ângela
++r Eu Sou Egoísta; Caminhos; O Homem; Dentadura Postiça; How Could I Know; Ave Maria da Rua; No Fundo do Quintal da Escola; De Cabeça pra Baixo; Que Luz É Essa?; Conserve Seu Medo; Todo Mundo Explica; Negócio É; Diamante de Mendigo; Só pra Variar; Anos 80; O Conto do Sábio Chinês; Tango Pro Meu Amigo; Coração Noturno; Não Fosse o Cabral; So Glad You're Mine; Segura a Marimba; Aquela Coisa; Um Messias Indeciso; Quero Ser o Homem que Sou; A Geração da Luz; Mas I Love You; Eu Sou Eu, Nicuri É o Diabo; Quando Acabar o Maluco Sou Eu; A Pedra do Gênesis; A Lei; Fazendo o que o Diabo Gosta; Cavalos Calados; Não Quero Mais Andar na Contramão; I Don't Really Need You Anymore; Lua Bonita; Senhora Dona Persona; Areia da Ampulheta; Carpinteiro do Universo; Pastor João e a Igreja Invisível; Nuit; Best Seller; Doutor Pacheco; Êta Vida; Sessão das Dez; Soul Tabarôa; Aos Trancos e Barrancos; Blue Suede Shoes; Blue Moon of Kentucky; Asa Branca; Se o Rádio Não Toca
+mx_musica_rock_br
++r Era um Garoto que como Eu Amava os Beatles e os Rolling Stones|Era um Garoto que Como Eu; Quando o Sol Bater na Janela do Teu Quarto; O Adventista
++r Giz; Por Você; Puro Êxtase; Vital e Sua Moto; Bichos Escrotos; O Pulso; Televisão; Enquanto Houver Sol; É Preciso Saber Viver; Louras Geladas; Alvorada Voraz; Nós Vamos Invadir Sua Praia; Eu Me Amo; Ciúme; Rebelde sem Causa; Pelado; A Dois Passos do Paraíso; Weekend; Como Eu Quero; Pintura Íntima; Terra de Gigantes; O Papa É Pop; Parabólica; Piano Bar; Pra Ser Sincero; Independência; Fátima; Música Urbana; O Passageiro; À Sua Maneira; Não Olhe pra Trás; Até Quando Esperar; Camila, Camila; Astronauta de Mármore; Envelheço na Cidade; Dias de Luta; Núcleo Base; Flores em Você; I Saw You Saying; Eu Quero Ver o Oco; A Mais Pedida; Me Lambe; Puteiro em João Pessoa; Selim; O Vencedor; Último Romance; Sentimental; Cara Estranho; Conversa de Botas Batidas; Te Levar Daqui; Papo Reto; Minha Alma; Pescador de Ilusões; A Feira; Me Deixa; Reza Vela; O Salto; Teto de Vidro; Memórias; Cartas pra Você; Daqui pra Frente; Milonga; Quarto 101; Um Minuto para o Fim do Mundo; Irreversível; Dias Atrás; Regina Let's Go; Tarde de Outubro; Cowboy Fora da Lei; Ouro de Tolo; Mosca na Sopa; Agora Só Falta Você; Esse Tal de Roque Enrow; A Minha Menina; Panis et Circenses; Ando Só; Festa de Arromba; É Proibido Fumar; Splish Splash; Quero que Vá Tudo pro Inferno; Se Você Pensa; O Calhambeque; Banho de Lua; Estúpido Cupido; O Vira; Manguetown; A Praieira; Maracatu Atômico; Da Lama ao Caos; Vento Ventania; Zé Ninguém; Timidez; Janaína; Jackie Tequila; Vou Deixar; É uma Partida de Futebol; Só Hoje; Amor Maior; Encontrar Alguém; Dias Melhores; O Segundo Sol; Mantenha o Respeito; Legalize Já; Tarde Vazia; Longe do Meu Lado; Eu Quero Sempre Mais; Menina Veneno; Me Chama; Rádio Blá; Vida Louca Vida; Relicário; Aumenta que Isso Aí É Rock 'n' Roll; Pega na Mentira; Roots Bloody Roots; Refuse/Resist; Territory; Aluga-se; Sinceramente; Hoje a Noite Não Tem Luar; Amor pra Recomeçar; Segredos; Meninos e Meninas; Vamos Fazer um Filme; Dezesseis; Metal contra as Nuvens; Eu Sei; Angra dos Reis; Daniel na Cova dos Leões; Andrea Doria; Soldados; Teorema; Baader-Meinhof Blues; Petróleo do Futuro; Fábrica; Conexão Amazônica; Química; Veraneio Vascaína; Tudo Azul; Todo Amor que Houver Nessa Vida; Down em Mim; Bilhetinho Azul; Declare Guerra; O Poeta Está Vivo; Pense e Dance; Nem Sansão nem Dalila; Festa Punk; Pânico em SP; Aids, Pop, Repressão; Crucificados pelo Sistema; Beber até Morrer; Surfista Calhorda; Tô de Saco Cheio; Miséria; AA UU; Desordem; Cabeça Dinossauro; Igreja; Domingo; Porque Eu Sei que É Amor; Provas de Amor; A Melhor Banda de Todos os Tempos da Última Semana; Cê Vai Ver; Pequena Raimunda; Bê-a-Bá; Reggae do Manero; Nega Jurema; Palhas do Coqueiro; Senhor do Tempo; Pulsos; Déjà Vu; Só Rezo; Além de Mim; Uma Música; Onde Estiver; Desculpas; Uma Razão pra Acreditar; O Mundo Ainda Não Está Pronto; Dom Quixote; A Revolta dos Dândis; Ouça o que Eu Digo, Não Ouça Ninguém; Alívio Imediato; Exército de um Homem Só; Ninguém = Ninguém; Muros e Grades; O Preço; Eu Que Não Amo Você; 3x4; Simples de Coração; A Promessa; Novos Horizontes; Dançando no Campo Minado; Surfando Karmas & DNA; Terceira do Plural; Armas Químicas e Poemas; Até o Fim; Não Consigo Odiar Ninguém; Perfeita Simetria; Anoiteceu em Porto Alegre; Pampa no Walkman
+mx_bale
++r Tarde de um Fauno|L'Après-midi d'un Faune|A Tarde de um Fauno; Scheherazade|Sheherazade; Balé Stagium|Stagium; Le Jeune Homme et la Mort|O Jovem e a Morte
++r Esmeralda; Cinderela; A Morte do Cisne; Gene Kelly; Fred Astaire; Joaquín Cortés; Carlinhos de Jesus; Balé Bolshoi
++e Diana e Acteon; Chamas de Paris; A Filha do Faraó; O Talismã; A Fonte de Bakhchisarai; A Bela e a Fera; Pássaro Azul; Les Biches; Parade; Jeux; O Espectro da Rosa; Daphnis et Chloé; Ondine; Napoli; Marguerite e Armand; Symphony in C; Quatro Temperamentos; Ballet Imperial; Tchaikovsky Pas de Deux; Grand Pas Classique; Pas de Quatre; Harlequinade; Pulcinella; Jogo de Cartas; Orfeu; Fancy Free; Appalachian Spring; Rodeo; Rubies; Diamonds; Emeralds; Lilac Garden; Pillar of Fire; Café Müller; O Grande Gatsby; Marie Antoinette; Woolf Works; Chroma; In the Middle, Somewhat Elevated; Petite Mort; Bella Figura; Marie Taglioni; Fanny Elssler; Carlotta Grisi; Fanny Cerrito; Jean Coralli; Auguste Vestris; August Bournonville; Lev Ivanov; Enrico Cecchetti; Michel Fokine; Leonide Massine; Bronislava Nijinska; Serge Lifar; Ninette de Valois; Marie Rambert; Moira Shearer; Darcey Bussell; Lynn Seymour; Anthony Dowell; Antoinette Sibley; Alessandra Ferri; Carla Fracci; Luciana Savignano; Alina Somova; Ekaterina Maximova; Vladimir Vasiliev; Natalia Bessmertnova; Altynai Asylmuratova; Farukh Ruzimatov; Ekaterina Kondaurova; Kimin Kim; Viktoria Tereshkina; Olga Smirnova; Nina Ananiashvili; Nina Kaptsova; Ludmila Semenyaka; Yuri Grigorovich; Irek Mukhamedov; Alexander Godunov; Yuri Soloviev; Violette Verdy; Patrick Dupond; Noëlla Pontois; Ghislaine Thesmar; Jorge Donn; Paloma Herrera; Ludmila Pagliero; Maximiliano Guerra; Iñaki Urlezaga; Lucia Lacarra; Arantxa Sagardoy; Victor Ullate; Yuan Yuan Tan; Hee Seo; David Hallberg; Gillian Murphy; Isabella Boylston; Ethan Stiefel; Herman Cornejo; Wendy Whelan; Edward Villella; Jacques d'Amboise; Peter Martins; Arthur Mitchell; Michael Flatley; Antonio Gades; Sara Baras; Cristina Hoyos; Loie Fuller; Ted Shawn; Ruth St. Denis; Doris Humphrey; José Limón; Katherine Dunham; Mary Wigman; Rudolf Laban; Akram Khan; Sasha Waltz; Ohad Naharin; Mats Ek; Nacho Duato; Jean-Christophe Maillot; Christopher Wheeldon; Wayne McGregor; Alexei Ratmansky; Boris Eifman; Matthew Bourne; Crystal Pite; Hofesh Shechter; Claudia Mota; Juliana Gomes; Márcia Jaqueline; Nora Esteves; Cícero Gomes; Filipe Moreira; Aldo Lotufo; Maria Olenewa; Yuco Lindberg; Tíndaro Silvano; Amanda Gomes; Daniel Camargo; Moacyr Emanoel; Vitor Luiz; Irlan Santos; Jaime Arôxa; Marika Gidali; Décio Otero; Lil Buck; Isabella Gasparini; Letícia Dias; Paulo Arrais; Adriana Pierce; Balé da Cidade
++u Lucile Grahn; Jules Perrot; Agrippina Vaganova; Kazuo Ohno; Tatsumi Hijikata; Bertha Rosanova; Madeleine Rosay
+mx_boy_band
++r The Jackson 5|Jackson 5
++r The Monkees; The Beatles; The Vamps; P9; Os Travessos; Champs; Morat; NCT 127; NCT Dream; Os Paquitos|Paquitos; The Temptations; The Beach Boys
++e Tremendo; Los Chicos; Grupo Ciclone; Bay City Rollers; The Osmonds; 3T; Code Red; Let Loose; North and South; Upside Down; Triple 8; D-Side; V; Lawson; District3; Rixton; New Hope Club; Roadtrip; HRVY; Collabro; Blake; US5; C21; Youngstown; BBMak; Soul for Real; Jagged Edge; Pretty Ricky; Mindless Behavior; Allstar Weekend; Emblem3; Heffron Drive; MKTO; Forever in Your Mind; Brockhampton; Trio Ternura; Fuze; Reik; Camila; Magneto; Kabah; Uff!; Aliados; Los Super Reyes; Piso 21; H.O.T.; g.o.d; Shinhwa; TVXQ; SS501; FTISLAND; CNBLUE; BtoB; Block B; Teen Top; VIXX; MBLAQ; U-KISS; NU'EST; Boyfriend; B1A4; Day6; Up10tion; Victon; Cross Gene; Imfact; Omega X; Verivery; Ab6ix; CIX; X1; Kingdom; Epex; E'Last; MCND; TEMPEST; Xikers; Plave; NCT Wish; WayV; SuperM; Exo-CBX; 8Turn; Evnne; Lun8; TWS; NEXZ; &TEAM; JO1; INI; Be:First; Snow Man; SixTONES; King & Prince; Travis Japan; KAT-TUN; NEWS; Hey! Say! JUMP; Kis-My-Ft2; V6; Tokio; EXILE; F4; Fahrenheit; Lollipop F; TFBoys; SB19; BGYO; Libera; The Tenors; The Ten Tenors; Cortis; Dear Alice; AAA; UM44K; Dallas Boys; Big Fun; Brother Beyond; The Drifters; The Four Tops; The Four Seasons
++u Worlds Apart; Caught in the Act; Bad Boys Inc; Sechs Kies; OnlyOneOf; Ghost9; Kinki Kids
+cu_novelas
++u O Machão; Ídolo de Pano; Vitória Bonelli; 2-5499 Ocupado
++r O Sexo dos Anjos; Transas e Caretas; Promessas de Amor; Amor e Intrigas; Alta Estação; Ninho da Serpente; O Direito de Nascer
+mx_manga
++r Seven Deadly Sins|Nanatsu no Taizai|Os Sete Pecados Capitais; Lobo Solitário|Lone Wolf and Cub; My Hero Academia|Boku no Hero Academia; A Voz do Silêncio|Koe no Katachi|A Silent Voice
++e Yotsuba|Yotsubato; Oyasumi Punpun|Boa Noite Punpun; Vanitas no Carte|The Case Study of Vanitas; Land of the Lustrous|Houseki no Kuni; Witch Hat Atelier|Atelier of Witch Hat; Record of Ragnarok|Shuumatsu no Valkyrie; Boys Over Flowers|Hana Yori Dango; Kare Kano|Karekano; Daytime Shooting Star|Hirunaka no Ryuusei; My Love Story|Ore Monogatari; Flores do Mal|Aku no Hana; Battle Angel Alita|Alita; Nausicaä|Nausicaä do Vale do Vento; The Apothecary Diaries|Diários de uma Apotecária
++r Rave Master; Edens Zero; Magi; Mirai Nikki; I Am a Hero; Highschool of the Dead; Lovely Complex; Maid Sama!; Tsubasa Reservoir Chronicle; X/1999; Clover; Negima!; Mao; Rin-ne; Cat's Eye; Angel Heart; Lost Canvas; Next Dimension; Dragon Ball Super; Adolf; Ayako; Don Drácula; Gen Pés Descalços; Speed Racer; Violence Jack; Baby Steps; Yowamushi Pedal; Shonan Junai Gumi; Beck; Detroit Metal City; Psyren; Rosario + Vampire; Freezing; Kiss x Sis; Citrus; Bloom into You; Junjou Romantica; Gravitation; Arslan Senki; Beastars; To Your Eternity; Gundam The Origin; O Homem que Passeia; O Gourmet Solitário; Bairro Distante; Shigurui; Homunculus; Ichi the Killer; Usogui; Alice in Borderland; Deadman Wonderland; Gleipnir; Shiki; Higurashi; Umineko; Pumpkin Night; Mieruko-chan; Domestic Girlfriend; Boarding School Juliet; Wind Breaker; Summertime Rendering; Heavenly Delusion; Medalist; Ranking of Kings; Shangri-La Frontier; Tenjho Tenge; Bastard!!; Blue Dragon; Level E; Chi's Sweet Home; Pokémon Adventures; Super Mario-kun; Kirby Manga Mania; O Marido do Meu Irmão; Minha Experiência Lésbica com a Solidão; O Clã dos Poe; Marmalade Boy; Full Moon wo Sagashite; Gakuen Alice; Strobe Edge; Last Game; Namaikizakari; Wolf Girl and Black Prince; Dengeki Daisy; Faster than a Kiss; Hot Gimmick; My Broken Mariko; Helter Skelter; Sunny; Tekkonkinkreet; Ping Pong; Number 5; Innocent; Inside Mari; Blood on the Tracks; Shino Não Consegue Dizer Seu Próprio Nome
+mx_tv_br
++r Programa Flávio Cavalcanti|Flávio Cavalcanti; O Aprendiz|Aprendiz; Porta dos Fundos; Pegadinhas do João Kléber|Pegadinhas; Bozo|Show do Bozo; Hell's Kitchen: Cozinha sob Pressão|Cozinha sob Pressão|Hell's Kitchen
++r Caça Talentos; Jô Soares Onze e Meia; Ensaio; Astros; Lar, Doce Lar; Lata Velha; Soletrando; Central da Periferia; Tapas & Beijos; Sob Nova Direção; Pé na Cova; Vai que Cola; Armação Ilimitada; Confissões de Adolescente; Sandy & Junior; Quinta Categoria; Gordo a Go-Go; Piores Clipes do Mundo; Fica Comigo; Tentação; Hot Hot Hot; Gol Show; Leão Livre; Programa da Tarde; Casa & Companhia; Mundo Visto de Cima; Globo Ciência; Show da Virada; Roberto Carlos Especial; Cinema em Casa; Tela de Sucessos; Cine Belas Artes; Terceiro Tempo; Cartão Verde; Linha de Passe; SportsCenter; Redação SporTV; Troca de Passes; Seleção SporTV; Os Reis do Riso; Balança Mas Não Cai; Planeta dos Homens; Faça Humor, Não Faça a Guerra; Festival da Record; Um Instante, Maestro!; Mara Maravilha Show; Oradukapeta; Festolândia; Eliana & Alegria; Rá-Tim-Bum|Ilha Rá-Tim-Bum; Art Attack; Café Filosófico; Matéria de Capa; Opinião Nacional; Observatório da Imprensa; Caminhos da Reportagem; Samba na Gamboa; Expedições; Estação Plural; Amaury Jr.; E24; Polícia em Ação; Boa Noite, Punk!; Bom Dia, Mulher; Você Bonita; Todo Seu; Gazeta Shopping; Triturando; Vem pra Cá; Notícias Impressionantes; Máquina da Fama; Dez Anos Mais Jovem; Supernanny; Sabadão com Celso Portiolli; Domingo Show; Além da Conta; Casa Kalimann; Túnel do Amor; Queer Eye Brasil; Soltos em Floripa; Mestres da Sabotagem; Que Seja Doce; Cozinha Prática; Acampamento Legal; Vídeo Cassetadas; Pegadinha do Mallandro; Festa do Mallandro
+games
++r Hollow Knight: Silksong|Silksong; Clair Obscur: Expedition 33|Expedition 33|Clair Obscur; Bloons TD 6|Bloons TD|Bloons Tower Defense; Snake|Jogo da Cobrinha; Black; Control
++r Rock Band; International Superstar Soccer; Vampire Survivors; Split Fiction; Burnout; Haxball; Friv; Transformice; Mu Online; Perfect World; Grand Chase; Combat Arms; Point Blank; CrossFire; Priston Tale; Cabal; Colheita Feliz; Pou; Gartic; Gartic Phone; Truco; Paciência; Enduro; River Raid; Pitfall; Streets of Rage; Final Fight; Cadillacs and Dinosaurs; Ninja Gaiden; Double Dragon; Battletoads; Earthworm Jim; Comix Zone; Altered Beast; Shinobi; Sunset Riders; Samurai Shodown; Fatal Fury; Killer Instinct; Virtua Fighter; Dead or Alive; Soulcalibur; Bloody Roar; Marvel vs. Capcom; Diddy Kong Racing; F-Zero; Perfect Dark; Turok; Croc; Gex; Twisted Metal; Syphon Filter; Dino Crisis; Parasite Eve; Fatal Frame; Clock Tower; Alone in the Dark; Onimusha; Tenchu; Vagrant Story; Xenogears; Suikoden; Breath of Fire; Legend of Mana; Secret of Mana; Tony Hawk's Pro Skater; God Hand; Jak and Daxter; Sly Cooper; Beyond Good & Evil; Viewtiful Joe; Prey; S.T.A.L.K.E.R.; Amnesia; Slender; Granny; Bendy and the Ink Machine; Little Nightmares; Ori and the Blind Forest; Braid; Fez; Shovel Knight; Dead Cells; Slay the Spire; Darkest Dungeon; Don't Starve; ARK; DayZ; 7 Days to Die; Satisfactory; Farming Simulator; Firewatch; What Remains of Edith Finch; Gris; Horizon Chase; Dandara; Momodora; Knights of Pen and Paper; Toren; Mullet Mad Jack; Unsighted; Blazing Chrome; Kaze and the Wild Masks; Show do Milhão; Total War; Path of Exile; Lost Ark; Zenless Zone Zero; Marvel Rivals; Marvel Snap; Teamfight Tactics; Hunt: Showdown; Just Cause; Quantum Break; Fire Emblem; Pikmin; Yakuza; Danganronpa; Ace Attorney; Professor Layton; Ni no Kuni; Dragon Quest; Dragon's Dogma; Nioh; Hitman; Splinter Cell; Full Throttle; Maniac Mansion; Broken Sword; Samorost; Peggle; Bejeweled; Feeding Frenzy; Insaniquarium; Diner Dash; Scorched Earth; Carmageddon; Midtown Madness; Road Rash; Interstate '76; Grim Dawn; Torchlight; Dungeon Siege; Ultima; Wizardry; Zork; Rogue; Elite; Lode Runner; Manic Miner; Jet Set Willy; Boulder Dash; Joust; Defender; Centipede; Missile Command; Tempest; Q*bert; BurgerTime; Moon Patrol; Xevious; Gradius; R-Type; Raiden; Ikaruga; Geometry Wars; Beat Saber; Piano Tiles; Bloons; Kingdom Rush; Fireboy and Watergirl; Bob Esponja: Batalha pela Fenda do Biquíni; Peak; R.E.P.O.; Schedule I; Megabonk; Arc Raiders; Astro Bot; Metaphor: ReFantazio; Tchia; Sifu; Tunic; Inscryption; Loop Hero; Pizza Tower; Blasphemous; Katana Zero; Superhot; Ultrakill; Risk of Rain 2; Deep Rock Galactic; Valheim; Raft; Grounded; Overcooked; Moving Out; Human: Fall Flat; Gang Beasts; Party Animals; Crab Game; Pummel Party; Jackbox; Tabletop Simulator
+series
++r Baywatch|S.O.S. Malibu|SOS Malibu; Beverly Hills 90210|Barrados no Baile; MacGyver|Profissão: Perigo; Invincible|Invencível; Titans|Titãs; Victorious|Brilhante Victória; Maid; Adolescência|Adolescence; Monstros|Dahmer|Monster; Os Outros; 3 Body Problem|O Problema dos 3 Corpos; Sabrina|Sabrina, Aprendiz de Feiticeira; Ginny & Georgia|Ginny e Georgia
++r Kenan & Kel; Alf, o ETeimoso; Punky, a Levada da Breca; Anos Incríveis; Três É Demais; Família Dinossauros; A Feiticeira; Jeannie É um Gênio; A Família Addams; Perdidos no Espaço; Túnel do Tempo; Viagem ao Fundo do Mar; Terra de Gigantes; O Homem de Seis Milhões de Dólares; A Mulher Biônica; Mulher-Maravilha; As Panteras; CHiPs; Magnum; Esquadrão Classe A; A Super Máquina; Duro na Queda; Melrose Place; Everwood; Outer Banks; Big Little Lies; Mare of Easttown; Travelers; La Brea; Yellowjackets; 1883; Virgin River; Sweet Magnolias; New Amsterdam; The Good Fight; Boston Legal; Sessão de Terapia; Cidade dos Homens; Carcereiros; Sob Pressão; Bom Dia, Verônica; Senna; DNA do Crime; Impuros; Arcanjo Renegado; Justiça; O Mecanismo; Pico da Neblina; Magnífica 70; Mandrake; Filhos do Carnaval; Psi; Preamar; O Negócio; Bebê Rena; Tremembé; Dept. Q; Hacks; Ghosts; Ripley; Unbelievable; Olhos que Condenam; Alias Grace; Treta; Rebelde; Zoey 101; Manual de Sobrevivência Escolar do Ned; Kally's Mashup; Power Rangers; Jiraiya; Jaspion; Changeman; Ultraman; Kamen Rider Black; National Kid; Cybercops; Zorro; Os Waltons; Os Pioneiros; Missão: Impossível; Agente 86; A Ilha dos Birutas; A Ilha da Fantasia; O Barco do Amor; Casal 20; A Gata e o Rato; Manimal; Automan; Contos da Cripta; Além da Imaginação; Goosebumps; Clube do Terror
+terror
++r Phantasm|Fantasma; A Bruma Assassina|Bruma Assassina|The Fog; Carnival of Souls|Carnaval das Almas; Horror em Amityville|O Terror de Amityville|Amityville; Bring Her Back|Faça Ela Voltar; Leprechaun|O Duende; The Eye|O Olho do Mal; Cabana do Inferno|Cabin Fever; A Morte Te Dá Parabéns|Happy Death Day; Uma Noite Alucinante
++r O Farol; MaXXXine; O Monstro da Lagoa Negra; Guerra Mundial Z; Invasão Zumbi; Prelúdio para Matar; Holocausto Canibal; Lenda Urbana; Uma Noite de Crime; O Homem nas Trevas; Hush: A Morte Ouve; Jogo Perigoso; O Nevoeiro; Louca Obsessão; A Colheita Maldita; Gremlins; Criaturas; Palhaços Assassinos do Espaço Sideral; Fome Animal; Do Além; Os Garotos Perdidos; Fome de Viver; Um Drink no Inferno; Deixa Ela Entrar; 30 Dias de Noite; Um Lobisomem Americano em Londres; Grito de Horror; Jovens Bruxas; A Maldição da Casa Winchester; A Espinha do Diabo; Ecos do Além; Garota Infernal; O Último Exorcismo; O Exorcismo de Deborah Logan; A Autópsia; A Hora do Espanto; Encarnação do Demônio; Esta Noite Encarnarei no Teu Cadáver; As Boas Maneiras; O Animal Cordial; Morto Não Fala; Trabalhar Cansa; Mangue Negro; Amor Só de Mãe; O Diabo Mora Aqui; Águas Negras; Ju-On; O Lamento; Thirst; Doce Vingança; Quadrilha de Sádicos; Aniversário Macabro; M, o Vampiro de Dusseldorf; Repulsa ao Sexo; A Aldeia dos Amaldiçoados; O Homem de Palha; Chamas da Morte; Dia dos Namorados Macabro; Natal Sangrento; Acampamento Sinistro; Pânico no Lago; Aracnofobia; Do Fundo do Mar; Tucker e Dale Contra o Mal; Rua do Medo; Imaginário; Boa Noite, Mamãe; O Sacrifício do Cervo Sagrado; Raw; Titane; Alta Tensão; A Casa do Diabo; Desafio do Além; Os Inocentes; A Máscara de Satã; O Abominável Dr. Phibes; Museu de Cera; A Casa dos Maus Espíritos; O Solar Maldito; A Mansão do Terror; O Corvo; O Gato Preto; A Bolha Assassina; Eles Vivem; O Príncipe das Trevas; À Beira da Loucura; A Névoa; O Mestre dos Brinquedos; O Dentista; Rejeitados pelo Diabo; A Casa dos 1000 Corpos
+mx_humorista
++r Mussum|Mauro Gonçalves; Wellington Muniz|Ceará; Falha de Cobertura|Craque Daniel|Cerginho da Pereira Nunes; Alvarenga e Ranchinho|Alvarenga|Ranchinho; Ivo Holanda; Sérgio Mallandro
++e Rafael Queiroga; Mônica Martelli; Thalita Carauta; Thiago Carmona; Jonathan Nemer; Eddy Jr.; Flávia Reis; Grace Gianoukas; Welder Rodrigues; Jovane Nunes; Victor Leal; Adriana Nunes; Adriano Siri; Ricardo Pipo; Simplício; Marcos Plonka; Barão de Itararé; Stanislaw Ponte Preta; Luis Fernando Verissimo; Diogo Vilela; Andréa Beltrão; Guilherme Karan; Ney Latorraca; Louise Cardoso; Hugo Possolo; Fernando Ceylão; Cláudio Torres Gonzaga; Marcela Leal; Henrique Pantarotto; Ben Ludmer; Bruno Lambert; Matheus Buente; João Pimenta; Jhordan Matheus; Paulinho Mixaria; Walter Stuart; Arrelia; Piolin; Carequinha; Torresmo; Pimentinha; Bertoldo Brecha
+mx_apresentador
++r J. Silvestre|Jota Silvestre; Clodovil|Clodovil Hernandes; Doris Giesse; Eliana|Eliana Michaelichen; Elke Maravilha
++e Renata Ceribelli; Renato Machado; Leilane Neubarth; Flávia Noronha; Ronnie Von; Ofélia Anunciato; Blota Jr.; Aerton Perlingeiro; João Doria; Rafael Cortez; Marco Luque; Fábio Massari; Miguel Falabella; Cissa Guimarães; Rafa Kalimann; Márcio Canuto; Renata Alves; Felipeh Campos; Michelle Barros; Darlisson Dutra; Joyce Ribeiro; Hermano Henning; Mônica Waldvogel; Adriana Araújo; Christina Lemos; Eduardo Ribeiro; Neila Medeiros; Lívia Andrade; Fernando Faro; Antônio Abujamra; Inezita Barroso; Rolando Boldrin; Bárbara Coelho; Lucas Gutierrez; Karine Alves; Mylena Ciribelli; Léo Batista; Fernando Vanucci; Paloma Tocci; Claude Troisgros; Celso Russomanno; Padre Marcelo Rossi; Sérgio Aguiar; Maria Beltrão; Manoel Soares; Gominho; Blogueirinha; Dedé Santana; Eli Corrêa; Paulo Barboza; Magdalena Bonfiglioli; Sula Miranda; Sergio Reis; Tia Augusta; Fabiana Scaranzi; Patrícia Maldonado; Xênia Bier; Heron Domingues; Lucas Mendes
+mx_animal_famoso
++e Coelho Sansão|Sansão; Grilo Falante|Jiminy Cricket; Gato de Cheshire|Cheshire; Caninos Brancos|White Fang
++e Pinça; Orelha; Secretariat; Cacareco; Boo; Nala Cat; Choupette; Punxsutawney Phil; Cocaine Bear; Cecil; Huberta; Congo; Skippy; Mister Ed; Silver; Louro Mané; Burro Falante; Bo; Blondi; Checkers; Socks; Sully; David Greybeard; Elsa; Wojtek; Hvaldimir; Migaloo; Topsy; Hanno; Akela; Tambor; Aragogue; Chase; Marshall; Epona; Buck; Uggie; Blu; Jade
+mx_pers_livro_infantil
++r O Fantástico Sr. Raposo|Sr. Raposo; O Pequeno Nicolau|Nicolau
++r Lúcia; Edmundo; Susana; Pedro Pevensie; Pollyanna; Bagheera; Leitão; Tigrão; Ió; Horton; Lorax; Capitão Cueca; Sherlock Holmes; Oliver Twist; Fagin; Scrooge; Emil; Shmuel; Bruxa Branca; Neville Longbottom; Gina Weasley; Gale; Holly Short; Merlin; Rei Arthur; Robin Hood; Little John; Fräulein Rottenmeier; Mary Lennox; Sara Crewe; Cedric; Mike Teavee; Tio Válter; Duda Dursley; Lagarta; Tweedledee; Humpty Dumpty; Rainha Vermelha; Lebre de Março; Cruella de Vil; Pongo; Bambi; Dumbo; Tambor; Geronimo Stilton; Tea Stilton; Nate; Dog Man; Nikki Maxwell; Rowley; Rodrick; George Beard; Harold Hutchins; Professor Poopypants; Sr. Sapo; Quasímodo; Zorro; Tarzan; Digory; Eustáquio; Príncipe Caspian; Ripchip; Puddleglum; Sam Gamgee; Belatriz; Minerva McGonagall; Nemecsek; Boka; Rémi
+mx_perslit_br
++r João Miramar; A Moreninha|Moreninha
++e Gonzaga de Sá; Medeiro Vaz; Compadecida; Bibiana; Teodoro; Dora; Antônio Balduíno; Ema; Aristarco; Leonardinho; Luisinha; Vidinha; Major Vidigal; Augusto; Carolina; Leôncio; Álvaro; Vicente; Conceição; Chico Bento; Vitorino Carneiro da Cunha; Mestre José Amaro; Carlos de Melo; Coronel Lula de Holanda; Ana; Olímpico de Jesus; Madame Carlota; Rodrigo S.M.; Angela Pralini; Serafim Ponte Grande; Venceslau Pietro Pietra; Ci; Jiguê; Maanape; Fräulein Elza; Analista de Bagé; Velhinha de Taubaté; Ed Mort; Menino Maluquinho; Zezé; Portuga; Marcelo Marmelo Martelo; Raquel; Bisa Bia; Bolsa Amarela; Escrava Isaura; Helena; Iaiá Garcia; Flora; Pedro e Paulo; Estêvão; Guiomar; Fortunato; Deolindo; Camilo; Vilela; Procópio; Pestana; Damião; Arminda; Dona Glória; Tio Cosme; Prima Justina; Pádua; Manduca; Cotrim; Sabina; Eugênia; Nhã-loló; Lobo Neves; Cristiano Palha; Blau Nunes; Negrinho do Pastoreio; Dona Guidinha; Luzia-Homem; Maria Moura; Beato Romano; Cordulina; Naziazeno; Eugênio; Quitéria Campolargo; Cícero Branco; Doutor Rodrigo; Licurgo Cambará; Maria Valéria; Floriano Cambará; Mandrake; Zé Pequeno; Bené; Buscapé; Cabeleira; Mané Galinha; Sandro Cenoura; Belonísia; Donana; Zeca Chapéu Grande; Kehinde; Ponciá Vicêncio; Halim; Zana; Yaqub; Omar; Nael; Domingas; Rânia; Iohána; Rosa; Geni; Boca de Ouro; Arandir; Alaíde; Madame Clessi; Ritinha; Odorico Paraguaçu; Cancão; João da Cruz; Poti; Araquém; Irapuã; Caubi; Loredano; Dom Antônio de Mariz; Dona Lauriana; Manuel Canho; Berta; Jão Fera; Tio Barnabé; Marquês de Rabicó; Clara dos Anjos; Cassi Jones; General Albernaz; Quaderna; Leniza; Lalino
+mx_personagem_startrek_whovian
++r Rani|A Rani; Toymaker|Celestial Toymaker|Fabricante de Brinquedos; USS Enterprise|Enterprise; USS Voyager|Voyager; Klingon|Klingons; Vulcano|Vulcanos; TARDIS; Tribble|Tribbles
++e War Doctor|Doutor da Guerra; Kes; Changeling|Fundadores; Orion; Polly; Ben Jackson; Ogron; Omega
++e Dax; Bashir; O'Brien; Trip Tucker; Phlox; Hoshi Sato; Travis Mayweather; Malcolm Reed; Stamets; Culber; Número Um; La'an; Ortegas; M'Benga; Christine Chapel; Hemmer; Mariner; Boimler; Tendi; Rutherford; Dal; Gwyn; Amanda Grayson; Sybok; Saavik; Gorkon; Kor; Kang; Dukat; Lore; Nurse Ogawa; Nero; Jaylah; Balok; Harry Mudd; Gorn; Romulano; Ferengi; Cardassiano; Bajoriano; Andoriano; Tholiano; Trill; Betazoide; Tellarita; Breen; Jem'Hadar; Dominion; Vorta; Kelpiano; Talaxiano; Kazon; Hirogen; Vidiiano; Espécie 8472; Xindi; Suliban; Defiant; USS Discovery; Cerritos; Protostar; Deep Space Nine; Delta Flyer; Primeiro Doutor; Quarto Doutor; Nono Doutor; Décimo Doutor; Décimo Primeiro Doutor; Décimo Segundo Doutor; Décimo Terceiro Doutor; Dan Lewis; Zoe Heriot; Leela; Ace; Kate Stewart; Osgood; Vicki; Steven Taylor; Dodo; Victoria Waterfield; Craig Owens; Madame Kovarian; Danny Pink; Ashildr; Slitheen; Silêncio; Auton; Judoon; Ice Warrior; Sea Devil; Time Lord; Senhor do Tempo; Face de Boe; Lady Cassandra; Adipose; Sutekh; Maestro; Vashta Nerada; Racnoss; Rutan; Yeti; Zarbi; Sensorite; Nestene; Toclafane; Harold Saxon; Beep the Meep; Black Guardian; Meddling Monk; The Valeyard; Krillitane; Pting; Kaled; Thal; Jagaroth; Scaroth; Haemovore; Krynoid; Axon; Draconian; Terileptil; Abzorbaloff
+mx_personagem_ya
++r Ártemis; Hermes; Gabe Ugliano|Gabe
++e Zoë Doce-Amarga|Zoë Nightshade; Kate Denali; Tanya Denali; Irina Denali; Garrett; Benjamin; Zafrina; Nahuel
++e Tyson; Poseidon; Zeus; Hades; Ares; Atena; Ethan Nakamura; Apolo; Afrodite; Hefesto; Hera; Treinador Hedge; Gaia; Calipso; Festus; Sra. O'Leary; Blackjack; Medusa; Minotauro; Sra. Dodds; Meg McCaffrey; Magnus Chase; Alex Fierro; Carter Kane; Sadie Kane; Dédalo; Atlas; Prometeu; Clove; Marvel; Thresh; Beetee; Wiress; Mags; Annie Cresta; Alma Coin; Claudius Templesmith; Buttercup; Madge Undersee; Greasy Sae; Boggs; Cressida; Castor; Pollux; Messalla; Enobaria; Brutus; Gloss; Cashmere; Tigris; Casca Highbottom; Maysilee Donner; Lenore Dove; Renée Dwyer; James; Victoria; Laurent; Jane; Alec; Caius; Marcus; Emily Young; Embry Call; Quil Ateara; Paul Lahote; Harry Clearwater; Lauren Mallory; Phil Dwyer; Riley Biers; Eleazar; Felix
+mx_robo
++r Androide 18|Número 18; Jenny Wakeman|XJ-9|Jenny; EVA-01|Eva 01; Cell; Megazord; Metabee|Medabots; K-9|K9; Alita; Connor; R.O.B.|ROB; Karen
++e Robô B-9|Robô do Perdidos no Espaço; Motoko Kusanagi|Major Motoko; Proto Man; Nimrod; Zenyatta; Dot Matrix
++e Wheatley; Perseverance; Roy Batty; Pris; KITT; Ash; Alpha 5; Androide 16; Androide 17; Robotboy; E-123 Omega; BMO; Metallo; IG-11; IG-88; HK-47; Droideka; B1; Chopper; Roz; Auto; M-O; Buzz Lightyear; M3GAN; TARS; CASE; Maschinenmensch; Vicki; Tesla Optimus; Aibo; Pepper; Nao; Furby; Robosapien; Big Dog; Cheetah; Da Vinci; Ameca; Geminoid; Deep Blue; ELIZA; Sojourner; Spirit; Opportunity; Ingenuity; Jet Jaguar; Gipsy Danger; Tetsujin 28; Daileon; Dai-X; Arale; 2B; 9S; Aigis; Orisa; Echo; Blitzcrank; Orianna; Pathfinder; Nick Valentine; Liberty Prime; Rodney Copperbottom; Rosey; Goddard; Cubix; H.E.R.B.I.E.; Machine Man; Jocasta; Máquina de Combate; Hulkbuster; Dum-E; Gerty; Marcus Wright; T-X; Gizmoduck; Samantha; Mecha-Streisand; Butter Bot
+mx_vilao_batman
++r Espantalho|Jonathan Crane; Duas-Caras|Harvey Dent; Pinguim|Oswald Cobblepot; Charada|Edward Nygma; Senhor Frio|Victor Fries; Mulher-Gato|Selina Kyle; Hera Venenosa|Pamela Isley; Arlequina|Harleen Quinzel; Prometheus
++e Firefly|Vagalume; Clock King|Rei Relógio; Hush|Thomas Elliot; Fantasma|Phantasma|Máscara do Fantasma; Azrael; Great White Shark|Tubarão Branco; Bookworm|Traça de Livros; Falseface|Cara Falsa; Holiday|Feriado; Mad Monk|Monge Louco; Terrible Trio|Trio Terrível; Simon Hurt|Doutor Hurt
++u Louie the Lilac; Zodiac Master; NKVDemon; Shame; Minstrel
++e Homem-Calendário; Rei Tut; Cabeça de Ovo; Anarquia; Homem-Pipa; Rei Condimento; Baby Doll; Amygdala; Orca; Calculador; Flamingo; Wrath; Cornelius Stirk; Onomatopeia; Roland Daggett; Rupert Thorne; Lock-Up; David Cain; Deacon Blackfire; Ma Parker; Mirror Man; Nocturna; Roxy Rocket; Aranha Negra; Ten-Eyed Man; Tally Man; Zebra-Man; Sofia Falcone; Alberto Falcone; Max Shreck; Carl Grissom
+mx_xmen
++r Noturno|Kurt Wagner|Nightcrawler; Tempestade|Ororo Munroe|Storm; Ciclope|Scott Summers|Cyclops; Fera|Hank McCoy|Beast; Homem de Gelo|Bobby Drake|Iceman; Anjo|Warren Worthington; Vampira|Anna Marie|Rogue; Gambit|Remy LeBeau; Magneto|Erik Lehnsherr; Mística|Raven Darkholme|Mystique; Dentes-de-Sabre|Victor Creed; Lince Negra|Katherine Pryde; Bishop|Lucas Bishop; Deadpool|Wade Wilson; Psylocke|Betsy Braddock; Mercúrio|Peter Maximoff|Pietro Maximoff; Feiticeira Escarlate|Wanda Maximoff; Polaris|Lorna Dane; Banshee|Sean Cassidy; Destrutor|Alex Summers; Colossus|Piotr Rasputin; Blink|Clarice Ferguson; Míssil Adolescente Megassônico|Negasonic Teenage Warhead; Míssil|Cannonball|Sam Guthrie; Mancha Solar|Roberto da Costa; Magia|Magik|Illyana Rasputina; Madrox|Homem Múltiplo|Jamie Madrox; Flama|Estrela de Fogo|Angélica Jones; Pássaro Trovejante|John Proudstar; Vulcano|Vulcan
++e Miragem|Danielle Moonstar|Mirage|Moonstar; Lupina|Wolfsbane|Rahne Sinclair; Magma|Amara Aquilla; Sábia|Sage; Boom Boom|Meltdown; Cifra|Cypher|Doug Ramsey; Karma; Lockheed; Raposa Prateada|Silver Fox; Sentinelas|Sentinela; Exodus|Êxodo; Honey Badger|Gabby Kinney; Sanguessuga|Leech; Bico|Beak; Destino|Sina
++u No-Girl; Trevor Fitzroy; Tar Baby
++e Warlock; Warpath; Medula; Fantomex; Feral; Shatterstar; Rictor; Siryn; Rainha Goblin; Fênix Negra; Nate Grey; Daken; Sauron; Strong Guy; Monet; Skin; Synch; Penance; Angel Salvadore; Xorn; Rockslide; Anole; Mercury; Dust; Wind Dancer; Wallflower; Stepford Cuckoos; Oya; Changeling; Sunder; Artie Maddicks; Franklin Richards; Namor; Lila Cheney; Azazel; Riptide; Darwin; Unus; Mesmero; Fabian Cortez; Frenzy; Donald Pierce; Harry Leland; Shinobi Shaw; Nanny; Maverick; Kestrel; Bolivar Trask; William Stryker; Brood; Ernst; Goldballs; Egg; Tempus; Triage; Benjamin Deeds; Hijack; Eva Bell; Kid Cable
+mx_disney_classico
++r Mestre; João Bafo-de-Onça|Bafo
++e Chiquinho e Francisquinho|Chiquinho|Francisquinho; Jaq e Tatá|Jaq|Tatá; Três Porquinhos|Cícero|Heitor|Prático; Bianca e Bernardo|Bernardo; Dora Cintilante|Clara Cintilante; Flor; Can; Guru; Ferdinando|Touro Ferdinando; Madame Mim|Madame Min; Si e Am; Lalá, Lelé e Lili|Lalá|Lelé|Lili; Horácio; Raposa|Tod; Morcego Vermelho; Joca
++u Clara de Ovos|Clara Cluck; Ortensia; Falina
++e Coronel Cintra; Branca de Neve; Dunga; Zangado; Soneca; Atchim; Feliz; Dengoso; Pinóquio; Grilo Falante; Cleo; Fada Azul; Dumbo; Timóteo; Bambi; Tambor; Cinderela; Gus; Lúcifer; Fada Madrinha; Anastácia; Drizella; Lady Tremaine; Alice; Chapeleiro Maluco; Coelho Branco; Gato de Cheshire; Rainha de Copas; Lebre de Março; Absolem; Peter Pan; Sininho; Wendy; Capitão Gancho; Smee; Tic-Tac; Princesa Tigrinha; Dama; Vagabundo; Aurora; Malévola; Príncipe Filipe; Flora; Pongo; Perdita; Cruella de Vil; Jasper; Arthur; Merlin; Arquimedes; Mogli; Balu; Baguera; Kaa; Shere Khan; Rei Louie; Coronel Hathi; Duquesa; O'Malley; Marie; Toulouse; Berlioz; Robin Hood; João Pequeno; Lady Marian; Príncipe João; Xerife de Nottingham; Sir Hiss; Ursinho Pooh; Leitão; Tigrão; Bisonho; Coelho; Corujão; Christopher Robin; Bianca; Medusa; Dodó; Copper; Taran; Rei Chifrudo; Basil; Ratagão; Oliver; Dodger; Mary Poppins; Bert; Patinho Feio; Pedro, o Avião; Mac Mônei; Superpato; Aracuan; Dr. Estigma
+mx_mascote
++r Lu do Magalu|Lu; Boneco da Michelin|Homem Michelin; Tony, o Tigre|Tigre Tony; Jotalhão|Elefante da Cica; Lequetreque|Frango da Sadia|Frango Lek Trek; Porco Gobbato|Gobbato; Dollynho|Dolly; Canarinho Pistola|Canarinho; Saci; Urubu|Urubu Rei|Samuca; Vaca que Ri; Fofão; Santo Paulo
++e Joe Camel|Camelo Joe; Tigre da Esso|Esso Tigre; Goleo; Vučko|Vucko; Super-Homem Tricolor|Super-Homem do Bahia; Poupançudos|Poupançudos da Caixa; Baleinha|Baleião; Geoffrey, a Girafa|Geoffrey; Tina; Milo; Clutch; Wenlock
++u Schuss; Amik; Waldi; Snowlets
++e Pato Donald; Tartaruga da Brahma; Siri da Brahma; Ettie; Tazuni; Maple; Zayu; Syd; Olly; Phevos; Someity; Mandeville; Bandabi; Benny, o Touro; Tio Ben; Coruja do Duolingo; Octocat; Periquito; Mosqueteiro; Raposão; Raposinho; Manequinho; Biriba; Guerreirinho; Cartolinha; Almirante; Cobra Coral; Timbu; Benny Beaver; San Diego Chicken; Bango; Moondog; Harry the Hornet; Hooper; T.C. Bear; Gunnersaurus; Fred the Red; Kingsley; Chuck E. Cheese; Ursinho Bimbo; Ursos da Coca-Cola; Papai Noel da Coca-Cola; Fido Dido; Julius Pringles; Toddynho; Cofapinho; Casal Unibanco; Ursinho Parmalat; Assolino; Vaca da Milka; Lilla; Marlboro Man; Coelho da Playboy; Jacaré da Lacoste; Leão do Imposto de Renda; Variguinho; Bond Boca; Gotinha da Esso
+mx_apelido_time
++r Flusão|Fluzão; Cabuloso|Zeirão; Galo da Borborema
++e Dourado; Leão da Ilha do Retiro; Pantera; Massa Bruta; Malvadão; Nação; Trem-Bala da Colina; Pó de Arroz; Time de Guerreiros; Clube da Estrela Solitária; Galão da Massa; Galo Forte Vingador; Clube do Povo; Rei de Copas; Tricolor Gaúcho; Coringão; Todo-Poderoso; Time do Povo; Alviverde Imponente; Tricolor de Aço; Clube da Fé; Rubro-Negro Baiano; Nêgo; Alvinegro de Porangabuçu; Ferrão; Tubarão da Barra; Alvinegro da Mooca; Bafo; Tricolor de Ribeirão; Norusca; Nhô Quim; Galo de Itu; Rubro-Verde; Lusa; Leão do Sul; Diabo; Alviceleste; Tigrão; Leão do Agreste; Patativa; Azulão do Mutange; Galo de Campina; Bolívia Querida; Papão do Norte; Gavião do Norte; Naça; Galo Carijó; Zebu; Tubarão; Fantasma; Marinheiro; Índio Condá; Capa-Preta; Alviazulino; Cavalo de Aço; Leão Caipira; Voltaço; Time da Virada
+es_lutas
++r Boxe|Pugilismo; Shootboxing; Luta marajoara|Agarrada marajoara|Marajoara; Bare-knuckle|Boxe sem luvas; Kun khmer|Pradal serey
++e Kenjutsu; Submission; Grappling; Boxe chinês; Capoeira Angola; Capoeira Regional; Shorinji Kempo; Baguazhang; Xingyiquan; Hung gar; Tarracá; Lucha libre; Alysh; Varzesh-e pahlavani; Yaw-yan; Kapu kuialua; Luta de gladiadores; Daito-ryu; Kobudo
+es_objetos
++r Rede; Máscara|Máscara de esgrima; Mesa; Bomba de encher bola|Bomba de ar; Bandeira de escanteio|Bandeirola; Squeeze|Garrafinha; Trena|Fita métrica
++e Colchão; Tablado; Cama elástica; Bastão de esqui; Bolinha de golfe; Bolinha de tênis; Bola de bilhar; Meião; Calção; Braçadeira; Viseira; Boné; Toalha; Octógono; Pistola; Espingarda; Sapatilha de ponta; Parapente; Cilindro de oxigênio; Roupa de neoprene; Patinete; Rampa; Carro; Moto; Pneu; Estribo; Bota; Polaina; Bola de rugby; Protetor genital; Saquinho de areia; Tabuleiro; Relógio de xadrez; Boia; Palmar; Carretilha; Anzol; Vara de pescar; Bolim; Malha; Ferradura; Barras assimétricas; Cavalo de salto; Caixa de areia; Esteira; Cinto de musculação; Selim; Bodyboard; Stand up paddle; Esqui aquático; Quadriciclo; Antena; Súmula
+mx_esporte_agua
++r Canoa havaiana|Canoa polinésia|Va'a; Triatlo|Triathlon; Dragon boat|Barco-dragão; Mergulho em penhasco|Salto de penhasco; Nado com nadadeiras|Natação com nadadeiras|Finswimming; Caiaque polo|Canoa polo; Aqua bike|Hidrobike; Salvamento aquático|Lifesaving; Snorkel|Snorkeling; Rafting
++e Wing foil; Basquete aquático; Kneeboard; Paracanoagem; Mergulho em caverna; Caiaque oceânico; Coastal rowing
+mx_esporte_bola
++r Queimada|Queimado|Bola queimada; Pebolim|Totó; Hóquei; Punhobol|Fistball; Spikeball|Roundnet; Bete-ombro|Bets; Beach tennis|Tênis de praia; Tapembol; Goalball; Ginástica rítmica
++e Hóquei sobre grama; Hóquei sobre patins; Futebol de 5; Basquete em cadeira de rodas; Petanca; Bandy; Floorball; Camogie; Flag football; Bossaball; Slamball; Rounders; Gateball; Footgolf; Cuju; Kemari; Jogo da pela; Fives; Pato; Jeu de paume; Shinty; Kin-ball; Rugby sevens; Futetênis; Quadribol; Jorkyball; Wallball; Wiffle ball; Stickball; Boccia; Rugby em cadeira de rodas; Polocrosse; Horseball; Ulama
+mx_esporte_equipe
++r Nado sincronizado|Nado artístico; Softbol|Softball; Cheerleading|Líder de torcida; Futebol de salão|Futsal; Vela
++e Hóquei; Hóquei sobre grama; Ciclismo; Futebol de areia; Ultimate; Canoagem; Rafting; Punhobol; Flag football; Corrida de aventura; Rouba bandeira; Bete-ombro; Kho kho; Caiaque polo; Rugby subaquático; Hóquei subaquático; Broomball; Horseball; Buzkashi; Camogie; Shinty; Ringette; Pesäpallo; Kin-ball; Slamball; Bossaball; Perseguição por equipes; Polocrosse; Pato
+mx_esporte_motor
++r Kart cross|Kartcross|Gaiola; Subida de montanha|Hillclimb; Freestyle motocross|Motocross estilo livre|FMX; Corrida de drones|Corrida de drone; Snowmobile|Moto de neve; Bicicross|BMX; Corrida de trator|Tratoraço|Tractor pulling; Copa Fusca|Fusca Cup; Kart|Karting
++e WEC; Velocross; Air Race; UTV; GT3; Fórmula 4; Gymkhana; Corrida de moto; Hard enduro; Enduro de regularidade; Mundial de Superbike; WTCC; Powerboat; Sidecar; Supermoto; Moto trial; Marcas e Pilotos; Sprint Race; IMSA; Can-Am; Extreme E; Fórmula Ford; Fórmula Renault; Automobilismo; Motociclismo; Baja; Track day; Mini moto
+mx_esporte_raquete
++r Hóquei no gelo|Ice hockey; Padel|Paddle; Racquetball|Raquetebol; Tênis de mesa|Ping-pong; Taco|Bete-ombro|Bete; Air hockey|Aero hockey
++e Hóquei sobre grama; Camogie; Crossminton; Pesäpallo; Jeu de paume; Real tennis; Platform tennis; Soft tennis; Broomball; Ringette; Tamborello; Matkot; Polocrosse; Wiffle ball; Frontón; Frontenis; Lapta; Oina; Gilli-danda
+mx_inverno_esporte
++r Trenó puxado por cães|Corrida de trenó; Snowtubing|Tubing; Snow volleyball|Vôlei de neve; Para-hóquei no gelo|Sledge hockey|Hóquei em trenó; Raquete de neve|Caminhada com raquetes; Aerials|Esqui aéreo; Snowbike|Skibike|Skibobbing
++e Broomball; Mergulho no gelo; Airboard; Vela no gelo; Ice cross; Esqui-montanhismo; Snowskate; Curling em cadeira de rodas; Eisstock; Speedriding; Speedflying; Polo na neve; Kart no gelo; Rali na neve; Speedway no gelo; Maratona de esqui
+mx_esporte_radical
++r Montaria em touro|Bull riding; Túnel de vento|Tubo de vento; Buildering|Escalada urbana; Zorbing|Zorb; Heli-ski|Heliski; Corrida de obstáculos|Tough Mudder|Spartan Race
++e Mergulho em caverna; Carrinho de rolimã; Voo livre; Skysurf; Queda livre; Cachoeirismo; Acqua ride; Mergulho com tubarões; Bike trial; Drift; Skyrunning; Deep water soloing; Ski cross; Rooftopping; Pogo stick; Powerbocking; Quadriciclo; Trike; Canoagem em corredeiras; Bushcraft; Roller derby; Slingshot
+olimpicos
++e Roque
++e Ginástica de trampolim; Rugby sevens; Flag football; Squash; Patinação de velocidade em pista curta; Esqui-montanhismo; Basquete 3x3; Maratona; Marcha atlética; Salto com vara; Decatlo; Heptatlo; Arremesso de peso; Lançamento de dardo; Lançamento de martelo; Salto em distância; Salto triplo; Salto em altura; 100 metros rasos; Revezamento; Corrida com barreiras; Ciclismo de estrada; Ciclismo de pista; Canoagem slalom; Patrulha militar; Hóquei sobre patins; Futebol americano; Futebol australiano; Kitesurf; Windsurf; Plongeon; Subida na corda; Corrida de trenó; Concurso completo de equitação; Adestramento; Alpinismo; Esqui aquático; Dança no gelo
+mx_atacante_famoso
++c Neymar; Messi; Robinho; Garrincha; Rivaldo; Gabriel Barbosa|Gabigol
++r Pedro; Cruyff; Jairzinho; Raphinha; Lamine Yamal; Dudu; Bruno Henrique; Coutinho; Pepe; Balotelli; Dembélé; Dybala; Estêvão; Luiz Henrique; Marcelinho Carioca; Loco Abreu|Abreu; Platini; Rafael Leão; Matheus Cunha; João Pedro; George Best; Bobby Charlton; Podolski; Asamoah Gyan; Caniggia; Palermo
++u Bernabé Ferreyra; Sanfilippo; Papiss Cissé; Oleg Blokhin|Blokhin; Dixie Dean
++e Borré; Marcelo Moreno; Lucas Pratto; Dagoberto; Borges; Barcos; Kempes; Francescoli; Falcao García; Asprilla; Kenny Dalglish; Cantona; Gigi Riva; Meazza; Piola; Signori; Schillaci; Denis Law; Jimmy Greaves; Geoff Hurst; Jardel|Mário Jardel; Sonny Anderson; Liedson; Alan Kardec; Diego Souza; Aloísio; Aloísio Chulapa; Amauri; Fernandão; Wellington Paulista; Gilberto; Rafael Sóbis; Rony; Adriano|Luiz Adriano; Willian Bigode; Marinho; Michael; Wesley; Kaio Jorge; Pablo Vegetti|Vegetti; Flaco López; Igor Jesus; Evanilson; Savinho; Kolo Muani; Thuram; Dovbyk; Zirkzee; Højlund; Ollie Watkins; Ivan Toney; Alexander Sørloth; Batshuayi; Origi; Jimmy Floyd Hasselbaink; Makaay; Klaas-Jan Huntelaar|Huntelaar; Depay; Weghorst; Van Hooijdonk; Kuyt; Crouch; Defoe; Heskey; Rashford; Sturridge; Welbeck; Sheringham; Robbie Fowler; Le Tissier; Ian Wright; Kevin Keegan; Nat Lofthouse; Tom Finney; Stanley Matthews; Uwe Seeler; Bierhoff; Kirsten; Allofs; Horst Hrubesch; Klaus Fischer; Kuranyi; Werner; Havertz; Füllkrug; Sándor Kocsis|Kocsis; Hidegkuti; Boniek; Lubański; Milik; Piątek; Baros; Schick; Larsson|Henrik Larsson; Brolin; Dahlin; Gudjohnsen; Laudrup; Elkjaer; Jon Dahl Tomasson; Solskjaer; Tore André Flo; John Carew; Litmanen; Belanov; Kerzhakov; Arshavin; Dzyuba; Bobek; Savicevic; Mijatović; Kezman; Vucinic; Hakan Şükür; Nihat; Burak Yılmaz; Saviola; Diego Milito; Lavezzi; Julio Cruz; Ortega; Labruna; Pedernera; Guillermo Stábile; Lisandro López; Alberto Spencer; Claudio Pizarro; Farfán; Lapadula; Salomón Rondón; José Cardozo|Cardozo; Haedo Valdez; Romerito; Schiaffino; Ghiggia; Luis Artime; Recoba; Carlos Vela; Raúl Jiménez; Borgetti; Cuauhtémoc Blanco; Landon Donovan; Clint Dempsey; Pulisic; Kanu; Yakubu; Rashidi Yekini; Martins; Adebayor; Abedi Pelé; Kalou; Demba Ba; El Hadji Diouf; Mahrez; Slimani; Rabah Madjer|Madjer; Mido; Hossam Hassan; Marmoush; En-Nesyri; El-Hamdaoui; Kanouté; Salif Keita; Benni McCarthy|McCarthy; Tim Cahill; Mark Viduka; Harry Kewell; Cha Bum-kun; Ali Daei; Azmoun; Taremi; Okazaki; Kazu Miura|Miura
+mx_zagueiro_famoso
++r Lúcio; Luisão; Dedé; Alex; Gil; Léo Pereira; Júlio César; Bonucci; Materazzi; Vidić; Chicão; Brito; Rafael Tolói; Yerry Mina|Mina; Cubarsí|Pau Cubarsí
++u Shesternyov; Khurtsilava; Schwarzenbeck; Zózimo; Bruno Pezzey|Pezzey; Miodrag Belodedici|Belodedici; Perfumo|Roberto Perfumo; José Nasazzi|Nasazzi
++e Luizinho; Edinho; Djalma Dias; Orlando Peçanha; Orlando; Piazza; Ricardo Gomes; Ronaldão; Antônio Carlos; Antônio Carlos Zago; Cris; Alex Costa; Naldo; Henrique; Pablo; Felipe; Roger Ibañez|Ibañez; Kannemann|Walter Kannemann; Leonardo Silva; Junior Alonso; Fabián Balbuena|Balbuena; William; Rodrigo; André Dias; Breno; Alex Silva; Rhodolfo; Robert Arboleda|Arboleda; Bruno Alves; Costacurta; Giuseppe Bergomi|Bergomi; Barzagli; Acerbi; Romagnoli; Buongiorno; Mancini; Burgnich; Ferrara; Marchena; Albiol; Aymeric Laporte|Laporte; Le Normand; Huijsen; Pau Torres; Miguel Ángel Nadal|Nadal; Ronald Koeman|Koeman; De Vrij; Aké; Heitinga; Ruud Krol|Krol; Danny Blind|Blind; Timber; Van de Ven; Botman; Mertesacker; Jürgen Kohler|Kohler; Thon; Karlheinz Förster|Förster; Augenthaler; Süle; Schlotterbeck; Tah; Metzelder; Huth; Jagielka; Gary Cahill|Cahill; John Stones|Stones; Guéhi; Konsa; Jack Charlton; Terry Butcher|Butcher; Steve Bruce; Gary Pallister|Pallister; Southgate; Ledley King; Jan Vertonghen|Vertonghen; Toby Alderweireld|Alderweireld; Vermaelen; Van Buyten; Kolarov; Subotic; Stefan Savić|Savić; Milenković; Lovren; Vida; Ćorluka; Simunic; Bilić; Skrtel; Hubočan; Laurent Blanc|Blanc; Gallas; Mexès; Koscielny; Kimpembe; Clément Lenglet|Lenglet; Bossis; Marius Trésor|Trésor; Ricardo Carvalho|Carvalho; Jorge Andrade; Jorge Costa; Germano; Humberto Coelho; António Silva; Gonçalo Inácio; José Fonte; Cuti Romero|Romero; Pezzella; Ezequiel Garay|Garay; Martín Demichelis|Demichelis; Burdisso; Pochettino; Sensini; Oscar Ruggeri|Ruggeri; Gabriel Milito; Senesi; Balerdi; Ronald Araújo|Araújo; Coates; Victorino; De León; Hugo de León; Gary Medel|Medel; Maripán; Mário Yepes|Yepes; Andrés Escobar|Escobar; Perea; Zapata; Jeison Murillo; Lucumí; Zambrano; Piero Hincapié|Hincapié; Willian Pacho|Pacho; Iván Hurtado|Hurtado; Paulo da Silva; Alderete; Celso Ayala; Héctor Moreno; Claudio Suárez; Alexi Lalas|Lalas; Onyewu; Samuel Kuffour|Kuffour; Mensah; Kolo Touré; Bailly; Joel Matip|Matip; Rigobert Song; Lucas Radebe|Radebe; Taribo West; Yobo; Aguerd; Benatia; Saïss; Mandi; Wael Gomaa; Hegazy; Chancel Mbemba|Mbemba; Alan Hansen|Hansen; Sami Hyypiä|Hyypiä; Daniel Agger|Agger; Kjaer; Andreas Christensen|Christensen; Vestergaard; Mellberg; Lindelöf; Hansson; Roland Nilsson; Patrik Andersson; Ronny Johnsen|Johnsen; Hangeland; Kamil Glik|Glik; Kiwior; Ujfaluši; Rozehnal; Gheorghe Popescu|Popescu; Cristian Chivu|Chivu; Kostas Manolas|Manolas; Papastathopoulos; Sokratis; Traianos Dellas|Dellas; Demiral; Alpay; Söyüncü; Hakan Balta; Akaydin; Trifon Ivanov|Ivanov; Chygrynskiy; Rakitskiy; Zabarnyi; Ignashevich; Berezutskiy; Viktor Onopko|Onopko; Kakha Kaladze|Kaladze; Hong Myung-bo; Kim Young-gwon; Maya Yoshida|Yoshida; Nakazawa; Tomiyasu; Itakura; Tsuneyasu Miyamoto|Miyamoto; Lucas Neill|Neill; Philippe Senderos|Senderos; Manuel Akanji|Akanji; Djourou; Schär; Dragović; Lienhart; Lochoshvili; Paul McGrath|McGrath; Richard Dunne; O'Shea; Billy McNeill|McNeill; Gough; Ashley Williams; Rodon; Ragnar Sigurdsson; Rafaelle; Aline Pellegrino; Mônica; Tânia Maranhão; Érika; Kathellen; Tarciane; Lauren; Wendie Renard; Millie Bright; Leah Williamson; Becky Sauerbrunn; Mapi León; Irene Paredes; Laia Codina; Steph Houghton; Kadeisha Buchanan; Magdalena Eriksson; Nilla Fischer; Marina Hegering; Naomi Girma; Alana Cook; Saki Kumagai
+mx_meia_famoso
++c Ronaldinho|Ronaldinho Gaúcho; Maradona
++r Alex; Diego Ribas|Diego; Totti; Leonardo; Júnior; Zinho; Vampeta; Guardiola; Hazard; Giggs; Simeone; Fred; Nenê; Thiago Neves; Edilson; Elias; Danilo; Claudinho; Matheus Pereira; Alan Patrick; Willian Arão|William Arão; Luan
++u Masopust|Josef Masopust; Bozsik|József Bozsik; Bochini|Ricardo Bochini; Mengálvio; Titov; Coluna|Mário Coluna; Luisito Suárez|Suárez Miramontes; Enzo Scifo|Scifo
++e André; Fernando Redondo|Redondo; Zanetti; Ariel Ortega|Ortega; De Paul; Lo Celso; Paredes; Pastore; Banega; Biglia; Gago; Ardiles; Freddy Rincón; Cuadrado; Rodrigo Bentancur|Bentancur; Vecino; Recoba; Aránguiz; Mati Fernández; Pizarro; Cueva; Deschamps; Petit; Tigana; Giresse; Pirès; Djorkaeff; Nasri; Ribéry; Payet; Foden; Gascoigne; Paul Ince; Bryan Robson; Carrick; Henderson; Ramsey; Souness; Tielemans; Witsel; Fellaini; Johan Neeskens|Neeskens; Van der Vaart; De Jong; Gravenberch; Wijnaldum; Van Bommel; Cocu; Khedira; Goretzka; Götze; Effenberg; Overath; Netzer; Breitner; Häßler; Möller; Sammer; Tardelli; Mazzola; Ancelotti; Albertini; Donadoni; Conte; Ambrosini; Claudio Marchisio|Marchisio; Tonali; Locatelli; Luis Enrique; Marcos Senna; Mata; Mendieta; Guti; Míchel; Rúben Neves; Renato Sanches; Paulo Sousa; Prosinečki; Boban; Savićević; Stojković; Milinković-Savić; Stanković; Pjanić; Poborsky; Rosický; Souček; Sabitzer; Shaqiri; Xhaka; Højbjerg; Sigurdsson; Litmanen; Kagawa; Honda; Nakamura; Nakata; Endo; Park Ji-sung; Ki Sung-yueng; Obi Mikel|Mikel; Partey; Naby Keïta; Riyad Mahrez|Mahrez; Bennacer; Hakim Ziyech|Ziyech; Amrabat; Hamšík; Lobotka; Zieliński; Deyna; Çalhanoğlu; Arda Güler; Emre; Szoboszlai; Hidegkuti; Kvaratskhelia; Mostovoi; Alenichev; Tymoshchuk; Zinchenko; Szalai; Paulo César Carpegiani|Carpegiani; Batista; Dirceu; Dirceu Lopes; Andrade; Adílio; Geovani; Silas; Valdo; Alemão; Palhinha; Giovanni; Amaral; Flávio Conceição; Doriva; Zé Elias; Cristian; Ralf; Jadson; Rodriguinho; Matheus Henrique; Gustavo Scarpa; Zé Rafael; Andreas Pereira; Nikão; Rodrigo Garro|Garro; Marlon Freitas; Savarino; Thiago Almada|Almada; De la Cruz; Nico de la Cruz; Erick Pulgar|Pulgar; Alan Franco; Zaracho; Nacho Fernández; Wagner; Walter Montillo|Montillo; Seijas; Douglas; Douglas Costa; Anderson; Carlos Eduardo; Roger Flores; Felipe; Pedrinho; Ramon Menezes; Ramon; Bismarck; Beto; Renato; Marcos Assunção; Rosinei; Morais; Danilinho; Cícero; Arouca; Ibson; Renato Abreu; Cuéllar; Diego Souza|Souza; Thiago Maia; Andrés Escudero; Bobô; Zé Carlos; Paulo Rodrigues; Joelinton; Matheus Nunes; Anderson Talisca|Talisca; Rafinha Alcântara; Thiago Mendes; Sandro
+mx_goleiro
++r Roberto Rojas|Rojas; Barthez|Fabien Barthez; Mandanda; Sergio Romero|Romero; Abbondanzieri; Tadeu; Rafael Cabral; Matheus Cunha; Edinho; Lehmann
++u Ramallets; Máspoli|Roque Máspoli; Planička|František Planička; Grosics|Gyula Grosics; Eurico Lara|Lara; Helmuth Duckadam|Duckadam; Ivo Viktor; Jongbloed|Jan Jongbloed; Thomas N'Kono|N'Kono
++e Denis; Aderbar Santos; Fernando Miguel; Martín Silva; Pumpido; Hugo Gatti|Gatti; Burgos; Franco Armani|Armani; Musso; Toni Schumacher|Schumacher; Bodo Illgner|Illgner; Pagliuca; Angelo Peruzzi|Peruzzi; Sebastiano Rossi; Sirigu; Bernard Lama|Lama; Coupet; Areola; Cañizares; Kepa; Unai Simón; David Raya|Raya; Iribar; Arconada; Diego López; Molina; Aaron Ramsdale|Ramsdale; Nick Pope; Dean Henderson; Ray Clemence|Clemence; Bruce Grobbelaar|Grobbelaar; David James; Jerzy Dudek|Dudek; Fabiański; Boruc; Tomaszewski; Vaclik; Jean-Marie Pfaff|Pfaff; Preud'homme; Mignolet; Casteels; Costa Pereira; Jorge Campos|Campos; David Ospina|Ospina; Faryd Mondragón|Mondragón; Camilo Vargas; Carini; Quiroga; Pedro Gallese|Gallese; Brad Friedel|Friedel; Kasey Keller|Keller; Mark Schwarzer|Schwarzer; Maty Ryan; Mendy|Édouard Mendy; Vincent Enyeama|Enyeama; Kameni; Itumeleng Khune|Khune; El Shenawy; Tony Sylva; Joseph-Antoine Bell; Kobel; Akinfeev; Safonov; Trubin; Lunin; Pyatov; Shovkovskyi; Subasic; Ladić; Runje; Pletikosa; Stojkovic; Mamardashvili; Isaksson; Thomas Ravelli|Ravelli; Robin Olsen|Olsen; Hellström; Hradecky; Jääskeläinen; Nyland; Halldórsson; Shay Given; Pat Bonner; Kelleher; Hennessey; Jim Leighton; Craig Gordon; Allan McGregor; Rüstü; Rüştü Reçber; Volkan Demirel; Uğurcan Çakır|Çakır; Altay Bayindir; Nikopolidis; Vlachodimos; Lobonț; Borislav Mihaylov|Mihaylov; Péter Gulácsi|Gulácsi; Gábor Király|Király; Van Breukelen; Stekelenburg; Krul; Cillessen; Vorm; Noppert; Flekken; Bart Verbruggen|Verbruggen; Eiji Kawashima|Kawashima; Zion Suzuki|Suzuki; Kawaguchi; Lee Woon-jae; Jo Hyeon-woo; Beiranvand; Al-Deayea; Mohamed Al-Deayea; Al-Owais; Andreia; Meg; Hampton; Silke Rottenberg; Ann-Katrin Berger; Briana Scurry; Sari van Veenendaal; Cata Coll; Sarah Bouhaddi|Bouhaddi; Peyraud-Magnin; Lydia Williams; Chiamaka Nnadozie; Karina LeBlanc; Maravilha; Karen Bardsley; Cantarele; Cantarelli; Paulo Sérgio|Sérgio; Carlos Germano|Germano; Zé Carlos; Gilmar Rinaldi; Ubirajara; Ubirajara Mota; Wendell; Ado; Cabeção; Oberdan; Oberdan Cattani; Tobias; Solito; Dimas; Bosco; Agustín Cejas|Cejas; Edgardo Andrada|Andrada; Mazaropi; Sérgio Guedes; Rafael Pires; Saulo; Ricardo Pinto; Ricardo Cruz; Kléver; Gabriel Brazão|Brazão; Júlio César|César; Gabriel Batista; Matheus Magalhães; Jordi; Pitaluga; Gustavo; Rafael Santos
+mx_jogadora
++r Luana; Camila; Juliana Cabral|Juliana; Elaine; Christiane Endler|Endler; Lauren Hemp; Alisha Lehmann
++u Lily Parr; Hege Riise; Ann Kristin Aarønes; Liu Ailing; Marinette Pichon; Perpetua Nkwocha; Carolina Morace; Silvia Neid
++e Andréia Suntaque; Letícia Izidoro; Kathellen; Yaya|Vitória Yaya; Jheniffer; Fe Palermo; Bruninha; Nycole; Aline Milene; Aline Gomes; Mariza; Isa Haas; Giovana Queiroz; Gio Garbelini; Meg; Maravilha; Andréia; Suzana; Maycon; Ester; Fabiana Baiana; Francielle; Thaisinha; Thaís Guedes; Raquel Fernandes; Mariana Mandi; Simone Jatobá; Nenê; Grazi; Gabi Zanotti|Zanotti; Victória Albuquerque; Millene; Camilinha; Darlene; Gabriela Nunes; Vicky López; Alba Redondo; Eva Navarro; Teresa Abelleira; Tere Abelleira; Lucía García; Laia Aleixandri; Laia Codina; Verónica Boquete; Vero Boquete; Kelley O'Hara; Ali Krieger; Ashlyn Harris; Alyssa Naeher; Mallory Pugh; Catarina Macario; Lynn Williams; Briana Scurry; Tiffeny Milbrett; Sydney Leroux; Sam Mewis; Kristie Mewis; Jaedyn Shaw; Korbin Albert; Sam Coffey; Emily Fox; Casey Krueger; Nadine Angerer; Jule Brand; Melanie Leupolz; Sara Däbritz; Steffi Jones; Silke Rottenberg; Inka Grings; Kerstin Garefrekes; Célia Šašić; Fatmire Alushi; Lira Alushi; Simone Laudehr; Annike Krahn; Babett Peter; Merle Frohms; Alex Greenwood; Rachel Daly; Ellen White; Jordan Nobbs; Nikita Parris; Jill Scott; Karen Carney; Alex Scott; Eniola Aluko; Fara Williams; Michelle Agyemang; Hannah Hampton; Jess Carter; Niamh Charles; Esme Morgan; Aggie Beever-Jones; Maya Le Tissier; Lineth Beerensteyn; Shanice van de Sanden; Jackie Groenen; Esmee Brugts; Dominique Janssen; Stefanie van der Gragt; Sari van Veenendaal; Daphne van Domselaar; Victoria Pelova; Wieke Kaptein; Guro Reiten; Maren Mjelde; Frida Maanum; Solveig Gulbrandsen; Isabell Herlovsen; Linda Medalen; Signe Bruun; Katrine Veje; Caroline Seger; Sofia Jakobsson; Hedvig Lindahl; Hanna Ljungberg; Nilla Fischer; Johanna Rytting Kaneryd; Pia Sundhage; Victoria Svensson; Sandy Baltimore; Sarah Bouhaddi; Louisa Nécib; Camille Abily; Élodie Thomis; Gaëtane Thiney; Corinne Diacre; Pauline Peyraud-Magnin; Griedge Mbock; Kenza Dali; Valérie Gauvin; Viviane Asseyi; Laura Georges; Elena Linari; Manuela Giugliano; Arianna Caruso; Valentina Giacinti; Patrizia Panico; Sofia Cantore; Lisa Boattin; Janine Beckie; Stephanie Labbé; Nichelle Prince; Sophie Schmidt; Diana Matheson; Desiree Scott; Vanessa Gilles; Steph Catley; Katrina Gorry; Emily van Egmond; Mackenzie Arnold; Lisa De Vanna; Kyah Simon; Alanna Kennedy; Lydia Williams; Cortnee Vine; Tameka Yallop; Aya Miyama; Yuki Nagasato; Yuki Ogimi; Shinobu Ohno; Nahomi Kawasumi; Mina Tanaka; Jun Endo; Risa Shimizu; Maika Hamano; Aoba Fujino; Ayaka Yamashita; Riko Ueki; Wang Shanshan; Gao Hong; Zhang Linyan; Ma Xiaoxu; Cho So-hyun; Casey Phair; Rasheedat Ajibade; Michelle Alozie; Chiamaka Nnadozie; Desire Oparanozie; Francisca Ordega; Uchenna Kanu; Ngozi Okobi; Mercy Akide; Gabrielle Aboudi Onguéné; Ajara Nchout; Grace Chanda; Refiloe Jane; Janine van Wyk; Andile Dlamini; Linda Motlhalo; Hildah Magaia; Tabitha Chawinga; Ghizlane Chebbak; Fatima Tagnaout; Rosella Ayane; Nouhaila Benzina; Deneisha Blackwood; Batcheba Louis; Manuela Vanegas; Yoreli Rincón; Natalia Gaitán; Isabella Echeverri; Lady Andrade; Daniela Montoya; Deyna Castellanos; Francisca Lara; Yanara Aedo; Karen Araya; Carla Guerrero; Florencia Bonsegundo; Vanina Correa; Mariana Larroquette; Aldana Cometti; Sole Jaimes; Soledad Jaimes; Jessica Martínez; Lice Chamorro; Pamela González; Esperanza Pizarro; Charlyn Corral; Maribel Domínguez; Katty Martínez; Alexia Delgado; Kenti Robles; Shirley Cruz; Priscila Chinchilla; Jessica Silva; Kika Nazareth; Diana Silva; Carole Costa; Tatiana Pinto; Cláudia Neto; Inês Pereira; Dolores Silva; Andreia Norton; Tessa Wullaert; Janice Cayman; Jana Fernández; Nicole Billa; Viktoria Schnaderbeck; Sarah Zadrazil; Manuela Zinsberger; Lara Dickenmann; Ana-Maria Crnogorčević; Ramona Bachmann; Lia Wälti; Coumba Sow; Sydney Schertenleib; Iman Beney; Gaëlle Thalmann; Katie McCabe; Denise O'Sullivan; Courtney Brosnan; Louise Quinn; Caroline Weir; Erin Cuthbert; Kim Little; Rachel Corsie; Jess Fishlock; Sophie Ingle; Sara Björk Gunnarsdóttir; Dagný Brynjarsdóttir; Glódís Viggósdóttir; Sveindís Jónsdóttir; Karólína Lea; Margrét Lára; Jelena Čanković; Ali Riley; Hannah Wilkinson; Rosie White; Kateřina Svitková; Sarina Bolden; Olivia McDaniel; Huỳnh Như; Elena Danilova; Nina Burger
+mx_selecao_copas_antigas
++c Zico; Jairzinho; Branco; Leonardo; Mauro Silva
++r Denílson; Carpegiani|Paulo César Carpegiani; Marinho Peres
++e Mazzola|Altafini|Mazola|José Altafini; Silva Batuta; Paulo Isidoro; Edson Boaro|Édson Boaro; Paulo Henrique; Orlando|Orlando Peçanha; Paulo César Caju|Paulo César Lima
+mx_campeao_copa_br
++e Orlando|Orlando Peçanha; Mazzola|Altafini|Mazola|José Altafini; Roberto Miranda|Roberto; Jair da Costa; Paulo César Caju|Paulo César Lima
+mx_selecao_copas_2006_2014
++e Edmílson
+mx_termo_futebol
++c Passe; Titular; Reserva; Árbitro|Juiz; Trave; Rede; Golaço; Substituição; Intervalo; Primeiro tempo; Segundo tempo; Empate; Virada|Virada de jogo; Gol de cabeça; Artilheiro; Goleada; Craque; Zaga; Ataque; Mão na bola|Bola na mão
++r Clássico; Mata-mata; Bandeirinha|Auxiliar; Travessão; Pelada|Rachão; Lançamento; Marcação; Expulsão; Pontos corridos; Camisa 10; Desarme|Roubada de bola; Placar; Apito; Rebaixamento; Gol relâmpago; Meio-campo
++e Cabeceio; Gol de letra; Bola na trave; Escalação; Fase de grupos; Drible da vaca; Cobrança de falta; Bate-pronto; Matada no peito; Domínio; Ponte; Marca do pênalti; Linha de fundo; Zebra; Olé; Fair play; WO; Morte súbita; Catimba; Balão; Pivô; Overlapping; Ponto futuro; Bola aérea; Primeiro pau; Segundo pau; Rebote; Escorada; Finta; Ovinho; Rolinho; Janelinha; Puxeta; Gol de bico; Chute de três dedos; Três dedos; Canhão; Tirambaço; Pé alto; Solada; Obstrução; Agarrão; Simulação; Cai-cai; Bola ao chão; Tiro livre; Tiro indireto; Vantagem; Suspensão; Bola dividida; Dividida; Interceptação; Triangulação; Ultrapassagem; Inversão; Saldo de gols; Gol fora de casa; Bicampeonato; Turno; Returno; Artilharia; Chuteira de Ouro; Rondo; Bobinho; Altinha; Escrete; Volta olímpica; Passe de letra; Passe em profundidade; Enfiada; Enfiada de bola; Sem-pulo; Gol chorado; Mão de Deus; Perna de pau; Caneleiro; Cabeça de bagre; Dono da bola; Fominha; Matador; Camisa 12; Garçom; Carregador de piano; Curva; Efeito; Chute cruzado; Bola na rede; Mão trocada; Encaixe; Espalmada; Saída de bola; Tranco; Ombro a ombro; Jogo de corpo; Carrossel; 4-4-2; 4-3-3; 3-5-2; 4-2-3-1; Losango; Quadrado mágico; WM; Marcação individual; Marcação por zona
+mx_estadio
++u Hermínio Ometto; Soares de Azevedo; Willie Davids; Zerão; Ismael Benigno|Ismael Benigno Colina
++r Santa Cruz|Estádio Santa Cruz
++e Pituaçu; Brinco de Ouro da Princesa; Nabizão; Fonte Luminosa; Arena Barueri; Moacyrzão; Olímpico Monumental; Vivaldão; Verdão; Novelli Júnior; Nhozinho Santos; Estádio do Café; Germano Krüger; Boca do Lobo; Primeiro de Maio; Décio Vitta; Limeirão; Ipatingão; Parque do Sabiá; Mário Helênio; Highbury; London Stadium; Upton Park; City Ground; Molineux; Stadium of Light; Hillsborough; Maine Road; Artemio Franchi; Luigi Ferraris; Delle Alpi; San Nicola; Renato Dall'Ara; Marcantonio Bentegodi; Volksparkstadion; Red Bull Arena; BayArena; Deutsche Bank Park; Groupama Stadium; Geoffroy-Guichard; Ramón Sánchez-Pizjuán; Anoeta; La Cartuja; Bessa; Afonso Henriques; Philips Stadion; El Gigante de Arroyito; Mario Alberto Kempes; Ciudad de La Plata; José Amalfitani; La Nueva Olla; El Campín; Pascual Guerrero; Rodrigo Paz Delgado; Estádio 974; Stadium 974; Al Janoub; Education City; Krestovsky; Fisht; Moses Mabhida; Green Point; Ellis Park; Lambeau Field; Yankee Stadium; Fenway Park; Dodger Stadium; Wrigley Field; Madison Square Garden; Twickenham; Melbourne Cricket Ground; Eden Park; Maracanãzinho; Ibirapuera; Şükrü Saracoğlu; Ferenc Puskás; St. Jakob-Park; Råsunda; Friends Arena; Parken; Heysel; Rei Balduíno; Marakana de Belgrado; King Fahd
+mx_jogador_africano
++c Mahrez|Riyad Mahrez
++r Hakim Ziyech|Ziyech; Ademola Lookman|Lookman; Emmanuel Adebayor|Adebayor; Kolo Touré; Victor Boniface|Boniface; Wilfried Zaha|Zaha
++u Laurent Pokou|Pokou; Segun Odegbami|Odegbami; Larbi Ben Barek|Ben Barek
++e Édouard Mendy|Mendy; Idrissa Gueye|Gueye; Stephen Appiah|Appiah; Sulley Muntari|Muntari; Samuel Kuffour|Kuffour; Salomon Kalou|Kalou; Didier Zokora|Zokora; Tiote; Bailly; Nicolas Pépé|Pépé; Yves Bissouma; Mido; Badou Zaki|Zaki; El-Hadary; Trezeguet; Lakhdar Belloumi|Belloumi; Ismaël Bennacer|Bennacer; Islam Slimani|Slimani; Brahimi; Feghouli; Mehdi Benatia|Benatia; Noureddine Naybet|Naybet; Mustapha Hadji|Hadji; Chamakh; Boufal; Aboukhlal; Khannouss; Brahim Díaz; Rashidi Yekini|Yekini; Daniel Amokachi|Amokachi; Sunday Oliseh|Oliseh; Babayaro; Victor Ikpeba|Ikpeba; Emmanuel Amunike|Amunike; Obafemi Martins|Martins; Yakubu; Kelechi Iheanacho|Iheanacho; Wilfred Ndidi|Ndidi; Alex Iwobi|Iwobi; Ahmed Musa|Musa; Chukwueze; Simon; Bassey; Alex Song|Song; N'Kono; Oman-Biyik; Patrick Mboma|Mboma; Webó; Lauren; Lauren Etame; Marc-Vivien Foé|Foé; Matip; Choupo-Moting; Frank Anguissa|Anguissa; Toko Ekambi; El Hadji Diouf|Diouf; Henri Camara|Camara; Aliou Cissé; Fadiga; Lucas Radebe|Radebe; Benni McCarthy|McCarthy; Steven Pienaar|Pienaar; Tshabalala; Teboho Mokoena|Mokoena; Christopher Katongo|Katongo; Boateng; Mensah; Tony Yeboah|Yeboah; Victor Wanyama|Wanyama; Dennis Oliech|Oliech; McDonald Mariga|Mariga; Mbwana Samatta|Samatta; Kalusha Bwalya|Bwalya; Wissa; Bakambu; Mbemba; Bolasie; Mulumbu; Shabani Nonda; Mabi Mputu; Kabananga; Mbokani; Youssef Msakni|Msakni; Wahbi Khazri|Khazri; Maâloul; Jaziri; Mathlouthi; Hatem Trabelsi|Trabelsi; Chermiti; Dahleb; Assad; Ghoulam; Mandi; Bentaleb; Belaïli; Bounedjah; Aouar; Atal; Aït-Nouri; Noussair Mazraoui|Mazraoui; Aguerd; Saïss; Azzedine Ounahi|Ounahi; Adli; Belhanda; Boussoufa; Taarabt; Bouhaddouz; Krimau; Mohamed Timoumi|Timoumi; Aziz Bouderbala|Bouderbala; Zaki Badou; Wilfried Bony|Bony; Doumbia; Bertrand Traoré|Traoré; Lacina Traoré; Bancé; Pitroipa; Edmond Tapsoba|Tapsoba; Dagano; Sangaré; Seko Fofana|Fofana; Simon Adingra|Adingra; Diomande; Serge Aurier|Aurier; Emmanuel Eboué|Eboué; Dindane; Romaric; Boka; Cyriac; Djibril Sidibé; Mahamadou Diarra|Diarra; Momo Sissoko|Sissoko; Adama Traoré; Haïdara; Diawara; Pascal Feindouno|Feindouno; Souleymane Youla; Titi Camara; Akwá; Flávio Amado; Gelson Dala; Mantorras; Ghilas; Ryan Mendes; Vozinha; Bebé; Dady; Clésio; Mexer; Dominguez; Reinildo; Geny Catamo; Eusébio; Chiquinho Conde; Tico-Tico; Emilio Nsue|Nsue; Bruce Grobbelaar; Peter Ndlovu; Marvelous Nakamba; Knowledge Musona; Khama Billiat; Benjani; Kipré; Divock Origi|Origi; Barry; Musa Barrow; Omar Colley; Ablie Jallow; Assan Ceesay; Mostafa Mohamed; Mohamed Elneny|Elneny; Hegazy; Hassan Shehata; El-Khatib; Mahmoud El Khatib; Emam Ashour; Ramadan Sobhi; Shikabala; Barakat; Wael Gomaa; Obi; Jay-Jay; Odemwingie; Victor Moses|Moses; Onuachu; Ola Aina; Okoye; Nwabali; Vincent Enyeama|Enyeama; Peter Rufai|Rufai; Stephen Keshi|Keshi; Samson Siasia; Okwaraji; Uche Okechukwu
+mx_jogador_alemao
++u Fritz Szepan|Szepan; Horst Szymaniak|Szymaniak; Jürgen Croy|Croy
++e Niklas Süle|Süle; Julian Brandt|Brandt; Julian Draxler|Draxler; Kevin Kurányi|Kuranyi; Torsten Frings|Frings; Bernd Schneider|Schneider; Jens Lehmann|Lehmann; Jens Jeremies|Jeremies; Ramelow; Christoph Metzelder|Metzelder; Linke; Dietmar Hamann|Hamann; Bode; Oliver Neuville|Neuville; Carsten Jancker|Jancker; Mehmet Scholl|Scholl; Mario Basler|Basler; Andreas Möller|Möller; Thomas Häßler|Häßler; Jürgen Kohler|Kohler; Augenthaler; Guido Buchwald|Buchwald; Bodo Illgner|Illgner; Pierre Littbarski|Littbarski; Thon; Berthold; Reuter; Thomas Helmer|Helmer; Andreas Köpke|Köpke; Christian Ziege|Ziege; Markus Babbel|Babbel; Ulf Kirsten|Kirsten; Riedle; Paul Breitner|Breitner; Berti Vogts|Vogts; Sepp Maier|Maier; Wolfgang Overath|Overath; Günter Netzer|Netzer; Rainer Bonhof|Bonhof; Uli Hoeneß|Hoeneß; Bernd Hölzenbein|Hölzenbein; Jürgen Grabowski|Grabowski; Hans-Georg Schwarzenbeck|Schwarzenbeck; Uwe Seeler|Seeler; Helmut Haller|Haller; Schnellinger; Emmerich; Helmut Rahn|Rahn; Max Morlock|Morlock; Toni Turek|Turek; Harald Schumacher|Schumacher; Klaus Allofs|Allofs; Felix Magath|Magath; Horst Hrubesch|Hrubesch; Uli Stielike|Stielike; Manfred Kaltz|Kaltz; Hans-Peter Briegel|Briegel; Förster; Bernd Schuster|Schuster; Hansi Flick; Jürgen Sparwasser|Sparwasser; Joachim Streich|Streich; Dörner; Kießling; Heiko Westermann|Westermann; Marcell Jansen|Jansen; Arne Friedrich|Friedrich; Kehl; Borowski; David Odonkor|Odonkor; Gerald Asamoah|Asamoah; Hanke; Thomas Hitzlsperger|Hitzlsperger; Piotr Trochowski|Trochowski; Cacau; Aogo; Badstuber; Benedikt Höwedes|Höwedes; Erik Durm|Durm; Matthias Ginter|Ginter; Kevin Großkreutz|Großkreutz; Weidenfeller; Zieler; Christoph Kramer|Kramer; Weigl; Jonas Hector|Hector; David Raum|Raum; Nico Schlotterbeck|Schlotterbeck; Jonathan Tah|Tah; Thilo Kehrer|Kehrer; Maximilian Mittelstädt|Mittelstädt; Niclas Füllkrug|Füllkrug; Karim Adeyemi|Adeyemi; Moukoko; Deniz Undav|Undav; Beier; Nick Woltemade|Woltemade; Aleksandar Pavlović|Pavlović; Stiller; Nmecha; Baumann; Trapp; Bernd Leno|Leno; Nübel; Gosens; Hofmann; Führich; Stindl; Sandro Wagner|Wagner; Nils Petersen|Petersen; Volland; Max Kruse|Kruse; Bellarabi; Gross; Pascal Groß; Robert Andrich|Andrich; Henrichs; Klostermann; Leitner; Holtby; Max Meyer|Meyer; Bittencourt; Rode; Simon Rolfes|Rolfes; Kiessling; Patrick Helmes|Helmes; Robert Huth|Huth; Hinkel; Lauth; Freier; Stefan Kuntz|Kuntz; Strunz; Dieter Eilts|Eilts; Fredi Bobic|Bobic; Tarnat; Jörg Heinrich|Heinrich; Hässler; Wörns; Lars Ricken|Ricken; Jens Nowotny|Nowotny; Paulo Rink|Rink; Kuzorra; Conen; Posipal; Liebrich; Hans Schäfer|Schäfer; Reinhard Libuda|Libuda; Hans Tilkowski|Tilkowski; Weber; Siggi Held|Held; Netz; Herbert Wimmer|Wimmer; Jupp Heynckes|Heynckes; Flohe; Dieter Müller; Rüssmann; Dremmler; Andreas Thom|Thom
+mx_jogador_argentino
++u Bernabé Ferreyra; Tucho Méndez|Norberto Méndez; René Pontoni|Pontoni
++e Tevez; Mascherano; Aimar; Willy Caballero; Biglia; D'Alessandro; Gabriel Milito; Maxi Rodríguez; Rodrigo Palacio|Palacio; Guillermo Schelotto|Schelotto; Almeyda|Matías Almeyda; Burruchaga|Jorge Burruchaga; Checho Batista; Giusti; Tata Brown; Héctor Enrique|Enrique; Cuciuffo; Luque|Leopoldo Luque; Bertoni; Olguín; Houseman|René Houseman; Gallego; Larrosa; Ricardo Villa|Villa; Ramón Díaz; Troglio; Dezotti; Monzón; Pedernera|Adolfo Pedernera; Muñoz; Félix Loustau|Loustau; Angelillo; Corbatta; Guillermo Stábile|Stábile; Luis Monti|Monti; Orsi; Sanfilippo; Rattín|Antonio Rattín; Luis Artime|Artime; Ermindo Onega|Onega; Roberto Perfumo|Perfumo; Silvio Marzolini|Marzolini; Roma; Amadeo Carrizo|Carrizo; Gatti; Carlos Bianchi|Bianchi; Miguel Brindisi|Brindisi; Babington; Heredia; Wolff; Erico; Nacho Fernández|Fernández; Rodrigo Garro|Garro; Juan Martín Lucero|Lucero; Hernán Barcos|Barcos; Vegetti; Flaco López; José Manuel López; Agustín Rossi|Rossi; Zaracho; Thiago Almada|Almada; Buonanotte|Facundo Buonanotte; Valentín Carboni|Carboni; Valentín Barco|Barco; Ezequiel Barco; Medina; Esquivel; Giovanni Simeone|Simeone; Ángel Correa|Correa; Joaquín Correa; Tucu Correa; Papu; Dominguez; Exequiel Palacios|Palacios; Ocampos|Lucas Ocampos; Lucas Alario|Alario; Pity Martínez; Quintero; Darío Benedetto|Benedetto; Wanchope Ábila; Pavón|Cristian Pavón; Eduardo Salvio|Salvio; Perotti; Enzo Pérez; Augusto Fernández; Federico Fernández; Campagnaro; Basanta; Andújar; Orión; Abbondanzieri|Pato Abbondanzieri; Cavallero; Bonano; Germán Burgos|Burgos; Chiquito Romero; Husain; Mauro Zárate|Zárate; Germán Denis|Denis; Bolatti; Jesús Dátolo|Datolo; Matías Defederico|Defederico; Germán Herrera|Herrera; Escudero; Bottinelli; Marcelo Cañete|Cañete; Andrada; Cejas; Rodolfo Fischer|Fischer; Narciso Doval|Doval; Musso; Walter Benítez|Benítez; Agustín Marchesín|Marchesín
+mx_torneio
++r Copa do Mundo Feminina; Série C; Série D; Olimpíadas de Inverno|Jogos Olímpicos de Inverno; Jogos Pan-Americanos|Pan|Pan-Americano; UFC; NFL; Copa do Mundo de Clubes; Aberto da Austrália; Campeonato Gaúcho; Liga das Nações de Vôlei|VNL
++e League of Legends Worlds|Worlds|Mundial de LoL; Red Bull Cliff Diving; NHL; MLB; NCAA; Copa da Inglaterra; Skate Street League|Street League|SLS
++e Copa do Mundo de Futebol; Liga Conferência; Supercopa da UEFA; Copa da Ásia; Finalíssima; Campeonato Paranaense; Campeonato Catarinense; Campeonato Pernambucano; Campeonato Cearense; Taça Rio; Roberto Gomes Pedrosa; Copa União; Copa da Alemanha; Copa da França; Community Shield; Supercopa da Espanha; Kings League; Taça das Favelas; Jogos Sul-Americanos; Jogos da Commonwealth; Jogos Mundiais Militares; Jogos Olímpicos da Juventude; Jogos Escolares; JUBs; Jogos Universitários; Jogos Abertos do Interior; Billie Jean King Cup; Masters 1000 de Monte Carlo; United Cup; WNBA; March Madness; World Baseball Classic; Fórmula Indy; NASCAR; WEC; GP do Brasil; Rally dos Sertões; WRC; Superbike; Motocross; Vuelta a España; Milão-San Remo; Maratona de Berlim; Liga Mundial de Vôlei; Grand Prix de Vôlei; Copa do Mundo de Vôlei; Rugby Championship; Super Rugby; Copa do Mundo de Críquete; PGA Championship; British Open; Red Bull Air Race; Ironman; The International; CBLOL; Major de CS; Valorant Champions; LBFF; Esports World Cup; Torneio Candidatos; Mundial de Xadrez; Volvo Ocean Race; The Ocean Race; Grand Slam de Judô; Troféu Brasil; Maria Lenk|Troféu Maria Lenk; Kentucky Derby; GP Brasil de Turfe; Troféu Joan Gamper; Troféu Ramón de Carranza; Troféu Teresa Herrera; Florida Cup; Copa Audi; International Champions Cup; Torneio de Viareggio; Iditarod; Crossfit Games; Mr. Olympia
+mx_boxe
++e Reginaldo Holyfield|Holyfield da Bahia; Jim Braddock|James Braddock; Rubin Carter|Hurricane Carter; Oscar Bonavena|Ringo Bonavena; Sergio Martínez|Maravilla Martínez; Hector Camacho|Macho Camacho; Román González|Chocolatito
++u Dick Tiger; Fighting Harada; Nicolino Locche
++e Jack Johnson; Joseph Parker; Abner Teixeira; Keno Marley; Valdemir Pereira; Rose Volante; Patrick Teixeira; Todo Duro; Pascual Pérez; Marcos Maidana; Kid Gavilán; Joel Casamayor; Ezzard Charles; Jersey Joe Walcott; Ingemar Johansson; Max Baer; James J. Corbett; Emile Griffith; Nino Benvenuti; Marcel Cerdan; Georges Carpentier; Carlos Zárate; Wilfred Benítez; Trevor Berbick; James Buster Douglas; Tommy Morrison; Michael Moorer; Shannon Briggs; David Tua; Alexander Povetkin|Povetkin; David Haye; Tony Bellew; Frank Bruno; Kell Brook; Conor Benn; Prince Naseem Hamed; Pernell Whitaker; James Toney; Meldrick Taylor; Vinny Pazienza; Timothy Bradley; David Benavidez; Caleb Plant; Tim Tszyu; Kostya Tszyu; Jeff Fenech; Ricardo López; Azumah Nelson; Ike Quartey; Nonito Donaire; Imane Khelif; Jorge Linares; Sebastian Fundora; Keyshawn Davis; Moses Itauma; Zhilei Zhang; Agit Kabayel; Fabio Wardley
+mx_ufc
++r Jacaré|Ronaldo Jacaré; Yair Rodríguez; Alexa Grasso
++e Stephen Thompson|Wonderboy; Korean Zombie|Chan Sung Jung; Gabriel Gonzaga|Napão|Gabriel Napão; Patrício Pitbull|Pitbull|Thiago Pitbull|Thiago Alves; Rogério Minotouro|Minotouro
++u Tim Sylvia; Don Frye; Ion Cuțelaba|Cutelaba; Jon Fitch
++e Bigfoot; Thomas Almeida; John Lineker; Rousimar Toquinho; Paulo Thiago; Thales Leites; Cezar Mutante; Rony Jason; Rafael Feijão; Rich Franklin; Yoel Romero; Jamahal Hill; Alexander Gustafsson; Mark Coleman; Frankie Edgar; Benson Henderson; Anthony Pettis; Donald Cerrone; Urijah Faber; Umar Nurmagomedov; Brian Ortega; Dan Hooker; Arman Tsarukyan; Mateusz Gamrot; Julianna Peña; Kayla Harrison; Manon Fiorot; Tatiana Suarez; Bo Nickal; Tyron Woodley; Robbie Lawler; Rory MacDonald; Carlos Condit; Josh Koscheck; Jake Shields; Kenny Florian; Clay Guida; Joe Lauzon; Jim Miller; Eddie Alvarez; Kevin Lee; Al Iaquinta; Calvin Kattar; Ian Machado Garry; Shavkat Rakhmonov; Joaquin Buckley; Nassourdine Imavov; Reinier de Ridder; Joshua Van; Sergei Pavlovich; Alexander Volkov; Frank Mir; Roy Nelson; Andrei Arlovski; Marcos Pezão; Rafael Fiziev; Movsar Evloev; Lerone Murphy; Arnold Allen; Payton Talbott; Raul Rosas Jr.; Volkan Oezdemir; Dominick Reyes; Anthony Smith; Ovince Saint Preux; Corey Anderson; Jimi Manuwa; Ryan Bader
+mx_lutador_wwe
++r Vince McMahon; Logan Paul; Stephanie McMahon; Shane McMahon
++e JBL|Bradshaw|John Bradshaw Layfield; Farooq|Ron Simmons|Faarooq; MVP|Montel Vontavious Porter; Mr. Kennedy|Ken Kennedy; Doink|Doink the Clown; Tay Conti|Taynara Conti; Sycho Sid|Sid|Sid Vicious; Hurricane Helms|The Hurricane|Gregory Helms; Mick Foley|Cactus Jack|Dude Love; Roddy Piper|Rowdy Roddy Piper; Rob Van Dam|RVD
++u Papa Shango; Adrian Jaoude; Cezar Bononi; Wendi Richter; Gangrel
++e Chavo Guerrero; Bronson Reed; Karrion Kross; Erick Rowan; Luke Harper; Santino Marella; Zack Ryder; Jack Swagger; Hornswoggle; Curt Hennig; Jake the Snake; Lex Luger; Diesel; Ken Shamrock; Road Dogg; Billy Gunn; Val Venis; D'Lo Brown; Bubba Ray Dudley; D-Von Dudley; Spike Dudley; Sandman; Raven; Lance Storm; John Morrison; Carlito; Shelton Benjamin; Charlie Haas; Bob Backlund; Bruno Sammartino; Iron Sheik; Sgt. Slaughter; King Kong Bundy; Big Boss Man; Tatanka; Honky Tonk Man; Brutus Beefcake; Junkyard Dog; Beth Phoenix; Mickie James; Melina; Michelle McCool; Kelly Kelly; Shayna Baszler; Maryse; Torrie Wilson; Stacy Keibler; Sable; Fabulous Moolah; Alundra Blayze; Chad Gable; Otis; Ivar; Angel Garza; Santos Escobar; Pat McAfee; Paul Heyman; R-Truth; Heath Slater; Drew Gulak; Titus O'Neil; Apollo Crews; Austin Theory; Grayson Waller; Je'Von Evans; Ethan Page; Tama Tonga; Tonga Loa; JD McDonagh; Johnny Gargano; Tommaso Ciampa; Adam Cole; Keith Lee; Ludwig Kaiser; Uncle Howdy; Bo Dallas; Baron Corbin; Mustafa Ali; Cedric Alexander; Gail Kim; Maria Kanellis; Eva Marie
+mx_time_sulamericano
++u Real Tomayapo; Sportivo Trinidense; Mushuc Runa; Rubio Ñu; Deportivo Riestra|Riestra
++e Gimnasia y Esgrima; Unión de Santa Fe; Independiente Rivadavia; Aldosivi; San Martín de San Juan; San Martín de Tucumán; Chacarita; Atlanta; Almirante Brown; Olimpo; Patronato; Temperley; Los Andes; Defensores de Belgrano; Crucero del Norte; Racing de Córdoba; Defensor; Montevideo Wanderers; River Plate do Uruguai; Cerro Largo; Racing de Montevidéu; Bella Vista; Progreso; Rentistas; Nacional do Paraguai; General Díaz; 2 de Mayo; Deportivo Capiatá; 12 de Octubre; Cobresal; Santiago Wanderers; Unión La Calera; Ñublense; Iquique; Deportes La Serena; Antofagasta; Rangers de Talca; Magallanes; Curicó Unido; Universidad de Concepción; Deportes Concepción; Deportes Temuco; San Luis de Quillota; Sport Boys; Cusco FC; Real Garcilaso; Juan Aurich; UTC; César Vallejo; Deportivo Garcilaso; Ayacucho; Atlético Grau; Unión Comercio; Academia Cantolao; Alianza Atlético; León de Huánuco; Coronel Bolognesi; Independiente Santa Fe; Tolima; Bucaramanga; La Equidad; Rionegro; Rionegro Águilas; Cúcuta Deportivo; Cúcuta; Pasto; Jaguares; Patriotas; Boyacá Chicó; Unión Magdalena; Atlético Huila; Real Cartagena; Deportes Quindío; Llaneros; Universidad Católica do Equador; Orense; Técnico Universitario; Olmedo; Guayaquil City; Libertad de Loja; Wilstermann; San José; Aurora; Guabirá; Royal Pari; Real Santa Cruz; Independiente Petrolero; Universitario de Vinto; GV San José; Destroyers; Universitario de Sucre; Caracas|Caracas FC; Metropolitanos; Deportivo Lara; Portuguesa de Acarigua; Academia Puerto Cabello; Puerto Cabello; Trujillanos; Zulia; Deportivo Anzoátegui; Deportivo Italia; Aragua; Universidad Central; UCV; Angostura; Rayo Zuliano
+mx_time_nordeste_norte
++r Botafogo-PB|Botafogo da Paraíba; Nacional-AM|Nacional do Amazonas; Fluminense de Feira
++u Plácido de Castro; Corisabbá; Náuas; Baré; Penedense
++e Maranhão; Parnahyba; 4 de Julho; Flamengo-PI; Piauí; Fast; Rio Negro; Humaitá; Genus; Real Ariquemes; Vilhena; Gurupi; Afogados; Petrolina; Serra Talhada; Maguary; Vitória da Conquista; Galícia; Jacobina; Barcelona de Ilhéus; Colo-Colo de Ilhéus; Camaçari; Juazeiro; Horizonte; Guarani de Juazeiro; Iguatu; Caucaia; Tiradentes; Barbalha; Quixadá; Potiguar de Mossoró; Baraúnas; Globo|Globo FC; Alecrim; Assu; Coruripe; Cruzeiro de Arapiraca; Frei Paulistano; Dorense; Estanciano; Auto Esporte; Nacional de Patos; São Paulo Crystal; Serra Branca; Atlético de Cajazeiras; Esporte de Patos; Cordino; Bacabal; Santa Quitéria; Tuntum; Picos; Comercial-PI; Cametá; Bragantino do Pará; São Raimundo-PA; Independente de Tucuruí; Paragominas; Itupiranga; Tapajós; Penarol; Operário-AM; Atlético Roraima; Náutico-RR; Monte Roraima; Araguaína; Macapá; Amapá Clube; Vasco-AC; Juventus-AC
+mx_time_sul_sudeste_menor
++r Juventus da Mooca|Juventus
++e Operário; Cianorte; FC Cascavel; Azuriz; São Joseense; Rio Branco-PR; Iraty; J. Malucelli; Pato Branco; Grêmio Maringá; Matsubara; Platinense; Hercílio Luz; Inter de Lages; Juventus-SC; Juventus de Jaraguá; Camboriú; Concórdia; Tubarão; Atlético Tubarão; Próspera; Caravaggio; Ypiranga; São Luiz; Veranópolis; Bagé; Farroupilha; Lajeadense; Passo Fundo; Cruzeiro-RS; Santa Cruz-RS; São Paulo-RS; Rio-Grandense; Monsoon; Uberaba; Democrata de Governador Valadares; Democrata de Sete Lagoas; Tupynambás; Athletic Club; Patrocinense; Betim; Itabirito; Valeriodoce; Guarani de Divinópolis; Mamoré; Aymorés; Coimbra; Portuguesa da Ilha; Portuguesa Carioca; Macaé; Cabofriense; São Cristóvão; Friburguense; Duque de Caxias; Sampaio Corrêa-RJ; Maricá; Barra Mansa; Serrano; Canto do Rio; Tigres do Brasil; Artsul; Grêmio Novorizontino; São Bernardo; Botafogo de Ribeirão Preto; Internacional de Limeira; América de Rio Preto; Comercial de Ribeirão Preto; União São João; União São João de Araras; São José dos Campos; Portuguesa Santista; Jabaquara; Rio Branco-SP; Rio Branco de Americana; Sertãozinho; Francana; Catanduvense; Audax; Osasco Audax; Lemense; Votuporanguense; Olímpia; Monte Azul; Araçatuba; XV de Jaú; Inter de Bebedouro; Atlético Sorocaba; Matonense; Desportivo Brasil; Santacruzense; Barretos; Batatais; Saltense; Itapirense; Atibaia; São Carlos; São Carlense; Radium
+mx_time_portugal_holanda
++u Barreirense; Greenock Morton; TOP Oss; Olhanense
++e Vitória SC; Nacional da Madeira; Chaves; Portimonense; Farense; Estrela da Amadora; Tondela; Leixões; Beira-Mar; União de Leiria; Penafiel; Varzim; Salgueiros; Feirense; Académico de Viseu; Alverca; Mafra; Covilhã; Oriental; Atlético CP; AVS; NEC; PEC Zwolle; Zwolle; RKC Waalwijk; Excelsior; ADO Den Haag; Cambuur; Volendam; De Graafschap; Almere City; Almere; Emmen; MVV; MVV Maastricht; VVV-Venlo; Telstar; Den Bosch; Helmond Sport; Dordrecht; DOS; Livingston; Ross County; Inverness; Falkirk; Partick Thistle; Raith Rovers; Queen's Park; Dunfermline; Ayr United; Airdrieonians; Hamilton Academical; Queen of the South; İstanbul Başakşehir; Kayserispor; Adana Demirspor; Samsunspor; Rizespor; Gaziantep; Hatayspor; Ankaragücü; Eyüpspor; Gençlerbirliği; Eskişehirspor; Kocaelispor; Denizlispor; Altay; Karagümrük; Bodrum; Pendikspor; İstanbulspor
+mx_narrador_esportivo
++r Casimiro|Casimiro Miguel|Cazé
++e Mário Henrique Caixa|Caixa; Garotinho|José Carlos Araújo; Dandan Pereira|Dandan|Daniel Pereira; Julio Oliveira|Júlio Oliveira
++u Nicolau Tuma; Gagliano Neto; Vilibaldo Alves
++e Luiz Carlos Jr.; Luiz Alves; Cledi Oliveira; Fernando Nardini; Jorge Iggor; Ulisses Costa; Ary Barroso; Geraldo José de Almeida; Walter Abrahão; Marco Antônio Mattos; Fernando Solera; Fernando Sasso; Willy Gonser; Alberto Rodrigues; Osvaldo Reis; Pequetito; Pedro Ernesto Denardin; Haroldo de Souza; Armindo Antônio Ranzolin; Marco Antônio Pereira; Luiz Penido|Penido; Edson Mauro; David Rangel; Dirceu Maravilha; Odinei Ribeiro; Edu Schmitt; Bernardo Edler; Rembrandt Júnior; Rogério Corrêa; Marcelo do Ó; Oliveira Andrade; Gustavo Berton; Napoleão de Almeida; Isabelly; Luciana Mariano; Elaine Trevisan; Vivi Falconi; Luis Felipe Freitas; Guilherme Beltrão; João Guilherme; Hamilton Rodrigues; Matheus Pinheiro; Ari Aguiar; Renan do Couto; Thiago Alves; Eduardo Monsanto; Cláudio Uchôa; Conrado Santana; Antero Neto; Odilon Amaral; Ênio Lima; Joseval Peixoto; Pedro Luiz; Edson Leite; Rebello Júnior; Raul Longras; Doalcey Camargo; Doalcey Bueno de Camargo; Luiz Mendes; José Cunha; Evaldo José; Andrés Cantor; Víctor Hugo Morales; Mariano Closs; Martin Tyler; Peter Drury; Ray Hudson; Bruce Buffer
+mx_volei
++r Bernardinho; Zé Roberto Guimarães|José Roberto Guimarães; Mari|Mari Steinbrecher; Natália|Natália Zilio; Maurício|Maurício Lima; William|William Carvalho; Murilo|Murilo Endres; Dante|Dante Amaral
++e Gustavo|Gustavo Endres; Sassá; Bernard|Bernard Rajzman; Marlon|Marlon Yared; Isabel|Isabel Salgado; Roberta|Roberta Ratzke; Carol|Ana Carolina da Silva; Bia|Ana Beatriz; Ricardo|Ricardo Santos; Conte|Facundo Conte; Vargas|Melissa Vargas; Duda|Duda Lisboa
++u Badalhoca; Cecilia Tait; Hugo Conte; Regla Bell
++e Éder; William Arjona; Lukas Bergmann; Arthur Bento; Maracanã; Anderson Rodrigues; Samuel Fuchs; Théo; Fabizinha; Leila Barros; Ana Paula Henkel; Ana Flávia; Érika Coimbra; Elisângela; Karin Rodrigues; Fabíola; Carol Albuquerque; Valeskinha; Gabi Guimarães; Lorenne; Naiane; Natinha; Mayany; Suelle; Drussyla; Juciely; Tifanny Abreu; Key Alves; Alison Mamute; Márcio Araújo; Fábio Luiz; Loiola; Zé Marco; Pedro Solberg; Arthur Lanci; Vitor Felipe; Taiana; Maria Elisa; Maria Clara; Carolina Solberg; Adriana Samuel; Mônica Rodrigues; Andrea Giani|Giani; Andrea Zorzi|Zorzi; Yuri Romanò; Michieletto|Alessandro Michieletto; Jenia Grebennikov; Antoine Brizard; Jean Patry; Kubiak|Michał Kubiak; Mariusz Wlazły; Matthew Anderson; Clay Stanley; Reid Priddy; Aaron Russell; TJ DeFalco; Luciano De Cecco; De Cecco; Marcos Milinkovic; Ivan Miljković; Grbić|Vladimir Grbić; Grbić|Nikola Grbić; Vital Heynen; April Ross; Myriam Sylla; Monica De Gennaro; Alessia Orro; Francesca Piccinini|Piccinini; Magalys Carvajal; Taismary Agüero; Nataliya Goncharova; Ebrar Karakurt; Eda Erdem; Zehra Güneş; Neslihan Demir; Jordan Thompson; Foluke Akinradewo; Annie Drews; Haruka Miyashita; Sarina Koga; Mayu Ishikawa; Brenda Castillo; Bethania de la Cruz; Prisilla Rivera; Brayelin Martínez; Gabriela Pérez del Solar
+mx_pro_player_esports
++u markeloff; Reapered; MaRin; Daigo Umehara|Daigo; starix
++e VINI; chelo; biguzera; insani; saffee; kNgV-; zews; cogu; nak; molodoy; brnz4n; decenty; latto; n1ssim; lux; snowzin; nqz; hardzao; dumau; NEKIZ; noway; piriajr; jnt; skullz; electroNic; b1t; Perfecto; Boombl4; dupreeh; Xyp9x; gla1ve; Magisk; karrigan; broky; frozen; huNter-; NertZ; nexa; KRIMZ; JW; flusha; pronax; GuardiaN; flamie; apEX; NBK-; SmithZz; mezii; flameZ; Spinx; nitr0; stanislaw; oSee; Stewie2K; tarik; autimatic; RUSH; Skadoodle; Hiko; n0thing; seangares; pashaBiceps; TaZ; NEO; byali; Snax; XANTARES; woxic; HObbit; interz; blameF; k0nfig; Jame; Brollan; Kyxsan; Kyousuke; zont1x; magixx; chopper; sLowi; iM; Aleksib; w0nderful; makazze; mzinho; bLitz; Senzu; Techno4K; Doran; Peyz; Bengi; Peanut; Huni; Ning; JackeyLove; Jankos; Wunder; Mikyx; Sneaky; xPeke; Froggen; Dopa; Toyz; Kami; Yoda; Minerva; Mylon; Revolta; micaO; Jockster; tockers; Takeshi; Robo; tinowns; RedBert; CarioK; Aegis; Wizer; Guigo; Disamis; Jean Mago; Absolut; dyNquedo; esA; Ziriguidun; SirT; Shini; Leko; Djoko; Sacy; pANcada; saadhak; cauanzin; tuyz; Qck; mwzera; mazin; xand; nyang; nzr; murizzz; raafa; v1xen; artzin; ShahZaM; SicK; dapr; zombs; Demon1; Boostio; jawgemo; C0M; yay; FNS; crashies; Marved; nAts; Chronicle; Boaster; Derke; Alfajer; cNed; Mistic; Jinggg; f0rsakeN; mindfreak; d4v41; t3xture; MaKo; BuZz; stax; Zest; Meteor; ZmjjKK; KangKang; CHICHOO; Smoggy; benjyfishfy; MrSavage; Mero; Cented; Mrfreshasian; Cerol; Level Up; Piozzi; Cauan7; Weedzao; Thurzin; Lukas TD; Buxexa; Ceb; JerAx; RTZ; iceiceice; Ame; Yatoro; Collapse; TORONTOTOKYO; Miposhka; Nisha; MATUMBAMAN; MinD_ContRoL; 4dr; hFn; KingRd; Tavo; MarineKing; SonicFox; Leshar; Kakeru; Cody Schwab; Knee; nesk; Psycho; Faallz; Paluh; muzi; cameram4n; Soulz1; Muringa; LuKid; Bullet1; Kheyze; HerdsZ; Stk; Beaulo; Pengu; Shaiiko; jstn; GarrettG; Turbopolsa; Kaydop; Fairy Peak; yanxnz; Lostt; CaioTG1; drufinho; kv1; swiftt; Vatira; M0nkey M00n; Alpha54; Rw9; Firstkiller; PHzin; Klinger; Tekkz; MSDossary; MegaBit; Wendell Lira
+mx_ciclista
++u Hugo Koblet; Ottavio Bottecchia; Anésio Argenton; Ferdi Kübler
++e Richard Carapaz; Óscar Freire; Purito Rodríguez; Mikel Landa; Enric Mas; Carlos Rodríguez; Pedro Delgado; Federico Bahamontes; Luis Ocaña; Raymond Poulidor; Louison Bobet; Bernard Thévenet; Jan Janssen; Tom Dumoulin; Steven Kruijswijk; Dylan Groenewegen; Fabio Jakobsen; Tony Martin; Robbie McEwen; Caleb Ewan; Michael Matthews; Simon Gerrans; Jai Hindley; Richie Porte; Simon Yates; Adam Yates; Laura Trott; Tom Simpson; Robert Millar; David Millar; Paolo Bettini; Claudio Chiappucci; Gianni Bugno; Francesco Moser; Felice Gimondi; Alfredo Binda; Filippo Ganna; Elia Viviani; Sonny Colbrelli; Matteo Trentin; Kasia Niewiadoma; Anna van der Breggen; Jeannie Longo; Kristin Armstrong; Chloé Dygert; Anna Kiesenhofer; Lucho Herrera; Fabio Parra; Santiago Botero; Esteban Chaves; Miguel Ángel López; Fernando Gaviria; Sergio Higuita; Mariana Pajón; Isaac del Toro; Raúl Alcalá; Henrique Avancini|Avancini; Rafael Andriato; Cássio Freitas; Wanderley Magalhães; Magno Prado Nazaret; Flávia Oliveira; Clemilda Fernandes; Janildes Fernandes; Raiza Goulão; Tota Magalhães; Ana Vitória Magalhães; Vinícius Rangel; Kacio Freitas; Lauro Chaman; Renato Rezende; Priscilla Stevaux; Paola Reis; Gustavo Bala Loka; Bala Loka; Sam Hill; Danny Hart; Loïc Bruni; Jolanda Neff; Ole Einar Bjørndalen; Thor Hushovd; Alexander Kristoff; Edvald Boasson Hagen; Tyler Hamilton; Floyd Landis; Levi Leipheimer; George Hincapie; Sepp Kuss; Tejay van Garderen; Andy Hampsten; Matteo Jorgenson; Neilson Powless; Bjarne Riis; Michael Rasmussen; Jakob Fuglsang; Mads Pedersen; Kasper Asgreen; Alexandre Vinokourov; Denis Menchov; Pavel Sivakov; Aleksandr Vlasov; Djamolidine Abdoujaparov; Rui Costa; Joaquim Agostinho; Dan Martin; Ben Healy; Sam Bennett; Luc Leblanc; Laurent Jalabert; Warren Barguil; Thomas Voeckler; Christophe Laporte; Arnaud Démare; Paul Seixas; Roger De Vlaeminck; Rik Van Looy; Rik Van Steenbergen; Johan Museeuw; Greg Van Avermaet; Oscar Onley; Florian Lipowitz; Felix Gall; Bernhard Eisel; Urs Zimmermann; Alex Zülle; Marc Hirschi; Stefan Küng; Michał Kwiatkowski; Rafał Majka; Maurice Garin; Major Taylor; Roberto Heras; Abraham Olano; José María Jiménez; Olaf Ludwig
+mx_golfista
++u Harry Vardon; Francis Ouimet; Miriam Nagl; Mario Gonzalez|Mário Gonzalez
++e Patrick Cantlay; Henrik Stenson; Jim Furyk; Martin Kaymer; Sam Burns; Joaquín Niemann; Tyrrell Hatton; Robert MacIntyre; Matt Fitzpatrick; J. J. Spaun; Sungjae Im; Ian Poulter; Graeme McDowell; Trevor Immelman; Bobby Locke; Peter Thomson; Johnny Miller; Ben Crenshaw; Hal Sutton; Corey Pavin; David Duval; Mark O'Meara; Nick Price; Steve Stricker; Gary Woodland; Mike Weir; Corey Conners; Jessica Korda; Paula Creamer; Mickey Wright; Kathy Whitworth; Babe Zaharias; Juli Inkster; Laura Davies; Suzann Pettersen; Minjee Lee; Brooke Henderson; Lilia Vu; Celine Boutier; Jeeno Thitikul; Atthaya Thitikul; Ariya Jutanugarn; Nasa Hataoka; Hinako Shibuno; Ayaka Furue; Rose Zhang; Charley Hull; Georgia Hall; Danielle Kang; Stacy Lewis; Cristie Kerr; Jaime Gonzalez; Lucas Lee; Rafael Becker; Fred Biondi; Roberto De Vicenzo; Jhonattan Vegas; Camilo Villegas; Emiliano Grillo; Carlos Ortiz; Tom Morris; James Braid; J. H. Taylor; Cameron Young; Ben Griffin; Sepp Straka; Harris English; Chris Kirk; Billy Horschel; Kevin Kisner; Harry Higgs; Michael Block; Miguel Ángel Jiménez; Thomas Bjørn; Nicolai Højgaard; Rasmus Højgaard; Jesper Parnevik; Alex Noren; Jeongeun Lee6
+mx_ginastica
++u Viktor Chukarin; Sawao Kato; Heine Araújo; Maria Petrova
++e Flavinha; Ana Cláudia Silva; Khiuani Dias; Daniele Soranço; Bruna Yamamoto; Harumy de Freitas; Victor Rosa; Sergio Sasaki|Sasaki; Chico Barretto; Péricles da Silva; Angélica Kvieczynski; Maria Eduarda Alexandre; Geovanna Santos; Duda Arakaki; Nicole Pircio; Déborah Medrado; Camilla Gomes; Alice Gomes; Rayan Dutra; Katelyn Ohashi; Maria Filatova; Sandra Izbașa; Lilia Podkopayeva; Ellie Downie; Becky Downie; Sofia Raffaeli; Marine Boyer; Pauline Schäfer; Lukas Dauser; Shinnosuke Oka; Kaya Kazuma; David Belyavskiy; Stephen Nedoroscik; Jake Dalton; Jordan Jovtchev; Marco Lodadio; Gervasio Deferr; Ray Zapata; Rayderley Zapata; Chen Yibing; Zou Jingyuan; Guan Chenchen; Liu Xuan; He Kexin; Yang Hak-seon; Yang Tae-young; Artem Dolgopyat; Anna Bessonova; Boryana Kaleyn
+mx_natacao
++u Tetsuo Okamoto; Anthony Nesty; Tamás Darnyi; Buster Crabbe; Djan Madruga
++e João Gomes Júnior; Gabriel Santos; Luiz Altamir; Guilherme Guido; Henrique Rodrigues; Brandonn Almeida; Vinicius Lanza; Rogério Romero; Edvaldo Valério; Carlos Jayme; Poliana; Flávia Delaroli; Mariana Brochado; Daynara de Paula; Graciele Herrmann; Manuella Lyrio; Jhennifer Conceição; Bia Dizotti; Patrícia Amorim; Nayara Ribeiro; Daiene Dias; Allan do Carmo; Gabrielzinho; Gabriel Araújo; Carol Santiago; Maria Carolina Santiago; Phelipe Rodrigues; Talisson Glock; Edênia Garcia; Adriano Lima; Gary Hall Jr.; Anthony Ervin; Simone Manuel; Jenny Thompson; Amy Van Dyken; Franziska van Almsick; Britta Steffen; Paul Biedermann; Florian Wellbrock; Therese Alshammar; Marleen Veldhuis; Femke Heemskerk; László Cseh; Nicolò Martinenghi; Domenico Fioravanti; Alain Bernard; Frédérick Bousquet; Yannick Agnel; Camille Lacourt; Camille Muffat; Roland Schoeman; Tatjana Schoenmaker; Penny Heyns; Kosuke Hagino; Ye Shiwen; Qin Haiyang; Park Tae-hwan; Libby Trickett; Leisel Jones; Stephanie Rice; Cate Campbell; Bronte Campbell; Cameron McEvoy; Eamon Sullivan; James Magnussen; Susie O'Neill; Maggie Mac Neil; Duncan Goodhew; David Wilkie; Matt Richards; Ben Proud; Evgeny Rylov; Kliment Kolesnikov; Yulia Efimova; Anton Chupkov; Joseph Schooling; Oussama Mellouli; Eric Moussambani; Esther Williams; Pablo Morales; Ian Crocker; Nathan Adrian; Tom Jager; Shirley Babashoff; Donna de Varona; Josh Liendo; Gretchen Walsh; Kate Douglass; Torri Huske; Hubert Kós; Michael Andrew
+mx_enxadrista
++u Vera Menchik; Sultan Khan; Akiba Rubinstein; Savielly Tartakower
++e Alexander Grischuk; Juliana Terao; Regina Ribeiro; Faustino Oro; Javokhir Sindarov; Jeffery Xiong; Samuel Sevian; Andrew Tang; Harry Pillsbury; Isaac Boleslavsky; Robert Hübner; Ulf Andersson; Lê Quang Liêm; Wang Hao; Bu Xiangzhi; Pentala Harikrishna; Vidit Gujrathi; Vaishali; Harika Dronavalli; Kateryna Lagno; Antoaneta Stefanova; Zhu Chen; Lyudmila Rudenko; Elisaveta Bykova; Olga Rubtsova; Hans Berliner; Herman Pilnik; Larry Christiansen; Joel Benjamin; Maurice Ashley; Volodar Murzin; Bodhana Sivanandan
+mx_gp_f1
++c GP do Brasil|Brasil; GP da Itália|Itália
++r GP da Inglaterra|Inglaterra|Grã-Bretanha|GP da Grã-Bretanha|GP Britânico; GP da Espanha|Espanha; GP da Alemanha|Alemanha; GP da França|França; GP da Bélgica|Bélgica; GP do Japão|Japão; GP da Austrália|Austrália; GP da China|China; GP do Canadá|Canadá; GP dos Estados Unidos|Estados Unidos|EUA; GP de São Paulo|São Paulo
++e GP de Portugal|Portugal; GP da Argentina|Argentina; GP do México|México; Le Mans
++m GP da Suíça|Suíça; GP do Pacífico|Pacífico; GP da Toscana|Toscana; GP da Europa|Europa; GP de Luxemburgo|Luxemburgo; GP de Eifel|Eifel; GP de 70 anos|70 Anos|70º Aniversário; GP da Coreia|Coreia do Sul
+mx_atletismo
++r 100 metros|100 metros rasos|100m rasos; 200 metros|200 metros rasos; 400 metros|400 metros rasos
++e 3000 metros com obstáculos|Corrida com obstáculos; 60 metros|60 metros rasos
++u Lançamento de club; 50 km marcha atlética
++e 20 km marcha atlética; 60 metros com barreiras; Corrida de rua
+mx_skate
++r Noseblunt|Nosebluntslide|Noseblunt slide; Switch|Switchstance; 360|Trezentos e sessenta
++e Mute grab|Mute; Crooked grind|Crooked; 50-50|Fifty-fifty; Bigger spin|Biggerspin; Crail grab|Crail; Backside smith|Smith grind
++u Strawberry milkshake; Barley grind; Bertlemann slide; Sigma flip; Merlin twist
++e Varial kickflip; Suski grind; Coffin; Powerslide; Bean plant; Fastplant; Hippie jump; Nose stall; Tail stall; Blunt to fakie; Sweeper; Lien air; Airwalk; Roastbeef; Seatbelt; 720; 1260; Full cab; Backside flip; Frontside flip; 360 shove-it; Front foot impossible; Nightmare flip; Double kickflip; Triple kickflip; Double heelflip; Gazelle flip; Frontside air; Backside air; Fakie ollie; Nollie flip; Nollie heelflip; Switch flip; 180 ollie; Underflip; Sex change; Ho ho; Kickturn; Carve; Acid drop; Bomb drop; Bomb hill; Laser heel; 360 hardflip; Alpha flip; Daydream flip; Body jar; Kickflip body varial; Backside lipslide
+mx_atleta_atletismo
++r Paulo André|Paulo André Camilo; Sebastian Coe
++e Mauro Vinícius da Silva|Duda; Son Kitei|Sohn Kee-chung
++u Spyridon Louis|Spiridon Louis; Gaston Roelants; Tatyana Kazankina; José Telles da Conceição
++e Ronaldo da Costa; Érica de Sena; André Domingos; Vicente Lenílson; Édson Luciano; Zequinha Barbosa; Agberto Guimarães; Jadel Gregório; Keila Costa; Rosângela Santos; Vitória Rosa; Lorraine Martins; Erik Cardoso; Felipe Bardi; Rafael Pereira; Matheus Lima; Almir Júnior; Almir dos Santos; Izabela da Silva; Andressa de Morais; Geisa Arcanjo; Fernanda Borges; Fernanda Martins; Jucilene de Lima; Luiz Maurício da Silva; Thiago Moura; Fernando Ferreira; Juliana Campos; Daniel Nascimento; Danielzinho; Paulo Roberto de Paula; Franck Caldeira; Solonei Rocha; Adriana Aparecida; Flávia de Lima; Ketiley Batista; Tatiane Raquel; Gabriele Santos; Gabi Santos; Aída dos Santos; Conceição Geremias; Petrúcio Ferreira; Terezinha Guilhermina; Lucas Prado; Alan Fonteles; Beth Gomes; Jerusa Geber; Odair Santos; Yohansson Nascimento; Rayane Soares; Júlio César Agripino; Yeltsin Jacques; Thalita Simplício; Christian Coleman; Trayvon Bromell; Erriyon Knighton; Kevin Young; Allen Johnson; Dwight Phillips; Christian Taylor; Will Claye; Randy Barnes; Dick Fosbury; Tommie Smith; John Carlos; Wilma Rudolph; Wyomia Tyus; Sydney McLaughlin-Levrone; Gabby Thomas; Carmelita Jeter; Evelyn Ashford; Tori Bowie; Dalilah Muhammad; Tara Davis-Woodhall; Brittney Reese; Bruce Jenner; Dan O'Brien; Bob Mathias; Rafer Johnson; Steve Prefontaine; Cole Hocker; Yared Nuguse; Elaine Thompson-Herah; Shericka Jackson; Veronica Campbell-Brown; Oblique Seville; Hansle Parchment; Omar McLeod; Roje Stona; Don Quarrie; Andre De Grasse; Bruny Surin; Mamo Wolde; Miruts Yifter; Tirunesh Dibaba; Almaz Ayana; Meseret Defar; Derartu Tulu; Letesenbet Gidey; Gudaf Tsegay; Selemon Barega; Tamirat Tola; Kipchoge Keino; Vivian Cheruiyot; Peres Jepchirchir; Ruth Chepngetich; Hellen Obiri; Ezekiel Kemboi; Ferdinand Omanyala; Julius Yego; Steve Cram; Jessica Ennis; Dina Asher-Smith; Denise Lewis; Kelly Holmes; Greg Rutherford; Josh Kerr; Roger Bannister; Harold Abrahams; Eric Liddell; Fatima Whitbread; Tessa Sanderson; Soufiane El Bakkali; Noureddine Morceli; Hassiba Boulmerka; Saïd Aouita; Nawal El Moutawakel; Lasse Virén; Barbora Špotáková; Roman Šebrle; Tomáš Dvořák; Valeriy Borzov; Valery Brumel; Viktor Saneyev; Mariya Lasitskene; Blanka Vlašić; Stefka Kostadinova; Sandra Perković; Carolina Klüft; Stefan Holm; Christian Olsson; Patrik Sjöberg; Grete Waitz; Ingrid Kristiansen; Andreas Thorkildsen; Arshad Nadeem; Milkha Singh; P. T. Usha; Lamont Marcell Jacobs; Pietro Mennea; Livio Berruti; Stefano Baldini; Gelindo Bordin; Fiona May; Nadia Battocletti; Larissa Iapichino; Mutaz Essa Barshim; Alberto Juantorena; Ana Quirot; Iván Pedroso; Dayron Robles; Osleidys Menéndez; Yipsi Moreno; Yarelys Barrios; Félix Sánchez; Marileidy Paulino; Luguelín Santos; Caterine Ibargüen; Anthony Zambrano; Jefferson Pérez; Glenda Morejón; Daniel Pintado; Brian Daniel Pintado; Kimberly García; Germán Chiaraviglio; Kirani James; Lindon Victor; Pauline Davis; Shaunae Miller-Uibo; Steven Gardiner; Tonique Williams; Thea LaFond; Nijel Amos; Oscar Pistorius; Akani Simbine; Josia Thugwane; Joshua Cheptegei; Jacob Kiplimo; Stephen Kiprotich; Peruth Chemutai; Maria Mutola; Francine Niyonsaba; Christine Mboma; Blessing Okagbare; Ese Brume; Françoise Mbango; Marie-Josée Ta Lou; Murielle Ahouré; Hugues Fabrice Zango; Rosa Mota; Carlos Lopes; Fernanda Ribeiro; Nelson Évora; Pedro Pablo Pichardo; Patrícia Mamona; Francis Obikwelu; Auriol Dongmo; Naide Gomes; Marie-José Pérec; Christophe Lemaitre; Teddy Tamgho; Jimmy Vicaut; Ladji Doucouré; Alain Mimoun; Heike Drechsler; Ulrike Meyfarth; Malaika Mihambo; Robert Harting; Thomas Röhler; Johannes Vetter; Lars Riedel; Dieter Baumann; Leo Neugebauer; Dafne Schippers; Fanny Blankers-Koen; Churandy Martina; Kevin Borlée; Bashir Abdi; Ivo Van Damme; Anita Włodarczyk; Adam Kszczot; Ewa Swoboda; Natalia Kaczmarek; Robert Korzeniowski; Tomasz Majewski; Ruth Beitia; Fermín Cacho; Jordan Díaz; María Pérez; Álvaro Martín; Orlando Ortega; Miltiadis Tentoglou; Katerina Stefanidi; Kostas Kenteris; Su Bingtian; Gong Lijiao; Wang Junxia; Naoko Takahashi; Koji Murofushi; Haruka Kitaguchi; Mizuki Noguchi; Yoshihide Kiryu; Sally Pearson; Betty Cuthbert; Herb Elliott; Nina Kennedy; Jessica Hull; Nicola Olyslagers; Peter Norman; Peter Snell; Hamish Kerr; Tom Walsh; Sonia O'Sullivan
+mx_skate_surf
++u Buttons Kaluhiokalani; Margo Oberg; Betty Depolito; Frieda Zamba
++e Luiz Francisco; Luizinho; Pedro Quintas; Raicca Ventura; Giovanni Vianna; Rodil Ferrugem; Digo Menezes; Nilton Neves; Nilton Urina; Danilo Cerezini; Rodrigo Petersen; Carlos Piolho; Marcos ET; Klaus Bohms; Marcelo Formiguinha; Alexandre Tizil; Gabi Mazetto; Filipe Mota; João Lucas Alves; Lucas Rabelo; Rony Gomes; Marcelo Bastos; Edgard Vovô; Chad Muska; Bucky Lasek; Andy Macdonald; Mike McGill; Lance Mountain; Natas Kaupas; Tommy Guerrero; Geoff Rowley; Jamie Thomas; Kareem Campbell; Stevie Williams; Andrew Reynolds; Chris Joslin; Aurélien Giraud; Vincent Milou; Funa Nakayama; Aori Nishimura; Yumeka Oda; Kokona Hiraki; Tom Schaar; Shaun White; Elliot Sloan; Mitchie Brusco; Bryce Wettstein; Poppy Starr; Cocona Hiraki; Sora Shirai; Kairi Netsuke; Ginwoo Onodera; Toa Sasaki; Matías Dell Olio; Mauro Iglesias; Guy Mariano; Mike Mo Capaldi; Torey Pudwill; Heath Kirchart; Arto Saari; Tom Penny; Lucas Chianca; Samuel Pupo; Caio Ibelli; Deivid Silva; Jessé Mendes; Panda; Alejo Muniz; Edgard Groggia; Ian Gouveia; Flávio Teco Padaratz; Raoni Monteiro; Heitor Alves; Jihad Khodr; Alex Ribeiro; Peterson Crisanto; Luana Silva; Taina Hinckel; Sophia Medina; Pedro Scooby; Lucas Fink; Michelle des Bouillons; Eraldo Gueiros; Danilo Couto; Everaldo Pato; Pato; Rico de Souza; Pepê Lopes; Ricardo Bocão; Jacqueline Silva; Andréa Lopes; Tita Tavares; Suelen Naraísa; Bruce Irons; Derek Ho; Michael Ho; Rob Machado; Shane Dorian; Taj Burrow; Dane Reynolds; Kolohe Andino; Owen Wright; Leonardo Fioravanti; Cole Houshmand; Barron Mamiya; Seth Moniz; Kauli Vaast; Vahine Fierro; Michel Bourez; Jérémy Florès; Sofía Mulánovich; Lakey Peterson; Brisa Hennessy; Keala Kennelly; Rell Sunn; Pauline Menczer; Sebastian Steudtner; Kai Lenny; Eddie Aikau; Greg Noll; Gerry Lopez; Mark Richards; Shaun Tomson; Rabbit Bartholomew; Peter Townend; Simon Anderson; Barton Lynch; Damien Hardman; Martin Potter; C. J. Hobgood; Damien Hobgood; Taylor Knox; Nathan Florence; Jamie O'Brien; Mason Ho; Koa Rothman; Grant Baker; Twiggy Baker; Nic von Rupp; Frederico Morais; Kikas; Vasco Ribeiro; Teresa Bonvalot; Yolanda Hopkins; Justine Dupont; Ross Clarke-Jones; Anastasia Ashley; Alana Blanchard; Makua Rothman; Lucas Silveira; Shane Beschen; Mike Parsons; Mark Foo; Miki Dora; Erin Brooks; Marco Mignot; Crosby Colapinto; Rio Waida; Ramzi Boukhiam; Connor O'Leary; Liam O'Brien; Joan Duru
+mx_medalhista
++c Romário; Bebeto; Gabriel Jesus; Marta; Giba; Serginho|Escadinha
++r Emanuel|Emanuel Rego; Ricardo|Ricardo Santos; Rafael Silva|Baby|Rafael Baby; Richarlison
++u Afrânio da Costa; Burkhard Cordes; Peter Ficker; Cyro Delgado; Zenny de Azevedo
++e Marcelo Ferreira; Alex Welter; Reinaldo Conrad; Daniel Adler; Ronaldo Senfft; Clínio Freitas; Kiko Pelicano; Kelvin Hoefler; Pedro Barros; Ítalo Ferreira; Erlon de Souza; Edvaldo Valério; Carlos Jayme; Arnaldo Oliveira; Claudinei da Silva; Rosângela Santos; Rosemar Coelho Neto; Lucimar Moura; Thaissa Presti; Sandro Viana; Bruno Lins; José Carlos Moreira; Codó; Aurélio Miguel; Carlos Honorato; Henrique Guimarães; Douglas Vieira; Walter Carmona; Luiz Onmura; Guilherme Schimidt; Leonardo Gonçalves; Léo Gonçalves; Beatriz Ferreira; Netinho Marques; Edival Marques; Maicon Andrade; Maicon Siqueira; André Johannpeter; Ágatha; Zé Marco; Jackie Silva; Mônica Rodrigues; Adriana Samuel; Márcio Araújo; Fábio Luiz; Luisa Stefani; Laura Pigossi; Fofão; Dani Lins; Fernanda Garay; Tandara; Adenízia; Fabíola; Walewska; Ana Moser; Fernanda Venturini; Leila; Virna; Márcia Fu; Ana Paula; Macris; Rosamaria; Hilma; Ana Flávia; Ricarda; Kely; Elisângela; Leila Sobral; Silvinha; Matheus Cunha; Bruno Guimarães; Dunga; Tamires; Rafaelle; Ludmila; Gabi Portilho; Kerolin; Pretinha; Sissi; Tânia Maranhão; Andréia Suntaque; Tande; Giovane; Marcelo Negrão; Carlão; Nalbert; Ricardinho; André Heller; Gustavo Endres; Rodrigão; Lucão; Lipe; Éder; William Arjona; Maurício Souza; Maurício Borges; Douglas Souza; Renan Dal Zotto; Montanaro; Xandó; Amauri; Algodão; Alfredo da Motta; Jatyr; Edson Bispo; Carmo de Souza
+mx_piloto_outros
++u Hannu Mikkola; Laszlo Piquet; Björn Waldegård; Cale Yarborough; Klever Kolberg
++e Emerson Fittipaldi; André Ribeiro; Bruno Junqueira; Vitor Meira; Felipe Drugovich; Caio Collet; Rafael Câmara; Felipe Nasr; Nelsinho Piquet; Nelson Piquet; Bruno Senna; Rubens Barrichello; Felipe Massa; Allam Khodair; Gaetano di Mauro; Marcos Gomes; Valdeno Brito; Galid Osman; Popó Bueno; Tarso Marques; Oswaldo Negri; Rogério Romancini; Dudu Barrichello; Eduardo Barrichello; Gianluca Petecof; Lucas Moraes; Reinaldo Varela; Cristian Baumgart; Marcos Baumgart; Leandro Torres; Alexandre Barros; Marco Bezzecchi; Fermín Aldeguer; Sete Gibernau; Colin Edwards; Ben Spies; Bradley Smith; Miguel Oliveira; Franco Morbidelli; Fabio Di Giannantonio; Ai Ogura; Luca Marini; Ángel Nieto; Mike Hailwood; Phil Read; Wayne Gardner; Àlex Crivillé; Alberto Puig; Troy Corser; Toprak Razgatlıoğlu; Álvaro Bautista; Nicolò Bulega; James Stewart; Ryan Dungey; Robbie Maddison; Evel Knievel; Oliver Solberg; Harri Rovanperä; Elfyn Evans; Esapekka Lappi; Mikko Hirvonen; Jari-Matti Latvala; Richard Burns; Didier Auriol; Miki Biasion; Markku Alén; Timo Salonen; Luciano Benavides; Daniel Sanders; Giniel de Villiers; Yazeed Al-Rajhi; Jutta Kleinschmidt; Cristina Gutiérrez; Guerlain Chicherit; Hubert Auriol; Cyril Neveu; Colton Herta; Bryan Herta; Scott McLaughlin; Alexander Rossi; Alex Zanardi; Jimmy Vasser; Al Unser Jr.; Bobby Rahal; Graham Rahal; Danny Sullivan; Arie Luyendyk; Juan Pablo Montoya; Marcus Ericsson; Christian Lundgaard; David Malukas; Kyle Kirkwood; Felix Rosenqvist; Romain Grosjean; Santino Ferrucci; Kyle Petty; Kurt Busch; Brad Keselowski; Martin Truex Jr.; Mark Martin; Davey Allison; Jacky Ickx; Derek Bell; Emanuele Pirro; Frank Biela; Rinaldo Capello; Timo Bernhard; Earl Bamber; Neel Jani; Brendon Hartley; Mike Conway; José María López; Kamui Kobayashi; Antonio Giovinazzi; James Calado; Kévin Estre; Laurens Vanthoor; Mick Schumacher; Jenson Button; Jean-Éric Vergne; Sébastien Buemi; António Félix da Costa; Stoffel Vandoorne; Nyck de Vries; Jake Dennis; Pascal Wehrlein; Oliver Rowland; Mitch Evans; Nick Cassidy; Sam Bird; Daniel Abt; Yvan Muller; Gabriele Tarquini; Ken Miles; Carroll Shelby; Juan María Traverso; Agustín Canapino; Roberto Mouras; Filipe Albuquerque; Tiago Monteiro; Pedro Lamy; Armindo Araújo; Jamie Chadwick; Doriane Pin; Abbi Pulling; Aurelia Nobels; Rafaela Ferreira; Antonella Bassani; Débora Rodrigues; Felipe Giaffone; Wellington Cirino; Roberval Andrade; Beto Monteiro; Leandro Totti; Danilo Dirani; Paulo Salustiano; Geraldo Piquet; Pedro Piquet; Keiichi Tsuchiya; Vaughn Gittin Jr.; Chris Forsberg; Fredric Aasbø; James Deane; Diego Higa; John Force; Leah Pruett; Erica Enders; Don Garlits; Shirley Muldowney
+mx_jogador_beisebol
++u Cool Papa Bell; Pie Traynor; Honus Wagner; André Rienzo
++e Hideo Nomo; Masahiro Tanaka; Kodai Senga; Tom Glavine; John Smoltz; Ozzie Smith; Kirby Puckett; Jose Canseco; Manny Machado; Adrián Beltré; Todd Helton; Mike Piazza; Roy Campanella; Hank Greenberg; Brooks Robinson; Harmon Killebrew; Carl Yastrzemski; Willie McCovey; Willie Stargell; Rod Carew; Eddie Murray; Dave Winfield; Whitey Ford; Warren Spahn; Bob Feller; Lefty Grove; Steve Carlton; Jim Palmer; Juan Marichal; Don Drysdale; Dennis Eckersley; Trevor Hoffman; Roy Halladay; CC Sabathia; Tim Lincecum; Madison Bumgarner; Zack Greinke; Stephen Strasburg; Chris Sale; Corbin Burnes; Blake Snell; Spencer Strider; Alex Bregman; Carlos Correa; George Springer; Yordan Alvarez; José Ramírez; Trea Turner; Cody Bellinger; Christian Yelich; Nolan Arenado; Adley Rutschman; Julio Rodríguez; Corbin Carroll; Kyle Tucker; Matt Olson; Rafael Devers; Xander Bogaerts; Dustin Pedroia; Kevin Youkilis; Jason Varitek; Jorge Posada; Andy Pettitte; Bernie Williams; Paul O'Neill; Don Mattingly; Darryl Strawberry; Dwight Gooden; Fernando Valenzuela; Kirk Gibson; Orel Hershiser; Bo Jackson; Deion Sanders; Dave Parker; Dick Allen; Jim Abbott; Curt Schilling; Lance Berkman; Larry Walker; Joey Votto; Andrew McCutchen; Prince Fielder; Ryan Howard; Jimmy Rollins; Chase Utley; David Wright; José Reyes; Carlos Beltrán; Johnny Damon; Nomar Garciaparra; Barry Larkin; Roberto Alomar; Edgar Martínez; Bartolo Colón; Robinson Canó; Adam Wainwright; Evan Longoria; Mark Teixeira; Tris Speaker; Nap Lajoie; Mel Ott; Roger Maris; Fred McGriff; Gary Sheffield; Rafael Palmeiro; Jason Giambi; Eric Gagne; Moisés Alou; Mo Vaughn; Hyun-jin Ryu; Shin-Soo Choo; Chan Ho Park; Jung Hoo Lee; Ha-Seong Kim; Shota Imanaga; Seiya Suzuki; Luis Aparicio; Minnie Miñoso; Tony Pérez; Orlando Cepeda; Luis Robert Jr.; Jazz Chisholm Jr.
+mx_jogador_nfl
++u Night Train Lane; Bronko Nagurski; Sid Luckman; Morten Andersen
++e Michael Irvin; Gale Sayers; Eric Dickerson; Earl Campbell; Marcus Allen; Frank Gore; Antonio Gates; Shannon Sharpe; Sterling Sharpe; Kellen Winslow; Marvin Harrison; Marvin Harrison Jr.; Reggie Wayne; DeVonta Smith; Stefon Diggs; DK Metcalf; DeAndre Hopkins; Mike Evans; Garrett Wilson; Malik Nabers; Brock Bowers; Joe Greene; Mike Singletary; Derrick Brooks; Warren Sapp; Joey Bosa; Maxx Crosby; Fred Warner; Luke Kuechly; Bobby Wagner; Charles Woodson; Rod Woodson; Ronnie Lott; Patrick Surtain II; Tyrann Mathieu; Stephon Gilmore; Matt Ryan; Andrew Luck; Alex Smith; Donovan McNabb; Doug Flutie; Doug Williams; Nick Foles; Joe Flacco; Mac Jones; Jimmy Garoppolo; Jordan Love; Bryce Young; Drake Maye; Bo Nix; Michael Penix Jr.; J. J. McCarthy; Cam Ward; Jaxson Dart; Shedeur Sanders; Travis Hunter; Ashton Jeanty; Bijan Robinson; Jahmyr Gibbs; Josh Jacobs; Nick Chubb; Alvin Kamara; Todd Gurley; Jerome Bettis; Franco Harris; Tony Dorsett; Red Grange; Jim Thorpe; Sammy Baugh; Otto Graham; Y. A. Tittle; Don Hutson; Raymond Berry; Lynn Swann; John Stallworth; Steve Largent; Andre Reed; Thurman Thomas; Curtis Martin; Priest Holmes; Jamaal Charles; Harrison Butker; Devin Hester; Michael Oher; Joe Thomas; Walter Jones; Larry Allen; Trent Williams; Orlando Pace; Penei Sewell; Quenton Nelson; William Perry; Aaron Hernandez; Vince Wilfork; Ndamukong Suh; Darren Sproles; Reggie Bush; Durval Queiroz Neto; Duzão; Jordan Mailata; Creed Humphrey; Isiah Pacheco; Rashee Rice; Xavier Worthy
+mx_jogador_nba_classicos
++u Vitor Faverani; Satch Sanders; Jud Buechler; Smush Parker
++e Bill Wennington; Stacey King; Craig Hodges; Chet Walker; Reggie Theus; Charles Oakley; Orlando Woolridge; Ben Wallace; Jamal Crawford; Ron Mercer; Kris Dunn; Matas Buzelis; Ayo Dosunmu; Bobby Portis; Doug McDermott; Tony Snell; Robin Lopez; Cristiano Felício; Andre Drummond; Goran Dragić; Thaddeus Young; Pat Riley; George Mikan; Kurt Rambis; Mychal Thompson; Sam Perkins; Mitch Kupchak; Elden Campbell; Travis Knight; Tyronn Lue; Samaki Walker; Luke Walton; Kwame Brown; Trevor Ariza; Jordan Farmar; Matt Barnes; Nick Young; Jeremy Lin; Josh Hart; Ivica Zubac; Timofey Mozgov; Marcelinho Huertas; Lance Stephenson; JaVale McGee; Danny Green; J. R. Smith; Markieff Morris; Dennis Schröder; Marc Gasol; Montrezl Harrell; Malik Monk; Talen Horton-Tucker; Wenyen Gabriel; Patrick Beverley; Jarred Vanderbilt; Gabe Vincent; Christian Wood; Cam Reddish; Max Christie; Dalton Knecht; Deandre Ayton; Jaxson Hayes; Dorian Finney-Smith; Jake LaRavia; Isaiah Rider; Mitch Richmond; Spencer Haywood; Connie Hawkins; Adrian Dantley; Don Nelson; Tiny Archibald; Nate Archibald; Dino Radja; Dominique Wilkins; Chauncey Billups; Joe Johnson; Kenny Anderson; Ricky Davis; Al Jefferson; Delonte West; Eddie House; James Posey; Sam Cassell; Stephon Marbury; Rasheed Wallace; Jermaine O'Neal; Kelly Olynyk; Aron Baynes; Enes Kanter; Grant Williams; Luke Kornet; Leandrinho Barbosa; Evan Fournier; Tacko Fall; Malcolm Brogdon; Blake Griffin; Xavier McDaniel; Todd Day; Vin Baker; Mark Blount; Gerald Wallace; Jordan Crawford; Jared Sullinger; Brandon Bass; Jason Terry; Anfernee Simons; Neemias Queta; Baylor Scheierman; Jordan Walsh; Hugo González; Noa Essengue; Daniel Theis; Semi Ojeleye
+mx_jogador_asia_eua
++u Kunishige Kamamoto|Kamamoto; Pak Doo-ik; Joe Gaetjens|Gaetjens; Johnny Warren; Maksim Shatskikh
++e Hwang In-beom; Cho Gue-sung; Hwang Ui-jo; Koo Ja-cheol; Lee Chung-yong; Park Chu-young; Lee Woon-jae; Lee Chun-soo; Hwang Sun-hong; Jo Hyeon-woo; Kim Young-gwon; Oh Hyeon-gyu; Paik Seung-ho; Ito Junya; Daizen Maeda|Maeda; Ayase Ueda; Morita; Itakura; Zion Suzuki; Kawashima; Hasebe; Osako; Inui; Shibasaki; Nakamura Keito; Keito Nakamura|Nakamura; Kawaguchi; Narazaki; Nakazawa; Endo Yasuhito; Inamoto; Takahara; Yanagisawa; Masami Ihara|Ihara; Alex Santos; Ruy Ramos; Marcus Tulio Tanaka; Tulio; Okubo; Usami; Kiyotake; Muto; Claudio Reyna|Reyna; Musah; Ricardo Pepi|Pepi; Brenden Aaronson|Aaronson; Antonee Robinson; Matt Turner; Zimmerman; Tim Ream|Ream; Chris Richards; Haji Wright; Josh Sargent; Wondolowski; Beckerman; Yedlin; Besler; Geoff Cameron; DaMarcus Beasley|Beasley; Onyewu; Bocanegra; Brian McBride|McBride; Brad Friedel|Friedel; Cobi Jones; Eric Wynalda|Wynalda; Tab Ramos; John Harkes; Marcelo Balboa; Tony Meola|Meola; Freddy Adu|Adu; Nagbe; Gyasi Zardes; Diego Luna; Malik Tillman; Cyle Larin|Larin; Tajon Buchanan; Stephen Eustáquio|Eustáquio; Atiba Hutchinson; Milan Borjan|Borjan; Dwayne De Rosario; De Rosario; Ismaël Koné; Alistair Johnston; Lucas Neill; Mark Bresciano|Bresciano; Emerton; John Aloisi|Aloisi; Mile Jedinak|Jedinak; Mathew Leckie|Leckie; Rogic; Harry Souttar|Souttar; Nestory Irankunda|Irankunda; Craig Goodwin; Mitchell Duke; Garang Kuol|Kuol; Behich; Hrustic; Culina; Grella; Chipperfield; Zelic; Chris Wood; Ryan Nelsen|Nelsen; Winston Reid; Wynton Rufer|Rufer; Shane Smeltz; Marko Stamenic; Ali Daei|Daei; Mahdavikia; Khodadad Azizi; Alireza Jahanbakhsh|Jahanbakhsh; Beiranvand; Javad Nekounam|Nekounam; Ghoochannejhad; Hashemian; Al-Owairan; Al-Jaber; Al-Dawsari; Al-Shehri; Al-Owais; Al-Deayea; Mohamed Al-Deayea; Al-Qahtani; Hassan Al-Haydos; Al-Haydos; Younis Mahmoud; Aymen Hussein; Ali Mabkhout|Mabkhout; Omar Al-Somah; Firas Al-Khatib; Musa Al-Taamari; Al-Taamari; Yazan Al-Naimat; Eldor Shomurodov|Shomurodov; Abdukodir Khusanov|Khusanov; Fayzullaev; Fan Zhiyi; Hao Haidong; Li Tie; Zheng Zhi; Shao Jiayi; Sunil Chhetri|Chhetri; Baichung Bhutia|Bhutia; Chanathip; Chanathip Songkrasin; Teerasil Dangda; Kiatisuk Senamuang; Nguyen Quang Hai; Jong Tae-se; Gilberto Mora; Paul Caligiuri; Eddie Johnson; Sebastian Berhalter
+mx_jogador_uruguaio
++u Isabelino Gradín|Gradín; Bengoechea|Pablo Bengoechea; Severino Varela; José Piendibene|Piendibene
++e Matías Vecino|Vecino; Nahitan Nández|Nández; De la Cruz; Matías Viña|Viña; Sergio Rochet|Rochet; Facundo Pellistri|Pellistri; Maxi Araújo; Jorge Fucile|Fucile; Mauricio Victorino|Victorino; Arévalo Ríos; Walter Gargano|Gargano; Cristhian Stuani|Stuani; Christian Stuani; Diego Laxalt|Laxalt; Gonzalo Carneiro; Sebastián Eguren|Eguren; Andrés Scotti|Scotti; Sebastián Fernández; Juan Castillo; Martín Campaña; Marcelo Zalayeta|Zalayeta; Fabián Carini|Carini; O'Neill; Gustavo Varela; Pablo García; Gonzalo Sorondo|Sorondo; Marcelo Romero; Gianni Guigou|Guigou; Gustavo Méndez; Pato Aguilera; De León; Rodolfo Rodríguez; Jorge Seré; Fernando Álvez|Álvez; José Oscar Herrera; Antonio Alzamendi|Alzamendi; Wilmar Cabrera; Jorge da Silva; Venancio Ramos; Víctor Diogo; Waldemar Victorino; Atilio Ancheta|Ancheta; Pablo Forlán; Luis Cubilla|Cubilla; Víctor Espárrago|Espárrago; Ildo Maneiro|Maneiro; Julio Montero Castillo; Roberto Matosas|Matosas; Juan Martín Mugica; Julio César Cortés; Roque Máspoli|Máspoli; Víctor Rodríguez Andrade; Rodríguez Andrade; Schubert Gambetta|Gambetta; Matías González; Eusebio Tejera|Tejera; Julio Pérez; Óscar Míguez|Míguez; Rubén Morán; José Santamaría; Juan Hohberg|Hohberg; Carlos Borges; Héctor Scarone|Scarone; José Nasazzi|Nasazzi; Pedro Cea; Pedro Petrone|Petrone; Santos Iriarte; Enrique Ballesteros; Lorenzo Fernández; Álvaro Gestido|Gestido; Ángel Romano; Atilio García; Pedro Virgilio Rocha; Juan Ramón Carrasco; Diego Aguirre; Agustín Canobbio|Canobbio; Giovanni González; Bruno Méndez; Santiago Bueno; Brian Ocampo; Agustín Álvarez Martínez; Emiliano Martínez; Federico Viñas|Viñas; Santiago Mele; Nicolás Marichal; Joaquín Piquerez|Piquerez; Gastón Silva; Camilo Cándido; Fernando Gorriarán; César Araújo; Emiliano Velázquez; Tabaré Viúdez|Viúdez
+mx_jogador_latino
++u Arsenio Erico|Erico; Mágico González|Jorge González; Lolo Fernández; Víctor Ugarte; Horacio Casarín|Casarín
++e Falcao García; Freddy Rincón|Rincón; Rafael Borré|Borré; Luis Muriel|Muriel; Cristian Zapata; Mario Yepes|Yepes; Óscar Córdoba; Faryd Mondragón|Mondragón; Andrés Escobar; Leonel Álvarez; Adolfo Valencia; Valenciano; Víctor Aristizábal|Aristizábal; Juan Pablo Ángel; Carlos Bacca|Bacca; Teo Gutiérrez; Fredy Guarín|Guarín; Camilo Zúñiga|Zúñiga; Pablo Armero|Armero; Juanfer Quintero|Quintero; Jefferson Lerma|Lerma; Mateus Uribe; Camilo Vargas; Yimmi Chará|Chará; Miguel Borja|Borja; Willington Ortiz; Arnoldo Iguarán|Iguarán; Alexis García; Luis Fernando Herrera; Claudio Bravo|Bravo; Charles Aránguiz|Aránguiz; Jean Beausejour|Beausejour; Marcelo Díaz; Matías Fernández; Humberto Suazo|Suazo; Mark González; David Pizarro; José Luis Sierra; Roberto Rojas; Carlos Caszely|Caszely; Leonel Sánchez; Jorge Toro; Carlos Reinoso|Reinoso; Ben Brereton; Erick Pulgar|Pulgar; Guillermo Maripán|Maripán; Gonzalo Jara; Eugenio Mena; Clarence Acuña; Teófilo Cubillas|Cubillas; Gianluca Lapadula|Lapadula; Pedro Gallese|Gallese; Luis Advíncula|Advíncula; Yoshimar Yotún|Yotún; Miguel Trauco|Trauco; Carlos Zambrano; Nolberto Solano|Solano; Héctor Chumpitaz|Chumpitaz; Hugo Sotil|Sotil; Perico León; Roberto Chale|Chale; Ramón Mifflin|Mifflin; Julio César Uribe; César Cueto|Cueto; José Velásquez; Juan Carlos Oblitas|Oblitas; Alberto Terry; Ramón Quiroga|Quiroga; Roberto Palacios; Piero Quispe; Carlos Gamarra|Gamarra; Francisco Arce|Arce; Santa Cruz; José Cardozo|Cardozo; Haedo Valdez; Lucas Barrios; Miguel Almirón|Almirón; Antonio Sanabria|Sanabria; Balbuena; Junior Alonso; Ángel Romero; Óscar Romero; Bobadilla; Mathías Villasanti|Villasanti; Celso Ayala; Roberto Acuña; Carlos Paredes; Carlos Bonet; Cristian Riveros|Riveros; Néstor Ortigoza|Ortigoza; Edgar Benítez; Romerito; Julio César Romero; Roberto Cabañas|Cabañas; Delio Toledo; Enrique Vera; Isidro Pitta; Iván Kaviedes|Kaviedes; Iván Hurtado|Hurtado; Alex Aguinaga|Aguinaga; Alberto Spencer; Edison Méndez; Christian Benítez; Chucho Benítez; Christian Noboa|Noboa; Carlos Tenorio|Tenorio; Walter Ayoví|Ayoví; Piero Hincapié|Hincapié; Willian Pacho|Pacho; Pervis Estupiñán|Estupiñán; Gonzalo Plata; Robert Arboleda|Arboleda; Michael Estrada; Hernán Galíndez|Galíndez; Alexander Domínguez; Guerrón; Miller Bolaños; Marco Etcheverry|Etcheverry; Platini Sánchez; Marcelo Martins; Jaime Moreno; Julio César Baldivieso|Baldivieso; Milton Melgar|Melgar; Carlos Trucco|Trucco; Ramiro Vaca; Juan Carlos Arce; Ronald Raldes|Raldes; Joaquín Botero; Luis Cristaldo; Salomón Rondón|Rondón; Juan Arango|Arango; Jefferson Savarino|Savarino; Oswaldo Vizcarrondo|Vizcarrondo; Darwin Machís|Machís; Roberto Rosales; Rafael Dudamel|Dudamel; Giancarlo Maldonado; Wuilker Faríñez|Faríñez; Rafael Romo; Chicharito Hernández; Jared Borgetti|Borgetti; Oribe Peralta; Dos Santos; Jonathan dos Santos; Andrés Guardado|Guardado; Héctor Moreno; Miguel Layún|Layún; Hirving Lozano|Lozano; Santiago Giménez|Giménez; Tecatito Corona; Jesús Corona; Carlos Salcido|Salcido; Gerardo Torrado; Ricardo Osorio; Osvaldo Sánchez; Ramón Ramírez; Luis García; García Aspe; Alberto García Aspe; Zague; Carlos Hermosillo|Hermosillo; Benjamín Galindo; Manuel Negrete|Negrete; Javier Aguirre; Tomás Boy; Enrique Borja; Antonio Carbajal|Carbajal; Paulo Wanchope|Wanchope; Celso Borges; Christian Bolaños; Rónald Gómez; Hernán Medford|Medford; Yeltsin Tejeda|Tejeda; Giancarlo González; Cristian Gamboa; Óscar Duarte; Marco Ureña|Ureña; Gabelo Conejo; Álvaro Saborío|Saborío; Maynor Figueroa|Figueroa; Alberth Elis|Elis; Emilio Izaguirre|Izaguirre; Noel Valladares|Valladares; Carlos Pavón|Pavón; Amado Guevara; Carlos Ruiz; Pescado Ruiz; Dely Valdés; Julio Dely Valdés; Jaime Penedo|Penedo; Felipe Baloy|Baloy; Adalberto Carrasquilla|Carrasquilla; Aníbal Godoy|Godoy; Ismael Díaz
+mx_jogador_holandes
++u Abe Lenstra; Faas Wilkes; Bep Bakhuys; Coen Moulijn
++e Andries Noppert; Michel Vorm; Gregory van der Wiel; Daryl Janmaat; Jeremain Lens; Leroy Fer; Jonathan de Guzmán; Jordy Clasie; Hans Hateboer; Owen Wijndal; Davy Pröpper; Jimmy Floyd Hasselbaink; Arthur Numan; Ed de Goey; Jan Wouters; Rob Witschge; Richard Witschge; Gerald Vanenburg; Arnold Mühren; John van 't Schip; Wim Jansen; Willem van Hanegem; Ernie Brandts; Barry Hulshoff; Sjaak Swart; Frits Bakhuys; Eddy Pieters Graafland; Kees Rijvers; Jan Peters; Piet Schrijvers; Kees Kist; Theo de Jong; Rinus Israël; Simon Tahamata; Jorrel Hato; Joshua Zirkzee; Crysencio Summerville; Wilfred Bouma; Kevin Hofland; Denny Landzaat; Hedwiges Maduro; Stijn Schaars; Edson Braafheid; Royston Drenthe; Urby Emanuelson; Vincent Janssen; Bas Dost; Karim Rekik; Terence Kongolo; Paul Verhaegh; Joël Veltman; Tyrell Malacia
+mx_jogador_portugues
++u Matateu; Cavém; Jesus Correia; Alexandre Baptista
++e José Sá; Quim; José Bosingwa|Bosingwa; João Pereira; Nélson Semedo; Mário Rui; Miguel Veloso; João Mário; André Gomes; Pizzi; Gelson Martins; Boa Morte; Luís Boa Morte; João Vieira Pinto; Capucho; Paulo Bento; Jorge Cadete; Hugo Leal; Rui Jordão; Nené; António Sousa; Diamantino; Jaime Graça; José Pereira; Vasques; Artur Jorge; Artur Correia; Eurico Gomes; Lima Pereira; Álvaro Magalhães; António Veloso; Vítor Paneira; Zé Castro; Rúben Amorim; Manuel Fernandes; Carlos Martins; Rafa Silva; Ivan Cavaleiro; Trincão|Francisco Trincão; Nuno Santos; Toti Gomes; Renato Veiga; Samú Costa; Carlos Forbs; Geovany Quenda; Rodrigo Mora; Tiago Djaló; Domingos Duarte; Tomás Araújo; Rui Silva; Ricardo Velho; Daniel Podence|Podence; Marco Caneira|Caneira; Pedro Barbosa; Luís Vidigal|Vidigal; Pedro Mendes
+mx_jogador_frances
++u Lucien Laurent; Étienne Mattler|Mattler; Roger Piantoni|Piantoni
++e Laurent Blanc|Blanc; Christophe Dugarry|Dugarry; Guivarc'h; Christian Karembeu|Karembeu; Frank Leboeuf|Leboeuf; Diomède; Boghossian; Candela; Sylvain Wiltord|Wiltord; Johan Micoud|Micoud; Corentin Tolisso|Tolisso; Thomas Lemar|Lemar; Nabil Fekir|Fekir; Thauvin; Areola; Presnel Kimpembe|Kimpembe; Adil Rami|Rami; Benjamin Mendy; Sidibé; Steven Nzonzi|Nzonzi; Lucas Digne|Digne; Jonathan Clauss|Clauss; Wesley Fofana|Fofana; Veretout; Moussa Diaby|Diaby; Zaïre-Emery; Kalulu; Lacroix; Mateta; Akliouche; Brice Samba; Lucas Chevalier|Chevalier; Badiashile; Disasi; Mattéo Guendouzi|Guendouzi; Moussa Sissoko|Sissoko; Yohan Cabaye|Cabaye; Bacary Sagna|Sagna; Laurent Koscielny|Koscielny; Christophe Jallet|Jallet; Schneiderlin; Samir Nasri|Nasri; Ben Arfa; Yoann Gourcuff|Gourcuff; William Gallas|Gallas; Sébastien Squillaci|Squillaci; Jérémy Toulalan|Toulalan; Abou Diaby; Mathieu Valbuena|Valbuena; Sidney Govou|Govou; Djibril Cissé|Cissé; Gaël Clichy|Clichy; Réveillère; Louis Saha|Saha; Willy Sagnol|Sagnol; Jean-Alain Boumsong|Boumsong; Mikaël Silvestre|Silvestre; Givet; Grégory Coupet|Coupet; Mickaël Landreau|Landreau; Vikash Dhorasoo|Dhorasoo; Chimbonda; Loïc Rémy|Rémy; Mathieu Debuchy|Debuchy; Jérémy Ménez|Ménez; M'Vila; Philippe Mexès|Mexès; Mamadou Sakho|Sakho; Laporte; Ntep; Kurt Zouma|Zouma; Lenglet; Ndombele; Houssem Aouar|Aouar; Ben Yedder; Alain Giresse|Giresse; Jean Tigana|Tigana; Dominique Rocheteau|Rocheteau; Maxime Bossis|Bossis; Patrick Battiston|Battiston; Manuel Amoros|Amoros; Marius Trésor|Trésor; Bernard Genghini|Genghini; Ettori; Joël Bats|Bats; Bruno Bellone|Bellone; Yannick Stopyra|Stopyra; Bernard Lacombe|Lacombe; Gérard Janvion|Janvion; Jean Vincent; Robert Jonquet|Jonquet; Penverne; Kaelbel; Jean-Michel Larqué|Larqué; Dominique Bathenay|Bathenay; Hervé Revelli|Revelli; Ben Barek; Larbi Ben Barek; Delfour; Alex Thépot|Thépot; Basile Boli|Boli; Jocelyn Angloma|Angloma; Franck Sauzée|Sauzée; Vincent Guérin; Bruno Martini; Le Guen; Paul Le Guen; Alain Roche; Di Meco; Lamouchi; Patrice Loko|Loko; Pedros; Nicolas Ouédec|Ouédec; Jérôme Leroy; Jérôme Rothen|Rothen; Benoît Pedretti|Pedretti; Steve Marlet|Marlet; Luyindula; Ludovic Giuly|Giuly; Éric Carrière; Dacourt; Wahi; Terrier; Boubacar Kamara|Kamara; Truffert; Jean-Clair Todibo|Todibo; Nordi Mukiele|Mukiele; Caqueret
+mx_jogador_espanhol
++u Estanislao Basora|Basora; Isidro Lángara|Lángara; Jacinto Quincoces|Quincoces
++e Joan Capdevila|Capdevila; Álvaro Arbeloa|Arbeloa; Jesús Navas|Navas; Marcos Llorente|Llorente; Carlos Marchena|Marchena; Víctor Valdés|Valdés; Saúl; Morata; Azpilicueta; Iago Aspas|Aspas; Fabián; Le Normand; Grimaldo; Álex Baena|Baena; Fermín; Eric García; Alejandro Balde|Balde; Casadó; David Raya|Raya; Joan García; Pedro Porro|Porro; Dani Vivian|Vivian; Bryan Zaragoza; Ayoze Pérez; Samu Aghehowa; Samu; Robert Sánchez; Marc Bartra|Bartra; Íñigo Martínez; Sergi Roberto; Sergio Canales|Canales; Iker Muniain|Muniain; Aritz Aduriz|Aduriz; Vicente Rodríguez; Rubén Baraja|Baraja; David Albelda|Albelda; Juan Carlos Valerón|Valerón; Joseba Etxeberria|Etxeberria; Pep Guardiola|Guardiola; Michel Salgado|Salgado; Iván Helguera|Helguera; Guti; Alfonso Pérez; Caminero; Abelardo Fernández; Sergi; José Mari Bakero|Bakero; Txiki Begiristain|Begiristain; Andoni Goikoetxea|Goikoetxea; Rafael Gordillo|Gordillo; Manolo Sanchís|Sanchís; Quini; Luis Arconada|Arconada; Satrústegui; Ricardo Zamora|Zamora; López Ufarte; Alexanko; Víctor Muñoz; Juan Señor; Rubén Cano; Pirri; Amancio; Amancio Amaro; Francisco Gento; Luis Suárez Miramontes; José Ángel Iribar|Iríbar; Josep Fusté|Fusté; Carles Rexach|Rexach; Juan Manuel Asensi; Migueli; Gárate; Luis Aragonés|Aragonés; Telmo Zarra|Zarra; Piru Gaínza|Gaínza; Antoni Ramallets|Ramallets; Joan Segarra|Segarra; Biosca; Josep Samitier|Samitier; Gorostiza; Marcos Senna|Senna; Dani Güiza|Güiza; Rubén de la Red; De la Red; Andrés Palop|Palop; Albert Riera|Riera; José Antonio Reyes|Reyes; Raúl Tamudo|Tamudo; Diego Tristán|Tristán; Enrique Romero; Sergio González; Mariano Pernía|Pernía; Vitolo; Sergi Darder; Asier Illarramendi|Illarramendi; Álvaro Negredo|Negredo; Roberto Soldado|Soldado; Michu; Kepa; Marcos Alonso; Reguilón; Óscar Mingueza|Mingueza; Bryan Gil; Brahim Díaz; Paco Alcácer|Alcácer; Pablo Sarabia|Sarabia; José Gayà|Gayà; Carlos Soler|Soler; Diego Llorente; Hugo Guillamón; Álex Remiro|Remiro
+mx_jogador_italiano
++u Gino Colaussi|Colaussi; Valerio Bacigalupo|Bacigalupo; Ezio Loik|Loik; Amedeo Biavati|Biavati
++e Pirlo; Simone Inzaghi; Gianluca Zambrotta|Zambrotta; Mauro Camoranesi|Camoranesi; Simone Perrotta|Perrotta; Vincenzo Iaquinta|Iaquinta; Alberto Gilardino|Gilardino; Andrea Barzagli|Barzagli; Zaccardo; Massimo Oddo|Oddo; Angelo Peruzzi|Peruzzi; Marco Tardelli|Tardelli; Antonio Cabrini|Cabrini; Alessandro Altobelli|Altobelli; Francesco Graziani|Graziani; Oriali; Fulvio Collovati|Collovati; Giuseppe Bergomi|Bergomi; Giancarlo Antognoni|Antognoni; Franco Causio|Causio; Daniele Massaro|Massaro; Sandro Mazzola|Mazzola; Tarcisio Burgnich|Burgnich; Angelo Domenghini|Domenghini; Roberto Boninsegna|Boninsegna; De Sisti; Bertini; Rosato; Enrico Albertosi|Albertosi; Silvio Piola|Piola; Giovanni Ferrari; Raimundo Orsi; Angelo Schiavio|Schiavio; Luis Monti; Gianpiero Combi|Combi; Olivieri; Andreolo; Giampiero Boniperti|Boniperti; Giuseppe Giannini|Giannini; Roberto Donadoni|Donadoni; Carlo Ancelotti|Ancelotti; De Napoli; Riccardo Ferri; De Agostini; Pietro Vierchowod|Vierchowod; Aldo Serena; Nicola Berti; Gianluca Pagliuca|Pagliuca; Demetrio Albertini|Albertini; Giuseppe Signori|Signori; Pierluigi Casiraghi|Casiraghi; Mauro Tassotti|Tassotti; Benarrivo; Apolloni; Evani; Luca Marchegiani|Marchegiani; Fabrizio Ravanelli|Ravanelli; Di Livio; Di Matteo; Roberto Di Matteo; Di Biagio; Luigi Di Biagio; Moriero; Gianluca Pessotto|Pessotto; Moreno Torricelli|Torricelli; Francesco Toldo|Toldo; Christian Panucci|Panucci; Iuliano; Marco Delvecchio|Delvecchio; Damiano Tommasi|Tommasi; Cristiano Doni; Di Vaio; Marco Di Vaio; Miccoli; Favalli; Alberto Aquilani|Aquilani; Massimo Ambrosini|Ambrosini; Fabio Quagliarella|Quagliarella; Borriello; Andrea Belotti|Belotti; Leonardo Spinazzola|Spinazzola; Alessandro Florenzi|Florenzi; Di Lorenzo; Matteo Pessina|Pessina; Domenico Berardi|Berardi; Federico Bernardeschi|Bernardeschi; Francesco Acerbi|Acerbi; Emerson Palmieri; Bryan Cristante|Cristante; Rafael Tolói|Toloi; Salvatore Sirigu|Sirigu; Meret; Giacomo Raspadori|Raspadori; Gianluca Scamacca|Scamacca; Federico Dimarco|Dimarco; Riccardo Calafiori|Calafiori; Davide Frattesi|Frattesi; Nicolò Zaniolo|Zaniolo; Moise Kean|Kean; Lorenzo Pellegrini; Buongiorno; Gianluca Mancini; Matteo Darmian|Darmian; Bellanova; Cambiaso; Mattia Zaccagni|Zaccagni; Guglielmo Vicario|Vicario; Destiny Udogie|Udogie; Samuele Ricci; Orsolini; Matteo Politano|Politano; Lorenzo Lucca; Pio Esposito; Claudio Marchisio|Marchisio; Riccardo Montolivo|Montolivo; Thiago Motta; Balzaretti; Christian Maggio; Ignazio Abate; Emanuele Giaccherini|Giaccherini; De Sciglio; Mattia De Sciglio; Antonio Candreva|Candreva; Parolo; Graziano Pellè|Pellè; Simone Zaza|Zaza; Angelo Ogbonna|Ogbonna; Domenico Criscito|Criscito; Simone Pepe; Giampaolo Pazzini|Pazzini; Palombo; De Sanctis; Morgan De Sanctis; Giuseppe Rossi; Davide Santon; Legrottaglie; Andrea Dossena; Roberto Bettega|Bettega; Fabio Capello; Giorgio Chinaglia|Chinaglia; Pietro Anastasi|Anastasi; Paolo Pulici|Pulici; Armando Picchi; Giacomo Bulgarelli|Bulgarelli; Giovanni Trapattoni; Omar Sívori|Sivori; Roberto Pruzzo|Pruzzo; Di Bartolomei; Agostino Di Bartolomei; Salvatore Bagni|Bagni; Galderisi; Stefano Tacconi|Tacconi; Giovanni Galli; Filippo Galli; Evaristo Beccalossi|Beccalossi; Pietro Paolo Virdis|Virdis; Gianluigi Lentini|Lentini; Stefano Eranio|Eranio; Protti; Dario Hübner|Hübner; Cristiano Lucarelli|Lucarelli; Di Canio; Paolo Di Canio; Gabetto
+mx_jogador_ingles
++u Wilf Mannion|Mannion; Steve Bloomer|Bloomer; Vivian Woodward; Eddie Hapgood|Hapgood
++e Rio Ferdinand|Ferdinand; Phil Neville|Neville; Owen Hargreaves|Hargreaves; Peter Crouch|Crouch; Theo Walcott|Walcott; Emile Heskey|Heskey; Jermain Defoe|Defoe; Michael Carrick|Carrick; Jamie Carragher|Carragher; Wright-Phillips; James Milner|Milner; Gareth Barry|Barry; Robert Green; Matthew Upson|Upson; Stewart Downing|Downing; Darren Bent; Danny Welbeck|Welbeck; Daniel Sturridge|Sturridge; Jack Wilshere|Wilshere; Jordan Henderson|Henderson; Gary Cahill|Cahill; Phil Jagielka|Jagielka; Leighton Baines|Baines; Chris Smalling|Smalling; Adam Lallana|Lallana; Ross Barkley|Barkley; Dele Alli|Alli; Eric Dier|Dier; Kieran Trippier|Trippier; Jesse Lingard|Lingard; Loftus-Cheek; Fabian Delph|Delph; Danny Rose; Mason Mount|Mount; Ben Chilwell|Chilwell; Tyrone Mings|Mings; Conor Coady|Coady; Calvert-Lewin; Aaron Ramsdale|Ramsdale; Nick Pope; Dean Henderson; James Maddison|Maddison; Conor Gallagher|Gallagher; Callum Wilson; Marc Guéhi|Guéhi; Ezri Konsa|Konsa; Kobbie Mainoo|Mainoo; Eberechi Eze|Eze; Ollie Watkins|Watkins; Ivan Toney|Toney; Jarrod Bowen|Bowen; Adam Wharton|Wharton; Levi Colwill|Colwill; Noni Madueke|Madueke; Lewis-Skelly; Curtis Jones; Tino Livramento|Livramento; Dan Burn; Djed Spence; O'Reilly; Dominic Solanke|Solanke; Danny Ings|Ings; Fikayo Tomori|Tomori; Mason Greenwood|Greenwood; Bobby Charlton|Charlton; Geoff Hurst|Hurst; Nobby Stiles|Stiles; George Cohen|Cohen; Jimmy Greaves|Greaves; Tom Finney|Finney; Nat Lofthouse|Lofthouse; Stan Mortensen|Mortensen; Tommy Lawton|Lawton; Johnny Haynes|Haynes; Jackie Milburn|Milburn; Raich Carter; Kevin Keegan|Keegan; Trevor Brooking|Brooking; Peter Shilton|Shilton; Bryan Robson|Robson; Glenn Hoddle|Hoddle; Chris Waddle|Waddle; Peter Beardsley|Beardsley; Stuart Pearce|Pearce; Mark Wright; Paul Parker; David Platt|Platt; Trevor Steven; Kenny Sansom|Sansom; Ray Wilkins|Wilkins; Trevor Francis; Tony Woodcock|Woodcock; Phil Neal; Phil Thompson; Colin Bell; Francis Lee; Allan Clarke; Martin Chivers; Alan Mullery; Terry Cooper; Peter Bonetti|Bonetti; Steve McManaman|McManaman; Teddy Sheringham|Sheringham; Darren Anderton|Anderton; Robbie Fowler|Fowler; Le Tissier; Gareth Southgate|Southgate; Graeme Le Saux; Le Saux; Martin Keown|Keown; David Batty|Batty; Kieron Dyer|Dyer; Danny Mills; Trevor Sinclair; Darius Vassell|Vassell; Nigel Martyn|Martyn; Danny Murphy; Jonathan Woodgate|Woodgate; Alan Smith; Lee Bowyer|Bowyer; Chris Sutton|Sutton; Dion Dublin; Stan Collymore|Collymore; Nick Barmby|Barmby; Tim Flowers; Jamie Redknapp|Redknapp; Rob Jones; Rodney Marsh; Stan Bowles; Tony Currie; Malcolm Macdonald; Peter Osgood|Osgood; Steve Coppell|Coppell; Mark Hateley|Hateley; Tony Cottee; Joe Gomez; Harry Winks|Winks; James Ward-Prowse; Ward-Prowse; Nathan Redmond; Tom Heaton; Fraser Forster|Forster; Rickie Lambert; Jay Rodriguez; Jermaine Jenas|Jenas; Michael Dawson; Joleon Lescott|Lescott; Oxlade-Chamberlain; Tom Cleverley|Cleverley; Jack Butland|Butland; Ryan Bertrand|Bertrand; Nathaniel Clyne|Clyne; Danny Drinkwater|Drinkwater; Cliff Bastin|Bastin; Frank Swift; Bert Williams; Alf Ramsey|Ramsey
+mx_jogador_boca_river
++u Américo Tesoriere|Tesoriere; Carlos Peucelle|Peucelle; Domingo Tarasconi|Tarasconi; Jaime Sarlanga|Sarlanga
++e Sebastián Battaglia|Battaglia; Barros Schelotto; Hugo Ibarra; Rodolfo Arruabarrena|Arruabarrena; Pato Abbondanzieri|Abbondanzieri; Rolando Schiavi|Schiavi; Nicolás Burdisso|Burdisso; Raúl Cascini|Cascini; Diego Cagna|Cagna; José Basualdo|Basualdo; Iarley; Fernando Gago|Gago; Federico Insúa|Insúa; Jesús Dátolo|Dátolo; Ever Banega|Banega; Paletta; Mauro Boselli|Boselli; Lucas Viatri|Viatri; Walter Erviti|Erviti; Agustín Orión|Orión; Santiago Silva; Cristian Erbes|Erbes; Pablo Ledesma; Jonathan Calleri|Calleri; Cristian Pavón|Pavón; Nahitan Nández|Nández; Darío Benedetto|Benedetto; Ramón Ábila|Ábila; Wanchope Ábila; Esteban Andrada; Agustín Rossi; Carlos Izquierdoz|Izquierdoz; Frank Fabra|Fabra; Luis Advíncula|Advíncula; Marcos Rojo|Rojo; Colo Barco; Edinson Cavani|Cavani; Chiquito Romero; Exequiel Zeballos|Zeballos; Miguel Merentiel|Merentiel; Milton Giménez; Marchesín; Mauro Zárate; De Rossi; Daniele De Rossi; Dani Osvaldo; Eduardo Salvio|Salvio; Leonardo Jara; Roberto Mouzo|Mouzo; Rubén Suñé|Suñé; Mastrángelo|Ernesto Mastrángelo; Antonio Rattín|Rattín; Antonio Roma; Silvio Marzolini|Marzolini; Rojitas; Paulo Valentim|Valentim; Orlando Peçanha; Roberto Cherro|Cherro; Francisco Varallo|Varallo; Pancho Varallo; Mario Boyé; Lazzatti; Pescia; Miguel Brindisi|Brindisi; Oscar Ruggeri|Ruggeri; Ricardo Gareca|Gareca; Navarro Montoya; Mono Navarro Montoya; Alberto Márcico|Márcico; Diego Latorre|Latorre; Juan Simón; Juan Sebastián Verón|Verón; Kily González; Manteca Martínez; Sergio Martínez; Nolberto Solano; Domingos da Guia; Heleno de Freitas; Adolfo Pedernera|Pedernera; Félix Loustau|Loustau; Juan Carlos Muñoz; Bernabé Ferreyra; Omar Sívori|Sívori; Pipo Rossi; Walter Gómez; Daniel Onega|Onega; Luis Artime|Artime; Pato Fillol|Fillol; Roberto Perfumo|Perfumo; Norberto Alonso; Beto Alonso; J.J. López; Oscar Ortiz; Mario Kempes|Kempes; Alberto Tarantini|Tarantini; Morresi; Antonio Alzamendi|Alzamendi; Nery Pumpido|Pumpido; Roque Alfaro; Américo Gallego; Juan Gilberto Funes; Troglio; Sergio Goycochea|Goycochea; Leonardo Astrada|Astrada; Hernán Díaz; Burrito Ortega|Ortega; Matías Almeyda|Almeyda; Celso Ayala; Sergio Berti; Mono Burgos; Juan Pablo Sorín|Sorín; Ramón Medina Bello; Juan Pablo Ángel; Yepes; D'Alessandro; Fernando Cavenaghi|Cavenaghi; Mascherano; Martín Demichelis|Demichelis; Lucho González; Maxi López; Esteban Cambiasso|Cambiasso; Eduardo Coudet|Coudet; Chacho Coudet; Falcao García; Radamel Falcao|Falcao; Gonzalo Higuaín|Higuaín; Alexis Sánchez; Fernando Belluschi|Belluschi; Leonardo Ponzio|Ponzio; Loco Abreu; Diego Buonanotte|Buonanotte; Erik Lamela|Lamela; Mariano Pavone; Juan Pablo Carrizo; David Trezeguet|Trezeguet; Chori Domínguez; Marcelo Barovero|Barovero; Funes Mori; Ramiro Funes Mori; Jonatan Maidana|Maidana; Gabriel Mercado; Leonel Vangioni|Vangioni; Matías Kranevitter|Kranevitter; Carlos Sánchez; Ariel Rojas; Leonardo Pisculichi|Pisculichi; Teo Gutiérrez; Lucas Alario|Alario; Sebastián Driussi|Driussi; Gonzalo Montiel|Montiel; Javier Pinola|Pinola; Martínez Quarta; Juanfer Quintero; Lucas Pratto|Pratto; Ignacio Scocco|Scocco; Santos Borré; Rafael Santos Borré; Matías Suárez; De la Cruz; Robert Rojas; Agustín Palavecino|Palavecino; Braian Romero; Lucas Beltrán; Esequiel Barco; Pablo Solari; Facundo Colidio|Colidio; Diablito Echeverri|Echeverri; Manuel Lanzini|Lanzini; Germán Pezzella|Pezzella; Maximiliano Meza; Rodrigo Aliendro; Salomón Rondón; Delem; Leandro Marín; Bruno Zuculini|Zuculini; Chiarini
+mx_jogador_arsenal
++u Herbie Roberts; Cliff Bastin; Eddie Hapgood
++e Emmanuel Petit|Petit; Nicolas Anelka|Anelka; Sylvain Wiltord|Wiltord; Jens Lehmann|Lehmann; Alexander Hleb|Hleb; Mathieu Flamini|Flamini; Clichy; William Gallas|Gallas; Bacary Sagna|Sagna; Alex Song|Song; Thomas Vermaelen|Vermaelen; Fabiański; Arteta; Cech; Nacho Monreal|Monreal; Elneny; Iwobi; Welbeck; Mustafi; David Luiz; Pépé; Bernd Leno|Leno; Smith Rowe; Takehiro Tomiyasu|Tomiyasu; Aaron Ramsdale|Ramsdale; Lewis-Skelly; Ethan Nwaneri|Nwaneri; Noni Madueke|Madueke; Willian; Cedric; Eddie Nketiah|Nketiah; Kiwior; Marquinhos; André Santos; Edu Gaspar; José Antonio Reyes|Reyes; Bentley; Martin Keown|Keown; Lee Dixon|Dixon; Nigel Winterburn|Winterburn; Steve Bould|Bould; Ray Parlour|Parlour; Paul Merson|Merson; David Rocastle|Rocastle; Liam Brady|Brady; Frank McLintock|McLintock; O'Leary; Frank Stapleton; Malcolm Macdonald; Alan Ball; Alan Sunderland; Kenny Sansom; George Armstrong; Nicklas Bendtner|Bendtner; Chamakh; Gervinho; Lukas Podolski|Podolski; Sanogo; Ospina; Oxlade-Chamberlain|Chamberlain; Djourou; Senderos; Squillaci; Abou Diaby|Diaby; Aliadière; Park Chu-young; Benayoun; Debuchy; Holding; Chambers; Guendouzi; Torreira; Ceballos; Pablo Marí|Mari; Willock; Maitland-Niles; Kolasinac; Mkhitaryan; Sokratis; Lichtsteiner; Almunia; Mannone; Anders Limpar|Limpar; Davor Šuker|Suker; Van Bronckhorst; Grimandi; Luzhny; Manninger; Upson; Jeffers; Pascal Cygan|Cygan; Sterling; Kepa; Hincapié; Mosquera; Nørgaard
+mx_jogador_chelsea
++u Bobby Tambling|Tambling; Roy Bentley; Charlie Cooke
++e Damien Duff|Duff; William Gallas|Gallas; Salomon Kalou|Kalou; José Bosingwa|Bosingwa; Alex; Gary Cahill|Cahill; Victor Moses|Moses; Batshuayi; Álvaro Morata|Morata; Kepa; Tammy Abraham|Abraham; Édouard Mendy|Mendy; Raheem Sterling|Sterling; Kalidou Koulibaly|Koulibaly; João Félix; Nicolas Jackson|Jackson; Nkunku; Gallagher; Robert Sánchez|Sánchez; Disasi; Badiashile; Wesley Fofana|Fofana; Malo Gusto|Gusto; Noni Madueke|Madueke; Lavia; Pedro Neto|Neto; Dewsbury-Hall; Andrey Santos; Liam Delap|Delap; Jamie Gittens|Gittens; Garnacho; Essugo; Ruud Gullit|Gullit; Dennis Wise|Wise; Marcel Desailly|Desailly; Frank Leboeuf|Leboeuf; Dan Petrescu|Petrescu; Gus Poyet|Poyet; Zenden; Carlo Cudicini|Cudicini; De Goey; Le Saux; Melchiot; Babayaro; Huth; Hernán Crespo|Crespo; Verón; Quaresma; Filipe Luís; Lucas Piazon; Nathan; Kenedy; Alexandre Pato|Pato; Falcao García; Falcao; Eto'o; Demba Ba; Schürrle; Marin; Salah; De Bruyne; Sturridge; Benayoun; Zhirkov; Juliano Belletti|Belletti; Tiago; Maniche; Mateja Kežman|Kezman; Smertin; Wayne Bridge|Bridge; Shaun Wright-Phillips; Wright-Phillips; Peter Osgood|Osgood; Peter Bonetti|Bonetti; Pat Nevin|Nevin; Pierre-Emerick Aubameyang|Aubameyang; Zakaria; Drinkwater; Bakayoko; Zappacosta; Emerson Palmieri; Barkley; Andreas Christensen|Christensen; Musonda; Begović; Schwarzer; Loïc Rémy|Rémy; Zouma; Baba Rahman; Van Ginkel; Ampadu; Loftus-Cheek; Hudson-Odoi; Trevoh Chalobah|Chalobah; Sarr; Deivid Washington; Ângelo; Renato Veiga; Jadon Sancho|Sancho; Petrović; Jørgensen
+mx_jogador_liverpool
++u Billy Liddell|Liddell; Elisha Scott; Ronnie Whelan
++e Ian Rush|Rush; Michael Owen|Owen; Raheem Sterling|Sterling; Dirk Kuyt|Kuyt; Jerzy Dudek|Dudek; Sami Hyypiä|Hyypiä; Daniel Agger|Agger; Martin Škrtel|Skrtel; Dietmar Hamann|Hamann; Vladimír Šmicer|Smicer; Baroš; Emile Heskey|Heskey; Steve McManaman|McManaman; Jamie Redknapp|Redknapp; John Barnes|Barnes; Peter Beardsley|Beardsley; John Aldridge|Aldridge; Molby; Alan Hansen|Hansen; Mark Lawrenson|Lawrenson; Bruce Grobbelaar|Grobbelaar; Graeme Souness|Souness; Kevin Keegan|Keegan; Toshack; Ray Clemence|Clemence; Ian Callaghan|Callaghan; St John; Ian St John; Steve Heighway; Phil Thompson; Terry McDermott; Ray Kennedy; Alan Kennedy; Craig Johnston; Fábio Aurélio|Aurélio; Diego Cavalieri; Doni; Ryan Babel|Babel; Peter Crouch|Crouch; Craig Bellamy|Bellamy; Yossi Benayoun|Benayoun; Jermaine Pennant|Pennant; Robbie Keane|Keane; Alberto Aquilani|Aquilani; Joe Cole; Konchesky; Downing; Charlie Adam; Joe Allen; Mamadou Sakho|Sakho; Simon Mignolet|Mignolet; Balotelli; Adam Lallana|Lallana; Markovic; Clyne; Ings; Klavan; Naby Keïta|Keita; Oxlade-Chamberlain; Solanke; Joe Gomez|Gomez; Tsimikas; Minamino; Darwin Núñez|Núñez; Wataru Endo|Endo; Harvey Elliott|Elliott; Conor Bradley|Bradley; Quansah; Caoimhín Kelleher|Kelleher; Adrián; Giorgi Mamardashvili|Mamardashvili; Leoni; Arthur; Arthur Melo; Josemi; Morientes; Djibril Cissé|Cissé; Traoré; Momo Sissoko|Sissoko; Finnan; Arbeloa; Harry Kewell|Kewell; El Hadji Diouf; Biscan; Babbel; Stéphane Henchoz|Henchoz; Ziege; Westerveld; Jari Litmanen|Litmanen; Patrik Berger|Berger; Stan Collymore|Collymore; McAteer; David James; Kvarme; Dean Saunders|Saunders; Ray Houghton|Houghton; Beglin
+mx_jogador_man_city
++u Eric Brook; Paul Dickov|Dickov; Joe Corrigan|Corrigan
++e De Bruyne; Kyle Walker|Walker; John Stones|Stones; Joleon Lescott|Lescott; Craig Bellamy|Bellamy; Wayne Bridge|Bridge; Vieira; Jesús Navas|Navas; Stevan Jovetić|Jovetić; Negredo; Eliaquim Mangala|Mangala; Wilfried Bony|Bony; Fabian Delph|Delph; Benjamin Mendy|Mendy; Zinchenko; Eric García; Angeliño; Matheus Nunes|Nunes; Oscar Bobb|Bobb; O'Reilly; Donnarumma; Aït-Nouri; Cole Palmer|Palmer; Claudio Bravo|Bravo; Willy Caballero|Caballero; Pantilimon; Nicky Weaver|Weaver; Richard Dunne|Dunne; Distin; Wright-Phillips|Phillips; Shaun Goater|Goater; Uwe Rösler|Rosler; Niall Quinn|Quinn; David White; Mike Summerbee|Summerbee; Dennis Tueart|Tueart; Denis Law; Peter Doherty; Robbie Fowler|Fowler; Peter Schmeichel|Schmeichel; Kasper Schmeichel; Petrov; Benjani; Corluka; Santa Cruz; Stephen Ireland|Ireland; George Weah|Weah; Ali Benarbia|Benarbia; Eyal Berkovic|Berkovic; Scott Sinclair|Sinclair; Joey Barton|Barton; Hamann; Jérôme Boateng|Boateng; Savić; Sylvinho; Geovanni; Gláuber; Douglas Luiz; Jack Rodwell|Rodwell; Scott Carson|Carson; Frank Swift; Tommy Johnson; Tony Book; Asa Hartford; Brian Kidd
+mx_jogador_man_united
++u Jack Rowley; Johnny Carey; Nobby Stiles|Stiles
++e Rio Ferdinand|Ferdinand; Roy Keane|Keane; Bobby Charlton|Charlton; Dwight Yorke|Yorke; Teddy Sheringham|Sheringham; Jaap Stam|Stam; Gary Neville|Neville; Denis Irwin|Irwin; Nicky Butt|Butt; Darren Fletcher|Fletcher; Rafael; Fábio; O'Shea; Louis Saha|Saha; Diego Forlán|Forlán; Kleberson; Barthez; Tim Howard|Howard; Chris Smalling|Smalling; Antonio Valencia|Valencia; Welbeck; Kagawa; Radamel Falcao|Falcao; Ander Herrera|Herrera; Marcos Rojo|Rojo; Luke Shaw|Shaw; Memphis Depay|Depay; Darmian; Romero; Bailly; Daniel James; Ighalo; Van de Beek; Alex Telles|Telles; Mason Greenwood|Greenwood; Malacia; Weghorst; Mason Mount|Mount; Amrabat; Amad; De Ligt; Mazraoui; Leny Yoro|Yoro; Dorgu; Matheus Cunha|Cunha; Bryan Mbeumo|Mbeumo; Lammens; Andreas Pereira; Dean Henderson|Henderson; Bryan Robson|Robson; Mark Hughes|Hughes; Paul Ince|Ince; Andrei Kanchelskis|Kanchelskis; Lee Sharpe|Sharpe; Gary Pallister|Pallister; Paul Parker; Brian McClair|McClair; Norman Whiteside|Whiteside; Gordon Strachan|Strachan; Paul McGrath|McGrath; Dennis Viollet; Bill Foulkes|Foulkes; Harry Gregg; Alex Stepney|Stepney; Pat Crerand|Crerand; Brian Kidd; Tony Dunne; Shay Brennan; Lou Macari|Macari; Steve Coppell|Coppell; Joe Jordan; Martin Buchan|Buchan; Ray Wilkins; Jesper Blomqvist|Blomqvist; Ronny Johnsen; Mikaël Silvestre|Silvestre; Laurent Blanc|Blanc; Gabriel Heinze|Heinze; Alan Smith; Bellion; Kieran Richardson; Darron Gibson; Federico Macheda|Macheda; Obertan; Michael Owen|Owen; Henrik Larsson|Larsson; Owen Hargreaves|Hargreaves; Kuszczak; Mark Bosnich|Bosnich; Massimo Taibi|Taibi; Karel Poborský|Poborsky; Jordi Cruyff|Cruyff; Adnan Januzaj|Januzaj; Zaha; Buttner; Billy Meredith|Meredith
+mx_jogador_tottenham
++u Ted Ditchburn; Cliff Jones; Clive Allen
++e Kane; Dele Alli|Alli; Eriksen; Mousa Dembélé|Dembélé; Lucas Moura|Moura; Emerson; Aurier; Matt Doherty|Doherty; Pape Matar Sarr|Sarr; Palhinha; Kevin Danso|Danso; Vušković; Robbie Keane; Kranjčar; Adebayor; Sigurdsson; Holtby; Brad Friedel|Friedel; William Gallas|Gallas; Corluka; Michael Dawson|Dawson; Chimbonda; Zokora; Kanouté; Ricky Villa|Villa; Dave Mackay|Mackay; Alan Gilzean|Gilzean; Alan Mullery|Mullery; Pat Jennings|Jennings; Martin Chivers|Chivers; Martin Peters; Steve Perryman|Perryman; Steve Archibald|Archibald; Garth Crooks|Crooks; Gary Mabbutt|Mabbutt; Ray Clemence|Clemence; Nicky Barmby|Barmby; Chris Armstrong; Dumitrescu; Steffen Iversen|Iversen; Steffen Freund|Freund; Ziege; Redknapp; Sergei Rebrov|Rebrov; Bobby Smith; John White; Bill Nicholson; Alf Ramsey|Ramsey; Michel Vorm|Vorm; Gazzaniga; Vincent Janssen|Janssen; Nkoudou; Wimmer; Djed Spence|Spence; Kevin-Prince Boateng; Dos Santos; David Bentley|Bentley; Livermore; Sessegnon; Alfie Devine; Manor Solomon|Solomon
+mx_jogador_atletico_madrid
++u Milinko Pantić|Pantić; Rubén Ayala; Joaquín Peiró|Peiró
++e Falcao García; Forlán; De Gea; Raúl García; Diego Ribas; Theo Hernández; Geoffrey Kondogbia|Kondogbia; Matheus Cunha|Cunha; Reinildo; Memphis Depay|Depay; Rodrigo Riquelme|Riquelme; Samuel Lino|Lino; Pablo Barrios|Barrios; Matteo Ruggeri|Ruggeri; Raspadori; Nico González; Clément Lenglet|Lenglet; Musso; Söyüncü; Vermeeren; Lyuboslav Penev|Penev; Juninho; Luis Aragonés|Aragonés; Enrique Collar; Ben Barek; Larbi Ben Barek; Vavá; Dirceu; Alemão; Donato; Baltazar; Escudero; Ayala; Ramón Heredia|Heredia; Miguel Reina|Reina; Pepe Reina; Irureta; Ufarte; Calleja; Rivilla; Arteche; Landáburu; Bernd Schuster|Schuster; Mirko Votava|Votava; Juan Vizcaíno|Vizcaíno; Solozábal; Delfí Geli|Geli; Aguilera; Biagini; Juan Esnáider|Esnáider; Lardín; Juan Carlos Valerón|Valerón; Rubén Baraja|Baraja; Joan Capdevila|Capdevila; Carlos Gamarra|Gamarra; Germán Burgos|Burgos; Movilla; Luis García; Martin Petrov|Petrov; Luis Perea|Perea; Kezman; Seitaridis; Cléber Santana; Paulo Assunção|Assunção; Thiago Motta|Motta; Zé Castro; Heitinga; Tomas Ujfaluši|Ujfaluši; Eduardo Salvio|Salvio; Emre; Sílvio; Cata Díaz; Toby Alderweireld|Alderweireld; Léo Baptistão|Baptistão; Guilherme Siqueira|Siqueira; José Sosa|Sosa; Cerci; Ansaldi; Moyà; Jackson Martínez; Luciano Vietto|Vietto; Óliver Torres; Augusto Fernández; Šime Vrsaljko|Vrsaljko; Nico Gaitán|Gaitán; Rodri Hernández; Nikola Kalinić|Kalinić; Gelson Martins; Santiago Arias|Arias; Ivo Grbić|Grbić; Lucas Torreira|Torreira; Moussa Dembélé; Azpilicueta; Gabriel Paulista; Javi Galán|Galán; Musah
+mx_jogador_atletico_mg
++u Mário de Castro; Guará; Kafunga; Ubaldo
++e Toninho Cerezo|Cerezo; Guilherme; Guilherme Alves; Cicinho; Mancini; Fred; Elias; Rafael Carioca; Leandro Donizete|Donizete; Emerson; Júnior César; Luan; Maicosuel; Dátolo; Giovanni Augusto; Douglas Santos; Fábio Santos; Junior Alonso|Alonso; Diego Costa; Paulinho; Alan Kardec|Kardec; Alan Franco; Dudu; Vitor Hugo; Reinier; Saravia; Igor Rabello|Rabello; Patric; Róger Guedes|Guedes; Alerrandro; Marrony; Sasha|Eduardo Sasha; Marquinhos; Savinho; Vanderlei; Mussula; Mazurkiewicz; Ortiz; Zé do Monte; Jairo; Nívio; Carlaile; Lucas Miranda; Renato Morungaba; Ronaldinho Gaúcho|Gaúcho; Doriva; Valdir; Cairo; Belletti; Djair; Ramon Menezes; Cláudio Caçapa|Caçapa; Veloso; Alex Alves; Alex Mineiro; Fábio Júnior; Marinho; Marcinho; Danilinho; Éder Luís; Rafael Miranda; Diego Souza; Obina; Ricardinho; Daniel Carvalho; Diego Alves; Fábio Costa; Renan Ribeiro; Alecsandro; Neto Berola|Berola; Rosinei; Dodô; Carlos César; Erazo; Nicolás Otamendi|Otamendi; Cleiton; Uilson; Jorge Campos; Maidana; Zé Welison; Gustavo Blanco|Blanco; Otero|Rómulo Otero; Valdívia; Marlone; Hyuri; Edcarlos; Sherman Cárdenas|Cárdenas; Edenílson; Pedrinho; Ademir; Fábio Gomes; Diego Godín|Godín; Ruan Tressoldi; Vitor Mendes
+mx_jogador_bayern
++u Bulle Roth|Franz Roth; Johnny Hansen; Hans Pflügler|Pflügler
++e Sepp Maier|Maier; Luiz Gustavo; Paulo Sérgio; Hummels; De Ligt; Dier; Jonathan Tah|Tah; Raphaël Guerreiro|Guerreiro; Mazraoui; Sadio Mané|Mané; Cancelo; Mathys Tel|Tel; Zaragoza; Josip Stanišić|Stanišić; Boey; Nicolas Jackson; Arturo Vidal|Vidal; Juan Bernat|Bernat; Medhi Benatia|Benatia; Holger Badstuber|Badstuber; Ivica Olić|Olić; Podolski; Santa Cruz; Roque Santa Cruz; Owen Hargreaves|Hargreaves; Hasan Salihamidžić|Salihamidžić; Niko Kovač|Kovač; Samuel Kuffour|Kuffour; Linke; Markus Babbel|Babbel; Thomas Helmer|Helmer; Mehmet Scholl|Scholl; Basler; Jens Jeremies|Jeremies; Tarnat; Strunz; Carsten Jancker|Jancker; Alexander Zickler|Zickler; Jean-Pierre Papin|Papin; Kostadinov; Ziege; Rizzitelli; Ciriaco Sforza|Sforza; Dremmler; Klaus Augenthaler|Augenthaler; Uli Hoeneß|Hoeneß; Hans-Georg Schwarzenbeck|Schwarzenbeck; Jupp Kapellmann|Kapellmann; Bernd Dürnberger|Dürnberger; Jean-Marie Pfaff|Pfaff; Søren Lerby|Lerby; Johnny Ekström|Ekström; Mark Hughes; Roland Wohlfarth|Wohlfarth; Stefan Reuter|Reuter; Jürgen Kohler|Kohler; Olaf Thon|Thon; Raimond Aumann|Aumann; Berthold; Van Buyten; Van Bommel; José Ernesto Sosa|Sosa; Hamit Altıntop|Altıntop; Schlaudraff; Jansen; Hans-Jörg Butt; Diego Contento|Contento; Anatoliy Tymoshchuk|Tymoshchuk; Pranjić; Braafheid; Xherdan Shaqiri|Shaqiri; Sebastian Rode|Rode; Starke; Sven Ulreich|Ulreich; Pepe Reina; Nübel; James Rodríguez; Renato Sanches; Corentin Tolisso|Tolisso; Sandro Wagner; Cuisance; Ivan Perišić|Perišić; Odriozola; Zirkzee; Bouna Sarr; Marc Roca|Roca; Marcel Sabitzer|Sabitzer; Omar Richards; Gravenberch; Daley Blind|Blind; Yann Sommer|Sommer; Peretz; Tom Bischof|Bischof; Jonas Urbig|Urbig; Aznou
+mx_jogador_benfica_porto
++u Fernando Peyroteo|Peyroteo; Héctor Yazalde|Yazalde; Costa Pereira
++e João Vieira Pinto; Saviola; Enzo Pérez; Salvio; Júlio César; Artur Moraes; Lindelöf; Seferović; Grimaldo; Weigl; Everton Cebolinha; Vertonghen; João Neves; David Neres|Neres; Vlachodimos; Akturkoglu; Carreras; Prestianni; Schjelderup; Marcos Leonardo; Bruma; Arthur Cabral; Morato; Isaías; Mats Magnusson|Magnusson; Preud'homme; Poborsky; Karagounis; Miccoli; Katsouranis; Quim; Geovanni; Shéu; Germano; José Torres; Miguel Veloso|Veloso; Carlos Manuel; Vítor Paneira|Paneira; Paulo Sousa; Paulo Futre|Futre; Kulkov; Yuran; Jorge Costa; Benni McCarthy|McCarthy; Carlos Alberto; Diego Ribas; Luis Fabiano; Drulović; Zahovič; Sérgio Conceição; Capucho; Aloísio; Geraldão; Emil Kostadinov|Kostadinov; Falcao García; João Moutinho|Moutinho; Belluschi; Silvestre Varela|Varela; Fucile; Helton; Casemiro; Óliver Torres; Maxi Pereira; Layún; Jesús Corona|Corona; Tecatito Corona; Tiquinho Soares|Soares; Marcano; Zaidu; Mateus Uribe|Uribe; Galeno|Wenderson Galeno; Nico González; Alan Varela; Omorodion; Rodrigo Mora|Mora; William Gomes; Deniz Gül; Borja Sainz; Froholdt; Kiwior; Bednarek; Thiago Silva; Teófilo Cubillas|Cubillas; João Pereira; Marat Izmailov|Izmailov; Anderson Polga|Polga; Tonel; Fábio Rochemback|Rochemback; Acosta|Beto Acosta; Peter Schmeichel|Schmeichel; Niculae; Hugo Viana; Adrien Silva; Fredy Montero; Teo Gutiérrez; Jérémy Mathieu|Mathieu; Marcos Acuña|Acuña; Pedro Porro|Porro; Nuno Santos; Tiago Tomás; João Mário; Pablo Sarabia|Sarabia; Ugarte; Hidemasa Morita|Morita; Gonçalo Inácio|Inácio; Ousmane Diomande|Diomande; Marcus Edwards|Edwards; Geny Catamo|Catamo; Franco Israel; Antonio Adán; Rui Silva; Maxi Araújo; Luis Suárez; Luis Javier Suárez; Ioannidis; Vasques; Jesus Correia; Albano; Iordanov; Ivaylo Yordanov; Stan Valckx|Valckx; Juskowiak; Jorge Cadete|Cadete; Carlos Xavier; Venâncio; Salif Keita; Ferenc Mészáros|Meszaros
+mx_jogador_botafogo
++u Carvalho Leite; Patesko; Pampolini
++e Donizete Pantera; Gonçalves; Wilson Gottardo|Gottardo; Mauro Galvão; Sebastião Leônidas|Leônidas; Zé Carlos; Rildo; Cacá; Victor Cuesta|Cuesta; Lucas Fernandes; Victor Sá; Carlos Alberto; Santi Rodríguez; Álvaro Montoro; Léo Linck; Pedro Raul; Pimpão|Rodrigo Pimpão; Neilton; Sassá; Montillo; Rodrigo Lindoso; Joel Carli|Carli; Igor Rabello|Rabello; Andrezinho; Fellype Gabriel; Marcelo Mattos; Cidinho; Hyuri; Bolívar; Dória; Lucas Zen; Renato Cajá; Jobson; Jorge Henrique; André Lima; Joílson; Luciano Almeida; Diguinho; Túlio Guerreiro; Renato Silva; Alex Alves; Leandrão; Caio Ribeiro; Iranildo; Bentinho; França; Zé Maria; Alemão; Luizinho Quintanilha; Carlos Alberto Santos; Valdeir; Renato Gaúcho; Válber; Márcio Santos; Pichetti; Wilson Goiano; Marcelinho Paulista; Nílson Dias; Dé; Ferretti; Rodolfo Fischer|Fischer; Ubirajara; Cao; Perácio; Martim Silveira; Martim; Leônidas da Silva; Basso; Geninho; Zezé Moreira; Tomé; Mário Sérgio; Búfalo Gil; Perivaldo; Luizinho Lemos; Helton Leite; Bruno Nazário; Matheus Babi; Marcelo Benevenuto; Aguirre; Ribamar; Leo Valencia; Pachu; Dudu Cearense; Emerson Santos; Airton; Luis Ricardo; Diego Barbosa; Tanque Ferreyra; Bolatti|Mario Bolatti; Pablo Zeballos; Emerson Sheik|Sheik; André Bahia; Yuri Mamute; Wallyson
+mx_jogador_br_outros
++u Traçaia; Fedato; Barcímio Sicupira|Sicupira; Marito
++e Kléber Pereira; Kléber; Lucho; Rony; Marco Ruben; Raphael Veiga; Marcelo Cirino|Cirino; David Terans|Terans; Canobbio|Agustín Canobbio; Robson Bambu; Paulo André; Ewandro; Douglas Coutinho; André Lima; Joffre Guerrón|Guerrón; Rafael Moura; Aloísio; Cocito; Adriano Gabiru|Gabiru; Djalma Santos; Bellini; Nilson; Roberto Costa; Mastriani; Di Yorio; Julimar; Zé Carlos; Paulo Rodrigues; Ronaldo Passos; João Marcelo; Claudir; Beijoca; Baiaco; Perivaldo; Eliseu; Roberto Rebouças; Nadinho; Léo Briglia; Vicente Arenari; Henricão; Popó; Uéslei; Uéslei Pitbull; Robgol; Nonato; Preto Casagrande; Bebeto Campos; Marcelo Lomba|Lomba; Daniel Alves; Kieza; Feijão; Ávine; Jóbson; Souza Caveirão; Lulinha; Fernandão; Maxi Biancucchi; Emanuel Biancucchi; Renato Cajá; Zé Rafael; Juninho Capixaba; Gregore; Nino Paraíba; Artur; Douglas Friedrich; Kanu; Luciano Juba|Juba; Willian José; Erick Pulga|Pulga; Michel Araujo; Santi Arias; Ratão; Vitor Hugo; Gabriel Xavier; Ramos Mingo|Mingo; Acevedo; Rodrigo Nestor; Sanabria; Romerinho; Romerito; Enílton; Fumagalli; Sandro Goiano; Daniel Paulista; Luciano Henrique; Bruno Mineiro; Neto Baiano; Matheus Ferraz; Samuel Xavier; Mark González; Everton Felipe; Raul Prata; Leandro Barcia; Mailson; Paulinho Moccelin; Vagner Love; Chrystian Barletta|Barletta; Almir Pernambuquinho; Raúl Bentancor; Dadá Maravilha; Dario; Roberto Coração de Leão; Betão; Robertinho; Aldemir; Ailton Beto; Rafael Camarotta; Heraldo; Marildo; Toby; Duílio Dias; Leocádio; Tião Abatiá; Paulo Vecchio; Escurinho; Paquito; Bequinha; Miltinho; Neno; Pizzatto; Ninho; Cléber Arado; Pedro Ken; Ariel Nahuelpan; Edson Bastos; Anderson Aquino; Marcos Aurélio; Willian Farias; Robinho; Zé Love; Henrique Almeida; Kleber Gladiador; Kazim; Neto Berola; Alecsandro; Rodrigão; Sabino; Léo Gamalho|Gamalho; Bruno Gomes|Gomes; Jesús Trindade; Matheus Frizzo; Islam Slimani|Slimani; Lucas Ronier
+mx_jogador_cruzeiro
++u Niginho; Ninão; Revétria
++e Raul Plassmann; Kléber Gladiador; Rafael Sóbis|Sóbis; Ariel Cabral; Nilton; Willian Bigode; Dagoberto; Júlio Baptista; Borges; Bruno Rodrigo; Diego Renan; Thiago Heleno; Marquinhos Paraná; Leonardo Silva; Jadílson; Leandro Domingues; Heurelho Gomes|Gomes; Maldonado; Augusto Recife; Martinez; Zinho; Oséas; Fábio Júnior; Valdo; Djair; Célio Lúcio; Gottardo|Wilson Gottardo; Nonato; Ailton; Marco Antônio Boiadeiro|Boiadeiro; Renato Gaúcho; Adilson Batista; Luizinho; Balu; Careca Bianchezi; Carlos Alberto Seixas; Procópio Cardoso; Vanderlei; Perfumo|Roberto Perfumo; Roberto Batata; Ronaldo Drummond; Nininho; Bengala; Geraldo II; Nívio; Orejuela; Lucas França; Cacá; Éderson; Hernán Barcos|Barcos; Rafinha; Alisson; Élber; Sánchez Miño; Luvannor; Bruno Rodrigues; Lucas Oliveira; Neto Moura; Filipe Machado; Matheus Bidu; Eduardo Brock; Villalba|Lucas Villalba; João Marcelo; Barreal|Álvaro Barreal; Wanderson; Keny Arroyo|Arroyo; Yannick Bolasie|Bolasie; Marquinhos; Vitinho; Kaiki Bruno; Marcos Rocha; Leandro Damião|Damião; Gabriel Xavier; Paulo André; Duvier Riascos|Riascos; Matías Pisano; Ramón Ábila|Ábila; Vinícius Araújo; Anselmo Ramon; Keirrison; Ortigoza; Wallyson; Ernesto Farías; Athirson; Kerlon; Rômulo; Alecsandro; Evanilson; Alex Alves; Alex Mineiro; Felipe Melo; Jorge Wagner; Schwenck; Dudu Cearense
+mx_jogador_fluminense
++u Henry Welfare|Welfare; Orozimbo; Píndaro; Carlomagno
++e Telê; Escurinho; Marco Antônio; Samarone; Flávio Minuano; Flávio; Cafuringa; Galhardo; Dirceu; Rodrigues Neto; Cláudio Adão; Ézio|Super Ézio; Djair; Wellerson; Roger Flores; Marcão; Fernando Henrique; Roni; Edmundo; Tuta; Rodrigo Tiuí; Arouca; Carlos Alberto; Dodô; Washington Coração Valente; Luiz Alberto; Júnior César; Somália; Mariano; Emerson Sheik|Sheik; Edwin Valencia; Rafael Sóbis|Sóbis; Rafael Moura; He-Man; Tartá; Renato Augusto; Douglas Costa; Kevin Serna; Facundo Bernal; Gabriel Fuentes; Canobbio|Agustín Canobbio; Soteldo|Yeferson Soteldo; Lucho Acosta; Luciano Acosta; Juan Pablo Freytes; Riquelme Felipe; Rubén Lezcano|Lezcano; Santi Moreno; Ronaldinho; Ronaldinho Gaúcho; Henrique Dourado; Ceifador; Wendel; Orejuela; Sornoza|Júnior Sornoza; Ayrton Lucas; Ibañez; João Pedro; Yony González; Caio Henrique; Muriel; Igor Julião; Marcos Paulo; Evanilson; Fernando Pacheco; Dodi; Yago; Egídio; Calegari; Kayky; Gabriel Teixeira; Raúl Bobadilla|Bobadilla; Cazares; Abel Hernández; Willian Bigode; Willian; Mário Pineida|Pineida; David Braz; David Duarte; Vitor Mendes; Leo Fernández; Jandir; Duílio; Vica; Romeu; Batatais; Bioró; Pedro Amorim; Ademir de Menezes; Ademir Menezes; Pingo de Ouro; Jair Marinho; Maurinho; Joaquinzinho; Amoroso; Marcos Carneiro de Mendonça; Marcos de Mendonça; Nilo; Toninho Baiano; Carlos Alberto Pintinho|Pintinho; Rubens Galaxe; Wendell; Zezé Gomes; Edevaldo; Gilcimar
+mx_jogador_gremio
++u Eurico Lara|Lara; Foguinho|Oswaldo Rolla; Ortunho; Milton Kuelle
++e Adilson Batista; Luís Carlos Goiano; Roger Machado; Marcelinho Paraíba; Anderson Polga; Kannemann; Miller Bolaños|Bolaños; Lucas Barrios|Barrios; Osvaldo; Baidek; Casemiro; PC Caju; Paulo César Caju; Tita; Emerson Leão; Vilson Tadei; Éder; Éder Aleixo; André Catimba; Iúra; Tadeu Ricci; Atilio Ancheta|Ancheta; Gessy; Aírton Ferreira; Aírton Pavilhão; João Severiano; Volmir; Joãozinho; Sérgio Lopes; Luiz Carvalho; Bonamigo; Astengo; Kita; Trasante; Gilson Cabeção; Nildo; Alexandre Gaúcho; Mauro Galvão; Rodrigo Gral; Scheidt; Tinga; Eduardo Costa; Anderson Lima; Rubens Cardoso; Luís Mário; Fábio Baiano; Claudiomiro; Rodrigo Mendes; Galatto; Escalona; Lipatín; Sandro Goiano; Sebastián Saja|Saja; Rolando Schiavi|Schiavi; Diego Gavilán|Gavilán; Réver; Rafael Marques; Maxi López; Herrera; Fábio Rochemback|Rochemback; Mário Fernandes; Neuton; Damián Escudero|Escudero; Ezequiel Miralles|Miralles; Kléber Gladiador; Welliton; Alex Telles; Bressan; Rhodolfo; Cristian Riveros|Riveros; Giuliano; Fellipe Bastos; Matías Rodríguez; Rafael Galhardo|Galhardo; Henrique Almeida; Negueba; Wallace Reis; Leonardo Moura; Thaciano; Victor|Paulo Victor; Paulo Miranda; Thonny Anderson; Diego Tardelli|Tardelli; Felipe Vizeu|Vizeu; Walter Montoya; David Braz; Juninho Capixaba; Victor Ferraz; Lucas Silva; César Pinares|Pinares; Diego Churín|Churín; Rafinha; Villasanti|Mathías Villasanti; Jaminton Campaz|Campaz; Miguel Borja; Gabriel Chapecó; Gabriel Grando; Bruno Alves; Reinaldo; Felipe Carballo|Carballo; Cristaldo|Franco Cristaldo; Nathan Fernandes; Gustavo Nunes; Gustavinho; Agustín Marchesín|Marchesín; Soteldo|Yeferson Soteldo; Pavón|Cristian Pavón; Du Queiroz; Dodi; Edenílson; Arezo|Matías Arezo; Miguel Monsalve|Monsalve; Alexander Aravena|Aravena; Tiago Volpi|Volpi; Gustavo Cuéllar|Cuéllar; Francis Amuzu|Amuzu; Wagner Leonardo; Lucas Esteves; Kike Olivera|Olivera; Fabián Balbuena|Balbuena; Carlos Vinícius; Alysson; Erick Noriega
+mx_jogador_internacional
++u Oreco; Larry; Bodinho; Sérgio Galocha
++e Flávio Minuano; Caçapava; Cláudio Duarte; Mauro Galvão; Mário Sérgio; Luiz Carlos Winck; Aguirregaray; Nílson; Luís Fernando; Amarildo; Casemiro; Paulo Santos; Gamarra|Carlos Gamarra; Fabiano Souza; Ceará; Adriano Gabiru|Gabiru; Guiñazú|Pablo Guiñazú; Taison; Danny Morais; Alisson Becker; Moledo|Rodrigo Moledo; Dagoberto; Alan Patrick; Jorge Henrique; Willians; Rodrigo Dourado|Dourado; Lisandro López; Sasha|Eduardo Sasha; Seijas; Cuesta|Victor Cuesta; Pottker|William Pottker; Uendel; Marcelo Lomba|Lomba; Thiago Galhardo|Galhardo; Boschilia; Saravia; Bruno Fuchs; Bruno Praxedes|Praxedes; Caio Vidal; Peglow; Abel Hernández; Musto; Leandro Fernández; Marcos Guilherme; Fabricio Bustos; Pedro Henrique; Alexandre Alemão; De Pena; Carlos de Pena; Johnny Cardoso; Liziero; Renê; Keiller; Bruno Henrique; Hugo Mallo; Lucas Alario|Alario; Bernabei|Alexandro Bernabei; Bruno Tabata|Tabata; Victor Gabriel; Agustín Rogel|Rogel; Braian Aguirre; Carbonero|Johan Carbonero; Ricardo Mathias; Gustavo Prado; Anthoni; Óscar Romero; Diego Rosa; Luis Otávio; Alan Rodríguez; Mazinho Loyola; Caíco; Daniel Carvalho; Chiquinho; Edu Silva; Cidimar; Élder Granja|Granja; Wason Rentería|Rentería; Perdigão; Márcio Mossoró|Mossoró; Martín Hidalgo; Fabián Vargas; Ricardo Goulart; Pato Abbondanzieri|Abbondanzieri; Gonzalo Sorondo|Sorondo; Mario Bolatti|Bolatti; Fernando Cavenaghi|Cavenaghi; Jesús Dátolo|Dátolo; Rafael Porcellis; Otavinho; Ignacio Scocco|Scocco; Ávila; Adãozinho; Chinesinho; Jerônimo; Bráulio; Scala; Tovar; Gainete; Gilmar Rinaldi
+mx_jogador_vasco
++u Berascochea; Rafagnelli; Jaguaré; Saulzinho
++e Jair Rosa Pinto; Maneca; Tesourinha; Almir; Delém; Fontana; Andrada; Tostão; Alcir Portela; Alcir; Zanata; Jorginho Carvoeiro; Dé Aranha; Zé Mário; Marco Antônio; Orlando Lelé; Ramon Menezes; Mazaropi; Emerson Leão; Paulo César Caju; Guina; Wilsinho; Arthurzinho; Rondinelli; Mauricinho; Donato; Dunga; Vivinho; Quiñónez; Marco Antônio Boiadeiro|Boiadeiro; Luiz Carlos Winck|Winck; Célio Silva; Zé do Carmo; Dener; Leandro Ávila; Pimentel; Jorge Luiz; Válber; Luisinho; Luizinho Quintanilha; Donizete; Donizete Pantera; Filipe Alvim; Maricá; Jorginho; Jorginho Paulista; Júnior Baiano; Clébson; Fabiano Eller; Alex Oliveira; Léo Lima; Rodrigo Souto; Petković; Alex Dias; Leandro Amaral; Darío Conca|Conca; Alan Kardec|Kardec; Abedi; Fernando Prass|Prass; Rafael Carioca; Zé Roberto; Felipe Bastos; Eduardo Costa; Anderson Martins; Renato Silva; Marcio Careca; Carlos Tenorio|Tenorio; William Barbio|Barbio; Auremir; Guiñazú; André; Marlone; Douglas Silva; Edmílson; Kléber Gladiador; Dagoberto; Rafael Silva; Christianno; Andrezinho; Riascos|Duvier Riascos; Bruno Gallo; Rafael Vaz; Evander; Mateus Vital; Guilherme Costa; Luis Fabiano; Fabuloso; Damián Escudero|Escudero; Muriqui; Yago Pikachu|Pikachu; Leandro Desábato|Desábato; Bruno Silva; Thiago Galhardo|Galhardo; Maxi López; Ricardo Graça; Leandro Castán|Castan; Marrony; Tiago Reis; Bruno César; Fredy Guarín|Guarín; Danilo Barcelos; Werley; Bruno Gomes; Gabriel Pec|Pec; Neto Borges; Marquinhos Gabriel; Léo Jabá; Daniel Amorim; Carlos Palacios; Anderson Conceição; Yuri Lara; Thiago Rodrigues; Weverton; Gabriel Dias; Lucas Piton|Piton; Pedro Raul; Luca Orellano|Orellano; Manuel Capasso|Capasso; Robson Bambu; Praxedes; Marlon Gomes; Serginho; Juan Sforza|Sforza; Pablo Galdames|Galdames; João Victor; Victor Luís; Mateus Carvalho; Zé Gabriel; Emerson Rodríguez; Maxime Dominguez; Jean David; Loide Augusto; Tchê Tchê; Nuno Moreira; Benjamín Garré|Garré; Lucas Freitas; Mauricio Lemos; Lucas Oliveira; Daniel Fuzato; Robert Renan; Carlos Cuesta; Thiago Mendes; Matheus França; Andrés Gómez; Fausto; Domingos da Guia; Leônidas da Silva; Russinho; Feitiço; Tinoco; Eli do Amparo; Ely do Amparo; Ely; Heleno de Freitas; Paulinho de Almeida; Écio; Walter Marciano; Válter Marciano; Barbosinha; Oldair; Bianchini; Buglê; Valfrido; Eberval; Nei Oliveira; Fidélis
+mx_jogador_dortmund_ajax
++u Sjaak Swart|Swart; Adi Preißler|Preißler; Horst Blankenburg|Blankenburg
++e Süle; Sabitzer; Julian Ryerson|Ryerson; Nmecha; Maatsen; Reyna; Thorgan Hazard|Hazard; Schmelzer; Sven Bender|Bender; Blaszczykowski; Sokratis; Weigl; Schürrle; Bartra; Akanji; Zagadou; Dahoud; Delaney; Yarmolenko; Leonardo Balerdi|Balerdi; Meunier; Passlack; Morey; Knauf; Tigges; Özcan; Bynoe-Gittens|Gittens; Duranville; Bensebaini; Marius Wolf; Waldemar Anton; Pascal Groß|Groß; Maximilian Beier|Beier; Yan Couto|Couto; Svensson; Chukwuemeka; Felipe Santana; Wörns; Paul Lambert; Stefan Klos|Klos; Stefan Reuter|Reuter; Michael Zorc|Zorc; Flemming Povlsen|Povlsen; Norbert Dickel|Dickel; Bobic; Otto Addo|Addo; Alexander Frei; Mohamed Zidan|Zidan; Odonkor; Smolarek; Kringe; Lothar Emmerich|Emmerich; Siggi Held; Reinhard Libuda|Libuda; Alfred Schmidt; Manfred Burgsmüller|Burgsmüller; Hans Tilkowski|Tilkowski; Kwiatkowski; De Boer; Reiziger; Musampa; Márcio Santos; Ryan Babel|Babel; Chivu; Hatem Trabelsi|Trabelsi; Grygera; Galásek; Boilesen; Van der Wiel; Emanuelson; Enoh; Cillessen; El Ghazi; Lasse Schöne|Schöne; Mazraoui; Dolberg; Quincy Promes|Promes; Labyad; Schuurs; Berghuis; Bassey; Rensch; Remko Pasveer|Pasveer; Jordan Henderson; Wout Weghorst|Weghorst; Bertrand Traoré; Fitz-Jim; Mika Godts|Godts; Baas; Šutalo; Akpom; Klaiber; Wim Suurbier|Suurbier; Arie Haan|Haan; Arnold Mühren|Mühren; Gerrie Mühren; Barry Hulshoff|Hulshoff; Velibor Vasović|Vasović; Piet Keizer|Keizer; Heinz Stuy|Stuy; Frank Arnesen|Arnesen; Gerald Vanenburg|Vanenburg; Ronald Koeman|Koeman; Wim Kieft|Kieft; Richard Witschge|Witschge; Rob Witschge; John Bosman|Bosman; Stanley Menzo|Menzo; Jan Wouters|Wouters; Stefan Pettersson|Pettersson; Wim Jonk|Jonk; Bryan Roy; Michael Laudrup|Laudrup; Shota Arveladze|Arveladze; Nikos Machlas|Machlas; Tijani Babangida|Babangida; Oleguer; Steven Pienaar|Pienaar; Rosenberg; Boukhari; Mauro Rosales|Rosales; Delorge; Miralem Sulejmani|Sulejmani; Özbiliz; Viktor Fischer; Christian Poulsen; Joël Veltman|Veltman; Niklas Moisander|Moisander; Bojan; Bojan Krkić; Sigthórsson; Viergever; Kenny Tete|Tete; Riedewald; Gudelj; Riechedly Bazoer|Bazoer; Dijks; Justin Kluivert; Rasmus Kristensen|Kristensen; Magallán
+mx_jogador_inter_milao
++u Benito Lorenzi|Lorenzi; István Nyers|Nyers; Nacka Skoglund|Skoglund
++e Chivu; Goran Pandev|Pandev; Mario Balotelli|Balotelli; Francesco Toldo|Toldo; Roberto Baggio|Baggio; Youri Djorkaeff|Djorkaeff; Gianluca Pagliuca|Pagliuca; Roberto Carlos; Clarence Seedorf|Seedorf; Andrea Pirlo|Pirlo; Simeone; Hernán Crespo|Crespo; Zlatan Ibrahimović|Ibrahimović; Patrick Vieira|Vieira; Maxwell; Juan Sebastián Verón|Verón; Fabio Cannavaro|Cannavaro; Batistuta; Van der Meyde; Burdisso; Quaresma; Muntari; Philippe Coutinho|Coutinho; Pazzini; Ranocchia; Yuto Nagatomo|Nagatomo; Fredy Guarín|Guarín; Rodrigo Palacio|Palacio; Cassano; Kovačić; Hernanes; Juan Jesus; Medel; Antonio Candreva|Candreva; Felipe Melo; Jovetić; Shaqiri; Gabigol; João Mário; Borja Valero; Vecino; Dalbert; Cancelo; Rafinha; Politano; Keita Baldé; Nainggolan; Asamoah; Vrsaljko; Sensi; Christian Eriksen|Eriksen; Ashley Young; Godín; Achraf Hakimi|Hakimi; Darmian; Kolarov; Arturo Vidal|Vidal; Joaquín Correa; Gosens; Onana; Asllani; Benjamin Pavard|Pavard; Yann Bisseck|Bisseck; Carlos Augusto; Cuadrado; Piotr Zieliński|Zieliński; Mehdi Taremi|Taremi; Josep Martínez; Zalewski; Luis Henrique; Petar Sučić|Sučić; Diouf; Akanji; Tarcisio Burgnich|Burgnich; Armando Picchi|Picchi; Giuliano Sarti; Roberto Boninsegna|Boninsegna; Gabriele Oriali|Oriali; Evaristo Beccalossi|Beccalossi; Ivano Bordon|Bordon; Herbert Prohaska|Prohaska; Karl-Heinz Rummenigge|Rummenigge; Daniel Passarella|Passarella; Enzo Scifo|Scifo; Nicola Berti|Berti; Matteoli; Ramón Díaz; Dennis Bergkamp|Bergkamp; Jonk; Shalimov; Schillaci; Paul Ince|Ince; Zé Elias; Aron Winter; Moriero; Benoît Cauet|Cauet; Peruzzi; Laurent Blanc; Jugović; Di Biagio; Robbie Keane; Hakan Şükür; Dalmat; Farinós; Mohamed Kallon|Kallon; Okan Buruk; Almeyda; Kily González; Davids; Mihajlović; Favalli; Zé Maria; Grosso; Dacourt; Luis Jiménez; Suazo; Ricky Álvarez; Forlán; Zárate; Castaignos; Schelotto; Rocchi; Kuzmanović; Campagnaro; Vidić; M'Vila; Podolski; Kondogbia; Alex Telles|Telles; Ansaldi; Gagliardini; Biabiany; Karamoh; Biraghi
+mx_jogador_juventus
++u Karl Aage Præst|Præst; Felice Borel|Borel; Renato Cesarini|Cesarini
++e Kaio Jorge; Merih Demiral|Demiral; Rugani; Bernardeschi; Aaron Ramsey|Ramsey; Zakaria; Kostić; Leandro Paredes|Paredes; Di María; Milik; Fagioli; Miretti; Iling-Junior; Timothy Weah; Di Gregorio; Douglas Luiz; Nico González; Kalulu; Savona; Mbangula; Kolo Muani; Lloyd Kelly; Renato Veiga; Lois Openda|Openda; Zhegrova; Patrice Evra|Evra; Fernando Llorente|Llorente; Kwadwo Asamoah|Asamoah; Giovinco; Mirko Vučinić|Vučinić; Alessandro Matri|Matri; Krasić; Vincenzo Iaquinta|Iaquinta; Momo Sissoko|Sissoko; Jonathan Zebina|Zebina; Grygera; Legrottaglie; Patrick Vieira|Vieira; Zlatan Ibrahimović|Ibrahimović; Mutu; Alessio Tacchinardi|Tacchinardi; Blasi; Miccoli; Di Vaio; Birindelli; Igor Tudor|Tudor; Mark Iuliano|Iuliano; Gianluca Pessotto|Pessotto; Filippo Inzaghi|Inzaghi; Van der Sar; Jugović; Bokšić; Vieri; Di Livio; Lombardo; Moreno Torricelli|Torricelli; Paulo Sousa; Jürgen Kohler|Kohler; Júlio César; Andreas Möller|Möller; Amoruso; Daniel Fonseca; Thierry Henry|Henry; Mirković; Zenoni; Maresca; O'Neill; Athirson; Darko Kovačević|Kovačević; Esnáider; Schillaci; Casiraghi; Tacconi; Marocchi; Rui Barros; Michael Laudrup|Laudrup; Claudio Gentile|Gentile; Roberto Bettega|Bettega; Franco Causio|Causio; Giuseppe Furino|Furino; Roberto Boninsegna|Boninsegna; Cuccureddu; Spinosi; Pietro Anastasi|Anastasi; Capello; Altafini; Helmut Haller; John Hansen; Combi; Caligaris; Hirzer; Liam Brady; Briaschi; Massimo Bonini|Bonini; Aldo Serena; Manfredonia; Zavarov; Aleinikov; Thomas Hässler|Hässler; David Platt; Dino Baggio; Storari; Mattia Perin|Perin; Pinsoglio; Medhi Benatia|Benatia; Ogbonna; Simone Padoin|Padoin; Isla; Coman; Zaza; Hernanes; Lemina; Sturaro; Pjaca; De Sciglio; Spinazzola; Emre Can; Cancelo; Martín Cáceres|Cáceres; Jorge Andrade; Almirón; Christian Poulsen|Poulsen; Raffaele Palladino|Palladino; Nocerino; Molinaro; Marchionni; Olof Mellberg|Mellberg; Manninger; Fabio Grosso; Aquilani; Luca Toni; Estigarribia; Borriello; Anelka; Bendtner; Peluso; Osvaldo
+mx_jogador_milan
++u Gunnar Gren; Guglielminpietro; Luther Blissett|Blissett
++e Beckham; Dejan Savićević|Savićević; Roberto Donadoni|Donadoni; Carlo Ancelotti|Ancelotti; Oliver Bierhoff|Bierhoff; Roque Júnior; Ricardo Oliveira; Amantino Mancini; Luiz Adriano; Gustavo Gómez; Léo Duarte; Junior Messias; Emerson Royal; Tonali; Romagnoli; Kalulu; Davide Calabria|Calabria; Alexis Saelemaekers|Saelemaekers; Krunić; Castillejo; Bonaventura; Riccardo Montolivo|Montolivo; Philippe Mexès|Mexès; Keisuke Honda|Honda; Jérémy Ménez|Ménez; De Jong; Van Bommel; Massimo Ambrosini|Ambrosini; Tomasson; Hernán Crespo|Crespo; Jaap Stam|Stam; Kakha Kaladze|Kaladze; Marek Jankulovski|Jankulovski; Gilardino; Christian Vieri|Vieri; Gianluca Zambrotta|Zambrotta; Mathieu Flamini|Flamini; Huntelaar; Borriello; Zaccardo; Antonini; Bonera; Giuseppe Favalli|Favalli; Dario Šimić|Simić; Rebrov; Fernando Redondo|Redondo; Eranio; Daniele Massaro|Massaro; Lentini; Raducioiu; Roberto Baggio|Baggio; Mauro Tassotti|Tassotti; Giovanni Galli; Virdis; Alberigo Evani|Evani; Gunnar Nordahl|Nordahl; Nils Liedholm|Liedholm; Giovanni Trapattoni|Trapattoni; Sormani; Kurt Hamrin|Hamrin; Rosato; Karl-Heinz Schnellinger|Schnellinger; Fabio Cudicini|Cudicini; Amarildo; Dino Sani; Jimmy Greaves|Greaves; Ray Wilkins|Wilkins; Mark Hateley|Hateley; Joe Jordan; Collovati; Fabio Capello|Capello; Bigon; Chiarugi; De Vecchi; Di Bartolomei; Kluivert; Davids; Reiziger; Bogarde; Ziege; Ibrahim Ba; Helveg; N'Gotty; Roberto Ayala; José Chamot; Javi Moreno; Cosmin Contra; Laursen; Brocchi; Umit Davala; Pancaro; Yoann Gourcuff|Gourcuff; Senderos; Onyewu; Yepes; Antonio Cassano|Cassano; Aquilani; Sulley Muntari|Muntari; Antonio Nocerino|Nocerino; Pazzini; Niang; Birsa; Adil Rami|Rami; Taarabt; Essien; Cerci; Destro; Bertolacci; Kucka; Lapadula; Deulofeu; Leonardo Bonucci|Bonucci; Biglia; Kalinić; André Silva; Patrick Cutrone|Cutrone; Ricardo Rodríguez; Musacchio; Borini; Gonzalo Higuaín|Higuaín; Bakayoko; Krzysztof Piątek|Piątek; Laxalt; Begović; Dalot; Mandžukić; Tatarusanu; Ballo-Touré; Florenzi; Lazetić; Origi; De Ketelaere; Charles De Ketelaere; Malick Thiaw|Thiaw; Vranckx; Dest; Pobega; Gabbia; Loftus-Cheek; Samuel Chukwueze|Chukwueze; Okafor; Jović; Yunus Musah|Musah; Francesco Camarda|Camarda; Strahinja Pavlović|Pavlović; João Félix; Rabiot; Nkunku; Estupiñán; Jashari; Athekame; Terracciano
+mx_jogador_napoli_roma
++u Attila Sallustro|Sallustro; Rodolfo Volk; Giacomo Losi|Losi
++e Zambo Anguissa|Anguissa; Alex Meret|Meret; Mário Rui; Raspadori; Giovanni Simeone; Rrahmani; Elmas; Mathías Olivera; David Neres|Neres; Buongiorno; Billy Gilmour|Gilmour; De Bruyne; Højlund; Noa Lang; David Ospina|Ospina; Raúl Albiol|Albiol; Maksimović; Faouzi Ghoulam|Ghoulam; Hysaj; Diego Demme|Demme; Petagna; Gabbiadini; Pavoletti; Gökhan Inler|Inler; Valon Behrami|Behrami; Dzemaili; Duván Zapata; Goran Pandev|Pandev; Maggio; Paolo Cannavaro; Fabio Cannavaro; De Sanctis; Aronica; Campagnaro; Gargano; Quagliarella; Germán Denis; Salvatore Bagni|Bagni; De Napoli; Garella; Francini; Alessandro Renica|Renica; Andrea Carnevale; Crippa; Corradini; Ruud Krol|Krol; Daniel Bertoni|Bertoni; Antonio Juliano; Giuseppe Savoldi|Savoldi; Sívori; Dino Zoff|Zoff; Vinício; Bruno Pesaola|Pesaola; Jeppson; Daniel Fonseca; André Cruz; Edmundo; Amauri; Freddy Rincón; Laurent Blanc; Jonas Thern|Thern; Antônio Carlos Zago; Marcos Assunção; Taddei|Rodrigo Taddei; Cicinho; Júlio Sérgio; Fábio Simplício; Dodô; Leandro Castán|Castán; Bruno Peres; Gerson; Emerson Palmieri; Roger Ibañez|Ibañez; Vincent Candela|Candela; Christian Panucci|Panucci; Damiano Tommasi|Tommasi; Marco Delvecchio|Delvecchio; Cristiano Zanetti; Hidetoshi Nakata|Nakata; Antonioli; Di Francesco; Simone Perrotta|Perrotta; David Pizarro; Philippe Mexès|Mexès; Aquilani; Tonetto; Riise; Burdisso; Luca Toni; Borriello; Ménez; Erik Lamela|Lamela; Bojan; Stekelenburg; Benatia; Strootman; Gervinho; Ljajić; Destro; Iturbe; Szczęsny; Rüdiger; Florenzi; Digne; Federico Fazio|Fazio; Leandro Paredes; Kolarov; Patrik Schick|Schick; Cengiz Ünder|Ünder; Diego Perotti|Perotti; Robin Olsen; Javier Pastore|Pastore; Justin Kluivert; Mkhitaryan; Veretout; Pau López; Borja Mayoral; Shomurodov; Viña; Karsdorp; Wijnaldum; Matić; Belotti; Zalewski; Mile Svilar|Svilar; Diego Llorente; Aouar; Renato Sanches; Evan Ndicka|Ndicka; Azmoun; Edoardo Bove; Baldanzi; Angeliño; Matías Soulé|Soulé; Hummels; Manu Koné; Pisilli; Saelemaekers; Hermoso; Evan Ferguson; Leon Bailey; Roberto Pruzzo|Pruzzo; Di Bartolomei; Renato Gaúcho; Pietro Vierchowod|Vierchowod; Franco Tancredi|Tancredi; Graziani; Boniek; Ancelotti; Berthold; Desideri; Rizzitelli; Caniggia; Amedeo Carboni|Carboni; Pedro Manfredini|Manfredini; Ghiggia; Schiaffino; Dino da Costa; Capello; Santarini; Pierino Prati|Prati; De Sisti; Ginulfi
+mx_jogador_psg
++u Mustapha Dahleb|Dahleb; Jean-Marc Pilorget|Pilorget; Jules Bocandé|Bocandé
++e Cavani; David Luiz; Di María; Thomas Meunier|Meunier; Serge Aurier|Aurier; Layvin Kurzawa|Kurzawa; Kevin Trapp|Trapp; Salvatore Sirigu|Sirigu; Areola; Yohan Cabaye|Cabaye; Van der Wiel; Jérémy Ménez|Ménez; Nenê; Guillaume Hoarau|Hoarau; Mamadou Sakho|Sakho; Jallet; Clément Chantôme|Chantôme; Lugano; Sissoko; Gameiro; Erding; Giuly; Coupet; Jérôme Rothen|Rothen; Geraldão; Le Guen; Youri Djorkaeff|Djorkaeff; Patrice Loko|Loko; Dely Valdés; N'Gotty; Nicolas Anelka|Anelka; Dehu; Gabriel Heinze|Heinze; Mauricio Pochettino|Pochettino; Mikel Arteta|Arteta; Safet Sušić|Sušić; Dominique Rocheteau|Rocheteau; Osvaldo Ardiles|Ardiles; Bathenay; Carlos Bianchi; Jean-Pierre Dogliani; Joel Camargo; Abel Braga; Antoine Kombouaré|Kombouaré; Patrick Colleter|Colleter; Édouard Cissé; Vampeta; Adaílton; Everton Santos; Mateja Kežman|Kezman; Diané; Bonaventure Kalou|Kalou; Mario Yepes|Yepes; Letizi; Mickaël Landreau|Landreau; Vikash Dhorasoo|Dhorasoo; Ogbeche; Alioune Touré; Péguy Luyindula|Luyindula; Theo Hernández; Lucas Chevalier|Chevalier; Illia Zabarnyi|Zabarnyi; Senny Mayulu|Mayulu; Marco Asensio|Asensio; Manuel Ugarte|Ugarte; Škriniar; Georginio Wijnaldum|Wijnaldum; Renato Sanches; Carlos Soler; Mukiele; Hugo Ekitiké|Ekitike; Icardi; Ander Herrera; Pablo Sarabia|Sarabia; Abdou Diallo; Juan Bernat|Bernat; Thilo Kehrer|Kehrer; Alessandro Florenzi|Florenzi; Rafinha Alcântara; Sergio Rico; Choupo-Moting; Christopher Nkunku|Nkunku; Moussa Diaby; Timothy Weah; Grzegorz Krychowiak|Krychowiak; Ben Arfa; Lo Celso; Yuri Berchiche|Berchiche; Lassana Diarra; Arnau Tenas|Tenas; Matvey Safonov|Safonov; Letellier; Gharbi; Dagba; Lucas Digne|Digne; Bahebeck; Ongenda; Kingsley Coman|Coman; Dalmat; Jérôme Leroy; Pancrate; Fabrice Fiorèse|Fiorèse; Cardetti; Hugo Leal; Rabésandratana; Jimmy Algerino|Algerino; Bernard Allou|Allou; Yazid Mansouri; Stéphane Sessègnon|Sessègnon; Jean-Claude Lemoult|Lemoult; Dominique Baratelli|Baratelli; Vahid Halilhodžić|Halilhodžić; Gabriel Calderón; Zlatko Vujović; Daniel Xuereb|Xuereb; Humberto Coelho
+mx_jogador_valencia_sevilla
++u Biri Biri; Juan Arza|Arza; Puchades
++e Piojo López; John Carew|Carew; Curro Torres; Amedeo Carboni|Carboni; Mauricio Pellegrino|Pellegrino; Miroslav Djukić|Djukić; Leandro Machado; Marcelinho Carioca; Fábio Aurélio; Waldo; Waldo Machado; Lubo Penev|Penev; Zubizarreta; Ariel Ortega; Adrian Ilie|Ilie; Farinós; Gerard López; Angloma; Djorkaeff; Zahovič; Timo Hildebrand|Hildebrand; Roberto Soldado|Soldado; Dani Parejo|Parejo; Jérémy Mathieu|Mathieu; Víctor Ruiz; João Pereira; Sofiane Feghouli|Feghouli; Paco Alcácer|Alcácer; Otamendi; André Gomes; Negredo; Enzo Pérez; Cancelo; Nani; Ezequiel Garay|Garay; Kondogbia; Simone Zaza|Zaza; Gabriel Paulista; Coquelin; Kang-in Lee; Lee Kang-in; Maxi Gómez; Cillessen; Hugo Duro; Javi Guerra; Pepelu; Mosquera; Cheryshev; Daniel Wass|Wass; Diakhaby; Hugo Guillamón; Yunus Musah|Musah; Edinson Cavani|Cavani; Edmundo Suárez; Claramunt; Tendillo; Ángel Castellanos; Solsona; Rainer Bonhof|Bonhof; Johnny Rep; Salif Keita; Fernando Morena; Kurt Welzl|Welzl; Frank Arnesen|Arnesen; Quique Sánchez Flores; Emiliano Moretti; Manuel Fernandes; Del Horno; Asier Del Horno; Mehmet Topal|Topal; Tino Costa; Aritz Aduriz|Aduriz; Pablo Piatti|Piatti; Julien Escudé|Escudé; Dragutinović; Christian Poulsen; Maresca; Saviola; Chevantón; Seydou Keita; Didier Zokora|Zokora; Squillaci; Konko; Diego Perotti|Perotti; Gary Medel|Medel; Carlos Bacca|Bacca; Stéphane Mbia|Mbia; Aleix Vidal; Alberto Moreno; Daniel Carriço|Carriço; Vicente Iborra|Iborra; Denis Suárez; Deulofeu; Fernando Llorente; Konoplyanka; Sergio Rico; Sergio Escudero; Ganso; Samir Nasri|Nasri; Jovetić; Franco Vázquez; Mudo Vázquez; Pablo Sarabia|Sarabia; Joaquín Correa; Luis Muriel|Muriel; Clément Lenglet|Lenglet; Kjaer; Gabriel Mercado; Tomáš Vaclík|Vaclik; Sergio Reguilón|Reguilón; Suso; Munir; Munir El Haddadi; Rafa Mir; Óliver Torres; Joan Jordán; Erik Lamela; Gonzalo Montiel|Montiel; Alex Telles|Telles; Dolberg; Bryan Gil; Loïc Badé|Badé; Nemanja Gudelj|Gudelj; Dodi Lukébakio|Lukébakio; Isaac Romero; Lucien Agoumé|Agoumé; Djibril Sow; Nyland; Vlachodimos; Alexis Sánchez; Azpilicueta; Adnan Januzaj|Januzaj; Diego Simeone|Simeone; Bebeto; Juan Carlos Unzué|Unzué; Toni Polster|Polster; Rinat Dassaev|Dassaev; Bilardo; Héctor Scotta|Scotta; Daniel Bertoni|Bertoni; Pintinho; Francisco López; Buyo; Antonio Álvarez; Achúcarro; Casquero; Pablo Alfaro; Javi Navarro; Vassilis Tsartas|Tsartas; Mornar; Robert Prosinečki|Prosinečki
+mx_selecao_atual
++r Hugo Souza
++u Ismaily
++e Dodô; Dedé; Lucas Veríssimo; Vitor Reis; Arthur Melo; Roberto Firmino|Firmino; Douglas Costa; David Neres|Neres; Bruno Henrique; Galeno|Wenderson Galeno; Thiago Galhardo|Galhardo; Luan; Dudu; Diego Souza; Anderson Talisca|Talisca; Jemerson; Fábio Santos; Danilo Luiz; Bremer|Gleison Bremer; Diego Tardelli
+mx_tecnico
++r Fernando Diniz|Diniz; Cuca; Jorge Jesus
++e Mano Menezes|Mano; Pia Sundhage|Pia; Domènec Torrent|Dome; Lisca|Lisca Doido; Hansi Flick|Flick; Diego Simeone|Simeone
++u Dori Kürschner; Gentil Cardoso; Ademar Pimenta; Nereo Rocco
++e Papai Joel; Oswaldo Alvarez; Carlos Alberto Torres; João Saldanha|Saldanha; Cláudio Tencati; Umberto Louzer; Eduardo Barroca; Pedro Caixinha|Caixinha; Bruno Lage; Jesualdo Ferreira; Pepa; Diego Aguirre; Edgardo Bauza; Patón Bauza; Juan Carlos Osorio|Osorio; Miguel Ángel Ramírez; Martín Varini; Gustavo Quinteros; Nicolás Larcamón|Larcamón; Thiago Carpini|Carpini; Alberto Valentim; Marcelo Fernandes; Alejandro Sabella|Sabella; José Pekerman|Pekerman; Alfio Basile|Basile; Diego Maradona|Maradona; Guillermo Barros Schelotto; Manuel Pellegrini|Pellegrini; Néstor Lorenzo; Gustavo Alfaro; Sebastián Beccacece; Laurent Blanc; Raymond Domenech|Domenech; Aimé Jacquet|Jacquet; Michel Platini; Hervé Renard|Renard; Rudi Garcia; Christophe Galtier|Galtier; Gérard Houllier|Houllier; Guy Roux; Sven-Göran Eriksson|Eriksson; Roy Hodgson|Hodgson; Gareth Southgate|Southgate; Sam Allardyce; Harry Redknapp; Frank Lampard|Lampard; Steven Gerrard; Wayne Rooney; Graham Potter; Eddie Howe; Sean Dyche|Dyche; David Moyes|Moyes; Brendan Rodgers|Rodgers; Kenny Dalglish; Jock Stein; Franz Beckenbauer|Beckenbauer; Helmut Schön; Sepp Herberger|Herberger; Jürgen Klinsmann|Klinsmann; Berti Vogts; Rudi Völler; Otto Rehhagel|Rehhagel; Udo Lattek|Lattek; Ralf Rangnick|Rangnick; Ralph Hasenhüttl; Oliver Glasner|Glasner; Vincent Kompany|Kompany; Enzo Bearzot|Bearzot; Cesare Maldini; Cesare Prandelli|Prandelli; Luciano Spalletti|Spalletti; Gennaro Gattuso|Gattuso; Massimiliano Allegri|Allegri; Maurizio Sarri|Sarri; Stefano Pioli|Pioli; Thiago Motta; Enzo Maresca|Maresca; Andrea Pirlo; Roberto Di Matteo; Di Matteo; Walter Mazzarri; Dick Advocaat|Advocaat; Frank Rijkaard|Rijkaard; Ronald Koeman|Koeman; Bert van Marwijk; Ten Hag; Arne Slot; Ruud Gullit; Leo Beenhakker; Luis Aragonés|Aragonés; Luis de la Fuente; De la Fuente; Julen Lopetegui|Lopetegui; Ernesto Valverde; Xavi Hernández; Roberto Martínez; Fernando Hierro; Andoni Iraola|Iraola; Quique Setién|Setién; Javier Aguirre; Jorge Costa; André Villas-Boas; Villas-Boas; Rúben Amorim|Amorim; Sérgio Conceição; Nuno Espírito Santo; Marco Silva; Paulo Bento; Paulo Fonseca; Zlatko Dalić|Dalić; Slaven Bilić; Vahid Halilhodžić; Ange Postecoglou|Postecoglou; Ole Gunnar Solskjaer|Solskjaer; Thomas Frank; Graham Arnold; Hajime Moriyasu|Moriyasu; Walid Regragui|Regragui; Aliou Cissé; Toninho Cerezo; Otto Bumbel; Jorge Vieira; Jair Pereira; Jair Picerni|Picerni; Nelsinho; Cabralzinho; Lori Sandri; Dino Sani; Procópio Cardoso
+es_tenistas
++u Betty Stöve; Jaroslav Drobný; Carlos Kirmayr
++e Felipe Meligeni; Rafael Matos; Marcelo Demoliner; Orlando Luz; João Reis; Gustavo Heide; Matheus Pucinelli; Guilherme Clezar; Edison Mandarino; Paula Gonçalves; Carolina Meligeni; Carolina Alves; Ingrid Martins; Nauhany Silva; Naná Silva; Victoria Barros; Marcos Hocevar; Alexandre Simoni; Francisco Costa; Gisele Miró; Andrea Vieira; Dadá Vieira; Cláudia Monteiro; Maria Fernanda Alves; Nanda Alves; Daniel Dutra da Silva; Fernando Romboli; Ymanitu Silva; Luciano Darderi; Learner Tien; Alex Michelsen; Mariano Navone; Tomás Etcheverry; Cristian Garín; Alejandro Tabilo; Jelena Dokic; Alexei Popyrin; Peyton Stearns; McCartney Kessler; Sue Barker; Giovanni Mpetshi Perricard; Matteo Arnaldi; Yoshihito Nishioka; Janice Tjen; Lulu Sun; Botic van de Zandschulp; Tallon Griekspoor; Cliff Drysdale; Rafael Osuna; Camila Osorio; Daniel Galán; Thiago Tirante; Valentin Vacherot
+es_basquete
++u Razija Mujanović; Jatyr; Sucar
++e Marcelinho Machado; Yago dos Santos; Vitor Benite; JP Batista; Léo Meindl; Georginho; Algodão; João José Vianna; Maquininha; Jorge Guerra; Demétrius; Valtinho; Damiris Dantas; Érika de Souza; Iziane; Clarissa dos Santos; Adrianinha; Marta Sobral; Leila Sobral; Silvinha Luz; Cíntia Tuiú; Kelly Santos; Tainá Paixão; Stephanie Soares; Kamilla Cardoso; Isabela Ramona; Shamell; Olivinha; Murilo Becker; Hélio Rubens; Helinho; Tim Soares; Augusto Lima; João Marcelo Pereira; Lucas Dias; Gustavinho; Vítor Faverani; Fab Melo; Paulão Prestes; Ausar Thompson; Jabari Smith Jr.; Alex Sarr; Zaccharie Risacher; Stephon Castle; Ace Bailey; Dylan Harper; VJ Edgecombe; Kon Knueppel; Bol Bol; Christian Braun; Duncan Robinson; Bilal Coulibaly; Theo Papaloukas; Eduardo Nájera; Rolando Blackman; Yuta Watanabe; Yuki Kawamura; Cynthia Cooper; Napheesa Collier; Jewell Loyd; Skylar Diggins; Nneka Ogwumike; Arike Ogunbowale; Rhyne Howard; Aliyah Boston; Cameron Brink; JuJu Watkins; Amaya Valdemoro; Gabby Williams; Marine Johannès; Teresa Weatherspoon; Rebecca Lobo; Metta World Peace; John Paxson; Bill Cartwright; Jud Buechler; Bill Wennington; Randy Brown; Stacey King; Craig Hodges; Artis Gilmore; Chet Walker; Norm Van Lier; Reggie Theus; Orlando Woolridge; Ron Mercer; Coby White; Matas Buzelis; Ayo Dosunmu; Tony Snell; Michael Cooper; Kurt Rambis; Mychal Thompson; Norm Nixon; Mitch Kupchak; Cedric Ceballos; Travis Knight; Brian Shaw; Devean George; Mark Madsen; Samaki Walker; Smush Parker; Malik Monk; Talen Horton-Tucker; Stanley Johnson; Wenyen Gabriel; Jarred Vanderbilt; Gabe Vincent; Christian Wood; Cam Reddish; Max Christie; Dalton Knecht; Jaxson Hayes; Dorian Finney-Smith; Jake LaRavia; Isaiah Rider; Connie Hawkins; Satch Sanders; Paul Silas; Tiny Archibald; Dino Radja; Antoine Walker; Ricky Davis; James Posey; Enes Kanter; Robert Williams III; Grant Williams; Payton Pritchard; Sam Hauser; Luke Kornet; Tacko Fall; Xavier McDaniel; Todd Day; Mark Blount; Jordan Crawford; Anfernee Simons; Neemias Queta; Baylor Scheierman; Jordan Walsh; Hugo González; Noa Essengue; Semi Ojeleye
+mx_casa_papel
++r Arturo Román|Arturito|Arturo; Alison Parker|Alison; Mónica Gaztambide|Mónica; Alicia Sierra|Sierra; Rio|Aníbal Cortés|Aníbal
++e Tóquio|Silene Oliveira|Silene; Nairóbi|Ágata Jiménez|Ágata; Denver|Daniel Ramos; Moscou|Agustín Ramos; Helsinque|Mirko Dragic|Mirko; Oslo|Radko Dragic|Radko; Palermo|Martín Berrote; Professor|Sergio Marquina; Berlim|Andrés de Fonollosa; Marselha|Marsella; Manila|Julia Martos
++m Matías|Pamplona; Benjamín|Benjamín Martínez; Jakov; Paula Vicuña|Paula; Mariví Fuentes|Mariví; Alberto Vicuña; Mario Urbaneja|Governador do Banco da Espanha; René; Axel; Cameron; Roi; Keila; Bruce; Damián; Camille; Polignac
++l Pablo Ruiz; Francisco Torres|Senhor Torres; Mercedes|Mercedes Colmenar; Miguel Fernández; Ariadna Cascales
++u Salva; Teniente Arteche
+mx_sitio
++r Narizinho|Lúcia; Quindim|Rinoceronte; Caipora
++e Doutor Caramujo|Dr. Caramujo; Marquês de Rabicó|Marquês; Dona Carochinha|Dona Carocha; Seu Elias Turco|Seu Elias|Elias Turco; Vaca Mocha|Mocha; Zé Carneiro; Pesadelo; Dom Quixote; Lobo Mau; Chapeuzinho Vermelho; Aladim; Pedro Malasartes|Malazarte
++m Major Agarra-e-não-larga-mais|Major Agarra; João Faz-de-Conta|Faz-de-Conta; Tom Mix; Miss Sardine|Senhorita Sardinha; Hans Staden; São Jorge; Shirley Temple; Barão de Münchausen; Rocinante
++l Dona Antonica|Antonica|Dona Tonica; Mestre Camarão; Flor das Alturas
++u Meioameio; Doutor Zamenhof|Dr. Zamenhof
+mx_quadro
++c Noite Estrelada|A Noite Estrelada
++r Quarto em Arles|O Quarto; Independência ou Morte|O Grito do Ipiranga; Autorretrato de Van Gogh|Autorretrato; Pombas da Paz|Pomba da Paz
++e Bacchus|Baco
++e Guerra e Paz; Futebol; Café à Noite; Autorretrato com a Orelha Cortada; Lírios; Íris; Amendoeira em Flor; Campo de Trigo com Corvos; Noite Estrelada sobre o Ródano; Mulher com Sombrinha; A Ponte Japonesa; Um Bar no Folies-Bergère; O Tocador de Pífaro; O Almoço dos Barqueiros; Rosa e Azul; Um Domingo na Grande Jatte; Os Banhistas; Os Jogadores de Cartas; Monte Santa Vitória; As Grandes Banhistas; De Onde Viemos? Quem Somos? Para Onde Vamos?; Mulheres do Taiti; O Cristo Amarelo; A Dança; A Alegria de Viver; O Estúdio Vermelho; O Velho Guitarrista; Garota Diante do Espelho; A Traição das Imagens; Golconda; Os Amantes; Império das Luzes|O Império das Luzes; O Elefante; Os Elefantes; Cisnes Refletindo Elefantes; O Grande Masturbador; Cristo de São João da Cruz; A Tentação de Santo Antônio; Girafa em Chamas; A Coluna Partida; Autorretrato com Colar de Espinhos; Whaam!; Garota Afogada; Washington Atravessando o Delaware; O Jardim das Delícias; Jogos Infantis; O Casamento Camponês; A Queda de Ícaro; A Lição de Anatomia do Dr. Tulp; A Lição de Anatomia; O Retorno do Filho Pródigo; A Noiva Judia; A Leiteira; Vista de Delft; A Arte da Pintura; O Astrônomo; O Geógrafo; Mulher Lendo uma Carta; A Rendeira; O Juízo Final; A Anunciação; A Virgem das Rochas; Salvator Mundi; São João Batista; Ginevra de' Benci; A Primavera; Vênus e Marte; Vênus de Urbino; Baco e Ariadne; Medusa; Judite e Holofernes; Judite Decapitando Holofernes; Narciso; A Vocação de São Mateus; Davi com a Cabeça de Golias; Vênus Adormecida; A Tempestade; O Enterro do Conde de Orgaz; Vista de Toledo; A Rendição de Breda; Vênus ao Espelho; Retrato do Papa Inocêncio X; O Três de Maio; Três de Maio de 1808; 3 de Maio de 1808; A Maja Nua; A Maja Vestida; O Sono da Razão Produz Monstros; O Balanço; Napoleão Cruzando os Alpes; A Coroação de Napoleão; A Grande Odalisca; O Banho Turco; A Balsa da Medusa; As Respigadoras; O Angelus|Angelus; A Origem do Mundo; O Desesperado; Enterro em Ornans; Os Quebradores de Pedra; Caminhante sobre o Mar de Névoa; O Monge à Beira-Mar; O Temerário Combatente; Chuva, Vapor e Velocidade; O Carro de Feno; O Menino Azul; O Retrato de Adele Bloch-Bauer; Retrato de Adele Bloch-Bauer I; Dânae; A Árvore da Vida; Composição VIII; Composição II em Vermelho, Azul e Amarelo; Broadway Boogie-Woogie; Quadrado Preto sobre Fundo Branco; Branco sobre Branco; Nu Descendo uma Escada; Eu e a Aldeia; Os Noivos da Torre Eiffel; O Aniversário; Número 5; No. 5, 1948; Convergência; Interior Holandês; O Carnaval do Arlequim; A Grande Onda; Kanagawa; A Cuca; O Ovo; A Lua; Cartão-postal; O Pescador; EFCB; Estrada de Ferro Central do Brasil; Segunda Classe; Manacá; O Mamoeiro; A Estudante Russa; Cinco Moças de Guaratinguetá; Samba; Navio de Emigrantes; Mário na Rede; Menino com Lagartixas; Bananal; Iracema; Batalha dos Guararapes; Batalha Naval do Riachuelo; Combate Naval do Riachuelo; Caipira Picando Fumo; O Violeiro; O Importuno; O Derrubador Brasileiro; Fundação de São Vicente; O Último Tamoio; Arrufos; A Redenção de Cam|Redenção de Cam; Proclamação da República; Gioventù; Criança Morta; Enterro na Rede; Cachorros Jogando Pôquer; Cães Jogando Pôquer; A Dança da Vida; Ansiedade; Madonna; Separação; Puberdade; O Pesadelo; O Escolar; O Carteiro Joseph Roulin; Retrato do Dr. Gachet; Doutor Gachet; Os Ciprestes; Campo de Trigo com Ciprestes; A Igreja de Auvers; A Vinha Encarnada; O Absinto; A Aula de Dança; A Classe de Dança; Bailarinas; No Moulin Rouge; A Cigana Adormecida; A Encantadora de Serpentes; Rua de Paris, Dia Chuvoso; Os Raspadores de Assoalho; O Berço; Boulevard Montmartre; O Casamento da Virgem; Madona Sistina; A Transfiguração; O Triunfo de Galateia; A Fornarina; O Cristo Morto; A Lamentação de Cristo; A Flagelação de Cristo; O Batismo de Cristo; O Beijo de Judas; A Trindade; A Batalha de San Romano; São Jorge e o Dragão; A Descida da Cruz; As Três Graças; O Rapto das Filhas de Leucipo; A Queda de Lúcifer; Relatividade; A Tentação de Santo Antão; A Nave dos Loucos; O Triunfo da Morte; O Fumante; Metamorfose de Narciso|A Metamorfose de Narciso; Galatea das Esferas; A Última Ceia de Dalí; Sonho Causado pelo Voo de uma Abelha; Crianças Correndo; Menina com Balão; Garota com Balão; Retrato de um Artista; A Bigger Splash; Benefits Supervisor Sleeping
+mx_modernismo_br
++u Zina Aita; Wilhelm Haarberg; Rosário Fusco; Ascânio Lopes; Agenor Barbosa
++e Renato Almeida; Álvaro Moreyra; Afonso Schmidt; Plínio Barreto; Olívia Guedes Penteado; Regina Graz; Antônio Gomide; Hildegardo Leão Velloso; Martins Ribeiro; Inácio da Costa Ferreira; Gregori Warchavchik; Mina Klabin; Blaise Cendrars; Heitor dos Prazeres; Djanira; Pancetti; Iberê Camargo; Bruno Giorgi; Maria Martins; Carlos Prado; Pedro Nava; Emílio Moura; Abgar Renault; Guilhermino César; Enrique de Resende; Martins de Almeida; João Alphonsus; Joaquim Inojosa; Luís da Câmara Cascudo; Câmara Cascudo; José Américo de Almeida; Mario Quintana; Marques Rebelo; Aníbal Machado; Dante Milano; Augusto Frederico Schmidt; Henriqueta Lisboa; Tasso da Silveira; Murilo Araújo; Jorge Fernandes; Lúcio Costa; Oscar Niemeyer; Camargo Guarnieri; Luciano Gallet; Lorenzo Fernández; Francisco Mignone; Humberto Mauro; Mário Peixoto; Prudente de Morais Neto; Manoel de Abreu; Oswaldo Costa; Geraldo Ferraz; Paulo Emílio; Cândido Mota Filho; Adalgisa Nery
+mx_pintor_br
++u Kazmer Fejér; Hahnemann Bacelar; Dimitri Ismailovitch; Lothar Charoux
++e Caetano da Costa Coelho; Félix Taunay|Taunay; Rugendas; Araújo Porto-Alegre; Hipólito Caron; Batista da Costa; Rosalbino Santoro; Arthur Luiz Piza; Raimundo Cela; Quirino da Silva; Waldemar da Costa; Danilo Di Prete; Luiz Sacilotto; Maurício Nogueira Lima; Hermelindo Fiaminghi; Abraham Palatnik; Aluísio Carvão; Décio Vieira; Kazuo Wakabayashi; Fayga Ostrower; Oswaldo Goeldi; Lívio Abramo; Lula Cardoso Ayres; Glênio Bianchetti; Carlos Vergara; Roberto Magalhães; Luiz Paulo Baravelli; Anna Bella Geiger; Wanda Pimentel; Abdias do Nascimento; Emanoel Araújo; Mestre Didi; Agostinho Batista de Freitas; Antônio Poteiro; Humberto Espíndola; Paulo Monteiro; Rodrigo Andrade; Fábio Miguez; Carlito Carvalhosa; Cristina Canale; Delson Uchôa; Alex Vallauri; Nunca; Nina Pandolfo; Speto; Zezão; Crânio; Mundano; Criola; Lucia Laguna; Marina Rheingantz; Ana Elisa Egreja; Rodolpho Parigi; O Bastardo; Juarez Machado; Ivald Granato; Yara Tupynambá; Sergio Ferro; Inos Corradin; Pedro Alexandrino; Ado Malagoli; Pedro Bruno; Garcia Bento; Henrique Cavalleiro; Marques Júnior; Carlos Oswald; Mário Navarro da Costa; Miguel Bakun; Alfredo Andersen; Poty Lazzarotto; Poty; Theodoro de Bona; Guido Viaro; Martinho de Haro; Meyer Filho; Franklin Cascaes; Rodrigo de Haro; Hassis; Eli Heil; Willy Zumblick; Genaro de Carvalho; Presciliano Silva; Alberto Valença; Mendonça Filho; Calasans Neto; Sante Scaldaferri; Jenner Augusto; Mário Cravo Neto; Newton Navarro; Dorian Gray Caldas; Theodoro Braga; Emmanuel Nassar; Ruy Meira; Moacir Andrade; Abelardo Zaluar; Milton Ribeiro; Lorenzato; Fernando Diniz; Emygdio de Barros; Adelina Gomes; Raphael Domingues; Aurora Cursino; Eleonore Koch; Niobe Xandó
+mx_poeta_br
++u Luís Delfino; Beatriz Brandão; Delfina Benigna da Cunha; Alceu Wamosy
++e Junqueira Freire; Gonçalves de Magalhães; Araújo Porto-Alegre; Luiz Gama; Silva Alvarenga; Alvarenga Peixoto; Bento Teixeira; Botelho de Oliveira; Caldas Barbosa; Vicente de Carvalho; Francisca Júlia; Teófilo Dias; Machado de Assis; Emiliano Perneta; Eduardo Guimaraens; Guilherme de Almeida; Ronald de Carvalho; Ribeiro Couto; Augusto Frederico Schmidt; Henriqueta Lisboa; Ascenso Ferreira; Catulo da Paixão Cearense; Leandro Gomes de Barros; Cego Aderaldo; Zé da Luz; José Lino Grünewald; Ronaldo Azeredo; Wlademir Dias-Pino; Moacyr Félix; José Paulo Paes; Péricles Eugênio da Silva Ramos; Geir Campos; Paulo Mendes Campos; Roberto Piva; Ivan Junqueira; Antonio Carlos Secchin; Carlos Nejar; Marly de Oliveira; Olga Savary; Neide Archanjo; Renata Pallottini; Maria Lúcia Dal Farra; Antonio Cicero; Eucanaã Ferraz; Carlito Azevedo; Claudia Roquette-Pinto; Nauro Machado; Bandeira Tribuzi; José Chagas; H. Dobal; Da Costa e Silva; Francisco Carvalho; Gerardo Mello Mourão; Artur Eduardo Benevides; Auta de Souza; Jorge Fernandes; Diógenes da Cunha Lima; Sérgio de Castro Pinto; Marcus Accioly; Alberto da Cunha Melo; Carlos Pena Filho; Solano Trindade; Miró da Muribeca; Tobias Barreto; Sosígenes Costa; Godofredo Filho; Ruy Espinheira Filho; Myriam Fraga; Affonso Ávila; Emílio Moura; Abgar Renault; Affonso Henriques Neto; Donizete Galvão; Ricardo Aleixo; Edimilson de Almeida Pereira; Oliveira Silveira; Cuti; Éle Semog; Elisa Lucinda; Viviane Mosé; Sérgio Vaz; Mel Duarte; Allan Dias Castro; Zack Magiezi; Pedro Gabriel; Luiza Romão; Fabrício Corsaletti; Fabrício Carpinejar; Bruna Beber; Ricardo Domeneck; Micheliny Verunschk; Lívia Natália; Lubi Prates; Bruna Mitrano; Adelaide Ivánova; J. G. de Araújo Jorge; Ariano Suassuna; Helena Kolody; Lila Ripoll; Lara de Lemos; Simões Lopes Neto; Luiz de Miranda; Felipe d'Oliveira; Alcides Villaça; Rubens Rodrigues Torres Filho; Glauco Mattoso; Régis Bonvicino; Frederico Barbosa; Maria Firmina dos Reis; Narcisa Amália; Nísia Floresta; José de Anchieta|Anchieta; José Bonifácio; Laurindo Rabelo; Bernardo Guimarães; Bruno de Menezes; Eneida; Paulo Setúbal; Raul de Leoni; Hermes Fontes; Tasso da Silveira; Augusto Massi; Heitor Ferraz
+mx_poeta_estrangeiro
++u Kim Sowol; Edith Södergran; Vasko Popa; Christopher Okigbo
++e Miguel Torga; Jorge de Sena; José Régio; Camilo Pessanha; António Nobre; Guerra Junqueiro; Teixeira de Pascoaes; Al Berto; Mário Cesariny; Ruy Belo; David Mourão-Ferreira; Natália Correia; Adília Lopes; Matilde Campilho; Sá de Miranda; Gil Vicente; Alda Lara; José Craveirinha; Noémia de Sousa; Alda Espírito Santo; Conceição Lima; Violeta Parra; Raúl Zurita; Sor Juana Inés de la Jaime Sabines; Amado Nervo; Rosario Castellanos; Ernesto Cardenal; Gioconda Belli; José Lezama Lima; Blanca Varela; Alejandra Pizarnik; Juan Gelman; Oliverio Girondo; Leopoldo Lugones; Idea Vilariño; Juana de Ibarbourou; Delmira Agustini; Marosa di Giorgio; Ida Vitale; Roque Dalton; José Asunción Silva; Vicente Aleixandre; Pedro Salinas; Jorge Guillén; Dámaso Alonso; Gerardo Diego; Garcilaso de la Vega; Góngora; Quevedo; Lope de Vega; San Juan de la Cruz; São João da Cruz; Jorge Manrique; Gloria Fuertes; Gabriel Celaya; Marianne Moore; Elizabeth Bishop; Anne Sexton; Robert Lowell; Audre Lorde; Gwendolyn Brooks; Adrienne Rich; Louise Glück; Mary Oliver; John Ashbery; Frank O'Hara; Henry Wadsworth Longfellow|Longfellow; Ralph Waldo Emerson; Emma Lazarus; Margaret Atwood; Leonard Cohen; Gerard Manley Hopkins; Thomas Hardy; Wilfred Owen; Philip Larkin; Carol Ann Duffy; Edmund Spenser; Andrew Marvell; George Herbert; Alexander Pope; Robert Burns; Walter Scott; Patrick Kavanagh; Lautréamont; André Breton; Louis Aragon; René Char; Francis Ponge; Henri Michaux; Yves Bonnefoy; Alfred de Vigny; Gérard de Nerval; Théophile Gautier; Ronsard; François Villon; Louise Labé; La Fontaine; Jean Cocteau; Paul Claudel; Saint-John Perse; Édouard Glissant; Georg Trakl; Stefan George; Gottfried Benn; Else Lasker-Schüler; Hans Magnus Enzensberger; Ingeborg Bachmann; Ariosto; Torquato Tasso; Ugo Foscolo; Gabriele D'Annunzio; Salvatore Quasimodo; Umberto Saba; Cesare Pavese; Pasolini; Patrizia Cavalli; Aleksandr Púchkin; Mikhail Lermontov|Lérmontov; Ossip Mandelstam; Serguei Iessiênin; Aleksandr Blok; Velimir Khlébnikov; Adam Zagajewski; Adam Mickiewicz; Zbigniew Herbert; Hesíodo; Anacreonte; Konstantinos Kaváfis; Yannis Ritsos; Nâzım Hikmet; Yunus Emre; Saadi; Ferdowsi; Forugh Farrokhzad; Al-Mutanabbi; Nizar Qabbani; Kabir; Kalidasa; Mirza Ghalib; Yehuda Amichai; Kobayashi Issa|Issa; Yosa Buson|Buson; Masaoka Shiki; Shuntaro Tanikawa; Li Po; Wang Wei; Bai Juyi; Bei Dao; Yi Sang; Ko Un; Wole Soyinka; Warsan Shire; Sándor Petőfi; Attila József; Mihai Eminescu; Tristan Tzara; Tomas Tranströmer; Inger Christensen
+mx_nobel_literatura
++u Karl Gjellerup; Verner von Heidenstam; Carl Spitteler
++e François Mauriac; Roger Martin du Gard; Bernard Shaw; William Butler Yeats; Nelly Sachs; S. Y. Agnon; Shmuel Yosef Agnon; Erik Axel Karlfeldt; Eyvind Johnson; Johannes V. Jensen; Frans Eemil Sillanpää
+mx_nobel_paz
++r ONU|Nações Unidas|Organização das Nações Unidas
++e Memorial
++u Fredrik Bajer; Klas Pontus Arnoldson; Élie Ducommun; Ferdinand Buisson; Tobias Asser
++e Carlos Saavedra Lamas; Centro para as Liberdades Civis; Campanha Internacional para a Abolição das Minas Terrestres; Carlos Filipe Ximenes Belo; Ximenes Belo; Joseph Rotblat; Pugwash; ONU|Forças de Paz da ONU; Elihu Root; Charles Dawes; Frank Kellogg; Nicholas Murray Butler; Léon Bourgeois; Carl von Ossietzky; Emily Greene Balch; John Mott; Albert Lutuli; René Cassin; Dominique Pire; Philip Noel-Baker; Quakers; Arthur Henderson; Norman Angell; Hjalmar Branting; Christian Lange; Nathan Söderblom; Ludwig Quidde; Alfred Fried; Henri La Fontaine; Auguste Beernaert; Paul d'Estournelles de Constant; William Randal Cremer; Ernesto Moneta; Louis Renault; Charles Albert Gobat; Instituto de Direito Internacional; Bureau Internacional da Paz
+mx_supermodelo
++u Lisa Fonssagrives; Bettina Graziani; Dorian Leigh; Dalma Callado
++e Ana Hickmann; Luciana Gimenez; Monique Evans; Xuxa; Daniella Cicarelli; Raica Oliveira; Fernanda Lima; Letícia Birkheuer; Jeísa Chiminazzo; Viviane Orth; Daiane Conterato; Emanuela de Paula; Samira Carvalho; Lea T; Carol Marra; Bruna Lirio; Camila Queiroz; Jesus Luz; Reynaldo Gianecchini; Paulo Zulu; Cauã Reymond; Rômulo Arantes Neto; Michael Camiloto; Yasmin Brunet; Betty Lago; Silvia Pfeifer; Veluma; Roberta Close; Ísis de Oliveira; Magda Cotrofe; Piera Ranieri; Fabiana Semprebom; Flávia Lucini; Flavia de Oliveira; Solange Wilvert; Luiza Scandelari; Barbara Berger; Renata Klem; Marina Dias; Talytha Pugliesi; Isabel Hickmann; Mariana Santana; Amira Pinheiro; Ari Westphal; Angelica Erthal; Lorena Maraschi; Kerolyn Soares; Rita Carreira; Fluvia Lacerda; Veruschka; Lauren Hutton; Beverly Johnson; Janice Dickinson; Gia Carangi; Brooke Shields; Milla Jovovich; Stella Tennant; Estella Warren; Lily Cole; Lily Donaldson; Agyness Deyn; Jessica Stam; Liya Kebede; Alek Wek; Imaan Hammam; Fei Fei Sun; Ming Xi; Sui He; Du Juan; Soo Joo Park; HoYeon Jung; Jung Ho-yeon; Kiko Mizuhara; Rila Fukushima; Hunter Schafer; Teddy Quinlivan; Hari Nef; Andreja Pejić; Nyle DiMarco; Vinnie Woolston; Mathias Lauridsen; River Viiperi; Andrés Velencoso; Bianca Balti; Eva Riccobono; Edie Campbell; Georgia May Jagger; Lottie Moss; Suki Waterhouse; Alexa Chung; Erin O'Connor; Jacquetta Wheeler; Karen Elson; Sophie Dahl; Jodie Kidd; Erin Wasson; Carolyn Murphy; Angela Lindvall; Bridget Hall; Maggie Rizer; Niki Taylor; Molly Sims; Marisa Miller; Brooklyn Decker; Chrissy Teigen; Nina Agdal; Alexis Ren; Chanel Iman; Selita Ebanks; Arlenis Sosa; Omahyra Mota; Lineisy Montero; Esther Cañadas; Inés Sastre; Judit Mascó; Blanca Padilla; Helena Noguerra; Inès de la Fressange; Dovima; Suzy Parker; Donyale Luna; Naomi Sims; Peggy Moffitt; Penelope Tree; Marisa Berenson; Pattie Boyd; Magdalena Frąckowiak; Małgosia Bela; Joanna Krupa; Vlada Roslyakova; Irina Pantaeva; Snejana Onopka; Hana Jirickova; Petra Němcová; Veronica Varekova; Constance Jablonski; Cindy Bruna; Aymeline Valade; Aurélie Claudel; Kris Grikaite; Vika Falileeva; Loli Bahia; Rianne van Rompaey; Vivien Solari; Hanne Gaby Odiele; Anouk Lepère; Elise Crombez; Caroline Winberg; Frida Gustavsson; Victoria Silvstedt; Lindsey Wixson; Jac Jagaciak; Lauren Wasser; Aaron Philip; Madeline Stuart; Amelia Gray; Iris Law; Lila Moss; Gabriela Hersham
+mx_brasil_classico
++u Philomena Borges; Dona Guidinha do Poço; Marafa; Música do Parnaso; Pedra Bonita
++e A Mão e a Luva; Ressurreição; Papéis Avulsos; Diva; As Minas de Prata; O Gaúcho; O Sertanejo; O Tronco do Ipê; Cinco Minutos; A Viuvinha; Encarnação; Sonhos d'Ouro; A Pata da Gazela; O Moço Loiro; A Luneta Mágica; O Garimpeiro; O Cabeleira; Numa e a Ninfa; Vida e Morte de M. J. Gonzaga de Sá; Os Bruzundangas; Cemitério dos Vivos; Urupês; Cidades Mortas; Negrinha; Contos Gauchescos; Lendas do Sul; Amar, Verbo Intransitivo; Contos Novos; O Rei da Vela; Pau-Brasil; Cobra Norato; Libertinagem; Estrela da Vida Inteira; Brás, Bexiga e Barra Funda; João Miguel; Caminho de Pedras; As Três Marias; Memorial de Maria Moura; Memórias do Cárcere; Caetés; Infância; Doidinho; Banguê; Usina; Riacho Doce; Tieta do Agreste; Suor; O País do Carnaval; São Jorge dos Ilhéus; Seara Vermelha; A Morte e a Morte de Quincas Berro d'Água; Tereza Batista Cansada de Guerra; Teresa Batista Cansada de Guerra; Tocaia Grande; O Sumiço da Santa; O Gato Malhado e a Andorinha Sinhá; O Continente; O Retrato; O Arquipélago; Clarissa; Um Certo Capitão Rodrigo; Ana Terra; Caminhos Cruzados; Música ao Longe; Um Lugar ao Sol; O Senhor Embaixador; O Prisioneiro; Tutameia; Manuelzão e Miguilim; Perto do Coração Selvagem; Água Viva; A Maçã no Escuro; O Lustre; A Cidade Sitiada; Felicidade Clandestina; A Legião Estrangeira; Uma Aprendizagem ou o Livro dos Prazeres; Um Sopro de Vida; A Via Crucis do Corpo; O Cão sem Plumas; A Educação pela Pedra; Sentimento do Mundo; Alguma Poesia; Claro Enigma; Brejo das Almas; Contos de Aprendiz; Romanceiro da Inconfidência; Viagem; Vaga Música; Ou Isto ou Aquilo; Poema Sujo; Romance d'A Pedra do Reino; O Santo e a Porca; O Bem-Amado; Beijo no Asfalto|O Beijo no Asfalto; Boca de Ouro; Toda Nudez Será Castigada; Álbum de Família; Bonitinha, mas Ordinária; Verão no Aquário; Antes do Baile Verde; Seminário dos Ratos; A Menina Morta; O Amanuense Belmiro; O Coronel e o Lobisomem; Reflexos do Baile; Um Copo de Cólera; Não Verás País Nenhum; Nove, Novena; Ópera dos Mortos; O Feijão e o Sonho; Éramos Seis; O Grande Mentecapto; O Menino no Espelho; O Ex-Mágico; Quarto de Despejo; Úrsula; A Falência; Parque Industrial; A Estrela Sobe; Chove nos Campos de Cachoeira; O Vampiro de Curitiba; A Grande Arte; Agosto; Morangos Mofados; Galvez, Imperador do Acre; Maíra; Casa-Grande & Senzala|Casa Grande e Senzala; Raízes do Brasil; Os Timbiras; I-Juca-Pirama; Primeiros Cantos; Últimos Cantos; Macário; As Primaveras; Suspiros Poéticos e Saudades; O Guesa; Broquéis; Missal; Eu e Outras Poesias; Via Láctea; Cartas Chilenas; Vila Rica; Obras Poéticas; O Noviço; O Juiz de Paz da Roça; Leonor de Mendonça; Uma Lágrima de Mulher; O Homem; O Coruja; Contos Fluminenses; Histórias da Meia-Noite; Várias Histórias; Páginas Recolhidas; Relíquias de Casa Velha; Vastas Emoções e Pensamentos Imperfeitos; Dois Irmãos; Budapeste; Cidade de Deus
+mx_escultor
++u Gislebertus; Claus Sluter; Properzia de' Rossi; Conceição dos Bugres; Galileo Emendabili
++e Louise Nevelson; Jaume Plensa; Eduardo Chillida; Jorge Oteiza; Julio González; Picasso; Fernando Botero|Botero; Isamu Noguchi; Yayoi Kusama; Jean Tinguely; César Baldaccini; Jacques Lipchitz; Naum Gabo; Antoine Pevsner; Vladimir Tatlin; Donald Judd; Dan Flavin; Carl Andre; Claes Oldenburg; George Segal; Rachel Whiteread; Daniel Chester French; Bartholdi|Frédéric Auguste Bartholdi; Augustus Saint-Gaudens; Antoine Bourdelle; Aristide Maillol; Jean-Baptiste Carpeaux; François Rude; Jean-Antoine Houdon; Edgar Degas; Bertel Thorvaldsen; Gustav Vigeland; Carl Milles; Ivan Meštrović; Nicola Pisano; Giovanni Pisano; Luca della Robbia; Arnolfo di Cambio; Alessandro Algardi; Tino di Camaino; Medardo Rosso; Marino Marini; Giacomo Manzù; Arnaldo Pomodoro; Lucio Fontana; Lorenzo Quinn; Bruno Catalano; Giuseppe Penone; Maurizio Cattelan; Cildo Meireles; Nuno Ramos; José Resende; Waltercio Caldas; Tomie Ohtake; Francisco Brennand|Brennand; Abelardo da Hora; Mestre Vitalino; Celso Antônio; Heitor da Silva Costa; Vasco Prado; Xico Stockinger; Antônio Caringi|Caringi; Rubem Valentim; Emanoel Araújo; Mário Cravo Júnior; Mário Cravo; Véio; Ana das Carrancas; Ernesto de Fiori; Julio Guerra; Ascânio MMM; Mary Vieira; Felícia Leirner; Siron Franco; Gabriel Orozco; Edgar Negret; Eduardo Ramírez Villamizar; Marta Colvin; Lola Mora; Joana Vasconcelos; João Cutileiro; Soares dos Reis; Machado de Castro; Zurab Tsereteli; Vera Mukhina; Ernst Neizvestny; El Anatsui; Edmonia Lewis; Simone Leigh; Kara Walker; Takashi Murakami; KAWS; Bernar Venet; Tony Cragg; Anthony Caro; Eduardo Paolozzi; Jacob Epstein; Käthe Kollwitz; Ernst Barlach; Veit Stoss; Peter Vischer; Alonso Berruguete; Juan Martínez Montañés; Gregorio Fernández; Mariano Benlliure; Unkei; Luisa Roldán; La Roldana; Anne Whitney; Harriet Hosmer; Olafur Eliasson; Tara Donovan; Janet Echelman; Theo Jansen; Marc Quinn
+mx_estilista
++u Markito; Ossie Clark; Conrado Segreto; Norman Hartnell
++e Fendi; Domenico Dolce; Stefano Gabbana; Missoni; Ermenegildo Zegna; Hermès|Thierry Hermès; Azzedine Alaïa; Claude Montana; Sonia Rykiel; Christian Lacroix; Emanuel Ungaro; Guy Laroche; Nigo; Walter Van Beirendonck; Geoffrey Beene; J.W. Anderson; Matthew Williamson; Paul Smith; Thomas Burberry|Burberry; Zandra Rhodes; Hardy Amies; Hugo Boss; Philipp Plein; Wolfgang Joop; Reem Acra; Viktor & Rolf; Manish Malhotra; Sabyasachi; Agatha Ruiz de la Prada; Adolfo Domínguez; Custo Dalmau; Loewe; Clodovil Hernandes; Adriana Degreas; Patricia Bonaldi; PatBo; Sandro Barros; Lethicia Bronstein; Vitor Zerbinato; Lorenzo Merlino; Isaac Silva; Airon Martin; Misci; Francisco Costa; Isabela Frugiuzele; Weider Silveiro; Jum Nakao; Thais Gusmão; Raquel Davidowicz; Fátima Lopes; Ana Salazar; José António Tenente; Felipe Oliveira Baptista; Nuno Gama; Pedro del Hierro; Gianfranco Ferré; Krizia; Alberta Ferretti; Nicola Trussardi|Trussardi; Laura Biagiotti; Mariano Fortuny; Romeo Gigli; Bottega Veneta; Haider Ackermann; Casey Cadwallader; Ludovic de Saint Sernin; Harris Reed; Christian Siriano; Bob Mackie; Edith Head; Vince Camuto; Kenneth Cole; Lacoste; Victoria Beckham
+mx_jornalista_br
++u Gontijo Teodoro; Berto Filho; Hilton Gomes; Cipriano Barata; Márcia Mendes
++e Renato Machado; Zeca Camargo; Marília Gabriela; Christina Lemos; Percival de Souza; Luiz Fara Monteiro; Mariana Gross; Mônica Teixeira; Gloria Vanique; Sabina Simonato; Joseval Peixoto; Monalisa Perrone; Leila Sterenberg; Maria Beltrão; Aline Midlej; Julia Duailibi; Valdo Cruz; Arnaldo Jabor; Guga Chacra; Octavio Guedes; Fernando Gabeira; Demétrio Magnoli; Ana Flor; Bete Pacheco; Giuliana Morrone; Camila Bomfim; Carla Araújo; Tiago Eltz; Carlos Tramontina; Carlos de Lannoy; Hélter Duarte; Silvana Ramiro; Ana Luiza Guimarães; Márcio Gomes; Tainá Falcão; Daniel Adjuto; Elisa Veeck; Muriel Porfiro; Raquel Landim; Thais Herédia; Caio Junqueira; Iuri Pitta; William Corrêa; Rafael Colombo; Evandro Cini; Luciana Barreto; Kenzô Machida; Ilze Scamparini; Jorge Pontual; Rodrigo Alvarez; Paulo Zero; Francisco José; Beatriz Castro; Bette Lucchese; José Raimundo; Neide Duarte; Isabela Assumpção; Alberto Gaspar; Graziela Azevedo; José Roberto Burnier; Britto Jr.; Diogo Mainardi; Ricardo Noblat; Juca Kfouri; Heródoto Barbeiro; Salomão Schvartzman; Mauro Beting; Franklin Martins; Tereza Cruvinel; Eliane Brum; Patrícia Campos Mello; Dora Kramer; Vera Magalhães; Malu Gaspar; Bernardo Mello Franco; Josias de Souza; Luis Nassif; Paulo Francis; Fernando Morais; Barbosa Lima Sobrinho; Líbero Badaró; Heron Domingues; Marcos Hummel; Valéria Monteiro; Léo Batista; Doris Giesse; Celso Kinjô; Carlos Monforte; Luiz Carlos Azenha; Hermano Henning; Analice Nicolau; Cynthia Benini; Karyn Bravo; Marcelo Torres; Darlisson Dutra; César Filho; Simone Queiroz; Márcia Dantas; Patrícia Rocha; Salcy Lima; Thalita Oliveira; Sérgio Aguiar; Ana Hickmann; Bruno Peruka; Matheus Furlan; Lana Canepa; Eduardo Oinegue; Paloma Tocci; Ticiana Villas Boas; Fábio Pannunzio; Luís Ernesto Lacombe|Lacombe; Amanda Klein; Mariana Ferrão; Izabella Camargo; Michelle Loreto; Eliana Marques; Jacqueline Brazil; Flávia Freire; Rosana Jatobá; Anne Lottermann; Carlos Magno; Patrícia Calderón; Thiago Oliveira; Tino Marcos; Mylena Ciribelli; Fernanda Gentil; Bárbara Coelho; Karine Alves; Alex Escobar; Felipe Andreoli; Glenda Kozlowski; Abel Neto; Mauro Naves; Eric Faria; PVC; Paulo Vinícius Coelho; Milton Neves; Renata Fan; André Rizek; Marcelo Barreto; Renata Capucci; Murilo Salviano; Bianca Rothier; Cecília Malan; Leandro Stoliar; Lucas Mendes; Caio Blinder; Nina Lemos; Gilberto Dimenstein; Clóvis Rossi; Otavio Frias Filho; Mino Carta; Alberto Dines; Cláudio Abramo; Evandro Carlos de Andrade; Armando Nogueira; Alice-Maria; Ali Kamel; Glenn Greenwald
+mx_matematico
++c Newton|Isaac Newton
++r Arquimedes; Bhaskara
++u Qin Jiushao; Scipione del Ferro; Madhava; Lodovico Ferrari; Grace Chisholm Young
++e Apolônio de Perga; Heron de Alexandria; Ptolomeu; Al-Kashi; Liu Hui; Zu Chongzhi; Luca Pacioli; Bombelli; Simon Stevin; Mersenne; Desargues; Cavalieri; Torricelli; Huygens; Barrow; Wallis; Halley; Johann Bernoulli; L'Hôpital; Taylor; Maclaurin; De Moivre; Legendre; Monge; Johann Lambert|Lambert; Dirichlet; Kronecker; Kummer; Hermite; Liouville; Poisson; Möbius; Bolyai; Hamilton; De Morgan; Cayley; Sylvester; Venn; Stokes; Green; Minkowski; Hadamard; Lebesgue; Borel; Peano; Frege; Russell; Whitehead; Hardy; Littlewood; Tarski; Banach; Sierpiński; Chebyshev; Markov; Lyapunov; Gelfand; Pólya; Élie Cartan|Cartan; Dieudonné; Bourbaki; Jean-Pierre Serre|Serre; Deligne; Connes; Cédric Villani|Villani; Julia; Fatou; Milnor; Smale; Thurston; John Conway|Conway; Atiyah; June Huh; James Maynard; Hugo Duminil-Copin; Akshay Venkatesh; Caucher Birkar; Alessio Figalli; Manjul Bhargava; Martin Hairer; Ngô Bảo Châu; Shing-Tung Yau|Yau; Chern; Kodaira; Hironaka; Taniyama; Shimura; Goldbach; Edouard Lucas|Lucas; Júlio César de Mello e Souza; Celso Costa; Leopoldo Nachbin; Maurício Peixoto; Marcelo Viana; César Camacho; Fernando Codá Marques; Carlos Gustavo Moreira; Gugu; Mário Schenberg; Souzinha; Ubiratan D'Ambrosio; Pedro Nunes; Bento de Jesus Caraça; Katherine Johnson; Florence Nightingale; Maria Gaetana Agnesi|Agnesi; Mary Cartwright; Julia Robinson; Karen Uhlenbeck; Ingrid Daubechies; Marília Chaves Peixoto; Thomas Bayes|Bayes; Galton; Pearson; Fisher; Shannon; Hamming; Knuth; Camille Jordan|Jordan; Schwarz; Clairaut; D'Alembert; Buffon; Condorcet; Argand; Steiner; Plücker; Chasles; Poncelet; Ceva; Menelau; Simson; Kepler; Galileu; Roberval; Fréchet; Hausdorff; Hopf; Brouwer; Heyting; Van der Waerden; Emil Artin|Artin; Hasse; Hurwitz; Frobenius; Schur; Burnside; Sophus Lie; Sylow; Mittag-Leffler; Volterra; Levi-Civita; Beltrami; Betti; Zariski; Bombieri; De Giorgi; Lax; Penrose; Yitang Zhang; Hannah Fry; Matt Parker; Dudeney; Martin Gardner
+mx_oscar_ator
++u Harold Russell; Haing S. Ngor; Katina Paxinou; Gale Sondergaard; Joseph Schildkraut; Miyoshi Umeki; George Arliss
++e Jared Leto; Louis Gossett Jr.; Jeremy Irons; Sean Connery; Jim Broadbent; Alec Guinness; John Gielgud; John Mills; David Niven; Jean Dujardin; Geoffrey Rush; Michael Douglas; F. Murray Abraham; Richard Dreyfuss; George C. Scott; Maximilian Schell; William Holden; Broderick Crawford; Ronald Colman; Fredric March; Ray Milland; Bing Crosby; Paul Lukas; James Cagney; Robert Donat; Paul Muni; Victor McLaglen; Charles Laughton; Wallace Beery; Lionel Barrymore; Warner Baxter; Emil Jannings; Mark Rylance; Christopher Plummer; Alan Arkin; George Clooney; Tim Robbins; Chris Cooper; Benicio del Toro; James Coburn; Martin Landau; Jack Palance; Don Ameche; Timothy Hutton; Melvyn Douglas; Christopher Walken; Jason Robards; George Burns; Joel Grey; Ben Johnson; Walter Matthau; Peter Ustinov; Martin Balsam; Ed Begley; George Chakiris; George Kennedy; Gig Young; Hugh Griffith; Burl Ives; Red Buttons; Anthony Quinn; Edmond O'Brien; Frank Sinatra; Karl Malden; George Sanders; Dean Jagger; Walter Huston; Edmund Gwenn; James Dunn; Barry Fitzgerald; Charles Coburn; Van Heflin; Donald Crisp; Walter Brennan; Thomas Mitchell; Helen Hunt; Jessica Tandy; Marlee Matlin; Geraldine Page; Sissy Spacek; Louise Fletcher; Ellen Burstyn; Glenda Jackson; Maggie Smith; Barbra Streisand; Julie Christie; Patricia Neal; Anne Bancroft; Simone Signoret; Susan Hayward; Joanne Woodward; Anna Magnani; Shirley Booth; Judy Holliday; Olivia de Havilland; Jane Wyman; Loretta Young; Joan Crawford; Jennifer Jones; Greer Garson; Joan Fontaine; Ginger Rogers; Luise Rainer; Claudette Colbert; Marie Dressler; Norma Shearer; Mary Pickford; Janet Gaynor; Jamie Lee Curtis; Youn Yuh-jung; Melissa Leo; Rachel Weisz; Marcia Gay Harden; Judi Dench; Kim Basinger; Juliette Binoche; Mira Sorvino; Dianne Wiest; Anna Paquin; Mercedes Ruehl; Brenda Fricker; Olympia Dukakis; Anjelica Huston; Peggy Ashcroft; Linda Hunt; Mary Steenburgen; Maureen Stapleton; Vanessa Redgrave; Beatrice Straight; Lee Grant; Tatum O'Neal; Eileen Heckart; Cloris Leachman; Helen Hayes; Goldie Hawn; Ruth Gordon; Estelle Parsons; Sandy Dennis; Shelley Winters; Lila Kedrova; Margaret Rutherford; Patty Duke; Rita Moreno; Shirley Jones; Wendy Hiller; Dorothy Malone; Jo Van Fleet; Eva Marie Saint; Donna Reed; Gloria Grahame; Kim Hunter; Josephine Hull; Mercedes McCambridge; Claire Trevor; Celeste Holm; Anne Baxter; Anne Revere; Ethel Barrymore; Teresa Wright; Mary Astor; Jane Darwell; Hattie McDaniel; Fay Bainter; Alice Brady
+mx_pensador_social
++u Harriet Martineau; Manoel Bomfim; Pierre Clastres; Virgínia Bicudo; Ferdinand Tönnies
++e Friedrich Engels; Manuel Castells; Edgar Morin; Alain Touraine; Raymond Aron; Herbert Spencer; Thorstein Veblen; W. E. B. Du Bois; Jane Addams; Patricia Hill Collins; Kimberlé Crenshaw; Betty Friedan; Silvia Federici; Saskia Sassen; Richard Sennett; Eva Illouz; Stuart Hall; Homi Bhabha; Gayatri Spivak; Aimé Césaire; Achille Mbembe; Aníbal Quijano; Fritz Perls; Jerome Bruner; David Ausubel; Daniel Goleman; Aaron Beck; Albert Ellis; Marsha Linehan; Steven Pinker; Jordan Peterson; Brené Brown; Lewis Morgan; Radcliffe-Brown; Evans-Pritchard; Philippe Descola; Tim Ingold; David Graeber; Lucien Febvre; Philippe Ariès; Michelle Perrot; Roger Chartier; Perry Anderson; Peter Burke; Christopher Hill; Carlo Ginzburg; Jared Diamond; Niall Ferguson; Arnold Toynbee; Oswald Spengler; Johan Huizinga; Leopold von Ranke; Jules Michelet; Reinhart Koselleck; Robert Darnton; Howard Zinn; Joan Scott; Natalie Zemon Davis; Hayden White; Mary Beard; Tony Judt; Paul Veyne; François Dosse; Francisco de Oliveira; Antonio Candido; Sílvio Romero; Beatriz Nascimento; Neusa Santos Souza; Djamila Ribeiro; Silvio Almeida; José Murilo de Carvalho; Emília Viotti da Costa; Mary del Priore; Laura de Mello e Souza; Fernando Novais; Carlos Guilherme Mota; João José Reis; Luiz Felipe de Alencastro; Sidney Chalhoub; Evaldo Cabral de Mello; Manuela Carneiro da Cunha; Alba Zaluar; Eunice Durham; Ruth Cardoso; Luiz Mott; Peter Fry; Ricardo Antunes; Marilena Chaui; Leandro Karnal; Ailton Krenak; Davi Kopenawa; Câmara Cascudo; Varnhagen; Rocha Pombo; Contardo Calligaris; Maria Rita Kehl; Christian Dunker; Vera Iaconelli; Augusto Cury; Rossandro Klinjey; Ana Mae Barbosa; Rousseau; Montesquieu; Thomas Piketty; Immanuel Wallerstein; Samuel Huntington; Francis Fukuyama; Robert Putnam; Naomi Klein; Slavoj Žižek; Gilles Lipovetsky; Michel Maffesoli; Jean Baudrillard; Guy Debord; Marshall McLuhan; Pierre Lévy; Loïc Wacquant; Robert Castel; Didier Eribon; Bernard Lahire; Luc Boltanski; Nancy Fraser; Axel Honneth; Karl Mannheim; Karl Polanyi; Rosa Luxemburgo; Georg Lukács; Louis Althusser; Nicos Poulantzas; José Carlos Mariátegui|Mariátegui; Enrique Dussel; Néstor García Canclini; Jesús Martín-Barbero; Eduardo Galeano; Silvia Rivera Cusicanqui; Rita Segato; Walter Mignolo; María Lugones; Oyèrónkẹ́ Oyěwùmí
+mx_chef
++u Benê Ricardo; Taillevent; Esben Holmboe Bang; Sat Bains
++e Rodrigo Hilbert; Ana Maria Braga; Carlos Bertolazzi; Janaína Torres; Manoella Buffara; Renata Vanzetto; Danielle Dahoui; Alberto Landgraf; Pierre Troisgros; João Diamante; Saulo Jennings; Paulo Martins; Neide Rigo; Dadá; Beto Pimentel; Fabrício Lemos; Lisiane Arouca; Onildo Rocha; César Santos; Joca Pontes; Claudemir Barros; Wanderson Medeiros; Flávio Trombino; Caio Soter; Henrique Gilberto; Guilherme Melo; Ivo Faria; Dona Lucinha; Celso Freire; Lênin Palhano; Vico Crocco; Guga Rocha; Raíza Costa; Danielle Noce; Beca Milano; Olivier Cozan; Flávio Federico; Lucas Corazza; Nina Horta; Telma Shiraishi; Edson Yamashita; Uilian Goya; Luiz Filipe Souza; Checho Gonzales; Dagoberto Torres; Roland Villard; Francesco Carli; Nello Cassese; Danio Braga; Ludmilla Soeiro; Teresa Corção; José Hugo Celidônio; Izabel Alvares; Elisa Fernandes; Dayse Paparoto; Leo Young; Michele Crispim; Rodrigo Massoni; Raul Lemos; Mohamad Hindi; Tati Barros; Fergus Henderson; Giorgio Locatelli; Pellegrino Artusi; Gino D'Acampo; Josep Roca; Karlos Arguiñano; Carme Ruscalleda; Santi Santamaria; José Avillez; Henrique Sá Pessoa; Ljubomir Stanisic; Vítor Sobral; Bernard Loiseau; Jacques Pépin; Philippe Etchebest; Cyril Lignac; François Vatel|Vatel; Pierre Koffmann; Raymond Blanc; Michel Roux; Albert Roux; Michel Roux Jr.; Claus Meyer; Mario Batali; Charlie Trotter; Alton Brown; Paula Deen; Adriano Zumbo; Samin Nosrat; Dan Barber; Aarón Sánchez; Graham Elliot; Christine Ha; Ming Tsai; Martin Yan; Ken Hom; Yoshihiro Murata; Hiroyuki Sakai; Chen Kenichi; Niki Nakayama; Garima Arora; Asma Khan; Madhur Jaffrey; Manu Chandra; Matt Moran; Nusret Gökçe; CZN Burak; Burak Özdemir; Micha Tsumura; Pedro Miguel Schiaffino; Donato de Santis; Christophe Krywonis; Dolli Irigoyen; Mauricio Asta; Osvaldo Gross; Harry Sasson; Jorge Rausch; Elena Reygadas; Gabriela Cámara; Jorge Vallejo; Daniela Soto-Innes; Marsia Taha; Kamilla Seidler; Johann Lafer; Eckart Witzigmann; Vladimir Mukhin; Selassie Atadika; Fatmata Binta; Pierre Thiam; Siba Mtongana; Reuben Riffel
+mx_cientista_mulher
++u Merit Ptah; Tapputi; Agnódice; Graziela Barroso; Marietta Blau; Aglaonice
++e Biruté Galdikas; Laura Bassi; Henrietta Swan Leavitt; Nancy Grace Roman; Anne L'Huillier; Carolyn Bertozzi; Mary Brunkow; Özlem Türeci; Sarah Gilbert; Kizzmekia Corbett; Ruth Nussenzweig; Neusa Amato; Natalia Pasternak; Margareth Dalcolmo; Niède Guidon; Marta Vannucci; Marília Chaves Peixoto; Celina Turchi; Zilda Arns; Tatiana Coelho de Sampaio; Rosaly Lopes; Beatriz Barbuy; Thaisa Storchi Bergmann; Márcia Barbosa; Vanderlan Bolzani; Lucia Previato; Joana D'Arc Félix; Viviane dos Santos Barbosa; Simone Maia Evaristo; Maria da Conceição Tavares; Emília Snethlage; Inge Lehmann; Eunice Foote; Marie Maynard Daly; Vandana Shiva; Mária Telkes; Ida Noddack; Marguerite Perey; Ruby Payne-Scott; Joan Curran; Agnes Pockels; Margaret Mead; Ruth Benedict; Trota de Salerno; Trotula; Metrodora; Hildegarda de Bingen; Enheduanna; Wang Zhenyi; Jane Marcet; Mary-Claire King; Esther Lederberg; Martha Chase; Ellen Ochoa; Eugenie Clark; Elizabeth Loftus; Melanie Klein; Anna Freud; Karen Horney; Mary Ainsworth; Brenda Milner; Marian Diamond; Maria Montessori; Emilia Ferreiro; Katie Bouman; Karen Spärck Jones; Kathleen Booth; Joan Clarke; Mary Cartwright; Julia Robinson; Maryna Viazovska; Ingrid Daubechies; Fabiola Gianotti; Lisa Randall; Sabine Hossenfelder; Janna Levin; Jill Tarter; Ellen Stofan; Carolyn Porco; Carolyn Shoemaker; Margaret Burbidge; Jane Luu; Sara Seager; Elena Cornaro Piscopia; Sofia Brahe; Maria Cunitz; Maria Winkelmann; Mileva Marić; Clara Immerwahr; Harriet Brooks; Tatiana Proskouriakoff; Mary Ward; Marianne North; Margarita Salas; Elena García Armada; Evelyn Miralles; Rebeca Gerschman; Cecilia Grierson; Branca Edmée Marques; Elvira Fortunato; Maria de Sousa; Toshiko Yuasa; Saruhashi Katsuko; Segenet Kelemu; Quarraisha Abdool Karim; Francisca Nneka Okeke; Samira Moussa; Sameera Moussa; Rana el Kaliouby; Rana Dajani
+mx_comediante_intl
++u Karl Valentin; Coluche; Raul Solnado; Niní Marshall; Bombo Fica
++e Roberto Bolaños; Stan Laurel; Oliver Hardy; Harpo Marx; Chico Marx; Moe Howard; Larry Fine; Curly Howard; Shemp Howard; Bud Abbott; Lou Costello; Spike Milligan; Eric Idle; Terry Gilliam; Terry Jones; Michael Palin; Graham Chapman; Hugh Laurie; Stephen Fry; Dawn French; Jennifer Saunders; Jack Whitehall; Lee Evans; Billy Connolly; Noel Fielding; Steve Coogan; Peter Kay; Frankie Boyle; Kevin Bridges; Daniel Sloss; James Acaster; Sarah Millican; Jo Brand; Romesh Ranganathan; Cheech Marin; Tommy Chong; Bo Burnham; Ken Jeong; Bobby Lee; Margaret Cho; Anthony Jeselnik; Tony Hinchcliffe; Mark Normand; Sam Morril; Nate Bargatze; Taylor Tomlinson; Iliza Shlesinger; Chelsea Handler; Kathy Griffin; Michelle Buteau; Roseanne Barr; Rosie O'Donnell; Bob Newhart; Lenny Bruce; Sam Kinison; Bill Hicks; Gilda Radner; Phil Hartman; Bill Hader; Kate McKinnon; Fred Armisen; Eddie Griffin; Jamie Foxx; D. L. Hughley; Mike Epps; Redd Foxx; Bill Cosby; Tim Allen; Ray Romano; Drew Carey; Bob Saget; Howie Mandel; Patton Oswalt; Marc Maron; Demetri Martin; Tim Minchin; Jim Jefferies; Barry Humphries; Dame Edna; Hannibal Buress; Eric Andre; Tim Heidecker; Nathan Fielder; Weird Al Yankovic; Carrot Top; Gallagher; Beppe Grillo; Checco Zalone; Dario Fo; Franco Franchi; Ciccio Ingrassia; Fernandel; Bourvil; Florence Foresti; Dieudonné; Raymond Devos; Fary; Santiago Segura; Chiquito de la Calzada; Gila; Miguel Gila; Buenafuente; Andreu Buenafuente; David Broncano; Dani Rovira; Eva Hache; Vasco Santana; António Silva; Fernando Rocha; Nuno Markl; César Mourão; Camilo de Oliveira; Adal Ramones; Franco Escamilla; Sofía Niño de Rivera; Resortes; Polo Polo; La India María; Andrés López; Jorge Porcel; Alberto Olmedo; Olmedo; Tato Bores; Antonio Gasalla; Enrique Pinti; Diego Capusotto; Guillermo Francella; Coco Legrand; Stefan Kramer; Les Luthiers; Daniel Rabinovich; Kapil Sharma; Vir Das; Zakir Khan; Takeshi Kitano; Hitoshi Matsumoto; Ken Shimura; Stephen Chow; Yoo Jae-suk; Loriot; Otto Waalkes; Hape Kerkeling; Bülent Ceylan; Bassem Youssef; Adel Emam; Khaby Lame; Loyiso Gola; Cem Yılmaz; Karl Pilkington
+mx_diretor
++r Irmãos Russo|Anthony Russo|Joe Russo; Irmãos Coen|Joel Coen|Ethan Coen
++e Irmãos Lumière|Auguste Lumière|Louis Lumière; Irmãos Dardenne|Jean-Pierre Dardenne|Luc Dardenne; Irmãs Wachowski|Lana Wachowski|Lilly Wachowski; Zé do Caixão|José Mojica Marins; Irmãos Safdie|Benny Safdie|Josh Safdie
++u Alice Guy-Blaché; Souleymane Cissé; Věra Chytilová
++e Tony Scott; Milos Forman; Noah Baumbach; Emerald Fennell; Patty Jenkins; Ava DuVernay; Nancy Meyers; Nora Ephron; Penny Marshall; Barbra Streisand; Mira Nair; Lina Wertmüller; Claire Denis; Julia Ducournau; Coralie Fargeat; Justine Triet; Maya Deren; Ida Lupino; Dorothy Arzner; Claudia Llosa; Carlos Diegues; Arnaldo Jabor; Bruno Barreto; Fábio Barreto; Tata Amaral; Suzana Amaral; Carla Camurati; Lúcia Murat; Sandra Kogut; Helena Solberg; Adélia Sampaio; Zózimo Bulbul; Lima Barreto; Carlos Manga; Watson Macedo; Roberto Santos; Luís Sérgio Person; Walter Lima Jr.; Walter Hugo Khouri; Carlos Reichenbach; Heitor Dhalia; Cláudio Assis; Paulo Caldas; Marcelo Gomes; Hilton Lacerda; Adirley Queirós; André Novais Oliveira; Gabriel Martins; Andrucha Waddington; Breno Silveira; Afonso Poyart; Wagner Moura; Selton Mello; Lázaro Ramos; Sergio Bianchi; João Moreira Salles; Alê Abreu; Otto Guerra; Hugo Prata; Aly Muritiba; Fernando Coimbra; Jeferson De; Joel Zito Araújo; Vicente Amorim; Mauro Lima; René Sampaio; Marcus Baldini; Ryan Coogler; Tobe Hooper; Dario Argento; Mario Bava; Lucio Fulci; James Wan; Mike Flanagan; Eli Roth; Rob Zombie; Bobby Farrelly; Peter Farrelly; Steve McQueen; Danny Boyle; Sam Mendes; Ken Loach; Mike Leigh; David Lean; Carol Reed; Michael Powell; Richard Attenborough; Tom Hooper; Joe Wright; Matthew Vaughn; Terry Gilliam; Peter Greenaway; Nicolas Roeg; Martin McDonagh; Theo Angelopoulos; Costa-Gavras; John Huston; William Wyler; Fred Zinnemann; Cecil B. DeMille; D. W. Griffith; Victor Fleming; George Cukor; Vincente Minnelli; Stanley Donen; Otto Preminger; Douglas Sirk; Nicholas Ray; Robert Altman; Mike Nichols; Arthur Penn; Sam Peckinpah; Hal Ashby; William Friedkin; Michael Cimino; Oliver Stone; Peter Bogdanovich; John Cassavetes; Michael Mann; Barry Levinson; Rob Reiner; John Hughes; Joe Dante; Ivan Reitman; Jason Reitman; Harold Ramis; Mel Brooks; Mel Gibson; Kevin Costner; Robert Redford; Ben Affleck; Bradley Cooper; George Clooney; Angelina Jolie; Gus Van Sant; Richard Linklater; Steven Soderbergh; Todd Haynes; Todd Solondz; Todd Phillips; Alexander Payne; Spike Jonze; Michel Gondry; Charlie Kaufman; Harmony Korine; Sean Baker; Kelly Reichardt; Brady Corbet; Zach Cregger; David Ayer; Antoine Fuqua; John Singleton; Tyler Perry; F. Gary Gray; Justin Lin; Chad Stahelski; Roland Emmerich; Wolfgang Petersen; Ernst Lubitsch; Robert Wiene; Tom Tykwer; Edward Berger; Carlos Saura; Víctor Erice; Alejandro Amenábar; J. A. Bayona; Álex de la Iglesia; Isabel Coixet; Icíar Bollaín; Jaume Balagueró; Manoel de Oliveira; Miguel Gomes; João César Monteiro; João Pedro Rodrigues; António-Pedro Vasconcelos; Ettore Scola; Giuseppe Tornatore; Roberto Benigni; Nanni Moretti; Paolo Sorrentino; Matteo Garrone; Luca Guadagnino; Marco Bellocchio; Alice Rohrwacher; Franco Zeffirelli; Georges Méliès; Jean Cocteau; Alain Resnais; Éric Rohmer; Jacques Rivette; Claude Chabrol; Louis Malle; Jean-Pierre Melville; Jacques Demy; Claude Lelouch; Luc Besson; Jean-Pierre Jeunet; Leos Carax; Olivier Assayas; François Ozon; Jacques Audiard; Gaspar Noé; Mathieu Kassovitz; Olivier Nakache; Michel Hazanavicius; Abdellatif Kechiche; Jean-Jacques Annaud; Thomas Vinterberg; Bille August; Nicolas Winding Refn; Susanne Bier; Joachim Trier; Ruben Östlund; Victor Sjöström; Lasse Hallström; Aki Kaurismäki; Baltasar Kormákur; Andrey Zvyagintsev; Aleksandr Sokurov; Paweł Pawlikowski; Agnieszka Holland; Jerzy Skolimowski; István Szabó; Emir Kusturica; Cristian Mungiu; Radu Jude; Jan Švankmajer; Jiří Menzel; Juan José Campanella; Fabián Bielinsky; Damián Szifron; Santiago Mitre; Fernando Solanas; Pablo Trapero; Carlos Sorín; Lisandro Alonso; Sebastián Lelio; Patricio Guzmán; Raúl Ruiz; Carlos Reygadas; Michel Franco; Amat Escalante; Arturo Ripstein; Emilio Fernández; Tomás Gutiérrez Alea; Ciro Guerra; Takashi Miike; Takeshi Kitano; Ryusuke Hamaguchi; Hideo Nakata; Takashi Shimizu; Ishiro Honda; Isao Takahata; Makoto Shinkai; Satoshi Kon; Mamoru Hosoda; Katsuhiro Otomo; Hideaki Anno; Naomi Kawase; Kim Ki-duk; Lee Chang-dong; Hong Sang-soo; Yeon Sang-ho; Na Hong-jin; Chen Kaige; Jia Zhangke; John Woo; Tsui Hark; Stephen Chow; Lav Diaz; Tran Anh Hung; S. S. Rajamouli; Deepa Mehta; Asghar Farhadi; Jafar Panahi; Majid Majidi; Mohsen Makhmalbaf; Samira Makhmalbaf; Mohammad Rasoulof; Marjane Satrapi; Nadine Labaki; Youssef Chahine; Nuri Bilge Ceylan; Yılmaz Güney; Fatih Akin; Abderrahmane Sissako; Gavin Hood; Neill Blomkamp; George Miller; Baz Luhrmann; Peter Weir; Atom Egoyan; Brandon Cronenberg; Xavier Dolan; Denys Arcand; Sarah Polley; Ed Wood; Roger Corman; Russ Meyer; John Waters; Uwe Boll; Tommy Wiseau
+mx_escritor_mundo
++u Halldór Laxness; Sándor Márai; Ungulani Ba Ka Khosa; Felisberto Hernández; Robert Walser
++e Anne Brontë; George Eliot; Thomas Hardy; H. G. Wells; Jonathan Swift; Daniel Defoe; Robert Louis Stevenson; Rudyard Kipling; Joseph Conrad; D. H. Lawrence; E. M. Forster; Graham Greene; William Golding; Ian Fleming; Ian McEwan; Terry Pratchett; Douglas Adams; Nick Hornby; Zadie Smith; Hilary Mantel; Doris Lessing; Iris Murdoch; Muriel Spark; Daphne du Maurier; Ken Follett; Philip Pullman; E. L. James; Henry James; Edith Wharton; Louisa May Alcott; Harriet Beecher Stowe; Jack London; John Steinbeck; Harper Lee; J. D. Salinger; Truman Capote; Ursula K. Le Guin; Octavia Butler; Frank Herbert; Raymond Chandler; Dashiell Hammett; Jack Kerouac; Charles Bukowski; William Burroughs; Kurt Vonnegut; Philip Roth; Saul Bellow; John Updike; Paul Auster; Don DeLillo; Thomas Pynchon; Cormac McCarthy; James Baldwin; Alice Walker; Zora Neale Hurston; Ralph Ellison; Maya Angelou; Flannery O'Connor; Carson McCullers; Jonathan Franzen; David Foster Wallace; Joan Didion; Susan Sontag; Colson Whitehead; Sarah J. Maas; Rebecca Yarros; Nicholas Sparks; Danielle Steel; Nora Roberts; Sidney Sheldon; John Grisham; James Patterson; Harlan Coben; Gillian Flynn; Freida McFadden; Taylor Jenkins Reid; Ali Hazelwood; Casey McQuiston; Veronica Roth; Stephenie Meyer; Cassandra Clare; Meg Cabot; R. J. Palacio; Khaled Hosseini; Margaret Atwood; Alice Munro; Lucy Maud Montgomery; Yann Martel; Honoré de Balzac|Balzac; Stendhal; Émile Zola; Guy de Maupassant; Marguerite Duras; Marguerite Yourcenar; Louis-Ferdinand Céline; André Gide; Michel Houellebecq; Patrick Modiano; J. M. G. Le Clézio; Georges Perec; Boris Vian; Françoise Sagan; Colette; George Sand; Voltaire; Molière; Racine; Marquês de Sade; Maurice Leblanc; Georges Simenon; Friedrich Schiller; Heinrich Mann; Günter Grass; Heinrich Böll; Erich Maria Remarque; Stefan Zweig; Thomas Bernhard; Elfriede Jelinek; Peter Handke; Herta Müller; W. G. Sebald; Bernhard Schlink; Patrick Süskind; Michael Ende; Cornelia Funke; Christa Wolf; Friedrich Dürrenmatt; Max Frisch; Boccaccio; Alessandro Manzoni; Luigi Pirandello; Italo Svevo; Primo Levi; Natalia Ginzburg; Alberto Moravia; Elsa Morante; Cesare Pavese; Dino Buzzati; Antonio Tabucchi; Andrea Camilleri; Leonardo Sciascia; Carlo Collodi; Carlos Ruiz Zafón; Federico García Lorca; Camilo José Cela; Javier Marías; Arturo Pérez-Reverte; Rosa Montero; Miguel Delibes; Benito Pérez Galdós; Enrique Vila-Matas; Javier Cercas; Fernando Aramburu; Irene Vallejo; Camilo Castelo Branco; Almeida Garrett; Alexandre Herculano; Júlio Dinis; António Lobo Antunes; Lídia Jorge; Agustina Bessa-Luís; Miguel Torga; Vergílio Ferreira; José Cardoso Pires; Gonçalo M. Tavares; José Luís Peixoto; Afonso Cruz; Dulce Maria Cardoso; Isabela Figueiredo; Sophia de Mello Breyner Andresen; José Rodrigues dos Santos; Miguel Sousa Tavares; Luandino Vieira; Paulina Chiziane; Germano Almeida; Baltasar Lopes; Conceição Lima; Ben Okri; Buchi Emecheta; Ngũgĩ wa Thiong'o; Nadine Gordimer; J. M. Coetzee; Abdulrazak Gurnah; Léopold Senghor; Amadou Hampâté Bâ; Mariama Bâ; Scholastique Mukasonga; Alain Mabanckou; Nawal El Saadawi; Tahar Ben Jelloun; Leïla Slimani; Adolfo Bioy Casares; Ernesto Sabato; Silvina Ocampo; Ricardo Piglia; Manuel Puig; César Aira; Mariana Enriquez; Samanta Schweblin; Selva Almada; Roberto Bolaño; Gabriela Mistral; Alejandro Zambra; Benjamín Labatut; José Donoso; Antonio Skármeta; José María Arguedas; Carlos Fuentes; Laura Esquivel; Sor Juana Inés de la Cruz; Rosario Castellanos; Elena Poniatowska; Guadalupe Nettel; Valeria Luiselli; Fernanda Melchor; Juan Pablo Villalobos; Mario Benedetti; Eduardo Galeano; Juan Carlos Onetti; Horacio Quiroga; Cristina Peri Rossi; Augusto Roa Bastos; Miguel Ángel Asturias; Augusto Monterroso; Rubén Darío; Gioconda Belli; Alejo Carpentier; Leonardo Padura; Guillermo Cabrera Infante; José Martí; Derek Walcott; V. S. Naipaul; Jamaica Kincaid; Jean Rhys; Aimé Césaire; Maryse Condé; Patrick Chamoiseau; Maksim Górki; Boris Pasternak; Aleksandr Soljenítsin; Vassili Grossman; Svetlana Aleksiévitch; Ayn Rand; Isaac Bábel; Milan Kundera; Karel Čapek; Jaroslav Hašek; Henryk Sienkiewicz; Stanisław Lem; Imre Kertész; Ivo Andrić; Danilo Kiš; Ismail Kadaré; Mircea Cărtărescu; Elias Canetti; Hans Christian Andersen; Henrik Ibsen; Knut Hamsun; Karl Ove Knausgård; Jo Nesbø; Jostein Gaarder; Sigrid Undset; August Strindberg; Selma Lagerlöf; Astrid Lindgren; Stieg Larsson; Fredrik Backman; Tove Jansson; Anne Frank; Harry Mulisch; Sófocles; Eurípides; Ésquilo; Virgílio; Ovídio; Nikos Kazantzakis; Elif Shafak; Khalil Gibran; Amós Oz; David Grossman; S. Y. Agnon; Yuval Noah Harari; Rabindranath Tagore; Arundhati Roy; Jhumpa Lahiri; Aravind Adiga; Junichiro Tanizaki; Natsume Soseki; Osamu Dazai; Ryunosuke Akutagawa; Kenzaburo Oe; Banana Yoshimoto; Yoko Ogawa; Murasaki Shikibu; Sayaka Murata; Mo Yan; Liu Cixin; Lu Xun; Gao Xingjian; Yu Hua; Min Jin Lee; Patrick White; Peter Carey; Colleen McCullough; Markus Zusak; Katherine Mansfield; Eleanor Catton; Liane Moriarty; Sally Rooney; Colm Tóibín; Claire Keegan; John Banville; George Bernard Shaw; W. B. Yeats; Laurence Sterne; Esopo; La Fontaine
+mx_ator_hollywood
++u Lon Chaney; Broderick Crawford; Telly Savalas
++e Casey Affleck; Jack Black; James Franco; Roger Moore; Timothy Dalton; Daniel Kaluuya; John Boyega; Lakeith Stanfield; Alan Rickman; Brendan Gleeson; Barry Keoghan; Kit Harington; Joel Edgerton; Sam Worthington; Josh Hutcherson; Michael Cera; John Leguizamo; Andy García; Danny Trejo; Buster Keaton; Gary Cooper; Henry Fonda; Peter Fonda; Dennis Hopper; Tony Curtis; Jack Lemmon; Walter Matthau; Rock Hudson; Yul Brynner; Laurence Olivier; Orson Welles; Frank Sinatra; Dean Martin; Jerry Lewis; Elvis Presley; Christopher Lee; Vincent Price; Bela Lugosi; Boris Karloff; Chuck Norris; Steven Seagal; Jean-Claude Van Damme; Kevin Bacon; Kevin Kline; Dan Aykroyd; Chevy Chase; Steve Martin; Martin Short; John Candy; Rick Moranis; Michael J. Fox; Christopher Lloyd; Matthew Broderick; Rob Lowe; Emilio Estevez; Charlie Sheen; Martin Sheen; Val Kilmer; Richard Gere; Sam Neill; Tim Robbins; John Cusack; John Malkovich; Harvey Keitel; Joe Pesci; Ray Liotta; William Hurt; Jeremy Irons; Daniel Day-Lewis; Geoffrey Rush; Hugh Laurie; Rowan Atkinson; Philip Seymour Hoffman; Paul Giamatti; Paul Dano; Sean Bean; Sean Astin; Karl Urban; Zachary Quinto; Simon Pegg; Leonard Nimoy; William Shatner; Mark Hamill; Hayden Christensen; Tommy Lee Jones; Robert Duvall; Freddie Prinze Jr.; Ashton Kutcher; Jared Padalecki; Ian Somerhalder; Taylor Kitsch; Dylan O'Brien; Logan Lerman; Asa Butterfield; Finn Wolfhard; David Harbour; Neil Patrick Harris; David Schwimmer; Matt LeBlanc; Bob Odenkirk; Giancarlo Esposito; Peter Dinklage; Nikolaj Coster-Waldau; Max von Sydow; Daniel Brühl; Jean Dujardin; Omar Sy; Vincent Cassel; Omar Sharif; Riz Ahmed; Kumail Nanjiani; Steven Yeun; John Cho; Ken Watanabe; Hiroyuki Sanada; Billy Crystal; Jason Bateman; Zach Galifianakis; Ed Helms; Ken Jeong; Jeremy Strong; Paul Bettany; Robbie Coltrane; Michael Gambon; Richard Harris; David Thewlis; Domhnall Gleeson; Nicholas Hoult; Taron Egerton; Theo James; Sam Claflin; Terry Crews; Stephen Baldwin; Randy Quaid; Jack Quaid; Kiefer Sutherland; Stanley Tucci; John C. Reilly; J. K. Simmons; Michael Shannon; Michael Keaton; Michael Peña; Michael Madsen; Tim Roth; Tim Curry; Tim Allen; Macaulay Culkin; Kieran Culkin; Haley Joel Osment; Daniel Stern; Jaden Smith; Jackie Earle Haley; Mickey Rourke; Gene Wilder; Peter Sellers; Mel Brooks; Woody Allen; George Burns; Groucho Marx; Rodolfo Valentino; Errol Flynn; Tyrone Power; Montgomery Clift; William Holden; Robert Mitchum; Anthony Quinn; Peter O'Toole; Richard Burton; Alec Guinness; Peter Ustinov; David Niven; Ernest Borgnine; Lee Marvin; Lee Van Cleef; Eli Wallach; Charles Bronson; James Coburn; George C. Scott; Karl Malden; Rod Steiger; Mickey Rooney; Gene Autry; Eugene Levy; Dan Levy
+mx_atriz_hollywood
++u Clara Bow; Lillian Gish; Louise Brooks; Agnes Moorehead
++e Jennifer Coolidge; Emma Corrin; Emma Mackey; Naomi Watts; Milla Jovovich; Kristen Bell; Sadie Sink; Kate Beckinsale; Kate Mara; Rachel Weisz; Rachel Zegler; Amy Schumer; Mary-Kate Olsen; Ashley Olsen; Evangeline Lilly; Pom Klementieff; Letitia Wright; Danai Gurira; Robin Wright; Diane Kruger; Michelle Williams; Helen Hunt; Helena Bonham Carter; Olivia Wilde; Olivia Cooke; Lily-Rose Depp; Vanessa Kirby; Vanessa Redgrave; Marion Cotillard; Juliette Binoche; Audrey Tautou; Léa Seydoux; Greta Garbo; Marlene Dietrich; Joan Crawford; Jane Seymour; Tippi Hedren; Janet Leigh; Ava Gardner; Lana Turner; Ginger Rogers; Carmen Miranda; Bruna Marquezine; Fernanda Torres; Sophia Loren; Gina Lollobrigida; Claudia Cardinale; Monica Bellucci; Brigitte Bardot; Catherine Deneuve; Isabelle Huppert; Sally Field; Cher; Lady Gaga; Linda Hamilton; Laura Linney; Julianne Moore; Annette Bening; Linda Blair; Olivia Newton-John; Mary Elizabeth Winstead; Aubrey Plaza; Anna Kendrick; Anna Faris; Christina Applegate; Christina Hendricks; January Jones; Elisabeth Moss; Claire Danes; Claire Foy; Imelda Staunton; Lucy Boynton; Sandra Oh; Gemma Chan; Constance Wu; Stephanie Hsu; Hong Chau; Ziyi Zhang; Gong Li; Maggie Cheung; Rinko Kikuchi; Priyanka Chopra; Freida Pinto; Janelle Monáe; Regina Hall; Gabourey Sidibe; Thandiwe Newton; Thandie Newton; Keke Palmer; Halle Bailey; Zazie Beetz; Da'Vine Joy Randolph; Danielle Brooks; Ariana Grande; Ariana DeBose; America Ferrera; Rosie Perez; Rosario Dawson; Karla Sofía Gascón; Adriana Barraza; Mikey Madison; Greta Gerwig; Greta Lee; Margaret Qualley; Maya Hawke; Kathryn Newton; Kathryn Hahn; Allison Williams; Alison Brie; Evan Rachel Wood; Isla Fisher; Toni Collette; Mia Wasikowska; Mia Goth; Nicola Coughlan; Phoebe Dynevor; Abigail Breslin; Hayley Atwell; Cobie Smulders; Alyson Hannigan; Alyssa Milano; Zooey Deschanel; Emily Deschanel; Patricia Arquette; Rosanna Arquette; Juliette Lewis; Heather Graham; Denise Richards; Bo Derek; Raquel Welch; Ursula Andress; Jane Birkin; Mae West; Jean Harlow; Mary Pickford; Hedy Lamarr; Barbara Stanwyck; Olivia de Havilland; Joan Fontaine; Gene Tierney; Deborah Kerr; Jean Simmons; Jean Seberg; Anne Bancroft; Anne Baxter; Angela Lansbury; Hattie McDaniel; Dorothy Dandridge; Rita Moreno; Thelma Ritter; Shelley Duvall; Shelley Long; Karen Allen; Margot Kidder; Mary Tyler Moore; Lucille Ball; Betty White; Lily Tomlin; Dianne Wiest; Marisa Tomei; Joan Cusack; Joan Allen; Minnie Driver; Bryce Dallas Howard; Famke Janssen; Rebecca Romijn; Rebecca Hall; Noomi Rapace; Jacqueline Bisset; Charlotte Rampling; Kristin Scott Thomas; Kelly Reilly; Vera Farmiga; Taissa Farmiga; Maika Monroe; Samara Weaving; Rose Byrne; Sarah Snook; Joey King; Bella Ramsey; Isabela Merced; Rachel Brosnahan; Hunter Schafer; Melissa Barrera; Kiernan Shipka; McKenna Grace; Quvenzhané Wallis; Amandla Stenberg; Danielle Macdonald; Dove Cameron; Bella Thorne; Cara Delevingne
+mx_autor_infantil_br
++u Ganymédes José; Condessa de Ségur; Sidónio Muralha; Viriato Corrêa; Johanna Spyri
++e Maria Clara Machado; Cecília Meireles; Vinicius de Moraes; Mario Quintana; Lázaro Ramos; Emicida; João Carlos Marinho; José Mauro de Vasconcelos; José Paulo Paes; Heloisa Prieto; Bráulio Bessa; Fernando Sabino; Clarice Lispector; Erico Verissimo; Graciliano Ramos; Chico Buarque; Jorge Amado; Lygia Fagundes Telles; Rosana Rios; Índigo; Janaína Tokitaka; Lúcia Hiratsuka; Marcelo Xavier; Nilma Lino Gomes; Kaká Werá; Yaguarê Yamã; Cristino Wapichana; Olívio Jekupé; Ondjaki; Mia Couto; José Saramago; Sophia de Mello Breyner; Gianni Rodari; Saint-Exupéry; Tolkien; P. L. Travers; Jostein Gaarder; Axel Scheffler; Michael Bond; Anthony Browne; Quentin Blake; S. E. Hinton; Meg Cabot; Cressida Cowell; Katherine Applegate; Crockett Johnson; Margaret Wise Brown; Leo Lionni; Richard Scarry; Arnold Lobel; Jon Klassen; Peter H. Reynolds; Todd Parr; Anna Llenas; Hervé Tullet; Goscinny; René Goscinny; Sempé; Hergé; Peyo; Quino; María Elena Walsh; Liniers; Gabriela Mistral; Wolf Erlbruch; Janosch; Otfried Preußler; Heinrich Hoffmann; Wilhelm Busch; Edith Nesbit; Ana Maria Gonçalves; Luiz Antonio Aguiar; Edy Lima; Olavo Bilac; Francisco Marins; Isabel Vieira; Telma Guimarães; Walcyr Carrasco; Moacyr Scliar; Leo Cunha; Caio Riter; Fábio Sombra; Marilda Castanha; Nelson Cruz; Odilon Moraes; Renato Moriconi; Guto Lins; Blandina Franco; José Carlos Lollo; Adriana Falcão; Gabriel o Pensador; Toquinho; Augusto Cury; Rubem Alves; Frei Betto; Ferreira Gullar; Manoel de Barros; Carlos Drummond de Andrade; Mário de Andrade; Henriqueta Lisboa; Alice Vieira; António Torrado; Luísa Ducla Soares; Catarina Sobral
+mx_astronauta
++u Dumitru Prunariu; Jügderdemidiin Gürragchaa; Muhammed Faris; Bertalan Farkas; Arnaldo Tamayo Méndez
++e Scott Carpenter; Gordon Cooper; Deke Slayton; Fred Haise; Jack Swigert; Dick Gordon; Stuart Roosa; Al Worden; Ken Mattingly; Ronald Evans; William Anders; James McDivitt; Roger Chaffee; Tom Stafford; Walter Cunningham; Donn Eisele; Kathryn Sullivan; Gregory Jarvis; Michael Smith; Guion Bluford; Eileen Collins; Rick Husband; Willie McCool; Laurel Clark; Michael Anderson; David Brown; Shannon Lucid; Susan Helms; Butch Wilmore; Anne McClain; Victor Glover; Reid Wiseman; Jeremy Hansen; Mike Massimino; Bruce McCandless; Bob Crippen; Robert Crippen; Franklin Chang-Díaz; Ellen Ochoa; Nicole Stott; Stephanie Wilson; Joan Higginbotham; Jeanette Epps; Jessica Watkins; Leland Melvin; Clayton Anderson; Frank Rubio; Jasmin Moghbeli; Nichole Ayers; Kate Rubins; Serena Auñón-Chancellor; Karen Nyberg; Cady Coleman; Tracy Caldwell Dyson; Mike Fincke; Don Pettit; Chris Ferguson; Rex Walheim; Bill Nelson; Jake Garn; Roberta Bondar; Marc Garneau; Julie Payette; David Saint-Jacques; Robert Thirsk; Andriyan Nikolayev; Pavel Popovich; Valery Bykovsky; Konstantin Feoktistov; Boris Yegorov; Georgy Beregovoy; Vladimir Shatalov; Georgy Dobrovolsky; Vladislav Volkov; Viktor Patsayev; Oleg Kononenko; Gennady Padalka; Anatoly Solovyev; Yelena Kondakova; Yelena Serova; Anna Kikina; Aleksandr Kaleri; Musa Manarov; Vladimir Dzhanibekov; Leonid Kizim; Yuri Romanenko; Mikhail Tyurin; Sergey Volkov; Alexander Volkov; Alexander Misurkin; Pavel Vinogradov; Sigmund Jähn; Georgi Ivanov; Phạm Tuân; Abdul Ahad Mohmand; Toktar Aubakirov; Helen Sharman; Sophie Adenot; Patrick Baudry; Jean-François Clervoy; Alexander Gerst; Matthias Maurer; Thomas Reiter; Luca Parmitano; Umberto Guidoni; Paolo Nespoli; Franco Malerba; Maurizio Cheli; Roberto Vittori; Walter Villadei; Pedro Duque; Miguel López-Alegría; Frank De Winne; Dirk Frimout; André Kuipers; Wubbo Ockels; Claude Nicollier; Andreas Mogensen; Christer Fuglesang; Marcus Wandt; Ivan Bella; Sławosz Uznański; Tibor Kapu; Shubhanshu Shukla; Katya Echazarreta; Hazza Al Mansouri; Sultan Al Neyadi; Rayyanah Barnawi; Sheikh Muszaphar; Chiaki Mukai; Mamoru Mohri; Soichi Noguchi; Kimiya Yui; Naoko Yamazaki; Toyohiro Akiyama; Satoshi Furukawa; Takuya Onishi; Norishige Kanai; Fei Junlong; Nie Haisheng; Zhai Zhigang; Liu Boming; Jing Haipeng; Liu Yang; Liu Wang; Zhang Xiaoguang; Chen Dong; Tang Hongbo; Ye Guangfu; Cai Xuzhe; Li Cong; Li Guangsu; Song Lingdong; Wang Haoze; Greg Olsen; Charles Simonyi; Richard Garriott; Guy Laliberté; Sian Proctor; Hayley Arceneaux; Chris Sembroski; Wally Funk; Victor Hespanha
+mx_arquiteto
++u Ictino; Calícrates; Apolodoro de Damasco; Glenn Murcutt; Severiano Porto; Francisco Salamone
++e Sérgio Bernardes; Ramos de Azevedo; Oswaldo Bratke; Marcio Kogan; Arthur Casas; Angelo Bucci; Rosa Kliass; Joaquim Guedes; Carlos Bratke; Eduardo Kobra; Jaime Lerner; Sig Bergamin; Kengo Kuma; Toyo Ito; Ryue Nishizawa; Arata Isozaki; Fumihiko Maki; Sou Fujimoto; Ma Yansong; Jørn Utzon; Arne Jacobsen; Eliel Saarinen; Álvaro Siza Vieira; Siza Vieira; Fernando Távora; Rafael Moneo; Ricardo Bofill; Enric Miralles; RCR; Ricardo Legorreta; Pedro Ramírez Vázquez; Tatiana Bilbao; Alejandro Aravena; Smiljan Radić; Rogelio Salmona; Eladio Dieste; Clorindo Testa; César Pelli; Rafael Viñoly; Robert Venturi; Denise Scott Brown; Michael Graves; Richard Meier; Peter Eisenman; Steven Holl; Thom Mayne; Bernard Tschumi; Christian de Portzamparc; Dominique Perrault; Anne Lacaton; Jean-Philippe Vassal; Viollet-le-Duc; Auguste Perret; Charles Garnier; Hector Guimard; Henry van de Velde; Josef Hoffmann; Hans Hollein; Erich Mendelsohn; Hans Scharoun; Frei Otto; Gottfried Böhm; Albert Speer; Peter Behrens; Bruno Taut; Karl Friedrich Schinkel; Jacques Herzog; Pierre de Meuron; Mario Botta; Bernard Rudofsky; Buckminster Fuller; Leon Battista Alberti|Alberti; Vignola; Borromini; Guarino Guarini; Aldo Rossi; Carlo Scarpa; Gio Ponti; Pier Luigi Nervi; Giuseppe Terragni; Gae Aulenti; Massimiliano Fuksas; Stefano Boeri; Inigo Jones; John Nash; Edwin Lutyens; Joseph Paxton; James Stirling; David Chipperfield; David Adjaye; Alison Smithson; Charles Correa; Geoffrey Bawa; Robin Boyd; Harry Seidler; Walter Burley Griffin; Vladimir Tatlin; Konstantin Melnikov; Eileen Gray; Charlotte Perriand; Marcel Breuer; Richard Neutra; Rudolf Schindler; Paolo Soleri; Bruce Goff; Paul Rudolph; Gordon Bunshaft; Minoru Yamasaki; Cass Gilbert; William Van Alen; Daniel Burnham; Julia Morgan; Jeanne Gang; Liz Diller; Elizabeth Diller; Yvonne Farrell; Shelley McNamara; Riken Yamamoto; Liu Jiakun
+pintores
++u Magnasco; Jamini Roy; Sesshu; Hahnemann Bacelar
++e Fontana; Burri; Escher; Van Doesburg; Cranach; Holbein; Adolph Menzel; Emil Nolde; George Grosz; Käthe Kollwitz; Sigmar Polke; Baselitz; Hundertwasser; Maruja Mallo; Daumier; Dufy; Taunay; William Blake; William Morris; L. S. Lowry; Damien Hirst; Tracey Emin; Jenny Saville; Clyfford Still; Joan Mitchell; Robert Motherwell; Jacob Lawrence; Kehinde Wiley; Chuck Close; Philip Guston; Diebenkorn; Alice Neel; Asger Jorn; Rublev; Surikov; Goncharova; Larionov; Popova; Rodchenko; El Lissitzky; Moholy-Nagy; Nadir Afonso; Rufino Tamayo; Leonora Carrington; José María Velasco; Alejandro Obregón; Wifredo Lam; Amelia Peláez; Guayasamín; Pedro Figari; Xul Solar; Berni; Quinquela Martín; León Ferrari; Roberto Matta; Cruz-Diez; Reverón; Szyszlo; Vicente do Rego Monteiro; Cícero Dias; Pancetti; Heitor dos Prazeres; Iberê Camargo; Manabu Mabe; Tomie Ohtake; Lygia Clark; Hélio Oiticica; Lygia Pape; Ivan Serpa; Adriana Varejão; Vik Muniz; Carybé; Aldemir Martins; Antônio Parreiras; Belmiro de Almeida; Benedito Calixto; Rodolfo Amoedo; Henrique Bernardelli; Georgina de Albuquerque; Estêvão Silva; Arthur Timótheo da Costa; Mestre Ataíde; Leandro Joaquim; Amélia da Silva Costa; Vieira da Silva; Amadeo de Souza-Cardoso; Almada Negreiros; Columbano; José Malhoa; Grão Vasco; Josefa de Óbidos; Júlio Pomar; Hiroshige; Utamaro; Kusama; Takashi Murakami; Yoshitomo Nara; Foujita; Sharaku; Zao Wou-Ki; Ai Weiwei; Xu Beihong; Zhang Daqian; M. F. Husain; Chéri Samba; Malangatana; Irma Stern; Esther Mahlangu; Ben Enwonwu; El Anatsui; Julie Mehretu; Sidney Nolan; Albert Namatjira; Emily Kame Kngwarreye; Angelica Kauffman; Clara Peeters; Rachel Ruysch; Kay Sage; Verrocchio; Hans Memling; Le Brun; Quentin de La Tour; Pascin; Ferdinand Hodler; Josef Albers; Ad Reinhardt; Hans Hofmann; Morris Louis; Kenneth Noland; James Rosenquist; Wayne Thiebaud; Alex Katz; Frederic Church
+filosofos
++u Trendelenburg; Metrodoro; Paulin Hountondji; Vasubandhu; Sophie Oluwole
++e Lucrécio; Panécio; Cícero; Tertuliano; João Escoto Erígena; Santo Anselmo; Pedro Abelardo; Alberto Magno; São Boaventura; Al-Ghazali; Erasmo de Roterdã; La Mettrie; Edmund Burke; Schleiermacher; Thoreau; Dilthey; Edith Stein; Ayer; Ryle; bell hooks; Frantz Fanon; Kwame Appiah; Kwasi Wiredu; Oyèrónkẹ́ Oyěwùmí; Erich Fromm; Axel Honneth; Rahel Jaeggi; Guattari; Hans Blumenberg; Karl-Otto Apel; Luc Ferry; Comte-Sponville; Bruno Latour; Paul B. Preciado; Quentin Meillassoux; Graham Harman; Nick Land; Mark Fisher; Sam Harris; Isaiah Berlin; Julián Marías; Enrique Dussel; Leopoldo Zea; José Vasconcelos; Mariátegui; Silvia Rivera Cusicanqui; Leandro Karnal; Viviane Mosé; Silvio Almeida; Rubem Alves; Leonardo Boff; Márcia Tiburi; Vladimir Safatle; Miguel Reale; Benedito Nunes; Bento Prado Júnior; José Arthur Giannotti; Gerd Bornheim; Henrique de Lima Vaz; Padre Vaz; Tobias Barreto; Álvaro Vieira Pinto; Newton da Costa; Renato Janine Ribeiro; Oswaldo Giacoia; Oswaldo Porchat; Scarlett Marton; Jeanne Marie Gagnebin; Olgária Matos; Katiúscia Ribeiro; Renato Noguera; Vilém Flusser; Roberto Mangabeira Unger; Peter Pál Pelbart; Suely Rolnik; Zhu Xi; Buda; Gandhi; Dogen; Nishitani; D. T. Suzuki; Rumi; Suhrawardi; Aspásia; Diotima; Hildegarda de Bingen; Christine de Pizan; Teresa de Ávila; Margaret Cavendish; Émilie du Châtelet; Olympe de Gouges; Flora Tristan; Emma Goldman; Iris Murdoch; Susan Sontag; Luce Irigaray; Zera Yacob; Amílcar Cabral; Francisco Suárez; Padre António Vieira; Teixeira de Pascoaes; Agostinho da Silva; Eduardo Lourenço; José Gil; Isidoro de Sevilha; Bernardo de Claraval; Raimundo Lúlio; Ramon Llull; Justus Lipsius; Shaftesbury; Lessing; Novalis; Schlegel; Mach; Bolzano; Neurath; Sellars; McDowell; Brandom; Collingwood; McTaggart; Étienne Gilson; Paul Tillich; Bakhtin; Poulantzas; Debord; Georges Bataille; Claude Lefort; Pierre Hadot; Marcel Gauchet; Bernard Stiegler; Barbara Cassin; Catherine Malabou
+escritores
++u Sosígenes Costa; Zila Mamede; Amando Fontes; Carmo Bernardes
++e Lourenço Mutarelli; Stênio Gardel; Micheliny Verunschk; Natalia Timerman; Aline Bei; Natércia Pontes; Giovana Madalosso; Mariana Salomão Carrara; Chico Xavier; Padre Fábio de Melo; Carina Rissi; Bruna Vieira; Leonel Caldela; Affonso Solano; Eva Furnari; Bartolomeu Campos de Queirós; Tatiana Belinky; Stella Carr; Fernando Morais; Lira Neto; Mary del Priore; Lilia Schwarcz; Caio Prado Júnior; Stanislaw Ponte Preta; Fabrício Carpinejar; Josué Guimarães; Dyonelio Machado; Cyro Martins; Charles Kiefer; Tabajara Ruas; Caio Riter; Otto Maria Carpeaux; Marques Rebelo; Carmen Dolores; Marilene Felinto; Carola Saavedra; Heloisa Seixas; Rodrigo Lacerda; Reinaldo Moraes; Fernando Gabeira; Leonardo Boff; Domingos Pellegrini; Deonísio da Silva; Francisco J. C. Dantas; Francisco Dantas; Xico Sá; Graça Graúna; Yaguarê Yamã; Julie Dorrico; Olívio Jekupé; Edyr Augusto; Dalcídio Jurandir; Márcio Souza; Benedicto Monteiro; Juarez Barroso; Moreira Campos; Câmara Cascudo; Hugo de Carvalho Ramos; Ricardo Azevedo; Marcelo Duarte; Rosana Rios; Flávia Muniz; Índigo; Ilan Brenman; Emicida; Otávio Júnior; Janaína Tokitaka; Lúcia Hiratsuka; Eliane Brum; Daniela Arbex; Clóvis de Barros Filho; Igor Pires; Zack Magiezi; Matheus Rocha; Iandê Albuquerque; Ique Carvalho; Pedro Rhuas; Clara Alves; Elayne Baeta; Juan Jullian; Lola Salgado; Mila Wander; FML Pepper; A. S. Victorian; Kelly Hamiso; Babi Dewet; Iris Figueiredo; Aione Simões; Felipe Castilho; Jim Anotsu; Ana Lúcia Merege; Roberto de Sousa Causo; Jorge Luiz Calife; André Carneiro; Gerson Lodi-Ribeiro; Bráulio Tavares; Cláudia Lemes; Victor Bonini; Ilana Casoy; Jerônimo Monteiro; Adelaide Carraro; Alcântara Machado; Herberto Sales; Hélio Pólvora; Geraldo Ferraz; Fausto Wolff; Walmir Ayala; Samuel Rawet; Oswaldo França Júnior; Luiz Vilela; Wander Piroli; Sérgio Faraco; Modesto Carone; Per Johns; Evandro Affonso Ferreira; Nuno Ramos; André Sant'Anna; Altair Martins; José Falero; Fabrício Corsaletti; Antonio Geraldo Figueiredo Ferreira; Oswaldo de Camargo; Allan da Rosa; Sacolinha; Alessandro Buzo; Mel Duarte; Ryane Leão; Tom Farias; Henrique Marques Samyn; Fábio Kabral; Lu Ain-Zaila
+mx_nome_ingles
++u Peregrine; Dashiell; Obadiah; Araminta; Hester
++r Sebastian; Wyatt; Carter; Jayden; Grayson; Julian; Levi; Lincoln; Mateo; Isaiah; Josiah; Eli; Landon; Adrian; Asher; Cameron; Colton; Easton; Evan; Kayden; Roman; Dominic; Ian; Nolan; Jose; Shawn; Johnny; Bradley; Howard; Travis; Craig; Curtis; Marcus; Todd; Chad; Derek; Blake; Trevor; Garrett; Troy; Shane; Wesley; Dale; Glenn; Neil; Ross; Stuart; Simon; Nigel; Clive; Graham; Barry; Leonard; Ernest; Norman; Marvin; Melvin; Earl; Tony; Tommy; Jimmy; Danny; Freddy; Ted; Ned; Bob; Dick; Tom; Tim; Jim; Mike; Dave; Dan; Ben; Sam; Alex; Chris; Matt; Nick; Will; Josh; Zach; Scarlett; Aria; Camila; Penelope; Riley; Lillian; Nora; Zoey; Mila; Aubrey; Addison; Eleanor; Luna; Savannah; Brooklyn; Leah; Stella; Hazel; Ellie; Paisley; Audrey; Skylar; Violet; Claire; Bella; Aurora; Lucy; Caroline; Genesis; Aaliyah; Kennedy; Kinsley; Allison; Maya; Madelyn; Eva; Serenity; Autumn; Hailey; Gianna; Valentina; Eliana; Quinn; Nevaeh; Ivy; Sadie; Piper; Lydia; Alexa; Josephine; Emery; Delilah; Arianna; Vivian; Kaylee; Brielle; Maria; Anne; Rose; Kathy; Tammy; Crystal; Tracy; Polly; Freya; Florence; Isla; Rosie; Phoebe; Imogen; Gemma; Vanessa; April; June; May; Summer; Dawn; Joy; Faith; Hope; Harmony; Melody; Penny; Jenny; Annie; Katie; Cathy; Cindy; Sally; Meg; Peg; Beth; Liz; Lizzie; Trixie; Maggie; Becky; Debbie; Vicky; Ginger; Gwen; Gwendolyn; Mabel; Ethel; Edith; Agnes; Mildred; Gertrude; Bertha; Bernice; Beatrice; Clara; Harriet; Winifred; Prudence; Constance; Rosemary; Marjorie; Eunice; Phyllis; Norma; Thelma; Maude; Myrtle; Opal; Pearl; Ebenezer; Archibald; Mortimer; Percival; Reginald; Rupert; Humphrey; Bartholomew; Algernon; Thaddeus; Horace; Horatio; Phineas; Ezekiel; Jedediah; Hezekiah; Jebediah; Wilbur; Orville; Milton; Chester; Elmer; Homer; Bart; Rufus; Otis; Otto; Virgil; Clifford; Clinton; Dwight; Darrell; Darryl; Kurt; Kirk; Brett; Brent; Brad; Greg; Rodney; Hugh; Hugo; Angus; Duncan; Malcolm; Callum; Finley; Finn; Declan; Rhys; Gareth; Gavin; Dexter; Spencer; Preston; Tristan; Tanner; Cooper; Parker; Chase; Bryson; Jace; Ryder; Axel; Maverick; Weston; Everett; Beau; Bennett; Emmett; Jasper; Theodore; Ezra; Miles; Hudson; Sawyer; Zane; Kai; Jude; Felix; Atticus; Archer; Knox; Phoenix; River; Rowan; Sage; Willow; Juniper; Clementine; Ophelia; Beatrix; Cordelia; Philippa; Arabella; Felicity; Tabitha; Verity; Winslow; Keziah; Leopold; Ignatius; Barnaby; Alistair; Crispin; Lancelot
+mx_nome_italiano_frances
++u Radegonde; Pacôme; Calogero; Fiammetta; Ghislain
++r Edoardo; Mattia; Nicolò; Diego; Enrico; Franco; Gennaro; Ciro; Ivano; Renzo; Lucio; Gino; Romeo; Fausto; Flavio; Tiziano; Sandro; Giancarlo; Gianfranco; Pierluigi; Valentino; Benito; Michelangelo; Dante; Vito; Santino; Alfredo; Arturo; Ezio; Italo; Primo; Osvaldo; Ottavio; Pasquale; Carmine; Gaetano; Agostino; Orazio; Emma; Greta; Gaia; Roberta; Ilaria; Serena; Rosaria; Carmela; Concetta; Giuseppina; Antonietta; Stefania; Barbara; Cristina; Graziella; Luisa; Teresa; Assunta; Filomena; Allegra; Azzurra; Eleonora; Pina; Rita; Nicoletta; Valeria; Christophe; Pascal; Éric; Frédéric; Alexandre; Thomas; Adam; Maël; Paul; Nathan; Gaspard; Mathis; Clément; Baptiste; Quentin; Romain; Florian; Vincent; Xavier; Yvan; Yann; Gilles; Luc; Maurice; Roger; Raymond; Léon; Gustave; Fernand; Marius; Achille; Auguste; Cédric; Damien; Denis; Dominique; Fabien; Fabrice; Franck; Grégoire; Hervé; Jérôme; Joël; Lionel; Loïc; Patrice; Patrick; Régis; Serge; Sylvain; Tristan; Blaise; Bertrand; Barnabé; Côme; Corentin; Cyril; Edgar; Félix; Firmin; Gautier; Honoré; Isidore; Lazare; Léandre; Marin; Modeste; Noé; Octave; Prosper; Séverin; Timothée; Ulysse; Jade; Lina; Mila; Rose; Agathe; Margot; Marguerite; Jacqueline; Valérie; Mélanie; Claire; Hélène; Anne; Jeanne; Yvonne; Yvette; Odette; Bernadette; Paulette; Ginette; Georgette; Arlette; Thérèse; Cécile; Eugénie; Gisèle; Lucie; Madeleine; Noémie; Ophélie; Solange; Solène; Suzanne; Sabine; Vivienne; Anaïs; Apolline; Capucine; Clémentine; Coralie; Clotilde; Edwige; Éloïse; Estelle; Fleur; Gaëlle; Lilou; Maëlys; Marthe; Sidonie; Victoire; Violette; Bérénice; Ségolène; Perrine; Faustine; Hortense; Philomène; Aude; Maud; Romane; Romy; Danielle; Désirée; Corinne
+mx_nome_alemao_holandes
++u Synnøve; Neeltje; Eckhard; Sieglinde; Asbjørn
++r Rolf; Ralf; Thomas; Michael; Martin; Christian; Max; Paul; Ben; Elias; Noah; Tim; Tom; Daniel; Alexander; David; Fabian; Dominik; Kevin; Detlef; Sigmund; Rudolf; Rüdiger; Herbert; Hubert; Georg; Erich; Erwin; Emil; Egon; Eberhard; Dietrich; Bruno; Armin; Arnold; Albert; Adolf; August; Axel; Willi; Winfried; Wolfram; Udo; Theodor; Till; Ansgar; Berthold; Clemens; Gerd; Gernot; Götz; Hartmut; Ingo; Jochen; Jörg; Kaspar; Leopold; Lorenz; Oswald; Ottmar; Raimund; Roland; Wendelin; Gretel; Ulrike; Hannelore; Angelika; Angela; Claudia; Susanne; Anke; Antje; Kerstin; Silke; Frauke; Hilda; Hedwig; Helene; Emma; Mia; Lina; Clara; Marie; Sophie; Charlotte; Ida; Mathilda; Paula; Lieselotte; Margarete; Margret; Martha; Bertha; Berta; Erna; Elfriede; Edeltraud; Gerda; Irmgard; Isolde; Wilhelmina; Wilhelmine; Friederike; Franziska; Annemarie; Jutta; Jana; Birgitta; Brunhilde; Kunigunde; Roswitha; Rosemarie; Svenja; Tanja; Ute; Cornelis; Joop; Jeroen; Jasper; Jaap; Jurriaan; Rembrandt; Vincent; Ronald; Rutger; Sander; Sjoerd; Teun; Tijn; Wouter; Wim; Bas; Bart; Luuk; Milan; Niels; Gerrit; Geert; Guus; Edwin; Diederik; Barend; Adriaan; Koen; Mark; Martijn; Roel; Stijn; Anneke; Fleur; Mieke; Maaike; Wilma; Willemijn; Tess; Roos; Lieke; Eva; Nienke; Noor; Janneke; Jantje; Ilse; Ineke; Hanneke; Esmée; Doutzen; Carice; Beatrix; Machteld; Rollo; Harald; Haakon; Håkon; Gunnar; Halvard; Halvor; Hjalmar; Einar; Eirik; Egil; Eskil; Bjarne; Birger; Arne; Arvid; Aksel; Knut; Kjell; Kristian; Kristoffer; Ivar; Jesper; Joakim; Jakob; Lennart; Linus; Mads; Mikkel; Morten; Odd; Ola; Oskar; Per; Pål; Peder; Rasmus; Roald; Rune; Sigurd; Sigurður; Søren; Stellan; Sten; Steen; Sture; Svein; Sverre; Tage; Thorvald; Torbjörn; Tore; Torvald; Trond; Trygve; Ulf; Valdemar; Vidar; Viggo; Viktor; Åke; Øystein; Alma; Agnes; Asta; Åse; Britt; Britta; Camilla; Dagny; Dagmar; Ebba; Ellen; Elin; Gunhild; Hedda; Helle; Hilde; Inga; Inger; Ingeborg; Kirsten; Kristin; Lagertha; Lovisa; Malin; Maren; Mette; Pernilla; Ragnhild; Randi; Rigmor; Runa; Saga; Signe; Siri; Solveig; Sonja; Sunniva; Svanhild; Thea; Thora; Tilde; Tove; Tuva; Tyra; Ulla; Ulrika; Unni; Vibeke; Vigdis; Ylva
+mx_nome_espanhol
++u Gumersindo; Citlali; Izaskun; Fulgencio; Nahuel
++r Lionel; Mauricio; Simón; Arturo; Bautista; Bernardo; Bruno; César; Cristóbal; Cuauhtémoc; Damián; Domingo; Edgar; Efraín; Eliseo; Fabián; Federico; Félix; Franco; Germán; Gilberto; Humberto; Isidro; Ismael; Jacinto; Joan; Josué; Leandro; Leopoldo; Lisandro; Lázaro; Marcelo; Moisés; Néstor; Norberto; Octavio; Omar; Orlando; Osvaldo; Patricio; Plácido; Rodolfo; Román; Romeo; Samuel; Saúl; Tadeo; Teodoro; Ulises; Wilfredo; Xabi; Ander; Gorka; Mikel; Aritz; Oriol; Arnau; Alba; Carla; Noa; Emma; Rosalía; Shakira; Lupita; Paz; Nieves; Olga; Rebeca; Susana; Virginia; Yolanda; Araceli; Ariadna; Diana; Estefanía; Estela; Ester; Francisca; Gloria; Josefa; Julieta; Leonor; Lourdes; Luisa; Margarita; Maribel; Maricarmen; Marisol; Mireia; Miranda; Micaela; Magdalena; Noelia; Pepa; Renata; Regina; Romina; Tamara; Trinidad; Violeta; Xiomara; Yadira; Yesenia; Zoe; Abril; Aitana; Ainara; Amaia; Begoña; Arantxa; Nerea; Leire; Maialen; Aroa; Candela; Vega; Carmela; Casandra; Xóchitl; Itzel; Evo; Eulalia; Eulogio; Eustaquio; Hermenegildo; Higinio; Hilario; Nicanor; Primitivo; Saturnino; Venancio; Wenceslao; Zacarías; Dionisio; Baldomero; Anastasio; Pío; Ruperto; Macario; Casimiro; Crisanto; Feliciano; Florencio; Fermín; Gervasio; Severino; Silvestre; Timoteo; Toribio; Isidoro; Onofre
+mx_nome_japones
++u Benjiro; Ryunosuke; Chieko; Hirokazu
++r Yuta; Yamato; Minato; Asahi; Kaede; Sasuke; Shingo; Shohei; Satoru; Seiji; Seiya; Ryuji; Nobu; Nobuo; Nobunaga; Masaru; Masahiro; Mamoru; Mitsuo; Kohei; Koichi; Ken; Taichi; Takuya; Tetsuo; Tomohiro; Tsutomu; Hajime; Hiro; Hirohito; Hisashi; Issei; Junpei; Katsuo; Kentaro; Eiichiro; Eita; Akio; Arata; Dai; Yosuke; Yutaka; Yasuhiro; Zenitsu; Tanjiro; Inosuke; Haru; Ai; Aika; Airi; Akane; Akari; Asami; Atsuko; Aya; Ayame; Ayano; Chie; Chika; Chiyoko; Emiko; Himeko; Hiroko; Honoka; Hotaru; Junko; Kayo; Kiko; Kotone; Madoka; Maki; Mana; Mao; Mari; Mayu; Mika; Mikasa; Miko; Miku; Mina; Minako; Miwa; Miyako; Miyuki; Mizuki; Moe; Momo; Nao; Nozomi; Rena; Rina; Risa; Rui; Rumi; Sakurako; Satomi; Saya; Shinobu; Shiori; Sumire; Suzu; Suzume; Takako; Tamiko; Tomoyo; Tsukiko; Umeko; Ume; Yukari; Yuri; Yuriko; Nezuko
+mx_nome_russo_arabe
++u Snezhana; Zinaida; Muammar; Rostislav; Faten
++r Aleksei; Artyom; Lev; Stepan; Semyon; Ruslan; Bogdan; Daniil; Denis; Egor; Yegor; German; Gleb; Iosif; Josef; Matvei; Nikita; Pyotr; Piotr; Timur; Timofey; Vitaly; Vyacheslav; Yaroslav; Yakov; Evgeni; Zakhar; Alexander; Vanya; Volodya; Alyosha; Natália; Nastya; Katya; Lara; Lidia; Maria; Nadia; Nadejda; Nina; Raisa; Sonya; Tamara; Tanya; Varvara; Victoria; Evgenia; Dasha; Alla; Alexandra; Aleksandra; Angelina; Yana; Yaroslava; Milena; Milana; Inna; Inga; Anya; Katyusha; Husain; Abu; Adnan; Akram; Aladim; Amin; Amr; Ayman; Bashir; Faruk; Farouk; Fadi; Fahd; Hamid; Hani; Haidar; Haider; Hisham; Imad; Iqbal; Jafar; Jamil; Latif; Marwan; Mehdi; Mounir; Munir; Nader; Nasir; Nizar; Nur; Osama; Osman; Othman; Qasim; Rafiq; Raed; Riad; Saeed; Saddam; Salah; Saleh; Sharif; Shadi; Sultan; Tarek; Taha; Tahir; Tufik; Umar; Usman; Younes; Zayn; Zain; Zakaria; Jade; Lamia; Latifa; Muna; Nadine; Nadira; Nayla; Naima; Nura; Rim; Reem; Rima; Sabah; Sana; Sherazade; Xerazade; Shahrazad; Suhaila; Sumaya; Sahar; Shakira; Yara; Zuleica; Zuleika; Amina; Asma; Aya; Basma; Dalal; Dina; Dunya; Ghada; Hala; Hanan; Hayat; Hiba; Inaya; Jihan; Alia
+mx_sobrenome
++u Tibiriçá; Quintão; Taunay; Ulhoa; Colares
++r Santiago; Abreu; Alencar; Amorim; Aragão; Assunção; Ávila; Bandeira; Barreto; Benedito; Bento; Braga; Branco; Caetano; Camilo; Chagas; Conceição; Custódio; Domingos; Dutra; Evangelista; Félix; Ferraz; Fontana; Fraga; França; Freire; Furtado; Gonzaga; Goulart; Henriques; Inácio; Jesus; Lago; Leão; Lemos; Lisboa; Lobato; Louzada; Luz; Maciel; Madeira; Manhães; Mariano; Maurício; Messias; Murta; Nobre; Ortega; Ortiz; Osório; Pádua; Paes; Pais; Palma; Palmeira; Parente; Passos; Pimenta; Pinheiro; Portugal; Prestes; Quadros; Quintana; Quintanilha; Rabelo; Rabello; Ramalho; Rego; Rosário; Romero; Sabino; Saldanha; Sanches; Sanchez; Santa Rosa; Saraiva; Seabra; Serafim; Serrano; Severino; Silveira; Sobrinho; Vale; Valverde; Varela; Vasques; Veiga; Ventura; Veras; Viegas; Vidal; Villar; Vital; Zanetti; Aleixo; Alcântara; Alvarenga; Apolinário; Arantes; Arcanjo; Bahia; Barcelos; Barroso; Bernardo; Bispo; Boaventura; Botelho; Brasil; Camacho; Canto; Capistrano; Carmo; Carrara; Casagrande; Cerqueira; Cintra; Clemente; Conrado; Cortês; Cortez; Crispim; Dorneles; Dourado; Drummond; Durão; Espíndola; Espírito Santo; Fidelis; Firmino; Flores; Florêncio; Fróes; Geraldo; Gonzalez; Granja; Gurgel; Guerra; Guedes; Honorato; Justino; Kato; Laranjeira; Leitão; Lira; Lyra; Macário; Malheiros; Manso; Marcelino; Marçal; Marcondes; Maranhão; Matta; Medina; Meira; Milani; Modesto; Monte; Moreno; Negreiros; Negrão; Onofre; Outeiro; Padilha; Paranhos; Paulino; Penha; Penna; Pena; Perdigão; Pinho; Pitanga; Pinna; Poeta; Quirino; Rufino; Taveira; Teodoro; Tinoco; Trajano; Travassos; Tupinambá; Valério; Vicente; Vitorino; Wanderley; Zimmermann; Bicalho; Bulhões; Buarque; Boechat; Calixto; Cascudo; Chateaubriand; Sepúlveda; Sarmento; Queiroga; Orleans; Patriota; Patrocínio; Pestana; Piedade; Pompeu; Tourinho; Villas-Boas; Vilas Boas
+mx_sobrenome_alemao
++u Schweinsteiger; Schulteis; Stauffenberg; Wunderlich
++r Wagner; Becker; Schröder; Schuster; Schumacher; Brandt; Graf; Mozart; Hitler; Schopenhauer; Habermas; Adorno; Freud; Humboldt; Hertz; Bunsen; Krupp; Thyssen; Adler; Ackermann; Altmann; Bachmann; Barth; Bayer; Bender; Bernhardt; Binder; Blum; Bock; Böhme; Brand; Brinkmann; Bruckner; Brunner; Buchholz; Burkhardt; Decker; Dreher; Ebert; Eckert; Eichmann; Engelhardt; Engelmann; Erhard; Ernst; Falk; Feldmann; Fink; Förster; Freitag; Freund; Frey; Fritz; Fritsch; Fröhlich; Funke; Geiger; Geisel; Gerhardt; Göring; Goebbels; Himmler; Haller; Hansen; Hauser; Heck; Henkel; Herzog; Hinz; Hirsch; Holz; Höfer; Hummel; Jacobs; Jahn; Janssen; Jansen; Karl; Kern; Kessler; Kirsch; Kirchner; Klopp; Kluge; Knabben; Knoll; Köpke; Kopp; Kolb; Kunz; Kunze; Kurz; Lindemann; Linke; Löw; Lutz; Marquardt; Metz; Metzger; Michel; Moser; Naumann; Noack; Nowak; Oppermann; Ott; Paul; Petersen; Raabe; Reich; Reichert; Reimann; Reinhardt; Reuter; Riedel; Ritter; Rohr; Rose; Rothschild; Rudolph; Ruf; Sachs; Schacht; Schell; Schenk; Scherer; Schilling; Schindler; Schlegel; Schlosser; Schlüter; Schön; Schönberg; Schrader; Schramm; Schultz; Schwab; Schweitzer; Seifert; Siegel; Sievers; Springer; Stahl; Steinbach; Steinmeier; Thiele; Uhl; Uhlig; Ullrich; Urban; Voss; Weidmann; Weinberg; Wenzel; Wendt; Westphal; Wetzel; Wiedemann; Wiese; Wilhelm; Wirth; Witt; Wittmann; Zander; Zimmer; Podolski; Merz; Kretschmer; Wittgenstein; Kuerten; Kipling; Lüders; Konder; Bornhausen; Dreyer; Feuerbach; Fassbinder; Holbein; Kleist; Knopf; Leitner; Lichtenstein; Mommsen; Niemeyer; Oppenheimer; Pabst; Rommel; Schröter; Zuckerberg
+mx_sobrenome_italiano
++u Brusamarello; Dall'Agnol; Tomazelli; Pizzolatto
++r Marino; Greco; Mazzini; Meloni; Draghi; Prodi; Orsini; Colonna; Farnese; Galvani; Avogadro; Fibonacci; Torricelli; Donizetti; De Sica; Loren; Valentino; Zegna; Ferragamo; Dolce; Gabbana; Ducati; Alighieri; Maquiavel; Botticelli; Caravaggio; Bernini; Donatello; Modigliani; Tiziano; Ticiano; Polo; Corleone; Soprano; Genovese; Gotti; Capone; Luciano; Lucchese; Bonanno; Stallone; Travolta; DiCaprio; Scarpelli; Bertolini; Bertoni; Bertoldi; Bettega; Bolsonaro; Mantega; Palocci; Marinho; Anitelli; Zanin; Zanella; Zanatta; Zancanaro; Zago; Zambelli; Zambon; Zampieri; Zanini; Zaffari; Zucchi; Zuccolotto; Trevisan; Tonin; Toniolo; Tonelli; Tomasi; Tedesco; Tessari; Stefani; Stefanello; Spinelli; Simonetti; Scalabrini; Santini; Salvatore; Sabatini; Rosso; Romani; Rigoni; Righi; Pozzebon; Pozzo; Poletto; Piovesan; Petri; Perin; Pastore; Pasqualini; Parisotto; Pagliarini; Olivieri; Nardi; Moro; Minotto; Milanesi; Merlin; Menegatti; Mazzaropi; Mazzola; Marchi; Marchiori; Maggi; Lunardelli; Lorenzetti; Lazzarini; Lanza; Grazziotin; Giannini; Giacomelli; Gasparini; Garbin; Gambardella; Franceschini; Forlani; Fioravanti; Filippi; Favaretto; Favero; Fachin; Fabris; Dalla Costa; Dal Pozzo; Damiani; Crivella; Corsini; Cortese; Cola; Ciccone; Ceccato; Cavalli; Catani; Castelli; Casagrande; Carraro; Campagnolo; Camilleri; Callegari; Brunelli; Brunetti; Brambilla; Boschi; Bortolini; Bortoluzzi; Bonatti; Bonfanti; Bonfiglio; Bompadre; Bignardi; Biondi; Berti; Belli; Beltrame; Bassani; Barichello; Barrichello; Bagatini; Baldi; Balestrin; Andreoli; Antonelli; Agostini; Albertini; Alberti; Adami; Accorsi; Fittipaldi; Ometto; Civita; Bardi
+mx_sobrenome_frances
++u Vidocq; Villegagnon; Quesnel; Viollet
++r Garcia; Martinez; Muller; Henry; Lopez; Sanchez; Nguyen; Meyer; Jean; Perez; Marie; Dumas; Schmitt; Colas; Fernandez; Rodriguez; Da Silva; Louis; Charles; Adam; Gonzalez; Deschamps; Paul; Schneider; Mélenchon; Attal; Napoleão; Robespierre; Danton; Marat; Richelieu; Cantona; Papin; Lafayette; Beauvoir; Foucault; Derrida; Deleuze; Bourdieu; Barthes; Lacan; Comte; Durkheim; Tocqueville; Maupassant; Stendhal; Verlaine; Mallarmé; Racine; Corneille; Fontaine|La Fontaine; Perrault; Saint-Exupéry; Exupéry; Toulouse-Lautrec; Lautrec; Delacroix; Seurat; Braque; Courbet; Deneuve; Bardot; Binoche; Cotillard; Reno; Tautou; Resnais; Givenchy; Vuitton; Hermès; Cartier; Lanvin; Saint Laurent; Gaultier; Guerlain; Rothschild; Galois; Bouchard; Bouvier; Boucher; Beaumont; Beaulieu; Belmont; Beauchamp; Bélanger; Tremblay; Gagnon; Trudeau; Lavigne; Dion; Lebrun; Lefort; Legros; Levesque; Lafleur; Laforge; Delacour; Lestrange; Delaunay; Descamps; Desjardins; Deschanel; Desmarais; Dujardin; Duchamp; Ducasse; Dufresne; Dubosc; Bocuse; Bourdon; Boulanger; Chapelle; Charbonneau; Châtelain; Couture; Couturier; Cuvier; Decroux; Didier; Ferrand; Fortier; Fouquet; Gilbert; Grandet; Granger; Jolie; Joubert; Jourdain; Labbé; Lamarck; Lamartine; Langlois; Laporte; Larue; Lavoie; Mallet; Marceau; Maurois; Millet; Montagne; Montaigne; Montand; Noiret; Pelletier; Pinault; Poulain; Prévert; Rabelais; Raynaud; Rochefort; Rousselot; Sabatier; Sauvage; Savary; Simenon; Tissot; Valois; Bourbon; Orléans; Villeneuve; Viard; Bettencourt; Betancourt; Goulart; Taunay; Debret
+mx_sobrenome_espanhol
++u Zumárraga; Mendizábal; Atahualpa; Urquiza
++r Santos; Díez; Silva; Acosta; Alarcón; Alvarado; Amaya; Aranda; Arce; Arellano; Avendaño; Ayala; Báez; Barrera; Barrios; Becerra; Beltrán; Bermúdez; Bonilla; Bustamante; Bustos; Cáceres; Carvajal; Castañeda; Castellanos; Cavani; Cepeda; Céspedes; Córdoba; Cuevas; De la Cruz; De la Vega; Del Río; Del Toro; Delgadillo; Duarte; Echeverría; Escudero; Esparza; Espino; Esquivel; Estrada; Fajardo; Figueroa; Forlán; Francescoli; Fonseca; Galeano; Galindo; Gamboa; Garay; Garza; Godoy; Granados; Haro; Hinojosa; Huerta; Hurtado; Infante; Jaramillo; Kahlo; Lagos; Ledesma; Leiva; Llorente; Loera; Lugo; Luna; Macías; Maldonado; Mancera; Marroquín; Mata; Mejía; Melgar; Mendieta; Mercado; Messi; Meza; Miranda; Mireles; Montalvo; Montaño; Montenegro; Moreira; Murillo; Nájera; Naranjo; Navarrete; Noriega; Novoa; Ocampo; Ochoa; Olmos; Orozco; Osorio; Oviedo; Pacheco; Padilla; Palacios; Palma; Paredes; Peralta; Pineda; Plaza; Polanco; Ponce; Portillo; Prado; Quesada; Quijano; Quintana; Quintero; Quiñones; Quispe; Quiroga; Rangel; Rendón; Rentería; Restrepo; Reynoso; Riquelme; Rivadavia; Rocha; Roldán; Roque; Rosales; Rosario; Rosas; Rueda; Ruano; Saavedra; Salamanca; Salas; Salcedo; Saldívar; Saldaña; Salgado; Salinas; Sandoval; San Martín; Santamaría; Saucedo; Sepúlveda; Serna; Simeone; Solano; Solís; Sosa; Sotelo; Tapia; Tejada; Tévez; Toledo; Tovar; Trejo; Ugarte; Ulloa; Urbina; Urrutia; Valdés; Valdez; Valenzuela; Valle; Valverde; Varela; Vasco; Vélez; Vergara; Videla; Villalobos; Villanueva; Villareal; Villarreal; Villegas; Yáñez; Zambrano; Zamora; Zaragoza; Zárate; Zavala; Zúñiga; Aznar; Zapatero; Rajoy; Guardiola; Fàbregas; Belmonte; Buñuel; Unamuno; Lorca; Machado; Ortega y Gasset; Quevedo; Góngora; Loyola; Sucre; Artigas; O'Higgins; Bachelet; Boric; Piñera; Humala; Arbenz; Arauz; Aristizábal; Arango; Arrascaeta; Arregui; Azcárate; Elizondo; Goikoetxea; Iturbide; Irigoyen; Lizarazu; Olazábal; Uriarte; Zabala; Zabaleta; Zubeldía
+mx_sobrenome_ingles
++u Cholmondeley; Ramsbottom; Higginbotham; Featherstone
++r Hall; Kim; Simpson; Stevens; Murray; Grant; Burns; Crawford; Henry; Boyd; Hicks; Holmes; Wagner; Robertson; Shaw; Rice; Rose; Franklin; Fields; Ryan; Carr; Wheeler; Oliver; Williamson; McCoy; Hanson; Day; Weaver; Elliott; Bradley; Little; Duncan; Armstrong; Cunningham; Perkins; Ferguson; Arnold; Andrews; Willis; Matthews; Lane; Pierce; Peters; Trump; Biden; Truman; Eisenhower; Blair; Cameron; Starr; Bowie; Mercury; Weasley; Granger; Bond; Kent; Stark; Orwell; Hitchcock; Lampard; Abbott; Atkinson; Attenborough; Baldwin; Ball; Beck; Bird; Blake; Booth; Bowen; Bowman; Brady; Brewer; Briggs; Buchanan; Buckley; Byrd; Caldwell; Carlson; Carpenter; Cash; Chandler; Chase; Christie; Clay; Clayton; Conway; Craig; Cross; Curry; Curtis; Dalton; Daniels; Davidson; Douglas; Doyle; Drake; Dunn; Eastwood; Fleming; Flynn; French; Frost; George; Glover; Goodman; Goodwin; Griffith; Hampton; Harding; Harvey; Higgins; Hodges; Hoffman; Hogan; Holloway; Hood; Horton; Houston; Huxley; Ingram; Irving; Jennings; Jensen; Keller; Kirby; Lambert; Larson; Lawton; Leonard; Lloyd; Locke; Logan; Lucas; Lyons; Mack; Manning; Marsh; Maxwell; McGregor; McKenzie; Mills; Moss; Neal; Newman; Nichols; Norton; O'Brien; O'Connor; O'Neill; Osborne; Page; Parsons; Patton; Penn; Perez; Potts; Pratt; Quinn; Ramsey; Randall; Rhodes; Roth; Rowe; Savage; Sawyer; Sharp; Shelton; Sherman; Skywalker; Snow; Springsteen; Stephens; Stephenson; Strong; Summers; Sutton; Todd; Townsend; Travis; Tyson; Underwood; Vance; Vaughn; Walton; Watkins; Watts; Weber; Webster; Whitaker; Whitehead; Wilde; Wilkins; Wilkinson; Winchester; Windsor; Winslet; Winters; Wolfe; Woodward; Woolf; Wyatt; York; Zimmerman; Ashworth; Bagshaw; Blackwood; Bottomley; Bradshaw; Cavendish; Clapton; Dudley; Fairfax; Fitzgerald; Fitzpatrick; Gladstone; Greenwood; Hathaway; Hepburn; Hollingsworth; Kingsley; Kipling; Langdon; Longbottom; Merriweather; Nightingale; Rutherford; Shackleton; Sinclair; Stapleton; Stratford; Thorne; Wadsworth; Wainwright; Wentworth; Whitman; Whittaker; Wordsworth; Worthington
+mx_sobrenome_japones
++u Utsunomiya; Kajiwara; Shiraiwa; Yonezawa
++r Higashi; Kawasaki; Toyota; Toyoda; Mitsubishi; Nissan; Kawakami; Kagura; Kusanagi; Kuroda; Kuwahara; Uzumaki; Hatake; Haruno; Hyuga; Hattori; Musashi; Mifune; Tange; Togashi; Takahata; Takata; Tsuji; Tsukada; Tsuchiya; Tsuda; Umeda; Yano; Yagami; Yagi; Yamaoka; Yamanaka; Yamane; Yamamura; Yanagi; Yanase; Yokota; Yoneda; Yoshikawa; Yoshioka; Yuasa; Adachi; Akiyama; Amano; Araki; Asano; Asakura; Ayanami; Azuma; Baba; Doi; Date; Ebina; Ebisu; Eto; Fujimori; Fujioka; Fujisawa; Fukushima; Fukui; Fukumoto; Fukunaga; Funaki; Furuta; Fushiguro; Gojo; Hanada; Hashiguchi; Hatanaka; Higuchi; Hino; Hirose; Hori; Horiuchi; Horikoshi; Hoshino; Hosokawa; Iida; Ikari; Imamura; Inada; Inagaki; Inaba; Ishizaka; Isoyama; Itadori; Iwamoto; Izumi; Kaji; Kamada; Kamado; Kamei; Kamiya; Kanda; Kaneshiro; Kaneda; Kasahara; Kataoka; Katayama; Kawada; Kawai; Kawashima; Kida; Kishi; Koga; Koizumi; Komori; Koshiba; Kubota; Kumagai; Kurihara; Kurosaki; Makino; Matsuoka; Matsushita; Matsumura; Matsunaga; Minami; Miyagi; Miyahara; Miyata; Mizuki; Mizushima; Mizutani; Mochizuki; Morimoto; Morinaga; Mukai; Muramatsu; Muraoka; Muto; Nagasaki; Nagashima; Nagato; Nakagami; Nakahara; Nakanishi; Nakashima; Namba; Narita; Niimi; Ninomiya; Nishioka; Nishiyama; Niwa; Noda; Nogami; Nonaka; Obata; Oe; Ogino; Ohashi; Ohtake; Okabe; Okumura; Omori; Onoda; Osaka; Osaki; Oshima; Oshiro; Ozaki; Sakaguchi; Satake; Sawada; Seki; Sekiguchi; Senda; Shibuya; Shiga; Shigematsu; Shimamura; Shinohara; Shinozaki; Shintani; Shiraishi; Shirai; Shiratori; Soga; Sonoda; Sugita; Sugiura; Sumida; Tachibana; Tajima; Takashima; Takei; Takenaka; Takeshita; Taki; Tamaki; Tanabe; Tani; Tanigawa; Tanimoto; Tanizaki; Terada; Toda; Tojo; Tominaga; Tomita; Tomizawa; Tsukamoto; Uchiyama; Uehara; Uemura; Urameshi; Usui; Watari; Yabuki; Yajima; Yamagata; Yamakawa; Yamamori; Yonekura; Zenin
+mx_sobrenome_asiatico
++u Zhuge; Ouyang; Shangguan; Maeng; Nghiem
++r Chang; Tsai; Yeh; Hsieh; Chiu; Chiang; Yuen; Fong; Fung; Kwok; Xi; Qian; Kong; Shao; Mo; Mu; Hao; Gu; Gong; Ge; Dai; Chai; Bao; Bian; An; Ai; Sima; Situ; Tao; Wan; Wen; Xiang; Yi; You; Zhuang; Zu; Zuo; Oh; Hur; Shim; Roh; Sung; Cha; Joo; Woo; Koo; Na; Ji; Eom; Um; Chae; Won; Cheon; Bang; Hyun; Ham; Byun; Yeom; Seok; Seol; Gil; Wi; Pyo; Myung; Ki; Ban; Geum; Ok; Yook; In; Je; Tak; Guk; Eo; Eun; Pyeon; Yong; Trinh; Doan; Mai; Luu; Ta; Thai; Quach; Trieu; Chu; Dao; To; La; Mac; Kieu; Phung; Tong; Thach; Diep
+mx_sobrenome_russo
++u Rabinovich; Shcherbakov; Raskolnikov; Bezukhov
++r Semyonov; Vorobyov; Medvedev; Bogomolov; Golovin; Tsvetkov; Mitrofanov; Voronov; Aksenov; Sofronov; Maltsev; Loginov; Gorshkov; Savin; Krasnov; Maiorov; Demidov; Eliseev; Rybakov; Safonov; Plotnikov; Demin; Khokhlov; Fadeev; Molchanov; Ignatov; Litvinov; Ershov; Ushakov; Dementiev; Ryabov; Mukhin; Leontiev; Lobanov; Kuzin; Korneev; Evdokimov; Borodin; Platonov; Nekrasov; Balashov; Bobrov; Zhdanov; Blinov; Ignatiev; Korotkov; Muravyov; Kryukov; Belyakov; Druzhinin; Lavrentiev; Brejnev; Maiakovski; Akhmatova; Tsvetaeva; Soljenítsin; Scriabin; Stanislavski; Nureyev; Baryshnikov; Nijinsky; Plisetskaya; Safin; Isinbayeva; Karenina; Romanoff; Karamazov; Rostov; Bolkonsky; Zangief; Drago; Tymoshenko; Kravchenko; Petrenko; Lysenko; Marchenko; Wójcik; Zieliński; Szymański; Woźniak; Dąbrowski; Kozłowski; Jankowski; Mazur; Kwiatkowski; Krawczyk; Piotrowski; Grabowski; Pawłowski; Michalski; Król; Wieczorek; Jabłoński; Majewski; Olszewski; Stępień; Malinowski; Jaworski; Dudek; Pawlak; Adamczyk; Walczak; Sikorski; Baran; Rutkowski; Szewczyk; Tomaszewski; Ostrowski; Pietrzak; Wróblewski; Zalewski; Duda; Tusk; Kaczyński; Chopin; Copérnico; Sienkiewicz; Miłosz; Szymborska; Tokarczuk; Polanski; Kubica; Lem; Leminski; Lerner; Černý; Procházka; Kučera; Veselý; Horák; Němec; Pokorný; Marek; Kundera; Havel; Smetana; Janáček; Nedvěd; Čech; Navratilova; Lendl; Kovačević; Babić; Marić; Rakitić; Šuker; Đorđević; Djordjević; Marković; Ilić; Stojanović; Pavlović; Milošević; Jokić; Dončić; Tesla; Tito; Karadžić; Mladić; Ibrahimović; Popović; Ceaușescu; Hagi; Comăneci; Kubitschek; Stoichkov; Zhivkov; Dimitrov; Tóth; Kiss; Molnár; Puskás; Orbán; Liszt; Bartók; Soros; Yushchenko; Usyk; Mudryk; Zinchenko; Bubka; Timoshenko; Bogdanovich; Abramovich; Ustinov; Suvorov; Kutuzov; Potemkin; Molotov; Beria; Chernenko; Kerensky; Bakunin; Kropotkin; Zinoviev; Kamenev; Bukharin; Shoigu; Prigozhin; Peskov
+mx_sobrenome_holandes_nordico
++u Fältskog; Leeuwenhoek; Quisling; Hämäläinen
++r Van Dijk; Van Vliet; Blom; Huisman; Van Veen; Postma; Veenstra; Kramer; Van Wijk; Van der Heijden; Martens; Wolters; Bosch; Hals; Rutte; Wilders; Van Halen; Van Damme; Van Buren; Roosevelt; Vanderbilt; Davids; Koeman; Heineken; Philips; Nassau; Van der Ley; Wanderley; Hollander; Holanda; Johannessen; Andreassen; Jacobsen; Henriksen; Jakobsen; Moen; Gundersen; Iversen; Svendsen; Solberg; Martinsen; Knutsen; Bakken; Kristoffersen; Mathisen; Lie; Hamsun; Bjørnson; Undset; Fosse; Nesbø; Vigeland; Stoltenberg; Ruud; Christiansen; Knudsen; Schmidt; Bendtner; Mikkelsen; Vinterberg; Von Trier; Ørsted; Utzon; Bengtsson; Jakobsson; Berglund; Fredriksson; Sandberg; Henriksson; Wallin; Eklund; Danielsson; Lundin; Håkansson; Björk; Gunnarsson; Holmberg; Wikström; Samuelsson; Isaksson; Fransson; Nyström; Holmgren; Arvidsson; Löfgren; Söderberg; Nyberg; Blomqvist; Claesson; Mårtensson; Pålsson; Björklund; Berggren; Nordin; Falk; Ström; Åberg; Ekström; Hermansson; Holmström; Hellström; Sundberg; Ibrahimović; Ljungberg; Isak; Gyökeres; Wilander; Linnaeus; Lineu; Bernadotte; Palme; Thunberg; Strindberg; Lagerlöf; Garbo; Kamprad; Rausing; Ulvaeus; Lyngstad; Martin; Virtanen; Korhonen; Mäkinen; Nieminen; Mäkelä; Laine; Heikkinen; Koskinen; Järvinen; Häkkinen; Räikkönen; Rosberg; Bottas; Sibelius; Aalto; Torvalds; Litmanen; Saarinen; Nurmi; Kekkonen; Mannerheim; Niinistö; Stubb; Sigurdsson; Sigurðsson; Gudmundsdottir; Guðmundsdóttir; Gudjohnsen; Jónsdóttir; Einarsson; Björnsson; Sturluson; Laxness; Stefánsson; Haraldsson; Ólafsson
+mx_com_leite_condensado
++e Geladinho|Sacolé|Chup-chup|Gelinho|Dindin|Dudu|Flau|Geladinho gourmet; Brigadeiro branco|Branquinho; Brigadeiro|Negrinho; Torta Marta Rocha|Bolo Marta Rocha
++r Bolo de cenoura; Leite Ninho com Nutella; Bolo de brigadeiro; Copo da felicidade
++e Queijadinha; Bombom de morango; Morango do amor; Bombom de uva; Surpresa de uva; Dois amores; Brigadeiro de Ninho; Brigadeiro de churros; Brigadeiro de pistache; Brigadeiro de panela; Brownie; Cocada de forno; Bala baiana; Sorvete; Picolé; Paleta mexicana; Açaí; Tapioca; Crepe; Rabanada; Bolo toalha felpuda; Toalha felpuda; Bolo de leite Ninho; Bolo três leites; Bolo formigueiro; Pavê de bis; Torta de Bis; Torta alemã; Torta de maracujá; Cheesecake; Mousse de morango; Flan; Gelatina colorida; Gelatina mosaico; Pudim de chocolate; Salada de frutas; Sagu; Paçoca; Pé de moça; Doce de abóbora; Doce de banana; Ovo de Páscoa; Bem-casado; Churros; Trufa; Pão de mel; Bolo de fubá; Bolo nega maluca; Camafeu; Moranguinho; Doce de amendoim; Merengue de morango
++m Ferrero Rocher caseiro; Creme de abacate; Bolo peteleca; Doce de leite na panela de pressão; Fudge; Bolo piscina; Bolo vulcão; Ninho trufado; Semifrio; Serradura; Baba de camelo; Banana split; Charge caseiro; Prestígio caseiro; Tartelete de limão; Key lime pie; Tres leches; Caramel slice; Millionaire's shortbread; Pudim de tapioca; Bolo de tapioca; Bom-bocado; Queijinho; Torta búlgara; Doce de mamão; Doce de abacaxi; Bombom aberto; Bombom de travessa; Bombom de uva na travessa; Sorvete de creme; Espera-marido; Surpresa de morango
++u Macapuno; Leche flan; Halo-halo; Magic bars
+mx_bebida_quente
++r Expresso|Espresso|Café expresso; Sopa|Caldo
++e Golden milk|Leite dourado; Eggnog|Egg nog; Chá de manteiga|Butter tea|Po cha|Chá tibetano
++e Média; Matcha latte; Chá de erva-cidreira; Leite com Nescau; Leite com Toddy; Caldo verde; Leite queimado; Leite de soja quente; Chocolate com marshmallow; Canjica; Saquê; Irish coffee; Grogue; Consomê; Caldo de feijão; Caldo de mocotó; Cidra quente; Ristretto; Café vienense; Mochaccino; Chá de limão com mel; Chá de louro; Chá de carqueja; Chá de quebra-pedra; Café de cevada; Earl Grey; Atole; Glögg; Missoshiro
++m Lungo; Galão; Café bombón; Affogato; Carajillo; Barraquito; Café de olla; Champurrado; Api morado; Mate cocido; Mate de coca; Salep; Sahlep; Sikhye; Masala chai; Yuzu cha; Genmaicha; Hojicha; Sencha; Pu-erh; Lapsang souchong; Bombardino; Café de chicória; Bovril; Horlicks; Milo; Vin brulé; Jagertee; Hot buttered rum; Kopi luwak; Café árabe; Café grego; Bicerin; Marocchino; Santo Daime; Ayahuasca; Quentão de vinho; Mungunzá
++u Sbiten; Boza; Cha yen; Yujacha; Ssanghwa-cha; Colada morada; Canelazo; Ponche navideño; Suutei tsai; Wassail
+mx_chapeu
++r Gorro|Gorro de lã|Beanie; Chapéu-coco|Bowler; Boné de aba reta|Boné aba reta
++e Quipá|Kipá|Solidéu; Chapéu vueltiao|Vueltiao|Sombrero vueltiao; Chapéu tirolês|Tirolês; Canotier|Palheta|Boater; Coonskin cap|Gorro de guaxinim|Coonskin
++e Boné aba curva; Boné de aba curva; Toque blanche; Chapéu de peão; Gorro russo; Chapéu de gondoleiro; Chapéu australiano; Homburg; Boina italiana; Chapéu vietnamita; Chapéu de selva; Capacete de obra; Touca de cetim; Touca de crochê; Filá; Keffiyeh; Lenço; Chapéu de aba larga; Chapéu de Sherlock Holmes; Chapéu de duende; Chapéu mexicano; Boné five panel; Boné de marinheiro
++m Boina basca; Glengarry; Biretta; Barretina; Newsboy; Ascot; Gorro andino; Karakul; Pakol; Songkok; Salacot; Capacete colonial; Chapéu ópera; Gibus; Boonie; Boonie hat; Cordobés; Chapéu cordobês; Escoffion; Coroa de flores; Morrião; Pickelhaube; Jipijapa; Tarbush; Tagelmust; Chechia
++u Capotain; Petaso; Pileus; Cáusia; Nemes; Pschent; Modius; Futou; Eboshi; Coif; Coifa; Chaperon; Bycocket
+mx_com_feijao
++c Arroz e feijão|Arroz com feijão|Feijão com arroz
++e Hommus|Homus
++r Salada de feijão-fradinho
++e Taco; Mexidão; Arroz com lentilha; Salada de lentilha; Hambúrguer de lentilha; Sopa de grão-de-bico; Dobradinha; Feijoada vegetariana; Feijoada à transmontana; Rubacão; Arrumadinho; Moyashi; Natto; Purê de ervilha; Doce de feijão; Pastel de feijão; Caruru; Feijão mulatinho; Quesadilla; Burrito bowl; Enchilada; Frijoles; Frijoles refritos; Paçoca de feijão; Farofa de feijão; Salada de atum com feijão; Sopa minestrone; Minestrone; Cozido; Cocido; Pasta e fagioli; Dorayaki; Taiyaki; Daifuku; Maniçoba; Pão com homus
++m Fabada asturiana; Fabada; Bandeja paisa; Casado; Tacu tacu; Porotos con riendas; Porotos granados; Locro; Olla podrida; Rajma; Chana masala; Chole; Dhokla; Papadum; Dosa; Idli; Ful medames; Ful; Ta'ameya; Koshari; Mujaddara; Hoppin' John; Three bean salad; Succotash; Pupusa; Baleada; Tostada; Molletes; Frijoles charros; Ribollita; Fagioli all'uccelletto; Farinata; Panelle; Socca; Tripas à moda do Porto; Rancho; Sopa da pedra; Cachupa; Feijão de óleo de palma; Moin moin; Moi moi; Waakye; Red red; Githeri; Yokan; Zenzai; Oshiruko; Jajangmyeon; Mapo tofu; Pasulj; Prebranac; Jókai bableves; Fasolada; Gigantes plaki; Bruna bönor
++u Umngqusho; Irio; Ndengu; Misir wat; Shiro; Shiro wat; Kik alicha; Bob chorba; Tavče gravče; Ärtsoppa; Hernekeitto; Erwtensoep; Snert; Senate bean soup; Doubles; Halo-halo; Ais kacang; Patbingsu; Bungeoppang
+cartoonnet
++c Tom e Jerry; Scooby-Doo; Pokémon; Dragon Ball Z
++r Os Flintstones; Os Jetsons; Looney Tunes; Naruto; Super Choque; Os Cavaleiros do Zodíaco|Cavaleiros do Zodíaco; Drama Total|Ilha dos Desafios|Drama Total: Ilha dos Desafios; As Aventuras de Jackie Chan|Jackie Chan; Sakura Card Captors
++e Tio Grandpa|Titio Avô; Zé Colmeia; Corrida Maluca; InuYasha; Bakugan; Batman do Futuro; Duelo Xiaolin; Hamtaro; O Segredo Além do Jardim; Meu Amigo da Escola é um Macaco; Historietas Assombradas; Space Ghost; Star Wars: Guerras Clônicas|Guerras Clônicas|Star Wars Guerra dos Clones; Mix Master
++m Storm Hawks; Maçã e Cebola; OK K.O.!|OK K.O.; Turma do Bairro|KND; Acampamento de Verão
++u Mighty Magiswords; Bunnicula; Time Squad|Esquadrão do Tempo; Sheep in the Big City|Ovelha na Cidade Grande
++r Ovelha no Subúrbio; Carneiro na Cidade; Turbo Sorvete; Craig; Força Ômega; Pica-Pau; Turma da Mônica; Sítio do Picapau Amarelo; Chaves em desenho; Caverna do Dragão; Kappa Mikey; Beyblade; Yu-Gi-Oh!; Winx; Três Espiãs Demais; Hello Kitty; Transformers
+>u Squirrel Boy
+nickelodeon
++e Dica da Blue|As Pistas de Blue; As Told by Ginger|Ginger; Blaze and the Monster Machines; Shimmer e Shine; Monstros vs. Alienígenas; Minha Vida de Robô|Uma Robô Adolescente|Minha Vida de Robô Adolescente|Vida de Robô; Rabbids Invasion|Coelhos Rabbids
++u Robot e Monstro; Pig Goat Banana Cricket; Peter Coelho
++r Rabbids; Kung Fu Panda; Winx; Os Oblongs; Ovelha Shaun; Zoey; Casagrandes; Ryder; Rocket Monkeys; Peppa Pig; Dinotrem
+>u Mighty B!; Rabbids Invasion
+disneyfilmes
++r Toy Story; Procurando Nemo; Carros; Os Incríveis; Up: Altas Aventuras|Up; WALL-E; Divertida Mente; Viva: A Vida é uma Festa|Viva; Valente; Monstros S.A.; Ratatouille
++e Vida de Inseto; Universidade Monstros; Procurando Dory; O Bom Dinossauro; Aviões; Pateta: O Filme|Pateta o Filme; Tinker Bell; Você Já Foi à Bahia?
++u DuckTales: O Filme|DuckTales o Filme
++r O Ursinho Puff
+mcu
++r Vingadores: Doutor Destino|Vingadores: Doomsday|Doomsday
++e Capitão América: O Primeiro Vingador|Capitão América; Quarteto Fantástico: Primeiros Passos|Quarteto Fantástico; O Incrível Hulk|Hulk
+spielberg
++e Indiana Jones e o Reino da Caveira de Cristal|O Reino da Caveira de Cristal|Caveira de Cristal
+mx_oriente
++r Emirados Árabes Unidos|Emirados Árabes|Dubai
++r Líbia; Sudão; Paquistão
+mx_sistema
++e Sistema articular|Articular; Sistema nervoso central|Nervoso central; Sistema nervoso periférico|Nervoso periférico; Sistema musculoesquelético|Musculoesquelético; Sistema visual|Visual; Sistema auditivo|Auditivo; Sistema vascular|Vascular; Sistema simpático|Simpático; Sistema parassimpático|Parassimpático
++u Sistema porta-hepático|Porta-hepático
+mx_pontuacao
++e Cifrão; Sinal de mais|Mais; Sinal de menos|Menos; Sinal de igual|Igual; Seta; Bullet|Marcador; Underline; Símbolo de copyright|Copyright; Símbolo de grau|Grau|Sinal de graus; Maior que; Menor que; Marca registrada; Sinal de percentagem|Porcentagem|Sinal de porcentagem
++m Adaga; Indicador ordinal|Ordinal; Símbolo de seção|Seção
++u Hedera; Manícula
++r Símbolo de parágrafo; Aspas francesas
+>u Sinal de percentagem
+mx_figura_linguagem
++e Repetição; Alusão; Epíteto; Pleonasmo|Tautologia; Hipérbato|Inversão
++m Reticência; Animismo
++r Parêntese; Símbolo
+mx_chris
++r Kill Moves|Golpe Baixo; Risky|Perigo; Senhora Morello|Srta. Morello|Professora Morello|Morello
++e Vanessa; Malvo; Louise; Maxine|Vovó; Tio Michael|Michael|Tio Mike; Keisha; Peaches
++m Sr. Thurman|Thurman; Lisa
++u Manny; Sheila
++r Sr. Harris; Mousse; Sr. Levine; Yvette; Policial
+mx_unesco_br
++r Cataratas do Iguaçu|Iguaçu; Goiás Velho|Goiás; Congonhas|Bom Jesus de Matosinhos
++e Cânion do Peruaçu|Cavernas do Peruaçu|Peruaçu
+mx_bola_ouro
++e Gerd Müller|Müller; Denis Law|Law; Luis Suárez Miramontes|Luis Suárez; Florian Albert|Albert
+f1
++r Nico Rosberg|Rosberg
+capitaisbr
++m Rio Grande; Vila Velha
++e Florianópolis|Desterro|Nossa Senhora do Desterro
++r Alagoas; Paranaguá; Laguna; Piratini; Caçapava do Sul; Alegrete; Icó; Lapa
+presidentes
++e Tancredo Neves
++r Júlio Prestes
+cm_pizza
++r Alho frito
+cm_pastel
++r Azeitona; Batata; Creme de milho
+cm_pao
++r Pão de hot dog; Pão recheado; Pão preto; Pão com gergelim; Pão de ervas; Pão sem glúten; Pão de aipim; Pão de cenoura; Pão jacaré; Pão delícia
+cm_cafe
++r Média; Café sem açúcar; Café em cápsula; Café filtrado; Café com chocolate; Café árabe; Café tropeiro; Arábica; Café de máquina; Café gourmet; Café amargo
+cm_cha
++r Poejo; Chá vermelho; Romã; Casca de abacaxi; Macela; Eucalipto; Manjericão; Folha de laranjeira; Abacateiro; Limão com mel
+cm_cerveja
++r Tijuca; Lokal; Colônia; Black Princess; Coronita; Norteña; Bud Light; Cacildis; Brahma 0,0; Skol Puro Malte; Puerto del Mar; Cabaré; Ecobier
+cm_cervejaestilo
++r Escura; Trigo; Artesanal; Chopp; Pale lager; Duplo malte; Vienna; Cerveja de chocolate; Clara; Preta; Oktoberfest; Amber ale
+cm_refri
++r Simba; Sprite Lemon Fresh; Cini; Xereta; Funada; São Geraldo; Laranjinha; Del Rio; Ginger Ale; Guaracamp; Ferráspari; Goianinho; Abacatinho; Gengibirra; Teem; Sodinha; Arco-Íris; Refrigereco; Fanta Maracujá
+cm_chocolate
++r Feastables; Nescau; Tortuguita; Milkybar; Dadinho; Trento; Batom; Sicao; Munik; Havanna; Ovomaltine; Milky Way; Amor aos Pedaços; Butterfinger; Reese's; Peccin; Smarties; Surpresa; Dolfin; Dove; Montevérgine; Caribe
+cm_bombom
++r Caixa Garoto; It Coco; Bon o Bon; Moça; Especialidades Nestlé; Bombom de morango; Bombom de cereja; Bombom de licor; Mini Bis; Pão de mel
+cm_biscoito
++r Tortuguita; Salclic; Rosca; Renata; Duchen
+cm_salgadinho
++r Salgadinho de cebola; Rancheiro; Ebicen; Cheetos assado; Fritex; Salgadinho Ana Maria; Doritos Dippas; Salclic; Batata Stax; Zizitos
+cm_fastfood
++r Jeronimo Burger; Hooters; Mr. Cheney; Baked Potato; Mania de Churrasco; Sterna Café; Pizza Prime; Swensen's
+cm_redebr
++r Parmeggio; The Best Açaí; Burger X; Baked Potato; Mamma Jamma; Cone Pizza; Dídio Pizza; Almanara; Dog King; Ice Cream Roll; Los Paleteros; L'Entrecôte de Paris; Grão Espresso; Freddo; Diletto
+cm_italiana
++r Rondelli; Mussarela; Queijo parmesão; Presunto de Parma; Molho branco; Polpetone; Almôndega; Fusilli; Ciabatta; Conchiglione; Sorvete; Salame; Mortadela; Burrata; Braciola; Pão italiano; Sanduíche; Crostini; Grissini; Mascarpone; Macarronada; Berinjela à parmegiana; Prosciutto; Café; Vinho; Capricciosa; Pappardelle; Struffoli
+cm_mexicana
++r Pimenta; Ceviche; Doritos; Feijão; Abacate; Milho; Sour cream; Burrito bowl; Torta; Paleta; Nopal; Pastel de elote; Tequila com sal; Carne moída; Chalupa; Molho de pimenta; Sopa de feijão; Frijoles; Tajín
+cm_chinesa
++r Arroz; Biscoito da sorte; Macarrão; Lámen; Shoyu; Sopa de barbatana de tubarão; Banana caramelada; Chá; Camarão empanado; Frango frito; Costelinha agridoce; Carne de porco; Lombo agridoce; Frango ao curry; Harumaki; Molho agridoce; Macarrão frito; Pé de galinha; Bolinho no vapor; Carne com legumes; Molho de ostra; Broto de feijão; Pão no vapor
+cm_arabe
++r Coalhada; Charuto de uva; Pistache; Cuscuz; Grão-de-bico; Damasco; Tâmara; Kibe assado; Fatouche; Beirute; Kibe frito; Iogurte; Lentilha; Abobrinha recheada; Doce árabe; Carne de carneiro; Cordeiro; Berinjela recheada; Esfiha de carne; Esfiha de queijo; Churrasco grego; Chancliche; Harissa; Café árabe; Chocolate de Dubai; Arak; Romã; Chá de hortelã; Pasta de alho; Snoubar; Gergelim; Água de rosas
+cm_indiana
++r Arroz; Lassi; Chai; Garam masala; Frango ao curry; Pimenta; Chá; Lentilha; Arroz basmati; Grão-de-bico; Açafrão; Kebab; Chole; Poori; Lassi de manga; Cúrcuma; Frango; Iogurte; Bhindi
+cm_francesa
++r Champagne; Vinho; Queijo; Omelete; Pão; Cordon bleu; Batata frita; Magret de pato; Pão francês; Rã; Torrada francesa; Purê; Carolina; Coxa de rã; Batata gratinada; Chantilly; Merengue; Vol-au-vent; Terrine; Entrecôte; Filé mignon; Moules-frites; Trufa; Bisque; Pato; Blanquette de vitela; Baba ao rum; Manteiga
+cm_portuguesa
++r Rabanada; Sardinha; Vinho; Azeite; Vinho do Porto; Azeitona; Punheta de bacalhau; Dobradinha; Papo de anjo; Feijoada; Castanha; Pão; Linguiça; Ginjinha; Pudim; Bacalhau à lagareiro; Queijo; Jesuíta; Bacalhau com broa; Aletria
+cm_espanhola
++r Tortilha; Sangria; Presunto; Polvo; Azeitona; Azeite; Vinho; Camarão; Batata; Frutos do mar; Lula; Arroz; Puchero; Cava; Tortilla de patatas; Croquete; Empanada; Horchata; Tomate; Marzipã; Buñuelos; Bacalhau; Romesco; Aioli; Açafrão; Montadito; Mariscada
+cm_americana
++r Batata frita; Panqueca; Bacon; Pizza; Ovos com bacon; Coca-Cola; Pipoca; Marshmallow; Chili; Cheddar; Sanduíche; Barbecue; Steak; Cereal; Purê de batata; Ovo mexido; Sorvete; Milho; Molho ranch; Salsicha; Xarope de bordo; Smash burger; Refrigerante; Biscuits; Cajun; Lagosta; Pretzel; Ketchup; T-bone; Deviled eggs; Cobbler; Tex-mex
+cm_alema
++r Cerveja; Batata; Marreco; Salada de batata; Mostarda; Linguiça; Repolho roxo; Pão de centeio; Torta alemã; Schwarzwald; Chope; Purê de batata; Goulash; Carne de porco; Hambúrguer; Sopa de ervilha; Bolo de maçã; Hot dog; Sonho; Pão com linguiça; Döner kebab; Chimia; Salsichão; Presunto; Radler; Haribo; Glühwein; Queijo
+cm_coreana
++r Lámen; Corn dog; Frango frito; Arroz; Samyang; Tofu; Soondubu; Alga; Pepero; Bolinho de arroz; Macarrão; Melona; Tangsuyuk; Ovo; Chimaek; Tteok; Tanghulu; Polvo vivo; Miojo coreano; Carne; Pimenta; Croffle; Egg drop
+cm_latina
++r Doce de leite; Parrilla; Rum; Chorizo; Banana frita; Quinoa; Parrillada; Puchero; Panqueca de doce de leite; Batata; Frango a la brasa; Bife de chorizo; Milho; Jerk chicken; Guaraná; Quesillo; Congrí; Chairo; Clericot; Vinho; Café; Pão de queijo; Griot; Ackee; Leche de tigre; Kuchen; Mazamorra
+cm_sudesteasia
++r Curry; Rolinho primavera; Arroz; Sopa; Leite de coco; Durian; Papaia salad; Macarrão de arroz; Camarão; Capim-limão; Molho de peixe; Bubble tea; Curry tailandês; Sticky rice; Camarão ao curry; Sorvete na chapa; Peixe; Café vietnamita; Frango com castanha; Arroz frito; Bebek betutu; Sata; Macarrão; Congee; Amendoim
+cm_grega
++r Iogurte; Churrasco grego; Azeite; Azeitona; Vinho; Polvo; Cordeiro; Fava; Kebab; Berinjela; Pão pita; Mel; Lula; Uva; Peixe; Ambrosia; Iogurte com mel; Lentilha; Pepino; Tomate recheado; Orzo; Folha de uva; Figo; Frango; Queijo; Homus
+cm_britanica
++r Chá; Feijão; Bacon; Pudim; Salsicha; Whisky; Batata frita; Muffin; Cerveja; Batata; Ovo; Linguiça; Torta; Guinness; Purê; Ervilha; Biscoito amanteigado; Sanduíche de pepino; Steak pie; Torta de rim; Cheddar; Molho inglês; Gim; Stilton; Tikka masala; Gravy; Porridge
+cm_africana
++r Cuscuz; Acarajé; Vatapá; Azeite de dendê; Mandioca; Caruru; Falafel; Banana-da-terra; Inhame; Quiabo; Peixe; Leite de coco; Chermoula; Amendoim; Feijão; Chikwangue; Berbere; Braai; Galinha; Rooibos; Mopane; Chapati; Camarão; Gari; Sopa de amendoim; Muqueca; Mishkaki; Kapenta
+cm_nordeste
++r Farinha; Feijão; Milho; Ovo; Coxinha; Arroz; Jaca; Pitomba; Água de coco
+cm_mineira
++r Feijão; Frango; Polenta; Queijo com goiabada; Arroz; Milho; Rosca; Macarronada
+cm_sul
++r Vinho; Costela; Picanha; Queijo; Camarão; Cachorro-quente; Uva; Arroz; Negrinho; Quindim; Pão com linguiça; Cacetinho; Cerveja; Fogo de chão; Aipim; Torta de maçã; Maçã; Cueca virada; Grostoli; Arroz de china; Cordeiro; Nhoque; Bolinho de peixe; Morcilha; Quirera; Porco no rolete; Carneiro no buraco; Alfajor; Bijajica
+cm_norte
++r Peixe; Vatapá; Banana frita; Camarão; Bolinho de peixe; Moqueca; Arroz; Caruru; Queijo do Marajó; Pimenta; Formiga; Paçoca; Surubim; Galinhada; Baixaria; Mojica; Quibebe; Turu; Feijão; Carne de búfalo
+cm_comidarua
++r Milho; Salgado; Batata suíça; Camarão no espeto; Quentão; Galeto; Fruta; Onigiri; Pão com ovo
+cm_cortecarne
++r Bisteca; Aba; Miolo da paleta; Posta vermelha; Costelinha; Wagyu; Kobe; Angus; Marucha
+cm_feijoada
++r Costelinha; Rabo; Banana; Refrigerante; Pele; Batata; Coentro; Salada; Carne de sol; Coca-Cola; Pernil; Chispe; Tomate; Torrada; Páprica
+cm_natal
++r Cuscuz; Macarrão; Coca-Cola; Torta de frango; Fricassê; Kiwi; Pera; Lagosta; Tamales; Kransekake; Nozes-pecã
+massas
++r Gravata; Concha; Bavette; Caracolino; Ninho; Cotovelo; Tubetti; Rotini; Macarrão integral; Fagottini
+queijos
++r Coalhada; Nozinho; Trança; Boursin; Queijo do Marajó; Danbo; Fondue; Babybel; Petit suisse; Danoninho; Maasdam; Port salut; Montanhês; Itálico; Morbier; Stracciatella; Saint Paulin
+japonesa
++r Arroz; Teppan; Curry; Camarão; Robata; Niguiri de salmão; Anmitsu; Macarrão; Sushi de salmão; Polvo; Baiacu; Tartar; Oshizushi; Temaki de salmão; Futomaki; Peixe; Cup noodles; Manju; Chá verde
+frutas
++r Pepino; Abobrinha; Uva-passa; Kino; Achachairu; Avelã; Pimentão; Abricó; Manga-rosa; Baunilha; Tarumã
+co_academia
++r Mochila; Roupa; Tênis; Cadeira; Caixa de som; Pegador; Leg horizontal; Argola; Cross; Legging; Catraca
+co_estojo
++r Dinheiro; Papel; Celular; Bala; Fone; Lixa; Prendedor de cabelo; Lip balm; Hidratante; Espelho; Colinha; Absorvente; Caneta de quadro; Carregador; Remédio; Alfinete; Cartão; Slime; Pop it; Chaveiro; Palito; Errorex
+co_acessorios
++r Tatuagem; Grillz; Flor no cabelo; Capinha de celular; Lente de contato
+co_aereas
++r Pluna; LAN; TAAG; Alaska; Real; Cruzeiro; Rico; Penta; Hawaiian; LaMia; Azul Conecta; Boliviana; Cubana; Total
+co_bancos
++r Votorantim; Panamericano; ABN Amro; Master; Banestado; Bozano Simonsen; Besc; BankBoston; Stone; Fininvest; Losango; Crefisa; Rico; Sorocred; Superdigital; Banco Crefisa; Banorte; Bandepe; Baneb; Credireal; BMC; InfinitePay; Viacredi; Rural; Genial
+co_cabelo
++r Cabelo longo; Penteado de lado; Rabo de rato; Solto; Cascão; Corte do Ronaldo; Cabelo asa delta; Loiro; Blindado; Butterfly; Cabelo de lado; Aplique; Ondas; Texturizado; Edgar cut
+co_calcados
++r Kenner; Salto fino; Sapatinho de cristal; Tênis esportivo; Tênis de futsal; Salto quadrado; Botim; Tênis branco; Tênis de basquete
+co_celular
++r Moto G; Microsoft; Jovi; DL; Obabox; Caterpillar; Vaio; Razr; Hisense; Venko
+co_chocolate
++r Nutella; Caribe; Milkybar; Surpresa; Opereta; Lancy; Dadinho; Confeti; Bib's; Ovomaltine; Nescau; Chocolate ao leite; Meio amargo; Chocolate branco; Reese's; Pan; Wonka; Feastables; Butterfinger; Cri-cri; Tubetes; Munik; Chocolate do Padre
+co_comodos
++r Área; Quarto de visita; Playground; Quarto gamer; Quintal dos fundos; Galinheiro; Kitnet; Portaria; Quarto infantil; Sala de reunião; Quarto de costura; Guarita; Bicicletário; Barracão; Loft
+co_cosmeticos
++r Belle Angel; Rexona; Yes Cosmetics; Karina Garcia; Melu; Phállebeauty; SP Colors; Luisance; Pink Cheeks; Haskell; Needs; O.U.i; Abelha Rainha
+co_perfume
++r Mary Kay; Quasar; Zaad; Cacharel; Asad; Adidas; Club de Nuit; Ekos; Luna; Biografia; Arbo; Joop; Silver Scent; Jacques Bogart; O.U.i; Axe; Juliana Paes; Dudalina; Animale; Coach; Michael Kors; Maison Margiela
+co_relogio
++r Montblanc; Naviforce; Q&Q; Curren; Hugo Boss; Cosmos; Nautica; Everlast; Technomarine; Bvlgari; Ferrari; Baby-G; Smael; Skmei; Haylou; Chilli Beans; Swiss Army; Megir; Ben 10
+co_luxo
++r Ferrari; Lamborghini; Porsche; Schutz; Pandora; Max Mara; Harrods; Animale; Trussardi; Rolls-Royce
+co_lojasroupa
++r Marisol; Hugo Boss; Caedu; Havan; Kings; Overboard; PUC; Tigor T. Tigre; Handbook; Imaginarium; Dress To; Studio Z; Bershka; Pull & Bear; Mr. Cat; Mash; Any Any; Loungerie; Intimissimi; Aviator; Redley; Dafiti; Amaro; Billabong; Rip Curl; Hurley; Piticas; Marcyn; Sawary; Scala; Bagaggio; Carter's; Emme; Hangar 33; Zinzane; Di Santinni; Itapuã; Usaflex; Puma; Fila; Leader Magazine; Lojas Mel; Gang; Obino; Paquetá; Quintess
+co_marcasroupa
++r High; HD; Pena; Planet Girls; Pit Bull Jeans; Overcome; Baw; Chronic; Fatal; Bad Boy; Fear of God; Jordan; M. Officer; Marisol; Carinhoso; Trifil; Hope; Ous; Lost; Oxto; Dgraus; Labellamafia; Nicoboco; Ferracini; Maresia; MCD; Santa Cruz
+co_marcastenis
++r Kenner; Mad Bull; Dass; Actvitta; Gucci; Louis Vuitton; Coca-Cola; Freeday; Volt; Iate; Montreal; M2000; Ecko; Tesla; Mad Dog
+co_eletronicos
++r Gama; Arge; Venti-Delta; Ultragaz; Frahm; NKS; Agile; Sansui; Cineral; Vizzion
+co_motos
++r Titan; Biz; Bis; XRE; Hornet; CG; Fan; Fazer; Bros; Pop 100; Lander; Falcon; MT; Twister; Ténéré; Factor; CB; Caloi; Monark; Mobilete; Miza; Hayabusa; Ninja; R1; GS; Hunter; Mondial; Fym; Dayun; Vento
+co_supermercado
++r Mercado Dia; Inter; Compre Bem; Bramil; Yamada; Unidasul; Imec; São Vicente; Disco; Casas da Banha; Campeão; Champion; Barateiro; Peg Pag; Mercadorama; Pastorinho; Arcomix; Novo Atacarejo; Hiperideal; Cesta do Povo; Redemix; Queiroz; Superpão; Jaú Serve; Good Bom; Proença; Dalben; Desco; Peruzzo; Guarapari
+co_documentos
++r Carteirinha do SUS; Atestado de óbito; Termo; Petição; Cartão do banco; Registro; Carteirinha do plano; Bilhete único; Cadastro único
+co_formas
++r Isósceles; Escaleno; Circunferência; Bloco retangular; Ovo; Prisma triangular; Ovoide; Poliedro; Polígono regular; Segmento de reta; Prisma hexagonal; Fractal; Curva; Triângulo de Penrose
+co_tecidos
++r TNT; Algodão egípcio; Malha fria; Soft; Bouclê; Estopa; Fio de Escócia; Moletinho; Two way; Etamine; Napa; Guipir; Sintético; Viscolycra; Bambu; Casimira; Rami; Ráfia; Mescla
+co_moradias
++r Aldeia; Casa alugada; Internato; Casa de alvenaria; Acampamento; Kombi; Taipa; Casa própria; Casa inteligente; Presídio; Casa de palha
+co_parque
++r Barca; La Bamba; Discoteca; Tilt-a-whirl; Castelo assombrado; Rock in roll; Tapete voador; Centopeia; Bicicleta suspensa; Dumbo; Gaiola; Minimontanha-russa; Roda-gigante infantil; Joaninha; Jogo de argolas; Big Loop; Ferrorama; Tufão; Dança das xícaras
+co_pecascarro
++r Macaco; Bomba de gasolina; Teto; Kit gás; Triângulo; Console; Manivela; Vareta de óleo; Saia; Lameira; Cebolinha; Santantônio
+co_maquiagem
++r Protetor solar; Hidratante; Unha postiça; Espelho; Algodão; Balm; Tônico; Pasta d'água; Pó de arroz; Strass; Rubor; Kit de maquiagem; Necessaire; Blush em bastão; Vaselina; Cotonete; Carmex; Gloss labial
+co_fastfood
++r Griletto; Coco Bambu; Mini Kalzone; Croasonho; Pizza Prime; Hooters; Applebee's; TGI Fridays; Graal; Milky Moo; The Best Açaí; Baked Potato; Rancho da Pamonha; Si Señor; Swensen's; Parmeggio; Mostaza; Fogo de Chão; Dog King; Brasileirinho Delivery; Camarão & Cia; Bon Grillê; Risotto Mix; Doggis; Barbacoa
+cozinha
++r Abridor; Pia; Batedor de ovo; Jarra; Pano de prato; Panela elétrica; Bacia; Filtro; Purificador; Taça; Armário; Mesa; Esponja; Escorredor de louça; Exaustor; Cooktop; Marinex; Luva; Avental; Bandeja; Balança; Amassador de batata; Amolador; Multiprocessador; Paliteiro; Açucareiro; Galheteiro; Afiador; Cutelo; Boleira; Medidor; Quebra-nozes; Pinça; Fósforo; Isqueiro; Lixeira; Papel-toalha; Papel-alumínio; Detergente; Balcão; Espagueteira; Panquequeira; Omeleteira; Máquina de waffle; Adega; Bebedouro; Fruteira; Descanso de panela; Porta-tempero; Jogo americano; Escorredor de arroz; Frigobar; Faqueiro; Canudo; Cooler; Triturador
+cores
++r Rosa pink; Fendi; Incolor; Rosa-chá; Ébano; Verde-abacate; Verde-folha; Verde-pistache; Roxo-escuro; Laranja-neon; Azul-elétrico; Preto e branco; Verde-menta; Ultravioleta
+ci_biologos
++r Rosalind Franklin; Átila Iamarino; Steve Irwin; Carlos Chagas; Paulo Jubilut; Bertha Lutz; Von Martius; Teófrasto; Oparin
+ci_boca
++r Papila; Freio; Mucosa; Dente incisivo; Arcada; Frênulo; Osso; Goela
+ci_celula
++r Hialoplasma; Nucleoplasma; Bicamada lipídica; Fosfolipídio; Clorofila; Celulose; Mesossomo; Actina
+ci_cerebro
++r Hemisfério direito; Hemisfério esquerdo; Ventrículo; Telencéfalo; Quiasma óptico; Sistema nervoso periférico; Sistema nervoso autônomo; Lobo límbico; Célula de Schwann; Oligodendrócito; Astrócito
+ci_cientistas
++r Hedy Lamarr; Thomson; Michio Kaku; Halley; Joule; Coulomb; Pierre Curie; Louis Braille; Torricelli; Chadwick; Dirac; Von Braun; Zerbini; Humphry Davy; Barbara McClintock; Lise Meitner; Al-Khwarizmi; Marie Tharp; Daniel Bernoulli; Vera Rubin; Doppler; Wernher von Braun; Louis Daguerre; Christiaan Barnard; Jaqueline Goes; Átila Iamarino; Mayana Zatz; Peter Higgs; Kip Thorne; Roger Penrose; Galeno; Vesalius
+ci_circulatorio
++r Válvula; Ventrículo direito; Ventrículo esquerdo; Átrio esquerdo; Baço; Vasos sanguíneos; Linfonodo; Vasos linfáticos; Medula óssea; Linfa
+ci_corpoexterno
++r Pênis; Vagina; Pinta; Ânus; Saco; Testículo; Escroto; Verruga; Púbis; Sarda; Cicatriz; Clitóris; Vulva; Prepúcio; Glande; Buço; Cangote; Espinha; Costeleta; Pé de galinha; Furinho do queixo; Joanete; Ruga
+ci_doencas
++r AIDS; Hanseníase; Lepra; Sífilis; Gonorreia; HIV; Varíola; Meningite; Leucemia; Cólera; Ebola; Doença de Chagas; Trombose; HPV; Clamídia; Escoliose; Peste negra; Peste bubônica; Esquistossomose; Difteria; Mpox; H1N1; Enfisema; Cardiopatia; Berne; Lombriga; Botulismo; Salmonela; Escorbuto; Celulite; Demência; Crohn; Hemofilia; Anemia falciforme; Febre maculosa; Síndrome do pânico; Burnout; TOC; Apneia; Arritmia; Insuficiência cardíaca; Insuficiência renal; Erisipela; Trombofilia; Linfoma; Aneurisma; Tricomoníase; Teníase; Leishmaniose; Giardíase; Amebíase; Febre tifoide; Pancreatite; Ascaridíase; Sepse; Encefalite
+ci_enzimas
++r Glucagon; Protrombina; Transaminase; TGO; TGP; ATPase; Histona; Ocitocina; Leptina; Nuclease; Vimentina; Miostatina; Fosfatase; Somatotropina; Quinase; Carboxipeptidase; Desidrogenase lática; Eritropoietina; GH; PSA; Proteína C reativa; Gama GT; CFTR; Glicosidase
+ci_especialidades
++r Anestesia; Genética; Neuropediatria; Cirurgia cardíaca; Médico legista; Bucomaxilo
+ci_exames
++r Exame de próstata; Punção lombar; Transvaginal; Laringoscopia; Eletromiografia; Morfológico; Espermograma; Exame físico; Aferir pressão; Prova de esforço; Bioimpedância; Histeroscopia; Laparoscopia; Retinografia; Teste da linguinha; Tipagem sanguínea; VDRL; Retossigmoidoscopia; Amniocentese; Mielograma; Baciloscopia; Anatomopatológico; Dermatoscopia; Bacterioscopia; Capsula endoscópica; Autópsia; Nasofibroscopia; Campimetria; Potencial evocado; Artroscopia
+ci_fobias
++r Homofobia; Xenofobia; Transfobia; Necrofobia; Megalofobia; Tafofobia; Androfobia; Tecnofobia; Islamofobia; Lepidopterofobia; Gerascofobia; Afefobia; Hafefobia; Ecofobia; Bibliofobia; Antropofobia; Dendrofobia; Amaxofobia; Herpetofobia; Bacteriofobia; Nosocomefobia; Tocofobia; Ranidafobia; Automatonofobia; Teofobia; Siderodromofobia
+ci_genetica
++r Herança; Mendel; Albinismo; Síndrome de Down; Base nitrogenada; Autossomo; Hemofilia; Daltonismo; Hibridismo; Seleção natural; Duplicação; Autossômico; Poligenia; Trissomia; Tipo sanguíneo; Eugenia; Fator Rh; Deleção; Cruzamento; XY; Zigoto; Híbrido; Deriva genética; Expressão gênica; Linhagem pura
+ci_hormonios
++r Aspartato; Encefalina; Estriol; Óxido nítrico; Androgênio; Corticosterona; Prostaglandina; Estrona; Dinorfina
+ci_invencoes
++r Chuveiro; Fogão; Livro; Camisinha; Espada; Notebook; Ônibus; Moto; Escada; Espelho; Papel higiênico; Absorvente; Usina nuclear; Ferramentas; Cadeira de rodas; Streaming; Ventilador; Cadeira; Impressora; Tesoura; Fralda; Guarda-chuva; Aqueduto; Braille; Pneu; Ferro de passar; Contêiner; Catapulta; Arame farpado; Isqueiro; Alfinete; Garfo; Anzol; Sapato; Metrô; Ferrovia; Lança; Disquete; Fossa; Semicondutor; Vitrola; LED; Escova de dentes
+ci_medicos
++r Sócrates; Dr. Rey; Bezerra de Menezes; Ludhmila Hajjar; Juscelino Kubitschek; Marcelo Queiroga; Dr. Lair Ribeiro; Paulo Muzy; Luiz Henrique Mandetta; Nelson Teich; Margareth Dalcolmo; Alexandre Padilha; Geraldo Alckmin; Benjamin Spock; Angelita Gama; Bashar al-Assad; Salvador Allende; Nina Rodrigues; Mayana Zatz; Ana Claudia Quintana Arantes; Down; Jairo Bouer; Ronaldo Caiado; Antônio Palocci; Rodrigo Lasmar; Dr. Nowzaradan; Osmar Terra; Enéas Carneiro
+ci_metais
++r Aço inox; Aço galvanizado; Samário; Tecnécio; Prata 925; Aço damasco; Alnico; Gusa; Nicromo; Disprósio; Actínio; Amerício; Protactínio; Térbio
+ci_microorganismos
++r H1N1
++e Hantavírus; Bacillus; Yersinia pestis; Histoplasma; KPC; Meningococo; Gonococo; Epstein-Barr; Mycobacterium; Marburg; Malassezia; Sarampo; Vorticela; Radiolário; Foraminífero
+ci_musculos
++r Abdômen; Coração; Antebraço; Abdutor; Lombar; Ombro; Coxa
++e Manguito rotador; Pronador; Detrusor; Costas; Extensor dos dedos; Flexor dos dedos
+ci_nutrientes
++e Coenzima Q10; Enxofre; Boro; Silício; Pectina; BCAA
+ci_olhoouvido
++r Globo ocular; Cera; Lágrima; Sobrancelha; Pavilhão auditivo; Cartilagem; Remela; Órbita; Meato acústico; Otólito; Limbo; Zônula; Mastoide; Saco lacrimal; Músculo reto
+ci_plantasmed
++r Chá verde; Cannabis; Maconha; Alfavaca; Romã; Limão; Pitanga; Boldo-do-chile; Catinga-de-mulata; Assa-peixe; Saião; Malva; Urucum; Moringa; Amora; Colônia; Jatobá; Cana-do-brejo; Garra-do-diabo; Picão-preto; Embaúba; Castanha-da-índia; Manjerona; Orégano; Ora-pro-nóbis; Chá preto; Papoula; Maria-milagrosa; Citronela; Guiné; Terramicina; Algodão; Avenca; Insulina; Artemísia
+ci_reflexos
++r Soluçar; Arrepiar; Batimento do coração; Peidar; Tremer; Cãibra; Ereção; Dilatar a pupila; Chutar quando bate no joelho; Desmaiar; Gritar; Rir; Sentir dor; Circulação; Gozar; Ovular; Formigamento; Dormência; Ranger os dentes; Gemer; Palpitação; Ofegar; Medo; Fechar os olhos; Enjoar; Cair o cabelo; Crescer a unha; Crescer cabelo; Bater o queixo; Falar dormindo; Produzir hormônio; Refluxo; Ejacular; Pulsar; Contração; Bronzear; Filtrar o sangue; Regular a temperatura; Escorrer o nariz; Zumbido; Tontura
+ci_remedios
++r Mounjaro; Hixizine; Amitriptilina; Aerolin; Salbutamol; Desloratadina; Vonau; Digesan; Naproxeno; Toragesic; Mioflex; Miosan; Tramal; Annita; Minancora; Clenil; Celestamine; Xanax; Lexapro; Gardenal; Carbamazepina; Melatonina; Saxenda; Glifage; Ponstan; Histamin; Berotec; Bactrim; Rifocina; Ciclo 21; Heparina; Adrenalina; Passiflorin; Maracugina; Domperidona; Nasonex; Prednisolona; Furosemida; Lasix; Xarelto; Varfarina; Donepezila; Targifor; Expec; Bisolvon; Ambroxol; Acetilcisteína; Fluimucil; Trombofob; Hirudoid; Reparil; Diprospan; Betametasona; Dorilax; Sedalgina; Cefaliv; Epidrat; Leite de magnésia; Pepto-Bismol; Magnopyrol
+ci_sintomas
++r Suor; Sangramento; Convulsão; Vermelhidão; Sede; Irritação; Prisão de ventre; Cãibra; Paralisia; Perda de memória; Dor atrás dos olhos; Caroço; Hematoma; Ínguas; Corrimento; Sangue nas fezes; Gânglios inchados; Hemorragia; Íngua; Chiado no peito; Palidez; Refluxo; Espinha; Dor lombar; Ardência ao urinar; Agitação; Torcicolo; Pus; Atraso menstrual; Rigidez na nuca; Afta; Visão dupla; Perda da fala
+ci_suplementos
++r Centrum; Lavitan; Isotônico; Aminoácido; Colágeno tipo 2; Lipo 6; Vitamina K2; Potássio; Leucina; Resveratrol; Proteína de soja; Fibras; Cartilagem de tubarão; Quitosana; Biotônico Fontoura; Pharmaton; Sustagen; Ensure; Nutren; Triptofano; Luteína; Carbo; Eritritol; Cápsula de alho; Materna; Gaba; Ora-pro-nóbis; Energético; Gelatina; Iodo; Triglicerídeos de cadeia média; TCM; Vitamina B6; Betacaroteno; Peptídeos de colágeno
+ci_tiposcelula
++r Célula adiposa; Epitelial; Célula óssea; Célula da pele; Célula sanguínea; Célula nervosa; Célula cancerígena; Somática; Germinativa; Célula embrionária; Célula reprodutora; Eucarionte; Células do fígado; Célula de defesa; Célula sexual; Célula do coração; Fagócito; Endotelial; Ovogônia
+ci_unidades
++r Terabyte; Kilobyte; Megawatt; Megahertz; Hectômetro; Decâmetro; HP; Decagrama; Hectograma; Decigrama; Centigrama; Hectolitro; Metro por segundo; Quilonewton; Quilograma-força; Microssegundo; Nanossegundo; Lustro; Quinzena; Bimestre; Semestre; Trimestre; Ampère-hora; Megaton; Petabyte
+ci_vacinas
++r Meningite; Rubéola; Pneumonia; H1N1; Meningocócica; Coqueluche; Difteria; ACWY; Gripe suína; Bronquiolite; Gripe aviária; Bivalente
+cientistasbr
++r Marcos Pontes; Átila Iamarino; Euryclides Zerbini; Sérgio Mascarenhas; Paulo Freire; Gilberto Freyre; Darcy Ribeiro; Ivo Pitanguy; Nina da Hora; Andreas Pavel; Henrique Morize; Leopoldo Nachbin; Jacob Palis; César Camacho; Joaquim da Costa Ribeiro; Marcelo Damy; Maurício Rocha e Silva; Sérgio Ferreira; Crodowaldo Pavan; Warwick Kerr; Nélio Nicolai; Natalia Pasternak; Ricardo Galvão; Luiz Davidovich; Marcia Barbosa; Graziela Maciel Barroso; Evandro Chagas; Manoel Dias de Abreu; Augusto Ruschi; Fritz Müller; Barbosa Rodrigues; Lélia Gonzalez; André Rebouças; Newton da Costa; Miguel Couto; Viviane dos Santos Barbosa; Katemari Rosa; Celina Turchi; Ester Sabino; Margareth Dalcolmo; Sérgio Sacani
+instrumentos
++r Vuvuzela; Clavicórdio; Meia-lua; Pau de chuva; Cornamusa; Lap steel; Prato e faca; Beatbox; Serrote; Udu; Espineta; Pianola; MPC; Block chinês; Talking drum; Balafon; Requinta; Requinto
+astros
++r Dafne; Atlas; Prometeu; Pandora; Jano; Epimeteu; Hidra; Nix; Estige; Cérbero; Vesta; Disnomia; Halimede; Galateia; Pasífae; Ananque; Telesto; Calipso; Helena; Cordélia; Ofélia; Bianca; Créssida; Desdêmona; Julieta; Pórcia; Rosalinda; Belinda; Caliban; Sycorax; Próspero; Talassa; Náiade; Hipocampo; Sol; Ixion; Varuna; Salácia; Leda; Carme; Sinope; Vanth
+nuvens
++r Nimbus; Nuvem de chuva; Nuvem carregada; Nuvem de tempestade; Nuvem de algodão; Nuvem negra; Trilha de avião; Nuvem de poeira; Nuvem de fumaça; Nuvem de trovoada; Nuvem cogumelo; Pirocumulonimbus; Nuvem branca; Nuvem cinza; Rastro de condensação
+orgaos
++r Diafragma; Brônquio; Ânus; Hipotálamo; Jejuno; Íleo; Vulva; Clitóris; Encéfalo; Gônada; Músculo; Bronquíolo; Alvéolo; Ceco; Bulbo; Córnea; Bolsa escrotal; Escroto; Tálamo; Colo do útero
+ossos
++r Carpo; Tarso; Quadril; Hálux; Concha nasal; Ilíaco; Costela flutuante; Osso da bochecha; Vértebra torácica
+am_animal
++r Beluga; Poodle; Pinscher; Vira-lata; Caxinguelê; Íbex; Ostra; Mexilhão; Anêmona; Esponja; Sanguessuga; Caramujo; Topi; Markhor; Cacomixtle; Olinguito; Potoroo; Bilby; Peixe-dragão; Nilgai
+amazonia
++r Guariba; Tartaruga; Jacu; Caititu; Porco-do-mato; Cachorro-do-mato; Cascavel; Mucura; Surubim; Pintado; Jaú; Curimatã; Cobra-papagaio; Periquitamboia; Calango; Teiú; Libélula; Muçuã; Biguá; Jaçanã; Maguari; Zogue-zogue; Macaco-da-noite; Sagui-leãozinho; Saracura; Araracanga; Anambé; Anacã; Cachorro-vinagre; Porco-espinho; Lagarta; Gafanhoto; Vespa; Caranguejeira; Pium; Tetra-neon; Acará-disco; Mandi; Muriçoca; Esquilo; Quatipuru; Rato; Barata; Louva-a-deus
+antartida
++r Lula; Lula-gigante; Pinguim-rei; Trinta-réis; Pinguim-macaroni; Água-viva; Polvo; Esponja; Bacalhau-antártico; Baleia-sei; Copépode; Petrel-gigante; Anêmona; Isópode; Coral
+bi_arvores
++r Freijó; Grumixama; Jambeiro; Jamelão; Tangerineira; Mexeriqueira; Murici; Pau-d'alho; Resedá; Marupá; Louro; Joá; Algaroba; Coqueiro-anão; Sabugueiro; Cambará; Mangue; Munguba; Pistacheiro; Jurema
+bi_extintos
++r Leão-do-cabo; Hyracotherium; Leão-americano; Elasmotério; Hiena-das-cavernas; Camelo-americano; Tarpan; Urso-de-cara-achatada; Tigre-persa
+bi_faunabr
++r Gavião; Onça-preta; Canário; Coruja; Iguana; Tartaruga; Rolinha; Azulão; Vaga-lume; Formiga; Aranha; Caranguejeira; Escorpião; Gato-palheiro; Raposa; Raposinha; Graxaim; Mico-estrela; Trinca-ferro; Jacaretinga; Tuco-tuco; Zorrilho; Jaritataca; Serelepe; Esquilo; Caxinguelê; Borboleta; Abelha jataí; Assum-preto; Asa-branca; Juriti; Codorna; Perdiz
+bi_felinos
++r Leoa; Gato-dourado; Onça-preta; Leão-da-montanha; Gato-de-patas-pretas; Chausie; Ashera
+bi_flores
++r Cerejeira; Boa-noite; Malmequer; Lilás; Mandacaru; Três-marias; Flamboyant; Campânula; Jasmim-do-caribe; Lírio-do-vale; Flor de ameixeira; Estefânia; Perpétua; Lírio-aranha; Rosa azul; Dormideira; Acônito; Flor de açafrão; Alisso; Solidago; Cardo; Bem-me-quer; Heliotrópio; Mussaenda
+bi_repteis
++r Cobra-verde; Sapo-martelo; Mamba-verde; Falsa-coral; Cobra-marrom; Papa-vento; Briba; Lagarto-sem-patas; Rã-goliath
+bi_zoo
++r Pantera; Coelho; Rena; Faisão; Garça; Urubu; Ararinha-azul; Orca; Esquilo; Aranha; Escorpião; Quokka; Búfalo-africano; Kakapo; Seriema; Calopsita; Periquito; Falcão; Carcará; Lagarto; Sapo; Salamandra; Nilgai; Furão; Zebu; Galinha; Morsa; Marreco; Gato-do-mato; Chinchila
+caes
++r Caramelo; Westie; Poodle Toy; Zwergspitz; Perdigueiro; Cavalier King; Staffordshire; Airedale; Rhodesian; Pastor Suíço; Pit; Podengo; Volpino; Pomsky; Labradoodle; Cockapoo; Maltipoo; Goldendoodle
+gatos
++r Vira-lata; Laranja; SRD; Preto; Norueguês; Tricolor; Escaminha; Frajola; Gato sem pelo; Caracat; Havana; Tigrado; Amarelo; Chantilly; Napoleão; Highland Fold; Rajado; Cheetoh; Golden; Mestiço; Exótico de pelo curto; Persa himalaio
+cobras
++r Salamanta; Pico-de-jaca; Biúta; Suaçuboia; Cobra-listrada; Parelheira; Caiçaca; Cobra-preta; Naja-cuspideira; Jararaca-pintada; Boca-de-sapo; Cobra-de-capim; Falsa jararaca; Cobra-arco-íris; Falsa-naja; Papa-pinto; Cobra-de-duas-cabeças; Titanoboa; Hognose; Víbora-de-russell; Mocassim; Cascavel-diamante; Víbora-chifruda; Surucucu-pico-de-jaca; Sucuri-verde; Jararaca-do-rabo-branco; Limpa-campo; Cobra-de-leite; Kaa; Nagini; Víbora-áspide; Corredeira; Jararaca-verde; Naja-egípcia; Cobra-rato; Cobra-de-escada; Jararaca-do-norte; Cobra-chicote
+insetos
++r Potó; Aleluia; Siriri; Vespa-asiática; Bitu; Bicho-carpinteiro; Donzelinha; Correição; Berne; Mede-palmos; Marandová; Mandorová; Crisopídeo; Mosquito-pólvora; Pium; Cachorrinho-d'água; Abelha-africana; Barata-voadora; Barata-cascuda; Traça-dos-livros; Inseto-palito
+mamiferos
++r Zebu; Leitão; Marmota; Mocó; Preá; Ratazana; Macaco-prego; Pônei; Vira-lata; Hipopótamo-pigmeu; Onagro; Wallaby; Porco-formigueiro
+aves
++r Coleirinho; Asa-branca; Fragata; Agapornis; Tiriba; Saíra; Pássaro-preto; Corrupião; Cambacica; Suiriri; Noivinha; Curiango; Quetzal; Diamante-mandarim; Ring neck; Rosella; Lóris; Curicaca; Anhuma; Tachã; Maçarico; Talha-mar; Trinta-réis; Jacamim; Cigana; Macuco; Avoante; Galo-da-serra; Açor; Tordo; Papagaio-do-mar; Araçari
+peixes
++r Olhete; Bijupirá; Panga; Saint Peter; Peroá; Betara; Papa-terra; Platy; Barbo; Peixe-martelo; Tubarão-branco; Tubarão-martelo; Tubarão-baleia; Hadoque; Trilha; Serra; Pampo; Ubarana; Tarpão; Camurim; Peixe-porco; Pirarara; Cachara; Black bass; Miraguaia; Xerelete; Peixe-trombeta; Peixe-borboleta; Limpa-vidro; Coridora; Tuvira; Jurupoca; Jurupensém; Barbado; Bicuda; Cachorra; Apapá; Jacundá; Corimba; Palombeta; Peixe-papagaio
+pedras
++r Zircônia; Calcita; Turmalina negra; Quartzo verde; Olivina; Crisoberilo; Olho de gato; Heliodoro; Marcassita; Sardônica; Goshenita; Turmalina rosa; Turmalina verde; Diamante negro; Pedra-sabão; Madrepérola; Prasiolita; Quartzo rutilado; Coríndon; Bronzita; Lepidolita; Unakita; Feldspato; Jaspe vermelho; Shungita; Cassiterita; Moissanita; Hidenita
+dinos
++r Indominus Rex; Galimimo; Dimetrodonte; Hadrossauro; Plateossauro; Troodonte; Stygimoloch; Elasmossauro; Suchomimus; Kentrossauro; Euoplocéfalo; Mamenquissauro; Majungassauro; Lambeossauro; Buitreraptor; Ornitomimo; Deinocheirus; Ampelossauro; Megaraptor; Paquirrinossauro; Sinosauropteryx; Tapejara; Caiuajara; Postosuchus; Dromeossauro; Concavenator; Rebbachisaurus; Nigerssauro; Atrociraptor; Pirorraptor; Bagualossauro; Pampadromaeus; Baurutitan; Masiakasaurus; Yutyrannus
+ovo
++r Dinossauro; Píton; Bicho-da-seda; Siri; Caramujo; Salmão; Tilápia; Bacalhau; Teiú; Coral; Arraia; Cigarra; Cupim; Traça; Ácaro; Calango; Esturjão; Percevejo; Baiacu; Tucunaré; Sardinha; Atum; Barbeiro; Sépia; Náutilo; Lombriga; Carpa; Cascudo; Mamba-negra; Muçurana; Bicho-pau; Vaga-lume
+toca
++r Tatuzinho; Lebre; Aranha-armadeira; Doninha; Porco-espinho; Gambá; Coró; Piolho-de-cobra; Gerbo; Guaxinim; Coiote; Urso; Arganaz; Lemingue; Tatu-canastra; Calango; Jararaca; Cascavel; Bilby; Ariranha; Goffer; Salamandra; Tuatara; Aranha-alçapão; Dormouse; Ácaro; Guaiamum; Caranguejo-uçá; Maria-farinha; Tatuí; Chacal; Gato-bravo; Ouriço; Javali; Mamangava; Lobo-guará
+mx_aranha
++r Escorpião-preto; Aranha de costas vermelhas; Carrapato-estrela; Tarântula golias; Aranha-bananeira; Aranha-do-fio-de-ouro; Sarna; Aranha-de-parede; Micuim; Aranha doméstica; Falsa viúva-negra; Escorpião-vinagre; Aranha-lince; Aranha-tigre; Aranha-violino; Aranha-tecelã; Aranha-formiga
+mx_australia
++r Foca; Leão-marinho; Cobra-marrom; Caranguejo; Rato; Sapo-cururu; Píton; Escorpião; Raia; Baleia-jubarte; Lagarto; Orca; Íbis; Brolga; Corvo; Baiacu
+mx_bicho_rio
++r Piraíba; Piapara; Mexilhão-dourado; Tartaruga-tigre-d'água; Jacundá; Cachorra; Panga; Tetra; Coridora; Jurupoca; Tucuxi; Pirambeba; Apapá; Camarão-da-malásia; Saracura; Cuíca-d'água
+mx_boi
++r Holandês; Crioulo; Nelore mocho; Ankole; Murrah; Black Angus; Cangaian; Gir leiteiro; Purunã; Vermelho Norueguês; Miúra; Mediterrâneo; Jafarabadi; Carabao; Beefmaster; Jersolando; Zebu mocho; Hays Converter; South Devon; Criollo; Blackmore; Sardo Negro; Ultrablack; Nguni
+mx_carnivoro
++r Tiranossauro Rex; Baleia-assassina; Gato-do-mato; Gato-maracajá; Jararaca; Albatroz; Mabeco; Raposa-do-deserto; Arminho; Biguá; Pirarucu; Salmão; Raposa-do-ártico; Irara; Cegonha; Carnotauro; Cachorro-vinagre; Perereca; Beluga; Bagre; Poraquê; Bacalhau; Garoupa
+mx_cavalo
++r Marchador; Tennessee Walking; Sela Belga; Sela Holandesa; Sela Americana; Boulonnais; Mini-horse; Anglo-árabe; Westfalen; Zweibrücker; Gypsy; Orlof Trotter; Trotador francês; Petiço; Curly; American Trotter; Berbere
+mx_castanha
++r Pecã; Castanha europeia; Cacau; Romã; Semente de jaca; Mostarda; Cumaru; Semente de uva; Urucum; Cardamomo; Semente de mostarda; Tremoço; Noz brasileira; Semente de coentro; Guaraná; Chichá
+mx_cereal
++r Granola; Gergelim; Sucrilhos; Amendoim; Malte; Alpiste; Semente de girassol; Farelo de trigo; Cuscuz marroquino; Milho verde; Triguilho; Feijão-branco; Feijão-carioca; Mostarda; Flocos de milho; Guandu; Gérmen de trigo; Semente de abóbora; Corn flakes; Cevadinha; Moong
+mx_fazenda
++r Bacurinho; Frango; Cutia; Perua; Formiga; Galinha caipira; Guiné; Preá; Garça; Borrego; Garanhão; Bardoto; Quero-quero; Galinha garnisé; Gambá; Teiú
+mx_herbivoro
++r Caramujo; Cordeiro; Órix; Cabra-montesa; Zebu; Jegue; Muriqui; Calopsita; Brontossauro; Panda-vermelho; Topi; Muflão; Saiga; Bongo; Asno; Eland; Lêmure; Gerbo; Alcelafo; Bode-montês; Caribu
+mx_pantanal
++r Jiboia; Formiga; Raposa; Lagarto; Beija-flor; Bagre; Tapir; Aranha; Morcego; Perereca; Jacu; Caititu; Gralha; Pica-pau; Quero-quero; Saracura; Pato-do-mato; Marreco; Bem-te-vi; Garça-branca; João-pinto; Vaca; Rato; Gambá; Preá; Maritaca; Caturrita; Lambari; Piau; Falcão; Bicho-preguiça; Escorpião
+mx_primata
++r Mico-estrela; Homem de Neandertal; Lêmure-de-cauda-anelada; Orangotango-de-bornéu; Lóris-lento; Guigó; Babuíno-anúbis; Proconsul; Potto; Sagui-leãozinho; Gorila-das-planícies; Sagui-de-tufos-pretos; Macaco-de-cara-vermelha; Macaco-cinomolgo; Hamadríade
+mx_rapina
++r Águia-dourada; Búteo; Coruja-das-torres; Gavião-caboclo; Milhano; Falcão-gerifalte; Coruja-branca; Gavião-peneira; Rasga-mortalha; Águia-rabalva; Falcão-sacre; Chimango; Milhafre-real; Águia-cobreira; Falcão-lanário; Pigargo; Bútio
+mx_roedor
++r Cuandu; Rato-do-mato; Hamster-chinês; Hamster anão russo; Rabudo; Rato-de-esgoto; Quatipuru; Ratazana-d'água; Arganaz-dos-prados; Esquilo-terrestre; Rato branco; Roborovski
+mx_venenoso
++r Sapo-flecha; Lagarta-de-fogo; Biúta; Rã venenosa; Víbora-do-gabão; Cavalo-do-cão; Caiçaca; Abelha-africana; Vespa-asiática; Borboleta-monarca; Coral-de-fogo; Aranha de costas vermelhas; Cobra-marrom; Mamangava
+mx_cachoeira
++r Cachoeira dos Couros; Cachoeira do Itambé; Cachoeira da Feiticeira; Cachoeira Conde d'Eu; Cachoeira Chapadão; Cachoeira São Bento; Cachoeira do Acaba Vida; Cachoeira do Lajeado; Cachoeira das Andorinhas; Cachoeira do Macaquinhos; Cachoeira de Iracema; Cachoeira do Lázaro; Cachoeira São Romão; Cachoeira Santa Paula; Cachoeira de Matilde; Cachoeira do Urubu; Salto Belo; Tat Kuang Si; Rheinfall; Blue Nile Falls; Cachoeira da Toca; Cachoeira Poço do Diabo
+mx_deserto
++r Grande Deserto de Areia; Colorado; Siloli; Agafay; Alxa; Gurbantünggüt; Liwa; Chalbi; La Guajira; Tatacoa; Great Victoria; Little Sandy; Pedirka; Betpak-Dala; Joshua Tree; Deserto da Baixa Califórnia; Tottori; Sharqiya; Wahiba
+mx_lago
++r Lagoa Dourada; Lagoa Santa; Lagoa do Peixe; Lagoa da Prata; Great Bear; Great Slave; Lagoa Juturnaíba; Lagoa de Maricá; Lagoa de Marapendi; Lagoa da Tijuca; Lagoa Piratininga; Lagoa Manguaba; Pichola; Qinghai; Lagoa Guaíba; Guaíba; Janauari; Pehoé
+mx_ilha_br
++r Ilha das Flores; Ilha Urubuqueçaba; Ilha do Araújo; Ilha de Moleques do Sul; Ilha da Madeira; Ilha Joana Bezerra; Cairu; Ilha da Croa; Ilha do Pati; Maiandeua; Ilha das Enxadas
+ge_apelidocidade
++r Selva de Pedra; Capital do Rock; Cidade Presépio; Noiva do Sol; Cidade do Aço; Capital da Alegria; Cidade Modelo; Cidade dos Príncipes; Berço da Civilização; Cidade Santa; Cidade Proibida; Cidade das Águas; Capital Nacional do Café; Califórnia Brasileira; Terra da Uva; Terra do Morango; Terra do Pequi; Terra de Iracema; Capital do Calçado; Cidade Universitária; Cidade dos Azulejos; Cidade das Acácias; Porta do Sol; Pequena Londres; Capital do Cavalo; Capital do Vinho; Terra do Cacau; Cidade Invicta; Capital do Tango; Cidade do Amor; Cidade do Automóvel; Capital do Cinema; Capital do Rodeio; Loira do Sul; Capital da Moda
+ge_londres
++r Chinatown; Estúdios da Warner; London Dungeon; Castelo de Windsor; Westminster; Royal Opera House; Churchill War Rooms; Brixton; St Pancras; Tottenham Stadium; Holland Park; Green Park; Highgate; London Zoo; Zoológico de Londres; Museu do Transporte; Barbican; Heathrow; Estação King's Cross; Troca da guarda; Memorial da Princesa Diana; Meridiano de Greenwich
+ge_ny
++r Metropolitan; Torres Gêmeas; Museu de História Natural; Biblioteca Pública; Union Square; Washington Square; Nasdaq; M&M's Store; Casa dos Caça-Fantasmas; Barclays Center; Apartamento do Friends; Rio Hudson; Hell's Kitchen; Woolworth Building; Museu do Brooklyn; Museu do Sexo; Madame Tussauds; MetLife Stadium; Joker Stairs; Escadaria do Coringa; Park Avenue; Upper East Side; Bolsa de Valores
+ge_paris
++r Disney; Tuileries; Roland Garros; Mona Lisa; Sorbonne; Bateaux Mouches; Saint-Germain; Obelisco de Luxor; Ladurée; Galeria Vivienne; Rue Cler; Place du Tertre; Printemps; Le Procope; Maxim's; Parc Astérix; Gare du Nord; Estátua da Liberdade; Café des Deux Moulins; Le Meurice; Museu do Perfume; Vaux-le-Vicomte
+ge_roma
++r Pietà; São João de Latrão; São Paulo Extramuros; Isola Tiberina; Jardins do Vaticano; Cúpula de São Pedro; Moisés de Michelangelo; Gueto Judeu; Villa Adriana; Piazza Barberini; Fontana do Tritão; Loba Capitolina; Muralha Aureliana; MAXXI; Jardim das Laranjeiras; Praça do Capitólio; San Luigi dei Francesi; Santa Maria del Popolo
+ge_mares
++r Mar Cantábrico; Mar de Creta; Golfo de Nápoles; Mar de Baffin; Mar de Salton; Golfo de Veneza; Mar Austral; Mar Baleárico
+ge_turismobr
++r Maceió; Mercado Municipal; São Miguel do Gostoso; Museu Oscar Niemeyer; Olímpia; Thermas dos Laranjais; Praia do Gunga; Serra Gaúcha; Atins; Barreirinhas; Santo Amaro; Jurerê; Penha; Aquiraz; Morro Branco; Carneiros; Praia dos Carneiros; Cabo Branco; Mossoró; Nova Jerusalém; Pedra do Baú; Pedra Furada; Corcovado; Parque Lage; AquaRio; Quinta da Boa Vista; Beco do Batman; Allianz Parque; Mineirão; Praça da Liberdade; Pico da Neblina; Mangue Seco; Oceanário; Belém; Manaus; Rota Romântica; Nova Petrópolis; Snowland; Mini Mundo; Rua Coberta; Aparados da Serra
+gregos
++r Epimeteu; Tique; Anfitrite; Notos; Euro; Moros; Priapo; Aristeu; Pluto; Psiquê; Moiras; Musas; Graças; Erínias; Horas; Teia; Maia; Dione; Calíope; Clio; Átropos; Cloto; Láquesis; Aletheia; Ananque; Hígia; Oneiros; Ate; Eirene; Dike; Eunomia; Hespérides; Astreu; Perses; Menécio; Glauco; Tálassa; Panaceia; Lissa; Limos; Fanes
+nordicos
++r Niflheim; Muspelheim; Helheim; Vanaheim; Alfheim; Svartalfheim; Buri; Bor; Anões; Elfos; Geri; Freki; Sigurd; Brunhilda; Ask; Embla; Einherjar; Troll; Megingjord; Berserker; Runas; Farbauti; Laufey; Nerthus; Nidavellir; Brokk; Sindri; Eitri; Urd; Verdandi; Skuld; Gullinbursti; Tanngrisnir; Tanngnjostr; Edda; Hvergelmir; Folkvang; Lif; Hoenir; Vili; Ve; Naglfar; Hliðskjálf; Bestla; Hringhorni
+hi_antigo_test
++r Faraó; Jônatas; Joabe; Simeão; Levi; Dã; Naftali; Gade; Aser; Issacar; Zebulom; Efraim; Manassés; Diná; Balaão; Terá; Dario; Ciro; Naamã; Geazi; Micaías; Amnom; Adonias; Corá; Nadabe; Abiú; Eleazar; Fineias; Jael; Baraque; Sísera; Eúde; Otniel; Mefibosete; Abner; Vasti; Bila; Zilpa; Quetura; Holofernes; Jabez; Abigail; Nabal; Assuero; Xerxes; Atalia; Jeú; Zedequias; Baruque; Senaqueribe; Suzana; Jubal; Tubalcaim
+hi_novo_test
++r Simão Cireneu; Samaritana; Bom samaritano; Filho pródigo; Baltazar; Melchior; Gaspar; Verônica; Agripa; César Augusto; Diótrefes; Gaio; Trófimo; Bom ladrão; Diabo; Mulher adúltera; Centurião; Judas Barsabás; Drusila; Berenice; Quirino; Elimas; Alexandre; Himeneu; Epafras; Tíquico; Filipe, o evangelista; Longinus; Longino; Legião; Zebedeu; Alfeu; Maria de Cléofas; Besta; Tércio; João Marcos
+hi_civilizacoes
++r Chineses; Bárbaros; Caldeus; Visigodos; Francos; Saxões; Troianos; Macedônios; Mongóis; Bizantinos; Mochicas; Tiahuanaco; Indianos; Japoneses; Polinésios; Ostrogodos; Lombardos; Axum; Kush; Bretões; Jônios; Dórios; Aqueus; Arameus; Wari; Pictos; Lusitanos; Creta; Povos do Mar; Moabitas; Alanos; Suevos; Burgúndios; Normandos; Hicsos; Judeus; Índios; Guaranis; Tupi; Árabes; Atlântida; Huastecas; Sármatas; Cassitas; Inuítes; Maori; Sioux; Apaches; Cherokee; Celtiberos; Anglos; Jutos; Magiares; Eslavos; Turcos; Iorubás; Bantos; Zulus; Samaritanos
+hi_egipcios
++r Sokar; Qebui; Kebechet; Nekhebkau; Medjed; Hatmehit; Anhur; Aker; Ihy; Pakhet; Resheph; Khentiamentiu; Iah; Shai; Meskhenet; Naunet; Serápis
+hi_faraos
++r Tutmósis; Neco; Cleópatra VII; Neferneferuaten; Rei Escorpião; Hórus Aha; Shabaka; Chechonq; Pepi; Amásis; Nitócris; Cambises; Ramessés; Osorkon; Huni; Ramses o Grande
+hi_folclore
++r Loira do banheiro; Chupa-cabra; Teiniaguá; Salamanca do Jarau; Ahó Ahó; Jaci; Tupã; Guaraci; Alma penada; Procissão das almas; Vaqueiro misterioso; Onça-boi; Teju Jagua; Gorjala; Cavalo de três pés; Sumé; Ana Jansen; Perna cabeluda; Emparedada; Dama de branco; Mulher de branco; Mulher da meia-noite; Cramulhão; Maricota; Mateus; Catirina; Açutiranha; Nhanderuvuçu; Moura Torta; João de Barro; Sereia; Boi vaquim; Boi da cara preta; Boi de mamão
+hi_herois_gregos
++r Hécuba; Laerte; Creonte; Ismênia; Etéocles; Polinices; Mégara; Dejanira; Íxion; Autólico; Pirro; Neoptólemo; Briseida; Criseida; Euristeu; Faetonte; Órion; Licaão; Deucalião; Pirra; Danaides; Eumeu; Náuplio; Palamedes; Sinon; Iolau; Hilas; Télamon; Protesilau; Sarpédon; Memnon; Troilo; Creusa; Anquises; Céfalo; Prócris; Ascânio; Acrísio; Egisto; Dido; Triptólemo; Erictônio; Heleno; Deífobo; Calcas; Astíanax; Nausícaa; Polixena
+hi_hindus
++r Buda; Devi; Sati; Lakshmana; Mohini; Dyaus; Mariamman; Tara; Virabhadra; Venkateswara; Harihara; Ardhanarishvara; Yamuna; Gayatri; Lalita; Vasuki; Shesha; Narada; Santoshi Mata; Kamadhenu; Arjuna; Ravana; Bhumi; Trimurti; Meenakshi; Tulsi; Chinnamasta; Kamala; Kaumari; Maruts; Vasudeva
+hi_mesoamerica
++r Xochipilli; Cizin; Kon; Urcuchillay; Amaru; Cihuacoatl; Ometochtli; Tecciztecatl; Bolon Tzacab; Zipacna; Cabracán; Alux; Ekeko; Axomamma; Zara Mama; Pariacaca; Nanahuatzin; Chicomecoatl; Yacatecuhtli; Bacabs; Vichama; Ayar; Apu; Ahuizotl; Itztlacoliuhqui
+montanhas
++r Himalaia; Alpes; Andes; Montanhas Rochosas; Pedra Selada; Serra do Caraça; Monte Cinto; Monte Rosa; El Capitán; Calvário; Horebe; Uluru; Ayers Rock; Carstensz; Três Picos; Morro da Igreja; Morro do Pai Inácio; Rwenzori; Pireneus; Cáucaso; Urais; Apalaches; Cárpatos; Dolomitas; Huangshan; Tai Shan; Serra da Estrela; Sugarloaf; Vinicunca; Tronador; Torres del Paine; Pico do Itabirito; Pico da Ibituruna; Pedra do Elefante
+monumentos
++r Monumento de Washington; Memorial de Lincoln; Muro das Lamentações; Pequena Sereia; Torre CN; Gateway Arch; Luxor; Templo do Céu; Torre de Xangai; Merlion; Petronas; Guggenheim; Casa Milà; Parque Güell; Castelo de São Jorge; Aqueduto de Segóvia; Mezquita de Córdoba; Sacré-Coeur; Moulin Rouge; Pompeia; Piazza San Marco; Duomo de Milão; Santa Maria del Fiore; Davi de Michelangelo; Castelo de Praga; Parlamento de Budapeste; Castelo de Bran; Hermitage; Éfeso; Palácio de Topkapi; Porta do Inferno; Harbour Bridge; Casa Rosada; La Moneda; Palácio da Alvorada; Obelisco do Ibirapuera; Monumento às Bandeiras; Buda de Bamiyan; Grande Buda; Newgrange; Castelo de Edimburgo; Ponte 25 de Abril; Eurotúnel; Canal do Panamá; Memorial 11 de Setembro; One World Trade Center; Las Lajas; Mitad del Mundo; Linhas de Nazca; Tiwanaku; Chan Chan
+riopontos
++r BioParque; Rio Star; Bonde de Santa Teresa; Real Gabinete Português; Rocinha; Vidigal; São Januário; Parque Olímpico; Cidade das Artes; Mirante do Leblon; Ilha da Gigoia; Marina da Glória; Travessa do Comércio; Arco do Teles; Barra Shopping; Projac; Parque Bondinho; Casa de Rui Barbosa; Saara; Central do Brasil; Estátua do Drummond; Museu da Imagem e do Som; Museu da Vida; Fiocruz; Castelo da Fiocruz; Palácio Guanabara; Praia do Flamengo; Enseada de Botafogo; Morro da Conceição; Jardim Zoológico; Jockey Club; Baixo Gávea; Planetário; Rock in Rio; Vila Isabel; Cadeg; Pedra do Pontal; Alto da Boa Vista; Cascatinha Taunay; Ilhas Cagarras; Shopping Leblon; Estação Leopoldina; Museu do Trem; Museu Aeroespacial; Parque da Catacumba; Parque Garota de Ipanema; Monumento aos Pracinhas; Cemitério São João Batista
+palindromo
++r Mussum; Renner; Omo; Racificar; Natan; Bob; Ala; Ara; Eme; Ene; Ere; Efe; Afã; Somamos; Level; Kayak; Soros; Anona; Aibofobia; Eve; Siris; Sus; Sapas; Tenet; Tet; Dad; Mom; Pop; Noon; Civic; Madam; Refer; Aviva; Abba; Viv; Marram; Sanas; Elle; Adida; Uau; Oxo; Eye; Wow; LOL; Stats
+mx_bairro_rj_sp
++r São Mateus; Paraisópolis; Heliópolis; República; Sé; Aricanduva; Freguesia; Lagoa; Vicente de Carvalho; Bento Ribeiro; Osvaldo Cruz; Cachambi; Del Castilho; Inhaúma; Pilares; Todos os Santos; Engenho Novo; Riachuelo; Sampaio; Jacaré; Jacarezinho; Complexo do Alemão; Vigário Geral; Cordovil; Brás de Pina; Tanque; Rocha Miranda; Honório Gurgel; Quintino; Lins; Encantado; Água Santa; Galeão; Jardim América; Parada de Lucas; Campinho; Vila Valqueire; Vila Mascote; Chácara Santo Antônio; Panamby; Anália Franco; Vila Nova Conceição; Cidade Líder; Vila Buarque; São Domingos; São Lucas; Vila Jacuí; Jaguara; Turiaçu; Vasco da Gama
+mx_biblia_algo
++r Adão e Eva; Dez pragas; Jonas e a baleia; Daniel na cova dos leões; Caim e Abel; Muralhas de Jericó; Fornalha ardente; Pilatos; Gabriel; Miguel; Sara; Rebeca; Raquel; Débora; Acabe; Batismo de Jesus; Tentação de Jesus; Jesus anda sobre as águas; Conversão de Paulo; Timóteo; Estêvão; Quatro cavaleiros do Apocalipse; Isabel; Simão; Filipe; Bartolomeu; Barnabé; Silas; Sansão e Dalila; Sacrifício de Isaque; Ismael; Agar; Ló; Mulher de Ló; Dimas; Verônica; Parábola do semeador; Ovelha perdida; Cura do cego; Bartimeu; Jairo; Mulher samaritana; Malaquias; Neemias; Esdras; Travessia do Mar Vermelho; Getsêmani; Beijo de Judas; Via Crucis; Rei Salomão; Rainha de Sabá; Bate-Seba; Absalão; Jônatas; Raabe; Noemi; Boaz; Ana; Eli; Caleb; Armagedom; Anticristo; Nova Jerusalém
+mx_castelo_palacio
++r Castelo da Cinderela; Hogwarts; Palácio Imperial; Palácio de Cristal; Castelo Rá-Tim-Bum; Taj Mahal; Palácio das Mangabeiras; Palácio do Jaburu; Palácio Rio Negro; Palácio Iguaçu; Castelo da Fiocruz; Castelo da Disney; Castelo da Bela Adormecida; Palácio Nacional da Ajuda; Castelo de Alcázar; Alnwick; Highclere; Tulherias; Conciergerie; Mont Saint-Michel; Rosenborg; Peles; Hohensalzburg; Winterfell; Porto Real; Howl's Moving Castle; Castelo do Bowser; Castelo da Peach; Hampi; Camelot; Castelo de Grayskull; Osborne; Castelo de Santa Bárbara; Bodiam; Castelo de Nottingham; Palácio de Mônaco; Palácio das Esmeraldas; Palácio Anchieta; Palácio do Buriti; Palácio Antônio Lemos; Palácio dos Leões; Palácio do Campo das Princesas; Palácio Rio Branco
+mx_danca_folc
++r Festa da uva; Farra do boi; Festa de São João; Rodeio; Festa de Nossa Senhora Aparecida; Dança do carimbó; Milonga; Xote carreirinha; Nau Catarineta; Cambindas; Araruna; Siriá; Marambiré; Çairé; Sairé; Partido alto; Polca paraguaia; Guarânia; Festa do Peão; Boi do Maranhão; Dança dos mascarados; Dança do congo; Chorado
+mx_filosofia_corrente
++r Socrática; Naturalismo; Criticismo; Comunismo; Altruísmo; Egoísmo; Teísmo; Dogmatismo; Existencialismo cristão; Voluntarismo; Reducionismo; Darwinismo; Historicismo; Otimismo; Pessimismo; Racionalismo crítico
+mx_fundador
++r Luciano Hang; Evan Williams; Thomas Edison; Marcel Telles; Beto Sicupira; Valentim Diniz; José Alencar; Joesley Batista; José Batista Sobrinho; Alberto Saraiva; Caito Maia; Carlos Wizard; Edir Macedo; Luiz Seabra; Miguel Krigsner; Adolpho Bloch; Victor Civita; Irineu Marinho; Calvin Klein; Tommy Hilfiger; René Lacoste; King Camp Gillette; Will Kellogg; Forrest Mars; Michele Ferrero; Louis Chevrolet; Andre Citroën; Louis Renault; Giovanni Agnelli; Ettore Bugatti; Dietrich Mateschitz; John Deere; George Eastman; Marc Benioff; Ted Turner; Mary Kay Ash; Helena Rubinstein; David McConnell; Dave Thomas; Fred DeLuca; Tom Monaghan; Peter Thiel; Reid Hoffman; João Adibe; Rony Meisler; Ozires Silva; Constantino Júnior; Kim Kardashian; Kylie Jenner; Rihanna; Hugh Hefner; August Horch; Gustavo Caetano; Fabricio Bloisi; Marcos Galperin; Salim Mattar
+mx_lider_mundial_atual
++r Mujica; Fidel Castro; Guillermo Lasso; Lenín Moreno; Ollanta Humala; Fernando Lugo; Mario Abdo; Horacio Cartes; Lacalle Pou; Luis Arce; Jeanine Áñez; Rodrigo Paz; López Obrador; Peña Nieto; Giuseppe Conte; Zapatero; José Sócrates; Passos Coelho; Cavaco Silva; Durão Barroso; António José Seguro; Mitsotakis; Medvedev; Ahmadinejad; Rouhani; Raisi; Pezeshkian; Mubarak; Morsi; Shimon Peres; Yasser Arafat; Yoshihide Suga; Duterte; Bongbong Marcos; José Eduardo dos Santos; João Lourenço; Alexander Stubb; Xiomara Castro; Álvaro Colom; Bernardo Arévalo; Laura Chinchilla; Petro Poroshenko; Viktor Yanukovich; Mette Frederiksen; José Antonio Kast; Karol Nawrocki; Alejandro Toledo; Alberto Fujimori; Carlos Mesa; Eduardo Duhalde; De la Rúa; Ricardo Lagos; Delcy Rodríguez
+mx_lugar_biblico
++r Edom; Síria; Tabor; Vale dos Ossos Secos; Gerasa; Betfagé; Capadócia; Macedônia; Ásia; Midiã; Laquis; Hazor; Uz; Nova Jerusalém; Inferno; Mar de Tiberíades; Arábia; Cirene; Alexandria; Espanha; Cencreia; Zoar; Elim; Mara; Hermom; Enom; Cova dos Leões; Gilboa
+mx_parque_nacional
++r Amazônia; Araguaia; Marumbi; Eduardo Avaroa; Queen Elizabeth; Mount Rainier; Pontões Capixabas; Itaúnas; Vila Velha; Puyehue; Iberá
+mx_pessoa_antiguidade
++r Jesus; Aspásia; Cipião; Moisés; Davi; Salomão; Zoroastro; Olímpia; Pisístrato; Míron; Apeles; Górgias; Otávia; Numa Pompílio; Tarquínio; Lúculo; Flávio Josefo; Paulo; Pedro; João Batista; Djoser; Gilgamesh; Creso; Enheduanna; Cambises; Píndaro; Alarico; Diofanto; Herão de Alexandria; Santa Helena; Plauto; Juvenal; Lucrécio; Catulo; Vitrúvio; Ápio Cláudio; Cincinato
+mx_praia_br
++r Barra da Lagoa; Icaraí de Amontada; Mucuripe; Araçagi; Ajuruteua; Camboinhas; Itaipu; Piratininga; Ferradurinha; Praia do Pontal; Praia das Conchas; Praia do Cachadaço; Laranjeiras; Guaecá; Bertioga; Astúrias; José Menino; Boqueirão; Ponta da Praia; Itararé; Mongaguá; Domingas Dias; Sununga; Curral; Jabaquara; Pontal do Paraná; Xangri-lá; Cidreira; Praia da Guarita; Silveira; Ibiraquera; Ouvidor; Penha; Meia Praia; Perequê; Taquaras; Tiririca; Prainha de Itacaré; Segunda Praia; Cumuruxatiba; Corumbau; Imbassaí; Costa do Sauípe; Arembepe; Itacimirim; Ribeira; Guriri; Meaípe; Iriri; Marataízes; Praia da Areia Preta; Manaíra; Bessa; Lucena; Jacumã; Via Costeira; Cotovelo; Baía dos Golfinhos; Tibau; Galinhos; Pau Amarelo; Piedade; Candeias; Gaibu; Enseada dos Corais; Paiva; Serrambi; Maracaípe; Pontal de Maracaípe; Jatiúca; Cruz das Almas; Ipioca; Jequiá da Praia; Pontal do Coruripe; Aruana; Mangue Seco; Pirambu; Pituba; Luís Correia; Coqueiro
+avatar
++r Chong; Kuzon; Chit Sang; Korra; Mako; Bolin; Asami; Tenzin; Jinora; Lin Beifong; Zaheer; Kuvira; Amon; Raava; Vaatu; Boulder; Xin Fu; Ta Min; Tia Wu; Meng; Hawky; Foo Foo Cuddlypoops; On Ji; Lao Beifong; Poppy Beifong; Ikki; Meelo; Pema; Naga; Pabu; Varrick; Zhu Li; Tarrlok; Unalaq; Opal
+harrypotter
++r Molly; Arthur; Perebas; Frei Gorducho; Dama Cinzenta; Mulher Gorda; Parvati; Padma; Córmaco; Pansy; Blaise Zabini; Angelina; Katie Bell; Alicia Spinnet; Justino; Ernie; Merope; Régulo; Dolohov; Yaxley; Norberto; Canino; Pichitinho; Errol; Alvo Severo; Escórpio; Newt Scamander; Queenie; Credence; Leta Lestrange; Nicolau Flamel; Binns; Firenze; Madame Pince; Marcos Flint; Dementador; Chapéu Seletor; Sra. Figg; Mafalda; Tia Guida; Andrômeda; Ted Tonks; Rodolfo; Amos Diggory; Romilda
+hannabarbera
++r Bibo Pai; Bobi Filho; Babalu; Olho Vivo; Faro Fino; Joca; Dum Dum; Jambo; Ruivão; Coelho Ricochete; Guarda Belo; Batatinha; Chuchu; Gênio; Bacana; Papai Smurf; Gargamel; Zandor; Speed Buggy; Goober; Cindy; Mumbly; Urso do Cabelo Duro; Zé Buscapé; Medinho; Medonho; Sr. Spacely; Irmãos Rocha; Quadrilha de Morte; Tio Tomás; Professor Aéreo; Rufus Lenhador; Peter Perfeito; Barão Vermelho; Hoppy; Grande Gazoo; Bandit; Race Bannon; Spike; Tyke; Tuffy; Butch; Loopy de Loop
+herogames
++r Pikachu; Ryu; Scorpion; Yoshi; Luigi; Ash; Sans; Kazuya; Sub-Zero; Chun-Li; Ken; Liu Kang; Ness; Fox McCloud; Captain Falcon; Phoenix Wright; Tifa; Sephiroth; Ada Wong; Vault Boy; Dovahkiin; Deacon St. John; Hollow Knight; Trevor Belmont; Richter; Strider; Alex Kidd; Conker; Pitfall Harry; Frogger; Delsin; Kena; Clementine; Lee Everett; Max Caulfield; Chloe; Marcus Holloway; Aiden Pearce; Jason Brody; Toad; Sekiro; Tarnished; Raiden; Venom Snake; Príncipe da Pérsia; Desmond; Peach; Kyle Crane; Alan Wake; Jesse Faden; Johnny Silverhand; Tracer; Jinx; Jonesy; Astro; Clive; Yuna; Ichiban; Ico; Wander; Trico; James Sunderland; Harry Mason; Heather; Miles Morales; Duke Nukem; Serious Sam
+herois
++r Nebulosa; Super Choque; Nuclear; Mulher-Gavião; Rorschach; Doutor Manhattan; Espectral; Comediante; Capuz Vermelho; Damian Wayne; Mera; Kid Flash; Impulso; Aço; Krypto; Jubileu; Emma Frost; Gwen-Aranha; Silk; Madame Teia; Yondu; Valquíria; Hércules; Sif; Bill Raio Beta; Agente Americano; Patriota; Kate Bishop; América Chavez; Coração de Ferro; Eco; Medusa; Karnak; Gorgon; Tigresa; Manto e Adaga; Longshot; Destrutor; Polaris; Homem-Coisa; Pacificador; Sanguinário; Azrael; Órion; Senhor Milagre; Grande Barda; Sandman; Cavaleiro Negro; Caçadora; Oráculo; Aqualad; Donna Troy; Stargirl; Nick Fury
+consoles
++r Bit System; Top Game; Hi-Top Game; Turbo Game; Brick Game; Nintendo 2DS; Sega Pico; Atari VCS; Google Stadia; PocketStation; Geniecom; Supergame; Mega Duck; Gamate; LaserActive; Anbernic; Neo Geo CD; Intellivision Amico; Playstation Classic; Satellaview; Polymega; Steam Machine; Meta Quest; Color TV-Game; RCA Studio II
+ghibli
++r Hotaru no Haka; Tonari no Totoro; Mononoke Hime
+senhordosaneis
++r Durin; Hamfast; Elanor; Fruta d'Ouro; Olho de Sauron; Melkor; Halbrand; Adar; Arondir; Bronwyn; Nori Pés-Peludos; Poppy; Theo; Disa; Dáin; Thráin; Thrór; Asfaloth; Vigia da Água; Bert; Míriel; Pharazôn
+shakespeare
++r Cardenio; Sir Thomas More; Trabalhos de Amor Ganhos
+mx_personagem_anime_90
++r Bui; Jin; Chu; Suzuki; Byakko; Seiryu; Genbu; Rando; Gouki; Rin; Kagura; Kanna; Magatsuhi; Tessaiga; Onigumo; Renkotsu; Sota; Hojo; Yumi; Hiko; Okina; Kamatari; Usui; Anji; Kensuke; Hikari; Yui; Maya; Sachiel; Ramiel; Zeruel; Naoko Akagi; Kyoko; Raijuta; Houji
+mx_brawl
++r Lawrie; Alli; Trunk; Mina; Ziggy; Buzz Lightyear; Gigi; Pierce; Glowy; Najia; Sirius; Bolt; Damian; Starr Nova
+mx_filme_astros_hollywood
++r Diário de um Adolescente; Aprendiz de Sonhador; O Assassinato de Jesse James; Nada É para Sempre; Kalifornia; Inimigo Íntimo; A Mexicana; Jogo de Espiões; A Cor do Dinheiro; A Lenda; Leões e Cordeiros; Um Homem Entre Gigantes; MIB 3; Um Espião Animal
+mx_filme_classico_hollywood
++r Sem Destino; O Tesouro de Sierra Madre; Laura; Festim Diabólico; Suspeita; A Sombra de uma Dúvida; Uma Rua Chamada Pecado; Um Lugar ao Sol; Os Desajustados; Cinderela em Paris; Farrapo Humano; A Dama das Camélias; Grande Hotel; A Noiva de Frankenstein; O Homem Invisível; Freaks; O Circo; Asas; Scarface; Inimigo Público; Depois do Vendaval; Glória Feita de Sangue; A Marca da Maldade; Imitação da Vida; Sansão e Dalila; Quo Vadis; O Manto Sagrado; Os Sapatinhos Vermelhos; Doutor Fantástico; Fugindo do Inferno; Bullitt; Marty; Picnic; Hatari!; Hello, Dolly!; Funny Girl; Oliver!; O Professor Aloprado; O Bagunceiro Arrumadinho; O Morro dos Ventos Uivantes; Jezebel; Vitória Amarga; Uma Aventura na África; Os Amantes da Noite; A Mosca da Cabeça Branca; Vampiros de Almas; O Monstro da Lagoa Negra; Guerra dos Mundos; A Máquina do Tempo; Vinte Mil Léguas Submarinas; Volta ao Mundo em 80 Dias
+mx_filme_tom_hanks
++r O Pior Vizinho do Mundo; Negócio das Arábias; Meus Vizinhos São um Terror; Joe Contra o Vulcão; O Esquema Fenício; Voluntários da Fuzarca; Palco de Ilusões; Ithaca
+mx_filme_grandes_diretores
++r Suspeita; Cortina Rasgada; A Dama Oculta; Sabotador; Correspondente Estrangeiro; A Tortura do Silêncio; O Homem Errado; Doutor Fantástico; A Cor do Dinheiro; Vivendo no Limite; New York, New York; Planeta dos Macacos; As Grandes Aventuras de Pee-wee; Robin Hood; Êxodo; 1492; O Conselheiro do Crime; Tormenta; Os Vigaristas; Perigo na Noite
+mx_livro_jorge_amado
++r A Bola e o Goleiro; O Compadre de Ogum; O Mistério dos MMM; O Amor do Soldado; A Estrada do Mar; Hora da Guerra; O Milagre dos Pássaros; De Como o Mulato Porciúncula Descarregou seu Defunto; Os Ásperos Tempos; Agonia da Noite; A Luz no Túnel; Casa Velha; Cantiga de Esponsais; A Igreja do Diabo; Conto de Escola; Um Homem Célebre; Poesias Completas; A Sereníssima República; Dona Benedita; Um Apólogo; Singular Ocorrência; Terpsícore; Mariana; Queda que as Mulheres Têm para os Tolos
+rock
++r R.E.M.; New Order; Depeche Mode; Smashing Pumpkins; Audioslave; Limp Bizkit; Paramore; White Stripes; Black Keys; Maroon 5; Greta Van Fleet; Royal Blood; Queens of the Stone Age; Kansas; Fleetwood Mac; Lynyrd Skynyrd; Allman Brothers; ZZ Top; Grateful Dead; Jefferson Airplane; The Byrds; Beach Boys; The Kinks; The Animals; Cream; Emerson, Lake & Palmer; Marillion; Electric Light Orchestra; Roxy Music; T. Rex; Blondie; The Pretenders; Television; New York Dolls; Dead Kennedys; Misfits; Bad Religion; The Offspring; Sum 41; Simple Plan; NOFX; Rancid; Social Distortion; The Cranberries; Blur; Pulp; Suede; The Verve; Stone Roses; Travis; Keane; Snow Patrol; Placebo; Bloc Party; Kaiser Chiefs; The Hives; Jet; Wolfmother; INXS; Midnight Oil; Men at Work; Crowded House; RPM; Krisiun; Cachorro Grande; Planet Hemp; Nação Zumbi; João Penca; Magazine; Soda Stereo; Maná; Héroes del Silencio; Los Prisioneros; Café Tacvba; Rammstein; Nightwish; Europe; Roxette; Whitesnake; Mötley Crüe; Poison; Cinderella; Skid Row; Twisted Sister; Slayer; Anthrax; Faith No More; Living Colour; Jane's Addiction; Nine Inch Nails; Marilyn Manson; Deftones; Incubus; Creed; 3 Doors Down; Hoobastank; Staind; Bush; Live; Garbage; Weezer; Pavement; The Replacements; Buzzcocks; The Jam; Siouxsie and the Banshees; Bauhaus; Echo and the Bunnymen; Simple Minds; Tears for Fears; The Cult; The Mission; Sisters of Mercy; Gang of Four; Wire; Yardbirds; The Zombies; The Hollies; Steppenwolf; Iron Butterfly; Mountain; Bad Company; Free; Humble Pie; Faces; Small Faces; Nazareth; Uriah Heep; UFO; Thin Lizzy; Blue Öyster Cult; Rainbow; Dio; Heart; The Runaways; Joan Jett and the Blackhearts; Cheap Trick; The Cars; Tom Petty and the Heartbreakers; Los Lobos; America; Bread; Doobie Brothers; Steely Dan; Fall Out Boy; My Chemical Romance; Panic! at the Disco; Avenged Sevenfold; Bring Me the Horizon; Ghost; Volbeat; Sleep Token; Turnstile; Idles; Fontaines D.C.; Tame Impala; Arcade Fire; Wilco; Counting Crows; Matchbox Twenty; Goo Goo Dolls; Train; Third Eye Blind; Hootie & the Blowfish
+mu_lirico
++r René Pape; Nicolai Ghiaurov; Ettore Bastianini; Sherrill Milnes; Leo Nucci; Hermann Prey; Peter Schreier; Tito Schipa; Mario Lanza; Jon Vickers; Richard Tucker; Thiago Arancam; Neyde Thomas; Niza de Castro Tank; Céline Imbert; Fernando Teixeira; Luisa Francesconi; Denise de Freitas; Gabriella Di Laccio; Carmen Monarcha; Susan Boyle; Tarja Turunen; Filippa Giordano; Alessandro Safina; Ildebrando D'Arcangelo; Lawrence Brownlee; Javier Camarena; Marcelo Álvarez; José Cura; Ramón Vargas; Marcello Giordani; Salvatore Licitra; Philippe Jaroussky; Andreas Scholl; Jakub Józef Orliński; Senesino; Aida Garifullina; Nadine Sierra; Asmik Grigorian; Olga Borodina; Marina Rebeka; Barbara Hendricks; Shirley Verrett; Fiorenza Cossotto; Giulietta Simionato; Ebe Stignani; Lucia Popp; Galina Vishnevskaya; Christa Ludwig; Janet Baker; Emma Kirkby; Magda Olivero; Toti Dal Monte; Maria Malibran; Lily Pons; Licia Albanese; Edson Cordeiro; Agnaldo Rayol; Vicente Celestino; Giovanni Martinelli; Sumi Jo; Thomas Quasthoff; Ian Bostridge; Matthias Goerne; Simon Keenlyside; Gerald Finley; Ferruccio Furlanetto
+mx_artista_anos90_intl
++r Hanson; New Kids on the Block; Technotronic; Underworld; Faith No More; Beck; Pantera; Marilyn Manson; Nine Inch Nails; Cypress Hill; House of Pain; Missy Elliott; Busta Rhymes; Naughty by Nature; Lisa Stansfield; Sade; Rod Stewart; Richard Marx; Prince; Sarah McLachlan; Fiona Apple; Tori Amos; LeAnn Rimes; Garth Brooks; Billy Ray Cyrus; Alejandro Sanz; Maná; Thalía; Los Fabulosos Cadillacs; Elastica; Placebo; Travis; Stereophonics; Ocean Colour Scene; Kula Shaker; Cornershop; Republica; EMF; Jesus Jones; Deee-Lite; Black Box; Crystal Waters; CeCe Peniston; Robin S.; Inner Circle; Big Mountain; Ini Kamoze; Shaggy; Snow; UB40; Maxi Priest; Diana King; Tracy Chapman; Collective Soul; Live; L7; Mudhoney; Screaming Trees; Primal Scream; Stone Roses; Happy Mondays; My Bloody Valentine; Ride; Lush; Mazzy Star; Gabrielle; B*Witched; Steps; S Club 7; 98 Degrees; Babyface; Jodeci; Jon B.; Blackstreet; Tevin Campbell; Donna Lewis; Lisa Loeb; Joan Osborne; Edwyn Collins; Babylon Zoo; White Town; OMC; Len; New Radicals; Baha Men; Bloodhound Gang; Sublime; Everclear; Better Than Ezra; Deep Blue Something; Scatman John; E-Rotic; Mr. President; Ice MC; Alexia; Double You; DJ Bobo; Fun Factory; Captain Hollywood; Masterboy; Whigfield; N-Trance; Livin' Joy; Playahitty; Jam & Spoon; Faithless; Everything but the Girl; Sash!; Stardust; Modjo; ATB
+mx_beatles
++r Happiness Is a Warm Gun; I Should Have Known Better; Dizzy Miss Lizzy; Wild Honey Pie; Honey Pie; Baby It's You; Thank You Girl; I'll Get You; Tell Me Why; When I Get Home; You Can't Do That; I'm Happy Just to Dance with You; The Night Before; I Need You; Another Girl; You Like Me Too Much; Tell Me What You See; If I Needed Someone; Komm, gib mir deine Hand; Sie liebt dich; The Continuing Story of Bungalow Bill; Long Tall Sally
+mx_musica_guns_nirvana
++r Live and Let Die; Sympathy for the Devil; My Michelle; You're Crazy; Anything Goes; Mama Kin; Reckless Life; Right Next Door to Hell; Perfect Crime; Bad Obsession; Back Off Bitch; Garden of Eden; Dead Horse; 14 Years; Get in the Ring; Shotgun Blues; Pretty Tied Up; Locomotive; So Fine; My World; Catcher in the Rye; Madagascar; Shackler's Revenge; The General; Endless, Nameless; Scentless Apprentice; Frances Farmer Will Have Her Revenge on Seattle; Very Ape; Milk It; Radio Friendly Unit Shifter; Tourette's; Blew; Floyd the Barber; Paper Cuts; Scoff; Swap Meet; Mr. Moustache; Sifting; Big Cheese; Downer; Been a Son; Son of a Gun; Turnaround; Hairspray Queen; Do Re Mi; Sappy; Lake of Fire; Plateau; Oh Me; Jesus Doesn't Want Me for a Sunbeam; Why Go; Deep; Footsteps; Glorified G; W.M.A.; Blood; Rats; Leash; Indifference; Last Exit; Tremor Christ; Whipping; Who You Are; Hail, Hail; Off He Goes; Red Mosquito; Present Tense; Brain of J.; Faithfull; In Hiding; Nothing as It Seems; Save You; Love Boat Captain; Life Wasted; Come Back; Inside Job; The Fixer; Unthought Known; The End; Mind Your Manners; Lightning Bolt; Superblood Wolfmoon; Dark Matter; Man of the Hour; Crazy Mary; Soldier of Love; Long Road; Hard to Imagine; Wreckage
+mx_musica_madonna_britney
++r Causing a Commotion; Hanky Panky; Rescue Me; This Used to Be My Playground; Deeper and Deeper; Bad Girl; Fever; I'll Remember; You Must Love Me; Drowned World; Hollywood; Nothing Fails; Love Profusion; Jump; Miles Away; Turn Up the Radio; Ghosttown; Rebel Heart; Crave; I Rise; Popular; Everybody; Burning Up; Gambler; Dear Jessie; Oh Father; I'm Going Bananas; Swim; Faz Gostoso; Batuka; Devil Pray; Iconic; Revolver; From the Bottom of My Broken Heart; Don't Let Me Be the Last to Know; I Love Rock 'n' Roll; Anticipating; Someday; Perfume; Pretty Girls; Swimming in the Stars; Matches; Unusual You; Shattered Glass; Kill the Lights; Breathe on Me; Touch of My Hand; Mannequin; Phonography; Inside Out; Alien; Private Show; Clumsy; Man on the Moon; Hot as Ice; Get Naked; Freakshow; Heaven on Earth; Why Should I Be Sad; Lonely; Cinderella; What U See; Email My Heart; The Beat Goes On; Soda Pop; Satisfaction; S&M; Till It's Gone; Alright
+mx_musica_u2_bonjovi
++r The Unforgettable Fire; When Love Comes to Town; The Fly; Last Night on Earth; Please; If God Will Send His Angels; Mofo; Miami; The Hands That Built America; All Because of You; Window in the Skies; The Saints Are Coming; I'll Go Crazy If I Don't Go Crazy Tonight; No Line on the Horizon; Moment of Surrender; Invisible; The Miracle; Every Breaking Wave; Get Out of Your Own Way; Atomic City; Out of Control; October; Fire; 11 O'Clock Tick Tock; 40; Two Hearts Beat as One; Seconds; A Sort of Homecoming; Red Hill Mining Town; In God's Country; One Tree Hill; Mothers of the Disappeared; Hawkmoon 269; Silver and Gold; Van Diemen's Land; So Cruel; Acrobat; Love Is Blindness; Zooropa; The Wanderer; Kite; In a Little While; Wild Honey; Grace; New York; Living in Sin; I Believe; Someday I'll Be Saturday Night; Say It Isn't So; One Wild Night; All About Lovin' You; (You Want to) Make a Memory|You Want to Make a Memory; Whole Lot of Leavin'; Superman Tonight; When We Were Beautiful; What Do You Got?; No Apologies; What About Now; This House Is Not for Sale; Knockout; Labor of Love; Limitless; Do What You Can; American Reckoning; Legendary; Living Proof; People's House; She Don't Know Me; Shot Through the Heart; Only Lonely; In and Out of Love; Tokyo Road; Let It Rock; Raise Your Hands; Without Love; Wild in the Streets; Blood on Blood; Wild Is the Wind; Stick to Your Guns; Hearts Breaking Even; Midnight in Chelsea; Queen of New Orleans; Janie, Don't Take Your Love to Town; Ugly; Next 100 Years; Just Older; Save the World; Santa Fe; Bounce; Undivided; Hook Me Up; Real Life; Diamond Ring; My Guitar Lies Bleeding in My Arms; Hallelujah; Please Come Home for Christmas
+mx_musica_stones_zeppelin
++r Play with Fire; Heart of Stone; It's All Over Now; Not Fade Away; Come On; Little Red Rooster; Have You Seen Your Mother, Baby, Standing in the Shadow?; Dandelion; We Love You; 2000 Light Years from Home; No Expectations; Midnight Rambler; Let It Bleed; Love in Vain; Monkey Man; Live with Me; Country Honk; Bitch; Can't You Hear Me Knocking; Sway; Sister Morphine; Moonlight Mile; Happy; Rocks Off; Shine a Light; Sweet Virginia; Loving Cup; All Down the Line; Torn and Frayed; Doo Doo Doo Doo Doo (Heartbreaker); Star Star; 100 Years Ago; Winter; Ain't Too Proud to Beg; Time Waits for No One; Fool to Cry; Hot Stuff; Memory Motel; Some Girls; Respectable; Far Away Eyes; Before They Make Me Run; She's So Cold; Hang Fire; Slave; Undercover of the Night; Rock and a Hard Place; Almost Hear You Sigh; You Got Me Rocking; Out of Tears; Like a Rolling Stone; Saint of Me; Out of Control; Streets of Love; Rough Justice; Sweet Sounds of Heaven; You Shook Me; I Can't Quit You Baby; How Many More Times; The Lemon Song; Bring It On Home; Friends; Celebration Day; Out on the Tiles; That's the Way; Hats Off to (Roy) Harper; The Crunge; The Rover; In the Light; Bron-Yr-Aur; Down by the Seaside; Night Flight; The Wanton Song; Boogie with Stu; Black Country Woman; Sick Again; For Your Life; Royal Orleans; Candy Store Rock; Hots On for Nowhere; Tea for One; Carouselambra; I'm Gonna Crawl; South Bound Saurez; Hot Dog; We're Gonna Groove; Poor Tom; Wearing and Tearing; Travelling Riverside Blues; White Summer
+mx_musica_taylor_swift
++r Welcome to New York; Stay Stay Stay; Starlight; The Lucky One; Sad Beautiful Tragic; Babe; The Story of Us; Ours; Last Kiss; Better Than Revenge; Never Grow Up; I Can See You; Hey Stephen; Breathe; The Best Day; Forever & Always; You're Not Sorry; The Way I Loved You; Tell Me Why; You All Over Me; Cold as You; The Outside; Mary's Song; Stay Beautiful; I Did Something Bad; Call It What You Want; New Year's Day; King of My Heart; Dancing with Our Hands Tied; This Is Why We Can't Have Nice Things; So It Goes...; The Archer; Miss Americana & the Heartbreak Prince; I Forgot That You Existed; London Boy; Soon You'll Get Better; False God; It's Nice to Have a Friend; I Think He Knows; The Last Great American Dynasty; This Is Me Trying; Mad Woman; Epiphany; Peace; Hoax; The Lakes; Gold Rush; 'Tis the Damn Season; Happiness; Dorothea; Ivy; Cowboy like Me; Long Story Short; Closure; Right Where You Left Me; It's Time to Go; Maroon; Question...?; Vigilante Shit; Hits Different; You're Losing Me; Bigger Than the Whole Sky; But Daddy I Love Him; Guilty as Sin?; Who's Afraid of Little Old Me?; Loml; The Smallest Man Who Ever Lived; The Alchemy; Clara Bow; The Black Dog; So High School; The Prophecy; Cassandra; My Boy Only Breaks His Favorite Toys; Elizabeth Taylor; Eldest Daughter; Ruin the Friendship; Actually Romantic; Wish List; Cancelled!; Honey; The Life of a Showgirl; I Wish You Would; How You Get the Girl; All You Had to Do Was Stay; I Know Places; Wonderland; You Are in Love; Say Don't Go; Suburban Legends; I Don't Wanna Live Forever; Carolina; Beautiful Ghosts; Christmas Tree Farm; Only the Young; Today Was a Fairytale; Superman; Crazier; If This Was a Movie; Come Back... Be Here; I Almost Do; Castles Crumbling; Electric Touch; When Emma Falls in Love; Timeless; Foolish One; Jump Then Fall; Untouchable; The Other Side of the Door; Superstar; That's When; Don't You; Bye Bye Baby; Better Man; Run; Forever Winter; The Very First Night
+mx_musica_anos70_intl
++r Let It Be; Bridge over Troubled Water; Macho Man; Good Times; We Are Family; More Than a Woman; Jive Talkin'; SOS; Ma Baker; Sunny; Never Can Say Goodbye; Knock on Wood; Maggie May; Da Ya Think I'm Sexy?; Sailing; I Don't Want to Talk About It; Candle in the Wind; Without You; Vincent; Alone Again; You're So Vain; You've Got a Friend; I Feel the Earth Move; Rainy Days and Mondays; Feelings; If; Everything I Own; Baby I'm-a Want You; Take It Easy; Desperado; One of These Nights; Dreams; Don't Stop; Black Magic Woman; Oye Como Va; Europa; Samba Pa Ti; Ziggy Stardust; Rebel Rebel; Fame; Walk on the Wild Side; Perfect Day; Lust for Life; The Passenger; War Pigs; T.N.T.; It's a Long Way to the Top; Love of My Life; Bicycle Race; Fat Bottomed Girls; You're My Best Friend; Crazy Little Thing Called Love; Time; Money; Shine On You Crazy Diamond; Us and Them; Angie; Beast of Burden; Tumbling Dice; Jealous Guy; Happy Xmas; No Woman, No Cry; Is This Love; Jamming; Exodus; Three Little Birds; Get Up, Stand Up; Stir It Up; So Lonely; Walking on the Moon; Sheena Is a Punk Rocker; Rockaway Beach; Sultans of Swing; Behind Blue Eyes; Riders on the Storm; L.A. Woman; Mercedes Benz; Me and Bobby McGee; Have You Ever Seen the Rain?; Who'll Stop the Rain; Down on the Corner; Lookin' Out My Back Door; School's Out; Beth; Hold the Line; Give a Little Bit; The Logical Song; Breakfast in America; Goodbye Stranger; Dreamer; Show Me the Way; Baby, I Love Your Way; Take Me Home, Country Roads; Annie's Song; Rhinestone Cowboy; Love Hurts; Honesty; Fire and Rain; Father and Son; Wild World; Morning Has Broken; Moonshadow; Goodbye My Love, Goodbye; Forever and Ever; She; Tie a Yellow Ribbon; Billy Don't Be a Hero; In the Summertime; Venus; Yellow River; Chirpy Chirpy Cheep Cheep; Mississippi; Yes Sir, I Can Boogie; Got to Be Real; You Make Me Feel (Mighty Real); In the Navy; Reunited; Three Times a Lady; Easy; Greased Lightnin'; Gonna Fly Now; The Way We Were; Evergreen; Mandy; Theme from New York, New York; My Sharona; Pop Muzik; Autobahn; Tubular Bells; Oxygène
+mx_musica_anos2010_intl
++r Set Fire to the Rain; Skyfall; Blurred Lines; S&M; Man Down; Part of Me; Judas; The Edge of Glory; Alejandro; Million Reasons; The Lazy Song; Marry You; Never Say Never; Boyfriend; Beauty and a Beat; Sexy and I Know It; I Knew You Were Trouble; Wrecking Ball; We Can't Stop; God Is a Woman; One Last Time; Wolves; Come & Get It; Same Old Love; Good for You; Lose You to Love Me; Hands to Myself; Heart Attack; Sorry Not Sorry; Cool for the Summer; Give Your Heart a Break; Skyscraper; Live While We're Young; Little Things; Watermelon Sugar; Adore You; Pillowtalk; Mercy; Don't Start Now; Be the One; Electricity; When the Party's Over; Bury a Friend; Everything I Wanted; Green Light; Summertime Sadness; Video Games; Born to Die; Young and Beautiful; West Coast; Blue Jeans; Dark Paradise; Titanium; Without You; Turn Me On; Hey Mama; Play Hard; Waiting for Love; The Nights; Addicted to You; Feel So Close; How Deep Is Your Love; Sweet Nothing; Outside; Blame; In the Name of Love; Scared to Be Lonely; Don't You Worry Child; Save the World; Clarity; Stay the Night; Cold Water; Let Me Love You; Taki Taki; Turn Down for What; Paris; Roses; Sing Me to Sleep; On My Way; Firestone; Stole the Show; It Ain't Me; Are You with Me; Prayer in C; Am I Wrong; Rather Be; Symphony; Rockabye; Solo; It's Time; Whatever It Takes; Natural; Bad Liar; Things We Lost in the Fire; Secrets; Good Life; If I Lose Myself; Love Runs Out; Take Me to Church; Budapest; Renegades; Chlorine; Dog Days Are Over; You've Got the Love; Do I Wanna Know?; R U Mine?; Why'd You Only Call Me When You're High?; Arabella; I Wanna Be Yours; Feel It Still; The Less I Know the Better; Let It Happen; Sail; Every Teardrop Is a Waterfall; Magic; Adventure of a Lifetime; Everglow; Ghost; I'm Not the Only One; Writing's on the Wall; Lay Me Down; Latch; La La La; One Call Away; How Long; Marvin Gaye; Before You Go; Bruises; Impossible; Say You Won't Let Go; Dusk Till Dawn; Love Me Like You Do; Burn; Lights; Pound the Alarm; Chun-Li; Money; Please Me; Truth Hurts; Juice; Good as Hell; Say So; Panini; Congratulations; Wow.; Sicko Mode; Goosebumps; Highest in the Room; In My Feelings; Nice for What; Hold On, We're Going Home; Started from the Bottom; Passionfruit; HUMBLE.; Alright; Swimming Pools; DNA.; All the Stars; LOVE.; River; Headlights; Can't Hold Us; Thrift Shop; Same Love; Black and Yellow; Young, Wild & Free; Love Me; Niggas in Paris; Power; All of the Lights; Bound 2; FourFiveSeconds; Blinding Lights; I Feel It Coming; Often; Call Out My Name; Run the World; Hold Up; Partition; 7/11; Best Thing I Never Had; XO; Pretty Hurts; Mirrors; Suit & Tie; Can't Stop the Feeling!; Me Too; Black Widow; Price Tag; Domino; Flashlight; Masterpiece; That's My Girl; Touch; Woman Like Me; Boom Clap; I Love It; Break the Rules; 1-800-273-8255; Location; Young Dumb & Broke; Eastside; Bad at Love; Colors; Him & I; Graveyard; Dancing On My Own; Cool Girl; Never Forget You; Ain't My Fault; Sweet but Psycho; Ciao Adios; 2002; Friends; Meant to Be; I Got You; Me, Myself & I; Mi Gente; Chantaje; Felices los 4; Corazón; Bailando; Danza Kuduro; Ai Se Eu Te Pego; Reggaetón Lento; Échame la Culpa; Con Calma; Tusa; China; Calma; La Bicicleta; Waka Waka; Loca; Rabiosa; Can't Remember to Forget You; Dare; Hey Baby; Time of Our Lives; International Love; Feel This Moment; Dance Again; Ain't Your Mama; I'm Into You; Live It Up; Tonight; Dirty Dancer; Heart by Heart; How Far I'll Go; Moral of the Story; Supalonely; Lover; Sucker; Fake Love; Boy with Luv; Idol; DDU-DU DDU-DU; Kill This Love; Good Time; Stereo Hearts; Airplanes; Nothin' on You; Dynamite; My House; G.D.F.R.; Want to Want Me; Trumpets; Swalla; Trap Queen; 679; Watch Me; Black Beatles; Bad and Boujee; Panda; Broccoli; Mask Off; Magnolia; XO Tour Llif3; Lucid Dreams; All Girls Are the Same; SAD!; Jocelyn Flores; Moonlight; Gucci Gang; Gummo; FEFE
+mx_musica_br_anos2010
++r Amar Não É Pecado; Te Vivo; Você Não Sabe o que É Amor; Sofazinho; Tudo que Você Quiser; Garotas Não Merecem Chorar; É Tenso; Lê Lê Lê; Tchu Tcha Tcha; Humilde Residência; Essa Mina É Louca; Sim ou Não; Is That for Me; Bola Rebola; Combatchy; Onda Diferente; Blá Blá Blá; Cobertor; Ritmo Perfeito; Beijinho no Ombro; Eu Sou a Diva que Você Quer Copiar; País do Futebol; Plaquê de 100; Os Caras do Momento; Megane; Bonde da Juju; Como É Bom Ser Vida Loka; Amor de Verdade; Dentro da Hilux; Amor de Que; Corpo Sensual; Problema Seu; Buzina; Open Bar; Indestrutível; Então Vai; Me Solta; Vidinha de Balada; Cem Mil; Apelido Carinhoso; Homem de Família; Cidade Vizinha; Bem Pior que Eu; Todo Mundo Vai Sofrer; Eu Sei de Cor; De Quem É a Culpa?; Sentimento Louco; 50 Reais; Quando o Mel É Bom; Meu Violão e o Nosso Cachorro; Você Partiu Meu Coração; Malbec; Sosseguei; Domingo de Manhã; Mudando de Assunto; O Que É que Tem; Recaídas; Duas Metades; Flores em Vida; Ainda Existem Cowboys; Suíte 14; Seu Polícia; O Mundo Inteiro Me Espera; Jejum de Amor; Oração; Dona Cila; Velha e Louca; Vagalumes; Só os Loucos Sabem; Me Encontra; Partilhar; Laços; Singular; Agora Eu Quero Ir; Quando Bate Aquela Saudade; Banho de Folhas; Bluesman; Te Amo Disgraça; Convoque Seu Buda; Levanta e Anda; Passarinhos; Principia; Mandume; Hoje Cedo; Mun-Rá; Vida Louca Também Ama; Ela Partiu; Dona Maria; A Gente Fez Amor; Amor Falso; Tô Solteira; Evoluiu; Ziriguidum; Zero a Dez; O Farol; Muito Obrigado, Axé; Carnavália; Santinha; Elas Gostam (Popa da Bunda); Raridade; Ninguém Explica Deus; Deus de Promessas; Bondade de Deus; Nada Além de Ti; Advogado Fiel; Ousado Amor; Que Se Abram os Céus; A Casa É Sua; É Tudo sobre Você; Meu Abrigo; Ex-Amor; Um Pôr do Sol na Praia; Melhor Eu Ir; Sou o Cara pra Você; Áudio; Aponta pra Fé; Hear Me Now; Ocean; Never Let Me Go; Pesadão; Ginga; Transa; Cria da Ivete; O Bonde Passou; Hit do Verão; Oh Juliana; Vai Embrazando; Ela Só Quer Paz; Me Namora; Porque Homem Não Chora; Vingança do Amor
+mx_musica_disney
++r Ciclo da Vida; O Que Eu Quero Mais É Ser Rei; Noites da Arábia; Pobres Corações Infelizes; À Vontade; Bonjour; Lá na Curva o que É que Vem; Não Vou Desistir de Nenhum; Homem Ser; Amigo, Estou Aqui; Quando Ela Me Amava; Você Quer Brincar na Neve?; Vejo uma Porta Abrir; In Summer; Estou Nervosa; O Que Mais Vou Fazer?; Quando Minha Vida Vai Começar?; Sua Mãe Sabe Mais; Eu Quero Ser como Você; Confia em Mim; Um Dia Meu Príncipe Virá; Uma Colher de Açúcar; Todos Querem Ser Gatos; Não Direi que É Paixão; No Meu Coração Você Vai Sempre Estar; Estranhos Como Eu; Trashin' the Camp; Fogo do Inferno; Deus Salve os Proscritos; This Is Me; Breaking Free; Yo Ho; It's a Small World; Evermore; Second Star to the Right; Baby Mine; Ele Vive em Você; Upendi; Somos Um
+mx_musica_gospel_br
++r Entra na Minha Casa; Nada Além de Ti; Quão Grande É o Meu Deus; Aos Olhos do Pai; A Casa É Sua; É Tudo sobre Você; Deus do Impossível; Rendido Estou; Tudo Que Jesus Conquistou na Cruz; Alto Preço; Vim para Adorar-te; Além do Rio Azul; Som da Chuva; Todavia Me Alegrarei; Poder pra Salvar; Jeová Jireh; Deus É Deus; Colo de Pai; Descansarei; Eu Só Quero Adorar; Não Morrerei; Conquistando o Impossível; Sonhos Não Têm Fim; A Vitória da Cruz; Campeão, Vencedor; Homenagem a Jesus; Um Novo Vencedor; Um Milagre, Senhor; Recomeçar; Filho do Deus Vivo; Abra os Olhos; Tu És Fiel, Senhor; Vaso Novo; Há Poder; Poder do Teu Amor; Nada É Impossível; Espírito Santo; Maranata; Efésios 6; O Fogo Arderá; Vitorioso És; Vitória no Deserto; Creio que Tu És a Cura; Me Leva pra Casa; Eu Vou Construir; Tua Presença; Quero Conhecer Jesus; Meu Barco; Canção do Apocalipse; Ele É Exaltado; Extraordinário; Pra Sempre; Extravagante Adorador; Arde Outra Vez; Os Anjos Te Louvam; Barrabás; A Mensagem da Cruz; Ele Continua Sendo Bom; Porta Aberta; Zaqueu; Força e Vitória; Deus de Milagres; Anjos de Deus; Deus É Capaz; Humano Amor de Deus; Pai Grande; Rasgue os Céus; Tempo de Festa; Com Muito Louvor; Vaso de Alabastro; O Maior Vilão Sou Eu; Coração Valente; Obra-Prima; Isaías 53; Algo Novo; Eu Tenho um Deus; O Nome da Paz; Espontâneo; Alvo Mais que a Neve; Castelo Forte; Firme nas Promessas; Bendita Segurança; Sossegai; Vencendo Vem Jesus; Chuvas de Bênçãos; Preciosa Graça; Maravilhosa Graça; Tudo Entregarei; O Nome de Jesus; Sou Feliz com Jesus; Manancial; Esperança; Sei que os Teus Olhos; Usa-me; Coração Igual ao Teu
+mx_musica_kpop
++r Idol; Fake Love; Fire; Save Me; Run; No More Dream; Boy in Luv; Black Swan; Euphoria; Serendipity; Magic Shop; Butterfly; Go Go; Danger; Silver Spoon; We Are Bulletproof; Filter; My Time; Moon; Seven; Like Crazy; Who; Slow Dancing; Love Me Again; The Astronaut; Chicken Noodle Soup; Daechwita; Stay; Forever Young; Pretty Savage; Typa Girl; Solo; Flower; Gone; Money; You & Me; Mantra; Rockstar; Jump; Fancy; Signal; Yes or Yes; Dance the Night Away; Heart Shaker; Knock Knock; Like Ooh-Ahh; Cry for Me; The Feels; Scientist; Moonlight Sunrise; Pop!; ICY; Wannabe; Loco; In the Morning; Sneakers; Cake; Untouchable; Psycho; Bad Boy; Power Up; Zimzalabim; Queendom; Feel My Rhythm; Ice Cream Cake; Dumb Dumb; Happiness; Ko Ko Bop; Monster; Overdose; Wolf; Mama; Tempo; Power; Obsession; Lucky One; Miracles in December; Gee; Genie; The Boys; Oh!; Run Devil Run; Mr. Mr.; Party; Ring Ding Dong; Replay; View; Everybody; Juliette; Hello; Lollipop; I Am the Best; Can't Nobody; Ugly; Come Back Home; I Don't Care; Lonely; Clap Your Hands; Bang Bang Bang; Lies; Loser; Bae Bae; Blue; Sober; Flower Road; Still Life; Crooked; One of a Kind; Heartbreaker; Good Boy; Eyes, Nose, Lips; Home Sweet Home; Untitled, 2014; Gentleman; Daddy; That That; Ditto; Attention; OMG; Cookie; ETA; Eleven; I Am; Kitsch; Baddie; Off the Record; Eve, Psyche & the Bluebeard's Wife; Perfect Night; Easy; Crazy; Spicy; Girls; Drama; Tomboy; Queencard; Nxde; Super Lady; My Bag; Latata; Hann; Oh My God; Hwaa; Dumdi Dumdi; Lion; Uh-Oh; Case 143; District 9; Side Effects; Double Knot; Very Nice; Super; Clap; Mansae; Adore U; Rock with You; God of Music; Maestro; Fighting; Boss; Make a Wish; Regular; Limitless; Fire Truck; Favorite; 2 Baddies; Ay-Yo; Hot Sauce; Candy; Chewing Gum; Boom; Ridin'; Love Me Now; Ruby Jane; Crown; Run Away; Good Boy Gone Bad; Given-Taken; Fever; Drunk-Dazed; Polaroid Love; Bite Me; Sweet Venom; Tamed-Dashed; Wonderland; Say My Name; Pirate King; Inception; Answer; Guerrilla; Bouncy; Fireworks; Work; Any Song; Cupid; Gashina; Siren; Pporappippam; Roller Coaster; Bboom Bboom; Baam; Egotistic; Um Oh Ah Yeh; Starry Night; Decalcomanie; Mr. Ambiguous; Rollin'; Nobody; Tell Me; Bad Girl Good Girl; Good-bye Baby; Up & Down; So Good; Alone; Touch My Body; My Type; Really Really; Beautiful; Energetic; Boomerang; Love Me Right; Dramarama; Shoot Out; Gambler; Love Killa; Alligator; Hero; Follow; Shangri-La; Violeta; Pick Me; Rough; Time for the Moon Night; Mago; Me Gustas Tu; Hi High; So What; Ptt; Heart Attack; Magnetic; Lucky Girl Syndrome; Batter Up; Sheesh; Forever; Drip; Zoom Zoom; Trouble Maker; Red; Mirotic; Rising Sun; Hug; I Love You; Abracadabra; Some; Palette; Good Day; Blueming; Eight; Celebrity; You & I; Love Wins All; Through the Night; Golden
+mx_musica_pagode
++r Cigana; Deus Me Livre; Maravilha; Ciúme de Você; Essa Tal Liberdade; Depois do Prazer; Mineirinho; A Barata; Domingo; Meu Jeito de Ser; Sai da Minha Aba; Outdoor; Quando É Amor; Interfone; Machuca Demais; Tanajura; Cohab City; Beijo Geladinho; Conto de Fadas; Dança da Vassoura; Paparico; Temporal; Agamamou; Telefone; Só pra Te Mostrar; Derê; Marrom Bombom; Refém; Farol das Estrelas; Pra Te Ter Comigo; Vai Vadiar; Verdade; Samba pras Moças; Conselho; Camarão que Dorme a Onda Leva; Casal sem Vergonha; SPC; Judia de Mim; Lama nas Ruas; Do Fundo do Nosso Quintal; A Amizade; Lucidez; Insensato Destino; Nosso Grito; Parabéns pra Você; Miudinho; Boca sem Dente; Cadê Ioiô; Caxambu; Malandro Sou Eu; Coração Radiante; Vem pra Ficar; Valeu; Fui; Um Minuto; Tô Dentro, Tô Fora; Megastar; Abandonado; Cartão Postal; Sem o Teu Calor; Buquê de Flores; Ousadia e Alegria; Caraca, Muleke!; Deixa Acontecer; Me Assume ou Me Esquece; Trilha do Amor; Clareou; Deixa Alagar; Novos Tempos; Grades do Coração; Velocidade da Luz; Baixa essa Guarda; Só Depois; Virou Religião; Até o Sol Quis Ver; Ainda Gosto de Você; Assim Você Mata o Papai; Sinais; Clichê; Fica Combinado Assim; Instigante; O Teu Chamego; Tudo de Bom; Melhor Eu Ir; Até Que Durou; Final de Tarde; Uma Prova de Amor; Fugidinha; Seja Sincero; Pé na Areia; Camisa 10; Falta Você; P do Pecado; Me Bate, Me Xinga; Mina de Fé; Fulminante; Mal Acostumado; Doidinha por Meu Samba; Ah! Moleque; Vai Sacudir, Vai Abalar; Oh Irene; Clínica Geral; Cabelo Pixaim; Zé Meningite; Preciso Desse Mel; Princípio, Meio e Fim; Não Quero Saber de Ti Ti Ti; Quando a Gira Girou; Ser Humano; Minha Fé; Ratatuia; Seu Balancê; Quintal do Céu; Brincadeira Tem Hora; Bagaço da Laranja; Beija-me; Insônia; Amor sem Beijo; Péssimo Negócio; Cedo ou Tarde; Fã Clube; Pirata e Tesouro; Papel de Pão
+mx_musica_rap_intl
++r My Name Is; The Monster; Superman; Ass Like That; Just Lose It; Houdini; Godzilla; Till I Collapse; When I'm Gone; Sing for the Moment; Cleanin' Out My Closet; Just a Lil Bit; Window Shopper; Ayo Technology; Forgot About Dre; I Need a Doctor; Changes; All Eyez on Me; Ghetto Gospel; Hail Mary; Do for Love; Keep Ya Head Up; Ten Crack Commandments; Notorious Thugs; Dirt Off Your Shoulder; Izzo; Big Pimpin'; Holy Grail; Numb/Encore; Power; Runaway; Can't Tell Me Nothing; Famous; Bound 2; Black Skinhead; Good Morning; Father Stretch My Hands; Ghost Town; Alright; m.A.A.d city; All the Stars; LOVE.; N95; Euphoria; Nonstop; Best I Ever Had; Forever; Headlines; Take Care; Marvins Room; Way 2 Sexy; Antidote; Stargazing; My Eyes; Franchise; The Scotts; Rockstar; Congratulations; Psycho; Sunflower; Circles; Panini; Stir Fry; Motorsport; Low Life; March Madness; Super Gremlin; Money Longer; The Way Life Goes; All Girls Are the Same; Robbery; Bandit; Wishing Well; SAD!; Jocelyn Flores; Moonlight; Look at Me!; Gucci Gang; Gummo; FEFE; Money; Up; Chun-Li; Barbie World; Moment 4 Life; Pound the Alarm; Savage; Body; Hot Girl Summer; Paint the Town Red; Love Me; 6 Foot 7 Foot; Mirror; Drop the World; Ride wit Me; Country Grammar; Just a Dream; Grillz; Yeah!; What's Luv?; All the Way Up; All I Do Is Win; I'm the One; Wild Thoughts; No Brainer; Beautiful; Sensual Seduction; Who Am I?; We Own It; Same Love; Downtown; Airplanes; Nothin' on You; Magic; Whatever You Like; Live Your Life; What You Know; Bring Em Out; Dead and Gone; Low; Right Round; Whistle; Good Feeling; Wild Ones; Club Can't Handle Me; Roses; The Way You Move; Fantastic Voyage; Planet Rock; It's Like That; My Adidas; King of Rock; Bring the Noise; Fuck tha Police; Express Yourself; Check Yo Self; You Can Do It; No Vaseline; Hits from the Bong; How I Could Just Kill a Man; (Rock) Superstar; Dr. Greenthumb; Jump; Baby Got Back; Mama Said Knock You Out; I Need Love; Around the Way Girl; Doin' It; Summertime; Wild Wild West; Miami; The World Is Yours; If I Ruled the World; One Mic; I Can; Triumph; Method Man; Shook Ones, Pt. II; Survival of the Fittest; Quiet Storm; Can I Kick It?; Scenario; Electric Relaxation; Award Tour; Bonita Applebum; Me Myself and I; They Reminisce Over You; Passin' Me By; Runnin'; My Philosophy; Paid in Full; Microphone Fiend; Children's Story; La Di Da Di; Just a Friend; Ready or Not; Fu-Gee-La; Doo Wop (That Thing); Lost Ones; Ex-Factor; Work It; Get Ur Freak On; Lose Control; The Rain; Push It; Let's Talk About Sex; Whatta Man; U.N.I.T.Y.; Ladies First; Lighters Up; Where the Hood At; Break Ya Neck; Touch It; Put Your Hands Where My Eyes Could See; Gimme Some More; Pass the Courvoisier; Tha Crossroads; Still Tippin'; International Players Anthem; Ridin'; Kiss Kiss; This Is Why I'm Hot; Laffy Taffy; It's Goin' Down; Lip Gloss; Teach Me How to Dougie; Black Beatles; No Flex Zone; Panda; Trap Queen; 679; Watch Me; Versace; Fancy; Black Widow; Rack City; Loyal; Ayo; Pop, Lock & Drop It; First Day Out; Magnolia; Plug Walk; Drip Too Hard; Yes Indeed; Suge; Ballin'; High Fashion; Dior; For the Night; What You Know Bout Love; Welcome to the Party; Whats Poppin; First Class; Lovin on Me; Mood; Ransom; Hot; The London; Middle Child; No Role Modelz; Wet Dreamz; Work Out; Power Trip; Love Yourz; Earfquake; New Magic Wand; Who Dat Boy; Yonkers; Swang; 1-800-273-8255; Self Care; Ladders; Donald Trump; Day 'n' Nite; Pursuit of Happiness; Erase Me; The Show Goes On; Kick, Push; Battle Scars; Hate It or Love It; How We Do; Westside Story; Clique; Mercy; Don't Like; Love Sosa; Faneto; L$D; Peso; Plain Jane; Shabba; Accordion; Doomsday; Rhymes Like Dimes; Rap Snitch Knishes; The Light; Respiration; You Got Me; The Seed; Intergalactic; Sabotage; No Sleep till Brooklyn; Fight for Your Right; So What'cha Want; Brass Monkey
+mx_musica_rock_classico
++r We Will Rock You; We Are the Champions; Don't Stop Me Now; Another One Bites the Dust; Radio Ga Ga; I Want to Break Free; Under Pressure; Killer Queen; Love of My Life; Crazy Little Thing Called Love; The Show Must Go On; Who Wants to Live Forever; A Kind of Magic; I Want It All; Fat Bottomed Girls; Bicycle Race; Hammer to Fall; Babe I'm Gonna Leave You; Going to California; All My Love; Black Night; Burn; Soldier of Fortune; Perfect Strangers; Hush; Black Sabbath; N.I.B.; Heaven and Hell; Changes; Mr. Crowley; No More Tears; Mama, I'm Coming Home; Bark at the Moon; Dreamer; T.N.T.; You Shook Me All Night Long; Hells Bells; Dirty Deeds Done Dirt Cheap; It's a Long Way to the Top; For Those About to Rock; Shoot to Thrill; Brown Sugar; Wild Horses; Ruby Tuesday; Miss You; Beast of Burden; You Can't Always Get What You Want; Honky Tonk Women; Hey Jude; Let It Be; Come Together; Helter Skelter; While My Guitar Gently Weeps; Something; Twist and Shout; Help!; A Day in the Life; Day Tripper; Revolution; Get Back; Yesterday; Imagine; Shine On You Crazy Diamond; Breathe; Hey You; Mother; Us and Them; Brain Damage; Learning to Fly; High Hopes; Echoes; Estranged; Civil War; You Could Be Mine; One; Fade to Black; The Unforgiven; Sad but True; For Whom the Bell Tolls; Seek & Destroy; Welcome Home (Sanitarium); Battery; Creeping Death; Fuel; The Memory Remains; Whiskey in the Jar; Turn the Page; The Number of the Beast; Wasted Years; Aces High; 2 Minutes to Midnight; Wasting Love; Iron Maiden; Phantom of the Opera; Can I Play with Madness; In Bloom; About a Girl; Polly; Rape Me; All Apologies; Black; Better Man; Last Kiss; Spoonman; Fell on Black Days; Would?; Man in the Box; Rooster; You Give Love a Bad Name; Always; Bed of Roses; Wanted Dead or Alive; Runaway; I'll Be There for You; Bad Medicine; Keep the Faith; Crazy; Cryin'; Sweet Emotion; Janie's Got a Gun; Love in an Elevator; Amazing; Livin' on the Edge; Send Me an Angel; No One Like You; Holiday; Take It Easy; Desperado; Tequila Sunrise; Lyin' Eyes; New Kid in Town; Life in the Fast Lane; Eye of the Tiger; Burning Heart; Hot for Teacher; Runnin' with the Devil; Ain't Talkin' 'bout Love; Why Can't This Be Love; Can't Stop Lovin' You; Carrie; Is This Love; Still of the Night; Love Bites; Hysteria; Photograph; I Love Rock 'n' Roll; Bad Reputation; I Hate Myself for Loving You; Cherry Bomb; People Are Strange; Hello, I Love You; Roadhouse Blues; L.A. Woman; The End; Touch Me; Love Me Two Times; Voodoo Child; Little Wing; The Wind Cries Mary; Foxy Lady; Fire; Piece of My Heart; Mercedes Benz; Me and Bobby McGee; Cry Baby; Summertime; Magic Carpet Ride; Green River; Down on the Corner; Susie Q; Travelin' Band; Lookin' Out My Back Door; Who'll Stop the Rain; I Heard It Through the Grapevine; Simple Man; Tuesday's Gone; Gimme All Your Lovin'; Legs; Rough Boy; Behind Blue Eyes; Who Are You; You Really Got Me; Lola; All Day and All of the Night; I Shot the Sheriff; Change the World; The Spirit of Radio; Closer to the Heart; Fly by Night; Separate Ways; Any Way You Want It; Open Arms; Love Gun; Beth; Lick It Up; Forever; Heaven's on Fire; Black Diamond; Strutter; Poison; No More Mr. Nice Guy; I'm Eighteen; Welcome to My Nightmare; We're Not Gonna Take It; I Wanna Rock; Overkill; Painkiller; Living After Midnight; You've Got Another Thing Comin'; Electric Eye; Symphony of Destruction; Peace Sells; Holy Wars; Hangar 18; A Tout le Monde; Raining Blood; Angel of Death; Cowboys from Hell; Walk; Cemetery Gates; This Love; I Wanna Be Sedated; Sheena Is a Punk Rocker; Pet Sematary; Rockaway Beach; Do You Remember Rock 'n' Roll Radio?; Poison Heart; Pretty Vacant; Rock the Casbah; Train in Vain; I Fought the Law; The Guns of Brixton; Starman; Life on Mars?; Let's Dance; The Man Who Sold the World; China Girl; Modern Love; Ashes to Ashes; Walk on the Wild Side; Perfect Day; Sweet Jane; The Passenger; Lust for Life; Search and Destroy; I Wanna Be Your Dog; I Still Haven't Found What I'm Looking For; Where the Streets Have No Name; Pride; New Year's Day; Bullet the Blue Sky; Beautiful Day; Message in a Bottle; Every Little Thing She Does Is Magic; Don't Stand So Close to Me; Walking on the Moon; So Lonely; Money for Nothing; Brothers in Arms; Walk of Life; Romeo and Juliet; Man on the Moon; Shiny Happy People; Friday I'm in Love; Boys Don't Cry; Just Like Heaven; Lullaby; Pictures of You; A Forest; Close to Me; There Is a Light That Never Goes Out; This Charming Man; How Soon Is Now?; Love Will Tear Us Apart; Blue Monday; Enjoy the Silence; Personal Jesus; By the Way; Can't Stop; Snow; No Surprises; Fake Plastic Trees; High and Dry; Live Forever; Supersonic; Linger; Everlong; Best of You; Learn to Fly; My Hero; The Pretender; When I Come Around; Bulls on Parade; Dancing in the Dark; Thunder Road; The River; Streets of Philadelphia; Blowin' in the Wind; Mr. Tambourine Man; The Times They Are a-Changin'; Hurricane; Subterranean Homesick Blues; Heart of Gold; Old Man; Rockin' in the Free World; Hey Hey, My My; American Girl; Free Fallin'; I Won't Back Down; Runnin' Down a Dream; Refugee; Roll Over Beethoven; You Never Can Tell; Maybellene; Tutti Frutti; Good Golly, Miss Molly; Long Tall Sally; Heartbreak Hotel; Blue Suede Shoes; Suspicious Minds; Burning Love; Great Balls of Fire; Whole Lotta Shakin' Goin' On; Peggy Sue; That'll Be the Day; La Bamba; Summertime Blues; C'mon Everybody; Be-Bop-a-Lula; The House of the Rising Sun; Oh, Pretty Woman; Gloria; Louie Louie; Wild Thing; In-A-Gadda-Da-Vida; A Whiter Shade of Pale; Nights in White Satin; Go Your Own Way; Dreams; The Chain; Don't Stop; Rhiannon; Landslide; Barracuda; Crazy on You; Alone; Because the Night; Rebel Yell; White Wedding; Eyes Without a Face; Dancing with Myself; Take On Me; Hungry Like the Wolf; Don't You (Forget About Me); Alive and Kicking; Aqualung; Locomotive Breath; Owner of a Lonely Heart; 21st Century Schizoid Man; Epitaph; Lucky Man; The Lamb Lies Down on Broadway; Heat of the Moment; The Logical Song; Breakfast in America; Give a Little Bit; Goodbye Stranger; All Right Now; Feel Like Makin' Love; Can't Get Enough; Bad Company; The Boys Are Back in Town; Jailbreak; Mississippi Queen; Cat Scratch Fever; Hocus Pocus; Venus; Oye Como Va; Samba Pa Ti; Black Betty; Spirit in the Sky; Rocky Mountain Way; The Joker; Fly Like an Eagle; Jokerman; Old Time Rock & Roll; Night Moves; Get It On; 20th Century Boy; Children of the Revolution; All the Young Dudes; Ballroom Blitz; Cum on Feel the Noize; Rock 'n' Roll Star; Slow Ride; (Don't Fear) The Reaper; Godzilla; Burnin' for You; Hold the Line; Africa; Rosanna; Cold as Ice; I Want to Know What Love Is; Juke Box Hero; Urgent; Feels Like the First Time; Hot Blooded; Waiting for a Girl Like You; Carry On; Man on the Silver Mountain; Stargazer; Since You Been Gone; Temple of the King; Rainbow Eyes; Love Is Like Oxygen; Burning Down the House; One Way or Another; Rock Lobster; Love Shack; Just What I Needed; Drive; My Sharona; Blister in the Sun; Where Is My Mind?; Here Comes Your Man
+mx_soul_rnb
++r Khalid; Miguel; Kelly Rowland; Jennifer Lopez; Seal; Sam Smith; Rick Astley; George Michael; Gloria Groove; Ludmilla; Toni Garrido; Claudio Zoli; Celso Blues Boy; Doja Cat; Ariana Grande; Lizzo; Ella Fitzgerald; Louis Armstrong; Gloria Gaynor; Donna Summer; Janis Joplin; Jimi Hendrix; T-Pain; Jason Derulo; Fergie
++e Michelle Williams; Monica; Faith Evans; Macy Gray; Craig David; Mario; Bobby Caldwell; George Benson; Al Jarreau; Dionne Warwick; Dusty Springfield; Simply Red; Mick Hucknall; Michael McDonald; R. Kelly; Jamie Foxx; Sérgio Loroza; Tim Bernardes; Negra Li; Vanessa Jackson; Rael; Fat Family; Blues Etílicos; Nuno Mindelis; Big Gilson; Igor Prado; Don L; Kali Uchis; The Ronettes; The Shirelles; The Marvelettes; Martha and the Vandellas; The Miracles; Dee Dee Bridgewater; Booker T. Jones; Steve Cropper; Sister Rosetta Tharpe; Johnny Winter; Rory Gallagher; John Mayall; Beth Hart; Joe Cocker; Van Morrison; Hozier; Leona Lewis; Jessie J; Tori Kelly; Teddy Swims; Benson Boone; Masego; Tom Misch; Alabama Shakes; Brittany Howard; Aloe Blacc; Gregory Porter; Estelle; Christina Milian; Kelis; Jordin Sparks; Mary Mary; Omar Apollo; Coco Jones; Muni Long; Tems; Ayra Starr; KC and the Sunshine Band; The Pointer Sisters; Sister Sledge; Chic; Evelyn King; Cheryl Lynn; Randy Crawford; Phyllis Hyman; Al B. Sure!; Avant; Tamia; Deborah Cox; Kelly Price
++u Vivian Green; Leela James; Goapele
+mx_vocalista_rock
++r Paul McCartney; John Lennon; David Bowie; Elvis Presley; Alice Cooper; Gene Simmons; Klaus Meine; Geddy Lee; Lemmy; Eric Clapton; Billy Idol; Michael Stipe; Bruce Springsteen; Neil Young; Bob Dylan; Courtney Love; Alanis Morissette; Avril Lavigne; Tarja Turunen; Till Lindemann; Marilyn Manson; Damon Albarn; Billy Corgan; Rod Stewart; Tina Turner; Digão; Rodolfo Abrantes; Tato; Marcelo Camelo; Ney Matogrosso; Baby do Brasil; Roberto Carlos; Erasmo Carlos; Nasi; Paula Toller; Chico Science; Bruno Sutter
++e Paul Stanley; Vince Neil; Bret Michaels; Joe Elliott; Lemmy Kilmister; Tom Araya; Dee Snider; Mark Knopfler; Don Henley; Glenn Frey; Steve Perry; Lou Gramm; Michael Hutchence; Simon Le Bon; Tom Petty; Ronnie Van Zant; John Fogerty; Billy Gibbons; Patti Smith; Chrissie Hynde; Siouxsie Sioux; Suzi Quatro; Nancy Wilson; Lita Ford; Doro Pesch; PJ Harvey; Kim Gordon; Beth Gibbons; Karen O; Taylor Momsen; Lzzy Hale; Floor Jansen; Simone Simons; Cristina Scabbia; Sharon den Adel; Anette Olzon; Alissa White-Gluz; Angela Gossow; Lars Frederiksen; Tim Armstrong; Greg Graffin; Pierre Bouvier; Benji Madden; Joel Madden; M. Shadows; Oliver Sykes; Jacoby Shaddix; Aaron Lewis; David Draiman; Ivan Moody; Brent Smith; Myles Kennedy; Scott Stapp; Ville Valo; Rob Zombie; Trent Reznor; Al Jourgensen; Glenn Danzig; Kai Hansen; Michael Kiske; Andi Deris; Tobias Forge; Tony Kakko; Roy Khan; Geoff Tate; James LaBrie; Russell Allen; Fabio Lione; Blaze Bayley; Bobby Blitz; Zetro; Tom Warrior; Cronos; King Diamond; Johan Hegg; Caleb Followill; Alex Kapranos; Josh Homme; Dan Auerbach; Win Butler; Ezra Koenig; Kevin Parker; Matty Healy; Luke Hemmings; Jarvis Cocker; Brett Anderson; Richard Ashcroft; Fran Healy; Kelly Jones; Tom Chaplin; Gary Lightbody; Danny O'Donoghue; Ian Brown; Shaun Ryder; Bobby Gillespie; Bernard Sumner; Mark Lanegan; Mark Arm; Black Francis; Evan Dando; J Mascis; Stephen Malkmus; Ray Davies; Eric Burdon; Peter Wolf; Marc Bolan; Bryan Ferry; Noddy Holder; Brian Connolly; Steve Marriott; Greg Lake; John Wetton; Fish; Steve Winwood; Gregg Allman; John Kay; Burton Cummings; Meat Loaf; Tony Hadley; Bob Geldof; Gabriel Thomaz; Rodrigo Amarante; Felipe Dylon; Arnaldo Baptista; Sérgio Dias; Thedy Corrêa; Duca Leindecker; Kiko Zambianchi; Kid Vinil; Leo Jaime; George Israel; Fernanda Abreu; Marina Lima; Virginie; Beto Bruno; Frank Jorge; Rafael Bittencourt; Alírio Netto; Nando Fernandes; Jimmy London; Japinha; Fernando Anitelli; Humberto Effe; Vitor Kley; Alex Band; Redson; Ariel; Jorge Du Peixe; Fred Zero Quatro; Egypcio; Tuim; Detonator; Mi Vieira; Esteban Tavares; Gee Rocha; Juliano Moreira; Gustavo Cerati; Charly García; Luis Alberto Spinetta; Andrés Calamaro; Fito Páez; Fher Olvera; Saul Hernández; Rubén Albarrán; Joaquín Sabina; Enrique Bunbury
++u Brad Delp; Hansi Kürsch; Timo Kotipelto; Chuck Billy; Mikael Åkerfeldt; Philippe Seabra; Wander Wildner; Indio Solari
+mx_maestro
++r Heitor Villa-Lobos; Júlio Medaglia; Tom Jobim; Chiquinha Gonzaga; Ennio Morricone; John Williams; Hans Zimmer; Plácido Domingo; Ray Conniff; Glenn Miller; Quincy Jones
++e Rogério Duprat; Gilberto Mendes; Alceo Bocchino; Cláudio Santoro; Edino Krieger; Moacir Santos; Letieres Leite; Spok; Wagner Tiso; Radamés Gnattali; Carlos Eduardo Prates; Carlos Prazeres; Isaac Chueke; Luiz Fernando Malheiro; Abel Rocha; Roberto Duarte; Ernani Aguiar; Osvaldo Ferreira; Marcos Arakaki; Cláudio Cruz; Wagner Polistchuk; Natália Larangeira; Priscila Bomfim; Richard Wagner; Richard Strauss; Hector Berlioz; Felix Mendelssohn; Hans von Bülow; Arthur Nikisch; Hans Richter; Igor Stravinsky; Aaron Copland; Vladimir Ashkenazy; Mstislav Rostropovich; Yehudi Menuhin; Itzhak Perlman; Gidon Kremer; Giuseppe Sinopoli; Gerd Albrecht; Wolfgang Sawallisch; Rafael Frühbeck de Burgos; Jesús López Cobos; Pablo Heras-Casado; Gustavo Gimeno; Juanjo Mena; Eduardo Mata; Carlos Chávez; Carlos Miguel Prieto; Enrique Diemecke; Andrés Orozco-Estrada; Rafael Payare; José Antonio Abreu; Diego Matheuz; Christian Vásquez; Lahav Shani; Omer Meir Wellber; Eliahu Inbal; Asher Fisch; Alan Gilbert; David Zinman; Leonard Slatkin; Andrew Davis; Edo de Waart; Jaap van Zweden; Hans Vonk; Eduard van Beinum; Semyon Bychkov; Vasily Petrenko; Tugan Sokhiev; Vladimir Fedoseyev; Dmitri Kitajenko; Maxim Shostakovich; Rudolf Barshai; Leif Segerstam; Osmo Vänskä; Jukka-Pekka Saraste; Hannu Lintu; Sakari Oramo; Pietari Inkinen; Daniel Harding; Edward Gardner; Robin Ticciati; Mark Elder; Mark Wigglesworth; Jonathan Nott; Donald Runnicles; Myung-whun Chung; Kazuyoshi Akiyama; Hiroshi Wakasugi; Kent Nagano; Tadaaki Otaka; Yutaka Sado; Zdeněk Mácal; Libor Pešek; Jiří Bělohlávek; Jakub Hrůša; Václav Neumann; Manfred Honeck; Franz Welser-Möst; Clemens Krauss; Josef Krips; Erich Leinsdorf; Hermann Scherchen; Igor Markevitch; Paul Paray; Jean Martinon; André Cluytens; Georges Prêtre; Michel Plasson; Alain Altinoglu; François-Xavier Roth; Louis Langrée; Emmanuelle Haïm; Laurence Equilbey; Simone Young; JoAnn Falletta; Nadia Boulanger; Karina Canellakis; Elim Chan; Joana Mallwitz; Dalia Stasevska; Gemma New; Ennio Nicotra; Gianandrea Gavazzeni; Guido Cantelli; Antonio Guarnieri; Gino Marinuzzi; Nello Santi; Bruno Campanella; Michele Mariotti; Daniele Rustioni; Lorenzo Viotti; Riccardo Frizza; Reinhard Goebel; Frans Brüggen; Gustav Leonhardt; Paul McCreesh; Harry Christophers; Rinaldo Alessandrini; Fabio Biondi; Giovanni Antonini; Ottavio Dantone; Raphaël Pichon; Christophe Rousset; Hervé Niquet; Leonardo García Alarcón; Maxim Emelyanychev; Bobby McFerrin; James Last; Paul Mauriat; Duke Ellington; Benny Goodman
++u Norton Morozowicz; Ataúlfo Argenta; Willem Mengelberg; Jascha Horenstein; Antonia Brico; Oksana Lyniv
+mx_musical
++r Encantada; Enrolados; Moana; A Pequena Sereia; Hércules; Pocahontas; Descendentes; Camp Rock; Bohemian Rhapsody; Rocketman; Nasce uma Estrela; Across the Universe; Tina; Tim Maia: Vale Tudo; Cazuza: Pro Dia Nascer Feliz; Cássia Eller, o Musical; Os Dez Mandamentos; Ghost; Rocky
++e Xanadu; A Família Addams; Newsies; Anastasia; O Corcunda de Notre-Dame; Tarzan; Pinóquio; Peter Pan; Cinderela; Charlie e a Fábrica de Chocolate; Be More Chill; Heathers; Six; Hedwig; Hedwig and the Angry Inch; Tick, Tick... Boom!; Nine; Wonka; Wish; Emilia Pérez; Annette; Burlesque; Fama; Fame; Once; Pretty Woman; & Juliet; MJ; Back to the Future; Priscilla, a Rainha do Deserto; Priscilla; Bugsy Malone; Alô, Dolly!; Beautiful: The Carole King Musical; On Your Feet!; Spring Awakening: O Despertar da Primavera; O Médico e o Monstro; Jekyll & Hyde; O Pequeno Príncipe; Zorro; Cinderella; Doctor Dolittle; Mary Poppins Returns; Os Guarda-Chuvas do Amor; Duas Garotas Românticas; O Picolino; Vamos Dançar?; Wicked: For Good; Elvis; Hebe, o Musical; Silvio Santos Vem Aí!; Ayrton Senna, o Musical; Bem Sertanejo; Garota de Ipanema; SamBRA; Clara Nunes: A Tal Guerreira; Chaplin, o Musical; Ary Barroso; Dzi Croquettes; A Madrinha Embriagada; Milton Nascimento: Nada Será como Antes; Deixa Clarear; Isso Que É Amor; Dona Ivone Lara; Ney Matogrosso: Homem com H; O Musical da Bossa Nova; Beatles num Céu de Diamantes; Se Eu Fosse Você; Meu Destino É Ser Star; Ensaio.Hamlet; Auê; Suassuna: O Auto do Reino do Sol
++m Brigadoon; Assassins; Company; Pacific Overtures; Merrily We Roll Along; City of Angels; Crazy for You; Me and My Girl; Kiss of the Spider Woman; O Beijo da Mulher-Aranha; Ragtime; Parade; The Light in the Piazza; The Band's Visit; A Strange Loop; Kimberly Akimbo; Maybe Happy Ending; Natasha, Pierre & The Great Comet of 1812; Something Rotten!; Urinetown; The Drowsy Chaperone; Finian's Rainbow; On the Town; Wonderful Town; Candide; Bells Are Ringing; Pal Joey; Babes in Arms; Lady in the Dark; Fiorello!; She Loves Me; Zorba; Chess; Blood Brothers; Half a Sixpence; Salad Days; The Boy Friend; Seussical; Falsettos; Ruthless!; The Last Five Years; Bat Boy; Rebecca; 1789; Le Roi Soleil
++u Floradora; Whoopee!; Of Thee I Sing; Starlight; The Black Crook; Cabin in the Sky; The Fantasticks; Knickerbocker Holiday
+mx_cantiga
++r Brilha brilha estrelinha; Se você está feliz; Cabeça, ombro, joelho e pé; A roda do ônibus; Fli flai; O jipe do padre; O meu galinho; Sítio do Seu Lobato|O sítio do Seu Lobato; Mariana; Os dedinhos; Baby shark; Pai Francisco entrou na roda; Pintinho Piu; A galinha do vizinho; Batatinha quando nasce; Superfantástico; Sítio do Picapau Amarelo; O elefante; Um elefante incomoda muita gente; Festa dos insetos; Dança da cobrinha; Formiguinha|A formiguinha; Fui passear no jardim celeste; Bambalalão|Bam balalão; Bambu tirabu; Balança caixão; Corre cotia; Passa passará; Adoleta; Fui à lata de leite; Tomate; Uni duni tê; Serra serra serrador; Dorme neném; Tutu marambá; Bicho papão
++e A linda rosa juvenil|Linda rosa juvenil; Eu sou pobre pobre pobre; Rebola bola; Sinhá Marreca; Senhora dona Sancha; Senhora dona Cândida; O trem de ferro; Onde está a Margarida?; Margarida está no castelo; Na Bahia tem; A barata; Minhoca; O Meu Boi Morreu|Meu boi morreu; Periquito maracanã; Tororó; A carrocinha; Carneirinho, carneirão; Constança; De abóbora faz melão; Vai abóbora, vai melão; Eu entrei na roda; Entrei na roda; Garibaldi foi à missa; Lagarta pintada; Pastorzinho; Havia uma barata; Loja do Mestre André|A loja do mestre André; Mestre André; O pobre e o rico; Cachorrinho está latindo; Pombinha quando tu fores; Rosa amarela; Olha a rosa amarela; Bela pastora; Viuvinha; São João da ra rão|São João dararão; Fonte do Itororó; Tango tango tango morena; Tangolomango; Passa, passa, gavião; O gato; O relógio; A porta; A galinha-d'angola; A corujinha; As abelhas; O peru; O pinguim; O girassol; O ar; Menininha; Soldadinho de chumbo; Alface já nasceu; Hoje é domingo; Meio-dia, macaco assobia; Alô, bom dia; Boa noite, amiguinhos; Trenzinho; Piuí abacaxi; Pipoquinha; Boneca de lata; Minha boneca de lata; Tchibum da cabeça ao bumbum; Lavar as mãos; Meu pé de laranja lima; O grilo; Pirulito; Sabiá lá na gaiola; Sabiá; Tenho uma boneca
++m O bicho carpinteiro; Acalanto; Bicho do mato; Seu Joaquim quirim quim; Ciranda da rosa vermelha; Lua luar; Candeeiro; Ai, eu entrei na roda; Machadinha; Ah, minha machadinha; Sereno da meia-noite; Peneirinha; Gata pintada; Pobre viúva; Palma palma palma; Cachorrinho; A mão direita tem uma roseira; Margarida; Eu fui no Tororó; Nesta rua
++u Senhor Capitão; Bão balalão; Anquinhas; Vestidinho branco; Fui passar na ponte; Ciranda do anel; Sinhazinha; Dona Chica
+mx_marchinha_junina
++r Marcha da Cueca; Bota a Camisinha; Cidade Maravilhosa; Mulata Iê-Iê-Iê; O Teu Cabelo Não Nega; Linda Lourinha; Linda Morena; Morena Tropicana; Marcha do Cordão da Bola Preta; Cordão da Bola Preta; Quem Sabe, Sabe; Quem Não Chora Não Mama; Está Chegando a Hora; Até Quarta-Feira; Mamãe Passou Açúcar em Mim; São João na Roça; Esperando na Janela; Noites de Junho; Sonho de Papel; São João; Chegou a Hora da Fogueira; Balão; O Balão Vai Subindo; Pedro, Antônio e João; Festa do Interior; Anunciação; Atrás do Trio Elétrico; Frevo; Chuva, Suor e Cerveja; A Banda; Coração Bobo
++e Grau Dez; Ride, Palhaço; Pierrot; Eva Querida; Pastorinhas|As Pastorinhas; Marcha do Caracol; Marcha da Pipoca; A Pipa do Vovô|Pipa do Vovô; Coração Corinthiano; Transplante Corintiano; Ressaca; Garota do Rádio; Joga a Chave, Meu Amor; Joga a Chave; Tem Bububu no Bobobó; Tem Gato na Tuba; Tem Nego Bebo Aí; Tomara que Chova; Lata d'Água; Sapato de Pobre; Mulher Rendeira; General da Banda; Pó de Mico; Marcha do Gago; Marcha do Cuco; Escocesa; Boi da Cara Preta; Boi Barnabé; Escandalosa; Olha o Passarinho; Anda Luzia; Formosa; Primavera no Rio; Cadê Mimi; Moreninha da Praia; Moreninha Querida; Periquitinho Verde; Não Tenho Lágrimas; Haja Pau; Hino do Carnaval Brasileiro; Grande Hino do Carnaval; Pastorinha; Espanhola; Rancho da Praça Onze; Bota Água no Feijão; O Pirata; Cala a Boca, Etelvina; História do Brasil; Quem Foi que Inventou o Brasil; Marcha da Vassoura; Isto É Lá com Santo Antônio; Isso É Lá com Santo Antônio; Cai, Cai; Capelinha; São João Antigo; Fogueira de São João; São João do Carneirinho; São João Chegou; Noites Brasileiras; Piriri; Forró de Mané Vito; Roendo Unha; Forró no Claro; A Dança da Moda; Calango da Lacraia; Abc do Sertão; Numa Sala de Reboco; O Cheiro da Carolina; São João na Terra; Mané Fogueteiro; Quarto Centenário; Pagode na Roça; Pula a Fogueira, Iaiá; Balão Azul; O Sanfoneiro Só Tocava Isso; O Sanfoneiro Só Tocava Isto; Antônio, Pedro e João; Brincadeira na Fogueira; Pedido a São João; Sanfoneiro; Severina Xique-Xique; Petrolina-Juazeiro; Bate Coração; Banho de Cheiro; De Volta pro Aconchego; Gostoso Demais; Eu Também Quero Beijar; Bicho Maluco Beleza; Voltei, Recife; Evocação nº 1; Evocação; Hino do Elefante de Olinda; Madeira do Rosarinho; Madeira que Cupim Não Rói; Hino de Pitombeira; Pitombeira; Hino do Galo da Madrugada; De Chapéu de Sol Aberto; Oh, Bela; É de Fazer Chorar; Me Segura Senão Eu Caio; Cabelo de Fogo; Último Regresso; Relembrando o Norte; Frevo do Galo
++m Os Rouxinóis; Papel Crepom; Dondoca; Marcha dos Gafanhotos; Seu Libório; Rasguei a Minha Fantasia; O Orvalho Vem Caindo; Gargalhada; Muitos Carnavais; Marcha do Grande Galo; Sapo Cururu; Coitado do Seu Dedé
++u Pé de Anjo|O Pé de Anjo; Dá Nela; Ai, Seu Mé; Fala, Meu Louro; Vem Cá, Mulata; Pelo Telefone; No Bico da Chaleira; Gegê; Goodbye, Boy
+mx_classica_obra
++r A Flauta Mágica; As Bodas de Fígaro; Carmen; O Barbeiro de Sevilha; La Traviata; Aida; A Bela Adormecida; Romeu e Julieta; Sinfonia nº 5 de Beethoven; Sinfonia nº 9 de Beethoven; Pour Elise; Primavera; Inverno; Verão; Outono; Lacrimosa; Habanera; Nessun Dorma; Rigoletto; O Pássaro de Fogo; Noturno Op. 9 nº 2; Minueto; Marcha Turca; Rondo alla Turca; Marcha Radetzky; Marcha Fúnebre; Cantata; Sonata; Barcarola
++e Marcha Triunfal; Gnossienne; Gnossienne nº 1; O Voo do Besouro; Sinfonia nº 40; Sinfonia nº 41; Don Giovanni; Così fan tutte; Ave Verum Corpus; Réquiem de Verdi; Réquiem Alemão; Canção de Ninar de Brahms; Sinfonia nº 1 de Brahms; Sinfonia do Destino; Sinfonia Coral; Concerto Imperador; Sonata Patética; Appassionata; Sonata Appassionata; Waldstein; Hammerklavier; Triplo Concerto; Egmont; Fidelio; Missa Solemnis; Grande Fuga; Ária na Corda Sol; Ária da Quarta Corda; Suíte nº 1 para Violoncelo; Suítes para Violoncelo; Suítes para Violoncelo Solo; Chacona; Oratório de Natal; Concerto Italiano; Magnificat; Música para os Fogos de Artifício; Sarabanda; Glória de Vivaldi; La Tempesta di Mare; La Folia; Adágio de Albinoni; Stabat Mater; Miserere; Sinfonia do Relógio; Sinfonia do Adeus; A Criação; As Estações; Sinfonia Surpresa; Quinteto A Truta; A Truta; A Morte e a Donzela; Viagem de Inverno; Winterreise; Der Erlkönig; Erlkönig; Serenata de Schubert; Sinfonia Italiana; Sonho de uma Noite de Verão; Concerto para Violino de Mendelssohn; Träumerei; Carnaval; Cenas Infantis; Liebestraum; Sonho de Amor; La Campanella; Un Sospiro; Sonata em Si Menor; Valsa Mefisto; Valsa Minuto; Fantasia-Improviso; Marcha Fúnebre de Chopin; Prelúdio da Gota d'Água; Balada nº 1; Tristesse; Concerto para Piano nº 1 de Tchaikovsky; Concerto para Violino de Tchaikovsky; Capricho Italiano; Marcha Eslava; Valsa Triste; Sinfonia nº 2 de Mahler; Ressurreição; Sinfonia nº 5 de Mahler; Adagietto; Titã; A Canção da Terra; Concerto para Piano de Grieg; Moldávia; O Moldava; Minha Pátria; Concerto para Violoncelo de Dvořák; Rusalka; Danças Eslavas; Vocalise; A Ilha dos Mortos; Prelúdio em Dó Sustenido Menor; La Mer; O Mar; Rêverie; Arabesque; Daphnis et Chloé; Pavane; Pavana para uma Infanta Defunta; La Valse; Concerto para a Mão Esquerda; O Aprendiz de Feiticeiro; Pavane de Fauré; Réquiem de Fauré; Sicilienne; Meditação de Thaïs; Dança das Horas; Intermezzo; Cavalleria Rusticana; Pagliacci; Tosca; Madame Butterfly; La Bohème; Turandot; Nabucco; O Trovador; Otello; Falstaff; Tristão e Isolda; Tannhäuser; Lohengrin; O Anel do Nibelungo; Parsifal; Os Mestres Cantores; Danúbio Azul de Strauss; Vozes da Primavera; Valsa do Imperador; Contos dos Bosques de Viena; O Morcego; Orfeu nos Infernos; Can-Can; Guilherme Tell; Abertura de Guilherme Tell; Nimrod; Variações Enigma; Marte; Primavera nos Apalaches; Appalachian Spring; Fanfarra para o Homem Comum; Um Americano em Paris; Concerto em Fá; Candide; West Side Story; Petrushka; Pulcinella; Dança do Sabre; Gayane; Spartacus; Sinfonia Leningrado; Valsa nº 2; Sinfonia nº 5 de Shostakovich; O Amor das Três Laranjas; Tenente Kijé; Danças Polovtsianas; Príncipe Igor; Capricho Espanhol; Boris Godunov; Asturias; Suíte Espanhola; O Amor Brujo; Dança Ritual do Fogo; O Chapéu de Três Bicos; Noites nos Jardins da Espanha; Recuerdos de la Alhambra; Capricho Árabe; Zigeunerweisen; Czardas; Capricho nº 24; Concerto para Violino de Sibelius; Concerto para Violino de Brahms; Concerto para Violino de Beethoven; Melodia Sentimental; Prelúdio nº 1 de Villa-Lobos; A Lenda do Caboclo; Floresta do Amazonas; Congada; Batuque; Dança Negra; Maracatu do Chico Rei; Série Brasileira; Fosca; Lo Schiavo; O Escravo; Alvorada de Lo Schiavo
++m Metamorphosen; Uma Vida de Herói; Till Eulenspiegel; Salomé; Elektra; O Cavaleiro da Rosa; Quatro Últimas Canções; Wozzeck; Lulu; Concerto para Orquestra; O Mandarim Maravilhoso; Música para Cordas, Percussão e Celesta; Turangalîla; Lux Aeterna; Atmosphères; 4'33"; Música Aleatória; Different Trains; Einstein on the Beach; Glassworks; In C; Music for 18 Musicians; Fratres; Sinfonia das Canções Tristes; Vexations; Parade; A História do Soldado; Oedipus Rex; War Requiem; Peter Grimes; Dido e Eneias; L'Orfeo; Orfeu e Eurídice; Rodelinda; Giulio Cesare; Xerxes; Ombra mai fu; Zadok, o Sacerdote; O Trinado do Diabo; Vésperas da Virgem
++u Gurre-Lieder; Le Marteau sans Maître; Gesang der Jünglinge; Ionisation; Trenodia para as Vítimas de Hiroshima; Black Angels; Les Troyens; Harold na Itália; Ein Heldenleben; Gruppen
+mx_musica_anime
++r Again; Period; Rain; Let It Out; Ready Steady Go; Melissa; Undo; Asterisk; Ichirin no Hana; Rolling Star; Alones; After Dark; D-tecnoLife; Velonica; Sign; Wind; R★O★C★K★S; Wave; Toumei Datta Sekai; Hero's Come Back; Closer; Lovers; Newsong; Sha la la; Believe; Hikari E; Kokoro no Chizu; Bon Voyage; Hope; Over the Top; One Day; Share the World; Fight Together; Memories; Zero; Dragon Soul; Blue Water; We Gotta Power; Romantic Ageru yo; Zenkai Power; Dan Dan
++e The World; What's Up, People?!; Alumina; Colors; O2; World End; Departure!; Just Awake; Hunting for Your Dream; Hyouri Ittai; Sousei no Aquarion; Inner Universe; Rise; Lithium Flower; Duvet; H.T.; The Real Folk Blues; Blue; Battlecry; Shiki no Uta; Yakusoku wa Iranai; Fly Me to the Moon; Komm, süsser Tod; Beautiful World; One Last Kiss; Sakura Nagashi; Sparkle; Dream Lantern; Suzume; Kanata Haruka; Kanade; One More Time, One More Chance; Always with Me; Tonari no Totoro; Stroll; Sekai no Yakusoku; Merry-Go-Round of Life; Sayonara no Natsu; Homura; From the Edge; Asa ga Kuru; Shirogane; Mugen; Koi Kogare; Yume no Tsuzuki; Inferno; Overdose; Polaris; Long Hope Philia; Datte Atashi no Hero; Heroes; Make My Story; Star Marker; No.1; Merry-Go-Round; Hey Kids!!; Orange; Kuchizuke Diamond; Glassy Sky; Katharsis; Asphyxia; Resonance; Paper Moon|Papermoon; Black Star; Strength; Redo; Paradisus-Paradoxum; Styx Helix; Realize; Stay Alive; Wishing; Barricades; Vogel im Käfig; YouSeeBIGGIRL; Utsukushiki Zankoku na Sekai; Great Escape; Akatsuki no Requiem; Name of Love; Shock; Under the Tree; Itterasshai; Mixed Nuts; Comedy; Souvenir; Kura Kura; Yuusha; Sunny; Haru; Anytime Anywhere; Hai Yorokonde; Bansanka; Mephisto; Fatale; Shikairo Days; Chainsaw Blood; Hawatari 2-Oku Centi; Hanabi; In Hell We Live, Lament; Where Our Blue Is; Akari; Vivid Vice; Giri Giri; Love Dramatic; Chikatto Chika Chika; Daddy! Daddy! Do!; My Nonfiction; Fansa; Bibbidiba; Yume wo Kanaete Doraemon; Doraemon no Uta; Odoru Pompokorin; Smile Bomb; Unbalance na Kiss wo Shite; Sayonara Bye Bye; Kimi ga Suki da to Sakebitai; Sekai ga Owaru Made wa; Mirai e; Catch You Catch Me; Platinum; Tobira wo Akete; Groovy!; Sakura Kiss; Bravin' Bad Brew; Brave Heart; Target; Target ~Akai Shougeki~; The Biggest Dreamer; With the Will; White Reflection; Last Impression; Zips; Ignited; Invoke; Tomorrow; Flying in the Sky; Tobe! Gundam; Ai Senshi; Shukufuku; Raise Your Flag; Survivor; Mirai no Kioku; Database; Seven Lives; Clattanoia; Voracity; Hydra; Go Cry Go; L.L.L.; This Game; Unlasting; Adamas; Courage; Ignite; Innocence; Resister; Swordland; Overfly; Yume Sekai; Luminous Sword; Sis Puella Magica!; Connect; Magia; Luminous; Colorful; To the Beginning; Oath Sign; Brave Shine; Ideal White; Last Stardust; Disillusion; Hana no Uta; Kimi no Gin no Niwa; Silent Solitude; Genesis of Aquarion; Ima, Kizuna; Imagination; Hikari Are; Ah Yeah!!; Fly High!!; Phoenix; Touch Off; Isabella's Lullaby; Kirikizu; Paint It, Black; Black Rover; Black Catcher; Haruka Mirai; Kakusei; Netemo Sametemo; Everlasting Shine; Guess Who Is Back; Grandeur; Pakkun; Howling; Perfect Time; Rob the Frontier; Regeneration
++m Truth; Rondo Revolution; Rinbu Revolution; Zettai Unmei Mokushiroku; Kimi ni Todoke; Lilium; Cha-La; Terra; Voices; Wo Qui Non Coin; Call Me Call Me; Gotta Knock a Little Harder; Adieu; Mazinger Z; Tetsuwan Atom; Obake no Q-Tarō; Go Go Mifune; Mach Go Go Go; Lupin III Theme; Ai wo Torimodose!!; Tough Boy; You Wa Shock; Get Wild; City Hunter ~Ai yo Kienaide~; Jajauma ni Sasenaide; Lum no Love Song; Kanashimi wo Yasashisa ni; Rouge no Dengon; Carrying You; Kaze no Tani no Naushika
++u Uchuu Senkan Yamato; Dororo no Uta; Ashita no Joe; Tiger Mask; Megami ni Naita Shounen; Bouken Desho Desho; God Knows...; Lost My Music
+mx_baixista
++r Pino Palladino; Suzi Quatro; Phil Lynott; Glenn Hughes; Roger Glover; Rudy Sarzo; Ian Hill; Dave Pegg; Verdine White; Rick James; Prince; PJ; Dadi; Dadi Carvalho; Pedro Aznar; Shavo Odadjian; Rex Brown; Tom Araya
++e Donald "Duck" Dunn; Bernard Edwards; Nathan East; Leland Sklar; Willie Weeks; Francis Rocco Prestia; Rocco Prestia; Chuck Rainey; Bob Babbitt; Aston "Family Man" Barrett; Robbie Shakespeare; Oscar Pettiford; Jimmy Blanton; Ray Brown; Paul Chambers; Scott LaFaro; Dave Holland; Christian McBride; Eddie Gomez; Miroslav Vitous; Jimmy Garrison; Charlie Haden; Milt Hinton; Percy Heath; Avishai Cohen; Alphonso Johnson; John Patitucci; Richard Bona; Hadrien Feraud; Matthew Garrison; Meshell Ndegeocello; Mohini Dey; Nik West; Divinity Roxx; Anthony Jackson; Jeff Berlin; Stu Hamm; Stuart Hamm; Mick Karn; Jah Wobble; Mike Watt; Mike Dean; Lou Barlow; D'arcy Wretzky; Melissa Auf der Maur; Paz Lenchantin; Johnette Napolitano; Sean Yseult; Gail Ann Dorsey; Leigh Gorman; John Taylor; Nick Beggs; John Myung; Joey DeMaio; Markus Grosskopf; Marco Hietala; Peter Steele; Alex James; Mani; Nicky Wire; Guigsy; Paul McGuigan; Carlos Dengler; Nikolai Fraiture; Nick O'Malley; Mikey Way; Matt Freeman; Fat Mike; Jay Bentley; Greg K; Cone McCaslin; Jared Followill; Mark Stoermer; Twiggy Ramirez; Ryan Martinie; Sam Rivers; Dug Pinnick; John Wetton; Greg Lake; Mike Rutherford; Trey Gunn; Percy Jones; Hugh Hopper; Richard Davis; Pedro Baldanza; Willy Verdaguer; Alex Malheiros; Jamil Joanes; Bebeto Castilho; Luiz Chaves; Sérgio Barrozo; Zeca Assumpção; Rodolfo Stroeter; Itiberê Zwarg; Thiago Espírito Santo; Michael Pipoquinha; Fernando Molinari; Marcelo Mariano; Bororó; André Vasconcellos; Dengue; Alexandre Dengue; Lelo Zaneti; Mingau; Heitor Gomes; Flávio Lemos; Renato Rocha; Dé Palmeira; Rodrigo Santos; Nando Reis; Humberto Gessinger; Didi Gomes; André Rodrigues; Lee Pomeroy; Tim Bogert; Felix Pappalardi; Leon Wilkeson; Berry Oakley; Dusty Hill; Gary Thain; Trevor Bolder; Herbie Flowers; Ronnie Lane; John McVie; Randy Meisner; Timothy B. Schmit; Kenny Passarelli; Colin Hodgkinson
++m Israel Crosby; Slam Stewart; Wilbur Ware; Doug Wimbish; Steve Bailey; Gary Willis; Mark Egan
+mx_baterista
++r Animal; Mick Fleetwood; Peter Criss; Eric Carr; Eric Singer; Max Weinberg; Don Henley; Rick Allen; Levon Helm; Jim Keltner; Ndugu Chancler; Kenney Jones; Zak Starkey; Pete Best; Micky Dolenz; Ivan Busic; Fê Lemos; Tony Thompson; Tico Torres; Dave Abbruzzese; Jack Irons; Sean Kinney; Matt Helders; Fabrizio Moretti; Will Champion; Philip Selway; Brad Wilk; John Dolmayan; Mike Bordin; Ray Luzier; David Silveria; Scott Travis; Vinny Appice; Carmine Appice; Tommy Aldridge; Bobby Blotzer; Joey Kramer; Clive Burr; Mikkey Dee; Philthy Animal Taylor; Paul Bostaph; Charlie Benante; John Densmore
++e Jim Gordon; Aynsley Dunbar; Simon Kirke; Jon Hiseman; Michael Shrieve; Phil Ehart; Butch Trucks; Jaimoe; Artimus Pyle; Doug Clifford; Dewey Martin; Dallas Taylor; Russ Kunkel; Bobby Columby; Bobby Elliott; Al Jackson Jr.; Benny Benjamin; Uriel Jones; James Gadson; Harvey Mason; Steve Jordan; Omar Hakim; Poogie Bell; Marcus Gilmore; Brian Blade; Jack DeJohnette; Roy Haynes; Philly Joe Jones; Kenny Clarke; Papa Jo Jones; Jo Jones; Jimmy Cobb; Chick Webb; Louie Bellson; Paul Motian; Joe Morello; Shelly Manne; Mel Lewis; Peter Erskine; Lenny White; Alphonse Mouzon; Antonio Sánchez; Horacio Hernández; Mark Guiliana; Chris Dave; Aaron Spears; Tony Royster Jr.; Chris Coleman; Larnell Lewis; Nate Smith; JD Beck; Gavin Harrison; Mike Mangini; Derek Roddy; George Kollias; Hellhammer; Fenriz; Frost; Pete Sandoval; Flo Mounier; Dirk Verbeuren; Inferno; Nicholas Barker; Raymond Herrera; Jay Weinberg; Ilan Rubin; Ronnie Vannucci Jr.; Ronnie Vannucci; Josh Dun; Andy Hurley; Bob Bryar; Zac Farro; Spencer Smith; Nathan Followill; Steven Drozd; Greg Saunier; Zach Hill; Janet Weiss; Moe Tucker; Maureen Tucker; Gina Schock; Sandy West; Debbi Peterson; Patty Schemel; Viola Smith; Hannah Welton; Senri Kawaguchi; Nandi Bushell; Stephen Morris; Budgie; Topper Headon; Paul Cook; Rat Scabies; Tommy Ramone; Marky Ramone; Richie Ramone; Bill Stevenson; Earl Hudson; Brendan Canty; Mac McNeilly; Dale Crover; Alan White; Tony McCarroll; Reni; Dave Rowntree; Nick Banks; Barriemore Barlow; Clive Bunker; Pierre Moerlen; Christian Vander; Rob Hirst; Manu Katché; Trilok Gurtu; Sly Dunbar; Carlton Barrett; Tony Allen; Ricardo Confessori; Serginho Herval; Paulo Braga; Paulinho Braga; Edison Machado; Nenê; Realcino Lima Filho; Tutty Moreno; Zé Eduardo Nazário; Márcio Bahia; Carlos Bala; Teo Lima; Pascoal Meirelles; Cláudio Infante; Ramon Montagner; Cuca Teixeira; Kuki Stolarski; Guto Goffi; Haroldo Ferretti; Paulinho Fonseca; Dinho Leme; Sérgio Reoli; Fred Castro; Japinha; Bacalhau; Thunderbird; Jean Dolabella; Fernanda Terra; Vera Figueiredo; Simone Sou; Amilcar Christófaro; Max Kolesne; Rubinho Barsotti; Hélcio Milito; Toninho Pinheiro; Ivan Conti; Chico Batera; Gigante Brazil; Jorginho Gomes
++m Baby Dodds; Zutty Singleton; Sid Catlett; Tony Oxley; Han Bennink
+mx_guitarrista
++r Paul McCartney; John Lennon; Pete Doherty; Bruce Springsteen; Neil Young; Lenny Kravitz; Dave Grohl; Ed Sheeran; Taylor Swift; Joe Perry; Richie Sambora; Izzy Stradlin; Malcolm Young; Billy Gibbons; Gustavo Cerati; Luis Alberto Spinetta; João Gilberto; Gilberto Gil; Rita Lee; Jorge Ben Jor; Marcelo Fromer; Tony Bellotto; Lúcio Maia; Digão; Dado Villa-Lobos; Pitty; Martin Mendonça; Almir Sater; Helena Meirelles; Tião Carreiro; Fernando Catatau; Marcão; Thiago Castanho; Fernando Deluqui; Augusto Licks; Faíska; Juninho Afram; Cacau Santos; Mozart Mello; Edu Ardanuy; Frank Solari; Eduardo Ardanuy; Gary Clark Jr.; Hugo Mariutti; Marcos Kleine; Lee Ranaldo; Thurston Moore; Kevin Shields; Robert Smith; Bernard Butler; Graham Coxon; Jonny Greenwood; Ed O'Brien; Jonny Buckland; Omar Rodríguez-López; Josh Homme; Dan Auerbach; Annie Clark; H.E.R.; Kaki King; Nancy Wilson; Jennifer Batten; Bonnie Raitt; Susan Tedeschi; Derek Trucks; Warren Haynes; Dickey Betts; Trey Anastasio; Jerry Garcia; John Fogerty; Lindsey Buckingham; Joe Walsh; Don Felder; Glenn Frey; Bernie Leadon; Elliot Easton; Rick Nielsen; Ted Nugent; Leslie West; Johnny Winter; Steve Miller; Robin Trower; Steve Marriott; Peter Frampton; Mick Taylor; Ronnie Wood; Brian Jones; Dave Davies; Paul Kossoff; Mick Ralphs; Scott Gorham; Brian Robertson; John Sykes; Vivian Campbell; Phil Collen; Steve Clark; Warren DeMartini; George Lynch; Jake E. Lee; Reb Beach; Bruce Kulick; Tommy Thayer; Vinnie Vincent; Paul Stanley; Glenn Tipton; K.K. Downing; Janick Gers; Rudolf Schenker; Matthias Jabs; Wolf Hoffmann; Kai Hansen; Michael Weikath; Alex Skolnick; Gary Holt; Dan Spitz; Chris Poland; Jeff Waters; Jim Root; Mick Thomson; Munky; Wes Borland; Daron Malakian; Stephen Carpenter; Adam Jones; Mark Tremonti; Jerry Cantrell; Kim Thayil; Mike McCready; Stone Gossard; Dave Navarro; Buzz Osborne; J Mascis; Billy Corgan; James Iha; Larry LaLonde; Trey Spruance; Joey Santiago; East Bay Ray; Greg Ginn; Dr. Know; Johnny Ramone; Steve Jones; Mick Jones; Ricky Wilson; Robert Quine; Tom Verlaine; Richard Lloyd; Andy Gill; Keith Levene; John McGeoch; Will Sergeant; Dave Gregory; Adrian Belew; Reeves Gabrels; Phil Manzanera; Steve Hackett; Steve Rothery; Jan Akkerman; Martin Barre; David Knopfler; Hank Marvin; Link Wray; Duane Eddy; Scotty Moore; James Burton; Carl Perkins; Cliff Gallup; Bo Diddley; Lonnie Mack; Roy Buchanan; Danny Gatton; Eric Johnson; Steve Morse; Eric Gales; Philip Sayce; Kenny Wayne Shepherd; Jonny Lang; Walter Trout; Coco Montoya; Albert Collins; Otis Rush; Magic Sam; Lightnin' Hopkins; John Lee Hooker; Howlin' Wolf; Elmore James; Son House; Lead Belly; Charley Patton; Skip James; Lonnie Johnson; Eddie Lang; Joe Pass; Jim Hall; Barney Kessel; Tal Farlow; Kenny Burrell; Grant Green; Johnny Smith; Herb Ellis; George Benson; Earl Klugh; Pat Martino; John Scofield; Bill Frisell; Kurt Rosenwinkel; Mike Stern; Frank Gambale; Stanley Jordan; Russell Malone; Julian Lage; Biréli Lagrène; Tomatito; Vicente Amigo; Andrés Segovia; John Williams; Julian Bream; Agustín Barrios; Francisco Tárrega; Tommy Emmanuel; Leo Kottke; John Fahey; Nick Drake; Michael Hedges; Andy McKee; Chico Pinheiro; Toninho Horta; Heraldo do Monte; Olmir Stocker; Natan Marques; Victor Biglione; Ricardo Silveira; Nelson Faria; Romero Lubambo; Lula Galvão; Guinga; Turíbio Santos; Dilermando Reis; Garoto; Laurindo Almeida; Luiz Bonfá; Rosinha de Valença; Zé Menezes; Duo Assad; Sérgio Assad; Marco Pereira; Paulo Bellinati; Canhoto; Celso Machado; Jesse Cook; Rodrigo y Gabriela; Gabriela Quintero; Steve Cropper; Cornell Dupree; Eric Gale; Curtis Mayfield; Eddie Hazel; Jimmy Nolen; Catfish Collins; Ernie Isley; David T. Walker; Vernon Reid; Isaiah Sharkey; Tom Misch; Cory Wong; Mark Lettieri; Misha Mansoor; Fredrik Thordendal; Mikael Åkerfeldt; Alexi Laiho; Jeff Loomis; Michael Romeo; Timo Tolkki; Herman Li; Sam Totman; Luca Turilli; Chris Broderick; Trey Azagthoth; Chuck Schuldiner; Euronymous; Abbath; Gus G; Kee Marcello; John Norum; Doug Aldrich; Joel Hoekstra; Steve Stevens; Bumblefoot; Ron Thal; Greg Howe; Tony MacAlpine; Andy Timmons; Mattias IA Eklundh; Rusty Cooley
++e Blind Blake; Tampa Red; Oscar Moore; Teddy Bunn; Freddie Green; Billy Bauer; Snoozer Quinn; Lenny Breau; Ted Greene; Terry Kath; Danny Kirwan
+mx_pianista
++r Lady Gaga; Paul McCartney; John Lennon; Bach; Bartók; Mussorgsky; Tchaikovsky; Grieg; Gilberto Gil; Guilherme Arantes; Ivan Lins; Benito di Paula; Flávio Venturini; Sergio Mendes; Francis Hime; Radamés Gnattali; Luiz Eça; Johnny Alf; Luizinho Eça; Marcos Valle; Villa-Lobos; Adele; Regina Spektor; Fiona Apple; Vanessa Carlton; Sara Bareilles; Birdy; Tom Odell; Bruno Mars; Prince; Amy Lee; Matt Bellamy; Enya; Hans Zimmer; Ennio Morricone; John Cage; Vince Guaraldi; Ramin Djawadi; Rufus Wainwright; Randy Newman; Harry Connick Jr.; Michael Bublé
++e Emil Gilels; Alexander Scriabin; Scriabin; Wilhelm Kempff; Artur Schnabel; Alfred Cortot; Claudio Arrau; Vladimir Ashkenazy; Van Cliburn; Lazar Berman; Radu Lupu; Leif Ove Andsnes; Hélène Grimaud; Khatia Buniatishvili; Daniil Trifonov; Yundi Li; Benjamin Grosvenor; Jan Lisiecki; Beatrice Rana; Alexandre Tharaud; Pierre-Laurent Aimard; Jean-Yves Thibaudet; Marc-André Hamelin; Stephen Hough; Angela Hewitt; Maria João Pires; Alicia de Larrocha; Clara Haskil; Myra Hess; Annie Fischer; Rosalyn Tureck; Wanda Landowska; Dinu Lipatti; Arturo Benedetti Michelangeli; Josef Hofmann; Ignacy Paderewski; Paderewski; Ferruccio Busoni; Leopold Godowsky; Edwin Fischer; Walter Gieseking; Rudolf Serkin; Byron Janis; Leon Fleisher; Gary Graffman; Julius Katchen; John Ogdon; Geza Anda; Friedrich Gulda; Paul Badura-Skoda; Jörg Demus; Tatiana Nikolayeva; Maria Yudina; Grigory Sokolov; Mikhail Pletnev; Nikolai Lugansky; Denis Matsuev; Arcadi Volodos; Boris Berezovsky; Fazıl Say; Lars Vogt; Paul Lewis; Alice Sara Ott; Valentina Lisitsa; Lola Astanova; Bruce Liu; Yunchan Lim; Eric Lu; Eliane Rodrigues; Jean Louis Steuerman; José Feghali; Linda Bustani; Sônia Rubinsky; Caio Pagano; Gilberto Tinetti; Clara Sverner; Eudóxia de Barros; Miguel Proença; Roberto Szidon; Yara Bernette; Estelinha Epstein; Anna Stella Schic; Bernardo Segall; Pablo Rossi; Cristian Budu; Fabio Martino; Lucas Thomazinho; Álvaro Siviero; Marcelo Bratke; Antônio Fraga; Luiz de Moura Castro; Ronaldo Rolim; Horace Silver; Ahmad Jamal; Wynton Kelly; Red Garland; Tommy Flanagan; Hank Jones; Barry Harris; Kenny Barron; Mulgrew Miller; Cedar Walton; Andrew Hill; Cecil Taylor; Sun Ra; Lennie Tristano; George Shearing; Teddy Wilson; Earl Hines; James P. Johnson; Willie "The Lion" Smith; Mary Lou Williams; Marian McPartland; Hazel Scott; Dorothy Donegan; Geri Allen; Renee Rosnes; Eliane Elias; Tania Maria; Michel Camilo; Chucho Valdés; Bebo Valdés; Gonzalo Rubalcaba; Rubén González; Danilo Pérez; Eddie Palmieri; Joe Zawinul; Jan Hammer; George Duke; Bob James; Joe Sample; Robert Glasper; Jason Moran; Vijay Iyer; Craig Taborn; Tigran Hamasyan; Gerald Clayton; Aaron Parks; Fred Hersch; Esbjörn Svensson; Nik Bärtsch; Bobo Stenson; Enrico Pieranunzi; Stefano Bollani; Martial Solal; Jacky Terrasson; Bojan Z; Shai Maestro; Yaron Herman; Joey Alexander; Emmet Cohen; Sullivan Fortner; Jon Batiste; Cory Henry; Professor Longhair; Dr. John; Allen Toussaint; James Booker; Huey "Piano" Smith; Otis Spann; Pinetop Perkins; Memphis Slim; Champion Jack Dupree; Roosevelt Sykes; Meade Lux Lewis; Albert Ammons; Pete Johnson; Booker T. Jones; Billy Preston; Nicky Hopkins; Ian Stewart; Leon Russell; Gregg Allman; Chuck Leavell; Roy Bittan; Garth Hudson; Al Kooper; Matthew Fisher; Rod Argent; Ken Hensley; Don Airey; Jens Johansson; Derek Sherinian; Kevin Moore; Tuomas Holopainen; Patrick Moraz; Eddie Jobson; Peter Bardens; Mark Kelly; Dave Greenfield; Roger Hodgson; Rick Davies; Christine McVie; Benmont Tench; Bill Payne; Michael McDonald; Donald Fagen; Steve Winwood; Nils Frahm; Ólafur Arnalds; Max Richter; Hania Rani; Chilly Gonzales; Dustin O'Halloran; Fabrizio Paterlini; George Winston; Michael Nyman; Kitaro; Cristóvão Bastos; Gilson Peranzzetta; Leandro Braga; André Mehmari; Amaro Freitas; Zé Miguel Wisnik; José Miguel Wisnik; Nelson Ayres; Laércio de Freitas; Tenório Jr.; Dom Salvador; Osmar Milito; Pedrinho Mattar; Dick Farney; Bené Nunes; Carolina Cardoso de Menezes; Sinhô; Eduardo Souto; Marcelo Tupinambá; Zequinha de Abreu; Mu Carvalho; Lincoln Olivetti; Maestro Zezinho; Jonathan Ferr; Salomão Soares; Silvia Goes; Maíra Freitas; Zé Manoel; Vitor Araújo; Maria Teresa Madeira
++m Blind Tom Wiggins; Noro Morales; Lili Kraus; Ignaz Moscheles; Sigismond Thalberg; Muzio Clementi; Carl Czerny; Johann Nepomuk Hummel; Anton Rubinstein; Hans von Bülow
+mx_bbb
++e Cida|Cida dos Santos; Mara; Rafinha; Munik|Munik Nunes; Gleici|Gleici Damasceno; Ana Clara; Francine Piaia; Priscila Pires; Ana Carolina Madeira; Tessália; Cadu; Serginho; Angélica Morango; Diana Balsini; Daniel Rolim; Rodrigo Carvalho; Wesley; Jaqueline; Talula; Ariadna|Ariadna Arantes; Yuri|Yuri Fernandes; Jonas|Jonas Sulzbach; João Carvalho; Nasser; Andressa Ganacin; Natália Casassola; Maroca; Kamilla; Marcelo Zagonel; Angela Munhoz; Aline Gotschalg; Fernando Medeiros; Amanda Djehdian; Adrilles; Adrilles Jorge; Rafael Licks; Laércio; Tamiel; Geralda; Vivian Amorim; Ieda; Marinalva; Ilmar; Roberta; Manoel; Mayla; Gabriela Flor; Kaysar; Kaysar Dadour; Ayrton; Wagner Santiago; Patrícia Leitte; Diego Sabádo; Jéssica Mueller; Viegas; Caruso; Lucas Fernandes; Mahmoud; Breno; Paula Barbosa; Nayara; Jaqueline Grohalski; Mara Telles; Alan Possamai; Carolina Peixinho; Hariany|Hariany Almeida; Rodrigo França; Gabriela Hebling; Danrley; Diego Wantowsky; Maycon; Tereza; Rízia; Elana; Isabella Cecchi; Hana Khalil; Gizelly|Gizelly Bicalho; Gabi Martins; Guilherme|Guilherme Napolitano; Victor Hugo; Lucas Gallina; Petrix Barbosa; Lucas Chumbo; Gilberto; João Luiz; João Luiz Pedrosa; Caio Afiune; Arthur Picoli; Carla Diaz; Nego Di; Pedro Scooby; Gustavo|Gustavo Marsengo; Lucas Bissoli; Laís|Laís Caldas; Larissa|Larissa Tomásia; Eslovênia; Brunna Gonçalves; Rodrigo Mussi; Luciano Estevan; Fred Nicácio; Domitila|Domitila Barros; Cezar Black; Gustavo|Gustavo Benedeti; Larissa|Larissa Santos; Ricardo Camargo; Sarah Aline; Marvvila; Gabriel Santana; Bruno Gaga; Marília Miranda; Gabriel Tavares; Dania Mendez; Isabelle|Isabelle Nogueira; Matteus|Matteus Amaral; Alane|Alane Dias; Giovanna|Giovanna Lima; Lucas Buda; Pitel|Giovanna Pitel; Michel|Michel Nogueira; Marcus Vinicius; Lucas Luigi|Luigi; Lucas Pizane; Thalyta; Maycon Cosmer; Vinicius Rodrigues; Daniele Hypolito; João Gabriel; Guilherme|Guilherme Vilar; Vinícius Nascimento; Eva Pacheco; Thamiris; Mateus Pires; Camilla Maia; Vilma; Delma; Joselma; Giovanna|Giovanna Jacobina; Gabriel Yoshimoto; Edilberto; Raissa Simões; Arleane; Marcelo Prata; Diogo Almeida; Edy; Nicole Oliveira; Paula Francisca; Alberto Cowboy; Ana Paula; Sol; Solange; Marcela Queiroz; Juliana Alves; Leka; Vanessa Pascale; Sérgio Tavares; Helena Louro; Bruno Saladini; Adriano|Adriano Castro; Didi; Estela Padilha; Cristiana Mota; Alessandra Begliomini; Leandro Carioca; Thyrso; Manuela Saadeh; Tina|Tina Ferreira; Tarciana; Viviane; Solange Couto; Zulu; Buba; Géris; Antonela; Tati Pink|Pink; Tatiana Pink; Sammy; Rogério; Rogério Padovan; Mariana Felício; Agustinho; Agustinho Mendonça; Léa; Thaís|Thaís Macêdo; Flávia Viana; Carollini; Fernando Orozco; Liane; Bruno Jácome; Analy; Marcelo Arantes; Gyselle Soares; Thatiana Bione; Thalita Lippi; Jaqueline Khury; Felipe Cobra; Rafael Memória; Milena Fagundes; Flávio Steffli; Josiane Oliveira; Naiá; Ralf Krause; Mirla; Michelle; Joseane Oliveira
+mx_terror_vilao
++r Longlegs; O Homem Invisível; Monstro da Lagoa Negra; King Kong; Godzilla; Herbert West; Seth Brundle; A Mosca; John Doe; Mr. Hyde; Fantasma da Ópera; Dr. Caligari; Cesare; Lestat; Asami; Ed Gein; Puppet Master; Nêmesis; Lady Dimitrescu; Bye Bye Man; Harry Warden; Rawhead Rex; Angela Baker; Cropsy; Jerry Dandrige; Count Yorga; Blacula; Carmilla; Baba Yaga; Black Phillip; Baby Jane; Belzebu; Orca; Anaconda; Tarman; Os Estranhos; O Homem Torto; Demônio do Rosto Vermelho; Belial; Audrey II; Miss Muffet; Mary Shaw; Slappy; Cenobitas; Graboid; Billy Loomis; Stu Macher; Baghead
+mx_pers_novela
++e Maria de Fátima; Bento Carneiro; Zezé; Mãe Lucinda; Foguinho; Jamanta; Giovanni Improtta; Seu Quequé; Professor Aristóbulo; João Gibão; Gabriela; Júlia Matos; Yolanda Pratini; Salomão Hayala; Herculano Quintanilha; Ruth e Raquel; Vlad; Natasha; Laurinha Figueroa; Helena; Capitu; Edu; Íris; Paulinha; Heloísa; Clara; Branca Letícia; Vitória; Safira; Olavo; Taís; Marconi Ferraço; Alzira; Maria Paula; Yvone; Maya; Raj; Bahuan; Opash; Surya; Norminha; Abel; Ramiro; Totó; Gerson; Berilo; Agostina; Léo; Norma; Natalie Lamour; Morena; Russo; Lívia Marini; Delegada Helô; Stênio; Paloma; César; Perséfone; Tetê; Comendador; José Alfredo; Maria Marta; Cora; Xana Summer; Téo Pereira; João Lucas; Zé Maria; Atena; Gibson; Merlô; Dante; Santo; Tereza; Afrânio; Coronel Saruê; Ivana; Ruy; Rubinho; Sabiá; Gael; Luzia; Beto Falcão; Karola; Laureta; Remy; Valentina Marsalla; Maria da Paz; Vivi Guedes; Josiane; Régis; Lurdes; Lurdinha; Zé Lucas; Muda; Jove; Zuleica; Ari; Brisa; Moretti; Graça; Kelvin; Ramiro Neves; João Pedro; José Inocêncio; Egídio; Buba; Mariana; Tião Galinha; Dona Patroa; Viola; Molina; Mavi; Berta; Afonso Roitman; César Ribeiro; Ivan Meireles; Solange Duprat; Poliana; Maria Joaquina; Cirilo; Professora Helena; Mili; Pata; Mosca; Carmem; Catarina; Petruchio; Dona Lurdes; Bianca; Calixto; Mimosa; Ana Francisca; Serena; Cristina; Ofélia; Preta; Paco; Apolo; Mamuska; Tancinha; Filomena; Pirulito; Pancrácio; Eponina; Empreguetes; Penha; Rosário; Açucena; Timóteo; Petrus; Giuliana; Angélica; Waldomiro; Maneco; Zé do Araguaia; Marcos Mezenga; Regino; Senador Caxias; Léia; Severo Blanco; Lukinhas; Gaspar; Pablo; Malu; Mário Fofoca; Jorge Tadeu; Murilo Pontes; Pilar Batista; Diná; Otávio Jordão; Guiomar; Altamira; Mirandinha; Scarlet; Cadeirudo; Demóstenes; Ypiranga Pitiguary; Pitágoras; Catarina Batista
+mx_pers_shakespeare
++e Benvólio; Ama; Páris; Fortinbras; Hécate; Kent; Bobo; Cornualha; Albany; Dom Pedro; Bianca; Lucêncio; Viola; Sir Andrew Aguecheek; Feste; Orlando; Helena; Peter Quince; Egeu; Antônio; Lorenzo; Graciano; Nerissa; Charmian; Enobarbo; João de Gaunt; Margarida; Buckingham; Clarence; Poins; Volúmnia; Menênio; Aufídio; Lúcio; Saturnino; Apemanto; Marina; Thaísa; Póstumo; Iáquimo; Políxenes; Florizel; Trínculo; Estéfano; Gonzalo; Alonso; Sycorax; Mariana; Pompeu; Ulisses; Tersites; Sílvia; Júlia; Adriana; Luciana; Berowne; Costard; Holofernes; Capuleto; Montéquio; Senhora Capuleto; Rosalina; Baltasar; Osric; Ross; Lennox; Fleance; Porteiro; Siward; Seyton; Constança; Ana Bolena; Cardeal Wolsey; Borachio; Leonato; Christopher Sly; Grúmio; Trânio; Hortênsio; Gremio; Flute; Snug; Snout; Starveling; Filóstrato; Flor-de-Ervilha; Teia de Aranha; Mariposa; Semente de Mostarda; Lucrécia; Tarquínio
+mx_personagem_animacao_adulta
++e Homer Simpson; Bart; Brian; Lois; Meg; Chris; Todd; Diane; Roger; Klaus; Francine; Hayley Smith; Teddy; Cheryl; Pam; Cyril; Charlie; Alastor; Angel Dust; Vaggie; Husk; Blitzo; Moxxie; Millie; Loona; Stolas; Vi; Jinx; Viktor; Caitlyn; Jayce; Connie; Frank Murphy; Dr. Girlfriend; The Monarch; Mestre Shake; Frylock; Meatwad; Carl; Space Ghost; Zorak; Moltar; Harvey Birdman; Huey Freeman; Riley Freeman; Uncle Ruckus; Granddad; Capitão Herói; Princesa Clara; Foxxy Love; Chef; Wendy Testaburger; Timmy; Jimmy; Token; Craig; Satã; Noob Noob; Unity; Tammy; Scruffy; Morbo; Robot Devil; Hedonismbot; Hypnotoad; Consuela; Herbert; Dr. Hartman; Tom Tucker; Bonnie; Galinha Gigante; Principal Vagina; Marge; Lisa; Maggie; Ned Flanders; Moe; Barney; Krusty; Mr. Burns; Smithers; Milhouse; Nelson; Apu; Bean; Elfo; Luci; Rei Zog; Clancy Gilroy; Korvo; Yumyulack; Pupa; Jimmy Gibbs; Kite Man; Fritz the Cat; Lucifer Morningstar; Vox; Valentino; Niffty; Sir Pentious; Cherri Bomb; Lute; Verosika Mayday; Striker; Fizzarolli; Octavia; Silco; Ekko; Vander; Heimerdinger; Singed; Ambessa; Battle Beast; Cecil Stedman; Debbie Grayson; Coach Steve; Jessi Glaser; Jay Bilzerian; Toki Wartooth; Nathan Explosion; Skwisgaar Skwigelf; Pickles; William Murderface; Hollyhock; Sarah Lynn; Herb Kazzaz; Jimmy Pesto; Calvin Fischoeder; Jimmy Jr.; Aunt Gayle
+mx_personagem_disney_channel
++e Harper; Esteban; Chelsea; Eddie; Carl; Vanessa; Jeremy; Stacy; Norm; Lawrence; Stan Pines; Ford Pines; Wendy; Waddles; Gideon; Robbie; McGucket; Ludo; Toffee; Eclipsa; Jackie Lynn Thomas; Janna; Moon Butterfly; Miranda; Matt; Beans; Violetta; León; Tomás; Ludmila; Francesca; Camila; Maxi; Braco; Federico; Diego; Angie; Germán; Luna Valente; Matteo; Ámbar; Simón; Gastón; Tess Tyler; Nate; Ryan; Chad; Taylor; Zeke; Mal; Evie; Jay; Carlos; Ben; Uma; Audrey; Jane; Flynn; Deuce; Ty; Tinka; Gunther; Trish; Dez; Liv Rooney; Maddie Rooney; Joey; Parker; Lucas; Farkle; Bertram; Marisa; Ernie; Judy; Bridgit; Tawni; Nico; Grady; Zora; Phil Diffy; Pim Diffy; Keely; Cory; Newt; Meena; Fu Dog; Trixie; Spud; Lilo; Stitch; Jumba; Pleakley; Gantu; Tasha; Penny Proud; Oscar Proud; Suga Mama; Trudy; Dijonay; Zoey; LaCienega; Sticky; Pepper Ann; TJ Detweiler; Spinelli; Vince; Gretchen; Gus; Mikey; King Bob; Ladybug; Marinette; Adrien; Cat Noir; Eda Clawthorne; Amity Blight; Willow; Gus Porter; Hunter; Sprig; Polly; Hop Pop; Sasha; Marcy; Rei Andrias; Scratch; Cricket Green; Tilly Green; Bill Green; Gramma; Remy; Webby; Tio Patinhas; Launchpad McQuack; Capitão Boing; Varian; Cassandra; Randy Cunningham; Howard; Wander; Sylvia; Lord Hater; Penn Zero; Boone; Sashi; Milo Murphy; Zack Underwood; Melissa Chase; Dakota; Cavendish; Aaron Stone; Adam Davenport; Bree Davenport; Chase Davenport; Leo Dooley; Jack Brewer; Kim Crawford; Rudy; Booker; Andi Mack; Cyrus; Jonah Beck; Bex; Paige; Frankie; Zed; Addison; Eliza; Bonzo; Willa; Wyatt; Marnie Piper; Mickey; Pateta; Max Goof; Darkwing Duck; Gosalyn; Gizmo; Bafo
+mx_personagem_dreamworks
++e Cabeçaquente; Cabeçadura; Vômito e Arroto; Minion; Roxanne; Titan; Bridget; Rei Peppy; Creek; Barb; Biggie; Guy Diamond; Smidge; DJ Suki; Tim; Theodore; Francis Francis; Guy; Braço; Hope Betterman; Phil Betterman; Dawn; Lenny; Angie; Lola; Sykes; Vanessa; Ken; Adam Flayman; Mooseblood; RJ; Verne; Hammy; Stella; Heather; Ozzie; Gromit; Rocky; Ginger; Sra. Tweedy; Babs; Bunty; Fowler; Roddy; Rita; Le Frog; Whitey; Spike; Chuva; Pequeno Riacho; Moisés; Miriam; Séfora; Arão; Zeppelin; Miguel; Tzekel-Kan; Proteus; Z; Weaver; General Mandible; Barbatus; Chet; Tito; Whiplash; Skidmark; Smoove Move; White Shadow; Guy Gagné; Jack Frost; Norte; Papai Noel; Coelhão; Fada do Dente; Sandman; Breu; Jamie; Oh; Tip; Ginormica; Susan Murphy; B.O.B.; Dr. Barata; Elo Perdido; Insectossauro; Gallaxhar; General W.R. Monger; Everest; Yi; Jin; Peng; Burnish; Dra. Zara; Chelsea; Fink; George Beard; Harold Hutchins; Professor Fraldinha Suja; Melvin; Diretor Krupp; Petey; Orion; Stefano; Vitaly; Gia; Chantel DuBois; Moto Moto; Nana; Zuba; Makunga; João Trombeta; Papai Urso; Mamãe Urso; Pequeno Urso; Jack e Jill; Jim Lake; Claire Nuñez; Blinky; AAARRRGGHH!!!
+mx_personagem_herois_80_90
++e Aisha; Rocky; Katherine; Ivan Ooze; Ecliptor; Rei Mondo; T.J.; Ashley; Cassie; Zhane; Karone; Kendrix; Maya; Carter Grayson; Wes; Eric Myers; Ninjor; Cyclonus; Cheetor; Rattrap; Dinobot; Springer; Kup; Swoop; Slag; Sludge; Venus de Milo; Rei Rato; Slash; Hun; Mutagen Man; Tokka; Rahzar; Irma; Triceraton; Gorpo; Rei Randor; Rainha Marlena; Whiplash; Clawful; Buzz-Off; Zodac; Scare Glow; Faker; Moss Man; Sy-Klone; Madame Razz; Jaga; Pumyra; Bengali; Lynx-O; Berbils; Safari Joe
+mx_personagem_meninas_desenho
++e Kiko; Jerry; Jinafire Long; Skelita Calaveras; Nefera de Nile; Catty Noir; Catrine DeMew; Twyla; Gigi Grant; Elissabat; Scarah Screams; Wydowna Spider; Chelsea; Teresa; Christie; Midge; Nikki; Brooklyn; Annika; Rapunzel; Preminger; Brietta; Bibble; Wolfie; Will Vandom; Irma Lair; Taranee Cook; Cornelia Hale; Cedric; Blunk; Spike; Princesa Cadance; Discórdia; Sunset Shimmer; Apple Bloom; Sweetie Belle; Scootaloo; Trixie; Shining Armor; Derpy; Zecora; Rainha Chrysalis; Rei Sombra; Lorde Tirek; Cozy Glow; Big Macintosh; Vovó Smith; Maud Pie; Octavia; DJ Pon-3; Gilda; Tempest Shadow; Sunny Starscout; Izzy Moonbow; Pipp Petals; Zipp Storm; Hitch Trailblazer; Diaspro; Saladin; Politea; Selina; Tritannus; Gantlos; Ogron; Duman; Anagan; Susan Vandom; Napoleon
+mx_personagem_quadrinho_europeu
++e Veteranix; Júlio César; Cleópatra; Dupond; Dupont; Serafim Lampião; Dr. Müller; Allan Thompson; Zorrino; Smurf Gênio; Smurf Ranzinza; Smurf Desastrado; Smurf Vaidoso; Arlene; Nermal; Pooky; Marcie; Pig-Pen; Chiqueirinho; Franklin; Rerun; Violet; Shermy; Frieda; Menininha Ruiva; Spike; Susie Derkins; Rosalyn; Professora Wormwood; Eddie Sortudo; General Dureza; Otto; Dentinho; Cuca; Quindim; Platão; Billy the Kid; Calamity Jane; Olrik; Tex Willer; Kit Carson; Kit Willer; Mefisto; Zagor; Dylan Dog; Diabolik; Eva Kant; Mortadelo; Salaminho; Mortadelo e Salaminho; Titeuf; Barbarella; Achille Talon; Blueberry; Thorgal; Yakari; Lothar; Dogbert; Marmaduke; Dennis, o Pimentinha; Luluzinha; Bolinha; Blondie; Dagwood; Gaturro; Condorito; Rê Bordosa; Níquel Náusea; Geraldão; Bob Cuspe; Armandinho; Menino Maluquinho; Judge Dredd; Tank Girl; Andy Capp; Zé do Boné; Dan Dare; Rogue Trooper; Modesty Blaise; Ignatz; Yellow Kid; Pafúncio e Marocas; Brucutu; Steve Canyon; O Mago de Id; Earl; Mooch; Fritz the Cat; Mr. Natural; Benoît Brisefer; Johan; Peewit; Johan e Peewit; Bécassine; Gasparzinho; Riquinho; Brasinha; Brotoeja; Bolota
+mx_time_alemanha_franca
++e Mainz 05; Greuther Fürth; Paderborn; Munique 1860; Hansa Rostock; Energie Cottbus; Magdeburg; Duisburg; MSV Duisburg; Ingolstadt; Eintracht Braunschweig; Elversberg; Osnabrück; Preußen Münster; Alemannia Aachen; Carl Zeiss Jena; Lokomotive Leipzig; Dynamo Berlin; Rot-Weiss Essen; Saarbrücken; Uerdingen; Waldhof Mannheim; Kickers Offenbach; Ulm; Jahn Regensburg; Sandhausen; Würzburger Kickers; Unterhaching; Marselha; Dijon; Amiens; Valenciennes; Sedan; Cannes; Évian; Nîmes; Rouen; Laval; Le Mans; Grenoble; Châteauroux; Gueugnon; Niort; Sète; Matra Racing; Istres; Arles-Avignon; Rodez; Annecy; Dunkerque; Quevilly; Martigues
+mx_time_espanha
++e Racing de Ferrol; Real Unión de Irún; Badajoz; Llagostera; Alcoyano; Unionistas; Antequera; Sant Andreu; Avilés; Zamora
+mx_time_inglaterra
++e Stoke; Swansea; Cardiff; Hull; Birmingham; Derby; Coventry City; Preston; Oldham; Bradford; MK Dons; Milton Keynes Dons; Plymouth; Oxford; Swindon; Wrexham; Lincoln; Exeter; Crewe; Tranmere; Stockport County; Stockport; Wycombe; Burton; Fleetwood; Accrington; Colchester; Mansfield; Shrewsbury; Carlisle; Grimsby; Doncaster; Darlington; York City; Yeovil; Crawley Town; Crawley; Salford; Newport County; Newport; Cheltenham Town; Southend; Macclesfield; Sheffield FC; Wanderers; Old Etonians
+mx_time_italia
++e Chievo Verona; Entella; Savona; Casale; Sampierdarenese; Lanciano; Akragas; Siracusa; Albinoleffe; Gallipoli; Portogruaro; Castel di Sangro; Massese; Giana Erminio; Renate; Cavese; Barletta
+es_pilotosf1
++e Ollie Bearman; Guanyu Zhou; Pedro Paulo Diniz; Alex Dias Ribeiro; Nano da Silva Ramos; John Watson|Watson; Esteban Gutiérrez; Daniil Kvyat|Kvyat; Alex Zanardi; Jean-Pierre Beltoise; Prince Bira; Johnny Dumfries; Ricardo Londoño
+nobel
++e Lord Rayleigh; Van der Waals; Wien; Kamerlingh Onnes; Von Laue; Bragg; Richardson; Hess; Rabi; Lamb; Yang; Lee; Néel; Cooper; Ting; Van Vleck; Van der Meer; Von Klitzing; Müller; Paul; Tsui; Davis; Hall; Fert; Kao; Smith; Geim; Metchnikoff; Szent-Györgyi; Egas Moniz; Krebs; Rous; Wald; Katz; Porter; De Duve; Brown; Fischer; Hunt; Fire; Zur Hausen; Hoffmann; Ohsumi; Rice; Van 't Hoff; Richards; Semenov; Todd; Berg; Klug; Cram; Lehn; Olah; Curl; Skou; Fenn; Agre; Rose; Ertl; Heck; Hell; List; Brus; Kahneman; Krugman; Stiglitz; Amartya Sen; Milton Friedman; John Nash; Hayek; Elinor Ostrom; Esther Duflo; Claudia Goldin; Daron Acemoglu; Abhijit Banerjee; Michael Kremer; Ben Bernanke; Herbert Simon; Coase; Modigliani; Solow; Arrow; Hicks; Leontief; Philippe Aghion; Peter Howitt; Joel Mokyr
+mx_arma_medieval
++r Flecha; Faca; Martelo; Bastão
++e Porrete; Foice; Espada bastarda; Espada longa; Espada curta; Machado de guerra; Óleo fervente; Chicote; Rede; Tacape; Borduna; Broquel; Canhão; Lança de justa
++m Bisarma; Sax; Estilete; Francisca; Labrys; Corseque; Chuço; Manopla; Colubrina; Escorpião; Tonfa; Bidente; Cestus; Gastraphetes; Bardiche; Poleaxe; Ranseur; Spetum
++u Epieu; Falárica; Soliferrum; Hwacha; Ballock; Khukuri; Bhuj; Maduvu; Pata; Culverina; Falconete
+mx_barco
++r Barco
++e Prancha; Torpedeiro; Lancha torpedeira; Lancha patrulha; Catraia; Igara; Escaler; Barco rabelo; Galeota; Dingue; Lancha escolar; Jet boat; Esquife
++m Dau; Galeaça; Sumaca; Outrigger; Double skiff; Single skiff; Ketch; Sloop; Cúter; Yawl; Iate de regata; Sharpie; Snipe; Hobie Cat; Tornado; Finn; Vaporetto; Polaca; Canhoneira; Navio caça-minas; Navio-patrulha; Caça-minas; Navio frigorífico; Rebocador de alto-mar; FPSO; Bianca; Bajara; Regatão; Alvarenga
++u Pentecôntero; Liburna; Dromon; Pinque; Charrua; Penteconter; Falucho; Vigilenga; Ubá de casca; Cutter; Pram; Punt; Umiaque; Balandra
+mx_cargo
++e Deputado distrital; Ministro da Fazenda; Ministro da Saúde; Ministro da Educação; Ministro da Justiça; Ministro da Defesa; Ministro das Relações Exteriores; Ministro da Casa Civil; Presidente da República; Líder da oposição; Secretário de Estado; Secretário municipal; Secretário de Educação; Secretário de Saúde; Secretário de Segurança; Diplomata; Assessor; Assessor parlamentar; Chefe de gabinete; Suplente; Suplente de senador; Interventor; Procurador-geral da República; Advogado-geral da União; Presidente do Banco Central; Primeira-dama; Relator; Conselheiro; Porta-voz; Eurodeputado; Parlamentar; Congressista; Parlamentar do Mercosul; Monarca; Kaiser; Xeique
++m Alcaide; Ministro sem pasta; Lorde; Líder da minoria; Líder da maioria; Corregedor; Primeiro-secretário; Capitão donatário; Donatário; Burgomestre; Aiatolá; Líder supremo; Presidente do Conselho Europeu; Comissário europeu; Secretário-geral do Partido Comunista; Secretário do Tesouro; Subsecretário; Ministro da Economia; Ministro do Planejamento; Ministro da Agricultura; Ministro do Meio Ambiente; Ministro dos Transportes; Ministro das Comunicações; Ministro da Cultura; Ministro do Esporte; Ministro do Trabalho; Ministro da Previdência; Ministro do Turismo; Ministro de Minas e Energia; Ministro das Cidades; Ministra da Mulher; Ministro da Igualdade Racial; Ministra dos Povos Indígenas; Presidente do partido; Governador colonial
++u Landammann; Lagman; Paxá; Bei; Quediva; Margrave; Landgrave; Hetman; Stadtholder; Marajá; Nizam; Tenno; Rajá; Curaca; Tlatoani; Basileu; Prefeito do pretório; Procurador romano
+mx_cobertura
++e Amendoim triturado; Farofa de amendoim; Farofa doce; Beijinho; Flocos de arroz; Chocoball; Chocolate ao leite; Creme de Ninho; Canudinho; Biscoito wafer; Ouro Branco; Calda de uva; Calda de menta; Calda de framboesa; Calda de maracujá; Calda de frutas vermelhas; Calda de limão; Frutas vermelhas; Blueberry; Farinha de tapioca; Tapioca; Whey protein; Fini; Chocolate derretido; Casquinha de chocolate; Cobertura de caramelo; Caramelo salgado; Creme de pistache; Bombom; Stikadinho; Lacta; Charge; Prestígio; Gelatina; Goiabada; Cereal; Neston; Camarão; Peixe frito; Charque
++m Mucilon; Xerém; Pé de moleque; Suspiro; Merengue; Sprinkles; Hot fudge; Farinha d'água; Melaço; Xarope de bordo; Nibs de cacau; Cacau em pó; Amarena; Physalis; Lichia; Maçã; Pêssego em calda; Ameixa em calda; Passas; Uva-passa; Gergelim; Semente de abóbora; Spirulina; Canela; Flor de sal; Praliné; Crocante de castanha; Crocante; Dulce de leche; Stroopwafel; Biscoff; Cobertura mágica
++u Mochi; Popping boba; Matcha em pó; Pretzel; Baru; Bacuri; Licuri; Pirarucu
+mx_com_alho_cebola
++r Farofa; Churrasco; Carne moída; Frango assado
++e Bife à cavalo; Frango a passarinho; Espaguete alho e óleo; Hambúrguer; Hambúrguer com cebola caramelizada; Carne de panela; Vatapá; Bobó de camarão; Caldo de feijão; Canja; Tutu de feijão; Feijão tropeiro; Baião de dois; Arroz de carreteiro; Galinhada; Molho à campanha; Lasanha; Pizza de calabresa; Linguiça; Picadinho; Carne louca; Rosbife; Peixe frito; Bacalhau; Sopa; Caldo verde; Quibe; Esfiha; Falafel; Tabule; Ceviche; Shimeji; Risoto; Coxinha; Empadão; Quiche de cebola; Acarajé; Caruru; Blooming onion; Cebola em conserva; Carne de sol; Escondidinho; Mocotó; Dobradinha; Rabada
++m Buchada; Sarapatel; Skordalia; Sofrito; Paella; Fajita; Cochinita pibil; Bagna cauda; Focaccia de cebola; Flammkuchen; Zwiebelkuchen; Pissaladière; Boeuf bourguignon; Ratatouille; Coq au vin; Açorda alentejana; Alheira; Amêijoas à Bulhão Pato; Bacalhau à Brás; Bacalhau com natas; Polvo à lagareiro; Bitoque; Tortilha espanhola; Gambas al ajillo; Adobo; Mjadra; Mujaddara; Arroz com lentilha; Dal; Dal tadka; Bhaji; Onion bhaji; Pakora; Samosa; Naan de alho; Biryani; Tikka masala; Vindaloo; Rendang; Goulash; Molho barbecue; Arroz biro-biro; Molho tártaro; Bolinho de cebola; Okonomiyaki; Gyudon; Frango com quarenta dentes de alho
++u Persillade; Gremolata; Agliata; Mojo; Mojo cubano; Mojo de ajo; Aligot; Cebiche; Doro wat; Yassa; Jollof; Cepelinai; Sauce soubise; Soubise; Česnečka; Mechouia; Shakshuka; Calçots; Calçotada
+mx_com_arroz
++r Strogonoff com arroz
++e Arroz com lentilha; Arroz com frango; Arroz chop suey; Arroz chinês; Chahan; Arroz de braga; Arroz de coco; Arroz de alho; Arroz de cabidela; Galinha à cabidela; Arroz de tomate; Arroz de forno com presunto; Arroz piamontese; Arroz temperado; Maria Isabel; Arroz Maria Isabel; Mexidão; Mexido; Virado; Pimentão recheado; Curry; Arroz de hauçá; Arroz cateto; Arroz de suã; Macarrão de arroz; Oyakodon; Omurice; Tteokbokki; Burrito; Moros y cristianos; Salada de arroz; Risoto de funghi; Risoto à milanesa; Creme de arroz; Horchata; Nasi goreng; Congee; Dolma; Musubi; Poke; Tempurá; Chirashi
++m Kedgeree; Tahchin; Tahdig; Kateh; Kabsa; Mansaf; Maqluba; Mujaddara; Koshari; Khichdi; Idli; Dosa; Puto; Bibingka; Lontong; Ketupat; Nasi lemak; Khao pad; Khao niao mamuang; Manga com arroz; Sticky rice; Juk; Bánh chưng; Bánh xèo; Tamago kake gohan; Ochazuke; Okayu; Zosui; Takikomi gohan; Sekihan; Dango; Daifuku; Jollof; Thieboudienne; Waakye; Mpunga; Arroz al horno; Arroz a banda; Arroz con gandules; Arroz congrí; Congrí; Tacu tacu; Casado; Risi e bisi; Supplì; Sartù; Tiella; Rijsttafel; Sarma; Lugaw; Arroz caldo; Dirty rice; Hoppin' John; Arroz de sarrabulho; Morcela de arroz
++u Plov; Polow; Kiribath; Appam; Pongal; Puttu; Suman; Tangyuan; Zongzi; Lemang; Khanom krok; Tuwo shinkafa; Ofada; Omo tuo; Riisipiirakka; Riisipuuro; Karjalanpiirakka; Teurgoule
+mx_com_leite
++r Bolo; Chocolate
++e Iogurte grego; Chantilly; Ricota; Cream cheese; Mussarela; Pão de queijo; Rosquinha de leite; Bolacha de leite; Manjar branco; Curau de milho; Pamonha; Ambrosia; Queijadinha; Creme de confeiteiro; Strogonoff; Toddy; Leite de onça; Smoothie; Macchiato; Rosca; Pão de forma; Bala toffee; Caramelo; Doce de abóbora com leite; Cereal; Açaí com leite; Petit Suisse; Farinha láctea; Gelatina de leite; Gelatina colorida; Bem-casado; Chocolate branco; Fondue; Tres leches; Bolo três leites; Pão doce; Bolo de fubá cremoso; Nhoque; Suflê; Quiche; Omelete; Churros; Torta holandesa; Leite achocolatado
++m Coalho; Queijo coalho; Lassi; Labneh; Chancliche; Ayran; Kumis; Skyr; Whey protein; Leite-creme; Pastel de nata; Pudim abade de Priscos; Sericaia; Natilla; Natillas; Crema catalana; Torrijas; Alfajor; Dulce de leche; Cajeta; Arequipe; Manjar blanco; Leite queimado; Leite frito; Leche frita; Gulab jamun; Rasgulla; Ras malai; Barfi; Kulfi; Kheer; Rabri; Paneer; Ghee; Clotted cream; Buttermilk; Custard; Clam chowder; Mac and cheese; Biscuits and gravy; Ovomaltine; Horlicks; Milo; Atole; Champurrado; Semifreddo; Dondurma; Affogato; Ganache; Bavaroise; Blancmange; Junket; Chá com leite; Cartola; Bolo de rolo; Bolo Souza Leão
++u Airag; Koumiss; Kashk; Brunost; Viili; Filmjölk; Basundi; Shrikhand; Payasam; Muhallebi; Malabi; Sütlaç; Kazandibi; Chhurpi; Smântână; Suero costeño
+mx_com_peixe
++r Isca de peixe
++e Caruru; Acarajé; Torta de sardinha; Torta de atum; Macarrão com atum; Peixada; Peixe na brasa; Peixe na folha de bananeira; Tilápia frita; Lula recheada; Polvo à vinagrete; Mariscada; Caldo de sururu; Caldo de piranha; Sopa de peixe; Escabeche; Sardinha assada; Bacalhau gratinado; Bacalhau à Zé do Pipo; Arroz de camarão; Empada de camarão; Pizza de atum; Pizza de aliche; Pizza de sardinha; Coxinha de camarão; Quiche de salmão; Salmão com molho de maracujá; Hossomaki; Yakissoba de camarão; Hot filadélfia; Tambaqui assado; Costela de tambaqui; Damorida; Caranguejo toc-toc; Lagosta ao Thermidor; Ostras gratinadas; Espaguete ao vôngole; Camarão internacional; Camarão à paulista; Peixe à delícia; Hambúrguer de salmão; Cação ensopado; Xinxim
++m Azul-marinho; Mojica; Mojica de pintado; Ventrecha de pacu; Tainha na telha; Tainha recheada; Berbigão; Pastel de berbigão; Frigideira de siri; Torta capixaba; Cataplana; Amêijoas à Bulhão Pato; Açorda de marisco; Pataniscas; Pataniscas de bacalhau; Punheta de bacalhau; Bacalhau espiritual; Caldeirada de enguias; Arroz de lingueirão; Percebes; Pulpo a la gallega; Boquerones; Gambas al ajillo; Marmitako; Fideuá; Gravlax; Lutefisk; Surströmming; Smørrebrød; Rollmops; Kedgeree; Clam chowder; Jambalaya; Gumbo; Lobster roll; Crab cake; Po' boy; Takoyaki; Okonomiyaki; Unagi; Unadon; Chirashi; Tartar de atum; Carpaccio de salmão; Tiradito; Leche de tigre; Tom yum; Pad thai; Laksa; Moules frites; Coquilles Saint-Jacques; Vieiras; Espaguete ao nero di seppia; Fritto misto; Baccalà; Esqueixada; Brandade; Quenelle
++u Hákarl; Plokkfiskur; Ukha; Kokotxas; Sarde in beccafico; Cacciucco; Waterzooi; Stargazy pie; Cullen skink; Arbroath smokie; Cha ca; Otak-otak; Mohinga; Fugu; Fafaru; Kokoda; Poisson cru; Thieboudienne; Escovitch; Ackee and saltfish; Calulu
+mx_ciencia_conceito
++r Genética
++e Matéria; Íon; Óxido; Ligação iônica; Ligação covalente; Ribossomo; Membrana plasmática; Cloroplasto; Vacúolo; Complexo de Golgi; Lisossomo; Citoplasma; Difusão; Respiração celular; Fermentação; RNA; Proteína; Enzima; Mutação; Adaptação; Nicho ecológico; Parasitismo; Comensalismo; Predatismo; Camadas da Terra; Resistência; Tensão; Sublimação; Estados físicos da matéria; Substância; Solubilidade; Decantação; Filtração; Destilação; Tecido; Órgão; Hormônio; Neurônio; Sinapse; Metabolismo; Biodiversidade; População; Comunidade; Biosfera; Atmosfera; Hidrosfera; Litosfera; Polinização; Germinação; Reprodução; Fecundação; Leis de Newton; Lei de Ohm; Relatividade; Alelo; Genótipo; Fenótipo; Taxonomia; Reino
++m Entalpia; Catalisador; Eletrólise; Eletronegatividade; Valência; Alotropia; Estequiometria; Oxidação; Redução; Oxirredução; Cinética; Empuxo; Impulso; Quantidade de movimento; Torque; Momento; Movimento uniforme; MRU; MRUV; Queda livre; Energia cinética; Energia potencial; Efeito Doppler; Difração; Ressonância; Indução eletromagnética; Capacitância; Meia-vida; Radioatividade; Fissão nuclear; Fusão nuclear; Dualidade onda-partícula; Isomeria; Polímero; Hidrocarboneto; Titulação; Tampão; Glicólise; Ciclo de Krebs; Fosforilação oxidativa; Quimiossíntese; Transcrição; Códon; Epigenética; Filogenia; Homologia; Especiação; Deriva genética; Ontogenia; Eutrofização; Bioacumulação; Sucessão ecológica; Biomassa; Inquilinismo; Esclavagismo; Amensalismo; Apoptose; Tropismo; Fototropismo; Geotropismo
++u Amplexo; Partenogênese; Endossimbiose; Heterose; Epistasia; Pleiotropia; Azeotropia; Tonoscopia; Ebulioscopia; Crioscopia; Osmometria; Ozonólise; Hibridização; Tautomeria; Racemização; Piezoeletricidade; Histerese; Viscosidade; Capilaridade; Tensão superficial; Isobárica; Isocórica; Precessão; Coriolis; Quimiotaxia; Tigmotropismo; Protocooperação; Biomagnificação
+mx_composto
++e HCN; Cianeto de potássio; SO3; Óxido nítrico; NO; CaO; NaClO; Fe2O3; Magnetita; ZnO; CuSO4; Sulfato de alumínio; Sulfato de sódio; AgNO3; Nitrito de sódio; Cloreto de magnésio; Isopropanol; Propanona; Éter etílico; Acetato de etila; Cocaína; Dopamina; Serotonina; Testosterona; Hidróxido de amônio; Hidreto de lítio
++m Fosfina; Silano; Arsina; Ácido clórico; Ácido hipocloroso; HBr; Ácido iodídrico; HI; Ácido nitroso; Hidrazina; Cromato de potássio; Hexafluoreto de urânio; Tetróxido de ósmio; Pentóxido de fósforo; P2O5; Trióxido de arsênio; Sulfato de bário; Cloreto de prata; AgCl; Iodeto de prata; Cloreto férrico; FeCl3; Tetraborato de sódio; Escatol; Cadaverina; Putrescina; Triclosan; EDTA; Dimetilsulfóxido; DMSO; Tetrahidrofurano; THF; Antraceno; Ácido fumárico; Ácido palmítico; Ácido kójico
++u Ferrocianeto de potássio; Azul da Prússia; Ácido triflico; Heptafluoreto de iodo; Nitreto de titânio; Fulminato de mercúrio; Calomelano; Cinábrio; Cloreto de tionila; Pentacloreto de fósforo; Diazometano; Ferroceno
+mx_delegacia_tribunal
++r Mesa; Cadeira
++e Papel; Arquivo; Impressora; Uniforme; Prisão; Carceragem; Foto; Inquérito; Denúncia; Flagrante; Vade Mecum; Banco; Bancos; Crucifixo; Estátua da Justiça; Balança da justiça; Desembargador; Procurador; Estagiário; Detector de metais; Câmera de segurança; Microfone; Plantonista; Recepção; Sala de espera; Balcão; Laudo; Dinheiro apreendido; Cofre; Coldre; Giroflex; Mural de procurados; Bebedouro; Sofá; Quadro; Relógio; Armário; Gaveta; Ventilador; Ar-condicionado; Banheiro; Acareação; Exame de corpo de delito; Conselho de sentença; Assistente de acusação; Plenário; Papiloscopista
++m Livro de ocorrências; Termo circunstanciado; Sala secreta; Urna do júri; Capa preta; Autos; Comarca; Fórum; Fichário; Alvará; Alvará de soltura; Petição; Procuração; Agente penitenciário; Escrivaninha; Agente; Jornalista; Intérprete; Psicólogo; Oitiva; Saco de evidências; Luminol; Câmera para foto de identificação; Régua de altura; Extintor; Sirene
++u Parlatório; Malhete; Tabelião; Perito criminal; Ata; Edital; Leiloeiro
+mx_economia
++r Dívida; Salário; Dólar; Investimento; Crédito; Mercado; Banco
++e Oferta; Demanda; Juros compostos; Renda; Renda fixa; Renda variável; Capital; Custo; Preço; Consumo; Truste; Holding; Concorrência; Tributo; ICMS; IPI; Imposto de renda; Orçamento; Receita; Despesa; Subsídio; Protecionismo; Estatização; Austeridade; Dividendo; Dividendos; Ativo; Passivo; Patrimônio; Liquidez; Risco; Especulação; Tesouro Direto; Título público; CDB; CDI; LCI; Fundo imobiliário; Criptomoeda; Bitcoin; Inadimplência; Falência; Produtividade; Escassez; Macroeconomia; Microeconomia; Neoliberalismo; Reserva de mercado; Teto de gastos; Reforma tributária; Lastro; Padrão-ouro; Risco-país; Banco Central; Copom; FMI; Inflação de demanda; Depressão; Desenvolvimento; Crescimento econômico; Desigualdade; Índice de Gini; Embargo; Bloco econômico; Mercosul; Mercado financeiro; Empréstimo; Financiamento
++m Custo fixo; Custo variável; Bens substitutos; Bens complementares; Vantagem absoluta; Excedente do consumidor; Balança de pagamentos; Multiplicador monetário; Compulsório; Depósito compulsório; Open market; Índice Big Mac; Swap cambial; Carry trade; Ibovespa; IPO; Blue chip; Dow Jones; Nasdaq; Short selling; Venda a descoberto; Alavancagem; Arbitragem; Benchmark; Duration; Debênture; Correção monetária; Indexação; Dolarização; Crowding out; Fisiocracia; Malthusianismo; Marginalismo; Escola austríaca; Escola de Chicago; Neokeynesianismo; Heterodoxia; Desenvolvimentismo; Shrinkflation; Reduflação; Skimpflation; Deadweight loss; Barreira de entrada; Preço-teto; Free rider
++u Efeito Fisher; Efeito Tequila; Imposto de Pigou; Taxa Tobin; Teorema de Coase; Trilema de Triffin; Paradoxo de Leontief; Q de Tobin; Isoquanta; Caixa de Edgeworth; Rent seeking
+mx_emissora
++r RedeTV
++e Globoplay Novelas; Gloobinho; Off|Canal Off; Terra Viva; TV Aparecida|Rede Aparecida; RIT|RIT TV; Boas Novas; Novo Tempo|TV Novo Tempo; RPC; NSC TV; TV Globo Minas; TV Jornal; NBR; Canal Gov; Rede Minas; Rá-Tim-Bum (canal)|TV Ratimbum|TV Rá-Tim-Bum; Canal 21|Rede 21; CNT|Rede CNT; Record|TV Record; Rede OM|OM; Jovem Pan News; SBT News; Times Brasil; BM&C News; Discovery Turbo; Discovery Science; Discovery World; Investigação Discovery; ID; Nat Geo Wild; H2; Sony Channel; Sony|Canal Sony; TNT Séries; TNT Novelas; TBS; HBO Max; HBO 2; Star Life; ESPN 2; Paramount Channel; VH1; BET; Bis|Canal Bis; Disney Junior; Shoptime; Polishop; Canal do Boi; Canal Rural; AgroMais; Fish TV; Music Box Brazil; Travel Box Brazil; Sexy Hot; Playboy TV; The CW|CW; CNBC; Showtime; Starz; AMC; Hallmark Channel; Bravo; USA Network; TV Azteca|Azteca; El Trece; Canal 13; América TV; TV Pública; Caracol|Caracol TV; RCN; Telesur; Globovisión; TVN; Chilevisión; América Televisión; Latina; Ecuavisa; Teletica; SIC; TVI; CNN Portugal; RTVE; Antena 3; Telecinco; La Sexta; Rai Uno; Mediaset; Canale 5; TF1; Canal+; M6; Arte; ZDF; ARD; RTL; ProSieben; Sat.1; Deutsche Welle; ITV; Channel 4; Channel 5; Sky; BBC One; BBC News; Eurosport; RT; Russia Today; TV Tokyo; Fuji TV; TV Asahi; Nippon TV; MBC; JTBC; CCTV; CGTN; Hunan TV; TVB; ABS-CBN; GMA; Zee TV; Star Plus; Sun TV; TRT; ATV; Show TV; Kanal D; ABC Australia; SABC; TPA; STV; Miramar|TV Miramar; TVM
++m Shop Tour; TV Corcovado; TV Curitiba; Amazon Sat; TV Encontro das Águas; A Crítica; TV A Crítica; TV Meio Norte|Meio Norte; TV Pajuçara; TV Atalaia; TV Aratu; TV Alterosa|Alterosa; TV Vitória; TV Morena; TV Centro América; TV Cabo Branco; Rede Massa; RICtv; RIC TV; TV Iguaçu; TV Pampa; TV Guaíba; Eurochannel; TruTV; Speed Channel; Esporte Interativo; Casa Club TV; Cosmopolitan TV; Climatempo|TV Climatempo
+mx_empresa_tec
++r X
++e ZTE; Autodesk; GitHub; GitLab; Booking; PicPay; PagSeguro; PagBank; Mercado Pago; C6 Bank; Banco Inter; Locaweb; UOL; Globo.com; Multi; Philco; Elgin; Stefanini; CI&T; Tivit; Movile; 99; Loggi; QuintoAndar; Creditas; VTEX; RD Station; Resultados Digitais; Hotmart; Gympass; Wellhub; Wildlife; Wildlife Studios; Roblox; Bandai Namco; Konami; Capcom; Square Enix; MSI; Gigabyte; Brother; HyperX; Redragon; Crucial; Beats; Alcatel; Ericsson; Sony Ericsson; DeepSeek; Mistral AI; Perplexity; Midjourney; Stability AI; Hugging Face; Cohere; Scale AI; Etsy; eBay; Opera; Snap; Snapchat; Pinterest; Reddit; LinkedIn; Discord; Telegram; WhatsApp; Instagram; YouTube; Twitch; Kwai; Lyft; DoorDash; Didi; Grab; Starlink; Blue Origin; Waymo; Boston Dynamics; iRobot; Coinbase; Binance; Robinhood; Symantec; Check Point
++m Tandy; eMachines; SGI; Sun; NCR; Data General; Osborne; Kaypro; Raspberry Pi; Arduino; Lotus; Borland; Corel; WordPerfect; Macromedia; Lycos; AltaVista; GeoCities; RealNetworks; 3dfx; ATI; Matrox; Cyrix; Transmeta; Zilog; Fairchild; Rambus; Lam Research; Applied Materials; KLA; Tokyo Electron; Renesas; Marvell; Analog Devices; ServiceNow; Workday; Splunk; MongoDB; Datadog; Elastic; HashiCorp; Confluent; Infosys; Wipro; Tata Consultancy Services; HCL; Cognizant; Capgemini; Accenture; Atos; Dassault Systèmes; Microdigital; Tectoy; Dynacom; Semp Toshiba; Linx; Sinqia; Zup; Softplan; Senior; Senior Sistemas; Conta Azul; Omie; Nuvemshop; Sankhya; Neoway; Ebanx; Kyndryl; Nothing; Fairphone; Yandex; VK; Mail.ru; JetBrains; ABBYY; Naver; Kakao; NCSoft; Nexon; Krafton; Garena; Sea Limited; Shopee
++u Nixdorf; Ferranti; Zuse KG; Apollo Computer; NeXT; General Magic; Symbolics; Elo7; Polivox
+mx_escola_samba
++e Padre Miguel; Mocidade Independente de Padre Miguel; Beija-Flor de Nilópolis; Vila Maria; Terceiro Milênio; Acadêmicos do Tucuruvi; Tucuruvi; Renascer de Jacarepaguá; Vigário Geral; União de Maricá; Botafogo Samba Clube; Alegria da Zona Sul; Tupy de Brás de Pina; Torcida Jovem; Dom Bosco; Dragões; Independente
++m Engenho da Rainha; Arrastão de Cascadura; Unidos da Vila Kennedy; Leão de Nova Iguaçu; Sereno de Campo Grande; Curicica; União do Parque Curicica; Favo de Acari; Unidos de Vila Santa Tereza; Acadêmicos do Sossego; Acadêmicos do Engenho da Rainha; Acadêmicos da Abolição; Combinado do Amor; MUG; Mocidade Unida da Glória; Unidos de Jucutuquara; Independente de Boa Vista; Piedade; Estado Maior da Restinga; Império da Zona Norte; Acadêmicos de Gravataí; Imperatriz Dona Leopoldina; Reino Unido da Liberdade; Aparecida; Vitória Régia; Unidos do Alvorada; Rancho Não Posso Me Amofiná; Quem São Eles; X-9 Pioneira; União Imperial; Prova de Fogo; Unidos de São Lucas
+mx_espaco
++r Lua; Sol; Marte; Terra; Estrela; Saturno; Júpiter; Vênus; Planeta; Astronauta; Foguete; Cometa; Asteroide; Meteoro; Satélite; Buraco negro; Galáxia; Via Láctea; Nave espacial; Netuno; Urano; Mercúrio; Plutão
++e Meteorito; Constelação; Cruzeiro do Sul; Nebulosa; Supernova; Estrela cadente; Estação espacial; Sonda; Sonda espacial; Rover; Módulo lunar; Traje espacial; Lixo espacial; Poeira cósmica; Poeira; Gás; Andrômeda; Quasar; Pulsar; Anã branca; Anã vermelha; Anã marrom; Gigante vermelha; Estrela de nêutrons; Matéria escura; Energia escura; Vácuo; Anéis de Saturno; Cinturão de asteroides; Cinturão de Kuiper; Nuvem de Oort; Exoplaneta; Planeta anão; Ceres; Éris; Haumea; Makemake; Sedna; Europa; Titã; Io; Ganimedes; Calisto; Encélado; Tritão; Fobos; Deimos; Caronte; Miranda; Oberon; Titânia; Sistema solar; Universo; Órbita; Eclipse; Raio cósmico; Radiação; Vento solar; Cometa Halley; Halley; Sirius; Betelgeuse; Alpha Centauri; Próxima Centauri; Polaris; Antares; Rigel; Três Marias; Órion; Ursa Maior; Pilares da Criação; Nebulosa de Órion; Nebulosa do Caranguejo; Buraco de minhoca; Ovni; ET; Alienígena; Gravidade zero; Hidrogênio; Hélio; Tesla Roadster; Super-Terra; Aglomerado
++m Magnetar; Blazar; Hipernova; Nebulosa planetária; Aglomerado globular; Plêiades; Hyades; Nuvem de Magalhães; Grande Nuvem de Magalhães; Galáxia do Triângulo; Galáxia do Sombreiro; Sagittarius A*; Sagitário A*; Cygnus X-1; M87; Oumuamua; Apófis; Bennu; Ryugu; Vesta; Palas; Itokawa; Chicxulub; Quíron; Heliosfera; Heliopausa; Protoestrela; Disco de acreção; Planeta errante; Radiação cósmica de fundo; Onda gravitacional; Neutrino; TRAPPIST-1; Kepler-22b; Kepler-452b; Proxima b; Aldebaran; Arcturus; Canopus; Laniakea; Grande Atrator; Grande Muralha; Ponto de Lagrange; Cinturão de Van Allen
++u Quaoar; Orcus; Gonggong; Arrokoth; Hale-Bopp; Shoemaker-Levy 9; 67P; Borisov; TON 618; UY Scuti; Estrela de Wolf-Rayet; Eta Carinae; Magnetosfera; Vazio de Boötes; Buraco branco; Blitzar; Estrela de quarks; Quilonova
+mx_espaco_coisa
++r Nave espacial; Telescópio; Terra; Marte; Alienígena; Saturno; Júpiter
++e Sonda espacial; Rover; Traje espacial; Capacete; Poeira estelar; Vênus; Mercúrio; Urano; Netuno; Anéis; Cratera; Órbita; Gravidade; Gravidade zero; James Webb; Lua cheia; Antena; Painel solar; Módulo lunar; Ônibus espacial; Lançador; Base lunar; Bandeira na Lua; Bandeira; Radiação; Poeira; Gelo; Rocha; Rochas; Escuridão; Silêncio; NASA; SpaceX; Astronomia; Cosmonauta; Neil Armstrong; Comida desidratada; Universo; Sistema solar; Cruzeiro do Sul; Hidrogênio; Hélio
++m Protoestrela; Coroa solar; Heliosfera; Voyager; Sputnik; Curiosity; Perseverance; Tiangong; Tesla Roadster; Disco de ouro; Retropropulsor; Escudo térmico; Cápsula; Cápsula espacial; Braço robótico; CubeSat; Tardígrado; Regolito
++u Planeta errante; Neutrino; Vesta; Magnetosfera
+mx_estrela
++e Rubídea; Pálida; Intrometida; Saiph
++m Adhara; Alphard; Alkaid; Megrez; Phecda; Mirfak; Alpheratz; Mirach; Almach; Caph; Rasalhague; Eltanin; Kochab; Albireo; Sadr; Vindemiatrix; Zubeneschamali; Nunki; Kaus Australis; Electra; Maia; Atlas; Pleione; Merope; Taygeta; Menkar; Hamal; Diphda; Ankaa; Peacock; Atria; Avior; Miaplacidus; Wezen; Aludra; Mirzam; Markab; Scheat; Algenib; Enif; Rigil Kentaurus; Toliman; 51 Pegasi; Gliese 581; Cor Caroli; Alphecca; Sadalmelik; Deneb Algedi; Elnath; Suhail; Naos; Regor; Sargas; Dschubba; Graffias; Lesath; Unukalhai; Kaffaljidhma
++u Ruchbah; Segin; Mu Cephei; Estrela Granada; WOH G64; KY Cygni; Muphrid; Seginus; Nekkar; Porrima; Zavijava; Algieba; Zosma; Chertan; Acubens; Asellus Borealis; Menkalinan; Haedus; Hassaleh; Propus; Tejat; Mebsuta; Alhena; Wasat; Gomeisa; Luyten; Ross 128; Lalande 21185; Teegarden; Kapteyn; Groombridge 34; Van Maanen; Achird; Zaurak; Cursa; Arneb; Nihal; Phact; Furud; Tureis; Muscida; Talitha; Tania Borealis; Alula Australis; Rastaban; Edasich; Alderamin; Errai; Sulafat; Sheliak; Alshain; Sualocin; Rotanev; Homam; Matar; Biham; Skat; Nashira; Dabih; Algedi; Ascella; Rukbat
+mx_extensao
++e .cs; .mpeg; .mpg; .m4v; .wma; .cmd; .cfg; .bak; .tmp; .db; .ods; .odp; .jsp; .asp; .aspx; .jsx; .tsx; .vue; .rb; .go; .rs; .swift; .kt; .r; .lua; .pl; .vbs; .ps1; .toml; .env; .sub; .woff; .woff2; .eot; .fnt; .fon; .class; .app; .pkg; .cr2; .nef; .dng; .indd; .cdr; .dxf; .skp; .3ds; .rvt; .step; .gcode; .fla; .aep; .prproj; .xd; .fig; .sketch; .ics; .eml; .msg; .pst; .vcf; .key; .pages; .pub; .mdb; .accdb; .xlsm; .xlsb; .docm; .pps; .ppsx; .dot; .dotx; .xps; .djvu; .cbr; .azw; .azw3; .m3u; .m3u8; .pls; .vob; .ifo; .rm; .rmvb
++m .asf; .amr; .aiff; .aif; .ape; .mka; .cue; .bin; .nrg; .vhd; .ova; .vdi; .tgz; .bz2; .xz; .ace; .arj; .lzh; .reg; .inf; .cur; .ani; .scr; .hlp; .chm; .drv; .ocx; .cpl; .sav; .smc; .nds; .cia; .xci; .nsp; .lock; .patch; .diff; .conf; .plist; .crt; .cer; .pem; .pfx; .p12; .gpg; .scss; .sass; .less; .map; .dart; .scala; .clj; .ex; .erl; .hs; .f90; .asm; .h; .hpp; .m; .mat; .rdata; .sas; .dta; .parquet; .avro; .feather; .h5; .pkl; .npy; .tex; .bib; .cls; .ott; .odg; .tga; .pcx; .emf; .wmf; .hdr; .exr; .dds; .jfif; .avif; .heif; .arw; .orf; .rw2; .ply; .dae; .gltf; .glb; .usdz; .kml; .kmz; .gpx; .shp; .geojson; .sqlite; .sqlite3; .dbf; .frm; .gdoc; .gsheet; .crx; .xpi; .crdownload; .htaccess; .gitignore; .pas; .dpr; .bas; .vb; .cob; .cbl; .scm; .jl; .nim; .zig; .sol; .gd; .unity; .uasset; .pak; .wad; .vpk; .mcworld; .osu; .osz; .cdg; .gp5; .mscz; .sib; .als; .flp; .logic; .veg; .kdenlive; .mpp; .one; .vsd; .vsdx
++u .xcodeproj; .sln; .csproj; .pdb; .so; .dylib; .elf; .lib; .tres; .tscn; .jks; .aab; .obb; .dex; .smali; .mxf; .r3d; .braw; .ofx
+mx_fabrica_tem
++r Patrão; Chefe; Trabalhador
++e Esteira rolante; Bota; EPI; Cartão de ponto; Pallet; Carrinho; Rótulo; Aço; Plástico; Ferro; Metal; Tecido; Energia; Eletricidade; Painel elétrico; Quadro de energia; Gerador; Alarme; Técnico de segurança; Encarregado; Metalúrgico; Operador de máquina; Cozinheiro; Dono; Estagiário; Aprendiz; Café; Computador; Balança; Tubo; Compressor; Bomba; Manômetro; Ventilador; Exaustor; Lixo; Poluição; Resíduo; Inspetor; Produção; Escada; Andaime; Portão; Jaleco
++m Fresadora; CNC; Torno CNC; Injetora; Extrusora; Molde; Ferramentaria; Expedição; Reator; Misturador; Centrífuga; Braço robótico; Sensor; CLP; Kanban; Andon; Ambulatório; Contêiner; Rebarbadora; Esmerilhadeira; Furadeira; Paquímetro; Micrômetro; Chave de fenda; Bancada; Carretel; Tear; Costureira; Cilindro; Redutor; Rolamento; Britador; Torre de resfriamento; Alto-forno; Bigorna; Fundição; Estação de tratamento; Transformador; Talha; Elevador de carga; Seladora; Rotuladora; Envasadora; Nota fiscal; Ordem de serviço
++u Alimentador; Inversor de frequência; Contramestre; Poka-yoke; 5S; Kaizen; Trocador de calor; Chiller; Calandra; Laminador; Rampa niveladora; Mezanino; Termopar; Encoder; Mancal; Fuso
+mx_fantasia
++r Superman; Coelho
++e It; Annabelle; Samara; La Casa de Papel; Round 6; Thor; Pantera Negra; Flash; Robin; Batgirl; Supergirl; Deadpool; Wolverine; Naruto; Goku; Sonic; Quico; Visconde de Sabugosa; Cuca; Turma da Mônica; Mônica; Magali; Cascão; Cebolinha; Barbie; Ken; Rapunzel; Ariel; Bela; Fera; Aurora; Jasmine; Aladdin; Mulan; Pocahontas; Tiana; Merida; Anna; Olaf; Malévola; Rainha de Copas; Chapeleiro Maluco; Lobo Mau; Peter Pan; Sininho; Tinker Bell; Capitão Gancho; Jack Sparrow; Deusa grega; Gueixa; Príncipe; Onça; Oncinha; Galinha; Sapo; Urso; Panda; Morango; Melancia; Hot dog; Cachorro-quente; Marinheira; Soldado; Militar; Alienígena; Robô; Chef; Noiva cadáver; Papa; Mamãe Noel; Duende; Espantalho; Gomez; Família Addams; Hermione; Princesa Leia; Velma; Scooby-Doo; Fred; Flintstones; Homem das cavernas; Tarzan; Elvis Presley; Michael Jackson; Madonna; Lampião; Maria Bonita; Cangaceiro; Arlequim; Formiga; Aranha; Barata; Baby Shark; Galinha Pintadinha; Patrulha Canina; Huggy Wuggy; Among Us; Fantasminha
++m Cisne; Pavão; Flamingo; Medusa; Zeus; Poseidon; Atena; Iemanjá; Salva-vidas; Jogador de futebol; Juiz de futebol; Líder de torcida; Boxeador; Aeromoça; Piloto; Presidente; Detetive; Sherlock Holmes; Cientista maluco; Professora; Empregada; Garçom; Mecânico; Operário; Velho; Vovó; Mestre Yoda; Chewbacca; Gandalf; Frodo; Hobbit; Avatar; Morte; Ceifador; Beetlejuice; Edward Mãos de Tesoura; Willy Wonka; Dorothy; Homem de Lata; Mary Poppins; Eleven; Demogorgon; Buzz Lightyear; Woody; Jessie; Shrek; Fiona; Burro; Jack Skellington; Sally; Cruella; Dálmata; Teletubbies; Power Ranger; Cavaleiros do Zodíaco; Sailor Moon; Tartaruga Ninja; He-Man; She-Ra; Garfield; Pernalonga; Betty Boop; Popeye; Olívia Palito; Bob Esponja; Patrick; Ben 10; Meninas Superpoderosas; Lara Croft; Princesa Peach; Creeper; Steve; Link; Zelda; Sugar skull; Catrina; Caveira mexicana; Cisne negro; Super Xuxa; Xuxa; Freddie Mercury; Amy Winehouse; Lady Gaga; Emoji; Lego; Cacto; Sol; Nuvem; Arco-íris
++u Guarda real; Zorro; V de Vingança; Beefeater; Mumm-Ra; Quasimodo; Napoleão; Cupido; Minotauro; Centauro; Mozart; Joana d'Arc; Frida Kahlo; Salvador Dalí; Charles Chaplin; Slash; Kiss; Máscara; O Máskara; Kratos; Papangu; La Ursa; Caboclo de lança; Karateca; Lutador de sumô; Toureiro; Apicultor; Médico da peste; Fofão; Loira do banheiro; Mula sem cabeça; Boitatá; Curupira; Tio Sam; Estátua da Liberdade
+mx_frances_br
++e Maiô; Camelô; Cassino; Cupom; Crochê; Cachê; Greve; Glacê; Madame; Metrô; Moletom; Pierrô; Petit-pois; Placar; Rouge; Réveillon; Turnê; Trupe; Voyeur; Lamê; Laquê; Gafe; Garçonete; Garçonnière; Comitê; Coqueluche; Concierge; Consommé; Cordon bleu; Corsário; Crachá; Chantilly; Chaminé; Canapé; Cavanhaque; Carrossel; Bonbonnière; Bombonière; Boate; Brochura; Bricolagem; Blasé; Ballet; Barricada; Bastidor; Aplique; À la carte; Avant-garde; Assassinato; Echarpe; Estrogonofe; Filé; Franquia; Frisson; Fetiche; Gratinado; Gratin; Grená; Gigolô; Guilhotina; Hors-concours; Jargão; Jaqueta; Laje; Manicure; Marionete; Marquise; Mascote; Mise-en-scène; Mignon; Montagem; Naïf; Nécessaire; Nuance; Parquê; Pastiche; Peignoir; Penhoar; Pelúcia; Perfume; Pedicure; Pingente; Piquenique; Pochete; Prêt-à-porter; Premier; Ragu; Rapel; Reportagem; Revanche; Ricochete; Sabotagem; Sachê; Silhueta; Soirée; Souvenir; Terrine; Tutu; Toupet; Tule; Vedete; Vol-au-vent; Voal; Zigue-zague; Cupê; Limusine; Ambulância; Pane; Pneu; Decolagem; Decolar; Helicóptero; Aterrissagem; Marcha a ré; Retrô; Bacará; Croupier; Crupiê; Biscuit; Brevê; Blindagem; Cabine; Cretone; Dondoca; Dublê; Escroque; Frapê; Foyer; Galocha; Galantine; Gris; Guipure; Habitué; Haute couture; Joie de vivre; Mayonnaise; Mise en place; Marrom-glacê; Noir; Nouveau riche; Papel machê; Papier mâché; Passe-partout; Pavê; Pince-nez; Pincenê; Platô; Pompom; Pot-pourri; Raison d'être; Sabotar; Sauté; Touché; Vitrô; Vintage; Vison
++m Chemise; Chemisier; Vichy; Crème de la crème; Crème de cassis; Faux pas; Femme fatale; Bon vivant; C'est la vie; Laissez-faire; Cul-de-sac; Entrecôte; Esprit de corps; Enfant terrible; Connaisseur; Chaise longue; Récamier; Bergère; Art nouveau; Art déco; Belle époque; Décor; Decupagem; Découpage; Collage; Godê; Evasê; Matelassê; Moiré; Guache; Crayon; Plaquê; Popelina; Organdi; Gabardine; Jérsei; Tailleur; Tricoline; Paetê; Passamanaria; Rocambole; Petit-four; Profiterole; Éclair; Madeleine; Macaron; Roquefort; Camembert; Brie; Escabeche; Fricassê; Sauvignon; Cabernet; Chardonnay; Bordeaux; Bordô; Carmim; Bric-à-brac; Rapé; Reprise; Tamponar; Gauche; Mon amour; Anarriê; Alavantu; Balancê
++u Trompe-l'oeil; Ennui; Flâneur; Flanar; Flambado; Bain-marie; Coiffeur; Cocotte; Demi-plié; Plié; Pas de deux; Entrechat; Grand jeté; Fouetté; Rond de jambe; Port de bras; Pirueta; Surmenage; Verve; Vaudeville
+mx_frango
++r Filé de frango
++e Coxa; Sobrecoxa; Peito de frango; Pizza de frango com catupiry; Tapioca de frango; Sanduíche de frango; X-frango; Salada Caesar; Salada de frango; Sopa de frango; Caldo de frango; Curry de frango; Frango com mostarda; Frango com requeijão; Frango à cubana; Frango ao molho branco; Frango com açafrão; Macarrão com frango; Yakissoba; Teriyaki; Frango karaage; Frango a la king; Linguiça de frango; Coração de frango; Coraçãozinho; Moela; Fígado de galinha; Pé de frango; Bolinho de frango; Croquete de frango; Tulipa; Drumet; Frango a rolê; Galeto al primo canto; Frango com farofa; Frango com Coca-Cola; Steak de frango; Suflê de frango; Creme de galinha; Cuscuz paulista com frango; Torta de liquidificador de frango; Frango de panela; Frango ao alho e óleo; Frango ao vinho; Balde de frango; Coxinha da asa; Kebab de frango; Taco de frango; Burrito de frango; Nhoque com frango; Capeletti in brodo
++m Korma; Frango à caçadora; Frango marengo; Pollo al ajillo; Frango piri-piri; Frango à Guia; Moamba de galinha; Muamba de galinha; Jollof com frango; Fried chicken and waffles; Chicken and waffles; Pot pie; Orange chicken; Kung pao; Frango com castanha; Tom kha gai; Oyakodon; Katsudon de frango; Ramen de frango; Dakgalbi; Yangnyeom; Frango coreano; Piccata; Pollo alla cacciatora; Galinha d'Angola ao molho; Canja de galinha; Vol-au-vent; Tagine de frango; Bastilla; Musakhan; Shish taouk
++u Yassa; Poulet yassa; Paprikash; Csirkepaprikás; Cock-a-leekie; Coronation chicken; Tinola; Inasal; Ayam goreng; Soto ayam; Ayam betutu; Zereshk polo; Fesenjan; Chicken Parmesan; Sancocho; Ajiaco; Pollo rostizado; Chkmeruli
+mx_gas
++e GNV; Etino; Gás do riso; Ar; Freon; Gás de pimenta; Butadieno; Isobutano; Biogás; Gás nobre; Gás inerte; H2; O2; N2; He; O3; Cl2; Hidrogênio verde; Gás de xisto
++m Cloreto de vinila; Tetrafluoreto de carbono; Hexafluoreto de urânio; Trifluoreto de nitrogênio; Gás de síntese; Metilamina; Neopentano; Ciclopropano; Cianogênio; Trifluoreto de boro; Sulfeto de carbonila; R-134a; R-22; R-410a; Gás pobre; Gasogênio; Hexafluoreto de tungstênio; Tetróxido de dinitrogênio
+mx_instr_corda
++e Baixo elétrico; Baixo acústico; Violão de sete cordas; Clavicórdio; Espineta; Guqin; Tres cubano; Vihuela; Guitarrón; Guitarra barroca; Violone; Steel guitar; Zither; Viela de roda; Harpa celta; Tambura; Veena; Sarangi; Baglama; Kamancheh; Rebab; Qanun; Dutar; Domra; Gusli; Kantele; Nyckelharpa; Hardanger; Morin khuur; Ngoni; Craviola; Octobass; Crwth; Teorba; Cistre; Arpeggione; Clavinete; Pianoforte
++m Kobza; Tzouras; Kemenche; Rebec; Rabel; Barbat; Chapman stick; Keytar; Harpa eólia; Braguinha; Viola braguesa; Viola amarantina; Viola campaniça; Rajão; Viola beiroa; Viola de buriti; Cítola; Mandocello; Banjolele; Guitalele; Cigar box guitar; Sanxian; Yueqin; Zhongruan; Yangqin; Gayageum; Geomungo; Haegeum; Biwa; Dan bau; Dan tranh; Sape; Sasando; Kacapi; Esraj; Dilruba; Ektara; Tumbi; Swarmandal; Rudra veena; Saraswati veena; Krar; Begena; Masenqo; Valiha; Imzad; Goje; Xalam; Akonting; Tamburica; Gadulka; Gusle; Lijerica; Bordonua; Jarana; Huapanguera; Ronroco; Marimbau; Urucungo; Phin; Khim; Saung; Kokle; Kankles; Tromba marina; Guembri; Sintir; Gimbri
+mx_instr_sopro
++e Flauta pan; Fliscorne; Harmônica; Harmônica de boca; Órgão de tubos; Clarineta; Sax alto; Sax tenor; Sax soprano; Trombone de pisto; Trompete piccolo; Bagpipe; Dizi; Xiao; Suona; Ney; Shehnai; Trompa alpina; Alphorn; Flauta indígena; Flauta nasal; Uruá; Pan flute; Apito de samba; Saxhorn; Serpentão; Oficleide; Oficlide; Sacabuxa; Charamela; Cromorne; Flajolé
++m Trombeta; Cornetto; Aulos; Lituus; Cornu; Buccina; Carnyx; Salpinx; Chalumeau; Heckelfone; Oboé d'amore; Oboé barroco; Corno di bassetto; Clarinete contrabaixo; Traverso; Flauta baixo; Flauta contralto; Siku; Tarka; Pinkillo; Moxeño; Erke; Erkencho; Trutruca; Pifilca; Gaita colombiana; Gaita asturiana; Uilleann pipes; Gaita galega; Musette; Launeddas; Low whistle; Kaval; Fujara; Koncovka; Sopilka; Svirel; Zhaleika; Mizmar; Arghul; Nadaswaram; Pungi; Hichiriki; Ryuteki; Horagai; Khaen; Bawu; Daegeum; Piri; Taepyeongso; Dung-chen; Mellophone; Wagner tuba; Cimbasso; Helicon; Euphonium; Post horn; Bugle; Toré; Jacuí; Jurupari
+mx_italiano_conhecida
++r Tutti; Bene
++e Papà; Ciao bella; Buonanotte; Grazie mille; Per favore; Sì; Io; Ti amo; Ti voglio bene; Amici; Amico; Amica; Vita; Dolce; Acqua; Caffè; Formaggio; Pomodoro; Bravissimo; Benissimo; Molto bene; Avanti; Subito; Fortissimo; Mafioso; Cosa nostra; Signore; Signora; Signorina; Cuore; Sole; O sole mio; Luna; Mare; Cielo; Mondo; Notte; Giorno; Roma; Milano; Venezia; Rosso; Bianco; Nero; Uno; Due; Tre; Quattro; Cinque; Parla; Parlare; Capito; Come stai; Come va; Dove; Quando; Perché; Chi; Che; Cosa; Quanto costa; Salute; Buon appetito; Auguri; Buon Natale; Felicità; Tranquillo; Piccolo; Piccola; Mio; Mia; Sempre; Mai; Ancora; Adesso; Oggi; Domani; Ieri; Tarantella
++m Stronzo; Figlio; Figlia; Fratello; Sorella; Fratelli; Zio; Zia; Cugino; Moglie; Marito; Sposa; Fidanzata; Innamorato; Bacio; Bacione; Baci; Abbraccio; Tesoro; Cara; Caro; Dolcezza; Zucchero; Pane; Pesce; Carne; Pollo; Uovo; Uova; Frutta; Mela; Arancia; Limone; Fragola; Insalata; Birra; Cucina; Ristorante; Trattoria; Cantina; Pizzeria; Pizzaiolo; Barista; Commedia dell'arte; Ferragosto; Carabinieri; Polizia; Calcio; Tifosi; Azzurri; Squadra; Vaporetto; Strada; Autostrada; Macchina; Treno; Stazione; Aeroporto; Bagno; Camera; Letto; Finestra; Scuola; Libro; Lavoro; Soldi; Sogno; Vero; Falso; Buono; Cattivo; Brutto; Nuovo; Vecchio; Giovane; Felice; Stanco; Pazzo; Matto; Bugiardo; Furbo; Aiuto; Attenzione; Silenzio; Zitto; Aspetta; Vieni; Guarda; Ascolta; Dimmi; Senti; Volare; Nel blu dipinto di blu; Bella ciao; Azzurro; Caruso; Con te partirò; In bocca al lupo; Crepi; Dai; Sei; Sette; Otto; Nove; Dieci; Cento; Chiaroscuro; Sfumato; Terracotta
++u Meriggiare; Abbiocco; Culaccino; Gattara; Pantofolaio; Mammone; Menefreghista; Mozzafiato; Farfalle; Rigatoni; Orecchiette; Vongole; Arrabbiata; Puttanesca; Amatriciana; Sfogliatella; Zabaione; Pappardelle; Chiacchierare; Passeggiata; Campanile; Campanilismo; Salotto; Bimbo; Bimba; Gatto; Cane; Cavallo; Uccello; Lupo; Volpe; Topo; Topolino; Coniglio; Orso; Fiore; Albero; Neve; Pioggia; Vento; Fuoco; Stella; Primavera; Estate; Autunno; Inverno; Lunedì; Domenica; Gennaio; Purtroppo; Comunque; Dunque; Quindi; Però; Invece; Anche
+mx_joia
++e Medalhão; Anel solitário; Aliança de casamento; Anel de compromisso; Riviera; Ametista; Topázio; Água-marinha; Turmalina; Turmalina Paraíba; Opala; Quartzo; Quartzo rosa; Jade; Ônix; Granada; Citrino; Turquesa; Ouro branco; Ouro rosé; Brinco de argola; Brinco de pérola; Brinco de pressão; Piercing de umbigo; Piercing fake; Pulseira de prata; Escrava; Anel de coco; Anel de falange; Anel de caveira; Corrente de ouro; Zircônia; Tornozeleira de prata; Anel de prata; Colar de contas; Gravatinha; Body chain; Corrente de cintura; Cetro; Trevo de quatro folhas; Ponto de luz; Semijoia
++m Anel sinete; Anel de chancela; Meia aliança; Aparador; Anel aparador; Anel tricolor; Anel chuveiro; Brinco ear hook; Ear jacket; Ear climber; Brinco maxi; Fecho; Fecho lagosta; Tennis bracelet; Pulseira tênis; Pulseira riviera; Gargantilha riviera; Corrente singapura; Corrente veneziana; Corrente grumet; Cordão baiano; Corrente portuguesa; Corrente piastrine; Coração de Viana; Filigrana; Balangandã; Escaravelho; Sautoir; Aigrette; Fíbula; Châtelaine; Relógio de bolso; Alfinete de gravata; Alfinete; Botão de punho; Alexandrita; Tanzanita; Morganita; Malaquita; Lápis-lazúli; Olho de tigre; Ágata; Madrepérola; Âmbar; Coral; Rodolita; Peridoto; Espinélio; Tornozeleira de pérola; Anel do pescador; Anel de tucum; Pulseira de berloque; Nose ring; Septo; Nath; Maang tikka; Payal; Jhumka; Jhumki; Colar inglês; Colar egípcio; Lariat; Colar escapulário; Colar tennis; Bangle
++u Parure; Lavallière; Negligê; Ferronière; Ferronnière; Rivière; Esclavage; Minaudière; Armila; Lúnula; Kokoshnik; Anel claddagh; Claddagh; Anel toi et moi; Toi et moi; Anel eternity; Rosário; Komboloi; Mangalsutra; Kundan
+mx_jornal_revista
++e Agora; Diário de São Paulo; Metro; Destak; Folha de Pernambuco; Correio; A Tribuna; Diário Gaúcho; Tribuna do Paraná; Diário Oficial; Brasil de Fato; Cláudia; Glamour; Saúde; Viva Saúde; Todateen|Toda Teen; Nova Escola; Casa e Jardim; Pequenas Empresas & Grandes Negócios; Você S/A; Época Negócios; Globo Rural; IstoÉ Dinheiro; Super GamePower; Turma da Mônica; Hello; Hola; Daily Mirror; France Football; El Mundo; Mundo Deportivo; ABC; Corriere dello Sport; Tuttosport; Kicker; O Jogo; Bloomberg; The Intercept; Chicago Tribune; New York Post; Boston Globe
++m Tribuna da Bahia; O Fluminense; O Imparcial; O Estado do Maranhão; Jornal Pequeno; Meio Norte; Correio da Paraíba; Folha da Manhã; Folha da Tarde; O Paiz; Correio Paulistano; A Manha; Senhor; Visão; Intervalo; Querida; Grande Hotel; Istoé Gente; Chiques e Famosos; Fórum; Oeste; Crusoé; Aventuras na História; Leituras da História; Zupi; L'Officiel; Vida Simples; Bons Fluidos; Máxima; Guia da Semana; Veja São Paulo; Vejinha; Veja Rio; Runner's World; Go Outside; Náutica; Duas Rodas; Motociclismo; Racing; PC World; Hollywood Reporter|The Hollywood Reporter; Kerrang; NME; Mojo; Der Tagesspiegel; Die Welt; Stern; Focus; Le Point; La Croix; Le Parisien; Panorama; L'Espresso; Avvenire; L'Osservatore Romano; La Vanguardia; El Periódico; Excélsior; El Espectador; La Tercera; El Comercio; ABC Color; El Nacional; Observador; Sábado; Jornal de Notícias; Jornal de Angola; Weekly Shonen Jump; The Jerusalem Post; Novaya Gazeta; Daily Telegraph; The Observer; Evening Standard; The Spectator; Fortune; Popular Mechanics; Popular Science; Maxim; Hustler; Penthouse; Ebony; Allure; InStyle; Seventeen; Teen Vogue; Numéro; Dazed; i-D; Miami Herald; The Hill; Le Devoir; The Age
++u Le Canard enchaîné; Iskra; Krokodil; The Strand; Le Petit Journal; O Homem do Povo; O Pif Paf; Opinião; Bondinho; Lampião da Esquina; Voz da Raça|A Voz da Raça; O Clarim da Alvorada; Avanti!; A Plebe; A Classe Operária; Voz Operária
+mx_lanche
++r Coxinha; Pastel; Pão de queijo; Sanduíche; Pizza; Batata frita; Empada; Esfiha; Enroladinho; Açaí
++e Pão com manteiga; Pão com presunto e queijo; Kibe; Quibe; Risole; Bolinha de queijo; Croquete; Enroladinho de salsicha; Joelho; Hambúrguer de forno; Esfirra; Folhado; Croassã; Bolo; Biscoito; Bolacha; Pipoca; Salgadinho; Nuggets; Crepe; Crepe suíço; Waffle; Panqueca; Churros; Donut; Sonho; Cookie; Muffin; Cupcake; Iogurte; Milho cozido; Pamonha; Curau; Cuscuz; Acarajé; Espetinho; Churrasquinho; Nachos; Temaki; Hot roll; Yakissoba; Lámen; Miojo; Mini pizza; Pizza brotinho; Fatia de pizza; Calzone; Fogazza; Pão de alho; Cheesecake; Torta salgada; Torta de frango; Empadão; Quiche; Bolinho de bacalhau; Bolinho de chuva; Bolinho de carne; Bolinho de queijo; Bolinho de aipim; Pastel de feira; Pastel de queijo; Pastel de carne; Salada de frutas; Barrinha de cereal; Amendoim; Castanha; Milk-shake; Batata recheada; Batata chips; Onion rings; Anéis de cebola; Hambúrguer artesanal; Smash; McLanche Feliz; X-salada bacon; X-egg-bacon; Sanduba; Podrão
++m Tostex; Ciabatta; Piadina; Focaccia; Corn dog; Pretzel; Dadinho de tapioca; Bolovo; Mandiopã; Torresmo; Empanada; Empanada argentina; Salteña; Tequeño; Quesadilla; Milanesa; Completo chileno; Onigiri; Guioza; Rolinho primavera; Harumaki; Samosa; Pão de batata; Pão recheado; Chipa; Enroladinho de queijo; Maravilha de queijo; Trouxinha; Hambúrguer vegetariano; Hambúrguer de picanha; Hambúrguer de costela; X-gaúcho; Xis; Xis coração; Torrada gaúcha; McFish; McFlurry; Bauru de forno; Cachorro-quente de forno; Cueca virada; Bolo de rolo; Bolo de pote; Barca de açaí; Beiju; Cuscuz com ovo; Pão com molho; Milho na brasa; Queijo coalho
++u Arancino; Croqueta; Montadito; Knish; Pierogi; Langos; Pav bhaji; Bhelpuri; Currywurst; Fish and chips; Poutine; Cachorro-quente coreano; Gordita; Sope; Marraqueta; Barros Jarpa; Tamago sando; Takoyaki; Taiyaki; Okonomiyaki
+mx_lei_fisica
++r Lei da ação e reação; Primeira lei de Newton; Segunda lei de Newton; Terceira lei de Newton; Lei de Murphy
++e Ação e reação; Princípio fundamental da dinâmica; Lei da conservação da energia; Conservação da energia; Lei da conservação do momento; Primeira lei de Kepler; Lei das órbitas; Lei das áreas; Lei dos períodos; Lei de Gauss; Lei dos nós; Lei das malhas; Primeira lei da termodinâmica; Segunda lei da termodinâmica; Terceira lei da termodinâmica; Lei zero da termodinâmica; Lei da reflexão; Princípio da incerteza de Heisenberg; Segunda lei de Ohm
++m Lei de Fourier; Lei de Curie-Weiss; Lei de Malus; Lei de Brewster; Lei de Beer; Lei de Rayleigh-Jeans; Lei do inverso do quadrado; Lei de Hubble-Lemaître; Lei do resfriamento de Newton; Princípio da superposição; Força de Lorentz; Lei de Lorentz; Lei de Laplace; Lei de Darcy; Lei de Torricelli|Teorema de Torricelli
++u Lei de Geiger-Nuttall; Lei de Amagat; Lei de Birch; Lei de Byerlee; Lei de Child; Princípio de Hamilton; Princípio de d'Alembert; Princípio de Carnot; Princípio da mínima ação; Lei de Faraday-Lenz; Lei de Bouguer; Lei de Duane-Hunt; Lei de Buys Ballot; Lei de Clausius; Lei de Steno
+mx_material_construcao
++r Prego; Porta; Janela; Parafuso; Bloco; Fio
++e Lajota; Laje; Viga; Coluna; Caibro; Ripa; Tábua; Madeirite; Placa de gesso; Forro; Forro PVC; Lã de rocha; Selante; Cola; Reboco; Chapisco; Tijolo baiano; Bloco de vidro; Telha brasilit; Telha de zinco; Telhado; Zinco; Arame; Tela; Malha de ferro; Treliça; Estribo; Barra de ferro; Conduíte; Eletroduto; Fio elétrico; Cabo; Tomada; Interruptor; Disjuntor; Quadro de luz; Lâmpada; Torneira; Registro; Joelho; Tê; Luva; Sifão; Ralo; Caixa d'água; Vaso sanitário; Pia; Cuba; Chuveiro; Cano PVC; Tubo; Tubo PVC; Conexão; Fita veda rosca; Fita isolante; Dobradiça; Fechadura; Maçaneta; Rodapé; Roda-forro; Moldura; Batente; Portão; Grade; Rufo; Cumeeira; Barro; Saibro; Cascalho; Pedrisco; Bloquete; Paver; Textura; Grafiato; Papel de parede; Lixa; Solvente; Thinner; Bucha; Prego de aço; Porca; Arruela; Vinílico; Piso laminado; Carpete; Parquet; Deck; Resina; Espuma expansiva; Vidro temperado; Blindex; Acrílico; Lona; Escora
++m Perfil metálico; Pladur; Placa cimentícia; Concreto celular; Bloco celular; Aditivo; Vedacit; Caulim; Cal hidratada; Cal virgem; Areia lavada; Areia fina; Areia média; Pó de pedra; Rachão; Pedra de mão; Matacão; Seixo; Miracema; Pedra São Tomé; Pedra mineira; Basalto; Arenito; Tijolo refratário; Tijolinho; Tijolo maciço; Canaleta; Bloco canaleta; Verga; Contraverga; Tabeira; Terça; Sarrafo; Pontalete; Barrote; Prancha; Eucalipto; Pinus; Peroba; Ipê; Cedro; Maçaranduba; Amianto; Telha romana; Telha francesa; Telha termoacústica; Geotêxtil; Bidim; Poliuretano; Vermiculita; Betume; Piche; Primer; Emulsão asfáltica; Chumbador; Parabolt; Rebite; Arame recozido; Tela soldada; Tela de galinheiro; Tela de estuque; Tela mosquiteira; Bacia; Boiler; Cantoneira; Soleira; Peitoril; Pingadeira; Sóculo; Ladrilho; Cimento branco; CP II; Hidróxido de cálcio; Corian; Silestone; Quartzo; Dekton; Nanoglass; Lambri; Ecogranito; Fulget; Marmorite
++u Alvaiade; Zarcão; Aroeira; Aço corten; Cordoalha; Graute; Bentonita; Escória; Clínquer; Escaiola
+mx_marca_br
++e União; Melitta; Café Pelé; Danubio; Parmalat; Chiquinho Sorvetes; Los Paleteros; Dengo; Cajuína São Geraldo; Fruki; Del Valle; Crystal; Nova Schin; Serramalte; Ragazzo; Oakberry; Ricardo Eletro; Kalunga; M. Officer; Damyller; Lilica Ripilica; Puket; Demillus; Usaflex; Via Marte; Assim; Bettanin; Condor; Mallory; Cadence; Fischer; Colormaq; Portobello; Eliane; Xalingo; Elka; Chamequinho; Terra; iG; Globo.com; Mercado Livre; Ale; Editora Abril; Unip; Kroton
++m Gelol; Cibalena; Água Rabelo; Merthiolate; Lavitan; Paixão; Bozzano; Cera Poliflor; Polvilho Granado; Schincariol; Poty; Frevo; São Geraldo; Mineirinho; Mantiqueira; Etti; Olé; Castelo; Mãe Terra; Jasmine; Native; Korin; Taeq; Qualitá; Visconti; Plusvita; Ana Maria; Nutrella; Casa Suíça; Bela Vista; São Luiz; Neugebauer; Harald; Freegells; Ping Pong; Ploc; Bubbaloo; Simas; Toffano; Boavistense; Freddo; La Basque; Rochinha; Diletto; Gelato Borelli
++u Sulfabril; Drastosa; Santista; Alpargatas; Conga; Montreal; Ortopé; Melissinha; Pampero; Staroup; US Top; Gledson; Ultralar; Casa & Vídeo; Leader; Lojas Brasileiras; Lobrás; G. Aronson; Tele Sena; Baú da Felicidade; Paes Mendonça; Bompreço; Sendas; Eldorado; Casas da Banha; Vemag; Puma; Miura; FNM; CBC; Mangels; Telefunken; Polivox
+mx_modelo_carro
++e Siena|Grand Siena; Freemont; Cinquecento; Bora; SpaceFox; CrossFox; Touareg; Veraneio; Suprema; D20; D10; C10; Edge; F-250; ZR-V; NSX; Yaris Cross; GT86; 350Z; 370Z; X-Trail; Sonata; Carnival; Bongo; 207; 307; 308; 408; 3008; 106; 405; 406; 504; Hoggar; C4; C4 Cactus; C5; Xsara; Xsara Picasso|Picasso; Aircross; Basalt; DS3; L200 Triton|Triton; Eclipse Cross; Airtrek; Gladiator; Aero Willys|Willys; Ram 1500; Rampage; Ram|Dodge Ram; Journey; PT Cruiser; Impreza; Forester; Outback; WRX; Jimny; Grand Vitara|Vitara; Swift; QQ; J3; Mini|Dolphin Mini; Song Plus; Haval; Ora; Ora 03; Roadster; A1; A5; Q8; e-tron; X3; X6; M4; Z4; i3; i8; Classe S; C180; GLC; SLS; Mini Cooper|Cooper; Countryman; Freelander; Defender|Land Rover Defender; XC40; EX30; V40; Carrera GT; Ferrari F40|F40; 458 Italia; California; F8; SF90; Roma; Gallardo; Revuelto; Regera; 720S; McLaren F1|F1; DB11; Ghost; Cullinan; Wraith; Bentayga; Flying Spur; Quattroporte; Ghibli; Levante; Giulia; Stelvio; 164; Miata; MX-5; RX-7; RX-8; Mazda 3
++m Troller T4|T4; Pantanal; Tarpan; VW 1600; Classic|Polo Classic; Laguna; Trafic; Koleos; Zoe; 4CV; Palio Weekend|Weekend; Palio Adventure; Brava; Spazio; Titano; Tempra SW; Lumina; Sonic; Malibu; Captiva; El Camino; Suburban; Tahoe; Blazer|Grand Blazer; 500|Chevy 500; Chevy; Taurus; Explorer; Pinto; Transit; Jeep; CJ5; Samara; DMC-12; Ibiza; Leon; Octavia; Fabia; Accent; Atos; Galloper; Terracan; Veracruz; Palisade; Ioniq 5; Kona; H100; Besta; Clarus; Sephia; Opirus; Mohave; Niro; EV5; EV6; EV9; Hiace; MR2; Paseo; Prelude; CR-X; Odyssey; Pathfinder; Murano; Silvia; Juke; Galant; Colt; Space Wagon; Evo; 3000GT; Legacy; BRZ; Samurai; Baleno; Ignis; Effa; Cielo; T40; T50; J2; J5; J6; E-JS1; Song Pro; Deepal; Jaecoo 7; Omoda 5; GAC GS4; Aion Y; Geely EX2; Smart Fortwo|Fortwo; Berlingo; Jumper; Evasion; ZX; AX; 205; 306; 607; 807; 508; RCZ; Boxer
++u Lorena; Onça; Lafer MP; MP Lafer; Bugre; Buggy; Capeta; Gurgel Xavante|Xavante; Gurgel Motomachine|Motomachine; Cross Lander; Chamonix; Lobini H1; Amoritz; Carcará
+mx_palavra_africana
++r Capoeira; Moqueca
++e Ialorixá; Ebó; Angu; Farofa; Macaco; Chimpanzé; Calombo; Cochilo; Fofoca; Cafofo; Cafua; Caçamba; Tanga; Sunga; Quitute; Quizila; Reco-reco; Timbau; Congada; Bambolê; Balangandã; Dendezeiro; Zabumba; Pagode; Batucada; Neném; Babá; Iaiá; Ioiô; Sinhá; Encafifar; Engambelar; Ziquizira; Urucubaca; Catinga; Inhaca; Fuá; Garapa; Zebra; Ginga; Mulambo; Mutreta; Quengo; Quenga; Tutu; Tribufu; Titica; Zonzo; Zum-zum-zum; Dengue; Dengoso; Fungar; Fuxico; Candango; Cacunda; Calango; Calundu; Camumbembe; Birita; Beleléu; Bangu; Bantu; Olodum; Odara; Ilê; Orun; Ifá; Búzios; Egum; Erê; Ogã; Ekedi; Nanã; Omolu; Obaluaê; Oxumarê; Ossaim; Logun Edé; Ibeji; Kizomba; Quizomba; Kuduro; Semba; Ubuntu; Hakuna matata; Safári; Banana; Milonga; Tango; Mambo; Vodu
++m Aberém; Amalá; Ipetê; Mafuá; Mondongo; Monjolo; Mumunha; Munguzá; Muquifo; Murundu; Mussum; Lambança; Libambo; Lero-lero; Jabá; Jabaculê; Jagunço; Jeguedê; Catumbi; Catuaba; Caxambu; Cazumbá; Cazumbi; Calunga; Cambono; Candonga; Canjerê; Canzuá; Ganga; Gonguê; Gongá; Gunga; Guandu; Banza; Banguê; Bangulê; Bitelo; Bozó; Cubata; Cumba; Dunga; Diamba; Maconha; Fundanga; Furdunço; Furrundu; Inquice; Peji; Padê; Patuá; Pito; Pombagira|Pomba-gira; Quilombola; Quimbundo; Iorubá; Nagô; Jeje; Ketu; Tata; Tipoia; Vissungo; Xará; Xepa; Xerém; Xoxar; Zambi; Zanga; Zambeta; Zureta; Zunzum; Obi; Orobô; Orô; Otá; Rumpi; Adjá; Adê; Abebé; Alabê; Alafiá; Alufá; Ajeum; Aiê; Aruanda
++u Axoxô; Omolocum; Ossé; Oriki; Ori; Opaxorô; Oxê; Xaxará; Ibiri; Eruexim; Iruexim; Egungum; Gelede; Iroko; Candimba; Capiongo; Caçanje; Catendê; Dijina; Macota; Makota; Muzenza; Nkisi; Zimbo; Lumbalu
+mx_palavra_arabe
++r Café; Aluguel
++e Almoxarife; Alarde; Alcaçuz; Alcatra; Alfafa; Alforria; Alforje; Algema; Algoz; Alicerce; Alpargata; Alazão; Albergue; Albornoz; Alcalino; Alcorão; Aletria; Algarve; Algibeira; Alvoroço; Anil; Argola; Arrais; Arroba; Até; Auge; Azar; Azáfama; Azenha; Açoite; Açude; Açucena; Acepipe; Achaque; Adaga; Adobe; Aduana; Alá; Beduíno; Benjoim; Cabide; Cafta; Kafta; Carmesim; Caravana; Ceifa; Cenoura; Damasco; Escabeche; Esfiha; Esfirra; Falafel; Faquir; Ginete; Haxixe; Halal; Hena; Henna; Islã; Islamismo; Kebab; Kibe; Quibe; Lima; Lilás; Maometano; Mascate; Máscara; Matraca; Mesquinho; Minarete; Moçárabe; Múmia; Muezim; Nora; Rabeca; Ramadã; Regueifa; Resma; Romã; Safári; Saguão; Salamaleque; Sura; Sucata; Tabule; Tamarindo; Tarefa; Tara; Tahine; Vizir; Xá; Xaile; Xale; Xaveco; Xeque-mate; Xerife; Xiita; Zagueiro; Zarabatana; Zarcão; Sunita; Algeroz; Guitarra; Ghoul; Alcaguete; Azeviche; Azinhaga; Almocreve
++m Alcatifa; Alcácer; Alcáçova; Alcândora; Alfanje; Alfaia; Alfaraz; Alfarrábio; Alfarrabista; Alfavaca; Alfobre; Alguidar; Almádena; Almenara; Almece; Alizar; Aljube; Aljôfar; Almofariz; Almotacé; Almuadem; Alparca; Alperce; Alvíssaras; Alveitar; Anexim; Arrátel; Arrebique; Atafona; Atabaque; Aval; Azêmola; Azagaia; Azo; Bórax; Bolota; Calibre; Candil; Cáfila; Cafre; Ceitil; Cetim; Cuscuz; Enxerga; Enxovia; Falua; Fardo; Gazua; Gazela; Gengibre; Javardo; Jaez; Lacrau; Lezíria; Madraço; Madraçal; Maravedi; Marroquim; Monção; Mameluco; Maroma; Nababo; Nácar; Rebate; Récua; Rima; Sáfaro; Saloio; Sáfio; Sene; Soda; Sumagre; Tabefe; Talismã; Taça; Taful; Tarraxa; Toranja; Tremoço; Turgimão; Xairel; Xarel; Xávega; Zagal; Zarolho; Zurrapa; Zorra; Betelgeuse; Aldebarã; Vega; Altair
++u Aceifa; Adail; Adarga; Adarve; Adelfa; Adua; Adufe; Aguazil; Albarda; Albarrã; Alboroque; Albufeira; Alcabala; Alcadafe; Alcaravão; Alcaravia; Alcatruz; Alfageme; Alfeire; Alfeizar; Alfena; Algar; Algaravia; Algirão; Alhambra; Aliazar; Almácega; Almagre; Almedina; Almocadém; Almocávar; Almogávar; Almoeda; Atanor; Azambuja; Azerola; Azemel
+mx_parente
++e Primo segundo; Prima segunda; Esposo; Companheiro; Companheira; Irmão mais velho; Irmão mais novo; Irmã mais velha; Irmã mais nova; Irmão do meio; Tia de segundo grau; Avó materna; Avó paterna; Avô materno; Avô paterno; Tio por consideração; Filho do meio; Filho único; Filho caçula; Filho mais velho; Viúva
++m Primo carnal; Tio materno; Tio paterno; Tia materna; Tia paterna; Tio-bisavô; Tia-bisavó; Irmão bilateral; Irmão unilateral; Irmão germano; Irmão uterino; Irmão consanguíneo; Pentavô; Pentaneto; Hexavô; Hexaneto; Primo de quarto grau; Sobrinho de segundo grau; Nonna; Nonno; Trigêmeo; Contraparente; Matriarca; Patriarca; Primo cruzado; Primo paralelo
+mx_particula
++e Antipartícula; Antiquark; Partícula de Deus; Neutrino do elétron; Neutrino do tau; Neutrino eletrônico; Neutrino muônico; Neutrino tauônico; Núcleo; Raio gama
++m Híperon; Omega menos; Méson rho; Méson eta; Inflaton; Majoron; Gluíno; Fotino; Gravitino; Chargino; Dilaton; Preon; Leptoquark; Neutrino estéril; Antimúon; Trítio; Magnon; Férmion de Majorana; Partícula virtual; Skyrmion; Diquark; Fermião; Odderon; Higgsino; Bóson de Goldstone; Bóson X; Bóson de Nambu-Goldstone; Bóson escalar; Bóson de gauge; Fóton escuro; Rádion; Roton; Toponium; Quarkonium; Charmonium; Bottomonium; Muônio
+mx_pc_peca
++r Fone; Cabo
++e Air cooler; Placa Wi-Fi; Adaptador Wi-Fi; Adaptador Bluetooth; Gravador de DVD; Drive de disquete; Entrada USB; Porta USB; Cabo de força; Cabo SATA; Cabo de rede; VGA; DisplayPort; Entrada HDMI; SATA; Slot; PCI Express; Soquete; Socket; Botão de ligar; Botão power; Parafuso; Filtro de linha; HD externo; SSD M.2; Tela; Alto-falante; LED; Fita LED; Tampa lateral; Memória cache; Tecla; Teclado mecânico; Switch; Keycap; Scroll; Capacitor; Transistor; Chip; Placa gráfica; Painel frontal; Baia; Monitor ultrawide; Suporte de monitor
++m Espelho traseiro; Heatpipe; Radiador; Bomba do water cooler; Bloco de água; Mosfet; VRM; Ponte norte; Ponte sul; Jumper; Conector ATX; ATX; Conector de 24 pinos; Conector molex; Molex; Cabo IDE; IDE; Slot AGP; AGP; Slot de memória; Pente de memória; DIMM; DDR4; DDR5; SO-DIMM; VRAM; Memória de vídeo; ULA; Unidade de controle; Registrador; Buzzer; Beep; Cristal oscilador; Resistor; Indutor; Varistor; Fusível; Porta paralela; Porta serial; Porta PS/2; PS/2; Placa SCSI; Placa aceleradora; Placa de TV; Thermal pad; Filtro de poeira; Hub de fans; Controladora de fan; Standoff; Dongle; Chave liga/desliga; Botão reset; Botão turbo; LED do HD; Prato do HD; Braço do HD; Cabeça de leitura; TPM; Drive de Blu-ray; Ventoinha do processador; Chassi; Transformador; NPU
+mx_percussao
++r Tantã
++e Repique de mão; Repique de anel; Rebolo; Bombo; Meia-lua; Pandeirola; Pandeireta; Cabaça; Derbak; Hang; Prato de condução; Prato de ataque; Crótalo; Chicote; Prato e faca; Frigideira; Tamborete; Balafon; Bigorna; Rum; Rumpi; Lé; Adufe
++m Tavil; Dayereh; Tonbak; Zarb; Naqareh; Davul; Damphu; Madal; Shime-daiko; Kkwaenggwari; Cununo; Llamador; Marímbula; Caxirola; Gonguê; Gã; Adjá; Caxambu; Quinjengue; Ingoma; Zambê; Curimbó; Trocano; Carimbó; Bumbo sinfônico; Pratos suspensos; Prato china; Splash; Ride; Crash; Mark tree; Carrilhão de vento; Roto-tom|Rototom; Octoban; Ngoma; Sabar; Ashiko; Mbira; Axatse; Gankogui; Hosho; Malacacheta; Tambor-onça; Tamborinho; Roncador; Tubofone; Sistro
+mx_pimenta
++r Chili; Pimenta-síria
++e Pimenta verde; Pimenta vermelha; Bode vermelha; Bode amarela; Pimenta jamaicana; Pimenta fantasma; Dragon's Breath; Chapéu-de-bispo; Fidalga; Cheiro do Norte; Cumari-do-pará; Cumari amarela; Szechuan; Pimenta ornamental; Olho de pássaro; Pimenta tailandesa; Ají amarillo; Peperone; Gochugaru
++m Pasilla; Árbol; Chile de árbol; Cascabel; Piquín; Chiltepin; Mulato; Anaheim; Cubanelle; Banana pepper; Hungarian wax; Fresno; Santaka; Ají limo; Ají panca; Ají charapita; Charapita; Ají dulce; Manzano; Infinity; Naga morich; Komodo dragon; 7 Pot; 7 Pot Douglah; Primotalii; Butch T; Moruga; Red Savina; Datil; Madame Jeanette; Espelette; Piment d'Espelette; Urfa biber; Kashmiri; Byadgi; Grãos-do-paraíso; Pimenta da Guiné; Pimenta da Tasmânia; Pimenta Kampot; Sansho; Lemon drop; Etna; Tepin; Pimenta-cereja; Tequila Sunrise; Black Pearl; NuMex; Hatch; Chocolate habanero; Bolivian rainbow; Bulgarian carrot; Facing heaven; Tien Tsin; Jwala; Sweet peppadew; Peppadew; Pimenta-de-galinha; Pimenta-de-índio
+mx_preto
++r Feijão; Cabelo; Tinta; Azeitona; Céu à noite
++e Televisão; Mouse; Computador; Monitor; Escuridão; Rímel; Delineador; Graxa; Betume; Gorila; Orca; Pinguim; Escorpião; Anu; Cachorro preto; Terno; Pretinho básico; Sapato; Sapato social; Coturno; Óculos de sol; Guarda-chuva; Roupa de luto; Viúva; Caixão; Bruxa; Chapéu de bruxa; Ninja; Vampiro; Mulher-Gato; Zorro; Kiko; Lápis; Caneta; Tinta de caneta; Saco de lixo; Caixa de som; Tecla de piano; Disco de vinil; Vinil; Câmera; Fone de ouvido; PlayStation; PlayStation 2; Xbox; Tomada; Frigideira; Panela de ferro; Ferro; Lava; Lava seca; Areia vulcânica; Uva-passa; Ameixa; Molho shoyu; Molho inglês; Pepsi; Cerveja preta; Malzbier; Guinness; Alga; Nori; Negresco; Bola oito; Peça de xadrez; Rei preto; Peças de dama; Carta de paus; Paus; Camisa do Botafogo; Camisa do Corinthians; Uniforme da Nova Zelândia; All Blacks; Botafogo; Corinthians; Limusine; Mustang; Pilha; Rato; Petroleiro; Unha suja; Barba; Bigode; Sobrancelha; Cílio; Tatuagem
++m Jacarandá; Toner; Cartucho de impressora; Rolo de filme; Filme fotográfico; Lontra; Doninha; Labrador; Pug; Búfalo; Bisão; Diabo-da-tasmânia; Jacu; Mutum; Biguá; Bugio; Macaco-aranha; Ouriço-do-mar; Mexilhão; Tinta de lula; Cominho preto; Semente de papoula; Semente de melancia; Semente de mamão; Guaraná; Bala de alcaçuz; Pão de carvão; Beca; Batina; Burca; Niqab; Hábito de freira; Hábito; Cartola; Capa do Batman; Tarja; Tarja preta; Cartão black; Cartão preto; Fita isolante; Pneu de bicicleta; Asfalto novo; Kung Fu; Homem de Preto; Men in Black; Kylo Ren; Severo Snape; Snape; Salem; Félix; Gato Félix; Patolino; Úrsula; Sauron; Dementador; Cavaleiro Negro; Beleza Negra; Kaaba
++u Terra preta; Terra preta de índio; Turfa; Shungita; Carbonado; Pérola do Taiti; Black metal; Rosa de Halfeti; Tição
+mx_recheio_tapioca
++r Queijo e presunto; Coco com leite condensado
++e Presunto e queijo; Queijo minas; Queijo branco; Parmesão; Provolone; Gorgonzola; Rúcula com tomate seco; Mussarela de búfala; Blanquet; Salame; Mortadela; Salsicha; Linguiça; Ovo com bacon; Carne de panela; Carne louca; Carne de sol com queijo; Carne-seca com catupiry; Frango com requeijão; Camarão com catupiry; Banana com Nutella; Banana com queijo; Canela; Açúcar; Queijo com mel; Leite em pó; Morango com Nutella; Morango com chocolate; Amendoim; Granulado; Chocolate branco; Ovomaltine; Oreo; Cocada; Cocada mole; Maçã; Uva; Nata; Queijo de manteiga; Mozarela com tomate; Vinagrete
++m Tucumã; X-caboquinho; Pirarucu; Tambaqui; Bacalhau; Siri; Caranguejo; Rabada; Buchada; Cupim; Carneiro; Bode; Carne de bode; Paio; Lombo canadense; Brie; Brie com mel; Brie com geleia; Pesto; Alho-poró; Homus; Tofu; Jaca; Carne de jaca; Shimeji; Couve; Grão-de-bico; Vatapá; Jambu; Castanha; Castanha-do-pará; Castanha de caju; Pistache; Creme de avelã; Doce de cupuaçu; Cupuaçu; Doce de caju; Caju; Doce de banana; Bananada; Manga; Kiwi; Frutas vermelhas; Mirtilo; Bacuri; Graviola; Figo; Ameixa; Cartola; Rapadura; Melaço; Melado; Mel de engenho; Chantilly; Marshmallow; Farinha láctea; Whey; Chia; Granola; Creme de Ninho; Ninho com Nutella; Bis; Sonho de Valsa; M&M's; Confete
++u Queijo do reino; Aratu; Sururu; Cuxá; Paçoca de carne; Baru; Pequi; Jenipapo; Buriti; Ricota com nozes
+mx_rocha
++r Argilito
++e Brecha; Diabásio; Dacito; Sienito; Tonalito; Granodiorito; Dunito; Piroxenito; Escória vulcânica; Tufo vulcânico; Pumita; Filito; Micaxisto; Anfibolito; Skarn; Milonito; Granulito; Coquina; Giz; Marga; Turfa; Lignito; Hulha; Antracito; Chert; Diatomito; Evaporito; Fosforito; Itacolomito; Tilito; Turbidito; Grauvaca; Varvito; Jaspe; Traquito; Ritmito
++m Carbonatito; Ignimbrito; Latito; Monzonito; Quartzomonzonito; Norito; Troctolito; Harzburgito; Lherzolito; Wehrlito; Websterito; Hornblendito; Basanito; Tefrito; Nefelinito; Picrito; Boninito; Hialoclastito; Perlito; Aplito; Porfirito; Pórfiro; Greisen; Xisto azul; Xisto verde; Cataclasito; Pseudotaquilito; Tactito; Calcarenito; Calcirrudito; Calcilutito; Oolito; Arcósio; Loess; Jaspilito; Taconito; Gossan; Radiolarito; Novaculito; Lapilito; Diamictito; Caliche; Silcrete; Tectito; Impactito; Suevito; Pallasito; Condrito; Fulgurito; Leptinito; Kinzigito; Khondalito; Mudstone; Lamito; Folhelho betuminoso; Teralito; Essexito; Ijolito; Urtito; Larvikito; Rapakivi; Trondhjemito; Enderbito
+mx_sabor_bala
++e Banana com caramelo; Banana caramelada; Morango com leite condensado; Morango e iogurte; Cappuccino; Chá; Própolis; Mel com gengibre; Mel com própolis; Gengibre com limão; Hortelã com chocolate; Menta com chocolate; Erva-cidreira; Romã; Mamão; Açaí; Acerola; Graviola; Pitanga; Cupuaçu; Pera; Ameixa; Lichia; Figo; Laranja com mel; Frutas cítricas; Milho verde; Rapadura; Chantilly; Refrigerante; Nata; Creme de menta; Brigadeiro; Beijinho; Morango do amor; Marshmallow
++m Cardamomo; Jasmim; Matcha; Chá verde; Yuzu; Lima-limão; Toranja; Damasco; Cassis; Jabuticaba; Jaca; Umbu; Siriguela; Seriguela; Carambola; Pitaya; Tropical; Sangria; Rum; Licor; Conhaque; Cachaça; Root beer; Pipoca; Bacon; Limonada; Limonada rosa; Piña colada; Margarita; Torta de limão; Cheesecake; Maple; Malva; Agrião; Salmiakki; Alcaçuz salgado; Caramelo salgado; Durião; Batata-doce; Gergelim; Goma de mascar; Cânfora; Sálvia; Wintergreen; Funcho; Cravo; Noz-moscada; Ice
++u Hibisco; Sabugueiro; Ruibarbo; Marmelo; Umeboshi; Wasabi; Mocha; Pistache; Uva verde; Chimarrão; Erva-mate; Cacau
+mx_site
++r GE
++e Magazine Luiza; Casas Bahia; Submarino; KaBuM!; Tripadvisor; Buscapé; Webmotors; QuintoAndar; Zap Imóveis; Viva Real; iG; R7; Globoesporte; ESPN; Lance; Folha; Estadão; Veja; BBC; CNN; O Globo; Metrópoles; Jovem Nerd; Omelete; Tecmundo; Canaltech; Olhar Digital; Tecnoblog; Techtudo; Catraca Livre; BuzzFeed; Messenger; Bluesky; Google Classroom; INSS; SISU; Enem; Brasil Escola; Toda Matéria; Mundo Educação; Descomplica; Wikihow; Vagalume; Poki; AdoroCinema|Adoro Cinema; Skoob; Google Fotos; Google Docs; Badoo; Vagas.com; Climatempo; Tudo Gostoso|TudoGostoso; Panelinha; Hotmart; Change.org
++m Fandom; WordPress; Blogger; Craigslist; Alibaba; Walmart; Best Buy; Rakuten; Kaggle; Alura; edX; Codecademy; W3Schools; LeetCode; Scratch; Code.org; DeepSeek; Character.AI; Hugging Face; Geoguessr; Wordle; Termo; Chess.com; Lichess; Akinator; Gartic; Gartic Phone; StopotS; Agar.io; Slither.io; Y8; Newgrounds; Kongregate; Armor Games; Transfermarkt; Sofascore; Flashscore; Metacritic; Archive of Our Own; SciELO; Google Acadêmico; Domínio Público; Apoia.se; Linktree; Mega; MediaFire; WeTransfer; The Pirate Bay; Downdetector; Binance; Expedia; Hurb; 123milhas; Skyscanner; Kayak; Buser; ClickBus; Ingresso.com; Sympla; Eventim; Baidu; Yandex; VK; Weibo; Naver; Bilibili; Douyin; Taobao; Coupang; Trovit; Imovelweb; Kibeloco; Não Salvo; Jacaré Banguela; Ah Negão; Sensacionalista; Desciclopédia; Humortadela; Mundo Canibal; Charges.com.br; GameVicio; IGN; Kotaku; The Enemy; The Verge; Wired; TechCrunch; Flogão; Aonde; Zipmail; BOL; Omegle; Chatroulette; Tinychat
++u Space Jam; Zombo.com; The Useless Web; Radio Garden; Window Swap; Pointer Pointer; Excite; Ask Jeeves; Friendster; StarMedia; ZAZ; Usina do Som
+mx_so
++e Windows 8.1; Windows Mobile; Windows Server; Zorin; Deepin; Tails; Kurumin; Satux; Mandriva; Mandrake; Endless OS; Puppy Linux; Knoppix; Alpine; NixOS; Void Linux; Rocky Linux; AlmaLinux; Garuda; EndeavourOS; MX Linux; Bazzite; BSD; Bada; Android|Android TV; Fire OS; One UI; FreeDOS; LineageOS; CyanogenMod
++m VxWorks; RISC OS; IRIX; Tru64; Darwin; SunOS; OpenSolaris; Illumos; OS/360; MVS; VM/CMS; TOPS-20; GNU Hurd; Hurd; GEOS; Xenix; Ultrix; Novell NetWare; NetWare; Sailfish OS; MeeGo; Maemo; Ubuntu Touch; GrapheneOS; Replicant; /e/OS; Contiki; FreeRTOS; TinyOS; RIOT; Zephyr; ThreadX; DragonFly BSD; GhostBSD; PC-BSD; SerenityOS; Redox; Redox OS; Syllable; AROS; MorphOS; eComStation; ArcaOS; DR-DOS; PC-DOS; Apple DOS; ProDOS; Lisa OS; Roku OS; Slax; Damn Small Linux; Trisquel; Qubes OS; Whonix; Parrot OS; BlackArch; Clear Linux; Solus; Mageia; PCLinuxOS; Sabayon
+mx_tatuagem
++e Punhal; Revólver; Batimentos; Eletrocardiograma; Rosto; Nome do filho; Nome da mãe; Nome do namorado; Inicial; Iniciais; Número; Coordenadas; Cristo; Rosto de Jesus; Santo; São Jorge; Virgem Maria; Pata; Cachorro; Pássaro; Beija-flor; Pomba; Elefante; Cavalo; Urso; Raposa; Pantera; Tubarão; Baleia; Polvo; Aranha; Teia de aranha; Lagartixa; Camaleão; Gorila; Cavalo-marinho; Unicórnio; Medusa; Demônio; Diabo; Gueixa; Samurai; Máscara oni; Oni; Buda; Om; Ankh; Pirâmide; Foguete; Astronauta; Avião de papel; Mapa-múndi; Coqueiro; Lótus; Orquídea; Margarida; Flor de cerejeira; Lírio; Trevo; Morango; Cereja; Violão; Símbolo do time; Corinthians; Flamengo; Personagem; Anime; Naruto; Goku; Mickey; Homem-Aranha; Batman; Relíquias da Morte; Código de barras; Laço; Laço vermelho; Beijo; Boca; Lábios; Mão; Mãos em oração; Chave; Cadeado; Corda; Corrente; Raio; Fogo; Chama; Gota; Lágrima; Cinco pontinhos; Paz; Símbolo da paz; Deus; Carpe diem; Versículo; Salmo; Aquarela; Old school; Taça; Cartas; Baralho; Farol; Bicicleta; Moto; Livro; Câmera; Digital; Tatuagem de henna
++m Ideograma; Letra japonesa; Runas; Runa; Valknut; Mjölnir; Vegvisir; Triquetra; Nó celta; Cruz celta; Trisquel; Pentagrama; Cubo de Metatron; Flor da vida; Unalome; Sagrado coração; Coração sagrado; Coração anatômico; Cérebro; Esqueleto; Ossos; Ampulheta; Relógio derretido; Escada; Olho que tudo vê; Maçonaria; Esquadro e compasso; Átomo; Fórmula; DNA; Caduceu; Estetoscópio; Seringa; Tesoura; Navalha; Pente; Cata-vento; Balão; Guarda-chuva; Origami; Tsuru; Pipa; Xícara; Café; Cacto; Abacaxi; Cogumelo; Suculenta; Lavanda; Dente-de-leão; Papoula; Peônia; Crisântemo; Hibisco; Ramo de oliveira; Libélula; Abelha; Joaninha; Vaga-lume; Mariposa; Besouro; Escaravelho; Corvo; Pavão; Flamingo; Falcão; Condor; Galo; Veado; Alce; Rinoceronte; Onça; Arraia; Kraken; Minotauro; Zeus; Poseidon; Atena; Anúbis; Cleópatra; Che Guevara; Marilyn Monroe; Frida Kahlo; Ayrton Senna; Pelé; Maradona; Michael Jackson; Bob Marley; Raul Seixas; Yakuza; Marinheiro; Fita cassete; Videogame; Controle de videogame; Pokébola; Triforce; Símbolo do Superman; Yggdrasil; Lua e sol; Fases da lua; Sol e lua; Galáxia; Arco-íris; Quebra-cabeça; Fita do câncer; Molécula; Blackwork; Manga fechada; Fineline; Trash polka; Neotradicional; Biomecânica
++u Caveira mexicana; Catrina|La Catrina; Punisher; Blackout; Moai; Tiki; Koru; Bordado; Alfinete de segurança; Ferradura; Totem; Gárgula; Baphomet; Mapa do Brasil; Cristo Redentor; Calçadão de Copacabana; Vitral; Kintsugi; Hieróglifo; Código binário; Partitura; Onda sonora; QR code; Baú do tesouro; Máscara de teatro; Ceifador; Foice
+mx_tem_bicicleta
++r Cesta; Retrovisor
++e Assento; Manete de freio; Pastilha de freio; Cabo; Conduíte; Câmbio traseiro; Câmbio dianteiro; Trocador; Cassete; Mesa; Avanço; Caixa de direção; Luz; Lanterna; Cavalete; Capa de selim; Bico; Parafuso; Porca; Adesivo; Cadeirinha; Rolamento; Bolsa; Rosca; Protetor de corrente; Cobre-corrente; Sapata de freio; Sineta
++m Blocagem; Gancheira; Nipple; Niple; Power link; Rolete; Roldana; Espaçador; Tubo superior; Top tube; Tubo inferior; Tubo do selim; Chain stay; Seat stay; Caixa central; Fita antifuro; Rotor; Pinça de freio; Caliper; Mangueira hidráulica; Bar end; Firma-pé; Taquinho; Trava antifurto; Pedaleira; Dropper; Canote retrátil; Tubeless; Selante; Tampa da válvula; Carenagem; Bandeirinha; Franja; Pinhão; Roda livre; Contrapedal; Dínamo; Power meter; Farolete; Pino; Spoke card
++u Headset; Stem; Guia de corrente; Bash guard; Chainring; Aerobar; Clip de triatlo; Passa-cabos
+mx_teorema
++e Teorema dos cossenos; Teorema de D'Alembert; Teorema do valor intermediário; Teorema de Gauss; Teorema da incompletude de Gödel; Teorema binomial; Teorema de Bernoulli; Teorema de Torricelli; Teorema de Arquimedes; Teorema de Stevin; Teorema de Thévenin; Teorema de Norton; Teorema do confronto; Teorema do sanduíche; Teorema das raízes racionais; Teorema de Brianchon; Teorema do trabalho-energia; Teorema da energia cinética; Teorema do impulso
++m Teorema de Bolzano-Weierstrass; Teorema de Heine-Borel; Teorema do ponto fixo; Teorema do ponto fixo de Banach; Teorema de Borsuk-Ulam; Teorema da bola cabeluda; Teorema da curva de Jordan; Teorema de Cantor-Bernstein; Teorema de Cayley; Teorema dos resíduos; Teorema de Fubini; Teorema de Poincaré-Perelman; Teorema de Dirichlet; Teorema de Euclides-Euler; Teorema de Chebyshev; Teorema de Bézout; Teorema de Steiner; Teorema dos eixos paralelos; Teorema de Vieta; Teorema de Sturm; Teorema de Stone-Weierstrass; Teorema de Gauss-Bonnet; Teorema egrégio; Teorema de Carnot; Teorema de Nyquist; Teorema de Shannon; Teorema de Parseval; Teorema de Plancherel; Teorema de Helmholtz; Teorema da equipartição; Teorema do virial; Teorema CAP; Teorema minimax; Teorema de Turán; Teorema de Hall; Teorema de Kuratowski; Teorema de Dilworth; Teorema do macaco infinito; Teorema de Zeckendorf; Teorema de Lucas; Teorema de Monge; Teorema da borboleta; Teorema de Marden; Teorema de Clairaut; Teorema da função inversa; Teorema da função implícita; Teorema do isomorfismo; Teorema da convergência dominada; Teorema do núcleo e da imagem; Teorema de Millman; Teorema de Tellegen; Teorema da máxima transferência de potência; Teorema da superposição; Teorema de Gauss-Markov
++u Teorema de Abel-Ruffini; Teorema de Mordell; Teorema de Faltings; Teorema de Mordell-Weil; Teorema de Vinogradov; Teorema de Zsigmondy; Teorema de Kummer; Teorema de Hurwitz; Teorema de Frobenius; Teorema de Wedderburn; Teorema de Feit-Thompson; Teorema de Burnside; Teorema de Löwenheim-Skolem; Teorema da compacidade; Teorema de Tarski; Teorema de Goodstein; Teorema de Cook-Levin; Teorema de Urysohn; Teorema de Tychonoff; Teorema de Hopf-Rinow; Teorema de Nash-Kuiper; Teorema de Riemann-Roch; Nullstellensatz; Teorema de Lindemann; Teorema de Lindemann-Weierstrass; Teorema de Gelfond-Schneider; Teorema de Feuerbach; Teorema da pizza; Teorema de Pitot; Teorema de Holditch; Teorema de Thébault; Teorema de Van Aubel; Teorema de Carathéodory; Teorema de Radon-Nikodym; Teorema de Egorov; Teorema de Picard; Teorema de Montel; Teorema de Rouché; Teorema de Hadamard; Teorema de Erdős-Kac; Teorema das cinco cores; Teorema de Sperner; Teorema de Sylvester-Gallai; Teorema da amizade; Teorema da galeria de arte; Teorema de Birkhoff; Teorema ergódico; Teorema de Buckingham; Teorema pi de Buckingham
+mx_tipo_talher
++e Garfo de salada; Garfo de mesa; Faca de mesa; Faca de carne; Faca de sobremesa; Faca serrilhada; Pegador de macarrão; Pegador de gelo; Colher de mel; Faca de plástico; Talher de inox; Trinchante; Colher de molho; Colher de medida; Colher infantil; Palitinho; Garfinho; Colher bailarina; Garfo de petisco; Garfo de aperitivo; Garfo de bolo; Garfo de carne; Garfo de servir; Garfo-colher
++m Colher de caldo; Colher de consommé; Colher de caviar; Colher de absinto; Colher de grapefruit; Colher de mostarda; Colher de açúcar; Colher de geleia; Colher de parfait; Colher sopeira; Colher de espresso; Garfo de escargot; Garfo de lagosta; Garfo de frutos do mar; Garfo de espaguete; Garfo de frutas; Pinça de escargot; Pinça de lagosta; Alicate de lagosta; Pinça de açúcar; Pinça de gelo; Faca de frutas; Faca de fruta; Faca de lanche; Espátula de peixe; Espátula de manteiga; Tesoura de uva; Tesoura de aves; Pá de torta; Pá de lasanha; Pegador de aspargos; Colher de risoto; Sujeo; Jeotgarak; Colher chinesa; Renge; Knork; Splayd; Runcible spoon; Colher de azeitona
++u Colher de tutano; Colher de chocolate quente; Colher de ovo; Garfo de picles; Garfo de melão; Colher de coalhada; Faca de tomate; Faca de bolo; Colher de demi-tasse; Colher de compota
+mx_universidade
++r Anhanguera
++e UFERSA; UFSJ; UNIFEI; UFVJM; CEFET; IFSP; IFRJ; Unicentro; UENP; FURB; Unisul; UCS; UPF; Feevale; ULBRA; PUC Goiás; UESB; URCA; UERN; UEMA; UESPI; UEPA; UEA; UERR; UEAP; UNEMAT; Unitins; Cásper Líbero; Belas Artes; FEI; Mauá; FMU; Unicsul; São Judas; UNISANTA; UniSantos; Metodista; UMC; Senac; Fatec; UniCEUB; Católica de Brasília; UCB; Uninter; Uniasselvi; Unama; Uninassau; Unicap; UCSal; Veiga de Almeida; Cândido Mendes; Gama Filho; Unigranrio; Santa Úrsula; Newton Paiva; UniBH; Fumec; Uniube; Unifran; Unimar; Unitau; Uniso; Unimep; Brown; Duke; Ohio State; Penn State; USC; St Andrews; Durham; Nova de Lisboa; Sapienza|La Sapienza; ETH; EPFL; Leuven; La Plata; Córdoba; São Marcos; Uniandes; Universidade da República; UBC; Waterloo; Waseda; Keio; SNU; Monash; Wits; Al Quaraouiyine; Vanderbilt; Emory; Rice; Tufts; Howard; Gallaudet
++m HEC; Tartu; Jaguelônica; Agostinho Neto; Eduardo Mondlane; Sankoré; UFJ; UFCAT; UFNT; UFCSPA; UFGD; UNIFESSPA; UFOPA; UFRA; UNCISAL; UNEAL; UNESPAR; UNDF; FACAMP; Santa Marcelina; São Camilo; Zumbi dos Palmares; Mogi das Cruzes; UNG; Barão de Mauá; Moura Lacerda; UniRitter; UNIJUÍ; URI; Unisc; Univates; Unesc; Univille; Unochapecó; Unoesc; UNC
+mx_uva_vinho
++e Aragonez; Concord; Glera; Lorena; Alicante Bouschet; Trincadeira; Riesling Itálico; Seyval; Couderc; Violeta; Rúbea
++m Bastardo; Tinta Cão; Alfrocheiro; Jaen; Antão Vaz; Roupeiro; Síria; Bical; Trajadura; Azal; Viosinho; Gouveio; Códega; Macabeo; Xarel·lo; Parellada; Airén; Cinsault; Counoise; Marsanne; Roussanne; Muscadelle; Colombard; Folle Blanche; Aligoté; Négrette; Fer Servadou; Rondinella; Molinara; Negroamaro; Verdicchio; Vernaccia; Refosco; Raboso; Friulano; Ribolla Gialla; Müller-Thurgau; Dornfelder; Hárslevelű; Kadarka; Agiorgitiko; Norton; Peverella; Rebo; Egiodola; BRS Lorena; BRS Violeta; BRS Cora; BRS Magna; Itália; Thompson; Rubi; Benitaka; Vidal
++u Chasselas; Persan; Altesse; Clairette; Bourboulenc; Terret; Kerner; Scheurebe; Bacchus; St. Laurent; Portugieser; Rotgipfler; Zierfandler; Pošip; Teran; Vranac; Melnik; Moschofilero; Savatiano; Limnio; Koshu; Öküzgözü; Boğazkere; Narince; Kalecik Karası; Timorasso; Pecorino; Passerina; Ciliegiolo; Canaiolo; Colorino; Gaglioppo; Catarratto; Grillo; Inzolia; Zibibbo; Listán Negro; Listán Blanco; Ruby Cabernet; Baco Noir; Marechal Foch; Ramisco; Moreto; Rufete; Donzelinho; Periquita; Cerceal; Rabo de Ovelha; Perrum; Dona Branca
+mx_virus_doenca
++e Rinovírus; Adenovírus; Gripe espanhola; H3N2; H7N9; SARS-CoV-2; Herpes labial; Herpes genital; Epstein-Barr; Parvovírus; Parvovirose; Doença mão-pé-boca; Coxsackie; Enterovírus; Condiloma; Vírus sincicial; Vírus sincicial respiratório; Pneumonia viral; Meningite viral; Gastroenterite; Encefalite; Vírus do Nilo; Febre do Nilo; Lassa; Arbovirose; Metapneumovírus; Parainfluenza; Cinomose; FIV; FeLV; Febre aftosa; Peste suína; Newcastle; Mosaico do tabaco
++m Crimeia-Congo; Febre hemorrágica da Crimeia-Congo; Guanarito; Rocio; Encefalite de São Luís; Encefalite transmitida por carrapato; Powassan; Kyasanur; Tacaribe; Sin Nombre; Hantaan; Puumala; Astrovírus; Sapovírus; Calicivírus; Poliomavírus; Vírus JC; Vírus BK; Sarcoma de Kaposi; HHV-8; HHV-6; Cowpox; Varíola bovina; Orf; Ectima contagioso; Torque teno; Papiloma; Coriomeningite linfocítica; Raiva bovina; Echovírus; Vírus Ross River; Ross River; O'nyong-nyong; Barmah Forest; Usutu; Bunyavírus; Febre papatasi; Encefalite de La Crosse; Vírus Heartland; Febre de Bourbon; Febre hemorrágica boliviana
+mx_vulcao
++e Puracé; Santiaguito; Crater Lake; Soufrière Hills; Hunga Tonga-Hunga Ha'apai; Taupo; Ontake; Campi Flegrei; Campos Flégreos; Monte Quênia; Pico; Capelinhos; Askja
++m Lonquimay; Lautaro; Maipo; Parinacota; Isluga; Guallatiri; Sajama; Uturuncu; Huaynaputina; Antisana; Quilotoa; Sierra Negra; Wolf; Nevado del Huila; Nevado del Tolima; Barva; Rincón de la Vieja; Concepción; Maderas; Cerro Negro; Cosigüina; Santa Ana; Tajumulco; Atitlán; El Chichón; Orizaba; Baker; Adams; Mazama; Augustine; Cleveland; Shishaldin; Kanlaon; Bulusan; Dieng; Galunggung; Gede; Papandayan; Raung; Kawah Ijen; Manam; Ambae; Ambrym; Rangitoto; Egmont; Usu; Bandai; Zao; Suwanosejima; Tokachi; Kikai; Aira; Baekdu; Changbaishan; Hallasan; Bezymianny; Kronotsky; Avachinsky; Nemrut; Hasan; Meru; Longonot; Elgon; Emi Koussi; Karisimbi; Dallol; Nabro; Nyos; Siple; Herðubreið; Öræfajökull; Snæfellsjökull; Bárðarbunga; Holuhraun; Nisyros; Methana; Colli Albani; Pantelleria; Marsili; Lipari; Tamu
++u Dukono; Ibu; Karymsky; Semisopochnoi; Ebeko; Chirinkotan; Aogashima; Miyakejima; Nishinoshima; Kverkfjöll; Cotacachi; Cumbal; Doña Juana; Azufral; Chiles; Planchón-Peteroa; Descabezado Grande; Quizapu; Nevados de Chillán; Antuco; Callaqui; Mocho-Choshuenco; Melimoyu; Corcovado; Michinmahuida; Long Valley; Bolsena; Laacher See; Puy de Dôme; Chaîne des Puys
+mx_lembra_brasil
++e Jogo do bicho; Camisa amarela; Saci-pererê; Rio Amazonas; São João; Corrupção; Boleto; Tropical; Diversidade; Samba no pé; Independência; Quindim; Guaraná Antarctica; Cocar; Ipê-amarelo; Boto-cor-de-rosa
++m Calçadão de Copacabana; Filtro de barro; Copo americano; Ziriguidum; Ouro Preto; Aleijadinho; Escravidão; Zumbi dos Palmares; Quilombo; Cangaço; Lampião; Fitinha do Senhor do Bonfim; Tacacá; Boi-bumbá; Festival de Parintins; Araucária; Cruzeiro do Sul; Tropa de Elite; Cidade de Deus; Central do Brasil; Ainda Estou Aqui; Fernanda Montenegro; Sepultura; Gol de placa; Zico; Garrincha; Bebeto; Gabriel Medina; Surfe; Altinha; Mosquito; Dengue; Horário de verão; CPF; Réveillon; Vatapá; Pizza paulista; Cuscuz; Cupuaçu; Maracujá; Cafezinho; Tupi
++u Biotônico Fontoura; Emília; Sítio do Picapau Amarelo; Tarsila do Amaral; Abaporu; Semana de 22; Itaipu; Transamazônica; Teatro Amazonas; MASP; Muriqui; Lobo-guará; Ariranha; Jesuítas; Telebrás; Jeca Tatu; Zeca Pagodinho; Cartola; Choro; Pixinguinha; Villa-Lobos; Tropicália; Tropicalismo; Os Mutantes; Astronauta Marcos Pontes; Farinha; Rapadura; Dadinho; Baiana; Baiana do acarajé
+mx_lembra_eua
++e Joe Biden; Batman; Guerra; Exército; 11 de Setembro; Torres Gêmeas; Empire State Building; Ponte do Brooklyn; Kobe Bryant; Michael Phelps; Bill Gates; Steve Jobs; Pizza; Manteiga de amendoim; Churrasco; Natal; Ônibus amarelo; High school; Copo vermelho; Rap; Imperialismo; American dream; Imigração; Potência; Washington; Seattle; Star Wars; Titanic; Foguete; Neil Armstrong; Bomba atômica; Guerra Fria; Vietnã; 50 estados; Estrelas; Listras; Bisão; Milho; Tênis
++m Nascar; Hóquei; Super-herói; Racismo; Black Lives Matter; Apache; Pocahontas; Nova Orleans; Mardi Gras; Calçada da Fama; Aspen; Yellowstone; Niágara; Cataratas do Niágara; Everglades; Furacão; Tornado; Camaro; Chevrolet; Boeing; Budweiser; Uísque; Bourbon; Jack Daniel's; Apple pie; Nachos; Root beer; Dr Pepper; Oreo; M&M's; Reese's; Campbell's; Andy Warhol; Pop art; Milha; Fahrenheit; Primeira Emenda; Constituição; Watergate; Nixon; Alcatraz; Al Capone; Lei Seca
++u Mayflower; Peregrinos; Treze Colônias; Boston Tea Party; Guerra de Secessão; Sino da Liberdade; Liberty Bell; Filadélfia; Rocky; Rocky Balboa; Roswell; Groundhog Day; Dia da Marmota; Drive-thru; Drive-in; Diner; Subúrbio; Twinkies; Betsy Ross; Benjamin Franklin; Thomas Edison; Mark Twain; Edgar Allan Poe; Walt Disney; Oprah; Oprah Winfrey; Jeep; Zippo; Amish; Mórmon; Salt Lake City; Miss América; Coney Island; Woodstock; Cabo Canaveral; Apollo 11; In God We Trust
+mx_lembra_rio
++r Violência; Assalto; Futebol
++e Mate Leão; Mate de praia; Calçadão de Copacabana; Fogos de Copacabana; Complexo do Alemão; Quinta da Boa Vista; Museu Nacional; Aterro do Flamengo; Pedra do Arpoador; Recreio; Real Gabinete Português; AquaRio; Roda-gigante; Malandragem; Biscoito; Caô; Milícia; Arrastão; UPP; Zona Sul; Gávea; Bolinho de bacalhau; Mar; Feira de São Cristóvão
++m VLT; SuperVia; Trem; Piscinão de Ramos; Ramos; Bate-bola; Paquetá|Ilha de Paquetá; Pista Cláudio Coutinho; Morro da Urca; Mirante Dona Marta; Parque Lage; Dom Pedro II; Dom João VI; Seu Jorge; Cazuza; Noel Rosa; Cartola; Marielle Franco; Marielle; Podrão; Guaravita; Guaracamp; Frescão; Gatonet; Pipa; Laje; Churrasco na laje; Joatinga; Praia Vermelha; São Conrado; Voo livre; Jacarepaguá
++u Candelária; Igreja da Penha; Igreja da Candelária; Palácio Guanabara; Palácio do Catete; Pequena África; Mercadão de Madureira; Cadeg; Oswaldo Cruz; Império Serrano; Fundo de Quintal; Bola Preta; Sargento Pimenta; Monobloco; Bar Luiz; Bonde de Santa Teresa; Geneal; Hot dog Geneal; Angu do Gomes; Revolta da Vacina; Tamoios; Estácio de Sá; Villa-Lobos; Burle Marx; Dona Marta; Profeta Gentileza; Gentileza gera gentileza; Lota de Macedo Soares; Posto 9; Circo Voador
+mx_lembra_sp
++r Engarrafamento
++e Santos; Bairro da Liberdade; Japonês; Praça da Sé; Banespa; Moema; Itaim Bibi; Berrini; Lapa; B3; Autódromo de Interlagos; Terra da garoa; Selva de pedra; Sotaque; Lotação; Trem lotado; Pichação; Bauru; Cuscuz paulista; Independência; Ipiranga; Demônios da Garoa; Mamonas Assassinas; SBT; Aeroporto de Congonhas; Campinas; Represa Billings; Guarapiranga; Hopi Hari; Campos do Jordão; Ubatuba; Guarujá; Litoral; Alagamento
++m Sambódromo do Anhembi; Anhembi; Vai-Vai; Gaviões da Fiel; Galeria Pagé; Shopping Oi; Feira da madrugada; Zé do Caixão; Mário de Andrade; Oswald de Andrade; Tarsila do Amaral; Obelisco do Ibirapuera; Estátua do Borba Gato; José de Anchieta; Padre Anchieta; Viaduto do Chá; Vale do Anhangabaú; Anhangabaú; Casa das Rosas; Japan House; Instituto Moreira Salles; Memorial da América Latina; Sesc; Villa-Lobos; Horto Florestal; Parque da Água Branca; Playcenter; Mirante do Vale; Edifício Martinelli; Hotel Unique; Jockey Club; Instituto Butantan; Hospital das Clínicas; Sírio-Libanês; ZL; Grajaú; Cidade Tiradentes; Grande ABC; Santo André; São Bernardo; Osasco; Barzinho; Happy hour; Coworking; Startup; Patinete; Padoca; Bar Brahma; Ipiranga com São João; Dogão; Festa de Nossa Senhora Achiropita; Achiropita; San Gennaro; Festa Junina
++u Ronda; Paulo Vanzolini; Sabotage; Ira!; Itamar Assumpção; Vanguarda paulista; Teatro Oficina; Zé Celso; Cemitério da Consolação; Edifício Joelma; Joelma; Matarazzo; Francisco Matarazzo; Revolução de 32; Revolução Constitucionalista; MMDC; Estação Júlio Prestes; Museu Catavento; Kasato Maru; Mappin; Templo de Salomão; Parque Trianon; Trianon
+mx_cidade_historica
++r Roma; Atenas; Jerusalém; Paris; Cairo; Pompeia; Tróia; Esparta; Babilônia; Istambul; Machu Picchu; Veneza; Florença; Constantinopla; Alexandria
++e Lisboa; Porto; Évora; Sintra; Coimbra; Guimarães; Braga; Toledo; Granada; Córdoba; Sevilha; Segóvia; Ávila; Salamanca; Santiago de Compostela; Mérida; Cartago; Persépolis; Petra; Palmira; Jericó; Damasco; Alepo; Bagdá; Meca; Medina; Bizâncio; Corinto; Tebas; Mênfis; Luxor; Gizé; Abu Simbel; Olímpia; Delfos; Micenas; Cnossos; Éfeso; Pérgamo; Mileto; Rodes; Siracusa; Herculano; Pisa; Siena; Verona; Ravena; Assis; Milão; Nápoles; Berlim; Praga; Budapeste; Bruges; Cracóvia; Dubrovnik; Edimburgo; York; Bath; Londres; Moscou; São Petersburgo; Nuremberg; Heidelberg; Cusco; Quito; Lima; Potosí; Sucre; Cartagena; Tikal; Chichén Itzá; Teotihuacán; Tenochtitlán; Palenque; Tulum; Copán; Havana; Trinidad; Antigua; Colonia del Sacramento; Colônia do Sacramento; Angkor; Kyoto; Quioto; Nara; Xi'an; Pequim; Lhasa; Varanasi; Agra; Délhi; Samarcanda; Bukhara; Timbuktu; Axum; Lalibela; Marrakech; Fez; Ur; Uruk; Nínive; Ugarit; Biblos; Sidon; Tiro; Susa; Harappa; Mohenjo-daro; Hiroshima; Filadélfia; Boston; Quebec; Williamsburg
++m Estância; Rio Pardo; Embu das Artes; Tomar; Batalha; Sagres; Mértola; Monsaraz; Marvão; Elvas; Numância; Sagunto; Tarragona; Cádiz; Avignon; Carcassonne; Reims; Rouen; Chartres; Arles; Nîmes; Lyon; Aachen; Trier; Colônia; Worms; Augsburgo; Regensburg; Lübeck; Rothenburg; Salzburgo; Innsbruck; Český Krumlov; Tallinn; Riga; Vilnius; Kiev; Novgorod; Suzdal; Kazan; Split; Kotor; Ohrid; Plovdiv; Sighișoara; Mostar; Sarajevo; Matera; Volterra; San Gimignano; Lucca; Paestum; Agrigento; Óstia; Hattusa; Göbekli Tepe; Çatalhöyük; Hierápolis; Antioquia; Tarso; Cesareia; Massada; Jaffa; Acre; Baalbek; Bosra; Dura Europos; Hatra; Nippur; Lagash; Eridu; Kish; Mari; Ebla; Assur; Nimrud; Ctesifonte; Isfahan; Shiraz; Yazd; Pasárgada; Ecbátana; Merv; Khiva; Herat; Taxila; Hampi; Khajuraho; Jaipur; Udaipur; Bagan; Sukhothai; Ayutthaya; Luang Prabang; Hoi An; Hué; Borobudur; Yogyakarta; Malaca; Luoyang; Nanquim; Kaifeng; Pingyao; Lijiang; Kamakura; Nikko; Gyeongju; Meroé; Gondar; Djenné; Gao; Benin; Ifé; Grande Zimbábue; Kilwa; Zanzibar; Leptis Magna; Cirene; Volubilis; Meknes; Rabat; Cahokia; Mesa Verde; Santa Fé; St. Augustine; Charleston; Savannah; Guanajuato; Oaxaca; Puebla; Uxmal; Cobá; Calakmul; Monte Albán; Tula; Tlatelolco; El Tajín; Caral; Chan Chan; Tiahuanaco; Tiwanaku; Arequipa; Ollantaytambo; Cuenca; Popayán; Mompox; Villa de Leyva; Cidade Velha
++u Aigai; Argos; Tirinto; Pilos; Messene; Selinunte; Segesta; Tell el-Amarna; Amarna; Ávaris; Tânis; Heliópolis; Per-Ramsés; Napata; Kerma; Tombos; Gordion; Sardes; Halicarnasso; Trebizonda; Edessa; Dvin; Ani; Mtskheta; Ubar; Marib; Sana'a; Shibam; Sigiriya; Anuradhapura; Polonnaruwa; Pataliputra; Vijayanagara; Lothal; Dholavira; Karakorum; Xanadu; Dunhuang; Mỹ Sơn; Prambanan; Trowulan; Nan Madol; Bonampak; Yaxchilán; Kaminaljuyú; Quiriguá; Joya de Cerén; León Viejo; Panamá Viejo; Santo Domingo; Port Royal
+carros
++e Xiaomi; Baojun; KG Mobility; DS Automobiles; Volga; FNM; Vemag; Maruti; AMG; Wiesmann
++m OM; Siata; Delahaye; Venturi; Aixam; Voisin; Wolseley; Alvis; Allard; Ginetta; Gordon Murray; Gumpert; Apollo; Goggomobil; Glas; Brilliance; Zotye; Foton; Roewe; Voyah; Denza; Yangwang; Ora; Tank; Wey; Exeed; iCar; Neta; Seres; Skywell; Landwind; Trumpchi; Aion; Hozon; VinFast; HSV; Togg; Tofaş; Saipa; Paykan; Hindustan; Bajaj; FSO; Syrena; ZIS; Izh; Luaz; Brasinca; Bianco; Adamo; Chamonix; Romi; Uirapuru; Bugre; Dacon; Siam Di Tella; IKA; Geo; DeSoto; Imperial; Edsel; Stutz; Kaiser-Frazer; Crosley; Checker; SSC; Czinger; Lordstown; VPG; Slate; Prince; Hino; Eunos; Efini
++u Zagato; Pininfarina; Stanguellini; Moretti; Minerva; Bricklin; McLaughlin; Russo-Balt; Jawa; Steyr; Puch; Gräf & Stift; Austro-Daimler; Lohner; Sbarro; Westfield
+programacao
++e VB.NET; VBScript; Shell Script; T-SQL; ReasonML; Apex; SPSS; XML; JSON; Markdown; LaTeX; Blockly; Verilog; VHDL; SystemVerilog; LabVIEW; Ladder; Q#; Chapel; Fortress; PureScript; Vala; Maple; AutoHotkey; AutoIt; Batch; AppleScript; Luau; UnrealScript; GML; CUDA; WebAssembly; Hy; Curry; Logtalk; ColdFusion; JSP; Harbour; xHarbour; ZPL; Birl; Delégua; Move; Vyper; Cairo; Cypher; GraphQL; Ballerina; Pharo; Alice; Hopscotch; ArnoldC; Rockstar; Emojicode; Ook!; Cow; Unlambda; FALSE; Speedcoding; FLOW-MATIC; CORAL 66; Hope; Alef; Modula-3; Euler; COMAL; NetRexx; JCL; Nemerle; Genie; Small Basic; Gambas; True BASIC; Cg; Metal; WGSL; Futhark; Halide; Bicep; HCL; Nix; Dhall; Jsonnet; CUE; Pkl; Starlark; Wren; Squirrel; Janet; Fennel; Moonscript; AngelScript; Papyrus; QuakeC; TADS; Ink; Ring; Jai; Hare; Beef; Roc; Unison; Koka; Flix; Grain; ATS; Isabelle; TLA+; Alloy; Z; Datalog
+redes
++e QQ; Flogão; Truth Social; Gettr; Vimeo; Dailymotion; Musical.ly; Dubsmash; Triller; Likee; Bigo Live; Curious Cat; NGL; Netlog; Tagged; Foursquare; Swarm; Yubo; OkCupid; Facebook Dating; Omegle; Chatroulette; Sarahah; Secret; Lemon8; Skoob; Untappd; Last.fm; DeviantArt; Behance; Dribbble; Pixiv; Amino; Digg; StumbleUpon; Delicious; 9GAG; 4chan; Bilibili; Xiaohongshu; RedNote; Zhihu; Kuaishou; Douban; Renren; Naver; KakaoStory; Cyworld; Odnoklassniki; Mixi; Ameba; ShareChat; Moj; Snackvideo; Viadeo; Slack; Nextdoor; Couchsurfing; Meetup; Gowalla; MeWe; Poparazzi; Dispo; Lapse; Locket; Noplace; Airchat; T2; Hive Social; Pillowfort; Dreamwidth; Blogger; WordPress; Yahoo Respostas; Drimio; Via6; Gazzag; Bate-papo UOL; Be2; Peabirus; Multiply; SixDegrees; Classmates; Friends Reunited; Marco Polo; BBM; BlackBerry Messenger; Whisper; After School; Tribel; Gas; Pixelfed; PeerTube; Misskey; Friendica; Damus; Farcaster; Warpcast; Neocities; Tuenti; Skyrock; StudiVZ; StayFriends; Hyves; Nasza Klasa; Draugiem; iWiW; Fotka; Grono; Skout; Hot or Not; Twoo; Meetic; Tantan; Momo
+ilhas
++r Austrália
++e Morro de São Paulo; Martim Vaz; Parintins; Tupinambarana; Anhatomirim; Ilha dos Lobos; Santo Amaro; Ilha da Coroa Vermelha; Maracá; Caviana; Mexiana; Formentera; Tenerife; La Palma; La Gomera; El Hierro; Porto Santo; Jersey; Lofoten; Belle-Île; Fehmarn; Porto Rico; Granada; Dominica; Anguilla; Saint Barth; São Bartolomeu; Bonaire; Turks e Caicos; Isla Mujeres; Holbox; San Andrés; Providencia; Terra do Fogo; Juan Fernández; Staten Island; Key West; Prince Edward; Midway; Guam; Tonga; Nauru; Tuvalu; Papua Nova Guiné; Timor-Leste; Molucas; Boracay; Phi Phi; Koh Lanta; Langkawi; Singapura; Hainan; Macau; Iwo Jima; Sado; Andaman; Nicobar; Reunião; Comores; Mayotte; Bazaruto; Bijagós; Bahrein; Palm Jumeirah; Yas; Sacalina; Curilas; Deception; Niue
++m Chuuk; Tarawa; Kwajalein; Funafuti; Tetiaroa; Bimini; Exuma; Nassau; Roanoke; Mackinac; Prince of Wales; Grímsey; Achill; Inishmore; Skellig; Texel; Walcheren; Helgoland; Solovetsky; Valaam; Ilha das Serpentes; Favignana; Pantelleria; Vulcano; Ustica; Giglio; Ponza; Procida; Asinara; Berlenga; Berlengas; Culatra; Tavira; Armona; Desertas; Selvagens; Perejil; Lamu; Nosy Be; Elefantina; Bubaque; Carabane; Fadiouth; Kerkennah; Île de la Cité; Île d'If; Governors Island; Rikers; Coney Island; Ilha do Medo; Ilha de Deus; Ilha do Pavão; Ilha dos Marinheiros; Ilha da Pintada; Ilha de Porto Belo; Ilha da Paz; Ilha dos Porcos; Ilha Porchat; Ilha Urubuqueçaba; Ilha Solteira; Cajual; Ilha de Outeiro; Maiandeua; Ilha do Ferro; Ilha do Massangano; Croa do Goré
+rios
++r Nilo; Sena; Danúbio; Tâmisa; Mississippi; Tejo; Ganges; Reno; Jordão; Volga
++e Yangtzé; Amarelo; Mekong; Congo; Níger; Zambeze; Orange; Limpopo; Tigre; Eufrates; Indo; Bramaputra; Missouri; Colorado; Hudson; Potomac; Ohio; Columbia; Yukon; Mackenzie; Da Prata; Prata; Orinoco; Magdalena; Beni; Açu; Mossoró; Corrente; Aporé; Jundiaí; Loire; Ródano; Garona; Marne; Somme; Mosela; Oder; Vístula; Spree; Meno; Pó; Tibre; Arno; Rubicão; Ádige; Ebro; Douro; Guadiana; Guadalquivir; Mondego; Minho; Sado; Vouga; Cávado; Tamega; Severn; Trent; Mersey; Tyne; Clyde; Shannon; Liffey; Escalda; Mosa; Sava; Drava; Dniestre; Dniepre; Don; Ural; Neva; Moscova; Ob; Lena; Ienissei; Amur; Irtich; Dvina; Vltava; Morava; Aar; Isar; Neckar; Ruhr; Weser; Senegal; Gâmbia; Volta; Okavango; Cuanza; Cunene; Kasai; Ubangi; Nilo Azul; Vaal; Rovuma; Shire; Tana; Yamuna; Godavari; Krishna; Kaveri; Irrawaddy; Salween; Chao Phraya; Das Pérolas; Yalu; Tumen; Sumida; Shinano; Ishikari; Jhelum; Chenab; Sutlej; Cabul; Helmand; Amu Darya; Sir Darya; Murray; Darling; Waikato; Sepik; Arkansas; Tennessee; Snake; Platte; Illinois; Wabash; Allegheny; Delaware; Connecticut; Savannah; Sacramento; San Joaquin; Brazos; Fraser; Saskatchewan; Ottawa; Churchill; Usumacinta; San Juan; Motagua; Guaviare; Caquetá; Marañón; Ucayali; Huallaga; Urubamba; Madre de Dios; Pilcomayo; Bermejo; Bío-Bío; Maipo; Mapocho; Essequibo; Berbice; Demerara; Maroni; Caroní; Arauca
++m Jaú; Bacajá; Maués; Longá; Choró; Joanes; Cricaré; Santo Anastácio; Itapetininga; Juquiá; Betari; Tijucas; Tramandaí; Amambai; Anhanduí; Cabaçal; Sepotuba; Manuel Alves; Tijuco; Suaçuí; Pampã; Gorutuba; Jequitaí; Indaiá; Olt; Lot; Tarn; Dordonha; Charente; Isère; Durance; Doubs; Oise; Aisne; Yonne; Vilaine; Adour; Var; Lahn; Fulda; Werra; Havel; Neisse; Warta; Bug; Nemunas; Daugava; Narva; Torne; Glomma; Tay; Tweed; Forth; Wye; Avon; Ouse; Boyne; Ticino; Adda; Oglio; Mincio; Brenta; Volturno; Tagliamento; Isonzo; Drin; Vardar; Maritsa; Siret; Pripyat; Desna; Kama; Vyatka; Petchora; Angara; Aldan; Vilyuy; Kolyma; Indigirka; Ussuri; Sungari; Huai; Kura; Halys; Meandro; Orontes; Jarmuque; Karun; Ziz; Draa; Mulucha; Medjerda; Cestos; Komoé; Bandama; Ogooué; Logone; Lualaba; Aruwimi; Kwango; Kafue; Luangwa; Pungwe; Tugela; Omo; Awash; Juba; Shebelle; Mara; Rufiji; Kagera; Yarra; Derwent; Clutha; Whanganui
+ge_cidadesafrica
++e Sfax; Hammamet; Polokwane; Nacala; Bukavu; Agadez; Serekunda; Gao; Ceuta; Melilla
++m Tozeur; Sirte; Siwa; Lamu; Kasane; Rundu; Kimberley; Knysna; Sun City; Upington; Vilanculos; Angoche; Uíge; Saurimo; Menongue; Soyo; Mbuji-Mayi; Kolwezi; Lambaréné; Arlit; Parakou; Elmina; San-Pédro; Buchanan; Makeni; Kankan; Nzérékoré; Cacheu; Bolama; Chinguetti; Assomada; Santa Maria; Espargos; Mahajanga; Toliara; Fianarantsoa; Mamoudzou; Curepipe
+ge_cidadesamnorte
++e Beverly Hills; Santa Bárbara; Galveston; Jersey City; Atlantic City; Syracuse; Salem; Tacoma; Eugene; Green Bay; Ann Arbor; West Palm Beach; Naples; Morelia; Saint John's
++m Kamloops; Saint John; Longueuil; Lethbridge; Medicine Hat; Moose Jaw; Churchill; Jasper; Tampico; Nuevo Laredo; Reynosa; Matamoros; Pachuca; Tlaxcala; Uruapan; Ecatepec; Tlaquepaque; Nogales; Ciudad Victoria; Trinidad; Ocho Rios; Negril; Santiago de los Caballeros; Puerto Plata; Ponce; La Ceiba; Granada; Masaya; Liberia; Biloxi; Augusta; Roanoke; Annapolis; Wilmington; Princeton; Harrisburg; Scranton; Allentown; Ithaca; Yonkers; Montpelier; Bangor; Duluth; Rapid City; Pierre; Helena; Missoula; Bozeman; Casper; Ogden; Flagstaff; Yuma; Olympia; Redmond; Cupertino; Mountain View; Stockton; Hilo; Ketchikan; Nome; Sitka; Evanston; Gary; Kalamazoo; Morgantown; Pensacola; Sarasota; Clearwater; Fort Myers; Los Alamos; Philipsburg; Fort-de-France; Pointe-à-Pitre; Charlotte Amalie; Cockburn Town
+ge_cidadesamsul
++r Buenos Aires; Rio de Janeiro; São Paulo; Santiago; Lima; Bogotá; Montevidéu; Assunção; La Paz; Caracas; Quito; Brasília; Salvador; Fortaleza; Recife; Curitiba; Porto Alegre; Belo Horizonte
++e Águas Calientes; Sucre; Copacabana; Luque; Artigas; Tacuarembó; Melo; Chuy; Santa Elena de Uairén; Georgetown; Paramaribo; Caiena; Lethem; Nieuw Nickerie; Manaus; Belém; Natal; Goiânia; Florianópolis; Vitória; Campo Grande; Teresina; João Pessoa; Maceió; Aracaju; Palmas; Porto Velho; Rio Branco; Boa Vista; Campinas; Santos; Foz do Iguaçu; Ouro Preto; Joinville; Londrina; Niterói; Petrópolis; Gramado; Búzios; Porto Seguro; Uberlândia; Ribeirão Preto; Sorocaba; Osasco; Guarulhos; Blumenau; Caxias do Sul
++m Río Grande; Rawson; Viedma; Villa María; Olavarría; Junín; Pergamino; San Isidro; Oberá; Paso de los Libres; Esquel; Coyhaique; Castro; Ancud; Ovalle; Quillota; San Antonio; Sincelejo; Buenaventura; Palmira; Yopal; Arauca; Inírida; Mitú; Puerto Carreño; Barrancabermeja; Tumaco; Ipiales; Zipaquirá; Macas; Zamora; Santo Domingo; Portoviejo; Ilo; Yacuiba; Villazón; Guayaramerín; Rurrenabaque; Caacupé; Coronel Oviedo; Villarrica; Hernandarias; San Bernardino; Bella Vista; Capitán Bado; Mercedes; Minas; Florida; Canelones; Las Piedras; Bartica; Albina; Moengo; Saint-Laurent-du-Maroni; Saint-Georges
+ge_cidadesasia
++r Tóquio; Pequim; Seul; Bangkok; Nova Délhi; Singapura; Jerusalém; Bagdá; Teerã; Manila; Jacarta; Cabul; Doha; Abu Dhabi; Beirute; Damasco
++e Pyongyang; Ulan Bator; Goa; Katmandu; Timbu; Colombo; Malé; Phnom Penh; Vientiane; Naypyidaw; Kuala Lumpur; Putrajaya; Medan; Quezon; Díli; Bandar Seri Begawan; Mashhad; Qom; Palmira; Ramallah; Riad; Cidade do Kuwait; Mascate; Sana; Áden; Ancara; Tbilisi; Ierevan; Baku; Batumi; Astana; Tashkent; Bishkek; Dushanbe; Ashgabat; Yakutsk
++m Beppu; Odawara; Jeonju; Gangneung; Kaesong; Wonsan; Pingyao; Datong; Baoding; Sanya; Dunhuang; Dali; Hsinchu; Hualien; Keelung; Indore; Pondicherry; Paro; Punakha; Biratnagar; Sukhothai; Sihanoukville; Pakse; Vang Vieng; Bagan; Semarang; Palembang; Makassar; Balikpapan; Banda Aceh; Baguio; Makati; Zamboanga; Faluja; Irbid; Khan Yunis; Tabuk; Abha; Al Khobar; Ajman; Fujairah; Göreme; Kutaisi; Magadan; Norilsk; Darkhan
+ge_cidadeseuropa
++r Paris; Londres; Roma; Madri; Lisboa; Berlim; Amsterdã; Moscou; Atenas; Bruxelas; Praga; Copenhague; Estocolmo; Budapeste; Varsóvia; Oslo; Mônaco
++e Setúbal; Leiria; Ponta Delgada; Nazaré; Córdoba; Vigo; La Coruña; Pamplona; Girona; Valladolid; Versalhes; Assis; Berna; Zermatt; Davos; Utrecht; Cardiff; Stavanger; Reykjavik; Poznan; Wroclaw; Auschwitz; Bratislava; Bucareste; Sofia; Plovdiv; Belgrado; Zagreb; Liubliana; Sarajevo; Podgorica; Tirana; Skopje; Pristina; Santorini; Mykonos; Tallinn; Riga; Vilnius; Minsk; Chisinau; Kharkiv; Chernobyl; Pripyat; Mariupol; Nicósia; Andorra la Vella; San Marino; Vaduz; Cidade do Vaticano
++m Vila Real; Viana do Castelo; Guarda; Castelo Branco; Santarém; Beja; Portimão; Lagos; Albufeira; Tomar; Vila Nova de Gaia; Matosinhos; Barcelos; Oviedo; Santander; Logroño; Burgos; León; Cáceres; Mérida; Huelva; Múrcia; Cartagena; Tarragona; Lérida; Ronda; Vitoria; Las Palmas; Chamonix; Biarritz; Dunquerque; Amiens; Toulon; Arles; Troyes; Auxerre; Brescia; Mântua; Orvieto; Arezzo; Matera; Brindisi; Taormina; Cagliari; Aosta; Pompeia; Wiesbaden; Bamberg; Rostock; Baden-Baden; St. Gallen; Montreux; Friburgo; Nijmegen; Mechelen; Ostende; Mons; Blackpool; Canterbury; Stratford-upon-Avon; Windsor; Stirling; Swansea; Newport; Kilkenny; Kiruna; Ålesund; Bodø; Lillehammer; Aalborg; Billund; Tórshavn; Zakopane; Pilsen; Cesky Krumlov; Debrecen; Pécs; Pula; Budva; Rodes; Daugavpils; Tiraspol; Zaporíjia; Kherson; Bakhmut; Rostov; Murmansk; Ufa; Larnaca; Mdina; Gibraltar
+mx_youtuber_br
++r Authentic; Camila Coelho|Coelho; Maisa
++e Peter Toys; Orochi; Mansão Maromba; Nah Cardoso; Malena0202; Lukas Marques; Daniel Molo; Hoje no Mundo Militar; Lully de Verdade; Matheus Canella; Maurício Meirelles; Danilo Gentili; Bolívia; Falcão; Banheiristas; Diogo Defante|Defante; Mítico; Flow Podcast|Flow; Mussoumano; Player Tauz|Tauz; Aruan Felix; Aruan; Acidez Feminina; Mystery; Assombrado|Ana Paula do Assombrado; Baixa Memória; Cifra Club; Hytalo Santos; Pk Regular Game; Buzeira; Kaique Brito; Ivan Baron; Edu Guedes; Tastemade; Paulo Muzy; Pipocando; Super Oito; Otávio Ugá; Matando Robôs Gigantes; Bruna Tavares; Mirian Bottan
++m Cid; Não Salvo; Cid Não Salvo; Guilherme Damiani|Damiani; Maspoxavida; Marcela Tavares; KondZilla|Canal KondZilla; GR6; Erlania e Valentina; Pac; Pac e Mike|Mike; Cherryrar; Gameplayrj; BRKS; Stux; Coldzera; Voltan; Invento na Hora; Tiririca; Ueslei; Canal Ixi; Eu Fico Loko; Drauzio Varella; Tinocando; Tinôco; BláBláLogia; Pirula|Canal do Pirula; Ponto em Comum; Física Total; Rafael Procopio; Matemática Rio; Cortes do Flow; Inteligência Ltda; Inteligência Limitada; Rogério Vilela|Vilela; Ticaracaticast; Bola; Carioca; PodDelas; Tata Estaniecki; Bruna Unzueta; Desce a Letra; Treta News|Tretanews; John Drops; Luiz Mariz; Gato Galáctico|Ronaldo TV; Zico 10|Canal Zico 10; Raiam Santos; Oi Mundo Afora; Nomadroad; Estevam pelo Mundo; Vai pra Disney
++u Mundo Canibal; Irmãos Piologo|Piologo; Rafael Cardoso; Jacaré Banguela; Fernando Mil Grau; Mil Grau; Gusta; Gusta Stockler; Nomegusta; Diário de um Gordo; Rodrigo Tas; Taviao; Sr Pedro|SrPedro; Joaco; Gemaplys; Goularte; Cogu; Saiko; Alan Ferreira; Shevii2k; Jean Mago; Guilherme Gamer; Lipão; Problems Lucas; Rolê Aleatório; Inemafoo; Sr Wilson; Zoio de Gato; Drizzy; Loop Infinito; TecMundo; Coisas de TI; Be!Tech; Escolha Segura; Canaltech; Adrenaline; Pichau; Peperaio; Peperaio Hardware
+mx_youtuber_gringo
++r ElrubiusOMG; Dude Perfect; Tyler Oakley; Wilbur Soot; Sidemen; Miniminter; W2S; Vikkstar; Behzinga; Zerkaa; TBJZL; Kurzgesagt; SmarterEveryDay; MatPat; Game Theory; The Game Theorists; Philip DeFranco; Rhett and Link; Good Mythical Morning; PrestonPlayz; Nelk Boys; Nelk; H3H3; Ethan Klein; iJustine; Unbox Therapy; Collins Key; The ACE Family; Vlad and Niki; T-Series; Cocomelon; Blippi; A for Adley; Safiya Nygaard; Joana Ceddia; Trisha Paytas; Colleen Ballinger; Miranda Sings; Joey Graceffa; Connor Franta; Troye Sivan; Caspar Lee; Alfie Deyes; Joe Sugg; Marcus Butler; Marzia; CaptainSparklez; SkyDoesMinecraft; Myth; Disguised Toast; Joe Rogan; Lex Fridman; Boogie2988; Nostalgia Critic; Angry Video Game Nerd; James Rolfe; Keemstar; iDubbbz; Filthy Frank; Joji; Maxmoefoe; HowToBasic; NileRed; NileBlue; Styropyro; ElectroBOOM; Michael Reeves; William Osman; Simone Giertz; Colin Furze; Primitive Technology; Stuff Made Here; 3Blue1Brown; Numberphile; Johnny Harris; Wendover; RealLifeLore; Half as Interesting; Yes Theory; Drew Binsky; Nas Daily; Mark Wiens; Best Ever Food Review Show; Binging with Babish; Gordon Ramsay; Tasty; 5-Minute Crafts; Troom Troom; WatchMojo; BuzzFeed; BuzzFeed Unsolved; Watcher; Mrwhosetheboss; Austin Evans; JerryRigEverything; Dave2D; Danny Duncan; Max Fosh; Beta Squad; Niko Omilana; AMP; Agent 00; ImAllexx; Memeulous; WillNE; Callux; Deji; ComedyShortsGamer; Emma Blackery; CallMeCarson; Slazo; Jschlatt; Karl Jacobs; Punz; Skeppy; BadBoyHalo; EthosLab; Popularmmos; Jelly; Slogoman; Denis; Flamingo; AlbertsStuff; Dross; DrossRotzank; Mikecrack; TheDonato; Alexby11; Luzu; Wismichu; Dalas Review; Juan Guarnizo; Ari Gameplays|AriGameplays; El Mariana; La Divaza; JD Pantoja; Juan de Dios Pantoja; Los Polinesios; Kika Nieto; Sebastián Villalobos; Badabun; Werevertumorro; Caeli; Escorpión Dorado; Franco Escamilla; Wuant; RicFazeres; Windoh; SirKazzio; Cyprien; Squeezie; Tibo InShape; McFly et Carlito; Gotaga; Inoxtag; Amixem; Michou; Gronkh; BibisBeautyPalace; Julien Bam; Rezo; Unge; MontanaBlack; Favij; CarryMinati; BB Ki Vines; Bhuvan Bam; Ashish Chanchlani; Technical Guruji; Triggered Insaan; Total Gaming; Hikakin; Kizuna AI; Gawr Gura; Hoshimachi Suisei; Jordan Matter; Stokes Twins; Alan's Universe; Topper Guild; Celine Dept; Alejo Igoa; SIS vs BRO; FGTeeV; Ryan ToysReview; Kids Diana Show; Roma e Diana; JoJo Siwa; Noah Beck; I Did a Thing; Boyinaband; Pyrocynical; NFKRZ; Nerdcubed; Yogscast; Achievement Hunter; Rooster Teeth; Game Grumps; Egoraptor; TomSka; Asdfmovie; TheOdd1sOut; Odd1sOut; Jaiden Animations; Domics; Alan Becker; SomeThingElseYT; RubberRoss; Corridor Crew; Corridor Digital; Freddie Wong; RocketJump; Epic Meal Time; Epic Rap Battles; Nice Peter; EpicLLOYD; Fred Figglehorn; Ray William Johnson; Shaytards; Roman Atwood; Vitaly; Prank vs Prank; Morgz; ZHC; Carter Sharer; Stephen Sharer; Lizzy Sharer; Guava Juice; Wengie; Rosanna Pansino; iHasCupquake; Bethany Mota; Zoe Sugg; Tanya Burr; Huda Beauty; Tati Westbrook; Jaclyn Hill; Manny MUA; Patrick Starrr; Laura Lee; Gabriel Zamora
+mx_podcast_br
++r Não Ogro; Mais Que 8 Minutos; Flow Sport Club; Gostosas Também Choram; Obvious; Estadão Notícias; Resumão Diário; Histórias de Ninar; Histórias de Ninar para Garotas Rebeldes; Rádio Novelo; Pico dos Marins; Vidas Negras; História em Meia Hora; História FM; Mundo Freak Confidencial; Café Crime e Chocolate; Redcast; Irmãos Dias|Irmãos Dias Podcast; Connect Cast; Fala Glauber; Snider Cast; Groselha; 3 Irmãos|3 Irmãos Podcast; Prosa Guiada; Plugado Podcast; Achismos|Achismos TV; Barbixas; De Frente com Blogueirinha; Desculpa Alguma Coisa; Mil e Uma Tretas; Bem Bolada; Santíssima Trindade das Perucas; Donos da Razão; Poucas Trancas; Diva Depressão; Filhos da Grávida de Taubaté; Presidente da Semana; Politiquês; Pauta Pública; Tecnocracia; Hipsters.tech; Regras do Jogo; Jogabilidade; DASH; NBA das Mina; Linha de Passe; Posse de Bola; Flow Games; Flow News; PodSempre; Positivamente|Positivamente Podcast; Talkinho; PocCast; Expresso Ilustrada; Salvo Melhor Juízo; Benzina; Agora, Agora e Mais Agora; 451 MHz; Oxigênio; 37 Graus; Tinha que Ser no Brasil; Perdidos na Estante; Curta Ficção; Coisa que Não Edifica Nem Destrói; Meu Inconsciente Coletivo; Psicologia na Prática; Jornada da Calma; Estamos Bem?; Cinemação; Podcast Filmes Clássicos; Zing!; Cinefilia; Pistolando; CabulosoCast; Ghost Writer; Sinuca de Bicos; Guilhotina; Papo de Política; O É da Coisa; 15 Minutos; Ao Ponto; Mercado Aberto; Jota Jota Podcast|JotaJota; Do Zero ao Topo; Economista Sincero; Café com Tapioca; ResumoCast; Caquitas; Futebol no Mundo; Rock com Ciência; Troca o Disco; Vamos Falar sobre Música
+mx_premio
++r MTV; Troféu
++e Cannes; Man Booker Prize; Billboard; VMB; MIAW; MTV Miaw; People's Choice; Teen Choice|Teen Choice Awards; Critics' Choice|Critics' Choice Awards; Prêmio APCA|Troféu APCA; Prêmio Yashin|Troféu Yashin; Medalha de Prata; Medalha de Bronze; BET; Obie; Olivier; Laurence Olivier; Nobel da Paz; Nobel de Literatura; Goldman; World Press Photo; Prêmio Colunistas; Prêmio Tim Lopes; Casa de las Américas; Juan Rulfo; Astrid Lindgren; Newbery; Caldecott; Edgar Allan Poe; Bram Stoker; Arthur C. Clarke; Locus; World Fantasy; National Book Award; Women's Prize; Costa Book; International Booker; Strega|Prêmio Strega; Femina; Renaudot; Médicis; Georg Büchner; Akutagawa|Prêmio Akutagawa; Naoki; Turner Prize; Mies van der Rohe; Stirling; Praemium Imperiale; MacArthur; Rhodes; Guggenheim; Saturn|Saturn Awards; Satellite; Prêmio Saturno; MAMA; Melon Music Awards; Golden Disc; Baeksang; Crunchyroll Anime Awards; Kodansha|Prêmio Kodansha; Shogakukan; Osamu Tezuka; Harvey Awards|Harvey; Angoulême; Esports Awards; Prêmio eSports Brasil; BAFTA Games; DICE; Spiel des Jahres; Ludopedia; Eurovision; Premio Lo Nuestro|Lo Nuestro; Billboard Latina; Latin American Music Awards; Troféu Roquette Pinto|Roquette Pinto; Troféu Super Cap de Ouro; Troféu Internet; Prêmio Extra; Prêmio Quem; Prêmio Qualidade Brasil; Prêmio Jovem Brasileiro; Top of Mind; Prêmio Anu; Prêmio Faz Diferença|Faz Diferença; Prêmio Cláudia; Prêmio Trip Transformadores; OBMEP; Olimpíada de Matemática; Troféu Mulher Imprensa; Prêmio Congresso em Foco
+mx_meme_br
++r Luisa Mell; Dança do Quadrado; Chapolin Sincero; Ata Mônica; Mônica ata; Whindersson; Vai Safadão; Bora bill; Tiozão do Zap; Bom dia do zap; Morre diabo; Pablo Vittar; Olha a pedra; Falha de Cobertura; Gato Bolsonaro; Manuel Gomes
++e Forninho caiu; Giovana e o forninho; Giovanna e o forninho; Forninho; Narcisa; Ai que loucura; As árvores somos nozes; As Árveres Somos Nozes; Dilma; Tchau, querida; Cadê a chave; Marcos taca-le pau; Sanduíche-iche; Ruivinha de Marte; Miga sua louca; Bonita, me maquiei; Agora eu fiquei doce; Fala meu nome; Sandra Annenberg; Morto muito louco; Senta que lá vem história; Trava na pose; Chama no zoom; Hoje não, hoje sim; Hoje não; Gol da Alemanha; 7 a 1; Lá vem eles de novo; Que show da Xuxa é esse; Rei do Camarote; Não sou capaz de opinar; Glória Pires; Bela Gil; Fátima Bernardes; Esse aí é fake natty; Fake natty; Ele tá de brinquedo; Cavalo de telhado; Jorge da Cavalaria; Pombo do Zap; O pobre do Leandro; Aham, Cláudia, senta lá; Senta lá Cláudia; Claudia senta lá; É tetra; Acabou! É tetra; Tá saindo da jaula; Sai da jaula; Aqui é body builder; Cê é o bichão mesmo; Você é o bichão mesmo hein doido; Que que é isso, meu filho; Que isso meu filho calma; O brabo tem nome; Raça de víboras; Olha ela; Diferentona; Os piores do mundo; Sextou com S de saudade; Dollynho; Paulo Cintura; Paulo Guina; Padre do balão; Sonia Abrão; Rodrigo Faro; Rodrigo Faro no velório do Gugu; Ô loco, bicho; Ô loco meu; João Kléber; Para para para; Teste de fidelidade; Ma oe; Bebê diabo; Vai Malandra; Vai Curintia; Mulher do Sedex; Eu tenho a força; Sério? Que bom; Eita Giovanna, o forninho caiu; Turn down for what; Harlem Shake; Paulo Muzy; Vale Nada Vale Tudo; Mestre Ednaldo Pereira; Ednaldo; Banido do Canal; God de Ednaldo; Mc Poze; Neymar caindo; Neymar rolando; Pombo Richarlison; Dança do pombo; Moça do tempo; Ei moça; Você não sabe nem eu; Capivara Filó; Filó; Patati Patatá; Fofão da Augusta; Nóis trupica mas não cai; Nois trupica mais nao cai; Segue o baile; É cilada, Bino; Cilada, Bino; Já é Natal na Leader; Pode isso, Arnaldo?; A regra é clara; Quer que desenha; Faz o L; Chessus; Chessuis; Agostinho Carrara; Tiringa; Zé Gotinha; Fuleco; Canarinho Pistola; Mamãe Falei; Tá pago; No pain no gain; Trapézio descendente; Gemidão; Gemidão do Zap; Gemidão do WhatsApp; Quadradinho de oito; Família Mamute; Dilma Bolada; Suricate Seboso; Bode Gaiato; Junim; Site dos Menes; South America Memes; Melted; Melted Vídeos; Come to Brazil; Please come to Brazil; You're going to Brazil
++m Funk do Joseph Climber; Joseph Climber; A vida é uma caixinha de surpresas; Cão foi quem botou pra nós beber; Vanusa; Vanusa cantando o hino; Hino da Vanusa; Ruth Lemos; Bebê Beyoncé; Beyoncé do Pará; Stefhany; Stefhany Absoluta; Eu sou linda absoluta; Maria Eugênia Suconic; Havaiana de pau; Funk da Xuxa; Trollface; Forever alone; Me gusta; Fuuu; Rage comics; Trololo; Pedala Robinho; Ronaldo, brilha muito no Corinthians; Brilha muito no Corinthians; Mamilos são polêmicos; Mamilos polêmicos; As mina pira; As mina pira na barba; Chuck Norris; Todos chora; Todas chora; Xatiado; Chatiado; Pérolas do Enem; Miojo do Enem; Hino do Palmeiras no Enem; Receita de miojo; Beijinho no ombro; Valesca; Ai se eu te pego; Eu quero tchu; Gangnam Style; Vai Corinthians; Isso é uma vergonha; Lindomar o Subzero brasileiro; Lindomar; Subzero brasileiro; Aqui nos temos gansos; Voz do Lula; Serjão Berranteiro; Iarnuou; Solange Couto; Solange iarnuou; Boa noite meu povo; Tulla Luana; Leona; Leona Assassina Vingativa; Leona, a Assassina Vingativa; Isso é a vergonha da profissssion; Capitão Nascimento; Pede pra sair; O senhor é um fanfarrão; Fanfarrão; Nunca serão; Bota na conta do Papa; Zé Pequeno; Meu nome agora é Zé Pequeno; Craque Daniel; Cerginho da Pereira Nunes; Cerginho; Rogerinho do Ingá; Achou errado, otário; Julinho da Van; Maurílio dos Anjos; MC Bin Laden; Bumbum tam tam; Baile de favela; Caneta azul azul caneta; Fausto Silva camisa; Eu sou o trator; É os guri; Tá na Disney; Gratiluz; Fé nas maluca; Meteu essa; Perdeu mané; Perdeu, mané, não amola; Xandão; Faz o M; Ciro Games; Cabo Daciolo; Ursal; Levy Fidelix; Aerotrem; Eymael; Um democrata cristão; Dobrar a meta; Dobrar a meta Dilma
++u Eu, hein; Quem é essa aí, papai; Nossa que legal hein; Jacquin; Tompero; Faltou tompero; Vocês querem me derrubar; Ziriguidum; Ronaldinho Gaúcho no Paraguai; Ronaldinho aleatório; Rolê aleatório; Rolê aleatório do Ronaldinho; Alone Bryce; E aí, vai dar namoro; Dança gatinho; Dança Gatinho Dança; Faro Dança Gatinho; Ednaldo Pereira Chance; Balão do padre; Velocidade 5; Velocidade cinco; Isso não é um treinamento; Ranço; Namastê; Sofrência; Fada sensata; Não me julguem; Loucura loucura loucura; Nada a ver irmão; Obrigado, moça; Tem mas acabou
+mx_dupla
++r Shrek e Fiona; Cebolinha e Cascão; João e Maria; Bebeto e Romário
++e Pica-Pau e Zeca Urubu; Rick e Renner; Chrystian e Ralf|Chrystian & Ralf; Tião Carreiro e Pardinho; Matogrosso e Mathias; Marcos e Belutti; João Bosco e Vinícius; Guilherme e Santiago; Cezar e Paulinho; Jads e Jadson; Fred e Gustavo; Ícaro e Gilmar; George Henrique e Rodrigo; As Marcianas; Irmãs Galvão; Pepê e Neném; The Black Keys; Tegan and Sara; Sonny e Cher; Modern Talking; C-3PO e R2-D2; Luke e Leia; Harry e Rony; Fred e Jorge Weasley; Legolas e Gimli; Merry e Pippin; Davi e Golias; Sansão e Dalila; Napoleão e Josefina; Lampião e Maria Bonita; Dom Pedro e Domitila; Garibaldi e Anita; Bentinho e Capitu; Emília e Visconde; Pedrinho e Narizinho; Tintim e Milu; Fred e Barney; Frajola e Piu-Piu; Coiote e Papa-Léguas; Pernalonga e Hortelino; Ren e Stimpy; Finn e Jake; Mordecai e Rigby; Cosmo e Wanda; Marlin e Dory; Sulley e Mike; Carl e Russell; Wall-E e Eva; Relâmpago McQueen e Mate; Anna e Elsa; A Bela e a Fera; Aladdin e Jasmine; Ariel e Eric; Coringa e Arlequina; Superman e Lois Lane; Homem-Aranha e Mary Jane; Homem-Aranha e Gwen; Wolverine e Deadpool; Deadpool e Wolverine; Thor e Loki; Wanda e Visão; Arqueiro Verde e Speedy; Sonic e Tails; Sonic e Knuckles; Crash e Coco; Banjo e Kazooie; Ratchet e Clank; Link e Zelda; Joel e Ellie; Kratos e Atreus; Ryu e Ken; Donkey e Diddy; Goku e Gohan; Gon e Killua; L e Light; Jessie e James; Zoro e Sanji; Luffy e Zoro; Pelé e Coutinho; Neymar e Ganso; Messi e Cristiano Ronaldo; Xavi e Iniesta; Ricardo e Emanuel; Alison e Bruno; Ágatha e Bárbara; Queijo e goiabada; Pão com manteiga; Café com leite; Sal e pimenta; Garfo e faca; Agulha e linha; Corda e caçamba; Patati e Patatá|Patati Patatá; Seu Madruga e Chaves; Kiko e Chiquinha; Eduardo e Mônica; Sam e Dean; Joey e Chandler; Walter White e Jesse Pinkman; Sheldon e Amy; Drake e Josh; Kenan e Kel; Zack e Cody; Sam e Cat; Bud Spencer e Terence Hill; Mario e Yoshi; John e Yoko; John Lennon e Yoko Ono; William e Kate; Harry e Meghan; Brad Pitt e Angelina Jolie; Jay-Z e Beyoncé; Leon e Nilce; Igão e Mítico; William Bonner e Fátima Bernardes; Will e Carlton; Cheech e Chong; Turner e Hooch; Ruth e Raquel; Paulina e Paola; Nina e Carminha; Lula e Alckmin; Holmes e Watson; Bouvard e Pécuchet; Tweedledee e Tweedledum; Statler e Waldorf; Ênio e Beto; Caco e Miss Piggy; Bibo Pai e Bóbi Filho; Dick Vigarista e Muttley; Pepe Legal e Babalu; Toquinho e Vinicius; Caju e Castanha; Alvarenga e Ranchinho; Jararaca e Ratinho; Zico e Zeca; Lourenço e Lourival; Craveiro e Cravinho; Tears for Fears; Soft Cell; LMFAO; Macklemore e Ryan Lewis; Zé Henrique e Gabriel; Henrique e Diego; Pedro Paulo e Alex; Humberto e Ronaldo; Maria Cecília e Rodolfo; Gino e Geno; Ataíde e Alexandre; Althair e Alexandre; Di Paullo e Paulino; Antony e Gabriel; Júlia e Rafaela; Day e Lara; Ana Castela e Gustavo Mioto; Mayck e Lyan; Cacique e Pajé; Liu e Léu; Vieira e Vieirinha; Zilo e Zalo; Duo Franco; Duo Assad; Irmãos Assad
++m Castor e Pólux; Aquiles e Pátroclo; Dante e Beatriz; Abelardo e Heloísa; Fausto e Mefistófeles; Gilgamesh e Enkidu; Hugin e Munin; Perseu e Andrômeda; Teseu e Ariadne; Ulisses e Penélope; Eros e Psiquê; Apolo e Dafne; Eco e Narciso; Inês de Castro e Dom Pedro; Peri e Ceci; Martim e Iracema; Riobaldo e Diadorim; Chicó e João Grilo; João Grilo e Chicó; Estragon e Vladimir; Sam e Max; Jak e Daxter; Abbott e Costello; Dean Martin e Jerry Lewis; Fred Astaire e Ginger Rogers; Hillary e Tenzing; Fidel e Che; Hewlett e Packard; Barnum e Bailey; Ryu e Chun-Li; Mortadelo e Salaminho; Zipi e Zape; Calvin e Haroldo
+mx_personagem_pixar
++r Mei
++e Sra. Nesbitt; Alienígenas; Ken; Coelhinho; Patinho; Chuckles; Squirt; Esguicho; Sra. Puff; Destiny; Bailey; Coral; Sr. Raia; Randall Boggs; Abominável Homem das Neves; Don Carlton; Helena; Zezé Pêra; Violeta Pêra; Flecha Pêra; Escavador; Hipnotizador; Doc; Sarge; Strip Weathers; Red; Francesco; Alfredo Linguini; Ego; Auguste Gusteau; Capitão; Barata; Hal; Russell; Dug; Elinor; Fergus; Hamish; Nostalgia; Ernesto; Mamá Imelda; Mamãe Elena; Rosa; Ian; Barley; Laurel; Mantícora; Corey; Guinevere; Joe; Dorothea Williams; Dorothea; Terry; Jerry; Dez; Curley; Sr. Mittens; Ercole Visconti; Daniela; Lorenzo; Ming Lee; Abby; Jin; Faísca; Ember Lumen; Wade Ripple; Bernie; Cinder; Gale; Clod; Alisha Hawthorne; Izzy; Izzy Hawthorne; Mo Morrison; Darby Steel; Princesa Atta; Molt; Francis; Slim; Rosie; Dim; Manny; Gypsy; P.T. Pulga; Tuck e Roll; Luxo Jr.; Luxo; Geri; Tin Toy; Bao; Piper
++m Valentina Ortiz; Val Ortiz; Grace; Bill Andersen; Jill Andersen; Jangles, o palhaço; Combat Carl; Combate Carl; Karen Beverly; Benson; Sr. Jones; Al McWhiggin; Bomb Voyage; Mirage; Winston Deavor; Evelyn Deavor; Kari; Rick Dicker; Voyd; Tony Rydinger; Hoppy; Fluke; Rudder; Otis; Becky; Mia e Tia; Rusty; Dusty; Bob Cutlass; Darrell Cartrip; Tex Dinoco; Miles Axlerod; Professor Zündapp; Zündapp; Rod Redline; Siddeley; Miss Fritter; Smokey; Sterling; Natalie Certain; Larousse; Lalo; Pompidou; Talon Labarthe; Git; François; Shelby Forthright; GO-4; Lorde Dingwall; Lorde Macintosh; Lorde MacGuffin; Maudie; Hubert; Harris; Bubbha; Lurleane; Coldwater; Buck; Poppa Henry; Libby; Ida; Tia Victoria; Tía Rosita; Tio Oscar; Papá Julio; Tio Felipe; Blazey; Melba; Libba; Bianca; Ciccio; Giacomo; Tio Ugo; Ugo; Dona Marcovaldo; Marcovaldo; Devon; Sr. Gao; Sun Yee; Lola; Olga Solis; Tia Olga; Grigon; Embaixadora Questa; Questa; Ooooo; Caleb; DEL; ERIC; Airman Diaz; Featheringhamstan; Comandante Burnside
+mx_nome_cachorro
++e Ozzy; Shakira; Dalila; Tigrão; Bilu; Teco; Bobby; Bobi; Joe; Jimmy; Johnny; Hunter; Rocco; Ringo; Mozart; Freud; Einstein; Darwin; Nero; César; Aquiles; Ártemis; Freya; Goku; Vegeta; Naruto; Pikachu; Luffy; Toddynho; Bolacha; Feijoada; Pitoca; Tapioca; Cocada; Churros; Churrasco; Linguiça; Coxinha; Bisteca; Kiwi; Pitanga; Jabuticaba; Paprika; Açaí; Whisky; Tequila; Vodka; Pinga; Brahma; Skol; Guaraná; Pepsi; Coca; Fanta; Nutella; Negresco; Branquinha; Branca; Branco; Pretinho; Malhado; Fofinho; Fofinha; Fofa; Fofo; Peteca; Pulga; Pulguinha; Pulguento; Miúda; Gigante; Grandão; Magrelo; Vida; Sofia; Sophia; Alice; Valentina; Clara; Bia; Bibi; Leia; Lara; Lia; Dora; Dory; Elsa; Minnie; Mickey; Pateta; Ariel; Olaf; Ideiafix; Coragem; Doki; Slinky; Dug; Dante; Zero; Jake; Sol; Nuvem; Rosa; Margarida; Violeta; Jasmin; Diamante; Rainha; Rei; Queen; Godzilla; Yoda; Chewie; Vader; Frodo; Gandalf; Sirius; Harry; Hermione; Sherlock; Watson; Batman; Robin; Coringa; Arlequina; Flash; Wolverine; Ragnar; Floki; Lagertha; Dexter; Dobby; Gucci; Prada; Chanel; Coco; Dior; Armani; Versace; Ferrari; Fusca; Pipo; Piu; Pepe; Pepita; Paco; Pancho; Zeca; Zé; Tonico; Tinoco; Bartolomeu; Astolfo; Genésio; Jurema; Jurandir; Gertrudes; Frederico; Francisco; Joaquim; Antônio; Bernardo; Benjamin; Benny; Ben; Oliver; Oscar; Leo; Luke; Lucas; Tom; Tommy; Ralf; Napoleão; Pelé; Neymar; Messi; Maradona; Ronaldo; Zico; Kaká; Snow; Jon Snow; Khaleesi; Arya; Ghost; Kira; Kyra; Keka; Kaya; Kadu; Hana; Temaki; Sakura; Mila; Milk; Milka; Megan; Pietra; Polly; Puppy; Sasha; Xuxa; Xica; Chiquinha; Chaves; Kiko; Madruga; Florzinha; Lindinha; Docinho; Mônica; Rosinha; Radar; Rajado; Relâmpago; Tornado; Titan; Titã; Tarzan; Tupã; Panda; Fubazinho; Frajola; Garfield; Hank; Homer; Bart; Lisa; Maggie; Caetano; Gil; Chico Buarque; Cazuza; Raul; Rita Lee; Jimi; Janis; Bowie; Ziggy; Axl; Slash; Kurt; Amy; Madonna; Britney; Beyoncé; Anitta; Zara; Zoe; Zelda; Link; Mario; Luigi; Sonic; Tails; Kratos; Ellie; Joel; Dogão; Bicudo; Orelha; Bigode; Bigodinho; Chiclete; Paçoquinha; Pamonha; Polenta; Pastel; Quindim; Rapadura; Torresmo; Sardinha; Tofu; Wasabi; Mostarda; Ketchup; Cheddar; Nacho; Taco; Pizza
++m Balto; Fido; Argos; Cérbero; Fenrir; Anúbis; Odie; Santo; Ajudante de Papai Noel; Brian; Astro; Dinamite; Precioso; Bandit; Bluey; Chase; Marshall; Skye; Rubble; Frisk; Cujo; Nana; Fang; Totoro; Dodger; Bodie; Gromit; Snowy; Bacana; Bugiganga; Zorro; Zumbi; Soneca; Fuleco; Zabivaka; Pickles; Barney; Barry; Hooch; Beto; Lobinho; Quincas Borba; Capitu; Biscuit; Coronel; General; Soldado; Bandido; Ninja; Samurai; Gringo; Gaúcho; Guri; Tchê; Maninho
+mx_nome_gato
++r Miau
++e Bola de Pelo; Bola de Pelos; Manda-Chuva; Batatinha; Chuchu; Xuxu; Leão; Pumba; Timão; Sashimi; Toddy; Cappuccino; Negresco; Mostarda; Cheddar; Nacho; Bacon; Batata; Feijão; Marshmallow; Hera; Afrodite; Freya; Odin; Osíris; Cléo; Nero; César; Bobby; Mila; Lilica; Pérola; Safira; Cristal; Esmeralda; Rubi; Ariel; Elsa; Moana; Fiona; Shrek; Frodo; Gandalf; Harry; Hermione; Bichento; Batman; Robin; Alfred; Coringa; Arlequina; Mulher-Gato; Selina; Sherlock; Watson; Nick; Bruce; Chaplin; Fofura; Fofinha; Fofucho; Peludo; Peludinho; Branquinha; Cinzento; Eclipse; Midnight; Snow; Whiskers; Meowth; Kuro; Neko; Chi; Kiki; Goku; Vegeta; Naruto; Luffy; Sasuke; Zelda; Link; Luigi; Chiquinha; Kiko; Chaves; Madruga; Florinda; Mafalda; Magali; Mônica; Cascão; Cebolinha; Dalila; Capitu; Bentinho; Machado; Clarice; Dalí; Picasso; Van Gogh; Beethoven; Raul; Rita; Caetano; Gil; Bituca; Tieta; Gabriela; Jorge; Chica; Xica; Zé; Zeca; Joaquim; Antônio; Francisco; Frederico; Benjamin; Gigio; Gina; Gasparzinho; Gaspar; Belchior; Baltazar; Bartolomeu; Astolfo; Kika; Kiwi; Pitanga; Pitico; Pipo; Pituca; Pompoko; Puff; Pluma; Penélope Charmosa; Ravena; Raven; Sabrina; Samanta; Bruxa; Bruxinha; Mago; Feiticeira; Azrael; Scar; Sarabi; Baguera; Bagheera; Shere Khan; Akamaru; Catarina; Catita; Miúda; Miudinha; Pequena; Pingo; Pinguinho; Pirata; Zorro; Ninja; Samurai; Aslan; Tapioca; Cocada; Brigadeiro; Beijinho; Açaí; Whisky; Tequila; Vodka; Listrado; Malhadinha; Onça; Oncinha; Puma; Laranja; Cenoura; Ruivo; Ruivinha; Sardinha; Atum; Salmão; Peixinho; Preguiça; Sossego; Faísca; Trovão; Relâmpago; Tufão; Fuzuê
++m Grumpy; Grumpy Cat; Maru; Nyan; Choupette; Nora; Félicette; Mrs. Norris; Madame Nora; Crookshanks; Dinah; Sergeant Tibbs; Rajah; Mochi; Muta; Karin; Nermal; Arlene; Sylvester; Butch; Scratchy; Hobbes; Haroldo; Heathcliff; Riff Raff; Bacana; Gênio; Guarda Belo; Penélope Gatinha; Fritz; Schrödinger; Pusheen; Bongo; Lil Bub; Oggy; Gumball; Tom Tom; Jinx; Sr. Jinks; Olho Mágico; Plutão; Behemoth; Tab; Church; Goose; Jonesy; Mr. Bigglesworth; Pyewacket; Zangão
+mx_nome_bicho_fazenda
++r Peppa; Lola; Mococa; Pocotó; Bessie; Clotilde; Giselda; Bolota
++e Mimosinha; Pintado; Malhadinha; Estrelinha; Branquinha; Pretinho; Chocolate; Manteiga; Leiteira; Nata; Coalhada; Queijinho; Fartura; Bonitinha; Formosa; Florzinha; Rosa; Violeta; Jasmim; Primavera; Roseira; Laranjeira; Jaca; Melancia; Cenoura; Batata; Pipoca; Paçoca; Farofa; Feijão; Pamonha; Polenta; Rapadura; Canjica; Linguiça; Pernil; Presunto; Toucinho; Costelinha; Gordinho; Bolinha; Porcão; Chouriço; Napoleão; Pumba; Peppa Pig; George; Wilbur; Gigio; Marquês de Rabicó; Conselheiro; Raio; Bala no Alvo; Bucéfalo; Alazona; Campeão; Vencedor; Guerreiro; Rei; Rainha; Duquesa; Baronesa; Conde; Condessa; Imperatriz; Majestade; Soberano; Soberana; Diamante; Esmeralda; Rubi; Pérola; Safira; Topázio; Cristal; Joia; Dourada; Prateado; Lua; Sol; Aurora; Alvorada; Estrela Dalva; Sereno; Boiadeiro; Boi Bandido; Bumbá; Caprichoso; Garantido; Ferdinando; Touro Bandido; Gigante; Grandão; Barroso; Araçá; Pinhão; Brasino; Osco; Jaguanê; Salino; Chitado; Chita; Julieta; Juliana; Gabriela; Filomena; Genoveva; Gertrudes; Jurema; Josefina; Joaquina; Francisca; Chica; Mariquinha; Maricota; Marieta; Matilde; Lili; Lilica; Lulu; Nina; Mel; Meg; Fiona; Magali; Penosa; Penélope; Poeira; Cacarejo; Cocota; Pinto; Pintinho Amarelinho; Galo Chico; Chicken Little; Frangolino; Foghorn; Alípio; Astolfo; Zazá; Alfredo; Donald; Patolino; Huguinho; Shaun; Ovelha Shaun; Lã; Algodão; Nuvem; Neve; Floco; Floquinho; Carneirinho; Bode; Bodinho; Bode Gaiato; Ioiô; Cabrita; Cabritinha; Burro; Burrinho; Burrico; Jegue; Jerico; Teimoso; Sabido; Policarpo; Benedito; Zé; Zé Bode; Tonico; Tião; Chico; Chico Bento; Rex; Bidu; Lobo; Caipira; Capitão; Sargento; Xerife; Gaúcho; Gaúcha; Alegria; Esperança; Vitória; Fortuna; Dengosa; Manhosa; Graciosa; Mocinha; Moça; Madame; Sinhá; Sinhazinha; Dondoca; Fofinha
++m Clarabela; Otis; Cara de Cavalo; Cornélia; Mu; Mumu; Vaca Mimosa; Vaquinha; Laura; Bertha; Buttercup; Daisy; Elsie; Milka; Babalu; Rosilda; Rosalinda; Romilda; Cremilda; Creusa; Dulcineia; Rocinante; Seabiscuit; Secretariat; Incitatus; Marengo; Baloubet; Baloubet du Rouet; Epona; Black Beauty; Beleza Negra; Joey; Maximus; Angus; Khartoum; Cavalo de Fogo; Fiel; Pingo; Petiço; Tostado; Gateado; Ruano; Pampa; Castanho; Lobuno; Zaino; Picaço; Rosilho; Malacara; Cabos Negros; Bola de Neve; Major; Garganta; Sansão; Benjamin; Quitéria; Tieta; Tibúrcio; Tibúrcia; Zebedeu; Zequinha; Marruá; Mocho; Mocha; Nelore; Guzerá; Holandesa; Jersey; Caracu; Gir
+am_corpo
++r Osso; Músculo; Veia; Artéria; Tendão; Ligamento; Cartilagem; Brônquio; Vulva; Ânus; Jejuno; Íleo; Aorta; Ventrículo; Átrio
++e Clitóris; Trompa de Falópio; Ceco; Piloro; Cárdia; Pleura; Pericárdio; Peritônio; Jugular; Veia cava; Safena; Menisco; Tendão de Aquiles; Fontanela; Moleira; Carpo; Tarso
+am_data
++r Quaresma; Dia do Músico; Dia Mundial do Rock; Dia do Pão de Queijo; Cyber Monday; Saint Patrick's Day; São Sebastião; Iemanjá; Aniversário de casamento; Queda da Bastilha; 11 de setembro; Dia Internacional da Paz; Dia dos Veteranos; Dia D; Dia da Televisão; Dia da Dança; Festa do Peão; Independência da Bahia; 2 de julho; Data Magna do Ceará
++e Kwanzaa; Guy Fawkes; Noite das Bruxas; Noite de Walpurgis; Midsummer; Dia da Marmota; Dia do Canadá; ANZAC Day; Dia de Bolívar; Tet; Eid; Eid al-Adha; Ashura; Mawlid; Naadam; Inti Raymi; Lag BaOmer; Tisha B'Av; Simchat Torá; Assunção; Imaculada Conceição; Folia de Reis; Lava-pés; Sábado de Aleluia; Shrove Tuesday; Mardi Gras; Festival das Lanternas; Festival do Meio do Outono; Sweetest Day; Dia do Kimchi; Friendsgiving; Festivus; Dia do Radioamador
+am_doce
++r Alfajor; Cupcake; Muffin; Panna cotta; Éclair; Bomba de chocolate; Carolina; Profiteroles; Mil-folhas; Croissant de chocolate; Red velvet; Floresta negra; Rabanada; Chocotone; Delicado; Pêssego em calda; Geleia; Mel; Torrone; Nougat; Marzipã; Gianduia; Oreo; Wafer; Panqueca doce; Cueca virada; Pastel de nata; Pastel de Belém; Ovos moles; Queijinho do céu; Cannoli; Gelato; Semifreddo; Cassata; Strudel; Apfelstrudel; Baklava; Halva; Lokum; Mochi; Dorayaki; Daifuku; Sundae; Banana split; Casquinha; Sacolé; Leite Ninho; Copo da felicidade; Pão doce; Rosca; Caramelo; Toffee; Fudge; Fini; Tubes; Tic Tac; Halls; Mentos
++e Stroopwafel; Turrón; Tres leches; Madeleine; Financier; Clafoutis; Crumble; Pavlova; Lamington; Anzac; Scone; Trifle; Sticky toffee pudding; Key lime pie; Pecan pie; Torta de noz-pecã; Pumpkin pie; Torta de abóbora; Apple pie; Torta de maçã; Cobbler; Sachertorte; Linzer torte; Berliner; Lebkuchen; Stollen; Pandoro; Zabaione; Zeppole; Sfogliatella; Babà; Baba ao rum; Gulab jamun; Jalebi; Kulfi; Barfi; Ladoo; Rasgulla; Knafeh; Basbousa; Malabie; Kürtőskalács; Trdelník; Medovik; Pastila; Syrniki; Dango; Taiyaki; Wagashi; Yokan; Bingsu; Halo-halo; Leche flan; Serradura; Baba de camelo; Pudim abade de Priscos; Barriga de freira; Dom Rodrigo; Pão de ló; Sericaia; Aletria; Leite-creme; Encharcada; Malasada; Doce de cupuaçu; Cupulate; Bolo de noiva; Mata-fome; Ticuca
+am_estilomusical
++r EDM; Synthwave; Boom bap; Cha-cha-chá; Xaxado; Samba-canção; Sertanejo raiz; Modão; Guitarrada; Seresta; Serenata; Romântica; Sacra; Louvor; Mariachi; Ranchera; Big band; Amapiano; Afoxé; Capoeira; Árabe; Indiana; New age
++e Dream pop; Post-rock; Noise; Industrial; EBM; Gótico; Darkwave; Chillwave; Gabber; Happy hardcore; Italo disco; Eurobeat; Jungle; Breakbeat; Big beat; Trip hop; Downtempo; Free jazz; Cool jazz; Smooth jazz; Latin jazz; Dixieland; Honky tonk; Surf music; Surf rock; Garage rock; Stoner; Doom metal; Folk metal; Viking metal; Symphonic metal; Screamo; Goregrind; Djent; Deathcore; Britpop; Glam rock; Folk rock; Southern rock; Samba de breque; Cateretê; Polca paraguaia; Bugio; Chula; Rancheira; Aboio; Boi-bumbá; Siriá; Marujada; Morna; Coladeira; Funaná; Marrabenta; Mento; Rocksteady; Son cubano; Guaguancó; Danzón; Timba; Vallenato; Cueca; Huayno; Chacarera; Candombe; Murga; Norteño; Corrido; Corridos tumbados; Gnawa; Bhangra; Bollywood; Trot; Música concreta; Renascentista; Impressionista; Miami bass; Rave; Mandelão; Electroclash; IDM; Nightcore
+am_lugar
++r Rua; Prédio; INSS; Sindicato; Campo de futebol; Avenida; Calçada; Rotatória; Semáforo; Spa; Loja de eletrônicos; Loja de celular; Loja de 1,99; Sex shop; Alfaiataria; Bomboniere; Casa de show; Monumento; Estátua; Abrigo; Condomínio; Favela; Fábrica; Galpão; Depósito; Usina; Emissora de TV; Estúdio; Galeria de arte; Escola de inglês; Escola de dança; Escola de samba; Agência de viagem; Escritório; Coworking; Atacado
++e Cutelaria; Selaria; Banheiro público; Passarela; Beco; Viela; Escadaria; Bicicletário; Praça de alimentação; Food truck; Pesque-pague; Haras; Castelo; Ruína; Viveiro de mudas; Bosque; Zona eleitoral; Junta comercial; Banco de sangue; Canil; Zoonoses; Garagem de ônibus; Pátio do Detran; Marmoraria; Tinturaria; Casa de penhores; Estúdio de tatuagem; Clínica de estética; Escape room; Paintball; Teatro de arena; Loja maçônica; Cassino; Bingo
+am_natureza
++r Temporal; Sereno; Cerração; Onda de frio; Aurora polar; Mormaço; Primavera; Verão; Outono; Inverno; Piracema; Ventos alísios
++e Halo lunar; Foehn; Vento sul; Diabo de poeira; Rios voadores; Saraiva; Pancada de chuva; Chuva de peixes; Chuva de sangue; Lua azul; Subsidência; Maelstrom; Onda gigante; Sizígia; Terral; Maresia; Nuvem de gafanhotos; Pirocúmulo; Eletrometeoro; Blue jet; Penitentes; Iceberg; Bomba de chuva
+am_presente
++r Carro; Blusa; Cueca; Calcinha; Havaianas; Batom; Kit de beleza; Cosmético; Edredom; Geladeira; Televisão; PlayStation; Xbox; Carrinho de controle remoto; Ursinho; Slime; Boneco; Barbie; Bebê reborn; Champanhe; Café da manhã; Rosa; Pix; Tornozeleira; Escova secadora; Secador; Copo Stanley; Guitarra; Gato; Peixe; Casa; Moto; Apartamento; Abraço; Beijo
++e Terço; Bíblia; Escapulário; Funko Pop; Miniatura; HQ; Polaroid; Aromatizador; Incenso; Massageador; Dado; Mapa de raspar; Echarpe; Isqueiro; Cuia; Avental; Faqueiro; Fondue; Sanduicheira; Tapete de yoga; Bola de pilates; Halter; Suplemento; Prancha de surfe; Luva de goleiro; Fralda; Mordedor; Chupeta; Chocalho; Naninha; Carrinho de bebê; Poema; Serenata; Música; Playlist; Caixa surpresa; Festa surpresa; Cesta de queijos; Estrela com o nome; Vale-night; Voucher; Hospedagem; Peça de artesanato; Crochê; Scrapbook
+am_rua
++r Uber; Polícia; Bombeiro; Sorveteiro; Cavalete; Tênis no fio; Pipa; Cerca; Jardim; Flor; Grama; Cavalo; Rato; Barata; Pássaro; Criança; Criança brincando; Idoso; Turista; Trânsito; Engarrafamento; Placa de pare; Placa de rua; Seta; Pedra; Lama; Garrafa; Latinha; Cigarro; Cocô de cachorro; Moeda; Sacola; Saco de lixo; Trator; Metrô; Bar; Padaria; Farmácia; Igreja; Escola; Supermercado; Posto de gasolina; Restaurante; Lâmpada; Cruzamento; Canteiro central
++e Balão; Estátua viva; Panfleteiro; Panfleto; Homem-placa; Carro do ovo; Carro da pamonha; Caminhão do gás; Amolador de facas; Amarelinha; Gol de chinelo; Neon; Bandeirola; Passeata; Blitz; Acidente; Pneu; Oferenda; Despacho; Colchão; Sofá velho; Carro abandonado; Rampa de acessibilidade; Banheiro químico; Bitoqueira; Lixeira de coleta seletiva; Mangueira; Pardal; Vira-lata; Urubu; Formiga; Formigueiro; Mato; Raiz de árvore
+am_vestir
++r Robe; Cinta-liga; Capacete; Lente de contato; Crachá; Joelheira; Cotoveleira; Caneleira; Roupa de mergulho; Colete salva-vidas; Colete à prova de balas; Fone de ouvido; Maquiagem; Perfume; Batom; Esmalte; Protetor solar; Tatuagem; Cílios postiços
++e Hanfu; Niqab; Quipá; Fez; Yukata; Obi; Tabi; Guaiaca; Poncho gaúcho; Plastron; Fuseau; Pareô; Perneira; Tapa-olho; Tapa-sexo; Coquilha; Burkini; Tutu; Malha de ginástica; Ombreira; Peitoral; Elmo; Armadura; Escafandro; Traje espacial; Grinalda; Cocar; Tanga; Mitene; Colar cervical; Aparelho dentário; Aparelho auditivo; Pelerine; Capote; Gandola; Dólmã; Estola; Casula
+am_viagem
++r Revista; Videogame; Salgadinho; Barrinha de cereal; Garrafinha; Garrafa térmica; Secador; Lâmina de barbear; Camisinha; Cotonete; Papel higiênico; Dipirona; Sutiã; Joia; Bolsa; Lençol; Caixa de som; Drone; Chiclete
++e Chip internacional; eSIM; Mosquiteiro; Corda; Bastão de trilha; Saco de roupa suja; Porta-passaporte; Ferro de viagem; Tábua de passar; Chaleira elétrica; Miojo; Farofa; Frango com farofa; Isopor; Caixa térmica; Cadeirinha; Chupeta; Diário; Lembrancinha; Terço; Bíblia; Óculos de grau; Palavras cruzadas; Roteiro; Certificado de febre amarela; AirTag; Plástico-bolha; Pinça; Tesourinha; Agulha e linha; Probiótico; Bronzeador
+am_nome
++r Cícero; Daiane; Rosângela; Célia; Marlene; Elaine; Eliane; Karen
++e Jurandir; Moacir; Iracema; Adamastor; Godofredo; Astolfo; Genésio; Clodoaldo; Josué; Josias; Jeremias; Malaquias; Abner; Eliseu; Oséias; Otoniel; Natanael; Uriel; Edivaldo; Edileusa; Edinalva; Gildásio; Genivaldo; Josenildo; Josefa; Creusa; Cleusa; Zuleica; Zilda; Zenaide; Walquíria; Wanda; Ivone; Ivete; Dagmar; Guiomar; Hortênsia; Leocádia; Teobaldo; Ulisses; Valdomiro; Xisto; Yago; Ketlyn; Ludmila; Nayara; Noemi; Perla; Rute; Suelen; Úrsula; Violeta; Wilma; Djalma; Dirceu; Dorival; Evandro; Gilmar; Hélio; Jair; Jonas; Kléber; Lauro; Orlando; Oscar; Romário; Tomás; Túlio; Valter; Zeca
+am_casa
++r Maçaneta; Fechadura; Campainha; Rodapé; Corrimão; Pilha; Isqueiro; Fósforo; Escorredor de louça; Escorredor de macarrão; Tábua de passar; Prendedor de roupa; Pregador; Relógio de parede; Botijão de gás; Capacho; Olho mágico; Trinco; Cadeado; Extintor; Câmera de segurança; Caixa de correio
++e Paliteiro; Porta-guardanapo; Descanso de panela; Baleiro; Moringa; Açucareiro; Manteigueira; Queijeira; Petisqueira; Sopeira; Boleira; Jarra; Chapeleira; Sanca; Claraboia; Basculante; Vitrô; Soleira; Peitoril; Caixa de gordura; Disjuntor; Quadro de luz; Medidor de luz; Hidrômetro; Antena; Dedal; Alfinete; Ratoeira; Mata-moscas; Raquete elétrica; Incensário; Castiçal; Candelabro; Enfeite; Bibelô; Gaiola; Caixa de areia; Comedouro; Ração; Puxador; Dobradiça; Quadro de avisos
+am_planta
++r Guiné; Jiboia; Costela-de-adão; Zamioculca; Ficus; Bambu-da-sorte; Trevo-de-quatro-folhas; Papiro; Dracena; Alga; Avenca; Peperômia; Maranta; Calathea; Planta carnívora; Dioneia; Xique-xique; Palma forrageira; Videira; Cerejeira; Trigo; Arroz; Cana-de-açúcar; Tomateiro; Pimenteira; Algodão; Tabaco; Urtiga; Mamona; Carrapicho; Tiririca; Dormideira; Não-me-toque
++e Cica; Cicuta; Beladona; Mandrágora; Estramônio; Chacrona; Jurema; Buritizeiro; Tucum; Welwitschia; Titan arum; Nepenthes; Drosera; Sarracênia; Azevinho; Visco; Alface-d'água; Taboa; Filodendro; Pilea; Tradescantia; Echeveria; Colar-de-pérolas; Mandevila; Maracujazeiro; Lúpulo; Artemísia; Passiflora; Moringa; Vetiver; Linho; Cânhamo; Sisal; Juta; Piaçava; Bucha
+am_turistico
++r Mini Mundo; Lago Negro; Thermas dos Laranjais; Beco do Batman; Basílica de Aparecida; Marco das Três Fronteiras; Catedral de Notre-Dame; Praça de São Marcos; Pompeia; Duomo de Milão; Camp Nou; Santiago Bernabéu; Castelo de São Jorge; Livraria Lello; Santorini; Palm Jumeirah; Muro das Lamentações; Santo Sepulcro; Mar Morto; Templo de Luxor; Table Mountain; Kilimanjaro; Cataratas Vitória; Monte Everest; Shibuya; Calçada da Fama; Yellowstone; Universal Studios; Cancún; La Bombonera; Casa Rosada; Perito Moreno; Bariloche; Ushuaia; Deserto do Atacama; Torres del Paine; Galápagos; Linhas de Nazca; Vinícola Concha y Toro
++e Alcázar de Sevilha; Mesquita de Córdoba; Aqueduto de Segóvia; Guggenheim de Bilbao; Casa de Anne Frank; Keukenhof; Moinhos de Kinderdijk; A Pequena Sereia; Fiordes; Preikestolen; Trolltunga; Lagoa Azul; Castelo de Praga; Auschwitz; Parlamento de Budapeste; Castelo de Bran; Pamukkale; Éfeso; Varanasi; Templo Dourado; Torre de Pérola Oriental; Phi Phi; Merlion; Castelo de Osaka; Castelo de Himeji; Taipei 101; N Seoul Tower; Gyeongbokgung; Bora Bora; Hobbiton; Timbuktu; Ilha de Robben; Serengeti; Masai Mara; Chefchaouen; Navy Pier; Cloud Gate; Willis Tower; Gateway Arch; Antelope Canyon; Horseshoe Bend; Yosemite; Everglades; Banff; Tulum; Xcaret; Cenote Ik Kil; Canal do Panamá; Catedral de Sal de Zipaquirá; Monserrate; Cotopaxi; Casapueblo; Gruta de Maquiné; Pedra Furada; Pico da Neblina; Vale da Lua; Catimbau; Oficina Brennand; Dragão do Mar; Maior cajueiro do mundo; Cajueiro de Pirangi; Ponte Hercílio Luz; Vila Germânica; Unipraias; Cristo Protetor; Cristo Protetor de Encantado; São Miguel das Missões; Usina do Gasômetro
+mx_valorant
++r Veto; Miks
+mx_overwatch
++r Bola Demolidora; Vendetta
+es_craques
++e Salif Keita; Yves Bissouma; Hossam Hassan; Mustapha Hadji; Finidi George; Taribo West; Rigobert Song; Lauren Etame; Marc-Vivien Foé; Toko Ekambi; El Hadji Diouf; Henri Camara; Papa Bouba Diop; Aliou Cissé; Ismaïla Sarr; Nicolas Jackson; Pape Matar Sarr; Percy Tau; Tony Yeboah; Kalusha Bwalya; Patson Daka; Shabani Nonda; Mabi Mputu; Rabah Madjer; Azzedine Ounahi; Badou Zaki; Larbi Ben Barek; Bertrand Traoré; Lacina Traoré; Edmond Tapsoba; Serge Aurier; Laurent Pokou; Djibril Sidibé; Mahamadou Diarra; Momo Sissoko; Pascal Feindouno; Souleymane Youla; Titi Camara; Flávio Amado; Gelson Dala; Ryan Mendes; Geny Catamo; Chiquinho Conde; Emilio Nsue; Bruce Grobbelaar; Peter Ndlovu; Marvelous Nakamba; Knowledge Musona; Khama Billiat; McDonald Mariga; Didier Zokora; Musa Barrow; Omar Colley; Ablie Jallow; Assan Ceesay; Mostafa Mohamed; Mohamed Elneny; Hassan Shehata; Mohamed Aboutrika; Ahmed Hassan; Mahmoud El Khatib; Emam Ashour; Ramadan Sobhi; Wael Gomaa; Ola Aina; Peter Rufai; Stephen Keshi; Samson Siasia; Segun Odegbami; Uche Okechukwu; Victor Boniface; Wilfried Zaha; Frédéric Kanouté; Édouard Mendy; Lakhdar Belloumi; Islam Slimani; Ismaël Bennacer; Youssef En-Nesyri; Omar Marmoush; Wilfred Ndidi; Mohammed Kudus; Antoine Semenyo; John Obi Mikel; Rashidi Yekini; Daniel Amokachi; Sunday Oliseh; Emmanuel Amunike; Victor Ikpeba; Vincent Enyeama; Joseph-Antoine Bell; Thomas N'Kono; Stéphane Mbia; Bryan Mbeumo; Simon Adingra; Amad Diallo; Seko Fofana; Emmanuel Eboué; Serhou Guirassy; Mohamed Kallon; Lucas Radebe; Benni McCarthy; Doctor Khumalo; Teboho Mokoena; Ronwen Williams; Christopher Katongo; Mbwana Samatta; Dennis Oliech; Victor Wanyama; Samuel Kuffour; Stephen Appiah; Charles Akonnor; Anthony Baffoe; Noureddine Naybet; Youssef Chippo; Aziz Bouderbala; Mohamed Timoumi; Wahbi Khazri; Youssef Msakni; Ellyes Skhiri; Aymen Abdennour; Radhi Jaïdi; Hatem Trabelsi; Frank Anguissa; Carlos Kameni; Lamine Camara; Iliman Ndiaye; Habib Diallo; Boulaye Dia; Mario Basler; Uli Hoeneß; Helmut Haller; Max Morlock; Toni Turek; Toni Schumacher; Klaus Fischer; Uli Stielike; Manfred Kaltz; Hansi Müller; Jürgen Sparwasser; Joachim Streich; Gerald Asamoah; Nick Woltemade; Aleksandar Pavlović; Sandro Wagner; Nils Petersen; Max Kruse; Pascal Groß; Max Meyer; Simon Rolfes; Robert Huth; Stefan Kuntz; Dieter Eilts; Fredi Bobic; Jörg Heinrich; Lars Ricken; Fritz Szepan; Horst Szymaniak; Hans Schäfer; Reinhard Libuda; Hans Tilkowski; Siggi Held; Herbert Wimmer; Dieter Müller; Ulf Kirsten; Andreas Thom; Jürgen Croy; Klinsmann|Jürgen Klinsmann; Günter Netzer; Thomas Häßler; Dietmar Hamann; Carsten Jancker; Oliver Neuville; Bernd Schneider; Robert Andrich; Nico Schlotterbeck; Maximilian Mittelstädt; Thilo Kehrer; Erik Durm; René Adler; Tim Wiese; Bodo Illgner; Hans-Peter Briegel; Horst Hrubesch; Klaus Allofs; Hans-Georg Schwarzenbeck; Jürgen Grabowski; Bernd Hölzenbein; Rainer Bonhof; Stefan Effenberg; Thomas Helmer; Markus Babbel; Jens Jeremies; Jens Nowotny; Steffen Freund; Thomas Doll; Patrick Helmes; Piotr Trochowski; Heiko Westermann; Clemens Fritz; David Odonkor; Rummenigge|Michael Rummenigge; De Paul; Mac Allister; Lo Celso; Cuti Romero; Dibu Martínez; Lucho González; Martín Palermo; Guillermo Schelotto; Claudio López; Marcelo Gallardo; Matías Almeyda; Checho Batista; Tata Brown; Héctor Enrique; Ricardo Bochini; Leopoldo Luque; Ubaldo Fillol; René Houseman; Ricardo Villa; Labruna|Ángel Labruna; Pedernera|Adolfo Pedernera; Félix Loustau; Monti|Luis Monti; Antonio Rattín; Luis Artime; Ermindo Onega; Roberto Perfumo; Silvio Marzolini; Amadeo Carrizo; Carlos Bianchi; Miguel Brindisi; Bernabé Ferreyra; Tucho Méndez; Nacho Fernández; Rodrigo Garro; Juan Martín Lucero; Germán Cano; Hernán Barcos; Flaco López; José Manuel López; Agustín Rossi; Thiago Almada; Franco Mastantuono; Claudio Echeverri; Garnacho|Alejandro Garnacho; Nico González; Facundo Buonanotte; Valentín Barco; Ezequiel Barco; Simeone|Giuliano Simeone; Simeone|Giovanni Simeone; Ángel Correa; Joaquín Correa; Tucu Correa; Papu Gómez; Guido Rodríguez; Lucas Ocampos; Lucas Alario; Pity Martínez; Darío Benedetto; Wanchope Ábila; Cristian Pavón; Eduardo Salvio; Enzo Pérez; Augusto Fernández; Federico Fernández; Pato Abbondanzieri; Germán Burgos; Chiquito Romero; Kily González; Killy González; Fabricio Coloccini; Mauricio Pochettino; Mauro Zárate; Germán Denis; Lisandro López; Jesús Dátolo; Matías Defederico; Germán Herrera; Marcelo Cañete; Rodolfo Fischer; Walter Benítez; Agustín Marchesín; René Pontoni; Darío Conca; Valentín Carboni; Pablo Piatti; Funes Mori; Gustavo López; Clemente Rodríguez; Simeone Giuliano; De Gea; Pau Torres; Le Normand; Joan García; Pedro Porro; Bryan Zaragoza; Ayoze Pérez; Samu Aghehowa; Robert Sánchez; Íñigo Martínez; Iker Muniain; Vicente Rodríguez; Rubén Baraja; David Albelda; Juan Carlos Valerón; Joseba Etxeberria; Iván Helguera; Alfonso Pérez; Miguel Ángel Nadal; Abelardo Fernández; Sergi Barjuán; Albert Ferrer; Guillermo Amor; José Mari Bakero; José Antonio Camacho; Rafael Gordillo; Manolo Sanchís; Luis Arconada; López Ufarte; Víctor Muñoz; Juan Señor; Rubén Cano; Amancio Amaro; Gento|Paco Gento; Gento|Francisco Gento; Luis Suárez Miramontes; José Ángel Iribar; Josep Fusté; Juan Manuel Asensi; Telmo Zarra; Piru Gaínza; Estanislao Basora; Antoni Ramallets; César Rodríguez; Joan Segarra; Josep Samitier; Isidro Lángara; Jacinto Quincoces; Paulino Alcántara; Sergio García; Rubén de la Red; De la Red; Andrés Palop; Fernando Navarro; Albert Riera; Luis García; Raúl Tamudo; Diego Tristán; Enrique Romero; Sergio González; Mariano Pernía; Bruno Soriano; Sergi Darder; Marcos Alonso; Óscar Mingueza; Bryan Gil; Moreno|Gerard Moreno; José Gayà; Carlos Soler; Diego Llorente; Hugo Guillamón; Yeremy Pino; Álex Remiro; Robin Le Normand; Dani Vivian; Dean Huijsen; Álex Baena; Borja Iglesias; Mario Hermoso; Dani Parejo; Guerrero|Julen Guerrero; Rafael Alkorta; Iván de la Peña; Albert Luque; Gerard Deulofeu; Asier Illarramendi; Ander Iturraspe; Diego Capel; José Emilio Amavisca; Manuel Sanchís; Christophe Dugarry; Bernard Lama; Youssouf Fofana; Wesley Fofana; Kolo Muani; Moussa Diaby; Manu Koné; Brice Samba; Lucas Chevalier; Christophe Jallet; Ben Arfa; Alou Diarra; Willy Sagnol; Mikaël Silvestre; Grégory Coupet; Mickaël Landreau; Vikash Dhorasoo; Houssem Aouar; Ben Yedder; Alain Giresse; Jean Tigana; Dominique Rocheteau; Didier Six; Maxime Bossis; Patrick Battiston; Manuel Amoros; Marius Trésor; Bernard Genghini; Joël Bats; Bruno Bellone; Yannick Stopyra; Bernard Lacombe; Gérard Janvion; Roger Piantoni; Jean Vincent; Robert Jonquet; Jean-Michel Larqué; Dominique Bathenay; Hervé Revelli; Lucien Laurent; Ben Barek; Étienne Mattler; Alex Thépot; Jocelyn Angloma; Franck Sauzée; Vincent Guérin; Bruno Martini; Le Guen; Paul Le Guen; Alain Roche; Di Meco; Patrice Loko; Nicolas Ouédec; Jérôme Leroy; Jérôme Rothen; Steve Marlet; Ludovic Giuly; Éric Carrière; Boubacar Kamara; Jean-Clair Todibo; Nordi Mukiele; Makélélé|Claude Makélélé; David Ginola; Jean-Pierre Adams; Frank Leboeuf; Steven Nzonzi; Warren Zaïre-Emery; Hugo Ekitiké; Jonathan Clauss; Mattéo Guendouzi; Benoît Pedretti; Johan Micoud; Jean-Alain Boumsong; Ulrich Ramé; Sébastien Squillaci; Rio Mavuba; Kevin Gameiro; Antoine Kombouaré; Jean-Marc Ferreri; Eric Di Meco; Rijkaard|Frank Rijkaard; Ruud van Nistelrooy; Seedorf|Clarence Seedorf; Kluivert|Patrick Kluivert; Ronald de Boer; Donyell Malen; Steven Bergwijn; Jurriën Timber; Quinten Timber; Micky van de Ven; Jeremie Frimpong; Teun Koopmeiners; Tijjani Reijnders; Joey Veerman; Jerdy Schouten; Bart Verbruggen; Mark Flekken; Justin Bijlow; Andries Noppert; Michel Vorm; Joris Mathijsen; Eljero Elia; Ron Vlaar; Bruno Martins Indi; Daryl Janmaat; Jeremain Lens; Leroy Fer; Jonathan de Guzmán; Kevin Strootman; Jordy Clasie; Davy Klaassen; Quincy Promes; Marten de Roon; Donny van de Beek; Hans Hateboer; Owen Wijndal; Kenneth Taylor; Davy Pröpper; Pierre van Hooijdonk; Boudewijn Zenden; Michael Reiziger; Winston Bogarde; Wim Jonk; Aron Winter; Arthur Numan; Ed de Goey; Jan Wouters; Bryan Roy; Peter van Vossen; Gaston Taument; Rob Witschge; Hans van Breukelen; Berry van Aerle; Adri van Tiggelen; Arnold Mühren; Erwin Koeman; Wim Kieft; John Bosman; John van 't Schip; Krol|Ruud Krol; Rob Rensenbrink; Johnny Rep; Arie Haan; Wim Suurbier; Wim Rijsbergen; Wim Jansen; Willem van Hanegem; Jan Jongbloed; René van de Kerkhof; Willy van de Kerkhof; Dick Nanninga; Ernie Brandts; Piet Keizer; Barry Hulshoff; Sjaak Swart; Coen Moulijn; Faas Wilkes; Abe Lenstra; Bep Bakhuys; Frits Bakhuys; Eddy Pieters Graafland; Kees Rijvers; Jan Peters; Piet Schrijvers; Ruud Geels; Kees Kist; Theo de Jong; Rinus Israël; Simon Tahamata; Cruyff|Jordi Cruyff; Brian Brobbey; Noa Lang; Lutsharel Geertruida; Ian Maatsen; Jorrel Hato; Mats Wieffer; Joshua Zirkzee; Crysencio Summerville; Wilfred Bouma; André Ooijer; Kevin Hofland; Mario Melchiot; Denny Landzaat; Hedwiges Maduro; Demy de Zeeuw; Stijn Schaars; Edson Braafheid; Royston Drenthe; Urby Emanuelson; Jan Vennegoor of Hesselink; Vincent Janssen; Bas Dost; Karim Rekik; Terence Kongolo; Paul Verhaegh; Joël Veltman; Tyrell Malacia; Wim van Hanegem; Steven Berghuis; Jordan Teze; Calvin Stengs; Sven Botman; Ledley King; Paul Robinson; Darren Bent; Tyrone Mings; Conor Coady; Kalvin Phillips; Aaron Ramsdale; Nick Pope; Dean Henderson; James Maddison; Conor Gallagher; Callum Wilson; Ben White; Ezri Konsa; Ivan Toney; Jarrod Bowen; Adam Wharton; Levi Colwill; Morgan Rogers; Curtis Jones; Tino Livramento; Dan Burn; Elliot Anderson; Djed Spence; Dominic Solanke; Tammy Abraham; Danny Ings; Fikayo Tomori; Jack Charlton; Nobby Stiles; Alan Ball; Martin Peters; Roger Hunt; Ray Wilson; George Cohen; Jimmy Greaves; Tom Finney; Nat Lofthouse; Stan Mortensen; Billy Wright; Tommy Lawton; Dixie Dean; Duncan Edwards; Johnny Haynes; Jackie Milburn; Wilf Mannion; Raich Carter; Trevor Brooking; Ray Clemence; Bryan Robson; Glenn Hoddle; Chris Waddle; John Barnes; Peter Beardsley; Terry Butcher; Stuart Pearce; Des Walker; Mark Wright; Paul Parker; David Platt; Trevor Steven; Kenny Sansom; Ray Wilkins; Trevor Francis; Mick Channon; Tony Woodcock; Phil Neal; Phil Thompson; Emlyn Hughes; Colin Bell; Francis Lee; Allan Clarke; Martin Chivers; Alan Mullery; Terry Cooper; Peter Bonetti; Paul Ince; Steve McManaman; Darren Anderton; Les Ferdinand; Robbie Fowler; Ian Wright; Matt Le Tissier; Le Tissier; Gareth Southgate; Graeme Le Saux; Le Saux; Martin Keown; David Batty; Nicky Butt; Kieron Dyer; Danny Mills; Trevor Sinclair; Darius Vassell; Nigel Martyn; Danny Murphy; Jonathan Woodgate; Alan Smith; Lee Bowyer; Kevin Phillips; Chris Sutton; Dion Dublin; Stan Collymore; Nick Barmby; Tim Flowers; Jamie Redknapp; Rob Jones; Rodney Marsh; Stan Bowles; Tony Currie; Malcolm Macdonald; Peter Osgood; Steve Coppell; Mark Hateley; Tony Cottee; Harry Winks; James Ward-Prowse; Nathan Redmond; Tom Heaton; Fraser Forster; Rickie Lambert; Jay Rodriguez; Jermaine Jenas; Michael Dawson; Joleon Lescott; Jack Butland; Ryan Bertrand; Danny Drinkwater; Steve Bloomer; Vivian Woodward; Cliff Bastin; Eddie Hapgood; Frank Swift; Bert Williams; Shearer|Alan Shearer; Paul Merson; Joey Barton; Maldini|Paolo Maldini; Tardelli|Marco Tardelli; Antonio Cabrini; Bruno Conti; Alessandro Altobelli; Giancarlo Antognoni; Valentino Mazzola; Tarcisio Burgnich; Angelo Domenghini; Roberto Boninsegna; De Sisti; Enrico Albertosi; Giovanni Ferrari; Raimundo Orsi; Angelo Schiavio; Gianpiero Combi; Gino Colaussi; Schillaci|Totò Schillaci; Walter Zenga; Giuseppe Giannini; De Napoli; Riccardo Ferri; De Agostini; Pietro Vierchowod; Aldo Serena; Nicola Berti; Gianluca Pagliuca; Baggio|Dino Baggio; Giuseppe Signori; Pierluigi Casiraghi; Mauro Tassotti; Fabrizio Ravanelli; Di Livio; Angelo Di Livio; Di Matteo; Di Biagio; Luigi Di Biagio; Gianluca Pessotto; Stefano Fiore; Marco Delvecchio; Damiano Tommasi; Zanetti|Cristiano Zanetti; Cristiano Doni; Di Vaio; Marco Di Vaio; Di Natale; Di Lorenzo; Matteo Pessina; Domenico Berardi; Francesco Acerbi; Alessandro Bastoni; Bryan Cristante; Giacomo Raspadori; Gianluca Scamacca; Mateo Retegui; Federico Dimarco; Riccardo Calafiori; Davide Frattesi; Nicolò Zaniolo; Sandro Tonali; Lorenzo Pellegrini; Gianluca Mancini; Mattia Zaccagni; Stephan El Shaarawy|El Shaarawy; Guglielmo Vicario; Destiny Udogie; Samuele Ricci; Matteo Politano; Lorenzo Lucca; Pio Esposito; Sebastian Giovinco; Christian Maggio; Emanuele Giaccherini; Graziano Pellè; Simone Zaza; Angelo Ogbonna; Domenico Criscito; Giuseppe Rossi; Davide Santon; Andrea Dossena; Roberto Bettega; Giorgio Chinaglia; Pietro Anastasi; Paolo Pulici; Armando Picchi; Mario Corso; Giacomo Bulgarelli; Roberto Pruzzo; Di Bartolomei; Agostino Di Bartolomei; Lo Bello; Salvatore Bagni; Stefano Tacconi; Giovanni Galli; Filippo Galli; Evaristo Beccalossi; Pietro Paolo Virdis; Gianluigi Lentini; Stefano Eranio; Dario Hübner; Cristiano Lucarelli; Di Canio; Paolo Di Canio; Valerio Bacigalupo; Ezio Loik; Amedeo Biavati; Gennaro Gattuso; Francesco Graziani; Schillaci|Salvatore Schillaci; Moreno Torricelli; Ciro Ferrara; Angelo Peruzzi; Luca Marchegiani; Alessandro Matri; Franco Causio; Fulvio Collovati; Sebastiano Rossi; Faustino Asprilla; Freddy Rincón; Jhon Arias; Richard Ríos; Duván Zapata; Cristian Zapata; Iván Córdoba; Óscar Córdoba; Faryd Mondragón; Leonel Álvarez; Adolfo Valencia; Víctor Aristizábal; Juan Pablo Ángel; Jackson Martínez; Teo Gutiérrez; Fredy Guarín; Camilo Zúñiga; Pablo Armero; Juanfer Quintero; Wílmar Barrios; Jefferson Lerma; Mateus Uribe; Camilo Vargas; Yimmi Chará; Miguel Borja; Jhon Córdoba; Jhon Durán; Daniel Muñoz; Willington Ortiz; Arnoldo Iguarán; Alexis García; Luis Fernando Herrera; Jorge Valdivia; Marcelo Díaz; Matías Fernández; Humberto Suazo; Mark González; David Pizarro; Salas|Marcelo Salas; José Luis Sierra; Roberto Rojas; Elías Figueroa; Carlos Caszely; Leonel Sánchez; Jorge Toro; Carlos Reinoso; Ben Brereton; Brereton Díaz; Erick Pulgar; Guillermo Maripán; Gonzalo Jara; Eugenio Mena; Clarence Acuña; Jefferson Farfán; Christian Cueva; Gianluca Lapadula; Pedro Gallese; Luis Advíncula; André Carrillo; Renato Tapia; Yoshimar Yotún; Miguel Trauco; Carlos Zambrano; Nolberto Solano; Héctor Chumpitaz; Hugo Sotil; Perico León; Roberto Chale; Ramón Mifflin; Julio César Uribe; César Cueto; José Velásquez; Juan Carlos Oblitas; Lolo Fernández; Alberto Terry; Ramón Quiroga; Roberto Palacios; Edison Flores; Piero Quispe; Carlos Gamarra; Francisco Arce; Santa Cruz; José Cardozo; Óscar Cardozo; Haedo Valdez; Nelson Haedo Valdez; Lucas Barrios; Miguel Almirón; Julio Enciso; Antonio Sanabria; Gustavo Gómez; Junior Alonso; Ángel Romero; Óscar Romero; Mathías Villasanti; Paulo da Silva; Celso Ayala; Roberto Acuña; Carlos Paredes; Carlos Bonet; Justo Villar; Néstor Ortigoza; Edgar Benítez; Julio César Romero; Salvador Cabañas; Roberto Cabañas; Delio Toledo; Enrique Vera; Isidro Pitta; Moisés Caicedo; Felipe Caicedo; Agustín Delgado; Iván Kaviedes; Iván Hurtado; Ulises de la Cruz; Álex Aguinaga; Edison Méndez; Chucho Benítez; Christian Noboa; Carlos Tenorio; Walter Ayoví; Piero Hincapié; Willian Pacho; Pervis Estupiñán; Kendry Páez; Gonzalo Plata; Robert Arboleda; Michael Estrada; Hernán Galíndez; Alexander Domínguez; Miller Bolaños; Marco Etcheverry; Erwin Sánchez; Platini Sánchez; Moreno|Marcelo Moreno; Marcelo Martins; Moreno|Jaime Moreno; Julio César Baldivieso; Milton Melgar; Carlos Trucco; Víctor Ugarte; Ramiro Vaca; Juan Carlos Arce; Ronald Raldes; Joaquín Botero; Luis Cristaldo; Yeferson Soteldo; Tomás Rincón; Juan Arango; Jefferson Savarino; Oswaldo Vizcarrondo; Josef Martínez; Yangel Herrera; Darwin Machís; Roberto Rosales; Rafael Dudamel; Giancarlo Maldonado; Wuilker Faríñez; Rafael Romo; Chicharito Hernández; Jorge Campos; Jared Borgetti; Dos Santos; Jonathan dos Santos; Héctor Herrera; Moreno|Héctor Moreno; Miguel Layún; Hirving Lozano; Chucky Lozano; Santiago Giménez; Edson Álvarez; Tecatito Corona; Jesús Corona; Carlos Salcido; Gerardo Torrado; Pavel Pardo; Ricardo Osorio; Osvaldo Sánchez; Claudio Suárez; Ramón Ramírez; García Aspe; Alberto García Aspe; Carlos Hermosillo; Benjamín Galindo; Manuel Negrete; Tomás Boy; Enrique Borja; Antonio Carbajal; Horacio Casarín; Celso Borges; Christian Bolaños; Rónald Gómez; Hernán Medford; Yeltsin Tejeda; Giancarlo González; Cristian Gamboa; Óscar Duarte; Marco Ureña; Gabelo Conejo; Álvaro Saborío; David Suazo; Wilson Palacios; Maynor Figueroa; Alberth Elis; Emilio Izaguirre; Noel Valladares; Carlos Pavón; Amado Guevara; Romell Quioto; Mágico González; Jorge González; Carlos Ruiz; Pescado Ruiz; Dely Valdés; Julio Dely Valdés; Blas Pérez; Luis Tejada; Román Torres; Jaime Penedo; Felipe Baloy; Adalberto Carrasquilla; Aníbal Godoy; Ismael Díaz; Jorge Carrascal; Rafael Borré; Juan Fernando Quintero; Teófilo Gutiérrez; Charles Aránguiz; Ben Brereton Díaz; Alexis Vega; Henry Martín; César Montes; Omar Alderete; Jefferson Montero; Edwin Cardona; Moreno|Dayro Moreno; Gonçalo Ramos; José Sá; Anthony Lopes; Jorge Andrade; José Fonte; Fernando Meira; Nuno Valente; João Pereira; Mário Rui; Miguel Veloso; Danilo Pereira; William Carvalho; Adrien Silva; João Mário; Rúben Neves; João Palhinha; Gelson Martins; Gonçalo Guedes; Pedro Neto; Francisco Conceição; Sérgio Conceição; Ricardo Horta; Boa Morte; Luís Boa Morte; João Vieira Pinto; João Pinto; Sá Pinto; Jorge Costa; Fernando Couto; Paulo Sousa; Paulo Bento; Jorge Cadete; Hugo Viana; Hugo Leal; Fernando Chalana; Rui Jordão; Jaime Pacheco; Carlos Manuel; António Sousa; Manuel Bento; Humberto Coelho; António Simões; José Torres; José Augusto; Mário Coluna; Costa Pereira; Vicente Lucas; Jaime Graça; Alexandre Baptista; José Pereira; José Carlos; Jesus Correia; José Águas; Rui Águas; Artur Jorge; Artur Correia; Eurico Gomes; Lima Pereira; Álvaro Magalhães; António Veloso; Vítor Paneira; Silvestre Varela; Ricardo Costa; Zé Castro; Rúben Amorim; Manuel Fernandes; Carlos Martins; Rafa Silva; Ivan Cavaleiro; Pedro Gonçalves; Francisco Trincão; Nuno Santos; Gonçalo Inácio; Toti Gomes; Renato Veiga; Samú Costa; Carlos Forbs; Geovany Quenda; Rodrigo Mora; Tiago Djaló; Domingos Duarte; Tomás Araújo; Rui Silva; Ricardo Velho; Daniel Podence; Rony Lopes; Abel Xavier; Rui Jorge; Marco Caneira; Pedro Barbosa; Luís Vidigal; Pedro Mendes; Ricardo Pereira; José Bosingwa; Rúben Vezo; Petit|Armando Petit; Domingos Paciência; Rui Barros; António Oliveira; Arrascaeta|Giorgian de Arrascaeta; Ghiggia|Alcides Ghiggia; Matías Vecino; Nahitan Nández; Nicolás de la Cruz; De la Cruz; Manuel Ugarte; Mathías Olivera; Guillermo Varela; Matías Viña; Sergio Rochet; Facundo Pellistri; Maxi Araújo; Maximiliano Araújo; Sebastián Cáceres; Sebastián Coates; Álvaro Pereira; Jorge Fucile; Mauricio Victorino; Egidio Arévalo Ríos; Arévalo Ríos; Diego Pérez; Walter Gargano; Cristian Rodríguez; Cebolla Rodríguez; Nicolás Lodeiro; Gastón Ramírez; Abel Hernández; Loco Abreu; Sebastián Abreu; Cristhian Stuani; Christian Stuani; Jonathan Rodríguez; Diego Laxalt; Gonzalo Carneiro; Sebastián Eguren; Andrés Scotti; Sebastián Fernández; Juan Castillo; Martín Silva; Martín Campaña; Paolo Montero; Darío Rodríguez; Gustavo Poyet; Marcelo Zalayeta; Richard Morales; Fabián Carini; Fabián O'Neill; Gustavo Varela; Pablo García; Marcelo Romero; Gianni Guigou; Gustavo Méndez; Daniel Fonseca; Rubén Sosa; Carlos Aguilera; Pato Aguilera; Rubén Paz; Hugo de León; De León; Rodolfo Rodríguez; Jorge Seré; Fernando Álvez; Nelson Gutiérrez; José Oscar Herrera; Rubén Pereira; Pablo Bengoechea; Antonio Alzamendi; Wilmar Cabrera; Jorge da Silva; Venancio Ramos; Víctor Diogo; Fernando Morena; Waldemar Victorino; Ladislao Mazurkiewicz; Atilio Ancheta; Forlán|Pablo Forlán; Luis Cubilla; Víctor Espárrago; Ildo Maneiro; Julio Montero Castillo; Roberto Matosas; Juan Martín Mugica; Julio César Cortés; Roque Máspoli; Víctor Rodríguez Andrade; Rodríguez Andrade; José Leandro Andrade; Schubert Gambetta; Matías González; Eusebio Tejera; Julio Pérez; Óscar Míguez; Rubén Morán; José Santamaría; Juan Hohberg; Carlos Borges; Héctor Scarone; Héctor Castro; Pedro Petrone; Santos Iriarte; Enrique Ballesteros; Lorenzo Fernández; Álvaro Gestido; Ángel Romano; Isabelino Gradín; José Piendibene; Severino Varela; Atilio García; Pedro Virgilio Rocha; Juan Ramón Carrasco; Diego Aguirre; Agustín Canobbio; Facundo Torres; Brian Rodríguez; Giovanni González; Bruno Méndez; Santiago Bueno; Brian Ocampo; Agustín Álvarez Martínez; Luciano Rodríguez; Rodrigo Aguirre; Federico Viñas; Santiago Mele; Nicolás Marichal; Joaquín Piquerez; Gastón Silva; Camilo Cándido; Christian Oliva; Fernando Gorriarán; César Araújo; Emiliano Velázquez; Tabaré Viúdez; Ignacio González; Nacho González; José Perdomo; Daniel Carreño; Gustavo Matosas; Federico Magallanes; Diego Alonso; Carlos Bueno; Mario Regueiro; Vicente Sánchez; Walter Pandiani; Álvaro González; Diego Rossi; Rodrigo Zalazar; Hwang Hee-chan; Lee Kang-in; Kim Min-jae; Hwang In-beom; Cho Gue-sung; Hwang Ui-jo; Ki Sung-yueng; Koo Ja-cheol; Lee Chung-yong; Park Chu-young; Ahn Jung-hwan; Hong Myung-bo; Seol Ki-hyeon; Lee Young-pyo; Lee Woon-jae; Lee Chun-soo; Hwang Sun-hong; Jo Hyeon-woo; Kim Young-gwon; Oh Hyeon-gyu; Paik Seung-ho; Ito Junya; Hiroki Ito; Zion Suzuki; Kyogo Furuhashi; Nakamura Keito; Endo Yasuhito; Kazu Miura; Alex Santos; Tyler Adams; Gio Reyna; Claudio Reyna; Folarin Balogun; Ricardo Pepi; Brenden Aaronson; Antonee Robinson; Matt Turner; Tim Ream; Chris Richards; Haji Wright; Josh Sargent; Jozy Altidore; Geoff Cameron; DaMarcus Beasley; Brian McBride; Brad Friedel; Kasey Keller; Cobi Jones; Alexi Lalas; Eric Wynalda; Tab Ramos; John Harkes; Marcelo Balboa; Tony Meola; Freddy Adu; Joe Gaetjens; Gyasi Zardes; Diego Luna; Malik Tillman; Jonathan David; Cyle Larin; Tajon Buchanan; Stephen Eustáquio; Atiba Hutchinson; Milan Borjan; Dwayne De Rosario; De Rosario; Ismaël Koné; Alistair Johnston; Mark Bresciano; John Aloisi; Aaron Mooy; Mathew Ryan; Mathew Leckie; Harry Souttar; Nestory Irankunda; Craig Goodwin; Garang Kuol; Johnny Warren; Ryan Nelsen; Shane Smeltz; Marko Stamenic; Ali Karimi; Khodadad Azizi; Mehdi Taremi; Alireza Jahanbakhsh; Javad Nekounam; Saeed Al-Owairan; Sami Al-Jaber; Salem Al-Dawsari; Mohamed Al-Deayea; Akram Afif; Almoez Ali; Hassan Al-Haydos; Younis Mahmoud; Aymen Hussein; Omar Abdulrahman; Ali Mabkhout; Omar Al-Somah; Firas Al-Khatib; Musa Al-Taamari; Yazan Al-Naimat; Eldor Shomurodov; Abdukodir Khusanov; Maksim Shatskikh; Wu Lei; Sun Jihai; Fan Zhiyi; Hao Haidong; Li Tie; Zheng Zhi; Shao Jiayi; Baichung Bhutia; Chanathip Songkrasin; Teerasil Dangda; Kiatisuk Senamuang; Nguyen Quang Hai; Pak Doo-ik; Jong Tae-se; Gilberto Mora; Paul Caligiuri; Kei Kamara; Eddie Johnson; Sebastian Berhalter; Kaoru Mitoma; Yasser Al-Qahtani; Weston McKennie; Weah|Timothy Weah; Russell Latapy; Shaka Hislop; Jung Woo-young
+es_jogadoresbr
++e Fabrício Bruno; Alexsandro Ribeiro; Danilo Santos; Bremer|Gleison Bremer; Philipe Sampaio
+es_atletasbr
++e Jéssica Bate-Estaca; Maurício Borges; Zé Roberto Guimarães; João Gomes Jr; Marílson Gomes; Christian Fittipaldi; Raul Boesel; José Carlos Pace; Maurício Gugelmin; Pietro Fittipaldi; Cláudio Kano; Ygor Coelho; Afrânio da Costa; Silvana Lima; Yago Dora; Luiz Francisco; Dora Varella; Érika; Izabela Guerreiro; Priscilla Carneiro; Laís Nunes; Aline Silva; Nathalie Moellhausen; Gustavo Paris; Jaqueline Ferreira; Amyr Klink; Waldemar Niclevicz; Rodrigo Raineri; Maria Quitéria; Kid Jofre
+es_timesbr
++e Macaé; Aimoré; Guarany de Bagé; Concórdia; Barra; Metropolitano; Operário-PR; Retrô; Petrolina; Maranhão; Horizonte; Nacional de Patos; Potiguar; Itabaiana; Vitória da Conquista; Juazeirense; Barcelona de Ilhéus; Flamengo-PI; Parnahyba; Independente de Tucuruí; Humaitá; Trem; Ypiranga-AP; Palmas; Gurupi; Real Noroeste; Porto Vitória; Paulistano; Serra; Afogados; Portuguesa Santista; Velo Clube; Araçatuba; Audax; Monte Azul; América-SP; Batatais; Plácido de Castro; Genus; Real Ariquemes; Dom Bosco; Naviraiense; Sete de Dourados; Dourados; URT; Patrocinense; Betim; Nacional de Muriaé; Guarani de Divinópolis
+es_timeseuropa
++e Sheffield Wednesday; Bolton; Birmingham; Hull City; Swansea; Cardiff; Coventry; Portsmouth; Wigan; Preston; Reading; Charlton; Millwall; QPR; Blackpool; Bristol City; Huddersfield; Cádiz; Almería; Mirandés; Numancia; Pisa; Perugia; Catania; Chievo; Frosinone; Reggina; Siena; Livorno; Bochum; Hannover; 1860 Munique; Fortuna Düsseldorf; Karlsruher; Holstein Kiel; Dynamo Dresden; Arminia Bielefeld; Paderborn; Caen; Bastia; Paris FC; Red Star; Moreirense; Casa Pia; Farense; Académica; Vitória de Setúbal; Portimonense; Tondela; Paços de Ferreira; Leixões; Estrela da Amadora; NEC; Sparta Rotterdam; Go Ahead Eagles; Union Saint-Gilloise; Charleroi; Mechelen; Hibernian; Dundee United; Dundee; Kilmarnock; Motherwell; St Mirren; Basaksehir; AEK; Aris; Dnipro; Lokomotiv Moscou; Dínamo Moscou; Rubin Kazan; Krasnodar; Anzhi; Austria Viena; Grasshoppers; Sion; St. Gallen; Brondby; Midtjylland; Nordsjaelland; AIK; IFK Gotemburgo; Hammarby; Djurgården; Molde; Viking; Brann; HJK; Hajduk Split; Rijeka; Dinamo Bucareste; Cluj; Rapid Bucareste; CSKA Sofia; Levski Sofia; Honvéd; Videoton; Újpest; MTK; Banik Ostrava; Slovan Bratislava; Lech Poznan; Wisla Cracóvia; Rakow; Gornik Zabrze; Maribor; Olimpija; BATE Borisov; Neftchi; Kairat; Astana; Dínamo Tbilisi; Ararat; Pyunik; Omonia; Pafos; Anorthosis; Maccabi Haifa; Hapoel Beer Sheva; Hapoel Tel Aviv; Bohemians; Dundalk; Linfield; The New Saints; Glentoran; KR Reykjavik; Breidablik; Valur; Vikingur; Flora; Levadia; Zalgiris; Skonto; Riga; RFS; KF Tirana; Skenderbeu; Vardar; Shkendija; Zrinjski; Sarajevo; Zeljeznicar; Buducnost; Lincoln Red Imps; Dudelange; HB Tórshavn; KI Klaksvik; Valletta; Notts County; AFC Wimbledon; Forest Green; Salford; Plymouth; Oxford United
+
+mx_brega
+>r Julio Iglesias; Aviões do Forró; Eduardo Costa; Chitãozinho e Xororó; Leonardo; Zezé Di Camargo e Luciano
+mx_estatua
+>r Tim Maia; Mussum; Clarice Lispector; Raul Seixas; Renato Russo
+mx_bossa
+>r Seu Jorge; Maria Rita
+mx_azedo
+>r Maçã
+mx_piquenique
+>r Damasco; Cereja; Framboesa; Mirtilo; Amora; Pêssego; Ameixa; Goiaba; Mamão; Melão
+mx_reveillon
+>r Tender; Gelo; Estrela
+mx_almoco_domingo
+>r Genro; Nora; Cunhado; Sobrinho; Neto; Brigadeiro
+mx_restaurante
+>r Parmesão; Risoto; Lasanha; Pudim
+mx_faz_aniversario
+>r Salão; Buffet; Garçom; Criança
+mx_teatro
+>r Theatro Municipal; Público; Balé; Fumaça
+mx_com_amigos
+>r Pular corda; Esconde-esconde; Pega-pega; Pipa
+mx_listrado
+>r São Paulo; Milan; Corinthians
+mx_fruta_brasil
+>r Limão; Tangerina; Bergamota; Abacate
+mx_banca_feira
+>r Coentro; Alface; Couve; Mandioca; Batata; Cebola; Alho
+mx_carro_quebra
+>r Roda; Fumaça
+mx_canteiro_obra
+>r Poeira; Lama
+mx_autoescola
+>r Dirigir
+mx_chacara
+>r Família; Amigos; Aniversário; Festa
+mx_floricultura
+>r Casamento
+mx_ligado_cinema
+>r Romance; Netflix; Pipoca; Streaming
+mx_feira_artesanato
+>r Roupa; Camiseta; Vestido; Saia
+mx_ligado_sertanejo
+>r Cowboy; Festa junina
+mx_ferias_adulto
+>r Tirar foto; Tomar sol; Piscina; Rede; Caipirinha
+mx_sexta_feira
+>r Dormir tarde
+mx_da_fome
+>r Frango frito; Camarão; Sorvete; Peixe frito
+mx_fim_semana
+>r Ver TV; Ficar em casa; Tirar foto
+mx_mesa_posta
+>r Peru; Tender
+mx_praca_alimentacao
+>r Banheiro; Escada rolante; Elevador; Ar-condicionado
+mx_recreio
+>r Morto-vivo; Estátua; Pedra, papel e tesoura
+mx_roupa_praia
+>r Óculos
+mx_hamburguer_vai
+>r X-salada; X-tudo; X-bacon; Big Mac; Cheeseburger
+mx_lanche
+>e Fish and chips
+mx_valorant
+>e Harbor; Astra; Deadlock; Tejo; Waylay; Vyse; KAY/O
+>u Veto; Miks
+mx_musica_bruno_mars
+>e Skate; Moonshine; Natalie; Chunky; Perm; Calling All My Lovelies; Straight Up & Down; Runaway Baby; The Other Side; Fly as Me; After Last Night; Put On a Smile; Blast Off; Show Me; If I Knew; Wake Up in the Sky
+>u Somewhere in Brooklyn; Liquor Store Blues; Love's Train; Money Make Her Smile
+mx_musica_titas
+>e Õ Blésq Blom; Os Cegos do Castelo; Estado Violência; Corações e Mentes; Tô Cansado; Querem Meu Sangue; Disneylândia; Nome aos Bois; 32 Dentes; Dívidas; Saia de Mim; Todo Mundo Quer Amor; Eu Não Aguento; Hereditário; Vou Duvidar; Insensível
+>u Dona Nenê; Racio Símio; Apocalipse Só; Uma Coisa de Cada Vez; A Face do Destruidor
+mx_musica_tim_maia
+>e Coroné Antônio Bento; Imunização Racional; Bom Senso; Leva; O Caminho do Bem; Brother
+>u Nobody Can Live Forever; Tributo a Booker Pittman; Do Your Thing, Behave Yourself
+mx_musica_rita_lee
+>e A Minha Menina; Top Top; Arrombou a Festa; Papai Me Empresta o Carro; Orra Meu; Fruto Proibido; Bat Macumba; Dois Mil e Um; Reza; Mamãe Natureza
+>u Ave Gengis Khan
+mx_musica_anitta
+>e Cobertor; Machika; Is That For Me; Will I See You; Ao Vivo e a Cores; Contatinho; Me Gusta; Faking Love; Mil Veces; Lobby; Terremoto; Combatchy; Favela Chegou; Fica Tudo Bem; R.I.P.; Fala Mal de Mim; Fica Só Olhando
+>u Sin Miedo; Zé do Caroço
+mx_musica_forro
+>e Vozes da Seca; Forró no Escuro; Forró do Xenhenhém; Tropa do Bom Fubá; Forró do Muído; Dezessete e Setecentos; ABC do Sertão; A Triste Partida; Boiadeiro; Estrada de Canindé; Um a Um; Rock do Jegue; Radinho de Pilha; Farinhada; Caboclo Sonhador; Bicho de Pé; Tareco e Mariola; Meu Cenário; Peba na Pimenta; Na Asa do Vento; Capim Novo; O Fole Roncou; Procurando Tu; Raízes do Nordeste; Prenda o Tadeu
+>u Fogo sem Fuzil; Forrobodó; Bodocongó; Imbalança; Forró de Mané Vito; Cacimba Nova; Mangaratiba; Aproveita Gente; Estrela Miúda
+mx_lugar_ferias
+>u Glamping; Rota do vinho; Bora Bora; Mercado de Natal
+mx_bicho_pula
+>u Saltitão; Colêmbolo; Saltador-do-lodo; Cobra-voadora; Suçuarana; Quokka; Aruanã; Poliwag
+mx_bicho_ovo_ave
+>u Lêndea; Humpty Dumpty; Casuar; Ganso dos ovos de ouro; Axolote; Ouriço-do-mar
+mx_come_mao
+>u Beiju; Samosa; Focaccia; Dim sum; Onigiri; Falafel
+mx_embaixo_sofa
+>u Umidade; Criança brincando de esconde-esconde; Mordedor; Lenço
+mx_lanchonete_tem
+>u Caderninho de fiado; Dono português; Paliteiro; Pendura; Calabresa acebolada
+mx_selecao_copas_2006_2014
+>u Edmílson; Henrique; Jô
+mx_musica_anos2000_intl
+>e Groovejet; Paid My Dues; Sound of Freedom; Tired of Being Sorry; Evacuate the Dancefloor; Love at First Sight; Spinning Around; 1901; Time to Pretend; Swing, Swing; Fire Burning; Sexy Love; We Be Burnin'; Goodies; I'm Outta Love; World, Hold On
+>u Groovejet; Paid My Dues; Sound of Freedom; 1901; Swing, Swing; Time to Pretend; Now You're Gone; Not Gonna Get Us; Love at First Sight; Move Along
+am_hobby
+>u Encadernação; Espeleologia
+am_lugar
+>u Estalagem; Eclusa; Hospedaria
+am_presente
+>u Luneta; Monóculo; Mahjong
+am_rua
+>u Talude
+am_viagem
+>u Mosquetão
+am_comida
+>u Brevidade
+am_sentimento
+>u Alumbramento; Sofreguidão; Pundonor
+mx_bola_ouro
+>u Igor Belanov; Luis Suárez Miramontes; Josef Masopust; Ada Hegerberg
+mx_overwatch
+>u Freja; Junker Queen; Wuyang
+mx_pers_novela
+>u Murilo Pontes; Pilar Batista; Otávio Jordão; Guiomar; Altamira; Scarlet; Cadeirudo; Demóstenes; Ypiranga Pitiguary; Catarina Batista
+mx_pers_novela_l_t
+>u Otávio Jordão
+mx_pers_novela_l_d
+>u Demóstenes
+mx_brega
+>u Banda Vingadora; Almir Rogério; Roberto Müller; Balthazar; Marquinhos Moura; Kátia; Elymar Santos; Núbia Lafayette; Carmen Silva; Sâmya Maia
+mx_brega_l_c
+>u Carmen Silva
+mx_brega_l_b
+>u Banda Vingadora; Balthazar
+mx_resident_evil
+>u Joe Baker; Zoe Baker; Clancy Jarvis; Jessica Sherawat; Parker Luciani; Raymond Vester; Ark Thompson; Bruce McGivern; Fong Ling; Lott Klein
+mx_resident_evil_l_a
+>u Ark Thompson
+mx_resident_evil_l_b
+>u Bruce McGivern
+mx_final_fantasy
+>u Haurchefant; Emet-Selch; Hydaelyn; Zodiark; Venat; Hythlodaeus; Zenos; Gaius van Baelsar; Minfilia; Tataru
+mx_final_fantasy_l_t
+>u Tataru
+mx_final_fantasy_l_e
+>u Emet-Selch
+mx_final_fantasy_l_g
+>u Gaius van Baelsar
+mx_god_of_war
+>u Megaera; Orkos; Castor e Pólux; Charon; Gorgonas; Sirenes; Morfeu; Hipnos; Velho do Mar; Dominus
+mx_god_of_war_l_m
+>u Megaera; Morfeu
+mx_god_of_war_l_h
+>u Hipnos
+mx_god_of_war_l_c
+>u Castor e Pólux; Charon
+mx_roblox
+>u Hood Customs; Hoopz; Basketball Legends; Blue Lock Rivals; Volleyball Legends; Touch Football; Super League Soccer; Realistic Street Soccer; Kick Off; Bloxy Bingo
+mx_roblox_l_b
+>u Basketball Legends; Blue Lock Rivals; Bloxy Bingo
+mx_roblox_l_s
+>u Super League Soccer
+mx_estatua
+>u Buda do Templo da Primavera; Coluna de Nelson; Estátua de Pelé; Estátua de Garrincha; Estátua de Senna; Estátua do Laçador; Cavalo de Tróia; Monumento a Ramos de Azevedo; Marielle Franco
+mx_estatua_l_c
+>u Coluna de Nelson; Cavalo de Tróia
+mx_estatua_l_e
+>u Estátua de Pelé; Estátua de Garrincha; Estátua de Senna; Estátua do Laçador
+mx_torre
+>u Edifício A Noite; Edifício Esther; Conjunto Nacional; Mirante do Vale; Torre Rio Sul; Ventura Corporate; Órion Business; Torre Almirante; Torre Pituba; Torre Matarazzo
+mx_torre_l_t
+>u Torre Rio Sul; Torre Almirante; Torre Pituba; Torre Matarazzo
+mx_torre_l_e
+>u Edifício A Noite; Edifício Esther
+mx_torre_l2_to
+>u Torre Rio Sul; Torre Almirante; Torre Pituba; Torre Matarazzo
+mx_lugar_biblico
+>u En-Gedi; Vale de Hinom; Vale de Josafá; Vale de Elá; Anatote; Tecoa; Mamre; Sucote; Pitom; Refidim
+mx_lugar_biblico_l_s
+>u Sucote
+mx_lugar_biblico_l_r
+>u Refidim
+mx_lugar_biblico_l_m
+>u Mamre
+mx_lugar_biblico_l_t
+>u Tecoa
+mx_lugar_biblico_l_a
+>u Anatote
+mx_lugar_biblico_l_p
+>u Pitom
+mx_rainha_hist
+>u Luísa da Prússia; Sofia Carlota; Isabel da Baviera; Zita; Maria Carolina; Isabel de Valois; Branca de Castela; Teodolinda; Teófano; Cunegunda
+mx_rainha_hist_l_c
+>u Cunegunda
+mx_rainha_hist_l_m
+>u Maria Carolina
+mx_rainha_hist_l_i
+>u Isabel da Baviera; Isabel de Valois
+mx_rainha_hist_l2_ma
+>u Maria Carolina
+mx_piscina_clube
+>u Prendedor de nariz; Porção de batata frita; Exame médico
+mx_piscina_clube_l_p
+>u Prendedor de nariz; Porção de batata frita
+mx_hotel
+>u Máquina de gelo; Máquina de salgadinho; Rooftop; Kit costura
+mx_hotel_l_r
+>u Rooftop
+mx_posto
+>u Jovens bebendo
+mx_dentista
+>u Escova interdental; Raspador de língua; Boneco de dente; Clorexidina
+mx_dentista_l_c
+>u Clorexidina
+mx_rosa
+>u Valentine; Pinkfong; Chocolate ruby; T-Mobile
+mx_rosa_l_p
+>u Pinkfong
+mx_rosa_l_c
+>u Chocolate ruby
+mx_laranja_cor
+>u Bronzeado artificial; Mexerica Ponkan; Mixirica; Hobbes; Sopa de abóbora; Purê de abóbora; Banco Inter; SoundCloud; Tesoura Fiskars; Ponte Golden Gate
+mx_laranja_cor_l_m
+>u Mexerica Ponkan; Mixirica
+mx_roxo
+>u Ube; Sorvete de açaí; Smoothie de frutas vermelhas; Dedo preso; Boca com frio; Varizes; Mousse de uva; Shampoo matizador; Matizador
+mx_roxo_l_b
+>u Boca com frio
+mx_cheiro_bom
+>u Sândalo; Patchouli; Almíscar; Musk; Cheirinho de casa da vó; Comida de mãe; Brinquedo novo; Bola nova
+mx_cheiro_bom_l_p
+>u Patchouli
+mx_cheiro_bom_l_c
+>u Cheirinho de casa da vó; Comida de mãe
+mx_cheiro_bom_l_b
+>u Brinquedo novo; Bola nova
+mx_cheiro_bom_l_a
+>u Almíscar
+mx_cheiro_bom_l_m
+>u Musk
+mx_cheiro_ruim
+>u Solvente; Curtume; Luva de goleiro; Casa fechada; Carpete molhado; Colchão mijado; Água de salsicha; Marmita azeda; Feijão azedo; Flor-cadáver
+mx_cheiro_ruim_l_c
+>u Curtume; Casa fechada; Carpete molhado; Colchão mijado
+mx_macio
+>u Pompom de pó; Bean bag; Bala fini
+mx_macio_l_p
+>u Pompom de pó
+mx_macio_l_b
+>u Bean bag; Bala fini
+mx_pontudo
+>u Grade de lanças; Tesoura de jardim; Alicate de cutícula; Escarpim; Agulha de tricô; Edward Mãos de Tesoura; Cerâmica quebrada; Prato quebrado; Caneta-tinteiro
+mx_pontudo_l_a
+>u Alicate de cutícula
+mx_pontudo_l_p
+>u Prato quebrado
+mx_pontudo_l_e
+>u Escarpim; Edward Mãos de Tesoura
+mx_pontudo_l_c
+>u Cerâmica quebrada; Caneta-tinteiro
+mx_restaurante
+>u Cadeirinha de bebê; Mesa na calçada; Cozinha aberta; Pratos sujos; Mesa reservada
+mx_restaurante_l_m
+>u Mesa na calçada; Mesa reservada
+mx_restaurante_l_c
+>u Cadeirinha de bebê; Cozinha aberta
+mx_restaurante_l_p
+>u Pratos sujos
+mx_oficina
+>u WD-40; Aprendiz
+mx_oficina_l_p
+>u Aprendiz
+mx_reveillon
+>u Retrospectiva Spotify; Mensagem pro ex
+mx_reveillon_l_r
+>u Retrospectiva Spotify
+mx_onibus
+>u Biarticulado; Double-decker; BRT; Amor platônico
+mx_onibus_l_b
+>u Biarticulado; BRT
+mx_tela
+>u Microscópio digital; Janela com tela; Tela de pintura; Sonar; Jukebox
+mx_tela_l_t
+>u Tela de pintura
+mx_tela_l_m
+>u Microscópio digital
+mx_botao
+>u Sofá capitonê; Cabine de foto; Body de bebê; Elevador de carga
+mx_botao_l_c
+>u Cabine de foto
+mx_botao_l_b
+>u Body de bebê
+mx_botao_l_s
+>u Sofá capitonê
+mx_botao_l2_ca
+>u Cabine de foto
+mx_dentes_obj
+>u Desembaraçador; Escarificador; Forcado; Jacaré de brinquedo
+mx_derrete
+>u Granita; Cabo de panela
+mx_derrete_l_g
+>u Granita
+mx_derrete_l_c
+>u Cabo de panela
+mx_gira
+>u Cabeça de coruja; Caneta girando; Boneca de caixinha de música; Expositor; Restaurante giratório; Palco giratório; Tambor do revólver; Banco de bar; Hamster na roda; Rolinho de primavera
+mx_gira_l_r
+>u Restaurante giratório; Rolinho de primavera
+mx_gira_l_p
+>u Palco giratório
+mx_gira_l_c
+>u Cabeça de coruja; Caneta girando
+mx_gira_l_b
+>u Boneca de caixinha de música; Banco de bar
+mx_abre_fecha
+>u Tela de projeção; Bico de pássaro; Abas; Colchete; Trouxa; Casulo
+mx_abre_fecha_l_c
+>u Colchete; Casulo
+mx_caverna
+>u Lascaux; Altamira; Mammoth Cave; Son Doong; Eremita; Morcego vampiro; Ovo de dragão; Trogloditas
+mx_caverna_l_e
+>u Eremita
+mx_caverna_l_a
+>u Altamira
+mx_caverna_l_l
+>u Lascaux
+mx_condominio
+>u Penthouse; Porta corta-fogo; Eleição de síndico
+mx_condominio_l_p
+>u Penthouse; Porta corta-fogo
+mx_bombeiro_policia
+>u Detector de metal; Rede de resgate; Moto de trilha
+mx_bombeiro_policia_l_m
+>u Moto de trilha
+mx_bombeiro_policia_l_d
+>u Detector de metal
+mx_petshop
+>u Hotel para cachorro; Táxi dog; Leite para filhote; Spray educador; Escada pet; Portãozinho
+mx_petshop_l_p
+>u Portãozinho
+mx_petshop_l_s
+>u Spray educador
+mx_trem
+>u Vagão de primeira classe; Achados e perdidos; Trole
+mx_trem_l_t
+>u Trole
+mx_da_medo
+>u Boneco de ventríloquo; Ficar careca; Imposto de Renda; Chinelada; Piscina funda; Profundeza do mar; Possessão; Ficar pobre
+mx_da_medo_l_b
+>u Boneco de ventríloquo
+mx_da_medo_l_c
+>u Chinelada
+mx_da_medo_l_f
+>u Ficar careca; Ficar pobre
+mx_manha
+>u Pesar; Cuidar do bebê; Amamentar; Checar e-mail; Alimentar o gato; Calçar o sapato; Procurar a chave; Tirar remela
+mx_manha_l_a
+>u Amamentar
+mx_manha_l_p
+>u Pesar; Procurar a chave
+mx_manha_l_c
+>u Cuidar do bebê; Checar e-mail; Calçar o sapato
+mx_no_celular
+>u Usar no banheiro; Doomscrolling; Assistir novela; Dublar; Gravar tela; Xingar no Twitter; Votar em enquete; Jogar no bicho; Falar com a Siri
+mx_no_celular_l_a
+>u Assistir novela
+mx_banho
+>u Banho turco; Banho de gato; Rádio à prova d'água; Celular no banheiro; Lavar a calcinha; Desembaraçar o cabelo; Embaçar o espelho; Lavar o pé; Assoar o nariz
+mx_banho_l_c
+>u Celular no banheiro
+mx_banho_l_e
+>u Embaçar o espelho
+mx_banho_l_b
+>u Banho turco; Banho de gato
+mx_banho_l2_ba
+>u Banho turco; Banho de gato
+mx_giria_regional
+>u Zuada; Chegar junto; Bater laje; Ixi; Pocar; Bater perna; Pegar o beco; Moscar; Trelêlê; Tchuco
+mx_giria_regional_l_b
+>u Bater laje; Bater perna
+mx_giria_regional_l_m
+>u Moscar
+mx_giria_regional_l_c
+>u Chegar junto
+mx_giria_regional_l_p
+>u Pocar; Pegar o beco
+mx_vo_diz
+>u Sai do sereno; Fazer feijão; Fazer arroz; Chamar todo mundo pra comer; Guardar dinheiro no colchão; Ver missa na TV; Assistir jornal; Vou chamar sua mãe; Valha-me Deus; Deixa a criança
+mx_vo_diz_l_c
+>u Chamar todo mundo pra comer
+mx_faz_praia
+>u Pedir em casamento; Vender picolé; Voar de drone; Vigiar as coisas; Ser roubado; Olhar o mar; Perder o chinelo; Molhar o pé; Catar siri; Reclamar da areia
+mx_faz_praia_l_c
+>u Catar siri
+mx_faz_praia_l_p
+>u Pedir em casamento; Perder o chinelo
+mx_entediado
+>u Rever série antiga; Conversar com a IA; Mexer nas gavetas; Trocar os móveis; Provar roupas; Fazer tricô; Batucar na mesa; Olhar as nuvens
+mx_entediado_l_c
+>u Conversar com a IA
+mx_almoco_domingo
+>u Quem vai lavar a louça; Cochilo depois do almoço; Cheiro de alho
+mx_almoco_domingo_l_c
+>u Cochilo depois do almoço; Cheiro de alho
+mx_azedo
+>u Ácido cítrico; Ácido acético; Feijão estragado; Noni; Warheads; Balsâmico
+mx_azedo_l_a
+>u Ácido cítrico; Ácido acético
+mx_amargo
+>u Café queimado; Torrada queimada; Nim; Noni; Alho queimado; Chapéu-de-couro; Quássia; Gim-tônica; Cera de ouvido; Fim de relacionamento
+mx_amargo_l_c
+>u Café queimado; Chapéu-de-couro; Cera de ouvido
+mx_crocante
+>u Pele de peixe; Arroz tufado; Grão-de-bico torrado; Queijo frito; Crocante de amendoim; Couve frita; Couve crispy
+mx_crocante_l_p
+>u Pele de peixe
+mx_crocante_l_c
+>u Crocante de amendoim; Couve frita; Couve crispy
+mx_picante
+>u Vindaloo; Szechuan; Mapo tofu; Kung pao; Queijo com pimenta; Pepper jack; Atum picante; Big red; Paqui
+mx_picante_l_p
+>u Pepper jack; Paqui
+mx_pesado
+>u Carma; Culpa na consciência
+mx_pesado_l_c
+>u Carma; Culpa na consciência
+mx_transparente
+>u Meia-calça fina; Governo transparente; Telhado de vidro; Cristal líquido; Açúcar cristal; Estalactite de gelo; Vidraça; Caixão da Branca de Neve; Avião da Mulher-Maravilha
+mx_transparente_l_v
+>u Vidraça; Avião da Mulher-Maravilha
+mx_transparente_l_c
+>u Cristal líquido; Açúcar cristal; Caixão da Branca de Neve
+mx_transparente_l_g
+>u Governo transparente
+mx_brilha
+>u Estrela da manhã; Cadarço de LED; Estrela de teto; Bola de discoteca; Radioatividade
+mx_brilha_l_e
+>u Estrela da manhã; Estrela de teto
+mx_brilha_l_c
+>u Cadarço de LED
+mx_grudento
+>u Ramela; Alcatrão; Tentáculo; Pão de queijo cru; Banco de couro no calor; Biquíni molhado; Clara de ovo; Fita de presente; Fita veda-rosca; Massa epóxi
+mx_grudento_l_c
+>u Clara de ovo
+mx_grudento_l_m
+>u Massa epóxi
+mx_grudento_l_p
+>u Pão de queijo cru
+mx_estica
+>u Contorcionista; Guia retrátil; Escada de bombeiro; Borrachinha de aparelho; Cadarço; Borda recheada
+mx_estica_l_c
+>u Contorcionista; Cadarço
+mx_estica_l_b
+>u Borrachinha de aparelho; Borda recheada
+mx_parede
+>u Espelho retrovisor; Régua de altura; Mangueira de incêndio
+mx_parede_l_m
+>u Mangueira de incêndio
+mx_casca
+>u Longan; Fio elétrico
+mx_caroco
+>u Feijão com caroço; Mingau com caroço; Pure com caroço; Caroço no braço; Mamoncillo; Patauá
+mx_caroco_l_m
+>u Mingau com caroço; Mamoncillo
+mx_caroco_l_p
+>u Pure com caroço; Patauá
+mx_caroco_l_c
+>u Caroço no braço
+mx_chifre
+>u Alistar; Hecarim; Chapéu viking; Hagar; Markhor; Adax; Dik-dik; Moloch; Vaca louca; Touro Bandido
+mx_chifre_l_c
+>u Chapéu viking
+mx_numero
+>u Linha de ônibus; Salmo; Roda da fortuna; Agente 007
+mx_ceu
+>u Árvore alta; Balão meteorológico; Starlink; Lua nova; Céu vermelho; Desenho de nuvem; Marca da Caveira; Rainbow Dash
+mx_ceu_l_a
+>u Árvore alta
+mx_chuva
+>u Formiga de asa; Sacola no pé; Panela na goteira; Remarcar; Juntar água; Encher balde; Futebol na chuva; Cheiro de terra molhada; Marquise
+mx_chuva_l_c
+>u Cheiro de terra molhada
+mx_chuva_l_p
+>u Panela na goteira
+mx_calor
+>u Colocar o pé na bacia; Molhar a nuca; Dormir na varanda; Creme pós-sol
+mx_calor_l_c
+>u Colocar o pé na bacia; Creme pós-sol
+mx_piquenique
+>u Caderno de desenho; Creme de amendoim
+mx_piquenique_l_c
+>u Caderno de desenho; Creme de amendoim
+mx_navio_cruzeiro
+>u Toalha em forma de bicho; Clandestino; Aula de dança
+mx_navio_cruzeiro_l_c
+>u Clandestino
+mx_pescador
+>u Passaguá; Tranquilidade
+mx_pescador_l_p
+>u Passaguá
+mx_magico
+>u Ventriloquia; Malabarismo; Previsão; Sinos salabim; Holograma
+mx_magico_l_m
+>u Malabarismo
+mx_cowboy
+>u Yeehaw; Gravata de cordão; Marca de ferro; Cavalo mecânico; Touro mecânico; Bandoleira; Saco de dinheiro; Esporada; Costela quebrada; Segura peão
+mx_cowboy_l_c
+>u Cavalo mecânico; Costela quebrada
+mx_cowboy_l_b
+>u Bandoleira
+mx_detetive
+>u Arthur Conan Doyle; Disfarçar; Luminol; Fita zebrada; Jogo Detetive; Mexer no lixo; Vigília
+mx_detetive_l_a
+>u Arthur Conan Doyle
+mx_detetive_l_d
+>u Disfarçar
+mx_jardineiro
+>u Alfanje; Vermiculita; Perlita; Óleo de neem
+mx_jardineiro_l_p
+>u Perlita
+mx_soldado
+>u Silenciador; Bandoleira; Torniquete; Brasão; Emblema; Torpedo
+mx_soldado_l_b
+>u Bandoleira; Brasão
+mx_professor
+>u Passador de slide; Guarda-pó
+mx_professor_l_p
+>u Passador de slide
+mx_medico_usa
+>u Ventilador mecânico; Régua de febre; Tabela de visão; Torniquete; Garrote; Swab; Coletor; Pote de xixi; Placenta; Jaleco bordado
+mx_medico_usa_l_c
+>u Coletor
+mx_cozinheiro
+>u Flor comestível; Esteira de sushi; Tábua de vidro; Calça xadrez; Sous vide; Cortador; Zester; Martelo de carne; Batedor de carne
+mx_cozinheiro_l_f
+>u Flor comestível
+mx_cozinheiro_l_c
+>u Calça xadrez; Cortador
+mx_cozinheiro_l_m
+>u Martelo de carne
+mx_pintor_parede
+>u Caibro; Ripa; Tapume; Pincel atômico; Mangueira de nível; Fita zebrada; Compactador; Torquês; Soprador térmico; Estêncil
+mx_pintor_parede_l_p
+>u Pincel atômico
+mx_pintor_parede_l_c
+>u Caibro; Compactador
+mx_pintor_parede_l_m
+>u Mangueira de nível
+mx_musico_usa
+>u Suporte de violão; Palheta de saxofone; Diapasão; Teoria musical; Cifra Club; Tablatura; Caderno de música; Pick-up; Divulgação; Couvert artístico
+mx_musico_usa_l_p
+>u Palheta de saxofone; Pick-up
+mx_musico_usa_l_c
+>u Cifra Club; Caderno de música; Couvert artístico
+mx_astronauta_usa
+>u Traje de mergulho; Nome bordado; 2001
+mx_bebe
+>u Remédio de cólica; Álbum do bebê; Ginásio; Livro de banho; Fralda de boca; Música de ninar; Redinha; Bico de silicone; Prendedor de chupeta; Pinico
+mx_bebe_l_m
+>u Música de ninar
+mx_bebe_l_b
+>u Bico de silicone
+mx_bebe_l_p
+>u Prendedor de chupeta; Pinico
+mx_rei_tem
+>u Moeda com seu rosto; Selo dos correios; Sucessor; Parlamento
+mx_bailarina
+>u Caixa de música; Pescoço longo; Billy Elliot; Barbie bailarina; Angelina Ballerina; Subir na ponta do pé
+mx_bailarina_l_c
+>u Caixa de música
+mx_bailarina_l_p
+>u Pescoço longo
+mx_bailarina_l_a
+>u Angelina Ballerina
+mx_bailarina_l_b
+>u Billy Elliot; Barbie bailarina
+mx_turista
+>u Seguro viagem; Diário de viagem; Cadeado do amor; Segurar a Torre de Pisa
+mx_turista_l_c
+>u Cadeado do amor
+mx_turista_l_s
+>u Seguro viagem; Segurar a Torre de Pisa
+mx_idoso
+>u Lenço de pano; Emplastro; Manta no sofá; Óculos na corrente; Penico; Álbum de foto; Dormir na cadeira; Dinheiro vivo
+mx_idoso_l_p
+>u Penico
+mx_supermercado
+>u Chiclete na fila; Pessoa com carrinho cheio na fila rápida; Sacolinha plástica; Saco de fruta; Pegador de pão; Luva plástica; Pallet
+mx_supermercado_l_c
+>u Chiclete na fila
+mx_supermercado_l_p
+>u Pessoa com carrinho cheio na fila rápida; Pegador de pão; Pallet
+mx_supermercado_l_s
+>u Sacolinha plástica; Saco de fruta
+mx_papelaria
+>u Palito de sorvete; Cartão de aniversário; Extrator de grampo; Caixa organizadora
+mx_papelaria_l_c
+>u Cartão de aniversário; Caixa organizadora
+mx_papelaria_l_p
+>u Palito de sorvete
+mx_papelaria_l2_ca
+>u Cartão de aniversário; Caixa organizadora
+mx_papelaria_l2_pa
+>u Palito de sorvete
+mx_banca
+>u Livro usado; Apostila de concurso
+mx_banca_l_p
+>u Apostila de concurso
+mx_sorveteria
+>u Pinga-pinga; Ben & Jerry's; Häagen-Dazs; Fruttare; Eskibon
+mx_sorveteria_l_b
+>u Ben & Jerry's
+mx_faz_maos
+>u Sentir; Ler em braile; Operar; Amarrar cadarço; Regência; Bater bolo; Parar o trânsito; Fazer joinha; Enxugar lágrima; Tapar os olhos
+mx_faz_maos_l_p
+>u Operar; Parar o trânsito
+mx_faz_maos_l_f
+>u Fazer joinha
+mx_faz_maos_l_m
+>u Amarrar cadarço
+mx_faz_pes
+>u Bater pênalti; Amassar latinha; Amassar barro; Dar meia-volta; Embalar o berço; Pisar no freio; Pisar no pé de alguém; Fechar a gaveta; Tocar órgão; Pegar impulso
+mx_faz_pes_l_p
+>u Pisar no freio; Pisar no pé de alguém; Pegar impulso
+mx_faz_pes_l_e
+>u Embalar o berço
+mx_faz_cama
+>u Ler mangá; Se esconder embaixo; Chutar o parceiro; Roubar a coberta; Dividir com o cachorro; Pintar a unha; Chorar pelo ex; Ver Instagram; Fazer as malas
+mx_faz_cama_l_c
+>u Chutar o parceiro; Chorar pelo ex
+mx_faz_cama_l_f
+>u Fazer as malas
+mx_faz_carro
+>u Contar fusca azul; Passar batom; Amamentar; Aprender a dirigir; Fazer Uber; Ligar o limpador; Procurar coisa embaixo do banco; Dar passagem; Tirar um cochilo; Cruzar a cidade
+mx_faz_carro_l_c
+>u Contar fusca azul; Cruzar a cidade
+mx_faz_carro_l_f
+>u Fazer Uber
+mx_faz_carro_l_p
+>u Passar batom; Aprender a dirigir; Procurar coisa embaixo do banco
+mx_faz_aviao
+>u Assento do corredor; Pés inchados; Comprar perfume; Segurar a mão; Dormir no ombro do outro; Ouvir criança chorar; Chutar o banco; Planejar a viagem; Ouvir instruções; Pagar pelo Wi-Fi
+mx_faz_aviao_l_c
+>u Comprar perfume; Chutar o banco
+mx_faz_aviao_l_p
+>u Pés inchados; Planejar a viagem; Pagar pelo Wi-Fi
+mx_faz_trabalho
+>u Comer bolo; Fazer vaquinha; Esquentar marmita; Trocar ideia; Delegar; Copiar e colar; Fazer ata; Apresentar atestado; Fechar negócio; Jogar pebolim
+mx_faz_trabalho_l_c
+>u Comer bolo; Copiar e colar
+mx_faz_trabalho_l_f
+>u Fazer vaquinha; Fazer ata; Fechar negócio
+mx_faz_trabalho_l_p
+>u Apresentar atestado
+mx_faz_aniversario
+>u Fotos antigas; Vídeo surpresa; Faixa de aniversariante; Parabéns em outra língua
+mx_faz_aniversario_l_p
+>u Parabéns em outra língua
+mx_faz_aniversario_l_f
+>u Fotos antigas; Faixa de aniversariante
+mx_faz_cozinha
+>u Guardar comida; Pesar; Medir; Pré-aquecer; Afiar faca; Embrulhar; Chapear; Resfriar; Chorar com cebola; Raspar a panela
+mx_faz_cozinha_l_c
+>u Chapear; Chorar com cebola
+mx_faz_cozinha_l_f
+>u Afiar faca
+mx_faz_cozinha_l_e
+>u Embrulhar
+mx_faz_escola
+>u Inspetor; Fazer resumo; Votar em representante; Assinar camiseta; Ensaiar quadrilha; Fazer horta; Imitar o professor; Plantar feijão
+mx_faz_escola_l_e
+>u Ensaiar quadrilha
+mx_faz_escola_l_p
+>u Plantar feijão
+mx_faz_escola_l_f
+>u Fazer resumo; Fazer horta
+mx_apelido_carinho
+>u Pititico; Dengoso; Chamego; Meu nego; Nem; Mamis; Papis; Maninho; Migo; Gêmeo
+mx_apelido_carinho_l_m
+>u Meu nego; Mamis; Maninho; Migo
+mx_apelido_carinho_l_p
+>u Pititico; Papis
+mx_apelido_carinho_l_c
+>u Chamego
+mx_encontro
+>u Feira gastronômica; Dividir sobremesa; Passear com cachorro; Fingir emergência
+mx_encontro_l_p
+>u Passear com cachorro
+mx_com_amigos
+>u Brigar e fazer as pazes; Pedir conselho amoroso; Ajudar na mudança; Emprestar dinheiro; Emprestar roupa; Planejar viagem; Fazer vaquinha; Rachar a conta; Trabalho voluntário; Tomar banho de cachoeira
+mx_com_amigos_l_f
+>u Fazer vaquinha
+mx_com_amigos_l_a
+>u Ajudar na mudança
+mx_quarto_adolescente
+>u Prova escondida; Teto com estrelas; Relógio despertador; Álbum de K-pop; Embalagem de comida
+mx_quarto_adolescente_l_p
+>u Prova escondida
+mx_quarto_adolescente_l_t
+>u Teto com estrelas
+mx_cachorro_faz
+>u Colocar a cabeça pra fora do carro; Dormir de barriga pra cima; Rolar na lama; Pegar frisbee; Trazer o jornal; Arrastar o bumbum; Pegar pulga; Colocar a língua pra fora; Lamber o prato; Comer a lição
+mx_cachorro_faz_l_c
+>u Colocar a cabeça pra fora do carro; Colocar a língua pra fora; Comer a lição
+mx_cachorro_faz_l_r
+>u Rolar na lama; Arrastar o bumbum
+mx_cachorro_faz_l_p
+>u Pegar frisbee; Pegar pulga
+mx_gato_faz
+>u Pisar no teclado; Deitar na roupa limpa; Ver espírito; Comer grama; Miar na porta; Derrubar a árvore de Natal; Fazer companhia; Andar em silêncio; Se limpar; Morder o fio
+mx_gato_faz_l_c
+>u Comer grama
+mx_gato_faz_l_s
+>u Se limpar
+mx_perde_facil
+>u Agasalho da escola; Fio da meada; Lugar na fila
+mx_irrita
+>u Mimimi; Correção de português; Erro de português; Gente que cutuca; Pergunta indiscreta; Bom dia no grupo; Corrente de WhatsApp; Hacker no jogo; Perder no videogame; Gol perdido
+mx_irrita_l_c
+>u Correção de português; Corrente de WhatsApp
+mx_irrita_l_g
+>u Gente que cutuca; Gol perdido
+mx_irrita_l_p
+>u Pergunta indiscreta; Perder no videogame
+mx_da_sono
+>u Bula; Edital; Tese
+mx_feliz
+>u Professor faltar; Sexta à noite; Quitar dívida; Pagar as contas; Cheiro de café; Passar de fase; Zerar o jogo; Fila vazia; Tirar o sutiã; Banho de mar
+mx_feliz_l_f
+>u Fila vazia
+mx_feliz_l_c
+>u Cheiro de café
+mx_feliz_l_p
+>u Professor faltar; Pagar as contas; Passar de fase
+mx_feliz_l_s
+>u Sexta à noite
+mx_esquece
+>u Confirmar presença; Levar a sacola pro mercado; Calibrar o pneu; Onde estacionou o carro; Desligar o ventilador; Desligar o ar-condicionado; Tirar o cartão da máquina; Ter paciência; Visitar os avós; Doar sangue
+mx_esquece_l_d
+>u Desligar o ventilador; Desligar o ar-condicionado; Doar sangue
+mx_esquece_l_t
+>u Tirar o cartão da máquina; Ter paciência
+mx_esquece_l_c
+>u Confirmar presença; Calibrar o pneu
+mx_esquece_l_l
+>u Levar a sacola pro mercado
+mx_som_bicho
+>u Grito do pavão; Crocitar; Corvejar; Taramelar
+mx_som_bicho_l_c
+>u Crocitar; Corvejar
+mx_som_bicho_l_g
+>u Grito do pavão
+mx_onomatopeia
+>u Tsc; Hic; Cof; Arf; Grr; Ronc; Ahhh; Iupi; Tchan; Tan-tan-tan
+mx_onomatopeia_l_t
+>u Tsc; Tchan; Tan-tan-tan
+mx_onomatopeia_l_c
+>u Cof
+mx_show
+>u Look de festival; Headliner; Técnico de som; Coachella; Tomorrowland; Primavera Sound; Glastonbury; Uber na saída
+mx_show_l_p
+>u Primavera Sound
+mx_show_l_c
+>u Coachella
+mx_loja_roupa
+>u Mostruário; Vitrinista; Me vê um tamanho maior; Marido esperando; Pilha de roupa
+mx_loja_roupa_l_p
+>u Pilha de roupa
+mx_cemiterio
+>u Cemitério da Consolação; Père-Lachaise; Recoleta; Livro de presença
+mx_cemiterio_l_c
+>u Cemitério da Consolação
+mx_teatro
+>u Foyer; Chapelaria; Urdimento; Varas; Proscênio; Ribalta; Boca de cena; Les Misérables
+mx_teatro_l_p
+>u Proscênio
+mx_teatro_l_c
+>u Chapelaria
+mx_teatro_l_b
+>u Boca de cena
+mx_area_servico
+>u Tinturaria; Lavagem a seco; Passadeira; Janela basculante
+mx_area_servico_l_p
+>u Passadeira
+mx_quintal
+>u Varal de luzinha; Vizinho espiando
+mx_feito_papel
+>u Biombo japonês; Embalagem de leite; Rolo de papel; Tubo de papelão; Tsuru; Caixa de ovo; Marcador de página; Sulfite
+mx_feito_papel_l_c
+>u Caixa de ovo
+mx_feito_papel_l_b
+>u Biombo japonês
+mx_feito_papel_l2_ca
+>u Caixa de ovo
+mx_feito_vidro
+>u Pote de palmito; Peso de papel; Escultura de vidro; Vidro de Murano; Porta de forno; Tijolo de vidro
+mx_feito_vidro_l_p
+>u Pote de palmito; Peso de papel; Porta de forno
+mx_feito_vidro_l_v
+>u Vidro de Murano
+mx_feito_plastico
+>u Luva descartável; Aparelho dentário; Fruta de cera
+mx_feito_metal
+>u Dobradiça
+mx_reciclavel
+>u Bandeja de ovos; Lacre de latinha; Tubo de pasta de dente; Aerossol; Pallet; Chapa de raio-x
+mx_reciclavel_l_p
+>u Pallet
+mx_reciclavel_l_c
+>u Chapa de raio-x
+mx_lixo_tem
+>u Pó de vassoura; Cadeira quebrada; Maquiagem vencida; Cueca velha; Calcinha velha; Prova com nota baixa; Casca de camarão; Casca de amendoim; Bagaço de laranja; Pele de frango
+mx_lixo_tem_l_c
+>u Cadeira quebrada; Cueca velha; Calcinha velha; Casca de camarão; Casca de amendoim
+mx_lixo_tem_l_p
+>u Pó de vassoura; Prova com nota baixa; Pele de frango
+mx_flutua
+>u Porta do Titanic; Flamingo inflável; Bola de pingue-pongue
+mx_flutua_l_b
+>u Bola de pingue-pongue
+mx_flutua_l_p
+>u Porta do Titanic
+mx_pega_fogo
+>u Solvente; Celuloide
+mx_pega_fogo_l_c
+>u Celuloide
+mx_feito_couro
+>u Corpete; Porta-óculos; Capa de violão; Correia de guitarra
+mx_feito_couro_l_c
+>u Corpete; Capa de violão; Correia de guitarra
+mx_feito_couro_l_p
+>u Porta-óculos
+mx_feito_borracha
+>u Esponja de maquiagem; Bola de frescobol; Pista de atletismo; Garrote; Luva de limpeza
+mx_feito_borracha_l_p
+>u Pista de atletismo
+mx_feito_borracha_l_b
+>u Bola de frescobol
+mx_feito_tecido
+>u Banner; Carteira de tecido; Livro de bebê; Kilt; Boneco de vodu; Bola de meia; Cadarço; Retalho
+mx_feito_tecido_l_c
+>u Carteira de tecido; Cadarço
+mx_feito_tecido_l_b
+>u Banner; Boneco de vodu; Bola de meia
+mx_precisa_agua
+>u Bateria de carro; Fonte de cachorro; Máquina de gelo
+mx_precisa_agua_l_b
+>u Bateria de carro
+mx_japones_br
+>u Hiragana; Katakana; Shinkansen; Daimyo; Ronin; Harakiri; Ikigai; Kaizen; Kintsugi; Yen
+mx_japones_br_l_s
+>u Shinkansen
+mx_japones_br_l_k
+>u Katakana; Kaizen; Kintsugi
+mx_espanhol_conhecida
+>u Bésame mucho; Torero; Día de los Muertos; Patrón; Hacienda; Vaquero; Chapulín; No pasarán; Golazo; Clásico
+mx_espanhol_conhecida_l_h
+>u Hacienda
+mx_espanhol_conhecida_l_c
+>u Chapulín; Clásico
+mx_espanhol_conhecida_l_t
+>u Torero
+mx_espanhol_conhecida_l_p
+>u Patrón
+mx_lugar_fila
+>u Cumprimentar os noivos; Defensoria; Lançamento de jogo; Bloco de carnaval; Jogo online; Diretoria; Ginásio
+mx_lugar_fila_l_b
+>u Bloco de carnaval
+mx_lugar_fila_l_c
+>u Cumprimentar os noivos
+mx_lugar_silencio
+>u Diretoria; Safári; TV ao vivo; Teste de audição; Hora do cochilo; Sala dos professores; Sala de cinema; Crematório; Centro espírita; Retiro espiritual
+mx_lugar_silencio_l_c
+>u Crematório; Centro espírita
+mx_lugar_silencio_l_s
+>u Safári; Sala dos professores; Sala de cinema
+mx_paga_entrar
+>u Comic Con; Santuário ecológico; Fazendinha; Casa do terror; Aquário de Ubatuba; Kartódromo
+mx_paga_entrar_l_c
+>u Comic Con; Casa do terror
+mx_par
+>u Presa; Signo de gêmeos; Polainas; Cadarço; Chave e fechadura; Agulha e linha; Prato e talher; Luz e sombra; Par de vasos; Agulha de tricô
+mx_par_l_c
+>u Cadarço; Chave e fechadura
+mx_par_l_p
+>u Presa; Polainas; Prato e talher; Par de vasos
+mx_triangulo
+>u Bolinhas de sinuca; Pinos de boliche; Botão do PlayStation; Bico de pássaro; Estrela de Davi; Dente de abóbora; Olho de abóbora de Halloween; Pão de forma cortado
+mx_triangulo_l_p
+>u Pinos de boliche; Pão de forma cortado
+mx_dobra
+>u Cercadinho; Espaço-tempo
+mx_dobra_l_c
+>u Cercadinho
+mx_infla
+>u Bola de handebol; Bola de rúgbi; Touro mecânico; Kid play; Bexiga natatória; Balão gástrico
+mx_infla_l_b
+>u Bola de handebol; Bola de rúgbi; Bexiga natatória; Balão gástrico
+mx_infla_l2_bo
+>u Bola de handebol; Bola de rúgbi
+mx_sopra
+>u Cílio no dedo; Barriga do bebê; Nuca; Mãos no frio; Vidro embaçado; Cola na prova
+mx_sopra_l_b
+>u Barriga do bebê
+mx_sopra_l_c
+>u Cílio no dedo; Cola na prova
+mx_listrado
+>u Roupa de gondoleiro; Mímico; Garçom francês; Doutor Seuss; Tony o Tigre; Filhote de javali; Ágata; Olho de tigre; Bandeira de São Paulo
+mx_listrado_l_t
+>u Tony o Tigre
+mx_listrado_l_b
+>u Bandeira de São Paulo
+mx_listrado_l_g
+>u Garçom francês; Ágata
+mx_lembra_japao
+>u Shiba Inu; Privada inteligente; Máquina de venda automática; Xogum; Tsubasa; Olimpíadas de Tóquio; Ichigo; Kabuki
+mx_lembra_japao_l_s
+>u Shiba Inu
+mx_lembra_japao_l_t
+>u Tsubasa
+mx_lembra_japao_l_k
+>u Kabuki
+mx_lembra_italia
+>u Toalha xadrez vermelha; Renascença; Bota (mapa)
+mx_lembra_franca
+>u Disney Paris; Café parisiense; Mímico; Pão de chocolate
+mx_lembra_franca_l_p
+>u Pão de chocolate
+mx_lembra_franca_l_c
+>u Café parisiense
+mx_lembra_franca_l_m
+>u Mímico
+mx_lembra_argentina
+>u Ginóbili; Del Potro; Fernet com Coca; Sol de Maio; Bandeira celeste e branca; Rio da Prata; Iguazú; Torcida argentina; Muchachos
+mx_lembra_argentina_l_m
+>u Muchachos
+mx_lembra_argentina_l_b
+>u Bandeira celeste e branca
+mx_lembra_portugal
+>u Bandeira verde e vermelha; Esfera armilada; Brasão; Tasca; Joaquim e Manuel; Portuga; Padaria do português
+mx_lembra_portugal_l_b
+>u Bandeira verde e vermelha; Brasão
+mx_lembra_portugal_l_p
+>u Portuga; Padaria do português
+mx_lembra_mexico
+>u Bandeira verde, branca e vermelha; Pancho Villa; Revolução Mexicana; Peso mexicano; Futebol mexicano; Estádio Azteca; Coco (filme); El Mariachi; Siesta
+mx_lembra_mexico_l_c
+>u Coco (filme)
+mx_lembra_china
+>u Temu; População grande; Olimpíada de Pequim; Ninho de pássaro; Go (jogo); Zodíaco chinês; Guarda-chuva de papel
+mx_lembra_china_l_p
+>u População grande
+mx_lembra_china_l_t
+>u Temu
+mx_lembra_inglaterra
+>u Corrida de cavalo; Downton Abbey; Mini Cooper
+mx_lembra_inglaterra_l_c
+>u Corrida de cavalo
+mx_lembra_alemanha
+>u Kraftwerk; Scorpions; Kraut; Guten Tag; Ja; Nein; Kindergarten; Bandeira preta, vermelha e amarela; Blumenau; Pomerode
+mx_lembra_alemanha_l_b
+>u Bandeira preta, vermelha e amarela; Blumenau
+mx_lembra_egito
+>u Libra egípcia; Pedra de Roseta; Maldição do faraó; O Príncipe do Egito; Asterix e Cleópatra; Esfinge de Gizé
+mx_lembra_egito_l_p
+>u Pedra de Roseta; O Príncipe do Egito
+mx_lembra_egito_l_m
+>u Maldição do faraó
+mx_lembra_espanha
+>u Conquistadores; Mouros; Bandeira vermelha e amarela; Costa del Sol; Caminho de Santiago; Peregrino; Basco; Catalão; Galego; Andaluzia
+mx_lembra_espanha_l_m
+>u Mouros
+mx_lembra_espanha_l_c
+>u Conquistadores; Costa del Sol; Caminho de Santiago; Catalão
+mx_lembra_espanha_l_a
+>u Andaluzia
+mx_lembra_india
+>u Diwali; Holi; Bangalore; Sikh; Hindi; Sânscrito; Elefante decorado; Seda indiana; Joias de ouro; Nariz furado
+mx_lembra_india_l_s
+>u Sikh; Sânscrito; Seda indiana
+mx_lembra_india_l_b
+>u Bangalore
+mx_lembra_grecia
+>u Dança grega; Opa; Bandeira azul e branca; Ortodoxo; Crise grega; Antetokounmpo; Mamma Mia (filme); Oráculo de Delfos
+mx_lembra_grecia_l_a
+>u Antetokounmpo
+mx_lembra_grecia_l_o
+>u Opa; Ortodoxo; Oráculo de Delfos
+mx_lembra_grecia_l_m
+>u Mamma Mia (filme)
+mx_lembra_russia
+>u Rio Volga; Montes Urais; Neve na janela; Babushka; Na zdorovie; Da; Niet; Tovarich; Lenda do inverno; Napoleão (derrota)
+mx_lembra_russia_l_t
+>u Tovarich
+mx_lembra_bahia
+>u Dique do Tororó; Cravinho; Novos Baianos; Caraíva; Boipeba; Pai de santo
+mx_lembra_bahia_l_c
+>u Cravinho; Caraíva
+mx_lembra_bahia_l_b
+>u Boipeba
+mx_lembra_minas
+>u Monte Verde; São Lourenço; Lavras Novas; Capital dos botecos; Congado; Panela de pedra; César Menotti e Fabiano; Guaraná Mate Couro
+mx_lembra_minas_l_p
+>u Panela de pedra
+mx_lembra_minas_l_c
+>u Capital dos botecos; Congado; César Menotti e Fabiano
+mx_lembra_minas_l_m
+>u Monte Verde
+mx_lembra_rs
+>u Teixeirinha; Barbaridade; Baita; Lagartear; Sotaque gaúcho; Bandeira vermelha, verde e amarela; Enchente de 2024; Hino rio-grandense
+mx_lembra_rs_l_b
+>u Barbaridade; Baita; Bandeira vermelha, verde e amarela
+mx_lembra_pe
+>u Xilogravura; Literatura de cordel; Petrolina; Garanhuns; Festival de Inverno de Garanhuns; Holandeses; Insurreição Pernambucana; Revolução Pernambucana; Sotaque pernambucano; Recifense
+mx_lembra_pe_l_s
+>u Sotaque pernambucano
+mx_lembra_pe_l_p
+>u Petrolina
+mx_lembra_norte
+>u Lenda da vitória-régia; Brega paraense; Pinduca; Aparelhagem; Re-Pa; Zona Franca de Manaus; Ponte Rio Negro; Alter do Chão; Pai d'égua; Sotaque paraense
+mx_lembra_norte_l_r
+>u Re-Pa
+mx_lembra_norte_l_b
+>u Brega paraense
+mx_lembra_norte_l_p
+>u Pinduca; Ponte Rio Negro; Pai d'égua
+mx_prof_noite
+>u Feirante (que monta de madrugada); Panificador; Bilheteiro; Faroleiro; Técnico de som; Âncora de jornal
+mx_prof_noite_l_p
+>u Panificador
+mx_prof_uniforme
+>u Guarda suíço; Jogador de vôlei; Judoca; Balconista; Laboratorista; Dedetizador; Carcereiro; Militar da Marinha
+mx_prof_uniforme_l_m
+>u Militar da Marinha
+mx_prof_uniforme_l_c
+>u Carcereiro
+mx_prof_criancas
+>u Neuropediatra; Dentista infantil; Governanta; Pintor de rosto; Alfabetizador; Ludoterapeuta; Cirurgião pediátrico
+mx_prof_criancas_l_p
+>u Pintor de rosto
+mx_prof_animais
+>u Encantador de cães; Cesar Millan; Richard Rasmussen; Aquarista; Dedetizador; Ranicultor; Zelador de zoológico; Cirurgião veterinário; Acupunturista de animais
+mx_prof_comida
+>u Vendedor de milho; Hot-dogueiro; Erick Jacquin; Sous chef; Saucier; Fiambreiro; Mestre-cuca; Personal chef; Banqueteiro; Garapeiro
+mx_prof_comida_l_p
+>u Personal chef
+mx_prof_comida_l_f
+>u Fiambreiro
+mx_prof_arlivre
+>u Balonista; Recenseador; Lavador de carros; Colhedor; Cortador de cana; Barqueiro; Gondoleiro; Engraxate; Panfleteiro; Homem-placa
+mx_prof_arlivre_l_p
+>u Panfleteiro
+mx_prof_arlivre_l_c
+>u Colhedor; Cortador de cana
+mx_prof_hospital
+>u Hemoterapeuta; Fisiatra; Emergencista; Cirurgião plástico; Almoxarife; Necropsista; Coletor de sangue; Mastologista; Proctologista
+mx_prof_hospital_l_p
+>u Proctologista
+mx_prof_computador
+>u Vendedor online; Investidor; Diretor de arte; Podcaster; Assistente virtual; Pro player; Afiliado; Agente de viagens; Consultor; Técnico em edificações
+mx_prof_computador_l_d
+>u Diretor de arte
+mx_prof_maos
+>u Quiropraxista; Acupunturista; Lanterneiro; Saboeiro; Intérprete de Libras; Marmorista; Engraxate; Violonista; Fantocheiro; Colhedor
+mx_prof_maos_l_c
+>u Acupunturista; Colhedor
+mx_prof_maos_l_m
+>u Marmorista
+mx_prof_faculdade
+>u Engenheiro florestal; Engenheiro de produção; Optometrista; Designer de interiores; Perito criminal; Criminologista; Sanitarista; Quiropraxista; Arquivista; Secretário executivo
+mx_prof_faculdade_l_e
+>u Engenheiro florestal; Engenheiro de produção
+mx_prof_faculdade_l_p
+>u Optometrista; Perito criminal
+mx_bicho_noturno
+>u Tartaruga marinha (desova); Cangambá; Caburé; Murucututu; Aardvark; Leirão
+mx_bicho_noturno_l_c
+>u Cangambá; Caburé
+mx_bicho_noturno_l_l
+>u Leirão
+mx_bicho_bando
+>u Formiga-cortadeira; Lagarta-processionária
+mx_bicho_hiberna
+>u Pupa; Cigarra (anos debaixo da terra)
+mx_bicho_hiberna_l_c
+>u Cigarra (anos debaixo da terra)
+mx_bicho_inseto_come
+>u Papa-formigas; Numbat; Peixe-betta; Caburé
+mx_bicho_inseto_come_l_p
+>u Papa-formigas; Peixe-betta
+mx_bicho_inseto_come_l_c
+>u Caburé
+mx_bicho_nada
+>u Atobá; Nutria; Terra-nova
+mx_bicho_rapido
+>u Dobermann; Antilocapra
+mx_bicho_lento
+>u Tartaruga e a lebre; Lerdinho; Tartaruga-gigante
+mx_bicho_lento_l_l
+>u Lerdinho
+mx_bicho_perigoso
+>u Tubarão-touro
+mx_come_colher
+>u Smoothie bowl; Overnight oats; Pudim de chia; Creme de abacate; Creme de galinha; Queijo cottage
+mx_come_colher_l_p
+>u Pudim de chia
+mx_come_colher_l_c
+>u Creme de abacate; Creme de galinha
+mx_frito
+>u Chicken wings; Fruta-pão; Escalope; Misto; Torresmo de rolo; Funnel cake; Filhó; Calça virada
+mx_frito_l_c
+>u Chicken wings; Calça virada
+mx_forno
+>u Panqueca gratinada; Ossobuco; Tortilete; Palmier; Pastel de belém; Brevidade; Gingerbread
+mx_forno_l_b
+>u Brevidade
+mx_forno_l_p
+>u Panqueca gratinada; Palmier; Pastel de belém
+mx_comida_doente
+>u Caldo de carne; Água morna; Bala de gengibre; Cataflam; Plasil; Carvão ativado
+mx_comida_doente_l_c
+>u Caldo de carne; Cataflam; Carvão ativado
+mx_comida_doente_l_p
+>u Plasil
+mx_com_batata
+>u Caldo de batata; Bife com fritas; X-tudo com batata; Hot dog com batata palha; Smiles; Batata souflê
+mx_com_batata_l_b
+>u Bife com fritas; Batata souflê
+mx_com_batata_l2_ba
+>u Batata souflê
+mx_com_ovo
+>u Zabaione; Empanado (passado no ovo); Frittata; Croque-madame; Pizza portuguesa
+mx_com_ovo_l_p
+>u Pizza portuguesa
+mx_com_carne_moida
+>u Quiche de carne; Calzone de carne; Lasanha de abobrinha; Bolo de carne com ovo; Almôndega ao sugo; Steak tartare; Buraco quente
+mx_com_carne_moida_l_c
+>u Calzone de carne
+mx_com_banana
+>u Cookie de banana; Biscoito de banana; Nutella com banana; Bananinha; Banana Paulista; Sushi doce
+mx_com_banana_l_b
+>u Biscoito de banana; Bananinha; Banana Paulista
+mx_com_banana_l2_ba
+>u Bananinha; Banana Paulista
+mx_com_queijo
+>u Pizza quatro queijos; Queijo com mel; Saganaki; Halloumi grelhado; Paneer; Khachapuri; Arancini; Kibe com queijo
+mx_com_queijo_l_p
+>u Pizza quatro queijos; Paneer
+mx_com_chocolate
+>u Cereal de chocolate; Bolo nega maluca; Bolo de aniversário de chocolate; Opera; Danette
+mx_com_chocolate_l_b
+>u Bolo nega maluca; Bolo de aniversário de chocolate
+mx_com_chocolate_l_c
+>u Cereal de chocolate
+mx_com_chocolate_l_p
+>u Opera
+mx_com_coco
+>u Água de coco gelada
+mx_com_mandioca
+>u Mandioca na manteiga de garrafa; Caldinho de aipim; Bolo podre; Casabe
+mx_com_mandioca_l_m
+>u Mandioca na manteiga de garrafa
+mx_com_mandioca_l_b
+>u Bolo podre
+mx_com_mandioca_l_c
+>u Caldinho de aipim; Casabe
+mx_sala_estar
+>u Chaise; Recamier; Paninho de crochê; Visitas
+mx_sala_estar_l_p
+>u Paninho de crochê
+mx_sala_estar_l_c
+>u Chaise
+mx_sala_estar_l_v
+>u Visitas
+mx_caixa_ferramenta
+>u Torquês; Arco de serra; Chave torx; Pregador; Punção; Serrinha
+mx_caixa_ferramenta_l_c
+>u Chave torx
+mx_caixa_ferramenta_l_p
+>u Pregador; Punção
+mx_primeiros_socorros
+>u Curativo de bolha; Tala de dedo; Máscara de RCP; Torniquete; Cobertor térmico; Anti-inflamatório; Tipoia
+mx_necessaire
+>u Perfume de bolso; Body splash; Máscara facial
+mx_necessaire_l_p
+>u Perfume de bolso
+mx_dentro_carro
+>u Pendurico no retrovisor; Dado de pelúcia; Câmera de ré
+mx_dentro_carro_l_c
+>u Câmera de ré
+mx_dentro_carro_l_p
+>u Pendurico no retrovisor
+mx_esporte_bola
+>u Futetênis; Jorkyball; Wallball; Wiffle ball; Boccia; Polocrosse; Horseball; Ulama
+mx_esporte_bola_l_f
+>u Futetênis
+mx_esporte_bola_l_b
+>u Boccia
+mx_esporte_bola_l_p
+>u Polocrosse
+mx_esporte_agua
+>u Kneeboard; Paracanoagem; Mergulho em caverna; Caiaque oceânico; Coastal rowing
+mx_esporte_equipe
+>u Camogie; Ringette; Pesäpallo; Kin-ball; Slamball; Bossaball; Perseguição por equipes; Polocrosse
+mx_esporte_equipe_l_b
+>u Bossaball
+mx_esporte_equipe_l_c
+>u Camogie
+mx_esporte_raquete
+>u Frontón; Frontenis; Lapta; Oina; Gilli-danda
+mx_esporte_motor
+>u IMSA; Can-Am; Extreme E; Fórmula Ford; Fórmula Renault; Baja; Track day; Mini moto
+mx_esporte_motor_l_m
+>u Mini moto
+mx_esporte_motor_l_c
+>u Can-Am
+mx_musica_natal
+>u Mary Did You Know; O Tannenbaum; Natal das Crianças; Natal Branco
+mx_falta_luz
+>u Procurar fósforo; Olhar se o vizinho tem luz; Ficar na rua; Usar gerador; Ligar o carro; Abanar com leque; Usar carregador portátil; Comer o que tem na geladeira; Ver se o disjuntor caiu
+mx_falta_luz_l_l
+>u Olhar se o vizinho tem luz; Ligar o carro
+mx_falta_luz_l_c
+>u Comer o que tem na geladeira
+mx_chega_casa
+>u Dar banho nas crianças; Colocar as crianças pra dormir; Colocar o chinelo; Colocar a roupa pra lavar; Fazer a janta; Jogar a bolsa no sofá; Ver as correspondências; Dizer cheguei; Procurar a chave; Botar o carro na garagem
+mx_chega_casa_l_c
+>u Colocar as crianças pra dormir; Colocar o chinelo; Colocar a roupa pra lavar
+mx_antes_dormir
+>u Colocar aparelho; Colocar as crianças pra dormir; Tirar as lentes; Colocar o celular pra carregar; Lembrar de vergonha antiga; Colocar o aparelho; Tapar os olhos; Tirar o sutiã; Botar o lixo pra fora
+mx_antes_dormir_l_c
+>u Colocar aparelho; Colocar as crianças pra dormir; Colocar o celular pra carregar; Colocar o aparelho
+mx_triste_faz
+>u Escrever no diário; Apagar as fotos; Bloquear o ex; Ficar sem comer; Gritar no travesseiro; Ver foto antiga; Fingir que está bem; Faltar ao trabalho; Ouvir a mesma música
+mx_nervoso_faz
+>u Socar a parede; Estourar plástico bolha; Arrancar cabelo; Franzir a testa; Fechar a cara; Dirigir rápido; Mastigar chiclete; Descontar nos outros
+mx_nervoso_faz_l_f
+>u Franzir a testa; Fechar a cara
+mx_nervoso_faz_l_m
+>u Mastigar chiclete
+mx_servico_salao
+>u Alongamento de cílios; Ombré hair; Tonalização; Secar; Hidratar; Penteado de noiva; Barboterapia
+mx_servico_salao_l_p
+>u Penteado de noiva
+mx_servico_salao_l_b
+>u Barboterapia
+mx_faz_banco
+>u Fazer consórcio; Fazer seguro; Parcelar fatura; Pagar o aluguel; Recarregar celular; Fazer Pix agendado; Cadastrar chave Pix; Assaltar
+mx_faz_banco_l_p
+>u Parcelar fatura; Pagar o aluguel
+mx_faz_banco_l_c
+>u Cadastrar chave Pix
+mx_faz_parque
+>u Observar pássaros; Ensaio de fotos; Rolar na grama; Brincar no balanço; Fazer ioga; Fazer exercício na barra; Descansar no banco; Beber chimarrão
+mx_faz_shopping
+>u Provar perfume; Andar de escada rolante; Procurar o carro no estacionamento; Ver o Papai Noel; Levar as crianças pra brincar; Experimentar perfume; Comprar joia; Andar de carrinho
+mx_faz_shopping_l_c
+>u Comprar joia
+mx_faz_shopping_l_p
+>u Provar perfume; Procurar o carro no estacionamento
+mx_faz_shopping_l2_co
+>u Comprar joia
+mx_deserto_tem
+>u Rota 66; Rally Dakar; Sandboard; Erva seca; Avião caído
+mx_deserto_tem_l_s
+>u Sandboard
+mx_ilha_deserta
+>u Lona plástica; Kit de pesca; Livro de sobrevivência
+mx_polo_norte
+>u Urso-polar magro; Mar congelado; Superman (fortaleza da solidão); Base militar
+mx_polo_norte_l_b
+>u Base militar
+mx_zoo_tem
+>u Serpentário; Herpetário; Casa dos répteis; Noturário; Lago dos patos; Hospital veterinário; Quarentena; Pneu pendurado; Gelo (para o urso); Terrário
+mx_zoo_tem_l_c
+>u Casa dos répteis
+mx_zoo_tem_l_p
+>u Pneu pendurado
+mx_usa_cabeca
+>u Chifre de unicórnio; Abafador de ouvido; Toalha (turbante); Mega hair; Auréola; Kufi; Orelha de coelho; Turbante de toalha
+mx_usa_cabeca_l_c
+>u Chifre de unicórnio
+mx_usa_cabeca_l_t
+>u Toalha (turbante); Turbante de toalha
+mx_usa_cabeca_l2_ch
+>u Chifre de unicórnio
+mx_usa_pescoco
+>u Emplastro; Headphone; Placa de identificação; Jabô
+mx_roupa_festa
+>u Smoking branco; Black tie; Traje passeio completo; Esporte fino; Blusa de seda; Corpete; Corselet
+mx_roupa_festa_l_s
+>u Smoking branco
+mx_roupa_festa_l_c
+>u Corpete; Corselet
+mx_roupa_praia
+>u Short jeans; Kaftan; Pareô; Biquíni cortininha; Sainha; Tomara que caia
+mx_roupa_praia_l_b
+>u Biquíni cortininha
+mx_roupa_praia_l_s
+>u Short jeans; Sainha
+mx_roupa_praia_l_p
+>u Pareô
+mx_da_azar
+>u Matar grilo; Quebrar corrente; Colocar chapéu na cama; Três na foto; Ser o do meio na foto; Galo cantar fora de hora; Comer frango no Ano-Novo; Usar preto no Ano-Novo; Pisar na linha
+mx_da_azar_l_p
+>u Pisar na linha
+mx_da_azar_l_c
+>u Colocar chapéu na cama; Comer frango no Ano-Novo
+mx_da_sorte
+>u Nota de um dólar; Moeda no chão; Vestir a mesma camisa; Assoprar vela; Horas iguais; 11:11; Comer lentilha; Guardar semente de romã; Número da sorte; Dinheiro no sapato
+mx_da_sorte_l_s
+>u Assoprar vela
+mx_da_sorte_l_c
+>u Comer lentilha
+mx_fim_semana
+>u Domingão; Programa de auditório; Chorar porque amanhã é segunda; Fazer trabalho da escola
+mx_fim_semana_l_c
+>u Chorar porque amanhã é segunda
+mx_fim_semana_l_f
+>u Fazer trabalho da escola
+mx_fim_semana_l_p
+>u Programa de auditório
+mx_presente_mae
+>u Jogo de cama; Aparelho de jantar; Echo Dot; Ajuda em casa; Boletim com nota boa; Trabalho da escola; Coração de papel
+mx_presente_mae_l_p
+>u Aparelho de jantar
+mx_presente_mae_l_c
+>u Coração de papel
+mx_presente_mae_l_b
+>u Boletim com nota boa
+mx_dourado
+>u Dourado (peixe); Galo dourado; Galinha dos ovos de ouro; Rei Midas; Cavaleiro de Ouro; Iphone dourado; Torneira dourada; Óculos aviador; Cavaleiro do Zodíaco
+mx_dourado_l_t
+>u Torneira dourada
+mx_dourado_l_c
+>u Cavaleiro de Ouro; Cavaleiro do Zodíaco
+mx_prateado
+>u Roupa de astronauta; Foil; Unha prata; Sombra prateada; Prataria; Salva de prata; Taça de prata; Bola de discoteca; Papel de bombom; Dobradiça
+mx_prateado_l_p
+>u Prataria; Papel de bombom
+mx_colorido
+>u Óleo na água; My Little Pony; Fruit Loops; Uniforme de goleiro; Paleta de maquiagem; Quarto de criança
+mx_colorido_l_p
+>u Paleta de maquiagem
+mx_colorido_l_f
+>u Fruit Loops
+mx_peludo
+>u Pé de Hobbit; Primo It; Galinha sedosa; Rambutão; Folha de violeta; Chapéu russo
+mx_peludo_l_c
+>u Chapéu russo
+mx_peludo_l_p
+>u Pé de Hobbit; Primo It
+mx_escorregadio
+>u Sabão de glicerina; Muçum; Pinguim no gelo; Plástico molhado; Celular com capinha lisa
+mx_escorregadio_l_c
+>u Celular com capinha lisa
+mx_escorregadio_l_p
+>u Pinguim no gelo; Plástico molhado
+mx_gaveta_bagunca
+>u Batom velho; Documento antigo; Ingresso velho; Conta velha
+mx_gaveta_bagunca_l_c
+>u Conta velha
+mx_gaveta_bagunca_l_b
+>u Batom velho
+mx_duro
+>u Couro de jacaré; Pele de rinoceronte; Plástico rígido; Ônix; Quina da mesa; Tungstênio
+mx_duro_l_p
+>u Pele de rinoceronte; Plástico rígido
+mx_duro_l_c
+>u Couro de jacaré
+mx_mole
+>u Pessoa mole; Cuscuz molhado; Biscoito molhado; Corpo mole
+mx_mole_l_p
+>u Pessoa mole
+mx_mole_l_c
+>u Cuscuz molhado; Corpo mole
+mx_mole_l_b
+>u Biscoito molhado
+mx_adolescente
+>u Jovem aprendiz; Mudança de humor; Ninguém me entende; Viagem de formatura; Barba nascendo; Cara fechada; Perfume forte
+mx_adolescente_l_m
+>u Mudança de humor
+mx_adolescente_l_p
+>u Perfume forte
+mx_mae_fala
+>u Divide com seu irmão; Lava a mão; Penteia esse cabelo; Tira a toalha da cama; Não fiz mais que minha obrigação; Vou chamar seu pai; Espera seu pai chegar; Isso aqui não é hotel; Eu não nasci ontem; Abaixa o som
+mx_mae_fala_l_n
+>u Não fiz mais que minha obrigação
+mx_mae_fala_l_v
+>u Vou chamar seu pai
+mx_mae_fala_l_t
+>u Tira a toalha da cama
+mx_coisa_de_pai
+>u Levar mala; Segurar a bolsa da mãe; Ouvir rock antigo; Pentear o bigode; Perguntar quem vai; Ameaçar tirar o celular; Vai dar certo; Eu avisei; Tá achando que dinheiro dá em árvore; Guardar parafuso
+mx_coisa_de_pai_l_p
+>u Pentear o bigode; Perguntar quem vai
+mx_gripado_faz
+>u Sorvete (pra garganta); Bacia de água no quarto; Vick no peito; Pedir colo; Usar cachecol; Papel higiênico no nariz; Não ir à escola; Resfenol; Água com açúcar
+mx_gripado_faz_l_s
+>u Sorvete (pra garganta)
+mx_gripado_faz_l_p
+>u Pedir colo; Papel higiênico no nariz
+mx_desculpa_atraso
+>u Esqueci o documento; Tive que voltar; Sapato quebrou; Cachorro doente; Fui ajudar uma velhinha; Fui deixar o filho na escola; Bateria acabou; Não passou ônibus; Porta emperrou
+mx_desculpa_atraso_l_c
+>u Cachorro doente
+mx_desculpa_atraso_l_e
+>u Esqueci o documento
+mx_desculpa_atraso_l_f
+>u Fui ajudar uma velhinha; Fui deixar o filho na escola
+mx_vizinho_chato
+>u Queimar lixo; Criar galinha; Regar a planta e molhar embaixo; Usar secador de madrugada; Mandar mensagem no grupo; Aspirador de madrugada; Deixar lixo no corredor; Mexer nas plantas; Colocar pagode; Rezar alto
+mx_vizinho_chato_l_c
+>u Criar galinha; Colocar pagode
+mx_whatsapp_grupo
+>u Grupo paralelo; Print vazado; Aniversário lembrado pelo Facebook; Áudio de cinco minutos; Trocar a foto do grupo; Remover alguém; Áudio sem querer; Vídeo de bichinho; Pedir voto
+mx_whatsapp_grupo_l_a
+>u Aniversário lembrado pelo Facebook
+mx_whatsapp_grupo_l_p
+>u Print vazado; Pedir voto
+mx_tem_rabo
+>u Raposa-vermelha
+mx_tem_bico
+>u Sapato de bico fino; Bota de bico; Bico do seio; Bico de bola; Bico de pneu; Bico da chaleira; Máscara de médico da peste; Copo de bebê
+mx_tem_bico_l_c
+>u Copo de bebê
+mx_tem_bico_l_b
+>u Bota de bico; Bico do seio; Bico de bola; Bico de pneu; Bico da chaleira
+mx_tem_espinho
+>u Pokémon Sandslash; Cactuar; Tucum; Unha-de-gato; Aloe vera
+mx_tem_espinho_l_c
+>u Cactuar
+mx_tem_espinho_l_p
+>u Pokémon Sandslash
+mx_tem_alca
+>u Tacho; Caixa organizadora; Mochila de carregar bebê
+mx_tem_alca_l_m
+>u Mochila de carregar bebê
+mx_tem_alca_l_c
+>u Caixa organizadora
+mx_tem_buraco
+>u Papel de fichário; Bolso furado; Macarrão penne; Bolo de forma; Ficha pautada; Copo de canudo; Ilhós; Cobogó; Balde furado
+mx_tem_buraco_l_p
+>u Papel de fichário
+mx_tem_buraco_l_b
+>u Bolso furado; Bolo de forma; Balde furado
+mx_tem_buraco_l_c
+>u Copo de canudo; Cobogó
+mx_tem_buraco_l_f
+>u Ficha pautada
+mx_estoura
+>u Mamona; Calo; Petardo; Disjuntor; Cerveja no congelador; Rebelião; Dique; Bateria do celular; Cabeção de nego; Casulo
+mx_estoura_l_b
+>u Bateria do celular
+mx_estoura_l_p
+>u Petardo
+mx_estoura_l_c
+>u Calo; Cerveja no congelador; Cabeção de nego; Casulo
+mx_precisa_chave
+>u Biblioteca antiga; Canil; Medidor de luz; Porta de aço; Fase de videogame; Máquina de refrigerante; Carrinho de golfe; Sala secreta; Trava de volante
+mx_precisa_chave_l_p
+>u Porta de aço
+mx_precisa_chave_l_c
+>u Canil; Carrinho de golfe
+mx_precisa_chave_l2_ca
+>u Canil; Carrinho de golfe
+mx_tem_corda
+>u Raquete de badminton; Amarrar presente; Mudança (amarrar móveis); Caminhão de mudança; Corda na cintura (frade); Nó de escoteiro; Brinquedo de corda; Procissão do Círio
+mx_tem_corda_l_p
+>u Procissão do Círio
+mx_tem_corda_l_r
+>u Raquete de badminton
+mx_tem_corda_l_b
+>u Brinquedo de corda
+mx_tem_corda_l_c
+>u Caminhão de mudança; Corda na cintura (frade)
+mx_corta
+>u Ceifador; Gume; Máquina de cabelo; Mandoline; Cortador de queijo; Casca de ostra; Diretor de cinema; Fatiador de ovo; Vinco; Cizalha
+mx_corta_l_f
+>u Fatiador de ovo
+mx_corta_l_c
+>u Ceifador; Cortador de queijo; Casca de ostra; Cizalha
+mx_mede
+>u Teste de QI; Diapasão; Osciloscópio; Refratômetro; Dosímetro; Balança de precisão; Marcador de combustível; Trena a laser; Régua de crescimento; Metro de costura
+mx_mede_l_t
+>u Teste de QI; Trena a laser
+mx_mede_l_b
+>u Balança de precisão
+mx_mede_l_m
+>u Marcador de combustível; Metro de costura
+mx_esquenta
+>u Fofoca quente; Notícia quente; Rechaud; Marmiteiro; Cinta térmica; Emplastro
+mx_esquenta_l_f
+>u Fofoca quente
+mx_esquenta_l_c
+>u Cinta térmica
+mx_afunda
+>u Biscoito no café; Barra de ferro; Bote furado; Torpedo; Terno molhado; Pé no barro; Biscoito no leite
+mx_afunda_l_p
+>u Pé no barro
+mx_afunda_l_b
+>u Biscoito no café; Barra de ferro; Bote furado; Biscoito no leite
+mx_carteira_tem
+>u Nada (carteira vazia); Nota rasgada; Cartão de crédito da mãe
+mx_carteira_tem_l_c
+>u Cartão de crédito da mãe
+mx_carteira_tem_l2_ca
+>u Cartão de crédito da mãe
+mx_porta_malas
+>u Corpo (de filme); Malinha de mão; Bateria de carro; Taco de golfe; Muda de roupa
+mx_porta_malas_l_c
+>u Corpo (de filme)
+mx_porta_malas_l_b
+>u Bateria de carro
+mx_sotao_porao
+>u Boneca assombrada; Quinquilharia; Penico; Tábua Ouija
+mx_sotao_porao_l_b
+>u Boneca assombrada
+mx_sotao_porao_l_t
+>u Tábua Ouija
+mx_despensa_tem
+>u Potes vazios
+mx_despensa_tem_l_p
+>u Potes vazios
+mx_varanda_tem
+>u Piscina pequena; Vizinho na varanda ao lado; Pássaro cantando; Paninho de crochê; Pote de ração; Cadeira de vime
+mx_varanda_tem_l_p
+>u Piscina pequena; Pássaro cantando; Paninho de crochê; Pote de ração
+mx_varanda_tem_l_c
+>u Cadeira de vime
+mx_varanda_tem_l_v
+>u Vizinho na varanda ao lado
+mx_maternidade
+>u Chuquinha
+mx_maternidade_l_c
+>u Chuquinha
+mx_formatura_tem
+>u Melhor aluno; Lista de nomes; Nome errado; Tropeço no palco; Calor da beca; Fim de uma fase
+mx_formatura_tem_l_c
+>u Calor da beca
+mx_formatura_tem_l_f
+>u Fim de uma fase
+mx_formatura_tem_l_m
+>u Melhor aluno
+mx_da_vergonha
+>u Ser zoado; Meia furada; Desodorante vencido; Entupir o vaso; Empurrar porta de puxar; Apelido; Ser pego mentindo; Pisar no pé; Câmera ligada; Brasil 7 a 1
+mx_da_vergonha_l_c
+>u Câmera ligada
+mx_da_vergonha_l_p
+>u Apelido; Pisar no pé
+mx_da_vergonha_l_e
+>u Entupir o vaso; Empurrar porta de puxar
+mx_da_vergonha_l_s
+>u Ser zoado; Ser pego mentindo
+mx_mentira_comum
+>u Você é o primeiro; Na volta a gente compra; O problema não é você sou eu; Foi o gato; Vou pensar; Cancelei; Tô na reunião; Somos só amigos; Não ronco; Ligação caiu
+mx_mentira_comum_l_n
+>u Na volta a gente compra; Não ronco
+mx_mentira_comum_l_c
+>u Cancelei
+mx_mentira_comum_l_s
+>u Somos só amigos
+mx_mentira_comum_l_t
+>u Tô na reunião
+mx_mentira_comum_l_f
+>u Foi o gato
+mx_promessa_ano
+>u Virar vegetariano; A mesma do ano passado; Aprender violão; Trabalhar menos; Parar de mentir; Cuidar da pele; Ser mais organizado; Não brigar; Amar mais
+mx_promessa_ano_l_p
+>u Aprender violão; Parar de mentir
+mx_promessa_ano_l_c
+>u Cuidar da pele
+mx_promessa_ano_l_s
+>u Ser mais organizado
+mx_sonho_comum
+>u Número da sorte; Sonho dentro do sonho; Sonho lúcido; Acordar no sonho; Extraterrestre; Esquecer a roupa; Não achar o banheiro
+mx_sonho_comum_l_s
+>u Sonho dentro do sonho; Sonho lúcido
+mx_sonho_comum_l_a
+>u Acordar no sonho
+mx_saudade_de
+>u Sítio do avô; Ser carregado no colo; Dormir no carro e acordar na cama; Não ter responsabilidade; Inocência; Amigo imaginário; Guarda-chuvinha de chocolate; Álbum da Copa; Dormir no carro
+mx_escondido
+>u Procurar emprego; Pesquisar sintoma; Ouvir sertanejo; Entrar sem pagar; Fazer xixi no banho; Faltar ao trabalho; Comer o lanche do colega; Experimentar maquiagem; Ouvir conversa; Usar o perfume da mãe
+mx_escondido_l_c
+>u Comer o lanche do colega
+mx_escondido_l_f
+>u Fazer xixi no banho; Faltar ao trabalho
+mx_torcedor_faz
+>u Colecionar figurinha; Vibrar; Bater tambor; Pedir pênalti; Ajoelhar; Xingar no Twitter; Levar o filho; Acender vela; Vestir o cachorro com a camisa; Esperar no aeroporto
+mx_torcedor_faz_l_c
+>u Colecionar figurinha; Acender vela
+mx_torcedor_faz_l_v
+>u Vibrar; Vestir o cachorro com a camisa
+mx_torcedor_faz_l_b
+>u Bater tambor
+mx_festa_adulto
+>u Jogo do contente; Desenhe e adivinhe; Codinomes; Palavra proibida; Tabu; Jogo do alfabeto; Assassinato misterioso
+mx_festa_adulto_l_p
+>u Palavra proibida
+mx_festa_adulto_l_c
+>u Codinomes
+mx_festa_adulto_l_d
+>u Desenhe e adivinhe
+mx_faz_academia
+>u HIIT; Treino de braço; Pular o dia de perna; Pedir ajuda; Elevação pélvica; Cadeira flexora; Contar repetição; Fingir que treina; Secar o suor; Olhar os outros
+mx_faz_academia_l_s
+>u Secar o suor
+mx_faz_academia_l_p
+>u Pular o dia de perna; Pedir ajuda
+mx_faz_academia_l_t
+>u Treino de braço
+mx_faz_academia_l_c
+>u Cadeira flexora; Contar repetição
+mx_faz_fila
+>u Responder o chefe; Ver a previsão do tempo; Planejar o dia; Escutar conversa dos outros; Ler placa; Contar azulejo; Sair pra ir ao banheiro; Organizar a bolsa; Dar lugar pro idoso
+mx_faz_fila_l_c
+>u Contar azulejo
+mx_faz_fila_l_p
+>u Planejar o dia
+mx_faz_onibus
+>u Dar bom dia ao motorista; Segurar bolsa dos outros; Correr atrás do ônibus; Bater a cabeça no vidro; Esquecer o guarda-chuva; Xingar o motorista; Olhar os outros; Dormir no ombro do outro; Procurar o cartão; Dividir o fone
+mx_faz_onibus_l_c
+>u Correr atrás do ônibus
+mx_faz_onibus_l_p
+>u Procurar o cartão
+mx_faz_show
+>u Balançar os braços; Pedir em casamento; Tietar; Jogar água; Jogar flor; Usar óculos escuros; Reclamar do som; Carregar bandeira; Ligar pra amiga; Ir embora antes
+mx_faz_show_l_c
+>u Carregar bandeira
+mx_faz_show_l_p
+>u Pedir em casamento
+mx_ganha_loteria
+>u Comprar videogame; Mandar o chefe embora; Comprar a empresa; Comprar Bitcoin; Escola pros filhos; Agradecer a Deus; Ficar com medo; Comprar supermercado inteiro; Ter filhos; Comprar cobertura
+mx_ganha_loteria_l_c
+>u Comprar videogame; Comprar a empresa; Comprar Bitcoin; Comprar supermercado inteiro; Comprar cobertura
+mx_ganha_loteria_l2_co
+>u Comprar videogame; Comprar a empresa; Comprar Bitcoin; Comprar supermercado inteiro; Comprar cobertura
+mx_se_conserta
+>u Impressora do trabalho
+mx_se_acende
+>u Flambado; Bolo com vela; Polêmica; Luz amarela (alerta); Ideia (lâmpada); Olhos (brilho); Boca do fogão; Traque; Farolete
+mx_se_acende_l_l
+>u Luz amarela (alerta)
+mx_se_acende_l_f
+>u Flambado; Farolete
+mx_se_acende_l_p
+>u Polêmica
+mx_planta_horta
+>u Flores comestíveis; Rúcula selvagem; Batata-baroa; Azedinha
+mx_planta_horta_l_b
+>u Batata-baroa
+mx_se_empresta
+>u Nome (pra crediário); Ombro amigo; Bomba de bicicleta
+mx_se_empresta_l_b
+>u Bomba de bicicleta
+mx_se_lava
+>u Fachada; Prato do cachorro
+mx_se_lava_l_p
+>u Prato do cachorro
+mx_esconder_casa
+>u Tomada falsa; Bolso do casaco; Embaixo da pia; Embaixo do cobertor; Atrás da televisão; Cesto de roupa suja; Caixa de brinquedo
+mx_esconder_casa_l_b
+>u Bolso do casaco
+mx_esconder_casa_l_c
+>u Cesto de roupa suja; Caixa de brinquedo
+mx_esconder_casa_l2_ca
+>u Caixa de brinquedo
+mx_loja_conveniencia
+>u Aromatizante de carro; Remédio (analgésico); Saco de gelo; Essência
+mx_loja_conveniencia_l_a
+>u Aromatizante de carro
+mx_loja_conveniencia_l_s
+>u Saco de gelo
+mx_vampiro
+>u Vampiro de Curitiba; Cabelo preto; Alergia a alho; Bebê vampiro; Título de nobreza; Séculos; Quadro antigo; Vampiro Brasileiro; Bento Carneiro
+mx_vampiro_l_c
+>u Cabelo preto
+mx_vampiro_l_v
+>u Vampiro de Curitiba; Vampiro Brasileiro
+mx_espiao_usa
+>u Agência; MI6; Mossad; Agente duplo; Pequenos Espiões; Perry, o Ornitorrinco; Batido, não mexido; Esta mensagem se autodestruirá
+mx_espiao_usa_l_p
+>u Pequenos Espiões; Perry, o Ornitorrinco
+mx_espiao_usa_l_m
+>u MI6; Mossad
+mx_conto_fadas
+>u Reino distante; Moral da história; Pássaro azul; Pombinha; Gato risonho
+mx_conto_fadas_l_p
+>u Pássaro azul; Pombinha
+mx_conto_fadas_l_r
+>u Reino distante
+mx_fotografo
+>u Recorte; Retoque; Câmara escura; Fotojornalismo; Exposição de fotos; Marca d'água; Sebastião Salgado; Annie Leibovitz
+mx_fotografo_l_c
+>u Câmara escura
+mx_fotografo_l_f
+>u Fotojornalismo
+mx_fotografo_l_e
+>u Exposição de fotos
+mx_enfermeiro
+>u Massagem cardíaca; Campainha do paciente; Dia do Enfermeiro; COREN
+mx_enfermeiro_l_c
+>u Campainha do paciente; COREN
+mx_enfermeiro_l_m
+>u Massagem cardíaca
+mx_da_coceira
+>u Vontade de falar; Mão coçando (dinheiro); Nariz coçando (visita); Orelha quente; Bicho geográfico; Psoríase; Cabelo cortado; Colchão velho; Escabiose; Oxiúros
+mx_da_coceira_l_m
+>u Mão coçando (dinheiro)
+mx_da_coceira_l_p
+>u Psoríase
+mx_da_coceira_l_c
+>u Cabelo cortado; Colchão velho
+mx_da_fome
+>u Cheiro do vizinho cozinhando; Marmita no trabalho; Lanche no ônibus; Defumado; Manteiga derretendo; Queijo derretendo; Ver alguém comendo; Programa de culinária
+mx_da_fome_l_c
+>u Cheiro do vizinho cozinhando
+mx_da_fome_l_p
+>u Programa de culinária
+mx_da_fome_l_m
+>u Marmita no trabalho; Manteiga derretendo
+mx_falta_educacao
+>u Virar as costas; Dedo na cara; Cochichar; Sair sem se despedir; Falar gritando no telefone; Sujar o banheiro; Mandar calar a boca; Atrapalhar; Comer fazendo barulho; Limpar a boca na toalha
+mx_falta_educacao_l_f
+>u Falar gritando no telefone
+mx_falta_educacao_l_c
+>u Cochichar; Comer fazendo barulho
+mx_casal_briga
+>u Tá tudo bem; Sempre; Nunca; Você mudou; Assistir sem o outro; Nome do filho; Ciúme do trabalho; Cueca no chão; Colega de trabalho; Comida que o outro comeu
+mx_casal_briga_l_c
+>u Ciúme do trabalho; Cueca no chão; Colega de trabalho; Comida que o outro comeu
+mx_casal_briga_l_t
+>u Tá tudo bem
+mx_proibido_placa
+>u Mudar de faixa; Carga e descarga; Jogar papel no vaso; Trânsito de bicicletas; Trânsito de pedestres; Acionar buzina; Panfletar; Cortar árvore; Vidro na piscina; Transitar
+mx_proibido_placa_l_p
+>u Panfletar
+mx_proibido_placa_l_c
+>u Carga e descarga; Acionar buzina; Cortar árvore
+mx_parque_aquatico
+>u Pé queimando no chão; Hot Park; Wet'n Wild; Aquaventura; Typhoon Lagoon; Volcano Bay; Blizzard Beach; Canhão de água; Capinha à prova d'água
+mx_parque_aquatico_l_p
+>u Pé queimando no chão
+mx_parque_aquatico_l_b
+>u Blizzard Beach
+mx_parque_aquatico_l_c
+>u Canhão de água; Capinha à prova d'água
+mx_parque_aquatico_l_a
+>u Aquaventura
+mx_livraria_tem
+>u Esoterismo; Infantojuvenil; Young adult; Senhor dos Anéis
+mx_floricultura
+>u Coroa de velório; Buquê de noiva; Flores secas; Flor de papel; Uma rosa só; Presente de Dia dos Namorados
+mx_floricultura_l_b
+>u Buquê de noiva
+mx_floricultura_l_p
+>u Presente de Dia dos Namorados
+mx_floricultura_l_c
+>u Coroa de velório
+mx_floricultura_l_f
+>u Flores secas; Flor de papel
+mx_otica_joalheria
+>u Semijoia; Folheado; Banho de ouro; Caixinha de joia; Estojo de veludo; Joia de família
+mx_otica_joalheria_l_c
+>u Caixinha de joia
+mx_otica_joalheria_l_b
+>u Banho de ouro
+mx_brecho_tem
+>u Oratório; Mesa de madeira; Instrumento musical; Ferro de passar a carvão; Moedor de café; Chaleira de ferro; Peça de carro antigo
+mx_brecho_tem_l_c
+>u Chaleira de ferro
+mx_brecho_tem_l_p
+>u Peça de carro antigo
+mx_bicho_arvore
+>u Canguru-arborícola; Petauro; Aracuã; Leopardo-nebuloso; Saguim
+mx_bicho_arvore_l_c
+>u Canguru-arborícola
+mx_bicho_arvore_l_p
+>u Petauro
+mx_bicho_pequeno
+>u Flik; Abelhinha Maya; Paquinha; Sagui-pigmeu; Hamster-anão
+mx_bicho_pequeno_l_p
+>u Paquinha
+mx_bicho_enorme
+>u Dogue alemão; Mastim; Terra-nova; Gado Nelore; Baleia-franca; Baleia-fin; Wapiti; Kodiak; Caranguejo-gigante; Pterossauro
+mx_bicho_enorme_l_b
+>u Baleia-franca; Baleia-fin
+mx_bicho_enorme_l_t
+>u Terra-nova
+mx_bicho_enorme_l_m
+>u Mastim
+mx_carnivoro
+>u Sarracênia; Sylvester
+mx_herbivoro
+>u Bezerrinho; Cudu; Degu
+mx_herbivoro_l_c
+>u Cudu
+mx_herbivoro_l_b
+>u Bezerrinho
+mx_bicho_rio
+>u Piramutaba; Matamatá; Tamboatá; Perca; Gavial; Piranha-vermelha; Piranha-preta; Camarão-pitu; Tubarão-touro; Lampreia
+mx_bicho_rio_l_p
+>u Piramutaba; Perca; Piranha-vermelha; Piranha-preta
+mx_bicho_rio_l_c
+>u Camarão-pitu
+mx_com_frango
+>u Frango à cubana; Frango à kiev; Frango à cordon bleu; Fígado de galinha; Frango com legumes; Frango na pressão; Marmita fit; Ramen; Xinxim
+mx_com_frango_l_f
+>u Frango à cubana; Frango à kiev; Frango à cordon bleu; Fígado de galinha; Frango com legumes; Frango na pressão
+mx_com_frango_l2_fr
+>u Frango à cubana; Frango à kiev; Frango à cordon bleu; Frango com legumes; Frango na pressão
+mx_com_carne_porco
+>u Croquete de presunto; Bacon com ovo; Bacon crocante; Batata com bacon; Bolinho de bacon; Chicharrón; Torresmo de rolo; Codeguim; Rillettes
+mx_com_carne_porco_l_b
+>u Bacon com ovo; Bacon crocante; Batata com bacon; Bolinho de bacon
+mx_com_carne_porco_l_c
+>u Croquete de presunto; Chicharrón; Codeguim
+mx_com_tomate
+>u Sardinha em molho de tomate; Torta de tomate; Quiche de tomate; Geleia de tomate; Doce de tomate; Tomatada; Sopa de tomate com queijo; Tomate na brasa; Sardella
+mx_com_tomate_l_s
+>u Sardinha em molho de tomate; Sopa de tomate com queijo; Sardella
+mx_com_tomate_l_t
+>u Torta de tomate; Tomatada; Tomate na brasa
+mx_com_morango
+>u Nescau de morango; Toddynho de morango; Salada com morango; Salada de rúcula com morango; Morango congelado; Morango desidratado
+mx_com_morango_l_m
+>u Morango congelado; Morango desidratado
+mx_com_morango_l_s
+>u Salada com morango; Salada de rúcula com morango
+mx_com_limao
+>u Whisky sour; Tom Collins; Limão espremido no feijão; Feijão com limão; Pastel com limão; Torresmo com limão; Peixe frito com limão; Marinada
+mx_com_limao_l_m
+>u Marinada
+mx_com_limao_l_p
+>u Pastel com limão; Peixe frito com limão
+mx_com_maca
+>u Sanduíche com maçã; Carpaccio de maçã; Maçã fatiada com pasta de amendoim; Maçã com mel; Rosh Hashaná; Halloween (pescar maçã); Clafoutis; Granita
+mx_com_maca_l_m
+>u Maçã fatiada com pasta de amendoim; Maçã com mel
+mx_com_maca_l_s
+>u Sanduíche com maçã
+mx_com_maca_l_c
+>u Carpaccio de maçã; Clafoutis
+mx_com_carne_boi
+>u Maminha recheada; Cupim no forno; Carne de onça; Ossobuco; Bourguignon; Tartare; Buraco quente; Matambre; Iscas
+mx_com_carne_boi_l_b
+>u Bourguignon; Buraco quente
+mx_com_carne_boi_l_c
+>u Cupim no forno; Carne de onça
+mx_madrugada
+>u Sonambulismo; Fazer xixi na cama; Fazer pão (padeiro); Abrir a padaria; Ordenhar vaca; Pegar estrada cedo; Chegar escondido; Arrumar o guarda-roupa; Planejar a vida
+mx_madrugada_l_a
+>u Abrir a padaria; Arrumar o guarda-roupa
+mx_madrugada_l_p
+>u Pegar estrada cedo; Planejar a vida
+mx_madrugada_l_c
+>u Chegar escondido
+mx_madrugada_l_f
+>u Fazer xixi na cama; Fazer pão (padeiro)
+mx_tempestade
+>u Chuva de pedra; Chuva forte; Pancada de chuva; Gotas grossas; Barulho no telhado; Microexplosão; Pôr as roupas pra dentro; Ficar debaixo da coberta
+mx_tempestade_l_c
+>u Chuva de pedra; Chuva forte
+mx_tempestade_l_g
+>u Gotas grossas
+mx_tempestade_l_p
+>u Pancada de chuva; Pôr as roupas pra dentro
+mx_primavera_outono
+>u Renovação; Canto dos pássaros; Floricultura; Faxina de primavera; Primavera (a flor)
+mx_primavera_outono_l_p
+>u Primavera (a flor)
+mx_primavera_outono_l_c
+>u Canto dos pássaros
+mx_primavera_outono_l_r
+>u Renovação
+mx_faz_computador
+>u Planejar viagem; Comprar passagem; Usar IA; Fazer gráfico; Hackear; Minerar bitcoin; Ver ações; Jogar paciência
+mx_faz_computador_l_f
+>u Fazer gráfico
+mx_faz_computador_l_c
+>u Comprar passagem
+mx_tecla
+>u Maior que; Tecla de volume; Mudo; Ejetar; Sleep; WASD; Ctrl+Alt+Del
+mx_tecla_l_c
+>u Ctrl+Alt+Del
+mx_tem_banheiro_publico
+>u Cuidador do banheiro; Música ambiente; Chuveiro (de rodoviária); Mochila no chão; Bolsa pendurada; Sem papel toalha; Interfone de emergência; Pia entupida
+mx_tem_banheiro_publico_l_p
+>u Pia entupida
+mx_tem_banheiro_publico_l_s
+>u Sem papel toalha
+mx_tem_banheiro_publico_l_b
+>u Bolsa pendurada
+mx_recreio
+>u Ficar de castigo; Diretoria; Inspetor; Brincar de casinha; Brincar de escolinha; Lenço atrás; Seu mestre mandou; Passar recado; Bilhetinho
+mx_recreio_l_b
+>u Brincar de casinha; Brincar de escolinha; Bilhetinho
+mx_recreio_l_p
+>u Passar recado
+mx_recreio_l_f
+>u Ficar de castigo
+mx_professor_fala
+>u Olhos na sua prova; Quem colar zera; Reprovou; Passou; Muito bem; Quando vocês forem adultos; Na vida real; Vocês vão precisar disso; Até a próxima aula
+mx_professor_fala_l_v
+>u Vocês vão precisar disso
+mx_professor_fala_l_p
+>u Passou
+mx_cantina_escola
+>u Vale-lanche; Cartão da cantina
+mx_cantina_escola_l_c
+>u Cartão da cantina
+mx_desculpa_licao
+>u Choveu na mochila; Pegou fogo; Não tinha papel; Era muito difícil; Foi muito; Professor não passou; A outra professora deixou; Eu juro que fiz
+mx_desculpa_licao_l_c
+>u Choveu na mochila
+mx_desculpa_licao_l_f
+>u Foi muito
+mx_feito_pedra
+>u Dominó antigo; Tabuleiro de xadrez de mármore; Pedra de rio; Caminho de pedra; Jardim japonês; Menir; Dólmen; Pedra fundamental; Bedrock
+mx_feito_pedra_l_m
+>u Menir
+mx_feito_pedra_l_c
+>u Caminho de pedra
+mx_feito_pedra_l_p
+>u Pedra de rio; Pedra fundamental
+mx_feito_la
+>u Agulha de tricô; Lã de ovelha; Lã merino; Mohair; Vovó tricotando; Jaqueta de lã; Sobretudo de lã; Terno de lã
+mx_feito_la_l_m
+>u Mohair
+mx_feito_la_l_t
+>u Terno de lã
+mx_feito_barro
+>u Apito de barro; Flauta de barro; Brinquedo de barro; Panelinha de brinquedo; Vaso grego; Vaso Ming; Porcelana chinesa; Argila de modelar; Torno de oleiro
+mx_feito_barro_l_p
+>u Panelinha de brinquedo; Porcelana chinesa
+mx_feito_barro_l_t
+>u Torno de oleiro
+mx_feito_barro_l_f
+>u Flauta de barro
+mx_feito_barro_l_a
+>u Apito de barro; Argila de modelar
+mx_cesta_natal
+>u Pudim de caixinha; Cesta de vime; Laço vermelho; Papai Noel de chocolate; Abridor de vinho
+mx_cesta_natal_l_p
+>u Pudim de caixinha; Papai Noel de chocolate
+mx_cesta_natal_l_c
+>u Cesta de vime
+mx_cesta_natal_l_a
+>u Abridor de vinho
+mx_mesa_posta
+>u Cartão com nome; Toalha de renda; Oração antes de comer; Toalha manchada; Migalhas; Mesa de Natal
+mx_mesa_posta_l_c
+>u Cartão com nome
+mx_mesa_posta_l_t
+>u Toalha de renda; Toalha manchada
+mx_decoracao_festa
+>u Máquina de bolhas; Fogos de mesa; Vela estrelinha; Mesa posta; Cadeira decorada; Capa de cadeira; Laço de cadeira; Varal de bandeirinhas; Fogueira cenográfica; Morcego de papel
+mx_decoracao_festa_l_f
+>u Fogos de mesa; Fogueira cenográfica
+mx_decoracao_festa_l_c
+>u Cadeira decorada; Capa de cadeira
+mx_decoracao_festa_l_l
+>u Laço de cadeira
+mx_dia_namorados
+>u Chaveiro de casal; Bolo de coração; Pizza em forma de coração; Café da manhã na cama; Spa a dois; Promoção de motel; Filme romântico; Comercial de perfume; Fila no restaurante
+mx_dia_namorados_l_f
+>u Filme romântico; Fila no restaurante
+mx_dia_namorados_l_c
+>u Chaveiro de casal; Café da manhã na cama; Comercial de perfume
+mx_dia_namorados_l_p
+>u Pizza em forma de coração; Promoção de motel
+mx_dia_namorados_l_s
+>u Spa a dois
+mx_termo_basquete
+>u Air Jordan; Harlem Globetrotters; Franca
+mx_termo_basquete_l_a
+>u Air Jordan
+mx_termo_volei
+>u Tandara; Jackie Silva; Ponto de bloqueio; Grito de ponto
+mx_indigena_br
+>u Terra indígena; Demarcação; Raoni; Sônia Guajajara; Ailton Krenak; Davi Kopenawa; Marçal Tupã-Y; Cunhantã
+mx_indigena_br_l_c
+>u Cunhantã
+mx_indigena_br_l_t
+>u Terra indígena
+mx_indigena_br_l_m
+>u Marçal Tupã-Y
+mx_dinossauro_algo
+>u John Hammond; Dr. Alan Grant; Parque temático; Brinquedo de dinossauro; Fantasia de dinossauro; Dinossauro inflável; Staurikossauro; Irritator
+mx_dinossauro_algo_l_p
+>u Parque temático
+mx_dinossauro_algo_l_d
+>u Dr. Alan Grant; Dinossauro inflável
+mx_ligado_sertanejo
+>u Rádio AM; Viola de dez cordas; Moda caipira; Tonico e Tinoco; Inezita Barroso; Pena Branca e Xavantinho; Milionário e José Rico; Berrante tocando
+mx_ligado_sertanejo_l_b
+>u Berrante tocando
+mx_ligado_sertanejo_l_m
+>u Moda caipira; Milionário e José Rico
+mx_ligado_sertanejo_l_p
+>u Pena Branca e Xavantinho
+mx_orquestra
+>u Andante; Crescendo; Fortíssimo; Pianíssimo; Orquestra de câmara; Quarteto de cordas
+mx_orquestra_l_p
+>u Pianíssimo
+mx_orquestra_l_c
+>u Crescendo
+mx_orquestra_l_f
+>u Fortíssimo
+mx_ligado_funk
+>u Versão funk; Montagem de áudio; Patrimônio cultural; Pré; Eu só quero é ser feliz
+mx_ligado_funk_l_p
+>u Patrimônio cultural; Pré
+mx_ligado_cinema
+>u Festival de Cannes; Prequela; Spin-off; Franquia; Cena pós-créditos; Créditos; IMAX
+mx_ligado_cinema_l_c
+>u Cena pós-créditos; Créditos
+mx_ligado_cinema_l_p
+>u Prequela
+mx_cachorro_quente
+>u Prensado; Cachorro-quente paulista; Cachorro-quente carioca; Hot dog americano; Cachorro-quente de padaria; Carrocinha
+mx_cachorro_quente_l_p
+>u Prensado
+mx_cachorro_quente_l_c
+>u Cachorro-quente paulista; Cachorro-quente carioca; Cachorro-quente de padaria; Carrocinha
+mx_poe_no_pao
+>u Pasta de grão-de-bico; Tapenade; Requeijão cremoso; Café (molhar no café); Mortadela frita; Pão com pão
+mx_poe_no_pao_l_m
+>u Mortadela frita
+mx_poe_no_pao_l_p
+>u Pasta de grão-de-bico; Pão com pão
+mx_poe_no_pao_l_c
+>u Café (molhar no café)
+mx_hamburguer_vai
+>u Cebola crispy; Fritas de acompanhamento
+mx_hamburguer_vai_l_c
+>u Cebola crispy
+mx_coloca_cafe
+>u Cafezinho de visita
+mx_coloca_cafe_l_c
+>u Cafezinho de visita
+mx_sabor_chiclete
+>u Sem sabor
+mx_lugar_dormir
+>u Motorhome; Ombro de alguém; Peito do pai; Na aula de matemática; Na frente da TV; No sofá da sala
+mx_lugar_frio
+>u Espaço sideral; Hotel de gelo; Polo Norte do Papai Noel; Arendelle; Nárnia; Fortaleza da Solidão; Madrugada de inverno; Banheiro de madrugada; Piscina no inverno; Mar do Sul
+mx_lugar_frio_l_p
+>u Polo Norte do Papai Noel; Piscina no inverno
+mx_lugar_frio_l_m
+>u Madrugada de inverno; Mar do Sul
+mx_lugar_quente
+>u Gêiser; Fonte termal; Caldas Novas; Sala de aula no verão; Barraca no sol; Estádio de dia; Show na praia; Sol do meio-dia; Mordor; Monte da Perdição
+mx_lugar_quente_l_s
+>u Sala de aula no verão; Show na praia; Sol do meio-dia
+mx_lugar_quente_l_m
+>u Mordor; Monte da Perdição
+mx_lugar_quente_l_c
+>u Caldas Novas
+mx_lua_de_mel
+>u Cabana na montanha; Glamping
+mx_lua_de_mel_l_c
+>u Cabana na montanha
+mx_lugar_perigoso
+>u Prédio em chamas; Espaço sideral; Danakil; Lago Natron; Escada sem corrimão; Piscina sem salva-vidas; Mar à noite
+mx_lugar_perigoso_l_p
+>u Prédio em chamas; Piscina sem salva-vidas
+mx_lugar_perigoso_l_e
+>u Espaço sideral; Escada sem corrimão
+mx_tipo_bolsa
+>u Birkin; Bolsa de mão de vó; Bolsa da Mary Poppins; Bolsa de veterinário; Maleta de médico; Bolsa de pet; Kit de viagem; Organizador de mala
+mx_tipo_bolsa_l_m
+>u Maleta de médico
+mx_tipo_bolsa_l_b
+>u Birkin; Bolsa de mão de vó; Bolsa da Mary Poppins; Bolsa de veterinário; Bolsa de pet
+mx_tipo_bolsa_l2_bo
+>u Bolsa de mão de vó; Bolsa da Mary Poppins; Bolsa de veterinário; Bolsa de pet
+mx_tipo_assento
+>u Ombros; Balde virado; Bola de pilates; Poltrona do papai
+mx_tipo_assento_l_b
+>u Balde virado; Bola de pilates
+mx_tipo_assento_l_p
+>u Poltrona do papai
+mx_tipo_assento_l2_ba
+>u Balde virado
+mx_tipo_papel
+>u Coador de papel; Papel de cigarro; Papel de lixa; Papel tornassol; Bula de remédio
+mx_tipo_papel_l_p
+>u Papel de cigarro; Papel de lixa; Papel tornassol
+mx_tipo_papel_l_c
+>u Coador de papel
+mx_tipo_papel_l2_pa
+>u Papel de cigarro; Papel de lixa; Papel tornassol
+mx_tipo_relogio
+>u Sinal da escola; Bomba-relógio; Relógio derretido; Capitão Gancho (crocodilo do relógio); Relógio do Tique-Taque; Relógio parado; Horário de verão
+mx_tipo_relogio_l_r
+>u Relógio derretido; Relógio do Tique-Taque; Relógio parado
+mx_tipo_relogio_l_c
+>u Capitão Gancho (crocodilo do relógio)
+mx_tipo_relogio_l2_re
+>u Relógio derretido; Relógio do Tique-Taque; Relógio parado
+mx_tipo_festa
+>u Festa branca; Festa havaiana; Festa mexicana; Festa de aniversário de cachorro; Mesversário; Hanukkah; Diwali; Thanksgiving; Kermesse
+mx_tipo_festa_l_f
+>u Festa branca; Festa havaiana; Festa mexicana; Festa de aniversário de cachorro
+mx_tipo_festa_l_d
+>u Diwali
+mx_tipo_festa_l2_fe
+>u Festa branca; Festa havaiana; Festa mexicana; Festa de aniversário de cachorro
+mx_tipo_loja
+>u Loja de fantasias; Loja de departamento; Loja online; E-commerce; Gráfica; Estúdio fotográfico; Loja de produtos naturais; Loja de suplementos; Loja de enxoval
+mx_tipo_loja_l_l
+>u Loja de fantasias; Loja de departamento; Loja online; Loja de produtos naturais; Loja de suplementos; Loja de enxoval
+mx_tipo_loja_l2_lo
+>u Loja de fantasias; Loja de departamento; Loja online; Loja de produtos naturais; Loja de suplementos; Loja de enxoval
+mx_algo_comemora
+>u Placa do YouTube; Lançar livro; Lançar música; Primeiro show; Fim das provas; Fim do expediente; 100 anos
+mx_algo_comemora_l_p
+>u Placa do YouTube; Primeiro show
+mx_sala_espera
+>u Máquina de salgadinho; Espera longa; Relógio andando devagar
+mx_elevador
+>u Thyssenkrupp; Elevador de Santa Justa; Willy Wonka (elevador de vidro); Tapete do elevador; Tapete com o dia da semana
+mx_elevador_l_e
+>u Elevador de Santa Justa
+mx_reuniao_trabalho
+>u Reunião de resultados; Jargão; Sinergia; Agregar valor; Fora da caixa; KPI; Pitch; Escalar; Café da reunião acabou; Fim da reunião
+mx_reuniao_trabalho_l_c
+>u Café da reunião acabou
+mx_reuniao_trabalho_l_p
+>u Pitch
+mx_reuniao_trabalho_l_r
+>u Reunião de resultados
+mx_condominio_regra
+>u Grupo do WhatsApp do prédio; Mural de avisos; Aviso no elevador; Bilhete anônimo; Varanda fechada; Rede de proteção; Inquilino; Horário de mudança; Silêncio após as 22h
+mx_condominio_regra_l_a
+>u Aviso no elevador
+mx_rodoviaria
+>u Ônibus de dois andares; Empresa de ônibus; Itapemirim; 1001; Rodoviária do Tietê; Novo Rio; Fraldário; Achados e perdidos; Cheiro de diesel; Barulho de motor
+mx_rodoviaria_l_c
+>u Cheiro de diesel
+mx_estacionamento
+>u Carro arranhado; Sensor de ré; Câmera de ré; Esquecer onde parou; Foto da vaga; Carregador de carro elétrico; Moto estacionada
+mx_estacionamento_l_c
+>u Carro arranhado; Câmera de ré; Carregador de carro elétrico
+mx_estacionamento_l_s
+>u Sensor de ré
+mx_estacionamento_l_e
+>u Esquecer onde parou
+mx_cassino
+>u Cara de pôquer; Contar cartas; Sem relógio; Sem janela; Ocean's Eleven
+mx_cassino_l_c
+>u Cara de pôquer; Contar cartas
+mx_cassino_l_s
+>u Sem relógio; Sem janela
+mx_feira_artesanato
+>u Cordel; Gravura; Marcador de página; Caderno artesanal; Doce caseiro; Pimenta em conserva; Tie-dye
+mx_feira_artesanato_l_p
+>u Pimenta em conserva
+mx_feira_artesanato_l_c
+>u Cordel; Caderno artesanal
+mx_feira_artesanato_l_t
+>u Tie-dye
+mx_praca_alimentacao
+>u Tela de pedido; Separar o lixo; Funcionário recolhendo bandeja; Gente procurando mesa; Fraldário; Cinema ao lado
+mx_praca_alimentacao_l_c
+>u Cinema ao lado
+mx_praca_alimentacao_l_s
+>u Separar o lixo
+mx_quartel
+>u Juramento à bandeira; Fuzileiro naval; Caminhão militar; Avião de caça; Navio de guerra; Carta da família; Aspirante; Academia Militar das Agulhas Negras
+mx_quartel_l_c
+>u Caminhão militar; Carta da família
+mx_quartel_l_a
+>u Avião de caça; Aspirante; Academia Militar das Agulhas Negras
+mx_quartel_l2_ca
+>u Caminhão militar; Carta da família
+mx_boliche_karaoke
+>u Jogo da toupeira; Skee-ball; Hóquei de mesa; High score; Iniciais no placar; Continue; Insert coin; Luzes piscando; Playland; Game Station
+mx_boliche_karaoke_l_p
+>u Playland
+mx_boliche_karaoke_l_s
+>u Skee-ball
+mx_karaoke_musica
+>u Microfone sem fio; Microfone com fio; Luz colorida; Nota 100; Nota zero; Vídeo vergonhoso; Filmar o amigo; Bêbado cantando; Tia cantando; Pai cantando
+mx_karaoke_musica_l_p
+>u Pai cantando
+mx_acougue_tem
+>u Balcão refrigerado; Avental sujo; Luva de malha; Bandeja de isopor; Serragem no chão; Boi pendurado; Carcaça; Quarto traseiro; Dianteiro; Fila de sábado
+mx_acougue_tem_l_c
+>u Carcaça
+mx_acougue_tem_l_a
+>u Avental sujo
+mx_acougue_tem_l_f
+>u Fila de sábado
+mx_acougue_tem_l_s
+>u Serragem no chão
+mx_aquario_casa
+>u Aquário de bancada; Fundo decorativo; Pano para limpar o vidro; Ímã de limpeza; Gato olhando; Criança olhando; Peixinho que morreu; Enterro na privada
+mx_aquario_casa_l_p
+>u Pano para limpar o vidro; Peixinho que morreu
+mx_aquario_casa_l_a
+>u Aquário de bancada
+mx_aquario_casa_l_c
+>u Criança olhando
+mx_ambulancia
+>u Ferido; UTI móvel; Trânsito abrindo caminho; Carros dando passagem; Ambulância aérea; Escrita ao contrário (AMBULÂNCIA)
+mx_ambulancia_l_a
+>u Ambulância aérea
+mx_ambulancia_l_c
+>u Carros dando passagem
+mx_creche
+>u Pinico; Vasinho; Pia baixinha; Cantinho do pensamento; Adaptação; Mãe na porta; Despedida chorosa; Formatura do ABC; Chamadinha
+mx_creche_l_c
+>u Cantinho do pensamento; Chamadinha
+mx_creche_l_p
+>u Pinico; Pia baixinha
+mx_creche_l_m
+>u Mãe na porta
+mx_chacara
+>u Café de coador; Caseiro; Sem sinal de celular; Wi-Fi ruim
+mx_chacara_l_c
+>u Café de coador; Caseiro
+mx_da_nojo
+>u Lambida de cachorro; Bafo de cachorro; Cocô de pombo; Cocô de cachorro na calçada; Banho de lama; Pele morta; Calo; Pelo no sabonete; Sabonete compartilhado; Pano de prato sujo
+mx_da_nojo_l_b
+>u Bafo de cachorro; Banho de lama
+mx_da_nojo_l_c
+>u Cocô de pombo; Cocô de cachorro na calçada; Calo
+mx_da_nojo_l_l
+>u Lambida de cachorro
+mx_da_nojo_l_p
+>u Pele morta; Pelo no sabonete; Pano de prato sujo
+mx_da_preguica
+>u Atualizar o celular; Organizar fotos; Devolver ligação; Visitar parente; Ir à missa; Ir ao culto; Cumprimentar todo mundo na festa; Descer pra pegar encomenda; Levantar pra pegar o controle
+mx_da_preguica_l_l
+>u Levantar pra pegar o controle
+mx_da_arrepio
+>u Música do filme Tubarão; Trilha de suspense; Notícia de crime; Motorzinho do dentista; Unha quebrando; Barulho de osso estalando; Assistir cirurgia; Ver vídeo de acidente
+mx_da_arrepio_l_a
+>u Assistir cirurgia
+mx_da_orgulho
+>u Butantan; Agro; Natureza exuberante; Biodiversidade
+mx_da_orgulho_l_a
+>u Agro
+mx_ferias_escolares
+>u Ajudar em casa; Ficar de pijama o dia todo; Ir pescar; Andar a cavalo; Banho de rio; Contar os dias pra voltar; Lista de material
+mx_ferias_escolares_l_c
+>u Contar os dias pra voltar
+mx_ferias_escolares_l_f
+>u Ficar de pijama o dia todo
+mx_segunda_feira
+>u Salão fechado; Museu fechado; Restaurante fechado; Novela recomeçando; Podcast novo; Episódio novo; Monday; Manic Monday; Segunda-feira de Carnaval
+mx_segunda_feira_l_s
+>u Salão fechado; Segunda-feira de Carnaval
+mx_segunda_feira_l_m
+>u Museu fechado; Monday; Manic Monday
+mx_sexta_feira
+>u Não ter despertador amanhã; Sexta-feira, Sexta-feira (Rebecca Black); Sexta-feira (o personagem do Robinson Crusoé)
+mx_sexta_feira_l_s
+>u Sexta-feira, Sexta-feira (Rebecca Black); Sexta-feira (o personagem do Robinson Crusoé)
+mx_ferias_adulto
+>u Ficar com os filhos; Levar os filhos ao parque; Colônia de férias dos filhos; Adotar um pet; Ficar de pijama; Ignorar o e-mail do trabalho; Responder o chefe mesmo assim; Pensar no trabalho; Sentir que passou rápido
+mx_ferias_adulto_l_p
+>u Pensar no trabalho
+mx_ferias_adulto_l_r
+>u Responder o chefe mesmo assim
+mx_ferias_adulto_l_c
+>u Colônia de férias dos filhos
+mx_inverno_lembra
+>u Filme debaixo das cobertas; Pão de queijo quentinho; Batata-doce assada; Fumaça saindo da boca; Dedos congelados; Pé gelado
+mx_inverno_lembra_l_f
+>u Filme debaixo das cobertas; Fumaça saindo da boca
+mx_inverno_lembra_l_p
+>u Pão de queijo quentinho; Pé gelado
+mx_inverno_lembra_l_b
+>u Batata-doce assada
+mx_coisa_cara
+>u Café especial; Cavalo de corrida; Cachorro de raça; Turismo espacial
+mx_coisa_cara_l_c
+>u Café especial; Cavalo de corrida; Cachorro de raça
+mx_coisa_gratis
+>u Fruta do pé; Manga do vizinho; Sacolinha (já foi); Ketchup em sachê; Pão de alho de brinde; Água no restaurante; Ar-condicionado do shopping; Banheiro do shopping; Tomada do aeroporto; Exercício na rua
+mx_coisa_gratis_l_a
+>u Água no restaurante; Ar-condicionado do shopping
+mx_coisa_gratis_l_p
+>u Pão de alho de brinde
+mx_economizar
+>u Reserva de emergência; Pagar dívida com juros altos; Fugir do cheque especial; Não comprar por impulso; Esperar 30 dias; Comprar fora de época; Trocar de banco; Conta sem tarifa; Portabilidade
+mx_economizar_l_c
+>u Comprar fora de época; Conta sem tarifa
+mx_economizar_l_p
+>u Pagar dívida com juros altos; Portabilidade
+mx_gasta_dinheiro
+>u Brinquedo de pet; Conta de luz alta; Ar-condicionado ligado; Troca de celular; Taxa de conveniência; Seguro desnecessário; Garantia estendida
+mx_gasta_dinheiro_l_c
+>u Conta de luz alta
+mx_gasta_dinheiro_l_s
+>u Seguro desnecessário
+mx_gasta_dinheiro_l_a
+>u Ar-condicionado ligado
+mx_vem_lata
+>u Tinta spray; Bolacha de lata; Panetone de lata; Pó de café; Graxa de sapato; Lata de tinta de parede; Lata de biscoito da vó; Lata de mantimentos
+mx_vem_lata_l_l
+>u Lata de tinta de parede; Lata de biscoito da vó; Lata de mantimentos
+mx_vem_garrafa
+>u Long neck; Mensagem na garrafa; Gênio da garrafa; Navio na garrafa; Areia colorida; Azeite trufado
+mx_vem_garrafa_l_a
+>u Areia colorida; Azeite trufado
+mx_vem_garrafa_l_g
+>u Gênio da garrafa
+mx_vem_garrafa_l_m
+>u Mensagem na garrafa
+mx_vem_caixa
+>u Assinatura mensal; Gato (dentro da caixa); Caixa de Pandora; Caixa de música
+mx_vem_caixa_l_c
+>u Caixa de Pandora; Caixa de música
+mx_vem_pacote
+>u Camiseta básica; Sementes de girassol; Torresmo de pacote
+mx_vem_pacote_l_s
+>u Sementes de girassol
+mx_vem_pacote_l_c
+>u Camiseta básica
+mx_pisca
+>u Olho de quem mente; Vela tremulando; Boia de sinalização; Mochila com luz; Coleira de cachorro com luz; Luz de injeção; Ponto de ônibus digital; Máquina caça-níquel
+mx_pisca_l_p
+>u Ponto de ônibus digital
+mx_pisca_l_l
+>u Luz de injeção
+mx_pisca_l_c
+>u Coleira de cachorro com luz
+mx_vibra
+>u Volante (simulador); Cama vibratória; Plataforma vibratória; Cinto vibratório; Alarme de incêndio; Detector de metal; Teclado de celular; Tela de toque; Músculo tremendo; Perna tremendo
+mx_vibra_l_c
+>u Cama vibratória; Cinto vibratório
+mx_vibra_l_m
+>u Músculo tremendo
+mx_rola
+>u Criança rolando; Gota de suor; Gota de chuva; Créditos do filme; Barril de vinho
+mx_rola_l_b
+>u Barril de vinho
+mx_rola_l_c
+>u Criança rolando; Créditos do filme
+mx_balanca
+>u Pêndulo de Newton; Relógio de hipnose; Balança (de pesar); Bandeira de escola de samba; Coração (balançado)
+mx_balanca_l_b
+>u Balança (de pesar); Bandeira de escola de samba
+mx_balanca_l_c
+>u Coração (balançado)
+mx_balanca_l_p
+>u Pêndulo de Newton
+mx_congela
+>u Forminha de gelo; Caneca congelada; Garrafa pet de água; Mordedor de bebê; Uva congelada
+mx_congela_l_c
+>u Caneca congelada
+mx_congela_l_m
+>u Mordedor de bebê
+mx_estraga
+>u Remédio aberto; Colírio aberto; Vacina fora da geladeira; Planta sem água; Amizade sem cuidado
+mx_estraga_l_p
+>u Planta sem água
+mx_estraga_l_c
+>u Colírio aberto
+mx_estraga_l_a
+>u Amizade sem cuidado
+mx_mancha_roupa
+>u Cera de vela; Leite de bebê; Fralda vazando; Graxa de bicicleta; Tinta de jornal; Roupa colorida soltando tinta; Meia vermelha na máquina
+mx_mancha_roupa_l_c
+>u Cera de vela
+mx_mancha_roupa_l_m
+>u Meia vermelha na máquina
+mx_mancha_roupa_l_g
+>u Graxa de bicicleta
+mx_queima_cozinha
+>u Embalagem no forno; Plástico no micro-ondas; Comida esquecida no forno; Café (borra); Arroz grudado; Feijão no fundo; Leite derramado; Pão na sanduicheira; Biscoito no forno; Peru de Natal
+mx_queima_cozinha_l_p
+>u Plástico no micro-ondas; Pão na sanduicheira; Peru de Natal
+mx_queima_cozinha_l_b
+>u Biscoito no forno
+mx_queima_cozinha_l_c
+>u Comida esquecida no forno; Café (borra)
+mx_amassa
+>u Cabelo (dormiu em cima); Cabelo depois do capacete; Rosto (depois de dormir); Marca do travesseiro; Bexiga murcha; Panela de alumínio; Bandeja de alumínio; Mapa dobrado; Recibo no bolso
+mx_amassa_l_p
+>u Panela de alumínio
+mx_amassa_l_c
+>u Cabelo (dormiu em cima); Cabelo depois do capacete
+mx_amassa_l_b
+>u Bexiga murcha; Bandeja de alumínio
+mx_seca_varal
+>u Bandeira do time; Foto (pra secar); Fotografia revelada; Pimenta (secando); Peixe seco; Guarda-chuva aberto; Roupa de cachorro; Cama de cachorro; Toalha do cachorro
+mx_seca_varal_l_c
+>u Cama de cachorro
+mx_seca_varal_l_b
+>u Bandeira do time
+mx_seca_varal_l2_ca
+>u Cama de cachorro
+mx_suja_facil
+>u Janela do ônibus; Poeira no móvel; Bebedouro do pet; Tigela de ração
+mx_suja_facil_l_t
+>u Tigela de ração
+mx_suja_facil_l_p
+>u Poeira no móvel
+mx_gruda
+>u Pele na cadeira de plástico; Perna no banco do carro; Areia no corpo; Fiapo; Bolinha de papel molhado; Música chiclete; Namorado grudento; Amigo grudento; Pet grudento; Apelido
+mx_gruda_l_a
+>u Areia no corpo; Amigo grudento; Apelido
+mx_gruda_l_p
+>u Pele na cadeira de plástico; Perna no banco do carro; Pet grudento
+mx_gruda_l_b
+>u Bolinha de papel molhado
+mx_espeta
+>u Suéter de lã; Areia quente; Pedrinha no sapato; Chão de brita; Refrigerante (na garganta); Gelo na língua; Teste de glicemia; Dor de lado; Indireta; Comentário maldoso
+mx_espeta_l_a
+>u Areia quente
+mx_espeta_l_c
+>u Chão de brita; Comentário maldoso
+mx_espeta_l_p
+>u Pedrinha no sapato
+mx_encolhe
+>u Lua no céu (ilusão); Sombra ao meio-dia; Dia no inverno; Tamanho da letra; Tamanho da janela; Arquivo zipado; Compressão; Plástico-filme no calor; Garrafa pet no fogo; Isopor na acetona
+mx_encolhe_l_c
+>u Compressão
+mx_encolhe_l_p
+>u Plástico-filme no calor
+mx_mudanca_casa
+>u Horário da mudança; Caixa sem nome; Desapego; Bazar; Lixo acumulado; Comida da geladeira; Academia em casa
+mx_mudanca_casa_l_c
+>u Caixa sem nome; Comida da geladeira
+mx_mudanca_casa_l2_co
+>u Comida da geladeira
+mx_gravidez
+>u Data provável; Ácido fólico; Roupa de gestante; Almofada de amamentação; Travesseiro de gestante; Puerpério; Resguardo; Desejo de picles; Sorvete com pickles; Desejo de madrugada
+mx_gravidez_l_p
+>u Puerpério
+mx_entrevista_emprego
+>u A gente te liga; Branco (esquecer); Mentira no currículo; QI (quem indica); Negociação; Exame admissional
+mx_aposentado
+>u Mandar áudio no WhatsApp; Bom dia no grupo da família; Mandar figurinha; Ver vídeo no YouTube; Colecionar selos; Colecionar moedas; Reclamar do governo; Contar histórias; Tirar cochilo; Tirar soneca depois do almoço
+mx_aposentado_l_c
+>u Colecionar selos; Colecionar moedas; Contar histórias
+mx_primeiro_dia
+>u Brincadeira de apresentação; Conta um fato sobre você; Mesa nova; Chegar cedo demais; Pais na porta; Ser o novato
+mx_primeiro_dia_l_s
+>u Ser o novato
+mx_primeiro_dia_l_c
+>u Conta um fato sobre você; Chegar cedo demais
+mx_tem_motor
+>u Computador (cooler); Celular (vibração); Cortina elétrica
+mx_tem_motor_l_c
+>u Computador (cooler); Celular (vibração); Cortina elétrica
+mx_tem_espelho
+>u Bola de espelho; Globo de espelhos
+mx_tem_espelho_l_b
+>u Bola de espelho
+mx_tem_lamina
+>u Cortador de isopor; Cortador de vidro; Arco de serra; Rolo de fatiar frios; Fatiador de frios; Cortador de batata
+mx_tem_lamina_l_f
+>u Fatiador de frios
+mx_tem_lamina_l_c
+>u Cortador de isopor; Cortador de vidro; Cortador de batata
+mx_tem_lamina_l_a
+>u Arco de serra
+mx_tem_pedal
+>u Bicicleta de entrega; Bicicleta dupla; Bike de estrada; Máquina de pipoca antiga; Bebedouro de pedal; Torneira de pedal; Pia de hospital; Pedal de lixeira
+mx_tem_pedal_l_b
+>u Bicicleta de entrega; Bicicleta dupla; Bike de estrada; Bebedouro de pedal
+mx_tem_pedal_l_p
+>u Pia de hospital; Pedal de lixeira
+mx_tem_pedal_l_m
+>u Máquina de pipoca antiga
+mx_bicho_frio
+>u Carcaju; Pinguim do Batman; Pinguim de Madagascar
+mx_bicho_frio_l_p
+>u Pinguim do Batman; Pinguim de Madagascar
+mx_bicho_deserto
+>u Guanaco; Vicunha; Wile E. Coyote
+mx_bicho_barulho
+>u Cachorro do vizinho
+mx_bicho_barulho_l_c
+>u Cachorro do vizinho
+mx_gesto_mao
+>u Sinal de tempo; Sombra de bichinho; Saudação vulcana; Mão de Cristo; Sinal do Naruto; Jutsu; Kamehameha; Teia do Homem-Aranha; Wakanda Forever
+mx_gesto_mao_l_s
+>u Sinal de tempo; Sombra de bichinho; Saudação vulcana; Sinal do Naruto
+mx_gesto_mao_l_m
+>u Mão de Cristo
+mx_mania
+>u Acumular coisas; Guardar sacolinha; Guardar pote de sorvete; Ver série até tarde; Ver story; Falar gíria; Falar "tipo"; Usar emoji; Repetir roupa; Usar o mesmo copo
+mx_mania_l_a
+>u Acumular coisas
+mx_mania_l_f
+>u Falar gíria; Falar "tipo"
+mx_xadrez
+>u Notação; Clube de xadrez; Xadrez gigante; Xadrez na praça; Xadrez bruxo; Alice através do espelho; Tabuleiro quadriculado; Estampa xadrez; Prisão (ir pro xadrez)
+mx_xadrez_l_c
+>u Clube de xadrez
+mx_baralho
+>u Envido; Carta na manga; Rasgar o baralho; Baralho de Copag; Avô jogando; Cartas colecionáveis
+mx_baralho_l_c
+>u Carta na manga; Cartas colecionáveis
+mx_baralho_l_b
+>u Baralho de Copag
+mx_sinuca
+>u Jogo duplo; Giz azul; Lâmpada pendurada; Luminária de mesa; Jogo de bar
+mx_tabuleiro_pecas
+>u Armas em miniatura; Suspeitos; Ficha de detetive; Peça faltando; Lacre; Expansão; Cartas extras; Fichas de pôquer; Copo de dados; Tapete de jogo
+mx_tabuleiro_pecas_l_t
+>u Tapete de jogo
+mx_tabuleiro_pecas_l_p
+>u Peça faltando
+mx_tabuleiro_pecas_l_c
+>u Cartas extras; Copo de dados
+mx_tabuleiro_pecas_l_e
+>u Expansão
+mx_tabuleiro_pecas_l2_ca
+>u Cartas extras
+mx_ciclismo
+>u Ciclofaixa; Pedal de domingo; Grupo de pedal; Pelotão; Vento contra; Bunda dolorida; Bronzeado de ciclista; Perna raspada
+mx_ciclismo_l_c
+>u Ciclofaixa
+mx_ciclismo_l_b
+>u Bunda dolorida; Bronzeado de ciclista
+mx_ciclismo_l_p
+>u Pedal de domingo; Pelotão; Perna raspada
+mx_eleicao
+>u Marqueteiro; Plebiscito; Referendo; Colégio eleitoral; Republicano; Esquerda; Briga de família; Indeciso; Situação; Barulhinho da urna
+mx_eleicao_l_c
+>u Colégio eleitoral
+mx_eleicao_l_p
+>u Plebiscito
+mx_semana_santa
+>u Sinos; Imagem coberta; Tapete de serragem; Penitência; Filme da Paixão; Ressuscitou
+mx_semana_santa_l_s
+>u Sinos
+mx_semana_santa_l_p
+>u Penitência
+mx_finados
+>u Ceifador; Cachorro xoloitzcuintle
+mx_finados_l_c
+>u Ceifador; Cachorro xoloitzcuintle
+mx_roma_antiga
+>u Vestais; Gauleses; Todos os caminhos levam a Roma
+mx_segunda_guerra
+>u FEB; Pracinhas; Força Expedicionária Brasileira; A cobra vai fumar; Tribunal de Nuremberg; Bandeira em Iwo Jima; Band of Brothers
+mx_segunda_guerra_l_b
+>u Bandeira em Iwo Jima; Band of Brothers
+mx_segunda_guerra_l_p
+>u Pracinhas
+mx_renascimento
+>u Astronomia; Anatomia; Máquina voadora; Cadernos de Leonardo; Polímata; Arte clássica; Antiguidade; Idade Média (fim); Cidades-Estado
+mx_renascimento_l_m
+>u Máquina voadora
+mx_renascimento_l_p
+>u Polímata
+mx_renascimento_l_c
+>u Cadernos de Leonardo; Cidades-Estado
+mx_renascimento_l_a
+>u Astronomia; Anatomia; Arte clássica; Antiguidade
+mx_revolucao_industrial
+>u Apito da fábrica; Capataz; Era Vitoriana; Colonialismo; Exportação
+mx_revolucao_industrial_l_c
+>u Capataz; Colonialismo
+mx_revolucao_industrial_l_e
+>u Era Vitoriana; Exportação
+mx_vikings
+>u Funeral no barco; Funeral de fogo; Pira; Fiorde; Série Vikings; Hagar, o Horrível; Assassin's Creed Valhalla; Minnesota Vikings
+mx_vikings_l_f
+>u Funeral no barco; Funeral de fogo; Fiorde
+mx_pre_historia
+>u Grunhido; Mão na parede; Scrat
+mx_grandes_navegacoes
+>u Naufrágio; Calmaria; Monstro marinho; Mar Tenebroso; Adamastor; Gigante Adamastor; Circum-navegação; Estreito de Magalhães; Corsários
+mx_grandes_navegacoes_l_c
+>u Calmaria; Circum-navegação; Corsários
+mx_revolucao_francesa
+>u Consulado; Esquerda e direita; A Liberdade Guiando o Povo; Feriado nacional da França
+mx_brasil_colonia
+>u Pacto colonial; Abertura dos portos; Reino Unido de Portugal; Grito do Ipiranga; Lampião de óleo; Liteira
+mx_astecas_maias_incas
+>u Lago Titicaca; Iucatã; Belize; Cocar de penas; Máscara de jade; Nahuatl; Quéchua; Apocalypto; O Caminho para El Dorado; A Nova Onda do Imperador
+mx_astecas_maias_incas_l_m
+>u Máscara de jade
+mx_astecas_maias_incas_l_c
+>u Cocar de penas; O Caminho para El Dorado
+mx_astecas_maias_incas_l_a
+>u Apocalypto
+mx_fruta_brasil
+>u Araticum; Buritirana; Bacupari; Uxi; Maracujá-do-mato; Pequiá
+mx_fruta_brasil_l_a
+>u Araticum
+mx_fruta_brasil_l_m
+>u Maracujá-do-mato
+mx_fruta_brasil_l_p
+>u Pequiá
+mx_fruta_brasil_l_b
+>u Buritirana; Bacupari
+mx_neve_tem
+>u Valle Nevado; Farellones; Urubici; Serra Catarinense; Inuit; Cristal de gelo; Estalactite de gelo; Tubo de neve
+mx_neve_tem_l_c
+>u Cristal de gelo
+mx_neve_tem_l_s
+>u Serra Catarinense
+mx_mangue
+>u Mangue beat; Berçário do mar; Viveiro de peixes; Passarela de madeira; Bota de borracha
+mx_mangue_l_m
+>u Mangue beat
+mx_mangue_l_b
+>u Berçário do mar; Bota de borracha
+mx_mangue_l2_ma
+>u Mangue beat
+mx_planta_casa
+>u Dioneia
+mx_fruta_verao
+>u Caipirinha de frutas; Fruta gelada
+mx_autoescola
+>u Encostar no meio-fio; Falta eliminatória; Subir na calçada; Bater o cone; Carro dos pais; Dezoito anos; Motorista novato; Adesivo de novato
+mx_autoescola_l_c
+>u Carro dos pais
+mx_autoescola_l_e
+>u Encostar no meio-fio
+mx_autoescola_l_m
+>u Motorista novato
+mx_buzina
+>u Gado na estrada; Trem passando; Sinal que não abre; Sinal fechando; Passageiro dando palpite; Volta do feriado; Saída da escola; Mãe em fila dupla na escola
+mx_buzina_l_m
+>u Mãe em fila dupla na escola
+mx_carro_quebra
+>u Amassado; Gasolina batizada; Junta do cabeçote; Cabeçote; Homocinética; Cubo de roda; Rato no motor; Cheiro de queimado
+mx_carro_quebra_l_a
+>u Amassado
+mx_carro_quebra_l_c
+>u Cabeçote; Cubo de roda; Cheiro de queimado
+mx_viagem_onibus
+>u Amanhecer; Pescoço doendo; Pernas inchadas; Babar dormindo; Perder a parada; Rodomoça; Viagem de formatura
+mx_viagem_onibus_l_p
+>u Pescoço doendo; Pernas inchadas; Perder a parada
+mx_viagem_onibus_l_b
+>u Babar dormindo
+mx_motoboy
+>u Sexta à noite; Jogo de futebol; Pedido grande; Entrega no portão; Desce aqui
+mx_motoboy_l_p
+>u Pedido grande
+mx_jornal_secao
+>u Errata; Trilha do jornal; Link ao vivo
+mx_jornal_secao_l_e
+>u Errata
+mx_radio
+>u Orson Welles; Top 10; Parada de sucessos; Música de sucesso; CBN; BandNews; Antena 1; Mix FM; Nativa FM; Transamérica
+mx_radio_l_m
+>u Música de sucesso; Mix FM
+mx_radio_l_p
+>u Parada de sucessos
+mx_propaganda
+>u Cientista de jaleco; 9 de cada 10; Música chiclete; Carro na estrada; Estrada vazia; Câmera lenta; Gota caindo; Famoso tomando
+mx_propaganda_l_c
+>u Cientista de jaleco; Carro na estrada; Câmera lenta
+mx_propaganda_l_m
+>u Música chiclete
+mx_canteiro_obra
+>u Fita zebrada; Bom dia, patroa
+mx_canteiro_obra_l_b
+>u Bom dia, patroa
+mx_banca_feira
+>u Deus abençoe; Bom dia, freguesa; Hoje tá barato; É de verdade; Sem agrotóxico; Da roça; Ovo vermelho; Hortaliça
+mx_banca_feira_l_o
+>u Ovo vermelho
+mx_banca_feira_l_d
+>u Deus abençoe; Da roça
+mx_filme_tom_hanks
+>u Asteroid City; Here; Um Holograma para o Rei; The Circle; Salvando o Sr. Banks
+mx_filme_anos70
+>u No Mundo de 2020; Corrida da Morte - Ano 2000; Rollerball; O Homem que Caiu na Terra; Lúcio Flávio, o Passageiro da Agonia; A Dama do Lotação; O Bem Dotado, o Homem de Itu; Toda Nudez Será Castigada; Iracema, uma Transa Amazônica; O Trapalhão nas Minas do Rei Salomão
+mx_filme_anos70_l_t
+>u Toda Nudez Será Castigada; O Trapalhão nas Minas do Rei Salomão
+mx_filme_anos70_l_d
+>u A Dama do Lotação
+mx_filme_anos2010
+>u A Rede Social; Três Anúncios para um Crime; Lady Bird; Manchester à Beira-Mar; O Lado Bom da Vida; Clube de Compras Dallas; Ford vs Ferrari; História de um Casamento; No Limite do Amanhã; Looper
+mx_filme_anos2010_l_c
+>u Clube de Compras Dallas
+mx_filme_anos2010_l_m
+>u Manchester à Beira-Mar
+mx_filme_anos2010_l_t
+>u Três Anúncios para um Crime
+mx_filme_anos2010_l_l
+>u Lady Bird; O Lado Bom da Vida; Looper
+mx_filme_suspense
+>u O Cheiro do Ralo; Abismo do Medo; Triângulo do Medo; O Mestre dos Desejos; Gone Baby Gone; Sobre Meninos e Lobos; O Jogo; Vício Frenético; Sicario; A Caça
+mx_filme_suspense_l_s
+>u Sobre Meninos e Lobos; Sicario
+mx_filme_suspense_l_c
+>u O Cheiro do Ralo; A Caça
+mx_serie_policial
+>u Happy Valley; Shetland; Vera; Unforgotten; Taboo; Ripper Street; The Alienist; Perry Mason; A Teia; O Hipnotizador
+mx_serie_policial_l_s
+>u Shetland
+mx_serie_policial_l_p
+>u Perry Mason
+mx_serie_policial_l_h
+>u Happy Valley; O Hipnotizador
+mx_serie_teen
+>u First Kill; Do Revenge; XO, Kitty; My Life with the Walter Boys; Galera; Teca na TV; Detetives do Prédio Azul; Que Monstro te Mordeu?; Escola de Gênios; Julie e os Fantasmas
+mx_serie_teen_l_g
+>u Galera
+mx_serie_teen_l_d
+>u Do Revenge; Detetives do Prédio Azul
+mx_dorama
+>u Through the Darkness; Military Prosecutor Doberman; Little Women; Daily Dose of Sunshine; Destined with You; Mask Girl; A Killer Paradox; Death's Game; Parasyte: The Grey; Gangnam B-Side
+mx_dorama_l_p
+>u Parasyte: The Grey
+mx_dorama_l_d
+>u Daily Dose of Sunshine; Destined with You; Death's Game
+mx_dorama_l_m
+>u Military Prosecutor Doberman; Mask Girl
+mx_novela_mexicana
+>u La Mujer del Vendaval; Hasta el Fin del Mundo; Antes Muerta que Lichita; La Rosa de Guadalupe; El Señor de los Cielos; Sin Senos No Hay Paraíso; La Reina del Sur; Pasión de Gavilanes; Rosario Tijeras; Señora Acero
+mx_novela_mexicana_l_r
+>u Rosario Tijeras
+mx_novela_mexicana_l_p
+>u Pasión de Gavilanes
+mx_novela_mexicana_l_a
+>u Antes Muerta que Lichita
+mx_livro_stephen_king
+>u Roadwork; Lobos de Calla; A Canção de Susannah; Mago e Vidro; As Terras Devastadas; A Escolha dos Três; O Vento pela Fechadura
+mx_livro_stephen_king_l_c
+>u A Canção de Susannah
+mx_livro_fantasia
+>u Cidade de Bronze; O Priorado da Laranjeira; Sobre Rios e Sereias; Seis de Corvos; Reino de Ladrões; Bartimaeus; Os Filhos de Húrin; Beren e Lúthien; A Queda de Gondolin; O Cavaleiro dos Sete Reinos
+mx_livro_fantasia_l_c
+>u Cidade de Bronze; O Cavaleiro dos Sete Reinos
+mx_livro_ficcao_cientifica
+>u Revelation Space; A Era do Diamante; Accelerando; Exhalation; História da Sua Vida; Leviatã Desperta; Ancillary Justice; A Longa Viagem a um Pequeno Planeta Hostil; A Rainha do Ignoto; O Presidente Negro
+mx_livro_ficcao_cientifica_l_e
+>u A Era do Diamante; Exhalation
+mx_livro_misterio
+>u A Sombra do Vento; Os Crimes ABC; Cormoran Strike; Sobre Meninos e Lobos; O Homem do Terno Marrom; Treze à Mesa; Morte na Mesopotâmia; Encontro com a Morte; Natal de Poirot; Os Elefantes Não Esquecem
+mx_livro_misterio_l_c
+>u Os Crimes ABC; Cormoran Strike
+mx_livro_misterio_l_m
+>u Morte na Mesopotâmia
+mx_livro_misterio_l_s
+>u A Sombra do Vento; Sobre Meninos e Lobos
+mx_livro_jorge_amado
+>u Os Deuses de Casaca; Lição de Botânica; Não Consultes Médico; O Protocolo; A Semana; Bons Dias!; ABC de Castro Alves
+mx_jogador_corinthians
+>u Boselli; Gustagol; Mateus Vital; Cantillo; Matheus Davó; Léo Natel; João Victor; Lucas Piton; Roni; Júnior Moraes
+mx_jogador_corinthians_l_r
+>u Roni
+mx_jogador_corinthians_l_m
+>u Mateus Vital; Matheus Davó
+mx_jogador_corinthians_l_g
+>u Gustagol
+mx_jogador_palmeiras
+>u Patrik; Allione; Leandro Pereira; Cristaldo; Mouche; Rafael Navarro; Atuesta; Merentiel; Jhon Jhon; Luighi
+mx_jogador_palmeiras_l_m
+>u Mouche; Merentiel
+mx_jogador_palmeiras_l_a
+>u Allione; Atuesta
+mx_jogador_palmeiras_l_r
+>u Rafael Navarro
+mx_jogador_palmeiras_l_l
+>u Leandro Pereira; Luighi
+mx_jogador_sao_paulo
+>u Alan Kardec; Centurión; Thiago Mendes; Lucas Pratto; Liziero; Toró; Vitor Bueno; Shaylon; Gabriel Neves; Galoppo
+mx_jogador_sao_paulo_l_l
+>u Lucas Pratto; Liziero
+mx_jogador_sao_paulo_l_c
+>u Centurión
+mx_jogador_sao_paulo_l_a
+>u Alan Kardec
+mx_jogador_real_madrid
+>u Cassano; Van der Vaart; Granero; Callejón; Essien; Illarramendi; Theo Hernández; Mayoral; Odriozola; Fran García
+mx_jogador_real_madrid_l_c
+>u Cassano; Callejón
+mx_jogador_real_madrid_l_m
+>u Mayoral
+mx_jogador_real_madrid_l_g
+>u Granero
+mx_time_inglaterra
+>u Crawley Town; Crawley; Salford; Newport County; Newport; Cheltenham Town; Southend; Macclesfield; Sheffield FC; Old Etonians
+mx_time_inglaterra_l_c
+>u Crawley Town; Crawley; Cheltenham Town
+mx_time_inglaterra_l_s
+>u Salford; Southend; Sheffield FC
+mx_time_italia
+>u Siracusa; Albinoleffe; Portogruaro; Castel di Sangro; Massese; Giana Erminio; Renate; Cavese; Barletta
+mx_time_italia_l_l
+>u Albinoleffe
+mx_time_italia_l_s
+>u Siracusa
+mx_time_italia_l_p
+>u Portogruaro
+mx_time_italia_l_c
+>u Castel di Sangro; Cavese
+mx_time_espanha
+>u Real Unión de Irún; Badajoz; Llagostera; Alcoyano; Unionistas; Antequera; Sant Andreu; Avilés
+mx_time_espanha_l_r
+>u Real Unión de Irún
+mx_time_espanha_l_l
+>u Llagostera; Alcoyano
+mx_jogador_santos
+>u Maurinho; Basílio; Bruno Rodrigo; Montillo; Renato Abreu; Victor Ferraz; Vecchio; Derlis González; Gabriel Pires; Jobson
+mx_jogador_santos_l_r
+>u Renato Abreu
+mx_jogador_santos_l_d
+>u Derlis González
+mx_jogador_santos_l_g
+>u Gabriel Pires
+mx_jogador_santos_l_m
+>u Maurinho; Montillo
+mx_musica_michael_jackson
+>u A Place with No Name; Slave to the Rhythm; Behind the Mask; Hollywood Tonight; Torture; State of Shock
+mx_musica_michael_jackson_l_b
+>u Behind the Mask
+mx_musica_michael_jackson_l_s
+>u Slave to the Rhythm; State of Shock
+mx_musica_queen
+>u Jealousy; Dead on Time; Mr. Bad Guy; The Great Pretender; Living on My Own
+mx_musica_roberto_carlos
+>u O Charme dos Seus Óculos; Negro Gato; Eu Disse Adeus; Tô Chutando Lata; Furdúncio
+mx_musica_roberto_carlos_l_e
+>u Eu Disse Adeus
+mx_musica_roberto_carlos_l_c
+>u O Charme dos Seus Óculos
+mx_jogo_luta
+>u Dead or Alive 6; Smash Bros. Ultimate; Super Smash Bros. Melee; Rivals of Aether; Nickelodeon All-Star Brawl; Fatal Fury: City of the Wolves; 2XKO; Marvel Tokon
+mx_jogo_luta_l_s
+>u Smash Bros. Ultimate; Super Smash Bros. Melee
+mx_jogo_luta_l_m
+>u Marvel Tokon
+mx_jogo_luta_l_d
+>u Dead or Alive 6
+mx_jogo_corrida
+>u Chocobo Racing; Star Wars Episode I: Racer; Excite Truck; Mario Kart: Double Dash!!; Traffic Racer; Road Fighter; Lotus Turbo Challenge; Test Drive Unlimited; Horizon Chase Turbo
+mx_jogo_corrida_l_m
+>u Mario Kart: Double Dash!!
+mx_jogo_corrida_l_c
+>u Chocobo Racing
+mx_jogo_corrida_l_t
+>u Traffic Racer; Test Drive Unlimited
+mx_jogo_corrida_l_r
+>u Road Fighter
+mx_jogo_corrida_l_s
+>u Star Wars Episode I: Racer
+mx_jogo_tiro
+>u Squad; Time Crisis; Virtua Cop; Sniper Elite; Sniper: Ghost Warrior; Enter the Gungeon; Mini Militia; Krunker; Roblox Arsenal; Battlefront
+mx_jogo_tiro_l_b
+>u Battlefront
+mx_jogo_tiro_l_s
+>u Squad; Sniper Elite; Sniper: Ghost Warrior
+mx_jogo_rpg
+>u Honkai: Star Rail; Wuthering Waves; Raid: Shadow Legends; Yakuza: Like a Dragon; Shin Megami Tensei; Disco Elysium; Wasteland; Outer Worlds; Titan Quest; Vampire: The Masquerade – Bloodlines
+mx_jogo_rpg_l_d
+>u Disco Elysium
+mx_jogo_rpg_l_s
+>u Shin Megami Tensei
+mx_pokemon_gen2
+>u Hitmontop; Smoochum; Elekid; Magby; Miltank; Blissey; Larvitar; Pupitar
+mx_pokemon_gen2_l_m
+>u Magby; Miltank
+mx_pokemon_gen2_l_s
+>u Smoochum
+mx_pokemon_gen6
+>u Noibat; Noivern; Zygarde; Diancie; Hoopa; Volcanion
+mx_pokemon_gen7
+>u Poipole; Naganadel; Stakataka; Blacephalon; Zeraora; Meltan; Melmetal
+mx_pokemon_gen7_l_p
+>u Poipole
+mx_pokemon_gen7_l_m
+>u Meltan; Melmetal
+mx_pokemon_gen7_l_s
+>u Stakataka
+mx_pokemon_gen8
+>u Calyrex; Wyrdeer; Kleavor; Ursaluna; Basculegion; Sneasler; Overqwil; Enamorus
+mx_pokemon_gen8_l_s
+>u Sneasler
+mx_pokemon_gen8_l_c
+>u Calyrex
+mx_personagem_attack_titan
+>u Titã Martelo de Guerra; Titã Bocudo; Lobov; Ilse Langnar; Rico Brzenska; Ian Dietrich; Mitabi
+mx_personagem_attack_titan_l_m
+>u Mitabi
+mx_personagem_attack_titan_l_t
+>u Titã Martelo de Guerra; Titã Bocudo
+mx_personagem_death_note_hxh
+>u Heymans Breda; Kain Fuery; Vato Falman; Black Hayate; Kimblee; Marcoh; Xiao Mei; Basque Grand; Denny Brosh; Selim Bradley
+mx_personagem_death_note_hxh_l_k
+>u Kain Fuery; Kimblee
+mx_personagem_death_note_hxh_l_m
+>u Marcoh
+mx_personagem_death_note_hxh_l_s
+>u Selim Bradley
+mx_personagem_sailor_yugioh
+>u Takato; Etemon; Piedmon; Imperialdramon; Gennai
+mx_personagem_sailor_yugioh_l_t
+>u Takato
+mx_personagem_homem_aranha
+>u Herman Schultz; Dmitri Smerdyakov; Mark Raxton; Robbie Robertson; Capitão George Stacy; Yuri Watanabe; Silvermane; Cobra Negra; Ezekiel Sims; Mayday Parker
+mx_personagem_homem_aranha_l_h
+>u Herman Schultz
+mx_personagem_homem_aranha_l_m
+>u Mark Raxton; Mayday Parker
+mx_personagem_homem_aranha_l_s
+>u Silvermane
+mx_personagem_homem_aranha_l_c
+>u Capitão George Stacy; Cobra Negra
+mx_personagem_dreamworks
+>u Makunga; João Trombeta; Papai Urso; Mamãe Urso; Pequeno Urso; Jack e Jill; Jim Lake; Claire Nuñez; Blinky; AAARRRGGHH!!!
+mx_personagem_dreamworks_l_m
+>u Makunga; Mamãe Urso
+mx_personagem_dreamworks_l_c
+>u Claire Nuñez
+mx_personagem_disney_moderno
+>u Tuk Tuk; Boun; Noi; Virana; Druun; Magnífico; Naveen; Mama Odie
+mx_personagem_disney_moderno_l_m
+>u Magnífico; Mama Odie
+mx_personagem_animacao_adulta
+>u Skwisgaar Skwigelf; Pickles; William Murderface; Hollyhock; Sarah Lynn; Herb Kazzaz; Jimmy Pesto; Calvin Fischoeder; Jimmy Jr.; Aunt Gayle
+mx_personagem_animacao_adulta_l_s
+>u Skwisgaar Skwigelf; Sarah Lynn
+mx_personagem_ya
+>u Alec; Caius; Emily Young; Embry Call; Quil Ateara; Paul Lahote; Harry Clearwater; Lauren Mallory; Phil Dwyer; Riley Biers
+mx_personagem_ya_l_c
+>u Caius
+mx_personagem_disney_channel
+>u Jonah Beck; Bex; Frankie; Eliza; Bonzo; Willa; Marnie Piper; Max Goof; Darkwing Duck; Gosalyn
+mx_personagem_disney_channel_l_m
+>u Marnie Piper; Max Goof
+mx_musica_sertaneja
+>u Cê Que Sabe; Meu Desespero; Senha do Celular; Pagode em Brasília; Ronda Gaúcha; Pé de Ipê; O Menino da Gaita; Peão de Boiadeiro; Tô Ligado em Você; Galopeira
+mx_musica_sertaneja_l_p
+>u Pagode em Brasília; Pé de Ipê; Peão de Boiadeiro
+mx_musica_sertaneja_l_c
+>u Cê Que Sabe
+mx_musica_sertaneja_l_s
+>u Senha do Celular
+mx_musica_sertaneja_l_t
+>u Tô Ligado em Você
+mx_musica_funk
+>u Tubarão Te Amo; Lança de Coco; Ai Papai; Vai Ter Que Aguentar; Tá OK; Novinha do Brasil; Paredão Metralhadora; Bota um Funk; Lovezinho
+mx_musica_funk_l_b
+>u Bota um Funk
+mx_musica_funk_l_t
+>u Tubarão Te Amo; Tá OK
+mx_musica_funk_l_p
+>u Paredão Metralhadora
+mx_musica_pagode
+>u Conversa de Botequim; Juízo Final; O Sol Nascerá; Preciso Me Encontrar; Vou Zuar; Resposta ao Tempo; Anel de Bamba; Sonhando Contigo; Tá Vendo Aquela Lua; Se Eu Largar o Freio
+mx_musica_pagode_l_t
+>u Tá Vendo Aquela Lua
+mx_musica_pagode_l_c
+>u Conversa de Botequim
+mx_musica_pagode_l_s
+>u O Sol Nascerá; Sonhando Contigo; Se Eu Largar o Freio
+mx_musica_axe
+>u Saia e Bicicletinha; O Pai Ó; Canto ao Pescador; Bota pra Moer
+mx_musica_axe_l_c
+>u Canto ao Pescador
+mx_musica_disney
+>u Família Madrigal; Un Poco Loco; Filho do Homem; Você Vai Estar no Meu Coração; Real Gone; Life Is a Highway; Nossa Rua; Le Festin; Try Everything
+mx_musica_beyonce
+>u Heated; Church Girl; Plastic Off the Sofa; Summer Renaissance; Energy; Pure/Honey; America Has a Problem
+mx_musica_beyonce_l_s
+>u Summer Renaissance
+mx_musica_rihanna
+>u Wait Your Turn; Same Ol' Mistakes; Consideration; Yeah, I Said It
+mx_musica_lady_gaga
+>u 1000 Doves; Shadow of a Man; How Bad Do U Want Me; Killah; Zombieboy; Vanish Into You; Happy Mistake
+mx_musica_lady_gaga_l_s
+>u Shadow of a Man
+mx_musica_eminem
+>u Gnat; Tone Deaf; Brand New Dance; Rap Boy; Shake That; Hailie's Song; Say Goodbye Hollywood; Square Dance
+mx_musica_eminem_l_s
+>u Shake That; Say Goodbye Hollywood; Square Dance
+mx_musica_coldplay
+>u Moving to Mars; Miracles; Alien Choir; Biutyful; Humankind; People of the Pride; Music of the Spheres
+mx_musica_coldplay_l_a
+>u Alien Choir
+mx_musica_linkin_park
+>u Krwlng; My December; Qwerty; Not Alone; A Light That Never Comes; Darker Than Blood; High Voltage
+mx_musica_ed_sheeran
+>u Remember the Name; Way to Break My Heart; Put It All on Me; Best Part of Me
+mx_musica_ariana_grande
+>u Don't Wanna Break Up Again; Hampstead; Dance to This; Don't Call Me Angel; Monopoly
+mx_musica_justin_bieber
+>u E.T.A.; First Dance; Favorite Girl
+mx_musica_metallica
+>u The Call of Ktulu; The Thing That Should Not Be; Dyers Eve; The Shortest Straw; The Frayed Ends of Sanity; I Disappear; No Leaf Clover
+mx_musica_elvis
+>u I Need Your Love Tonight; Fame and Fortune; I Feel So Bad; Follow That Dream; You Don't Have to Say You Love Me; I Just Can't Help Believin'; Rubberneckin'
+mx_marca_virou_nome
+>u Prestobarba; Zippo; Leite de Rosas; Sapólio
+mx_fundador_religiao
+>u Jan Hus; John Wycliffe; Ulrich Zwingli; John Knox; Thomas Cranmer; Patriarca Bartolomeu; Papa Pio XII; Papa Paulo VI; Papa Gregório Magno; Papa Urbano II
+mx_fundador_religiao_l_j
+>u Jan Hus; John Wycliffe; John Knox
+mx_fundador_religiao_l_p
+>u Patriarca Bartolomeu; Papa Pio XII; Papa Paulo VI; Papa Gregório Magno; Papa Urbano II
+mx_fundador_religiao_l2_pa
+>u Patriarca Bartolomeu; Papa Pio XII; Papa Paulo VI; Papa Gregório Magno; Papa Urbano II
+mx_jogador_atletico_mg
+>u Zé Welison; Gustavo Blanco; Valdívia; Marlone; Hyuri; Sherman Cárdenas; Ademir; Fábio Gomes; Ruan Tressoldi; Vitor Mendes
+mx_jogador_atletico_mg_l_r
+>u Ruan Tressoldi
+mx_personagem_bleach
+>u Liltotto Lamperd; Meninas McAllon; Mask De Masculine; Cang Du; BG9; Ichibe Hyosube; Senjumaru Shutara; Kirio Hikifune; Oetsu Nimaiya; Tenjiro Kirinji
+mx_personagem_bleach_l_k
+>u Kirio Hikifune
+mx_personagem_bleach_l_s
+>u Senjumaru Shutara
+mx_personagem_bleach_l_m
+>u Meninas McAllon; Mask De Masculine
+mx_campeao_copa_br
+>u Gilmar Rinaldi
+mx_livro_juvenil
+>u A Batalha do Labirinto; O Último Olimpiano; Harry Potter e a Câmara Secreta; Fronteiras do Universo; Alex Rider; Ponte para Terabítia; Sangue de Tinta; Morte de Tinta
+mx_livro_juvenil_l_h
+>u Harry Potter e a Câmara Secreta
+mx_livro_juvenil_l_m
+>u Morte de Tinta
+mx_personagem_fairy_tail
+>u Orga Nanagear; Jenny Realight; Hibiki Lates; Ren Akatsuki; Eve Tearm; Bacchus; Kurohebi; Doranbolt; Lahar; Gran Doma
+mx_personagem_fairy_tail_l_l
+>u Lahar
+mx_personagem_anime_novo
+>u Flamme; Serie; Übel; Denken; Wirbel; Methode; Sein; Lawine; Kanne; Lord Graf Granat
+mx_personagem_anime_novo_l_l
+>u Lawine; Lord Graf Granat
+mx_personagem_anime_novo_l_k
+>u Kanne
+mx_personagem_anime_novo_l_s
+>u Serie; Sein
+mx_personagem_anime_90
+>u Kensuke Aida; Hikari Horaki; Pen Pen; Mari Makinami; Yui Ikari; Maya Ibuki; Makoto Hyuga; Shigeru Aoba; Eva-01
+mx_personagem_anime_90_l_k
+>u Kensuke Aida
+mx_personagem_anime_90_l_s
+>u Shigeru Aoba
+mx_personagem_anime_90_l_m
+>u Mari Makinami; Maya Ibuki; Makoto Hyuga
+mx_personagem_series_2000
+>u Jenna Sommers; Kai Parker; Vicki Donovan; Qetsiyah; Marcel Gerard; Davina Claire; Freya Mikaelson; Vincent Griffith; Josh Rosza; Camille O'Connell
+mx_personagem_series_2000_l_m
+>u Marcel Gerard
+mx_personagem_series_2000_l_d
+>u Davina Claire
+mx_personagem_series_2000_l_j
+>u Jenna Sommers; Josh Rosza
+mx_personagem_series_2000_l_c
+>u Camille O'Connell
+mx_musica_br_anos80
+>u Nega do Cabelo Duro; Uma Barata Chamada Kafka; Brincar de Índio; Doce Mel; Amante Profissional; Garota Dourada; Lágrimas e Chuva; Eu Não Matei Joana D'Arc; Rock da Cachorra; Alô Alô Marciano
+mx_musica_br_anos80_l_a
+>u Amante Profissional; Alô Alô Marciano
+mx_musica_br_anos2000
+>u Me Adora; Na Sua Estante; Até Quando?; Vida Loka; Toca Raul; Luz da Lua; Amo Noite e Dia; Dois Corações; Reggae Power; Pequeno Imprevisto
+mx_musica_br_anos2000_l_d
+>u Dois Corações
+mx_musica_br_anos2000_l_a
+>u Até Quando?; Amo Noite e Dia
+mx_musica_br_anos2000_l_p
+>u Pequeno Imprevisto
+mx_personagem_quadrinho_europeu
+>u Brucutu; Steve Canyon; O Mago de Id; Mooch; Mr. Natural; Benoît Brisefer; Peewit; Johan e Peewit; Bécassine; Brasinha
+mx_personagem_quadrinho_europeu_l_p
+>u Peewit
+mx_personagem_quadrinho_europeu_l_s
+>u Steve Canyon
+mx_personagem_meninas_desenho
+>u Diaspro; Saladin; Politea; Selina; Tritannus; Gantlos; Ogron; Duman; Anagan; Susan Vandom
+mx_personagem_meninas_desenho_l_s
+>u Saladin; Selina; Susan Vandom
+mx_musica_legiao
+>u Sete Cidades; Os Barcos; Dado Viciado; Marcianos Invadem a Terra; Depois do Começo; Montanha Mágica
+mx_musica_legiao_l_m
+>u Marcianos Invadem a Terra; Montanha Mágica
+mx_musica_raul_seixas
+>u Banquete de Lixo; Ângela; Movido a Álcool; Tu És o MDC da Minha Vida
+mx_musica_raul_seixas_l_m
+>u Movido a Álcool
+mx_musica_caetano_gil
+>u Pela Internet; Parabolicamará; Barra 69; Um Índio; Beleza Pura; Nosso Estranho Amor; Lua e Estrela
+mx_musica_chico_djavan
+>u Valsinha; Retrato em Branco e Preto; A Rita; Morena de Angola; Biscate; Leite Derramado; Essa Moça Tá Diferente; Sem Fantasia; Trocando em Miúdos
+mx_musica_skank_paralamas
+>u Te Levar; O Coro Vai Comê!; Como Tudo Deve Ser; Not Surprised; Gimme o Anel; Sino Dourado; Longe de Você; Cê Diz
+mx_musica_skank_paralamas_l_s
+>u Sino Dourado
+mx_musica_skank_paralamas_l_t
+>u Te Levar
+mx_musica_skank_paralamas_l_c
+>u O Coro Vai Comê!; Como Tudo Deve Ser; Cê Diz
+mx_musica_madonna_britney
+>u Break the Ice; If U Seek Amy; 3; Hold It Against Me; Ooh La La; Make Me; Slumber Party; Hold Me Closer; Mind Your Business; Outrageous
+mx_musica_madonna_britney_l_b
+>u Break the Ice
+mx_musica_stones_zeppelin
+>u Bron-Y-Aur Stomp; Your Time Is Gonna Come; Living Loving Maid; Hey Hey What Can I Do; Nobody's Fault but Mine; Ten Years Gone; The Battle of Evermore; Dancing Days; Custard Pie; In My Time of Dying
+mx_musica_u2_bonjovi
+>u Thank You for Loving Me; Misunderstood; Who Says You Can't Go Home; Welcome to Wherever You Are; (You Want to) Make a Memory; Lost Highway; We Weren't Born to Follow; Because We Can; Never Say Goodbye; I'll Sleep When I'm Dead
+mx_musica_u2_bonjovi_l_w
+>u Who Says You Can't Go Home; Welcome to Wherever You Are; We Weren't Born to Follow
+mx_musica_u2_bonjovi_l_b
+>u Because We Can
+mx_musica_guns_nirvana
+>u Oceans; Garden; Porch; Once; I Am Mine; World Wide Suicide; Dance of the Clairvoyants; Light Years; State of Love and Trust; Release
+mx_musica_guns_nirvana_l_s
+>u State of Love and Trust
+mx_musica_guns_nirvana_l_d
+>u Dance of the Clairvoyants
+mx_time_alemanha_franca
+>u Niort; Sète; Matra Racing; Istres; Arles-Avignon; Rodez; Annecy; Quevilly; Martigues
+mx_time_sul_sudeste_menor
+>u Matonense; Desportivo Brasil; Santacruzense; Batatais; Saltense; Itapirense; Atibaia; São Carlos; São Carlense; Radium
+cu_sagas
+>u Fúria de Titãs; Pequenos Espiões; Olha Quem Está Falando; Querida, Encolhi as Crianças; Knives Out; Sicario; O Protetor; Jack Reacher; Jack Ryan; Trilogia Cornetto
+cu_sagas_l_s
+>u Sicario
+cu_sagas_l_t
+>u Trilogia Cornetto
+cu_sagas_l_p
+>u Pequenos Espiões; O Protetor
+gk_minecraft
+>u Pederneira; Totem da imortalidade; Estrela do Nether; Ovo de dragão; Cristal do End; Bola de slime; Vara de blaze; Lágrima de ghast; Torta de abóbora; Kelp
+gk_minecraft_l_c
+>u Cristal do End
+gk_minecraft_l_e
+>u Estrela do Nether
+gk_minecraft_l_p
+>u Pederneira
+gk_minecraft_l_t
+>u Totem da imortalidade; Torta de abóbora
+gk_minecraft_l_l
+>u Lágrima de ghast
+gk_minecraft_l_b
+>u Bola de slime
+ci_invencoes
+>u DNA recombinante; Fertilizante; Fonógrafo
+ci_cientistas
+>u Alfred Wallace; Tim Berners-Lee; Karl Benz; Rudolf Diesel; Samuel Morse; Irmãos Lumière; George Washington Carver; Mário Schenberg; Bartolomeu de Gusmão; Padre Landell de Moura
+ci_cientistas_l_a
+>u Alfred Wallace
+ci_cientistas_l_r
+>u Rudolf Diesel
+ci_metais
+>u Tálio; Tório; Neodímio; Lantânio; Cério; Európio; Frâncio
+ci_metais_l_c
+>u Cério
+ge_turismobr
+>u Abismo Anhumas; Buraco das Araras; Estrada Real; Urubici; Poço Azul; Vale do Capão; Mucugê; Península de Maraú; Boipeba; Caraíva
+ge_turismobr_l_c
+>u Caraíva
+ge_turismobr_l_p
+>u Poço Azul; Península de Maraú
+ge_turismobr_l_a
+>u Abismo Anhumas
+ge_turismobr_l_b
+>u Buraco das Araras; Boipeba
+ge_turismobr_l_m
+>u Mucugê
+ge_turismobr_l2_ca
+>u Caraíva
+ge_mares
+>u Golfo do Panamá; Golfo de Guayaquil; Golfo de Paria; Baía de Fundy; Baía de Chesapeake; Baía de São Francisco; Baía de Tóquio; Baía de Ha Long
+ge_mares_l_g
+>u Golfo do Panamá; Golfo de Guayaquil; Golfo de Paria
+ge_mares_l_b
+>u Baía de Fundy; Baía de Chesapeake; Baía de São Francisco; Baía de Tóquio; Baía de Ha Long
+ge_mares_l2_go
+>u Golfo do Panamá; Golfo de Guayaquil; Golfo de Paria
+am_materia
+>u Quiropraxia
+am_hobby
+>u Topiaria; Kintsugi
+am_hobby_l_t
+>u Topiaria
+am_lugar
+>u Serpentário
+am_lugar_l_s
+>u Serpentário
+am_estilomusical
+>u Modinha
+am_estilomusical_l_m
+>u Modinha
+am_natureza
+>u Brocken
+am_data
+>u Candelária
+am_pais
+>u São Vicente e Granadinas; Brunei; Turcomenistão; Burundi; Butão; Tuvalu
+am_pais_l_b
+>u Brunei; Butão; Burundi
+am_pais_l_s
+>u São Vicente e Granadinas
+am_pais_l_t
+>u Turcomenistão; Tuvalu
+am_animal
+>u Rato-toupeira-pelado; Hirax; Formiga-bala; Niala; Marabu; Lobo-marinho; Homotherium; Xenosmilus; Arapapá; Sável; Tarsier; Quoll; Solenodonte; Colugo; Babirussa; Gerenuk; Numbat; Abetarda; Papa-capim; Choquinha; Udu-de-coroa-azul; Corocoró; Jaó; Galo-de-campina; Celacanto; Peixe-diabo; Peixe-bolha; Peixe-remo; Coió; Peixe-mão; Peixe-víbora; Bodião; Peixe-cirurgião; Grilo-toupeira; Bicho-folha; Psocóptero; Mosca-escorpião; Vespa-mandarina; Macaco-narigudo; Salamandra-gigante
+am_animal_l_c
+>u Colugo; Choquinha; Corocoró; Celacanto; Coió
+am_animal_l_g
+>u Gerenuk; Galo-de-campina; Grilo-toupeira
+am_animal_l_v
+>u Vespa-mandarina
+am_animal_l_l
+>u Lobo-marinho
+am_animal_l_m
+>u Mosca-escorpião; Macaco-narigudo; Marabu
+am_animal_l_p
+>u Papa-capim; Peixe-diabo; Peixe-bolha; Peixe-remo; Peixe-mão; Peixe-víbora; Peixe-cirurgião; Psocóptero
+am_animal_l_t
+>u Tarsier
+am_animal_l_u
+>u Udu-de-coroa-azul
+am_animal_l_s
+>u Solenodonte; Salamandra-gigante
+am_animal_l_j
+>u Jaó
+am_animal_l_b
+>u Babirussa; Bodião; Bicho-folha
+am_animal_l_f
+>u Formiga-bala
+am_animal_l_a
+>u Abetarda
+am_animal_l_r
+>u Rato-toupeira-pelado
+am_animal_l2_ga
+>u Galo-de-campina
+am_animal_l2_ma
+>u Macaco-narigudo; Marabu
+am_animal_l2_pe
+>u Peixe-diabo; Peixe-bolha; Peixe-remo; Peixe-mão; Peixe-víbora; Peixe-cirurgião
+am_animal_l2_pa
+>u Papa-capim
+am_animal_l2_co
+>u Colugo; Corocoró; Coió
+am_animal_l2_sa
+>u Salamandra-gigante
+am_animal_l2_ta
+>u Tarsier
+am_animal_l2_ja
+>u Jaó
+am_animal_l2_ba
+>u Babirussa
+am_animal_l2_mo
+>u Mosca-escorpião
+am_animal_l2_ra
+>u Rato-toupeira-pelado
+am_comida
+>u Halo-halo; Bolo de noiva pernambucano; Bolo de goma; Amatriciana; Cecina; Huitlacoche; Tepache; Kazandibi; Sável; Quiabada; Frigideira de siri; Arroz de hauçá; Carne de onça; Arumbé; Kibe cru; Tijolinho; Durião; Fruta-milagrosa; Mão-de-buda; Akebia; Bilimbi; Cupuí; Santol; Yacon; Salsifi; Tupinambo; Rutabaga; Crosne; Mizuna; Romanesco; Azedinha; Capuchinha; Piadina; Zabaione; Sfogliatella; Puttanesca; Lampredotto; Pani ca meusa; Cappon magro; Bollito misto
+am_comida_l_a
+>u Arroz de hauçá; Arumbé; Akebia; Azedinha; Amatriciana
+am_comida_l_f
+>u Frigideira de siri; Fruta-milagrosa
+am_comida_l_m
+>u Mão-de-buda; Mizuna
+am_comida_l_p
+>u Piadina; Puttanesca; Pani ca meusa
+am_comida_l_h
+>u Halo-halo; Huitlacoche
+am_comida_l_b
+>u Bolo de noiva pernambucano; Bolo de goma; Bilimbi; Bollito misto
+am_comida_l_c
+>u Carne de onça; Cupuí; Crosne; Capuchinha; Cappon magro; Cecina
+am_comida_l_s
+>u Santol; Salsifi; Sfogliatella; Sável
+am_comida_l_l
+>u Lampredotto
+am_comida_l_k
+>u Kibe cru; Kazandibi
+am_comida_l_q
+>u Quiabada
+am_comida_l_t
+>u Tijolinho; Tupinambo; Tepache
+am_comida_l_r
+>u Rutabaga; Romanesco
+am_comida_l_d
+>u Durião
+am_comida_l2_ar
+>u Arroz de hauçá; Arumbé
+am_comida_l2_ma
+>u Mão-de-buda
+am_comida_l2_pi
+>u Piadina
+am_comida_l2_ca
+>u Carne de onça; Capuchinha; Cappon magro
+am_comida_l2_fr
+>u Frigideira de siri; Fruta-milagrosa
+am_comida_l2_pa
+>u Pani ca meusa
+am_comida_l2_bo
+>u Bolo de noiva pernambucano; Bolo de goma; Bollito misto
+am_comida_l2_sa
+>u Santol; Salsifi; Sável
+am_comida_l2_la
+>u Lampredotto
+am_comida_l2_qu
+>u Quiabada
+am_comida_l2_bi
+>u Bilimbi
+am_comida_l2_cr
+>u Crosne
+am_comida_l2_mi
+>u Mizuna
+am_comida_l2_ro
+>u Romanesco
+am_filme
+>u Pérfida
+am_filme_l_p
+>u Pérfida
+am_persdesenho
+>u K-9; Buddy; Egghead; Squiddly Diddly; Mrs. Tentacles; Stanley SquarePants; Totoro (Toy Story 3); Peas-in-a-Pod; Thelonious; Lou; Hugo Simpson; Frank Grimes; Porco-Aranha; Papa-Capim; Alminha; Marcelinho; Zé da Roça; Seu Cebola; Chernabog; Príncipe John; Sr. Mcleach; Gine; Tora; Fasha; Pakkun; Manda; Hagoromo; Ashura; Paulie; Kokoro; Pandaman; Gonbe; Chimney; Mr. 5; Miss Valentine; Lemonhope; Choose Goose; Starchy; Hama; Hei Bai
+am_persdesenho_l_m
+>u Mrs. Tentacles; Marcelinho; Manda; Mr. 5; Miss Valentine
+am_persdesenho_l_p
+>u Peas-in-a-Pod; Porco-Aranha; Papa-Capim; Príncipe John; Pakkun; Paulie; Pandaman
+am_persdesenho_l_b
+>u Buddy
+am_persdesenho_l_s
+>u Squiddly Diddly; Stanley SquarePants; Seu Cebola; Sr. Mcleach; Starchy
+am_persdesenho_l_t
+>u Totoro (Toy Story 3); Thelonious; Tora
+am_persdesenho_l_g
+>u Gine; Gonbe
+am_persdesenho_l_h
+>u Hugo Simpson; Hagoromo; Hama; Hei Bai
+am_persdesenho_l_e
+>u Egghead
+am_persdesenho_l_c
+>u Chernabog; Chimney; Choose Goose
+am_persdesenho_l_z
+>u Zé da Roça
+am_persdesenho_l_f
+>u Frank Grimes; Fasha
+am_persdesenho_l_l
+>u Lou; Lemonhope
+am_persdesenho_l_a
+>u Alminha; Ashura
+am_persdesenho_l_k
+>u K-9; Kokoro
+am_persdesenho_l2_mi
+>u Miss Valentine
+am_persdesenho_l2_pa
+>u Papa-Capim; Pakkun; Paulie; Pandaman
+am_persdesenho_l2_pe
+>u Peas-in-a-Pod
+am_persdesenho_l2_go
+>u Gonbe
+am_persdesenho_l2_bu
+>u Buddy
+am_persdesenho_l2_fr
+>u Frank Grimes
+am_persdesenho_l2_ma
+>u Marcelinho; Manda
+am_persdesenho_l2_ch
+>u Chernabog; Chimney; Choose Goose
+am_persdesenho_l2_lo
+>u Lou
+am_persdesenho_l2_pr
+>u Príncipe John
+am_persdesenho_l2_se
+>u Seu Cebola
+am_persdesenho_l2_ha
+>u Hagoromo; Hama
+am_persgame
+>u Pecharunt; Tatanga; Ori; Sir Daniel Fortesque; Abe (Oddworld); Stanley; Orbulon; Dribble e Spitz; Candy Kong; Wrinkly Kong; Kiddy Kong; Smoke; Meat; Shujinko; Hakan; El Fuerte; Rhydon; Tangela; Omastar; Kabutops; Farfetch'd; Jirachi; Regice; Registeel; Terrakion
+am_persgame_l_m
+>u Meat
+am_persgame_l_p
+>u Pecharunt
+am_persgame_l_d
+>u Dribble e Spitz
+am_persgame_l_t
+>u Tatanga; Tangela; Terrakion
+am_persgame_l_w
+>u Wrinkly Kong
+am_persgame_l_s
+>u Sir Daniel Fortesque; Stanley; Smoke; Shujinko
+am_persgame_l_k
+>u Kiddy Kong; Kabutops
+am_persgame_l_r
+>u Rhydon; Regice; Registeel
+am_persgame_l_c
+>u Candy Kong
+am_persgame_l_j
+>u Jirachi
+am_persgame_l_e
+>u El Fuerte
+am_persgame_l_a
+>u Abe (Oddworld)
+am_persgame_l_f
+>u Farfetch'd
+am_persgame_l_o
+>u Ori; Orbulon; Omastar
+am_persgame_l2_sh
+>u Shujinko
+am_persgame_l2_ka
+>u Kabutops
+am_persgame_l2_me
+>u Meat
+am_persgame_l2_ca
+>u Candy Kong
+am_musico
+>u Phil Anselmo; Taboo; Paul Di'Anno; Jon Anderson; Sister Rosetta Tharpe; Jackie Evancho; Ian Stewart; Joey Tempest; Deep Forest; Dexys Midnight Runners; Firelight; Funkadelic; C+C Music Factory; Philippe Seabra; Genésio Arruda; Gilsinho; Luiz Carlos; Daniel Bueno; Leandro Rodrigues
+am_musico_l_c
+>u C+C Music Factory
+am_musico_l_g
+>u Genésio Arruda; Gilsinho
+am_musico_l_d
+>u Deep Forest; Dexys Midnight Runners; Daniel Bueno
+am_musico_l_l
+>u Luiz Carlos; Leandro Rodrigues
+am_musico_l_p
+>u Phil Anselmo; Paul Di'Anno; Philippe Seabra
+am_musico_l_t
+>u Taboo
+am_musico_l_j
+>u Jon Anderson; Jackie Evancho; Joey Tempest
+am_musico_l_f
+>u Firelight; Funkadelic
+am_musico_l_s
+>u Sister Rosetta Tharpe
+am_musico_l_i
+>u Ian Stewart
+am_musico_l2_le
+>u Leandro Rodrigues
+am_musico_l2_pa
+>u Paul Di'Anno
+am_musico_l2_lu
+>u Luiz Carlos
+am_musico_l2_jo
+>u Jon Anderson; Joey Tempest
+am_musico_l2_ta
+>u Taboo
+am_musico_l2_si
+>u Sister Rosetta Tharpe
+am_musico_l2_de
+>u Deep Forest; Dexys Midnight Runners
+am_musico_l2_da
+>u Daniel Bueno
+am_musico_l2_ja
+>u Jackie Evancho
+am_marca
+>u Siberian; Rosa Chá; Opera Rock; Patchi; ZAZ; Wartburg; Tucker; Duesenberg; Cord; Nash; AMC; Facel Vega; Talbot; Panhard; Matra; Borgward; NSU; Horch; De Tomaso; Bizzarrini; Autobianchi; Innocenti; Hillman; Sunbeam; Reliant; Mosler; Fisker; Aptera; Santa Matilde; Envemo; Hofstetter; Amoritz GT; Obvio; Scion; Iódice; Huis Clos; Spezzato; Highstil; Gonew; Mitre
+am_marca_l_c
+>u Cord
+am_marca_l_n
+>u Nash; NSU
+am_marca_l_a
+>u AMC; Autobianchi; Aptera; Amoritz GT
+am_marca_l_s
+>u Sunbeam; Santa Matilde; Scion; Siberian; Spezzato
+am_marca_l_m
+>u Matra; Mosler; Mitre
+am_marca_l_g
+>u Gonew
+am_marca_l_p
+>u Panhard; Patchi
+am_marca_l_f
+>u Facel Vega; Fisker
+am_marca_l_t
+>u Tucker; Talbot
+am_marca_l_h
+>u Horch; Hillman; Hofstetter; Huis Clos; Highstil
+am_marca_l_o
+>u Obvio; Opera Rock
+am_marca_l_b
+>u Borgward; Bizzarrini
+am_marca_l_e
+>u Envemo
+am_marca_l_d
+>u Duesenberg; De Tomaso
+am_marca_l_i
+>u Innocenti; Iódice
+am_marca_l_w
+>u Wartburg
+am_marca_l_r
+>u Reliant; Rosa Chá
+am_marca_l2_co
+>u Cord
+am_marca_l2_sa
+>u Santa Matilde
+am_marca_l2_go
+>u Gonew
+am_marca_l2_ho
+>u Horch; Hofstetter
+am_marca_l2_mi
+>u Mitre
+am_marca_l2_mo
+>u Mosler
+am_marca_l2_sp
+>u Spezzato
+am_marca_l2_su
+>u Sunbeam
+am_marca_l2_bo
+>u Borgward
+am_marca_l2_am
+>u AMC; Amoritz GT
+am_marca_l2_in
+>u Innocenti
+am_marca_l2_re
+>u Reliant
+am_marca_l2_pa
+>u Panhard; Patchi
+am_marca_l2_ma
+>u Matra
+am_marca_l2_ta
+>u Talbot
+am_marca_l2_de
+>u De Tomaso
+am_cidade
+>u Saint-Pierre; Zhangjiajie; Edessa; Bhuj; Ube; Bundaberg
+am_cidade_l_b
+>u Bhuj; Bundaberg
+am_cidade_l_s
+>u Saint-Pierre
+am_cidade_l_e
+>u Edessa
+am_cidade_l2_sa
+>u Saint-Pierre
+am_esportista
+>u Brian Scalabrine; Kenny Anderson; Sárosi; Nordahl; Liedholm; Monti; Labruna; Pedernera; Erico; Douglas Vieira; Alex Garcia; Giuseppe Farina; Mike Hawthorn; Phil Hill; Jean-Pierre Jarier; Willy Mairesse; Lucien Bianchi; Conny Andersson; Kunimitsu Takahashi; Stefan Bellof; Karl Kling; Helmuth Koinigg; Ricardo Rosset; Gunnar Nilsson; Giancarlo Baghetti; Luigi Musso; Mauro Baldi; Rafael Câmara; Bruno Giacomelli; A. J. Foyt; George Abecassis; Tomáš Enge; Susie Wolff; Vittorio Brambilla; Teo Fabi; Jackie Oliver; Pierre Levegh; Eugenio Castellotti; Reg Parnell; Bobby Unser
+am_esportista_l_p
+>u Pedernera; Phil Hill
+am_esportista_l_n
+>u Nordahl
+am_esportista_l_g
+>u Giuseppe Farina
+am_esportista_l_m
+>u Monti; Mike Hawthorn
+am_esportista_l_l
+>u Liedholm; Labruna
+am_esportista_l_a
+>u Alex Garcia
+am_esportista_l_d
+>u Douglas Vieira
+am_esportista_l_s
+>u Sárosi
+am_esportista_l_e
+>u Erico
+am_esportista_l2_pe
+>u Pedernera
+am_esportista_l2_la
+>u Labruna
+am_esportista_l2_mi
+>u Mike Hawthorn
+am_esportista_l2_al
+>u Alex Garcia
+am_esportista_l2_gi
+>u Giuseppe Farina
+am_persfilme
+>u Mojo; Squirrel Girl; Questão; Booster Gold; Vixen; Banshee; Dazzler; Ignoto Peverell; Lalau Shunpike; Marieta Edgecombe; Dilys Derwent; Yaddle; Even Piell; Oola; 4-LOM; Tripa Seca; Racha Cuca; Super Sam; Stephanie Schiffer; Bruce Lowe; Arnim Zola; Calendar Man; Edd Doloroso; Yoren; Hizdahr zo Loraq; Qhorin Meia-Mão; Ori; Hama; Ufthak; Old Man Willow; Ioreth; Tortuga; Jeff (Better Call Saul); Rickard Karstark; Doris Driscoll
+am_persfilme_l_h
+>u Hizdahr zo Loraq; Hama
+am_persfilme_l_b
+>u Booster Gold; Banshee; Bruce Lowe
+am_persfilme_l_s
+>u Squirrel Girl; Super Sam; Stephanie Schiffer
+am_persfilme_l_m
+>u Marieta Edgecombe; Mojo
+am_persfilme_l_c
+>u Calendar Man
+am_persfilme_l_t
+>u Tripa Seca; Tortuga
+am_persfilme_l_r
+>u Racha Cuca
+am_persfilme_l_v
+>u Vixen
+am_persfilme_l_d
+>u Dazzler; Dilys Derwent
+am_persfilme_l_l
+>u Lalau Shunpike
+am_persfilme_l_q
+>u Questão; Qhorin Meia-Mão
+am_persfilme_l_a
+>u Arnim Zola
+am_persfilme_l_j
+>u Jeff (Better Call Saul)
+am_persfilme_l_o
+>u Oola; Ori; Old Man Willow
+am_persfilme_l_e
+>u Even Piell; Edd Doloroso
+am_persfilme_l2_ba
+>u Banshee
+am_persfilme_l2_ca
+>u Calendar Man
+am_persfilme_l2_da
+>u Dazzler
+am_persfilme_l2_bo
+>u Booster Gold
+am_persfilme_l2_mo
+>u Mojo
+am_persfilme_l2_ma
+>u Marieta Edgecombe
+am_persfilme_l2_ar
+>u Arnim Zola
+am_deus
+>u Proteu; Febe; Métis; Ilítia; Zelo; Aergia; Lete; Elpis; Bona Dea; Egéria; Picus; Angerona; Larunda
+am_deus_l_l
+>u Lete; Larunda
+am_deus_l_p
+>u Proteu; Picus
+am_deus_l_a
+>u Aergia; Angerona
+am_deus_l_m
+>u Métis
+am_deus_l_i
+>u Ilítia
+am_deus_l_f
+>u Febe
+am_deus_l_b
+>u Bona Dea
+am_deus_l_e
+>u Elpis; Egéria
+am_casa
+>u Sorveteira; Moka; Zester; Pão-duro (espátula); Descaroçador; Sous-vide; Ralador microplane; Pinça de confeitar; Válvula Hydra; Espelho de aumento; Protetor de colchão; Saia de cama; Camiseiro; Sapateira de porta; Repelente de tomada; Apanhador de sonhos; Máquina de algodão-doce; Chocolateira; Seladora a vácuo; Fondue elétrico; Crepeira; Waffleira; Mezanino; Saleta; Desvão
+am_casa_l_f
+>u Fondue elétrico
+am_casa_l_s
+>u Sorveteira; Sous-vide; Saia de cama; Sapateira de porta; Seladora a vácuo; Saleta
+am_casa_l_c
+>u Camiseiro; Chocolateira; Crepeira
+am_casa_l_m
+>u Moka; Máquina de algodão-doce; Mezanino
+am_casa_l_p
+>u Pão-duro (espátula); Pinça de confeitar; Protetor de colchão
+am_casa_l_a
+>u Apanhador de sonhos
+am_casa_l_e
+>u Espelho de aumento
+am_casa_l_v
+>u Válvula Hydra
+am_casa_l_r
+>u Ralador microplane; Repelente de tomada
+am_casa_l_d
+>u Descaroçador; Desvão
+am_casa_l2_ca
+>u Camiseiro
+am_casa_l2_ch
+>u Chocolateira
+am_casa_l2_es
+>u Espelho de aumento
+am_casa_l2_pi
+>u Pinça de confeitar
+am_casa_l2_pa
+>u Pão-duro (espátula)
+am_casa_l2_ma
+>u Máquina de algodão-doce
+am_casa_l2_sa
+>u Saia de cama; Sapateira de porta; Saleta
+am_casa_l2_de
+>u Descaroçador; Desvão
+am_turistico
+>u Hallstatt; Kotor; Skellig Michael; Sigiriya; Lalibela; Djenné; Rila; Ponte Mostar; Plitvice; Giant's Causeway; Carrick-a-Rede; Eilean Donan; Kinderdijk; Sanssouci; Wartburg; Bamberg; Naqsh-e Jahan; Mohenjo-daro; Wat Arun; Wat Rong Khun; Jiuzhaigou; Zhangjiajie; Rock of Cashel; Chand Baori; Rani ki Vav
+am_turistico_l_e
+>u Eilean Donan
+am_turistico_l_c
+>u Carrick-a-Rede; Chand Baori
+am_turistico_l_b
+>u Bamberg
+am_turistico_l_p
+>u Ponte Mostar; Plitvice
+am_turistico_l_m
+>u Mohenjo-daro
+am_turistico_l_g
+>u Giant's Causeway
+am_turistico_l_s
+>u Skellig Michael; Sanssouci; Sigiriya
+am_turistico_l_l
+>u Lalibela
+am_turistico_l_j
+>u Jiuzhaigou
+am_turistico_l_h
+>u Hallstatt
+am_turistico_l_d
+>u Djenné
+am_turistico_l_r
+>u Rila; Rock of Cashel; Rani ki Vav
+am_turistico_l2_ca
+>u Carrick-a-Rede
+am_turistico_l2_sa
+>u Sanssouci
+am_turistico_l2_ch
+>u Chand Baori
+am_turistico_l2_ba
+>u Bamberg
+am_turistico_l2_po
+>u Ponte Mostar
+am_turistico_l2_mo
+>u Mohenjo-daro
+am_bebida
+>u Kvass; Tepache; Baijiu; Makgeolli; Pálinka; Slivovitz; Aquavit; Charrua; Guaraná Fys; Guaraná Tropical; Guaraná Champagne; Guaraná Mineiro; Guaraná Piracaia; Coca-Cola Life
+am_bebida_l_a
+>u Aquavit
+am_bebida_l_s
+>u Slivovitz
+am_bebida_l_c
+>u Charrua; Coca-Cola Life
+am_bebida_l_g
+>u Guaraná Fys; Guaraná Tropical; Guaraná Champagne; Guaraná Mineiro; Guaraná Piracaia
+am_bebida_l_p
+>u Pálinka
+am_bebida_l_m
+>u Makgeolli
+am_bebida_l_t
+>u Tepache
+am_bebida_l_k
+>u Kvass
+am_bebida_l_b
+>u Baijiu
+am_bebida_l2_ch
+>u Charrua
+am_bebida_l2_co
+>u Coca-Cola Life
+am_bebida_l2_ma
+>u Makgeolli
+am_planta
+>u Capuchinha; Nigela; Clívia; Hemerocale; Iúca; Dicentra; Kniphofia; Liátris; Astilbe; Hosta; Bergênia; Nim; Capororoca; Sorveira; Tamargueira; Árvore-da-borracha; Árvore-do-pão; Durião; Pau-campeche; Cavalinha
+am_planta_l_t
+>u Tamargueira
+am_planta_l_l
+>u Liátris
+am_planta_l_i
+>u Iúca
+am_planta_l_p
+>u Pau-campeche
+am_planta_l_c
+>u Capuchinha; Clívia; Capororoca; Cavalinha
+am_planta_l_b
+>u Bergênia
+am_planta_l_s
+>u Sorveira
+am_planta_l_h
+>u Hemerocale; Hosta
+am_planta_l_a
+>u Astilbe; Árvore-da-borracha; Árvore-do-pão
+am_planta_l_d
+>u Dicentra; Durião
+am_planta_l_n
+>u Nigela; Nim
+am_planta_l2_li
+>u Liátris
+am_planta_l2_pa
+>u Pau-campeche
+am_planta_l2_ca
+>u Capuchinha; Capororoca; Cavalinha
+am_jogo
+>u Root; Skat; Syberia; Journey; It Takes Two; Pathologic; LSD: Dream Emulator; Killer7; Hylics; Hnefatafl; Fanorona; Hanafuda; Pachisi; Chaturanga; Tablut; Nim; Gomoku; Twilight Struggle; Brass; Wingspan; Spirit Island; Through the Ages; Caylus; El Grande; Tigris & Euphrates; Cribbage; Euchre; Belote; Gato mia; Zerinho ou um; Mamãe e filhinha; Cave Story; Thief
+am_jogo_l_m
+>u Mamãe e filhinha
+am_jogo_l_f
+>u Fanorona
+am_jogo_l_g
+>u Gomoku; Gato mia
+am_jogo_l_s
+>u Spirit Island; Skat
+am_jogo_l_r
+>u Root
+am_jogo_l_p
+>u Pathologic; Pachisi
+am_jogo_l_t
+>u Tablut; Twilight Struggle; Through the Ages; Tigris & Euphrates
+am_jogo_l_b
+>u Brass; Belote
+am_jogo_l_e
+>u El Grande; Euchre
+am_jogo_l_c
+>u Chaturanga; Caylus; Cribbage
+am_jogo_l_l
+>u LSD: Dream Emulator
+am_jogo_l_h
+>u Hylics; Hnefatafl; Hanafuda
+am_jogo_l2_ca
+>u Caylus
+am_time
+>u Greenock Morton; Ismaily; Pobeda
+am_time_l_p
+>u Pobeda
+am_time_l_g
+>u Greenock Morton
+am_vestir
+>u Mantilha; Tabardo; Gorjal; Crinolina; Anquinha; Jabô; Chiripá; Dhoti; Lungi; Thobe; Shalwar kameez
+am_vestir_l_c
+>u Crinolina; Chiripá
+am_vestir_l_s
+>u Shalwar kameez
+am_vestir_l_m
+>u Mantilha
+am_vestir_l_t
+>u Tabardo; Thobe
+am_vestir_l_a
+>u Anquinha
+am_vestir_l_j
+>u Jabô
+am_vestir_l_g
+>u Gorjal
+am_vestir_l_l
+>u Lungi
+am_corpo
+>u Lúnula; Fossa poplítea; Fossa cubital; Comissura labial; Hipotênar; Tênar; Trago; Órgão de Corti; Sesamoide; Fabela; Tubérculo de Carabelli; Fossetas; Papila incisiva; Papilas filiformes
+am_corpo_l_c
+>u Comissura labial
+am_corpo_l_p
+>u Papila incisiva; Papilas filiformes
+am_corpo_l_o
+>u Órgão de Corti
+am_corpo_l_f
+>u Fossa poplítea; Fossa cubital; Fabela; Fossetas
+am_corpo_l_l
+>u Lúnula
+am_corpo_l_t
+>u Tênar; Trago; Tubérculo de Carabelli
+am_corpo_l_s
+>u Sesamoide
+am_corpo_l2_co
+>u Comissura labial
+am_corpo_l2_pa
+>u Papila incisiva; Papilas filiformes
+am_doce
+>u Bolo de noiva pernambucano; Bolo de goma; Tijolinho; Raffaello; Mon Chéri; Lacta Intense; Cherry Brandy; Lingotinho; Chocolate Pan; Moedinha de chocolate
+am_doce_l_c
+>u Cherry Brandy; Chocolate Pan
+am_doce_l_b
+>u Bolo de noiva pernambucano; Bolo de goma
+am_doce_l_t
+>u Tijolinho
+am_doce_l_m
+>u Mon Chéri; Moedinha de chocolate
+am_doce_l2_bo
+>u Bolo de noiva pernambucano; Bolo de goma
+am_nome_l_m
+>u Mafalda
+am_nome_l_j
+>u Juliano
+am_nome_l_a
+>u Aristides; Anastácia
+am_nome_l_p
+>u Policarpo
+am_nome_l_l
+>u Lindolfo
+am_nome_l_g
+>u Gumercindo
+am_nome_l_c
+>u Cauã; Conceição
+am_nome_l_f
+>u Fabrício
+am_nome_l_b
+>u Baltazar
+am_nome_l_e
+>u Epaminondas
+am_nome_l_t
+>u Tânia
+am_nome_l_v
+>u Valdir; Vicente
+am_nome_l2_ma
+>u Mafalda
+am_materia_l_m
+>u Musicoterapia
+am_materia_l_g
+>u Gestão Pública
+am_materia_l_c
+>u Ciências Aeronáuticas
+am_materia_l_e
+>u Educomunicação
+am_materia_l_a
+>u Agroecologia
+am_materia_l2_en
+>u Enologia
+am_sentimento_l_a
+>u Alumbramento
+am_sentimento_l_s
+>u Sofreguidão
+am_sentimento_l_p
+>u Pundonor
+am_sentimento_l_c
+>u Contrição
+am_sentimento_l_e
+>u Escárnio
+am_sentimento_l_d
+>u Determinação
+am_sentimento_l2_de
+>u Determinação
+am_hobby_l_a
+>u Automodelismo
+am_hobby_l_c
+>u Campanologia
+am_hobby_l_d
+>u Detectorismo
+am_hobby_l_p
+>u Pirografia
+am_hobby_l_f
+>u Frivolité
+am_hobby_l_e
+>u Encadernação
+am_hobby_l_s
+>u Shodô
+am_hobby_l_m
+>u Micologia
+am_lugar_l_p
+>u Paço municipal
+am_lugar_l_m
+>u Ministério público
+am_lugar_l_e
+>u Estalagem
+am_lugar_l_h
+>u Hospedaria
+am_lugar_l_b
+>u Borboletário
+am_lugar_l_l
+>u Lazareto
+am_lugar_l_a
+>u Ateneu
+am_lugar_l_c
+>u Casa da moeda
+am_lugar_l_t
+>u Tapeçaria; Temakeria
+am_lugar_l_d
+>u Dispensário
+am_lugar_l_o
+>u Orquidário
+am_lugar_l2_ca
+>u Casa da moeda
+am_estilomusical_l_r
+>u Rasqueado
+am_estilomusical_l_s
+>u Serialismo
+am_estilomusical_l_p
+>u Phonk
+am_estilomusical_l_f
+>u Fuji
+am_estilomusical_l_g
+>u Glitch
+am_estilomusical_l_b
+>u Breakcore
+am_estilomusical_l_c
+>u Chamamé
+am_estilomusical_l_t
+>u Toada
+am_estilomusical_l_d
+>u Dodecafonismo
+am_natureza_l_c
+>u Catatumbo
+am_natureza_l_t
+>u Tsunami de gelo
+am_natureza_l_v
+>u Virga
+am_natureza_l_n
+>u Nuvem madrepérola
+am_natureza_l_a
+>u Aurora de prótons
+am_natureza_l_f
+>u Föhn
+am_natureza_l_e
+>u Erupção límnica
+am_natureza_l_s
+>u Sincelo
+am_natureza_l_m
+>u Morning glory
+am_natureza_l_l
+>u Luz zodiacal
+am_data_l_s
+>u Samhain
+am_ator_l2_an
+>u Anselmo Duarte
+am_superpoder_l_v
+>u Voz de comando
+am_superpoder_l_r
+>u Retrocognição
+am_superpoder_l_a
+>u Alquimia; Apagar memórias
+am_superpoder_l2_co
+>u Controlar papel; Controlar sangue (ou Hemocinese)
+am_presente_l_p
+>u Passeio de balão
+am_presente_l_c
+>u Cantil; Cata-vento
+am_presente_l_l
+>u Luneta
+am_presente_l_t
+>u Terrário
+am_presente_l_a
+>u Aspirador robô; Action figure
+am_presente_l_m
+>u Monóculo
+am_presente_l_s
+>u Sinete
+am_presente_l2_ca
+>u Cantil; Cata-vento
+am_rua_l_c
+>u Cruz de Santo André
+am_rua_l_m
+>u Marco geodésico
+am_rua_l_a
+>u Arrimo
+am_rua_l_p
+>u Petit-pavé
+am_rua_l_b
+>u Baia
+am_rua_l_f
+>u Frade de pedra
+am_rua_l_t
+>u Talude
+am_rua_l_g
+>u Gabião
+am_rua_l2_ca
+>u Catenária
+am_viagem_l_r
+>u Roupa de neoprene
+am_viagem_l_c
+>u Crampon
+am_viagem_l_p
+>u Piolet
+am_viagem_l_m
+>u Mosquetão
+am_viagem_l_f
+>u Farnel
+am_viagem_l_b
+>u Bivaque
+am_viagem_l_s
+>u Samovar
+am_viagem_l_a
+>u Alforje
+am_viagem_l2_ca
+>u Cangalha
+am_pais_l_i
+>u Ilhas Marshall; Ilhas Salomão
+am_pais_l_a
+>u Antígua e Barbuda
+am_pais_l_c
+>u Comores
+am_pais_l_e
+>u Eritreia; Essuatíni
+am_pais_l_m
+>u Micronésia; Malawi; Mauritânia
+am_pais_l_p
+>u Palau
+am_pais_l_g
+>u Gâmbia; Guiné Equatorial
+am_pais_l_n
+>u Nauru
+am_pais_l_l
+>u Libéria; Lesoto
+am_animal_l_e
+>u Elande; Escinco
+am_animal_l_o
+>u Oricteropo
+am_animal_l_d
+>u Dragão-voador; Dragão-de-água-chinês
+am_animal_l2_ca
+>u Cascavel-de-chifre; Cabeça-seca
+am_animal_l2_le
+>u Leopardo-árabe; Leão-do-atlas; Leopon
+am_animal_l2_ti
+>u Tigre-de-sumatra; Tigre-malaio; Tigre-da-indochina; Tigre-do-cáspio; Tigre-de-java
+am_animal_l2_pi
+>u Pinguim-de-barbicha; Pinguim-gentoo
+am_animal_l2_ar
+>u Ariramba
+am_animal_l2_la
+>u Lagarto-preguiça
+am_comida_l_o
+>u Ochazuke
+am_comida_l_e
+>u Escamoles
+am_comida_l_u
+>u Umeboshi; Umm Ali
+am_comida_l_n
+>u Navy bean soup; Nian gao; Nougat
+am_comida_l_i
+>u Isaw
+am_comida_l_v
+>u Velouté
+am_comida_l_g
+>u Gnocco fritto; Goetta; Gordita; Guotie; Gua bao
+am_comida_l_j
+>u Johnnycake; Jericalla
+am_comida_l2_ba
+>u Basashi; Balut; Bacanora; Baeckeoffe; Bacalhau à Zé do Pipo
+am_comida_l2_ch
+>u Chicago-style hot dog; Chapulines; Charanda; Chuan'r; Chongqing xiaomian
+am_comida_l2_co
+>u Coda alla vaccinara; Coquilles Saint-Jacques; Consommé
+am_comida_l2_br
+>u Brevidade
+am_comida_l2_mo
+>u Moon pie
+am_comida_l2_be
+>u Beggar's chicken
+am_comida_l2_pe
+>u Pé de moleque nordestino
+am_comida_l2_me
+>u Mendiants; Mexilhão-verde
+am_comida_l2_al
+>u Aligot
+am_comida_l2_to
+>u Torta pasqualina; Tourte
+am_comida_l2_do
+>u Dom Rodrigo; Doce de jaca; Doce de buriti; Doce de goiaba cascão
+am_comida_l2_so
+>u Sope; Sopa de lima; Sotol; Sopa de ninho de andorinha; Socca
+am_comida_l2_ta
+>u Ta'ameya; Tacos de canasta; Tacos de suadero; Tavuk göğsü
+am_comida_l2_po
+>u Pork roll; Pommes Anna; Pommes dauphine
+am_filme_l_t
+>u Tubarão III; Teoria da Conspiração; The Texas Chainsaw Massacre 2
+am_filme_l_a
+>u The Adventures of Baron Munchausen; The Accidental Tourist; The American President
+am_filme_l_h
+>u Heaven's Gate; Halloween: The Curse of Michael Myers; Howards End; Halloween III: Season of the Witch; Heartbreak Ridge
+am_filme_l_s
+>u Strange Days; Striptease; The Santa Clause; Showgirls
+am_filme_l_b
+>u Bugsy; Bound; The Birdcage; The Boondock Saints; Before the Rain
+am_filme_l_v
+>u Versos de Um Crime
+am_filme_l_c
+>u Casualties of War; Child's Play 3; Człowiek z żelaza; Clear and Present Danger; Crossroads
+am_filme_l_i
+>u In the Mouth of Madness
+am_filme_l_m
+>u Mary Shelley's Frankenstein
+am_filme_l_r
+>u Richie Rich; The River Wild; The Rainmaker; Radio Days; Rob Roy
+am_filme_l_f
+>u The Fog; The Flintstones; Fuga de Los Angeles; Fright Night; Festen
+am_filme_l_k
+>u Krótki film o zabijaniu; The Karate Kid, Part II
+am_filme_l_o
+>u The Other Guys; A Onda; The Other Woman
+am_filme_l_e
+>u Europa Europa; El Mariachi
+am_filme_l_d
+>u Deconstructing Harry; Dom za vešanje; Dil Se..; The Dead Zone; Dead Ringers
+am_filme_l_g
+>u Gorillas in the Mist
+am_filme_l_l
+>u The Last Boy Scout; Ladrão de Sonhos
+am_filme_l2_ho
+>u Howards End
+am_filme_l2_pr
+>u À Procura de uma Estrela
+am_filme_l2_ca
+>u Casualties of War
+am_filme_l2_ma
+>u Mary Shelley's Frankenstein
+am_filme_l2_co
+>u A Conquista do Planeta dos Macacos
+am_filme_l2_po
+>u Police Academy 2: Their First Assignment
+am_persdesenho_l_j
+>u Joo Dee; Jabu; Jamian; Jynx; Jolteon
+am_persdesenho_l_n
+>u Nidorina; Nidoqueen; Nidorino
+am_persdesenho_l_w
+>u Weezing; Weepinbell
+am_persdesenho_l_r
+>u Rhydon
+am_persdesenho_l_u
+>u Ulti
+am_persdesenho_l_d
+>u Dragonair; Doduo; Dodrio; Dewgong; Drowzee
+am_persdesenho_l_v
+>u Vileplume; Venonat; Venomoth; Vaporeon; Victreebel
+am_persdesenho_l_i
+>u Iceburg; Isaak; Io
+am_persdesenho_l_o
+>u Omastar
+am_persdesenho_l_y
+>u Yagura; Yue
+am_persdesenho_l2_bo
+>u Bon Clay; Bosco
+am_persdesenho_l2_pi
+>u Pidgeot; Pinsir
+am_persdesenho_l2_ho
+>u Horsea
+am_persdesenho_l2_sh
+>u Shina; Shion; Shellder
+am_persdesenho_l2_ba
+>u Bado; Baian
+am_persdesenho_l2_mo
+>u Monge Gyatso; Moses
+am_persdesenho_l2_sa
+>u Sandshrew; Sandslash
+am_persdesenho_l2_re
+>u Rei Kuei
+am_persdesenho_l2_ga
+>u Gan Fall; Gastly
+am_persdesenho_l2_ra
+>u Radamanthys; Raticate
+am_persdesenho_l2_ca
+>u Caesar Clown; Camie; Capella
+am_persdesenho_l2_be
+>u Beedrill; Bellsprout
+am_persdesenho_l2_do
+>u Docrates; Doduo; Dodrio
+am_persdesenho_l2_ka
+>u Kasa; Kabutops
+am_persdesenho_l2_me
+>u Mecanista
+am_persgame_l_l
+>u Landorus
+am_persgame_l_b
+>u Birdie; Bo' Rai Cho; Beedrill; Bellsprout
+am_persgame_l_z
+>u Zeraora; Zarude
+am_persgame_l_g
+>u Genesect
+am_persgame_l_n
+>u Nidoqueen; Nidorino; Necrozma
+am_persgame_l_i
+>u Ivysaur
+am_persgame_l_v
+>u Virizion
+am_persgame_l2_ma
+>u Magmar; Manaphy; Marshadow; Magearna
+am_persgame_l2_ch
+>u Chien-Pao; Chi-Yu
+am_persgame_l2_ra
+>u Raticate
+am_musico_l_e
+>u Esmeraldino Salles; Esteban Tavares; Esgaroth; Aeroilis; Ellas
+am_musico_l_m
+>u Maria Bacana; Marrakesh; ThemalefiK; Matanza Ritual; MC Loma e As Gêmeas Lacração
+am_musico_l_r
+>u Raízes; Arion; Rod Hanna; Orquídea Negra; Armandinho, Dodô & Osmar
+am_musico_l_b
+>u Blow-Up; Bêbados Habilidosos; Banda Jovem Rio; Banda 69; Black Future
+am_musico_l_n
+>u Noel Guarany; Nélson Biasoli; Nouvelle Cuisine; Notívagos; Anjos da Noite
+am_musico_l_a
+>u Theatres des Vampires; A.X.L.
+am_musico_l_h
+>u Humberto Araújo; Hélio Ziskind; Hélio Holanda Melo; Hillbilly Rawhide; Hurricanes
+am_musico_l_z
+>u Zeca Viana; Zaac; Zelito Miranda; Zé & Zilda; Zazá & Zezé
+am_musico_l_k
+>u Kleber Tayrone; Kzam Gama; Akashic; Koinonya; King of Bones
+am_musico_l_w
+>u Welton Nadai; Waldir Silva; Walter Rosa; Walter Santos; Wilsinho Saravá
+am_musico_l_v
+>u Voices; Validuaté; Vieira & Vieirinha; Vozes Bugras; Viela 17
+am_musico_l_u
+>u Aurélio Cavalcanti; Augusto Stresser; Augusto Calheiros; Aurea Regina; União Black
+am_musico_l_x
+>u Xande Figueiredo; Xavier Pinheiro
+am_musico_l_o
+>u The Originals
+am_musico_l2_ca
+>u Carlito e Sua Orquestra; Cassiane e Jairinho; Cartoon; Cascabulho; Canção & Louvor
+am_musico_l2_ch
+>u Chico Mello; Chico Salles; Chiquinho Oliveira; Chico Moniz; A Chave
+am_musico_l2_el
+>u Eline Porto; Elson do Forrogode; Elpídio dos Santos; El Lif Beatz; Ellas
+am_musico_l2_ga
+>u Gazu; Garotos de Ouro; The Galaxies; Gallena; Galera do Balão
+am_musico_l2_ma
+>u Marcozero; Maria Bacana; Marrakesh; ThemalefiK; Matanza Ritual
+am_musico_l2_mi
+>u Mia Wicthoff; Mizuho Lin; Míria Kolling; Michel Leme; Milad
+am_musico_l2_ro
+>u Rodolfo Coelho de Souza; Rodrigo Koala; Rodrigo Prata; Rota 33; Rod Hanna
+am_musico_l2_be
+>u Beto sem Braço; Bebeco Garcia; Beto Caju; Before Eden; Bêbados Habilidosos
+am_musico_l2_ni
+>u Nino Piantamar; Nil Bernardes; Nicanor Teixeira; Aníbal Beça; Nilo Romero
+am_musico_l2_me
+>u Mestre Eziquiel; Mestre Adolfo; Mestre Quirino; Amen Corner; Meia Soquete
+am_musico_l2_ti
+>u Tião Motorista; Tim Rescala; Tião Oleiro; Tia Amélia; Titulares do Ritmo
+am_musico_l2_ba
+>u A Barca do Sol; Banda XCalypso; Baranga; Banda Jovem Rio; Banda 69
+am_musico_l2_an
+>u Antony & Gabriel
+am_musico_l2_ze
+>u Zé Gonzaga; Zequinha Silva; Zeca Viana; Zelito Miranda; Zé & Zilda
+am_musico_l2_mc
+>u MC Beth; MC Delano; MC Beijinho; MC Loma e As Gêmeas Lacração
+am_musico_l2_pe
+>u Pedro Pelotas; Pedro Caetano; Pedro Sol; Pete Dunaway; Pedra Letícia
+am_musico_l2_fe
+>u Fernando do Ó; Fernando Falcão; Felipe Coelho; Fetinga
+am_musico_l2_so
+>u Sotero Cosme; Sofia Oliveira; Solon Fishbone; Solomon Kane; Sophia Chablau e Uma Enorme Perda de Tempo
+am_musico_l2_la
+>u Lalão; Laurent Filipe; Laiki Kompania; Lamento Negro; Lagoa 66
+am_musico_l2_ri
+>u Ricardo Alexandre; Ari Cordovil; Ari Monteiro; Aristóteles de Ananias Jr.; Arion
+am_musico_l2_ar
+>u The Ark
+am_musico_l2_ka
+>u Karola Nunes; Karina Battis; Katia Bronstein; Karollina; Akashic
+am_musico_l2_ju
+>u Judith Ribas; Juvi Chagas; Juraildes da Cruz; Jurandy da Feira; Júnior Cordeiro
+am_musico_l2_br
+>u Breno Blauth; Brancura; Brother Simion; Brasil Papaya; Brasas do Forró
+am_musico_l2_ha
+>u Hamilton Vaz Pereira; Haroldo Eiras
+am_musico_l2_to
+>u Tom Cleber; Toninho Camargos; Tommy Love; Tonho Matéria; Otoniel & Oziel
+am_musico_l2_vi
+>u Victor Manga; Vittor Santos; Vini Castellari; Vieira & Vieirinha; Viela 17
+am_musico_l2_ne
+>u Nelson Coelho de Castro; Nelson Ferreira; Nervoso; Nenê do Cavaco; Nélson Biasoli
+am_musico_l2_se
+>u Serena Assumpção; Serginho Leite; Sérgio Pimenta; Seu Cuca; Sex Beatles
+am_musico_l2_al
+>u Alf
+am_musico_l2_ra
+>u Raul Ellwanger; Orakulo; Rayssa & Ravel; Raíces de América; Raízes
+am_musico_l2_li
+>u Livia Elektra; Lincoln Olivetti; Lina Pesce; Liô Mariz; Liduíno Pitombeira
+am_musico_l2_re
+>u Renan Cardoso; Reinaldo Barriga; Reinaldo, O Príncipe do Pagode; Renato Piau; Renato Andrade
+am_musico_l2_bo
+>u Bob Joe; Bocato; Bossa Três; Bonde do Forró; Bom Bom
+am_musico_l2_ki
+>u Kingdom Come; Killerpilze; King of Bones
+am_musico_l2_bl
+>u Blutengel; Black Country, New Road; Bluebell; Blow-Up; Black Future
+am_musico_l2_sl
+>u Slavery
+am_musico_l2_na
+>u Nalanda; Napoleão Tavares; Natan Brito; Ana Costa; Nabor Pires Camargo
+am_musico_l2_cr
+>u Cristiane Carvalho; Cristiano Vaccari; Crianças Diante do Trono; Cravo Carbono; Craveiro & Cravinho
+am_musico_l2_gr
+>u Grupo Rumo; Gracia do Salgueiro; Graça Braga; Grupo Luni; Grupo Medusa
+am_musico_l2_di
+>u Dida Nascimento; Adilson Gavião; Dino Linardi; Disgrace and Terror; Divisor & Consciente
+am_musico_l2_bi
+>u Abigail Moura; Bianca Chami; Abílio Farias; Biliu de Campina; Big Mike
+am_musico_l2_sh
+>u Shakespears Sister; The Shaggs; Shpongle
+am_musico_l2_sa
+>u Sandro Ferraz; Saturnino Gonçalves; Os Avassaladores; Os Atuais; Sampa Crew
+am_musico_l2_pr
+>u Premê; Prisma Brasil; Promises
+am_musico_l2_st
+>u Stella Maria Rodrigues; Stefhany; Stélio Valle; Stereoscope; Os Tapes
+am_musico_l2_dr
+>u Adriana Lua; Adriana Marques
+am_musico_l2_tr
+>u Transatlantic; Tribahia; Trio T. B. T.
+am_musico_l2_fa
+>u Fabiano Carelli; Fabio Cardia; Fábio Ly; Fafá Lemos; Fantasmas
+am_musico_l2_do
+>u Dora Lopes; Douglas Din; Dorinha Tapajós; Dorina; Dona Zaíra
+am_musico_l2_mo
+>u Moacir Bedê; Moacir Silva; Mozart de Araújo; Moyseis Marques; Moto Perpétuo
+am_musico_l2_fr
+>u Fred Martins; Frederyko; Frederico Richter; Freitinhas; Fruta Quente
+am_musico_l2_lo
+>u Lourenço; Lourival dos Santos; Lourenço Baeta; Loro Jones
+am_musico_l2_po
+>u Posse Mente Zulu; P. O. Box
+am_musico_l2_su
+>u Suéllen Rosim; Sula Mazurega; Sua Mãe; Sullivan & Massadas
+am_marca_l_z
+>u Zongshen; Zello
+am_marca_l_v
+>u Valrhona; Valextra; Vetements; Vizzela
+am_marca_l_l
+>u Leagoo; Leonidas; Leopoldina; Lóide Aéreo; LOT
+am_marca_l_x
+>u Xtep; Xerjoff; Xanga
+am_marca_l_k
+>u Kodak; Krups; Kofola; Kingfisher; Klass Vough
+am_marca_l_u
+>u Ultrabox; Unicred
+am_marca_l_y
+>u Yezz
+am_marca_l_j
+>u Jarritos; Jollibee; Joli Joli; Jawa; Jonny
+am_marca_l_q
+>u Quantum; Quiznos; Quick
+am_marca_l2_pe
+>u Pepsi Blue
+am_marca_l2_ch
+>u Charrua; Chinotto; Chicken Express
+am_marca_l2_to
+>u Tony's Chocolonely; Tod's
+am_marca_l2_la
+>u Läderach; Lagunitas; Laverda
+am_marca_l2_ca
+>u Callebaut; Cailler
+am_marca_l2_br
+>u Brough Superior; Brumana Pugliese
+am_marca_l2_gu
+>u Guaraná Fys; Guaraná Tropical; Guaraná Champagne; Guaraná Mineiro; Guaraná Piracaia
+am_marca_l2_ha
+>u Hachez
+am_marca_l2_le
+>u Leagoo; Leonidas; Leopoldina; Lemon Bank
+am_marca_l2_me
+>u Meiji
+am_marca_l2_sh
+>u Sherco; Shibata
+am_marca_l2_st
+>u Steak 'n Shake; Steemit
+am_marca_l2_po
+>u Pobeda; Poljot
+am_marca_l2_ki
+>u Kingfisher; Kiwibox
+am_marca_l2_pr
+>u Pret A Manger
+am_marca_l2_lo
+>u Lóide Aéreo; LOT
+am_marca_l2_ri
+>u Richart; Rimowa
+am_marca_l2_li
+>u LiveJournal
+am_marca_l2_ba
+>u Bamberg; Bally; Banco Bandeirantes; Banco Mercantil de São Paulo; Banco Noroeste
+am_marca_l2_ra
+>u Rawlings; Raffaello; Raising Cane's; Rally's; Raketa
+am_marca_l2_be
+>u Berluti; Bell & Ross; Belliz; Bebo
+am_marca_l2_tr
+>u Triton
+am_marca_l2_vi
+>u Vizzela
+am_marca_l2_se
+>u Seasons
+am_marca_l2_da
+>u Dado Bier; Davidoff
+am_cidade_l_p
+>u Pomona; Porto Sudão; Piranshahr; Palmdale; Patan
+am_cidade_l_n
+>u Ontario; Nizhnevartovsk; Nampo; Noida; Nassíria
+am_cidade_l_l
+>u Almançora; Lakeland; Lüderitz; Alarixe; Lévis
+am_cidade_l_t
+>u Termez; Torrance; Ta'izz; Turpan; Thunder Bay
+am_cidade_l_r
+>u Rishikesh; Armênia; Ramla; Rajexai; Roseville
+am_cidade_l_m
+>u Mito; Miyazaki; Amravati; Muğla; Amagasaki
+am_cidade_l_o
+>u Ōta
+am_cidade_l_c
+>u Cuttack; Chilpancingo de los Bravo; Culna; Colima; Chetumal
+am_cidade_l_v
+>u Villahermosa; Visalia; Victorville; Vallejo; Vaughan
+am_cidade_l_a
+>u Aasiaat; Ada
+am_cidade_l_d
+>u Dhanbad; Daraa; Denton; Dimitrovgrad; Desouk
+am_cidade_l_h
+>u Hayward; Hamhung; Holon; Ahmadnagar; Hodeida
+am_cidade_l_i
+>u Ilulissat; Aiacucho; Irapuato; Ifé
+am_cidade_l_j
+>u Jaisalmer; Jamnagar; Jilin; Jinja; Jinhua
+am_cidade_l_k
+>u Kaifeng; Kōfu; Kashan; Kolhapur; Kuşadası
+am_cidade_l_f
+>u Faium; Fullerton; Frisco; Florencia; Futura capital egípcia
+am_cidade_l_g
+>u Grand Prairie; Garden Grove; Guelph; Garoua; Garoowe
+am_cidade_l2_ma
+>u Amagasaki; Matanzas; Matsue; Maçuá; Markham
+am_cidade_l2_ba
+>u Bareli; Balakovo; Baotou; Bartene; Bataisk
+am_cidade_l2_mo
+>u Moncton; Moreno Valley; Monastir; Montego Bay; Mostaganem
+am_cidade_l2_po
+>u Pomona; Porto Sudão; Porto Gentil; Pompano Beach; Port St. Lucie
+am_cidade_l2_ca
+>u Çankırı; Carrollton; Cabo Corso; Cabo Haitiano; Cartum do Norte
+am_cidade_l2_co
+>u Colima; Costa Mesa; College Station; Coquitlam; Comayagua
+am_cidade_l2_pu
+>u Puerto Ayacucho; Puerto Maldonado
+am_cidade_l2_ch
+>u Chilpancingo de los Bravo; Chetumal; Changzhou; Chlef; Chiguayante
+am_cidade_l2_ha
+>u Hayward; Hamhung
+am_cidade_l2_na
+>u Nampo; Nassíria; Nakhon Ratchasima; Nador; Nanaimo
+am_esportista_l_r
+>u Rod Laver; Roy Emerson; Richard Krajicek; Ricardo Mello; Rogério Dutra Silva
+am_esportista_l_z
+>u Zion Williamson; Zhou Guanyu
+am_esportista_l_k
+>u Keke Rosberg; Kamui Kobayashi; Kei Nishikori; Kim Clijsters; Ken Rosewall
+am_esportista_l_v
+>u Victoria Azarenka; Virginia Wade; Vitas Gerulaitis
+am_esportista_l_o
+>u Olivier Panis
+am_esportista_l_c
+>u Chris Evert; Caroline Wozniacki; Conchita Martínez; Carlos Kirmayr; Cássio Motta
+am_esportista_l_h
+>u Hermano da Silva Ramos; Holger Rune; Hana Mandlíková; Henri Leconte
+am_esportista_l_f
+>u François Cevert; Fritz d'Orey; Frances Tiafoe; Flávio Saretta; Fred Perry
+am_esportista_l_b
+>u Bruce McLaren; Brendon Hartley; Ben Shelton; Billie Jean King; Bill Tilden
+am_esportista_l_t
+>u Teliana Pereira; Tracy Austin; Thomas Muster; Thomas Johansson; Thomaz Koch
+am_esportista_l_i
+>u Ilie Năstase
+am_esportista_l_j
+>u Jessica Pegula; Jaime Oncins; John Newcombe; Jana Novotná; João Souza
+am_esportista_l_w
+>u Wilson Fittipaldi; Wolfgang von Trips
+am_esportista_l_y
+>u Yevgeny Kafelnikov; Yannick Noah
+am_esportista_l2_ro
+>u Rod Laver; Roy Emerson; Rogério Dutra Silva
+am_esportista_l2_vi
+>u Vitas Gerulaitis
+am_esportista_l2_ga
+>u Gabriela Sabatini; Gastón Gaudio
+am_esportista_l2_ma
+>u Marin Čilić; Matteo Berrettini; Margaret Court; Mary Pierce; Marcos Daniel
+am_esportista_l2_an
+>u André Sá; Andrés Gómez; Anderson Polga
+am_esportista_l2_ra
+>u Rafael Hettsheimeir; Ralf Schumacher
+am_esportista_l2_da
+>u David Ferrer; David Nalbandian
+am_esportista_l2_fe
+>u Felipe Nasr
+am_esportista_l2_ca
+>u Caroline Wozniacki; Carlos Kirmayr; Cássio Motta
+am_esportista_l2_ri
+>u Richard Gasquet; Richard Krajicek; Ricardo Mello
+am_esportista_l2_be
+>u Ben Shelton
+am_esportista_l2_th
+>u Thomas Johansson; Thomaz Koch
+am_esportista_l2_de
+>u Denny Hulme
+am_esportista_l2_di
+>u Dikembe Mutombo; Didier Pironi
+am_esportista_l2_jo
+>u Jo-Wilfried Tsonga; John Newcombe; João Souza
+am_esportista_l2_pa
+>u Patrick Depailler; Pat Rafter; Patrícia Medrado
+am_esportista_l2_ke
+>u Ken Rosewall
+am_esportista_l2_lu
+>u Luciano Burti; Luiz Mattar
+am_esportista_l2_ni
+>u Niege Dias
+am_esportista_l2_ja
+>u Jaime Alguersuari; Jaime Oncins; Jana Novotná
+am_esportista_l2_ch
+>u Cheryl Miller; Chico Landi; Chris Evert
+am_esportista_l2_ju
+>u Juan Carlos Ferrero; Justine Henin
+am_esportista_l2_br
+>u Brendon Hartley
+am_esportista_l2_he
+>u Hermano da Silva Ramos; Henri Leconte
+am_persfilme_l_p
+>u Psycho-Pirate; Podrick; Pycelle; Polliver; Os Primos
+am_persfilme_l_f
+>u Faramir; Fíli; Fëanor; Fatty Bolger
+am_persfilme_l_w
+>u Wun Wun; Werner Ziegler
+am_persfilme_l_g
+>u Grishnákh; Glaurung; Gale Boetticher; Gretchen Schwartz; Gonzo
+am_persfilme_l_n
+>u Nazgûl; Nacho Varga; No-Doze
+am_persfilme_l_k
+>u Kevan Lannister; Kíli; Krazy-8; Kuby; Kettlemans
+am_persfilme_l2_ho
+>u Hot Pie; Howard Hamlin
+am_persfilme_l2_ro
+>u Ros; Rosie Cotton
+am_persfilme_l2_ch
+>u Chuck McGill
+am_persfilme_l2_do
+>u Don Eladio
+am_persfilme_l2_pa
+>u Patrick McKinney; Parallax
+am_persfilme_l2_ga
+>u Gale Boetticher
+am_persfilme_l2_de
+>u Denethor; Déagol
+am_persfilme_l2_jo
+>u Jory Cassel
+am_persfilme_l2_gr
+>u Grande Goblin; Grishnákh; Gretchen Schwartz
+am_deus_l_t
+>u Tatenen; Tvashtar; Tepeu
+am_deus_l_o
+>u Okô
+am_deus_l_h
+>u Heh; Hun Hunahpú
+am_deus_l_v
+>u Vucub Caquix
+am_deus_l_n
+>u Nênia; Nun; Nirrti
+am_deus_l_r
+>u Rahu
+am_deus_l_d
+>u Dea Dia
+am_deus_l_c
+>u Catequil
+am_deus_l_s
+>u Semo Sancus; Sopdet; Sah; Savitr; Shukra
+am_deus_l_k
+>u Kek
+am_deus_l2_ma
+>u Mania; Mangala
+am_deus_l2_he
+>u Heh
+am_casa_l_t
+>u Tira-limo; Torquês; Trado
+am_casa_l_g
+>u Graminho
+am_casa_l_l
+>u Limpa-prata
+am_casa_l_q
+>u Quarto do pânico
+am_casa_l_b
+>u Bico de confeitar; Batedor de ovos manual; Barbeador elétrico
+am_casa_l2_co
+>u Cortina blackout; Cortador de vidro
+am_casa_l2_ba
+>u Barbeador elétrico
+am_casa_l2_li
+>u Limpa-prata
+am_turistico_l_t
+>u Tsingy; Trinity Church
+am_turistico_l_f
+>u Fundação Louis Vuitton; Fonte Bethesda; Flushing Meadows
+am_turistico_l_a
+>u Arthur Avenue; ArcelorMittal Orbit
+am_turistico_l_o
+>u Observatório do Valongo
+am_turistico_l_i
+>u Igreja da Candelária; Igreja da Penha; Ilha Ellis; Igreja de Santo Inácio
+am_turistico_l_v
+>u Vista Chinesa; Villa Doria Pamphili
+am_turistico_l2_co
+>u Coney Island
+am_turistico_l2_pi
+>u Piazza Venezia
+am_turistico_l2_mu
+>u Museu do Índio; Museu da Maré; Muro do Eu Te Amo; Museu Sir John Soane
+am_turistico_l2_pa
+>u Parc Monceau; Parc des Buttes-Chaumont; Palazzo Altemps
+am_turistico_l2_pe
+>u Pedra do Sal
+am_turistico_l2_gr
+>u Gruta da Imprensa
+am_turistico_l2_ma
+>u Marble Arch; Mausoléu de Augusto
+am_turistico_l2_ar
+>u Arthur Avenue; ArcelorMittal Orbit
+am_turistico_l2_te
+>u Templo de Vesta; Terraço do Pincio
+am_turistico_l2_il
+>u Ilha Ellis
+am_turistico_l2_pr
+>u Praia de Fora; Praia do Secreto; Promenade Plantée
+am_bebida_l_l
+>u Longjing
+am_bebida_l_r
+>u RC Cola
+am_bebida_l_v
+>u Vimto
+am_bebida_l_f
+>u Franziskaner
+am_bebida_l_e
+>u Espresso romano; Eiskaffee; Egg coffee
+am_bebida_l_i
+>u Ironbeer
+am_bebida_l_h
+>u Hofbräu
+am_bebida_l_d
+>u Darjeeling
+am_bebida_l2_ca
+>u Café con hielo; Café de syphon; Café com manteiga
+am_planta_l_g
+>u Guaçatonga
+am_planta_l_m
+>u Mentrasto; Mão-de-buda; Mizuna
+am_planta_l_o
+>u Osteospermum
+am_planta_l_v
+>u Vinhático
+am_planta_l_e
+>u Erva-baleeira; Erva-de-santa-maria
+am_planta_l_j
+>u Jacarandá-mimoso
+am_planta_l_f
+>u Fedegoso; Fruta-milagrosa
+am_planta_l_u
+>u Uxi-amarelo
+am_planta_l2_ma
+>u Mão-de-buda
+am_planta_l2_co
+>u Couve-rábano
+am_planta_l2_ba
+>u Baraúna; Bacupari
+am_planta_l2_sa
+>u Santol; Salsifi
+am_planta_l2_ja
+>u Jacarandá-mimoso
+am_planta_l2_fl
+>u Flor-do-cerrado
+am_planta_l2_pe
+>u Pereiro
+am_planta_l2_al
+>u Alfarrobeira
+am_jogo_l_d
+>u Dobble
+am_jogo_l_a
+>u Agricola
+am_jogo_l2_ba
+>u Barra-manteiga
+am_time_l_f
+>u FF Jaro
+am_time_l_c
+>u Chunnam Dragons; Cowdenbeath; Chamois Niortais
+am_time_l_s
+>u Southport; Assyriska Fotbollförening; Spartaki-Tskhinvali Tbilisi; Società Sportiva Virtus; SKA-Energiya khabarovsk
+am_time_l_v
+>u Vestur
+am_time_l_a
+>u APOEL
+am_time_l_b
+>u Botoșani; Boston United; Bryne
+am_time_l_r
+>u Argeș Pitești; Real Madrid C
+am_time_l_m
+>u Umm-Salal Sports; Mladost Lučani
+am_time_l_l
+>u Al-Quwa Al-Jawiya; Lecco 1912
+am_time_l_n
+>u Naval 1º de Maio; Navbahor
+am_time_l2_sa
+>u Saipa
+am_time_l2_ma
+>u Matsumoto Yamaga
+am_seriedesenho_l_f
+>u FLCL; Fanboy & Chum Chum
+am_seriedesenho_l_s
+>u Squirrel Boy
+am_seriedesenho_l_b
+>u Breadwinners; Bubble Guppies; Bunsen É um Monstro
+am_seriedesenho_l_g
+>u Generator Rex
+am_seriedesenho_l_l
+>u Legend of the Galactic Heroes
+am_seriedesenho_l_o
+>u Oswaldo; Overlord; Odd Taxi
+am_seriedesenho_l_t
+>u Tromba Trem; Tatami Galaxy
+am_seriedesenho_l_p
+>u Pelswick; Planeta Sheen
+am_seriedesenho_l_d
+>u Dekalog; O Diário de Mika
+am_seriedesenho_l_n
+>u Noragami
+am_seriedesenho_l_c
+>u ChalkZone; CatScratch
+am_seriedesenho_l_a
+>u Acampamento Lazlo; Ah! Monstros de Verdade; As Aventuras de Kid Danger
+am_seriedesenho_l_r
+>u The Returned; Rabbids Invasion
+am_seriedesenho_l_m
+>u Mundo Bita; Meu AmigãoZão; Mighty B!
+am_seriedesenho_l_w
+>u Wayside
+am_seriedesenho_l_h
+>u Home Movies; Haibane Renmei
+am_seriedesenho_l_e
+>u Evil Con Carne
+am_seriedesenho_l_j
+>u Johnny Test
+am_seriedesenho_l_i
+>u Os Impossíveis
+am_seriedesenho_l_k
+>u The Knick; Kipo; Kino's Journey
+am_seriedesenho_l2_be
+>u The Bear
+am_seriedesenho_l2_pe
+>u Pelswick
+am_seriedesenho_l2_ca
+>u CatScratch
+am_seriedesenho_l2_pa
+>u Paranoia Agent
+am_seriedesenho_l2_ma
+>u Made in Abyss
+am_seriedesenho_l2_se
+>u Secret Saturdays
+am_seriedesenho_l2_co
+>u Cocoricó
+am_seriedesenho_l2_sa
+>u Sanjay e Craig
+am_vestir_l_b
+>u Bolo tie
+am_vestir_l_p
+>u Parka; Peplum
+am_vestir_l2_ca
+>u Canga; Capa de celular
+am_vestir_l2_sa
+>u Sari; Sabot; Sapato ortopédico
+am_vestir_l2_bo
+>u Bolo tie
+am_corpo_l_m
+>u Multífido; Membrana de Bruch; Membrana tectória; Membrana basilar
+am_corpo_l_b
+>u Bainha de mielina; Bulbo olfatório
+am_corpo_l_n
+>u Núcleo caudado; Nódulo de Ranvier
+am_corpo_l_d
+>u Ducto de Stensen
+am_corpo_l_r
+>u Rampa timpânica; Rampa vestibular
+am_corpo_l_e
+>u Estapédio; Eretor do pelo
+am_corpo_l_u
+>u Úvea
+am_corpo_l_i
+>u Infraespinhal; Ínsula
+am_corpo_l_v
+>u Vasto intermédio; Ventrículo cerebral
+am_corpo_l_a
+>u Área tegmental ventral
+am_corpo_l2_ca
+>u Canal de Schlemm; Cauda equina
+am_corpo_l2_de
+>u Dente permanente; Dendrito
+am_corpo_l2_es
+>u Estapédio
+am_doce_l_s
+>u Shot; Stikadinho
+am_doce_l_p
+>u Papo de anjo; Puxa-puxa
+am_doce_l_a
+>u Ao Leite Lacta
+ge_bandsollua
+>e Croácia; Bolívia
+mx_italiano_conhecida
+>e Bimbo; Lupo; Neve; Vento; Stella; Primavera
+mx_italiano_conhecida_l_p
+>e Primavera
+mx_italiano_conhecida_l_b
+>e Bimbo
+mx_lembra_brasil
+>e Emília; Sítio do Picapau Amarelo; Tarsila do Amaral; Abaporu; Itaipu; Teatro Amazonas; MASP; Lobo-guará; Zeca Pagodinho; Cartola; Choro
+mx_lembra_brasil_l_c
+>e Cartola; Choro
+mx_lembra_brasil_l_b
+>e Abaporu
+mx_lembra_eua
+>e Filadélfia; Rocky; Rocky Balboa; Drive-thru; Thomas Edison; Edgar Allan Poe; Walt Disney; Jeep; Apollo 11
+mx_lembra_sp
+>e Joelma; Templo de Salomão
+mx_recheio_tapioca
+>e Queijo do reino
+mx_cobertura
+>e Pretzel
+mx_sabor_bala
+>e Pistache; Uva verde; Chimarrão; Cacau
+mx_sabor_bala_l_c
+>e Chimarrão; Cacau
+mx_nome_bicho_fazenda
+>e Nelore; Holandesa
+mx_fantasia
+>e Zorro; Napoleão; Cupido; Minotauro; Centauro; Frida Kahlo; Charles Chaplin; Máscara; O Máskara; Karateca; Lutador de sumô; Fofão
+mx_fantasia_l_m
+>e Minotauro; Máscara; O Máskara
+mx_fantasia_l_c
+>e Cupido; Centauro; Charles Chaplin
+mx_tatuagem
+>e Ferradura; Mapa do Brasil; Cristo Redentor; Partitura; QR code
+mx_tatuagem_l_c
+>e Cristo Redentor
+mx_tatuagem_l_p
+>e Partitura
+mx_tatuagem_l_f
+>e Ferradura
+mx_marca_br
+>e Montreal; Tele Sena; Bompreço; Puma
+mx_marca_br_l_b
+>e Bompreço
+mx_marca_br_l_p
+>e Puma
+mx_marca_br_l_m
+>e Montreal
+mx_marca_br_l_t
+>e Tele Sena
+mx_modelo_carro
+>e Buggy
+mx_modelo_carro_l_b
+>e Buggy
+mx_meme_br
+>e Ranço; Namastê; Sofrência
+mx_oscar
+>e Nada de Novo no Front
+mx_cidade_historica
+>e Santo Domingo
+mx_cidade_historica_l_s
+>e Santo Domingo
+mx_cidade_historica_l2_sa
+>e Santo Domingo
+mx_vulcao
+>e Corcovado
+bi_zoo
+>e Kiwi
+bi_faunabr
+>e Acará; Lambari
+bi_faunabr_l_a
+>e Acará
+mx_frances_br
+>e Pirueta
+mx_chapeu
+>e Coifa
+mx_chapeu_l_c
+>e Coifa
+mu_divas
+>e Alicia Keys; Alanis Morissette
+mu_divas_l_l
+>e Alanis Morissette; Alicia Keys
+mu_divas_l_a
+>e Alicia Keys; Alanis Morissette
 `;
 BANCO_CARGA.etapa(function* varredura(){   // 23/12: era (function(){ ... })(); virou etapa pra não travar a tela (ver js/perguntas.js)
   const nkC = BANCO_CARGA.chaves || new Map(), nk = s => { s = String(s); let r = nkC.get(s); if (r === undefined) { r = s.toLowerCase().replace(/\+\+/g, "pp").replace(/#/g, "sharp"); if (/[^\x00-\x7f]/.test(r)) r = r.normalize("NFD").replace(/[̀-ͯ]/g, ""); if (r.indexOf("(") >= 0) r = r.replace(/\(.*?\)/g, ""); r = r.replace(/[^a-z0-9]/g, ""); nkC.set(s, r); } return r; };
   const T = ["c","r","e","m","l","u"], partes = s => String(s).replace(/^~/, "").split("|").map(p => p.replace(/^[~=]/, ""));
+  // 28/12: o mesmo texto aparece na pergunta, na ampla e na "Com a letra X": separa os nomes e as chaves dele uma vez só (o celular montava tudo de novo)
+  const lidos = new Map(), le = s => { let d = lidos.get(s); if (!d) { const ps = partes(s); lidos.set(s, d = { ps, ks: ps.map(nk) }); } return d; };
   const bancos = [typeof BANCO === "undefined" ? [] : BANCO, typeof BANCO2 === "undefined" ? [] : BANCO2, typeof BANCO3 === "undefined" ? [] : BANCO3];
   const porId = new Map(); bancos.forEach(b => b.forEach(q => { if (q && q.id) porId.set(q.id, q); }));
   const info = { add:0, ja:0, mov:0, apelido:0, semMover:[], semPergunta:[], juntas:0, stop:0 };
   // cada pergunta mexida vira uma lista de itens { s: texto da resposta, t: raridade } com um índice nome/apelido -> item; no fim, volta pro formato do banco
   const W = new Map();
   function abre(Q){ let w = W.get(Q); if (w) return w; w = { itens:[], nome:new Map(), chave:new Map() };
-    T.forEach(t => (Q[t] || []).forEach(s => { const it = { s, t }; w.itens.push(it); const ps = partes(s);
-      const k0 = nk(ps[0]); if (k0 && !w.nome.has(k0)) w.nome.set(k0, it); ps.forEach(p => { const k = nk(p); if (k && !w.chave.has(k)) w.chave.set(k, it); }); }));
+    T.forEach(t => (Q[t] || []).forEach(s => { const it = { s, t }; w.itens.push(it); const ks = le(s).ks;
+      const k0 = ks[0]; if (k0 && !w.nome.has(k0)) w.nome.set(k0, it); for (const k of ks) if (k && !w.chave.has(k)) w.chave.set(k, it); }));
     W.set(Q, w); return w; }
-  const acha = (w, nome) => { const k = nk(nome); return w.nome.get(k) || w.chave.get(k) || null; };
+  const achaK = (w, k) => w.nome.get(k) || w.chave.get(k) || null, acha = (w, nome) => achaK(w, nk(nome));
   // perguntas amplas (JUNTAS) e "Com a letra X" (STOP) foram montadas antes, copiando as listas: recebem a mudança também
   const juntasDe = {}; (typeof JUNTAS === "undefined" ? [] : JUNTAS).forEach(J => (J.de || []).forEach(([id, sobe]) => (juntasDe[id] = juntasDe[id] || []).push([J.id, sobe || 0])));
   const TETO_J = 3;
   function poe(Q, s, t){   // põe a resposta s na raridade t; se já existe (nome ou apelido), junta os apelidos novos e só baixa a raridade
-    const w = abre(Q), ps = partes(s), it = ps.map(p => acha(w, p)).find(Boolean);
-    if (it) { const novos = s.replace(/^~/, "").split("|").filter(p => { const k = nk(p.replace(/^=/, "")); return k && !w.chave.has(k); });
+    const w = abre(Q), ks = le(s).ks; let it = null; for (const k of ks) if (it = achaK(w, k)) break;
+    if (it) { const novos = ks.length < 2 && w.chave.has(ks[0]) ? [] : s.replace(/^~/, "").split("|").filter(p => { const k = nk(p.replace(/^=/, "")); return k && !w.chave.has(k); });
       if (novos.length) { it.s += "|" + novos.join("|"); novos.forEach(p => w.chave.set(nk(p.replace(/^=/, "")), it)); info.apelido++; }
       if ((!soNovas || baixa) && T.indexOf(t) < T.indexOf(it.t)) { it.t = t; return "baixou"; } return "ja"; }
-    const novo = { s, t }; w.itens.push(novo); const k0 = nk(ps[0]); if (k0 && !w.nome.has(k0)) w.nome.set(k0, novo);
-    ps.forEach(p => { const k = nk(p); if (k && !w.chave.has(k)) w.chave.set(k, novo); }); return "novo"; }
+    const novo = { s, t }; w.itens.push(novo); const k0 = ks[0]; if (k0 && !w.nome.has(k0)) w.nome.set(k0, novo);
+    for (const k of ks) if (k && !w.chave.has(k)) w.chave.set(k, novo); return "novo"; }
   function espalha(id, s, t){
     (juntasDe[id] || []).forEach(([jid, sobe]) => { const J = porId.get(jid); if (J) { poe(J, s, T[Math.min(TETO_J, T.indexOf(t) + sobe)]); info.juntas++; } });
-    const k = nk(partes(s)[0]).replace(/^(o|a|os|as|um|uma|the)(?=[a-z]{3})/, "");
+    const k = le(s).ks[0].replace(/^(o|a|os|as|um|uma|the)(?=[a-z]{3})/, "");
     [id + "_l_" + k[0], id + "_l2_" + k.slice(0, 2)].forEach(sid => { const S = porId.get(sid); if (S) { poe(S, s, t); info.stop++; } }); }
   let Q = null, id = "", soNovas = false, baixa = false;   // 20/12: depois da linha "@so-novas", resposta que já existe fica com a raridade que tinha
   for (let linha of ((typeof WIKIDATA_TXT === "string" ? WIKIDATA_TXT + "\n" : "") + String(VARREDURA_TXT)).split("\n")) { yield; linha = linha.trim(); if (!linha || linha.startsWith("#")) continue;
