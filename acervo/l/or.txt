@@ -11,8 +11,8 @@ Oradell	3cnƇƨ
 Oradour-sur-Glane	3ceĮ
 Oradour-sur-Vayres	3ceĮ
 Öræfajökull	2v
-Orage	3N
 French destroyer Orage|Orage	3N
+Orage	3N
 Orahovac	3ce
 Orahovica	3ceĹ
 Orahovica Donja	3ceč
@@ -34,10 +34,10 @@ Oramiriukwa River|Oramiriukwa	3r
 Öran	2LanĿƇƤ
 Orang National Park|Orang	2BP
 Orang Asli Museum|Orang Asli	3Bu
-Rio Orange|Orange River|Orange	1r
-Orange Cathedral|Orange	3Bg
-Museu da Laranja|Orange Museum|Orange	3Bu
 USS Orange|Orange	3N
+Rio Orange|Orange River|Orange	1r
+Museu da Laranja|Orange Museum|Orange	3Bu
+Orange Cathedral|Orange	3Bg
 Orange	1eĮƇƕƠƬƴ
 Orange Ace	3N
 Orange Bakery	3M
@@ -46,8 +46,8 @@ Orange Blossom 2	3N
 Orangeburg	3cnƇƫư
 OCS|Orange Cinéma Séries	3M
 Orange City	3cnƇƖƙ
-Orange County FC|Orange County	3t
 USS LST-1068|USS Orange County|LST-1068|Orange County	3N
+Orange County FC|Orange County	3t
 Orange County Blues FC|Orange County SC|Orange County Blues	2t
 Orange County Blue Star	3t
 Orange County Courthouse	3ABT
@@ -92,6 +92,7 @@ Oranienbaum Palace|Oranienbaum	3Bk
 Oranienbaum	3ceĤ
 Oranienbaum military academy	3U
 Oranienburg	3ceĤ
+Oranienburger FC Eintracht	3ǀ
 Oranier-Gedächtniskirche	3g
 Oranit	3ac
 MS Oranje|Oranje	3N
@@ -347,6 +348,7 @@ SS Orduña|Orduña	3N
 Orduña de Abajo	3cnŜ
 Orduña de Arriba	3cnŜ
 Ordunte reservoir	3L
+Orduspor	2ǁ
 Ordway	3cnƇƔ
 Ordway Building	3ABT
 Ordynskoye	3ceŲ
@@ -399,8 +401,8 @@ Oregon Trunk Rail Bridge|Oregon Trunk Rail	3Bo
 Öregrund	3ceŶ
 Orehovica	3ceĹ
 Ore-Ida	3M
-O'Reilly Island|O'Reilly	3i
 USS O'Reilly|O'Reilly	3N
+O'Reilly Island|O'Reilly	3i
 O'Reilly House	3u
 Orekhovaya	3r
 Orekhovaya Mountain|Orekhovaya	3m
@@ -427,9 +429,9 @@ Ore Mountain Toy Museum, Seiffen	3Bu
 Orem Utah Temple	3g
 Ören	3acƃ
 Orenberg	3m
+KS-411 Orenburg|Orenburg	3N
 FC Gazovik Orenburg|FC Orenburg|Gazovik Orenburg|Orenburg	2O
 Orenburg	2N
-KS-411 Orenburg|Orenburg	3N
 FC Orenburg-2|Orenburg-2	3Ot
 Museu Regional de Belas Artes de Oremburgo|Orenburg Museum of Fine Arts|Regional de Belas Artes de Oremburgo	3Bu
 Museu de História Local do Governo de Oremburgo|Orenburgskiĭ istoriko-kraevedcheskiĭ muzeĭ|História Local do Governo de Oremburgo	3Bu
@@ -462,8 +464,8 @@ Orešje	3ceĹ
 Ořešník	3m
 Estádio Oreste Granillo|Stadio Oreste Granillo|Oreste Granillo	2E
 Örestens fästning	3k
-Mount Orestes|Orestes	3m
 USS LST-135|USS Orestes|LST-135|Orestes	3N
+Mount Orestes|Orestes	3m
 HMS Orestes|Orestes	3N
 Lake Orestiada|Orestiada	2L
 Orestiáda	3ce
@@ -485,10 +487,10 @@ Orfeas Nicosia	3Ot
 Orfeas Xanthi F.C.|Orfeas Xanthi	3Ot
 Orfini palace|Orfini	3k
 Örfirisey	3i
+Lac Orford|Orford	3L
 Castelo de Orford|Orford Castle|Orford	3Bku
 Orford River|Orford	3r
 HMS Orford|Orford	3N
-Lac Orford|Orford	3L
 Orford	3NcnƇ
 Orfordville	3cnƇƶ
 Lake Orfű|Orfű	3L
@@ -537,7 +539,8 @@ Orgueil	3ceĮ
 Orguz	3ceč
 Orhaneli	3acƃ
 Orhangazi	3acƃ
-Orhangazispor	3t
+Orhangazi Gençlerbirliği	3ǁ
+Orhangazispor	3tǁ
 Orhan Kemal Literature Museum|Orhan Kemal Literature	3Bu
 Orhei National Park|Orhei	2BP
 Orhei	3e
@@ -578,7 +581,7 @@ Orient Constructor	3N
 Oriente 1ra. Sección	3cnŜ
 Oriente 2da. Sección (Palma Huaca)	3cnŜ
 Oriente 6ta. Sección (Los Mulatos)	3cnŜ
-Oriente Atlético Clube	3bt
+Oriente Atlético Clube	3btǃ
 Oriente Foot-Ball Club	3bt
 Club Deportivo Oriente Petrolero|Oriente Petrolero	2tĀ
 Orient Express	3M
@@ -599,8 +602,8 @@ Origny-en-Thiérache	3ceĮ
 Origny-Sainte-Benoite	3ceĮ
 Origone	3m
 Origus	3M
-Catedral de Orihuela|Orihuela Cathedral|Orihuela	3Bg
 Castelo de Orihuela|Castle of Orihuela|Orihuela	3Bk
+Catedral de Orihuela|Orihuela Cathedral|Orihuela	3Bg
 Orihuela	3ce
 Orihuela CF	2Otă
 Orihuela del Tremedal	3ceī
@@ -631,8 +634,8 @@ Orio	3ceī
 Orio al Serio	3ceł
 Orio Canavese	3ceł
 Oriol	3m
-HMCS Oriole|Oriole	3N
 USS Oriole|Oriole	3N
+HMCS Oriole|Oriole	3N
 Oriole Beach	3cnƇƖ
 NK Oriolik|Oriolik	3Ot
 Orio Litta	3ceł
@@ -640,19 +643,19 @@ Oriol jauregia	3k
 Oriolo	3ceł
 Oriolo Romano	3ceł
 Oriolo Tower	3T
+RMS Orion|Orion	3N
+Orión F.C.|LDA|Orión|Orion	2Otāǁ
+French ship Orion|Orion	3N
+USS Orion|Orion	3N
 HMS Orion|Orion	2N
 The Orion	2ABT
 German auxiliary cruiser Orion|Orion	3N
-Orión F.C.|LDA|Orión|Orion	2Otā
-RMS Orion|Orion	3N
 Orion	2MNacnŪƇƛ
 HMAS Orion|Orion	3N
 SS Orion|Orion	3Bu
 Orion Peak|Orion	3m
 Orion Church|Orion	3g
-USS Orion|Orion	3N
 MV Orion|Orion	3N
-French ship Orion|Orion	3N
 Orion Futebol Clube	3bt
 Oriovac	3ceĹ
 Oripää Church|Oripää	3g
@@ -729,9 +732,9 @@ Orland Buttes	3m
 Orland Hills	3cnƇƛ
 Orlândia	3c
 Orlandia97 Capo d'Orlando	3Ă
+USS Orlando|Orlando	3N
 Orlando Stadium|Orlando	2E
 HMS Orlando|Orlando	3N
-USS Orlando|Orlando	3N
 Central Florida Kraze|Orlando City U-23	3t
 Templo de Orlando|Orlando Florida Temple	3Bg
 Orlando Lions	3t
@@ -755,7 +758,7 @@ Orlea Nouă	3ceŰ
 Universidade de Orléans|University of Orléans|Orléans	2U
 Orléans Cathedral|Orléans	2Bg
 Orleans	2nƇƜƠ
-Orléans Attackers	3Ot
+Orléans Attackers	3Otǀ
 Orleans House Gallery	3Bu
 USS LST-1069|USS Orleans Parish|LST-1069|Orleans Parish	3N
 Orléat	3ceĮ
@@ -1083,11 +1086,11 @@ Orr's Island|Orr's	3i
 Orrville	3cnƇƬ
 Orry-la-Ville	3ceĮ
 Ors	3r
+Monte Orsa|Orsa	3m
 Lago Orsasjön|Orsa Lake|Orsasjön|Orsa	3L
 Orsa Church|Orsa	3Bg
 Orsa	2NceŶ
 Orša Castle|Orša	3Bk
-Monte Orsa|Orsa	3m
 Orsago	3ceł
 Orsan	3ceĮ
 Igreja de Orsanmichele|Orsanmichele	2Bg
@@ -1140,6 +1143,7 @@ Ortabağ	3acƃ
 Ortac	2i
 Ortaca	3acƃ
 Ortacalar	3acƃ
+Ortaçeşmespor	3ǁ
 Ortacesus	3ceł
 Orta di Atella	3ceł
 Ortaffa	3ceĮ

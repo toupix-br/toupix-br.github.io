@@ -1,7 +1,7 @@
 STU48 Imousu TV	3Srĕ
 Stuart	3ev
 Stuart: A Life Backwards	3fl
-Stuart Bloom	3p
+Stuart Bloom	3pƗ
 Stuart Bowers	3p
 Stuart Carson	3p
 Stuart Chandler	3p
@@ -10,12 +10,12 @@ Stuart Gharty	3p
 The Stuart Hall Project	3fĄ
 O Pequeno Stuart Little|Stuart Little	2ăĊď
 Stuart Little	2Sdl
-Stuart Little 2	2fgjăĊďĜ
-Stuart Little 3: Big Photo Adventure	3gjĜ
-Stuart Little 3: Call of the Wild	2f
+Stuart Little 2	2fgjăĊďĜƎƑ
+Stuart Little 3: Big Photo Adventure	3gjĜƑ
+Stuart Little 3: Call of the Wild	2fƍ
 Stuart Little: Big City Adventures	3gj
-Stuart Little: The Journey Home	3gj
-Stuart McCormick	3e
+Stuart Little: The Journey Home	3gjƎƑ
+Stuart McCormick	3eƖ
 Stuart McElroy	3p
 Stuart Neilson	3p
 Stuart Parker	3p
@@ -33,29 +33,37 @@ A Stubborn Cinderella	3u
 The Stubborn Cobbler	3o
 A Stubborn Daughter-in-Law	3Ă
 Os Amantes Teimosos|The Stubborn Lovers	3o
-The Stubbornness of Geraldine	3f
+The Stubbornness of Geraldine	3fƌ
 Stubborn Wife	3v
 Stubborn Woman	3l
 Stubbs' New Servants	3f
-Stubbs the Zombie|Stubbs the Zombie in Rebel Without a Pulse	3gjĜ
+Stubbs the Zombie|Stubbs the Zombie in Rebel Without a Pulse	3gjĜƎƏ
 Stubby	3p
 Stuber	2fĄĊċ
-Stuck	1ScfqrtăĄ
+Stuck	1ScfqrtăĄſƀ
 O Dilema de Aziz|Stuck Apart	3fĊ
 Stuck Between Stations	3fĄ
 Stucke	3p
+Stuck in a Moment You Can't Get Out Of	2ſ
 Stuck in Fast Forward	3lĚ
 Stuck in Love	2fĄĎ
+Stuck Inside a Cloud	3ſ
 A Irmã do Meio|Stuck in the Middle	2Sr
-Stuck in the Middle	3Ą
+Stuck in the Middle	3Ąƅ
+Stuck in the Middle with You	3Žƈ
 Stuck in the Suburbs	3f
 Stuck like Chuck	3ăĎ
+Stuck On a Feeling	3ƀƆ
 Stuck on Christmas	3Ą
-Stuck on You	2fĀăĊ
+Stuck on Repeat	3ſ
+Stuck on Replay	3ƀ
+Stuck on You	2fĀăĊƈ
 Stuck Rubber Baby	3l
 Stuck Together	3fĊ
 Stuck with a Perfect Woman	3fĄĊ
 Stuck with Hackett	3Sr
+Stuck with Me	3ž
+Stuck with U	2ŭ
 Stucky	3Sr
 The Stud	2flĀĂ
 Stud City	3ė
@@ -96,8 +104,8 @@ Student of the Bedroom	3fĂĊ
 Student of the Year	2fĄĎ
 Student of the Year 2	2fĄĎ
 Student of the Year: After Dark	3Sr
-The Student Prince	3fo
-O Príncipe Estudante|The Student Prince in Old Heidelberg	2fď
+The Student Prince	3foƌ
+O Príncipe Estudante|The Student Prince in Old Heidelberg	2fďƌ
 Student Seduction	3f
 Mes chères études|Student Services	3fl
 Student #1	2p
@@ -106,7 +114,7 @@ Student #3	3p
 Student #4	3p
 Student #5	3p
 Student's Hotel	3fĊ
-Students in Paris	3f
+Students in Paris	3fƌ
 Students Leaving Krakow in 1549	3q
 Students' Love	3f
 The Students of Igló	3fĊ
@@ -160,7 +168,7 @@ Studio cop	3p
 Studio DC: Almost Live	3f
 Studio Disney	3Sr
 Studio Disney UK	3Sr
-The Studio Girl	3f
+The Studio Girl	3fƌ
 Studio guide	3p
 Studio illegale	3fĄĊď
 Studio Impossible	3Sr
@@ -170,7 +178,7 @@ Studio in the Rue de Furstenberg|L'Atelier de la rue de Furstenberg	3q
 Studio Julmahuvi	3Sr
 Studiolo dell'Abate	3q
 Studio magazine	3J
-The Studio Murder Mystery	3f
+The Studio Murder Mystery	3fƌ
 The Studio of Abel de Pujol	3q
 The Studio of Ingres in Rome	3q
 Studio One	3Sr
@@ -179,7 +187,7 @@ Studio Secret Base Theater	3M
 Studio See	3Sr
 Studio Snugger	3Sr
 Studio Spaan	3Sr
-Studio Stoops	3fĊ
+Studio Stoops	3fĊƌ
 Studio Sud	3Sr
 Studio under the Eaves	3q
 Studio Vrij	3Sr
@@ -191,7 +199,7 @@ Studium	3J
 Stud Life	3Ą
 Studna	3Sr
 Studs	3Sr
-Uma Vida em Pecado|Studs Lonigan	3f
+Uma Vida em Pecado|Studs Lonigan	3fƌ
 Studujeme za školou	3fĊ
 Studvest	3J
 Study	2fqĄđ
@@ -204,9 +212,9 @@ Study Group	3Srĕ
 A Study in Choreography for Camera	3f
 A Study in Emerald	2jklę
 A Study in Pink	2f
-A Study in Reds	3fĊ
+A Study in Reds	3fĊƌ
 Um estudo em vermelho|A Study in Scarlet	1l
-A Study in Scarlet	2fď
+A Study in Scarlet	2fďƌ
 A Study in Scarlet Women	3ě
 A Study in Sorcery	3ęĚ
 A Study in Terror	2fđě
@@ -221,7 +229,7 @@ A Study of Negro Artists	3f
 Study of rocks, Creuse	3q
 Study on women	3fĊ
 The Study Quran	3l
-STUDY§STEADY	3gj
+STUDY§STEADY	3gjƏ
 Study Times	3J
 Study War No More	3l
 Study with spruce in the fall	3q
@@ -253,9 +261,10 @@ Stulecie Winnych	3Sr
 Stülpner-Legende	3Sr
 Stu Macher	3p
 Stumble	3Scră
-Stumble Guys	3Ĝ
+Stumble Guys	3ĜƎƏƑ
 Stumbling Cops	3ĀĊ
 Stumbling on Happiness	3l
+Stumblin' In	2Ž
 Stumped	3fă
 Stumpers	3Sr
 Stump the Schwab	3Sr
@@ -264,40 +273,43 @@ Stundande natten	3l
 Stundin	3J
 Stung	3ftĄ
 Stunner Fisk	3e
-S.T.U.N. Runner	3gjĞ
-Stunt Car Racer	3gjĞ
+S.T.U.N. Runner	3gjĞƐ
+Stunt 101	3ſ
+Stunt Car Racer	3gjĞƏƐ
 Stunt Copter	3gją
 Stunt Cycle	3gj
 Stunt Dawgs	3Sdr
 The Stunt Driver	3fĊ
-Stunt Driver	3gjĞ
-Stunt Flyer: Hero of the Skies	3gj
-Stunt GP	3gjĜĞ
-Stunt Island	3gj
+Stunt Driver	3gjĞƐ
+Stunt Flyer: Hero of the Skies	3gjƎ
+Stunt GP	3gjĜĞƏƐ
+Stunticons	3Ƥ
+Stuntin' Like My Daddy	3Ɔ
+Stunt Island	3gjƏ
 Stunt Junkies	3SrĔ
-Stunt Kids	3gjĞġ
+Stunt Kids	3gjĞġƎƐ
 Stunt King	3f
 The Stunt Man	2fĀāĊċ
-Stuntman	2fgjāĜ
+Stuntman	2fgjāĜƑ
 Os duplos do crime|Stuntman	3fĂĊ
-Stuntman: Hollywood	3gj
-Stuntman: Ignition	3gjĜĞ
+Stuntman: Hollywood	3gjƏ
+Stuntman: Ignition	3gjĜĞƏƐ
 The Stuntmen	3ā
 Stuntnuts Does School Fight	3f
 Stuntnuts: The Movie	3f
 Stunt Pilot	3f
-Stunt Race FX	3gjġ
-Stunt Racer 64	3gjĞġ
-Stunt Rally	3gjĞ
+Stunt Race FX	3gjġƎƐ
+Stunt Racer 64	3gjĞġƎƐ
+Stunt Rally	3gjĞƐ
 Stunt Rock	3f
-Stunts	2MgjĞ
+Stunts	2MgjĞƐ
 Os Duros|Stunts	3fĂ
 Stunt Squad	3fĂ
 Stunt Typhoon	3gj
 The Stunt Woman	3fā
 Fear and Trembling|Stupeur et Tremblements	3făĊ
 Stu Pickles	3ep
-Stupid!	3Sr
+Stupid!	3SrƀƆ
 Stupid Bom	3fĊ
 Stupid Boy	3Ă
 Stupid, But Brave	3f
@@ -305,21 +317,28 @@ The Stupid Cupid	3f
 Stupid Cupid The Series	3Sr
 The Stupidest Angel	3lę
 Stupid from Him in Him	3făĊ
-Stupid Invaders	3gj
+Stupid Girl	3ź
+Stupid Girls	2ſ
+Stupidi	3Ɔ
+Stupid in Love	3ťƅ
+Stupid Invaders	3gjƏƑ
 Stupidity	3fă
 Stupid Kids	3l
 The stupid kids in the jungle	3l
+Stupid Liar	3ƅ
 Stupid Little Golf Video	3fāĊ
+Stupid Little Things	3ƀ
 Stupid Man, Smart Phone	3Sr
 The Stupid Millionaire	3fĂĊ
 Stupid Morning Bullshit	3Sr
-Stupid Never Dies	3gjĜĠ
+Stupid Never Dies	3gjĜĠƏ
 Stupid Pet Tricks	3Sr
 The Stupids	3fā
 Stupid Stupid Man	3Sr
 Stupid Teenagers Must Die!	3fă
 Stupid Wife	3Sr
 Stupid Young Heart	3fĄ
+Stupify	3ſ
 Stupor Duck	3f
 Stupor mundi	3fā
 The Stupor Salesman	3f
@@ -327,7 +346,7 @@ Stuppach Madonna	3q
 Stur	3J
 St. Urbain's Horseman	3Sr
 Sture	3p
-Sturgeon	3pv
+Sturgeon	3pvƢ
 Sturgeon in Orbit	3lĚ
 Sturgill Simpson Presents Sound & Fury	3Ą
 Sturlaugs saga starfsama	3l
@@ -336,7 +355,7 @@ Sturm	2elv
 Sturm Brightblade	3e
 Sturmer	3ĥ
 Sturmtruppen	3fĂĊ
-Sturmtruppen: The Videogame	3gj
+Sturmtruppen: The Videogame	3gjƑ
 Sturm und Drang	3l
 Sturmwind	3gj
 Stür Neubauten	3e

@@ -1,7 +1,7 @@
 Erçağ Evirgen	3EF
 Ercan Açar	3EF
 Ercan Agaçe	3EF
-Ercan Aktuna	3CEF
+Ercan Aktuna	3CEFǭ
 Ercan Albay	3CEF
 Ercan Altun	3a
 Ercan Arıklı	3W
@@ -9,7 +9,7 @@ Ercan Ayboğa	3cy
 Ercan Aydogmus	3EF
 Ercan Aytuglu	3EF
 Ercan Bayrak	3EK
-Ercan Bostancıoğlu	3a
+Ercan Bostancıoğlu	3aǳ
 Ercan Çapar	3EF
 Ercan Coşkun	3EF
 Ercan Demir	3E
@@ -19,7 +19,7 @@ Ercan Durmaz	3a
 Ercan Ertemçöz	3CEFg
 Ercan Ertuğ	3EF
 Ercan Güneri	3EF
-Ercan Kara	3EF
+Ercan Kara	3EFǮ
 Ercan Karacayli	3a
 Ercan Karakoyun	3ě
 Ercan Kazaz	3EP
@@ -37,19 +37,21 @@ Ercan Tuncel	3EU
 Ercan Turgut	3am
 Ercan Ünal	3EF
 Ercan Yazıcı	3EF
-Ercan Yazgan	3a
+Ercan Yazgan	3aǳ
 Ercan Yener	3r
 Ercan Yıldız	3EF
 Ercan Yılmaz	3W
 Ercan Y. Yılmaz	3W
 E. R. C. Brinkworth	3ě
 E. R. C. Davidar	3cy
+Erc de Dalriada|Erc of Dalriada	3ǻ
 Erce Kardeşler	3EFg
 Erçe Su Kasapoğlu	3EV
-Erchempert|Erchembertus	3W
+Erchempert|Erchembertus	3Wǵ
 Erchenbald of Strasbourg	3W
 Erchen Chang	3o
 Er Cheng	3d
+Erchinger	3Ȃ
 Erchuri Singana	3W
 Erci E	3m
 Ercília Costa	3am
@@ -59,7 +61,11 @@ Ercília Nogueira Cobra	3w
 Ércio Ramos dos Santos	3BE
 Ercişli Emrah	3W
 Ercito Victolero	3EK
+Erckens	3Ȃ
+Ercolani	3ȁ
+Ercolano	3ȍ
 Ercolano Ercolanetti	3p
+Ercole	3ȍ
 Ercole Agatino Longo	3hm
 Ercole Agliardi	3W
 Ercole Agnoletti	3ě
@@ -71,17 +77,17 @@ Ercole Balossi Merlo	3r
 Ercole Balzac	3EU
 Ercole Banci	3p
 Ercole Bazicaluva|Ercole Bazzicaluva	3p
-Ercole Bentivoglio	3W
+Ercole Bentivoglio	3WǵǼ
 Ercole Bernabei	3Whm
-Ercole Bodini	3CEF
+Ercole Bodini	3CEFǤ
 Ercole Boero	3E
 Ercole Boratto	3EP
-Ercole Bottrigari	3m
+Ercole Bottrigari	3mǼ
 Ercole Bove	3E
 Ercole Calvi	3p
 Ercole Carletti	3W
-Ercole Carzino	3CEF
-Ercole Castaldo	3EF
+Ercole Carzino	3CEFǤǯ
+Ercole Castaldo	3EFǤ
 Ercole Cato	3W
 Ercole Cattaneo	3E
 Ercole Cavazza	3hm
@@ -94,12 +100,12 @@ Ercole dell'Abate	3p
 Domenico Ercole Del Rio|Ercole del Rio	3EX
 Ercole de Maria	3p
 Ercole Dembowski	3c
-Ercole de' Roberti	2p
+Ercole de' Roberti	2pǼ
 Ercole Domeniconi	3E
 Ercole Drei	3ps
 Ercole Ferrario	3Ĕ
 Ercole Ferrata	3s
-Ercole Foschini	3EF
+Ercole Foschini	3EFǗǤ
 Ercole Frigerio	3EP
 Ercole Gaetano Bertuzzi	3p
 Ercole Gaibara	3m
@@ -116,7 +122,7 @@ Ercole Lissardi	3W
 Ercole Luigi Morselli	3W
 Ercole Manfredi	3r
 Ercole Metalli	3W
-Ercole Minelli	3EF
+Ercole Minelli	3EFǤ
 Ercole Nardi	3c
 Ercole Negro di Sanfront|Ercole Negro	3rĝ
 Ercole Olgeni	3ES
@@ -125,12 +131,12 @@ Ercole Ottaviano	3cy
 Ercole Pace	3c
 Ercole Paganini	3m
 Ercole Papa	3p
-Ercole Pasquini	3m
+Ercole Pasquini	3mǼ
 Ercole Patti	3W
 Ercole Pignatelli	3p
 Ercole Porta	3m
-Ercole Procaccini|Ercole Procaccini the Younger|Ercole Procaccini the Elder	3p
-Ercole Rabitti	3CEF
+Ercole Procaccini|Ercole Procaccini the Younger|Ercole Procaccini the Elder	3pǼ
+Ercole Rabitti	3CEFǒǤǮ
 Ercole Ramazzani	3ps
 Ercole Ricotti	3ě
 Ercole Rigamonti	3EĬ
@@ -145,25 +151,28 @@ Ercole Sassonia	3Ĕ
 Ercole Seccadenari	3rs
 Ercole Setti	3p
 Ercole Silva	3Wr
-Ercole Strozzi	3W
+Ercole Strozzi	3WǵǼ
 Ercole Tasso	3Wf
 Ercole Teodoro Trivulzio	3ĝ
 Ercole Trachel	3p
 Ercole Turati	3cy
 Ercole Ugo D'Andrea	3W
-Ercole Vampa	3EFg
+Ercole Vampa	3EFgǑǤ
 Ercole Vaser	3a
 Ercole Villa	3s
+Ercoli	3ȁ
+Ercolini	3ȁ
 E. R. Cowell	3EĪ
+Ercsey	3ȇ
 Ercümend Coşkundere	3EF
 Ercüment Akdeniz	3W
 Ercüment Aslan	3EU
 Ercüment Aytac	3W
 Ercüment Balakoğlu	3a
 Ercüment Batanay	3m
-Ercüment Behzat Lav	3W
+Ercüment Behzat Lav	3Wǵ
 Ercüment Çolak	3cy
-Ercüment Ekrem Talû	3W
+Ercüment Ekrem Talû	3Wǵ
 Ercüment Güder	3EF
 Ercüment Kafkasyalı	3EFg
 Ercüment Kalmık	3p

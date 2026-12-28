@@ -24,9 +24,14 @@ Stela Popescu	3a
 Stela Posavec	3E
 Stela Pura	3EN
 Stela Rade	3m
+Stelaru	3ȇ
 Stela Salapatiyska	3E
 Stela Semanova	3EFj
 Stelczer Lajos	3W
+Stele	3ȇ
+Stelea	3ȇ
+Stelescu	3ȇ
+Stelia	3ȍ
 Steliana Grama	3W
 Steliana Ivanova	3E
 Stelian Anghel	3EF
@@ -59,12 +64,13 @@ Stelian Trasborg	3EF
 Stelian Țurlea	3Wf
 Stelică Morcov	3E
 Stelica Muscalu	3m
+Stelio	3ȍ
 Stelio Belloni	3s
 Stélio Boabaid	3ĳ
 Stelio Candelli	3a
 Stelio Craveirinha	3Eī
 Stelio Crise	3W
-Stelio Darin	3EF
+Stelio Darin	3EFǑǤ
 Stelio de Rocco	3EV
 Stélio Dias	3ĳ
 Stelio Di Bello	3E
@@ -74,14 +80,14 @@ Stelio Maria Martini	3Wp
 Stélio Maroja	3ĳ
 Stelio Mattheos	3E
 Stelio Mattioni	3W
-Stelio Nardin	3EF
+Stelio Nardin	3EFǝǤ
 Stelio Pacca Loureiro Luna	3c
 Stelio Passacantando	3d
 Stelio Posar	3EK
 Stelios Achilleos	3EF
 Stelios Agiostratitis	3r
-Stelios Anatolitis	3Wacm
-Stelios Andreou	3EF
+Stelios Anatolitis	3Wacmǲ
+Stelios Andreou	3EFǭ
 Stelios Aposporis	3EF
 Stelios Arvanitis	3EK
 Stelio Savante	2Wa
@@ -103,7 +109,7 @@ Stelios Fotiadis	3m
 Stelios Georgiades	3EFVg
 Stelios Georgosopulos	3E
 Stelios Geranis	3W
-Stelios Giannakopoulos	2CEF
+Stelios Giannakopoulos	2CEFǯ
 Stelios Gousios	3EK
 Stelios Goutis	3a
 Stelios Haji-Ioannou	3Ğ
@@ -115,7 +121,7 @@ Stelios Kazantzidis	3m
 Stelios Kazazis	3EV
 Stelios Kerasidis	32mĨ
 Stelios Keromytes	3m
-Stelios Kitsiou	3EF
+Stelios Kitsiou	3EFǭ
 Stelios Koiliaris	3ě
 Stelios Kokovas	3EF
 Stelios Konstantinidis	3EF
@@ -188,16 +194,16 @@ Steliyan Dobrev	3EF
 Steliyan Popchev	3EF
 Steljano Velo	3EF
 Stell	3m
-Stella	2m
+Stella	2mȁȍȏ
 Stella Aba Seal	3m
 Stella Abidh	3Ĕ
 Stella Abrera	3n
 Stella Aciman	3W
-Stella Adams	3a
-Stella Adler	2a
+Stella Adams	3aǷ
+Stella Adler	2aǷ
 Stella Adorf|Stella Maria Adorf	3a
 Stella Agbaegbu	3Eī
-Stella Ahono	3EFgj
+Stella Ahono	3EFgjǪ
 Stella Akakpo	3Eī
 Stella Alexander	3W
 Stella Amasah	3E
@@ -205,6 +211,7 @@ Stella Andrea Seitz	3c
 Stella Andreva	3Om
 Stella Angelini	3p
 Stella Arbenina	3a
+Stellaard	3ȉ
 Stella Aristakesova	3dp
 Stella Arroyave	3ad
 Stella Ashcroft	3EG
@@ -221,7 +228,7 @@ Stella Baruk	3clt
 Stella Baum	3W
 Stella Beatriz Sorarú	3cly
 Stella Beck	3EK
-Stella Benson	3W
+Stella Benson	3Wǵ
 Stella Bergsma	3Wm
 Stella Bettermann	3W
 Stella B. Irvine	3W
@@ -235,7 +242,7 @@ Stella Blum	3ě
 Stella Bondesson	3m
 Stella Bonheur	3Oam
 Stella Bos	3m
-Stella Bossi	3Dm
+Stella Bossi	3Dmǲ
 Stella Boumi	3EN
 Stella Esther Bowen|Stella Bowen	3Wp
 Stella Branca	3W
@@ -266,7 +273,7 @@ Stella Colas	3EK
 Stella Cole	3am
 Stella Corkery	3p
 Stella Cornelia	3a
-Stella Corvalán	3W
+Stella Corvalán	3Wǵ
 Stella Cottrell	3W
 Stella Court Treatt	3d
 Stella Crisci	3mu
@@ -280,19 +287,21 @@ Stella de Albuquerque	3s
 Stella de Heij	3E
 Stella De Mette Liazza	3Om
 Stella Denis	3a
+Stella Díaz	3Ǵ
 Stella Díaz Varín	3W
+Stella di Plastica	3Ǵ
 Stella Dizzy	3m
 Stella Djanni	3m
 Stella Dong	3W
 Stella Donnelly	3mu
 Stella Doufexis	3Om
-Stella Downing	3EFj
-Stella Duffy	3Wa
+Stella Downing	3EFjǬ
+Stella Duffy	3Waǳ
 Stella Dybwad	3Ea
 Stella Egitto	3a
 Stella Engama	3W
 Stella Explorer	3m
-Stella Farentino	3a
+Stella Farentino	3aǷ
 Stella Feehily	3W
 Stella Fontaine	3m
 Stella Fouraki	3EK
@@ -308,8 +317,8 @@ Stella Gemmell	3W
 Stella George Stern Perry	3W
 Stella Georgiadou	3m
 Stella Getz	3WmĒ
-Stella Giampoura	3a
-Stella Gibbons	2W
+Stella Giampoura	3aǴ
+Stella Gibbons	2Wǵ
 Stella Gilman	3W
 Stella Gitta	3W
 Stella Gonet	3a
@@ -320,7 +329,7 @@ Stella Grigorian	3Om
 Stella Grigoryan	3ps
 Stella Guðný Kristjánsdóttir	3a
 Stella Hagelstam	3E
-Stella Hammerstein	3a
+Stella Hammerstein	3aǷ
 Stella Harf	3a
 Stella Hartinger	3cly
 Stella Harvey	3W
@@ -335,11 +344,11 @@ Stellah Nantumbwe	3a
 Stella von Hohenfels-Berger|Stella Hohenfels	3a
 Stella H. Quate	3cy
 Stella Hryniuk	3cl
-Stella Hudgens	3a
+Stella Hudgens	3aǲǷ
 Stella Huselius	3E
 Stellah Wafula	3E
 Stellah Wairimu Bosire-Otieno	3Ĕ
-Stella Ilboudo	3EFj
+Stella Ilboudo	3EFjǪ
 Stella Immanuel	3WĔ
 Stella Inda	3a
 Stella-Iro Ledaki	3Eī
@@ -376,18 +385,18 @@ Stella Lefty	3m
 Stella Leonardos da Silva Lima Cabassa	3qw
 Stella Leonetti	3W
 Stella Leppikorpi	3a
-Stella LeSaint	3a
+Stella LeSaint	3aǷ
 Stella Levitt	3m
 Stella Levy	3ě
 Stella Libânio	3w
 Stella Lind	3a
 Stella Luncke	3W
 Stella Madden	3a
-Stella Maessen	3m
-Stella Maeve	3a
+Stella Maessen	3mǿ
+Stella Maeve	3aǷ
 Stella Maiquez	3EFj
 Stella Májová	3am
-Stella Malucchi	3a
+Stella Malucchi	3aǴ
 Stellamara	3m
 Stella March	3W
 Stella Marek Cushing	3m
@@ -402,7 +411,7 @@ Stella Matalon	3W
 Stella Matute	3a
 Stella Maude Jones	3ě
 Stella Mayhew	3a
-Stella Mbachu	3EFj
+Stella Mbachu	3EFjǪǮ
 Stella McCartney	2a
 Stella Meghie	3d
 Stella Mendonça	3m
@@ -421,10 +430,11 @@ Stella Müller-Madej	3W
 Stella Music	3m
 Stella Musulin	3W
 Stella Musy	3a
+Stella Mwangi	2Ǵ
 Stellan Agerlo	3a
 Stellan Andersson	3E
 Stella Nanfuka	3EK
-Stella Nanteza	3m
+Stella Nanteza	3mǳ
 Stellan Bengtsson	3E
 Stellan Brynell	3EX
 Stellan Bygdeman	3cy
@@ -441,7 +451,7 @@ Stellan Jonsson	3m
 Stellan Löfving	3W
 Stellan Mohlin	3E
 Stellan Mörner	3Wp
-Stellan Nilsson	3EF
+Stellan Nilsson	3EFǯ
 Stellan Olsson	3d
 Stellan Österberg	3E
 Stellan Ottosson	3W
@@ -455,9 +465,10 @@ Stellan Vinthagen	3ě
 Stellan Westerdahl	3E
 Stellan Wiberg	3ps
 Stellan Windrow	3ad
-Stella Nyamekye	3EFj
+Stella Nyamekye	3EFjǪ
 Stella Nyanchama Okemwa	3c
 Stella Nyanzi	3cě
+Stella Obasanjo	3ǽ
 Stella Ogandoa Nsioma	3E
 Stella Oliver	3E
 Stella O'Malley	3W
@@ -472,7 +483,7 @@ Stella Parton	3am
 Stella Patrick Campbell	3a
 Stella Pende	3W
 Stella Pennell	3E
-Stella Pepper	3EFaj
+Stella Pepper	3EFajǣ
 Stella Petran	3EG
 Stella Pevsner	3WĴ
 Stella Pope Duarte	3W
@@ -481,7 +492,7 @@ Stella P. Roberts	3m
 Stella Pulpo	3W
 Stella Quan Rossell	3Wac
 Stella Quaresma	3m
-Stella Quartey	3EFj
+Stella Quartey	3EFjǪ
 Stella Quintet	3m
 Stellar	26mĐđ
 Stella Radford	3E
@@ -491,7 +502,7 @@ Stella Rebecca Crofts	3ps
 Stella Reid	3E
 Stella Remander	3ET
 Stella Richman	3a
-Stella Rigon	3EFj
+Stella Rigon	3EFjǬ
 Stella Rimington	2W
 Stellario Baccellieri	3p
 Stellario Fagone	3hmĨ
@@ -501,9 +512,9 @@ Stella Rollig	3W
 Stella Roman	3Om
 Stella Rose	3Wm
 Stella Ross-Craig	3clpy
-Stella Rotenberg	3W
+Stella Rotenberg	3Wǵ
 Stella Rotondaro	3a
-Stella Ruiz White	3a
+Stella Ruiz White	3aǴ
 Stella Runnel	3e
 Stella Rush	3W
 Stella Rutto	3Eī
@@ -516,7 +527,7 @@ Stella Seah Hui Xian	3m
 Stella Sergeevna Amineva	3clp
 Stella Shekhunova	3cl
 Stella Shortman	3cly
-Stella Sierra	3W
+Stella Sierra	3Wǵ
 Stella Sigurðardóttir	3E
 Stella Skopal	3s
 Stella Smaragdi	3Eī
@@ -526,10 +537,11 @@ Stella Sommer	3m
 Stella Sommerfeld	3a
 Stella Southern	3a
 Stella Souza	3cly
-Stella Spitzer	3EFj
+Stella Spitzer	3EFjǬ
 Stella Standingbear	3m
 Stellastarr*	3mċ
 Stella Staudinger	3EK
+Stella Stegmann	3ǲ
 Stella Stevens	2ad
 Stella Stevens Bradford	3Ĕ
 Stella Steyn	3p
@@ -542,8 +554,9 @@ Stella Tack	3W
 Stella Tanner	3a
 Stella Tapsoba	3E
 Stella Taylor	3EN
-Stella Tchuisse	3a
+Stella Tchuisse	3aǴ
 Stella Tillyard	3W
+Stellato	3ȁ
 Stella Tsiakoula	3EV
 Stella Tsikouna	3Eī
 Stella Turk	3cly
@@ -575,22 +588,36 @@ Stella Zambalis	3Om
 Stella Zázvorková	3a
 Stella Zhou	3E
 Stell Haggas	3E
+Stellia	3ȍ
+Stellingwerf	3ȉ
+Stellini	3ȁ
 Stellio Lorenzi	3d
+Stellita	3ȁ
 StelLive	3mĐ
+Stellmach	3Ȃ
+Stellmacher	3Ȃ
+Stellwagen	3Ȃ
+Stelmakh	3ȇ
 Stelman	3p
+Stelmashchuk	3ȇ
 St. Elmo Brady	3c
 Stelorian Moroșanu	3W
 Stel Pavlou	3W
 Stelsi	3m
+Stelter	3ȇ
 Stelth Ulvang	3m
+Steltzer	3Ȇ
 Stelu Enache	3m
 Steluța Duță	3EU
 Steluța Luca	3E
 Stelvia Pascoal	3E
+Stelvio	3ȍ
 Stelvio Cipriani	3mē
-Stelvio Della Casa	3EF
+Stelvio Della Casa	3EFǤ
 Stelvio Massi	3ad
 Stelvio Mestrović	3W
-Stelvio Mestrovich	3W
-Stélvio Rosa da Cruz	3EF
+Stelvio Mestrovich	3Wǵ
+Stélvio Rosa da Cruz	3EFǧǯ
 Stelvio Rosi	3a
+Stelzer	3Ȃ
+Stelzner	3Ȃ

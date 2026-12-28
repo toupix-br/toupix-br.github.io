@@ -5,7 +5,7 @@ Jan Wacław Machajski	3W
 Wacław Zawadowski|Jan Wacław Zawadowski	3p
 Jan Wadas	3EU
 Jan Wagenaar	2EWměĨ
-Jan Wagner	1WmpsĨ
+Jan Wagner	1WmpsĨǵ
 Jan Wahl	3WĴ
 Jan Wahlman	3r
 Jan Wain	3Ĕ
@@ -44,9 +44,9 @@ Jan Wański	3m
 Jan Wantuła	3W
 Jan Wapiennik	3EF
 Jan Waraczewski	3m
-Jan Washausen	3EF
+Jan Washausen	3EFǣ
 Jan Wąsicki	3cě
-Jan Wasiewicz	3EF
+Jan Wasiewicz	3EFǯ
 Jan Wasilewski	3cp
 Jan Waśniewski	3W
 Jan Wassenbergh	3p
@@ -66,12 +66,12 @@ Jan Węcowski	3m
 Jan Weenix	3p
 Weesop|Jan Weesop	3p
 Jan Weeteling	3EN
-Jan Weggelaar	3EF
+Jan Weggelaar	3EFǜǩ
 Jan Węglarz	3ct
 Jan Węgrowski	3EU
 Jan Wegter	3a
 Jan Wehrens	3s
-Jan Wehrmann	3EF
+Jan Wehrmann	3EFǣ
 Jan Weiler	3Wa
 Jan Weima	3s
 Jan Weinreich	3EĪ
@@ -79,7 +79,7 @@ Jan Weinzierl	3ET
 Jan Weiss	3Wcy
 Jan Weissenbruch	3p
 Jan Wellenger	3r
-Jan Wellens de Cock	3ps
+Jan Wellens de Cock	3psǼ
 Jan Welmers	3m
 Jan Welter	3E
 Ján Wenczel	3EĬ
@@ -98,12 +98,12 @@ Jan Wessels	3m
 Jan Wessel van Delden	3p
 Jan Westcott	3W
 Jan Westdorp	3EĬ
-Jan Westerbeek	3EF
+Jan Westerbeek	3EFǩ
 Jan Westerhoff	3f
 Jan Westerlund	3EF
 Jan Weyssenhoff	3EFWc
 Jan White	1EĪ
-Jan Wicher Vellinga	3EF
+Jan Wicher Vellinga	3EFǩ
 Jan Widera	3E
 Jan Widlarz	3mĨ
 Jan Widströmer	3p
@@ -133,16 +133,16 @@ Jan Wilckens van Verelt	3s
 Jan Wilczek	3W
 Jan Wilczewski	3EK
 Jan Wildens	2p
-Jan Wiley	3a
+Jan Wiley	3aǷ
 Jan Wilhelm Prendel|J. W. Prendel	3r
 Jan Wilhelmson	3p
 Jan Wilhelmus de Bruyn	3p
 Jan Wilim	3EF
 Jan Wilke	3hm
-Jan Wilkens	3E
+Jan Wilkens	3Eǰ
 Jan Wilkowski	3Wa
 Jan Willeit	3W
-Jan Willem	1m
+Jan Willem	1mȏ
 Jan Willem Achterkamp	3m
 Jan-Willem Anker	3W
 Pim Arntzen|Jan Willem Arntzen	3cy
@@ -201,26 +201,26 @@ Jan Willems	3p
 Jan Willem Sap	3f
 Jan Willem Schaap	3r
 Jan Willem Schoonderbeek	3W
-Jan Willem Schulte Nordholt	3Wě
+Jan Willem Schulte Nordholt	3Wěǵ
 Jan Willem Singerling	3hm
 Janwillem Slort	3Wa
 Willy Sluiter|Jan Willem Sluiter	3p
 Jan Willem Snippe	3EV
 Jan Willem Staats Evers|J.W. Staats Evers	3W
-Jan-Willem Staman	3EF
+Jan-Willem Staman	3EFǩǬ
 Jan Willem Sterneberg	3a
 Jan Willem Storm van Leeuwen	3c
 Jan Willemsz. Lapp	3p
 Jan Willemsz. van der Wilde	3p
 Jan Willem te Kolsté	3EX
 Jan Willem Termijtelen	3c
-Jan-Willem Tesselaar	3EF
+Jan-Willem Tesselaar	3EFǩ
 Jan Willem Treffers	3s
 Jan Willem uut 't Goor	3W
 Jan Willem van Borselen	3p
 Janwillem van den Berg	3c
 Janwillem van de Wetering	3WpsĴ
-Jan Willem van Ede	3EFg
+Jan Willem van Ede	3EFgǩ
 Jan-Willem van Erven Dorens	3E
 Jan-Willem van Ewijk	3ad
 Jan Willem van Holten	3c
@@ -251,7 +251,7 @@ Jan Winkler	3Wm
 Jan Winquist	3E
 Jan Winter	3Wm
 Jan Wirén	3a
-Jan Wirix	3W
+Jan Wirix|Jan Lambert Wirix-Speetjens	3Wǵ
 Jan Wiśniewski	3p
 Jan Wisse	3m
 Jan Wisserman Christie	3Wcě
@@ -262,7 +262,7 @@ Jan Witte-Kropius	3ps
 Jan Hendrik Willem Wittenberg|Jan Wittenberg	3p
 Jan Wittenberg	3E
 Jan Jaworowski|Jan W. Jaworowski	3ct
-Jan Wjela-Radyserb	3W
+Jan Wjela-Radyserb	3Wǵ
 Jan Władysław Badowski	3a
 Jan Władysław Dawid	3ě
 Jan Władysław Graefe	3r
@@ -288,18 +288,18 @@ Jan Wojnarski	3p
 Jan Wojnowski	3E
 Jan Wojtas	3E
 Jan Wolak	3EF
-Jan Wołek	3Wmp
+Jan Wołek	3Wmpǵ
 Jan Woleński	3f
 Jan Wolf	1p
 Jan Wolff	3mr
 Jan Wolfgarten	3EN
 Jan Wolf-Watz	3W
-Jan Wolkers	2Wps
+Jan Wolkers	2Wpsǵ
 Jan Wølner	3mĨ
 Jan Wolski	3W
-Jan Wolterink	3EF
-Jan Woltjer|Jan Woltjer jr.	3c
+Jan Wolterink	3EFǜǩ
 J. Woltjer|Jan Woltjer	3f
+Jan Woltjer|Jan Woltjer jr.	3c
 Jan Woluch	3EV
 Jan Wong	1W
 Jan Woodley	3E
@@ -309,17 +309,17 @@ Jan Worst	3p
 Jan Woś	3CEF
 Johan Broedelet|Jan Wouter Broedelet	3Wa
 Jan Wouter Oostenrijk	3muĀ
-Jan Wouters	2CEFWp
+Jan Wouters	2CEFWpǓǯ
 Jan Wouters van Vieringen|Joannes Walters Viringus	3W
 Jan Woutersz.|Jan Woutersz Stap	3p
-Jan Woutersz. van Cuyck	3Wp
+Jan Woutersz. van Cuyck	3WpǼ
 Jan Wouter van Reijen	3d
 Jan Wouwerman	3p
 Jan Woydyga	3s
 Jan Woźniak	3E
 Jan Wrabec	3r
 Jan Wrana	3r
-Jan Wraży	3CEF
+Jan Wraży	3CEFǭ
 Jan Wright	1cl
 Jan Wróbel	3ě
 Jan Wróblewicz	3m
@@ -329,14 +329,14 @@ Jan W. Speerger	3a
 Jan Wszelaki	3ě
 Jan Wulf-Schnabel	3c
 Jan Wüstenfeld	3EĔ
-Jan Wuytens	3CEF
+Jan Wuytens	3CEFǭ
 Jan W. van der Hoorn	3E
 Hans van Spronsen|Jan W. van Spronsen	3Wc
 Jan Wybenga	3Wp
 Jan Wyciślik	3EF
 Jan Wyck	3p
 Jan Wydra	3p
-Jan Wyka	3W
+Jan Wyka	3Wǵ
 Jan Wypiorczyk	3E
 Jan Wysocki	3Eps
 Jan Wyżykowski	3c

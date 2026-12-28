@@ -1,3 +1,5 @@
+Op.22 Y-Waltz : in Minor	3ƅ
+OPA	2ƀ
 O Paciente Inconsciente|Unconscious Patient	3q
 O Paciente Inglês|The English Patient	1Č
 O Paciente - O Caso Tancredo Neves|The Patient	3bfĄ
@@ -36,7 +38,7 @@ Opal Beifong	3ep
 Opal Cortlandt	3p
 Opal Dream	3fă
 O Palhaço|The Clown	3fĄ
-O Palhaço que não ri|The Buster Keaton Story	3f
+O Palhaço que não ri|The Buster Keaton Story	3fƌ
 Opaline	3e
 O Palmenbaum	3Ĉ
 O Panaipothundi Babu	3f
@@ -45,7 +47,7 @@ O Panorama	3J
 O Pântano do Escorpião|Scorpion Swamp	3lę
 O Pão	3f
 O Pão e o Vinho	3fĀ
-Opa-opa	3gjġ
+Opa-opa	3gjġž
 O Pão Que o Diabo Amassou	3bf
 O papagaio de papel dourado, o vento prateado|The Golden Kite, the Silver Wind	3lĚ
 O Papalagui|The Papalagi	3l
@@ -63,6 +65,7 @@ O Parnaso|The Parnassus	2q
 O Parque|The Park	3q
 666 Satan|O-Parts Hunter	2M
 Opasen char	3fĀĊ
+Opasna igra	3Ɔ
 Opasni put	3f
 Opasni susreti	3Sr
 Opasni trag	3fĀ
@@ -70,7 +73,7 @@ Opasnyy vozrast	3fĀĊ
 O Passado|The Past	2făĄĘ
 O Passado e o Presente|Past and Present	3fĂĊ
 O Passado e o Presente, ou Pensamento Filosófico|The Past and the Present,	3q
-O Passado não Perdoa|The Unforgiven	2fč
+O Passado não Perdoa|The Unforgiven	2fčƌ
 O Passador|The Crackler	3ě
 O Passageiro - Segredos de Adulto|The Passenger: Adult Secrets	3bfă
 O Pássaro Azul|The Blue Bird	2l
@@ -81,6 +84,7 @@ O Passeio|La Promenade	2q
 O passeio de burro|The Donkey Ride	3q
 O Passeio dos Alegres	3Sr
 O passeio matinal|The Morning Walk	3q
+Passinho do Volante|O Passinho do Volante	3Ƅ
 O Pastor|The Shepherd	3l
 O Pastor Mentiroso e o Lobo|The Boy Who Cried Wolf	2l
 Opatica i komesar	3f
@@ -98,13 +102,13 @@ Opdalingen	3J
 O Pé Boto|The Clubfoot	3q
 O Pecado|The Sin	3q
 O Pecado de Cada Um	3Sr
-O Pecado de Madelon Claudet|The Sin of Madelon Claudet	2f
+O Pecado de Madelon Claudet|The Sin of Madelon Claudet	2fƌ
 O Pecado de Ser Mãe	3Sr
 O Pecado Mora ao Lado|The Seven Year Itch	2Ċď
 O Pecado Original e a Expulsão do Paraíso|The Fall and Expulsion from Paradise	3q
 Op een Avond in Mei	3fĊ
 O Peixe Assassino|Killer Fish	3fstĀĂ
-O Peixe grande & Begônia|Big Fish & Begonia	2f
+O Peixe grande & Begônia|Big Fish & Begonia	2fƍ
 Opekkha/The Waiting	3fĄ
 Opekun	3fĂĊ
 Opelika-Auburn News	3J
@@ -115,8 +119,9 @@ Open 24 Hours	3ftĄ
 Open Air	3Sr
 Open Air Interior	3q
 Open All Hours	3Scr
-Open All Night	3Scfr
-Open Arena	2gjąğ
+Open All Night	3Scfrƌ
+Open Arena	2gjąğƏ
+Open Arms	3ſ
 Open at Night	3fĄ
 Openbaar Kunstbezit in Vlaanderen	3J
 Open Bar	3Ĕ
@@ -126,17 +131,17 @@ The Open Body	3f
 Open BO: I Am Campus	3Sr
 Open Borders	3l
 OpenBSD Journal	3J
-OpenBVE	3gj
+OpenBVE	3gjƏ
 Open Cage	3Ą
 OpenChess	3gj
 OpenCity	2Jfgjlăċ
 Openciv	3gj
-OpenClonk	3gj
+OpenClonk	3gjƏ
 The Open Conspiracy	3l
 Open Country	3f
 The Open Couple	3l
 Open Court	3fă
-Open Day	3gj
+Open Day	3gjƏƑ
 Open Door	3fĄ
 The Open Door	2flăđ
 Porte aperte|Open Doors	2fāď
@@ -146,8 +151,8 @@ O Pêndulo de Euclides	3l
 O Pêndulo de Foucault|Foucault's Pendulum	2lě
 Opened by Mistake	3fĊ
 Progress 4GL|OpenEdge Advanced Business Language	3P
-The Opened Shutters	3f
-Opened Shutters	3f
+The Opened Shutters	3fƌ
+Opened Shutters	3fƌ
 Open En Bloot	3Sr
 The Opener of the Way	3lę
 Open Eyes	3fĀ
@@ -155,9 +160,9 @@ The Open Eyes	3f
 Pôquer chinês aberto|Open-face Chinese poker	3jk
 Open Fire	2fĀā
 Open Fire: Solitaire Tank Combat in WWII	3jk
-Open Fortress	3gjğ
+Open Fortress	3gjğƏ
 Open from 18 to 24|Abierto de 18 a 24	3fĀ
-OpenFront	3gjĠ
+OpenFront	3gjĠƏ
 Open Future	3fĀ
 The Open Gate	3f
 OpenGL ES Shading Language	3P
@@ -169,16 +174,16 @@ Open Heart	3Sfr
 Open Hearts	2fă
 OPEN HEARTS EVE	3f
 Open Het Dorp	3Sr
-Open Hexagon	3gj
+Open Hexagon	3gjƏ
 The Open House	3ftĄđ
 Open House	1ScfrtĀāăĄ
 Open House with Gloria Hunniford	3Sr
-OpenHV	3gj
+OpenHV	3gjƏ
 O'PENing	3Srĕ
 The Opening Act	3fĊ
 Opening Act	3SrĔ
 Opening Day of Close-Up	3f
-Opening Night	2fgjuĀāĂăĄĊ
+Opening Night	2fgjuĀāĂăĄĊƏ
 The opening night	2fĂĊ
 The Opening of Misty Beethoven	2fĂ
 Opening of the Fifth Seal	2q
@@ -187,13 +192,14 @@ The Opening of the Wallhalla, 1842	3q
 A Inauguração da Ponte de Waterloo|The Opening of Waterloo Bridge	3q
 Opening Skinner's Box	3l
 Opening Up	3Ą
-Open Kart	3gjĞ
+Open Kart	3gjĞƏƐ
 Open Letter	3Ċ
-OpenLife Grid	3gj
+OpenLife Grid	3gjƏ
 OpenLisp	3P
 Openly Straight	3l
 Open Magazine	3J
 The Open Mind	3Sr
+Open Mind	3ƅ
 Open Mind, Open Possibility	3Sr
 Openmodelica	3P
 Open-Mouthed Pomegranate	3Ā
@@ -204,16 +210,16 @@ OpenOffice Basic	3P
 Open! Open!	3Ą
 The Open Parentheses	3Sr
 Open-Pit	3f
-Open Places	3f
+Open Places	3fƌ
 OpenPR	3J
 Open Problems in Mathematics	3l
 Open Programming Language	3P
-Open Range	2fă
-OpenRCT2	3gją
+Open Range	2făƌ
+OpenRCT2	3gjąƏ
 The Open Road	2fă
-Open Road	2PfĄ
+Open Road	2PfĄſ
 The Open Road for Boys	3J
-Open Roads	3gjĜ
+Open Roads	3gjĜƎƏƑ
 Open Roberta	3P
 An open rose	3Ą
 Open Salon	3J
@@ -224,7 +230,7 @@ Open Season 2	2fĊ
 Open Season 3	2ĄĊ
 Open Season: Call of Nature	3Sd
 Open Season: Scared Silly	2f
-Open Secret	3f
+Open Secret	3fƌ
 An Open Secret	3fĄ
 Open Secrets	3l
 Open Sesame	3MSr
@@ -238,8 +244,8 @@ Open Tee Bioscope	3fĄ
 An Open Tomb ... an Empty Coffin	3fĂđ
 Open to Question	3Sr
 Open To You	3Ą
-OpenTTD	2ą
-OpenTyrian	3gj
+OpenTTD	2ąƏ
+OpenTyrian	3gjƏ
 The Open Universe	3l
 Open Up to Me	3fĄ
 Open Very Carefully	3l
@@ -247,14 +253,15 @@ Open Ward	3Ą
 Open Water	2fltăđ
 Open Water 2: Adrift	2făď
 Open Water 3: Cage Dive	3fĄ
+Open Wide	3ƀ
 The Open Window|Fenêtre ouverte, Collioure	3oq
 Open Window	3fă
 Open Windows	2fĄđ
 Open Wound	2fĄČ
-OpenXcom	3gj
+OpenXcom	3gjƏ
 Abre los ojos|Open Your Eyes	2săđ
-Open Your Eyes	2JSfră
-Open Your Heart	3ĀĔ
+Open Your Eyes	2JSfrăžſƌ
+Open Your Heart	3ĀĔſƈ
 Open Your Window	3fĊ
 O Pequeno Alquimista	3ĉ
 O pequeno assassino|The Small Assassin	3l
@@ -263,25 +270,25 @@ O Pequeno Camponês de Azul|Le Petit paysan en bleu	3q
 O Pequeno Cavaleiro	3bfă
 O Pequeno Criminoso|The Little Gangster	3fā
 O Pequeno Diabo|The Little Devil	3fĀĊ
-O Pequeno Egipto|Little Egypt	3fĊ
+O Pequeno Egipto|Little Egypt	3fĊƌ
 O Pequeno Génio do Beisebol|Miracle Giants Dome-kun	3M
 O Pequeno Herói|A Little Hero	3l
 O Pequeno Lord|Little Lord Fauntleroy|the little lord	2Shlnr
 O Pequeno Lorde	3Shrĉ
 O Pequeno Mundo de Marcos	3bf
-O Pequeno Narigudo|Little Longnose	3f
-O Pequeno Polegar|Hop-o'-My-Thumb|Tom Thumb	2fl
+O Pequeno Narigudo|Little Longnose	3fƍ
+O Pequeno Polegar|Hop-o'-My-Thumb|Tom Thumb	2flƌ
 O Pequeno Stuart Little|Stuart Little	2ăĊď
 Opera	1JeftĀăđ
 Opera and Drama	3l
 Operaatio Hurrikaani	3Sr
 Operaator Kõps	3ć
-Operaator Kõps kiviriigis	3f
-Operaator Kõps marjariigis	3f
+Operaator Kõps kiviriigis	3fƍ
+Operaator Kõps marjariigis	3fƍ
 Cameraman Kõps in Mushroomland|Operaator Kõps seeneriigis	3f
-Operaator Kõps üksikul saarel	3f
-Opera Ball	3f
+Operaator Kõps üksikul saarel	3fƍ
 O Baile da Ópera|Opera Ball	3fĊ
+Opera Ball	3f
 The Opera Ball	3f
 Operação Condor|Armour of God II: Operation Condor	2fāċ
 Operação Crossbow|Operation Crossbow	2fċ
@@ -299,7 +306,7 @@ Operação Resgate: Contagem Regressiva|Black & White Episode I: The Dawn of Ass
 Operação Saara|Riding the Edge	3Ā
 Operação Triunfo|Operación Triunfo	2SrĔ
 Operação: Unir a Nação|Operation: Nation	3fĊ
-Operação Z.E.R.O.|Codename: Kids Next Door: Operation: Z.E.R.O.	3fs
+Operação Z.E.R.O.|Codename: Kids Next Door: Operation: Z.E.R.O.	3fsƍ
 Operace Anthropoid	3q
 Operace Silver A	3Sfr
 Operacija Beograd	3f
@@ -328,7 +335,7 @@ Operacja Samum	3fā
 Operações Especiais	3fĄ
 Ópera do Malandro	2fĀď
 Opera Fanatic	3ā
-Opera Fatal	3gj
+Opera Fatal	3gjƏƑ
 Opera Girl	3p
 Opera House	3fo
 Opéra imaginaire	3f
@@ -361,14 +368,14 @@ Operation 021	3fĄ
 Opération 118 318 sévices clients	3fĄĊ
 Operation 2019	3f
 Operation 67	3ċđ
-Operation 7	3gjğ
+Operation 7	3gjğƏ
 Operation Abduction	3f
-Operation Abyss: New Tokyo Legacy	3gjĜĠ
+Operation Abyss: New Tokyo Legacy	3gjĜĠƏ
 Operation Agneepath	3fĄ
 Operation Alamelamma	3fĄ
-The Operational Art of War I: 1939–1955	3gj
-The Operational Art of War III	3gj
-The Operational Art of War IV	3gj
+The Operational Art of War I: 1939–1955	3gjƏ
+The Operational Art of War III	3gjƏ
+The Operational Art of War IV	3gjƏ
 Operational Control Language	3P
 Operation Alfa	3Ăđ
 Operation: Aliens	3Sdjk
@@ -380,22 +387,22 @@ Operation Ares	3Ě
 Operation Armored Liberty	3gj
 Operation Atlantis	3f
 Operation Avalanche	3fĄđ
-Operation Babel: New Tokyo Legacy	3gjĜĠ
-Operation Bagration	3gj
+Operation Babel: New Tokyo Legacy	3gjĜĠƏ
+Operation Bagration	3gjƏ
 Operation Bangkok	3f
 Operation Bayshield	3ā
 Operation Bikini	3Č
 Operation Billionaire	3ā
-Operation Blockade	3gjğ
-Operation Blue Jay	3f
-Operation Body Count	3gjğ
+Operation Blockade	3gjğƏ
+Operation Blue Jay	3fƌ
+Operation Body Count	3gjğƏ
 Operation Bororo	3fsĂ
-Operation Bottleneck	3fČ
+Operation Bottleneck	3fČƌ
 Operation Bounce House	3Ě
 Operation Buffalo	3Sr
 Operation build	3Sr
 Operation Bullshine	3fĊ
-Operation C	2gj
+Operation C	2gjƎ
 Operation Camel	2fĊ
 Operation Cartier	3f
 Operation Casablanca	3fĄċ
@@ -403,7 +410,7 @@ Operation Chaos	3lęĚ
 Operation Christmas	3Ĉ
 Operation Christmas Drop	3fĈĊĎ
 Operation Chromite	3fĄČ
-Operation C.I.A.	3fđ
+Operation C.I.A.	3fđƌ
 Operation: Cleanstreets	3gj
 Operation Cobra	2fāĂďđ
 Operation Columbus	3Ě
@@ -413,13 +420,13 @@ Opération Correa	3Ą
 Operation Counterspy	3f
 Operation Creature Feature	3gjĜ
 Operation Cronos|Cronos	3f
-Operation Cross Eagles	3fČ
+Operation Cross Eagles	3fČƌ
 Operation Crusader	3gj
 Operation Cupid	3fĊ
-Operation Dames	3fČ
+Operation Dames	3fČƌ
 Operation Dance Sensation	3făĊċ
 Operation Danube	3făĊ
-Operation Darkness	3gjĠ
+Operation Darkness	3gjĠƏ
 Operation Daybreak	3fĂČ
 Operation Dead End	3fĀđ
 Operation Delta Force	3fć
@@ -439,14 +446,14 @@ Operation Duryodhana 2	3fĄ
 Operation E	3fĄ
 Operation Edelweiss	3fČ
 Operation Egg	3ĄĊ
-Eichmann, Assassino Número 1|Operation Eichmann	3f
+Eichmann, Assassino Número 1|Operation Eichmann	3fƌ
 Operation: Endgame	3fĄċ
-Operation Europe: Path to Victory	3gjġ
+Operation Europe: Path to Victory	3gjġƎ
 Operation Finale	2fĄ
 Operation Flashpoint: Between the Lines	3gjğ
-Operation Flashpoint: Cold War Crisis	2gjğ
-Operation Flashpoint: Dragon Rising	2gjĜ
-Operation Flashpoint: Red River	3gjĜ
+Operation Flashpoint: Cold War Crisis	2gjğƏ
+Operation Flashpoint: Dragon Rising	2gjĜƏ
+Operation Flashpoint: Red River	3gjĜƏ
 Operation Fortune: Ruse de Guerre	2fċđ
 Operation Fryday	3f
 Operation Future	3Ě
@@ -462,6 +469,7 @@ Operation Grand Canyon with Dan Snow	3Sr
 Operation Grandma	3f
 Operation Greif	3jk
 Operation Grenade	3jk
+Operation Ground and Pound	3ſ
 Operation Hadal	3f
 Operation Han-Gyaku-Sei Million Arthur	3Sad
 Operation Happy New Year	3fāĊ
@@ -471,7 +479,7 @@ Operation Hell Gate	3l
 [Operation Himmler]	3fĂ
 Operation Hormuz	3gj
 Entre Frestas|Operation Hyacinth	3f
-Operation: Inner Space	3gj
+Operation: Inner Space	3gjƏ
 Operation Jackpot	3Č
 Operation Jackpot Nalli C.I.D 999	3f
 Operation Java	3f
@@ -481,16 +489,16 @@ Opération Lady Marlène	3fĂĊČ
 Operation Leo	3fĀ
 Operation Leopard	3fĀ
 Opération Libertad	3fĄ
-Operation Logic Bomb	3gjġ
+Operation Logic Bomb	3gjġƎ
 Operation Love	3Srĕ
 Operation Luna	3ęĚ
-Operation Mad Ball	3fĊ
+Operation Mad Ball	3fĊƌ
 Opération Magali	3f
 Operation Malaya	3f
 Operation Manhunt	3f
 Operation Market Garden	3gj
 Operation Mata Hari	3f
-Operation: Matriarchy	3gjğ
+Operation: Matriarchy	3gjğƏ
 Operation MBBS	3Sr
 Operation Mekong	3fĄċ
 Operation Mincemeat	2fuČ
@@ -500,18 +508,18 @@ Operation Murder	3f
 Operation Nam	3fĀċČ
 Operation Napoleon	2fďđě
 Operation Nemo	3gj
-Operation Neptune	3Sgjr
+Operation Neptune	3SgjrƏ
 Operation Nuke	3Ě
 Operation Odessa	3fĄ
 Operation Orfeo	3o
 Operation Osmin	3SrĔ
 Operation Ouch!	3Sr
 Operation: Outer Space	3Ě
-Operation Pacific	3fČ
+Operation Pacific	3fČƌ
 Operation Parindey	3f
 Operation Pegasus	3jk
 Looking for Santa|Opération Père Noël	3fĈ
-Operation Petticoat	2SfrĊČ
+Operation Petticoat	2SfrĊČƌ
 Operation Pink Squad	3Ā
 Operation Pink Squad II	3fĀ
 Operation Plazma in Osaka	3Ă
@@ -521,17 +529,18 @@ Operation Proposal	3Srĕ
 Operation Raavan	3f
 Operation: Rabbit	3f
 Operation Ragnarök	3fĄċđ
+Operation Red Jericho	3ƒ
 Operation Red Sea	2fĄČ
 Operation Repo	3Sr
-Operation Return the Treasure	3f
+Operation Return the Treasure	3fƍ
 Operation Rubikon	3f
 Operations	3p
 Operation Sabotage	3gj
 Operation Sabre	3Sr
 Operation Safed Sagar	3NSr
 Operation Seawolf	3fČ
-Operation Secret	3f
-Operation Secret Storm	3gjġ
+Operation Secret	3fƌ
+Operation Secret Storm	3gjġƎ
 Operation Shadow	3gj
 Operation Sharkhunt	3Sr
 Operation Shmenti Capelli	3fĄ
@@ -549,15 +558,15 @@ Operation Sundarbans	3f
 Operation Sunflower	3Ą
 Operation Swordfish	3gj
 Operation Taco Gary's	3fĊ
-Operation Tango	3gjĜ
+Operation Tango	3gjĜƎƏƑ
 Operation Tatar	3fĄ
-Opération Teddy Bear	3gj
+Opération Teddy Bear	3gjƏ
 Operation 'The Bus'	3Ă
 Operation 'The Monster'	3ĂĊ
 Mivtsa Yonatan|Operation Thunderbolt	2fĂċđ
-Operation Thunderbolt	3gjġ
+Operation Thunderbolt	3gjġƎ
 Operation Thunder Child	3lĚ
-Operation Thunderstorm	3gjğ
+Operation Thunderstorm	3gjğƏ
 Operation Tiger	3gj
 Opération tonnerre	3f
 Operation Tral	3f
@@ -565,27 +574,27 @@ Operation Trojan Horse	3l
 Operation Undead	3f
 Operation Undercover 2: Poisonous Dragon	3Ą
 Operation Valentine	3f
-Operation: Vietnam	3gj
+Operation: Vietnam	3gjƎ
 Operation Vittles	3f
 Operation Walküre	3f
 Operation Warzone	3fĀ
-Operation: Weather Disaster	3gj
+Operation: Weather Disaster	3gjƏ
 Operation Wedding	2fĄ
 Operation Wedding The Series	3Sr
 Operation Whirlwind	3gj
 Operation White Christmas	3ĈĊ
-WinBack|Operation WinBack	3gjĜğġ
-Operation Wolf	2gjġ
+WinBack|Operation WinBack	3gjĜğġƎ
+Operation Wolf	2gjġƎ
 Operation Wolf 3	3gj
 Operation X	3fČ
 Operation Zanahoria	3fĄ
 The Operative	3fĄ
 Operative	3p
-The Operative: No One Lives Forever	2gjĜğ
+The Operative: No One Lives Forever	2gjĜğƏ
 Operative on call	3Sr
 Operator	2fĄ
-The Operator	2fgjăđ
-Operator 13	3fČ
+The Operator	2fgjăđƏƑ
+Operator 13	3fČƌ
 The Operators	3l
 Operatsiya «Neman»	3Sr
 Operatsiya «Satana»	3Sr
@@ -601,14 +610,14 @@ Operazione San Gennaro|Treasure of San Gennaro	2fĊ
 Operazione vacanze	3fĄĊ
 Operazione Vega	3f
 O Peregrino|The Pilgrim’s Progress	1l
-Operencia: The Stolen Sun	3gjĜĠ
+Operencia: The Stolen Sun	3gjĜĠƎƏ
 Operetka	3lo
 Operetta	3f
 The Operetta Queen	3f
 Operette	3u
 O Perfume|Perfume	2l
 O Perfume da Memória	3bfĄ
-O pergaminho vermelho|The Red Scroll	3bf
+O pergaminho vermelho|The Red Scroll	3bfƍ
 O periergos	3fĀĊ
 O periquito	3o
 Opernball	3fl
@@ -639,6 +648,7 @@ The Ophiuchi Hotline	3lĚ
 Op Hoop van Zegen	2flĀ
 Op Hop - Hop Op	3f
 O Pianista|The Pianist	1ď
+Opiate	3ž
 O Picapau Amarelo	2SbfrĂĉ
 O Picasso	3fĀ
 Opie Gets Laid	3făĎ
@@ -647,7 +657,7 @@ Opie Winston	3p
 Opila Bird	3v
 A Opinião Pública|A Public Opinion	3bf
 As Opiniões que o DL Teve|Opinions that DL had	3l
-Opinión	3J
+Opinión	3Jż
 Opinions	3Sr
 O Pintassilgo|The Goldfinch	2l
 O Pintor Brown e a Família|John Lewis Brown with Wife and Daughter	3q
@@ -656,12 +666,12 @@ O Pintor de Girassóis|Vincent van Gogh Painting Sunflowers	2q
 O Pintor e a Cidade|The Artist and the City	3f
 O Pintor e a Florista	3Sr
 O Pioneers!	2flo
-O Pirata de Porto Belo|Long John Silver	3f
+O Pirata de Porto Belo|Long John Silver	3fƌ
 O Pirata do Espaço|Groizer X	3Sad
 O Pistoleiro	3bfĂċ
 Opitsah: Apache for Sweetheart	3f
 O Pitta Katha	3f
-Opium	2SfrĄ
+Opium	2SfrĄƆ
 Opium and the Kung-Fu Master	3fĀđ
 The Opium Den	3f
 Opium: Diary of a Madwoman	3fă
@@ -696,12 +706,12 @@ O Poder do Mal|The Killing Kind	3ftĂđ
 O Poder e a Glória|The Power and the Glory	2l
 O podezíravém králi	3f
 O pokojniku sve najlepse	3fĀĊ
-O Polegar de Deus|Holes	2l
+O Polegar de Deus|Holes	2lƒ
 O Político Charmoso|La Race des seigneurs	3fĂď
-O Pombo que Conquistou Roma|The Pigeon That Took Rome	3fĊČ
+O Pombo que Conquistou Roma|The Pigeon That Took Rome	3fĊČƌ
 O Pónei Vermelho|The Red Pony	3l
-Opoona	3gjĠ
-Opopomoz	3fĈ
+Opoona	3gjĠƎ
+Opopomoz	3fĈƍ
 O Opoponax|L'Opoponax	3l
 O Pôr do Sol através da Nebulosidade|The Sun Setting through Vapour	3q
 Oporichito	3f
@@ -720,16 +730,18 @@ The Moomins|Opowiadania Muminków	3Sd
 Opowiesc atlantycka	3f
 Opowieść Harleya	3fĀ
 Tales of Galicia|Opowieści galicyjskie	3l
-Opp	3J
+Opp	3JžƆ
 Opp å hoppa	3Sr
-OPPAI Academy: Big, Bouncy, Booby Babes!	3gj
+OPPAI Academy: Big, Bouncy, Booby Babes!	3gjƏ
 Oppai Festival	3M
-Oppai no Ouja 48	3Sadgj
-Oppai Slider 2	3gj
+Oppai no Ouja 48	3SadgjƏ
+Oppa Is Just My Style	3ƅ
+Oppai Slider 2	3gjƏ
 Oppai Volleyball	3făď
 Oppam	3fĄ
 Oppam Oppathinoppam	3fĀ
 Oppanda	3f
+Oppa, Oppa	3ƀƅ
 Oppa, Saranghae!	3Sr
 Oppassen!!!	3Sr
 Oppåt med Gröna Hissen	3f
@@ -739,13 +751,15 @@ The Oppenheimer Alternative	3Ě
 The Oppenheim Family	3fď
 The Oppermanns|Die Geschwister Oppermann	3l
 Oppland Arbeiderblad	3J
+Öppna din dörr	3ž
 Oppol	3f
 Opponent	3f
 The Opponent	2fĀăċ
 Oppo Rancisis	3ep
 The Opportunists	2făĎď
-Opportunity	3f
+Opportunity	3fƌ
 Opportunity Knocks	2SfrāĊ
+Opportunity Nox	3ſ
 Opportunity of a lifetime	3Sr
 Opposing Coach	3p
 Onze para o Inferno|Opposing Force	3Āċ
@@ -753,6 +767,7 @@ Opposing Views	3Sr
 Opposite Day	3făĊ
 The Opposite Direction	3Sr
 The Opposite House	3l
+Opposite of Adults	3ƀ
 Opposites Attract	3fĄĊ
 Opposite Worlds	3SrĔ
 The Opposition	3fĄ
@@ -762,6 +777,7 @@ O Pracinha de Rio Negro	3bfĄ
 O Prado Bower|The Bower Meadow	3q
 O prado de Bezhin|Bezhin Meadow	2f
 Oprah Prime	3Sr
+Oprah's Bank Account	3Ɔ
 Oprah's Big Give	3SrĔ
 Oprah's Book Club	3Sr
 Oprah's Lifeclass	3Sr
@@ -778,7 +794,7 @@ O Preço da Paz	3bfăĊ
 O Preço da Pérola|The Pearl of Price	3ě
 O Preço da Traição|Chloe	2făĄđ
 O Preço de uma Vida	3Sr
-O preço de um homem|The Reward	2Sfr
+O preço de um homem|The Reward	2Sfrƌ
 O Preço do Desafio|Stand and Deliver	2fĀ
 O Preço do Prazer	3bfĂ
 O preço dos ovos|The Value of an Egg	3l
@@ -808,6 +824,7 @@ O Primeiro Grito	3bfă
 O Primeiro Luto|The First Mourning	2q
 O Primeiro Natal do Mundo|World's First Christmas	3bf
 O Primeiro Verão	3Ą
+O primm post	3Ɔ
 O Primo Basílio|Cousin Bazilio	3fl
 O Primo da Califórnia	3l
 O Primo do Cangaceiro	3bfĊ
@@ -816,14 +833,14 @@ O Príncipe|The Prince	1flă
 O principe com orelhas de burro|The Prince Who Had Ass's Ears	3l
 O Príncipe da Arcádia|The Prince of Arcadia	3fĎ
 O Príncipe da Cidade|Prince of the City	2fĀ
-O Príncipe da Névoa|The Prince of Mist	3lě
+O Príncipe da Névoa|The Prince of Mist	3lěƒ
 O Príncipe das Marés|The Prince of Tides	2ď
-O Príncipe das Sombras|The Dark Side of the Sun	2fĀ
+O Príncipe das Sombras|The Dark Side of the Sun	2fĀƋ
 O Príncipe de Fogo|Prinsen av Fogo	3Ā
 O Príncipe e o Mendigo	3Sr
-O Príncipe Estudante|The Student Prince in Old Heidelberg	2fď
+O Príncipe Estudante|The Student Prince in Old Heidelberg	2fďƌ
 O Príncipe Feliz|The Happy Prince	2l
-O Príncipe Negro|The Dark Avenger	3fČ
+O Príncipe Negro|The Dark Avenger	3fČƌ
 O Príncipe Sapo|The Frog Prince|The Prince A Toad	2l
 O Principezinho|The Little Prince	1l
 O Princípio da Incerteza|The Uncertainty Principle	3fă
@@ -834,6 +851,7 @@ O Prisioneiro Branco: A história segreda do Galabin Boevski|The white prisoner	
 O Prisioneiro do Céu|The Prisoner of Heaven	3l
 O Priya Tumi Kothay	3f
 O Problema dos Três Corpos|The Three-Body Problem	2l
+O Problema É Meu	3Ƅ
 O Processo|The Trial	1bfĄď
 O Processo Civilizatório|The Civilizing Process	2l
 O Processo do Rei|The King's Trial	3fā
@@ -857,7 +875,7 @@ Opstandelsen	3ftĄċ
 Op Stap	3f
 Op stap door Amsterdam	3f
 Opštinsko dete	3fĊď
-Opsys	3gj
+Opsys	3gjƏ
 Opticale	3gją
 An Optical Illusion	3Ċ
 Optical Illusions	3făĄ
@@ -867,6 +885,7 @@ Optics	3Sr
 Optics and Spectroscopy	3J
 Optimist	3J
 The Optimist	3Sr
+Optimistic	3ſ
 An Optimistic Tragedy	2flČď
 The Optimists	2făĄ
 The Optimist's Daughter	3l
@@ -877,7 +896,7 @@ OptimJ	3P
 Optimus Prime	3e
 Optimus Prime: Awakening	3fsċ
 Option	3J
-Options	2flĀĊĚ
+Options	2flĀĊĚƆ
 Option Zero	3fāċ
 O público imaginário|The Phantom Public	3l
 Opulens	3J
@@ -885,18 +904,18 @@ O Pulo do Gato	3hr
 O Pulso	3bf
 O Puritano da Rua Augusta	3bfĊ
 Opus 65	3f
-Opus Castle	3gjĜ
+Opus Castle	3gjĜƏƑ
 Opuščená	3l
 Opus Colors	3Sad
-Opus: Echo of Starsong	3gj
+Opus: Echo of Starsong	3gjƏƑ
 Opus I	3f
-Opus Magnum	3gj
+Opus Magnum	3gjƎƏ
 Opus majus	3l
 Öpüşmek Yasak	3fĊ
 Opus musicum	3J
 Opus Postumum	3l
-Opus: Rocket of Whispers	3gją
-Opus: The Day We Found Earth	3gją
+Opus: Rocket of Whispers	3gjąƎƏƑ
+Opus: The Day We Found Earth	3gjąƎƏƑ
 Opus Two	3Ě
 Opus Zero	3fĄ
 Op volle toeren	3Sr

@@ -139,7 +139,7 @@ Castelo Tarbert|Tarbert Castle|Tarbert	3Bk
 Tarbert	3ceİ
 Tarbes Cathedral|Tarbes	3Bg
 Tarbes	3ce
-Tarbes Pyrénées Football	3Ot
+Tarbes Pyrénées Football	3Otǀ
 Tarbet Isle	3i
 Tarbiat Modares University|Tarbiat Modares	3U
 Tarbiat Yazd F.C.|Tarbiat Yazd	3t
@@ -294,6 +294,7 @@ Tarm	3ceĥ
 Catedral de Tarma|Saint Anne Church|Tarma|Saint Anne	3Bg
 Tarma	3cs
 Tarmi SC	3t
+Tarım Kredispor	3ǁ
 Tarmo	3BMNu
 Tarmstedt	3ceĤ
 Rio Tarn|Tarn	1r
@@ -443,7 +444,7 @@ Tarsus Museum|Tarsus	3Bu
 Tarsus Çanakkale Park Museum|Tarsus Çanakkale Park	3Bu
 Tarsus City Stadium|Tarsus City	3E
 Tarsus Clock Tower	3T
-Tarsus Idman Yurdu SK	3t
+Tarsus Idman Yurdu SK	3tǁ
 Tarsus Waterfall	3BC
 Tarsy	3r
 Tartachka River|Tartachka	3r
@@ -461,10 +462,10 @@ HMS Tartar|Tartar	2N
 Tartar Island|Tartar	3i
 Tartaro-Canalbianco-Po di Levante	3r
 Tartaruga|Turtle	2N
+Ilha das Tartarugas|Turtle Island|Tartarugas|Turtle	3I
 Tartarugas|Turtles	3M
 Rio Tartarugas|Tartarugas	3R
 Praia das Tartarugas|Tartarugas	3p
-Ilha das Tartarugas|Turtle Island|Tartarugas|Turtle	3I
 Ilha da Tartaruguinha|Tartaruguinha	3I
 Tartarus Montes	3m
 Tartas	2cerĮ

@@ -29,10 +29,10 @@ Lac Nemenjiche|Nemenjiche	3L
 Mount Nemërçkë|Nemërçkë	2m
 USS Nemes|Nemes	3N
 Estádio Nemesio Díez|Nemesio Diez Stadium|Nemesio Díez	2E
-Nemesis	3N
 Mount Nemesis|Nemesis	3m
-HMS Nemesis|Nemesis	2N
 USS Nemesis|Nemesis	3N
+Nemesis	3N
+HMS Nemesis|Nemesis	2N
 SS Nemesis|Nemesis	3N
 Nemesnádudvar	3ceĻ
 Nemesvámos	3ceĻ
@@ -57,8 +57,8 @@ Nemor River|Nemor	3r
 Nemours	3ceĮ
 Nemours Mansion and Gardens	3Bu
 Nemours-Nedroma	3m
-Nemrut	2v
 Lake Nemrut|Nemrut	2L
+Nemrut	2v
 Nemrut Caldera	3BP
 Mount Nemrut National Park|Nemrut National Park|Mount Nemrut	3BP
 Nemsar	3r

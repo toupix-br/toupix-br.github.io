@@ -76,8 +76,8 @@ Kondoma	2r
 Kon Dơng	3acƋ
 Kondopoga	3NceŲ
 Kondopoga Museum|Kondopoga	3u
-Kondor Castle|Kondor	3Bk
 Ilha Condor|Kondor Island|Kondor	3i
+Kondor Castle|Kondor	3Bk
 Kondoro	3r
 Kondoros	3ceĻ
 Kondostrov	3i
@@ -146,8 +146,8 @@ Konglomeratfjellet	3m
 Kong Ludvigøyane	3i
 Kongma Tse	3m
 Kongō|Japanese battleship Kongō	2N
-Mount Kongō|Kongō	2m
 Japanese corvette Kongō|Kongō	3N
+Mount Kongō|Kongō	2m
 Kongo University|Kongo	3U
 Mount Kongōdō|Kongōdō	3m
 Kong Olaf	3N
@@ -276,14 +276,14 @@ Koning Willem II Stadion	2E
 Koninklijke Atletiek Associatie Gent|KAA Gent	1O
 Koninklijke Football Club Germinal Beerschot|Beerschot A.C.	2Ot
 Koninklijke Football Club Lommelse Sportkring|K.F.C. Lommel S.K.	3Ot
-Koninklijke HFC	3Ot
+Koninklijke HFC	3Otǁ
 Koninklijke Lierse Sportkring|Lierse S.K.	2O
 Koninklijke Militaire Academie Bandoeng	3U
 Koninklijke Racing Club Genk|K.R.C. Genk	1O
 Koninklijke Racing Club Zuid en West-Vlaanderen|K.R.C. Zuid-West-Vlaanderen	3Ot
 Koninklijke Rupel Boom Football Club|K. Rupel Boom F.C.|K. Rupel Boom	3Ot
 Koninklijke Standaard Wetteren	3Ot
-Koninklijke UD	3Ot
+Koninklijke UD	3Otǁ
 Koninklijke Voetbalclub Oostende|KV Oostende	2O
 Koninklijk Kabinet van Zeldzaamheden	3u
 Konispol	3ceĆ
@@ -394,11 +394,11 @@ Konstantin Vasilyev Museum|Konstantin Vasilyev	3u
 Konstantynów	3ceŬ
 Konstantynów Łódzki	3ceŬ
 Palácio Konstanty Zamoyski|Konstanty Zamoyski Palace|Konstanty Zamoyski	3Bk
-FC Konstanz|Konstanz	3Ot
+FC Konstanz|Konstanz	3Otǀ
 Konstanz	2Nce
 Konstanzer Ach	3r
 Konstanz Minster	2Bg
-SC Konstanz-Wollmatingen|Konstanz-Wollmatingen	3Ot
+SC Konstanz-Wollmatingen|Konstanz-Wollmatingen	3Otǀ
 Konstfack	2U
 Konsthall|Göteborgs konsthall	3Bu
 Konst på Hög	3Bu
@@ -444,13 +444,15 @@ Estádio Municipal Metropolitano de Cônia|Konya Büyükşehir Stadium|Municipal
 Konya Ereğli Museum|Konya Ereğli	3Bu
 Konya Ethnography Museum|Konya Ethnography	3Bu
 Konya Food and Agriculture University|Konya Food and Agriculture	3U
-Konya İdman Yurdu	3t
+Konya İdman Yurdu	3tǁ
 Konyang University|Konyang	3U
 Konyár	3ceĻ
-Konya Şeker S.K.|Anadolu Selçukluspor	3t
+Konya Şeker S.K.|Anadolu Selçukluspor	3tǁ
+Konyaspor Kulübü|Konyaspor	1ǁ
 Konyaspor KIF	3Ot
 Konya Technical University|Konya Technical	3U
 Konyavska mountain|Konyavska	3m
+Konya Yolspor	3ǁ
 Konyrtau	3m
 Konyshevka	3ceŲ
 Konyug	3r

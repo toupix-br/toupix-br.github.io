@@ -1,10 +1,12 @@
 FC Săcele|Săcele	3Ot
-Fußball-Club Sachsen Leipzig 1990|FC Sachsen Leipzig|Sachsen Leipzig	2Ot
+Fußball-Club Sachsen Leipzig 1990|FC Sachsen Leipzig|Sachsen Leipzig	2Otǀ
 Şagadam FK|FC Şagadam|Şagadam	2t
 Football Club Saint-Éloi Lupopo|FC Saint Eloi Lupopo|Saint Eloi Lupopo	2t
-FC Saint-Lô Manche|Saint-Lô Manche	3Ot
-F.C. Saint-Louis	3Ot
-Football Club de Saint-Louis Neuweg|FC Saint-Louis Neuweg|Saint-Louis Neuweg	3Ot
+FC Saint-Jean-le-Blanc	3ǀ
+FC Saint-Leu 95	3ǀ
+FC Saint-Lô Manche|Saint-Lô Manche	3Otǀ
+F.C. Saint-Louis	3Otǀ
+Football Club de Saint-Louis Neuweg|FC Saint-Louis Neuweg|Saint-Louis Neuweg	3Otǀ
 FC Sakhalinets|Sakhalinets	3Ot
 FC Sakhalin Iujno-Sakhalinsk|FC Sakhalin Yuzhno-Sakhalinsk|Sakhalin Iujno-Sakhalinsk|Sakhalin Yuzhno-Sakhalinsk	2t
 FC Saksan|Saksan	3Ot
@@ -43,23 +45,23 @@ Football Club Saxan|FC Saxan|Saxan	2Ot
 FC Sayana Haskovo|Sayana Haskovo	3Ot
 Fussballclub Schaan|FC Schaan|Schaan	2Ot
 FC Schaffhausen|Schaffhausen	2O
-FC Schalke 04 II|Schalke 04 II	3Ot
+FC Schalke 04 II|Schalke 04 II	3Otǀ
 FC Schifflange 95|Schifflange 95	3Ot
-FC Schönberg 95|Schönberg 95	3Ot
+FC Schönberg 95|Schönberg 95	3Otǀ
 FC Schötz|Schötz	3Ot
-F.C. Schweighouse	3Ot
+F.C. Schweighouse	3Otǀ
 FC Seasters|Seasters	3t
 FC Seefeld ZH|Seefeld ZH	3Ot
 FC Sekirovo|Sekirovo	3Ot
 FC Senec|Senec	3Ot
-FC Sens|Sens	3Ot
+FC Sens|Sens	3Otǀ
 F.C. Septemvri Tervel	3Ot
 FC Séquence de Dixinn|Séquence de Dixinn	3t
-Futebol Clube de Serpa|F.C. Serpa	3Ot
+Futebol Clube de Serpa|F.C. Serpa	3Otǁ
 FC Serp i Molot Moscow|Serp i Molot Moscow	3Ot
 FC Servis-Kholod-Smena Moscow|Servis-Kholod-Smena Moscow	3Ot
 FC Seso Câmpia Turzii|Seso Câmpia Turzii	3Ot
-Football Club de Sète 34|FC Sète|Sète	2O
+Football Club de Sète 34|FC Sète|Sète	2Oǀ
 FC Sevastopol|Sevastopol	2t
 FC Sevastopol-2|Sevastopol-2	3Ot
 FC Sever Murmansk|Sever Murmansk	3t
@@ -111,7 +113,8 @@ FC Sibiryak Bratsk|Sibiryak Bratsk	3t
 FC Sibiu|Sibiu	3Ot
 FC Silmash Kharkiv|Silmash Kharkiv	3Ot
 FC Silon Táborsko|Silon Táborsko	3Ot
-FC Singen 04|Singen 04	3Ot
+F.C. Simiotin	3ǀ
+FC Singen 04|Singen 04	3Otǀ
 FC Sîngerei|Sîngerei	3Ot
 FC Sinimustat|Sinimustat	3t
 Football Club Sion|FC Sion|Sion	1O
@@ -163,7 +166,7 @@ FC Smolensk|Smolensk	3Ot
 FC Smolevichi|Smalavičy|Smolevichi	2Ot
 FC Smorgon|Smorgon	2Ot
 Federatie Culturele Sportvereniging Nacional|FCS Nacional	3t
-Football Club Sochaux-Montbéliard|FC Sochaux-Montbéliard|Sochaux-Montbéliard	1O
+Football Club Sochaux-Montbéliard|FC Sochaux-Montbéliard|Sochaux-Montbéliard	1Oǀ
 FC Sochi|Sochi	3t
 FC Sochi-04|Sochi-04	3t
 FC Sochi-2|Sochi-2	3Ot
@@ -187,7 +190,7 @@ FC South End|South End	3t
 FC SOYUZ-Gazprom Izhevsk|SOYUZ-Gazprom Izhevsk	3t
 F.C. Sozopol	3Ot
 FC Spaeri|Spaeri	2t
-FC Spandau 06|Spandau 06	3Ot
+FC Spandau 06|Spandau 06	3Otǀ
 FC Spartak-2 Moscow|Spartak-2 Moscow	3Ot
 FC Spartak-Arktikbank Arkhangelsk|Spartak-Arktikbank Arkhangelsk	3t
 FC Spartak-Bratskiy Yuzhny|Spartak-Bratskiy Yuzhny	3t
@@ -224,6 +227,7 @@ FC Spicul Chișcăreni|Spicul Chișcăreni	3Ot
 FC Spicul Fălești|Spicul Fălești	3Ot
 FC Spitak|Spitak	3t
 FC Sportakademklub Moscou|FC Sportakademklub Moscow|Sportakademklub Moscou|Sportakademklub Moscow	3Ot
+F.C. sportif Rumilly	3ǀ
 F.C. Sporting Genzano	3OtĂ
 FC Sporting Trestieni|Sporting Trestieni	3Ot
 FC Sportist General Toshevo|Sportist General Toshevo	3Ot
@@ -231,14 +235,16 @@ FC Sportist Svoge|Sportist Svoge	3Ot
 FC Sportul Studențesc București|Sportul Studențesc București	2Ot
 FC Sputnik Kimry|Sputnik Kimry	3t
 FC Sputnik Rechitsa|Sputnik Rechitsa	2t
-FCSR Haguenau	3Ot
+FCSR Haguenau	3Otǀ
+FCSR Obernai	3ǀ
 FC Stade Lausanne-Ouchy|Stade Lausanne-Ouchy	2Ot
 Football Club Stade Nyonnais|FC Stade Nyonnais|Stade Nyonnais	2Ot
-Fußball-Club Stahl 1998 Brandenburg e. V.|FC Stahl Brandenburg|Stahl Brandenburg	2Ot
+Fußball-Club Stahl 1998 Brandenburg e. V.|FC Stahl Brandenburg|Stahl Brandenburg	2Otǀ
 FC Stal-2 Alchevsk|Stal-2 Alchevsk	3Ot
 Stal Alchevsk|FC Stal Alchevsk	2t
 Football Club Stal Kamianske|FC Stal Kamianske|Stal Kamianske	2t
 FC Standart Novi Sanzhary|Standart Novi Sanzhary	3Ot
+FC Starnberg	3ǀ
 FC Start Chuhuiv|Start Chuhuiv	3Ot
 FC Starye Dorogi|Starye Dorogi	3Ot
 FC Stary Oskol|Stary Oskol	3t
@@ -250,13 +256,15 @@ FC Steel Trans Ličartovce|Steel Trans Ličartovce	3Ot
 FC Stenlies|Stenlies	3Ot
 FC St. Gallen|St. Gallen	1O
 FC St. Gallen Frauen|St. Gallen Frauen	3Ot
-FC St. Georg Hamburg|St. Georg Hamburg	3Ot
+FC St. Georg Hamburg|St. Georg Hamburg	3Otǀ
 F.C. St Helens	3Ot
 FC Știința Bacău|Știința Bacău	3Ot
 FC ŠTK 1914 Šamorín|ŠTK 1914 Šamorín	3Ot
 FC Stockholm Internazionale|Stockholm Internazionale	3Ot
-FC St. Pauli|St. Pauli	1Ot
-FC Strausberg|Strausberg	3Ot
+FC Stollberg	3ǀ
+FC St. Pauli|St. Pauli	1Otǀ
+FC St. Pauli II	3ǀ
+FC Strausberg|Strausberg	3Otǀ
 FC Strila Poltava|Strila Poltava	3t
 FC Strogino Moscow|Strogino Moscow	3Ot
 FC Stroitel Kamensk-Shakhtinsky|Stroitel Kamensk-Shakhtinsky	3Ot

@@ -1,11 +1,18 @@
+Ruga|Rugila	2ǻ
+Rugaas	3ȉ
 Rugard Otto Gropp	3f
 Rugare Magarira	3E
 Rugayah	3cy
-Rugenio Josephia	3EFg
-Ruger	3m
+Ruge	3Ȃ
+Rugelj	3ȇ
+Rugenio Josephia	3EFgǩ
+Ruger	3mȂ
 Ruger Hauer	3m
 Ruggedman	3em
 Rugger Ardizoia	3EĮ
+Ruggeri	3ȁ
+Ruggerina	3ȍ
+Ruggero	3ȍ
 Ruggero Alfredo Michahelles	3ps
 Ruggero Andreozzi	3a
 Ruggero Balli	3EĬ
@@ -18,20 +25,20 @@ Ruggero Bondino	3m
 Ruggero Bonghi|Ruggiero Bonghi	3Wě
 Ruggero Borghi	3EĬ
 Ruggero Calbi	3WĔ
-Ruggero Cannito|Ruggiero Cannito	3EF
+Ruggero Cannito|Ruggiero Cannito	3EFǤ
 Ruggero Capodaglio	3a
 Ruggero Cappuccio	3W
 Ruggero Cara	3a
-Ruggero Casari	3EFg
+Ruggero Casari	3EFgǤ
 Ruggero Ceppellini	3cy
 Ruggero Chiesa	3mu
 Ruggero Cini	3hm
 Ruggero Cobelli	3cyĔ
 Ruggero Cori	3m
 Ruggero De Daninos	3a
-Ruggero de I Timidi	3m
+Ruggero de I Timidi|Andrea Sambucco	3mǳ
 Ruggero Deodato	2Wad
-Ruggero Di Cuonzo	3EF
+Ruggero Di Cuonzo	3EFǒǤ
 Ruggero Dipaola	3d
 Ruggero Dondé	3s
 Ruggero Dondi	3a
@@ -44,19 +51,19 @@ Ruggero Gerlin	3mĨ
 Ruggero Giacomini	3ě
 Ruggero Gialdini	3EĬ
 Ruggero Guarini	3W
-Ruggero Jacobbi	3Wd
+Ruggero Jacobbi	3Wdǵ
 Ruggero Lenci	3rs
 Ruggero Leoncavallo	1WhmĨ
 Ruggero Lolini	3m
 Ruggero Lupi	3a
 Ruggero Maccari	3Wd
 Ruggero Maghini	3hm
-Ruggero Maineri	3CEF
+Ruggero Maineri	3CEFǤ
 Ruggero Manna	3hm
-Ruggero Mannes	3EF
+Ruggero Mannes	3EFǩ
 Ruggero Marchi	3a
 Ruggero Maregatti	3E
-Ruggero Marino	3W
+Ruggero Marino	3Wǵ
 Ruggero Marzoli	3EĬ
 Ruggero Mastroianni	3a
 Ruggero Melgrati	3EP
@@ -73,15 +80,15 @@ Ruggero Pazzi	3ps
 Ruggero Pertile	3Eī
 Ruggero Pignotti	3a
 Ruggero Preto	3EP
-Ruggero Radice	3CEF
+Ruggero Radice	3CEFǤ
 Ruggero Raimondi	3am
-Ruggero Riva	3EF
+Ruggero Riva	3EFǤ
 Ruggero Rosi	3a
 Ruggero Rossato	3EG
 Ruggero Rossi De Mio	3E
 Ruggero Rovan	3s
 Ruggero Ruggeri	3a
-Ruggero Salar	3CEF
+Ruggero Salar	3CEFǝǤ
 Ruggero Santilli	3c
 Ruggero Savinio	3Wp
 Ruggero Scandiuzzi	3m
@@ -93,14 +100,15 @@ Ruggero Tracchia	3ĝ
 Ruggero Trevisan	3E
 Ruggero Ubertalli	3E
 Ruggero Valli	3a
-Ruggero Vasari	3W
+Ruggero Vasari	3Wǵ
 Ruggero Verity	3cyĔ
 Ruggero Verroca	3ES
 Ruggero Y. Quintavalle	3W
 Ruggero Zangrandi	3Wě
-Ruggero Zanolla	3CEF
+Ruggero Zanolla	3CEFǤ
+Ruggieri	3ȁ
 Ruggieri Apuliese	3W
-Ruggiero Amico	3W
+Ruggiero Amico	3Wǵ
 Ruggiero de Ruggieri	3p
 Ruggiero Fedeli	3Ohm
 Ruggiero Gabaleone di Salmour	3ě
@@ -109,16 +117,19 @@ Ruggiero Guariglia	3E
 Ruggierone da Palermo	3W
 Ruggiero Orofino	3m
 Ruggiero Ricci	2m
-Ruggiero Rizzitelli	2EF
+Ruggiero Rizzitelli	2EFǓǝǤǮ
 Ruggiero Romano	3ě
 Ruggiero Santini	3ĝ
 Ruggiero Torelli	3ct
 Ruggier Trofeo	3m
 Ruggieru Friggieri	3EF
-Ruggy Joof	3EFj
+Ruggles	3ȄȊ
+Ruggles-Brise	3Ȅ
+Ruggy Joof	3EFjǪ
 Rugiatu Kallon	3E
-Rugido	3E
+Rugido	3Eǰ
 Rugigana Evariste	3ě
+Rugile	3ȏ
 Rugilė Bartaševičiūtė	3E
 Rugilė Barzdžiukaitė	3d
 Rugile Lavickyte	3EV
@@ -126,6 +137,8 @@ Rugilė Miklyčiūtė	3Eī
 Rugilė Mileišytė	3EN
 Rugile Rulyte	3EFgj
 Rugilė Tamošiūnaitė	3E
+Rugină	3ȇ
+Ruginienė	3ȇ
 Rugmini Gopalakrishnan	3m
 Rugsted & Kreutzfeldt	36m
 Ru Guang	3E

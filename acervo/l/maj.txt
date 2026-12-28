@@ -72,8 +72,8 @@ Majeoksan	3m
 Majerova skala	3m
 Mount Majerus|Majerus	3m
 RMS Majestic|Majestic	2N
-HMS Majestic|Majestic	2N
 SS Majestic|RMS Majestic|Majestic	3N
+HMS Majestic|Majestic	2N
 Majestic FC|Majestic	3t
 Majestic	3N
 Mount Majestic|Majestic	3m

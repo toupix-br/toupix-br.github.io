@@ -43,11 +43,11 @@ Rivello	3ceł
 Rio Rivellone|Rivellone	3r
 Rivenæsnuten	3m
 Rivenoskulen	3m
-River Island|Island|River	3Mi
 As River	3r
+Uma River	3r
+River Island|Island|River	3Mi
 Rio Cachoeira|Cachoeira River|River	2R
 Rio Castelo|Castelo River|River	3R
-Uma River	3r
 Cachoeira River|River	3R
 Rivera	3ğ
 River Abasha Waterfall Natural Monument|Abasha Waterfall Natural Monument	3BC
@@ -91,6 +91,7 @@ Rio Arun|River Arun|Arun	2r
 River Ash	3r
 River Ashburn|Ashburn	3r
 River Ashop|Ashop	3r
+River Atlético Clube	2ǂ
 River Aughrim|Aughrim	3r
 River aux Sables|aux Sables	3r
 River Averon|Abhainn Abharain|Averon	3r
@@ -281,7 +282,7 @@ River Erriff|Erriff	3r
 Rio Esk|River Esk	2r
 River Esk	2r
 River Eske|Eske	3r
-River Esporte Clube|Esporte Clube	3bt
+River Esporte Clube|Esporte Clube	3btǂ
 River Etherow|Etherow	3r
 River Evelix|Abhainn Èibhleag|Evelix	3r
 River Evenlode|Evenlode	3r
@@ -369,8 +370,8 @@ River Hyndburn|Hyndburn	3r
 River Idle|Idle	3r
 river Ilak|Ilak	3r
 River Ilheense Esporte Clube|Ilheense Esporte Clube	3bt
-Riverin River|rivière Riverin|Riverin	3r
 Lac Riverin|Riverin	3L
+Riverin River|rivière Riverin|Riverin	3r
 River Ingol|Ingol	3r
 River Ingrebourne|Ingrebourne	3r
 River Inny|Inny	3r
@@ -498,8 +499,8 @@ River Oich|Abhainn Obhaich|Oich	3r
 River Okement|Okement	3r
 River Onny|Onny	3r
 River Orchy|Orchy	3r
-Rio Öre|Öre River|River Ore	3r
 River Ore|Abhainn Oir	3r
+Rio Öre|Öre River|River Ore	3r
 River Orrin|Abhainn Oirrinn|Orrin	3r
 Rio Orwell|River Orwell|Orwell	2r
 River Otter|Otter	3r
@@ -593,8 +594,8 @@ Riverside Museum|Riverside	2Bu
 USS Riverside|Riverside	3N
 Riverside	1ƐƕƙƛơƤƫƯ
 Riverside Art Museum|Riverside Art	3u
-Riverside Avenue Bridge|Riverside Avenue	3o
 Hoquiam River Bridge|Riverside Avenue Bridge|Hoquiam River|Riverside Avenue	3o
+Riverside Avenue Bridge|Riverside Avenue	3o
 Riverside Bach	3N
 Riverside Centre, Brisbane	3ABT
 Riverside Century Plaza Main Tower	3ABT
@@ -754,9 +755,9 @@ Rives	3ceĮ
 Rivesaltes	3ceĮ
 Mount Rivett|Rivett	3m
 Rivier University|Rivier	3U
+MS Riviera|Riviera	3N
 Riviera|Riviera Hotel and Casino	2ABT
 HMS Riviera|Riviera	3N
-MS Riviera|Riviera	3N
 riviera bridge|riviera	3o
 Riviera Beach	3cnƇơ
 Riviera Ridge	3m
@@ -1178,8 +1179,8 @@ Rivière Newport	3r
 Rivière Niagarette	3r
 Rivière Nicobi	3r
 Niger River|rivière Niger	3r
-Rivière Noire	2r
 Noire River|rivière Noire|Noire	3r
+Rivière Noire	2r
 Rivière Nomans	3r
 Rivière Notawassi	3r
 Rivière Nottaway	2r
@@ -1243,8 +1244,8 @@ Saint-Augustin River|rivière Saint-Augustin|Saint-Augustin	3r
 Rivière Saint-Cyr	3r
 Rivière Saint-Denis	3r
 rivière Sainte-Anne	2r
-Rivière Sainte-Marguerite	3r
 Sainte-Marguerite River|rivière Sainte-Marguerite|Sainte-Marguerite	3r
+Rivière Sainte-Marguerite	3r
 Rivière Sainte-Marie	3r
 Saint-François River|rivière Saint-François|Saint-François	3r
 Rivière Saint-Germain	3r

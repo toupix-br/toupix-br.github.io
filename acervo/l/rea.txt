@@ -1,13 +1,13 @@
 Rea	3ceł
 Reach Island|Reach	3i
 Reach	3M
-Read Island|Read	3i
 Mount Read|Read	3m
+Read Island|Read	3i
 Read Bridge|Read	3Bo
 Reade Peak|Reade	3m
 Readfield	3cnƇ
-Reading Football Club|Reading F.C.|Reading	1Oā
 Universidade de Reading|University of Reading|Reading	2U
+Reading Football Club|Reading F.C.|Reading	1Oā
 USS Reading|Reading	3N
 Reading Museum|Reading	3Bu
 Reading Bridge|Reading	3o
@@ -68,6 +68,7 @@ Real Club Deportivo de A Coruña|Deportivo de A Coruña	1Otă
 Real Club Deportivo de La Coruña B|Deportivo Fabril	2Otă
 Real Club Deportivo Mallorca|RCD Mallorca	1Oă
 Real Club Deportivo Oviedo	3Otă
+Real Clube Nogueirense	3ǁ
 Real Club España	3t
 Real Club Recreativo de Huelva|Recreativo de Huelva	1Oă
 Real Club Victoria	3Otă
@@ -101,6 +102,7 @@ Museu Real de Ontário|Royal Ontario Museum|Real de Ontário|Royal Ontario	2Bu
 Palácio Real de Oslo|Royal Palace, Oslo|Real de Oslo	2Bk
 Palácio Real de Phnom Penh|Royal Palace|Real de Phnom Penh|Royal	2Bk
 Palácio Real de Riofrio|Royal Palace of Riofrío|Real de Riofrio	3Bku
+Real Desportivo Ariquemes Futebol Clube	3ǂ
 Real Destroyer	3t
 Museu Real de Tanques|Royal Tank Museum|Real de Tanques|Royal Tank	3Bu
 Palácio Real de Tonga|Real de Tonga	2Bk
@@ -116,8 +118,8 @@ Realengo Futebol Clube	3bt
 Reales Alcázares de Sevilla|Reales Alcázares	1Bk
 Reales de Miranda	3Ā
 Reales Estudios de San Isidro	3U
-Real Esporte Clube	3bt
-Real Esportivo e Recreativo Beltronense	3bt
+Real Esporte Clube	3btǃ
+Real Esportivo e Recreativo Beltronense	3btǃ
 Real Esppor Club|Deportivo La Guaira F.C.|Deportivo La Guaira	3tĀ
 Real Estelí Fútbol Club|Real Estelí F.C.|Real Estelí	3t
 Real Familia	3N
@@ -194,9 +196,9 @@ Real Sociedad Deportiva de Zacatecas	3t
 Real Sociedade Independente	3bt
 Real Sociedad Gimnástica de Torrelavega|Gimnástica de Torrelavega	2Otă
 Realspitze	3m
-Real Sport Arte Clube	3bt
-Real Sport Club	3bt
-Real Sport Clube	2Ot
+Real Sport Arte Clube	3btǃ
+Real Sport Club	3btǃ
+Real Sport Clube	2Otǁ
 Real Sporting de Gijón|Sporting de Gijón	1Oă
 Real Sporting de Gijón C	3Otă
 Real Sporting San José	3Otă
@@ -231,8 +233,8 @@ Rea Peak	3m
 HMS Reaper|Reaper	3N
 USS Reaper|Reaper	3N
 Reaper	3N
-Rearguard Mountain|Rearguard	3m
 Mount Rearguard|Rearguard	3m
+Rearguard Mountain|Rearguard	3m
 Rearguard Falls|Rearguard	3BC
 Rearlaplap	3i
 Rear Muota Bridge|Rear Muota	3o

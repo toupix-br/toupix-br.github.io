@@ -28,9 +28,9 @@ Aşağıokçular	3acƃ
 Aşağıpınarbaşı	3acƃ
 Japanese destroyer Asagumo|Asagumo	2N
 Asahan River|Asahan	2r
+Asahi|Japanese battleship Asahi	2Nacń
 Asahi Breweries|Asahi	2M
 Monte Asahi|Asahi-dake|Asahi	2mv
-Asahi|Japanese battleship Asahi	2Nacń
 Asahi River|Asahi	3r
 Mount Asahi|Asahi	2m
 Asahi University|Asahi	3U
@@ -50,9 +50,10 @@ Asahi Super Dry	3M
 Åsa IF	3Ot
 AS Aigle Rouge	3t
 AS Aïn M'lila	3t
-ASA Issy	3Ot
+ASA Issy	3Otǀ
 Asaita	3cf
-AS Aix-en-Provence	3Ot
+A.S. Aix	3ǀ
+AS Aix-en-Provence	3Otǀ
 Asak Church|Asak	3g
 Asaka	3acń
 Asaka City Museum|Asaka City	3u
@@ -69,7 +70,8 @@ Asakura City Akizuki Museum|Asakura City Akizuki	3u
 Asakura Museum of Sculpture	3Bu
 Asakusa Bridge|Asakusa	3Bo
 Asakusa Imahan	3M
-AS Algrange	3Ot
+AS Akyazıspor	3ǁ
+AS Algrange	3Otǀ
 Association Sportive d'Ali-Sabieh|AS Ali Sabieh Djibouti Télécom	3t
 As Allelé	3m
 Asalnai	3L
@@ -81,6 +83,7 @@ Mount Asamakakushi|Asamakakushi	3m
 Asama Maru	3N
 Asamankese	3cf
 Asamhaus	3Bk
+A.S. Amicale	3ǀ
 Asan River|Asan	3r
 Asan	3ac
 Japanese destroyer Asanagi|Asanagi	3N
@@ -109,11 +112,12 @@ A.S. Arue	3t
 Asarums IF	3Ot
 Āsasa	3cf
 Museu Asas de um Sonho|Wings of a Dream Museum|Asas de um Sonho|Wings of a Dream	3Bu
-Asas Futebol Clube	3bt
+Asas Futebol Clube	3btǂ
 AS Ashanti Golden Boys	3t
 Japanese destroyer Asashimo|Asashimo	3N
 Japanese destroyer Asashio|Asashio	2N
 Asashio Bridge|Asashio	3o
+Asaşspor 1972	3ǁ
 ASA Târgu Mureș	3Ot
 AS Athlétic Adjamé	3t
 A.S. Atletico Calcio	3OtĂ
@@ -123,8 +127,9 @@ Japanese destroyer Asatsuyu|Asatsuyu	3N
 Rio Asău|Asău River|Asău	3r
 Asău	3ceŰ
 Rio Asăul Mic|Asăul Mic River|Asăul Mic	3r
+AS Aulnoye	3ǀ
 ASA University Bangladesh	3U
-AS Auteuil	3Ot
+AS Auteuil	3Otǀ
 Asau Village	3c
 Asava	3r
 Asavka	3r
@@ -137,8 +142,9 @@ Asbach-Bäumenheim	3ceĤ
 AS Bakaridjan	3t
 Association Sportive de Bamako|AS Bamako	3t
 AS Banque de l'Habitat	3t
+A.S. Baume-les-Dames	3ǀ
 ASB Bridge	3Bo
-Association Sportive Beauvais Oise|AS Beauvais Oise	2Ot
+Association Sportive Beauvais Oise|AS Beauvais Oise	2Otǀ
 Asbeke	3r
 Asberg	3m
 Åsberget	3m
@@ -149,8 +155,8 @@ Asbestos	3cnĖ
 Asbestos Creek Falls|Asbestos Creek	3BC
 Asbestovskiy	3ceŲ
 Āsbe Teferī	3cf
-AS Béziers	3Ot
-Avenir sportif Béziers|AS Béziers	3Ot
+AS Béziers	3Otǀ
+Avenir sportif Béziers|AS Béziers	3Otǀ
 AS Binah	3t
 A.S. Bisceglie Calcio 1913	3OtĂ
 Association de Soccer de Blainville|AS Blainville	3t
@@ -163,19 +169,19 @@ Asbury Lake	3cnƇƖ
 SS Asbury Park|Asbury Park	3N
 Asbury Park	3cnƇ
 Asbury United Methodist Church|Asbury United Methodist	3g
-ASC 1898 Bremen	3Ot
-ASC Agouado	3Ot
+ASC 1898 Bremen	3Otǀ
+ASC Agouado	3Otǀ
 Ascain	3ceĮ
 Ascain Roman bridge|Ascain Roman	3Bo
 RMS Ascania|Ascania	3N
-Association Sportive de Cannes Football|AS Cannes	2O
+Association Sportive de Cannes Football|AS Cannes	2Oǀ
 Association Sportive Capoise|AS Capoise	3t
 Ascari	3N
 Ascaro|RN Ascaro	3N
 ASC Assaba	3t
 Association Sportive Cavaly|AS Cavaly	3t
-ASC Biesheim	3Ot
-ASC Black Stars	3Ot
+ASC Biesheim	3Otǀ
+ASC Black Stars	3Otǀ
 ASC Corona 2010 Brașov	3Ot
 ASC CS Sucrière	3t
 Ascea	3ceł
@@ -231,6 +237,7 @@ Aschach an der Steyr Parish Church|Aschach an der Steyr Parish	3g
 Aschaff	3r
 Aschaffenburg	3ceĤ
 Aschanti IV	3N
+A.S. Chapelloise	3ǀ
 Aschau	3cerĊ
 Aschau am Inn	3ceĤ
 Aschauer Ache	3r
@@ -243,7 +250,7 @@ Ascheberg	3ceĤ
 Association Sportive Cheminots|AS Chéminots	3t
 Aschenstein	3m
 Aschentalshalbe	3m
-AS Cherbourg Football	3Ot
+AS Cherbourg Football	3Otǀ
 Aschères-le-Marché	3ceĮ
 Lake Aschersleben|Aschersleben	3L
 Aschersleben	3ceĤ
@@ -253,20 +260,22 @@ Aschiagar River|Aschiagar	3r
 Aschibutak	3r
 Aschisay	3r
 ASC HLM	3t
+AS Choisy-le-Roi	3ǀ
 Ås Church	3Bg
 Ascianghi|RN Ascianghi	3N
 Asciano	3ceł
 Asciano–Monte Antico railway	3Bu
 AS Cimentul Fieni	3Ot
 ASC Imraguens	3t
-A.S. Cités Amélie Wittelsheim	3Ot
+A.S. Cités Amélie Wittelsheim	3Otǀ
 Association Sportive et Culturelle Diaraf|ASC Jaraaf	3t
 Association Sportive et Culturelle Jeanne d'Arc|ASC Jeanne d'Arc	2t
 ASC Kédia	3t
 ASC Ksar	3t
-Association Sportive et Culturelle Le Geldar|ASC Le Geldar	3Ot
+Association Sportive et Culturelle Le Geldar|ASC Le Geldar	3Otǀ
 ASC Mauritel Mobile FC|ASC Mauritel Mobile	3t
 ASC Nasr de Sebkha	3t
+ASC Nienburg	3ǀ
 Asco	3cerī
 FC Ascó|Ascó	3Otă
 Castelo de Ascó|Castell d'Ascó|Ascó	3Bk
@@ -279,7 +288,7 @@ Ascoli Satriano	3ceł
 AS Commune II	3t
 Ascona	3ceĚ
 Ascope	3csũ
-AS Corbeil	3Ot
+AS Corbeil	3Otǀ
 AS Corps Enseignement	3t
 A.S. Cosenza Calcio	3Ă
 HMS Ascot|Ascot	3N
@@ -295,17 +304,18 @@ ASC Police	3t
 ASC Port Autonome	3t
 Ascraeus Mons	2mv
 Ascrea	3ceł
-A.S.C. Rémire	3Ot
+A.S.C. Rémire	3Otǀ
 Ascrib do Sul|South Ascrib	3i
 ASC Saloum	3t
-ASC Schöppingen	3Ot
+ASC Schöppingen	3Otǀ
 ASC Snim	3t
 ASC Socogim	3t
 ASC Sonalec	3t
 A.S.C. St. Georgen	3OtĂ
-ASC St. Louis Stars	3Ot
+ASC St. Louis Stars	3Otǀ
 ASC Tidjikja	3t
 ASC Trarza	3t
+A.S. Cuines-Val d'Arc	3ǀ
 As Curtas|Les Courtes	3m
 Mount Ascutney|Ascutney	3m
 USS Ascutney|Ascutney	3N
@@ -446,7 +456,7 @@ A.S.D.P. Ribera 1954	3OtĂ
 A.S.D. Pro Romans	3Ă
 Associazione Sportiva Dilettantistica Pro Settimo & Eureka|A.S.D. Pro Settimo & Eureka	3OtĂ
 A.S.D. Quarto	3OtĂ
-Association Sportive Dragon|A.S. Dragon	3Ot
+Association Sportive Dragon|A.S. Dragon	3Otǀ
 Amicale Sportive Dragons|AS Dragons	2t
 AS Dragons FC de l'Ouémé	2t
 A.S.D. Ragusa Calcio	3OtĂ
@@ -528,7 +538,7 @@ Aselbach	3r
 Åselistraumen bridge|Åselistraumen	3Bo
 Asem River|Asem	3r
 Asembagus	3acļ
-ASE Muroise Foot	3Ot
+ASE Muroise Foot	3Otǀ
 Åsen Church|Åsen	3Bg
 Asen	3ceđ
 Asendorf	3ceĤ
@@ -545,14 +555,16 @@ Aserrí FC|Aserrí	3t
 Aserrí	3c
 Aserrío de Gariché	3cŨ
 Asesyogan	3r
-ASL Sport Guyanais|A.S. et littéraire Le Sport guyanais	3Ot
-A.S. Étrœungt	3Ot
-AS Evry	3Ot
-AS Excelsior	3Ot
+AS Étaples	3ǀ
+ASL Sport Guyanais|A.S. et littéraire Le Sport guyanais	3Otǀ
+A.S. Étrœungt	3Otǀ
+AS Evry	3Otǀ
+AS Excelsior	3Otǀ
 Asey Island|Pulau Asey|Asey	3i
+AS Fabrègues	3ǀ
 ASFA Dakar	3t
 ASFAG	3t
-Association Sportive Forézienne Andrézieux-Bouthéon|ASF Andrézieux	3Ot
+Association Sportive Forézienne Andrézieux-Bouthéon|ASF Andrézieux	3Otǀ
 Association Sportive des Forces Armées Nigériennes|AS FAN Niamey	3t
 AS FAR	3t
 Asfar Lake|Asfar	3L
@@ -565,8 +577,8 @@ Asfordby	3ceİ
 AS Fortior	3t
 A.S. Fortis Spoleto F.C.|A.S. Fortis Spoleto	3OtĂ
 AS Fortuna	3t
-AS Française	3Ot
-Association Sportive de Furiani-Agliani|AS Furiani-Agliani	3Ot
+AS Française	3Otǀ
+Association Sportive de Furiani-Agliani|AS Furiani-Agliani	3Otǀ
 FK Ashgabat|FC Aşgabat|Ashgabat|Aşgabat	2t
 AS Gabès	3t
 As-Gadao	3i
@@ -576,26 +588,28 @@ Asgarabad Bridge|Asgarabad	3o
 Monte Asgard|Mount Asgard|Asgard	2m
 Asgard	3N
 Asgard Peak|Asgard	3m
-AS Gardanne	3Ot
+AS Gardanne	3Otǀ
 AS Garde Nationale	3t
 Asgard II	3N
 Åsgårdstrand Church|Åsgårdstrand	3Bg
 Åsgårdstrand	3ceŤ
 Asgat	3acř
 Associazione Sportiva Giana Erminio|A.S. Giana Erminio	3OtĂ
-AS Gien	3Ot
+AS Gien	3Otǀ
 A.S. Giorgianna	3OtĂ
-ASG Juventus de Sainte-Anne	3Ot
+A.S. Giraumont-Doncourt	3ǀ
+ASG Juventus de Sainte-Anne	3Otǀ
 AS GNN	2t
 Asgog Loch	3L
-AS Gosier	3Ot
+AS Gosier	3Otǀ
+A.S. Grièges - Pont-de-Veyle	3ǀ
 Asgrow	3M
 A.S. Gualdo Calcio	3OtĂ
 Associazione Sportiva Gubbio 1910|A.S. Gubbio 1910	2OtĂ
 ASG Vorwärts Cottbus	3t
-ASG Vorwärts Dessau	3Ot
+ASG Vorwärts Dessau	3Otǀ
 ASG Vorwärts Meiningen	3t
-ASG Vorwärts Neubrandenburg	3Ot
+ASG Vorwärts Neubrandenburg	3Otǀ
 Ash	3ceİ
 Asha	3cerŲ
 Ashab-i Kehf	3m
@@ -608,6 +622,7 @@ Ashanti Gold SC	2t
 Ashanti United S.C.	3t
 Ashap	3r
 Ashar Char	3i
+A.S. hautmontoise	3ǀ
 Ash Avenue Bridge|Ash Avenue	3Bo
 Ashaway	3cnƇ
 Ashayesh	3r
@@ -664,9 +679,9 @@ Ashford United F.C.|Ashford United	3Ot
 Ashgill	3ceİ
 Ash Grove	3cnƇƤ
 Ash Hill	3m
+Japanese destroyer Ashi|Ashi	3N
 Lago Ashi|Lake Ashi|Ashi	2L
 Ashi River|Ashi	3r
-Japanese destroyer Ashi|Ashi	3N
 Ashiana BK	3t
 Mount Ashibetsu|Ashibetsu	3m
 Ashibetsu	3acń
@@ -879,7 +894,7 @@ Asientos	3cnŜ
 Ponte a Sieve|a Sieve	3o
 Ås IF	3Ot
 Asifābād	3acĿ
-A.S. Ifs	3Ot
+A.S. Ifs	3Otǀ
 Asigliano Veneto	3ceł
 Asigliano Vercellese	3ceł
 Āsika	3acĿ
@@ -889,10 +904,10 @@ Asikkala	3ceĭ
 Asil Castle|Asil	3k
 Asilah	3cf
 Asil del Sant Crist	3g
-Association Sportive Ilienne Amateurs|A.S. Ilienne Amateur	3Ot
+Association Sportive Ilienne Amateurs|A.S. Ilienne Amateur	3Otǀ
 Asillo	3csũ
 ASIL Lysi	3Ot
-AS Illzach Modenheim	3Ot
+AS Illzach Modenheim	3Otǀ
 Asilo Rossi	3k
 A.S. ILTEX Lykoi	3t
 Asimba	3m
@@ -928,9 +943,9 @@ Asiru Qucha	3L
 Estádio Asito|Asito Stadion|Asito	2E
 Asiyab Kharabeh Waterfall	3BC
 Aşiyan Museum|Aşiyan	3Bu
-A.S. Javouhey	3Ot
-A.S. Jeunes Tahitiens	3Ot
-ASJ Soyaux	3Ot
+A.S. Javouhey	3Otǀ
+A.S. Jeunes Tahitiens	3Otǀ
+ASJ Soyaux	3Otǀ
 AS Jumeaux de M'zouazia	3t
 ASK	3MceŤ
 AS Kabasha	3t
@@ -1022,10 +1037,10 @@ Askvik kapell	3g
 ASK Voitsberg	3Ot
 Askvoll Church|Askvoll	3Bg
 Askvoll	3ceŤ
-ASK Vorwärts Rostock	3Ot
+ASK Vorwärts Rostock	3Otǀ
 Askyaran	3acČ
 Ås kyrka, Öland	3g
-AS La Châtaigneraie	3Ot
+AS La Châtaigneraie	3Otǀ
 Aslad Moundou	3t
 Aslam	3acƌ
 Aslanapa	3acƃ
@@ -1041,12 +1056,12 @@ Aslockton Castle|Aslockton	3Bk
 Aslockton	3ceİ
 Lodigiani|A.S. Lodigiani	3t
 AS Lokole	3t
-Association Sportive Lössi|A.S. Lössi	3Ot
+Association Sportive Lössi|A.S. Lössi	3Otǀ
 Asloun Castle|Asloun	3Bk
 Aslut	3r
 As'lyunsimos	3r
 AS Mabela a Bana	3t
-Association Sportive Magenta Nickel|AS Magenta	2Ot
+Association Sportive Magenta Nickel|AS Magenta	2Otǀ
 mount Asmai|Asmai	3m
 AS Maïka	3t
 AS Makinku	3t
@@ -1055,58 +1070,62 @@ Asmaløy	3i
 AS Mandé	3t
 Association Sportive Mangasport|AS Mangasport	2t
 Association Sportive Maniema Union|AS Maniema Union	3t
-AS Manu Ura	3Ot
+A.S. Mantes	3ǀ
+AS Manu Ura	3Otǀ
 Āsmār	3ac
 Universidade de Asmara|University of Asmara|Asmara	3U
 Asmara Brewery	3t
 Asmara Calcio	3t
 FC Asmaral Moscow|Asmaral Moscow	3t
 AS Marca FC|AS Marca	3t
-AS Marck	3Ot
+AS Marck	3Otǀ
 Rio Asma|Asma River	3r
 Åsmarka Church|Åsmarka	3Bg
 Avenir Sportif de La Marsa|AS Marsa	2t
-AS Marsouins	3Ot
+AS Marsouins	3Otǀ
 A.C. Martina|A.S. Martina Franca 1947	3OtĂ
 Asmat Museum|Jew|Asmat	3u
 AS Matelots	3t
 Asmat Museum of Culture and Progress	3Bu
 AS Maya	3t
-Association Sportive Municipale Belfortaine Football Club|ASM Belfort	3Ot
+Association Sportive Municipale Belfortaine Football Club|ASM Belfort	3Otǀ
 ASMedia	3M
 A.S. Meteora F.C.|A.S. Meteora	3Ot
+A.S. Metz	3ǀ
 Ašmianka	2r
 Asminderød Church|Asminderød	3g
 AS Minerul Cavnic	3Ot
 AS Mineurs	3t
-Association Sportive Miquelonnaise|A.S. Miquelonnaise	3Ot
+Association Sportive Miquelonnaise|A.S. Miquelonnaise	3Otǀ
+A.S. Mira	3ǀ
 Association Sportive Mirebalais|AS Mirebalais	3t
 AS Momekano	3t
 Association Sportive de Monaco Football Club|AS Monaco FC|AS Monaco	1Ot
 A.S. Monaco F.C.|A.S. Monaco	3t
-Association Sportive du Mont-Dore|A.S. Mont-Dore	3Ot
-AS Monts	3Ot
+Association Sportive du Mont-Dore|A.S. Mont-Dore	3Otǀ
+A.S. Montferrand	3ǀ
+AS Monts	3Otǀ
 Association Sportive Madinet Oran|ASM Oran	3t
 A.S. Morolo Calcio	3OtĂ
-AS Moulins	3Ot
+AS Moulins	3Otǀ
 AS Mouloudia Assa	3t
-A.S. Mulhouse	3Ot
+A.S. Mulhouse	3Otǀ
 Asmundtorp Church|Asmundtorp	3g
 Asmundtorp	3ceŶ
 Ásmundur Sveinsson Sculpture Museum|Ásmundur Sveinsson Sculpture	3Bu
-AS Muret	3Ot
-AS Mutzig	3Ot
-ASM Vénissieux	3Ot
+AS Muret	3Otǀ
+AS Mutzig	3Otǀ
+ASM Vénissieux	3Otǀ
 Lago Asnacocha|Asnacocha	3L
 Asnæs	3ceĥ
 Asnæs Boldklub	3Ot
-Association Sportive Nancy-Lorraine|A.S. Nancy-Lorraine	1O
+Association Sportive Nancy-Lorraine|A.S. Nancy-Lorraine	1Oǀ
 Asneiro	3r
 Åsnen	3L
 Åsnes Church|Åsnes	3Bg
 Åsnes Finnskog Church|Åsnes Finnskog	3Bg
 A.S. Nestos Chrysoupolis	3Ot
-AS New Club	3Ot
+AS New Club	3Otǀ
 AS New Soger	3t
 Association Sportive Nianan|AS Nianan	3t
 Asnières Bridge|Asnières	3Bo
@@ -1118,12 +1137,12 @@ Association Sportive Nationale de la Nigelec|ASN Nigelec	3t
 Asnohuañusja	3m
 A.S. Noicattaro Calcio	3OtĂ
 ASNOM Memorial Center	3Bu
-ASN Pfeil Phönix	3Ot
+ASN Pfeil Phönix	3Otǀ
 Asnyezhytsy	3ceĕ
 AS Nyuki	3t
-Aso	3acrń
 Japanese aircraft carrier Aso|Aso	3N
-Association Sportive d'Origine Arménienne de Valence|ASOA Valence	3Ot
+Aso	3acrń
+Association Sportive d'Origine Arménienne de Valence|ASOA Valence	3Otǀ
 Aso Bridge	3Bo
 ASO Buhuşi	3Ot
 ASOB Vatili	3Ot
@@ -1176,6 +1195,7 @@ Asón River|Asón	2r
 ASO Ormideia	3Ot
 Asopía	3ceĵ
 Asopos	2cerĵ
+AS Ornans	3ǀ
 Aso Rock	3m
 Āsosa	3cf
 Aso SC	3t
@@ -1196,6 +1216,7 @@ Aspach-le-Bas	3ceĮ
 Aspach-le-Haut	3ceĮ
 Aspach Schloss Kneippkurhaus|Schloss Aspach	3k
 Aspad	3r
+AS Panazol	3ǀ
 Aspang Markt	3ceĊ
 A.S. Papenoo	3t
 Aspara	3r
@@ -1243,7 +1264,7 @@ AS Pikine	3t
 Asp’indza	3acı
 Aspin Tower	3ABT
 Aspinwall	3cnƇƯ
-Association Sportive Pirae|A.S. Pirae	2Ot
+Association Sportive Pirae|A.S. Pirae	2Otǀ
 Aspiran	3ceĮ
 Aspirant Herber	3N
 Aspire Building / One Eleven Building	3AT
@@ -1261,7 +1282,7 @@ Aspley Guise	3ceİ
 Aspö	3i
 Aspö II	3N
 Aspö III	3N
-Amicale Sportive de Poissy|AS Poissy	3Ot
+Amicale Sportive de Poissy|AS Poissy	3Otǀ
 AS Police	2t
 Association Sportive de la Police|AS Police	3t
 AS Police de Bamako	3t
@@ -1274,16 +1295,17 @@ A.S. Pordenone Albatros	3Ă
 AS Port	3t
 Association Sportive Port Louis 2000|AS Port-Louis 2000	3t
 AS Porto-Novo|Association Sportive Oussou Saka	3t
-AS Poum	3Ot
+AS Porto Vecchio	3ǀ
+AS Poum	3Otǀ
 Aspøy	3i
-Aspøya	3i
+Aspøya	3iǀ
 Monte Aspra|Aspra	3m
 Asprángeloi	3ceĵ
 Aspremont Palace|Aspremont	3Bk
 Aspremont	3ceĮ
 Asprey	3M
 Aspri Plakouda rock	3i
-AS Prix-lès-Mézières	3Ot
+AS Prix-lès-Mézières	3Otǀ
 USS Aspro|Aspro	3N
 Aspro	3M
 A.S. Pro Gorizia	3OtĂ
@@ -1299,15 +1321,19 @@ Asprópyrgos	3ce
 Aspros Volakas	3i
 Aspro Syrou	3i
 Asproválta	3ceĵ
+ASPSB	3ǀ
 AS PSI	3t
 Torres A.S.P.|A.S.P. Towers	3ABT
-ASPTT Albi	3Ot
-ASPTT Caen	3Ot
+ASPTT Albi	3Otǀ
+ASPTT Caen	3Otǀ
+ASPTT Mâcon	3ǀ
+ASPTT Metz	3ǀ
+ASPTT Nantes football	3ǀ
 A.S. Pueu	3t
 A. S. Pushkin	3N
 A.S. Pushkin Museum Brodzany	3Bu
 A.S.Pushkin Museum in Torzhok Town	3u
-ASPV Strasbourg	3Ot
+ASPV Strasbourg	3Otǀ
 AS Qanono	3t
 Association Sportive Quatre-Bornes|AS Quatre Bornes	3t
 Asquipata	3csũ
@@ -1324,6 +1350,7 @@ AS Rojolu	3t
 Associazione Sportiva Roma|AS Roma	1OtĂ
 A.S. Roma Women|AS Roma	2t
 A.S. Roma Primavera	3OtĂ
+AS Roniu	3ǀ
 ASS	3M
 Assa River|Assa	2r
 Assab	3cf
@@ -1345,14 +1372,18 @@ Assagny National Park|Assagny	2BP
 Assago	3eł
 Assaí	3c
 ÅSSA Industri- och Bilmuseum	3u
-Association Sportive de Saint-Étienne Loire|AS Saint-Étienne	1Ot
+AS Saint-Amandoise	3ǀ
+AS Saint-André-d'Huiriat	3ǀ
+Association Sportive de Saint-Étienne Loire|AS Saint-Étienne	1Otǀ
 AS Saint-Étienne	3t
-AS Saint Eugène	3Ot
+AS Saint Eugène	3Otǀ
+A.S. Saint-Laurentine	3ǀ
 AS Saint-Luc	3t
 AS Saint Michel	3t
-AS Saint-Priest	3Ot
-A.S. Saint-Quentin Football féminin	3Ot
-AS Saint-Seurin	3Ot
+A.S. Saint-Ouen-l'Aumône	3ǀ
+AS Saint-Priest	3Otǀ
+A.S. Saint-Quentin Football féminin	3Otǀ
+AS Saint-Seurin	3Otǀ
 Lago Assal|Lake Assal|Assal	1L
 ‘Assāl al Ward	3acż
 As-Salam Palace|As-Salam	3Bk
@@ -1390,7 +1421,7 @@ Assas	3ceĮ
 Assat	3ceĮ
 Assateague Island|Assateague	3i
 USCGC Assateague|Assateague	3N
-Assaut de St Pierre	3Ot
+Assaut de St Pierre	3Otǀ
 Assauwe Tower	3BT
 As Sawādīyah	3acƌ
 As Sawdā	3acż
@@ -1420,7 +1451,7 @@ FC Assent|Assent	3Ot
 Assentoft	3ceĥ
 Assérac	3ceĮ
 Asserbo Charterhouse|Asserbo Slotsruin	3Bk
-Asser Christelijke Voetbalvereniging	3Ot
+Asser Christelijke Voetbalvereniging	3Otǁ
 Asses Ears	3i
 Assesse	3ceď
 A.S. Sestese Calcio	3OtĂ
@@ -1457,148 +1488,184 @@ Aßlar	3ceĤ
 Assling	3ceĊĤ
 ASSM Elgeco Plus	3t
 Asso	3cerł
-Associação Académica de Coimbra – O.A.F.	2O
+Associação Académica de Coimbra – O.A.F.	2Oǁ
 Associação Académica de Maputo	3t
 Associação Académica do Fogo	3t
 Associação Académica do Porto Novo	3t
+Associação Amizade São Pedro de Rates	3ǁ
 Associação Athletica Internacional	3bt
-Associação Atlética Alvorada	3bt
+Associação Atlética Alvorada	3btǂ
 Associação Atlética Aparecidense	3bt
 Associação Atlética Asa Norte	3bt
-Associação Atlética Asas	3bt
+Associação Atlética Asas	3btǃ
 Associação Atlética Barra Bonita	3bt
 Associação Atlética Bataguassu	3bt
-Associação Atlética Cambaraense	3bt
+Associação Atlética Batel	3ǃ
+Associação Atlética Caldense	3ǃ
+Associação Atlética Cambaraense	3btǃ
 Associação Atlética Campo Limpo Paulista	3bt
 Associação Atlética Campos Elíseos	3bt
 Associação Atlética Candango	3bt
 Associação Atlética Carapebus	3bt
-Associação Atlética Cassimiro de Abreu	3bt
+Associação Atlética Cassimiro de Abreu	3btǃ
 Associação Atlética Central Brasileira	3bt
 Associação Atlética Colúmbia	3bt
-Associação Atlética Comercial	3bt
-Associação Atlética da Bahia	3bt
+Associação Atlética Comercial	3btǃ
+Associação Atlética Cori-Sabbá	3ǂ
+Associação Atlética Coruripe	3ǂ
+Associação Atlética da Bahia	3btǂ
 Associação Atlética das Palmeiras	3bt
-Associação Atlética de Altos	3bt
-Associação Atlética de Avanca|A.A. Avanca	3Ot
+Associação Atlética de Altos	3btǂ
+Associação Atlética de Avanca|A.A. Avanca	3Otǁ
 Associação Atlética Ferroviária	3bt
-Associação Atlética Flamengo	3bt
+Associação Atlética Flamengo	3btǃ
+Associação Atlética Francana	3ǃ
 Associação Atlética Goiatuba	3bt
 Associação Atlética Guairense	3bt
-Associação Atlética Guarany	3bt
-Associação Atlética Iguaçu	3bt
-Associação Atlética Internacional	2bt
+Associação Atlética Guarany	3btǂ
+Associação Atlética Iguaçu	3btǃ
+Associação Atlética Internacional	2btǃ
 Associação Atlética Itararé	3bt
 Associação Atlética Mackenzie College	3t
 Associação Atlética Nova Venécia	3bt
 Associação Atlética Ordem e Progresso	3bt
-Associação Atlética Orleans	3bt
-Associação Atlética Paraisense	3bt
-Associação Atlética Ponte Preta	2bt
+Associação Atlética Orleans	3btǃ
+Associação Atlética Paraisense	3btǃ
+Associação Atlética Ponte Preta	2btǃ
 Associação Atlética Portofelicense	3bt
-Associação Atlética Portuguesa|Futebol Clube Pantanal	2bt
+Associação Atlética Portuguesa|Futebol Clube Pantanal	2btǃ
 Associação Atlética República	3bt
+Associação Atlética Rodoviária	3ǂ
 Associação Atlética Santa Cruz	3bt
-Associação Atlética São Bento	2bt
+Associação Atlética Santa Rita	3ǂ
+Associação Atlética São Bento	2btǃ
 Associação Atlética Serra	3bt
 Associação Atlética Serviço Gráfico	3bt
-Associação Atlética Teixeira de Freitas	3bt
-Associação Atlética Tiradentes|AA Tiradentes	3bt
+Associação Atlética Teixeira de Freitas	3btǂ
+Associação Atlética Tiradentes|AA Tiradentes	3btǂ
 Associação Atlética União Goiana|União Goiana Athletic Association	3bt
 Associação Atlética XI de Agosto	3bt
-Associação Beneditense de Cultura e Desporto|A Beneditense CD	3Ot
+Associação Beneditense de Cultura e Desporto|A Beneditense CD	3Otǁ
 Associação Benfica Futebol Clube da Praia|Benfica da Praia	3t
 Associação Black Bulls	3t
-Associação Boquinhense de Desporto|Associação Boquinhense de Desportos	3bt
+Associação Boquinhense de Desporto|Associação Boquinhense de Desportos	3btǂ
 Associação Botafogo Futebol Clube	3bt
 Associação Caçadorense de Desportos	3bt
 Associação Carazinhense de Futebol	3bt
-Associação Chapecoense de Futebol	2bt
+Associação Chapecoense de Futebol	2btǃ
+Associação Clube Milheirós	3ǁ
 Palácio da Associação Comercial da Bahia|Merchants' Exchange Building of Bahia|Associação Comercial da Bahia	3k
-Associação Cultural e Desportiva Potiguar|ACD Potiguar	3bt
+Associação Cultural e Desportiva Potiguar|ACD Potiguar	3btǂ
 Associação Deportiva Carmópolis|Associação Desportiva Carmópolis	3bt
 Associação Desportiva Aracaju	3bt
 Associação Desportiva Araraquara	3bt
-Associação Desportiva Cabense	3bt
+Associação Desportiva Atlética do Paraná	3ǃ
+Associação Desportiva Bahia de Feira	3ǂ
+Associação Desportiva Cabense	3btǂ
+Associação Desportiva Cabofriense	3ǃ
 Associação Desportiva Centro Olímpico	3t
 Associação Desportiva Classista Rigesa	3bt
-Associação Desportiva Colegial	3bt
-Associação Desportiva Confiança	3bt
+Associação Desportiva Colegial	3btǃ
+Associação Desportiva Confiança	3btǂ
 Associação Desportiva Cultural Kuan Tai|Kuan Tai	3t
-Associação Desportiva da Camacha|A.D. Camacha	3Ot
-Associação Desportiva de Fafe|AD Fafe	3Ot
-Associação Desportiva de Fornos de Algodres|A.D. Fornos de Algodres	3Ot
-Associação Desportiva de Grijó|AD Grijó	3Ot
-Associação Desportiva de Lousada|A.D. Lousada	3Ot
-Associação Desportiva de Machico|A.D. Machico	3Ot
+Associação Desportiva da Camacha|A.D. Camacha	3Otǁ
+Associação Desportiva da Guarda	3ǁ
+Associação Desportiva de Âncede	3ǁ
+Associação Desportiva de Baião	3ǁ
+Associação Desportiva de Fafe|AD Fafe	3Otǁ
+Associação Desportiva de Fornos de Algodres|A.D. Fornos de Algodres	3Otǁ
+Associação Desportiva de Grijó|AD Grijó	3Otǁ
+Associação Desportiva de Labruge	3ǁ
+Associação Desportiva de Lousada|A.D. Lousada	3Otǁ
+Associação Desportiva de Machico|A.D. Machico	3Otǁ
 Associação Desportiva de Macuácua|AD Macuácua	3t
-Associação Desportiva de Marco de Canaveses 09|AD Marco 09	3Ot
-Associação Desportiva de Ponte da Barca|A.D. Ponte da Barca	3Ot
+Associação Desportiva de Marco de Canaveses 09|AD Marco 09	3Otǁ
+Associação Desportiva de Ponte da Barca|A.D. Ponte da Barca	3Otǁ
+Associação Desportiva de Sátão	3ǁ
 Associação Desportiva do Bairro|AD Bairro	3t
-Associação Desportiva do Carregado|A.D. Carregado	3Ot
+Associação Desportiva do Carregado|A.D. Carregado	3Otǁ
+Associação Desportiva e Cultural de Sanguedo|A.D.C. Sanguedo	3ǁ
 Associação Desportiva e Recreativa União|ADR União	3t
-Associação Desportiva Esposende|AD Esposende	3Ot
+Associação Desportiva Esposende|AD Esposende	3Otǁ
 Associação Desportiva Ferroviária Vale do Rio Doce|Associação Desportiva Ferroviária	2bt
-Associação Desportiva Guarabira	3bt
+Associação Desportiva Figueiró	3ǁ
+Associação Desportiva Frei Paulistano	3ǂ
+Unisul Esporte Clube|Associação Desportiva Futsal Tubaronense	3ǃ
+Associação Desportiva Guarabira	3btǂ
 Associação Desportiva Guarany	3bt
 Associação Desportiva Guarujá	3bt
 Associação Desportiva Guarulhos	3bt
+Associação Desportiva Iguatu	3ǂ
+Associação Desportiva Itaboraí	3ǃ
 Associação Desportiva Jaguariúna|Esporte Clube São Judas Tadeu	3bt
-Associação Desportiva Jaruense	3bt
-Associação Desportiva Limianos|AD Os Limianos	3Ot
-Associação Desportiva Nogueirense|A.D. Nogueirense	3Ot
-Associação Desportiva Oliveirense|AD Oliveirense	3Ot
-Associação Desportiva Ovarense|A.D. Ovarense	3Ot
-Associação Desportiva Penamacorense|A.D. Penamacorense	3Ot
-Associação Desportiva Perilima	3bt
-Associação Desportiva Picuiense	3bt
+Associação Desportiva Jaruense	3btǂ
+Associação Desportiva Leônico	3ǂ
+Associação Desportiva Limianos|AD Os Limianos	3Otǁ
+Associação Desportiva Ninense	3ǁ
+Associação Desportiva Nogueirense|A.D. Nogueirense	3Otǁ
+Associação Desportiva Oliveirense|AD Oliveirense	3Otǁ
+Associação Desportiva «Os Xavelhas»	3ǁ
+Associação Desportiva Ovarense|A.D. Ovarense	3Otǁ
+Associação Desportiva Penamacorense|A.D. Penamacorense	3Otǁ
+Associação Desportiva Perilima	3btǂ
+Associação Desportiva Picuiense	3btǂ
 Associação Desportiva Pitu	3bt
-Associação Desportiva Pontassolense|A.D. Pontassolense	3Ot
-Associação Desportiva Portomosense|A.D. Portomosense	3Ot
-Associação Desportiva Sanjoanense|A.D. Sanjoanense	3Ot
-Associação Desportiva São Benedito	3bt
-Associação Desportiva São Caetano	2bt
+Associação Desportiva Pontassolense|A.D. Pontassolense	3Otǁ
+Associação Desportiva Portomosense|A.D. Portomosense	3Otǁ
+Associação Desportiva Sanjoanense|A.D. Sanjoanense	3Otǁ
+Associação Desportiva São Benedito	3btǂ
+Associação Desportiva São Caetano	2btǃ
+Associação Desportiva Senador Guiomard	3ǂ
+Associação Desportiva Socorrense	3ǂ
 Associação Desportiva Taguatinga	3bt
 Associação Desportiva Tauá	3bt
 Associação Desportiva Taubaté	3t
 Associação Desportiva Unitri	3bt
 Associação Desportiva Vá Luen|Vá Luen	3t
-Associação Desportiva Vasco da Gama	3bt
-Associação Desportiva Vitória	3bt
+Associação Desportiva Vasco da Gama	3btǂ
+Associação Desportiva Vila Chã	3ǁ
+Associação Desportiva Vitória	3btǂ
 Associação dos Desportistas de Pacatuba	3bt
-Associação Esportiva 3B da Amazônia	3bt
+Associação Esportiva 3B da Amazônia	3btǂ
+Associação Esportiva Araçatuba	3ǃ
 Associação Esportiva Colorado	3bt
 Associação Esportiva Cruzeiro do Sul	3bt
-Associação Esportiva Eletrovapo	3bt
+Associação Esportiva Eletrovapo	3btǃ
 Associação Esportiva Evangélica	3bt
-Associação Esportiva Flamengo	3bt
-Associação Esportiva Ilha Solteira	3bt
+Associação Esportiva Flamengo	3btǂ
+Associação Esportiva Ilha Solteira	3btǃ
 Associação Esportiva Internacional	3bt
 Associação Esportiva Jacarezinho	3bt
-Associação Esportiva Santacruzense	3bt
+Associação Esportiva Real	3ǂ
+Associação Esportiva Santacruzense	3btǃ
 Associação Esportiva Sapiranga	3bt
+Associação Esportiva Tiradentes	3ǂ
 Associação Esportiva VF4	3bt
-Associação Garanhuense de Atletismo	3bt
+Associação Ferroviária de Esportes	2ǃ
+Associação Garanhuense de Atletismo	3btǂ
 Associação Garibaldi de Esportes	3bt
 Associação Jovens Amigos do Tarrafal	3t
 Associação Maga Esporte Clube	3bt
 Associação Menina Olímpica	3bt
-Associação Naval 1893	3Ot
+Associação Naval 1893	3Otǁ
+Associação Olímpica de Itabaiana	3ǂ
 Associação Pontagrossense de Desportos	3bt
-Associação Portuguesa de Desportos	2bt
-Associação Recreativa e Cultural de Oleiros|A.R.C. Oleiros	3Ot
-Associação Recreativa São Martinho|A.R. São Martinho	3Ot
-Associação Taquarussú Esporte Clube	3bt
-Associação Trairiense de Futebol	3bt
-Associação Xanxerense de Futebol	3bt
+Associação Portuguesa de Desportos	2btǃ
+Associação Recreativa da Paradela	3ǁ
+Associação Recreativa e Cultural de Oleiros|A.R.C. Oleiros	3Otǁ
+Associação Recreativa São Martinho|A.R. São Martinho	3Otǁ
+Associação Sportiva Sociedade Unida	3ǂ
+Associação Taquarussú Esporte Clube	3btǂ
+Associação Trairiense de Futebol	3btǂ
+Associação Xanxerense de Futebol	3btǃ
 Associa Hotels & Resorts	3M
 Associated Bank River Center	3ABT
 Associated Dry Goods	3M
 HMS Association|Association	3N
-FC Association 1893 Hamburg|Association 1893 Hamburg	3Ot
+FC Association 1893 Hamburg|Association 1893 Hamburg	3Otǀ
 Association Al Mansoria	3t
 Association Chorrillos	3tĀ
-Association de la Jeunesse Auxerroise|AJ Auxerre	1O
+Association de la Jeunesse Auxerroise|AJ Auxerre	1Oǀ
 Association du Servette Football Club|Servette FC|Servette	1Ot
 Association Football Club	3tĀ
 Association Football Club Hayes|A.F.C. Hayes	3Otā
@@ -1608,17 +1675,18 @@ Association Mégrine Sport	3t
 Association of Children's Museums	3Bu
 Association of Exempt Firemen Building	3u
 Association of Melilla Studies	3u
-Association sarregueminoise de football 93|Sarreguemines FC|Sarreguemines	3Ot
+Association Salbris Sports	3ǀ
+Association sarregueminoise de football 93|Sarreguemines FC|Sarreguemines	3Otǀ
 Association Sportive Amicale	3Otă
-Association sportive brestoise	3Ot
+Association sportive brestoise	3Otǀ
 Association sportive Cambérène	3t
-Association Sportive Central Sport	3Ot
+Association Sportive Central Sport	3Otǀ
 Association Sportive de la Jeunesse d'Esch|Jeunesse Esch	2Ot
 Association Sportive de la Société Nigérienne des Produits Pétroliers|AS SONIDEP	3t
 Association Sportive de Tempête Mocaf|AS Tempête Mocaf	3t
-Association Sportive de Valence|AS Valence	3Ot
+Association Sportive de Valence|AS Valence	3Otǀ
 Association Sportive Féminine de Sousse	3t
-Association Sportive Lyon-Duchère|Sporting Club Lyon	3Ot
+Association Sportive Lyon-Duchère|Sporting Club Lyon	3Otǀ
 Association sportive madinet d'Oran	3t
 Association Sportive Niamey	3t
 Association Sportive Onze Créateurs de Niaréla|Onze Créateurs de Niaréla	3t
@@ -1627,10 +1695,10 @@ Association Sportive SONABEL|AS SONABEL	3t
 Association Sportive Stade Mandji|AS Stade Mandji	3t
 Association Sportive Tadjourah	3t
 Association Sportive Tanda	3t
-Association Sportive Tefana Football|A.S. Tefana	2Ot
+Association Sportive Tefana Football|A.S. Tefana	2Otǀ
 Association Sportive Tiare Tahiti|A.S. Tiare Tahiti	3t
 Association Sportive Togo-Port|AS Togo-Port	3t
-Association Sportive Vénus|A.S. Vénus	2Ot
+Association Sportive Vénus|A.S. Vénus	2Otǀ
 Associazione Calcio Agrigento	3OtĂ
 Associazione Calcio Audace	3OtĂ
 Associazione Calcio Bellinzona|AC Bellinzona|Bellinzona	2O
@@ -1705,7 +1773,7 @@ Assos Castle|Assos	3Bk
 Ássos	3ceĵ
 AS Sotema	3t
 Assoul	3cfœ
-AS Strasbourg	3Ot
+AS Strasbourg	3Otǀ
 Aş Şubayḩī	3acŃ
 AS Sucrière de La Réunion|Compagnie Sucrière Sénégalaise	3t
 As Sūdah	3acƌ
@@ -1796,12 +1864,15 @@ Astaffort	3ceĮ
 Astafjord Church|Astafjord	3Bg
 Astaga.com	3M
 A.S. Taiarapu	3t
+AS Taissy	3ǀ
 The Astaka	3ABT
 Astakhovsky Bridge|Astakhovsky	3o
 Astakida	3i
 Astakidopoulo	3i
 Astakós	3ceĵ
 Asta Kunizuka	3AT
+A.S. Talange	3ǀ
+A.S. Tamarii Faa'a	3ǀ
 A.S. Tamarii Punaruu	3t
 Astambul	3acļ
 The Astana	3Bk
@@ -1824,7 +1895,7 @@ Astatula	3cnƇƖ
 Asteasu	3ceī
 Åsted Church|Åsted	3Bg
 Astekari	3i
-AS Témala Ouélisse	3Ot
+AS Témala Ouélisse	3Otǀ
 Asten	3ceĊţ
 Astenberg	3m
 Astenturm	3T
@@ -1856,7 +1927,7 @@ Catedral de Santa Maria Assunta|Asti Cathedral|Santa Maria Assunta|Asti	3Bg
 Asti	3ce
 FK Astibo|Astibo	3Ot
 Astigarraga	3ceī
-AS Tiga Sport	3Ot
+AS Tiga Sport	3Otǀ
 Astika	3M
 Aştileu	3ceŰ
 Asti museum of Italian unification	3u
@@ -1896,8 +1967,9 @@ Astoria	2cnƇƛƮ
 Astoria Cinemas	3M
 Astoria Column	3BT
 Astoria–Megler Bridge|Astoria–Megler	3Bo
-FC Astoria Walldorf|Astoria Walldorf	3Ot
+FC Astoria Walldorf|Astoria Walldorf	3Otǀ
 Åstorp	3ceŶ
+AS Tournefeuille	3ǀ
 Atol de Astove|Astove Island|Astove	2i
 Astra Stadium|Astra	3E
 Astra	3N
@@ -1963,9 +2035,9 @@ Astrophysics Research Institute	3U
 Astro Tower	3ABT
 AstroTurf	3M
 Astroŭna	3L
-AS Trouville Deauville	3Ot
+AS Trouville Deauville	3Otǀ
 Astrovienskaje	3L
-AS Troyes	3Ot
+AS Troyes	3Otǀ
 Astrup Fearnley Museum of Modern Art	3Bu
 Astruptunet	3Bu
 Astrynka	3r
@@ -1974,8 +2046,8 @@ Astudillo	3ceī
 Astur CF	3Otă
 Asturga	3acŪ
 Asturianos	3ceī
-Asturias F.C.|Asturias	3t
 RMS Asturias|Asturias	3N
+Asturias F.C.|Asturias	3t
 Praia das Astúrias|Astúrias' Beach|Astúrias	3p
 Asturias	3acŪ
 Asturias autonomous football team	3t
@@ -2031,34 +2103,36 @@ Rio Asuwa|Asuwa River|Asuwa	3r
 Mount Asuwa|Asuwa	3m
 Ašva	3r
 Åsvær	2i
-AS Valentigney	3Ot
+AS Valentigney	3Otǀ
 A.S. Valle Grecanica	3OtĂ
 Ásványmúzeum	3Bu
 Ásványráró	3ceĻ
-ASV Bergedorf 85	3Ot
-ASV Burglengenfeld	3Ot
-ASV Cham	3Ot
+ASV Bergedorf 85	3Otǀ
+ASV Burglengenfeld	3Otǀ
+ASV Cham	3Otǀ
 ASV De Dijk	3t
 ASV Dronten	3t
-ASV-DWV	3Ot
+ASV-DWV	3Otǁ
 Asveja	2L
 A.S. Velasca	3t
+A.S. Véore-Montoison	3ǀ
 AS Verbroedering Geel	3Ot
 Asvestochóri	3ceĵ
 AS Veti	3t
-ASV Feudenheim	3Ot
+ASV Feudenheim	3Otǀ
 Allgemeine Sport-Verein Hertha|ASV Hertha Wien	3Ot
-ASV Herzogenaurach	3Ot
-ASV Hollfeld	3Ot
+ASV Herzogenaurach	3Otǀ
+ASV Hollfeld	3Otǀ
 ASVi museum|ASVi	3Bu
 Asviata	3L
 Asvica	3r
 Asviejskaje Lake|Asviejskaje	2L
-A.S. Villeurbanne Éveil lyonnais	3Ot
-Amicale Sportive de Vitré|AS Vitré	3Ot
-ASV Neumarkt	3Ot
+AS Villers Houlgate	3ǀ
+A.S. Villeurbanne Éveil lyonnais	3Otǀ
+Amicale Sportive de Vitré|AS Vitré	3Otǀ
+ASV Neumarkt	3Otǀ
 A.S.V. Oostende K.M.	3Ot
-ASV Zirndorf	3Ot
+ASV Zirndorf	3Otǀ
 Aswan Museum|Aswan	3Bu
 Aswan University|Aswan	3U
 Aswan bridge|Aswan	3Bo
@@ -2067,8 +2141,8 @@ Aswan Nile Museum|Aswan Nile	3u
 Aswan SC	3t
 Aswapiswanan Lake|Aswapiswanan	3L
 AS Wetr	3t
-ASWH	3Ot
-Asya Spor Kulübü	3t
+ASWH	3Otǁ
+Asya Spor Kulübü	3tǁ
 Asyazy	3r
 Asylum Bridge|Asylum	3o
 Asylykul	2L
@@ -2079,7 +2153,7 @@ Asyvchershor	3r
 Asyv-Chim	3r
 Asyvvozh	1r
 Asyyelga	3r
-AS Yzeure	3Ot
+AS Yzeure	3Otǀ
 Aszaló	3ceĻ
 AS ZAM	3t
 Aszód	3ceĻ

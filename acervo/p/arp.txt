@@ -1,3 +1,4 @@
+Arp	3Ȃ
 Árpád Abonyi	3ENWc
 Árpád Ág	3c
 Árpád Ajtony	3W
@@ -27,7 +28,7 @@ Arpád Bálint	3ps
 Árpád Baróti	3EV
 Arpad Basch	3p
 Árpád Béla Huszty	3p
-Árpád Belko	3EF
+Árpád Belko	3EFǢ
 Árpád Bellyei	3Ĕ
 Árpád Benedek	3a
 Árpád Bényi	3p
@@ -56,19 +57,19 @@ Arpad Cserepy	3p
 Arpad Darazs	3hm
 Árpád Deák	3ps
 Árpád Deutsch	3EF
-Árpád Dimény	3W
+Árpád Dimény	3Wǵ
 Árpád Doppler	3hmĨ
 Árpád Duka-Zólyomi	3c
 Arpad Eđed	3s
 Árpád Egressy	3a
 Árpád Eisert	3Ĕ
 Árpád Éles	3W
-Arpad Elo	2EXc
-Árpád Farkas	3EW
+Arpad Elo	2EXcǽ
+Árpád Farkas	3EWǵ
 Árpád Fasang	3mĨ
 Árpád Fáy	3W
-Árpád Fazekas	3CEFg
-Árpád Fekete	3CEF
+Árpád Fazekas	3CEFgǓ
+Árpád Fekete	3CEFǮ
 Árpád Fenyő	3a
 Árpád Feszty	3Wp
 Árpád Filutás	3EĬ
@@ -79,7 +80,7 @@ Arpad Elo	2EXc
 Árpád Furu	3r
 Árpád Gabányi	3Wa
 Árpád Gál	3m
-Árpád Galgóczy	3W
+Árpád Galgóczy	3Wǵ
 Árpád Gamsz	3mu
 Árpád Garami	3W
 Árpád Gecse	3ps
@@ -91,7 +92,7 @@ Arpad Elo	2EXc
 Arpad Godla	3a
 Árpád Gögh	3EF
 Árpád Gógl	3cyĔ
-Árpád Göncz	2W
+Árpád Göncz	2WǵǺ
 Árpád Gözsy	3cy
 Árpád Gyenge	3a
 Árpád Gyéresi	3cy
@@ -100,7 +101,7 @@ Arpád Györi	3E
 Árpád Haász	3ě
 Árpád Hadnagy	3c
 Árpád Hahn	3EF
-Árpád Hajós	3CEF
+Árpád Hajós	3CEFǑǯ
 Árpád Hanák	3m
 Árpád Haraszty	3cy
 Árpád Heltai	3a
@@ -111,7 +112,7 @@ Arpád Izsmán	3EFg
 Árpád Jakab	3r
 Árpád Jeszenszky	3W
 Árpád Joó	3hmĨ
-Árpád Juhász	2Wcpě
+Árpád Juhász	2Wcpěǵ
 Árpád Kákonyi	3m
 Arpad Kallos	3p
 Árpád Károlyi	3cyě
@@ -119,6 +120,7 @@ Arpad Kallos	3p
 Árpád Kelemen	3c
 Árpád Kemenszky	3p
 Árpád Kemény	3p
+Arpad Kertesz	3Ǵ
 Árpád Kisfaludy	3EF
 Árpád Kishegyi	3Om
 Árpád Kiss	2cpy
@@ -167,14 +169,14 @@ Arpad Mogyorosy	3r
 Árpád Nógrádi	3EF
 Árpád Odry	3a
 Árpád Ökrös	3W
-Árpád Orbán	3CEF
+Árpád Orbán	3CEFǭ
 Árpád Ozsvald	3W
 Árpád Paál	3cy
 Árpád Pál	3Ect
 Árpád Pálffy	3s
 Árpád Páll	3ě
 Árpád Palotay	3Oam
-Árpád Papp	3W
+Árpád Papp	3Wǵ
 Árpád Pásztor	3W
 Árpád P. Buzogány	3W
 Árpád Pédery	3EG
@@ -229,8 +231,8 @@ Arpad Székely von Adamos	3p
 Árpád Toma	3CEF
 Árpád Tordai	3EFg
 Árpád Toró	3WĔ
-Árpád Tóth	2ENW
-Árpád Tőzsér	3W
+Árpád Tóth	2ENWǵ
+Árpád Tőzsér	3Wǵ
 Turcsányi Árpád|Árpád Turcsányi	3s
 Árpád Tyekvicska	3ě
 Árpád Tzumo	3mĨ
@@ -245,9 +247,9 @@ Arpád Vojtech Felcán	3W
 Árpád von Degen	3cyĔ
 Árpád von Klimó	3ě
 Árpád Weiler	3r
-Árpád Weisz	2CEF
+Árpád Weisz	2CEFǗ
 Arpad Wigand	3ĝ
-Árpád Zempléni	3Wf
+Árpád Zempléni	3Wfǵ
 Árpád Zigány	3W
 Árpád Zirig	3W
 Árpád Zsoldos	3acy
@@ -255,18 +257,21 @@ Arpad Wigand	3ĝ
 Arpag Mekhitarian	3cě
 Arpaïs Du Bois	3p
 AR Paisley	3m
+Arpalice	3ȍ
 Arpalice Cuman Pertile	3W
 Arpana Caur	3p
 Arpana Chaudhary	3E
 Arpanet	3m
-Arpani	3EF
+Arpani	3EFǬ
 Arpan Thapa	3Wad
 Arpapan Prakobkarn	3cy
 Arpat Avanesjan	3c
+Arpe	3Ȃ
 Arpeghy	3m
 A. R. Penck	2Wampsħ
 Arpenik Charents	3W
 Arpenik Nalbandyan	3p
+Arper	3Ȃ
 Arp Hiemstra	3E
 A. R. Philpott	3W
 Arpi Alto	3mĀ
@@ -274,9 +279,9 @@ Arpiar Arpiarian	3W
 Arpiar Aslanian	3W
 Arpiar Ter-Margaryan	3W
 Arpichaya Yubol	3Eĭ
-Arpi Gabrielyan	3am
+Arpi Gabrielyan	3amǴ
 Arpik Ghazazyan	3a
-Arpin Chor Tegin	3W
+Arpin Chor Tegin	3Wǵ
 Arpinder Singh	3E
 Arpine Arzumanyan	3EFj
 Arpine Dalalyan	3E
@@ -299,12 +304,15 @@ Arpit Gaud	3E
 Arpit Guleria	3E
 Arpitha Manjunatha	3Eī
 Arpit Pannu	3E
-Arpit Ranka	3a
+Arpit Ranka	3aǴ
 Arpit Vasavada	3E
 Arpi Voskanyan	3W
+Arpke	3Ȃ
 Arp Kovacs	3p
 A. R. Poduval|Ambadi Rama Poduval	3pĔ
 Arpo Vatsel	3m
+Arppe	3Ȃ
 Arp Rullingo	3W
+Arps	3Ȃ
 Arp Schnittger	3cy
 Arputhan	3d

@@ -9,10 +9,10 @@ The Coast	3J
 The Coast at Cagnes, Sea, Mountains	3q
 The Coast Guard	2fă
 The Coastline	3fĀ
-The Coast of Folly	3f
-The Coast of Opportunity	3f
+The Coast of Folly	3fƌ
+The Coast of Opportunity	3fƌ
 The Coast of Utopia	3l
-The Coast Patrol	3f
+The Coast Patrol	3fƌ
 The Coast Rider	3f
 The Coat	3o
 The Cobar Herald	3J
@@ -24,24 +24,24 @@ The Cobler	3o
 The Cobra	3f
 The Cobra King of Kathmandu	3lę
 The Cobra Strikes	3f
-The Cobweb	2fđĚ
+The Cobweb	2fđĚƌ
 The Cobweb Hotel	3f
-Coca Cola Kid|The Coca-Cola Kid	2fgjĀĎ
+Coca Cola Kid|The Coca-Cola Kid	2fgjĀĎƑ
 The Cock and the Fox	3l
 O Livro de Esopo/O gallo e a pedra preciosa|The Cock and the Jewel	3l
 The Cockatoos	3l
 The Cock Crow	3f
 The Cock Crows at Midnight	3f
 The Cockettes	3fă
-The Cockeyed Miracle	3f
-The Cock-Eyed World	3f
+The Cockeyed Miracle	3fƌ
+The Cock-Eyed World	3fƌ
 The Cockleshell Heroes	3fČ
 The Cockpit	3Sadf
 The Cockroach	3l
 The Cockroach that Ate Cincinnati	3fāĊ
 The Cocktail for a Star	3fĄ
 The Cocktail Waitress	3l
-The Cocoanuts	2fuĊď
+The Cocoanuts	2fuĊďƌ
 The Coconut Lady	3l
 The Coconut Revolution	3fă
 The Cocoon and the Butterfly	3f
@@ -53,7 +53,7 @@ The Code Conspiracy	3făđ
 The Code: Crime and Justice	3Sr
 The Code Of A Duel	3făċ
 The Code of Honor	3f
-The Code of Marcia Gray	3f
+The Code of Marcia Gray	3fƌ
 The Code of Silence	2fĀ
 The Code of the Scarlet	3f
 The Code of the Woosters	3l
@@ -73,16 +73,16 @@ The Coffee Trader	3l
 The Coffin	3ftă
 The Coffin Affair	3f
 The Coffin in the Mountain	3fĄ
-The Coffin of Andy and Leyley	2gjĠ
-The Coffin Ship	3f
+The Coffin of Andy and Leyley	2gjĠƏƑ
+The Coffin Ship	3fƌ
 The Cohasset Snuff Film	3fĄ
 The Cohen Dog Exclusion Act	3Ě
-The Cohens and Kellys	3fĊ
-The Cohens and Kellys in Hollywood	3fĊ
-The Cohens and Kellys in Trouble	3f
+The Cohens and Kellys	3fĊƌ
+The Cohens and Kellys in Hollywood	3fĊƌ
+The Cohens and Kellys in Trouble	3fƌ
 The Cohens and the Kellys in Africa	3fĊ
-The Cohens and the Kellys in Paris	3f
-The Cohens and the Kellys in Scotland	3fĊ
+The Cohens and the Kellys in Paris	3fƌ
+The Cohens and the Kellys in Scotland	3fĊƌ
 The Coin	3Ą
 The Coin Locker	3Ą
 The Cokeville Miracle	3fĄ
@@ -90,7 +90,7 @@ The Colbert Report	2Sr
 The Colbys	3Sr
 The Cold-Blooded Penguin	3f
 The Cold Cash War	3Ě
-The Cold Deck	3fč
+The Cold Deck	3fčƌ
 The Cold Equations	3l
 The Coldest Game	3fĄ
 The Coldest Winter in Peking	3fĀ
@@ -115,7 +115,7 @@ The Colgate Comedy Hour	3Sr
 The Collaboration	3Sfr
 The Collaborator	3l
 The Collaborators	2SfrĄ
-The Collage Atlas	3gją
+The Collage Atlas	3gjąƏ
 L'Effondrement|The Collapse	3Sr
 The Collapse	3Ą
 The Collapse of the Third Republic	3l
@@ -131,7 +131,7 @@ The Collected Stories of Vernor Vinge	3lĚ
 The Collected Works of Billy the Kid	3o
 The Collection	2SflrtĂăĄđ
 The Collective	2ftăċ
-The Collector|Le Collectionneur	1SfprtăĊċďđ
+The Collector|Le Collectionneur	1SfprtăĊċďđƌ
 O Colecionador|The Collector	2l
 Komornik|The Collector	3fă
 Neitoperho|The Collector	3fā
@@ -140,13 +140,13 @@ The Collector of Prints	3q
 The Collector of Worlds	3l
 The Collectors	2Slr
 The Colleen Bawn	2f
-The College Boob	3f
+The College Boob	3fƌ
 The College Chaperone	3f
-The College Coquette	3f
-The College Hero	3f
+The College Coquette	3fƌ
+The College Hero	3fƌ
 The CollegeHumor Show	3Sr
-The College Orphan	3fĊ
-The College Widow	2flĊď
+The College Orphan	3fĊƌ
+The College Widow	2flĊďƌ
 The Collegians	3ć
 The Collingswood Story	3ftă
 O Caso Collini|The Collini Case	3fĄď
@@ -157,14 +157,14 @@ The Colomber	3l
 The Colombo Journal	3J
 The Colonel	2efpĂăċđ
 The Colonel and the King	3f
-The Colonel's Bequest	3gj
+The Colonel's Bequest	3gjƑ
 The Colonel's Orderly	3f
 The Colonel's Peril	3f
 The Colonel's Son	3f
 The Colonel's Ward	3f
 The Colonel's Wife	3fĂ
 The Colonist	3J
-The Colony	1SfgjrstăĄĔğ
+The Colony	1SfgjrstăĄĔğƑ
 The Colony of Unrequited Dreams	3l
 The Colony, season 1	3Ĕ
 The Colony, season 2	3Ĕ
@@ -172,7 +172,7 @@ The Colorado	3Ą
 The Colorado Kid	2lėě
 The Colored American	3J
 The Colored American Magazine	3J
-The Colored American Winning His Suit	3f
+The Colored American Winning His Suit	3fƌ
 Os Sons Coloridos|The Colored Sounds	3l
 The Color of Distance	3lĚ
 El tinte de la fama|The Color of Fame	3fă
@@ -197,14 +197,14 @@ The Colors of Nature	3l
 The Colors of Space	3Ě
 Los colores de la montaña|The Colors of the Mountain	3fĄ
 The Colors Trilogy	3ć
-The Colors Within	2Sadf
+The Colors Within	2Sadfƍ
 The Color Wheel	3fĄ
 El coloso|The Colossus	2q
 The Colossus and Other Poems	3l
 The Colossus Crisis	3ę
 The Colossus of Destiny: A Melvins Tale	3Ą
 The Colossus of Maroussi	3l
-The Colossus of New York	3fst
+The Colossus of New York	3fstƌ
 Il colosso di Rodi|The Colossus of Rhodes	2f
 The Colossus of Rhodes	3lq
 The Colour	3l
@@ -235,14 +235,14 @@ Columna|The Column	3fČ
 De Kuthoer|The Columnist	3f
 The Columnist	3l
 The Coma	3lo
-The Coma 2: Vicious Sisters	3gjĆĜ
+The Coma 2: Vicious Sisters	3gjĆĜƎƏƑ
 The Coma-Brutal Duel	3fā
-The Coma: Cutting Class	3gjąĆ
-Os Comancheros|The Comancheros	2f
+The Coma: Cutting Class	3gjąĆƏ
+Os Comancheros|The Comancheros	2fƌ
 The Comb	3f
-The Combat	2fĂ
+The Combat	2fĂƌ
 The Combat of the Giaour and Hassan	3q
-The Combatribes	3gjġ
+The Combatribes	3gjġƎ
 The Combination	3fă
 The Combination of the Safe	3f
 The Comeback|Room and Bored	1ScfrtĂăĄĊ
@@ -254,10 +254,10 @@ The Comeback King	3f
 The Comebacks	3fă
 The Comeback Trail	2fĀĊ
 The Comedian	2fĀĄĊ
-The Comedians	2Sfr
+The Comedians	2Sfrƌ
 The Comedian's Child	3f
 The Comedian's Guide to Survival	3fĄĊ
-The Comedians in Africa	3f
+The Comedians in Africa	3fƌ
 The Comedians of Comedy	3fă
 The Comedian's Princess	3fĊ
 The Comedy	3fĄ
@@ -272,15 +272,16 @@ The Comedy Man	3f
 The Comedy Mill	3Sr
 The Comedy of Charleroi	3l
 The Comedy of Errors	2lou
-The Comedy of Terrors	3ft
+The Comedy of Terrors	3ftƌ
 The Comedy Sale	3Sr
 The Comedy Spot	3Sr
 The Comedy Store	3Sr
 The Comedy Writer	3l
-The Come On	3f
+The Come On	3fƌ
 The Comet	2JfloāĚ
 The Cometeers	3lĚ
 The Comet Game	3gj
+The Comet Song	3ƀ
 The Comet Strikes	3ftĂċ
 The Come Up	3Sr
 The Comey Rule	3Sr
@@ -289,7 +290,7 @@ The Comfort of Saturdays	3l
 The Comfort of Strangers	2flāďđ
 The Comforts of Home	3l
 The Comfort Women	3lĂ
-The Comic	3f
+The Comic	3fƌ
 The Comical History of Don Quixote	3l
 Mangaka-san to Assistant-san to|The Comic Artist and His Assistants	3M
 The Comic Bang	3Sr
@@ -307,7 +308,7 @@ The Coming Days|Die kommenden Tage	3fĄ
 The Coming Global Superstorm	3l
 A Insurreição que vem|The Coming Insurrection	3l
 The Coming of Abel Behenna	3l
-The Coming of Amos	3f
+The Coming of Amos	3fƌ
 The Coming of Angelo	3f
 The Coming of Columbus	3f
 The Coming of Conan the Cimmerian	3l
@@ -317,7 +318,7 @@ The Coming of Joachim Stiller|De komst van Joachim Stiller	3l
 The Coming of Sophie's 'Mama'	3f
 The Coming of the Ice	3lĚ
 The Coming of the King	3lę
-The Coming of the Law	3fč
+The Coming of the Law	3fčƌ
 The Coming of the Padres	3f
 The Coming of the Quantum Cats	3lĚ
 The Coming of the Terraphiles	3lĚ
@@ -327,7 +328,7 @@ The Coming Victory of Democracy	3l
 The Coming War on China	3fĄ
 The Coming War With Japan	3l
 The Comiq	3M
-The Command	3fč
+The Command	3fčƌ
 The Commandant	3fĊ
 The Commandant's Shadow	3f
 Mercenários de Elite|The Commander	3fĀċ
@@ -335,7 +336,7 @@ The Commander	3Sr
 The Commander and the Stork	3fĄĊ
 The Commanders	3Sr
 The Commanders Sword	3fāĊ
-The Commanding Officer	3fď
+The Commanding Officer	3fďƌ
 The Commandment of Love	3f
 The Commando	3fċđ
 The Comment Section	3Sr
@@ -354,12 +355,12 @@ The Committee on Credentials	3f
 The Commodore	3l
 The Commodore Story	3fĄ
 The Common Catechism	3l
-The Common Cause	3f
+The Common Cause	3fƌ
 The Common Chord	3l
 The Common Denominator	3Sr
 The Common Enemy	3f
 The Commoner	3Sr
-The Common Law	2f
+The Common Law	2fƌ
 The Common Man	2fĂ
 The Common Reader	3l
 The Common Review	3J
@@ -374,7 +375,7 @@ The Communist	2fĄ
 Manifesto Comunista|The Communist Manifesto	1l
 The Communist's Daughter	3Sr
 The Commuter	2flĄċđ
-The Commuters	3f
+The Commuters	3fƌ
 El acompañante|The Companion	3fĄ
 The Companion	2flĀā
 A Companheira|The Companion	3ě
@@ -383,10 +384,10 @@ The Company	2Sflrăě
 The Company Man	2flāċĚ
 The Company Men	2fĄ
 The Company of Heroes	3făċ
-The Company of Myself	3gj
+The Company of Myself	3gjƑ
 The Company of Strangers	3fā
 A Companhia dos Lobos|The Company of Wolves	2ftĀ
-Más Companhias|The Company She Keeps	3f
+Más Companhias|The Company She Keeps	3fƌ
 The Company's in Love	3fĊ
 The Company War	3jk
 The Company Worth Millions	3f
@@ -417,7 +418,7 @@ The Complete Poems	3l
 The Complete Robot	3lĚ
 The Complete Stories	3l
 The complete works of Liu Hedong	3l
-The Complex	2fgjtĄąĜ
+The Complex	2fgjtĄąĜƎƏ
 The Complexity of Happiness	3fĄ
 The Complicated Life of Lea Oliver	3Slr
 The Components of Love	3fĄ
@@ -430,7 +431,7 @@ The Compulsory Wife	3fĊ
 The Computer and the Brain	3l
 The Computer Connection	3lĚ
 The Computer Edition of Scrabble	3gj
-The Computer Wore Tennis Shoes	2fsāĊ
+The Computer Wore Tennis Shoes	2fsāĊƌ
 The Comrade	3l
 The Comrades of Summer	3f
 The Comtesse Daru	3q
@@ -439,15 +440,15 @@ The Conan Chronicles 2	3ę
 The Conan Chronicles II	3ę
 The Con Artist	2fĄĊĎ
 The Con Artists	2fĀĂĄĊċ
-The Conceited Chick	3f
+The Conceited Chick	3fƍ
 The Conception of My Younger Brother	3fă
 The Concept of Law	3l
 The Concept of Nature in Marx|Der Begriff der Natur in der Lehre von Marx	3l
 The Concept of the Political	3l
 O concerto|The Concert	2q
-The Concert	1floqĊď
+The Concert	1floqĊďƌ
 The Concert for Bangladesh	3fĂ
-The Concert for New York City	3fă
+The Concert for New York City	3făƊƋ
 The Concert for Valor	3f
 A concerto dos ángelos|The Concert of the Angels	3q
 The Concert Singer	3q
@@ -476,16 +477,16 @@ The Condor Daughter	3f
 The Condor Heroes 95	3Sr
 The Condor Heroes Return	3Sr
 The Conductor	2fvĄ
-The Conduit	3gjąğ
+The Conduit	3gjąğƎ
 The Cone	3lě
-The Confederate Ironclad	3f
+The Confederate Ironclad	3fƌ
 The Confederate Spy	3f
 A Confederação|The Confederation: The People Make History	3fsĂ
 The Conference	3ftĊďđ
 Conferência dos Pássaros|The Conference of the Birds	2l
 The Conference of the Birds	3lę
 A Confissão|The Confession	2flĂďđ
-The Confession	1SfrāăĄ
+The Confession	1SfrāăĄƌ
 Le Confessionnal|The Confessional	3fā
 The Confessional	3q
 The Confession Killer	3Sr
@@ -506,14 +507,14 @@ The Confessor	3fă
 O Confessor|The Confessor	3lě
 The Confidant	2SfrĄĊđ
 O Homem de Confiança|The Confidence-Man	3l
-The Confidence Man	3f
+The Confidence Man	3fƌ
 The Confidence Man JP	3Srĕ
 The Confidence Man JP: The Movie	3fĄ
 The Confidence Trick	3f
 The Confidente	3J
 The Confirmation	2fĄ
 The Conflagration	3l
-The Conflict	3f
+The Conflict	3fƌ
 The Conflicts of Life	3f
 The Conflict Zone	3fă
 Il conformista|The Conformist	2lĂ
@@ -522,7 +523,7 @@ The Confrontation	3f
 The Confucius Village	3Ą
 The Confusion	3lĚ
 The Confusion of Tongues	3fĄ
-O Jovem Törless|The Confusions of Young Törless	2l
+O Jovem Törless|The Confusions of Young Törless	2lƒ
 The Con Game	3fă
 The Congo Murders	3fĄ
 The Congo Tribunal	3Ą
@@ -536,7 +537,7 @@ Os Ingleses Estão a Chegar|The Con Is On	3fĄ
 Una storia moderna: l'ape regina|The Conjugal Bed	2fĊ
 Patul conjugal|The Conjugal Bed	3fāĊ
 The Conjurer	2q
-The Conjure Woman	3fl
+The Conjure Woman	3flƌ
 The Conjuring	1Ąđ
 The Conjuring 2	1Ąđ
 The Conjuring: First Communion	3f
@@ -550,26 +551,26 @@ The Conman 2002	3ă
 The Conmen in Vegas	3fā
 The Connected Baby	3fĄ
 The Connecticut Journal	3J
-The Connection	2fĂĄċđ
+The Connection	2fĂĄċđƌ
 The Connector	3u
 The Conners	3Scr
 The Conquering Hero	3u
-The Conquering Horde	3fč
-The Conquering Power	3fď
+The Conquering Horde	3fčƌ
+The Conquering Power	3fďƌ
 The Conquering Sword of Conan	3l
-The Conqueror|Mehmed: Bir Cihan Fatihi	2Sflr
+The Conqueror|Mehmed: Bir Cihan Fatihi	2Sflrƌ
 The Conqueror of the Orient	3f
 The Conqueror Of The Useless	3f
 The Conqueror of the World	3f
 Les conquérants|The Conquerors	3fĄĊ
-The Conquerors	2fjklč
+The Conquerors	2fjklčƌ
 The Conqueror's Story	3Sr
 The Conqueror Worm	3l
 The Conquest	2SforāĂĄ
 The Conquest of Albania	3fĀČ
 The Conquest of Belgrade	3q
 A Conquista do Pão|The Conquest of Bread	2l
-The Conquest of Canaan	3f
+The Conquest of Canaan	3fƌ
 The Conquest of Constantinople	3fČ
 The Conquest of Everest	3f
 The Conquest of Fire: Algonquin Legend	3Ă
@@ -583,13 +584,13 @@ The Conscience Fund	3f
 The Conscience of a Conservative	3l
 A Consciência de um Liberal|The Conscience of a Liberal	3l
 The Conscience of Hassan Bey	3f
-The Conscience of John David	3f
+The Conscience of John David	3fƌ
 The Conscience of Nhem En	3f
 The Conscience of the Rich	3l
 The Conscientious Objector	3ă
 The Conscious Mind	3l
-Le Réquisitionnaire|The Conscript	3l
 De loteling|The Conscript	3fĂď
+Le Réquisitionnaire|The Conscript	3l
 The Conscription of Troops	3l
 The Consecration of Saint Augustine	3q
 The Consecration of Saint Nicholas	3q
@@ -603,19 +604,19 @@ The Consolations of Philosophy	3l
 The Consolations of Scholarship	3o
 The Consolidator	3l
 The Consonants at Law	3l
-The Conspiracy	1SflrtĄĚ
+The Conspiracy	1SflrtĄĚƌ
 The Conspiracy Files	3Sr
 The Conspiracy in Genoa	3f
 The Conspiracy of Catiline|De coniuratione Catilinae	2l
 The Conspiracy of Claudius Civilis	3q
 The Conspiracy of Fear	3āċđ
-The Conspiracy of Pontiac	3fo
+The Conspiracy of Pontiac	3foƌ
 The Conspiracy of Silence	3fā
 The conspiracy of the Pazzi	3l
 The Conspiracy of Torture	3f
 The Conspirator	2fĄ
 Nell'anno del Signore|The Conspirators	3fĊ
-The Conspirators	2flČ
+The Conspirators	2flČƌ
 Os Inconfidentes|The Conspirators	3fĂ
 The Constable	3fĄđ
 The Constable of the Tower	3l
@@ -623,13 +624,13 @@ The Constable's Daughter	3f
 The Constant Cannibal Maiden	3o
 The Constant Factor	3fĀ
 The Constant Gardener	1lăď
-The Constant Husband	3fĊ
-De Amor Também Se Morre|The Constant Nymph	3fď
+The Constant Husband	3fĊƌ
+De Amor Também Se Morre|The Constant Nymph	3fďƌ
 The Constant Nymph	3f
 The Constant Prince	3l
 A Princesa Leal|The Constant Princess	3l
 The Constant Wife	2flĊ
-The Constant Woman	3f
+The Constant Woman	3fƌ
 The Constitution	3fĄĊ
 The Constitution of Man	3l
 The Constitution: That Delicate Balance	3Sr
@@ -671,8 +672,8 @@ The Controversy	3Ā
 The Convalescent	3q
 The Conveni	3gjĜ
 The Conveni 2	3gjĜ
-The Conveni 200X	3gj
-The Convenience Store	3fgj
+The Conveni 200X	3gjƏ
+The Convenience Store	3fgjƏƑ
 The Convenient Marriage	3l
 The Conveni Special	3gjĜ
 O Convento|The Convent	3fā
@@ -691,10 +692,10 @@ The Conversion of Saint Paul	2q
 The Conversion of Saul	3q
 The Conversion of the Proconsul	3q
 The Convert	3fo
-The Converted Deacon	3f
+The Converted Deacon	3fƌ
 The Converts	3f
 The Conveyor of Death	3f
-The Convict	2Sfr
+The Convict	2Sfrƌ
 The Convicted	3f
 The Convict from Istanbul	3f
 The Conviction	3fā
@@ -709,7 +710,7 @@ The Cookie Lady	3l
 The Cookie Monster	3l
 The Cookie Thief	3f
 The Cook in Trouble	3f
-The Cook of Canyon Camp	3f
+The Cook of Canyon Camp	3fƌ
 The Cook of Castamar	3Sr
 The Cook of the Halcyon	3ě
 The Cookout	3făĊ
@@ -733,11 +734,11 @@ The Cool School	3fă
 The Cool Stuff Collective	3Sr
 The Cool Surface	3fā
 The Cool War	3lĚ
-The Cool World	3fl
+The Cool World	3flƌ
 The Cooper	3o
 The Co-Optimists	3f
 The Coordinators	3Sr
-The Cop	2fĂ
+The Cop	2fĂƌ
 The Cop and the Anthem	3lo
 The Cop Control Squad	3SrĒ
 The Copenhagen Connection	3ě
@@ -752,7 +753,7 @@ The Copper Beech	3l
 The Copper Beeches	2fď
 The Copper Box	3ě
 La Fontaine de cuivre|The Copper Cistern	3q
-The Copperhead	3f
+The Copperhead	3fƌ
 The Coppersmith's Bride	3M
 The Coppertop Flop Show	3Sr
 The Copper Tower	3fĂ
@@ -768,13 +769,13 @@ The Coquette's Awakening	3f
 The Coral Gables Gazette	3J
 The Coral Island	2l
 The Coral Princess	3fĊ
-The Corbett-Fitzsimmons Fight	2f
+The Corbett-Fitzsimmons Fight	2fƌ
 The Cordillera of Dreams	3fĄ
 The Cord of Life	3f
 The Cordon	3fă
 The Core	2fsăċ
 The Core of the Sun	3lĚ
-The Co-Respondent	3f
+The Co-Respondent	3fƌ
 The Corinthian	3l
 The Coriolis Effect	3f
 The Corkman	3J
@@ -783,10 +784,10 @@ The Cormorant	3fāđ
 The Cormorants	3Ą
 The Cornell Daily Sun	3J
 The Cornell Review	3J
-The Corner	2SfrĄč
+The Corner	2SfrĄčƆƌ
 The Corner Bar	3Scr
 The Cornered Mouse Dreams of Cheese	3M
-The Corner Grocer	3f
+The Corner Grocer	3fƌ
 The Corner Man	3f
 The Corner Of Love	3Sr
 The Corner of the Innocents	3ă
@@ -794,7 +795,7 @@ The Cornet	3fČ
 O Campo de Cereais|The Cornfield	3q
 The Corn Harvesters|Le Spannocchiatrici	3q
 The Cornhill Magazine	3J
-The Corn Is Green	2flď
+The Corn Is Green	2flďƌ
 The Cornish Hills	3q
 The Cornishman	3J
 O Mistério da Cornualha|The Cornish Mystery	3lě
@@ -810,18 +811,18 @@ The Coronation of the Virgin	2q
 The Coroner	3Sr
 The Corporal and Others	3fĊ
 O Abraço Corporativo|The Corporate Hug	3bfă
-The Corporate Machine	3gj
+The Corporate Machine	3gjƏ
 The Corporation	2făĄ
 The Corpse	3ftĂ
 The Corpse 2	3đ
 The Corpse Breaks a Date	3fđ
-The Corpse Came C.O.D.	3f
+The Corpse Came C.O.D.	3fƌ
 The Corpse Eaters	3fĂ
 The Corpse Grinders	3ftĂĊ
 The Corpse Had a Familiar Face	3fā
 The Corpse of Anna Fritz|El cadáver de Anna Fritz	3fĄđ
 The Corpses of the De Witt Brothers	3q
-The Corpse Vanishes	3fst
+The Corpse Vanishes	3fstƌ
 The Corrections	3l
 The correct servant	3l
 La corrispondenza|The Correspondence	2fĄđ
@@ -834,20 +835,20 @@ The Corrupt Hands	3fă
 The Corruption of Chris Miller	3fĂđ
 The Corruptor	2fāċđ
 The Corsair	3l
-The Corsican Brothers	1foď
+The Corsican Brothers	1foďƌ
 Os Irmãos Corsos|The Corsican Brothers	2SflrĀď
 The Corsican File	3făĊċď
 The Corsican Girl	3o
 The Cosby Mysteries	3Sr
 The Cosmic Balance	3gj
 Cosmic Connection: An Extraterrestrial Perspective|The Cosmic Connection	3l
-The Cosmic Eye	3fĚ
+The Cosmic Eye	3fĚƍ
 The Cosmic Geoids and One Other	3Ě
 The Cosmic Landscape	3l
-The Cosmic Man	3fs
+The Cosmic Man	3fsƌ
 The Cosmic Poachers	3Ě
 The Cosmic Puppets	3lĚ
-The Cosmic Wheel Sisterhood	3gj
+The Cosmic Wheel Sisterhood	3gjƎƏƑ
 The Cosmology of Bing	3l
 The Cosmonaut	3fsĄď
 The Cosmopolitan	3J
@@ -855,23 +856,23 @@ Cho Henshin CosPrayers|The Cosmopolitan Prayers	3Sad
 The Cossack and the Nightingale	3f
 The Cossack Leaves for the Army	3l
 Os Cossacos|The Cossacks	2l
-The Cossacks	2fď
+The Cossacks	2fďƌ
 I cosacchi|The Cossacks	3f
-The Cossack Whip	3f
-The Cost	3f
-The Costello Case	3f
+The Cossack Whip	3fƌ
+The Cost	3fƌ
+The Costello Case	3fƌ
 The Coster and His Donkey	3f
 The Cost of a Kiss	3f
 The Cost of Beauty	3f
 The Cost of Deception	3f
 The Cost of Discipleship	3l
-The Cost of Hatred	3f
+The Cost of Hatred	3fƌ
 The Cost of Heaven	3fđ
 The Cost of Living	2făĊ
 The Cost of Love	3fĄ
 The Costume of Yorkshire	3l
 The Côte des Bœufs, Pontoise	3q
-The Cottage	1bfgjlqtă
+The Cottage	1bfgjlqtăƑ
 The Cottage Festival	3o
 A Casa de Campo num Campo de Cereais|The Cottage in a Cornfield	3q
 The Cottager and his Cat	3l
@@ -880,34 +881,34 @@ The Cottage Toilet	3q
 The Cotter's Saturday Night	3l
 The Cottingley Secret	3ę
 The Cotton Pickers	3lq
-The Couch	3ft
+The Couch	3ftƌ
 The Couch Trip	3fĀĊ
 The Cougar	2JSrĔ
-The Council	3gjĜĠ
+The Council	3gjĜĠƏƑ
 The council de Remiremont	3l
 The Council of Egypt	3fă
 The Council of Justice	3l
 The Council of the Gods	3f
 The Counsel	3Ąđ
-The Counselor	2Ąđ
-The Count	2fgjĂ
-Cellbound|The Counterfeit Cat	3f
+The Counselor	2ĄđƊƋ
+The Count	2fgjĂƑ
+Cellbound|The Counterfeit Cat	3fƌ
 The Counterfeit Cat	3f
 The Counterfeit Coin	3fĊĎ
 The Counterfeit Constable	3fĊ
 The Counterfeiter	3f
 Die Fälscher|The Counterfeiters	2ăď
 The Counterfeiters of Paris	3fĊ
-O Salário do Crime|The Counterfeit Killer	3f
+O Salário do Crime|The Counterfeit Killer	3fƌ
 The Counterfeit Man	3Ě
 The Counterfeit Plan	3f
-The Counterfeit Traitor	3fČ
+The Counterfeit Traitor	3fČƌ
 The Counter Jumper	3f
 The Counterlife	3l
 The Counter-Revolution of Science	3l
 The Countess	2foptĀă
 The Countess and the Spy	3l
-The Countess Charming	3f
+The Countess Charming	3fƌ
 The Countess Died of Laughter	3fĀĂĊ
 The Countess of Baton Rouge	3fāĎ
 The Countess of Cagliostro	3lě
@@ -915,7 +916,7 @@ Retrato da condessa de Casa Flores|The Countess of Casa Flores	3q
 The Countess of Corfu	3fĂĊ
 The Countess of Fernán Núñez	3q
 The Countess of Monsoreau	3Sr
-The Countess of Monte-Christo|The Countess of Monte Cristo	2fĊ
+The Countess of Monte-Christo|The Countess of Monte Cristo	2fĊƌ
 The Countess of Monte Cristo	2SfrĊ
 The Countess of Numi|La Contesa dei Numi	3o
 The Countess of Paris	3f
@@ -932,35 +933,35 @@ O Conde de Chanteleine|The Count of Chanteleine	2l
 The Count of Charolais	3fď
 The Count of Fernán Núnez	3q
 The Count of Floridablanca	3q
-The Count of Luxembourg	3fo
+The Count of Luxembourg	3foƌ
 The Count of Luxemburg	3fĂ
-O Conde de Monte Cristo|The Count of Monte Cristo	1Ăăċđ
-The Count of Monte Cristo	1Sruāď
+O Conde de Monte Cristo|The Count of Monte Cristo	1Ăăċđƌ
+The Count of Monte Cristo	1Sruāďƌ
 Le Comte de Monte Cristo|The Count of Monte Cristo	3f
 The Count of Montenegro	3ăĊ
 O Conde de Paris|The Count of Paris	3l
 The Count of Saint Germain	3l
-The Count of Ten	3f
+The Count of Ten	3fƌ
 The Count of the Old Town	3fĊ
 The Country	3l
 The Country and the City	3l
 The Country Bears	3fă
-The Country Beyond	3f
-The Country Boy	3f
-The Country Cousin	2f
+The Country Beyond	3fƌ
+The Country Boy	3fƌ
+The Country Cousin	2fƌ
 The Country Dance	3q
-The Country Doctor	2Sfr
+The Country Doctor	2Sfrƌ
 Le Médecin de campagne|The Country Doctor	3l
-The Country Flapper	3fĊ
+The Country Flapper	3fĊƌ
 The Country Gentleman	3J
-The Country Girl	2fl
+The Country Girl	2flƌ
 The Country Girls	3l
 The Country House Revealed	3Sr
 The Country I Come From	3fĊ
-The Country Kid	3f
+The Country Kid	3fƌ
 The Country Lovers	3f
 The Countryman and the Cinematograph	3f
-The Country Mouse	3f
+The Country Mouse	3fƌ
 O País do Carnaval|The Country of Carnival	3l
 The Country of Deaf	2fā
 The Country of Marriage	3l
@@ -980,8 +981,8 @@ The Country Without Humans	3M
 The Counts at Svansta	3f
 The Count's Wooing	3f
 The County	3fĄĊ
-The County Chairman	2flĊ
-The County Fair	2f
+The County Chairman	2flĊƌ
+The County Fair	2fƌ
 The Coup	3l
 The Couple from Poitiers	3l
 O Casal da Porta ao Lado|The Couple Next Door	3Sr
@@ -992,11 +993,11 @@ The Couple - Una vittoria per due	3Ĕ
 The Courage of Kavik the Wolf Dog	3f
 The Courage of Marge O'Doone	3f
 The Courage of Sarah Noble	3l
-The Courage of Silence	3f
+The Courage of Silence	3fƌ
 The Courage of the Commonplace	3f
 The Courageous Avenger	3fč
-The Courageous Coward	3f
-The Courageous Dr. Christian	3f
+The Courageous Coward	3fƌ
+The Courageous Dr. Christian	3fƌ
 The Courageous Heart of Irena Sendler	3f
 The Courageous Turk	3l
 The Courage to Be	3l
@@ -1023,8 +1024,8 @@ A Cortesã|The Courtesan	3q
 The Courtesans of Bombay	3fĀ
 The Courting of Mary	3f
 The Courtin' of Calliope Clew	3f
-The Court Jester	2f
-The Court-Martial of Billy Mitchell	3f
+The Court Jester	2fƌ
+The Court-Martial of Billy Mitchell	3fƌ
 The Court-Martial of Jackie Robinson	3f
 The Court Martial of Major Keller	3f
 The Courtneys of Curzon Street	3f
@@ -1035,11 +1036,11 @@ The Court of the Air	3l
 The Court of the Dead	3l
 The Courtroom	3Sr
 The Courtship	3Srď
-The Courtship of Andy Hardy	3f
+The Courtship of Andy Hardy	3fƌ
 The Courtship of Anne Boleyn	3q
-The Courtship of Eddie's Father	2ScfrĎ
-The Courtship of Miles Standish	2flď
-The Courtship of O San	3f
+The Courtship of Eddie's Father	2ScfrĎƌ
+The Courtship of Miles Standish	2flďƌ
+The Courtship of O San	3fƌ
 The Courtship of Princess Leia	3lĚ
 The Courts of Chaos	3lę
 Pátio de uma casa em Delft|The Courtyard of a House in Delft	3q
@@ -1054,22 +1055,23 @@ The Covenant of the Crown	3Ě
 The Covenant of Water	3l
 The Covent-Garden Tragedy	3l
 The Cover	3fĊ
-The Covered Trailer	3fĊ
-The Covered Wagon	2fč
+The Covered Trailer	3fĊƌ
+The Covered Wagon	2fčƌ
 The Cover Girl and the Cop	3Ā
 The Cover Girl Murders	3ā
+The Cover of the Rolling Stone	3Ž
 The Coverup	3fă
-The Coveted Mirror	3gj
+The Coveted Mirror	3gjƑ
 The Coveted Prize	3fĊ
 A vaca|The Cow	2f
 The Cow|Kráva	2foā
 The Cow and the President	3făĊ
-The Coward	1fpČ
+The Coward	1fpČƌ
 The Coward and the Crows	3l
 The Coward and the Lion of Gold	3l
 Leão Covarde|The Cowardly Lion	3ev
 The Cowardly Lion of Oz	3lę
-The Cowardly Way	3f
+The Cowardly Way	3fƌ
 The Cowards	2flĀ
 The Coward's Atonement	3f
 The Coward's Flute	3f
@@ -1077,29 +1079,30 @@ The Cowards Who Looked to the Sky	3fĄď
 The Cowboy	3fĀĊ
 The Cowboy and the Artist	3f
 The Cowboy and the Ballerina	3f
-The Cowboy and the Blonde	3fĊ
-The Cowboy and the Countess	3f
+The Cowboy and the Blonde	3fĊƌ
+The Cowboy and the Countess	3fƌ
 The Cowboy and the Frenchman	3f
-The Cowboy and the Indians	3fč
-The Cowboy and the Kid	3f
-The Cowboy and the Lady	2fč
+The Cowboy and the Indians	3fčƌ
+The Cowboy and the Kid	3fƌ
+The Cowboy and the Lady	2fčƌ
 The Cowboy and the Outlaw	3f
 The Cowboy and the Shrew	3f
-The Cowboy Cavalier	3fč
-The Cowboy Cop	3fč
-The Cowboy from Sundown	3fč
-The Cowboy Kid	3f
+The Cowboy Cavalier	3fčƌ
+The Cowboy Cop	3fčƌ
+The Cowboy from Sundown	3fčƌ
+The Cowboy Kid	3fƌ
 The Cowboy King	3č
-The Cowboy Millionaire	2fč
-The Cowboy Musketeer	3fč
+The Cowboy Millionaire	2fčƌ
+The Cowboy Musketeer	3fčƌ
 The Cowboy Quarterback	3fĊ
 Os Cowboys|The Cowboys	2fĂĄč
 The Cowboys	3Sr
 The Cowboy's Adopted Child	3f
 The Cowboy's Baby	3f
+The Cowboys' Christmas Ball	3ƀ
 The Cowboy's Deliverance	3f
 The Cowboy's Flute	3f
-The Cowboys in Town	3f
+The Cowboys in Town	3fƍ
 The Cowboy's Ruse	3f
 The Cowboy Way	2SfrāĊċ
 The Cow Farm	3ĄČ

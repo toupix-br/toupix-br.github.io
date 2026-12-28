@@ -1,10 +1,10 @@
-TOMC	3m
+TOMC	3mȇ
 Tom Cable	3EĪ
 Tom Cadoux-Hudson	3ESĔ
 Tom Cafego	3EĮ
 Tom Cahill	2CEFĮ
 Tom Cain	3EFTg
-Tom Cairney	2EF
+Tom Cairney	2EFǯ
 Tom Cairns	2EFdī
 Tom Caito	3EF
 Tom Calder	3E
@@ -12,7 +12,7 @@ Tom Callaghan	3EF
 Tom Callahan	3EKĪ
 Tom Callender	3EF
 Tom Caltabiano	3d
-Tom Caluwé	3EF
+Tom Caluwé	3EFǯ
 Tom Calvin	3EĪ
 Tom Calwell	3E
 Tom Campagne	3Eī
@@ -31,11 +31,11 @@ Tom Capizzi	3EP
 Tom Caplen	3E
 Tom Cappan	3EF
 Tom Cardamone	3W
-Tom Cardy	3am
+Tom Cardy	3amǳ
 Tom Carew	3ĝ
 Tom Carey	2EĮ
 Tom Carlberg	3cy
-Tom Carlin	3CEFcy
+Tom Carlin	3CEFcyǬ
 Tom Carlon	3E
 Tom Carlsen	3E
 Tom Carlton	3E
@@ -43,9 +43,9 @@ Tom Carlyon	3E
 Tom Carmedy	3EF
 Tom Carmody	3E
 Tom Carnaby	3EF
-Thomas R. Carper|Tom Carper	2ě
+Thomas R. Carper|Tom Carper	2ěǽ
 Tom Carr	2EsĪ
-Tom Carroll	2EFĮ
+Tom Carroll	2EFĮǥǯ
 Tom Carr-Smith	3E
 Tom Carson	2CEFgĭ
 Tom Carter	1EĪĭ
@@ -53,10 +53,10 @@ Tom Cartmill	3p
 Tom Cartwright	3E
 Tom Carvel	3cĞ
 Tom Casey	3EĪ
-Tom Cashman	3E
-Tom Cassell	3a
+Tom Cashman	3Eǳ
+Tom Cassell|Syndicate	3aǲ
 Tom Cassese	3EĪ
-Tom Cassett	3Ea
+Tom Cassett	3Eaǰ
 Tom Cassidy	3E
 Tom Casson	3E
 Tom|Tom Cat	2mħĨį
@@ -74,7 +74,7 @@ Tom Cavanagh	2Eadm
 Tom Cave	3EP
 Tom C. Bergroth	3ě
 T.O. McCreadie	3d
-Tom Cecic	3EF
+Tom Cecic	3EFǬ
 Tomče Grozdanovski	3EF
 Tom Chadbon	3a
 Tom Chadwick	3Ep
@@ -108,27 +108,28 @@ Tom Chisenga	3EU
 Tom Chism	3EĮ
 Tom Chiu	3m
 Tom Choi	1a
-Tom Chorlton	3CEF
+Tom Chorlton	3CEFǏǐǭ
 Tom Chorske	3E
 Tomcho Sokolov	3EK
 Tom Christensen	3ET
 Tom Christian	1a
-Tom Christian Merkens	3EF
+Tom Christian Merkens	3EFǣ
 Tom Christiansen	3Ec
 Tom Christie	3ES
 Tom Christopher	1p
 Tom Christophersen	3W
 Tom Churchill|Thomas Churchill	3EUĪ
 Tom Cichowski	3EĪ
+Tomčíková	3ȇ
 Tom Cipullo	3m
 Tom Claassen	3s
 Tom Clancy	1EWam
 Tom Clapp	3E
 Tom Clare	3EFm
-Tom Clark	1DEFWm
-Tom Clarke	1EFm
-Tom Clarkson	3E
+Tom Clark	1DEFWmǵ
+Tom Clarke	1EFmǥǭ
 Thomas Stephen Clarkson|Tom Clarkson	3c
+Tom Clarkson	3E
 Tom Claughton	3E
 Tom Clavin	3W
 Tom Clay	3Dm
@@ -138,7 +139,7 @@ Tom Cleber	3ĉĸ
 Tom Clegg	3ad
 Tom Clemens	3E
 Tom Clements	3EĪ
-Tom Cleverley	2C
+Tom Cleverley	2CǏǯ
 Tom Clifford	3EF
 Tom Clinch	3EF
 Tom Cloet	3EP
@@ -161,7 +162,7 @@ Tom Colley	3E
 Tom Collier	3EmĀ
 Tom Collin	3E
 Tom Collinge	3EFĭ
-Tom Collins	1DEFUmī
+Tom Collins	1DEFUmīǚ
 Tom Colsoul	3EP
 Tom Colverd	3E
 Tom Combo	3W
@@ -175,10 +176,10 @@ Tom Conlon	3EF
 Tom Connaboy	3EF
 Tom Connan	3Wm
 Tom Conneely	3E
-Tom Connell	3EFĪ
+Tom Connell	3EFĪǏ
 Tom Connelly	3EĮ
 Tom Connolly	3EĮ
-Tom Connor	3EFg
+Tom Connor	3EFgǬ
 Tom Connors	3c
 Tom Conrad	1EĪĮ
 Tom Conroy	3E
@@ -190,7 +191,7 @@ Tom Conway	2EFa
 Tom Cook	1E
 Tom Coolican	3E
 Tom Coombs	3EĪ
-Tom Cooper	1EFPWěĬĮ
+Tom Cooper	1EFPWěĬĮǐǥ
 Tom Copa	3EK
 Tom Cope	3EF
 Tom Coppola	3m
@@ -209,7 +210,7 @@ Tom Costello	3EĪ
 Tom Costelloe	3E
 Tom Coster	3m
 Tom Cotcher	3a
-Tom Cotter	3EĮ
+Tom Cotter	3EĮǳ
 Tom Cotterell	3E
 Tom Cotterill	3E
 Tom Cottingham Edwards-Moss|Tom Edwards-Moss	3ES
@@ -286,7 +287,7 @@ Tom Curley	3EF
 Tom Curran	2ES
 Tom Curren	3E
 Tom Currie	3CEF
-Tom Curry	2CEFW
+Tom Curry	2CEFWǥ
 Tom Cursons	3EF
 Tom Curtain	3m
 Tom Curtis	1CEFĪ
@@ -295,3 +296,5 @@ Tom Cush	3Eī
 Tom Cushing	3W
 Tom Cushman	3E
 Tom Cutler	3E
+Tomczak	3ȇ
+Tomczyk	3ȇ

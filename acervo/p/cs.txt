@@ -38,7 +38,7 @@ Csaba Boros	3am
 Csaba Borsodi	3ě
 Csaba Borszéki	3EFg
 Csaba Bozó	3cy
-Csaba Bukta	3EF
+Csaba Bukta	3EFǮ
 Csaba Burján	3E
 Csaba Ciugulitu	3a
 Csaba Csáki	3cě
@@ -50,7 +50,7 @@ Csaba Cserép	3E
 Csaba Csetényi	3EF
 Csaba Csík	3a
 Csaba Csíky	3m
-Csaba Csizmadia	3CEF
+Csaba Csizmadia	3CEFǭ
 Csaba Csontos	3r
 Csaba Csorba	3ě
 Csaba Csordás	3EF
@@ -82,7 +82,7 @@ Csaba Farkas	3Wct
 Csaba Fazakas	3p
 Csaba Fazekas	3ad
 Csaba Fecske	3W
-Csaba Fehér	3EF
+Csaba Fehér	3EFǯ
 Csaba Fejér	3p
 Csaba Fenyvesi	2Eě
 Csaba Ferencz	3EK
@@ -111,9 +111,10 @@ Csaba Hegyi	3p
 Csaba Hell	3EP
 Csaba Hetessy	3m
 Csaba Hirbik	3E
-Csaba Horváth	2EFXcn
+Csaba Horváth	2EFXcnǭ
 Csaba Hüse	3a
 Csaba Hüttner	3E
+Csabai	3ȇ
 Csaba Iglódi	3W
 Csaba Ivánka	3a
 Csaba Jakab	2EFagr
@@ -123,6 +124,7 @@ Csaba Jantyik	3a
 Csaba Jegercsik	3a
 Csaba Jenő Csíky	3Ĕ
 Csaba Káel	3d
+Csaba Kajdi	3ǲ
 Csaba Kalotás	3mē
 Csaba Károlyi	3W
 Csaba Kegyes	3r
@@ -149,15 +151,16 @@ Csaba Kutnyánszky	3hm
 Csaba Kuttor	3E
 Csaba Kuzma	3EU
 Csaba Lantos	3EVě
-Csaba László	2CEFě
+Csaba László	2CEFěǯ
 Csaba Lászlóffy	3W
 Csaba László Hidán	3Ec
 Csaba Lázár	3a
 Csaba Leimeter	3E
 Csaba Lentner	3ě
-Csaba Madar	3EF
+Csaba Madar	3EFǯ
 Csaba Madarász	3E
 Csaba Magdo	3E
+Csaba Magyarósi	3ǲ
 Csaba Mánfai	3W
 Csaba Markus	3ps
 Csaba Marosán	3a
@@ -210,7 +213,7 @@ Csaba Somfalvi	3CEF
 Csaba Somogyi	3EFg
 Csaba Sorbán	3a
 Csaba Sós	3EN
-Csaba Spandler	3EF
+Csaba Spandler	3EFǭ
 Csaba Spitzmüller	3EP
 Csaba Steig	3EĬ
 Csaba Szabó	2EcmyĔě
@@ -256,7 +259,7 @@ Csaba Vasvári	3a
 Csaba Vedres	3m
 Csaba Vékes	3ad
 Csaba Vida	3E
-Csaba Vidáts	3EF
+Csaba Vidáts	3EFǯ
 Csaba Virág	3r
 Csaba Vörös	3EF
 Csaba Walter	3EP
@@ -267,10 +270,15 @@ Csaba Zayzon	3a
 Csaba Zemlényi	3p
 Csaba Zöld	3am
 Csaba Zoltán Novák	3ě
-Csaba Zsebők	3Wmě
+Csaba Zsebők	3Wměǵ
 C. S. Adler	3WĴ
 C.S. Afanassiev|Konstantin Afanasyev	3cy
+Csajághy	3ȇ
+Csák	3ȇ
+Csákány	3ȇ
+Csáki	3ȇ
 Csákvári Nagy Lajos|Lajos Csákvári Nagy	3ps
+Csáky	3ȇ
 C. S. Amudhan	3d
 Csanád Bálint	3cě
 Csanád Beretvás	3s
@@ -285,6 +293,11 @@ Csanád Sellyei	3E
 Csanád Virág	3E
 C. Sandanayake	3E
 C. San Martin	3cy
+Csány	3ȇ
+Csányi	3ȇ
+Csapó	3ȇ
+Csapodi	3ȇ
+Csapody	3ȇ
 C. Saraswathi Bai	3m
 C. Saratchandran	3d
 C. Saravanabavan	3W
@@ -293,18 +306,32 @@ C. Saroja	3m
 Cəsarət Əhmədov	3E
 Cəsarət Əliyev	3c
 Cəsarət Valehov	3c
+Császár	3ȇ
+Csatári	3ȇ
 Csatár Kenézy	3Wa
 Csatár Tar	3a
+Csatáry	3ȇ
+Csatay	3ȇ
 C.Sathish Kumar	3cy
+Csathó	3ȇ
 C. Sathya	3m
 C. Saunders	3E
+Csavlek	3ȇ
+Csávolszky	3ȇ
+Csávossy	3ȇ
 CS Chandrika	3W
 C. S. Chellappa	3W
 C. Scoby Stroman	3mĀ
 C. Scott Littleton	3cě
 C.S. Dulawat	3cy
+Cséby	3ȇ
 C. S. E. Cooney	3W
+Csécsy	3ȇ
+Cséfalvay	3ȇ
+Cseh	3ȇ
 Csekka Gyebnár	3a
+Csekonics	3ȇ
+Cselkó	3ȇ
 Csenge Bácskay	3EG
 Csenge Braun	3E
 Csenge Dunai	3a
@@ -320,12 +347,27 @@ Csenge Mátrai	3E
 Csenge Orosz	3a
 Csenger Kertai	3W
 Csenge Szilágyi	3a
+Csepreghy	3ȇ
+Csepregi	3ȇ
+Csere	3ȇ
 Cseremiszky Miklós	3W
+Cserepes	3ȇ
+Cseresnyés	3ȇ
+Cserey	3ȇ
 Csergeo Floris	3W
+Cserhalmi	3ȇ
+Cserna	3ȇ
+Csernák	3ȇ
+Csernoch	3ȇ
+Csernus	3ȇ
+Cservenyák	3ȇ
+Csete	3ȇ
+Cseterki	3ȇ
 C. S. Evans	1W
+Csézi	3ȇ
 Csézy	2m
 C. S. Forester	2W
-C. S. Giscombe	3W
+C. S. Giscombe	3Wǵ
 C. S. Godshalk	3W
 C. S. Gopala Panicker	3W
 C. S. Gopinadha Pillai	3cy
@@ -335,6 +377,11 @@ C. Sherman Hoyt	3EW
 C-Show	3Dm
 Charles Smith Hyman|C. S. Hyman	3ET
 C-Sick	3m
+Csiha	3ȇ
+Csík	3ȇ
+Csiki	3ȇ
+Csikós	3ȇ
+Csiky	3ȇ
 Csík zenekar	3m
 Csilla Ababi	3a
 Csilla Albert	3a
@@ -352,6 +399,7 @@ Csilla Boglárka Gódza	3W
 Csilla Bondor	3p
 Csilla Boross	3Om
 Csilla Borsányi	3ET
+Csilla Csák	3Ǵ
 Csilla Csomor	3a
 Csilla Dálnoky	3a
 Csilla Dörömbözi	3EFj
@@ -361,7 +409,9 @@ Csilla Földi	3E
 Csilla Fórián	3E
 Csilla Freifrau von Boeselager|Csilla von Boeselager	3cl
 Csilla Füri	3EN
+Csillag	3ȇ
 Csilla Gévai	3W
+Csillaghy	3ȇ
 Csilla Gráf	3a
 Csilla Halassy	3s
 Csilla Hegedűs	3E
@@ -376,8 +426,9 @@ Csilla Kristof	3E
 Csilla Krisztina Schneider	3p
 Csilla Madarász	3EN
 Csilla Maronka	3a
+Csilla Megyeri	3ǲ
 Csilla Mesterházi	3EFj
-Csilla Molnár	3cl
+Csilla Molnár	3clǴ
 Csilla Nagy	3EK
 Csilla Németh	3E
 Csilla Ötvös	3Om
@@ -390,14 +441,17 @@ Csilla Szentpéteri	3mĨ
 Csilla Varga	3am
 C. Sipkes|Cees Sipkes	3cry
 C. Siriwardene	3E
+Csiszár	3ȇ
+Csiszér	3ȇ
 C. Sivalingarasa	3W
 C. Sivapragasam	3W
 Calambur Sivaramamurti|C. Sivaramamurti	3s
+Cszimadia|Csizmadia	3ȇ
 Csizmadia Nándor|Nándor Csizmadia	3r
 C. S. Jayaraman	3m
 C.-S. Kuoh	3cy
 C. S. Lakshmi	3W
-C.S. Lee	2ad
+C.S. Lee	2adǶ
 C. S. Leigh	3Wde
 Clive Staples Lewis|C. S. Lewis	1W
 C. S. Mahrendorff	3W
@@ -429,8 +483,12 @@ Csongor Szalay	3a
 Csongor Turáni	3m
 Csongor Vargha	3E
 Csongor Zsolt Nagy	3a
+Csonka	3ȇ
+Csorba	3ȇ
 Csorba Béla	3W
+Csordás	3ȇ
 Csörsz Khell	3r
+Csősz	3ȇ
 CSP	3m
 C. S. Pacat	3W
 C. Spencer Yeh	3m
@@ -443,7 +501,7 @@ C.S. Ramamurthi	3cy
 C. S. Rao	3ad
 CSR Group	3Ğ
 C.S. Richardson	3W
-C. S. Sabeeth	3EF
+C. S. Sabeeth	3EFǬ
 CS Santosh	3EP
 C. S. Schilbred	3ě
 C. S. Sureshkumar	3E
@@ -454,15 +512,19 @@ C. Steiof	3cy
 C. Stephen Evans	1W
 C. Stephen Foster	1W
 C. Stephen Layman	3f
-C. St. John Sprigg	3Wf
+C. St. John Sprigg|Christopher Caudwell	3Wfǵǽ
 C. Stuart Gager	3cy
 C. Stuart Houston	3cy
 CSTVT	3mČ
 C. Sudhakar Reddy	3cy
 C. Sue Carter	3cly
+Csuka	3ȇ
 Csuka Gyula	3cy
+Csukás	3ȇ
 C.S. Unnikrishnan	3c
+Csűrös	3ȇ
 C. Susan Weiler	3cy
+Csutak	3ȇ
 C.S. Venkitaraman	3ct
 C. S. Venkiteswaran	3d
 C. S. Weerasooriya	3ĝ

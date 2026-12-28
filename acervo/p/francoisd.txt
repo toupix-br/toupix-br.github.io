@@ -4,19 +4,19 @@ François Daenen	3EFg
 François d'Agincourt	3m
 François Dagobert Jouvenet	3p
 François Dagognet	3f
-François d'Aguilon	3crt
+François d'Aguilon	3crtǼ
 François d' Albert-Durade	3p
 François Daleau	3cy
 François Dalencour	3W
 Francois Dallegret	3crt
 François Dalou	3a
-François d'Amboise	3W
-François Damiens	2ad
+François d'Amboise	3WǵǼ
+François Damiens	2adǳ
 François Damilano	3EW
 François Dancie	3E
 François Daneels	3hm
 François-Daniel Reisseissen	3Ĕ
-François d'Arbaud de Porchères|François de Porchères d'Arbaud	3W
+François d'Arbaud de Porchères|François de Porchères d'Arbaud	3Wǵ
 François Darbon	3Wa
 François Darnaudet	3W
 François Da Ros	3E
@@ -42,11 +42,11 @@ François de Baudimont	3W
 François de Beaucaire de Péguillon	3ě
 François de Beaulieu	3W
 François Honorat de Beauvilliers|François de Beauvilliers, 1st duc de Saint-Aignan	3W
-François de Belleforest	2Wě
+François de Belleforest	2WěǵǼ
 François Debias-Aubry	3r
 François de Billon	3W
 François Deblock	3a
-François Debluë	3W
+François Debluë	3Wǵ
 François de Boffa	3E
 François de Boivin|François de Boyvin	3W
 François Débonnet|François Désbonnet	3E
@@ -60,7 +60,7 @@ François de Callières	3W
 François de Calvo	3ĝ
 François de Cannart d'Hamale	3cy
 François de Caumont	3p
-François de Cauvigny de Colomby	3W
+François de Cauvigny de Colomby	3Wǵ
 François de Chancy	3m
 François de Chantelouve	3W
 François de Charette	2ĝ
@@ -74,7 +74,7 @@ François de Colnet d'Huart	3ct
 François de Coninck	3ESmĨ
 François Décorchemont	3p
 François de Cornière	3W
-Francés de Corteta|François de Cortète	3W
+Francés de Corteta|François de Cortète	3Wǵ
 François de Coustin	3W
 François Decrombecque	3Eī
 François de Curel|François, Vicomte de Curel	3W
@@ -85,7 +85,7 @@ François de Dainville	3ě
 François De Deken	3EF
 François De Donder	3EĬ
 François Deflandre	3Wp
-François de Foix|Francis of Foix-Candale	3ct
+François de Foix|Francis of Foix-Candale	3ctǼ
 François de Fontette	3ě
 François de Fossa	3mpu
 François Degelas	3EF
@@ -115,7 +115,7 @@ François de La Noue	3W
 François de La Place|Guislain François Marie Joseph de La Place	3W
 François Delaporte	3f
 François de La Roche	3m
-François de La Rochefoucauld	1Wm
+François de La Rochefoucauld	1Wmǹ
 François XII de La Rochefoucauld|François de La Rochefoucauld, 7th Duke of La Rochefoucauld	2Wě
 François Delarozière	3p
 François Delarue	3ct
@@ -139,11 +139,11 @@ François De Loys	3c
 François Delpla	3Wě
 François Delsarte	3Oam
 François Lyrot|François de Lyrot de La Patouillère	3ĝ
-François de Malherbe	2W
+François de Malherbe	2Wǵ
 François de Mandeville	3Q
 François de Marliave	3p
 Francois de Marneffe	3p
-François de Maucroix	3W
+François de Maucroix	3Wǵ
 François Dembélé	3m
 François de Menil	3dr
 François Demeure	3E
@@ -159,7 +159,7 @@ François de Négrier|François Marie Casimir de Négrier	3ĝ
 François de Negroni	3W
 François de Neufville, duc de Villeroi	2ĝ
 François de Nion	3W
-François Denis	1EF
+François Denis	1EFǢ
 François-Denis Camusat|Denis-François Camusat	3Wě
 François de Nomé	3p
 François de Paule Bretonneau	3W
@@ -178,13 +178,13 @@ François De Ridder	3hm
 François Derivery	3p
 François Déroche	3ě
 François de Rosières	3W
-François de Rosset	3W
+François de Rosset	3Wǵ
 François de Roubaix	3ENdmēĨ
 François de Roux	3W
 François II Royers de La Valfenière|François de Royers de La Valfenière	3r
 François Deruyts	3ct
 François Desagnat	3d
-François de Sagon	3W
+François de Sagon	3WǵǼ
 Pierre François Balthazar Genech de Sainte-Aldegonde|François de Sainte-Aldegonde	3ĝ
 François de Sainte-Preuve|François Georges Binet de Sainte-Preuve	3ct
 François-de-Sales-Léonce Dupont	3W
@@ -225,11 +225,11 @@ François de Villiers	3cy
 François Devosge	3p
 François Devouassoud	3EQ
 François Devoucoux du Buysson	3W
-François Devries	3EF
+François Devries	3EFǮ
 François de Waal	3W
 François De Wael	3EF
 François De Wagheneire	3EĬ
-François Dezeuze	3W
+François Dezeuze	3Wǵ
 François Déziel	3p
 François Dezoteux	3Ĕ
 François D'Haene	3E
@@ -248,7 +248,7 @@ François Djindjian	3c
 François Doge	3d
 François Dolambi	3cy
 François Dollier de Casson	3Q
-François Dominique	1W
+François Dominique	1Wǵ
 François Barreau de Chefdeville|François Dominique Barreau de Chefdeville	3r
 François-Dominique Blin	3a
 François-Dominique Monna	3s
@@ -260,7 +260,7 @@ François Dorion	3m
 François Dorly	3p
 François Dosse	3fě
 François Dossin	3c
-Franciscus Duarenus|François Douaren	3f
+Franciscus Duarenus|François Douaren	3fǼ
 François Doumergue	3cyě
 François van Douwe|François Douwe	3s
 François Driesen	3W
@@ -268,11 +268,11 @@ François Drolet	3E
 Francois Drummer	3E
 François Dubé	3mĨ
 François Dubet	3ě
-François Du Bois	2EWmp
+François Du Bois	2EWmpǼ
 François Duboisset	3E
-François Dubourdeau	3EFg
+François Dubourdeau	3EFgǢ
 François du Buysson	3cy
-François Ducaud-Bourget	3W
+François Ducaud-Bourget	3Wǵ
 François Duchatel	3p
 François Duchesne	3ě
 François Duchesneau	3f
@@ -284,8 +284,8 @@ François Dufaut|François du Fault	3m
 François Dufay	3W
 François Dufeu	3W
 François Dufraigne	3Ĕ
-François Dufrêne	3Wp
-François Duhamel	3EF
+François Dufrêne	3Wpǵ
+François Duhamel	3EFǢ
 François Duhourcau	3Wě
 François Duilhé de Saint-Projet	3W
 François Duine	3W
@@ -293,7 +293,7 @@ François Dujardin	3EV
 François Dukers	3r
 François Dulac	3r
 François Dulot	3hm
-Francois Dulysse	3EF
+Francois Dulysse	3EFǬ
 François Dumeaux	3m
 François (1751) Dumont	2CEFWmpsĨ
 François Dumouriez du Perrier	3a
@@ -314,13 +314,13 @@ François Duret	3EP
 François Durif	3W
 François Durpaire	3Wě
 François Dusak	3cy
-François du Souhait	3Wf
+François du Souhait	3Wfǵ
 François Dusoulier	3cy
 François Dussaud	3c
 François Dusseau	3E
 François du Toit	3E
-François Duval	2EPam
 Jean François André Duval|François Duval	3p
+François Duval	2EPam
 François du Val de Fontenay-Mareuil	3W
 François Duvalier	1Ĕ
 François. Duvillers|François-Joseph Duvillers	3pr

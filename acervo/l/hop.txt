@@ -6,6 +6,7 @@ Lake Hopatcong|Hopatcong	3L
 Hopatcong	3cnƇƨ
 Hopatcong Hills	3cnƇ
 Hop Church	3Bg
+USS Hope|Hope	3N
 Monte Hope|Mount Hope|Hope	2m
 Mount Hope|Hope	2cmnƇ
 Hope River|Hope	3r
@@ -14,7 +15,6 @@ Hope Island|Hope	2i
 Hope Castle|Hope	3Bk
 HMS Hope|Hope	3N
 Hope	2cenĖİƇƑƜ
-USS Hope|Hope	3N
 Hope Mountain|Hope	3m
 Hope Islands|Hope	3i
 SS Hope|Hope	3N
@@ -63,8 +63,8 @@ Hoping Island|Hoping	3i
 Hop Island	3i
 Hôpital Balbala	3t
 Hôpital-Camfrout	3ceĮ
-Mount Hopkins|Hopkins	2m
 USS Hopkins|Hopkins	2N
+Mount Hopkins|Hopkins	2m
 Rio Hopkins|Hopkins River|Hopkins	3r
 Hopkins River|Hopkins	3r
 Lago Hopkins|Lake Hopkins|Hopkins	3L

@@ -144,8 +144,8 @@ HNLMS Panter	3N
 HNLMS Philips van Almonde	3N
 HNLMS Pieter de Bitter	3N
 HNLMS Pieter Florisz	3N
-HNLMS Piet Hein	3N
 Hr. Ms. Piet Hein|HNLMS Piet Hein	3N
+HNLMS Piet Hein	3N
 HNLMS Poolster	3N
 HNLMS Potvis	3N
 HNLMS Prins Hendrik der Nederlanden	3N
@@ -169,8 +169,8 @@ HNLMS Tydeman|Tydeman	3N
 HNLMS Utrecht	3N
 HNLMS Valk	3N
 HNLMS Van Amstel	3N
-HNLMS Van Galen	2N
 NRP Dom Francisco de Almeida|HNLMS Van Galen|HMS Morecambe Bay|Morecambe Bay	3N
+HNLMS Van Galen	2N
 HNLMS Van Ghent	3N
 HNLMS Van Kinsbergen	3N
 HNLMS Van Nes	3N

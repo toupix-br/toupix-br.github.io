@@ -11,24 +11,24 @@ Edward Caldwell Rye	3cy
 Edward Caldwell Spruce	3s
 Edward Caledon Bruce	3p
 Edward Calver	3W
-Edward Calvert	2BEpr
-Edward Calvin Kendall	2cy
+Edward Calvert	2BEprǍ
+Edward Calvin Kendall	2cyǽ
 Edward Cameron Dimock	3c
 Edward Campbell	1E
 Edward Campbell Tainsh	3W
-Edward Campos	3EF
+Edward Campos	3EFǫ
 Edward Camposano	3EV
 Edward Canales	3E
 Edward Canfor-Dumas	3W
 Edward Capel	3E
-Edward Capern	3Wm
+Edward Capern	3Wmǵ
 Edward Caradus	3c
 Edward Cardwell	3ě
 Edward Careels	3r
 Edward Carey	3W
 Edward Carey Francis	3ct
 Edward Carfagno	3E
-Edward Carpenter	2Wf
+Edward Carpenter	2Wfǵ
 Edward P. Carr|Edward Carr	3Eī
 Edward Carragher	3E
 Edward Carrick	3Wdp
@@ -52,9 +52,9 @@ Edward Cave	2c
 Edward Cawston	3E
 Edward C. Cardon	3ĝ
 Edward C. Dickinson	3cy
-Edward Cecil	3a
+Edward Cecil	3aǶ
 Edward Cecot	3EF
-Edward Cedeño	3EF
+Edward Cedeño	3EFǫ
 Edward C. Elliott	3W
 Edward Cempiel	3c
 Edward Cephas John Stevens	3E
@@ -66,7 +66,7 @@ Edward Chadfield	3m
 Edward Challenor	3E
 Edward Chalmers Leavitt	3p
 Edward Chamberlayne	3W
-Edward Chamberlin	2ě
+Edward Chamberlin	2ěǽ
 Edward Chamier	3EX
 Edward Champion Streatfeild	3E
 Edward Champlin	3Wě
@@ -93,7 +93,7 @@ Edward Charles Frome|Edward Frome	3Qp
 Edward Charles Hakewill	3r
 Edward Charles Harington	3W
 Edward Charles Howard	1c
-Edward Charles Manyama	3EF
+Edward Charles Manyama	3EFǪ
 Edward Charles Moore	1p
 Edward Charles Pickering	2c
 Edward Charles Pococke	3p
@@ -101,13 +101,13 @@ Edward Charles Robson Roose	3Ĕ
 Edward Slater|Edward Charles Slater	3cy
 Edward Charles Spitzka	3Ĕ
 Edward Charles Stuart Baker|E. C. Stuart Baker	2cy
-Edward Charles Titchmarsh	3ct
+Edward Charles Titchmarsh	3ctǽ
 Edward Charles Volkert	3p
 Edward Charles Williams	1p
 Edward Charlesworth	3cy
 Edward Charlton	3Ĕě
 Edward C. Harwood	3ě
-Edward Chastain	3E
+Edward Chastain	3Eǰ
 Edward Chatfield	3p
 Edward Chávez	3p
 Edward C. Hayes	3ě
@@ -119,13 +119,13 @@ Edward Cheung	3c
 Edward Chicken	3m
 Edward Chiera	3cě
 Edward Childs Carpenter	3W
-Edward Chilufya	3EF
+Edward Chilufya	3EFǪǯ
 Edward Chitty	3Wcy
 Edward Chiwawa	3s
 Edward Chmiel	3cy
 Edward Chodorov	3W
 Edward C. Holmes	3cy
-Edward Christian	1EFW
+Edward Christian	1EFWǥ
 Edward Christopher Wente	3c
 Edward Christopher Williams	1W
 Edward Chruściel	3c
@@ -165,7 +165,7 @@ Edward Clodd	3Wcě
 Edward C. Mignot	3cy
 Edward C. Netherlands	3cy
 Edward Coady	3E
-Edward Cocherari	3EF
+Edward Cocherari	3EFǫ
 Edward Cock	3Ĕ
 Edward Cocker	3ct
 Edward Cocking	3cy
@@ -184,8 +184,8 @@ Edward Colmans	3a
 Edward Columbus Hosford	3r
 Edward Combes	3p
 Edward Compton	3Ea
-Edward Condon|Edward U. Condon	2c
-Edward Connelly	3a
+Edward Condon|Edward U. Condon	2cǽ
+Edward Connelly	3aǶ
 Edward Connerton	3E
 Edward Connor	3E
 Edward Conor Marshall O'Brien	3Wr
@@ -195,7 +195,7 @@ Edward Conze	3W
 Edward Cook	1Eī
 Edward Cookworthy Robins	3r
 Edward Cooper	1Wa
-Edward Coote Pinkney	3W
+Edward Coote Pinkney	3Wǵ
 Edward Copeland	3EF
 Edward Coppinger	3E
 Edward Copson	3ct
@@ -205,7 +205,7 @@ Edward Cornwell	3E
 Edward Corrie	3EST
 Edward Corvan	3m
 Edward Cotter	3E
-Edward Cotterill	3EFg
+Edward Cotterill	3EFgǬ
 Edward Coulton Becker	3cy
 Edward Countryman	3ě
 Edward Cousins	3E
@@ -214,20 +214,20 @@ Edward Cowell	3E
 Edward Cowie	3hmp
 Edward Cowper	3c
 Edward Cox	3E
-Edward Coxen	3ad
+Edward Coxen	3adǶ
 Edward Coyle	3E
 Edward Coyne	3E
 Edward C. Papenfuse	3ě
 Edward C. Phillips	1c
 Eduard Post|Edward C. Post	3p
-Edward Prescott|Edward C. Prescott	2ě
+Edward Prescott|Edward C. Prescott	2ěǽ
 Edward Craig	1Ef
 Edward Craigie	3W
 Edward Craig Mazique	3Ĕ
 Edward Craig Morris	1c
 Edward C. Raney	3cy
 Edward Crankshaw	3Wě
-Edward Craven Walker	3cd
+Edward Craven Walker	3cdǽ
 Edward Crean	3E
 Edward Creer Norrie	3r
 Edward Cresy Jr|Edward Cresy	3r
@@ -247,7 +247,7 @@ Edward Crutchley	3E
 Edward Cruz	1EĬ
 Edward Csató	3W
 Edward C. Shannon	3ĝ
-Ed Stone|Edward C. Stone	3c
+Ed Stone|Edward C. Stone	3cǽ
 Edward C. Taylor	1c
 Edward C. T. Chao	3c
 Edward C. Theriot	3cy

@@ -26,19 +26,19 @@ Baschina	3o
 Basco ta Jolokia	3p
 Bascule	3Ą
 The Base 2: Guilty as Charged	3făċ
-Baseball	1Sgjkrġ
-The Baseball 2003	3gjĜ
-Baseball Advance	3gj
+Baseball	1SgjkrġƎƐ
+The Baseball 2003	3gjĜƎƐ
+Baseball Advance	3gjƎƐ
 Baseball America	3J
 Baseball and Bloomers	3f
 Baseball Boss	3gj
-The Baseball Bug	3fĊ
+The Baseball Bug	3fĊƌ
 Baseball Bugs	3f
 The Baseball Bunch	3Sr
 Baseball Coach	3p
 Baseball Digest	3J
 The Baseball Fan	3f
-Baseball Fanatic	3gj
+Baseball Fanatic	3gjƐ
 Baseball Girl	3fĄ
 Baseball Girls	3fā
 Baseball Heroes	3gj
@@ -47,11 +47,11 @@ Baseball Love	3fĄ
 Baseball Madness	3f
 Baseball Punx	3Ą
 Baseball's Golden Age	3Sr
-Baseball Simulator 1.000	3gjġ
+Baseball Simulator 1.000	3gjġƎƐ
 Baseball's Seasons	3Sr
-Baseball Stars	3gjġ
-Baseball Stars 2	3gjġ
-Baseball Stars Professional	3gj
+Baseball Stars	3gjġƎ
+Baseball Stars 2	3gjġƎƏƐ
+Baseball Stars Professional	3gjƎƏƐ
 Baseball The Season II	3gj
 Baseball Wives	3SrĔ
 BaseBoys	3Sr
@@ -59,7 +59,7 @@ Based Down South	3fĄ
 D'après une histoire vraie|Based on a True Story	2fĄďđ
 Based on a True Story	3Sr
 Basehor Sentinel	3J
-Base Jumpers	3gj
+Base Jumpers	3gjƑ
 Bas Ek Chance	3fĄĊ
 BASEketball	2fāĊ
 Bas Ek Pal	3fă
@@ -75,13 +75,14 @@ The Basement Satellite	3Ą
 Basen	3e
 Basera	3Sr
 Baseraa	3fĀ
-Bases Loaded	3gjġ
-Bases Loaded 3	3gjġ
-Bases Loaded 4	3gjġ
-Bases Loaded '96: Double Header	3gjĜ
+Bases Loaded	3gjġƎƐ
+Bases Loaded 3	3gjġƎƐ
+Bases Loaded 4	3gjġƎƐ
+Bases Loaded '96: Double Header	3gjĜƐ
 Bases Loaded II: Second Season	3gjġ
-Base Wars	3gjġ
+Base Wars	3gjġƎƐ
 Bas-fonds	3fĄ
+BaShana HaBa'a	3Ž
 Bashar Momin	3Sr
 Bashar Shorts	3Sr
 Basheer: Eekkantaveedhiyile Avadhoothan	3l
@@ -90,9 +91,9 @@ Basher	3ep
 Bashevis, a Love Story	3Ą
 Bashful	3ef
 Bashful Anton	3fĊ
-The Bashful Bachelor	3fĊ
-A Bashful Bigamist	3f
-Bashful Buccaneer	3fĊ
+The Bashful Bachelor	3fĊƌ
+A Bashful Bigamist	3fƌ
+Bashful Buccaneer	3fĊƌ
 The Bashful Buzzard	3f
 The Bashful Casanova	3f
 Bashful Felix	3fĊ
@@ -169,7 +170,7 @@ Basil-shi no Yūga na Seikatsu	3M
 Basil the Great Mouse Detective	3gj
 Basim Ibn Ishak	3v
 Basin	3l
-Basingstoke	3gjĆ
+Basingstoke	3gjĆƏ
 Basin Street Revue	3f
 Basirat	3J
 Bas Itna Sa Khwaab	3Sr
@@ -182,28 +183,29 @@ Baskerville Bas	3e
 Baskerville Kerville	3e
 The Baskervilles	3Sd
 The Basket	3l
-Basketball	2Sgjrĕġ
+Basketball	2SgjrĕġƆƐ
 Basketball Challenge	3gj
-Basketball Dunk Zone	3gj
+The Basketball Diaries	2Ƌ
+Basketball Dunk Zone	3gjƐ
 Basketball Fever	3Sr
-The Basketball Fix	3f
-Basketball Nightmare	3gjġ
+The Basketball Fix	3fƌ
+Basketball Nightmare	3gjġƐ
 Basketball or Nothing	3NSr
 Basketball Player	3p
 basketball player #18	3p
-Basketball: The Pro Game	3gj
+Basketball: The Pro Game	3gjƐ
 Basketball Wives	3SrĔ
 Basketball Wives LA	3SrĔ
 Basketball Wives Orlando	3Sr
-Basketbrawl	3gj
+Basketbrawl	3gjƐ
 Basket Case	2ftĀăĊ
 Basket Case 2	3ftā
 Basket Case 3: The Progeny	3fā
 Basketeers|The Basketeers	3Sd
 Basket Fever	3Sd
 The Basket Maker	3o
-The Basket Manager	3gj
-Basket Master	3gj
+The Basket Manager	3gjƏƐ
+Basket Master	3gjƐ
 Basket Moon	3l
 A Cesta de Maçãs|The Basket of Apples	3q
 The Basket of Bread	3q
@@ -212,7 +214,7 @@ A Basket of Clams	3q
 Cesto de Frutas|Basket of Fruit	2q
 A Basket of Leaves	3l
 Cesto com Rosas|A Basket of Roses	3q
-Basket Playoff	3gj
+Basket Playoff	3gjƏƐ
 BasketPulse	3gjĠ
 Baskets	3Sr
 Basket with glasses and a pasty	3q
@@ -236,7 +238,7 @@ The Basque Ball: Skin Against Stone	3fă
 Basque Grand	3e
 The Basque Swastika	3fĄ
 Basquete Shaolin: Águias das Quadras|Kung Fu Dunk	3făĊ
-Basquiat	2fā
+Basquiat	2fāƅ
 Basra	3fă
 Bass	3e
 Bass Ackwards	3fĄĊ
@@ -246,9 +248,11 @@ Bassam Murat	3v
 Bassanio	3p
 The Bassarids	3o
 Bass Armstrong	3v
+Bassa Sababa	3ƀ
+Bass Down Low	3ƀ
 Basset	3jk
-Bass Fishing	3gjġ
-Bass Hunter 64	3gjġ
+Bass Fishing	3gjġƎ
+Bass Hunter 64	3gjġƎƐ
 Basshunter Dota Revival	3f
 Bassiano, overo il maggior impossibile	3o
 Bassidji	3fă
@@ -256,24 +260,24 @@ Bassie & Adriaan	3Sr
 Bassie & Adriaan: De Verdwenen Kroon	3Sr
 Bassie & Adriaan: De Verzonken Stad	3Sr
 Bassin des yachts à Sainte-Anne, Anvers	3q
-Bassin's Black Bass with Hank Parker	3gjġ
-Bass Landing	3gjĜ
-Bass Landing 2	3gjĜ
-Bass Landing 3	3gjĜ
+Bassin's Black Bass with Hank Parker	3gjġƎƐ
+Bass Landing	3gjĜƐ
+Bass Landing 2	3gjĜƐ
+Bass Landing 3	3gjĜƐ
 Bassler	3e
-Bassmasters 2000	3gjġ
-Bass Masters Classic	3gjġ
-Bass Masters Classic: Pro Edition	3gjġ
-Bass Masters Classic: Tournament Edition	3gj
+Bassmasters 2000	3gjġƎƐ
+Bass Masters Classic	3gjġƎƐ
+Bass Masters Classic: Pro Edition	3gjġƎƐ
+Bass Masters Classic: Tournament Edition	3gjƏƐ
 The Bassoon King	3l
 A basso porto	3o
 Bass Player	3J
 The Bass Player and the Blonde	3Sr
-Bass Pro Shops: The Strike	3gj
-Bass Pro Shops Trophy Hunter 2007	3gj
+Bass Pro Shops: The Strike	3gjƎƏ
+Bass Pro Shops Trophy Hunter 2007	3gjƏƐ
 Bass-que culture	3fă
-Bass Rise	3gjĜ
-Bass Strike	3gjĜ
+Bass Rise	3gjĜƐ
+Bass Strike	3gjĜƐ
 BassTech	3Sr
 Bass X Machina	3NSrēĕ
 Basta che non si sappia in giro	3fĂĊ
@@ -306,13 +310,14 @@ The Bastards' Fig Tree	3fĄ
 The Bastard Sings the Sweetest Song	3fĄ
 Bastards in Paradise	3fă
 Bastards of the Party	3fă
-A Bastard's Tale	3gjĜ
+A Bastard's Tale	3gjĜƏ
 The Bastard Sword	3Ą
 Bastard Swordsman	3fĀċ
 Bastards y Diablos	3fĄ
 Bastar: The Naxal Story	3f
 Basta't Kasama Kita	2SfrāĎ
 Bastav	3Ą
+Bastava	3ƀ
 BASTED	3gjĠ
 Bas Tera Saath Ho	3Sr
 Basteria	3J
@@ -320,7 +325,7 @@ Basti	3fă
 Bastiaan van Diemen	3p
 Bastian	3v
 Bastian Balthazar Bux	3p
-Hungry Shark World|Bastián Cordoba	3gjĜ
+Hungry Shark World|Bastián Cordoba	3gjĜƎƏ
 Bastidores|Papel Principal	3Sr
 Os Bastidores de Música no Coração	3fă
 Bastien and Bastienne	3ď
@@ -330,7 +335,7 @@ Bastila Shan	3v
 Bastille	2efĀ
 Bastille Day	2fĄċ
 Bastille vs. the Evil Librarians	3ę
-Bastion	2gjvăąĜĠ
+Bastion	2gjvăąĜĠƎƏ
 Bastion 36	3fċđ
 Bastion of Sin	3ăĄ
 Bastions	3Sd

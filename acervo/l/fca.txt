@@ -8,12 +8,12 @@ FC Absheron|Absheron	3t
 FC Academia Cali|Academia Cali	3tĀ
 FC Academia Chișinău|Academia Chișinău	2Ot
 F.C. Académica|AS Académica	3t
-Football Club Aregno Calvi|FCA Calvi	3Ot
+Football Club Aregno Calvi|FCA Calvi	3Otǀ
 FC Adeli Batumi|Adeli Batumi	3t
 FC ADOMS Kremenchuk|ADOMS Kremenchuk	3Ot
 FC Advis Khmelnytskyi|Advis Khmelnytskyi	3Ot
 FC Adzinstva Dziaržynsk|Adzinstva Dziaržynsk	3Ot
-FC Affing|Affing	3Ot
+FC Affing|Affing	3Otǀ
 FC Afips Afipsky|Afips Afipsky	3t
 Futbolniy Klub Afon|F.C. Afon Novy Afon	3t
 FC Agan Raduzhny|Agan Raduzhny	3t
@@ -52,7 +52,9 @@ FC Alania Vladikavkaz|Alania Vladikavkaz	2O
 FC Ala-Too Naryn|Ala-Too Naryn	3t
 FK Alay Osh|FC Alay|Alay Osh|Alay	2t
 FC Alazani Gurjaani|Alazani Gurjaani	3t
+F.C. Albères-Argelès	3ǀ
 Futbolniy Klub Aldiyer Kurshab|FC Aldiyer Kurshab|Aldiyer Kurshab	3t
+FC Alemannia 1897 Karlsruhe	3ǀ
 FC Alga-2 Bishkek|Alga-2 Bishkek	3t
 FK Alga Bishkek|FC Alga Bishkek|Alga Bishkek	2t
 FC Algeti Marneuli|Algeti Marneuli	3t
@@ -62,24 +64,25 @@ FC Alliance Äischdall|Alliance Äischdall	3Ot
 FC Allschwil|Allschwil	3Ot
 FC Alma-Ata|Alma-Ata	2t
 FC Alnas Almetyevsk|Alnas Almetyevsk	3t
-Futebol Clube de Alpendorada|FC Alpendorada|Alpendorada	3Ot
-FC Alsterbrüder|Alsterbrüder	3Ot
+Futebol Clube de Alpendorada|FC Alpendorada|Alpendorada	3Otǁ
+FC Alsterbrüder|Alsterbrüder	3Otǀ
 FC Al Tahrir|Al Tahrir	3t
 FC Altai Semey|Altai Semey	3t
 FC Altay Constanța|Altay Constanța	3Ot
-FC Alte Haide-DSC München|Alte Haide-DSC München	3Ot
+FC Alte Haide-DSC München|Alte Haide-DSC München	3Otǀ
 FC Altstätten|Altstätten	3Ot
 FC Aluston-YUBK Alushta|Aluston-YUBK Alushta	3t
-Futebol Clube de Alverca|F.C. Alverca	2Ot
+Futebol Clube de Alverca|F.C. Alverca	2Otǁ
 F.C. AlzanoCene 1909	3OtĂ
 FC Amager|Amager	3t
-Futebol Clube de Amares|FC Amares|Amares	3Ot
+Futebol Clube de Amares|FC Amares|Amares	3Otǁ
 FC Ameri Tbilisi|Ameri Tbilisi	2t
 FC Amirani Ochamchire|Amirani Ochamchire	3t
 FC Amkar Perm|Amkar Perm	2O
-FC Amsterdam|Amsterdam	2Ot
+FC Amsterdam|Amsterdam	2Otǁ
 FC Amur-2010 Blagoveshchensk|Amur-2010 Blagoveshchensk	3t
 FC Amur Blagoveshchensk|Amur Blagoveshchensk	3t
+F.C. Andernos Sport	3ǀ
 FC Andijon|FK Andijan|Andijon|Andijan	2t
 Futbol Club Andorra|FC Andorra|Andorra	2O
 Futbol Club Veterans d'Andorra|FC Andorra Veterans|Andorra Veterans	3Ot
@@ -88,9 +91,9 @@ FC Angara Angarsk|Angara Angarsk	3t
 FC Angara Boguchany|Angara Boguchany	3t
 FC Angusht Nazran|Angusht Nazran	3Ot
 FC Anji Makhachkala|FC Anzhi Makhachkala|Anji Makhachkala|Anzhi Makhachkala	1t
-FC Anker Wismar|Anker Wismar	3Ot
-F.C. Annecy	2Ot
-FC Antibes|Antibes	2Ot
+FC Anker Wismar|Anker Wismar	3Otǀ
+F.C. Annecy	2Otǀ
+FC Antibes|Antibes	2Otǀ
 FC Antratsyt Kirovske|Antratsyt Kirovske	3Ot
 FC Anyang|Anyang	2t
 FC Anzhi-Bekenez Makhachkala|Anzhi-Bekenez Makhachkala	3t
@@ -108,7 +111,7 @@ FC Ararat Tallinn|Ararat Tallinn	3Ot
 F.C. Ararat Tehran	3t
 FC Arda|Arda	2Ot
 FC Aresa|Aresa	3Ot
-F.C. Argentan	3Ot
+F.C. Argentan	3Otǀ
 FC Argeș Pitești|FC Argeș|Argeș Pitești|Argeș	2O
 FC Arieșul Turda|Arieșul Turda	3Ot
 Football Club Aris Bonnevoie|FC Aris Bonnevoie|Aris Bonnevoie	2Ot
@@ -118,7 +121,7 @@ FC Arman|Arman	3t
 FC Armavir|Armavir	3t
 FC Armenicum|Armenicum	3t
 FC Aroma Gulkevichi|Aroma Gulkevichi	3t
-Futebol Clube de Arouca|F.C. Arouca	2Ot
+Futebol Clube de Arouca|F.C. Arouca	2Otǁ
 FC Arsenal-2 Kyiv|Arsenal-2 Kyiv	3Ot
 FC Arsenal-2 Tula|Arsenal-2 Tula	3Ot
 FC Arsenal Dzerzhinsk|Arsenal Dzerzhinsk	2Ot
@@ -138,8 +141,8 @@ FK Ashgabat|FC Aşgabat|Ashgabat|Aşgabat	2t
 FC Asia Talas|Asia Talas	3t
 FC Asmaral Moscow|Asmaral Moscow	3t
 FC Assent|Assent	3Ot
-FC Association 1893 Hamburg|Association 1893 Hamburg	3Ot
-FC Astoria Walldorf|Astoria Walldorf	3Ot
+FC Association 1893 Hamburg|Association 1893 Hamburg	3Otǀ
+FC Astoria Walldorf|Astoria Walldorf	3Otǀ
 Fotbal Club Astra Giurgiu|FC Astra Giurgiu|Astra Giurgiu	2O
 FC Astrakhan|Astrakhan	3Ot
 FC Astrateks Astrakhan|Astrateks Astrakhan	3t
@@ -149,13 +152,15 @@ FC Ata-Spor Bishkek|Ata-Spor Bishkek	3t
 FC Atert Bissen|Atert Bissen	2Ot
 FC Atlant Kobryn|Atlant Kobryn	3Ot
 FC Atlético Benidorm CD|Atlético Benidorm CD	3Otă
+Futebol Clube Atlético Cearense|FC Atlético Cearense	3ǂ
 F.C. Atletico Montichiari	3OtĂ
 FC Atletik Kuklen|Atletik Kuklen	3Ot
 Futbolniy Klub Atlet Kyiv|FC Atlet Kyiv|Atlet Kyiv	3Ot
 FC Atom Novovoronezh|Atom Novovoronezh	3Ot
 FC Attila Ungheni|Attila Ungheni	3t
-FC Augsburg|Augsburg	1Ot
+FC Augsburg|Augsburg	1Otǀ
 FC Augsburg II|Augsburg II	3t
+F.C. Aurillac Arpajon Cantal Auvergne	3ǀ
 FC Aŭtazavodziec-Traktar|Aŭtazavodziec-Traktar	3Ot
 FC Avangard|Avangard	3t
 FC Avangard Kamyshin|Avangard Kamyshin	3t
@@ -170,7 +175,7 @@ FC Avanhard Ternopil|Avanhard Ternopil	3Ot
 FC Avanhard Zhydachiv|Avanhard Zhydachiv	3Ot
 Football Club Avenir Beggen|FC Avenir Beggen|Avenir Beggen	2Ot
 FC Avers Bakhmach|Avers Bakhmach	3t
-FC Avirons|Avirons	3Ot
+FC Avirons|Avirons	3Otǀ
 FC Avtoagregat Kineshma|Avtoagregat Kineshma	3t
 FC Avtodor Vladikavkaz|Avtodor Vladikavkaz	3Ot
 FC Avtomobilist Poltava|Avtomobilist Poltava	3t

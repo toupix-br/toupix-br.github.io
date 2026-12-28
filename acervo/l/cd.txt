@@ -45,6 +45,7 @@ CD Arenteiro	3Otă
 CD Arguineguín	3ă
 CD Ariznabarra	3Otă
 CD Arnedo	3Otă
+Clube Desportivo Arrifanense|C.D. Arrifanense	3ǁ
 C.D. Arturo Fernández Vial	3tĀ
 CD As Pontes	3Otă
 Club Deportivo Atlántida|C.D. Atlántida	3t
@@ -61,6 +62,7 @@ CD Atlético Tomelloso	3ă
 C.D. Audaz	3t
 CD Aurrerá de Vitoria	3Otă
 CD Aurrerá Ondarroa	3Otă
+C.D. Aves	3ǁ
 CD Aviación	3ă
 C.D. Avispones de Chilpancingo	3t
 C.D. Ayense	3t
@@ -77,7 +79,7 @@ CD Barquereño	3Otă
 Club Deportivo Baskonia|CD Baskonia	2Otă
 CD Baza	3Otă
 CD Becerril	3Otă
-Clube Desportivo de Beja|C.D. Beja	3Ot
+Clube Desportivo de Beja|C.D. Beja	3Otǁ
 CD Béjar Industrial	3Otă
 CD Belchite 97	3ă
 CD Benavente	3Otă
@@ -106,9 +108,9 @@ CD Calahorra B	3Otă
 CD Calamonte	3ă
 CD Calasanz	3ă
 CD Calatayud	3ă
-Clube Desportivo do Candal|CD Candal	3Ot
+Clube Desportivo do Candal|CD Candal	3Otǁ
 CD Canillas	3Otă
-Clube Desportivo Carapinheirense|C.D. Carapinheirense	3Ot
+Clube Desportivo Carapinheirense|C.D. Carapinheirense	3Otǁ
 CD Cardassar	3Otă
 CD Cariñena	3Otă
 CD Carranque	3Otă
@@ -119,17 +121,17 @@ CD Cayón	3Otă
 CD Cazalegas	3Otă
 CD Cebrereña	3Otă
 CD Cenicero	3Otă
-Clube Desportivo de Cerveira|CD Cerveira	3Ot
+Clube Desportivo de Cerveira|CD Cerveira	3Otǁ
 CD Ceuta 6 de Junio	3ă
 CD Choco	3Otă
 Atlético Choloma|CD Choloma	3t
 CD Chozas de Canales	3ă
 CD Ciempozuelos	3Otă
 CD Cieza	3Otă
-Clube Desportivo de Cinfães|CD Cinfães	3Ot
+Clube Desportivo de Cinfães|CD Cinfães	3Otǁ
 CD Ciudad de Vícar	3ă
 C.D. Clan Juvenil	3tĀ
-Centro Desportivo e Cultural de Montalegre|C.D.C. Montalegre	3Ot
+Centro Desportivo e Cultural de Montalegre|C.D.C. Montalegre	3Otǁ
 CD Cobeja	3ă
 CD Colegio Comercio N° 64	3tĀ
 CD Colegios Diocesanos	3ă
@@ -149,7 +151,7 @@ CD Corralejo	3Otă
 CD Cortes	3Otă
 CD Coslada	3Otă
 Clube de Desportos da Costa do Sol|C.D. Costa do Sol	3t
-Clube Desportivo da Cova da Piedade|C.D. Cova da Piedade	3Ot
+Clube Desportivo da Cova da Piedade|C.D. Cova da Piedade	3Otǁ
 CD Covadonga	3Otă
 CD Cristo Atlético	3Otă
 CD Cuarte	3Otă
@@ -177,16 +179,16 @@ CD El Palo	3Otă
 CD Ensidesa	3Otă
 C.D. Escola Norberto de Castro	3t
 CD Español del Alquián	3ă
-Clube Desportivo de Estarreja|C.D. Estarreja	3Ot
+Clube Desportivo de Estarreja|C.D. Estarreja	3Otǁ
 CD Estepona	3ă
 CD Estepona FS	3Otă
 CD Estradense	3Otă
-Clube Desportivo Estrela|C.D. Estrela	3Ot
+Clube Desportivo Estrela|C.D. Estrela	3Otǁ
 CDE Ursaria	3Otă
 Club Deportivo Futbolistas Asociados Santanecos|C.D. FAS	2t
-Centro Desportivo de Fátima|C.D. Fátima	2Ot
+Centro Desportivo de Fátima|C.D. Fátima	2Otǁ
 CDFC La Calzada	3Otă
-Clube Desportivo Feirense|C.D. Feirense	2O
+Clube Desportivo Feirense|C.D. Feirense	2Oǁ
 CD Ferriolense	3Otă
 Ferroviarios de Chile|C.D. Ferroviarios de Chile	3tĀ
 CD Fortuna	3Otă
@@ -202,7 +204,7 @@ CD Getxo	3Otă
 CD Gévora	3Otă
 C.D. Gimnástico	3t
 CD Giner Torrero	3Otă
-Clube Desportivo de Gouveia|CD Gouveia	3Ot
+Clube Desportivo de Gouveia|CD Gouveia	3Otǁ
 C.D. Graneros Unido	3Ā
 CD Griñón	3ă
 Club Deportivo Guadalajara|C.D. Guadalajara	1Oă
@@ -270,12 +272,13 @@ CD Logroñés B	3Otă
 CD Logroño	3Otă
 CD Lorca	3Otă
 CD Lourdes	3Otă
+CD Lousanense	3ǁ
 Club Deportivo Luis Ángel Firpo|C.D. Luis Ángel Firpo	3t
 CD Lumbreras	3Otă
 Clube Desportivo da Lunda Sul|C.D. Lunda Sul	3t
 CD Madalena de Morcín	3Otă
 CD Madridejos	3Otă
-Clube Desportivo de Mafra|C.D. Mafra	2Ot
+Clube Desportivo de Mafra|C.D. Mafra	2Otǁ
 CD Mairena	3ă
 CD Málaga	2Otă
 CD Mallén	3Otă
@@ -310,7 +313,7 @@ CD Molinense	3Otă
 CD Montañas del Pas	3ă
 CD Monte	3ă
 Clube Desportivo Monte Carlo|C.D. Monte Carlo	3t
-Clube Desportivo Montijo|C.D. Montijo	3Ot
+Clube Desportivo Montijo|C.D. Montijo	3Otǁ
 CD Montuïri	3Otă
 CD Mosconia	3Otă
 CD Motril Atlético	3ă
@@ -318,7 +321,7 @@ CD Mungia	3Otă
 C.D. Municipal Limeño	3t
 CD Murense	3ă
 C.D. Muxes	3t
-Clube Desportivo Nacional|C.D. Nacional	1Ot
+Clube Desportivo Nacional|C.D. Nacional	1Otǁ
 CD Nacional de Madrid	3Otă
 CD Naval	3Otă
 C.D. Necaxa	3t
@@ -329,15 +332,16 @@ CD Numancia B	3Otă
 CD Oberena	3Otă
 Club Deportivo Olímpic de Xàtiva|CD Olímpic de Xàtiva	3Otă
 CD Onda	3Otă
-Clube Operário Desportivo|CD Operário	3Ot
+Clube Operário Desportivo|CD Operário	3Otǁ
 CD Orellana	3ă
 Club Deportivo Orientación Marítima|CD Orientación Marítima	3Otă
 Club Deportivo Oro|CD Oro	3t
 CD Ourense	2Otă
 CD Ourense B	3Otă
+C.D. Paços de Brandão	3ǁ
 CD Palencia Balompié	3Otă
 Club Deportivo Palestino|C.D. Palestino	2Ā
-Clube Desportivo Palhavã|C.D. Palhavã	3Ot
+Clube Desportivo Palhavã|C.D. Palhavã	3Otǁ
 C.D. Pasaquina	3t
 Club Provincial Curicó Unido|C.D.P. Curi	2tĀ
 CD Pedroñeras	3Otă
@@ -345,11 +349,11 @@ CD Peña Azagresa	3Otă
 CD Peñaranda de Bracamonte	3ă
 C.D. Petrotela	3t
 CD Piedrabuena	3ă
-Clube Desportivo Pinhalnovense|C.D. Pinhalnovense	3Ot
+Clube Desportivo Pinhalnovense|C.D. Pinhalnovense	3Otǁ
 CD Plus Ultra	3Otă
 CD Polillas Ceuta	3Otă
 CD Pontejos	3Otă
-Club Desportivo Portalegrense|CD Portalegrense	3Ot
+Club Desportivo Portalegrense|CD Portalegrense	3Otǁ
 C.D. Poza Rica	3t
 CD Pozoblanco	3Otă
 CD Pozo Estrecho	3Otă
@@ -360,7 +364,7 @@ CD Puertollano	2Otă
 CD Quintana	3ă
 CD Quintanar	3Otă
 CD Quintanar del Rey	3Otă
-Clube Desportivo Rabo de Peixe|CD Rabo de Peixe	3Ot
+Clube Desportivo Rabo de Peixe|CD Rabo de Peixe	3Otǁ
 C.D. Real de Minas|Club Deportivo Real de Minas	3t
 C.D. Real Juventud	3t
 Club Deportivo Real Sociedad|C.D. Real Sociedad	3t
@@ -375,8 +379,8 @@ CD Roldán	3Otă
 CD Ronda	3Otă
 CD Rooi Afo	3t
 CD Roquetas	3Otă
-Clube Desportivo e Recreativo Penelense|CDR Penelense	3Ot
-Clube Desportivo e Recreativo Quarteirense|CDR Quarteirense	3Ot
+Clube Desportivo e Recreativo Penelense|CDR Penelense	3Otǁ
+Clube Desportivo e Recreativo Quarteirense|CDR Quarteirense	3Otǁ
 CD San Andrés	3Otă
 Club Deportivo San Antonio Bulo Bulo|C.D. San Antonio Bulo Bulo	3tĀ
 C.D. San Cristóbal	3ă
@@ -389,19 +393,20 @@ CD San Roque	3Otă
 CD San Roque de Lepe	3Otă
 CD Santa Amalia	3Otă
 C.D. Santa Anita	3t
-Clube Desportivo Santa Clara|C.D. Santa Clara	2O
+Clube Desportivo Santa Clara|C.D. Santa Clara	2Oǁ
 C.D. Santa Clara de El Salvador	3t
 CD Santa Eugenia	3ă
 CD Santa Fé	3Otă
 CD Santa Marta	3Otă
 CD Santanyí	3Otă
 C.D. Santiagueño	3t
+CD Santo António Nordestinho	3ǁ
 CD Santurtzi	3Otă
 Clube Desportivo São Salvador de Mabanza Congo|C.D. São Salvador	3t
 CD Sariñena	3Otă
 CD Sauzal	3ă
 CD Siete Villas	3Otă
-Clube Desportivo de Sobrado|C.D. Sobrado	3Ot
+Clube Desportivo de Sobrado|C.D. Sobrado	3Otǁ
 CD Soledad	3Otă
 CD Son Cladera	3ă
 CD Sondika|Sondika Kirol Elkartea	3Otă
@@ -427,16 +432,16 @@ CD Tineo	3Otă
 C.D. Titán	3t
 CD Toledo	2Otă
 CD Toledo B	3Otă
-Clube Desportivo de Tondela|CD Tondela	2O
+Clube Desportivo de Tondela|CD Tondela	2Oǁ
 C.D. Topiltzín	3t
 CD Torre Pacheco	3ă
 CD Torreperogil	3Otă
-Clube Desportivo de Torres Novas|C.D. Torres Novas	3Ot
+Clube Desportivo de Torres Novas|C.D. Torres Novas	3Otǁ
 CD Torrijos	3Otă
 CD Tortosa	3Otă
 CD Travadores	3t
 Club Deportivo Totora Real Oruro|CDT Real Oruro	3t
-Clube Desportivo Trofense|C.D. Trofense	2Ot
+Clube Desportivo Trofense|C.D. Trofense	2Otǁ
 CD Tropezón	3Otă
 C.D. Troya|Troya	3t
 CD Tudelano	3Otă
@@ -473,7 +478,7 @@ CD Villanueva	3Otă
 CD Villegas	3Otă
 C.D. Vista Hermosa	3t
 CD Vitoria	3Otă
-Grupo Desportivo Vitória de Sernache|CD Vitória de Sernache	3Ot
+Grupo Desportivo Vitória de Sernache|CD Vitória de Sernache	3Otǁ
 CD Yeclano	3ă
 CD Yuncos	3ă
 Club de Fútbol Zacatepec Siglo XXI|CD Zacatepec	2t

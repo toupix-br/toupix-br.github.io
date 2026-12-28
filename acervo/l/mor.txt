@@ -26,6 +26,7 @@ Moraine	3cnƇƬ
 Moraine Park Discovery Center	3u
 Morainvilliers	3ceĮ
 Moraira	3ceī
+Morais Futebol Clube	3ǁ
 Moral de Calatrava	3ceī
 Moral de la Reina	3ceī
 Moral de Sayago	3ceī
@@ -196,7 +197,7 @@ Morehead State University|Morehead State	3U
 Moreira de Conegos	3ceŭ
 Castelo de Moreira de Rei|Castle of Moreira de Rei|Moreira de Rei	3Bk
 Moreira Sales	3c
-Moreirense Futebol Clube|Moreirense F.C.|Moreirense	2O
+Moreirense Futebol Clube|Moreirense F.C.|Moreirense	2Oǁ
 Moreland	3cnƇƚ
 Moreland Hills	3cnƇƬ
 Moreland Nunatak	3m
@@ -471,8 +472,8 @@ Morne Watt	2mv
 Mornico	3ceł
 Mornico al Serio	3ceł
 Mornico Losana	3ceł
-Morning|Mount Morning	2m
 Lake Morning|Morning	3L
+Morning|Mount Morning	2m
 MV Morning Bird|Morning Bird	3N
 Morning Light	3N
 Morningside	3cnƇơ
@@ -485,8 +486,8 @@ Mornington Archipelago	3i
 Mornington Peninsula National Park|Mornington Peninsula	3BP
 Mornington Tourist Railway	3u
 Mornitsa	3r
-Mornos	2r
 Lake Mornos|Mornos	3L
+Mornos	2r
 Morobuan	3acŪ
 Moroccan frigate Allal Ben Abdellah|Allal Ben Abdellah	3N
 Moroccan frigate Hassan II	3N
@@ -509,8 +510,8 @@ Moroka Swallows Football Club|Moroka Swallows F.C.|Moroka Swallows	2t
 Moroleón	3cnŜ
 Morolo	3ceł
 Lago de Moron|Lac de Moron|Moron	3L
-Moron	2amsĺ
 Universidade de Morón|Universidad de Morón|Morón	3U
+Moron	2amsĺ
 Morona River|Morona	3r
 Moröns BK|Morön BK	3Ot
 Moroncarit	3cnŜ
@@ -565,16 +566,16 @@ Morrilton	3cnƇƑ
 Praia de Morrinhos|Morrinhos	3p
 Morrinhos	3c
 Morrinhos Futebol Clube	3bt
-Ilha Morris|Morris Island|Morris	3i
-Morris Peak|Morris	3m
 USS Morris|Morris	2N
+Ilha Morris|Morris Island|Morris	3i
+USCGC Morris|Morris	3N
+Morris Peak|Morris	3m
 Mount Morris|Morris	2cmnƇƛƢƫƶ
 Morris Island|Morris	2i
 Morris Lake|Morris	3L
 Île Morris|Morris	3i
 Morris Museum|Morris	3u
 Morris Bridge|Morris	3o
-USCGC Morris|Morris	3N
 Morris	2cnĖƇƐƛƣƭ
 Morris and Helen Belkin Art Gallery	3u
 Morrisania	3cnƇƫ
@@ -629,8 +630,8 @@ Morro da Igreja	3m
 Morro d'Alba	3ceł
 Morro da Polícia	3m
 Morro das Pedras	3m
-Morro da Viúva	3m
 Ilha do Morro da Viúva|Morro da Viúva	3I
+Morro da Viúva	3m
 Morro de Guadalupe|Guadalupe Hill	3m
 Morro de la Agujereada	3m
 Morro del Paso	3m
@@ -718,7 +719,7 @@ Mortagne-au-Perche	3ceĮ
 Mortagne-du-Nord	3ceĮ
 Mortagne-sur-Gironde	3ceĮ
 Mortagne-sur-Sèvre	3ceĮ
-Mortágua Futebol Clube|Mortágua F.C.	3Ot
+Mortágua Futebol Clube|Mortágua F.C.	3Otǁ
 Mortain	3ceĮ
 Mortantsch	3ceĊ
 Mortara	3ceł
@@ -744,10 +745,10 @@ Mortlake	3cċ
 Mortlock River|Mortlock	3r
 Mörtnäs	3ceŶ
 Mörtö-Bunsön	3i
+USS Morton|Morton	3N
 Morton National Park|Morton	3BP
 Mount Morton|Morton	3m
 Morton Castle|Morton	3Bk
-USS Morton|Morton	3N
 Morton Bridge|Morton	3o
 Morton	2McnƇƛƥƯƲƵ
 Morton Arboretum	3Bu

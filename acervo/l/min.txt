@@ -21,8 +21,8 @@ Minallo	3acŪ
 Minam River|Minam	3r
 Minamata	3acń
 Mina México	3cnŜ
-Mount Minami|Minami	3m
 Lake Minami|Minami	3L
+Mount Minami|Minami	3m
 Parque Nacional dos Alpes Minami|Minami Alps National Park|Alpes Minami|Minami Alps	2BP
 Minami-Alps	3acń
 Minamiashigara	3acń
@@ -139,8 +139,8 @@ Minco	3cnƇƭ
 Minčol	2m
 The Mind Museum|The Mind	3Bu
 Mindaga	3r
-Mindanau|Mindanao	1i
 USS Mindanao|Mindanao	3N
+Mindanau|Mindanao	1i
 Mindanao State University|Mindanao State	3U
 Mindarie	3cċ
 Mindatyyaykuryokh	3r
@@ -240,7 +240,7 @@ Miners Rest	3cċ
 Minersville	3cnƇƯ
 Mineruázinho River|Mineruázinho	3R
 Minerva Academy FC CC	3t
-Minerva Berlin	3Ot
+Minerva Berlin	3Otǀ
 Minerva F.C.	3Ot
 Minerva Hills National Park|Minerva Hills	3BP
 FC Minerva Lintgen|Minerva Lintgen	3Ot
@@ -248,8 +248,8 @@ Minerva Park	3cnƇƬ
 Minerva Punjab Football Club|Punjab FC|Punjab	2t
 Recifes Minerva|Minerva Reefs	2i
 Minerva University	3U
-Minerve	3N
 French frigate Minerve|Minerve	3N
+Minerve	3N
 Minervino di Lecce	3ceł
 Minervino Murge	3ceł
 mine shaft Santa Barbara	3Bu
@@ -263,9 +263,9 @@ Minety	3ceİ
 Mine Villanders	3Bu
 Mineville	3cnƇƫ
 Minfeld	3ceĤ
+Ilha do Ming|Ming	3I
 Ming Palace|Ming	3Bk
 Ming River|Ming	3r
-Ilha do Ming|Ming	3I
 Minga	3r
 Mingachevir City History Museum|Mingachevir City History Muzeyi|Mingachevir City History	3Bu
 Mingachevir Polytechnic Institute	3U
@@ -322,11 +322,11 @@ Minhaj International University|Minhaj International	3U
 Minhang Museum|Minhang	3u
 Minh Long	3acƋ
 Minh Lương	3acƋ
-Rio Minho|Minho River|Minho	1r
 Universidade do Minho|University of Minho|Minho	2U
+Rio Minho|Minho River|Minho	1r
 Elevado Presidente Costa e Silva|Minhocão	3Bo
-Minia University|Minia	3U
 CS Minia|Minia	3N
+Minia University|Minia	3U
 Miniac-Morvan	3ceĮ
 Minia National University|Minia National	3U
 Miniature park in Niechorze	3Bu
@@ -347,8 +347,8 @@ Mini Estadi	2E
 Minignan	3cfě
 Minihy-Tréguier	3ceĮ
 Mini Israel	1Bu
-Minija	2r
 FK Minija|Minija	2Ot
+Minija	2r
 Mini Jem	3M
 Minilya River|Minilya	3r
 Minimal Wave Records	3M
@@ -394,11 +394,11 @@ Minjiang University|Minjiang	3U
 Minjibir	3cfš
 Minjujisan	3m
 Mīnjūr	3acĿ
+USS Mink|Mink	3N
 Mink Peak|Mink	3m
 Mink River|Mink	3r
 Mink Lake|Mink	3L
 Mink	3M
-USS Mink|Mink	3N
 Minka	3r
 Parque Nacional Minkébé|Minkébé National Park|Minkébé	3BP
 Minkiö railway station	3Bu
@@ -444,9 +444,9 @@ Minneriya National Park|Minneriya	3BP
 Minneriya tank	3L
 Minnertsga	3ceţ
 Minnesholmen	3i
+USS Minnesota|Minnesota	2N
 Universidade de Minnesota|University of Minnesota|Minnesota	1U
 Rio Minnesota|Minnesota River|Minnesota	2r
-USS Minnesota|Minnesota	2N
 SS Minnesota|Minnesota	3N
 Minnesota Centennial Showboat	3N
 Minnesota Children's Museum|Minnesota Children's	3u
@@ -466,9 +466,9 @@ Minnesota Thunder	3t
 Minnesota Transportation Museum|Minnesota Transportation	3u
 Minnesund Bridge|Minnesund	3Bo
 Minnesund railway bridge|Minnesund railway	3Bo
-Lake Minnetonka|Minnetonka	3L
 USS Minnetonka|Minnetonka	3N
 USCGC Minnetonka|Minnetonka	3N
+Lake Minnetonka|Minnetonka	3L
 SS Minnetonka|Minnetonka	3N
 Minnetonka	3cnƇ
 Minnetonka Mills	3cnƇ
@@ -525,8 +525,8 @@ USS LST-644|USS Minos|LST-644|Minos	3N
 Mino-Shirakawa Gakushukan	3u
 Minot	3cnƇ
 Minot Air Force Base	3cnƇ
-HMS Minotaur|Minotaur	2N
 USS LST-645|USS Minotaur|LST-645|Minotaur	3N
+HMS Minotaur|Minotaur	2N
 SS Minotaure|Minotaure	3N
 Minot State University|Minot State	3U
 Vulcão Miño|Miño Volcano	3mv
@@ -548,8 +548,8 @@ Minsener Oog	2i
 Minsheng Bank Building	2ABT
 Mount Minshew|Minshew	3m
 Mount Minsi|Minsi	3m
-FC Minsk|Minsk	2O
 Porta-aviões soviético Minsk|Minsk	2BNu
+FC Minsk|Minsk	2O
 Soviet destroyer Minsk|Minsk	3N
 Minsk Castle|Minsk	3Bk
 FC Minsk-2|Minsk-2	3Ot

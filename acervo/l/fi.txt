@@ -3,7 +3,7 @@ Fiaccadori Palace|Fiaccadori	3Bk
 Rio Fiad|Fiad River|Fiad	3r
 Igreja de Fiães|Church of Santo André|Fiães	3Bg
 Fiães	3ceŭ
-Fiães Sport Clube|Fiães S.C.	3Ot
+Fiães Sport Clube|Fiães S.C.	3Otǁ
 Fiagdon	2r
 Palácio Fialho|Fialho	3Bk
 Fiambalá	3csĉ
@@ -142,8 +142,8 @@ Rio Fiezel|Fiezel River|Fiezel	3r
 Fifa Mountains	3m
 FIFA Museum	3Bu
 Fifång	3i
-HMS Fife|Fife	3N
 USS Fife|Fife	3N
+HMS Fife|Fife	3N
 Fife	3cnƇƵ
 Fife College	3U
 Fife Folk Museum|Fife Folk	3Bu
@@ -194,8 +194,8 @@ Figueira Altos do Tatuapé	3ABT
 Figueira da Foz	3ce
 Figueira de Castelo Rodrigo	3ceŭ
 Rio Figueiredo|Figueiredo River	3R
-Figueirense Esporte Clube	3bt
-Figueirense Futebol Clube	2bt
+Figueirense Esporte Clube	3btǃ
+Figueirense Futebol Clube	2btǃ
 Figueiró	3ceŭ
 Figueiró dos Vinhos	3ceŭ
 Figueres	3ceī
@@ -218,9 +218,9 @@ Figurny	3i
 Fihalhohi	3i
 Fiherenana River|Fiherenana	3r
 FiiO	3M
+Universidade de Fiji|university of Fiji|Fiji	3U
 HMS Fiji|Fiji	3N
 Fiji Museum|Fiji	3Bu
-Universidade de Fiji|university of Fiji|Fiji	3U
 Fijian Archipelago	3i
 Seleção Fijiana de Futebol|Fiji men's national football team	1t
 Fiji National University|Fiji National	3U
@@ -292,8 +292,8 @@ Filipeştii de Pădure	3ceŰ
 Filipeştii de Târg	3ceŰ
 Filipia River|Filipia	3r
 Ponte Filipina de Carenque de Baixo|Filipina de Carenque de Baixo	3Bo
-Filipinas|Philippines	1i
 Universidade das Filipinas|University of the Philippines|Filipinas	2U
+Filipinas|Philippines	1i
 Ponte Filipina sobre a ribeira de Caparide|Filipina sobre a ribeira de Caparide	3o
 Filipinos	3M
 Filipka	3m
@@ -321,9 +321,9 @@ Fillan	3ceŤ
 Fillé	3ceĮ
 Fillinges	3ceĮ
 Fil Liung	3m
-Fillmore Island|Fillmore	3i
-Mount Fillmore|Fillmore	3m
 USS Fillmore|Fillmore	3N
+Mount Fillmore|Fillmore	3m
+Fillmore Island|Fillmore	3i
 Fillmore	3cnƇƓƳ
 Fillmore and Western Railway	3u
 Fillýra	3ceĵ
@@ -408,8 +408,8 @@ Finca Moratalla	3k
 Ilha do Fincão|Fincão	3I
 Fin Castle	2BcknƇƱƴ
 Finca Vigía	3Bu
-Mount Finch|Finch	3m
 USS Finch|Finch	3N
+Mount Finch|Finch	3m
 Finchampstead F.C.|Finchampstead	3ā
 Finchampstead	3ceİ
 Castelo Fincharn|Fincharn Castle|Fincharn	3Bk
@@ -472,8 +472,8 @@ HMS Finisterre|Finisterre	3N
 Finitzsee	3L
 Finja Church	3g
 Finjasjön	3L
-Finke River|Finke	2r
 Mount Finke|Finke	3m
+Finke River|Finke	2r
 Parque Nacional Finke Gorge|Finke Gorge National Park|Finke Gorge	3BP
 Finkelsbach	3r
 Finkenbach	2r
@@ -501,8 +501,8 @@ Finland Railway Bridge|Finland Railway	3Bo
 Finland’s motorcycle museum|Finland’s motorcycle	3u
 Finlarig Castle|Finlarig	3Bk
 Rio Finlay|Finlay River|Finlay	2r
-Finlayson Church|Finlayson	3Bg
 Mount Finlayson|Finlayson	3m
+Finlayson Church|Finlayson	3Bg
 Finlayson Palace|Finlayson	3Bk
 Finley	2cmnċƇƵ
 Finley Heights	3m
@@ -663,17 +663,17 @@ HMS Firebrand|Firebrand	3N
 Fire Brigade SC	3t
 USCGC Firebush|Firebush	3N
 USS Firecrest|Firecrest	3N
+USS Firedrake|Firedrake	3N
 HMS Firedrake|Firedrake	3N
 Firedrake Lake|Firedrake	3L
-USS Firedrake|Firedrake	3N
 Fire Fighter II	3N
 Firefighters' Memorial Bridge|Firefighters' Memorial	3o
 Firefighters Museum of Alcoy	3Bu
 Firefighters' Museum of Nova Scotia	3u
 Firefighters Museum of Santiago	3u
 Firefighting museum St. Florian	3u
-Firefly	3M
 USS Firefly|Firefly	3N
+Firefly	3M
 Firefly Estate	3Bu
 Firefly Museum of Toyota Town	3u
 Firehole River|Firehole	3r
@@ -796,8 +796,8 @@ First Parish Church in Plymouth	3g
 First Peoples Mountain|First Peoples	3m
 First Petergofsky bridge|First Petergofsky	3o
 First Place Tower	3ABT
-First Presbyterian Church|First Presbyterian|Fish Church|Fish	1g
 Primeira Igreja Presbiteriana Escocesa de Charleston|First (Scots) Presbyterian Church|First (Scots) Presbyterian	3g
+First Presbyterian Church|First Presbyterian|Fish Church|Fish	1g
 First Presbyterian Church, Bozeman	3g
 First Presbyterian Church in Jamaica	3g
 First Presbyterian Church of Atlanta	3g
@@ -885,9 +885,9 @@ Fish Creek Falls|Fish Creek	3BC
 Fish Creek Island|Fish Creek	3i
 Fish Creek Covered Bridge|Fish Creek Covered	3o
 Fisheating Creek	3r
+Mount Fisher|Fisher	3m
 Fisher Island|Fisher	2i
 Fisher Peak|Fisher	3m
-Mount Fisher|Fisher	3m
 Fisher River|Fisher	3r
 Fisher F.C.|Fisher	3Otā
 Fisher	3cnƇƛ
@@ -1000,8 +1000,8 @@ FC Fitun Estudante Lorosae|Fitun Estudante Lorosae	3t
 Fitzalan Chapel	3Bg
 Fitzer	3m
 USS Fitzgerald|Fitzgerald	2N
-Fitzgerald River|Fitzgerald	3r
 Mount Fitzgerald|Fitzgerald	3m
+Fitzgerald River|Fitzgerald	3r
 Fitzgerald Bridge|Fitzgerald	3Bo
 Fitzgerald	3cnƇƗ
 Fitzgerald River National Park|Fitzgerald River	2BP
@@ -1012,8 +1012,8 @@ Fitz-James	3ceĮ
 Fitzmaurice River|Fitzmaurice	3r
 Mount Fitzpatrick|Fitzpatrick	3m
 Fitzrovia Chapel	3g
-Fitzroy River|Fitzroy	2r
 Ilha Fitzroy|Fitzroy Island|Fitzroy	3i
+Fitzroy River|Fitzroy	2r
 Fitzroy Falls|Fitzroy	3BC
 Fitzroy Island|Fitzroy	3i
 HMS Fitzroy|Fitzroy	3N
@@ -1070,7 +1070,7 @@ Five Points	3cnƇƖƬ
 Fivepointville	3cnƇƯ
 Five Roses Flour	3M
 Fiversätra island|Fiversätra	3i
-Sporting Club Fivois|SC Fives|Fives	2Ot
+Sporting Club Fivois|SC Fives|Fives	2Otǀ
 Five Saints Brothers church in Bydgoszcz	3g
 Five Star Chicken	3M
 Five-storied Pagoda, Haguro-san	3T

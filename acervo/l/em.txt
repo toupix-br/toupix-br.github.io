@@ -103,7 +103,7 @@ Embsen	3ceĤ
 Embudo Creek	3r
 Rio Embu-Guaçu|Embu-Guaçu River|Embu-Guaçu	3R
 Embu Guaçu	3c
-Embuguaçuano Esporte Clube	3bt
+Embuguaçuano Esporte Clube	3btǂ
 Rio Embu-mirim|Embumirim River|Embu-mirim	3R
 Embūte Castle|Embūte	3Bk
 emCAMPUS	3AT
@@ -292,10 +292,10 @@ Emmeloord	3ce
 Emmels	3r
 Emmelsbüll-Horsbüll	3ceĤ
 Emmelshausen	3ceĤ
-FC Emmen|Emmen	2O
+FC Emmen|Emmen	2Oǁ
 Emmen	3ce
 FC Emmenbrücke|Emmenbrücke	3Ot
-FC Emmendingen|Emmendingen	3Ot
+FC Emmendingen|Emmendingen	3Otǀ
 Emmendingen	3ceĤ
 Emmensteg	3o
 Emmer	3r
@@ -462,8 +462,8 @@ RMS Empress of China|Empress of China	3N
 Empress of China	3N
 RMS Empress of England|Empress of England	3N
 RMS Empress of France|Empress of France	3N
-HMS Empress of India|Empress of India	3N
 RMS Empress of India|Empress of India	3N
+HMS Empress of India|Empress of India	3N
 RMS Empress of Ireland|Empress of Ireland	2N
 RMS Empress of Japan|Empress of Japan	3N
 RMS Empress of Russia|Empress of Russia	3N
@@ -475,7 +475,7 @@ Empson River|Empson	3r
 Mount Empung|Empung	3mv
 Empuriabrava	3ceī
 Emra River|Emra	3r
-Emrespor	3t
+Emrespor	3tǁ
 Rio Ems|Ems	1r
 Ems	2N
 Emsbach	3r
@@ -509,7 +509,7 @@ Emtsa	2r
 Emu (II) / Brightside	3N
 Mount Emu Creek|Emu Creek	3r
 Emuer	3r
-Emulation	3Ot
+Emulation	3Otǀ
 HMS Emulous|Emulous	3N
 Emuoha	3cfš
 Emu Park	3cċ

@@ -1,3 +1,5 @@
+Frida	3ȍ
+Frida Aasen	3Ǵ
 Frida Abrahamsson	3EFj
 Frida Ahstrom	3m
 Frida Aili	3EK
@@ -62,6 +64,7 @@ Frida Feijen	3cy
 Frida Felser	3Oam
 Frida Fetzer	3W
 Frida Flodström	3Eī
+Frida Fornander	3Ǵ
 Frida Fredrikke Waaler Wærvågen	3m
 Frida Geyer	3E
 Frida Gold	3m
@@ -82,11 +85,12 @@ Frida Hoeck Rusti	3p
 Frida Høgaard	3E
 Frida Höglund	3EFj
 Frida Holleman	3p
-Frida Homlung	3a
+Frida Homlung	3aǳ
 Frida Hornemann	3a
 Frida Hyvönen	3m
 Frida Imboden-Kaiser	3Ĕ
 Frida Jensen	3E
+Frida Jernspets	3ǲ
 Frida Kahlisto	3W
 Frida Källgren	3E
 Frida Karlsson	2Eī
@@ -102,14 +106,14 @@ Frida Krohn	3am
 Frida Landsort	3W
 Frida Lanius	3a
 Frida Leider	3Om
-Frida Leonhardsen Maanum|Frida Maanum	2EFj
-Frida Liappa	3Wad
+Frida Leonhardsen Maanum|Frida Maanum	2EFjǯ
+Frida Liappa	3Wadǵ
 Frida Linde	3Eī
 Frida Lindgren Karlsson	3W
 Frida Lindholm	3EFj
 Frida Löber	3p
 Frida-Lovisa Hamann	3a
-Frida Lundell	3m
+Frida Lundell	3mǴ
 Frida Lundén	3Eī
 Frida Madeleine	3m
 Frida Manrique Silva	3W
@@ -125,7 +129,7 @@ Frida Nilsson	3WaĴ
 Frida Nome	3W
 Frida Nordin	3EFj
 Frida Öhrn	3m
-Frida Östberg	3EFj
+Frida Östberg	3EFjǯ
 Frida Palmér	3cl
 Frida Peltonen	3EFj
 Frida Persson	3Eī
@@ -179,7 +183,7 @@ Frida van Overbeeke-Verschuur	3s
 Frida Varinia	3W
 Frida Vigdorova	3W
 Frida Vingren	3W
-Frida Vogels	3W
+Frida Vogels	3Wǵ
 Frida von Kronoff	3W
 Frida von Schewen	3m
 Frida Wallberg	3EU
@@ -192,27 +196,27 @@ Frida Westman	3E
 Frida Wikstrom	3E
 Frida Winklaar-Domacassé	3W
 Frida Winnerstrand	3a
-Friday Adams	3EF
+Friday Adams|Adams Friday	3EFǪ
 Friday Agumenewai	3E
 Friday Ahunanya	3EU
 Friday Bridge	3m
 Friday Brown	3m
-Friday Camaclang	3EFj
-Friday Ekpo	3EF
-Friday Elahor	3EF
-Friday Etim	3EF
+Friday Camaclang	3EFjǬ
+Friday Ekpo	3EFǪ
+Friday Elahor	3EFǪ
+Friday Etim	3EFǪ
 Friday Hassler	3EP
 Friday Hill	3m
 Friday Igwe	3m
 Friday Kasteni	3E
-Friday Mbeke Godwin	3EF
+Friday Mbeke Godwin	3EFǪ
 The Friday Night Boys	3m
 Friday Night Plans	3m
 Friday Osayande	3Eī
 Friday Pilots Club	3m
 Friday Samu	3EF
 Fridayy	3Rm
-Friday Zico	3EF
+Friday Zico	3EFǪ
 Frida Zachariassen	3p
 Fəridə Babayeva	3EF
 Fərid Bədəlov	3EF
@@ -225,7 +229,9 @@ Fridel Koehne	3W
 Fridel Mumme	3a
 Fridel Riggelsen	3EFj
 Fride Mekong à Iroume	3EV
+Fridenbergs	3Ȃȉ
 Friderica Derra de Moroda	3n
+Friderich	3Ȃ
 Friderich Adolph Schleppegrell	3ĝ
 Friedrich Brinkmann|Friderich Brinkmann	3r
 Friderich Martens	3QWcyĔ
@@ -234,13 +240,13 @@ Friderich Weggersløff	3c
 Friderich Wilhelm Kohler	3W
 Friedrich Amann|Fridericus Amann	3ct
 Fridericus Gualterius Lenz	3W
-Fridericus Menius	3Wě
+Fridericus Menius	3Wěǵ
 Friderika Bayer	3m
 Friderika Horváth	3c
 Friderika Lieder	3m
 Friderika Podgornik	3mĨ
 Friderik Degen	3ě
-Friderike Elisabeth von Grabow	3W
+Friderike Elisabeth von Grabow	3Wǵ
 Friderike Maria Zweig	3W
 Friderike Sophie von Schardt	3W
 Friderikke-Maria Hörbe	3a
@@ -260,10 +266,14 @@ Fridiano Cavara	3cy
 Fəridə İbrahim qızı Nuruzadə	3mĨ
 Frídi Holm	3EF
 Fridi Martina	3Wam
+Friðdís	3ȏ
 Fridjof von Kaulbach|Fridtjof Kaulbach	3a
+Fridli	3ȇ
+Fridlin	3ȇ
 Fəridə Əliyarbəyli	3W
 Fridl Loos	3ep
 Fəridə Ləman	3Wcl
+Fridman	3ȂȄ
 Fridman A. Leah	3W
 Fəridə Məlikova	3m
 Fərid Nəbiyev	3EF
@@ -283,15 +293,16 @@ Fridolf Leonard Maexmontan	3ĝ
 Fridolf Lundberg	3m
 Fridolf Lundsten	3E
 Fridolf Martinsson	3EF
-Fridolf Resberg	3EF
+Fridolf Resberg	3EFǞ
 Fridolf Rhudin	3a
 Fridolf Weurlander	3p
 Fridolf Wijnbladh	3r
 Fridolf Wilhelm Nyman	3W
+Fridolin	3ȏ
 Fridolin Achten	3a
 Fridolin Aichner	3W
 Fridolin Anton Grob	3p
-Fridolina Rolfö	2EF
+Fridolina Rolfö	2EFǮ
 Fridolin Becker	3p
 Fridolin Blumer	3mĨ
 Fridolin Bosch	3r
@@ -313,6 +324,7 @@ Fridolin Kurmann	3E
 Fridolin Leiber	3p
 Fridolín Macháček	3ě
 Fridolin Meinl	3a
+Fridolino	3ȍ
 Fridolin Ott	3p
 Fridolin P. Mechel	3c
 Fridolin Purtscheller	3c
@@ -320,7 +332,7 @@ Fridolin Richter	3a
 Fridolin Saint-Louis	3W
 Fridolin Sandmeyer	3a
 Fridolin Schley	3W
-Fridolin Sicher	3m
+Fridolin Sicher	3mǼ
 Fridolin Simon	3r
 Fridolin Steiner|Lukas Steiner	3p
 Fridolin Stocker	3W
@@ -329,7 +341,8 @@ Fridolin Suter	3W
 Fridolin Tschudi	3W
 Fridolin Ukur	3W
 Fridolin von Freythall	3W
-Fridolin Wagner	3EF
+Fridolin von Senger und Etterlin	2ǽ
+Fridolin Wagner	3EFǣ
 Fridolin Wenger	3EFg
 Fridolin Wiplinger	3f
 Fridolin Yoku	3EF
@@ -338,6 +351,7 @@ Frido Mětšk	3Wě
 Siegfried Michalk|Frido Michałk	3W
 Fridon Aslanyan	3pr
 Fridon I. Todua|Fridon Todua	3Ĕ
+Friðdóra	3ȏ
 Frido Wagener	3Wc
 Frido Witte	3Wp
 Fridrichas Bajoraitis	3W
@@ -347,13 +361,14 @@ Fridrich Bass	3c
 Fridrich Bruk	3m
 Fridrich Frič	3c
 Fridrich Moravčík	3p
+Fridrichová	3ȇ
 Fridrich Pfaff	3ě
 Friedrich Weinwurm|Fridrich Weinwurm	3r
 Fridrich Zavarský	3ct
 Fridrihs Bošs	3EĬ
 Fridrihs Gulbis	3W
 Frīdrihs Hartmanis Barizjens|Friedrich Hartmann Barisien	3p
-Frīdrihs Mālberģis	3W
+Frīdrihs Mālberģis	3Wǵ
 Frīdrihs Ozoliņš	3c
 Frīdrihs Skujiņš|Friedrich Skujin	3r
 Fridrihs Ukstiņš	3EĬ
@@ -362,7 +377,7 @@ Fridrikh Gorenshtein|Friedrich Gorenstein	3W
 Friedrich Gross|Fridrikh Gross	3cp
 Fridrikh Karpelevich	3ct
 Fridrikh Lips	3m
-Fridrikh Maryutin	3CEF
+Fridrikh Maryutin	3CEFǮ
 Fridrikh Ovsienko	3f
 Fridrikh Shperk	3cy
 Fridrik Rukavina	3hm
@@ -376,7 +391,7 @@ Fridtiof Erichsson	3p
 Fridtjof Backer-Grøndahl	32mĨ
 Fridtjof Eriksen	3W
 Fridtjof Joensen	3s
-Fridtjof Josefsen	3a
+Fridtjof Josefsen	3aǳ
 Fridtjof Kjæreng	3d
 Fridtjof Knutsen	3W
 Fridtjof Mjøen|Fridtjof Otto Rudolf Greverus Mjøen	3acdyĔ
@@ -391,6 +406,7 @@ Fridtjof Ryder	3d
 Fridtjof Schliephacke	3r
 Fridtjof Thoen	3E
 Fridtjof Tischendorf	3E
+Fridtjov	3ȏ
 Fridtjov Grann-Meyer	3r
 Fridtjov Såheim	3ad
 Fridtjov Urdal	3W

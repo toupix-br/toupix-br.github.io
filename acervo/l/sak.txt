@@ -1,5 +1,5 @@
-Saka River|Saka	3r
 Lake Saka|Saka	3L
+Saka River|Saka	3r
 Sakaba	3cfš
 Sakado Castle|Sakado	3Bk
 Sakado	3acń
@@ -51,7 +51,7 @@ Rio Sakarya|Sakarya River|Sakarya	1r
 Sakarya University|Sakarya	3U
 Sakarya Museum|Sakarya	3Bu
 Sakarya Atatürk Stadium|Sakarya Atatürk	3E
-Sakarya Spor Kulübü|Sakaryaspor	2t
+Sakarya Spor Kulübü|Sakaryaspor	2tǁ
 Sakarya University of Applied Sciences	3U
 Sakasai Castle|Sakasai	3Bk
 Sakas pils	3Bk
@@ -171,9 +171,9 @@ Sakule	3ceű
 Sakumono Lagoon	3L
 Saku Municipal Museum of Modern Art	3u
 FK Sakuona|Sakuona	3Ot
+Japanese destroyer Sakura|Sakura	3N
 Sakura Castle|Sakura	3Bk
 Sakura|Sakura cheese	2Mań
-Japanese destroyer Sakura|Sakura	3N
 Sakura Bridge|Sakura	3Bo
 Sakura Falls|Sakura	3C
 Sakurabora Castle|Sakurabora	3Bk

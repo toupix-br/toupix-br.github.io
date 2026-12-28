@@ -22,27 +22,28 @@ stade An Der Trell	3E
 Stade Ange-Casanova	3E
 Stade Armand Cesari	2E
 Stade Armand Chouffet	3E
-Stade Athletique Spinalien Épinal|S.A.S. Épinal	3Ot
+Stade Athletique Spinalien Épinal|S.A.S. Épinal	3Otǀ
 Stade Auguste Bonal	2E
 Stade Auguste-Delaune	2E
 Stade Babemba Traoré	3E
 Stade Bandjoun	3t
 Stade Bauer|Stade de Paris	2E
-Stade Beaucairois|Stade Beaucairois FC	3Ot
-Stade Béthunois	3Ot
+Stade Beaucairois|Stade Beaucairois FC	3Otǀ
+Stade Béthunois	3Otǀ
 Stade Félix-Bollaert|Stade Bollaert-Delelis	1E
-Stade Bordelais	3Ot
+Stade Bordelais	3Otǀ
 Stade Boubker Ammar	3E
-Stade Brestois 29	1O
+Stade Brestois 29	1Oǀ
 Stade Brestois New York	3t
-Stade Briochin	2Ot
+Stade Briochin	2Otǀ
 Estádio Caroline Faye|Stade Caroline Faye|Caroline Faye	3E
 Stade Centrafricain	3t
 Stade Chaban-Delmas	2E
 Stade Charles de Gaulle	3E
 Stade Charles-Ehrmann	3E
 Stadecken-Elsheim	3ceĤ
-Stade Colmar	3Ot
+Stade Club Olympique Roubaix 59	3ǀ
+Stade Colmar	3Otǀ
 Stade Colonel-Amirouche	3E
 Stade d'Abidjan	2t
 Stade d'Akébé	3t
@@ -72,13 +73,15 @@ Stade de Luxembourg	2E
 Stade de Marrakech|Marrakesh Stadium|Marrakesh	2E
 Stade de Mugunga	3E
 Stade de Penvillers	3E
-Stade de Reims	1O
+Stade de Reims	1Oǀ
 Stade des Alpes	2E
 Stade des Arberes	3E
 Stade des Costières	2E
+Stade de Sens	3ǀ
 Stade des Martyrs|martyrs' stadium|martyrs'	2E
 Stade des Trois-Chêne	3E
 Stade de Tourbillon	2E
+Stade de Vallauris	3ǀ
 Stade de Zinder	3E
 Stade Didier Deschamps	3E
 Stade Dominique Diur	3E
@@ -93,6 +96,7 @@ Stade du Yves Allainmat|Stade du Moustoir	2E
 Stade du Ray	2E
 Stade du Ville	3E
 Estádio El Menzah|Stade El Menzah|El Menzah	2E
+Stade français-Red Star	3ǀ
 Stade Francis-Le-Basser	3E
 Stade Francis-Le Blé	2E
 Stade François Coty|Stade Michel Moretti	2E
@@ -103,8 +107,9 @@ Stade George V	3E
 Stade Germain Comarmond	3E
 Stade Grimonprez Jooris	3E
 Stade Guy-Piriou	3E
-Stade Helvétique	3Ot
-stade héninois	3Ot
+Stade havrais	3ǀ
+Stade Helvétique	3Otǀ
+stade héninois	3Otǀ
 Stade Henri-Sylvoz	3E
 Stade Jean-Ivoula	3E
 Stade Jean Laville	3E
@@ -118,12 +123,13 @@ Stade Jules-Ladoumègue	3E
 Stade Kortrijk	3Ot
 Museu Städel|Städel Museum|Städel	2Bu
 Stadel Mountain|Stadel	3m
-Stade lamballais	3Ot
+Stade lamballais	3Otǀ
 FC Stade Lausanne-Ouchy|Stade Lausanne-Ouchy	2Ot
-Stade Lavallois Mayenne Football Club|Stade Lavallois	2O
+Stade Lavallois Mayenne Football Club|Stade Lavallois	2Oǀ
 Stadelberg	3m
 Stade Lebon	3E
 Stade Le Canonnier	3E
+stade léonard Kreisker	3ǀ
 Stade Léon-Bollée	3E
 Estádio Léopold Sédar Senghor|Stade Léopold Sédar Senghor|Léopold Sédar Senghor	2E
 St. Adelheid	3g
@@ -134,7 +140,7 @@ Stade Linité	3E
 Stade Louis II	2E
 Stade Louis Michel	3E
 Städelschule	3U
-Stade Malherbe Caen	1O
+Stade Malherbe Caen	1Oǀ
 Stade Malien	2t
 Stade Malien de Sikasso	3t
 Stade Marcel Tribut	3E
@@ -145,7 +151,7 @@ Stade Michel d'Ornano	2E
 Stade Migoveen	3t
 Estádio Modibo Keïta|Stade Modibo Kéïta|Modibo Keïta	3E
 Estádio Mohamed Hamlaoui|Stade Mohamed Hamlaoui|Mohamed Hamlaoui	3E
-Stade Montois Football|Stade Montois	3Ot
+Stade Montois Football|Stade Montois	3Otǀ
 Stade Municipal	3E
 Stade Municipal de Péronnas	3E
 Stade Municipal de Richard Toll	3E
@@ -158,31 +164,33 @@ Stadensen	3ceĤ
 Stade Nungesser	3E
 Football Club Stade Nyonnais|FC Stade Nyonnais|Stade Nyonnais	2Ot
 Stade Océane	2E
-Stade Olympique Choletais|SO Cholet	3Ot
+Stade Olympique Choletais|SO Cholet	3Otǀ
 Stade Olympique de l'Emyrne|SO l'Emyrne	3t
-Stade Olympique Romorantinais|SO Romorantin	3Ot
+stade olympique millavois	3ǀ
+Stade Olympique Romorantinais|SO Romorantin	3Otǀ
 Stade omnisports de Malouzini	3E
 Stade Pacy-Ménilles	3E
 Stade Parsemain	3E
 Stade Paul-Lignon	3E
 Stade Perruc	3E
+stade Philippins Omnisports Rouen	3ǀ
 Stade Pierre Brisson	3E
 Stade Pierre de Coubertin	3E
 Stade Pierre Pibarot	3E
-Stade Plabennecois Football|Stade Plabennecois	3Ot
-Stade Poitevin|Poitiers FC|Poitiers	3Ot
-Stade raphaëlois	3Ot
+Stade Plabennecois Football|Stade Plabennecois	3Otǀ
+Stade Poitevin|Poitiers FC|Poitiers	3Otǀ
+Stade raphaëlois	3Otǀ
 Stade Raymond Kopa	2E
 Stade René-Gaillard	3E
-Stade Rennais Football Club|Stade Rennais F.C.|Stade Rennais	1Ot
+Stade Rennais Football Club|Stade Rennais F.C.|Stade Rennais	1Otǀ
 Stade Robert Champroux	3E
 Stade Robert Diochon	3E
-Stade roubaisien	3Ot
+Stade roubaisien	3Otǀ
 Stade Said Mohamed Cheikh	3E
-Stade Saint-Germain	3Ot
+Stade Saint-Germain	3Otǀ
 Stade Soussien	3t
 Stade Sous-Ville	3E
-Stade Spiritain	3Ot
+Stade Spiritain	3Otǀ
 Stade sportif gafsien	3t
 Stade Sportif Sfaxien	3t
 Stade St. Claude	3E

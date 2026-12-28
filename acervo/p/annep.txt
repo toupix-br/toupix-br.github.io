@@ -11,7 +11,7 @@ Anne Paluver	3a
 Anne Pang	3E
 Anne Panning	3W
 Anne Panter	3E
-Anne Paolucci	3W
+Anne Paolucci	3Wǵ
 Anne Pappenheimer Forbes	3Ĕ
 Anne Paradise Hansford	3EK
 Anne Parian	3W
@@ -40,14 +40,14 @@ Anne Peile	3W
 Anne Pellowski	3W
 Anne Penesco	3W
 Anne Penfold Street	3clt
-Anne Penny	3W
 Anne Judith Penny|Anne Penny	3W
+Anne Penny	3Wǵ
 Anne Pérard	3W
 Anne Percin	3WĴ
 Anne Peretz	3p
 Änne Perl	3W
 Anne Péron	3W
-Anne Perrier	3W
+Anne Perrier	3Wǵ
 Anne Perrot	3ě
 Anne Perry	1WĴ
 Anne Perry-Bouquet	3W
@@ -69,13 +69,13 @@ Anne-Adrien-Pierre de Montmorency-Laval|Anne Pierre Adrien, duc de Montmorency-L
 Anne-Pierre de Kat	3p
 Anne-Pierre de Montesquiou-Fézensac|Anne-Pierre, marquis de Montesquiou-Fézensac	3W
 Jacques de Vismes|Anne-Pierre-Jacques Devismes du Valgay	3W
-Anne Pierson Wiese	3W
-Anne Pigalle	3Wm
+Anne Pierson Wiese	3Wǵ
+Anne Pigalle	3Wmǵ
 Anne Pincus	3ps
 Anne Pinheiro Guimarães	3d
 Anne Piquereau	3Eī
 Anne Pitel de Longchamp	3a
-Anne Pitoniak	3a
+Anne Pitoniak	3aǷ
 Anne Pitt	3W
 Anne Plant	3cy
 Anne Plantagenet	3W
@@ -84,7 +84,7 @@ Anne Plichota et Cendrine Wolf|Cendrine Wolf	3WĴ
 Anne Hamilton Plomer|Anne Plomer	3W
 Anne Ploy	3W
 Anne Plumptre	3W
-Anne Pochert	3CEFj
+Anne Pochert	3CEFjǣ
 Anne Poelina	3cl
 Anne Pohjola	3E
 Anne Poiré	3W
@@ -98,7 +98,7 @@ Anne Pons	3W
 Anne Poor	3p
 Anne Porter	3W
 Anne Porter Lynes Lloyd	3W
-Anne Portugal	3W
+Anne Portugal	3Wǵ
 Anne Posthumus	3hm
 Anne Postmus	3E
 Anne Pouget-Tolu	3WĴ
@@ -106,7 +106,7 @@ Anne Poupinet	3E
 Anne Powell	3E
 Anne Power	3W
 Anne Pratt	3Wclpy
-Anne Pressly	3a
+Anne Pressly	3aǷ
 Anne Preußler	3E
 Anne Preven	3mķ
 Ana, Princesa Real|Anne, Princess Royal	1E

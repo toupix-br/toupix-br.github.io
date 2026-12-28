@@ -90,7 +90,7 @@ Vedzha	3r
 Veebrug	3o
 Veedersburg	3cnƇƜ
 Veen	3ceţ
-BV Veendam|SC Veendam|Veendam	2Ot
+BV Veendam|SC Veendam|Veendam	2Otǁ
 SS Veendam|Veendam	3N
 Veendam	3ce
 Veenderijbrug	3o
@@ -125,7 +125,7 @@ Lake Veesi|Veesi	3L
 Veever's Falls|Veever's	3BC
 Veevers crater	3m
 Vefa Stadium|Vefa	3E
-Vefa SC	2t
+Vefa SC	2tǁ
 FK VEF Rīga|VEF Rīga	3t
 Vefsna	2r
 Ilha Vega|Vega Island|Vega	2i
@@ -314,6 +314,7 @@ Velasquez Gallery	3u
 Velassaru	3i
 Velaux	3ceĮ
 Velavaroo	3i
+Velay FC	3ǀ
 Velayos	3ceī
 Velázquez	3csƈ
 Velbert	3ce
@@ -665,6 +666,7 @@ Velmerstot	3m
 Velmo	3r
 Vel'morda	3r
 Velo	2Mceĵł
+Véloce vannetais	3ǀ
 USS Velocipede|Velocipede	3N
 Velocitas 1897	3t
 USS Velocity|Velocity	3N
@@ -680,9 +682,10 @@ Velona	3i
 Velopoula	3i
 Velorama	3Bu
 Greek destroyer Velos|Velos	3N
+Vélo Sport chartrain	3ǀ
 Velo Veronese	3ceł
 HMS Velox|Velox	3N
-Velox	3Ot
+Velox	3Otǁ
 Velox Motor Company vehicles	3M
 Velp	3cerţ
 Velpke	3ceĤ
@@ -802,9 +805,9 @@ Vendas Novas	3ceŭ
 Vendat	3ceĮ
 Vendays-Montalivet	3ceĮ
 Rio Vendeia|Vendée|Vendeia	2r
-Vendée Fontenay Foot	3Ot
-Vendée Luçon Football	3Ot
-Vendée Poiré sur Vie Football	3Ot
+Vendée Fontenay Foot	3Otǀ
+Vendée Luçon Football	3Otǀ
+Vendée Poiré sur Vie Football	3Otǀ
 Vendegies-sur-Écaillon	3ceĮ
 Vendehø Heights	3m
 Vendeholten Mountain|Vendeholten	3m
@@ -813,7 +816,7 @@ Vandelogne|Vendelogne	3r
 Vendelsö	3N
 Vendelsö IK	3Ot
 Vendémiaire	3N
-FC Vendenheim|Vendenheim	3Ot
+FC Vendenheim|Vendenheim	3Otǀ
 Vendenheim	3ceĮ
 HMAS Vendetta|Vendetta	3N
 Vendeuvre-du-Poitou	3ceĮ
@@ -953,8 +956,8 @@ Venserbrug Diemen	3o
 Venser chapel	3g
 Vensholm	3i
 USS Vent|Vent	3N
-Venta	1cerŐ
 FK Venta|Venta	3Ot
+Venta	1cerŐ
 Ventabren	3ceĮ
 Ventabren Viaduct	3Bo
 Venta de Baños	3ceī
@@ -1028,15 +1031,15 @@ HMS Venturous|Venturous	3N
 USCGC Venturous|Venturous	3N
 Ventus Australis	3N
 Venue	3M
-Venus	2NcnƇƲ
-French submarine Vénus|Vénus	3N
-HMS Venus|Venus	2N
 French frigate Vénus|Vénus	3N
+French submarine Vénus|Vénus	3N
+Venus	2NcnƇƲ
+HMS Venus|Venus	2N
 Venus Island|Venus	3i
 Venus Bridge|Venus	3Bo
 MS Venus|Venus	3N
 USS Venus|Venus	3N
-Vênus Atlético Clube	3bt
+Vênus Atlético Clube	3btǂ
 Venusberg	3ceĤ
 Venus București	2Ot
 Venušina sopka	3mv
@@ -1070,6 +1073,7 @@ Igreja de Vera Cruz|Templo de Vera Cruz|Vera Cruz	3Bg
 Vera Cruz	2Nĸ
 Veracruzano Coral Reef System National Park|Veracruzano Coral Reef System	3BP
 Igreja de Vera Cruz de Segóvia|La Vera Cruz Church|Vera Cruz de Segóvia|La Vera Cruz	3Bg
+Vera Cruz Futebol Clube	3ǂǃ
 Templo de Veracruz|Veracruz México Temple	3Bg
 Veracruz Sporting Club	3t
 Veracruz State Art Museum|Veracruz State Art	3Bu
@@ -1173,8 +1177,8 @@ Verdouble	3r
 Verdougia islets	3i
 Verdú	3ceī
 Rio Verdugo|Verdugo River	3r
-Verdun Cathedral|Verdun	3Bg
 French destroyer Verdun|Verdun	3N
+Verdun Cathedral|Verdun	3Bg
 HMS Verdun|Verdun	3N
 Verdun	3cefĮ
 Memorial de Verdun|Verdun Memorial	3Bu
@@ -1193,10 +1197,10 @@ Vereda Pimenteira	3R
 Vereeniging	2cf
 Vereide Church|Vereide	3Bg
 Verein für Bewegungsspiele Admira Wacker Mödling|Admira Wacker	2Ot
-Verein für Bewegungsspiele Stuttgart 1893|VfB Stuttgart	1Ot
-Verein für Leibesübungen Bochum 1848|VfL Bochum	1Ot
-Verein für Leibesübungen von 1899|VfL Osnabrück	2O
-Verein für Rasenspiele 1921 Aalen|VfR Aalen	2O
+Verein für Bewegungsspiele Stuttgart 1893|VfB Stuttgart	1Otǀ
+Verein für Leibesübungen Bochum 1848|VfL Bochum	1Otǀ
+Verein für Leibesübungen von 1899|VfL Osnabrück	2Oǀ
+Verein für Rasenspiele 1921 Aalen|VfR Aalen	2Oǀ
 Vereinigte Breslauer Sportfreunde	3t
 Vereinigte Bühnen Wien	3M
 Vereinigung Erzgebirge	3t
@@ -1568,7 +1572,7 @@ Verkyky	3r
 Verky-Nyarkylchor	3r
 Verky-Polmarkylky	3r
 Verky-Pyurmalky	3r
-SC Verl|Verl	2Ot
+SC Verl|Verl	2Otǀ
 Verl	3ceĤ
 Verla	3ceł
 Verlaatsbrug	3o
@@ -1743,7 +1747,7 @@ Verrucole Castle|Verrucole	3Bk
 Verrugas Bridge|Verrugas	3Bo
 Vers	3r
 Catedral de Versalhes|Versailles Cathedral|Versalhes|Versailles	2Bg
-FC Versailles|Versailles	3Ot
+FC Versailles|Versailles	3Otǀ
 Île de Versailles|Versailles	3i
 Versailles Lake|Versailles	3L
 Versailles	2cenƇƜƞƤƬƯ
@@ -1940,12 +1944,12 @@ Vesniyu	3r
 USS Vesole|Vesole	3N
 Vesole	3m
 Vesoul	3ceĮ
-Vesoul Haute-Saône	3Ot
+Vesoul Haute-Saône	3Otǀ
 Lac de Vesoul – Vaivre|Vesoul – Vaivre	3L
 SS Vespasian|Vespasian	3N
 Vesper Peak|Vesper	3m
 HMS Vesper|Vesper	3N
-Sport Vereniging Vespo|Vespo	3Ot
+Sport Vereniging Vespo|Vespo	3Otǁ
 Vespolate	3ceł
 Vessalico	3ceł
 Vesseaux	3ceĮ
@@ -1979,6 +1983,7 @@ Vesteda Tower	3BT
 Veste Erlangen	3k
 Veste Heldburg|Heldburg Fortress	3Bk
 Veste Landskron	3Bk
+Vestel Manisaspor|Manisaspor	2ǁ
 Veștem	3ceŰ
 Vestenanova	3ceł
 Vestenbergsgreuth	3ceĤ
@@ -2110,8 +2115,8 @@ Veterlín	3m
 Veterné	3m
 Veternica	3r
 Veternigo	3ceł
-Veternik Mountain|Veternik	3m
 FK Veternik|Veternik	3Ot
+Veternik Mountain|Veternik	3m
 Veternik	3ceű
 Veterný štít	3m
 Veterok	3M
@@ -2257,6 +2262,7 @@ Vezins	3ceĮ
 Vezio Castle|Vezio	3Bk
 Vezirhan	3acƃ
 Vezirköprü	3acƃ
+Vezirköprü Belediyespor	3ǁ
 Vezirköprü Clock Tower	3T
 Věžka	3k
 Vezloma	3r

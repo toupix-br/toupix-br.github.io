@@ -38,6 +38,7 @@ Norbury Manor	3Bu
 Norby's Farm Fleet	3M
 Norcan Lake|Norcan	3L
 MS Norcape|Norcape	3N
+Norcap Olympique Grenoble	3ǀ
 Norcasia	3csğ
 FC Norchi Dinamo Tbilisi|Norchi Dinamo Tbilisi	3t
 Norcia	3ceł
@@ -214,7 +215,7 @@ Nørdre Svarthammaren	3m
 Nordre Svarthaugen	3m
 Nordre Trysil Church|Nordre Trysil	3Bg
 Nordrhein-Westfalen	3N
-Nordring Berlin	3Ot
+Nordring Berlin	3Otǀ
 Nordschleusenbrücke	3o
 Nordschwarzwaldturm	3BT
 Nordsee	2MN
@@ -233,7 +234,7 @@ Nordsøen	3N
 Nordsøen Oceanarium	3Bu
 Nordstemmen	3ceĤ
 Nordstern	3N
-FC Nordstern 1896 München|Nordstern 1896 München	3Ot
+FC Nordstern 1896 München|Nordstern 1896 München	3Otǀ
 FC Nordstern Basel|Nordstern Basel	3Ot
 Nørdstfjellet	3m
 Nordstjernen	3N
@@ -1132,10 +1133,10 @@ North Twin Island|North Twin	3i
 North Twin Mountain|North Twin	3m
 River North Tyne|North Tyne	3r
 North Tyneside Steam Railway	3u
+MV Northumberland|IMO 9344758|Northumberland	3N
 Northumberland National Park|Northumberland	2BP
 Ilha Kiatak|Northumberland Island|Kiatak|Northumberland	3i
 HMS Northumberland|Northumberland	2N
-MV Northumberland|IMO 9344758|Northumberland	3N
 Northumberland	2NcnƇƫƯ
 Northumberland Islands National Park|Northumberland Islands	3BP
 Universidade de Northumbria|Northumbria University|Northumbria	2U

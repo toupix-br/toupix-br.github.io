@@ -108,9 +108,9 @@ National American University|National American	3U
 National American Bank Building	3ABT
 National Amusements	2M
 Universidade de Atenas|National and Kapodistrian University of Athens|Atenas	1U
+Museu de Arqueologia Nacional|National Archaeological Museum|Arqueologia Nacional|National Archaeological	3Bu
 Museu Arqueológico Nacional de Florença|National Archaeological Museum|Arqueológico Nacional de Florença|National Archaeological	2Bu
 National Archaeological Museum|National Archaeological	2Bu
-Museu de Arqueologia Nacional|National Archaeological Museum|Arqueologia Nacional|National Archaeological	3Bu
 National Archaeological Museum, Bulgaria	2Bu
 Museu Arqueológico Nacional de Atenas|National Archaeological Museum of Athens|Arqueológico Nacional de Atenas	2Bu
 National Archaeological Museum of Korçë	3Bu
@@ -144,8 +144,8 @@ National Assembly Building	3Bk
 National Atomic Testing Museum|National Atomic Testing	3Bu
 National Audiovisual Centre	3Bu
 Mediakasvatus- ja kuvaohjelmakeskus|National Audiovisual Institute	3Bu
-National Automobile Museum|National Automobile	3Bu
 Museu Nacional do Automóvel|National Automobile Museum|Nacional do Automóvel|National Automobile	3Bu
+National Automobile Museum|National Automobile	3Bu
 National Automotive Parts Association|NAPA	3M
 Universidade Nacional Autónoma das Honduras|National Autonomous University of Honduras|Nacional Autónoma das Honduras	2U
 Universidade Nacional Autónoma de México|National Autonomous University of Mexico|Nacional Autónoma de México	1U
@@ -301,8 +301,8 @@ National Hansen's Disease Museum|National Hansen's Disease	3Bu
 National Harbor	3cnƇơ
 National Hellenic Museum|National Hellenic	3Bu
 National Hispanic University|National Hispanic	3U
-National Historical Museum|National Historical	2Bu
 Museu Histórico Nacional da Argentina|National Historical Museum|Histórico Nacional da Argentina|National Historical	2Bu
+National Historical Museum|National Historical	2Bu
 Museu Histórico Nacional da Bulgária|National History Museum|Histórico Nacional da Bulgária|National History	2Bu
 National History Museum|National History	3Bu
 National History Museum of Moldova	3Bu
@@ -439,8 +439,8 @@ National Museum of Costume	3Bu
 Museum of Crime & Punishment|National Museum of Crime & Punishment	3Bu
 National Museum of Death	3u
 Museu Nacional de Artes Decorativas|National Museum of Decorative Arts|Nacional de Artes Decorativas	2Bu
-National Museum of Decorative Arts|Museo Nacional de Artes Decorativas	3Bu
 Nordenfjeldske Kunstindustrimuseum|National Museum of Decorative Arts	3Bu
+National Museum of Decorative Arts|Museo Nacional de Artes Decorativas	3Bu
 Museu Nacional da Dinamarca|National Museum of Denmark|Nacional da Dinamarca	2Bu
 National Museum of Dentistry	3Bu
 National Museum of Ecuador	3Bu
@@ -450,8 +450,8 @@ National Museum of Eritrea	2Bu
 National Museum of Ethiopia	2Bu
 National Museum of Ethnography	3Bu
 Museu Nacional de Etnografia de Nampula|National Museum of Ethnography Nampula|Nacional de Etnografia de Nampula	3Bu
-National Museum of Ethnology	3Bu
 Museu Nacional de Etnologia|National Museum of Ethnology|Nacional de Etnologia	3Bu
+National Museum of Ethnology	3Bu
 National Museum of Fine Arts	3Bu
 Museu Nacional de Belas Artes de Argel|National Museum of Fine Arts of Algiers|Nacional de Belas Artes de Argel	3Bu
 National Museum of Finland	2Bu
@@ -683,8 +683,8 @@ National Radio Museum|National Radio	3Bu
 National Rail	2M
 National Rail Museum|National Rail	3Bu
 National Railroad Museum|National Railroad	3Bu
-National Railway Museum|National Railway	2Bu
 Museu Nacional Ferroviário|National Railway Museum|Nacional Ferroviário|National Railway	3Bu
+National Railway Museum|National Railway	2Bu
 National Railway Museum, Kadugannawa	3Bu
 National Railway Museum of New Zealand	3u
 National Ranching Heritage Center	3u

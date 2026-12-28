@@ -66,9 +66,9 @@ Monte Tondu|Mont Tondu|Tondu	3m
 Tonduff	3m
 Tondu Robins A.F.C.|Tondu Robins	3Ot
 Tondym	3r
-Rio Tone|Tone River|Tone	2r
 Tone|Japanese cruiser Tone	2N
 Japanese cruiser Tone|Tone	3N
+Rio Tone|Tone River|Tone	2r
 River Tone|Tone	3r
 Tone River|Tone	3r
 Tone Aqueduct	3o
@@ -240,9 +240,9 @@ Tonquin Hill	3m
 Tons River|Tons	3r
 Tonsa	3m
 Ton Sak Yai National Park|Ton Sak Yai	3BP
+FK Tønsberg|Tønsberg	3Ot
 Tønsberg Cathedral|Tønsberg	3Bg
 MV Tønsberg|Tønsberg	3N
-FK Tønsberg|Tønsberg	3Ot
 Tönsberg	3cem
 Tønsberg canal bridge|Tønsberg canal	3Bo
 Tønsberg FK	3Ot

@@ -1,14 +1,14 @@
 Marcel Vaarmeijer	3WĴ
 Marcel Vaid	3muē
-Marcel Valk	3EF
+Marcel Valk	3EFǩ
 Marcel Vallée	3a
 Marcel Valmy	3W
 Marcel Valotaire	3W
 Marcel van Ackeren	3f
-Marcel van Buuren	3EF
+Marcel van Buuren	3EFǜǩ
 Marcel van Campen	3s
 Marcel van Cleemput	3c
-Marcel Vanco	3EF
+Marcel Vanco	3EFǢ
 Marcel Van Crombrugge	3ES
 Marcel Vandal	3d
 Marcel van Dam	3ě
@@ -17,7 +17,7 @@ Marcel Van De Keere	3EU
 Marcel van de Ketterij	3hm
 Marcel Vanden Bogaert	3EĬ
 Marcel van den Broecke	3ě
-Marcel van den Bunder	3EF
+Marcel van den Bunder	3EFǩ
 Marcel van den Dop	3p
 Marcel Van de Perre	3s
 Marcel Van Der Auwera	3E
@@ -25,10 +25,10 @@ Marcel Van Der Goten|Maurice Vandergoten	3E
 Marcel van der Heijden	3cy
 Marcel van der Linden	3ě
 Marcel van der Merwe	3E
-Marcel van der Net	3EF
+Marcel van der Net	3EFǩ
 Marcel Vandernotte	3ES
 Marcel Van der Slagmolen	3EĬ
-Marcel van der Sloot	3CEF
+Marcel van der Sloot	3CEFǩ
 Marcel van der Westen	3Eī
 Marcel van der Zwet	3m
 Marcel van de Veen	3E
@@ -45,18 +45,18 @@ Marcel van Goethem	3r
 Marcel van Ham	3E
 Marcel Van Hattem	3ĳ
 Marcel Van Heerden	3a
-Marcel van Helmond	3CEF
+Marcel van Helmond	3CEFǩ
 Marcel Van Houtte	3EĬ
 Marcel Van Jole	3ct
 Marcel Van Langenhove	3E
-Marcel van Maele	3W
+Marcel van Maele	3Wǵ
 Marcel van Meerhaeghe|Marcel Alfons Gilbert van Meerhaeghe	3ě
 Marcel Van Nieuwenborgh	3W
 Marcel van Roosmalen	3W
 Marcel Van Schil	3EĬ
 Marcel van Sleeuwen	3E
 Marcel Vanslembrouck	3W
-Marcel van 't Hek	3EF
+Marcel van 't Hek	3EFǩ
 Marcel Van Thienen	3ms
 Marcel Vanthilt	3am
 Marcel van Vliet	3EP
@@ -67,7 +67,7 @@ Marcel Vasiľ	3EF
 Marcel Vašinka	3a
 Marcel Vauloger de Beaupré	3cy
 Marcel Veenendaal	3m
-Marcel Veerman	3EF
+Marcel Veerman	3EFǩ
 Marcel Velaochaga	3p
 Marcel Vercammen	3CEFm
 Marcel Verchère	3E
@@ -83,7 +83,7 @@ Marcel Vibert	3a
 Marcel Vicaire	3ps
 Marcel Vidačić	3W
 Marcel Vigneron	3o
-Marcel Vignoli	3EF
+Marcel Vignoli	3EFǢ
 Marcel Villafranca	3E
 Marcel Violet	3EP
 Marcel Viratelle	3c
@@ -95,5 +95,6 @@ Marcel Voinea	3EĬ
 Marcel Volot	3E
 Marcel von Herrfeldt|Marcel René von Herrfeldt	3p
 Marcel Vonk	3c
-Marcel Vonlanthen	3EF
+Marcel Vonlanthen	3EFǮ
 Marcel Von Sijben De Maroije|Mathieu M. A. von Sijben de Maroye	3p
+Marcel Vos	3ǲ

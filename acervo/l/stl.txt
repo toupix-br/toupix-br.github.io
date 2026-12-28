@@ -1,6 +1,6 @@
 St Ladoca's Church, Ladock	3g
-St. Lambert	3g
 HMCS St. Lambert|St. Lambert	3N
+St. Lambert	3g
 St. Lamberti	3Bg
 St Lamberti Church|St Lamberti	3g
 St. Lambert's Cathedral|St. Lambert's	3Bg
@@ -32,11 +32,11 @@ St. Laurentiuskirche	2g
 St. Laurentius Parish	3g
 St. Laurentius und St.Vincentius	3g
 Rio São Lourenço|St. Lawrence River|São Lourenço|St. Lawrence	1r
+HMS St Lawrence|St Lawrence	3N
+USS St. Lawrence|St. Lawrence	3N
 St. Lawrence	2Bg
 St. Lawrence University|St. Lawrence	3U
 St. Lawrence Church|St. Lawrence|St.Lawrence|St Lawrence	2Bg
-HMS St Lawrence|St Lawrence	3N
-USS St. Lawrence|St. Lawrence	3N
 St. Lawrence and Elizabeth	3g
 St. Lawrence Cathedral, Duitama	3Bg
 St. Lawrence Cathedral, San Lorenzo	3Bg
@@ -107,14 +107,14 @@ St. Lorenz	3Bg
 St. Lorenz Basilica	3Bg
 St. Lorenz in Berching	3g
 MS St. Louis|St. Louis	2N
-Catedral de Nova Orleães|St. Louis Cathedral|Nova Orleães|St. Louis	2Bg
 Catedral de São Luís dos Padres Capuchinhos|St. Louis Cathedral|São Luís dos Padres Capuchinhos|St. Louis	3Bg
-C Tamandaré|USS St. Louis|St. Louis	3N
 AC St. Louis|St. Louis	3t
+SS St. Louis|St. Louis	3N
+Catedral de Nova Orleães|St. Louis Cathedral|Nova Orleães|St. Louis	2Bg
+C Tamandaré|USS St. Louis|St. Louis	3N
 USS St. Louis|St. Louis	2N
 St. Louis Cathedral|St. Louis	3Bg
 Mount St. Louis|St. Louis	3m
-SS St. Louis|St. Louis	3N
 St. Louis Church|St. Louis	3g
 St. Louis Ambush	3t
 St. Louis Bertrand Church|St. Louis Bertrand	3Bg
@@ -144,8 +144,8 @@ St. Louis Strikers	3t
 St. Louis the King Cathedral, Haifa	3Bg
 St. Lubentius, Dietkirchen	3Bg
 St. Lucas	3g
-St. Lucia F.C.|St. Lucia	2Ot
 Lake St. Lucia|St. Lucia	3L
+St. Lucia F.C.|St. Lucia	2Ot
 St. Lucia Convent	3g
 St. Lucia's Cathedral|St. Lucia's	3Bg
 St. Lucie River|St. Lucie	3r

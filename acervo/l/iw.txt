@@ -1,5 +1,5 @@
-Iwabitsu Castle|Iwabitsu	3Bk
 Mount Iwabitsu|Iwabitsu	3m
+Iwabitsu Castle|Iwabitsu	3Bk
 Iwade	3aceİń
 Iwadeyama Castle|Iwadeyama	3Bk
 Iwadono Castle|Iwadono	3Bk
@@ -53,8 +53,8 @@ Iwaniska	3ceŬ
 Iwanowice	3Bg
 Iwanuma	3acń
 Mount Iwao|Iwao	3mv
-Iwasaki Castle|Iwasaki	3Bk
 Mount Iwasaki|Iwasaki	3m
+Iwasaki Castle|Iwasaki	3Bk
 Iwasaki Art Museum|Iwasaki Art	3Bu
 Iwase River|Iwase-gawa|Iwase	3r
 Iwase	3acń
@@ -90,8 +90,8 @@ I.W. Harper	3M
 Iwierzyce	3ceŬ
 Iwkowa	3ceŬ
 Iwo	3cf
-Iwo Jima|Iō-tō	1i
 USS Iwo Jima|Iwo Jima	2N
+Iwo Jima|Iō-tō	1i
 Iwon	3acŉ
 Iwonicz-Zdrój	3ceŬ
 Iwŏn-ŭp	3ac

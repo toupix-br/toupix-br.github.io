@@ -1,7 +1,10 @@
 Juó Bananère	3qwĲ
+Juodvalkis	3ȇ
 Juom Maker Bol	3EK
+Juozaitis	3ȇ
 Juozapa Giniotienė	3W
-Juozapas Albinas Herbačiauskas	3W
+Juozapaitis	3ȇ
+Juozapas Albinas Herbačiauskas	3Wǵ
 Juozapas Algimantas Krikštopaitis|Juozas Algimantas Krikštopaitis	3c
 Juozapas Ambraziejus	3Whm
 Juozapas Čepėnas	3f
@@ -24,7 +27,7 @@ Juozas Algirdas Pilipavičius	3p
 Juozas Almis Jūragis	3W
 Juozas Ambrazevičius	3Wě
 Juozas Andriuškevičius	3W
-Juozas Andziulaitis-Kalnėnas	3WĔ
+Juozas Andziulaitis-Kalnėnas	3WĔǵ
 Juozas Angrabaitis	3W
 Juozas Aputis	3W
 Juozas Ardzijauskas	3W
@@ -82,7 +85,7 @@ Juozas Gavenauskas	3hm
 Juozas Gecevičius	3c
 Juozas Genevičius	3s
 Juozas Girnius	3f
-Juozas Glinskis	3W
+Juozas Glinskis	3Wǵ
 Juozas Grigaitis	3ĝ
 Juozas Grimskis	3m
 Juozas Gruodis	3hm
@@ -107,7 +110,7 @@ Juozas Jonikas	3hm
 Juozas Juocevičius	3EUě
 Juozas Jurgėla	3EK
 Juozas Jurginis	3ě
-Juozas Jurkūnas	3Wp
+Juozas Jurkūnas	3Wpǵ
 Juozas Juškauskas	3c
 Juozas Justinas Slavėnas	3c
 Juozas Juvencijus Mačys	3ct
@@ -169,7 +172,7 @@ Juozas Mureika	3f
 Juozas Naruševičius	3W
 Juozas Naujalis	32hm
 Juozas Neimontas	3m
-Juozas Nekrošius	3W
+Juozas Nekrošius	3Wǵ
 Juozas Olekas	3Ĕ
 Juozas Olinardas Penčyla	3p
 Juozas Pajaujis-Javis	3ě
@@ -222,10 +225,10 @@ Juozas Švedas	3hm
 Juozas Tallat-Kelpša	3hm
 Juozas Talžūnas	3hm
 Juozas Tamošaitis	3m
-Juozas Tūbelis	3ě
+Juozas Tūbelis	3ěǽ
 Juozas Tumas-Vaižgantas	3W
 Juozas Tyla	3hm
-Juozas Tysliava	3W
+Juozas Tysliava	3Wǵ
 Juozas Ūdras	3E
 Juozas Urmanavičius	3a
 Juozas Vaičekauskas	3m
@@ -241,7 +244,8 @@ Juozas Vilpišauskas	3EĬ
 Juozas Vinča	3EU
 Juozas Virbickas	3cy
 Juozas Zauka	3m
-Juozas Žebrauskas	3EF
+Juozas Zavaliauskas	3ǳ
+Juozas Žebrauskas	3EFǭǮ
 Juozas Žemaitis	3m
 Juozas Žibūda	3a
 Juozas Zikaras	3s

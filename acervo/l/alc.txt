@@ -81,8 +81,8 @@ Alcatraz Morgue	3g
 Alcaucín	3ceī
 Alcaudete	3ceī
 Alcay	3m
-Alcazaba	2Bkm
 Castelo de Tabernas|Alcazaba|Tabernas	3Bk
+Alcazaba	2Bkm
 Alcazaba de Antequera|Antequera's Alcazaba	3Bk
 Alcazaba de Baza	3k
 Alcazaba de Fiñana	3k
@@ -121,8 +121,8 @@ Alchi	3r
 USS Alchiba|Alchiba	3N
 Alcholoa	3cnŜ
 Ål Church	3Bg
-HMS Alcide|Alcide	3N
 French ship Alcide|Alcide	3N
+HMS Alcide|Alcide	3N
 Alcide	3N
 Alcide C. Horth	3N
 Estádio Alcides Santos|Alcides Santos	3E

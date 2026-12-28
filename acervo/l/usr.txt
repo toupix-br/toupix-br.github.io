@@ -1,5 +1,5 @@
-USR	3Ot
-Union Sportive Raonnaise|US Raon-l'Étape	3Ot
+USR	3Otǀ
+Union Sportive Raonnaise|US Raon-l'Étape	3Otǀ
 USRC Active	2N
 USRC Alabama	3N
 USRC Andrew Johnson	3N
@@ -62,11 +62,13 @@ USRC Wissahickon	3N
 USRC Wolcott	3N
 USRC Woodbury	3N
 USRC Yamacraw	3N
+U.S. Reipertswiller	3ǀ
 US Remchi	3t
-U.S. Revel	3Ot
+U.S. Revel	3Otǀ
+U.S. Revin	3ǀ
 Usri Falls|Usri	3BC
-US Robert	3Ot
-US Roye	3Ot
-US Roye-Noyon	3Ot
+US Robert	3Otǀ
+US Roye	3Otǀ
+US Roye-Noyon	3Otǀ
 US Rumelange	2Ot
 U.S. Russi	3OtĂ

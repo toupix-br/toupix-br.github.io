@@ -1,6 +1,6 @@
-Park University|Park	3U
-Mount Park|Park	3m
 Castelo de Park|Castle of Park|Park|Park House	3Bk
+Mount Park|Park	3m
+Park University|Park	3U
 Park Bridge|Park	3Bo
 PARK3020	3u
 Parka	3r
@@ -33,8 +33,8 @@ P-Arken	3N
 Parkent	3ac
 Parkentsoy	3r
 Mount Parker|Parker	2mv
-Parker Peak|Parker	2m
 USS Parker|Parker	3N
+Parker Peak|Parker	2m
 Parker Island|Parker	3i
 Isla Parker|Parker	3i
 Parker University|Parker	3U
@@ -100,8 +100,8 @@ Park Ridge	3cnƇƨ
 Park Rijnstroom	3o
 Park River	3cnƇ
 Park Row Building	2ABT
-Parks Peak|Parks	3m
 USS Parks|Parks	3N
+Parks Peak|Parks	3m
 Parks	3cnƇƒ
 Parks Covered Bridge|Parks Covered	3o
 Parksdale	3cnƇƓ

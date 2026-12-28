@@ -132,8 +132,8 @@ Mylla	3L
 Myllarheimen	3Bu
 Myllyjärvi	3L
 Myllykoski Church|Myllykoski	3g
-Myllypuro Church|Myllypuro	3g
 FC Myllypuro|Myllypuro	3Ot
+Myllypuro Church|Myllypuro	3g
 Myllypuro sport park	3E
 Myllysaari, Lahti	3i
 Myllysilta	3Bo
@@ -230,8 +230,8 @@ Myrhyrna	3m
 Myrina Castle|Myrina	3k
 Mýrina	3ceĵ
 Myrkavatn	3L
-HMS Myrmidon|Myrmidon	3N
 USS LST-948|USS Myrmidon|LST-948|Myrmidon	3N
+HMS Myrmidon|Myrmidon	3N
 Myrne	3ceƅ
 Myrnohrad	3ceƅ
 Myrnopillya	3ceƅ
@@ -239,8 +239,8 @@ SS Myron|Myron	3N
 Myronivka	3ceƅ
 Myrsíni	3ceĵ
 Myrskylä	3ceĭ
-HMS Myrtle|Myrtle	3N
 USS Myrtle|Myrtle	3N
+HMS Myrtle|Myrtle	3N
 Myrtle Beach Mutiny|Myrtle Beach FC|Myrtle Beach	3t
 Myrtle Beach	3cnƇ
 Myrtle Creek	3cnƇƮ
@@ -294,13 +294,13 @@ Mysovaya	3r
 Mysovoe	3ceƅ
 MyStar	3N
 MySteel Stadion	3E
-Mount Mystery|Mystery	3m
 USS Mystery|Mystery	2N
+Mount Mystery|Mystery	3m
 Complexo do Museu Nacional de Arte e Cultura do Arsenal de Mystetskyi|Mystetskyi Arsenal	2Bu
+USS Mystic|Mystic	3N
 Mystic River|Mystic	3r
 Mystic Falls|Mystic	3BC
 Mystic Mountain|Mystic	3m
-USS Mystic|Mystic	3N
 Mystic	3cnƇƕ
 Mystic Island	3cnƇƨ
 Mystic River Bascule Bridge|Mystic River Bascule	3o

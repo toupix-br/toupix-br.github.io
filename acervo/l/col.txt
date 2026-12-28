@@ -16,8 +16,8 @@ Coláiste na hÉireann/Gaelchultúr	3U
 Colakreek	3r
 Colan Church|Colan	3g
 Colandia	3N
-Ribeira de Colares|Colares River|Colares	3r
 Ilha de Colares|Colares	3I
+Ribeira de Colares|Colares River|Colares	3r
 Colares	3ceŭ
 Colasay	3csũ
 Colatina Sociedade Esportiva	3bt
@@ -29,10 +29,10 @@ Rio Colbe|Koghb|Colbe	3r
 Cölbe	3ceĤ
 Col Bechei	3m
 Colbeck Archipelago	3i
-Colbert|French cruiser Colbert	3NcnƇƭ
-Mount Colbert|Colbert	3m
-French ironclad Colbert|Colbert	3N
 USS Colbert|Colbert	3N
+Colbert|French cruiser Colbert	3NcnƇƭ
+French ironclad Colbert|Colbert	3N
+Mount Colbert|Colbert	3m
 Colbitz	3ceĤ
 Colbordolo	3ceł
 Colbún Lake|Colbún	3L
@@ -193,7 +193,7 @@ Colesberg	3cfƍ
 Coleselva	3r
 Coleshill Town F.C.|Coleshill Town	3Ot
 Coles Supermarkets	3M
-CO Les Ulis	3Ot
+CO Les Ulis	3Otǀ
 Colesville	3cnƇơ
 Coleton Fishacre	3Bu
 Colette Patera	3mv
@@ -235,11 +235,12 @@ Colinas del Sol	3cnŜ
 Parque Nacional Colinas de Margalla|Margala Hills National Park|Colinas de Margalla|Margala Hills	3BP
 Colinas de Plata	3cnŜ
 Colinas de Santa Cruz Segunda Sección	3cnŜ
+Colinas Esporte Clube	3ǂ
 Rio Calindó|Colindó River|Calindó|Colindó	3R
 Colindres	3ceī
 Coline	3m
-Colington Island|Colington	3i
 USS Colington|Colington	3N
+Colington Island|Colington	3i
 Colinton	3ceİ
 Colin Valley F.C.|Colin Valley	3Ot
 Colipa	3cnŜ
@@ -562,9 +563,9 @@ Colli di Monte Bove Castle|Colli di Monte Bove	3k
 Collie River|Collie	3r
 Mount Collie|Collie	3m
 Collie	3cċ
+USS Collier|Collier	3N
 Collier Peak|Collier	3m
 Collier Mountain|Collier	3m
-USS Collier|Collier	3N
 Collières	3r
 Collier Memorial State Park	3Bu
 Collier Range National Park|Collier Range	3BP
@@ -669,6 +670,7 @@ Coloane	2i
 Colobraro	3ceł
 Museu do Colo-Colo|Museo de Colo-Colo|Colo-Colo	3Bu
 Club Social y Deportivo Colo-Colo B|Colo-Colo B	3tĀ
+Colo Colo de Futebol e Regatas	3ǂ
 Colo-Colo women's	3t
 Cologna-Caraverio	3ceł
 Cologna Spiaggia	3ceł
@@ -927,11 +929,11 @@ Colonsay	2i
 The Colony	3cnƇ
 Colony Park F.C.|Colony Park	3Ot
 Colony Park	3cnƇƯ
-Colorado|Colorado River	1c
-Rio Colorado|Colorado River|Colorado	1crsĉ
+USS Colorado|Colorado	2N
 Deserto do Colorado|Colorado Desert|Colorado	2d
 Universidade do Colorado|University of Colorado|Colorado	2U
-USS Colorado|Colorado	2N
+Colorado|Colorado River	1c
+Rio Colorado|Colorado River|Colorado	1crsĉ
 Colorado Caieiras Futebol Clube	3bt
 Colorado Caribous	3t
 Colorado Christian University|Colorado Christian	3U
@@ -940,6 +942,7 @@ Colorado Comets	3t
 Colorado Creek	3r
 Universidade do Colorado em Boulder|University of Colorado Boulder|Colorado em Boulder	2U
 Universidade do Colorado em Denver|University of Colorado Denver|Colorado em Denver	2U
+Colorado Esporte Clube	3ǃ
 Colorado Foxes	3t
 Colorado Governor's Mansion	3u
 Colorado History Museum|Colorado History	3u
@@ -983,9 +986,9 @@ French ship Colosse|Colosse	3N
 Colosseum Mountain|Colosseum	3m
 Mount Colosseum National Park|Colosseum National Park|Mount Colosseum	3BP
 Colosseum Ridge	3m
+USS Colossus|Colossus	3N
 HMS Colossus|Colossus	2N
 Colossus Bridge|Colossus	3Bo
-USS Colossus|Colossus	3N
 Colostre	3r
 Colotenango	3cĶ
 Colotepec	3cnŜ
@@ -1045,11 +1048,11 @@ Colugna	3ceł
 Columba	3N
 Columban College	3U
 Columbarium	3BT
+USS Columbia|Columbia	2N
 Universidade Columbia|Columbia University|Columbia	1U
 Rio Columbia|Columbia River|Columbia	1r
 Monte Columbia|Mount Columbia|Columbia	2m
 Lago Columbia|Columbia Lake|Columbia	2L
-USS Columbia|Columbia	2N
 Mount Columbia|Columbia	3m
 Columbia Island|Columbia	3i
 Columbia Peak|Columbia	3m
@@ -1089,8 +1092,8 @@ Columbia Slough	3r
 Templo de Colúmbia|Columbia South Carolina Temple	3g
 Columbia Star	3N
 Columbia–Wrightsville Bridge|Columbia–Wrightsville	3Bo
-HMS Columbine|Columbine	3N
 USS Columbine|Columbine	3N
+HMS Columbine|Columbine	3N
 Columbine	3cnƇ
 Columbine Cascade	3C
 Columbine Valley	3cnƇƔ

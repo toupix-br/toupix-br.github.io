@@ -2102,8 +2102,8 @@ Ilhas Pratas|Pratas Islands|Pratas	2i
 Ilha Spruce|Spruce Island|Spruce	3i
 Ilhas Raja Ampat|Raja Ampat Islands|Raja Ampat	2i
 Ilhas Reef|Reef Islands|Reef	3i
-Ilhas Salomão|Solomon Islands|Salomão|Solomon	1i
 Arquipélago das Ilhas Salomão|Solomon Islands|Ilhas Salomão|Solomon	2i
+Ilhas Salomão|Solomon Islands|Salomão|Solomon	1i
 Ilhas Samoa|Samoan Islands|Samoa|Samoan	1i
 Ilhas Santo Inácio|Santo Inácio	3I
 Ilhas Sawabi|Seven Brothers|Sawabi	3i

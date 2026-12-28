@@ -7,8 +7,8 @@ Briançon	3ceĮ
 Brian Head	3m
 Briante	3r
 Briar	3cnƇƲ
-Briar Cliff University|Briar Cliff	3U
 USS Briarcliff|Briarcliff	3N
+Briar Cliff University|Briar Cliff	3U
 Briarcliff	3cnƇƲ
 Briarcliff Manor	3cnƇƫ
 Briare	3ceĮ
@@ -66,8 +66,8 @@ Brico Dépôt	3M
 Bricomarché	3M
 Bricquebec	3ceĮ
 Bricy	3ceĮ
-Cataratas Bridal Veil|Bridal Veil Falls|Bridal Veil	3BC
 Bridal Veil Falls|Bridal Veil|Voile de la Mariée|Bridalveil	1BC
+Cataratas Bridal Veil|Bridal Veil Falls|Bridal Veil	3BC
 Bridalveil Fall	2BC
 Bride	3ce
 Bridel	3ce
@@ -881,8 +881,8 @@ Brighouse Bridge|Brighouse	3Bo
 Brighouse	3ceİ
 Brighouse Town F.C.|Brighouse Town	3Otā
 Brighstone	3ceİ
-Castelo de Bright|Bright Castle|Bright	3Bk
 USS Bright|Bright	3N
+Castelo de Bright|Bright Castle|Bright	3Bk
 Bright	3cnċƇƜ
 Bright Angel Suspension Bridge|Silver Bridge|Bright Angel Suspension|Silver	3Bo
 BrightDrop	3M
@@ -890,8 +890,8 @@ Bright Horizons	3M
 Brightlingsea	3ceİ
 Brightlingsea Regent F.C.|Brightlingsea Regent	3Otā
 Brightman Street Bridge|Brightman Street	3o
-HMS Brighton|Brighton	3N
 SS Brighton|Brighton	3N
+HMS Brighton|Brighton	3N
 Brighton	1nƇƐƛƢƱ
 Brighton Beach	3cnƇ
 Falmer Stadium|Brighton Community Stadium|Falmer|Brighton Community	2E
@@ -945,15 +945,15 @@ Brikettfabrik Louise	3u
 Brilhante River	3R
 USS Brill|Brill	3N
 Brill	3ceİ
-Brillant	3N
 French ship Brillant|Brillant	3N
+Brillant	3N
 Brillante	3N
 Brillante Virtuoso	3N
 Brilliance	3M
 MS Brilliance of the Seas|Brilliance of the Seas	2N
+USS Brilliant|Brilliant	3N
 F Dodsworth|HMS Brilliant|Brilliant	3N
 HMS Brilliant|Brilliant	2N
-USS Brilliant|Brilliant	3N
 Brilliant	2NcnƇƬ
 Brilliant Branch Railroad Bridge|Brilliant Branch Railroad	3o
 Brilliant Suspension Bridge|Brilliant Suspension	3o
@@ -997,7 +997,7 @@ USS Brinkley Bass|Brinkley Bass	3N
 Brinklow Castle|Brinklow	3Bk
 Brinklow	3ceİ
 Brinkmann	3csĉ
-Brinkumer Sportverein von 1924 e. V.|Brinkumer SV	3Ot
+Brinkumer Sportverein von 1924 e. V.|Brinkumer SV	3Otǀ
 Brinon-sur-Sauldre	3ceĮ
 Museu do Brinquedo Português|Brinquedo Português	3u
 Museu de Brinquedos e Autómatos|Museum of Toys and Automata|Brinquedos e Autómatos	2Bu
@@ -1027,9 +1027,9 @@ Mount Bris|Bris	3m
 Brisas Barra de Suchiate	3cnŜ
 Brisas del Carrizal	3cnŜ
 Brisas de Zicatela	3cnŜ
+SS Brisbane|Brisbane	3N
 Brisbane River|Brisbane	2r
 HMAS Brisbane|Brisbane	2N
-SS Brisbane|Brisbane	3N
 Brisbane	1nƇƓ
 Templo de Brisbane|Brisbane Australia Temple	3Bg
 Brisbane Central Technical College	3U
@@ -1053,10 +1053,10 @@ Briseñas de Matamoros	3cnŜ
 Brish	3r
 Brisi	3m
 Brisighella	3ceł
+USS Brisk|Brisk	3N
 HMS Brisk|Brisk	3N
 Brisk Island|Brisk	3i
 Brisk	3M
-USS Brisk|Brisk	3N
 Brislach	3ceĚ
 Brislington F.C.|Brislington	3Ot
 Brislington, Parramatta	3Bu
@@ -1077,12 +1077,12 @@ Bristenstock	3m
 USS Brister|Brister	3N
 Břístevská hůra u Starého Vestce	3m
 Bristly Peaks	3m
+USS Bristol|Bristol	3N
+Ilha Bristol|Bristol Island|Bristol	2i
 Universidade de Bristol|University of Bristol|Bristol	1U
 Catedral de Bristol|Bristol Cathedral|Bristol	2Bg
-Ilha Bristol|Bristol Island|Bristol	2i
 HMS Bristol|Bristol	2N
 Castelo de Bristol|Bristol Castle|Bristol	3Bk
-USS Bristol|Bristol	3N
 Bristol Lake|Bristol	3L
 Bristol Bridge|Bristol	3Bo
 Bristol	1ƇƖƜƯƶ
@@ -1103,28 +1103,28 @@ Briston	3ce
 Bristow Island|Bristow	3i
 Bristow	3cnƇƭ
 River Brit|Brit	3r
-Brita|BRITA SE	3M
 SS Brita|Brita	3N
+Brita|BRITA SE	3M
 BRITA-Arena	2E
 Britam Tower	3ABT
 Universidade Britânica do Egito|British University in Egypt|Britânica do Egito	3U
 Ilhas Britânicas|British Isles|Britânicas	1i
-Britannia Stadium|Britannia	1E
-Ponte Britannia|Britannia Bridge|Britannia	2Bo
+USS Britannia|Britannia	3N
 RMS Britannia|Britannia	2N
+Ponte Britannia|Britannia Bridge|Britannia	2Bo
+SS Britannia|Britannia	3N
+Britannia Stadium|Britannia	1E
 HMS Britannia|Britannia	2N
 MV Britannia|Britannia	3N
 Mount Britannia|Britannia	3m
-SS Britannia|Britannia	3N
 Britannia University|Britannia	3U
-USS Britannia|Britannia	3N
 Britannia Athletic Club	3bt
-Britannia Posen	3Ot
+Britannia Posen	3Otǀ
 Britannia Royal Naval College	3U
 Britannia Seaways	3N
 Football Club Britannia XI|FC Britannia XI|Britannia XI	3Otā
-MV Britannic|Britannic	2N
 SS Britannic|Britannic	3N
+MV Britannic|Britannic	2N
 Britay	3r
 Mount Britaya or Dubrovka|Britaya or Dubrovka	3m
 British Airways F.C.|British Airways	3Ot
@@ -1163,7 +1163,7 @@ HMS Briton|Briton	3N
 Briton Ferry	3ceİ
 Briton Ferry Llansawel A.F.C.|Briton Ferry Llansawel	3Otā
 Briton Ferry Llansawel A.F.C. Ladies	3Ot
-Brito Sport Clube|Brito S.C.	3Ot
+Brito Sport Clube|Brito S.C.	3Otǁ
 Brits	3cf
 Britt Peak|Britt	3m
 Britt	3cnƇƙ

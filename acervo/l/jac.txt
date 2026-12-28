@@ -15,7 +15,7 @@ Jacareacanga	3c
 Praia fluvial do Jacaré|Jacaré beach|fluvial do Jacaré	3p
 Rio Jacarecica|Jacarecica River|Jacarecica	3R
 Jacarecica do Sul|Praia de Jacarecica do Sul	3p
-Jacareí Atlético Clube	3bt
+Jacareí Atlético Clube	3btǃ
 Rio Jacaré|Jacaré River	2R
 Jacaré River	2R
 Ilha Jacaretinga|Jacaretinga	3I
@@ -68,8 +68,8 @@ Jacinto City	3cnƇƲ
 Jaciobá Atlético Clube	3bt
 Rio Jaci Paraná|Jaciparaná River|Jaci Paraná	3R
 Ilha Jaciretá|Yacyretá Island|Jaciretá|Yacyretá	3i
-Ilha Jacitara|Jacitara	3I
 Ilha do Jacitara|Jacitara	3I
+Ilha Jacitara|Jacitara	3I
 USS Jack|Jack	3N
 Jack Mountain|Jack	3m
 River Jack|Jack	3r
@@ -108,12 +108,12 @@ Jacks Fork	3r
 Jack Shark Lake|Jack Shark	3L
 Jacks Knob	3m
 Jacks Mountain Covered Bridge|Jacks Mountain Covered	3o
-Ilha Jackson|Jackson Island|Jackson	2i
 Monte Jackson|Mount Jackson|Jackson	2m
+Mount Jackson|Jackson	2cmnƇƴ
+Ilha Jackson|Jackson Island|Jackson	2i
 Jackson Lake|Jackson	3L
 Jackson River|Jackson	3r
 USS Jackson|Jackson	3N
-Mount Jackson|Jackson	2cmnƇƴ
 Jackson Peak|Jackson	3m
 Jackson Island|Jackson	3i
 Jackson Volcano|Jackson	3mv
@@ -171,7 +171,7 @@ Jacobibrug	3o
 Jacobikerk	3Bg
 Jacobikerk, Uithuizen	3g
 Jacobikirche	3g
-Jacobinense Esporte Clube	3bt
+Jacobinense Esporte Clube	3btǂ
 USS Jacob Jones|Jacob Jones	2N
 Jacob K. Javits Federal Building	3ABT
 Jacob Meindert	3N
@@ -203,8 +203,8 @@ Jacqueline Kennedy Onassis Reservoir	3L
 Ilha Jacquemart|Jacquemart Island|Jacquemart	3i
 Museu Jacquemart-André|Musée Jacquemart-André|Jacquemart-André	2Bu
 Jacquemart tower	3BT
-Ponte Jacques-Cartier|Jacques Cartier Bridge|Jacques-Cartier	3Bo
 French ship Jacques Cartier|Jacques Cartier	3N
+Ponte Jacques-Cartier|Jacques Cartier Bridge|Jacques-Cartier	3Bo
 Jacques Cousteau Island|Jacques Cousteau	3i
 Jacques-Lemans-Arena	3E
 Jacques Marchais Museum of Tibetan Art	3Bu

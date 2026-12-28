@@ -23,9 +23,9 @@ Nicolae Bănicioiu	3Ĕ
 Nicolae Bărbășescu	3E
 Nicolae Barbelian	3a
 Nicolae Bărbuță	3EV
-Nicolae Batzaria|Nicolae Constantin Batzaria	3WĴ
+Nicolae Batzaria|Nicolae Constantin Batzaria	3WĴǵ
 Nicolae Bejenaru	3E
-Nicolae Beldiceanu	3W
+Nicolae Beldiceanu	3Wǵ
 Nicolae Beloiu	3m
 Nicolae Berechet	3EU
 Nicolae Bikfalvi	3p
@@ -58,7 +58,7 @@ Nicolae Campo	3EF
 Nicolae Carandino	3W
 Nicolae Caranfil	3E
 Nicolae Carata	3EU
-Nicolae Caratană	3W
+Nicolae Caratană	3Wǵ
 Nicolae C. Ariton	3W
 Nicolae Carnat	3EF
 Nicolae Cartojan	3Wě
@@ -68,7 +68,7 @@ Nicolae Cernescu	3c
 Nicolae Chicomban	3EĬ
 Nicolae Chirilovici	3p
 Nicolae Ciorănescu	3ct
-Nicolae Ciucă	2ĝ
+Nicolae Ciucă	2ĝǺ
 Nicolae Ciupercă	3ĝ
 Nicolae Coande	3W
 Nicolae Coculescu	3ct
@@ -91,13 +91,13 @@ Nicolae Croitoru	3C
 Nicolae Cseh	3EF
 Nicolae Cucu	3r
 Neculai Culianu|Nicolae Culianu	3ct
-Nicolae Dabija	3Wĝ
+Nicolae Dabija	3Wĝǵ
 Nicolae Dan Cristescu|Nicolaie Cristescu	3ct
 Nicolae Dărăscu	3p
 Nicolae Darie	3a
 Nicolae Dașcovici	3Wě
 Nicolae David	3EF
-Nicolae Davidescu	3W
+Nicolae Davidescu	3Wǵ
 Nicolae Deleanu	3W
 Nicolae Densusianu	3ě
 Nicolae Diaconu	3E
@@ -105,7 +105,7 @@ Nicolae Marius Dică|Nicolae Dică	2C
 Nicolae Dinculeanu	3ct
 Nicolae Diță	3EF
 Nicolae Dobrescu	3ě
-Nicolae Dobrin	2CEF
+Nicolae Dobrin	2CEFǯ
 Nicolae Docan	3ě
 Nicolae Donici	3c
 Nicolae Dragoș	3W
@@ -126,10 +126,10 @@ Nicolae Frolov	3c
 Nicolae Furdui Iancu	3m
 Nicolae Gabrielescu	3r
 Nicolae Gaiduc	3E
-Nicolae Gane	3W
+Nicolae Gane	3Wǵ
 Nicolae Gărbălău	3c
 Nicolae Gărdescu	3a
-Nicolae Georgescu	3EF
+Nicolae Georgescu	3EFǯ
 Nicolae Gh. Lupu|Nicolae Gheorghe Lupu	3Ĕ
 Nicolae Ghika-Budești|Nicolae Ghica-Budești	3r
 Nicolae Ghiță	3E
@@ -139,10 +139,10 @@ Nicolae Glib	3m
 Nicolae Golescu	3ĝ
 Nicolae Gorgorin	3EF
 Nicolae Gostar	3c
-Nicolae G. Rădulescu-Niger	3W
+Nicolae G. Rădulescu-Niger	3Wǵ
 Nicolae Grant	3p
 Nicolae Gribincea	3m
-Nicolae Grigore	3CEF
+Nicolae Grigore	3CEFǯ
 Nicolae Grigorescu	2p
 Nicolae Grimani	3p
 Nicolae Gropeanu	3p
@@ -152,7 +152,7 @@ Nicolae Gumalic	3p
 Nicolae Guță	3mĒ
 Nicolae Herlea	3Om
 Nicolae Hondru	3cy
-Nicolae Hönigsberg	3EF
+Nicolae Hönigsberg	3EFǯ
 Nicolae Hortolomei	3Ĕ
 Nicolae Hurduc	3c
 Nicolae Ilea	3EF
@@ -163,7 +163,7 @@ Nicolae Ionescu	3EF
 Nicolae Ionescu-Pallas	3c
 Nicolae Ioniță	3EF
 Nicolae Tapu|Nicolae Ion Tapu	3EĬ
-Nicolae Iorga	2WfěĴ
+Nicolae Iorga	2WfěĴǵǽ
 Nicolae Iorgu	3E
 Nicolae I. Ottescu	3W
 Nicolae Irimie	3p
@@ -171,18 +171,18 @@ Nicolae Istrate	3Eī
 Nicolae Istrati	3W
 Nicolae Iuga	3Wf
 Nicolae Ivan	3CEFN
-Nicolae Josan	3EF
+Nicolae Josan	3EFǯ
 Nicolae Juravschi	3E
 Nicolae Kalinderu	3Ĕ
 Nicolae Kirculescu	3m
-Nicolae Labiș	3W
+Nicolae Labiș	3Wǵ
 Nicolae Leahu	3W
 Nicolae Leon	3cyĔ
 Nicolae Leonard	3OmĒ
 Nicolae Linca	3EU
 Nicolae Lupu|Nicolae L. Lupu	3cĔě
 Nicolae Lungu	3hm
-Nicolae Lupescu	3CEF
+Nicolae Lupescu	3CEFǭ
 Nicolae Macovei	3Eī
 Nicolae Malaxa	3Ğ
 Nicolae Mandrîcenco	3CEF
@@ -199,7 +199,7 @@ Nicolae Martinescu	3E
 Nicolae Massim	3a
 Nicolae Mavros	3c
 Nicolae Mazarini	3ĝ
-Nicolae M. Condiescu	3Wĝ
+Nicolae M. Condiescu	3Wĝǵ
 Nicola Emery	3f
 Nicolae Mihăescu-Nigrim	3W
 Nicolae Mihai	3EFW
@@ -210,7 +210,7 @@ Nicolae Milescu	2Qcfě
 Nicolae Milinceanu	3EF
 Nicolae Minovici	3Ĕ
 Nicolae Mișu	3ET
-Nicolae Mitea	3EF
+Nicolae Mitea	3EFǜ
 Nicolae Mitrofan	3E
 Nicolae Mladin	3W
 Nicola Emmanuelle	3mĀ
@@ -236,7 +236,7 @@ Nicolae Nemerenco	3EF
 Nicolae Nenciulescu	3r
 Nicolae Nere	3E
 Nicolae Nica	3s
-Nicolae Nicoleanu	3W
+Nicolae Nicoleanu	3Wǵ
 Nicolae Niculescu-Bela	3m
 Nicolae Nițescu	3m
 Nicolae Niţu	3E
@@ -264,11 +264,11 @@ Nicolae Paul Mihail	3W
 Nicolae Păun	3EF
 Nicolae Pavlenco	3Eī
 Nicolae Pertea	3E
-Nicolae Pescaru	3CEF
+Nicolae Pescaru	3CEFǯ
 Nicolae Petra	3p
 Nicolae Petrașcu	3W
 Nicolae Petrescu	3CEFWfě
-Nicolae Petrescu-Comnen	3Wě
+Nicolae Petrescu-Comnen	3Wěǵ
 Nicolae Petrescu Redi	3W
 Nicolae Petrică	3ĝ
 Nicolae Picu	3m
@@ -287,12 +287,12 @@ Nicolae Prelipceanu	3W
 Nicolae Proca	3EF
 Nicolae Puiu	3EU
 Nicolae Răcean	3E
-Nicolae Rădescu	2ĝ
+Nicolae Rădescu	2ĝǽ
 Nicolae Rădulescu	3r
 Nicolae Rainea	3EF
 Nicolae Rascanescu	3Eī
 Nicola Ercolani	3E
-Nicola Ercolino	3EF
+Nicola Ercolino	3EFǬ
 Nicolae Reuter	3CEF
 Nicolae Robu	3c
 Nicolae Roman	3EF
@@ -309,11 +309,12 @@ Nicolaes Anthonis Flinck|Nicolaes Anthoni Flinck	3p
 Nicolae Săulescu	3cy
 Nicolae Sava	3W
 Nicolaes Pieterszoon Berchem|Nicolaes Berchem	2p
-Nicolaes Borremans	3W
+Nicolaes Borremans	3Wǵ
 Nicolaes Cave	3p
 Nicolae Schelitti	3W
 Nicolaes Cornelisz. Witsen|Nicolaes Witsen	2W
 Nicolaes Craen	3m
+Nicolaescu	3ȇ
 Nicolae Scurtescu	3W
 Nicolaes de Bruyn	3p
 Nicolaes de Clerck	3W
@@ -332,7 +333,7 @@ Nicolaes Gillis	3p
 Nicolaes Hals	3p
 Nicolaes Hooft	3p
 Nicolae Simache	3ě
-Nicolae Simatoc	3CEFĥ
+Nicolae Simatoc	3CEFĥǗǯ
 Nicolae Simion	3ES
 Nicolae Simionenco	3E
 Nicolae Simionescu	3Ĕ
@@ -363,7 +364,7 @@ Nicolae Stoenescu	3EU
 Nicolae Stoian	3EU
 Nicolae Stoicescu	3ě
 Nicolae Stoie	3W
-Nicolae Stroe	3adm
+Nicolae Stroe	3admǳ
 Nicolae Stroescu Stînișoară	3Wf
 Nicolaes Tulp	2cyĔ
 Nicolae Sulac	3m
@@ -401,7 +402,8 @@ Nicolae Terente	3E
 Nicolae Testemițanu	3Ĕ
 Nicolae Tic	3W
 Nicolae Țicu	3E
-Nicolae Tilihoi	3CEF
+Nicolae Tilihoi	3CEFǭ
+Nicolae Timofti	2Ǻ
 Nicolae Țincu	3Wp
 Nicolae Tomazoglu	3a
 Nicolae Țone	3W
@@ -416,15 +418,15 @@ Nicolae Urdareanu	3m
 Nicolae Urs	3a
 Nicolae Ursu	3m
 Nicolae Ursulescu	3c
-Nicolae Văcărescu	3W
-Nicolae Văcăroiu	2ě
+Nicolae Văcărescu	3Wǵ
+Nicolae Văcăroiu	2ěǽ
 Nicola Evans	1E
 Nicolae Vasile	3EFc
 Nicolae Vasilescu	3EĬ
 Nicolae Vasilescu-Karpen	3c
 Nicolae Vătafu	3EF
 Nicolae Velea	3W
-Nicolae Velo	3W
+Nicolae Velo	3Wǵ
 Nicolae Veniaș	3a
 Nicolae Vereș	3E
 Nicolae Vermont	3p

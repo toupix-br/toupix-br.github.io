@@ -191,8 +191,8 @@ Lucan Bridge|Lucan	3Bo
 Lucan	3cenĖ
 Lucanas	3csũ
 Lučani	3ceű
-Monte Lucania|Mount Lucania|Lucania	2m
 RMS Lucania|Lucania	3N
+Monte Lucania|Mount Lucania|Lucania	2m
 Ponte Lucano|Lucano	3Bo
 Lúčanský vodopád	3BC
 Lucan United F.C.|Lucan United	3t
@@ -479,7 +479,7 @@ Palácio de Ludwigsburg|Ludwigsburg Palace|Ludwigsburg	2Bk
 Ludwigsburg Museum|Ludwigsburg	3u
 Ludwigsburg University of Education|Pädagogische Hochschule Ludwigsburg	3U
 Ludwigsfelde	3ceĤ
-Ludwigsfelder FC|Ludwigsfelder	3Ot
+Ludwigsfelder FC|Ludwigsfelder	3Otǀ
 Ludwigshafen am Rhein	3N
 Ludwigshofer See	3L
 Ludwigshöhe	3m
@@ -852,13 +852,13 @@ Lukva River|Lukva	3r
 Lukyokhan	3r
 Luky-Yakha	3r
 Luleälven|Lule River|Lule	2r
-Catedral de Luleå|Luleå Cathedral|Luleå	2Bg
 Arquipélago de Luleå|Luleå archipelago|Luleå	3i
+Catedral de Luleå|Luleå Cathedral|Luleå	2Bg
 Luleå SK	3Ot
 Universidade Técnica de Luleå|Luleå University of Technology|Técnica de Luleå	2U
 Lüleburgaz	3a
 Lüleburgaz 39 Spor	3t
-Lüleburgazspor	3t
+Lüleburgazspor	3tǁ
 Lulindi	3cfƄ
 Luling	3cnƇƟƲ
 Luliqucha	3m
@@ -1084,8 +1084,8 @@ French ship Lune|Lune	3N
 Lune Aqueduct	3Bo
 Lüneburg	3cek
 Lüneburger Museum|Lüneburger	3u
-Lüneburger SK	3Ot
-Lüneburger SK Hansa	3Ot
+Lüneburger SK	3Otǀ
+Lüneburger SK Hansa	3Otǀ
 Lüneburg Kalkberg	3m
 Lüneburg Water Tower	3BT
 Lunec	3acŪ
@@ -1098,14 +1098,14 @@ Lunenburg	2cnĖƇƠƴ
 Lunenburgh River|Lunenburgh	3r
 Luneray	3ceĮ
 Lünersee	2L
-Lüner SV	3Ot
+Lüner SV	3Otǀ
 Lunery	3ceĮ
 Lunestedt	3ceĤ
 Lunetta-Frassino	3ceł
 Lunette Peak|Lunette	3m
 Lunéville	3ceĮ
-Lunga	2ceirŰ
 Rio Lunga|Lunga River|Lunga	3r
+Lunga	2ceirŰ
 Lungani	3ceŰ
 Lungaog	3acŪ
 USS Lunga Point|Lunga Point	3N
@@ -1284,7 +1284,7 @@ Lupi Viejo	3acŪ
 Łupkowa	3m
 Lupo	3NacŪ
 Lupoglav	3ceĹ
-Lupo Martini Wolfsburg	3Ot
+Lupo Martini Wolfsburg	3Otǀ
 Lupon	3acŪ
 Lupova	3r
 Luppayyogan	3r
@@ -1404,14 +1404,15 @@ Lusik Aguletsi House Museum|Lusik Aguletsi House	3u
 Lusine Zakaryan House-Museum	3Bu
 Ponte Lusitânia|Lusitania Bridge	3Bo
 Lusitânia Expresso	3N
-Lusitânia Futebol Clube Lourosa|Lusitânia F.C.	3Ot
-Lusitânia Sport Club	3bt
+Lusitânia Futebol Clube Lourosa|Lusitânia F.C.	3Otǁ
+Lusitânia Sport Club	3btǃ
 Lusitano F.C.	3t
-Lusitano Futebol Clube de Vildemoinhos|Lusitano FCV	3Ot
-Lusitano Futebol Clube	3Ot
-Lusitano Ginásio Clube|Lusitano G.C.	3Ot
-Lusitano Ginásio Clube Moncarapachense|L.G.C. Moncarapachense	3Ot
+Lusitano Futebol Clube de Vildemoinhos|Lusitano FCV	3Otǁ
+Lusitano Futebol Clube	3Otǁ
+Lusitano Ginásio Clube|Lusitano G.C.	3Otǁ
+Lusitano Ginásio Clube Moncarapachense|L.G.C. Moncarapachense	3Otǁ
 Futebol Clube Lusitanos|FC Lusitanos|Lusitanos	2O
+Os Lusitanos Futebol Clube Santa Cruz	3ǁ
 Lusk	3cenĽƇ
 Lusnaler	3m
 Universidade Lusófona de Humanidades e Tecnologias|Universidade Lusófona|Lusófona de Humanidades e Tecnologias	3U
@@ -1419,7 +1420,7 @@ Universidade Lusófona do Porto|Lusófona do Porto	3U
 Lusong Bridge|Lusong	3o
 Lusong	3acŪ
 Luson - Luesen	3ceł
-Luso Sporting Club	3bt
+Luso Sporting Club	3btǂ
 Lušperk Castle|Lušperk	3k
 Lussa	3r
 Lussac	3ceĮ
@@ -1834,8 +1835,8 @@ Lužná u Rakovníka Railway Museum|Lužná u Rakovníka Railway	3Bu
 Lužnice|Lainsitz	2Nr
 Lužný most	3Bo
 Luzoga	3r
-USS Luzon|Luzon	3N
 Spanish cruiser Isla de Luzon|Isla de Luzon|Luzon	3N
+USS Luzon|Luzon	3N
 Luzón	3aceīŪ
 Luz-Saint-Sauveur	3ceĮ
 Luzu TV	3M

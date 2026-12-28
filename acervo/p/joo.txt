@@ -1,4 +1,4 @@
-Joo	3amĒ
+Joo	3amĒȇ
 Joo Ah-min	3am
 JooBin	3m
 Joo Boo Jin	3a
@@ -11,14 +11,14 @@ Joo Cheon-hui	3E
 Jō Oda	3s
 Joo Da-eyeong	3EĬ
 Joo Dae-young	3EĬ
-Joo Dai-min	3EF
+Joo Dai-min	3EFǬ
 Joo Da-young|Ju Da-yeong	3a
 JooE	3mĒ
-Joo Eo-jin	3a
+Joo Eo-jin	3aǴ
 Joof Alasan	3EK
 Joo Gong-sam	3W
-Joo Hae-eun	3a
-Joo Han-sung	3EF
+Joo Hae-eun	3aǴ
+Joo Han-sung	3EFǬ
 Joohd Xazhr	3am
 Joo Hee	3a
 Joo Hee-jae	3a
@@ -26,31 +26,31 @@ Joo Hee-joong	3a
 Joo Hee-Jung	3EK
 Jooheon|Lee Jooheon	3mĒ
 Joohong Jung	3a
-Joo Hwi-min	3EF
+Joo Hwi-min	3EFǬ
 Joo Hyeongwon	3E
-Joo Hyeon-woo	3EF
+Joo Hyeon-woo	3EFǬ
 Joo Hye-Won	3E
 Joo Hyo-man	3a
 Joo Hyong-jun	3E
 Joo Hyo-sang	3EĮ
 Joo Hyun	3a
 Joo Hyun-hee	3E
-Joo Hyun-ho	3EF
-Joo Hyun-jae	3EF
-Joo Hyun-jin	3EFg
+Joo Hyun-ho	3EFǬ
+Joo Hyun-jae	3EFǬ
+Joo Hyun-jin	3EFgǬ
 Joo Hyun-jung	2E
 Joohyun Kim	3s
 Joo Hyun-Mi	3m
 Joo Hyun-myeong	3Eī
 Joo Hyun-sang	3EĮ
-Joo Hyun-seong	3EF
+Joo Hyun-seong	3EFǬ
 Joo Hyun-wook	3EĬ
 Joo Hyun-young	3am
-Joo Ik-seong	3EF
-Joo Il-tae	3EF
+Joo Ik-seong	3EFǬ
+Joo Il-tae	3EFǬ
 Joo In-young	3a
-Joo Jae-duk	3EFg
-Joo Jae-hyun	3EF
+Joo Jae-duk	3EFgǬ
+Joo Jae-hyun	3EFǬ
 Joo Jeong-hun	3E
 Jooji Hato	3ĳ
 Joo Jin-hak	3EF
@@ -58,25 +58,27 @@ Joo Jin-mo	3a
 Joo Jin-woo	3am
 Joo Jong-hyuk	3a
 Joo Kang-eun	3EĬ
-Joo Ki-hwan	3EF
+Joo Ki-hwan	3EFǬ
 Joo Kraus	3mĀ
 Jooks	3m
+Jooksik	3ȇ
 jookTo	3į
 Jook Walraven	3c
 Jool	3į
 Joo-Lae Cho	3cy
-Þjóðólfr Arnórsson	3W
-Thjodolf de Hvinir|Þjóðólfr of Hvinir	3W
+Þjóðólfr Arnórsson	3Wǵ
+Thjodolf de Hvinir|Þjóðólfr of Hvinir	3Wǵ
+Þjóðólfur	3ȏ
 Joolie Wood	3m
 Jô Oliveira|Josimar Fernandes de Oliveira	1wĳ
 Jools Holland	2mĨ
-Jools Topp	3m
+Jools Topp	3mǳ
 Jools Walker	3EW
-Joolz Denby	3W
+Joolz Denby	3Wǵ
 Jo O'Meara	3m
 Joo Min-hee	3mĒ
 Joo Min-Jin	3Ea
-Joo Min-kyu	3EF
+Joo Min-kyu	3EFǬǯ
 Joo Min-kyung	3a
 Joo Min Soo	3a
 Joo Mi-seong	3m
@@ -117,10 +119,11 @@ Joona Monto	3E
 Joona Mourujärvi	3E
 Joona Mutka	3E
 Joona Pettersson	3d
-Joona Puhakka	3E
+Joona Puhakka	3Eǲ
 Joona Rahikka	3EF
 Joona Rantala	3E
 Joona Riekkinen	3E
+Joonas	3ȇ
 Joona Saarelainen	3E
 Joonas Ahonen	3mĨ
 Joonas Alanne	3E
@@ -204,7 +207,7 @@ Joonas Naskali	3m
 Joonas Nättinen	3E
 Joonas Neuvonen	3d
 Joonas Niemelä	3E
-Joonas Nordman	3a
+Joonas Nordman	3aǳ
 Joonas Oden	3E
 Joonas Olkkonen	3E
 Joona Sotala	3į
@@ -213,6 +216,7 @@ Joonas Paqvalin	3E
 Joonas Parkkonen	3mu
 Joonas Pennanen	3EF
 Joonas Pentti	3EK
+Joonas Pesonen	3ǲ
 Joonas Petäjäniemi	3ES
 Joonas-Petteri Nieminen	3a
 Joonas Peuhkuri	3E
@@ -240,7 +244,7 @@ Joonas Soila	3E
 Joonas Soomre	3EF
 Joonas Sundman	3EF
 Joonas Suotamo	2EKa
-Joonas Tamm	3EF
+Joonas Tamm	3EFǭ
 Joonas Tanninen	3EK
 Joonas Toivanen	3E
 Joonas Tolvanen	3W
@@ -260,7 +264,7 @@ Joona Tena	3admē
 Joonathan Kettunen	3am
 Joona Tiainen	3EFg
 Joona Toivanen	3mĨ
-Joona Toivio	2EF
+Joona Toivio	2EFǭ
 Joona Tolvanen	3E
 Joona Veteli	3EF
 Joona-Ville Heinä	3Eī
@@ -270,7 +274,7 @@ Joon Chun Kim	3E
 Jo Onderstall	3cly
 Joone	3ēĞ
 Joone Dankou	3a
-Joonee Gamboa	3a
+Joonee Gamboa	3aǳ
 Joongbae Jee	3hm
 Joong-Ki Park	3cy
 Joongku Lee	3cy
@@ -295,54 +299,54 @@ Joop Atsma	3EĬ
 Joop Ayal	3m
 Joop Bakker	3EĮ
 Joop Beljon	3s
-Joop Böckling	3EF
+Joop Böckling	3EFǩ
 Joop Boerstoel	3hm
 Joop Bohncke	3p
-Joop Boltendal	3EF
+Joop Boltendal	3EFǩ
 Joop Bonnemaijers	3W
-Joop Boomsma	3W
-Joop Boutmy	3EF
+Joop Boomsma	3Wǵ
+Joop Boutmy	3EFǩǬǯ
 Joop Braakhekke	3Wo
-Joop Brand	3CEF
+Joop Brand	3CEFǩ
 Joop Brans	3ps
-Joop Burgers	3CEF
-Joop Butter	3EF
+Joop Burgers	3CEFǩ
+Joop Butter	3EFǜǩ
 Joop Cabout	3E
-Joop Campioni	3EF
+Joop Campioni	3EFǩ
 Joop Captein	3EĬ
 Joop Carp|Johan Carp	3E
-Joop Castenmiller	3EF
+Joop Castenmiller	3EFǩ
 Joop Celis	3mĨ
-Joop Daniëls	3EF
+Joop Daniëls	3EFǩ
 Joop de Blaauw	3s
-Joop de Busser	3EF
+Joop de Busser	3EFǩ
 Joop de Jong	3s
-Joop de Klerk	3EF
+Joop de Klerk	3EFǩ
 Joop de Knegt	3m
-Joop de Kubber	3EF
+Joop de Kubber	3EFǩ
 Joop de Leur	3mĨ
 Joop Demmenie	3EĬ
 Joop den Holder	3ps
 Joop den Tonkelaar	3c
-Joop den Uyl	2Wě
+Joop den Uyl	2Wěǽ
 Joop de Roo	3m
 Joop Dikmans	3a
 Joop Dirks	3E
 Joop Doderer	3a
 Joop Doodeheefver	3p
 Joop Doorman	3f
-Joop Doornebosch	3EF
+Joop Doornebosch	3EFǩ
 Joop Elders	3m
-Joop Eversteijn	3CEF
+Joop Eversteijn	3CEFǩ
 Joop Falke	3s
 Joop Fernhout	3EX
 Joop Fiege	3E
-Joop Fijen	3EF
-Joop Gall	3CEF
+Joop Fijen	3EFǜǩ
+Joop Gall	3CEFǩǭ
 Joop Geurts	3EĮ
 Joop Goudsblom|Johan Goudsblom	3ě
 Joop Gouweleeuw	3E
-Joop Grigoleit	3EF
+Joop Grigoleit	3EFǜǩ
 Joop Haex	3ĝ
 Joop Haffmans	3s
 Joop Hardy	3fr
@@ -350,8 +354,8 @@ Joop Haring	3s
 Joop Harmans	3EĬ
 Joop Hazes	3m
 Joop Hekman	3s
-Joop Hendricks	3EF
-Joop Hiele	3CEFg
+Joop Hendricks	3EFǩ
+Joop Hiele	3CEFgǩ
 Joop Hilbers	3s
 Joop Hollanders	3ps
 Joop Holsbergen	3ps
@@ -359,42 +363,42 @@ Joop Holthausen	3W
 Joop Hox	3ě
 Joop Hueting	3ě
 Joop Huisken	3d
-Joop Janssen	3EF
-Joop Jochems	3EF
+Joop Janssen	3EFǩ
+Joop Jochems	3EFǩ
 Joop Kamstra	3Eī
 Joop Kasteel	3EM
 Joopka Subhadra	3W
 Joop Keesmaat	3a
 Joop Keizer	3Eī
-Joop Keller	3EF
+Joop Keller	3EFǜǩ
 Joop Klant	3Wě
-Joop Klein Wentink	3EF
+Joop Klein Wentink	3EFǩ
 Joop Kolenbrander	3EX
 Joop Koper	3EK
-Joop Korebrits	3EF
-Joop Korevaar	3EF
-Joop Korndörffer	3EF
+Joop Korebrits	3EFǩ
+Joop Korevaar	3EFǩ
+Joop Korndörffer	3EFǜǩ
 Joop Korzelius	3mħ
 Joop Kropff	3p
 Joop Kruis	3EU
-Joop Kuipers	3EF
+Joop Kuipers	3EFǜǩ
 Joop Lahnstein	3a
-Joop Langhorst	3EF
-Joop Lankhaar	3CEF
-Joop Leidekker	3EF
+Joop Langhorst	3EFǩ
+Joop Lankhaar	3CEFǩǭ
+Joop Leidekker	3EFǩ
 Joop Mackaay	3E
 Joop Middelink	3EĬ
 Joop Mink	3E
-Joop Mom	3EF
-Joop Niezen	3EFg
-Joop Odenthal	3CEFĮ
-Joop Oomens	3EF
+Joop Mom	3EFǩ
+Joop Niezen	3EFgǩ
+Joop Odenthal	3CEFĮǩǭ
+Joop Oomens	3EFǩ
 Joop Oonk	3m
-Joop Oostdam	3EF
+Joop Oostdam	3EFǩ
 Joop Oosterveld	3C
 Joop Overdijk	3Eī
 Joop Pellinkhof	3s
-Joop Pelser	3EF
+Joop Pelser	3EFǜǩ
 Joop Portengen	3mĒ
 Joop Pot	3r
 Joop Puntman	3s
@@ -403,26 +407,26 @@ Joop Rijnsdorp	3r
 Joop Roeland	3W
 Joop Roelofs	3mu
 Joop Rohner	3E
-Joop Rooders	3CEF
+Joop Rooders	3CEFǩ
 Joop Rühl	3Eĭ
 Joop Sanders	3p
 Joop Schaminée	3cy
 Joop Schaye	3c
 Joop Schrier	3m
-Joop Schuman	3EF
+Joop Schuman	3EFǩ
 Johan Sybo Sjollema|Joop Sjollema	3p
 Joop Smits	3m
-Joop Snippe	3EF
+Joop Snippe	3EFǩ
 Joop Söhne	3m
 Joop Stakenburg	3EĬ
 Joop Steenhuis	3EF
-Joop Steunenberg	3EF
+Joop Steunenberg	3EFǜǩ
 Joop Stierhout	3p
-Joop Stoffelen	3CEF
+Joop Stoffelen	3CEFǜǩǯ
 Joop Stokkel	3EN
 Joop Stokkermans	3mĨ
 Joop Stotijn	3E
-Joop ter Beek	3EF
+Joop ter Beek	3EFǩǮ
 Joop ter Heul	3W
 Joop te Riele	3s
 Joop Tinkhof	3EV
@@ -432,12 +436,12 @@ Joop Uittenbogaard	3p
 Joop van Baaren	3W
 Joop van Bergen	3s
 Joop van Bossum	3s
-Joop van Daele	3CEF
+Joop van Daele	3CEFǩǭ
 Joop van den Broek	3Wps
 Joop van den Ende	3aĞ
 Joop van den Haak	3W
-Joop van de Puttelaar	3EFs
-Joop van der Heide	3EF
+Joop van de Puttelaar	3EFsǜǩ
+Joop van der Heide	3EFǩ
 Joop van der Horst	3W
 Joop van der Leij	3Eī
 Joop van der Putten	3EĬ
@@ -448,10 +452,10 @@ Joop van Huisstede	3s
 Joop van Hulzen	3a
 Joop van Kralingen	3ps
 Joop van Lunteren	3s
-Joop van Maurik	3EF
+Joop van Maurik	3EFǩ
 Joop van Meel	3ps
 Joop van Meggele	3E
-Joop van Nellen	3CEF
+Joop van Nellen	3CEFǩǮ
 Joop van Oosterom	3EX
 Joop van Riessen	3W
 Joop van Santen	3ě
@@ -469,10 +473,10 @@ Joop Voorn	3m
 Joop Waasdorp	3W
 Joop Wagener	3E
 Joop Walvis	3mĨ
-Joop Wiegel	3EF
+Joop Wiegel	3EFǜǩ
 Joop Wijn	3ě
-Joop Wildbret	3EF
-Joop Wille	3EFg
+Joop Wildbret	3EFǩ
+Joop Wille	3EFgǩ
 Joop Willems	3p
 Joop Wittermans	3a
 Joop Witteveen	3s
@@ -481,9 +485,12 @@ Joop Wouters	3s
 Joop Zalm	3E
 Joop Zijlaard	3EĬ
 Joop Zoetemelk	2E
-Jooris van der Straeten	3p
+Jooris van der Straeten	3pǼ
 Jooris Van Hulle	3W
+Joorits	3ȇ
 Jo Ørjasæter	3W
+Joos	3Ȃȉȏ
+Joo Sae-byeog	3Ǵ
 Joo Sae-hyuk	2E
 Joos Aerts	3s
 Joos Ambühl	3E
@@ -496,13 +503,14 @@ Joos Berry	3E
 Joos Cadisch	3c
 Joos Clijsen	3ps
 Joos Daneels	3p
-Joos de Beer	3p
+Joos de Beer	3pǼ
 Joos de Momper|Joos of Momper (I) the Old	3p
 Josse de Momper|Joos de Momper the Younger	2p
 Joose Antonen	3E
 Joo Se-bin	3a
 Joose Kääriäinen	3a
 Joose Keskitalo	3m
+Joosen	3ȉ
 Joose Norri	3EX
 Joose Olavi Hannula	3ě
 Joosep Aavik	3hm
@@ -515,7 +523,7 @@ Joosep Laiksoo	3EP
 Joosep Laos	3ES
 Joosep Matjus	3d
 Jooseppi Manninen	3s
-Jooseppi Mustakallio	3Wm
+Jooseppi Mustakallio	3Wmǵ
 Joosep Saar	3hm
 Joosep Saat	3ě
 Joosep Sarapuu	3cy
@@ -532,8 +540,10 @@ Joos Gietleughen	3p
 Joos Goemare	3p
 Joosje Burg	3E
 Joosje Duk	3ad
-Joos Lambrecht	3W
+Joos Lambrecht	3Wǵ
 Joo Soon-lan	3EV
+Jooß	3Ȃ
+Joost	3Ȃȇ
 Joost Adema	3ES
 Joost Augusteijn	3ě
 Joost Augustinus Stalpers	3cy
@@ -546,11 +556,11 @@ Joost Beerents	3p
 Joost Belinfante	3m
 Joost Berk	3Dm
 Joost Berkvens	3EX
-Joost Berman	3W
+Joost Berman	3Wǵ
 Joost Boks	3E
 Joost Borm	3Eī
 Joost Borremans	3EV
-Joost Broerse	3EF
+Joost Broerse	3EFǩ
 Joost Brugman	3m
 Joost Buis	3mĀ
 Joost Buitenweg	3ad
@@ -564,18 +574,19 @@ Joost Cornelisz. Droochsloot	3p
 Joost de Damhoudere	3W
 Joost De Mol	3m
 Josse de Pape|Joost de Pape	3p
-Joost de Schutter	3EF
+Joost de Schutter	3EFǩ
 Joost de Vries	3Wě
 Joost Divendal	3ě
 Joost Dobbe	3m
 Joost Dumas	3E
-Joost Ebergen	3EF
+Joost Ebergen	3EFǩ
 Joost Elffers	3W
+Joosten	3Ȃȉ
 Joosten Mindrup	3a
 Joost Ferdenandes	3p
 Joost Fermont	3r
 Joost Gadiot	3p
-Joost Habraken	3EF
+Joost Habraken	3EFǩ
 Joost Hage	3Eĭ
 Joost Hals	3p
 Joost Heyink	3W
@@ -585,7 +596,7 @@ Joost Jansz Beeltsnijder|Joost Jansz. Bilhamer	3rs
 Joost J. Oppenheim	3cy
 Joost Juffermans	3E
 Joost Klaarenbeek	3r
-Joost Klein	2W
+Joost Klein	2Wǲǵ
 Joost Koning	3a
 Joost Kooistra	3EV
 Joost Kool	3E
@@ -601,13 +612,13 @@ Joost Maréchal	3p
 Joost Margry	3r
 Joost Marsman	3WmuĨ
 Joost Massys	3r
-Joost Meendering	3EFg
+Joost Meendering	3EFgǩ
 Joost Meerloo	3Ĕ
 Joost Mees	3E
 Joost Michielsen	3EX
 Joost Niemöller	3W
 Joost Nuissl	3m
-Joost Oomen	3Wmħ
+Joost Oomen	3Wmħǵ
 Joost Patocka	3mħ
 Joost Pauwaert	3s
 Joost-Pieter Katoen	3cft
@@ -635,13 +646,13 @@ Joost Steenkamer	3Eĭ
 Joost Sternheim	3W
 Joost Swarte	3W
 Joost Swinkels	3Dm
-Joost Terol	3EFg
+Joost Terol	3EFgǩ
 Joost Terwindt	3c
 Joost Thooft	3p
 Joost Timp	3m
 Joost Tinbergen	3cy
 Joost Váhl	3r
-Joost van Aken	3EF
+Joost van Aken	3EFǩǭ
 Joost van Attevelt|Justus van Attevelt	3p
 Joost van Bellen	3DWm
 Joost van Bennekom	3Eī
@@ -650,55 +661,58 @@ Joost Vandecasteele	3Wa
 Joost van den Broek	3m
 Joost Vandendries	3E
 Joost van den Toorn	3s
-Joost van den Vondel	2Wm
+Joost van den Vondel	2Wmǵ
 Joost van der Burg	3EĬ
 Joost van der Grinten	3r
 Joost van der Westhuizen	3E
 Joost van Es	3m
-Joost van Geel	3Wp
+Joost van Geel	3Wpǵ
 Joost van Ginkel	3d
 Joost van Haaften	3p
 Joost van Hamme	3p
 Joost van Leijen	3EĬ
+Joost van Oort	3ǲ
 Joost van Os	3m
 Joost van Santen	3ps
 Joost van Schaik	3mħ
 Joost van Steenis	3EX
 Joost Vergoossen	3mu
 Joost Vink	3E
-Joost Volmer	3EF
+Joost Volmer	3EFǩ
 Joost Vrolix	3hm
 Joost Wichman	3EĬ
 Joost Wijnhoud	3ET
 Joost Willemsen Cornelis Boks	3r
 Joost Winnink	3ET
 Joost Wynant	3ad
-Joost Zwagerman	3W
+Joost Zwagerman	3Wǵ
 Joost Zwanenburg	3p
 Joost Zweegers	3m
+Joosu	3ȇ
 Joosua Rättö	3E
 Joosuc	33m
 Joo Suk-tae	3a
 Joos Ulrich Heintz	3cftě
-Joo Sung-hwan	3EFa
+Joo Sung-hwan	3EFaǬ
 Joos Valgaeren	3EF
-Joos van Barneveld	3EFp
-Joos van Cleve	2p
+Joos van Barneveld	3EFpǩ
+Joos van Cleve	2pǼ
 Joos van Craesbeeck	3p
-Joos van Ghistele	3QW
+Joos van Ghistele	3QWǼ
 Joos van Liere	3p
-Joos van Os	3EFj
-Joos van Wassenhove	2p
-Joos van Winghe	3p
+Joos van Os	3EFjǩ
+Joos van Wassenhove|Justus van Gent	2pǼ
+Joos van Winghe	3pǼ
 Joos Verschuere Reynvaan	3m
 Jootje Gozal	3E
 Jo Otten	3W
 Jo Ouellet	3W
-Joo Won	2am
+Joo Won	2amǴ
 Joo Won Ahn	3n
 Joo Won-gyu|Ju Won-kyu	3W
-Joo Won-seok	3EF
+Joo Won-seok	3EFǬ
 Joo Won-seong	3a
+Joo Woo-jae	3Ǵ
 Jo Oyama	3EĮ
 Joo Yea-na	3EV
 Jooyeon	3mĩ
@@ -706,10 +720,10 @@ Joo Yeon Sir	3m
 Joo Yeon-woo	3a
 Joo Ye-rim	3a
 Joo Yoo-rang	3a
-Joo Yoseop	3W
+Joo Yoseop	3Wǵ
 Joo Young-dae	3E
 Joo Young-dai	3E
 Joo Young-ho	3a
 Joo Young-hoon	3WmĒ
-Joo Young-jae	3EF
+Joo Young-jae	3EFǬ
 Ju Yeong-sam|Joo Young-sam	3EG

@@ -8,8 +8,8 @@ Sacadin	3i
 Ilha do Sacado|Sacado	3I
 Mount Sacagawea|Sacagawea	3m
 Sacagawea Peak|Sacagawea	3m
-sacai	3M
 Ilha Sacaí|Sacaí	3I
+sacai	3M
 Pico Sacajawea|Sacajawea Peak|Sacajawea	3m
 Lake Sacajawea|Sacajawea	3L
 Săcălășeni	3ceŰ
@@ -75,7 +75,7 @@ Sachsenhäuser Warte	3T
 Sachsenheim	3ceĤ
 Sachsenhof	3u
 Sachsenkam	3ceĤ
-Fußball-Club Sachsen Leipzig 1990|FC Sachsen Leipzig|Sachsen Leipzig	2Ot
+Fußball-Club Sachsen Leipzig 1990|FC Sachsen Leipzig|Sachsen Leipzig	2Otǀ
 German weather ship Sachsenwald|Sachsenwald	3N
 Sächsisches Feuerwehrmuseum Zeithain	3u
 Sächsmoor	3m
@@ -148,11 +148,11 @@ Museu de Arte Sacra de Mato Grosso|Sacred Art Museum of Mato Grosso|Arte Sacra d
 Sacred Art Museum of the Arbia Valley	3Bu
 Sacred Art Museum of Tineo	3Bu
 Sacred Forest Sports Association	3t
+Igreja do Sagrado Coração|Sacred Heart Church|Sagrado Coração|Sacred Heart	2Bg
+Igreja do Sagrado Coração, Wimbledon|Sacred Heart Church|Sagrado Coração, Wimbledon|Sacred Heart	3Bg
 Sacred Heart University|Sacred Heart	2U
 Sacred Heart Cathedral|Sacred Heart	1Bg
 Sacred Heart Church|Sacred Heart	1Bg
-Igreja do Sagrado Coração|Sacred Heart Church|Sagrado Coração|Sacred Heart	2Bg
-Igreja do Sagrado Coração, Wimbledon|Sacred Heart Church|Sagrado Coração, Wimbledon|Sacred Heart	3Bg
 Sacred Heart	3g
 Sacred Heart Basilica in Augustów	3g
 Sacred Heart Basilica, Timaru	3Bg

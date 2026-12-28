@@ -1,5 +1,5 @@
-Lex	3m
-Lexa	2aİ
+Lex	3mȂȏ
+Lexa	2aİȂ
 Lexa Bibi	3EF
 Lexa Doig	2a
 Lexa Gates	3Rm
@@ -8,10 +8,10 @@ Lex Alexander Zwaap	3m
 Lex Allan James Thomson	3cy
 Lexane Sirac|Alex Sirac	3E
 Lex Aronson	3Ĕ
-Lexa Roséan	3W
+Lexa Roséan	3Wǵ
 Lex Baillie	3CEF
-Lex Banning	3W
-Lex Barker	2am
+Lex Banning	3Wǵ
+Lex Barker	2amǶ
 Lex Beels	3E
 Lex Borrero	3m
 Lex Bos	3E
@@ -21,7 +21,7 @@ Lex Cazemier	3E
 Lex Chisholm	3E
 Alexander Clark|Lex Clark	1ES
 Lex Closter	3E
-Lex Croucher	3W
+Lex Croucher	3Wǲ
 Lex Davison	3EP
 Lex de Azevedo	3amĨ
 Lex de Haan	3Wc
@@ -32,6 +32,7 @@ Lex Donaldson	3ě
 Lex Dwyer	3E
 Lex Eisenhardt	3mu
 Lexemuel Ray Hesler	3Wcy
+Lexer	3Ȃ
 Lex Franken	3E
 Lex Fridman	2c
 Lex Gaarthuis	3Dm
@@ -46,17 +47,18 @@ Lex Haak	3r
 Lex Harding	3Dm
 Lex H. Hoogduin|L.H. Hoogduin	3c
 Lex Hilliard	3EĪ
-Lex Hixon	3W
+Lex Hixon	3Wǵ
 Lex Horn	3p
 Lex Hudson	3E
 Lex Humphries	3mĀ
-Lexi Ainsworth	3an
+Lexi Ainsworth	3anǷ
 Lexi Alexander	3EUd
-Lexi Allen	3m
+Lexi Allen	3mǲ
 Lexi Atkins	3am
 Lexi Bender	3E
 Lexi Berg	3m
 Lexi Blake	3W
+Lexi Boling	3Ǵ
 Lexi Davis	3E
 Lexi DiBenedetto	3a
 Lexi Donarski	3EK
@@ -67,12 +69,13 @@ Lexie Almodovar	3EV
 Lexie Basham	3E
 Lexie Bean	3EWadm
 Lexie Bigham	3a
+Lexie Brant	3Ǵ
 Lexie Brown	3EK
 Lexie Contursi	3a
 Lexie Dean Robertson	3W
 Lexie Elliott	3W
 Lexie Feeney	3E
-Lexie Fyfe	3E
+Lexie Fyfe	3Eǰ
 Lexie Gerson	3EK
 Lexie Grey	3Ĕ
 Lexie Hull	3EK
@@ -86,12 +89,13 @@ Lexie Rose	3m
 Lexie Stevens	3ET
 Lexie Tynan	3Eī
 Lexi Fernandez	3a
-Lexi Fraley	3EFj
+Lexi Fraley	3EFjǬ
 Lexi Freiman	3W
 Lexi Gay	3EP
 Lexi Gonzales	3a
 Alexia Hamilton|Lexi Hamilton	3E
 Lexi Held|Alexa Held	3EK
+Lexi Hensler	3ǲǴ
 Lexii Alijai	33Rm
 Lexi Janicek	3a
 Lexi Jayde	3a
@@ -99,12 +103,12 @@ Lexi Johnson	3a
 Lexi Jones	3em
 Lexi Kilfoyl	3E
 Lexi Lawson	3a
-Lexi Lloyd-Smith|Lexi Loyd-Smith	3EFj
+Lexi Lloyd-Smith|Lexi Loyd-Smith	3EFjǥ
 Lexi Love	3a
-Lexi Marton	3EFj
+Lexi Marton	3EFjǬ
 Lexi Minetree	3a
-Alexis Missimo|Lexi Missimo	3EFj
-Lex Immers	3EF
+Alexis Missimo|Lexi Missimo	3EFjǬ
+Lex Immers	3EFǩǮǯ
 Lexine Farrugia	3EFj
 Lexington Band	3m
 Lexington Bridge	3m
@@ -113,11 +117,12 @@ Lexi Peters	3E
 Lexi Potter	3EFj
 Lexi Rabadi	3a
 Lexi Rabe	3am
-Lexi Randall	3a
+Lexi Randall	3aǷ
+Lexi Rivera	3ǲ
 Lexi Rodriguez	3EV
 Lexis Cournoyer	3E
 Lexi Shifflett	3EV
-Lexis King	3E
+Lexis King	3Eǰ
 Lexi Smith	3E
 Lexi St. George	3m
 Lexi Tannenholtz	3d
@@ -127,10 +132,10 @@ Lexi Underwood	3a
 Lexi Vang|Lexus Vang	3m
 Lexi VonderLieth	3ES
 Lexi Walker	3m
-Lexi Watts	3EFj
+Lexi Watts	3EFjǬ
 Lexi Weeks	3E
 Lexi Zeiss	3EG
-Lex Jacoby	3W
+Lex Jacoby	3Wǵ
 Lex Jasper	3mĨ
 Lex Jongsma	3EX
 Lex Kaper	3c
@@ -146,7 +151,7 @@ Lex Luger	2EamĪ
 Lex Lugner	3Dm
 Lex Luthor	2c
 Lex Marinos	3ad
-Lex McLean	3a
+Lex McLean	3aǳ
 Lex Medlin	3a
 Lex Meeussen	3ps
 Lex Meijer	3E
@@ -167,12 +172,12 @@ Lex Reitsma	3d
 Lex Revell-Lewis	3E
 Lex Richardson	3CEF
 Lex Rijger	3EKm
-Lex Rijnvis	3EF
+Lex Rijnvis	3EFǩ
 Lex Robson	3Eĭ
 Lex Roth	3W
-Lex Schoenmaker	3CEF
+Lex Schoenmaker	3CEFǩǮ
 Lex Schoorel	3a
-Lex Scott Davis	3a
+Lex Scott Davis	3aǷ
 Lex-Seni	3m
 Lex Shrapnel	3a
 Lexson Mathieu	3EU
@@ -180,16 +185,17 @@ Lexsoul Dancemachine	3m
 Lex Talion	3m
 Lexter Lacroix	3EF
 Lex the Hex Master	3Rm
-Lexton Moy	3EF
-Lex-Tyger Lobinger	3EF
-Lê Xuân Anh	3EF
+Lexton Moy	3EFǬ
+Lex-Tyger Lobinger	3EFǣ
+Lê Xuân Anh	3EFǬ
 Le Xuan Dac	3cy
-Lê Xuân Hùng	3EF
+Lê Xuân Hùng	3EFǬ
 Phạm Lê Xuân Lộc|Le Xuan Loc Pham	3EĬ
 Lê Xuân Tiền	3a
-Lê Xuân Tú	3EF
+Lê Xuân Tú	3EFǬ
 Lex Uiting	3Dm
 Lexuri Fernández Loroño	3clt
+Lexus	3Ȋ
 Lex van Blijenburgh|Hendrik van Blijenburgh	3E
 Lex van Dam	3W
 Lex van Dawn	3m
@@ -197,7 +203,7 @@ Lex van de Haterd	3W
 Lex van Delden	3am
 Lex van den Bosch	3r
 Lex van den Herik	3ES
-Lex van Haeften	3EFg
+Lex van Haeften	3EFgǩ
 Lex van Kreuningen	3EĬ
 Lex van Lith	3p
 Lex van Someren	3m
@@ -208,15 +214,17 @@ Lex Vervuurt	3muĨ
 Lex Walton	3m
 Lex Wechgelaar	3p
 Lexx	3m
-Lexxus	3Ea
+Lexxus|Alisha Inacio	3Eaǰ
 Lexxus Legal	3m
-Lexy	3m
+Lexy	3mȊ
+Lexy Chaplin	3ǲ
+Lexy Cole	3Ǵ
 Lexy Denaburg	3EV
 Lexy Halladay-Lowry	3Eī
-Lexy Hulme	3ad
-Lexy Kolker	3a
+Lexy Hulme	3adǷ
+Lexy Kolker	3aǷ
 Lexy & K-Paul	3m
 Lexy Ortega	3EX
 Lex Young	3Eī
 Lexy Ramler	3EG
-Lexz Pryde	3m
+Lexz Pryde	3mǴ

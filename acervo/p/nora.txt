@@ -1,3 +1,4 @@
+Nora	2ȍȏ
 Nora Abdelhamid	3E
 Nora Abdel-Maksoud	3Wa
 Nora Abolins	3CEFgj
@@ -15,14 +16,15 @@ Nora Anderegg	3p
 Nora Angehrn	3Eĭ
 Nora Arbelbide	3W
 Nora Archibald Smith	3WĴ
-Nora Ariffin	3am
+Nora Ariffin	3amǴ
 Nora Arisian	3W
 Nora Armani	3ad
-Nora Arnezeder	2am
+Nora Arnezeder	2amǴ
 Nora Aschim	3W
 Nora Aslan	3pr
-Nora Atalla	3W
-Nora Aunor	2adm
+Nora Atalla	3Wǵ
+Nora Attal	3Ǵ
+Nora Aunor	2admǳ
 Nora Auric	3p
 Nora Awolowo	3d
 Nora Azmy	3EN
@@ -31,7 +33,7 @@ Nora Back	3ě
 Nora Bagner Nilsen	3E
 Nora Bajčíková	3ET
 Nora Baldenweg	3mē
-Nora Balling	3m
+Nora Balling	3mǴ
 Nora Baltruweit	3E
 Nóra Bani	3a
 Nora Baráthová	3Wě
@@ -66,7 +68,7 @@ Nora Boas	3OmĨ
 Nora Boeckler	3a
 Nora Bogdanova	3EV
 Nora Borge	3mĨ
-Nora Bossong	3W
+Nora Bossong	3Wǵ
 Nora Bouazzouni	3W
 Nóra Bozsó	3E
 Nora Bracho	3ě
@@ -94,15 +96,15 @@ Nora Cárpena	3a
 Nora Cashku	3mĨ
 Nora Castañeda	3ě
 Nora Catelli	3W
-Nora Cecil	3a
+Nora Cecil	3aǷ
 Nora Ceciliedatter Nerdrum	3W
 Nora Cēsniece	3p
 Nora Chapa Mendoza	3p
 Nora Chastain	3m
-Nora Chesson	3W
+Nora Chesson	3Wǵ
 Nora Christophersen	3E
 Nora Cífková	3a
-Nora Clausen	3EFj
+Nora Clausen	3EFjǣ
 Nora Cleary	3m
 Nora Clench	3mp
 Nora Collyer	3p
@@ -113,11 +115,11 @@ Nora Cornell Pato	3E
 Nora Cornolle	3EMU
 Nora Coss	3W
 Nora Coste	3a
-Nora Coton-Pélagie	3EFj
+Nora Coton-Pélagie	3EFjǢ
 Nora C. Scutari	3cly
 Nóra Cselényi	3a
 Nora Cullen	3a
-Nora danish	3a
+Nora danish	3aǴ
 Nora Dari	3a
 Nora Darrhar	3EV
 Nora Dåsnes	3W
@@ -126,11 +128,11 @@ Nora Daza	3o
 Nora Dean	3m
 Nora Decter	3W
 Nora de Izcue	3d
-Nora de la Cruz	3W
+Nora de la Cruz	3Wǲ
 Nora De Marco	3cly
 Nóra Demeter	3r
 Nora Dempsey	3cl
-Nora Denney	3a
+Nora Denney	3aǷ
 Nora De Rosa	3Om
 Nora de Wit	3Om
 Nóra Diána Takács	3a
@@ -140,25 +142,26 @@ Nora Dörries	3a
 Nora Düding	3a
 Nora Duesberg-Baranowski	3m
 Nora Dunblane	3Wa
-Nora Dunfee	3a
-Nora Dunn	2a
+Nora Dunfee	3aǷ
+Nora Dunn	2aǷ
 Nora E. Anghelescu	3cly
-Nora Eddington	3a
+Nora Eddington	3aǷ
 Nora Edletzberger	3Eī
 Nóra Edöcsény	3E
 Nora el Koussour	3a
+Nora Emilie Nakken	3Ǵ
 Nora England	3p
 Nora En Pure	3DmĒ
 Nora Ephron	1Wd
 Nóra Érfalvy	3E
 Nora Escribano	3cly
 Nóra Etényi	3ě
-Nora-Eugenie Gomringer	3W
+Nora-Eugenie Gomringer	3Wǵ
 Nora Evensen	3W
 Nora Fajfrić	3E
 Nora Falster	3E
 Nora Farah	3e
-Nora Fatehi	2m
+Nora Fatehi	2mǴ
 Nóra Fehér	3am
 Nora Fernandes	3EF
 Nora Férnandez	3EG
@@ -168,10 +171,10 @@ Nora Fischer	3mĀ
 Nora Fisher McMillan	3Wcly
 Nora Flegenheimer	3c
 Nóra Földeáki	3a
-Nora Forster	3a
+Nora Forster	3aǴ
 Nora Frenkel	3p
 Nora Fridrichová	3W
-Nora Gal	3W
+Nora Gal	3Wǵ
 Nora Gallovičová	3n
 Nora García de la Casa	3E
 Nóra Géczy	3r
@@ -203,6 +206,7 @@ Nora Gubisch	3Om
 Nora Gulbrandsen	3p
 Nora Gurdon|Norah Gurdon	3p
 Nora Guthrie	3m
+Norah	3ȏ
 Nora Haddada	3W
 Norah Aiton	3r
 Norah al-Anbar	3aĔ
@@ -211,15 +215,16 @@ Norah Al Shamlan	3W
 Nora Hamadi	3W
 Nora Hämäläinen	3f
 Nora Hamdi	3Wdp
-Nora Hamou Maamar	3CEFj
+Nora Hamou Maamar	3CEFjǪ
 Norah Amsellem	3Om
-Nora Hamzawi	3a
+Nora Hamzawi	3aǳ
 Nora Hansel	3E
 Norah Ansell	3s
 Nora Harnes Håheim	3EFj
 Nora Hashemi	3a
 Nora Hauben	3W
 Nora Haugen	3Eī
+Nora Haukland	3ǲǴ
 Nora Häuptle	3CEFj
 Nora Hausková	3W
 Nora Haveneers	3E
@@ -239,7 +244,7 @@ Nóra Hegedűs	3EFj
 Nora Heintz	3m
 Nora Helene Evans	3E
 Nora Helsinki	3p
-Nora Heroum	3EFj
+Nora Heroum	3EFjǯ
 Nora Heschl	3a
 Nora Heysen	3p
 Norah Flatley	3EG
@@ -253,9 +258,9 @@ Norah Howard	3a
 Nora Hickler	3a
 Norah Isaac	3W
 Norah Jeruto	3Eī
-Norah Jones	1auĒ
+Norah Jones	1auĒǷ
 Norah Krief	3a
-Norah Lange	3W
+Norah Lange	3Wǵ
 Norah Lillian Penston	3cly
 Norah Lindsay	3r
 Norah Lofts	3Wě
@@ -264,7 +269,7 @@ Norah McCarthy	3E
 Norah McClintock	3WĴ
 Norah McGettigan	3d
 Norah McGuinness	3p
-Norah M. Holland	3W
+Norah M. Holland	3Wǵ
 Norah Milanesi	3EN
 Norah Montgomerie	3W
 Norah Neilson Gray	3p
@@ -272,13 +277,14 @@ Norah Noel	3W
 Nóra Hoffmann	3E
 Nora H. Oleas	3cly
 Norah Olembo	3cy
-Nora Holstad Berge	3EFj
+Nora Holstad Berge	3EFjǭ
 Nora Holt	3m
 Nóra Horváth	3EFj
 Nora Houf	3a
 Nora Houston	3p
 Norah Richards	3W
 Norah Simpson	3p
+Norah Suárez	3ǳ
 Norah Telford Burnard	3W
 Nora Huetz	3a
 Norah Vincent	2W
@@ -291,14 +297,14 @@ Noraini Jane	3a
 Nor Aini Shariff	3e
 Noraini Yusof	3a
 Norair Arakelian	3ct
-Norair Aslanyan	3EF
+Norair Aslanyan	3EFǩǯ
 Norair Mikaeljan|Noel Mikaelian	3EU
 Norair Nurikian|Norair Nurikyan	3E
 Norair Shahinian	3r
 Norair Sisakian	3cy
 Nora Islei	3a
 Nora Istrefi	3m
-Nora Iuga	3W
+Nora Iuga	3Wǵ
 Noraivis de la Heras Chibas	3Eī
 Nora Jabri	33m
 Nora Jakobsson van Stam	3E
@@ -320,11 +326,12 @@ Nora Katseli	3a
 Nora Kaye	3n
 Nora K. Chadwick|Nora Kershaw Chadwick	3ě
 Nora Kelly	3Wě
+Nóra Kenéz	3Ǵ
 Nora Kerin	3a
 Nora Khan	3W
 Nora Khuon	3W
 Nora Kimball	3n
-Nora Kirkpatrick	3ad
+Nora Kirkpatrick	3adǷ
 Nora Kiss	3n
 Nora Kochavi	3s
 Nora Koenig	3a
@@ -353,7 +360,7 @@ Nóra Lakos	3d
 Nora Lam	3W
 Nora Lambert	3E
 Nora Lancaster	3a
-Nora Lane	3a
+Nora Lane	3aǷ
 Nora Lauvstad	3E
 Nor Albaniah Raffie	3a
 Noraldino Junior	3ĳ
@@ -363,6 +370,7 @@ Nora Lee King	3m
 Nora Leitner	3E
 Nora Leksir	3Eī
 Nora Lember	3EV
+Norales	3ȅ
 Nora Leschkowitz	3a
 Nora Levin	3Wě
 Noralf Ronthi	3m
@@ -384,25 +392,25 @@ Nora Lustig	3ě
 Noralvis de Las Heras	3Eī
 Noralv Pedersen	3W
 Noralv Teigen	3a
-Noraly Schoenmaker	3W
+Noraly Schoenmaker	3Wǲ
 Nora Magid	3W
-Nora Mäkinen	3a
+Nora Mäkinen	3aǴ
 Nora Mank	3n
 Nora María Matamoros Franco	3f
 Nora Marie Horstkotte	3a
-Nora Marks Dauenhauer	3Wcě
-Nora Marlowe	3a
+Nora Marks Dauenhauer	3Wcěǵ
+Nora Marlowe	3aǷ
 Nora Marris	3d
 Nora Martirosyan	3d
 Nora Massi	3a
-Nora May French	3W
+Nora May French	3Wǵ
 Nora McCaffrey	3W
 Nora McCarthy	3Wm
 Nora McDermott	3EKV
 Nora McInerny	3W
 Nóra Medvegy	3EX
 Nora Meister	3EN
-Nora Méndez	3W
+Nora Méndez	3Wǵ
 Nóra Mercz	3m
 Nora Merlin	3W
 Nora Miao	2a
@@ -419,8 +427,8 @@ Nora Monie	3Eī
 Nora Montalbán	3a
 Nora Mørk	2E
 Nora Mulder	3mĨ
-Nora Nadjarian	3W
-Nora Naranjo-Morse	3W
+Nora Nadjarian	3Wǵ
+Nora Naranjo-Morse	3Wǵ
 Nora Navas	2a
 Nóra Németh	3a
 Nora Neset Gjøen	3EFgj
@@ -430,7 +438,7 @@ Nora Nicholson	3a
 Nora Niedmers	3ET
 Nora Nilsson	3W
 Nóra Ní Shíndile	3m
-Noraniza Idris	3Wam
+Noraniza Idris	3WamȀ
 Noran Mohamed	3E
 Nora Noé	3W
 Nora Noh	3e
@@ -438,8 +446,8 @@ Noranoneko	3a
 Nora Norman	3m
 Nora Norrish	3E
 Nora Nøss	3EFj
-Nora Nouhaili	3EFj
-Nora Nova	3m
+Nora Nouhaili	3EFjǪ
+Nora Nova	3mǾ
 Nora Novik	3mĨ
 Nora Novotny	3EN
 Nora Núñez	3a
@@ -458,13 +466,14 @@ Nora Papazyan	3p
 Nóra Parti	3a
 Nora Patrich	3s
 Nora Payne	3m
-Nora Perry	3EWĴ
+Nora Perry	3EWĴǵ
 Nora Persson	3E
 Nora Peuser	3ES
-Nora Pfeffer	3W
-Noraphat Kaikaew	3EF
+Nora Pfeffer	3Wǵ
+Noraphat Kaikaew	3EFǬ
 Nora Philippe	3d
 Nora Piacentini	3a
+Nora Picciotto	3Ǵ
 Nora Pierce	3W
 Nora Plau	3a
 Nora Pollestad	3E
@@ -491,10 +500,10 @@ Nora Roll	3m
 Nora Rönnfors	3EFj
 Nora Ross	3E
 Nora Ruth Ibargüengoytía	3cly
-Nóra Ružičková	3W
+Nóra Ružičková	3Wǵ
 Nora Sahmoud	3EĬ
 Nora Salbotx|Nora Salbotx Alegria	3W
-Nora Salinas	3a
+Nora Salinas	3aǴ
 Nóra Sallai	3a
 Nora Samosir	3a
 Nora Samsó	3a
@@ -504,7 +513,7 @@ Nora Sanness	3E
 Nora Sayre	3W
 Nora Schaefer	3E
 Nora Schattauer	3ps
-Nora Scherer	3EFj
+Nora Scherer	3EFjǣ
 Nora Schmid	3W
 Nora Schmitt	3W
 Nora Scholly	3p
@@ -515,6 +524,7 @@ Nóra Sediánszky	3W
 Noraseela Mohd Khalid	3Eī
 Nóra Semjén	3a
 Nora Seni	3ě
+Nora Shopova	3Ǵ
 Nora Shulman	3m
 Nóra Simóka	3E
 Nora Simonhjell	3W
@@ -539,7 +549,7 @@ Nora Sundberg	3Eĭ
 Nora S. Unwin	3W
 Nora Sveaass	3ě
 Nóra Svéd	3Om
-Nora Svenningsen	3E
+Nora Svenningsen	3Eǳ
 Nora Swinburne	3a
 Nora Sylvère	3a
 Nóra Szabó	3Eī
@@ -549,6 +559,7 @@ Nóra Szekeres	3a
 Nóra Szendi	3W
 Nóra Szőnyi	3n
 Nóra Tábori	3a
+Nóra Takács	3Ǵ
 Nora Taksdal	3m
 Nora Tallus	3E
 Nora Tammoja	3r
@@ -580,7 +591,7 @@ Nora Vega	3E
 Nora Veignere	3a
 Nora Velázquez	3a
 Nora Veryán	3a
-Nora Vilva	3a
+Nora Vilva	3aǴ
 Nora Visconti	3a
 Nora Volkow	3Ĕ
 Nora von Bergen	3E
@@ -591,7 +602,7 @@ Nora Wagener	3W
 Nora Wahls	3am
 Nora Waldstätten	3a
 Nora Waln	3W
-Nora Watkins	3CEFj
+Nora Watkins	3CEFjǬ
 Nora Watteck	3W
 Nora Wattie	3clĔ
 Nora Wentzel	3EK
@@ -600,6 +611,7 @@ Nora Wirtz	3cly
 Norawit Titicharoenrak	3a
 Nora Wompi	3p
 Nora Wüest	3E
+Nora Wunderwald	3ǲ
 Nora Wydenbruck	3Wp
 Nora Yeghyan	3EFj
 Nora Young	3EĬ
@@ -613,7 +625,7 @@ Norayr Davidyan	3Ĕ
 Norayr Davtyan	3m
 Norayr Demirchyan	3EFg
 Norayr Grigoryan	3EFc
-Norayr Gyozalyan	3EF
+Norayr Gyozalyan	3EFǮ
 Norayr Hakhoyan	3E
 Norayr Karganyan	3s
 Norayr Kocharyan	3c
@@ -628,14 +640,14 @@ Norayr Ter-Akopyan	3cf
 Norayr Vardanyan	3E
 Norayr Yengibaryan	3ct
 Norayr Zhamgaryan	3m
-Norazah Aziz	3a
+Norazah Aziz	3aǴ
 Nora Zapf	3W
-Nora Zehetner	2a
+Nora Zehetner	2aǷ
 Nor Azhar Hamid	3Eī
 Norazia	3m
 Norazimah Abu Bakar	3W
 Nor Azlan Bakar	3E
-Norazlan Razali	3EFg
+Norazlan Razali	3EFgǬ
 Nor Azlan Rosle	3mķ
 Nor Azli Yusoff	3EFg
 Norazo	3mđ

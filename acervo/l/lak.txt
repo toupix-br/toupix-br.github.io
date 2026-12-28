@@ -12,11 +12,11 @@ Lakavica	3r
 Lakawon	3i
 Lakbok	3acļ
 Jag Niwas|Lake Palace|Palace|Lake	2Bk
+Lake Peak|Peak|Lake	2m
 Lake Mountain|Mountain|Lake	3m
+Monte Lake|Lake	3L
 Lake	3r
 USS Lake|Lake	3N
-Lake Peak|Peak|Lake	2m
-Monte Lake|Lake	3L
 Lake Island|Island|Lake	3i
 A Lake	3L
 Lake Aabra|Aabra	3L
@@ -335,8 +335,8 @@ Lake Chala|Chala	2L
 Lake Chalco|Chalco	3L
 Lago Chamo|Lake Chamo|Chamo	2L
 Lago Champlain|Lake Champlain|Champlain	1L
-USS Lake Champlain|Lake Champlain	2N
 Lake Champlain Bridge|Champlain Bridge|Lake Champlain	3Bo
+USS Lake Champlain|Lake Champlain	2N
 SS Lake Champlain|Lake Champlain	3N
 Lake Chany|Chany	2L
 Lago de Chapala|Lake Chapala|Chapala	2L
@@ -1929,8 +1929,8 @@ Lago Wohlen|Lake Wohlen|Wohlen	3L
 Lake Wolsey|Wolsey	3L
 Lake Wongan|Wongan	3L
 Lake Wongitta|Wongitta	3L
-Lakewood Church|Lakewood	2Bg
 Lake Wood|Wood	1LƇƛƫưƱ
+Lakewood Church|Lakewood	2Bg
 Lakewood Church Central Campus	3Bg
 Lakewood Club	3cnƇƢ
 Lakewood Cultural Center	3Bu

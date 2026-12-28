@@ -1,14 +1,14 @@
 Whaam!	3q
-Caça à Toupeira|Whac-A-Mole	2gj
-Whac-A-Mole	3gj
-Whacked!	2fgjăĊċ
+Caça à Toupeira|Whac-A-Mole	2gjƎ
+Whac-A-Mole	3gjƎ
+Whacked!	2fgjăĊċƏ
 Whacked Out Sports	3SrĔ
 Whack-O!	3Scr
 Pancada na tola|Whacky	3Ě
 A Baleia|The Whale	2ď
 A Whale|Una ballena	3fđ
-Whale	3fĂĊ
 The Whale	2lĄ
+Whale	3fĂĊ
 The Whale and the Raven	3Ą
 Whaledreamers	3ă
 Whalefall	2flďđ
@@ -21,8 +21,8 @@ A Whale of a Tale	3fĂĊ
 The Whale of Babylon	3ę
 O Jovem Caçador de Baleias|The Whaler Boy	3f
 Encantadora de Baleias|Whale Rider	2făď
-The Whalers	3f
 O barco baleeiro|Whalers	3q
+The Whalers	3f
 Whalers of the Midnight Sun	3l
 Whale-shaped Dream	3Ą
 Whale Shark Jack	3f
@@ -34,35 +34,41 @@ Whale Store xoxo	3Sr
 Whale's Voyage	3gjĠ
 Whale Tail	3ă
 A Whale That Had a Toothache	3ĂĊ
-Whale Trail	3gją
+Whale Trail	3gjąƑ
 Whale Valley	3f
 Whale Wars	3SrĔ
 The Whale Who Wanted to Sing at the Met	3f
+Whalien 52	3ƅ
 Wham!	3Jf
 Wham! Bam! Islam!	3fĄ
-Wham Bam Slam	3fĊ
+Wham Bam Slam	3fĊƌ
 Wham! in China: Foreign Skies	3fĀ
 Whammy! Push Your Luck	3Sr
 Whammy! The All-New Press Your Luck	3Sr
 Whanganui Chronicle	3J
 Wharf Angel	3f
 Wharf of Widows	3făď
-The Wharf Rat	3f
+The Wharf Rat	3fƌ
 What?	2fĂĊ
+What A Bam Bam	3Ƈ
 What a Beautiful Day	3fĄĊ
 What a Beautiful Surprise	3fĄĊ
-What a Blonde	3fĊ
+What a Blonde	3fĊƌ
 What a Boss Wants	3Srĕ
 What About Bob?	2Ċ
 What about Brian	3Sr
 What About Joan?	3Scr
-What About Love	3f
+What About Love	3fƀƈ
 What About Me	3fā
 What About Mimi?	3Sr
 What about Mojca?	3Ą
-What About Us	3f
+What About My Dreams?	3ƀ
+What About Now	3ſ
+What About Us	2fſƀ
+What About Your Friends	3ž
 What a Cartoon! Show|What a Cartoon!	2Sd
 What a Carve Up!	3fl
+What a Catch	3ſ
 What a Cinch	3f
 What a Circus!	3ĄĊ
 What a Country!	3Scr
@@ -70,52 +76,61 @@ What a Crazy World	3f
 What A Day!	3Ą
 What a Distinguished Family	3fĊ
 What a Dummy	3Scr
+What a Feeling	3ƀ
 What a Flash!	3fĂ
+What a Fool Believes	3Ž
 What a Ghostly Silence There Is Tonight	3fĀĊ
 What a Girl	3f
-What a Girl Wants	2ă
+What a Girl Wants	2ăžƅ
 What a Great Life!	3Srĕ
 What a Happy World	3fă
 What a Hero!	3fā
 What Alice Forgot	3l
 What Alice Found	3fă
 What a Lie	3făĊ
-What a Life	3fl
-What a Man	2fĄĊ
+What a Life	3flƅƆƌ
+What a Man	2fĄĊƌ
 What a Man Wants	3fĄĎ
 What America Needs	3ă
 What America Thinks With Scott Rasmussen	3Sr
 What-a-Mess	2SdfĀĊ
-What Am I Bid?	3f
+What Am I Bid?	3fƌ
 What Am I Doing Here	3l
 Che c'entriamo noi con la rivoluzione?|What Am I Doing in the Middle of the Revolution?	3fĂĊč
+What Am I Gonna Do with You	3Ž
 What Am I Without You	3f
 What a Mother-in-Law!	3Ċ
 what and what cool summer	3Sr
-What a Night!	3f
+What a Night!	3fƌ
 What a Nightmare, Charlie Brown	3f
 What Are the Odds	3fĄ
 What Are We Doing Here?	3fĄ
+What Are Words	3ƀ
 What are you doing Nini?	3Sd
 What Are You Going Through	3l
 What Are You Looking At?	3Sr
+What Are You Up To	3ƅ
 What a Shitty Day!	3fāĊ
 What A Summer	3Sr
 What a Sun	3fĀ
-What a Tiger	3f
+What a Tiger	3fƍ
+What a Time	3ƀ
 What A Trip	3SrĔ
-What a Way to Go!	2fĊĎ
+What a Waste	3ƈ
+What a Waster	3ſ
+What a Way to Go!	2fĊĎƌ
 What a Whopper	3fĊ
-What a Widow!	3f
-What a Wife Learned	3f
-What a Woman!	3fĎ
+What a Widow!	3fƌ
+What a Wife Learned	3fƌ
+What a Woman!	3fĎƌ
 What a Woman Dreams of in Springtime	2fĊĎ
 What a Wonderful Family!	2fĄĊ
 What a Wonderful Family! 2	3Ą
 What a Wonderful Game	3fā
-What A Wonderful Life	3SrĄ
+What A Wonderful Life	3SrĄƅ
 Eyzeh Maqom Nifla|What a Wonderful Place	3fă
 What a Wonderful World!	2MfāĄ
+Whataya Want from Me	2ſ
 What a Year	3Sr
 What Became of Jack and Jill?	3ftĂ
 What Became of the White Savage	3l
@@ -127,27 +142,38 @@ What Big Teeth	3ę
 What Bird is That?	3l
 What Came Before He Shot Her	3l
 What Came of Picking Flowers	3l
+What Can I Do?	3ž
+What Can I Say	3ſ
 What Can Not Be Forgiven	3f
 What Can You Do with a Billion?	3fĂĊ
 What Car?	3J
+Whatcha Doin'	3ƅ
+Whatcha Doin' Today	3ƅ
+Whatcha Gonna Do?	3ƈ
 What Changed Charley Farthing?	3fĂĊ
 Whatcha Packin'	3Sr
+Whatcha Say	3ſ
+Whatcha Think About That	3ſ
+What'cha Wanna Do	3Ɔ
 Whatcha Wearin'?	3fĄĎ
 What Chilli Wants	3SrĔ
 What Christmas Is as We Grow Older	3l
+Whatchulookinat	3ſ
 What Color Is Your Parachute?	3l
 What Comes After Love	3Srĕ
-What Comes Around	2fă
+What Comes Around	2făƆ
 What Comes Next Is the Future	3Ą
+What Could Have Been Love	3ƀ
 What Could Possibly Go Wrong?	3ĄĊ
 What Couples Do	3fĄĊ
 What Demoralized the Barbershop	3fĊ
 What Did I Do	3Ą
+What Did I Do? / God As My Witness	3ƀ
 What Did I Do To Deserve This|What Did I Do To Deserve This, My Lord? 2	3gjĜ
 What Did I Do To Deserve This, My Lord!?	3gjĜ
 What Did Jack Do?	3f
 Shukujo wa nani wo wasureta ka|What Did the Lady Forget?	3fā
-What Did You Do in the War, Daddy?	3fĊČ
+What Did You Do in the War, Daddy?	3fĊČƌ
 What Did You Do in the War, Thanasi?	3fĂĊ
 What Did You Eat Yesterday?	2MSrĕ
 What Did You Expect?	3fĄ
@@ -156,10 +182,13 @@ What Does Brigitte Want?	3fĊ
 What Does It All Mean?	3l
 What Does Love Mean	3Ą
 What Doesn't Kill Us	3Ą
-What Doesn't Kill You	3fă
+What Doesn't Kill You	3făƀ
 What Does that Nature Say to You	3f
+What Do I Call You	3ƅ
+What Do I Have to Do	2ž
+What Do I Know?	3ƀ
 What Do Men Know?	3f
-What Do Men Want?	3f
+What Do Men Want?	3fƌ
 What Do Those Old Films Mean?	3Sr
 What Do We See When We Look at the Sky ?	3f
 What Do You Call This Trash?	3M
@@ -168,12 +197,16 @@ What Do You Know?	3Sr
 What do you Meme?	3jk
 What Do You Say to a Naked Lady?	3fĂ
 What Do You See in Me?	3fā
+What Do You Take Me For?	3ƀ
+What Do You Want from Me	3žſƈ
 What Dreams May Come	2lďę
 What Drink Did	3f
-Whatever	2flāď
+What Else Is There?	3ſ
+Whatever	2flāďžƅƆƈ
 Whatever, Aleksander!|Mis iganes, Aleksander!	3ă
-What Ever Happened to Aunt Alice?	3fĂđ
-What Ever Happened to Baby Jane?	2lďđ
+Whatever Gets You thru the Night	2Žƈ
+What Ever Happened to Aunt Alice?	3fĂđƌ
+What Ever Happened to Baby Jane?	2lďđƌ
 What Ever Happened to Baby Toto?	3fĊ
 Whatever Happened to Corporal Cuckoo?	3Ě
 Whatever Happened to Gelitin	3Ą
@@ -187,35 +220,40 @@ Whatever Happened to the Hall of Fame?	3l
 Whatever Happened to the Likely Lads?	3Scr
 What Ever Happened to Timi	3fĄĊ
 Whatever Happened to Tyrell Biggs?	3Ą
-Whatever Happens	3ĄĢ
+Whatever Happens	3ĄĢſ
 Whatever Happens Next	3fĄ
 Whatever It Takes	2SfrăĎď
-Whateverland	3gj
+Whateverland	3gjƏƑ
 Whatever, Linda	3Sr
 Whatever Lola Wants	3fă
 Whatever Love Means	3f
 Whatever May Come	3fĄ
 Whatever the Cost	3fč
+Whatever U Like	3ſ
 Whatever Will Be, Will Be	2Sfrā
 Tudo Pode Dar Certo|Whatever Works	2făĎ
-What Every Girl Should Know	3f
+What Every Girl Should Know	3fƌ
 What Every Iceman Knows	3f
 Whatever You Can Spare	3fĂ
+Whatever You Like	3ſ
 Whatever You Say	2SfrăĊđ
-Whatever You Want	3Sr
+Whatever You Want	2SrŽžƀ
 Whatever You Wish	3fă
-What Every Woman Knows	2flĊĎď
-What Every Woman Learns	3f
-What Every Woman Wants	2fĊ
+What Every Woman Knows	2flĊĎďƌ
+What Every Woman Learns	3fƌ
+What Every Woman Wants	2fĊƌ
 What Feasts at Night	3l
-What Fools Men	3f
+What Fools Men	3fƌ
 What Fools Men Are	3f
+What For?	3ƀ
 What freedom!	3q
 What Fun We Were Having	3fĄđ
 What Gets Me Hot!	3fĀ
 What Girls Learn	3fă
 What Girls Never Say	3făĊ
+What God Wants, Part 1	3ž
 What Goes Around Comes Around	3ĄĊ
+What Goes On	3ƈ
 What Goes Up	3fă
 Quanto Mais Alto|What Goes Up	3lĚ
 Para que Serve uma Adaga de Vidro?|What Good Is A Glass Dagger?	3lę
@@ -223,7 +261,7 @@ What Happend to the Crocodile	3f
 What Happened at Hazelwood	3ě
 What Happened at St James	3f
 What Happened Here?	3Ą
-What Happened in the Tunnel	3fĊ
+What Happened in the Tunnel	3fĊƌ
 What Happened Last Night	3ăĄĊ
 What Happened, Miss Simone?	3fĄ
 What Happened on September 11	3fĄ
@@ -232,39 +270,45 @@ What Happened That Night?	3Ă
 What Happened Then?	3f
 What Happened to Andres Lapeteus?|Mis juhtus Andres Lapeteusega?	3f
 What Happened to Charlie Spencer	3fĀĊ
-What Happened to Father?	2fĊ
+What Happened to Father?	2fĊƌ
 What Happened to Harkness?	3fĊ
-What Happened to Janet Uzor	3l
+What Happened to Janet Uzor	3lƒ
 What Happened to Jean	3f
-What Happened to Jones	2flĊď
+What Happened to Jones	2flĊďƌ
 What Happened to Kerouac?	3fĀ
 What Happened to Mary	3f
 What Happened to Monday	2fsĄđ
 What Happened to Mr. Cha?	3fĊ
 What Happened to Pete	3f
 What Happened to Rosa	3f
+What Happened to That Boy	3Ɔ
 What Happened to the Thistle	3l
 What Happened to the Wolf?	3f
 What happened to this city?	3fĄ
 What Happened Was	3fāĎ
 What Happened with Filip Preradović	3fĂ
-What Happens at Night	3fl
+What Happens at Night	3flƊƋ
 What Happens in Vegas	2ăĊĎ
 What Happens Later	3f
 What Happens Next	2fĄĊ
+What Happens Tomorrow	3ſ
 What's With This Family|What Happens to My Family?	2Srĕ
 What Happiness Is	3Ą
 What Has Government Done to Our Money?	3l
 What Has That Woman Done to You?	3f
 ¿Qué he hecho yo para merecer esto?|What Have I Done to Deserve This?	2fĀ
+What Have They Done to My Song, Ma	3Ž
 What Have They Done to Your Daughters?	3fĀĂ
 What Have We Done to Deserve This?	3fĄĊ
 What Have We Learned, Charlie Brown?	3fĀ
+What Have You Done	3ſ
 Cosa avete fatto a Solange?|What Have You Done to Solange?	2fĂ
 What He Forgot	3f
 What Hetty Did	3l
-What I Did for Love	3fĈ
-What If...?	1NSdflrăĄĚ
+What Hurts the Most	3ſ
+What I Can Do for You	3žƈ
+What I Did for Love	3fĈƀ
+What If...?	1NSdflrăĄĚſƀ
 Wat Als?|What If?	3Sr
 What If? 2	3l
 What if Gargiulo Finds Out?	3fĀĊ
@@ -273,11 +317,15 @@ What If It's Raining	3Sr
 What If It's Us	3l
 What If the Moon Didn't Exist	3l
 Ya Çok Seversen|What If You Love Too Much	3Sr
+What I Go to School For	3ſ
 What I Have I Hold, Gentlemen...!	3fĀĊ
 What I Have Written	3fāď
 What I Like About You	2c
 What I Loved	3l
+What I'm After	3Ɔ
+What in the World	3Ž
 The What in the World? Quiz	3Sr
+What in XXXTarnation	3ƀ
 What Is a Madrasa?	3l
 What Is a Man Without a Moustache?	3fă
 O que é um autor?|What Is an Author?	3l
@@ -292,10 +340,11 @@ What Is Dyslexia?	3f
 What Is Father Doing in Italy?	3fĊ
 What is Happening With You?	3fĂ
 What Is Intelligence?	3l
-What Is It?	3fă
+What Is It?	3făƆ
 Quanto Vale ou É por Quilo?|What Is It Worth?	3bfă
 What Is Left?	3fĄ
-What Is Love	3Sfr
+What Is Life	3Žƈ
+What Is Love	3Sfrƀ
 What Is Man?	3l
 What Is Mathematics?	3l
 What is my faith	3l
@@ -312,10 +361,15 @@ What Is This Thing Called Science?	3l
 Que Fazer?|What Is to Be Done?	2l
 What Is to Be Done?	3l
 What Is with You, Nina?	3Ā
-What It Feels Like for a Girl	3Sr
+What It Feels Like	3Ɔ
+What It Feels Like for a Girl	2Srſ
+What It Is	3ſ
+What It's Like	3ž
 What It's Like Being Alone	3Sd
 What It Takes	3ă
 What Iva Recorded	3fă
+What I've Been Looking For	3ſ
+What I Was	3ƒ
 What I Wrote	3Sr
 What Josiah Saw	3f
 What Just Happened	2făĄĊď
@@ -323,23 +377,28 @@ What Just Happened??! with Fred Savage	3Sr
 What Katy Did	3l
 What Katy Did Next	3l
 What Keeps You Alive	3ftĄ
+What Kind of Fool	2ž
+What Kind of Man	3ƀ
 What Lies Below	3fđ
 What Lies Beneath	2Sră
 What Lies Between Us	3f
-What Lies in the Multiverse	3gjĜ
+What Lies in the Multiverse	3gjĜƎƏƑ
 What Lies Within	3fĄđ
 What'll We Do with Ragland Park?	3l
 What Lola Wants	3fĄ
-What Love Is	3făĎ
+What Love Is	3făĎƀ
 What Love Means	3f
+What Lovers Do	3ƀ
 What Love Will Do	3f
 What Lucía Saw	3f
 What Made Her Do It?	3f
+What Made You Say That	3ž
 What Madness!	3fĊ
 What Mad Universe	3lĚ
 What Maisie Knew	2flĄď
 What Makes a Battle	3f
 What Makes a Family	3f
+What Makes a Man	3ſ
 What Makes Daffy Duck?	3f
 What Makes Lizzy Dizzy	3Ċ
 What Makes Sammy Run?	3u
@@ -356,41 +415,42 @@ What Men Talk About. Continuation	3fĄĊ
 What Men Want	2fĄ
 What Might Have Been	3Ąď
 What Money Can Buy	3f
-What Money Can't Buy	3f
-What More Can I Give	2Ģ
+What Money Can't Buy	3fƌ
+What More Can I Give	2Ģſ
+What More Can I Say	3Ɔ
 What Moves Me	3Ā
 What Moves the Dead	3l
 What Moves You	3Ą
 What Must Be Said	3l
-What!? My Neighbors Are Demons!!?	3gj
+What!? My Neighbors Are Demons!!?	3gjƏ
 What Never Dies	3l
-What Never Was	3gj
+What Never Was	3gjƏƑ
 What Next?	2Sfor
-Um Expedicionário em Paris|What Next, Corporal Hargrove?	3fĊČ
-Amor... e Cervejas|What! No Beer?	3f
+Um Expedicionário em Paris|What Next, Corporal Hargrove?	3fĊČƌ
+Amor... e Cervejas|What! No Beer?	3fƌ
 What Nobody Can See	3fsĄ
-What No Man Knows	3f
+What No Man Knows	3fƌ
 What, No Men!	3f
 What No One Knows	3făđ
 What Not to Wear	2SrĔ
-What Now	3fĄĎ
+What Now	3fĄĎťƀ
 What Now, Catherine Curtis?	3Ă
 E agora? Lembra-me|What Now? Remind Me	3fĄ
 What on Earth!	2Sfrs
 What on Earth Have I Done Wrong?!	3făĊ
 O que Nosso Senhor Viu da Cruz|What Our Lord Saw from the Cross	3q
 What Planet Are You From?	2fsăĊ
-What Price Beauty?	3f
+What Price Beauty?	3fƌ
 What Price Confidence?	3o
 What Price Crime	3f
 What Price Decency	3f
 What Price Gloria?	3f
-What Price Glory?	2flĊČď
-What Price Goofy	3f
-What Price Hollywood?	2f
+What Price Glory?	2flĊČďƌ
+What Price Goofy	3fƌ
+What Price Hollywood?	2fƌ
 What Price Honesty?	3Ā
 What Price Honor?	3Ě
-What Price Innocence?	3f
+What Price Innocence?	3fƌ
 What Price Love?	3f
 What Price Loving Cup?	3f
 What Price Porky	3f
@@ -401,24 +461,25 @@ What Really Happens in Bali	3Sr
 What Really Happens in Thailand	3Sr
 What Really Happens on the Gold Coast	3Sr
 What Remains	2Sflrđ
-What Remains of Edith Finch	2gjąĜ
+What Remains of Edith Finch	2gjąĜƎƏ
 What Remains of Us	3fă
 What Richard Did	3fĄ
 What's 30... What's 40... What's 50...	3ĂĊ
 What's a Nice Girl Like You...?	3f
+WhatsApp	3Ɔ
 ¿Qué es el otoño?|What's Autumn?	3fĂ
-What's a Wife Worth?	3f
+What's a Wife Worth?	3fƌ
 What's Between Us	3fĄ
 What's Bred in the Bone	3l
 What's Bugging Seth	3fă
 What's Buzzin' Buzzard?	3f
-What's Buzzin', Cousin?	3f
-What's Cookin'?	3f
+What's Buzzin', Cousin?	3fƌ
+What's Cookin'?	3fƌ
 What's Cookin' Doc?	3f
 What's Cooking?	2SfrăĊ
-What's Cooking? with Jamie Oliver	3gj
+What's Cooking? with Jamie Oliver	3gjƎ
 What Scoundrels Men Are!	2fĊ
-Gilbert Grape - Aprendiz de Sonhador|What's Eating Gilbert Grape	1Ċ
+Gilbert Grape - Aprendiz de Sonhador|What's Eating Gilbert Grape	1ĊƋ
 What's Eating You	3Sr
 What's expected of us	3l
 What's for Dinner?	2Srĕ
@@ -426,16 +487,20 @@ What's for Dinner, Mom?	3fĄ
 What’s Going On?	2Sfră
 What's Going On up There?	3ă
 What's Goin' On There?	3Sr
+What's Golden	3Ɔ
 What's Good for the Goose	3fĊ
-What Shall I Do?	3f
+What Shall I Do?	3fƌ
 What Shall I Think?...	3l
+What Shall We Do Now?	3ƈ
 What Shall We Do with Our Old?	3f
 What shall we eat today	3Ĕ
+What's Happened To Your Love?	3ſ
 What's Happening!!	3Scr
 What's Happening Now!!	3Scr
+What She Came For	3ſ
 What She Said: The Art of Pauline Kael	3fĄ
 What She Wants for Christmas	3fĄĈ
-What's His Name	3f
+What's His Name	3fƌ
 What Should I Do?	2fĂć
 What Should You Do?	3SrĔ
 What's in a Name?	2flĄĊďĚ
@@ -443,35 +508,43 @@ What's inside the box?	3gją
 What's in the Dark?	3ě
 What's In The Fridge?	3Sr
 What's in the Picture	3Sr
-What's It All About?	3Sr
+What's It All About?	3SrƆ
+What's It Gonna Be?!	3ŤžſƆ
 What's Left of Me	3lĚ
 What's Left of My Life	3fĄ
 What's Life?	3fā
 What's Love	3Srĕ
 What's Love Got to Do with It	2fāď
+What's Luv?	3ſ
 What's Manzai?	3Ą
 What's Michael?	3M
 What's My Line?	3Sr
 What's My Lion?	3f
+What's My Name?|Who Am I?	3žſ
 What’s My Name: Muhammad Ali	3fĄ
 What's New	3Sr
 O que Há de Novo no Amor?|What's New About Love?	3fĄ
 What's New, Mr. Magoo?	3Sd
-What's New Pussycat?	2fu
+What's New Pussycat?	2fuƌ
 O Que Há de Novo, Scooby-Doo?|What's New, Scooby-Doo?	2Sd
+What's Next	3Ɔ
 What's Next for Sarah?	3Sr
 What's On	2Srĉ
 What's On Kyiv	3J
 What's Opera, Doc?	2f
 What's Parents?	3Ă
 What's Sauce for the Goose	3f
-What's So Bad About Feeling Good?	3fĊ
+What's So Bad About Feeling Good?	3fĊƌ
 What's the Big Idea?	3Sd
+What's the Difference	3Ɔ
+What's the Frequency	3ž
 What's the Matador?	3f
 What's the Matter with Helen?	3ftĂđ
 What's the Matter with Kansas?	3fă
 What's the Meaning?	3Sr
 What's the New?	3āĊ
+What's the New Mary Jane	3ž
+What's the Pressure	2ƀ
 What's the problem?	3Sr
 What's the Time in Your World?	3fĄ
 What's the Use of Crying	3Ă
@@ -480,15 +553,16 @@ What's the Vig?	3ăĊ
 What's the World Coming To?	3f
 What's the Worst That Could Happen?	2făĊ
 What's the Youth?	3Srĕ
+What's This Life For	3ž
 What Still Remains	3fĄđ
 What's to Become of the Boy?	3l
 What Strange Paradise	3l
 What Strange Stars and Skies	3Ě
-What's under your blanket !?	3gj
-What's under your blanket 2 !?	3gj
-What's Up|What's Up, Doc?	2SfruĂĎĕ
+What's under your blanket !?	3gjƏ
+What's under your blanket 2 !?	3gjƏ
+What's Up|What's Up, Doc?	2SfruĂĎĕƅ
 Ódiquê?|What's Up?	3bfă
-What's Up, Doc?	2SfrĀĊ
+What's Up, Doc?	2SfrĀĊƆ
 What's Up Doods?	3Sr
 What's Up Downunder	3Sr
 What's Up Fox	3Srĕ
@@ -496,38 +570,43 @@ What's up France ?	3Sr
 What's Up Nurse!	3fĀĂĊ
 What's Up, Scarlet?	3fă
 What's Up Superdoc!	3fĀĂĊ
-What's Up, Tiger Lily?	2f
+What's Up, Tiger Lily?	2fƌ
 What's Up Warthogs!	3Sr
 What's Up With Secretary Kim	3f
+What's Up with That	3ž
 What's with Andy?	2Sd
 What's with Baum?	3l
 What's Within	3f
 What's with This Granny!?	3fĄĊ
 What's with Wheat?	3Ą
-What's Worth While?	3f
+What's Worth While?	3fƌ
 What's Wrong With Angry?	3l
 What's Wrong with Mom?	3Ą
 What's Wrong with Nanette?	3f
 What's wrong with the Picture	3fā
-What's Wrong with the Women?	3f
+What's Wrong with the Women?	3fƌ
 What's Wrong with the World	3l
 What's Wrong with This Picture	3ă
-What's Your Hurry?	3f
-What's Your Husband Doing?	3fĊ
+What's Your Fantasy	3ſƆ
+What's Your Flava?	3ſ
+What's Your Hurry?	3fƌ
+What's Your Husband Doing?	3fĊƌ
 What's Your Job Daddy?	3fĄ
+What's Your Name	3ſƅ
 What's Your News?	3Sr
 What's Your Number?	2fĄĎ
 What's Your Poo Telling You?	3l
 What's Your Raashee?	3făĎ
 What's Your Racket?	3f
-What's Your Reputation Worth?	3f
+What's Your Reputation Worth?	3fƌ
 What's Your Sign?	2fĂĄĊ
+Whatta Man	3ƀƅ
 Whattamen	3Sr
 What the Bleep Do We Know!?	3fsă
-What The Box?	3gjğ
+What The Box?	3gjğƎƏ
 What the Buddha Taught	3l
 What the Butler Saw	1SflrĊĔ
-What The Car?	3gjąĞ
+What The Car?	3gjąĞƏƐ
 What the Clash?	3gją
 What the Daisy Said	3f
 What the Day Owes the Night|Ce que le jour doit à la nuit	2flĄď
@@ -537,24 +616,28 @@ What the Deaf Man Heard	3f
 What the Dickens	3Sr
 What the Doctor Ordered	3f
 What the Dormouse Said	3l
-What the Dub?!	3gjĜ
+What the Dub?!	3gjĜƎƏ
 What the Duck	3Sr
 What the Eye Doesn't See	3ă
 What the Fish	3fĄ
 What the Gods Decree	3f
-What the Golf?	3gjąĜ
+What the Golf?	3gjąĜƎƏƐ
 What the Health	3fĄ
 What! The Heist	3f
+What the Hell	2ƀ
+What the Hell Have I	3ž
 What The Hell Is Love	3Sr
 What the Jatt!!	3ĄĎ
 What the Love! with Karan Johar	3Sr
 What the Master Would Not Discuss|Zi Bu Yu	3l
+What Them Girls Like	3ſƆ
 What the Moon Brings	3l
 What the Moon Saw	3ā
 What the Old Man Does is Always Right	3l
 What the Papers Say	3Sr
 What the Romans Did for Us	3Sr
 What the Rose did to the Cypress	3l
+What These Bitches Want	3ſ
 What the Snow Brings	3fă
 What the Stones Tell	3fČ
 What the Stuarts Did for Us	3Sr
@@ -564,10 +647,14 @@ O que a Tartaruga falou para Aquiles|What the Tortoise Said to Achilles	3l
 What the Tudors Did for Us	3Sr
 What the Victorians Did for Us	3Sr
 O que a água me deu|What the Water Gave Me	3q
+What the Water Gave Me	3ƀ
 What the Waters Left Behind	3ftĄ
+What They Always Tell Us	3ƒ
 What They Found	3f
 What They Had	3fĄ
+What They Want	3Ɔ
 Che ora è?|What Time Is It?	3fĀāĊ
+What Time Is It?	3ſ
 What Time Is It There?	3fă
 What Timmy Did	3l
 What To Do In A Zombie Attack	3f
@@ -578,6 +665,9 @@ What to Eat Now	3Sr
 What to Expect When No One's Expecting	3l
 What to Expect When You're Expecting	2ĄĎď
 O Que Esperar Quando Você Está Esperando|What to Expect When You're Expecting	3l
+What Took You So Long?	3ſ
+What U need?	3ƅ
+What Up	3Ɔ
 What Up with That	3Sr
 WhatUwant	3Sr
 What Waits Below	3fstĀċ
@@ -605,6 +695,7 @@ What We Left Behind	3Ą
 What We Lose to Love	3Sr
 What Went Down	3Sr
 What Went Wrong?	3l
+What We're All About	3ſ
 What we remember	3Ā
 What Were You Thinking?	3jk
 What We Started	3fĄ
@@ -616,15 +707,15 @@ What Will He Do with It?	3l
 Que Farei Eu com Esta Espada?|What Will I Do with This Sword?	3fĂ
 What Will People Say	2fĄ
 What Will You Do When You Catch Me?	3fĂĊ
-What Wives Want	3f
+What Wives Want	3fƌ
 What Women Did for Me	3f
 What Women Dream	3fĊ
 What Women Love	3f
 What Women Should Know	3l
 What Women Suffer	3f
-What Women Want	1să
+What Women Want	1săƌ
 Wo Zhi Nu Ren Xin|What Women Want	3fĄĎ
-What Women Will Do	3f
+What Women Will Do	3fƌ
 What Would Beethoven Do?	3Ą
 What Would Brian Boitano Make?	3Sr
 What Would Diplo Do?	3Sr
@@ -632,17 +723,31 @@ What Would Jesus Buy?	3fă
 What Would Jesus Do?	3Ą
 What Would Ryan Lochte Do?	3SrĔ
 What Would Sal Do?	3Sr
-What Would You Do?	2Sfr
+What Would You Do?	2Sfrƌ
 What Would You Do, Chums?	3f
+What Y'all Want	3Ɔ
+What Ya Wanna Do	3Ɔ
+What Ya Want	3Ɔ
+What Yo Name Iz?	3Ɔ
+What You Are	3ſ
 What You Can See From here	3fď
+What You Do	3ƀ
+What You Don't Know	3ſ
 What You Don't See	3ăĄ
+What You Got	3ſƈ
+What You Know	3ƀ
 What You Mean We?	3fĀ
 What You Never Knew	3fă
 What Young India Wants	3l
 What Young Men Do	3fĄ
+What You're Doing	2ƈ
+What You're Proposing	3ƈ
 What You Seek, You Will Find	3l
+What You Waiting For	3ƅ
+What You Want	3ƀƆ
 What You Will!	3q
 What You Wish For	3f
+What You Won't Do for Love	3Ž
 What Zit Tooya	3e
 What'z Up?	3Sr
-Whatzupwitu	2Ģ
+Whatzupwitu	2Ģž

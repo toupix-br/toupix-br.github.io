@@ -1,47 +1,51 @@
 SG	3M
-SG 01 Hoechst	3Ot
-SG 05 Pirmasens	3Ot
-SG 06 Betzdorf|SG Betzdorf	3Ot
+SG 01 Hoechst	3Otǀ
+SG 05 Pirmasens	3Otǀ
+SG 06 Betzdorf|SG Betzdorf	3Otǀ
 SG 2000 Mülheim-Kärlich	3t
-SG Adenstedt	3Ot
+SG Adenstedt	3Otǀ
 Sgairneach Mhòr	3m
-SG Andernach	3Ot
+SG Andernach	3Otǀ
 Società Ginnastica Andrea Doria|SG Andrea Doria Genova	3t
 Sgarabhaigh	3i
 Sgarbh Breac	3m
-SG Arheilgen	3Ot
+SG Arheilgen	3Otǀ
 An Sgarsoch	3m
 Sgaru Falls|Sgaru	3BC
 Sgat Mòr and Sgat Beag	3i
-SG Aulendorf	3Ot
-SG Aumund-Vegesack	3Ot
-SG Bad Breisig	3Ot
-SG Barockstadt Fulda-Lehnerz	3Ot
-SG Bergmann-Borsig	3Ot
-Sportgemeinschaft Bornim e. V.|SG Bornim	3Ot
+SG Aulendorf	3Otǀ
+SG Aumund-Vegesack	3Otǀ
+SG Bad Breisig	3Otǀ
+SG Barockstadt Fulda-Lehnerz	3Otǀ
+SG Bergmann-Borsig	3Otǀ
+Sportgemeinschaft Bornim e. V.|SG Bornim	3Otǀ
 SG Bromberg	3t
-SG Chemnitz-West	3Ot
+SG Chemnitz-West	3Otǀ
 SG Dresden-Friedrichstadt	3t
-SG Dresden Striesen	3Ot
-SG Düren 99	3Ot
+SG Dresden Striesen	3Otǀ
+SG Düren 99	3Otǀ
 SG Dynamo Erfurt	3t
 SG Dynamo Hohenschönhausen	3t
-SG Dynamo Schwerin	3Ot
-SG Egelsbach	3Ot
+SG Dynamo Schwerin	3Otǀ
+SG Egelsbach	3Otǀ
 Sgeir Cùl an Rubha	3i
 Sgeir nam Feusgan	3i
+SG Empor Klein Wanzleben	3ǀ
 Sgeotasaigh	3i
 SGFC Eagles Maryland	3t
-SG Finnentrop/Bamenohl	3Ot
+SG Finnentrop/Bamenohl	3Otǀ
+SG Fuchsmühl	3ǀ
 S.G. Gallaratese A.S.D.	3OtĂ
-SG Germania Wiesbaden	3Ot
-SG Großaspach Sonnenhof|SG Sonnenhof Großaspach	2Ot
-SG Heidelberg-Kirchheim	3Ot
+SG Germania Wiesbaden	3Otǀ
+SG Gesundbrunnen Berlin	3ǀ
+SG Großaspach Sonnenhof|SG Sonnenhof Großaspach	2Otǀ
+SG Heidelberg-Kirchheim	3Otǀ
 Escola de Economia de Varsóvia|SGH Warsaw School of Economics	2U
 Sgiath a' Chàise	3m
 Sgiath Chùil	3m
 River Sgitheach|Abhainn Sgitheach|Sgitheach	3r
 SGL Arena|WWK Arena	2E
+SG Lütgendortmund	3ǀ
 S Goiás|USS Trumpetfish|Trumpetfish	3N
 Sgonico	3ceł
 Sgòr an Lochain Uaine	2m
@@ -55,22 +59,24 @@ Sgorr na Dìollaid	3m
 Sgorr nam Fiannaidh	3m
 Sgòrr nan Lochan Uaine	3m
 Sgòrr Ruadh	3m
-SG Post/Süd Regensburg	3Ot
-SG Quelle Fürth	3Ot
+SG Post/Süd Regensburg	3Otǀ
+SG Quelle Fürth	3Otǀ
 Əsgəran museum|Əsgəran	3u
 's Gravenkasteel	3k
 's Gravenmoer	3ceţ
 FC 's-Gravenzande|'s-Gravenzande	3t
 's-Gravenzande	3ceţ
 Sgribhis-bheinn	3m
-SG Rotation Leipzig	3Ot
+SG Rommerz	3ǀ
+SG Rotation Leipzig	3Otǀ
 SGS Essen	2t
-SG SS Straßburg	3Ot
-SG Stadtmitte Berlin	3Ot
+SG SS Straßburg	3Otǀ
+SG Stadtmitte Berlin	3Otǀ
+SG Stern Kaulsdorf	3ǀ
 S Guanabara|USS Dogfish|Dogfish	3N
 An Sgùman	3m
 Sgùman Còinntich	3m
-SG Union Solingen	3Ot
+SG Union Solingen	3Otǀ
 Sgurgola	3ceł
 An Sgùrr	3m
 Sgùrr a' Bhealaich Dheirg	3m
@@ -141,10 +147,10 @@ Sgùrr nan Spainteach	3m
 Sgùrr na Ruaidhe	3m
 Sgùrr na Sgine	3m
 Sgùrr Thuilm	3m
-SGV Freiberg	3Ot
-SG Volkspolizei Potsdam	3Ot
-SG Wattenscheid 09	2O
+SGV Freiberg	3Otǀ
+SG Volkspolizei Potsdam	3Otǀ
+SG Wattenscheid 09	2Oǀ
 Sgwd Gwladys	3BC
 Sgwd Henrhyd	3BC
 Sgwd yr Eira	3C
-SG Zwickau	3Ot
+SG Zwickau	3Otǀ

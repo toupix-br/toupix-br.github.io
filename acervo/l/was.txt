@@ -37,11 +37,11 @@ Wasgamuwa National Park|Wasgamuwa	3BP
 Mount Washakie|Washakie	3m
 Washakie Needles	3m
 Washboard Falls|Washboard	3BC
-Washburn University|Washburn	3U
+USS Washburn|Washburn	3N
 Mount Washburn|Washburn	3m
+Washburn University|Washburn	3U
 River Washburn|Washburn	3r
 Washburn Lake|Washburn	3L
-USS Washburn|Washburn	3N
 Washburn Island|Washburn	3i
 Washburn	2cnƇƛƶ
 Washburne Soccer and Track Stadium|Washburne Soccer and Track	3E
@@ -56,9 +56,9 @@ Mount Washigatō|Washigatō	3m
 Wāshīm	3acĿ
 Washimi Bridge|Washimi	3o
 Washingborough	3ceİ
-Lago Washington|Lake Washington|Washington	2L
 USS Washington|Washington	1N
 Mount Washington|Washington	2cnƇƞ
+Lago Washington|Lake Washington|Washington	2L
 Washington Bridge|Washington	2Bo
 SS Washington|Washington	3N
 Washington Island|Washington	3i

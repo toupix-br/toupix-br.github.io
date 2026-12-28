@@ -1,6 +1,6 @@
 John Fabel	3c
 John, le vieux Faber|John Faber	3p
-John Fabian|John M. Fabian	1ĕ
+John Fabian|John M. Fabian	1ĕǽ
 John Fabian Witt	3Wě
 John Facenda	3Dm
 John Faed	3p
@@ -14,7 +14,7 @@ John Fahy	3CEF
 John Faiman	3EĪ
 John Fairbairn	3EĞ
 John Fairbrother	3EF
-John Fairchild	3EKW
+John Fairchild	3EKWǡ
 John Fairclough	3c
 John Fairfax	2EW
 John Fairfax-Blakeborough	3W
@@ -22,7 +22,7 @@ John Fairgrieve	3E
 John Fair Stoddard	3ct
 John Fairweather	3r
 John Faithfull Fleet	3ě
-John Fajardo	3EF
+John Fajardo	3EFǫ
 John F. Akers	3cy
 John Falb	3EP
 John Falchenberg	3Eī
@@ -42,16 +42,16 @@ John Fannin	3EQc
 John Fanning	3EW
 John Fanning Watson	3ě
 John Fante	2W
-John Fantham	3EF
+John Fantham	3EFǥ
 John Farano	3EP
 John Fardell	3WĴ
 John Farey Sr.|John Farey	2Wct
 John Farey|John Farey, Jr.	3Wc
 John Farinacci	3E
 John Farleigh	3p
-John Farley	3EaĪ
+John Farley	3EaĪǳǶ
 John Farlinger	3E
-John Farmer	2EFgmpě
+John Farmer	2EFgmpěǼ
 John Farncombe Sanders	3p
 John Farndon	3Wm
 John Färngren	3s
@@ -65,7 +65,7 @@ John Farquharson	3r
 John Farra	3E
 John Farragher	3E
 John Farrar	3cmtu
-John Farrell	1EWmrsĮ
+John Farrell	1EWmrsĮǵ
 John Farrell Easmon	3Ĕ
 John Farrelly	3d
 John Farrington	3CEF
@@ -73,7 +73,7 @@ John Farris	2EWdĪ
 John Farrow	2EWadĬĮ
 John Farry	3m
 John Fasano	3ad
-John Fashanu	3EF
+John Fashanu	3EFǥǮ
 John F. Asmus	3c
 John Fassel	3EĪ
 John Fassler	3r
@@ -84,7 +84,7 @@ John Faulkner	2EFPWamp
 John Faull	3E
 John Faunce Leavitt	3p
 John Faunthorpe	3E
-John Faust	3EFg
+John Faust	3EFgǨ
 John Fauvel	3Wctě
 John Favier	3E
 John Fawcett	2Wadhm
@@ -147,10 +147,11 @@ John Fegan	3Ea
 John Feild	3c
 John Feinberg|John Samuel Feinberg	3f
 John Feinstein	3W
+John Feir	3ǳ
 John F. Eisenberg	3cy
 John Feistel	3a
 John Fekner	3mp
-John Felagha	3EF
+John Felagha	3EFǪ
 John Feldmann	3muķ
 John Felix Jones|James Felix Jones	1Qc
 John Fell	3Wmħ
@@ -161,7 +162,7 @@ John Felton	3E
 John Feltwell	3cy
 John F. Emmel	3cy
 John Fenlon	3EK
-John Fenn	1WcĚě
+John Fenn	1WcĚěǽ
 John Fennell	3E
 John Fenning	3ES
 John Fenton	3Eī
@@ -170,7 +171,7 @@ John Fenwick|Sir John Fenwick, 3rd Baronet	3ĝ
 John Fenwick Kitto	3W
 John Fereday	3E
 John Fergus	3EP
-John Ferguson	1EFWcmĔ
+John Ferguson	1EFWcmĔǏ
 John Ferguson Cathcart	3cy
 John Ferguson McLennan	3cě
 John Ferguson Weir	3ps
@@ -178,7 +179,7 @@ John Fergusson	3E
 John Fernandes	3m
 John Fernando Encarnacao	3m
 John Ferneley	3p
-John Fernhout	3EFd
+John Fernhout	3EFdǩ
 John Fernside	3a
 John Fernström	3hm
 John Ferraby	3W
@@ -188,7 +189,7 @@ John Ferrar	3W
 John Ferraro	3EĪ
 John Ferrell	3E
 John Ferren	3ps
-John Ferriar	3WĔ
+John Ferriar	3WĔǵ
 John Ferrier	3EP
 John Ferrillo	3m
 John Ferriols	3EK
@@ -196,7 +197,7 @@ John Ferris	3EN
 John Ferriter	3m
 John Ferritto	3hm
 John Fery	3p
-John Feskens	3EF
+John Feskens	3EFǩ
 John Fethers	3E
 John Fewster	3cyĔ
 John F. Feldhusen	3ě
@@ -236,19 +237,19 @@ John Fiddler	3m
 John Fidge	3E
 John Fidler	3E
 John Fieandt	3EX
-John Fiedler	2a
-John Field	22EWhmnĨĪ
+John Fiedler	2aǶ
+John Field	22EWhmnĨĪǵ
 John Fieldhouse	3E
 John Fielding	3EF
 John Fielding Crigler	3Ĕ
 John Fields	3EKm
 John Fifer	3EĮ
 John Fifita	3E
-John Figueroa	3W
+John Figueroa	3Wǵ
 John Fihelly	3E
 John Fike	3EĮ
 John Filak	3EĪ
-John Filan	3EFg
+John Filan	3EFgǬ
 John Filippi	3EP
 John Filson	3QWě
 John Fina	3EĪ
@@ -266,14 +267,14 @@ John Finlay	2EFQW
 John Finlayson	3W
 John Finley	3Qm
 John Finley Williamson	3hm
-John Finn	2Ead
-John Finnegan	2EFQa
+John Finn	2EadǶ
+John Finnegan	2EFQaǶ
 John Finnemore	3Wa
 John Finner	3EĮ
 John Finney	3hm
 John Finnie	3p
 John Finnigan	3CEF
-John Finnis	2Qf
+John Finnis	2Qfǽ
 John Fintan Daly	3C
 John Fiore	3ahmĨ
 John Fiorito	3m
@@ -281,19 +282,19 @@ John Firminger Duthie	3cy
 John Firth	2EWĮ
 John Fiscalini	3EĮ
 John Fischer	1EmpĀĨĩĭĮ
-John Fishbaugher	3EF
+John Fishbaugher	3EFǬ
 John Fishel	3EĮ
-John Fisher	1EFPUWchm
+John Fisher	1EFPUWchmǼ
 John Fiske	2Wacfě
-John Fitch	21Ecmt
-John Fitchett	3W
+John Fitch	21Ecmtǽ
+John Fitchett	3Wǵ
 John Fitsioris	3EK
 John Fitzallen Moore	3c
-John Fitzgerald	1FWcfĪīĮ
+John Fitzgerald	1FWcfĪīĮǬ
 John Fitzgibbon	3E
 John Fitz Marshall	3p
 John Fitzmaurice	3ě
-John Fitzpatrick	2EFPĪĮ
+John Fitzpatrick	2EFPĪĮǏǭ
 John FitzRoy|John FitzRoy, 9th Duke of Grafton	3EP
 John FitzSimons	2EF
 John Fizer	3W
@@ -301,7 +302,7 @@ John F. J. Herbert	3ES
 John F. Jowitt	3cy
 John F. Jungclaussen	3ě
 John F. Kavanagh|John Francis Kavanagh	3ps
-John F. Kelly	1ĝ
+John F. Kelly	1ĝǽ
 John F. Kennedy	1W
 John Kieran|John F. Kieran	3Wc
 John F. Knott	3p
@@ -322,16 +323,16 @@ John Flavelle	3ET
 John Flavel Mines	3W
 John Flavin|JP Flavin	2EmuīĮ
 John F. Lawrence	1cy
-John Flaxman|John Flaxman Jr.|John Flaxman Sr.	2Wps
-John Fleck	2EFa
+John Flaxman|John Flaxman Jr.|John Flaxman Sr.	2Wpsǵ
+John Fleck	2EFaǯǶ
 John Fleer	3o
 John Fleeting	3a
-John Fleming	1CDEFWcmpryĔ
+John Fleming	1CDEFWcmpryĔǚ
 John C. Fleming|John Fleming	3Ĕ
 John Fleming Wilson	3W
 John Flemming	3EP
 John Flesch	3E
-John Fletcher	1ESWmĪ
+John Fletcher	1ESWmĪǵ
 John Fletcher Horne	3W
 John Fletcher Hurst	3W
 John Fletcher Moulton	3ct
@@ -344,7 +345,7 @@ John F. Link Sr.	3d
 John Flinn	3EĮ
 John Flint	3E
 John Flint South	3Ĕ
-John Flood	2CEFW
+John Flood	2CEFWǥ
 John Floore	3m
 John Florea	3d
 John Floreani	3m
@@ -372,7 +373,7 @@ John F. Murray	1Ĕ
 John F. Noll	3W
 John F. O. Bilson	3ě
 John Fodi	3m
-John F. O'Donohue	3a
+John F. O'Donohue	3aǶ
 John Fogarty	2EĮ
 John Fogerty	2ruķ
 John Folau	3E
@@ -388,15 +389,15 @@ John Fonville	3m
 John Foord-Kelcey	3E
 John Foot	3ě
 John Foran	3ě
-John Forbes	1CEFWcmryĔĝ
+John Forbes	1CEFWcmryĔĝǵ
 John Forbes Bryant	3W
 John Forbes Hogan	3r
-John Forbes Nash	1ctě
+John Forbes Nash	1ctěǽ
 John Forbes-Robertson	3a
 John Forbes Royle	3cyĔ
 John Forbes Watson	3cyĔ
 John Force	3EP
-John Ford	1EFKWamĪĬĮ
+John Ford	1EFKWamĪĬĮǵǶǽ
 John Ford Coley	3muĨķ
 John Forde	3E
 John-Ford Griffin	3EĮ
@@ -421,23 +422,23 @@ John Forssman	3Ĕ
 John Forster	2EWmě
 John Forster Alcock	3EF
 John Forsyth	3EF
-John Forsythe	2a
+John Forsythe	2aǶ
 John Forté	3Rdm
 John Fortenberry	3d
 John Fortescue|John William Fortescue	3Wě
 John Forth	3E
-John Fortune	3Wa
+John Fortune	3Waǳ
 John Foruria	3EĪ
 John F. O'Ryan	3ĝ
 John Forzani	3E
 John F. Osborne	3W
 John Foss	3m
-John Foster	1EFWcdfmpryĮ
+John Foster	1EFWcdfmpryĮǙ
 John Foster Kirk	3Wě
 John Foster, Sr.	3r
 John Foster Warner|J. Foster Warner	3r
 John Fothergill	3WcyĔ
-John Foti	3E
+John Foti	3Eǰ
 John Fought	3Eĭ
 John Foulcher	3W
 John Foulds	3hm
@@ -448,14 +449,14 @@ John Fourie	3Eĭ
 John Fowke	3E
 John Fowler|Sir John Fowler, 1st Baronet	2EFWcpr
 John Fowles	1W
-John Fox	1EKWcdhmtĪĮ
+John Fox	1EKWcdhmtĪĮǳ
 John Fox Jr.|John Fox	3W
 John Richard Fox|John Fox	3p
 John Foxal	3W
 John Foxcraft	3E
-John Foxe	2Wcfyě
+John Foxe	2WcfyěǼ
 John Fox Watson	3EFĤ
-John Foxx	3mpķ
+John Foxx	3mpķǿ
 John Foy	3E
 John F. Palmer	3m
 John F. Peberdy	3cy
@@ -481,9 +482,9 @@ John Francis Bray	3ě
 John Francis Brewer	3Wm
 John Francis Campbell	1WĴ
 John Francis, Count McCormack|John McCormack	3Om
-John Francis Daley	2adm
+John Francis Daley	2admǶ
 John Francis D'Alton|John D'Alton	3W
-John Francis Dillon	3ad
+John Francis Dillon	3adǶ
 John Francis Dodge	3Ğ
 John Francis Donoghue	3c
 John Francis Duggan	3W
@@ -521,7 +522,7 @@ John Francis Twisden	3ct
 John Francis Uncles	3ĝ
 John Francis Wade	3Wm
 John Francis Walker	1cy
-John Francis Waller	3W
+John Francis Waller	3Wǵ
 John Francis Waters	3W
 John Francis Xavier O'Conor	3W
 John Franco	1EĮ
@@ -536,7 +537,7 @@ John Franken	3EK
 John Frankenheimer	2d
 John Peter Frankenstein|John Frankenstein	3ps
 John Rigby|John Frankland Rigby	2ENScptė
-John Franklin|John Franklin III	2EFQacyĪ
+John Franklin|John Franklin III	2EFQacyĪǳ
 John Franklin-Adams	3c
 John Franklin Bardin	3W
 John Franklin Bobbitt	3W
@@ -544,7 +545,7 @@ John Franklin Carter	3W
 John Franklin Crowell	3ě
 John Franklin Daniel III	3c
 John Franklin Earhart	3p
-John Franklin Enders	2cyĔ
+John Franklin Enders	2cyĔǽ
 John Franklin Koenig	3p
 John Franklin Miller	3ĝ
 John Franklin-Myers	3EĪ
@@ -558,7 +559,7 @@ John Fransham	3W
 John Frantz	3EĪ
 John Frare	3E
 John Frascatore	3EĮ
-John Fraser	1CEFTWacprtyĔ
+John Fraser	1CEFTWacprtyĔǬǯǵ
 John Frawley	3ETa
 John F. Rawls	3cy
 John Frayn Turner	3W
@@ -588,7 +589,7 @@ John Frederick Demartini	3W
 John Frederick Dewey	3c
 John Frederick Dodd	3r
 John Frederick Fogerty	3r
-John Frederick Freeman	3W
+John Frederick Freeman	3Wǵ
 John Frederick Frelinghuysen	3ĝ
 J. F. Gates Clarke|John Frederick Gates Clarke	3cy
 John Frederick Goddard	3c
@@ -625,25 +626,25 @@ John Frederik Hulk|John Hulk	3p
 John Frederiksen	3EF
 John Fredriksson	3E
 John Fredrik Strøm	3EF
-John Fredrix	3EF
+John Fredrix	3EFǩ
 John Fred Young	1mħ
-John Fredy Pérez Lizarazo	3EF
-John Fredy Salazar	3EF
+John Fredy Pérez Lizarazo	3EFǫ
+John Fredy Salazar	3EFǫ
 John Freedman	3E
 John Freeland	3W
 John Freely	3Wcě
 John Freeman	1EFWapĮ
 John Freeman Loutit	3Ĕ
-John Freeman Milward Dovaston	3Wcy
+John Freeman Milward Dovaston	3Wcyǵ
 John Freemantle	3E
 John Freeman Young	3W
 John Freer	3E
-John Freeth	3Wm
+John Freeth	3Wmǵ
 John Freind	3cĔ
 John F. Reinert	3cy
 John Freitag	3ES
 John Freke	3Ĕ
-John French|John French, 1st Earl of Ypres	2EPcmĔĝķ
+John French|John French, 1st Earl of Ypres	2EPcmĔĝķǽ
 John French Conklin	3ĝ
 John Frenett	3mu
 John Frere	3cě
@@ -656,7 +657,7 @@ John Fricke	3W
 John F. Rider	3W
 John Friedberg	3E
 John Friedlander	3ct
-John Friedmann	3Wa
+John Friedmann	3Waǳ
 John Friedrich	1a
 John Friedrich Vuilleumier	3W
 John Friend	3E
@@ -685,7 +686,7 @@ John Dutton Frost|John Frost	2E
 John Frost	2EFcpyě
 John Frowen	3EF
 John F. R. Seitz	3ĝ
-John Fruhmorgen	3EF
+John Fruhmorgen	3EFǬ
 John Frusciante	2ķ
 John Frushard Waddington	3W
 John Frush Knox	3W
@@ -696,7 +697,7 @@ John Fryer	2WcmyĔ
 John Fryer Thomas Keane	3Q
 John Frykman	3ě
 John F. Sandner	3ě
-John F. Seitz	3c
+John F. Seitz	3cǽ
 John F. Shelton	3E
 John F. Sheridan	3am
 John F. Simpson Sr.	3E
@@ -707,16 +708,16 @@ John F. Sullivan	3EK
 John F. Sweets	3ě
 John F. Tobin	3Eī
 John F. Townsend	3cy
-John Fugelsang	3Wa
+John Fugelsang	3Waǳ
 John Fugh	3ĝ
 John Fuhrer	3E
-John Fujioka	3a
+John Fujioka	3aǶ
 John Fulgham	3EĮ
 John Fulkerson	3EK
 John Fullarton	3ě
 John Fullbright	3m
 John Fuller	2EmpsĮ
-John Charles Fuller|John Fuller	3W
+John Charles Fuller|John Fuller	3Wǵ
 John Fuller Russell	3W
 John Fulleylove	3p
 John Fullington	3EĪ
@@ -731,7 +732,7 @@ John Fundi	3s
 John Funnell	3E
 John Fuqua	3EĪ
 John Furber Dexter	3W
-John Furey	3a
+John Furey	3aǶ
 John Furia Jr.	3W
 John Furie	3EF
 John Furla	3E

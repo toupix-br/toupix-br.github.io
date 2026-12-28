@@ -1,22 +1,23 @@
-Heo Beom-san	3EF
+Heo An-na	3ǳ
+Heo Beom-san	3EFǬ
 Heo Bumwook	3d
 Heo Cham	3m
 Heo Chan	3m
 Heo Chang-beom	3E
 Heo Chan-mi	3mĒ
 Heo Cheol	3d
-Heo Chohui	2Wp
-Heo Dong-ho	3EF
+Heo Chohui|Hŏ Nansŏrhŏn	2Wpǵ
+Heo Dong-ho	3EFǬ
 Heo Dong-won	3a
 Heo Eun	3a
 Heo Eun-jung	3a
-Heo Ga Yoon	2amĒ
+Heo Ga Yoon	2amĒǴ
 Heo Geon-yep	3EĮ
 Heo Geun-uk	3W
 Heo Gi-ho	3a
 Heo Gong	3m
 Heo Gwan-hoe	3EĮ
-Heo Gyun	2Wf
+Heo Gyun	2Wfǵ
 Heo Hoon	3EK
 Heo Hu	3W
 Heo Hwan	3EN
@@ -29,11 +30,12 @@ Heo In-moo	3d
 Heo In-seo	3EĮ
 Heo Iseul	3a
 Heo Jae-ho	3a
-Heo Jae-nyeong	3EF
-Heo Jae-won	3EF
+Heo Jae-nyeong	3EFǬ
+Heo Jae-won	3EFǬ
 Heo Jang-gang	3ad
 Heo Janghoi	3E
-Heo Ja-ung	3EF
+Heo Ja-ung	3EFǬ
+Heo Jeong|Ho Chong	2ǽ
 Heo Jeong-eun	3a
 Heo Jeong-gyu	3a
 Heo Jin	2Eam
@@ -43,29 +45,31 @@ Heo Joon	3EĮ
 Heo Joon-ho|Huh Joon-ho	3am
 Heo Jun	2EaĔĮ
 Heo Jung-min	3am
-Heo Jun-ho	3EF
+Heo Jun-ho	3EFǬ
 Heo Jun-hyeok	3EĮ
 Heo Jun-hyuk	3EĮ
 Heo Jun-il	3d
 Heo Jun-Nyung	3E
 Heo Jun-seok	3a
-Heo Keon	3EF
+Heo Keon	3EFǬ
 Heok Hee Ng	3cy
-Heo Koliada	3W
+Heo Koliada	3Wǵ
 Heo Kwang-hee	3E
-Heo Kyeong-hwan	3am
+Heo Kyeong-hwan	3amǳ
 Heo Kyu	3m
 Heo Kyu-ok	3EĮ
 Heol Telwen	3m
 Heo Manha	3W
 Heo Man-won	3f
+Heo Min	3ǳ
 Heo Min-gyeong	3E
 Heo Min-ho	3E
-Heo Mok	2Wfp
+Heo Mok	2Wfpǵ
 Heo Myeong-haeng	3ad
 Heonae	3W
 Heo Nam-jun	3a
-An Heon-mi	3W
+An Heon-mi	3Wǵ
+HEOPOP	3ǲ
 Heorhii Afanasiev	3ě
 Heorhii Antonenko	3EĬ
 Heorhii Avramenko	3a
@@ -105,7 +109,7 @@ Heorhii Vlasovych Shlakanov	3r
 Heorhii Vysotskyi	3cy
 Georgy Yakutovich|Heorhii Yakutovych	3p
 Heorhij Ahratina	3m
-Heorhij Delijew|Georgy Deliev	3Wadmpr
+Heorhij Delijew|Georgy Deliev	3Wadmprǳǵ
 Heorhij Drosd|Georgy Drozd	3a
 Heorhij Klepko	3EV
 Heorhij Mikalaevič Barzdoŭ	3c
@@ -139,7 +143,7 @@ Heorhiy Pohosov	3E
 Heorhiy Pysarenko	3c
 Heorhiy Rozantsev	3c
 Georgy Skripnichenko|Heorhiy Skrypnychenko	3p
-Heorhiy Tsitaishvili|Giorgi Tsitaishvili	2EF
+Heorhiy Tsitaishvili|Giorgi Tsitaishvili	2EFǯ
 Georgy Zaborsky|Heorhiy V. Zaborsky	3r
 Heorhiy Yermakov	3EFg
 Heorhiy Yermalovich	3p
@@ -154,9 +158,9 @@ Heo Seong-hyeon	3m
 Heo Seon-Mi	3EG
 Heo Seung-hoon	3į
 Heo Seung-min	3EĮ
-Heo Seung-woo	3EF
+Heo Seung-woo	3EFǬ
 Heo Sik	3ct
-Solji|Heo Sol-ji	23mĒ
+Solji|Heo Sol-ji	23mĒǴ
 Heo Soo-yeon	3amĒ
 Heo Su	3į
 Heo Su-bong	3EV
@@ -171,21 +175,21 @@ Heo Won-seo	3a
 Heo Woon	3EĮ
 Heo Woong	3a
 Heo Ye-eun	3EKa
-Heo Yeon	3W
+Heo Yeon	3Wǵ
 Heo Yeon-cheol	3EĮ
-Heo Yeong-cheol	3EF
+Heo Yeong-cheol	3EFǬ
 Heo Yeongho	3E
 Heo Yeong-ran	3a
-Heo Yeong-seok	3EF
+Heo Yeong-seok	3EFǬ
 heo Yeon-seung	3EF
 Heo Yeop	3W
 Heo Yi-jae	3a
-Heo Yong-joon	3EF
-Heo Yool	3EF
+Heo Yong-joon	3EFǬ
+Heo Yool	3EFǬ
 Heo Yoon-mi	3m
 Heo Yoo-rim	3mĒ
 Youngji|Heo Young-ji	3amĒ
-Heo Young Joo	3amĒ
+Heo Young Joo	3amĒǲ
 Heo Youngrak	3E
 Heo Young-saeng	3DamĒ
 Heo Yu-kang	3EĮ

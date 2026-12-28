@@ -55,7 +55,7 @@ Antti Hassi	3p
 Antti Heikkilä	3E
 Antti Heikkinen	3Wa
 Antti Heikki Pesonen	3d
-Antti Heinola	3EF
+Antti Heinola	3EFǭ
 Antti Henttonen	3W
 Antti Hernesniemi	3m
 Antti Hervonen	3Ĕ
@@ -131,7 +131,7 @@ Antti Kauppila	3E
 Antti Kauppinen	3f
 Antti Kauranne	3W
 Antti Keinänen	3n
-Antti Keksi	3W
+Antti Keksi	3Wǵ
 Antti Kempas	3Eī
 Antti Kerälä	3E
 Antti Keskitalo	3E
@@ -233,7 +233,7 @@ Antti Nylén	3W
 Antti Nyrhinen	3E
 Antti Ojanperä	3EF
 Antti Ojansivu	3E
-Antti Okkonen	3EF
+Antti Okkonen	3EFǯ
 Antti Ollila	3E
 Antti Ore	3E
 Antti Oulasvirta	3c
@@ -251,6 +251,7 @@ Antti-Pekka Auvinen	3E
 Antti-Pekka Pietilä	3W
 Antti Peltola	3a
 Antti Peltonen	3CEFg
+Antti Pendikainen	3ǲ
 Antti Pennanen	3E
 Antti Perttula	3E
 Antti Pesonen	3E
@@ -264,9 +265,9 @@ Antti Pirtinheimo	3m
 Antti Pitkäjärvi	3mĨ
 Antti Piuhola	3E
 Antti-P Jaatinen	3E
-Antti Pohja	3EF
+Antti Pohja	3EFǮ
 Antti Poikela	3EV
-Antti Puhakka	3W
+Antti Puhakka	3Wǵ
 Antti Pukkinen	3E
 Antti Pulkkinen	3c
 Antti Pusa	3E
@@ -293,6 +294,7 @@ Antti Remes	3mu
 Antti Repo	3E
 Antti Revonsuo	3cy
 Antti Riihimäki	3m
+Antti Rinne	2Ǻ
 Antti Rinnevuori	3E
 Antti Rissanen	3Em
 Antti Rönkä	3Wp
@@ -319,7 +321,7 @@ Antti Siltala	3EVcy
 Antti Sivonen	3E
 Antti Sovijärvi	3c
 Antti Suhonen	3Om
-Antti Sumiala	3EF
+Antti Sumiala	3EFǮ
 Antti Suomalainen	3m
 Antti Suomela	3E
 Antti Syrjäniemi	3m
@@ -345,7 +347,7 @@ Antti Toivola	3E
 Antti Toivonen	3E
 Antti Tokkari	3E
 Antti Törmänen	3E
-Antti Törneroos	3W
+Antti Törneroos	3Wǵ
 Antti Toukkari	3Wm
 Antti Tuisku	3Em
 Antti Tuomainen	3W
@@ -396,7 +398,7 @@ Antti Zitting	3EK
 Antto Hilska	3EF
 Antton Aranburu	3m
 Antton Etxeberria	3a
-Antton Fruniz	3EF
+Antton Fruniz	3EFǦ
 Antton Gurrutxaga	3c
 Antton Haramboure	3EN
 Anttónia	3aİ
@@ -416,7 +418,7 @@ Antton Luengo	3EĬ
 Antton Luku	3W
 Antton Merikaetxebarria	3d
 Antton Mönkäre	3E
-Antton Telleria	3mħ
+Antton Telleria	3mħǳ
 Antton Valverde	3m
 Antto Orasmaa	3a
 Antto Tapaninen	3EF

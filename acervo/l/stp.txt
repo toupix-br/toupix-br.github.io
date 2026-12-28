@@ -16,9 +16,9 @@ St. Paraskeva Church in Čukarička padina	3g
 St. Paraskeva Church in Lviv	3Bg
 St. Paraskeva of Rome Church, Bedinje	3g
 St. Paraskevi Church, Radruż	3Bg
+Restaurador Lusitano|RMS St. Patrick|St. Patrick	3N
 St. Patrick F.C.|St. Patrick	3Ot
 St Patrick	3N
-Restaurador Lusitano|RMS St. Patrick|St. Patrick	3N
 St. Patrick Cathedral in Fort Worth	3Bg
 São Patrício em Armagh|St Patrick's Cathedral|St Patrick's	2Bg
 St Patrick's Church|St Patrick's|St. Patrick's	1Bg
@@ -73,7 +73,7 @@ St. Paul Basilica, Philippi	3g
 St. Paul Building	3ABT
 St. Paul Church, Lingga	3g
 St. Paul Episcopal Cathedral, Cincinnati	3g
-FC St. Pauli|St. Pauli	1Ot
+FC St. Pauli|St. Pauli	1Otǀ
 St. Pauli in Braunschweig	3g
 St.-Pauli-Kirche	3g
 St.-Pauli-Kirche Bobbin	3g
@@ -151,9 +151,9 @@ St.-Paulus-Dom	2Bg
 St.-Paulus-Kirche	3g
 St. Paulus Lutheran Church|St. Paulus Lutheran	3g
 St Peirio's Church|St Peirio's	3g
+St. Peter|Peterskirche	1BNg
 St. Peter's Church, Munich|St. Peter	2Bg
 St. Peter Island|St. Peter|St Peter	2i
-St. Peter|Peterskirche	1BNg
 St Peter cathedral|St Peter|St. Peter	2Bg
 Lake St. Peter|St. Peter	3L
 Igreja de São Pedro ad Vincula|St Peter ad Vincula, Coggeshall|São Pedro ad Vincula	3g
@@ -194,11 +194,11 @@ St Peter Mancroft	3Bg
 St. Peter Martyr	3g
 St. Peter, Mistail	3g
 St Peter Parmentergate	3g
+Basílica Menor e Convento de São Pedro|St. Peter's Church|St. Peter's	3Bg
 Igreja de São Pedro|St. Peter's Church|São Pedro|St. Peter's	1Bg
 St. Peter's Church|St. Peter's|St. Peter’s|St Peter's	1Bg
 St. Peter's Cathedral|St. Peter's|St Peter's	2Bg
 Catedral de São Pedro de Rabat|St. Peter's Cathedral|São Pedro de Rabat|St. Peter's	3Bg
-Basílica Menor e Convento de São Pedro|St. Peter's Church|St. Peter's	3Bg
 St. Peter's Bridge|St. Peter's	3Bo
 Catedral de São Pedro e São Paulo|cathedral of St. Peter and Paul|São Pedro e São Paulo|St. Peter's and St. Paul's Cathedral	2Bg
 St. Peter's Basilica Church|St. Peter's Basilica	3Bg

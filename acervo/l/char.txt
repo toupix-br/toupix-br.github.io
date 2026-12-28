@@ -1,6 +1,6 @@
 River Char|Char	3r
-Chara	2cerŲ
 USS Chara|Chara	3N
+Chara	2cerŲ
 Characato	3csũ
 Charadai	3csĉ
 Charadros	3r
@@ -74,9 +74,9 @@ Chariton	3cnƇƙ
 USS Chariton River|USS Chariton|Chariton River	3N
 Charitum Montes	3m
 Mount Charity|Charity	3m
+HMS Charity|Charity	3N
 Charity Lake|Charity	3L
 Charity Island|Charity	3i
-HMS Charity|Charity	3N
 Charka	3r
 Charkayu	3r
 Charkh	3acą
@@ -187,8 +187,8 @@ Charles W. Morgan	3N
 Charleval	3ceĮ
 Charleville	3cċ
 Charleville-Mézières	3ce
-Lake Charlevoix|Charlevoix	3L
 USS Charlevoix|Charlevoix	3N
+Lake Charlevoix|Charlevoix	3L
 Charlevoix	3cnƇƢ
 Charlevoix Building	3ABT
 Charley River|Charley	3r
@@ -201,8 +201,8 @@ Charlieu	3ceĮ
 Charlieu Abbey	3Bg
 HMS Charlock|Charlock	3N
 USS Charlotte|Charlotte	2N
-Charlotte	1NƢƱƲ
 HMS Charlotte|Charlotte	3N
+Charlotte	1NƢƱƲ
 Charlotte Amalie	3c
 Charlotte Court House	3cnƇƴ
 Charlotte Dundas	3N
@@ -234,9 +234,9 @@ Charlottesville Alliance FC|Charlottesville Alliance	3t
 HMCS Charlottetown|Charlottetown	2N
 Charlottetown	3Ė
 Charlotte van Pallandtbrug	3o
-Charlton Island|Charlton	3i
 Mount Charlton|Charlton	3m
 Castelo de Charlton|Charlton Castle|Charlton	3Bk
+Charlton Island|Charlton	3i
 Charlton	2cenċİƇ
 Charlton Athletic Football Club|Charlton Athletic F.C.|Charlton Athletic	1Oā
 Charlton Athletic F.C. Reserves	3Otā
@@ -293,8 +293,8 @@ Charras	3csĉ
 Charrat	3ceĚ
 Charreau	3r
 USS Charrette|Charrette	3BNu
-Île Charron|Charron	3i
 Lac Charron|Charron	3L
+Île Charron|Charron	3i
 Charron	3ceĮ
 Charroux	3ceĮ
 Chars	3ceĮ
@@ -319,9 +319,9 @@ Charthāwal	3acĿ
 Chartiers Creek	3r
 Chartley Castle|Chartley	3Bk
 Chartony	3r
+FC Chartres|Chartres	3Otǀ
 catedral de Chartres|Chartres Cathedral|Chartres	1B
 Chartres River|Chartres	3r
-FC Chartres|Chartres	3Ot
 Chartres	3ceĮ
 Chartres-de-Bretagne	3ceĮ
 Chartrettes	3ceĮ

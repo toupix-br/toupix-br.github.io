@@ -8,7 +8,7 @@ Marie Madelaine de Famars Testas	3p
 Marie-Madeleine-Aglaé Carouge	3W
 Marie Madeleine Armande de la Garde	3a
 Marie-Madeleine Bergamini	3m
-Marie-Madeleine Bonafous d'Albert	3W
+Marie-Madeleine Bonafous d'Albert	3Wǵ
 Marie-Madeleine Chevalier|Marie-Madeleine Duruflé-Chevalier	3m
 Marie-Madeleine Couperin	3m
 Marie-Madeleine Crépé	3Wn
@@ -51,7 +51,7 @@ Marie Mahoney	3EĮ
 Marie Mahrová	3cl
 Marie-Mai	3mĒ
 Marie Maindron	3W
-Marie Majerová	2W
+Marie Majerová	2Wǵ
 Marie Majkusová	3a
 Marie Mäkinen	3EFj
 Mariem Alaoui Selsouli	3E
@@ -75,11 +75,13 @@ Marie Margarete Behrens	3W
 Marie Margaretha Anklin	3m
 Marie Margaret Keesing	3c
 Marie-Margot Joannes	3ES
+Marie-Marguerite	3ȍ
 Marie-Marguerite Baur	3m
 Marie Marguerite Bouvet	3W
 Marie-Marguerite Bricka	3p
-Marie-Marguerite Brun	3W
+Marie-Marguerite Brun	3Wǵ
 Marie-Marguerite Carreaux de Rosemond|Marie Marguerite Carraux de Rosemond	3p
+Marguerite d'Youville|Marie-Marguerite d'Youville	3ǹ
 Marie Marguerite Françoise Jaser	3p
 Marie-Marguerite Oudry	3p
 Marie-Marguerite Petetin	3ps
@@ -103,7 +105,7 @@ Marie Masters	3a
 Marie Matheron	3a
 Marie Mathieu	3Eī
 Marie-Mathilde Ducatillon-Sauthier	3p
-Marie Matiko	3a
+Marie Matiko	3aǷ
 Marie Mato|Marie Matoušková	3Wa
 Marie Mattel	3ET
 Marie Mattfeld	3Om
@@ -122,7 +124,7 @@ Marie M. Billing	3p
 Marie Mbong	3EK
 Marie Mboyo	3W
 Mariem Brik	3EV
-Marie McDonald	3am
+Marie McDonald	3amǷ
 Marie McDonough	3E
 Marie McGilvary	3EĬ
 Marie McGinn	3f
@@ -149,7 +151,7 @@ Marie Menage	3E
 Marie Mendras	3ě
 Marie Menheer	3EĮ
 Marie Menken	3Wadp
-Marie Mennessier-Nodier|Marie Antoinette Menessier-Nodier	3Wm
+Marie Mennessier-Nodier|Marie Antoinette Menessier-Nodier	3Wmǵ
 Marie Mercury Roth	3cl
 Marie Mergey	3a
 Marie Mervartová	3W
@@ -160,14 +162,14 @@ Marie Metz-Koning	3W
 Marie Meunier	3a
 Marie Meurdrac	2cl
 Marie Meuret-Philippot	3p
-Marie Meyer|Marie Meyrink	1adm
+Marie Meyer|Marie Meyrink	1admǴ
 Marie Meynadier	3cl
 Marie Meza	3EN
 Mariem Fazzani	3E
 Mariem Hassan	3m
 Mariem Hichri	3E
 Mariem Homrani Zayani	3EU
-Mariem Houij	3EFj
+Mariem Houij	3EFjǪǮ
 Marie Michaela Šechtlová	3p
 Marie Michalczik	3E
 Marie Michaud	3a
@@ -190,7 +192,7 @@ Marie Millikan	3E
 Marie Minářová-Štrosová	3Om
 Marie Mindermann	3W
 Marie Minna Bielenberg	3p
-Marie Minnaert	3EFj
+Marie Minnaert	3EFjǯ
 Marie Misamu	3m
 Marie Mistral	3W
 Marie Miyake	3a
@@ -209,7 +211,7 @@ Marie Monge	3d
 Marie Monib	3a
 Marie-Monique Jean-Gilles	3W
 Marie-Monique Robin	3d
-Marie Monnier	3W
+Marie Monnier	3Wǵ
 Marie Octave Monod|Marie Monod	3ě
 Marie Monsen	3W
 Marie Montexier	3Dm
@@ -219,21 +221,21 @@ Marie Moralee	3E
 Marie Morel	3p
 Marie-Morgane Dessart	3E
 Marie-Morgane Le Deunff	3EĬ
-Marie-Morgane Sieber	3EFgj
+Marie-Morgane Sieber	3EFgjǢ
 Marie Morgenstern	3W
 Marie Morin	3ě
 Marie Morland	3E
 Marie Moser	3W
-Marie Mosquini	3a
+Marie Mosquini	3aǷ
 Marie Motlová	3a
-Marie Mouroum	3Ea
+Marie Mouroum	3EaǴ
 Marie Mouté	3a
 Marie Mrázková	3W
 Mariem Smati	3E
 Mar'ie Muhammad	1ě
 Marie Muir	3W
 Marie Mullen	3a
-Marie Muller	1EFjp
+Marie Muller	1EFjpǣ
 Marie Muller-Lulofs	3W
 Marie Munz	3a
 Marie Murphy-Rollins	3Eī
@@ -241,4 +243,5 @@ Marie Murray	1a
 Marie Musaeus	3W
 Marie Muthreich	3W
 Marie Mutsuki Mockett	3W
+Mariem Velazco	3Ǵ
 Mariem Zbidi	3EK

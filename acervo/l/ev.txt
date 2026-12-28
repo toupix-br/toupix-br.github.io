@@ -230,7 +230,7 @@ Eveready Battery Company	3M
 Evereste|Mount Everest|Everest	1m
 Everest	3M
 Everest University|Everest	3U
-Everest Atlético Clube	3bt
+Everest Atlético Clube	3btǃ
 Mount Everest Nepal|Everest Nepal	3t
 Mount Everett|Everett	3m
 USS Everett|Everett	3N
@@ -289,7 +289,7 @@ Evgenios Evgenidis	3N
 EVgo	3M
 Evgraf Fedorov Geological Museum|Evgraf Fedorov Geological	3Bu
 Évian-les-Bains	3ceĮ
-Évian Thonon Gaillard Football Club|Evian Thonon Gaillard F.C.|Evian Thonon Gaillard	2O
+Évian Thonon Gaillard Football Club|Evian Thonon Gaillard F.C.|Evian Thonon Gaillard	2Oǀ
 Evick Knob	3m
 Lake Evijärvi|Evijärvi	3L
 Evijärvi Church|Evijärvi	3g
@@ -318,7 +318,7 @@ Pico Evlogi|Evlogi Peak|Evlogi	3m
 Évoissons	3r
 Évol Church of Saint Andrew	3Bg
 Evolène	3ceĚ
-Evolucas	3Ot
+Evolucas	3Otǀ
 Evoluon|Evoluon Exploitatie B.V.	3Bu
 Evolution FC|Evolution	3t
 The Evolution of Education Museum|The Evolution of Education	3u
@@ -343,7 +343,9 @@ Evreşe	3acƃ
 Evretou Reservoir	3L
 Évreux Cathedral|Évreux	3Bg
 Évreux	3ce
-Évreux FC 27	3Ot
+Évreux AC	3ǀ
+Évreux FC 27	3Otǀ
+Évreux Football Club 27	3ǀ
 Evrima	3N
 Evriokastro	3i
 Évron	3ceĮ
@@ -362,7 +364,7 @@ Evstifeeva	3m
 Evsyavis	3r
 Evtropinskaya	3r
 Evuteyyakha	3r
-EVV	3Ot
+EVV	3Otǁ
 Evva	3r
 EVV Eindhoven AV	3t
 Evxinoúpolis	3ceĵ

@@ -41,8 +41,8 @@ HMS Gladiator|Gladiator	2N
 Gladiator	3M
 Rio Gladie|Gladie River|Gladie	3r
 USS Gladiola|Gladiola	3N
-HMS Gladiolus|Gladiolus	3N
 NRP República|HMS Gladiolus|Gladiolus	3N
+HMS Gladiolus|Gladiolus	3N
 USS Gladiolus|Gladiolus	3N
 Gladitschturm	3T
 Gladius	3N
@@ -51,9 +51,9 @@ Gladsaxe-Hero	3Ot
 Gladsaxehus	3Bk
 Gladsheim Peak|Gladsheim	3m
 Gladstad	3ceŤ
+Mount Gladstone|Gladstone	2m
 Gladstone Peak|Gladstone	3m
 HMAS Gladstone|Gladstone	3BNu
-Mount Gladstone|Gladstone	2m
 Gladstone	2cnƇƢƨƮ
 Gladstone Central	3cċ
 Gladstone Pottery Museum|Gladstone Pottery	3Bu
@@ -152,9 +152,9 @@ Glasfelderkopf	3m
 Glasford	3cnƇƛ
 Glasgal Island|Glasgal	3i
 Universidade de Glasgow|University of Glasgow|Glasgow	1U
+Mount Glasgow|Glasgow	3m
 Glasgow Cathedral|Glasgow	2Bg
 HMS Glasgow|Glasgow	2N
-Mount Glasgow|Glasgow	3m
 Glasgow Bridge|Glasgow	3Bo
 USS Glasgow|Glasgow	3N
 Glasgow	2nƇƞƤƴ
@@ -196,8 +196,8 @@ Glasmuseum Wertheim	3u
 Glasnevin	3ceĽ
 Glaspalast	3Bu
 River Glass|Glass|An t-Allt Grànnda|Abhainn Ghlais	2r
-Glass Mountain|Glass	3m
 Museu do Vidro|Museum of Glass|Glass Museum|Glass	2Bu
+Glass Mountain|Glass	3m
 Glass Art Museum of Wu Zixiong	3u
 Glassboro	3cnƇ
 Glass Buttes	3m
@@ -206,8 +206,8 @@ The Glass Factory	3u
 Glass factory from Meisenthal	3Bu
 Glassford Peak|Glassford	3m
 Glasshoughton Welfare A.F.C.|Glasshoughton Welfare	3Otā
-Glass House	2Bu
 Casa de Vidro|Glass House	3Bu
+Glass House	2Bu
 Glass House Mountains National Park|Glass House Mountains	3BP
 Glassmanor	3cnƇ
 Glassmine Falls|Glassmine	3BC
@@ -512,8 +512,8 @@ Glemsford	3ceİ
 Glemstalbrücke	3o
 Glemstalviadukt	3o
 Gle Musa	3m
-Glen Peak|Glen	3m
 River Glen|Glen	3r
+Glen Peak|Glen	3m
 Glen Lake|Glen	3L
 Glen Falls|Glen	3BC
 Glen Island|Glen	3i
@@ -886,11 +886,12 @@ Globis	3M
 Globiz Professional University|Globiz Professional	3U
 Globlex F.C.|Globlex	3t
 Lake Globočica|Globočica	3L
+Globo Futebol Clube	3ǂ
 Globornica	3r
 Globtik Tokyo	3N
 Globule	3N
-Globus	3M
 Mount Globus|Globus	3m
+Globus	3M
 Glocal University|Glocal	3U
 Glockenhorn	3m
 Glockenkarkopf	3m
@@ -938,9 +939,9 @@ Głogówek	3ceŬ
 Głogów Gate in Legnica	3T
 Głogów Małopolski	3ceŬ
 Cubelo de Głogów|Głogów Tower in Lubin	3BT
-Gloire	3N
 French cruiser Gloire|Gloire	3N
 French frigate Gloire|Gloire	3N
+Gloire	3N
 Glojach	3ceĊ
 Glomar Challenger	3N
 Glomdalsmuseet	3Bu
@@ -978,8 +979,8 @@ Glorieux	3N
 Ilhas Gloriosas|Glorioso Islands|Gloriosas|Glorioso	1i
 HMS Glorious|Glorious	2N
 Glorious Vision University|Glorious Vision	3U
-HMS Glory|Glory	2N
 Mount Glory|Glory	3m
+HMS Glory|Glory	2N
 Glory River|Glory	3r
 Glory Amsterdam	3N
 Glory of the Seas	3N

@@ -12,7 +12,7 @@ Ilman ibrahim	3m
 Ilman Mukhtarov	3E
 Ilman Yusupov	3W
 Ilmar Aasmets	3m
-Ilma Rakusa	3W
+Ilma Rakusa	3Wǵ
 Ilmar Almukhametov	3W
 Ilmar Aluvee	3E
 Ilmar Bork	3Er
@@ -43,7 +43,7 @@ Ilmari Kallio	3EKW
 Ilmari Karppanen	3Eī
 Ilmari Keinänen	3EG
 Ilmari Kelo	3W
-Ilmari Kianto	3W
+Ilmari Kianto	3Wǵ
 Ilmari Killinen	3m
 Ilmari Kivinen	3W
 Ilmari Koppinen	3Eī
@@ -60,7 +60,7 @@ Ilmari Louhio	3c
 Ilmari Manninen	3Wcpě
 Ilmari Niemeläinen	3Er
 Ilmari Nikander	3E
-Ilmari Niskanen	3EF
+Ilmari Niskanen	3EFǯ
 Ilmari Nylund	3p
 Ilmari Oksanen	3EF
 Ilmari Paasio	3cy
@@ -112,7 +112,7 @@ Ilmar Külvet	3W
 Ilmar Kütt	3E
 Ilmar Kuusemets	3Om
 Ilmar Kuusmann	3c
-Ilmar Laaban	3W
+Ilmar Laaban	3Wǵ
 Ilmar Laasi	3r
 Ilmar Laisaar	3m
 Ilmar Lehtpere	3W
@@ -163,10 +163,11 @@ Ilmar Tomberg	3hm
 Ilmar Tomson	3c
 Ilmar Tomusk	3WĴ
 Ilmar Toomla	3a
-Ilmar Trull	3WĴ
+Ilmar Trull	3WĴǵ
 Ilmar Valdur	3r
 Ilmar Vananurm	3W
 Ilmar Vene	3W
+Ilma Urrutia	3Ǵ
 Ilma Virtala	3W
 Ilme Kuld	3s
 Ilme Post	3cy
@@ -174,15 +175,18 @@ Ilme Riiv	3cl
 Ilme Schlichting	3cly
 Ilmi Ametov	3s
 Ilmi Kasemi	3s
-Ilmi Kolla	3W
+Ilmi Kolla	3Wǵ
 Ilmi Nael	3ES
+Ilminsky	3ȇ
 Ilmi Parkkari	3a
 Ilmi Parmasto	3cy
+Ilmir	3Ȍ
 Ilmir Abdinov	3EF
+Ilmira Shamsutdinova	3Ǵ
 Ilmir Hazetdinov	3E
 Ilmir I. Yamalov	3m
 Ilmir Karimov	3E
-İlmir Näbiullin	3EF
+İlmir Näbiullin	3EFǭ
 İlmir Nurisof	3EF
 Ilmir Yakupov	3EF
 İlmi Ümerov	3Ĕ
@@ -198,5 +202,7 @@ Ilmo Ranne	3a
 Ilmo Ranta	3mĨ
 Ilmo Riihimäki	3hm
 Ilmo Valjakka	3r
+Ilmre	3ȇ
 Ilmu	3m
+Ilmur	3ȏ
 Ilmur Kristjánsdóttir	3a

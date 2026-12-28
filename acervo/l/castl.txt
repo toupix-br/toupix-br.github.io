@@ -1,3 +1,4 @@
+USS Castle|Castle	3N
 Igreja do Castelo de Wittenberg|Castle Church|Castelo de Wittenberg|Castle	2Bg
 Castle Mountain|Castle	2m
 Rio Castle|Castle	3Bk
@@ -7,7 +8,6 @@ Castle Island|Castle	1ceiĽ
 Castle Bridge|Castle	2BceoĽ
 The Castle	2mu
 castle	1Bk
-USS Castle|Castle	3N
 Castle Acre Castle|Castle Acre	3Bk
 Castle Afing	3k
 Castle Aichach	3Bk
@@ -1276,10 +1276,10 @@ Castle Rheineck	3Bk
 Castle Ried|Ried	3Bk
 Castelo Rising|Castle Rising Castle|Rising|Castle Rising	3Bgk
 Castle Roche	3Bk
+USS Castle Rock|Castle Rock	3N
 Castle Rock	1ceimnİƇƵ
 Castle Rock Lake|Castle Rock	3L
 Castle Rock Mountain|Castle Rock	3m
-USS Castle Rock|Castle Rock	3N
 Castle Rock Spire	3m
 Castle Roggwil	3k
 Castle Rogowie Sobóckim	3k

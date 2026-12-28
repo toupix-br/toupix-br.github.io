@@ -1116,8 +1116,8 @@ Castelo de Xio|Castle of Xiu	3Bk
 Castelo de Xivert|Castell de Xivert|Xivert	3Bk
 Castelo de Yarmouth|Yarmouth Castle|Yarmouth	3Bku
 Castelo de Yengejeh|Yengejeh Castle|Yengejeh	3Bk
-Castelo de York|York Castle|York	2Bk
 Museu do Castelo de York|York Castle Museum|Castelo de York|York Castle	3Bu
+Castelo de York|York Castle|York	2Bk
 Castelo de Yverdon-les-Bains|Yverdon-les-Bains Castle|Yverdon-les-Bains	3Bk
 Castelo de Yvorne|Château de la Maison-Blanche|Yvorne	3Bk
 Castelo de Zafra|Castle of Zafra|Zafra	3Bk
@@ -1215,7 +1215,7 @@ Castel of Nice Cathedral|Castel of Nice	3Bg
 Castelo Forbes|Castle Forbes|Forbes	3Bk
 Castelo Fordell|Fordell Castle|Fordell	3Bk
 Castelo Fordyce|Fordyce Castle|Fordyce	3Bk
-Castelo Forte Futebol Clube|Castelo Forte FC|Forte Futebol Clube|Forte FC	3Ot
+Castelo Forte Futebol Clube|Castelo Forte FC|Forte Futebol Clube|Forte FC	3Otǁ
 Castel of Pozzolo Formigaro|Castle of Pozzolo Formigaro	3ku
 Castelo Frankenstein|Frankenstein Castle|Frankenstein	2Bk
 Castelo Fraser|Castle Fraser|Fraser	3Bk

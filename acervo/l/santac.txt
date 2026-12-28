@@ -17,16 +17,17 @@ Santa Catalina Norte	3acŪ
 Santa Catalina Quieri	3cnŜ
 Santa Catalina Sur	3acŪ
 Igreja de Santa Catarina|Catholic Church of St. Catherine|Santa Catarina|Church of St. Catherine	2Bg
-Santa Catarina	1Ncn
-CT Santa Catarina|Santa Catarina	3N
-Río Santa Catarina|Santa Catarina River|Santa Catarina	3Rr
 Palácio de Santa Catarina|Manor of Santa Catarina|Santa Catarina	3Bk
-Santa Catarina River|Santa Catarina	3R
 Praia Santa Catarina|Santa Catarina	3p
+CT Santa Catarina|Santa Catarina	3N
+Santa Catarina	1Ncn
+Río Santa Catarina|Santa Catarina River|Santa Catarina	3Rr
+Santa Catarina River|Santa Catarina	3R
 Museu de Arte de Santa Catarina|Santa Catarina Art Museum|Arte de Santa Catarina|Santa Catarina Art	3Bu
 Santa Catarina Ayometla	3cnŜ
 Santa Catarina Ayotzingo	3cnŜ
 Santa Catarina Barahona	3cĶ
+Santa Catarina Clube|Santa Catarina Club	3ǃ
 Santa Catarina Cuixtla	3cnŜ
 Santa Catarina da Serra	3ceŭ
 Igreja de Santa Catarina de Alexandria|Church of St Catherine of Italy, Valletta|Santa Catarina de Alexandria	2Bg
@@ -91,16 +92,16 @@ Santa Chiara a Vigna Clara	3Bg
 Santa Chiara, Enna	3g
 Santa Chiara, Lecce	3Bg
 Santa Cita	3Bg
-Santa Clara Island|Santa Clara	2i
+Ilha Santa Clara|Santa Clara	3I
+Ponte de Santa Clara|Santa Clara	3Bo
 Universidade de Santa Clara|Santa Clara University|Santa Clara	2U
 Igreja de Santa Clara|Santa Clara|Church of St Clare, Liverpool	3Bg
+USS Santa Clara|Santa Clara	3N
+Santa Clara Island|Santa Clara	2i
 Rio Santa Clara|Santa Clara River|Santa Clara	3r
 Santa Clara River|Santa Clara	3r
 Santa Clara Volcano|Santa Clara	3mv
-Ponte de Santa Clara|Santa Clara	3Bo
 Catedral de Santa Clara|Santa Clara	3g
-USS Santa Clara|Santa Clara	3N
-Ilha Santa Clara|Santa Clara	3I
 Santa Clara	1aesĉĨŜŨŪŭƇƩƳ
 Santa Clara Church Museum|Santa Clara Church	3u
 Catedral de Santa Clara de Asis|Santa Clara de Asis	3Bg
@@ -114,12 +115,13 @@ Santa Clara de Valladares	3cnŜ
 Santa Clara Huitziltepec	3cnŜ
 Santa Clara La Laguna	3cĶ
 Santa Clara Pueblo	3cnƇƩ
+Santa Clara Sporting Clube	3ǁ
 FC Santa Clarita|Santa Clarita	3t
 Santa Clarita	3Ƈ
 FC Santa Claus|Santa Claus	3Ot
 Santa Claus	3NcnƇƜ
-Futbol Club Santa Coloma|FC Santa Coloma|Santa Coloma	1O
 Igreja de Santa Coloma|església de Santa Coloma d'Andorra|Santa Coloma	2Bg
+Futbol Club Santa Coloma|FC Santa Coloma|Santa Coloma	1O
 Santa Coloma	3ceg
 Santa Coloma de Cervelló	3ceī
 Santa Coloma de Farners	3ceī
@@ -154,8 +156,8 @@ Santa Cristina nuragic site	3Bu
 Santa Cristina, Parma	3Bg
 Santa Cristina, Turin	3Bg
 Santa Cristina Valgardena	3ceł
-Santa Croce	1Bceguł
 Monte Santa Croce|Santa Croce	3m
+Santa Croce	1Bceguł
 Santa Croce alla Lungara	3Bg
 Santa Croce a Montecitorio	3g
 Santa Croce Camerina	3ceł
@@ -170,17 +172,17 @@ Santa Croce Scuole	3ceł
 Santa Croce sull'Arno	3ceł
 Santa Croya de Tera	3ceī
 Ilha de Santa Cruz|Santa Cruz Island|Santa Cruz	2I
-Santa Cruz River|Santa Cruz	2r
-Igreja da Santa Cruz|Holy Cross Church|Santa Cruz|Holy Cross	2Bg
-Igreja de Santa Cruz|Santa Cruz Basilica|Santa Cruz	2Bg
-Palácio de Santa Cruz|Santa Cruz Palace|Santa Cruz	3Bk
-Santa Cruz	1NaefmnğĠĸŜŨũŭƇ
+Ilha Santa Cruz|Santa Cruz	3I
 Museu de Santa Cruz|Museum of Santa Cruz|Santa Cruz	3Bu
 Isla Santa Cruz|Santa Cruz	3i
+Igreja da Santa Cruz|Holy Cross Church|Santa Cruz|Holy Cross	2Bg
+Igreja de Santa Cruz|Santa Cruz Basilica|Santa Cruz	2Bg
+Santa Cruz River|Santa Cruz	2r
+Palácio de Santa Cruz|Santa Cruz Palace|Santa Cruz	3Bk
+Santa Cruz	1NaefmnğĠĸŜŨũŭƇ
 Santa Cruz Palace|Santa Cruz	3Bk
 Santa Cruz Church|Santa Cruz	3Bg
 Santa Cruz Bridge|Santa Cruz	3Bo
-Ilha Santa Cruz|Santa Cruz	3I
 Santa Cruz Acapa	3cnŜ
 Santa Cruz Acatepec	3cnŜ
 Santa Cruz Ajajalpan	3cnŜ
@@ -250,13 +252,13 @@ Santa Cruz do Rio Pardo	3c
 Igreja de Santa Cruz dos Militares|Church of the Holy Cross of the Military|Santa Cruz dos Militares	3g
 Praia de Santa Cruz dos Navegantes|Santa Cruz dos Navegantes' Beach|Santa Cruz dos Navegantes	3p
 Universidade de Santa Cruz do Sul|Santa Cruz do Sul	3U
-Santa Cruz do Sul Chacais	3bt
+Santa Cruz do Sul Chacais	3btǃ
 Santa Cruz el Grande	3cnŜ
 Santa Cruz el Porvenir	3cnŜ
 Santa Cruz Escandón	3cnŜ
 Santa Cruz Esporte Clube	3bt
 Santa Cruz Ex-Hacienda	3cnŜ
-Santa Cruz Futebol Clube	2bt
+Santa Cruz Futebol Clube	2btǂǃ
 Santa Cruz Huitziltepec	3cnŜ
 Santa Cruz Huitzizilapan	3cnŜ
 Santa Cruz Lachixolana	3cnŜ
@@ -278,6 +280,7 @@ Santa Cruz Pocitos	3cnŜ
 Santa Cruz Pueblo	3cnŜ
 Santa Cruz Pueblo Nuevo	3cnŜ
 Santa Cruz Quilehtla	3cnŜ
+Santa Cruz Recreativo Esporte Clube	3ǂ
 Santa Cruz Surfing Museum|Santa Cruz Surfing	3u
 Santa Cruz Tacache de Mina	3cnŜ
 Santa Cruz Tayata	3cnŜ

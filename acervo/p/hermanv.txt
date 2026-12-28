@@ -11,13 +11,13 @@ Herman Van Campenhout	3W
 Herman van Cappelle	3Qc
 Herman van den Anker	3p
 Herman Van den Berg	3m
-Herman van den Bergh	3W
+Herman van den Bergh	3Wǵ
 Herman Vanden Berghe	3cy
 Herman Van Den Broeck	3Ec
 Herman Van den Broecke	3ps
 Herman Vandenburg Ames	3ě
 Herman van den Eerenbeemt	3ES
-Herman van den Engel	3EF
+Herman van den Engel	3EFǩ
 Herman van de Poll	3p
 Herman van der Bank	3cy
 Herman van der Haar	3p
@@ -53,14 +53,14 @@ Herman van Leeuwen	3EGī
 Herman van Lin	1p
 Herman Van Loo	3EĬ
 Herman Van Looken	3cy
-Herman van Loon	3EF
+Herman van Loon	3EFǩ
 Herman Van Nazareth	3p
 Herman Vannerom	3cy
 Herman van Olst	3r
 Herman van Putten	3r
-Herman van Raalte	3EFg
+Herman van Raalte	3EFgǩ
 Herman van Remmen	3s
-Herman Van Rompuy	1ě
+Herman Van Rompuy	1ěǺǽ
 Herman van Run	3Wa
 Herman Vanspringel	2EĬ
 Herman van Swanevelt	3p
@@ -68,12 +68,12 @@ Herman van 't Hof	3EU
 Herman van Tol	3EM
 Herman Van Ulzen	3a
 Herman Van Uytven	3E
-Herman van Veen	32WadmpuĒĴ
+Herman van Veen	32WadmpuĒĴǵ
 Herman van Vliet	3m
 Herman van Vollenhove|Herman van Vollenhoven	3p
 Herman van Wissen	3pr
 Herman Albert Gude Vedel|Herman Vedel	3p
-Herman Veenendaal	3EF
+Herman Veenendaal	3EFǩ
 Herman Veenstra	3E
 Herman Veldhuis	3p
 Herman Venter	3E
@@ -86,7 +86,7 @@ Herman Verbruggen	3a
 Herman Verelst	3p
 Herman Verlinde	3c
 Herman Vermeulen	3CEF
-Herman Verrips	3EF
+Herman Verrips	3EFǩ
 Herman Verschelden	3a
 Herman Verschraegen	3m
 Herman Vetterling	3W
@@ -105,6 +105,6 @@ Herman von Willebrand	3Ĕ
 Herman Vos	3W
 Herman Vrancken	3EĬ
 Herman Vreedenburgh	3p
-Herman Vrielink	3EF
+Herman Vrielink	3EFǩ
 Herman Vrijders	3EĬ
 Herman Vuijsje	3Wě

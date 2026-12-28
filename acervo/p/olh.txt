@@ -15,7 +15,7 @@ Olha Bezpalova	3cl
 Olha Bezsmertna|Olga Bezsmertna	3Om
 Olha Bibik	3Eī
 Olha Bohomolets	3mĔ
-Olha Boychenko	3EFj
+Olha Boychenko	3EFjǮ
 Olga Bryzgina|Olha Bryzhina	2E
 Olha Butkevych	3E
 Olha Cherkun	3E
@@ -25,8 +25,8 @@ Olha Dazenko|Olga Datsenko	3a
 Olha Demidko	3Wcl
 Olha Derkachova	3W
 Olha Dubrovina	3EK
-Olha Duchyminska	3W
-Olha Freimut	3Wa
+Olha Duchyminska	3Wǵ
+Olha Freimut	3WaǴ
 Olha Fyrsova	3EK
 Olha Haidamaka	3p
 Olha Haidar	3s
@@ -46,7 +46,7 @@ Olha Hurkovska	3ES
 Olha Hurnyk	3E
 Olha Huzenko	3ES
 Olha Iakovenko	3Eī
-Olha Ilkiv	3W
+Olha Ilkiv	3Wǵ
 Olha Ilyina	3a
 Olha Ivankova	3Eī
 Olha Ivzhenko	3E
@@ -57,7 +57,7 @@ Olha Kaminska	3a
 Olha Karpenko	3p
 Olha Karpovych	3a
 Olha Kharlan|Olga Jarlán	2Ecl
-Olga Koklova|Olha Khokhlova	2np
+Olga Koklova|Olha Khokhlova	2npǴ
 Olha Knysh	3E
 Olha Kobylianska	2W
 Olha Kocherha	3cl
@@ -115,7 +115,7 @@ Olha Oleksiy	3a
 Olha Omelianivna Melnyk-Soludchyk	3p
 Olha Orlova	3E
 Olha Oshytko	3m
-Olha Ovdiychuk	3CEFj
+Olha Ovdiychuk	3CEFjǮ
 Olha Palamarchuk	3cl
 Olha Parkhomenko	3m
 Olha Partala	3E
@@ -141,7 +141,8 @@ Olha Saladukha	2Eī
 Olha Salipa	3W
 Olha Savenchuk	3EV
 Olha Semenova	3E
-Olha Shapoval	3a
+Olha Shapoval	3aǴ
+Olha Shariy	3ǲ
 Olha Shcherbatykh	3EG
 Olha Shliakhova	3EK
 Olha Shulhina-Moskalenko	3d
@@ -149,7 +150,7 @@ Olha Simonova	3E
 Olha Skrypak	3Eī
 Olha Slonovska	3W
 Olha Sokolenko	3EFj
-Olha Storozhuk	3a
+Olha Storozhuk	3aǴ
 Olha Strilets	3W
 Olha Sumska|Olga Sumska	3a
 Olha Svyst	3cy
@@ -178,7 +179,7 @@ Olha Zaporozhets	3cl
 Olha Zavhorodnya	3Eī
 Olha Zemlyak	3E
 Olha Zhovnir	3E
-Olha Zhukovtsova	3a
+Olha Zhukovtsova	3aǳ
 Olha Zolotarova	3EN
 Olha Zozylia	3p
 Olha Zubaryeva	3E

@@ -46,7 +46,8 @@ Lagartera	3ceī
 Lagartera 1ra. Sección	3cnŜ
 Lagarterita	3cŨ
 Isla Lagartija|Lagartija	3i
-Lagarto Esporte Clube	3bt
+Lagarto Esporte Clube	3btǂ
+Lagarto Futebol Clube	3ǂ
 Lagartos FC|Lagartos	3t
 Lagartos	3ceī
 Lagartos de Tabasco	3t
@@ -56,7 +57,7 @@ Lagator Stadium|Lagator	3E
 Lagatun	3N
 La Gaubretière	3ceĮ
 La Gaude	3ceĮ
-La Gauloise de Basse-Terre	3Ot
+La Gauloise de Basse-Terre	3Otǀ
 Lagaunspitze	3m
 La Gavia	3cnŜ
 Lagawe	3acŪ
@@ -181,7 +182,7 @@ Lagoa do Piavuçu	3L
 Lagoa dos Ingleses	3L
 Lagoa dos Quadros	3L
 Lagoa do Uruaú	3L
-Lagoa Esporte Clube	3bt
+Lagoa Esporte Clube	3btǂ
 Lago Afennourir|Afennourir	3L
 Lagoa Formosa	3c
 Lago Afrera|Lake Afrera|Afrera	2L
@@ -369,8 +370,8 @@ Lago Cronómetro	3L
 Lago Cross|Cross Lake|Cross	3L
 Lago Cuitzeo|Lake Cuitzeo|Cuitzeo	3L
 Lago Cultus|Cultus Lake|Cultus	3L
-Lagoda	3N
 USS Lagoda|Lagoda	3N
+Lagoda	3N
 Lago da Barragem Dixence|Lac des Dix|Barragem Dixence	3L
 Lago da Curnera|Lai da Curnera|Curnera	3L
 Lago de Alzasca|Lago d'Alzasca|Alzasca|d'Alzasca	3L
@@ -751,8 +752,8 @@ Lago Inari|Lake Inari|Inari	1L
 Lago Indawgyi|Indawgyi Lake|Indawgyi	2L
 Igreja Batista da Lagoinha|Lagoinha Church|Batista da Lagoinha|Lagoinha	3Bg
 Lagoinha	3p
-Lagoinha do Leste	3L
 Praia da Lagoinha do Leste|Lagoinha do Leste	3p
+Lagoinha do Leste	3L
 Lagoinha Pequena	3L
 Lago Inkwilersee|Lake Inkwil / Neolithic and Bronze Age lakeside settlement|Inkwilersee|Inkwil / Neolithic and Bronze Age lakeside settlement	3L
 Lago Iruka|Lake Iruka|Iruka	3L
@@ -1027,8 +1028,8 @@ Lago Rukwa|Lake Rukwa|Rukwa	1L
 Lago Rumia|Rumia	3L
 Lago Rush|Rush Lake	3L
 Lago Rweru|Lake Rweru|Rweru	2L
-Castelo de Lagos|Lagos	3Bk
 HMS Lagos|Lagos	3N
+Castelo de Lagos|Lagos	3Bk
 Lagos	1emĵ
 Lago Sagami|Lake Sagami|Sagami	3L
 Lago Sägistalsee|Sägistalsee	3L
@@ -1247,9 +1248,9 @@ La Grande Soufrière|Soufrière	2mv
 La Grande Sure	3m
 La Grandeza	3cnŜ
 La Grandière	3N
+USS La Grange|La Grange	3N
 Lagrange Peak|Lagrange	3m
 Lagrange Island|Lagrange	3i
-USS La Grange|La Grange	3N
 LaGrange	2cnƇƛƜƞƦƬƲ
 La Grange Nunataks	3m
 La Grange Park	3cnƇƛ

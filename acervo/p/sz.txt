@@ -3,6 +3,7 @@ Szabad Ferenc	3p
 Szabados Béla	3f
 Szaban Abd al-Wahhab Szaban	3E
 Szaban as-Sajjid Szaban	3E
+Szabelski	3ȇ
 Szabina Fülep	3EFj
 Szabina Gercsák	3E
 Szabina Hungler	3EN
@@ -16,6 +17,8 @@ Szabina Ughy	3W
 Szabó Balázs	3m
 Szabó Benedek és a Galaxisok	3m
 Szabó, Judit Garamkövesdi	3WĴ
+Szabóky	3ȇ
+Szabolcs	3ȇ
 Szabolcs Bakos	3EF
 Szabolcs Balajcza	3EFg
 Szabolcs Balla	3a
@@ -51,9 +54,10 @@ Szabolcs Hermann	3hm
 Szabolcs Hernádi	3a
 Szabolcs Hódy	3EK
 Szabolcs Horváth	3EFa
-Szabolcs Huszti	2CEF
+Szabolcs Huszti	2CEFǯ
 Szabolcs Izsák	3E
 Szabolcs János Kádár	3a
+Szabolcska	3ȇ
 Szabolcs Kanta	3EF
 Szabolcs Kemenes	3EFg
 Szabolcs Kerék-Bárczy	3ě
@@ -89,7 +93,7 @@ Szabolcs Sándor	3hmĨ
 Szabolcs Sárközy	3r
 Szabolcs Schimmer	3EF
 Szabolcs Schindler	3CEF
-Szabolcs Schön	3EF
+Szabolcs Schön	3EFǯ
 Szabolcs Seszták	3a
 Szabolcs Szabó	3d
 Szabolcs Szalay	3EF
@@ -105,12 +109,12 @@ Szabolcs Szunyogh	3W
 Szabolcs Tariska	3Wam
 Szabolcs Thuróczy	3a
 Szabolcs Törő	3E
-Szabolcs Tóth	2amuĔ
+Szabolcs Tóth	2amuĔǳ
 Szabolcs Udvari	3EF
 Szabolcs Üveges	3EF
 Szabolcs Vajay	3ě
-Szabolcs Várady	3W
-Szabolcs Varga	2EFam
+Szabolcs Várady	3Wǵ
+Szabolcs Varga	2EFamǯ
 Szabolcs Varsányi	3a
 Szabolcs Veres	3p
 Szabolcs Vida	3EP
@@ -118,20 +122,47 @@ Szabolcs Vidrai	3E
 Szabolcs Zempléni	3m
 Szabolcs Zubai	3E
 Szabyest	3m
+Szachowicz	3ȇ
+Szaciłło	3ȇ
+Szacsvay	3ȇ
 Szad	3m
+Szadurski	3ȇ
+Szafarz	3ȇ
+Szaflik	3ȇ
+Szafnauer	3ȇ
+Szafranek	3ȇ
+Szafrański	3ȇ
 Szahin Ahmad	3E
+Száhlender	3ȇ
 Szaiff János	3c
 Szaja Kozłowski	3EX
 Szaja Rotszejn	3a
+Szajda	3ȇ
+Szajer	3ȇ
 Szajma Afifi	3E
+Szajna	3ȇ
+Szajner	3Ȅ
+Szajnocha	3ȇ
+Szakács	3ȇ
+István Szakács|Szakács István	3ǲ
 Szakál László	3mĨ
+Szakály	3ȇ
 Szakály Márta|Márta Szakály	3a
+Szalai	3ȇ
+Szalatnyay	3ȇ
+Szalavszky	3ȇ
+Szalay	3ȇ
 Szále János Ignác|János Ignác Szále	3p
+Szałek	3ȇ
+Szalewski	3ȇ
 Szaléz Cathry	3m
+Szalkai	3ȇ
+Szalma	3ȇ
 Szalwa Muziaszwili	3E
 Szam Findlay	3m
 Szamil Batirow	3E
 Szamil-Imam Osmanow	3E
+Szamosi	3ȇ
 Szamsudin Abassov	3E
 Szandi	3mĒ
 Szandra Fejes	3a
@@ -150,19 +181,41 @@ Szandra Szombathelyi	3EV
 Alexandra Takács|Szandra Takács	3EFj
 Szandra Váradi	3EFj
 Szandra Viola	3W
+Szaniawski	3ȇ
 Szaniszló Priszter	3Wcy
 Szaniszló Timár	3W
 Szaniszló Villányi	3ě
+Szántai	3ȇ
+Szántay	3ȇ
 Szant Chaczatrian	3E
+Szánthó	3ȇ
 Szánti Judit	3Wmu
+Szántó	3ȇ
+Szapáry	3ȇ
+Szaplonczay	3ȇ
+Szapolyai	3ȇ
+Szappanos	3ȇ
 Szapsel Rotholc	3EU
+Szarapow|Sharapov	3ȇ
+Száraz	3ȇ
+Szarek	3ȇ
 S. Z. Ariel	3W
 Szarif al-Mudżabbar	3E
 Szarlota Pawel	3Wp
+Szarski	3ȇ
+Szarvas	3ȇ
+Szary	3ȇ
+Szász	3ȇ
 Szászcsávás Band	3m
 Szász Kitti	3EFj
-Szaudyrbaj Sejtow	3W
+Szászy	3ȇ
+Szathmáry	3ȇ
+Szatmári	3ȇ
+Szatmary	3ȇ
+Szaudyrbaj Sejtow	3Wǵ
 Szaundra Diedrich	3E
+Szávay	3ȇ
+Szczawiński	3ȇ
 Szczepan Andrzejewski	3p
 Szczepan Baczyński	3a
 Szczepan Baum	3r
@@ -173,6 +226,7 @@ Szczepan Bukowski	3Eī
 Szczepan Chrzanowski	3cy
 Szczepan Grajczyk	3ES
 Szczepan Humbert	3r
+Szczepaniak	3ȇ
 Szczepan Jankowski	3hm
 Szczepan Jan Mikołajski	3Ĕ
 Szczepan Jeleński	3W
@@ -185,25 +239,49 @@ Szczepan Pieniążek	3cy
 Szczepan Roszak	3c
 Szczepan Sadurski	3p
 Szczepan Siudak	3s
+Szczepańska	3ȇ
+Szczepański	3ȇ
 Szczepan Skorupka	3p
 Szczepan Szczeniowski	3c
 Szczepan T. Praśkiewicz	3f
 Szczepan Twardoch	3Wfě
 Szczepan Waczyński	3EK
-Szczepan Witkowski	3EF
+Szczepan Witkowski	3EFǯ
 Szczepan Witold Slaga	3f
 Szczepan Wroński	3r
+Szczerski	3ȇ
+Szczęsna	3ȇ
+Szcześniak	3ȇ
+Szcześniewski	3ȇ
+Szczęsny	3ȇ
 Szczęsny Jastrzębowski	3c
 Szczęsny Kościesza Wroński	3W
 Szczęsny Mysłowicz	3d
 Szczęsny Rutkowski	3p
 Szczęsny Zaremba	3r
 Szczęsny Zgliczyński	3Ĕ
+Szczodrak	3ȇ
+Szczucki	3ȇ
+Szczudlik	3ȇ
+Szczuka	3ȇ
 Szczur	3m
+Szczuraszek	3ȇ
+Szczurowski	3ȇ
+Szczutowski	3ȇ
+Szczygieł	3ȇ
 Szczyl	3m
+Szczypiorski	3ȇ
+Szczyrbak	3ȇ
+Szczytko	3ȇ
 Szebasztián Szabó|Sebastian Szabó	3EN
+Szeberényi	3ȇ
 Szebi	3a
+Széchényi	3ȇ
+Széchy	3ȇ
 Sze Chyi Chew	3E
+Szécsen	3ȇ
+Szécsi	3ȇ
+Szederkényi	3ȇ
 Szederke Sirián	3E
 Sze En Tan	3E
 Szefi Bohuniczky	3W
@@ -211,41 +289,87 @@ Sze Flett	3cl
 Sze Hang Yu	3EN
 Sze Hsu Cheng	3cy
 Szejna Efron	3p
+Székács	3ȇ
 Sze Kai-Keung	3a
+Székely	3ȇ
+Székelyhidi	3ȇ
 Székely László	3EK
 Székely Lilla|Lilla Székely	3EN
+Szekeres	3ȇ
+Széki	3ȇ
 Sze Kin Wai	3EF
 Sze, Kin Wai Ken	3EF
+Szekula	3ȇ
 Bernadett Szél|Szél Bernadett	3ě
+Szelc	3ȇ
+Szeleczky	3ȇ
+Szeles	3ȇ
 Széles Izabella	3m
+Szelevényi	3ȇ
+Szeliga	3ȇ
+Szelka	3ȇ
+Széll	3ȇ
+Szelong Poon	3Ǵ
 Szélyes Ferenc	3a
 Szema Wah Lung	3a
+Szemere	3ȇ
+Szemerédi	3ȇ
+Szemiot	3ȇ
+Szemlér	3ȇ
+Szemplińska	3ȇ
+Szemző	3ȇ
+Szenajch	3ȇ
+Szende	3ȇ
+Szendrei	3ȇ
+Szendrői	3ȇ
+Szendy	3ȇ
+Szenes	3ȇ
+Szeness	3ȇ
+Szente	3ȇ
+Szentgyörgyi	3ȇ
+Szent-Ivány	3ȇ
+Szentiványi	3ȇ
+Szentkereszty	3ȇ
+Szentkirályi	3ȇ
 Sze Oi Sarah Kwong|Sarah Kwong Sze Oi	3Eī
+Szép	3ȇ
+Szepes	3ȇ
+Szepesi	3ȇ
+Szepessy	3ȇ
 Szépfalvi Ágnes|Ágnes Szépfalvi	3p
 Szépföldi József	3EF
 Sze-piao Yang	3Ĕ
 Széplaky Gerda	3f
+Szépligeti	3ȇ
+Szeptycki	3ȇ
 Szerafin Ferenc Farkas	3W
+Szerdahelyi	3ȇ
+Szerelemhegyi	3ȇ
+Szeremeta	3ȇ
 Szeréna Fáy	3a
 Szeréna Sziklai	3m
 Szeréna Sziklay	3W
+Szerencsy	3ȇ
 Szerén Grünn	3W
 Szergej Jelisztratov	3DEm
 Szergej Tóth	3f
 Szergej Valerjevics Kosztyenko	3ĕ
 Szervatiusz Jenö|Jenő Szervátiusz	3s
 Szesnasty	3m
+Szeszák	3ȇ
 Sze-tat Chau	3W
 Szeto Kam-Yuen	3ad
 Szeto Man	3EF
-Szeto Man Chun	3CEF
+Szeto Man Chun	3CEFǬ
 Szeto Wah	2W
 Szeto Wai	3pr
 Sze-Tsen Hu	3ct
 Sze Tsung Leong	3p
 Sze Wai Chung	3mp
+Szewalski	3ȇ
 Sze Wing Lee	3EĬ
 ('Wilson') Sze Wing Wong	3cy
+Szewiński	3ȇ
 Sze Yu	3Ea
 Sze Yu Lau	3d
 Szibilla Margó Bakó	3p
@@ -258,9 +382,19 @@ Szidónia Puhalák	3E
 Szidónia Seszták	3a
 Szidonia Vajda	3EX
 Szidor Bátor	3m
+Szigeti	3ȇ
 Szigeti Gyula István	3W
+Szigetvári	3ȇ
 Szigfrid Pongrácz	3s
 Szihab ad-Din Imam Abd ar-Ra’uf Muhammad	3E
+Szijjártó	3ȇ
+Sziklai	3ȇ
+Sziklay	3ȇ
+Szikora	3ȇ
+Szikszai	3ȇ
+Szikszay	3ȇ
+Szilágyi	3ȇ
+Szilárd	3ȇ
 Szilárd Aigner	3c
 Szilárd András	3ct
 Szilárd Bakay	3ĝ
@@ -269,11 +403,11 @@ Szilárd Bánki	3d
 Szilárd Benke	3EK
 Szilárd Biernaczky	3m
 Szilárd Bokros	3EF
-Szilárd Borbély	3W
+Szilárd Borbély	3Wǵ
 Szilárd Buruczki	3EĬ
 Szilárd Csaba László	3ct
 Szilárd Csörgő	3EF
-Szilárd Darvas	3W
+Szilárd Darvas	3Wǳ
 Szilárd Demeter	3Wf
 Szilárd Devecseri	3EF
 Szilárd Donhoffer	3Ĕ
@@ -294,10 +428,10 @@ Szilárd L. Kasuba	3m
 Szilárd Macher	3n
 Szilárd Mezei	3m
 Szilárd Mitra	3EF
-Szilárd Németh	3CEF
+Szilárd Németh	3CEFǮ
 Szilárd Oszlaczky	3c
 Szilárd Páll	3W
-Szilárd Podmaniczky	3W
+Szilárd Podmaniczky	3Wǵ
 Szilárd Rokaly	3E
 Szilárd Rubin	3W
 Szilárd Schermann	3cy
@@ -316,12 +450,17 @@ Szilárd Vilhelm	3EN
 Szilárd Závory	3E
 Szilárd Zerinváry	3Wc
 Szilárd Zielinski	3r
+Szilasi	3ȇ
+Szilassy	3ȇ
+Szilvágyi	3ȇ
+Szilvássy	3ȇ
+Szilvásy	3ȇ
 Szilveszter Csollány	2EG
 Szilveszter E. Vizi	3cyĔ
 Szilveszter Fekete	3E
-Szilveszter Galambos	3W
+Szilveszter Galambos	3Wǳ
 Szilveszter György	3EP
-Szilveszter Hangya	3EF
+Szilveszter Hangya	3EFǯ
 Szilveszter Kozma	3E
 Szilveszter Liszkai	3E
 Szilveszter Makó	3e
@@ -334,8 +473,8 @@ Szilveszter Póczik	3ě
 Szilveszter Radics	3W
 Szilveszter Siklósi	3d
 Szilveszter Somogyi	3Ĕ
-Szilvia Agárdi	3m
-Szilvia Bach	3Wam
+Szilvia Agárdi	3mǴ
+Szilvia Bach	3Wamǳ
 Szilvia Bognár	3m
 Szilvia Csepécz	3W
 Szilvia Csonka	3a
@@ -348,6 +487,7 @@ Szilvia Kárászy	3m
 Szilvia Kiss	3a
 Szilvia Kollár-Ábrahám	3E
 Szilvia Lubics	3E
+Szilvia Magony	3Ǵ
 Szilvia Mednyánszky	3E
 Szilvia Molnar	3W
 Szilvia Nagy	3Dm
@@ -373,33 +513,68 @@ Szilvia Várkonyi	3a
 Szilvia Vörös	3Om
 Szilvia Weisz	3EFj
 Szilvi Szendi	3Oam
+Szily	3ȇ
 Szily Imre Balázs|Imre Balázs Szily	3r
 Szimonetta Planéta	3E
 Szimonetta Timea Szeker	3E
 Szimon Jenő|Jenő Szimon	3p
 Szimón Krofey	3W
+Szinnyei	3ȇ
+Szinyei	3ȇ
 Sziráky Balázs	3W
+Szirmai	3ȇ
+Szirtes	3ȇ
 Szirzad Beheszti Tala	3E
+Szitkey	3ȇ
+Szitnyai	3ȇ
+Szittya	3ȇ
 Szivárvány együttes	36m
 Szjerdene	3m
 Szkieve	3m
+Szlagowski	3ȇ
+Szlaski	3ȇ
 Szláven Vidákovics	3a
+Szlęzak	3ȇ
 S.Z. Liou	3cy
 Szlomo Berliński	3W
 Szlomo Kornblum	3W
 Szlomo Prisament	3a
 S.Z. Lucksom	3cy
 Szmagi Guliaszwili	3E
-Szmerke Kaczerginski|Shmerke Kaczerginsky	3W
+Szmajdziński	3ȇ
+Szmal	3ȇ
+Szmejter	3ȇ
+Szmerke Kaczerginski|Shmerke Kaczerginsky	3Wǵ
+Szmeterling	3ȇ
+Szmidt	3Ȃȇ
+Szmrecsányi	3ȇ
 Szmuel Elijahu Taub	3m
 Szmulik Goldsztejn|Shmulik Goldstein	3a
+Szőcs	3ȇ
 Szoel Berliner	3ct
 Szofi Berki	3a
 Szofi Kiss	3EN
 Szofi Özbas	3E
+Szohner	3ȇ
+Szojda	3ȇ
+Szokalski	3ȇ
 Szokan Szynggysow	3E
+Szőke	3ȇ
+Szokol	3ȇ
+Szokolyi	3ȇ
 Szokratesz Lazaridisz	3EF
-Szolem Mandelbrojt	3ct
+Szolem Mandelbrojt	3ctǽ
+Szöllősi	3ȄȆȇ
+Szőllőssy	3ȇ
+Szöllősy	3ȇ
+Szolnoki	3ȇ
+Szołtysek	3ȇ
+Szombara	3ȇ
+Szombathelyi	3ȇ
+Szombathy	3ȇ
+Szombati	3ȇ
+Szondi	3ȇ
+Szondy	3ȇ
 Szonja Gávai	3E
 Szonja Golopencza	3E
 Szonja Hozmann	3E
@@ -407,25 +582,84 @@ Szonja Oroszlán	3a
 Szonja Rudolf	3a
 Szonja Székvári	3EK
 Szonja Török	3E
+Szontagh	3ȇ
+Szőnyi	3ȇ
+Szopiński	3ȇ
+Szopos	3ȇ
+Szor	3ȇ
+Szórádi	3ȇ
+Szörényi	3ȇ
 S Zorinliana	3E
+Szost	3ȇ
+Szostak	3ȇ
+Szot	3ȇ
+Szováthy	3ȇ
+Szpak	3ȇ
+Szpakiewicz	3ȇ
+Szpakowski	3ȇ
 Szpaku	3m
+Szpanowscy	3ȇ
+Szparkowski	3ȇ
+Szpilman	3ȇ
+Szpręga	3ȇ
+Szpunar	3ȇ
+Szrajber	3ȇ
+Szroeder	3ȇ
 S. Z. Sakall	3a
-Sztenya Bodó	3a
+Sztabiński	3ȇ
+Sztáray	3ȇ
+Sztark	3ȇ
+Sztehlo	3ȇ
+Sztenya Bodó	3aǴ
+Szterényi	3ȇ
+Sztobryn	3ȇ
 Sztorm 68	3m
+Szturc	3ȇ
+Sztyk	3ȇ
 Sztywny Pal Azji	36m
+Szűcs	3ȇ
 Szu Hui-fang	3EV
 Szu-I Hsieh	3cy
+Szukała	3ȇ
+Szukalski	3ȇ
+Szulc	3ȇ
+Szulczyński	3ȇ
 Szu-Lung Chen	3cy
+Szumlański	3ȇ
 Szun Waves	3m
+Szurdi	3ȇ
+Szurmay	3ȇ
+Szuromi	3ȇ
+Szuszkiewicz	3ȇ
+Szutowicz	3ȇ
+Szűts	3ȇ
 Szu Yin Ho	3m
 Szuyu Rachel Su	3mĨ
 Szu-Yu Wu	3EĮ
 Szvetiszláv Sasics	3E
 Szvetlana Keszthelyi	3E
 Szwadron 97	3m
+Szwagrzyk	3ȇ
+Szwajcer	3ȇ
+Szwarc	3ȇ
+Szwed	3ȇ
+Szwedowski	3ȇ
 Szwedzki	3p
+Szweycer	3Ȇ
+Szychowiak	3ȇ
+Szydło	3ȇ
+Szydłowska	3ȇ
+Szydłowski	3ȇ
+Szyguła	3ȇ
 Szyha	3m
 Szyja Bronsztejn	3ě
+Szylling	3ȇ
+Szymańczyk	3ȇ
+Szymanek	3ȇ
+Szymanowski	3ȇ
+Szymczak	3ȇ
+Szymczyk	3ȇ
+Szymkowiak	3ȇ
 Szymon	3m
 Szymon Askenazy	3Wě
 Szymon Babuchowski	3Wm
@@ -452,7 +686,7 @@ Szymon Czacki	3a
 Szymon Czapiewski	3Eī
 Szymon Czech	3m
 Szymon Czechowicz	3p
-Szymon Czyż	3EF
+Szymon Czyż	3EFǯ
 Szymon Datner	3ě
 Szymon Dębski	3Eī
 Szymon Dickstein	3cyě
@@ -462,7 +696,7 @@ Szymon Działakiewicz	3E
 Szymon Dzierzgowski	3c
 Szymon Federbusch	3W
 Szymon Feliks Żukowski	3W
-Szymon Firkowicz	3W
+Szymon Firkowicz	3Wǵ
 Szymon Gąsiński	3EFg
 Szymon Gawlowicki	3W
 Szymon Godziek	3E
@@ -500,14 +734,14 @@ Szymon Kielan	3ET
 Szymon Kiełbasa	3EP
 Szymon Kiliński	3E
 Szymon Kiwilsza	3EK
-Szymon Kobecki	3W
+Szymon Kobecki	3Wǵ
 Szymon Kobylarz	3s
 Szymon Kolakowski	3EK
 Szymon Kołecki	3E
 Szymon Kołodziej	3a
 Szymon Komasa	3Oam
 Szymon Konarski	3W
-Szymon Konopacki	3W
+Szymon Konopacki	3Wǵ
 Szymon Kosmowski	3Eī
 Szymon Kossobudzki	3Ĕ
 Szymon Koszyk	3W
@@ -528,7 +762,7 @@ Szymon Łyczko	3EF
 Szymon Majewski	3a
 Szymon Malewski	3ě
 Szymon Malinowski	3c
-Szymon Marciniak	2EFm
+Szymon Marciniak	2EFmǭ
 Szymon Marhwiak Barabach	3W
 Szymon Marzec	3E
 Szymon Matuszek	3EFĤ
@@ -542,13 +776,15 @@ Szymon Molenda	3W
 Szymon Mucha	3W
 Szymon Mysłakowski	3a
 Szymon Nehring	3mĨ
+Szymon Nyczke	3ǲ
 Szymon of Lipnica	3ė
 Szymon Ogonowski	3E
 Szymon Ogryzek	3mĨ
 Szymon Orłowski	3m
+Szymonowicz	3ȇ
 Szymon Palka	3EV
-Szymon Pawłowski	3CEF
-Szymon Pękala	3W
+Szymon Pawłowski	3CEFǯ
+Szymon Pękala	3Wǲǵ
 Szymon Peszat	3ct
 Szymon Piasecki	3p
 Szymon Piątkowski	3E
@@ -589,7 +825,7 @@ Szymon Szpitalny	3E
 Szymon Szurmiej	3am
 Szymon Szwarc	3Wm
 Szymon Szymanski	3EFK
-Szymon Szymonowic	3W
+Szymon Szymonowic	3Wǵ
 Szymon Tarkowski	3m
 Szymon Tatar	3E
 Szymon Tenenbaum	3cy
@@ -607,7 +843,7 @@ Szymon Wierzbicki	3E
 Szymon Wilk	3c
 Szymon Winawer	2E
 Szymon Wiśniewski	3ESĬ
-Szymon Włodarczyk	3EF
+Szymon Włodarczyk	3EFǮ
 Szymon Wójcik	3EK
 Szymon Wojtakowski	3E
 Szymon Wojtyna	3E
@@ -617,12 +853,15 @@ Szymon Wydra	3mķ
 Szymon Wysocki	3m
 Szymon Zawadzki	3E
 Szymon Zgarda	3EF
-Szymon Zimorowic	3W
+Szymon Zimorowic	3Wǵ
 Szymon Ziółkowski	2Eī
 Szymon z Łowicza	3cy
 Szymon Zubek	3cy
 Szymon Żuchowski	3W
-Szymon Żurkowski	2EF
+Szymon Żurkowski	2EFǯ
 Szymon Zychowicz	3W
 Szymon Żyśko	3W
+Szymura	3ȇ
+Szynka	3ȇ
+Szypuła	3ȇ
 S. Z. Zimanov	3c

@@ -489,7 +489,7 @@ M/S Vånö	3N
 M/S Värmdö	3N
 M/S Vaxö	3N
 M.S. Vaz Diasbrug	3o
-Meidericher Spielverein Duisburg|MSV Duisburg	1O
+Meidericher Spielverein Duisburg|MSV Duisburg	1Oǀ
 MSV Duisburg II	3t
 MS Venus|Venus	3N
 MS Vereshchagino|Vereshchagino	3N
@@ -503,8 +503,10 @@ MS Viking 5|Viking 5	3N
 MS Viking I|Viking I	3N
 M/S Viktor	3N
 IMO 9223784|M/S Visby	3N
-MSV Neuruppin	3Ot
-MSV Normannia 08	3Ot
+MSV Ludwigshafen 1903	3ǀ
+MSV Moers	3ǀ
+MSV Neuruppin	3Otǀ
+MSV Normannia 08	3Otǀ
 MS Voyager of the Seas|Voyager of the Seas	2N
 MSV Seawell	3N
 Vulcania|MS Vulcania	3BNu

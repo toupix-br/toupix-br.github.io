@@ -62,7 +62,7 @@ Reservatório de Aparã|Aparan Reservoir	3L
 Rio Apa Râpii|Apa Râpii River|Apa Râpii	3r
 Praia da Aparecida|Aparecida Beach	3p
 Aparecida do Taboado	3c
-Aparecida Futebol Clube|Aparecida FC	3Ot
+Aparecida Futebol Clube|Aparecida FC	3Otǁ
 Rio Aparima|Aparima River|Aparima	3r
 Aparri	3acŪ
 Apartadó	3cs
@@ -228,7 +228,7 @@ Apo Island	2i
 APO Kanaris Nenita F.C.|APO Kanaris Nenita	3Ot
 Lac Apokociciw|Apokociciw	3L
 Apold	3ceŰ
-SC Apolda|Apolda	3Ot
+SC Apolda|Apolda	3Otǀ
 Apolda	3ceĤ
 Apoldu de Jos	3ceŰ
 Apolichnon Castle|Apolichnon	3k
@@ -240,9 +240,9 @@ Apollinaris Church|Apollinaris	3Bg
 Apollinaris	3M
 Apollinaris Patera|Apollinaris Mons	2mv
 Apollinaris Mons	3m
+MS Apollo|Apollo	3N
 Apollo Bridge|Apollo	2Bo
 Apollo Peak|Apollo	3m
-MS Apollo|Apollo	3N
 Apollo Island|Apollo	3i
 HMS Apollo|Apollo	2N
 Apollo palace|Apollo	3Bk
@@ -287,8 +287,8 @@ Apongo	3csũ
 A.P.O. Niki Tragano F.C.|A.P.O. Niki Tragano	3Ot
 A Ponte Maceira	3Bo
 A Ponte Navea	3o
-Aponwao River|Río Aponwao|Aponwao	3r
 Aponwao Falls|Salto Aponwao|Aponwao	3BC
+Aponwao River|Río Aponwao|Aponwao	3r
 A.P.O. Orfeas Egaleo	3Ot
 Apopa	3c
 Apopigadi	3m
@@ -312,8 +312,8 @@ Apostles church in Costeni	3g
 Apostles Peter and Paul Church|Apostles Peter and Paul	3g
 Apostolache	3ceŰ
 Apóstoles	3csĉ
-Palácio Apostólico|Apostolic Palace|Apostólico|Apostolic	1Bk
 Apostolic Palace|Palazzo Apostolico|Apostolic	3Bk
+Palácio Apostólico|Apostolic Palace|Apostólico|Apostolic	1Bk
 Igreja Apostólica Armênia São Jorge|Apostólica Armênia São Jorge	3g
 Igreja Apostólica Plenitude do Trono de Deus|Apostolic Church Fullness of God's Throne|Apostólica Plenitude do Trono de Deus	3g
 Apostolos Nikolaidis Stadium|Apostolos Nikolaidis	2E
@@ -478,9 +478,9 @@ Aptynsoim	3r
 Ilha Apua|Apua	3I
 Rio Apuaê|Apuaê River|Apuaê	3R
 Apuaú River|Apuaú	3R
-Rio Apucarana|Apucarana River|Apucarana	3R
 Catedral Basílica Nossa Senhora de Lourdes|Catedral de Apucarana|Basílica Nossa Senhora de Lourdes|Apucarana	3g
-Apucarana Atlético Clube	3bt
+Rio Apucarana|Apucarana River|Apucarana	3R
+Apucarana Atlético Clube	3btǃ
 Rio Apucaraninha|Apucaraninha River|Apucaraninha	3R
 Apud	3acŪ
 Apui	3Iacļ

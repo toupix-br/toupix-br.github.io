@@ -25,7 +25,7 @@ Robert Tanaka	1E
 Robert T. Anderson	1W
 Robert Tanielu	3E
 Robert Tanitch	3W
-Robert Tannahill	3EFW
+Robert Tannahill	3EFWǵ
 Robert Tannenbaum	3ě
 Robert Tanner	3r
 Robert Tanneveau	3EĬ
@@ -33,10 +33,10 @@ Robert Tapert|Rob Tapert	3dĞ
 Robert Tappan	3EP
 Robert Tappan Morris	2cĞ
 Robert Tari	3Wa
-Robert Tarjan	2ctĔ
+Robert Tarjan	2ctĔǽ
 Robert Tarr	3EV
 Robert Tartaglia	3EP
-Robert Tasso	3EF
+Robert Tasso	3EFǮ
 Robert Tate	3EĪ
 Robert Tatin	3prs
 Robert Tatin d'Avesnières	3p
@@ -47,8 +47,8 @@ Robert Taube	3a
 Robert Taussat	3Wě
 Robert Tavernor	3r
 Robert Tayler	3E
-Robert Taylor|Bob Taylor	1CEFWadmpruĔĪī
 Robert William Taylor|Robert Taylor	1cyě
+Robert Taylor|Bob Taylor	1CEFWadmpruĔĪīǙǯǶ
 Robert Taylor Pritchett	3p
 Robert T. Bakker	2Wcpy
 Robert T. Beyer	3c
@@ -58,14 +58,14 @@ Robert T. Clubb	3c
 Robert T. Conrad	1W
 Robert T. Craig	1Wcfy
 Robert T. Davies	1E
-Robert Teah	3EF
+Robert Teah	3EFǪ
 Robert Teal	3E
 Robert Tear	3Ohm
 Robert Teasdale	3EĮ
 Robert T. Edes	3Ĕ
 Robert Tedeyev	3EF
 Robert Teesdale	3cy
-Robert Teet	3E
+Robert Teet	3Eǰ
 Robert Tegstedt	3Eī
 Robert Teichmüller	3mĨ
 Robert Tela	3E
@@ -85,10 +85,10 @@ Robert Terradas i Via	3r
 Robert Terrall	3W
 Robert Terwindt	3p
 Robert Terzuola	3c
-Robert Tesche	3EF
+Robert Tesche	3EFǣǯ
 Robert Tesse	3E
 Robert Tessen	3a
-Robert Tessier	3a
+Robert Tessier	3aǶ
 Robert Testwood	3m
 Robert Tetrick	3a
 Robert Tewsley	3n
@@ -133,10 +133,10 @@ Robert Thillen	3EK
 Robert Thillens	3EF
 Robert T. Hinton	3EĪ
 Robert Thirsk	2Ĕĕ
-Robert Thoben	3EF
+Robert Thoben	3EFǣ
 Robert Thoeren	3Wa
 Robert Thom	3dp
-Robert Thomas	1EWadsĪ
+Robert Thomas	1EWadsĪǵ
 Robert Thomas Allen	1WĴ
 Robert Thomas Jenkins	3Wě
 Robert Thomas Jr.	1mĀ
@@ -147,7 +147,7 @@ Robert Thomas Seeley	3ct
 Robert Thomas Wilson	1Wĝ
 Robert Thompson	1EFcmotĪĬ
 Rob Thomson|Robert Thomson	3EKĮ
-Robert Thomson	2CEFĬĭ
+Robert Thomson	2CEFĬĭǐ
 Robert Thomson Leiper	3Ĕ
 Robert Thon	3p
 Robert Thoræus	3c
@@ -155,7 +155,7 @@ Robert Thorburn	3Ep
 Robert Thorburn Ross	3p
 Robert Thorens	3E
 Robert Thorn	3cy
-Robert Thornby	3ad
+Robert Thornby	3adǶ
 Robert Thorne	3E
 Robert Thorne Waite	3p
 Robert Thornhill	3E
@@ -198,7 +198,7 @@ Robert Tishman	3Ğ
 Robert Titan Felix	3W
 Robert Titze	3p
 Robert Titzer	3W
-Robert T. Jeschonek	3W
+Robert T. Jeschonek	3Wǵ
 Robert Tjian	3cy
 Robert Tkhorzhevskyi	3ě
 Robert T. Knight	3ě
@@ -213,7 +213,7 @@ Robert Tobler	3EW
 Robert Tocco	3E
 Robert Tocquet	3W
 Robert Todd	1Ed
-Robert Todd Carroll	3Wf
+Robert Todd Carroll	3Wfǽ
 Robert T. Odeman|Robert Odeman	3WamĨ
 Robert Tofte	3W
 Robert Toia	3E
@@ -226,7 +226,7 @@ Robert Tollison	3ě
 Robert Tom	1EF
 Robert Tomanek	3ě
 Róbert Tomas	1c
-Róbert Tomaschek	3EF
+Róbert Tomaschek	3EFǯ
 Robert Tomašević	3E
 Robert Tomasulo	3c
 Robert Tomaszek	3EK
@@ -244,12 +244,12 @@ Robert Tools	3Ĕ
 Robert Toombs	3ĝ
 Robert Toonen	3cy
 Robert Topart	3d
-Robert Topham	3EF
+Robert Topham	3EFǥ
 Robert T. Orr	3cy
 Robert Torrens	2ě
 Robert Torrens Hatt	3Wcy
 Robert Tor Russell	3r
-Robert Torti	3a
+Robert Torti	3aǶ
 Robert Tosik	3E
 Robert Totten	3ad
 Robert Toupin	3a
@@ -268,7 +268,7 @@ Robert Tracy	3W
 Robert Tracy Jackson	3cy
 Robert Traill Omond	3c
 Robert Traill Spence Lowell	3W
-Robert Trajkovski	3EF
+Robert Trajkovski	3EFǬ
 Robert Tralins	3W
 Robert Tranberg	3EFg
 Robert Trappl	3cě
@@ -278,11 +278,11 @@ Robert Trautmann	3cry
 Robert Travers	3Eĝ
 Robert Traylor	3EK
 Robert Traynham Coles	3r
-Robert Treat Paine, Jr.	3W
+Robert Treat Paine, Jr.	3Wǵ
 Robert Treat Paine Storer	3E
 Robert Trebor	3Wa
 Robert Tree Cody	3a
-Robert Trees	3EF
+Robert Trees	3EFǏ
 Robert Tregenza	3d
 Robert Trehy	3Om
 Robert Treis	3EĬ
@@ -292,6 +292,7 @@ Robert Trent Jones	3Er
 Robert Trent Jones Jr.	3r
 Robert Tressell	3W
 Robert Treuhaft	3W
+Robert Treutel	3ǳ
 Robert Trevelyan	3E
 Robert Treviño	3hm
 Robert Trewick Bone	3p
@@ -301,7 +302,7 @@ Robert Triger	3c
 Robert Trimmel	3W
 Robert Tripe	3a
 Robert Triptow	3W
-Robert Trivers	2cyě
+Robert Trivers	2cyěǽ
 Robert Trögel	3f
 Robert Trogolo	3ET
 Robert Troha	3EK
@@ -313,7 +314,7 @@ Robert Trösch	3adm
 Robert Trotter	3Wa
 Robert Trowers	3m
 Robert Trumble	3Wm
-Robert Trump	2EF
+Robert Trump	2EFǬ
 Robert Trundle	3W
 Robert Trunz	3m
 Robert Trusch	3cy
@@ -335,11 +336,11 @@ Robert Tunnicliff	3E
 Robert Turbin	3EĪ
 Robert Turcan	3cě
 Robert Turcescu	3W
-Robert Turdean	3EF
+Robert Turdean	3EFǬ
 Robert Turk	3cy
-Robert Turnbull	3EFW
+Robert Turnbull	3EFWǥ
 Robert MacPherson|Robert Turnbull Macpherson	2ETcptĬ
-Robert Turner	1EFKWcmpyěĪ
+Robert Turner	1EFKWcmpyěĪǏ
 Robert Turner Curtis	1ct
 Robert Turner King	1E
 Robert Turney	3a
@@ -348,7 +349,7 @@ Robert Tutak	3d
 Robert Tuttle Morris	3Ĕ
 Róbert Tuza	3Wm
 Robert Tvorogal	3EG
-Robert Watson|Robert T. Watson	1EFWacprě
+Robert Watson|Robert T. Watson	1EFWacprěǳ
 Robert Tweddell	3W
 Robert T. Whipple	3W
 Robert Twigge	3E
@@ -358,4 +359,4 @@ Robert Tyas	3Wcy
 Robert Tyleček	3a
 Robert Tyler	1EĪĮ
 Robert Tyndall|Robert Henry Tyndall	3ĝ
-Robert Tyrakowski	3EF
+Robert Tyrakowski	3EFǢ

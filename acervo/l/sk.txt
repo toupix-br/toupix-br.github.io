@@ -829,8 +829,8 @@ Skrajna Turnia	3m
 Skrajny Granat	3m
 Skrajny Wołoszyn	3m
 SK Rakovník|Rakovník	3Ot
-Skrapari Castle|Skrapari	3Bk
 FK Skrapari|Skrapari	3Ot
+Skrapari Castle|Skrapari	3Bk
 Skrapež	3r
 SK Rapid|Rapid	3t
 Sportklub Rapid Wien|SK Rapid Wien|Rapid Wien	1Ot
@@ -1020,7 +1020,7 @@ Skvorka	3r
 Skvortsovo	3ceƅ
 SK Vorwärts Steyr|Vorwärts Steyr	2Ot
 ŠK Vrakuňa	3Ot
-SKV Rutesheim	3Ot
+SKV Rutesheim	3Otǀ
 SKVV Yerevan	3t
 Skvyra	3ceƅ
 Skvyrka	3r
@@ -1039,7 +1039,7 @@ Skydrol	3M
 Skye Bridge|Skye	3Bo
 Skye at Waterscapes	3AT
 Skye Museum of Island Life	3Bu
-SK Yesilyurt 07|SV Yeşilyurt|Yesilyurt 07	3Ot
+SK Yesilyurt 07|SV Yeşilyurt|Yesilyurt 07	3Otǀ
 Skyfame Center Landmark Tower	3ABT
 Sky Fort	3ABT
 Sky Garden	3AT

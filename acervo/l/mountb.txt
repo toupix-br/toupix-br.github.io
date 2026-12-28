@@ -380,8 +380,8 @@ Mount Burley|Burley	3m
 Mount Burman|Burman	3m
 Mount Burnett|Burnett	3m
 Mount Burney|Burney	3m
-Mount Burnham|Burnham	2m
 Monte Burnham|Mount Burnham|Burnham	3m
+Mount Burnham|Burnham	2m
 Mount Burns|Burns	3m
 Mount Burrill|Burrill	3m
 Mount Burrows|Burrows	3m

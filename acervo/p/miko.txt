@@ -1,4 +1,4 @@
-Miko	1admā
+Miko|Miko Mission	1admāǲǿȇ
 Miko Äijänen	3E
 Miko Aira	3a
 Miko Alley	3EFj
@@ -9,10 +9,10 @@ Miko Golubovic	3EK
 Miko Haruno	3a
 Miko Hazuki	3W
 Miko Hladký	3mu
-Miko Hughes	2ad
+Miko Hughes	2adǶ
 Miko Iida	3a
 Mikoi Sasaki	3a
-Miko Jemal	3a
+Miko Jemal	3aǳ
 Miko Kailiala	3E
 Miko Khatchatryan	3EU
 Miko Kivinen	3Wm
@@ -26,13 +26,13 @@ Mikola Bezkhoutrii	3W
 Mikola Bratan	3W
 Mikola Bushchik	3p
 Mikola Celieš	3W
-Mikola Charni︠a︡ŭski	3WĴ
-Mikola Chviedarovič	3W
+Mikola Charni︠a︡ŭski	3WĴǵ
+Mikola Chviedarovič	3Wǵ
 Mikola Dergunov	3cy
 Mikola Drobnokhod	3c
 Mikola Gostev	3EF
-Mikola Haĭduk	3W
-Mikola Hertza	3Wc
+Mikola Haĭduk	3Wǵ
+Mikola Hertza	3Wcǳ
 Mikola Hil	3WĴ
 Mikola Hryšan	3W
 Mikola Hvazdoŭ	3W
@@ -43,9 +43,9 @@ Mikolai Stroinski	3mē
 Mikołaj Abramowicz	3ĝ
 Mikolaj Adamczak	3EK
 Mikołaj Biegański	3EF
-Mikolaj Biernacki	3W
+Mikolaj Biernacki	3Wǵ
 Mikołaj Bojańczyk	3cft
-Mikołaj Bołoz Antoniewicz	3W
+Mikołaj Bołoz Antoniewicz	3Wǵ
 Mikołaj Bołtuć	3ĝ
 Mikołaj Budzanowski	3c
 Mikołaj Burda	3ES
@@ -54,14 +54,17 @@ Mikołaj Chroboczek	3a
 Mikołaj Chylak	3p
 Mikołaj Cieślak	3a
 Mikołaj Curyło	3EP
+Mikołajczak	3ȇ
 Mikołaj Czapliński	3E
 Mikołaj Czerniak	3E
 Mikołaj Czeronek	3Eī
+Mikolajczyk	3ȇ
 Mikołaj Dawidziuk	3p
 Mikołaj Domaradzki	3f
 Mikołaj Dyakowski	3ě
+Mikołajewska	3ȇ
 Mikołaj Faustyn Radziwiłł	3ĝ
-Mikołaj Gomółka	32m
+Mikołaj Gomółka	32mǼ
 Mikołaj Górecki	32m
 Mikołaj Grabowski	3a
 Mikołaj Grekowski	3n
@@ -71,7 +74,7 @@ Mikołaj Gutek	3EĬ
 Mikołaj Haberschrack|Nicolaus Haberschrack	3p
 Mikolaj Hertel	3m
 Mikołaj Hinczowic	3c
-Mikołaj Hussowczyk	3W
+Mikołaj Hussowczyk	3WǵǼ
 Mikołaj Hutten-Czapski	3ĝ
 Mikołaj Janowski	3p
 Mikołaj Janusz	3m
@@ -82,7 +85,7 @@ Mikołaj Kałuba	3Eī
 Mikołaj Karaśkiewicz	3m
 Mikołaj Kasprzyk	3p
 Mikołaj Klimek	3a
-Mikołaj Kmicic	3W
+Mikołaj Kmicic	3Wǵ
 Mikołaj Kochanowski	3Wp
 Mikołaj Kokozow	3r
 Mikołaj Korzistka	3m
@@ -132,10 +135,10 @@ Mikołaj Piskorski	3ě
 Mikołaj Pochylski	3c
 Mikołaj Pospieszalski	3m
 Mikolaj Pyszka	3Eī
-Mikołaj Radomski	32m
+Mikołaj Radomski	32mǼ
 Mikołaj Radwan	3ac
 Mikołaj Ratajczak	3EKf
-Mikołaj Rej	2Wm
+Mikołaj Rej	2WmǵǼ
 Mikołaj Rey	3W
 Mikołaj Rostworowski	3W
 Mikołaj Rouget	3pr
@@ -144,7 +147,7 @@ Mikołaj Rudolf	3c
 Mikołaj Samojlik	3W
 Mikołaj Sarnecki	3EV
 Mikołaj Sawicki	3EFV
-Mikołaj Sęp Szarzyński	3W
+Mikołaj Sęp Szarzyński	3WǵǼ
 Mikołaj Siwicki	3ě
 Mikołaj Smoczyński	3p
 Mikołaj Smogulecki|Jan Mikołaj Smogulecki	3Qcft
@@ -159,11 +162,12 @@ Mikolaj Szewczyk	3EV
 Mikołaj Szymyślik	3E
 Mikołaj Szyszłowski	3p
 Mikołaj Taczewski	3E
+Mikołaj Tadeusz Łopaciński	3ǹ
 Mikołaj Tołwiński	3r
 Mikołaj Tomaszewicz	3EX
 Mikołaj Tomczak	3EX
 Mikołaj Trzaska	3mĀ
-Mikołaj Tylko	3EM
+Mikołaj Tylko	3EMǲ
 Mikołaj Tyrchowski	3ct
 Mikołaj Wisłocki	3c
 Mikołaj Wisznicki	3p
@@ -174,11 +178,11 @@ Mikołaj Wołkowycki	3ps
 Mikołaj Woubishet	3a
 Mikołaj Zalasiński	3Om
 Mikołaj Zapalski	3cy
-Mikołaj Zasim	3W
+Mikołaj Zasim	3Wǵ
 Mikołaj Zastawnik	3E
 Mikołaj z Chrzanowa	32m
 Mikołaj Żentara	3m
-Mikołaj Zieleński	3m
+Mikołaj Zieleński	3mǼ
 Mikołaj z Koźla	3Wm
 Mikołaj z Pyzdr	3f
 Mikołaj z Szadka Prokopowicz	3ct
@@ -190,13 +194,13 @@ Mikola Kandrataŭ	3W
 Mikola Klots	3EF
 Mikóla Koumanóvskiï	3p
 Mikola Kupava	3p
-Mikola Kuprėeŭ	3W
+Mikola Kuprėeŭ	3Wǵ
 Mìkola Kusjankoŭ	3W
 Mikalaj Paulavič Loban|Mikola Loban	3W
 Mikola Mali͡aŭka	3W
 Mikola M. Kochish	3W
 Mikola Nikanovič	3W
-Mikola Papieka	3W
+Mikola Papieka	3Wǵ
 Mikola Rakitny	3W
 Mikola Ravienski	3hm
 Mikola Rikalin	3c
@@ -206,12 +210,13 @@ Mikoláš Aleš	2p
 Mikola Savitski	3ě
 Mikoláš Axmann	3p
 Mikoláš Chadima	3WmĨ
-Mikola Shabovich	3W
-Mikoła Szczahłou-Kulikowicz|Mikola Shchahlow-Kulikovich	3Wm
-Mikola Sheremet	3W
+Mikola Shabovich	3Wǵ
+Mikoła Szczahłou-Kulikowicz|Mikola Shchahlow-Kulikovich	3Wmǵ
+Mikola Sheremet	3Wǵ
 Mikola Shylyagovich	3ě
-Mikolas Josef	2u
-Mikola Skuba	3W
+Mikolášik	3ȇ
+Mikolas Josef	2uǴ
+Mikola Skuba	3Wǵ
 Mikola Skuban	3W
 Mikoláš Růžička	3mpu
 Mikolas Songayla|Mykolas Songaila	3r
@@ -231,7 +236,7 @@ Miko Malkamäki	3E
 Miko Manguba	3m
 Miko Marks	3m
 Miko Matikka	3E
-Miko Mayama	3a
+Miko Mayama	3aǷ
 Miko Nakagawa	3a
 Miko Nakazawa	3a
 Mikonosuke Kawaishi	3E
@@ -239,6 +244,7 @@ Miko Oscard	3a
 Miko Peled	3E
 Miko Puuskari	3EF
 Miko Revereza	3d
+Mikoš	3ȇ
 Mikos Meininger	3p
 Miko Sotto	3a
 Mikoš Rnjaković	3EĬ
@@ -246,25 +252,29 @@ Miko Summanen	3E
 Miko Suzuki	3a
 Miko Takegawa	3m
 Miko Terada	3a
+Mikoto	3ȋ
 Miko Todaka	3m
 Mikoto Hibi	3a
-Mikoto Inōe	3a
+Mikoto Inōe	3aǴ
 Mikoto Ise	3a
 Mikoto Mashita	3W
 Mikoto Nakai	3a
 Mikoto Nakajima	3E
 Mikoto Nanao	3a
+Mikoto Ogawa	3Ǵ
 Mikoto Ōmoto	3a
 Mikoto Ōnuma	3EK
 Mikoto Satō	3a
 Mikoto Shima	3EV
 Mikoto Tsunemi	3E
 Mikoto Uchiyama	3m
+Miková	3ȇ
 Miko Virtanen	3EF
 Miko Weaver	3m
 Miko Wong	3a
 Miko Yada	3m
 Miko Yam	3m
-Mikoyam Tavares	3EF
+Mikoyam Tavares	3EFǧ
+Mikoyan	3ȇ
 Mikoy Morales	3a
 Miko Zeuschner	3d

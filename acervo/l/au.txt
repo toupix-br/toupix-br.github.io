@@ -13,7 +13,7 @@ Auas	3cĸ
 Auasende	3m
 Aub	3ceĤ
 Aubach	1r
-Aubagne FC|Aubagne	3Ot
+Aubagne FC|Aubagne	3Otǀ
 Aubagne	3ce
 Aubais	3ceĮ
 Aubance	3r
@@ -111,12 +111,12 @@ Auchumpkee Creek Covered Bridge|Auchumpkee Creek Covered	3o
 Auchy-lès-Hesdin	3ceĮ
 Auchy-les-Mines	3ceĮ
 Auciema Ezers	3L
-Aucilla River|Aucilla	3r
 USS Aucilla|Aucilla	3N
-Auckland FC|Auckland	2t
+Aucilla River|Aucilla	3r
 Ilha Auckland|Auckland Island|Auckland	2i
-Auckland Castle|Auckland	3Bku
 HMS Auckland|Auckland	3N
+Auckland FC|Auckland	2t
+Auckland Castle|Auckland	3Bku
 Galeria de arte de Auckland|Auckland Art Gallery	2Bu
 Auckland Baptist Tabernacle	3g
 Ponte do Porto de Auckland|Auckland Harbour Bridge|Porto de Auckland|Auckland Harbour	2Bo
@@ -133,17 +133,19 @@ Audace	3N
 Audace 1919	3Ă
 Audace Football Club	3OtĂ
 Audacieuse	3N
-Audacieux	3N
 French ship Audacieux|Audacieux	3N
-HMS Audacious|Audacious	2N
+Audacieux	3N
 SS Audacious|Audacious	3N
+HMS Audacious|Audacious	2N
 HMS Audacity|Audacity	3N
 Audain Art Museum|Audain Art	3u
 Lago Audannes|Lac des Audannes|Audannes	3L
 Audarash	3r
 Audax Italiano	2t
-Audaz	3N
+Audax Rio de Janeiro Esporte Clube	3ǃ
+Audax São Paulo Esporte Clube	3ǃ
 Spanish destroyer Audaz|Audaz	3N
+Audaz	3N
 Rio Aude|Aude	2r
 Audenge	3ceĮ
 Ilha Audi|Audi	3I
@@ -245,11 +247,11 @@ Augraben	2r
 Augrabies Falls|Augrabies	2BC
 Augrabies Falls National Park|Augrabies Falls	2BP
 Augronne	3r
-FC Augsburg|Augsburg	1Ot
+FC Augsburg|Augsburg	1Otǀ
+SS Augsburg|Augsburg	3N
 Catedral de Augsburgo|Augsburg Cathedral|Augsburgo|Augsburg	2Bg
 Augsburg University|Augsburg	3U
 Augsburg	2N
-SS Augsburg|Augsburg	3N
 Augsburger Müllberg	3m
 FC Augsburg II|Augsburg II	3t
 Universidade de Augsburgo|University of Augsburg|Augsburgo	2U
@@ -269,8 +271,8 @@ August	3McnƇƓ
 August 23 Artillery Battle Museum|August 23 Artillery Battle	3Bu
 Augusta Island|Pulau Augusta	3i
 Augusta Maria	3N
-Augustana University|Augustana	3U
 Mount Augustana|Augustana	3m
+Augustana University|Augustana	3U
 Augustana Divinity School	3U
 Augustana Lutheran Church|Augustana Lutheran	3g
 SS Augustana Victory|Augustana Victory	3N
@@ -279,8 +281,8 @@ Augusta Traiana forum	3u
 Augusta University	3U
 Augusta Victoria	3N
 Augustdorf	3ceĤ
-Auguste Island|Auguste	3i
 HMS Auguste|Auguste	3N
+Auguste Island|Auguste	3i
 Auguste	3N
 Augustenborg	3ceĥ
 Augustenbrücke	3o
@@ -317,9 +319,9 @@ Augusts Deglavs bridge|Augusts Deglavs	3Bo
 August Teppo's Accordion Museum|August Teppo's Accordion	3u
 August Town F.C.|August Town	3t
 Monte Augustus|Mount Augustus|Augustus	2m
+MS Augustus|Augustus	3N
 Augustus Bridge|Augustus	2Bo
 Augustus Island|Augustus	3i
-MS Augustus|Augustus	3N
 Augustusberg	3m
 Palácio de Augustusburg|Augustusburg Palace|Augustusburg	3Bk
 Augustusburg	3ceĤ
@@ -459,9 +461,9 @@ Aura Seaways	3N
 Auray	3ceĮ
 Aurdal Church|Aurdal	3Bg
 Aurdalsfjorden	3L
+MS Aure|Aure	3N
 Rio Aure|Aure	2r
 Aure Church|Aure	3Bg
-MS Aure|Aure	3N
 Aure	3ceŤ
 Aurec-sur-Loire	3ceĮ
 Aureed Island|Aureed	3i
@@ -490,13 +492,13 @@ Aurich–Cañaña	3tĀ
 HMS Auricula|Auricula	3N
 Auriense CA	3Otă
 Auriflama	3c
+SS Auriga|Auriga	3N
 HMS Auriga|Auriga	3N
 USS Auriga|Auriga	3N
-SS Auriga|Auriga	3N
 Aurignac	3ceĮ
 Aurigo	3ceł
 Aurillac	3ceĮ
-Aurillac FC2A	3Ot
+Aurillac FC2A	3Otǀ
 Auriol Island|Auriol	3i
 Auriol	3ceĮ
 Auriroa Island|Auriroa	3i
@@ -586,9 +588,9 @@ Ausín River|Ausín	3r
 Auskerry	2i
 Auskjeret	3m
 Ausleben	3ceĤ
+RMS Ausonia|Ausonia	3N
 SS Ausonia|Ausonia	3N
 Ausonia	2Nceł
-RMS Ausonia|Ausonia	3N
 Ausonia Montes	3m
 Lac au Sorcier|au Sorcier	3L
 Aŭsovina	3r
@@ -672,11 +674,11 @@ Aust Ferry	3N
 Austhamaren Peak|Austhamaren	3m
 Austhjelmen Peak|Austhjelmen	3m
 Universidade de Austin|University of Austin|Austin	3U
-Austin Island|Austin	3i
-Austin Peak|Austin	3m
 Mount Austin|Austin	3m
 Lake Austin|Austin	3L
 USS Austin|Austin	3N
+Austin Island|Austin	3i
+Austin Peak|Austin	3m
 Austin Lake|Austin	3L
 Austin	2ƑƜ
 Austin Aztex Football Club|Austin Aztex FC|Austin Aztex	3t
@@ -752,8 +754,8 @@ Austre Moland Church|Austre Moland	3Bg
 Austrheim Church|Austrheim	3Bg
 Austrheim	3ceŤ
 Austri	3N
-SS Austria|Austria	3N
 Pico Austria|Austria	3m
+SS Austria|Austria	3N
 Austria	3N
 Austriahütte	3u
 Sportklub Austria Kärnten|SK Austria Kärnten|Austria Kärnten	2Ot
@@ -805,6 +807,7 @@ Autobahnraststätte Pratteln	3Bo
 Autobahnsee Augsburg	3L
 AutoC Park Randers|Cepheus Park Randers	3E
 Autocrat vehicles	3M
+Auto Esporte Clube	3ǂ
 Autofähre Beckenried–Gersau	3N
 Autograph	3Bu
 Autograph Collection Hotels	3M
@@ -953,8 +956,8 @@ Auxonne	3ceĮ
 Île aux Perroquets|aux Perroquets	3i
 Île aux Pigeons|aux Pigeons	3i
 Île aux Récifs|aux Récifs	3i
-River aux Sables|aux Sables	3r
 Lac aux Sables|aux Sables	3L
+River aux Sables|aux Sables	3r
 Lac aux Sauterelles|aux Sauterelles	3L
 île aux Skuas|aux Skuas	3i
 Île aux Tourtes Bridge|aux Tourtes Bridge|Île aux Tourtes	3Bo

@@ -1,5 +1,5 @@
-LE'V	3m
-Leva Bates	3E
+LE'V	3mȇ
+Leva Bates	3Eǰ
 Lev Abeliovich	3m
 Lev Abramov	2EXcr
 Lev Abramovič Čezza	3c
@@ -8,9 +8,12 @@ Lev Abramovich Syrkin	3c
 Lev A.C. Rosen	3W
 Levaeva	3m
 Leva Fifita	3E
+Lévai	3ȇ
+Levaillant	3Ȇ
+Levakov	3ȇ
 Lev Alburt	2EWX
 Lev Aleksandrovich Babenko	3cy
-Lev Aleksandrovich Chugaev	3cy
+Lev Aleksandrovich Chugaev	3cyǽ
 Lev Aleksandrovich Noskov	3r
 Lev Aleksandrovich Shuvalov	3ct
 Lev Aleksandrovich Yudin	3p
@@ -31,12 +34,12 @@ Levan Abramishvili	3E
 Levana Finkelstein	3as
 Levana Hakim	3d
 Lévanah Solomon	3a
-Lê Văn Đại	3EF
+Lê Văn Đại	3EFǬ
 Levan Akhvlediani	3E
 Levan Akin	3ad
 Levana Kirschenbaum	3W
 Levana Moshon	3W
-Lê Văn Đặng	3EF
+Lê Văn Đặng	3EFǬ
 Levan Arabuli	3E
 Levan Aroshidze	3EX
 Levan Asatiani	3W
@@ -58,6 +61,9 @@ Levan Chokheli	3EM
 Lê Văn Công	3E
 Levan Datunashvili	3E
 Levan Davitashvili	3ě
+Levandi	3ȇ
+Levandovsky	3ȇ
+Levandowski	3Ȃ
 Lev Andreyev	3cy
 Lê Văn Duẩn	3EĬ
 Lê Văn Dũng	3ĝ
@@ -79,12 +85,13 @@ Levan Gotua	3W
 Levan Gruzinsky	3ě
 Levan Gulordava	3EF
 Levan Gureshidze	3E
-Levan Gvazava	3CEF
-Lê Văn Hà	3EF
-Lê Văn Hưng	2EFg
+Levan Gvazava	3CEFǯ
+Lê Văn Hà	3EFǬ
+Lê Văn Hưng	2EFgǬ
 Le Van Huu	3ě
 Levani Botia	3E
-Levaniel	3E
+Levanič	3ȇ
+Levaniel	3Eǰ
 Levani Lomidze	3muķ
 Levan Intskirveli	3EK
 Levan Isiani	3EF
@@ -102,13 +109,13 @@ Levan Kanchaveli	3cy
 Levan Karumidze	3f
 Levan Kavzharadze	3E
 Levan Kebadze	3EF
-Levan Kenia	2CEF
+Levan Kenia	2CEFǯ
 Levan Kezevadze	3E
 Levan Khabeishvili	3ě
 Levan Khaindrava	3W
-Levan Kharabadze	3EF
+Levan Kharabadze	3EFǭ
 Levan Kharanauli	3p
-Levan Khmaladze	3EF
+Levan Khmaladze	3EFǭǯ
 Levan Khomeriki	3CEF
 Levan Khotivari	3ad
 Le-Van Kiet	3d
@@ -118,12 +125,12 @@ Levan Koberidze	3Ĕ
 Levan Kobiashvili	2EF
 Levan Kochiashvili	3a
 Levan Koguashvili	3d
-Levan Korgalidze	3CEF
+Levan Korgalidze	3CEFǮǯ
 Levan Kosanashvili	3E
 Levan Koshadze	3EF
 Levan Kukhaleishvili	3EF
 Levan Kurdadze	3EF
-Levan Kutalia	3EF
+Levan Kutalia	3EFǮ
 Levan Kvitsaridze	3r
 Levan Lagidze	3p
 Levan Latsuzbaya	3EF
@@ -134,9 +141,9 @@ Levan Malazonia	3W
 Levan Margiani	3p
 Levan Maruashvili	3E
 Levan Matiashvili	3E
-Levan Mchedlidze	2EF
+Levan Mchedlidze	2EFǮ
 Levan Melikiya	3EF
-Levan Melkadze	3EF
+Levan Melkadze	3EFǮ
 Levan Meskhi	3c
 Levan Metreveli	3E
 Levan Mikadze	3CEF
@@ -145,20 +152,21 @@ Levan Moseshvili	3EK
 Levan Mughalashvili	3m
 Levan Mumladze	3cy
 Levan Muskhelishvili	3Qc
-Lê Văn Nam	3EF
+Lê Văn Nam	3EFǬ
 Levanna McLean	3Dm
 Lev Anninsky	3W
 Levan Nodia	3EF
 Levan Nonikashvili	3EF
-Lê Văn Đô	1EF
+Lê Văn Đô	1EFǬ
 Levan of Kartli	3ĝ
 Levan Osikmashvili	3EF
+Levanov	3ȇ
 Levan Palavandishvili	3EK
 Levan Paliashvili	3m
 Levan Pantsulaia	3EX
 Levan Papava	3EF
 Levan Patsatsia	3EK
-Lê Văn Phú	3EF
+Lê Văn Phú	3EFǪǬ
 Lê Văn Phước	3EĬ
 Lewan Pilpani|Levan Pilpani	3a
 Levan Ramishvili	3f
@@ -169,36 +177,36 @@ Levan Saldadze	3CEF
 Levan Sanadze	3Eī
 Levan Sanikidze	3W
 Lévan Sardjevéladzé	3W
-Lê Văn Sáu	3EF
+Lê Văn Sáu	3EFǬ
 Levan Sharashenidze	3ĝ
 Levan Sharikadze	3EF
-Levan Shengelia	3EFcy
+Levan Shengelia	3EFcyǯ
 Levan Shengeliya	3dp
 Levan Shiukashvili	3m
 Levan Shovnadze	3EF
-Levan Silagadze	3EF
-Lê Văn Sơn	3EF
+Levan Silagadze	3EFǭ
+Lê Văn Sơn	3EFǬ
 Levan Songulashvili	3p
 Levan Stazhadze	3c
 Levan Taktakishvili	3m
-Lê Văn Tân	3EFg
+Lê Văn Tân	3EFgǬ
 Levan Tandilashvili	3EFg
 Levan Tchapodze	3EF
 LeVante Bellamy	3EĪ
 Levan Tediashvili	3E
 Levan Temuryan	3EU
-Le Van Thang	3EF
+Le Van Thang	3EFǬ
 Lê Văn Thiêm	3ct
-Lê Văn Thuận	3EF
+Lê Văn Thuận	3EFǬ
 Levan Tibilov	3E
 Lê Văn Tiết	3E
 Levantino	3m
 Levan Tkeshelashvili	3EF
 Lev Antokolsky	3p
-Lê Văn Trường	2EFWg
+Lê Văn Trường	2EFWgǬ
 Levan Tsabadze	3E
 Levan Tsiklauri	3E
-Levan Tskitishvili	3EF
+Levan Tskitishvili	3EFǯ
 Levan Tsuladze	3Wa
 Levan Tsurtsumia	3EF
 Levan Tsutskiridze	3p
@@ -208,14 +216,14 @@ Lê Văn Đức	3W
 Lewan Utschaneischwili|Levan Uchaneishvili	3a
 Levan Vardosanidze	3ps
 Levan Vasadze	3W
-Lê Văn Xuân	3EF
+Lê Văn Xuân	3EFǬ
 Levan Zakareishvili	3d
 Levan Zhordaniya	3EF
 Levan Zhorzholiani	3E
 Lev Aptekar	3EX
 LeVar Burton	2Wd
 Levar Coppin	3m
-Lev Arens	3Wcy
+Lev Arens	3Wcyǵ
 Levar Fisher	3EĪ
 Levar Harper-Griffith	3ET
 Lev Arkadyev	3WĴ
@@ -224,14 +232,17 @@ Lev Arnshtam	2d
 Lev Aronin	3EX
 Lev Aronov	3p
 Lev Aronson	3EXm
-Levarsa Kvitsinia	3W
-Lev Artsimovich	2c
+Levarsa Kvitsinia	3Wǵ
+Lev Artsimovich	2cǽ
 LeVar Woods	3EĪ
 Lev Asaulyak	3n
+Levashev	3ȇ
 Levas Levickis	3W
 LevaSoul SA	3m
+Levasseur	3Ȇ
 Lev Atamanov	2d
 Lev Averbuh	3s
+Lévay	3ȇ
 Lev A. Yutkin	3c
 Lev Baiakhchev	3p
 Lev Bakhman	3r
@@ -259,11 +270,11 @@ Lev Berezner	3EF
 Lev Berezovsky	3m
 Lev Semionovich Berg|Lev Berg	2Qcy
 Lev Bergelson	3cy
-Leṿ Berinsḳi	3W
+Leṿ Berinsḳi	3Wǵ
 Lev Berman	3c
 Lev Bezymensky	3Wě
 Leo Birinski|Lev Birinski	3Wd
-Lev Blatný	3W
+Lev Blatný	3Wǵ
 Lev Blumberg	3c
 Lev Blumenfeld	3c
 Lev Bogomolets	3p
@@ -281,22 +292,23 @@ Lev Brandt	3W
 Lev Braslavsky	3r
 Lev Bregman	3ct
 Lev Britanishsky	3p
-Lev Brovarskyi	3CEF
+Lev Brovarskyi	3CEFǯ
 Lev Bruni	3p
 Lev Bukovský	3ct
 Lev Bulat	3c
-Lev Burchalkin	3CEF
+Lev Burchalkin	3CEFǮ
 Lev Burshtein	3c
 Lev Bykovsky	3ě
 Lev Černosvitov	3cy
 Lev Chachkovskyi	3c
 Lev Chegorovsky	3p
+Levchenko	3ȇ
 Lev Cherenkov	3c
 Lev Cherentsov	3d
 Lev Cherepnin	3ě
 Lev Chernetsky	3hm
 Lev Chernosvitov	3cy
-Lev Chernyi	3Wf
+Lev Chernyi	3Wfǵǽ
 Lev Chrzczonowicz|Lev Khrshchonovich	3r
 Lev Conus	32mĨ
 Lev Danilkin	3W
@@ -319,6 +331,7 @@ Lev Dzekonski	3EK
 Lev Dzhulynskyi	3W
 Lev Eberg	3r
 Lev Ebert	3cy
+Levec	3ȇ
 Leve Carstensen	3E
 Lev Efimovich Ab	3hmĨ
 Levelle Bailey	3EĪ
@@ -333,7 +346,9 @@ Leven Brown	3E
 Leven Guddat	3E
 Levenia Sim	3EN
 Leven Kali	3m
-Leven Rambin	2ad
+Levenko	3ȇ
+Leven Rambin	2adǷ
+Levenstern	3ȇ
 Levent Acar	3EF
 Levent Açıkgöz	3CEF
 Levent Akın	3c
@@ -342,7 +357,7 @@ Levent Alpöge	2ct
 Levent Altındağ	3m
 Levent Arıkdoğan	3CEF
 Levent Ateş	3Eī
-Levent Ayçiçek	3EF
+Levent Ayçiçek	3EFǣǯ
 Levent Aykul	3a
 Levent Bat	3cy
 Levent Beskardes	3Wd
@@ -451,7 +466,7 @@ Levente Varga	3r
 Levente Vass	3Ĕ
 Levente Zsók	3E
 Levent Geiger	3dmĀ
-Levent Gülen	3EF
+Levent Gülen	3EFǭ
 Levent Gültekin	3cy
 Levent Güner	3a
 Levent Gürel	3c
@@ -460,12 +475,12 @@ Levent Kale	3EF
 Levent Kantarcı	3EF
 Levent Kartop	3CEF
 Levent Kazak	3a
-Levent Kırca	3Wad
-Münir Mercan|Levent Mercan	3EF
+Levent Kırca	3Wadǳ
+Münir Mercan|Levent Mercan	3EFǣǯ
 Levent Niş	3a
 Levent Numanoğlu	3CEF
 Levent Öktem	3a
-Levent Osman	3EF
+Levent Osman	3EFǬ
 Levent Özbaydoğan	3E
 Levent Özdil	3a
 Levent Özdilek	3a
@@ -491,28 +506,36 @@ Levent Yılmaz	3EFĔ
 Levent Yüksel	3m
 Le'Veon Bell	3E
 Le'Veon Moss	3EĪ
+Lévêque	3Ȇ
 Leverage	35m
 Lev Erenburg	3W
+Leverenz	3Ȅ
 Leverett Allen Adams	3cy
 Leverett George DeVeber	3Ĕ
 Leverett M. Loomis	3cy
 Leverett S. Lyon	3ě
 Leverett White Brownell	3W
+Leverkus	3Ȃ
+Leverman	3Ȃȉ
 Leverne Harrison Taylor	3EĪ
 Leverne McDonnell	3a
 Lev Ernestovich Elsgol'ts	3ct
 Levern Spencer	3Eī
 Levern Tart	3EK
+Leveroni	3ȁ
 LeVert	3m
 Levert Carr	3EĪ
 Levert Manje	3E
 Leverton Harris	3p
-Leverton Pierre	3EF
+Leverton Pierre	3EFǮ
+Leveson	3Ȅ
+Leveson-Gower	3Ȅ
 Leveson Randolph	3E
 Lev Etinher	3m
-Levett	3m
+Levett	3mȄ
 Levett Hanson	3W
 Levett Landon Boscawen Ibbetson	3c
+Levey	3Ȅ
 Lev Eyg	3c
 Lev Favorskiy|Lev Favorsky	3EFg
 Lev Fedoseev	3EF
@@ -544,7 +567,7 @@ Lev Gonov	3EĬ
 Lev Gordon	1W
 Lev Gorelik	3EFWag
 Lev Gor'kov	3c
-Lev Gorn	3a
+Lev Gorn	3aǶ
 Lev Gornung	3W
 Lev Gribov	3c
 Lev Grigorievich Golubovskiy	3pr
@@ -559,7 +582,7 @@ Lev Gruber	3a
 Lev Gudkov	3ě
 Lev Gugel	3EX
 Lev Guldin	3EX
-Lev Gumilev	2Wcfě
+Lev Gumilev	2Wcfěǵǽ
 Lev Gumilevskiĭ	3W
 Leo Gumilevsky|Lev Gumilevsky	3s
 Lev Gundarev	3EF
@@ -570,10 +593,10 @@ Lev Gurvich	3c
 Lev Gutenmaher	3ct
 Lev Gutkin	3c
 Lev Gutman	3EX
-Lev Hakak	3W
+Lev Hakak	3Wǵ
 Lev Hrytsak	3Ĕ
 Lev Hrytsiuk	3W
-Le Vi	3n
+Le Vi	2nȁȄȏ
 Levi Acheampong	3EF
 Lev I︠A︡kovlevich Borovoĭ	3W
 Lévi Alves Cabral	3AEV
@@ -587,14 +610,15 @@ Leviathan	3m
 Leviathan Brothers	3Ā
 Levi Aumua	3E
 Levi Bell	3EĪ
-Levi ben Abraham ben Hayyim	3Wcft
+Levi ben Abraham ben Hayyim	3Wcftǵ
 Levi Ben-Amitai	3W
 Levi Benima	3EX
 Levi ben Japheth	3W
-Levi Berg	3EF
+Levi ben Sisi	3ǻ
+Levi Berg	3EFǬ
 Levi Boer	3E
 Levi Boniface Kodjo Normann-Afanou	3E
-Levi Bouwense	3EF
+Levi Bouwense	3EFǩ
 Levi Brandl	3a
 Le Vibrazioni	3m
 Levi Brown	2EaĪ
@@ -605,10 +629,13 @@ Levi Casboult	3E
 Levi Casey	3Eī
 Leví Celerio	3Wam
 Levi Chrisopulos	3a
-Levi Coleman	3EF
+Levick	3Ȅ
+Levičnik	3ȇ
+Levi Coleman	3EFǬ
 Levi Colwill	2EF
 Levi Cooper Lane	3Ĕ
 Levi Copestake	3EF
+Leviczky	3ȇ
 Levi David Addai	3W
 Levi Davis	3E
 Levi Day	3EP
@@ -622,8 +649,9 @@ Levi Eisenblätter	3a
 Levi Eismark	3p
 Levie Machiels Bendix	3p
 Lê Việt Hương	3d
-Levie Van Ouwerkerk	3EFj
-Levi Faustino	3EF
+Leviev	3ȇ
+Levie Van Ouwerkerk	3EFjǩ
+Levi Faustino	3EFǧ
 Levi Fiehler	3a
 Levi Fisher Ames	3s
 Levi F. Noble	3c
@@ -631,7 +659,7 @@ Levi Fontaine	3EK
 Levi Fox	3Wě
 Levi Francis	3EF
 Levi Freisztav	3Wps
-Levi Garcia	3EF
+Levi Garcia	3EFǮǯ
 Levi Gibbon	3Wm
 Levi Goodrich	3r
 Lev Igorev	3p
@@ -640,7 +668,7 @@ Levi Greenwood	3E
 Levi Haines	3E
 Levi J. Ham|Levi Ham	3Ĕ
 Levi Hansas	3EF
-Levi Hanssen	3EF
+Levi Hanssen	3EFǬǯ
 Levi Harper	3E
 Levi Hawken	3Eps
 Levi H. Dowling	3WĔ
@@ -656,15 +684,17 @@ Levi Hinckley Weeks|Levi Weeks	3r
 Levi Holland	3E
 Levi Holloway	3W
 Levi Horn	3EĪ
-Levi Houapeu	3EF
+Levi Houapeu	3EFǪ
 Levi Houkes	3E
 Levi Hummon	3m
 Levi Hutchins	3c
 Levi ibn Habib	3W
+Levi II	3ǻ
 Levi Ives	3EF
 Levi Jackson	3EKĪ
 Levi J. Dean|Levi Johnson Dean	3r
 Levi Johnson	3EĪ
+Levi Johnston	3Ǵ
 Levi Jones	3EĪ
 Levi Jordan	3EĮ
 Levi Kelly	3EĮ
@@ -672,42 +702,47 @@ Levi K. Fuller|Levi Knight Fuller	3c
 Levik Mikayelyan	3E
 Levi Kreis	3amĨ
 Levil	3m
-Levi Laing	3EF
+Levi Laing	3EFǥ
 Levi LaVallee	3E
 Levi L. Conant	3ct
 Levi Leipheimer	2EĬ
 Levi Lewis	3EĪ
+Levillain	3Ȇ
 Levi L. Lamborn	3W
 Lev Illitch Kadaner	3c
+Levi Lomey	3Ǵ
 Levi Lovering	3mħ
 Levi Lowrey	3m
-Levi Lumeka	3EF
+Levi Lumeka	3EFǥ
 Lev Ilyin	3r
 Levi Mackin	3EF
 Levi Malungu	3EF
-Levi Marengo	3EF
+Levi Marengo	3EFǩ
 Levi Meaden	3a
 Levi Meeuwenberg	3E
 Levi Meyerle	3EĮ
 Levi Michael	3EĮ
-Levi Miller	2a
-LEVIN	3ħ
-Levina	2a
+Levi Miller	2aǴ
+LEVIN	3ħȇ
+Levina	2aȇȏ
 Levina Buoncuore Urbino	3WĴ
 Levina hofiz	3Wm
 Levin Amweg	3EP
-Levina Teerlinc	2p
+Levinas	3ȇ
+Levina Teerlinc	2pǼ
 Levin August von Bennigsen	2ĝ
 Levin Conrad	3E
 Levin Dennler	3m
 Levindo Eduardo Coelho	3ĳ
 Levindo Ozanam Coelho	3ĳ
+Levine	3ȄȆ
 Levine Andrade	3m
 Levi Nelson	3E
 Levine Toilolo	3EĪ
 Levi Newcomb	3r
 Levin Geusau	3ĝ
 Levin, Grigori	3W
+Levingston	3Ȅ
 Levin Gust	3EV
 Levin H. Campbell, Jr.	3ĝ
 Levin Henning	3a
@@ -716,7 +751,7 @@ Levinhurst	3m
 Levi Niclasen	3W
 Levin Jones	3EĮ
 Levin Kärcher	3Dm
-Levin Kipnis	3WĴ
+Levin Kipnis	3WĴǵ
 Levin Kurio	3W
 Levin Liam	3am
 Levin Ludwig Schücking	3W
@@ -728,16 +763,20 @@ Levin Muller	3E
 Levino Fânzeres	3bp
 Levino Jensen	3a
 Levin Oparenović	3EF
-Levin Öztunalı	2EF
+Levin Öztunalı	2EFǣǯ
 Levin Peter	3d
 Levin Sager	3E
 Levin Schücking	3Wě
+Levinska	3ȇ
+Levinson	3Ȅ
+Levinson-Lessing	3ȇ
 Levin Storch	3s
-Levi Ntumba	3EFg
+Levinton	3ȇ
+Levi Ntumba	3EFgǢ
 Levinus Abraham van de Putte	3c
 Levinus Battus	3ctĔ
 Levinus Hulsius	3W
-Levinus Lemnius	3WfĔ
+Levinus Lemnius	3WfĔǼ
 Levinus Petrus van Oppen	3p
 Levinus Tollenaar	3p
 Levinus van Looi	3W
@@ -750,7 +789,7 @@ Levi O’Dey	3EP
 Levi Oliveira Barros	3cky
 Levi Olson	3EV
 Levi Onwuzurike	3EĪ
-Levi Opdam	3EF
+Levi Opdam	3EFǩ
 Levi Oscar Kuhns	3Wě
 Levi Parham	3m
 Levi Parker Webster	3E
@@ -761,11 +800,12 @@ Levi Porter	3EF
 Levi Psavkin	3Eī
 Levi Qumaluk	3s
 Levi Rahmani	3c
-Levi Raja Boean	3EF
+Levi Raja Boean	3EFǩ
 Levi Randolph	3EK
+Levir Culpi	2ǎǟǯ
 Levi Redfern	3EF
 Levi Reid	3EF
-Levi Risamasu	3EF
+Levi Risamasu	3EFǩ
 Levi Roach	3ě
 Levi Robert Lind	3W
 Levi Robin	3m
@@ -775,8 +815,8 @@ Levi Ruivivar	3EG
 Lev Isaakovich Khosatzky	3c
 Lévis Bouliane	3m
 Levisc Antone Insam	3s
-Levi Schoppema	3EF
-Levi Schwiebbe	3EF
+Levi Schoppema	3EFǩ
+Levi Schwiebbe	3EFǩ
 Levi Scofield	3r
 Levi.Sct	3mĨ
 Levi Seacer, Jr.	3m
@@ -786,19 +826,19 @@ Levi Sherwood	3EPī
 Levi Silvanie	3Wm
 Levi Sjöstrand	3W
 Levis Kachel	3a
-Levi Smans	3EF
+Levi Smans	3EFǩǯ
 Levis Okello	3EF
 Levison Wood	3QW
 Levis Opiyo	3EFg
 Levi S. Peterson	3W
 Levis Prince Asanji	3EF
-Levis Swartbooi	3EF
+Levis Swartbooi	3EFǪǮ
 Levi Star	3Wdm
 Levi Steinhauer	3E
 Levi Stephen	3EF
 Levi Sternberg	3cy
 Levi Stoudt	3EĮ
-Levi Strauss	2c
+Levi Strauss	2cȆ
 Levi Stubbs	3am
 Lev Isupov	3EF
 Levi Sutton	3EF
@@ -809,13 +849,18 @@ Levi the Poet	3m
 Leviticus	3m
 Leviticus Lyon	3m
 Levi Tillemann	3W
-Levi Titulaer	3EF
+Levi Titulaer	3EFǩ
+Levito	3ȁ
+Levitskaya	3ȇ
 Levitska Zinaida Kostyantynivna	3W
+Levitsky	3ȇ
 LEViT∆TE	3m
 Levitt Ellsworth Custer	3c
 Levitt Luzern Custer	3c
+Levittoux	3Ȇȇ
 Levity	3Ā
-Levi van der Heijden	3EF
+Levitzky	3Ȅ
+Levi van der Heijden	3EFǩ
 Levi van Kempen	3am
 Lev Ivanov	1CEFWaně
 Lev Ivanovich Antropov	3c
@@ -830,7 +875,7 @@ Levi Walter Mengel	3cy
 Levi W. Yaggy|Levi Walter Yaggy	3c
 Levi Watkins	3Ĕ
 Levi Weaver	3mķ
-Lévi Weemoedt	3W
+Lévi Weemoedt	3Wǵ
 Levi Wells Prentice	3p
 Levi Wentz	3EĪ
 BUNT.|Levi Wijk	3mĒ
@@ -852,7 +897,7 @@ Lev Kamenev	1W
 Lev Lvovich Kamenev|Lev Kamenev	3p
 Lev Kardashov	3s
 Lev Karpov	3c
-Lev Karsavin	3Wfě
+Lev Karsavin	3Wfěǵǽ
 Lev Kassil	2WĴ
 Lev Kats	3E
 Lev Katsman	3E
@@ -873,10 +918,11 @@ Lev Khodchenko	3p
 Lev Khrystoforovych Paremud	3cy
 Lev Khvorostukhin	3c
 Lev Kiel	3p
-Lev Kirshner	3CEF
+Lev Kirshner	3CEFǬ
 Lev Kiršner	3W
 Lev Kiselyov	3cy
 Leon Kiszka|Lev Kiszka	3W
+Levkiv	3ȇ
 Lev Klebanov	3c
 Lev Klementyev	3Om
 Lev Kleynbort	3W
@@ -885,7 +931,7 @@ Lev Klyachko	3c
 Lev Knipper	3m
 Lev Knyazev	3W
 Leo Kober|Lev Kober	3p
-Levko Borovykovsky	3W
+Levko Borovykovsky	3Wǵ
 Lev Kochetkov	3c
 Levko Chykalenko	3c
 Levko Dovgovich	3Whm
@@ -894,7 +940,7 @@ Lev Kofman	3c
 Lev Kogan	3fm
 Levko Koper	3E
 Lev Kokorin	3E
-Levko Lepkyi	3Wm
+Levko Lepkyi	3Wmǵ
 Lev Kolesnikov	3c
 Lev Kolesov	3a
 Lev Kolodnyĭ	3W
@@ -920,6 +966,8 @@ Lev Koshkin	3c
 Levko Symyrenko	3cy
 Lev Kotlyar	3a
 Lev Kotyukov	3W
+Levkovych	3ȇ
+Levkoyev	3ȇ
 Lev Kramarenko	3p
 Lev Krasnyi	3c
 Lev Krča	3r
@@ -931,10 +979,10 @@ Lev Kryukov	3p
 Lev Kublanov	3p
 Lev Kudryavtsev	3ct
 Lev Kuklin	3W
-Lev Kulechov|Lev Kuleshov	2acd
+Lev Kulechov|Lev Kuleshov	2acdǽ
 Lew Kulidshanow|Lev Kulidzhanov	2ad
 Lev Kurakov	3ě
-Lev Kurgin	3EF
+Lev Kurgin	3EFǬ
 Lev Kursanov	3cy
 Lev Kuzin	3ct
 Lev Kuzmin	3WĴ
@@ -947,7 +995,7 @@ Lev Lazarev	3E
 Lev Lebedinsky	3m
 Lev Lemke	3a
 Lev Leontyev	3ě
-Lev Leschenko|Lev Leshchenko	2Wam
+Lev Leschenko|Lev Leshchenko	2Wamǵ
 Lev Levanda	3W
 Lev Levin	2WcĔ
 Lev Levitin	3ct
@@ -962,20 +1010,20 @@ Lev Linkov	3W
 Lev Lipatov	3c
 Lev Litoshenko	3ě
 Lev Livshits	3c
-Lev L. Kobylinskij-Ėllis	3Wf
+Lev L. Kobylinskij-Ėllis	3Wfǵ
 Lev Lobkov	3E
 Lev Lobodin	3Eī
 Lev Lobov	3a
 Lev Lopatin	3f
 Lev Lopatynskyi	3Wa
-Lev Loseff	3W
+Lev Loseff	3Wǵ
 Lev Loshinsky	3EX
 Lev Lototskyi	3W
 Lev Loytsyansky	3ct
 Lev L. Spiro	3d
 Lev Luis Grinberg	3ě
 Lev Lukin	3mĨ
-Lev Lunts	3W
+Lev Lunts	3Wǵ
 Lev Lurye	3Wě
 Lev Lvovich Tolstoy	3Ws
 Lev Lyakhov	3c
@@ -989,7 +1037,7 @@ Lev Malinovsky	3Ĕ
 Lev Mamikonyants	3c
 Lev Mandelshtam	3Ĕ
 Lev Manovich	3W
-Lev Mantula	3CEF
+Lev Mantula	3CEFǯ
 Lev Markhasyov	3W
 Lev Markiz	3hm
 Lev Markovich Khidekel	3r
@@ -1000,8 +1048,8 @@ Lev Matveyev	3EF
 Lev Matyushin	3s
 Lev Mayorov	3CEFc
 Lev Medvedev	3cy
-Lev Mei	2W
-Lev Mékhlis	2Wě
+Lev Mei	2Wǵ
+Lev Mékhlis	2Wěǽ
 Lev Melentyev	3c
 Lev Melkhisedekovich Kreczetowicz	3cy
 Lev Mendelson	3ě
@@ -1044,7 +1092,7 @@ Lev Nikolaevich Seravin	3cy
 Lev Nikolaevich Shapovalov	3r
 Lev Nikolajevič Vaksel	3EW
 Lev Nikolayevich Modzalevskiy	3WĴ
-Lev Nikulin	3W
+Lev Nikulin	3Wǵ
 Lev Nitoburg	3W
 Lev Novikov	3cr
 Lev Novozhenov	3W
@@ -1056,7 +1104,7 @@ Le Voci Blu	3m
 Lev Oculici	3c
 Lev Oganesyants	3c
 Lev Ogerchuk	3EF
-Lê Võ Đình Hoàng Văn	3EF
+Lê Võ Đình Hoàng Văn	3EFǬ
 Lev Okinshevych	3Wě
 Lev Okun	3c
 Lev Olekhnovich	3c
@@ -1075,13 +1123,13 @@ Levon Alaverdyan	3a
 Levona Lewis	3E
 Levon Aloyan	3m
 Levon Altonyan	3Ĕ
-Levon Altounian	3EF
+Levon Altounian	3EFǬǮ
 Levon Ambartsumian	3hm
 Levon Ananyan	3W
 Levon Aronian	2E
 Levon Ashotovich Grigorian	3EX
 Levon Astvatsatryan	3m
-Levon Atabekyan	3WĔ
+Levon Atabekyan	3WĔǵ
 Levon Atanasyan	3ct
 Levon Atovmyan	3m
 Levon Atshemyan	3W
@@ -1093,7 +1141,7 @@ Levon Balyan	3r
 Levon Barazna	3pr
 Levon Barkhudaryan	3ě
 Levon Bayramyan	3EF
-Levon Blbulyan	3W
+Levon Blbulyan	3Wǵ
 Levon Boyajyan	3Wa
 Levon Chailakhyan	3cyě
 Levon Chaushian	3m
@@ -1102,7 +1150,7 @@ Levon Chilingirian	3hm
 Levon Chorbajian	3ě
 Levon Davidian	3Ĕ
 Levon Eolian	3EX
-Levon Esadjanian	3W
+Levon Esadjanian	3Wǵ
 Levon Eskenian	3hmĨ
 Levon Gasparyan	3s
 Levon Geghamyan	3E
@@ -1114,8 +1162,8 @@ Levon Ghambaryan	3cy
 Levon Grigoryan	2Wcdm
 Levon Hakhverdyan	3W
 Levon Harutyunyan	3acy
-Levon Hawke	3a
-Levon Hayrapetyan	3EFf
+Levon Hawke	3aǶ
+Levon Hayrapetyan	3EFfǣ
 Levon Helm	2Waħķ
 Levon Hovhannisyan	3c
 Levon Ichkhanian	3mu
@@ -1123,7 +1171,7 @@ Levon Igityan	3r
 Lewon Issahakjan|Levon Isahakyan	3d
 Levon Isetski	3Om
 Lev Onishchik	3c
-Levon Ishtoyan	3CEF
+Levon Ishtoyan	3CEFǮ
 Levon Javakhyan	3W
 Levon Julfalakyan	2E
 Levon Karagyozyan	3Wa
@@ -1149,7 +1197,7 @@ Levon Malkhasyan	3mĀĨ
 Levon Mamikonian	3m
 Levon Manaseryan	3p
 Levon Manukyan	2EWhm
-Levon Manvelyan	3Wě
+Levon Manvelyan	3Wěǵ
 Levon Marashlian	3ě
 Levon Mehrabyan	3WĴ
 Levon Melik̕set̕-Bek	3cě
@@ -1158,7 +1206,7 @@ Levon Mesrop	3W
 Levon Mikaelyan	3E
 Levon Minasian|Levon Minasyan	3Wmpě
 Levon Minassian	3dm
-Levon Mirijanyan	3W
+Levon Mirijanyan	3Wǵ
 Levon Mkrtchian	3W
 Levon Mkrtchyan	2dĔě
 Levon Mozian	3W
@@ -1174,7 +1222,7 @@ Levon Norashkharyan	3W
 Levon Oganezov	32ahmĀ
 Levon Osepyan	3W
 Levon Ovsepyan	3EF
-Levon Pachajyan	3EF
+Levon Pachajyan	3EFǯ
 Levon Panos Dabağyan	3Wě
 Levon Papyan	3cy
 Levon Parian	3cy
@@ -1198,7 +1246,7 @@ Levon Tadevosyan	3p
 Levonta Taylor	3EĪ
 Levon Tavadyan	3c
 Léon Tchormissian|Levon Tchormisian	3W
-Levonte Johnson	3EF
+Levonte Johnson	3EFǬ
 Levon Ter-Petrosyan	2ě
 Levon Tevanyan	3m
 Levon Thomas	3m
@@ -1217,7 +1265,7 @@ Lévon Zékian	3f
 Levon Zohrabyan	3a
 Levon Zoryan	3r
 Lev Orekhov	3p
-Lev Oshanin	3Wm
+Lev Oshanin	3Wmǵ
 Lev Ospovat	3W
 Lev Ossovsky	3hm
 Lev Osterman	3W
@@ -1226,10 +1274,10 @@ Lev Ovalov	3W
 Lev Ovchinnikov	2cp
 Lev Ovsyannikov	3ct
 Levoy Exil	3p
-Lev Ozerov	3W
+Lev Ozerov	3Wǵ
 Lev Panin	3c
 Lev Pankratov	3m
-Lev Panyutin	3W
+Lev Panyutin	3Wǵ
 Lev Pavlishchev	3W
 Lev Pavlovich Pasynkov	3W
 Lev Pavlovich Rapoport	3c
@@ -1255,7 +1303,7 @@ Lev Polugaevsky	2E
 Lev Polyakov	3a
 Lev Ponikvar	3mu
 Lev Ponomaryov	3ct
-Lev Pontryagin	2ct
+Lev Pontryagin	2ctǽ
 Lev Popyrin	3c
 Lev Potapov	3EF
 Lev Potashov	3cĔ
@@ -1265,7 +1313,7 @@ Lev Prchala	3ĝ
 Lev Premru	3c
 Lev Proskuryakov	3EWmī
 Lev Prozorov	3Wě
-Lev Prygunov	3Wap
+Lev Prygunov	3Wapǵ
 Lev Psakhis	3EX
 Lev Puchkov	3Wc
 Lev Pulver	3hm
@@ -1283,11 +1331,12 @@ Lev Rešetnikov	3EK
 Lev Reynarovich	3m
 Lev R. Ginzburg	3cty
 Lev Roitman	3W
+Lev Rokhlin	2ǽ
 Lev Romanov	3E
 Lev R. Šejnin|Lev Romanovich Sheïnin	3W
 Levron Williams	3EĪ
 Lev Rubenchik	3cy
-Lev Rubinstein	2WĴ
+Lev Rubinstein	2WĴǵ
 Lev Rudatskiy	3E
 Lev Rudnev	2r
 Lev Rukhin	3c
@@ -1307,9 +1356,9 @@ Lev Savelyev	3W
 Lev Saychuk	3E
 Ļevs Birmanis	3a
 Ļevs Bukovskis	3s
-Lev Schnirelmann	2ct
+Lev Schnirelmann	2ctǽ
 Lev Sena	3c
-Lev Sergeivitch Termen	2cm
+Lev Sergeivitch Termen|Leon Theremin	2cmǽ
 Lev Shankovsky	3ě
 Lev Shatilo	3Eī
 Lev Shaumyan	3ě
@@ -1319,11 +1368,12 @@ Lev Shchur	3ct
 Lev Sheinis	3Ĕ
 Lev Shekhtman	3a
 Lev Shepelevich	3c
-Lev Shestov	2W
+Lev Shestov	2Wǽ
 Lev Shevelev	3EX
 Lev Shevrin	3ct
 Lev Shilov	3W
 Lev Shimelov	3a
+Levshin	3ȇ
 Lev Shinder	3hm
 Lev Shishkov	3EF
 Lev Shkolnikov	3c
@@ -1349,7 +1399,7 @@ Lev Skornyakov	3ct
 Lev Skrbenský z Hříště	3W
 Lev Skryagin	3W
 Lev Skrypnyk	3W
-Lev Skvortsov	2EFc
+Lev Skvortsov	2EFcǬ
 Lev Slavin	3W
 Lev Slobodskoy	3E
 Lev Slutskin	3c
@@ -1364,6 +1414,7 @@ Lev Starikov	3E
 Lev Steinberg	3hm
 Lev Stepanov	3m
 Lev Stern	3prs
+Levstik	3ȇ
 Lev Stolyarov	3c
 Lev Stukalov	3W
 Lev Sukhodolsky	3W
@@ -1421,7 +1472,7 @@ Lev Vekker	3ě
 Lev Velikovsky	3r
 Lev Venediktov	3hm
 Lev Vernigora	3m
-Lev Vershinin	3Wě
+Lev Vershinin	3Wěǵ
 Lev Viktorovič Gojer	3W
 Lev Vilkov	3c
 Lev Vinken	3į
@@ -1441,8 +1492,9 @@ Lev Volshteyn	3p
 Lev Voronin	3E
 Lev V. Oshanin	3cyě
 Lev Vyacheslavovich Ferri	3cy
-Lev Vygotsky	1cf
+Lev Vygotsky	1cfǽ
 Lev Wlodek	3r
+Lévy	2Ȇȇȏ
 Levy Adcock	3EĪ
 Lev Yagupolsky	3c
 Lev Yakimenko	3W
@@ -1461,26 +1513,30 @@ Levy Fidelix	3Ĳĳ
 Levy Frauenfelder	3E
 Levy Gerzberg	3Ğ
 Levy Kibet	3Eī
+Levykin	3ȇ
 Levykin Volodymyr	3c
 Levy Lee Simon	3W
-Lévy Madinda	2EF
+Lévy Madinda	2EFǪǯ
 Levy Maria Jordão	3ě
 Levy Marroquín	3EM
 Levy Mashiane	3EF
 Levy Matebo Omari	3E
 Levy Middlebrooks	3EK
-Levy Mokgothu	3EF
-Levy Muaka	3EF
-Levy Nene	3EF
+Levy Mokgothu	3EFǪ
+Levy Muaka	3EFǪ
+Levy Mwanawasa	2Ǻ
+Levy Nene	3EFǪ
 Levy Nzoungou	3E
 Levy Rico Arcos	3a
 Levy Rosell Daal	3Wad
-Levy Rozman	2E
+Levy Rozman	2Eǲ
 Levy Sekgapane	3m
 Levy Sousa e Silva	3ĳ
 Levys Torres	3EK
 Levy Thorpe	3EF
-Levy Tran	3a
+Levy Tran	3aǴǷ
+Levytska	3ȇ
+Levytskyi	3ȇ
 Lev Yustianovich Budantzev	3cy
 Lev Zachar	3c
 Lev Zakharov	3c

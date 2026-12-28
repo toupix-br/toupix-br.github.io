@@ -3,7 +3,7 @@
 Ça va faire mal	3fĀĊ
 Cavafy	3fā
 A cavalaria está galopando.	3Č
-Cavalgada|Cavalcade	1Č
+Cavalgada|Cavalcade	1Čƌ
 Cavalcade	2Jlă
 Cavalcade of America	3Sr
 Cavalcade of Bands	3Sr
@@ -33,12 +33,12 @@ Cavaleiros das Estrelas|Saber Rider and the Star Sheriffs	2Sd
 Os Cavaleiros da Sombra|The Shadow Riders	3f
 Cavaleiros de Água Doce	3ă
 Os Cavaleiros do Zodíaco|Saint Seiya	2M
-Os Cavaleiros do Zodíaco: A Lenda do Santuário|Saint Seiya: Legend of Sanctuary	3SadfĄċď
+Os Cavaleiros do Zodíaco: A Lenda do Santuário|Saint Seiya: Legend of Sanctuary	3SadfĄċďƍ
 Cavaleiros espanhóis|Spanish Cavaliers	3q
 Cavalgada com o Diabo|Ride with the Devil	2ăČč
 Cavalheiro Fantasma|Gentleman Ghost	3eĥ
 A Cavalier	3q
-The Cavalier	2Jfč
+The Cavalier	2Jfčƌ
 Cavalier	3Jĥ
 The Cavalier from Kruja	3f
 The Cavalier from Wedding	3f
@@ -80,42 +80,45 @@ Cavalry	2fč
 Cavalry Charge	3f
 Cavalry Command	3f
 A Cavalryman	3q
-Cavalry Scout	3fč
+Cavalry Scout	3fčƌ
 Cavalry Trilogy	3ć
 The Cavanaughs	3Scr
 Cavan Echo	3J
 Ca va pas etre triste	3fĀĊ
 Ca va pas la tete	3Ă
-The Cave	1fgjostăĄąċđĜ
+Cavatina	3Ž
+The Cave	1fgjostăĄąċđĜƀƎƏƑ
+Cave	2ž
 Caveat	3ft
-Caveblazers	3gj
+Caveblazers	3gjƎƏƑ
 The Cave Boy of the Age of Stone	3l
 Cave Canem	3lq
+The Cave Children	3ƒ
 Cavedigger	3f
 Caved In: Prehistoric Terror	3fs
 Cavedweller	3făď
 Cave Fighter	3gj
-The Cave Girl	2flę
+The Cave Girl	2flęƌ
 Cavegirl	2ScfrĀĊ
 Cave-In!	3fĀċ
 Caveira com Cigarro Aceso|Skull of a Skeleton with Burning Cigarette	2q
 Cave Johnson	3v
 Cave Kids	3Sd
 Caveleiro em pé|Standing Cavalier	3q
-Cavelord	3gj
+Cavelord	3gjƑ
 Caveman	2fpĀĊ
-The Caveman	2foě
-Caveman Ninja|Joe & Mac	3gjġ
+The Caveman	2foěƌ
+Caveman Ninja|Joe & Mac	3gjġƎƑ
 The Caveman of Atomic City	3Ą
 The Caveman's Valentine	2fă
-Caveman Ughlympics	3gjġ
-A Cave Man Wooing	3f
+Caveman Ughlympics	3gjġƎƐ
+A Cave Man Wooing	3fƌ
 Cavemen	2ScfrĄĊ
 Cavendish	3Scrv
 Cavendish tobacco	3f
-Cave Noire	3gj
+Cave Noire	3gjƎ
 Cave of Forgotten Dreams	3fĄ
-Cave of Outlaws	3fč
+Cave of Outlaws	3fčƌ
 The Cave of the Demons	3ft
 Cave of the Living Dead	3ft
 Cave of the Signs	3q
@@ -125,12 +128,12 @@ The Cave of the Storm Nymphs	3q
 Cave of the Word Wizard	3gj
 The Cave of the Yellow Dog	3fă
 Cave of Wonders	3e
-The Cavern	2ftăČ
+The Cavern	2ftăČƌ
 Cavern	3fĄ
 A Caverna Encantada	3hr
 As Cavernas de Aço|The Caves of Steel	2lĚě
-As Cavernas de Kalte|The Caverns of Kalte	3l
-As Cavernas de Marte|David Starr, Space Ranger	3lĚ
+As Cavernas de Kalte|The Caverns of Kalte	3lƒ
+As Cavernas de Marte|David Starr, Space Ranger	3lĚƒ
 Caverna: The Cave Farmers	3jk
 Cavern Creatures	3gj
 The Cavern Crimes	3fđ
@@ -147,9 +150,9 @@ The Caves of Drach	3Ě
 Caves of Fear	3gj
 The Caves of Mount Chaya	3l
 Caves of Olympus	3gj
-Caves of Qud	3gj
-Cave Story	2ąğ
-Cave Story 3D	3gj
+Caves of Qud	3gjƎƏ
+Cave Story	2ąğƎƏ
+Cave Story 3D	3gjƎ
 Cavewars	3gj
 Cavey	3p
 Caviar and lentils	3l

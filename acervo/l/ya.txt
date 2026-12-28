@@ -190,11 +190,11 @@ Yagyu	3r
 Yagyū Castle|Yagyū	3Bk
 Yaha	3acſ
 Yahagi|Japanese cruiser Yahagi	2N
-Yahagi River|Yahagi	2r
 Japanese cruiser Yahagi|Yahagi	3N
+Yahagi River|Yahagi	2r
 Yahagi Bridge|Yahagi	3o
-Yahara River|Yahara	3r
 USS Yahara|Yahara	3N
+Yahara River|Yahara	3r
 Mount Yahazu|Yahazu	3m
 Mount Yahiko|Yahiko	3m
 Yahil’nytsya	3ceƅ
@@ -346,12 +346,12 @@ Yalanka	3r
 Lake Yalchik|Yalchik	3L
 Yaldhurst Museum|Yaldhurst	3u
 Yalding	3ceİ
+USS Yale|Yale	3N
 Universidade Yale|Yale University|Yale	1U
 Mount Yale|Yale	3m
 Yale	2McnƇƢƭ
 Yale Bridge|Yale	3o
 SS Yale|Yale	3N
-USS Yale|Yale	3N
 Yale Atlético Clube	3bt
 Centro de Arte Britânico de Yale|Yale Center for British Art	3Bu
 Yale Film Study Center	3u
@@ -386,7 +386,7 @@ Yalong Bay Forest Park Glass Bridge|Yalong Bay Forest Park Glass	3o
 Yalong Liangshan Bridge|Yalong Liangshan	3o
 FC Yalos Yalta|Yalos Yalta	3t
 Yalova University|Yalova	3U
-Yalovaspor	3t
+Yalovaspor	3tǁ
 Yaloya	3r
 Yalpach	3r
 Yalpingusya	3r
@@ -496,10 +496,10 @@ Yamashla	3r
 Yamatane Museum of Art	3Bu
 Yamate Bridge|Yamate	3o
 Yamate 8-Bankan	3u
+Japanese corvette Yamato|Yamato	3N
 Yamato	1a
 Yamato River|Yamato-gawa|Yamato	3r
 Yamato Museum|Yamato	3Bu
-Japanese corvette Yamato|Yamato	3N
 Yamato 1	3N
 Yamato Hotel	3M
 Mount Yamato Katsuragi|Yamato Katsuragi	3m
@@ -806,8 +806,8 @@ Yangyta	3r
 Yangytyugan	3r
 Yangzee Football Club|Yangzee FC|Yangzee	3t
 Yangzhong	3acĞ
-Yangzhou University|Yangzhou	3U
 Chinese frigate Yangzhou|Yangzhou	3N
+Yangzhou University|Yangzhou	3U
 Yangzhou Museum|Yangzhou	3Bu
 Yangzi Jianglu	3acĞ
 Yangzong Lake|Yangzong	3L
@@ -830,8 +830,8 @@ Yanka	3r
 Yanka Kupala State University of Grodno	3U
 Yankalmapataya	3r
 Yankari National Park|Yankari	2BP
-Yankee River|Yankee	3r
 USS Yankee|Yankee	3N
+Yankee River|Yankee	3r
 Yankee	3N
 Yankicha	3i
 Yankie Bar	3M
@@ -873,8 +873,8 @@ Yansi	3acĞ
 Yansora	3r
 Yansura	3r
 Yanta	3acĞ
-Yantai University|Yantai	3U
 Chinese frigate Yantai|Yantai	3N
+Yantai University|Yantai	3U
 Yantai Museum|Yantai	3u
 Yantai	2a
 Yan Ta Khao	3acſ
@@ -1130,10 +1130,10 @@ Yarriambiack Creek	3r
 Yarrobil CCA Zone 1 National Park|Yarrobil CCA Zone 1	3P
 Yarroto Pervoe	3L
 Yarroto Vtoroe	3L
+USS Yarrow|Yarrow	3N
 River Yarrow|Yarrow	3r
 Yarrow River|Yarrow	3r
 Yarrow Bridge|Yarrow	3o
-USS Yarrow|Yarrow	3N
 Yarrowee River|Yarrowee	3r
 Yarrowitch River|Yarrowitch	3r
 Yarrow Point	3cnƇƵ
@@ -1411,8 +1411,8 @@ Yazinga	3r
 Yazinka	3r
 Yazlovets Palace|Yazlovets	3Bk
 Yazman	3acū
-Yazoo River|Yazoo	2r
 USS Yazoo|Yazoo	3N
+Yazoo River|Yazoo	2r
 Yazoo	3M
 Yazoo City	3cnƇƥ
 Yazor	3ceİ

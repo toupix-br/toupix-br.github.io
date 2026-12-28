@@ -1,6 +1,6 @@
-Say	3m
-Saya	2amĒ
-Saya Aimiya	3m
+Say	3mȄ
+Saya	2amĒȃ
+Saya Aimiya	3mǴ
 Saya Aizawa	3a
 Saya Akane	3a
 Saya Akizuki	3a
@@ -10,34 +10,36 @@ Saya Aye	3p
 Sayaca	3m
 Saya Chone	3p
 Saya Emori	3a
-Saya Endō	3Ea
-Sayaf Al-Bishi	3EF
-Sayaf Al-Korbi	3EF
+Saya Endō	3Eaǰ
+Sayaf Al-Bishi	3EFǬ
+Sayaf Al-Korbi	3EFǬ
 Saya Fukuzumi	3a
 Sayag Jazz Machine	3Ā
 Sayago Ayuso	3ad
 Saya Gray	3m
-Saya Gyi U Nu	3W
+Saya Gyi U Nu	3Wǵ
+Saya Hikita	3Ǵ
 Saya Hirose	3a
 Saya Hitomi	3a
 Saya Horigome	3a
 Saya Hozumi	3a
-Saya Ichikawa	3a
-Saya Iida	3E
+Saya Ichikawa	3aǴ
+Saya Iida	3Eǰ
 Saya Imajō	3a
 Saya Itō	3EUa
 Sayajirao Gaekwad III of Baroda	3Ğ
 Sayajirao P. Gaikwad	3cy
 Sayaji Shinde	3ad
-Sayaka	3E
+Sayaka	3Eǰȋ
 Sayaka Adachi	3E
 Sayaka Aida	3a
 Sayaka Akaike	3a
 Sayaka Akase	3EN
 Sayaka Akimoto	2a
 Sayaka Anai	3E
+Sayaka Ando	3Ǵ
 Sayaka Aoki	2EUamī
-Sayaka Araki	3Dm
+Sayaka Araki	3DmǴ
 Sayaka Aruga	3a
 Sayaka Ban	3cy
 Sayaka Chiba	3m
@@ -47,7 +49,7 @@ Sayaka Fernández Díaz	3d
 Sayaka Fujioka	3a
 Sayaka Fujisaki	3a
 Sayaka Fukasawa	3a
-Sayaka Fukita	3a
+Sayaka Fukita	3aǴ
 Sayaka Fukuoka	3a
 Sayaka Ganz	3s
 Sayaka Hanamura	3a
@@ -59,17 +61,19 @@ Sayaka Hirota	3E
 Sayaka Hobara	3E
 Sayaka Horino	3a
 Sayaka Horiuchi	3a
-Sayaka Ichii	3am
+Sayaka Ichii	3amǴ
+Sayaka Ichimura	3Ǵ
 Sayaka Inoue	3m
 Sayaka Ishiguro	3m
 Sayaka Ishii	3ET
-Sayaka Isoyama	3Wa
-Sayaka Itō	3am
+Sayaka Isoyama	3WaǴ
+Sayaka Itō	3amǴ
+Sayaka Iwamoto	3ǲ
 Sayaka Iwasaki	3EV
 Sayaka Kai	3Wd
 Sayaka Kametani	3a
 Sayaka Kamitani	3a
-Sayaka Kamiya	3a
+Sayaka Kamiya	3aǴ
 Sayaka Kamiyama	3m
 Sayaka Kamizono	3m
 Sayaka Kanda	2Wam
@@ -78,19 +82,20 @@ Sayaka Kaneshiro	3EP
 Sayaka Katsuki	3m
 Sayaka Kawada	3a
 Sayaka Kawamitsu	3m
+Sayaka Kawamura	3Ǵ
 Sayaka Kazuna	3a
 Sayaka Kikuchi	3a
-Sayaka Kimura	3a
+Sayaka Kimura	3aǴ
 Sayaka Kinami	3a
 Sayaka Kinohara	3a
 Sayaka Kinoshita	3a
 Sayaka Kitahara	3am
-Sayaka Kobayashi	3a
+Sayaka Kobayashi	3aǴ
 Sayaka Komatsu	3EK
 Sayaka Komuro	3m
 Sayaka Kotani	3a
 Sayaka Kuon	3a
-Sayaka Kurara	3E
+Sayaka Kurara	3Eǰ
 Sayaka Kushibiki	3m
 Sayaka Maeda	3a
 Sayaka Mahammed Fatimatu	3EK
@@ -102,9 +107,10 @@ Sayaka Miki	3E
 Saya Kamiko	3a
 Sayaka Minami	3m
 Sayaka Minato	3a
-Sayaka Mitani	3EFj
+Sayaka Mitani	3EFjǬǮ
 Sayaka Miyoshi	3a
 Sayaka Mizoe	3EV
+Sayaka Mizuno	3Ǵ
 Sayaka Mochizuki	3E
 Sayaka Mori	3E
 Sayaka Murakami	3E
@@ -112,11 +118,12 @@ Sayaka Murata	2W
 Sayaka Mutō	3EK
 Sayaka Nakano	3EV
 Sayaka Nakaya	3am
-Sayaka Narita	3a
+Sayaka Narita	3aǴ
 Sayaka Nishiwaki	3m
+Sayaka Nitori	3Ǵ
 Sayaka Nomizo	3W
 Sayaka Notomi	3m
-Sayaka Obihiro	3E
+Sayaka Obihiro	3Eǰ
 Sayaka Ogata	3a
 Sayaka Ogiwara	3m
 Sayaka Ohara	2a
@@ -129,17 +136,19 @@ Sayaka Ōsaki	3W
 Sayaka Ōsawa	3a
 Sayaka Ōta	3a
 Sayaka Raijū	3a
-Sayaka Sato	3Eī
+Sayaka Sato	3EīǴ
 Sayaka Senbongi	3a
 Sayaka Seo	3EV
 Sayaka Setoyama	3m
 Sayaka Shibusawa	3E
 Sayaka Shijo	3W
-Sayaka Shimizu	3am
+Sayaka Shimizu	3amǴ
 Sayaka Shinohara	3E
 Sayaka Shintani	3a
 Sayaka Shioiri	3m
+Sayaka Shiomi	3Ǵ
 Sayaka Shionoya	3m
+Sayaka Shiroyama	3Ǵ
 Sayaka Shoji	3m
 Sayaka Sugiura	3W
 Sayaka Suzuki	3E
@@ -155,17 +164,18 @@ Sayaka Tsuruta	3am
 Sayaka Tsutsui	3EV
 Sayaka Uchida	3a
 Sayaka Uehara	3a
+Unagi Sayaka|Sayaka Unagi	3Eǰ
 Sayaka Utagawa	3a
 Sayaka Wakita	3n
-Saya Kawasaki	3EFj
+Saya Kawasaki	3EFjǬ
 Sayaka Watabiki	3am
 Sayaka Watanabe	3a
 Sayaka Yagi	3m
 Sayaka Yamada	3a
 Sayaka Yamaguchi	3a
 Sayaka Yamamoto	3amu
-Sayaka Yamashita	3EFj
-Sayaka Yamazaki	3EFj
+Sayaka Yamashita	3EFjǬ
+Sayaka Yamazaki	3EFjǬ
 Sayaka Yano	3EK
 Sayaka Yokota	3EV
 Sayaka Yoshida	3a
@@ -173,10 +183,12 @@ Sayaka Yoshimura	3E
 Sayaka Yoshino	3a
 Sayaka Yukino	3a
 Sayaka Yumekaze	3a
-Sayakbay Karalaev	3W
+Sayakbay Karalaev	3Wǵ
 Sayak Chakraborty	3a
 Saya Kisaragi	3Ea
+Sayako	3ȋ
 Saya Kobayashi	3a
+Sayako Hagiwara	3Ǵ
 Sayako Kuramoto	3a
 Sayako Kuroda	2cy
 Sayako Kusaka	3m
@@ -188,35 +200,36 @@ Sayako Sugimoto	3m
 Sayako Tōjō	3a
 Saya Kuraha	3a
 Saya Kuroeda	3EĬ
-Saya Kurokawa	3E
+Saya Kurokawa	3Eǰ
 Sayak Valencia	3Wf
 Sayali Bahar	3W
-Sayali Bhagat	3a
+Sayali Bhagat	3aǴ
 Sayali D. Sheth	3cy
 Sayali Gokhale	3E
 Sayali Sanjeev	3a
 Sayali Satghare	3E
 Say Alonzo	3a
 Sayalı Sadıqova	3cl
+Sayama	3ȃ
 Sayama Kengyō	3m
 Saya Matsuki	3m
 Saya Matsuoka	3ad
 Saya Middleton	3E
 Saya Mikami	3a
 Saya Miki	3a
-Sayami Kusunoki	3EFj
+Sayami Kusunoki	3EFjǬ
 Sayami Matsushita	3E
 Saya Minami	3m
-Saya Mochizuki	3a
+Saya Mochizuki	3aǴ
 Saya Muramatsu	3E
 Saya Myit	3p
-Sayana	3Wf
-Saya Nagasaki	3EFj
+Sayana	3WfǼ
+Saya Nagasaki	3EFjǬ
 Saya Nakamura	3E
 Sayana Lee	3E
-Sayana Oshita	3EF
+Sayana Oshita	3EFǬ
 Sayana Tsyrempilova	3E
-Sayan Banerjee	3EF
+Sayan Banerjee	3EFǬ
 Sayan Bapa	3m
 Sayan Daniyar	3E
 Sayan Ghosh	3E
@@ -227,15 +240,16 @@ Sayani Ghosh	3EN
 Sayani Gupta	3a
 Sayani Palit	3m
 Sayan Khertek	3E
+Sayan Meungjarern	3ǳ
 Sayan Mondal	3E
-Sayan Mukanov	3EF
+Sayan Mukanov	3EFǬ
 Sayan Mukherjee	3c
 Sayan Namwong	3E
-Sayano Kataoka	3a
+Sayano Kataoka	3aǴ
 Saya Nonomura	3a
 Sayanora Philip	3m
 Sayan Paratanavong	3E
-Sayan Roy	3EFg
+Sayan Roy	3EFgǬ
 Sayan Sanya	2a
 Sayan Sirimongkhon	3EU
 Sayantan Biswas	3cy
@@ -255,21 +269,22 @@ Saya San	3ĝ
 Saya Saung	3p
 Saya Sayantsetseg	3mĨ
 Saya Sekine	3E
+Sayashi	3ȃ
 Saya Shinomiya	3a
 Saya Suzuki	3EP
 Saya Suzuna	3m
 Saya Takagi	3Wa
 Saya Takatō	3W
 Saya Tanaka	3a
-Sayat Baktybay	3EF
+Sayat Baktybay	3EFǬ
 Sayat Demissie	3am
 Sayat Isembayev	3a
-Sayat Kamshyger	3W
-Sayat-Nova	2W
+Sayat Kamshyger	3Wǵ
+Sayat-Nova	2Wǵ
 Sayato Bibai	3W
 Sayato Sumiki	3a
-Sayat Sariyev	3EF
-Sayat Zhumagali	3EF
+Sayat Sariyev	3EFǬ
+Sayat Zhumagali	3EFǬ
 Saya Ueno	3E
 Sayavush Aslan	3a
 Sayavush Huseynli	3a
@@ -285,28 +300,30 @@ Saybu Swag	3m
 Saycet	3Dm
 Saychon Khunsamnam	3EF
 Saycon Sengbloh	3am
-Saydal Sokhandan	3W
+Saydal Sokhandan	3Wǵ
 Saydam Yeniay	3a
 Saydaysh Fakhraziyev	3m
-Sayd Bahodine Majrouh	3W
+Sayd Bahodine Majrouh	3Wǵ
 Sayd-Hamzat Avkhadov	3E
 Sayd-Khasan Katsayev	3W
 Sayd Omid Husseini	3E
 Saydou Bangura	3EF
 Saydrel Lewis	3EF
 Saydulla Mamatqulov	3m
-Saydullo Rakhmatov	3EF
-Saydullo Tursunov	3EF
+Saydullo Rakhmatov	3EFǬ
+Saydullo Tursunov	3EFǬ
 Sayeba Akhter	3Ĕ
-Sayed Abaza	3EF
+Sayed Abaza	3EFǪǮ
 Sayed Abbas al-Alaoui	3Eī
-Sayed Abdelaal	3EF
+Sayed Mohamed|Sayed Abdallah	3EFǪ
+Sayed Abdelaal	3EFǪ
 Sayed Abdel Gadir	3EU
-Sayed Abdel Hafeez	3EF
+Sayed Abdel Hafeez	3EFǪǯ
 Sayed Abdelmoneim	3E
 Sayed Abdelrazek	3EF
 Sayed Abdel Razzaq	3W
 Sayed Abdullah	3E
+Sayed Abo Hafiza	3ǳ
 Sayed Abu al-Dahab	3EK
 Sayed Abu Farchi	3EF
 Sayed Abutalib Mozaffari	3W
@@ -317,8 +334,8 @@ Sayed Al-Asibi	3E
 Sayed Ali Asghar Kurdistani	3m
 Sayed Ali Atta	3E
 Sayed Ali Babaci	3E
-Sayed Ali Bechir	3EF
-Sayed Ali Hashem	3EF
+Sayed Ali Bechir	3EFǬǮ
+Sayed Ali Hashem	3EFǬ
 Sayed Ali Reza Aghazada Sadat	3EF
 Sayed AliReza Jazbi	3r
 Sayed Alishah Farhang	3E
@@ -338,28 +355,28 @@ Sayed Azmy	3a
 Sayed Babu	3a
 Sayed Badiuzzama	3E
 Sayed Badreya	3a
-Sayed Baqer	3EF
-Sayed Baqer Mir Salimi	3EF
+Sayed Baqer	3EFǬǭ
+Sayed Baqer Mir Salimi	3EFǬ
 Sayed Bashiri	3EU
-Sayed Bergaoui	3EF
+Sayed Bergaoui	3EFǪ
 Sayed Bozorg Mahmoody	3Ĕ
 Sayed Chatta	3m
 Sayed Darwish|Sayyid Darwish	2am
 Sayed Darwish Al Tantawi	3am
-Sayed Ebrahim Alawi	3EF
+Sayed Ebrahim Alawi	3EFǬ
 Sayed Ebrahim Dibaj	3Wf
 Sayed Eissa	3d
 Sayed el Araby	3a
 Sayed El Dawy	3m
 Sayed El-Nahas	3EU
 Sayed ElSha3er	3am
-Sayed Elshabrawi	3EF
+Sayed Elshabrawi	3EFǪ
 Sayed El-Swerky	3EF
 Sayed Emran Meri	3E
 Sayed Enga Mohamed	3E
 Esmaeil Hosseini|Sayed Esmail Hosseini	3EĬ
 Sayed Farhad	3E
-Sayed Gouda	3W
+Sayed Gouda	3Wǵ
 Sayed Hagag	3E
 Sayed Haider	3Ĕ
 Sayed Haider Raza|S. H. Raza	3p
@@ -368,109 +385,114 @@ Sayed Hasan Tipu	3m
 Sayed Hashim Isa	3EF
 Sayed Hassan Akhlaq	3f
 Sayed Hassan Amin	3Wě
-Sayed Hassan Issa|Sayed Hussain Eisa	3EF
+Sayed Hassan Issa|Sayed Hussain Eisa	3EFǬ
 Sayed Ismail	3m
-Sayed Jaafar Ahmed	3EF
+Sayed Jaafar Ahmed	3EFǬǯ
 Sayed Jaffar	3E
 Sayed Jawad Naqvi	3ě
 Sayed Kamal al-Haydari	3f
 Sayed Karim	3r
-Sayed Kashua	3Wd
+Sayed Kashua	3Wdǵ
 Sayed Kazemi	3EU
 Sayed Khalifa	3m
 Sayed Khalil	3EV
-Sayed Khwaja Aziz-ud-Din	3EF
+Sayed Khwaja Aziz-ud-Din	3EFǬ
 Sayed Mahmood al-Moosawi	3EF
-Sayed Mahmood Jalal	3EF
+Sayed Mahmood Jalal	3EFǬ
 Sayed Makhdoom Raheen	3W
 Sayed Maqsood Hashemi	3EF
 Sayed Mekawy	3m
 Sayed Mersal	3EU
-Sayed Moawad	3CEF
-Sayed Mohamed	3EF
-Sayed Mohamed Adnan	3EF
+Sayed Moawad	3CEFǪ
+Sayed Mohamed Adnan	3EFǬǭ
 Sayed Mohammad Ayub	3E
-Sayed Mohammad Hashemi	3EF
+Sayed Mohammad Hashemi	3EFǭ
 Mohammad Al-Mosawi|Sayed Mohammed Al Mosawi	3E
-Sayed Mohammed Amin	3EF
-Sayed Mohammed Jaffer	2EFg
+Sayed Mohammed Amin	3EFǬ
+Sayed Mohammed Jaffer	2EFgǬ
 Sayed Mohammed Safayi	3m
 Sayed Morsi	3W
-Sayed Mosaad	3EF
+Sayed Mosaad	3EFǪ
 Sayed Mostafa	3EFa
 Sayed Moukhtar	3Eī
 Sayed Mubarak Al-Kuwari	3Eī
 Sayed Naeinian	3E
-Sayed Nafees al-Hussaini	3W
+Sayed Nafees al-Hussaini	3Wǵ
 Sayed Najem	3E
 Sayed Nasratullah	3E
 El Sayed Nosseir|Sayed Nosseir	3E
 Sayed Qassem Rishtya	3Wě
 Sayed Ragab	3a
 Sayed Rased Turzo|Syed Rashed Turzo	3EF
-Sayed Redha Isa	3EF
+Sayed Redha Isa	3EFǬǯ
 Sayed Sadiq	3a
-Sayed Saeed	3EF
+Sayed Saeed	3EFǬ
 Sayed Samat	3E
-Sayed Shabrawy	3EF
+Sayed Shabrawy	3EFǪ
 Sayed Shirzad	3E
 Sayed Shubbar	3EF
-Sayed Shubbar Alawi	3EFg
+Sayed Shubbar Alawi	3EFgǬ
 Sayed Suleiman	3a
 Sayed Tewfik el-Sayed	3EK
 Sayed-Ur-Rahman	3W
 Sayed Yusuf	3E
-Sayed Zayan	3a
+Sayed Zayan	3aǳ
 Sayeed Ahmed	3W
 Sayeeda Khan	3a
 Sayeed Atiqullah	3W
 Sayeed Hassan Kanan	3CEFg
 Sayeed Pridgett	3EK
 Sayeed Quadri	3Wm
-Sayeed Shahidi	3a
-Sayeed Tahir Shah	3EF
+Sayeed Shahidi	3aǴǶ
+Sayeed Tahir Shah	3EFǮ
 Sayeem Rana	3m
 Sayef Fedoul	3EF
 Sayeh Serri	3cy
 Sayema Haque Bidisha	3ě
 Sayema Jahan	3cy
 Sayem Alam	3E
+Sayer	3Ȃ
 Sayer Jobe	3E
 Sayers Grooms	3Eī
 Säyet Waxidi	3c
+Saye Zerbo	2ǽ
 Sayf	3m
 Sayf ad-Din al-Kilani	3W
-Sayf al-Daula|Sayf al-Dawla	2W
+Sayf al-Daula|Sayf al-Dawla	2Wǵ
 Sayf al-Din al-Amidi	3f
-Sayf al-Din al-Mushidd	3W
+Sayf al-Din al-Mushidd	3Wǵ
 Sayf al-Dīn Dūrī	3W
-Sayfallah Ltaief	3EF
+Sayfallah Ltaief	3EFǪ
 Sayf b. Moḥammad Haravi	3ě
-Sayf Farouk|Seif Farouk Gaafar	3EF
+Sayf Farouk|Seif Farouk Gaafar	3EFǪ
 Ceife ibne Omar|Sayf ibn Umar	2Wě
 Sayfiddin Ismoilov	3ě
 Sayfiddin Rafiddinov	3a
-Sayfi Kudash	3W
-Sayf Mikael	3a
+Sayfi Kudash	3Wǵ
+Sayf Mikael	3aǴ
 Sayfon Keohanam	3EF
 Sayf Rahimzod Afardi	3W
-Sayfullo Sharipov	3CEF
+Sayfullo Sharipov	3CEFǬ
 Saygid Arslanaliev	3EM
 Saïguid Gadjiev|Saygid Gadzhiev	3E
 Saygid Izagakhmaev	3EM
 Saygid Katinovasov	3E
 Saygın Ersin	3W
 Saygın Soysal	3a
+Saygın Yalçın	3ǲ
 Saygrace	3m
 Sayguidmagomed Shakhrudinov	3E
 Say Hi	3m
 Sayidah Hassan	3m
-Sayido Nasafiy	3W
+Sayido Nasafiy	3Wǵ
 Sayid Sayidov	3E
 Sayim Mustafa	3E
 Saykoji	3am
-Saylee Swen	3EFg
-Saylıkmaa Kombu	3W
+Sayle	3Ȃ
+Saylee Swen	3EFgǪ
+Sayler	3Ȃ
+Sayles	3Ȅ
+Saylıkmaa Kombu	3Wǵ
 Saylor Curda	3am
 Saylor O'Brien	3E
 Saylor Poffenbarger	3EK
@@ -487,7 +509,7 @@ Saymon Musie	3EĬ
 Saymon Rijo|Saymon Rijo Morris	3E
 Saymon Wylly Peixoto	3BE
 Saymon Zakaria	3Wa
-Saymoukda Vongsay|Saymoukda Duangphouxay Vongsay	3W
+Saymoukda Vongsay|Saymoukda Duangphouxay Vongsay	3Wǵ
 SAY MY NAME.	2mċđ
 Sayna Karimi	3E
 Saynakhonevieng Phommapanya	3EF
@@ -496,10 +518,13 @@ Saýın Muratbekov	3W
 Say No More	3ċČ
 Say Now	3m
 Saynur Tozlu	3EK
-Sayo Aizawa	3a
-Sayo Hayakawa	3e
+Sayo	3ȋ
+Sayo Aizawa	3aǴ
+Sayo Hayakawa	3eǴ
 Sayo Hinata	3a
 Sayo Ikuta	3W
+Sayo Kitamura	3ǹ
+Sayoko	3ȋ
 Sayoko Amano	3am
 Sayoko Arai	3a
 Sayoko Hagiwara	3a
@@ -521,20 +546,21 @@ Sayoko Matsuzaki	3EV
 Sayoko Nasu	3a
 Sayoko Ninomiya	3a
 Sayoko Ōhara	3e
-Sayoko Ohashi	3a
+Sayoko Ohashi	3aǴ
 Sayoko Oho	3a
 Sayoko Okuno	3W
 Sayoko Ōmiya	3m
 Sayoko Onishi	3W
 Sayo Kosugi	3mĨ
 Sayoko Tanimoto	3a
-Sayoko Tsukishiro	3a
-Sayoko Yamaguchi	3ae
+Sayoko Tsukishiro	3aǳ
+Sayoko Yamaguchi	3aeǴ
 Sayo Mano	3W
 Sayo Masuda	3EVW
 Sayompoo Eiadpoo	3EF
 Sayonara Stay Tuned	3Đ
 Sayonara Su'a	3E
+Sayonara Veras	3Ǵ
 Sayon Camara	3m
 Sayon Cooper	3Eī
 Sayon Keita	3EK
@@ -542,17 +568,18 @@ Sayo Nomura	3Eī
 Sayo Onoda	3W
 Sa-yŏp Kim	3W
 Sayora Safari	3a
+Sayori	3ȋ
 Sayori Hanawa	3a
 Sayori Ishizuka	3a
 Sayori Iwamoto	3a
 Sayory Carion	3E
 Sayo Shiota	3E
-Sayouba Mandé	2EFg
+Sayouba Mandé	2EFgǪ
 Sayouba Traore	3W
 Sayo Yamamoto	3d
 Sayo Yasui	3E
 Sayo Yokota	3p
-Say Piseth	3EF
+Say Piseth	3EFǬ
 Saypoedin Aboebakarov|Saypudin Abubakarov	3E
 Saypulla Absaidov	3E
 Sayputtin Davydov	3EF
@@ -560,34 +587,38 @@ Sayragul Sauytbay	3Ĕ
 Sayra Kiizbaeva	3Om
 Sayra Pereira	3E
 Sayre Gomez	3p
-Sayriddin Gafarov	3EF
+Sayriddin Gafarov	3EFǬ
 Say Sue Me	3m
 Saythong Syphasay	3CEF
 Sayū Jōge	3W
 Sayuka Ikeda	3a
 Sayuka Nakashima	3a
-Sayuki	3m
+Sayuki	3mǴȋ
+Sayuki Ito	3Ǵ
 Sayuki Kawauchi	3E
 Sayuki Matsumoto	3a
+Sayuki Miyajima	3Ǵ
 Sayuki Ota	3E
 Sayuki Ouchi	3EN
 Sayuki Takagi	3m
 Sayuko Nano	3m
-Sayu Kubota	3a
+Sayu Kubota	3aǴ
 Sayume Tachibana	3p
+Sayumi	3ȋ
 Sayumi Arimoto	3m
 Sayumi Kamakura	3W
-Sayumi Matsumoto	3a
-Sayumi Michishige	2am
-Sayumi Nishigawa	3EFj
+Sayumi Matsumoto	3aǴ
+Sayumi Michishige	2amǴ
+Sayumi Nishigawa	3EFjǬ
 Sayumi Oda	3a
 Sayumi Suzushiro	3a
 Sayumi Tōno	3m
 Sayumi Watabe	3a
 Sayuni Gihansa Jayaweera	3EX
 Sayu Ōtsuki	3a
-Sayuri	2Em
-Sayuri Anzu	3am
+Sayuri	2Emǰ
+Sayuri Abe	3Ǵ
+Sayuri Anzu	3amǴ
 Sayuri Aoyama	3a
 Sayuri Asahara	3E
 Sayuri Asō	3mĀ
@@ -599,27 +630,29 @@ Sayuri Furukawa	3a
 Sayuri Hara	3a
 Sayuri Horikawa	3EK
 Sayuri Horishita	3mĨ
+Sayuri Hyōdō	3ǲ
 Sayuri Ikemoto	3a
 Sayuri Inaba	3a
 Sayuri Inoue	3a
-Sayuri Ishikawa	3am
+Sayuri Ishikawa	3amǾ
 Sayuri Isshiki	3W
 Sayuri Iwai	3am
-Sayuri Iwata	3am
+Sayuri Iwata	3amǴ
 Sayuri Katayama	3Wam
 Sayuri Kinoshita	3EN
+Sayuri Koga	3Ǵ
 Sayuri Kokushō	3amĒ
 Sayuri Kubo	3a
 Sayuri Maruyama	3E
-Sayuri Matsumura	3a
+Sayuri Matsumura	3aǲ
 Sayuri Miyajima	3a
 Sayuri Miyamoto	3EV
-Sayuri Nakajima	3E
+Sayuri Nakajima	3Eǰǲ
 Sayuri Nakano	3m
 Sayuri Nakazono	3cy
 Sayuri Nishiura	3m
 Sayuri Ogawa	3E
-Sayuri Okino	3E
+Sayuri Okino	3Eǰ
 Sayuri Osuga	3EĬ
 Sayuri Oyamada	3a
 Sayuri Sadaoka	3a
@@ -627,9 +660,10 @@ Sayuri Saitō	3m
 Sayuri Shimizu	3E
 Sayuri Sugawara	3m
 Sayuri Sugimoto	3E
-Sayuri Tabata	3EFj
+Sayuri Tabata	3EFjǬ
 Sayuri Takashima	3Eĭ
 Sayuri Takeda	3Eī
+Sayuri Tanaka	3Ǵ
 Sayuri Tanima	3a
 Sayuri Tatemoto	3E
 Sayuri Tawara	3a
@@ -637,7 +671,7 @@ Sayuri Uchida	3a
 Sayuri Ueda	3W
 Sayuri Watanabe	3a
 Sayuri Yahagi	3a
-Sayuri Yamaguchi	2EFj
+Sayuri Yamaguchi	2EFjǬǭ
 Sayuri Yamamoto	3Ea
 Sayuri Yamauchi	3a
 Sayuri Yōko	3a
@@ -646,12 +680,13 @@ Sayuri Yoshii	3E
 Sayuri Yoshinaga	3am
 Sayury Cañon	3E
 Sayu Suzukawa	3a
-Sayuti	3EF
+Sayuti	3EFǬ
 Saywa	3m
 Saywan Amini	3cy
 SayWeCanFly	3mķ
+Saywell	3Ȅ
 Şäyxelislam Xämidi	3W
-Şäyxi Mannur	3W
+Şäyxi Mannur	3Wǵ
 Şäyxulla Alkin	3W
 Sayyad Alizade	3m
 Sayyad Ameen	3W
@@ -668,9 +703,10 @@ Sayyed Mohsen Fatemi	3ě
 Sayyed muhammad usman Ghani	3W
 Say Yes	3mďĹ
 Sayyeshaa	2a
+Sayyid	3Ȍ
 Sayyid Ahmedullah Qadri	3W
 Sayyid Al-Adisi	3W
-Sayyid Ali Hamadani	3Wf
+Sayyid Ali Hamadani	3WfǵǼ
 Sayyid Al-Qemany	3Wě
 Sayyid El Alami	3a
 Sayyid Ḥamīd al-Nassāǧ	3W
@@ -679,19 +715,19 @@ Sayyid Ḥijāb	3W
 Sayyid Ibrāhīm	3W
 Sayyid Jamal al-Din Va'iz	3W
 Sayyid Maḥmūd	3W
-Sayyid Mahmud Agha	3W
-Sayyid Meerak Shah Kashani	3W
+Sayyid Mahmud Agha	3Wǵ
+Sayyid Meerak Shah Kashani	3Wǵ
 Sayyid Miran Hashimi	3W
 Sayyid Mostafa	3m
 Sayyid Muhammad Muhsin Husayni Tihrani	3W
 Sayyid Mumtaz Ali	3W
 Sayyid nizamuddin qasmi gayawi	3W
 Sayyid Qosimiy	3W
-Sayyid Qutb	1Wf
+Sayyid Qutb	1Wfǵǽ
 Sayyid Sahib Husayni	3W
 Sayyid Sanaulla Makti Thangal	3W
 Sayyid Shahab al-DIn Mar'ashi Najafi	3W
 Sayyid Shamsullah Qadri	3W
 Sayyid Suhrāb Walī	3W
-Sayyodiy	3W
+Sayyodiy	3Wǵ
 Sayyora Yunusova	3a

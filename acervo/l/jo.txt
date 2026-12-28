@@ -556,7 +556,7 @@ Ilha Joinville|Joinville Island|Joinville	2i
 Arquipélago de Joinville|Joinville Island group|Joinville	2i
 Joinville	2eĮ
 Museu de Artes de Joinville|Joinville Art Museum|Artes de Joinville|Joinville Art	3u
-Joinville Esporte Clube	2bt
+Joinville Esporte Clube	2btǃ
 Joinville Gladiators	3bt
 Joinville-le-Pont	3ceĮ
 Jois	3ceĊ
@@ -706,19 +706,19 @@ Jonestown	2cnƇƥƯƲ
 Jones' Village Bakery	3M
 Jonesville	2cnƇƟƢƦƴ
 Jong River|Jong	3r
-Jong Ajax	2O
+Jong Ajax	2Oǁ
 Jong Ambon F.C.|Jong Ambon	3t
 Jong Batu	3i
 Jongens Island|Jongens	3i
-Jong FC Twente	3Ot
-Jong FC Utrecht	3Ot
+Jong FC Twente	3Otǁ
+Jong FC Utrecht	3Otǁ
 Jong Genk	3Ot
 Jongīyeh	3acŁ
 Jongjasan	3m
 Jong KAA Gent	3t
 Jongno Tower	3ABT
 Jongny	3ceĚ
-Jong PSV	2Ot
+Jong PSV	2Otǁ
 Jongsong Peak|Jongsong	2m
 Jongunjärvi	3L
 Jongunjoki	3r
@@ -726,7 +726,7 @@ Jonha Falls|Jonha	3BC
 Joniec	3ceŬ
 Joniškis	3ceŐ
 Jonk River|Jonk	3r
-Jonker Boys	3Ot
+Jonker Boys	3Otǁ
 Jonkeri	3L
 Jönköping	3Nce
 Jönköping Catholic Church|Jönköping Catholic	3Bg
@@ -1078,7 +1078,7 @@ Joubert Rock	3i
 Joudreville	3ceĮ
 Jouef	3M
 Joué-lès-Tours	3ceĮ
-Joué-lès-Tours FCT	3Ot
+Joué-lès-Tours FCT	3Otǀ
 Jouet-sur-l'Aubois	3ceĮ
 USS Jouett|Jouett	2N
 Universidade de Jaufe|Jouf University|Jaufe|Jouf	3U

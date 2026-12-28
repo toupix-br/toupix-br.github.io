@@ -136,8 +136,8 @@ Clarence St. Bridge|Clarence St.	3Bo
 Clarence Town	3cċ
 Clarence Town Bridge over Williams River|Clarence Town Bridge over Williams	3o
 Clarence United	3t
-Clarendon Palace|Clarendon	3Bk
 USS Clarendon|Clarendon	3N
+Clarendon Palace|Clarendon	3Bk
 Clarendon	3cnƇƑƲ
 Clarendon College	3U
 Clarendon Hills	3cnƇƛ
@@ -156,18 +156,18 @@ Clarin Ancestral House	3u
 USS Clarinda|Clarinda	3N
 Clarinda	3cnƇƙ
 Clarines	3csƊ
+USS Clarion|Clarion	3N
 Ilha Clarión|Clarion Island|Clarión	2i
 Clarion River|Clarion	3r
-USS Clarion|Clarion	3N
 Clarion	3cnƇƙƯ
 Clarion Hotels	3M
 USS Clarion River|USS Clarion|Clarion River	3N
 Clarisse	3u
 Clarissine Church|Clarissine	3Bg
+USS Clark|Clark	3N
 Clark University|Clark	2U
 Lake Clark|Clark	3L
 Clark Island|Clark	2i
-USS Clark|Clark	3N
 Mount Clark|Clark	3m
 Clark Mountain|Clark	3m
 Clark Peak|Clark	3m
@@ -226,7 +226,7 @@ Clarkton	3cnƇƤ
 Clark Tower	3ABT
 Claro de Rengo River|Claro de Rengo	3r
 Claro de Talca River|Claro de Talca	3r
-Rio Claro Futebol Clube|Claro Futebol Clube	2bt
+Rio Claro Futebol Clube|Claro Futebol Clube	2btǃ
 Claro River	1r
 MV Clary|Clary	3N
 Clary	3ceĮ
@@ -290,11 +290,11 @@ Clavijo	3ceī
 Claville	3ceĮ
 Clavin	3M
 Clawson	3cnƇƢ
-Claxton Castle|Claxton	3Bk
 USS Claxton|Claxton	3N
+Claxton Castle|Claxton	3Bk
 Claxton	3cnƇƗ
-Mount Clay|Clay	3m
 USS Clay|Clay	3N
+Mount Clay|Clay	3m
 Clay	2cnƇƐƓƞƯ
 Clayarch Gimhae Museum|Clayarch Gimhae	3u
 Clay Center	2cnƇƝƧ
@@ -400,8 +400,8 @@ Cleja	3ceŰ
 Clejani	3ceŰ
 Cleland National Park|Cleland	3BP
 Cleland	3ceİ
-HMS Clematis|Clematis	3N
 USS Clematis|Clematis	3N
+HMS Clematis|Clematis	3N
 Clemenceau	2N
 Mount Clemenceau|Clemenceau	3m
 Clemenceau Bridge|Clemenceau	3Bo
@@ -426,8 +426,8 @@ Clement Town	3acĿ
 Clemgia	3r
 Clemmons	3cnƇ
 Clem Nunatak	3m
-Universidade Clemson|Clemson University|Clemson	2U
 USS Clemson|Clemson	3N
+Universidade Clemson|Clemson University|Clemson	2U
 Clemson	3cnƇ
 Clemson Area African American Museum|Clemson Area African American	3u
 Clemson University Graduate School	3U
@@ -460,7 +460,7 @@ Clermont Carn	3m
 Clermont-Créans	3ceĮ
 Clermont-en-Argonne	3ceĮ
 Catedral de Clermont-Ferrand|Clermont-Ferrand Cathedral|Clermont-Ferrand	2Bg
-Clermont Foot 63	2O
+Clermont Foot 63	2Oǀ
 Clerval	3ceĮ
 Clervaux Castle|Clervaux	3Bk
 Clervaux	3ce
@@ -469,8 +469,8 @@ Cléry Peak|Cléry	3m
 Cléry	3r
 Cléry-Saint-André	3ceĮ
 Cles	3ceł
-Cleto Castle|Cleto	3k
 Ilha do Cleto|Cleto	3I
+Cleto Castle|Cleto	3k
 Cleto	3ceł
 Cletrac Peak|Cletrac	3m
 Clett	3i
@@ -481,8 +481,8 @@ Clevedon	3ceİ
 Clevedon Court	3Bu
 Clevedon Town F.C.|Clevedon Town	3Otā
 Cleve Garth Falls|Cleve Garth	3C
-Monte Cleveland|Mount Cleveland|Cleveland	2v
 USS Cleveland|Cleveland	2N
+Monte Cleveland|Mount Cleveland|Cleveland	2v
 HMS Cleveland|Cleveland	3N
 SS Cleveland|Cleveland	3N
 Cleveland Peak|Cleveland	3m
@@ -537,8 +537,8 @@ Cliffs Victory|IMO 5076066	3N
 Cliffview Falls|Cliffview	3BC
 Cliffwood Beach	3cnƇƨ
 Cliffy Island|Cliffy	3i
-Clifton Cathedral|Clifton	3Bg
 USS Clifton|Clifton	3N
+Clifton Cathedral|Clifton	3Bg
 Clifton Bridge|Clifton	3Bo
 Clifton F.C.|Clifton	3Ot
 SS Clifton|Clifton	3N
@@ -577,10 +577,10 @@ Clinica Columbus	3Bk
 The Clink	3Bu
 Clinker Peak|Clinker	3m
 Clint	3cnƇƲ
+USS Clinton|Clinton	3N
 Clinton River|Clinton	3r
 Clinton Lake|Clinton	3L
 Clinton Peak|Clinton	3m
-USS Clinton|Clinton	3N
 Clinton	1cnĖƇƑƕƛƜƞƟƠƢƤƦƨƫƬƭưƱƶ
 Clinton-Colden Lake|Clinton-Colden	3L
 Clinton Covered Bridge|Clinton Covered	3o
@@ -859,13 +859,14 @@ Club Always Ready	2tĀ
 Club de Fútbol América|Club América	1t
 Club América	3t
 Club América Premier	3t
-Club Athletico Cornélio Procópio	3bt
-Club Athletico Paranaense	1bt
+Club Athletico Cornélio Procópio	3btǃ
+Club Athletico Paranaense	1btǃ
 Club Athletico Sorocabano	3bt
 Club Athletic Youssoufia Berrechid|Youssoufia Berrechid	3t
 Club Athlétique Bizertin|CA Bizertine	2t
-Club athlétique de Paris	3Ot
-Club Athlétique de Vitry	3Ot
+Club athlétique de Paris	3Otǀ
+Club Athlétique de Vitry	3Otǀ
+Club Athlétique Dignois 04 Football	3ǀ
 Club Athlétique Renaissance Aiglon Brazzaville|CARA Brazzaville	2t
 Club Atlas Premier	3t
 Club Atlètic del Vallès	3ă
@@ -1038,7 +1039,7 @@ Club Cerro Porteño|Cerro Porteño	2Ā
 Club Choré Central	3tĀ
 Club Ciclista de San Sebastián	3Otă
 Club Cipolletti	3tĀ
-Club Colonial	3Ot
+Club Colonial	3Otǀ
 Club Costa City	3ă
 Club Crackers	3M
 Club Cristóbal Colón	3tĀ
@@ -1153,7 +1154,7 @@ Club Deportivo Don Benito|CD Don Benito	3Otă
 Club Deportivo El Ejido 2012|CD El Ejido 2012	3Otă
 Club Deportivo El Nacional	2Ā
 Club Deportivo El Nacional Femenino	3tĀ
-Club Deportivo Espagnol Bordeaux	3Ot
+Club Deportivo Espagnol Bordeaux	3Otǀ
 Club Deportivo España	3Otă
 Club Deportivo Español de Buenos Aires|Deportivo Español	2tĀ
 Club Deportivo ESPOLI	3tĀ
@@ -1302,129 +1303,167 @@ Club Deportivo y Social Juventud Unida	3tĀ
 Club Deportivo y Social Vida|C.D.S. Vida	3t
 Club Deportivo Zamora	3t
 Club Deportivo Zapata	3t
-Club Desportivo Portalegrense|CD Portalegrense	3Ot
+Club de Regatas Vasco da Gama|CR Vasco da Gama	1ǃ
+Club Desportivo Portalegrense|CD Portalegrense	3Otǁ
 Club Destroyers	3tĀ
 Club Dr. Benjamín Aceval	3tĀ
+Clube 15 de Novembro	3ǃ
 Club Eagles	3t
-Clube Atlético Alto Vale	3bt
-Clube Atlético Assisense	3bt
+Clube Atlético Aliança	3ǂ
+Clube Atlético Alto Vale	3btǃ
+Clube Atlético Assisense	3btǃ
 Clube Atlético Babaçu	3bt
 Clube Atlético Bragantino	3t
 Clube Atlético Campoverdense|Clube Recreativo Atlético Campoverdense	3bt
-Clube Atlético Carazinho	3bt
+Clube Atlético Carazinho	3btǃ
+Clube Atlético Carlos Renaux	3ǃ
 Clube Atlético Cassilandense	3bt
-Clube Atlético Catarinense	3bt
+Clube Atlético Castelo Branco	3ǃ
+Clube Atlético Catarinense	3btǃ
 Clube Atlético Colombo	3bt
 Clube Atlético Comercial	3bt
+Clube Atlético Cristal	3ǂ
 Clube Atlético da Barra da Tijuca	3bt
 Clube Atlético de Brasília	3bt
 Clube Atlético de Futebol Levadiakos|Levadiakos F.C.|Levadiakos	2O
-Clube Atlético de Macedo de Cavaleiros|CA Macedo de Cavaleiros	3Ot
-Clube Atlético de Valdevez|CA Valdevez	3Ot
+Clube Atlético de Macedo de Cavaleiros|CA Macedo de Cavaleiros	3Otǁ
+Clube Atlético de Rio Tinto	3ǁ
+Clube Atlético de Valdevez|CA Valdevez	3Otǁ
+Clube Atlético do Porto	3ǂ
 Clube Atlético Embu-Guaçu	3bt
 Clube Atlético Estudantes de São Paulo|CA Estudantes de São Paulo	3bt
-Clube Atlético Guaçuano	3bt
-Clube Atlético Jalesense	3bt
+Clube Atlético Ferroviário	3ǃ
+Clube Atlético Guaçuano	3btǃ
+Clube Atlético Hermann Aichinger	3ǃ
+Clube Atlético Jalesense	3btǃ
 Clube Atlético Jorge Newbery|Jorge Newbery de Comodoro Rivadavia	3tĀ
-Clube Atlético Juventus	2bt
-Clube Atlético Lemense	3bt
-Clube Atlético Lençoense/Bariri	3bt
-Clube Atlético Linense	3bt
-Clube Atlético Mineiro	1bt
+Clube Atlético Juventus	2btǃ
+Clube Atlético Lemense	3btǃ
+Clube Atlético Lençoense/Bariri	3btǃ
+Clube Atlético Linense	3btǃ
+Clube Atlético Metropolitano	3ǃ
+Clube Atlético Mineiro	1btǃ
 Clube Atlético Mineiro youth sector	3bt
+Clube Atlético Mirandense|CA Mirandense	3ǁ
 Clube Atlético Parque da Moóca	3bt
+Clube Atlético Patrocinense	3ǃ
 Clube Atlético Paulista	3bt
 Clube Atlético Paulistano	3bt
 Clube Atlético Paulistinha	3bt
-Clube Atlético Pêro Pinheiro|CA de Pero Pinheiro	3Ot
+Clube Atlético Penapolense	2ǃ
+Clube Atlético Pêro Pinheiro|CA de Pero Pinheiro	3Otǁ
 Clube Atlético Piauiense	3bt
-Clube Atlético Pirassununguense	3bt
-Clube Atlético Portal	3bt
-Clube Atlético Potengi	3bt
-Clube Atlético Riachense	3Ot
+Clube Atlético Pimentense	3ǂ
+Clube Atlético Pirassununguense	3btǃ
+Clube Atlético Portal	3btǃ
+Clube Atlético Potengi	3btǂ
+Clube Atlético Riachense	3Otǁ
 Clube Atlético Santista	3bt
-Clube Atlético São José	3bt
-Clube Atlético São Paulo	3bt
-Clube Atlético Serranense	3bt
-Clube Atlético Vila Rica	3bt
-Clube Caçadores das Taipas	3Ot
-Clube Centenário Pauferrense	3bt
-Clube de Condeixa Associação Cultura e Desportiva|Clube Condeixa	3Ot
+Clube Atlético São José	3btǃ
+Clube Atlético São Paulo	3btǃ
+Clube Atlético Serranense	3btǃ
+Clube Atlético Sorocaba	2ǃ
+Clube Atlético Taboão da Serra	3ǃ
+Clube Atlético Taquaritinga	3ǃ
+Clube Atlético Tubarão	3ǃ
+Clube Atlético Vila Rica	3btǂ
+Clube Boavista de São Mateus	3ǁ
+Clube Caçadores das Taipas	3Otǁ
+Clube Centenário Pauferrense	3btǂ
+Clube de Condeixa Associação Cultura e Desportiva|Clube Condeixa	3Otǁ
 Clube da Saúde	3bt
 Clube de Desportos da Costa do Sol|C.D. Costa do Sol	3t
 Clube de Desportos de Vasco da Gama|Vasco SC	3t
 Clube de Desportos do Maxaquene|C.D. Maxaquene	2t
-Clube de Futebol Andorinha de Santo António|CF Andorinha	2Ot
-Clube de Futebol Caniçal|C.F. Caniçal	3Ot
-Clube de Futebol de Fão|C.F. Fão	3Ot
-Clube de Futebol de Santa Iria|CF Santa Iria	3Ot
-Clube Futebol Esperança de Lagos|Clube de Futebol Esperança de Lagos	3Ot
-Clube de Futebol Estrela da Amadora|C.F. Estrela da Amadora	2O
-Clube de Futebol «Os Armacenenses»	3Ot
+Clube de Futebol Andorinha de Santo António|CF Andorinha	2Otǁ
+Clube de Futebol Caniçal|C.F. Caniçal	3Otǁ
+Centro de Futebol Amazônia|Clube de Futebol da Amazônia	3ǂ
+Clube de Futebol da Trafaria	3ǁ
+Clube de Futebol de Fão|C.F. Fão	3Otǁ
+Clube de Futebol de Oliveira do Douro	3ǁ
+Clube de Futebol de Santa Iria|CF Santa Iria	3Otǁ
+Clube Futebol Esperança de Lagos|Clube de Futebol Esperança de Lagos	3Otǁ
+Clube de Futebol Estrela da Amadora|C.F. Estrela da Amadora	2Oǁ
+Clube de Futebol «Os Armacenenses»	3Otǁ
 Clube de Futebol Os Balantas	3t
-Clube de Futebol Os Belenenses|C.F. Os Belenenses	1Ot
-Clube de Futebol Os Unidos|C.F. Os Unidos	3Ot
+Clube de Futebol Os Belenenses|C.F. Os Belenenses	1Otǁ
+Clube de Futebol Os Gavionenses	3ǁ
+Clube de Futebol Os Unidos|C.F. Os Unidos	3Otǁ
 Clube de Futebol Rio de Janeiro	3bt
-Clube de Futebol São José	3bt
-Clube de Futebol União|C.F. União	2Ot
-Clube de Futebol União de Coimbra|C.F. União de Coimbra	3Ot
-Clube de Futebol União de Lamas|C.F. União de Lamas	3Ot
-Clube de Futebol Vasco da Gama|CF Vasco da Gama	3Ot
+Clube de Futebol São José	3btǃ
+Clube de Futebol União|C.F. União	2Otǁ
+Clube de Futebol União de Coimbra|C.F. União de Coimbra	3Otǁ
+Clube de Futebol União de Lamas|C.F. União de Lamas	3Otǁ
+Clube de Futebol Vasco da Gama|CF Vasco da Gama	3Otǁ
 Clube de Natação Hoi Fan|Hoi Fan	3t
 Clube Deportivo Coyotes Neza|Deportivo Neza	3t
-Clube de Regatas Brasil	2bt
-Clube de Regatas do Flamengo|Clube de Regatas do Flamengo Youth Academy	1bt
+Clube de Regatas Brasil	2btǂ
+Clube de Regatas do Flamengo|Clube de Regatas do Flamengo Youth Academy	1btǃ
 Flamengo Beach Soccer|Clube de Regatas do Flamengo	3t
-Clube de Regatas Flamengo	3bt
+Clube de Regatas Flamengo	3btǂ
 Clube de Regatas Icaraí	3bt
-Clube Desportivo Carapinheirense|C.D. Carapinheirense	3Ot
+Clube Desportivo Águias Eiriz	3ǁ
+Clube Desportivo Amiense	3ǁ
+Clube Desportivo Arrifanense|C.D. Arrifanense	3ǁ
+Clube Desportivo Carapinheirense|C.D. Carapinheirense	3Otǁ
 Clube Desportivo Construtores do Uíge|C.D. Construtores do Uíge	3t
-Clube Desportivo da Cova da Piedade|C.D. Cova da Piedade	3Ot
+Clube Desportivo da Cova da Piedade|C.D. Cova da Piedade	3Otǁ
 Clube Desportivo da Huíla|C.D. Huíla	3t
 Clube Desportivo da Lunda Sul|C.D. Lunda Sul	3t
-Clube Desportivo da Mealhada|Grupo Desportivo da Mealhada	3Ot
-Clube Desportivo das Aves	2O
+Clube Desportivo da Mealhada|Grupo Desportivo da Mealhada	3Otǁ
+Clube Desportivo das Aves	2Oǁ
 Estádio do Clube Desportivo das Aves|Estádio do CD das Aves|Clube Desportivo das Aves|CD das Aves	3E
-Clube Desportivo de Beja|C.D. Beja	3Ot
-Clube Desportivo de Cerveira|CD Cerveira	3Ot
-Clube Desportivo de Cinfães|CD Cinfães	3Ot
-Clube Desportivo de Estarreja|C.D. Estarreja	3Ot
-Clube Desportivo de Gouveia|CD Gouveia	3Ot
+Clube Desportivo de Almodôvar	3ǁ
+Clube Desportivo de Arroios	3ǁ
+Clube Desportivo de Beja|C.D. Beja	3Otǁ
+Clube Desportivo de Belas	3ǁ
+Clube Desportivo de Cerveira|CD Cerveira	3Otǁ
+Clube Desportivo de Cinfães|CD Cinfães	3Otǁ
+Clube Desportivo de Estarreja|C.D. Estarreja	3Otǁ
+Clube Desportivo de Gouveia|CD Gouveia	3Otǁ
 Clube Desportivo de Guadalupe|Desportivo de Guadalupe	3t
-Clube Desportivo de Mafra|C.D. Mafra	2Ot
+Clube Desportivo de Mafra|C.D. Mafra	2Otǁ
 Clube Desportivo de Nacala|Desportivo de Nacala	3t
-Clube Desportivo de Sobrado|C.D. Sobrado	3Ot
-Clube Desportivo de Tondela|CD Tondela	2O
-Clube Desportivo de Torres Novas|C.D. Torres Novas	3Ot
-Clube Desportivo do Candal|CD Candal	3Ot
-Clube Desportivo dos Olivais e Moscavide	3Ot
-Clube Desportivo e Recreativo Penelense|CDR Penelense	3Ot
-Clube Desportivo e Recreativo Quarteirense|CDR Quarteirense	3Ot
-Clube Desportivo Estrela|C.D. Estrela	3Ot
+Clube Desportivo de Portugal	3ǁ
+Clube Desportivo de Sobrado|C.D. Sobrado	3Otǁ
+Clube Desportivo de Tondela|CD Tondela	2Oǁ
+Clube Desportivo de Torres Novas|C.D. Torres Novas	3Otǁ
+Clube Desportivo do Candal|CD Candal	3Otǁ
+Clube Desportivo dos Olivais e Moscavide	3Otǁ
+Clube Desportivo e Recreativo Penelense|CDR Penelense	3Otǁ
+Clube Desportivo e Recreativo Quarteirense|CDR Quarteirense	3Otǁ
+Clube Desportivo Estrela|C.D. Estrela	3Otǁ
 Clube Desportivo Estrela Vermelha|G.D. Estrela Vermelha	3t
-Clube Desportivo Feirense|C.D. Feirense	2O
+Clube Desportivo Feirense|C.D. Feirense	2Oǁ
+Clube Desportivo José Alves	3ǁ
 Clube Desportivo Kei Lun|Kei Lun	3t
+Clube Desportivo Lousanense	3ǁ
 Clube Desportivo Monte Carlo|C.D. Monte Carlo	3t
-Clube Desportivo Montijo|C.D. Montijo	3Ot
-Clube Desportivo Nacional|C.D. Nacional	1Ot
-Clube Desportivo Palhavã|C.D. Palhavã	3Ot
-Clube Desportivo Pinhalnovense|C.D. Pinhalnovense	3Ot
-Clube Desportivo Portosantense	3Ot
+Clube Desportivo Montijo|C.D. Montijo	3Otǁ
+Clube Desportivo Nacional|C.D. Nacional	1Otǁ
+Clube Desportivo Palhavã|C.D. Palhavã	3Otǁ
+Clube Desportivo Pinhalnovense|C.D. Pinhalnovense	3Otǁ
+Clube Desportivo Portosantense	3Otǁ
 Clube Desportivo Primeiro de Agosto	2t
 Clube Desportivo Progresso do Sambukila da Lunda Sul|Progresso da Lunda Sul	3t
-Clube Desportivo Rabo de Peixe|CD Rabo de Peixe	3Ot
-Clube Desportivo Santa Clara|C.D. Santa Clara	2O
+Clube Desportivo Rabo de Peixe|CD Rabo de Peixe	3Otǁ
+Clube Desportivo Recreativo Os Vinhais	3ǁ
+Clube Desportivo Santa Clara|C.D. Santa Clara	2Oǁ
 Clube Desportivo São Salvador de Mabanza Congo|C.D. São Salvador	3t
-Clube Desportivo Trofense|C.D. Trofense	2Ot
+Clube Desportivo Trofense|C.D. Trofense	2Otǁ
 Clube Do Bilene Quelimane	3t
 Clube do Remo	2bt
+Clube dos Caçadores de Ansião	3ǁ
 Clube dos Cariocas	3bt
-Clube dos Trinta	3bt
-Clube Esportivo Belmonte	3bt
+Clube dos Trinta	3btǂ
+Clube Esportivo Aimoré	3ǃ
+Clube Esportivo Belmonte	3btǃ
+Clube Esportivo Bento Gonçalves	3ǃ
 Clube Esportivo de Futebol	3bt
 Clube Esportivo de Zamoskvoretsky|Zamoskvoretsky Sport Club	3t
 Clube Esportivo Guaicurus	3bt
-Clube Esportivo Mauá	3bt
+Clube Esportivo Lajeadense	3ǃ
+Clube Esportivo Mauá	3btǃ
 Clube Esportivo Nova Andradina	3bt
 Clube Esportivo Operário Várzea-Grandense|CE Operário Várzea-Grandense	3bt
 Clube Esportivo Paysandu	3bt
@@ -1436,21 +1475,30 @@ Clube Ferroviário de Maputo	3t
 Clube Ferroviário de Nacala|Clube Ferroviário de Nacala Velha	3t
 Clube Ferroviário de Nampula	3t
 Clube Ferroviário de Pemba|Ferroviário Pemba	3t
-Clube Ferroviário do Recife	3bt
-Clube Futebol Benfica|CF Benfica	3Ot
-Clube Futebol com Vida SAF|Futebol com Vida	3bt
+Clube Ferroviário do Recife	3btǂ
+Clube Futebol Benfica|CF Benfica	3Otǁ
+Clube Futebol com Vida SAF|Futebol com Vida	3btǃ
+Clube Futebol de Perosinho	3ǁ
+Clube Futebol São Félix da Marinha	3ǁ
+Clube Futebol Serzedo	3ǁ
 Clube Internacional de Cricket	3bt
 Club El Porvenir	2tĀ
 Club Empresa Minera Huanuni|Empresa Minera Huanuni	3tĀ
+Clube Municipal Ananindeua	3ǂ
 Clube Nacional Borbense	3bt
-Clube Náutico Capibaribe	2bt
-Clube Olímpico do Montijo	3Ot
-Clube Operário Desportivo|CD Operário	3Ot
-Clube Oriental de Lisboa	2Ot
+Clube Náutico Capibaribe	2btǂ
+Clube Náutico Marcílio Dias	3ǃ
+Clube Olímpico do Montijo	3Otǁ
+Clube Operário Desportivo|CD Operário	3Otǁ
+Clube Oriental de Lisboa	2Otǁ
+Clube Recreativo Ataense	3ǁ
 Clube Recreativo da Caála|C.R. Caála	3t
+Clube Recreativo de Ferreira de Aves|C.R. Ferreira de Aves	3ǁ
 Clube Recreativo Desportivo do Libolo|C.R.D. Libolo	2t
+Clube Recreativo Zebreirense	3ǁ
 Ilha dos Clubes|Clubes Island|Clubes	3Ii
 Clube São João	3bt
+Clube Sociedade Esportiva	3ǂ
 Club España	3t
 Club Español de Madrid	3Otă
 Club Esportiu Almassora	3Otă
@@ -1458,17 +1506,19 @@ Club Esportiu Benito|CE Benito	3Ot
 Club Esportiu Júpiter|CE Júpiter	3Otă
 Club Esportiu Mercantil	3Otă
 Club Esportiu Principat|CE Principat	2Ot
+Clube Sport Juventude Gaula	3ǁ
 Clube Sport Sinop	3bt
 Club Estrella Azul	3tĀ
 Club Estudiantes de La Plata|Estudiantes de La Plata	1Ā
-Clube União Micaelense|CU Micaelense	3Ot
+Clube União Desportiva Leverense	3ǁ
+Clube União Micaelense|CU Micaelense	3Otǁ
 Club Europa de Nava	3Otă
 Clube Vasco da Gama Bermuda|Vasco Mariners	3Ot
 Club Fernando de la Mora	3tĀ
 Club Ferro Carril Oeste|Ferro Carril Oeste	2tĀ
 Club Ferrrocarril del Sud	3tĀ
-Club Français	3Ot
-Club Franciscain	3Ot
+Club Français	3Otǀ
+Club Franciscain	3Otǀ
 Club Futbol Begues	3ă
 Club Fútbol Sala Castro Urdiales	3ă
 Club Futbol Viladecavalls	3ă
@@ -1489,7 +1539,7 @@ Club Independiente Petrolero	3tĀ
 Santa Fe Corporación Deportiva|Club Independiente Santa Fe	2Ā
 Club Independiente Unificada	3Ā
 Club Industriel de Kamsar	3t
-Cif|Club Internacional de Foot-ball	3MOt
+Cif|Club Internacional de Foot-ball	3MOtǁ
 Club Irapuato|Atlético Irapuato	3t
 Club IT 8-bit	3Bu
 Club Jalisco	3t
@@ -1501,10 +1551,11 @@ Club Lemos	3Otă
 Club Leonés	3t
 Club León Premier	3t
 Club Libertad	2Ā
-Foot-Ball Club Lisbonense|Club Lisbonense	3Ot
+Foot-Ball Club Lisbonense|Club Lisbonense	3Otǁ
 Club Lleida Esportiu	2Otă
 Club Luján	3tĀ
 Club Magisterio Rural	3tĀ
+Club Malherbe caennais	3ǀ
 Club Malvín	3tĀ
 Club Marino de Luanco	3Otă
 Club Mariscal Braun	3tĀ
@@ -1532,7 +1583,7 @@ Club Olimpo de Bahía Blanca|Club Olimpo	2tĀ
 Club Olympique de Casablanca	3t
 Club Olympique de Médenine|CO Médenine	3t
 Club Olympique des Transports	3t
-Club Olympique Roubaix-Tourcoing|CO Roubaix-Tourcoing	2Ot
+Club Olympique Roubaix-Tourcoing|CO Roubaix-Tourcoing	2Otǀ
 Club Omnisport Bouaflé|CO Bouaflé	3t
 Club Omnisport De Meknès|COD Meknès	2t
 Club Oriental	3tĀ
@@ -1619,12 +1670,13 @@ Club Sport Cartaginés|C.S. Cartaginés	2t
 Club Sport Colombia	3tĀ
 Club Sport Emelec	2Ā
 Club Sport Herediano|C.S. Herediano	2t
+Club Sportif Belleysan	3ǀ
 Club Sportif Cheminots|CS cheminots	3t
 Club Sportif de Hammam-Lif|CS Hammam-Lif	2t
-Club Sportif Louhans-Cuiseaux|CS Louhans-Cuiseaux	2Ot
+Club Sportif Louhans-Cuiseaux|CS Louhans-Cuiseaux	2Otǀ
 Club Sportif Makthar	3t
 Club Sportif Multidisciplinaire Diables Noirs|Diables Noirs	2t
-Club Sportif Sedan Ardennes|CS Sedan Ardennes	2O
+Club Sportif Sedan Ardennes|CS Sedan Ardennes	2Oǀ
 Club Sporting Cristal	2Ā
 Club Sporting de Ceuta	3ă
 Club Sportivo Ameliano|Sportivo Ameliano	3tĀ
@@ -1650,14 +1702,15 @@ Club Sportivo Olimpia	3OtĂ
 Club Sportivo Palermo	3tĀ
 Club Sportivo Rivadavia	3tĀ
 Club Sportivo San Lorenzo	3tĀ
+Club Sportivo Sergipe	3ǂ
 Club Sportivo Trinidense|Sportivo Trinidense	3tĀ
 Club Sportivo Villa Ballester	3Ā
 Club Sportivo Villa Cubas	3tĀ
 Club Sportivo y Biblioteca Atenas|Sportivo y Biblioteca Atenas de Río Cuarto	3tĀ
 Club Sportiv Sporting Tecuci	3Ot
 Club Sport La Libertad	3t
-Club Sport Marítimo|C.S. Marítimo	1Ot
-Club Sport Marítimo B|C.S. Marítimo B	3Ot
+Club Sport Marítimo|C.S. Marítimo	1Otǁ
+Club Sport Marítimo B|C.S. Marítimo B	3Otǁ
 Club Sport Marítimo de Venezuela|C.S. Marítimo de La Guaira	3tĀ
 Club Sport Norte América	3tĀ
 Club Sport Patria	3tĀ
@@ -1665,7 +1718,7 @@ Club Sport Rosario|Sport Rosario	3tĀ
 Club Sport Sebaco	3t
 Club Sport Uruguay de Coronado	3t
 Club Stormers San Lorenzo	3tĀ
-Club SuS 1896 Bremen	3Ot
+Club SuS 1896 Bremen	3Otǀ
 Club The Strongest|The Strongest	2tĀ
 Club Tijuana Premier	3t
 Club Tiro Federal y Deportivo Morteros	3tĀ
@@ -1723,6 +1776,7 @@ Clupea	3N
 Clus Abbey church|Clus Abbey	3g
 Clusane	3ceł
 Cluses	3ceĮ
+Cluses-Scionzier F.C.	3ǀ
 Clusone	3ceł
 Cluster Islands|Cluster	3i
 Cluster University of Jammu	3U
@@ -1737,13 +1791,13 @@ Clydach F.C.|Clydach	3t
 Clydach	3ceİ
 Clydach Vale	3ceİ
 Clydach Wasps F.C.|Clydach Wasps	3t
+USS Clyde|Clyde	3N
 Rio Clyde|River Clyde|Clyde	1r
 Clyde Football Club|Clyde F.C.|Clyde	2Oā
 HMS Clyde|Clyde	3N
 Clyde River|Clyde	2cnrĖ
 Clyde Mountain|Clyde	3m
 Clyde	2MNcnƇƦƫƬƲ
-USS Clyde|Clyde	3N
 Clyde Bridge|Clyde	3o
 MV Clyde|Clyde	3N
 Clyde Arc	3Bo

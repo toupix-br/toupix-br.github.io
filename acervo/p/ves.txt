@@ -48,7 +48,7 @@ Vesa Laukkanen	3Eī
 Vesa Lehtoranta	3E
 Vesa Leppänen	3E
 Vesa Liikala	3E
-Vesal Shirazi	3W
+Vesal Shirazi	3Wǵ
 Vesa Luma	3m
 Vesa Mäkäläinen	3EK
 Vesa Mäkelä	3a
@@ -58,7 +58,7 @@ Vesa Mäkipää	3E
 Vesa Mars	3EF
 Vesa Martiskainen	3EF
 Vesa Mattila	3EĬ
-Vesa-Matti Loiri	2EFadgm
+Vesa-Matti Loiri	2EFadgmǳ
 Vesa Mikkola	3E
 Vesa Musto	3E
 Vesa Mustonen	3ct
@@ -103,7 +103,7 @@ Vesa Tuomi	3m
 Vesa Vainio	3E
 Vesa Vares	3ě
 Vesa Varonen	3E
-Vesa Vasara	3CEF
+Vesa Vasara	3CEFǯ
 Vesa Veijalainen	3a
 Vesa Vertio	3EK
 Vesa Vierikko	3a
@@ -115,16 +115,20 @@ Vesa Wiik	3EU
 Vesa Wimmer	3EF
 Vesa Ylinen	3EP
 Ves Balodis	3Eī
-Vescan	3m
+Vescan	3mȇ
 V. E. Schwab	3WĴ
+Vescio	3ȁ
 Vesco Bradley	3Eī
 Vesco Stesevic	3CEF
-Vesela	3mĒ
+Vescovo	3ȁ
+Vesel	3Ȅȇ
+Vesela	3mĒȇ
 Vesela Babinova	3a
 Vesela Bibina	3p
 Vesela Boncheva	3EV
 Vesela Dimitrova	3E
 Vesela Flamburari	3WĴ
+Veselák	3ȇ
 Vesela Kazakova	3ad
 Vesela Letcheva	3E
 Vesela Lyahova	3W
@@ -138,7 +142,8 @@ Vesela Strashimirova	3W
 Vesela Vasileva	3W
 Vesela Yatsinska|Wessela Jazinska	3Eī
 Vesela Zareva	3d
-Vesel Demaku	3EF
+Vesel Demaku	3EFǯ
+Veselič	3ȇ
 Veseli halychany	3m
 Veseli hribovci	3m
 Veselina	3m
@@ -148,7 +153,7 @@ Veselina Gerinska	3d
 Veselina Grigorova	3EV
 Veselina Kanaleva	3hm
 Veselina Mihalkova	3a
-Veselin Andreev	3W
+Veselin Andreev	3Wǵ
 Veselina Popova	3a
 Veselina Tsankova	3W
 Veselin Balevski	3EF
@@ -163,8 +168,8 @@ Veselin Dželetović	3W
 Veselin Dzhigov	3m
 Veselin Galabarov	3E
 Veselin Ganev	3EFg
-Veselin Gatalo	3W
-Veselin Georgiev	3EWX
+Veselin Gatalo	3Wǵ
+Veselin Georgiev	3EWXǵ
 Veselin Ĭosifov	3W
 Veselin Ivanov	3EV
 Veselin Jelušić	3CEF
@@ -192,7 +197,7 @@ Veselin Nanev	3E
 Veselin Nenov	3hm
 Veselin Đoković	3CEF
 Veselin Osikovski	3E
-Veselin Pavlov	3a
+Veselin Pavlov	3aǳ
 Veselin Penev	3EF
 Veselin Penkov	3EK
 Veselin Petkov Gerov	3EF
@@ -208,6 +213,7 @@ Veselin Sembarski	3E
 Veselin Shterev	3ES
 Veselin Shulev	3CEFg
 Veselin Simovic	3r
+Veselin Šljivančanin	3ǽ
 Veselin Staevski	3ES
 Veselin Staykov	3p
 Veselin Stoyanov	3hmĨ
@@ -231,20 +237,33 @@ Veselin Vuković	3E
 Veselin Yanevski	3EFg
 Veselin Zrilić	3EF
 Veseli planšarji	3m
-Veseljko Trivunović	3EF
+Veseljko Trivunović	3EFǯ
+Veselka	3ȇ
 Veselka Pevec	3E
+Veselko	3ȇ
 Veselko Koroman	3W
 Veselko Tenžera	3W
 Vesel Limaj	3EF
+Veselovsky	3ȇ
 Vesel Tsankov	3W
 Vesely Marek	3d
 Vesemir	3E
+Vesenjak	3ȇ
 Vesenkha	3Ğ
+Vesey	3Ȅ
 Vesey Alfred Davoren	3a
 Vesey Boyle	3E
+Vesik	3ȇ
+Vesilind	3ȇ
+Vésinier	3Ȇ
 Vesi Rarawa	3E
 Vesislav Ilchev	3EF
-Ves Jacobs	3EF
+Ves Jacobs	3EFǩ
+Veskaru	3ȇ
+Veske	3ȇ
+Veski	3ȇ
+Veskimäe	3ȇ
+Veskimägi	3ȇ
 Vesko Eschkenazy	3m
 Vesko Kountchev	3m
 Vesko Mihajlović	3CEF
@@ -252,6 +271,7 @@ Vesko Pajović	3EK
 Vesko Petkov	3EF
 Vesko Petrović	3CEF
 Vesko Zekhirev	3a
+Veskus	3ȇ
 Vesla Vetlesen	3W
 Věslav Michalik	3c
 Vesla Weaver	3W
@@ -267,8 +287,9 @@ Veslemøy Narvesen	3mĀ
 Veslemøy Nystedt Stoltenberg	3p
 Veslemøy Solberg	3am
 Vesma Baltgailis	3EX
+Vesmanis	3ȇ
 Vesmina Shikova	3EX
-Vesna Acevska	3W
+Vesna Acevska	3Wǵ
 Vesna Aleksić	3WĴ
 Vesna Andonovic	3W
 Vesna Arhar Štih	3W
@@ -302,10 +323,11 @@ Vesna Ginovska-Ilkovska	3Om
 Vesna Girardi-Jurkić	3c
 Vesna Godina	3cě
 Vesna Godler	3m
-Vesna Goldsworthy	3W
+Vesna Goldsworthy	3Wǵ
 Vesna Gorše	3W
 Vesna Horaček	3E
 Vesna Jakovljević	3W
+Vesna Janković	3Ǵ
 Vesna Jelić	3EV
 Vesna Jevnikar	3a
 Vesna Jovanović	3EV
@@ -319,7 +341,7 @@ Vesna Kljajević	3Eī
 Vesna Kljajic-Ristovic	3a
 Vesna Knežević	3p
 Vesna Krajina	3a
-Vesna Krmpotić	3W
+Vesna Krmpotić|Rabia Ünnü	3Wǵ
 Vesna Lemaić	3W
 Vesna Lubej	3a
 Vesna Mačić	3cy
@@ -333,14 +355,15 @@ Vesna Mastnak	3r
 Vesna Mihelič	3EX
 Vesna Milanović-Litre	3E
 Vesna Milek	3W
-Vesna Milivojevic	3EFj
+Vesna Milivojevic	3EFjǬ
 Vesna Milosević	3E
 Vesna Milosevic-Zdjelar	3c
 Vesna Milutin	3r
 Vesna Mitrovič	3EFgj
 Vesna Moǰsova-Čepiševska	3W
+Vesna Musić	3Ǵ
 Vesna Nešić Nedić	3W
-Vesna Parun	2WpĴ
+Vesna Parun	2WpĴǵ
 Vesna Pećanac	3a
 Vesna Perić	3W
 Vesna Pernarčič	3a
@@ -349,7 +372,7 @@ Vesna Petković	3am
 Vesna Petrushevska	3a
 Vesna Pietrzak	3E
 Vesna Pisarović	2Ē
-Vesna Pusić	2f
+Vesna Pusić	2fǽ
 Vesna Radosavljevic	3p
 Vesna Radović	3E
 Vesna Rožič	3EX
@@ -371,7 +394,7 @@ Vesna Tomajek	3E
 Vesna Tominac Matačić	3a
 Vesna Trivalić	3a
 Vesna Đukić	3E
-Vesna Veltrop	3EFj
+Vesna Veltrop	3EFjǩ
 Vesna Vidojević-Gajović	3W
 Vesna Vitanova	3EFgj
 Vesna Vozlič Košir	3r
@@ -380,21 +403,28 @@ Vesna Ždrnja	3a
 Vesna Zmijanac	3m
 Vesna Zornik	3m
 Vesna Zovko	3W
+Vesnin	3ȇ
+Vesnina	3ȇ
+Veso Golden Oke	3Ǵ
 Vespasian Apostolescu	3cy
 Vespasian Lungu	3p
+Vespasiano	3ȍ
 Vespasiano Barbosa Martins	3ĳ
 Vespasiano Bignami	3Wp
 Vespasiano da Bisticci	3W
 Vespasiano Dias	3ĳ
 Vespasiano Genuino	3s
-Vespasiano I Gonzaga	3rĝ
+Vespasiano I Gonzaga	3rĝǼ
 Vespasiano Ramos	3qw
 Vespasiano Strada	3p
+Vespásia Pola|Vespasia Polla	3ǻ
 Vespasien Robin	3cy
 Vespa Vasic	3a
-Vesper	3Wm
+Vesper	3Wmǵ
 Vesper Holly	3Q
 Vesperian Sorrow	3m
+Vespignani	3ȁ
+Vespoli	3ȁ
 Vespúcio de Abreu	3ĳ
 Vesques de Basaz	3Wm
 Vessa Hanssen	3Om
@@ -403,7 +433,7 @@ Vesselina Breskovska	3cl
 Vesselina Katsarova	3OmĨ
 Vesselin Branev	3Wd
 Vesselin Dimitrov	3ct
-Vesselin Hantchev	3W
+Vesselin Hantchev	3Wǵ
 Vesselin Kalanovski	3a
 Vesselin Stanev	3mĨ
 Vesselin Stoyanov	3W
@@ -412,27 +442,34 @@ Vesselin Vassilev	3p
 Vesselin Vesselinov	3mĀ
 VESSELS	3ms
 The Vessels	3ā
-Vessillo Bartoli	3EF
+Vessichelli	3ȁ
+Vessillo Bartoli	3EFǤ
 Vessna Perunovich	3p
 Vess Ossman	3m
 Vess Quinlan	3W
 Vessy Boneva	3m
+Vestager	3ȉ
 Vesta Kasputė	3EX
 Vestal Goodman	3m
 Vestal McIntyre	3W
 Vesta Marie Newsom	3cly
+Vestar	3ȏ
 Vestards Šimkus	32mĨ
 Dr Vesta Sarkosh Curtis|Vesta Sarkhosh Curtis	3c
 Vesta Stoudt	3c
-Vesta Tilley	3am
-Vesta Victoria	3am
-Vesta Williams	33amĀ
+Vesta Tilley	3amǳ
+Vesta Victoria	3amǳ
+Vesta Williams	33amĀǷ
+Veștea	3ȇ
 Vestee Jackson	3EĪ
+Vésteinn	3ȏ
 Vésteinn Hafsteinsson	3Eī
 Vésteinn Lúðvíksson	3W
+Vester	3Ȃ
 Vester Constantine	3EF
 Vesteri Länsimäki	3m
 Vesterinen Yhtyeineen	3m
+Vester Lee Flanagan II	3Ǵ
 Vester Marshall	3EK
 Vester Newcomb	3EĪ
 Vester Pegg	3a
@@ -442,9 +479,17 @@ Vestidhia Y. Atmaja	3cy
 Vestie Davis	3p
 Vestina Neverdauskaitė	3EFj
 Vestlandsfanden	3m
+Vestly	3ȉ
+Vestmar	3ȏ
 Vesto Melvin Slipher|Vesto Slipher	2c
+Vestralpo	3ǻ
+Vestring	3Ȃ
 Vesty Pakos	3c
 Vesuzolu Swuro	3E
 Vesvolod Tatarinov	3r
 Vesyolye Rebyata	3m
 Veszelei Károly	3W
+Veszelka	3ȇ
+Vészi	3ȇ
+Veszprémi	3ȇ
+Veszter	3ȇ

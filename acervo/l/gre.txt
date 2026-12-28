@@ -4,9 +4,9 @@ Greåker Church|Greåker	3g
 Greåker IF	3Ot
 Greasby	3ceİ
 Gréasque	3ceĮ
+Great Lake|Great|Veliko jezero	3L
 Great Island|Great	2i
 Great Falls|Great	1BCcnƇư
-Great Lake|Great|Veliko jezero	3L
 Great Bridge|Great	3o
 Great Abaco	3i
 Great Admonition|Doopsgezinde kerk, Haarlem	3g
@@ -413,16 +413,16 @@ Greek torpedo boat Pergamos|Pergamos	3N
 Greektown Casino Hotel	3ABT
 Greeley	3cnƇƧ
 Ilha Greely|Greely Island|Greely	2i
-Rio Green|Green River|Green	2r
 Ilha Verde|Green Island|Verde|Green	2i
+Montanha Green|Green Mountain|Green	3m
+Mount Green|Green	3m
+Rio Green|Green River|Green	2r
 Green Bridge|Green	2Bo
 Green River|Green	2McnrƇ
-Montanha Green|Green Mountain|Green	3m
 Green Island|Green	1ceinİƇƫ
 Green Mountain|Green	2m
 Green Lake|Green	1LcnƇƶ
 Greencastle|Green	2BcknƇƜƯ
-Mount Green|Green	3m
 Green	3cnƇƮ
 Greena	3i
 Green Acres	3cnƇƓ
@@ -442,8 +442,8 @@ FC Green Boys 77 Harlange-Tarchamps|Green Boys 77 Harlange-Tarchamps	3Ot
 Greenbriar	3cnƇƖƴ
 Green Bridge in Opole	3Bo
 Green Bridge in Plovdiv	3o
-Greenbrier River|Greenbrier	3r
 USCGC Greenbrier|Greenbrier	3N
+Greenbrier River|Greenbrier	3r
 Greenbrier	3cnƇƑƱ
 Green Buffaloes|Green Buffaloes F.C.	3t
 Green Buffaloes Ladies FC|Green Buffaloes Ladies	3t
@@ -520,9 +520,9 @@ USS Greenlet|Greenlet	3N
 Green Level	3cnƇƦ
 USS Greenling|Greenling	3N
 Green Lipari	3N
-Greenly Island|Greenly	3i
 Mount Greenly|Greenly	3m
 Lake Greenly|Greenly	3L
+Greenly Island|Greenly	3i
 Green Mamba F.C.|Green Mamba	3t
 Green McAdoo School	3u
 Green Meadows	3cnƇƬ
@@ -591,8 +591,8 @@ Greenwater River|Greenwater	3r
 Greenway Estate|Greenway	3Bu
 Greenwell Point	3cċ
 Greenwell Star F.C.|Greenwell Star	3t
-Ilha Greenwich|Greenwich Island|Greenwich	2i
 Palácio de Placentia|Greenwich Palace|Placentia|Greenwich	2Bk
+Ilha Greenwich|Greenwich Island|Greenwich	2i
 Castelo de Greenwich|Greenwich Castle|Greenwich	3Bk
 Greenwich University|Greenwich	3U
 HMS Greenwich|Greenwich	3N
@@ -601,8 +601,8 @@ USS Greenwich Bay|Greenwich Bay	3N
 Greenwich Borough F.C.|Greenwich Borough	3Ot
 Greenwich Heritage Centre	3u
 Greenwich Pizza	3M
-Greenwood Lake|Greenwood	3LcnƇƫ
 Lake Greenwood|Greenwood	3L
+Greenwood Lake|Greenwood	3LcnƇƫ
 USS Greenwood|Greenwood	3N
 Greenwood	1cnĖƇƑƟƤƯƶ
 Greenwood Meadows F.C.|Greenwood Meadows	3Otā
@@ -638,11 +638,11 @@ Gregorio Álvarez Provincial Museum|Gregorio Álvarez Provincial	3u
 Gregorio del Pilar	3acŪ
 Gregorio Méndez	3cnŜ
 Gregoriusturm	3T
+Mount Gregory|Gregory	3m
+Lake Gregory|Gregory	2L
 Gregory River|Gregory	3r
 USS Gregory|Gregory	3N
 Gregory Island|Gregory	3i
-Mount Gregory|Gregory	3m
-Lake Gregory|Gregory	2L
 Gregory University|Gregory	3U
 Gregory	3cnƇƲ
 Gregory Bald	3m
@@ -662,10 +662,10 @@ Greifensteine	3m
 Greiffenberg Castle|Greiffenberg	3k
 Universidade de Greifswald|University of Greifswald|Greifswald	2U
 Greifswald	3ceĤ
-Greifswalder FC|Greifswalder	3Ot
+Greifswalder FC|Greifswalder	3Otǀ
 Greifswalder Oie	2i
-Greifswalder SC	3Ot
-Greifswalder SV 04	3Ot
+Greifswalder SC	3Otǀ
+Greifswalder SV 04	3Otǀ
 Greig Lake|Greig	3L
 Greigs Flat Bridge over Yowaka River|Greigs Flat Bridge over Yowaka	3o
 Greig Street Bridge|Greig Street	3Bo
@@ -699,32 +699,45 @@ Gremechka	3r
 Gremersdorf	3ceĤ
 Gremiasco	3ceł
 Gremikha	3r
+Grêmio Atlético Coariense	3ǂ
+Grêmio Atlético Farroupilha	3ǃ
 Grêmio Atlético Guarany	3bt
-Grêmio Desportivo Prudente	3bt
+Grêmio Atlético Sampaio	3ǂ
+Grêmio de Esportes Maringá	3ǃ
+Grêmio Desportivo Prudente	3btǃ
 Grêmio Desportivo São-Carlense	3t
 Grêmio Esportivo Acreano	3bt
-Grêmio Esportivo Brasil	2bt
+Grêmio Esportivo Brasil	2btǃ
 Grêmio Esportivo Brasiliense	3bt
+Grêmio Esportivo Catanduvense	3ǃ
 Grêmio Esportivo Fábrica da Estrela	3bt
 Grêmio Esportivo Força e Luz	3bt
+Grêmio Esportivo Glória	3ǃ
 Grêmio Esportivo Guaçuano	3bt
 Grêmio Esportivo Inhumense	3bt
+Grêmio Esportivo Juventus	3ǃ
 Grêmio Esportivo Laranjeiras	3bt
-Grêmio Esportivo Novorizontino	3bt
+Grêmio Esportivo Mauaense	3ǃ
+Grêmio Esportivo Novorizontino	3btǃ
 Grêmio Esportivo Quintino Bocaiuva	3bt
-Grêmio Esportivo São José	3bt
-Grêmio Esportivo Sapucaiense	3bt
-Grêmio Esportivo Torrense	3bt
+Grêmio Esportivo Renner	3ǃ
+Grêmio Esportivo Sãocarlense|G.E. Sãocarlense	3ǃ
+Grêmio Esportivo São José	3btǃ
+Grêmio Esportivo Sapucaiense	3btǃ
+Grêmio Esportivo Torrense	3btǃ
+Grêmio Foot-Ball Porto Alegrense|Grêmio FBPA	1ǃ
 Grêmio F.B.P.A. Academy	3bt
-Grêmio Foot-Ball 7 de Setembro	3bt
+Grêmio Foot-Ball 7 de Setembro	3btǃ
+Grêmio Santanense|Grêmio Foot-Ball Santanense	3ǃ
 Grêmio Interlagos	3bt
 Gremio Lusitano	3t
 Grêmio Mangaratibense	3bt
-Grêmio Olímpico Mangaratiba	3bt
+Grêmio Olímpico Mangaratiba	3btǃ
 Grêmio Recreativo e Esportivo	3bt
-Grêmio Recreativo Esportivo Campo Largo	3bt
-Grêmio Recreativo Esportivo Maderit	3bt
-Grêmio Recreativo Unidos do Alvorada	3bt
+Grêmio Recreativo Esportivo Campo Largo	3btǃ
+Grêmio Recreativo Esportivo Maderit	3btǃ
+Grêmio Recreativo Serrano	3ǂ
+Grêmio Recreativo Unidos do Alvorada	3btǂ
 Gremio Sol del Este Fútbol Club	3tĀ
 Gremlin Island|Gremlin	3i
 Gremminer See	3L
@@ -781,7 +794,7 @@ Museu de Grenoble|Museum of Grenoble|Grenoble	2Bu
 Grenoble Cathedral|Grenoble	3Bg
 Universidade de Grenoble Alpes|Grenoble Alpes University|Grenoble Alpes	2U
 Grenoble Archaeological Museum|Grenoble Archaeological	3Bgu
-Grenoble Foot 38	2O
+Grenoble Foot 38	2Oǀ
 Grenoble INP|Grenoble Institute of Technology	3U
 Grenobler Brücke	3o
 Lago Grenon|Etang Grenon|Grenon	3L
@@ -790,8 +803,8 @@ Grenselosmuseet	3Bu
 Grensevatnet	3L
 Grenslandmuseum	3u
 De Zoom - Kalmthoutse Heide|Grenspark De Zoom-Kalmthoutse Heide	2BP
-HMS Grenville|Grenville	3N
 Mount Grenville|Grenville	3m
+HMS Grenville|Grenville	3N
 Grenville	3c
 Grenzaa	3r
 Grenzach-Wyhlen	3ceĤ
@@ -816,9 +829,9 @@ Gréoux-les-Bains	3ceĮ
 Greppin	3ceĤ
 Gresford	3ceİ
 Gresford Athletic F.C.|Gresford Athletic	3Otā
+USCGC Gresham|Gresham	3N
 Palácio Gresham|Gresham Palace|Gresham	2Bk
 Gresham Castle|Gresham	3Bk
-USCGC Gresham|Gresham	3N
 Gresham	3Ƈ
 Gresham Park	3cnƇƗ
 Greshicë	3ceĆ
@@ -870,7 +883,7 @@ Grevenmacher	3ce
 Greveno Castle|Greveno	3k
 Greverud Church|Greverud	3g
 Grevesmühlen	3ceĤ
-Grevesmühlener FC|Grevesmühlener	3Ot
+Grevesmühlener FC|Grevesmühlener	3Otǀ
 Grevesmühlen - Klütz railway line	3u
 Mount Greville|Greville	3m
 Museu Grévin|Musée Grévin|Grévin	2u

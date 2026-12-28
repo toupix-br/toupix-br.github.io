@@ -1,3 +1,4 @@
+Őszi	3ȇ
 Őszibarack	3m
 Oszkár Abay-Nemes	3EN
 Oszkár Ács	3m
@@ -7,7 +8,7 @@ Oszkár Asboth	3c
 Oszkár Ascher	3am
 Oszkár Balázs	3m
 Oszkár Bán	3W
-Oszkár Bárd	3W
+Oszkár Bárd	3Wǵ
 Oszkár Borovszky	3a
 Oszkár Csuvik	3E
 Oszkár Damó	3d
@@ -21,17 +22,18 @@ Oszkár Frank	3m
 Oszkár Frey	3E
 Oszkár Füredi	3r
 Oszkár Gáti	3a
-Oszkár Gellért	3W
+Oszkár Gellért	3Wǵ
 Oszkár Gerde	2E
 Oszkár Gergelyi	3W
 Oszkár Glatz	3p
-Oszkár György	3W
-Oszkár Horváth	3m
+Oszkár György	3Wǵ
+Oszkár Horváth	3mǳ
 Oszkár Jászi	3ě
 Oszkár Jordán	3E
 Oszkár Kálmán	3Om
 Oszkár Kaufmann|Oskar Kaufmann	3r
 Oszkár Keller	3cy
+Oszkár Kinter	3Ǵ
 Oszkár Knapp|Oscar Knapp	3c
 Oszkár Koref	3cy
 Oszkár Láczai-Fritz	3r
@@ -50,13 +52,15 @@ Oszkár Paulinyi	3ě
 Oszkár Raum	3c
 Oszkár Schwarcz	3m
 Oszkár Szendrő	3EF
-Oszkár Szigeti	3CEF
+Oszkár Szigeti	3CEFǭ
 Oszkár Szimán	3c
 Oszkár Szirt	3p
 Oszkár Szőllősy	3W
 Oszkár Szuhanek	3p
 Oszkár Varga	3csy
-Oszkár Vilezsál	3CEF
+Oszkár Vilezsál	3CEFǮ
 Oszkár Vojnich	3EQW
 Oszkár Winkler	3r
+Osztroluczky	3ȇ
+Oszvald	3ȇ
 Oszvald Toroczkai	3p

@@ -5,8 +5,9 @@ US Cattin	3t
 U.S. Cavalry Museum|U.S. Cavalry	3u
 USC Bassam	3t
 U.S.C. Colognese	3OtĂ
-USC Corte	3Ot
-U.S.C.C. Témouchent	3Ot
+USC Corte	3Otǀ
+U.S.C.C. Témouchent	3Otǀ
+U.S.C. de Bananier	3ǀ
 FK Ušće Novi Beograd|Ušće Novi Beograd	3Ot
 Torres Ušće|Ušće Tower	2ABT
 USC Fisher Museum of Art	3Bu
@@ -220,10 +221,11 @@ USC&GS Westdahl	3N
 USC&GS Wildcat	3N
 USC&GS Yukon	3N
 Uscha	3r
-US Changé	3Ot
-US Chantilly	3Ot
+US Changé	3Otǀ
+US Chantilly	3Otǀ
 US Chaouia	3t
-US Chauvigny	3Ot
+U.S. charnaysienne	3ǀ
+US Chauvigny	3Otǀ
 Uschazh	3r
 Uście Gorlickie	3ceŬ
 Uścimów Stary	3ceŬ
@@ -233,15 +235,15 @@ U.S. Città di Jesolo	3OtĂ
 Unione Sportiva Città di Pontedera|U.S. Città di Pontedera S.S.D.	3OtĂ
 USC Kita	3t
 US Club Soccer	3t
-USC Nouméa	3Ot
+USC Nouméa	3Otǀ
 Union Sportive de la Comoé|USCO Banfora	3t
-Union Sportive Colomiers football|US Colomiers Football	3Ot
-U.S. Compiègne Club Oise	3Ot
-Union Sportive Concarnoise|US Concarneau	2Ot
+Union Sportive Colomiers football|US Colomiers Football	3Otǀ
+U.S. Compiègne Club Oise	3Otǀ
+Union Sportive Concarnoise|US Concarneau	2Otǀ
 US Corsico	3Ă
-USC Paloma Hamburg	3Ot
+USC Paloma Hamburg	3Otǀ
 Unione Sportiva Cremonese|US Cremonese	1OĂ
-Union Sportive Créteil-Lusitanos|US Créteil-Lusitanos	2Ot
+Union Sportive Créteil-Lusitanos|US Créteil-Lusitanos	2Otǀ
 USCS Active	3N
 USCS Baltimore	3N
 USCS Bancroft	3N

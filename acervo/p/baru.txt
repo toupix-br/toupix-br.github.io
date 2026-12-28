@@ -1,6 +1,9 @@
 B. A. Rubin	3cy
 Barubora	3W
 São Baruc|Baruc	3ė
+Barucco	3ȁ
+Baruch	3ȍ
+Barucha	3Ȃ
 Baruch Agadati	3dnp
 Baruch A. Levine	3c
 Baruch Arensburg	3cě
@@ -12,12 +15,12 @@ Baruch Bendersky	3W
 Baruch ben Isaac	3W
 Baruch Ben Isaac Albalia	3f
 Baruch Ben Izhak	3m
-Baruch ben Samuel|Barukh bar Šemu’el	3W
-Baruch Berliner	3Wcm
-Baruch Blumberg|Baruch Samuel Blumberg	1cyĔě
+Baruch ben Samuel|Barukh bar Šemu’el	3Wǵ
+Baruch Berliner	3Wcmǵ
+Baruch Blumberg|Baruch Samuel Blumberg	1cyĔěǽ
 Baruch Brenner|Baruch Brener	3a
 Baruch Brody	3f
-Baruch Charney Vladeck	3W
+Baruch Charney Vladeck	3Wǵ
 Baruch Czatzkes	3W
 Baruch Czerwiec	3a
 Baruch Dienar	3d
@@ -32,8 +35,8 @@ Baruch Hager	3W
 Baruch Harold Wood	3EX
 Baruch Hassan	3EF
 Baruch Hirson	3ě
-Baruch Placzek|Baruch Jakob Placzek	3Wcy
-Baruch Jeitteles	3W
+Baruch Placzek|Baruch Jakob Placzek	3Wcyǵ
+Baruch Jeitteles	3Wǵ
 Baruch Kadari	3ap
 Baruch Karu	3W
 Baruch Kimmerling	3ě
@@ -44,7 +47,7 @@ Baruch Leib Rosowsky	3m
 Baruch Levine	3m
 Baruch Lindau	3Wct
 Baruch Lumet	3a
-Baruch Luna	3EF
+Baruch Luna	3EFǫǬ
 Baruch Maman	3CEF
 Baruch Masami	3E
 Baruch Minke	3cy
@@ -67,16 +70,18 @@ Baruch Tor-Raz	3W
 Baruch Wind	3s
 Baruch Ziv	3c
 Baruch Zuckerman	3W
-Baruc Nsue	3EF
+Baruc Nsue	3EFǦǪ
 Baruh Finkelshtein	3m
 Baruh Meshulam	3r
-Baruj Benacerraf	1cyĔ
+Baruj Benacerraf	1cyĔǽ
 Baruj Salinas	3prs
 Barukh Ben-Yehudah	3W
 Barukh Chemerinsky	3Wa
 Barukh Gofer	3W
-Barulaganye Bolofete	3EF
+Barulaganye Bolofete	3EFǪ
+Barulas	3ǻ
 Barulhista	3w
+Mulher de Barum|Barum Woman	3ǻ
 Barun Bikash Dewan	3EF
 Barun Burman	3E
 Barun Chanda	3a
@@ -84,15 +89,16 @@ Barun Das	3E
 Barun De	3Wě
 B. Arundhathi	3m
 Baruni	3m
-Barunka O'Shaughnessy	3Wa
+Barunka O'Shaughnessy	3Waǳ
 Barun Mazumder	3W
 Barun Roy	3W
-Barun Sobti	2a
+Barun Sobti|Mohit Sehgal	2aǴ
+Bárður	3ȏ
 Bárður á Lakjuni	3EFm
 Bárður á Reynatrøð	3EF
 Bárður Eyþórsson	3EK
 Bárður Háberg	3m
-Bárður Hansen	3EF
+Bárður Hansen	3EFǭ
 Bárður Ísleifsson|Bardur Isleifsson	3r
 Bárður Jákupsson	3Wp
 Bárður Kass Nielsen	3ě
@@ -101,4 +107,6 @@ Bárður Olsen	3EF
 Bárður Oskarsson	3Wp
 Bárður Reinert Poulsen	3mĀ
 Barurunteiti Kaiorake	3EF
+Barut	3ȇ
+Baruth	3Ȃ
 Baruțu T. Arghezi	3W

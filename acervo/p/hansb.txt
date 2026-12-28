@@ -8,10 +8,10 @@ Hans Bachem	3m
 Hans Bachl	3hm
 Hans Bächler	3ě
 Hans Bachmann	2acpyĝ
-Hans Backe	3CEFc
+Hans Backe	3CEFcǭ
 Hans Backenroth	3m
 Hans Backer Fürst	3Wr
-Hans Backoffen	3s
+Hans Backoffen	3sǼ
 Hans Bäckström	3c
 Hans Bacmeister	3Wm
 Hans Bär|Hans Baer	3p
@@ -21,6 +21,7 @@ Hans Baier	3s
 Hans Balatka	3hm
 Hans Baldauf	3r
 Hans Balder	3a
+Hans Baldung|Hans Baldung Grien	2Ǽ
 Hans Balk	3EN
 Hans Ballhausen	3f
 Hans Balmer	3ms
@@ -47,10 +48,10 @@ Hans Barthelmess	3p
 Hans Bartolmes	3r
 Hans Bartos	3s
 Hans Baruch	3cy
-Hans Barwenzik	3EF
+Hans Barwenzik	3EFǣ
 Hans Baschang	3ps
 Hans Basil	3Oam
-Hans Bassant	3EF
+Hans Bassant	3EFǩ
 Hans Bassermann	3m
 Hans Bässler	3Em
 Hans Bastiaan Pacejka|Hans B. Pacejka	3c
@@ -60,8 +61,8 @@ Hans Bathelt	3mħ
 Hans Battermann	3c
 Hans Batteux	3Om
 Hans Batzer	3c
-Hans Bauer	1EFWacpy
-Hans Baumann	2EWcmrěĴ
+Hans Bauer	1EFWacpyǓǣǭ
+Hans Baumann	2EWcmrěĴǵ
 Hans Baumgartner	2EWaī
 Hans Baumhauer	3p
 Hans Baur	3ams
@@ -73,7 +74,7 @@ Hans Bayerlein	3p
 Hans-Beat Bürgi	3c
 Hans Beat Wieland	3p
 Hans Becher	3p
-Hans Beck	2Ecnst
+Hans Beck	2Ecnstǽ
 Hans Becker	1EWcmy
 Hans Beckers	3Wr
 Hans Becking	3EĬ
@@ -104,7 +105,7 @@ Hans Belting	3cě
 Hans Beltz	3mĨ
 Hans Bemmann	3W
 Hans Bendel	3p
-Hans Bender	3WĔě
+Hans Bender	3WĔěǵ
 Hans Bendix	3Wcp
 Hans Bendrik	3Wa
 Hans Bendz	3Ĕ
@@ -115,16 +116,16 @@ Hans Benirschke	3ě
 Hans Benndorf	3c
 Hans Bennich	3cy
 Hans Bernoulli|Hans Benno Bernoulli	3r
-Hans Bentzon	3EF
-Hans Benzler	3EFg
+Hans Bentzon	3EFǩ
+Hans Benzler	3EFgǣ
 Hans Benzmann	3W
 Hans Berckhemer	3c
 Hans Berg	1p
 Hans Berge	3c
 Hans Bergel	3EWm
 Hans Bergen	3a
-Hans Berger	2EUchmprĔ
-Hans Berggren	3EF
+Hans Berger	2EUchmprĔǽ
+Hans Berggren	3EFǮ
 Hans Bergh	3EF
 Hans Berglund	3E
 Hans Bergman	3E
@@ -134,14 +135,14 @@ Hans Bergström	3ar
 Hans Beringer	3r
 Hans Berlage	3r
 Hans Freiherr von Berlepsch|Hans Berlepsch	3cy
-Hans Berliner	3EXc
-Hans Bermühler	3EF
+Hans Berliner	3EXcǽ
+Hans Bermühler	3EFǓǣ
 Hans Bernard	1s
 Hans Bernd Gisevius	3W
 Hans-Bernd Kamps	3EP
 Hans-Bernd Kittlaus	3Wc
 Hans-Bernd Schäfer	3ě
-Hans Berndt	3EF
+Hans Berndt	3EFǣ
 Hans Berndtson	3W
 Hans Berndtsson	3EF
 Hans Bernhard Graf von Schweinitz|Hans Bernhard Schweinitz	3W
@@ -160,7 +161,7 @@ Hans Bernitt	3W
 Hans Bernlöhr	3EU
 Hans Berry	3mĀĨ
 Hans Bertle	3p
-Hans-Bert Matoul	3CEF
+Hans-Bert Matoul	3CEFǣǮ
 Hans Bertram	2Wdmě
 Hans Bertsch	3cy
 Hans Beschorner	3ě
@@ -171,8 +172,8 @@ Hans Besser	3EXp
 Hans Best	3ps
 Hans Betcke	3p
 Hans Bethcke	3ĝ
-Hans Bethe	1c
-Hans Bethge	3W
+Hans Bethe	1cǽ
+Hans Bethge	3Wǵ
 Hans Beths	3mĀħ
 Hans Bettembourg	3E
 Hans Bettex	3r
@@ -181,7 +182,7 @@ Hans Beukes	3W
 Hans Beutler	3p
 Hans Beyeler	3EFr
 Hans Beyer	3EGc
-Hans Biallas	3EF
+Hans Biallas	3EFǣǮ
 Hans Biäsch	3cě
 Hans Bibelriether	3Wc
 Hans Bichelmeier	3ES
@@ -190,15 +191,15 @@ Hans Bielenstein	3W
 Hans Bieri	3EĬ
 Hans Bijlemans	3EN
 Hans Bijvanck	3m
-Hans Bild	3EF
+Hans Bild	3EFǣ
 Hans Bille	3a
-Hans Billekens	3EF
+Hans Billekens	3EFǩ
 Hans Billeter	3EF
 Hans Billian	3Wad
 Hans Bimler	3p
 Hans Binder	2Ĕī
 Johann Binder|Hans Binder	3ESW
-Hans Birke	3EF
+Hans Birke	3EFǣ
 Hans Bischoff	3cmyĨ
 Hans Bischoffshausen	3Wps
 Hans Biskop	3r
@@ -234,10 +235,10 @@ Hans Blokland	3ě
 Hans Bloks	3EĬ
 Hans Blom	3fě
 Hans Blomqvist	3EF
-Hans Blüher	3Wfě
+Hans Blüher	3Wfěǽ
 Hans Blum	2WhmprĀě
-Hans Blume	3EF
-Hans Blumenberg	2Wf
+Hans Blume	3EFǩ
+Hans Blumenberg	2Wfǽ
 Hans Blumenfeld	3r
 Hans Blumer	3EN
 Hans Bluntschli	3Ĕ
@@ -247,7 +248,7 @@ Hans Bøchmann Melchior	3cyě
 Hans Bock	3c
 Hans Bock der Ältere|Hans Bock	3p
 Hans Bockkom	3EĬ
-Hans Bocksberger the Elder|Hans Bocksberger I	3p
+Hans Bocksberger the Elder|Hans Bocksberger I	3pǼ
 Hans Bocksberger the Younger|Hans Bocksberger II	3p
 Hans Bode	2cmy
 Hans Bodenstedt	3W
@@ -267,7 +268,7 @@ Hans Bohn	3Wp
 Hans Bohnenkamp	3f
 Hans Bohrdt	3p
 Hans Böker	3cy
-Hans Bol	3p
+Hans Bol	3pǼ
 Hans Boland	3W
 Hans Boll	3hm
 Hans Bollandsås	3m
@@ -279,7 +280,7 @@ Hans Bolsterer	3s
 Hans Bonde	3ě
 Hans Bongard	3m
 Hans Bongardt	3W
-Hans Bongartz|Hannes Bongartz	3CEF
+Hans Bongartz|Hannes Bongartz	3CEFǣǯ
 Hans Bönnighausen	3ap
 Hans Bonte	3ě
 Hans Boom	3EĬ
@@ -293,9 +294,9 @@ Hans Boresch	3p
 Hans Borgelt	3W
 Hans Borgström	3r
 Hans-Boris Belck	3ct
-Hans Børli	3W
+Hans Børli	3Wǵ
 Hans Borlisch	3m
-Hans Bornemann	3EFp
+Hans Bornemann	3EFpǣǼ
 Hans Börner	3m
 Hans Börnsen	3Wf
 Hans Borolien	3m
@@ -305,13 +306,13 @@ Hans Börtas	3m
 Hans Borth	3cy
 Hans Bos	3cy
 Hans Böse	3E
-Hans Boskamp	3EFa
+Hans Boskamp	3EFaǜǩ
 Hans Bosse	3cě
 Hans Bosshard	3EFě
 Hans Bossink	3EF
 Hans Boswinkel	3a
 Hans Both	3p
-Hans Böttcher	2EFaps
+Hans Böttcher	2EFapsǣ
 Hans Bottermund	3m
 Hans Botwid	3r
 Hans Botzong	3E
@@ -359,7 +360,7 @@ Hans Breidbach-Bernau	3W
 Hans Breidenbach	3EF
 Hans Breider	3cy
 Hans Breinlinger	3p
-Hans Breite	3EF
+Hans Breite	3EFǣ
 Hans Breitensträter	3EUa
 Hans Breker	3ps
 Hans Bremer	3cpy
@@ -371,13 +372,14 @@ Hans Brenner	3ENa
 Hans Brennert	3Wd
 Hans Brentel	3p
 Hans Brentel der Jüngere	3m
-Hans Bres	3EF
+Hans Bres	3EFǩ
 Hans Breuer	2OcmĔ
 Hans Breymann	3r
 Hans Brian	1E
 Hans Brichzin	3W
-Hans Brink	3EF
+Hans Brink	3EFǩ
 Hans Brinkmann	3W
+Hans Briseño	3Ǵ
 Hans Brismark	3Ĕ
 Hans Brix	3Wě
 Hans Broche	3c
@@ -387,16 +389,16 @@ Hans Brockhage	3s
 Hans Brockmann	2ac
 Hans Brodersen	3ct
 Hans Brög	3Wps
-Hans Broich	3EF
+Hans Broich	3EFǣ
 Hans Broich-Wuttke	3ad
 Hans Bronkhorst	3W
 Hans Brons	3hm
 Hans Bronsart von Schellendorff	3hmĨ
 Hans Broos	3r
-Hans Brosamer	3p
+Hans Brosamer	3pǼ
 Hans Brosius	3W
 Hans Brückner	3Wam
-Hans Brüggemann	3ps
+Hans Brüggemann	3psǼ
 Hans Brugger	3W
 Hans Brugman	3E
 Hans Brugmans	3E
@@ -404,7 +406,7 @@ Hans Brühlmann	3p
 Hans Brun	3am
 Hans Bründler	3EG
 Hans Brüning	3a
-Hans Brunke	3EF
+Hans Brunke	3EFǣǭ
 Hans Brun Larsen	3C
 Hans Brunnberg	3r
 Hans Brunner	3Wp
@@ -425,7 +427,7 @@ Hans Buchgschwenter	3s
 Hans Buchheim	3ě
 Hans Buchheit|Johann Buchheit	3Eī
 Hans Büchi	3EU
-Hans Buchner|Hans Ernst August Buchner	2cmpyĔ
+Hans Buchner|Hans Ernst August Buchner	2cmpyĔǼ
 Hans Buchwald	3r
 Hans Buck|Hans Gabriel Nissen Buck	3Ĕ
 Hans Bucka	3c
@@ -434,7 +436,7 @@ Hans Budal	3s
 Hans Budde	3r
 Hans Bühler	3Es
 Hans Bühlmann	3ct
-Hans Bührer	3EF
+Hans Bührer	3EFǣ
 Hans Buiting	3E
 Hans Bull	3W
 Hans Bull Brodtkorb	3W
@@ -449,7 +451,7 @@ Hans Burger	3W
 Hans Bürger-Prinz	3Ĕ
 Hans Burggraf	3Ĕ
 Hans Burghart	3Ĕ
-Hans Burgkmair|Hans Burgkmair the Elder	2ps
+Hans Burgkmair|Hans Burgkmair the Elder	2psǼ
 Hans, the younger Burgkmair|Hans Burgkmair the Younger	3p
 Hans Bürgl	3cy
 Hans Burkhard	3EĬ
@@ -464,7 +466,7 @@ Hans Burzlaff	3c
 Hans Busch	2chmr
 Hans Buschor	3d
 Hans Busek	3EX
-Hans Busk	3W
+Hans Busk	3Wǵ
 Hans Buß	3r
 Hans Bussard	3Oam
 Hans Busse	3p
@@ -474,5 +476,5 @@ Hans Bütikofer	3EN
 Hans Bütow	3W
 Hans Buxbaum	3W
 Hans Buys	3p
-Hans Buzek	3EF
+Hans Buzek	3EFǮ
 Hans Byberg	3E

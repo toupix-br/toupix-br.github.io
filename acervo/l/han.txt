@@ -36,7 +36,7 @@ Hanarijima	3i
 Hanasaari	3i
 Hanaskog	3ceŶ
 Hanatori Ōtsuka Art Museum|Hanatori Ōtsuka Art	3u
-FC Hanau 93|Hanau 93	3Ot
+FC Hanau 93|Hanau 93	3Otǀ
 Hanau am Main	3ce
 Ilha Hanau-ir|Hanau-ir	3I
 Hanawa	3acń
@@ -299,15 +299,15 @@ Hanlyo University|Hanlyo	3U
 Hanmer River|Hanmer	3r
 Hanmin University|Hanmin	3U
 Hann River|Hann	3r
-Hanna Lake|Hanna	3L
 USS Hanna|Hanna	3N
+Hanna Lake|Hanna	3L
 Hanna	3cnĖ
 Hannabadsjön	3L
 Hanna City	3cnƇƛ
 Hannaford Bros. Co.	3M
+USS Hannah|Hannah	3N
 Hannah Island|Hannah	3i
 Hannah Peak|Hannah	3m
-USS Hannah|Hannah	3N
 Hannah Bridge|Hannah	3o
 Hannah	3N
 Hannah Arendtbrug	3o
@@ -326,10 +326,10 @@ Hanneke Wrome	3N
 Hannemahuis	3Bu
 Hanne Marie	3N
 Hannersdorf	3ceĊ
+USS Hannibal|Hannibal	3N
 HMS Hannibal|Hannibal	2N
 Hannibal Bridge|Hannibal	3Bo
 Hannibal	2ABTcnƇ
-USS Hannibal|Hannibal	3N
 Hannibal-LaGrange University|Hannibal-LaGrange	3U
 Hannie Schaft Bridge|Hannie Schaft	3o
 Hannington Bridge|Hannington	3o
@@ -342,7 +342,7 @@ Hannover 96	1O
 Hannover 96 II	3t
 Hannover landfill	3m
 Hannover Medical School	3U
-Hannoverscher SC	3Ot
+Hannoverscher SC	3Otǀ
 Hannoversches Strassenbahn Museum|Hannoversches Strassenbahn	3Bu
 Hannoversch Münden	3ceĤ
 Hanns Eisler Music School Berlin|Hochschule für Musik Hanns Eisler Berlin	2U
@@ -367,10 +367,10 @@ Hanoi University of Mining and Geology	3U
 Hanoi University of Pharmacy	3U
 Hanönü	3acƃ
 Hånosi	3m
+USS Hanover|Hanover	3N
 Universidade de Hanover|Leibniz University Hannover|Hanover	2U
 Hanover Island|Hanover	2i
 Mount Hanover|Hanover	3m
-USS Hanover|Hanover	3N
 Hanover F.C.|Hanover	3Ot
 Hanover	1NnĖƇƜƣƨƬƴ
 Hanover Archipelago	3i
@@ -389,7 +389,7 @@ Han River Bridge|Han River	3Bo
 Han River	3r
 SS Hansa|Hansa	3N
 Hansa	3N
-SC Hansa 1898 Bremen|Hansa 1898 Bremen	3Ot
+SC Hansa 1898 Bremen|Hansa 1898 Bremen	3Otǀ
 MV Hansa Brandenburg|Hansa Brandenburg	3N
 Hansabrücke	3o
 Hansa Carrier	3N
@@ -397,7 +397,7 @@ Hansaline	3N
 Hans Anders	3M
 Hansando	3i
 Han Sang Soo Embroidery Museum|Han Sang Soo Embroidery	3Bu
-FC Hansa Rostock|Hansa Rostock	3O
+FC Hansa Rostock|Hansa Rostock	3Oǀ
 Hansa Rostock II	3t
 Rio Hânsaru|Hânsaru River|Hânsaru	3r
 Hansasilta	3o
@@ -445,9 +445,9 @@ Hans Kloss Museum in Katowice	3Bu
 Hanslope	3ceİ
 Hans-Ludwig-Turm	3T
 Hansnes	3ceŤ
+USS Hanson|Hanson	3N
 Hanson Peak|Hanson	3m
 Mount Hanson|Hanson	3m
-USS Hanson|Hanson	3N
 Hanson Island|Hanson	3i
 Hanson	3cnƇƠ
 Formação Hanson|Hanson Formation	3m

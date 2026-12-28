@@ -13556,6 +13556,41 @@ mu_divas_l_l
 >e Alanis Morissette; Alicia Keys
 mu_divas_l_a
 >e Alicia Keys; Alanis Morissette
+# ---- 28/12: revisão da semana, respostas comuns que faltavam nas perguntas novas
+mx_jogador_frances
++m Just Fontaine|Fontaine
+mx_jogador_africano
++r Yassine Bounou|Bounou|Bono
+mx_jogador_uruguaio
++r Guillermo Varela|Varela
++e Carlos Sánchez
+mx_zagueiro_famoso
++r David Alaba|Alaba
++e Vitor Reis
+mx_youtuber_gringo
++m Sketch
+mx_lider_mundial_atual
++r Justin Trudeau|Trudeau; Gustavo Petro|Petro; Gabriel Boric|Boric; Claudia Sheinbaum|Sheinbaum
++e Sanae Takaichi|Takaichi; José Antonio Kast|Kast
+mx_sobrenome_italiano
++r Basso
++e Bortolotto
+mx_nome_japones
++r Kazuo
+mx_personagem_dreamworks
++r Chefinho|O Poderoso Chefinho
++e Lorde Shen|Shen
+mx_personagem_animacao_adulta
++r Joe Swanson|Joe
++e Charlie Morningstar
+mx_musica_gospel_br
++r Quem É Esse
++e Caminho no Deserto
+mx_filme_animacao_outros
++r Demon Slayer: Castelo Infinito|Demon Slayer Castelo Infinito
+mx_jogador_br_outros
++r Santos
++e Rossi; Charles
 `;
 BANCO_CARGA.etapa(function* varredura(){   // 23/12: era (function(){ ... })(); virou etapa pra não travar a tela (ver js/perguntas.js)
   const nkC = BANCO_CARGA.chaves || new Map(), nk = s => { s = String(s); let r = nkC.get(s); if (r === undefined) { r = s.toLowerCase().replace(/\+\+/g, "pp").replace(/#/g, "sharp"); if (/[^\x00-\x7f]/.test(r)) r = r.normalize("NFD").replace(/[̀-ͯ]/g, ""); if (r.indexOf("(") >= 0) r = r.replace(/\(.*?\)/g, ""); r = r.replace(/[^a-z0-9]/g, ""); nkC.set(s, r); } return r; };

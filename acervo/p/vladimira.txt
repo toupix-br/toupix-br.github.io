@@ -3,11 +3,11 @@ Vladimir Abashev	3a
 Vladimir Abayev	3ě
 Vladimir Abazarov	3Qc
 Vladimir Abazopulo	3a
-Vladimir Abitov	3W
+Vladimir Abitov	3Wǵ
 Vladimir Abramyan|Vladimir Abrahamyan	3p
-Vladimir Abrahamyan	3W
+Vladimir Abrahamyan	3Wǵ
 Vladimir Abramov	2EF
-Vladimir Abramovich	3W
+Vladimir Abramovich	3Wǵ
 Vladimir Abramovich Gurevich	3m
 Vladimir Abramovich Rokhlin	3ct
 Vladimira Bratuž	3rs
@@ -27,7 +27,7 @@ Vladimíra Danišková	3EK
 Vladimir Adaryukov	3Wc
 Vladimir Aden	3c
 Vladimir Fyodorovich Adlerberg|Vladimir Adlerberg	3ĝ
-Vladimir Admoni	3W
+Vladimir Admoni	3Wǵ
 Vladimir Adoratsky	3fě
 Vladimir Advigov	3EF
 Vladimíra Dvořáková	3W
@@ -35,7 +35,7 @@ Vladimir Adzhamov	3n
 Vladimir Afanasiev	3ct
 Vladimir Afanasyev	2CEFacrī
 Vladimir Afanasyevich Fateyev	3p
-Vladimir A. Obruchev|Vladimir Afanasyevich Obruchev	2QWcyĴ
+Vladimir A. Obruchev|Vladimir Afanasyevich Obruchev	2QWcyĴǽ
 Vladimir Afonin	3E
 Vladimir Afonsky	3CEF
 Vladimíra Fridrichová Kunešová	3p
@@ -43,14 +43,14 @@ Vladimir Afromeev	3EX
 Vladimir Aga	3CEF
 Vladimir Agabekov	3c
 Vladimir Agafonov	3EXcy
-Vladimir Agapov	3CEF
-Vladimir Agatov	3W
+Vladimir Agapov	3CEFǮ
+Vladimir Agatov	3Wǵ
 Vladimir Ageev	3p
 Vladimir Agenosov	3c
 Vladimir Ageyev	3W
 Vladimir Ageyevets	3c
 Vladimir Aggeenko	3cy
-Vladimir Agievich	3W
+Vladimir Agievich	3Wǵ
 Vladimir Agishev	3E
 Vladimir Agopov	3m
 Vladimir Agrba	3W
@@ -75,12 +75,12 @@ Vladimíra Krásová	3E
 Vladimir Aksyonov	2EFsĕ
 Vladimir Aladinsky	3ĝ
 Vladimir Alatortsev	3EX
-Vladimir Alatyrtsev	3W
+Vladimir Alatyrtsev	3Wǵ
 Vladimir Aleksandrovich Albitzky|Vladimir Albitsky	2c
 Vladimir Albrecht	3Wct
 Vladimir Albu	3d
 Vladimir Alekno	2EV
-Vladimir Aleksandrov	1EFWcmty
+Vladimir Aleksandrov	1EFWcmtyǵ
 Vladimir Amfiteatrov-Kadashev|Vladimir Aleksandrovič Amfiteatrov-Kadašev	3W
 Vladimir Aleksandrovič Aprodov	3c
 Vladimir Barykin|Vladimir Aleksandrovič Barykin	3cyĔ
@@ -151,10 +151,10 @@ Vladimir A. Lukhtanov	3cy
 Vladimir Alumäe	3m
 Vladimir Alyakrinsky	3CEF
 Vladimir Alyokhin	3c
-Vladimir Alyoshin	2CEFcyě
+Vladimir Alyoshin	2CEFcyěǬ
 Vladimir A. Maklakov	3mē
 Vladimir Amalitsky	3cy
-Vladimir Ambros	3EFhm
+Vladimir Ambros	3EFhmǮ
 Vladimir Ambrosyev	3Eī
 Vladimír Ambroz	3r
 Vladimir Amekin	3ct
@@ -217,8 +217,8 @@ Vladimir Antmanis	3Eī
 Vladimir Antokhin	3r
 Vladimir Antonik	3a
 Vladimír Antonín	1cy
-Vladimir Antonov	2CEFWr
 Wladimir Iwanowitsch Antonow|Vladimir Antonov	3a
+Vladimir Antonov	2CEFWr
 Vladimir Antonovič Pavlenko	3c
 Vladimir Antonovič Uljanickij	3c
 Vladimir Antoshin	3EX
@@ -242,14 +242,14 @@ Vladimir Arenev	3W
 Vladimir Argun	3EF
 Vladimir Arhipov	3E
 Vladimir Arinin	3W
-Vladimir Aristov	3Wct
+Vladimir Aristov	3Wctǵ
 Vladimir Arkadiev|Vladimir Arkadev	3c
 Vladimir Arkhangelsky	3W
 Vladimir Arkhipov	2EWpĴ
 Vladimir Arlazarov	3c
 Vladimir Arnautov	3c
 Vladimir Arnautović	3EK
-Vladimir Arnold	1ctě
+Vladimir Arnold	1ctěǽ
 Vladimir Arnoldi	3cy
 Vladimir Aronin	3p
 Vladimir Arro	3WĴ
@@ -270,7 +270,7 @@ Vladimir Artyushin	3E
 Vladimir Arzamaskov	3EK
 Vladimir Arzumanyan	2m
 Vladimiras Baltrušaitis	3n
-Vladimiras Beresniovas	3W
+Vladimiras Beresniovas	3Wǵ
 Vladimiras Buzmakovas	3EF
 Vladimiras Dubeneckis	3pr
 Vladimiras Dubikaitis	3c
@@ -317,7 +317,7 @@ Vladimir Avdashevich Kalamanov	3ě
 Vladimir Avdeev	3cy
 Vladimir Avdeyev	3W
 Vladimir Avenian	3c
-Vladimir Avilov	3EF
+Vladimir Avilov	3EFǭǯ
 Vladimir Avlas	3p
 Vladimir Avralev	3m
 Vladimir Avramov	3m

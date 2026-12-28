@@ -95,7 +95,7 @@ FK 11 Oktomvri|11 Oktomvri	3Ot
 11 Times Square	3ABT
 1200 Travis	3ABT
 Washington Mutual Tower|1201 Third Avenue	2ABT
-1207 Antalya Women Football	3t
+1207 Antalya Women Football	3tǁ
 120 Collins Street	2ABT
 120 End Street	3AT
 120 North LaSalle	3ABT
@@ -133,7 +133,7 @@ FC 13 Sofia|13 Sofia	3Ot
 140 St Georges Terrace	3ABT
 1450 Brickell	3ABT
 145th Street Bridge|145th Street	3Bo
-1461 Trabzon	3t
+1461 Trabzon	3tǁ
 14 Henrietta Street	3Bu
 FK 14. Oktobar|14. Oktobar	3Ot
 1-4 Smolenskie Bridges	3o
@@ -208,14 +208,14 @@ Igreja Batista da 16th Street|16th Street Baptist Church|Batista da 16th Street|
 18th Newtownabbey Old Boys F.C.|18th Newtownabbey Old Boys	3Ot
 1900 K Street	3ABT
 SC 1900 Magdeburg|1900 Magdeburg	3t
-SC 1903 Weimar|1903 Weimar	3Ot
+SC 1903 Weimar|1903 Weimar	3Otǀ
 190 South LaSalle Street	3ABT
 1912–1913 War Museum|1912–1913 War	3Bu
 Ponte Çanakkale 1915|1915 Çanakkale Bridge|Çanakkale 1915|1915 Çanakkale	1Bo
 191 North Wacker	3ABT
 1920 Battle of Warsaw Museum|1920 Battle of Warsaw	3u
 192 Museum	3u
-1930 Bafraspor	3t
+1930 Bafraspor	3tǁ
 1940 Air Terminal Museum|1940 Air Terminal	3u
 1941 Historical Aircraft Group Museum|1941 Historical Aircraft Group	3u
 1944 Hürtgen Forest Museum|Museum Hürtgenwald 1944 und im Frieden|1944 Hürtgen Forest	3Bu
@@ -229,9 +229,9 @@ Estádio 19 de Maio de Ancara|Ankara 19 Mayıs Stadium|19 de Maio de Ancara|Anka
 19 Eylül Stadium|19 Eylül	3E
 19th Century Tartu Citizen's Home Museum|19th Century Tartu Citizen's Home	3Bu
 19th Street Bridge|19th Street	3Bo
-1. Bockenheimer FC 1899	3Ot
+1. Bockenheimer FC 1899	3Otǀ
 One California Plaza|1 Cal Plaza	3ABT
-1. CfR Pforzheim	3Ot
+1. CfR Pforzheim	3Otǀ
 1 Decembrie	3ceŰ
 1 Decembrie 1918 University, Alba Iulia	3U
 1 Denison Street	3ABT
@@ -240,73 +240,77 @@ One California Plaza|1 Cal Plaza	3ABT
 1e Kanaalsbrug	3o
 1 Elizabeth	3ABT
 1 Eylül Stadium|1 Eylül	3E
-1. FC 08 Birkenfeld	3Ot
-1. FC Aschersleben	3Ot
-1. FC Bad Kötzting	3Ot
-1. FC Bamberg	3Ot
-1. FC Bayreuth	3Ot
-1. FC Bocholt	3Ot
+1. FC 08 Birkenfeld	3Otǀ
+1. FC Aschersleben	3Otǀ
+1. FC Bad Kötzting	3Otǀ
+1. FC Bamberg	3Otǀ
+1. FC Bayreuth	3Otǀ
+1. FC Bocholt	3Otǀ
 1. FC Breslau	3t
 1.FC Brno|FC Zbrojovka Brno|Zbrojovka Brno	2O
-1. FC Burg	3Ot
-1. FC Düren	3Ot
-1. FC Eschborn	3Ot
-Frankfurter FC Viktoria|1. FC Frankfurt	2Ot
-1. FC Gera 03	3Ot
-1. FC Germania 08 Ober-Roden	3Ot
-1. FC Gievenbeck	3Ot
-1. FC Haßfurt	3Ot
-1. Fußballclub Heidenheim 1846|1. FC Heidenheim 1846	1O
-1. FC Herzogenaurach	3Ot
-1. FC Kaan-Marienborn	3Ot
-1. FC Kaiserslautern	1Ot
+1. FC Burg	3Otǀ
+1. FC Düren	3Otǀ
+1. FC Eschborn	3Otǀ
+Frankfurter FC Viktoria|1. FC Frankfurt	2Otǀ
+1. FC Gera 03	3Otǀ
+1. FC Germania 08 Ober-Roden	3Otǀ
+1. FC Gievenbeck	3Otǀ
+1. FC Haßfurt	3Otǀ
+1. Fußballclub Heidenheim 1846|1. FC Heidenheim 1846	1Oǀ
+1. FC Hersbruck	3ǀ
+1. FC Herzogenaurach	3Otǀ
+1. FC Kaan-Marienborn	3Otǀ
+1. FC Kaiserslautern	1Otǀ
 1. FC Kaiserslautern II	3t
 1. FC Katowice	3t
 1. FC Kattowitz	3Ot
-1. FC Kleve	3Ot
-1. Fußball-Club Köln 01/07|1. FC Köln	1O
-1. FC Köln II	3Ot
+1. FC Kirchheim	3ǀ
+1. FC Kleve	3Otǀ
+1. Fußball-Club Köln 01/07|1. FC Köln	1Oǀ
+1. FC Köln II	3Otǀ
+1. FC Köppelsdorf 1910	3ǀ
 1. FC Košice	3O
-1. FC Lichtenfels	3Ot
-1. FC Lok Stendal	3Ot
-1. FC Lübars	3Ot
-1. Fußball-Club Magdeburg|1. FC Magdeburg	1O
-1. FC Mülheim	3Ot
-1. FC Neubrandenburg 04	3Ot
-1. FC Neukölln	3Ot
-1. Fußballverein Normannia Schwäbisch Gmünd e.V.|1. FC Normannia Gmünd	3Ot
-1. FC Nürnberg	1Ot
+1. FC Lichtenfels	3Otǀ
+1. FC Lok Stendal	3Otǀ
+1. FC Lübars	3Otǀ
+1. Fußball-Club Magdeburg|1. FC Magdeburg	1Oǀ
+1. FC Mülheim	3Otǀ
+1. FC Neubrandenburg 04	3Otǀ
+1. FC Neukölln	3Otǀ
+1. Fußballverein Normannia Schwäbisch Gmünd e.V.|1. FC Normannia Gmünd	3Otǀ
+1. FC Nürnberg	1Otǀ
 1. FC Nürnberg Club Museum|1. FC Nürnberg Club	3u
 1. FC Nürnberg II	3t
-1. FC Pforzheim	3Ot
-1. FC Phönix Lübeck	3Ot
-1. FC Recklinghausen	3Ot
-1. Fußball-Club Saarbrücken|1. FC Saarbrücken	2O
+1. FC Pforzheim	3Otǀ
+1. FC Phönix Lübeck	3Otǀ
+1. FC Pressig	3ǀ
+1. FC Recklinghausen	3Otǀ
+1. Fußball-Club Saarbrücken|1. FC Saarbrücken	2Oǀ
 1. FC Saarbrücken II	3t
-1. FC Sand	3Ot
-1. FC Schwalmstadt	3Ot
-1. FC Schwandorf	3Ot
+1. FC Sand	3Otǀ
+1. FC Schwalmstadt	3Otǀ
+1. FC Schwandorf	3Otǀ
 1. FC Slovácko	2O
-1. FC Sonthofen	3Ot
+1. FC Sonthofen	3Otǀ
 1. FC Tatran Prešov	2O
-1. FC Trogen	3Ot
-1. FC Union Berlin	1Ot
-1. FC Union Berlin II	3Ot
-1. FC Union Solingen	3Ot
-1. FC Viktoria 07 Kelsterbach	3Ot
+1. FC Trogen	3Otǀ
+1. FC Union Berlin	1Otǀ
+1. FC Union Berlin II	3Otǀ
+1. FC Union Solingen	3Otǀ
+1. FC Viktoria 07 Kelsterbach	3Otǀ
 1. FC Vöcklabruck	3Ot
-1. FC Wilmersdorf	3Ot
-1. FC Wülfrath	3Ot
-1. FC Zeitz	3Ot
+1. FC Wilmersdorf	3Otǀ
+1. FC Wülfrath	3Otǀ
+1. FC Zeitz	3Otǀ
 1. FFC 08 Niederkirchen	3t
 1. FFC Frankfurt	3t
 1. FFC Turbine Potsdam	2t
 1. FFV Erfurt	3t
 1. FK Příbram|FK Příbram|Příbram	2O
-VfL Köln 99|1. FSV Köln 1899	3Ot
-1. Fußball- und Sportverein Mainz 05|1. FSV Mainz 05	1O
+VfL Köln 99|1. FSV Köln 1899	3Otǀ
+1. Fußball- und Sportverein Mainz 05|1. FSV Mainz 05	1Oǀ
 1. FSV Mainz 05 II	3t
-1. Göppinger SV	3Ot
+1. Göppinger SV	3Otǀ
 1. HFK Olomouc	3Ot
 1-India Family Mart	3M
 1 Island	3i
@@ -316,15 +320,16 @@ VfL Köln 99|1. FSV Köln 1899	3Ot
 1 Lincoln Plaza	3ABT
 1 Merchant Square	3ABT
 1 Miedziana Street in Wojcieszów	3k
-1. Münchner FC 1896	3Ot
+1. Münchner FC 1896	3Otǀ
 1 Nankiera Square, Wrocław	3k
 One New York Plaza|1 New York Plaza	2ABT
 1 O'Connell Street	3ABT
 1 Partyzantów Street in Pionki	3u
 1 QPS Tower	3AT
 1ra. Sección de Izapa	3cnŜ
-1. Rödelheimer FC 02	3Ot
+1. Rödelheimer FC 02	3Otǀ
 1. Salzburger Sportklub 1919	3Ot
+1. SC 1900 Zerbst	3ǀ
 1. SC Znojmo	3Ot
 1. Simmeringer SC	3Ot
 SK Prostějov|1. SK Prostějov|Prostějov	3Ot

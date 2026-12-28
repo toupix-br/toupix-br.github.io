@@ -20,7 +20,7 @@ OCBC Centre	3ABT
 OC Blues Strikers FC|OC Blues Strikers	3t
 Olympic Club de Bukavu Dawa|OC Bukavu Dawa	3t
 Occagno	3ceł
-OC Châteaudun	3Ot
+OC Châteaudun	3Otǀ
 Occhieppo Inferiore	3ceł
 Occhieppo Superiore	3ceł
 Occhiobello	3ceł
@@ -36,9 +36,9 @@ Rio Occoquan|Occoquan River|Occoquan	3r
 Occoquan	3cnƇƴ
 Occupation Museum|Occupation	3Bu
 Occupy Democrats	3M
+French ironclad Océan|Océan	3N
 HMS Ocean|Ocean	2N
 Océan	2N
-French ironclad Océan|Océan	3N
 SS Oceana|Oceana	3N
 Oceana	3NcnƇ
 Ocean Acres	3cnƇ
@@ -69,8 +69,8 @@ Ocean Heights 1|Ocean Heights	2ABT
 Ocean Heights 2|DAMAC Heights	2ABT
 MV Oceania|Oceania	3N
 RMS Oceanic|Oceanic	2N
-Oceanic	3N
 IMO 5260679|Oceanic	3N
+Oceanic	3N
 Oceanic 2000	3ABT
 Ilhas oceânicas do Brasil|oceânicas do Brasil	3I
 Oceanic Discoverer	3N

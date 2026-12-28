@@ -9,9 +9,9 @@ Coode Island|Coode	3i
 Cooerwull railway footbridge	3o
 Lake Coogee|Coogee	3L
 HMAS Coogee|Coogee	3N
-Ilhas Cook|Cook Islands|Cook	1i
-Ilha Cook|Cook Island|Cook	2i
 USS Cook|Cook	3N
+Ilha Cook|Cook Island|Cook	2i
+Ilhas Cook|Cook Islands|Cook	1i
 Cook Island|Cook	2i
 Cook Peak|Cook	3m
 HMAS Cook|Cook	3N
@@ -19,8 +19,8 @@ HMS Cook|Cook	3N
 Cookbook Museum|Cookbook	3u
 Cook County Administration Building	3ABT
 Cook County History Museum|Cook County History	3u
-Cooke Peak|Cooke	3m
 Mount Cooke|Cooke	3m
+Cooke Peak|Cooke	3m
 HMS Cooke|Cooke	3N
 Cooke Crags	3m
 Cookeville	3cnƇ
@@ -107,12 +107,12 @@ Coop byggmix	3M
 Coop Centro Italia	3M
 Coop Cooperative|Coop Genossenschaft	2M
 Coop Danmark	3M
-Cooper Island|Cooper	3i
 USS Cooper|Cooper	3N
-Cooper River|Cooper	3r
-Mount Cooper|Cooper	2m
-Cooper Mountain|Cooper	3m
 Tanoeiro|Cooper	3M
+Mount Cooper|Cooper	2m
+Cooper Island|Cooper	3i
+Cooper River|Cooper	3r
+Cooper Mountain|Cooper	3m
 Cooper Bridge|Cooper	3Bo
 Cooper	3cnƇƲ
 Cooperage Ground	3E

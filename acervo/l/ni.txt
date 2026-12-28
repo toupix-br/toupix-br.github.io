@@ -1,8 +1,8 @@
 Niafunké	3cfŗ
-Rio Niágara|Niagara River|Niágara	1r
-Niagara University|Niagara	3U
 RMS Niagara|Niagara	3N
 USS Niagara|Niagara	2N
+Rio Niágara|Niagara River|Niágara	1r
+Niagara University|Niagara	3U
 Niagara Peak|Niagara	3m
 Niagara Falls|Niagara	2Ƈ
 Niagara	2NcnƇƶ
@@ -106,9 +106,9 @@ Nichlaul	3acĿ
 Nichlava	3r
 Nichlavka	3r
 Nichma	3r
-Palácio Nikolayevsky|Nicholas Palace|Nikolayevsky|Nicholas	3Bk
-USS Nicholas|Nicholas	2N
 Mount Nicholas|Nicholas	3m
+USS Nicholas|Nicholas	2N
+Palácio Nikolayevsky|Nicholas Palace|Nikolayevsky|Nicholas	3Bk
 Nicholas Church|Nicholas	3g
 Nicholas	3N
 Nicholas Chain Bridge|Nicholas Chain	3Bo
@@ -125,9 +125,9 @@ Nicholls State University|Nicholls State	3U
 Mount Nichols|Nichols	3m
 Nichols Bridgeway	3Bo
 Nichols Hills	3cnƇƭ
+Mount Nicholson|Nicholson	3m
 USS Nicholson|Nicholson	2N
 Nicholson Island|Nicholson	2i
-Mount Nicholson|Nicholson	3m
 Nicholson River|Nicholson	3r
 Nicholson Peak|Nicholson	3m
 Nicholson Museum|Nicholson	3Bu
@@ -200,8 +200,8 @@ Lac Nicolet|Nicolet	3L
 Nicolet	3cnĖ
 Nicolet Area Technical College	3U
 Lago Nicoletti|Nicoletti	3L
-Nicollet Island|Nicollet	3i
 USS Nicollet|Nicollet	3N
+Nicollet Island|Nicollet	3i
 Nicollet	3cnƇƣ
 Nicolle Tower	3T
 Nicoll Scrub National Park|Nicoll Scrub	3BP
@@ -226,7 +226,7 @@ Nicotera	3ceł
 Nico United	3t
 Nicoya	3c
 Nicşeni	3ceŰ
-Nictheroyense Football Club	3bt
+Nictheroyense Football Club	3btǃ
 Niculești	3ceŰ
 Niculiţel	3ceŰ
 Rio Nida|Nida	2r
@@ -563,11 +563,12 @@ Nigardsbrevatnet	3L
 Lake Nigat|Nigat	3L
 Nigawa-Yurino-chō Landslide Museum|Nigawa-Yurino-chō Landslide	3u
 Niğde Castle|Niğde	3k
-Niğde Anadolu FK	3t
+Niğde Anadolu FK	3tǁ
 Niğde Archaeological Museum|Niğde Archaeological	3Bu
 Niğde Clock Tower	3T
 Niğde Gazozu	3M
 Niğde Ömer Halisdemir University|Niğde Ömer Halisdemir	3U
+Niğdespor	3ǁ
 Lago Nigeen|Nigeen Lake|Nigeen	3L
 Nigehörn	2i
 Nigei Island|Nigei	3i
@@ -712,8 +713,8 @@ Nijmegen	3ce
 Nijmegen railway bridge|Nijmegen railway	3Bo
 Nijnsel	3ceţ
 nijntje museum|nijntje	3u
-Castelo de Nijō|Nijō Castle|Nijō	2B
 Mount Nijō|Nijō	3m
+Castelo de Nijō|Nijō Castle|Nijō	2B
 Nijō Palace|Nijō	3Bk
 Nijōzan Castle|Nijōzan	3k
 Nijūbashi	3Bo
@@ -886,8 +887,8 @@ HMS Nile|Nile	3N
 Nile Breweries FC|Nile Breweries	3t
 Nilech	3r
 Nile City Towers	3ABT
-Niles Island|Niles	3i
 Mount Niles|Niles	3m
+Niles Island|Niles	3i
 Niles	2cnƇƢ
 Niles Depot Museum|Niles Depot	3u
 Nīlēshwar	3acĿ
@@ -916,13 +917,14 @@ Nilla Wafers	3M
 Cataratas do Nilo Azul|Blue Nile Falls|Nilo Azul|Blue Nile	2BC
 Nīlokheri	3acĿ
 Nilombot	3acŪ
+Nilópolis Futebol Clube	3ǃ
 Nilpena Ediacara National Park|Nilpena Ediacara	3BP
 Mount Nils|Nils	3m
 Nils Aas Kunstverksted	3u
 MS Nils Dacke|Nils Dacke	3N
 Nilsebuvatnet	3L
-Nilsen Island|Nilsen	3i
 Mount Nilsen|Nilsen	3m
+Nilsen Island|Nilsen	3i
 Nilsen Peak|Nilsen	3m
 Nils Holgersson	2N
 Nilsiä Church|Nilsiä	3g
@@ -934,7 +936,7 @@ Niltepec	3cnŜ
 Estádio Nilton Santos|Estádio Olímpico Nilton Santos|Nilton Santos|Olímpico Nilton Santos	2E
 Rio Nilüfer|Nilüfer Brook|Nilüfer	3r
 Nilüfer	3ac
-Nilüfer Belediyespor	3t
+Nilüfer Belediyespor	3tǁ
 Nilufer Hatun	3N
 Nilvange	3ceĮ
 Nilydz	3r
@@ -961,7 +963,7 @@ Nimenga	2r
 Nimerich	3m
 Catedral de Nimes|Nîmes Cathedral|Nimes	3Bg
 Nimesha	3r
-Nîmes Olympique	1O
+Nîmes Olympique	1Oǀ
 Nimetön	3i
 Nimigea de Jos	3ceŰ
 Nimigea de Sus	3ceŰ
@@ -1021,9 +1023,9 @@ Ninfield	3ceİ
 Mount Ningadhun|Ningadhun	3m
 Rio Ningaluk|Ninglick River|Ningaluk|Ninglick	3r
 Ning’an	3acĞ
+Chinese destroyer Ningbo|Ningbo	3N
 Universidade de Ningbo|Ningbo University|Ningbo	3U
 Ningbo Museum|Ningbo	3Bu
-Chinese destroyer Ningbo|Ningbo	3N
 Ningbobang Museum|Ningbobang	3u
 Ningbo Center	3ABT
 Ningbo City Exhibition Hall	3u
@@ -1096,11 +1098,11 @@ Ninur	3r
 Niny	3ceŲ
 Ninyogan	3r
 Rio Nioaque|Nioaque River|Nioaque	3R
+Mount Niobe|Niobe	3m
 HMS Niobe|Niobe	3N
 Niobe	3N
-Mount Niobe|Niobe	3m
-Niobrara River|Niobrara	2r
 USS Niobrara|Niobrara	3N
+Niobrara River|Niobrara	2r
 Niobrara River Bridge|Niobrara River	3o
 Niohra	3L
 Nioki	3cf
@@ -1204,7 +1206,7 @@ Nisa	3ceŭ
 Nisa Aşgabat	2t
 Nişāb	3acƌ
 Nisaki	3i
-Nişantaşıspor	3t
+Nişantaşıspor	3tǁ
 Nisargadhama	3i
 Rio Nišava|Nišava	2r
 Nisbet House	3Bk
@@ -1308,9 +1310,9 @@ Nisseki Yokohama Building	3AT
 Nissen	3N
 Nissequogue	3cnƇƫ
 Nisser	2L
+Japanese corvette Nisshin|Nisshin	3N
 Japanese cruiser Nisshin|Nisshin	3N
 Japanese seaplane carrier Nisshin|Nisshin	3N
-Japanese corvette Nisshin|Nisshin	3N
 Nisshin	3ań
 Nisshin Maru	2N
 Nissibi Bridge|Nissibi	3Bo
@@ -1347,6 +1349,7 @@ NITEL Vasco Da Gama F.C.|NITEL Vasco Da Gama	3t
 Niten Falls|Niten	3C
 Niterói	2N
 Museu de Arte Contemporânea de Niterói|Niterói Contemporary Art Museum|Arte Contemporânea de Niterói|Niterói Contemporary Art	2Bu
+Niteroiense Futebol Clube|Niteroiense FC	2ǃ
 River Nith|Nith	2r
 Rio Nith|Nith River|Nith	3r
 HMS Nith|Nith	3N
@@ -1423,16 +1426,16 @@ Nivanjoki	3r
 Nívar	3ceī
 FC Niva Slavyansk-na-Kubani|Niva Slavyansk-na-Kubani	3t
 FC Niva Talačyn|Niva Talačyn	3Ot
+Lac Nive|Nive	3L
+Lake Nive|Nive	3L
 Nive	2r
 Nive River|Nive	3r
-Lake Nive|Nive	3L
-Lac Nive|Nive	3L
 Mount Nivea|Nivea	3m
 Nive d'Arnéguy	3r
 Nive des Aldudes	3r
 Nivedita Setu	3Bo
-Nivelle	2r
 Mount Nivelle|Nivelle	3m
+Nivelle	2r
 Nivelles	3ce
 Niverigay	3r
 Niverville	3cnĖƇƫ
@@ -1706,6 +1709,7 @@ Nizhyn Gogol State University|Nizhyn Gogol State	3U
 Nizica	3r
 Nizina River|Nizina	3r
 Nizip	3ac
+Nizipspor	3ǁ
 Nizkaja	3m
 Nizki Island|Nizki	3i
 Niżkowa	3m

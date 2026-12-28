@@ -1,4 +1,4 @@
-Andrej	3p
+Andrej	1pǴ
 Andreja Andrejević	3pr
 Andreja Apostolović	3EF
 Andreja Blagojević	3a
@@ -8,7 +8,7 @@ Andre Jackson	1EĮ
 Andre Jackson Jr.	1EK
 André Jacob	1fr
 André Jacobs	3a
-André Jacowski	3CEF
+André Jacowski	3CEFǢ
 André Jacqmain	3r
 André Jacquemin	3p
 André Jacques	1Wps
@@ -19,7 +19,7 @@ André-Jacques Garnerin	2c
 André-Jacques Marie	3Eī
 Andreja Črnak Meglič	3ě
 Andrej Adami	3Ĕ
-Andrej Adamovič	3W
+Andrej Adamovič	3Wǵ
 Andreja Dolinar	3E
 Andreja Efremov	3EFg
 André Jaffory	3Eī
@@ -34,7 +34,7 @@ Andreja Kojić	3EF
 Andrej Alakša	3W
 Andreja Lazović	3EF
 Andrej Albrecht	3W
-Andrej Aleksandrovič	3WĴ
+Andrej Aleksandrovič	3WĴǵ
 Andrej Aleksandrovič Blaginin	3c
 Andrey Popov|Andrej Aleksandrovič Popov	1EFOWcmryěī
 Andrej Aleksin	3muķ
@@ -71,11 +71,11 @@ Andreja Pukšić	3EK
 André Japy	3r
 Andrej Arbuzov	3c
 André Jardin	3ě
-André Jardine	3C
+André Jardine	3Cǉ
 Andreja Ristić	3EF
 Andre Jarju	3E
 Andrej Arko	3W
-André Jarmuszkiewicz	3EF
+André Jarmuszkiewicz	3EFǣ
 Andreja Rojs	3E
 André Jarrot	3EP
 André J. Arruda	3cy
@@ -93,6 +93,8 @@ Andrej Atanasov	3EK
 André Jaume	3mĀ
 André Jaunet	3m
 Andreja Urh	3E
+Andrejauskaitė	3ȇ
+Andrejauskas	3ȇ
 Andreja Valič Zver	3ě
 Andreja Verderber	3p
 Andreja Vidić	3EFj
@@ -103,12 +105,12 @@ Andreja Zidaric	3Om
 Andrej Ažman	3c
 Andrej Babčan	3EF
 Andrej Babić	3m
-Andrej Babiš	1ěĞ
+Andrej Babiš	1ěĞǺǽ
 Andrej Bačanin	3EF
 Andrej Bagar	3Wa
 Andrej Bajaryn	3EF
 Andrej Bajović	3EF
-Andrej Bajuk	2ě
+Andrej Bajuk	2ěǺǽ
 Andrej Barčík	3p
 Andrej Barna	3EN
 Andrej Barnáš	3E
@@ -145,7 +147,7 @@ Andrej Bródy	3W
 Andrej Bručan	3Ĕ
 Andrej Brvar	3WĴ
 Andrej Budai	3cy
-Andrej Budal	3W
+Andrej Budal	3Wǵ
 Andrej Buhlak	3EFg
 Andrej Burić	3E
 Andrej Bursaŭ	3Wp
@@ -167,7 +169,8 @@ Andrej Cesar	3s
 Andrej Chmelko	3Wa
 Andrej Chotváč	3ps
 Andrej Chrucki	3p
-Andrej Chudoba	3W
+Andrej Chudoba	3Wǵ
+Andrejčič	3ȇ
 Andrej Čipkár	3W
 Andrej Čokl	3cy
 Andrej Csemez	3EU
@@ -210,9 +213,13 @@ André-Jean Voelke	3f
 Andrej Emericzy	3p
 Andrej Engel	3Eī
 André Jensen	1m
-André Jerônimo de Andrade	3BE
+André Jerônimo de Andrade	3BEǋ
 Andrej E. Skubic	3W
 Andrej Evgenievich Bobrov	3cy
+Andrejevic	3ȇ
+Andrejevs	3ȇ
+Andrejew	3ȇ
+Andrejewski	3Ȃ
 Andrej Fábry	3EF
 Andrej Fašánek	3E
 Andrej Ferko	3Wct
@@ -229,7 +236,7 @@ Andrej Gaj	3p
 Andrej Galović	3EĬ
 Andrej Gaspari	3c
 Andrej Gerenčer	3ě
-Andrej Germanov	3W
+Andrej Germanov	3Wǵ
 Andrej Giňa	3Wm
 Andrej Gjurič	3WĴ
 Andrej Glucks	3E
@@ -273,7 +280,7 @@ Andrej Hrnčiar	3a
 Andrej Hryc	3a
 Andrej Hvizdák	3W
 Andrej Ihnatovič	3EFg
-Andrej Ilić	3EF
+Andrej Ilić	3EFǮ
 Andrej Iľko	3EF
 Andre Jin Coquillard	3E
 Andrej Inkret	3W
@@ -281,7 +288,7 @@ Andrej Irša	3s
 Andrej Ivančík	3EF
 Andrej Ivaniec	3c
 Andrej Ivanovic Plotnov	3p
-Andrej Ivanovič Podolinskij	3W
+Andrej Ivanovič Podolinskij	3Wǵ
 Andrej Ivanovič Puškaš	3ě
 Andrej Ivanuša	3W
 Andrej iz Loke	3r
@@ -302,10 +309,11 @@ Andrej Jež	3E
 Andrej Jezeršek	3E
 Andrej Jordanovski	3EK
 Andrej Jussow	3mĨ
+Andrejka	3ȇ
 Andrej Kabyšaŭ	3EF
 Andrej Kachnič	3W
 Andrejka Čufer	3ps
-Andrej Kadlec	3EF
+Andrej Kadlec	3EFǭ
 Andrej Kalan	3W
 Andrej Kamendy	3EF
 Andrej Kaminsky	3a
@@ -318,11 +326,12 @@ Andrej Kaufmann	3E
 Andrej Kavčič	3f
 Andrej Kavka	3EF
 Andrej Kavuljak	3ě
-Andrej Kerić	3EF
+Andrej Kerić	3EFǮ
 Andrej Kharsjak|Andreĭ Kharshak	3p
 Andrej Khlobystin|A.  Khlobystin	3p
 Andrej Kipra	3CEF
 Andrej Kirn	3f
+Andrej Kiska	1Ǻ
 Andrej Kliman	3W
 Andrej Klimianok	3EF
 Andrej Klimovets	3E
@@ -330,10 +339,10 @@ Andrej Klinar	3E
 Andrej Kmec	3E
 Andrej Kmeť	3Wcyě
 Andrej Kogut	3E
-Andrej Kokot	3Wm
+Andrej Kokot	3Wmǵ
 Andrej Kollár	3E
 Andrej Kolomacký	3pr
-Andrej Komac	2CEF
+Andrej Komac	2CEFǯ
 Andrej Komel	3m
 Andrej Konstantinovič Sorokin	3ě
 Andrej Korosteljev	3EG
@@ -350,6 +359,7 @@ Andrej Kračman	3ET
 Andrej Krajec	3c
 Andrej Kral	3cy
 Andrej Kralovanský	3cy
+Andrej Kramarić	2Ǯ
 Andrej Kranjc	3E
 Andrej Krasin	3c
 Andrej Kraus	3Wa
@@ -368,12 +378,12 @@ Andrej Kukuča	3E
 Andrej Kurent	3a
 Andrej Kurtschau	3E
 Andrej Kuzmanow	3E
-Andrej Kvašňák	2EF
+Andrej Kvašňák	2EFǯ
 Andrej Kvinc	3EN
 Andrej Ladynin|Andrey Ladynin	3ad
 Andrej Lakisov	3m
 Andrej Lanišek	3E
-Andrej Lazarov|Andréi Lazarov	3EF
+Andrej Lazarov|Andréi Lazarov	3EFǯ
 Andrej Lemanis	3EK
 Andrej Lettrich	3ad
 Andrej Lieskovský	3mĨ
@@ -389,10 +399,10 @@ Andrej Lucic	3EK
 Andrej Luckovič	3EF
 Andrej Ľudovít Katina	3W
 Andrej Ľudovít Radlinský	3Wc
-Andrej Lukić	3EF
+Andrej Lukić	3EFǭ
 Andrej Lukošík	3E
 Andrej Lunusjkin	3a
-Andrei Lupan|Andrej Lupan	3W
+Andrei Lupan|Andrej Lupan	3Wǵ
 Andrej Magdevski	3EK
 Andrej Majnik	3hm
 Andrey Makarenko|Andrej Makaranka	3EF
@@ -409,7 +419,7 @@ Andrej Martynoff|Andrey Yefimovich Martynov	3p
 Andrej Marušič	3Ĕ
 Andrej Maslinko	3EK
 Andrej Maťašovský	3EFg
-Andrej Medved	3Wf
+Andrej Medved	3Wfǵ
 Andrej Melita	3mē
 Andrej Mertvij	3Wdp
 Andrej Meszároš	2E
@@ -424,7 +434,7 @@ Andrej-Mitikj	3E
 Andrej Mitrović	3fě
 Andrej Mlakar	3d
 Andrej Mock	3cy
-Andrej Modić	3EF
+Andrej Modić	3EFǑ
 Andrej Mojžiš	3a
 Andrej Morovič	3W
 Andrej Morozov|Andrey Morozov	3p
@@ -452,7 +462,7 @@ André Job	3c
 André Jobin	3Om
 Andrej Očenáš	3hm
 André Jodin	3cě
-André-Joël Eboué	3EFg
+André-Joël Eboué	3EFgǠǪ
 André Bier Gerdau Johannpeter|André Johannpeter	3AE
 Andre Johansen	3EĬ
 Andre Johnson	1EĪ
@@ -483,8 +493,8 @@ André-Joseph Exaudet	3m
 André-Joseph-Ghislain Le Glay	3ě
 André-Joseph Grétry	3W
 André Joseph Guillaume Henri Kostermans	3cy
-André-Joseph Léonard	3Wf
-André-Joseph Makelele	3EF
+André-Joseph Léonard	3Wfǽ
+André-Joseph Makelele	3EFǪ
 André Joseph Minguet	3p
 André Joseph Panckoucke	3W
 André-Joseph Salis|André Salis	3a
@@ -496,18 +506,18 @@ André Joubert	3E
 André Joubin	3c
 André Jourdan	3mħ
 André Joussain	3W
-André Jousseaume	3E
+André Jousseaume	3Eǽ
 André Jouve	3hm
 André Jouvent	3E
 André Joyal	3ct
 André Joyeux	3p
 Andrej Palko	3a
-Andrej Panadić	2CEF
+Andrej Panadić	2CEFǭ
 Andrej Paraščanka	3E
 Andrej Pásztor	3EF
 Andrej Patapienka	3EF
 Andrej Pátricka	3E
-Andrej Patrus	3W
+Andrej Patrus	3Wǵ
 Andrej Patuc	3EV
 Andrej Paukov	3EFg
 Andrej Pavčo	3W
@@ -518,7 +528,7 @@ Andrej Pavlišič	3W
 Andrej Pavlović	3EF
 Andrey Kudin|Andrej Pavlovič Kudin	3Wmě
 Andrej Pazman	3ct
-Andrej Pečnik	3EF
+Andrej Pečnik	3EFǭ
 Andrej Pergel	3E
 Andrej Perne	3W
 Andrej Pernecký	3EFg
@@ -531,11 +541,13 @@ Andrej Petrovič Fajdyš-Krandijevský	3p
 Andrej Petrovich Vystropov	3p
 Andrej Petrovski	3EĬ
 Andrej Petrovský	3EF
+Andrej Pfeiffer-Perkuhn	3ǲ
 Andrej Pirnat	3Wě
 Andrej Pisani	3a
 Andrej Pistotnik	3ES
 Andrej Plasanaŭ	3mp
-Andrej Plávka	3W
+Andrej Plávka	3Wǵ
+Andrej Plenković	1Ǻ
 Andrej Podkonický	3E
 Andrej Podobnik	3cy
 Andrej Pogačar	3EF
@@ -544,11 +556,11 @@ Andrej Polák	3a
 Andrej Poljanec	3Eī
 Andrej Poljšak	3EF
 Andrej Pompe	3m
-Andrej Porázik	3EF
+Andrej Porázik	3EFǮ
 Andrej Potanin	3c
 Andrej Prakapiuk	3CEF
 Andrej Praprotnik	3W
-Andrej Prean Nagy	3CEF
+Andrej Prean Nagy	3CEFǓǮ
 Andrej Preston	3c
 Andrej Prima	3E
 Andrej Prskalo	3EFg
@@ -563,13 +575,13 @@ Andrej Razinger	3E
 Andrej Razpet	3cy
 Andrej Rečnik	3EF
 Andrej Redkovskij	3p
-Andrej Rendla	3EF
+Andrej Rendla	3EFǯ
 Andrej Reya	3W
 Andrej Rimko	3a
 Andrej Ristic	3EV
 Andrej Rot	3W
 Andrej Rovšek	3s
-Andrej Rozman – Roza	3WaĴ
+Andrej Rozman – Roza	3WaĴǵ
 Andrej Rudavský	3ps
 Andrej Rudnev	3mĨ
 Andrej Rum	3EF
@@ -583,21 +595,21 @@ Andrejs Auzāns	3cĝ
 Andrej Savinec	3W
 Andrejs Baburovs	3EV
 Andrejs Baharevs	3EF
-Andrejs Balodis	3W
+Andrejs Balodis	3Wǵ
 Andrejs Bondarenko	3EK
 Andrejs Bubinduss	3ĝ
-Andrejs Butriks	3EF
+Andrejs Butriks	3EFǮ
 Andrejs Cēbers	3c
 Andrej Schnittke	3m
 Andrejs Cibulis	3ct
-Andrejs Ciganiks	3EF
+Andrejs Ciganiks	3EFǯ
 Andrejs Dolgovs	3EU
 Andrejs Dripe	3W
 Andrejs Dūda	3EN
 Andrejs Dunkels	3ct
 Andrej Šeban	3muĀĒ
 Andrej Segeč	3E
-Andrejs Eglītis	3W
+Andrejs Eglītis	3Wǵ
 Andrej Sekera	3E
 Andrejs Ēķis	3d
 Andrej Selyunin	3m
@@ -631,13 +643,13 @@ Andrejs Klementjevs	3ě
 Andrej Skočir	3Eī
 Andrejs Koroļevs	3EP
 Andrejs Kostjuks	3EF
-Andrejs Kovaļovs	3EF
+Andrejs Kovaļovs	3EFǯ
 Andrej Škrábik	3W
 Andrejs Krisons	3EFK
 Andrejs Krūkliņš	3E
 Andrejs Kurcijs	3WĔ
-Andrej Skurko	3W
-Andrej Sládkovič	2W
+Andrej Skurko	3Wǵ
+Andrej Sládkovič	2Wǵ
 Andris Lapsa|Andrejs Lapsa	3CEF
 Andrejs Lavrenovs	3E
 Andrejs Lihtenbergs	3m
@@ -658,24 +670,24 @@ Andrejs Piedels	3CEFg
 Andrejs Plakans	3ě
 Andrej Šporn	3E
 Andrejs Priedkalns	3Ĕ
-Andrejs Prohorenkovs	3CEF
-Andrejs Pumpurs	2W
+Andrejs Prohorenkovs	3CEFǮǯ
+Andrejs Pumpurs	2Wǵ
 Andrej Špunt	3ě
 Andrej Sraka	3m
 Andrej Srakar	3ct
 Andrejs Rastorgujevs	3Eī
 Andrejs Rozenbergs	3p
 Andrej Sršeň	3W
-Andrejs Rubins	2CEF
+Andrejs Rubins	2CEFǯ
 Andrejs Šeļakovs	3EK
 Andrejs Siņicins	3EF
 Andrejs Sipailo	3C
 Andrejs Stērste	3W
-Andrejs Štolcers	3CEF
+Andrejs Štolcers	3CEFǯ
 Andrejs Šulcs	3p
 Andrej Stankovič	3W
 Andrej Stare	3Ĕ
-Andrej Startsev	3EF
+Andrej Startsev	3EFǣǬ
 Andrej Šťastný	3E
 Andrej Stavrov	3EK
 Andrej Štefanka	3C
@@ -695,7 +707,7 @@ Andrej Studen	3ě
 Andrej Studenic	3EP
 Andrej Subotić	3EF
 Andrej Šumbera	3s
-Andrejs Upīts	2W
+Andrejs Upīts	2Wǵ
 Andrej Šupka	3EF
 Andrej Šuster	3W
 Andrej Šustr	3E
@@ -711,7 +723,7 @@ Andrejs Zeidaks	3r
 Andrejs Zinkovs	3E
 Andrej Szönyi	3r
 Andrejs Žuravļovs	3EF
-Andrej Takindang	3WmpĀā
+Andrej Takindang	3WmpĀāǵ
 Andrej Tavželj	3E
 Andrej Teljukin	3E
 Andrej Themár	3E
@@ -723,7 +735,7 @@ Andrej Tolmač	3CEF
 Andrej Tomažin	3W
 Andrej Toplišek	3m
 Andrej Trnavac	3E
-Andrej Trobentar	3Wmp
+Andrej Trobentar	3Wmpǵ
 Andrej Truchlý-Sytniansky	3W
 Andrej Truškin	3EK
 Andrej Turčynovič	3EF
@@ -742,14 +754,14 @@ André Juncker	3EU
 André Jung	1acměħĲ
 André Jungen	3E
 Andrej Urek	3W
-Andrej Đurić	3EF
+Andrej Đurić	3EFǭ
 Andrej Urlep	3EK
 Andrej Urnaut	3EV
 Andrejus Edvardas Ancuta	3c
 Andrejus Karvackis	3EF
 Andrejus Pavlovičius	3m
 Andrejus Sorokinas	3EF
-Andrėjus Tereškinas	3EF
+Andrėjus Tereškinas	3EFǭ
 Andrejus Zadneprovskis	2E
 Andrejus Židkovas|Andrius Židkovas	3E
 Andrej Vajda	3W
@@ -763,7 +775,7 @@ Andrej V Cherkaev	3ct
 Andrej Velkavrh	3c
 Andrej Vidmar	3E
 Andrej Viktorovich Gontarenko	3cy
-Andrej Viktorovič Monastirskij|Andrey Monastyrsky	3W
+Andrej Viktorovič Monastirskij|Andrey Monastyrsky	3Wǵ
 Andrej Vikulovič Chudobin	3Q
 Andrej Vištica	3E
 Andrej Volarič|Hrabroslav Volarič	3m
@@ -778,10 +790,10 @@ Andrej Žakelj	3EK
 Andrej Zalesjak	3ad
 Andrej Zaman	3E
 Andrej Zamejic	3W
-Andrej Žarnov	3WĔ
+Andrej Žarnov	3WĔǵ
 Andrej Žavbi	3EĬ
 Andrej Zdravič	3d
-Andrej Ziaziulia	3W
+Andrej Ziaziulia	3Wǵ
 Andrej Židan	3E
 Andrej Zieliński	3Wf
 Andrej Žigon	3Wa

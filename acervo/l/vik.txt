@@ -99,18 +99,19 @@ Vikštejn Castle|Vikštejn	3Bk
 Viksten	3i
 Viktjernhøgda	3m
 Viktoria	2N
-SC Viktoria 06 Griesheim|Viktoria 06 Griesheim	3Ot
-FC Viktoria 09 Urberach|Viktoria 09 Urberach	3Ot
-FC Viktoria 1889 Berlin|Viktoria 1889 Berlin	2Ot
+SC Viktoria 06 Griesheim|Viktoria 06 Griesheim	3Otǀ
+FC Viktoria 09 Urberach|Viktoria 09 Urberach	3Otǀ
+FC Viktoria 1889 Berlin|Viktoria 1889 Berlin	2Otǀ
 Viktoria-86	3t
 Viktoria Allenstein	3t
-Viktoria Aschaffenburg	2Ot
+Viktoria Aschaffenburg	2Otǀ
+Viktoria Berghausen	3ǀ
 Viktoria field	3E
 Viktoria Forst	3t
-Viktoria Güsten	3Ot
+Viktoria Güsten	3Otǀ
 Viktoria Kolberg	3t
-FC Viktoria Köln 1904|FC Viktoria Köln|Viktoria Köln 1904|Viktoria Köln	2Ot
-SC Viktoria Köln|Viktoria Köln	3Ot
+SC Viktoria Köln|Viktoria Köln	3Otǀ
+FC Viktoria Köln 1904|FC Viktoria Köln|Viktoria Köln 1904|Viktoria Köln	2Otǀ
 FC Viktoria Leipzig|Viktoria Leipzig	3t
 FC Viktoria Otrokovice|Viktoria Otrokovice	3Ot
 Viktoria-Platz	3E
@@ -118,7 +119,7 @@ FK Viktoria Stadion|Viktoria Stadion	3E
 Viktoria Stolp	3t
 AC Viktoria Vienna|Viktoria Vienna	3Ot
 Viktoria Voronovo	3t
-Viktoria Wertheim	3Ot
+Viktoria Wertheim	3Otǀ
 Viktoria Žižkov|FK Viktoria Žižkov	2O
 SK Viktorie Jirny|Viktorie Jirny	3Ot
 FC Viktoriya Mykolaivka|FC Viktoriya Sumy|Viktoriya Mykolaivka|Viktoriya Sumy	3Ot

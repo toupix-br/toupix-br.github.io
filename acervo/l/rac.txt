@@ -12,10 +12,10 @@ Răcăşdia	3ceŰ
 Răcăuți	3ceŰ
 Racca Rovers	3t
 Racconigi	3ceł
+HMCS Raccoon|Raccoon	3N
 Raccoon River|Raccoon	3r
 Raccoon Island|Raccoon	3i
 USS Raccoon|Raccoon	3N
-HMCS Raccoon|Raccoon	3N
 Raccuja	3ceł
 Mount Race|Race	3m
 NK Rače|Rače	3Ot
@@ -83,26 +83,28 @@ Racing Football Club|Racing FC|Racing	2tĀ
 Racing Athletic Club Casablanca|Racing de Casablanca	3t
 Racing Bafoussam|Racing F.C. Bafoussam	2t
 Racing Beirut|Racing Club Beirut	2t
+Racing Besançon	3ǀ
 Racing Cartagena Mar Menor FC|Racing Cartagena Mar Menor	3Otă
 Racing Club	1Ā
 Racing Club Abidjan	3t
-Racing Club Amazonense	3bt
+Racing Club Amazonense	3btǂ
 Racing Club Anvers-Deurne	3Ot
 Racing Club Aruba|SV Racing Club Aruba	3t
 Racing Club Curaçao	3t
-Racing Club de Basse-Terre	3Ot
+Racing Club de Basse-Terre	3Otǀ
 Racing Club de Bobo|RC Bobo	3t
-Calais Racing Union Football Club|Racing Club de Calais	3Ot
+Calais Racing Union Football Club|Racing Club de Calais	3Otǀ
 Racing Club de Ferrol	2Oă
 Racing Club de France|Racing Club de France Football	2t
-Racing Club de Grasse	3Ot
-Racing Club de Lens|R.C. Lens	1O
+Racing Club de Grasse	3Otǀ
+Racing Club de Lens|R.C. Lens	1Oǀ
 Racing Club de Montevideo	2tĀ
-Racing Club de Strasbourg Alsace|RC Strasbourg Alsace	1O
-Racing Club Flacé Mâcon	3Ot
+Racing Club de Strasbourg Alsace|RC Strasbourg Alsace	1Oǀ
+Racing Club Flacé Mâcon	3Otǀ
 Racing Club Genève	3Ot
 Racing Club Haïtien|RC Haïtien	2t
 Racing Club Harelbeke	3Ot
+Racing Club Lédonien	3ǀ
 Racing Club Luxembourg	3Ot
 Racing Club Portuense	3Otă
 Racing Club San Lorenzo CF	3Otă

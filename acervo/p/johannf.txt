@@ -3,7 +3,7 @@ Johann Faccius	3f
 Johann Faistenauer	3p
 Johann Faistenberger	3m
 Johann Falch	3p
-Johann Faltor	3EF
+Johann Faltor	3EFǓǣ
 Johann Fasching	3W
 Johann Fasold	3p
 Johann Fast	3c
@@ -16,7 +16,7 @@ Johann Felix Eberhard von Cube	3m
 Johann Daniel Felsko|Johann Felsko	3r
 Johann Heinrich Fenner von Fenneberg|Johann Fenner von Fenneberg	3Ĕ
 Johann Ferch	3W
-Johann Fercher von Steinwand	3W
+Johann Fercher von Steinwand	3Wǵ
 Johann Ferdinand Beer	3r
 Johann Ferdinand Feige	3s
 Johann Ferdinand Feige der Jüngere	3s
@@ -25,7 +25,7 @@ Johann Friedrich Heyfelder|Johann Ferdinand Heyfelder	3WĔ
 Johann Ferdinand Huschberg	3W
 Johann Ferdinand Jansen|Ferdinand Jansen	3Wp
 Johann Ferdinand Julius Hintze	3p
-Johann Ferdinand Mädler	3EF
+Johann Ferdinand Mädler	3EFǑǣ
 Johann Ferdinand Mödlhammer	3r
 Johann Ferdinand Neigebaur	3W
 Johann Ferdinand Schlez	3W
@@ -46,7 +46,7 @@ Johann Fillunger	3r
 Johann Filstich	3ě
 Johann Filtsch	3Wě
 Johann Fink	3p
-Johann Fischart	2W
+Johann Fischart	2WǵǼ
 Johann Fischbach	3p
 Johann Fischer	1hmp
 Johann Fischer von Waldheim|Gotthelf Fischer von Waldheim	2WcyĔ
@@ -68,7 +68,7 @@ Johann Fortner	3ĝ
 Johann Fortschegger	3s
 Johann Fosse de Jonge	3E
 Johann Fraberger	3EU
-Johann Franck	3Wm
+Johann Franck	3Wmǵ
 Johann Frank	1CEF
 Johannes Franke|Johann Franke	3acy
 Johann Frankenberger	3p
@@ -126,7 +126,7 @@ Johann Friedel	3Wa
 Johann Friedemann Schneider	3Wft
 Johann Friederich Gildemeister	3W
 Johann Friedl	3rs
-Johannes Friedrich|Johann Friedrich	1EFWě
+Johannes Friedrich|Johann Friedrich	1EFWěǣ
 Johann Friedrich Adam	1cyĔ
 Johann Friedrich Adolf von der Marwitz	3ĝ
 Johann Friedrich Adolph Corleis	3W
@@ -217,7 +217,7 @@ Johann Friedrich Endersch	3ct
 Johann Friedrich Engel	3p
 Johann Friedrich Eosander|Johann Friedrich Eosander von Göthe	3r
 Johann Friedrich Erdmann|Johann Friedrich von Erdmann	3Ĕ
-Johann Friedrich Ernst Albrecht|Johannes Albrecht	3WĔ
+Johann Friedrich Ernst Albrecht|Johannes Albrecht	3WĔǵ
 Johann Friedrich Ernst Benda	3mĨ
 Johann Friedrich Ernst Sievers	3cy
 Johann Friedrich Esaias Steffens	3W
@@ -268,7 +268,7 @@ Johann Friedrich Gruber	3p
 Johann Friedrich Gruner	3Wě
 Johann Friedrich Gühling	3W
 Johann Friedrich Hach	3ě
-Johann Friedrich Hahn	3W
+Johann Friedrich Hahn	3Wǵ
 Johann Friedrich Hännel	3s
 Johann Friedrich Hartknoch	3m
 Johann Friedrich Hartmann	3c
@@ -319,7 +319,7 @@ Johann Friedrich Karcher	3r
 Johann Friedrich Knapp|Johann Friedrich Karl Knapp	3Wcě
 Johann Friedrich Kasimir Rosenberger	3Wm
 Johann Friedrich Kelz	3m
-Johann Friedrich Kind	3W
+Johann Friedrich Kind	3Wǵ
 Johann Friedrich Kittl	32hm
 Johann Friedrich Klapperich	3cy
 Johann Friedrich Kleuker	3f
@@ -350,7 +350,7 @@ Johann Friedrich Löber	3p
 Johann Friedrich Lobstein	3Ĕ
 Johann Friedrich Lorenz	3ct
 Johann Friedrich Lossius	3crt
-Johann Friedrich Löwen	3W
+Johann Friedrich Löwen	3Wǵ
 Johann Friedrich Ludwig Cappel	3cy
 Johann Friedrich Ludwig Goeschen	3Wc
 Friedrich Hausmann|Johann Friedrich Ludwig Hausmann	2csě
@@ -387,7 +387,7 @@ Johann Friedrich Olearius	3W
 Johann Friedrich Ortlob	3cy
 Johann Friedrich Osiander	3Ĕ
 Johann Friedrich Ostertag	3W
-Johann Friedrich Overbeck	2W
+Johann Friedrich Overbeck	2Wǵ
 Johann Friedrich Penther	3crt
 Johann Friedrich Pereth	3p
 Johann Friedrich Peter	1m
@@ -409,11 +409,11 @@ Johann Friedrich Reiffenstein	3Wcps
 Johann Friedrich Reik	3p
 Johann Friedrich Reitz|Johan Frederik Reitz	3ě
 Johann Friedrich Riederer	3W
-Friedrich Rochlitz|Johann Friedrich Rochlitz	3Wm
+Friedrich Rochlitz|Johann Friedrich Rochlitz	3Wmǵ
 Johann Friedrich Rock	3W
 Johann Friedrich Röhr	3W
 Johann Friedrich Roos	3fm
-Rudolf Steiner|Johann Friedrich Rudolph Steiner	1EFWcdfprsĞī
+Rudolf Steiner|Johann Friedrich Rudolph Steiner	1EFWcdfprsĞīǣǯǵǽ
 Johann Friedrich Ruhe	3m
 Johann Friedrich Ruopp	3Wm
 Johann Friedrich Ruthe	3WcyĔ
@@ -421,7 +421,7 @@ Johann Friedrich Schannat	3ě
 Johann Friedrich Schär	3ě
 Johann Friedrich Schelcher	3p
 Johann Friedrich Schilling	3r
-Johann Friedrich Schink	3W
+Johann Friedrich Schink	3Wǵ
 Johann Friedrich Schlotterbeck	3W
 Johann Friedrich Schmoll	3m
 Johann Friedrich Schönemann	3a
@@ -469,7 +469,7 @@ Johann Friedrich von Alvensleben	3m
 Johann Friedrich von Anhalt-Zerbst	3ĝ
 Johann Friedrich von Brandt	2cyĔ
 Johann Friedrich von Braun	3W
-Johann Friedrich von Cronegk	3W
+Johann Friedrich von Cronegk	3Wǵ
 Johann Friedrich von Eschscholtz	2QcyĔ
 Johann Friedrich von Meyer	3Wfm
 Johann Friedrich von Pfeiffer	3ě
@@ -477,7 +477,7 @@ Johann Friedrich von Recke	3ě
 Johann Friedrich von Schönberg	3W
 Johann Friedrich von und zu Mansbach	3ĝ
 Johann Friedrich Wachs	3Wm
-Friedrich Wagner|Johann Friedrich Wagner	1EFWcp
+Friedrich Wagner|Johann Friedrich Wagner	1EFWcpǣ
 Johann Friedrich Wedding	3r
 Johann Friedrich Weidler	3ct
 Johann Friedrich Weisse	3cyĔ

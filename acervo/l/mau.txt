@@ -1,7 +1,7 @@
-Rio Mauá|Mauá River|Mauá	3R
 Ilha Mauá|Mauá	3I
+Rio Mauá|Mauá River|Mauá	3R
 Mauá	2f
-Mauá Futebol Clube	3bt
+Mauá Futebol Clube	3btǃ
 Mau Aimma	3acĿ
 Mauban	3acŪ
 Maubara	3ac
@@ -14,10 +14,10 @@ Maubourguet	3ceĮ
 Mauboussin	3M
 Mauchline Castle|Mauchline	3Bk
 Mauchline	3ceİ
+USS Maud|Maud	3N
 Maud	2NcnƇƭƲ
 Maud Island|Maud	3i
 Maud F.C.|Maud	3Ot
-USS Maud|Maud	3N
 Maudaha	3acĿ
 Mount Maude|Maude	3m
 Maude Island|Maude	3i
@@ -87,8 +87,8 @@ Maulin	3m
 Maulkuppe	3m
 Rio Maullín|Maullín River|Maullín	2r
 Maumaupaki / Camels Back	3m
-Rio Maumee|Maumee River|Maumee	2r
 USS Maumee|Maumee	2N
+Rio Maumee|Maumee River|Maumee	2r
 Maumee	3cnƇƬ
 Maumelle	3cnƇ
 Maumere	3acļ
@@ -100,8 +100,8 @@ Maunabo	3c
 Maunabo Leones	3t
 Maunaiki	3m
 USS Mauna Kea|Mauna Kea	3N
-SS Mauna Loa|Mauna Loa	3N
 USS Mauna Loa|Mauna Loa	3N
+SS Mauna Loa|Mauna Loa	3N
 Maunatlala	3cfĔ
 Mauna Ulu	3mv
 Maunawili	3cnƇƘ
@@ -175,8 +175,8 @@ Maurits Tower	3BT
 Maurole	3acļ
 Mauron	3ceĮ
 Maurs	3ceĮ
-Maury Island|Maury	3i
 USS Maury|Maury	2N
+Maury Island|Maury	3i
 Maury River|Maury	3r
 Maury	3cnrƇƦ
 Maurycy Poznański's palace|Maurycy Poznański's	3Bk

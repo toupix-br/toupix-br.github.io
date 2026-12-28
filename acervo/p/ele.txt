@@ -1,4 +1,4 @@
-Ele A	3m
+Ele A	3mȍ
 Elea Beutel	3EV
 Elea Brandt	3Wě
 Eléa Charvet	3E
@@ -47,14 +47,14 @@ Eleanor Maguire|Eleanor A. Maguire	3cy
 Eleanora Manzii	3m
 Nelly Moore|Eleanora Moore	3a
 Eleanor Anne Ormerod	3cly
-Eleanor Anne Porden	3W
+Eleanor Anne Porden	3Wǵ
 Eleanor Anne Young	3cl
 Eleanor Annie Lamson	3cl
 Eleanor Antin	3d
 Eleanor Ardel Vietti	3Ĕ
 Eleanor Arnason	3W
 Eleanor Ashworth Towle	3W
-Eleanor Audley	3a
+Eleanor Audley	3aǷ
 Eleanor Augusta Norcross|Eleanor Norcross	3p
 Eleanor Baker	3W
 Eleanor Baldwin Cass	3EW
@@ -72,7 +72,7 @@ Eleanor Frances Blakiston|Eleanor Blakiston	3W
 Eleanor Blanchard	3a
 Eleanor Blinkhorn	3EN
 Eleanor Blum	3cl
-Eleanor Boardman	2a
+Eleanor Boardman	2aǷ
 Eleanor Bodel	3m
 Eleanor Bond	3p
 Eleanor Bor	3W
@@ -99,10 +99,10 @@ Eleanor Carey	3a
 Eleanor Carothers	3cly
 Eleanor Cassar	3m
 Eleanor C. Price|Eleanor Catharine Price	3W
-Eleanor Parker|Eleanor Catherine Parker	2ě
+Eleanor Parker|Eleanor Catherine Parker	2ěǷ
 Eleanor Warren|Eleanor Catherine Warren	3m
 Eleanor Catton	2W
-Eleanor C. Donnelly|Eleanor Cecilia Donnelly	3W
+Eleanor C. Donnelly|Eleanor Cecilia Donnelly	3Wǵ
 Eleanor C. Lambertsen	3W
 Eleanor Clark	3W
 Eleanor Clist	3EN
@@ -124,13 +124,13 @@ Eleanor Creesy	3E
 Eleanor Crook	3s
 Eleanor Cullis-Hill	3r
 Eleanor Cunningham Bannister	3p
-Eleanor Dale	3EFj
+Eleanor Dale	3EFjǥ
 Eleanor Daniels	3a
 Eleanor D'Antuono	3n
 Eleanor Dapkus	3EĮ
 Eleanor Dark	3W
 Eleanor David	3a
-Eleanor Davies	3W
+Eleanor Davies	3Wǵ
 Eleanor Davies-Colley	3Ĕ
 Eleanor Davis	3W
 Eleanor Dawn	3a
@@ -155,9 +155,9 @@ Eleanor Estes	3WĴ
 Eleanore Sullivan	3n
 Eleanor Evans	3Om
 Eleanor Everest Freer	3m
-Eleanore Whitney	3a
+Eleanore Whitney	3aǷ
 Eleanore Wurtzel	3cly
-Eleanor Farjeon	2WĴ
+Eleanor Farjeon	2WĴǵ
 Eleanor Farnes	3W
 Eleanor Fazan	3a
 Eleanor F. Helin	2cl
@@ -179,7 +179,8 @@ Eleanor Gibson|Eleanor J. Gibson	3ě
 Eleanor Givens	3Eĭ
 Eleanor Glanville	3cly
 Eleanor Glendower Griffith	3W
-Eleanor Goodman	3W
+Eleanor Glynn	3Ǵ
+Eleanor Goodman	3Wǵ
 Eleanor Goss	3ET
 Eleanor Grace O'Reilly|Eleanor Grace Knatchbull	3W
 Eleanor Graham	3W
@@ -188,11 +189,11 @@ Eleanor Greenwood	3Om
 Eleanor Gribble	3p
 Eleanor G. Rieffel	3clt
 Eleanor Hadley	3ě
-Eleanor Hallowell Abbott	2WĴ
+Eleanor Hallowell Abbott	2WĴǵ
 Eleanor Hardwick|El Hardwick	3m
 Eleanor Hartill	3E
 Eleanor Harvey	2E
-Eleanor Heeps	3EFgj
+Eleanor Heeps	3EFgjǥ
 Eleanor Henderson	3W
 Eleanor Hiestand Moore	3WĔ
 Eleanor Hilowitz	3p
@@ -207,7 +208,7 @@ Eleanor Hoyt Brainerd	3W
 Eleanor H. Porter	2WĴ
 Eleanor Mary Hughes|Eleanor Hughes	3p
 Eleanor Hull	3W
-Eleanor Hunt	3a
+Eleanor Hunt	3aǷ
 Eleanor Ireland	3cl
 Eleanor Ison Franklin	3cy
 Eleanor James|Elinor James	3Wa
@@ -235,10 +236,10 @@ Eleanor Lawrence	3m
 Eleanor Layfield Davis	3p
 Eleanor Lazarovich-Hrebelianovich	3Wa
 Eleanor Leacock	3cě
-Eleanor Lee	3am
-Eleanor Lerman	3W
+Eleanor Lee	3amǴ
+Eleanor Lerman	3Wǵ
 Eleanor Longden	3cl
-Eleanor Lynn	3a
+Eleanor Lynn	3aǷ
 Eleanor Lyon Duke	3cly
 Eleanor Lyons	3Om
 Eleanor Maccoby	3ě
@@ -270,19 +271,19 @@ Eleanor Milne	3s
 Eleanor M. Ingram	3W
 Eleanor Modrakowska	3p
 Eleanor Mollie Horadam	3clt
-Eleanor Mondale	3a
+Eleanor Mondale	3aǷ
 Eleanor Montague	3cl
 Eleanor Montell	3a
 Eleanor Montgomery	3E
 Eleanor Moody-Shepherd	3W
 Eleanor Moore	3EĮ
-Eleanor Morton	3W
+Eleanor Morton	3WǳǴ
 Eleanor Munro	3W
 Eleanor Myers	3c
 Eleanor Nabwiso	3ad
 Eleanor Nesbitt	3W
 Eleanor N. Fish	3cy
-Eleanor Noble	3a
+Eleanor Noble	3aǴ
 Eleanor Nwadinobi	3Ĕ
 Eleanor O'Donnell	3E
 Leonor da Provença|Eleanor of Provence	2ė
@@ -296,19 +297,19 @@ Eleanor Parish	3cly
 Eleanor Parke Custis	3p
 Eleanor Patterson	2Eī
 Eleanor Pease	3cy
-Eleanor Percy Lee	3W
+Eleanor Percy Lee	3Wǵ
 Eleanor Perenyi	3W
 Eleanor Perry	3W
-Eleanor Phelps	3a
+Eleanor Phelps	3aǷ
 Eleanor Piggott	3ES
 Eleanor Pilgrim	3Eĭ
 Eleanor Platt	3s
-Eleanor Powell	2am
+Eleanor Powell	2amǷ
 Eleanor Prosser	3ě
 Eleanor Race	3E
 Eleanor R. Adair	3cy
 Eleanor Rae	3f
-Eleanor Rathbone	3ě
+Eleanor Rathbone	3ěǽ
 Eleanor Raymond	3r
 Eleanor Rees	3W
 Eleanor Reinhardt Mills	3m
@@ -321,7 +322,7 @@ Eleanor Roosevelt	1W
 Eleanor Roosevelt Seagraves	3ě
 Eleanor Rosamund Barraclough	3ě
 Eleanor Rosch	3ě
-Eleanor Ross Taylor	3W
+Eleanor Ross Taylor	3Wǵ
 Eleanor Rudall	3mĨ
 Eleanor Ruggles	3W
 Eleanor Ryan-Doyle	3EFj
@@ -348,7 +349,7 @@ Eleanor Spiess-Ferris	3p
 Eleanor Stackhouse Atkinson	3W
 Eleanor Steber	3Om
 Eleanor Steele	3m
-Eleanor Stewart	3a
+Eleanor Stewart	3aǷ
 Eleanor Stredder	3W
 Eleanor Strevens	3E
 Eleanor Stuart Childs	3W
@@ -358,9 +359,10 @@ Eleanor Tatlock	3W
 Eleanor Taylor Bland	3W
 Eleanor Tennant	3ET
 Eleanor Thom	3W
+Eleanor Thornton	3Ǵ
 Eleanor Threlkeld	3E
-Eleanor Tiernan	3a
-Eleanor Tomlinson	2am
+Eleanor Tiernan	3aǳ
+Eleanor Tomlinson	2amǴ
 Eleanor Troxell	3W
 Eleanor Tufts	3Wě
 Eleanor T. Wragg	3p
@@ -386,30 +388,42 @@ Eleanor Youmans	3W
 Eleanor Yule	3Wd
 Eleanor Zaimis	3cy
 Eleanor Zelliot	3cě
-Elean Thomas	3W
+Elean Thomas	3Wǵ
 Eleasar ben Juda ben Kalonymos	3W
+Eleasar ben Zadok II.	3ǻ
 Eleasar Borissowitsch Solnzew	3ě
 Eleasar Löw	3W
-Eleazar	3ps
+Eleazar	3psǻ
 Eleazar Albin	3cp
-Eleazar ben Killir	3W
+Eleazar Avaran	3ǻ
+Eleazar ben Arach	3ǻ
+Eleazar ben Azariah	3ǻ
+Eleazar ben Killir	3Wǵ
+Eleazar ben Pedat	3ǻ
+Eleazar ben Simon	3ǻ
+Eleazar ben Ya'ir	3ǻ
 Eleazar Carranza González	3cy
+Eleazar Chisma	3ǻ
 Eleazar Davidman	3ET
 Eleazar de Carvalho	32
 Éléazar de Mauvillon	3Wě
 Eleazar García	3a
-Eleazar Gómez	3am
+Eleazar Gómez	3amǴ
 Eleazar Guzmán Barrón	3cy
+Eleazar ha-Kappar	3ǻ
 Eleazar Harash	3W
-Eleazar Huerta Valcárcel|Eleazar Huerta	3W
+Eleazar Huerta Valcárcel|Eleazar Huerta	3Wǵ
 Eleazar Jiménez	3EX
 Eleazar Lipsky	3W
 Eleazar López Contreras	2ĝ
 Eleazar Lord	3W
 Eleazar Mora	3m
+Eleazaro	3ȍ
+Eleazar of Modi'im	3ǻ
+Eleazaro Rossi	3ǳ
 Eleazar Roberts	3Wcm
-Eleazar Rodgers	3EF
-Eleazar Soria	3CEF
+Eleazar Rodgers	3EFǪ
+Eleazar Soria	3CEFǫǭ
 Eleazar Sukenik	3cě
 Eleazar T. Acampado	3W
 Eleazar Torreglosa	3Wm
@@ -449,7 +463,7 @@ Electric Eel Shock	35m
 Electric Electric	3m
 Electric Eye	3m
 Electric Fields	2m
-The Electric Flag	3m
+The Electric Flag	3mǾ
 Electric Frankenstein	3mċ
 Electric Furnace	35m
 Electric Guerillas	36mċ
@@ -465,20 +479,20 @@ Electric Mary	3m
 Electric Moon	3m
 Electric Nana	3muĨ
 Electric President	3m
-The Electric Prunes	2m
+The Electric Prunes	2mǾ
 The Electrics	3m
 Electric Six	2m
 Electric Skychurch	3m
 The Electric Soft Parade	3m
-Electric Sun	35m
+Electric Sun	35mǾǿ
 The Electric Swing Circus	3m
 Electric Universe	3m
 Electric Youth	3m
 The Electrifying Mojo	3Dm
 Electrik Red	3m
 Electrina Máñez	3m
-Electro	3E
-Electroboy	3Wm
+Electro	3Eǰ
+Electroboy	3WmǴ
 Electroboyz	3m
 Electrocugat	3m
 Electrocutango	3m
@@ -486,7 +500,7 @@ Electrocute	3m
 Electro Deluxe	3m
 Electroforez	3m
 Electro Hippies	3m
-Electronic	2m
+Electronic	2mȀ
 Electronica’s	3m
 Electronicat	3m
 Electronic Boutique	3m
@@ -494,7 +508,7 @@ Electronic System	3m
 Electron Sheep	3m
 Electro Quarterstaff	3m
 Electrosexual	3Ddm
-Electroshock	3EM
+Electroshock	3EMǰ
 Electro Spectre	3m
 Electro Team	3m
 Electrovamp	3m
@@ -509,12 +523,12 @@ Eleejah Inisan	3ET
 Eleena Harris	3am
 Edward Lee Spence|E. Lee Spence	3Wcě
 Elefant	3mċ
-Elefantis|Elephantis	3W
+Elefantis|Elephantis	3Wǵǻ
 Elefteri Elefterov	3a
 Elefterios Karasmanakis	3Eī
-Elefterios Manolios	3EFg
+Elefterios Manolios	3EFgǢ
 Eleftheria Antaloudaki	3cly
-Eleftheria Arvanitaki	3mĀ
+Eleftheria Arvanitaki	3mĀȀ
 Eleftheria Belba	3W
 Eleftheria Benovia	3a
 Eleftheria Christogeorgou	3Eī
@@ -570,13 +584,15 @@ Eleg Jakubička	3EFg
 Elegy	3m
 Eleh	3m
 Elehuris Montero	3EĮ
-Eleias Himaras	3EF
+Eleias Himaras	3EFǬ
 Eleidy Aparicio	3a
-Eleílson Farias de Moura	3BE
+Eleílson Farias de Moura	3BEǭ
+Eleina	3ȏ
 Eleine	3m
 El Eini Sonia	3d
-Eleisa Santos	3EFj
-Elek Andrád	3Wa
+Eleisa Santos	3EFjǫǬ
+Elek	3ȇ
+Elek Andrád	3Waǵ
 Elek Avarffy	3W
 Elek Bacsik	3mĀ
 Elek Bakk	3Ĕ
@@ -596,7 +612,7 @@ Elek Csipkés	3W
 Elek Czikkely	3r
 Elek Dobay	3W
 Elek Dobsa	3CEF
-Ele Keats	3a
+Ele Keats	3aǴǷ
 Elek Erkel	3hm
 Elek Falus	3r
 Elek Farczády	3ě
@@ -631,7 +647,7 @@ Elek Pávai Vajna	3cy
 Elek Peregriny	3W
 Elek Rehberger	3o
 Elek Sárváry	3W
-Elek Schwartz	2CEF
+Elek Schwartz	2CEFǭ
 Elek 'Sigmond	3c
 Elek Solymosi	3Wa
 Elek Sövér	3p
@@ -641,13 +657,14 @@ Elek Szitnyai	3f
 Elek Sztrokay	3W
 Elek Tóth	3a
 Elekt Owaniszewski	3W
-Elektra	3Ea
+Elektra	3EaǰǴȏ
 Elektra Hetman	3E
-Elektra Lopez	3E
+Elektra Lopez	3Eǰ
 Elektra Wagenrad	3Wf
+Elektra Yu	3Ǵ
 Elektrick Mann	3ċ
 Elektric Music	3m
-Električni Orgazam	2mċ
+Električni Orgazam	2mċǿ
 Elektrik Kezy Mezy	3m
 Elektrisk Regn	3m
 Elektroduendes	3mċ
@@ -657,10 +674,10 @@ Elektryczne Gitary	36m
 Elektryczny Węgorz	3m
 Elek Turcsányi	3W
 Elek Woynárovich	3cy
-El Elegido	3E
+El Elegido	3Eǰ
 Elembe Djondo	3EF
 Elemeno P	36m
-Element	36m
+Element	36mȇ
 Elemental	3m
 Element Eighty	3mċ
 Element Eleeeh	3m
@@ -678,11 +695,11 @@ Elemér Bán	3Oam
 Elemér Bányai	3W
 Elemér Barabits	3cy
 Elemér Barcza	3E
-Elemér Berkessy	3CEFĥ
+Elemér Berkessy	3CEFĥǯ
 Elemér Bokor	3Ecy
 Elemér Bölcskei	3r
 Elemér Bornemisza	3c
-Elemér Boross	3W
+Elemér Boross	3Wǵ
 Elemér Borúth	3Wm
 Elemér Csánk Rottmann	3r
 Elemér Császár	3c
@@ -703,20 +720,20 @@ Elemér Hankiss	3fě
 Elemér Hankó	3a
 Elemér Hantos	3ě
 Elemér Hetényi	3ad
-Elemér Hirsch	3CEF
+Elemér Hirsch	3CEFǭǯ
 Elemér Horkay	3W
-Elemér Horváth	3W
+Elemér Horváth	3Wǵ
 Elemér Huba Tálas	3E
 Elemér Huszár	3W
 Elemér Jankó	3p
-Elemér Jászay-Horváth	3W
+Elemér Jászay-Horváth	3Wǵ
 Elemér Jónás	3c
 Elemér József Mészáros	3s
 Elemér Káldor	3d
 Elemér Károly Lovas	3cě
 Elemér Kincses	3W
 Elemér Kiss	3ctě
-Elemer Kocsis	3CEF
+Elemer Kocsis	3CEFǮ
 Elemér Kocsuba	3EThmĨ
 Elemér Komlós	3m
 Elemér Kondás	3CEF
@@ -778,23 +795,23 @@ Elemír Vollay	3W
 Elem Klimov	2d
 Elemo Cabral	3W
 Elemore Morgan|Elemore Morgan, Jr.	3p
-Elemotho	3Wfmě
+Elemotho	3Wfměǵ
 Elem Treier	3W
-Elen	3mė
+Elen	3mėǻ
 Elena Kitić|Elena	3m
-Elena	2amĒ
+Elena	2amĒȅȏ
 Elena Abajyan	3mĨ
 Elena Abramovna Davidovich	3c
 Elena Acquarone	3r
 Elena Aleksandrovna Afanaseva|Elena Afanasyeva	3p
 Elena Agafonnikova	3EK
-Elena Aganoor	3W
+Elena Aganoor	3Wǵ
 Elena Agaronova	3a
 Elena Agostinelli	3E
 Elena Aižinienė-Atkočiūnaitė	3hm
 Elena A. Jagt-Yazykova	3cy
 Elena Akrita	3W
-Elena Akselrod	3W
+Elena Akselrod	3Wǵ
 Elena Alberti	3E
 Elena Albertini	3W
 Elena Alberti Nulli	3W
@@ -819,7 +836,7 @@ Elena Alexandrovna Krasilshchikova	3cl
 Elena Alexandrovna Selivanova-Gorodkova	3cly
 Elena Alexeevna Ivanova	3cy
 Elena Alexeevna Lyapunova	3cly
-Elena Alexieva	3W
+Elena Alexieva	3Wǵ
 Elena Alice Fossi	3m
 Elena Allen	1E
 Elena Alonso Frayle	3W
@@ -858,7 +875,7 @@ Elena Apeljganec	3E
 Elena Apollonio	3Eī
 Elena Apreleva	3W
 Elena Aprile	3cl
-Elena Aragón de la Torre	3EFj
+Elena Aragón de la Torre	3EFjǦ
 Elena Aranoa	3mĨ
 Elena Arenas	3EG
 Elena Arici	3EV
@@ -909,12 +926,12 @@ Elena Barinova	3d
 Elena Barolo	3a
 Elena Barrena Osoro	3ě
 E. I. Barulina|Elena Barulina	3cly
-Elena Băsescu	2ě
+Elena Băsescu	2ěǴ
 Elena Bashkirova	3mĨ
 Elena Baskina	3m
 Elena Batalova	3E
 Elena Batanova	3E
-Elena Battistini	3EFj
+Elena Battistini	3EFjǤ
 Elena Bauerová	3W
 Elena Bazhina	3EX
 Elena Beatríz Eder	3cly
@@ -928,7 +945,7 @@ Elena Bellò	3Eī
 Elena Bellušová	3ps
 Elena Belmonte	3W
 Elena Beloff	3d
-Elena Belova	2EFcgjl
+Elena Belova	2EFcgjlǬ
 Elena Benarroch	3e
 Elena Bendíková	3E
 Elena Benítez	3E
@@ -950,12 +967,12 @@ Elena Bineva	3E
 Elena Bissolati	3EĬ
 Elena Blasco	3p
 Elena Blatsoura-Flamouraki	3ps
-Elena Blinovskaya	3a
+Elena Blinovskaya	3aǴ
 Elena Blume i Carreras	3EG
 Elena B Malinova	3EX
 Elena Bobrovskaya	3Eī
 Elena Bocharova	3m
-Elena Boeva	3a
+Elena Boeva	3aǴ
 Elena Bogdan	3ET
 Elena Boldea	3cly
 Elena Boldyreva	3cl
@@ -969,7 +986,7 @@ Elena Bonelli	3ad
 Elena Bonetti	3clt
 Elena Bonfanti|Elena Maria Bonfanti	3E
 Elena Bongartz	3mĨ
-Elena Bono	3W
+Elena Bono	3Wǵ
 Elena Bontea	3p
 Elena Bonzanigo	3W
 Elena Borghi	3E
@@ -1003,7 +1020,7 @@ Elena Bronislavovna Antsuta	3r
 Elena Bruckner	3Eī
 Elena Brugger	3E
 Elena Brugioni	3W
-Elena Bruno	1EFj
+Elena Bruno	1EFjǤ
 Elena Brusova	3EFj
 Elena Bucci	3a
 Elena Budai	3EFj
@@ -1032,31 +1049,32 @@ Elena Cánovas	3W
 Elena Cantarone	3a
 Elena Carapetis	3ad
 Elena Carraro	3E
-Elena Carrière	3a
+Elena Carrière	3aǴ
 Elena Carrión	3E
 Elena Cârstea	3m
 Elena Carter Richardson	1n
 Elena Casati	3W
-Elena Cascarano	3EFj
+Elena Cascarano	3EFjǤ
 Elena Cases i Rodríguez	3W
-Elena Cassani	3EFj
+Elena Cassani	3EFjǤ
 Elena Cassin	3ě
 Elena Castagnoli	3a
 Elena Castedo	3W
 Elena Castellanos	3EK
 Elena Castillo	1m
+Elena Castro Suarez	3Ǵ
 Elena Cattaneo	2cly
 Elena Čausova	3EK
-Elena Cazzulani	2W
+Elena Cazzulani	2Wǵ
 Elena Ceampelea	3EG
-Elena Ceaușescu	2cl
+Elena Ceaușescu	2clǽ
 Elena Cecchini	2EĬ
 Elena Celledoni	3clt
 Elena Centeno García	3Wcl
 Elena Čepčeková	3WĴ
 Elena Cernei	3Om
 Elena Červinskienė	3W
-Elena Cester	3EFj
+Elena Cester	3EFjǤ
 Elena Chalova	3ET
 Elena Chausova	3E
 Elena Chazal	3W
@@ -1073,7 +1091,7 @@ Elena Chistilina	3Eī
 Elena Chorvátová	3EX
 Elena Choumilova	3E
 Élena Christodoúlou	3EV
-Elena Chudinova	3W
+Elena Chudinova	3Wǵ
 Elena Chukhray	3a
 Elena Chukovskaia	3cl
 Elena Ciamarra Cammarano	3mpĨ
@@ -1081,7 +1099,7 @@ Elena Cîlcic|Elena Erighina	3E
 Elena Ciordia Domínguez	3p
 Elena Ciubotaru Turcu	3E
 Elena Čiudakova	3Om
-Elena Clementelli	3W
+Elena Clementelli	3Wǵ
 Elena Colas	3EG
 Elena Coletti	3ES
 Elena Colmeiro	3s
@@ -1091,6 +1109,7 @@ Elena Conti	3cly
 Elena Córcoles	3Eī
 Elena Cornalba	3n
 Elena Piscopia|Elena Cornaro Piscopia	2Wclt
+Elena Correa	3Ǵ
 Elena Cosma	3mĨ
 Elena Cotiga	3EK
 Elena Cotta	3a
@@ -1112,7 +1131,7 @@ Elena Dan	1Om
 Elena D'Angri	3Om
 Elena Daniliuk	3ES
 Elena Danilochkina	3EK
-Elena Danilova	3EFj
+Elena Danilova	3EFjǮ
 Elena da Persico	3W
 Elena da Silva	1W
 Elena Dauguvietytė-Kudabienė	3a
@@ -1132,9 +1151,9 @@ Elena Densușianu-Pușcariu	3Ĕ
 Elena de Paz	3cly
 Elena de Roo	3W
 Elena Desderi	3E
-Elena de Toro Aldaria	3EFgj
+Elena de Toro Aldaria	3EFgjǦ
 Elena Deza	3clt
-Elena Dhont	3EFj
+Elena Dhont	3EFjǮ
 Elena di Arzamas	3ė
 Elena Di Cioccio	3a
 Elena Di Liddo	3EN
@@ -1214,9 +1233,9 @@ Elena Fabbri	3EK
 Elena Fabian-Aciu	3W
 Elena Fabris Bellavitis	3W
 Elena Fabrizi	3a
-Elena Fanailova	3W
+Elena Fanailova	3Wǵ
 Elena Fanchini	3E
-Elena Farago	3WĴ
+Elena Farago	3WĴǵ
 Elena Fatalibekova	3EX
 Elena Faus Faus	3m
 Elena Favilli	3W
@@ -1228,10 +1247,10 @@ Elena Feliksovna Usievič	3W
 Elena Fernandez Areizaga|Elena Fernández	3clt
 Elena Fernández	1E
 Elena Fernández Alonso	1W
-Elena Ferrari	3Wclm
+Elena Ferrari	3Wclmǵ
 Elena Ferretti	3m
 Elena Ficara	3ft
-Elena Ficarelli	3EFj
+Elena Ficarelli	3EFjǤ
 Elena Fidatov	3Eī
 Elena Fietta	3EK
 Elena Figurina	3p
@@ -1250,7 +1269,7 @@ Elena Flerova	3p
 Elena Florica|Cristina Florica	3E
 Elena Florinskaya	3a
 Elena Flury	3a
-Elena Fomina	3CEFjn
+Elena Fomina	3CEFjnǯ
 Elena Fons	3m
 Elena Fonseca	3W
 Elena Forbes	3W
@@ -1261,8 +1280,8 @@ Elena Franco	1E
 Elena Franklin	3a
 Elena Freda	3clt
 Elena Frîncu	3E
-Jelena Borissowna Frolowa|Elena Frolova	3Wam
-Elena Funari	3a
+Jelena Borissowna Frolowa|Elena Frolova	3Wamǵ
+Elena Funari	3aǴ
 Elena Furiase	2a
 Elena Gaberell	3E
 Elena Gabouri	3Om
@@ -1315,7 +1334,7 @@ Elena Giurcă	3ES
 Elena Giusti	3am
 Elena Gjorgjievska	3E
 Elena Gladilina	3mĨ
-Elena Glazova	3Wm
+Elena Glazova	3Wmǵ
 Elena Glebova|Jelena Glebova	3E
 Elena Glurjidze	3n
 Elena Gnecco	3Eaī
@@ -1330,11 +1349,11 @@ Elena Golovina	3E
 Elena Golukhova	3cl
 Elena Gómez	1EG
 Elena Gómez-Díaz	3cy
-Elena González	1a
+Elena González	1aǴ
 Elena González-Blanco García	3W
 Elena González Lolo	3E
 Elena González Rey	3Wcly
-Elena Goode	3a
+Elena Goode	3aǷ
 Elena Gorbacheva	3EFj
 Elena Gorbunova	3cl
 Elena Gorlova	3E
@@ -1363,7 +1382,7 @@ Elena Guimarães	3AE
 Elena Guiu i Lapena	3E
 Elena Gurevich	3mĨ
 Elena Gurgulescu	3a
-Elena Guro	2Wp
+Elena Guro	2Wpǵ
 Elena Gurova	3EGclĔ
 Elena Gusano Galindo	3W
 Elena Guseva	3Om
@@ -1377,13 +1396,15 @@ Elena Händler	3m
 Elena Haritonovna Oelivanova|Elena Ulivanova	3E
 Elena Hartmann	3EĬ
 Elena Hassinger	3cl
-Elena Hauer	3EFj
+Elena Hauer	3EFjǣ
 Elena Hayday	3Eī
 Elena Hedeșiu	3E
 Elena Hell	3W
 Elena Hennig	3EK
 Elena Hernández Muñoz	1E
 Elena Hernández Sandoica	3ě
+Elena Herraiz	3ǲ
+Elena Herrera	3Ǵ
 Elena Herzenberg	3Eī
 Elena Herzog	3ad
 Elena Hight	3E
@@ -1395,7 +1416,8 @@ Elena Horvat	2ES
 Elena Hranova	3a
 Elena Hristova	3W
 Elena Hroboňová	3W
-Elena Huelva	3W
+Elena Hueanu	3Ǵ
+Elena Huelva	3Wǲ
 Elena Huerta Múzquiz	3Wp
 Elena Iankova	3m
 Elena Iarkova	3E
@@ -1406,7 +1428,7 @@ Elena Igorevna Golubkova	3cly
 Elena Ilieva	3EK
 Elena Ilinykh	2E
 Elena Illeditsch	3E
-Elena Ilyina	3WĴ
+Elena Ilyina	3WĴǵ
 Elena Michaylovna Ilina|Elena Ilyina	3p
 Elena Ilyinichna Ivanova	3cly
 Elena Ionescu	3m
@@ -1442,7 +1464,7 @@ Elena Jordi	3ad
 Elena Jordy	3a
 Elena Jovanovic	3E
 Elena J Tucker	3cy
-Elena Julve	3EFj
+Elena Julve	3EFjǦ
 Elena Jurevna Starodoeb	3a
 Elena Juricich	3ET
 Elena Kafalieva	3EK
@@ -1451,7 +1473,7 @@ Elena Kalinaitė	3a
 Elena Kaliská	2E
 Jelena Antonowna Kamburowa|Elena Kamburova	3am
 Elena Kamenskikh	3E
-Elena Kampouris	2a
+Elena Kampouris	2aǷ
 Elena Kaneva	3a
 Elena Kaplinskaya	3W
 Elena Kaputskaja	3EK
@@ -1466,9 +1488,9 @@ Elena Kartavenkova	3EFj
 Elena Karyakina	3a
 Elena Katishonok|Yelena Katishonok	3W
 Elena Kats-Chernin	3mĨ
-Elena Katsyuba	3W
-Elena Kazan	3a
-Elena Kazantseva	3Wm
+Elena Katsyuba	3Wǵ
+Elena Kazan	3aǴ
+Elena Kazantseva	3Wmǵ
 Elena Kazelina	3E
 Olena Ivanivna Kazymyrchak-Polonska|Elena Kazimirtchak-Polonskaïa	3cflt
 Elena Kedros	3W
@@ -1492,7 +1514,7 @@ Elena Khrustaleva	2E
 Elena Khusnitdinova	3EK
 Elena Kiesling	3EV
 Jelena Kimowna Popowa|Elena Kimovna Popova	3a
-Elena Kiper	3Wmķ
+Elena Kiper	3Wmķǵ
 Elena Kirkova	3cl
 Elena Nikolaevna Kitaeva|Elena Kitaeva	3p
 Elena Kittnarová	3Om
@@ -1508,7 +1530,7 @@ Elena Kolesnitschenko	3amĨ
 Elena Koleva	3EVW
 Elena Kolina	3W
 Elena Kolomina	3E
-Elena Kolpachikova	3a
+Elena Kolpachikova	3aǴ
 Elena Koltonovska	3mĨ
 Elena Komendrovskaja	3E
 Elena Kömmling	3EV
@@ -1523,7 +1545,8 @@ Jelena Jurjewna Korikowa|Elena Korikova	3am
 Elena Korokozidi	3ET
 Elena Korotkova	3cly
 Elena Kosareva|Yelena Kosareva	3p
-Elena Kössler	3EFj
+Elena Kosmina	3Ǵ
+Elena Kössler	3EFjǟ
 Elena Kostareva	3EFj
 Elena Michaylovna Kostenko|Elena Kostenko	3p
 Elena Kostova	3a
@@ -1531,7 +1554,7 @@ Elena Kostyleva	3EW
 Elena Kostyuchenko	3W
 Elena Kotova	3EWě
 Elena Koumpan	3Wcl
-Elena Kountoura	3EVī
+Elena Kountoura	3EVīǴ
 Elena Kovalova	3E
 Elena Kovylina	3p
 Elena Kozhuharova	3W
@@ -1561,7 +1584,7 @@ Elena Kustarova	3E
 Elena Kutorgienė	3Ĕ
 Elena Kuznetsova	3Ea
 Elena Kvitchenko	3E
-Elena Lacková	3W
+Elena Lacková	3Wǵ
 Elena Lafazanova	3a
 Elena Lago	3Wcly
 Elena Lagorara	3EG
@@ -1577,6 +1600,7 @@ Elena Lapshina	3W
 Elena Lăpușneanu	3EV
 Elena Lara	3cly
 Elena Largacha Ortiz	3p
+Elena Larrea Zepeda Carranza	3ǲǴ
 Elena Lashmanova	2Eī
 Elena Laumenskienė	3mĨ
 Elena Lauri	3am
@@ -1591,7 +1615,7 @@ Elena Lehmann	3ET
 Elena Leliugienė-Žeimaitė	3hm
 Elena Lempp	3cl
 Elena Lengwiler	3E
-Elena Lenina	3W
+Elena Lenina	3WǴ
 Elena Leonardi	3EĬ
 Elena Leoni	3am
 Elena Leonidovna Gasich	3cy
@@ -1615,7 +1639,7 @@ Elena Lieven	3cě
 Elena Liliana Popescu	3Wclt
 Elena Lilik	3E
 Elena Tărîță|Elena Lina	3Eī
-Elena Linari	2EFj
+Elena Linari	2EFjǤǭ
 Elena Lipalit	3E
 Elen Alipova	3E
 Elena Lipschitz	3cl
@@ -1635,7 +1659,7 @@ Elena López Agirre	3Wm
 Elena López Riera	3d
 Elena Loptunova	3E
 Elena Lopukhina	3cl
-Elena Loyo Menoyo|Elena Loyo	3Eī
+Elena Loyo Menoyo|Elena Loyo	3EīǴ
 Elena Lozhkina	3a
 Elena Lozinskaya	3cl
 Elena Luber	3a
@@ -1699,13 +1723,13 @@ Elena Martinelli	3Eī
 Elena Martínez	1a
 Elena Martínez de Madina Salazar	3W
 Elena Martínez Fontes	3cly
-Elena Martínez Pérez	1EFj
+Elena Martínez Pérez	1EFjǦ
 Elena Martínez Rodríguez	1E
 Elena Martinez Rubio	3Wf
-Elena Martín Vivaldi	3W
+Elena Martín Vivaldi	3Wǵ
 Elena Marttila	3p
 Elena Maslova	3E
-Elena Matei	3m
+Elena Matei	3mǴ
 Elena Mathis	3E
 Elena Matous	3E
 Elena Matyushina	3EFj
@@ -1715,12 +1739,13 @@ Jelena Wladimirowna Majorowa|Elena Mayorova	3a
 Elena Mazay	3E
 Elena Mazzoni	3m
 Elena M. Davidian	3cy
-Elena Medel	3W
+Elena Medel	3Wǵ
 Elena Medved	3CEFj
 Elena Meißner	3a
 Elena Melián	3EN
 Elena Melik	3W
 Elena Melke	3EG
+Elena Melnik	3Ǵ
 Elena Melnikova	3E
 Elena Melto	3EK
 Elena Mendoza López	3m
@@ -1736,14 +1761,14 @@ Elena Mezzadra	3p
 Elena Michailidou	3EK
 Elena Michaylovna Fradkina	3p
 Eléna Michéew	3p
-Elena Micheli	3Eī
+Elena Micheli	3Eīǝ
 Elena Micic	3ET
 Elena Micozzi	3E
 Elena Migunova|Yelena Migunova	3E
 Elena Mihajlovna Tager	3W
 Elena Mikalauskaitė-Kriščiūnienė	3hm
 Elena Mikayelian	3m
-Elena Mikhailik	3W
+Elena Mikhailik	3Wǵ
 Elena Mikhailovna Andreeva	3cly
 Elena Mikhailovna Antonova	3cy
 Elena Mikhailovna Bebutova	3p
@@ -1789,7 +1814,7 @@ Elena Moreno	1EKa
 Elena Moreno Scheredre	3W
 Elena Moretti	3E
 Elena Moroșanu	3m
-Elena Morozova	2EFaj
+Elena Morozova	2EFajǯ
 Elena Moshe	3a
 Elena Moskaleva	3p
 Elena Moskalová-Poláková	3EV
@@ -1814,7 +1839,7 @@ Elena Musmanno	3Wcly
 Elena Muteva	3W
 Elena Myers	3EP
 Elena Nábělková	3W
-Elena Nagapetyan	3a
+Elena Nagapetyan	3aǳ
 Elena Naimushina|Yelena Naimushina	3EG
 Elena Napăr	3E
 Elena Napolitano	3m
@@ -1835,17 +1860,18 @@ Elena Nekrasova	3Wp
 Elena Nerazik	3cě
 Elena Neudachena	3EFj
 Elena Neve	3EV
-Elena Nichele	3EFj
+Elena Ng	3Ǵ
+Elena Nichele	3EFjǤ
 Elena Nikolai|Elena Nicolai	1Oam
 Elena Nicolini	3E
-Elena Nicolis	3EFj
+Elena Nicolis	3EFjǤ
 Elena Nicula	3E
 Elena Nijolė Bučiūtė	3r
 Elena Nikashina	3EN
 Elena Nikitaeva	3WmĒķ
 Elena Nikitina	3E
-Elena Nikoghosyan|Elena Yerevan	3mu
-Elena Nikolaeva	3Wcl
+Elena Nikoghosyan|Elena Yerevan	3muǲ
+Elena Nikolaeva	3Wclǵ
 Elena Nikolaevna Abyzova	3mĨ
 Elena Nikolaevna Belousova	3cy
 Elena Nikolaevna Gevorkyan	3cl
@@ -1864,7 +1890,7 @@ Elena Nozdran	3E
 Elena N. Polenova	3cy
 Elena Nurgalieva	3Eī
 Elena Nuzman	3mĨ
-Elena Obono	3EFj
+Elena Obono	3EFjǪ
 Elena Obraztsova	2Oam
 Elena Obrevko	3a
 Elena O'Callaghan	3W
@@ -1911,7 +1937,7 @@ Elena Parkhomenko	3EV
 Elena Pasquinelli	3f
 Elena Passarello	3Wa
 Elena Patroklou	3m
-Elena Patron	3W
+Elena Patron	3Wǵ
 Elena Paunero Ruiz	3cly
 Elena Pautova	3Eī
 Elena Pavel	1EFj
@@ -1937,6 +1963,7 @@ Elena Pérez-Llorca	3a
 Elena Perianu	3mķ
 Elena Perinelli	3EV
 Elena Perino	3a
+Elena Perminova	3Ǵ
 Elena Petker	3am
 Elena Petkienė-Vareikaitė	3hm
 Elena Petlyash	3m
@@ -1958,11 +1985,12 @@ Elena Pirozhkova	3E
 Elena Pirrone	3EĬ
 Elena Pîrțac	3EX
 Elena Pirvan	3ES
-Elena Pisani	3EFj
+Elena Pisani	3EFjǤ
 Elena Pisareva	3W
 Elena Piskun	3EG
 Elena V. Pitjeva|Elena Pitieva	3cl
 Elena P. Kameneva	3cy
+Elena Pla	3Ǵ
 Elena Plaksina	3a
 Elena Plante	3cl
 Jelena Iljinitschna Podkaminskaja|Elena Podkaminskaya	2a
@@ -1972,7 +2000,7 @@ Elena Pogrebizhskaia	3dm
 Elena Poliakova	3n
 Elena Polovina	3EX
 Elena Polyakova	3E
-Elena Poniatowska	2W
+Elena Poniatowska	2Wǵ
 Elena Ponomareva	3E
 Elena Popa	3ESa
 Elena Popea	3p
@@ -1999,7 +2027,7 @@ Elena Pricop	3E
 Elena Pridankina	3ET
 Elena Prieto	3clt
 Elena Produnova|Yelena Produnova	3E
-Elena Proietti	3EFj
+Elena Proietti	3EFjǤ
 Elena Prokina	3Om
 Jelena Igorewna Proklowa|Elena Proklova	3a
 Elena Prokofeva	3E
@@ -2021,6 +2049,7 @@ Elena Radu	3E
 Elena Rainova	3a
 Elena Rakitina	3W
 Elena Rakowska|Helena Rakowska	3Om
+Elena Ralph	1Ǵ
 Elena Ramírez Parra	3cly
 Elena Rastello	3Eī
 Elena Razon	3a
@@ -2040,18 +2069,19 @@ Elena Riabchuk	3E
 Elena Ricardovna Jazvinskaja	3m
 Elena Riccardi	3EK
 Elena Richter	3E
-Elena Ries	3EFj
+Elena Ries	3EFjǣ
 Elena Rigas	3E
 Elena Rise Johnsen	3E
 Elena Rivera	3am
 Elena Rivero Vidovich	3p
 Elena Rivo López	3ě
 Elena Rizzieri	3Om
-Elena Roca	3E
+Elena Roca	3EǴ
 Elena Roch	3EĬ
 Elena Rodighiero	3EK
 Elena Rodrigues	1E
 Elena Roger	1am
+Elena Rogožina	3Ǵ
 Elena Roizen	3m
 Elena Rolando	3EV
 Elena Romagnolo	3Eī
@@ -2067,6 +2097,7 @@ Elena Rossini	3d
 Elena Rostropovich	3mĨ
 Elena Roșu	3E
 Elena Roussanova Lucas	3hmĨ
+Elena Roxana Azoiței	3Ǵ
 Elena Rublak|Elena Rublack	3am
 Elena Ruehr	3m
 Elena Rufanova	3a
@@ -2084,12 +2115,12 @@ Elena Rydzevskaya	3c
 Elena Rykova	3m
 Elena Ryzhikova	3EFj
 Elena Rzhevskaya	3W
-Elena Sadiku	3CEFj
+Elena Sadiku	3CEFjǯ
 Elena Safiulina	3clt
 Elena Safonova	3p
 Elena Sainz	3EFj
 Elena Salamanca	3W
-Elena Salgado	2ě
+Elena Salgado	2ěǽ
 Elena Sali	3ES
 Elena Salibra	3W
 Elena Salvador	1ETa
@@ -2100,15 +2131,15 @@ Elena Sanayeva	3a
 Elena Sánchez|Maria Elena Sanchez	1EN
 Elena Sánchez Valenzuela	3a
 Elena Sangro	3a
-Elena Santarelli	3a
+Elena Santarelli	3aǴ
 Elena Santiago	1WĴ
 Elena Santoni	3EG
 Elena Santonja	3a
-Elena Santos	1EFj
+Elena Santos	1EFjǪǬ
 Elena Sanz	3Om
 Elena Sanz Queiruga	3cl
 Elena Saraivanova	3a
-Elena Satine	2am
+Elena Satine	2amǷ
 Elena Saurel	3a
 Elena Savelyeva	3EU
 Elena Savkina	3E
@@ -2121,7 +2152,8 @@ Elena Schäfer	3m
 Elena Schalina	3E
 Elena Schegaleva	3EFj
 Elena S. Chertoprud	3cly
-Elena Schiavo	3EFj
+Elena Schiavo	3EFjǤ
+Elena Schmidt	1Ǵ
 Elena Schütz	3r
 Elena Schwarz	3ahm
 Elena Scott	1EV
@@ -2132,7 +2164,7 @@ Elena Seeger	3m
 Elena Segal	3WĴ
 Elena Seiple	3E
 Elena Semenova	3W
-Elena Semikina	3ad
+Elena Semikina	3adǴ
 Elena Sennikova	3EV
 Elena Șerban	3E
 Elena Serban-Parvan	3ES
@@ -2164,14 +2196,14 @@ Elena Sheynina	3WĴ
 Elena Shimko	3E
 Elena Shinohara	3E
 Elena Shiripina	3n
-Elena Shirman	3W
+Elena Shirman	3Wǵ
 Elena Shportun	3E
 Elena Shtaerman	3clě
 Elena Shukaeva	3W
 Elena Shukhova	3cl
 Elena Shulgina	3E
 Elena Shumilova	3Om
-Elena Shvarts	3W
+Elena Shvarts	3Wǵ
 Elena Sidneva	3E
 Elena Siegman	3m
 Elena Sigalova	3mu
@@ -2219,7 +2251,7 @@ Elena Steffensen	3EX
 Elena Ștefoi	3W
 Elena Steinemann	3EV
 Elena Stejko	3a
-Jelena Grigorjewna Stepanenko|Elena Stepanenko	3Wam
+Jelena Grigorjewna Stepanenko|Elena Stepanenko	3Wamǵ
 Elena Stepanova Sinova	3cly
 Elena Stern	3E
 Elena Stikhina	3Om
@@ -2255,13 +2287,14 @@ Elena Țau	3Wě
 Elena Tchaikovskaia	3E
 Elena Tchalidy	3cl
 Elena Tchalykh	3EĬ
+Elena Tedesco	3Ǵ
 Elena Tejada-Herrera	3p
 Elena Telbis	3a
 Elena Temnikova	2m
 Elena-Teodora Cadar	3ET
 Elena Teodorini	3Om
 Elena Ter-Avakyan	3p
-Elena Terekhova	3EFj
+Elena Terekhova	3EFjǮ
 Elena Tereshina	3ES
 Elena Terlevich	3cl
 Elena Tice	3E
@@ -2310,9 +2343,9 @@ Elena Uskova	3E
 Elena Ustiugova	3E
 Elena Utkina	3E
 Elena Utrobina	3EĬ
-Hélène Vacaresco|Elena Văcărescu	2W
+Hélène Vacaresco|Elena Văcărescu	2Wǵ
 Elena Vacvalová	3a
-Jelena Wladimirowna Wajenga|Elena Vaenga	2Wam
+Jelena Wladimirowna Wajenga|Elena Vaenga	2Wamǵ
 Elena Valentini	3EĬ
 Elena Valerievna Kobozeva	3cly
 Elena Vallortigara	3Eī
@@ -2337,10 +2370,10 @@ Elena Veiga Rilo	3W
 Elena Velevska	3mĒ
 Elena Velez	3e
 Elena Vella	3EK
-Elena Venttsel	3Wclt
+Elena Venttsel	3Wcltǽ
 Elena Vera	1W
 Elena Verdes Montenegro	3p
-Elena Verdugo	3a
+Elena Verdugo	3aǷ
 Elena Verni	3Om
 Elena Vesnaver	3W
 Elena Vianu	3Wp
@@ -2350,14 +2383,14 @@ Elena Villagrasa Ferrer	3cl
 Elena Villamandos	3W
 Elena Vyacheslavovna Iljina|Elena V. Ilyina	3cly
 Elena Vintilă	3E
-Elena Virgili	3EFj
+Elena Virgili	3EFjǤ
 Elena Vitalevna Doronina	3a
 Elena Vitalevna Kotsjneva	3EFgj
 Elena Viunova	3a
 Elena Vivar	3cly
 Elena Viviani	3E
-Elena Vizuete	3EFj
-Elena Vlădăreanu	3W
+Elena Vizuete	3EFjǦ
+Elena Vlădăreanu	3Wǵ
 Elena Vladimirovna Chitaykina	3E
 Elena Vladimirovna Fishtik	3m
 Elena Vladimirovna Koetirjova	3a
@@ -2395,7 +2428,8 @@ Elena Yamskih	3E
 Elena Yaramova	3EV
 Elena Yaryshka	3ET
 Elena Yávar	3EK
-Elena Y. Danko|Olena Danko	3Wp
+Elena Y. Danko|Olena Danko	3Wpǵ
+Elena/Yelena|Yelena	3Ȍ
 Elena Yermalovich	3W
 Elena Yezhova	3Oam
 Elena Yoncheva	3d
@@ -2404,7 +2438,7 @@ Elena Zadvornova	3E
 Elena Zaharia	3E
 Elena Zaharia Filipaș	3W
 Elena Zakharova	3a
-Elena Žalinkevičaitė	3Wa
+Elena Žalinkevičaitė	3Waǵ
 Elena Zamolodchikova	2EG
 Elena Zamora	3am
 Elena Zangor	3E
@@ -2412,7 +2446,7 @@ Elena Zaniboni	3m
 Elena Zaremba	3Om
 Elena Zareschi	3a
 Elena Zaretskaya	3cl
-Jelena Saslawskaja|Elena Zaslavskaja	3W
+Jelena Saslawskaja|Elena Zaslavskaja	3Wǵ
 Elena Zdrokova	3E
 Elena Zeid Cecilia	3E
 Elena Zelenskaya	3Om
@@ -2430,8 +2464,9 @@ Elena Zoubareva	3Om
 Elena Zuasti	3a
 Elena Zubkova	3EFj
 Elena Zucotti	3a
+Elen Černá	3Ǵ
 Elen Christensen	3s
-Elend	3m
+Elend	3mȀ
 E Lendell Cockrum|Elmer Lendell Cockrum	3cy
 Elendil	2E
 Elen Dosia	3Om
@@ -2442,19 +2477,19 @@ Elene Arandia	3m
 Elene Askurava	3a
 Elene Chijavadze	3cy
 Elene Chokheli	3am
-Elene Dariani	3W
+Elene Dariani	3Wǵ
 Elene Didimamishvili	3W
-Elene Errasti	3EFj
+Elene Errasti	3EFjǦ
 Elene Fresco	3E
 Elene Gedevanishvili	2E
 Elene Gokieli	3E
 Elene Golgevit	3Om
 Elen Egryn	3W
-Elene Guridi	3EFj
+Elene Guridi	3EFjǦ
 Elene Gurtubay	3EFj
 Elene Kebadze	3E
 Elene Kipshidze	3a
-Elene Lete	3EFgj
+Elene Lete	3EFgjǦ
 Elene Lizarralde	3a
 Elene Lucia Ameur	3a
 Elene Lukhutashvili	3p
@@ -2471,7 +2506,7 @@ Elene Tsagareishvili	3ě
 Elene Tsereteli	3WĴ
 Elene Tsimakuridze	3am
 Elen Evans	3EĪ
-Elene Viles	3EFj
+Elene Viles	3EFjǦ
 Elen Feuerriegel	3c
 Elen Fossheim Betanzo	3W
 Elen Gócza	3cly
@@ -2480,6 +2515,7 @@ Elen Gwdman	3W
 Elen Hakobyan	3E
 Eleni|Eleni Tzoka	3muĒ
 Eleni Adamopoulou	3m
+Eleniak	3Ȅ
 Eleni Aklillu	3cy
 Eleni-Alexandra Amburger	3c
 Eleni and Souzana Vougioukli	3mĀā
@@ -2489,11 +2525,12 @@ Eleni Antoniou-Antonakou	3W
 Eleni Apostolopoulou	3a
 Eleni Artymata	3Eī
 Eleni Avlonitou	3EN
-Eleni Benson	3EFj
+Eleni Balogh	3Ǵ
+Eleni Benson	3EFjǬ
 Eleni Boukoura-Altamoura	3p
 Eleni Chalkousi	3a
 Eleni Chatziargyri	3a
-Eleni Chatzidou	3m
+Eleni Chatzidou	3mǲ
 Eleni Chatziliadou	3E
 Eleni Christofi	3ET
 Eleni Deliyanni	3EN
@@ -2591,7 +2628,7 @@ Eleni Prelorentzou	3E
 Eleni Prokopiou	3a
 Eleni Prosalenti	3p
 Eleni Qirici	3a
-Eleni Rantou	3a
+Eleni Rantou	3aǳ
 Eleni Rapti	3Wc
 Eleni Rittmann	3EFj
 Eleni Rossides	3ET
@@ -2599,7 +2636,7 @@ Eleni Saich	3EFj
 Eleni Samaritaki	3Eī
 Eleni Sarantiti	3W
 Eleni Schindler-Kaudelka	3c
-Eleni Sikelianos	3W
+Eleni Sikelianos	3Wǵ
 Eleni Stamidou	3Om
 Eléni Stathopoulou	3p
 Eleni Stavridou	3E
@@ -2608,12 +2645,12 @@ Elenita Binay	3Ĕ
 Eleni Tampasi	3E
 Elenita Santos	3m
 Eleni Teloni	3Eī
-Eleni Theocharous	3WĔ
+Eleni Theocharous	3WĔǵ
 Eleni Torossi	3W
 Eleni Tsaligopoulou	3m
 Eleni Ttakka	3EFgj
 Elenium	3m
-Eleni Vakalo	3W
+Eleni Vakalo	3Wǵ
 Eleni Valavani	3W
 Eleni Varikas	3Wf
 Eleni Vasileiou	3EK
@@ -2636,7 +2673,8 @@ Elenoa Korowaqa	3E
 Eleno de Céspedes	3Ĕ
 Eleno di Alessandria	3ė
 Eleno Guzmán	3a
-Elenoire Casalegno	3a
+Elenoire Casalegno	3aǴ
+Elenora	3ȍȏ
 Elenora Tzolakovna Gabrieljan|Eleonora Gabrielian	3cly
 Elenore Plaisted Abbott|Elenore Abbott	3p
 Elenore Meherin	3W
@@ -2653,28 +2691,31 @@ Elen Roger Jones	3a
 Elen Sagmo Melhus	3EFj
 Elen Shakirova	3EK
 Elen Smile	3m
+Elentínus	3ȏ
+Elenurm	3ȇ
 Elen Willard	3a
 Elen Wyn	3W
 Elen Yesayan	3EN
 Eleny Ionel	3clt
-Eleodoro Barrientos	3EF
+Eleodoro Barrientos	3EFǫ
 Eleodoro Campos	3mu
 Eleodoro Damianovich	3Ĕĝ
 Eleodoro Lobos	3ě
 Eleodoro Marenco	3p
-Eleodoro Vargas Vicuña	3W
+Eleodoro Vargas Vicuña	3Wǵ
 Eleoenai Tompte	3EF
 Eleomar Puente Carbonell	3p
 Eléona Uhl	3W
 Eleoncio Mercedes	3EU
 Eleonoora Kauhanen	3a
+Eleonora	3ȏ
 Eleonora Abbagnato	3an
 Eleonora Abramovna Bloch|Leonora Abramivna Blokh	3s
 Eleonora Afanasyeva	3EG
 Eleonora Aguiari	3W
 Eleonora Aksiutina	3m
-Eleonora Albrecht	3adm
-Eleonora Alekseevna Anokhina	3W
+Eleonora Albrecht	3admǴ
+Eleonora Alekseevna Anokhina	3Wǵ
 Eleonora Almonti	3m
 Eleonora Alverà	3E
 Eleonora Alvisi	3ET
@@ -2684,26 +2725,28 @@ Eleonora Bacciotti	3Eī
 Eleonora Barbieri Masini	3ě
 Eleonora Bargili	3p
 Eleonora Barudžija	3m
+Eleonora Beatrice Carrillo Alamanni	3Ǵ
 Eleonora Belcamino	3a
 Eleonora Bellini	3W
-Eleonora Benucci	3EFj
+Eleonora Benfatto	3Ǵ
+Eleonora Benucci	3EFjǤ
 Eleonora Bergman	3rě
 Eleonora Berlanda	3Eī
 Eleonora Bianchi	3a
-Eleonora Binazzi	3EFj
-Eleonora Bischi	3EFj
+Eleonora Binazzi	3EFjǤ
+Eleonora Bischi	3EFjǤ
 Eleonora Blasius	3p
 Eleonora Bolla	3a
 Eleonora Bonafini	3E
 Eleonora Bracco	3c
 Eleonora Brigalda	3p
-Eleonora Brigliadori	3a
+Eleonora Brigliadori	3aǴ
 Eleonora Brown	3a
 Eleonora Bruno	3EV
 Eleonora Bruzual	3W
-Eleonora Buiatti	3EFgj
+Eleonora Buiatti	3EFgjǤ
 Eleonora Buratto	3Om
-Eleonora Bussu	3EFj
+Eleonora Bussu	3EFjǤ
 Eleonora Cadeddu	3a
 Eleonora Cantamessa	3Ĕ
 Eleonora Carboniers	3W
@@ -2712,16 +2755,16 @@ Eleonora Cassano	3n
 Eleonora Catsigeras	3Wclt
 Eleonora C. Caruso	3W
 Eleonora Cecchini	3EFj
-Eleonora Charlotta d'Albedyhll	3W
+Eleonora Charlotta d'Albedyhll	3Wǵ
 Eleonora Ciabocco	3EĬ
 Eleonora Comito	3EK
 Eleonora Constantia Ulich	3a
 Eleonora Contucci	3Om
 Eleonora Corti Francini	3cly
-Eleonora Cortini	3a
+Eleonora Cortini	3aǴ
 Eleonora Costa	3E
 Eleonora Costi	3EK
-Eleonora Cunsolo	3EFj
+Eleonora Cunsolo	3EFjǤ
 Eleonora Curtabbi	3Eī
 Eleonora Cybo	3W
 Eleonora Dalprà	3E
@@ -2735,8 +2778,8 @@ Eleonora De La Peña	3Om
 Eleonora de Lucena	3Ĳ
 Eleonora De Marchi	3E
 Eleonora De Paolis	3E
-Leonora d'Este|Eleonora d’Este	3m
-Eleonora Dimakos	3d
+Leonora d'Este|Eleonora d’Este	3mǼ
+Eleonora Dimakos	3dǴ
 Eleonora Di Miele	3an
 Eleonora Di Nezza	3clt
 Eleonora Di Ruscio	3a
@@ -2752,7 +2795,7 @@ Eleonora Enăchescu	3Om
 Eleonora Farina	3EĬ
 Eleonora Fauner	3E
 Eleonora Fersino	3EV
-Leonor da Fonseca Pimentel|Eleonora Fonseca Pimentel	3W
+Leonor da Fonseca Pimentel|Eleonora Fonseca Pimentel	3Wǵ
 Eleonora Frigo	3E
 Eleonora Furlan	3EV
 Eleonora Fyodorovna Tyutcheva|Eleonora Tyutcheva	3W
@@ -2765,7 +2808,8 @@ Eleonora Gay	3E
 Eleonor Ågeryd	3m
 Eleonora Giorgi	2Ea
 Eleonora Giovanardi	3a
-Eleonora Goldoni	3EFj
+Eleonora Goldoni	3EFjǤǮ
+Leonor Gonzaga, Duquesa de Urbino|Eleonora Gonzaga	3Ǵ
 Eleonora Grigoryan	3cly
 Eleonora Grossi	3Om
 Eleonora Grzondziel-Majzel	3m
@@ -2792,14 +2836,16 @@ Eleonora Lascala	3EK
 Eleonora Lev	3W
 Eleonora Lo Bianco	3EV
 Eleonora López	3ě
-Eleonora Luthander	3W
+Eleonora Luthander	3Wǵ
 Eleonora Magaddino	3EK
+Eleonora Mancheva	3Ǵ
 Eleonora Mandalian	3WĴ
 Eleonora Marchetti	3E
 Eleonora Marchiando	3E
 Eleonora Maria del Carretto	3W
 Eleonora Maria Rosalia von Liechtenstein	3W
 Eleonora María Smolensky	3W
+Eleonora Masalab	3Ǵ
 Eleonora Matulaitė	3a
 Eleonora Mazzoni	3Wa
 Eleonora Meleti	3W
@@ -2818,26 +2864,27 @@ Eleonora Morana	3a
 Eleonora Niemen	3m
 Eleonora Nikolaevna Tomm	3Om
 Eleonora-Noga Alberti	3Om
-Eleonora Oliva	3EFj
+Eleonora Oliva	3EFjǤ
 Eleonora Palmas	3EK
 Eleonora Patuzzo	3EĬ
 Eleonora Pavisic-Filipovic	3W
-Eleonora Pedron	3a
+Eleonora Pedron	3aǴ
 Eleonora Peroncini	3E
 Eleonora Petit Bon	3p
-Eleonora Petralia	3EFj
+Eleonora Petralia	3EFjǤ
 Eleonora Petrowna Schaschkowa|Eleonora Shashkova	3a
-Eleonora Piacezzi	3EFj
+Eleonora Piacezzi	3EFjǤ
 Eleonora Piradova	3mĨ
 Eleonora Pirouzyan	3cy
 Eleonora Platania	3E
 Eleonora Prokhitskaya	3a
-Eleonora Prost	3EFj
+Eleonora Prost	3EFjǤ
 Eleonora Pylypenko-Myroniuk	3m
-Eleonora Ramirez de Montalvo	3W
+Eleonora Ramirez de Montalvo	3Wǵ
 Eleonora Rangelova	3EK
 Eleonora Ratkeviča	3W
 Eleonora Requena	3W
+Eleonora Resta	3Ǵ
 Eleonora Reti	3a
 Eleonora Reytharová	3s
 Eleonora Reznik	3mĨ
@@ -2846,10 +2893,10 @@ Eleonora Romanescu	3p
 Eleonora Romanova	3E
 Eleonora Rossi	3Eī
 Eleonora Rossi Drago	2a
-Eleonora Rosso	3EFj
+Eleonora Rosso	3EFjǤ
 Eleonora Rozanek	3p
 Eleonora Säfström	3Oam
-Eleonora Salamon	3EFj
+Eleonora Salamon	3EFjǤ
 Eleonóra Sándorová	3W
 Eleonora Sarti	3E
 Eleonora Saveljeva	3cě
@@ -2866,13 +2913,13 @@ Eleonora Sofia Barnekow	3p
 Eleonora Soldo	3EĬ
 Eleonora Solovei	3W
 Eleonóra Soltis	3a
-Eleonora Šomková	3W
+Eleonora Šomková	3Wǵ
 Eleonora Stankovic	3E
 Eleonora Stebliak	3n
 Eleonora Stechniska	3a
 Eleonora Strobbe	3E
 Eleonora Suleymenova	3cl
-Eleonora Svanberg	3clt
+Eleonora Svanberg	3cltǲ
 Eleonóra Téglási	3EFgj
 Eleonora Testeļeca	3m
 Eleonora Timpani	3a
@@ -2884,7 +2931,7 @@ Eleonora Troja	3c
 Eleonora Trombetta	3E
 Eleonora Tscherning	3Wp
 Eleonora Useinova	3E
-Eleonora Vallone	3a
+Eleonora Vallone	3aǴ
 Eleonora Vandi	3Eī
 Eleonora Vardanian	3m
 Eleonora Vargas	3a
@@ -2916,6 +2963,7 @@ Eleonor Bindman	3mĨ
 Eleonor Bruno	3İ
 Eleonor Carreras Torrescasana	3p
 Eleonor de Floer	3a
+Eleonore	3ȏ
 Éléonore-Aglaé-Marie Despierres	3ě
 Éléonore Anne de Steuben	3p
 Eleonore Auegg-Dilg	3p
@@ -2930,7 +2978,7 @@ Eleonore Caburet	3E
 Eleonore Christine Harboe	3p
 Eleonore Condorussi	3a
 Éléonore Cordier	3EV
-Éléonore Costes	3adm
+Éléonore Costes	3admǲ
 Eleonore Daniel	3a
 Eléonore Darmon	3m
 Eleonore de Ahna	3Om
@@ -2954,7 +3002,7 @@ Eleonore Frey	3W
 Éléonore Goldberg	3Wdp
 Éléonore Grossemy	3EK
 Eleonore Heerwart	3W
-Eleonore Hendricks	3a
+Eleonore Hendricks	3aǷ
 Eléonore Hirt	3a
 Eleonore Hodys	3Ĕ
 Leonor Juliana de Brandemburgo-Ansbach|Eleonore Juliane of Brandenburg-Ansbach	3Wm
@@ -2968,6 +3016,7 @@ Eleonore Kötter	3p
 Éléonore Laloux	3W
 Eleonore Lange	3s
 Eleonore Lehmann	3EN
+Eleonore Lilja	3Ǵ
 Eleonore Lingnau-Kluge	3mp
 Éléonore Loiselle	3a
 Eleonore Lorenz	3W
@@ -2995,7 +3044,7 @@ Eleonore Schikaneder	3am
 Eleonore Schmidt-Herrling	3Wp
 Eleonore Schoenfeld	3m
 Eleonore Schönmaier	3W
-Eleonore Schrader	3EFj
+Eleonore Schrader	3EFjǣ
 Eleonore Schroth	3a
 Eleonore Schwarz	3Om
 Éléonore Sioui	3W
@@ -3006,8 +3055,9 @@ Eleonore Tchakarova	3ET
 Eleonore Thon	3W
 Eleonore Trefftz	3clt
 Eleonore Vondenhoff	3a
+Eleonore von Habsburg|Archduchess Eleonore of Austria	3Ǵ
 Eleonore von Mülinen	3s
-Eleonore von Münster	3W
+Eleonore von Münster	3Wǵ
 Eleon von Rommel|Eleonore von Rommel	3Ws
 Eleonore von Thun-Hohenstein	3W
 Eleonore von Trapp	3m
@@ -3038,7 +3088,7 @@ Elephant Kashimashi	36m
 Elephant Kind	3m
 Elephant Man	3mā
 Elephant Micah	3m
-Éléphant mouillé	3a
+Éléphant mouillé	3aǳ
 Elephant Sessions	3m
 Elephants From Neptune	36m
 Elephant Stone	3m
@@ -3057,9 +3107,11 @@ Eleri o Gwytherin	3ė
 Eleri Pryse	3cl
 Eleri Siôn	3m
 Eleri Smart	3E
+Eleršek	3ȇ
 Eler Siim	3ES
 Elerson Smith	3EĪ
 Elert Bode	3Wa
+Ēlerte	3ȇ
 Elert Thiele	3s
 Eleryn Tiit	3m
 Elery Ronald Becker	3cy
@@ -3067,40 +3119,47 @@ Elesbão de Axum	2ė
 Elesde	3m
 Éle Semog	3W
 Elese Sommerová	3E
-Elesky	3mĨ
+Elesky	3mĨǲ
 El Espartero	3E
+Elessandra Dartora	3Ǵ
 El Estudiante	3E
+Eleta	3ȅ
 Eleta Kingsley	3EF
 Élété Rimtobaye	3a
 Eletheria Rigou	3a
 Eletise Fiatoa	3E
+Eletta	3ȍ
 Elette Boyle	3cl
 Eletto Alessandri	3E
 Eletto Contieri	3Eī
+Elettra	3ȍ
 Elettra Bisetti	3a
 Elettra Costantini	3E
 Elettra de Col	3E
 Elettra Ferretti	3EK
-Elettra Lamborghini	3m
+Elettra Lamborghini	3mǴ
 Elettra Morini	3n
 Elettra Neroni	3E
 Elettra Olivotto	3E
 Elettra Raggio	3ad
 Elettra Romani	3a
+Elettra Rossellini Wiedemann	3Ǵ
 Elettra Stamboulis	3W
 Elettra Stimilli	3f
 Elettrio Corda	3W
 Eleucadia Vargas	3E
-Eleuchadius	3ė
+Eleuchadius	3ėǻ
 Eleudis Valentim	3AE
 Eleusa Coronel	3ĳ
 Eleu Salvador	3mı
 Eleuses Paiva	3Ĕĳ
 Eleuteria Kountouri	3Wp
 Eleuteria Lhavanguane	3EK
+Eleuterio	3ȍ
 Eleuterio Anguita Hinojosa	3EĬ
 Eleuterio Antón	3Eī
 Eleuterio Blasco Ferrer	3ps
+Eleutério de Bizâncio|Eleutherius of Byzantium	3ǻ
 Eleuterio Felipe Tiscornia|Eleuterio F. Tiscornia	3W
 Eleuterio Fernández Huidobro	3W
 Eleutério Francisco de Sousa	3ĳ
@@ -3120,24 +3179,25 @@ Eleuterio Riccardi	3ps
 Eleuterio Rivera	3EU
 Eleuterio Rodolfi	3ad
 Eleuterio Sánchez|Eleuterio Sánchez Rodríguez	3W
-Eleuterio Santos	3EF
+Eleuterio Santos	3EFǦǯ
 Eleuterio Tapia	3m
-Papa Eleutério|Eleuterus	1ė
+Papa Eleutério|Eleuterus	1ėǻ
 Eleuth. E. Eleutheriadēs	3W
 Éleuthère Brassart	3cě
 Eleuthère De Potter	3p
 Eleuthère Irénée du Pont	3c
 Eleuthère Mascart	3c
-Eleutherius	3ė
+Eleutherius	3ėǻ
 Eleutherius and Antia	3ė
 Eleutherius of Auxerre	3ė
+Eleutherius of Nicomedia	3ǻ
 Eleutherius of Tournai	3W
 Eleutherius Winance	3f
 Elevation Rhythm	3m
 Elevation Worship	3m
 Elevator Suite	3Ā
 Eleven	3m
-Eleven Mo	3am
+Eleven Mo	3amǴ
 Eleventh Dream Day	3m
 The Eleventh House	3m
 eleventyseven	3m
@@ -3145,12 +3205,13 @@ Eleven Yao	3Ea
 Elevine Heede	3m
 Elevter Andronikashvili	3c
 E. Levy	3p
-Elexa Bahr	3EFj
+Elexa Bahr	3EFjǫǬ
 E'Lexis Hollis	3Eī
 Elexorien	3m
 Elex Price	3EĪ
 Eleyas Hossain	3m
 Eley Sephora Baelenge	3E
 Eley Williams	3W
+Élez	3ȅ
 Elez Biberaj	3ě
 Elez Kadria	3a

@@ -14,6 +14,7 @@ Amacuzac	3cnŜ
 MS Amadea|Amadea	3N
 Amadea	3N
 Amade-Bajzáth-Pappenheim-Károlyi Castle|Amade-Bajzáth-Pappenheim-Károlyi	3Bk
+Amadense Esporte Clube	3ǂ
 Amadeo	3acŪ
 Lago Amadeus|Lake Amadeus|Amadeus	2L
 Amadjuak Lake|Amadjuak	2L
@@ -35,16 +36,16 @@ FC Amager|Amager	3t
 Amager Boldklub af 1970	3t
 Amager FF	3Ot
 Amagermuseet	3u
-Mount Amagi|Amagi	2mv
 Japanese aircraft carrier Amagi|Amagi	2N
 Japanese battlecruiser Amagi|Amagi	3N
 Japanese corvette Amagi|Amagi	3N
+Mount Amagi|Amagi	2mv
 Amagi	3acń
 Amagi Historical Museum|Amagi Historical	3u
 Japanese destroyer Amagiri|Amagiri	2N
 Amagiri Castle|Amagiri	3Bk
-Amagoi Falls|Amagoi	3BC
 Mount Amagoi|Amagoi	3m
+Amagoi Falls|Amagoi	3BC
 Amagoi Dake	3m
 Amagoi Yama	3m
 Amagunze	3cfš
@@ -57,8 +58,8 @@ Amaißbichl	3m
 Amaj Castle|Amaj	3Bk
 Amajac River|Amajac	3r
 Rio Amajari|Amajari River|Amajari	3R
-Amak Volcano|Amak	2mv
 Ilha Amak|Amak Island|Amak	2i
+Amak Volcano|Amak	2mv
 Mount Amakazari|Amakazari	3m
 Ilha Amaknak|Amaknak Island|Amaknak	2i
 Japanese escort ship Amakusa|Amakusa	3N
@@ -70,8 +71,8 @@ Amakusa Seto Bridge|Amakusa Seto	3o
 Amalāpuram	3acĿ
 Amalat	3r
 Amal Club Belksiri	3t
-Amalfi Cathedral|Amalfi	2Bg
 Amalfi|RN Amalfi	2Nsğł
+Amalfi Cathedral|Amalfi	2Bg
 Amalgamated Football Club Totton|A.F.C. Totton	3Otā
 Amalia	3N
 Amaliabrug	3o
@@ -85,8 +86,8 @@ Amalner	3acĿ
 Amalou	3cfœ
 Åmåls hembygdsmuseum	3u
 Åmåls kyrka	3g
-Amalthea Peak|Amalthea	3m
 MV Amalthea|Amalthea	3N
+Amalthea Peak|Amalthea	3m
 Amal Tiznit	3t
 Amalvas	3L
 Rio Amambaí|Amambaí River|Amambaí	3R
@@ -141,7 +142,7 @@ Amaraji	3c
 Praia de Amaralina|Amaralina Beach|Amaralina	3p
 Lago Amaramba|Lake Amaramba|Amaramba	3L
 Amarante do Maranhão	3c
-Amarante Futebol Clube|Amarante FC	3Ot
+Amarante Futebol Clube|Amarante FC	3Otǁ
 HMS Amaranthe|Amaranthe	3N
 HMS Amaranthus|Amaranthus	3N
 USS Amaranthus|Amaranthus	3N
@@ -152,7 +153,7 @@ Amarāvati River|Amarāvati	2r
 Amaravati Archaeological Museum|Amaravati Archaeological	3Bu
 Amardalay	3acř
 Amardus	3r
-Futebol Clube de Amares|FC Amares|Amares	3Ot
+Futebol Clube de Amares|FC Amares|Amares	3Otǁ
 Amares	3ceŭ
 Amarete	3csē
 Deserto de Amargosa|Amargosa Desert|Amargosa	2d
@@ -197,7 +198,7 @@ Amasya Castle|Amasya	3Bk
 Amasya University|Amasya	3U
 Amasya Clock Tower	3BT
 Amasya Saraydüzü Barracks	3u
-Amasyaspor	3t
+Amasyaspor	3tǁ
 Amata River|Amata	3r
 Amatán	3cnŜ
 Ilha Amatari|Amatari	3I
@@ -237,7 +238,7 @@ Amavita	3M
 Amawalk Reservoir	3L
 Amaxac de Guerrero	3cnŜ
 A. Max Brewer Bridge|A. Max Brewer	3o
-Amax Esporte Clube	3bt
+Amax Esporte Clube	3btǂ
 Amay	3ceď
 Amayuca	3cnŜ
 Amayuelas de Arriba	3ceī
@@ -245,15 +246,15 @@ Amazar	3cerŲ
 Amazcala	3cnŜ
 Amazing Grace	3N
 Amazing Oriental	3M
+RMS Amazon|Amazon	2N
 rio Amazonas|Amazon River|Amazonas|Amazon	1R
 HMS Amazon|Amazon	2N
-RMS Amazon|Amazon	2N
 Amazon	3N
 USS Amazon|Amazon	3N
-CT Amazonas|Amazonas	3N
-Fragata a vapor Amazonas|Amazonas	3N
 Ilha Amazonas|Amazonas	3I
-Amazonas Futebol Clube	3bt
+Fragata a vapor Amazonas|Amazonas	3N
+CT Amazonas|Amazonas	3N
+Amazonas Futebol Clube	3btǂ
 Amazon Books	3M
 Amazon Callao FC|Amazon Callao	3Ā
 Amazone	3N
@@ -330,8 +331,8 @@ Ambel	3ceī
 Ambelókipoi	3ceĵ
 Ambelos Syrou	3i
 Ambène	3r
-Amber Island|Amber	3i
 River Amber|Amber	3r
+Amber Island|Amber	3i
 USS Amber|Amber	3N
 Amber Mountain|Amber	3m
 Amber museum|Amber	3u
@@ -409,7 +410,7 @@ Mount Ambohitra|Ambohitra	3m
 Ambohitrandriamanitra	3cfŕ
 Ambohitrolomahitsy	3cf
 Ambohitseheno	3cfŕ
-AC Amboise|Amboise	3Ot
+AC Amboise|Amboise	3Otǀ
 Amboise	3ceĮ
 Amboli	3BC
 Ambon	2aceĮ
@@ -424,8 +425,8 @@ Ambovombe	3cf
 Amboy	3cnƇƛƵ
 Amboy Crater	3mv
 Amboyna Cay	3i
-Ambra|RN Ambra	2Ncerł
 Castelo de Ambra|Castell d'Ambra|Ambra	3Bk
+Ambra|RN Ambra	2Ncerł
 Ambrakia II	3N
 Palácio de Ambras|Ambras Castle|Ambras	2Bu
 Ambre-Bobaomby	3m
@@ -501,7 +502,7 @@ Amedeo Lia Civic Museum|Amedeo Lia Civic	3Bu
 Amedeo Matacena	3N
 Amedichi River|Amedichi	2r
 Amedroz Lake|Amedroz	3L
-Amed S.F.K.|Amedspor	2t
+Amed S.F.K.|Amedspor	2tǁ
 Ameenjärvi	3L
 Ameenpur Lake|Ameenpur	3L
 Ameen Rihani Museum|Ameen Rihani	3Bu
@@ -518,9 +519,9 @@ Amelangplatte	3m
 Ilha Amélia|Amelia Island|Amélia	2i
 Amelia Cathedral	3Bg
 Amelia Court House	3cnƇƴ
+SS Amelia Earhart|Amelia Earhart	3N
 Amelia Earhart Peak|Amelia Earhart	3m
 Amelia Earhart Bridge|Amelia Earhart	3Bo
-SS Amelia Earhart|Amelia Earhart	3N
 Amelia Gordon	3N
 Amélia III|USS Yacona|Yacona	3N
 Amelia Island Museum of History	3u
@@ -533,19 +534,19 @@ Amendingen	3ceĤ
 Amendolara	3ceł
 Amendolea	3r
 AMEP Parekklisia	3Ot
-Amer	2r
 Castelo de Amer|Castell de Sa Punta de n'Amer|Amer	3BT
+Amer	2r
 Amera	3N
 Amerang	3ceĤ
 Amerbach Cabinet	3Bu
-USS America|America	2N
+Ilha América|América	3I
+French ship America|America	3N
 Museu da América|Museum of the Americas|América	2Bu
 SS América|América|America	2N
+USS America|America	2N
 America	2MNcemţ
 America des Cayes|America FC|America	3t
 HMS America|America	2N
-French ship America|America	3N
-Ilha América|América	3I
 América de Cali B	3Ā
 Sociedad Anónima Deportiva América S. A.|América de Cali Femenino	3t
 América de Chimaltenango	3t
@@ -553,18 +554,18 @@ América de Manta	3tĀ
 Club Deportivo América|América de Quito	3tĀ
 América de Rancagua	3tĀ
 América Dourada	3c
-América Futebol Clube|América Foot-Ball Club	1bt
-America Football Club	2bt
+América Futebol Clube|América Foot-Ball Club	1btǂǃ
+America Football Club	2btǂǃ
 América Fútbol Club	3tĀ
 America-Kuba-Aryta	3i
 América Libre	3cnŜ
 America Maru	3N
-American University|American	2U
 Rio American|American River|American	2r
+SS American|American	3N
+American University|American	2U
 Cataratas Americanas|American Falls|Americanas|American	2BC
 American River|American	3r
 The American Bridge|The American	3Bo
-SS American|American	3N
 American Lake|American	3L
 American Peak|American	3m
 USS American|American	3N
@@ -631,7 +632,8 @@ American Museum of Science and Energy	3Bu
 Museu Americano da Diáspora Cubana|American Museum of the Cuban Diaspora|Americano da Diáspora Cubana	3Bu
 American National University|American National	3U
 American Nebraska	3N
-Americano Football Club	3bt
+Americano Football Club	3btǃ
+Americano Futebol Clube	2ǂǃ
 American Optical	3M
 American Poetry Museum|American Poetry	3u
 American Police Hall of Fame & Museum|American Police Hall of Fame &	3u
@@ -695,8 +697,8 @@ Américo Brasiliense	3c
 Américo Esporte Clube	3bt
 Estádio Américo Montanini|Américo Montanini Stadium|Américo Montanini	3E
 Americus	3cnƇ
-Amerigo Vespucci	2N
 Ponte Amerigo Vespucci|Amerigo Vespucci	3Bo
+Amerigo Vespucci	2N
 SS Amerika|Amerika	3N
 Amerika	3N
 SS Amerikanis|Amerikanis	3N
@@ -706,7 +708,7 @@ Ameriprise Financial Center	3ABT
 FC Ameri Tbilisi|Ameri Tbilisi	2t
 Amerongen Castle|Amerongen	3Bu
 Amerongen	3ceţ
-SC Amersfoort|Amersfoort	3Ot
+SC Amersfoort|Amersfoort	3Otǁ
 Amersfoort	3ce
 Amersham Museum|Amersham	3u
 Amersham	3ceİ
@@ -729,8 +731,8 @@ Amesbury Town F.C.|Amesbury Town	3Ot
 Amesiu United F.C.|Amesiu United	3t
 Ames Lake	3cnƇƵ
 Universidade de Amesterdão|University of Amsterdam|Amesterdão	1U
-Amesterdão|Île Amsterdam|Amsterdam	1mv
 Museu de Amesterdão|Amsterdam Museum|Amesterdão|Amsterdam	2Bu
+Amesterdão|Île Amsterdam|Amsterdam	1mv
 Amesti	3cnƇƓ
 Amet	3acĿ
 Amethi	3acĿ
@@ -787,14 +789,14 @@ Amiães de Baixo	3ceŭ
 Amiakhum Waterfall	3BC
 Mount Amiata|Amiata	2m
 Amica	3ceł
-Amical Club Marie Galante	3Ot
+Amical Club Marie Galante	3Otǀ
 Amicale Football Club|Amicale F.C.|Amicale	2t
-Amicale de Lucé	3Ot
+Amicale de Lucé	3Otǀ
 Amicale Française	3t
-Amicale Sportive de Poissy|AS Poissy	3Ot
-Amicale Sportive de Vitré|AS Vitré	3Ot
+Amicale Sportive de Poissy|AS Poissy	3Otǀ
+Amicale Sportive de Vitré|AS Vitré	3Otǀ
 Amicale Sportive Dragons|AS Dragons	2t
-Amicale Sportive Toussieu	3Ot
+Amicale Sportive Toussieu	3Otǀ
 Amicalola Falls|Amicalola	3BC
 Klub Sportowy Amica Wronki|Amica Wronki	2Ot
 Amica Wronki Stadium|Amica Wronki	3E
@@ -806,8 +808,9 @@ Amidz	3r
 Castelo de Amieira|Castle of Amieira do Tejo|Amieira	3Bk
 Catedral de Amiens|Amiens Cathedral|Amiens	1B
 Amiens	3ce
-Athlétic Club Amiens Football|Amiens AC	3Ot
-Amiens Sporting Club Football|Amiens SC	1O
+Athlétic Club Amiens Football|Amiens AC	3Otǀ
+Amiens Sporting Club Football|Amiens SC	1Oǀ
+Amiens SC	3ǀ
 Amieva	3ceī
 Mount Amigasa|Amigasa	3m
 Amigo Beach	3cnĖ
@@ -981,7 +984,7 @@ Amon Carter Museum of American Art	3Bu
 Amöneburg	3ceĤ
 Amon'ka	3r
 Amontada	3c
-Amora Futebol Clube|Amora F.C.	3Ot
+Amora Futebol Clube|Amora F.C.	3Otǁ
 Amora London	3u
 Amorda	3r
 Amorebieta	3ceī
@@ -1027,6 +1030,7 @@ Ampara	3ac
 Amparafaravola	3cf
 Amparay	3m
 Amparita	3acļ
+Amparo Athlético Club	3ǃ
 Museu Amparo|Amparo Museum	3Bu
 Ampasimanolotra	3cf
 Ampass	3ceĊ
@@ -1046,9 +1050,9 @@ Ampem Darkoa Ladies F.C.|Ampem Darkoa Ladies	3t
 Amper	2cfrš
 Ampera Bridge|Ampera	3Bo
 Amperbrücke	3o
+Rio Ampére|Ampére River|Ampére	3R
 Museu Ampère|Musée Ampère|Ampère	3Bu
 MV Ampere|Ampere	3N
-Rio Ampére|Ampére River|Ampére	3R
 Ampère	3Nc
 Ampère Seamount	3m
 Ampersand Mountain|Ampersand	3m
@@ -1144,10 +1148,10 @@ Amstel Tower	3AT
 Amstelveen	3ce
 Amstelveenseboogmetroviaduct	3o
 Amstenrade	3ceţ
-FC Amsterdam|Amsterdam	2Ot
+FC Amsterdam|Amsterdam	2Otǁ
+SS Amsterdam|Amsterdam	3N
 Amsterdam	2NnƇƫ
 USS Amsterdam|Amsterdam	3N
-SS Amsterdam|Amsterdam	3N
 Amsterdam Volcano|Amsterdam	3mv
 Amsterdam bridge|Amsterdam	3o
 Amsterdam Bridge, Toronto	3Bo
@@ -1156,8 +1160,8 @@ Amsterdam Gençler Birliği	3t
 Amsterdam-Geuzenveld junction	3o
 Arquivo Municipal de Amesterdão|Amsterdam municipal archive	3Bu
 Amsterdamøya	2i
-Amsterdamsche Football Club|Amsterdamsche FC|Amsterdamsche	3Ot
-Amsterdamsche Football Club Ajax|AFC Ajax	1Ot
+Amsterdamsche Football Club|Amsterdamsche FC|Amsterdamsche	3Otǁ
+Amsterdamsche Football Club Ajax|AFC Ajax	1Otǁ
 Amsterdamsche Kiosk Onderneming	3M
 Amsterdam Tulip Museum|Amsterdam Tulip	3Bu
 Amsterdam Wooden Drydock II	3N

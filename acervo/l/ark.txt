@@ -1,6 +1,6 @@
 Ark	2Nm
-Arka	3r
 Ilha Arka|Arka Island|Arka	3i
+Arka	3r
 USS Arkab|Arkab	3N
 Arkadag Futbol Kluby|FK Arkadag|Arkadag	2t
 Arkadak	3ceŲ
@@ -16,10 +16,10 @@ Arkalyk	3a
 Mount Arkan|Arkan	3m
 Arkanđel	3i
 Arka Noego	3N
-Rio Arkansas|Arkansas River|Arkansas	1r
 Universidade do Arkansas|University of Arkansas|Arkansas	2U
-USS Arkansas|Arkansas	2N
 Mount Arkansas|Arkansas	3m
+Rio Arkansas|Arkansas River|Arkansas	1r
+USS Arkansas|Arkansas	2N
 Arkansas Air & Military Museum|Arkansas Air & Military	3u
 Arkansas City	3cnƇƑƝ
 Arkansas Inland Maritime Museum|Arkansas Inland Maritime	3u
@@ -46,8 +46,8 @@ Ark Futura	3N
 Ark Germania	3N
 Arkhaía Kórinthos	3ceĵ
 Arkhangel Gavriil	3N
-Arkhangelsk	2Nce
 TK-17 Arkhangelsk|Arkhangelsk	3N
+Arkhangelsk	2Nce
 Arkhangelsk Isakogorka TV tower	3BT
 Arkhangel'skiy Nunataks	3m
 Arkhangelsk museum of local lore	3u

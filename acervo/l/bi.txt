@@ -110,8 +110,8 @@ Biay	3acŪ
 Biazinka	3r
 Bibai	3acń
 Bibano	3ceł
-USCGC Bibb|Bibb	3N
 USS Bibb|Bibb	3N
+USCGC Bibb|Bibb	3N
 Bibb Graves Bridge|Bibb Graves	3o
 Bibbiano	3ceł
 Bibbiena	3ceł
@@ -190,8 +190,8 @@ Bibliothèque Inguimbertine	3Bu
 Bibliothèque-musée de l'Opéra	3Bu
 Biblis	3ceĤ
 Biblis Patera	3mv
-Bibo	3M
 FC Bibo|Bibo	3t
+Bibo	3M
 BÍ/Bolungarvík	3Ot
 Bibowee	3L
 Bibra	3r
@@ -288,8 +288,8 @@ Biddenden	3ceİ
 Biddenham	3ceİ
 Biddestone	3ceİ
 Biddinghuizen	3ceţ
-Mount Biddle|Biddle	3m
 USS Biddle|Biddle	3N
+Mount Biddle|Biddle	3m
 Biddle Island|Biddle	3i
 Biddū	3ac
 Biddulph	3ceİ
@@ -366,8 +366,8 @@ Biela	2r
 Bielahalovaje	3L
 Bielaja	2r
 Bielaja Natapa	3r
-Bielaje	1L
 Lake Beloye|Bielaje|Beloye	3L
+Bielaje	1L
 Bielany	3ce
 Bielany Wrocławskie	3ceŬ
 Biela Orava	3r
@@ -439,14 +439,14 @@ Bientina	3ceł
 Bien Unido	3acŪ
 Bienvenida	3ceī
 Bienvenido	3cnŜ
-Lac Bienville|Bienville	3L
 USS Bienville|Bienville	3N
+Lac Bienville|Bienville	3L
 Bienville	3ceĮ
 Bierastavičanka	3r
 Bierawa	3ceŬ
 Bierawka	3r
-Bierazino	3L
 FC Bierazino|Bierazino	3Ot
+Bierazino	3L
 Bierbaum am Auersbach	3ceĊ
 Bierbaums Nagel	3T
 Bierbeek	3ceď
@@ -527,6 +527,7 @@ Bigadiç	3acƃ
 Big Almaty Lake|Big Almaty	2L
 Biganos	3ceĮ
 Bigar waterfall	3BC
+Bigaspor	3ǁ
 Bigastro	3ceī
 Big Badja River|Big Badja	3r
 Big Badja Hill	3m
@@ -579,8 +580,8 @@ Big Dzendzyk Island|Big Dzendzyk	3i
 Big Echo	3M
 Bigeh	2i
 Bigej Island|Bigej	3i
-Mount Bigelow|Bigelow	3m
 USS Bigelow|Bigelow	3N
+Mount Bigelow|Bigelow	3m
 Bigelow Peak|Bigelow	3m
 Bigelow Bridge|Bigelow	3o
 Bigelow Rock	3i
@@ -594,12 +595,12 @@ Big Flats	3cnƇƫ
 Big Foot Museum|Big Foot	3Bu
 Big Fork River|Big Fork	3r
 Bigfork	3cnƇ
-Big Four Mountain|Big Four	3m
 Quatro grandes do futebol mexicano|Big Four	3t
+Big Four Mountain|Big Four	3m
 Big Four Bridge|Big Four	3Bo
 Big Frog Mountain|Big Frog	3m
-Bigga	3i
 MV Bigga|Bigga	3N
+Bigga	3i
 Castelo de Biggar|Biggar Castle|Biggar	3Bk
 Biggar	3cenĖİ
 Biggar Gasworks Museum|Biggar Gasworks	3u
@@ -698,8 +699,8 @@ Big Rapids	3cnƇƢ
 Big Razorback Island|Big Razorback	3i
 Big Red	3M
 Big Rideau Lake|Big Rideau	3L
-Big River	2cnrƇƓ
 Rio Big|Big River	3r
+Big River	2cnrƇƓ
 Big Rock Falls|Big Rock	3BC
 Big Rock	3cnƇƛ
 Big Rocky Fork Covered Bridge|Big Rocky Fork Covered	3o
@@ -926,6 +927,7 @@ Bildstein	3ceĊ
 Bileća	3ceč
 Bilecik Museum|Bilecik	3Bu
 Bilecik Şeyh Edebali University|Bilecik Şeyh Edebali	3U
+Bilecikspor	3ǁ
 Bilećko Lake|Bilećko	2L
 Biled	3ceŰ
 Bileddhoo	3i
@@ -1217,15 +1219,15 @@ Bingcaogang Bridge|Bingcaogang	3o
 Bingen	3ceĤ
 Bingen am Rhein	3ceĤ
 Bingen Chapel	3Bg
+SS Bingera|Bingera	3N
 Bingera National Park|Bingera	3BP
 HMAS Bingera|Bingera	3N
-SS Bingera|Bingera	3N
 Mouse Tower|Binger Mäuseturm	3BT
 Bingerville	3cfě
+USS Bingham|Bingham	3N
 Bingham Peak|Bingham	3m
 Bingham University|Bingham	3U
 Bingham River|Bingham	3r
-USS Bingham|Bingham	3N
 Bingham	3ceİ
 Bingham Farms	3cnƇƢ
 Universidade de Binghamton|Binghamton University|Binghamton	2U
@@ -1237,7 +1239,7 @@ Bingo 3000	3N
 Bingo 9000	3N
 Bingöl University|Bingöl	3U
 Montanhas de Bingol|Bingöl Dağları	3m
-Bingölspor	3t
+Bingölspor	3tǁ
 BingoPlus	3M
 Bingsfossen	3BC
 Bingtuan Museum|Bingtuan	3u
@@ -1354,8 +1356,8 @@ Binz	3ceĚ
 Binzen	3ceĤ
 Chinese frigate Binzhou|Binzhou	3N
 Binzhou	3acĞ
-Universidade do Bío-Bío|University of the Bío-Bío|Bío-Bío	1U
 Rio Biobío|Bío Bío River|Biobío	1r
+Universidade do Bío-Bío|University of the Bío-Bío|Bío-Bío	1U
 Bioč	3m
 Bio c' Bon	3M
 Bioche River|Bioche	3r
@@ -1511,8 +1513,8 @@ Biri Church|Biri	3Bg
 Biri River|Biri	3r
 Biri	3acŪ
 Pico Birigoyo|Birigoyo	3mv
-Birim River|Birim	3r
 Rio Birim|Birim River|Birim	3r
+Birim River|Birim	3r
 Birinci Aşıqlı	3acČ
 Birine	3cfħ
 Lake Birira|Birira	3L
@@ -1581,10 +1583,10 @@ Birlya	3r
 Birmasbash	3r
 Birmensdorf	3ceĚ
 Birmenstorf	3ceĚ
-Universidade de Birmingham|University of Birmingham|Birmingham	1U
-Catedral de Birmingham|St Philip's Cathedral|Birmingham|St Philip's	2Bg
-HMS Birmingham|Birmingham	2N
 USS Birmingham|Birmingham	2N
+Catedral de Birmingham|St Philip's Cathedral|Birmingham|St Philip's	2Bg
+Universidade de Birmingham|University of Birmingham|Birmingham	1U
+HMS Birmingham|Birmingham	2N
 Birmingham Bridge|Birmingham	3o
 Templo de Birmingham|Birmingham Alabama Temple	3Bg
 Birmingham Assay Office	3u
@@ -1734,8 +1736,8 @@ Casa dos Biscaínhos|Biscainhos Museum|Biscainhos	3Bku
 Biscarrosse	3ceĮ
 Biscarrués	3ceī
 Palácio da Deputação Foral da Biscaia|Biscay Foral Delegation Palace|Deputação Foral da Biscaia|Biscay Foral Delegation	3Bk
-Parque Nacional de Biscayne|Biscayne National Park|Biscayne	2BP
 USS Biscayne|Biscayne	3N
+Parque Nacional de Biscayne|Biscayne National Park|Biscayne	2BP
 Baía Biscayne|Biscayne Bay	2L
 Biscayne Lady	3N
 Biscayne Park	3cnƇƖ
@@ -1768,7 +1770,7 @@ Bischofstein Castle|Bischofstein	3Bk
 Bischofstetten	3ceĊ
 Bischofsturm	3Bu
 Bischofswerda	3ceĤ
-Bischofswerdaer FV 08	3Ot
+Bischofswerdaer FV 08	3Otǀ
 Bischofswiesen	3ceĤ
 Bischofswieser Ache	3r
 Bischweier	3ceĤ
@@ -1946,8 +1948,8 @@ USS Bismarck Sea|Bismarck Sea	2N
 Bismarck State College	3U
 Bismarcksteg	3o
 Bismarckstein	3T
-Bismarck Tower|Bismarckturm	1BT
 Torre de Bismarck|Bismarck Tower	3BT
+Bismarck Tower|Bismarckturm	1BT
 Bismarck tower, Garino	3T
 Bismarck tower in Jasna	3T
 Bismarck tower in Lębork	3T
@@ -1966,7 +1968,7 @@ Bismarckwarte	3T
 Bismark	3ceĤ
 Bismark tower in Ostróda	3BT
 Bismil	3ac
-Bismil Belediyespor	3t
+Bismil Belediyespor	3tǁ
 Bismo	3ceŤ
 Cachoeira do Bisnau|Bisnau	3C
 Bisnumati River|Bisnumati	3r
@@ -1985,8 +1987,8 @@ Bispingen	3ceĤ
 Bispøyan	3i
 Bisquets Obregón	3M
 River Biss|Biss	3r
-Monte Bissau|Bissau	3m
 Ilha de Bissau|Bissau	3i
+Monte Bissau|Bissau	3m
 Bissau	2aĿ
 Bisschoppelijk Museum Haarlem	3u
 Bisschoppelijk Paleis	3k
@@ -2008,9 +2010,9 @@ Bi-State Vietnam Gold Star Bridges	3o
 Lago Bistcho|Bistcho Lake|Bistcho	3L
 Bistensee	3L
 Bisto	3M
-Mount Bistra|Bistra	2m
-NK Bistra|Bistra	3Ot
 Rio Bistra|Bistra River|Bistra	2r
+NK Bistra|Bistra	3Ot
+Mount Bistra|Bistra	2m
 Bistra	2cemŰ
 Rio Bistra Boului|Bistra Boului River|Bistra Boului	3r
 Rio Bistra Mărului|Bistra Mărului River|Bistra Mărului	3r
@@ -2018,8 +2020,8 @@ Bistra Mureșului	3ceŰ
 Rio Bistra Roșie|Bistra Roșie River|Bistra Roșie	3r
 Mount Bistre|Bistre	3m
 Bistreț	3ceŰ
-Bistrica	2cerŖ
 NK Bistrica|Bistrica	3Ot
+Bistrica	2cerŖ
 Bistrica River|Bistrica	3r
 Bistrica ob Dravi	3ce
 Bistrica ob Sotli	3ce
@@ -2077,6 +2079,8 @@ Bitkul	3r
 Bitlis Castle|Bitlis	3Bk
 Bitlis	3ƃ
 Bitlis Eren University|Bitlis Eren	3U
+Bitlis Özgüzelderespor	3ǁ
+Bitlisspor	3ǁ
 Bit-O-Honey	3M
 Bitola Fortress	3k
 Bitonto	3ce

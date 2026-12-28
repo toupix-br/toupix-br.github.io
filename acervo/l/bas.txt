@@ -178,8 +178,8 @@ The Basic School	3U
 Basiglio	3ceł
 Bašigovaćko Lake|Bašigovaćko	3L
 Basilaki Island|Basilaki	3i
-Basilan	2i
 USS Basilan|Basilan	3N
+Basilan	2i
 Basilan State University|Basilan State	3U
 SS Basildon|Basildon	3N
 Basildon	3ce
@@ -223,8 +223,8 @@ Basílica da Apresentação de Maria|Church of Presentation of Virgin Mary in Wa
 Basílica da Assunção de Nossa Senhora|Basilica of Our Lady	2Bg
 Basílica da Candelária|Basilica of Candelaria	2Bg
 Basílica da Estrela|Estrela Basilica	2Bg
-Basílica da Imaculada Conceição|Basilique de l'Immaculée-Conception de Lourdes|Basilique de l'Immaculée Conception|Basilica of the Immaculate Conception, Mongomo	2Bg
 Catedral Basílica da Imaculada Conceição|Cathedral Basilica of the Immaculate Conception, Bulawayo|Basílica da Imaculada Conceição	3Bg
+Basílica da Imaculada Conceição|Basilique de l'Immaculée-Conception de Lourdes|Basilique de l'Immaculée Conception|Basilica of the Immaculate Conception, Mongomo	2Bg
 Basílica da Natividade|Church of the Nativity	1Bg
 Basílica da Nossa Senhora do Prado|Basílica de la Virgen del Prado	3Bg
 Basílica da Penha|Basilica of Our Lady of the Rock, Recife	3Bg
@@ -274,8 +274,8 @@ Basílica de Nossa Senhora da Conceição da Praia|Basilica of the Immaculate Co
 Basílica de Nossa Senhora da Penha	3g
 Basílica de Nossa Senhora das Crianças|Basilica of Our Lady of the Children	3Bg
 Basílica de Nossa Senhora das Dores|Our Lady of Sorrows Basilica	3Bg
-Basílica de Nossa Senhora das Neves|Basilica of Our Lady of Snows, Thoothukudi	3Bg
 Catedral Basílica de Nossa Senhora das Neves|Cathedral Basilica of Our Lady of the Snows, João Pessoa|Basílica de Nossa Senhora das Neves	3Bg
+Basílica de Nossa Senhora das Neves|Basilica of Our Lady of Snows, Thoothukudi	3Bg
 Catedral Basílica de Nossa Senhora das Sete Dores|Cathedral Basilica of Our Lady of Seven Sorrows|Basílica de Nossa Senhora das Sete Dores	3Bg
 basilica de Nossa Senhora d'Avesnières|Basilica of Our Lady of Avesnières	3Bg
 Basílica de Nossa Senhora de Begoña|Basilica of Begoña	3Bg
@@ -907,8 +907,8 @@ Museu de Basra|Basrah Museum|Basra|Basrah	2Bu
 Basra	3N
 Basrah	1ac
 Basra SC	3t
-Ilhas de Bass|Bass Islands|Bass	3i
 USS Bass|Bass	3N
+Ilhas de Bass|Bass Islands|Bass	3i
 Bass Lake|Bass	3LcnƇƜ
 Castelo de Bass Rock|The Bass|Bass Rock	3Bk
 Bass River|Bass	3r
@@ -961,7 +961,7 @@ Bassignana	3ceł
 Bassila	3cf
 Bassillac	3ceĮ
 Bassin Bleu	3BC
-Football Club Bassin d'Arcachon Sud|FC Bassin d'Arcachon|Bassin d'Arcachon	3Ot
+Football Club Bassin d'Arcachon Sud|FC Bassin d'Arcachon|Bassin d'Arcachon	3Otǀ
 Bassin de Chambly	3L
 Bassin de la Villette	3L
 Bassin de Saint-Ferréol	3L
@@ -993,16 +993,16 @@ Bastberg	3m
 Mount Bastei|Bastei	3m
 Bastei Bridge|Bastei	3o
 Bastejkalns Bridge|Bastejkalns	3o
-FC Bastelicaccia|Bastelicaccia	3Ot
+FC Bastelicaccia|Bastelicaccia	3Otǀ
 Bastenberg	3m
 Lake Bästeträsk|Bästeträsk	3L
 Bastheim	3ceĤ
 Bastī	3acĿ
-Sporting Club Bastiais|SC Bastia|Bastia	1O
+Sporting Club Bastiais|SC Bastia|Bastia	1Oǀ
 Bastia Cathedral|Bastia Pro-Cathedral|Bastia	3Bg
 Bastia	2NceĮł
 Bastia museum|Bastia	3Bu
-Football Club Bastia-Borgo|FC Bastia-Borgo|Bastia-Borgo	3Ot
+Football Club Bastia-Borgo|FC Bastia-Borgo|Bastia-Borgo	3Otǀ
 Bastia Mondovì	3ceł
 Bastianøyane	3i
 Bastia Soprana	3k
@@ -1021,10 +1021,10 @@ Bastiments	3m
 Bastin	3m
 Bastió de sa Font	3k
 Rio Bastiões|Bastiões River|Bastiões	3R
+USS Bastion|Bastion	3N
 Mount Bastion|Bastion	3m
 Bastion Peak|Bastion	2m
 Bastion	2mu
-USS Bastion|Bastion	3N
 Bastione di Malta	3BT
 Bastione San Francesco	3BT
 Bastion Hotels	3M

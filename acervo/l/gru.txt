@@ -87,7 +87,7 @@ Gruna	3r
 Grünalmkogel	3m
 Grunas Waterfall	3BC
 Grünauer Bach	3r
-Grünauer BC	3Ot
+Grünauer BC	3Otǀ
 Grünau im Almtal	3ceĊ
 Grünausee	3L
 Grünau Water Sports Museum|Grünau Water Sports	3u
@@ -112,8 +112,8 @@ Grundlsee	3L
 Grundschartner	3m
 Grundtvig's Church|Grundtvig's	2Bg
 Grundwasser	3r
-USS Grundy|Grundy	3N
 Mount Grundy|Grundy	3m
+USS Grundy|Grundy	3N
 Grundy	3cnƇƴ
 Grundy Art Gallery	3Bu
 Grundy Center	3cnƇƙ
@@ -172,9 +172,10 @@ Grünwalder Brücke	3o
 Grunwald Poznań	3Ot
 Grünwaldsee	3L
 Grunwaldzki bridge in Bydgoszcz	3Bo
-Grün-Weiß Lübben|SV Grün-Weiß Lübben	3Ot
-FC Grün-Weiß Piesteritz|Grün-Weiß Piesteritz	3Ot
-FC Grün-Weiß Wolfen|Grün-Weiß Wolfen	3Ot
+Grün-Weiß Brauweiler	3ǀ
+Grün-Weiß Lübben|SV Grün-Weiß Lübben	3Otǀ
+FC Grün-Weiß Piesteritz|Grün-Weiß Piesteritz	3Otǀ
+FC Grün-Weiß Wolfen|Grün-Weiß Wolfen	3Otǀ
 Gruonsberg Castle|Gruonsberg	3k
 Grupa Lotos|Lotos Group	2M
 Grup Bon Preu	3M
@@ -183,57 +184,79 @@ Grupo Acteão|Acteon Group	2i
 Grupo BIG	3Mx
 Grupo Chaulinec	3i
 Grupo Cine	3Mx
+Grupo Cultural Desportivo Leões Citânia	3ǁ
+Grupo Cultural e Desportivo de Estorãos	3ǁ
+Grupo Cultural e Desportivo de Regadas	3ǁ
 Grupo de los Trece	3i
-Grupo Desportivo Águias de Camarate	3Ot
-Grupo Desportivo Águias do Moradal	3Ot
-Grupo Desportivo Alcochetense|GD Alcochetense	3Ot
-Grupo Desportivo Beira-Mar	3Ot
+Grupo Desportivo Águias de Camarate	3Otǁ
+Grupo Desportivo Águias do Moradal	3Otǁ
+Grupo Desportivo Alcochetense|GD Alcochetense	3Otǁ
+Grupo Desportivo Aldeia Nova	3ǁ
+Grupo Desportivo Areosense	3ǁ
+Grupo Desportivo Beira-Mar	3Otǁ
 Grupo Desportivo Corôa da Brava|GD Corôa da Brava	3t
+Grupo Desportivo Covilhanenses	3ǁ
 Grupo Desportivo Cruz Vermelha	3t
-Grupo Desportivo da Gafanha da Nazaré|G.D. Gafanha	3Ot
+Grupo Desportivo Cultural A-dos-Francos	3ǁ
+Grupo Desportivo da Gafanha da Nazaré|G.D. Gafanha	3Otǁ
 Grupo Desportivo da Hidroeléctrica de Cahora Bassa de Songo|GD HCB Songo	3t
-Clube Desportivo da Mealhada|Grupo Desportivo da Mealhada	3Ot
-Grupo Desportivo de Bragança|GD Bragança	3Ot
-Grupo Desportivo de Chaves|G.D. Chaves	2Ot
+Clube Desportivo da Mealhada|Grupo Desportivo da Mealhada	3Otǁ
+Grupo Desportivo de Águas Santas	3ǁ
+Grupo Desportivo de Alfarim	3ǁ
+Grupo Desportivo de Bragança|GD Bragança	3Otǁ
+Grupo Desportivo de Chaves|G.D. Chaves	2Otǁ
 Grupo Desportivo de Incomáti|Incomáti de Xinavane	3t
-Grupo Desportivo de Joane|GD Joane	3Ot
-Grupo Desportivo de Lagoa	3Ot
+Grupo Desportivo de Joane|GD Joane	3Otǁ
+Grupo Desportivo de Lagoa	3Otǁ
 Grupo Desportivo de Lam Pak|G.D. Lam Pak	3t
-Grupo Desportivo de Mangualde|G.D. Mangualde	3Ot
+Grupo Desportivo de Mangualde|G.D. Mangualde	3Otǁ
 Grupo Desportivo de Maputo	2t
-Grupo Desportivo de Moncorvo|G.D. Torre de Moncorvo	3Ot
-Grupo Desportivo de Oliveira de Frades	3Ot
-Grupo Desportivo de Resende|GD Resende	3Ot
-Grupo Desportivo de Ribeirão|G.D. Ribeirão	3Ot
-Grupo Desportivo de Sesimbra|G.D. Sesimbra	3Ot
-Grupo Desportivo dos Pescadores da Costa de Caparica|G.D.P. Costa de Caparica	3Ot
+Grupo Desportivo de Moncorvo|G.D. Torre de Moncorvo	3Otǁ
+Grupo Desportivo de Oliveira de Frades	3Otǁ
+Grupo Desportivo de Resende|GD Resende	3Otǁ
+Grupo Desportivo de Ribeira de Pena	3ǁ
+Grupo Desportivo de Ribeirão|G.D. Ribeirão	3Otǁ
+Grupo Desportivo de Sesimbra|G.D. Sesimbra	3Otǁ
+Grupo Desportivo de Torralta|Grupo Desportivo Torralta	3ǁ
+Grupo Desportivo dos Pescadores da Costa de Caparica|G.D.P. Costa de Caparica	3Otǁ
 Grupo Desportivo e Recreativo da Textáfrica do Chimoio|G.D.R. Textáfrica	3t
-Grupo Desportivo e Recreativo de Monsanto|G.D.R. Monsanto	3Ot
-Grupo Desportivo Estoril Praia|G.D. Estoril Praia	2Ot
-Grupo Desportivo Fabril do Barreiro|G.D. Fabril	2Ot
-Grupo Desportivo Igreja Nova|G.D. Igreja Nova	3Ot
+Grupo Desportivo e Recreativo de Monsanto|G.D.R. Monsanto	3Otǁ
+Grupo Desportivo Estoril Praia|G.D. Estoril Praia	2Otǁ
+Grupo Desportivo Fabril do Barreiro|G.D. Fabril	2Otǁ
+Grupo Desportivo Igreja Nova|G.D. Igreja Nova	3Otǁ
 Grupo Desportivo Interclube|G.D. Interclube	2t
-Grupo Desportivo O Coruchense	3Ot
+Grupo Desportivo Livração	3ǁ
+Grupo Desportivo Milheiroense|G.D. Milheiroense	3ǁ
+Grupo Desportivo O Coruchense	3Otǁ
 Grupo Desportivo Os Artilheiros|Futebol Clube Os Artilheiros	3t
-Grupo Desportivo Peniche|G.D. Peniche	3Ot
-Grupo Desportivo Recreativo Cultural Os Sandinenses|G.D.R.C. Os Sandinenses	3Ot
-Grupo Desportivo Riopele|G.D. Riopele	3Ot
+Grupo Desportivo Parada	3ǁ
+Grupo Desportivo Peniche|G.D. Peniche	3Otǁ
+Grupo Desportivo Prado	3ǁ
+Grupo Desportivo Recreativo Cultural Os Sandinenses|G.D.R.C. Os Sandinenses	3Otǁ
+Grupo Desportivo Recreativo de Soalhães	3ǁ
+Grupo Desportivo Riopele|G.D. Riopele	3Otǁ
 Grupo Desportivo Sagrada Esperança|G.D. Sagrada Esperança	2t
-Grupo Desportivo Samora Correia|GD Samora Correia	3Ot
-Grupo Desportivo Serzedelo|GD Serzedelo	3Ot
-Grupo Desportivo Sourense	3Ot
-Grupo Desportivo Tourizense|G.D. Tourizense	3Ot
-Grupo Desportivo União Ericeirense|G.D.U. Ericeirense	3Ot
-Grupo Desportivo União Torcatense	3Ot
-Grupo Desportivo Vitória de Sernache|CD Vitória de Sernache	3Ot
+Grupo Desportivo Samora Correia|GD Samora Correia	3Otǁ
+Grupo Desportivo Santacombadense	3ǁ
+Grupo Desportivo São Roque	3ǁ
+Grupo Desportivo Serzedelo|GD Serzedelo	3Otǁ
+Grupo Desportivo Sourense	3Otǁ
+Grupo Desportivo Tabuense	3ǁ
+Grupo Desportivo Tourizense|G.D. Tourizense	3Otǁ
+Grupo Desportivo União Ericeirense|G.D.U. Ericeirense	3Otǁ
+Grupo Desportivo União Torcatense	3Otǁ
+Grupo Desportivo Velense	3ǁ
+Grupo Desportivo Vitória de Sernache|CD Vitória de Sernache	3Otǁ
 Grupo de Takuan|Takuan Group	3m
 Grupo Estação	3Mx
 Rio Grupoiu|Grupoiu River|Grupoiu	3r
 Grupo Mobi Cine	3Mx
 Grupo PlayArte	3Mx
+Grupo Recreativo Cruzado Canicense	3ǁ
+Grupo Recreativo Vigor Mocidade	3ǁ
 Grupo SaladeArte	3Mx
-Grupo Sportivo de Loures|GS Loures	3Ot
-Grupo União Sport de Montemor|União de Montemor	3Ot
+Grupo Sportivo de Loures|GS Loures	3Otǁ
+Grupo União Sport de Montemor|União de Montemor	3Otǁ
 Grupo Universitario de Tandil	3tĀ
 Grupo Zubair|Zubair Group	2i
 Gruppenbach	3r

@@ -11,7 +11,7 @@ Jean Valentin	1c
 Jean-Valentin Bender	3hm
 Jean-Valentin Beyerlé	3s
 Jean de Bournonville|Jean-Valentin de Bournonville	3m
-Jean Valentine	3EW
+Jean Valentine	3EWǵ
 Jean Valère	3d
 Jean Valet	3EF
 Jean Valette	3prs
@@ -20,14 +20,14 @@ Jean Valière	3a
 Jean Valin	3EFg
 Jean Vallancier	3m
 Jean Vallastre	3s
-Jean Vallée	3dm
+Jean Vallée	3dmǾ
 Jean Vallerand	3hm
 Jean Vallier	3W
 Jean Valls	3E
 Jean Valmence	3am
 Jean Valmont	3a
 Jean Valmy	3W
-Jean Valmy-Baysse	3W
+Jean Valmy-Baysse	3Wǵ
 Jean Valnet	3Ĕ
 Jean Valton	3Wm
 Jean Van Assel	3W
@@ -56,14 +56,14 @@ Jean Vandivinit	3EF
 Jean van Dongen	3s
 Jean Van Dooren	3W
 Jean Vanel Victor	3EF
-Jean Van Gool	3EFg
+Jean Van Gool	3EFgǢ
 J. H. van Groenedael|Jean van Groenendael	3r
 Jean Van Guysse	3EG
 Jean Van Hamme	2W
 Jean van Heijenoort	3Wcft
 Jean Van Hoof	3Eī
-Jean Van Houtte	2ě
-Jean Vanier	2Wf
+Jean Van Houtte	2ěǽ
+Jean Vanier	2Wfǹǽ
 Jean Van Ingelghem	3EĬ
 Jean Van Leeuwen	3WĴ
 Jean Vanloo	3mp
@@ -74,7 +74,7 @@ Jean van Ruymbeke	3Wc
 Jean-Baptiste van Silhhout|Jean van Silfhout	3ENS
 Jean Van Silfhout	3ES
 Jean Van Slype	3Eī
-Jean Van Steen	3EF
+Jean Van Steen	3EFǯ
 Jean van Win	3f
 Jean Vaquette	3E
 Jean Vaquié	3W
@@ -82,7 +82,7 @@ Jean Varda	3p
 Jean Varela	3a
 Jean Warin|Jean Varin	3s
 Jean Varney	3Wm
-Jean Varraud	3EF
+Jean Varraud	3EFǢ
 Jean Vasca	3Wm
 Jean Vasserot	3p
 Jean Vassieux	3E
@@ -91,7 +91,7 @@ Jean Vatout	3W
 Jean Vaudal	3W
 Jean Vaugien	3ĝ
 Jean Vaulet-Dunoyer	3r
-Jean Vauquelin de la Fresnaye	3W
+Jean Vauquelin de la Fresnaye	3WǵǼ
 Jean Vaurez	3EP
 Jean Vauthier	3W
 Jean Vautrin	2Wd
@@ -103,16 +103,16 @@ Jean Veillet	3Ĕ
 Jean Veillot	3hm
 Jean Veloz	3a
 Jean Venel Casseus	3W
-Jean Veneziano	3EF
+Jean Veneziano	3EFǢ
 Jean Ven Robert Hal	3mĨ
-Jean Venturini	3W
+Jean Venturini	3Wǵ
 Jean Verame	3Wp
 Jean Verbeke	3cy
 Jean Verboven	3EG
 Jean Verbrugge|Jean Verbrugghe	3E
 Jean Vercel	3p
 Jean Vercoutter	3c
-Jean Vercruysse	3EF
+Jean Vercruysse	3EFǢ
 Jean Verdier	3Wap
 Jean Verdun	3W
 Jean Verdure	3W
@@ -135,7 +135,7 @@ Jean Viarret	3EĬ
 Jean Victor Audouin	2cy
 Jean-Victor Augagneur|Victor Augagneur	3Ĕ
 Jean-Victor Badin	3s
-Jean Victor Bandera	3EF
+Jean Victor Bandera	3EFǢ
 Jean-Victor Bertin	3p
 Jean-Victor Bertrand	3E
 Jacques Marie Cyprien Victor Coste|Jean Victor Coste	3cy
@@ -145,8 +145,8 @@ Victor Frond|Jean-Victor Frond	3p
 Jean Victor Gonçalves	3BE
 Jean Víctor Herrán	3Ĕ
 Jean-Victor Lalanne	3W
-Jean-Victor Lavril	3EF
-Jean-Victor Makengo	3EF
+Jean-Victor Lavril	3EFǢ
+Jean-Victor Makengo	3EFǢǪǯ
 Jean Victor Marie Moreau	2ĝ
 Jean-Victor Mukama	3EK
 Jean-Victor Pellerin	3W
@@ -167,7 +167,7 @@ Jean Vigny	3a
 Jean Vigoureux|Jean Henri Vigoureux	3p
 Jean Vilar	3a
 Jean Villain	3Wě
-Jean Villard	3Wam
+Jean Villard	3Wamǵ
 Jean Ville	3ct
 Jean Villeneuve	3E
 Jean Villepique	3a
@@ -178,7 +178,7 @@ Jean Vilmont	3a
 Jean Vimenet	3ps
 Jean Vinatier	3EP
 Jean Vinay	3p
-Jean Vincart	3W
+Jean Vincart	3Wǵ
 Jean Vincent	1CEFc
 Jean-Vincent Berlottier	3r
 Jean Vincent-Bréchignac	3W
@@ -187,7 +187,7 @@ Jean Vincent de Crozals	3ps
 Jean Vincent Félix Lamouroux	3cy
 Jean-Vincent Lhermitais	3p
 Jean-Vincent Scheil	3cě
-Jean-Vincent Verdonnet	3W
+Jean-Vincent Verdonnet	3Wǵ
 Jean-Vincent-Yves Degland	3ctyĔ
 Jean Vinchon	3c
 Jean Vinci	3a
@@ -196,7 +196,7 @@ Jean Violette	3Wa
 Jean Viollier	3p
 Jean Viollis	3W
 Jean Vion de Samoëns	3s
-Jeanvion Yulu-Matondo	3EF
+Jeanvion Yulu-Matondo	3EFǪǮ
 Jean Vioulac	3f
 Jean Viret	3cy
 Jean Virey	3c
@@ -204,16 +204,16 @@ Jean-Vital de Monléon	3WcĴ
 Jean-Vital Jammes	3Om
 Jean Vivant	3cy
 Jean Vivès	3E
-Jean-Vivien Bantsimba	3EF
+Jean-Vivien Bantsimba	3EFǢǪ
 Jean-François Vleminckx|Jean Vleminckx	3Ĕ
-Jean Vodaine	3Wp
+Jean Vodaine	3Wpǵ
 Jean Voegelé	3cy
 Jean Vogt	3cmĨ
 Jean Voigt	3e
 Jean Voilquin	3W
 Jean Voïnesco	3W
 Jean Volpato	3ĳ
-Jean Voulté	3W
+Jean Voulté	3Wǵ
 Jean Vrolicq	3Q
 Jean Vuaillat	3W
 Jean Vuarnet	2EW

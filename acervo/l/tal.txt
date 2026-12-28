@@ -1,7 +1,7 @@
+MS Tala|Tala	3t
 Tala	1acefnrsĢŜŪƈ
 Tala River|Tala	3r
 Tala Bridge|Tala	3Bo
-MS Tala|Tala	3t
 Talaat Harb Pasha Museum|Talaat Harb Pasha	3u
 Talabaan	3acŪ
 Talaban	3acŪ
@@ -84,8 +84,8 @@ Talapkov Beskyd	3m
 Talar River|Talar	3r
 Talarn Castle|Talarn	3Bk
 Talarrubias	3ceī
-Rio Talas|Talas River|Talas	2r
 FC Talas|Talas	3t
+Rio Talas|Talas River|Talas	2r
 Talas	2aƃ
 Talas Alatau	2m
 Talashkino	3ceŲ
@@ -119,9 +119,9 @@ Talbach	3r
 Tālbahat	3acĿ
 Talbaza	3r
 Talbeyyakha	3r
-HMS Talbot|Talbot	2N
-USS Talbot|Talbot	3N
 Mount Talbot|Talbot	3m
+USS Talbot|Talbot	3N
+HMS Talbot|Talbot	2N
 Talbot River|Talbot	3r
 Talbot Avenue bridge|Talbot Avenue	3o
 USS Talbot County|Talbot County	3N
@@ -298,8 +298,8 @@ Tal lake	3L
 Tall al Jījān	3m
 Tallangatta	3cċ
 T'allani Urqu	3m
-Rio Tallapoosa|Tallapoosa River|Tallapoosa	3r
 USCGC Tallapoosa|Tallapoosa	3N
+Rio Tallapoosa|Tallapoosa River|Tallapoosa	3r
 USS Tallapoosa|Tallapoosa	3N
 Tallapoosa	3cnƇƗ
 Tallard	3ceĮ
@@ -325,8 +325,8 @@ Tallholm	3i
 Tällihorn	3m
 Tallija River|Tallija	3r
 Tallimarjon Suv Ombori	3L
-Universidade de Tallinn|Tallinn University|Tallinn	1U
 FC Tallinn|Tallinn	3Ot
+Universidade de Tallinn|Tallinn University|Tallinn	1U
 Tallinn Adventist Church|Tallinn Adventist	3g
 Tallinna FC Castovanni Eagles	3Ot
 Tallinna FC Levadia III	3Ot
@@ -363,8 +363,8 @@ Tall Ship Glenlee|Glenlee	3BNu
 Tall Sulaymānī	3m
 Tall Tamr	3acż
 River Glass|Glass|An t-Allt Grànnda|Abhainn Ghlais	2r
-Tallulah River|Tallulah	3r
 USS Tallulah|Tallulah	3N
+Tallulah River|Tallulah	3r
 Tallulah	3cnƇƟ
 Tallulah Gorge	3BC
 Tallusjärvi	3L

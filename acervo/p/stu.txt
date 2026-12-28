@@ -1,7 +1,9 @@
+Stu	3Ȋ
 STU48	3mĐ
 Stu Allan	3Dm
+Stuani	3ȁ
 Stuardo Solórzano	3E
-Stuart	3m
+Stuart	3mȄȆ
 Stuart Abbot	3EF
 Stuart Abbott	3E
 Stuart Adamson	3muĨ
@@ -24,9 +26,10 @@ Stuart Appleby	3Eĭ
 Stuart Archer	3r
 Stuart Archer Cohen	3W
 Stuart Archibald Moore	3E
-Stuart Armstrong	2EF
+Stuart Armstrong	2EFǯ
 Stuart Arthur	1E
 Stuart Arthur Rice	3ě
+Stuart Ashen	3ǲǳ
 Stuart A. Staples	3mu
 Stuart Atkin	3E
 Stuart Austin	1EM
@@ -47,10 +50,10 @@ Stuart Barlow	3EF
 Stuart Barnes	2EW
 Stuart Bascombe	3am
 Stuart Bathurst	3E
-Stuart Baxter	2CEF
+Stuart Baxter	2CEFǯ
 Stuart Bearhop	3cy
 Stuart Beattie	3EFd
-Stuart Beavon	3EF
+Stuart Beavon	3EFǚ
 Stuart Beckingham	3E
 Stuart Beedie	3EF
 Stuart Bell	1E
@@ -59,7 +62,7 @@ Stuart Benson	3Es
 Stuart Bevins	3E
 Stuart Bimson	3EF
 Stuart Binny	3E
-Stuart Black	1EFī
+Stuart Black	1EFīǬ
 Stuart Blakely	3E
 Stuart B. Levy	3cy
 Stuart Block	3E
@@ -78,7 +81,7 @@ Stuart Brace	3EF
 Stuart Braithwaite	3muķ
 Stuart Brehaut	3E
 Stuart Brennan	3Wad
-Stuart Brightwell	3EF
+Stuart Brightwell	3EFǏ
 Stuart Brisley	3p
 Stuart Broad	3E
 Stuart Brock	3EFg
@@ -92,6 +95,7 @@ Stuart Bunce	3a
 Stuart Burge	3ad
 Stuart Burgess	3EF
 Stuart Burrows	3Om
+Stuart Burton	3ǲ
 Stuart Byrne	3EF
 Stuart Cable	3cmyħ
 Stuart Cage	3Eĭ
@@ -118,9 +122,9 @@ Stuart C. Dodd	3ě
 Stuart Challender	3hm
 Stuart Chalmers	3E
 Stuart Chambers	3cy
-Stuart Chapman	3CEF
+Stuart Chapman	3CEFǥ
 Stuart Charles-Fevrier	3CEF
-Stuart Charno	3a
+Stuart Charno	3aǶ
 Stuart Chase	3Wě
 Stuart Chatwood	3m
 Stuart Childerley	3E
@@ -154,7 +158,7 @@ Stuart Curtis	1mĀ
 Stuart C. White	1cy
 Stuart Dallas	2EF
 Stuart Dalziel	3c
-Stuart Damon	3am
+Stuart Damon	3amǶ
 Stuart Dangerfield	3EĬ
 Stuart Davenport	3E
 Stuart David	1m
@@ -170,12 +174,12 @@ Stuart Devenie	3a
 Stuart Devlin	3s
 Stuart Dew	3E
 Stuart Dickens	3E
-Stuart Dimond	3EF
+Stuart Dimond	3EFǏ
 Stuart Dischell	3W
 Stuart Ditchek	3W
 Stuart Diver	3E
 Stuart Dixon	3m
-Stuart Dobson	3EFg
+Stuart Dobson	3EFgǬ
 Stuart Dodgson Collingwood	3W
 Stuart Doncaster	3EF
 Stuart Donlan	3E
@@ -192,6 +196,7 @@ Stuart Dybek	3W
 Stuart Easton	3EP
 Stuart Eborall Rigold	3c
 Stuart Eccleston	3EF
+Stuart Edge	3ǲ
 Stuart Edward Reynolds	3c
 Stuart Edwards	1EP
 Stuart E. Eizenstat	3W
@@ -204,7 +209,7 @@ Stuart E. McGowan	3d
 Stuart Emerson	3m
 Stuart Epps	3m
 Stuart Ernest Smith	1E
-Stuart Erwin	1a
+Stuart Erwin	1aǶ
 Stuart Eustace	3E
 Stuart Evans	1EW
 Stuart Evers	3W
@@ -252,6 +257,7 @@ Stuart Gilmore	3d
 Stuart Gilmour	3EF
 Stuart Glascott	3E
 Stuart Golabek	3EF
+Stuart Goldsmith	3ǳ
 Stuart Goldstein	3E
 Stuart Golland	3a
 Stuart Gomez	1E
@@ -275,14 +281,14 @@ Stuart Hagmann	3d
 Stuart Hailstone	3E
 Stuart Hall	1EPUmuĀěĩ
 Stuart Hamblen	3am
-Stuart Hameroff	3cĔ
+Stuart Hameroff	3cĔǽ
 Stuart Hamilton	1EmĨ
-Stuart Hamm	3muĒ
+Stuart Hamm	3muĒǿ
 Stuart Hampshire	3f
 Stuart Hancock	3m
 Stuart Harris	1EW
 Stuart Harrison	1E
-Stuart Hawkins	3EF
+Stuart Hawkins	3EFǬ
 Stuart Hay	3E
 Stuart Hayes	3E
 Stuart Hazeldine	3ad
@@ -301,11 +307,11 @@ Stuart H. McKamey	3cy
 Stuart Hoar	3W
 Stuart Hockly	3E
 Stuart Hogg	3E
-Stuart Holden	2EF
+Stuart Holden	2EFǬǯ
 Stuart Hole	3EF
-Stuart Holmes	3as
+Stuart Holmes	3asǶ
 Stuart Holroyd	3W
-Stuart Holthusen	3EF
+Stuart Holthusen	3EFǬ
 Stuart Hood	3W
 Stuart Hooper	3EF
 Stuart Horne	3E
@@ -319,6 +325,7 @@ Stuart H. Ross	1cy
 Stuart Huggett	3r
 Stuart Hughes	1Dam
 Stuart Humfrey	3E
+Stuart Humphryes	3ǲ
 Stuart H. Walker	1E
 Stuart Hyatt	3m
 Stuart Immonen	3W
@@ -346,12 +353,12 @@ Stuart J. Rowan	3c
 Stuart Russell|Stuart J. Russell	1Ec
 Stuart Kahan	3W
 Stuart Karppinen	3E
-Stuart Kauffman	3cyĔ
+Stuart Kauffman	3cyĔǽ
 Stuart Keith|George Stuart Keith	1cy
 Stuart Kellett	3E
 Stuart Kellogg	3W
 Stuart Kelly	1EFW
-Stuart Kennedy	1EF
+Stuart Kennedy	1EFǭ
 Stuart Kenworthy	3W
 Stuart Kerrison	3m
 Stuart Kershaw	3m
@@ -361,23 +368,24 @@ Stuart King	1EF
 Stuart Kirby	3EP
 Stuart Kornfeld	3cĔ
 Stuart Krohn	3E
-Stuart Lafferty	3EKa
+Stuart Lafferty	3EKaǴ
 Stuart Laidlaw	3E
 Stuart Laing	3a
 Stuart Lake	3EĮ
 Stuart Lampitt	3E
-Stuart Lancaster	3Ea
+Stuart Lancaster	3EaǶ
 Stuart Lane	3E
 Stuart Latham	3a
 Stuart Law	3E
+Stuart Laws	3ǳ
 Stuart Leach	3mħ
-Stuart Leary	3EF
-Stuart Lee	1EF
+Stuart Leary	3EFǪ
+Stuart Lee	1EFǙ
 Stuart Legg	3Ed
 Stuart Lennie	3E
 Stuart Leonard	1EP
 Stuart Lester	3E
-Stuart Lewis	1EF
+Stuart Lewis	1EFǖǚ
 Stuart Licht	3c
 Stuart Liddell	3m
 Stuart Lindsay	3cy
@@ -390,7 +398,7 @@ Stuart Lodge	3E
 Stuart Long	3EU
 Stuart Loudon	3E
 Stuart Loughrey	3E
-Stuart Lovell	3EF
+Stuart Lovell	3EFǬ
 Stuart Pimm|Stuart L. Pimm	3cy
 Stuart L. Shapiro	3c
 Stuart Lyon Smith	3Ĕ
@@ -404,30 +412,30 @@ Stuart MacKenzie	3ES
 Stuart MacKintosh	3m
 Stuart MacLeod	3m
 Stuart Maconie	3W
-Stuart Macrae	2EFm
+Stuart Macrae	2EFmǥ
 Stuart Madnick	3c
 Stuart Magee	3E
 Stuart Malcolm	1EF
 Stuart Mangin	3E
 Stuart Manley	3Eĭ
-Stuart Manning	3a
-Stuart Margolin	3ad
+Stuart Manning	3aǴ
+Stuart Margolin	3adǶ
 Stuart Markland	3EF
 Stuart Marshall	1d
 Stuart Martin	1a
-Stuart Mason	1CEF
+Stuart Mason	1CEFǐ
 Stuart Massey	3CEF
 Stuart Matsikenyeri	3E
 Stuart Matthew	13m
 Stuart Matthewman	3mu
 Stuart Matthew Price	3am
 Stuart Maxfield	3E
-Stuart Maxheimer	3a
+Stuart Maxheimer	3aǳ
 Stuart Mayes	3E
 Stuart Maynard	3EF
 Stuart M. Besser	3a
 Stuart McCaffrey	3EF
-Stuart McCall	2CEF
+Stuart McCall	2CEFǯ
 Stuart McClave	3d
 Stuart McCloskey	3E
 Stuart McCluskey	3EF
@@ -442,11 +450,11 @@ Stuart McKay	3m
 Stuart McKenzie	3EF
 Stuart McKerrow	3c
 Stuart McKinstry	3EF
-Stuart McLaren	3CEF
+Stuart McLaren	3CEFǬ
 Stuart McLean	3EFW
 Stuart McLoughlin	3a
 Stuart McManus	3EF
-Stuart McMillan	3CEF
+Stuart McMillan	3CEFǕ
 Stuart McNay	3E
 Stuart McQuarrie	3a
 Stuart McRobert	3W
@@ -454,7 +462,7 @@ Stuart McVicar	3E
 Stuart Meaker	3E
 Stuart Meek	3EĬ
 Stuart Mellish	3EF
-Stuart Merrill	3W
+Stuart Merrill	3Wǵ
 Stuart Metcalfe	3EF
 Stuart Michael Thomas	1m
 Stuart Middleton	3EP
@@ -462,7 +470,7 @@ Stuart Milburn	3E
 Stuart Millar	3CEFd
 Stuart Milligan	3Ea
 Stuart Mills	3EF
-Stuart Milner-Barry	2EXct
+Stuart Milner-Barry	2EXctǽ
 Stuart Minifie	3E
 Stuart Mitchell	1EKmĪ
 Stuart M. Kaminsky	3W
@@ -479,12 +487,12 @@ Stuart Moulthrop	3W
 Stu Rosen|Stuart M. Rosen	3a
 Stuart Mudd	3cy
 Stuart Munday	3EF
-Stuart Munn	3EF
+Stuart Munn	3EFǙ
 Stuart Munro	3CEF
 Stuart Munro-Hay	3c
 Stuart Murdoch	2CEFcdm
 Stuart Murray	1Eĭ
-Stuart Musialik	3EF
+Stuart Musialik	3EFǬǯ
 Stuart Myall	3EF
 Stuart Nadler	3W
 Stuart Naylor	3EFg
@@ -494,7 +502,7 @@ Stuart Neame	3E
 Stuart Neely	3C
 Stuart Neil	1cy
 Stuart Nelson	1EFg
-Stuart Nethercott	3CEF
+Stuart Nethercott	3CEFǚ
 Stuart Neville	3Wm
 Stuart Newall	3Q
 Stuart Newman	3cy
@@ -509,7 +517,7 @@ Stuart N.R. Wolfe	3aps
 StuartO	3Dam
 Stuart Oâ€™Brien	3E
 Stuart O'Grady	2EĬ
-Stuart O'Keefe	3EF
+Stuart O'Keefe	3EFǥ
 Stuart O'Keeffe	3o
 Stuart O. Landry	3cy
 Stuart Olding	3E
@@ -528,16 +536,16 @@ Stuart Pankin	2a
 Stuart Parfitt	3E
 Stuart Park	1cp
 Stuart Parker	1EFTg
-Stuart Parkin	3c
+Stuart Parkin	3cǽ
 Stuart Parkinson	3E
-Stuart Parnaby	2EF
+Stuart Parnaby	2EFǥ
 Stuart Parsons	3cy
 Stuart Pass	3E
 Stuart Paton	3ad
 Stuart Patton	3c
 Stuart Paul Masson Roberts	3cy
-Stuart Pearce	2CEFW
-Stuart Pearson	3CEFU
+Stuart Pearce	2CEFWǙǭ
+Stuart Pearson	3CEFUǏǥǮ
 Stuart Pearson Wright	3p
 Stuart Pegg	3E
 Stuart Percy	1E
@@ -559,7 +567,7 @@ Stuart Potter	3E
 Stuart Poulter	3E
 Stuart Poynter	3E
 Stuart Prebble	3W
-Stuart Price	2Dm
+Stuart Price	2DmȀ
 Stuart Priscott	3E
 Stuart Prosser	3E
 Stuart Proud Eagle Grant	3a
@@ -571,8 +579,8 @@ Stuart Rafferty	3EF
 Stuart Raleigh	3hmĨ
 Stuart Randall	3a
 Stuart Raper	3E
-Stuart Reardon	3E
-Stuart Reddington	3EF
+Stuart Reardon	3EǴ
+Stuart Reddington	3EFǕ
 Stuart Redfern	3E
 Stuart Reese	3Eĭ
 Stuart Reid	1EWpěĴ
@@ -585,8 +593,8 @@ Stuart Ridge	3E
 Stuart Rimmer	3EF
 Stuart Rindy	3EĪ
 Stuart Rintoul	3E
-Stuart Ripley	3EF
-Stuart Ritchie	3EF
+Stuart Ripley	3EFǥ
+Stuart Ritchie	3EFǬ
 Stuart Robbins	3EK
 Stuart Robert Glass	3E
 Stuart Roberts	1EFNg
@@ -597,9 +605,9 @@ Stuart Robson	3EPa
 Stuart Rochester	3ě
 Stuart Rogers	1EN
 Stuart Rojstaczer	3m
-Stuart Roosa	2ĕ
+Stuart Roosa	2ĕǽ
 Stuart Rosenberg	2d
-Stuart Ross	1W
+Stuart Ross	1Wǵ
 Stuart Ross Taylor|Ross Taylor	1c
 Stuart Rothenberg	3W
 Stuart Rowlands	3E
@@ -618,7 +626,7 @@ Stuart Schreiber	3cy
 Stuart Schulberg	3d
 Stuart Schweigert	3EĪ
 Stuart Scotts	3E
-Stuart Searle	3EFg
+Stuart Searle	3EFgǕ
 Stuart Seide	3a
 Stuart Semple	3p
 Stuart Sender	3d
@@ -627,8 +635,9 @@ Stuart Shanker	3f
 Stuart Sharrat	3EFg
 Stuart Shaw	1EFĬ
 Stuart Shephard	3E
-Stuart Sherman	3Ws
+Stuart Sherman	3Wsǵ
 Stuart Sherwin	3a
+Stuart Silver	3ǳ
 Stuart Sim	3ESf
 Stuart Simmonds	3E
 Stuart Sinclair	3EF
@@ -650,7 +659,7 @@ Stuart Stickney	3Eĭ
 Stuart Still	3E
 Stuart Stockdale	3e
 Stuart Stokes	3Eī
-Stuart Stone	3adm
+Stuart Stone	3admǳ
 Stuart Stoneman	3E
 Stuart Storer	3EF
 Stuart Storey	3Eī
@@ -666,17 +675,17 @@ Stuart Sutherland	3Wě
 Stuart Swales	3EF
 Stuart Swezey	3d
 Stuart Symington	3E
-Stuart Taylor	1EFg
+Stuart Taylor	1EFgǖǙǥ
 Stuart Taylor Danforth	3cy
 Stuart Thayer	3ě
 Stuart Thom	3EF
 Stuart Thomas Butler	1c
 Stuart Thompson	1E
-Stuart Thurgood	3EF
+Stuart Thurgood	3EFǚǯ
 Stuart Tiffin	3E
 Stuart Timmons	3Wě
 Stuart Tinney	3E
-Stuart Tomlinson	3EFg
+Stuart Tomlinson	3EFgǰ
 Stuart Topper	3E
 Stuart Tosh	3mħķ
 Stuart Townend	3EWmī
@@ -694,7 +703,7 @@ Stuart Tyson Smith	3cě
 Stuart Uhlmann	3Eī
 Stuart Urban	3d
 Stuart Urquhart	3EF
-Stuart van Doten	3EF
+Stuart van Doten	3EFǩ
 Stuart Vaughan	3EWĪ
 Stuart Veitch	3E
 Stuart Verity	3E
@@ -704,7 +713,7 @@ Stuart V. Nielsen	1cy
 Stuart Vyse	3W
 Stuart Wade	3a
 Stuart Wagman	3EX
-Stuart Wagstaff	3a
+Stuart Wagstaff	3aǳ
 Stuart Walker	1EFWdg
 Stuart Wallace	1E
 Stuart Wardley	3CEF
@@ -712,7 +721,7 @@ Stuart Waterton	3E
 Stuart Watkins	3E
 Stuart Watkiss	3EF
 Stuart Webb	3E
-Stuart Webster	3EFg
+Stuart Webster	3EFgǬǲ
 Stuart Wedge	3E
 Stuart Welch	3ES
 Stuart Weller	3cy
@@ -721,13 +730,13 @@ Stuart Westley	3E
 Stuart W. Frost	3cy
 Stuart White	1EP
 Stuart Whitehead	3EF
-Stuart Whitman	2a
-Stuart Whittaker	3EF
+Stuart Whitman	2aǶ
+Stuart Whittaker	3EFǐ
 Stuart Wigney	3E
 Stuart Wilde	3Wě
-Stuart Wilkin	3EF
+Stuart Wilkin	3EFǬ
 Stuart Wilkinson	3E
-Stuart Williams	1CEFĬ
+Stuart Williams	1CEFĬǭ
 Stuart Williamson	3s
 Stuart Willis	3d
 Stuart Willmott	3EN
@@ -738,37 +747,45 @@ Stuart Wolfenden	3a
 Stuart Wood	1Emu
 Stuart Woods	3Waě
 Stuart Woolf	3ě
+Stuart-Wortley-MacKenzie	3Ȅ
 Stuart Wrede	3rs
 Stuart Wright	1E
 Stuart Wyatt	3c
 Stuart York	3E
-Stuart Young	1EF
+Stuart Young	1EFǖǺ
 Stuart Young-Black	3E
 Stuart Youngman	3EF
 Stuart Yuspa	3cy
-Stuart Zagnit	3a
+Stuart Zagnit	3aǶ
 Stuart Zender	3Wmĩ
 Stuart Z. Perkoff	3W
 Stu Ault	3E
 Stub Allison	3EĪ
 Stu Bannatyne	3E
 Stu Barnes	3E
+Stubberud	3ȉ
 Stubbins Ffirth	3Ĕ
 Stubb-Jonas	3m
 Stubborn All-Stars	3ā
 Stubborn Heart	3m
 Stub Brown	3EĮ
+Stubbs	3Ȅ
 Stubby Clapp	3EĮ
 Stubby Greer	3EĮ
-Stubby Kaye	2am
+Stubby Kaye	2amǳǶ
 Stubby Magner	3EĮ
 Stubby Overmire	3EĮ
 Stubby Stubblefield	3EP
+Stubel	3Ȃ
+Stuber	3Ȃ
 Stubete Gäng	3m
+Stubhaug	3ȉ
 Stu Bickel	3E
+Stübinger	3Ȃ
 Stub Jacobson	3EK
 Stu Block	3mķ
 Stubnblues	3m
+Stubner	3Ȃ
 Stu Brooks	3m
 The Stubs	3ċ
 Stub Smith	3EĮ
@@ -777,12 +794,21 @@ Stu Burnie	3E
 Stu Butterfield	3mħ
 Lauritz Stub Wiberg|Stub Wiberg	3a
 Stu Calver	3m
+Stuchlik	3ȇ
+Štucin	3ȇ
+Stuckenberg	3ȉ
+Stucker	3Ȃ
 S. Tucker Taft	3c
+Stuckey	3Ȅ
 Stuck in the Sound	3m
+Stückler	3Ȃ
+Stuckmann	3Ȃ
 Stuck Mojo	3m
+Stuckrad	3Ȃ
 Stu Clancy	3EĪ
 Stu Clarke	3EĮ
 Stu Clarkson	3EĪ
+Stucley	3Ȅ
 Stu Cole	3EĮ
 Stu Cook	3mĩ
 Stud	36m
@@ -790,10 +816,15 @@ Stu Davis	3m
 Stu Daye	3mu
 Studd Morris	3E
 The Studdogs	3ċ
+Studebaker	3Ȃ
 Studebaker John	3m
+Studener	3Ȃ
+Student	3Ȃ
 Student Agency	3Ğ
 Studenter-Sangforeningen	3m
 Student Rick	3mċČ
+Studený	3ȇ
+Studer	3Ȃ
 Studio	3m
 Stúdió 11	3Ā
 Studio 3	3m
@@ -802,6 +833,8 @@ Studio B	3m
 Studio Killers	3m
 Studio Laren	3m
 Studio Luxe	3Wm
+StudioMoonTV	3ǲ
+Studitsky	3ȇ
 Stu Douglass	3EK
 The studs	3m
 Studs Bancker	3EĮ
@@ -820,48 +853,64 @@ Stu Fisher	3m
 Stu Flythe	3EĮ
 Stu Foord	3E
 Stu Forster	3E
+Stu Francis	3ǳ
 Stu Freebairn	3E
 Stúfur Þórðarson	3W
 Stu Galbraith	3E
 Stu Gardner	3m
+Stuger	3Ȃ
 Stu Gillespie	3E
-Stu Gilliam	3a
+Stu Gilliam	3aǳ
 Stu Goldberg	3mĀēĨ
-Stu Grayson	3E
+Stu Grayson	3Eǰ
 Stu Griffing	3ES
 Stu Grimson	3E
 Stugsunds IK	3E
 Stu Hacohen	3mĀ
 Stu Hamer	3mĀ
-Stu Hart	2EĞ
+Stu Hart	2EĞǰ
+Štuhec	3ȇ
+Stuhldreier	3Ȃ
+Stuhlfauth	3Ȃ
+Stuhlmacher	3Ȃ
+Stuhlmann	3Ȃ
 Stu Holcomb	3EĪ
 Stu Holt	3EĪ
+Stuhr	3Ȃ
 Stu Hunter	3m
 Stu Inman	3EK
 Stu Jackson	3EK
-Stu Jacobs	3EF
+Stu Jacobs	3EFǬ
 Stu Jeffries	3a
 Stuka	3mu
-Stuka Jr.	3E
+Stuka Jr.	3Eǰ
 Stukas	36m
 Stu Keate	3W
+Štukelj	3ȇ
 Stu Kennedy	3E
 Charles Stuart Kennedy|Stu Kennedy	1ě
 Stukita	3E
 Stu Klitenic	3EK
+Štuková	3ȇ
 Stu Kulak	3E
 Stu Laird	3E
 Stu Lang	3E
-Stu Lantz	3EK
+Stu Lantz	3EKǡ
+Štular	3ȇ
+Stulginskis	3ȇ
+Stulien	3ȉ
 Stu Locklin	3EĮ
 Stu Loe	3E
+Stülpnagel	3Ȃ
+Stülpner	3Ȃ
 Stu Mackenzie	3m
 Stu MacMillan	3EĪ
 Stu Maddux	3d
-Stumai Abdalla	3EFj
-Stumai Athumani	3EFj
+Stumai Abdalla	3EFjǪ
+Stumai Athumani	3EFjǪ
 Stu Marshall	3m
 Stu Martin	3EmĀħĮ
+Štumberger	3ȇ
 Stu McKaig	3EK
 Stu McLaggan	3E
 Stu McNeill	3E
@@ -870,8 +919,12 @@ Stuðmenn	3m
 Stu Miller	3EĮ
 Stu Mills	3E
 Stu Mittleman	3E
+Stumm	3Ȃ
+Stummel	3Ȃ
 Stump Edington	3EĮ
+Stümpel	3Ȃȇ
 Stump Evans	3mĀ
+Stumpf	3Ȃȇ
 Stump Mitchell	3EĪī
 Stump The Host	3m
 Stump Weidman	3EĮ
@@ -879,8 +932,9 @@ Stumpy Banks	3EĪ
 Stumpy Brady	3m
 Stumpy Thomason	3EĪ
 S.T.U.N.	3ċ
-Stu Nahan	3a
+Stu Nahan	3aǶ
 Stunde Null	3m
+Stundys	3ȇ
 Stunna 4 Vegas	3Rm
 Stunna Gambino	3Rm
 The Stunned Guys	3m
@@ -889,14 +943,20 @@ Stunn Gunn	3mħ
 Stunt	3m
 Stunt Silva	3ad
 Stu O'Dell	3EĪ
+Stupak	3Ȅ
 Stu Pederson	3EĮ
 Stupeflip	3m
 Stupenda Jones	3ċ
 Stu Phillips	3hmē
+Stupica	3ȇ
 The Stupids	3mċ
 The Stupid Set	3m
+Stupka	3ȇ
 Stu Pollard	3d
-Sturdy Maxwell	3EF
+Sturdy	3Ȅ
+Sturdy Maxwell	3EFǖ
+Sturdza	3ȇ
+Sture	3ȉ
 Sture Åkerberg	3m
 Sture Andersson	2EīĬ
 Sture Appelberg	3W
@@ -984,11 +1044,14 @@ Sture Svenson	3p
 Sture Svensson	3ps
 Sture Werner	3c
 Sture Wikström	3p
+Sturgeon	3Ȅ
+Sturgess	3Ȅ
 Sturges William Bailey	3c
 Sturgill Simpson	3mu
 Sturgis Nikides	3mu
 Sturgis Warner	3a
-Stu Riddle	3CEF
+Stu Riddle	3CEFǬ
+Sturla	3ȏ
 Sturla Ásgeirsson	3E
 Sturla Berg-Johansen	3a
 Sturla Brørs|Sigurd Brørs	3EW
@@ -999,12 +1062,13 @@ Sturla Gunnarsson	3d
 Sturla Haugsgjerd	3a
 Sturla Holm Lægreid	2E
 Sturla Mentzoni	3EF
-Sturla Thordarson|Sturla Þórðarson	3Wě
+Sturla Thordarson|Sturla Þórðarson	3Wěǵ
 Sturla Ottesen	3EF
 Sturla Sighvatsson	3a
 Sturla Snær Snorrason	3E
 Sturla Solhaug	3EF
 Sturla Torkildsen	3E
+Sturlaugur	3ȏ
 Sturla Vestly	3EN
 Sturla Voll	3C
 Sturle Brustad	3W
@@ -1012,16 +1076,23 @@ Sturle Dagsland	3mķ
 Sturle Holseter	3E
 Sturle Kalstad	3Eī
 Sturle Kojen	3W
-Šturm	3m
+Stürler	3Ȃ
+Sturle Vik Pedersen	3ǳ
+Šturm	3mȂȇ
 Sturm Brightblade	3E
 Sturm Café	3m
 Sturmgeist	3m
 Sturmius Fischer	3W
 Sturm Kegel	3r
 Sturmpercht	3m
+Šturms	3ȇ
 Sturm und Drang	35m
+Sturmwaffel	3ǲ
 Stu Roberts	3E
+Sturridge	3Ȅ
 Sturtevant J. Hamblen|Sturtevant J. Hamblin	3p
+Sturzo	3ȁ
+Sturzu	3ȇ
 Stu Schwartzberg	3W
 Stu Segall	3ad
 Stu Smith	3EĪ
@@ -1035,11 +1106,16 @@ Stuti	3cy
 Stuti Changle	3W
 Stuti Rai	3cy
 STUTS	3m
+Stuttaford	3Ȅ
 Stutterfly	3mČ
 Stuttgarter Hymnus-Chorknaben	3m
 Stuttgarter Liederkranz	3m
+Stutz	3Ȃ
+Stutzmann	3Ȃ
 Stuurbaard Bakkebaard	3m
+Stuurman	3ȉ
 Stu Voigt	3EĪ
+Stüwe	3Ȃ
 Stu Weber	3W
 Stu West	3muĩ
 Stu Whittingham	3E
@@ -1047,5 +1123,6 @@ Stu Williamson	3mĀ
 Stu Wilson	3EĪ
 Stu Worden	3EĪ
 Stu Yarbrough	3EK
+Stuyvesant	3ȉȏ
 Stuyvesant Fish Morris	3Ĕ
 Stuyvesant Van Veen	3p

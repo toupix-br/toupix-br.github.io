@@ -5,6 +5,8 @@ Hikakin & Seikin	3m
 Hikanos	3s
 Hika Reid	3E
 An Hikari	3a
+Hikari	3ȃȋ
+Hikari Agarie	3Ǵ
 Hikari Aimura	3a
 Hikari Arakawa	3E
 Hikari Ayaki	3a
@@ -14,7 +16,7 @@ Hikari Fukuda	3mĨ
 Hikari Fukuoka	3E
 Hikari Futagami	3EK
 Hikari Hayakawa	3Wd
-Hikari Hirata	3EFj
+Hikari Hirata	3EFjǬǯ
 Hikari Ibuki	3a
 Hikari Ichihara	3mĀ
 Hikari Inoue	3am
@@ -32,15 +34,16 @@ Hikari Kodama	3m
 Hikari Kubota	3a
 Hikari Kurashi	3AE
 Hikari Kurosawa	3m
-Hikari Minami	3E
+Hikari Minami	3Eǰ
 Hikari Minashiro	3a
 Hikari Mitsushima	2am
-Hikari Miyamoto	3EFj
+Hikari Miyamoto	3EFjǬ
 Hikari Mochizuki	3mĨ
-Hikari Nagashima	3EFj
-Hikari Nakade	2EFj
+Hikari Nagashima	3EFjǬǭ
+Hikari Nakade	2EFjǬǮ
 Hikari Nakamura	3a
 Hikari Ōe	32m
+Hikari Okada	3Ǵ
 Hikari Okubo	3EP
 Hikari Onishi	3Eī
 Hikari Ono	3a
@@ -52,14 +55,14 @@ Hikari Sakurai	3a
 Hikari Sasaki|Hikari Yamada	3Ea
 Hikari Senga	3a
 Hikari Seto	3a
-Hikari Shimizu	3E
+Hikari Shimizu	3Eǰ
 Hikari Shuyo|Hikarisyuyo	3m
 Hikari Sonoyama	3a
 Hikari Sugawara	3E
 Hikari Sumiki	3W
 Hikari Suzuki	3EN
 Hikari Tachibana	3a
-Hikari Takagi	2EFj
+Hikari Takagi	2EFjǬǭ
 Hikari Tanaka	3a
 Hikari Tanizaki	3W
 Hikari Tobita	3a
@@ -71,20 +74,20 @@ Hikari Yoshimoto	3Eī
 Hikari Yoshinaga	3m
 Hikari Yoshioka	3E
 Hikari Yū	3a
-Hikaru|Hikaru Ezaki	2Eam
+Hikaru|Hikaru Ezaki	2Eamǰ
 Hikaru Abe	3EP
 Hikaru Akao	3a
 Hikaru Akine	3a
 Hikaru Amamoto	3EĮ
 Hikaru Aono	3EM
 Hikaru Aoyama	3m
-Hikaru Arai	3EF
+Hikaru Arai	3EFǬǯ
 Hikaru Asada	3a
 Hikaru Asami	3a
-Hikaru Endo	3EF
+Hikaru Endo	3EFǬ
 Hikaru Fujii	3d
 Hikaru Fujishige	3WrĴ
-Hikaru Fujishima	3EF
+Hikaru Fujishima	3EFǬǯ
 Hikaru Fujiwara	3EF
 Hikaru Fukuda	3E
 Hikaru Furuta	3f
@@ -96,7 +99,7 @@ Hikaru Hashimoto	3E
 Hikaru Hasumi	3E
 Hikaru Hayashi	3WhmēĨ
 Hikaru Hidaka	3EK
-Hikaru Hironiwa	3EF
+Hikaru Hironiwa	3EFǬǯ
 Hikaru Hokuto	3a
 Hikaru Horiguchi	3a
 Hikaru Horii	3d
@@ -111,19 +114,19 @@ Hikaru Ikehata	3Eī
 Hikaru Ikematsu	3a
 Hikaru Ikeno	3E
 Hikaru Imamaki	3a
-Hikaru Ishigami	3EF
+Hikaru Ishigami	3EFǬ
 Hikaru Ishizaki	3m
 Hikaru Ishizawa	3E
 Hikaru Isshiki	3a
 Hikaru Ito	3EĮ
-Hikaru Iwase	3EF
+Hikaru Iwase	3EFǬ
 Hikaru Jikumaru	3EK
 Hikaru Kaga	3a
 Hikaru Kamiya	3a
 Hikaru Kanbe	3a
 Hikaru Kanematsu	3Wm
-Hikaru Kawabata	3E
-Hikaru Kawamura	3c
+Hikaru Kawabata	3Eǰ
+Hikaru Kawamura	3cǴ
 Hikaru Kawasaki	3EĮ
 Hikaru Kawase	3EĮ
 Hikaru Kayō	3a
@@ -131,12 +134,12 @@ Hikaru Kazumori	3E
 Hikaru Kenmochi	3Wm
 Hikaru Kimura	3E
 Hikaru Kira	3W
-Hikaru Kitagawa	2EFjī
-Hikaru Kobayashi	3mn
+Hikaru Kitagawa	2EFjīǬǭ
+Hikaru Kobayashi	3mnǴ
 Hikaru Kodama	3E
 Hikaru Kogure	3EP
 Hikaru Koike	3W
-Hikaru Kojima	3EFj
+Hikaru Kojima	3EFjǬ
 Hikaru Kondō	3d
 Hikaru Kōno	3EĮ
 Hikaru Konomi	3WĴ
@@ -145,7 +148,7 @@ Hikaru Koshino	3m
 Hikaru Kotama	3a
 Hikaru Kotobuki	3mĨ
 Hikaru Koyama	3m
-Hikaru Kuba	3EF
+Hikaru Kuba	3EFǬǮ
 Hikaru Kuribayashi	3E
 Hikaru Kuroki	3a
 Hikaru Kurosaki	3ENam
@@ -156,36 +159,36 @@ Hikaru Machida	3EU
 Hikaru Maeda	3EF
 Hikaru Makiba	3ĕ
 Hikaru Makishima	3a
-Hikaru Manabe	3EF
+Hikaru Manabe	3EFǬǭ
 Hikaru Manami	3am
 Hikaru Marugame	3EU
 Hikaru Maruta	3a
 Hikaru Masai	3m
 Hikaru Masaki	3a
-Hikaru Matsui	3EF
+Hikaru Matsui	3EFǬ
 Hikaru Matsumoro|Hikaru Matsumoto	3E
 Hikaru Matsumura	3e
 Hikaru Matsuoka	3EU
 Hikaru Matsuyama	3EF
 Hikaru Midorikawa	3a
-Hikaru Minegishi	3EF
-Hikaru Mita	2EF
+Hikaru Minegishi	3EFǬ
+Hikaru Mita	2EFǬǭ
 Hikaru Miura	3c
 Hikaru Miyagi	3EP
 Hikaru Miyata	3a
-Hikaru Mizuno	2EF
+Hikaru Mizuno	2EFǬǯ
 Hikaru Mori	3E
 Hikaru Morita	3a
 Hikaru Moriwaki	3E
 Hikaru Murozumi	3Wa
 Hikaru Nakagawa	3cy
-Hikaru Nakahara	3EF
-Hikaru Nakamura	1EW
+Hikaru Nakahara	3EFǬǯ
+Hikaru Nakamura	1EWǲ
 Hikaru Nakao	3EĮ
 Hikaru Nanaho	3a
 Hikaru Nanjō	3a
-Hikaru Naomoto	2EFj
-Hikaru Naruoka	3EF
+Hikaru Naomoto	2EFjǬǮǯ
+Hikaru Naruoka	3EFǬ
 Hikaru Natsumi	3W
 Hikaru Nishida	3EUWam
 Hikaru Nishikawa	3a
@@ -193,7 +196,7 @@ Hikaru Nishimoto	3a
 Hikaru Nishinaka	3a
 Hikaru Ōe	3E
 Hikaru Ogasawara	3EK
-Hikaru Ogawa	3EF
+Hikaru Ogawa	3EFǬ
 Hikaru Ōhashi	3am
 Hikaru Ōhira	3m
 Hikaru Ohtani	3E
@@ -205,27 +208,28 @@ Hikaru Ono	3E
 Hikaru Ōsawa	3a
 Hikaru Ōta	3EĮ
 Hikaru Ōtsuki	3a
-Hikaru Ozawa	3EF
+Hikaru Ozawa	3EFǬǯ
 Hikaru Ritsuki	3m
 Hikaru Rukaze	3a
 Hikaru Ryūōzan	3E
-Hikaru Sakamoto	3EF
+Hikaru Sakamoto	3EFǬ
 Hikaru Sako	3W
 Hikaru Sakurai	3W
 Hikaru Sakurazawa	3Wm
 Hikaru Sasaki	3EK
-Hikaru Sato	2EKMT
+Hikaru Sato	2EKMTǰ
 Hikaru Sawai	3mu
 Hikaru Senju	3a
-Hikaru Shibusawa	3EFj
-Hikaru Shida	3Ea
-Hikaru Shimizu	3EF
+Hikaru Shibusawa	3EFjǬ
+Hikaru Shida	3Eaǰ
+Hikaru Shimizu	3EFǬǮǯ
 Hikaru Shinohara	3EM
+Hikaru Shiota	3Ǵ
 Hikaru Shitara	3E
-Hikaru Suetsugi	3EF
+Hikaru Suetsugi	3EFǬ
 Hikaru Sugii	3W
 Hikaru Sulu	2E
-Hikaru Takahashi	2a
+Hikaru Takahashi	2aǴ
 Hikaru Takano	3EĮ
 Hikaru Takeno	3EV
 Hikaru Tamano	3a
@@ -238,11 +242,11 @@ Hikaru Terauchi	3c
 Hikaru Tokita	3a
 Hikaru Tomokiyo	3E
 Hikaru Tono	3a
-Hikaru Tsuchiya	3Eī
+Hikaru Tsuchiya	3EīǴ
 Hikaru Tsukuda	3d
 Hikaru Tujihara	3Eī
 Hikaru Ueda	3a
-Hikaru Umakoshi	3EF
+Hikaru Umakoshi	3EFǬǯ
 Hikaru Uranishi	3m
 Hikaru Urano	3a
 Hikaru Utada	23ĒĨķ
@@ -256,9 +260,10 @@ Hikaru Yoshimoto	3E
 Hikaru Yoshino	3W
 Hikaru Yū	3a
 Hikaru Yuki	3a
-Hikaru Yumura	3EFjs
+Hikaru Yumura	3EFjsǬǯ
 Hikashu	36m
 Hika Tsukishiro	3a
+Hikawa	3ȃ
 Hikawera Elliot	3E
 Hiken Shah	3E
 Hiker Moran	3EĮ
@@ -266,6 +271,7 @@ Hiketabe no Akaiko	3W
 Hikisch Lajos	3r
 Ḥikmah almurādy	3W
 Hikmal Abrar	3a
+Hikmat	3Ȍ
 Hikmat Abdullah al-Bazzaz	3W
 Hikmat Ali Alausi	3W
 Hikmat Ali Jumblatt	3W
@@ -280,7 +286,7 @@ Hikmat Rakhimov	3ad
 Hikmat Ramdani	3E
 Hikmatullo Vohidov	3E
 Hikmat Wehbi	3a
-Hikmat Ziya	3WĴ
+Hikmat Ziya	3WĴǵ
 Hikmet Afif Mapolar	3W
 Hikmet Akchichek	3m
 Hikmet Balioğlu	3EF
@@ -289,7 +295,7 @@ Hikmet Boran	3Ĕ
 Hikmet Çapanoğlu	3EF
 Hikmet Çetin	3ě
 Hikmet Çetinkaya	3W
-Hikmet Çiftç|Hikmet Çiftçi	3EF
+Hikmet Çiftç|Hikmet Çiftçi	3EFǣ
 Hikmet Galin	3EF
 Hikmet Gül	3a
 Hikmet Günaydın	3E
@@ -327,6 +333,7 @@ Hikoo Mochizuki	3EĮ
 Hikoroku Arimoto	3EG
 Hikorokurō Yoshida	3c
 Hikosaburo Komatsu	3ct
+Hikosaka	3ȃ
 Hikosaku Kubota	3W
 Hiko Seijūrō	3E
 Hikoshichirō Matsumoto	3cy
@@ -340,7 +347,7 @@ Hikozō Itō	3p
 Hikozō Jōmai	3W
 Hikozō Sugai	3E
 Hiks	3m
-Hikuleo	3E
+Hikuleo|Leo Tonga	3Eǰ
 Hikule'o Malu	3E
 Hikuna Judge	3cy
 Hi Kyung Kim	3m

@@ -2,7 +2,7 @@ A Fal	3Sr
 Fala Comigo|Talk to Me	3fĄ
 Falafel	3fă
 Falafel Cart	3f
-Falafel King	3gj
+Falafel King	3gjƏ
 Falak	3fĀ
 Falaknuma Das	3fĄ
 Fala-Me de Amor	3Sr
@@ -23,12 +23,12 @@ Falco: Damn It, We're Still Alive!	3fă
 Falco Grice	3e
 Falco Lombardi	3v
 The Falcon	2fopĀċ
-Falcon	2PSegjrĒ
-Falcon 3.0	3gj
-Falcon 4.0	3gj
-Falcon 4.0: Allied Force	3gj
-Falcon Age	3gjĜ
-The Falcon and the Co-eds	3f
+Falcon	2PSegjrĒƏ
+Falcon 3.0	3gjƏ
+Falcon 4.0	3gjƏ
+Falcon 4.0: Allied Force	3gjƏ
+Falcon Age	3gjĜƏƑ
+The Falcon and the Co-eds	3fƌ
 The Falcon and the Dove	3Sr
 The Falcon and the Swallow	3lě
 Falcon Attacking a Pigeon	3q
@@ -37,16 +37,16 @@ Falcon Crest|Şahin Tepesi	2Sr
 Falcondance	3ę
 Falcon Down	3fsăċ
 Falcone	3Sr
-The Falconeer	3gjĠ
-Falconer	3l
+The Falconeer	3gjĠƎƏƑ
 The Falconer	3f
+Falconer	3l
 A Falconer's Chronicle	3f
 The Falconet	3fĂ
 A Falcon Flies	3l
-The Falcon in Danger	3f
-The Falcon in Hollywood	3f
-The Falcon in Mexico	3f
-The Falcon in San Francisco	3f
+The Falcon in Danger	3fƌ
+The Falcon in Hollywood	3fƌ
+The Falcon in Mexico	3fƌ
+The Falcon in San Francisco	3fƌ
 Falcon Island	3Sr
 Falcon Lake	3fď
 The Falcon Out West	3f
@@ -56,17 +56,17 @@ Codi nome Falcão|Falcon Rising	3fĄċ
 Falconry in Algeria: the kill	3q
 Magasiskola|The Falcons	3fĂ
 Falcons	3fă
-The Falcon's Adventure	3f
-The Falcon's Alibi	3f
-The Falcon's Brother	3f
+The Falcon's Adventure	3fƌ
+The Falcon's Alibi	3fƌ
+The Falcon's Brother	3fƌ
 Falcons em Jogo|Girls with Balls	3fĄĊ
-Falcon's Eye	3gj
+Falcon's Eye	3gjƏ
 The Falcon's Feathers	3ě
 Falcon's Gold	3Ā
 Falcons of Narabedla	3lęĚ
 Falcon Song	3fĄč
-The Falcon Strikes Back	3f
-The Falcon Takes Over	3fďđ
+The Falcon Strikes Back	3fƌ
+The Falcon Takes Over	3fďđƌ
 Falcon: The Renegade Lord	3gj
 Falco XIII	3v
 O Falecido Matias Pascal|Il fu Mattia Pascal	3l
@@ -92,30 +92,34 @@ Falklands '82	3gj
 The Falklands Play	3f
 Falkner	3elv
 Falköpings Tidning	3J
-Fall	2SfrāĄĊđ
 A Queda|The Fall	2flĂ
-The Fall|The Fall: Mary Decker v Zola Budd	1SfgjlqrāăĄęĜ
+The Fall|The Fall: Mary Decker v Zola Budd	1SfgjlqrāăĄęĜƎƏƑ
+Fall	2SfrāĄĊđƀƆ
 Fall 2: Deadpoint	2fđ
 Fallada: The Last Chapter	3fĀ
+Fall Again	3Ƅ
 Fallait pas !...	3fāĊ
 O Pecado Original e a Expulsão do Paraíso|The Fall and Expulsion from Paradise	3q
 The Fall and Rise of Reggie Dinkins	3Scr
 The Fall and Rise of Reginald Perrin	3Sr
+Fall Asleep in the Mirror	3ƅ
 Fallaste corazón	2SrĂĖ
+Fall at Your Feet	3ž
 The Fall Before Paradise	3ă
+Fall Down	3ƀ
 The Fall-Down Artist	3lě
 Fall Down Dead	3ftă
-Fallen	1SlprstăĄĉďđĒě
-The Fallen	2gjăċČğ
+The Fallen	2gjăċČğƏ
+Fallen	1SlprstăĄĉďđĒěſƀƤ
 Fallen 3: The Destiny	3fă
-Fallen: A2P Protocol	3gj
+Fallen: A2P Protocol	3gjƏ
 Fallen Age	3gj
-O Anjo Caído|The Fallen Angel	2q
-Fallen Angel	1SfrăĈĕ
 The Fallen Angel|El ángel caído	3fĄď
+O Anjo Caído|The Fallen Angel	2q
+Fallen Angel	1SfrăĈĕƀƅƈƌ
+The Fallen Angels	3gjĝ
 Duo Luo Tian Shi|Fallen Angels	2fā
 Fallen Angels	1SflrtăďđĚ
-The Fallen Angels	3gjĝ
 Fallen Angels Paradise	3āď
 Fallen Arches	3fā
 Fallen Art	3f
@@ -123,7 +127,7 @@ Fallen Blossoms	3f
 Fallen City	3fĄ
 The Fallen Curtain	3ě
 Fallen Dragon	3l
-Fallen Earth	3gjĠ
+Fallen Earth	3gjĠƏ
 Fallen Empires	3jk
 Fallen Fairies	3o
 The Fallen Family	3Sr
@@ -131,18 +135,20 @@ The Fallen Fortress	3ę
 Caídos del cielo|Fallen from Heaven	3fā
 Fallen Frontier	3gjğ
 Fallen Gods	2flăĚ
-Fallen Haven	3gj
+Fallen Haven	3gjƏ
 Fallen Hearts	3l
 Fallen Hero	3Sr
 Fallen Heroes	3fă
+A Fallen Idol	3fƌ
 O Ídolo Caído|The Fallen Idol	2f
-A Fallen Idol	3f
 Fallen In Love	3l
 Kuolleet lehdet|Fallen Leaves	2fĊ
-Fallen London	3gjąĆ
+Fallen Leaves	3ſ
+Fallen London	3gjąĆƑ
+The Fallen / L. Wells	3ſ
 The Fallen Man	3l
 Fallen Spaceman	3Ě
-The Fallen Sparrow	3f
+The Fallen Sparrow	3fƌ
 A Fallen Spirit	3f
 A Fallen Star	3f
 Fallen Sword	3gj
@@ -157,21 +163,23 @@ Fall from Grace	2fā
 The Fall from Heaven	3Ą
 Fall From Heaven II	3gj
 Fall Gelb: The Fall of France	3gj
-The Fall Guy	2SfgjrĊċ
-Fall Guy	2fvĀ
-Fall Guys	2Ĝ
+The Fall Guy	2SfgjrĊċƌ
+Fall Guy	2fvĀƌ
+Fall Guys	2ĜƎ
 Fall Guy: The John Stewart Story	3făċ
 The Fallible Fiend	3lę
 Fall In	3Ċ
-Falling	1SfjkrăĄ
+Fallin' for You	3ſ
 The Falling	2fstĀĄ
+Falling	1SfjkrăĄžƀ
 Falling Angel	3l
 Falling Angels	2fă
 The Falling Astronauts	3Ě
-Falling Awake	3făđ
+Falling Awake	3făđƀ
+Falling Away from Me	3ž
 Falling Beauty	3fă
 Falling Cat	2f
-Falling Down	2ċđ
+Falling Down	2ċđſƀ
 Falling Fire	3fā
 Falling Flowers	3fĄ
 Falling for a Dancer	3f
@@ -180,6 +188,7 @@ Falling for Christmas	2fĈĊ
 Falling for Figaro	3fĊ
 Falling for Grace	3făĎ
 Falling for Innocence	3Srĕ
+Falling for U	3Ƅ
 Falling for Vermont	3Ą
 Falling for You	3ĄĊ
 Falling Free	3lĚ
@@ -191,7 +200,7 @@ Falling from the Sky: Flight 174	3f
 The Falling Girl	3l
 Falling Hare	3f
 Falling House	3f
-Falling in Love	2ăĄĊě
+Falling in Love	2ăĄĊěžƀƅƆ
 Falling in Love Again	2fĀăĎ
 Falling in Love Like in Movies	3f
 Falling in Love with the Girl Next Door	3f
@@ -199,7 +208,7 @@ Falling Inn Love	3fĄĎ
 Falling in the Paradise	3făĊ
 Falling into Place	3f
 Falling Into The Evening	3ā
-Falling Into You	3Sr
+Falling Into You	3Srž
 Falling Into Your Smile	3Sr
 Falling Kingdoms	3ę
 Falling Leaves	2fĊ
@@ -209,26 +218,31 @@ Falling Over Backwards	3fāĊ
 Falling Overnight	3fĄ
 Falling Rocks	3făđ
 Falling Sky	2fāă
+Falling Slowly	3ſ
 The Falling Star	2fĊ
 Falling Star	2fqĄ
-Falling Stars	3gjĜ
+Falling Stars	3gjĜƀƏƑ
 Falling Through	3ă
+Falling to Pieces	3ž
 The Falling Torch	3lĚ
-Falling Up	3făĄ
+Falling Up	3făĄƅ
 Falling Water	3SrĂ
 The Falling Woman	3lĚ
 Fallin' in Love	3fĄ
+Fall in Line	3ƀ
 Fall In Love	3Sr
-Fall in love×4tune	3gj
+Fall in love×4tune	3gjƏ
+Fall in Love Again	3Ɔ
 Fall in Love at First Kiss	3fĄď
 Fall in Love Like a Comic!	3M
 Fall in Love Like a Star	3fĄ
 Fall In Love With A Scientist	3Sr
 Fall in Love, You False Angels	3M
 Fall into Darkness	3f
-The Fall: Last Days of Gaia	3gj
+Fallin' Up/¿Que Dices?	3žƆ
+The Fall: Last Days of Gaia	3gjƏ
 Fall Line	3f
-The Fall - Mutant City	3gj
+The Fall - Mutant City	3gjƏ
 Fallo!	3făĊ
 The Fall of '55	3fă
 The Fall of Abdulhamit	3fă
@@ -237,18 +251,18 @@ The Fall of Ako Castle	3fĂ
 The Fall of Algiers	3o
 A Queda dum Anjo|The Fall of an Angel	3l
 Fall of an Angel	3Sr
-The Fall of a Nation	3fl
+The Fall of a Nation	3flƌ
 A Queda de uma Avalanche nos Grisões|The Fall of an Avalanche in the Grisons	3q
 The Fall of an Eagle	3l
 The Fall of Arcona	3o
 The Fall of Arthur	3l
 The Fall of a Saint	3f
-The Fall of Babylon	3f
+The Fall of Babylon	3fƌ
 A Queda de Berlim|The Fall of Berlin	2fČ
 The Fall of Chronopolis	3lĚ
 The Fall of Colossus	3Ě
 Fall of Eagles	3Sr
-The Fall of Eve	3fĊ
+The Fall of Eve	3fĊƌ
 The Fall of Five	3lĚ
 The Fall of Fujimori	3fă
 The Fall of Gondolin	2l
@@ -270,7 +284,7 @@ The Fall of Nineveh	3l
 The Fall of Númenor	3lę
 Gibel Otrara|The Fall of Otrar	3fāČ
 The Fall of Phaeton	3oq
-Fall of Porcupine	3gjĜ
+Fall of Porcupine	3gjĜƎƏƑ
 The Fall of Princes	3l
 The Fall of Rock and Roll	3fĀĊ
 The Fall of Rome	2fgjk
@@ -290,7 +304,7 @@ The Fall of the Essex Boys	3fĄ
 The Fall of the Families	3l
 The Fall of the House of Koller	3Sr
 A Queda da Casa de Usher|The Fall of the House of Usher	2l
-The Fall of the House of Usher	1Sfortď
+The Fall of the House of Usher	1Sfortďƌ
 The Fall of the Imam	3l
 The Fall of the King	3l
 The Fall of the Krays	3fĄ
@@ -299,9 +313,9 @@ Fall of the Mohicans	3fď
 The Fall of the Pagoda	3l
 The Fall of the Rebel Angels	2q
 As Quedas do Reno em Schaffhausen|Fall of the Rhine at Schaffhausen	3q
-A Queda do Império Romano|The Fall of the Roman Empire	2Č
+A Queda do Império Romano|The Fall of the Roman Empire	2Čƌ
 The Fall of the Romanov Dynasty	3f
-The Fall of the Romanovs	3f
+The Fall of the Romanovs	3fƌ
 The Fall of the Sparrow	3l
 The Fall of the Stone City	3l
 The Fall of the Templar	3Ě
@@ -312,37 +326,38 @@ The Fall of Valentin	3f
 Fallon	3ep
 Fallon Carrington	3p
 Fallo per papà	3fĄĊ
-Fallout	1fl
 The Fallout	2f
+Fallout	1flŽƏ
 Fallout 1.5: Resurrection	3gj
-Fallout 2	2Ġ
-Fallout 3	1ĜğĠ
+Fallout 2	2ĠƏ
+Fallout 3	1ĜğĠƏ
 Fallout 3: Point Lookout	3gj
-Fallout 4	2Ĝ
-Fallout 4 VR	3gjğĠ
-Fallout 76	2ĜĠ
+Fallout 4	2ĜƎ
+Fallout 4 VR	3gjğĠƏ
+Fallout 76	2ĜĠƏ
 Fallout: An American Nuclear Tragedy	3l
 Fallout: Bakersfield	3gj
 Fallout Boy	3ep
-Fallout: Brotherhood of Steel	2gjĜĠ
+Fallout: Brotherhood of Steel	2gjĜĠƏ
 Fallout: Brotherhood of Steel 2	3gj
-Fallout Extreme	3gj
+Fallout Extreme	3gjƏ
 Fall Out Fall In	3f
 Fallout: London	3gj
 Fallout: New California	3gj
 Fallout: New Vegas	2Ĝ
 Fallout: Nuka Break	3Sr
-Fallout of Nevada	3gjĠ
+Fallout of Nevada	3gjĠƏ
 Fallout Online	3gj
 Fallout Protection	3l
-Fallout Shelter	2Ĝ
-Fallout Tactics: Brotherhood of Steel	2gjĠ
+Fallout Shelter	2ĜƎƏ
+Fallout Tactics: Brotherhood of Steel	2gjĠƏ
 Fallout: The Board Game	3jk
 Fallow	3Ą
-The Fall Part 2: Unbound	3gjĜ
+The Fall Part 2: Unbound	3gjĜƎƏƑ
 Fall Plowing	3q
 Fall River	3Sr
 The Falls	1flsĀĄě
+Falls Apart	3ſ
 Falls Around Her	3fĄ
 Falls City Journal	3J
 The Falls: Covenant of Grace	3fĄ
@@ -350,6 +365,7 @@ The Falls of St. Anthony	3q
 The Falls: Testament of Love	3fĄ
 Fall: The Price of Silence	3ăċ
 Fall Time	3fā
+Fall to Pieces	3ſ
 Fallujah, The Hidden Massacre	3fă
 Falmark	3v
 Falna	3Sr
@@ -359,36 +375,37 @@ Falsafa: The Other Side	3fĄ
 Falsafatuna	3l
 Falsa identidad	3Sr
 Falsa Loura	3fă
+Falsas esperanzas	3ſ
 Falsa Testemunha|Zig Zag	3fĂđ
 Falsch	2efĀ
 Falsche Bewegung|Wrong Move	2fĀĂď
 Falschmünzer am Werk	3f
 False Accusation	3Sr
 The False Adam	3fĊ
-False Alarm	2făĊ
-The False Alarm	3f
-False Alarms	3fĊ
-False Ambition	3f
+The False Alarm	3fƌ
+False Alarm	2făĊƀ
+False Alarms	3fĊƌ
+False Ambition	3fƌ
 False and True	3o
 False Arrest	3Sfrā
 The False Asta Nielsen	3f
 False as Water	3fĀđ
 The False Bey	3f
 False Child	3M
-The False Code	3f
-False Colors	2fč
+The False Code	3fƌ
+False Colors	2fčƌ
 False Colours	3l
 False Confessions	3fĄ
 The False Dimitri	3f
 False Dreams	3Sr
-False Evidence	2f
-The False Faces	3fě
-False Faces	3f
+False Evidence	2fƌ
+The False Faces	3fěƌ
+False Faces	3fƌ
 False Flag	2SfrĄ
-The False Friend	3f
-A False Friend	3f
-False Fronts	3f
-False God	3Ĥ
+A False Friend	3fƌ
+The False Friend	3fƌ
+False Fronts	3fƌ
+False God	3Ĥƀ
 False Gods	3f
 False Greta	3fĊ
 False Hare	3f
@@ -396,11 +413,11 @@ Falsehood	3fă
 False Identity	2Sfrā
 False Impression	3l
 False Isabella	3f
-False Kisses	3f
+False Kisses	3fƌ
 The False Liar	3fă
 False Light	3fāď
 Falsely Accused	2f
-The False Madonna	3f
+The False Madonna	3fƌ
 The False Magistrate	3f
 The False Max Linder	3fĊ
 False Memories	3l
@@ -408,11 +425,11 @@ The False Messiah	3o
 The False Mirrore	3q
 False Mirrors	3lĚ
 False or True	3Sr
-False Paradise	3fč
+False Paradise	3fčƌ
 The False Passport	3fđ
 The False Peace	3Ě
 False Positive	3Sfrt
-False Pretenses	2fĊ
+False Pretenses	2fĊƌ
 False Pride	3f
 The False Prince	2fĀ
 The False Prince and the True	3l
@@ -450,6 +467,7 @@ Falta Alguém no Manicômio	3bf
 Falta de Chá	3Sr
 Faltam 05 Minutos	3bfă
 Falter	3J
+Falter im Wind	3Ž
 F.A.L.T.U	2SfrăĄĊ
 Faltu Larki	3Sr
 The Village Notary|A falu jegyzője	3l

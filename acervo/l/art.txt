@@ -165,14 +165,14 @@ Museu de Arte Metropolitano de Tóquio|Tokyo Metropolitan Art Museum|Arte Metrop
 Artémida	3ce
 Estádio Artemio Franchi|Stadio Artemio Franchi|Artemio Franchi	2E
 Artemio Treviño	3cnŜ
-Artemis	2Ni
 HMS Artemis|Artemis	3N
 USS Artemis|Artemis	2N
+Artemis	2Ni
 FC Artemisa|Artemisa	3t
 Artemisa Municipal Museum|Artemisa Municipal	3u
 Artémise	3N
-Artemisio	3m
 Monte Artemisio|Artemisio	3m
+Artemisio	3m
 Artemivs’k	3ceƅ
 Museu de Arte Moderna Aloísio Magalhães|Arte Moderna Aloísio Magalhães	3u
 Museu de Arte Moderna André Malraux|MuMa Museum of modern art André Malraux|Arte Moderna André Malraux	3Bu
@@ -293,12 +293,12 @@ Art & History Museum|Art & History	3Bu
 Arthon	3ceĮ
 Arthon-en-Retz	3ceĮ
 Art Hotels	3M
-Arthur Island|Arthur	2i
-Arthur River|Arthur	3r
 Mount Arthur|Arthur	2m
 Rio Arthur|Arthur River|Arthur	3r
-Arthur Peak|Arthur	3m
 USS Arthur|Arthur	3N
+Arthur Island|Arthur	2i
+Arthur River|Arthur	3r
+Arthur Peak|Arthur	3m
 Arthur	3cnƇƛƧ
 Arthur A. Smith Covered Bridge|Arthur A. Smith Covered	3o
 Arthur-Bergeron Bridge|Arthur-Bergeron	3o
@@ -446,6 +446,7 @@ ArtStation	3Bu
 Art Station in Samarkand	3u
 Art Stations of the Naples Metro	3Bu
 Castelo Artstetten|Artstetten Castle|Artstetten	2Bu
+Artsul Futebol Clube	3ǃ
 Arts University Plymouth	3U
 Art-sur-Meurthe	3ceĮ
 Artsvaberd	3acć
@@ -468,7 +469,7 @@ Art Village Osaki Central Tower	3AT
 Artvin Bridge|Artvin	3Bo
 Artvin	3ƃ
 Artvin Çoruh University|Artvin Çoruh	3U
-Artvin Hopaspor	3t
+Artvin Hopaspor	3tǁ
 Art Windsor-Essex	3Bu
 Monte Archanda|Mount Artxanda|Archanda|Artxanda	3m
 Artya	3r

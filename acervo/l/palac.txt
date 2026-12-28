@@ -13,8 +13,8 @@ Palác Chlumeckých	3k
 palác Colloredo-Mansfeld	3Bk
 Pałac Dernałowiczów	3k
 Palác Dunaj	3k
-Ponte do Palácio|Palace Bridge|Palácio|Palace	2Bo
 Jag Niwas|Lake Palace|Palace|Lake	2Bk
+Ponte do Palácio|Palace Bridge|Palácio|Palace	2Bo
 The Palace Museum|The Palace	2Bu
 Palace Abdellia	3Bk
 Palace and chapel of Rugama	3k
@@ -1452,8 +1452,8 @@ Palácio Moika|Yusupov Palace on Moika|Moika	2Bku
 Palácio Morvarid|Pearl Palace|Morvarid|Pearl	3Bk
 Palacio Municipal, Quito	3k
 Palacio Mutiloa	3k
-Museu do Palácio Nacional|National Palace Museum|Palácio Nacional|National Palace	1Bu
 Palácio Nacional|National Palace|Nacional|National	2Bku
+Museu do Palácio Nacional|National Palace Museum|Palácio Nacional|National Palace	1Bu
 Palácio Nacional da Cultura|National Palace of Culture|Nacional da Cultura	3Bk
 Palácio Nacional da Pena|Pena Palace|Nacional da Pena|Pena	2Bk
 Palácio Nacional de Belém|Belém Palace|Nacional de Belém|Belém	2Bk

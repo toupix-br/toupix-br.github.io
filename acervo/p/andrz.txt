@@ -21,8 +21,8 @@ Andrzej Antoni Wiśniewski	3c
 Andrzej Anusz	3ě
 Andrzej Arciszewski	3a
 Andrzej Arendt	3s
-Andrzej Babaryko	3W
-Andrzej Babiński	3W
+Andrzej Babaryko	3Wǵ
+Andrzej Babiński	3Wǵ
 Andrzej Bachleda	3E
 Andrzej Bachleda-Curuś	3EOm
 Andrzej Bączek|Andrzej Dąbkowski	3E
@@ -50,7 +50,7 @@ Andrzej Bartkiewicz	3EĬ
 Andrzej Bartkowiak	2d
 Andrzej Bartnicki	3ě
 Andrzej Bartosiak	3E
-Andrzej Bartyński	3Wm
+Andrzej Bartyński	3Wmǵ
 Andrzej Basik	3E
 Andrzej Basista	3r
 Andrzej Baszkowski	3W
@@ -123,7 +123,7 @@ Andrzej Borodzik	3c
 Andrzej Borówko	3EF
 Andrzej Borowski	3m
 Andrzej Bratkowski	3ě
-Andrzej Braun	3W
+Andrzej Braun	3Wǵ
 Andrzej Brodzinski	3W
 Andrzej Brończyk	3EFg
 Andrzej Bronk	3f
@@ -143,11 +143,11 @@ Andrzej Bujakiewicz	3hm
 Andrzej Buko	3cě
 Andrzej Bukowski	3c
 Andrzej Bulanda	3r
-Andrzej Buncol	2CEF
+Andrzej Buncol	2CEFǣǯ
 Andrzej Buras	3c
 Andrzej Burghardt	3c
-Andrzej Bursa	3W
-Andrzej Busza	3W
+Andrzej Bursa	3Wǵ
+Andrzej Busza	3Wǵ
 Andrzej Buszewicz	3a
 Andrzej Butowicz	3EU
 Andrzej Butruk	3a
@@ -161,7 +161,7 @@ Andrzej Cechnicki	3Ĕ
 Andrzej Cehelik	3EF
 Andrzej Celiński	3dě
 Andrzej Chachaj	3r
-Andrzej Chciuk	3W
+Andrzej Chciuk	3Wǵ
 Andrzej Chichłowski	3ad
 Andrzej Chlebicki	3cy
 Andrzej Chmarzyński	3EK
@@ -223,7 +223,7 @@ Andrzej Daniewicz	3mu
 Andrzej Danysz	3cy
 Andrzej David Misiura	3Wp
 Andrzej Dawidziuk	3CEFg
-Andrzej Dębkowski	3W
+Andrzej Dębkowski	3Wǵ
 Andrzej Dębowski	3W
 Andrzej Dębski	3a
 Andrzej Dec	3c
@@ -234,7 +234,7 @@ Andrzej Deskur	3a
 Andrzej Desperak	3p
 Andrzej Diering	3m
 Andrzej Długosz	3E
-Andrzej Dluzniewski	3Wps
+Andrzej Dluzniewski	3Wpsǵ
 Andrzej Dobber	3Om
 Andrzej Dobek	3c
 Andrzej Dobosz	3a
@@ -288,6 +288,7 @@ Andrzej Eliasz	3ě
 Andrzej Ellmann	3m
 Andrzej Elżanowski	3cy
 Andrzej Emeryk Mańkowski	3ě
+Andrzejewicz	3ȇ
 Andrzej Fabrycy	3c
 Andrzej Falkiewicz	3Wf
 Andrzej Fałkowski	3ěĝ
@@ -311,7 +312,7 @@ Andrzej Franciszek Ksawery Dybek	3c
 Andrzej Franciszek Kucharski	3W
 Andrzej Franczyk	3a
 Andrzej Friszke	3ě
-Andrzej Frycz Modrzewski	2Wcf
+Andrzej Frycz Modrzewski	2WcfǼ
 Andrzej Frydecki	3r
 Andrzej Frydryszak	3c
 Andrzej Fryszkowski	3ct
@@ -320,7 +321,7 @@ Andrzej Gaik	3EF
 Andrzej Gajewski	3EF
 Andrzej Gałęski	3c
 Andrzej Galica	3EWĝ
-Andrzej Gałka	3W
+Andrzej Gałka	3Wǵ
 Andrzej Gałkowski	3r
 Andrzej Gałła	3a
 Andrzej Garczarek	3W
@@ -377,7 +378,7 @@ Andrzej Gotowt	3E
 Andrzej Gottner	3E
 Andrzej Grabania	3E
 Andrzej Grabarczyk	3Eaī
-Andrzej Grabowski	2Wamp
+Andrzej Grabowski	2Wampǳ
 Andrzej Grabski	3cě
 Andrzej Graja	3c
 Andrzej Grajewski	3ě
@@ -400,7 +401,7 @@ Andrzej Grzegorczyk	3cft
 Andrzej Grzela	3m
 Andrzej Grześkowiak	3EF
 Andrzej Grzmociński	3a
-Andrzej Grzyb	3EVW
+Andrzej Grzyb	3EVWǵ
 Andrzej Grzybowski	2acrt
 Andrzej Grzymała	3Ĕ
 Andrzej Grzymkowski	3c
@@ -413,7 +414,7 @@ Andrzej Guzik	3EK
 Andrzej Gwóźdź	3ě
 Andrzej Hachuła	3E
 Andrzej Hahn	3E
-Andrzej Hałaciński	3W
+Andrzej Hałaciński	3Wǵ
 Andrzej Hamada	3r
 Andrzej Hanisz	3E
 Andrzej Hartman	3Ec
@@ -445,7 +446,7 @@ Andrzej Imosa	3E
 Andrzej Irzykowski	3ps
 Andrzej Iskra	3m
 Andrzej Iskrzycki	3E
-Andrzej Iwan	2CEF
+Andrzej Iwan	2CEFǮ
 Andrzej Iwaniak	3E
 Andrzej Iwiński	3Ea
 Andrzej Izdebski	3m
@@ -484,7 +485,7 @@ Andrzej Jarecki	3W
 Andrzej Jarkiewicz	3EFg
 Andrzej Jaros	3Eī
 Andrzej Jarosiewicz	3Eī
-Andrzej Jarosik	3EF
+Andrzej Jarosik	3EFǮ
 Andrzej Jaroszewicz	3EP
 Andrzej Jaroszyński	3W
 Andrzej Jasiński	2EFmĨ
@@ -515,7 +516,7 @@ Andrzej Jurczyński	3EP
 Andrzej Jurek	3a
 Andrzej Jurkiewicz	3hmp
 Andrzej Jus	3Ĕ
-Andrzej Juskowiak	2EF
+Andrzej Juskowiak	2EFǞǮ
 Andrzej Kabat	3Eī
 Andrzej Kącki	3E
 Andrzej Kaczanowski	3cy
@@ -527,7 +528,7 @@ Andrzej Kajetan Wróblewski	3c
 Andrzej Kałas	3EK
 Andrzej Kaleta	3ě
 Andrzej Kaliszan	3EK
-Andrzej Kaliszewski	3W
+Andrzej Kaliszewski	3Wǵ
 Andrzej Kamar	3W
 Andrzej Kamiński	3EF
 Andrzej Kapiszewski	3ě
@@ -564,7 +565,7 @@ Andrzej Kiełbasiński	3ct
 Andrzej Kiełbusiewicz	3EN
 Andrzej Kiepas	3f
 Andrzej Kierc	3a
-Andrzej Kijowski	3W
+Andrzej Kijowski	3Wǵ
 Andrzej Kilian	3cy
 Andrzej Kisiel	3CEF
 Andrzej Kisielewicz	3ct
@@ -580,16 +581,16 @@ Andrzej Kłopotowski	3EN
 Andrzej Kluczek	3E
 Andrzej Knap	3hm
 Andrzej Kobos	3c
-Andrzej Kobylański	3EF
+Andrzej Kobylański	3EFǮ
 Andrzej Kobyliński	3Ef
-Andrzej Kochanowski	3W
+Andrzej Kochanowski	3Wǵ
 Andrzej Kocikowski	3f
 Andrzej Kocyan	3E
 Andrzej Koczewski	3r
 Andrzej Kokoszka	3EK
 Andrzej Kokowski	3c
 Andrzej Kola	3EKc
-Andrzej Kołakowski	3Wfm
+Andrzej Kołakowski	3Wfmǵ
 Andrzej Koliński	3c
 Andrzej Kołpanowicz	3p
 Andrzej Komar	3E
@@ -673,12 +674,12 @@ Andrzej Krzepiński	3ES
 Andrzej Krzepkowski	3W
 Andrzej Krzeptowski	3E
 Andrzej Krzesiński	3EPī
-Andrzej Krzycki	3W
+Andrzej Krzycki	3WǵǼ
 Andrzej Krzyścin	3Eī
 Andrzej Krzyształowicz	3EFg
 Andrzej Krzysztofik	3mu
 Andrzej Krzysztof Paluch|Andrzej Paluch	3cě
-Andrzej Krzysztof Waśkiewicz	3W
+Andrzej Krzysztof Waśkiewicz	3Wǵ
 Andrzej Krzywicki	3ct
 Andrzej Krzywiński	3c
 Andrzej Krzywy	3Wmu
@@ -686,7 +687,7 @@ Andrzej Książek	3Wf
 Andrzej Kubacki	3EV
 Andrzej Kubaszczyk	3EK
 Andrzej Kubiak	3E
-Andrzej Kubica	2EF
+Andrzej Kubica	2EFǮ
 Andrzej Kuch	3Eī
 Andrzej Kucner	3f
 Andrzej Kuczumow	3c
@@ -702,7 +703,7 @@ Andrzej Kurnicki	3ě
 Andrzej Kurylewicz	3hmĀēĨ
 Andrzej Kurzawski	3p
 Andrzej Kus	3Ec
-Andrzej Kuśniewicz	3W
+Andrzej Kuśniewicz	3Wǵ
 Andrzej Kwiatkowski	3E
 Andrzej Kwieciński	3m
 Andrzej Kwiek	3c
@@ -737,9 +738,9 @@ Andrzej Leon Sowa	3ě
 Andrzej Lepper	2EU
 Andrzej Lerch	3r
 Andrzej Leś	1c
-Andrzej Lesiak	3CEF
+Andrzej Lesiak	3CEFǭ
 Andrzej Lesicki	3cy
-Andrzej Leszczyński	3Wě
+Andrzej Leszczyński	3Wěǵ
 Andrzej Leszek Szcześniak	3ě
 Andrzej Lewandowski	3EFĝ
 Andrzej Lichota	3ps
@@ -761,7 +762,7 @@ Andrzej Sobolewski|Andrzej L. Sobolewski	3c
 Andrzej Lubas	3Eī
 Andrzej Lubieniecki	3ě
 Andrzej Łuczak	3EXct
-Andrzej Łuczeńczyk	3W
+Andrzej Łuczeńczyk	3Wǵ
 Andrzej Łukasik	3mě
 Andrzej Łukaszewski	3p
 Andrzej Łysionek	3EK
@@ -781,7 +782,7 @@ Andrzej Majewski	3W
 Andrzej Majhofer	3c
 Andrzej Makowiecki	3Wam
 Andrzej Mąkowski	3E
-Andrzej Maksymilian Fredro	3Wf
+Andrzej Maksymilian Fredro	3Wfǵ
 Andrzej Małecki	3c
 Andrzej Małek	3E
 Andrzej Maleszka	3Wd
@@ -790,7 +791,7 @@ Andrzej Malik	3E
 Andrzej Malina	3E
 Andrzej Malinowski	2Ocfmptyě
 Andrzej Małysiak	3E
-Andrzej Mandalian	3W
+Andrzej Mandalian	3Wǵ
 Andrzej Manecki	3c
 Andrzej Mankiewicz	3Eī
 Andrzej Marchel	3EF
@@ -876,7 +877,7 @@ Andrzej Mokrzki	3E
 Andrzej Molenda	3EK
 Andrzej Molski	3c
 Andrzej Moskaluk	3s
-Andrzej Mostowski	3cft
+Andrzej Mostowski	3cftǽ
 Andrzej Motyka	3EF
 Andrzej Możdżeń	3EU
 Andrzej Możejko	3EF
@@ -907,13 +908,13 @@ Andrzej Nędza-Kubiniec	3E
 Andrzej Nejman	3a
 Andrzej Nespiak	3cy
 Andrzej Niedoba	3W
-Andrzej Niedzielan	3EF
+Andrzej Niedzielan	3EFǮ
 Andrzej Niedzielski	3c
 Andrzej Niedziółka	3EF
 Andrzej Niekrasz	3p
 Andrzej Niemczyk	3EV
 Andrzej Niemirski	3a
-Andrzej Niemojewski	3Wf
+Andrzej Niemojewski	3Wfǵ
 Andrzej Niemyt	3a
 Andrzej Niesiołowski	3f
 Andrzej Nieuważny	3ě
@@ -931,14 +932,14 @@ Andrzej Nowaczyk	3ES
 Andrzej Nowak	1EKWcfmtěĨ
 Andrzej S. Nowak|Andrzej Nowak	3ct
 Andrzej Nowakowski	2EKacd
-Andrzej Nowicki	2WcfmtĔ
+Andrzej Nowicki	2WcfmtĔǵ
 Andrzej Nowikow	3EF
 Andrzej Oberc	3c
 Andrzej O. Bieńkowski	3cy
 Andrzej Ogonowski	3EU
 Andrzej Ogrodowczyk	3W
 Andrzej Okruszek	3c
-Andrzej Olechowski	3ě
+Andrzej Olechowski	3ěǽ
 Andrzej Olejko	3ě
 Andrzej Olejniczak	3mĀ
 Andrzej Olejnik	3EKa
@@ -964,7 +965,7 @@ Andrzej Ozga	3a
 Andrzej Pacholczyk	3c
 Andrzej Pacuła	3W
 Andrzej Paczkowski	3EWě
-Andrzej Pałasz	2CEF
+Andrzej Pałasz	2CEFǮ
 Andrzej Paluchowski	3ě
 Andrzej Panufnik	2hmēĨ
 Andrzej Paprot	3mu
@@ -1033,7 +1034,7 @@ Andrzej Polkowski	3ac
 Andrzej Półtawski	3cfě
 Andrzej Pomian	3Wě
 Andreas Fürst Poniatowski|Andrzej Poniatowski	3ĝ
-Andrzej Poniedzielski	3Wa
+Andrzej Poniedzielski	3Waǵ
 Andrzej Pop	3EF
 Andrzej Popa	3Eī
 Andrzej Poparda	3E
@@ -1100,7 +1101,7 @@ Andrzej Roman Małecki	3c
 Andrzej Romanowski	3cě
 Andrzej Rościszewski	3E
 Andrzej Rosenwald	3Wf
-Andrzej Rosiewicz	3Wmu
+Andrzej Rosiewicz	3Wmuǵ
 Andrzej Rosiński	3ě
 Andrzej Rosłanowski	3cft
 Andrzej Rotkiewicz	3ct
@@ -1113,7 +1114,7 @@ Andrzej Rozmus	3a
 Andrzej Rozwadowski	3c
 Andrzej Różycki	3d
 Andrzej Ruciński	3ct
-Andrzej Rudy	3CEF
+Andrzej Rudy	3CEFǜǯ
 Andrzej Rusek	3mu
 Andrzej Ruszkowski	3cy
 Andrzej Rutkowski	3m
@@ -1151,9 +1152,9 @@ Andrzej Salwicki	3ct
 Andrzej Samson	3ě
 Andrzej Samulowski	3Wp
 Andrzej Sapija	3d
-Andrzej Sapkowski	1Wě
+Andrzej Sapkowski	1Wěǽ
 Andrzej Saramonowicz	3Wd
-Andrzej Sarwa	3W
+Andrzej Sarwa	3Wǵ
 Andrzej Sasin	3m
 Andrzej Sawicki	3W
 Andrzej Sazonowicz	3CEF
@@ -1228,7 +1229,7 @@ Andrzej Sołtysiak	3ct
 Andrzej Sontag	3Eī
 Andrzej Sopoćko	3ě
 Andrzej Sośnierz	3Ĕ
-Andrzej Sosnowski	3W
+Andrzej Sosnowski	3Wǵ
 Andrzej Spezza	3r
 Andrzej Sporzyński	3c
 Andrzej Śramkiewicz	3p
@@ -1239,7 +1240,7 @@ Andrzej Stanisławek	3Ĕ
 Andrzej Stankiewicz	3Ĕ
 Andrzej Staruszkiewicz	3c
 Andrzej Stasiewicz	3c
-Andrzej Stasiuk	2W
+Andrzej Stasiuk	2Wǵ
 Andrzej Staszel	3E
 Andrzej Staszewski	3s
 Andrzej Stawar	3W
@@ -1262,11 +1263,11 @@ Andrzej Stopka Nazimek	3W
 Andrzej Strachocki	3r
 Andrzej Straszak	3c
 Andrzej Straszyński	3hm
-Andrzej Strejlau	3CEF
+Andrzej Strejlau	3CEFǭǮ
 Andrzej Stretowicz	3EF
 Andrzej Strug	3W
 Andrzej Strugarek	3CEF
-Andrzej Strumiłło	3Wps
+Andrzej Strumiłło	3Wpsǵ
 Andrzej Strzelczyk	3EF
 Andrzej Strzelecki	3adp
 Andrzej Stupakiewicz	3c
@@ -1334,6 +1335,7 @@ Andrzej Szulc	3EF
 Andrzej Szumigaj	3p
 Andrzej Szutowicz	3ě
 Andrzej Szwalbe	3m
+Andrzej Szwan	3Ǵ
 Andrzej Szweda-Lewandowski	3cy
 Andrzej Szybka	3E
 Andrzej Szyczewski	3c
@@ -1355,7 +1357,7 @@ Andrzej Terej	3E
 Andrzej Terszak	3E
 Andrzej Teslar	3W
 Andrzej Tichý	3W
-Andrzej Titkow	3Wd
+Andrzej Titkow	3Wdǵ
 Andrzej Tkacz	3Ea
 Andrzej Tkocz	3EP
 Andrzej Tłuczyński	3E
@@ -1380,7 +1382,7 @@ Andrzej Trybulec	3ct
 Andrzej Trzaska	3p
 Andrzej Trzaskowski	3hmĀēĨ
 Andrzej Trzciński	3Wc
-Andrzej Trzebiński	3W
+Andrzej Trzebiński	3Wǵ
 Andrzej Trzebski	3cy
 Andrzej Trzecieski the Younger	3W
 Andrzej Trzęsowski	3EX
@@ -1416,12 +1418,12 @@ Andrzej Wakulicz	3ct
 Andrzej Walczak	3Eī
 Andrzej Walden	3a
 Andrzej Walicki	3fě
-Andrzej Waligórski	3ENPWa
+Andrzej Waligórski	3ENPWaǳǵ
 Andrzej Walinowicz	3p
 Andrzej Walkowiak	3E
 Andrzej Wałkowski	3Eī
 Andrzej Wall	3Ĕ
-Andrzej Walter	1Wě
+Andrzej Walter	1Wěǵ
 Andrzej Wanat	3W
 Andrzej Warchał	3ad
 Andrzej Warchałowski	3cy
@@ -1447,7 +1449,7 @@ Andrzej Wieckowski	2Wc
 Andrzej Wieczorek	3ct
 Andrzej Wielocha	3ě
 Andrzej Wielowieyski	3ě
-Andrzej Wierciński	2WcfměĨ
+Andrzej Wierciński	2WcfměĨǵ
 Andrzej Wierzbicki	3mě
 Andrzej Wierzbowski	3cy
 Andrzej Wierzgacz	3EK
@@ -1460,13 +1462,13 @@ Andrzej Wilowski	3W
 Andrzej Wirth	3f
 Andrzej Wiśniewski	2CEFcf
 Andrzej Wiśniowski	3mu
-Andrzej Wiszowaty	3Wf
+Andrzej Wiszowaty	3Wfǵ
 Andrzej Witan	3EFg
 Andrzej Witczak	3EK
 Andrzej Witkowski	2Ecy
 Andrzej Władysław Skalski	3cy
 Andrzej Władysław Wołowski	3W
-Andrzej Włast	3Wm
+Andrzej Włast	3Wmǵ
 Andrzej Wlazło	3E
 Andrzej Wnuk	3EU
 Andrzej Wodziński	3EPm
@@ -1484,7 +1486,7 @@ Andrzej Wolski	3cy
 Andrzej Woltanowski	3ě
 Andrzej Woronko	3EF
 Andrzej Woszczyk	3c
-Andrzej Woźniak	2EFPg
+Andrzej Woźniak	2EFPgǞ
 Andrzej Woznica	3cy
 Andrzej Wróbel	2Eměī
 Andrzej Wróblewski	2EFpě
@@ -1511,7 +1513,7 @@ Andrzej Żaki	3c
 Andrzej Zakrzewski	3d
 Andrzej Zalewski	3c
 Andrzej Zamilski	3EF
-Andrzej Zaniewski	3W
+Andrzej Zaniewski	3Wǵ
 Andrzej Zaorski	3a
 Andrzej Zapotoczny	3E
 Andrzej Zarach	3ct
@@ -1528,14 +1530,14 @@ Andrzej Zbierski	3c
 Andrzej Zbigniew Wróbel	3cy
 Andrzej Żbikowski	3ě
 Andrzej z Buku	3f
-Andrzej Zbylitowski	3W
+Andrzej Zbylitowski	3Wǵ
 Andrzej Zdziarski	3c
 Andrzej Żebrowski	3rĔ
 Andrzej Żelaźniewicz	3c
 Andrzej Zelenay	3EF
 Andrzej Zeńczewski	3m
 Andrzej Zeyland	3W
-Andrzej Zgutczyński	3EF
+Andrzej Zgutczyński	3EFǮ
 Andrzej Zięba	3EFct
 Andrzej Zieja	3EP
 Andrzej Zieliński	1EWacmpĨīķ
@@ -1550,7 +1552,7 @@ Andrzej Zmuda	3W
 Andrzej Żółkiewski	3a
 Andrzej Żor	3W
 Andrzej Zubek	3hmĨ
-Andreej Zuczkowski|Andrzej Zuczkowski	3EF
+Andreej Zuczkowski|Andrzej Zuczkowski	3EFǤ
 Andrzej Zujewicz	3p
 Andrzej Zulawski	2Wad
 Andrzej Żurawski	3EK

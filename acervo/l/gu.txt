@@ -44,14 +44,14 @@ Templo de Guadalajara|Guadalajara México Temple	3Bg
 Guadalaviar	3ceī
 Guadalbullón	3r
 Guadalcacín Reservoir	3L
-Guadalcanal	1ceī
 USS Guadalcanal|Guadalcanal	3N
+Guadalcanal	1ceī
 Guadalcázar	3cenīŜ
 Rio Guadalén|Guadalén River|Guadalén	3r
 Rio Guadalentín|Guadalentín	2r
 Guadalentín	3r
-Guadalest River|Guadalest	3r
 Castelo de Guadalest|Castle of Guadalest|Guadalest	3Bk
+Guadalest River|Guadalest	3r
 Guadalest Reservoir	3L
 Rio Guadalete|Guadalete	2r
 Guadalevín	3r
@@ -68,10 +68,10 @@ Guadalope	2r
 Guadalopillo River|Guadalopillo	3r
 Guadalporcún	3r
 Rio Guadalquivir|Guadalquivir|Nuevo Guadalquivir River|Nuevo Guadalquivir	1r
-Parque Nacional de Guadalupe|Guadeloupe National Park|Guadalupe|Guadeloupe	2BP
 Pico Guadalupe|Guadalupe Peak|Guadalupe	2m
-Rio Guadalupe|Guadalupe River|Guadalupe	2r
 USS Guadalupe|Guadalupe	3N
+Parque Nacional de Guadalupe|Guadeloupe National Park|Guadalupe|Guadeloupe	2BP
+Rio Guadalupe|Guadalupe River|Guadalupe	2r
 Guadalupe Bridge|Guadalupe	3o
 Guadalupe	1acefnsğīŨŪƇƒƓ
 Guadalupe Buenavista	3cnŜ
@@ -139,9 +139,9 @@ Guagua	3acŪ
 Guaiamã River|Guaiamã	3R
 Ilha dos Guaianazes|Guaianazes	3I
 Ilha Guaiara|Guaiara	3I
-Rio Guaíba|Guaíba	3LR
 Ilha Guaíba|Guaíba	3Ii
 Ponte do Guaíba|Guaíba	3o
+Rio Guaíba|Guaíba	3LR
 Guaíba	3c
 Ilha Guaibinha|Guaibinha	3I
 Guaimaca	3cĸ
@@ -159,10 +159,11 @@ Guaitarilla	3csğ
 Arquipélago das Guaitecas|Guaitecas Archipelago|Guaitecas	2i
 Praia do Guaiúba|Guaiúba's Beach|Guaiúba|Guaiúba's	3p
 Guaiúba	3c
+Ilha do Guajará|Guajará	3I
 Mount Guajara|Guajara	3m
 Guajará River|Guajará	3R
-Ilha do Guajará|Guajará	3I
 Guajará	3c
+Guajará Esporte Clube	3ǂ
 Ilha de Guajará-mirim|Isla Suárez/Ilha de Guajará-Mirim|Guajará-mirim|Suárez/Ilha de Guajará-Mirim	3Ii
 Guajará Mirim	3c
 Guajataca Lake|Guajataca	3L
@@ -172,8 +173,8 @@ Gualaca	3cŨ
 Gualaceo	3cs
 Gualaceo Sporting Club|Gualaceo S.C.	3Ot
 Gualaco	3c
-Gualala River|Gualala	3r
 USS Gualala|Gualala	3N
+Gualala River|Gualala	3r
 Gualán	3c
 Gualaquiza	3csĨ
 Rio Gualaxo do Norte|Gualaxo do Norte River|Gualaxo do Norte	3R
@@ -196,9 +197,9 @@ Gualta	3ceī
 Gualtieri	3ceł
 Gualtieri Sicaminò	3ceł
 Club Gualberto Villarroel Club Deportivo San José|Gualvertrucho Villaroel San José	3tĀ
+USS Guam|Guam	3N
 Guam	1i
 Guam Museum|Guam	3Bu
-USS Guam|Guam	3N
 Rio Guamá|Guamá River|Guamá	3R
 Guamá River|Guamá	3r
 Guama	3csƊ
@@ -221,9 +222,10 @@ Guan Mountain|Guan	3m
 Guan River|Guan	3r
 Guana Island|Guana	3i
 Guanabacoa	3cġ
-Palácio Guanabara|Guanabara Palace|Guanabara	3B
 Praia da Guanabara|Guanabara	3p
+Palácio Guanabara|Guanabara Palace|Guanabara	3B
 Guanabara City Futebol Clube	3bt
+Guanabara Esporte Clube	3ǃ
 Ilha Guanabi|Guanabi	3I
 Guanacaste National Park|Guanacaste	3BP
 Guanaceví	3cnŜ
@@ -234,8 +236,8 @@ Guanaja	3cĸ
 Guanajay	3c
 Guanajay Municipal Museum|Guanajay Municipal	3u
 Guanajuatillo	3cnŜ
-Guanajuato River|Guanajuato	3r
 Universidade de Guanajuato|Universidad de Guanajuato|Guanajuato	3U
+Guanajuato River|Guanajuato	3r
 Guanajuato	3Ŝ
 Guanajuato State Virtual University|Guanajuato State Virtual	3U
 Guanambi	3c
@@ -303,9 +305,9 @@ Guangya Bridge|Guangya	3o
 Guangyuan	3acĞ
 Guangze	3acĞ
 Guangzhi Yuan	3Bu
+Chinese destroyer Guangzhou|Guangzhou	3N
 Guangzhou University|Guangzhou	3U
 Guangzhou Bridge|Guangzhou	3Bo
-Chinese destroyer Guangzhou|Guangzhou	3N
 Guangzhou Museum|Guangzhou	3u
 Guangzhou Academy of Fine Arts	3U
 Guangzhou Baiyun Greenland Center	3ABT
@@ -363,7 +365,7 @@ Guapimirim	3c
 Guapó	3c
 Rio Guaporé|Guaporé River|Guaporé	2R
 Guaporé	3c
-Guaporé Futebol Clube	3bt
+Guaporé Futebol Clube	3btǂ
 Guapotá	3csğ
 Guaquitepec	3cnŜ
 Guarabira	3c
@@ -379,17 +381,18 @@ Guaranda	3ğ
 Guaranésia	3c
 Guaraniaçu	3c
 Club Deportivo Guaraní Antonio Franco|Guaraní Antonio Franco	3tĀ
-Guarani Esporte Clube	3bt
+Guarani Esporte Clube	3btǂǃ
 Guaraní F.B.C.	3tĀ
-Guarani Futebol Club	3bt
-Guarani Futebol Clube	2bt
+Guarani Futebol Club	3btǃ
+Guarani Futebol Clube	2btǃ
 Rio Guarani|Guarani River	3R
 Guarani Saltense Atlético Clube	3bt
 Guarani Sport Club	3bt
 Guaranty Building	3ABT
-Guarany Atlético Clube	3bt
-Guarany Foot-Ball Club	2bt
-Guarany Futebol Clube	2bt
+Guarany Atlético Clube	3btǂ
+Guarany Foot-Ball Club	2btǃ
+Guarany Futebol Clube	2btǂǃ
+Guarany Sporting Club	3ǂ
 Guarapari River|Guarapari	3R
 Rio Guarapiche|Guarapiche River|Guarapiche	3r
 Ilha de Guarapira|Guarapira	3I
@@ -397,8 +400,8 @@ Rio Guarapiranga|Guarapiranga River|Guarapiranga	3R
 Represa de Guarapiranga|Guarapiranga Reservoir	3L
 Rio Guarapó|Guarapó River|Guarapó	3R
 Guaraque	3csƊ
-Guaraqueçaba River|Guaraqueçaba	3R
 Ilha Guaraqueçaba|Guaraqueçaba	3I
+Guaraqueçaba River|Guaraqueçaba	3R
 Ilha de Guaraquessaba|Guaraquessaba	3I
 Guararapes	3c
 Guararé	3cŨ
@@ -409,6 +412,7 @@ Ilha dos Guarás|Guarás	3I
 Praia de Guaratiba|Guaratiba, Prado	3p
 Guaratinga	3c
 Ribeirão de Guaratinguetá|Guaratinguetá River|Guaratinguetá	3R
+Guaratinguetá Futebol Ltda.|Guaratinguetá Futebol	2ǃ
 Ponte de Guaratuba|Guaratuba Bridge|Guaratuba	3Bo
 Praia de Guaratuba|Guaratuba	3p
 Praia Guaratuba|Guaratuba	3p
@@ -420,11 +424,12 @@ Rio Guarauninha|Guarauninha River|Guarauninha	3R
 Guarbecque	3ceĮ
 Guarcello Peak|Guarcello	3m
 Guarcino	3ceł
-Guard Mountain|Guard	3m
 USS Guard|Guard	3N
+Guard Mountain|Guard	3m
 Guard Bridge|Guard	3o
 Guardabosone	3ceł
 Praia da Guarda do Embaú|Guarda do Embaú	3p
+Guarda FC	3ǁ
 Rio Guardal|Guardal River|Guardal	3r
 Castelo de Guardamar|Castell de Guardamar del Segura|Guardamar	3Bk
 Guardamar del Segura	3ceī
@@ -442,8 +447,8 @@ Guardiagrele	3ceł
 Guardialfiera	3ceł
 Guardia Lombardi	3ceł
 Guardiamarina Riquelme	3N
-HMS Guardian|Guardian	3N
 USS Guardian|Guardian	3N
+HMS Guardian|Guardian	3N
 Guardian	3N
 Catedral Angelopolitana|Guardian Angel Cathedral|Angelopolitana|Guardian Angel	3Bg
 Guardian Angel Cathedral|Guardian Angel	3Bg
@@ -475,12 +480,12 @@ Guareña	3ceī
 Guarenas Cathedral|Guarenas	3Bg
 Guarenas	3cs
 Guarene	3ceł
-Guariba River|Guariba	3R
 Ilha do Guariba|Guariba	3I
 Ilha Guariba|Guariba	3I
+Guariba River|Guariba	3R
 Guariba	3c
-Ilha Guaribas|Guaribas	3I
 Ilha das Guaribas|Guaribas	2I
+Ilha Guaribas|Guaribas	3I
 Rio Guaribe|Guaribe River|Guaribe	3R
 Parque Nacional Guaricana|Guaricana National Park|Guaricana	3BP
 Guárico River|Guárico	2r
@@ -554,8 +559,8 @@ Guayabal de Síquima	3csğ
 Guayabero River|Guayabero	3r
 Guayabetal	3csğ
 Guayabito	3cŨ
-Isla Guayabo|Guayabo	3i
 Guayabo Falls|Salto del Guayabo|Guayabo	3BC
+Isla Guayabo|Guayabo	3i
 Guayabo Dulce	3cĦ
 Guayalejo	3cnŜ
 Guayama FC|Guayama	3t
@@ -737,8 +742,8 @@ Guellala Museum|Guellala	3Bu
 Guelma	3cf
 Monte Guelmalã|Geghmaghan|Guelmalã	3m
 Universidade de Guelph|University of Guelph|Guelph	2U
-Guelph Lake|Guelph	3L
 HMCS Guelph|Guelph	3N
+Guelph Lake|Guelph	3L
 Guelph United F.C.|Guelph United	3t
 Guelta de Archei|Guelta d'Archei	2r
 Gueltat Zemmour	3cfœ
@@ -781,10 +786,10 @@ Guermantes	3ceĮ
 Guern	3ceĮ
 Guerneville	3cnƇƓ
 Guernica	3csĉ
-Guernsey	2cnƇ
-Guernsey F.C.|Guernsey	3tā
 Mount Guernsey|Guernsey	3m
 HMS Guernsey|Guernsey	3N
+Guernsey	2cnƇ
+Guernsey F.C.|Guernsey	3tā
 Seleção nacional de futebol de Guernsey|Guernsey official association football team	3t
 Guernsey Rangers F.A.C	3t
 Guernsey Rovers A.C.	3t
@@ -798,9 +803,9 @@ Guerreros Acapulco	3t
 Guerreros de Autlán	3t
 Guerreros de Xico	3t
 Guerreros Fútbol Club	3t
-HMS Guerriere|Guerriere	3N
-USS Guerriere|Guerriere	3N
 French frigate Guerrière|Guerrière	3N
+USS Guerriere|Guerriere	3N
+HMS Guerriere|Guerriere	3N
 Guerrieri Bridge|Guerrieri	3o
 Guerveur	3N
 Guerville	3ceĮ
@@ -815,7 +820,7 @@ Rio Guetar|Getar River|Guetar|Getar	3r
 Guéthary	3ceĮ
 Guéthary Watchtower	3T
 Gueto de Veneza|Venetian Ghetto	2i
-Football Club de Gueugnon|FC Gueugnon|Gueugnon	2Ot
+Football Club de Gueugnon|FC Gueugnon|Gueugnon	2Otǀ
 Gueugnon	3ceĮ
 Gueuroz Bridge|Gueuroz	3o
 Gueux	3ceĮ
@@ -862,8 +867,8 @@ Gughe	3m
 Guglia Rossa	3m
 Guglielmi Castle|Guglielmi	3Bk
 Monte Guglielmo|Guglielmo	3m
-Guglielmo Marconi Bridge|Guglielmo Marconi	3Bo
 Guglielmo Marconi|RN Guglielmo Marconi	2N
+Guglielmo Marconi Bridge|Guglielmo Marconi	3Bo
 Guglielmo Pepe	3N
 Güglingen	3ceĤ
 Guglionesi	3ceł
@@ -876,6 +881,7 @@ Guhaksan	3m
 Guhan	3acĞ
 Guhuai	3acĞ
 Guía de Isora	3ceī
+Guia Futebol Clube	3ǁ
 Guia Lopes da Laguna	3c
 Universidade da Guiana|University of Guyana|Guiana	2U
 Parque Guiana Amazonian|Guiana Amazonian Park	2BP
@@ -941,8 +947,8 @@ Guil	3r
 Monte Guilarte|Guilarte	3m
 Guilbaudtoppen	3m
 Guilden Sutton	3ceİ
-Catedral de Guildford|Guildford Cathedral|Guildford	3Bg
 Castelo de Guildford|Guildford Castle|Guildford	3Bku
+Catedral de Guildford|Guildford Cathedral|Guildford	3Bg
 Guildford Museum|Guildford	3Bu
 Guildford	3ceİ
 Guildford City F.C.|Guildford City	3Otā
@@ -1224,11 +1230,11 @@ Guliston	3a
 Gulivoire Park	3cnƇƜ
 Gulkana River|Gulkana	3r
 Gul’kevichi	3ceŲ
+USS Gull|Gull	3N
 Lago Gull|Gull Lake|Gull	3L
 Gull Lake|Gull	2L
 Gull River|Gull	3r
 Gull Island|Gull	2i
-USS Gull|Gull	3N
 Gulla	3r
 Gullaas	3N
 Gullane	3ceİ
@@ -1275,6 +1281,7 @@ Gulp River|Gulp	3r
 Gulpen	3ceţ
 Gülper See	3L
 Gulpilhares	3ceŭ
+Gulpilhares Futebol Clube	3ǁ
 Gülpınar	3acƃ
 Gulrip’shi	3acı
 Gülşehir	3acƃ
@@ -1350,7 +1357,7 @@ Gümüşakar	3acƃ
 Gümüşgöze	3acƃ
 Gümüşhacıköy	3acƃ
 Gümüşhane University|Gümüşhane	3U
-Gümüşhanespor	3t
+Gümüşhanespor	3tǁ
 Gumushkhane	3acƃ
 Gümüşler Monastery	3Bg
 Gümüşova	3acƃ
@@ -1360,8 +1367,8 @@ Gunadala Mary Matha Shrine	3g
 Gunadarma University|Gunadarma	3U
 Gunamusan	3m
 Gunan	3acĞ
-Gunanoot Lake|Gunanoot	3L
 Mount Gunanoot|Gunanoot	3m
+Gunanoot Lake|Gunanoot	3L
 USS Gunason|Gunason	3N
 Guna Trading F.C.|Guna Trading	3t
 Gunayka	3r
@@ -1380,7 +1387,7 @@ Gundala Waterfall	3C
 Gundaroo	3cċ
 Gundbach	3r
 Gundelen	3cerŲ
-FC Gundelfingen|Gundelfingen	3Ot
+FC Gundelfingen|Gundelfingen	3Otǀ
 Gundelfingen	3ceĤ
 Gundelsheim	3ceĤ
 Gunde Maersk	3N
@@ -1402,7 +1409,7 @@ Gundu Island|Gundu	3i
 Gunem	3acļ
 Güneren	3acƃ
 Guneshli waterfall	3C
-Güneş SK	3t
+Güneş SK	3tǁ
 Güney	3acƃ
 Güneyce	3acƃ
 Güneysınır	3acƃ
@@ -1443,8 +1450,8 @@ Gunma Prefectural Women's University|Gunma Prefectural Women's	3U
 Gunma Shikishima Soccer Stadium|Gunma Shikishima Soccer	3E
 Gunma Shorei Junior College of Welfare	3U
 Gunma University of Social Welfare	3U
-Lake Gunn|Gunn	3L
 Mount Gunn|Gunn	3m
+Lake Gunn|Gunn	3L
 Gunn Peak|Gunn	3m
 Gunna	3i
 Gunnam	3acŉ
@@ -1471,9 +1478,9 @@ Gunness	3ceİ
 Gunnilbo Church|Gunnilbo	3g
 Gunnilse IS	3Ot
 Gunnislake	3ceİ
+Mount Gunnison|Gunnison	3m
 Gunnison River|Gunnison	2r
 Gunnison Island|Gunnison	3i
-Mount Gunnison|Gunnison	3m
 Gunnison	3cnƇƔƳ
 Gunnison River Bridge I	3o
 Gunnison River Bridge II	3o
@@ -1771,8 +1778,8 @@ Gunung Lesung	3m
 Gunung Leubuk Leupeh	3m
 Gunung Leugon	3m
 Gunung Leuh	3m
-Parque Nacional de Gunung Leuser|Gunung Leuser National Park|Gunung Leuser	2BP
 Monte Leuser|Gunung Leuser|Leuser	2m
+Parque Nacional de Gunung Leuser|Gunung Leuser National Park|Gunung Leuser	2BP
 Gunung Lheesagau	3m
 Gunung Lhok Kareungcuru	3m
 Gunung Lhopeureuda	3m
@@ -2062,8 +2069,8 @@ Rio Guranda|Guranda River|Guranda	3r
 Gura Ocniței	3ceŰ
 Gura Padinii	3ceŰ
 Gura Putnei	3ceŰ
-Gurara River|Gurara	3r
 River Gurara|Gurara	3N
+Gurara River|Gurara	3r
 Gura Râului	3ceŰ
 Gurara Waterfalls	3BC
 Gurasada	3ceŰ
@@ -2117,8 +2124,8 @@ Gurinka	3r
 Reservatório de Guri|Guri Reservoir	3L
 Guri-si	3ac
 Gurita Kaur F.C.|Gurita Kaur	3t
-Rio Guriú|Guriu River|Guriú	3R
 Praia de Guriú|Guriú Beach|Guriú	3p
+Rio Guriú|Guriu River|Guriú	3R
 Gurjaani	3acı
 Gurja Himal	3m
 Gurk	2cerĊ
@@ -2129,8 +2136,8 @@ Gurkarpo Ri	3m
 USS Gurke|Gurke	3N
 Gurkesayol	3r
 HMS Gurkha|Gurkha	2N
-Gurkha Peak|Gurkha	3m
 The Gurkha Museum|The Gurkha	3Bu
+Gurkha Peak|Gurkha	3m
 Gurkina Tower	3T
 Gurkovo	3ceđ
 Gurksee	3L
@@ -2184,10 +2191,10 @@ Guru Nanak College, Chennai	3U
 Guru Nanak Dev University|Guru Nanak Dev	3U
 Gurupá	3c
 Ilha Gurupaí|Gurupaí	3I
-Rio Gurupi|Gurupí River|Gurupi	3R
 Ilha Gurupi|Gurupi	3I
+Rio Gurupi|Gurupí River|Gurupi	3R
 Gurupi	3c
-Gurupi Esporte Clube	3bt
+Gurupi Esporte Clube	3btǂ
 Gurupura River|Gurupura	3r
 Guru Ravidas Ayurved University|Guru Ravidas Ayurved	3U
 Gurusaday Museum|Gurusaday	3Bu
@@ -2304,7 +2311,7 @@ Castelo de Güstrow|Güstrow Castle|Güstrow	3Bu
 Güstrow Cathedral|Güstrow	3Bg
 Güstrow	3ceĤ
 Güstrow City Museum|Güstrow City	3u
-Güstrower SC 09	3Ot
+Güstrower SC 09	3Otǀ
 Gusty Peak|Gusty	3m
 Gusty Gully	3m
 Monte Gusuku|Mount Gusuku|Gusuku	3m
@@ -2348,9 +2355,9 @@ Gutenstetten	3ceĤ
 Gutenzell-Hürbel	3ceĤ
 Güterbank	3m
 Guterch	3m
-FC Gütersloh|Gütersloh	3Ot
+FC Gütersloh|Gütersloh	3Otǀ
 Gütersloh	3ce
-Fußball-Club Gütersloh 2000 e.V.|FC Gütersloh 2000|Gütersloh 2000	3Ot
+Fußball-Club Gütersloh 2000 e.V.|FC Gütersloh 2000|Gütersloh 2000	3Otǀ
 Gütersloh Town Museum|Gütersloh Town	3Bu
 Gütersteiner Wasserfall	3C
 Gut Grittern	3k

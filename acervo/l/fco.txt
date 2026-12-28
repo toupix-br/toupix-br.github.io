@@ -1,6 +1,6 @@
 FC Oazis Yartsevo|Oazis Yartsevo	3t
-FC Oberlausitz Neugersdorf|Oberlausitz Neugersdorf	3Ot
-FC Oberneuland|Oberneuland	3Ot
+FC Oberlausitz Neugersdorf|Oberlausitz Neugersdorf	3Otǀ
+FC Oberneuland|Oberneuland	3Otǀ
 FC Obod|FK Obod Tashkent|Obod|Obod Tashkent	3t
 FC Obolon-2 Kyiv|Obolon-2 Kyiv	3Ot
 FC Obolon Kyiv|Obolon Kyiv	2Ot
@@ -28,7 +28,7 @@ FC Olimpiki Tbilisi|Olimpiki Tbilisi	3t
 FC Olimpik Kropyvnytskyi|Olimpik Kropyvnytskyi	3Ot
 FC Olimpiya Savyntsi|Olimpiya Savyntsi	3Ot
 FC Olimp Khimki|Olimp Khimki	3t
-Futebol Clube de Oliveira do Hospital|F.C. Oliveira do Hospital	3Ot
+Futebol Clube de Oliveira do Hospital|F.C. Oliveira do Hospital	3Otǁ
 FC Olt Scornicești|Olt Scornicești	3Ot
 FC Olt Slatina|Olt Slatina	3Ot
 FC Olympia Hradec Králové|Olympia Hradec Králové	3Ot
@@ -48,15 +48,18 @@ FC Orenburg-2|Orenburg-2	3Ot
 FC Orsha|Orsha	3Ot
 FC Orto-Nur Sokuluk|Orto-Nur Sokuluk	3t
 FC Oryol|Oryol	3Ot
+FCO Saint-Jean-de-la-Ruelle	3ǀ
 Football Club Osaka|FC Osaka|Osaka	3t
 FC Oshmyany|Oshmyany	3Ot
 FC Osipovichi|Osipovichi	3Ot
 FC Oskil Kupiansk|Oskil Kupiansk	3Ot
-FC Oss|TOP Oss	2Ot
-FCO Strasbourg Koenigshoffen 06	3Ot
+FC Oss|TOP Oss	2Otǁ
+FC Ostelbien Dornburg	3ǀ
+FCO Strasbourg Koenigshoffen 06	3Otǀ
 FC Ostrava-Jih|Ostrava-Jih	3Ot
 FC Oțelul Galați|SC Oțelul Galați|Oțelul Galați	2O
 FC Otepää|Otepää	3Ot
-F.C. Ouest Tourangeau	3Ot
+FC Ottering	3ǀ
+F.C. Ouest Tourangeau	3Otǀ
 FC Oulu|Oulu	3Ot
 FC Ozana Târgu Neamț|Ozana Târgu Neamț	3Ot

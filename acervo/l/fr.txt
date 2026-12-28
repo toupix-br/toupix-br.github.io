@@ -179,8 +179,8 @@ Francis Island|Francis	3i
 Lake Francis|Francis	3L
 Francis Peak|Francis	3m
 Francis	3cnƇƳ
-Franciscan Church|Franciscan	2Bg
 Universidade Franciscana|Franciscan University|Franciscana|Franciscan	3U
+Franciscan Church|Franciscan	2Bg
 Igreja Franciscana de Santa Maria de Jesus|Franciscan Church of St Mary of Jesus|Franciscana de Santa Maria de Jesus	3Bg
 Universidade Franciscana de Steubenville|Franciscan University of Steubenville|Franciscana de Steubenville	3U
 Franciscan Cathedral in Vyborg	3g
@@ -209,13 +209,13 @@ Franciscan School of Theology	3U
 Lake Francis Case|Francis Case	3L
 Francisco Abellán Reservoir	3L
 Francisco Beltrão	3c
-Francisco Beltrão Futebol Clube	3bt
+Francisco Beltrão Futebol Clube	3btǃ
 Parque das Esculturas Francisco Brennand|Francisco Brenand Sculpture Park	3u
 Francisco-Carolinum	3u
 Francisco de Asís	3N
 Francisco de Paula Santander University|Francisco de Paula Santander	3U
 Ponte Francisco de Sá|Francisco de Sá	3Bo
-Francisco Ferro Sport Futebol Club	3bt
+Francisco Ferro Sport Futebol Club	3btǂ
 Francisco Gavidia University|Francisco Gavidia	3U
 Francisco Ibarra Ramos	3cnŜ
 Francisco Ignacio Madero	3cnŜ
@@ -245,8 +245,8 @@ Francis H. Leggett	3N
 Francis I Bridge|Francis I	3o
 Francis Joseph bridge|Francis Joseph	3o
 Francisk Scorina Homiel State University|Francisk Scorina Homiel State	3U
-Francis Marion University|Francis Marion	3U
 USS Francis Marion|Francis Marion	3N
+Francis Marion University|Francis Marion	3U
 USS Francis M. Robinson|Francis M. Robinson	3N
 Francis of Assisi Church|Francis of Assisi	3g
 Francis Peaks	3m
@@ -254,8 +254,8 @@ Francis P. Whitehair Bridge|Francis P. Whitehair	3o
 Francisque	3N
 Francisque Mandet Museum|Francisque Mandet	3Bu
 Francis Russell Hart Nautical Museum|Francis Russell Hart Nautical	3u
-Ponte Francis Scott Key|Francis Scott Key Bridge|Francis Scott Key	2Bo
 USS Francis Scott Key|Francis Scott Key	3N
+Ponte Francis Scott Key|Francis Scott Key Bridge|Francis Scott Key	2Bo
 Francis Skaryna Belarusian Library and Museum|Francis Skaryna Belarusian Library and	3Bu
 Francisville	3cnƇƞ
 Franciszek Fiszer's municipal palace|Franciszek Fiszer's municipal	3Bk
@@ -289,6 +289,7 @@ Franco Tavera	3cnŜ
 Francova Lhota	3ceģ
 USS Francovich|Francovich	3N
 Francs Peak|Francs	3m
+Francs Archers Laval	3ǀ
 Rio Frâncu|Frâncu River|Frâncu	3r
 Frandovínez	3ceī
 Franeker	3ceţ
@@ -342,7 +343,8 @@ Museu dos Transportes de Frankfurt am Main|Frankfurt am Main Transport Museum|Tr
 Frankfurt Archaeological Museum|Frankfurt Archaeological	3Bu
 Frankfurt (Oder) city bridge|Frankfurt (Oder) city	3Bo
 Frankfurter Büro Center	3ABT
-Frankfurter FC Viktoria|1. FC Frankfurt	2Ot
+Frankfurter FC Germania 1894	3ǀ
+Frankfurter FC Viktoria|1. FC Frankfurt	2Otǀ
 Frankfurter Feldbahnmuseum	3u
 Frankfurter Judengasse	3Bu
 Frankfurter Kunstverein	3Bu
@@ -373,10 +375,10 @@ Mount Frankland South National Park|Frankland South National Park|Mount Franklan
 Frankleben	3ceĤ
 USS Franklin|Franklin	2N
 Ilha Franklin|Franklin Island|Franklin	2i
+Mount Franklin|Franklin	1m
 Franklin Island|Franklin	3i
 Franklin River|Franklin	3r
 Franklin Falls|Franklin	3BC
-Mount Franklin|Franklin	1m
 Franklin University|Franklin	3U
 Franklin Bridge|Franklin	3Bo
 Franklin	1NcnċĖƇƗƞƟƢƦƧƨƬƯƲƴ
@@ -492,9 +494,9 @@ Frascati Cathedral|Frascati	3Bg
 Frascati	3ceł
 Frascineto	3ceł
 Frasdorf	3ceĤ
-Rio Fraser|Fraser River|Fraser	1r
-Castelo Fraser|Castle Fraser|Fraser	3Bk
 Mount Fraser|Fraser	2m
+Castelo Fraser|Castle Fraser|Fraser	3Bk
+Rio Fraser|Fraser River|Fraser	1r
 Fraser River|Fraser	3r
 Fraser Lake|Fraser	3L
 HMCS Fraser|Fraser	3N
@@ -596,9 +598,9 @@ Frazão	3ceŭ
 Frazee	3cnƇƣ
 Frazer Nash	3M
 Frazeysburg	3cnƇƬ
-Frazier Mountain|Frazier	3m
-Mount Frazier|Frazier	3m
 USS Frazier|Frazier	3N
+Mount Frazier|Frazier	3m
+Frazier Mountain|Frazier	3m
 Frazier Island|Frazier	3i
 Frazier Bridge|Frazier	3o
 Frazier History Museum|Frazier History	3Bu
@@ -640,9 +642,9 @@ FC Fredericia|Fredericia	2Ot
 Fredericia	3e
 Fredericia Boldklub	3t
 Fredericia New Stadium|Fredericia New	3E
+USS Frederick|Frederick	3N
 Frederick University|Frederick	3U
 Frederick River|Frederick	3r
-USS Frederick|Frederick	3N
 Frederick	2cnƇƔƭ
 USS Frederick C. Davis|Frederick C. Davis	3N
 Mount Frederick Clarke|Frederick Clarke	3m
@@ -653,8 +655,8 @@ Frederick House River|Frederick House	3r
 Frederick II Tower	3Tku
 Frederick IX Bridge|Kong Frederik IX's Bro|Frederick IX	3Bo
 Frederick Rocks	3i
-SS Fredericksburg|Fredericksburg	3N
 Fredericksburg FC|RVA FC|Fredericksburg	3t
+SS Fredericksburg|Fredericksburg	3N
 Fredericksburg	2cnƇƯƲ
 Fredericksburg Gunners	3t
 Frederickson	3cnƇ
@@ -821,10 +823,10 @@ Freibergsdorf Hammer Mill	3Bu
 Freibergsee	3L
 Universidade Técnica Academia de Minas de Freiberg|Freiberg University of Mining and Technology|Técnica Academia de Minas de Freiberg	2U
 Freibeuter	3N
-Sport-Club Freiburg|SC Freiburg|Freiburg	1O
+Sport-Club Freiburg|SC Freiburg|Freiburg	1Oǀ
 Freiburg	2Nce
 Freiburg Castle|Freiburg	3Bk
-Freiburger FC|Freiburger	2Ot
+Freiburger FC|Freiburger	2Otǀ
 SC Freiburg II|Freiburg II	3t
 Catedral de Friburgo|Freiburg Minster|Friburgo	2Bg
 Frei Church	3Bg
@@ -839,7 +841,7 @@ Freienthurn	3k
 Freienwill	3ceĤ
 Freienwill Telecommunications tower	3T
 Estádio Frei Epifânio D'Abadia|Frei Epifânio D'Abadia	3E
-Freier TuS Regensburg	3Ot
+Freier TuS Regensburg	3Otǀ
 Universidade Livre de Berlim|Freie Universität Berlin|Livre de Berlim	1U
 Museu Frei Galvão|Frei Galvão	3Bu
 Freight Railway Museum|Freight Railway	3Bu
@@ -882,6 +884,7 @@ Freinberg	3m
 Freindorf	3ceĊ
 Freinsheim	3ceĤ
 Frei Paulo	3c
+Freiria Sport Clube	3ǁ
 Freisbach	3ceĤ
 Freisen	3ceĤ
 Catedral de Frisinga|Freising Cathedral|Frisinga|Freising	2Bg
@@ -919,13 +922,13 @@ Fremdingen	3ceĤ
 Fremersberg	3m
 Fremersberg Tower	3BT
 Fremington	3ceİ
+USS Fremont|Fremont	3N
+Mount Fremont|Fremont	3m
 Fremont River|Fremont	3r
 Fremont Peak|Fremont	2m
 Fremont Island|Fremont	3i
 Fremont Bridge|Fremont	3Bo
 Lac Frémont|Frémont	3L
-Mount Fremont|Fremont	3m
-USS Fremont|Fremont	3N
 Fremont	2ƜƢƦ
 Fremont Hotel and Casino	3ABT
 Fremont Indian State Park and Museum|Fremont Indian State Park and	3Bu
@@ -936,13 +939,13 @@ Fremsta Ryssenipa	3m
 Fremstekåpa	3m
 Frénaros	3ceĢ
 Frenaros FC 2000	3Ot
-French Cathedral|French	2Bg
+USS French|French	3N
 Ilha French|French Island|French	2i
+Mount French|French	3m
+French Cathedral|French	2Bg
 French River|French	3r
 French church|French	2Bg
-Mount French|French	3m
 French Mountain|French	3m
-USS French|French	3N
 French Bridge|French	3Bo
 French aircraft carrier Joffre|Joffre	3N
 French aircraft carrier La Fayette|La Fayette	3N
@@ -1589,9 +1592,9 @@ Fresnes	3ceĮ
 Fresnes-sur-Escaut	3ceĮ
 Fresnillo	3cn
 Fresnillo de las Dueñas	3ceī
-Fresno Football Club|Fresno FC|Fresno	3t
 USS Fresno|Fresno	3N
 Rio Fresno|Fresno River|Fresno	3r
+Fresno Football Club|Fresno FC|Fresno	3t
 Fresno	2sğ
 Templo de Fresno|Fresno California Temple	3Bg
 Fresno de Cantespino	3ceī
@@ -1687,6 +1690,7 @@ Fribourg Cathedral|Fribourg	2Bg
 FC Fribourg|Fribourg	3Ot
 Fribourg	3ce
 Universidade de Friburgo|University of Freiburg|Friburgo|University of Fribourg	1U
+Friburguense Atlético Clube	3ǃ
 Mount Fricaba|Fricaba	3m
 Frick	3ceĚ
 Frick Art & Historical Center	3Bu
@@ -1739,6 +1743,7 @@ Friedburginsel	3i
 Friedeburg	3ceĤ
 Friedelsheim	3ceĤ
 SS Friedenau|Friedenau	3N
+Friedenau SC Excelsior Berlin	3ǀ
 Friedenfels	3ceĤ
 Friedenheimer Brücke	3o
 Friedenland castle|Friedenland	3k
@@ -1794,6 +1799,7 @@ Friedrichs Customs Museum|Friedrichs Customs	3u
 Friedrichsdorf	3ceĤ
 Friedrichshafen	2NceĤ
 Friedrichshafen school museum|Friedrichshafen school	3u
+Friedrichshagener SV 1912	3ǀ
 Friedrichshain-Kreuzberg Museum|Friedrichshain-Kreuzberg	3Bu
 Friedrichskirche	3g
 Friedrichskoog	3ceĤ
@@ -1987,8 +1993,8 @@ Froiz	3M
 Fröjel Church|Fröjel	3Bg
 Fröknarna	3i
 Froland Church|Froland	3Bg
-HMS Frolic|Frolic	3N
 USS Frolic|Frolic	2N
+HMS Frolic|Frolic	3N
 Frolic	3N
 Frölich Peak|Frölich	3m
 Frolikha	3r
@@ -2035,9 +2041,9 @@ Frontera Corozal	3cnŜ
 Frontera Hidalgo	3cnŜ
 Fronteras	3cnŜ
 Front Gate in Kolomenskoe	3T
+USS Frontier|Frontier	3N
 Frontier Mountain|Frontier	3m
 SS Frontier|Frontier	3N
-USS Frontier|Frontier	3N
 Frontier Culture Museum of Virginia	3Bu
 Frontier Nunataks	3m
 Frontier School of the Bible	3U
@@ -2113,6 +2119,7 @@ Frøyset Church|Frøyset	3Bg
 Frøystul fjellkirke	3g
 Frozen Head	3m
 Froze-to-Death Mountain|Froze-to-Death	3m
+FR Saint Marcel	3ǀ
 Fırtına Creek	3r
 Fru Alstad Church|Fru Alstad	3g
 Fructidor	3N
@@ -2177,6 +2184,7 @@ Frutonic	3M
 Fruttuaria	3Bgu
 Frutz	3r
 Fruzhin Peak|Fruzhin	3m
+FR Velles	3ǀ
 Fry	3ceĵ
 Fryanovo	3ceŲ
 Fry Art Gallery	3Bu

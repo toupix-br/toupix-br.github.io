@@ -22,7 +22,7 @@ Feliksas Romualdas Bajoras	32m
 Feliksas Viskantas	3m
 Feliksas Vizbaras	3r
 Feliks Barański	3ct
-Feliks Batoryn	3WĔ
+Feliks Batoryn	3WĔǵ
 Feliks Benda	3a
 Feliks Berdau	3cy
 Feliks Berends	3r
@@ -46,7 +46,7 @@ Feliks Cichocki	3p
 Feliks Ciechomski	3p
 Feliks Czaplicki	3EK
 Feliks Czarniecki	3Ĕ
-Feliks Dev	3W
+Feliks Dev	3Wǵ
 Feliks Drzewiński	3c
 Feliks Dzerzhinsky	3cy
 Feliks Dzierżanowski	3hm
@@ -69,11 +69,12 @@ Feliks Grabowski	3s
 Feliks Gross	3cě
 Feliks Gross-Korczyński	3EFg
 Feliks Gutnov	3ě
-Feliks Gwiżdż	3W
+Feliks Gwiżdż	3Wǵ
 Feliks Halpern	3mĨ
 Feliks Hanusz	3p
-Feliks Hiller	3Wm
+Feliks Hiller	3Wmǵ
 Feliks Horecki	3mu
+Feliksiak	3ȇ
 Felìks Ìchylovyč Kìder	3ps
 Feliks I Lipinski	3hm
 Féliks Isaákovich Shádermán	3c
@@ -99,7 +100,7 @@ Feliks Khodorovich	3s
 Feliks Kibbermann	3EX
 Feliks Kiryk	3ě
 Feliks Kojadinović	3EK
-Feliks Konarski	3EFWam
+Feliks Konarski	3EFWamǵ
 Feliks Koneczny	3fě
 Feliks Konopasek	3hm
 Feliks Konopka	3Wp
@@ -142,8 +143,8 @@ Feliks Morozov	3E
 Feliks Mostowicz	3p
 Feliks Naumovich Arskiĭ	3W
 Feliks Nawrocki	3cyĔ
-Feliks Netz	3W
-Feliks Niedzielski	3Wě
+Feliks Netz	3Wǵ
+Feliks Niedzielski	3Wěǵ
 Feliks Niedziółka	3EF
 Feliks Novichyov	3EF
 Feliks Nowicki	3r
@@ -164,7 +165,7 @@ Feliks Press	3E
 Feliks Przesmycki	3cy
 Feliks Przybylak	3W
 Feliks Przypkowski	3c
-Feliks Przysiecki	3W
+Feliks Przysiecki	3Wǵ
 Feliks Przytycki	3ct
 Feliks Ptaszyński	3r
 Feliks Ra̜czkowski	3m
@@ -208,7 +209,7 @@ Feliks Stegnar	3Wm
 Feliks Steuer	3W
 Feliks Stobiński	3a
 Feliks Stramik	3ĝ
-Feliks Surkis	3W
+Feliks Surkis	3Wǵ
 Feliks Svetov|Felix Svetov	3W
 Feliks Sypniewski	3p
 Feliks Szajnert	3a

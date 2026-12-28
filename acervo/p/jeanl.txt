@@ -43,7 +43,7 @@ Jean Lalonde	3m
 Jean Lamarre	3W
 Jean Lambert	3W
 Jean-Lambert Blandot	3r
-Jean Lambert Evans|Evans Jean-Lambert	3EF
+Jean Lambert Evans|Evans Jean-Lambert	3EFǢ
 Jean Lambert-Rucki	3ps
 Jean-Lambert Tallien	2Wě
 Jean Lambert-Wild	3Wa
@@ -58,8 +58,8 @@ Jean Lamy	3E
 Jean Lancri	3p
 Jean Landier	3a
 Jean Landry	3E
-Jean-Landry Bassilekin	3EF
-Jean Lanfranchi	3EF
+Jean-Landry Bassilekin	3EFǪ
+Jean Lanfranchi	3EFǢ
 Jean Lang	3WĴ
 Jean L'Ange	3W
 Jean Langenheim|Jean H. Langenheim	3cly
@@ -72,15 +72,15 @@ Jean Lansiaux	3EU
 Jean Lapeyrie	3cy
 Jean Lapierre	3hm
 Jean la Placette	3Wf
-Jean Laplanche	2fĔ
-Jean Lapointe	3am
+Jean Laplanche	2fĔǽ
+Jean Lapointe	3amǳ
 Jean Laporte	3fě
 Jean Lara	3a
 Jean Laran	3ě
 Jean Larcena	3Wp
 Jean Larcher	3p
 Jean L'Archevêque	3Q
-Jean Lardi	3CEF
+Jean Lardi	3CEFǤ
 Jean Largeault	3f
 Jean Larguier des Bancels	3cy
 Jean Larivière	3EPc
@@ -107,15 +107,15 @@ Jean Laude	3W
 Jean Laudet	3E
 Jean Laudouar	3E
 Jean Laudy	3ps
-Jean Lauer	3EF
+Jean Lauer	3EFǢ
 Jean Lauffray	3cr
 Jean Lauga	3E
 Jean Laugier	3Wa
-Jean Laune	3CEF
+Jean Laune	3CEFǢ
 Jean Launois	3p
 Jean Laurain	3f
 Jean Laurendeau	3m
-Jean Laurent	1CEFm
+Jean Laurent	1CEFmǢǯ
 Jean-Laurent Casanova	3cyĔ
 Jean Laurent Challié	3p
 Jean-Laurent Cochet	3a
@@ -130,7 +130,7 @@ Jean Laurent Prosper Louis	3cy
 Jean-Laurent Ravera	3EN
 Jean-Laurent Silvi	3a
 Jean Laurenty	3W
-Jean Laurès|Joan Laurés	3W
+Jean Laurès|Joan Laurés	3Wǵ
 Jean Lauron	3W
 Jean Lautte	3W
 Jean Lauxerois	3f
@@ -152,7 +152,7 @@ Jean Le Bel	3Wě
 Jean Leber	3hm
 Jean Le Berre	3r
 Jean Lebeuf	3ě
-Jean Le Bidois	3EF
+Jean Le Bidois	3EFǢ
 Jean Le Bigot	3W
 Jean Le Bihan	3c
 Jean Le Blanc	3s
@@ -166,7 +166,7 @@ Jean Le Buis	3m
 Jean Lec	3Wmp
 Jean Le Calvez	3cy
 Jean Leccia	3hmĨ
-Jean Lechantre	3CEF
+Jean Lechantre	3CEFǢǮ
 Jean Léchelle	3ĝ
 Jean Leclant	3c
 Jean Le Clerc	2Wafpě
@@ -217,7 +217,7 @@ Jean Le Hallier	3W
 Jean Lehérissey	3d
 Jean Le Hir	3W
 Jean Lehmann	3ps
-Jean Le Houx	3Wp
+Jean Le Houx	3Wpǵ
 Jean-Leigh du Toit	3Eī
 Jean Lejaer	3r
 Jean, le jeune Cotelle|Jean Cotelle II	3p
@@ -230,7 +230,7 @@ Jean Le Lœuff	3cy
 Jean le Long	3W
 Jean Leloup	3WmrĒķ
 Jean Lemaire	3p
-Jean Lemaire de Belges	3Wě
+Jean Lemaire de Belges	3WěǵǼ
 Jean Le Marchant	3W
 Jean Le Marois	3W
 Jean Le Masle	3W
@@ -248,7 +248,7 @@ Jean Lemoninary	3m
 Jean Lemonnier	3p
 Jean Le Mouël	3a
 Jean Le Moyne	2Wp
-Jean Lempereur	3EF
+Jean Lempereur	3EFǢ
 Jean Lenauer	3a
 Jean Lenert	3m
 Jean Lenfant	3p
@@ -258,7 +258,7 @@ Jean Lenne	3c
 Jean Le Noir	3Whmp
 Jean le Nôtre	3r
 Jean Lenzi	3E
-Jean Léon	1dp
+Jean Léon	1dpȍ
 jean-Léonard Lugardon	3p
 Jean Léonard Marie Poiseuille	2ctyĔ
 Jean-Léon Beauvois	3ě
@@ -270,7 +270,7 @@ Jean Léon Jansem|Jean Jansem	3ps
 Jean-Léonor Le Gallois de Grimarest|Jean-Léonor le Gallois Grimarest	3Wct
 Jean Leon Pallière|Juan León Pallière	3bp
 Jean-Léon Reutter	3c
-Johannes Placentius|Jean-Leo Placentius	3Wě
+Johannes Placentius|Jean-Leo Placentius	3WěǵǼ
 Jean Léo Testut|Leo Testut	3Ĕ
 Jean Lepage	3c
 Jean Le Pelletier	3c
@@ -278,15 +278,15 @@ Jean Le Peltier	3ad
 Jean Le Poulain	3am
 Jean Leppien	3p
 Jean Lequeu	3ps
-Jean Leray	2ct
+Jean Leray	2ctǽ
 Jean Lerda	3EĬ
 Jean Le Rond d’Alembert	1Wcft
 Jean Leroy	1Wps
 Jean le Royer	3m
-Jean Le Royer de Prade	3Wě
+Jean Le Royer de Prade	3Wěǵ
 Jean Lesage	3EĬ
 Jean Lescot	3a
-Jean Lescure	3Wcy
+Jean Lescure	3Wcyǵ
 Jean Lesieur	3E
 Jean Le Solleuz	3W
 Jean Lesquibe	3p
@@ -294,7 +294,7 @@ Jean Lessard	3E
 Jean Lessenich	3p
 Jean Lesueur	3ET
 Jean Lesur	3E
-Jean Le Tavernier	3p
+Jean Le Tavernier	3pǼ
 Jean Létourneau	3hm
 Jean Letourneur	3s
 Jean Léturgie	3W
@@ -302,7 +302,7 @@ Jean Leullier	3EĬ
 Jean Leurechon	3cft
 Jean Leuvrais	3a
 Jean Levaillant	3Eĝī
-Jean Levandowski	3EF
+Jean Levandowski	3EFǢ
 Jean Levavasseur	3E
 Jean Levesque de Burigny	3fě
 Jean Levi	3Wcě
@@ -310,7 +310,7 @@ Jean Lévieux	3cy
 Jean Leyder	3p
 Jean Leydet	3p
 Jean L'Helgouach	3cmě
-Jean l'Héritier	3m
+Jean l'Héritier	3mǼ
 Jean Lhermitte	3Ĕ
 Jean L'Hiver	3W
 Jean L. Hoffman	3EX
@@ -339,7 +339,7 @@ Jean Linden|Jean Jules Linden	3QWcy
 Jean Lindenmann	3cyĔ
 Jean-Lin Journé	3ct
 Jean Link	3E
-Jean Lion	3EF
+Jean Lion	3EFǢ
 Jean-Lionel Rey	3EN
 Jean Lionnet	3W
 Jean Lipman	3Wě
@@ -360,7 +360,7 @@ Jean-Loïc-Claude Dersoir	3E
 Jean-Loïc Le Quellec	3cě
 Jean Loiseleur-Deslongchamps|Jean-Louis-Auguste Loiseleur-Deslongchamps	3cyĔ
 Jean-Loís Lavit Talader	3W
-Jean Lomami	3EF
+Jean Lomami	3EFǪ
 Jean Lomax	3E
 Jean Lombard	3Wp
 Jean Londaitsbéhère	3E
@@ -369,28 +369,28 @@ Jean Lonie	3W
 Jean Loos	3CEF
 Jean Lopez	1Ea
 Jean Lorédan	3W
-Jean Loret	3W
+Jean Loret	3Wǵ
 Jean l'Orfèvre	3W
 Jean Lorin Florescu	3a
-Jean Löring	3CEF
+Jean Löring	3CEFǣ
 Jean Lorougnon Guédé	3cy
 Jean Lorquin	3s
 Jean Lorrah	3W
-Jean Lorrain	2W
+Jean Lorrain	2Wǵ
 Jean Loubes	3W
-Jean Loubière	3EFg
+Jean Loubière	3EFgǢ
 Jean Loubignac	3d
 Jean-Lou Bigot	3E
-Jean Louchet	3EFg
+Jean Louchet	3EFgǢ
 Jean Lou Corrihons	3m
 Jean Louël	3hmĨ
-Jean Louis	1e
+Jean Louis	1eȍ
 Jean-Louis Adam|Louis Adam	32mĨ
 Jean-Louis-Adolphe Eude|Louis-Adolphe Eude	3s
 Jean-Louis Agobet	3m
 Jean-Louis Ajon	3s
-Jean Louisa Kelly	2am
-Jean-Louis Akpa-Akpro	3EF
+Jean Louisa Kelly	2amǷ
+Jean-Louis Akpa-Akpro	3EFǢǪǮ
 Jean Louis Alexandre Blanc	3cky
 Jean-Louis-Alexandre Herrenschneider	3cft
 Jean-Louis Alibert	3Ĕ
@@ -405,7 +405,7 @@ Jean Louis Appian|Louis Appian	3p
 Jean-Louis Arcand	3ě
 Jean-Louis Archangé	3r
 Jean Louis Armand de Quatrefages de Bréau|Armand de Quatrefages de Bréau	2WcyĔě
-Jean-Louis Aubert|Abbé Aubert	3WmĒķ
+Jean-Louis Aubert|Abbé Aubert	3WmĒķǵ
 Jean-Louis-Auguste Clavel	3cy
 Jean-Louis-Auguste Commerson	3W
 Jean Louis Augustin Lebègue	3s
@@ -425,19 +425,19 @@ Jean-Louis Bauer	3Wa
 Jean-Louis Baugnies	3EĬ
 Jean-Louis Beaumadier	3m
 Jean-Louis Beaumont	3Ĕ
-Jean-Louis Bédouin	3Ws
+Jean-Louis Bédouin	3Wsǵ
 Jean-Pierre Bellet|Jean-Louis Bellet	3ES
 Jean-Louis Benoît	2EWadfī
 Jean-Louis Berdot	3d
-Jean-Louis Bérenguier	3CEF
+Jean-Louis Bérenguier	3CEFǢ
 Jean Louis Berlandier	3cyĔě
 Jean-Louis Bernard	3W
 Jean-Louis Bernès	3E
 Jean-Louis Bernezat	3EQ
 Jean-Louis Bérot	3E
 Jean-Louis Bertucelli	3d
-Jean-Louis Bessé	3EF
-Jean-Louis Besson	3EF
+Jean-Louis Bessé	3EFǪ
+Jean-Louis Besson	3EFǢ
 Jean-Louis Beydon	3mĨ
 Jean-Louis Beyerlé	3ě
 Jean-Louis Bézard	3Ep
@@ -447,7 +447,7 @@ Jeanlouis Boccar	3Wp
 Jean-Louis Bodin	3EĬ
 Jean-Louis Boisselot	3m
 Jean-Louis Bompoint	3d
-Jean-Louis Boncœur	3W
+Jean-Louis Boncœur	3Wǵ
 Jean-Louis Bonnemain	3cy
 Jean-Louis Bonnet	3s
 Jean-Louis Borel	3ĝ
@@ -470,11 +470,11 @@ Jean Louis Bremond	3p
 Jean-Louis Bretteville	3EF
 Jean-Louis Brial	3E
 Jean-Louis Brian	3s
-Jean-Louis Brost	3EF
+Jean-Louis Brost	3EFǔǢ
 Jean-Louis Brousse-Desfaucherets	3W
 Jean-Louis Broust	3a
 Jean-Louis Brunaux	3cě
-Jean-Louis Buron	3EF
+Jean-Louis Buron	3EFǢ
 Jean-Louis Caccomo	3ě
 Jean Louis Cadet Holman	3EF
 Jean-Louis Caillat	3m
@@ -492,7 +492,7 @@ Jean-Louis Castilhon	3W
 Louis Cayart|Jean Louis Cayart	3r
 Jean-Louis Cazaux	3W
 Jean-Louis Cazemajou	3EK
-Jean-Louis Cazes	3CEF
+Jean-Louis Cazes	3CEFǢ
 Jean Louis César Lair	3p
 Jean-Louis Chanéac	3pr
 Jean-Louis Chapalain	3W
@@ -504,14 +504,14 @@ Jean-Louis Cheminée	3W
 Jean Louis Chenillion	3s
 Jean Louis Chéret	3p
 Jean-Louis Chorel	3ps
-Jean-Louis Chrétien	3Wf
+Jean-Louis Chrétien	3Wfǵ
 Jean-Louis Clairambault	3W
 Jean-Louis Clarr	3EP
 Jean-Louis Clerc	3p
 Jean-Louis Coatrieux	3Wc
 Jean-Louis Cohen	3r
 Jean-Louis Colinet	3a
-Jean-Louis Collaudin	3EF
+Jean-Louis Collaudin	3EFǢ
 Jean-Louis Colliot-Thélène	3ct
 Jean-Louis Colmant	3d
 Jean-Louis Comolli	3Wd
@@ -523,7 +523,7 @@ Jean-Louis Coste	3E
 Jean-Louis Costes	3Wadm
 Jean-Louis Couasnon	3s
 Jean-Louis Coulloc'h	3a
-Jean-Louis Coustillet	3CEF
+Jean-Louis Coustillet	3CEFǢ
 Jean-Louis Crémieux-Brilhac	3ě
 Jean-Louis Crousse	3W
 Jean-Louis Curtis	3W
@@ -531,7 +531,7 @@ Jean-Louis Danguillaume	3EĬ
 Jean-Louis Daniel	3Wdp
 Jean-Louis Darcel	3ě
 Jean-Louis Dauris	3E
-Jean-Louis Davant	3W
+Jean-Louis Davant	3Wǵ
 Jean-Louis de Biasi	3f
 Jean-Louis Decker	3m
 Jean-Louis de Dommaigné	3ĝ
@@ -539,7 +539,7 @@ Jean Louis De Esque	3W
 Jean-Louis Dega	3W
 Jean-Louis Dehez	3E
 Jean Louis de la Croix	3E
-Jean-Louis Delecroix	3EF
+Jean-Louis Delecroix	3EFǢ
 Jean-Louis de Leissègues Rozaven	3W
 Jean-Louis de Lolme	3Wf
 Jean-Louis Demarne	3p
@@ -553,9 +553,9 @@ Jean-Louis Descloux	3E
 Jean-Louis-Désiré Schrœder	3s
 Jean-Louis Dessalles	3c
 Jean-Louis Destouches	3cfĔ
-Jean-Louis Desvignes	3EF
+Jean-Louis Desvignes	3EFǢ
 Jean Louis de Veilly	3p
-Jean Louis Diouf	3EF
+Jean Louis Diouf	3EFǪ
 Jean-Louis Dolliole	3r
 Jean-Louis Dommergues	3cy
 Jean-Louis Dongmo	3W
@@ -594,9 +594,9 @@ Jean-Louis Fournier	3Wd
 Jean-Louis-François Collinet	3o
 Jean-Louis Fraysse	3W
 Jean-Louis Gampert	3p
-Jean-Louis Garcia	3CEFg
+Jean-Louis Garcia	3CEFgǢ
 Jean-Louis Gassée	3c
-Jean-Louis Gasset	2CEF
+Jean-Louis Gasset	2CEFǢǯ
 Jean-Louis Gathoye	3cy
 Jean-Louis Gauthier	3EĬ
 Jean-Louis Georgelin	3ĝ
@@ -606,13 +606,13 @@ Jean-Louis Geymond	3E
 Jean-Louis Gil	3m
 Jean-Louis Gilet	3r
 Jean Louis Gintrac	3p
-Jean-Louis Giovannoni	3W
+Jean-Louis Giovannoni	3Wǵ
 Jean-Louis Giraud-Soulavie	3Wcyě
 Jean-Louis Girodet	3r
 Jean-Louis Giuglaris	3cy
 Jean Louis Gobbaerts|Louis Gobbaerts	3mĨ
 Jean-Louis Gonnet	3d
-Jean-Louis Got	3EF
+Jean-Louis Got	3EFǢ
 Jean-Louis Gouraud	3W
 Jean-Louis Granet	3E
 Jean-Louis Grangé	3c
@@ -639,12 +639,12 @@ Jean-Louis Hardouin Michelin de Choisy	3cy
 Jean-Louis Harel	3EĬ
 Jean Louis Harinordoki	3Wm
 Jean-Louis Heim	3cě
-Jean-Louis Heinrich	3EFg
+Jean-Louis Heinrich	3EFgǢ
 Jean-Louis Hennequin	3m
 Jean-Louis Henry	3W
 Jean-Louis Hersin	3EK
 Jean-Louis Heudier	3c
-Jean-Louis Hodoul	3EF
+Jean-Louis Hodoul	3EFǢ
 Jean-Louis Houdebine	3Wf
 Jean-Louis Hourdin	3a
 Jean Louis Hubert Simon Deperthes	3W
@@ -656,7 +656,7 @@ Jean-Louis Jacopin	3a
 Jean Louis J.A. De Sloover	3cy
 Jean-Louis Jagueneau	3EĬ
 Jean-Louis Jaley	3s
-Jean-Louis Jamboué	3EF
+Jean-Louis Jamboué	3EFǢ
 Jean-Louis Jaubert	3m
 Jean-Louis Jeanmaire	3r
 Jean-Louis Jemma	3a
@@ -680,8 +680,8 @@ Jean-Louis Lacroix	3W
 Jean-Louis Lacuria	3p
 Jean-Louis Lafitte	3W
 Jean-Louis Lafosse	31E
-Jean-Louis Lagadec	3CEF
-Jean-Louis Lalanne	3EF
+Jean-Louis Lagadec	3CEFǢ
+Jean-Louis Lalanne	3EFǢ
 Jean-Louis Lalonde	3r
 Jean-Louis Laneuville	3p
 Jean-Louis Larboulette	3W
@@ -694,7 +694,7 @@ Jean-Louis Laya	3W
 Jean-Louis Le Barbier	3Wp
 Jean-Louis Lebon	3Eī
 Jean-Louis Le Breton	3W
-Jean-Louis Leca	2EFg
+Jean-Louis Leca	2EFgǢ
 Jean-Louis Lechat	3W
 Jean-Louis Lechêne	3E
 Jean-Louis le Clerc	3E
@@ -708,20 +708,20 @@ Jean-Louis Le Moigne	3f
 Jean-Louis Le Mouël	3c
 Jean-Louis Lemoyne	3s
 Jean-Louis Le Ny	3EĬ
-Jean-Louis Leonetti	3CEF
+Jean-Louis Leonetti	3CEFǔǢ
 Jean-Louis Le Vallégant	3m
 Jean-Louis Levasseur	3E
 Jean-Louis Levesque de Pouilly|Louis-Jean Lévesque de Pouilly	3cft
 Jean-Louis Levi-Alvarès	3d
 Jean-Louis Leyraud	3EP
 Jean-Louis L'Homme	3s
-Jean-Louis Lima	3CEF
+Jean-Louis Lima	3CEFǢ
 Jean-Louis Loday	3ct
 Jean-Louis Lombard	3W
 Jean-Louis Lorenzi	3d
 Jean-Louis Lorrain	3Ĕ
 Jean-Louis Lucand	3cy
-Jean-Louis Luccini	3EF
+Jean-Louis Luccini	3EFǢ
 Jean-Louis Lully	3m
 Jean-Louis Luneau	3E
 Jean-Louis Magnan	3W
@@ -742,7 +742,7 @@ Jean-Louis Martin-Barbaz	3a
 Jean Louis Martin Castagne	3cy
 Jean-Louis Martinet	3m
 Jean-Louis Martinoty	3W
-Jean-Louis Massé	3EF
+Jean-Louis Massé	3EFǢ
 Jean-Louis Matinier	3mĀ
 Jean-Louis Matthey	3m
 Jean-Louis Maunoury	3WĴ
@@ -750,7 +750,7 @@ Jean-Louis Maury	3a
 Jean-Louis Maxan	3p
 Jean-Louis Mayet	3m
 Jean-Louis Mayne	3WĴ
-Jean-Louis Mazzéo	3CEF
+Jean-Louis Mazzéo	3CEFǢ
 Jean-Louis Méchali	3m
 Jean-Louis Michaud	3E
 Jean-Louis Michel	3Ec
@@ -763,7 +763,7 @@ Jean-Louis Missika	3ě
 Jean-Louis Monod	3W
 Jean-Louis Morin	3p
 Jean-Louis Morville	3m
-Jean-Louis Murat	3amķ
+Jean-Louis Murat	3amķȀ
 Jean Louis Muret	3ě
 Jean Louis Nicodé	3hmĨ
 Jean-Louis Nicolas	3ct
@@ -780,7 +780,7 @@ Jean-Louis Pariselle	3s
 Jean-Louis Pascal	3r
 Jean-Louis Pasquet	3p
 Jean-Louis Pasquier	3EP
-Jean-Louis Pauline	3EF
+Jean-Louis Pauline	3EFǢ
 Jean-Louis Peillon	3EĬ
 Jean-Louis Pérez	3d
 Jean-Louis Périn	3c
@@ -815,15 +815,15 @@ Jean-Louis Rapnouil	3Eī
 Jean-Louis Rassinfosse	3mĀĩ
 Jean-Louis Ravelomanantsoa	3E
 Jean-Louis Ravenel	3EP
-Jean-Louis Reignier	3EF
+Jean-Louis Reignier	3EFǢ
 Jean-Louis Reyes	3E
 Jean-Louis Ribes	3E
 Jean-Louis Ricci	3EP
 Jean-Louis Richard	3ad
-Jean-Louis Richards	3CEF
+Jean-Louis Richards	3CEFǢ
 Jean-Louis Rieupeyrout	3W
 Jean-Louis Riguet	3W
-Jean-Louis Rivoire	3EF
+Jean-Louis Rivoire	3EFǢ
 Jean-Louis Roard	3c
 Jean-Louis Robert	3měĨ
 Jean-Louis Roersch	3E
@@ -837,10 +837,10 @@ Jean-Louis Rouméguère	3p
 Jean-Louis Roux	3Wa
 Jean-Louis Roy	3dě
 Jean-Louis Rozec	3W
-Jean-Louis Saez	3CEF
+Jean-Louis Saez	3CEFǢ
 Jean-Louis Sagot-Duvauroux	3Wf
 Jean-Louis Salager	3c
-Jean-Louis Samuel	3EF
+Jean-Louis Samuel	3EFǢ
 Jean-Louis Sarthou	3W
 Jean-Louis Sbille	3Wa
 Jean-Louis Scartezzini	3c
@@ -865,14 +865,14 @@ Jean Louis Stuurop	3m
 Jean-Louis Subileau	3r
 Jean-Louis Tamvaco	3p
 Jean-Louis Tassoul	3c
-Jean-Louis Tavarez	3EF
+Jean-Louis Tavarez	3EFǪ
 Jean-Louis Terrangle	3Wa
-Jean Louis Thetard	3EF
+Jean Louis Thetard	3EFǢ
 Jean-Louis Thiériot	3Wě
 Jean-Louis Thuillier	3cy
 Jean Louis Tirpenne	3p
 Jean-Louis Tolot	3E
-Jean-Louis Toselli	3EF
+Jean-Louis Toselli	3EFǢ
 Jean-Louis Touraine	3cyĔ
 Jean-Louis Tournadre	3EP
 Jean-Louis Toutain	3s
@@ -887,14 +887,14 @@ Jean-Louis Tulou	3m
 Jean-Louis Ugartemendia	3E
 Jean-Louis Vacher	3EK
 Jean-Louis Valero	3m
-Jean-Louis Vallas	3W
-Jean-Louis Valois	3EF
+Jean-Louis Vallas	3Wǵ
+Jean-Louis Valois	3EFǢ
 Jean-Louis van Belle	3d
 Lodewyk van Geel|Jean-Louis Van Geel	3ps
 Jean-Louis Van Hemelryck	3p
 Jean-Louis van Kuyck|Louis Van Kuyck	3p
 Jean-Louis Vastey	3Wě
-Jean-Louis Vaudoyer	3W
+Jean-Louis Vaudoyer	3Wǵ
 Jean-Louis Vaulezard	3ct
 Jean-Louis Verdier	3ct
 Jean-Louis Véret	3r
@@ -912,8 +912,9 @@ Jean-Louis Voille	3p
 Jean-Louis Vullierme	3f
 Jean-Louis Wagnière	3W
 Jean Louis Xavier Dorin	3c
-Jean-Louis Zanon	3EF
+Jean-Louis Zanon	3EFǢǯ
 Jean-Lou Justine	3cy
+Jean-Loup	3ȍ
 Jean-Lou Paiani	3EĬ
 Jean-Loup Amselle	3cě
 Jean-Loup Avril	3W
@@ -945,7 +946,7 @@ Jean-Loup Puget	3c
 Jean-Loup Reynold	3a
 Jean-Loup Rivière	3W
 Jean-Loup Roubert	3r
-Jean-Loup Rousseau	3EF
+Jean-Loup Rousseau	3EFǢ
 Jean-Loup Rouyer	3ET
 Jean-Loup Temporal	3d
 Jean-Loup Trassard	3W
@@ -974,11 +975,11 @@ Jean-Luc Albert	3E
 Jean-Luc Annaix	3W
 Jean-Luc Aotret	3W
 Jean-Luc Aqua	3E
-Jean-Luc Arblay	3EFg
+Jean-Luc Arblay	3EFgǢ
 Jean-Luc Aribaud	3W
 Jean-Luc Arnaud	3r
-Jean-Luc Arribart	3CEFa
-Jean Lucas|Jean Lucas Oliveira	1ğ
+Jean-Luc Arribart	3CEFaǢ
+Jean Lucas|Jean Lucas Oliveira	1ğǯ
 Jean Lucas Figueiredo|Jean Lucas	3EF
 Jean Lucas-Dubreton	3Wě
 Jean Lucas Poppe	3cky
@@ -990,7 +991,7 @@ Jean-Luc Ballestra	3Om
 Jean-Luc Balthazar	3m
 Jean-Luc Bambara	3s
 Jean-Luc Bannalec	3W
-Jean-Luc Barbezat	3a
+Jean-Luc Barbezat	3aǳ
 Jean-Luc Barbier	3m
 Jean-Luc Barré	3Wě
 Jean-Luc Barthés	3E
@@ -998,7 +999,7 @@ Jean-Luc Bataille	3E
 Jean-Luc Battini	3a
 Jean-Luc Bélanger	3E
 Jean-Luc Benoziglio	3W
-Jean-Luc Bergen	3EF
+Jean-Luc Bergen	3EFǩ
 Jean-Luc Berlet	3f
 Jean-Luc Bertel	3hm
 Jean-Luc Bezoky	3EU
@@ -1014,7 +1015,7 @@ Jean-Luc Brassard	3E
 Jean-Luc Brédas	3c
 Jean-Luc Brylinski	3ct
 Jean-Luc Bubert	3a
-Jean-Luc Buisine	3EF
+Jean-Luc Buisine	3EFǢ
 Jean-Luc Cairon	3EG
 Jean-Luc Calyel	3W
 Jean-Luc Cambier	3W
@@ -1037,7 +1038,7 @@ Jean-Luc Correia	3ES
 Jean-Luc Costa	3EX
 Jean-Luc Couchard	3a
 Jean-Luc Coudray	3W
-Jean-Luc Courtet	3EF
+Jean-Luc Courtet	3EFǢ
 Jean-Luc Crétier	3E
 Jean-Luc Darbellay	3hmĔ
 Jean-Luc Darfeuille	3E
@@ -1051,49 +1052,49 @@ Jean-Luc Dépraz	3W
 Jean-Luc Despax	3W
 Jean-Luc Deuffic	3ě
 Jean-Luc Differdange	3mu
-Jean-Luc Dogon	3CEF
+Jean-Luc Dogon	3CEFǢ
 Jean-Luc Domenach	3ě
 Jean-Luc Domenge	3W
-Jean-Luc Dompé	3EF
+Jean-Luc Dompé	3EFǢ
 Jean-Luc Dreyer	3E
-Jean-Luc Dubart	3Wfě
+Jean-Luc Dubart	3Wfěǵ
 Jean-Luc Duez	3p
 Jean-Luc du Plessis	3E
 Jean-Luc du Preez	3E
 Jean-Luc Einaudi	3ě
 Jean-Luc Englebert	3WĴ
 Jean-Luc Engler	3EV
-Jean-Luc Escayol	3EF
+Jean-Luc Escayol	3EFǢ
 Jean-Luc Étienne	3m
-Jean-Luc Ettori	2CEFg
+Jean-Luc Ettori	2CEFgǢ
 Jean Lucey Pratt	3Wr
 Jean-Luc Fafchamps	3mĨ
 Jean-Luc Fauconnier	3W
 Jean-Luc Fayd'herbe	3rs
 Jean-Luc Fillon	3hmĀ
-Jean-Luc Fonck	3Wm
+Jean-Luc Fonck	3Wmǳ
 Jean-Luc Force	3E
 Jean-Luc Foudy	3E
-Jean-Luc Fournier	3EF
+Jean-Luc Fournier	3EFǢ
 Jean-Luc François	3d
 Jean-Luc Fromental	3WĴ
-Jean-Luc Fugaldi	3EF
+Jean-Luc Fugaldi	3EFǢ
 Jean-Luc Fugit	3c
 Jean-Luc Gadreau	3Wm
 Jean-Luc Gag	3W
 Jean-Luc Gaget	3Wad
 Jean-Luc Garnier	3EĬ
 Jean-Luc Gattolliat	3cy
-Jean-Luc Gautier	3CEF
-Jean Luc Gbayara Assoubre	3EF
+Jean-Luc Gautier	3CEFǢ
+Jean Luc Gbayara Assoubre	3EFǪ
 Jean-Luc Geoffroy	3W
 Jean-Luc Germond	3o
-Jean-Luc Girard	3CEF
+Jean-Luc Girard	3CEFǔǢ
 Jean-Luc Godard	1W
 Jean-Luc Grandjean	3E
 Jean-Luc Grand-Pierre	3E
 Jean-Luc Gréau	3Wě
-Jean-Luc Guillot	3EF
+Jean-Luc Guillot	3EFǢ
 Jean-Luc Guionnet	3m
 Jean-Luc Guizonne	3am
 Jean-Luc Habyarimana	3d
@@ -1107,10 +1108,11 @@ Jean-Luc Hervé Berthelot	3m
 Jean-Luc Ho	3m
 Jean-Luc Houssaye	3E
 Jean Luciani	3EF
-Jean Luciano	1CEFĤ
+Jean Luciano	1CEFĤǢǯ
 Jean Lucien Arréat	3Wf
 Jean Lucienbonnet	31E
 Jean-Lucien Guillaume	3p
+Jean-Lucien Savi de Tové	2Ǻ
 Jean-Luc Imler	3cy
 Jean-Luc Istin	3W
 Jean-Luc Jeener	3Wa
@@ -1121,20 +1123,20 @@ Jean-Luc Kanapé	3a
 Jean-Luc Kayser	3a
 Jean-Luc Kieffer	3E
 Jean-Luc Klöti	3E
-Jean-Luc Lagarce	3Wd
+Jean-Luc Lagarce	3Wdǵ
 Jean-Luc Lagardère	3Ğ
 Jean-Luc Lahaye	3m
-Jean-Luc Lamarche	3EF
-Jean-Luc Lambourde	3CEF
+Jean-Luc Lamarche	3EFǢ
+Jean-Luc Lambourde	3CEFǢǯ
 Jean-Luc Lauriol	3r
-Jean-Luc Lavrille	3W
+Jean-Luc Lavrille	3Wǵ
 Jean-Luc Le Gall	3E
 Jean-Luc Lehners	3c
-Jean-Luc Le Magueresse	3EF
+Jean-Luc Le Magueresse	3EFǢ
 Jean-Luc Lemire	3Eī
 Jean-Luc Le Moign	3m
 Jean-Luc Lemoine	3a
-Jean-Luc Lemonnier	3EF
+Jean-Luc Lemonnier	3EFǢ
 Jean-Luc Léonardon	3m
 Jean-Luc Le Pogam	3Wm
 Jean-Luc Le Ténia	3m
@@ -1143,11 +1145,11 @@ Jean-Luc Loyer	3W
 Jean-Luc Luciani	3WĴ
 Jean-Luc Madier	3m
 Jean-Luc Manz	3p
-Jean-Luc Maranelli	3EF
+Jean-Luc Maranelli	3EFǢ
 Jean-Luc Marcastel	3W
 Jean-Luc Maréchal	3s
 Jean-Luc Margot	3c
-Jean-Luc Marion	2f
+Jean-Luc Marion	2fǽ
 Jean-Luc Marret	3W
 Jean-Luc Martinez	3c
 Jean-Luc Martin-Lagardette	3W
@@ -1167,8 +1169,9 @@ Jean-Luc Morel	3W
 Jean-Luc Moreul	3EĬ
 Jean-Luc Moulène	3s
 Jean-Luc Muller	3dm
+Jean-Luc Nancy	2ǽ
 Jean-Luc Naret	3W
-Jean-Luc Ndayishimiye	3EFg
+Jean-Luc Ndayishimiye	3EFgǪ
 Jean-Luc Ostyn|Jean-Luc Ostijn	3E
 Jean-Luc Outers	3W
 Jean-Luc Pailler	3EP
@@ -1176,7 +1179,7 @@ Jean-Luc Paliès	3W
 Jean Luc Parant	3Ws
 Jean-Luc Pépin	3W
 Jean-Luc Perez	3EĬ
-Jean-Luc Perraud	3EF
+Jean-Luc Perraud	3EFǢ
 Jean-Luc Perret	3cy
 Jean-Luc Perrier	3c
 Jean-Luc Perrot	3m
@@ -1192,15 +1195,15 @@ Jean-Luc Poussin	3Eī
 Jean-Luc Pouthier	3ě
 Jean-Luc Préel	3Ĕ
 Jean-Luc Rabanel	3o
-Luc Rabat|Jean-Luc Rabat	3CEF
+Luc Rabat|Jean-Luc Rabat	3CEFǢ
 Jean-Luc Rabot	3E
-Jean-Luc Raharimanana	3W
+Jean-Luc Raharimanana	3Wǵ
 Jean-Luc Ramandou	3E
-Jean-Luc Rasamoelina	3ES
+Jean-Luc Rasamoelina	3ESǞ
 Jean Luc Razakarivony	3EN
 Jean-Luc Reichmann	3a
 Jean-Luc Revol	3a
-Jean-Luc Ribar	3EF
+Jean-Luc Ribar	3EFǢ
 Jean-Luc Rivallo	3E
 Jean-Luc Robert	3E
 Jean-Luc Roediger	3EK
@@ -1208,19 +1211,19 @@ Jean-Luc Roos	3EX
 Jean-Luc Roudaut	3mā
 Jean-Luc Rougé	3E
 Jean-Luc Roy	3EP
-Jean-Luc Ruty	3CEF
+Jean-Luc Ruty	3CEFǢ
 Jean-Luc Sadourny	3E
 Jean-Luc Sala	3W
 Jean-Luc Samyn	3E
 Jean-Luc Sarré	3W
-Jean-Luc Sassus	3EF
+Jean-Luc Sassus	3EFǔǢǭ
 Jean-Luc Sauvaigo	3Wmp
 Jean-Luc Schaffhauser	3f
 Jean-Luc Seigle	3W
 Jean-Luc Seret	3EX
 Jean-Luc Servino	3d
 Jean-Luc Silo	3m
-Jean-Luc Sokal	3CEF
+Jean-Luc Sokal	3CEFǢ
 Jean-Luc Steinmetz	3W
 Jean-Luc Terrade	3a
 Jean-Luc Testas	3E
@@ -1237,8 +1240,8 @@ Jean-Luc Trulès	3am
 Jean-Luc Tsélantsiéné	3EF
 Jean-Luc Vandenbroucke	3EĬ
 Jean-Luc van den Heede	3EW
-Jean-Luc Vannuchi	3CEF
-Jean-Luc Vasseur	3CEF
+Jean-Luc Vannuchi	3CEFǢǭ
+Jean-Luc Vasseur	3CEFǔǢǯ
 Jean-Luc Verley	3ct
 Jean-Luc Verna	3mps
 Jean-Luc Vernal	3W
@@ -1247,11 +1250,11 @@ Jean-Luc Vignaud	3m
 Jean-Luc Vigneux	3W
 Jean-Luc Vilmouth	3s
 Jean-Luc Vincent	3Wa
-Jean-Luc Vinuesa	3EF
+Jean-Luc Vinuesa	3EFǢ
 Jean-Luc Votano	3m
 Jean-Luc Voulfow	3d
 Jean-Luc Wauthier	3W
-Jean Luczak	3EF
+Jean Luczak	3EFǢ
 Jean Luc Zephir	3EN
 Jean Luent	3EK
 Jean Lugeon	3c

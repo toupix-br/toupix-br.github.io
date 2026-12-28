@@ -1,18 +1,32 @@
-Steiger	3Ā
+Steichen	3Ȃ
+Steider	3Ȅ
+Steifensand	3Ȃ
+Steig	3Ȃ
+Steiger	3ĀȂ
+Steigert	3Ȃ
+Steigerwald	3Ȃ
+Steigleder	3Ȃ
+Steijn	3ȉ
 Steijn Laschewski	3E
 Steijn Schothorst	3EP
 Steijn van Heijningen	3E
+Steilmann	3Ȃ
+Steimle	3Ȃ
+Stein	3ȏ
 Stein27	3m
+Steina	3ȏ
 Stein Aabø	3W
+Steinach	3Ȃ
+Steinacker	3Ȃ
 Stein A. Evensen	3Ĕ
 Stein A. J. Møllerhaug	3W
 Stein Amundsen	3EF
 Stein André Hagen	3E
 Stein Annmark	3E
 Stein Anzjøn	3E
-Steinar	3m
+Steinar	3mȏ
 Steinar Aadnekvam	3mu
-Steinar Aase	3EF
+Steinar Aase	3EFǮ
 Steinar Albrigtsen	3muĒ
 Steinar Amundsen	2E
 Steinar Aulie	3EF
@@ -20,7 +34,7 @@ Steinar Bastesen	3E
 Steinar Birgisson	3E
 Steinar Bjartveit	3W
 Steinar Bjølbakk	3E
-Steinar Bragi	3W
+Steinar Bragi	3Wǵ
 Steinar Bråten	3E
 Steinar Bruvik	3E
 Steinar Christensen	3s
@@ -59,29 +73,31 @@ Steinar Jøraandstad	3am
 Steinar Karlsen	3mu
 Steinar Kjus	3E
 Steinar Klausen	3E
-Steinar Klouman Hallert	3Wa
+Steinar Klouman Hallert	3Waǳ
 Steinar Krokmo	3m
 Steinar Krokstad	3m
 Steinar Kvale	3ě
 Steinar Kvame	3E
 Steinar Lein	3CEF
 Steinar Løding	3W
+Steinar Lyse	3ǳ
 Steinar Madsen	3W
 Steinar Mathisen	3f
 Stein Arne Ingelstad	3CEF
 Stein Arne Nistad	3W
 Steinar Nickelsen	3mĀ
-Steinar Nilsen	3CEF
+Steinar Nilsen	3CEFǑǝǭ
 Steinar Nilssen	3EF
 Steinar Ofsdal	3mĀĒ
-Steinar Opstad	3W
+Steinar Opstad	3Wǵ
 Steinar Þór Guðgeirsson	3CEF
-Steinar Pedersen	3CEFě
-Steinar Pettersen	3CEF
+Steinar Pedersen	3CEFěǜǭ
+Steinar Pettersen	3CEFǮ
+Steinarr	3ȏ
 Steinar Raknes	3mĀ
 Steinar Robarth	3EN
 Steinarr Ólafsson	3a
-Steinar Sagen	3a
+Steinar Sagen	3aǳ
 Steinar Sandnes	3W
 Steinar Schjøtt	3ě
 Steinar Sivertsen	3W
@@ -102,25 +118,45 @@ Steinar Velle	3W
 Steinar Vikan	3mu
 Stein Austrud	3mĨ
 Steina Vasulka	3m
+Steinbach	3ȇ
+Steinbacher	3Ȃ
 Stein Backe	3W
 Stein Balstad	3W
 Stein Barth-Heyerdahl	3W
+Steinbauer	3Ȃ
+Steinbecher	3Ȃ
+Steinbeck	3Ȃ
+Steinbeißer	3Ȃ
+Steinberg	3Ȃȏ
+Steinberger	3ȂȄ
 Stein Berge Svendsen	3mē
 Stein Berg Johansen	3CEF
+Steinbergur	3ȏ
 Stein B. Hauglid	3ě
-Stein Bjørn	3a
-Steinbjørn B. Jacobsen	3WĴ
+Steinbjörg	3ȏ
+Stein Bjørn	3aȏ
+Steinbjørn B. Jacobsen	3WĴǵ
 Stein Bondevik	3c
+Steinborg	3ȏ
+Steinborn	3ȇ
 Stein Bråten|Stein Leif Braten	3ě
 Stein Bråthen	3EĬ
+Steinbrecher	3Ȃ
+Steinbrenner	3Ȃ
+Steinbrück	3Ȃ
 Stein Buan	3W
 Stein Bugge	3W
 Stein Bull-Hansen	3mu
+Steindís	3ȏ
+Steindl	3Ȃ
+Steindór	3ȏ
+Steindóra	3ȏ
 Steindór Andersen	3m
 Steindór Hjörleifsson	3a
 Steindor Ingason	3E
 Steindór Ívarsson	3W
 Stein Eide	3m
+Steinen	3Ȃ
 Stein Endresen	3E
 Stein Eric Tveiten	3E
 Stein Erik Bye	3E
@@ -133,8 +169,18 @@ Stein Eriksen	2EcmtĨ
 Stein Erik Tafjord	3mĀ
 Stein-Erik Vellan	3EKě
 Steiner Master	3s
+Steinert	3ȇ
+Steines	3ȂȄ
+Steiney	3ȏ
+Steinfath	3Ȃ
+Steinfeld	3Ȅ
+Steinfinnur	3ȏ
 Stein Føyen	3E
+Steinfríður	3ȏ
+Steinfurt	3Ȃ
+Steinfurth	3Ȃ
 Stein Gausereide	3EF
+Steingerður	3ȏ
 Stein Gran	3EF
 Stein Grieg Halvorsen|Halvor Bernt Stein Grieg Halvorsen	3a
 Steingrim Haukjem	3m
@@ -142,55 +188,87 @@ Steingrim Skavlem	3c
 Steingrímur Hermannsson	2W
 Steingrímur Jóhannesson	3EF
 Steingrimur Rohloff	3m
-Steingrímur Thorsteinsson	3W
+Steingrímur Thorsteinsson	3Wǵ
 Stein Grønnerøe	3W
 Stein Gruben	3E
+Steingruber	3Ȃ
+Steingut	3Ȃ
 Stein Haanshus	3m
+Steinhagen	3Ȃ
 Stein Halvorsen	3r
+Steinhardt	3Ȃ
+Steinhauer	3Ȃ
 Stein Haugen	3Eī
+Steinhaus	3ȂȄ
+Steinhausen	3ȂȆ
+Steinhauser	3Ȃ
+Steinheil	3Ȃ
 Stein Henrik Tuff	3EF
 Stein Herdisson	3W
+Steinhildur	3ȏ
 Stein Hjalti í Jákupsstovu	3cy
+Steinhöfel	3Ȃ
 Stein Holsvik	3EF
-Stein Huysegems	3EF
+Steinhübel	3ȇ
+Stein Huysegems	3EFǮ
+Steini	3ȏ
 Stein Inge Brækhus	3mĀ
 Stein Ingebrigtsen	3muĒ
+Steininger	3Ȃ
+Steinitz	3Ȃ
+Steinitzer	3Ȃ
 Stein Ivar Halsnes	3E
-Stein Johan Grieg Halvorsen	3adm
+Stein Johan Grieg Halvorsen	3admǳ
 Stein Johnson	3Eī
 Stein Jorgensen	3E
 Stein Kaasa	3c
 Stein Kagge	3W
-Stein Karlsen	3EF
+Stein Karlsen	3EFǮ
+Steinkell	3ȏ
 Steinkind	3m
 Stein Kiran	3ad
+Steinkirch	3Ȃ
 Stein Kollshaugen	3EF
 Stein Koss	3EĪ
 Stein Kristian Strand	3E
 Stein Kuiper	3E
+Steinl	3Ȃ
+Steinlaug	3ȏ
+Steinle	3Ȃ
 Stein Lillevolden	3W
 Stein Lorentzen	3m
 Stein Lund Halvorsen	3E
-Stein Mehren	3Wp
+Steinman	3Ȋ
+Steinmann	3Ȃȏ
+Steinmar	3ȏ
+Stein Mehren	3Wpǵ
 Stein Mellemseter	3E
+Steinmetz	3Ȃ
 Stein Metzger	3EV
+Steinmeyer	3Ȃ
 Stein Morten Lier	3W
 Stein Mortensen	3cy
 Stein Motrøen	3EF
+Steinmóður	3ȏ
+Steinmüller	3Ȃ
+Steinn	3ȏ
 Steinn Ármann Magnússon	3a
 Steinn Guðmundsson	3EF
 Steinn Herdísarson	3W
 Steinn Sigurdsson	3c
 Steinn Skaftason	3W
-Steinn Steinarr	3W
+Steinn Steinarr	3Wǵ
 Stein Øgrim	3W
 Stein Olaf Sando	3E
 Stein Olav Fiskebeck	3E
 Stein Olav Hestad	3EF
 Stein Olav Krosby	3E
+Steinólfur	3ȏ
 Steinólfur lági Hrólfsson	3Q
-Steinþór Freyr Þorsteinsson	3EF
-Steinþór Hróar Steinþórsson	3a
+Steinþór	3ȏ
+Steinþóra	3ȏ
+Steinþór Freyr Þorsteinsson	3EFǯ
+Steinþór Hróar Steinþórsson	3aǳ
 Steinþór Jakobsson	3E
 Steinþór Sigurðsson	3c
 Stein Ove Berg	3mĒ
@@ -201,9 +279,13 @@ Stein Reegård	3ě
 Stein Ringen	3ě
 Stein Robert Ludvigsen	3m
 Stein Roger Bull	3d
-Stein Rokkan	2fě
+Stein Rokkan	2fěǽ
 Stein Rønning	3E
+Steinrós	3ȏ
 Stein Rosenlund	3a
+Steinröður	3ȏ
+Steinrún	3ȏ
+Steinschneider	3Ȃ
 Stein Skøyeneie	3m
 Stein Sletten	3E
 Stein Sørensen	3W
@@ -214,24 +296,32 @@ Stein Tønnesson	3ě
 Stein Tore Bakken	3E
 Stein Torleif Bjella	3Wmuķ
 Steintór Rasmussen	3Wm
+Steinunn	3ȏ
 Steinunn Björnsdóttir	3E
-Steinunn Finnsdóttir	3W
+Steinunn Finnsdóttir	3Wǵ
 Steinunn Hansdóttir	3E
 Steinunn Hilma Ólafsdóttir	3cy
 Steinunn Kristjánsdóttir	3c
 Steinunn Ólafsdóttir	3a
 Steinunn Ólína Þorsteinsdóttir	3Wa
-Steinunn Refsdóttir	3W
+Steinunn Refsdóttir	3Wǵ
 Steinunn Sæmundsdóttir	3E
-Steinunn Sigurðardóttir	3We
+Steinunn Sigurðardóttir	3Weǵ
 Steinunn Thorarinsdottir	3s
 Stein Urheim	3muĀ
 Stein van Oosteren	3W
-Stein Versto	3Wm
+Steinvarður	3ȏ
+Stein Versto	3Wmǵ
 Stein Vidar Thun	3E
-Steinvǫr Sighvatsdóttir	3W
+Steinvör	3ȏ
+Steinvǫr Sighvatsdóttir	3Wǵ
+Steinvorth	3Ȃ
+Steinweg	3Ȃ
+Steinweiss	3Ȃ
 Stein Winge	3ad
 Steinwolke	3m
+Steisslinger	3Ȃ
+Steitz	3Ȃ
 Steivan Brunies|Stephan Ernst Brunies	3cy
 Steivan Liun Könz|Steivan Könz	3p
 Steiv Silm	3d

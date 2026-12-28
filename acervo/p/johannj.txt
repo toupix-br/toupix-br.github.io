@@ -18,7 +18,7 @@ Johann Jacob de Lose|Johann Jakob de Lose	3p
 Johann Jacob Diesbach|Heinrich Diesbach	3cp
 Johann Jacob Dietzsch|Johann Jakob Dietzsch	3p
 Johann Jacob Dillenius	3cyĔ
-Johann Jacob Dusch	3W
+Johann Jacob Dusch	3Wǵ
 Johann Jacob Ebert	3Wcft
 Johann Jacob Engel|Johann Jakob Engel	2Wf
 Johann Jacob Eybelwieser	3p
@@ -76,7 +76,7 @@ Johann Jakob Schoy|Johann Jacob Schoy	3s
 Johann Jacob Schübler	3Wcrt
 Johann Jacob Schütz	3Wm
 Johann Jakob Speidel|Johann Jacob Speidel	3W
-Johann Jacob Spreng	3Wě
+Johann Jacob Spreng	3Wěǵ
 Johann Steinmann|Johann Jacob Steinmann	3bp
 Johann Jacob Thurn-Valsassina	3ĝ
 Jacob Tischbein|Johann Jacob Tischbein	3p
@@ -87,7 +87,7 @@ Johann Jacob von Wallhausen	3W
 Johann Jacob von Well	3cfy
 Johann Jacob von Zwierlein|Johann Jacob Zwierlein	3ě
 Johann Jacob Wagner	1cĔ
-Johann Jacob Wecker|Johannes Jacob Wecker	3cfmĔ
+Johann Jacob Wecker|Johannes Jacob Wecker	3cfmĔǼ
 Johann Jacob Wernischeck|Jakob Wernischek	3cyĔ
 Johann Jacoby	3Ĕ
 Johann Jacob Zimmermann	3Wct
@@ -110,7 +110,7 @@ Johann Jakob Bernhardi	2cyĔ
 Johann Jakob Bernoulli	3c
 Johann Jakob Biedermann	3p
 Johann Jakob Blumer	3ě
-Johann Jakob Bodmer	2Wě
+Johann Jakob Bodmer	2Wěǵ
 Johann Jakob Breitinger	2Wr
 Johann Jakob Büchting	3W
 Johann Jakob Burckhardt	3Wct
@@ -155,7 +155,7 @@ Johann Jakob Hoch	3p
 Johann Jakob Hofmann	3pě
 Joahann Jakob Honneger|Johann Jakob Honegger	3Ĕ
 Johann Jakob Horner	3Wf
-Johann Jakob Hottinger	3Wě
+Johann Jakob Hottinger	3Wěǵ
 Johann Jakob Huber	3c
 Johann Jakob Ignaz Verflassen	3p
 Johann Jakob Ihle	3p
@@ -186,7 +186,7 @@ J. J. Manissadijan|Johann Jakob Manissadjian	3cy
 Johann Jakob Martin Philippi	3W
 Johann Jakob Mendel	3m
 Johann Jakob Meno Valett	3W
-Johann Jakob Merlo	3Wě
+Johann Jakob Merlo	3Wěǵ
 Johann Jakob Mettenleiter	3p
 Johann Jakob Meyer	1p
 Johann Jakob Michael Küchel	3r
@@ -198,7 +198,7 @@ Johann Jakob Nüesch	3p
 Johann Jakob Oechslin	3ps
 Johann Jakob Palm	3W
 Johann Jakob Pistor	3ĝ
-Johann Jakob Rambach	3Wm
+Johann Jakob Rambach	3Wmǵ
 Johann Jakob Rebstein	3ct
 Johann Jakob Reichard	3cyĔ
 Johann Jakob Reinhardt	3p
@@ -220,7 +220,7 @@ Johann Jakob Schilling	3ct
 Johann Jakob Schillinger	3p
 Johann Jakob Schmitz	3p
 Johann Jakob Schmoll genannt Eisenwerth	3W
-Johann Jakob Schneider	1W
+Johann Jakob Schneider	1Wǵ
 Johann Jakob Schnell	3m
 Johann Jakob Schneller	3cy
 Johann Jakob Schumacher	3r
@@ -251,13 +251,13 @@ Johann Jakob von Wunsch	3ĝ
 Johann Jakob Wagner	1cft
 Johann Jakob Walder	3m
 Johann Jakob Waldschmidt	3Ĕ
-Johann Walter|Johann Jakob Walter	1Whmp
+Johann Walter|Johann Jakob Walter	1WhmpǵǼ
 Johann Jakob Walther	3m
 Johann Jakob Weilenmann	3EW
 Johann Jakob Wepfer	3cyĔ
 Johann Jakob Werner Stockmar	3p
 Johann Jakob Wick	3W
-Wilhelm Heinse|Johann Jakob Wilhelm Heinse	2W
+Wilhelm Heinse|Johann Jakob Wilhelm Heinse	2Wǵ
 Johann Jakob Wilhelm Schwerzmann	3s
 Johann Jakob Wolfensberger	3p
 Johann Jakob Wolleb der Ältere	3m
@@ -291,7 +291,7 @@ Joachim Lange|Johann Joachim Lange	2Efī
 Johann Joachim Lange	3Wcft
 Johann Joachim Quantz	2m
 Johann Joachim Rost	3ct
-Johann Joachim Schwabe	3Wf
+Johann Joachim Schwabe	3Wfǵ
 Johann Joachim Spalding	3Wfm
 Johann Joachim Wachsmann	3hm
 Johann Joachim Winckelmann	1Wcě

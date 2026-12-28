@@ -1,8 +1,8 @@
-Futebol Clube Paços de Ferreira|F.C. Paços de Ferreira	1O
+Futebol Clube Paços de Ferreira|F.C. Paços de Ferreira	1Oǁ
 FC Pakhtakor-2 Chilanzar|Pakhtakor-2 Chilanzar	3t
 FC Pakruojis|Pakruojis	2Ot
 FC Palmira Odesa|Palmira Odesa	3Ot
-Futebol Clube da Pampilhosa|F.C. Pampilhosa	3Ot
+Futebol Clube da Pampilhosa|F.C. Pampilhosa	3Otǁ
 FC Panciu|Panciu	3Ot
 FC Panjshir|Panjshir	3t
 FC Papirnyk Malyn|Papirnyk Malyn	3Ot
@@ -18,11 +18,11 @@ FC Parva Atomna Kozloduy|Parva Atomna Kozloduy	3Ot
 FC Pasching|FC Juniors OÖ|Pasching|Juniors OÖ	2Ot
 FC Pas de la Casa|Pas de la Casa	3Ot
 FC Pavlikeni|Pavlikeni	3Ot
-Futebol Clube de Pedras Rubras|F.C. Pedras Rubras	3Ot
+Futebol Clube de Pedras Rubras|F.C. Pedras Rubras	3Otǁ
 FC Pele Moscow|Pele Moscow	3t
-Futebol Clube Penafiel|F.C. Penafiel	2O
-FC Penzberg|Penzberg	3Ot
-Futebol Clube de Perafita|F.C. Perafita	3Ot
+Futebol Clube Penafiel|F.C. Penafiel	2Oǁ
+FC Penzberg|Penzberg	3Otǀ
+Futebol Clube de Perafita|F.C. Perafita	3Otǁ
 FC Peremoha Dnipro|Peremoha Dnipro	3Ot
 FC Peresvet Podolsk|Peresvet Podolsk	3Ot
 Football Club de Petit Goâve|FC Petit-Goâve|Petit-Goâve	3t
@@ -32,10 +32,11 @@ Fotbal Club Petrolul Ploiești|FC Petrolul Ploiești|Petrolul Ploiești	2O
 FC Petrotrest São Petersburgo|FC Petrotrest Saint Petersburg|Petrotrest São Petersburgo|Petrotrest Saint Petersburg	3Ot
 Artmedia Bratislava|FC Petržalka|Petržalka	2O
 FC Pfeil 1919 Lauenburg|Pfeil 1919 Lauenburg	3t
-Phönix Bellheim|FC Phönix Bellheim	3Ot
+Phönix Bellheim|FC Phönix Bellheim	3Otǀ
+F.C. Picasso Echirolles	3ǀ
 Fútbol Club Pinar del Río|FC Pinar del Río|Pinar del Río	3t
 FC Pinzgau Saalfelden|Pinzgau Saalfelden	3Ot
-FC Pipinsried|Pipinsried	3Ot
+FC Pipinsried|Pipinsried	3Otǀ
 FC Pirin Blagoevgrad|Pirin Blagoevgrad	2Ot
 F.C. Pirin Razlog	3Ot
 FC Písek|Písek	3Ot
@@ -44,6 +45,7 @@ FC Pivdenstal Yenakiieve|Pivdenstal Yenakiieve	3Ot
 FC Pivo Belovodskoye|Pivo Belovodskoye	3t
 FC Pivovar Veľký Šariš|Pivovar Veľký Šariš	3Ot
 Football Club Platinum|FC Platinum|Platinum	2t
+F.C. Plessis-Trévise / Villecresnes	3ǀ
 FC Ploiești|Ploiești	3Ot
 FC PMC Postavy|PMC Postavy	3Ot
 FC Pobeda Khasavyurt|Pobeda Khasavyurt	3Ot
@@ -65,13 +67,13 @@ FC Politekhnik-92 Barnaul|Politekhnik-92 Barnaul	3t
 FC Polotsk|Polotsk	3t
 FC Poltava|Poltava	3Ot
 FC Polyot Bishkek|Polyot Bishkek	3t
-Fußballclub Pommern Greifswald e. V.|FC Pommern Greifswald|Pommern Greifswald	3Ot
-FC Pommern Stralsund|Pommern Stralsund	3Ot
+Fußballclub Pommern Greifswald e. V.|FC Pommern Greifswald|Pommern Greifswald	3Otǀ
+FC Pommern Stralsund|Pommern Stralsund	3Otǀ
 F.C. Ponsacco 1920 S.S.D.	3OtĂ
 Football Club Port Moresby|FC Port Moresby|Port Moresby	3t
-Futebol Clube do Porto|FC Porto|Porto	1Obt
-Futebol Feminino do Futebol Clube do Porto|FC Porto	3Ot
-Futebol Clube do Porto B|FC Porto B|Porto B	3Ot
+Futebol Clube do Porto|FC Porto|Porto	1Obtǁǃ
+Futebol Feminino do Futebol Clube do Porto|FC Porto	3Otǁ
+Futebol Clube do Porto B|FC Porto B|Porto B	3Otǁ
 Casa do Futebol Clube do Porto de Macau|FC Porto de Macau|Porto de Macau	3t
 Futebol Clube do Porto Real|FC Porto Real|Porto Real	3t
 Futebol Clube do Porto Taibesse|F.C. Porto Taibesi	3t
@@ -81,7 +83,7 @@ FC Potosino|Potosino	3t
 FC Pozis Zelenodolsk|Pozis Zelenodolsk	3t
 FC Přední Kopanina|Přední Kopanina	3Ot
 FC Prefab 05 Modelu|Prefab 05 Modelu	3Ot
-FC Presikhaaf|Presikhaaf	3Ot
+FC Presikhaaf|Presikhaaf	3Otǁ
 FC Preussen Chemnitz|Preussen Chemnitz	3t
 FC Preußen Gumbinnen|Preußen Gumbinnen	3t
 FC Priazovye Yeysk|Priazovye Yeysk	3Ot

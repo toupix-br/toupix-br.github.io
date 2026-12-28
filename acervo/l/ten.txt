@@ -83,8 +83,8 @@ Tenería	3cnŜ
 Tenería del Santuario	3cnŜ
 Tenerife	1cisğ
 Tenerife Espacio de las Artes	3Bu
-Pico Teneriffe|Teneriffe	3m
 Mount Teneriffe|Teneriffe	3m
+Pico Teneriffe|Teneriffe	3m
 Tenet	3M
 Tenewi ya Juu	3i
 Tenexio	3cnŜ
@@ -124,7 +124,7 @@ Tengzhou	3acĞ
 Tenhola Church|Tenhola	3g
 Tenhult	3ceŶ
 Tenhults IF	3Ot
-FC Teningen|Teningen	3Ot
+FC Teningen|Teningen	3Otǀ
 Teningen	3ceĤ
 Tenino	3NcnƇƵ
 Tenistoye	3ceƅ
@@ -134,14 +134,14 @@ Teniz, Mendykara District	3L
 Teniz, Yereymentau District	3L
 Tenja	3ceĹ
 Tenjay	3cnŜ
+Mount Tenjin|Tenjin	3m
 Tenjin River|Tenjin-gawa|Tenjin	3r
 Tenjin Bridge|Tenjin	3Bo
-Mount Tenjin|Tenjin	3m
 Tenjin Chikagai	3Bo
 Mount Tenjinmaru|Tenjinmaru	3m
 Tenjinyama Castle|Tenjinyama|Tenjin'yama	2Bk
-Tenjo River|Tenjo	3r
 Mount Tenjō|Tenjō	3mv
+Tenjo River|Tenjo	3r
 Tenjo	3csğ
 Tenkaippin	3M
 Tenke	3r
@@ -165,8 +165,8 @@ Tennant Creek	3cċ
 Tennena Cone	3m
 Tennenbronn	3ceĤ
 Mount Tennent|Tennent	3m
-Rio Tennessee|Tennessee River|Tennessee	1r
 Universidade do Tennessee|University of Tennessee|Tennessee	2U
+Rio Tennessee|Tennessee River|Tennessee	1r
 USS Tennessee|Tennessee	2N
 Tennessee Agricultural Museum|Tennessee Agricultural	3u
 Tennessee Children's Home Society	3M
@@ -188,7 +188,7 @@ Mount Tenniel|Tenniel	3m
 Tenniken	3ceĚ
 Tennille	3cnƇƗ
 Tenniöjoki	2r
-Tennis Borussia Berlin	2O
+Tennis Borussia Berlin	2Oǀ
 Tenniseum	3Bu
 Tennispalatsi	3Bu
 Tennkogel	3m
@@ -218,9 +218,9 @@ Tenri Health Care University|Tenri Health Care	3U
 Tenri University Sankōkan Museum|Tenri University Sankōkan	3Bu
 Tenryō Hita Museum|Tenryō Hita	3u
 Tenryo Hita Whisky Museum|Tenryo Hita Whisky	3u
+Japanese corvette Tenryū|Tenryū	3N
 Japanese cruiser Tenryū|Tenryū	2N
 Tenryū River|Tenryū	2r
-Japanese corvette Tenryū|Tenryū	3N
 Tensairity	3M
 USS Tensas|Tensas	3N
 Tensas Bayou and Tensas River|Tensas Bayou and Tensas	3r

@@ -1,6 +1,6 @@
 Japanese cruiser Naka|Naka	2N
-Naka River|Naka|Naka-gawa|Naka Gawa	2r
 Mount Naka|Naka	2m
+Naka River|Naka|Naka-gawa|Naka Gawa	2r
 Naka Bridge|Naka	3o
 Naka	3acfńš
 Nakaa Islet	3i
@@ -72,9 +72,9 @@ Nakasongola	3cfƆ
 Nakata Museum|Nakata	3Bu
 Nakatomi Memorial Medicine Museum|Nakatomi Memorial Medicine	3u
 Nakatosa Town Art Museum|Nakatosa Town Art	3u
+Mount Nakatsu|Nakatsu	3m
 Nakatsu Castle|Nakatsu	3Bk
 Nakatsu River|Nakatsu-gawa|Nakatsu	3r
-Mount Nakatsu|Nakatsu	3m
 FC Nakatsu|Nakatsu	3t
 Nakatsu Bridge|Nakatsu	3o
 Nakatsu	3acń

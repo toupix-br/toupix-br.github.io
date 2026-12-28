@@ -14,9 +14,9 @@ Chaudhara	3m
 Chaudhary Bansi Lal University|Chaudhary Bansi Lal	3U
 Chaudhary Charan Singh University|Chaudhary Charan Singh	3U
 Chaudhary Devi Lal University|Chaudhary Devi Lal	3U
+HMCS Chaudiere|Chaudiere	3N
 Chaudière Falls|Chaudière	3BC
 Chaudière Bridge|Chaudière	3Bo
-HMCS Chaudiere|Chaudiere	3N
 Mount Chaudoin|Chaudoin	3m
 Chaudon	3ceĮ
 Chaudron-en-Mauges	3ceĮ
@@ -28,7 +28,7 @@ rio Chaula|Chaula	3r
 Chaulgnes	3ceĮ
 Chaulnes	3ceĮ
 Chaumes-en-Brie	3ceĮ
-Chaumont FC|Chaumont	3Ot
+Chaumont FC|Chaumont	3Otǀ
 Chaumont	3cemĮ
 Chaumontel	3ceĮ
 Chaumont-en-Vexin	3ceĮ
@@ -64,8 +64,8 @@ Chau Tsai	3i
 Chau Tsai Kok	3i
 Mount Chauve|Chauve	3m
 Chauvé	3ceĮ
-Mount Chauvenet|Chauvenet	3m
 USS Chauvenet|Chauvenet	3N
+Mount Chauvenet|Chauvenet	3m
 Chauve Souris	3i
 Lac Chauvet|Chauvet	3L
 Chauvigny	3ceĮ

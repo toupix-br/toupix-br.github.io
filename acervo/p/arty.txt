@@ -1,11 +1,15 @@
 Arty	3Dm
 Arty Ash	3a
-Arty Froushan	3a
+Artybius	3ǻ
+Arty Froushan	3aǶ
 Arty Hill	3m
 Artyk Dzhallyyev	3a
 Artyk Myrzabaev	3Om
+Artykov	3ȇ
 Artykpai Suyundukov	3ad
 Arty McGlynn	3mu
+Artymowicz	3ȇ
+Artiom|Artyom	3Ȍ
 Artyom Abakumov	3c
 Artyom Abramov	3EF
 Artyom Agazhanov	3mĨ
@@ -14,7 +18,7 @@ Artyom Aleksandrovich Alekseev	3a
 Artyom Aleksandrovich Smirnov	3EFg
 Artyom Alekseyev	3Eī
 Artyom Alekszejevics Szilcsenko	3E
-Artyom Alikhanian	2c
+Artyom Alikhanian	2cǽ
 Artyom Alimov	3EF
 Artyom Alyayev	3E
 Artyom Amirdzhanov	3CEF
@@ -28,7 +32,7 @@ Artyom Arabadzhyan	3ě
 Artyom Araslanov	3E
 Artyom Arefyev	3Eī
 Artyom Argokov	3E
-Artyom Arkhipov	3EF
+Artyom Arkhipov	3EFǮ
 Artyom Artemyev	3E
 Artem Artemyev|Artyom Artemyev	3E
 Artyom Artyomov	3E
@@ -42,7 +46,7 @@ Artyom Beketov	3EF
 Artyom Belotsky	3E
 Artem Belousov|Artyom Belousov	3E
 Artyom Berdakov	3EF
-Artyom Bezrodny	3EF
+Artyom Bezrodny	3EFǯ
 Artyom Bezrukov	3E
 Artyom Bibilyurov	3W
 Artyom Bikkinyayev	3E
@@ -57,7 +61,7 @@ Artyom Borodkin	3E
 Artyom Bosov	3E
 Artyom Bragin	3EF
 Artyom Burdelyov	3E
-Artyom Bykov	3EF
+Artyom Bykov	3EFǯ
 Artyom Chaban	3E
 Artyom Chernov	3E
 Artyom Chistyakov	3EF
@@ -79,24 +83,24 @@ Artyom Drobyshev	3EF
 Artyom Dubinin	3E
 Artyom Duda	3E
 Artyom Dudolev	3EF
-Artyom Falyan	3CEF
+Artyom Falyan	3CEFǯ
 Artyom Fedchuk	3EF
-Artyom Fidler	3EF
-Artyom Filiposyan	3EF
+Artyom Fidler	3EFǯ
+Artyom Filiposyan	3EFǬǭ
 Artyom Filippov	3EF
 Artyom Firsanov	3d
 Artyom Fomichev	3EF
 Artyom Fomin	3EF
 Artyom Fyodorov	3EFg
 Artyom Gabrelyanov	3W
-Artyom Galadzhan	3EF
+Artyom Galadzhan	3EFǮ
 Artyom Gankin	3E
 Artyom Gareyev	3E
 Artyom Garifullin|Artyom Garifulin	3E
 Artyom Generalov	3EF
 Artyom Georgiyevich Gordeyev	3EF
 Artyom Gevorkyan	3EF
-Artyom Golubev	3EF
+Artyom Golubev	3EFǭǯ
 Artyom Golubovich	3E
 Artyom Goncharov	3EF
 Artyom Gorlov	3CEF
@@ -159,13 +163,13 @@ Artyom Krikorov	3EF
 Artyom Krikunov	3E
 Artem Krylov|Artyom Krylov	3ad
 Artyom Krymov	3E
-Artyom Kuchin	3EF
+Artyom Kuchin	3EFǬ
 Artyom Kudashov	3E
 Artyom Kudryashov	3ES
 Artyom Kuklev	3EF
 Artyom Kulesha	3EF
 Artyom Kulikov	3CEF
-Artyom Kulishev	3EF
+Artyom Kulishev	3EFǯ
 Artyom Kuptsov	3Eī
 Artyom Kuzin	3EF
 Artyom Kuznetsov	3E
@@ -180,9 +184,9 @@ Artyom Loskutov	3p
 Artyom Lukoyanov	3EF
 Artyom Lyskov	3a
 Artyom Madilov	3EF
-Artyom Makarchuk	3EF
+Artyom Makarchuk	3EFǯ
 Artyom Makarov	3mĨ
-Artyom Maksimenko	3EF
+Artyom Maksimenko	3EFǮǯ
 Artyom Malakhov	3EF
 Artyom Maltsev	3E
 Artyom Mamay	3mĀħ
@@ -194,7 +198,7 @@ Artyom Maryams	3E
 Artyom Maslov	3E
 Artyom Mastrov	3Eī
 Artyom Melikhov	3Om
-Artyom Meshchaninov	3EF
+Artyom Meshchaninov	3EFǭ
 Artyom Mikaelyan	3EF
 Artyom Mikheyev	3EF
 Artyom Mikoyan	3p
@@ -213,14 +217,16 @@ Artyom Nabiyev	3E
 Artyom Naumenko	3E
 Artyom Nazarkin	3E
 Artyom Nazarov	3EFg
-Artýom Nazarow	3EF
+Artýom Nazarow	3EFǬ
 Artyom Nikitenko	3EF
 Artyom Nikolayev	3E
 Artyom Novichonok	3c
+Artjom Nowikow|Artyom Novikov	3Ǻ
 Artyom Ntumba Muamba	3EF
 Artem Pestryakov|Artyom Olegovich Pestryakov	3EF
 Artyom Osipenko	3E
 Artyom Osipov	3E
+Artyomov	3ȇ
 Artyom Pashiyev	3E
 Artyom Pasko	3EF
 Artyom Pavlenko	3E
@@ -239,7 +245,7 @@ Artyom Pogosov	3EF
 Artyom Ponikarov	3CEF
 Artyom Ponomaryov	3E
 Artyom Poplevchenkov	3EFg
-Artyom Popov	3EF
+Artyom Popov	3EFǯ
 Artyom Prokhorov	3EF
 Artyom Pronichkin	3E
 Artyom Pugolovkin	3E
@@ -259,7 +265,7 @@ Artyom Selyukov	3EF
 Artyom Semeykin	3EF
 Artyom Senkevich	3E
 Artyom Serdyuk	3EF
-Artyom Sergeyev	3EF
+Artyom Sergeyev|Artem Sergeev	3EFǽ
 Artyom Sergeyevich Samsonov	3EF
 Artyom Sergeyevich Vasilyev	3EF
 Artyom Serikov	3E
@@ -268,7 +274,7 @@ Artyom Shabolin	3EF
 Artyom Shaloyan	3E
 Artyom Sharubin	3EF
 Artyom Shchadin	3EF
-Artyom Shcherbina	3EF
+Artyom Shcherbina	3EFǬ
 Artyom Shchuchinov	3E
 Artyom Sherman	3EF
 Artyom Shmykov	3EF
@@ -280,7 +286,7 @@ Artyom Simonyan	3EU
 Artyom Sivayev	3EF
 Artyom Sladkov	3E
 Artyom Sobol	3EF
-Artyom Sokol	3EF
+Artyom Sokol	3EFǭ
 Artyom Sokolov	3EF
 Artyom Stepanov	3EFg
 Artyom Stezhka	3EF
@@ -291,7 +297,7 @@ Artyom Suslyonkov	3EU
 Artyom Svinov	3EF
 Artyom Syomka	3EF
 Artyom Timofeev	3EX
-Artyom Timofeyev	3EF
+Artyom Timofeyev	3EFǯ
 Artyom Tkachenko	3a
 Artyom Tokarev	3E
 Artyom Tolstik	3EF
@@ -346,5 +352,9 @@ Artyom Zub	3E
 Artyom Zubarev	3E
 Artyom Zvonaryov	3EF
 Arthur Henry Young|Art Young	1W
+Artyphius	3ǻ
+Artístone|Artystone	2ǻ
+Artyukhin	3ȇ
+Artyukov	3ȇ
 Artyun Minasyan	3a
 Artyusha Gyodakyan	3a

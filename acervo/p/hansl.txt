@@ -26,7 +26,7 @@ Hans Lampe	3ENr
 Hans Landauer	3ě
 Hans Landesmann	3cm
 Hans Landsberger	3hm
-Hans Lang	2CEFhmpēĨī
+Hans Lang	2CEFhmpēĨīǣ
 Hans Lange	3hm
 Hans Langenfeld	3E
 Hans Langerijs	3EĬ
@@ -46,7 +46,7 @@ Hans Lassen	3cr
 Hans Lassen Martensen	3W
 Hans Lasser	3p
 Hans Latscha	3E
-Hans Latsny	3EF
+Hans Latsny	3EFǣ
 Hans Latt	3s
 Hans Laub	3EP
 Hans Lauge	3C
@@ -76,7 +76,7 @@ Hans Leendertse	3a
 Hans Leesment	3Ĕĝ
 Hans Leeuwenhoek	3E
 Hans Leganger Reusch	3p
-Hans Legath	3EF
+Hans Legath	3EFǓǣ
 Hans L. Egerrup	3W
 Hans Lehmann	3c
 Hans Lehmann-Borges	3s
@@ -87,10 +87,10 @@ Hans Lehnert	3W
 Hans Lehr	3Wr
 Hans Lehrach	3cy
 Hans Leibelt	3Oam
-Hans Leicht	3W
+Hans Leicht	3Wǵ
 Hans Leifhelm	3W
-Hans Leinberger	3s
-Hans Leip	3Wmp
+Hans Leinberger	3sǼ
+Hans Leip	3Wmpǵ
 Hans Leisegang	3cf
 Hans Leistikow	3p
 Hans Leitert	3CEFg
@@ -107,16 +107,16 @@ Hans Lemmink	3EĮ
 Hans Lendorff	3p
 Hans Lengsfelder	3Wm
 Hans Lenhard	3cy
-Hans Lenk	2EScfě
+Hans Lenk	2EScfěǽ
 Hans-Lennart Raask	3m
 Hans Lentner	3s
 Hans Leo	1cyĔ
 Hans-Leo Fischer	3a
-Hans Leo Hassler	2m
+Hans Leo Hassler	2mǼ
 Hans Leo í Bartalsstovu	3EF
 Hans Leo Lehmann	3c
 Hans Leonard Svedenhielm	3ĝ
-Hans Leonhard Schäufelein	3p
+Hans Leonhard Schäufelein	3pǼ
 Hans Leopold Davi	3W
 Hans Leopold Meyer	1c
 Hans Somborn|Hans Leopold Somborn	3ad
@@ -131,23 +131,23 @@ Hans Letsch	3ě
 Hans Lettré	3cy
 Hans Letz	3m
 Hans Leu	3r
-Hans Leu o Jovem|Hans Leu the Younger	3p
-Hans Leu o Velho|Hans Leu the Elder	3p
-Hans Leushuis	3EF
+Hans Leu o Jovem|Hans Leu the Younger	3pǼ
+Hans Leu o Velho|Hans Leu the Elder	3pǼ
+Hans Leushuis	3EFǩ
 Hans Leuss	3W
 Hans Leutelt	3EĬ
 Hans Leutenegger	3Ea
 Hans Leutscher	3s
 Hans Leuzinger	3r
 Hans Levander	3W
-Hans Levknecht	3EF
+Hans Levknecht	3EFǣ
 Hans Lewerenz	3ps
 Hans Lewitus	3mĨ
-Hans Lewy	2EPct
-Hans Leybold	3W
+Hans Lewy	2EPctǽ
+Hans Leybold	3Wǵ
 Hans Leyendecker	3W
 Hans Leygraf	32hmĨ
-Hansley Martínez	3EF
+Hansley Martínez	3EFǫ
 Hans Liberg	3muĨ
 Hans Licht	3p
 Hans Lichtenstern	3E
@@ -178,27 +178,27 @@ Hans Lindberg	2Ep
 Hans Lindblad	3ě
 Hans Lindbom	3CEF
 Hans Linde	3ě
-Hans Lindemann	3EF
+Hans Lindemann	3EFǣ
 Hans Lindén	3r
 Hans Lindenhayn	3c
 Hans Lindenstaedt	3p
-Hans Linders	3EF
+Hans Linders	3EFǩ
 Hans Lindgren	2Eadmp
 Hans Lindh	3E
 Hans Lindl	3s
-Hans Lindman	3EF
+Hans Lindman	3EFǯ
 Hans Lindner	3cpy
 Hans Lindström	3p
 Hans Lineweaver	3cy
 Hans Liniger	3EF
-Hans Linsenmaier	3EF
+Hans Linsenmaier	3EFǣ
 Hans Linser	3cy
 Hans Linthorst Homan|Johannes Linthorst Homan	3W
 Hans Lion	3E
 Hanslip Fletcher	3p
 Hans Lipinski	3c
 Hans Lipinsky-Gottersdorf	3W
-Hans Lippershey|Hans Lipperhey	2c
+Hans Lippershey|Hans Lipperhey	2cǼ
 Hans Lippl	3EP
 Hans Lippmann	3c
 Hans Lippold	3cy
@@ -220,7 +220,7 @@ Hans Lobsinger	3c
 Hans Loch	3r
 Hans Lochmann	3pĔ
 Hans Lodder	3EV
-Hans Lodeizen	3W
+Hans Lodeizen	3Wǵ
 Hans Lodermeier	3EP
 Hans Lodin	3E
 Hans Loew	3p
@@ -229,8 +229,8 @@ Hans Loewenthal	3cy
 Hans Löffler	3Wr
 Hans Lohbeck	3p
 Hans Lohberger	3W
-Hans Lohmann	2EFWcy
-Hans Lohneis	3EF
+Hans Lohmann	2EFWcyǣ
+Hans Lohneis	3EFǣ
 Hans Löhrl	3cy
 Hans Loidl	3Wr
 Hans Løkken	3m
@@ -238,16 +238,17 @@ Hans Lolkema	3E
 Hans Lommel	3Ĕ
 Hans Looschen	3p
 Hans Loosli	3EF
-Hans Loovens	3EF
+Hans Loovens	3EFǩ
 Hans Lorbeer	3W
 Hans Lorents Johansen	3m
 Hans Lorentz	3E
 Hans Lorenz	2EcprĔ
 Hans Loretan	3ps
-Hans Loritz	3ĝ
+Hans Loritz	3ĝǽ
 Hans Lörtscher	3cy
 Hans Löscher	3Wam
 Hans Losert	3c
+Hans-Lothar	3ȏ
 Hans-Lothar Bock	3E
 Hans-Lothar Steppan	3ě
 Hans Lothar von Schweinitz	3ĝ
@@ -317,7 +318,7 @@ Hans Lutsch	3r
 Hans Lutter	3f
 Hans Lüttich	3E
 Hans Lutz	3EĬ
-Hans Lützelburger	3p
+Hans Lützelburger	3pǼ
 Hans-Lutz Niessen	3mu
 Hans Luxenburger	3Ĕ
 Hans Luz	3r
@@ -326,5 +327,5 @@ Hans Lyche|Hans Christian Lyche	3W
 Hans Lycklama	3ES
 Hans Lyklema	3c
 Hans Lyngby Jepsen	3W
-Hans Lynge	3Wps
+Hans Lynge	3Wpsǵ
 Hans L. Zetterberg	3Wě

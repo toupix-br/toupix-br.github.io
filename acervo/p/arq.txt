@@ -1,23 +1,36 @@
+Arqamani	3ǻ
 Arqile Gjata	3W
 Arqile Lici	3a
 Arqueiro Verde	2E
-Arquelau da Capadócia|Archelaus of Cappadocia	2W
-Arquelau de Priene|Archelaus of Priene	3s
-Arquelau I da Macedônia|Archelaus I of Macedon	2E
-Arqueles Vela	3W
-Arquermo|Archermus	3s
-Arquéstrato|Archestratus of Gela	2W
+Arquelaida	3ǻ
+Arquelau|Archelaus	2ǻ
+Arquelau da Capadócia|Archelaus of Cappadocia	2Wǻ
+Arquelau de Atenas|Archelaus	2ǻ
+Arquelau de Priene|Archelaus of Priene	3sǻ
+Arquelau I da Macedônia|Archelaus I of Macedon	2Eǻ
+Arquelau II da Macedónia|Archelaus II of Macedon	3ǻ
+Arqueles Vela	3Wǵ
+Arquermo|Archermus	3sǻ
+Arqués	3ȅ
+Arquéstrato|Archestratus of Gela	2Wǵǻ
+Arquette	3Ȇ
 Arquettes	3m
 Arquíadas|Archiadas	3f
 Árquias de Túrios|Archias of Thurii	3a
-Arquígenes|Archigenes	3Ĕ
-Arquíloco	1W
+Arquídamo II|Archidamus II	2ǻ
+Arquídamo III|Archidamus III	2ǻ
+Arquídamo IV|Archidamus IV	2ǻ
+Arquídamo V|Archidamus V	2ǻ
+Arquígenes|Archigenes	3Ĕǻ
+Arquillué	3ȅ
+Arquíloco|Archilochus of Paros	1Wǵǻ
+Arquimbau	3ȅ
 Arquimedes|Archimedes	1f
 Arquímedes Arrieta	3EU
 Arquimedes Caminero	3EĮ
 Arquímedes Canese	3Wcy
 Arquímedes Cruz	3W
-Arquímedes Figuera	3EF
+Arquímedes Figuera	3EFǠǫǯ
 Arquímedes González	3W
 Arquímedes Herrera	3Eī
 Arquímedes Juanicó	3ES
@@ -27,7 +40,7 @@ Arquímedes Puccio	3ě
 Arquimedes Reyes	3m
 Arquímedes Rivero	3d
 Arquimedez Pozo	3EĮ
-Arquímides Ordóñez	3EF
-Arquipo	2Wė
-Arquipoeta|Archpoet	3W
-Arquitas de Tarento	1cft
+Arquímides Ordóñez	3EFǫǬǮ
+Arquipo|Archippus	2Wėǻ
+Arquipoeta|Archpoet	3Wǵ
+Arquitas de Tarento|Archytas	1cftǻ

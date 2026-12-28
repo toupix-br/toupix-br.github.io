@@ -1,4 +1,4 @@
-Gustaf	3m
+Gustaf	3mȏ
 Gustaf Aartovaara	3c
 Gustaf Åberg	3p
 Gustaf Åbergsson	3a
@@ -7,7 +7,7 @@ Gustaf Adam Ehrengranat	3Ĕ
 Gustaf Adlerfelt	3ě
 Gústaf Adolf Björnsson	3E
 Gustaf Adolf Boltenstern	3E
-Gustaf Adolf Boltenstern Jr.	3E
+Gustaf Adolf Boltenstern Jr.	3Eǽ
 Gustaf Adolf Bouveng	3W
 Gustaf Adolf Cloos	3m
 Gustaf Adolf Feuk	3W
@@ -67,7 +67,7 @@ Gustaf Bergfors	3c
 Gustaf Berglund	3EF
 Gustaf Bergman	2EOUadmpĔ
 Gustaf Bergmark	3Ĕ
-Gustaf Bergström	2EFa
+Gustaf Bergström	2EFaǮ
 Gustaf Berling	3E
 Gustaf Birch-Lindgren	3r
 Gústaf Bjarnason	3E
@@ -97,7 +97,7 @@ Gustaf Callmén	3a
 Gustaf Carleman	3p
 Gustaf Carlén	3E
 Gustaf Carlman	3m
-Gustaf Carlson|Gustaf Carlsson	3CEF
+Gustaf Carlson|Gustaf Carlsson	3CEFǭ
 Gustaf Carlström	3p
 Gustaf Casimir Gahrlieb von der Mühlen	3WĔ
 Gustaf Cederström	3p
@@ -169,14 +169,14 @@ Gustaf Fogelberg	3p
 Gustaf Franzen	3Ep
 Gustaf Frederick Hjalmar Agner|Gustaf Frederik Hjalmar Agnér	3cy
 Gustaf Fredrik Göthlin	3cy
-Gustaf Fredrik Gyllenborg	3W
+Gustaf Fredrik Gyllenborg	3Wǵ
 Gustaf Fredrik Hjortberg	3cy
 Gustaf Fredrik Peterson	3mĨ
 Gustaf Fredrikson	3a
 Gustaf Fredrik Steffen	3fě
 Gustaf Fridolf Almquist	3W
 Gustaf Frödin	3c
-Gustaf Fröding	2W
+Gustaf Fröding	2Wǵ
 Gustaf Frosterus|Johan Gustaf Frosterus	3ě
 Gustaf Gabriel Hällström|Gustaf Hällström	3c
 Gustaf Geijer	3p
@@ -206,7 +206,7 @@ Gustaf Heinricius	3Ĕ
 Gustaf Hellsing	3p
 Gustaf Hellström	3W
 Gustaf Henric Thomée|Gustaf Henrik Thomée	3W
-Gustaf Henrik Mellin	3Wě
+Gustaf Henrik Mellin	3Wěǵ
 Gustaf Henriksson Holmberg	3W
 Gustaf Hermansson	3r
 Gustaf, II Hesselius|Gustaf Hesselius	3p
@@ -236,7 +236,7 @@ Gustaf Jacob Keijser|Gustaf Jakob Keijser	3f
 Gustaf Jacobson	3Wě
 Gustaf Jacob Willnauer	3a
 Gustaf Jaensson	3ps
-Gustaf Janson	3Wp
+Gustaf Janson	3Wpǵ
 Gustaf Jansson	3Eī
 Gustaf Jansson-Jan	3p
 Gustaf Janzon	3W
@@ -298,7 +298,7 @@ Gustaf Linnarsson	3cy
 Gustaf Lithou	3W
 Gustaf Ljunggren	2EWcmī
 Gustaf Ljungman	3r
-Gustaf Lorenz Sommelius|Gustaf Lorentz Sommelius	3W
+Gustaf Lorenz Sommelius|Gustaf Lorentz Sommelius	3Wǵ
 Gustaf Lövås	3am
 Gustav Carl von Löwenhjelm|Gustaf Löwenhielm	3ĝ
 Gustaf Lucander	3p
@@ -323,7 +323,7 @@ Gustaf Mikaelsson	3ct
 Gustaf Moerman	3hm
 Gustaf Molander	3adm
 Gustaf Montelius	3m
-Gustav Munch-Petersen|Gustaf Munch-Petersen	3Wp
+Gustav Munch-Petersen|Gustaf Munch-Petersen	3Wpǵ
 Gustaf Munthe	3W
 Gustaf Näsström	3W
 Gustaf Nathanael Malm	3Wp
@@ -331,7 +331,7 @@ Gustaf Neander	3Ĕ
 Gustaf Nessberg	3p
 Gustaf Nessler	3a
 Gustaf Nielsen	1E
-Gustaf Nilsson	2EFp
+Gustaf Nilsson	2EFpǮ
 Gustaf Nordahl|Gustav Nordahl	3s
 Gustaf Nordén	3Eī
 Gustaf Nordenskiöld	3Qcsě
@@ -359,7 +359,7 @@ Gustaf Petri	3Wě
 Gustaf Petterson	3r
 Gustaf Pettersson	3r
 Gustaf Pfeffer	3r
-Gustaf Philip Creutz	3W
+Gustaf Philip Creutz	3Wǵ
 Gustaf Pienaar	3W
 Gustaf Precht	3rs
 Gustaf Rabe	3W
@@ -405,7 +405,7 @@ Gustaf Skarsgård	2ad
 Gustaf Skinnari	3W
 Gustaf Skoglund	3p
 Gustaf Skördeman	3Wd
-Gustaf Sobin	3W
+Gustaf Sobin	3Wǵ
 Gustaf Söderberg	3p
 Gustaf Söderström	2Eī
 Gustaf Spetz	3mē
@@ -439,9 +439,9 @@ Gustaf Torshell	3p
 Gustaf Troedsson	3cy
 Gustaf Trotzig	3c
 Gusta Fučíková	3W
-Gustaf Uddgren	3Wp
+Gustaf Uddgren	3Wpǵ
 Gustaf Ullberg	3a
-Gustaf Ullman	3W
+Gustaf Ullman	3Wǵ
 Gustaf Unger	3a
 Gustaf Unman	3p
 Gustaf Unonius	3W
@@ -453,7 +453,7 @@ Gustafva Charlotta Alm	3n
 Gustaf van Imhoff	3E
 Gustaf van Perinostein	3a
 Gustafva Röhl	3W
-Gustafva Sophia Hjärne|Sofia Hjärne	3W
+Gustafva Sophia Hjärne|Sofia Hjärne	3Wǵ
 Gustaf Vermehren|Gustav Vermehren	3Wp
 Gustavo VI Adolfo da Suécia|Gustaf VI Adolf of Sweden	1cyě
 Gustaf Victor Wretmark	3p

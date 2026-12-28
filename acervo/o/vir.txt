@@ -1,7 +1,7 @@
 Viraaji	3f
 Viraat	3fĄċ
 Viraatapalem	3Sr
-Viractal	3gj
+Viractal	3gjƎƏ
 Virados do Avesso	3fĄĎ
 Viragaya	3l
 Virage	3Sr
@@ -12,7 +12,7 @@ Viral Hit	3Sr
 Virality	3Ą
 Virallinen lehti	3J
 Viral Prapancham	3f
-Virals	3l
+Virals	3lƒ
 Viral Survival	3gj
 Viral Tap	3Sr
 Viralukketha Veekkam	3fāĊ
@@ -34,8 +34,8 @@ Virgem Benois|Benois Madonna	2q
 A Virgem com o Menino|The Madonna and Child in Majesty Surrounded by Angels|Virgin and Child|Madonna with child	1q
 Virgem com o Menino|Madonna with Child	3q
 A Virgem com o Menino de pé abraçando a Mãe|Willys Madonna	3q
-Virgem da Anunciação|Virgin Annunciate	2q
 A Virgem da Anunciação|Virgin Annunciate|The Virgin of the Annunciation	3q
+Virgem da Anunciação|Virgin Annunciate	2q
 Virgem da Árvore Seca|Madonna of the Dry Tree	3q
 Virgem da Caridade|The Madonna of Charity	3q
 Virgem da Humildade|Madonna of Humility	3q
@@ -89,8 +89,8 @@ Virgil Sollozzo	3p
 Virgil Swann	3p
 Virgil Tibbs	3p
 Virgil Tracy	3p
+The Virgin	2flāĊƌ
 Virgin	2făĄ
-The Virgin	2flāĊ
 Virgin 2	3fă
 Virgin 3: Satu Malam Mengubah Segalanya	3Ą
 The Virgin Adoring the Child	3q
@@ -100,13 +100,13 @@ Virgin Am I	3fĄĎ
 A Virgin Among the Living Dead	3ftĂ
 Virgin and Angels	3q
 Madona Von der Ropp|The Virgin and Blessing Christ Child with Saints Jerome and Francis	3q
-Virgin and Child	1q
 The Virgin and Child	2q
+Virgin and Child	1q
 The Virgin and Child Before a Firescreen	3q
 Virgin and Child before a Landscape	3q
 The Virgin and Child between two Saints	3q
-Virgin and Child Enthroned	3q
 The Virgin and Child Enthroned	3q
+Virgin and Child Enthroned	3q
 Virgin and Child Enthroned with Saints	3q
 Virgin and child in a landscape	2q
 Virgin and Child on Bronze	3q
@@ -120,8 +120,8 @@ Virgin and Child, with Saints and Donor	3q
 Virgin and Child with Saints and Donors	3q
 Madona e Menino Jesus com Três Santos|Virgin and Child with Saints Anthony Abbot, Jerome and Francis	3q
 Casamento Místico de de Santa Catarina|Virgin and Child with Saints Catherine of Alexandria and Barbara	3q
-Virgin and Child with two Angels	3q
 The Virgin and Child with Two Angels	3q
+Virgin and Child with two Angels	3q
 Virgin and Sleeping Child	3q
 The Virgin and the Child in a niche	3q
 The Virgin and the Gypsy	2flĂ
@@ -144,19 +144,20 @@ Virgin High	3ā
 Virginia Braithwaite	3p
 Virginia Casta	3Ą
 Virginia Chance	3p
-Virginia City	2fċč
-A Virginia Courtship	3f
+Virginia City	2fċčƌ
+A Virginia Courtship	3fƌ
 Virginia Creepers	3fă
 Virginia Environmental Law Journal	3J
 The Virginia Gazette	3J
 The Virginia Harmony	3l
-The Virginia Judge	3f
+The Virginia Judge	3fƌ
 Virginia Lake	3p
 Virginia, la monaca di Monza	3f
 Virginia Mosby	3p
-The Virginian	1Sflrčď
+The Virginian	1Sflrčďƌ
 Virginian Outcast	3f
 The Virginians	3l
+Virginia Plain	3Ž
 Virginia Reel	3jk
 Virginia Robertson	3e
 A Virginia Romance	3f
@@ -172,7 +173,7 @@ The Virgin in the Garden	3l
 The Virgin in the Ice	3lě
 Virgin in the Syndicate's Nest	3Ā
 Virgin Island	3Sr
-Virginity	3f
+Virginity	3fƀ
 The Virginity Hit	3fĄĊ
 Virginity Sucks	3făĊ
 Virginius	3f
@@ -209,7 +210,7 @@ The Virgin of the Navigators	3q
 Virgin of the Passion	3q
 The Virgin of the Sea	3q
 Virgin of the Secret Service	3Sr
-The Virgin of the Seminole	3fč
+The Virgin of the Seminole	3fčƌ
 Virgin of the Silversmiths	3q
 Virgin of the Stairs	3q
 The Virgin of the Sun	3l
@@ -217,20 +218,20 @@ Virgin of the Veil	3q
 The Virgin of Zesh	3Ě
 The Virgin of Zesh & The Tower of Zanid	3Ě
 The Virgin Pantanassa	3q
-A Virgin Paradise	3f
+A Virgin Paradise	3fƌ
 The Virgin Psychics	3fsĄď
 Virgin Punk	3Sadć
-The Virgin Queen	2f
 Elizabeth I: A Rainha Virgem|The Virgin Queen	3Sfr
+The Virgin Queen	2fƌ
 Virgin Queen	3jk
 The Virgin Queen of St. Francis High	3fĀ
 Virgin Report	3fĂĊ
 Virgin River	2Sr
 Virgin Road	3Srĕ
 Virgin Rope Makeover	3fĂ
-Virgin Roster	3gj
-Virgins	2flĄĊ
+Virgin Roster	3gjƏ
 The Virgins	3fĄ
+Virgins	2flĄĊ
 Virgins and Swallows	3f
 The Virgin's Bed	3fĂ
 The Virgin's Castle	3fĂ
@@ -257,19 +258,19 @@ The Virgin Wildsides	3ă
 Virgin Witch	3ftĂ
 Regina Angelorum|The Virgin With Angels	3q
 Virgin with Angels	3q
-The Virgin with the Hot Pants	3f
+The Virgin with the Hot Pants	3fƌ
 Virgin Wives	3fĂ
 Virgin Woman	3Ăđ
 Virgo	3fu
 Virgo and The Sparklings	3f
 Virgo Asmita	3e
 La vergine, il toro e il capricorno|The Virgo, the Taurus and the Capricorn	3fĂĊ
-Virgo Versus The Zodiac	3gjĜĠ
+Virgo Versus The Zodiac	3gjĜĠƎƏ
 Vir Heroicus Sublimis	3q
 Viriate	3o
 Viriato Trágico	3l
 Viriconium	3ę
-Viridi	3gją
+Viridi	3gjąƏ
 Viridis Candela	3J
 Vīrietis labākajos gados	3fĂ
 Virigia	3v
@@ -294,59 +295,60 @@ Virtaset ja Lahtiset	3fĊ
 Vir Tikendrajit Road	3l
 Virtonomics	3gj
 The Virtu	3ę
-Virtua Athlete	3gj
-Virtua Athlete 2K	3gjĜ
+Virtua Athlete	3gjƐ
+Virtua Athlete 2K	3gjĜƐ
 Virtuacall	3gj
-Virtua Chess	3gj
-Virtua Cop	2gj
+Virtua Chess	3gjƏ
+Virtua Cop	2gjƏ
 Virtua Cop 1 - 2 Pack	3gj
-Virtua Cop 2	2gjĜ
+Virtua Cop 2	2gjĜƏ
 Virtua Cop 3	3gj
 Virtua Cop: Elite Edition	3gjĜ
 Virtua Cop Special Pack	3gj
-Virtua Fighter	2Sadgjąġ
+Virtua Fighter	2SadgjąġƏ
 Virtua Fighter 10th Anniversary	3gjĜ
-Virtua Fighter 2	2gjąĜġ
+Virtua Fighter 2	2gjąĜġƏ
 Virtua Fighter 3	3gj
 Virtua Fighter 4	3gjĜ
 Virtua Fighter 4 Evolution	3gjĜ
-Virtua Fighter 5	3gjĜ
-Virtua Fighter 5 Final Showdown	3gjĜ
-Virtua Fighter 5 R.E.V.O.	3gjĜ
+Virtua Fighter 5	3gjĜƏ
+Virtua Fighter 5 Final Showdown	3gjĜƏ
+Virtua Fighter 5 R.E.V.O.	3gjĜƎƏ
 Virtua Fighter 5 Ultimate Showdown	3gjĜ
 Virtua Fighter Animation	3gjĝġ
-Virtua Fighter Crossroads	3gjĜ
+Virtua Fighter Crossroads	3gjĜƏƑ
 Virtua Fighter Kids	3gjĝ
 Virtua Fighter Remix	3gj
 Virtuagirl	3Srĕ
-Virtual Bart	3gjġ
+Virtual Bart	3gjġƎ
 Virtual Bharat	3Sr
-Virtual Bowling	3gj
-Virtual Boy Wario Land	3gj
+Virtual Bowling	3gjƐ
+Virtual Boy Wario Land	3gjƑ
 The Virtual Bride	3Srĕ
-Virtual Cast	3gj
-Virtual Chess 64	3gjġ
-Virtual Circle	3gją
+Virtual Cast	3gjƏ
+Virtual Chess 64	3gjġƎ
+Virtual Circle	3gjąƏ
 Virtual Combat	3fāċ
 The Virtual Community	3l
-Virtual Deep Sea Fishing	3gj
+Virtual Deep Sea Fishing	3gjƏƐ
 Virtual Desire	3fā
 The Virtual Disappearance of Miriam	3gj
+Virtual diva	3Ƈ
 Virtual Encounters	3fsā
 Virtual Encounters 2	3fsā
-Virtual Fishing	3gj
+Virtual Fishing	3gjƐ
 Virtual Galaxy	3gj
 Virtual Girl	3lĚ
 Virtual Guardians	3Sd
 Virtual Hero	3Sd
 Virtual Hiryū no Ken	3gjĜĝ
-Virtual Hydlide	3gjĠ
+Virtual Hydlide	3gjĠƑ
 Virtuality	3f
 Virtual JFK	3fă
 Virtual Karts	3gj
-Virtual Kasparov	3gjĜ
+Virtual Kasparov	3gjĜƎ
 Virtual Lab	3gj
-Virtual League Baseball	3gj
+Virtual League Baseball	3gjƐ
 Virtual Light	3lĚ
 Virtually a Virgin	3ă
 Virtually Famous	3Sr
@@ -354,67 +356,67 @@ Virtually Heroes	3fĄċ
 Virtual Magic Kingdom	3gjĠ
 Virtual Murder	3Sr
 Virtual Nightmare	3f
-Virtual-O	3gj
-Virtual On: Cyber Troopers	3gjĜ
-Virtual Open Tennis	3gj
+Virtual-O	3gjƏ
+Virtual On: Cyber Troopers	3gjĜƏ
+Virtual Open Tennis	3gjƐ
 Virtual Pinball	3gjġ
-Virtual Pool	3gjĜ
-Virtual Pool 2	3gj
-Virtual Pool 3	3gjĜ
-Virtual Pool 4	3gją
-Virtual Pool 64	3gjġ
-Virtual Pool Hall	3gj
-Virtual Pool: Tournament Edition	3gj
-Virtual Pro Wrestling 2: Ōdō Keishō	3gjġ
-Virtual Pro Wrestling 64	3gjġ
-Virtual Railroad 2	3gj
+Virtual Pool	3gjĜƏƐ
+Virtual Pool 2	3gjƏ
+Virtual Pool 3	3gjĜƏƐ
+Virtual Pool 4	3gjąƏƐ
+Virtual Pool 64	3gjġƎƐ
+Virtual Pool Hall	3gjƏ
+Virtual Pool: Tournament Edition	3gjƏ
+Virtual Pro Wrestling 2: Ōdō Keishō	3gjġƎƐ
+Virtual Pro Wrestling 64	3gjġƎƐ
+Virtual Railroad 2	3gjƏ
 Virtual Reality, Volume 2	3gj
 Virtual Red	3M
 Virtual Regatta	3gj
 The Virtual Revolution	3Sr
 Virtual Revolution	3fsĄ
-Virtual Safari	3gj
-Virtual Sailor	3gj
+Virtual Safari	3gjƏ
+Virtual Sailor	3gjƏ
 Virtual-san Looking	3Sad
 Virtual Seduction	3f
 Virtual Sexuality	3fā
-Virtual Skipper	3gj
-Virtual Skipper 2	3gj
-Virtual Skipper 3	3gj
-Virtual Skipper 4	3gj
-Virtual Skipper 5	3gjĞ
-Virtual Skipper Online	3gj
+Virtual Skipper	3gjƏ
+Virtual Skipper 2	3gjƏ
+Virtual Skipper 3	3gjƏ
+Virtual Skipper 4	3gjƏ
+Virtual Skipper 5	3gjĞƏƐ
+Virtual Skipper Online	3gjƏ
 Virtual Snooker	3gj
-Virtual Soccer	3gjġ
+Virtual Soccer	3gjġƎƐ
 Virtual Taekwondo	3gj
-Virtual U	3gj
+Virtual U	3gjƏ
 Virtual Unrealities	3Ě
 Virtual Valerie 2	3gj
 Virtual Viking - The Ambush	3Ą
-Virtual Villagers 3: The Secret City	3gją
-Virtual Villagers: A New Home	3gją
+Virtual Villagers 3: The Secret City	3gjąƏ
+Virtual Villagers: A New Home	3gjąƎƏ
 Virtual Volleyball	3gj
 Virtual Weapon	3fsāĊċ
 Virtual World	3l
-Virtua NBA	3gj
-Virtua Pro Football	3gjĜ
-Virtua Quest	3gjĜĝĠ
-Virtua Racing	2gjĜĞġ
-Virtua Racing Deluxe	3gjĞ
+Virtua NBA	3gjƐ
+Virtua Pro Football	3gjĜƐ
+Virtua Quest	3gjĜĝĠƎ
+Virtua Racing	2gjĜĞġƐ
+Virtua Racing Deluxe	3gjĞƐ
 Virtua Striker	3gj
-Virtua Striker 2	3gj
-Virtua Striker 3	3gj
+Virtua Striker 2	3gjƐ
+Virtua Striker 3	3gjƎƐ
 Virtua Striker 4	3gj
-Virtua Tennis	3gj
-Virtua Tennis 2	3gjĜ
-Virtua Tennis 2009	3gjąĜ
-Virtua Tennis 3	3gjĜ
-Virtua Tennis 4	3gjĜ
-Virtua Tennis Challenge	3gją
+Virtua Tennis	3gjƎƏ
+Virtua Tennis 2	3gjĜƐ
+Virtua Tennis 2009	3gjąĜƎƏƐ
+Virtua Tennis 3	3gjĜƏƐ
+Virtua Tennis 4	3gjĜƎƏƐ
+Virtua Tennis Challenge	3gjąƐ
 Virtua Tennis: World Tour	3gjĜ
-VirtuaVerse	3gj
+VirtuaVerse	3gjƎƏ
 Virtù d'amore	3o
-Virtue	3f
+Virtue	3fƌ
 Virtue Is Its Own Reward	3f
 The Virtues	3Sr
 Virtues of Harmony	3Sr
@@ -430,19 +432,19 @@ The Virtuous Athenian Woman	3q
 The Virtuous Bigamist	3fĊ
 The Virtuous Burglar	3l
 A Virtuous Business	3Srĕ
-The Virtuous Husband	3fĎ
+The Virtuous Husband	3fĎƌ
 The Virtuous Island	3l
-Virtuous Liars	3f
-Virtuous Men	3f
-The Virtuous Model	3f
+Virtuous Liars	3fƌ
+Virtuous Men	3fƌ
+The Virtuous Model	3fƌ
 The Virtuous Queen of Han	3Sr
 The Virtuous Scoundrel	3f
-The Virtuous Sin	3f
+The Virtuous Sin	3fƌ
 The Virtuous Sinner	3fĊ
-Virtuous Sinners	3f
-The Virtuous Thief	3f
-A Virtuous Vamp	3f
-Virtuous Wives	3f
+Virtuous Sinners	3fƌ
+The Virtuous Thief	3fƌ
+A Virtuous Vamp	3fƌ
+Virtuous Wives	3fƌ
 A Virtuous Woman	3l
 Virtus	3M
 An virtus doceri possit	3l
@@ -472,9 +474,9 @@ Virus: It is Aware	3gjĆĜ
 A Virus Knows No Morals|Ein Virus kennt keine Moral	3fĀĊ
 Virus L.I.V. 3	3Ě
 O Vírus Mortal|Terminal Error	3fsăċđ
-A Virus Named TOM	3gjĜ
+A Virus Named TOM	3gjĜƏ
 Virus Shark	3f
-Virus: The Game	3gj
-Virus tropical	3f
+Virus: The Game	3gjƏ
+Virus tropical	3fƍ
 Virus Undead	3ftă
 Viruthan Shanku	3fĎ

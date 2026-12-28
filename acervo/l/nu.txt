@@ -15,9 +15,9 @@ Nubert	3M
 Nubi Island|Pulau Nubi|Nubi	3i
 Deserto da Núbia|Nubian Desert|Núbia|Nubian	1d
 SS Nubia|Nubia	3N
-HMS Nubian|Nubian	2N
 Mount Nubian|Nubian	3m
 SS Nubian|Nubian	3N
+HMS Nubian|Nubian	2N
 Monumentos Núbios de Abu Simbel a Filas|Nubian Monuments from Abu Simbel to Philae	3Bu
 Nubl	3ac
 Ñuble River|Ñuble	3r
@@ -69,8 +69,8 @@ Our Lady of Peace Cathedral, Baja California Sur|Catedral de Nuestra Señora de 
 Catedral de Nuestra Señora de la Pobreza|Nuestra Señora de la Pobreza	3Bg
 Nuestra Señora de la Santísima Trinidad	2N
 Nuestra Señora de las Maravillas	3N
-Nuestra Señora de las Mercedes	3N
 Cathedral of Mercedes|Catedral de Nuestra Señora de las Mercedes|Nuestra Señora de las Mercedes	3Bg
+Nuestra Señora de las Mercedes	3N
 Catedral de Nuestra Señora de las Mercedes, Caldas|Nuestra Señora de las Mercedes, Caldas	3g
 Catedral Nuestra Señora de las Nieves, Vélez|Nuestra Señora de las Nieves, Vélez	3g
 Mosteiro de Nossa Senhora da Soterraña|Nuestra Señora de la Soterraña	3Bg
@@ -219,8 +219,8 @@ Nuga Lake|Nuga	3L
 Nuga	3acř
 Nugaal	3r
 Nugaal University|Nugaal	3U
-Nuga Nuga National Park|Nuga Nuga	3BP
 Lake Nuga Nuga|Nuga Nuga	3L
+Nuga Nuga National Park|Nuga Nuga	3BP
 Nugas	3acŪ
 Nugent Island|Nugent	3i
 Nugent Castle|Nugent	3Bk
@@ -589,6 +589,7 @@ Nusatsum River|Nusatsum	3r
 Nusatupe	3i
 Nūsay	3acą
 Nusaybin	3ac
+Nusaybin Demirspor	3ǁ
 An Nuşayrāt	3ac
 Nus Castle	3Bk
 Nüschenstock	3m
@@ -605,8 +606,8 @@ Nushleyka	3r
 Nus Kelangs	3i
 Nus Kitals	3i
 Nus Lauts	3i
-Nusle Bridge|Nusle	3Bo
 SK Nusle|Nusle	3Ot
+Nusle Bridge|Nusle	3Bo
 Nus Lemtutus	3i
 Nus Mauporas	3i
 NUS Museum	3Bu

@@ -2,8 +2,8 @@ Bulabog Putian National Park|Bulabog Putian	3BP
 Bulacan	3acŪ
 Bulacan State University|Bulacan State	3U
 Bulacan State Agricultural University|Bulacan State Agricultural	3U
-Bulach	2cer
 FC Bülach|Bülach	3Ot
+Bulach	2cer
 Bulacia	3m
 Bulacnin	3acŪ
 Bulad	3acŪ
@@ -25,7 +25,7 @@ Bulan Island|Pulau Bulan|Bulan	3i
 Bulan	3acŪ
 Bulanash	3ceŲ
 Bulancak	3acƃ
-Bulancakspor	3t
+Bulancakspor	3tǁ
 Bulandet	3i
 Bulandet Chapel	3Bg
 Bulandshahr	3acĿ
@@ -70,6 +70,7 @@ Buldak	3r
 Buldak Ramen	2M
 Buldan	3acƃ
 Buldāna	3acĿ
+Buldan Belediyespor	3ǁ
 Ilha Buldir|Buldir Island|Buldir	2i
 Buldir Volcano|Buldir	3mv
 Buldon	3acŪ
@@ -103,7 +104,7 @@ Bulgheria	3m
 Bulging Lake|Bulging	3L
 Bulgisan	3m
 Bulgnéville	3ceĮ
-Bulgnéville Contrex Vittel FC|Bulgnéville Contrex Vittel	3Ot
+Bulgnéville Contrex Vittel FC|Bulgnéville Contrex Vittel	3Otǀ
 Bulgoksan	3m
 Bulgorello	3ceł
 Bulha River|Bulha	3R
@@ -131,12 +132,12 @@ Bulk Jupiter	3N
 Bulkley River|Bulkley	3r
 Bulkowo	3ceŬ
 Bulkur River|Bulkur	3r
+USS Bull|Bull	3N
 Ilha do Boi|Bull Island|Bull	3i
 Lake Bull|Bull	3L
 Bull Island|Bull	3i
 Bull Mountain|Bull	3m
 HMS Bull|Bull	3N
-USS Bull|Bull	3N
 Bull Museum|Bull	3u
 Bulla Island|Bulla	2i
 Bulla Bridge|Bulla	3o
@@ -181,8 +182,8 @@ Bullewijk	3r
 Bullewijkbrug	3o
 Bullewijkspoorbrug	3o
 Bullfighting Museum of Córdoba, Spain	3Bu
-HMS Bullfinch|Bullfinch	3N
 USS Bullfinch|Bullfinch	3N
+HMS Bullfinch|Bullfinch	3N
 USS Bullhead|Bullhead	3N
 Bullhead City	3cnƇ
 Bull Hill	3m
@@ -192,8 +193,8 @@ Bullivants Cascade	3C
 Bull Nunatak	3m
 USS LST-509|USS Bulloch County|LST-509|Bulloch County	3N
 Bulloch Hall	3u
-Mount Bullock|Bullock	3m
 USS Bullock|Bullock	3N
+Mount Bullock|Bullock	3m
 Bullock's	3M
 Bullock Texas State History Museum|Bullock Texas State History	3Bu
 Bulloo River|Bulloo	3r
@@ -271,7 +272,7 @@ Buluowan Bridge|Buluowan	3o
 Lake Bulusan|Bulusan	3L
 Bulusan	3acŪ
 Bulutlu	3acƃ
-Bulvarspor	3t
+Bulvarspor	3tǁ
 Bulverde	3cnƇƲ
 Bulverket	3Bk
 NDM Oiapoque|HMS Bulwark|Bulwark	3N

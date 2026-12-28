@@ -6,6 +6,7 @@ Mlađan Stevanović	3EF
 Mlađan Tudor	3EK
 Mlađa Veselinović	3a
 M. l'abbé de Tressan	3W
+Mlačnik	3ȇ
 Mlada Konstantinovna Finogenova	3p
 Mladan Jovanovic	3E
 Mladena Gavran	3a
@@ -17,8 +18,8 @@ Mladen Armus	3EK
 Mladen Banović	3c
 Mladen Baraković	3mĀ
 Mladen Barbarić	3Wa
-Mladen Bartolović	3CEF
-Mladen Bartulović	3CEF
+Mladen Bartolović	3CEFǯ
+Mladen Bartulović	3CEFǯ
 Mladen Bašić	3hmĨ
 Mladen Bestvina	3ct
 Mladen Bjažić	3W
@@ -39,7 +40,7 @@ Mladen Crnobrnja	3a
 Mladen Čučić	3EFg
 Mladen Cukon	3EF
 Mladen Čutura	3a
-Mladen Cvjetinović	3EF
+Mladen Cvjetinović	3EFǣ
 Mladen Dabanovič	3EFg
 Mladen Delić	3EFK
 Mladen Denev	3W
@@ -49,7 +50,7 @@ Mladen Djordjevic	3d
 Mladen Djuričić	3W
 Mladen Dodić	3CEF
 Mladen Dolar	3cfě
-Mladen Dražetin	3Wf
+Mladen Dražetin	3Wfǵ
 Mladen Drijenčić	3EK
 Mladen Drnasin	3E
 Mladen Dzhurov	3EF
@@ -65,7 +66,7 @@ Mladen Grujić	3E
 Mladen Gutesha	3hmĀē
 Mladen Horvat	3W
 Mladen Hren	3a
-Mladen Isaev	3W
+Mladen Isaev	3Wǵ
 Mladen Ivančić	3CEF
 Mladen Jagušt	3hm
 Mladen Jeličić-Troko	3a
@@ -77,13 +78,13 @@ Mladen Jovičić	3E
 Mladen Juran	3ad
 Mladen Jurčević	3EF
 Mladen Jurkas	2EFg
-Mladen Jutrić	3EF
+Mladen Jutrić	3EFǭ
 Mladen Kalpic	3f
 Mladenka Maleniča	3E
 Mladen Kapor	3EN
 Mladen Karaman	3cy
-Mladen Karoglan	3CEF
-Mladen Kašćelan	3CEF
+Mladen Karoglan	3CEFǮ
+Mladen Kašćelan	3CEFǯ
 Mladen Kašić	3EV
 Mladen Kauzlarić	3r
 Mladen Kerovec	3cy
@@ -93,13 +94,13 @@ Mladen Kljenak	3W
 Mladen Knežević	3a
 Mladen Kocić	3EF
 Mladenko Mišković	3E
-Mladen Koščak	3EF
+Mladen Koščak	3EFǭ
 Mladen Kovačevič	3EF
 Mladen Kovačić	3a
 Mladen Koynarov	3m
 Mladen Kranjc	3EF
 Mladen Križanović	3EF
-Mladen Krstajić	2CEF
+Mladen Krstajić	2CEFǭ
 Mladen Krstevski	3ad
 Mladen Kruljac	3ĝ
 Mladen Kutchev|Mladen Kuchev	3E
@@ -110,7 +111,7 @@ Mladen Kunstic	3s
 Mladen Kušec	3W
 Mladen Kvesić	3m
 Mladen Lambulić	3CEF
-Mladen Lazarević	3EF
+Mladen Lazarević	3EFǭ
 Mladen Leček	3EĬ
 Mladen Leskovac	3W
 Mladen Ličina	3EF
@@ -141,7 +142,7 @@ Mladen Mitar	3p
 Mladen Mitić	3mu
 Mladen Mitrović	3EF
 Mladen Mladenov	3Ea
-Mladen Mladenović	2CEF
+Mladen Mladenović	2CEFǯ
 Mladen M. Stanković	3W
 Mladen Munjaković	3EF
 Mladen Muše	3EX
@@ -150,6 +151,7 @@ Mladen Nelević	3a
 Mladen Ninić	3ES
 Mladen Oljacha	3W
 Mladen Đorđević	3EK
+Mladenov	3ȇ
 Mladen Paić	3c
 Mladen Palac	3EX
 Mladen Panchev	3r
@@ -157,7 +159,7 @@ Mladen Pantić	3EK
 Mladen Pavičić	3mu
 Mladen Pavlović	3EK
 Mladen Pelaić	3EF
-Mladen Petrić	2EF
+Mladen Petrić	2EFǮ
 Mladen Plakalović	3E
 Mladen Popović	3EFW
 Mladen Posavec	3CEF
@@ -166,7 +168,7 @@ Mladen Pralija	3CEFg
 Mladen Prskalo	3E
 Mladen Radkov	3EF
 Mladen Rakčević	3E
-Mladen Ramljak	3EF
+Mladen Ramljak	3EFǭ
 Mladen Raukar	3mĨ
 Mladen Ristic	3EF
 Mladen Romić	3EF
@@ -204,7 +206,7 @@ Mladen Tutavac	3hm
 Mladen Urem	3W
 Mladen Varaga	3EK
 Mladen Vasary	3a
-Mladen Vasilev	3EF
+Mladen Vasilev	3EFǮ
 Mladen Velimirović	3d
 Mladen Veselinović	3EF
 Mladen Vesković	3W
@@ -224,17 +226,19 @@ Mladen Wacha	3CEF
 Mladen Zeljković	3EF
 Mladen Žganjer	3EFg
 Mladen Živković	3EFg
-Mladen Žižović	3CEF
+Mladen Žižović	3CEFǯ
 Mladen Ž. Radojković	3W
 Mladen Zrilic	3EV
 Mladi Dolenjci	3m
 Mladi levi	36mĀ
+Mladin	3ȇ
 Mladomir Puriša Đorđević	3Wd
 Mladost Pesem Prijateljstvo	3m
 Mlađen Šljivančanin	3EK
 Məlahət Əhmədova	3a
 Məlahət Qurbanova	3cl
 Mlaka Maliro	3m
+Mlakar	3ȇ
 M Lamar	3m
 M. la Mine	3W
 Mlamuli Msibi	3EF
@@ -250,17 +254,21 @@ M. L. Brackett	3EĪ
 ML Buch	3mu
 M. L. Buchman	3W
 M.L. Cambridge	3cy
-M.L. Carr	3EK
+M.L. Carr	3EKǡ
 M. L. Carter	1EĪ
 M.L. Chye	3cly
 M. (Antoine Blanc) Leblanc	3W
-Mle Collins	3EF
+Mle Collins	3EFǪ
+Mleczko	3ȇ
 M. le Dours	3cy
 MLee	3m
 M. Leelavathy	3W
 M. Lee Pelton	3W
 M. Leinig	3cy
+Mlejnik	3ȇ
 Mleko	3m
+Mlekuš	3ȇ
+Mlekuž	3ȇ
 M. L. Emmett	3W
 Malachi Leo Elliott|M. Leo Elliott	3r
 M. Levent Artüz	3cy
@@ -275,19 +283,22 @@ Məlikballı Qurban	3Wm
 Məlik-Baxış Babayev	3c
 Məlik Dadaşov|Melik Dadashev	3a
 M Lin	1W
+Mlinar	3ȇ
+Mlinarič	3ȇ
 Max Lincoln Schuster|M. Lincoln Schuster	3Ğ
 Mlindo the Vocalist	3mĒ
+Mlinšek	3ȇ
 M. Lisa Manning	3cl
 M'lissa	3m
 M'liss McClure	3a
 M'lita Dolores	3a
 M. L. Jaisimha	3E
 M.L. Johnson	3EĪ
-Milk|M!LK	2Emđ
+Milk|M!LK	2EmđǴ
 Mələk Abbaszadə	3a
 M. L. Kaplan	3W
 M.L. Kulkarni	3Ĕ
-Mllat Mohammed	3W
+Mllat Mohammed	3Wǵ
 Mlle Augusta	3n
 Mlle Beaupré	3a
 Mlle Bocquet	3m
@@ -322,9 +333,9 @@ M. L. Nevakhovich	3p
 M. Lodema	3cy
 Młody M	3m
 Mlodyskiny	3Wm
-Mlondi Dlamini	3EF
+Mlondi Dlamini	3EFǪ
 Mlondi Mbanjwa	3EF
-Mlondi Mdluli	3EFg
+Mlondi Mdluli	3EFgǪ
 Mlondi Mveli Mdluli	3ě
 M. Lorie	3W
 M. Lothaire	3W
@@ -345,13 +356,20 @@ Mluleki Nobanda	3E
 M'Lumbo	3m
 Mlungisi Bali	3E
 Mlungisi Dlamini	3EU
-Mlungisi Gumbi|Mlungisi Mdluli	3EF
-Mlungisi Mbunjana	3EF
+Mlungisi Gumbi|Mlungisi Mdluli	3EFǪ
+Mlungisi Mbunjana	3EFǪ
 Mlungisi Ngece	3E
-Mlungisi Ngubane	3CEF
+Mlungisi Ngubane	3CEFǪ
 M. L. Vasanthakumari	3am
 M. L. Wood	1Wm
 Mlxg	3į
+Mlynář	3ȇ
+Młynarczyk	3ȇ
+Mlynárik	3ȇ
+Młynarski	3ȇ
 Młynarski Plays Młynarski	3Ā
+Młynarz	3ȇ
+Młyńczak	3ȇ
+Młynek	3ȇ
 M. Lynne Cooper	3ě
 M. Lynne Markus	3ě

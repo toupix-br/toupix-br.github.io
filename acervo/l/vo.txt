@@ -102,7 +102,7 @@ Voetangelbrug	3o
 Voetbal Vereniging Ajax|V.V. Ajax	3t
 Voetbal Vereniging Cicerone|VV Cicerone	3t
 Voetbal Vereniging Ons Genoegen	3t
-Voetbal Vereniging Sint Bavo|VVSB	3Ot
+Voetbal Vereniging Sint Bavo|VVSB	3Otǁ
 Voetin	3ceŰ
 Vœuil-et-Giget	3ceĮ
 Voezyorka	3r
@@ -405,7 +405,7 @@ Voldor	3r
 Volduzh	3r
 Volefossen	3BC
 Volegovka	3r
-FC Volendam|Volendam	2O
+FC Volendam|Volendam	2Oǁ
 Volendam	3Nceţ
 SS Volendam|Volendam	3N
 Volendammerwegbrug	3o
@@ -640,14 +640,14 @@ Voltago Agordino	3ceł
 Volta Mantovana	3ceł
 Voltana	3ceł
 Rio Volta Negro|Black Volta|Volta Negro	2r
-Volta Redonda Futebol Clube	2bt
+Volta Redonda Futebol Clube	2btǃ
 Volta Regional Museum|Volta Regional	3Bu
 Rio Volta Vermelho|Red Volta|Volta Vermelho	2r
 Volterra	3ceł
 Volterraio Fortress	3Bu
 Voltido	3ceł
 Voltigeur	3N
-Voltigeurs de Châteaubriant	3Ot
+Voltigeurs de Châteaubriant	3Otǀ
 Voltlage	3ceĤ
 Voltoya River|Voltoya	3r
 Volturara Appula	3ceł
@@ -786,7 +786,7 @@ Voorhout	3ceţ
 Voorne	3i
 Voorne-Putten	3i
 Voorschoten	3ceţ
-Voorschoten '97	3Ot
+Voorschoten '97	3Otǁ
 Voorst	3ceţ
 Voorthuizen	3ceţ
 Voorwaartsveld	3E
@@ -1018,7 +1018,7 @@ Vorwärts Kamenz	3t
 Vorwärts Leipzig	3t
 Vorwärts-Rasensport Gleiwitz	3t
 SK Vorwärts Steyr|Vorwärts Steyr	2Ot
-SC Vorwärts-Wacker 04|Vorwärts-Wacker 04	3Ot
+SC Vorwärts-Wacker 04|Vorwärts-Wacker 04	3Otǀ
 Vorwerk	3ceĤ
 Vorya	2r
 Voryakhulyum	3r
@@ -1125,6 +1125,7 @@ Votlepyugan	3r
 Votmayugan	3r
 Votna	3L
 Votomy	3r
+Votoraty Futebol Clube	3ǃ
 Votpa	3r
 Votrosa	3r
 Votrya	3r

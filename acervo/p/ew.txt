@@ -28,7 +28,7 @@ Ewa Beyer-Formela	3s
 Ewa Biała	3a
 Ewa Białkowska	3E
 Ewa Białołęcka	3W
-Ewa Białous-Drescherowa	3Wcl
+Ewa Białous-Drescherowa	3Wclǵ
 Ewa Biegas	3Om
 Ewa Bieńkowska	3W
 Ewa Bińczyk	3f
@@ -41,6 +41,7 @@ Ewa Borowik	3a
 Ewa Borys	3EK
 Ewa Borzęcka	3d
 Ewa Boura	3W
+Ewa Bożena Mielnicka	3Ǵ
 Ewa Brodnicka	3EU
 Ewa Brodzka	3d
 Ewa Brych-Pająk	3Eī
@@ -72,7 +73,7 @@ Ewa Czuchry	3cl
 Ewa Czuwaj-Sułkowska	3EK
 Ewa Dabrowska	3aps
 Ewa Dąbrowska-Orzelska	3W
-Ewa Da Cruz	3a
+Ewa Da Cruz	3aǴǷ
 Ewa Dałkowska	3a
 Ewa Damek	3clt
 Ewa Damięcka	3E
@@ -98,7 +99,7 @@ Ewa Engström	3mĨ
 Ewa Ewart	3d
 Ewa Fabiańska-Jelińska	3m
 Ewa Falkowska	3cl
-Ewa Farna	2aĒķ
+Ewa Farna	2aĒķǴ
 Ewa Faryaszewska	3p
 Ewa Felińska	3W
 Ewa Ferenc	3W
@@ -144,6 +145,7 @@ Ewa Jaczynska	3p
 Ewa Jadwiga Olempska-Roniewicz	3cly
 Ewa Jagiełło-Wójtowicz	3cy
 Ewa Jagielska	3Eī
+Ewa Jakubiec	3Ǵ
 Ewa Jakubowicz	3a
 Ewa Janicka	3a
 Ewa Jansson	3E
@@ -169,7 +171,7 @@ Ewa K. Czaczkowska	3Wě
 Ewa Kiedrowska	3E
 Ewa Kierska	3p
 Ewa Kita	3cl
-Ewa Klajman-Gomolińska	3W
+Ewa Klajman-Gomolińska	3Wǵ
 Ewa Klekot	3cě
 Ewa Kłobukowska	2Eī
 Ewa Kłodzińska	3cl
@@ -183,7 +185,7 @@ Ewa Konieczna Pilachowska	3p
 Ewa Konieczny	3E
 Ewa Konopacka	3p
 Ewa Konstancja Bułhak	3a
-Ewa Kopacz	2Ĕ
+Ewa Kopacz	2ĔǺ
 Ewa Kosmol	3E
 Ewa Kowalczyk	3E
 Ewa Kowalkowska	3EV
@@ -194,7 +196,7 @@ Ewa Krakowska	3p
 Ewa Krasnodębska	3a
 Ewa Krogulec	3cl
 Ewa Kruk	3d
-Ewa Kryńska	3E
+Ewa Kryńska	3EǴ
 Ewa Krzemińska	3cy
 Ewa Krzyżanowska-Walaszczyk	3r
 Ewa Krzyżewska	3a
@@ -209,7 +211,7 @@ Ewa Kupiec	3mĨ
 Ewa Kurek	3cyě
 Ewa Kuryło	3a
 Ewa Kuryłowicz	3r
-Ewa Kuryluk	3Wp
+Ewa Kuryluk	3Wpǵ
 Ewa Kuty	3E
 Ewa Kutynia	3a
 Ewa Kuźmińska	3EV
@@ -220,6 +222,7 @@ Ewa Lachowicz	3a
 Ewa Larsson	3e
 Ewa Larysa Krause	3E
 Ewa Lassek	3a
+Ewald	3Ȃȏ
 Ewald A. Favret	3cy
 Ewald Altenhofer	3cy
 Ewald André Dupont	3d
@@ -237,7 +240,7 @@ Ewald Berger	3r
 Ewald Blankenburg	3p
 Ewald Blasius	3c
 Ewald Boecker|Ewald Böcker	3W
-Ewald Bockermann	3EF
+Ewald Bockermann	3EFǣ
 Ewald Bohm	3ě
 Ewald Bonzet	3Eī
 Ewald Bosse	3ě
@@ -247,10 +250,10 @@ Ewald Breßlein	3E
 Ewald Brütsch	3EĬ
 Ewald Büngener	3s
 Ewald Burger	3ct
-Ewald Cebula	3CEF
+Ewald Cebula	3CEFǮ
 Ewald Cheung	3m
 Ewald Christian Victorin Dietrich	3WĔ
-Ewald Christian von Kleist	2W
+Ewald Christian von Kleist	2Wǵ
 Ewald Christophers	3W
 Ewald Dahlskog	3p
 Ewald Danel	3hm
@@ -260,13 +263,13 @@ Ewald Dera	3EF
 Ewald Deul	3p
 Ewald Dost	3r
 Ewald Dülberg	3p
-Ewald Dytko	3CEF
+Ewald Dytko	3CEFǯ
 Ewald Eberle	3E
 Ewald Engelen	3ě
 Ewald Epe	3W
 Ewald Felber	3m
 Ewald Fettweis	3ct
-Ewald Follmann	3EF
+Ewald Follmann	3EFǣ
 Ewald Frank	3EF
 Ewald Frie	3ě
 Ewald Friedrich von Hertzberg	3ě
@@ -287,18 +290,18 @@ Ewald Grobecker	3a
 Ewald Grothe	3ě
 Ewald Gutberlet	3E
 Ewald Haasenritter	3p
-Ewald Hammes	3EF
+Ewald Hammes	3EFǣ
 Ewald Hanstein	3W
 Ewald Hasler	3EĬ
 Ewald Hecker	3Ĕě
 Ewald Heinrich Rübsaamen	3cy
-Ewald-Heinrich von Kleist-Schmenzin	2W
+Ewald-Heinrich von Kleist-Schmenzin	2Wǽ
 Ewald Henn	3r
 Ewald Hering	2cyĔ
 Ewald Hess	3p
 Ewald Hesse	3hmĨ
 Ewald Hillermann	3W
-Ewald Höning	3EF
+Ewald Höning	3EFǣ
 Ewald Humenberger	3E
 Ewald Huth	3m
 Ewald Ivanschitz	3m
@@ -317,15 +320,15 @@ Ewald Kist	3E
 Ewald Kluge	3EP
 Ewald Kooiman	3m
 Ewald Körner	3hm
-Ewald Koster	3EF
+Ewald Koster	3EFǩ
 Ewald Krolis	3m
-Ewald Lachmann	3EF
+Ewald Lachmann	3EFǣ
 Ewald Langer	3cy
 Ewald Lassen	3m
 Ewald le blanc et Ewald le noir	3ė
-Ewald Leeker	3EF
+Ewald Leeker	3EFǣ
 Ewald Liedecke	3r
-Ewald Lienen	3CEF
+Ewald Lienen	3CEFǣǮ
 Ewald Liska	3c
 Ewald Mataré	3ps
 Ewald Meltzer	3Ĕ
@@ -340,7 +343,7 @@ Ewald Nienhaus	3EF
 Ewald Nowotny	3ě
 Ewald Oberleitner	3mĀĩ
 Ewaldo Germano Joaquim Willerding	3ĳ
-Ewald Osers	3W
+Ewald Osers	3Wǵ
 Ewald O. Stiehm	3EĪ
 Ewald Palmetshofer	3W
 Ewald Persson	3E
@@ -362,12 +365,12 @@ Ewald Rüb	3W
 Ewald Rudolf Stier|Rudolf Ewald Stier	3Wm
 Ewald Rumpf	3psě
 Ewald Schäfer	3Wm
-Ewald Schäffner	3EF
+Ewald Schäffner	3EFǣ
 Ewald Schauer	3E
 Ewald Schild	3cy
 Ewald Schindler	3a
 Ewald Schmahl	3s
-Ewald Schmid	3CEF
+Ewald Schmid	3CEFǣ
 Ewald Schnaare	3r
 Ewald Schneidewind	3EP
 Ewald Schönberg	3p
@@ -399,6 +402,7 @@ Ewald Volhard	3f
 Ewald von Demandowsky	3Wa
 Ewald von Frisch	3W
 Ewald von Kleist	3ĝ
+Paul Ludwig Ewald von Kleist|Ewald von Kleist	2ǽ
 Ewald von Lochow	3ĝ
 Ewald von Massow	3ĝ
 E. von Wald-Zedtwitz|Ewald von Zedtwitz	3W
@@ -421,13 +425,13 @@ Ewald Wurzinger	3WĴ
 Ewald Wüst	3cy
 Ewald Zirbisegger	3E
 Ewa Lejczak	3a
-Ewa Lemańska	3a
+Ewa Lemańska	3aǴ
 Ewa Leśniak	3a
 Ewa Lewandowska-Pomes	3ES
 Ewa Lewańska	3p
 Ewa Ligocka	3clt
 Ewa Lipińska-Leder	3cy
-Ewa Lipska	2Wp
+Ewa Lipska	2Wpǵ
 Ewal Ismail	3m
 Ewa Ljungdahl	3Wc
 Ewa Łokuciejewska	3Wp
@@ -454,7 +458,7 @@ Ewa Marcinkowska-Schmidt	3W
 Ewa Marcinowska-Suchowierska	3Ĕ
 EwaMaria Björkström	3am
 Ewa Maria Hesse	3a
-Ewa Maria Morelle	3a
+Ewa Maria Morelle	3aǴ
 Ewa Maria Ostrowska	3W
 Ewa Maria Slaska	3W
 Ewa Maria Wagner	3Wm
@@ -496,7 +500,7 @@ Ewan Davies	3E
 Ewan Dobson	3mu
 Ewan Douglas	3EĔ
 Ewan Dowes	3E
-Ewandro Felipe de Lima Costa|Ewandro Costa	3BEĢ
+Ewandro Felipe de Lima Costa|Ewandro Costa	3BEĢǟǮ
 Ewandro Stenzowski	3Om
 Ewa Nekanda-Trepka	3r
 Ewan Fenton	3EF
@@ -505,12 +509,13 @@ R. Ewan Fordyce|Ewan Fordyce	3cy
 Ewan Geddes	3p
 Ewan Gorman	3d
 Ewan Grandison	3EF
-Ewan Hatfout	3EF
+Ewan Hatfout	3EFǢǪ
 Ewan Henderson	3EF
 Ewan Ho	3m
 Ewan Hooper	3a
 Ewan Horrocks	3a
 Ewan Irwin	3E
+Éwanjé-Épée	3Ȇ
 Ewan Johnson	3E
 Ewan Kervadec	3E
 Ewan MacColl	2Wam
@@ -545,7 +550,7 @@ Ewan Stafford Page	3c
 Ewan Stewart	3a
 Ewan Svensson	3muĀ
 Ewan Thompson	3E
-Ewan Urain	3EF
+Ewan Urain	3EFǦ
 Ewan Wilson	3EF
 Ewa Obłąk	3cy
 Ewa Ochocka	3Eī
@@ -558,14 +563,14 @@ Ewa Orłowska	3cflt
 Ewa Ośniecka-Tamecka	3ě
 Ewa Ostrowska	3ě
 Ewa Pachońska	3a
-Ewa Pacuła	3a
+Ewa Pacuła	3aǴ
 Ewa Paczoska	3Wm
-Ewa Pajor	2EF
+Ewa Pajor	2EFǮ
 Ewa Palies	3E
 Ewa Pałuska	3a
 Ewa Panas	3m
 Ewa Panejko-Pankiewicz	3E
-Ewa Partum	3Wd
+Ewa Partum	3Wdǵ
 Ewa Pawlikowska	3E
 Ewa Pełka|Ewa Pełka-Wierzbicka	3p
 Ewa Petelska	3d
@@ -582,7 +587,7 @@ Ewa Plonka	3Om
 Ewa Ploszaj	3E
 Ewa Pobłocka	3mĨ
 Ewa Podleś	3Om
-Ewa Pohoska	3W
+Ewa Pohoska	3Wǵ
 Ewa Pokas	3Wa
 Ewa Pokorska-Ożóg	3r
 Ewa Polinska-Mackiewicz	3W
@@ -652,7 +657,7 @@ Ewa Śliwińska	3EV
 Ewa Smolińska	3a
 Ewa Smuk Stratenwerth	3cy
 Ewa Śnieżanka	3m
-Ewa Sonnenberg	3W
+Ewa Sonnenberg	3Wǵ
 Ewa Sonnet	3m
 Ewa Sowa	3f
 Ewa Sowińska	3Ĕ
@@ -680,7 +685,7 @@ Ewa Szawłowska	3a
 Ewa Szawul	3W
 Ewa Szczepańska-Sadowska	3Ĕ
 Ewa Szeląg	3E
-Ewa Szelburg-Zarembina	3WĴ
+Ewa Szelburg-Zarembina	3WĴǵ
 Ewa Szumańska	3Wa
 Ewa Szuszkiewicz	3cl
 Ewa Szydłowska	3Eī
@@ -695,6 +700,7 @@ Ewa Trafna	3ps
 Ewa Trawicka	3c
 Ewa Trzebińska	3E
 Ewa Tyc-Karpińska	3s
+Ewa Tylecka	3Ǵ
 Ewa Wałecka	3m
 Ewa Wanda Cybulska	3ckl
 Ewa Wasielewska	3EK
@@ -710,6 +716,7 @@ Ewa Wilhelmsson	3ad
 Ewa Wipszycka	3ě
 Ewa Wiśnierska	3E
 Ewa Wiśniewska	3a
+Ewa Witkowska	3Ǵ
 Ewa Wójciak	3a
 Ewa Wojtaszek	3E
 Ewa Wolizer|Eva Volitser	3a
@@ -738,14 +745,16 @@ Ewa Żukowska	3a
 Ewa Żygulska	3ps
 Ewa Żyła	3EFj
 Ewa Zytkiewicz	3a
+Ewbank	3Ȅ
 E. W. Barnes	3W
 E. W. Bastard	3E
 E. W. Blomfield	3p
 E. W. Cocks	3p
 Ewdoksia Papuci-Władyka	3c
+Ewe	3Ȃ
 E. Weitz|Edmund Weitz	3ct
 Ewelina Babiarz	3a
-Ewelina Barej	3E
+Ewelina Barej	3EǴ
 Ewelina Basińska	3E
 Ewelina Benbenek	3W
 Ewelina Boesche-Kopczyńska	3hm
@@ -762,7 +771,7 @@ Ewelina Hańska	3W
 Ewelina Jackowska	3EK
 Ewelina Janicka	3EV
 Ewelina Januszewska	3EX
-Ewelina Kamczyk	3EFj
+Ewelina Kamczyk	3EFjǯ
 Ewelina Karczewska	3m
 Ewelina Klocek	3E
 Ewelina Knapska	3cy
@@ -770,7 +779,7 @@ Ewelina Kobryn	3EK
 Ewelina Krzywicka	3EV
 Ewelina Leonarda Pierzyńska-Jelska	3p
 Ewelina Lisowska	3WamĒ
-Ewelina Lukaszewska	3ad
+Ewelina Lukaszewska	3adǴ
 Ewelina Marciniak	3m
 Ewelina Marcisz	3E
 Ewelina Mikołajewska	3EV
@@ -801,6 +810,7 @@ Ewelina Werowska	3a
 Ewelina Wojnarowska	3E
 Ewelina Woźniak	3E
 Ewelina Zatorska	3clt
+Ewell	3Ȅ
 Ewell Blackwell	3EĮ
 Ewell Thomas	3EĮ
 E. W. Emo	3d
@@ -816,14 +826,15 @@ Ewen Foussadier	3E
 Ewen Glass	3W
 Ewen Green	3EX
 Ewen Henderson	3mpsķ
-Ewen Jaouen	3EFg
+Ewen Jaouen	3EFgǢ
 Ewen Kenneth Cameron	3cy
 Ewen Leslie	3a
 Ewen MacEachen	3W
 Ewen MacIntosh	3a
-Ewen MacLachlan	3W
+Ewen MacLachlan	3Wǵ
 Ewen Maclean|Sir Ewen John Maclean	3Ĕ
 Ewen McKenzie	3E
+Ewens	3Ȃ
 Ewen Solon	3a
 Ewen Thompson	3E
 Ewen Vernal	3m
@@ -833,21 +844,25 @@ Ewert Friis|Ewerdt Friis	3s
 Ewerdt Hilgemann	3ps
 Ewerdt Wildtfang	3p
 E. Werner	1W
+Ewers	3Ȃ
 Ewerson Batata	3EF
+Ewers-Wunderwald	3Ȃ
+Ewert	3Ȃ
 Ewert Åberg|A.Ewart Åberg	3cy
 Ewert Amnefors	3W
 Ewert and the Two Dragons	2m
 Ewert Breman	3cy
 Ewert Ellman	3a
-Ewerthon Henrique de Souza	2Ġġ
+Ewerthon Henrique de Souza|Ewerthon	2ĠġǜǮ
 Ewert Janssen	3r
 Ewert Linder	3cy
 Ewert Ljusberg	3m
 Ewerton	3F
+Ewerton da Silva Pereira	3Ǟǯ
 Ewerton de Castro	3dı
-Ewerton José Almeida Santos	3BE
-Ewerton Paixao da Silva	3BE
-Ewerton Páscoa	3ģ
+Ewerton José Almeida Santos	3BEǞǟǭ
+Ewerton Paixao da Silva	3BEǮ
+Ewerton Páscoa	3ģǟ
 Ewerton Teixeira	3MU
 Ewert Saarnio	3s
 Ewert Sjunnesson	3E
@@ -872,7 +887,7 @@ E. Willaert	3cy
 E. William Brayley	3p
 E. William Martin	1r
 Elijah Wilson Lyon|E. Wilson Lyon	3ě
-Ewine van Dishoeck	2cl
+Ewine van Dishoeck	2clǽ
 Ewing Buchan	3W
 Ewing Miles Brown	3ad
 Ewing Mitchell	3am
@@ -890,6 +905,7 @@ E. W. Middlemast	3ct
 Ewmorfia Baurda	3Eī
 Ewn Garabandal	3W
 Ewon Arayi	3EK
+Ewoud	3ȏ
 Ewoud de Kat	3p
 Ewoud Gommans	3EV
 Ewoud Hidde Bon	3Wc
@@ -900,10 +916,11 @@ Ewoud Pletinckx	3EF
 Ewoud Sanders	3W
 Ewoud van Everdingen	3c
 Ewoud Vromant	3EĬ
+Ewout	3ȏ
 Ewout Denys	3EF
 Ewout Eggink	3Wad
 Ewout Genemans	3am
-Ewout Gouw	3EF
+Ewout Gouw	3EFǩ
 Ewout Holst	3EN
 Ewout Irrgang	3ě
 Ewout Oostwouder	3E

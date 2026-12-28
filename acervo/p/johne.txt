@@ -1,9 +1,9 @@
 John Eachard	3W
 John Eacott	3m
 John Eadie	3EW
-John Eadon	3EFg
+John Eadon	3EFgǚ
 John Eager	3m
-John Eagles	3Wp
+John Eagles	3Wpǵ
 John Eagleton	3ET
 John Eales	3E
 John Eames	3W
@@ -19,13 +19,13 @@ John Earl Haynes	3ě
 John Earl Jelks	3a
 Earl Medina|John Earl Medina	3EK
 John Earls	3Wcě
-John Early	3ad
+John Early	3adǳ
 John Earman	3f
 John E. Arnold	1ě
 John Earnshaw	3Wě
-John Earp	3EF
+John Earp	3EFǏ
 John Earsden	3m
-John Easdale	3CEFm
+John Easdale	3CEFmǐ
 John Eason	3EĪ
 John Easter	3E
 John Easterlin	3Om
@@ -52,7 +52,7 @@ John Ebersole	3EĪ
 John Eberson	3r
 John Ebin	3m
 John E. Björling	3a
-John Blaha|John E. Blaha	2ĕ
+John Blaha|John E. Blaha	2ĕǽ
 John E. Blakeley	3d
 John Ebling	3cy
 John Ebnezar	3W
@@ -66,11 +66,11 @@ John E. Burch	3ad
 John E. Cadle	3cy
 John E. C. Appleton	3a
 John Edward Casida|John E. Casida	3cy
-John Eccles|John Carew Eccles	2cfmyĔ
+John Eccles|John Carew Eccles	2cfmyĔǽ
 John Ecclin	3m
 John E. Chainey	3cy
 John Echols	3ĝ
-John Ecker	3EFK
+John Ecker	3EFKǣǬ
 John Eckert	3m
 John Eckhardt	3m
 John Eckman	3EĪ
@@ -92,8 +92,8 @@ John Edelman	3EĮ
 John Eden	3Eī
 John E. Dennis	1ct
 John Edensor Heathcote	3c
-John Edensor Littlewood	2ct
-John Edgar	1EFcsĔ
+John Edensor Littlewood	2ctǽ
+John Edgar	1EFcsĔǖ
 John Edgar Ainsworth	3c
 John Edgar Barthel	3r
 John Edgar Browning	3W
@@ -103,6 +103,7 @@ John Edgar Courtney	3cy
 John Edgar Fitch	3cy
 John Edgar Gould	3Wm
 John Edgar Gregan	3r
+John Edgar Hoover|J. Edgar Hoover	1ǽ
 J. Edgar Mitchell|John Edgar Mitchell	1p
 John Edgar Platt|John Platt	3p
 John Edgar Wideman	3EKW
@@ -110,14 +111,14 @@ John Edgar Williams	1p
 John Edgerley	3cy
 John Edgerton	3EĪ
 John Edgington	3E
-John Edison García	3EF
-John Édison Hernández	3EF
+John Edison García	3EFǫ
+John Édison Hernández	3EFǫ
 John Édison Rodríguez	3E
 John Edmark	3cst
 John Edmeads	3E
 John Edmond	3m
 John Edmond Cluysenaar|John Cluysenaar	3ps
-John Edmond Owens|John E. Owens	3a
+John Edmond Owens|John E. Owens	3aǳ
 John Edmondson	3EFm
 John Edmund	1a
 John Edmund Barss	3W
@@ -163,7 +164,7 @@ John Edward Harriott	3Q
 John Edward Harris	1cy
 John Edward Hasse	3mĨ
 John Edward Haynes	3W
-John Edward Hernández	1EF
+John Edward Hernández	1EFǫ
 John Edward Heys	3ad
 John Edward Hollen	3p
 John Hopcroft|John Edward Hopcroft	2c
@@ -191,12 +192,12 @@ John Edwards Caldwell	3W
 John Edwards Griffith	3cy
 John Edwards Hill	1cy
 John Edwards Holbrook	3cyĔ
-John Edward Smith	1CEF
+John Edward Smith	1CEFǞ
 John Edward Sowerby	3cy
 John Edward Thompson	1p
 John Edward Walker	1p
 John Edward Watson	1r
-John Edward Williams	1W
+John Edward Williams	1Wǵ
 John Edwin	1a
 John Edwin Bakeless	3W
 John Edwin Black	1E
@@ -228,7 +229,7 @@ John E. Franz	1c
 John E. Freund|John Ernst Freund	3ct
 John E. Fryer	3Ĕě
 John E. Gallagher	3d
-John Egan	2EFKm
+John Egan	2EFKmǭ
 John Egan Moulton	3Ĕ
 John Egbunu	3EK
 John Ege	3Wa
@@ -280,7 +281,7 @@ John Ekman	3ad
 John E. Kutzbach	3c
 John E. Laird	3c
 John Eland	3c
-John Elcaman	3EF
+John Elcaman	3EFǢ
 John Elder	2Ec
 John Elderfield	3ě
 John Elder Moultray	3p
@@ -319,7 +320,7 @@ John Ellerton Stocks	3cyĔ
 John Llewelyn|John E. Llewelyn	3Wf
 John Elley	3ĝ
 John Ellicott	3Wc
-John Ellinger	3CEF
+John Ellinger	3CEFǬ
 John Ellingham Brooks	3mĨ
 John Elliot	2WcmĔ
 John Elliot Cuthill	3E
@@ -330,7 +331,7 @@ John Elliott Cowdin	3E
 John Elliott Curran	3W
 John Elliott Nafe	3c
 John Elliott Woolford	3p
-John Ellis	1ENcmuyĀĔĭĮ
+John Ellis	1ENcmuyĀĔĭĮǽ
 John Ellis Hamer Martin	3cy
 John Ellis Hare	3ě
 John Ellis Jelbart	3c
@@ -354,7 +355,7 @@ John Elskamp	3W
 John Elsom	3EF
 John Elson Mkangala	3EU
 John Elsum	3W
-John Elsworthy	3CEF
+John Elsworthy	3CEFǯ
 John Elton	3Q
 John Elward	3E
 John Elway	2EĮ
@@ -373,14 +374,14 @@ John Emburey	3E
 John E. McCosker	3cy
 John E. McMahon	3ĝ
 John McMurry|John E. McMurry	3c
-John Emerson	3Wad
-John Emery	2Eac
+John Emerson	3WadǶ
+John Emery	2EacǶ
 John Emery Jr.	3EĪ
 John & Emery McClung	3m
 John Emery Murdoch|John E. Murdoch	3ě
 John Emes	3p
 John Emil Augustine	3Wm
-John Nelson|John Emilie Nelson|John C. Nelson	1EFNchmyĔĭĮ
+John Nelson|John Emilie Nelson|John C. Nelson	1EFNchmyĔĭĮǬ
 John Emil Liljeblad	3cy
 John Emin	3E
 John Thompson Emlen|John Emlen	3cy
@@ -396,12 +397,13 @@ John Emsley	3Wc
 John E. Mullet	3cy
 Johne Murphy	3E
 John Emyr	3W
+Johnen	3Ȃ
 John E. Naus	3f
 John Enderby	3c
 John Endler	3cy
 John Ene	3CEF
 John Enemark	3c
-John Ene Okon	3EF
+John Ene Okon	3EFǪǯ
 John Engberg	3EFK
 John Engel	3E
 John Engelberg	3p
@@ -419,7 +421,7 @@ John Engman	3W
 John E. Nitchie	3r
 John Enninger	3m
 John Ennis	2EWapĮ
-John Enos III	3a
+John Enos III	3aǴ
 John Entenza	3r
 John Entick	3ě
 John Entrican	3E
@@ -432,9 +434,9 @@ John Epper	3a
 John Epperson	3WamĨ
 John Epping	3E
 John Epps	3Ĕ
-Johner	3m
+Johner	3mȂ
 John Eric	1Rm
-John Eric Banck	3W
+John Eric Banck	3Wǵ
 John Eric Burrows	3cy
 John Eric Erichsen	3Ĕ
 John Eric Gethyn-Jones	3W
@@ -450,7 +452,7 @@ John Ericksen	3E
 John Erickson	3Eěĭ
 John Eric Miers Macgregor	3r
 John Eric Robinson	1cy
-John Ericson	2a
+John Ericson	2aǶ
 John Ericsson	2acp
 John Eric Thompson|J. Eric S. Thompson	1cě
 John Erik Andersen	1muķ
@@ -467,14 +469,14 @@ John Erik Riley	3W
 John Erik Roos	3ě
 John Erik Rustad	3ET
 John Erik Schedin	3m
-John Eriksen	2EF
-John Eriksson	2CEFcmyħ
+John Eriksen	2EFǮ
+John Eriksson	2CEFcmyħǮ
 John Erik Strandman	3a
 John-Erik Thun	3c
 John Erling Kleppe	3EF
 John Erman	3ad
 John Ernest	1ps
-John Ernest Bode	3W
+John Ernest Bode	3Wǵ
 John Ernest Breun	3p
 John Ernest Crawford Flitch	3W
 John Ernest Ellis	1E
@@ -483,7 +485,7 @@ João Ernesto I, Duque de Saxe-Weimar|John Ernest I, Duke of Saxe-Weimar	3ĝ
 John Ernest Neale|J. E. Neale	3ě
 John Ernest Randall	3cy
 John Ernest van Nassau-Siegen	3ĝ
-John Ernest Walker|John E. Walker	1cĜ
+John Ernest Walker|John E. Walker	1cĜǽ
 John Ernest Weaver|John Ernst Weaver	3cy
 John Ernest Williamson	3d
 John Ernst Worrell Keely	3c
@@ -506,7 +508,7 @@ John E. Scharsmith	3r
 John Escreet	3mĀ
 John E. Sharwood Smith	3W
 John Eshelby|John D. Eshelby	3ct
-John Eshun	3CEF
+John Eshun	3CEFǪ
 Johneshwy Fargas	3EĮ
 John Eskes	3hm
 John Eskildsen	3EP
@@ -514,7 +516,7 @@ John Eskow	3Wm
 John Esmonde	3W
 John Espey	3W
 John Esposito	3EmĀĨ
-John Essien	3EF
+John Essien	3EFǪ
 John Essigmann	3c
 John Essing|Johnny Essing	3mu
 John Esslemont	3Ĕ
@@ -527,7 +529,7 @@ John E. Sterling, Jr.	3ĝ
 John Estes	3EĪ
 John E. Stith	3W
 John E. Storer	3cy
-John Estrada	3a
+John Estrada	3aǳǴ
 John E. Sunder	3ě
 John E. Sutcliffe	3p
 John E. Swann	3cy
@@ -554,13 +556,13 @@ John Eugene Hasty	3W
 John Eugene Kunzler	3c
 John Eugene Law	3cy
 John Eugenikos	3W
-John Eustace	3CEF
+John Eustace	3CEFǯ
 John Evan	3m
 John Evan Davies	3W
 Johann Evangelist Stadler|John Evangelist Stadler	3W
 John Evan Hodgson	3Wp
-John Evans	1CEFKPQWacdmĔĚěĪķ
-John Atta Mills|John Evans Atta Mills	1ě
+John Evans	1CEFKPQWacdmĔĚěĪķǐǮǵ
+John Atta Mills|John Evans Atta Mills	1ěǺǽ
 John Evan Seery	3f
 John Evanson	3EF
 John Evan Thomas	3Ws
@@ -599,4 +601,4 @@ John Exter	3ě
 John Exton	3m
 John Eykes|Jan Pieter Ykens	3p
 John Eyles	3p
-John Eyre	2EFp
+John Eyre	2EFpǥ

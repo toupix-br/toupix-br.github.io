@@ -1,17 +1,22 @@
-Masta Ace	3Rm
+Masta Ace	3RmȀ
 Masta Ace Incorporated	3m
-Masta Ex	3m
+Masta Ex	3mǲ
 Mastafa Güler	3EĬ
 Mastafive	3Dm
 Masta Huda	3Dm
 Masta Killa	2Rm
 Masta Kilomaître	3m
 Mast Ali	3a
+Maštalíř	3ȇ
+Mastalli	3ȁ
 Mastalo of Amalfi	3ė
+Mastalski	3ȇ
 MastaMic	3m
 Mastamind	3Rm
 Masta Mukwaya Gashagaza	3cy
-Mastanabal Kacher	3EF
+Mastan	3ȇ
+Mastanabal Kacher	3EFǪǬ
+Mastandrea	3ȁ
 Mastaneh Jazayeri	3a
 Mastan Ensemble	3m
 Mastan Gunar	3W
@@ -26,7 +31,7 @@ Mestre Amund|Mäster Amund	3p
 Master Anand	3ad
 Master Asia	3E
 Master Bates	3m
-Mestre Bertram|Master Bertram	3ps
+Mestre Bertram|Master Bertram	3psǼ
 Master Betty	3a
 Master B. F.	3p
 Master Bharath	3a
@@ -44,8 +49,9 @@ Master Dhanraj	3m
 Master Dji	3m
 Master D. M. L.	3p
 Erminoldmeister|Master Erminold	3s
+Mestre E. S.|Master E. S.	3pǼ
 Maestro Francesco|Master Francesco	3p
-Frade Francke|Master Francke	3p
+Frade Francke|Master Francke	3pǼ
 Mestre de Canapost|Master from Canapost	3p
 Master from La Seu d'Urgell	3p
 Master Gabriel	3a
@@ -65,7 +71,7 @@ Master Holy Trinity Triptych	3p
 Honoré|Philippe Honoré|Master Honoré	2p
 Master Hugo	3ps
 Masteri	3m
-Meister I A M von Zwolle|Master I. A. M. of Zwolle	3p
+Meister I A M von Zwolle|Master I. A. M. of Zwolle	3pǼ
 Meester IW|Master IW	3p
 Master Izo	3E
 Master Jay	3m
@@ -94,31 +100,32 @@ Mestre de 1333|Master of 1333	3p
 Master of 1342	3p
 Mestre de 1416|Master of 1416	3p
 Master of 1486-1487	3p
-Brügger Meister von 1499|Master of 1499	3p
-Mestre de 1518|Master of 1518	3p
+Brügger Meister von 1499|Master of 1499	3pǼ
+Mestre de 1518|Master of 1518	3pǼ
 Mestre de Abrantes|Master of Abrantes	3p
 Master of Ac Monogram	3p
 Maître des Adelphes|Master of Adelphes	3p
+Meester van de Geschiedenis van Jozef|Master of Affligem	3pǼ
 Meister von Albocasser|Master of Albocasser	3p
 Master of Alfajarín	3p
-Meister von Alkmaar|Master of Alkmaar	3p
+Meister von Alkmaar|Master of Alkmaar	3pǼ
 Master of Altura|Maestro de Altura	3p
-Maestro de Alcira|Master of Alzira	3p
+Maestro de Alcira|Master of Alzira	3pǼ
 Master of Ambrass	3p
-Meister von Amiens|Master of Amiens	3p
 Maestro di Amiens|Master of Amiens	3p
+Meister von Amiens|Master of Amiens	3p
 Master of Amiens 200	3p
 Master of Añastro	3p
 Mestre de Antônio de Borgonha|Master of Anthony of Burgundy	3p
 Master of Antoine Rolin	3p
-Meister von Arguis|Master of Arguis	3p
+Meister von Arguis|Master of Arguis	3pǼ
 Master of Aristotle’s Ethics	3p
 Mestre de Arruda dos Vinhos|Master of Arruda dos Vinhos	3p
-Master of Astorga	3p
 Meister von Astorga|Master of Astorga	3p
+Master of Astorga	3p
 Master of Avià	3p
 Meister von Avila|Master of Avila	3p
-Meister von Badia a Isola|Master of Badia a Isola	3p
+Meister von Badia a Isola|Master of Badia a Isola	3pǼ
 Master of Baltimore	3p
 Master of the Schönen Madonnen|Master of Beautiful Madonnas	3ps
 Maestro de Becerril|Master of Becerril	3p
@@ -128,7 +135,7 @@ Master of Berry’s Cleres Femmes	3p
 Meister von Blutenburg|Master of Blutenburg	3s
 Master of Boethius	3p
 Master of Bonastre	3p
-Mestre de Boucicaut|Master of Boucicaut	3p
+Mestre de Boucicaut|Master of Boucicaut	3pǼ
 Master of Budapest	3p
 Mestre do Burgo de Osma|Master of Burgo de Osma	3p
 Master of Cabestany	3s
@@ -156,18 +163,18 @@ Master of Edward IV	3p
 Maître d'Egerton|Master of Egerton	3p
 Master of Eggenburg	3p
 Master of Elna	3p
-Master of Elsloo	3s
+Master of Elsloo	3sǼ
 Meister von Eriskirch|Master of Eriskirch	3s
 Master of Eschau	3s
 Master of Estopiñán	3p
 Master of Evert Zoudenbalch	3p
 Master of Fitzwilliam 268	3p
-Mestre de Flémalle|Master of Flémalle	3p
-Master of Flora	3p
-Master of Fogdö	3p
+Mestre de Flémalle|Master of Flémalle	3pǼ
+Master of Flora	3pǼ
+Master of Fogdö|Union Master	3pǼ
 Master of Fossato	3p
 Maître de François de Rohan|Master of François de Rohan	3p
-Mestre de Frankfurt|Master of Frankfurt	3p
+Mestre de Frankfurt|Master of Frankfurt	3pǼ
 Master of Geria|Master of the Claveles	3p
 Master of Gijsbrecht van Brederode	3p
 Master of Girard Acarie	3p
@@ -178,8 +185,8 @@ Master of Guillaume Lambert	3p
 Master of Guillebert de Mets	3p
 Master of the Guise Hours|Master of Guy de Laval	3p
 Master of Hakendover	3s
-Master of Heiligenkreuz|Master of Heiligenkreuz Abbey	3p
-Master of Hoogstraeten	3p
+Master of Heiligenkreuz|Master of Heiligenkreuz Abbey	3pǼ
+Master of Hoogstraeten	3pǼ
 Meister von Huckarde|Master of Huckarde	3s
 Master of Ippolita	3p
 Meister von Iserlohn|Master of Iserlohn	3p
@@ -198,17 +205,17 @@ Master of Kirchdrauf	3p
 Master of Latin 757	3p
 Master of Latyhava	3p
 Master of Lecceto	3p
-Master of Liesborn	3p
+Master of Liesborn	3pǼ
 Master of Lisignago	3p
 Master of Lluçà|Mestre de Lluçà	3p
-Mestre da Lourinhã|Master of Lourinhã	3p
+Mestre da Lourinhã|Master of Lourinhã	3pǼ
 Master of Maderuelo	3p
 Meister der Madonna von Eichhorn|Master of Madonna of Veveří	3p
 Master of Mansel	3p
 Master of Margaret of York	3p
 Master of Marguerite d'Orléans|Maître de Marguerite d'Orléans	3p
 Master of Marradi	3p
-Mestre de Meßkirch|Master of Messkirch	3p
+Mestre de Meßkirch|Master of Messkirch	3pǼ
 Master of Michel Jouvenel	3p
 Mestre de Miraflores|Master of Miraflores	3p
 Master of Mondsee|Meister von Mondsee	3p
@@ -233,7 +240,7 @@ Master of Philippe of Guelders|Maître de Philippe de Gueldre	3p
 Master of Pico	3p
 Meister der Pietà Roettgen|Master of Pietà Roettgen	3s
 Master of Portraits of Princes	3p
-Master of Pratovecchio	3p
+Master of Pratovecchio	3pǼ
 Meester van Rhenen|Master of Rhenen	3p
 Master of Rieux	3s
 Master of Riglos	3p
@@ -247,12 +254,12 @@ Master of Saint Blaise	3p
 Saint Cecilia Master|Master of Saint Cecilia	3p
 Master of Saint Francis	3p
 Master of Saint-Germain-des-Prés	3p
-Mestre de Saint Giles|Master of Saint Giles	3p
+Mestre de Saint Giles|Master of Saint Giles	3pǼ
 Master of Saint Lawrence	3p
 Master of Saint Narcissus|Maestro de San Narciso	3p
 Master of Saint Nicholas|Maestro de San Nicolás	3p
-Master of Saint Severin	3p
-Mestre de Santa Veronica|Master of Saint Veronica	3p
+Master of Saint Severin	3pǼ
+Mestre de Santa Veronica|Master of Saint Veronica	3pǼ
 Master of San Baudel	3p
 Master of San Francesco Bardi	3p
 Master of San Ildefonso	3p
@@ -277,16 +284,16 @@ Mestre de Sigena|Master of Sigena	3p
 Maestro di Signa|Master of Signa	3p
 Master of Smith-Lesouëf 30	3p
 Master of Sopetrán	3p
-Master of Soriguerola	3p
+Master of Soriguerola	3pǼ
 Master of Spencer 6|Maître de Spencer 6	3p
-Master of Staffolo	3p
+Master of Staffolo	3pǼ
 Master of Stratonice	3p
 Master of St. Rochus in Pallanza	3p
 Meister von St. Sigmund|Master of St. Sigmund	3p
 Mestre de Taüll|Master of Taüll	3p
 Maestro di Tavarnelle|Master of Tavarnelle	3p
 Master of the 1540s	3p
-Meister des Aachener Altars|Master of the Aachen Altar	3p
+Meister des Aachener Altars|Master of the Aachen Altar	3pǼ
 Master of the Acts of Mercy	3p
 Master of the Agilolphus Altar	3p
 Meister des Allendorfer Altars|Master of the Allendorfer Altar	3s
@@ -295,7 +302,7 @@ Master of the Ango Hours	3p
 Master of the Annunciation from Jodłownik|Mistrz Zwiastowania z Jodłownika	3p
 Meester van de Annunciatie van Aix|Master of the Annunciation of Aix	3p
 Meister des Ansbacher Kelterbildes|Master of the Ansbach Kelterbild	3p
-Master of the Antwerp Adoration	3p
+Master of the Antwerp Adoration	3pǼ
 Master of the Antwerp Crucifixion	3p
 Master of the Antwerp Family Portrait	3p
 Meester van de Apollo en Daphne Legende|Master of the Apollo and Daphne Legend	3p
@@ -309,15 +316,16 @@ Meister des Augustiner-Altars|Master of the Augustine Altarpiece	3p
 Master of the Avignon School	3p
 Master of the Bamberg Altar	3p
 Master of the Bamberg Saint Clare Altar	3p
-Master of the Bambino Vispo	3p
+Master of the Bambino Vispo	3pǼ
 Master of the Barbarigo Reliefs	3s
 Meister der Barbe de Preux|Master of the Barbe de Preux	3p
 Meister der Barberini-Tafeln|Master of the Barberini Panels	3p
 Master of the Bargello Tondo	3p
-Master of the Baroncelli Portraits	3p
+Master of the Baroncelli Portraits	3pǼ
 Master of the Battle of Anghiari	3p
 Master of the Beffi Triptych|Maestro di Beffi	3p
 Master of the Béguins	3p
+Meester van het Altaar te Beighem|Master of the Beighem Altarpiece	3pǼ
 Meester van de Benediktbeuer Kruisiging|Master of the Benediktbeuren Crucifixion	3p
 Meester van het Berlijnse Schetsboek|Master of the Berlin Sketchbook	3p
 Master of the Berry Apocalypse	3p
@@ -334,11 +342,11 @@ Maestro dei Giochi Borromeo|Master of the Borromeo Games	3p
 Master of the Brandon Portrait	3p
 Master of the Breviary of Jean sans Peur|Master of the Breviary of John the Fearless	3p
 Meester van de Broccoli-landschappen|Master of the Broccoli Landscapes	3p
-Master of the Legend of Saint Ursula|Master of the Bruges Legend of St. Ursula	3p
-Master of the Brunswick Diptych	3p
+Master of the Legend of Saint Ursula|Master of the Bruges Legend of St. Ursula	3pǼ
+Master of the Brunswick Diptych	3pǼ
 Master of the Brussels Initials|Brussels Initials Master	3p
 Master of the Burgundian Prelates	3p
-Meister des Bützow-Altars|Master of the Bützow Altarpiece	3p
+Meister des Bützow-Altars|Master of the Bützow Altarpiece	3pǼ
 Master of the Byzantine Madonna	3p
 Master of the Calvary of Fize-le-Marsal	3s
 Master of the Canesso Peddler	3p
@@ -346,14 +354,14 @@ Master of the Cappella Medici Polyptych	3p
 Maître du Cardinal de Bourbon|Master of the Cardinal de Bourbon	3p
 Master of the Carminati Coronation	3p
 Master of the Carnation	3p
-Master of the Castello Nativity|Master of the Nativity of Castello	3p
+Master of the Castello Nativity|Master of the Nativity of Castello	3pǼ
 Master of the Champion des Dames	3p
 Master of the Chattering Hands	3p
 Maître de la Chronique scandaleuse|Master of the Chronique scandaleuse	3p
 Master of the Clarisse Panel	3p
 Master of the Coburg Roundels|Master of the Drapery Studies	3p
 Meister des Codex Manesse|Master of the Codex Manesse	2p
-Master of the Saint George Codex|Master of the Codex of Saint George	3p
+Master of the Saint George Codex|Master of the Codex of Saint George	3pǼ
 Master of the Collins Hours	3p
 Meister der Colmarer Kreuzigung|Master of the Colmar Crucifixion	3p
 Master of the Saint Ursula Legend|Master of the Cologne legend of St. Ursula	3p
@@ -370,18 +378,21 @@ Master of the Dark Eyes	3p
 Meister der Darmstädter Passion|Master of the Darmstadt Passion	3p
 Master of the Darup Altarpiece	3p
 Master of the della Rovere Missals	3p
-Master of the Die	3p
+Master of the Die	3pǼ
 Master of the Döbeln Altarpiece	3p
 Meister des Dominikanerzyklus|Master of the Dominican Cycle	3p
 Master of the Dominican Effigies	3p
 Master of the Dresden Prayerbook	3p
+Mestre da Folhagem Bordada|Master of the Embroidered Foliage	3pǼ
 Master of the Epître d'Othéa	3p
 Meester van het Gastmaal van Belsassar|Master of the Feast of Belshazzar	3p
+Mestre das Meias Figuras|Master of the Female Half-Lengths	3pǼ
 Master of the Ferrara Adoration	3p
 Maestro della Fertilità dell'Uovo|Master of the Fertility of the Egg	3p
 Master of the Fiasca of Forlì	3p
 Master of the Fieschi Tomb	3s
-Master of the Figdor Deposition	3p
+Meester van de Epifanie van Fiesole|Master of the Fiesole Epiphany	3pǼ
+Master of the Figdor Deposition	3pǼ
 Master of the Flemish Boethius	3p
 Master of the Fountain of Life	3p
 Master of the Franciscan Breviary	3p
@@ -419,14 +430,17 @@ Master of the Heilsbronner Marienkrönung	3s
 Meister des Heilsbronner Hochaltars|Master of the Heilsbronn High Altar	3ps
 Meester van het Altaar van Heisterbach|Master of the Heisterbach Altar	3p
 Master of the Heisterbach Altarpiece	3p
+Mestre do Santo Sangue|Master of the Holy Blood	3pǼ
 Master of the Holy Kinship the elder	3p
+Mestre da Sagrada Parentela, O Jovem|Master of the Holy Kinship the Younger	3pǼ
 Master of the Houghton Miniatures	3p
 Master of the Hours of Guémadeuc	3p
 Maître des Heures d'Henri II|Master of The Hours of Henri II	3p
-Mestre de Housebook|Master of the Housebook	3p
+Mestre de Housebook|Master of the Housebook	3pǼ
 Master of the Ilsung Madonna	3p
 Master of the Imhoff Altar	3p
-Meister der Karlsruher Passion|Master of the Karlsruhe Passion	3p
+Meister der Karlsruher Passion|Master of the Karlsruhe Passion	3pǼ
+Meester van de Aanbidding van Khanenko|Master of the Khanenko Adoration	3pǼ
 Master of the King Solomon Triptych	3p
 Master of the Krainburg Altar	3p
 Master of the Křivoklát Altarpiece	3p
@@ -434,14 +448,15 @@ Meister der Krumauer Madonna|Master of the Krumlov Madonna	3s
 Master of the Lallemant Boethius	3p
 Mestre da Lenda de Santa Barbara|Master of the Legend of Saint Barbara	3p
 Master of the Legend of Saint Catherine	3p
-Master of the Legend of Saint Lucy	3p
-Master of the Legend of the Magdalen|Master of the Legend of the Magdalene	3p
+Master of the Legend of Saint Lucy	3pǼ
+Master of the Legend of the Magdalen|Master of the Legend of the Magdalene	3pǼ
 Master of the Legend Scenes	3p
-Master of the Lille Adoration	3p
+Mestre da Vida da Virgem Maria|Master of the Life of the Virgin	3pǼ
+Master of the Lille Adoration	3pǼ
 Master of the Lille preaching	3p
 Master of the Lindau Lamentation	3p
 Master of the Lippborg Passion	3p
-Mestre do Retábulo de Litoměřice|Master of the Litoměřice Altarpiece	3p
+Mestre do Retábulo de Litoměřice|Master of the Litoměřice Altarpiece	3pǼ
 Master of the Liverpool Madonna	3p
 Master of the Livre du Sacre	3p
 Master of the Llangattock Epiphany	3p
@@ -449,16 +464,16 @@ Master of the Llangattock Hours	3p
 Master of the London Wavrin	3p
 Master of the Louis XII Triptych	3p
 Master of the Lübeck Altar	3ps
-Master of the Lübeck Bible	3p
+Master of the Lübeck Bible	3pǼ
 Master of the Luna Altarpiece	3p
 Master of the Luxembourg Genealogy	3p
-Meester van de Lyversberg Passie|Master of the Lyversberger Passion	3p
+Meester van de Lyversberg Passie|Master of the Lyversberger Passion	3pǼ
 Meister der Madonna von Neuhaus|Master of the Madonna of Neuhaus	3p
 Master of the Madonna of St. Ulrich	3s
 Maestro della Maddalena|Master of the Magdalen	3p
 Mestre do Altar de Malchin|Master of the Malchin Altar	3p
 Master of the Manchester Madonna|Meister der Manchester-Madonna	3p
-Master of the Mansi Magdalen	3p
+Master of the Mansi Magdalen	3pǼ
 Meester van de Marmeren Madonna's|Master of the Marble Madonnas	3s
 Meister der Heiligenmartyrien|Master of the Martyrs of Saints	3p
 Master of the Mascoli Altar	3s
@@ -468,23 +483,24 @@ Master of the Missal of Paul Beye	3p
 Master of the Monogram TK	3p
 Master of the Moral Treatises	3p
 Meester van het Mornauer Portret|Master of the Mornauer Portrait	3p
-Mestre do Triptico de Morrison|Master of the Morrison Triptych	3p
+Mestre do Triptico de Morrison|Master of the Morrison Triptych	3pǼ
 Master of the Munich Arrest of Christ	3p
 Master of the Munich Boccaccio	3p
 Master of the Murano Gradual	3p
 Master of the Occhi Ammiccanti	3p
 Master of the Once Mil Vírgenes	3p
 Master of the Orléans Triptych	3p
-Master of the Ortenberg Altar|Master of the Ortenberg Altarpiece	3p
-Master of the Osservanza Triptych|Master of the Osservanza	3p
+Master of the Ortenberg Altar|Master of the Ortenberg Altarpiece	3pǼ
+Master of the Osservanza Triptych|Master of the Osservanza	3pǼ
 Master of the Pähler Altar|Meister des Pähler Altars	3p
 Maestro delle Palazze|Master of the Palaces	3p
 Maestro della Pala Sforzesca|Master of the Pala Sforzesca	3p
 Meester van de Palazzo Venezia Madonna|Master of the Palazzo Venezia Madonna	3p
 Meister des Palanter Altars|Master of the Pallant Altar	3p
-Mestre de Parement de Narbonne|Master of the Parement	3p
+Mestre de Parement de Narbonne|Master of the Parement	3pǼ
 Master of the Paris Entries	3p
 Master of the Passion	3p
+Passionsmeister|Master of the Passion of Christ	3pǼ
 Meester van de Parel van Brabant|Master of the Pearl of Brabant	3p
 Master of the Perkins Saint Paul	3p
 Master of the Petrarch Triumphs	3p
@@ -497,23 +513,24 @@ Master of the Portraits of the Exiles	3p
 Meester van de Prelaat Mur|Master of the Prelate Mur	3p
 Meister des Prenzlauer Hochaltars|Master of the Prenzlauer high altar	3ps
 Mestre do Filho Pródigo|Master of the Prodigal Son	3p
-Master of the Rajhrad Altarpiece	3p
-Master of the Rebel Angels	3p
+Master of the Rajhrad Altarpiece	3pǼ
+Master of the Rebel Angels	3pǼ
 Master of the Registrum Gregorii	3p
-Meister des Regler-Altars|Master of the Regular Canons' Altarpiece	3p
+Meister des Regler-Altars|Master of the Regular Canons' Altarpiece	3pǼ
 Maître Du Remède De Fortune|Master of the Remède de Fortune	3p
 Master of the Riccardiana Lactantius	3p
 Master of the Roman de Fauvel	3p
 Master of the Rosenborg Hunting Scenes	3p
 Maître de l'Échevinage de Rouen|Master of the Rouen Echevinage	3p
+Mestre do Altar de Bartholomäus|Master of the Saint Bartholomew Altarpiece	3pǼ
 Master of the Saint Elizabeth Panels|Master of the St. Elizabeth Panels	3p
 Master of the Saint John Altarpiece|Master of the St. John's Altarpiece	3p
 Master of the San Niccolò Altarpiece	3p
-Master of the Schlägler Passion|Master of the Tucher Altarpiece	3p
+Master of the Schlägler Passion|Master of the Tucher Altarpiece	3pǼ
 Master of the Schleissheim Madonna	3p
 Master of the Schlutup Altar	3s
 Mestre do Altar de Schöppinger|Master of the Schöppingen Altarpiece	3p
-Meister des Schottenaltars|Master of the Schotten Altarpiece	3p
+Meister des Schottenaltars|Master of the Schotten Altarpiece	3pǼ
 Master of the Schretlen Panels|Master of the Schretlen Circumcision	3p
 Meester van de Schwartzenberg-portrettten|Master of the Schwartzenberg portraits	3p
 Meister des Sebastians-Diptychons|Master of the Sebastian Diptych	3p
@@ -552,14 +569,14 @@ Master of the Vienna Lamentation	3p
 Master of the Vienna Mamerot|Master of the Yale Missal	3p
 Master of the Vienna Roman de la rose	3p
 Master of the View of Ste Gudule|Master of the View of Saint Gudula	3p
-Mestre da Virgem entre as Virgens|Master of the Virgo inter Virgines	3p
+Mestre da Virgem entre as Virgens|Master of the Virgo inter Virgines	3pǼ
 Master of the Vision of Saint John	3p
 Master of the Vitae Imperatorum	3p
 Master of the Vohenstrauss Portrait	3p
-Master of the von Groote Adoration	3p
+Master of the von Groote Adoration	3pǼ
 Master of the Vraie Cronicque descoce	3p
 Master of the Washington Coronation	3p
-Master of the Wasservass Crucifixion	3p
+Master of the Wasservass Crucifixion	3pǼ
 Meester van de Wenemaertriptiek|Master of the Wenemaer Triptych	3p
 Master of the Wettringer Altar	3s
 Master of the White Inscriptions	3p
@@ -584,17 +601,17 @@ Maître de Wuillerine|Master of Wuillerine	3p
 Meester van Yolande van Lalaing|Master of Yolande van Lalaing	3p
 Master of Zafra|Maestro de Zafra	3p
 Meister von Zamora|Master of Zamora	3p
-Master P	2EKRWadm
+Master P	2EKRWadmǶȀ
 Master Pandemonium	3a
 Master Parrot	3m
-Pavel of Levoča|Master Paul of Levoča	3s
+Pavel of Levoča|Master Paul of Levoča	3sǼ
 Master Peace	3m
 Mäster Petrus	3p
 Masterpiece	35m
 Masterplan	2m
 Master Prabhakar	3a
 Master Romi	3a
-Masters	3m
+Masters	3mȄ
 Master Saleem	3m
 The Masters Apprentices	3m
 Masters At Work	3m
@@ -613,25 +630,31 @@ Masters of the Backside	3ċ
 Masters of the Gold Scrolls	3p
 Masters of the Obvious	3m
 Meesters van Zweder van Culemborg|Masters of Zweder van Culemborg	3p
+Masterson	3Ȅ
 Master Soumy	3m
 Master Sridhar	3a
+Stephanus Lapicidus|Master Stephen of Košice	3rsǼ
 Masterstroke	35m
 Master T	3a
 Master Tarlochan Singh	3W
 Master Teague III|Master Teague	3EĪ
 Master Toddy	3EU
+Masterton	3Ȅ
 Master Vaz	3m
 Master Venu	3m
 Master Vinayak	3ad
 Master Viswam	3a
 Master Vithal	3ad
 Master with the Bib	3s
+Meester met de Papegaai|Master with the Parrot	3pǼ
 Master W with the Key	3p
 Mastic Scum	3m
 Mastiksoul	3Dm
 Mastilo	36m
 Mastiphal	3m
 Masti Venkatesha Iyengar	3W
+Mastnak	3ȇ
+Mastný	3ȇ
 Masto	3m
 Mastona Bobonazarovna Kholikova	3clt
 Maston Williams	3a
@@ -639,10 +662,16 @@ Mastora	3a
 Mastoreh Rahmani	3EFj
 Mastos Painter	3p
 Mastoura Soudani	3E
-Mastoureh Ardalan|Mah Şeref Han	2Wě
+Mastoureh Ardalan|Mah Şeref Han	2Wěǵ
+Mastrantonio	3ȁ
 Mastreechter Staar	3m
 Mastridia of Jerusalem	3ė
 Mastro Filippo	3rs
+Mastromarino	3ȁ
+Mastronardi	3ȁ
+Mastropietro	3ȁ
 Mast Tawakali	3W
 Mastur	3a
+Mastura	3Ȍ
 Mastura Artiqzade	3ad
+Masturi	3ǻ

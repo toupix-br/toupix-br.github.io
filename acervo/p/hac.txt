@@ -1,7 +1,8 @@
+Haci|Hacı	3ȏ
 Hacıağa Abbasov	3Wa
 Hacıağalı Orxan Fərhad oğlu	3E
-Haçane ibne Sal|Al-Hasan ibn Sahl	3W
-Haçane ibne Tabite|Hassan ibn Thabit	2W
+Haçane ibne Sal|Al-Hasan ibn Sahl	3Wǵ
+Haçane ibne Tabite|Hassan ibn Thabit	2Wǵ
 Hacan Hacıyev	3W
 Hacı Arap Yaman	3E
 Hacı Arif Bey	3Wm
@@ -9,40 +10,45 @@ Hacavitz	3m
 Hacıbaba Abbasov	3cy
 Hacıbaba Bağırov|Hajibaba Baghirov	3a
 Hacıbala Hüseynov	3am
-Hacı Bayram-ı Veli	3W
+Hacı Bayram-ı Veli	3Wǵ
 Hacı Bekir	3Ğ
-Hacı Bektaş-ı Veli|Haji Bektash Veli	2W
+Hacı Bektaş-ı Veli|Haji Bektash Veli	2Wǵ
+Hace	3ȇ
 Hacen Dadi	3m
 Hacène Benaboura	3p
-Hacène Benali	3EF
+Hacène Benali	3EFǪ
 Hacène Benzerari	3Wa
-Hacène Djemaâ	3EF
-Hacène El Okbi	3EF
-Hacène Hamoutène	3CEF
-Hacène Lalmas	3CEF
-Hacène Mammeri	3EF
-Hacène Megouas	3EF
+Hacène Djemaâ	3EFǪ
+Hacène El Okbi	3EFǪ
+Hacène Hamoutène	3CEFǪ
+Hacène Lalmas	3CEFǢǪǯ
+Hacène Mammeri	3EFǪ
+Hacène Megouas	3EFǪ
 Hacer Kirişçi	3m
 Hacı Faik Bey	3Wm
 Hacı Fəxrəddin Səfərli	3c
+Hach	3Ȃ
 Hacı-Halil Uslucan	3W
 Hachalu Hundessa	2m
 Ha Chang-Deok	3E
-Ha Chang-rae	3EF
+Ha Chang-rae	3EFǬ
 Hachani	3į
 Ha Chan-seok	3E
-Hà Châu Phi	3EF
-Hachem Abbès	3EF
-Hachem Bouafia	3EF
+Hà Châu Phi	3EFǬ
+Hache	3Ȃ
+Hachem Abbès	3EFǪ
+Hachem Bouafia	3EFǪ
 Hachemi Baccouche	3Wě
 Hachemi Bengrine	3E
 Hachemi Bensmir	3Wm
-Hachemi Boussaâda	3CEF
-Hachemi El-Ouachi	3EF
+Hachemi Boussaâda	3CEFǪ
+Hachemi El-Ouachi	3EFǪ
 Hachemi Marzouk	3as
 Hachemi Razgallah	3E
 Hachem Sellami	3E
 Hache-P	3am
+Hachette	3Ȇ
+Hachfeld	3Ȃ
 Hachi	3am
 Ha Chi-chun	3a
 Hachidai Nakamura	3WmĀĨ
@@ -55,6 +61,7 @@ Hachijō-in no Takakura	3W
 Hachijō Watanabe	3W
 Hachiki Masao	3a
 HACHIKIN GIRLS	3Đ
+Hachiko	3ȋ
 Hachiku	3m
 Hachikushi Yamaguchi	3p
 Hachimaki	3EU
@@ -62,12 +69,15 @@ Hachim Arcia|Hashim Arcia	3EF
 Hachimitsu Rocket	3m
 Hachimiya Ahamada	3d
 Hachim Maaroufou	3Eī
-Hachim Mastour	2EF
+Hachim Mastour	2EFǑǤǪǮǯ
 Hachim Ndiaye	3Eī
+Hachimura	3ȃ
 Hachi Nekome	3ad
 HACHIOUJI-P	3m
+Hachirō	3ȋ
 Hachirō Abe	3EĮ
 Hachiro Arakawa	3E
+Hachirō Azuma	3ǳ
 Hachirō Daigo	3c
 Hachirō Daijōji	3a
 Hachirō Ika	3am
@@ -94,10 +104,10 @@ Hachirō Okamoto	3a
 Hachiro Okamura	3cy
 Hachirō Okano	3EĮ
 Hachirō Ōshita	3m
-Hachirō Satō	3ESW
+Hachirō Satō	3ESWǵ
 Hachirō Shizuka	3a
 Hachiro Sugimoto	3c
-Hachirō Tako	3EUa
+Hachirō Tako	3EUaǳ
 Hachirō Taku	3DWm
 Hachirō Tamazakura	3E
 Hachirō Tani	3E
@@ -108,10 +118,13 @@ Hachirō Yoshioka	3E
 Hachirō Yuasa	3cy
 Hachirō Zushi	3W
 Hachiryū Tetsuemon	3E
+Hachisuka	3ȃ
 Hachisuka Fudeko	3W
 Hachiya Toshiyuki	3E
 Hachizō Hino	3a
+Hachmann	3Ȃ
 H. Achmed Schmiede	3W
+Hachmeister	3Ȃ
 Hacho Boyadzhiev	3d
 Chong-Hyun Ha|Ha Chonghyun	3p
 Hacı Hulûsî Baba	3W
@@ -128,25 +141,39 @@ Haci Mahammad Naqi|Haji Mahammad Naqi	3r
 Haci Mail	3W
 Hacine Cherifi	3EU
 Haci Salim Sayyah	3W
-Haci Sen	3EF
+Haci Sen	3EFǩ
 Haci Seyid Huseyn Tabrizi	3W
 Hacı İvaz Paşa	3Wr
 Haci Yusuf Sami Efendi	3W
 Hacjivah Dayimani	3E
-Hack	3į
+Hack	3įȂȄȉ
+Hackbarth	3Ȅ
 Hack Bartley	3m
 Hackberry Ramblers	3m
+Hacke	3Ȃ
 Hacke Björksten	3m
 Hack Eibel	3EĮ
+Hackel	3Ȃ
+Hackenbruch	3Ȃ
 Hacken Lee	3WamĒ
 The Hackensaw Boys	3m
+Hackenschmidt	3Ȃ
+Hackenschmied	3Ȃ
+Hacket	3Ȅ
+Hackethal	3Ȃ
+Hackett	3Ȅ
 Hack Kampmann	3r
+Hackl	3Ȃ
 Hackle	3Rm
-Hack Meyers	3E
+Hackley	3Ȅ
+Hackman	3Ȅ
+Hackmann	3Ȃ
+Hack Meyers	3Eǰ
 Hack Miller	3EĮ
+Hackner	3Ȃ
 Hackney Colliery Band	3m
 Hackneyed	3m
-Hacksaw Higgins	3E
+Hacksaw Higgins	3Eǰ
 Hack Schumann	3EĮ
 Hack Simmons	3EĮ
 Hack Simpson	3E
@@ -157,6 +184,7 @@ Hack Wilson	3EĮ
 HaClique	3m
 Hacı Əliş ağa	3W
 Hacı Mahmud Əfəndi	3c
+Hacman	3ȇ
 Hacı Mehmet Zorlu	3Ğ
 Hacıməmməd Qafqazlı	3a
 Hacımurad Ömərov	3E

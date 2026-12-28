@@ -27,10 +27,10 @@ Union Church|Union	3gu
 Union F.C.|Union	3t
 Union	1acnstĉĶŪŮƇƞƤƥƬƮư
 French ship Union|Union	3N
-SC Union 03 Altona|Union 03 Altona	3Ot
+SC Union 03 Altona|Union 03 Altona	3Otǀ
 Union 05 Kayl-Tétange	3Ot
-SC Union 06 Berlin|Union 06 Berlin	3Ot
-Union 1861 Schönebeck	3Ot
+SC Union 06 Berlin|Union 06 Berlin	3Otǀ
+Union 1861 Schönebeck	3Otǀ
 Union 92 Berlin	3t
 Union Aït Melloul	3t
 Unión Alfonso Ugarte	3Ā
@@ -49,7 +49,7 @@ Union Bank Plaza	3ABT
 Union Banks	3i
 Union Basse-Sambre Auvelais	3Ot
 Union Beach	3cnƇƨ
-Union Böckingen	3Ot
+Union Böckingen	3Otǀ
 Union Brescia	3OtĂ
 Union Bridge, Aberdeen	3Bo
 Unionbrücke	3o
@@ -157,7 +157,7 @@ Unión Estepona CF	3Otă
 Union F.C. d'Ixelles	3Ot
 Union Gap	3cnƇƵ
 Union Gateway Bridge|Union Gateway	3o
-Union Gelsenkirchen	3Ot
+Union Gelsenkirchen	3Otǀ
 Union Graduate College	3U
 Union Grove	3cnƇƶ
 Union Hall	3cnƇƴ
@@ -187,7 +187,7 @@ Unión Minas de Orcopampa	3tĀ
 Unión Miraflores	3tĀ
 Unión Mirave	3Ā
 Unión Molinense C.F	2Otă
-FC Union Mühlhausen|Union Mühlhausen	3Ot
+FC Union Mühlhausen|Union Mühlhausen	3Otǀ
 Union Museum, Iași	3u
 Unión Ocopilla	3Ā
 Union of Indonesian Baptist Churches	3g
@@ -223,41 +223,42 @@ Igreja União|Unionskirche	3Bg
 Union Sovereign	3N
 Unión Sport Club	3tĀ
 Union Sportif Masséda|US Masséda	3t
-Union Sportive Avranches Mont Saint Michel|US Avranches	3Ot
+Union Sportive Avranches Mont Saint Michel|US Avranches	3Otǀ
 Union Sportive Beau-Bassin/Rose Hill|Union Sportive de Beau-Bassin Rose-Hill	3t
-Union Sportive Boulogne Côte d'Opale|US Boulogne	2O
-Union Sportive Colomiers football|US Colomiers Football	3Ot
-Union Sportive Concarnoise|US Concarneau	2Ot
-Union Sportive Créteil-Lusitanos|US Créteil-Lusitanos	2Ot
+Union Sportive Boulogne Côte d'Opale|US Boulogne	2Oǀ
+Union Sportive Colomiers football|US Colomiers Football	3Otǀ
+Union Sportive Concarnoise|US Concarneau	2Otǀ
+Union Sportive Créteil-Lusitanos|US Créteil-Lusitanos	2Otǀ
 Union Sportive de Bitam|US Bitam	3t
 Union Sportive de Boujaad	3t
-Union sportive de Forbach	3Ot
+Union sportive de Forbach	3Otǀ
 Union Sportive de la Comoé|USCO Banfora	3t
 Union Sportive de la Gendarmerie Nationale|US GN	3t
 Union Sportive de la Médina d'El Harrach|Union Sportive Madinet El Harrach	2t
 Union Sportive de Ouagadougou|US Ouagadougou	3t
+Union sportive de Saint-Cyr-sur-Menthon	3ǀ
 Union Sportive des Forces Armées	3t
-Union Sportive de Sinnamary|US Sinnamary	3Ot
+Union Sportive de Sinnamary|US Sinnamary	3Otǀ
 Union Sportive de Zilimadjou|US Zilimadjou	3t
 Union Sportive d'Oyem|US Oyem	3t
 Union Sportive du Foyer de la Régie Abidjan-Niger|US FRAN	3t
-Union Sportive du Littoral de Dunkerque|USL Dunkerque	2Ot
-Union sportive du Mans	3Ot
+Union Sportive du Littoral de Dunkerque|USL Dunkerque	2Otǀ
+Union sportive du Mans	3Otǀ
 Union sportive du Rail	3t
 Union Sportive du Yatenga|US Yatenga	3t
 Union Sportive Gorée|US Gorée	3t
-Union Sportive Granvillaise|US Granville	3Ot
-Union Sportive Le Pontet Football|US Le Pontet	3Ot
-Union Sportive Marseille Endoume Catalans|US Marseille Endoume	3Ot
+Union Sportive Granvillaise|US Granville	3Otǀ
+Union Sportive Le Pontet Football|US Le Pontet	3Otǀ
+Union Sportive Marseille Endoume Catalans|US Marseille Endoume	3Otǀ
 Union Sportive Medinat de Bel-Abbès|USM Bel-Abbès	3t
 Union Sportive Monastirienne|US Monastir	2t
 Union Sportive Musulmane d'Oujda	3t
 Union Sportive Musulmane Madinet Hadjout	3t
 Union Sportive O'Mbila Nziami Libreville|USM Libreville	3t
 Union Sportive Ouakam|US Ouakam	3t
-Union Sportive Quevillaise|US Quevilly	2Ot
-Union Sportive Raonnaise|US Raon-l'Étape	3Ot
-Union Sportive Saint-Malo|US Saint-Malo	3Ot
+Union Sportive Quevillaise|US Quevilly	2Otǀ
+Union Sportive Raonnaise|US Raon-l'Étape	3Otǀ
+Union Sportive Saint-Malo|US Saint-Malo	3Otǀ
 Union Sportive Sbeitla	3t
 Union Sportive Sèmè Kraké|USS Kraké|Kraké	3t
 Union Sportive Tshinkunku|US Tshinkunku	3t

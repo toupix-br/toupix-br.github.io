@@ -23,7 +23,7 @@ Mary R. Dawson	3cy
 Mary Read Collective	36m
 Mary Reckford	3ES
 Mary Redmond	3s
-Mary Reed	3W
+Mary Reed	3Wǵ
 Mary Rees	3clt
 Mary Rega Molina	3W
 Mary Reid	1W
@@ -42,7 +42,7 @@ Mary Rice Phelps	3W
 Mary Richards	3E
 Mary Alice Eleanor Richards|Mary Richards	3cly
 Mary Richardson Kennedy	1r
-Mary Richmond	3W
+Mary Richmond	3Wǵ
 Mary Rickett|Mary Ellen Rickett	3clt
 Mary Riddell	3E
 Mary Rider	3W
@@ -58,9 +58,9 @@ Mary R. McKie	3p
 Mary Roach	2W
 Mary Roberts	1EWclpy
 Mary Roberts Coolidge	3Wě
-Mary Roberts Rinehart	3W
+Mary Roberts Rinehart	3Wǵ
 Mary Robinette Kowal	3Wd
-Mary Robinson|Mary Darby Robinson	1Wa
+Mary Robinson|Mary Darby Robinson	1Waǵ
 Mary Robison	3W
 Mary Robson	3a
 Mary Rockwell Hook	3r
@@ -71,7 +71,7 @@ Mary Rogers Gregory	1p
 Mary Rogers Miller	1W
 Mary Rogers Williams	1p
 Mary Rokonadravu	3W
-Mary Rolls	3W
+Mary Rolls	3Wǵ
 Mary Roman	1E
 Mary Romero	1EUWě
 Mary Rooks	3E
@@ -102,15 +102,15 @@ Mary Rouse	3E
 Mary Rowell	3m
 Mary Rowlandson	2W
 Mary Rowles Jarvis	3Wm
-Mary R. P. Hatch	3W
+Mary R. P. Hatch	3Wǵ
 Mary Rudge	3EX
-Mary Ruefle	3W
-Mary Ruiz	1a
+Mary Ruefle	3Wǵ
+Mary Ruiz	1aǴ
 Mary Ruiz Casaux	3mĨ
 Mary Russ	3E
 Mary Russell|Mary Russell, Duchess of Bedford	1cy
 Mary-Russell Ferrell Colton	3clpyě
-Mary Russell Mitford	3W
+Mary Russell Mitford	3Wǵ
 Mary Russell Smith	1p
 Mary Russell Vick	3E
 Mary Rutherfurd Jay	3r
@@ -121,5 +121,5 @@ Mary Ruth Sandoval	3clt
 Mary Rutnam	3Ĕ
 Mary Ruwart	3WcyĔ
 Mary R. Wardrop	3clt
-Mary Ryan	1a
+Mary Ryan	1aǷ
 Mary Ryerson Butin	3Ĕ

@@ -3,10 +3,10 @@ Dana Adası	2i
 Dana Adobe	3u
 Dana College	3U
 Rio Dañador|Dañador River|Dañador	3r
+French frigate Danaé|Danaé	3N
+Mount Danae|Danae	3m
 HMS Danae|Danae	2N
 Danaé	3N
-Mount Danae|Danae	3m
-French frigate Danaé|Danaé	3N
 Danaholmen	3i
 Dana II	3N
 Danajon Islet	3i
@@ -138,8 +138,8 @@ Dania	3N
 Dania Beach	3cnƇ
 MV Danica Joy|Danica Joy	3N
 MV Danica White|Danica White	3N
-Daniel	2cmnƇƳ
 Mount Daniel|Daniel	3m
+Daniel	2cmnƇƳ
 Daniel Island|Daniel	2i
 USS Daniel|Daniel	3N
 Lac Daniel|Daniel	3L
@@ -303,10 +303,10 @@ Danton|French battleship Danton	3N
 Ponte de D. António Francisco dos Santos|D. António Francisco dos Santos Bridge|D. António Francisco dos Santos	3o
 Dantzibojay	3cnŜ
 French ship Dantzig|Dantzig	3N
+French ship Danube|Danube	3N
 Rio Danúbio|Danube|Danúbio	1r
 Ponte do Danúbio|Danube Bridge|Danúbio|Danube	2Bo
 Danube	3N
-French ship Danube|Danube	3N
 Danube city bridge|Danube city	3Bo
 Danube Flotilla Monument	3Bu
 Danube Planum	3m

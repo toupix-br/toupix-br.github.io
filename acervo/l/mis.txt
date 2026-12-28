@@ -1,6 +1,6 @@
+Ponte Misa|Misa Bridge|Misa	3Bo
 Misa River|Misa	3r
 Misa	2Mr
-Ponte Misa|Misa Bridge|Misa	3Bo
 Misaegla	3r
 Misahuallí River|Misahuallí	3r
 Misaki Donuts	3M
@@ -59,8 +59,8 @@ Igreja da Misericórdia de Braga|Misericórdia de Braga	3g
 Igreja da Misericórdia de Santa Maria da Feira|Misericórdia de Santa Maria da Feira	3g
 Igreja da Misericórdia de Tavira|Misericórdia de Tavira	3Bg
 Igreja da Misericórdia de Valadares|Misericórdia de Valadares	3g
-Igreja da Misericórdia do Porto|Misericórdia do Porto	3Bg
 Museu da Misericórdia do Porto|Misericórdia do Porto	3u
+Igreja da Misericórdia do Porto|Misericórdia do Porto	3Bg
 Misericordia museum	3u
 Misericordia University	3U
 Misérieux	3ceĮ
@@ -228,8 +228,8 @@ Mississauga MetroStars	3t
 USS Mississinewa|Mississinewa	3N
 Mississinewa River|Mississinewa	3r
 Rio Mississípi|Mississippi River|Mississípi|Mississippi	1r
-Universidade do Mississippi|University of Mississippi|Mississippi	2U
 USS Mississippi|Mississippi	2N
+Universidade do Mississippi|University of Mississippi|Mississippi	2U
 Mississippi River|Mississippi	3r
 Mississippi Lake|Mississippi	3L
 Mississippi Armed Forces Museum|Mississippi Armed Forces	3u
@@ -244,14 +244,14 @@ Mississippi University for Women	3U
 Mississippi Valley State University|Mississippi Valley State	3U
 Miss Katie	3N
 Missolonghi–Aitoliko Lagoons	3BP
-Lake Missoula|Missoula	3L
 USS Missoula|Missoula	3N
+Lake Missoula|Missoula	3L
 Missoula	3cnƇ
 Missoula Art Museum|Missoula Art	3u
 Missour	3cf
-Rio Missouri|Missouri River|Missouri	1r
 USS Missouri|Missouri	1Bu
 Universidade do Missouri|University of Missouri|Missouri	2U
+Rio Missouri|Missouri River|Missouri	1r
 Missouri Mountain|Missouri	3m
 Missourian	3N
 Missouri Baptist University|Missouri Baptist	3U
@@ -269,8 +269,8 @@ Miss Selfridge	3M
 USS Miss Toledo|Miss Toledo	3N
 Missunde III	3N
 Miss Vickie's	3M
-Mist Mountain|Mist	3m
 USS Mist|Mist	3N
+Mist Mountain|Mist	3m
 Ponte Mista de Marabá|Marabá Combined Bridge|Mista de Marabá|Marabá Combined	3Bo
 Mistake Peak|Mistake	3m
 Mistake Island|Mistake	3i

@@ -44,8 +44,8 @@ The Brack	3m
 Bracka Defense Tower in Lubań	3T
 Bräcke	3ceŶ
 Brackel	3ceĤ
-Bracken Peak|Bracken	3m
 USS Bracken|Bracken	3N
+Bracken Peak|Bracken	3m
 Brackenburg	3k
 Bracken Hall Countryside Centre and Museum|Bracken Hall Countryside Centre and	3u
 Brackenheim	3ceĤ
@@ -101,10 +101,10 @@ Brădeşti	3ceŰ
 Rio Brădețel|Brădețel River, Râșnoava|Brădețel	3r
 Rio Brădetul|Brădetul River|Brădetul	3r
 Bradfield	3ceİ
+USS Bradford|Bradford	3N
 Universidade de Bradford|University of Bradford|Bradford	2U
 Bradford Park Avenue|Bradford (Park Avenue) A.F.C.|Bradford (Park Avenue)	2Otā
 Bradford Cathedral|Bradford	2Bg
-USS Bradford|Bradford	3N
 Bradford Island|Bradford	3i
 Bradford Bridge|Bradford	3Bo
 Bradford	2cenƇƬƯƱ
@@ -117,9 +117,9 @@ Brădicești	3ceŰ
 Mount Brading|Brading	3m
 Brading	3ceİ
 Brading Roman Villa	3Bu
+CT Pernambuco|USS Bradley|Bradley	3N
 Bradley University|Bradley	2U
 Mount Bradley|Bradley	3m
-CT Pernambuco|USS Bradley|Bradley	3N
 Bradley Lake|Bradley	3L
 Bradley Mountain|Bradley	3m
 Bradley Manor|Bradley	3u
@@ -165,11 +165,12 @@ Rio Bragadiru|Bragadiru River|Bragadiru	3r
 Bragadiru Palace|Bragadiru	3k
 Bragadiru	3ceŰ
 Bragado	3cs
-Castelo de Bragança|Castle of Bragança|Bragança	3Bk
 Catedral de Bragança|Our Lady Queen Cathedral, Bragança|Bragança	3Bg
 Ilha Bragança|Bragança	3I
+Castelo de Bragança|Castle of Bragança|Bragança	3Bk
 Bragança	3e
 Estação Ferroviária de Bragança|Bragança train station	3Bu
+Bragantino Clube do Pará	3ǂ
 Brågarps kyrka	3g
 Bragdøya	3i
 SK Brage|Brage	3t
@@ -319,21 +320,21 @@ Brancaleone-Marina	3ceł
 Monte Brancastello|Brancastello	3m
 Brânceni	3ceŰ
 Brancepeth Castle|Brancepeth	3Bk
-Branch River|Branch	2r
 USS Branch|Branch	3N
+Branch River|Branch	2r
 The Branch	3r
-Rio Branco|Branco River|Branco|White River	2rsƈ
 Deserto Branco|White Desert|Branco|White	2BP
+Rio Branco|Branco River|Branco|White River	2rsƈ
 Lago Branco|Lago Bianco|Branco|Bianco	2L
 Rio Branco de Bagé|Branco de Bagé	3bt
 Monte Branco do Tacul|Mont Blanc du Tacul|Branco do Tacul	2m
-Rio Branco Esporte Clube|Branco Esporte Clube	2bt
-Rio Branco Football Club|Branco Football Club	3bt
+Rio Branco Esporte Clube|Branco Esporte Clube	2btǂǃ
+Rio Branco Football Club|Branco Football Club	3btǂ
 Rio Branco Futebol Clube|Branco Futebol Clube	3bt
 Palácio Rio Branco|Rio Branco Palace|Rio Branco|Branco Palace	2Bku
 Rio Branco palace|Branco palace|Rio Branco	3k
 Branco River	1R
-Rio Branco Sport Club|Branco Sport Club	3bt
+Rio Branco Sport Club|Branco Sport Club	3btǃ
 Brancott Estate	3M
 Brâncoveanca	3ceŰ
 Brâncoveneşti	3ceŰ
@@ -365,13 +366,13 @@ Brandenbaumer Bach	3r
 Brandenberg	3ceĊ
 Brandenberger Ache	3r
 Brandenbourg Castle|Brandenbourg	3Bk
+USS Brandenburg|Brandenburg	3N
 Brandenburg Castle|Brandenburg	3Bk
 Brandenburg Church|Brandenburg	3g
 Brandenburg	3NcnƇƞ
-USS Brandenburg|Brandenburg	3N
-FC Brandenburg 03|Brandenburg 03	3Ot
+FC Brandenburg 03|Brandenburg 03	3Otǀ
 Brandenburg an der Havel	3ceĤ
-Brandenburger SC Süd 05	3Ot
+Brandenburger SC Süd 05	3Otǀ
 Brandenburger Traktorenwerke	3M
 Brandenburg Gate Museum|Brandenburg Gate	3u
 Brandenburgisches Orgelmuseum	3Bu
@@ -402,10 +403,10 @@ Brandner Mittagspitze	3m
 Brändö Church|Brändö	3Bg
 Brändö	3ceĮ
 Brandomil bridge|Brandomil	3o
+Castelo de Brandon|Château de Brandon|Brandon	3Bk
 Mount Brandon|Brandon	2m
 Universidade de Brandon|Brandon University|Brandon	3U
 Brandon Castle|Brandon	3Bk
-Castelo de Brandon|Château de Brandon|Brandon	3Bk
 HMCS Brandon|Brandon	3N
 Brandon	1eċİƇ
 Brandon Hill	3m
@@ -436,8 +437,8 @@ Brandwein Nunataks	3m
 Brandýsek	3ceģ
 Brandýs nad Labem-Stará Boleslav	3ce
 Brandýs nad Orlicí	3ceģ
-Brandywine Mountain|Brandywine	3m
 USS Brandywine|Brandywine	3N
+Brandywine Mountain|Brandywine	3m
 Brandywine	3cnƇơ
 Brandywine Creek	3r
 Brandywine Museum of Art	3Bu
@@ -484,8 +485,8 @@ Bränntjärn cottage	3u
 Branntjernhøgda	3m
 Brañosera	3ceī
 Branoux-les-Taillades	3ceĮ
-Branquinho River|Branquinho	3R
 Rio Branquinho|Branquinho River|Branquinho	3R
+Branquinho River|Branquinho	3R
 Lac de Bransac|Bransac	3L
 Branscomb Peak|Branscomb	3m
 Ilha Bransfield|Bransfield Island|Bransfield	2i
@@ -497,8 +498,8 @@ Branson Nunatak	3m
 Branston	3Mceİ
 Branstree	3m
 Brańszczyk	3ceŬ
-Brant Lake|Brant	3L
 USS Brant|Brant	3N
+Brant Lake|Brant	3L
 Brant	3cnĖ
 Brantano Footwear	3M
 Rio Brantas|Brantas River|Brantas	2r
@@ -525,8 +526,8 @@ Braone	3ceł
 Bråpiggen Peak|Bråpiggen	3m
 Brari Nambal	3L
 Brarup Church|Brarup	3Bg
-Bras Island|Pulau Bras|Bras	3i
 Ilha do Brás|Brás	3I
+Bras Island|Pulau Bras|Bras	3i
 Bras	3ceĮ
 Brasa Futebol Clube Ltda.	3bt
 Brasas tilts	3Bo
@@ -553,7 +554,7 @@ Parque Nacional de Brasília|Brasília National Park	3B
 Brasília Templários	3bt
 Torre de TV de Brasília|Brasilia TV Tower	3B
 Brasiliense Futebol Clube	2bt
-Brasil Industrial Esporte Clube	3bt
+Brasil Industrial Esporte Clube	3btǃ
 Brasilis Futebol Clube	3bt
 Ilha Brasil|Brasil island	3I
 Brasla River|Brasla	3r
@@ -684,8 +685,8 @@ Braum's	3M
 Braun	2M
 Mount Braun|Braun	3m
 Braunarlspitze	3m
-Braunau	3r
 FC Braunau|Braunau	3Ot
+Braunau	3r
 Braunau am Inn	3Ċ
 Braunaubach	3r
 Braunauer Eisenbahnbrücke	3Bo
@@ -720,9 +721,9 @@ Brautnuten Peak|Brautnuten	3m
 Praia Brava de Caiobá|Brava de Caiobá	3p
 Igreja de Bravães|Church of São Salvador|Bravães	3g
 Bravaisberget	3m
+USS Brave|Brave	3N
 Brave Mountain|Brave	3m
 HMS Brave|Brave	3N
-USS Brave|Brave	3N
 Brave Dog Mountain|Brave Dog	3m
 The Villages Soccer Club|Brave SC	3t
 NK Bravo|Bravo	2Ot
@@ -736,9 +737,9 @@ Brawley	3cnƇƓ
 Brax	3ceĮ
 Braxon Peak|Braxon	3m
 USS Braxton|Braxton	3N
+USS Bray|Bray	3N
 Bray Island|Bray	2i
 Mount Bray|Bray	3m
-USS Bray|Bray	3N
 River Bray|Bray	3r
 Bray	2cenİƇƭ
 Brayati Football Club|Brayati FC|Brayati	3t
@@ -820,9 +821,9 @@ Seleção Brasileira de Acesso|Brazil national access football team	3t
 Ponte Internacional Brasil e Peru|Brazil-Peru Integration Bridge|Internacional Brasil e Peru|Brazil-Peru Integration	3Bo
 Brazitis Nunatak	3m
 Brazoria	3cnƇƲ
+USS Brazos|Brazos	3N
 Rio Brazos|Brazos River|Brazos	2r
 Brazos Island|Brazos	3i
-USS Brazos|Brazos	3N
 Brazos Valley Cavalry FC|Brazos Valley Cavalry	3t
 Brazsat Futebol Clube	3bt
 Brazuelo	3ceī

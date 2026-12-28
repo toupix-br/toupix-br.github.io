@@ -62,8 +62,8 @@ Boufféré	3ceĮ
 Bouflis Mansion	3u
 Bougaa	3cfħ
 Bougado	3ce
-Bougainville|Bougainville Island	1N
 USS Bougainville|Bougainville	3N
+Bougainville|Bougainville Island	1N
 Bougara	3cf
 Boughrood Motte	3k
 Boughton Island|Boughton	3i
@@ -103,11 +103,11 @@ Boularderie Island|Boularderie	3i
 Boulay-Moselle	3ceĮ
 Boulazac	3ceĮ
 Boulbon	3ceĮ
+USS Boulder|Boulder	3N
 Boulder Mountain|Boulder	3m
 Boulder River|Boulder	2r
 Boulder Peak|Boulder	3m
 Boulder Island|Boulder	3i
-USS Boulder|Boulder	3N
 Boulder Bridge|Boulder	3o
 Boulder	3Ƈ
 Boulder City	3cnƇ
@@ -230,12 +230,12 @@ Mount Bourgeau|Bourgeau	3m
 Bourg-en-Bresse Cathedral|Bourg-en-Bresse	3Bg
 Bourg-en-Bresse	3ce
 Bourgeois Nunataks	3m
-Catedral de Bourges|Bourges Cathedral|Bourges	1Bg
 Universidade de Bourges|University of Bourges|Bourges	3U
+Catedral de Bourges|Bourges Cathedral|Bourges	1Bg
 Bourges	3ce
-Bourges 18	3Ot
-Bourges Foot	3Ot
-Bourges Foot 18	3Ot
+Bourges 18	3Otǀ
+Bourges Foot	3Otǀ
+Bourges Foot 18	3Otǀ
 Lago do Bourget|Lac du Bourget|Bourget|du Bourget	2L
 Bourget	3cnĖ
 Bourghelles	3ceĮ
@@ -245,10 +245,10 @@ Bourglinster Castle|Bourglinster	3Bk
 Bourgneuf	3ceĮ
 Bourgneuf-en-Retz	3ceĮ
 Bourgogne	3NceĮ
-FC Bourgoin-Jallieu|Bourgoin-Jallieu	3Ot
+FC Bourgoin-Jallieu|Bourgoin-Jallieu	3Otǀ
 Bourgoin-Jallieu	3ceĮ
 Bourgondische kapel	3g
-FC Bourg-Péronnas|Football Bourg-en-Bresse Péronnas 01|Bourg-Péronnas	2Ot
+FC Bourg-Péronnas|Football Bourg-en-Bresse Péronnas 01|Bourg-Péronnas	2Otǀ
 Bourg-Saint-Andéol	3ceĮ
 Bourg-Saint-Maurice	3ceĮ
 Bourgtheroulde-Infreville	3ceĮ
@@ -265,9 +265,9 @@ Bourn Castle|Bourn	3Bk
 Bouřňák	3m
 Bournat park	3Bu
 Bournda National Park|Bournda	3BP
-Bourne	2cenrİƇƠ
 Rio Bourne|River Bourne|Bourne	3r
 River Bourne|Bourne	3r
+Bourne	2cenrİƇƠ
 Bourne Castle|Bourne	3Bk
 Bourne Bridge|Bourne	3Bo
 Abadia de Bourne|Bourne Abbey	3g

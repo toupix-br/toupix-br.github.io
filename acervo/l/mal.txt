@@ -8,9 +8,9 @@ Malá Baňa	3m
 Malabanan	3acŪ
 Malabanban Norte	3acŪ
 Malabang	3acŪ
+USS Malabar|Malabar	3N
 HMS Malabar|Malabar	2N
 Malabar Island|Malabar	3i
-USS Malabar|Malabar	3N
 Malabar	3NcnƇƖ
 Malabar Headland National Park|Malabar Headland	3BP
 Malá bašta	3m
@@ -233,7 +233,7 @@ Malattar River|Malattar	3r
 Malatya Museum|Malatya	3Bu
 Yeni Malatya Stadyumu|Malatya Arena	3E
 Malatya Inönü Stadi|Malatya İnönü Stadium|Malatya İnönü	3E
-Malatya Spor Kulübü|Malatyaspor	2t
+Malatya Spor Kulübü|Malatyaspor	2tǁ
 Malatya Turgut Özal University|Malatya Turgut Özal	3U
 Malaucène	3ceĮ
 Malau Dua Island|Pulau Malau Dua|Malau Dua	3i
@@ -844,7 +844,7 @@ Malchor	3m
 Malchow	3ceĤ
 Malchower See	3L
 Malchower Stadtmühle	3u
-Malchower SV	3Ot
+Malchower SV	3Otǀ
 Malcoci	3ceŰ
 Malcocinado	3ceī
 Malcolm Island|Malcolm	3i
@@ -918,7 +918,7 @@ Måleriyrkets museum|Måleriyrkets	3u
 Māler Kotla	3acĿ
 Malesco	3ceł
 Malesfelsen	3m
-SC Malesherbes|Malesherbes	3Ot
+SC Malesherbes|Malesherbes	3Otǀ
 Malesherbes	3ceĮ
 Maleshevo	2m
 FC Malesh Mikrevo|Malesh Mikrevo	3Ot
@@ -1118,6 +1118,7 @@ Parque Nacional Malka Mari|Malka Mari National Park|Malka Mari	3BP
 Malkamud	3m
 Malkāpur	2acĿ
 Malkara	3acƃ
+Malkara Belediyespor	3ǁ
 Malkera	3acĿ
 Malkerns	3cf
 Malkhoy-Yakha	3r
@@ -1145,9 +1146,9 @@ Mallammaduri	3cfš
 Mallam Sidi	3cfš
 Mallanganee National Park|Mallanganee	3BP
 Mallāpuram	3acĿ
+USS Mallard|Mallard	3N
 Mallard Peak|Mallard	3m
 HMS Mallard|Mallard	3N
-USS Mallard|Mallard	3N
 Mallare	3ceł
 Mallasamudram	3acĿ
 Mallasvesi	3L
@@ -1314,8 +1315,8 @@ Måløv	3ceĥ
 Malovan	3m
 Malovăţ	3ceŰ
 Malovel	3r
-Ponte Måløy|Måløy bridge|Måløy	3Bo
 USS Maloy|Maloy	3N
+Ponte Måløy|Måløy bridge|Måløy	3Bo
 Måløy	3ceŤ
 Maloyaroslavets	3ceŲ
 Maloyaz	3r
@@ -1381,7 +1382,7 @@ Maltengraben	3r
 Maltepe University|Maltepe	3U
 Maltepe	2acƃ
 Maltepe Hasan Polat Stadium|Maltepe Hasan Polat	3E
-Maltepespor	3t
+Maltepespor	3tǁ
 Malterdingen	3ceĤ
 Malters	3ceĚ
 Ilhas Maltesas|Maltese Islands|Maltesas|Maltese	2i

@@ -60,7 +60,7 @@ Karl Georg Gustav Willisen	3ĝ
 Karl Georg Gustav Wüstnei	3cy
 Karl Georg Heinrich Eduard Köchy	3W
 Karl-Georg Hemmerich	3Wmp
-Karl Lang|Karl Georg Herman Lang|Carl Lang	3Wcy
+Karl Lang|Karl Georg Herman Lang|Carl Lang	3Wcyǵ
 Karl Georg Jacob	1ě
 Carl Georg Jakob Sailer|Karl Georg Jakob Sailer	3W
 Karl Georg Jensen|Karl Jensen	1p
@@ -81,17 +81,17 @@ Karl Georg von Wächter	3W
 Karl Georg von Wichura	3ĝ
 Karl Georg Wingstrand	3cy
 Karl Georg Winkelblech	3cě
-Karl Georg Woldemar von Rosen	3W
+Karl Georg Woldemar von Rosen	3Wǵ
 Karl Georg Zschaetzsch	3Wf
 Karl Gerald van den Boogaart	3ct
 Karl Gerban	3EF
 Karl Gerber	3p
 Karl Gerhard	1Wamp
 Karl Gerhardt	3ads
-Karl Gerhold	3EF
+Karl Gerhold	3EFǣ
 Karl Gerke	3Eī
 Karl Gerlich	3c
-Karl Gerok	3W
+Karl Gerok	3Wǵ
 Karl Gerold	3W
 Karl Geroldinger	3hm
 Karl Gero von Urach|Prince Karl Gero, 3rd Duke of Urach	3r
@@ -101,7 +101,7 @@ Karl Gether Bomhoff	3c
 Karl Geurs	3d
 Karl Geusen	3r
 Karl Gewald	3c
-Karl Geyer	3CEF
+Karl Geyer	3CEFǯ
 Karl G. Fredriksson	3W
 Karl G. Grell|Karl Gottlieb Grell	3cy
 Karl G Gustafson	3a
@@ -113,7 +113,7 @@ Karl Giebel	3Om
 Karl Giesebrecht	3W
 Karl Giesen	3Om
 Karl Giesenhagen	3cy
-Karl Giesser	3EF
+Karl Giesser	3EFǯ
 Karl Gieth	3ps
 Karl Gildemeister	3r
 Karl Gilg	3EX
@@ -135,21 +135,21 @@ Karl Glinzer	3Wp
 Karl Glischinsky	3EU
 Karl Glitscher	3c
 Karl Glossy	3Wě
-Karl Glusman	2a
+Karl Glusman	2aǴǶ
 Karl Gottfried Mäser|Karl G. Maeser	3Ğ
 Karl G. Malmgren	3r
 Karl Gmelich	3p
 Karl G. Nilssen|Karl Nilssen	3ps
 Karl Göbel	3EĬ
-Karl Goddard	3EF
+Karl Goddard	3EFǏ
 Karl Godeg	3p
 Karl Godejohann	3m
 Karl Gödel|Carl Gödel	3p
-Karl Friedrich Ludwig Goedeke|Karl Goedeke	3W
+Karl Friedrich Ludwig Goedeke|Karl Goedeke	3Wǵ
 Karl Goehring	3E
 Karl Goepfart	3hmĨ
 Karl Gofferje	3m
-Karl Gola	3EF
+Karl Gola	3EFǣ
 Karl Goldammer	3p
 Karl Goldblat	3p
 Karl Goldmark	2hmĨ
@@ -175,7 +175,7 @@ Karl Gossweiler	3EF
 Karl-Gösta Johnson	3Eī
 Karl-Gösta Lindqvist	3r
 Karl Goswin Uphues|Goswin Karl Uphues	3f
-Karl Gotch	3E
+Karl Gotch	3Eǰ
 Karl-Göte Andersson	3p
 Karl Göte Bejemark	3s
 Karl Gottfried Brunotte	3m
@@ -184,13 +184,13 @@ Karl Gottfried Hagen	3cyĔ
 Karl Gottfried Hiller	3cy
 Karl Gottfried Jehnichen|Carl Gottfried Jehnichen	3W
 Karl Gottfried Kelle	3W
-Karl Gottfried Nadler	3W
+Karl Gottfried Nadler	3Wǵ
 Karl Gottfried Pauer	3ct
 Karl Gottfried Ritter	3W
 Karl Gottfried Salzmann	3mĨ
 Karl Gottfried Scheibert|Carl Gottfried Scheibert	3W
 Karl Gottfried Theodor Chladni	3W
-Karl Gottfried von Leitner	3Wě
+Karl Gottfried von Leitner	3Wěǵ
 Karl Gottfried Zimmermann	3cĔ
 Karl Gotthard Elverfeld	3W
 Karl Gotthard Grass	3Wp
@@ -277,9 +277,9 @@ Karl Gronau	3f
 Karl Gröning	3W
 Karl Grönstedt	3m
 Karl Groom	3mu
-Karl Groos	3fě
+Karl Groos	3fěǽ
 Karl Grosch	3c
-Karl Groß	2EFs
+Karl Groß	2EFsǣ
 Karl Grosser	3r
 Karl Grossmann	3m
 Karl Gruber	2EWcryĝ
@@ -288,7 +288,7 @@ Karl Grün	3Wfě
 Karl Grünberg	2WcyĔĴ
 Karl Grunder	3W
 Karl Grune	3ad
-Karl Grunert|Carl Grunert	3Wa
+Karl Grunert|Carl Grunert	3Waǵ
 Karl Grünn	3W
 Karl Grünwedel	3p
 Karl Gschwind	3EU
@@ -315,7 +315,7 @@ Karl-Günter Möpert	3s
 Karl Günter Simon	1W
 Karl Günter Werber	3W
 Karl Günter Wolf	1s
-Karl Günther	1Oam
+Karl Günther	1Oamǳ
 Karl-Günther Heimsoth	3WĔ
 Karl Günther Hufnagel	3W
 Karl-Günther von Hase	3W
@@ -323,7 +323,7 @@ Karl Günther Weitzel|Günther Weitzel	3cy
 Karl Günther Zimmer	3cy
 Karl Gurnyak	3a
 Karl Gurt	3p
-Karl Gußner	3EF
+Karl Gußner	3EFǣ
 Karl Gussow	3p
 Karl Gustaf Bergström	3m
 Karl-Gustaf Björk	3Eī
@@ -342,7 +342,7 @@ Karl-Gustaf Ringblom	3p
 Karl Gustaf Scherman	3ě
 Karl Gustaf Sirén	3W
 Karl Gustaf Sjölin	3Wm
-Karl Gustafsson	3EF
+Karl Gustafsson	3EFǮ
 Karl Gustaf Strandberg	3p
 Karl-Gustaf Svensson	3E
 Karl Gustaf Vinqvist	3EG
@@ -402,7 +402,7 @@ Carl Gustav Sanio|Karl Gustav Sanio	3cyĔ
 Karl Gustav Schulz	3W
 Carl Gustav Schwetschke|Karl Gustav Schwetschke	3W
 Karl Gustav Veesenmeyer	3cy
-Karl Gustav Vollmoeller|Karl Vollmoeller	3EPWc
+Karl Gustav Vollmoeller|Karl Vollmoeller	3EPWcǵ
 Karl-Gustav von Alfthan	3E
 Karl Gustav von Hille	3W
 Karl Gustav von Löwenwolde	3ĝ
@@ -413,10 +413,10 @@ Karl Gustav Wilhelm Stenzel	3cy
 Karl Gustav Zachris Levander	3m
 Karl Gustav Zeuthen	3c
 Karl Güterbock|Carl Eduard Güterbock	3ě
-Karl Guthe Jansky	2c
+Karl Guthe Jansky	2cǽ
 Karl Gutmann|Carl Gutmann	3c
 Karl Guttmann	3Wa
-Karl Ferdinand Gutzkow|Karl Gutzkow	2W
+Karl Ferdinand Gutzkow|Karl Gutzkow	2Wǵ
 Karl Gützlaff	2W
 Karl Gylling	3m
 Karl Gyurkowicz	3EF

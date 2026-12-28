@@ -3,7 +3,7 @@ Breabag	3m
 Bread Museum|Bread	3Bu
 Bread Ahead	3M
 Breadalbane	3N
-Breadalbane F.C.|Breadalbane	3Otā
+Breadalbane F.C.|Breadalbane	3Otāǁ
 Brea de Aragón	3ceī
 Lake Breaden|Breaden	3L
 Brea de Tajo	3ceī
@@ -14,10 +14,10 @@ Bread of Life Church in Taipei	3g
 Bread of Life Ministries International	3g
 Breakaway	3M
 Mount Breakenridge|Breakenridge	3m
+USS Breaker|Breaker	3N
 Breaker Island|Breaker	3i
 Mount Breaker|Breaker	3m
 Breaker Mountain|Breaker	3m
-USS Breaker|Breaker	3N
 The Breakers	3Bu
 Breakeyville	3cnĖ
 Breakfast Creek	3r
@@ -27,8 +27,8 @@ Breakneck Hill	3m
 Breakneck Ridge	3m
 Breaksea Island|Breaksea	3i
 Breakulen	3m
-Breakwater Island|Breakwater	3i
 USS Breakwater|Breakwater	3N
+Breakwater Island|Breakwater	3i
 Bréal-sous-Montfort	3ceĮ
 USS Bream|Bream	3N
 HMS Bream|Bream	3N
@@ -90,9 +90,9 @@ Breck|Breck Shampoo	3M
 Breckenridge	2cnƇƔƢƣƲ
 Breckenridge Hills	3cnƇƤ
 Breckerfeld	3ceĤ
+USS Breckinridge|Breckinridge	3N
 Breckinridge Peak|Breckinridge	3m
 Mount Breckinridge|Breckinridge	3m
-USS Breckinridge|Breckinridge	3N
 Breckinridge Center	3cnƇƞ
 Brecksville	3cnƇƬ
 Brecksville-Northfield High Level Bridge|Brecksville-Northfield High Level	3o
@@ -104,8 +104,8 @@ Brecon	3ceİ
 Brecon Mountain Railway	3Bu
 MV Breconshire|Breconshire	3N
 Lac Brécourt|Brécourt	3L
-Brecqhou	2i
 Burhou|Brecqhou	2i
+Brecqhou	2i
 Břecštejn	3Bk
 Bréda	2rīł
 HMS Breda|Breda	2N
@@ -158,8 +158,8 @@ Breeze Tower	3ABT
 Breezy Point	3cnƇƣ
 Breg	2r
 Monte Bregagno|Bregagno	3m
-Bregalnica	2r
 FK Bregalnica Štip|FK Bregalnica|Bregalnica Štip|Bregalnica	2Ot
+Bregalnica	2r
 FK Bregalnica 2008|Bregalnica 2008	3Ot
 FK Bregalnica Delčevo|Bregalnica Delčevo	3Ot
 Bregana	3ceĹ
@@ -180,8 +180,8 @@ Bregovo	3ceđ
 Breguzzo	3ceł
 Bréhal	3ceĮ
 Bréhand	3ceĮ
-Bréhat	3i
 Lac Bréhat|Bréhat	3L
+Bréhat	3i
 Île de Bréhat|Bréhat	3N
 Breheimen National Park|Breheimen	2BP
 Breheimsenteret	3Bu
@@ -300,11 +300,11 @@ Brembo	2r
 Breme	3ceł
 Bremecke	3r
 Universidade de Bremen|University of Bremen|Bremen	2U
+Bremen|MS Bremen	2NnƇƗƜƬ
 Bremen Cathedral|Bremen	2Bg
 SS Bremen|Bremen	2N
 Bremen Island|Bremen	3i
-Bremen|MS Bremen	2NnƇƗƜƬ
-Bremen 1860|ATSV 1860 Bremen	3Ot
+Bremen 1860|ATSV 1860 Bremen	3Otǀ
 Bremena	3r
 Bremen-Burg railway bridge|Bremen-Burg railway	3o
 Bremen cog	3N
@@ -315,13 +315,13 @@ Bremen University of Applied Sciences|Hochschule Bremen	3U
 Bremer River|Bremer	2r
 Bremer Island|Bremer	3i
 Bremer Geschichtenhaus	3u
-FC Bremerhaven|Bremerhaven	3Ot
+FC Bremerhaven|Bremerhaven	3Otǀ
 MV Bremerhaven|Bremerhaven	3N
 Bremerhaven–Bederkesa railway line	3Bu
 Bremerhaven Radar Tower	3BT
 Bremer River Rail Bridge|Bremer River Rail	3o
 Bremer Rundfunkmuseum	3u
-Bremer SV	3Ot
+Bremer SV	3Otǀ
 USS Bremerton|Bremerton	3N
 Bremerton	3cnƇ
 Bremervörde Castle|Bremervörde	3Bk
@@ -331,9 +331,9 @@ Bremgarten	3ceĚ
 Bremgarten railroad bridge|Bremgarten railroad	3o
 Bremhill	3ceİ
 Bremner River|Bremner	3r
+MS Bremnes|Bremnes	3N
 Bremnes Church|Bremnes	3Bg
 Bremnes	3N
-MS Bremnes|Bremnes	3N
 Bremnestua	3m
 Bremsnes Church|Bremsnes	3Bg
 Bremstein	3m
@@ -357,8 +357,8 @@ Brenham Heritage Museum|Brenham Heritage	3u
 Brenibba	3m
 Brenna	3cełŬ
 Brenna Chapel	3g
-Mount Brennan|Brennan	3m
 USS Brennan|Brennan	3N
+Mount Brennan|Brennan	3m
 Brennåsen	3m
 Brennberg	3ceĤ
 Brenne	2r
@@ -391,8 +391,8 @@ Brenta	1cerł
 Brenta Spire	3m
 Brentenjoch	3m
 Brentenköpfe	3m
-Brentford Football Club|Brentford F.C.|Brentford	1Otā
 Ilha Brentford|Brentford Ait|Brentford	3i
+Brentford Football Club|Brentford F.C.|Brentford	1Otā
 Brentford	3ceİ
 Brentino Belluno	3ceł
 Brent Knoll	3cemİ

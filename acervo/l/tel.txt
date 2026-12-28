@@ -58,7 +58,7 @@ Telecommunicatiemuseum	3u
 Telecommunications Museum MuT	3u
 Telecommunication Tower Aarhus	3BT
 Télécom Saint-Étienne	3U
-Telefoncular FC|Telefoncular	3t
+Telefoncular FC|Telefoncular	3tǁ
 Telefónia Múzeum	3u
 Telefónica Blue	3N
 Telefon Rocks	3i
@@ -85,7 +85,7 @@ Telele	3i
 Telelyu	3r
 HMS Telemachus|Telemachus	3N
 Telêmaco Borba	3c
-Telêmaco Borba Esporte Clube	3bt
+Telêmaco Borba Esporte Clube	3btǃ
 Telemann-Museum	3Bu
 Telemark Museum|Telemark	3Bu
 Telemax	3BT
@@ -253,6 +253,7 @@ Tel Temes	3m
 Telti	3ceł
 Teltipán de Juárez	3cnŜ
 Teltow	3ceĤ
+Teltower FV 1913	3ǀ
 Teltschik Tower	3BT
 Telugu Saamskruthika Niketanam	3Bu
 Telugu Talli Flyover	3o

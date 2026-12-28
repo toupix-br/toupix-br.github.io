@@ -12,8 +12,8 @@ Leibniz-Zentrum für Archäologie	3u
 Leibstadt	3ceĚ
 Leica Gallery Prague	3u
 Universidade de Leicester|University of Leicester|Leicester	2U
-Catedral de Leicester|Leicester Cathedral|Leicester	2Bg
 Castelo de Leicester|Leicester Castle|Leicester	3Bk
+Catedral de Leicester|Leicester Cathedral|Leicester	2Bg
 Leicester	2inƇƠ
 Leicester Celtic A.F.C.|Leicester Celtic	3Ot
 Leicester City Football Club|Leicester City F.C.|Leicester City	1Otā
@@ -26,9 +26,9 @@ Leicești	3ceŰ
 Leichelberg	3m
 Leicheng	3acĞ
 Lei Cheng Uk Han Tomb Museum|Lei Cheng Uk Han Tomb	3Bu
+Mount Leichhardt|Leichhardt	3m
 Leichhardt River|Leichhardt	3r
 Leichhardt Falls|Leichhardt	3BC
-Mount Leichhardt|Leichhardt	3m
 Leichlingen	3ceĤ
 Leidbachhorn	3m
 Universidade de Leiden|Leiden University|Leiden	1U
@@ -99,8 +99,8 @@ Leinli Bridge|Leinli	3o
 Leinnerhaus	3u
 Leinøya	3i
 Leinpfadbrücke	3o
-Mount Leinster|Leinster	3m
 RMS Leinster|Leinster	3N
+Mount Leinster|Leinster	3m
 MV Leinster|Leinster	3N
 Leinster	3cċ
 Leinster House	2Bk
@@ -118,11 +118,12 @@ Leipsic River|Leipsic	3r
 Leipsic	3cnƇƬ
 Leipsoí	3ceĵ
 Universidade de Leipzig|Leipzig University|Leipzig	1U
+SC Leipzig|Leipzig	3Otǀ
 Leipzig|German cruiser Leipzig	2N
-SC Leipzig|Leipzig	3Ot
 Leipzig Peak|Leipzig	3m
 Leipziger BC 1893	3t
 Leipziger palace in Wrocław	3k
+Leipziger SV 1899	3ǀ
 Leipziger Turm	3T
 Leipzig Panometer	3Bu
 Leipzig University of Applied Sciences	3U
@@ -206,6 +207,6 @@ Leivonmäki	3ceĭ
 Leiwen	3ceĤ
 Leixlip Castle|Leixlip	3Bk
 Leixlip	3ce
-Leixões Sport Club|Leixões S.C.	2O
+Leixões Sport Club|Leixões S.C.	2Oǁ
 Leiyang	3acĞ
 Leizhou Museum|Leizhou	3u

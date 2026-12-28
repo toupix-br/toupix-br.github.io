@@ -1,3 +1,6 @@
+Maj	3ȏ
+Laba|Maja	3ȇ
+Maja	3ȇ
 Maja Adam Ilić	3EV
 Maja Adamsen	3EĬ
 Maja Adamska	3cly
@@ -8,7 +11,7 @@ Maja Andersson	3E
 Maja Anette Flønes Monsen	3W
 Maja Angelovska	3EFj
 Maja Anić	3ES
-Maja Apostoloska	3W
+Maja Apostoloska	3Wǵ
 Maja Arehn	3a
 Maja Åskag	3Eī
 Maja Åström	3EFgj
@@ -25,7 +28,7 @@ Maja Berg	3E
 Maja Betz	3E
 Maja Beutler	3W
 Maja Bezjak	3Wn
-Maja Blagdan	3mĒ
+Maja Blagdan	3mĒȀ
 Maja Blagovič	3a
 Maja Blazej	3Eī
 Maja Bodin	3EFj
@@ -50,7 +53,9 @@ Maja Christiansen	3a
 Maja Ćirić	3E
 Maja Classen	3d
 Maja Čučković Draškić	3a
+Maja Cukic	3Ǵ
 Maja Cvetković	3m
+Maja Cvjetković	3Ǵ
 Maja Dahlqvist	2E
 Maja Darmstadt	3ES
 Maja Derlink	3cy
@@ -73,7 +78,7 @@ Maja Flagstad	3hmĨ
 Maja Forsum	3p
 Maja Francis	3mĨ
 Maja Freundlich	3a
-Maja Frykowska	3a
+Maja Frykowska	3aǴ
 Maja Furu Sæteren	3E
 Maja Gadelius	3a
 Maja Gajic	3Eī
@@ -85,7 +90,7 @@ Maja Gjurova	3EFj
 Maja Gløersen	3m
 Maja Gluščević	3W
 Maja Göpel	3ě
-Maja Göthberg	3EFj
+Maja Göthberg	3EFjǯ
 Maja Graniszewska	3cly
 Maja Granvik|Maria Granvik	3m
 Maja Green	3EFj
@@ -96,7 +101,7 @@ Maja Gullstrand	3m
 Maja Gunn	3e
 Maja Gunvor Erlandsen	3E
 Maja Guštin	3EV
-Maja Haderlap	2W
+Maja Haderlap	2Wǵ
 Maja Håge	3am
 Maja Hagemann	3EFj
 Maja Hagerman	3Wdě
@@ -104,7 +109,7 @@ Maja Hamplová	3a
 Maja Heller Schucan	3s
 Maja Hendrickx	3a
 Maja Henriksson	3EFj
-Maja Herman Sekulić	3W
+Maja Herman Sekulić	3Wǵ
 Maja Heurling	3m
 Maja Hieke	3a
 Maja Hill	3p
@@ -131,6 +136,7 @@ Maja Jaku	3m
 Maja Jantar	3am
 Maja Jelčić	3EFj
 Maja Jerlström	3a
+Majaji	3ǻ
 Maja Johansson	2EFaj
 Maja Joščak	3EFj
 Maja Jovanović	3a
@@ -173,9 +179,10 @@ Maja Kuczyńska	3E
 Maja Kutleša	3EK
 Maja Landin	3EFj
 Maja Lapkass	3E
-Maja Lardner	3EFj
+Maja Lardner	3EFjǬ
 Maja Larsson	3W
 Maja Lasić	3cly
+Maja Latinović	3Ǵ
 Maja Lee Langvad	3W
 Maja Lehrer	3a
 Maja Lidia Kossakowska	3W
@@ -225,13 +232,14 @@ Maja Murić	3ET
 Majan	3m
 Maja Nagelowa	3p
 Maj Andersson	3Wr
-Majandra Delfino	2am
+Majandra Delfino	2amǷ
 Maja Nekić	3a
 Majane Lijane	3E
 Maja Neuenschwander	3E
 Maja Nielsen	3Wa
 Maja Nikolić	3m
 Maja Nilsson	3Eī
+Maja Nilsson Lindelöf	3ǲ
 Majan Jelvani	3EĪ
 Maja Nöhrer	3EV
 Maja Nordahl	3EFj
@@ -268,6 +276,7 @@ Maja Poljak	3EV
 Maja Popielarska	3r
 Maja Posavec	3ad
 Maja Prettner	3d
+Majar	3ȇ
 Maja Radenković	3ET
 Maja Radovanlija	3mu
 Maja Rakočević Cvijanov	3s
@@ -281,6 +290,7 @@ Maja Riepl-Schmidt	3ě
 Maja Rindshøj	3E
 Maj Arnell	3p
 Maja Rogemyr	3Eī
+Majaron	3ȇ
 Maja Rosko	3EV
 Maja Rung	3a
 Maja Ruznic	3p
@@ -307,13 +317,14 @@ Maja Siegenthaler	3E
 Maja Sielaff	3E
 Maja Sikorowska	3m
 Maja Simanić	3EV
+Maja Šimec	3Ǵ
 Maja Simić	3EV
 Maja Šipovac	3a
 Maja Sjöberg	3p
 Maja Škorić	3EK
 Maja Slatinšek	3m
 Maja Ślepowrońska	3E
-Maja Słodzińska	3Eī
+Maja Słodzińska	3EīǴ
 Maja Smoltczyk	3s
 Maja Smrekar	3s
 Maja Snis	3p
@@ -330,7 +341,7 @@ Maja Stage Nielsen	3E
 Maja Stankovska	3EFj
 Maja Stark	3Eĭ
 Maja Staśko	3W
-Maja Sternad	3EFj
+Maja Sternad	3EFjǣ
 Maja Stimac	3E
 Maja Stipančević	3EFj
 Maja Stolić	3am
@@ -343,6 +354,7 @@ Maja Šubic	3p
 Maja Šuput	3m
 Maja Svetik	3E
 Maja Sviben	3W
+Maja Synke Meinert	3Ǵ
 Maja Synnergren	3p
 Maja Szajdek	3E
 Maja Szopa	3a
@@ -371,7 +383,7 @@ Maja Velšicová	3am
 Maja Veršeć	3E
 Maja Vervoort	3Wě
 Maja Vidaković Lalić	3r
-Maja Vidmar	3EW
+Maja Vidmar	3EWǵ
 Maja Viström	3E
 Maja Vodanovic	3p
 Maja Voigt	3Eī
@@ -398,7 +410,7 @@ Maja Włoszczowska	2EĬ
 Maya Wodecka|Maja Wodecka	3aě
 Maja Wolny	3W
 Maja Wolska	3a
-Majaz	3W
+Majaz	3Wǵ
 Maja Zakariassen	3a
 Maja Založnik	3m
 Maja Zebić	3E
@@ -413,6 +425,7 @@ Maj Boillin	3EK
 Maj-Briht Bergström-Walan	3Ĕě
 Maj Bring	3W
 Majbrit Nielsen	3ES
+Maj-Britt	3ȏ
 Maj Britt Andersen	3mĒ
 Maj-Britt Bæhrendtz	3W
 Maj-Britt Bergqvist	3E
@@ -442,13 +455,20 @@ Maj-Britt Wikström-Nikander	3W
 Maj-Britt Zacharias	3EK
 Majbrit Zeuthen Søgaard	3cly
 Maj Bylock	3WĴ
+Majcen	3ȇ
+Majcherek	3ȇ
+Majchrowski	3ȇ
+Majchrzak	3ȇ
+Majchrzycki	3ȇ
 Maj Crnkič	3E
+Majczen	3ȇ
+Majda	3ȇ
 Majda Aboulumosha	3a
 Majda Ankele	3E
 Majda Arh	3m
 Majda Artač Sturman	3W
 Majda Chebaraka	3EN
-Majidadim ibne Alatir|Majd ad-Dīn Ibn Athir	3Wě
+Majidadim ibne Alatir|Majd ad-Dīn Ibn Athir	3Wěǵ
 Majda Dobovišek-Škodnik	3a
 Majda Dobravec-Lajovic	3r
 Majda Grbac	3a
@@ -461,12 +481,13 @@ Majda Kregar	3r
 Majda Kurnik	3p
 Majdala	3m
 Majd al-Din al-Najafi al-Isfahani	3W
-Majd al-Dîn Baghdâdî	3W
-Majd al-Dīn Hamgar	3W
+Majd al-Dîn Baghdâdî	3Wǵ
+Majd al-Dīn Hamgar	3Wǵ
 Majdal Nateel	3p
-Majd Al-Otaibi	3EFj
+Majd Al-Otaibi	3EFjǬ
 Majda Mehmedović	2E
 Majda Milak	3E
+Majdan	3ȇ
 Majda Petan	3m
 Majda Petrič Facchinetti	3m
 Majda Potokar	3a
@@ -477,15 +498,17 @@ Majda Škrlec	3hm
 Majda Tusar	3a
 Majda Zavadlav	3a
 Majda Zekan	3E
+Majdecki	3ȇ
 Majd Eddin Ghazal	2Eī
-Majd Homsi	3EF
-Majdi Al-Attar	3EF
+Majd Homsi	3EFǬ
+Majdi Al-Attar	3EFǬ
 Majdi al-Hilali	3W
+Majdič	3ȇ
 Majdi Du'aybis	3W
 Majdi Machmouchi	3a
-Majdi Mosrati	3EF
+Majdi Mosrati	3EFǪ
 Majdi Sabir	3W
-Majdi Siddiq	3EF
+Majdi Siddiq	3EFǬǯ
 Majdi Smiri	3adm
 Majdi Toumi	3EV
 Majd Makkī	3W
@@ -495,63 +518,65 @@ Maj-Doris Rimpi	3a
 Majdouline El Allaoui	3E
 Majdouline Idrissi	3a
 Majdouline Sbaï	3ě
+Majecki	3ȇ
+Majed	3Ȍ
 Majed Abdulla	3EF
-Majed Abdullah	2CEF
+Majed Abdullah	2CEFǬǮ
 Majed Abdul Rahim Habib Ullah	3E
-Majed Abo Malihah	3EFg
+Majed Abo Malihah	3EFgǬ
 Majed Abu Maraheel	3Eī
 Majed Abu Sidu	3EF
-Majed Al-Amri	3EF
-Majed Al-Deeni	3EF
-Majed Al-Ghamdi	3EFg
+Majed Al-Amri	3EFǬǭ
+Majed Al-Deeni	3EFǬ
+Majed Al-Ghamdi	3EFgǬ
 Majed Algharabawy	3W
-Majed Al Haj	3EF
-Majed Al-Hazzani	3EF
-Majed Al-Jaaferi	3EF
-Majed Al-Khaibari	3EF
-Majed Al-Marhoum	3EF
-Majed Al-Mohammed	3EF
-Majed Al-Najrani	3EF
-Majed Al-Qahtani	3EF
+Majed Al Haj	3EFǬ
+Majed Al-Hazzani	3EFǬ
+Majed Al-Jaaferi	3EFǬ
+Majed Al-Khaibari	3EFǬ
+Majed Al-Marhoum	3EFǬ
+Majed Al-Mohammed	3EFǬ
+Majed Al-Najrani	3EFǬ
+Majed Al-Qahtani	3EFǬ
 Majed Al-Tamimi	3E
 Majed Al-Taqi	3E
 Majed Altell	3EX
-Majed Aman	3EF
-Majed Assiri	3EF
+Majed Aman	3EFǬ
+Majed Assiri	3EFǬ
 Majed Bamya	3W
-Majed Belal	3EF
+Majed Belal	3EFǬ
 Majed Chergui	3c
-Majed Dawran	3EF
+Majed Dawran	3EFǬ
 Majed El Madani	3am
 Majede Motalebi	3Wp
-Majed Farasani	3EF
+Majed Farasani	3EFǬ
 Majed Hamza	3E
-Majed Hassan	3EF
-Majed Hazazi|Majed Hazzazi	3EF
-Majed Jawad	3EF
-Majed Kanabah	3EF
+Majed Hassan	3EFǬǯ
+Majed Hazazi|Majed Hazzazi	3EFǬ
+Majed Jawad	3EFǬ
+Majed Kanabah	3EFǬ
 Majed Kilani	3ET
-Majed Mansor	3EF
-Majed Naseeb	3EF
+Majed Mansor	3EFǬ
+Majed Naseeb	3EFǬ
 Majed Neisi	3d
-Majed Osman	3EF
-Majed Qasheesh	3EF
+Majed Osman	3EFǬ
+Majed Qasheesh	3EFǬ
 Majed Radhi Al-Sayed	3Eī
-Majed Rashed	3EF
+Majed Rashed	3EFǬǯ
 Majed Saeed Sultan	3E
-Majed Suroor	3EF
+Majed Suroor	3EFǬ
 Majed Veysel	3r
 Majeed Ali	3EF
-Majeed Amjad	3W
-Majeed Ashimeru	3EF
-Majeed Issah	3EF
+Majeed Amjad	3Wǵ
+Majeed Ashimeru	3EFǪǯ
+Majeed Issah	3EFǪ
 Majeed Jahangir	3E
 Majeed Marhoon	3mĀ
 Majeed Zuwair	3EF
 Majeeed	3m
 Majek Fashek	3māķ
-Majel Barrett-Roddenberry|Majel Barrett	2a
-Majel Coleman	3a
+Majel Barrett-Roddenberry|Majel Barrett	2aǷ
+Majel Coleman	3aǷ
 Majel Davidson	3p
 Majella Brown	3EV
 Majella Cullinane	3W
@@ -562,8 +587,16 @@ Majella O'Donnell	3m
 Majella Stockhausen	3mĨ
 Majel Lustenhouwer	3hm
 Majemite Omagbaluwaje	3E
+Majer	3ȇ
 Majer Bogdański	3m
+Majerčák	3ȇ
+Majerič	3ȇ
+Majerle	3ȇ
+Majerník	3ȇ
 Majer Samuel Bałaban	3ě
+Majerski	3ȇ
+Majerus	3Ȃ
+Majeský	3ȇ
 Master Majestatis|Majestatis	3s
 Majestic	3Dm
 Majestica	3m
@@ -571,6 +604,7 @@ Majestic Vanguard	3m
 Majesty	35m
 Majesty Rose	3m
 Majeti Fetrie	3E
+Majewska	3ȇ
 Maj Fagerberg	3W
 Maj Fant	3W
 Maj Forsberg	3EK
@@ -586,7 +620,7 @@ Majhi Sawaiyan	3E
 Maj Howardsen	3EN
 Ma Ji	3a
 Ma Jia	2ENWmī
-Ma Jian	2EKWp
+Ma Jian	2EKWpǵ
 Ma Jianfei	3E
 Ma Jiang Bao	3W
 Ma Jianjun	3E
@@ -600,6 +634,7 @@ Majical Cloudz	3m
 MaJic Dorsey	3EK
 Majic Massey	3m
 Majid	3m
+Majida	2ȌȎ
 Majid Abdol-Azizi	3a
 Majid Abdolhosseini	3EM
 Majida Benkirane	3Wad
@@ -619,34 +654,34 @@ Majid Al Ansari	3a
 Majid al-Attar	3W
 Majīd al-Barghūthī	3W
 Majid Ali	3E
-Majid Aliyari	3EF
+Majid Aliyari	3EFǬ
 Majid Al-Khamis	3E
 Majid Al-Majid	3m
 Majid Al Mohandis	3am
 Majid Al-Samrai	3W
 Majida Maayouf	3Eī
 Majida Najam	3a
-Majid Ariff	3EF
+Majid Ariff	3EFǬ
 Majid Askari	3E
 Majid Askari Hesni	3cy
-Majid Ayoubi	3EF
-Majid Bagherinia	3CEF
+Majid Ayoubi	3EFǬ
+Majid Bagherinia	3CEFǬ
 Majid Bahrami	3a
-Majid Bajelan	3EF
+Majid Bajelan	3EFǬ
 Majid Banifatemeh	3m
 Majid Barzegar	3Wd
 Majid Basim Mohamed Abuharrah	3EĬ
-Majid Basirat	3EF
+Majid Basirat	3EFǬ
 Majid Behbudov|Mejid Behbudov	3m
 Majid Beheshti	3ad
 Majid Bekkas	3mĀ
 Majid Berhila	3a
-Majid Bishkar	3EF
+Majid Bishkar	3EFǬǯ
 Mājid Dajānī	3W
 Majid Dastan	3E
 Majid Davaami	3W
 Majid Derakhshani	3m
-Majid Eidi	3EF
+Majid Eidi	3EFǬ
 Majid El Houssi	3W
 Majid Entezami	3mē
 Majid Esmaeili	3Wd
@@ -659,39 +694,39 @@ Majid Gharizadeh	3d
 Majid Ghassemi	3ě
 Majid Gheidi	3E
 Majid Gheisari	3W
-Majid Gholami	3EFg
-Majid Gholamnejad	3EF
+Majid Gholami	3EFgǬ
+Majid Gholamnejad	3EFǬ
 Majid Habib	3E
 Majid Habibi	3a
-Majid Hajibandeh	3EF
+Majid Hajibandeh	3EFǬ
 Majid Hajizadeh	3a
-Majid Halvaei	3EF
+Majid Halvaei	3EFǬǭ
 Majid Hamad Amin Jamil	3Ĕ
 Majid Haq	3E
 Majīd Ḥasīsī	3W
-Majid Heidari	3EF
-Majid Hosseini	2EFW
-Majid Hosseinipour	3CEF
+Majid Heidari	3EFǬ
+Majid Hosseini	2EFWǬǭ
+Majid Hosseinipour	3CEFǬ
 Majid Husain	3c
 Majidi Ibn Zahir	3W
 Majid Jafari	3a
-Majid Jahangir	3a
-Majid Jahanpour	3CEF
-Majid Jalali	3CEF
+Majid Jahangir	3aǳ
+Majid Jahanpour	3CEFǬ
+Majid Jalali	3CEFǬ
 Majid Jamali Fashi	3EU
 Majid Javanmard	3d
 Majid Jelili	3EU
 Majid Jordan	3m
-Majid Kalakani	3W
+Majid Kalakani	3Wǵ
 Majid Kessab	3a
 Majid Khan	2E
 Majid Kharatha	3m
-Majid Khodabandelou	3EF
+Majid Khodabandelou	3EFǬ
 Majid Khodaei	3E
 Majid Kiani	3m
 Majid Latif al-Qaysi	3W
-Majid Latifi	3EF
-Majid Maayouf	3EF
+Majid Latifi	3EFǬ
+Majid Maayouf	3EFǬ
 Majid Majeed	3E
 Majid Majidi	2ad
 Majid Michel	3a
@@ -705,22 +740,22 @@ Majid Moshiri	3a
 Majid Movaghar	3W
 Majid Mowlania	3m
 Majid Mozaffari	3ad
-Majid Musisi	3EF
+Majid Musisi	3EFǪǮ
 Majid Nadirkhanloo	3cy
-Majid Naficy	3W
+Majid Naficy	3Wǵ
 Majid Naini	3W
-Majid Namjoo-Motlagh	3CEF
+Majid Namjoo-Motlagh	3CEFǬǯ
 Majid Naseri	3EĬ
-Majid Nasiri	3EF
+Majid Nasiri	3EFǬ
 Majid Navaian	3cy
 Majid Nazempour	3m
-Majid Noormohammadi	3EF
+Majid Noormohammadi	3EFǬ
 Majid Owji	3Wd
 Majid Panahi	3a
 Majid Pedram	3cy
 Majid Potki	3a
 Majid Qodiri	3W
-Majid Rabah	3EF
+Majid Rabah	3EFǢ
 Majid Rahimian	3EK
 Majid Rahnema	3ě
 Majid Rasulov	3ct
@@ -729,12 +764,12 @@ Majidreza Ehteshamzadeh	3E
 Majid Rezaei	3EFg
 Majid Reza Khoshkholgh	3cy
 Majidreza Mostafavi	3d
-Majid Sabzi	3EF
+Majid Sabzi	3EFǬ
 Majid Sadeghi	3EK
-Majid Saleh	3CEF
+Majid Saleh	3CEFǬ
 Majid Salehi	3Wad
 Majid Samarrai	3W
-Madjid Samii|Majid Samii	3WcĔ
+Madjid Samii|Majid Samii	3WcĔǽ
 Majid Sattar	3W
 Majid Shahriari	3ac
 Majid Shamkhalov	3Wa
@@ -742,9 +777,9 @@ Majid Sharif	3W
 Majid Shayesteh	3a
 Majid Soltanpour	3EF
 Majid Tafreshi	3ě
-Majid Tajik	3EF
+Majid Tajik	3EFǬ
 Majid Tavakoli	3d
-Majid Tikdarinejad	3EF
+Majid Tikdarinejad	3EFǬ
 Majid Torkan	3E
 Majid Tubya	3W
 Majid-ul Haq	3ĝ
@@ -775,7 +810,7 @@ Ma Jinping	3E
 Majintha B. Madawala	3cy
 Ma Jir Bo	3p
 Majit Aitbaev	3W
-Majit Gafuri	2W
+Majit Gafuri	2Wǵ
 Majith	3d
 Majit Karimov	3W
 Majiziya Bhanu	3E
@@ -795,7 +830,7 @@ Majkel Peci	3EF
 Majken Åberg	3E
 Majken Asmussen	3EV
 Majken Christiansen	3mĀ
-Majken Johansson	3W
+Majken Johansson	3Wǵ
 Majken Pollack	3a
 Majken Smith	3EN
 Majken Söderlund Larsson	3Eī
@@ -806,23 +841,26 @@ Majken Torkeli	3a
 Majken van Bruggen	3W
 Majken Vange	3E
 Majk Faust	3EK
-Majk Johansen|Maik Yohansen	3W
+Majk Johansen|Maik Yohansen	3Wǵ
 Majk Moti	3mu
 Maj Kondrič	3E
 Maj Kovačevič	3EK
+Majkowski	3ȇ
 Majk Spirit	3m
 Maj Kuhlefelt	3e
 Maj Lagerheim	3W
 Majlajdo Gala	3n
 Maj Larsson	3Wam
+Majláth	3ȇ
 Majla Zeneli	3W
 Maj-Lena Lundström	3Eī
+Maj-Len Grönholm	3Ǵ
 Maj-Len Helin	3E
 Majlinda Agaj	3a
 Majlinda Bregasi	3W
 Majlinda Bregu	3ě
 Majlinda Kelmendi	2E
-Majlinda Nana Rama	3W
+Majlinda Nana Rama	3Wǵ
 Maj Lindman	3WsĴ
 Maj Lindström	3Oam
 Maj-Lis Ehnberg	3W
@@ -840,6 +878,7 @@ Maj Lund Jepsen	3E
 Maj Mittendorfer	3EF
 Majna Sevnik Firšt	3n
 Maj Nielsen	3E
+Majnik	3ȇ
 Maj Norén	3p
 Majnu	3ad
 Majnun Gorakhpuri	3W
@@ -849,20 +888,23 @@ Majo Dizdar	3W
 Majoe	3m
 Majoie Ayi	3m
 Majoie Hajary	3mĨ
+Majoie Houndji	3ǲ
 Majok Deng	3EK
 Majok Gum	3EK
 Majok Majok	3EK
 Majok Tulba	3W
 Majolka Šuklje	3a
 Maj Olsen	3W
-Ma Jong-gi	3WĔ
+Ma Jong-gi	3WĔǵ
 Ma Jong-u	3EF
+Majoor	3Ȃȉ
 Majoos	3m
 Major Accident	3mċ
 Major Albert Rugby Pratt	3ě
 Major Allen	3EĮ
+Majorana	3ȁ
 Major Applewhite	3EĪ
-Major Assé	3a
+Major Assé	3aǳ
 Major Bill Smith	3m
 Major Booth	3EF
 Major Brabazon-Plank	3Q
@@ -874,7 +916,7 @@ Major Culbert	3EĪ
 Major Davis	3E
 Dhyan Chand|Major Dhyan Chand Singh	2EW
 Major Doctor Ghastly	3cl
-Major Dodson	3a
+Major Dodson	3aǶ
 Major DP Singh	3E
 Major Egan	3E
 Major E. Holmes	3c
@@ -887,12 +929,14 @@ Major Harris	33EmuĪ
 Major Hazelton	3EĪ
 Major Holland	3E
 Major Holley	3mĀ
+Majoriano|Majorian	1ǻ
 Majorie Bonner|Marjorie Bonner	3a
 Majorie Homer-Dixon	3E
+Majorinus	3ǻ
 Major Israel McCreight	3W
 Majority Rule	3mċ
 The Majority Says	3m
-Major Jackson	3W
+Major Jackson	3Wǵ
 Major Jones	3EK
 Major Lance	3m
 Major László Sándor	3p
@@ -900,6 +944,7 @@ Major League	3mċČ
 Major Matt Mason	3ĕ
 Major Matt Mason USA	3m
 Major Moment	3m
+Majoros	3ȇ
 Major Parkinson	3m
 Major Pascoe Stuart-French	3E
 Major Rajasthani	3Wm
@@ -920,9 +965,11 @@ Majory Chisanga	3Eī
 Major Zod	3ĝ
 María José Sánchez Alayeto|Majo Sánchez Alayeto	3ET
 Májovák	3m
+Majovszky	3ȇ
+Majowski	3ȇ
 Majoy Baron	3EV
-Majrooh Sultanpuri	3Wm
-Maj Rorič	3EF
+Majrooh Sultanpuri	3Wmǵ
+Maj Rorič	3EFǗ
 Maj Samzelius	3Wa
 Maj Sandmark-Liefwendal	3p
 Maj Schneider	3EFj
@@ -936,6 +983,7 @@ Maj Starck	3s
 Maj Stentoft	3p
 Majster Kat	3m
 Maj Theander	3EX
+Majthényi	3ȇ
 Majthényi Károly|Károly Majthényi	3s
 Majthényi Zsombor	3m
 Majtie Kolberg	3Eī
@@ -943,22 +991,23 @@ Maj Tomsic Vujkovic	3EK
 Maj Törnblad	3a
 Maj Toure	3Rm
 Maj Trafyk	3am
-Maju	3Yawİ
+Maju	3YawİǴ
 Maju Arai	3m
+Maju de Araújo	3Ǵ
 Ma Ju-feng	3a
 Maria Julia de Castro Herklotz|Maju Herklotz	3AEr
 Maju Lozano	3a
 Ma Ju-lung	3a
-Ma Jun	2EFWcjy
+Ma Jun	2EFWcjyǬǻ
 Ma Jung-kil	3EĮ
-Ma Junliang	3EF
+Ma Junliang	3EFǬ
 Ma Junshi	3W
 Ma Junyi	3Eī
 Maju Ozawa	3a
 Majur	3ĉĸ
 Majuri	3m
 Majur Majak	3EK
-Maju Trindade	3İ
+Maju Trindade	3İǴ
 Maj von Dardel	3W
 Majvor Ekholm	3p
 Majvor Östergren	3c
@@ -966,4 +1015,4 @@ Majvor Welander	3EN
 Maj Wechselmann	3d
 Maj Wingren-Samourkas	3p
 Maj Wistrand	3p
-Majzoob Ali Shah	3W
+Majzoob Ali Shah	3Wǵ

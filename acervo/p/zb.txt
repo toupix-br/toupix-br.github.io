@@ -1,6 +1,9 @@
+Zbašnik	3ȇ
 Zbeida Belhajamor	3a
 Zber	3p
-Z Berg	3mu
+Z Berg	3muȂ
+Zbičajnik	3ȇ
+Zbieg	3ȇ
 Zbignevas Ibelgauptas	3mĨ
 Zbigniew Abrahamowicz	3r
 Zbigniew Adam Kwiatkowski	3cy
@@ -41,7 +44,7 @@ Zbigniew Bielewicz	3p
 Zbigniew Bieliński	3EF
 Zbigniew Bielski	3a
 Zbigniew Bieniak	3m
-Zbigniew Bieńkowski	3W
+Zbigniew Bieńkowski	3Wǵ
 Zbigniew Bilicki	3m
 Zbigniew Bizoń	3EPm
 Zbigniew Błażejczak	3EP
@@ -54,7 +57,7 @@ Zbigniew Boczar	3Eī
 Zbigniew Bogdański	3a
 Zbigniew Bogucki	3EK
 Zbigniew Bojarski	3c
-Zbigniew Boniek	2C
+Zbigniew Boniek	2CǝǮǯ
 Zbigniew Borek	3a
 Zbigniew Borysiuk	3E
 Zbigniew Bożyczko	3c
@@ -62,7 +65,7 @@ Zbigniew Brochwicz-Lewiński	3r
 Zbigniew Bródka	2E
 Zbigniew Bruna	3hm
 Zbigniew Bryjak	3E
-Zbigniew Brzezinski	1ac
+Zbigniew Brzezinski	1acǶǽ
 Zbigniew Brzózka	3c
 Zbigniew Buczkowski	3a
 Zbigniew Bujarski	32mp
@@ -74,7 +77,7 @@ Zbigniew Cebulak	3EU
 Zbigniew Chałko	3W
 Zbigniew Chlebowski	3ě
 Zbigniew Chmielewski	3d
-Zbigniew Chojnowski	3W
+Zbigniew Chojnowski	3Wǵ
 Zbigniew Chronik	3E
 Zbigniew Chrząszcz	3E
 Zbigniew Chudzikiewicz	3r
@@ -105,7 +108,7 @@ Zbigniew Dańczyszyn	3ET
 Zbigniew Danek	3f
 Zbigniew Dłubak	3ps
 Zbigniew Długosz	3CEFg
-Zbigniew Dmitroca	3W
+Zbigniew Dmitroca	3Wǵ
 Zbigniew Dobosz	3E
 Zbigniew Dobrzyński	3a
 Zbigniew Doda	3EX
@@ -190,7 +193,7 @@ Zbigniew Grzonka	3c
 Zbigniew Grzybowski	3CEFp
 Zbigniew Gucwa	3EĬ
 Zbigniew Gugniewicz	3EU
-Zbigniew Gut	2EF
+Zbigniew Gut	2EFǭ
 Zbigniew Haba	3c
 Zbigniew Haich	3r
 Zbigniew Hajto	3ct
@@ -219,7 +222,7 @@ Zbigniew Jakubiec	3cy
 Zbigniew Janaszek	3E
 Zbigniew Janik	3p
 Zbigniew Janiszewski	3Eī
-Zbigniew Jankowski	2EWaī
+Zbigniew Jankowski	2EWaīǵ
 Zbigniew Janus	3Eī
 Zbigniew Januszewski	3ps
 Zbigniew Januszkiewicz	3E
@@ -237,7 +240,7 @@ Zbigniew Jastrzębski	3C
 Zbigniew Jaworowski	3Ĕ
 Zbigniew Jedliński	3EKc
 Zbigniew Jerzy Bukowski	3c
-Zbigniew Jerzyna	3W
+Zbigniew Jerzyna	3Wǵ
 Zbigniew Jeżewski	3mĨ
 Zbigniew J. Lipowski	3Ĕ
 Zbigniew Joachimiak	3W
@@ -315,7 +318,7 @@ Zbigniew Krasniak	3EĬ
 Zbigniew Kraszewski	3m
 Zbigniew Krawczyk	3EF
 Zbigniew Krempf	3W
-Zbigniew Kresowaty	3Wp
+Zbigniew Kresowaty	3Wpǵ
 Zbigniew Król	3f
 Zbigniew Kruszelnicki	3r
 Zbigniew Kruszyński	3EFW
@@ -352,7 +355,7 @@ Zbigniew Laskowski	3Ĕ
 Zbigniew Lasocki	3mĨ
 Zbigniew Lech	3EP
 Zbigniew Leliwa-Sujkowski	3cy
-Zbigniew Lengren	3WdĴ
+Zbigniew Lengren	3WdĴǵ
 Zbigniew Lepczyk	3EF
 Zbigniew Leraczyk	3a
 Zbigniew Lesień	3a
@@ -372,7 +375,7 @@ Zbigniew Lubiejewski	3EV
 Zbigniew Ludwik Ernst	3c
 Zbigniew Ludwiniak	3EĬ
 Zbigniew Lutomski	3p
-Zbigniew Machej	3W
+Zbigniew Machej	3Wǵ
 Zbigniew Macias	3Oam
 Zbigniew Maciejewski	3EĬ
 Zbigniew Maciej Gliwicz	3cy
@@ -403,21 +406,21 @@ Zbigniew Matyka	3Eī
 Zbigniew Matysiak	3EP
 Zbigniew M. Bocheński	3cy
 Zbigniew Mentzel	3W
-Zbigniew Messner	2ě
+Zbigniew Messner	2ěǽ
 Zbigniew Miązek	3E
 Zbigniew Michalewicz	3c
 Zbigniew Michałowski	3a
 Zbigniew Mikielewicz	3s
 Zbigniew Mikołajewski	3r
 Zbigniew Mikołajów	3EF
-Zbigniew Mikołejko	3Wfě
-Zbigniew Milewski	3EFW
+Zbigniew Mikołejko	3Wfěǵ
+Zbigniew Milewski	3EFWǵ
 Zbigniew Miller	1EX
 Zbigniew Mirek	3cy
 Zbigniew Mirosławski	3W
-Zbigniew Misiaszek	3EF
+Zbigniew Misiaszek	3EFǢ
 Zbigniew Mokrzycki	3EK
-Zbigniew Morsztyn	3W
+Zbigniew Morsztyn	3Wǵ
 Zbigniew Moskal	3a
 Zbigniew Murzyn	3p
 Zbigniew Musiał	3f
@@ -494,7 +497,7 @@ Zbigniew Popielski	3m
 Zbigniew Poprawski	3a
 Zbigniew Poręcki	3a
 Zbigniew Postawa	3c
-Zbigniew Preisner	22m
+Zbigniew Preisner	22mȀ
 Zbigniew Promiński	3m
 Zbigniew Pronaszko	3ps
 Zbigniew Prostak	3W
@@ -544,7 +547,7 @@ Zbigniew Rzepecki	3r
 Zbigniew Sączek	3EF
 Zbigniew Sadlej	3Eī
 Zbigniew Safjan	3W
-Zbigniew Sajnóg	3W
+Zbigniew Sajnóg	3Wǵ
 Zbigniew Sałaj	3p
 Zbigniew Sander	3EP
 Zbigniew Sarata	3c
@@ -661,7 +664,7 @@ Zbigniew Waldemar Okoń	3W
 Zbigniew Waleryś	3a
 Zbigniew Wankiewicz	3EK
 Zbigniew Wardzała	3r
-Zbigniew Warpechowski	3Wp
+Zbigniew Warpechowski	3Wpǵ
 Zbigniew Waruszyński	3E
 Zbigniew Wąsiel	3s
 Zbigniew Wawer	3ě
@@ -694,7 +697,7 @@ Zbigniew Wróbel	3c
 Zbigniew Wróblewski	3fm
 Zbigniew Wyciszkiewicz	3EF
 Zbigniew Żakiewicz	3W
-Zbigniew Zakrzewski	2EFUě
+Zbigniew Zakrzewski	2EFUěǮ
 Zbigniew Zaleski	3ě
 Zbigniew Zalewski	3W
 Zbigniew Załuski	3W
@@ -719,13 +722,22 @@ Zbigniew Żukowski	3EV
 Zbigniew Żupnik	3p
 Zbigniew Żurek	3EV
 Zbigniew Żyromski	3ě
+Żbikowski	3ȇ
+Zbinden	3Ȃ
+Žbirka	3ȇ
 Zbislav Peters	3E
+Žbogar	3ȇ
 Zbogom Brus Li	3mċ
+Žbona	3ȇ
+Žbontar	3ȇ
+Zboray	3ȇ
+Zborowski	3ȇ
 Zborshchik M. P.	3c
 Z. Boult	3E
 Z-BOYS	3mďđĹ
 Z Brewer	3WĴ
 Z. Broches	3W
+Zbruyev	3ȇ
 Z.B.U.K.U	3m
 Zbuntowany Kaloryfer	3ċ
 Z.B. Wen	3cy
@@ -744,11 +756,11 @@ Zbyněk Fojtů	3ps
 Zbyněk Fric	3a
 Zbyněk Hampl	3E
 Zbyněk Hauzr	3EFg
-Zbyněk Havlíček	3W
+Zbyněk Havlíček	3Wǵ
 Zbyněk Havlín	3p
 Zbyněk Havrda	3E
 Zbyněk Havrda mladší	3E
-Zbyněk Hejda	3Wě
+Zbyněk Hejda	3Wěǵ
 Zbyněk Honzík	3a
 Zbyněk Hotový	3EF
 Zbyněk Houška	3EF
@@ -781,7 +793,7 @@ Zbyněk Novák	3E
 Zbyněk Novotný	3E
 Zbyněk Ollender	3EF
 Zbyněk Pánek	3E
-Zbyněk Pospěch	3EF
+Zbyněk Pospěch	3EFǮ
 Zbyněk Pospíšil	3EK
 Zbyněk Přecechtěl	32hmĨ
 Zbyněk Pulec	3E

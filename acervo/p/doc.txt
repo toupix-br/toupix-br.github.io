@@ -1,7 +1,10 @@
-The D.O.C.	2Rm
+The D.O.C.	2Rmǿ
+Doc	3Ȋ
 Doc Adams	3EĔĮ
 Doc Adkins	3EĮ
+d'Ocagne	3Ȇ
 Doc Amole	3EĮ
+Docan	3ȇ
 Doc Ayers	3EĮ
 Doc Bagby	3m
 Doc Baker	3EĪ
@@ -11,7 +14,7 @@ Doc Berendsohn	3mĀ
 Doc Blanchard	3EĪī
 Doc Bracken	3EĮ
 Doc Brewer	3EP
-Doc Brown	3m
+Doc Brown	3mǳ
 Doc Bruder	3EĪ
 Doc Bundy	3EP
 Doc Bushong	3EĮ
@@ -25,12 +28,13 @@ Doc Cook	3EhmĮ
 Doc Coyle	3mu
 Doc Cramer	3EĮ
 Doc Crandall	3EĮ
-Doc Crane	3a
+Doc Crane	3aǶ
 Doc Curley	3EĮ
 Doc Daugherty	3EĮ
 Doc DelCastillo	3E
 Doc Dudley	3EĮ
 Doc Edwards	3EĮ
+Dočekal	3ȇ
 Doc Elliott	3EĪ
 Docenterna	3m
 Doc Evans	3mĀ
@@ -59,24 +63,27 @@ Doc Howard	3EĮ
 Doc Hudson	3EP
 Doc Imlay	3EĮ
 Doc Immelman	3W
-Docimus	3ĝ
+Docimus	3ĝǻ
 Doc Jazz	3m
 Doc Johnston	3EĮ
+Dock	3Ȋ
 Dock Boggs	3m
 Doc Kelley	3EĪ
 Dock Ellis	3EĮ
 Doc Kellough	3E
 Doc Kennedy	3EĮ
+Döcker	3Ȃ
 Doc Kerr	3EĮ
 Docki Rydell	3a
 Dock J. Jordan	3Wě
 Dock Mathieson	3hm
 Dock Sang Rim	3ct
 Dock Walsh	3m
+Dockweiler	3ȂȄ
 Doc Land	3EĮ
 Doc Landis	3EĮ
 Doc Lavan	3EĮ
-Doc Lawson	3EF
+Doc Lawson	3EFǬ
 Doc Ledbetter	3EĪĮ
 Doc Leitner	3EĮ
 Doc Marshall	3EĮ
@@ -94,6 +101,7 @@ Doc Neeson	3mķ
 Doc Newton	3EĮ
 DoCo	3m
 Doc Oberlander	3EĮ
+Dočolomanský	3ȇ
 Doc Ozmer	3EĮ
 Doc Parker	3EĮ
 Doc Paskowitz	3ES
@@ -109,17 +117,18 @@ Doc Rodes	3EKĪĮ
 Doc Ross	3m
 Doc Salomon	3d
 Doutor Samson|Doc Samson	3cĔ
-Doc Sarpolis	3E
+Doc Sarpolis	3Eǰ
 Doc Sausage	3m
 Doc Savage	3EcĔ
 Doc Scanlan	3EĮ
 Doc Schneider	3E
 Doc Scott	3m
 Doc Sechrist	3EĮ
-Doc Seven	3d
+Doc Seven|William Van de Walle	3dǲ
 Doc Severinsen	3hmĀ
 Doc Shanebrook	31E
 Doc Shanley	3EĮ
+Larramie Shaw|Doc Shaw	2RamǴǶ
 Doc Shebeleza	3m
 Doc Shepherd	3EP
 Doc Skender	3EĪ
@@ -129,6 +138,7 @@ Doc Strong	3E
 Doc Sykes	3EĮ
 Doctah X	3m
 Doc Tate Nevaquaya	3mp
+Docter	3Ȃ
 Doc Terry	3m
 Docteur Cottard	3Ĕ
 Docteur Merlin	3m
@@ -146,7 +156,7 @@ Doctor Butcher	35m
 Doctor Clayton	3mĨ
 Doctor Deseo	36m
 Doutor Destino|Doctor Destiny	3c
-Doctor Dré	3am
+Doctor Dré	3amǶ
 Doctor Dread	3m
 Doctor Dropo	3m
 Doctor Dru	3Dm
@@ -155,23 +165,24 @@ Doctor Faustus	3Ĕ
 Doctor Fink	3m
 Doctor Flake	3m
 Doctor Gabs	3mĨ
-Doctor Greenwood	3EF
+Doctor Greenwood	3EFǥ
 Doctor Hayashi	3m
 Doctor imam azam	3W
 Doctor Jonathan Jacobo	3c
 Doctor.K	3į
-Doctor Khumalo	2CEF
+Doctor Khumalo	2CEFǯ
 Doctor Krápula	36māċ
 Doctor L	3mĀ
-Doutor Luz|Doctor Light	3c
 Doutora Luz|Doctor Light	3clĔ
+Doutor Luz|Doctor Light	3c
 Doctor Mabuse	3ě
-Doctor Mampuru	3EF
-Doctor Manhattan	3c
+Doctor Mampuru	3EFǪ
+Doctor Manhattan	3cǽ
 Doctor Midnight & The Mercy Cult	3m
 Doctor Moon	3c
 Doctor Nefarious	3c
 Doctor Neo Cortex	3c
+Doctorow	3Ȅ
 Doctor P	3Dm
 Doctor Pavlysh	3Ĕ
 Doctor Phosphorus	3c
@@ -189,7 +200,7 @@ Doctor Thirteen	3c
 Doctor Victor	36m
 Doctor Waldman	3c
 Doctor Willard Bliss	3Ĕ
-Doctor X	3E
+Doctor X	3Eǰ
 Doctor Zot	3Dm
 Doc Urich	3EĪ
 Doc Waldbauer	3EĮ
@@ -204,4 +215,7 @@ Doc Williams	3EmĪ
 Doc Wise	3EĪ
 Doc Wiseman	3EĮ
 Doc Wood	3EĮ
+Docwra	3Ȅ
 Doc Zeigler	3EĮ
+Dóczi	3ȇ
+Dóczy	3ȇ

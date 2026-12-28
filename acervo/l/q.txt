@@ -416,9 +416,9 @@ Qing’an	3acĞ
 Qingcaobei Yangtze River bridge|Qingcaobei Yangtze River	3Bo
 Qingche Lake|Qingche	3L
 Qingchuan Bridge|Qingchuan	3Bo
+Chinese destroyer Qingdao|Qingdao	3N
 Qingdao Football Club|Qingdao F.C.|Qingdao	3t
 Qingdao University|Qingdao	3U
-Chinese destroyer Qingdao|Qingdao	3N
 Qingdao Agricultural University|Qingdao Agricultural	3U
 Qingdao Binhai University|Qingdao Binhai	3U
 Qingdao Hailifeng F.C.|Qingdao Hailifeng	3t
@@ -592,8 +592,8 @@ Qoshun Castle|Qoshun	3k
 Qoşqarçay	3r
 Qoşqar Dağı	3m
 Qostin Lar Castle|Qostin Lar	3k
-Qotur Bridge|Qotur	3Bo
 Rio Cotur|Qotur River|Cotur|Qotur	3r
+Qotur Bridge|Qotur	3Bo
 Qozonketkan	3acƉ
 Q-Park	3M
 Qquea	3csũ
@@ -688,8 +688,8 @@ Quận Bảy	3acƋ
 Quận Bình Thạnh	3acƋ
 Quận Bốn	3ac
 Quận Chín	3acƋ
-Quandary Peak|Quandary	3m
 Mount Quandary|Quandary	3m
+Quandary Peak|Quandary	3m
 River Quanery|Quanery	3r
 Quanfu Island|Quanfu	3i
 Quang Binh University|Quang Binh	3U
@@ -781,11 +781,11 @@ Quarto Inferiore	3ceł
 Quart Pot Creek Rail Bridge|Quart Pot Creek Rail	3o
 Quartucciu	3ceł
 Quartu Sant'Elena	3ce
+USS Quartz|Quartz	3N
+Museu do Quartzo - Centro de Interpretação Prof. Galopim de Carvalho|Quartz Museum|Quartzo - Centro de Interpretação Prof. Galopim de Carvalho|Quartz	3u
 Quartz Lake|Quartz	3L
 Quartz Mountain|Quartz	3m
 Quartz Peak|Quartz	3m
-Museu do Quartzo - Centro de Interpretação Prof. Galopim de Carvalho|Quartz Museum|Quartzo - Centro de Interpretação Prof. Galopim de Carvalho|Quartz	3u
-USS Quartz|Quartz	3N
 Quartz Hill	3cmnƇƓ
 Quartz Hills	3m
 Quartz Pebble Hill	3m
@@ -797,8 +797,8 @@ Quasdorf Blacksmith and Wagon Shop	3Bu
 Quassolo	3ceł
 USS Quastinet|Quastinet	3N
 Quatá	3c
-Rio Quati|Quati	3R
 Ilha do Quati|Quati	3I
+Rio Quati|Quati	3R
 Quatis	3c
 French ship Quatorze Juillet|Quatorze Juillet	3N
 Quatre	3i
@@ -895,11 +895,11 @@ Quedas do Ruacaná|Ruacana Falls|Ruacana	2BC
 Quédillac	3ceĮ
 Quedlinburg	3ceĤ
 Quednau Church|Quednau	3Bg
+USS Queen|Queen	3N
+River Queen|Queen	3N
 HMS Queen|Queen	2N
 Queen River|Queen	3r
 Queen Peak|Queen	3m
-River Queen|Queen	3N
-USS Queen|Queen	3N
 Arquipélago Rainha Adelaida|Queen Adelaide Archipelago|Rainha Adelaida	3i
 Queen Alexandra Bridge|Queen Alexandra	3o
 Queen Alexandrine Bridge|Queen Alexandrine	3Bo
@@ -923,10 +923,10 @@ Queen Coral Plus	3N
 Queen Creek	3cnƇ
 Queen Darejan's palace|Queen Darejan's	3Bk
 Queen Elisabeth bridge|Queen Elisabeth	3o
-HMS Queen Elizabeth|Queen Elizabeth	2N
+Mount Queen Elizabeth|Queen Elizabeth	3m
 RMS Queen Elizabeth|Queen Elizabeth	2N
 MS Queen Elizabeth|Queen Elizabeth	2N
-Mount Queen Elizabeth|Queen Elizabeth	3m
+HMS Queen Elizabeth|Queen Elizabeth	2N
 Queen Elizabeth Bridge|Queen Elizabeth	2Bo
 RMS Queen Elizabeth 2|Queen Elizabeth 2	2N
 Ponte Rainha Elizabeth II|Queen Elizabeth II Bridge|Rainha Elizabeth II|Queen Elizabeth II	3Bo
@@ -950,9 +950,9 @@ Queen Luiza Mining Open-Air Museum|Queen Luiza Mining Open-Air	3u
 Queen Margaret University|Queen Margaret	3U
 Queen Margaret College	3U
 Queen Margrethe II's Bridge|Queen Margrethe II's	3Bo
+Mount Queen Mary|Queen Mary	3m
 RMS Queen Mary|Queen Mary	2N
 Classe Queen Mary|HMS Queen Mary|Queen Mary	2N
-Mount Queen Mary|Queen Mary	3m
 Queen Mary Falls|Queen Mary	3BC
 RMS Queen Mary 2|Queen Mary 2	1N
 Queen Mary Cathedral, Barranquilla	3Bg
@@ -998,9 +998,9 @@ Queen of Tsawwassen	3N
 Queen of Victoria	3N
 Queen Rania Center for Entrepreneurship	3U
 Queen Rinas	3N
+USS Queens|Queens	3N
 Queen's University|Queen's|Queens	2U
 Queens Museum|Queens	2Bu
-USS Queens|Queens	3N
 Queens Bridge|Queens|Queen's	2Bo
 Queen's church|Queen's	3g
 Queens	1cn
@@ -1031,9 +1031,9 @@ Queen's House	2Bku
 Queen Sirikit Gallery	3Bu
 Queen Sirikit Museum of Textiles	3Bu
 Queen's Island F.C.|Queen's Island	3Otā
+Mount Queensland|Queensland	3m
 Universidade de Queensland|University of Queensland|Queensland	1U
 Queensland Museum|Queensland	3Bu
-Mount Queensland|Queensland	3m
 Queensland Air Museum|Queensland Air	3u
 Galeria de arte de Queensland|Queensland Art Gallery	3Bu
 Queensland Centre for Photography	3Bu
@@ -1047,9 +1047,9 @@ Queen's Mill	3u
 Queen Sofia Bridge|Queen Sofia	3Bo
 The Queen Sonja Art Stable	3Bu
 Queen Sophia Bridge|Queen Sophia	3o
+FC Queens Park|Queens Park	3Otā
 Queen's Park Football Club|Queen's Park F.C.|Queen's Park	2Oā
 Queens Park A.F.C.|Queens Park	3t
-FC Queens Park|Queens Park	3Otā
 Queens Park Rangers Football Club|Queens Park Rangers F.C.|Queens Park Rangers	1Oā
 Queens Park Rangers F.C. Women	3t
 Queens Park Rangers SC	3t
@@ -1079,8 +1079,8 @@ Queer Island|Queer	3i
 Que'er'ao Dao	3i
 Queer Britain	3Bu
 QueerMuzeum	3u
-Queets River|Queets	3r
 Mount Queets|Queets	3m
+Queets River|Queets	3r
 Rio Queguay|Queguay Grande River|Queguay|Queguay Grande	2r
 Quehue	3csũ
 Quehuesiri	3m
@@ -1092,8 +1092,8 @@ Queijas	3ceŭ
 Queiles	3r
 Ilha Queimada Grande|Ilha da Queimada Grande|Queimada Grande	1Ii
 Ilha Queimada Pequena|Queimada Pequena|Ilha da Queimada Pequena	3I
-Ilha Queimadas|Queimadas	3Ii
 Ilha das Queimadas|Queimadas	3I
+Ilha Queimadas|Queimadas	3Ii
 Queimadas	3c
 Queimados River|Queimados	3R
 Rio Queiq|Queiq River|Queiq	2r
@@ -1203,9 +1203,9 @@ Quesnoy-sur-Deûle	3ceĮ
 Quế Sơn	3acƋ
 Quessant Island|Quessant	3i
 Quessoy	3ceĮ
+USS Quest|Quest	3N
 Quest	3MN
 Quest University|Quest	3U
-USS Quest|Quest	3N
 Questa	3cnƇƩ
 Questacon	3Bu
 Questembert	3ceĮ
@@ -1266,12 +1266,12 @@ Quiché FC|Quiché	3t
 Quiches	3csũ
 Quichuay	3csũ
 USS Quick|Quick	3N
-Quick 1888	3Ot
-K. Voetbal Vereniging Quick 1920|Quick '20	3Ot
+Quick 1888	3Otǁ
+K. Voetbal Vereniging Quick 1920|Quick '20	3Otǁ
 Quickborn	3ceĤ
-Quick Boys	3Ot
+Quick Boys	3Otǁ
 QuickChek	3M
-Quick Den Haag	3Ot
+Quick Den Haag	3Otǁ
 Quick Lane	3M
 Quickly	3M
 HMAS Quickmatch|Quickmatch	3N
@@ -1306,8 +1306,8 @@ Quilimari river|Quilimari	3r
 Quilindaña	3m
 Quiling	3acŪ
 Quilino	3csĉ
-The Quill	2mv
 Lake Quill|Quill	3L
+The Quill	2mv
 Quillabamba	3cs
 Quillan	3ceĮ
 Quillayute River|Quillayute	3r
@@ -1325,8 +1325,8 @@ Quilly	3ceĮ
 Quilmaná	3csũ
 Mount Quilmes|Quilmes	3m
 Quilmes Atlético Club	2Ā
-Rio do Quilombo|Quilombo River	3R
 Rio Quilombo|Quilombo River	3R
+Rio do Quilombo|Quilombo River	3R
 Quilo-quilo	3acŪ
 Quilotoa	2mv
 Quilp Rock	3i
@@ -1343,7 +1343,7 @@ Quimilí	3csĉ
 Quimistán	3c
 Quimper Cathedral|Quimper	2Bg
 Quimper	3ce
-Quimper Kerfeunteun F.C.|Quimper Kerfeunteun	3Ot
+Quimper Kerfeunteun F.C.|Quimper Kerfeunteun	3Otǀ
 Quimperlé	3ceĮ
 Quimsachata	3mv
 Quinabigan	3acŪ
@@ -1428,6 +1428,7 @@ Quinta Do Conde	3ce
 Quinta do Noval	3M
 Quinta dos Ribafrias	3Bk
 Quinta do Sumidouro	3u
+Quintajense Futebol Clube	3ǁ
 Quintanabureba	3ceī
 Quintana de la Serena	3ceī
 Quintana del Castillo	3ceī
@@ -1560,8 +1561,9 @@ Quivicán Municipal Museum|Quivicán Municipal	3u
 Quiviesa River|Quiviesa	3r
 Quivilla	3csũ
 USS Qui Vive|Qui Vive	3N
-Praia de Quixaba|Quixaba	3p
 Praia da Quixaba|Quixaba	3p
+Praia de Quixaba|Quixaba	3p
+Quixadá Futebol Clube	3ǂ
 Rio Quixeramobim|Quixeramobim River|Quixeramobim	3R
 Quixeramobim	3c
 Quixeré	3c

@@ -1,7 +1,9 @@
+Mirca	3ȍ
 Mircan Kaya	3m
 Mircan Təbrizi	3c
 Mirca Viola	3ad
 Mirca Župnek Sancin	3mĨ
+Mircea	3ȇ
 Mircea Albu	3EF
 Mircea Albulescu	3Wa
 Mircea Alexandru Pop	3W
@@ -11,9 +13,9 @@ Mircea Anca	3ad
 Mircea Andreescu	3a
 Mircea Anghelescu	3a
 Mircea Ardeleanu	3m
-Mircea Axente	3EF
+Mircea Axente	3EFǮ
 Mircea Babeș	3c
-Mircea Badea	3EUa
+Mircea Badea	3EUaǳ
 Mircea Badut	3W
 Mircea Baniciu	3mrķ
 Mircea Barnaure	3Wp
@@ -24,7 +26,7 @@ Mircea Bașta	3a
 Mircea Bedivan	3E
 Mircea Belu	3a
 Mircea Beuran	3Ĕ
-Mircea Block	3Wam
+Mircea Block	3Wamǵ
 Mircea Bochis	3ps
 Mircea Bogdan	3Eī
 Mircea Bolba	3CEF
@@ -40,12 +42,12 @@ Mircea Cancicov	3ě
 Mircea Cantor	3ps
 Mircea C. A. Rosetti	3W
 Mircea Carp	3E
-Mircea Cărtărescu	2W
+Mircea Cărtărescu	2Wǵ
 Mircea Chelaru	3ě
 Mircea Chiriac	3mē
 Mircea Chivulescu	3EK
 Mircea Cinteză	3Ĕ
-Mircea Ciobanu	3Wfps
+Mircea Ciobanu	3Wfpsǵ
 Mircea Ciumara	3ě
 Mircea Cojocaru	3W
 Mircea Constantin	3E
@@ -60,21 +62,21 @@ Mircea Dăneasa	3s
 Mircea Daneliuc	3Wad
 Mircea-Dan Mitroiu	3cy
 Mircea David	3CEFg
-Mircea Demetriade	3Wa
+Mircea Demetriade	3Waǵ
 Mircea Dem. Rădulescu	3W
 Mircea Desideriu Banciu	3c
 Mircea Diaconu	2Wa
-Mircea Dinescu	3W
+Mircea Dinescu	3Wǵ
 Mircea Djuvara	3f
 Mircea Dobrescu	3EU
 Mircea Drăgan	3d
 Mircea Drăgănescu	3W
-Mircea Dridea	3CEF
+Mircea Dridea	3CEFǮ
 Mircea Druc	3ě
 Mircea Dudaș	3EV
 Mircea Dumitrescu	3W
 Mircea Dumitru	3f
-Mircea Eliade	1Wcfě
+Mircea Eliade	1Wcfěǽ
 Mircea Flonta	3f
 Mircea Florian	3cfm
 Mircea Florin Șandru	3W
@@ -97,11 +99,11 @@ Mircea Ilie	3EF
 Mircea Iliescu	3E
 Mircea Ioan Valentin Săndulescu|Mircea Săndulescu	3c
 Mircea Ionescu	3c
-Mircea Ionescu-Quintus	3Wĝ
+Mircea Ionescu-Quintus	3Wĝǵ
 Mircea Ionnițiu	3W
 Mircea Ion Savul	3c
-Mircea Irimescu	3CEF
-Mircea Ivănescu	3W
+Mircea Irimescu	3CEFǯ
+Mircea Ivănescu	3Wǵ
 Mircea Jida	3a
 Mircea Jipescu	3E
 Mircea Lăcătuș	3Ws
@@ -120,7 +122,7 @@ Mircea Mihail Ghiorghiu	3p
 Mircea Minescu	3EF
 Mircea Moisa	3Om
 Mircea Moldovan	3EFd
-Mircea Monroe	3a
+Mircea Monroe	3aǴǷ
 Mircea Motrici	3W
 Mircea M. Pop	3W
 Mircea Muntenescu	3p
@@ -147,7 +149,7 @@ Mircea Paucă	3cy
 Mircea Paul Peta	3EV
 Mircea Pavlov	3EX
 Mircea Petean	3W
-Mircea Petescu	3CEF
+Mircea Petescu	3CEFǭ
 Mircea Petrescu-Dîmbovit̡a	3cě
 Mircea Petru Cucuianu	3cy
 Mircea Plângău	3d
@@ -156,8 +158,8 @@ Mircea Popescu	3EW
 Mircea Postelnicu	3a
 Mircea Puscas	3s
 Mircea Radu Iacoban	3W
-Mircea Rădulescu	3CEF
-Mircea Rednic	2CEF
+Mircea Rădulescu	3CEFǭ
+Mircea Rednic	2CEFǭ
 Mircea Roger	3ES
 Mircea Roman	3s
 Mircea Romașcanu	3EĬ
@@ -165,13 +167,13 @@ Mircea Romcescu	3mu
 Mircea Rotaru	3mps
 Mircea Rus	3EF
 Mircea Rusu	3Ea
-Mircea Sandu	3EF
+Mircea Sandu	3EFǮ
 Mircea Sântimbreanu	3WĴ
 Mircea Sasu	3EF
 Mircea Saucan	3Wd
 Mircea Saulesco	3m
 Mircea Savu	3CEF
-Mircea Șeptilici	3Wadp
+Mircea Șeptilici	3Wadpǵ
 Mircea Șerbănescu	3W
 Mircea-Sergiu Lupu	3EX
 Mircea Sfetescu	3E
@@ -186,7 +188,7 @@ Mircea Ştefănescu	3EW
 Mircea Steriade	3cyĔ
 Mircea Stoenescu	3CEF
 Mircea Stoian	3a
-Mircea Streinul	3W
+Mircea Streinul	3Wǵ
 Mircea Suciu	3p
 Mircea Tatos	3W
 Mircea Teodorescu	3p
@@ -211,16 +213,19 @@ Mircha Carven	3am
 Mircha Lyutyk	3W
 Georgy Fedorovich Mirchink|Mirchink, Georgy Fedorovich	3c
 Mircho Spasov	3ĝ
+Mirchuk	3ȇ
 Mircia Dumitrescu	3ps
-Mirco Antenucci	3EF
+Mircioaga	3ȇ
+Mirco	3ȍ
+Mirco Antenucci	3EFǤǮ
 Mirco Baldacci	3EP
 Mirco Bergamasco	3E
 Mirco Bertolina	3E
-Mirco Born	3EF
+Mirco Born	3EFǣǮ
 Mirco Borniger	3C
-Mirco Brilli	3EF
+Mirco Brilli	3EFǤ
 Mirco Cenci	3E
-Mirco Colina	3EF
+Mirco Colina	3EFǩ
 Mirco Cristofaletti	3EV
 Mirco Demuro	3E
 Mirco De Stefani	3m
@@ -228,14 +233,14 @@ Mirco Di Tora	3EN
 Mirco Doddi	3E
 Mirco Dondi	3W
 Mirco Garavaglia	3E
-Mirco Gasparetto	3CEF
-Mirco Gennari	3EF
+Mirco Gasparetto	3CEFǑǤ
+Mirco Gennari	3EFǭ
 Mirco Gerson	3EV
 Mirco Gualdi	3EĬ
-Mirco Gubellini	3EF
+Mirco Gubellini	3EFǤ
 Mirco Jehiel Cuello	3EU
 Mirco Kreibich	3a
-Mirco Lipari	3EF
+Mirco Lipari	3EFǤ
 Mirco Lorenzetto	3EĬ
 Mirco Maestri	3EĬ
 Mirco Magnani	3m
@@ -244,30 +249,30 @@ Mirco Mazzini	3E
 Mirco Mencacci	3c
 Mirco Mezzanotte	3E
 Mirco Minguzzi	3E
-Mirco Miori	3EFg
+Mirco Miori	3EFgǤ
 Mirco Monshausen	3a
 Mirco Müller	3EW
-Mirco Nontschew	3am
-Mirco Paganelli	3EF
-Mirco Petrella	3EF
+Mirco Nontschew	3amǳ
+Mirco Paganelli	3EFǤ
+Mirco Petrella	3EFǤ
 Mirco Plath	3cy
-Mirco Poloni	3EFg
+Mirco Poloni	3EFgǤ
 Mirco Prati	3s
 Mirco Pruyser	3E
 Mirco Ravanne	3r
 Mirco Reseg	3a
 Mirco Riva	3E
 Mirco Ruggiero	3E
-Mirco Sadotti	3EF
+Mirco Sadotti	3EFǑǤ
 Mirco Saggiorato	3EĬ
 Mirco Sartori	3EĬ
 Mirco Scarantino	3E
 Mirco Schultis	3EP
-Mirco Severini	3EF
+Mirco Severini	3EFǤ
 Mirco Solé	3cy
 Mirco Spagnolo	3E
-Mirco Spighi	3EF
-Mirco Tagliamento	3EF
+Mirco Spighi	3EFǤ
+Mirco Tagliamento	3EFǤ
 Mirco Turel	3EK
-Mirco Villalta	3EF
+Mirco Villalta	3EFǫ
 Mirco Wallraf	3a

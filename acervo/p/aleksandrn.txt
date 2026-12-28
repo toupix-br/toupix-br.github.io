@@ -11,8 +11,8 @@ Aleksandr Nasibov	3W
 Aleksandr Nastyukov	3c
 Aleksandr Natishvili	3Ĕ
 Aleksandr Naumenko	3EFOm
-Aleksandr Naumov	3c
 Aleksandr Ilych Naumov|Aleksandr Naumov	3p
+Aleksandr Naumov	3c
 Aleksandr Nazarenko	3ě
 Aleksandr Nazarov	3CEFa
 Aleksandr Nazimov	3c
@@ -29,14 +29,14 @@ Aleksandr Nekrasov	2EFWct
 Aleksandr Nektar'yevskiy	3r
 Aleksandr Nemchinov	3E
 Aleksandr Nemirko	3EF
-Aleksandr Nemirovsky	3Wě
+Aleksandr Nemirovsky	3Wěǵ
 Aleksandr Nemtsov	3Ĕ
 Aleksandr Nenadovskiy	3Om
 Aleksandr Nenashkin	3CEF
-Aleksandr Nepomnyashchiy	3Wmķ
+Aleksandr Nepomnyashchiy	3Wmķǵ
 Alexander Neroslow|Aleksandr Neroslov	3p
 Aleksandr Nesmachnykh	3EF
-Aleksandr Nesterov	2CEF
+Aleksandr Nesterov	2CEFǬ
 Aleksandr Nevidimy	3EF
 Aleksandr Nevokshonov	3EFg
 Aleksandr Nevostruyev	3W
@@ -95,7 +95,8 @@ Aleksandr Nosenko	3E
 Aleksandr Nosov	3EF
 Aleksandr Nossov	3E
 Aleksandr Notkin	3a
-Aleksandr Novikov	1CEFWacgmuķ
+Aleksandr Novikov	1CEFWacgmuķǵ
+Alexander Novikov|Aleksandr Novikov	2ctǽ
 Aleksandr Novitski	3r
 Aleksandr Novokreschenov	3EF
 Aleksandr Nozdrachev	3cy

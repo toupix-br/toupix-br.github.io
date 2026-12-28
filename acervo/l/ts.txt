@@ -95,6 +95,7 @@ Parque Nacional Tsavo West|Tsavo West National Park|Tsavo West	2BP
 Tsawwassen	3cnĖ
 Tsaydaychuz Peak|Tsaydaychuz	3m
 TSC Arena	3E
+TSC Euskirchen	3ǀ
 Tschadinhorn	3m
 Tschagguns	3ceĊ
 Tschaggunser Mittagspitze	3m
@@ -129,7 +130,7 @@ Tschirgant	3m
 Tschirpen	3m
 Tschuffert Peak|Tschuffert	3m
 Tschuggen	3m
-TSC Zweibrücken	3Ot
+TSC Zweibrücken	3Otǀ
 TS Duchess of Montrose	3N
 Tse-Agberagba	3cfš
 Cone Tseax|Tseax Cone	3m
@@ -180,21 +181,23 @@ Tsévié	3cf
 Tsevlo	3L
 Tseydon River|Tseydon	3r
 Tsey-Loam	3m
-TSG 1899 Hoffenheim	1O
-TSG 1899 Hoffenheim II	3Ot
+TSG 1899 Hoffenheim	1Oǀ
+TSG 1899 Hoffenheim II	3Otǀ
 TS Galaxy FC|TS Galaxy	3t
 TS Galaxy Queens	3t
-TSG Augsburg 85|TSG Augsburg	3Ot
-TSG Backnang 1919	3Ot
-TSG Balingen	3Ot
-TSG Bergedorf|TSG Bergedorf 1860	3Ot
-TSG Gadebusch	3Ot
-TSG Harsewinkel	3Ot
+TSG Augsburg 85|TSG Augsburg	3Otǀ
+TSG Backnang 1919	3Otǀ
+TSG Balingen	3Otǀ
+TSG Bergedorf|TSG Bergedorf 1860	3Otǀ
+TSG Calbe	3ǀ
+TSG Gadebusch	3Otǀ
+TSG Harsewinkel	3Otǀ
 Tsghuk	3m
-TSG Neustrelitz	3Ot
-TSG Pfeddersheim	3Ot
-TSG Sprockhövel	3Ot
-TSG Thannhausen	3Ot
+TSG Lübbenau 63	3ǀ
+TSG Neustrelitz	3Otǀ
+TSG Pfeddersheim	3Otǀ
+TSG Sprockhövel	3Otǀ
+TSG Thannhausen	3Otǀ
 MV TSgt John A. Chapman|TSgt John A. Chapman	3N
 Tshabong	3cfĔ
 Tshakhuma Tsha Madzivhandila F.C.|Tshakhuma Tsha Madzivhandila	3t
@@ -362,7 +365,7 @@ Tsqnet’i	3acı
 TS Queen Mary	3N
 Tsrār Sharīf	3acĿ
 Tsraudon	3r
-TSR Olympia Wilhelmshaven	3Ot
+TSR Olympia Wilhelmshaven	3Otǀ
 Igreja Tsromi|Church of Tsromi|Tsromi	3Bg
 TS Royalist	3N
 TS Saiburai	3t
@@ -391,8 +394,8 @@ TSS Irene	3N
 TSS Kanowna	3N
 TSS Maianbar	3N
 TSS Manx Maid	3N
-TSS Manxman	3N
 RMS Manxman|TSS Manxman|Manxman	3N
+TSS Manxman	3N
 TSS Maunganui	3N
 TSS Mellifont	3N
 TSS Olga	3N
@@ -454,8 +457,8 @@ Tsukiji Bridge|Tsukiji	3o
 Tsukimachi Falls|Tsukimachi	3C
 Tsukishima	3i
 Tsukrova Holivka	3m
-Mount Tsukuba|Tsukuba	2m
 Japanese cruiser Tsukuba|Tsukuba	3N
+Mount Tsukuba|Tsukuba	2m
 Tsukuba	3Na
 Tsukuba FC|Tsukuba	3t
 Tsukuba College of Technology	3U
@@ -544,56 +547,60 @@ Tsuyama Railroad Educational Museum|Tsuyama Railroad Educational	3Bu
 Tsuzuki Minka-en	3u
 Tsuzumigataki Park	3C
 Tsuzurao Castle|Tsuzurao	3Bk
-Turn- und Sportverein München von 1860|TSV 1860 München	1O
+Turn- und Sportverein München von 1860|TSV 1860 München	1Oǀ
 TSV 1860 München II	3t
-TSV 1860 Rosenheim	3Ot
-TSV 1861 Nördlingen	3Ot
-TSV Abbehausen	3Ot
-TSV Aindling	3Ot
-TSV Altenholz	3Ot
-TSV Amicitia Viernheim	3Ot
+TSV 1860 Rosenheim	3Otǀ
+TSV 1861 Nördlingen	3Otǀ
+TSV Abbehausen	3Otǀ
+TSV Aindling	3Otǀ
+TSV Altenholz	3Otǀ
+TSV Amicitia Viernheim	3Otǀ
 TS Vanadis	3N
-TSV Aubstadt	3Ot
-TSV Buchbach	3Ot
-TSV Chemie Premnitz	3Ot
-TSV Detmold	3Ot
-TSV Eintracht Stadtallendorf	3Ot
+TSV Aubstadt	3Otǀ
+TSV Bigge-Olsberg	3ǀ
+TSV Buchbach	3Otǀ
+TSV Chemie Premnitz	3Otǀ
+TSV Detmold	3Otǀ
+TSV Eintracht Stadtallendorf	3Otǀ
 Tsvetochnoye	3ceƅ
 Tsvetyn	3r
-TSV Gerbrunn	3Ot
-TSV Germania Windeck	3Ot
-TSV Gersthofen	3Ot
-TSV Geyer	3Ot
-TSV Großbardorf	3Ot
-TSV Großhadern	3Ot
-TSV Grunbach	3Ot
-TSV Hanau	3Ot
+TSV Gerbrunn	3Otǀ
+TSV Germania Windeck	3Otǀ
+TSV Gersthofen	3Otǀ
+TSV Geyer	3Otǀ
+TSV Göggingen 1875	3ǀ
+TSV Großbardorf	3Otǀ
+TSV Großhadern	3Otǀ
+TSV Grunbach	3Otǀ
+TSV Güntersleben	3ǀ
+TSV Hanau	3Otǀ
 TSV Hartberg	2O
-TSV Havelse	2Ot
-TSV Hirschaid	3Ot
+TSV Havelse	2Otǀ
+TSV Hirschaid	3Otǀ
 Tsvitkove	3ceƅ
-TSV Kottern	3Ot
-TSV LONGA	3Ot
-TSV Marl-Hüls	3Ot
-TSV NOAD	3Ot
-TSV Ofterdingen	3Ot
-TSV Rain am Lech	3Ot
-TSV Schott Mainz	3Ot
-TSV Schwaben Augsburg	3Ot
-TSV Schwabmünchen	3Ot
-TSV Schwieberdingen	3Ot
-TSV Siegen	3Ot
-TSV Stahl Riesa	3Ot
-TSV Steinbach Haiger	3Ot
-TSV Stelingen	3Ot
+TSV Kottern	3Otǀ
+TSV LONGA	3Otǁ
+TSV Maccabi München	3ǀ
+TSV Marl-Hüls	3Otǀ
+TSV NOAD	3Otǁ
+TSV Ofterdingen	3Otǀ
+TSV Rain am Lech	3Otǀ
+TSV Schott Mainz	3Otǀ
+TSV Schwaben Augsburg	3Otǀ
+TSV Schwabmünchen	3Otǀ
+TSV Schwieberdingen	3Otǀ
+TSV Siegen	3Otǀ
+TSV Stahl Riesa	3Otǀ
+TSV Steinbach Haiger	3Otǀ
+TSV Stelingen	3Otǀ
 TSV St. Johann im Pongau	3Ot
-TSV Straubing	3Ot
-TSV Trebgast	3Ot
-TSV Uetersen	3Ot
-TSV Vestenbergsgreuth	3Ot
-TSV Wulsdorf	3Ot
+TSV Straubing	3Otǀ
+TSV Trebgast	3Otǀ
+TSV Uetersen	3Otǀ
+TSV Vestenbergsgreuth	3Otǀ
+TSV Wulsdorf	3Otǀ
 Tswapong Hills	3m
-TS Woltmershausen	3Ot
+TS Woltmershausen	3Otǀ
 TSX Broadway	3ABT
 Tsybikha	3r
 Tsybli	3ceƅ

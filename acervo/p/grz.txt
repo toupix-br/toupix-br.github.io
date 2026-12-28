@@ -1,3 +1,5 @@
+Grzędzielski	3ȇ
+Grzega	3ȇ
 Grzegorz Adam Urbanowski	3E
 Grzegorz Andrzejczak	3ct
 Grzegorz Andziak	3E
@@ -10,14 +12,14 @@ Grzegorz Banasiak	3Ecy
 Grzegorz Banaszak	3ct
 Grzegorz Baran	3CEFP
 Grzegorz Bargiel	3E
-Grzegorz Bartczak	3CEF
+Grzegorz Bartczak	3CEFǭ
 Grzegorz Bartos	3W
 Grzegorz Bartosz	3cy
 Grzegorz Basiak	3Eī
 Grzegorz Bębnik	3ě
 Grzegorz Bednarski	3p
 Grzegorz Berendt	3ě
-Grzegorz Białkowski	3Wcf
+Grzegorz Białkowski	3Wcfǵ
 Grzegorz Biela	3EN
 Grzegorz Błaszczyk	3ě
 Grzegorz Blicharz	3f
@@ -36,7 +38,7 @@ Grzegorz Braun	2d
 Grzegorz Brejta	3E
 Grzegorz Bril	3E
 Grzegorz Brona	3c
-Grzegorz Bronowicki	3EF
+Grzegorz Bronowicki	3EFǭ
 Grzegorz Brudko	3mĀ
 Grzegorz Brudnik	3W
 Grzegorz Bryll	3ct
@@ -56,7 +58,7 @@ Grzegorz Chwiendacz	3EĬ
 Grzegorz Ciągardlak	3a
 Grzegorz Ciastek	3E
 Grzegorz Cichy	3E
-Grzegorz Ciechowski	3WmēĨķ
+Grzegorz Ciechowski	3WmēĨķǵ
 Grzegorz Ciembroniewicz	3E
 Grzegorz Cinkowski	3a
 Grzegorz Cwajg	3a
@@ -83,6 +85,7 @@ Grzegorz Ebel	3Eī
 Grzegorz Eberhardt	3Wd
 Grzegorz Eitel	3E
 Grzegorz Emanuel	3a
+Grzegorzewski	3ȇ
 Grzegorz Falkowski	3a
 Grzegorz Fijałek	3EV
 Grzegorz Filipowski	3E
@@ -165,8 +168,8 @@ Grzegorz Kardaś	3mĨ
 Grzegorz Karnas	3hmĀ
 Grzegorz Karwasz	3c
 Grzegorz Kasdepke	3WĴ
-Grzegorz Kasprzik	3EFg
-Grzegorz Kaźmierczak	3EWm
+Grzegorz Kasprzik	3EFgǣ
+Grzegorz Kaźmierczak	3EWmǵ
 Grzegorz Kędzierski	3Ed
 Grzegorz Kempinsky	3d
 Grzegorz Kielsa	3EU
@@ -183,7 +186,7 @@ Grzegorz Kłopot	3EP
 Grzegorz Kmiecik	3CEF
 Grzegorz Kmita	3mu
 Grzegorz Knapp	3EP
-Grzegorz Knapski	3W
+Grzegorz Knapski	3Wǵ
 Grzegorz Kochanek	3EF
 Grzegorz Kociuba	3W
 Grzegorz Kokociński	3EV
@@ -203,7 +206,7 @@ Grzegorz Kotowicz	3E
 Grzegorz Kowalczyk	3a
 Grzegorz Kowalski	2CEFs
 Grzegorz Kozdrański	3E
-Grzegorz Kozera	3W
+Grzegorz Kozera	3Wǵ
 Grzegorz Kozłowski	3ě
 Grzegorz Krasiński	3Eī
 Grzegorz Krawców	3E
@@ -213,6 +216,7 @@ Grzegorz Król	3EFs
 Grzegorz Króliczak	3f
 Grzegorz Królikiewicz	3d
 Grzegorz Krupa	3EFW
+Grzegorz Krychowiak	2ǯ
 Grzegorz Krysiak	3EF
 Grzegorz Krzan	3EV
 Grzegorz Krzosek	3Eī
@@ -233,21 +237,21 @@ Grzegorz Kuświk	3EF
 Grzegorz Kuźniar	3EP
 Grzegorz Kuźniewicz	3s
 Grzegorz K. Wagner	3cy
-Grzegorz Kwiatkowski	3EWmĬ
+Grzegorz Kwiatkowski	3EWmĬǵ
 Grzegorz Kwiecień	3a
 Grzegorz Labuda	3W
 Grzegorz Lach	3ě
 Grzegorz Lagowski	3s
 Grzegorz Lasota	3d
 Grzegorz Laszuk	3m
-Grzegorz Lato	2C
+Grzegorz Lato	2CǬǮ
 Grzegorz Łatuszyński	3W
 Grzegorz Łazarek	3EF
 Grzegorz Lech	3CEF
 Grzegorz Ledzion	3Eī
 Grzegorz Lekki	3EF
 Grzegorz Lerka	3p
-Grzegorz Lewandowski	3CEFd
+Grzegorz Lewandowski	3CEFdǯ
 Grzegorz Lewicki	3ct
 Grzegorz Lewiński	3E
 Grzegorz Lindenberg	3ě
@@ -284,7 +288,7 @@ Grzegorz Mazurek	3ě
 Grzegorz Mędza	3m
 Grzegorz Mermer	3E
 Grzegorz Micuła	3c
-Grzegorz Mielcarski	3EF
+Grzegorz Mielcarski	3EFǞǮ
 Grzegorz Mielczarek	3a
 Grzegorz Miernik	3ě
 Grzegorz Miętus	3E
@@ -343,7 +347,7 @@ Grzegorz Peksa	3E
 Grzegorz Pełczyński	3c
 Grzegorz Petrowicz	3ě
 Grzegorz Piątek	3rě
-Grzegorz Piechna	3EF
+Grzegorz Piechna	3EFǮ
 Grzegorz Piekarski	3E
 Grzegorz Pieńkowski	3c
 Grzegorz Pierczyński	3a
@@ -354,7 +358,7 @@ Grzegorz Pietrzyński	3c
 Grzegorz Pilarz	3EV
 Grzegorz Pilch	3EF
 Grzegorz Piotrowski	2cmtĀĨ
-Grzegorz Piramowicz	3Wf
+Grzegorz Piramowicz	3Wfǵ
 Grzegorz Piszczek	3mħ
 Grzegorz Piwowarski	3E
 Grzegorz Płonka	3Wm
@@ -372,7 +376,7 @@ Grzegorz Poźniak	3m
 Grzegorz Proksa	3EU
 Grzegorz Protaziuk	3EX
 Grzegorz Przebinda	3ě
-Grzegorz Przemyk	3W
+Grzegorz Przemyk	3Wǵ
 Grzegorz Przybył	3a
 Grzegorz Psuj	3c
 Grzegorz Raczak	3Ĕ
@@ -380,7 +384,7 @@ Grzegorz Radecki	3p
 Grzegorz Radwan	3EK
 Grzegorz Radzienciak	3E
 Grzegorz Rąkowski	3cy
-Grzegorz Rasiak	2EF
+Grzegorz Rasiak	2EFǚǮ
 Grzegorz Rempała	3EPct
 Grzegorz Rogala	3EF
 Grzegorz Roman	3a
@@ -422,7 +426,7 @@ Grzegorz Spychalski	3ě
 Grzegorz Spyra	3m
 Grzegorz Sroczyński	3W
 Grzegorz Stasiak	3a
-Grzegorz Stec	3Wp
+Grzegorz Stec	3Wpǵ
 Grzegorz Stellak	3ES
 Grzegorz Stelmaszewski	3a
 Grzegorz Stencel	3EFg
@@ -456,7 +460,7 @@ Grzegorz Szymusik	3EF
 Grzegorz Targoński	3E
 Grzegorz Tarwacki	3cy
 Grzegorz Tarwid	3m
-Grzegorz Timofiejew	3W
+Grzegorz Timofiejew	3Wǵ
 Grzegorz Timoszek	3E
 Grzegorz Tkaczyk	3E
 Grzegorz Tomala	3EFg
@@ -498,14 +502,14 @@ Grzegorz Wódkiewicz	3EF
 Grzegorz Wojdon	3a
 Grzegorz Wójs	3E
 Grzegorz Wojtczak	3Eī
-Grzegorz Wojtkowiak	2CEF
+Grzegorz Wojtkowiak	2CEFǭ
 Grzegorz Wójtowicz	3EVě
 Grzegorz Wolski	3cy
 Grzegorz Wons	3a
 Grzegorz Woś	3a
 Grzegorz Wozny	3W
 Grzegorz Wróbel	3EV
-Grzegorz Wróblewski	3W
+Grzegorz Wróblewski	3Wǵ
 Grzegorz Wrochna	3c
 Grzegorz Wrzeszcz	3c
 Grzegorz W. Wasilkowski	3c
@@ -524,3 +528,12 @@ Grzegorz Zwolski	3E
 Grzegorz Zwykielski	3Ĕ
 Grzegorz Zydel	3m
 Grzegorz Żygoń	3m
+Grzelak	3ȇ
+Grzesiuk	3ȇ
+Grześkowiak	3ȇ
+Grzeszczak	3ȇ
+Grzimek	3Ȃ
+Grznár	3ȇ
+Grzyb	3ȇ
+Grzybowski	3ȇ
+Grzywacz	3ȇ

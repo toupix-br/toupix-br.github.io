@@ -44,9 +44,9 @@ Wandelaar	3N
 Wandelen	3m
 USS Wandena|Wandena	3N
 Wanderbrücke Dornauelsmühle	3o
+USS Wanderer|Wanderer	2N
 HMS Wanderer|Wanderer	3N
 The Wanderer	3N
-USS Wanderer|Wanderer	2N
 Wanderers F.C.|Wanderers	2O
 Wanderers Fútbol Club	3tĀ
 Wanderers Special Club	3t
@@ -59,20 +59,20 @@ Wandfluhhorn	3m
 Wandignies-Hamage	3ceĮ
 Wanding Bridge|Wanding	3o
 River Wandle|Wandle	2r
-Wandle River|Wandle	3r
 SS Wandle|Wandle	3N
+Wandle River|Wandle	3r
 Wandlitz	3ceĤ
 Wandlitzer See	3L
+USS Wando|Wando	3N
 Wando	3i
 Wando Bridge|Wando	3Bo
-USS Wando|Wando	3N
 Wandoan	3cċ
 Wandong	3cċ
 Parque Nacional Wandoo|Wandoo National Park|Wandoo	3BP
 Wandope	3m
 Wandrahmssteg	3o
 Wandre Guitars	3M
-Wandsbeker TSV Concordia	3Ot
+Wandsbeker TSV Concordia	3Otǀ
 Wandse	3r
 Wandsworth Bridge|Wandsworth	2Bo
 Wandsworth Museum|Wandsworth	3Bu
@@ -86,8 +86,8 @@ Wang	3ceĊĤ
 Wang'an Island|Wang'an	3i
 Wañgan	3acŪ
 MS Wanganella|Wanganella	3N
-Wanganui River|Wanganui	3r
 SS Wanganui|Wanganui	3N
+Wanganui River|Wanganui	3r
 Wanganui	3c
 Wanganui East Athletic	3t
 Wangapeka River|Wangapeka	3r

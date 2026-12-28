@@ -44,17 +44,19 @@ Galata Mevlevihanesi	3Bu
 Galata - Museo del mare	3Bu
 Universidade Galatasaray|Galatasaray University|Galatasaray	2U
 Galatasaray Museum|Galatasaray	3Bu
-Galatasaray A2	3t
-Galatasaray Futbol Akademisi	3t
+Galatasaray A2	3tǁ
+Galatasaray Futbol Akademisi	3tǁ
 Galatasaray Islet	3i
-Galata SK	3t
+Galatasaray Spor Kulübü|Galatasaray S.K.	1ǁ
+Galatasaray U21	3ǁ
+Galata SK	3tǁ
 Torre de Gálata|Galata Tower	1Bu
 Galata Tower	3BT
 Rio Galațca|Galațca River|Galațca	3r
-HMS Galatea|Galatea	1N
 Mount Galatea|Galatea	3m
 Galatea|RN Galatea	3N
 USS Galatea|Galatea	3N
+HMS Galatea|Galatea	1N
 Galatée	3N
 Gălăţeni	3ceŰ
 Galateo	3c
@@ -88,8 +90,8 @@ Galaxias Toluca	3cnŜ
 Galaxídhion	3ceĵ
 Galaxidi Archaeological Collection	3u
 Galaxius Mons	3m
-Galaxy	3M
 USS Galaxy|Galaxy	3N
+Galaxy	3M
 Galaxy Bubbles	3M
 CE Jenlai|GALAXY FCI JENLAI	3Ot
 Galaxy Honeycomb Crisp	3M
@@ -324,8 +326,8 @@ Ilha da Galheta de Dentro|Galheta de Dentro	3I
 Ilha da Galheta de Fóra|Galheta de Fóra	3I
 Gali	3aiı
 Galiākot	3acĿ
-Galiano Island|Galiano	3i
 HMCS Galiano|Galiano	3N
+Galiano Island|Galiano	3i
 Galiatsos	3i
 Lac Galibert|Galibert	3L
 Galica	3m
@@ -335,11 +337,12 @@ Galich museum|Galich	3u
 Galiche Rock	3i
 Lake Galichskoe|Galichskoe	2L
 Galich transmitter	3T
-Galicia Peak|Galicia	3m
 Spanish ship Galicia|Galicia	3N
+Galicia Peak|Galicia	3m
 Galicia	3N
 Galicia '93 Pescanova	3N
 Centro Galego de Arte Contemporânea|Galicia Contemporary Art Center	3Bu
+Galícia Esporte Clube	3ǂ
 Galicia Jewish Museum|Galicia Jewish	3Bu
 Seleção Galega de Futebol|Galicia national football team	2t
 Galicia national football team	3t
@@ -359,8 +362,8 @@ Museu Galileo|Museo Galileo|Galileo	2Bu
 Galileo University|Galileo	3U
 Galileo, BRA 411	3N
 Galileo Ferraris|RN Galileo Ferraris	3N
-Galileo Galilei	3N
 SS Galileo Galilei|Galileo Galilei	3N
+Galileo Galilei	3N
 Galileo's house	3Bk
 Galileotoppen	3m
 Galileusz	3N
@@ -411,9 +414,9 @@ Gällared Church|Gällared	3g
 Gallargues-le-Montueux	3ceĮ
 Gallarus Castle|Gallarus	3Bk
 Oratório de Galaro|Gallarus Oratory	2Bg
-Rio Gallatin|Gallatin River|Gallatin	2r
 Mount Gallatin|Gallatin	3m
 USS Gallatin|Gallatin	3N
+Rio Gallatin|Gallatin River|Gallatin	2r
 Gallatin	3cnƇƤ
 Universidade Gallaudet|Gallaudet University|Gallaudet	2U
 Gallauistöck	3m
@@ -502,7 +505,8 @@ Gallese	3ceł
 Galley Museum|Galley	3u
 Gall & Gall	3M
 SS Gallia|Gallia	3N
-Gallia Club Paris	3Ot
+Gallia Club Lunel	3ǀ
+Gallia Club Paris	3Otǀ
 Galliano	3cenłƇƟ
 Galliate	3ceł
 Galliate Lombardo	3ceł
@@ -604,8 +608,8 @@ Galșa	3ceŰ
 Galsky estate	3Bu
 Galston F.C.|Galston	3Otā
 Galston	3ceċİ
-Galt F.C.|Galt	3t
 HMCS Galt|Galt	3N
+Galt F.C.|Galt	3t
 Galt	3cnƇƓ
 Galta	3ceł
 Galtåsen	3m
@@ -645,6 +649,7 @@ USCGC Galveston Island|USCGC Galveston|Galveston Island	3N
 Galveston Railroad Museum|Galveston Railroad	3u
 USS Gálvez|Gálvez	3N
 Gálvez	3cesĉī
+Galvez Esporte Clube	3ǂ
 Galwan River|Galwan	2r
 Galway Bohemians F.C.|Galway Bohemians	3Ot
 Galway City Museum|Galway City	3Bu

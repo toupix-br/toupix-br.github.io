@@ -82,7 +82,7 @@ Bayburt University|Bayburt	3U
 Bayburt Castle|Bayburt	3Bk
 Bayburt	3ƃ
 Bayburt Clock Tower	3T
-Bayburt Grup Özel İdarespor	3t
+Bayburt Grup Özel İdarespor	3tǁ
 Bay Central	3AT
 Baychester	3cnƇƫ
 SS Baychimo|Baychimo	2N
@@ -103,10 +103,10 @@ Baye de Montreux	3r
 Bayelsa Medical University|Bayelsa Medical	3U
 Bayelsa Queens	3t
 Bayelsa United Football Club|Bayelsa United F.C.|Bayelsa United	2t
-Bayenthaler SV	3Ot
+Bayenthaler SV	3Otǀ
 Bayenturm	3BT
-Bayer 04 Leverkusen	1Ot
-Bayer 04 Leverkusen II	3Ot
+Bayer 04 Leverkusen	1Otǀ
+Bayer 04 Leverkusen II	3Otǀ
 Bayer 04 Leverkusen Women	2t
 Bayerbach	3ceĤ
 Bayerbacher Bach	3r
@@ -120,13 +120,13 @@ Bayerisches Schulmuseum	3u
 Bayerisch Gmain	3ceĤ
 German frigate Bayern|Bayern	3N
 Bayern	3N
-FC Bayern Alzenau|Bayern Alzenau	3Ot
+FC Bayern Alzenau|Bayern Alzenau	3Otǀ
 Bayernburg	3Bk
-FC Bayern Hof|Bayern Hof	3Ot
+FC Bayern Hof|Bayern Hof	3Otǀ
 Bayernhof Music Museum|Bayernhof Music	3Bu
-FC Bayern München|FC Bayern Munich|Bayern München|Bayern Munich	1Ot
+FC Bayern München|FC Bayern Munich|Bayern München|Bayern Munich	1Otǀ
 Fußball-Club Bayern München II|FC Bayern Munich II|Bayern Munich II	2t
-Bayern Munich Junior Team	3Ot
+Bayern Munich Junior Team	3Otǀ
 FC Bayern Museum|FC Bayern|Bayern Museum	3u
 Bayernturm	3T
 Bayernwald	3Bu
@@ -137,15 +137,15 @@ Bayesian	3N
 Bayet Peak|Bayet	3m
 Bayeuen	3acļ
 Catedral de Bayeux|Bayeux Cathedral|Bayeux	2Bg
-Bayeux	2OcertĮ
+Bayeux	2OcertĮǀ
 Bayeux Episcopal Palace|Bayeux Episcopal	3k
 Bayeux Tapestry Museum|Bayeux Tapestry	3u
 Bayevo	3ceŲ
 Bayezid II, Turkish Bath Culture Museum|Bayezid II, Turkish Bath Culture	3Bu
 Bay Farm Island Bridge|Bay Farm Island	3o
 Bay FC	3t
-Bayfield River|Bayfield	3r
 USS Bayfield|Bayfield	3N
+Bayfield River|Bayfield	3r
 Bayfield	3ƇƔ
 Bayfront Bridge|Bayfront	3Bo
 Bayganin	3acŋ
@@ -207,10 +207,10 @@ Bayon	3ceĮ
 Bayonet Point	3cnƇƖ
 Bayongbong	3acļ
 Bayonnaise Rocks	2i
+USS Bayonne|Bayonne	3N
 Ponte de Bayonne|Bayonne Bridge|Bayonne	2Bo
 Bayonne Cathedral|Bayonne	2Bg
 Mount Bayonne|Bayonne	3m
-USS Bayonne|Bayonne	3N
 Bayonne	3cenƇ
 Bayonne Chocolate Museum|Bayonne Chocolate	3Bu
 Bayonne Truck House No. 1	3u
@@ -241,7 +241,7 @@ Bayramaly	3ac
 Mount Bayrami|Bayrami	3m
 Bayramiç	3acƃ
 Bayramören	3acƃ
-Bayrampaşaspor	3t
+Bayrampaşaspor	3tǁ
 Bayramyeri Clock Tower	3T
 Castelo de Bayrén|Castle of Bairén|Bayrén	3Bk
 Universidade de Bayreuth|University of Bayreuth|Bayreuth	2U
@@ -278,8 +278,8 @@ Bayt ‘Awwā	3ac
 Bayt Dajan	3ac
 Bayt Dakira	3Bu
 Bayt Duqqū	3ac
-Bayterek	2BT
 FC Bayterek|Bayterek	3t
+Bayterek	2BT
 Baytermishka	3r
 Bayt Fajjār	3ac
 Bayt Fūrīk	3ac

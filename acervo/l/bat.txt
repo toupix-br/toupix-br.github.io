@@ -78,7 +78,7 @@ Batasan Bata	3acŪ
 Bata Shoe Museum|Bata Shoe	2Bu
 Bátaszék	3ceĻ
 Batatais	3c
-Batatais Futebol Clube	3bt
+Batatais Futebol Clube	3btǃ
 Rio Batatal|Batatal River|Batatal	3R
 Ilha das Batatas|Batatas	3I
 Rio Batateiras|Batateira River|Batateiras|Batateira	3R
@@ -124,10 +124,10 @@ Ilha Bateria|Bateria	3I
 Bateria	3acŪ
 Bateria ERSTA em Landsort|Landsort 120-mm. Heavy Artillery Battery	3u
 Baterno	3ceī
+USS Bates|Bates	3N
 Mount Bates|Bates	3m
 Bates Peak|Bates	3m
 Bates Island|Bates	3i
-USS Bates|Bates	3N
 Batesburg	3cnƇư
 Batesburg-Leesville	3cnƇư
 Bates College Museum of Art	3Bu
@@ -139,8 +139,8 @@ Bateti Lake|Bateti	3L
 Batetskiy	3ceŲ
 USS Batfish|Batfish	3BNu
 Båtfjellet	3m
-Bath Mountain|Bath	3m
 USS Bath|Bath	3N
+Bath Mountain|Bath	3m
 Bath	2cenĖƇƢƫƯ
 Museu do Batha|Dar Batha|Batha	3Bku
 Batha River|Batha	3r
@@ -240,9 +240,11 @@ Batman Bridge|Batman	3Bo
 Batman University|Batman	3U
 Batman Museum|Batman	3Bu
 Batman Arena	3E
-Batman Belediyespor|Batman B.S.	3t
+Batman Belediyespor|Batman B.S.	3tǁ
 Batman Clock Tower	3T
-Batman Petrolspor	3t
+Batman Demirspor	3ǁ
+Batman Karşıyakaspor	3ǁ
+Batman Petrolspor	3tǁ
 Batmas	3r
 Batnfjordelva	3r
 Batnfjordsøra	3ceŤ

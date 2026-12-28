@@ -9,7 +9,7 @@ Pierre Paiement	3E
 Pierre Palau	3a
 Pierre Palla	3hmĨ
 Pierre Pallardy	3W
-Pierre Palmade	3a
+Pierre Palmade	3aǳ
 Pierre Palué	3p
 Pierre Panon Desbassayns de Richemont|Pierre Desbassayns de Richemont	3cě
 Pierre Pansier	3W
@@ -30,35 +30,35 @@ Pierre Pardon	3E
 Pierre Paris	3Ecě
 Pierre Parlant	3W
 Pierre Parlebas	3ě
-Pierre Parmentier	3CEFg
+Pierre Parmentier	3CEFgǢ
 Pierre Parot	3p
 Pierre Parpagiola	3E
 Pierre Parrain	3Eī
 Pierre Parrant	3E
 Pierre Parrocel	3p
 Pierre Parsus	3p
-Pierre Pascal	1Wě
+Pierre Pascal	1Wěǵ
 Pierre-Pascal Aubin	3s
 Pierre Pascalin	3E
 Pierre-Pascal Keup	3EĬ
 Pierre-Pascal Rossi	3W
 Pierre Pasche	3E
 Pierre Pasquier	3mp
-Pierre Passereau	3Wm
+Pierre Passereau	3WmǼ
 Pierre Pastorelli	3EĬ
 Pierre Paté-Desormes	3p
 Pierre Patel|Pierre-Antoine Patel	3p
 Pierre Patissier, dit Châteauneuf	3a
 Pierre Patout	3r
 Pierre Patricio|Pierre F. Patricio	3p
-Pierre Patrix	3W
+Pierre Patrix	3Wǵ
 Pierre Patrolin	3W
-Pierre Patron	3EFg
+Pierre Patron	3EFgǢ
 Pierre Patry	3d
 Pierre Patte	3Wr
 Pierre Patureau	3p
 Pierre Paturel	3E
-Pierre Paul	1W
+Pierre Paul	1Wǵȍ
 Pierre Paul Aloys Hunin|Aloïs Hunin	3p
 Pierre-Paul Ancion	3Wp
 Pierre-Paul Bertin	3ps
@@ -77,7 +77,7 @@ Pierre-Paul Faget	3m
 Pierre-Paul Gebauer	3m
 Pierre Paul Geedts	3ps
 Pierre Girieud|Pierre Paul Girieud	3p
-Pierre-Paul Grassé	3cy
+Pierre-Paul Grassé	3cyǽ
 Pierre-Paul Hamon	3p
 Pierre Paulin	3r
 Pierre-Paul-Léon Glaize	3p
@@ -104,14 +104,14 @@ Pierre Pay-Pay wa Syakasighe	3ě
 Pierre Payssé	3EG
 Pierre Péan	3Wě
 Pierre Pêcher	3E
-Pierre Péchin	3a
+Pierre Péchin	3aǳ
 Pierre Pédeutour	3E
 Pierre Peicam Chevalier	3an
 Pierre Peignot	3s
 Pierre Peinaud	3EĬ
 Pierre Péju	3W
 Pierre Péladeau	3Ğ
-Pierre Pélissier	3W
+Pierre Pélissier	3Wǵ
 Pierre Pellegrin	3f
 Pierre Pellerin	3WĔ
 Pierre Pelletan	3cĔ
@@ -132,17 +132,17 @@ Pierre Perin	3a
 Pierre Pernet	3a
 Pierre Péron	3Wdps
 Pierre Perrat	3r
-Pierre Perrault	2Wcd
+Pierre Perrault	2Wcdǵ
 Pierre Perret	3EWamuĒ
 Pierre Perrier	2EWac
-Pierre Perrin	2Wm
+Pierre Perrin	2Wmǵ
 Pierre Perron	3ě
 Pierre Pessemesse	3W
 Pierre Pestieau	3ě
 Pierre Petel	3dmp
 Pierre Peters	3Wě
 Pierre Peters-Arnolds	3a
-Pierre Petit	1EPWcmtyĔĨ
+Pierre Petit	1EPWcmtyĔĨǵ
 Pierre Petitclair	3W
 Pierre Petiteau	3E
 Pierre Petitfils	3W
@@ -158,22 +158,22 @@ Pierre Peyrusson	3EN
 Pierre Peytier	3p
 Pierre Pezziardi	3c
 Pierre Pfeffer	3Wcy
-Pierre Phelipon	3CEF
-Pierre Philippe	1WdhmĨ
+Pierre Phelipon	3CEFǔǢ
+Pierre Philippe	1WdhmĨȍ
 Pierre Philippe Alyon	3cy
 Philippe André de Vilmorin|Pierre-Philippe-André Levêque de Vilmorin	3cy
 Pierre Philippe Baignoux	3W
 Pierre-Philippe Bauzin	3m
-Pierre Bertrand|Pierre Philippe Bertrand	2EFWmpĀ
+Pierre Bertrand|Pierre Philippe Bertrand	2EFWmpĀǢ
 Pierre-Philippe Côté	3mē
-Pierre-Philippe Grappin	3Wě
+Pierre-Philippe Grappin	3Wěǵ
 Pierre-Philippe Joncas	3E
 Pierre-Philippe Lafond	3E
 Pierre Philippe Mignot	3s
 Pierre-Philippe Niocel	3cy
 Pierre-Philippe Rey	3c
 Pierre-Philippe Thomire	3s
-Pierre Pibarot	3CEF
+Pierre Pibarot	3CEFǢǭ
 Pierre Picart	3s
 Pierre Piccarde	3m
 Pierre Picco	3E
@@ -201,16 +201,16 @@ Pierre Pinon	3cr
 Pierre Pinoncelli	3p
 Pierre Pinsard	3pr
 Pierre Pinsseau	3W
-Pierre Piskor	3EF
+Pierre Piskor	3EFǢ
 Pierre Pithou	3Wě
 Pierre Plantard	3W
 Pierre Plante	3E
-Pierre Planus	3EF
-Pierre Pleimelding	3CEF
+Pierre Planus	3EFǢ
+Pierre Pleimelding	3CEFǢǮ
 Pierre Plessers	3EF
 Pierre Plihon	3E
 Pierre Plô	3E
-Pierre Png	3a
+Pierre Png	3aǳ
 Pierre Poggioli	3W
 Pierre Poiret	3f
 Pierre Poisson	3r
@@ -222,8 +222,9 @@ Pierre Pomme	3Ĕ
 Pierre Pommeyrol	3r
 Pierre Pommier	3E
 Pierre Pons	3Es
-Pierre Ponsetti	3EF
+Pierre Ponsetti	3EFǢ
 Pierre Ponsich	3cě
+Pierrepont	3Ȋ
 Pierre Pontanus	3W
 Pierrepont Henry Mundy|Pierrepont Mundy	3E
 Pierre Ponthier	3Q
@@ -256,7 +257,7 @@ Pierre Prieur	3Ep
 Pierre Prins|Pierre Ernest Prins	3Qps
 Pierre Privat|Pierre-Gonzague Privat	3EĬ
 Pierre Probst	3WĴ
-Pierre Pronost	3W
+Pierre Pronost	3Wǵ
 Pierre Prosper Chabrol	3r
 Pierre Prowo	3m
 Pierre Prunet	3r

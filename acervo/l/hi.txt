@@ -14,9 +14,9 @@ Hibberts	3N
 Hibbing	3cnƇ
 Hibbs Pyramid	3i
 Hibel Museum of Art	3Bu
-HMS Hibernia|Hibernia	3N
-MV Hibernia|Hibernia	3N
 SS Hibernia|Hibernia	3N
+MV Hibernia|Hibernia	3N
+HMS Hibernia|Hibernia	3N
 Hibernia	3N
 Hibernia Bank Building	3ABT
 Hibernian F.C.|Hibernian	1Oā
@@ -26,8 +26,8 @@ Hibhib SC	3t
 Japanese destroyer Hibiki|Hibiki	3N
 Hibiki	3MN
 Hibiki-bashi	3o
-HMS Hibiscus|Hibiscus	3N
 USS Hibiscus|Hibiscus	3N
+HMS Hibiscus|Hibiscus	3N
 Hibiscus	3N
 Hibiscus Coast Association Football Club|Hibiscus Coast AFC|Hibiscus Coast	3t
 Hibiya Central Building	3AT
@@ -50,8 +50,8 @@ Hickling Broad	3L
 USS Hickman|Hickman	3N
 Hickman	3cnƇƞƧ
 USS LST-825|USS Hickman County|LST-825|Hickman County	3N
-Hickory Mountain|Hickory	3m
 USCGC Hickory|Hickory	3N
+Hickory Mountain|Hickory	3m
 Hickory	3cnƇ
 Hickory Aviation Museum|Hickory Aviation	3u
 Hickory Creek	3cnƇƲ
@@ -75,8 +75,8 @@ Hida Furukawa Festival Exhibition Hall	3u
 Hidaka	3acń
 Hidaka Mountains Museum|Hidaka Mountains	3u
 Parque Quase-Nacional Hidaka Sanmyaku-Erimo|Hidakasanmyaku-Erimo-Tokachi National Park|Hidakasanmyaku-Erimo-Tokachi	3BP
-Estádio Hidalgo|Gorda hilda|Hidalgo	2E
 USS Hidalgo|Hidalgo	3N
+Estádio Hidalgo|Gorda hilda|Hidalgo	2E
 Hidalgo	1cnŜƇƲ
 Hidalgo Amajac	3cnŜ
 Hidalgo Joshil	3cnŜ
@@ -120,8 +120,8 @@ Museu Hidroelèctric de Capdella|Hidroelèctric de Capdella	3u
 Hidrolândia	3c
 Hiebiyama Castle|Hiebiyama	3k
 Hieflau	3ceĊ
-Hiei	2N
 Japanese corvette Hiei|Hiei	3N
+Hiei	2N
 Hiekka Art Museum|Hiekka Art	3Bu
 Hielanman's Umbrella	3Bo
 Hiellen River|Hiellen	3r
@@ -130,7 +130,7 @@ Hiendelaencina	3ceī
 Hienderstock	3m
 Hiendertelltihorn	3m
 Hienghène	3c
-Hienghène Sport	2Ot
+Hienghène Sport	2Otǀ
 Hienhart Castle|Hienhart	3k
 Hien Luong Bridge|Hien Luong	3Bo
 Hieraniony Castle|Hieraniony	3Bk
@@ -188,8 +188,8 @@ Higby Mountain|Higby	3m
 Higganum	3cnƇƕ
 Higginbotham's	3M
 USS Higgins|Higgins	3N
-Higgins Lake|Higgins	3L
 Mount Higgins|Higgins	3m
+Higgins Lake|Higgins	3L
 Higgins Armory Museum|Higgins Armory	3Bu
 Higgins Armory Building	3u
 The Higgins Bedford	3Bu
@@ -263,8 +263,8 @@ Highland Arts Theatre	3g
 Highland Beach	3cnƇƖ
 Highland City	3cnƇƖ
 HMS Highlander|Highlander	3N
-Highlanders Football Club|Highlanders F.C.|Highlanders	3t
 MV Highlanders|Highlanders	3N
+Highlanders Football Club|Highlanders F.C.|Highlanders	3t
 Highland Falls	3cnƇƫ
 Highland Farms	3M
 Highland Folk Museum|Highland Folk	3Bu
@@ -397,10 +397,10 @@ Hiiumaa Military Museum|Hiiumaa Military	3u
 Híjar	3ceī
 Hijaz mountains	2m
 Hijes	3ceī
+Mount Hiji|Hiji	3m
 Hiji River|Hiji	3r
 Hiji Castle|Hiji	3Bk
 Hiji Falls|Hiji	3BC
-Mount Hiji|Hiji	3m
 Hiji	3acń
 Hijikata Toshizō Museum|Hijikata Toshizō	3u
 Hijiori	3mv
@@ -441,7 +441,7 @@ Hilal Ahmar Tabriz FSC	3t
 Hilal Al-Quds Club	2t
 Hilal Areeha	3t
 Hilal Athletic de Nador|Hilal de Nador	3t
-Hilal SK	3t
+Hilal SK	3tǁ
 Hilal Tarrste	3t
 Hiland Park	3cnƇƖ
 Hilantagaan Island|Hilantagaan	3i
@@ -489,12 +489,12 @@ Hilgertshausen-Tandern	3ceĤ
 Hi-Line Railroad Bridge|Hi-Line Railroad	3Bo
 Hilişeu-Horia	3ceŰ
 hi-lite	3M
+USS Hill|Hill	3N
+Mount Hill|Hill	3m
 Hill	2cenrİƇ
 Hill Palace|Hill	3Bu
 Hill River|Hill	3r
-Mount Hill|Hill	3m
 Hill Island|Hill	2i
-USS Hill|Hill	3N
 Colina 262|Hill 262	2m
 Hill 57	3m
 Mount Hillaby|Hillaby	2m
@@ -640,7 +640,7 @@ Hiltpoltstein	3ceĤ
 Lago de Hiltruper|Hiltruper See|Hiltruper	3L
 Hilvan	3acƃ
 Hilvarenbeek	3ceţ
-Football Club Hilversum|FC Hilversum|Hilversum	3Ot
+Football Club Hilversum|FC Hilversum|Hilversum	3Otǁ
 Hilversum	3ce
 Hilzingen	3ceĤ
 Himaao	3acŪ
@@ -652,8 +652,8 @@ Hima Dushanbe	3t
 Himakajima	3i
 Himakajima Museum|Himakajima	3u
 Himalansaari	3i
-HMS Himalaya|Himalaya	3N
 SS Himalaya|Himalaya	3N
+HMS Himalaya|Himalaya	3N
 Himalaya Art Museum|Himalaya Art	3u
 Himalayan University|Himalayan	3U
 Himalayan Sherpa Club	3t
@@ -776,18 +776,18 @@ Hindley Falls|Hindley	3C
 Hindley	3ceİ
 Hindliyan house|Kŭshta Khindliyan	3Bu
 Hindman	3cnƇƞ
-Hindmarsh Stadium|Hindmarsh	2E
-Hindmarsh Island|Hindmarsh	3ciċ
 River Hindmarsh|Hindmarsh	3r
 Lake Hindmarsh|Hindmarsh	3L
+Hindmarsh Stadium|Hindmarsh	2E
+Hindmarsh Island|Hindmarsh	3ciċ
 Hindnubben	3m
 Hindø	3i
 Hindola Mahal	3Bk
 Hindon River|Hindon	2r
 Hindon	3ceİ
 Hindoria	3acĿ
-HMS Hindostan|Hindostan	3N
 SS Hindostan|Hindostan	3N
+HMS Hindostan|Hindostan	3N
 Hinds River|Hinds	3r
 Hindscarth	3m
 Hindsen	3L
@@ -844,8 +844,8 @@ Hinnøy	3N
 Hinnstein	3m
 Hino Auto Plaza	3Bu
 Hino Bridge	3o
-Hinode Peak|Hinode	3m
 Mount Hinode|Hinode	3m
+Hinode Peak|Hinode	3m
 Hinode Bridge|Hinode	3Bo
 Hinode Sansō	3u
 Hinoe Castle|Hinoe	3Bk
@@ -992,10 +992,10 @@ Hipstedt	3ceĤ
 Hira Castle|Hira	3k
 Hirabanarijima	3i
 Hirabayashi Castle|Hirabayashi	3k
+Japanese cruiser Hirado|Hirado	3N
 Hirado Castle|Hirado	2Bk
 Hirado Island|Hirado	3i
 Hirado Bridge|Hirado	3Bo
-Japanese cruiser Hirado|Hirado	3N
 Hirado	3acń
 Mount Hiragatake|Hiragatake	3m
 Hirai Ōhashi Bridge|Hirai Ōhashi	3Bo
@@ -1195,8 +1195,8 @@ Hishikawa Moronobu Memorial Museum|Hishikawa Moronobu Memorial	3u
 Hishima	3i
 Hishio	3u
 Hishō Bridge|Hishō	3o
-Hisingen	2i
 Ponte de Hisingen|Hisingsbron|Hisingen	3Bo
+Hisingen	2i
 Hisingerfjellet	3m
 Hisingsbacka FC|Hisingsbacka	3Ot
 Hisingsbron	3o
@@ -1215,7 +1215,7 @@ Hispania Athletic Club	3Otă
 The Hispanic Society of America|Hispanic Society of America	3Bu
 Ilha de São Domingos|Hispaniola|São Domingos	1i
 Hispano Aleman	3M
-Hispano-Bastidienne Bordeaux	3Ot
+Hispano-Bastidienne Bordeaux	3Otǀ
 Hispano F.C.	3t
 Hispar River|Hispar	3r
 USS Hissem|Hissem	3N
@@ -1536,8 +1536,8 @@ Hivjufossen	3BC
 Hivra River|Hivra	3r
 Mount Hiwada|Hiwada	3m
 Hiwan Homestead Museum|Hiwan Homestead	3u
-Hiwassee River|Hiwassee	3r
 USS Hiwassee|Hiwassee	3N
+Hiwassee River|Hiwassee	3r
 Hiwassee River Heritage Center	3u
 Hiway House	3M
 Hiw Island	2i

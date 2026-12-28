@@ -18,20 +18,20 @@ H. Scott Hughes	1d
 H. Scott Salinas	3mē
 H.S. Dillon	3ě
 H. Sebron	3p
-Hsekiu	2ę
+Hsekiu	2ęǻ
 Hsen Hsu Hu	3cy
 H. Servier	3m
 Hseuh-Wen Chang	3cy
 H.S. Frank|Hartog Samson Frank	3p
 H.S.g.R.	3ďĹ
-A Hsi	3a
+A Hsi	3aǳ
 Hsia Chih Shih	3a
 Hsia Chih-tsing	3Wě
 Hsia Ching-ting	3a
 Hsia Chu-joe	3r
 Hsia-Chun Wang	3a
 Hsia Da-Ming	3E
-Hsiahou Yang	3ct
+Hsiahou Yang	3ctǻ
 Hsia Lin-ching	3ě
 Hsiang Chun-Hsien	3Eī
 Hsiang Hao Hsue	3cy
@@ -39,7 +39,7 @@ Hsiang Ming	3W
 Hsiang-ting Hou|Angel Hou	3a
 Hsiang Wa	3a
 Hsiang-Wei Pan	3EK
-Hsiang-yang	3W
+Hsiang-yang	3Wǵ
 Hsiang-yuin Kwei	3clt
 Hsiang-yu Su	3f
 Hsian Shiu Kung	3cly
@@ -72,7 +72,7 @@ Hsiao Po-yu	3E
 Hsiao Po-yuan	3E
 Hsiao Po-yun	3E
 Hsiao Shu-chin	3E
-Hsiao-shun Hsu	3m
+Hsiao-shun Hsu	3mǳ
 Hsiao Shun-Yi	3EK
 Hsiao Shu-shen	3am
 Hsiao-ti Yuan	3m
@@ -175,7 +175,7 @@ Hsing Hui	3a
 Hsing-Hui Li	3cy
 Hsing-lin-tzu	3W
 Hsing-ying	3W
-Hsing Yün	2W
+Hsing Yün	2Wǹ
 Hsin-Hao Huang	3a
 Hsin-Huang Michael Hsiao|Xinhuang Xiao	3ě
 Hsin-Huei Huang	3mĨ
@@ -207,7 +207,7 @@ Hsi-Yeh Liu	3EK
 H. S. Jarrett	3W
 H. S. Krishnaswamy Iyengar	3W
 H. Smith	1E
-H. S. Mukthayakka	3W
+H. S. Mukthayakka	3Wǵ
 Həsən Adıgözəlzadə	3am
 ḥsn al-sūsī	3W
 Həsən Əbluc	3a
@@ -234,7 +234,7 @@ Həsrət Həsənov	3c
 H. S. Scrivener	3EFgĦ
 H. S. Sekhon	3E
 HS Sharath	3E
-H. S. Shivaprakash	3W
+H. S. Shivaprakash	3Wǵ
 H.S. Sibbern	3r
 H. S. S. Lawrence	3c
 HST	3m
@@ -243,7 +243,7 @@ H. Stanley Allen	1c
 H. Stanley Redgrove|Herbert Stanley Redgrove	3W
 H. Steiner	3mĒ
 H Steven Blum	3ĝ
-HSTikkyTokky	3EUm
+HSTikkyTokky	3EUmǲ
 H.Strachan|William Strachan	3cy
 H.Stuart Boothman	3cy
 H. Stuart Hughes	1ě
@@ -281,7 +281,7 @@ Hsu Chu-Chien	3EĮ
 Hsu Chung Mao	3W
 Hsu Dao-Ning	3clt
 Hsu Dau-lin	3ě
-Hsu Eaint San	3a
+Hsu Eaint San	3aǴ
 Hsueh Chung Wei	3EĮ
 Hsueh Hai Hsieh	3E
 Hsueh Hsuan-Yi	3E
@@ -327,7 +327,7 @@ Hsu Jui-te	3EĬ
 Hsu Jui Tse	3EĮ
 Hsu Ju-Ya	3E
 Hsu Kan	3ě
-Hsu King Shing	3CEF
+Hsu King Shing	3CEFǬ
 Hsu Kun-chuan	3W
 Hsu Kun-Hua	3d
 Hsu Kuo-jung	3E
@@ -349,6 +349,7 @@ The Hsu-nami	3m
 Hsun-An Yang	3cly
 Hsu Nan-ying	3W
 Hsu Nien Tzu	3m
+Hsün Tzu|Xunzi	1ǻ
 Hsu Pang-hsing	3Ĕ
 Hsu Pei-ching	3Eī
 Hsu Ping-chien	3EG

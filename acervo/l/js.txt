@@ -17,8 +17,10 @@ JS Atago	3N
 JS Ayanami	3N
 JS Ayase	3N
 JS Azazga	3t
-Jeunesse Sportive Baco|JS Baco	3Ot
+Jeunesse Sportive Baco|JS Baco	3Otǀ
 JS Bordj Ménaïel	3t
+JS Canton de Pont-de-Veyle	3ǀ
+JS Chemin Bas d'Avignon	3ǀ
 JS Chikugo	3N
 JS Chikuma	3N
 JS Chitose	3N
@@ -108,7 +110,7 @@ JS Ōyodo	3N
 Jeunesse Sportive de Poto-Poto|JS Poto-Poto	3t
 JS Raigei	3N
 JS Sagami	3N
-JS Saint-Pierroise	2Ot
+JS Saint-Pierroise	2Otǀ
 JS Samidare	3N
 Jeunesse Sportive Saoura|JS Saoura	2t
 JS Sawagiri	3N
@@ -142,11 +144,11 @@ JS Tokiwa	3N
 JS Tone	3N
 JS Tōryū	3N
 JS Towada	3N
-JS Traput	3Ot
+JS Traput	3Otǀ
 JS Umigiri	3N
 JS Unryū	3N
 JS Uzushio	3N
-JS Vieux-Habitants	3Ot
+JS Vieux-Habitants	3Otǀ
 JS Wakashio	3N
 JS Yaeshio	3N
 JS Yahagi	3N

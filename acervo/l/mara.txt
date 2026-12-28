@@ -7,20 +7,21 @@ Marabba	3cfŵ
 Marabella	3c
 Marabouparkens konsthall	3u
 Ilha Maracaçu|Maracaçu	3I
-Rio Maracaçumé|Maracaçumé River|Maracaçumé	3R
 Ilha Maracaçumé|Maracaçumé	3I
+Rio Maracaçumé|Maracaçumé River|Maracaçumé	3R
 Maracaçumé	3c
 Rio Maracaí|Maracaí River|Maracaí	3R
 Maracaí	3c
 Lago de Maracaibo|Lake Maracaibo|Maracaibo	1L
 Praia de Maracaípe|Maracaípe	3p
 Ilha de Maracá|Maracá island	3i
-Maracajá River|Maracajá	3R
 Ilha Maracajá|Maracajá	3I
+Maracajá River|Maracajá	3R
 Maracajaú	3p
 Maracaju	3c
 Maracalagonis	3ceł
 Estádio Jornalista Mário Filho|Maracanã Stadium|Jornalista Mário Filho|Maracanã	1E
+Maracanã Esporte Clube	3ǂ
 Maracani River|Maracani	3R
 Rio Maracapi|Maracapi	3R
 Maracá-Pucu River|Maracá-Pucu	3R
@@ -108,8 +109,10 @@ Maranga Island|Maranga	3i
 Maranganí	3csũ
 Marange-Silvange	3ceĮ
 Marangiyugan	3r
+Maranguape Futebol Clube	3ǂ
 Maranguape Sport Club	3bt
 Rio Maranguapinho|Maranguapinho river|Maranguapinho	3R
+Maranhão Atlético Clube	3ǂ
 Casa do Maranhão|Maranhão House	3u
 Maranjab Desert|Maranjab	3d
 Marankos Skiathou	3i
@@ -146,8 +149,8 @@ Marapí River|Marapí	3R
 Ilha Marapiaçu|Marapiaçu	3I
 Ilha Marapimirim|Marapimirim	3I
 Ilha do Marapiti|Marapiti	3I
-Marari River|Marari	3R
 Ilha Marari|Marari	3I
+Marari River|Marari	3R
 Mara River	3r
 Mararoa River|Mararoa	3r
 Mount Maras|Maras	3m
@@ -169,9 +172,9 @@ Maratasã River|Maratasã	3R
 Marat-Bay	3r
 Maratea	3ceł
 Marathókampos	3ceĵ
+USS Marathon|Marathon	3N
 Lake Marathon|Marathon	3L
 Mount Marathon|Marathon	3m
-USS Marathon|Marathon	3N
 SS Marathon|Marathon	3N
 Marathon	2cnĖƇƖƶ
 Marathónas	3ceĵ

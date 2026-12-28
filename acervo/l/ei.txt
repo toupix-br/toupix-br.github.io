@@ -67,13 +67,13 @@ Eide	3ceŤ
 Eidechsspitze	3m
 Eidenberg	3ceĊ
 Eide og Omegn FK	3Ot
+MV Eider|Eider	3N
 Rio Eider|Eider	1r
 Eider	3N
-MV Eider|Eider	3N
 Eidetinden	3m
 Eide Wrestler	3N
-Eidfjord Church|Eidfjord	3Bg
 MS Eidfjord|Eidfjord	3N
+Eidfjord Church|Eidfjord	3Bg
 Eidfjord	3ceŤ
 Eidfjordvatnet	3L
 Eidgah	3acū
@@ -123,9 +123,9 @@ Eiger IL	3Ot
 Eigerøy Church|Eigerøy	3g
 Eigerøya	3i
 Eigerøy bru	3Bo
+MV Eigg|Eigg	3N
 Eigg	2i
 Eigg Mountain|Eigg	3m
-MV Eigg|Eigg	3N
 Eight-arch Bridge|Eight-arch	3o
 Eight-Arch Sorkheh Deh Bridge|Eight-Arch Sorkheh Deh	3o
 Eight Ash Green	3ceİ
@@ -236,7 +236,7 @@ Eilean Tigh	3i
 Eilean Trodday	3i
 Eilefsen Peak|Eilefsen	3m
 Eilenbach	3r
-FC Eilenburg|Eilenburg	3Ot
+FC Eilenburg|Eilenburg	3Otǀ
 Eilenburg	3ceĤ
 Eilenriedestadion	3E
 Eilers Peak|Eilers	3m
@@ -252,7 +252,7 @@ Eimen	3ceĤ
 Eimhjellevatnet	3L
 Eimke	3ceĤ
 Eimsbütteler Brücke	3o
-Eimsbütteler TV	3Ot
+Eimsbütteler TV	3Otǀ
 Eina Church|Eina	3Bg
 Einang Sound Bridge|Einang Sound	3Bo
 Einar Jónsson Museum|Einar Jónsson	3Bu
@@ -262,7 +262,7 @@ Ein Avdat	2BP
 Einbeck	3ceĤ
 Einbeck Municipal Museum|Einbeck Municipal	3u
 Eindawya Pagoda	3BT
-FC Eindhoven|Eindhoven	2O
+FC Eindhoven|Eindhoven	2Oǁ
 Eindhoven Museum|Eindhoven	3Bu
 Universidade Tecnológica de Eindhoven|Eindhoven University of Technology|Tecnológica de Eindhoven	2U
 Eine	3r
@@ -276,9 +276,9 @@ Einhardsbasilika Michelstadt-Steinbach	3g
 Ein Harod museum of art	3Bu
 Einhausen	3ceĤ
 SC Einheit Dresden|Einheit Dresden	3t
-Einheit Greifswald	3Ot
-Einheit Rudolstadt	3Ot
-FC Einheit Wernigerode|Einheit Wernigerode	3Ot
+Einheit Greifswald	3Otǀ
+Einheit Rudolstadt	3Otǀ
+FC Einheit Wernigerode|Einheit Wernigerode	3Otǀ
 Ein Hemed	3BP
 Ein Hinya	3P
 Ein Hoga	3r
@@ -308,26 +308,28 @@ Torre Einstein|Einstein Tower	2BT
 Museu e Instituto Nacional do Direito ao Voto|National Voting Rights Museum|e Instituto Nacional do Direito ao Voto|National Voting Rights	3Bu
 Einstødingen Island|Einstødingen	3i
 Einthoven Hill	3m
-Eintracht Ahaus	3Ot
-FC Eintracht Altona|Eintracht Altona	3Ot
-Eintracht Bad Kreuznach	3Ot
-FC Eintracht Bamberg|Eintracht Bamberg	3Ot
+Eintracht 01 Berlin	3ǀ
+Eintracht Ahaus	3Otǀ
+FC Eintracht Altona|Eintracht Altona	3Otǀ
+Eintracht Bad Kreuznach	3Otǀ
+FC Eintracht Bamberg|Eintracht Bamberg	3Otǀ
 Eintracht Braunschweig	1O
-Eintracht Braunschweig II	3Ot
+Eintracht Braunschweig II	3Otǀ
 Eintracht Frankfurt Museum|Eintracht Frankfurt	3u
-Eintracht Frankfurt II	3Ot
-Eintracht Gelsenkirchen	3Ot
-SC Eintracht Hamm|Eintracht Hamm	3Ot
-Eintracht Hannover	3Ot
+Eintracht Frankfurt II	3Otǀ
+Eintracht Gelsenkirchen	3Otǀ
+SC Eintracht Hamm|Eintracht Hamm	3Otǀ
+Eintracht Hannover	3Otǀ
 Eintracht Leipzig	3t
-Eintracht Malsdorf|Eintracht Mahlsdorf	3Ot
-FC Eintracht Norderstedt 03|Eintracht Norderstedt 03	3Ot
-Eintracht Nordhorn	3Ot
-FC Eintracht Northeim|Eintracht Northeim	3Ot
-FC Eintracht Rheine|Eintracht Rheine	3Ot
+Eintracht Malsdorf|Eintracht Mahlsdorf	3Otǀ
+FC Eintracht Norderstedt 03|Eintracht Norderstedt 03	3Otǀ
+Eintracht Nordhorn	3Otǀ
+FC Eintracht Northeim|Eintracht Northeim	3Otǀ
+FC Eintracht Rheine|Eintracht Rheine	3Otǀ
 Eintracht-Stadion	2E
 Eintracht-Stadion am Heideweg	3E
-Eintracht Wetzlar	3Ot
+Eintracht Wald-Michelbach	3ǀ
+Eintracht Wetzlar	3Otǀ
 Eintveit Bridge|Eintveit	3Bo
 Einville-au-Jard	3ceĮ
 Eio	3r
@@ -345,7 +347,7 @@ Eisack	2r
 EI San Martín	3Otă
 Eisbach	2cerĊ
 Eisbachbrücke	3Bo
-Sportfreunde Eisbachtal|Eisbachtaler Sportfreunde	3Ot
+Sportfreunde Eisbachtal|Eisbachtaler Sportfreunde	3Otǀ
 Eisbär	3N
 Eisberg	2m
 Eisch	2r
@@ -358,7 +360,7 @@ USS Eisele|Eisele	3N
 Eiselfing	3ceĤ
 Mount Eisen|Eisen	3m
 Eisen	3ac
-FC Eisenach|Eisenach	3Ot
+FC Eisenach|Eisenach	3Otǀ
 Eisenach	3ceĤ
 Eisenacher Burg	3Bk
 Eisenbach	2cerĤ
@@ -415,12 +417,12 @@ Mount Eisenhower|Eisenhower	3m
 Eisenhower College	3U
 Eisenhut	2m
 Eisenhüttenstadt	3ceĤ
-Eisenhüttenstädter FC Stahl	3Ot
+Eisenhüttenstädter FC Stahl	3Otǀ
 Eisenkunstgussmuseum	3u
 Eisenmühle	3u
 Eisenspitze	3m
-Eisenstadt Cathedral|Eisenstadt	3Bg
 SC Eisenstadt|Eisenstadt	3Ot
+Eisenstadt Cathedral|Eisenstadt	3Bg
 Eisenstadt	3ceĊ
 Eisenstein	3m
 Eisenzeithaus Darpvenne	3u
@@ -443,8 +445,8 @@ Eiskogel	3m
 Eiskögele	3m
 Eisleben Lutherstadt	3ceĤ
 Eislingen	3ceĤ
-Eisner Peak|Eisner	3m
 USS Eisner|Eisner	3N
+Eisner Peak|Eisner	3m
 Eissee	3L
 Mount Eissinger|Eissinger	3m
 Þeistareykir	3mv

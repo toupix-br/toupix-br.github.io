@@ -30,8 +30,8 @@ Neuburg Castle|Neuburg	3Bk
 Neuburg an der Donau	3ceĤ
 Neuburg Castle Ruins	3Bk
 Neuburger Kirche	3g
-Lago de Neuchâtel|Lake Neuchâtel|Neuchâtel	1L
 Universidade de Neuchâtel|University of Neuchâtel|Neuchâtel	2U
+Lago de Neuchâtel|Lake Neuchâtel|Neuchâtel	1L
 Neuchâtel Castle|Neuchâtel	3Bk
 FC Neuchâtel|Neuchâtel	3Ot
 Neuchâtel	3ce
@@ -182,8 +182,8 @@ Neu Kaliß	3ceĤ
 Neukamperfehn	3ceĤ
 Neukieritzsch	3ceĤ
 Neukirch	3ceĤ
+SC Neukirchen|Neukirchen	3Otǀ
 Neukirchen Church|Neukirchen	3g
-SC Neukirchen|Neukirchen	3Ot
 Neukirchen	1ceĊĤ
 Neukirchen am Großvenediger	3ceĊ
 Neukirchen am Walde	3ceĊ
@@ -194,7 +194,7 @@ Neukirchen beim Heiligen Blut	3ceĤ
 Neukirch/Lausitz	3ceĤ
 Neukloster	3ceĤ
 Neuklostersee	3L
-Neuköllner Sportfreunde 1907	3Ot
+Neuköllner Sportfreunde 1907	3Otǀ
 Neukölln Water Tower	3T
 Neuleiningen Castle|Neuleiningen	3Bk
 Neulengbach	3ceĊ

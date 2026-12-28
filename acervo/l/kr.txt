@@ -263,9 +263,9 @@ Krasnoarmeysky Bridge|Krasnoarmeysky	3Bo
 Krasnoborsk	3ceŲ
 Krasnobród	3ceŬ
 Krasnobrodskiy	3ceŲ
+B-265 Krasnodar|Krasnodar	3N
 FC Krasnodar|Krasnodar	1O
 Krasnodar	2N
-B-265 Krasnodar|Krasnodar	3N
 MV Krasnodar|Krasnodar	3N
 FC Krasnodar-2|Krasnodar-2	3Ot
 FC Krasnodar-2000|Krasnodar-2000	3t
@@ -450,13 +450,13 @@ Krawutschke Tower	3T
 Kraxenberger Fahrzeug-Museum	3u
 Kraxentrager	3m
 Kraxnerkogel	3m
-FC Kray|Kray	3Ot
+FC Kray|Kray	3Otǀ
 Krayenburg	3Bk
 Krayer Hof	3Bk
 Krayneye	3ceƅ
 Krayny	3i
-Kražantė	3r
 FK Kražantė|Kražantė	3Ot
+Kražantė	3r
 Krčahy	3m
 Kırcasalih	3acƃ
 KRC Bambrugge	3Ot
@@ -633,8 +633,8 @@ Kreuzeck	3m
 Kreuzegg	3m
 Kreuzeskirche	3g
 Kreuzfelsen	3m
-Kreuzjoch	2m
 Monte Croce|Croce|Kreuzjoch	2m
+Kreuzjoch	2m
 Kreuzjochspitze	3m
 Kreuzkamm	3m
 Kreuzkapelle	3g
@@ -769,8 +769,8 @@ Krinnenspitze	3m
 Krinochevka	3r
 KRI Nuku	3N
 KRI Pasopati	3N
-KRI Pati Unus	3N
 HMAS Tamworth|KRI Pati Unus|Tamworth	3N
+KRI Pati Unus	3N
 Kripenka	3r
 Kripens’kyy	3ceƅ
 Kripferturm	3T
@@ -787,9 +787,9 @@ KRI Sampari	3N
 Kriselachspitze	3m
 KRI Semarang	3N
 Krishansar Lake|Krishansar	3L
+USS Krishna|Krishna	3N
 Rio Krishna|Krishna River|Krishna	1r
 Krishna University|Krishna	3U
-USS Krishna|Krishna	3N
 Krishna Chandra College	3U
 Krishnagiri	3acĿ
 Krishnagiri Fort	3m
@@ -979,7 +979,7 @@ Krk Cathedral	3Bg
 Kırkgeçit	3acƃ
 Kırkgöz Bridge|Kırkgöz	3o
 Kırıkhan	3acƃ
-Kırıkhanspor	3t
+Kırıkhanspor	3tǁ
 Kırıkkale University|Kırıkkale	3U
 Kırıkkale MKE Weapons Industry Museum|Kırıkkale MKE Weapons Industry	3Bu
 Kırklar Church|Kırklar	3g
@@ -987,7 +987,7 @@ Kırklareli Museum|Kırklareli	3Bu
 Kırklareli University|Kırklareli	3U
 Kırklareli	3ƃ
 Kırklareli Atatürk Stadium|Kırklareli Atatürk	3E
-Kırklarelispor	3t
+Kırklarelispor	3tǁ
 Krknata	3i
 Krknjaš Veli	3i
 Krkonoše National Park|Krkonoše	2BP
@@ -1000,8 +1000,8 @@ Krmelín	3ceģ
 Krn	2m
 Krndija	2m
 Krnjak	3ceĹ
-Krnov Castle|Krnov	3Bk
 FK Krnov|Krnov	3Ot
+Krnov Castle|Krnov	3Bk
 Krnov	3ce
 Kırobası	3acƃ
 Krobia	3ceŬ
@@ -1075,7 +1075,7 @@ Kromsdorf	3ceĤ
 Kromwijkdreefbrug	3o
 Kromy	3ceŲ
 Kronach	2cerĤ
-FC Kronach|Kronach	3Ot
+FC Kronach|Kronach	3Otǀ
 Kronan	2MN
 FC Kronan|Kronan	3Ot
 Kronan snus	3M
@@ -1215,7 +1215,8 @@ Krrish Square	3AT
 Kršan Castle|Kršan	3Bk
 Kršan	3ceĹ
 Kırşehir Museum|Kırşehir	3Bu
-Kırşehirspor	3t
+Kırşehir Futbol SK	3ǁ
+Kırşehirspor	3tǁ
 Nogometni Klub Krško|NK Krško|Krško	2Ot
 Krško Castle|Krško	3Bk
 Krško	3ce
@@ -1238,10 +1239,10 @@ Krueng Peureulak	3r
 Kruengraya	3acļ
 Kruft	3ceĤ
 Krugbrücke	3o
+HMS Kruger|Fedya Gubanov|Kruger	3N
 Parque Nacional Kruger|Kruger National Park|Kruger	1BP
 Mount Krüger|Krüger	3m
 Lago Krüger|Krüger	3L
-HMS Kruger|Fedya Gubanov|Kruger	3N
 Krugersdorp	2cf
 Kruger United F.C.|Kruger United	3t
 Krugerville	3cnƇƲ

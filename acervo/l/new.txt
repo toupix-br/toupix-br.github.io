@@ -66,8 +66,8 @@ Newberg	3cnƇ
 New Berlin	3cnƇƛ
 New Berlinville	3cnƇƯ
 New Bern	3cnƇƱ
-Newberry Volcano|Newberry	3mv
 USS Newberry|Newberry	3N
+Newberry Volcano|Newberry	3mv
 Newberry	2cnƇƖƢư
 Newberry Plaza	3ABT
 New Bethel Baptist Church|New Bethel Baptist	3g
@@ -111,8 +111,8 @@ Newbuildings United F.C.|Newbuildings United	3Ot
 New Bulgarian University|New Bulgarian	3U
 New Bullards Bar Reservoir	3L
 Newburg	3cnƇƶ
-Newburgh F.C.|Newburgh	3Ot
 USS Newburgh|Newburgh	3N
+Newburgh F.C.|Newburgh	3Ot
 Newburgh	2cenİƇƜ
 Newburgh–Beacon Bridge|Newburgh–Beacon	3Bo
 Newburgh Heights	3cnƇƬ
@@ -192,8 +192,8 @@ New Coke	2M
 Die Neue Sammlung|The New Collection	3Bu
 New College Swindon F.C.|New College Swindon	3Ot
 New Columbia	3cnƇƯ
-Newcomb Island|Newcomb	3i
 USS Newcomb|Newcomb	3N
+Newcomb Island|Newcomb	3i
 Newcomb Art Gallery	3Bu
 Newcomerstown	3cnƇƬ
 New Concord	3cnƇƬ
@@ -230,10 +230,10 @@ Newell	3cnƇ
 New Ellenton	3cnƇư
 Club Atlético Newell's Old Boys|Newell's Old Boys	1Ā
 Newellton	3cnƇƟ
+USS New England|New England	3N
 New England National Park|New England	3BP
 New England Island|New England	3i
 New-England Museum|New-England	3u
-USS New England|New England	3N
 New England Air Museum|New England Air	3Bu
 New England Bible College	3U
 New England Peace Pagoda	3BT
@@ -292,8 +292,8 @@ USS New Hampshire|New Hampshire	2N
 New Hampshire Farm Museum|New Hampshire Farm	3u
 New Hampton	3cnƇƙ
 New Hampton Pony Pratt Truss Bridge|New Hampton Pony Pratt Truss	3o
-Nova Hanôver|New Hanover Island|New Hanover	2i
 USS New Hanover|New Hanover	3N
+Nova Hanôver|New Hanover Island|New Hanover	2i
 New Harmony Toll Bridge|New Harmony Toll	3o
 New Hartford	3cnƇƫ
 New Hartford Center	3cnƇƕ
@@ -383,11 +383,11 @@ Newmacher	3ceİ
 New Madrid	3cnƇƤ
 Newmains	3ceİ
 Newmains United Community F.C.|Newmains United Community	3Ot
-Newman University, Birmingham|Newman University|Newman	3U
 Mount Newman|Newman	3m
+USS Newman|Newman	3N
+Newman University, Birmingham|Newman University|Newman	3U
 Newman Island|Newman	3i
 Newman University|Newman	3U
-USS Newman|Newman	3N
 Newman	3cnċƇƓ
 New Manege	3Bu
 USS Newman K. Perry|Newman K. Perry	3N
@@ -483,11 +483,11 @@ New Philadelphia	3cnƇƯ
 New Pitsligo	3ceİ
 New Plymouth	3nƇƚ
 New Plymouth Clock Tower	3T
+USS Newport|Newport	2N
 Newport Cathedral|Newport	3Bg
 Newport	1MNcenċĽƇƑƜƣƦƬƮƯưƱƵ
 Newport Castle|Newport	3Bk
 Newport Stadium|Newport	3E
-USS Newport|Newport	2N
 Newport Bridge|Newport	3Bo
 Newport (IOW) F.C.|Newport (IOW)	3Ot
 Newport University|Newport	3U
@@ -640,7 +640,7 @@ Ponte Newton Navarro|Newton Navarro Bridge|Newton Navarro	3B
 Newton Poppleford	3ceİ
 Newton Rigg College	3U
 Newtons	3M
-Newton Stewart F.C.|Newton Stewart	3ā
+Newton Stewart F.C.|Newton Stewart	3āǁ
 Newton Stewart	3ceİ
 Newton St Loe Castle|Newton St Loe	3Bk
 Newton Suites	3ABT
@@ -704,8 +704,8 @@ New Year Peak|New Year	3m
 New Year Nunatak	3m
 New Yekepa	3cf
 Universidade de Nova Iorque|New York University|Nova Iorque|New York	1U
-New York Stadium|New York	2E
 USS New York|New York	2N
+New York Stadium|New York	2E
 New York Mountain|New York	3m
 SS New York|New York	3N
 New York	3N
@@ -763,9 +763,9 @@ New York World Building	2ABT
 New York Yankees	3t
 New Youngs Bay Bridge|New Youngs Bay	3o
 New Young's Sports Club|New Young SC	3t
+Mount New Zealand|New Zealand	3m
 Nova Zelândia|New Zealand	1i
 HMS New Zealand|New Zealand	2N
-Mount New Zealand|New Zealand	3m
 New Zealander	3N
 New Zealand Fashion Museum|New Zealand Fashion	3Bu
 New Zealand Film Archive	3u

@@ -40,11 +40,11 @@ J.P. Botha	3W
 J. P. Bowersock	3m
 J.P. Bruwer	3W
 JP Buys	3EM
-J. P. Calderon	3EV
+J. P. Calderon	3EVǴ
 J. P. Carswell	3W
 J. P. Chandrababu	3adm
 João Pedro Chermont Crema|JP Chermont	3BE
-J. P. Clark	1W
+J. P. Clark	1Wǵ
 JP Cooney	3E
 JP Cooper	3muĒ
 J. P. Cormier	3m
@@ -71,12 +71,12 @@ JPEGMafia	3Rm
 J. Pekka Mäkelä	3W
 J. Pelc	3c
 JP el Chamaco	3m
-JPelirrojo	3m
+JPelirrojo	3mǲ
 JP Eloff	3E
 J. Pemberton	3E
 J. Peñas	3cy
 J. Peppercorn	3E
-J. Pérez-Jorba	3W
+J. Pérez-Jorba	3Wǵ
 J.Period	3Dm
 J Perkin	3m
 J. Perry|Jonathan Perry	1m
@@ -97,9 +97,9 @@ JP Flynn	3EĪ
 J. P. Foschi	3EĪ
 J.P. France	3EĮ
 Johannes Petrus Schouberg|J.P.F. Schouberg	3s
-JP Galvão	3BE
-JP Grayson	3E
-J. P. Gregoriussen|Jákup Pauli Gregoriussen	3Wmr
+JP Galvão	3BEǈǎ
+JP Grayson	3Eǰ
+J. P. Gregoriussen|Jákup Pauli Gregoriussen	3Wmrǵ
 J.P. Grunshaw	3cy
 J. P. Guilford	2ě
 J. P. Gustafsson	3c
@@ -149,14 +149,14 @@ J. P. MacPhie	3W
 J. P. Macura	3EK
 J. P. Mallory|James Patrick Mallory	2cě
 J.P. Mano	3cy
-J.P. Manoux	2a
+J.P. Manoux	2aǶ
 JP Manova	3m
 J. P. Martin	1W
 J. P. Martínez	1EĮ
 J. P. Massey	3EĮ
 J.-P. Mayer	3f
 J. P. McEvoy	3Wm
-J. P. McGowan	3ad
+J. P. McGowan	3adǶ
 J. P. McKersie	3E
 jPMendonça	3ĉĸ
 J.P. Mertens	3p
@@ -169,6 +169,7 @@ John Pierpont Morgan|J. P. Morgan	1Ğ
 JP Mostert	3E
 J. P. M. Thomson	3ES
 Jacob Murre|J.P. Murre	3ct
+JP Nakamachi	3ǲ
 J. P. Nataf	3mu
 JP Nel	3E
 J. P. Nettl	3ě
@@ -185,6 +186,7 @@ J. P. Pettersson	3p
 J. P. P. Eugène Pascau|Eugène Pascau	3p
 J. P. Pickens	3m
 JP Pietersen	3E
+J-P Pirinen	3ǳ
 J.P. Pomare	3W
 J. P. Primm	3EK
 J. P. Prince	3EK
@@ -196,12 +198,12 @@ J.-P.-R. Cuisin	3W
 J.P. Reese	3EM
 JP Reid	3mu
 J. Prentiss Browne	3r
-John Presper Eckert|J. Presper Eckert	2c
+John Presper Eckert|J. Presper Eckert	2cǽ
 J. P. Ricciardi	3EĮ
 JP Richardson	3EĪ
 J Prince	3m
 J. P. R. Ochieng'-Odero	3Wcy
-J. P. Rodrigues	1EF
+J. P. Rodrigues	1EFǬ
 JP Rooney	3E
 J P Roos	3cě
 JP Rufino	3ı
@@ -211,7 +213,7 @@ JP Sauni	3E
 JP Saxe	3m
 J.P. Schoemaker	3W
 J.P. Schrantz	3cy
-JP Sears	3EĮ
+JP Sears	3EĮǲǳ
 J. P. Shilling	3E
 JP Siili	3d
 JP Simões	3mķ

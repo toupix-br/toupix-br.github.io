@@ -4,8 +4,8 @@ Pelabuhan Dagang	3acļ
 Pelabuhan Klang	3acŝ
 Pelabuhanratu	3ac
 Pelagiada	3ceŲ
-Pelagićevo Lake|Pelagićevo	3L
 FK Pelagićevo|Pelagićevo	3Ot
+Pelagićevo Lake|Pelagićevo	3L
 Pelagićevo	3ceč
 Pelagic Records	3M
 MV Pelagitis|IMO 7528611|Pelagitis	3N
@@ -78,12 +78,12 @@ Pelham Bay Bridge|Pelham Bay	3Bo
 Pelham Manor	3cnƇƫ
 Pelhřimov	3ce
 USS Pelias|Pelias	3N
+French ship Pélican|Pélican	3N
+USS Pelican|Pelican	3N
 Pelican Island|Pelican	2i
 Pelican River|Pelican	3r
 Pelican Lake|Pelican	2L
-USS Pelican|Pelican	3N
 HMS Pelican|Pelican	2N
-French ship Pélican|Pélican	3N
 Pelican Bay	3cnƇƖƲ
 Pelican Butte	3m
 Pelican Island, Antigua and Barbuda	3i
@@ -175,6 +175,7 @@ Pelopas Kiato	3Ot
 Pelópi	3ceĵ
 Peloponnesian Folklore Foundation	3Bu
 Mount Pelops|Pelops	3m
+Pelops Meladias	3ǁ
 Pelorus	3N
 Pelorus Island|Pelorus	3i
 HMS Pelorus|Pelorus	2N

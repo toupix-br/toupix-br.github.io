@@ -1,3 +1,7 @@
+Hafberg	3ȏ
+Hafbjörg	3ȏ
+Hafborg	3ȏ
+Hafdís	3ȏ
 Hafdís Bjarnadóttir	3mu
 Hafdís Helgadóttir	3EK
 Hafdís Huld	3m
@@ -20,24 +24,30 @@ Hafeez Manji	3E
 Hafeez Mikail	3a
 Hafeez Tahir	3W
 Hafeez-ur-Rehman	3E
+Häfele	3Ȃ
+Hafenreffer	3Ȃ
+Hafer	3Ȃ
 Hafetab Weldu	3EĬ
-Hafez|Ḥāfiz	1W
+Hafey	3ȏ
+Hafez|Ḥāfiz	1WǼ
 Hafez Ahmed Al Qabbani	3W
-Hafez al-Assad	1ĝ
+Hafez al-Assad	1ĝǺ
 Hafez Al Mirazi	3W
 Hafez Amin	3a
 Hafez El-Hussein	3Eī
 Hafez Ghashghaei	3E
 Hafez Haidar	3W
 Hafez Ismail Alawi	3c
-Hafez Kasseb	3EF
+Hafez Kasseb	3EFǪǯ
 Hafez Madirzadeh	3m
 Hafez Modirzadeh	3mĀ
 Hafez Nazeri	3m
 Hafez Pakzaad	3p
-Hafez Tahouni	3EFg
+Hafez Tahouni	3EFgǬ
 Haffi Haff	3m
-Hafid Abdessadek	3CEF
+Haffner	3Ȃ
+Hafgrímur	3ȏ
+Hafid Abdessadek	3CEFǪǯ
 Hafid Aboulahyane	3Wad
 Hafida Chaouch	3ES
 Hafida El Hassnaoui	3m
@@ -46,7 +56,7 @@ Hafid Aggoune	3W
 Hafida Izem	3E
 Hafida Samlali	3E
 Hafida Zizi	3p
-Hafid Benkrama	3EF
+Hafid Benkrama	3EFǪ
 Hafid Bouazza	3W
 Hafid Bouji	3EU
 Hafid Derradji	3W
@@ -54,34 +64,34 @@ Hafid El Badri	3Wa
 Hafid Gafai͏̈ti	3W
 Hafidha Kara Biben	3W
 Hafidh al-Droubi	3p
-Hafid Meddour	3EF
+Hafid Meddour	3EFǪ
 Hafid Rizqy	3Eī
-Hafid Salhi	3EF
-Hafid Tasfaout	3CEF
+Hafid Salhi	3EFǩ
+Hafid Tasfaout	3CEFǪǯ
 Hafidullah	3E
-Hafidz Romly	3EFg
+Hafidz Romly	3EFgǬ
 Hafidz Roshdi	3a
 Hafidzuddin Fazil	3a
 Hafina Clwyd	3W
 Hafiq Azmi	3EP
 Hafis Nəsiroğlu	3p
-Hafiy Haikal	3EF
-Hafiz	3mħ
+Hafiy Haikal	3EFǬ
+Hafiz|Hafız	3mħȌ
 Hafiz Abdelrahman Mukhtar	3m
 Hafiz Abdullah Ropadi	3ě
 Hafiz Abdul Salam Bhuttavi	3W
-Hafiz Abu Sujad	3EF
-Hafiz Adams	3EF
-Hafiz Ahmad	3EF
-Hafiz Ahmed	3W
+Hafiz Abu Sujad	3EFǬ
+Hafiz Adams	3EFǪ
+Hafiz Ahmad	3EFǬ
+Hafiz Ahmed	3Wǵ
 Hafiz Al-Hasan	3E
 Hafiz Ali Korça	3W
 Hafizal Mohamad	3EF
-Hafiz Alpuri	3W
+Hafiz Alpuri	3Wǵ
 Hafiza Ortiqova	3cly
 Hafiz Bakhshaliyev	3EU
-Hafiz Barkhurdar	3W
-Hafiz Baxish	3W
+Hafiz Barkhurdar	3Wǵ
+Hafiz Baxish	3Wǵ
 Hafize Leskoviku	3m
 Hafize Şahin	3E
 Hafiz Faisal|Hafiz Faizal	3E
@@ -95,27 +105,29 @@ Hafiz Hamidun	3amĒ
 Hafizh Syahrin	3EP
 Hafiz-i Abru	2ě
 Hafiz Ibid	3EF
-Hafiz Ibrahim	2W
+Hafiz Ibrahim	2Wǵ
 Hafiz Ismet Dibra	3W
 Ḥāfiẓ Jamālī	3W
 Hafiz Jamil	3W
-Hafiz Kamal	3EF
+Hafiz Kamal	3EFǬ
 Hafiz Əkbərov	3d
-Hafiz Konkoni	3EF
+Hafiz Khan	3ǻ
+Hafiz Konkoni	3EFǪ
 Hafiz Əlimərdanov	3c
+Hafiz Mahamad	3ǲ
 Hafiz Məmmədov|Hafiz Mammadov	3p
-Hafiz Mehmood Khan Shirani	3W
+Hafiz Mehmood Khan Shirani	3Wǵ
 Hafiz Mohammed Diab	3Wc
 Hafiz Muhammad Tahir	3cy
 Ḥāfiẓ Najīb	3W
-Hafiz Nor	3EF
-Hafiz Osman|Hafız Osman	3EFW
+Hafiz Nor	3EFǬ
+Hafiz Osman|Hafız Osman	3EFWǬ
 Hafiz Qazî	3W
 Hafiz Quliyev	3m
-Hafiz Rahim	3EF
-Hafiz Ramdan	3EF
+Hafiz Rahim	3EFǬǮ
+Hafiz Ramdan	3EFǬ
 Hafiz Rashid	3CEF
-Hafiz Rashid Khan	3W
+Hafiz Rashid Khan	3Wǵ
 Hafiz Riaz Hussain Najafi	3W
 Hafiz Salahuddin Yusuf	3W
 Hafiz Saleh Muhammad Alladin	3c
@@ -126,51 +138,69 @@ Hafiz Shariati	3W
 Hafiz Širazi	3W
 Hafiz Suip	3am
 Hafiz Süleymanoğlu|Hafız Süleymanoğlu	3E
-Hafiz Tanish	3Wcě
+Hafiz Tanish	3WcěǵǼ
 Hafizu Bello	3a
+Hafiz Uddin Ahmad	3Ǻ
 Hafizullah Khaled	3W
 Hafizullah Khyal	3m
 Hafizullah Newalpuri	3W
 Hafizullah Pahlawan	3m
-Hafizullah Qadami	3EF
-Hafiz Umar Ibrahim	3EF
+Hafizullah Qadami	3EFǮ
+Hafiz Umar Ibrahim	3EFǪ
 Hafizur Rahman	3E
-Hafizur Rahman Wasif	3W
+Hafizur Rahman Wasif	3Wǵ
 Hafizur Rehman	3cy
 Hafiz Wahba	3ě
 Hafiz Zahid Hasan Amrohi	3m
 Hafiz Zhafri	3E
+Hafke	3Ȃ
 The Hafler Trio	3m
+Hafliða	3ȏ
+Hafliði	3ȏ
 Hafliði Hallgrímsson	3m
+Haflína	3ȏ
 Haf Llewelyn	3W
 Hafnaoui Baali	3Wc
+Hafnar	3ȏ
+Hafner	3Ȃ
+Hafni	3ȏ
+Hafný	3ȏ
 Hafod Thomas	3E
+Hafþór	3ȏ
+Hafþóra	3ȏ
 Hafthór Júlíus Björnsson|Hafþór Júlíus Björnsson	2EKa
 Hafþór Sigrúnarson	3E
 Hafreez Adam	3a
+Hafrós	3ȏ
+Hafrún	3ȏ
 Hafrún Rakel Halldórsdóttir	3EFj
-Hafs	3m
-Hafsa Bikri	3W
-Hafsa bint al-Hajj al-Rukuniyya	3W
-Hafsa Bint Hamdun	3W
+Hafs	3mȌ
+Hafsa	3Ȍ
+Hafsa Bikri	3Wǵ
+Hafsa bint al-Hajj al-Rukuniyya	3Wǵ
+Hafsa Bint Hamdun	3Wǵ
 Hafsah Faizal	3W
 Hafsa Kazinja	3m
-Hafsanur Sancaktutan	3a
+Hafsanur Sancaktutan	3aǴ
 Hafsa Şeyda Burucu	3E
 Hafsa Sultan	2W
-Hafsat Abdulwaheed	3W
+Hafsat Abdulwaheed	3Wǵ
 Hafsat Idris	3a
 Hafsatu Kamara	3Eī
 Hafsa Yatim	3E
 Hafsa Zinaï Koudil	3Wd
 Hafsia Herzi	2ad
-Hafs ibn Albar	3W
+Hafs ibn Albar	3Wǵ
 Hafssa Da	3m
+Hafsteina	3ȏ
+Hafsteinn	3ȏ
 Hafsteinn Austmann	3p
 Hafsteinn Geirsson	3EĬ
 Hafsteinn Guðmundsson	3EF
 Hafsteinn Gunnar Hafsteinsson	3a
 Hafsteinn Gunnar Sigurðsson	3ad
+Hafsteinsson	3ȉ
+Hafström	3ȉ
 Haftamnesh Tesfay	3Eī
 Haftamu Abadi	3Eī
 Haftbefehl	3mĒ
@@ -178,7 +208,7 @@ Haftom Welday	3Eī
 Haftor Viestad	3f
 Haftu Strintzos	3Eī
 Haftu Teklu	3Eī
-Hafu	3į
+Hafu	3įǲ
 Hafız Ahmed Paşa	3W
 Hafız Ahmet Hamdi Efendi	3W
 Hâfız Burhan	3Wm

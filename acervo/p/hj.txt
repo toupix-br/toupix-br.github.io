@@ -1,8 +1,9 @@
 H. Jack Geiger	3Ĕ
 H. Jackson Brown|H. Jackson Brown, Jr.	1W
 H. Jacque Carter	3cy
-Hjalgrím Elttør	3EF
+Hjalgrím Elttør	3EFǮ
 H. J. Allingham|Herbert Allingham	3W
+Hjallkár	3ȏ
 Hjálmar	3mā
 Hjalmar Åberg	3r
 Hjalmar Agardh	3a
@@ -13,7 +14,7 @@ Hjalmar Alving	3W
 Hjalmar Andersen	2EFS
 Hjalmar Anderson	3a
 Hjalmar Andersson	3Eī
-Hjalmar Andresen	3EF
+Hjalmar Andresen	3EFǮ
 Hjalmar Appelgren-Kivalo	3c
 Hjalmar Arlberg	3am
 Hjalmar Arleman	3mp
@@ -39,7 +40,7 @@ Hjalmar Casserman	3m
 Hjalmar Cedercrona	3EG
 Hjalmar Cederström	3r
 Hjalmar Christensen	3W
-Hjalmar Christoffersen	3EF
+Hjalmar Christoffersen	3EFǮ
 Hjalmar Clausen	3c
 Hjalmar Cornilsen	3r
 Hjalmar Crohns|Hjalmar Johannes Crohns	3ě
@@ -49,7 +50,7 @@ Hjalmar Davidsen	3d
 Hjalmar Ditlevsen	3cy
 Eilif Peterssen|Hjalmar Eilif Emanuel Peterssen	2p
 Hjalmar Ekberg	3ps
-Hjalmar Ekdal	2EF
+Hjalmar Ekdal	2EFǭ
 Hjalmar Ekerot	3Wm
 Hjalmar Ekström	3W
 Hjalmar Eldh	3p
@@ -69,7 +70,7 @@ Hjalmar Ganson	3p
 Hjalmar Georg Palin	3ĝ
 Hjalmar Gottfrid Sandels	3r
 Hjalmar Grahn	3p
-Hjalmar Gullberg	3Wm
+Hjalmar Gullberg	3Wmǵ
 Hjalmar Haalke	3p
 Hjalmar Hagelstam	3p
 Hjalmar Håkansson	3Oam
@@ -96,10 +97,10 @@ Hjalmar Hvam	3E
 Hjalmar Isander	3r
 Hjalmar Jensen	3cy
 Hjalmar Johannessen	3Eī
-Hjalmar Johansen|Johansen	2Q
+Hjalmar Johansen|Johansen	2Qǽ
 Hjalmar Johansson	2ENmpī
 Hjalmar Johnssen	3p
-Hjálmar Jónsson	3CEFm
+Hjálmar Jónsson	3CEFmǭ
 Hjalmar Kahrila	3p
 Hjalmar Karlsson	3E
 Hjalmar Kelin	3EF
@@ -139,7 +140,7 @@ Hjalmar Matthiessen	3p
 Hjalmar Meidell	3W
 Hjalmar Meissner	3hm
 Hjalmar Mellander	3Eī
-Hjalmar Mellin	3ct
+Hjalmar Mellin	3ctǽ
 Hjalmar Modéer	3hm
 Hjalmar Molin	3pr
 Hjalmar Mörner	3p
@@ -161,29 +162,31 @@ Hjalmar Olsson	2EUcp
 Hjálmar Þórarinsson	3EF
 Hjalmar Peter Johansen	3EG
 Hjalmar Peters	3ad
-Hjalmar Peterson	3m
+Hjalmar Peterson	3mǳ
 Hjalmar Pettersson	3EĬ
-Hjalmar Procopé	3W
+Hjalmar Procopé	3Wǵ
 Hjalmar Rasmussen	3Eī
 Hjalmar Råstorp	3s
 Hjalmar Rautiainen	3p
 Hjalmar Reitz	3W
 Hjalmar Renström	3p
-Hjalmar Riiser-Larsen	2Q
+Hjalmar Riiser-Larsen	2Qǽ
 Hjalmar Rubach	3hm
 Hjalmar Ruotsalainen	3E
 Hjalmar Rydén	3p
 Hjalmar Sandberg	3p
 Hjalmar Särström	3s
 Hjalmar Saxtorph	3EN
-Hjalmar Schacht	2ě
+Hjalmar Schacht	2ěǽ
 Hjalmar Selander	3a
 Hjalmar Severin Bakstad	3r
+Hjalmar Siilasvuo	2ǽ
 Hjalmar Sivgård	3EF
 Hjalmar Sjöberg	3a
 Hjalmar Smedberg	3EF
-Hjalmar Söderberg	2Wp
+Hjalmar Söderberg	2Wpǵ
 Hjalmar Sørensen	3p
+Hjalmarsson	3ȉ
 Hjalmar Steenstrup	3W
 Hjálmar Stefánsson	3EK
 Hjalmar Stenholm	3ps
@@ -217,11 +220,23 @@ Hjalmar Westergren	3p
 Hjalmar Westerlund	3Wr
 Hjalmar Widegren	3cy
 Hjalmar Wiklund	3p
-Hjalmar Zambrano	3EF
+Hjalmar Zambrano	3EFǫ
 Hjalmar Zetterström	3r
+Hjálmdís	3ȏ
 Hjalmer J. Erickson	3C
 Hjalmer Larsen	3m
-Hjaltalín	3m
+Hjálmey	3ȏ
+Hjálmfríður	3ȏ
+Hjálmgeir	3ȏ
+Hjálmgerður	3ȏ
+Hjálmþór	3ȏ
+Hjálmrós	3ȏ
+Hjálmrún	3ȏ
+Hjálmtýr	3ȏ
+Hjálmur	3ȏ
+Hjálmveig	3ȏ
+Hjalta	3ȏ
+Hjaltalín	3mȉ
 Hjalte Bidstrup	3EF
 Hjalte Boe Rasmussen	3EF
 Hjalte Flagstad	3a
@@ -229,11 +244,13 @@ Hjalte Froholdt	3EFĪ
 Hjalte Kruse Thomsen	3E
 Hjalte Laerke	3EF
 Hjalte Lykke	3E
-Hjalte Nørregaard	3CEF
+Hjalte Nørregaard	3CEFǯ
 Hjalte Skovgaard	3ps
 Hjalte Thor Knudsen	3EĬ
 Hjalte Tin	3Wc
 Hjalte Toftegaard	3EF
+Hjaltey	3ȏ
+Hjalti	3ȏ
 Hjalti Arnason	3E
 Hjalti Bogason	3m
 Hjalti Einarsson	3E
@@ -246,7 +263,9 @@ Hjalti Strømsten	3EF
 H. James Birx	3c
 H. James Burgwyn	3ě
 H. Jane Brockmann	3cly
+Hjarnar	3ȏ
 Hjarnar Jákupsson Johansen	3EF
+Hjartarson	3ȉ
 H. Jay Dinshah	3W
 H. Jay Melosh	3c
 H.-J. Bielig	3cy
@@ -260,13 +279,19 @@ H.J. de Roy van Zuydewijn	3W
 H. J. Dyos|Harold James Dyos	3ě
 H. Jeff Kimble	3c
 Hjelle	3m
-Hjerre Gjerrits van der Veen	3W
+Hjeltnes	3ȉ
+Hjermann	3ȉ
+Hjern	3ȉ
+Hjerre Gjerrits van der Veen	3Wǵ
+Hjertenes	3ȉ
 Hjerteslag	36m
 Hjertestop	3mċ
+Hjertsson	3ȉ
 Herbert John Fleure|H. J. Fleure	3cy
+HJIM van Gasteren	3Ǵ
 HJ Lim	3mĨ
 HJ Luus	3E
-H. J. Massingham	3W
+H. J. Massingham	3Wǵ
 H.J. Møen	3s
 H.J.M. Redelinghuys	3W
 H. Joachim Seitz	3c
@@ -275,13 +300,15 @@ H. Johannes Wallmann	3fm
 Johan Kleberg|H. Johan S. Kleberg	3W
 H. John Caulfield	3c
 H. John Poole	3W
-H. Jon Benjamin	1a
+H. Jon Benjamin	1aǶ
+Hjørdis	3ȏ
+Hiordis|Hjördís	3ȏ
 Hjørdis Aas Adler	3p
 Hjørdis Bjarke	3a
 Hjördis Blomgren	3Eī
 Hjördis Blomqvist	3W
 Hjördis Breidi	3p
-Hjördis Genberg	3a
+Hjördis Genberg	3aǴ
 Hjördis Gille	3a
 Hjørdis Grøntoft Raknerud	3r
 Hjørdis Høsøien	3E
@@ -301,23 +328,33 @@ Hjördis Töpel	3EN
 Hjørdis Varmer	3W
 Hjördis Wahlgren-Arnell	3mp
 Hjördis Warin	3Eī
+Hjörfríður	3ȏ
+Hjörleif	3ȏ
 Hjörleifr Hróðmarsson	3Q
+Hjörleifur	3ȏ
 Hjörleifur Guttormsson	3cy
+Hjörný	3ȏ
 Hjort Anders Olsson	3m
 Hjorth Rosenfeldt	3W
+Hjörtþór	3ȏ
+Hjortsberg	3ȉ
+Hjörtur	3ȏ
 Hjörtur Hermannsson	2EF
 Hjörtur Howser	3m
-Hjörtur Logi Valgarðsson	3EF
+Hjörtur Logi Valgarðsson	3EFǭ
 Hjörtur Már Reynisson	3EN
+Hjörvar	3ȏ
 Hjörvar Hafliðason	3EFg
 Hjörvar Steinn Grétarsson	3EX
 H.J. Paludan	3p
-Hıjran Alı Boyacı|Hijran Ali Boyacı	3EF
+Hıjran Alı Boyacı|Hijran Ali Boyacı	3EFǬ
 H.J. Redelinghuys	3W
 H. J. Round	3c
 H. J. Ryser|Herbert John Ryser	3ct
 H. J. Sparre|Hans Jacob Sparre	3r
 Henry James Townsend|H. J. Townsend	3p
+Hjuler	3ȉ
+Hjulström	3ȉ
 H Jungle with t	3m
 Hju Rid	3Wc
 H. J. van der Wyk|Harmen Jan van der Wijck	3Wcpĝ

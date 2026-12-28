@@ -22,9 +22,9 @@ Powder tower in Goleniów	3T
 Powder Tower in Gryfice	3T
 Powder Tower in Levoča	3BT
 Powder Tower in Mieszkowice	3T
-Lago Powell|Lake Powell|Powell	2L
 Ilha Powell|Powell Island|Powell	2i
 Mount Powell|Powell	2m
+Lago Powell|Lake Powell|Powell	2L
 Powell River|Powell	2cnrĖ
 Powell Lake|Powell	3L
 Powell Peak|Powell	3m
@@ -42,8 +42,8 @@ Power and Water University of Technology	3U
 PowerBar	3M
 PowerBook	2M
 Power Dynamos Football Club|Power Dynamos F.C.|Power Dynamos	2t
-HMS Powerful|Powerful	2N
 MV Powerful|Powerful	3N
+HMS Powerful|Powerful	2N
 Powerhouse Museum|Powerhouse	3Bu
 Power House Covered Bridge|Power House Covered	3o
 Power Jet	3N

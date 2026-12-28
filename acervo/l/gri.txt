@@ -53,8 +53,8 @@ P401 Grif|Grif	3Bu
 Griffen Island|Griffen	3i
 Griffen	3ceĊ
 Griffenfeld Island|Griffenfeld	3i
-HMS Griffin|Griffin	3N
 Mount Griffin|Griffin	3m
+HMS Griffin|Griffin	3N
 USS Griffin|Griffin	3N
 Griffin	3cnƇ
 Griffin Butte	3m
@@ -150,7 +150,7 @@ Grimheia	3m
 Grimisuat	3ceĚ
 Grimkesee	3L
 Grimm	3i
-FC Grimma|Grimma	3Ot
+FC Grimma|Grimma	3Otǀ
 Grimma	3ceĤ
 Grimma District Museum|Kreismuseum Grimma|Grimma District	3u
 Grimmared Church|Grimmared	3g
@@ -240,8 +240,8 @@ SS Gripfast|Gripfast	3N
 Gripholmen	3i
 Grippel's Tower	3T
 Grippenbach	3r
-Castelo Gripsholm|Gripsholm Castle|Gripsholm	2Bk
 MS Gripsholm|Gripsholm	3N
+Castelo Gripsholm|Gripsholm Castle|Gripsholm	2Bk
 Grip Stave Church|Grip Stave	2Bg
 Gris	3i
 Grisaleña	3ceī

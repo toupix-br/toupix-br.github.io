@@ -1,6 +1,6 @@
+SV ARC|ARC	3Otǁ
 Rio Arc|Arc	2r
 Arc	3Nr
-SV ARC|ARC	3Ot
 ARC 20 de Julio	3N
 ARC 7 de Agosto	3N
 Arçabil	3acƁ
@@ -35,7 +35,7 @@ Rio Arcaxém|Arkashen|Arcaxém	3r
 NRP Tejo|ARC Caldas	2N
 ARC Caldas	3N
 ARC Cartagena de Indias	3N
-A.R.C.D. Mendiga	3Ot
+A.R.C.D. Mendiga	3Otǁ
 Arce	2cemrł
 Isla Arce|Arce	3i
 Arcediano	3ceī
@@ -387,9 +387,9 @@ Archeopark Všestary	3u
 Archéophone	3M
 Archéosite d'Aubechies-Belœil	3Bu
 archeoskanzen Trocnov	3Bu
+Mount Archer|Archer	3m
 HMS Archer|Archer	2N
 Archer River|Archer	3r
-Mount Archer|Archer	3m
 Archer Peak|Archer	3m
 Archer	3cnƇƖ
 Archer City	3cnƇƲ
@@ -418,8 +418,8 @@ Archiepiscopal palace in Olomouc	3Bk
 Archiepiscopal Palace, Rouen	3Bk
 Archiepiscopal seminary of Milan	3U
 Archigny	3ceĮ
-Archimède|RN Archimede	2N
 French submarine Archimède|Archimède	3N
+Archimède|RN Archimede	2N
 SS Archimedes|Archimedes	3N
 ARCHIP	3U
 Archipelago National Park|Archipelago	2BP
@@ -512,7 +512,7 @@ Arco Iris Falls|Arco Iris	3BC
 Arcola Castle|Arcola	3k
 Arcola	2cenłƇƛƲ
 Arcole	3ceł
-Associação Recreativa e Cultural de Oleiros|A.R.C. Oleiros	3Ot
+Associação Recreativa e Cultural de Oleiros|A.R.C. Oleiros	3Otǁ
 Arcona	3N
 Arconada	3ceī
 Arconate	3ceł
