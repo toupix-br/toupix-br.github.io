@@ -901,6 +901,14 @@
     }
     if (c.win && c.fim) for (let i = 0; i < 26; i++) { const a = sorte(i, 71) * Math.PI * 2, r = sai * B.alt * (0.3 + sorte(i, 72) * 0.7); g.globalAlpha = 1 - sai; g.fillStyle = ["#ffd257", "#ff5a36", "#fff6e0"][i % 3]; g.fillRect(q(B.x + Math.cos(a) * r), q(B.base - B.alt * 0.5 + Math.sin(a) * r), 2 * P, 2 * P); } g.globalAlpha = 1;
   }
+  // chegou um DEUS (28/12): uma faixa com o nome dele no lugar da barra de vida, sem tapar a entrada. A barra aparece quando a faixa fecha
+  const DEUS_MS = 2600;
+  function faixaDeus(g, B, t) {
+    const fs = B.fs, w = Math.max(B.barra.w * 1.25, fs * 20), h = fs * 3.7, x = W / 2 - w / 2, y = B.topo - 2, v = OP.reduz ? 1 : Math.min(1, t / 220, (DEUS_MS - t) / 260), nome = String(OP.tr("mChefe_" + window.MASM_CHEFE.doAndar(J.andar, J.chefe.tipo).id)); if (v <= 0) return;
+    g.save(); g.translate(W / 2, y + h / 2); g.scale(1, v); g.translate(-W / 2, -y - h / 2); const L = g.createLinearGradient(x, 0, x + w, 0); [[0, 0], [0.22, 0.9], [0.78, 0.9], [1, 0]].forEach(([p, a]) => L.addColorStop(p, `rgba(26,14,4,${a})`)); g.fillStyle = L; g.fillRect(x, y, w, h);
+    const O = g.createLinearGradient(x, 0, x + w, 0); [[0, 0], [0.25, 1], [0.75, 1], [1, 0]].forEach(([p, a]) => O.addColorStop(p, `rgba(217,164,65,${a})`)); g.fillStyle = O; g.fillRect(x, y, w, 2); g.fillRect(x, y + h - 2, w, 2);
+    texto(g, OP.tr("mDeus"), W / 2, y + fs * 0.95, Math.round(fs * 0.86), "#f3e8cf", true); texto(g, nome, W / 2, y + fs * 2.45, Math.round(fs * (nome.length > 11 ? 1.6 : 1.95)), "#ffd257", true); g.restore();
+  }
   function desenhaLuta(g, agora) {   // por cima de tudo: pedras voando, o número do dano e a barra de vida
     const c = J.chefe; if (!c || !window.MASM_CHEFE) return; const B = chefeCaixa(), alvoY = B.base - B.alt * 0.55, VOO = OP.reduz ? 1 : 380;
     c.tiros = c.tiros.filter(t => agora - t.t0 < VOO + 900);
@@ -910,7 +918,9 @@
       const d = (agora - t.t0 - VOO) / 900; g.globalAlpha = 1 - d * d; texto(g, "-" + t.dano, B.x + (x0 - B.x) * 0.35, alvoY - d * B.alt * 0.4, Math.round(B.fs * 1.9), t.cor, true); g.globalAlpha = 1; });
     if (c.fim && agora - c.fim > 900) return;
     c.visto += (c.hp - c.visto) * 0.15; const b = B.barra, f = Math.max(0, c.hp / c.max), fv = Math.max(f, c.visto / c.max);
-    texto(g, `${String(OP.tr("mChefe_" + window.MASM_CHEFE.doAndar(J.andar, c.tipo).id))} · ${Math.round(c.hp)}/${c.max}`, W / 2, B.topo + B.fs / 2 + 2, B.fs, "#ffd257", true);
+    if (c.deus && agora - c.t0 < DEUS_MS) return faixaDeus(g, B, agora - c.t0);
+    const nome = `${String(OP.tr("mChefe_" + window.MASM_CHEFE.doAndar(J.andar, c.tipo).id))} · ${Math.round(c.hp)}/${c.max}`; g.font = FONTE(B.fs, true); g.textAlign = "center"; g.textBaseline = "middle"; g.lineJoin = "round"; g.lineWidth = 4; g.strokeStyle = "#120c08cc"; g.strokeText(nome, W / 2, B.topo + B.fs / 2 + 2);   // com contorno, pra ler até em cima da lua cheia
+    texto(g, nome, W / 2, B.topo + B.fs / 2 + 2, B.fs, "#ffd257", true);
     g.fillStyle = "#121014"; g.fillRect(b.x - 2, b.y - 2, b.w + 4, b.h + 4); g.fillStyle = "#3a1a1c"; g.fillRect(b.x, b.y, b.w, b.h); g.fillStyle = "#fff0b0"; g.fillRect(b.x, b.y, Math.round(b.w * fv), b.h);
     g.fillStyle = c.deus ? "#f2a01e" : "#ff3b3b"; g.fillRect(b.x, b.y, Math.round(b.w * f), b.h); g.fillStyle = "rgba(255,255,255,.28)"; g.fillRect(b.x, b.y, Math.round(b.w * f), Math.max(2, b.h >> 2));
     if (c.sinal && c.sinal.k === "tercos") { g.fillStyle = "#121014"; [1, 2].forEach(i => g.fillRect(Math.round(b.x + b.w * i / 3) - 1, b.y, 3, b.h)); }
