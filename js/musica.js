@@ -87,20 +87,29 @@ var MUSICA = (() => {
   }
 
   /* ---------- o que tocar agora ---------- */
+  const emVel = () => { try { const g = ON && ON.room && ON.room.game; return !!g && (g.modo === "vel1" || g.modo === "vel2"); } catch (e) { return false; } };
   function escolhe() {
     try {
       if (!MUSICA_LIGADA || !CFG.som || CFG.musica === false || document.hidden) return null;
+      // 27/12: modo de sala novo (palco) diz o tema dele (null = sem música). 28/12: subiu pra antes do "menu", porque nesses modos o mode continua "title" e a música ficava sendo a do menu
+      if (typeof window.TP_TEMA === "function") { const x = window.TP_TEMA(); if (x !== undefined) return x && TEMAS[x] ? x : null; }
       if (mode === "title") return "menu";
       if (mode === "up") return atual;   // voltando pra superfície: segue a mesma música até a tela fechar
       if (["online", "party", "bitten"].includes(mode) || document.body.classList.contains("party")) return null;
       if (race) return "masmorra";
-      if (mode === "vel" || mode === "velWait") return "nucleo";
+      // 27/12 (pedido do Mateus: "o som ainda desaparece e aparece do nada"): na Velocidade o tema caía pra "terra" entre uma pergunta e outra
+      // (mode "velEsp" e a tela do resultado não estavam aqui), então a música sumia e recomeçava do zero a cada pergunta. Agora vale a partida inteira.
+      if (mode === "vel" || mode === "velWait" || document.body.classList.contains("velcena") || (mode === "velEsp" && !document.body.classList.contains("lado") && emVel())) return "nucleo";
       if (!started) return "menu";
       return TEMA_DA_CAMADA[layerAt(Math.max(0, moleD))] || "terra";
     } catch (e) { return null; }
   }
 
   /* ---------- o maestro: a cada 100 ms marca as notas do próximo meio segundo ---------- */
+  // 27/12: as notas eram marcadas só meio segundo à frente. Quando a tela trava mais que isso (montar a sala de um chefão, abrir um cenário,
+  // celular fraco), as notas acabam e a música some até a tela voltar. Com FOLGA_S segundos marcados à frente, uma travada desse tamanho não corta nada.
+  // Trocar de tema, abaixar e desligar continuam na hora: quem faz isso é o volume do canal, não as notas.
+  const FOLGA_S = 4, DEBUG = /[?&]somdebug=1/.test(location.search);
   let bus = null, atual = null, E = null, n = 0, prox = 0, ate = 0, cand = null, desde = 0;
   function para() { if (!E) return; const X = E, t = X.ac.currentTime; E = null; atual = null;
     X.sai.gain.cancelScheduledValues(t); X.sai.gain.setValueAtTime(X.sai.gain.value, t); X.sai.gain.linearRampToValueAtTime(0, t + .9);
@@ -113,13 +122,17 @@ var MUSICA = (() => {
     if (quer && atual && ac.currentTime - desde < .6) quer = atual;   // atravessando camadas depressa: só troca quando fica um pouco na nova
     if (!bus) { bus = ac.createGain(); bus.gain.value = MUSICA_VOL; bus.connect(M.mestre); }
     bus.gain.setTargetAtTime(volume(ac), ac.currentTime, .12);
+    if (DEBUG && quer !== atual) console.log("[som] tema:", atual, "->", quer, "| mode:", (() => { try { return mode; } catch (e) { return "?"; } })(), "| aba escondida:", document.hidden);
     if (quer !== atual) { para(); if (quer) { atual = quer; E = canal(M, TEMAS[quer], bus); E.sai.gain.setValueAtTime(0, ac.currentTime); E.sai.gain.linearRampToValueAtTime(1, ac.currentTime + 1); n = 0; prox = ac.currentTime + .25; } }
     if (!E) return;
     const T = TEMAS[atual], s = 60 / T.bpm / 4;
     if (prox < ac.currentTime - .05) { const f = Math.ceil((ac.currentTime + .05 - prox) / s); n += f; prox += f * s; }   // o celular travou um pouco: pula as casas perdidas, sem despejar tudo junto
-    while (prox < ac.currentTime + .5) { casa(E, T, n++, prox); prox += s; }
+    while (prox < ac.currentTime + FOLGA_S) { casa(E, T, n++, prox); prox += s; }
+    if (DEBUG && prox - ac.currentTime < .15) console.log("[som] música quase sem notas marcadas (a tela travou?)", atual, (prox - ac.currentTime).toFixed(2));
   }
-  setInterval(() => { try { passo(); } catch (e) {} }, 100);
+  setInterval(() => { try { passo(); } catch (e) { if (DEBUG) console.log("[som] erro no maestro", e); } }, 100);
+  if (DEBUG) { let ue = "", uv = -1; setInterval(() => { try { const M = SOM.motor(), e = M ? M.ac.state : "sem motor", v = M && bus ? Math.round(volume(M.ac) * 100) / 100 : -1;
+      if (e !== ue) { console.log("[som] motor de áudio:", ue || "(início)", "->", e); ue = e; } if (v !== uv) { console.log("[som] volume da música:", v, v < MUSICA_VOL * .5 ? "(abaixada pela vitória)" : v < MUSICA_VOL ? "(pensando)" : "(cheio)"); uv = v; } } catch (x) {} }, 250); }
   document.addEventListener("visibilitychange", () => { try { if (document.hidden) para(); } catch (e) {} });   // saiu da aba: a música para na hora
 
   /* ---------- botão no menu ☰, logo depois do SOM ---------- */

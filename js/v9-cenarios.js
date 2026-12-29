@@ -2,13 +2,15 @@
 var V9 = (function () {
   const U = 2;                                   // "pixel" do cenário: metade do pixel antigo do jogo (resolução dobrada)
   const CH9 = "digV9", NOMES = ["floresta", "amanhecer", "deserto", "artico", "vulcao"];
+  const FER = (() => { try { return FERIADOS; } catch (e) { return null; } })() || { ids: [], hoje: () => null, forcado: () => null, bio: {}, decor: {}, vida() {} };   // 27/12: datas comemorativas (js/feriados.js)
+  const DATA = ["natal", "anonovo"].concat(FER.ids), VALE = n => NOMES.includes(n) || DATA.includes(n);   // dá pra escolher à mão no ☰, mas não entram no rodízio do dia
   const S9 = Object.assign({ bioma: "auto" }, ler(CH9, {}));
   const calmo = () => { try { return V6.calmo(); } catch (e) { return false; } };
   Object.assign(STR.en, { v9Cen: "🌄 SCENERY", v9auto: "Auto (changes daily)", v9floresta: "Mystic forest night", v9amanhecer: "Dawn valley", v9deserto: "Desert canyon", v9artico: "Arctic peak · aurora", v9vulcao: "Ash volcano",
     v9natal: "Christmas night", v9c_natal: "CHRISTMAS", v9anonovo: "New Year's Eve at the beach", v9c_anonovo: "NEW YEAR", v9c_floresta: "FOREST", v9c_amanhecer: "DAWN", v9c_deserto: "DESERT", v9c_artico: "ARCTIC", v9c_vulcao: "VOLCANO" });
   Object.assign(STR.pt, { v9Cen: "🌄 CENÁRIO", v9auto: "Automático (muda todo dia)", v9floresta: "Noite mística na floresta", v9amanhecer: "Vale do amanhecer", v9deserto: "Cânion do deserto", v9artico: "Pico ártico · aurora", v9vulcao: "Vulcão cinzento",
     v9natal: "Noite de Natal", v9c_natal: "NATAL", v9anonovo: "Réveillon na praia", v9c_anonovo: "ANO NOVO", v9c_floresta: "FLORESTA", v9c_amanhecer: "AMANHECER", v9c_deserto: "DESERTO", v9c_artico: "ÁRTICO", v9c_vulcao: "VULCÃO" });
-  const atual = () => NOMES.includes(S9.bioma) ? S9.bioma : (window.ANONOVO || {}).on ? "anonovo" : (window.NATAL || {}).tela ? "natal" : NOMES[((hoje % NOMES.length) + NOMES.length) % NOMES.length];   // automático: vira junto com a cavada do dia (o mesmo "hoje" do jogo)
+  const atual = () => VALE(S9.bioma) ? S9.bioma : FER.forcado() || ((window.ANONOVO || {}).on ? "anonovo" : (window.NATAL || {}).tela ? "natal" : FER.hoje() || NOMES[((hoje % NOMES.length) + NOMES.length) % NOMES.length]);   // automático: vira junto com a cavada do dia (o mesmo "hoje" do jogo)
 
   /* ---------- biomas: cores e o que cada um tem ---------- */
   const BIO = {
@@ -34,6 +36,7 @@ var V9 = (function () {
       longe: [["#2a1414", "#3e1c18", "#1c0c0e"], ["#1e1012", "#32181a", "#140a0c"]], medio: ["#181014", "#2a1a1c", "#0e0a0c"], nuvem: "#4a3838", nuvemA: .5,
       chao: ["#3a3238", "#544a50", "#262026"], flores: [], vida: { vaga: 0, cinza: 46, cadente: 0, brasa: 10 } }
   };
+  Object.assign(BIO, FER.bio);   // 27/12: os cenários das datas comemorativas (js/feriados.js)
 
   /* ---------- pincéis ---------- */
   const P = (g, x, y, w, hh, c) => { g.fillStyle = c; g.fillRect(Math.round(x), Math.round(y), w, hh); };
@@ -184,7 +187,7 @@ var V9 = (function () {
   /* ---------- construção das camadas (uma vez por bioma e por tamanho de tela) ---------- */
   let K = null;                                                   // o que foi construído: telas prontas + listas do que se mexe
   function constroi() {
-    const nome = atual(), b = BIO[nome], HL = Math.ceil(H * .72), cols = Math.ceil(W / U) + 1, r = rng(9001 + NOMES.indexOf(nome) * 77), estreito = W < 700, gelado = nome === "artico" || nome === "natal";
+    const nome = atual(), b = BIO[nome], HL = Math.ceil(H * .72), cols = Math.ceil(W / U) + 1, r = rng(9001 + (FER.ids.includes(nome) ? 5 + FER.ids.indexOf(nome) : NOMES.indexOf(nome)) * 77), estreito = W < 700, gelado = nome === "artico" || nome === "natal";
     const k = { nome, b, W, H, PX, HL, estrelas: [], nuvens: [], flores: [], cogus: [], fumaca: [], luzes: [], pisca: [], veios: new Map() };
     // 1) céu (preso à tela): faixas de cor com emenda pontilhada, astro com halo, constelações
     const ceu = tela(W, H), g = ceu.getContext("2d"), faixa = U * 3, hz = H * .62;
@@ -268,6 +271,7 @@ var V9 = (function () {
       const xp = xb + cw + U * 6; P(gf, xp, chao - U * 17, U * 2, U * 17, "#4a2e18"); P(gf, xp, chao - U * 17, U * 7, U, "#4a2e18"); k.lanterna = { x: xp + U * 6, y: -U * 16 }; }                 // poste da lanterna
     if (nome === "anonovo") praia(gf, k, chao, estreito, livre);
     if (nome === "natal") natal(gf, k, chao, estreito, livre, xb, cw, chh);
+    if (FER.decor[nome]) try { FER.decor[nome](gf, k, chao, estreito, x => livre(x) && (x + U * 20 < xb || x > xb + cw + U * 16), { P, U, W, H }); } catch (e) {}   // 27/12: enfeites da data (não desenha em cima da cabana)
     for (let i = 0; i < (estreito ? 9 : 22); i++) { const x = Math.round((.03 + h(i, 95) * .94) * W / U) * U; if (!livre(x) || !b.flores.length) continue; if (k.lanterna && Math.abs(x - k.lanterna.x) < U * 8) continue; k.flores.push({ x, cor: b.flores[i % b.flores.length], alt: 3 + (h(i, 96) * 4 | 0), ph: h(i, 97) * 6 }); }
     if (nome === "floresta" || nome === "amanhecer") for (let i = 0; i < (estreito ? 3 : 6); i++) { const x = Math.round((.06 + h(i, 98) * .88) * W / U) * U; if (livre(x)) { P(gf, x, chao - U * 3, U, U * 3, "#e8dcc4"); P(gf, x - U * 2, chao - U * 5, U * 5, U * 2, nome === "floresta" ? "#57e0e6" : "#d94a3a"); P(gf, x - U, chao - U * 6, U * 3, U, nome === "floresta" ? "#a8f4f6" : "#ff8a7a"); if (nome === "floresta") k.cogus.push({ x, y: -U * 5, ph: i * 1.3 }); } }
     k.frente = frente; k.HF = HF;
@@ -332,6 +336,7 @@ var V9 = (function () {
       for (let i = 0; i < (v.brasa || 0); i++) { const p = ((t * (.07 + h(i, 64) * .06) + h(i, 65)) % 1), x = (h(i, 66) * W + Math.sin(t * 1.4 + i) * U * 10) % W, y = -p * zona * .8; ctx.globalAlpha = 1 - p; P(ctx, Math.round(x / U) * U, Math.round(y / U) * U, U, U, i % 2 ? "#ffd257" : "#ff7a2a"); }
       for (let i = 0; i < (v.poeira || 0); i++) { const p = ((t * (.06 + h(i, 67) * .05) + h(i, 68)) % 1), x = p * (W + 60) - 30, y = -U * (2 + h(i, 69) * 16) + Math.sin(p * 20 + i) * U * 2; ctx.globalAlpha = .4; P(ctx, Math.round(x / U) * U, Math.round(y / U) * U, U * 2, U, "#f2c890"); }
       ctx.globalAlpha = 1;
+      try { FER.vida(ctx, k.nome, { P, U, W, zona, t, h }); } catch (e) {}   // 27/12: confete, corações, pétalas e balões das datas comemorativas
     }
     if (started && !moleGone && !quieto && k.veios.size) {                         // veios cintilam quando a luz do capacete passa perto
       const C = moleCenter(), raio = SPX * 17, c0 = Math.floor((C.y - raio) / CH), c1 = Math.floor((C.y + raio) / CH);
@@ -376,13 +381,13 @@ var V9 = (function () {
   }
 
   /* ---------- escolha do cenário: seletor no ☰ e botão na tela inicial ---------- */
-  function troca(nome, avisa) { S9.bioma = nome === "auto" || NOMES.includes(nome) ? nome : "auto"; grava(CH9, S9); K = null; try { cache.clear(); } catch (e) {} ui();
+  function troca(nome, avisa) { S9.bioma = nome === "auto" || VALE(nome) ? nome : "auto"; grava(CH9, S9); K = null; try { cache.clear(); } catch (e) {} ui();
     if (avisa) try { V6.toast("🌄 " + tr("v9" + atual()) + (S9.bioma === "auto" ? " · auto" : "")); } catch (e) {} }
   function ui() { const s = document.getElementById("v9Bioma"); if (s) { [...s.options].forEach(o => { o.textContent = "🌄 " + tr("v9" + o.value); }); s.value = S9.bioma; s.setAttribute("aria-label", tr("v9Cen")); }
     const b = document.getElementById("v9bCen"); if (b) { b.innerHTML = "🌄<span> " + tr("v9c_" + atual()) + (S9.bioma === "auto" ? " · AUTO" : "") + "</span>"; b.title = tr("v9Cen") + ": " + tr("v9" + atual()); b.setAttribute("aria-label", b.title); } }
   function monta() {
     const grade = document.querySelector("#menu .mgrid"), lang = document.getElementById("cLang");
-    if (grade && !document.getElementById("v9Bioma")) { const s = document.createElement("select"); s.id = "v9Bioma"; ["auto"].concat(NOMES).forEach(n => { const o = document.createElement("option"); o.value = n; s.appendChild(o); }); s.onchange = () => { troca(s.value, true); try { SOM.init(); SOM.clique(); } catch (e) {} }; grade.insertBefore(s, lang || null); }
+    if (grade && !document.getElementById("v9Bioma")) { const s = document.createElement("select"); s.id = "v9Bioma"; ["auto"].concat(NOMES, DATA).forEach(n => { const o = document.createElement("option"); o.value = n; s.appendChild(o); }); s.onchange = () => { troca(s.value, true); try { SOM.init(); SOM.clique(); } catch (e) {} }; grade.insertBefore(s, lang || null); }
     const tools = document.getElementById("tools");
     if (tools && !document.getElementById("v9bCen")) { const b = document.createElement("button"); b.id = "v9bCen"; b.type = "button"; b.onclick = () => { const ord = ["auto"].concat(NOMES), i = ord.indexOf(S9.bioma); troca(ord[(i + 1) % ord.length], true); try { SOM.init(); SOM.clique(); } catch (e) {} }; tools.appendChild(b); }
     ui();

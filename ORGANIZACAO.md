@@ -523,3 +523,64 @@ Tudo é tocado na hora pelo navegador, nota por nota: não tem arquivo de áudio
   - O que já viu e o que errou ficam só no aparelho, no `digAcad1` (`vistas`, `errei`).
   - A primeira resposta de cada pergunta é a que aparece na tela: escreva com maiúscula certa ("Eric Hobsbawm", "DNA ligase"). A correção não liga pra isso.
     Mudou pergunta? Aumente o `VERSAO_BANCO`, senão o navegador pode usar o arquivo antigo.
+
+## Pacote do Mateus (27–28/12): som, modos de sala novos, celular × PC e feriados
+Tudo em arquivo novo, cada um com um interruptor no topo. Nenhuma regra nova no Firebase (as salas usam só `game`, `players` e `live`, como os outros modos).
+
+| Arquivo | O que faz | Pra desligar |
+|---|---|---|
+| `js/musica.js` (mexido) | **Som que some e volta:** a Velocidade ficava trocando de tema a cada pergunta (núcleo → terra → núcleo) e recomeçava a música; agora o tema fica fixo a partida toda. As notas passam a ser agendadas 4 s à frente (`FOLGA_S`), pra aguentar a tela travada sem buraco. `?somdebug=1` escreve no console as trocas de tema, o estado do áudio e o volume. | — |
+| `js/lado-tela.js` | **Corrida ao Núcleo:** os outros jogadores cavando na tela principal, do lado do seu bicho (a janela pequena da esquerda some; a linha de cima fica). | `LADO_NA_TELA = false` |
+| `js/equilibrio.js` | **Celular × PC nas salas:** cada um aparece com 📱 ou 💻; o líder escolhe tempo a mais pro celular (0, 2, 3, 5 s ou 25%), "sem colar" (Ctrl+V) e sala mista / só celular / só PC. Vale na Naja e na Corrida ao Núcleo e nos dois modos novos (a Velocidade já tinha o desconto dela no `vel-celular.js`). | `EQ_LIGADO = false` |
+| `js/palco.js` + `css/palco.css` | A cena e a base dos modos de sala novos: bichos grandes no meio da tela, vidas, seta de quem joga, balão do que está digitando. Segue o feriado do dia. `PALCO.modo(M)` registra um modo (lobby, início, juiz, troca de líder e tela final). | `PALCO_LIGADO = false` |
+| `js/proibido.js` | Modo **PROIBIDO DIGITAR**: categoria com casas `?`; uma (ou duas) é proibida e só o aparelho do líder sabe qual. | `PROIBIDO_LIGADO = false` |
+| `js/explode.js` | Modo **ACERTA OU EXPLODE**: teclado de letras que vão sumindo; palavra que o jogo não conhece vai pra votação (VALE / NÃO VALE). | `EXPLODE_LIGADO = false` |
+| `js/feriados.js` | **Datas comemorativas:** calendário (horário de Brasília; Carnaval, Páscoa, Mães e Pais calculados todo ano), 9 cenários com enfeites e partículas, cores da cena dos modos novos. Tem que carregar **antes** do `v9-cenarios.js`. | `FERIADOS_LIGADO = false` |
+| `js/v9-cenarios.js` (mexido, 8 linhas) | Ganchos pro `feriados.js`: o cenário da data entra no automático (depois do Natal/Ano Novo), os enfeites e partículas são chamados, e a lista do ☰ ganhou Natal, Ano Novo e os 9 feriados pra escolher à mão. | — |
+| `js/feriados-cavada.js` + `css/feriados.css` | **Cavada de cada feriado:** botão na tela inicial na semana da data, 7 perguntas do tema. Usa o `cavada-evento.js` e só perguntas que **já existem** no banco (lista por id dentro do arquivo). | `FERIADOS_CAVADA = false` |
+
+**Ordem no `index.html`:** `feriados.js` logo antes do `v9-cenarios.js`; `lado-tela.js`, `equilibrio.js`, `palco.js`, `proibido.js`, `explode.js` logo depois do `cavada-lado.js`; `feriados-cavada.js` logo depois do `ano-novo.js`.
+
+**Como ver um feriado fora da época:** `?feriado=halloween` (ou `carnaval`, `pascoa`, `maes`, `namorados`, `junina`, `pais`, `brasil`, `criancas`). Entre 23/12 e 06/01 junte `&natal=0&anonovo=0`, senão a neve e o botão do Natal/Ano Novo aparecem junto.
+
+**O que é de propósito:** Naja Party sem música; música a 70% enquanto a pessoa pensa e a 30% no pouso; no Proibido Digitar o aparelho do líder conhece o item proibido; quando o líder some, a sala espera até uns 20 s antes de trocar de juiz (regra antiga da "sala firme") e o relógio de quem está na vez recomeça.
+
+## Entrada nova da Masmorra e Ragnarok (Mateus, 28/12)
+| Arquivo | O que faz | Pra desligar |
+|---|---|---|
+| `masmorra-queda.js` | **A entrada nova da Masmorra:** campo calmo → o chão abre → a turma cai por três camadas → pousa → o título se monta em teclas. Preenche a mesma contagem de antes (o tempo vem da partida). O `masmorra-cena.js` chama em `entrada()`; se der erro, entra o castelo de sempre. `?queda=4` mostra sem abrir sala. | `QUEDA_LIGADA = false` |
+| `js/ragnarok.js` + `css/ragnarok.css` | **Modo de sala RAGNAROK (Deuses × Humanos), parte 1:** duelo de palavras em rounds, com choque, aparar, fúria/suprema, despertar, torcida e Máquina pra jogar sozinho. Usa o `PALCO.modo`. Tudo que o juiz sabe fica em `game/x` (um líder novo continua do mesmo ponto). Números em `N`, campeões em `ELENCO`. | `RAGNAROK_LIGADO = false` |
+
+**Ordem no `index.html`:** `masmorra-queda.js` logo antes do `masmorra-cena.js`; `ragnarok.js` logo depois do `explode.js`.
+| `js/abertura-teclas.js` + `css/abertura-teclas.css` | **Abertura nova do site:** as teclas TOUPIX caem, o X racha o chão e um pulso mostra a tela inicial. Completa na primeira vez da sessão (2,4 s), curta ao recarregar (0,8 s); qualquer toque pula. Não roda voltando de cavada, com "menos animação" nem em link de sala. `?replaySplash=1` mostra de novo. | `ABERTURA_TECLAS_LIGADA = false` |
+
+## 28/12 (segunda leva do Mateus)
+| Arquivo | O que é |
+|---|---|
+| `js/aula.js`, `css/aula.css` | Modo de sala **Sala de Aula** em grupo (professora que vira, colar, bolinha, mão, boletim). Não mexe no Desafio Acadêmico. Interruptor: `AULA_LIGADA`. |
+| `js/ragnarok.js`, `css/ragnarok.css` | Ragnarok parte 2 (relíquias, perigos da arena, arauto, palavra fatal, cartaz em PNG, treino) e a ligação com a arena. |
+| `js/ragnarok-arena.js` | O visual de jogo de luta do Ragnarok: arena de cada deus, bicho vestido de campeão, golpes, corte de cena, fim de round, pódio. Teste: `?ragnarokDemo=1`. Interruptor: `RAGNA_ARENA_LIGADA` (ou `?arena=0`). |
+| `js/ragnarok-som.js` | Música de batalha ("ragna", "ragna2") e efeitos do Ragnarok, no motor de som do jogo. Interruptor: `RAGNA_SOM_LIGADO`. |
+| `js/palco-cenarios.js` | Cenário próprio do Proibido Digitar ("show") e do Acerta ou Explode ("covil"), e os bichos novos do Explode. Interruptor: `CENARIOS_LIGADOS` (ou `?cenarios=0`). |
+| `js/palco.js`, `css/palco.css` | Ganharam: `PALCO.cena(fn)` (o modo desenha a cena dele), `cenario:` na ficha do modo, a tira de jogadores no celular com sala cheia e as placas atrás dos títulos. |
+| `js/cavada-golpe.js` | Enfeite da Cavada (força do golpe, broca, blocos). Não mexe em pontos nem metros. Interruptor: `GOLPE_LIGADO` (ou `?golpe=0`). |
+
+## 28/12 (terceira leva do Mateus: guarda-roupa, celular e acabamentos)
+| Arquivo | O que é |
+|---|---|
+| `js/gr-catalogo.js` | **Todos os preços** do que é novo no guarda-roupa (chefões, bichos novos) e a escada de raridade. É aqui que se mexe em preço. |
+| `js/gr-porta.js` | A porta por onde os `js/gr-*.js` acrescentam bichos e itens sem editar o `v6` (fica na frente do `TOUPIX_CHIBI`, `TOUPIX_GALERA` e `TOUPIX_TROFEUS`). Vem antes do `v6`. Interruptor: `GR_PORTA_LIGADA`. |
+| `js/gr-orelhas.js` | O chapéu de ponta do coelho passa na frente das orelhas. Interruptor: `ORELHAS_LIGADO`. |
+| `js/celular-rede.js` | Celular: selo "Reconectando…" na tela de quem caiu (só aviso; a volta pra sala continua sendo do `modos-mais.js`) e o som retoma ao voltar pra aba. Não grava nada no banco. Interruptor: `CELULAR_REDE`. |
+| `js/gr-itens.js` | 16 itens novos de comprar (chapéu, rosto, extra, roupa) e 5 auras (no lugar do mascote), no molde dos troféus. Só entra quem tem preço em `GR_CATALOGO.itens`. `GR_AURA.pinta` desenha a aura animada (guarda-roupa novo e modos de palco). Interruptor: `ITENS_NOVOS_LIGADO`. |
+| `js/gr-bichos.js` | Quatro bichos novos (lobo, urso-polar, morcego, axolote), no molde dos chibis. Interruptor: `BICHOS_NOVOS_LIGADO`. |
+| `js/gr-chefoes.js` | Os chefões da Masmorra como bicho jogável (o retrato do `masmorra-chefe.js` encolhido). Guarda o desenho encolhido em `localStorage` `tpGrChefoes`. Interruptor: `CHEFOES_LIGADO`. |
+| `js/gr-tela.js`, `css/gr-tela.css` | A tela nova do guarda-roupa (palco + catálogo). Compra e veste pelo `V6.abreLoja` + `V6.clicaItem`; não escreve em `V6.S`. Teste: `?wardrobeDebug=1`. Interruptor: `GR_TELA_LIGADA` (ou `?guardaroupa=0`). Vem depois do `loja-confirma.js`. |
+| `css/inicio-ajustes.css`, `js/inicio-vivo.js` | Acabamento da tela inicial (quase tudo CSS) e o tique da contagem da virada. Interruptor do JS: `INICIO_VIVO`. |
+| `css/celular-geral.css`, `js/celular-geral.js` | Celular no site inteiro: alvos de toque, listas com 16 px, gestos do navegador, tecla "enviar". O CSS carrega **por último**. Interruptor do JS: `CELULAR_GERAL`. |
+| `js/ragnarok-arena.js`, `js/ragnarok.js` | Ganharam a finalização de cada campeão no fim do round. Interruptor: `RAGNA_FINAIS_LIGADO`. |
+| `masmorra-queda.js` | Ganhou a escolha por pessoa nas Configurações (Épica / Parada / Castelo), guardada em `localStorage` `tpEntradaMasm`. |
+
+Mudou na noite do dia 28 (arquivos meus que já estavam na lista): `js/ragnarok.js` (double KO: `RAGNA_DKO_LIGADO`), `js/ragnarok-arena.js` (cena do double KO, bicho de perfil: `RAGNA_PERFIL_LIGADO`, `RAGNA_PERFIL_DE`, 8 bichos), `js/ragnarok-som.js` (som do double KO), `js/gr-porta.js` (guarda os desenhos de antes do chibi), `js/inicio-vivo.js` (bicho pula ao toque: `INICIO_PULO`; título com o mouse: `INICIO_MOUSE`), `js/celular-geral.js` (caixinha "Gráficos leves": `GRAFICOS_LEVES`, liga `window.TOUPIX_LEVE`), `js/cavada-golpe.js` (guardião da camada: `GUARDIAO_LIGADO`), `js/palco.js` e `js/gr-tela.js` (aura animada).
+
+Ao juntar no jogo (29/12): ícone próprio pros quatro modos no saguão (`ICO`, no `modos-mais.js`); os ajustes dos modos novos e o "Celular × PC" ficam junto dos outros ajustes (fim do `css/palco.css`); o nome do jogo desceu um pouco no celular em pé (fim do `css/celular-geral.css`); e o `js/palco.js` tira `< > "` do que vem do aparelho do líder antes de desenhar (`semTag`).

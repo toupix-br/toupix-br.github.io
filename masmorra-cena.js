@@ -672,13 +672,17 @@
     const jog = temLista ? ENTRA_JOG(a) : J ? ENTRA_JOG(J.jog) : [{ u: "eu", eu: true }];
     ESCOLHA = null; FECHADO = false; CENA.tipo = "entrada"; J = null; largura(false);
     if (CF) { const g = CF.getContext("2d"); g.fillStyle = "#000"; g.fillRect(0, 0, W, H); }
+    // 28/12 (pedido do Mateus): a entrada nova é a QUEDA (masmorra-queda.js). O tempo é o mesmo; se ela não existir ou der erro, entra o castelo de sempre.
+    let QUEDA = null; try { const Q = window.MASM_QUEDA; if (Q && Q.on) QUEDA = Q.comeca({ W, H, P, ms: DUR(ms || 5000), reduz: OP.reduz, tr: OP.tr, jog: jog.map(j => ({ s: bichoJ(j), eu: j.eu })) }); } catch (e) { console.error("[masmorra] queda", e); QUEDA = null; }
     const quadro = (g, f) => {
       const agora = performance.now();
+      if (QUEDA) { try { QUEDA.quadro(g, f, agora); return; } catch (e) { console.error("[masmorra] queda", e); try { QUEDA.fim(); } catch (e2) {} QUEDA = null; } }
       if (f < 0.58) { floresta(g, agora, f, jog); if (f > 0.52) { g.fillStyle = `rgba(0,0,0,${Math.min(1, (f - 0.52) / 0.06)})`; g.fillRect(0, 0, W, H); } return; }
       const fe = (f - 0.58) / 0.42; elevador(g, agora, suave(fe), 0.2 + 0.6 * fe, jog);
       const pr = fe < 0.1 ? 1 - fe / 0.1 : fe > 0.86 ? (fe - 0.86) / 0.14 : 0; if (pr > 0) { g.fillStyle = `rgba(0,0,0,${Math.min(1, pr)})`; g.fillRect(0, 0, W, H); }
     };
     const prom = anima(ms || 5000, quadro); if (CA) try { quadro(CA.getContext("2d"), 0); } catch (e) { console.error("[masmorra]", e); }   // 1º quadro já, sem piscar
+    prom.then(() => { try { if (QUEDA) QUEDA.fim(); } catch (e) {} });
     return prom;
   }
   function desce(ms, lista) {   // lista = quem desce, quando ainda não tem andar nenhum montado

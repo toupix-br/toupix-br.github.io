@@ -1,0 +1,76 @@
+/* 27/12: PALCO — a cena dos modos Proibido Digitar e Acerta ou Explode (js/palco.js) */
+#palco { position:fixed; left:0; top:0; width:100%; height:100%; z-index:5; overflow:hidden; background:#0c0906; }
+#palcoC { position:absolute; inset:0; width:100%; height:100%; image-rendering:pixelated; image-rendering:crisp-edges; }
+body.palco #bar, body.palco #qp, body.palco #hud { display:none !important; }
+
+/* em cima: categoria, casas ou teclado */
+#pcTopo { position:absolute; left:50%; top:max(8px, env(safe-area-inset-top)); transform:translateX(-50%); width:min(760px, calc(100% - 150px)); text-align:center; pointer-events:none; }
+#pcCat { font-family:var(--display); color:var(--cream); font-size:clamp(15px, 2.6vw, 28px); letter-spacing:2px; line-height:1.15; text-transform:uppercase; text-shadow:3px 3px 0 #000c; overflow-wrap:anywhere; }
+#pcSub { font-family:var(--ui); color:var(--amber); font-size:12px; letter-spacing:2px; text-transform:uppercase; text-shadow:2px 2px 0 #000c; margin:2px 0 5px; }
+#pcResta { font-family:var(--display); color:var(--cream); font-size:clamp(11px, 1.5vw, 15px); letter-spacing:2px; text-shadow:2px 2px 0 #000c; margin-top:5px; }
+#pcResta b { color:var(--lava); }
+.pcCasas, .pcTeclas { display:flex; flex-wrap:wrap; justify-content:center; gap:5px; pointer-events:auto; }
+.pcCasa { min-width:44px; padding:5px 8px; background:#241912e6; border:2px solid #6b5138; color:var(--muted); font-family:var(--ui); font-size:clamp(12px, 1.5vw, 16px); box-shadow:2px 2px 0 #000a; }
+.pcCasa.aberta { color:#1a120c; background:#b9e07a; border-color:#3d6a1f; animation:pcAbre .28s steps(4); }
+.pcCasa.proibida { color:#fff; background:#c0261b; border-color:#5a0d08; }
+.pcCasa.sobrou { color:var(--cream); background:#4a3a30; border-color:#2a1e16; }
+@keyframes pcAbre { from { transform:scale(.6); } 60% { transform:scale(1.15); } to { transform:none; } }
+.pcTecla { width:clamp(30px, 4.6vw, 54px); height:clamp(30px, 4.6vw, 54px); padding:0; background:#e9e5da; border:0; border-bottom:4px solid #a39c8c; border-right:3px solid #bdb7a8; color:#1a120c; font-family:var(--display); font-size:clamp(15px, 2.4vw, 28px); font-weight:700; box-shadow:2px 2px 0 #000a; cursor:pointer; }
+.pcTecla:disabled { cursor:default; }
+.pcTecla.fora { background:#2a221c; border-color:#1a140f; color:#4a3e33; box-shadow:none; text-decoration:line-through; }
+
+/* embaixo: aviso, votação, campo de resposta e relógio */
+#pcBaixo { position:absolute; left:50%; bottom:max(10px, env(safe-area-inset-bottom)); transform:translateX(-50%); width:min(640px, calc(100% - 20px)); }
+#pcMsg { min-height:22px; text-align:center; font-family:var(--ui); font-size:clamp(13px, 1.6vw, 17px); color:var(--cream); text-shadow:2px 2px 0 #000d; margin-bottom:5px; }
+#pcMsg.alerta { color:#ffd257; }
+#pcVoto { display:flex; align-items:center; justify-content:center; gap:8px; flex-wrap:wrap; margin-bottom:6px; }
+#pcVotoW { font-family:var(--display); color:#1a120c; background:#fffaf0; padding:6px 10px; font-size:clamp(14px, 2vw, 20px); box-shadow:3px 3px 0 #000a; text-transform:uppercase; max-width:100%; overflow-wrap:anywhere; }
+#pcVoto .btn { padding:8px 12px; font-size:13px; }
+#pcVoto .btn:disabled { opacity:.55; }
+#pcBarra { display:grid; grid-template-columns:52px 1fr auto; gap:8px; align-items:center; }
+#pcTempo { width:52px; height:52px; display:grid; place-items:center; border:3px solid var(--amber); border-radius:50%; background:#120c08e6; color:var(--amber); font-family:var(--display); font-size:20px; }
+#pcTempo.urgente { border-color:var(--lava); color:var(--lava); animation:pcPulsa .5s steps(2) infinite; }
+@keyframes pcPulsa { 50% { transform:scale(1.12); } }
+#pcIn { min-width:0; height:52px; background:#120c08e6; border:2px solid var(--line); color:var(--cream); padding:0 14px; font-family:var(--ui); font-size:20px; }
+#pcBarra.minhaVez #pcIn { border-color:var(--amber); box-shadow:0 0 14px #f2a93b55; }
+#pcIn:disabled { opacity:.6; }
+#pcVai { height:52px; padding:0 16px; font-size:18px; }
+#pcVai:disabled { opacity:.5; }
+#pcFita { height:4px; background:#00000088; margin-top:5px; } #pcFita i { display:block; height:100%; width:0; background:var(--amber); }
+#pcSelo { text-align:center; font-family:var(--ui); font-size:11px; color:var(--muted); text-shadow:1px 1px 0 #000c; margin-top:3px; min-height:13px; }
+#pcLobby:empty { display:none; }
+
+/* celular e tela baixa (teclado aberto): tudo menor, o topo ocupa a largura toda */
+@media (max-width:640px) {
+  #pcTopo { width:calc(100% - 16px); top:calc(max(8px, env(safe-area-inset-top)) + 44px); }
+  .pcCasa { padding:3px 6px; min-width:34px; } .pcTeclas { gap:3px; }
+  #pcBarra { grid-template-columns:44px 1fr auto; gap:6px; } #pcTempo { width:44px; height:44px; font-size:17px; } #pcIn, #pcVai { height:46px; }
+}
+#palco.pcBaixa #pcSub, #palco.pcBaixa #pcSelo { display:none; }
+#palco.pcBaixa #pcCat { font-size:14px; } #palco.pcBaixa .pcTecla { width:26px; height:26px; font-size:14px; border-bottom-width:2px; } #palco.pcBaixa .pcCasa { font-size:11px; padding:2px 5px; }
+@media (prefers-reduced-motion:reduce) { .pcCasa.aberta, #pcTempo.urgente { animation:none; } }
+/* 28/12: no celular em pé, o ENCERRAR do líder caía em cima do título do palco; nesses modos ele vai pro canto de cima à esquerda */
+@media (max-width:560px) { body.palco #oEncerra { top:12px; left:12px; right:auto; } }
+/* 28/12: fileiras iguais no teclado de letras; títulos numa placa escura (não ficam soltos em cima do cenário); toque e bordas do celular */
+.pcQuebra { flex-basis:100%; height:0; }
+body.palco #pcCat, body.palco #pcSub { width:max-content; max-width:100%; box-sizing:border-box; margin-inline:auto; padding:3px 12px; background:#120c08d4; border:2px solid #5a4a3a; }
+body.palco #pcCat { border-color:#8a5a2b; }
+body.palco #pcSub:empty, body.palco #pcCat:empty { display:none; }
+body.palco #pcResta:not(:empty):not(.rgDesc) { width:max-content; max-width:100%; box-sizing:border-box; margin-inline:auto; padding:2px 10px; background:#120c08b8; }
+body.palco { overscroll-behavior:none; }
+#palco button, .pcTecla, #pcVai { touch-action:manipulation; -webkit-tap-highlight-color:transparent; }
+#palco canvas, #pcGrade, #pcCat, #pcSub { -webkit-user-select:none; user-select:none; }
+#pcBarra { padding-bottom:env(safe-area-inset-bottom, 0px); }
+@media (max-width:560px) { .pcTecla { width:clamp(30px, 10.4vw, 44px); height:clamp(34px, 10.4vw, 44px); font-size:18px; } .pcTeclas { gap:4px; } #pcVai { min-width:46px; } body.palco #pcCat { font-size:13px; } }
+
+/* 29/12: no saguão, os ajustes dos modos novos e o "Celular × PC" ficam junto dos outros ajustes (antes caíam embaixo do COMEÇAR, fora da tela) */
+body #oLobby.lb { grid-template-areas:"tit help" "tit link" "gente modos" "regras fatos" "eq ajustes" "msg msg" "botoes botoes"; }
+#oLobby.lb > #pcLobby { grid-area:regras; align-self:start; display:grid; gap:6px; }
+#oLobby.lb > #pcLobby:empty { display:none; }
+#oLobby.lb > #eqCaixa { grid-area:eq; align-self:start; margin:0; min-width:0; }
+#oLobby.lb #pcLobby .olives, #oLobby.lb #eqLider .olives:not(.eqChk) { display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 1fr); gap:8px; align-items:center; margin:0; font-size:14px; }
+#oLobby.lb #eqLider { display:grid; gap:6px; } #oLobby.lb #eqLider.hide { display:none; }
+#oLobby.lb #pcLobby select, #oLobby.lb #eqLider select { width:100%; min-width:0; }
+@media (max-width:900px)  {
+  body #oLobby.lb { grid-template-areas:"tit" "help" "link" "gente" "modos" "fatos" "ajustes" "regras" "eq" "msg" "botoes"; }
+}
