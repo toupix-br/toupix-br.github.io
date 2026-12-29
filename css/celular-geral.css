@@ -1,0 +1,32 @@
+/* ================= CELULAR NO SITE INTEIRO (28/12/2026, pedido do Mateus) =================
+   Carrega por último, depois do css/celular.css (o de 22/12, que continua valendo). Aqui só entra o que a medição mostrou que faltava
+   nas telas que já existiam (menu, configurações, estatísticas, coleção, conquistas, sala, Cavada), em 360×640, 390×844, 390×500 e 844×390:
+     1. botões de toque com menos de 40 pontos (☰, o ✕ do menu, "← MENU"/"← VOLTAR", o ✕ de cancelar a cavada, a ficha das moedas, as caixinhas e as barras das configurações);
+     2. três listas com letra abaixo de 16 px (cenário, idioma e fonte): no iPhone, tocar nelas dá zoom na tela inteira;
+     3. gestos do navegador: puxar a tela pra baixo recarregava a página no meio da partida, toque duplo dava zoom e o toque deixava um quadrado cinza.
+   Não muda cor, texto, ordem nem posição de nada. Rolagem de lado e coisa vazando da tela: não achei nenhuma.
+   Pra tirar: apague a linha deste arquivo no index.html. */
+
+/* gestos (vale em qualquer tela): sem "puxar pra recarregar", sem zoom de toque duplo nos botões, sem o quadrado cinza do toque */
+html, body { overscroll-behavior:none; }
+body { -webkit-tap-highlight-color:transparent; }
+button, .btn, select, label, summary, [role="button"], input[type="checkbox"], input[type="range"] { touch-action:manipulation; }
+button, .btn, #hud, .tools, #banner { -webkit-user-select:none; user-select:none; }
+
+/* só em tela de toque ou janela estreita */
+@media (pointer:coarse), (max-width:720px) {
+  /* listas: 16 px é o mínimo pro iPhone não dar zoom ao tocar */
+  select, #menu select, #cfg select { font-size:16px; }   /* "#menu select" porque o toupix.css fixa 14 px ali com esse mesmo seletor */
+  select { min-height:44px; }
+  /* alvos de toque: 44 pontos */
+  #bMenu { min-width:48px; min-height:44px; }
+  #menuX { min-width:44px; min-height:44px; }
+  #v6moedas, #v9bCen { min-height:44px; }
+  .v7menu { min-height:44px; padding:8px 16px; font-size:12px; }
+  #v10cancela { min-width:44px; min-height:44px; font-size:14px; }
+  #cfg input[type="checkbox"], #menu input[type="checkbox"] { width:24px; height:24px; flex:none; }
+  #cfg input[type="range"] { min-height:36px; }
+}
+
+/* 29/12: com a ficha das moedas mais alta (44 pontos), ela encostava no T do nome do jogo no celular em pé */
+@media (max-width:720px) and (orientation:portrait) { #title { top:max(6vh, 62px); } }

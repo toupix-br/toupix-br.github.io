@@ -1,0 +1,37 @@
+/* 28/12: modo SALA DE AULA em grupo (js/aula.js): a lousa, a professora, os botões de bagunça, a correção e o boletim. A cena é a do palco (css/palco.css). */
+.auLousa { display:inline-block; max-width:min(720px, 94vw); padding:8px 16px; color:#f2f7ee; background:#2f5d3e; border:4px solid #8a5a2b; box-shadow:0 3px 0 #000a, inset 0 0 0 2px #24492f; letter-spacing:.5px; }
+.auLousa em { display:block; margin-top:4px; font-style:normal; color:#ffd257; font-size:.8em; letter-spacing:1px; }
+#pcGrade.auTopo { display:flex; justify-content:center; margin:6px auto 0; }
+.auProf { display:flex; align-items:center; gap:8px; padding:4px 12px; color:#1a120c; border:2px solid #000; box-shadow:0 3px 0 #000a; }
+.auProf i { font-style:normal; font-size:30px; line-height:1; }
+.auProf b { font-weight:400; font-size:14px; letter-spacing:1px; }
+.auProf small { font-size:8px; opacity:.75; letter-spacing:.5px; }
+.auProf.au_costas { background:#8fe07a; }
+.auProf.au_costas i { transform:scaleX(-1); }
+.auProf.au_alerta { background:#ffd257; animation:auPisca .25s steps(2) infinite; }
+.auProf.au_olha { background:#ff5a36; color:#fff; }
+#auAcoes { display:flex; justify-content:center; gap:6px; margin:0 auto 6px; }
+#auAcoes:empty { display:none; }
+#auAcoes .btn { padding:8px 12px; font-size:11px; letter-spacing:1px; }
+#auAcoes .btn:disabled { opacity:.4; }
+.auCorr { display:inline-block; margin:2px 4px; padding:2px 6px; background:#fdf6e3; color:#1a120c; font-size:10px; }
+.auCorr.v { border-left:4px solid #2f9a3f; } .auCorr.x { border-left:4px solid #d0302a; color:#8a2a20; }
+#pcResta .auCola { color:#ffd257; font-weight:400; } #pcResta .auAlertaTxt { color:#ff8a6a; font-weight:400; }
+.auVoa { position:absolute; z-index:6; font-style:normal; line-height:1; pointer-events:none; text-shadow:0 2px 0 #000; }
+.auGiz { top:40%; left:50%; font-size:60px; animation:auEstoura .7s steps(6) both; }
+.auBolaV { top:46%; left:12%; font-size:24px; animation:auVoaBola 1.2s linear both; }
+#auBoletim { width:min(520px, 94vw); margin:8px auto; padding:10px 12px; text-align:left; color:#2a1c12; background:#fdf6e3 repeating-linear-gradient(#fdf6e3 0 21px, #cfd8e6 21px 22px); border:2px solid #8a5a2b; box-shadow:0 4px 0 #000a; }
+.auLinha { display:grid; grid-template-columns:1fr auto auto; align-items:center; gap:2px 10px; padding:5px 0; }
+.auLinha.eu b { text-decoration:underline; }
+.auLinha b { font-weight:400; font-size:13px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.auNota { font-size:18px; color:#1a3a8a; }
+.auSelo { padding:2px 6px; font-size:9px; letter-spacing:1px; border:2px solid currentColor; transform:rotate(-4deg); animation:auCarimbo .35s steps(4) both; }
+.auSelo.s_ex { color:#b8860b; } .auSelo.s_ap { color:#2f7a3f; } .auSelo.s_rec { color:#c8621c; } .auSelo.s_rep { color:#c0302a; }
+.auLinha small { grid-column:1 / -1; font-size:9px; letter-spacing:1px; color:#6b4a2c; }
+@keyframes auPisca { 50% { filter:brightness(1.4); } }
+@keyframes auEstoura { 0% { transform:translate(-50%, 0) scale(.3); opacity:1; } 50% { transform:translate(-50%, 0) scale(1.4); opacity:1; } 100% { transform:translate(-50%, 0) scale(1); opacity:0; } }
+@keyframes auVoaBola { 0% { transform:translate(0, 0); } 50% { transform:translate(36vw, -70px); } 100% { transform:translate(72vw, 0); opacity:.6; } }
+@keyframes auCarimbo { from { transform:rotate(-4deg) scale(2.2); opacity:0; } to { transform:rotate(-4deg) scale(1); opacity:1; } }
+#palco.pcBaixa .auLousa { padding:4px 10px; font-size:.85em; } #palco.pcBaixa .auProf small { display:none; } #palco.pcBaixa #auAcoes { margin-bottom:2px; } #palco.pcBaixa #auAcoes .btn { padding:4px 8px; }
+@media (max-width:560px) { #auAcoes .btn { padding:8px 8px; font-size:10px; } .auLinha b { font-size:11px; } }
+@media (prefers-reduced-motion:reduce) { .auProf.au_alerta, .auSelo { animation:none; } }

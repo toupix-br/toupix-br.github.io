@@ -1,0 +1,11 @@
+/* 28/12: abertura nova do site (js/abertura-teclas.js): a tela das teclas caindo, a entrada dos botões do menu e o nome "vivo" depois. */
+#abTeclas { position:fixed; inset:0; z-index:61; width:100%; height:100%; image-rendering:pixelated; pointer-events:auto; }   /* enquanto está na tela, o toque é dela (pula), não dos botões escondidos atrás */
+body.abTeclas #v6logo, body.abTeclas #v10cine { display:none !important; }   /* a abertura de antes fica escondida por trás */
+body.abTeclas #v6cort i { transition:none !important; }
+body.abEntra #titleBtns > * { animation:abSobe .45s cubic-bezier(.2,1.5,.4,1) both; }
+body.abEntra #titleBtns > :nth-child(2) { animation-delay:60ms; } body.abEntra #titleBtns > :nth-child(3) { animation-delay:120ms; } body.abEntra #titleBtns > :nth-child(4) { animation-delay:180ms; }
+body.abEntra #titleBtns > :nth-child(5) { animation-delay:240ms; } body.abEntra #titleBtns > :nth-child(n+6) { animation-delay:300ms; }
+@keyframes abSobe { from { opacity:0; translate:0 18px; } to { opacity:1; translate:0 0; } }
+#title .logo.abVivo { animation:abRespira 4.2s ease-in-out 1s infinite; }   /* o nome respira e dá um brilho de vez em quando */
+@keyframes abRespira { 0%, 100% { scale:1; filter:none; } 50% { scale:1.012; } 92% { filter:none; } 95% { filter:brightness(1.35); } 98% { filter:none; } }
+@media (prefers-reduced-motion: reduce) { body.abEntra #titleBtns > *, #title .logo.abVivo { animation:none; } }

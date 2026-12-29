@@ -31,9 +31,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Pixelify+Sans:wght@400;600;700&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/toupix.css">
 <link rel="stylesheet" href="css/academico.css?v=2">   <!-- 14/12: Desafio Acadêmico -->
-<link rel="stylesheet" href="css/lado.css?v=2">   <!-- 16/12: Cavada Lado a Lado -->
+<link rel="stylesheet" href="css/lado.css?v=2">
+<link rel="stylesheet" href="css/palco.css?v=4">   <!-- 27/12: cena dos modos Proibido Digitar e Acerta ou Explode -->   <!-- 16/12: Cavada Lado a Lado -->
+<link rel="stylesheet" href="css/ragnarok.css?v=3">   <!-- 28/12: modo Ragnarok (placar dos lutadores, escolha do campeão, golpes voando) -->
+<link rel="stylesheet" href="css/aula.css?v=1">   <!-- 28/12: modo Sala de Aula em grupo (lousa, professora, bagunça, boletim) -->
 <link rel="stylesheet" href="css/natal.css?v=2">   <!-- 23/12: evento de Natal (e o formato do botão dos eventos) -->
 <link rel="stylesheet" href="css/ano-novo.css">   <!-- 26/12: evento de Ano Novo -->
+<link rel="stylesheet" href="css/feriados.css?v=1">   <!-- 27/12: o botão da Cavada de cada feriado -->
+<link rel="stylesheet" href="css/abertura-teclas.css?v=1">   <!-- 28/12: abertura nova do site -->
 <link rel="stylesheet" href="css/menu-simples.css">   <!-- 18/12: tela inicial mais simples -->
 <link rel="stylesheet" href="css/naja-movimento.css">   <!-- 18/12: toupeiras da Naja Party com movimento -->
 <link rel="stylesheet" href="css/naja-estilos.css">   <!-- 18/12: estampas da naja que mexem -->
@@ -43,6 +48,9 @@
 <link rel="stylesheet" href="css/banco-carrega.css">   <!-- 23/12: aviso "preparando as perguntas" -->
 <link rel="stylesheet" href="css/instalar.css">   <!-- 22/12: passo a passo pra instalar no celular -->
 <link rel="stylesheet" href="css/primeira-cavada.css">   <!-- 24/12: primeira cavada guiada -->
+<link rel="stylesheet" href="css/inicio-ajustes.css?v=2">   <!-- 28/12: tela inicial: botões na mesma largura e placa escura atrás deles (só alinhamento) -->
+<link rel="stylesheet" href="css/gr-tela.css?v=1">   <!-- 28/12: guarda-roupa novo (a tela do js/gr-tela.js) -->
+<link rel="stylesheet" href="css/celular-geral.css?v=2">   <!-- 28/12: celular no site inteiro: alvos de toque de 44 pontos, listas com letra de 16 px e gestos do navegador (carrega por último) -->
 </head>
 <body>
 <canvas id="cv"></canvas>
@@ -481,7 +489,7 @@
 <script src="vel-cena.js"></script>   <!-- 30/11b: a cena própria do modo Velocidade (pista de corrida) -->
 <script src="animacoes.js?v=3"></script>   <!-- 30/11b: animações das abas e dos painéis -->
 <script src="masmorra-poker.js?v=11"></script>   <!-- 24/12: Masmorra só de chefões — a regra; vem antes do modos-mais.js, que lê MASM_VERSAO (mão de pôquer pela raridade) -->
-<script src="modos-mais.js?v=4"></script>   <!-- 30/11b: Masmorra e Naja mais claras (placas das portas, como funciona, avisos, bicho de cada jogador) -->
+<script src="modos-mais.js?v=5"></script>   <!-- 30/11b: Masmorra e Naja mais claras (placas das portas, como funciona, avisos, bicho de cada jogador) -->
 <script src="masmorra-arte.js?v=2"></script>   <!-- 07/12: Masmorra 2 — arte das salas em camadas -->
 <script src="masmorra-capricho.js"></script>   <!-- 20/12: Masmorra — mais detalhe no chão de cada sala (poças, tapete, velas, moedas...) -->
 <script src="masmorra-vida.js"></script>   <!-- 07/12: Masmorra 2 — luz, névoa e salas vivas -->
@@ -499,7 +507,8 @@
 <script src="masmorra-deuses-japao.js?v=2"></script>   <!-- 28/12: Amaterasu, Susanoo, Tsukuyomi, Raijin, Fujin, Izanagi e Izanami -->
 <script src="masmorra-deuses-india.js"></script>   <!-- 28/12: Brahma, Shiva e Ganesha (usa as peças do Japão) -->
 <script src="masmorra-ira.js"></script>   <!-- 28/12: a segunda fase dos deuses: o corpo furioso, a sala em outra cor e a cena da virada (vem depois de todos os deuses) -->
-<script src="masmorra-cena.js?v=9"></script>   <!-- 30/11: a cena própria da Masmorra (castelo, salas, portas, animações) -->   <!-- 30/11: perguntas SÓ da Masmorra (BANCO_MASMORRA), não entram no sorteio dos outros modos -->   <!-- 29/11: correções nas perguntas (revisão + wikidata), por cima dos dois de cima -->
+<script src="masmorra-queda.js?v=2"></script>   <!-- 28/12: a entrada nova da Masmorra: a queda pelo alçapão (o masmorra-cena.js chama; sem ele, entra o castelo) -->
+<script src="masmorra-cena.js?v=10"></script>   <!-- 30/11: a cena própria da Masmorra (castelo, salas, portas, animações) -->   <!-- 30/11: perguntas SÓ da Masmorra (BANCO_MASMORRA), não entram no sorteio dos outros modos -->   <!-- 29/11: correções nas perguntas (revisão + wikidata), por cima dos dois de cima -->
 <!-- 14/12: o código do jogo, que ficava todo aqui dentro, foi separado em arquivos na pasta js/ (mesma ordem de antes). Veja ORGANIZACAO.md. -->
 <script src="js/natal-datas.js"></script>   <!-- 23/12: evento de Natal: datas de início e fim (a tela inicial precisa saber antes das perguntas) -->
 <script src="js/ano-novo-datas.js"></script>   <!-- 26/12: evento de Ano Novo: datas (vem depois das do Natal: decide qual dos dois fica na tela inicial) -->
@@ -524,18 +533,39 @@
 <script src="js/laco.js?v=3"></script>
 <script src="js/config.js?v=2"></script>
 <script src="js/conquistas.js"></script>   <!-- 22/12: a lista de conquistas (o que pedir, prêmio e texto) -->
+<script src="js/gr-catalogo.js?v=2"></script>   <!-- 28/12: guarda-roupa: TODOS os preços e a lista do que é novo (é aqui que o Christopher mexe) -->
+<script src="js/gr-porta.js?v=2"></script>   <!-- 28/12: guarda-roupa: a porta por onde os arquivos js/gr-*.js acrescentam bichos e itens sem editar o v6 (vem antes dele) -->
+<script src="js/gr-orelhas.js?v=1"></script>   <!-- 28/12: o chapéu de ponta do coelho passa na frente das orelhas -->
+<script src="js/gr-bichos.js?v=1"></script>   <!-- 28/12: quatro bichos novos: lobo, urso-polar, morcego e axolote (mesmo molde dos chibis) -->
+<script src="js/gr-itens.js?v=1"></script>   <!-- 28/12: 16 itens novos de vestir e 5 auras, de comprar (as auras ficam na aba MASCOTE) -->
+<script src="js/gr-chefoes.js?v=1"></script>   <!-- 28/12: os chefões da Masmorra como bicho jogável (o próprio desenho do chefão, encolhido) -->
 <script src="js/v6-moedas-e-guarda-roupa.js?v=5"></script>
 <script src="js/v7-arena-naja.js?v=2"></script>
 <script src="js/v8-tela-inicial.js?v=2"></script>
-<script src="js/v9-cenarios.js?v=3"></script>
+<script src="js/feriados.js?v=1"></script>   <!-- 27/12: datas comemorativas: calendário, cenários, enfeites e partículas (tem que vir antes do v9-cenarios.js) -->
+<script src="js/v9-cenarios.js?v=4"></script>
 <script src="js/v10-competitivo.js?v=2"></script>
 <script src="js/nuvem.js"></script>
 <script src="js/loja-confirma.js"></script>
+<script src="js/gr-tela.js?v=3"></script>   <!-- 28/12: guarda-roupa novo: palco + catálogo (abre por cima do antigo; comprar e vestir continuam no v6) -->
+<script src="js/inicio-vivo.js?v=4"></script>   <!-- 28/12: tela inicial: o tique dos números da contagem da virada (o resto do acabamento é só css/inicio-ajustes.css) -->
+<script src="js/celular-geral.js?v=2"></script>   <!-- 28/12: celular: a tecla Enter do teclado vira "enviar" no campo de resposta -->
+<script src="js/celular-rede.js?v=1"></script>   <!-- 28/12: celular: selo "Reconectando…" na tela de quem caiu (só aviso; quem põe de volta na sala é o modos-mais.js) e o som retoma ao voltar pra aba -->
 <script src="js/fim-da-cavada.js"></script>
 <script src="js/academico-confere.js"></script>   <!-- 14/12: Desafio Acadêmico — correção com colher de chá pra erro de digitação -->
 <script src="js/academico-sala.js"></script>   <!-- 14/12: Desafio Acadêmico — a sala de aula com a Naja professora -->
 <script src="js/academico.js?v=2"></script>   <!-- 14/12: Desafio Acadêmico — o modo (as perguntas ficam em academico/ e só baixam quando abre) -->
 <script src="js/cavada-lado.js?v=3"></script>   <!-- 16/12: Cavada Lado a Lado (a cavada diária vendo os outros cavarem do lado) -->
+<script src="js/lado-tela.js?v=1"></script>   <!-- 27/12: Corrida ao Núcleo com os outros cavando na tela principal (no lugar da janela pequena) -->
+<script src="js/equilibrio.js?v=1"></script>   <!-- 27/12: equilíbrio celular × computador nas salas (tempo a mais, sem colar, sala só celular / só PC) -->
+<script src="js/palco-cenarios.js?v=1"></script>   <!-- 28/12: cenário próprio do Proibido Digitar (palco com alçapões) e do Acerta ou Explode (câmara de pedra, bichos novos) -->
+<script src="js/palco.js?v=8"></script>   <!-- 27/12: a cena e a base dos modos de sala novos (bichos grandes no meio da tela) -->
+<script src="js/proibido.js?v=2"></script>   <!-- 27/12: modo de sala PROIBIDO DIGITAR -->
+<script src="js/explode.js?v=2"></script>   <!-- 27/12: modo de sala ACERTA OU EXPLODE -->
+<script src="js/ragnarok-arena.js?v=6"></script>   <!-- 28/12: o visual de jogo de luta do Ragnarok: arena por deus, bicho vestido de campeão, golpes, corte de cena, fim de luta e pódio (teste: ?ragnarokDemo=1) -->
+<script src="js/ragnarok.js?v=5"></script>   <!-- 28/12: modo de sala RAGNAROK (Deuses × Humanos), parte 1: o duelo -->
+<script src="js/ragnarok-som.js?v=3"></script>   <!-- 28/12: a música de batalha e os efeitos do Ragnarok (no motor de som do jogo) -->
+<script src="js/aula.js?v=1"></script>   <!-- 28/12: modo de sala SALA DE AULA em grupo (não mexe no Desafio Acadêmico) -->
 <script src="js/fim-respostas.js?v=2"></script>   <!-- 22/12: fim da Cavada do Dia: posição, as mais raras e o que os outros responderam -->
 <script src="js/menu-simples.js"></script>   <!-- 18/12: tela inicial mais simples (Cavada do Dia + Naja Party + Mais modos) -->
 <script src="js/masmorra-so.js?v=6"></script>   <!-- 24/12: Masmorra pra jogar sozinho (e o botão dela no Mais modos) -->
@@ -543,14 +573,17 @@
 <script src="js/terra-a.js"></script>   <!-- 18/12: terra caprichada (faixas de tom, grama escorrendo, raízes finas, minhoca) -->
 <script src="js/camadas-vivas.js"></script>   <!-- 20/12: cada camada com cara própria (fósseis, rio, gelo, cristais, rocha-mãe...) -->
 <script src="js/abertura-voo.js"></script>   <!-- 18/12: as letras da abertura voam pro nome do topo (não parece repetir) -->
+<script src="js/abertura-teclas.js?v=1"></script>   <!-- 28/12: abertura nova do site (as teclas TOUPIX caindo); entra no lugar da de antes -->
 <script src="js/naja-movimento.js"></script>   <!-- 18/12: toupeiras da Naja Party com movimento (segue o relógio) -->
 <script src="js/queda.js?v=2"></script>   <!-- 24/12: a queda de cada resposta (raridade subindo, camadas atravessadas) -->
+<script src="js/cavada-golpe.js?v=3"></script>   <!-- 28/12: enfeite da cavada: força do golpe, broca de acertos seguidos e blocos no caminho (não mexe em pontos nem metros) -->
 <script src="js/bichos-rastro.js"></script>   <!-- 18/12: unicórnio solta arco-íris e dragão solta fogo quando cavam -->
-<script src="js/musica.js"></script>   <!-- 22/12: música de cada parte do jogo (menu, camadas, Masmorra) -->
+<script src="js/musica.js?v=3"></script>   <!-- 22/12: música de cada parte do jogo (menu, camadas, Masmorra) -->
 <script src="js/instalar.js"></script>   <!-- 22/12: instalar no celular (botão no menu, passo a passo e faixa na tela inicial) -->
 <script src="js/cavada-evento.js"></script>   <!-- 26/12: a cavada de 7 perguntas dos eventos (Natal e Ano Novo usam) -->
 <script src="js/natal.js?v=3"></script>   <!-- 23/12: evento de Natal (a Cavada de Natal e o botão na tela inicial) -->
 <script src="js/ano-novo.js"></script>   <!-- 26/12: evento de Ano Novo (a Cavada da Virada e a contagem regressiva) -->
+<script src="js/feriados-cavada.js?v=1"></script>   <!-- 27/12: a Cavada de cada feriado (botão na tela inicial na semana da data; usa o js/cavada-evento.js) -->
 <script src="js/primeira-cavada.js?v=2"></script>   <!-- 24/12: primeira cavada guiada (quem abre o jogo pela primeira vez aprende jogando) -->
 <script src="js/banco-carrega.js?v=2"></script>   <!-- 23/12: baixa as perguntas com a tela inicial já aberta (tem que ser o último do jogo) -->
 <script type="module" async src="js/firebase.js"></script>

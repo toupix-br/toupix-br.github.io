@@ -1,0 +1,72 @@
+/* 28/12 (pedido do Mateus): ajuste pequeno da TELA INICIAL. Só alinhamento e leitura; não muda botão, texto, cor nem ordem.
+   - os botões fecham todos na mesma largura (a Cavada do Dia e a do evento eram mais estreitas que a linha NAJA PARTY | MAIS MODOS,
+     e os três atalhos de baixo ficavam soltos no meio);
+   - uma placa escura discreta atrás do bloco de botões, pra eles não se perderem na terra com minérios.
+   Pra tirar: apague a linha deste arquivo no index.html. */
+/* (a 2ª parte, mais embaixo, é o acabamento: selo NOVO na quina, verde da Naja, atalhos legíveis, ícones do evento, picareta em pixel,
+   brilho que passa nos dois botões grandes, logo com contorno e brilho, placa atrás do subtítulo e a contagem numa placa só.) */
+#titleBtns { isolation:isolate; }
+#titleBtns::before { content:""; position:absolute; z-index:-1; inset:-10px -12px -8px; background:#120c08a8; border:2px solid #0006; pointer-events:none; }
+#titleBtns > #bStart, #titleBtns > .bEvento { width:100%; max-width:none; box-sizing:border-box; }
+#titleBtns > #msAtalhos { display:flex; gap:8px; width:100%; box-sizing:border-box; }
+#titleBtns > #msAtalhos > .msMini { flex:1 1 0; min-width:0; }
+body.palco #titleBtns::before, body.party #titleBtns::before { display:none; }
+
+/* ================= 28/12, 2ª parte (pedido do Mateus): ACABAMENTO DA TELA INICIAL =================
+   Só CSS (e o js/inicio-vivo.js pro tique da contagem). Não muda texto, ordem nem o que cada botão faz. Tudo aqui some se a linha deste arquivo sair do index.html. */
+
+/* o selo NOVO encaixado na quina do "+ MAIS MODOS" (ficava solto pra fora do botão) */
+#msLinha .msMaisB small.msSelo { right:-3px; top:-3px; z-index:1; box-shadow:0 2px 0 #000a; }
+#msMaisP .msSelo { right:-3px; top:-3px; }
+
+/* NAJA PARTY: o verde neon vira esmeralda; o MAIS MODOS ganha o mesmo peso. Os dois com o chanfro de pixel (luz em cima, sombra embaixo) */
+#msLinha .msNaja { border-color:#3fa878; background:#12261f; box-shadow:inset 0 2px 0 #ffffff1f, inset 0 -3px 0 #00000066, 3px 3px 0 #000a; }
+#msLinha .msNaja:hover { background:#17332a; }
+#msLinha .msNaja span { color:#c9f0dc; }
+#msLinha .msMaisB { border-color:#e0a83a; background:#2a1d10; box-shadow:inset 0 2px 0 #ffffff1f, inset 0 -3px 0 #00000066, 3px 3px 0 #000a; }
+#msLinha .msMaisB span { color:#ffe2a6; }
+
+/* os três atalhos de baixo: letra e ícone maiores, borda de 2 e fundo fechado (liam mal em cima da terra) */
+#msAtalhos .msMini { font-size:10px; letter-spacing:1px; padding:7px 8px; min-height:40px; border-width:2px; background:#1c130ef5; justify-content:center; box-shadow:inset 0 2px 0 #ffffff14, inset 0 -2px 0 #0005, 0 3px 0 #000a; }
+#msAtalhos .msMini canvas { width:22px; height:22px; }
+@media (max-width:720px) { #msAtalhos .msMini { font-size:9px; padding:6px 4px; } #msAtalhos .msMini canvas { width:20px; height:20px; } }
+
+/* botão do evento (Natal, Virada, feriados): os dois ícones no MESMO molde (um vinha numa caixa e o outro solto) */
+.bEvento i { display:grid; place-items:center; flex:none; width:30px; height:30px; font-size:17px; background:#0000004d; border:2px solid #ffffff59; box-shadow:inset 0 -2px 0 #00000055; }
+
+/* CAVADA DO DIA: picareta em pixel (era um emoji fino, só de um lado) nas duas pontas, texto no meio */
+#titleBtns #bStart { padding-left:58px; padding-right:58px; }
+#bStart::before, #bStart::after { content:""; position:absolute; top:50%; width:30px; height:30px; translate:0 -50%; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect x='5' y='1' width='7' height='1' fill='%231a1008'/%3E%3Crect x='3' y='2' width='2' height='1' fill='%231a1008'/%3E%3Crect x='5' y='2' width='4' height='1' fill='%23f4f7fb'/%3E%3Crect x='9' y='2' width='3' height='1' fill='%23b9c4d2'/%3E%3Crect x='12' y='2' width='2' height='1' fill='%231a1008'/%3E%3Crect x='2' y='3' width='1' height='1' fill='%231a1008'/%3E%3Crect x='3' y='3' width='2' height='1' fill='%23f4f7fb'/%3E%3Crect x='5' y='3' width='1' height='1' fill='%23b9c4d2'/%3E%3Crect x='6' y='3' width='4' height='1' fill='%231a1008'/%3E%3Crect x='10' y='3' width='3' height='1' fill='%23b9c4d2'/%3E%3Crect x='13' y='3' width='1' height='1' fill='%237a8698'/%3E%3Crect x='14' y='3' width='1' height='1' fill='%231a1008'/%3E%3Crect x='2' y='4' width='1' height='1' fill='%231a1008'/%3E%3Crect x='3' y='4' width='1' height='1' fill='%23b9c4d2'/%3E%3Crect x='4' y='4' width='2' height='1' fill='%231a1008'/%3E%3Crect x='9' y='4' width='1' height='1' fill='%231a1008'/%3E%3Crect x='10' y='4' width='1' height='1' fill='%23b9783a'/%3E%3Crect x='11' y='4' width='1' height='1' fill='%231a1008'/%3E%3Crect x='12' y='4' width='1' height='1' fill='%23b9c4d2'/%3E%3Crect x='13' y='4' width='1' height='1' fill='%237a8698'/%3E%3Crect x='14' y='4' width='1' height='1' fill='%231a1008'/%3E%3Crect x='2' y='5' width='2' height='1' fill='%231a1008'/%3E%3Crect x='8' y='5' width='1' height='1' fill='%231a1008'/%3E%3Crect x='9' y='5' width='2' height='1' fill='%23b9783a'/%3E%3Crect x='11' y='5' width='2' height='1' fill='%231a1008'/%3E%3Crect x='13' y='5' width='1' height='1' fill='%23b9c4d2'/%3E%3Crect x='14' y='5' width='1' height='1' fill='%237a8698'/%3E%3Crect x='15' y='5' width='1' height='1' fill='%231a1008'/%3E%3Crect x='7' y='6' width='1' height='1' fill='%231a1008'/%3E%3Crect x='8' y='6' width='2' height='1' fill='%23b9783a'/%3E%3Crect x='10' y='6' width='1' height='1' fill='%231a1008'/%3E%3Crect x='12' y='6' width='1' height='1' fill='%231a1008'/%3E%3Crect x='13' y='6' width='1' height='1' fill='%23b9c4d2'/%3E%3Crect x='14' y='6' width='1' height='1' fill='%237a8698'/%3E%3Crect x='15' y='6' width='1' height='1' fill='%231a1008'/%3E%3Crect x='6' y='7' width='1' height='1' fill='%231a1008'/%3E%3Crect x='7' y='7' width='2' height='1' fill='%23b9783a'/%3E%3Crect x='9' y='7' width='1' height='1' fill='%231a1008'/%3E%3Crect x='12' y='7' width='1' height='1' fill='%231a1008'/%3E%3Crect x='13' y='7' width='1' height='1' fill='%23b9c4d2'/%3E%3Crect x='14' y='7' width='1' height='1' fill='%237a8698'/%3E%3Crect x='15' y='7' width='1' height='1' fill='%231a1008'/%3E%3Crect x='5' y='8' width='1' height='1' fill='%231a1008'/%3E%3Crect x='6' y='8' width='2' height='1' fill='%23b9783a'/%3E%3Crect x='8' y='8' width='1' height='1' fill='%231a1008'/%3E%3Crect x='12' y='8' width='1' height='1' fill='%231a1008'/%3E%3Crect x='13' y='8' width='2' height='1' fill='%237a8698'/%3E%3Crect x='15' y='8' width='1' height='1' fill='%231a1008'/%3E%3Crect x='4' y='9' width='1' height='1' fill='%231a1008'/%3E%3Crect x='5' y='9' width='2' height='1' fill='%23b9783a'/%3E%3Crect x='7' y='9' width='1' height='1' fill='%231a1008'/%3E%3Crect x='13' y='9' width='1' height='1' fill='%231a1008'/%3E%3Crect x='14' y='9' width='1' height='1' fill='%237a8698'/%3E%3Crect x='15' y='9' width='1' height='1' fill='%231a1008'/%3E%3Crect x='3' y='10' width='1' height='1' fill='%231a1008'/%3E%3Crect x='4' y='10' width='2' height='1' fill='%23b9783a'/%3E%3Crect x='6' y='10' width='1' height='1' fill='%231a1008'/%3E%3Crect x='13' y='10' width='2' height='1' fill='%231a1008'/%3E%3Crect x='2' y='11' width='1' height='1' fill='%231a1008'/%3E%3Crect x='3' y='11' width='2' height='1' fill='%23b9783a'/%3E%3Crect x='5' y='11' width='1' height='1' fill='%231a1008'/%3E%3Crect x='1' y='12' width='1' height='1' fill='%231a1008'/%3E%3Crect x='2' y='12' width='1' height='1' fill='%238a5524'/%3E%3Crect x='3' y='12' width='1' height='1' fill='%23b9783a'/%3E%3Crect x='4' y='12' width='1' height='1' fill='%231a1008'/%3E%3Crect x='1' y='13' width='1' height='1' fill='%231a1008'/%3E%3Crect x='2' y='13' width='1' height='1' fill='%238a5524'/%3E%3Crect x='3' y='13' width='1' height='1' fill='%231a1008'/%3E%3Crect x='2' y='14' width='1' height='1' fill='%231a1008'/%3E%3C/svg%3E") center / contain no-repeat; image-rendering:pixelated; animation:v7pic .9s ease-in-out infinite alternate; transform-origin:70% 70%; }
+#bStart::before { left:16px; font-size:0; }
+#bStart::after { right:16px; scale:-1 1; }
+
+/* um brilho que atravessa os dois botões grandes de tempos em tempos (guia o olho pro botão principal) */
+#titleBtns #bStart, #titleBtns #bStart.blink { background-image:linear-gradient(110deg, #0000 43%, #fff8dcb3 50%, #0000 57%), linear-gradient(#ffd96a, #f2a93b 55%, #c9781f); background-size:260% 100%, 100% 100%; background-repeat:no-repeat; background-position:160% 0, 0 0;
+  animation:v7pulso 1.8s ease-in-out infinite alternate, inicioBrilho 5.5s 1s ease-in-out infinite; }
+#titleBtns .bEvento { background-image:linear-gradient(110deg, #0000 43%, #ffffff40 50%, #0000 57%); background-size:260% 100%; background-repeat:no-repeat; background-position:160% 0; animation:inicioBrilho 5.5s 2.4s ease-in-out infinite; }
+@keyframes inicioBrilho { 0%, 72% { background-position-x:160%; } 100% { background-position-x:-60%; } }
+
+/* TOUPIX: contorno escuro em volta da letra e da extrusão, e um brilho diagonal lento */
+#title .logo { position:relative; display:block; width:fit-content; margin-left:auto; margin-right:auto; text-shadow:-2px 0 0 #1a0f08, 2px 0 0 #1a0f08, 0 -2px 0 #1a0f08, 0 4px 0 #8a5a2b, 0 8px 0 #5b3a1f, 0 12px 0 #2e1d10, -2px 12px 0 #1a0f08, 2px 12px 0 #1a0f08, 0 14px 0 #1a0f08, 0 0 30px #f2a93b55; }
+#title .logo::after { content:"TOUPIX"; content:"TOUPIX" / ""; position:absolute; inset:0; color:#0000; text-shadow:none; pointer-events:none; background:linear-gradient(110deg, #0000 44%, #ffffffe6 50%, #0000 56%) 170% 0 / 280% 100% no-repeat; -webkit-background-clip:text; background-clip:text; animation:inicioLogo 7s 2.2s ease-in-out infinite; }
+@keyframes inicioLogo { 0%, 78% { background-position-x:170%; } 100% { background-position-x:-70%; } }
+
+/* subtítulo: uma placa escura atrás, pra nenhum fogo de artifício ou estrela passar por cima da letra */
+#title .sub { display:block; width:fit-content; max-width:100%; margin-left:auto; margin-right:auto; padding:6px 12px 5px; background:#0b0a1cc4; box-shadow:0 0 0 2px #00000066; text-shadow:0 2px 0 #000; }
+
+/* contagem da virada: os 4 quadrinhos viram uma placa só, com ":" entre eles; número de largura fixa (não treme) e um tique quando muda */
+#anConta div { gap:0; padding:4px 4px 3px; background:#0d0a24eb; border:2px solid #ffd257; box-shadow:inset 0 2px 0 #ffffff14, 0 4px 0 #0a0820; }
+#anConta span { position:relative; border:0; background:none; font-variant-numeric:tabular-nums; }
+#anConta span + span::before { content:":"; position:absolute; left:-3px; top:5px; font-size:18px; line-height:1; color:#ffd25799; }
+#anConta b { font-variant-numeric:tabular-nums; }
+#anConta b.tique { animation:inicioTique .24s ease-out; }
+@keyframes inicioTique { from { translate:0 -4px; opacity:.35; } to { translate:0 0; opacity:1; } }
+
+/* as fileiras de botões assentam uma depois da outra (35 ms entre elas), só com transform e opacity */
+#titleBtns:not(.hide) > #msLinha { animation:inicioSobe .34s .26s cubic-bezier(.2, 1.3, .4, 1) both; }
+#titleBtns:not(.hide) > #msAtalhos { animation:inicioSobe .34s .30s cubic-bezier(.2, 1.3, .4, 1) both; }
+@keyframes inicioSobe { from { transform:translateY(12px); opacity:0; } to { transform:none; opacity:1; } }
+
+@media (prefers-reduced-motion:reduce) {
+  #titleBtns #bStart, #titleBtns #bStart.blink, #titleBtns .bEvento, #title .logo::after, #bStart::before, #bStart::after, #anConta b.tique, #titleBtns:not(.hide) > #msLinha, #titleBtns:not(.hide) > #msAtalhos { animation:none !important; }
+}

@@ -1,0 +1,13 @@
+/* 27/12: o botão da Cavada de cada feriado (js/feriados-cavada.js). O formato é o dos eventos (.bEvento, no css/natal.css); aqui é só a cor de cada data. */
+#bFeriado { text-shadow:0 1px 0 #00000088; background:var(--fc, #7a4ad0); box-shadow:inset 0 -3px 0 var(--fs, #5a32a8), 0 3px 0 #1a0f2e, 0 0 14px var(--fg, #b58cff44); }
+#bFeriado:hover { filter:brightness(1.12); }
+#bFeriado small { color:#fff3d6; }
+#bFeriado.fer-carnaval  { --fc:#c2378a; --fs:#932468; --fg:#ff5fa244; }
+#bFeriado.fer-pascoa    { --fc:#8a5a34; --fs:#6b4424; --fg:#ffd25744; }
+#bFeriado.fer-maes      { --fc:#d04a7a; --fs:#a8325e; --fg:#ff7aa844; }
+#bFeriado.fer-namorados { --fc:#c8283c; --fs:#981c2c; --fg:#ff5a8a44; }
+#bFeriado.fer-junina    { --fc:#c8621c; --fs:#9a4812; --fg:#ffd25744; }
+#bFeriado.fer-pais      { --fc:#2a4a8a; --fs:#1c3468; --fg:#5ab8ff44; }
+#bFeriado.fer-brasil    { --fc:#1f8a3a; --fs:#16682a; --fg:#ffdf0044; }
+#bFeriado.fer-criancas  { --fc:#2a8ad0; --fs:#1c68a4; --fg:#ffd25744; }
+#bFeriado.fer-halloween { --fc:#6a2a8a; --fs:#4c1c66; --fg:#ff8a2a55; }

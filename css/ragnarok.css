@@ -1,0 +1,118 @@
+/* 28/12: modo RAGNAROK (js/ragnarok.js): o placar dos dois lutadores, a escolha do campeão, os botões e o que voa na tela. A cena é a do palco (css/palco.css). */
+#pcGrade.rgPlacar { display:flex; align-items:stretch; justify-content:center; gap:8px; width:min(760px, 96vw); margin:4px auto 0; }
+.rgCard { flex:1 1 0; min-width:0; padding:6px 8px 7px; text-align:left; color:#f5e9d6; background:#1a120cdd; border:2px solid var(--c, #fff); box-shadow:0 3px 0 #000a; position:relative; }
+.rgCard.rgD { text-align:right; }
+.rgCard.rgEu { box-shadow:0 0 0 2px #ffd257, 0 3px 0 #000a; }
+.rgCard.rgDesp { animation:rgPulsa .7s steps(2) infinite; }
+.rgCard b { display:block; font-weight:400; font-size:13px; letter-spacing:1px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; padding:0 30px 0 0; }
+.rgCard.rgD b { padding:0 0 0 30px; }
+.rgCard small { display:block; font-size:9px; color:var(--c, #fff); letter-spacing:.5px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin:2px 0 5px; }
+.rgCard small u { text-decoration:none; color:#ff5a36; }
+.rgEmb { position:absolute; top:3px; right:6px; font-style:normal; font-size:22px; line-height:1; }
+.rgCard.rgD .rgEmb { right:auto; left:6px; }
+.rgHp, .rgFu { position:relative; height:14px; background:#3a1a14; border:2px solid #000; overflow:hidden; }
+.rgHp i { position:absolute; inset:0 auto 0 0; background:#58d05a; transition:width .25s steps(6); }
+.rgCard.rgD .rgHp i { inset:0 0 0 auto; }
+.rgHp s { position:absolute; inset:0 auto 0 0; height:4px; background:#7af0ff; }
+.rgHp span { position:absolute; inset:0; font-size:9px; line-height:10px; text-align:center; color:#fff; text-shadow:0 1px 0 #000; }
+.rgFu { height:7px; margin-top:3px; background:#1c1430; }
+.rgFu i { position:absolute; inset:0 auto 0 0; background:#ff8a2a; transition:width .25s steps(6); }
+.rgCard.rgD .rgFu i { inset:0 0 0 auto; }
+.rgFu.cheia i { background:#ffd257; animation:rgPulsa .4s steps(2) infinite; }
+.rgVs { align-self:center; font-size:14px; letter-spacing:2px; color:#ffd257; text-shadow:0 2px 0 #000; }
+.rgRegra { display:inline-block; font-style:normal; padding:2px 8px; margin-left:6px; color:#1a120c; background:#ffd257; font-size:.8em; letter-spacing:1px; }
+#pcResta .rgAlerta { color:#7af0ff; font-weight:400; animation:rgPulsa .4s steps(2) infinite; }
+#pcGrade.rgPicks { display:flex; flex-wrap:wrap; justify-content:center; gap:6px; width:min(620px, 96vw); margin:6px auto 0; }
+.rgPick { display:flex; flex-direction:column; align-items:center; gap:2px; width:92px; padding:6px 4px; color:#f5e9d6; background:#1a120cdd; border:2px solid #5a4a3a; font:inherit; cursor:pointer; }
+.rgPick i { font-style:normal; font-size:22px; line-height:1; }
+.rgPick b { font-weight:400; font-size:9px; letter-spacing:.5px; }
+.rgPick.on { border-color:var(--c, #ffd257); box-shadow:0 0 0 2px var(--c, #ffd257); }
+#rgAcoes { display:flex; justify-content:center; gap:8px; min-height:0; margin:0 auto 6px; }
+#rgAcoes:empty { display:none; }
+#rgAcoes .btn { padding:7px 14px; font-size:12px; letter-spacing:1px; }
+#rgAcoes .btn small { display:block; font-size:8px; letter-spacing:.5px; opacity:.85; }
+.rgSup:disabled { opacity:.45; }
+.rgSup.cheia { background:#ffd257; color:#1a120c; animation:rgPulsa .4s steps(2) infinite; }
+.rgVoa { position:absolute; top:44%; left:50%; z-index:5; font-style:normal; font-size:34px; line-height:1; pointer-events:none; text-shadow:0 2px 0 #000; }
+.rgVaiD { animation:rgVaiD .34s linear both; }
+.rgVaiE { animation:rgVaiE .34s linear both; }
+.rgVaiM { animation:rgVaiM .7s steps(6) both; font-size:54px; }
+.rgSobeE, .rgSobeD { top:auto; bottom:22%; font-size:22px; animation:rgSobe 1s linear both; }
+.rgSobeE { left:22%; } .rgSobeD { left:74%; }
+.rgNum { position:absolute; top:36%; z-index:6; font-weight:400; font-size:26px; color:#ff5a36; text-shadow:0 2px 0 #000; pointer-events:none; animation:rgNum 1.2s steps(10) both; }
+.rgNumE { left:calc(50% - 130px); } .rgNumD { left:calc(50% + 90px); }
+@keyframes rgVaiD { from { transform:translate(-150px, 0); } to { transform:translate(80px, 0); } }
+@keyframes rgVaiE { from { transform:translate(80px, 0) scaleX(-1); } to { transform:translate(-150px, 0) scaleX(-1); } }
+@keyframes rgVaiM { 0% { transform:translate(-50%, 0) scale(.4); opacity:1; } 60% { transform:translate(-50%, 0) scale(1.3); opacity:1; } 100% { transform:translate(-50%, 0) scale(1); opacity:0; } }
+@keyframes rgSobe { from { transform:translateY(0); opacity:1; } to { transform:translateY(-90px); opacity:0; } }
+@keyframes rgNum { from { transform:translateY(0); opacity:1; } to { transform:translateY(-46px); opacity:0; } }
+@keyframes rgPulsa { 50% { filter:brightness(1.5); } }
+@media (max-width:560px) { .rgCard b { font-size:10px; } .rgCard small { font-size:7px; } .rgEmb { font-size:16px; } .rgPick { width:30%; } .rgNumE { left:calc(50% - 110px); } .rgNumD { left:calc(50% + 60px); } .rgVoa { font-size:26px; } }
+@media (prefers-reduced-motion:reduce) { .rgCard.rgDesp, .rgFu.cheia i, .rgSup.cheia, #pcResta .rgAlerta { animation:none; } }
+.rgAura { position:absolute; top:calc(66% - 292px); z-index:4; width:44px; margin-left:-22px; text-align:center; font-style:normal; font-size:30px; line-height:1; pointer-events:none; filter:drop-shadow(0 0 6px var(--c, #fff)) drop-shadow(0 2px 0 #000); animation:rgFlutua 1.6s steps(8) infinite; }
+.rgAuraE { left:calc(50% - 95px); } .rgAuraD { left:calc(50% + 95px); }
+.rgAura.rgDesp { font-size:38px; filter:drop-shadow(0 0 10px #ff5a36) drop-shadow(0 2px 0 #000); }
+@keyframes rgFlutua { 50% { transform:translateY(-6px); } }
+@media (max-width:560px) { .rgAuraE { left:calc(50% - 91px); } .rgAuraD { left:calc(50% + 91px); } .rgAura { font-size:24px; } }
+@media (prefers-reduced-motion:reduce) { .rgAura { animation:none; } }
+/* celular com o teclado aberto (o palco fica baixo): some o emblema solto e o cartão encolhe, pra sobrar lugar pros bichos */
+#palco.pcBaixa .rgAura { display:none; }
+#palco.pcBaixa .rgCard { padding:3px 6px 4px; } #palco.pcBaixa .rgCard small { display:none; } #palco.pcBaixa .rgHp { height:11px; } #palco.pcBaixa .rgHp span { line-height:7px; font-size:8px; }
+#palco.pcBaixa #rgAcoes { margin-bottom:2px; } #palco.pcBaixa #rgAcoes .btn { padding:3px 10px; } #palco.pcBaixa #rgAcoes .btn small { display:none; }
+/* parte 2: relíquias na escolha, perigo da arena, arauto, corte de cena da suprema e o botão do cartaz */
+.rgRel { flex:1 0 100%; display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:4px; margin-top:4px; }
+.rgRel small { flex:1 0 100%; font-size:10px; letter-spacing:1px; color:#fdf6e3; text-shadow:1px 1px 0 #000; text-align:center; }
+/* a descrição do campeão e da relíquia ganha uma placa escura: no celular ela cai em cima dos bichos e ficava ilegível */
+#pcResta.rgDesc:not(:empty) { position:relative; z-index:4; width:max-content; max-width:100%; box-sizing:border-box; margin:6px auto 0; padding:6px 10px; background:#120c08e0; border:2px solid #5a4a3a; text-shadow:none; line-height:1.5; }
+.rgRelB { display:flex; align-items:center; gap:4px; padding:4px 6px; color:#f5e9d6; background:#1a120cdd; border:2px solid #5a4a3a; font:inherit; cursor:pointer; }
+.rgRelB i { font-style:normal; font-size:14px; line-height:1; } .rgRelB b { font-weight:400; font-size:8px; letter-spacing:.5px; }
+.rgRelB.on { border-color:#7af0ff; box-shadow:0 0 0 2px #7af0ff; }
+.rgPerigo { display:block; margin:4px auto 0; width:max-content; max-width:94vw; padding:2px 8px; font-style:normal; font-size:.72em; letter-spacing:.5px; color:#fff; background:#5a1f3acc; border:1px solid #ff8a6a; }
+#rgNarra { position:absolute; top:31%; left:50%; z-index:5; width:max-content; max-width:92vw; padding:4px 10px; translate:-50% 0; color:#1a120c; background:#fdf6e3; border:2px solid #8a5a2b; font-size:11px; letter-spacing:.5px; opacity:0; pointer-events:none; transition:opacity .2s; }
+#rgNarra.on { opacity:1; }
+.rgCorte { position:absolute; left:-10%; right:-10%; top:36%; z-index:7; display:flex; align-items:center; justify-content:center; gap:14px; height:92px; color:#fff; background:linear-gradient(90deg, #000d, var(--c, #ffd257) 50%, #000d); border-block:4px solid #fff; rotate:-6deg; pointer-events:none; animation:rgCorte .9s steps(12) both; }
+.rgCorteD { rotate:6deg; }
+.rgCorte i { font-style:normal; font-size:52px; line-height:1; } .rgCorte b { font-weight:400; font-size:26px; letter-spacing:3px; text-shadow:0 3px 0 #000; } .rgCorte span { font-size:14px; letter-spacing:2px; text-shadow:0 2px 0 #000; }
+@keyframes rgCorte { 0% { transform:translateX(-110%); } 18% { transform:translateX(0); } 78% { transform:translateX(0); opacity:1; } 100% { transform:translateX(110%); opacity:0; } }
+#rgCartazB { display:block; margin:8px auto; padding:8px 14px; font-size:11px; letter-spacing:1px; }
+#palco.pcBaixa .rgPerigo, #palco.pcBaixa #rgNarra { display:none; }
+@media (max-width:560px) { .rgRelB b { display:none; } .rgRelB { padding:5px 9px; } .rgRelB i { font-size:20px; } #pcResta.rgDesc:not(:empty) { font-size:10px; letter-spacing:1px; } .rgCorte { height:64px; gap:8px; } .rgCorte i { font-size:34px; } .rgCorte b { font-size:16px; letter-spacing:1px; } .rgCorte span { font-size:9px; } .rgPerigo { font-size:.62em; } #rgNarra { font-size:9px; } }
+@media (prefers-reduced-motion:reduce) { .rgCorte { animation:none; } }
+/* ===== 28/12: com a ARENA (js/ragnarok-arena.js): placar de jogo de luta, faixas legíveis, escolha sem campo de digitar ===== */
+#palco.rgArena #pcCat { width:max-content; max-width:100%; box-sizing:border-box; margin:0 auto; padding:3px 12px; color:#ffd257; background:#120c08d9; border:2px solid #8a5a2b; border-bottom-color:#3a2414; text-shadow:2px 2px 0 #000; }
+#palco.rgArena #pcSub { width:max-content; max-width:100%; box-sizing:border-box; margin:4px auto 0; padding:3px 10px; color:#fdf6e3; background:#120c08c9; border:2px solid #5a4a3a; text-shadow:1px 1px 0 #000; }
+#palco.rgArena .rgRegra { background:#ffd257; color:#1a120c; padding:0 5px; font-style:normal; text-shadow:none; }
+#palco.rgArena #pcGrade.rgPlacar { width:min(860px, 98vw); gap:6px; }
+#palco.rgArena .rgCard { background:#120c08e6; border:3px solid var(--c, #ffd257); box-shadow:0 3px 0 #000a; padding:5px 8px 6px; }
+#palco.rgArena .rgCard b { font-size:13px; letter-spacing:1px; }
+#palco.rgArena .rgHp { height:18px; background:#3a0e0e; border:2px solid #000; position:relative; overflow:hidden; }
+#palco.rgArena .rgHp i { z-index:2; background:linear-gradient(#7af08a 0 45%, #3fc052 45% 100%); transition:width .12s steps(3); }
+#palco.rgArena .rgHp u { position:absolute; inset:0 auto 0 0; z-index:1; background:#ffe07a; }   /* a barra amarela que desce atrasada (quem move é o js/ragnarok.js) */
+#palco.rgArena .rgD .rgHp u { inset:0 0 0 auto; }
+#palco.rgArena .rgHp span { position:absolute; inset:0; z-index:3; display:flex; align-items:center; justify-content:center; font-size:10px; color:#fff; text-shadow:1px 1px 0 #000; }
+#palco.rgArena .rgHp s { z-index:3; }
+#palco.rgArena .rgFu { height:7px; margin-top:3px; background:#1a1420; border:2px solid #000; }
+#palco.rgArena .rgFu i { background:var(--c, #ffd257); transition:width .2s steps(4); }
+#palco.rgArena .rgFu.cheia { box-shadow:0 0 0 2px #ffd257; }
+#palco.rgArena .rgEmb { display:none; }
+#palco.rgArena .rgRet { float:left; width:34px; height:34px; margin:0 7px 0 0; image-rendering:pixelated; background:#000; border:2px solid var(--c, #ffd257); }
+#palco.rgArena .rgD .rgRet { float:right; margin:0 0 0 7px; }
+#palco.rgArena .rgVs { align-self:center; padding:2px 6px; color:#ffd257; background:#120c08; border:2px solid #8a5a2b; font-size:13px; }
+/* a faixa de aviso (APARE!, golpe saindo) e a SUPREMA ficam logo acima do campo de digitar, nunca em cima dos bichos */
+#palco.rgArena #rgAcoes { display:flex; flex-direction:column; align-items:center; gap:5px; margin-bottom:5px; }
+.rgFaixa { width:max-content; max-width:94vw; padding:5px 12px; color:#fdf6e3; background:#120c08e6; border:2px solid #5a4a3a; font-size:12px; letter-spacing:.5px; text-align:center; }
+.rgFaixa.apare { color:#1a120c; background:#7af0ff; border-color:#fff; box-shadow:0 0 0 3px #7af0ff66; animation:rgPulsa .4s steps(2) infinite; }
+.rgFaixa.apare .rgAlerta { color:#1a120c; animation:none; }
+#palco.rgArena .rgSup { min-width:210px; min-height:46px; padding:7px 16px; font-size:15px; letter-spacing:2px; color:#b9a27c; background:#2a1c12; border:3px solid #5a4a3a; opacity:1; }
+#palco.rgArena .rgSup small { display:block; font-size:9px; letter-spacing:1px; color:inherit; opacity:.9; }
+#palco.rgArena .rgSup.cheia { color:#1a120c; background:#ffd257; border-color:#fff; box-shadow:0 0 0 3px #ff8a2a, 0 0 18px #ffb02a; animation:rgSupP .5s steps(2) infinite; }
+@keyframes rgSupP { 50% { box-shadow:0 0 0 5px #ffd257, 0 0 26px #ff8a2a; transform:translateY(-1px); } }
+#palco.rgArena #pcBarra { background:#120c08d9; border:2px solid #8a5a2b; padding:5px; }
+#palco.rgArena #pcMsg { background:#120c08c9; padding:2px 10px; width:max-content; max-width:94vw; margin-inline:auto; }
+#palco.rgArena #pcMsg:empty { display:none; }
+/* na escolha de campeão não tem o que digitar: some o campo e fica o palco de prévia */
+#palco.rgPickF #pcBarra, #palco.rgPickF #pcFita, #palco.rgPickF #pcSelo { display:none; }
+#palco.rgArena #pcResta.rgDesc:not(:empty) { border-color:#c9a23a; background:#120c08f2; }
+@media (max-width:560px) { #palco.rgArena .rgCard b { font-size:11px; } #palco.rgArena .rgHp { height:15px; } #palco.rgArena .rgRet { width:26px; height:26px; margin-right:5px; } #palco.rgArena .rgSup { min-width:180px; min-height:48px; } #palco.rgArena #pcCat { font-size:11px; } #palco.rgArena #pcSub { font-size:10px; } }
+#palco.rgArena.pcBaixa .rgRet, #palco.rgArena.pcBaixa .rgCard small { display:none; }
+@media (prefers-reduced-motion:reduce) { .rgFaixa.apare, #palco.rgArena .rgSup.cheia { animation:none; } }
