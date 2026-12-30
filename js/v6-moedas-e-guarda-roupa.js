@@ -449,8 +449,8 @@ var V6 = (() => {
     fE(s, hx + 31, hy + 13, 4.4, 4.4, [FCONT, FCONT, FCONT]); fE(s, hx + 31, hy + 13, 3.4, 3.4, N);   // pompom, com contorno pra não sumir na barra
     fR(s, hx + 12, hy + 6, hx + 17, hy + 11, 1, ["#3a2a1a", "#5a4630", "#1f150c"]); fR(s, hx + 13, hy + 7, hx + 16, hy + 10, 0, [MCOL.L, MCOL.L, MCOL.L]); fP(s, [[hx + 13, hy + 7], [hx + 14, hy + 7], [hx + 13, hy + 8]], "#ffffff"); }
   // 26/12: chapéu da virada: cone dourado e roxo, meio tombado, pompom de fitas e a lanterna no meio (hx + 14.5 = centro da cabeça)
-  function fFesta(s, hx, hy){
-    const cx = hx + 14.5, topo = hy + 2, base = hy + 11, tomba = 6, OURO = ["#ffd257", "#fff0a8", "#c98f1c"], ROXO = ["#6a3fc0", "#9a74ea", "#46288a"];   // tomba = quanto a ponta cai pro lado (reto, ele não cabe no alto do bicho)
+  function fFesta(s, hx, hy, reto){   // 29/12 (Mateus): reto = em pé, sem tombar. É pro bicho de orelha comprida (coelho): tombado, a ponta e o pompom caíam bem em cima da orelha direita, que passa na frente do chapéu
+    const cx = hx + 14.5, topo = hy + 2, base = hy + 11, tomba = reto ? 0 : 6, OURO = ["#ffd257", "#fff0a8", "#c98f1c"], ROXO = ["#6a3fc0", "#9a74ea", "#46288a"];   // tomba = quanto a ponta cai pro lado (reto, ele não cabe no alto do bicho)
     for (let y = topo; y <= base; y++) { const t = (y - topo) / (base - topo), w = 1.8 + t * 8.4, c = cx + tomba * Math.pow(1 - t, 1.2); for (let x = Math.ceil(c - w); x <= Math.floor(c + w); x++) { const lado = (x - c) / w, faixa = ((x + y * 1.4) % 10 + 10) % 10 < 5 ? ROXO : OURO; sSet(s, x, y, faixa[lado < -.45 ? 1 : lado > .5 ? 2 : 0]); } }
     fR(s, hx + 3, hy + 10, hx + 26, hy + 12, 1, ["#f7f3ec", "#ffffff", "#cfd6e2"]); for (let x = hx + 5; x < hx + 26; x += 4) sSet(s, x, hy + 12, "#cfd6e2");        // barra felpuda
     const px = Math.round(cx + tomba + .5), py = hy + 2; [[-4, -1, "#5fd0ff"], [-5, 1, "#ffd257"], [4, -1, "#6fe08a"], [5, 1, "#5fd0ff"], [4, 3, "#ffd257"]].forEach(([dx, dy, c]) => { sSet(s, px + dx, py + dy, c); sSet(s, px + dx - Math.sign(dx), py + dy, c); });   // fitinhas
@@ -491,7 +491,7 @@ var V6 = (() => {
     const pal = { ...MCOL, ...COR, ...(CASCO[ch] || {}) };
     const [hx, hy] = a.chapeu, meio = a.frente && LUZ_MEIO.includes(b.fino);   // a toupeira antiga (sala secreta) é de lado: a lanterna dela continua na frente
     if (a.chapeuK === 1) (CHAPEU[ch] || MOLE.slice(0, 6)).forEach((lin, y) => { for (let x = 0; x < 16; x++) if (pal[lin[x]]) sSet(s, hx + x, hy + y, lin[x] === "0" ? FCONT : pal[lin[x]]); });   // cabeça pequena: chapéu pequeno
-    else if (ch === "noel") fGorro(s, hx, hy); else if (ch === "anonovo") fFesta(s, hx, hy); else if (TROF[ch]) trofeu(s, a, ch, "frente");
+    else if (ch === "noel") fGorro(s, hx, hy); else if (ch === "anonovo") fFesta(s, hx, hy, b.fino === "coelho"); else if (TROF[ch]) trofeu(s, a, ch, "frente");
     else if (CHAPEU[ch]) fChapeu(s, CHAPEU[ch], pal, hx, hy); else if (a.semCapacete && ch === "capacete") { /* a galera mostra o cabelo no lugar do capacete padrão */ } else fCapacete(s, pal, hx, hy, meio);
     if (a.sobre) a.sobre();
     if (ROSTO8[fa]) ROSTO8[fa](s, a); else trofeu(s, a, fa, "frente");
@@ -681,7 +681,7 @@ var V6 = (() => {
     if (R.cab8) R.cab8(s, { C, cabY, hr, par, f, P, F, M, ch });      // 20/12: o que fica na cabeça vista de trás (crina, chifres, babados)
     // ----- chapéu / capacete
     const pal = { ...MCOL, ...COR, ...(CASCO[ch] || {}) }, [hx, hy] = a.chapeu;
-    if (ch === "noel") fGorro(s, hx, hy); else if (ch === "anonovo") fFesta(s, hx, hy); else if (TROF[ch]) trofeu(s, a, ch, "frente"); else if (CHAPEU[ch]) fChapeu(s, CHAPEU[ch], pal, hx, hy); else if (!(R.semCapacete && ch === "capacete")) fCapacete(s, pal, hx, hy, LUZ_MEIO.includes(b && b.fino));
+    if (ch === "noel") fGorro(s, hx, hy); else if (ch === "anonovo") fFesta(s, hx, hy, R.ore === "longa"); else if (TROF[ch]) trofeu(s, a, ch, "frente"); else if (CHAPEU[ch]) fChapeu(s, CHAPEU[ch], pal, hx, hy); else if (!(R.semCapacete && ch === "capacete")) fCapacete(s, pal, hx, hy, LUZ_MEIO.includes(b && b.fino));
     if (R.ore === "longa") [-1, 1].forEach(l => { fE(s, C + l * 5, 6, 2.6, 6.5, F); fE(s, C + l * 5, 7, 1.1, 4.4, P[2]); });   // 20/12: orelhonas por cima do chapéu (a cabeça maior escondia)
     sOutline(s, FCONT); a.passo = f; trofeu(s, a, emUso("mascote", uso), "frente");
     const c = document.createElement("canvas"); c.width = Math.round(FW * k); c.height = Math.round(FH * k); const g2 = c.getContext("2d");

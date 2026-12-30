@@ -171,7 +171,7 @@ async function oEntra(code, name, criar){
       // o líder fechou a aba: a sala NÃO fecha; o jogador mais antigo vira líder (oAssume)
     } else {
       const s = await FB.get(oRef(code)); if (!s.exists() || !s.child("meta").exists()) return oSay("oSetupMsg", "oErrCode");
-      const pl = s.child("players").val() || {}; if (!pl[uid] && Object.keys(pl).length >= SALA_MAX) return oSay("oSetupMsg", "oErrFull");
+      const pl = s.child("players").val() || {}; if (!pl[uid] && Object.keys(pl).length >= (typeof SALA_LIMITE === "function" ? SALA_LIMITE(s) : SALA_MAX)) return oSay("oSetupMsg", "oErrFull");   // 29/12: o líder pode fechar a sala em menos de 20 (js/sala-lugares.js)
     }
     const eu = oRef(`${code}/players/${uid}`);
     await FB.set(eu, { name, joined:Date.now() }); FB.onDisconnect(eu).remove();   // fechou a aba = sai da sala

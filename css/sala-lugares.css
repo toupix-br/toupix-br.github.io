@@ -1,0 +1,32 @@
+/* 29/12: a tela da sala (js/sala-lugares.js liga a classe salaLug no body). Só acabamento em cima do saguão do modos-mais.js. */
+/* link: o campo fica numa linha só dele (antes sobrava "https://t" espremido ao lado dos botões); os botões vão embaixo */
+body.salaLug #oLobby.lb > .prow, body.salaLug #oLobby.lb > .prow.lbTres { grid-template-columns:minmax(0, 1fr) minmax(0, 1fr); gap:8px; }
+body.salaLug #oLobby.lb > .prow > #oLink { grid-column:1 / -1; height:42px; font-family:var(--ui, system-ui, sans-serif); font-size:15px; letter-spacing:0; text-overflow:ellipsis; }
+body.salaLug #oLobby.lb > .prow > .btn { min-width:0; padding-left:8px; padding-right:8px; }
+body.salaLug #oLobby.lb > .prow > .btn:nth-child(2):last-child { grid-column:1 / -1; }   /* sem o COMPARTILHAR (PC): o COPIAR ocupa a linha */
+/* modos: 3 colunas (os 9 fecham 3×3); no celular 2, e o último sozinho ocupa a linha inteira */
+body.salaLug #lbModosG { grid-template-columns:repeat(3, minmax(0, 1fr)); }
+body.salaLug #lbModosG .lbModo { padding:8px 8px; gap:7px; letter-spacing:.5px; line-height:1.25; min-height:52px; }
+body.salaLug #lbModosG .lbModo b { overflow-wrap:anywhere; }
+@media (max-width:900px) {
+  body.salaLug #lbModosG { grid-template-columns:repeat(2, minmax(0, 1fr)); }
+  body.salaLug #lbModosG > .lbModo:last-child:nth-child(odd) { grid-column:1 / -1; }
+}
+/* vagas pequenas (a fileira a mais) e sala cheia */
+body.salaLug #lbCartas .lbCarta.slMini { min-height:44px; padding:6px 4px; }
+body.salaLug #lbCartas .lbCarta.slMini span { font-size:16px; }
+body.salaLug #lbCartas.slCheia { gap:12px 6px; } body.salaLug #lbCartas.slCheia .lbCarta { min-height:104px; padding:10px 3px 6px; }
+body.salaLug #lbCartas.slCheia .lbCarta img, body.salaLug #lbCartas.slCheia .lbCarta .lbSem { width:min(56px, 100%); }
+body.salaLug #slMax { margin:10px 0 0; }
+body.salaLug #slMax .lbChip:disabled { opacity:.35; cursor:not-allowed; }
+/* a roleta de modo: o botão ao lado do título e a luz que corre pelos modos */
+body.salaLug #slRoleta { font-size:10px; padding:5px 9px; margin:-4px 0; align-self:center; white-space:nowrap; }
+body.salaLug #slRoleta:disabled { opacity:.5; cursor:default; }
+body.salaLug #lbModosG .lbModo.slGira { border-color:var(--gold, #ffd257); color:var(--cream, #f5e9d6); background:var(--panel2, #2a1d14); box-shadow:0 0 0 2px #ffd25788, 0 0 18px #ffd25766; opacity:1; }
+/* rodapé: respeita a barra de gestos do celular */
+body.salaLug #oLobby.lb > .row { padding-bottom:calc(14px + env(safe-area-inset-bottom, 0px)); }
+/* PC: os jogadores ocupam a altura dos modos + "como vai ser", e o Celular × PC a dos ajustes: some o buraco embaixo dos modos e a tela fica mais curta */
+@media (min-width:901px) {
+  body.salaLug #oLobby.lb { grid-template-areas:"tit help" "tit link" "gente modos" "gente fatos" "eq regras" "eq ajustes" "msg msg" "botoes botoes"; }
+}
+@media (max-width:420px) { body.salaLug #oLobby.lb > .prow > .btn { font-size:13px; letter-spacing:1px; } }

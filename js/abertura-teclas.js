@@ -92,12 +92,17 @@ var ABERTURA_TECLAS = (() => {
     try { quadro(t); } catch (e) { console.error("[abertura]", e); return acaba(); } if (S.parar != null) return; if (t >= S.T.fim) return acaba(); requestAnimationFrame(roda); }
   function comeca(completa, parar) { if (S && !S.fim) acaba(); monta(completa, parar); if (parar == null) { addEventListener("pointerdown", pula, true); addEventListener("keydown", pula, true); } roda(); }
 
+  /* 29/12: o index.html já marca a página no primeiro quadro (abNova): a cortina fica escura e fechada, e a abertura antiga escondida, até este
+     arquivo chegar. "segura" = essa espera está valendo. Com ela, a abertura nova roda mesmo se a antiga já tiver terminado por trás (internet lenta). */
+  const raizH = document.documentElement, segura = raizH.classList.contains("abNova") && !raizH.classList.contains("abSolta");
+  const solta = () => { try { clearTimeout(window.abNovaT); raizH.classList.remove("abNova"); raizH.classList.add("abSolta"); } catch (e) {} };
   try { const q = new URLSearchParams(location.search), cort = document.getElementById("v6cort"), forca = q.get("replaySplash") === "1";
-    if (ABERTURA_TECLAS_LIGADA && cort && (cort.classList.contains("intro") || forca)) {
+    if (ABERTURA_TECLAS_LIGADA && cort && (cort.classList.contains("intro") || forca || segura)) {
       // a abertura de antes estava começando: tira o desenho dela (o bicho cavando) e as letras, e segura a cortina fechada por trás da nova
       clearTimeout(window.v10abreT); const cine = document.getElementById("v10cine"); if (cine) cine.remove(); cort.classList.remove("cine");
       const lg = document.getElementById("v6logo"); if (lg) lg.innerHTML = "";                       // as letras, o bicho e a frase da abertura antiga saem (senão voavam pro nome quando a cortina abre)
       let ja = false; try { ja = sessionStorage.getItem("tpAbTeclas") === "1"; } catch (e) {}
       comeca(forca || !ja, q.get("st") != null ? +q.get("st") : null); } } catch (e) { console.error("[abertura]", e); try { if (window.v10abre) window.v10abre(); } catch (e2) {} }
+  solta();   // a tela das teclas já está por cima (ou a abertura não vai rodar): a cortina volta a obedecer ao jogo
   return API;
 })();

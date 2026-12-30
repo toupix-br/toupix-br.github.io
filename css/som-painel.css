@@ -1,0 +1,15 @@
+/* 29/12: selo de som desligado e o bloco de som das Configurações (js/som-painel.js). O selo fica ABAIXO das janelas (z 18): antes passava por cima das Configurações. */
+#somSelo { position:fixed; left:50%; top:max(8px, env(safe-area-inset-top, 0px)); transform:translateX(-50%); z-index:18; min-height:40px; padding:6px 14px; border:2px solid #f0c75e; border-radius:4px;
+  background:#1c120af2; color:#ffe9a8; font:700 14px/1.2 var(--ui, "Pixelify Sans", system-ui, sans-serif); letter-spacing:.02em; cursor:pointer; box-shadow:0 4px 0 #0008; white-space:nowrap; max-width:94vw; overflow:hidden; text-overflow:ellipsis; }
+#somSelo:hover { background:#2a1b0ef2; }
+#somSelo.spAviso { border-color:#7fd08a; color:#d8ffd8; cursor:default; }
+#somSelo.hide { display:none; }
+#spCaixa { margin:10px 0 4px; padding-top:10px; border-top:2px solid #ffffff1c; display:grid; gap:8px; }
+#spCaixa h3 { margin:0; font-size:13px; letter-spacing:.2em; color:#f0c75e; }
+#spCaixa .row { flex-wrap:wrap; }
+#spSaida:empty { display:none; }
+#spSaida { color:#bfe8c2; } #spSaida.spRuim { color:#ffb0a0; }
+#spLinha { font-size:12px; opacity:.85; word-break:break-word; }
+/* a linha de som dentro da sala, embaixo do código (o "toque no código para copiar" fica logo acima, por isso a margem) */
+#somSala { justify-self:start; width:max-content; max-width:100%; margin-top:26px; padding:6px 10px; border:2px solid #f0c75e; border-radius:4px; background:#1c120a; color:#ffe9a8; font:700 13px/1.2 var(--ui, "Pixelify Sans", system-ui, sans-serif); letter-spacing:.02em; text-transform:none; text-align:left; cursor:pointer; }
+#somSala:hover { background:#2a1b0e; }

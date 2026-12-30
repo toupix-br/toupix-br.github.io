@@ -23,7 +23,7 @@ const SOM = (() => {
       eco = ac.createGain(); eco.gain.value = .3; const d = ac.createDelay(1), f = ac.createBiquadFilter(), g = ac.createGain();   // eco de caverna, leve pro celular
       d.delayTime.value = .23; f.type = "lowpass"; f.frequency.value = 2200; g.gain.value = .38;
       eco.connect(d); d.connect(f); f.connect(mestre); f.connect(g); g.connect(d); }
-    if (ac.state !== "running") { const p = ac.resume(); if (p && p.catch) p.catch(() => {}); } } catch (e) { ac = null; } }
+    if (ac.state !== "running") { const p = ac.resume(); if (p && p.catch) p.catch(() => {}); } } catch (e) { ac = null; try { window.SOM_ERRO = "motor: " + (e && e.message || e); } catch (x) {} } }   // 29/12: o erro fica guardado pra linha de estado das Configurações
   // uma nota: sobe rápido e some; f2 = pra onde o tom escorrega; ec = quanto vai pro eco
   function tom(f, dur, tipo = "square", vol = .1, f2 = 0, em = 0, ec = 0){ if (!pronto()) return; const t = ac.currentTime + em, o = ac.createOscillator(), g = ac.createGain();
     o.type = tipo; o.frequency.setValueAtTime(f, t); if (f2) o.frequency.exponentialRampToValueAtTime(f2, t + dur);

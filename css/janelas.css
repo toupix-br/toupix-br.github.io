@@ -1,0 +1,10 @@
+/* 29/12: janelas do menu, uma por vez (js/janelas.js). */
+/* o fundo escuro da tela inicial: cobre tudo que está atrás da janela (barra de cima e botões inclusive) e pega o clique */
+#janVeu { position:fixed; inset:0; z-index:7; background:#05030ac2; opacity:0; pointer-events:none; transition:opacity .16s cubic-bezier(.2,.8,.2,1); }
+body.janFundo #janVeu { opacity:1; pointer-events:auto; }
+body.janFundo #v7veu { opacity:0 !important; }   /* um fundo só: o véu antigo escurecia umas janelas e outras não */
+@media (prefers-reduced-motion:reduce) { #janVeu { transition:none; } }
+/* as telas de preparar sala saem da vista enquanto tem janela aberta (voltam quando ela fecha) */
+body.janAberta #oSetup, body.janAberta #pSetup { visibility:hidden; }
+/* a janela nunca encosta na borda da tela nem ganha rolagem à toa */
+body.janAberta #msMaisP { max-height:calc(100vh - 32px); max-height:calc(100dvh - 32px); }
