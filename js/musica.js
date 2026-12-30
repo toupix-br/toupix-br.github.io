@@ -114,7 +114,8 @@ var MUSICA = (() => {
   function para() { if (!E) return; const X = E, t = X.ac.currentTime; E = null; atual = null;
     X.sai.gain.cancelScheduledValues(t); X.sai.gain.setValueAtTime(X.sai.gain.value, t); X.sai.gain.linearRampToValueAtTime(0, t + .9);
     setTimeout(() => { try { if (X.solta) X.solta.stop(); X.nos.forEach(k => k.disconnect()); } catch (e) {} }, 1600); }
-  function volume(ac) { let v = MUSICA_VOL; if (mode === "ask" || mode === "check") v *= .7; if (ac.currentTime < ate) v *= .3; return v; }   // mais baixa enquanto pensa e quando toca a vitória
+  function volume(ac) { let v = MUSICA_VOL; if (typeof CFG.volMus === "number" && isFinite(CFG.volMus)) v *= Math.min(1, Math.max(0, CFG.volMus));   // 29/12: volume da música das Configurações (js/som-painel.js)
+    if (mode === "ask" || mode === "check") v *= .7; if (ac.currentTime < ate) v *= .3; return v; }   // mais baixa enquanto pensa e quando toca a vitória
   function passo() {
     const M = SOM.motor(); if (!M || M.ac.state !== "running") return;
     const { ac } = M; let quer = escolhe();

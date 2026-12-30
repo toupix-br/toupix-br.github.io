@@ -95,6 +95,11 @@
 #palco.rgArena .rgFu i { background:var(--c, #ffd257); transition:width .2s steps(4); }
 #palco.rgArena .rgFu.cheia { box-shadow:0 0 0 2px #ffd257; }
 #palco.rgArena .rgEmb { display:none; }
+/* 29/12: o bicho do jogador, pequeno, no canto do cartão dele (onde ficava o emblema): o campeão agora é gente ou deus */
+#palco.rgArena .rgBicho { position:absolute; top:3px; right:5px; width:26px; height:25px; image-rendering:auto; pointer-events:none; }
+#palco.rgArena .rgD .rgBicho { right:auto; left:5px; }
+#palco.rgArena.pcBaixa .rgBicho { width:19px; height:18px; top:1px; }
+@media (max-width:560px) { #palco.rgArena .rgBicho { width:21px; height:20px; top:2px; } }
 #palco.rgArena .rgRet { float:left; width:34px; height:34px; margin:0 7px 0 0; image-rendering:pixelated; background:#000; border:2px solid var(--c, #ffd257); }
 #palco.rgArena .rgD .rgRet { float:right; margin:0 0 0 7px; }
 #palco.rgArena .rgVs { align-self:center; padding:2px 6px; color:#ffd257; background:#120c08; border:2px solid #8a5a2b; font-size:13px; }

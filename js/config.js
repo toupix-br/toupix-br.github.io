@@ -42,7 +42,8 @@ aplicaCfg(); traduz();
 addEventListener("keydown", e => {
   const digitando = /INPUT|SELECT|TEXTAREA/.test((document.activeElement || {}).tagName || "");
   if (e.key === "Escape") { if (!$("themes").classList.contains("hide")) $("thBack").click(); else escondePaineis(); }
-  if (!digitando && (e.key === "m" || e.key === "M")) $("bSom").click();
+  // 29/12: a tecla M só liga/desliga o som na tela inicial (js/som-painel.js); antes valia em qualquer tela e deixava o jogo mudo sem aviso
+  if (!digitando && (e.key === "m" || e.key === "M") && (typeof SOM_ATALHO_OK !== "function" || SOM_ATALHO_OK())) $("bSom").click();
 });
 addEventListener("resize", resize);
 resize(); camD = titleCam(); requestAnimationFrame(frame);

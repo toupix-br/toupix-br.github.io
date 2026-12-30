@@ -1,0 +1,15 @@
+/* 29/12: enquanto a QUEDA da masmorra toca (body.mqCaindo, posto pelo masmorra-queda.js), o cartão "COMO FUNCIONA" do modos-mais.js sai do meio da tela:
+   no PC vai pro lado direito, estreito; no celular vira uma folha embaixo. Antes ele ficava em cima da queda a entrada inteira (nas 3 primeiras partidas
+   de cada aparelho). O cartão ganha a classe mqLado e continua de lado até fechar, pra não pular pro meio quando a partida começa.
+   No celular a folha fica onde vai o campo de resposta, então o masmorra-queda.js fecha o cartão quando a partida começa. */
+#mmDica.mqLado { left:auto; right:14px; top:50%; transform:translate(0, -50%); width:min(300px, 34vw); padding:12px 14px 10px; animation:none !important; }
+#mmDica.mqLado li { font-size:13px; line-height:1.3; grid-template-columns:20px 1fr; gap:6px; }
+#mmDica.mqLado ol { gap:6px; margin-bottom:8px; }
+#mmDica.mqLado h3 { font-size:11px; margin-bottom:8px; }
+#mmDica.mqLado button { font-size:11px; padding:7px 12px; }
+@media (max-width:760px), (max-height:520px) {
+  #mmDica.mqLado { left:8px; right:8px; top:auto; bottom:calc(8px + env(safe-area-inset-bottom, 0px)); transform:none; width:auto; max-height:38vh; overflow-y:auto; padding:10px 12px 8px; }
+  #mmDica.mqLado li { font-size:12px; }
+}
+/* o placar (todo mundo com 0 ponto no começo) fica escondido só durante a queda: no celular ele caía bem em cima da turma */
+body.masmorra.mqCaindo #oRank { visibility:hidden; }

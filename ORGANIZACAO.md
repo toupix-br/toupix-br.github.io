@@ -584,3 +584,15 @@ Tudo em arquivo novo, cada um com um interruptor no topo. Nenhuma regra nova no 
 Mudou na noite do dia 28 (arquivos meus que já estavam na lista): `js/ragnarok.js` (double KO: `RAGNA_DKO_LIGADO`), `js/ragnarok-arena.js` (cena do double KO, bicho de perfil: `RAGNA_PERFIL_LIGADO`, `RAGNA_PERFIL_DE`, 8 bichos), `js/ragnarok-som.js` (som do double KO), `js/gr-porta.js` (guarda os desenhos de antes do chibi), `js/inicio-vivo.js` (bicho pula ao toque: `INICIO_PULO`; título com o mouse: `INICIO_MOUSE`), `js/celular-geral.js` (caixinha "Gráficos leves": `GRAFICOS_LEVES`, liga `window.TOUPIX_LEVE`), `js/cavada-golpe.js` (guardião da camada: `GUARDIAO_LIGADO`), `js/palco.js` e `js/gr-tela.js` (aura animada).
 
 Ao juntar no jogo (29/12): ícone próprio pros quatro modos no saguão (`ICO`, no `modos-mais.js`); os ajustes dos modos novos e o "Celular × PC" ficam junto dos outros ajustes (fim do `css/palco.css`); o nome do jogo desceu um pouco no celular em pé (fim do `css/celular-geral.css`); e o `js/palco.js` tira `< > "` do que vem do aparelho do líder antes de desenhar (`semTag`).
+
+## 29/12 (pacote do Mateus em cima do #282)
+| Arquivo | O que é |
+|---|---|
+| `js/ragnarok-lutadores.js` | Os 12 lutadores desenhados do Ragnarok, no lugar do bicho vestido. Interruptor: `RAGNA_LUTADORES` (ou `?lutadores=0`). Vem antes do `ragnarok-arena.js`. |
+| `js/som-painel.js` + `css/som-painel.css` | Selo de som desligado, volumes e TESTAR SOM nas Configurações; a tecla M só vale na tela inicial. Interruptores: `SOM_PAINEL`, `ATALHO_M_SO_NA_TELA_INICIAL`. |
+| `js/sala-lugares.js` + `css/sala-lugares.css` | Tela da sala: vagas, contador, MÁX. (`game/cfg/max`) e SORTEAR modo. Interruptores: `SALA_LUGARES`, `SALA_ROLETA`. |
+| `js/janelas.js` + `css/janelas.css` | Janelas do menu uma por vez. Vem **antes** do `v8-tela-inicial.js`. Interruptor: `JANELAS_LIGADO`. |
+| `js/placar-noite.js` + `css/placar-noite.css` | Placar da noite da sala (`game/cfg/noite`, só o líder escreve). Interruptor: `PLACAR_NOITE`. |
+| `js/fim-extras.js` + `css/fim-extras.css` | Tela final das salas: cartaz em PNG e XP só no aparelho (`localStorage` `tpXP`). Interruptores: `CARTAZ_GERAL`, `XP_LIGADO`. |
+| `js/dev-menu.js` + `css/dev-menu.css` | Central de teste, só com `?devMenu=1`. Interruptor: `DEV_MENU_LIGADO`. |
+| `css/queda-regras.css` | Tira o cartão COMO FUNCIONA de cima da queda da Masmorra. |

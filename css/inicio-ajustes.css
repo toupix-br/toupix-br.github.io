@@ -15,9 +15,15 @@ body.palco #titleBtns::before, body.party #titleBtns::before { display:none; }
 /* ================= 28/12, 2ª parte (pedido do Mateus): ACABAMENTO DA TELA INICIAL =================
    Só CSS (e o js/inicio-vivo.js pro tique da contagem). Não muda texto, ordem nem o que cada botão faz. Tudo aqui some se a linha deste arquivo sair do index.html. */
 
-/* o selo NOVO encaixado na quina do "+ MAIS MODOS" (ficava solto pra fora do botão) */
-#msLinha .msMaisB small.msSelo { right:-3px; top:-3px; z-index:1; box-shadow:0 2px 0 #000a; }
-#msMaisP .msSelo { right:-3px; top:-3px; }
+/* o selo NOVO: 29/12, POR DENTRO do canto de cima do botão (na quina ele ficava montado em cima da borda dourada).
+   O botão reserva o lugar do selo: o texto nunca passa por baixo dele. */
+.msSelo { font-size:7px; line-height:1; padding:2px 4px 1px; border-width:1px; }
+#msLinha .msMaisB small.msSelo { right:2px; top:2px; z-index:1; box-shadow:none; }
+#msMaisP .msModo .msSelo { right:5px; top:5px; }
+#msMaisP .msModo:has(> .msSelo) { padding-right:50px; }
+/* MAIS MODOS: os três ícones na mesma caixa de 36 e em escala inteira (o de 12 pontos era esticado pra 32, com ponto torto; o da Masmorra tem 16) */
+#msMaisP .msModo canvas { width:36px; height:36px; }
+#msMaisP .msModo canvas[width="16"] { width:32px; height:32px; margin:2px; }
 
 /* NAJA PARTY: o verde neon vira esmeralda; o MAIS MODOS ganha o mesmo peso. Os dois com o chanfro de pixel (luz em cima, sombra embaixo) */
 #msLinha .msNaja { border-color:#3fa878; background:#12261f; box-shadow:inset 0 2px 0 #ffffff1f, inset 0 -3px 0 #00000066, 3px 3px 0 #000a; }
@@ -30,6 +36,13 @@ body.palco #titleBtns::before, body.party #titleBtns::before { display:none; }
 #msAtalhos .msMini { font-size:10px; letter-spacing:1px; padding:7px 8px; min-height:40px; border-width:2px; background:#1c130ef5; justify-content:center; box-shadow:inset 0 2px 0 #ffffff14, inset 0 -2px 0 #0005, 0 3px 0 #000a; }
 #msAtalhos .msMini canvas { width:22px; height:22px; }
 @media (max-width:720px) { #msAtalhos .msMini { font-size:9px; padding:6px 4px; } #msAtalhos .msMini canvas { width:20px; height:20px; } }
+/* 29/12: os três numa linha só, na mesma altura. GUARDA-ROUPA quebrava em "GUARDA-" / "ROUPA" (a letra do jogo é mais larga do que eu tinha medido).
+   Nenhum rótulo quebra; a largura acompanha o texto (o mais comprido ganha mais lugar) e a letra encolhe um ponto em tela muito estreita.
+   (No celular a Coleção já não aparece aqui, por regra do css/celular.css: ficam dois botões, que cabem folgados numa linha.) */
+#titleBtns > #msAtalhos > .msMini { flex:1 1 auto; white-space:nowrap; letter-spacing:.5px; gap:5px; padding-left:6px; padding-right:6px; }
+#titleBtns > #msAtalhos > .msMini canvas { flex:none; }
+#titleBtns > #msAtalhos > .msMini > * { white-space:nowrap; }
+@media (max-width:340px) { #titleBtns > #msAtalhos { gap:6px; } #titleBtns > #msAtalhos > .msMini { font-size:8px; letter-spacing:0; padding-left:3px; padding-right:3px; } }
 
 /* botão do evento (Natal, Virada, feriados): os dois ícones no MESMO molde (um vinha numa caixa e o outro solto) */
 .bEvento i { display:grid; place-items:center; flex:none; width:30px; height:30px; font-size:17px; background:#0000004d; border:2px solid #ffffff59; box-shadow:inset 0 -2px 0 #00000055; }

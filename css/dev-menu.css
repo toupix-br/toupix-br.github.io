@@ -1,0 +1,13 @@
+/* 29/12: a central de teste (js/dev-menu.js). Só aparece com ?devMenu=1. Fica por cima de tudo, no canto de baixo à esquerda, e recolhe num toque. */
+#devMenu { position:fixed; left:8px; bottom:calc(8px + env(safe-area-inset-bottom, 0px)); z-index:100000; width:min(250px, calc(100vw - 16px)); max-height:calc(100vh - 16px); overflow-y:auto;
+  background:#120c08f2; border:2px solid var(--amber, #f2a93b); box-shadow:4px 4px 0 #000a; color:#f5e9d6; font-family:var(--ui, system-ui, sans-serif); font-size:13px; line-height:1.3; }
+#devMenu:not([open]) { width:auto; }
+#devMenu summary { cursor:pointer; padding:8px 10px; font-family:var(--display, monospace); font-size:11px; letter-spacing:2px; color:var(--amber, #f2a93b); user-select:none; list-style-position:inside; }
+#devMenu .dvB { padding:6px 10px 8px; border-top:1px solid #3a2a1e; display:flex; flex-wrap:wrap; gap:5px; align-items:center; }
+#devMenu h4 { flex:1 0 100%; margin:0; font-family:var(--display, monospace); font-size:9px; letter-spacing:2px; font-weight:400; color:#b89a78; }
+#devMenu .dvBt { font-family:var(--display, monospace); font-size:9px; letter-spacing:1px; line-height:1.4; padding:7px 8px; min-height:32px; background:#2a1c12; color:#f5e9d6; border:2px solid #8a5a2b; cursor:pointer; text-decoration:none; display:inline-flex; align-items:center; }
+#devMenu .dvBt:hover, #devMenu .dvBt:focus-visible { border-color:var(--amber, #f2a93b); outline:none; }
+#devMenu .dvSel { font:13px var(--ui, system-ui, sans-serif); padding:5px 6px; min-height:32px; background:#2a1c12; color:#f5e9d6; border:2px solid #8a5a2b; max-width:100%; }
+#devMenu .dvS { flex:1 0 100%; margin:0; font-size:12px; color:#cfe8c5; min-height:0; overflow-wrap:anywhere; }
+#devMenu .dvS:empty { display:none; }
+#devMenu .dvS.dvRuim { color:#ffb1a1; }
