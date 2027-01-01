@@ -15,7 +15,7 @@ var GR_TELA = (() => {
   const TESTE = /[?&]wardrobeDebug=1/.test(location.search);
   const CAT = (typeof GR_CATALOGO !== "undefined" && GR_CATALOGO) || {}, CH = (typeof GR_CHEFOES !== "undefined" && GR_CHEFOES) || null, PRE = CH ? CH.PRE : "chefao_";
   const TX = {
-    pt: { titulo: "GUARDA-ROUPA", volta: "Voltar", todos: "Todos", meus: "Meus", faltam: "Faltam", fav: "★ Favoritos", animais: "Animais", galera: "Galera", chefoes: "Chefões ★",
+    pt: { titulo: "GUARDA-ROUPA", volta: "Voltar", todos: "Todos", meus: "Meus", faltam: "Faltam", fav: "★ Favoritos", animais: "Animais", chefoes: "Chefões ★",
       ordPad: "Ordem: padrão", ordPreco: "Ordem: preço", ordRar: "Ordem: raridade",
       comum: "COMUM", raro: "RARO", epico: "ÉPICO", lendario: "LENDÁRIO", chefao: "CHEFÃO · MÍTICO", trofeu: "TROFÉU DE CHEFÃO", gratis: "DE GRAÇA",
       novo: "NOVO", derrotado: "DERROTADO!", especial: "EDIÇÃO ESPECIAL",
@@ -26,7 +26,7 @@ var GR_TELA = (() => {
       avisoChefao: "O chefão usa o visual dele: chapéu, rosto, extra e roupa não aparecem nele. O mascote aparece.",
       descChefao: "Chefão da Masmorra jogável.", descDesc: "Você já venceu: {p}% de desconto de honra.", descTrof: "Só cai na Masmorra, de quem vence este chefão.", descAura: "Aura: fica no lugar do mascote. Aqui e nos modos de palco ela se mexe; no resto do jogo ela aparece parada em volta do bicho.",
       teste: "MODO DE TESTE · tudo liberado, moedas de mentira, nada é salvo", favOn: "Tirar dos favoritos", favOff: "Pôr nos favoritos", nada: "Nada aqui com esse filtro." },
-    en: { titulo: "WARDROBE", volta: "Back", todos: "All", meus: "Mine", faltam: "Missing", fav: "★ Favorites", animais: "Animals", galera: "Crew", chefoes: "Bosses ★",
+    en: { titulo: "WARDROBE", volta: "Back", todos: "All", meus: "Mine", faltam: "Missing", fav: "★ Favorites", animais: "Animals", chefoes: "Bosses ★",
       ordPad: "Order: default", ordPreco: "Order: price", ordRar: "Order: rarity",
       comum: "COMMON", raro: "RARE", epico: "EPIC", lendario: "LEGENDARY", chefao: "BOSS · MYTHIC", trofeu: "BOSS TROPHY", gratis: "FREE",
       novo: "NEW", derrotado: "DEFEATED!", especial: "SPECIAL EDITION",
@@ -85,7 +85,6 @@ var GR_TELA = (() => {
   const mini = (k, id) => { const uso = { ...prev, [k]: id };
     try {
       if (/^naja/.test(k)) { const c = document.createElement("canvas"); sPaint(c, V6.najaVestida(V6.naja0(), uso), 2); return c; }
-      if (k === "bicho" && window.GALERA_RETRATO && GALERA_RETRATO.tem(id)) return GALERA_RETRATO.pinta(id, 3);
       if (k === "mascote" && V6.TROF[id] && !V6.TROF[id].aura) return V6.trofeuSo(id, 3) || V6.bicho(undefined, 4, uso);
       if (k === "bicho") return V6.bicho(undefined, 4, { bicho: id, chapeu: ehChefao(id) ? "capacete" : prev.chapeu, rosto: "semRosto", extra: "semExtra", roupa: "semRoupa", mascote: "semMascote" });
       return V6.bicho(undefined, 4, uso);
@@ -99,7 +98,7 @@ var GR_TELA = (() => {
 
   /* ---------- a grade ---------- */
   function itens() { const k = grupo(); let L = listaDe(k).map(([id, preco, chefe], i) => ({ id, preco, chefe, i, r: raridade(id, preco, chefe) }));
-    if (k === "bicho" && sub !== "todos") L = L.filter(o => sub === "chefoes" ? ehChefao(o.id) : sub === "galera" ? /^g[A-Z]/.test(o.id) : !ehChefao(o.id) && !/^g[A-Z]/.test(o.id));
+    if (k === "bicho" && sub !== "todos") L = L.filter(o => sub === "chefoes" ? ehChefao(o.id) : !ehChefao(o.id));
     if (filtro === "meus") L = L.filter(o => meu(o.id)); else if (filtro === "faltam") L = L.filter(o => !meu(o.id)); else if (filtro === "fav") L = L.filter(o => fav.includes(o.id));
     if (ordem === "preco") L.sort((a, b) => a.preco - b.preco || a.i - b.i); else if (ordem === "rar") L.sort((a, b) => PESO[b.r] - PESO[a.r] || b.preco - a.preco || a.i - b.i);
     return L; }
@@ -117,7 +116,7 @@ var GR_TELA = (() => {
     box.scrollTop = rola;
     const av = el("grAviso"), mostra = ehChefao(prev.bicho) && ["chapeu", "rosto", "extra", "roupa"].includes(k); av.classList.toggle("hide", !mostra); if (mostra) av.textContent = t("avisoChefao"); }
   function pintaAbas() { const N = L10("v6Tabs"); el("grAbas").innerHTML = V6.GRUPOS.map((g, i) => `<button type="button" data-aba="${i}" class="${i === aba ? "on" : ""}">${N[i] || g[0]}</button>`).join("");
-    const F = [["todos", t("todos")], ["meus", t("meus")], ["faltam", t("faltam")], ["fav", t("fav")]], S2 = [["todos", t("todos")], ["animais", t("animais")], ["galera", t("galera")], ["chefoes", t("chefoes")]];
+    const F = [["todos", t("todos")], ["meus", t("meus")], ["faltam", t("faltam")], ["fav", t("fav")]], S2 = [["todos", t("todos")], ["animais", t("animais")], ["chefoes", t("chefoes")]];
     el("grFiltros").innerHTML = (grupo() === "bicho" ? `<div class="grSub">${S2.map(([k, n]) => `<button type="button" data-sub="${k}" class="${k === sub ? "on" : ""}">${n}</button>`).join("")}</div>` : "")
       + `<div class="grFil">${F.map(([k, n]) => `<button type="button" data-fil="${k}" class="${k === filtro ? "on" : ""}">${n}</button>`).join("")}<button type="button" data-ord="1" class="grOrd">${t(ordem === "pad" ? "ordPad" : ordem === "preco" ? "ordPreco" : "ordRar")}</button></div>`; }
   function pintaFicha() { const k = grupo(), id = sel || emUso(k), it = listaDe(k).find(x => x[0] === id) || [id, 0], r = raridade(it[0], it[1], it[2]), meuE = meu(id), usando = emUso(k) === id;
