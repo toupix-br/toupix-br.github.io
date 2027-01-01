@@ -15,9 +15,9 @@ var BICHOS_NOVOS_LIGADO = true;
     const OLHO = "#1f1715", BRILHO = "#ffffff", BOCA = "#3a2018", ROSA = ["#f29aa6", "#ffc2c9", "#d97786"];
     const FORMA = [[0, -1], [1, -1], [2, -1], [0, 0], [1, 0], [2, 0], [0, 1], [1, 1], [2, 1], [0, 2], [1, 2], [2, 2]], ARCO = [[0, 1], [1, 1], [2, 1]];
     const pinta = (s, x, y, pts, cor) => fP(s, pts.map(([a, b]) => [x + a, y + b]), cor);
-    const olho = (s, x, y, pose, cor = OLHO) => { if (pose === "blink") return pinta(s, x, y, ARCO, cor); pinta(s, x, y, FORMA, cor); sSet(s, x, y - 1, BRILHO); };
-    const olhoAceso = (s, x, y, pose) => { if (pose === "blink") return pinta(s, x, y, ARCO, "#f6e27a"); pinta(s, x, y, FORMA, "#f6e27a"); fP(s, [[x + 1, y], [x + 1, y + 1]], "#241a30"); sSet(s, x, y - 1, BRILHO); };   // olho amarelo que aparece no pelo escuro (morcego)
-    const sorriso = (s, y = 29, cor = BOCA) => fP(s, [[C - 2, y + 1], [C - 1, y + 1], [C, y + 1], [C + 1, y], [C + 2, y - 1]], cor);
+    const olho = (s, x, y, pose, cor = OLHO) => { if (s.hd) return HD8.mudo(s, ["O", x, y, pose, cor], () => olho(s, x, y, pose, cor)); if (pose === "blink") return pinta(s, x, y, ARCO, cor); pinta(s, x, y, FORMA, cor); sSet(s, x, y - 1, BRILHO); };
+    const olhoAceso = (s, x, y, pose) => { if (s.hd) return HD8.mudo(s, ["O", x, y, pose, "#f6e27a", 2], () => olhoAceso(s, x, y, pose)); if (pose === "blink") return pinta(s, x, y, ARCO, "#f6e27a"); pinta(s, x, y, FORMA, "#f6e27a"); fP(s, [[x + 1, y], [x + 1, y + 1]], "#241a30"); sSet(s, x, y - 1, BRILHO); };   // olho amarelo que aparece no pelo escuro (morcego)
+    const sorriso = (s, y = 29, cor = BOCA) => s.hd ? HD8.mudo(s, ["B", y, cor], () => sorriso(s, y, cor)) : fP(s, [[C - 2, y + 1], [C - 1, y + 1], [C, y + 1], [C + 1, y], [C + 2, y - 1]], cor);
     /* o molde (a mesma conta do chibi() do bichos-chibi.js): pés, corpo e barriga (a roupa pinta aqui), braços, cabeção, cara, olhos, boca */
     function molde(s, pose, o) {
       const F = o.F, N = o.N || F, cab = o.cab || {}, rx = cab.rx || 14, ry = cab.ry || 12, cy = cab.cy || 22.5, bw = o.bw || 9.5, and = pose === "dig";

@@ -93,7 +93,7 @@ var GR_TELA = (() => {
   const miniDe = (k, id) => { const resto = k === "bicho" ? (ehChefao(id) ? "" : prev.chapeu) : JSON.stringify({ ...prev, [k]: 0 }), ch = k + "|" + id + "|" + resto + "|" + CFG.lang; let c = guardaMini.get(ch);
     if (!c) { if (guardaMini.size > 500) guardaMini.clear(); c = mini(k, id); guardaMini.set(ch, c); } return c; };
   const fila = []; let filaQ = 0;                                                     // os chefões são encolhidos um por vez, só quando o cartão aparece na tela
-  const anda = () => { filaQ = 0; const f = fila.shift(); if (!f) return; try { if (f.c.isConnected) { const m = miniDe("bicho", f.id); f.c.width = m.width; f.c.height = m.height; f.c.getContext("2d").drawImage(m, 0, 0); f.c.classList.remove("grEspera"); } } catch (e) {} if (fila.length) filaQ = setTimeout(anda, 16); };
+  const anda = () => { filaQ = 0; const f = fila.shift(); if (!f) return; try { if (f.c.isConnected) { let m = miniDe("bicho", f.id); m = m.hd || m; f.c.width = m.width; f.c.height = m.height; f.c.getContext("2d").drawImage(m, 0, 0); f.c.classList.remove("grEspera"); } } catch (e) {} if (fila.length) filaQ = setTimeout(anda, 16); };
   const olheiro = "IntersectionObserver" in window ? new IntersectionObserver(es => { es.forEach(e => { if (e.isIntersecting) { olheiro.unobserve(e.target); fila.push({ c: e.target, id: e.target.dataset.id }); if (!filaQ) filaQ = setTimeout(anda, 16); } }); }, { root: el("grGrade"), rootMargin: "120px" }) : null;
 
   /* ---------- a grade ---------- */
@@ -192,7 +192,7 @@ var GR_TELA = (() => {
     fundoC = c; fundoK = fundo + "|" + w + "x" + h; }
   function mede() { const b = cena.parentElement.getBoundingClientRect(), dpr = Math.min(window.devicePixelRatio || 1, 2); W = Math.max(120, Math.round(b.width * dpr)); H = Math.max(100, Math.round(b.height * dpr)); if (cena.width !== W || cena.height !== H) { cena.width = W; cena.height = H; }
     U = Math.max(2, Math.round(Math.min(W / 150, H / 110))); const k = fundo + "|" + Math.ceil(W / U) + "x" + Math.ceil(H / U); if (k !== fundoK) fazFundo(); }
-  const sprite = (p, uso, k) => { const ch = JSON.stringify(uso) + "|" + k; if (ch !== sprK) { sprK = ch; spr = {}; } if (!spr[p]) { try { spr[p] = V6.bicho(p === "idle" ? undefined : p, 2 * k, uso); } catch (e) { spr[p] = document.createElement("canvas"); } } return spr[p]; };
+  const sprite = (p, uso, k) => { if (window.BICHOS_HD && !gc.hdOk) { gc.hdOk = 1; HD8.tela(gc); } const ch = JSON.stringify(uso) + "|" + k; if (ch !== sprK) { sprK = ch; spr = {}; } if (!spr[p]) { try { spr[p] = V6.bicho(p === "idle" ? undefined : p, 2 * k, uso); } catch (e) { spr[p] = document.createElement("canvas"); } } return spr[p]; };
   const solta = (n, f) => { if (calmo()) return; for (let i = 0; i < n; i++) parts.push(f(i)); if (parts.length > 220) parts.splice(0, parts.length - 220); };
   function reage(tipo, r, soPrevia) { const peso = PESO[r] || 0, agora = performance.now(); anim = { tipo, t0: agora, ms: tipo === "troca" ? 420 : 300 }; if (calmo()) return;
     const cx = W / 2, cy = H * .62;

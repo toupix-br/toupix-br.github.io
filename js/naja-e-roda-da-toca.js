@@ -1,6 +1,6 @@
 /* ================= A NAJA (preto e amarelo, de lado, olhando pra direita) ================= */
 function Spr(w, hh){ return { w, h:hh, p:new Array(w*hh).fill(null) }; }
-function sSet(s, x, y, c){ x = Math.round(x); y = Math.round(y); if (x >= 0 && y >= 0 && x < s.w && y < s.h) s.p[y*s.w + x] = c; }
+function sSet(s, x, y, c){ if (s.hd) s.hd.push(["S", x, y, c]); x = Math.round(x); y = Math.round(y); if (x >= 0 && y >= 0 && x < s.w && y < s.h) s.p[y*s.w + x] = c; }
 function sGet(s, x, y){ return (x < 0 || y < 0 || x >= s.w || y >= s.h) ? null : s.p[y*s.w + x]; }
 function sEll(s, cx, cy, rx, ry, pal){ for (let y = 0; y < s.h; y++) for (let x = 0; x < s.w; x++) { const dx = (x + .5 - cx)/rx, dy = (y + .5 - cy)/ry;
   if (dx*dx + dy*dy > 1) continue; const t = dx*.6 + dy*.8; sSet(s, x, y, t < -.42 ? pal[1] : t > .42 ? pal[2] : pal[0]); } }
