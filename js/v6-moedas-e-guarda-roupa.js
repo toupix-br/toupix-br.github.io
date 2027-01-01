@@ -221,20 +221,19 @@ var V6 = (() => {
      Cada bicho devolve os ENCAIXES: onde vão chapéu, olhos, nariz, boca, pescoço, peito e costas. Roupa pinta só as células marcadas como tronco. */
   const FW = 52, FH = 50, FCONT = "#1a1412";
   const fNovo = () => { const s = Spr(FW, FH); s.t = new Uint8Array(FW * FH); s.sh = new Uint8Array(FW * FH); return s; };
-  const comHD = (s, op, f) => s.hd ? HD8.mudo(s, op, f) : f();   // 01/01: anota a forma pro desenho em HD (js/bichos-hd.js); sem ele, só pinta
   const fPoe = (s, x, y, pal, k, tag) => { x = Math.round(x); y = Math.round(y); if (x < 0 || y < 0 || x >= FW || y >= FH) return; const i = y * FW + x; s.p[i] = pal[k]; s.sh[i] = k; if (tag !== undefined) s.t[i] = tag; };
   const fTom = (dx, dy) => { const t = dx * .6 + dy * .8; return t < -.4 ? 1 : t > .42 ? 2 : 0; };
-  function fE(s, cx, cy, rx, ry, pal, tag, corta){ if (s.hd) s.hd.push(["E", cx, cy, rx, ry, pal, tag, corta]); for (let y = Math.floor(cy - ry); y <= Math.ceil(cy + ry); y++) for (let x = Math.floor(cx - rx); x <= Math.ceil(cx + rx); x++) {
+  function fE(s, cx, cy, rx, ry, pal, tag, corta){ for (let y = Math.floor(cy - ry); y <= Math.ceil(cy + ry); y++) for (let x = Math.floor(cx - rx); x <= Math.ceil(cx + rx); x++) {
     const dx = (x + .5 - cx) / rx, dy = (y + .5 - cy) / ry; if (dx * dx + dy * dy > 1 || (corta && !corta(x, y))) continue; fPoe(s, x, y, pal, fTom(dx, dy), tag); } }
-  function fR(s, x0, y0, x1, y1, r, pal, tag){ if (s.hd) s.hd.push(["R", x0, y0, x1, y1, r, pal, tag]); const w = x1 - x0 || 1, h = y1 - y0 || 1; for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) {
+  function fR(s, x0, y0, x1, y1, r, pal, tag){ const w = x1 - x0 || 1, h = y1 - y0 || 1; for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) {
     const ax = Math.min(x - x0, x1 - x), ay = Math.min(y - y0, y1 - y); if (ax < r && ay < r && (r - ax - .5) ** 2 + (r - ay - .5) ** 2 > r * r) continue;
     fPoe(s, x, y, pal, fTom(((x - x0) / w - .5) * 1.7, ((y - y0) / h - .5) * 1.7), tag); } }
   const fP = (s, pts, cor) => pts.forEach(([x, y]) => sSet(s, x, y, cor));
-  function fTri(s, a, b, c, pal, tag){ if (s.hd) s.hd.push(["T", a, b, c, pal, tag]); const mnx = Math.min(a[0], b[0], c[0]), mxx = Math.max(a[0], b[0], c[0]), mny = Math.min(a[1], b[1], c[1]), mxy = Math.max(a[1], b[1], c[1]);
+  function fTri(s, a, b, c, pal, tag){ const mnx = Math.min(a[0], b[0], c[0]), mxx = Math.max(a[0], b[0], c[0]), mny = Math.min(a[1], b[1], c[1]), mxy = Math.max(a[1], b[1], c[1]);
     const ar = (p, q, r) => (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0]), A = ar(a, b, c) || 1;
     for (let y = mny; y <= mxy; y++) for (let x = mnx; x <= mxx; x++) { const p = [x, y], w0 = ar(b, c, p) / A, w1 = ar(c, a, p) / A, w2 = ar(a, b, p) / A; if (w0 < -.02 || w1 < -.02 || w2 < -.02) continue;
       fPoe(s, x, y, pal, fTom(((x - mnx) / (mxx - mnx || 1) - .5) * 1.6, ((y - mny) / (mxy - mny || 1) - .5) * 1.6), tag); } }
-  function fCurva(s, P, r0, r1, pal, tag){ comHD(s, ["C", P, r0, r1, pal, tag], () => { for (let t = 0; t <= 1.001; t += .02) { const [x, y] = bez(...P, t), r = r0 + (r1 - r0) * t; fE(s, x, y, r, r, pal, tag); } }); }
+  function fCurva(s, P, r0, r1, pal, tag){ for (let t = 0; t <= 1.001; t += .02) { const [x, y] = bez(...P, t), r = r0 + (r1 - r0) * t; fE(s, x, y, r, r, pal, tag); } }
   // olho com pupila e brilho; fechado vira um risquinho
   function fOlho(s, x, y, pose, pupila = "#16110f"){ if (pose === "blink") return fP(s, [[x - 1, y + 1], [x, y + 1], [x + 1, y + 1], [x + 2, y + 1]], pupila);
     fP(s, [[x, y], [x + 1, y], [x, y + 1], [x + 1, y + 1], [x, y + 2], [x + 1, y + 2]], pupila); sSet(s, x, y, "#ffffff"); }
@@ -354,7 +353,7 @@ var V6 = (() => {
     havaiana:(u, v, x, y) => (x * 7 + y * 13) % 17 < 2 ? T8.branco : (x * 5 + y * 3) % 19 < 2 ? T8.amar : T8.verm,
     couro:(u, v) => Math.abs(u - .5) < .05 ? T8.aco : v < .14 ? T8.preto : T8.couro
   };
-  function fRoupa(s, f){ if (s.hd) s.hd.push(["V", f]); let x0 = 99, x1 = -1, y0 = 99, y1 = -1; for (let i = 0; i < s.t.length; i++) if (s.t[i]) { const x = i % FW, y = (i / FW) | 0; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+  function fRoupa(s, f){ let x0 = 99, x1 = -1, y0 = 99, y1 = -1; for (let i = 0; i < s.t.length; i++) if (s.t[i]) { const x = i % FW, y = (i / FW) | 0; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
     if (x1 < 0) return; for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) { const i = y * FW + x; if (!s.t[i]) continue; const pal = f((x - x0) / (x1 - x0 || 1), (y - y0) / (y1 - y0 || 1), x, y); if (pal) s.p[i] = pal[s.t[i] === 2 ? 2 : s.sh[i]]; } }
   /* ---- acessórios: usam os encaixes do bicho ---- */
   const cheioF = (s, x, y) => !!sGet(s, x, y);
@@ -458,7 +457,7 @@ var V6 = (() => {
     fE(s, px + .5, py + .5, 2.8, 2.6, ["#ff5fa2", "#ffc2dc", "#c23a78"]);
     fR(s, hx + 12, hy + 6, hx + 17, hy + 11, 1, ["#3a2a1a", "#5a4630", "#1f150c"]); fR(s, hx + 13, hy + 7, hx + 16, hy + 10, 0, [MCOL.L, MCOL.L, MCOL.L]); fP(s, [[hx + 13, hy + 7], [hx + 14, hy + 7], [hx + 13, hy + 8]], "#ffffff"); }
   // capacete de mina desenhado direto na resolução fina (cúpula redonda, aba e lanterna)
-  function fCapacete(s, pal, hx, hy, meio){ if (s.hd) return HD8.mudo(s, ["K", pal, hx, hy, meio], () => fCapacete(s, pal, hx, hy, meio));
+  function fCapacete(s, pal, hx, hy, meio){
     if (meio) {                                                            // 23/12: lanterna no meio, tudo simétrico em volta de hx + 15 (o centro da cabeça)
       fE(s, hx + 15, hy + 10, 11, 9.6, [pal.a, pal.b, pal.d], undefined, (x, y) => y <= hy + 9);
       for (let x = hx + 5; x <= hx + 24; x++) if (sGet(s, x, hy + 9)) sSet(s, x, hy + 9, pal.d);
@@ -470,7 +469,7 @@ var V6 = (() => {
     fR(s, hx + 2, hy + 10, hx + 28, hy + 11, 1, [pal.d, pal.a, pal.d]);
     fR(s, hx + 24, hy + 5, hx + 28, hy + 9, 1, ["#3a2a1a", "#5a4630", "#1f150c"]); fP(s, [[hx + 25, hy + 6], [hx + 26, hy + 6], [hx + 27, hy + 6], [hx + 25, hy + 7], [hx + 26, hy + 7], [hx + 27, hy + 7], [hx + 25, hy + 8], [hx + 26, hy + 8], [hx + 27, hy + 8]], pal.L); sSet(s, hx + 25, hy + 6, "#ffffff"); }
   const clareia = c => { const n = parseInt(c.slice(1), 16), f = v => Math.min(255, Math.round(v + (255 - v) * .35)); return "#" + [n >> 16, (n >> 8) & 255, n & 255].map(v => f(v).toString(16).padStart(2, "0")).join(""); };
-  const trofeu = (s, a, id, parte) => { const T = TROF[id]; if (T && T[parte]) { if (s.hd) HD8.difere(s, () => T[parte](s, a)); else T[parte](s, a); } };
+  const trofeu = (s, a, id, parte) => { const T = TROF[id]; if (T && T[parte]) T[parte](s, a); };
   // o item sozinho, sem o bicho (o prêmio caindo na Masmorra). Roupa aparece num tronco. Devolve só o pedaço pintado, com k pontos por quadradinho
   function trofeuSo(id, k){
     const T = TROF[id], s = fNovo(); if (!T) return null;
@@ -481,7 +480,7 @@ var V6 = (() => {
     s.p.forEach((cor, i) => { if (cor) { g.fillStyle = cor; g.fillRect((i % FW - x0) * k, (((i / FW) | 0) - y0) * k, k, k); } }); return c;
   }
   function fino8(b, tipo, k, uso){
-    const s = fNovo(); if (window.BICHOS_HD) s.hd = []; const ch = emUso("chapeu", uso), ro = emUso("roupa", uso), ex = emUso("extra", uso), fa = emUso("rosto", uso);
+    const s = fNovo(), ch = emUso("chapeu", uso), ro = emUso("roupa", uso), ex = emUso("extra", uso), fa = emUso("rosto", uso);
     const vest = { ch, fa, trof:!!(TROF[ch] || TROF[fa]) }, medida = FINO[b.fino](fNovo(), tipo, undefined, vest);                           // primeiro só pra saber os encaixes (os de trás vêm antes do corpo)
     [ch, ex].forEach(id => trofeu(s, medida, id, "tras"));
     if (ATRAS8[ex]) ATRAS8[ex](s, medida);
@@ -490,20 +489,19 @@ var V6 = (() => {
     if (EXTRA8[ex]) EXTRA8[ex](s, a);
     [ro, ex].forEach(id => trofeu(s, a, id, "frente"));
     const pal = { ...MCOL, ...COR, ...(CASCO[ch] || {}) };
-    const [hx, hy] = a.chapeu, meio = a.frente && (window.BICHOS_HD || LUZ_MEIO.includes(b.fino));   // a toupeira antiga (sala secreta) é de lado: a lanterna dela continua na frente
+    const [hx, hy] = a.chapeu, meio = a.frente && LUZ_MEIO.includes(b.fino);   // a toupeira antiga (sala secreta) é de lado: a lanterna dela continua na frente
     if (a.chapeuK === 1) (CHAPEU[ch] || MOLE.slice(0, 6)).forEach((lin, y) => { for (let x = 0; x < 16; x++) if (pal[lin[x]]) sSet(s, hx + x, hy + y, lin[x] === "0" ? FCONT : pal[lin[x]]); });   // cabeça pequena: chapéu pequeno
     else if (ch === "noel") fGorro(s, hx, hy); else if (ch === "anonovo") fFesta(s, hx, hy, b.fino === "coelho"); else if (TROF[ch]) trofeu(s, a, ch, "frente");
     else if (CHAPEU[ch]) fChapeu(s, CHAPEU[ch], pal, hx, hy); else if (a.semCapacete && ch === "capacete") { /* a galera mostra o cabelo no lugar do capacete padrão */ } else fCapacete(s, pal, hx, hy, meio);
     if (a.sobre) a.sobre();
     if (ROSTO8[fa]) ROSTO8[fa](s, a); else trofeu(s, a, fa, "frente");
-    comHD(s, ["L"], () => sOutline(s, FCONT));
+    sOutline(s, FCONT);
     if (a.depois) a.depois();
     a.pose = tipo; trofeu(s, a, emUso("mascote", uso), "frente");        // 24/12: o mascote já vem com o contorno dele
     // pinta com o tamanho pedido (k pode ser quebrado, tipo 2,5: as bordas de cada pixel são arredondadas pra ficar nítido)
     const c = document.createElement("canvas"); c.width = Math.round(FW * k); c.height = Math.round(FH * k); const g2 = c.getContext("2d");
     s.p.forEach((cor, i) => { if (!cor) return; const x = i % FW, y = (i / FW) | 0, x0 = Math.round(x * k), y0 = Math.round(y * k); g2.fillStyle = cor; g2.fillRect(x0, y0, Math.max(1, Math.round((x + 1) * k) - x0), Math.max(1, Math.round((y + 1) * k) - y0)); });
     c.v8 = { lamp:a.chapeuK === 1 ? [hx + 13, hy + 4] : ch === "noel" || ch === "anonovo" ? [hx + 14.5, hy + 8.5] : TROF[ch] ? [hx + TROF[ch].luz[0], hy + TROF[ch].luz[1]] : (meio || (a.semCapacete && ch === "capacete")) && !CHAPEU[ch] ? [hx + 14.5, hy + 5.5] : [hx + 26, hy + 7], w:FW, h:FH, k };
-    if (s.hd) c.hd = b.chefao ? HD8.chefe(b.chefao, tipo) : HD8.pinta(s, { bicho:b.fino, pal:PAL8[(MERG[b.fino] || {}).p] });
     return c;
   }
   /* ---------- v9: a toupeira e os 5 bichos antigos em resolução dobrada (cada um com a silhueta dele) ---------- */
@@ -624,7 +622,7 @@ var V6 = (() => {
   try { if (window.TOUPIX_GALERA) TOUPIX_GALERA({ FINO, PAL8, MERG, BICHO, GRUPOS, S, fE, fR, fTri, fCurva, fP, sSet, sGet, FW }); } catch (e) { console.error("[galera]", e); }   // 24/12: o quito e os amigos (js/galera.js)
   try { if (window.TOUPIX_TROFEUS) TOUPIX_TROFEUS({ fE, fR, fTri, fCurva, fP, sSet, sGet, sOutline, fNovo, GRUPOS, TROF }); } catch (e) { console.error("[itens dos chefões]", e); }
   function merg8(b, f, k, uso){
-    const R = MERG[b && b.fino] || MERG[emUso("bicho", uso)] || MERG.toupeira, P = PAL8[R.p], F = P[R.f], M = P[R.m], C = 26, s = fNovo(); if (window.BICHOS_HD) s.hd = [];
+    const R = MERG[b && b.fino] || MERG[emUso("bicho", uso)] || MERG.toupeira, P = PAL8[R.p], F = P[R.f], M = P[R.m], C = 26, s = fNovo();
     const ch = emUso("chapeu", uso), ro = emUso("roupa", uso), ex = emUso("extra", uso);
     const BR = ["#f5f5f0", "#ffffff", "#cfcfc8"], ESC = P[P.length > 2 ? 2 : 1], vai = [1, 0, -1, 0, 0, 0][f], par = f < 2 || f > 3 ? 1 : -1, senta = f > 3;   // 14/12: f 4 = sentado (braços pra baixo), f 5 = sentado com a mão levantada (Desafio Acadêmico)
     const junto = R.est === "heavy" || R.est === "frog" || R.est === "flap";
@@ -685,11 +683,10 @@ var V6 = (() => {
     const pal = { ...MCOL, ...COR, ...(CASCO[ch] || {}) }, [hx, hy] = a.chapeu;
     if (ch === "noel") fGorro(s, hx, hy); else if (ch === "anonovo") fFesta(s, hx, hy, R.ore === "longa"); else if (TROF[ch]) trofeu(s, a, ch, "frente"); else if (CHAPEU[ch]) fChapeu(s, CHAPEU[ch], pal, hx, hy); else if (!(R.semCapacete && ch === "capacete")) fCapacete(s, pal, hx, hy, LUZ_MEIO.includes(b && b.fino));
     if (R.ore === "longa") [-1, 1].forEach(l => { fE(s, C + l * 5, 6, 2.6, 6.5, F); fE(s, C + l * 5, 7, 1.1, 4.4, P[2]); });   // 20/12: orelhonas por cima do chapéu (a cabeça maior escondia)
-    comHD(s, ["L"], () => sOutline(s, FCONT)); a.passo = f; trofeu(s, a, emUso("mascote", uso), "frente");
+    sOutline(s, FCONT); a.passo = f; trofeu(s, a, emUso("mascote", uso), "frente");
     const c = document.createElement("canvas"); c.width = Math.round(FW * k); c.height = Math.round(FH * k); const g2 = c.getContext("2d");
     s.p.forEach((cor, i) => { if (!cor) return; const x = i % FW, y = (i / FW) | 0, x0 = Math.round(x * k), y0 = Math.round(y * k); g2.fillStyle = cor; g2.fillRect(x0, y0, Math.max(1, Math.round((x + 1) * k) - x0), Math.max(1, Math.round((y + 1) * k) - y0)); });
     c.v10 = { est:R.est, cab:[C, cabY - hr], k };
-    if (s.hd) c.hd = HD8.pinta(s, { bicho:b && b.fino, pal:P });
     return c;
   }
   const mergulho = (s, uso) => [0, 1, 2, 3].map(f => merg8(BICHO[emUso("bicho", uso)], f, s / 2, uso));

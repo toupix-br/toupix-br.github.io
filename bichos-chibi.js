@@ -22,17 +22,17 @@ window.TOUPIX_CHIBI = function (K) {
   const FORMA = [[0, -1], [1, -1], [2, -1], [0, 0], [1, 0], [2, 0], [0, 1], [1, 1], [2, 1], [0, 2], [1, 2], [2, 2]];
   const ARCO = [[0, 1], [1, 1], [2, 1]];                                                            // olho fechado e feliz
   const pinta = (s, x, y, pts, cor) => fP(s, pts.map(([a, b]) => [x + a, y + b]), cor);
-  function olho(s, x, y, pose, cor = OLHO) { if (s.hd) return HD8.mudo(s, ["O", x, y, pose, cor], () => olho(s, x, y, pose, cor));
+  function olho(s, x, y, pose, cor = OLHO) {
     if (pose === "blink") return pinta(s, x, y, ARCO, cor);
     pinta(s, x, y, FORMA, cor); sSet(s, x, y - 1, BRILHO);   // brilho grande em cima, reflexo pequeno embaixo
   }
   // olho de quem tem máscara escura em volta (texugo, panda): o que aparece é o brilho; piscando, um arco claro
-  function olhoClaro(s, x, y, pose) { if (s.hd) return HD8.mudo(s, ["O", x, y, pose, OLHO, 1], () => olhoClaro(s, x, y, pose));
+  function olhoClaro(s, x, y, pose) {
     if (pose === "blink") return pinta(s, x, y, ARCO, "#d8d8e2");
     pinta(s, x, y, FORMA, "#0c0b10"); sSet(s, x, y - 1, BRILHO); sSet(s, x + 1, y - 1, "#b9b6cc");
   }
   const bochechas = (s, y, cor, dx) => so(s, [[C - dx - 1, y], [C - dx, y], [C - dx - 1, y + 1], [C - dx, y + 1], [C + dx - 1, y], [C + dx, y], [C + dx - 1, y + 1], [C + dx, y + 1]], cor);
-  const sorriso = (s, y = 29, cor = BOCA) => s.hd ? HD8.mudo(s, ["B", y, cor], () => sorriso(s, y, cor)) : fP(s, [[C - 2, y + 1], [C - 1, y + 1], [C, y + 1], [C + 1, y], [C + 2, y - 1]], cor);   // sorriso de canto
+  const sorriso = (s, y = 29, cor = BOCA) => fP(s, [[C - 2, y + 1], [C - 1, y + 1], [C, y + 1], [C + 1, y], [C + 2, y - 1]], cor);   // sorriso de canto
 
   /* ---------- o molde: corpo pequeno, cabeção, braços e pés curtos ----------
      o = { F: pelo, B: barriga, N: patas, cab:{rx, ry, cy}, bw: meia-largura do corpo,
@@ -217,7 +217,7 @@ window.TOUPIX_CHIBI = function (K) {
     function asas(s, l, ab, cor1, cor2, osso, unha, base = [C + l * 7, 33]) {                                         // asa de morcego: braço, 3 dedos e a pele entre eles
       s0 = s; const S = base, W = [C + l * 21, 17 - ab], F1 = [C + l * 25, 29 - ab * .6], F2 = [C + l * 21, 37 - ab * .3], F3 = [C + l * 14, 40];
       fTri(s, S, W, F1, cor1); fTri(s, S, F1, F2, cor2); fTri(s, S, F2, F3, cor1);
-      [[F1, F2], [F2, F3]].forEach(([a, b]) => { const mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2; if (s.hd) s.hd.push(["X", mx + l * .4, my + 1.6, 2.6]);                 // a borda "recortada" entre os dedos
+      [[F1, F2], [F2, F3]].forEach(([a, b]) => { const mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2;                 // a borda "recortada" entre os dedos
         for (let y = Math.round(my - 3); y <= my + 3; y++) for (let x = Math.round(mx - 3); x <= mx + 3; x++) { const dx = (x + .5 - (mx + l * .4)) / 2.6, dy = (y + .5 - (my + 1.6)) / 2.6; if (dx * dx + dy * dy < 1 && s.p[y * FW + x] && s.t[y * FW + x] !== 1) s.p[y * FW + x] = null; } });
       linha(S, W, 1.3, 1, osso); [F1, F2, F3].forEach(F => linha(W, F, .8, .55, osso));
       fTri(s, [W[0] - 1, W[1] + 1], [W[0] + 1, W[1] + 1], [W[0] + l * 1, W[1] - 3], unha); }

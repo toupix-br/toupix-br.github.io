@@ -80,7 +80,6 @@ const SOM = (() => {
 function resize(){
   const oldSurf = SURF, onSurface = moleD <= -oldSurf + .01;
   W = innerWidth; H = innerHeight; cv.width = W; cv.height = H;
-  if (window.BICHOS_HD) { const D = Math.max(1, Math.min(3, Math.round(devicePixelRatio || 1))); cv.width = W * D; cv.height = H * D; cv.style.width = W + "px"; cv.style.height = H + "px"; ctx.setTransform(D, 0, 0, D, 0, 0); ctx.imageSmoothingEnabled = false; if (!cv.hdOk && window.HD8) { cv.hdOk = 1; HD8.tela(ctx); } }   // 01/01: nitidez de verdade no celular (prova, só com ?hd=1)
   PX = W < 700 ? 3 : 4; MPX = PX*.5; B = PX*2; SPX = W < 700 ? 5 : 6; cache.clear();
   SURF = MH*SPX / MPX; if (onSurface) moleD = -SURF;
   SP = { idle:toCanvas(moleVariant(), SPX), blink:toCanvas(moleVariant("blink"), SPX), dig:toCanvas(moleVariant("dig"), SPX) };
